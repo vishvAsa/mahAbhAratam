@@ -14,6 +14,11 @@ title_full = "103 भगवान् विष्णुके आदेशसे
 
 भगवान् विष्णुके आदेशसे देवताओंका महर्षि अगस्त्यके आश्रमपर जाकर उनकी स्तुति करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अगस्त्यनु सागरवन्नु बत्तिसबल्लनु ऎंदु नारायणनु सूचिसिद्दुदु (1-10). देवतॆगळु अगस्त्यनन्नु बेडिकॊंडिदुदु (11-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "103 भगवान् विष्णुके आदेशसे
 <details><summary>Ganguli</summary>
 
 "The celestials said, 'Through thy favour it is that all born beings of the four kinds increase.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु हेळिदरु: “चतुर्विध प्रजॆगळॆल्लरू इल्लिंद बरुव अनुग्रहदिंदले जीविसुत्तवॆ. हीगॆ अभिवृद्धिहॊंदिद अवरु हव्यकव्यगळ मूलक देवतॆगळ अभिवृद्धिगॆ कारणरागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -61,6 +71,13 @@ _देवता कहते हैं—_ प्रभो! जरायुज,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ लोकगळु अन्योन्यरन्नु अवलंबिसि नडॆयुत्तवॆ. निन्न प्रसाददिंद परिरक्षितरागि लोकगळु विघ्नगळिल्लदे हीगॆये नडॆयुत्तिवॆ.
+
+ईग ई अतीव भयवु लोकगळिगॆ बंदॊदगिदॆ. रात्रियल्लि ब्राह्मणरन्नु यारु कॊल्लुत्तिद्दारॆ ऎंदु तिळियलारॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोका ह्येवं विवर्धन्ते ह्यन्योन्यं समुपाश्रिताः।  
@@ -82,6 +99,11 @@ _देवता कहते हैं—_ प्रभो! जरायुज,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरु नाशवादरॆ भूमियू विनाश हॊंदुत्तदॆ. मत्तु भूमियु क्षीणवादरॆ, देवलोकवू नाशगॊळ्ळुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -106,6 +128,11 @@ _देवता कहते हैं—_ प्रभो! जरायुज,
 <details><summary>Ganguli</summary>
 
 And they being created, propitiate the dwellers of heaven by offerings made to the gods and the names of departed forefathers. Thus it is that people, protected by thee and free from trouble live depending on one another, and (so) increase. Now this peril hath befallen the people. We do not know by whom are Brahmanas being killed during the night. If the Brahmanas are destroyed, the earth itself will meet with destruction, and if the earth cometh to an end, heaven also will cease to exist. O mighty-armed one, O lord of the universe! we beseech thee (to act so) that all the worlds, protected by thee, may not come to an end, so it may please thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! जगत्पते! निन्न करुणॆयिंद लोकगळॆल्लवू नाशवागदिरलि. अवॆल्लवन्नू परिरक्षिसु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -138,6 +165,11 @@ And they being created, propitiate the dwellers of heaven by offerings made to t
 "Vishnu said, 'Ye gods! To me is known the reason of the destruction of the born beings, I shall speak of it to you; listen with minds free from tribulation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विष्णुवु हेळिदनु: “सुररे! प्रजॆगळॆल्लरू नाशगॊळ्ळुत्तिरुवुदर कारणवन्नु नानु तिळिदिद्देनॆ. नानु हेळुत्तेनॆ - भयवन्नु तॊरॆदु केळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदितं मे सुराः सर्वं प्रजानां क्षयकारणम्।  
@@ -161,6 +193,11 @@ _भगवान् विष्णु बोले—_ देवताओ! प�
 <details><summary>Ganguli</summary>
 
 There exists an exceedingly fierce host, known by the name of Kalakeyas. They, under the lead of Vritra, were devastating the whole universe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कालेयरॆंदु विख्यातराद ऒंदु परमदारुण गुंपिदॆ. अवरु वृत्रनन्नु आश्रयिसि जगत्तुगळन्नॆल्लवन्नू बाधिसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -188,6 +225,11 @@ There exists an exceedingly fierce host, known by the name of Kalakeyas. They, u
 And when they saw that Vritra was slain by the sagacious Indra endued with a thousand eyes, they, to preserve their lives, entered into the ocean, that abode of Varuna. And having entered the ocean, abounding with sharks and crocodiles, they at night killed the saints at this spot with the view of exterminating the people.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धीमंत सहस्राक्षनु वृत्रनन्नु संहरिसिदुदन्नु कंडु अवरु वरुणालयवन्नु हॊक्कि तम्म जीवगळन्नु रक्षिसिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वृत्रं निहतं दृष्ट्वा सहस्राक्षेण धीमता।  
@@ -207,6 +249,11 @@ And when they saw that Vritra was slain by the sagacious Indra endued with a tho
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ईग अवरु घोर मॊसळॆ तिमिंगिलगळु तुंबिरुव समुद्रवन्नु सेरिद्दारॆ. लोकगळ विनाशक्कागि अवरु रात्रियल्लि इल्लिरुव मुनिगळन्नु कॊल्लुत्तिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +278,11 @@ And when they saw that Vritra was slain by the sagacious Indra endued with a tho
 <details><summary>Ganguli</summary>
 
 But they cannot be slain, as they have taken shelter within the sea. Ye should, therefore, think of some expedient to dry up the ocean.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+समुद्रदल्लि आश्रय पडॆदिरुव अवरन्नु कॊल्ललु शक्यविल्ल. समुद्रवन्ने नाशगॊळिसुवुदर कुरितु निम्म बुद्धियन्नु ओडिसबेकु. अगस्त्यनन्नु बिट्टु बेरॆ यारु ताने समुद्रवन्नु बत्तिसलु शक्यरिद्दारॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -278,6 +330,11 @@ But they cannot be slain, as they have taken shelter within the sea. Ye should, 
 Who save Agastya is capable of drying up the sea. And without drying up the ocean, these (demons) cannot be assailed by any other means.' Hearing these words of Vishnu, the gods took the permission of Brahma, who lives at the best of all regions, and went to the hermitage of Agastya. Then they beheld the high-souled Agastya, the son of Varuna, of resplendent mien, and waited upon by saints, even as Brahma is waited upon by celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विष्णुविन ई मातुगळन्नु केळि संतोषगॊंड देवतॆगळु परमेष्ठियिंद बीळ्कॊंडु अगस्त्यन आश्रमक्कॆ बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा तदा देवा विष्णुना समुदाहृतम्।  
@@ -297,6 +354,11 @@ Who save Agastya is capable of drying up the sea. And without drying up the ocea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवरु देवतॆगळ मध्यॆ पितामहनंतॆ ऋषिगळ मध्यॆ कुळितिद्द दीप्ततेजस्वि महात्म वारुणियन्नु कंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -326,6 +388,11 @@ Who save Agastya is capable of drying up the sea. And without drying up the ocea
 <details><summary>Ganguli</summary>
 
 And approaching him, they addressed the son of Mitra and Varuna at the hermitage, magnanimous and unswerving, and looking like an embodiment of pious works piled together, and glorified him by reciting his deeds. The deities said, 'Thou wert formerly the refuge of the gods when they were oppressed by Nahusha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आश्रमदल्लिद्द आ महात्म, मैत्रावरुणि, अच्युत, तपोराशियन्नु अवन कर्मगळन्नु प्रशिंसिसुत्ता भेटियादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -363,6 +430,13 @@ And approaching him, they addressed the son of Mitra and Varuna at the hermitage
 Thorn of the world that he was, he was thrown down from his throne of heaven--from the celestial regions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु हेळिदरु: “हिंदॆ नहुषनडियल्लि परितप्त लोकगळिगॆ नीने गतियागिद्दॆ[^bmr_03_101_101_1]. लोकगळ मेलॆ सुरर अधिपत्यक्कागि आ लोककंटकनन्नु हॊरहाकिद्दॆ.
+
+[^bmr_03_101_101_1]: अगस्त्यनु नहुषनिगॆ शापवन्नित्तु इंद्राणियन्नु रक्षिसिद कथॆयु उद्योगपर्वदल्लि बरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नहुषेणाभितप्तानां त्वं लोकानां गतिः पुरा।  
@@ -395,6 +469,11 @@ _देवता बोले—_ भगवन्! पूर्वकालम�
 Vindhya, the foremost of all mountains, suddenly began to increase his height, from a wrathful competition with the sun (i. e., to rival him in altitude). But he hath ceased to increase, as he was unable to disobey thy command. And when darkness hath covered the world, the born beings were harassed by death, but having obtained thee for a protector, they attained the utmost security.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भास्करन मेलिन कोपदिंद पर्वतोत्तम विंध्यवु ऒंदेसमन बॆळॆयतॊडगिदाग निन्न मातन्नु मीरलागदे आ शैलवु बॆळॆयुवुदन्नु निल्लिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोधात् प्रवृद्धः सहसा भास्करस्य नगोत्तमः।  
@@ -419,6 +498,11 @@ Vindhya, the foremost of all mountains, suddenly began to increase his height, f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोकवु कत्तलॆयल्लि मुळुगिदाग मत्तु प्रजॆगळु मृत्युविन हिंसॆगॊळगागिद्दाग नीने नाथनागि अवरिगॆ बिडुगडॆ नीडि परम गतियन्नु ऒदगिसिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -450,6 +534,11 @@ Vindhya, the foremost of all mountains, suddenly began to increase his height, f
 Whenever we are beset by perils, thy reverence is always our refuge; for this reason it is that we solicit a boon from thee; as thou ever grantest the boon solicited (of thee).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवन्! भयभीतराद नमगॆ नित्यवू नीनु गतियागिद्दीयॆ. आदुदरिंद, वरद! आर्तराद नावु निन्नल्लि वरवॊंदन्नु केळुत्तिद्देवॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्माकं भयभीतानां नित्यशो भगवान् गतिः।  
@@ -459,6 +548,11 @@ Whenever we are beset by perils, thy reverence is always our refuge; for this re
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सदा आप ही हम भयभीत देवताओंके लिये आश्रय होते आये हैं। अतः इस समय भी संकटमें पड़कर हम आपसे वर माँग रहे हैं; क्योंकि आप ही वर देनेके योग्य हैं॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि अगस्त्योपाख्यानदल्लि नूराऒंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

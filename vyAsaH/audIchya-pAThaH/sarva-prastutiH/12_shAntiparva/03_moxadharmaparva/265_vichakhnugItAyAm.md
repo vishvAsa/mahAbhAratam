@@ -14,6 +14,11 @@ title_full = "265 राजा विचख्नुके द्वारा �
 
 राजा विचख्नुके द्वारा अहिंसा-धर्मकी प्रशंसा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विचख्नु राजनिंद अहिंसाधर्मद प्रशंसॆ (1-13).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "265 राजा विचख्नुके द्वारा �
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'In this connection is cited an old narrative of what was recited by king Vichakhy through compassion for all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ई विषयदल्लि पुरातन इतिहासवाद राज विचख्नुवु प्रजॆगळ मेलिन अनुकंपदिंद हाडिद गीतॆयन्नु उदाहरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _भीष्मजीने कहा—_ राजन्! प्राची�
 <details><summary>Ganguli</summary>
 
 Beholding the mangled body of a bull, and hearing the exceedingly painful groans of the kine in a cow-slaying sacrifice, and observing the cruel Brahmanas that gathered there for assisting at the ceremonies, that king uttered these words, 'Prosperity to all the kine in the world.' When the slaughter had commenced, these words expressive of a blessing (to those helpless animals) were pronounced.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यज्ञवाटियल्लि कत्तन्नु कत्तरिसिद्द होरियन्नु नोडि गोग्रहदल्लि गोवुगळु बहळवागि रोदिसुत्तिरुवुदन्नु आ पार्थिवनु नोडि, “लोकदल्लिरुव गोवुगळिगॆल्लवक्कू मंगळवागलि” ऎंब निर्वचनवन्नु माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -111,6 +126,11 @@ And the monarch further said, 'Only those that are transgressors of defined limi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिंसाप्रवृत्तियन्नु निंदिसुत्ता ई रीति हेळिदनु कूड: “धर्मद मर्यादॆयिंद भ्रष्टराद मूर्खरु, नास्तिकरु, आत्मन विषयदल्लि संदेहवुळ्ळवरु मत्तु अप्रसिद्धरु मात्र हिंसॆयन्नु समर्थिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्यवस्थितमर्यादैर्विमूढैर्नास्तिकैर्नरैः ।  
@@ -137,6 +157,11 @@ And the monarch further said, 'Only those that are transgressors of defined limi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मात्म मनुवु सर्वकर्मगळल्लि अहिंसॆयन्ने प्रतिपादिसिद्दानॆ. मनुष्यरु तम्म काम-रागगळन्नु पूरैसिकॊळ्ळलु बहिर्वेदियल्लि पशुगळन्नु बलिकॊडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वकर्मस्वहिंसा हि धर्मात्मा मनुरब्रवीत्।  
@@ -160,6 +185,11 @@ And the monarch further said, 'Only those that are transgressors of defined limi
 <details><summary>Ganguli</summary>
 
 Reverentially mentioning sacrifices and trees and sacrificial stakes, men do not eat tainted meat. This practice, however, is not worthy of applause.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद विद्वांसनु वैदिक प्रमाणगळिंद धर्मसूक्ष्मवन्नु निर्णयिसबेकु. ऎल्ल प्राणिगळिगू ऎल्ल धर्मगळिगिंतलू अहिंसाधर्मवे श्रेष्ठवादुदॆंदु विद्वांसर अभिप्रायवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -187,6 +217,11 @@ Reverentially mentioning sacrifices and trees and sacrificial stakes, men do not
 Wine, fish, honey, meat, alcohol, and preparations of rice and sesame seeds, have been introduced by knaves. The use of these (in sacrifices) is not laid down in the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उपवास माडुत्ता कठिन व्रतगळन्नु परिपालिसबेकु. वेदगळल्लिरुव काम्यकर्मगळन्नु परित्यजिसबेकु. सकाम कर्मगळु अनाचारकर्मगळॆंदु भाविसि अवुगळल्लि प्रवृत्तनागबारदु. कृपणरु मात्र फलेच्छॆयिंद कर्मगळन्नु माडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपोष्य संशितो भूत्वा हित्वा वेदकृताः श्रुतीः।  
@@ -206,6 +241,11 @@ Wine, fish, honey, meat, alcohol, and preparations of rice and sesame seeds, hav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यज्ञद यूपस्तंभक्कागि मनुष्यनु वृक्षगळन्नु कडियुवुदु मत्तु वृथा मांसगळन्नु तिन्नुवुदु – इवॆरडू धर्मवॆनिसिकॊळ्ळुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -230,6 +270,11 @@ Wine, fish, honey, meat, alcohol, and preparations of rice and sesame seeds, hav
 <details><summary>Ganguli</summary>
 
 The hankering after these arises from pride, error of judgment, and cupidity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मांस, जेनुतुप्प, सुरॆ, मीनु मत्तु ऎळ्ळन्न – इवुगळन्नु धूर्तरु यज्ञद संभारगळॆंदु कल्पिसिद्दारॆ. आदरॆ वेदगळल्लि इवुगळ उपयोगविधानगळिरुवुदिल्ल. काम, मोह, लोभ, मत्तु लोलुपतॆगळिंद अवरु हीगॆ माडिकॊंडिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -296,6 +341,11 @@ His worship, it has been laid down, should be made with agreeable Payasa. (The l
 [^g12_12_265_1_n5]: The meaning is this: ordinary men abstain from tainted meat, regarding all meat as tainted which is obtained from animals that are not killed in sacrifices and in course of religious acts. The speaker, however, holds that this practise is not worthy of applause, for all meat is tainted, including that of animals slain in sacrifices. K.P. Singha gives the sense correctly though his rendering is not literal. The Burdwan translator, misunderstanding text and commentary, jumbles them together and gives an incorrect rendering.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वयज्ञगळल्लि ब्राह्मणरु पायस मत्तु सुमनोहर पुष्पगळिंद विष्णुवन्ने पूजिसुत्तारॆ. अदू कूड यज्ञवॆंदे हेळल्पट्टिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विष्णुमेवाभिजानन्ति सर्वयज्ञेषु ब्राह्मणाः ॥ १० ॥  
@@ -322,6 +372,11 @@ His worship, it has been laid down, should be made with agreeable Payasa. (The l
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वेदगळल्लि यज्ञगळिगॆ याव वृक्षगळन्नु हेळलागिवॆयो अवुगळन्नु शुद्ध आचारविचारवुळ्ळ सात्त्विक पुरुषनु विशुद्ध भावनॆय प्रोक्षणॆयिंदले हविस्सागि सिद्धगॊळिसिदरॆ अदे देवतॆगळिगॆ अर्हवागुत्तदॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -366,6 +421,11 @@ His worship, it has been laid down, should be made with agreeable Payasa. (The l
 "Yudhishthira said, 'The body and all sorts of dangers and calamities are continually at war with each other. How, therefore, will a person who is totally free from the desire of harming and who on this account will not be able to act, succeed in keeping up his body?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “शरीरक्कॆ आपत्तुंटादाग हिंसॆ-अहिंसॆगळ नडुवॆ घर्षणॆयागुत्तदॆ. अहिंसावादियु शरीरद यात्रॆयन्नु हेगॆ निर्वहिसुत्तानॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरीरमापदश्चापि विवदन्त्यविहिंसतः ।  
@@ -402,6 +462,11 @@ _युधिष्ठिरने पूछा—_ पितामह! जो �
 [^g12_12_265_3_n1]: The sense, of course, is that one should acquire religious merit without wasting one's body; one should not, that is, cause one's body to be destroyed for the sake of earning merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “शरीरवु क्षीणिसि अकालमृत्युविगॆ वशवागदंतॆ कर्मगळन्नु माडुत्तिरबेकु. शरीरसामर्थ्यवुळ्ळवने धर्मवन्नु आचरिसबल्लनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा शरीरं न ग्लायेन्नेयान्मृत्युवशं यथा।  
@@ -411,6 +476,11 @@ _युधिष्ठिरने पूछा—_ पितामह! जो �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _भीष्मजीने कहा—_ युधिष्ठिर! कर्मोंमें इस प्रकार प्रवृत्त होना चाहिये, जिससे शरीरकी शक्ति सर्वथा क्षीण न हो जाय, जिससे वह मृत्युके अधीन न हो जाय; क्योंकि मनुष्य शरीरके समर्थ होनेपर ही धर्मका पालन कर सकता है॥१४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि विचख्नुगीता ऎन्नुव इन्नूराऐवत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

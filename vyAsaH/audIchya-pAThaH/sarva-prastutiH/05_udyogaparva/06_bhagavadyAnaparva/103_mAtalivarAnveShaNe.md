@@ -14,6 +14,11 @@ title_full = "103 नागलोकके नागोंका वर्णन
 
 नागलोकके नागोंका वर्णन और मातलिका नागकुमार सुमुखके साथ अपनी कन्याको ब्याहनेका निश्चय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नारदनु वासुकिय भोगवती पुरवन्नु मातलिगॆ तोरिसिदुदु (1-16). अल्लि आर्यकन पक्कदल्लि निंतिद्द युवकनन्नु नोडि मातलियु अवनु तन्न अळियनागबहुदॆंदु योचिसिदुदु (17-22). अवनु सुमुखनॆन्नुव नागराजनॆंदू, अवन तंदॆयन्नु गरुडनु संहरिसिद्दनॆंदू नारदनु मातलिगॆ हेळुवुदु (23-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "103 नागलोकके नागोंका वर्णन
 <details><summary>Ganguli</summary>
 
 "Narada said, 'This foremost of cities that thou beholdest and which resembles the Amaravati of the chief of the celestials himself, is known by the name of Bhogavati. It is ruled over by Vasuki, the king of the Nagas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “इदु वासुकियिंद पालिसल्पट्ट भोगवती ऎंब हॆसरिन पुरि. इदु देवराजन अमरावतियंतिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _नारदजी बोले—_ मातले! यह नागराज 
 That Shesha dwelleth here, who, in consequence of his ascetic austerities of the foremost order, is able to support this earth with all her vastness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महा तपस्सिन प्रभावदिंद सदा महियन्नु ऎत्तिहिडिदिरुव लोकमुख्य शेषनागनु इल्लिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष शेषः स्थितो नागो येनेयं धार्यते सदा।  
@@ -87,6 +102,11 @@ That Shesha dwelleth here, who, in consequence of his ascetic austerities of the
 <details><summary>Ganguli</summary>
 
 His body is like that of a white mountain. He is decked in celestial ornaments. He hath a thousand heads.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+श्वेतपर्वतद आकारदल्लिरुव, नानाविध विभूषणनाद आ महाबलनु सहस्र मुखगळन्नू ज्वलिसुव नालिगॆगळन्नू धरिसिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -120,6 +140,11 @@ His body is like that of a white mountain. He is decked in celestial ornaments. 
 His tongues are blazing like flames of fire, and he is endued with great strength.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लि नानाविध आकारगळ, नानाविध विभूषितराद नागिणि सुरसॆय मक्कळु निश्चिंतरागि वासिसुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इह नानाविधाकारा नानाविधविभूषणाः ।  
@@ -143,6 +168,11 @@ His tongues are blazing like flames of fire, and he is endued with great strengt
 <details><summary>Ganguli</summary>
 
 There dwell in happiness innumerable Nagas--sons of Surasa--possessed of diverse forms, and decked on ornaments of diverse kinds, bearing the signs of gems, Swastika, circles and drinking vessels. All of them endued with great strength are by nature fierce. Some have a thousand heads, some five hundred, and some three. And some have two heads, and some five, and some have seven faces.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सहस्रसंख्यॆगळल्लिरुव अवरॆल्लरू मणि-स्वस्तिक-चक्रद चिह्नॆगळन्नुळ्ळवरु, कमंडलुक लक्षणरु, बलशालिगळु मत्तु स्वभावतः रौद्ररु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -175,6 +205,11 @@ There dwell in happiness innumerable Nagas--sons of Surasa--possessed of diverse
 And all of them are possessed of huge bodies that resemble the mountains stretching over the earth. Millions and tens of millions are they, in fact, uncountable, even as regards those of' them that belong to a single race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरिगॆ साविरतलॆगळिवॆ, कॆलवरिगॆ ऐदु मुखगळिवॆ, कॆलवरिगॆ नूरु शीर्षगळिवॆ, इन्नु कॆलवरिगॆ मूरु शिरगळिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रशिरसः केचित् केचित् पञ्चशताननाः।  
@@ -194,6 +229,11 @@ And all of them are possessed of huge bodies that resemble the mountains stretch
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरिगॆ हत्तु तलॆगळिद्दरॆ कॆलवरिगॆ एळु मुखगळिवॆ. आ महाभोगरु भूमियल्लि पसरिसुव पर्वतदंतॆ महाकायवुळ्ळवरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -218,6 +258,11 @@ And all of them are possessed of huge bodies that resemble the mountains stretch
 <details><summary>Ganguli</summary>
 
 Listen, however, to me as I name a few of the more famous ones amongst them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु सहस्र, प्रयुत, अर्बुद संख्यॆयल्लिद्दारॆ. ऒंदे वंशद नागगळु अनेक. अवरल्लि श्रेष्ठरादवरन्नु नन्निंद केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -259,6 +304,13 @@ Listen, however, to me as I name a few of the more famous ones amongst them.
 <details><summary>Ganguli</summary>
 
 They are Vasuki, Takshaka, Karkotaka, Dhanjaya, Kaliya, Nahusha, Aswatara, Vakyakunda, Mani, Apurana, Khaga, Vamana, Elapatra, Kukura, Kukuna, Aryaka, Nandaka, Kalasa, Potaka, Kalilasaka, Pinjaraka, Airavata, Sumanmukha, Dadhimukha, Sankha, Nanda, Upanandaka, Apta, Kotaraka, Sikhi, Nishthuraka, Tittiri, Hastibhadra, Kumuda, Maylapindaka, the two Padmas, Pundarika, Pushpa, Mudgaraparnaka, Karavira, Pitharaka, Samvritta, Vritta, Pindara, Vilwapatra, Mushikada, Sirishaka, Dilipa, Sankha-sirsha, Jyotishka, Aparajita, Kauravya, Dhritarashtra, Kuhara, Krisaka, Virajas, Dharana, Savahu, Mukhara, Jaya, Vidhira, Andha, Visundi, Virasa, and Sarasa. These and many others there are amongst the sons of Kasyapa.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुकि, तक्षक, कर्कोटक, धनंजय, कालीय, नहुष, कंबल, अश्वतर, बाह्यकुंड, मणिर्नाग, अपूरण, खग, वामन, शैलपत्र, कुकुर, कुकुण, आर्यक, नंदक, कलश, पोतक, कैलासक, पिंजरक, नाग, ऐरावत, सुमनोमुख, दधिमुख, शंख, नंद, उपनंदक, आप्त, कोटकन, शिखी, निष्ठूरिक, तित्तिरि, हस्तिभद्र, कुमुद, माल्यपिंडक, इब्बरु पद्मरु, पुंडरीक, पुष्प, मुद्गरपर्णक, करवीर, पीठरक, संवृत्त, वृत्त, पिंडार, बिल्वपत्र, मूषिकाद, शिरीषक, दिलीप, शंखशीर्ष, ज्योतिष्क, अपराजित, कौरव्य, धृतराष्ट्र, कुमार, कुशक, विरज, धारण, सुबाहु, मुखर, जय, बधिर, अंध, विकुंड, विरस मत्तु सुरस.
+
+इवरु मत्तु इन्नू इतर बहळष्टु कश्यपन मक्कळ कुरितु केळिद्देवॆ. मातले! इल्लि यारादरू वरनागि इष्टवागुत्तानो नोडु!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -331,6 +383,11 @@ See O Matali, if there is anybody here whom thou canst elect.'
 "Kanwa continued, 'Matali, meanwhile, had been looking attentively at a person that stood by.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कण्वनु हेळिदनु: “आग मातलियु अल्लिद्द ओर्वनन्नु सततवागि एकाग्रचित्तनागि नोडुत्तिद्दनु. अवनु नारदनन्नु संतोषदिंद केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातलिस्त्वेकमव्यग्रः सततं संनिरीक्ष्य वै।  
@@ -359,6 +416,11 @@ _कण्व मुनि कहते हैं—_ राजन्! तब �
 <details><summary>Ganguli</summary>
 
 And after Narada had ceased speaking, the celestial charioteer with gratified mind asked the Rishi, saying, 'Of what race is he the delighter--that comely youth of great radiance--who standeth before Aryaka of Kauravya's line?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कौरव्य आर्यकन ऎदिरु निंतिरुव ई द्युतिमान, दर्शनीयनु यारु? इवनु याव कुलनंदननु? इवन तंदॆ तायियरु यारु? इवनु याव नाग वंशदवनु? इवनु याव महाकुलद बावुटदंतॆ निंतिरुवनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -406,6 +468,11 @@ _मातलिने कहा—_ देवर्षे! यह जो कौ
 Who is his father, and who is his mother?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन बुद्धि, धैर्य, रूप, वयस्सिनिंद नन्न मनस्सु हर्षितवागिदॆ. देवर्षे! इवने गुणकेशिगॆ पति मत्तु वर.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रणिधानेन धैर्येण रूपेण वयसा च मे।  
@@ -430,6 +497,11 @@ Who is his father, and who is his mother?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुमुखनन्नु नोडि मातलियु संतोषगॊंडिदुदन्नु कंडु नारदनु अवन महात्मॆ, जन्म-कर्मगळन्नु निवेदिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -463,6 +535,11 @@ Of what Naga's race is he? Indeed, of what line doth he stand as a high flag-sta
 "Kanwa continued, 'Beholding Matali's gratification at seeing the Naga called Sumukha, Narada informed him of the nobility of his parentage and of his feats. And he said, 'Born in the race of Airavata this prince of Nagas is named Sumukha. He is the favourite grandson of Aryaka, and the daughter's son of Vamana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ऐरावत कुलदल्लि जनिसिद ई नागराजन हॆसरु सुमुख. आर्यकन मॊम्मग मत्तु वामनन मगळ मग.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऐरावतकुले जातः सुमुखो नाम नागराट्।  
@@ -488,6 +565,11 @@ _नारदजी बोले—_ मातले! यह नागराज 
 The father of this youth was, O Matali, the Naga called Chikura.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातले! इवन तंदॆ चिकुर ऎंब हॆसरिन नाग. स्वल्पवे समयद हिंदॆ अवनु वैनतेयनिंद पंचत्ववन्नु पडॆदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्य हि पिता नागश्चिकुरो नाम मातले।  
@@ -511,6 +593,11 @@ The father of this youth was, O Matali, the Naga called Chikura.
 <details><summary>Ganguli</summary>
 
 Not long before was he slain by Vinata's Son.' Hearing this Matali became highly pleased, and addressing Narada, the charioteer said, 'This best of Nagas is, O sire, very acceptable to me for a son-in-law.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदन मातन्नु केळि मातलियु प्रीतमनस्कनागि “अय्या! ई भुजगोत्तमनु नन्न अळियनागबेकॆंदु बयसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -544,6 +631,11 @@ Not long before was he slain by Vinata's Son.' Hearing this Matali became highly
 Make an endeavour to secure him, for I am highly pleased at the thought of bestowing on this Naga, O Muni, my dear daughter.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुने! अवनन्ने पडॆयलु प्रयत्निसोण. ई नागपतिगॆ नन्न प्रिय मगळन्नु कॊडलु बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रियतामत्र यत्नो वै प्रीतिमानस्म्यनेन वै।  
@@ -553,6 +645,11 @@ Make an endeavour to secure him, for I am highly pleased at the thought of besto
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘मैं इससे बहुत प्रसन्न हूँ। आप इसीके लिये यत्न कीजिये। मुने! मैं इसी नागको अपनी प्यारी पुत्री देना चाहता हूँ’॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि मातलिवरान्वेषणॆयल्लि नूराऒंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

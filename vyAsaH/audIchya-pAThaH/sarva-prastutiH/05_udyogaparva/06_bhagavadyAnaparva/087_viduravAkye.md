@@ -14,6 +14,11 @@ title_full = "087 विदुरका धृतराष्ट्रको श
 
 विदुरका धृतराष्ट्रको श्रीकृष्णकी आज्ञाका पालन करनेके लिये समझाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+“अवनु एनन्नु बयसि बरुत्तिद्दानो अदन्ने अवनिगॆ कॊडु” ऎंदु हेळि विदुरनु धृतराष्ट्रन कपटतनवन्नु अवनिगे तोरिसिकॊट्टिदुदु (1-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "087 विदुरका धृतराष्ट्रको श
 <details><summary>Ganguli</summary>
 
 "Vidura said, 'O monarch, O best of men, thou art respected by three worlds. Thou, O Bharata, art loved and regarded by every body.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “राजन्! भारत! नीनु सत्तमनॆंदु मूरु लोकगळल्लियू बहुमतविदॆ. लोकदल्लि नीनु संभावितनॆंदू सम्मतियिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _विदुरजी बोले—_ राजन्! आप तीनों 
 Venerable in year as thou art, what thou wilt say at this age cap never be against the dictates of the scriptures or the conclusions of well-directed reason, for thy mind is ever calm.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शास्त्रवन्नु आधरिसि अथवा उत्तम तर्कवन्नु आधरिसि नीनु एने हेळिदरू, कॊनॆय वयस्सिनल्लिरुव नीनु वृद्धनागिरुवुदरिंद अदु सुस्थिरवॆनिसिकॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् त्वमेवंगते ब्रूयाः पश्चिमे वयसि स्थितः।  
@@ -87,6 +102,11 @@ Venerable in year as thou art, what thou wilt say at this age cap never be again
 <details><summary>Ganguli</summary>
 
 Thy subjects, O king, are well-assured that, like characters on stone, light in the sun, and billows in the ocean, virtue resideth in thee permanently.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! कल्लुगळ मेलॆ गॆरॆगळिरुवंतॆ, सूर्यनल्लि बॆळकिरुवंतॆ मत्तु सागरदल्लि अलॆगळिरुवंतॆ निन्नल्लि महा धर्मविदॆ ऎंदु प्रजॆगळु तिळिदुकॊंडिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +134,11 @@ Thy subjects, O king, are well-assured that, like characters on stone, light in 
 O monarch, every one is honoured and made happy in consequence of thy numerous virtues. Strive, therefore, with thy friends and kinsmen to retain those virtues of thine. Oh, adopt sincerity of behaviour. Do not from folly, cause a wholesale destruction of thy sons, grandsons, friends, kinsmen, and all that are dear to thee. It is much, O king, that thou wishes to give unto Kesava as thy guest. Know, however, that Kesava deserves all this and much more, aye, the whole earth itself. I truly swear by my own soul that thou dost not wish to give all this unto Krishna either from motives of virtue or for the object of doing what is agreeable to him. O giver of great wealth, all this betrays only deception, falsehood, and insincerity. By the external acts, O king, I know thy secret purpose. The five Pandavas, O king, desire only five villages.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! निन्नल्लिरुव उत्तम गुणगळिंद लोकवु सदा निन्नन्नु गौरविसुत्तदॆ. बांधवरॊंदिगॆ आ गुणगळन्नु कापाडिकॊळ्ळलु नित्यवू प्रयत्निसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदैव भावितो लोको गुणौघैस्तव पार्थिव।  
@@ -138,6 +163,11 @@ O monarch, every one is honoured and made happy in consequence of thy numerous v
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बाल्यतनदिंद बहुरीतियल्लि निन्न राज्य, मक्कळु, मॊम्मॊक्कळू, सुहृदयरु मत्तु प्रियरु नाशवागदंतॆ आर्जववन्नु निन्नदागिसिको!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +199,11 @@ O monarch, every one is honoured and made happy in consequence of thy numerous v
 Thou, however, dost not wish to give them even that. Thou art, therefore, unwilling to make peace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कृष्णनिगॆ नीनु आतिथ्यदिंद एनॆल्ल कॊडलु बयसुवॆयो अदक्किंतलू हॆच्चिनदक्कॆ, इडी भूमिगे, आ दाशार्हनु अर्ह!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् त्वमिच्छसि कृष्णाय राजन्नतिथये बहु।  
@@ -194,6 +229,11 @@ Thou, however, dost not wish to give them even that. Thou art, therefore, unwill
 Thou seekest to make the mighty-armed hero of Vrishni's race thy own by means of thy wealth; in foot, by this means, thou seekest to separate Kesava from the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ नीनु अवॆल्लवन्नु धर्मद उद्देशदिंद अथव कृष्णन मेलॆ निनगिरुव प्रीतिय कारणदिंद कॊडलु बयसुत्तिल्ल. नन्न आत्मद साक्षियागि इदु सत्यवॆंदु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तु त्वं धर्ममुद्दिश्य तस्य वा प्रियकारणात्।  
@@ -213,6 +253,11 @@ Thou seekest to make the mighty-armed hero of Vrishni's race thy own by means of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भूरिदक्षिण! इदॊंदु मोस, सुळ्ळु, मेल्नोट! राजन्! नीनु हॊरगडॆयवर तोरिकॆगॆ माडुव ई कॆलसद हिंदॆ अडगिरुव योचनॆयन्नु नानु तिळिदिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -239,6 +284,11 @@ Thou seekest to make the mighty-armed hero of Vrishni's race thy own by means of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! पांडवरु ऐदे ऐदु ग्रामगळन्नु केळुत्तिद्दारॆ. अदन्नु कॊडलू नीनु बयसुत्तिल्ल. हीगिरुवाग यारुताने शांतियन्नुंटुमाडुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्च पञ्चैव लिप्सन्ति ग्रामकान् पाण्डवा नृप।  
@@ -264,6 +314,11 @@ Thou seekest to make the mighty-armed hero of Vrishni's race thy own by means of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संपत्तिनिंद महाबाहु वार्ष्णेयनन्नु नीनु गॆल्ललु बयसुत्तिद्दीयॆ. ई उपायगळिंद अवनन्नु पांडवरिंद बेर्पडिसलु प्रयत्निसुत्तिद्दीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +350,11 @@ Thou seekest to make the mighty-armed hero of Vrishni's race thy own by means of
 I tell thee, however, that thou art unable, by wealth, or attention, or worship, to separate Krishna from Dhananjaya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु निनगॆ हेळुत्तिद्देनॆ. वित्तदिंदागली, प्रयत्नदिंदागली, बैयुवुदरिंदागली अथवा बेरॆ यावुदरिंदागली अवनन्नु धनंजयनिंद बेर्पडिसलु साध्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च वित्तेन शक्योऽसौ नोद्यमेन न गर्हया।  
@@ -318,6 +378,11 @@ I tell thee, however, that thou art unable, by wealth, or attention, or worship,
 <details><summary>Ganguli</summary>
 
 I know magnanimity of Krishna; I know firm devotion of Arjuna towards him, I know that Dhananjaya, who is Kesava's life, is incapable of being given up by the latter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णन महात्मॆयन्नु तिळिदिद्देनॆ. अवन दृढभक्तियन्नु तिळिदिद्देनॆ. तन्न प्राणक्कॆ समनाद धनंजयनन्नु अवनु त्यजिसुवुदिल्ल ऎन्नुवुदन्नू तिळिदिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -348,6 +413,11 @@ I know magnanimity of Krishna; I know firm devotion of Arjuna towards him, I kno
 <details><summary>Ganguli</summary>
 
 Save only a vessel of water, save only the washing of his feet, save only the (usual) enquiries after the welfare (of those he will see), Janardana will not accept any other hospitality or set his eyes on any other thing.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पादगळन्नु तॊळॆयलु साकागुवष्टु ऒंदु बिंदिगॆ नीरु मत्तु कुशलद कुरिताद प्रश्नॆ इवुगळन्नु मात्र निन्निंद जनार्दननु बयसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -386,6 +456,11 @@ Save only a vessel of water, save only the washing of his feet, save only the (u
 Offer him, however, O king, that hospitality which is the most agreeable to that illustrious one deserving of every respect, for there is no respect that may not be offered to Janardana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद मानार्हनाद आ महात्मनिगॆ प्रीतिय आतिथ्यवन्नु नीडलु प्रयत्निसु. अदन्ने माडु राजन्! एकॆंदरॆ जनार्दननु मानार्ह.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् त्वस्य प्रियमातिथ्यं मानार्हस्य महात्मनः।  
@@ -414,6 +489,11 @@ Offer him, however, O king, that hospitality which is the most agreeable to that
 <details><summary>Ganguli</summary>
 
 Give unto Kesava, O king, that object in expectation of which, from desire of benefiting both parties, he cometh to the Kurus.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+केशवनु ऒंदे ऒंदु ऒळ्ळॆयदन्नु बयसि कुरुगळल्लिगॆ बरुत्तिद्दानॆ. राजन्! अवनु एनन्नु बयसि बरुत्तिद्दानो अदन्ने अवनिगॆ कॊडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -446,6 +526,11 @@ Give unto Kesava, O king, that object in expectation of which, from desire of be
 Kesava desires peace to be established between thee and Duryodhana on one side and the Pandavas on the other. Follow his counsels, O, monarch. Thou art their father, O king, and the Pandavas are thy sons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! दाशार्हनु निन्न दुर्योधन मत्तु पांडवरल्लि शांतियन्नु इच्छिसुत्तानॆ. अवन मातिनंतॆ माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शममिच्छति दाशार्हस्तव दुर्योधनस्य च।  
@@ -471,6 +556,11 @@ Kesava desires peace to be established between thee and Duryodhana on one side a
 Thou art old, and they are children to thee in years, behave as father towards them, that are disposed to pay thee filial regard."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नीनु अवर तंदॆ, अवरु निन्न मक्कळु. नीनु वृद्ध. इतररु सण्णवरु. अवरॊडनॆ तंदॆयंतॆ नडॆदुको. एकॆंदरॆ अवरु निन्नॊडनॆ मक्कळंतॆ नडॆदुकॊळ्ळुत्तिद्दारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितासि राजन् पुत्रास्ते वृद्धस्त्वं शिशवः परे।  
@@ -480,6 +570,11 @@ Thou art old, and they are children to thee in years, behave as father towards t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज! आप पिता हैं और पाण्डव आपके पुत्र हैं। आप वृद्ध हैं और वे शिशु हैं। आप उनके प्रति पिताके समान स्नेहपूर्ण बर्ताव कीजिये। वे आपके प्रति सदा ही पुत्रोंकी भाँति श्रद्धा- भक्ति रखते हैं॥१७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि विदुरवाक्य ऎन्नुव ऎंभत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

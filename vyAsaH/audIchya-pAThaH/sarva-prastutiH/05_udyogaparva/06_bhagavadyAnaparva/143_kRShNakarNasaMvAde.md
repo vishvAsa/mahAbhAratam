@@ -14,6 +14,11 @@ title_full = "143 कर्णके द्वारा पाण्डवों
 
 कर्णके द्वारा पाण्डवोंकी विजय और कौरवोंकी पराजय सूचित करनेवाले लक्षणों एवं अपने स्वप्नका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुर्योधनन पराभववन्नु मत्तु युधिष्ठिरन विजयवन्नु घोषिसुव विविध घोर स्वप्नगळु, घोर निमित्तगळु मत्तु दारुण उत्पातगळ कुरितु कर्णनु कृष्णनल्लि हेळिकॊंडिदुदु (1-42). अनंतर कर्ण-कृष्णरीर्वरु परस्पररन्नु बीळ्कॊंडिदुदु (43-49).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "143 कर्णके द्वारा पाण्डवों
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Hearing these beneficial and auspicious words of Kesava, Karna worshipped Krishna, the slayer of Madhu, and said these words, 'Knowing (everything), why dost thou yet, O thou of mighty arms, seek to beguile me?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “केशवन हितवू शुभवू आद आ मातन्नु केळि कर्णनु कृष्ण मधुनिषूदननिगॆ नमस्करिसि हेळिदनु: “महाबाहो! गॊत्तिद्दरू नन्नन्नु एकॆ मोहगॊळिसलु बयसुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ _संजय कहते हैं—_ राजन्! भगवान् क
 The destruction of the whole earth that is at hand for its cause, Sakuni, and myself, and Dussasana, and king Duryodhana, the son of Dhritarashtra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संपूर्ण ई पृथ्विय विनाशवु बंदिदॆ. शकुनि, नानु, दुःशासन, धृतराष्ट्रसुत नृपति दुर्योदनरु इदरल्लि निमित्तमात्र.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानन् मां किं महाबाहो सम्मोहयितुमिच्छसि।  
@@ -100,6 +115,11 @@ The destruction of the whole earth that is at hand for its cause, Sakuni, and my
 Without doubt, O Krishna, a great and fierce battle is at hand between the Pandavas and the Kurus which will cover the earth with bloody mire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! पांडवर मत्तु कुरुगळ रक्तवन्नु चॆल्लुव घोर महायुद्धवु बंदॊदगिदॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंशयमिदं कृष्ण महद् युद्धमुपस्थितम्।  
@@ -125,6 +145,11 @@ Without doubt, O Krishna, a great and fierce battle is at hand between the Panda
 All the kings and princes following the lead of Duryodhana, consumed by the fire of weapons will proceed to the abode of Yama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधनन वशरागि अनुसरिसुव राजरु राजपुत्ररु रणदल्लि शस्त्राग्नियल्लि सुट्टु युमसादनवन्नु सेरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजानो राजपुत्राश्च दुर्योधनवशानुगाः ।  
@@ -148,6 +173,11 @@ All the kings and princes following the lead of Duryodhana, consumed by the fire
 <details><summary>Ganguli</summary>
 
 Diverse frightful visions are seen, O slayer of Madhu, and many terrible portents, and fierce disturbances also.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! वार्ष्णेय! धार्तराष्ट्रन पराभववन्नु मत्तु युधिष्ठिरन विजयवन्नु घोषिसुव विविध, मै नविरेळिसुव, बहळ घोर स्वप्नगळु, घोर निमित्तगळु मत्तु दारुण उत्पातगळु काणिसिकॊळ्ळुत्तिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -200,6 +230,11 @@ All these omens, making the hairs (of the spectators) stand on their ends, indic
 That fierce planet of great effulgence, Sanaischara (Saturn), is afflicting the constellation called Rohini, in order to afflict greatly the creatures of the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्राणिगळन्नु अधिकवागि पीडिसुव तीक्ष्ण महाद्युति शनैश्चर ग्रहवु रोहिणी नक्षत्रवन्नु पीडिसुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राजापत्यं हि नक्षत्रं ग्रहस्तीक्ष्णो महाद्युतिः।  
@@ -232,6 +267,11 @@ The planet Angaraka (Mars), wheeling, O slayer of Madhu, towards the constellati
 and Rahu also approacheth towards the sun. Meteors are falling from the sky with loud noise and trembling motion. The elephants are sending forth frightful cries, while the steeds, O Madhava, are shedding tears, without taking any delight in food and drink. They say, O thou of mighty arms, that on the appearance of these portents, a terrible calamity approacheth, productive of a great slaughter. O Kesava, amongst the steeds, elephants and soldiers, in all the divisions of Duryodhana's army, it is seen, O slayer of Madhu, that while small is the food these take, ample is the excreta they evacuate.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! मित्रर नाशवन्नु सूचिसि अंगारकनु वक्रियागि ज्येष्ठा मत्तु अनुराधा नक्षत्रगळ बळि सागुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वा चाङ्गारको वक्रं ज्येष्ठायां मधुसूदन।  
@@ -262,6 +302,11 @@ and Rahu also approacheth towards the sun. Meteors are falling from the sky with
 The wise have said that this is an indication of defect.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! वार्ष्णेय! ई ग्रहवु चित्रा नक्षत्रवन्नु पीडिसुत्तिरुवुदरिंद विशेषवागि कुरुगळिगॆ महा भयवु बंदॊदगिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नूनं महद्भयं कृष्ण कुरूणां समुपस्थितम्।  
@@ -287,6 +332,11 @@ The wise have said that this is an indication of defect.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+चंद्रन मेलिरुव कलॆयु तलॆकॆळगागिदॆ. राहुवु सूर्यनन्नु समीपिसुत्तिद्दानॆ. आकाशदिंद जोरागि शब्धमाडुत्ता, कंपिसुत्ता उल्कॆगळु बीळुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोमस्य लक्ष्म व्यावृत्तं राहुरर्कमुपैति च।  
@@ -310,6 +360,11 @@ The wise have said that this is an indication of defect.
 <details><summary>Ganguli</summary>
 
 The elephants and steeds of the Pandavas, O Krishna, all seem to be cheerful, while all the animals wheel along their right.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आनॆगळु इद्दक्किद्दंतॆये घीळिडुत्तिवॆ. कुदुरॆगळु कण्णीरु सुरिसुत्तिवॆ. माधव! अवु नीरु-आहारगळन्नू इष्टपडुत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -337,6 +392,11 @@ The elephants and steeds of the Pandavas, O Krishna, all seem to be cheerful, wh
 This also is an indication of their success.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! ई सूचनॆगळु कंडुबंदाग महा भयवु बरलिक्किदॆ ऎंदु हेळुत्तारॆ. इवु दारुण प्राणिनाशनवन्नु सूचिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रादुर्भूतेषु चैतेषु भयमाहुरुपस्थितम् ।  
@@ -362,6 +422,11 @@ This also is an indication of their success.
 The same animal, O Kesava, pass by the left side of Duryodhana's army, while incorporeal voices are constantly heard (over their heads).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशव! आनॆगळु, कुदुरॆगळु मत्तु मनुष्यरु कडिमॆ तिन्नुवंतॆ आदरॆ अधिकवागि मलविसर्जनॆ माडुवंतॆ तोरुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अल्पे भुक्ते पुरीषं च प्रभूतमिह दृश्यते।  
@@ -382,6 +447,11 @@ The same animal, O Kesava, pass by the left side of Duryodhana's army, while inc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! पराभवद सूचनॆगळेनॆंदु तिळिदवरु हेळुव ऎल्लवू धार्तराष्ट्रन सेनॆयल्लिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धार्तराष्ट्रस्य सैन्येषु सर्वेषु मधुसूदन।  
@@ -401,6 +471,11 @@ The same animal, O Kesava, pass by the left side of Duryodhana's army, while inc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! पांडवर वाहनगळु संतोषदिंदिरुवंतॆ काणुत्तिवॆ. मृगगळु प्रदक्षिणॆयागि चलिसुत्तिवॆ. इदु अवर जयद लक्षण.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -427,6 +502,11 @@ The same animal, O Kesava, pass by the left side of Duryodhana's army, while inc
 All this is an indication of defeat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशव! धार्तराष्ट्रन मृगगळॆल्लवू अप्रदक्षिणॆयागि तिरुगुत्तिवॆ. अशरीरवाणिगळु केळिबरुत्तिवॆ. इदु अवर सोलिन लक्षण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपसव्या मृगाः सर्वे धार्तराष्ट्रस्य केशव।  
@@ -450,6 +530,11 @@ All this is an indication of defeat.
 <details><summary>Ganguli</summary>
 
 All auspicious birds, such as peacocks, swans, cranes, Chatakas, Jivajivas, and large flights of Vakas, follow the Pandavas, while vultures, Kankas, hawks, Rakshasas, wolves and bees, in flights and herds, follow the Kauravas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तम पक्षिगळाद नविलुगळु, हंसगळु, सारसगळु, जातकगळु, जीव मत्तु जीवकगळ गुंपुगळु पांडवरन्नु अनुसरिसि होगुत्तिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -483,6 +568,11 @@ All auspicious birds, such as peacocks, swans, cranes, Chatakas, Jivajivas, and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ हद्दु, कागॆ, गिडुग, तोळगळु, राक्षसरु मत्तु जेनुहुळुगळु गुंपुगळल्लि कौरवरन्नु हिंबालिसुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृध्राः कङ्का बकाः श्येना यातुधानास्तथा वृकाः।  
@@ -508,6 +598,11 @@ All auspicious birds, such as peacocks, swans, cranes, Chatakas, Jivajivas, and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धार्तराष्ट्रन सेनॆयल्लि भेरिगळु शब्धमाडुत्तिल्ल. आदरॆ पांडवरल्लि अवु हॊडॆयदॆये शब्धमाडुत्तिवॆयल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धार्तराष्ट्रस्य सैन्येषु भेरीणां नास्ति निःस्वनः।  
@@ -527,6 +622,11 @@ All auspicious birds, such as peacocks, swans, cranes, Chatakas, Jivajivas, and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धार्तराष्ट्रन सेनॆयल्लि बाविगळु होरियंतॆ शब्धमाडुत्तिवॆ. अदु अवर पराभवद लक्षण.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -560,6 +660,11 @@ All auspicious birds, such as peacocks, swans, cranes, Chatakas, Jivajivas, and 
 The drums in the army of Dhritarashtra's son yield no sounds, while those of the Pandavas yield sounds without being struck.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माधव! देवतॆगळु मांस मत्तु रक्तगळ मळॆयन्नु सुरिसुत्तिद्दारॆ. आगसदल्लि प्राकार, परिख मत्तु वप्र चारुतोरणगळिंद सज्जितवाद गंधर्वनगरियु काणुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मांसशोणितवर्षं च वृष्टं देवेन माधव।  
@@ -586,6 +691,11 @@ The drums in the army of Dhritarashtra's son yield no sounds, while those of the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यनन्नु कप्पुबण्णद कॊप्परिगॆयु आवरिसिदंतिदॆ. उदय मत्तु अस्त संध्यॆगळु महाभयवन्नु तिळिसुत्तिवॆ. नरिगळु घोरवागि गोळिडुत्तिवॆ. इवु पराभवद लक्षणगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -647,6 +757,11 @@ The wells in the midst of Duryodhana's encampment send forth loud roars like tho
 The gods are showering flesh and blood, O Madhava, on Duryodhana's soldiers. Vapoury edifices of great effulgence with high walls, deep trenches, and handsome porches, are suddenly appearing in the skies (over the Kuru encampment). A black circle surrounding the solar disc appears to the view. Both twilights at sunrise and sunset indicate great terrors. The jackals yell hideously. All this is an indication of defeat. Diverse birds, each having but one wing, one eye, and one leg, utter terrible cries. All this, O slayer of Madhu, indicates defeat. Fierce birds with black wings and red legs hover over the Kuru encampment at nightfall. All this is an indication of defeat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सायंकाल कप्पु कॊरळिन कॆंपुकालिन भयानक पक्षिगळु सेनॆय ऎदुरुमुखवागि हारुत्तिवॆ. इदु पराभवद लक्षण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णग्रीवाश्च शकुना रक्तपादा भयानकाः।  
@@ -670,6 +785,11 @@ The gods are showering flesh and blood, O Madhava, on Duryodhana's soldiers. Vap
 <details><summary>Ganguli</summary>
 
 The soldiers of Duryodhana betray hatred for Brahmanas first, and then for their preceptors, and then for all their affectionate servants.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! मॊदलु ब्राह्मणरन्नु, गुरुगळन्नु, नंतर भक्तियुळ्ळ सेवकरन्नु द्वेषिसुत्तिद्दारॆ. इदु पराभवद लक्षण.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -698,6 +818,11 @@ The soldiers of Duryodhana betray hatred for Brahmanas first, and then for their
 The, eastern horizon of (Duryodhana's encampment) appeareth red; the southern of the hue of weapons; and western, O slayer of Madhu, of an earthy hue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! पूर्व दिक्कु कॆंपागिदॆ. दक्षिणवु शस्त्रवर्णद्दागिदॆ. पश्चिमवु मण्णिन बण्णवन्नु तळॆदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वा दिग् लोहिताकारा शस्त्रवर्णा च दक्षिणा।  
@@ -724,6 +849,11 @@ The, eastern horizon of (Duryodhana's encampment) appeareth red; the southern of
 All the quarters around Duryodhana's encampment seem, O Madhava, to be ablaze. In the appearance of all these portents, great is the danger that is indicated.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माधव! धार्तराष्ट्रन ऎल्ल दिक्कुगळु हत्ति उरियुवंतिवॆ. ई उत्पात लक्षणगळु महाभयवन्नु सूचिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रदीप्ताश्च दिशः सर्वा धार्तराष्ट्रस्य माधव।  
@@ -747,6 +877,11 @@ All the quarters around Duryodhana's encampment seem, O Madhava, to be ablaze. I
 <details><summary>Ganguli</summary>
 
 'I have in a vision, O Achyuta, beheld Yudhishthira ascending with his brothers a palace supported by a thousand columns.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अच्युत! सहोदररॊंदिगॆ युधिष्ठिरनु साविर मॆट्टिलुगळिरुव अरमनॆयन्नु एरुत्तिरुवुदन्नु नानु स्वप्नद कॊनॆयल्लि कंडिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -779,6 +914,11 @@ All the quarters around Duryodhana's encampment seem, O Madhava, to be ablaze. I
 All of them appeared with white head-gears and in white robes. And all of them appeared to me to be seated on white seats.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू बिळीबण्णद मुंडासु, बिळी वस्त्रवन्नु धरिसिद्दरु मत्तु ऎल्लरू शुभ्र आसनगळल्लि कुळितुकॊळ्ळुवुदन्नु नोडिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वेतोष्णीषाश्च दृश्यन्ते सर्वे वै शुक्लवाससः।  
@@ -802,6 +942,11 @@ All of them appeared with white head-gears and in white robes. And all of them a
 <details><summary>Ganguli</summary>
 
 In the midst of the same vision, thou, O Janardana, wast beheld by me to be employed in enveloping the blood-dyed earth with weapons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! जनार्दन! अदे स्वप्नद कॊनॆयल्लि नीनु रक्तदिंद तोय्द आयुधगळन्नु नॆलदल्लि मुच्चिडुत्तिद्दुदन्नु नोडिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -834,6 +979,11 @@ In the midst of the same vision, thou, O Janardana, wast beheld by me to be empl
 Yudhishthira at the same time, of immeasurable energy, ascending upon a heap of bones, was gladly eating buttered payasa of a golden cup.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमितौजस युधिष्ठिरनु अस्थिगळ गुड्डॆयन्नेरि संतोषदिंद सुवर्णपात्रॆयल्लि घृतपायसवन्नु तिन्नुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्थिसंचयमारूढश्चामितौजा युधिष्ठिरः ।  
@@ -864,6 +1014,11 @@ Yudhishthira at the same time, of immeasurable energy, ascending upon a heap of 
 I further beheld Yudhishthira to be employed in swallowing the earth handed over to him by thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु नीडिद वसुंधरॆयन्नु युधिष्ठिरनु नुंगुत्तिरुवुदन्नु नोडिदॆनु. इदरिंद अवनु वसुंधरॆयन्नु भोगिसुत्तानॆ ऎन्नुवुदु व्यक्तवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरो मया दृष्टो ग्रसमानो वसुन्धराम्।  
@@ -887,6 +1042,11 @@ I further beheld Yudhishthira to be employed in swallowing the earth handed over
 <details><summary>Ganguli</summary>
 
 This indicates that he will verily rule the earth I beheld that tiger among men, Vrikodara, of fierce deeds, standing on the summit, mace in hand, and as if devouring this earth. This plainly indicates that he will slay all of us in fierce battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎत्तर पर्वतवन्नु एरि भीमकर्मि, गदापाणि, नरव्याघ्र, वृकोदरनु ई भूमियन्नु वीक्षिसुत्तिरुवंतिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -914,6 +1074,11 @@ This indicates that he will verily rule the earth I beheld that tiger among men,
 It is known to me, O lord of the senses, that victory is there where righteousness is.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु महारणदल्लि नम्मॆल्लरन्नू संहरिसुत्तानॆ ऎन्नुवुदु चॆन्नागि व्यक्तवागिदॆ. हृषीकेश! धर्मवु ऎल्लिरुवुदो अल्लि जयवॆंदु ननगॆ तिळिदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षपयिष्यति नः सर्वान् स सुव्यक्तं महारणे।  
@@ -937,6 +1102,11 @@ It is known to me, O lord of the senses, that victory is there where righteousne
 <details><summary>Ganguli</summary>
 
 I saw also Dhananjaya, the wielder of Gandiva, seated on the back of a white elephant, with thee, O lord of the senses, and blazing forth with great beauty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हृषीकेश! कृष्ण! बिळिय गजवन्नेरिद आ गांडीवि धनंजयनु निन्न जॊतॆगूडि, परमश्रीयिंद बॆळगुत्ता, नम्मॆल्लरन्नू –समरदल्लि दुर्योधननन्नु बॆंबलिसि बरुव पार्थिवरन्नु- वधिसुत्तानॆ ऎन्नुवुदरल्लि ननगॆ संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -991,6 +1161,13 @@ I have no doubt, O Krishna, that ye will slay in battle all the kings headed by 
 I saw Nakula and Sahadeva and that mighty car-warrior Satyaki, adorned with white bracelets, white cuirasses, white garlands, and white robes. This tiger among men were seated upon excellent vehicles borne on the shoulders of men. And I saw that umbrellas were held over the heads of all the three.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नकुल-सहदेवरु मत्तु महारथि सात्यकियरु शुद्ध केयूर, हार, मत्तु शुक्ल माल्यांबरगळन्नु धरिसिद्दरु.
+
+आ नरव्याघ्ररु उत्तम नरवाहनगळन्नेरिद्दरु. आ मूवरू महामात्रर मेलॆ बिळिगॊडॆगळन्नु हिडियलागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलः सहदेवश्च सात्यकिश्च महारथः।  
@@ -1025,6 +1202,13 @@ I saw Nakula and Sahadeva and that mighty car-warrior Satyaki, adorned with whit
 Amongst the soldiers of Dhritarashtra's son, these three, O Janardana, were beheld by me decked with white head-gears. Know, O Kesava, that those three were Aswatthaman, Kripa, and Kritavarman of Satwata's race. All other kings, O Madhava, were seen by me to have blood-red head-ears.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! धार्तराष्ट्रन सेनॆयल्लि ई मूवरु मात्र बिळिय मुंडासन्नु धरिसिरुवुदु कंडितु. केशव! अवरु यारॆंदु तिळिदुको.
+
+अश्वत्थाम, कृप मत्तु सात्वत कृतवर्म! माधव! इतर ऎल्ल पार्थिवरू कॆंपु मुंडासगळन्नु धरिसि कंडुबंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वेतोष्णीषाश्च दृश्यन्ते त्रय एते जनार्दन।  
@@ -1054,6 +1238,11 @@ Amongst the soldiers of Dhritarashtra's son, these three, O Janardana, were behe
 I saw also, O thou of mighty arms, that those mighty car-warriors Bhishma and Drona, ascending on a vehicle drawn by camels, and by myself, and Dhritarashtra's son, proceeded, O lord, to the quarter, O Janardana, ruled by Agastya. This indicates that we shall soon have to proceed to Yama's abode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! महाबाहो! विभो! भीष्म-द्रोणरु, नानु मत्तु धार्तराष्ट्र इवरु ऒंटॆगळन्नु कट्टिद वाहनगळन्नेरि अगस्त्यन दिक्किनॆडॆगॆ होगुत्तिद्दॆवु. जनार्दन! स्वल्पवे समयदल्लि नावु यमसादनवन्नु सेरुववरिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उष्ट्रप्रयुक्तमारूढौ भीष्मद्रोणौ महारथौ ।  
@@ -1081,6 +1270,11 @@ I saw also, O thou of mighty arms, that those mighty car-warriors Bhishma and Dr
 I have no doubt that myself and the other kings, indeed, the entire assemblage of Kshatriyas shall have to enter into the Gandiva fire.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु मत्तु आ क्षत्रमंडलदल्लिरुव अन्य राजरु गांडीवाग्नियन्नु प्रवेशिसुत्तेवॆ ऎन्नुवुदरल्लि ननगॆ संशयविल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं चान्ये च राजानो यच्च तत् क्षत्रमण्डलम्।  
@@ -1105,6 +1299,11 @@ I have no doubt that myself and the other kings, indeed, the entire assemblage o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णनु हेळिदनु: “कर्ण! नन्न मातुगळु निन्न हृदयवन्नु मुट्टुवुदिल्लवादरॆ इंदु ई वसुंधरॆय विनाशवु बंदॊदगिदॆ ऎंदर्थ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1143,6 +1342,11 @@ _श्रीकृष्ण बोले—_ कर्ण! निश्चय �
 "Krishna said, 'Indeed, the destruction of the earth is at hand when my words, O Karna, do not become acceptable to thy heart. O sire, when the destruction of all creatures approacheth, wrong assuming the semblance of right leaveth not the heart.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! सर्वभूतगळ विनाशवु उपस्थितवागिरुवाग अन्यायवु न्यायवागि काणुवुदु हृदयवन्नु बिट्टु होगुवुदिल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषां तात भूतानां विनाशे प्रत्युपस्थिते।  
@@ -1173,6 +1377,11 @@ _श्रीकृष्ण बोले—_ कर्ण! निश्चय �
 "Karna said, 'If, O Krishna, we come out of this great battle that will be so destructive of heroic Kshatriyas, with life, then, O thou of mighty arms may we meet here again.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “महाबाहो! कृष्ण! ई वीरक्षयविनाशदिंद उत्तीर्णरागि महारणदिंद जीवंतरागि उळिदु बंदरॆ पुनः नावु भेटियागोण!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि त्वां कृष्ण पश्याम जीवन्तोऽस्मान्महारणात्।  
@@ -1192,6 +1401,11 @@ _कर्ण बोला—_ महाबाहु श्रीकृष्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा कृष्ण! अनघ! खंडितवागियू स्वर्गदल्लि नम्म मिलनवागुत्तदॆ. अल्लिये नम्मिब्बर पुनर्मिलनवागुवुदु ऎंदु ननगन्निसुत्तिदॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1225,6 +1439,11 @@ Otherwise, O Krishna, we shall certainly meet in heaven. O sinless one, it seeme
 "Sanjaya said, 'Having spoken these words, Karna closely pressed Madhava to his bosom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “हीगॆ हेळि कर्णनु माधवनन्नु बिगियागि अप्पिकॊंडनु. केशवनिंद बीळ्कॊंडु रथदिंद कॆळक्किळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा माधवं कर्णः परिष्वज्य च पीडितम्।  
@@ -1249,6 +1468,11 @@ _संजय कहते हैं—_ ऐसा कहकर कर्ण भ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बंगारदिंद विभूषितवाद तन्न रथदल्लि कुळितु दीनमानसनागि राधेयनु नम्मॊंदिगॆ हिंदिरुगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1275,6 +1499,11 @@ _संजय कहते हैं—_ ऐसा कहकर कर्ण भ
 Dismissed by Kesava, he then descended from the car. And riding on his own car decked with gold, Radha's son greatly dejected, came back with us!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर सात्यकियॊंदिगॆ केशवनु “होगु! होगु!” ऎंदु पुनः पुनः सारथिगॆ हेळुत्ता शीघ्रवागि प्रयाणिसिदनु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शीघ्रतरं प्रायात् केशवः सहसात्यकिः।  
@@ -1284,6 +1513,11 @@ Dismissed by Kesava, he then descended from the car. And riding on his own car d
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर सात्यकिसहित श्रीकृष्ण सारथिसे बार-बार ‘चलो-चलो’ ऐसा कहते हुए अत्यन्त तीव्र गतिसे उपप्लव्य नगरकी ओर चल दिये॥५२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि कर्णविवाद पर्वदल्लि कृष्णकर्णसंवाददल्लि नूरानल्वत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

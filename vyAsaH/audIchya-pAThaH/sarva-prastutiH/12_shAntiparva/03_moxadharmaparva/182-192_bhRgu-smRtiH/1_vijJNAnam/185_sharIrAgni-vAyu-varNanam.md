@@ -19,6 +19,11 @@ title_full = "185 शरीरके भीतर जठरानल तथा �
 
 Bharadvāja asked: 
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शरीरदल्लिरुव जठरानल मत्तु प्राण-अपानादि वायुगळ वर्णनॆ (1-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -41,6 +46,13 @@ Bharadvāja asked:
 "Bharadwaja said, 'How does bodily fire or heat, entering the body, reside there? How also does the wind, obtaining space for itself, cause the body to move and exert itself?'
 
 "Bhrigu said, 'I shall, O regenerate one, speak to thee of the course in which the wind moves, and how, O sinless one, that mighty element causes the bodies of living creatures to move and exert themselves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरद्वाजनु हेळिदनु: “शरीरदल्लिरुव अग्नियु पृथ्वीधातुवन्नाश्रयिसि हेगिरुत्तदॆ? वायुवू कूड पृथ्वीधातुवन्नाश्रयिसि अवकाश विशेषदिंद हेगॆ शरीरवन्नु चलनाशीलवन्नागि माडुत्तदॆ?” [^bmr_12_178_178_1]
+
+[^bmr_12_178_178_1]: प्रभो (गीता प्रॆस्/भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -85,6 +97,11 @@ Bhṛgu said:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुवु हेळिदनु: “अनघ! ब्रह्मन्! वायुविन गति मत्तु प्राणिगळ देहगळल्लिरुव बलशाली वायुवु हेगॆ देहगळन्नु चलिसुवंतॆ माडुत्तानॆ ऎन्नुवुदन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वायोर्गतिमहं ब्रह्मन् कथयिष्यामि तेऽनघ।  
@@ -120,6 +137,13 @@ I shall, O sage, speak to you of the path by which  the gaseous element moves, a
 <details><summary>Ganguli</summary>
 
 Heat resides within the head (brain) and protects the body (from perishing). The wind or breath called Prana, residing within the head and the heat that is there, cause all kinds of exertion. That Prana is the living creature, the universal soul, the eternal Being, and the Mind, Intellect, and Consciousness of all living creatures, as also all the objects of the senses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अग्नियु नॆत्तियल्लिरुव सहस्रारवन्नाश्रयिसि शरीरवन्नु परिपालिसुत्तदॆ. नॆत्तियल्लिरुव प्राण-अग्नि इवॆरडू शरीरवु चलिसुवंतॆ माडुत्तवॆ. [^bmr_12_178_178_2]
+
+[^bmr_12_178_178_2]: मूर्धानमात्मा (गीता प्रॆस्/भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -161,6 +185,11 @@ The metabolic activity, Prāṇa, residing within the head, along with the heat,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ प्राणसंयुक्त अग्निये सर्वभूतात्मनु. अवने सनातन पुरुषनु. अवने मनस्सु, बुद्धि, अहंकार, पंचभूतगळु मत्तु विषयगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स जन्तुः सर्वभूतात्मा पुरुषः स सनातनः।  
@@ -196,6 +225,11 @@ That is mark of life, the core of all life forms also known as the eternal puru�
 <details><summary>Ganguli</summary>
 
 Thus the living creature is, in every respect, caused by Prana to move about and exert. Them in consequence of the other breath called Samana, every one of the senses is made to act as it does.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अग्नियिंद युक्तवाद प्राणदिंद शरीरदॊळगिन समस्त विभागगळू मत्तु इंद्रियादि ऎल्ल बाह्य अंगगळू चलिसुत्तवॆ. अनंतर प्राणवु समानवागि परिवर्तनॆगॊंडु तन्न गतियन्नाश्रयिसि शरीरद संचालकवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -235,6 +269,13 @@ Thus the organism is, in every respect, controlled by the metabolic activities. 
 The breath called Apana, having recourse to the heat that is in the urethra and the abdominal intestines, moves, engaged in carrying out urine and faeces.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अपान वायुवु जठरानल, मूत्राशय मत्तु गुदगळन्नाश्रयिसि मल-मूत्रगळन्नु विसर्जिसुत्ता मेलिंद कॆळगॆ चलिसुत्तिरुत्तदॆ. [^bmr_12_178_178_3]
+
+[^bmr_12_178_178_3]: कबस्तिमूलं (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बस्तिमूलं गुदं चैव पावकं समुपाश्रितः।  
@@ -270,6 +311,11 @@ The metabolic process Apāna, depending on the metabolic energy that is in the u
 <details><summary>Ganguli</summary>
 
 That single breath which operates in these three, is called Udana by those that are conversant with science.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रयत्न, कर्म मत्तु बल ई मूरररल्लियू प्रवृत्तवागिरुव आ ऒंदु वायुवन्नु अध्यात्मविदुष जनरु उदान ऎंदु करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -309,6 +355,11 @@ That unifying metabolic process, which operates in these three, is called Udāna
 That breath which operates, residing in all the joints of men's bodies, is called Vyana. There is heat in the bodies of living creatures which is circulated all over the system by the breath Samana. Residing thus in the body, that breath operates upon the different kinds of watery and other elementary substances and all bad humours. That heat, residing between Apana and Prana, in the region of the navel, operates, with the aid of those two breaths, in digesting all food that is taken by a living creature. There is a duct beginning from the mouth down to the anal canal. Its extremity is called the anus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शरीरद संधिगळन्नू सेरि ऎल्लकडॆ व्याप्तवागिरुव वायुवन्नु व्यान ऎंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संधिष्वपि च सर्वेषु संनिविष्टस्तथानिलः।  
@@ -335,6 +386,11 @@ That metabolic process, which operates, residing in all the joints and nerves of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शरीरद समस्त धातुगळल्लि व्याप्तवागिरुव अग्नियन्नु समान वायुवु संचालितगॊळिसुत्तदॆ. आ समानवायुवे शरीरदल्लिरुव रसगळु, इंद्रियगळु मत्तु कफ इत्यादि दोषगळन्नु संचलिसुत्ता संपूर्णशरीरदल्लि स्थितवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -371,6 +427,11 @@ The metabolic energy in the bodies of organisms is circulated all over by Samān
 <details><summary>Ganguli</summary>
 
 From this main duct numerous subsidiary ones branch out in the bodies of all living creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अपान मत्तु प्राण वायुगळ मध्यॆ नाभिभागदल्लि प्राण मत्तु अपानवायुगळ आश्रयवन्नु पडॆदु स्थितवागिरुव जठराग्नियु तिंद अन्नवन्नु चॆन्नागि पचनमाडुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -411,6 +472,11 @@ with the aid of those two processes, causes digestion.
 In consequence of the rush of the several breaths named above (through these ducts), those breaths mingle together.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बायियिंद पायुविनवरॆगिरुव ई प्राणप्रवहिसुव मार्गद तुदिगे गुदवॆंब हॆसरिदॆ. अदे महामार्गदिंद देहधारिगळ अन्य ऎल्ल सण्ण सण्ण मार्गगळू प्रकटवागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आस्यं हि पायुपर्यन्तमन्ते स्याद् गुदसंज्ञितम्।  
@@ -446,6 +512,11 @@ There is a tube from the mouth down to the anus, with the colon at its extremity
 <details><summary>Ganguli</summary>
 
 The heat (that dwells in Prana) is called Ushman. It is this heat that causes digestion in all creatures possessed of bodies. The breath called Prana, the bearer of a current of heat, descends (from the head) downwards to the extremity of the anal canal and thence is sent upwards once more.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ मार्गगळ मूलक ऎल्ल अंगांगगळल्लि प्राणद प्रसारवु आगुवुदरिंद जठराग्नियू कूड प्राणदॊडनॆ ऎल्ल अंगांगगळल्लि प्रसारवागुत्तिरुत्तदॆ. शरीरदल्लिरुव उष्णतॆयु शरीरिगळु तिन्नुव अन्नवन्नु जीर्णिसुव जठराग्निय ताप ऎंदु तिळिदुकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -492,6 +563,11 @@ One such is the metabolic process called Uṣmān, the energy that causes digest
 Coming back to its seat in the head, it once more sends down the heat it bears. Below the navel is the region of digested matter. Above it is that for the food which is taken.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्निय वेगदिंद प्रवहिसुव प्राणवायुवु गुदद अंत्यदल्लि प्रतिहतवागुत्तदॆ. पुनः प्राणवायुवु मेलक्कॆ प्रवहिसि अग्नियन्नु मेलक्कॆत्तुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निवेगवहः प्राणो गुदान्ते प्रतिहन्यते।  
@@ -535,6 +611,11 @@ The metabolic process bearing the swift energy, descends to the extremity of the
 In the navel are all the forces of life that sustain the body. Urged by the ten kinds of breaths having Prana for their first, the ducts (already mentioned), branching out from the heart, convey the liquid juices that food yields, upwards, downwards, and in transverse directions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नाभिय कॆळभागवु तिंद आहारवु जीर्णवागुव स्थळ. इदक्कॆ पक्वाशयवॆंदु हॆसरु. नाभिय मेल्भागवु तिंद आहारवु संग्रहवागुव स्थळ. इदक्कॆ आमाशयवॆंदु हॆसरु. नाभिमध्यदल्लि शरीरद सर्वप्राणगळू इवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पक्वाशयस्त्वधो नाभ्यामूर्ध्वमामाशयः स्थितः ।  
@@ -566,6 +647,15 @@ Below the navel is the region of digested matter. Above it is that for the food 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हृदयदिंद हॊरटु मेलक्कू, कॆळगू, मत्तु पार्श्वगळिगू होगुव नाडिगळु दशप्राणवायुगळिंद[^bmr_12_178_178_5] प्रचोदितगॊंडु अन्नरसवन्नु शरीराद्यंत ऒय्युत्तवॆ. [^bmr_12_178_178_4]
+
+[^bmr_12_178_178_5]: प्राण, अपान, समान, व्यान, उदान, नाग, कूर्म, कृकर, देवदत्त मत्तु धनंजय इवे दशप्राणवायुगळु. इवुगळल्लि कॊनॆय ऐदु पंच उपवायुगळु (भारत दर्शन).
+
+[^bmr_12_178_178_4]: प्रस्थिता (गीता प्रॆस्/भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -610,6 +700,11 @@ Impelled by the ten metabolic process, the [ducts], branching out from the heart
 <details><summary>Ganguli</summary>
 
 The main duct leading from the mouth to the anus is the path by which yogins, vanquishers of fatigue, of perfect equanimity in joy and sorrow, and possessed of great patience, succeed in attaining to Brahma by holding the soul within the brain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मुखदिंद गुददवरॆगिन वायुप्रवाहमार्गवे योगिगळ मार्गवू आगिदॆ. ई मार्गद मूलकवे क्लेषगळन्नु जयिसिद सर्वसमभावदिंदिरुव धीर योगिगळु सुषुम्नानाडिय मूलक आत्मनन्नु सहस्रारदल्लि निल्लिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -663,6 +758,11 @@ Even thus is heat panted in the breaths called Prana and Apana and others, of al
 [^g12_12_185_2_n4]: In works on yoga it is laid down that the main duct should be brought under the control of the will. The soul may then, by an act of volition, be withdrawn from the whole physical system into the convolutions of the brain in the head. The brain, in the language of yogins, is a lot us of a thousand leaves. If the soul be withdrawn into it, the living creature will then be liberated from the necessity of food and sleep, etc., and will live on from age to age, absorbed in contemplation of divinity and in perfect beatitude.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ प्राणापानगळे मॊदलाद सर्ववायुगळल्लियू समावेशगॊंडिरुव जठराग्नियु अग्निकुंडदल्लिरुव अग्नियंतॆ शरीरदल्लि प्रज्वलिसुत्तिरुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सर्वेषु विहितः प्राणापानेषु देहिनाम्।  
@@ -677,6 +777,11 @@ Even thus is heat panted in the breaths called Prana and Apana and others, of al
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
 Thus dispersed are the Prāṇa, Apāna and others in bodies of organisms. There in the metabolic heat is always burning, like a fire placed in a vessel. 
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि भृगुभरद्वाजसंवाद ऎन्नुव नूराऎप्पत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

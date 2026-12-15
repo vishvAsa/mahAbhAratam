@@ -15,6 +15,11 @@ title_full = "176 भीमसनेकी युधिष्ठिरसे ब
 
 भीमसेनकी युधिष्ठिरसे बातचीत और पाण्डवोंका गन्धमादनसे प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वनवासद हत्तु वर्षगळु तुंबलु भीमनु युधिष्ठिरनिगॆ युद्धद विषयवागि मातनाडुवुदु (1-16). युधिष्ठिरनु गंधमादन पर्वतदिंद इळियुवुदु (17-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -37,6 +42,11 @@ title_full = "176 भीमसनेकी युधिष्ठिरसे ब
 Janamejaya said, "When that prime among heroes, having been accomplished in arms, had returned from the abode of the slayer of Vritra, what did Pritha's sons do in company with the warlike Dhananjaya?"
 
 Vaisampayana said, "In company with that hero equal unto Indra, Arjuna--that foremost of men, sported in the pleasure-gardens of the lord of treasures (situated) in those woods on that romantic and excellent mountain. And surveying those peerless and various pleasure-grounds filled with diverse trees, that chief of men, Kiriti, ever intent upon arms, ranged at large, bow in hand. And having through the grace of king Vaisravana obtained a residence, those sons of a sovereign cared not for the prosperity of men. And, O king, that period of their (lives) passed peacefully. And having Partha in their company, they spent four years there even like a single night.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “कृतार्थनाद आ रथिगळल्लि प्रधाननु वृत्रहंतुविन भवनदिंद हिंदिरुगिद नंतर शूर धनंजयनॊंदिगॆ सेरि आ पार्थरु एनु माडिदरु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ _जनमेजयने पूछा—_ भगवन्! रथियों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अदे वनदल्लि आ नरेंद्ररु इंद्रसमाननाद अर्जुननॊंदिगॆ सुरम्यवाद धनेश्वरन शैलप्रवरदमेलॆ क्रीडानुगतरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वनेषु तेष्वेव तु ते नरेन्द्राः  
@@ -105,6 +120,11 @@ _वैशम्पायनजी बोले—_ राजन्! वे न�
 <details><summary>Ganguli</summary>
 
 And as the Pandavas lived in the wood, (these four years) and the former six, numbering ten, passed smoothly with them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ अप्रतिम कट्टडगळन्नु मत्तु नाना द्रुमगळिंद कूडिद्द क्रीडाप्रदेशवन्नु नोडि सततवू तन्न अस्त्रगळल्लिये मग्ननाद, आ किरीटि धन्वि नरेंद्रनु तुंबा तिरुगाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -142,6 +162,11 @@ And as the Pandavas lived in the wood, (these four years) and the former six, nu
 "Then having seated themselves before the king, the vehement son of the Wind-god, with Jishnu and the heroic twins, like unto the lord of the celestials, earnestly addressed the king in these beneficial and pleasant words.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! राज वैश्रवणन कृपॆयिंद वासस्थळवन्नु पडॆद आ नरदेवपुत्ररु प्राणिगळु बयसुव सुखवन्नु बयसदे अवरु कळॆद समयवु शुभवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवाप्य वासं नरदेवपुत्राः  
@@ -170,6 +195,11 @@ And as the Pandavas lived in the wood, (these four years) and the former six, nu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थनन्नु सेरिद अवरु नाल्कु वर्षगळन्नु कळॆदरु मत्तु अल्लि कळॆद वर्षगळु ऒंदे रात्रियंतॆ कळॆदुहोयितु. हिंदिन आरु वर्षगळन्नू सेरि पांडवरु मंगळकर वनगळल्लि हत्तु वर्षगळु वासिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +236,11 @@ And as the Pandavas lived in the wood, (these four years) and the former six, nu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जिष्णु, सुरराजनंतिद्द वीर यमळरु एकांतदल्लि राजनॊंदिगॆ कुळितुकॊंड नंतर तरस्वी वायुसुतनु हितवू प्रियवू आद ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीद् वायुसुतस्तरस्वी  
@@ -233,6 +268,11 @@ And as the Pandavas lived in the wood, (these four years) and the former six, nu
 <details><summary>Ganguli</summary>
 
 'It is only to render thy promise effectual and to advance thy interests, that, O king of the Kurus, forsaking the forest, we do not go to slay Suyodhana together with all his followers. Although deserving of happiness, yet have we been deprived of happiness. And this is the eleventh year that (in this state) we have been living (in the forest). And hereafter, deluding that one of evil mind and character, shall we easily live out the period of non-discovery. And at thy mandate, O monarch, free from apprehension, we have been ranging the woods, having relinquished our honour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कुरुराज! निन्न प्रतिज्ञॆयन्नु सत्यवागिसलु मत्तु निनगॆ प्रियवादुदन्नु माडलु वनक्कू निन्नन्नु अनुसरिसि बंदॆवु मत्तु सुयोधनन्नु अवन अनुचररॊंदिगॆ संहरिसलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -264,6 +304,11 @@ And as the Pandavas lived in the wood, (these four years) and the former six, nu
 Having been tempted by our residence in the vicinity, they (our enemies) will not believe that we have removed to a distant realm. And after having lived there undiscovered for a year, and having wreaked our revenge on that wicked wight, Suyodhana, with his followers, we shall easily root out that meanest of men, slaying him and regaining our kingdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदु नम्म वनवासद हन्नॊंदनॆय वर्ष! सुयोधननु नम्मदागिद्द उत्तम सुखवन्नु कसिदुकॊंडिद्दानॆ. अत्यंत कीळु बुद्धि मत्तु नडतॆय अवनन्नु वंचिसि अज्ञातवासवन्नु सुखवागि कळॆयोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकादशं वर्षमिदं वसामः  
@@ -287,6 +332,11 @@ Having been tempted by our residence in the vicinity, they (our enemies) will no
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! निन्न आज्ञॆयंतॆ नम्म गौरववन्नु तॊरॆदु निर्विशंकरागि वनगळल्लि संचरिसुत्तिद्देवॆ. समीपदल्लिये वासिसुत्तिद्दुदरिंद नावु बेरॆ देशक्कॆ होदरॆ अवरिगॆ गॊत्तागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -329,6 +379,13 @@ Having been tempted by our residence in the vicinity, they (our enemies) will no
 <details><summary>Ganguli</summary>
 
 Therefore, O Dharmaraja, do thou descend unto the earth. For, O king, if we dwell in this region like unto heaven itself, we shall forget our sorrows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरेंद्र! गूढवागि वासिसि आ ऒंदु वर्षवन्नु कळॆदनंतर आ नराधमनन्नु सुलभवागि सोलिसबहुदु. आ अधम पुरुषन वैरद मरवन्नु फल पुष्पगळॊंदिगॆ कीळबहुदु.
+
+धर्मराज! अनुचररिंद आवृतनाद सुयोधनन नंतर नीनु ई भूमियन्नु आळु. नरदेव! स्वर्गोपम ई शैलदल्लि तिरुगाडबहुदु. शोकवन्नु तॊलगिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -375,6 +432,13 @@ Therefore, O Dharmaraja, do thou descend unto the earth. For, O king, if we dwel
 In that case, O Bharata, thy fame like, unto a fragrant flower shall vanish from the mobile and the immobile worlds. By gaining that kingdom of the Kuru chiefs, thou wilt be able to attain (great glory), and to perform various sacrifices. This that thou art receiving from Kuvera, thou wilt, O foremost of men, be able to attain any time. Now, O Bharata, turn thy mind towards the punishment and destruction of foes that committed wrongs. O king, the wielder of the thunderbolt himself is incapable of standing thy prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! पुण्यद सुवासुनॆयिंदॊडगूडिद निन्न कीर्तियु लोकगळल्लि, चराचरगळल्लि नाशवागुवुदिल्ल. कुरुपुंगवर राज्यवन्नु पडॆदु महाकार्यगळन्नू माडबहुदु.
+
+नरेंद्र! कुबेरनिंद ईग नीनु पडॆदुदॆल्लवन्नू सततवागि पडॆयबहुदु. भारत! द्वेषिगळन्नु वधिसुव, निनगॆ कॆट्टद्दन्नु माडिदवरन्नु निग्रहिसुव मनस्सुमाडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीर्तिस्तु ते भारत पुण्यगन्धा  
@@ -419,6 +483,13 @@ In that case, O Bharata, thy fame like, unto a fragrant flower shall vanish from
 <details><summary>Ganguli</summary>
 
 And intent upon thy welfare, he, having Suparna for his mark (Krishna), and also the grandson of Sini (Satyaki) never experience pain, even when engaged in encounter with the gods, O Dharmaraja. And Arjuna is peerless in strength, and so am I too, O best of kings. And as Krishna together with the Yadavas is intent upon thy welfare, so am I also, O foremost of monarchs, and the heroic twins accomplished in war. And encountering the enemy, we, having for our main object the attainment by thee of wealth and prosperity, will destroy them.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मराज! राजन्! साक्षाद् वज्रपाणिये निन्नन्नु भेटिमाडिदरॆ निन्न ई उग्र तेजस्सन्नु सहिसलार. देवतॆगळॆल्लरू ऒट्टागि बंदरू नीनु एनु माडबेकॆंदु बयसिद्दीयो अदक्कॆ तडॆयॊड्डलाररु.
+
+शिनिप्रवीर कृष्णनु हेगॆ बलदल्लि तन्न समानरन्नु काणुवुदिल्लवो हागॆ सुपर्णकेतु मत्तु शिनि इवरीर्वरू ऎंदू दुःखवन्नु हॊंदुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -470,6 +541,11 @@ And intent upon thy welfare, he, having Suparna for his mark (Krishna), and also
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नरदेववर्य! कृष्ण मत्तु यादवरु ऒट्टिगॆ हेगो हागॆ ई वीर यमळरू कूड निन्न अर्थ मत्तु सिद्धिगळिगागि होराडुत्तारॆ. निन्न गुरियन्नु तलुपलु होराडबेकॆंदादरॆ नावॆल्लरू सेरि होराडुत्तेवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वदर्थयोगप्रभवप्रधानाः  
@@ -520,6 +596,13 @@ And intent upon thy welfare, he, having Suparna for his mark (Krishna), and also
 Vaisampayana continued, "Then having learnt that intention of theirs, the magnanimous and excellent son of Dharma, versed in religion and profit, and of immeasurable prowess, went round Vaisravana's abode. And Yudhishthira the just, after bidding adieu unto the palaces, the rivers, the lakes, and all the Rakshasas, looked towards the way by which (he) had come (there).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अवर अभिप्रायगळन्नु तिळिद महात्म, धर्मसुत, हिरिय, धर्मार्थविदु, उत्तमौजसनु वैश्रवणन पीठक्कॆ प्रदक्षिणॆमाडिदनु.
+
+तानु बंदिरुव दारियन्नु नोडुत्ता पुनः गिरियकडॆ नोडुत्ता धर्मराजनु मनॆगळु, नदिगळु, सरोवरगळु मत्तु सर्व राक्षसरिगॆ विदायवन्नु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तदाज्ञाय मतं महात्मा  
@@ -558,6 +641,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“शैलेंद्र! सुहृदयरॊंदिगॆ कार्यगळन्नॆल्ल मुगिसि, शत्रुगळन्नु जयिसि राज्यवन्नु हिंदॆ पडॆदु धृतात्मनागि निन्न मेलॆ तपस्सु माडलु बरुत्तेनॆ” ऎंदु मनस्सु माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समाप्तकर्मा सहितः सुहृद्भि-  
@@ -590,6 +678,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And then looking at the mountain also, the high-souled and pure-minded one besought that best of mountains, saying, 'O foremost of mountains, may I together with my friends, after having finished my task, and slain my foes, and regained my kingdom, see thee again, carrying on austerities with subdued soul.' And this also he determined on. And in company with his younger brothers and the Brahmanas, the lord of the Kurus proceeded even along that very road. And Ghatotkacha with his followers began to carry them over the mountain cascades.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्व अनुजरु मत्तु द्विजरिंद सुत्तुवरॆयल्पट्ट आ कुरुगळ नायकनन्नु अवन गुंपिनल्लिद्दवरॆल्लरन्नू सेरिसि पुनः घटोत्कचनु पर्वत कंदरगळिंद कॆळगिळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -627,6 +720,11 @@ And then looking at the mountain also, the high-souled and pure-minded one besou
 And as they started, the great sage Lomasa, advising them even as a father doth his son, with a cheerful heart, went unto the sacred abode of the dwellers of heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु हॊरडुवाग प्रीतिमनस्क महर्षि लोमशनु तंदॆयु पुत्ररिगॆ हेगो हागॆ उपदेशिसि संतोषगॊंडु दिवौकसर पुण्यतम निवासक्कॆ तॆरळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् प्रस्थितान् प्रीतमना महर्षिः  
@@ -656,6 +754,11 @@ And as they started, the great sage Lomasa, advising them even as a father doth 
 Then advised also by Arshtishena, those first of men, the Parthas, went alone beholding romantic tirthas and hermitages, and other mighty lakes."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिंद मत्तु अर्ष्टिषेणनिंद उपदेशवन्नु पडॆदु आ नरव्याघ्र पार्थरु रम्य तीर्थगळन्नू, तपोवनगळन्नू, मत्तु अन्य महा सरोवरगळिगू भीटि कॊडुत्ता तम्म प्रयाणवन्नु मुंदुवरिसिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनार्ष्टिषेणेन तथानुशिष्टा-  
@@ -667,6 +770,11 @@ Then advised also by Arshtishena, those first of men, the Parthas, went alone be
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इसी प्रकार राजर्षि आर्ष्टिषेणने भी उन सबको उपदेश दिया। तत्पश्चात् वे नरश्रेष्ठ पाण्डव पवित्र तीर्थों, मनोहर तपोवनों और अन्य बड़े-बड़े सरोवरोंका दर्शन करते हुए आगे बढ़े॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि अजगरपर्वदल्लि गंधमादनप्रस्थानदल्लि नूराऎप्पत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

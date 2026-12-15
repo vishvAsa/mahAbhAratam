@@ -14,6 +14,11 @@ title_full = "095 छत्र और उपानहकी उत्पत्�
 
 छत्र और उपानहकी उत्पत्ति एवं दानविषयक युधिष्ठिरका प्रश्न तथा सूर्यकी प्रचण्ड धूपसे रेणुकाका मस्तक और पैरोंके संतप्त होनेपर जमदग्निका सूर्यपर कुपित होना और विप्ररूपधारी सूर्यसे वार्तालाप
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जमदग्नियु रेणुकॆय नॆत्ति-कालुगळन्नु बिसिलिनिंद सुडुत्तिद्द सूर्यन मेलॆ कुपितनागि बाणप्रयोग माडलु सिद्धनादाग सूर्यनु ब्राह्मणवेषदल्लि बंदु प्रसन्ननागलु केळिकॊंडिदुदु (1-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,13 @@ title_full = "095 छत्र और उपानहकी उत्पत्�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'O chief of Bharata's rare, by whom was the custom of giving umbrellas and sandals at obsequial ceremonies introduced? Why was it introduced and for what purpose are those gifts made? They are given not only at obsequial ceremonies but also at other religious rites. They are given on many occasions with a view to acquiring religious merit. I wish to know, in detail, O regenerate one, the true meaning of this custom!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भरतर्षभ! श्राद्धधर्मगळल्लि छत्रियन्नू पादरक्षॆगळन्नू दानमाडुवुदन्नु यारु प्रारंभिसिदरु? इवु हेगॆ हुट्टिदवु? याव कारणदिंद इवुगळन्नु दानमाडुत्तारॆ? [^bmr_13_097_97_1]
+
+[^bmr_13_097_97_1]: श्राद्धकृत्येषु (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -57,6 +69,11 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Do thou, O prince, attentively listen to the details I shall recite in respect of the custom of giving away umbrellas and shoes at religious rites, and as to how and by whom it was introduced.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! श्राद्धधर्मदल्लि मात्रवल्लदे पुण्यकर्मगळल्लियू इवुगळन्नु दानमाडुत्तारॆ. इदर कुरितु विस्तारवागि तत्त्वतः केळ बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -110,6 +127,11 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजन्! छत्रि-पादरक्षॆगळु हेगॆ हुट्टिदवु मत्तु हेगॆ प्रसिद्धियादवु हागू अवुगळन्नु मॊदलु दानवन्नागित्तवर्यारु ऎन्नुवुदन्नु विस्तारवागि हेळुत्तेनॆ. मनस्सिट्टु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन्नवहितश्छत्रोपानहविस्तरम् ।  
@@ -133,6 +155,11 @@ _भीष्मजीने कहा—_ राजन्! छाते और 
 <details><summary>Ganguli</summary>
 
 I shall also tell thee in full, O prince, how it acquired the force of a permanent observance and how it came to be viewed as a meritorious act.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! इवुगळ दानद फलगळु हेगॆ अक्षयवागुत्तवॆ मत्तु इवु हेगॆ पुण्यकरगळादवु ऎन्नुवुदॆल्लवन्नू संपूर्णवागि हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -161,6 +188,15 @@ I shall also tell thee in full, O prince, how it acquired the force of a permane
 <details><summary>Ganguli</summary>
 
 I shall, in this connection, recite the narrative of the discourse between Jamadagni and the high-souled Surya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! हिंदॆ नडॆद जमदग्नि मत्तु महात्म सूर्यन संवादवाद ई इतिहासवन्नु केळु.
+
+प्रभो! हिंदॆ भगवान् साक्षात् भार्गवनु बिल्लिनॊंदिगॆ आटवाडुत्तिद्दनु. अवनु बारिबारिगू धनुस्सिनल्लि बाणगळन्नु हूडि बिडुत्तिद्दनु.
+
+हागॆ बिडुत्तिद्द प्रदीप्त तेजस्सिनिंद कूडिद बाणगळन्नु अवन पत्नि रेणुकॆयु हिंदक्कॆ तंदु कॊडुत्तिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -194,6 +230,11 @@ I shall, in this connection, recite the narrative of the discourse between Jamad
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धनुस्सिन मत्तु बाणगळ शब्ददिंद हर्षितनाद जमदग्नियु पुनः पुनः बाणगळन्नु बिडुत्तले इद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तेन स शब्देन ज्यायाश्चैव शरस्य च ॥ ८ ॥  
@@ -221,6 +262,11 @@ I shall, in this connection, recite the narrative of the discourse between Jamad
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! ज्येष्ठमासद सूर्यनु नॆत्तिय मेलॆ बरलु आ द्विजनु बाणगळन्नु प्रयोगिसि रेणुकॆगॆ हेळिदनु: “विशालाक्षी! बेग होगु. धनुस्सिनिंद बिट्टिरुव बाणगळन्नु बेगनॆ तॆगॆदुकॊंडु बा. नीनु तरुव बाणगळन्नु पुनः हूडुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -257,6 +303,11 @@ I shall, in this connection, recite the narrative of the discourse between Jamad
 In ancient times, the illustrious Jamadagni, O puissant king, of Bhrigu's race, was engaged in practising with his bow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बिसिलु अधिकवादुदरिंद भामिनी रेणुकॆयु बाणगळन्नु तरलु मरगळ मध्यद नॆरळिनल्लिये होगुत्तिद्दळु. आदरू अवळ तलॆयू कालुगळू सुडुत्तिद्दवु. आदुदरिंद वृक्षद नॆरळिनल्लिये स्वल्प हॊत्तु निंतुकॊंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा गच्छन्त्यन्तरा छायां वृक्षमाश्रित्य भामिनी ॥ ११ ॥  
@@ -282,6 +333,11 @@ In ancient times, the illustrious Jamadagni, O puissant king, of Bhrigu's race, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ पतिय शापद भयदिंद अल्लि हॆच्चु हॊत्तु निल्लदे बाणगळन्नु तरलु पुनः अल्लिंद हॊरटळु. आ असितेक्षणॆ यशस्विनी रेणुकॆयु जमदग्नियु बिट्टिद्द बाणगळॆल्लवन्नू तॆगॆदुकॊंडु हिंदिरुगिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +365,11 @@ In ancient times, the illustrious Jamadagni, O puissant king, of Bhrigu's race, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवळु कालुगळु सुडुत्तिद्दुदरिंद बहळ खिन्नळागि दुःखवन्नु कष्टपट्टु सहिसिकॊंडिद्दळु. भयदिंद नडुगुत्ता अवळु तन्न पतिय बळि होदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +400,11 @@ In ancient times, the illustrious Jamadagni, O puissant king, of Bhrigu's race, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ शुभाननॆयन्नु नोडि ऋषियु “रेणुके! नीनु बरलु इष्टेकॆ हॊत्तायितु?” ऎंदु पुनः पुनः केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तामृषिस्तदा क्रुद्धो वाक्यमाह शुभाननाम्।  
@@ -363,6 +429,11 @@ In ancient times, the illustrious Jamadagni, O puissant king, of Bhrigu's race, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रेणुकॆयु हेळिदळु: “तपोधन! नन्न तलॆ मत्तु पादगळु सुडुत्तिद्दवु. सूर्यन तेजस्सन्नु तप्पिसिकॊळ्ळलु मरद नॆरळिनल्लि निंतिद्दॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -390,6 +461,11 @@ _रेणुका बोली—_ तपोधन! मेरा सिर त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! तपोधन! ई कारणदिंद नानु बरुवुदु स्वल्प तडवायितु. नन्न स्वामिये! इदन्नु तिळिदु नन्न मेलॆ कुपितनागबेड.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -425,6 +501,11 @@ _रेणुका बोली—_ तपोधन! मेरा सिर त
 <details><summary>Ganguli</summary>
 
 Taking his aim, he shot arrow after arrow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जमदग्नियु हेळिदनु: “रेणुके! हागादरॆ निनगॆ दुःखवन्नुंटुमाडिद दीप्तकिरण सूर्यनन्नु अग्नितेजस्सिन अस्त्रदिंद युक्तवाद शरगळिंद कॆळगुरुळिसुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -470,6 +551,11 @@ His wife Renuka used to pick up the shafts when shot and repeatedly bring them b
 "Bhishma continued, 'Drawing his celestial bow, and taking up many arrows, Jamadagni stood, turning his face towards the sun and watching him as he moved (in his diurnal course). Then, O son of Kunti, beholding him addressed for fight, Surya approached him in the guise of a Brahmana, and said unto him. 'What has Surya done to displease thee?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अवनु दिव्य धनुस्सन्नु टेंकरिसि, अनेक शरगळन्नु हिडिदु सूर्यन कडॆ मुखवन्नु तिरुगिसि निंतुकॊंडनु. सूर्यनु ऎत्त सागुत्तिद्दनो अत्तकडॆये अवन मुखवू तिरुगुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विस्फार्य धनुर्दिव्यं गृहीत्वा च शरान् बहून्।  
@@ -496,6 +582,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! तन्नन्नु प्रहरिसलु सिद्धनागिद्द जमदग्नियन्नु नोडि सूर्यनु ब्राह्मणवेषवन्नु धरिसि मुनिय बळि बंदु केळिदनु: “सूर्यनु एनु अपराधवन्नॆसगिद्दानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तं प्रेक्ष्य सन्नद्धं सूर्योऽभ्येत्य तथाब्रवीत्।  
@@ -519,6 +610,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>Ganguli</summary>
 
 Coursing through the firmament, he draws up the moisture from the earth, and in the form of rains he pours it down once more on her.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्य दिवाकरनु आकाशदल्लि संचरिसुत्ता तन्न किरणगळिंद भूमिय रसवन्नु अया स्थळगळिंद संग्रहिसि, वर्षाकालवु प्रारंभवादॊडनॆये पुनः भूमिय मेलॆ सुरिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -546,6 +642,11 @@ Coursing through the firmament, he draws up the moisture from the earth, and in 
 It is through this, O regenerate one, that the food of human beings springs up,--food that is so agreeable to them! The Vedas say that it is food that constitutes the life-breaths. O Brahmana, hidden in the clouds and encompassed by his rays, the sun drenches the seven islands with showers of rain. O puissant one, the moisture, thus poured, diffusing itself into the leaves and fruits of vegetables and herbs, is transformed into food.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्र! अदरिंद मनुष्यरिगॆ सुखवन्नु नीडुव अन्नवु हुट्टुत्तदॆ. अन्नवे प्राण ऎंदु वेदगळु सारुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽन्नं जायते विप्र मनुष्याणां सुखावहम्।  
@@ -565,6 +666,11 @@ It is through this, O regenerate one, that the food of human beings springs up,-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! किरणगळिंद परिवृतनाद सूर्यनु मोडगळल्लि अडगिकॊंडु ई सप्तद्वीपगळल्लि मळॆयन्नु सुरिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -592,6 +698,11 @@ It is through this, O regenerate one, that the food of human beings springs up,-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! अदरिंदले औषधिगळू, लतॆगळू, पत्र-पुष्पगळू, मत्तु हुल्लुगळु बॆळॆयुत्तवॆ. सामान्यवागि ऎल्ल अन्नगळू मळॆयिंदले उत्पन्नवागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तदौषधीनां च वीरुधां पुष्पपत्रजम्।  
@@ -613,6 +724,11 @@ It is through this, O regenerate one, that the food of human beings springs up,-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भार्गव! जातकर्म, व्रत, उपनयन, गोदान, विवाह, यज्ञसमृद्धि, हागू सत्रगळु, दानगळु, संयोग मत्तु धन संचय ऎल्लवू अन्नदिंदले आगुत्तवॆ ऎन्नुवुदन्नु नीनु तिळिदुको.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -649,6 +765,11 @@ It is through this, O regenerate one, that the food of human beings springs up,-
 O son of Bhrigu, the rites of nativity, religious observances of every kind, investiture with the sacred thread, gifts of kine, weddings, all articles in view of sacrifices, the rules for the governance of men, gifts, all sorts of union (between man and man), and the acquisition of wealth, have their origin in food! Thou knowest this well! All the good and agreeable things in the universe, and all the efforts made by living creatures, flow from food.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रमणीयवादवुगळु मत्तु उत्पादिसबेकादवुगळॆल्लवू अन्नदिंदले हुट्टुत्तवॆ. ननगॆ तिळिदुदन्नु निनगॆ हेळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रमणीयानि यावन्ति यावदारम्भकाणि च।  
@@ -680,6 +801,11 @@ O son of Bhrigu, the rites of nativity, religious observances of every kind, inv
 I duly recite what is well-known to thee! Indeed, thou fully knowest all that I have said! Do thou, therefore, O regenerate Rishi, appease thy anger! What wilt thou gain by annihilating the sun?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्र! निनगॆ ऎल्लवू तिळिदिदॆ. आदरू नानु निनगॆ हेळिद्देनॆ. विप्रर्षे! प्रसन्ननागु. नीनु एकॆ सूर्यनन्नु कॆळगुरुळिसुत्तिद्दीयॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वं हि वेत्थ विप्र त्वं यदेतत् कीर्तितं मया।  
@@ -689,6 +815,11 @@ I duly recite what is well-known to thee! Indeed, thou fully knowest all that I 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘विप्रवर! ब्रह्मर्षे! मैंने जो कुछ भी कहा है, वह सब आप भी जानते हैं। भला, सूर्यको गिरानेसे आपको क्या लाभ होगा? अतः मैं प्रार्थनापूर्वक आपको प्रसन्न करना चाहता हूँ (कृपया सूर्यको नष्ट करनेका संकल्प छोड़ दीजिये)’॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि छत्रोपानहोत्पत्ति ऎन्नुव तॊंबत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

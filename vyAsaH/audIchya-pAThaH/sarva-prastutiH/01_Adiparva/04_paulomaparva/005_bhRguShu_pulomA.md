@@ -18,6 +18,11 @@ title_full = "005 भृगुके आश्रमपर पुलोमा �
 
 भृगुके आश्रमपर पुलोमा दानवका आगमन और उसकी अग्निदेवके साथ बातचीत
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भृगुवंशद मूलवन्नु वर्णिसलु शौनकनु उग्रश्रवनन्नु केळुवुदु मत्तु संक्षिप्त भृगुवंशावळि (1-9). राक्षस पुलोमनु भृगुपत्नि पुलोमळन्नु काणुवुदु, अग्नियल्लि अवन प्रश्नॆ, अग्निय उत्तर (10-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "005 भृगुके आश्रमपर पुलोमा �
 (Pauloma Parva continued)
 
 "Saunaka said, 'Child, thy father formerly read the whole of the Puranas, O son of Lomaharshana, and the Bharata with Krishna-Dwaipayana. Hast thou also made them thy study?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शौनकनु हेळिदनु: “हिंदॆ निन्न तंदॆयु अखिल पुराणगळन्नू वशपडिसिकॊंडिद्दनु. लोमहर्षण! नीनू कूड अवॆल्लवुगळ पांडित्यवन्नु पडॆदिद्दीया?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ _शौनकजीने कहा—_ तात लोमहर्षणकु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुराणदल्लि धीमंतर मूल वंशावळिगळ वर्णनॆगळिवॆ. ई हिंदॆयू कूड निन्न तंदॆयिंद इवन्नॆल्ल केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुराणे हि कथा दिव्या आदिवंशाश्च धीमताम्।  
@@ -101,6 +116,11 @@ _शौनकजीने कहा—_ तात लोमहर्षणकु
 <details><summary>Ganguli</summary>
 
 In those ancient records are chronicled interesting stories and the history of the first generations of the wise men, all of which we heard being rehearsed by thy sire. In the first place, I am desirous of hearing the history of the race of Bhrigu. Recount thou that history, we shall attentively listen to thee."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरातन भार्गव वंशावळियन्नु केळलु इच्छिसुत्तेनॆ. आ कथॆयन्नु हेळु. आ कथॆयन्नु केळलु नावॆल्लरू उत्सुकरागिद्देवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -141,6 +161,19 @@ In those ancient records are chronicled interesting stories and the history of t
 <details><summary>Ganguli</summary>
 
 "Sauti answered, 'By me hath been acquired all that was formerly studied by the high-souled Brahmanas including Vaisampayana and repeated by them; by me hath been acquired all that had been studied by my father.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “भृगुनंदन! द्विजश्रेष्ठ! वैशंपायन मॊदलाद महात्मा विप्ररु हिंदॆ चॆन्नागि अध्ययनमाडिद्द, नन्न तंदॆयिंद नानु कलितुकॊंड, इंद्रनॊंदिगॆ देवतॆगळु, अग्नि, मत्तु मरुद्गणगळिंद पूजितवाद भृगुवंशप्रवरवन्नु केळु. [^bmr_01_005_5_1] [^bmr_01_005_5_2] [^bmr_01_005_5_3] [^bmr_01_005_5_4]
+
+[^bmr_01_005_5_1]: द्विजश्रेष्ठैर्महात्मभिः ।
+
+[^bmr_01_005_5_2]: यथा ।
+
+[^bmr_01_005_5_3]: तावच्छृणुष्व ।
+
+[^bmr_01_005_5_4]: भार्गवो ।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -186,6 +219,11 @@ _सूतपुत्र उग्रश्रवाने कहा—_ भृ
 O descendant of the Bhrigu race, attend then to so much as relateth to the exalted race of Bhrigu, revered by Indra and all the gods, by the tribes of Rishis and Maruts (Winds). O great Muni, I shall first properly recount the story of this family, as told in the Puranas.
 
 "The great and blessed saint Bhrigu, we are informed, was produced by the self-existing Brahma from the fire at the sacrifice of Varuna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! महामुने! नानु ई वंशावळियन्नु पुराणगळल्लिरुवंतॆ कथारूपदल्लि हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -238,6 +276,15 @@ O descendant of the Bhrigu race, attend then to so much as relateth to the exalt
 And Bhrigu had a son, named Chyavana, whom he dearly loved. And to Chyavana was born a virtuous son called Pramati. And Pramati had a son named Ruru by Ghritachi (the celestial dancer).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगु[^bmr_01_005_5_6]विन प्रिय पुत्रनु च्यवन ऎंब हॆसरिन भार्गवनु. च्यवनन मगनु प्रमति ऎंब हॆसरिन धार्मिकनु. [^bmr_01_005_5_5]
+
+[^bmr_01_005_5_6]: महर्षि भृगुवु सप्तमहाऋषिगळल्लि ऒब्बनु. ब्रह्मन मानसपुत्र. ज्योतिःशास्त्र भृगुसंहितवन्नु रचिसिदवनु. भृगुविन वंशजरिगॆ भार्गवरॆंब उपनामविदॆ. दृशद्वती नदिय उपनदि वधूसर ऎंब नदिय तीरदल्लि, ईगिन हरियाण मत्तु राजस्तानगळ नडुवॆ इरुव दोशी ऎंब पर्वतद बळि भृगुविन आश्रमवित्तु. स्कंदपुराणद प्रकार भृगुवु पुलोमळल्लि हुट्टिद तन्न मग च्यवननन्नु दोशी पर्वतदल्लि बिट्टु तानु ईगिन गुजरातिन नर्मदा नदी तीरद बरूचिनल्लिरुव भृगुकूटक्कॆ वलसॆहोदनु. अवनु दक्षन मगळु ख्यातियन्नु मदुवॆयागि अवळिंद धाता मत्तु विधातरॆंब ऎरडु पुत्ररन्नु पडॆदनु. अवन मगळु भार्गवियु नारायण विष्णुवन्नु विवाहवादळु. काव्य (उशान) ळल्लि अवनिगॆ इन्नॊब्ब मग – असुरर गुरु शुक्र अथवा उशसन – ऎन्नुव, मगनू इद्दनु. विष्णुविन अवतारवाद परशुरामन तंदॆ जमदग्नियू भृगुविन वंशजने. ऒम्मॆ भृगुवु त्रिमूर्तिगळल्लि यारु अति श्रेष्ठरु ऎन्नुवुदन्नु परीक्षिसलु प्रयत्निसिदनु. पद्मपुराणद भूमिखंडद 121ने अध्यायद प्रकार ऒम्मॆ विष्णुवु भृगुविन यज्ञवन्नु रक्षिसुत्तेनॆ ऎंदु मातुकॊट्टु, इंद्रन प्रार्थनॆयंतॆ दैत्यरॊडनॆ युद्धमाडलु होदनु. आग कॊट्ट मातन्नु पालिसद विष्णुविगॆ भृगुवु – हत्तु जन्मगळन्नु अनुभविसु – ऎंब शापवन्नित्तनॆंदिदॆ.
+
+[^bmr_01_005_5_5]: नीलकंठीयदल्लि इदर मॊदलु ई श्लोकविदॆ: भृगुर्महर्षिर्भगवान्ब्रह्मणा वै स्वयंभुवा।   वरुणस्य क्रतौ जातः पावकादिति नः शृतम्।।   अर्थात्: भृगुमहर्षिगळु साक्षात् ब्रह्मनु माडिद वारुणयज्ञद अग्निकुंडदिंद उत्पन्नरादरॆंदु नावु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 च्यवनस्य च दायादः प्रमतिर्नाम धार्मिकः।  
@@ -269,6 +316,15 @@ And Bhrigu had a son, named Chyavana, whom he dearly loved. And to Chyavana was 
 And to Ruru also by his wife Pramadvara, was born a son, whose name was Sunaka. He was, O Saunaka, thy great ancestor exceedingly virtuous in his ways. He was devoted to asceticism, of great reputation, proficient in law, and eminent among those having a knowledge of the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रमतिगॆ घृताचि[^bmr_01_005_5_8]यल्लि रुरु ऎंब मगनु आदनु. निन्न पूर्वपितामह रुरुविगॆ पमद्वरॆयल्लि धर्मात्मा वेदपारग शुनकनु सुतनागि हुट्टिदनु. [^bmr_01_005_5_7]
+
+[^bmr_01_005_5_8]: घृताचियु ओर्व अप्सरॆ. ऋषिभारद्वाजनु घृताचियल्लि अनुरक्तनादाग कौरव-पांडवर गुरु मत्तु अश्वत्थामन तंदॆ द्रोणनु हुट्टिदनु.
+
+[^bmr_01_005_5_7]: तव पूर्वपितामहः ।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुरोरपि सुतो जज्ञे शुनको वेदपारगः।  
@@ -297,6 +353,13 @@ And to Ruru also by his wife Pramadvara, was born a son, whose name was Sunaka. 
 <details><summary>Ganguli</summary>
 
 He was virtuous, truthful, and of well-regulated fare.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु तपस्वि, यशस्वि, शास्त्रगळ ज्ञानि, ब्रह्मवित्तम, धर्मिष्ठ, सत्यवादि, मत्तु नियत नियतेंद्रियनागिद्दनु.” [^bmr_01_005_5_9]
+
+[^bmr_01_005_5_9]: नियताशनः ।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -334,6 +397,11 @@ He was virtuous, truthful, and of well-regulated fare.'
 "Saunaka said, 'O son of Suta, I ask thee why the illustrious son of Bhrigu was named Chyavana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शौनकनु हेळिदनु: “सूतपुत्र! आ महात्म भार्गवनु च्यवननॆंदु हेगॆ करॆयल्पट्टनु ऎन्नुवुदन्नु केळुत्तिरुव ननगॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूतपुत्र यथा तस्य भार्गवस्य महात्मनः।  
@@ -364,6 +432,11 @@ _शौनकजी बोले—_ सूतपुत्र! मैं पू�
 Do tell me all.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “भृगुविन प्रिय भार्यॆ पुलोम ऎंदु विश्रुतळागिद्दळु. अवळल्लि भृगुविन वीर्यसमुद्भव गर्भवु बॆळॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भृगोः सुदयिता भार्या पुलोमेत्यभिविश्रुता।  
@@ -389,6 +462,13 @@ _उग्रश्रवाजीने कहा—_ महामुने! �
 <details><summary>Ganguli</summary>
 
 "Sauti replied, 'Bhrigu had a wife named Puloma whom he dearly loved. She became big with child by Bhrigu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भृगूद्वह! धर्मपत्नि, यशस्विनि, समशीलॆ, पुलोमॆयु गर्भिणियागिद्दाग ऒम्मॆ धर्मभृतरल्लि श्रेष्ठ भृगुवु स्नानक्कॆंदु होदाग अवन आश्रमक्कॆ राक्षस पुलोमनु आगमिसिदनु. [^bmr_01_005_5_10]
+
+[^bmr_01_005_5_10]: तस्मिन् गर्भेऽथ संभूते
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -426,6 +506,11 @@ _उग्रश्रवाजीने कहा—_ महामुने! �
 And one day while the virtuous continent Puloma was in that condition, Bhrigu, great among those that are true to their religion, leaving her at home went out to perform his ablutions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आश्रमवन्नु प्रवेशिसि, अल्लि भृगुविन अनिंदितॆ भार्यॆयन्नु नोडि पुलोमनु इच्छॆयिंद समाविष्टनागि विवेकवॆल्लवन्नू कळॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रविश्याश्रमं दृष्ट्वा भृगोर्भार्यामनिन्दिताम्।  
@@ -456,6 +541,11 @@ And one day while the virtuous continent Puloma was in that condition, Bhrigu, g
 It was then that the Rakshasa called Puloma came to Bhrigu's abode. And entering the Rishi's abode, the Rakshasa saw the wife of Bhrigu, irreproachable in everything. And seeing her he became filled with lust and lost his senses. The beautiful Puloma entertained the Rakshasa thus arrived, with roots and fruits of the forest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चारुदर्शिणि पुलोमळु अतिथियाद आ राक्षसनिगॆ वनदिंद तंद फलमूलादिगळन्नित्तु स्वागतिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्यागतं तु तद्रक्षः पुलोमा चारुदर्शना।  
@@ -481,6 +571,11 @@ It was then that the Rakshasa called Puloma came to Bhrigu's abode. And entering
 And the Rakshasa who burnt with desire upon seeing her, became very much delighted and resolved, O good sage, to carry her away who was so blameless in every respect.
 
 'My design is accomplished,' said the Rakshasa, and so seizing that beautiful matron he carried her away. And, indeed, she of agreeable smiles, had been betrothed by her father himself, to him, although the former subsequently bestowed her, according to due rites, on Bhrigu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! आ अनिंदितॆयन्नु अपहरिसलु बयसिद्द आ कामपीडित राक्षसनु अवळन्नु नोडि हर्षितनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -550,6 +645,15 @@ And the Rakshasa who burnt with desire upon seeing her, became very much delight
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राक्षसनु अग्निहोत्रशालॆयल्लि प्रज्वलिसुत्तिद्द जातवेदस[^bmr_01_005_5_12]नन्नु नोडि, अग्नियन्नु नमस्करिसि, उरियुत्तिरुव पावकनन्नु केळिदनु: [^bmr_01_005_5_11]
+
+[^bmr_01_005_5_12]: अग्निगॆ ऎरडु स्वरूपगळिवॆ: जातवेद मत्तु क्रव्याद. जातवेद अर्थात् ऎल्ल जीविगळन्नु अरितवनु ऎन्नुव शब्धवन्नु ऋग्वेददल्लि अग्निय इन्नॊंदु हॆसरागि बळसिद्दारॆ. आयाया देवतॆगळिगॆ नीडिद आहुतिगळन्नु (मांसवन्नु बिट्टु) देवतॆगळिगॆ तलुपिसबेकॆंदु प्रार्थिसि, आवाहिसिद अग्निगॆ जातवेदस ऎन्नुत्तारॆ. ऋग्वेदद प्रकार जातवेद रूपदल्लि अग्नियु यागद पुरोहितनागिद्दु, प्रार्थनॆगळॊंदिगॆ आहुतिगळन्नु देवतॆगळिगॆ तलुपिसुव मत्तु देवतॆगळन्नु यज्ञक्कॆ आह्वानिसुव कार्यवन्नु माडि मानव मत्तु देवतॆगळ नडुविन मध्यस्थनागि कार्यनिर्वहिसुत्तानॆ. सत्त शरीरगळ हॆणगळन्नु तिन्नुव अग्निय रूप क्रव्यादवॆनिसुत्तदॆ. शवसंस्कारद समयदल्लि शरीरवन्नु सुडुव अग्निये क्रव्याद. हॆणगळन्नु तिन्नुव अग्नियु ऎल्लवन्नू तिन्नबल्लदु. अग्निगॆ पावक, सप्तार्चि, वह्नि, हुतभुक्, देवमुख ऎन्नुव इतर नामगळू इवॆ. वेदगळल्लि इंद्रनन्नु बिट्टरॆ अग्निगे ऎरडनॆय प्राशस्त्यवन्नु नीडलागिदॆ. ऋग्वेदद मॊदलनॆय श्लोकद मॊदलनॆय शब्दवे अग्नि.
+
+[^bmr_01_005_5_11]: जातमित्यब्रवीत्कार्यं जिहीषुर्मुदितः शुभां। सा हि पूर्वं वृता तेन पुलोम्ना तु शुचिस्मिता।। तां तु प्रादात्पिता पश्चाद्भृगवे शास्त्रवत्तदा। तस्य तत्किल्बिषं नित्यं हृदि वर्तति भार्गव।। इदमंतरमित्येवं हर्तुं चक्रे मनस्तदा।। अर्थात्: आ शुभॆयन्नु कंडु आनंदतुंदिलनागि अवळन्नु अपहरिसलु निश्चयिसिदनु. एकॆंदरॆ हिंदॆ शुचिस्मितॆ पुलोमॆयन्नु अवने वरिसिद्दनु. अदर नंतर अवळ तंदॆयु अवळन्नु भृगुविगॆ शास्त्रोक्तवागि मदुवॆ माडिसिद्दनु. भार्गव! अदु अवन हृदयदल्लि यावागलू नॆट्टित्तु. अवळन्नु अपहरिसलु इदे अवकाशवॆंदु अवनु मनस्सु माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदमन्तरमित्येवं हर्तुं चक्रे मनस्तदा।  
@@ -582,6 +686,13 @@ O thou of the Bhrigu race, this wound rankled deep in the Rakshasa's mind and he
 "And the Rakshasa saw the apartment in which the sacrificial fire was kept burning brightly. The Rakshasa then asked the flaming element 'Tell me, O Agni, whose wife this woman rightfully is. Thou art the mouth of gods; therefore thou art bound to answer my question.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अग्नि! सत्यद शपथवन्नु हाकि केळुत्तिद्देनॆ, हेळु, इवळु यार भार्यॆ? पावक! नीनु सत्यनु. केळुत्तिरुव ननगॆ सत्यवन्ने हेळु. [^bmr_01_005_5_13]
+
+[^bmr_01_005_5_13]: मुखं त्वमसि देवानां
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमपृच्छत् ततो रक्षः पावकं ज्वलितं तदा।  
@@ -606,6 +717,11 @@ O thou of the Bhrigu race, this wound rankled deep in the Rakshasa's mind and he
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ ई वरवर्णिनियन्नु भार्यॆयन्नागि नाने वरिसिद्दॆ. आदरॆ नंतर इवळ तंदॆयु अदन्नु असत्यवन्नागिसि इवळन्नु भृगुविगॆ कॊट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -633,6 +749,13 @@ O thou of the Bhrigu race, this wound rankled deep in the Rakshasa's mind and he
 <details><summary>Ganguli</summary>
 
 This lady of superior complexion had been first accepted by me as wife, but her father subsequently bestowed her on the false Bhrigu. Tell me truly if this fair one can be regarded as the wife of Bhrigu, for having found her alone, I have resolved to take her away by force from the hermitage. My heart burneth with rage when I reflect that Bhrigu hath got possession of this woman of slender waist, first betrothed to me.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+एकांतदल्लिरुव ई वरारोहॆयु भृगुविन भार्यॆ ऎंदादरॆ सत्यवागि हेळु. एकॆंदरॆ नानु इवळन्नु आश्रमदिंद अपहरिसलु बयसुत्तेनॆ.
+
+मॊदलु नन्न भार्यॆयागिद्द ई सुमध्यमॆयन्नु भृगुवु पडॆदुकॊंडनॆंदु नन्न हृदयवु सिट्टिनिंद उरियुत्तिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -684,6 +807,11 @@ This lady of superior complexion had been first accepted by me as wife, but her 
 "Sauti continued, 'The Seven flamed god having heard these words of the Rakshasa became exceedingly distressed, being afraid of telling a falsehood and equally afraid of Bhrigu's curse. And the god at length made answer in words that came out slowly. 'This Puloma was, indeed, first chosen by thee, O Rakshasa, but she was not taken by thee with holy rites and invocations. But this far-famed lady was bestowed by her father on Bhrigu as a gift from desire of blessing. She was not bestowed on thee O Rakshasa, this lady was duly made by the Rishi Bhrigu his wife with Vedic rites in my presence. This is she--I know her. I dare not speak a falsehood. O thou best of the Rakshasas, falsehood is never respected in this world.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळु भृगुविन भार्यॆये ऎंदु शंकितनाद राक्षसनु ई रीति ज्वलिसुत्तिरुव जातवेदसनन्नु पुनः पुनः केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं रक्षस्तमामन्त्र्य ज्वलितं जातवेदसम्।  
@@ -716,6 +844,11 @@ _उग्रश्रवाजी कहते हैं—_ इस प्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“अग्नि! नीनु सर्वभूतगळल्लि नित्यवू पाप पुण्यगळ साक्षियागि संचरिसुत्तीयॆ. कवे! सत्यवन्नु हेळु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमग्ने सर्वभूतानामन्तश्चरसि नित्यदा ।  
@@ -740,6 +873,11 @@ _उग्रश्रवाजी कहते हैं—_ इस प्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलु नन्न भार्यॆयागिद्दवळन्नु सुळ्ळागि नडॆदुकॊळ्ळुव भृगुवु अपहरिसिद्दानॆ. इदु हागॆये आगिद्दरॆ नीनु ननगॆ सत्यवन्नु हेळु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -772,6 +910,11 @@ _उग्रश्रवाजी कहते हैं—_ इस प्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्नन्नु केळीद नंतरवे भृगुविन ई भार्यॆयन्नु नीनु नोडुत्तिद्द हागॆ ई आश्रमदिंद ऎत्तिकॊंडु होगुत्तेनॆ. आद्दरिंद ननगॆ सत्यमातन्ने हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा त्वत्तो भृगोर्भार्यां हरिष्याम्याश्रमादिमाम्।  
@@ -802,6 +945,13 @@ _उग्रश्रवाजी कहते हैं—_ इस प्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन ई मातुगळन्नु केळिद सप्तार्चियु दुःखितनादनु. सुळ्ळुहेळुव भयदष्टे भृगुविन शापक्कू भयपट्टु मॆल्लगे इदन्नु हेळिदनु[^bmr_01_005_5_14].”
+
+[^bmr_01_005_5_14]: अग्नियु राक्षस पुलोमनिगॆ एनु हेळिदनॆन्नुवुदु गोरखपुर संपुटद ई श्लोकगळल्लिदॆ: अग्निरुवाच। त्वया वृता पुलोमेयं पूर्वं दानवनंदन। किंत्वियं विधिना पूर्वं मंत्रवन्न वृता त्वया।। पित्रा तु भृगवे दत्ता पुलोमेयं यशस्विनी। ददाति न पिता तुभ्यं वरलोभान्महायशाः।। अथेमां वेददृष्टेन कर्मणा विधिपूर्वकं। भार्यामृषिर्भृगुः प्राप मां पुरस्कृत्य दानव।। सेयमित्यवगच्छामि नानृतं वक्तुमुत्सहे। नानृतं हि सदा लोके पूज्यते दानवोत्तम।। अर्थात्: अग्नियु हेळिदनु – “दानवनंदन! हिंदॆ पुलोमॆयन्नु नीने वरिसिद्दॆ. आदरॆ नीनु अवळन्नु मंत्रपूर्वकवागि वरिसिरलिल्ल. इवळ तंदॆयु वरलोभदिंद ई यशस्विनी महायशस्वि पुलोमॆयन्नु निनगॆ कॊडदे भृगुविगॆ कॊट्टनु. दानव! आग भृगु महर्षियु वेददल्लि तोरिसिकॊट्ट कर्मगळ मूलक विधिपूर्वकवागि नन्न समक्षमदल्लि इवळन्नु पडॆदनु. इष्टॊंदु विषयगळु ननगॆ तिळिदिवॆ. सुळ्ळन्नु हेळलु बयसुवुदिल्ल. दानवोत्तम! लोकदल्लि सुळ्ळिगॆ ऎंदू गौरवविल्ल!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -914,6 +1064,11 @@ _अग्निदेव बोले—_ दानवनन्दन! इस�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यह वही है, ऐसा मैं जानता हूँ। इस विषयमें मैं झूठ नहीं बोल सकता। दानवश्रेष्ठ! लोकमें असत्यकी कभी पूजा नहीं होती है॥३४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि पौलोमपर्वदल्लि पुलोमाग्निसंवादवॆंब ऐदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,16 @@ title_full = "096 छत्र और उपानहकी उत्पत्�
 
 छत्र और उपानहकी उत्पत्ति एवं दानकी प्रशंसा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सरोवरगळ निर्माण मत्तु मर-गिडगळन्नु नॆडुवुदरिंद दॊरॆयुव पुण्यगळ वर्णनॆ (1-33).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सूर्यनु जमदग्निगॆ तन्न तापदिंद रक्षिसिकॊळ्ळुव सलुवागि छत्रि-पादरक्षॆगळन्नु नीडिदुदु (1-15); छत्रि-पादरक्षॆगळ दानद फल (16-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +42,11 @@ title_full = "096 छत्र और उपानहकी उत्पत्�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'What did that foremost of ascetics, viz., Jamadagni endued with great energy, do when thus besought by the maker of day?'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भास्करनु हागॆ याचिसुत्तिरुवाग मुनिसत्तम महातेजस्वी जमदग्नियु एनु माडिदनु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +85,11 @@ _युधिष्ठिरने पूछा—_ पितामह! जब �
 "Bhishma said, 'O descendant of Kuru, despite all the supplications of Surya, the sage Jamadagni, endued with the effulgence of fire, continued to cherish his anger.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “कुरुनंदन! हागॆ याचिसुत्तिद्दरू अग्निसमप्रभनाद मुनि जमदग्नियु शांतनागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तथा याचमानस्य मुनिरग्निसमप्रभः।  
@@ -90,6 +110,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! सू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! आग विप्ररूपी सूर्यनु अंजलीबद्धनागि मधुर मातिनिंद हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सूर्यो मधुरया वाचा तमिदमब्रवीत्।  
@@ -109,6 +134,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! सू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“विप्रर्षे! सूर्यनु सदा चलिसुत्तिरुवाग निन्न लक्ष्यवु चंचलवागुत्तले इरुत्तदॆ. निरंतरवागि चलिसुत्तिरुव दिवाकरनन्नु नीनु हेगॆ भेदिसुवॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -138,6 +168,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! सू�
 <details><summary>Ganguli</summary>
 
 Then.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जमदग्नियु हेळिदनु: “नन्न लक्ष्यवु चलिसुत्तिरलि अथवा स्थिरवागिरलि. ज्ञानदृष्टियिंद निन्नन्नु नानु तिळिदिद्देनॆ. इंदु निन्नन्नु दंडिसि विनयशीलनन्नागि माडुवुदु नन्न कर्तव्यवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -172,6 +207,11 @@ _जमदग्नि बोले—_ हमारा लक्ष्य च�
 O king, Surya, in the guise of a Brahmana, bowed his head unto him and addressed him, with folded hands, in these soft words.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिवाकर! अपराह्णदल्लि अर्ध निमिषद काल नीनु स्थिरनागि आकाशदल्लि निल्लुत्तीयॆ. सूर्य! आग निन्नन्नु हॊडॆयुत्तेनॆ. आ विषयदल्लि विचारिसदिरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मध्याह्ने वै निमेषार्धं तिष्ठसि त्वं दिवाकर।  
@@ -200,6 +240,11 @@ O king, Surya, in the guise of a Brahmana, bowed his head unto him and addressed
 <details><summary>Ganguli</summary>
 
 'O regenerate Rishi, the sun is always in motion! How shalt thou pierce the Lord of day who is continually moving forward?'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यनु हेळिदनु: “विप्रर्षे! धन्विगळल्लि श्रेष्ठ! नीनु नन्नन्नु हॊडॆयुत्तीयॆ ऎन्नुवुदरल्लि ननगॆ संशयवे इल्ल. भगवन्! अपकारवन्नॆसगिद नानु निनगॆ शरणुबंदिद्देनॆ ऎंदु तिळि.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -239,6 +284,11 @@ _सूर्य बोले—_ धनुर्धरोंमें श्र
 "Jamadagni said, With the eye of knowledge I know thee to be both moving and motionless!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आग भगवान् जमदग्नियु नगुत्ता अवनिगॆ हेळिदनु: “शरणागतनागिरुव नीनु भयपडबेकागिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रहस्य भगवान् जमदग्निरुवाच तम्।  
@@ -272,6 +322,11 @@ _भीष्मजी कहते हैं—_ राजन्! सूर्�
 I shall surely read thee a lesson this day.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणन सरळतॆयन्नु, धरणियल्लिरुव स्थैर्यवन्नु, सोमन सौम्यतॆयन्नु, वरुणन गांभीर्यवन्नु, अग्निय बॆळकन्नू, मेरुविन प्रभॆयन्नू, सूर्यन प्रतापवन्नू अतिक्रमिसुववनु मात्र शरणागतनन्नु संहरिसियानु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणेष्वार्जवं यच्च स्थैर्यं च धरणीतले।  
@@ -302,6 +357,11 @@ I shall surely read thee a lesson this day.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शरणागतनागि बंदवनन्नु कॊल्लुववनु गुरुपत्नियन्नु कूडिदवनु, ब्रह्महत्यॆयन्नु माडिदवनु, मत्तु सुरापानवन्नु माडिदवनिगॆ प्राप्तवागुव पापक्कॆ गुरियागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवेत् स गुरुतल्पी च ब्रह्महा च स वै भवेत्।  
@@ -321,6 +381,11 @@ I shall surely read thee a lesson this day.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! ई अपराधक्कॆ समाधानवन्नु योचिसु. निन्न किरणगळिंद सुडुत्तिरुव मार्गवु संचरिसलु सुखमयवागिरुवंतॆ माडलु ऒंदु उपायवन्नु सूचिसु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +412,11 @@ I shall surely read thee a lesson this day.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भृगूद्वहनु हीगि हेळि सुम्मनादनु. आग सूर्यनु अवनिगॆ छत्रि मत्तु पादरक्षॆगळन्नु कॊट्टु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावदुक्त्वा स तदा तूष्णीमासीद् भृगूत्तमः।  
@@ -372,6 +442,11 @@ _भीष्मजी कहते हैं—_ राजन्! इतना 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सूर्यनु हेळिदनु: “महर्षे! नन्न किरणगळन्नु तडॆदु शिरवन्नु रक्षिसुव ई छत्रियन्नू कालुगळ रक्षणॆगागि ई चर्मपादुकॆगळन्नू स्वीकरिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महर्षे शिरसस्त्राणं छत्रं मद्रश्मिवारणम्।  
@@ -395,6 +470,11 @@ _सूर्यदेवने कहा—_ महर्षे! यह छत�
 <details><summary>Ganguli</summary>
 
 At midday thou seemest to stay in the heavens for a moment.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदिनिंद इवु लोकदल्लि प्रचलितवागिरुत्तवॆ. सर्व पुण्यकर्मगळल्लि इवुगळ दानवु अक्षय फलवन्नु कॊडुत्तदॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -427,6 +507,11 @@ At midday thou seemest to stay in the heavens for a moment.
 It is then, O Surya, that I shall pierce thee with my arrows!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हीगॆ छत्रि मत्तु पादरक्षॆगळु सूर्यनिंदले प्रचुरगॊळिसल्पट्टिवॆ. भारत! इवुगळ दानवु पुण्यकरवादुदॆंदु मूरु लोकगळल्लियू प्रसिद्धवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 छत्रोपानहमेतत् तु सूर्येणैतत् प्रवर्तितम्।  
@@ -446,6 +531,11 @@ _भीष्मजी कहते हैं—_ भारत! छाता औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद विप्ररिगॆ छत्रि-पादरक्षॆगळन्नु दानमाडुवुदु उत्तमवु. अदरिंद महाफलवु लभिसुत्तदॆ ऎन्नुवुदरल्लि विचारिसबेकादुदे इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -473,6 +563,11 @@ _भीष्मजी कहते हैं—_ भारत! छाता औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! नूरु कड्डिगळिंद कूडिद सुंदर छत्रियन्नु ब्राह्मणनिगॆ दानमाडुववनु परलोकदल्लि सुखियागिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 छत्रं हि भरतश्रेष्ठ यः प्रदद्याद् द्विजातये।  
@@ -492,6 +587,11 @@ _भीष्मजी कहते हैं—_ भारत! छाता औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अवनु शक्रलोकदल्लि द्विजातियरिंदलू, अप्सरॆयरिंदलू मत्तु देवतॆगळिंदलू सततवागि पूजिसल्पट्टु वासिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -515,6 +615,11 @@ _भीष्मजी कहते हैं—_ भारत! छाता औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! भारत! स्नातकनाद, व्रतनिष्ठनाद मत्तु बिसिलिनिंद सुडुत्तिरुव ब्राह्मणनिगॆ पादरक्षॆगळन्नु कॊडुववनु अवसानानंतरदल्लि देवतॆगळू पूजिसुव लोकगळिगॆ होगुत्तानॆ. अल्लदे गोलोकदल्लियू संतोषदिंद वासिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दह्यमानाय विप्राय यः प्रयच्छत्युपानहौ।  
@@ -536,6 +641,11 @@ _भीष्मजी कहते हैं—_ भारत! छाता औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! भरतसत्तम! हीगॆ नानु निनगॆ छत्रि-पादरक्षॆगळ दानद फलवन्नु संपूर्णवागि हेळिद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3282,6 +3392,15 @@ _इन्द्र बोले—_ मातले! धर्म, अर्थ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “कुरुनंदन! भरतर्षभ! उद्यानवनगळु मत्तु सरोवरगळन्नु निर्मिसुवुदर फलवेनु? अदन्नु इंदु निन्निंद केळबयसुत्तेनॆ.” [^bmr_13_099_99_1] [^bmr_13_099_99_2]
+
+[^bmr_13_099_99_1]: भारत दर्शन संपुटदल्लि ई अध्यायविल्ल. गीता प्रॆस् न संपुटदल्लि ई अध्यायवन्नु दक्षिणात्य पाठद विषयवॆंदु कॊट्टिद्दारॆ.
+
+[^bmr_13_099_99_2]: संस्कृतानां (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संस्कृतानां तटाकानां यत् फल कुरुपुंगव।  
@@ -3307,6 +3426,15 @@ _युधिष्ठिरने कहा—_ कुरुपुंगव! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “सर्व बीजगळु बॆळॆयुव मत्तु बण्णबण्णद खनिजगळिंद विभूषित वनविरुव भूमियु श्रेष्ठवॆंदु हेळुत्तारॆ.
+
+अवुगळल्लि सरोवरगळिरुव प्रदेशगळु विशेषवादवुगळु. नानु क्रमानुक्रमवागि सर्व सरोवरगळ कुरितु हेळुत्तेनॆ.
+
+मत्तु सरोवरगळन्नु निर्मिसुववरिगॆ दॊरॆयुव फलगळ कुरितू हेळुत्तेनॆ. सरोवरगळन्नु निर्मिसिदवरु मूरु लोकगळल्लि ऎल्लकडॆ गौरविसल्पडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुप्रदर्शो धनपतिश्चित्रधातुविभूषितः ।  
@@ -3326,6 +3454,11 @@ _भीष्मजीने कहा—_ राजन्! जो ताला�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मैत्रियन्नु हॆच्चिसुव मित्रसदनगळल्लियू सरोवरगळिरुव मित्रसदनदल्लिरुवुदु श्रेष्ठवु. अदु अत्यंत हॆच्चिन कीर्तियन्नु नीडुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3347,6 +3480,11 @@ _भीष्मजीने कहा—_ राजन्! जो ताला�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+चॆन्नागि निर्मिसिद सरोवरदिंद धर्म-अर्थ-कामगळ फलगळु दॊरॆयुत्तदॆ ऎंदु विद्वांसरु हेळुत्तारॆ. सरोवरविरुव प्रदेशवु महा आश्रयवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मस्यार्थस्य कामस्य फलमाहुर्मनीषिणः ।  
@@ -3367,6 +3505,11 @@ _भीष्मजीने कहा—_ राजन्! जो ताला�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सरोवरगळिरुवल्लि नाल्कु विधद जीविगळु कंडुबरुत्तवॆ. सरोवरगळु ऎल्ल दिक्कुगळिंदलू श्रीयन्नु तरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्विधानां भूतानां तटाकमुपलक्षये ।  
@@ -3386,6 +3529,11 @@ _भीष्मजीने कहा—_ राजन्! जो ताला�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु, मनुष्यरु, गंधर्वरु, पितृगळु, उरग-राक्षसरु, मत्तु स्थावर भूतगळू जलाशयवन्नु आश्रयिसिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3412,6 +3560,11 @@ _भीष्मजीने कहा—_ राजन्! जो ताला�
 O puissant one, he who gives shoes to Snataka Brahmanas as also to Brahmanas practising the rites of religion whose feet have become sore with the heat of the sun, attains to regions coveted by the very deities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद सरोवरगळिगॆ संबंधिसिद उत्तम गुणगळ कुरितु हेळुत्तेनॆ. ऋषिगळु सरोवरनिर्माणद फलगळ कुरितु चॆन्नागि हेळिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात्तांस्ते प्रवक्ष्यामि तटाके ये गुणाः स्मृताः।  
@@ -3431,6 +3584,11 @@ O puissant one, he who gives shoes to Snataka Brahmanas as also to Brahmanas pra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मळॆयु कडिमॆयागिद्दागलू यार सरोवरदल्लि नीरिरुवुदो अवनिगॆ अग्निहोत्रमाडिदुदर फलवु दॊरॆयुत्तदॆ ऎंदु विद्वांसरु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3452,6 +3610,19 @@ O puissant one, he who gives shoes to Snataka Brahmanas as also to Brahmanas pra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शरत्कालदल्लि यार सरोवरदल्लि नीरिरुवुदो अवनिगॆ मरणानंतर सहस्र गोवुगळन्नु दानमाडिद उत्तम फलवु लभिसुत्तदॆ.
+
+हेमंत ऋतुविनल्लि यार सरोवरदल्लि नीरिरुवुदो अवनिगॆ बहुसुवर्णगळन्नित्तु माडिद यज्ञद फलवु दॊरॆयुत्तदॆ.
+
+शिशिर ऋतुविनल्लि यार सरोवरदल्लि नीरिरुवुदो अवनिगॆ अग्निष्टोम यज्ञद फलवु दॊरॆयुत्तदॆ ऎंदु विद्वांसरु हेळुत्तारॆ.
+
+वसंत ऋतुविनल्लि यार सरोवरवु महाश्रयवागिरुवुदो अवनिगॆ अतिरात्र यज्ञद फलवु दॊरॆयुत्तदॆ.
+
+बेसगॆयल्लि यार सरोवरदल्लि कुडियुव नीरिरुवुदो अवनिगॆ वाजपेय यज्ञद समनाद फलवु दॊरॆयुत्तदॆ ऎंदु मुनिगळु हेळिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निदाघकाले सलिलं तटाके यस्य तिष्ठति।  
@@ -3471,6 +3642,11 @@ O puissant one, he who gives shoes to Snataka Brahmanas as also to Brahmanas pra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारु अगॆद सरोवरदल्लि गोवुगळिगॆ कुडियलु नीरु सदा इरुवुदो आ साधु नररु तम्म कुलदवरॆल्लरन्नू उद्धरिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3492,6 +3668,11 @@ O puissant one, he who gives shoes to Snataka Brahmanas as also to Brahmanas pra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यार सरोवरद नीरन्नु बायारिद गोवुगळु, मृग-पक्षिगळु मत्तु मनुष्यरु कुडियुत्तारो अवरिगॆ अश्वमेधद फलवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तटाके यस्य गावस्तु पिबन्ति तृषिता जलम्।  
@@ -3511,6 +3692,11 @@ O puissant one, he who gives shoes to Snataka Brahmanas as also to Brahmanas pra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन आ सरोवरदल्लि ऎल्लरू नीरन्नु कुडिदु, स्नानमाडि विश्रमिसुवंतिद्दरॆ मरणानंतर अवनिगॆ अनंत पुण्यवु दॊरॆयुत्तदॆ ऎंदु हेळिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3532,6 +3718,11 @@ O puissant one, he who gives shoes to Snataka Brahmanas as also to Brahmanas pra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! नीरु, विशेषवागि मरणानंतर, अत्यंत दुर्लभवु. नीरन्नु नीडुवुदरिंद शाश्वत सुखवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्लभं सलिलं तात विशेषेण परंतप।  
@@ -3551,6 +3742,11 @@ O puissant one, he who gives shoes to Snataka Brahmanas as also to Brahmanas pra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न बांधवरॊडनॆ जाग्रतनागि ऎळ्ळु, नीरु मत्तु दीपगळन्नु दानमाडुववनु मरणानंतर दुर्लभ सुखवन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3572,6 +3768,11 @@ O puissant one, he who gives shoes to Snataka Brahmanas as also to Brahmanas pra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल दानगळिगिंतलू नीरिन दानवु गुरुतरवु. सर्व दानगळिगिंतलू नीरिन दानवु श्रेष्ठवादुदु. नरशार्दूल! आदुदरिंद जलदानवन्नु माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वदानैर्गुरुतरं सर्वदानैर्विशिष्यते ।  
@@ -3591,6 +3792,11 @@ O puissant one, he who gives shoes to Snataka Brahmanas as also to Brahmanas pra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नानु सरोवरगळ निर्माणदिंद दॊरॆयुव उत्तम फलगळ कुरितु हेळिद्देनॆ. इन्नु मरगळन्नु नॆडुवुदर कुरितु हेळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3612,6 +3818,13 @@ O puissant one, he who gives shoes to Snataka Brahmanas as also to Brahmanas pra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्थावर जीविगळल्लि आरु प्रकारगळॆंदु हेळिद्दारॆ: मर, पॊदॆ, बळ्ळिगळु, सण्ण जातिय बळ्ळिगळु, बिदिरु मत्तु हुल्लु.
+
+ई जातिगळल्लि मरगळन्नु नॆडुवुदरिंद दॊरॆयुव फलवु हॆच्चिनदु. अदु मनुष्य लोकदल्लि कीर्तियन्नू पितृलोकदल्लि शुभ फलवन्नू नीडुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3664,6 +3877,13 @@ O puissant one, he who gives shoes to Snataka Brahmanas as also to Brahmanas pra
 Such a man, O Bharata, dwells in happiness in the highest Heaven after his death. O foremost one of Bharata's race, I have thus recited to thee in full, the merits of giving away shoes and umbrellas at religious ceremonies!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंथवनु ई लोकदल्लि हॆसरन्नु पडॆयुत्तानॆ मत्तु पितृलोकदल्लियू मॆरॆयुत्तानॆ. देवलोकक्कॆ होदरू अवन हॆसरु नाशवागुवुदिल्ल.
+
+भारत! मरगळन्नु नॆडुववनु तन्न पितृगळन्नू मत्तु मुंदिन संतानगळन्नू उद्धरिसुत्तानॆ. आदुदरिंद मरगळन्नु नॆडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीर्तिश्च मानुषे लोके प्रेत्य चैव शुभं फलम्।  
@@ -3687,6 +3907,11 @@ Such a man, O Bharata, dwells in happiness in the highest Heaven after his death
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मरगळन्नु नॆट्टवनिगॆ पुत्ररागुत्तारॆ ऎन्नुवुदरल्लि संशयवे इल्ल. मरणानंतर अवनु अव्यय स्वर्गलोकगळन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पुत्रा भवन्त्येव पादपा नात्र संशयः॥  
@@ -3706,6 +3931,11 @@ Such a man, O Bharata, dwells in happiness in the highest Heaven after his death
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वर्गदल्लि सुरगणगळू हूबिट्ट मरगळू इरुत्तवॆ. पितृलोकदल्लि हण्णुगळिरुत्तवॆ. अल्लि महावृक्षगळु अवनन्नु अतिथियन्नागि सत्करिसि अवनिगॆ नॆरळन्नु नीडुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3727,6 +3957,11 @@ Such a man, O Bharata, dwells in happiness in the highest Heaven after his death
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महा वृक्षगळन्नु किन्नररु, उरग-राक्षसरु, देव-गंधर्व-मानवरु मत्तु ऋषिगणगळु आश्रयिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किन्नरोरगरक्षांसि देवगन्धर्वमानवाः ॥  
@@ -3747,6 +3982,11 @@ Such a man, O Bharata, dwells in happiness in the highest Heaven after his death
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मरगळु तम्म हू-हण्णुगळिंद मनुष्यरन्नु तृप्तिगॊळिसुत्तवॆ. मरगळन्नु नॆट्टवनन्नु अवु पुत्रनंतॆ परलोकदल्लि कापाडुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3770,6 +4010,13 @@ Such a man, O Bharata, dwells in happiness in the highest Heaven after his death
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद श्रेयार्थियादवनु सदा सरोवरगळन्नु निर्मिसबेकु मत्तु मरगळन्नु नॆडबेकु. अवुगळु अवनन्नु पुत्रनंतॆये कापाडुत्तवॆ. इदे निन्न धर्मवु.
+
+सरोवरगळन्नु निर्मिसिदवनु मत्तु मरगळन्नु नॆट्टवनु सत्यवादियाद मत्तु इष्टयज्ञगळन्नु माडुव ब्राह्मणनंतॆ. अवनु स्वर्गदल्लि मॆरॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रवत् परिरक्ष्याश्च पुत्रास्ते धर्मतः स्मृताः।  
@@ -3791,6 +4038,11 @@ Such a man, O Bharata, dwells in happiness in the highest Heaven after his death
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद सरोवर-उद्यानवनगळन्नु निर्मिसबेकु. सततवू सत्यवन्नु आडुवंतॆ इदू कूड विविध यज्ञगळल्लि ऒंदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात्‌ तटाकं कुर्वीत आरामांश्चापि योजयेत्॥  
@@ -3805,6 +4057,16 @@ Such a man, O Bharata, dwells in happiness in the highest Heaven after his death
 <details><summary>सूचना (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 (दाक्षिणात्य प्रतिमें अध्याय समाप्त)
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि आरामादिनिर्माण ऎन्नुव तॊंभत्तॊंभत्तने अध्यायवु.
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि छत्रोपानद्दानप्रशंसा ऎन्नुव तॊंभत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

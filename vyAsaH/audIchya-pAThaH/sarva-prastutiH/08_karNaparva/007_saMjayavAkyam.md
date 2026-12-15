@@ -130,6 +130,11 @@ O foremost of speakers, tell me now, O Suta, who are yet alive in my army after 
 "Sanjaya said, 'That hero O king, to whom Drona, that foremost of brahmanas, imparted many blazing, celestial, and mighty weapons of the four kinds, that mighty car-warrior, possessed of skill and lightness of hands, that hero of firm grasp, strong weapons, and powerful shafts, that high-souled son of Drona, capable of shooting to a great distance, is still on the field, desirous of battling for thy sake.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “मातनाडुववरल्लि श्रेष्ठने! सूत! इवरॆल्लरू नन्न सेनॆयल्लि हतराद प्रमुखरु. अल्लि इन्नू जीवंतवागिरुव कॆलवरु यारु ऎन्नुवुदन्नु हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतप्रवरसैन्यं मे यथा शंससि संजय।  
@@ -155,6 +160,11 @@ O foremost of speakers, tell me now, O Suta, who are yet alive in my army after 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु हेळिद इवरे हतरागि होदरॆंदरॆ इन्नू हतरागदे उळिदिरुववरु कूड स्वर्गवन्नु गॆद्दरॆंदे ननगन्निसुत्तदॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +201,11 @@ O foremost of speakers, tell me now, O Suta, who are yet alive in my army after 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! वीर द्विजसत्तम द्रोणनिंद चतुर्विधद विचित्र शुभ्र मत्तु दिव्य महास्त्रगळन्नु कलितिरुव, माडितोरिसुव, महारथ क्षिप्रहस्त दृढायुध दृढमुष्टि दृढेषु वीर्यवान् तरस्वी द्रोणपुत्रनु निनगोस्कर युद्धमाडलु बयसि युद्धसन्नद्धनागिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -232,6 +247,13 @@ _संजय कहते हैं—_ राजन्! द्विजश्�
 That dweller of the Anarta country, that son of Hridika, that mighty car-warrior, that foremost one among the Satwatas, that chief of the Bhojas, Kritavarma, accomplished in arms, is on the field, desirous of battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सात्वतरल्लिये श्रेष्ठ महारथ आनर्तवासी हृदिकन मग भोजराज कृतास्त्र कृतवर्मनु स्वयं निनगोस्कर युद्धमाडलु इच्छिसि व्यवस्थितनागिद्दानॆ.
+
+राजन्! बहुचित्रास्त्रयोधी महाबलशाली शारद्वत गौतमनू कूड महाभारवन्नू हॊरबल्ल विचित्र धनुस्सन्नु हिडिदु युद्धमाडलु सिद्धनागिरुवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आनर्तवासी हृदिकात्मजोऽसौ  
@@ -263,6 +285,11 @@ That dweller of the Anarta country, that son of Hridika, that mighty car-warrior
 <details><summary>Ganguli</summary>
 
 Artayana's son, dauntless in battle, that first of warriors, that foremost of all yet on thy side, he, that abandoned his own sister's sons, the Pandavas, for making his own words true, that hero endued with great activity who promised in the presence of Yudhishthira that he would in battle depress the proud spirit of Karna, that invincible Shalya, who is equal unto Sakra himself in energy, is still on the field, desirous of battling for thy sake.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि अलुगाडिसलू असाध्यनाद, निन्न सेनापतिगळल्लिये अग्रगण्यनाद, वेगशालियाद, तन्न मातन्नु सत्यवन्नागिसलु युद्धदल्लि कर्णन तेजोवधॆयन्नु माडुत्तेनॆंदु युधिष्ठिरनिगॆ भरवसॆयन्नित्तु तंगिय मक्कळाद पांडवरन्नु बिट्टु निन्न कडॆगॆ आगमिसिद, इंद्रन समान पराक्रमवुळ्ळ दुराधर्ष, ऋतायनपुत्र शल्यनु निन्न सलुवागि युद्धमाडुव इच्छॆयिंद सन्नद्धनागि निंतिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -301,6 +328,11 @@ Artayana's son, dauntless in battle, that first of warriors, that foremost of al
 <details><summary>Ganguli</summary>
 
 Accompanied by his own force consisting of Ajaneyas, Saindhavas, mountaineers, dwellers of riparian regions, Kambojas, and Vanayus, the king of the Gandharas stayeth on the field, desirous of battling for thy sake.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नदीज-कांबोज, वनायुज मत्तु बाह्लिकगळे मॊदलाद उत्तम जातिय सिंधूदेशद मत्तु पर्वत प्रदेशद कुदुरॆगळिंदलू मत्तु तन्न सेनॆगळिंदलू कूडिद गांधारराज शकुनियु निन्न सलुवागि युद्धमाडुव इच्छॆयिंद सन्नद्धनागि निंतिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -391,6 +423,11 @@ Sharadvata's son called Gautama, O king, endued with mighty arms and capable of 
 That mighty car-warrior, the son of the ruler of the Kaikeyas, riding on a goodly car equipped with standard and goodly steeds, stayeth on the field, O chief of Kuru's race, for battling for thy sake. Thy son also, that foremost of heroes in Kuru's race, Purumitra, O king, riding on his car possessed of the effulgence of fire or the Sun, stayeth on the field, like the Sun himself shining brilliantly in the cloudless firmament.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरेंद्र! कुरुकुलप्रवीरनाद निन्न मग कुरुमित्रनु अग्नि मत्तु सूर्यर कांतिगॆ समान कांतियुळ्ळ रथदल्लि कुळितु मोडविल्लद आकाशदल्लि सूर्यनु प्रकाशिसुवंतॆ प्रकाशिसुत्ता सन्नद्धनागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा सुतस्ते ज्वलनार्कवर्णं  
@@ -418,6 +455,11 @@ That mighty car-warrior, the son of the ruler of the Kaikeyas, riding on a goodl
 <details><summary>Ganguli</summary>
 
 Duryodhana also, endued with great energy, in the midst of an elephant force and accompanied by many foremost of combatants, stayeth on his car adorned with gold, desirous of engaging in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आनॆगळ सैन्यद मध्यदल्लि तन्न सुवर्णभूषित रथदल्लि कुळितु निन्न मग महावीर्य दुर्योधननु तन्न मुख्य सेनॆगळॊंदिगॆ युद्धमाडलु इच्छिसि रणदल्लि सन्नद्धनागि निंतिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -449,6 +491,11 @@ Duryodhana also, endued with great energy, in the midst of an elephant force and
 In the midst of many kings, that foremost of men, possessed of the splendour of a lotus, looked resplendent in his beautiful armour of gold like a fire with little smoke or the Sun emerged from the clouds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कमलवर्ण पुरुषश्रेष्ठ दुर्योधननु सुवर्णमय विचित्रकवचवन्नु धरिसि, स्वल्पवे हॊगॆयिंद कूडिरुव यज्ञेश्वरनंतॆयू मोडगळ मध्यदल्लिरुव सूर्यनंतॆयू राजर मध्यदल्लि प्रकाशिसुत्तिरुवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजमध्ये पुरुषप्रवीरो  
@@ -476,6 +523,11 @@ In the midst of many kings, that foremost of men, possessed of the splendour of 
 <details><summary>Ganguli</summary>
 
 So also thy sons Sushena, armed with sword and shield, and the heroic Satyasena, are staying with Citrasena, their hearts full of joy and themselves desirous of battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये कत्ति-गुराणिगळन्नु कैयल्लि हिडिदु सुषेणनू, निन्न मग वीर सत्यसेननू हृष्टात्मरागि समरदल्लि युद्धमाडुव इच्छॆयिंद चित्रसेननॊडनॆ निंतिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -513,6 +565,11 @@ So also thy sons Sushena, armed with sword and shield, and the heroic Satyasena,
 <details><summary>Ganguli</summary>
 
 Endued with modesty, the Bharata princes Citrayudha, Srutavarman, and Jaya, Dala, and Satyavrata, and Dussala, all of whom are possessed of great might, stay on the field, desirous of battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लज्जाविनयशील बलशाली भारत राजपुत्र चित्रायुध, श्रुतकर्म, जय, शल, सत्यव्रत मत्तु दुःशलरु युद्धमाडलु बयसि निंतिरुवरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -557,6 +614,11 @@ Endued with modesty, the Bharata princes Citrayudha, Srutavarman, and Jaya, Dala
 The ruler of the Kaitavyas, that prince proud of his courage, and capable of fearlessly careering in battle and slaying his foes, possessing foot-soldiers and cavalry, and elephants and cars, stayeth on the field, desirous of battling for thy sake.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जूजुगाररिगॆ अधिपतियॆनिसिकॊंडिरुव, शूरमानी, प्रतियॊंदु युद्धदल्लियू शत्रुगळन्नु संहरिसुत्ता बंदिरुव, रथ-गजाश्व-पदातिगळिंद कूडिरुव राजपुत्र उलूकनु निन्न सलुवागि युद्धमाडलु इच्छिसि सन्नद्धनागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कैतव्यानामधिपः शूरमानी  
@@ -590,6 +652,11 @@ The ruler of the Kaitavyas, that prince proud of his courage, and capable of fea
 <details><summary>Ganguli</summary>
 
 The heroic Srutayu and Srutayudha, and Citrangada and Citravarman, those foremost of men, those proud warriors capable of smiting effectually and possessed of sureness of aim, stay on the field, desirous of battle. The high-souled Satyasandha, the son of Karna, stayeth on the field, desirous of battle. Two other sons of Karna, possessing a knowledge of high weapons and endued with great lightness of hands, are both staying, O king, at the head of forces that are large and incapable of being pierced by warriors of little energy, desirous of battling for thy sake.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्यसंध प्रहारि मानिनि नराग्र वीर श्रुतायु, श्रुतायुध, चित्रांगद, मत्तु वीर चित्रवर्मरु सेनॆयल्लि सन्नद्धरागि निंतिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -636,6 +703,11 @@ Accompanied by these heroes and by many other foremost of warriors, O king, that
 "Dhritarashtra said, 'Thou hast told me duly all that are alive both amongst us and the foe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यसंध महात्म कर्णन मगनु निन्न सलुवागि युद्धमाडुव इच्छॆयिंद रणांगणदल्लि व्यवस्थितनागिद्दानॆ. हागॆये वरार्ह लघुहस्त अल्पधैर्यविरुववरिंद गॆल्ललसाध्य कर्णन इन्निब्बरु मक्कळू निनगागि युद्धमाडलु निंतिरुवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णात्मजः सत्यसंधो महात्मा  
@@ -670,6 +742,11 @@ Accompanied by these heroes and by many other foremost of warriors, O king, that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इवरे मॊदलाद प्रमुखवीररु मत्तु अमित प्रभावशाली योधरिंद कूडिकॊंडु गजसेनॆगळ मध्यदल्लि महेंद्रनंतॆ कुरुराज दुर्योधननु जयेच्छुवागि व्यवस्थितनागिद्दानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतैश्च मुख्यैरपरैश्च राजन्  
@@ -700,6 +777,11 @@ Accompanied by these heroes and by many other foremost of warriors, O king, that
 <details><summary>Ganguli</summary>
 
 From this I plainly see on which side the victory will be. Indeed, it may be inferred from the facts.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “जीवंतवागिरुववर कुरितु हेळिरुवॆ. इवरन्नु बिट्टु अन्यरु असुनीगिरुववरॆंदु स्पष्टवागिदॆ. इदूवरॆगिन आगुहोगुगळिंदले मुंदेनागबहुदॆंदु व्यक्तवागि, अदन्नु नानु मनगंडिद्देनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -738,6 +820,11 @@ _धृतराष्ट्रने कहा—_ संजय! अपने �
 Vaishampayana continued, "While saying this, Dhritarashtra the son of Ambika, having learnt that only a small portion of his army was alive, for all his foremost of warriors had died, felt his heart to be exceedingly agitated by grief. The king swooned away.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ हेळि अंबिकासुत धृतराष्ट्रनु तन्न सेनॆयल्लि प्रमुखरु हतरागि कॆलवरु मात्र उळिदिरुवुदन्नु केळि इंद्रियगळु व्याकुलगॊंडु मूर्छॆहोदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवन्नेव तदा धृतराष्ट्रोऽम्बिकासुतः।  
@@ -770,6 +857,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 Partially restored to his senses, he addressed Sanjaya, saying, 'Wait for a moment!' And the king said, 'O son, having heard of this dire calamity, my heart is greatly agitated. My senses are being stupefied, and my limbs are about to be paralysed!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎच्चरतप्पुवागले आ जगतीपतियु “संजय! स्वल्पकाल इल्लिये इरु! महा अप्रियवागिरुवुदन्नु केळि नन्न मनस्सु व्याकुलगॊंडिदॆ!” ऎंदु हेळि कूडले मूर्छितनादनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -820,6 +912,11 @@ Having said these words, Dhritarashtra the son of Ambika, that lord of earth, lo
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ऐसा कहकर अम्बिकानन्दन राजा धृतराष्ट्र भ्रान्तचित्त (मूर्च्छित) हो गये॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि कर्णपर्वदल्लि संजयवाक्य ऎन्नुव नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "084 इन्द्र और बृहस्पतिके स�
 
 इन्द्र और बृहस्पतिके संवादमें सान्त्वनापूर्ण मधुर वचन बोलनेका महत्त्व
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सांत्वनद महत्ववन्नु प्रतिपादिसुव शक्र-बृहस्पति संवाद (1-11).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "084 इन्द्र और बृहस्पतिके स�
 "Sakra said, 'What is that one act, O regenerate one, by accomplishing which with care, a person may become the object of regard with all creatures and acquire great celebrity?'
 
 "Vrihaspati said, 'Agreeableness of speech, O Sakra, is the one thing by practising which a person may become an object of regard with all creatures and acquire great celebrity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “युधिष्ठिर! इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद बृहस्पतियॊडनॆ शक्रन संवादवन्नु उदाहरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -67,6 +77,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “ब्रह्मन्! पुरुषनु यावुदन्नु चॆन्नागि आचरिसि सर्वप्राणिगळिगू प्रियनागुवनो मत्तु शाश्वत महा यशस्सन्नु गळिसुवनो अंथह ऒंदु पदवु यावुदिरबहुदु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -103,6 +118,11 @@ _इन्द्रने पूछा—_ ब्रह्मन्! वह क�
 This is the one thing, O Sakra, which gives happiness to all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बृहस्पतियु हेळिदनु: “शक्र! ’सांत्वन’ ऎन्नुवुदे आ ऒंदु पदवु यावुदरन्नु चॆन्नागि आचरिसुवुदरिंद पुरुषनु सर्वप्राणिगळ प्रियनागुत्तानॆ मत्तु शाश्वत महायशस्सन्नु गळिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सान्त्वमेकपदं शक्र पुरुषः सम्यगाचरन्।  
@@ -128,6 +148,11 @@ _बृहस्पतिजीने कहा—_ इन्द्र! जि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शक्र! ई ऒंदु पदवे सर्वलोकगळिगू सुखदायकवागिदॆ. ऎल्लप्राणिगळॊडनॆयू अदॊंदन्नु आचरिसिद्दे आदरॆ अंथवनु सर्वदा प्रियनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदेकपदं शक्र सर्वलोकसुखावहम् ।  
@@ -151,6 +176,11 @@ _बृहस्पतिजीने कहा—_ इन्द्र! जि�
 <details><summary>Ganguli</summary>
 
 By practising it, one may always obtain the love of all creatures. The person who does not speak a word and whose face is always furrowed with frowns, becomes an object of hatred with all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सततवू मुखगंटिक्किकॊंडु एनन्नू मातनाडदवनु सांत्वनवन्नु आचरिसदे इरुवुदरिंद सर्वजीविगळिगळ द्वेषियागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -183,6 +213,11 @@ By practising it, one may always obtain the love of all creatures. The person wh
 Abstention from agreeable speeches makes him so. That person who, upon beholding others, addresses them first and does so with smiles succeeds in making everyone gratified with him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु नोडि मॊदलु मातनाडिसुव मत्तु नसुनगुत्ता मातनाडुववनन कुरितु लोकवु प्रसन्नवागिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु सर्वमभिप्रेक्ष्य पूर्वमेवाभिभाषते ।  
@@ -211,6 +246,11 @@ Abstention from agreeable speeches makes him so. That person who, upon beholding
 <details><summary>Ganguli</summary>
 
 Even gifts, if not made with agreeable speeches, do not delight the recipients, like rice without curry.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उप्पिनकायि, पल्य मॊदलाद व्यंजनगळिल्लदे ऊटवु हेगॆ ऋचिसुवुदिल्लवो हागॆ सांत्वनद मातुगळिल्लद दानवु यारिगू संतोषवन्नुंटुमाडुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -243,6 +283,13 @@ Even gifts, if not made with agreeable speeches, do not delight the recipients, 
 If even the possessions of men, O Sakra, be taken away with sweet speeches, such sweetness of behaviour succeeds in reconciling the robbed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्र! दानमाडदिद्दरू जीविगळॊडनॆ मधुर स्वरदल्लि मातनाडुववनु ई सर्व लोकगळन्नू सांत्वनदिंद गॆल्लुत्तानॆ. [^bmr_12_085_85_1]
+
+[^bmr_12_085_85_1]: अदानादपि भूतानां ऎंब पाठांतरविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदानादपि भूतानां मधुरामीरयन् गिरम्।  
@@ -273,6 +320,11 @@ If even the possessions of men, O Sakra, be taken away with sweet speeches, such
 A king, therefore, that is desirous of even inflicting chastisement should utter sweet words.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद शिक्षॆयन्नु विधिसलु बयसिदरू तप्पितस्थनिगॆ राजनु सांत्वनवन्नु नीडबेकु. इदरिंद फलविदॆ. अंथवनिंद जनरु उद्विग्नरागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् सान्त्वं प्रयोक्तव्यं दण्डमाधित्सतोऽपि हि।  
@@ -296,6 +348,11 @@ A king, therefore, that is desirous of even inflicting chastisement should utter
 <details><summary>Ganguli</summary>
 
 Sweetness of speech never fails of its purpose, while, at the same time it never pains any heart. A person of good acts and good, agreeable, and sweet speeches, has no equal.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सांत्वन मत्तु स्नेहपूर्वक मधुर मातु इवॆरडु सुकृतगळु. बेरॆयावुदरिंदलू जनरन्नु संग्रहिसलु साध्यविल्ल.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -328,6 +385,11 @@ Sweetness of speech never fails of its purpose, while, at the same time it never
 "Bhishma continued, 'Thus addressed by his priest, Sakra began to act according to those instructions. Do thou also, O son of Kunti, practise this virtue."'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “इदन्नु केळि शक्रनु पुरोहितनु हेळिदुदॆल्लवन्नू माडिदनु. कौंतेय! नीनू कूड हागॆये इदन्नु चॆन्नागि आचरिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः कृतवान् सर्वं यथा शक्रः पुरोधसा।  
@@ -337,6 +399,11 @@ Sweetness of speech never fails of its purpose, while, at the same time it never
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _भीष्मजी कहते हैं—_ कुन्तीनन्दन! अपने पुरोहित बृहस्पतिके ऐसा कहनेपर इन्द्रने सब कुछ उसी तरह किया। इसी प्रकार तुम भी इस सान्त्वनापूर्ण वचनको भलीभाँति आचरणमें लाओ॥११॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांति पर्वद राजधर्म पर्वदल्लि इंद्रबृहस्पतिसंवाद ऎन्नुव ऎंभत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

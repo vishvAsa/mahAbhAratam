@@ -14,6 +14,13 @@ title_full = "313 अध्यात्म, अधिभूत और अधि�
 
 अध्यात्म, अधिभूत और अधिदैवतका वर्णन तथा सात्त्विक, राजस और तामस भावोंके लक्षण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अध्यात्म-अधिभूत-अधिदैवगळ[^bmr_12_301_301_s_1] वर्णनॆ (1-14); सात्त्विक-राजस-तामस गुणगळ स्वभावलक्षणगळ निरूपणॆ (15-27).
+
+[^bmr_12_301_301_s_1]: इल्लि अध्यात्म ऎंदरॆ शरीरक्कॆ संबंधिसिदुदु. अधिभूत ऎंदरॆ महाभूतगळिगॆ संबंधिसिदुदु मत्तु अधिदैवत ऎंदरॆ अदक्कॆ अधिकारि देवतॆगॆ संबंधिसिदुदु.
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +39,11 @@ title_full = "313 अध्यात्म, अधिभूत और अधि�
 <details><summary>Ganguli</summary>
 
 "Yajnavalkya said, I have, one after another, told thee the order of the creation, with their total number, of the various principles, as also the extent of the duration of each.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याज्ञवल्क्यनु हेळिदनु: “तत्त्वदर्शि ब्राह्मणरु ऎरडु कालुगळन्नु अध्यात्मवॆंदु हेळुत्तारॆ. होगबेकाद स्थानवु अधिभूत. विष्णुवु अदर अधिदैवतनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +71,11 @@ _याज्ञवल्क्यजी कहते हैं—_ राजन
 Listen now to me as I tell thee of their destruction. Listen to me how Brahman, who is eternal and undecaying, and who is without beginning and without end, repeatedly creates and destroys all created objects.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तत्त्वार्थदर्शिगळु गुदवन्नु अध्यात्मवॆन्नुत्तारॆ. मलत्यागवु अधिभूत मत्तु मित्रवु अधिदैवतवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पायुरध्यात्ममित्याहुर्यथा तत्त्वार्थदर्शिनः ।  
@@ -78,6 +95,11 @@ Listen now to me as I tell thee of their destruction. Listen to me how Brahman, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+योगनिदर्शवन्नु तिळिदवरु जननेंद्रियवु अध्यात्म. आनंदवु अधिभूत मत्तु प्रजापतियु अधिदैवत ऎंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -102,6 +124,11 @@ Listen now to me as I tell thee of their destruction. Listen to me how Brahman, 
 <details><summary>Ganguli</summary>
 
 When his day expires and night comes, he becomes desirous of sleep. At such a time the unmanifest and holy one urges the Being called Maharudra, who is conscious of his great powers, (for destroying the world).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सांख्यनिदर्शनदंतॆ हस्तगळु अध्यात्मवु. कर्तव्यवु अधिभूत. इंद्रनु अवुगळ अधिदैवत.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -129,6 +156,11 @@ When his day expires and night comes, he becomes desirous of sleep. At such a ti
 Urged by the unmanifest, that Being assuming the form of Surya of hundreds of thousands of rays, divides himself into a dozen portions each resembling a blazing fire. He then consumes with his energy, O monarch, without any loss of time, the four kinds of created beings, viz., viviparous, oviparous, filth-born, and vegetable. Within the twinkling of the eye all mobile and immobile creatures being thus destroyed, the Earth becomes on every side as bare as a tortoise shell.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रुतिनिदर्शनवन्नु तिळिदवरु मातन्नु अध्यात्मवॆंदु हेळुत्तारॆ. हेळबेकादुदन्नु अधिभूतवु. अग्नियु अल्लि अधिदेवतॆयु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वागध्यात्ममिति प्राहुर्यथा श्रुतिनिदर्शिनः ।  
@@ -152,6 +184,11 @@ Urged by the unmanifest, that Being assuming the form of Surya of hundreds of th
 <details><summary>Ganguli</summary>
 
 Having burnt everything on the face of the Earth, Rudra, of immeasurable might, then quickly fills the bare Earth with Water possessed of great force. He then creates the Yuga-fire which dries up that Water (into which the bare Earth has been dissolved).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+श्रुतिनिदर्शनदंतॆ कण्णुगळन्नु अध्यात्मवॆंदु हेळुत्तारॆ. अल्लि रूपवु अधिभूत मत्तु सूर्यनु अधिदैवत.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -179,6 +216,11 @@ Having burnt everything on the face of the Earth, Rudra, of immeasurable might, 
 The Water disappearing, the great element of Fire continues to blaze fiercely. Then comes the mighty Wind of immeasurable force, in his eight forms, who swallows up quickly that blazing fire of transcendent force, possessed of seven flames, and identifiable with the heat existing every creature. Having swallowed up that fire, the Wind courses in every direction, upwards, downwards, and transversely. Then space of immeasurable existent swallowed up that Wind of transcendent energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रुतिनिदर्शनदंतॆ किविगळु अध्यात्मवॆंदु हेळुत्तारॆ. अदरल्लि शब्दवु अधिभूत मत्तु दिक्कुगळु अधिदेवतॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रोत्रमध्यात्ममित्याहुर्यथा श्रुतिनिदर्शिनः ।  
@@ -198,6 +240,11 @@ The Water disappearing, the great element of Fire continues to blaze fiercely. T
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तत्त्वनिदर्शनदंतॆ नालिगॆयन्नु अध्यात्मवॆंदु हेळुत्तारॆ. रसवु इदर अधिभूत मत्तु आपवु अधिदेवतॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -222,6 +269,11 @@ The Water disappearing, the great element of Fire continues to blaze fiercely. T
 <details><summary>Ganguli</summary>
 
 Then Mind cheerfully swallows up that immeasurable Space. Then that Lord of all creatures, viz., Consciousness, who is the Soul of every-thing, swallows up the Mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+श्रुतिनिदर्शनदंतॆ मूगन्नु अध्यात्मवॆंदु हेळुत्तारॆ. गंधवु इदर अधिभूत मत्तु पृथ्वियु अधिदेवतॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -249,6 +301,11 @@ Then Mind cheerfully swallows up that immeasurable Space. Then that Lord of all 
 Consciousness, in his turn, is swallowed up by the Mahat-soul who is conversant with the Past, the Present, and the Future.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तत्त्वबुद्धिविशारदरु चर्मवन्नु अध्यात्मवॆंदु हेळुत्तारॆ. स्पर्शवु इदर अधिभूत मत्तु वायुवु अधिदेवतॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वगध्यात्ममिति प्राहुस्तत्त्वबुद्धिविशारदाः ।  
@@ -268,6 +325,11 @@ Consciousness, in his turn, is swallowed up by the Mahat-soul who is conversant 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्रुतिनिदर्शनदंतॆ मनस्सन्नु अध्यात्मवॆंदु हेळुत्तारॆ. मननमाडबेकादुदु अधिभूत मत्तु चंद्रनु अधिदेवतॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +354,11 @@ Consciousness, in his turn, is swallowed up by the Mahat-soul who is conversant 
 <details><summary>Ganguli</summary>
 
 The incomparable Mahat-soul or Universe is then swallowed up by Sambhu, that Lord of all things, to whom the Yoga attributes of Anima, Laghima, Prapti, etc., naturally inhere, who is regarded as the Supreme and pure Effulgence that is Immutable. His hands and feet extend over every part; his eyes and head and face are everywhere, his ears reach every place, and he exists overwhelming all things.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तत्त्वनिदर्शनदंतॆ अहंकारवन्नु अध्यात्मवॆंदु हेळुत्तारॆ. अभिमानवु अधिभूत मत्तु भवनु अधिदेवतॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -325,6 +392,11 @@ The incomparable Mahat-soul or Universe is then swallowed up by Sambhu, that Lor
 He is the heart of all creatures; His measure is of a digit of the thumb. That Infinite and supreme Soul, that Lord of all, thus swallows up the Universe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदनिदर्शनदंतॆ बुद्धियन्नु अध्यात्मवॆन्नुत्तारॆ. तिळिदुकॊळ्ळबेकादुदु अधिभूत. क्षेत्रज्ञनु अदर अधिदेवतॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बुद्धिरध्यात्ममित्याहुर्यथावदभिदर्शिनः ।  
@@ -350,6 +422,11 @@ He is the heart of all creatures; His measure is of a digit of the thumb. That I
 After this, what remains is the Undecaying and the Immutable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तत्त्वविदुवे! राजन्! सृष्टि, मध्यकाल मत्तु अंत्यकालगळल्लि यथावत्तागि प्रकाशिसुव व्यक्तिगत विभूतिगळन्नु हेळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा ते व्यक्तितो राजन् विभूतिरनुदर्शिता।  
@@ -370,6 +447,11 @@ After this, what remains is the Undecaying and the Immutable.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! प्रकृतियु स्वच्छंददिंद आटवाडुव सलुवागि नूरारु सहस्रारु गुणगळन्नु उंटुमाडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकृतिर्गुणान्‌ विकुरुते स्वच्छन्देनात्मकाम्यया ।  
@@ -389,6 +471,11 @@ After this, what remains is the Undecaying and the Immutable.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु हेगॆ ऒंदु दीपदिंद साविरारु दीपगळन्नु हच्चुवनो हागॆ प्रकृतियु पुरुषन सलुवागि ऒंदु गुणदिंद अनेक गुणगळन्नु सृष्टिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -415,6 +502,11 @@ After this, what remains is the Undecaying and the Immutable.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्त्व, आनंद, उद्रेक, प्रीति, प्रकाश, सुख, शुद्धि, आरोग्य, संतोष, श्रद्धॆ, दीनतॆयिल्लदिरुवुदु, क्रोधविल्लदिरुवुदु, क्षमॆ, धृति, अहिंसता, समता, सत्य, यारिगू ऋणियागदिरुविकॆ, मृदुत्व, लज्जॆ, अचपलतॆ, शौच, सरळतॆ, सदाचार, अलोलुपतॆ, इष्ट-अनिष्ट-वियोगगळल्लि हृदयवु संभ्रमिसदे इरुवुदु, माडिदुदन्नु कॊच्चिकॊळ्ळदे इरुवुदु, दानदिंद सर्ववन्नू त्यागमाडि आत्मानुसंधानमाडुवुदु, इतरर वस्तुविनल्लि निस्प्रुहतॆयिंदिरुवुदु, परोपकारमाडुवुदु, सर्वभूतदयॆ इवॆल्लवु सत्त्वगुणगळॆंदु हेळल्पट्टिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -451,6 +543,11 @@ After this, what remains is the Undecaying and the Immutable.
 <details><summary>Ganguli</summary>
 
 One who is without defect of any kind, who is the Creator of the Past, the Present, and the Future; and who is perfectly faultless, I have thus, O monarch, duly told thee of Destruction.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रूप, ऐश्वर्य, कलह, त्यागद अभाव, निष्करुणॆ, सुख-दुःखगळ उपभोग, परनिंदॆयल्लि आसक्ति, वाद-विवादगळल्लि अभिरुचि, अहंकार, माननीयरन्नु सत्करिसदिरुवुदु, चिंतॆ, वैरभाव, संताप, परवित्तवन्नु अपहरिसुवुदु, निर्लज्जॆ, कुटिलतॆ, बेदबुद्धि, क्रौर्य, काम, क्रोध, मद, दर्प, द्वेष, हॆच्चुमातु – इवॆल्लवू रजस्सिन गुणगळॆंदु हेळल्पट्टिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -502,6 +599,11 @@ One who is without defect of any kind, who is the Creator of the Past, the Prese
 I shall now discourse to thee on the subjects of Adhyatma, Adhibhuta, and Adhidaivata.--'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मोह, अज्ञान, कत्तलॆ, कग्गत्तलॆ – इवु तमोगुणद लक्षणगळु. क्रोधवन्नु कत्तलॆयॆंदु हेळुत्तारॆ. कग्गत्तलॆयु मरणवॆंदु हेळुत्तारॆ. यावागलू तिन्नुत्तिरबेकॆंब आसॆ, ऎष्टु ऊटमाडिदरू तृप्तियागदे इरुवुदु, ऎष्टु कुडिदरू तृप्तियागदे इरुवुदु, दुर्गंधयुक्त मलिन बट्टॆगळन्नु धरिसुवुदु, अनुचित विहार, मलगुवुदु, मत्तु यावागलू सुम्मने कुळितिरुवुदरल्लि हॆच्चिन आसक्ति, हगलु निद्दॆ, वाद-विवाद मत्तु प्रमादगळल्लि प्रीति, नृत्य-गीत-विविध वाद्यसंगीतगळल्लि अति श्रद्धॆ, धर्मकार्यगळ कुरितु द्वेष -इवुगळॆल्लवू तमस्सिन गुणगळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मोहोऽप्रकाशस्तामिस्रमन्धतामिस्रसंज्ञितम् ।  
@@ -517,6 +619,11 @@ I shall now discourse to thee on the subjects of Adhyatma, Adhibhuta, and Adhida
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मोह, अप्रकाश (अज्ञान), तामिस्र और अन्धतामिस्र—ये सब तमोगुणके लक्षण हैं। इनमें तामिस्र क्रोधका वाचक है और अन्धतामिस्र मरणका। भोजनमें रुचिका न होना, खानेकी वस्तुओंसे तृप्ति या संतोषका अभाव अथवा कितना ही भोजन क्यों न मिले, उसे पर्याप्त न मानना, पीनेकी वस्तुओंसे कभी तृप्त न होना, दुर्गन्धयुक्त वस्त्र, अनुचित विहार, मलिन शय्या और आसनोंका सेवन, दिनमें सोना, अत्यन्त वाद-विवादमें और प्रमादमें अत्यन्त आसक्त रहना, अज्ञानवश नाच-गीत और नाना प्रकारके बाजोंमें श्रद्धा, नाना प्रकारके धर्मोंसे द्वेष—ये तमोगुणके लक्षण हैं॥२५—२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि याज्ञवल्क्यजनकसंवाद ऎन्नुव मुन्नूराऒंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

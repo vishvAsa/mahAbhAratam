@@ -20,6 +20,11 @@ title_full = "009 वरुणकी सभाका वर्णन"
 
 वरुणकी सभाका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वरुणसभॆय वर्णनॆ (1-23)
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "009 वरुणकी सभाका वर्णन"
 <details><summary>Ganguli</summary>
 
 'Narada said--O Yudhishthira, the celestial Sabha of Varuna is unparalleled in splendour. In dimensions it is similar to that of Yama. Its walls and arches are all of pure white.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “युधिष्ठिर! वरुणन दिव्य सितप्रभा सभॆयु शुभप्राकारतोरणगळिंद कूडिद्दु प्रमाणदल्लि यमन सभॆयंतॆये इदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! व�
 <details><summary>Ganguli</summary>
 
 It hath been built by Viswakarma (the celestial architect) within the waters. It is surrounded on all sides by many celestial trees made of gems and jewels and yielding excellent fruits and flowers. And many plants with their weight of blossoms, blue and yellow, and black and darkish, and white and red, that stand there, or excellent bowers around. Within those bowers hundreds and thousands of birds of diverse species, beautiful and variegated, always pour forth their melodies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीरिनल्लि विश्वकर्मनु अदन्नु निर्मिसिद्दनु. अदु दिव्य रत्नमय फलपुष्पगळन्नु नीडुव वृक्षगळिंद आवृतगॊंडिदॆ. बेरॆ बेरॆ बण्णगळ - नीलि, हळदि, कप्पु, बिळि, कॆंपु - हूविन हासिगॆ इदॆ. मत्तु अल्लि पुष्पगुच्छगळिंद तुंबिद बळ्ळिगळू इवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -137,6 +152,11 @@ The atmosphere of that mansion is extremely delightful, neither cold nor hot.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि नाना रूपद वर्णिसलाध्य सुंदर नूरारु सहस्रारु मृदुस्वरगळ पक्षिगळु अल्लल्लि हाराडुत्तिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा शकुनयस्तस्यां विचित्रा मधुरस्वराः।  
@@ -165,6 +185,11 @@ The atmosphere of that mansion is extremely delightful, neither cold nor hot.
 <details><summary>Ganguli</summary>
 
 Owned by Varuna, that delightful assembly house of pure white consists of many rooms and is furnished with many seats.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ सभॆयल्लि एनन्नु मुट्टिदरू सुखवागिरुत्तदॆ. शीतवू इल्ल उष्णवू इल्ल. वरुणनु पालिसुत्तिरुव आ रम्य श्वेत सभॆयल्लि हलवारु कॊठडिगळु आसनगळु इवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -198,6 +223,11 @@ Owned by Varuna, that delightful assembly house of pure white consists of many r
 There sitteth Varuna attired in celestial robe, decked in celestial ornaments and jewels, with his queen, adorned with celestial scents and besmeared with paste of celestial fragrance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अल्लि वरुणनु वरुणियॊडनॆ दिव्यरत्नांबरगळन्नु धरिसि भूषणगळिंद शोभितनागि कुळितिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्यामास्ते स वरुणो वारुण्या च समन्वितः।  
@@ -226,6 +256,11 @@ There sitteth Varuna attired in celestial robe, decked in celestial ornaments an
 <details><summary>Ganguli</summary>
 
 The Adityas wait upon and worship the illustrious Varuna, the lord of the waters.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! हार-आभरणगळन्नु धरिसि, दिव्यमालॆगळन्नु कॆळगॆ हासिरुव आदित्यरु अल्लि जलेश्वर वरुणनन्नु उपासिसुत्तारॆ. अदे रीति, नाग वासुकि, तक्षक, ऐरावत कृष्ण, लोहित, पद्म, चित्र, वीर्यवंत कंबल, अश्वतर, नाग धृतराष्ट्र, बलाहक, मणिमान्, कुंडलधर, कर्कोटक, धनंजय, प्रह्लाद, मूषिकाद, मत्तु जनमेय ऎल्लरू पताक मंडलगळिंद शोभितरागि हॆडॆयन्नु ऎत्ति, इवरु मत्तु इन्नू इतर बहळष्टु सर्पगळु महात्म वरुणनन्नु उपासनॆमाडि रोगगळिंद हॊरतागिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -368,6 +403,11 @@ and Prahlada and Mushikada, and Janamejaya,--all having auspicious marks and man
 <details><summary>Ganguli</summary>
 
 And, O king, Vali the son of Virochana, and Naraka the subjugator of the whole Earth; Sanghraha and Viprachitti, and those Danavas called Kalakanja; and Suhanu and Durmukha and Sankha and Sumanas and also Sumati; and Ghatodara, and Mahaparswa, and Karthana and also Pithara and Viswarupa, Swarupa and Virupa, Mahasiras; and Dasagriva, Vali, and Meghavasas and Dasavara; Tittiva, and Vitabhuta, and Sanghrada, and Indratapana--these Daityas and Danavas, all bedecked with ear-rings and floral wreaths and crowns, and attired in the celestial robes, all blessed with boons and possessed of great bravery, and enjoying immortality, and all well of conduct and of excellent vows, wait upon and worship in that mansion the illustrious Varuna, the deity bearing the noose as his weapon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजा बलि, विरोचन, पृथ्वियन्नु जयिसिद नरक, प्रह्लाद, विप्रचित्ति, सर्व कालकंजरु, सुहनु, दुर्मुख, शंख, सुमन, सुमति, स्वन, घटोदर, महापार्श्व, कथन, पिठर, विश्वरूप, सुरूप, विरूप, महाशिर, दशग्रीव, वालि, मेघवास, दशावर, कैटभ, विट्टथ, संह्लाद, इंद्रतापन, दैत्य दानव पंगडगळु - तम्म हॊळॆयुव कुंडलगळु, ऎल्लरू मालॆगळन्नु किरीटगळन्नु धरिसि, दिव्य वस्त्रगळन्नु धरिसि, ऎल्लरू शूररू, वरगळन्नु पडॆदवरू, मृत्युवन्नु जयिसिदवरू, सदा धर्मपाशदल्लिरुव, सर्व सुचरितव्रतरू आ महात्म वरुणदेवनन्नु उपासिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -566,6 +606,11 @@ The points of the heavens, the Earth, and all the Mountains, as also every speci
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! हागॆये नाल्कु समुद्रगळु, नदी भागीरथि, कालिंदी, विदिशा, वेण्ण, वेगवाहिनी नर्मदा, विपाशा, शतद्रु, चंद्रभाग, सरस्वती, इरावती, वित, सिंधु, देवनदि, गोदावरी, कृष्णवेणि, कावेरि, सरिद्वरा, इवु मत्तु इतर नदिगळु, तीर्थगळु, सरोवरगळु, बाविगळु, कारंजिगळु देहवंतरागि, हॊंड-कॆरॆगळु देहवंतरागि, दिक्कुगळु, भूमि, सर्व पर्वतगळु, सर्व जलचरगळु महात्मनन्नु उपासिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरितः सर्वतश्चान्यास्तीर्थानि च सरांसि च।  
@@ -600,6 +645,11 @@ The points of the heavens, the Earth, and all the Mountains, as also every speci
 <details><summary>Ganguli</summary>
 
 And various tribes of Gandharvas and Apsaras, devoted to music, both vocal and instrumental, wait upon Varuna, singing eulogistic hymns unto him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गीत, वाद्यगळिंद अल्लि ऎल्ल गंधर्व अप्सर गणगळु ऒट्टिगे वरुणनन्नु स्तुतिसुत्तिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -694,6 +744,11 @@ And the chief minister of Varuna, Sunabha by name, surrounded by his sons and gr
 These all, in their personified forms, worship the deity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रत्नवंत पर्वतगळु मत्तु अल्लि कंडुबरुव औषध रसगळु ऎल्लवू रूपताळि आ ईश्वरनन्नु उपासिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे विग्रहवन्तस्ते तमीश्वरमुपासते ॥ २९ ॥
@@ -724,6 +779,11 @@ These all, in their personified forms, worship the deity.
 O bull of the Bharata race, such is the assembly room of Varuna seen by me before, in the course of my wanderings. Listen now to the account I give of the assembly room of Kuvera.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! स्वयं नाने हिंदॆ वरुणन सभॆगॆ हारि होगि नोडिद्देनॆ. ईग कुबेरन रम्य सभॆय कुरितु केळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा मया सम्पतता वारुणी भरतर्षभ।  
@@ -733,6 +793,11 @@ O bull of the Bharata race, such is the assembly room of Varuna seen by me befor
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतश्रेष्ठ! पहले सब ओर घूमते हुए मैंने वरुणजीकी इस रमणीय सभाका भी दर्शन किया है। अब तुम कुबेरकी सभाका वर्णन सुनो॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि सभापर्वदल्लि सभा पर्वदल्लि वरुणसभावर्णनॆ ऎन्नुव ऒंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

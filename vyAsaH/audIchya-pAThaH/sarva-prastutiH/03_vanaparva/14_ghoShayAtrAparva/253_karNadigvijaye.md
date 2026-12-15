@@ -14,6 +14,11 @@ title_full = "253 भीष्मका कर्णकी निन्दा �
 
 भीष्मका कर्णकी निन्दा करते हुए दुर्योधनको पाण्डवोंसे संधि करनेका परामर्श देना, कर्णके क्षोभपूर्ण वचन और दिग्विजयके लिये प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवर शौर्यवन्नु हॊगळुत्ता मत्तु कर्णन हेडितनवन्नु तॆगळुत्ता भीष्मनु संधिय कुरितु सूचिसुवुदु (1-10). भीष्मन मातन्नु केळि दुर्योधननु जोरागि नक्कु तन्न मित्ररॊंदिगॆ सभात्याग माडिदुदु; भीष्मनु नाचि तन्न मनॆगॆ तॆरळिदुदु (11-12). पांडवरु माडिद राजसूयवन्नु माडबेकॆंदु मुंदाद दुर्योधननिगॆ युधिष्ठिर-धृतराष्ट्ररिरुवागले इदन्नु माडलिक्कागुवुदिल्लवॆंदू, बदलागि वैष्णव यज्ञवन्नु माडबहुदॆंदू पुरोहितरु तिळिसुवुदु (13-33). यज्ञक्कॆ तयारि (34-37).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "253 भीष्मका कर्णकी निन्दा �
 <details><summary>Ganguli</summary>
 
 Janamejaya said, "When the high-souled sons of Pritha were living in the forest, what did those foremost of men and mighty archers--the sons of Dhritarashtra--do?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “महात्म पार्थरु आ वनदल्लि वासिसुत्तिरलु, महेष्वास धार्तराष्ट्ररु, वैकर्तन कर्ण, महाबल शकुनि, भीष्म, द्रोण, मत्तु कृपरु एनु माडिदरु? सत्तम! अदन्नु ननगॆ हेळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -95,6 +105,11 @@ And what did the offspring of the Sun, Karna, and the mighty Sakuni, and Bhishma
 Vaisampayana said, "When, O mighty king, in this manner the Pandavas had gone, leaving Suyodhana, and when, having been liberated by Pandu's sons, he had come to Hastinapura, Bhishma said these words to the son of Dhritarashtra, 'O child, I had told thee before, when thou wert intent upon going to the hermitage that thy journey did not please me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महाराज! हीगॆ सुयोधननन्नु बिडिसि पांडवरु हॊरटु होगलु, पांडुनंदनरिंद मोक्षितनागि हस्तिनापुरक्कॆ मरळिद धार्तराष्ट्रनिगॆ भीष्मनु ई मातन्नु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं गतेषु पार्थेषु विसृष्टे च सुयोधने।  
@@ -122,6 +137,11 @@ _वैशम्पायनजीने कहा—_ महाराज! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“मगने! आ तपोवनक्कॆ नीनु होगुव मॊदले होगुवुदु ननगॆ इष्टवागुत्तिल्लवॆंदु निनगॆ हेळिद्दॆ. आदरॆ नीनु अदरंतॆ माडलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -152,6 +172,11 @@ _वैशम्पायनजीने कहा—_ महाराज! प�
 <details><summary>Ganguli</summary>
 
 But thou didst do so.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदरिंदागि वीर! शत्रुगळिंद बलात्कारवागि सॆरॆहिडियल्पट्टु, धर्मज्ञ पांडवरिंद बिडिसल्पट्टरू निनगॆ नाचिकॆयागुत्तिल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -190,6 +215,11 @@ But thou didst do so.
 And as a consequence, O hero, wert thou forcibly taken captive by the enemy, and wert delivered by the Pandavas versed in morality. Yet art thou not ashamed. Even in the presence of thee, O son of Gandhari, together with thy army, did the Suta's son, struck with panic, fly from the battle of the Gandharvas, O king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गांधारे! विशांपते! निन्न मत्तु निन्न सैन्यद प्रत्यक्षदल्लिये गंधर्वर भयदिंद सूतपुत्रनु रणदिंद ओडिहोगलिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्यक्षं तव गान्धारे ससैन्यस्य विशाम्पते ॥ ६ ॥  
@@ -215,6 +245,11 @@ And as a consequence, O hero, wert thou forcibly taken captive by the enemy, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! नृपात्मज! आ निन्न सेनॆयु कष्टदिंद रोदिसुत्तिरुवाग महात्म पांडवर विक्रमवन्नु नोडिदुदरॊंदिगॆ सूतपुत्र दुर्मति कर्णनन्नू नोडिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -253,6 +288,11 @@ And as a consequence, O hero, wert thou forcibly taken captive by the enemy, and
 And, O foremost of kings, O son of the monarch! while thou with thy army wert crying distressfully, thou didst witness the prowess of the high-souled Pandavas, and also, O mighty-armed one, of the wicked son of the Suta, Karna. O best of kings, whether in the science of arms, or heroism, or morality, Karna, O thou devoted to virtue, is not a fourth part of the Pandavas. Therefore, for the welfare of this race, the conclusion of peace is, I think, desirable with the high-souled Pandavas."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपोत्तम! धर्मवत्सल! धनुर्वेददल्लियागली, शौर्यदल्लियागली, अथवा धर्मदल्लियागली कर्णनु पांडवर कालुभागदष्टू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णस्य च महाबाहो सूतपुत्रस्य दुर्मतेः ॥ ८ ॥  
@@ -282,6 +322,11 @@ And, O foremost of kings, O son of the monarch! while thou with thy army wert cr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद ई कुलद वृद्धिगागि, जगळवन्नु कॊनॆगॊळिसुवुदक्कागि महात्म पांडवरॊंदिगॆ संधिमाडिकॊळ्ळुवुदे श्रेष्ठवॆंदु ननगन्निसुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादहं क्षमं मन्ये पाण्डवैस्तैर्महात्मभिः।  
@@ -306,6 +351,11 @@ And, O foremost of kings, O son of the monarch! while thou with thy army wert cr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! भीष्मनु हीगॆ हेळलु धार्तराष्ट्र जनेश्वरनु जोरागि नक्कु सौबलनॊंदिगॆ हॊर होदनु. अवनु हॊरटु होदुदन्नु तिळिदु कर्ण दुःशासनादिगळु कूड आ महेष्वास, महाबल, धार्तराष्ट्रनन्नु हिंबालिसि होदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -363,6 +413,11 @@ And, O foremost of kings, O son of the monarch! while thou with thy army wert cr
 And seeing them gone, Bhishma, the grandfather of the Kurus, hung down his head from shame, and then, O king, went to his own quarters.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवरु हॊरटुहोदुदन्नु नोडिद कुरुपितामह भीष्मनु नाचिकॆयिंद तलॆतग्गिसि, तन्न मनॆगॆ तॆरळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्तु सम्प्रस्थितान्‌ दृष्ट्‌वा भीष्मः कुरुपितामहः।  
@@ -394,6 +449,11 @@ And seeing them gone, Bhishma, the grandfather of the Kurus, hung down his head 
 And, O mighty monarch, when Bhishma had left, that lord of men, Dhritarashtra's son came there again, and began to consult with his counsellors, 'What is it that is good for me? What remaineth to be done?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! भीष्मनु होद नंतर जनाधिप धार्तराष्ट्रनु पुनः बंदु तन्न मंत्रिगळॊंदिगॆ समालोचनॆ माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गते भीष्मे महाराज धार्तराष्ट्रो जनेश्वरः।  
@@ -417,6 +477,11 @@ And, O mighty monarch, when Bhishma had left, that lord of men, Dhritarashtra's 
 <details><summary>Ganguli</summary>
 
 And how we can most effectively bring about the good we shall discuss to-day.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! “नमगॆ श्रेयस्करवादुदु यावुदु? याव कॆलसवन्नु माडुवुदिदॆ? हेगॆ नावु ऒळ्ळॆयदन्नु माडबहुदु?” ऎंदु अवनु मंत्रलोचनॆ माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

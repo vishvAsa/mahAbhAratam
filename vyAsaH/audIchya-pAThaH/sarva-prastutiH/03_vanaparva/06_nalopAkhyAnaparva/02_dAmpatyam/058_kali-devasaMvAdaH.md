@@ -14,6 +14,11 @@ title_full = "058 देवताओंके द्वारा नलके �
 
 देवताओंके द्वारा नलके गुणोंका गान और उनके निषेध करनेपर भी नलके विरुद्ध कलियुगका कोप
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+लोकपालकरु हिंदिरुगुत्तिरुवाग मार्गदल्लि द्वापरनॊडनॆ दमयंतियन्नु बयसि स्वयंवरक्कॆ बरुत्तिरुव कलियन्नु नोडिदुदु (1); स्वयंवरदल्लि दमयंतियु देवतॆगळ मध्यदल्लि मनुष्यनन्नु वरिसिदळॆंदु केळि कलियु कोपगॊंडिदुदु (2-6); अदक्कॆ अवरे सम्मति नीडिदरॆंदू, शपिसुव अवश्यकतॆयिल्लवॆंदू हेळि इंद्रादिगळु तॆरळिदुदु (7-11). तानु नलनन्नु हिडियुत्तेनॆ, अदक्कॆ द्वापरनु दाळगळागि सहाय माडबेकॆंदु कलियु निश्चयिसिदुदु (12-13).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "058 देवताओंके द्वारा नलके �
 <details><summary>Ganguli</summary>
 
 "Vrihadaswa said, 'When the blazing guardians of the worlds were returning after the daughter of Bhima had chosen Naishadha, on their way they met Dwapara with Kali approaching towards them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “नैषधनु भैमियिंद वरिसल्पट्ट नंतर महौजस लोकपालकरु तॆरळुत्तिरुवाग द्वापरन जॊतॆगूडि बरुत्तिद्द कलियन्नु कंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 And seeing Kali, Sakra the slayer of Vala and Vritra, said, 'O Kali, say whither thou art going with Dwapara.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलवृत्रह शक्रनु कलियन्नु नोडि केळिदनु: “कलि! द्वापरनन्नॊडगूडि ऎल्लिगॆ होगुत्तिरुवॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाब्रवीत् कलिं शक्रः सम्प्रेक्ष्य बलवृत्रहा।  
@@ -89,6 +104,11 @@ And seeing Kali, Sakra the slayer of Vala and Vritra, said, 'O Kali, say whither
 And thereupon Kali replied unto Sakra, 'Going to Damayanti's Swayamvara, will I obtain her (for my wife), as my heart is fixed upon that damsel.' Hearing this, Indra said with a smile, 'That Swayamvara is already ended. In our sight she hath chosen Nala for her husband.' Thus answered by Sakra, Kali, that vilest of the celestials, filled with wrath, addressing all those gods spake, 'Since in the presence of the celestials she hath chosen a mortal for her lord, it is meet that she should undergo a heavy doom.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कलियु शक्रनिगॆ उत्तरिसिदनु: “दमयंतिय स्वयंवरक्कॆ होगुत्तिद्देनॆ. अल्लि नानु अवळन्नु वरिसुत्तेनॆ, याकॆंदरॆ नन्न मनस्सु अवळिगागिये मारिहोगिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीत् कलिः शक्रं दमयन्त्याः स्वयंवरम्।  
@@ -108,6 +128,11 @@ And thereupon Kali replied unto Sakra, 'Going to Damayanti's Swayamvara, will I 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु नगुत्ता हेळिदनु: “स्वयंवरवु मुगिदु होयितु! नन्न ऎदुरिनल्लिये अवळु राज नलनन्नु पतियन्नागि वरिसिदळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +159,11 @@ And thereupon Kali replied unto Sakra, 'Going to Damayanti's Swayamvara, will I 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रन ई मातुगळन्नु केळि कलियु कोपसमन्वितनादनु. आ ऎल्ल देवतॆगळन्नु उद्देशिसि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु शक्रेण कलिः कोपसमन्वितः।  
@@ -153,6 +183,11 @@ And thereupon Kali replied unto Sakra, 'Going to Damayanti's Swayamvara, will I 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“देवतॆगळ मध्यदल्लि ऒब्ब मनुष्यनन्नु पतियन्नागि आरिसिकॊंडरॆ अवळिगॆ निजवागियू विपुल दंडवे दॊरॆयबेकु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +220,11 @@ And thereupon Kali replied unto Sakra, 'Going to Damayanti's Swayamvara, will I 
 Upon hearing these words of Kali, the celestials answered, 'It is with our sanction that Damayanti hath chosen Nala.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कलिय ई मातुगळिगॆ दिवौकसरु उत्तरिसिदरु: “दमयंतियु नलनन्नु वरिसलु नावे सम्मतियन्नु नीडिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ते तु कलिना प्रत्यूचुस्ते दिवौकसः।  
@@ -215,6 +255,15 @@ Upon hearing these words of Kali, the celestials answered, 'It is with our sanct
 <details><summary>Ganguli</summary>
 
 What damsel is there that would not choose king Nala endued with every virtue? Well-versed in all duties, always conducting himself with rectitude, he hath studied the four Vedas together with the Puranas that are regarded as the fifth. Leading a life of harmlessness unto all creatures, he is truth-telling and firm in his vows, and in his house the gods are ever gratified by sacrifices held according to the ordinance. In that tiger among men--that king resembling a Lokapala, is truth, and forbearance, and knowledge, and asceticism, and purity and self-control, and perfect tranquillity of soul.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यथावत्तागि व्रतचरित, अखिल धर्ववन्नू तिळिदिरुव, सर्वगुणोपेत नृप नलनन्नु यारुतानॆ वरिसुवुदिल्ल?
+
+सत्य, धृति, दान, तप, शौच, दम, मत्तु शम आ पुरुषव्याघ्रनल्लि नॆलॆगॊंडिवॆ; आ नृपनु लोकपालकरिगॆ समनागिद्दानॆ.
+
+कलि! इंतह सद्गुणि नलनन्नु शपिसलु इच्छिसुववनु तन्नन्नु ताने शपिसि तन्नन्नु ताने हत्यॆमाडिकॊळ्ळुव मूढनंतॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -268,6 +317,11 @@ What damsel is there that would not choose king Nala endued with every virtue? W
 O Kali, the fool that wisheth to curse Nala bearing such a character, curseth himself, and destroyeth himself by his own act. And, O Kali, he that seeketh to curse Nala crowned with such virtues, sinketh into the wide bottomless pit of hell rife with torments.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कलि! अंथवनु कृच्छ्र नरकदल्लि तुंबा समय अगाध नोवन्नु अनुभविसुत्तानॆ.” कलि मत्तु द्वापररिगॆ ई रीति हेळिद देवतॆगळु दिवक्कॆ तॆरळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवंगुणं नलं यो वै कामयेच्छपितुं कले।  
@@ -296,6 +350,13 @@ O Kali, the fool that wisheth to curse Nala bearing such a character, curseth hi
 Having said this to Kali and Dwapara, the gods went to heaven. And when the gods had gone away, Kali said unto Dwapara, 'I am ill able, O Dwapara, to suppress my anger. I shall possess Nala, deprive him of his kingdom, and he shall no more sport with Bhima's daughter. Entering the dice, it behoveth thee to help me.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु होदनंतर कलियु द्वापरनिगॆ हेळिदनु: “नन्न कोपवन्नु सहिसलु साध्यवागुत्तिल्ल द्वापर! नलनन्नु हिडियुत्तेनॆ.
+
+अवनन्नु राज्यभ्रंशनन्नागि माडुत्तेनॆ; मत्तु अवनु भैमिय जॊतॆ रमिसदंतॆ माडुत्तेनॆ. नीनु दाळगळन्नु प्रवेशिसि ननगॆ सहायवन्नु माडबेकु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गतेषु देवेषु कलिर्द्वापरमब्रवीत्।  
@@ -307,6 +368,11 @@ Having said this to Kali and Dwapara, the gods went to heaven. And when the gods
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर देवताओंके चले जानेपर कलियुगने द्वापरसे कहा—‘द्वापर! मैं अपने क्रोधका उपसंहार नहीं कर सकता। नलके भीतर निवास करूँगा और उन्हें राज्यसे वंचित कर दूँगा। जिससे वे दमयन्तीसे रमण नहीं कर सकेंगे। तुम्हें भी जूएके पासोंमें प्रवेश करके मेरी सहायता करनी चाहिये’॥१३-१४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि नलोपाख्यानदल्लि कलिदेवसंवाद ऎन्नुव ऐवत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

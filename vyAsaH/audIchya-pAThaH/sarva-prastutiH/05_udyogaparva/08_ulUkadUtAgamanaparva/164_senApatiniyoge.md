@@ -14,6 +14,11 @@ title_full = "164 पाण्डव-सेनाका युद्धके �
 
 पाण्डव-सेनाका युद्धके मैदानमें जाना और धृष्टद्युम्नके द्वारा योद्धाओंकी अपने-अपने योग्य विपक्षियोंके साथ युद्ध करनेके लिये नियुक्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनु सेना नायकत्ववन्नु धृष्टद्युम्ननिगॆ नीडिदुदु (1-4). तन्न सेनॆयल्लिरुव ऒब्बॊब्ब रथिगळिगॆ कौरव सेनॆय रथिगळन्नु प्रत्येक प्रत्येक गुरियागि गुरुतिसिकॊळ्ळुवुदु (5-12).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "164 पाण्डव-सेनाका युद्धके �
 <details><summary>Ganguli</summary>
 
 'Sanjaya said, 'Having listened to Uluka's words, Yudhishthira, the son of Kunti, moved his army headed by Dhrishtadyumna and others.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “उलूकन मातन्नु केळि कुंतीपुत्र युधिष्ठिरनु धृष्टद्युम्नन नायकत्वदल्लिद्द सेनॆयन्नु हॊरडिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _संजय कहते हैं—_ राजन्! इधर उलूक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पदातिगळिंद, आनॆगळिंद, रथगळिंद, अश्ववृंदगळिंद कूडिद चतुर्विध बलवु पृथ्वियन्ने नडुगिसुवंतॆ भयंकरवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पदातिनीं नागवतीं रथिनीमश्ववृन्दिनीम् ।  
@@ -82,6 +97,11 @@ _संजय कहते हैं—_ राजन्! इधर उलूक
 <details><summary>Ganguli</summary>
 
 And that vast army commanded by Dhrishtadyumna, consisting of four kinds of forces, viz., foot-soldiers and elephants and cars and cavalry, terrible, and immovable like the earth herself, and guarded by mighty car-warriors led by Bhimasena and Arjuna, could be compared to the vast ocean lying in stillness. And at the head of that vast force was that mighty bowman, the prince of Panchalas, invincible in battle, viz., Dhrishtadyumna, desirous of obtaining Drona for his antagonist.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेननिंद, अर्जुननिंद मत्तु महारथिगळिंद रक्षितवाद धृष्टद्युम्नन वशदल्लिद्द आ सेनॆयु तिमिंगिलगळिंद तुंबिद सागरदंतॆ असाध्यवागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +129,11 @@ And that vast army commanded by Dhrishtadyumna, consisting of four kinds of forc
 And Dhrishtadyumna began to select combatants (from his own army) for pitting them against particular warriors of the hostile force.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदर मुंदॆ महेष्वास, युद्धदुर्मद, द्रोणनन्नु अरसुत्तिरुव पांचाल धृष्टद्युम्ननु सेनॆयन्नु करॆदुकॊंडु होगुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यास्त्वग्रे महेष्वासः पाञ्चाल्यो युद्धदुर्मदः।  
@@ -132,6 +157,11 @@ And Dhrishtadyumna began to select combatants (from his own army) for pitting th
 <details><summary>Ganguli</summary>
 
 And he gave orders unto his car-warriors, suited to their strength and courage.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यथाबलवागि, उत्साहविद्दंतॆ रथिगळन्नु सूचिसलागित्तु: सूतपुत्रनिगॆ अर्जुन, दुर्योधननिगॆ भीम, अश्वत्थामनिगॆ नकुल, कृतवर्मनिगॆ शैब्य, सैंधवनिगॆ वार्ष्णेय युयुधाननन्नु इडलायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -164,6 +194,11 @@ And he gave orders unto his car-warriors, suited to their strength and courage.
 <details><summary>Ganguli</summary>
 
 And he pitted Arjuna against the Suta's son (Karna), Bhima against Duryodhana, Dhrishtaketu against Salya, Uttamaujas against Gautama's son (Kripa), Nakula against Kritavarman, Yuyudhana against the ruler of the Sindhus (Jayadratha). And he placed Sikhandin in the van, pitting him against Bhishma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शिखंडियन्नु प्रमुखवागि भीष्मनिगॆ, सहदेवनन्नु शकुनिगॆ, चेकिताननन्नु शलनिगॆ, धृष्टकेतुवन्नु शल्यनिगॆ, गौतमनिगॆ उत्तमौजसनन्नु, मत्तु ऐवरु द्रौपदेयरन्नु त्रिगर्तरिगॆ इडलायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -218,6 +253,11 @@ And he urged Sahadeva against Sakuni, and Chekitana against Sala, and the five s
 And he urged Subhadra's son (Abhimanyu) against Vrishasena (the son of Karna), and also against all the rest of the kings, for he regarded Abhimanyu as superior to Arjuna himself in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सौभद्रनन्नु वृषसेननिगॆ मत्तु उळिद महीक्षितरिगॆ इरिसलायितु. एकॆंदरॆ अवनन्नु पार्थनिगिंतलू समर्थनॆंदु तिळियलागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृषसेनाय सौभद्रं शेषाणां च महीक्षिताम्।  
@@ -242,6 +282,11 @@ And he urged Subhadra's son (Abhimanyu) against Vrishasena (the son of Karna), a
 <details><summary>Ganguli</summary>
 
 And distributing his warriors thus, individually and collectively, that mighty bowman, of the hue of blazing fire, kept Drona for his own share. And that leader of leaders of troops, the mighty and intelligent bowman Dhrishtadyumna, having arrayed his troops duly, waited for battle with a firm heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति योधरन्नु प्रत्येकवागि अथवा ऒट्टिगॆ विभजिसि महेष्वास ज्वालवर्णियु द्रोणनन्नु तन्न पालिगॆ इरिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -282,6 +327,11 @@ And distributing his warriors thus, individually and collectively, that mighty b
 And having arrayed the combatants, as indicated above, of the Pandavas, he waited, with collected mind, on the field for securing victory to the sons of Pandu.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग महेष्वास सेनापति मेधावी धृष्टद्युम्ननु विधिवत्तागि व्यूहवन्नु रचिसि युद्धक्कॆ धृतमनस्कनागि यथावत्तागि पांडवर सेनॆयन्नु आयोजिसि पांडुपुत्रर जयक्कागि रणवन्नु सिद्धगॊळिसि निंतनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विधिवद् व्यूह्य मेधावी युद्धाय धृतमानसः ॥ ११ ॥  
@@ -292,6 +342,11 @@ And having arrayed the combatants, as indicated above, of the Pandavas, he waite
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उनके मनमें युद्धके लिये दृढ निश्चय था। मेधावी धृष्टद्युम्नने पाण्डवोंकी पूर्वोक्त सेनाओंकी विधिपूर्वक व्यूहरचना करके उन सबको युद्धके लिये नियुक्त किया। तत्पश्चात् वे पाण्डवोंकी विजयके लिये संनद्ध होकर समरांगणमें खड़े हुए॥११-१२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि रथाथिरथसंख्यान पर्वदल्लि सेनापतिनियोगदल्लि नूराअरवत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

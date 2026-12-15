@@ -14,6 +14,11 @@ title_full = "188 अम्बाका राजा द्रुपदके �
 
 अम्बाका राजा द्रुपदके यहाँ कन्याके रूपमें जन्म, राजा तथा रानीका उसे पुत्ररूपमें प्रसिद्ध करके उसका नाम शिखण्डी रखना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीष्मनिगॆ प्रतीकारवन्नुंटुमाडुववनु बेकॆंदु द्रुपदनु शिवनल्लि बेडिकॊळ्ळलु शिवनु “निनगॆ हॆण्णु मत्तु गंडागिरुवुदु आगुत्तदॆ” ऎंदु हेळिदुदु (1-6). द्रुपदन पत्नियु तनगॆ मगळु हुट्टिद्दरू गंडु मगनु हुट्टिद्दानॆ ऎंदु गंडनिगॆ सुळ्ळुहेळि अवळिगॆ शिखंडियॆंब हॆसरन्नित्तु गंडुमगुविनंतॆये बॆळॆसिदुदु (7-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "188 अम्बाका राजा द्रुपदके �
 <details><summary>Ganguli</summary>
 
 "Duryodhana said, 'Tell me, O grandsire, how Sikhandin, O Ganga's son, having before been born a daughter, afterwards became a man, O foremost of warriors.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “गांगेय! पितामह! योधश्रेष्ठ! मॊदलु कन्यॆयागिद्द शिखंडियु नंतर हेगॆ पुरुषनादनॆन्नुवुदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -76,6 +86,11 @@ _दुर्योधनने पूछा—_ समरश्रेष्ठ 
 "Bhishma said, 'O great king, the eldest and beloved queen of king Drupada was, O monarch, childless (at first).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजेंद्र! विशांपते! महीपति द्रुपदन प्रिय महिषियु अपुत्रवतियागिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भार्या तु तस्य राजेन्द्र द्रुपदस्य महीपतेः।  
@@ -99,6 +114,11 @@ _भीष्मने कहा—_ प्रजापालक राजेन
 <details><summary>Ganguli</summary>
 
 During those years, king Drupada, O monarch, paid his adoration to the god Sankara for the sake of offspring, resolving in his mind to compass my destruction and practising the austerest of penances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! इदे समयदल्लि महीपति द्रुपदनु मक्कळिगोस्कर शंकरनन्नु तृप्तिपडिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -127,6 +147,15 @@ During those years, king Drupada, O monarch, paid his adoration to the god Sanka
 <details><summary>Ganguli</summary>
 
 And he begged Mahadeva, saying, 'Let a son, and not a daughter, be born unto me. I desire, O god, a son for revenging myself upon Bhishma.' Thereupon, that god of gods said unto him, 'Thou shalt have a child who will be a female and male. Desist, O king, it will not be otherwise.' Returning then to his capital, he addressed his wife, saying, 'O great goddess, great hath been the exertion made by me. Undergoing ascetic austerities, I paid my adorations to Siva, and I was told by Sambhu that my child becoming a daughter (first) would subsequently become a male person.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न वधॆगोस्कर[^bmr_05_189_189_1] निश्चयिसि घोर तपस्सिनल्लि निरतनादनु. “ननगॆ पुत्रनागलि!” ऎंदु केळिकॊंडु अवनु महादेवनिंद कन्यॆयन्नु पडॆदनु.
+
+[^bmr_05_189_189_1]: द्रुपदनु एकॆ भीष्मन वधॆयन्नु बयसिद्द ऎन्नुवुदु अर्थवागुत्तिल्ल.
+
+“भगवन्! भीष्मनिगॆ प्रतीकारवन्नुंटुमाडुव मगनन्नु इच्छिसुत्तेनॆ.” ऎंदु केळिकॊळ्ळलु देवदेवनु “निनगॆ हॆण्णु मत्तु गंडागिरुवुदु आगुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -168,6 +197,15 @@ And he begged Mahadeva, saying, 'Let a son, and not a daughter, be born unto me.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महीपाल! हिंदिरुगु! इदक्किंत बेरॆयादुदु आगुवुदिल्ल.” अवनु नगरक्कॆ होगि इदन्नु पत्निगॆ हेळिदनु:
+
+“देवी! पुत्रनिगागि महा तपस्सन्नाचरिसि प्रयत्निसिदॆ. कन्यॆयागि मुंदॆ पुरुषनागुत्तानॆंदु शंभुवु हेळिद्दानॆ.
+
+पुनः पुनः बेडिकॊळ्ळलु देव शिवनु आगलिरुवुदक्किंत बेरॆयागि आगुवुदिल्ल ऎंदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु गत्वा च नगरं भार्यामिदमुवाच ह ॥ ६ ॥  
@@ -207,6 +245,15 @@ And he begged Mahadeva, saying, 'Let a son, and not a daughter, be born unto me.
 <details><summary>Ganguli</summary>
 
 And though I solicited him repeatedly, yet Siva said,--This is Destiny's decree. It will not be otherwise. That which is destined must take place!' Then that lady of great energy, the queen of king Drupada, when her season came, observing all the regulations (about purity), approached Drupada. And in due time the wife of Prishata conceived, agreeably to Destiny's decree, as I was informed, O king, by Narada.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ मनस्विनी, द्रुपदराजन पत्नियु ऋतुकालदल्लि नियतळागिरलु द्रुपदनु अवळन्नु सेरिदनु.
+
+आग यथाकालदल्लि विधियु कंड कारणदिंद पार्षतनु अवळिगॆ गर्भवन्नु नीडिदनॆंदु ननगॆ नारदनु[^bmr_05_189_189_2] हेळिदनु.
+
+[^bmr_05_189_189_2]: भीष्मन कथॆयल्लि नारदन पात्रवु दॊड्डदागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -253,6 +300,11 @@ And though I solicited him repeatedly, yet Siva said,--This is Destiny's decree.
 And that lady, of eyes like lotus-petals, continued to hold the embryo in her womb.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! राजा! द्रुपदन प्रिय भार्यॆ आ देवि राजीवलोचनॆयु गर्भवन्नु हॊत्तळु. पुत्रसेहदिंद आ महाबाहुवु अवळ सुखक्कागि उपचार माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां स राजा प्रियां भार्यां द्रुपदः कुरुनन्दन ॥ ११ ॥  
@@ -293,6 +345,11 @@ And that lady, of eyes like lotus-petals, continued to hold the embryo in her wo
 And, O son of Kuru's race, the mighty-armed king Drupada, from paternal affection, attended to every comfort of that dear wife of his. And, O Kaurava, the wife of that lord of earth, the royal Drupada, who was childless, had all her wishes gratified.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! अपुत्रनागिद्द राज दृपद महीपतिगॆ अवळु सुंदर कन्यॆगॆ जन्मवित्तळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपुत्रस्य सतो राज्ञो द्रुपदस्य महीपतेः।  
@@ -323,6 +380,11 @@ And, O son of Kuru's race, the mighty-armed king Drupada, from paternal affectio
 <details><summary>Ganguli</summary>
 
 And in due time, O monarch, that goddess, the queen of Drupada, gave birth to a daughter of great beauty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! आदरॆ द्रुपदन यशस्विनी पत्नियु अपुत्रनागिद्द आ राजनिगॆ “ननगॆ पुत्रनु हुट्टिद्दानॆ” ऎंदु हेळिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -364,6 +426,13 @@ And in due time, O monarch, that goddess, the queen of Drupada, gave birth to a 
 Thereupon, the strong-minded wife of that king, the childless Drupada, gave out, O monarch, that the child she had brought forth was a son. And then king Drupada, O ruler of men, caused all the rites prescribed for a male child to be performed in respect of that misrepresented daughter, as if she were really a son. And saying that the child was a son, Drupada's queen kept her counsels very carefully. And no other man in the city, save Prishata, knew the sex of that child. Believing these words of that deity of unfading energy, he too concealed the real sex of his child, saying,--She is a son. And, O king, Drupada caused all the rites of infancy, prescribed for a son, to be performed in respect of that child, and he bestowed the name of Sikhandin on her.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! आग राज द्रुपदनु आ मुच्चिट्ट मगळिगॆ पुत्रनंतॆ ऎल्ल पुत्रकर्मगळन्नू नॆरवेरिसिदनु.
+
+इवनु मगनॆंदु हेळुत्ता द्रुपदन महिषियु सर्वयत्नदिंद आ सुळ्ळन्नु रक्षिसिदळु. पार्षतळन्नु बिट्टु बेरॆ यारिगू इडी नगरदल्लि अदु गॊत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स राजा द्रुपदः प्रच्छन्नाया नराधिप ॥ १५ ॥  
@@ -397,6 +466,11 @@ Thereupon, the strong-minded wife of that king, the childless Drupada, gave out,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवळ मातिनल्लि श्रद्धॆयन्निट्ट आ देव अद्भुततेजसनु आ कन्यॆयन्नु गंडॆंदे हेळिकॊंडु बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रद्दधानो हि तद्वाक्यं देवस्याच्युततेजसः।  
@@ -423,6 +497,11 @@ Thereupon, the strong-minded wife of that king, the childless Drupada, gave out,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिवनु गंडु मगुविगॆ माडबेकाद जातकर्मगळॆल्लवन्नू अवळिगॆ माडिसि शिखंडी ऎंब हॆसरन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातकर्माणि सर्वाणि कारयामास पार्थिवः।  
@@ -448,6 +527,11 @@ Thereupon, the strong-minded wife of that king, the childless Drupada, gave out,
 I alone, through my spies and from Narada's words, knew the truth, informed as I previously was of the words of the god and of the ascetic austerities of Amva!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानॊब्बने चारर मत्तु नारदन मातुगळिंद, देववाक्यदिंद मत्तु अंबॆय तपस्सिनिंद सत्यवन्नु तिळिदिद्दॆनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमेकस्तु चारेण वचनान्नारदस्य च।  
@@ -457,6 +541,11 @@ I alone, through my spies and from Narada's words, knew the truth, informed as I
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 केवल मैं गुप्तचरके दिये हुए समाचारसे, नारदजीके कथनसे, महादेवजीके वरदान-वाक्यसे तथा अम्बाकी तपस्यासे शिखण्डीके कन्या होनेका वृत्तान्त जान गया था॥२०।
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि अंबोऽपाख्यान पर्वदल्लि शिखंड्युत्पत्तियल्लि नूराऎंभत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

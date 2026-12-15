@@ -24,6 +24,11 @@ title_full = "050 दुर्योधनका धृतराष्ट्र�
 
 दुर्योधनका धृतराष्ट्रको अपने दुःख और चिन्ताका कारण बताना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पृथ्विय विनाशक्कॆ मूलहेतुवागिद्द द्यूतद कुरितु विस्तारवागि हेळबेकॆंदु केळिकॊळ्ळलु वैशंपायननु मुंदुवरिसिदुदु (1-6). धृतराष्ट्रनु दुर्योधनन मनस्सन्नु बदलायिसलु प्रयत्निसि, ई शोकद मूलवेनॆंदु केळिदुदु (7-17). “ऊट मत्तु उडुगॆतॊडुगॆगळन्नष्टे काणुववनु पापपुरुष. असूयॆपडदिरुव पुरुषनु अधमनॆंदु हेळुत्तारॆ” ऎंदु हेळि दुर्योधननु राजसूय यागदल्लि पांडवरिगॆ दॊरॆत उडुगॊरॆ-मान्यतॆगळन्नु वर्णिसुवुदु (18-35).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "050 दुर्योधनका धृतराष्ट्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “भ्रातृगळ महात्यय नन्न पितामह पांडवरिगॆ दुःखनीडिद आ द्यूतवु हेगॆ नडॆयितु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -67,6 +77,11 @@ _जनमेजयने पूछा—_ मुने! भाइयोंम�
 <details><summary>Ganguli</summary>
 
 Janamejaya said,--"O thou foremost of all conversant with the Vedas, how did that game at dice take place, fraught with such evil to the cousins and through which my grand-sires, the son of Pandu, were plunged into such sorrow? What kings also were present in that assembly, and who amongst them approved of the gambling match and who amongst them forbade it?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मवित्तम! आ सभॆयल्लि याव याव राजरु आडिदरु? यारु अवरिगॆ प्रोत्साहिसिदरु मत्तु यारु विरोधिसिदरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -110,6 +125,11 @@ Janamejaya said,--"O thou foremost of all conversant with the Vedas, how did tha
 O sinless one, O chief of regenerate ones, I desire thee to recite in detail all about this, which, indeed, was the cause of the destruction of the world."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विज! द्विजसत्तम! ई पृथ्विय विनाशक्कॆ मूलहेतुवागिद्द इदर कुरितु विस्तारवागि नीनु हेळुवुदन्नु केळलु बयसुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विस्तरेणैतदिच्छामि कथ्यमानं त्वया द्विज।  
@@ -140,6 +160,11 @@ O sinless one, O chief of regenerate ones, I desire thee to recite in detail all
 Santi said,--"Thus addressed by the king, the disciple of Vyasa, endued with great energy and conversant with the entire Vedas, narrated everything that had happened."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “राजनु हीगॆ केळिकॊळ्ळलु सर्ववेदविदुषि प्रतापि व्यासशिष्यनु अदॆल्लवन्नु नडॆद हागॆये हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्ततो राज्ञा व्यासशिष्यः प्रतापवान्।  
@@ -168,6 +193,11 @@ _सौति कहते हैं—_ राजाके इस प्रक�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said,--"O best of the Bharatas, O great king, if thou desirest to hear, then listen to me as I narrate to thee everything again in detail.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भरतसत्तम! महाराज! नडॆदिद्दुदन्नु केळलु मनस्सुळ्ळवनागिद्दरॆ नन्निंद विस्तारवाद ई कथॆयन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -202,6 +232,11 @@ _वैशम्पायनजीने कहा—_ भरतवंशशि�
 "Ascertaining the opinion of Vidura, Dhritarashtra the son of Amvika, calling Duryodhana told him again in private--'O son of Gandhari, have nothing to do with dice. Vidura doth not speak well of it. Possessed of great wisdom, he will never give me advice that is not for my good. I also regard what Vidura sayeth as exceedingly beneficial for me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरन अभिप्रायवन्नु तिळिद अंबिकासुत धृतराष्ट्रनु पुनः एकांतदल्लि दुर्योधननिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुरस्य मतिं ज्ञात्वा धृतराष्ट्रोऽम्बिकासुतः।  
@@ -221,6 +256,11 @@ _वैशम्पायनजीने कहा—_ भरतवंशशि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“गांधारे! द्यूतवु बेड. विदुरनु इदक्कॆ इष्टपडुत्तिल्ल. आ महाबुद्धियु इदु नम्मॆल्लर हितदल्लिदॆ ऎंदू अभिप्रायपट्टिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -245,6 +285,11 @@ _वैशम्पायनजीने कहा—_ भरतवंशशि�
 <details><summary>Ganguli</summary>
 
 Do that, O son, for I regard it all as for thy good also.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परम हितक्कागिये विदुरनु हीगॆ मातनाडुत्तिद्दानॆ. पुत्र! अवनु हेळिद हागॆ माडोण. अदरल्लिये निन्न हितविदॆ ऎंदु ननगन्निसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -284,6 +329,13 @@ Do that, O son, for I regard it all as for thy good also.
 Indeed, Vidura knoweth with all its mysteries the science (of political morality) that the illustrious and learned and wise Vrihaspati, the celestial Rishi who is the spiritual guide of Vasava--had unfolded unto the wise chief of the immortals. And O son, I always accept what Vidura adviseth. O king, as the wise Uddhava is ever regarded amongst the Vrishnis, so is Vidura possessed of great intelligence esteemed as the foremost of the Kurus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रक! देवराज वासवन गुरु देवर्षि धीमंत उदारधी भगवान् बृहस्पतियिंद शास्त्रगळन्नु तिळिसल्पट्ट मत्तु सर्वरहस्यगळ सहित अवुगळन्नु तिळिदुकॊंड महाकवि विदुरन मातुगळंतॆये नानु सदा नडॆदुकॊळ्ळुत्तेनॆ.
+
+नृप! वृष्णिगळल्लि उद्धवनन्नु हेगॆ महाबुद्धिवंतनॆंदु पूजिसुत्तारो हागॆ कुरुगळल्लि विदुरनन्नु मेधावी प्रवरनॆंदु अभिप्रायपडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवर्षिर्वासवगुरुर्देवराजाय धीमते ।  
@@ -314,6 +366,13 @@ Indeed, Vidura knoweth with all its mysteries the science (of political morality
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र! आदुदरिंद ई द्यूतवु बेड. द्यूतदिंद भेदवुंटागुत्तदॆ मत्तु भेददिंद राज्यवु विनाशगॊळ्ळुत्तदॆ. अदन्नु बिट्टुबिडु.
+
+माता पितरिंद ऒब्ब पुत्रनिगॆ दॊरकबेकॆंदु स्मृतवाद परम पितृ पितामहर पदवु निनगॆ दॊरकिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भेदे विनाशो राज्यस्य तत् पुत्र परिवर्जय।  
@@ -339,6 +398,11 @@ Indeed, Vidura knoweth with all its mysteries the science (of political morality
 Therefore, O son, have nothing to do with dice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शास्त्रगळल्लि परिणितनन्नागि माडिद्देवॆ. मनॆयल्लि सततवागि आडुत्तिरुवॆ. राज्यदल्लि ज्येष्ठ भ्रातृवागिद्दीयॆ. इवुगळल्लि यावुदन्नू नीनु ऒळ्ळॆयदॆंदु तिळियुवुदिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्तस्त्वमसि तन्नाम पितृपैतामहं पदम्।  
@@ -360,6 +424,11 @@ Therefore, O son, have nothing to do with dice.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सामन्य जनरिगॆ दॊरॆयुवुदक्किंतलू श्रेष्ठवाद बोजन, उडुगॆतॊडुगॆगळन्नु पडॆदिद्दीयॆ. महाबाहु पुत्रक! इवॆल्लवन्नू हॊंदिद नीनु याकॆ शोकिसुत्तिरुवॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -395,6 +464,13 @@ Therefore, O son, have nothing to do with dice.
 <details><summary>Ganguli</summary>
 
 It is evident that dice soweth dissensions. And dissensions are the ruin of the kingdom. Therefore, O son, abandon this idea of gambling. O son, thou hast obtained from us what, it hath been ordained, a father and a mother should give unto their son, viz., ancestral rank and possessions. Thou art educated and clever in every branch of knowledge, and hast been brought up with affection in thy paternal dwelling. Born the eldest among all thy brothers, living within thy own kingdom, why regardest thou thyself as unhappy? O thou of mighty arms, thou obtainest food and attire of the very best kind and which is not obtainable by ordinary men. Why dost thou grieve yet. O son, O mighty-armed one, ruling thy large ancestral kingdom swelling with people and wealth, thou shinest as splendidly as the chief of the celestials in heaven. Thou art possessed of wisdom. It behoveth thee to tell me what can be the root of this grief that hath made thee so melancholy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितृपितामहरिंद दॊरकिद ई समृद्ध महा राष्ट्रवन्नु नित्यवू आळुत्तिरुव नीनु दिवियल्लि देवेश्वरनंतॆ बॆळगुत्तिद्दीयॆ.
+
+नीनु विदितप्रज्ञनॆंदु ननगॆ गॊत्तु. आदरू निन्न ई समुत्थित दुःखतर शोकद मूलवु एनु? ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -440,6 +516,11 @@ It is evident that dice soweth dissensions. And dissensions are the ruin of the 
 "Duryodhana replied,--'I am a sinful wretch, O king, because I eat and dress beholding (the prosperity of the foes). It hath been said that man is a wretch who is not filled with jealousy at the sight of his enemy's prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “ऊट मत्तु उडुगॆतॊडुगॆगळन्नष्टे काणुववनु पापपुरुष. असूयॆपडदिरुव पुरुषनु अधमनॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्नाम्याच्छादयामीति प्रपश्यन् पापपूरुषः ।  
@@ -468,6 +549,11 @@ _दुर्योधन बोला—_ मैं अच्छा खात�
 <details><summary>Ganguli</summary>
 
 O exalted one, this kind of prosperity of mine doth not gratify me. Beholding that blazing prosperity of the son of Kunti, I am very much pained.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! विभो! साधारणवाद संपत्तु ननगॆ संतोषवन्नु नीडुवुदिल्ल. कौंतेयनल्लिरुव प्रज्वलिसुव श्रीयनु नोडि नन्न मनस्सु विह्वलवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -500,6 +586,11 @@ O exalted one, this kind of prosperity of mine doth not gratify me. Beholding th
 I tell thee strong must be my vitality, in as much as I am living even at the sight of the whole earth owning the sway of Yudhishthira.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व पृथ्वियू युधिष्ठिरन वशवादुदन्नु नोडियू नानु इन्नू जीवंतनागि इल्लि निंतिद्देनल्ल! इदन्नु दुःखदिंद निनगॆ हेळुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वां च पृथिवीं चैव युधिष्ठिरवशानुगाम्।  
@@ -528,6 +619,11 @@ I tell thee strong must be my vitality, in as much as I am living even at the si
 <details><summary>Ganguli</summary>
 
 The Nipas, the Chitrakas, the Kukkuras, the Karaskaras, and the Lauha-janghas are living in the palace of Yudhishthira like bondsmen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरन निवेशनदल्लि सदॆबडियल्पट्ट सोत चैत्रिकरु, कौकुररु, कारस्कररु, लोहजंघरंतॆ आगिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -563,6 +659,11 @@ The Nipas, the Chitrakas, the Kukkuras, the Karaskaras, and the Lauha-janghas ar
 <details><summary>Ganguli</summary>
 
 The Himavat, the ocean, the regions on the sea-shore, and the numberless other regions that yield jewels and gems, have all acknowledged superiority of the mansion of Yudhishthira in respect of wealth it containeth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरन निवेशनदल्लि हिमालयद, सागरद मत्तु तप्पलुप्रदेशगळ सर्व रत्नाकररू मत्तु इतररू दासरंतॆ इद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -601,6 +702,11 @@ The Himavat, the ocean, the regions on the sea-shore, and the numberless other r
 And, O Monarch, regarding me as the eldest and entitled to respect, Yudhishthira having received me respectfully, appointed me in receiving the jewels and gems (that were brought as tribute).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! नानु ज्येष्ठ मत्तु श्रेष्ठनॆंदु तिळिदु सत्करिसि युधिष्ठिरनु नन्नन्नु रत्नपरिग्रहक्कॆ नियुक्तगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्येष्ठोऽयमिति मां मत्वा श्रेष्ठश्चेति विशाम्पते।  
@@ -634,6 +740,11 @@ And, O Monarch, regarding me as the eldest and entitled to respect, Yudhishthira
 <details><summary>Ganguli</summary>
 
 O Bharata, the limit and the like of the excellent and invaluable jewels that were brought there have not been seen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अल्लिद्द श्रेष्ठ बॆलॆबाळुव रत्नगळ तुदि मॊदलुगळन्नु नोडलिक्कागुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -671,6 +782,11 @@ O Bharata, the limit and the like of the excellent and invaluable jewels that we
 And O king, my hands were fatigued in receiving that wealth. And when I was tired, they that brought those valuable articles from distant regions used to wait till I was able to resume my labour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ संपत्तुगळन्नु स्वीकरिसुवाग नानु नन्न कैऒड्डबेकागिरलिल्ल. दूरदिंद तंदु अल्लिरिसिद्द संपत्तन्नु तॆगॆदुकॊळ्ळुवुदरल्लिये नानु आयासगॊंडिद्दॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे हस्तः समभवद् वसु तत् प्रतिगृह्णतः।  
@@ -701,6 +817,13 @@ And O king, my hands were fatigued in receiving that wealth. And when I was tire
 <details><summary>Ganguli</summary>
 
 Bringing jewels from the lake Vindu, the Asura architect Maya constructed (for the Pandavas) a lake-like surface made of crystal. Beholding the (artificial) lotuses with which it was filled, I mistook it, O king for water.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! बिंदुसरोवरद रत्नगळु मत्तु स्फटिक-कांचनगळिंद मयनु निर्मिसिद तावरॆय कॊळवन्नु नानु नोडिद्देनॆ.
+
+रत्नवर्जितनाद नानु शत्रुगळ विशेष वृद्धियन्नु नोडि विमूढनागि वस्त्रवन्नु मेलित्तिकॊंडाग वृकोदरनु नक्कनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -750,6 +873,11 @@ Bringing jewels from the lake Vindu, the Asura architect Maya constructed (for t
 And seeing me draw up my clothes (while about to cross it), Vrikodara (Bhima) laughed at me, regarding me as wanting in jewels and having lost my head at the sight of the affluence of my enemy. If I had the ability, I would, O king, without the loss of a moment, slay Vrikodara for that. But, O monarch, if we endeavour to slay Bhima now, without doubt, ours will be the fate of Sisupala. O Bharata, that insult by the foe burneth me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ननगॆ साध्यवागिद्दरॆ नानु आगले आ वृकोदरनन्नु कॊंदुबिडुत्तिद्दॆ! भारत! प्रतिस्पर्धियिंद अपमानगॊंड नानु सुडुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र स्म यदि शक्तः स्यां पातयेऽहं वृकोदरम्।  
@@ -782,6 +910,11 @@ And seeing me draw up my clothes (while about to cross it), Vrikodara (Bhima) la
 Once again, O king, beholding a similar lake that is really full of water but which I mistook for a crystal surface, I fell into it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! इन्नॊम्मॆ अदेतरहद तावरॆगळिंद तुंबिद्द इन्नॊंदु कॊळवन्नु नोडि अदूकूड शिलासमवॆंदु तिळिदु होगि नीरिनल्लि बिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनश्च तादृशीमेव वापीं जलजशालिनीम्।  
@@ -807,6 +940,11 @@ Once again, O king, beholding a similar lake that is really full of water but wh
 At that, Bhima with Arjuna once more laughed derisively, and Draupadi also accompanied by other females joined in the laughter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अल्लि पार्थनॊंदिगॆ कृष्णनु जोरागि नक्कनु. हागॆये स्त्रीयरॊंदिगॆ द्रौपदियू नन्न मनस्सन्नु नोयिसलु नक्कळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र मां प्राहसत् कृष्णः पार्थेन सह सुस्वरम्।  
@@ -826,6 +964,11 @@ At that, Bhima with Arjuna once more laughed derisively, and Draupadi also accom
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीरिनिंद नन्न वस्त्रवु ऒद्दॆयागिरलु राजन आज्ञॆयंतॆ किंकररु ननगागि बेरॆ वस्त्रगळन्नित्तरु. ननगॆ इन्नू हॆच्चु दुःखवन्नु नीडिद्दुदॆंदरॆ, अवरु अन्यरिगॆ केळुवंतॆ तुंबा हॊत्तु नक्किद्दुदु, नराधिप!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -853,6 +996,11 @@ At that, Bhima with Arjuna once more laughed derisively, and Draupadi also accom
 That paineth my heart exceedingly. My apparel having been wet, the menials at the command of the king gave me other clothes. That also is my great sorrow. And O king, hear now of another mistake that I speak of. In attempting to pass through what is exactly of the shape of a door but through which there was really no passage, I struck my forehead against stone and injured myself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्वारविदॆयेनो ऎंदु तोरुत्तिद्द गोडॆयल्लि होगि शिलॆयु नन्न हणॆगॆ हॊडॆदु गायगॊंडॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रलम्भं च शृणुष्वान्यद् वदतो मे नराधिप।  
@@ -878,6 +1026,11 @@ That paineth my heart exceedingly. My apparel having been wet, the menials at th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दूरदिंदले इदन्नु नोडिद अवळिगळु विनोदिसिदरु. दुःखपट्ट अवरिब्बरू बाहुगळिंद नन्नन्नु हिडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -908,6 +1061,11 @@ That paineth my heart exceedingly. My apparel having been wet, the menials at th
 <details><summary>Ganguli</summary>
 
 The twins Nakula and Sahadeva beholding from a distance that I was so hit at the head came and supported me in their arms, expressing great concern for me. And Sahadeva repeatedly told me, as if with a smile,--'This O king, is the door. Go this way!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग सहदेवनु विस्मयदिंदलो ऎन्नुवंतॆ “राज! इदु द्वारवु. इल्लि होगु” ऎंदु पुनः पुनः हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -960,6 +1118,11 @@ And Bhimasena, laughing aloud, addressed me and said,--'O son of Dhritarashtra, 
 And, O king I had not even heard of the names of those gems that I saw in that mansion. And it is for these reasons that my heart so acheth."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि नानु हॆसरे तिळियदिद्द मत्तु केळदे इद्द रत्नगळ राशियन्नु कंडॆ. इवुगळिंद नन्न मनस्सु सुडुत्तिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नामधेयानि रत्नानां पुरस्तान्न श्रुतानि मे।  
@@ -969,6 +1132,11 @@ And, O king I had not even heard of the names of those gems that I saw in that m
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मैंने उस सभामें जो-जो रत्न देखे हैं, उनके पहले कभी नाम नहीं सुने थे; अतः इन सब बातोंके लिये मेरे मनमें बड़ा संताप हो रहा है॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि द्यूतपर्वदल्लि दुर्योधनसंताप ऎन्नुव नलवत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

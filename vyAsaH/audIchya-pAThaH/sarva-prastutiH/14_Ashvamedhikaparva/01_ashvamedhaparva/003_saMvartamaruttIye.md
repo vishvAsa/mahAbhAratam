@@ -14,6 +14,11 @@ title_full = "003 व्यासजीका युधिष्ठिरको 
 
 व्यासजीका युधिष्ठिरको अश्वमेध यज्ञके लिये धनकी प्राप्तिका उपाय बताते हुए संवर्त और मरुत्तका प्रसंग उपस्थित करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पापगळन्नु तॊळॆदुकॊळ्ळलु अश्वमेध यज्ञवन्नु माडुवंतॆ व्यासनु युधिष्ठिरनिगॆ सूचिसिदुदु (1-10).  युद्धद कारणदिंदागि तन्न कोशवु बरिदागिरुवाग अश्वमेधवन्नु हेगॆ माडबहुदॆंदु युधिष्ठिरनु व्यासनल्लि केळिदुदु (11-18).  आग व्यासनु राजा मरुत्तन यज्ञदल्लि ब्राह्मणरु बिट्टुहोगिद्द दक्षिणारूपद धन-कनकगळु हिमालयदल्लिरुवुदन्नु तिळिसि, मरुत्तन यज्ञद कुरिताद युधिष्ठिरन प्रश्नॆगॆ उत्तरिसलु प्रारंभिसिदुदु (19-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "003 व्यासजीका युधिष्ठिरको 
 <details><summary>Ganguli</summary>
 
 "Vyasa said, 'O Yudhishthira, thy wisdom, I conceive, is not adequate. None doth any act by virtue of his own power.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “युधिष्ठिर! निन्न प्रज्ञॆयु सरियिल्लवॆंदु ननगन्निसुत्तदॆ. मनुष्यनु यावागलू तन्न वशदल्लिये इद्दुकॊंडु क्रियॆगळन्नु माडुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _व्यासजीने कहा—_ युधिष्ठिर! मु�
 It is God. who engageth him in acts good or bad, O bestower of honour. Where then is the room for repentance? Thou deemest thyself as having perpetrated impious acts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मानवनिगॆ ऒळ्ळॆयदु-कॆट्टद्दु ऎल्लवू ईश्वरनिंद नियुक्तवागिरुत्तवॆ. मनुष्यनु केवल कर्मवन्नु माडुत्तिरुत्तानॆ. अदरल्लि एकॆ शोकिसबेकु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईश्वरेण च युक्तोऽयं साध्वसाधु च मानवः।  
@@ -91,6 +106,11 @@ It is God. who engageth him in acts good or bad, O bestower of honour. Where the
 Do thou, therefore, O Bharata, harken as to the way in which sin may be removed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! कॊनॆगू नीनु पापकर्मवन्ने माडिद्दीयॆंदु तिळिदुकॊंडरॆ आ पापवन्नु हेगॆ तॊळॆदुकॊळ्ळबेकु ऎन्नुवुदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मानं मन्यसे चाथ पापकर्माणमन्ततः।  
@@ -114,6 +134,11 @@ Do thou, therefore, O Bharata, harken as to the way in which sin may be removed.
 <details><summary>Ganguli</summary>
 
 O Yudhishthira, those that commit sins, can always free themselves from them through penance, sacrifice and gifts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! तपस्सु, क्रतु मत्तु दानगळु पापमाडिद पुरुषनन्नु नित्यवू पारुमाडुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -141,6 +166,11 @@ O Yudhishthira, those that commit sins, can always free themselves from them thr
 O king, O foremost of men, sinful people are purified by sacrifice, austerities and charity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! राजशार्दूल! यज्ञ, तपस्सु मत्तु दानगळु दुष्कृतगळन्नु माडिद मनुष्यरन्नु पावनगॊळिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञेन तपसा चैव दानेन च नराधिप।  
@@ -166,6 +196,11 @@ O king, O foremost of men, sinful people are purified by sacrifice, austerities 
 The high-souled celestials and Asuras perform sacrifices for securing religious merit; and therefore sacrifice are of supreme importance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुण्यसंपादनॆगागि असुररू सुररू यज्ञकार्यगळन्नु माडुत्तारॆ. आदुदरिंद महात्मरु यज्ञगळल्लिये तॊडगिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असुराश्च सुराश्चैव पुण्यहेतोर्मखक्रियाम् ।  
@@ -189,6 +224,11 @@ The high-souled celestials and Asuras perform sacrifices for securing religious 
 <details><summary>Ganguli</summary>
 
 It is through sacrifices that the high-souled celestials had waxed so wondrously powerful; and having celebrated rites did they vanquish the Danavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यज्ञदिंदले महात्म देव सुररु अधिक बलशालिगळू क्रियावंतरू आगि दानवरन्नु सदॆबडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -222,6 +262,11 @@ It is through sacrifices that the high-souled celestials had waxed so wondrously
 Do thou, O Yudhishthira, prepare for the Rajasuya, and the horse-sacrifice, as well as, O Bharata, for the Sarvamedha and the Naramedha. And then as Dasaratha's son, Rama, or as Dushmanta's and Sakuntala's son, thy ancestor, the lord of the Earth, the exceedingly puissant king Bharata, had done, do thou agreeably to the ordinance celebrate the Horse-sacrifice with Dakshinas. Yudhishthira replied, 'Beyond a doubt, the Horse-sacrifice purifieth princes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! युधिष्ठिर! नृपते! नीनू कूड राजसूय, अश्वमेध, सर्वमेध मत्तु नरमेध यज्ञगळन्नु माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजसूयाश्वमेधौ च सर्वमेधं च भारत।  
@@ -241,6 +286,11 @@ Do thou, O Yudhishthira, prepare for the Rajasuya, and the horse-sacrifice, as w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दाशरथि रामनंतॆ मत्तु निन्न पूर्वपितामह दुःशंत-शकुंतलॆयर मग पृथिवीपति राज महावीर्य भरतनंतॆ विधिवत्तागि मनोवांछित संपत्तु-दक्षिणॆगळॊंदिगॆ अश्वमेधवन्नु याजिसु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +342,11 @@ But I have a purpose of which it behoveth thee to hear. Having caused this huge 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “अश्वमेधवु इडी भूमियन्ने पावनगॊळिसुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल. इदर कुरितु नन्न ऒंदु अभिप्रायविदॆ. अदन्नु नीनु केळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंशयं वाजिमेधः पावयेत् पृथिवीमपि।  
@@ -317,6 +372,11 @@ _युधिष्ठिरने कहा—_ विप्रवर! इस�
 Nor can I for wealth solicit these juvenile sons of kings, staying in sorry plight, with their wounds yet green, and undergoing suffering.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! ई महा ज्ञातिवधॆयन्नु माडि नन्नल्लि वित्तवे इल्लवागिदॆ. स्वल्पवू कूड दान माडलु शक्यनिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमं ज्ञातिवधं कृत्वा सुमहान्तं द्विजोत्तम।  
@@ -336,6 +396,11 @@ Nor can I for wealth solicit these juvenile sons of kings, staying in sorry plig
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धद हुण्णुगळु इन्नू मासदे कष्टदल्लिरुव दीन बालक राजकुमाररिंद धनवन्नु याचिसलू ननगॆ मनस्सिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -360,6 +425,11 @@ Nor can I for wealth solicit these juvenile sons of kings, staying in sorry plig
 <details><summary>Ganguli</summary>
 
 How, O foremost of twice-born ones, having myself destroyed the Earth can I, overcome by sorrow, levy dues for celebrating a sacrifice?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! नाने ई भूमियन्नु विनाशगॊळिसि, शोकदल्लि मुळुगिरुववरिंद, यज्ञक्कागि करवन्नु हेगॆ कसिदुकॊळ्ळलि?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -387,6 +457,11 @@ How, O foremost of twice-born ones, having myself destroyed the Earth can I, ove
 Through Duryodhana's fault, O best of ascetics, the kings of the Earth have met with destruction, and we have reaped ignominy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुनिसत्तम! दुर्योधनन अपराधदिंदागि भूमि मत्तु वसुधाधिपरु नाशगॊंडरु मत्तु नावू अपकीर्तिगॊळगादॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनापराधेन वसुधा वसुधाधिपाः ।  
@@ -410,6 +485,11 @@ Through Duryodhana's fault, O best of ascetics, the kings of the Earth have met 
 <details><summary>Ganguli</summary>
 
 For wealth Duryodhana hath wasted the Earth; and the treasury of that wicked-minded son of Dhritarashtra is empty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वित्तकारणदिंद दुर्योधननु भूमियन्नु नाशगॊळिसिदनु. दुर्मति धार्तराष्ट्रनिंदागि ई कोशवू बरिदागिहोगिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -437,6 +517,11 @@ For wealth Duryodhana hath wasted the Earth; and the treasury of that wicked-min
 (In this sacrifice), the Earth is the Dakshina; this is the rule that is prescribed in the first instance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अश्वमेधदल्लि पृथ्वियन्ने मुख्य दक्षिणॆयन्नागि कॊडबेकॆंदु विद्वांसरु कल्पिसिद विधियागिदॆ. अदरंतॆ माडदिद्दरॆ शिष्टरु हाकिकॊट्ट विधिगॆ व्यत्यासवादंतागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथिवी दक्षिणा चात्र विधिः प्रथमकल्पितः।  
@@ -456,6 +541,11 @@ For wealth Duryodhana hath wasted the Earth; and the treasury of that wicked-min
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तपोधन! भूमिगॆ बदलागि दक्षिणॆगळन्नु कॊडलु बयसुवुदिल्ल. भगवन्! इदर कुरितु नानु एनु माडिदरॆ ऒळ्ळॆयदु ऎन्नुव सलहॆयन्नु नीडबेकु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -487,6 +577,11 @@ For wealth Duryodhana hath wasted the Earth; and the treasury of that wicked-min
 The usual reversal of this rule, though sanctioned, is observed, by the learned as such. Nor, O ascetic, do I like to have a substitute (for this process). In this matter, O reverend sir, it behoveth thee to favour me with thy counsel'. Thus addressed by Pritha's son, Krishna Dwaipayana, reflecting for a while, spoke unto the righteous king,--'This treasury, (now) exhausted, shall be full.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पार्थनु हीगॆ हेळलु कृष्णद्वैपायननु ऒंदु क्षण योचिसि धर्मराजनिगॆ हीगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु पार्थेन कृष्णद्वैपायनस्तदा ।  
@@ -512,6 +607,11 @@ The usual reversal of this rule, though sanctioned, is observed, by the learned 
 <details><summary>Ganguli</summary>
 
 O son of Pritha, in the mountain Himavat (The Himalayas) there is gold which had been left behind by Brahmanas at the sacrifice of the high-souled Marutta.' Yudhishthira asked, 'How in that sacrifice celebrated by Marutta was so much gold amassed?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“पार्थ! महीपति मरुत्तन यज्ञदल्लि ब्राह्मणरु बिट्टुहोद संपत्तु हिमवत्पर्वतदल्लि इदॆयॆंदु तिळिदिदॆ. कौंतेय! अदन्नु तॆगॆदुकॊंडु बा! अदु निनगॆ साकागुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -544,6 +644,11 @@ O son of Pritha, in the mountain Himavat (The Himalayas) there is gold which had
 <details><summary>Ganguli</summary>
 
 And, O foremost of speakers, when did he reign?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “मातनाडुववरल्लि श्रेष्ठने! मरुत्तन यज्ञदल्लि हेगॆ आ द्रव्यगळन्नु सेरिसलायितु? आ नृपनु याव कालदल्लिद्दनु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -580,6 +685,11 @@ Vyasa said 'If, O Pritha's son, thou art anxious to hear concerning that king sp
 [^g14_14_3_1_n2]: King Marutta celebrated a sacrifice in the Himalayas, bestowing gold on Brahmanas. Not being able to carry the entire quantity, they had carried as much as they could, throwing away the remainder.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “पार्थ! निनगॆ केळबेकॆंदरॆ करंधमन मग आ महावीर्य नृप महाधन राजनिद्द कालद कुरितु केळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि शुश्रूषसे पार्थ शृणु कारन्धमं नृपम्।  
@@ -589,6 +699,11 @@ Vyasa said 'If, O Pritha's son, thou art anxious to hear concerning that king sp
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _व्यासजीने कहा—_ पार्थ! यदि तुम सुनना चाहते हो तो करन्धमके पौत्र मरुत्तका वृत्तान्त सुनो। वे महाधनी और महापराक्रमी राजा किस कालमें इस पृथ्वीपर प्रकट हुए थे, यह बता रहा हूँ॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि संवर्तमरुत्तीय ऎन्नुव मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

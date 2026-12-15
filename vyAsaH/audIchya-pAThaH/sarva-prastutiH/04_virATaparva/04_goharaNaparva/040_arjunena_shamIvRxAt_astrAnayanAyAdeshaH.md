@@ -14,6 +14,11 @@ title_full = "040 अर्जुनका उत्तरको शमीवृ
 
 अर्जुनका उत्तरको शमीवृक्षसे अस्त्र उतारनेके लिये आदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बन्नी मरवन्नु हत्ति पांडवर आयुधगळन्नु कॆळगिळिसॆंदु बृहन्नडॆयु उत्तरनिगॆ हेळिदुदु (1-8). बहळ ऒत्तायद नंतर उत्तरनु मरवन्नु हत्ति कट्टन्नु कळचि हॊळॆयुत्तिरुव दॊड्ड बिल्लुगळन्नु नोडि भयोद्विग्ननादुदु (9-19). अल्लिद्द प्रतियॊंदु आयुधवू यारद्दॆंदु बृहन्नडॆयन्नु केळिदुदु (20-35). बृहन्नडॆयु प्रतियॊंदु आयुधवू यारद्दॆंदु उत्तरनिगॆ परिचयिसुवुदु (36-58).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "040 अर्जुनका उत्तरको शमीवृ
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Having reached that Sami tree, and having ascertained Virata's son to be exceedingly delicate and inexperienced in battle, Partha addressed him, saying, 'Enjoined by me, O Uttara, quickly take down (from this tree) some bows that are there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पार्थनु आ बन्नीमरवन्नु तलुपि उत्तरनु सुकुमारनॆंदू युद्धदल्लि बहळ कोविदनल्लवॆंदू अरितु आ विराटपुत्रनिगॆ नुडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 For these bows of thine are unable to bear my strength, my heavy weight when I shall grind down horses and elephants, and the stretch of my arms when I seek to vanquish the foe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“उत्तर! नन्न आदेशदंतॆ नीनु बिल्लुगळन्नु बेग मरदिंद तॆगॆदु कॊंडु बा. निन्न ई बिल्लुगळु नन्न बलवन्नु तडॆदुकॊळ्ळलु शक्तवागिल्ल. इवु शत्रुगळन्नु गॆल्लुवाग महाभारवन्नु हॊरलागलि आनॆयन्नु कॊल्ललागली नन्न तोळुबीसन्नागली ताळिकॊळ्ळलु समर्थवल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -140,6 +155,11 @@ Therefore, O Bhuminjaya, climb thou up this tree of thick foliage, for in this t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आद्दरिंद भूमिंजय! दट्टवाद ऎलॆगळिरुव ई बन्निमरवन्नु हत्तु. इदरल्लि शूर पांडुपुत्रर - युधिष्ठिर, भीम, अर्जुन मत्तु यमळर - बिल्लु, बाण, बावुट हागू दिव्य कवचगळन्नु अडगिसिडलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्यां हि पाण्डुपुत्राणां धनूंषि निहितान्युत।  
@@ -165,6 +185,11 @@ Therefore, O Bhuminjaya, climb thou up this tree of thick foliage, for in this t
 <details><summary>Ganguli</summary>
 
 There also is that bow of great energy, the Gandiva of Arjuna, which singly is equal to many thousands of other bows and which is capable of extending the limits of a kingdom. Large like a palmyra tree, able to bear the greatest stress, the largest of all weapons, capable of obstructing the foe, handsome, and smooth, and broad, without a knot, and adorned with gold, it is stiff and beautiful in make and beareth the heaviest weight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि महासत्ववुळ्ळ, ऒंदे आदरू लक्षबिल्लुगळिगॆ समनाद, राष्ट्रवर्धनकरवाद पार्थन गांडीवधनुविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -200,6 +225,13 @@ There also is that bow of great energy, the Gandiva of Arjuna, which singly is e
 <details><summary>Ganguli</summary>
 
 And the other bows also that are there, of Yudhishthira and Bhima and Vibhatsu and the twins, are equally mighty and tough.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदु ऒत्तडवन्नु चॆन्नागि तडॆदुकॊळ्ळबल्लदु. ताळॆ मरदंतॆ दॊड्डदु. ऎल्ल आयुधगळिगिंतलू बृहत्ताददु, शत्रुगळिगॆ बाधॆयुंटु माडुवंथदु.
+
+सुवर्णखचित, दिव्यवाद, नुणुपाद, विस्तारवाद, गंटिल्लद, दॊड्ड भारवन्नु सहिसिकॊळ्ळुवंथ, वैरिगळिगॆ भयंकरवाद, नोडुवुदक्कॆ सुंदरवाद अदरंतॆये उळिदवर ऎल्ल बिल्लुगळू बल मत्तु दृढतॆयन्नुळ्ळवु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

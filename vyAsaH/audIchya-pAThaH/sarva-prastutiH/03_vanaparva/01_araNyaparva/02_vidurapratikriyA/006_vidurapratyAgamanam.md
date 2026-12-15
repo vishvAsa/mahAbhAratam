@@ -18,6 +18,11 @@ title_full = "006 धृतराष्ट्रका संजयको भे
 
 धृतराष्ट्रका संजयको भेजकर विदुरको वनसे बुलवाना और उनसे क्षमा-प्रार्थना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+परितपिसिद धृतराष्ट्रनु विदुरनन्नु हिंदॆ करॆदुकॊंडु बरलु संजयनन्नु कळुहिसुवुदु (1-10). विदुरनु हिंदिरुगि धृतराष्ट्रनन्नु सेरुवुदु (11-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "006 धृतराष्ट्रका संजयको भे
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'O king, after Vidura had gone to the abode of the Pandavas, Dhritarashtra, O Bharata, of profound wisdom, repented of his action.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! भारत! विदुरनु पांडवर आश्रमद बळि होदनंतर महाप्राज्ञ धृतराष्ट्रनु परितपिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -93,6 +103,11 @@ And thinking of the great intelligence of Vidura in matters connected with both 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु सभाद्वारद कडॆ होगि विदुरन नॆनपु बंदु मोहितनागि पार्थिवेंद्रर समक्षमदल्लिये मूर्छॆतप्पि बिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सभाद्वारमागम्य विदुरस्मारमोहितः ।  
@@ -134,6 +149,11 @@ And thinking of the great intelligence of Vidura in matters connected with both 
 Recollecting him today, my heart burneth in grief! Go, bring unto me without delay my brother well-versed in morality!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुनः ऎच्चॆत्तु नॆलदिंद मेलॆद्दु आ राजनु हत्तिरदल्लि निंतिद्द संजयनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु लब्ध्वा पुनः संज्ञां समुत्थाय महीतलात्।  
@@ -153,6 +173,11 @@ Recollecting him today, my heart burneth in grief! Go, bring unto me without del
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नन्न तम्म मित्रनु साक्षात् धर्मनंतिद्दानॆ. अवनन्नु नॆनपिसिकॊंडरॆ नन्न हृदयवु हरिदुहोगुत्तिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +209,11 @@ Recollecting him today, my heart burneth in grief! Go, bring unto me without del
 Saying this, the monarch wept bitterly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदष्टु बेगने नन्न धर्मज्ञ तम्मनन्नु हिंदॆ करॆदु ता!” इदन्नु हेळिद आ नृपतियु करुणॆयिंद परिवेदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमानयस्व धर्मज्ञं मम भ्रातरमाशु वै।  
@@ -211,6 +241,11 @@ And burning in repentance, and overwhelmed with sorrow at the recollection of Vi
 "Vaisampayana continued, 'Hearing these words of the king, Sanjaya expressed his approbation, and saying 'So be it,' went in the direction of the Kamyaka woods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अनंतर, पाश्चात्तापदिंद बॆंदु विदुरन नॆनपिनिंद सॆळॆयल्पट्टु भ्रातृस्नेहदिंद संजयनिगॆ ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्चात्तापाभिसंतप्तो विदुरस्मारमोहितः ।  
@@ -236,6 +271,11 @@ And burning in repentance, and overwhelmed with sorrow at the recollection of Vi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“होगु संजय! नन्न तम्म विदुरनन्नु तिळिदिद्देनॆ. कोपदिंद हॊडॆद नन्न पापिष्ट प्रहारद नंतरवू विदुरनु जीवंतविद्दानॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छ संजय जानीहि भ्रातरं विदुरं मम।  
@@ -260,6 +300,11 @@ And burning in repentance, and overwhelmed with sorrow at the recollection of Vi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न तम्मनु ऎंदू यावुदे सूक्ष्मवाद तप्पु-सुळ्ळुगळन्नू आचरिसिदवनल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -291,6 +336,11 @@ And burning in repentance, and overwhelmed with sorrow at the recollection of Vi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ परमबुद्धिवंतनु ईग एकॆ नन्न कारणदिंद तप्पुकॆलस माडिदवनॆंदागबेकु? संजय! आ प्राज्ञनु तन्न जीववन्नु तॆगॆदुकॊळ्ळबारदु. होगि करॆदुकॊंडु बा!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स व्यलीकं परं प्राप्तो मत्तः परमबुद्धिमान्।  
@@ -318,6 +368,13 @@ And burning in repentance, and overwhelmed with sorrow at the recollection of Vi
 <details><summary>Ganguli</summary>
 
 And arriving without loss of time at the forest where the sons of Pandu dwelt, he beheld Yudhishthira clad in deer-skin, seated with Vidura, in the midst of Brahmanas by thousands and guarded by his brothers, even like Purandara in the midst of the celestials!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन आ मातुगळन्नु केळि, अवुगळन्नु अनुमोदिसुत्ता, संजयनु सरि ऎंदु हेळि काम्यकवनद कडॆ त्वरॆमाडिदनु.
+
+स्वल्पवे समयदल्लि अवनु पांडवरिरुव आ वनवन्नु सेरि अल्लि रुरुजिनगळन्नु धरिसि, सहस्रारु ब्राह्मणरु, विदुर मत्तु सहोदररॊंदिगॆ, देवतॆगळिंद सुत्तुवरॆयल्पट्ट शतक्रतुविनंतॆ, कुळितिद्द युधिष्ठिरनन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -354,6 +411,11 @@ And arriving without loss of time at the forest where the sons of Pandu dwelt, h
 And approaching Yudhishthira, Sanjaya worshipped him duly and was received with due respect by Bhima and Arjuna and the twins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनन्नु तलुपि संजयनु अवनन्नु गौरविसिदनु. मत्तु भीमार्जुनरन्नू यमळरन्नू अवरिगॆ तक्कंतॆ अभिनंदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरमुपागम्य पूजयामास संजयः ।  
@@ -373,6 +435,11 @@ And approaching Yudhishthira, Sanjaya worshipped him duly and was received with 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु कुशलवन्नु केळिदनु मत्तु संजयनु सुखासीननागलु तानु बंदिरुव कारणवेनॆंदु हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -409,6 +476,11 @@ And approaching Yudhishthira, Sanjaya worshipped him duly and was received with 
 And Yudhishthira made the usual enquiries about his welfare and when he had been seated at his ease, he disclosed the reason of his visit, in these words, 'King Dhritarashtra, the son of Amvika, hath, O Kshatta! remembered thee! Returning unto him without loss of time, do thou revive the king!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“क्षत्त! अंबिकासुत राज धृतराष्ट्रनु निन्नन्नु नॆनपिसिकॊंडिद्दानॆ. बेगने होगि अवनन्नु कंडु आ पार्थिवनन्नु पुनर्जीवगॊळिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा स्मरति ते क्षत्तर्धृतराष्ट्रोऽम्बिकासुतः।  
@@ -437,6 +509,11 @@ _संजयने कहा—_ विदुरजी! अम्बिका�
 <details><summary>Ganguli</summary>
 
 And, O thou best of men, with the permission of these Kuru princes--these foremost of men--it behoveth thee, at the command of that lion among kings, to return unto him!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मानद! नरश्रेष्ठ कुरुनंदन पांडवरिंद बीळ्कॊंडु तक्षणवे राजसिंहन बळि होगबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -471,6 +548,13 @@ And, O thou best of men, with the permission of these Kuru princes--these foremo
 Vaisampayana continued, 'Thus addressed by Sanjaya, the intelligent Vidura, ever attached to his relatives, with the permission of Yudhishthira returned to the city named after the elephant. And after he had approached the king, Dhritarashtra of great energy, the son of Amvika, addressed him, saying, 'From my good luck alone, O Vidura, thou, O sinless one, of conversant with morality, hast come here remembering me!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि धीमंत, स्वजनवत्सल विदुरनु युधिष्ठिरनिंद बीळ्कॊंडु पुनः गजाह्वयक्कॆ हिंदिरुगिदनु.
+
+महाप्राज्ञ प्रतापवान् धृतराष्ट्रनु अवनिगॆ हेळिदनु: “धर्मज्ञ! आनघ! ऒळ्ळॆयदायितु नीनु हिंदिरुगि बंदॆ! ऒळ्ळॆयदायितु नीनु नन्नन्नु नॆनपिसिकॊंडॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु विदुरो धीमान् स्वजनवल्लभः।  
@@ -501,6 +585,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And, O thou bull of the Bharata race, in thy absence I was beholding myself, sleepless through the day and the night, as one that hath been lost on earth!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! निन्निंदागि इत्तीचॆगॆ दिन रात्रिगळल्लि निद्दॆयिल्लदे नन्न देहद विचित्र रूपवन्नु काणुत्तिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -539,6 +628,11 @@ And, O thou bull of the Bharata race, in thy absence I was beholding myself, sle
 And the king then took Vidura on his lap and smelt his head, and said, 'Forgive me, O sinless one, the words in which thou wert addressed by me!' And Vidura said, 'O king, I have forgiven thee. Thou art my superior, worthy of the highest reverence!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु विदुररन्नु तन्न तोळुगळिंद बिगिदप्पि, नॆत्तियन्नु आघ्राणिसि, “रोषदल्लि नानु निनगॆ हेळिदुदन्नु क्षमिसु!” ऎंदु केळिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽङ्कमानीय विदुरं मूर्धन्याघ्राय चैव ह।  
@@ -569,6 +663,13 @@ And the king then took Vidura on his lap and smelt his head, and said, 'Forgive 
 <details><summary>Ganguli</summary>
 
 Here am I, having come back, eagerly wishing to behold thee! All virtuous men, O tiger among men, are (instinctively) partial towards those that are distressed! This, O king, is scarcely the result of deliberation! (My partiality to the Pandavas proceedeth from this cause)!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “राजन्! अदन्नु नानु क्षमिसियागिदॆ. नीने नम्म परम गुरु. निन्नन्नु नोडलॆंदे नानु क्षिप्रवागि इल्लिगॆ बंदॆ.
+
+नरव्याघ्र! राजन्! धर्मचेतस पुरुषरु दीनरु मत्तु कॆळगॆ बिद्दवर सहायक्कॆंदु एनू विचारमाडदे होगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -603,6 +704,11 @@ _विदुरने कहा—_ राजन्! मैंने तो स
 O Bharata, thy sons are as dear to me as the sons of Pandu, but as the latter are now in distress, my heart yearneth after them!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडुविन मक्कळु ननगॆ हेगो हागॆ निन्न मक्कळू कूड. अवरु कष्टदल्लिद्दारॆ ऎंदु नन्न मनस्सु इंदु अवर जॊतॆयल्लिदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डोः सुता यादृशा मे तादृशास्तव भारत।  
@@ -633,6 +739,11 @@ O Bharata, thy sons are as dear to me as the sons of Pandu, but as the latter ar
 "Vaisampayana continued, 'And addressing each other thus in apologetic speeches, the two illustrious brothers, Vidura and Dhritarashtra, felt themselves greatly happy!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई रीति अन्योन्यर हत्तिर बंदु आ इब्बरु महाद्युति सहोदर विदुर-धृतराष्ट्ररु परम संतोषवन्नु हॊंदिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यमनुनीयैवं भ्रातरौ द्वौ महाद्युती।  
@@ -642,6 +753,11 @@ O Bharata, thy sons are as dear to me as the sons of Pandu, but as the latter ar
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! वे दोनों महातेजस्वी भाई विदुर और धृतराष्ट्र एक-दूसरेसे अनुनय-विनय करके अत्यन्त प्रसन्न हो गये॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि अरण्यकपर्वदल्लि विदुरप्रत्यागमन ऎन्नुव एळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

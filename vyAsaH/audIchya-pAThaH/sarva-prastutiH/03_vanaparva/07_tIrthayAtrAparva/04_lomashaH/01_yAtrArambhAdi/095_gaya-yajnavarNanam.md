@@ -14,6 +14,11 @@ title_full = "095 पाण्डवोंका नैमिषारण्य 
 
 पाण्डवोंका नैमिषारण्य आदि तीर्थोंमें जाकर प्रयाग तथा गयातीर्थमें जाना और गय राजाके महान् यज्ञोंकी महिमा सुनना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवरु नैमिषारण्यक्कॆ होदुदु (1-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "095 पाण्डवोंका नैमिषारण्य 
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "The heroic sons of Pandu, accompanied by their followers, proceeding from place to place, at last arrived at Naimisha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पृथिवीपाल! हीगॆ अवरॊंदिगॆ आ वीररु अल्लि इल्लि उळिदुकॊळ्ळुत्ता क्रमेण नैमिषारण्यक्कॆ आगमिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 O king, reaching the Gomati, the Pandavas bathed in the sacred tirtha of that stream, and having performed their ablutions there, they gave away, O Bharata, both kine and wealth!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! भरत! अल्लि गोमति तीर्थदल्लि पांडवरु स्नानमाडि गोवुगळन्नू धनवन्नू दानवागित्तरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तीर्थेषु पुण्येषु गोमत्याः पाण्डवा नृप।  
@@ -94,6 +109,15 @@ O king, reaching the Gomati, the Pandavas bathed in the sacred tirtha of that st
 <details><summary>Ganguli</summary>
 
 And repeatedly offering oblations of water, O Bharata, to the gods, the pitris, and the Brahmanas, in the tirthas called Kanya, Aswa, and Go and staying (as directed) in Kalakoti and the Vishaprastha hills, the Kauravas then, O king, reached Vahuda and performed their ablution in that stream. Proceeding next, O lord of earth, to the sacrificial region of the gods known by the name Prayaga, they bathed in the confluence of Ganga and Yamuna and residing there practised ascetic penances of great merit. And the Pandavas, of truthful promises, bathing in the tirtha, cleansed themselves of every sin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि कन्यातीर्थ, अश्वतीर्थ मत्तु गोतीर्थगळल्लि कौरवरु देवतॆगळिगू, पितृगळिगू मत्तु विप्ररिगू पुनः पुनः तर्पणगळन्नित्तरु.
+
+महीपाल! वृषप्रस्थगिरिय वालकोटियल्लि ऒंदु रात्रियन्नु कळॆदु पांडवरु ऎल्लरू बाहुददल्लि स्नानमाडिदरु.
+
+पृथिवीपते! देवतॆगळ यागक्षेत्र प्रयागदल्लि कैकालुगळन्नु तॊळॆदु उत्तम तपश्चर्यक्कॆ कुळितुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -140,6 +164,13 @@ And repeatedly offering oblations of water, O Bharata, to the gods, the pitris, 
 The sons of Pandu then, O king of the Bharata race, accompanied by those Brahmanas, proceeded to the tirtha called Vedi, sacred to the Creator and adored by the ascetics.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यसंगररागि शुद्धमनस्करागि गंगा मत्तु यमुनॆयर संगमदल्लि आ महात्मरु विप्ररिगॆ संपत्तन्नु दानवन्नागित्तरु.
+
+भारत! राजन्! अनंतर पांडुसुतरु ब्राह्मणरॊंदिगॆ तपस्विगळु भेटिकॊडुव प्रजापतिय वेदिकॆगॆ होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विपाप्मानो महात्मानो विप्रेभ्यः प्रददुर्वसु।  
@@ -176,6 +207,11 @@ The sons of Pandu then, O king of the Bharata race, accompanied by those Brahman
 Residing there for some time and gratifying the Brahmanas with the fruit and roots of the wilderness and clarified butter, those heroes began to practise ascetic penances of great merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि वीररु, उत्तम तपस्सन्नाचरिसुत्ता सततवू द्विजरन्नु वनोत्मत्तिगळिंद तृप्तिगॊळिसुत्ता उळिदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो महीधरं जग्मुर्धर्मज्ञेनाभिसंस्कृतम् ॥ ८ ॥  
@@ -209,6 +245,11 @@ They then proceeded to Mahidhara consecrated by that virtuous royal sage Gaya of
 In that region is the hill called Gayasira, as well as the delightful river called Mahanadi, with fine banks graced by bushes of canes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिंद अवरु धर्मज्ञ, पुण्यकृत राजर्षिगळिंद सत्कृत, सरिसाटियिल्लदे बॆळगुत्तिद्द गयवन्नु सेरिदरु. अल्लि गयशिर सरोवरविदॆ मत्तु इल्लिंद पुण्य महानदियु हरियुत्तदॆ. इल्लिये ऋषिगळिगॆ प्रियवाद सुपुण्य उत्तम ब्रह्मसरोवर तीर्थवू इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नगो गयशिरो यत्र पुण्या चैव महानदी ॥ ९ ॥  
@@ -239,6 +280,11 @@ In that region is the hill called Gayasira, as well as the delightful river call
 <details><summary>Ganguli</summary>
 
 On that celestial hill of holy peaks is a sacred tirtha called Brahmasara which is much adored by ascetics. There on the banks of that lake had dwelt of yore the eternal god himself of justice, and it was thither that the illustrious Rishi Agastya had repaired to behold that deity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! इल्लिये सनातन धर्मनु स्वयं वासिसुत्तिद्द मत्तु भगवान् अगस्त्यनु वैवस्वतन बळि होगिद्द.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -275,6 +321,11 @@ On that celestial hill of holy peaks is a sacred tirtha called Brahmasara which 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अल्लि महादेव पिनाकधृतनु नित्यवू सन्निहितनागिरुत्तानॆ मत्तु अल्लिंदले सर्व नदिगळु उद्भववागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवास च स्वयं तत्र धर्मराजः सनातनः।  
@@ -299,6 +350,11 @@ On that celestial hill of holy peaks is a sacred tirtha called Brahmasara which 
 <details><summary>Ganguli</summary>
 
 It is from that lake that all the rivers take their rise and there in that tirtha, Mahadeva the wielder of the Pinaka, is present for aye. Arriving at that spot, the heroic sons of Pandu practised the vow that is known by the name of the Chaturmasya according to all the rites and ordinances of the great sacrifice called Rishiyajna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि वीर पांडवरु, महा अक्षयवटद बळि ऋषिगळ महा चातुर्मास यज्ञवन्नु नडॆसिदरु
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -352,6 +408,11 @@ It is from that lake that all the rivers take their rise and there in that tirth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नूरारु ब्राह्मणरु अल्लि नॆरॆदरु मत्तु तपोधनरु अल्लिगॆ बंदु सेरिदरु. अल्लि आर्य विधियंतॆ चातुर्मास यागवन्नु नॆरॆवेरिसलायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तु तत्रोपवासांस्तु चक्रुर्निश्चितमानसाः।  
@@ -384,6 +445,11 @@ It is from that lake that all the rivers take their rise and there in that tirth
 It is there that that mighty tree called the Eternal banian stands. Any sacrifice performed there produces merit that is eternal. In that sacrificial platform of the gods producing eternal merit, the Pandavas began to fast with concentrated souls. And there came unto them Brahmanas by hundreds endued with wealth of asceticism. And those Brahmanas also all performed the Chaturmasya sacrifice according to the rites inculcated by the Rishis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि विद्यॆ मत्तु तपस्सिनल्लि निरत वेदपारंगत महात्म ब्राह्मणर आ सभॆयल्लि पुण्य कथॆगळन्नु हेळुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चातुर्मास्येनायजन्त आर्षेण विधिना तदा।  
@@ -410,6 +476,11 @@ It is there that that mighty tree called the Eternal banian stands. Any sacrific
 And there in that tirtha, those Brahmanas old in knowledge and ascetic merit and fully versed in the Vedas, that constituted the court of the illustrious sons of Pandu, talked in their presence upon various subject of sacred import.
 
 And it was in that place that the learned vow-observing, and sacred Shamatha, leading, besides, a life of celibacy, spake unto them, O king, of Gaya, the son of Amurttaraya. And Shamatha said, 'Gaya, the son of Amurttaraya, was one of the foremost of royal sages.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अल्लिये इद्द विद्याव्रत स्नातक कुमार व्रतस्थित शमठ ऎन्नुववनु गय अमूर्तरयसन कथॆयन्नु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -440,6 +511,11 @@ And it was in that place that the learned vow-observing, and sacred Shamatha, le
 <details><summary>Ganguli</summary>
 
 Listen to me, O Bharata, as I recite his meritorious deeds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भारत! राजर्षिसत्तम अमूर्तरयसन मग गयन पुण्यकर्मगळ कुरितु नन्निंद केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -476,6 +552,11 @@ _शमठ बोले—_ भरतनन्दन युधिष्ठिर
 It was here, O king, that Gaya had performed many sacrifices distinguished by the enormous quantities of food (that were distributed) and the profuse gifts that were given away (unto Brahmanas).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु बहु भोजन मत्तु बहु दक्षिणॆगळ यागवॊंदन्नु नडॆसिद्दनु. राजन्! आ यागदल्लि नूरारु सहस्रारु पर्वतगळंथह अन्नद राशिगळिद्दवु. नदिगळंतॆ तुप्पद हॊळॆये हरिदित्तु. महा बॆलॆबाळुव पदार्थगळ सहस्रारु प्रवाहगळे हरिदिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य यज्ञो बभूवेह बह्वन्नो बहुदक्षिणः।  
@@ -503,6 +584,11 @@ It was here, O king, that Gaya had performed many sacrifices distinguished by th
 Those sacrifices, O king, were distinguished by mountains in hundreds and thousands of cooked rice, lakes of clarified butter and rivers of curds in many hundreds, and streams of richly-dressed curries in thousands. Day after day were these got ready and distributed amongst all comers, while, over and above this, Brahmanas and others, O king, received food that was clean and pure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! प्रतिदिनवू केळिदवरिगॆल्ल आहारवु दॊरॆयुत्तित्तु मत्तु ब्राह्मणरु बेरॆ बेरॆ सुसंकृत आहारवन्नु भुंजिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहन्यहनि चाप्येवं याचतां सम्प्रदीयते।  
@@ -526,6 +612,11 @@ Those sacrifices, O king, were distinguished by mountains in hundreds and thousa
 <details><summary>Ganguli</summary>
 
 During the conclusion also (of every sacrifice) when gifts were dedicated to the Brahmanas, the chanting of the Vedas reached the heavens.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! दक्षिणॆयन्नु नीडुव कालदल्लि ब्राह्मणर घोषवु स्वर्गवन्नू सेरित्तु मत्तु ब्राह्मणर शब्धद हॊरतागि बेरॆ एनू केळिबरुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -560,6 +651,13 @@ During the conclusion also (of every sacrifice) when gifts were dedicated to the
 And so loud, indeed, was the sound of the Vedic Mantras that nothing else, O Bharata, could be heard there. Thus sacred sounds, O king, filled the earth, the points of the horizon, the sky and heaven itself. Even these were the wonders that persons noticed on those occasions. And gratified with the excellent viands and drinks that the illustrious Gaya provided, men, O bull of the Bharata race, went about singing these verses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! भूमि, आकाश, नभ मत्तु स्वर्गगळु आ पुण्यर नडुगॆय ध्वनियिंद तुंबिहोगित्तु. अंदॊंदु महा अद्भुतदंतॆ तोरुत्तित्तु.
+
+भरतर्षभ! अल्लिगॆ देशदेशगळिंद बंदिद्द सुवर्चस मनुष्यरु शुभ अन्नपानगळिंद तृप्तरागि हाडन्नु हाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्येन चरता राजन् भूर्दिशः खं नभस्तथा।  
@@ -581,6 +679,11 @@ And so loud, indeed, was the sound of the Vedic Mantras that nothing else, O Bha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“गयन यज्ञदल्लि इन्नू ऊटमाडुव प्राणिगळु यारिद्दारॆ? अल्लि इप्पत्तैदु पर्वतगळष्टु भोजनवु उळिदिदॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -607,6 +710,11 @@ And so loud, indeed, was the sound of the Vedic Mantras that nothing else, O Bha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदक्कू मॊदलु यारू राजर्षि अमितद्युति गयनु माडिद यज्ञदंथह यागवन्नु माडिल्ल मुंदॆ माडुववरू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तत् पूर्वे जनाश्चक्रुर्न करिष्यन्ति चापरे।  
@@ -626,6 +734,11 @@ And so loud, indeed, was the sound of the Vedic Mantras that nothing else, O Bha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गयन हविस्सिनिंद परितर्पितराद देवतॆगळादरू पुनः बेरॆ यारिंदलू कॊडल्पट्ट हविस्सन्नु हेगॆ स्वीकरिसुत्तारॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -684,6 +797,11 @@ In Gaya's great sacrifice, who is there today, amongst creatures, that still des
 "O son of the Kuru race, many times did king Gaya perform sacrifices of this description, here, by the side of this Brahmasara!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! ई सरोवरद पक्कदल्लिये नडॆदिद्द आ महात्मन यज्ञदल्लि ई रीति बहळष्टु तरहद गीतॆगळन्नु हाडुत्तिद्दरु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवंविधाः सुबहवस्तस्य यज्ञा महीपतेः।  
@@ -693,6 +811,11 @@ In Gaya's great sacrifice, who is there today, amongst creatures, that still des
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कुरुनन्दन! महाराज गयके ऐसे ही बहुत-से यज्ञ इस ब्रह्मसरोवरके समीप सम्पन्न हुए हैं॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि अगस्त्योपाख्यानदल्लि तॊंभत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "072 गौओंके लोक और गोदानविष�
 
 गौओंके लोक और गोदानविषयक युधिष्ठिर और इन्द्रके प्रश्न
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गोलोकद कुरितु शक्रनु ब्रह्मनल्लि प्रश्निसिदुदु (1-12).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "072 गौओंके लोक और गोदानविष�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Thou hast, O grandsire, discoursed to me the topic of gifts of kine in speaking of the Rishi Nachiketa Thou hast also impliedly discoursed, O puissant one, on the efficacy and pre-eminence of that act.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “प्रभो! ऋषि नाचिकेतन कुरितु हेळुवाग गोदानद महात्म्यद कुरितू नीनु ननगॆ हेळिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _युधिष्ठिरने पूछा—_ प्रभो! आपन�
 Thou hast also told me, O grandsire of great intelligence, of the exceedingly afflicting character of the calamity that overtook the high-souled king Nriga in consequence of a single fault of his.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महामते! पितामह! अज्ञानदिंद माडिद ऒंदे ऒंदु अपराधदिंद महात्म नृगनु हेगॆ दुःखवन्नु अनुभविसबेकायितु ऎन्नुवुदन्नू हेळिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नृगेण च महद्दुःखमनुभूतं महात्मना।  
@@ -89,6 +104,11 @@ Thou hast also told me, O grandsire of great intelligence, of the exceedingly af
 He had to dwell for a tong time at Dwaravati (in the form of a mighty lizard) and how Krishna became the cause of his rescue from that miserable plight. I have, however, one doubt. It is on the subject of the regions of kine. I desire to hear, in detail, about those regions which are reserved for the residence of persons that make gifts of kine.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्वारावतिय बळियल्लि बावियल्लि वासिसुत्तिद्द नृगनिगॆ कृष्णने मोक्षहेतुवादनु ऎन्नुवुदन्नू नानु केळिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वारवत्यां यथा चासौ निविशन्त्यां समुद्धृतः।  
@@ -112,6 +132,11 @@ He had to dwell for a tong time at Dwaravati (in the form of a mighty lizard) an
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'In this connection is recited the old narrative of the discourse between Him who sprang from the primeval lotus and him who performed a hundred sacrifices.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! गोलोकद कुरितु ननगॆ ऒंदु संदेहविदॆ. गोदानमाडिदवरु याव लोकवन्नु प्रवेशिसुत्तारॆ ऎन्नुवुदन्नु तत्त्वतः केळबयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -144,6 +169,11 @@ He had to dwell for a tong time at Dwaravati (in the form of a mighty lizard) an
 "Sakra said, 'I see, O Grandsire, that those who are residents of the region of kine transcend by their resplendence the prosperity of the denizens of heaven and pass them by (as beings of an inferior station).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “इदक्कॆ संबंधिसिदंतॆ ऒंदु पुरातन इतिहासवन्नु उदाहरिसुत्तारॆ. आग शतक्रतुवु पद्मयोनियन्नु हीगॆये प्रश्निसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -168,6 +198,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “गोलोकवासिगळु स्वर्लोकवासिगळ कांतिगिंतलू हॆच्चिन कांतियुक्तरागि होगुत्तिरुवुदन्नु नोडुत्तिद्देनॆ. इदर कुरितु नन्नल्लि ऒंदु संशयविदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -197,6 +232,11 @@ _इन्द्रने पूछा—_ भगवन्! मैं देख�
 <details><summary>Ganguli</summary>
 
 This has raised a doubt in my mind. Of what kind, O holy one, are the regions of kine? Tell me all about them, O sinless one! Verily, what is the nature of those regions that are inhabited by givers of kine? I wish to know this of what kind are those regions?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन्! अनघ! गोलोकवु ऎंथहुदु ऎन्नुवुदन्नु ननगॆ हेळु. गोदान माडिदवरु ऎल्लि वासिसुत्तारॆ ऎन्नुवुदन्नु तिळिय बयसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -230,6 +270,11 @@ This has raised a doubt in my mind. Of what kind, O holy one, are the regions of
 What fruits do they bring? What is the highest object there which the denizens thereof succeeds in winning? What are its virtues? How also do men, freed from every kind of anxiety, succeed in going to those regions?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोलोकवु हेगिदॆ? अल्लि याव फलगळु दॊरॆयुत्तवॆ? अल्लिय सर्वश्रेष्ठ गुणगळु यावुवु? गोदान माडिद पुरुषरु विगतज्वररागि अल्लिगॆ हेगॆ होगुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीदृशाः किंफलाः किंस्वित् परमस्तत्र को गुणः।  
@@ -260,6 +305,11 @@ What fruits do they bring? What is the highest object there which the denizens t
 For what period does the giver of a cow enjoy the fruits that are borne by his gift? How may persons make gifts of many kine and how may they make gifts of a few kine?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोदान माडिदवनु ऎष्टु कालदवरॆगॆ अल्लिय फलवन्नु भोगिसुत्तानॆ? बहुविधद दानवन्नु हेगॆ माडबहुदु? दानवु अल्पवादरू फलवन्नु हेगॆ हॆच्चिनदागिसिकॊळ्ळबहुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कियत्कालं प्रदानस्य दाता च फलमश्नुते।  
@@ -283,6 +333,11 @@ For what period does the giver of a cow enjoy the fruits that are borne by his g
 <details><summary>Ganguli</summary>
 
 What are the merits attaching to gifts of many kine and what those that attach to gifts of a few only? How also do persons become givers of kine without giving any kine in reality? Do thou tell me all this. How does one making gifts of even many kine, O puissant lord, become the equal of one that has made gift of only a few kine?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनेक गोवुगळन्नु दानमाडिदवन फलवु हेगिरुत्तदॆ? अल्पवे गोवुगळन्नु दानमाडिदवन फलवु हेगिरुत्तदॆ? गोवुगळन्नु दानमाडदे इरुववरू इद्दारॆ. अवरिगॆ याव फलवु दॊरकुत्तदॆ. इदन्नु ननगॆ हेळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -316,6 +371,11 @@ What are the merits attaching to gifts of many kine and what those that attach t
 How also does one who make gifts of only a few kine succeed in becoming the equal of one who has made gifts of many kine?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! अनेक गोवुगळन्नु दानमाडिदवनु अल्पवे गोवुगळन्नु दानमाडिदवनिगॆ हेगॆ समनागुत्तानॆ? ईश्वर! अल्प दानियु बहुदानिय समनु हेगागुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं वा बहुदाता स्यादल्पदात्रा समः प्रभो।  
@@ -341,6 +401,11 @@ How also does one who make gifts of only a few kine succeed in becoming the equa
 What kind or Dakshina is regarded as distinguished for pre-eminence in the matter of gifts of kine? It behoveth thee, O holy one, to discourse unto me on all this agreeably to truth.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोदानदल्लि ऎंतह दक्षिणॆयु श्रेष्ठवॆनिसुत्तदॆ? भगवन्! इवुगळ कुरितु इद्दहागॆ ननगॆ हेळबेकु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीदृशी दक्षिणा चैव गोप्रदाने विशिष्यते।  
@@ -350,6 +415,11 @@ What kind or Dakshina is regarded as distinguished for pre-eminence in the matte
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भगवन्! गोदानमें कैसी दक्षिणा श्रेष्ठ मानी जाती है? यह सब यथार्थरूपसे मुझे बतानेकी कृपा करें॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि गोप्रदानिक ऎन्नुव ऎप्पत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

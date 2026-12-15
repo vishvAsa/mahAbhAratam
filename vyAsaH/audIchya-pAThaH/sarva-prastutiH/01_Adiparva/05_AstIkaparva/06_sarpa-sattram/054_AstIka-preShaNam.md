@@ -18,6 +18,11 @@ title_full = "054 माताकी आज्ञासे मामाको �
 
 माताकी आज्ञासे मामाको सान्त्वना देकर आस्तीकका सर्पयज्ञमें जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जरत्कारु-आस्तीकर संवाद (1-15). आस्तीकनु जनमेजयन यागशालॆगॆ प्रवेशवन्नु याचिसुवुदु (16-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "054 माताकी आज्ञासे मामाको �
 (Astika Parva continued)
 
 "Sauti said, 'Then the snake-dame Jaratkaru, calling her own son, told him the following words according to the directions of Vasuki, the king of the snakes. 'O son, the time is come for the accomplishment of that object for which I was bestowed on thy father by my brother.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “आग भुजंगमॆ जरत्कारुवु तन्न पुत्रनन्नु करॆदु नागराज वासुकिय ई मातुगळन्नु तिळिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _उग्रश्रवाजी कहते हैं—_ तब नाग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“याव उद्देशक्कागि नन्न अण्णनु नन्नन्नु निन्न तंदॆगॆ कॊट्टिद्दनो अदन्नु पूरैसुव कालवु प्राप्तवागिदॆ. आदुदरिंद एनागबेको अदन्नु माडबेकागिदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -110,6 +125,11 @@ Therefore, do thou that which should be done.'
 "Astika asked, 'Why wert thou, O mother, bestowed on my father by my uncle? Tell me all truly so that on hearing it, I may do what is proper.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आस्तीकनु हेळिदनु: “नन्न सोदर मावनु याव कारणक्कागि निन्नन्नु नन्न तंदॆगॆ कॊट्टनु? अदन्नॆल्ल ननगॆ हेळु. अदन्नु केळि नानु बेकादुदन्नु माडुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं निमित्तं मम पितुर्दत्ता त्वं मातुलेन मे।  
@@ -138,6 +158,11 @@ _आस्तीकने पूछा—_ माँ! मामाजीने �
 <details><summary>Ganguli</summary>
 
 "Then Jaratkaru, the sister of the king of the snakes, herself unmoved by the general distress, and even desirous of the welfare of her relatives, said unto him, 'O son, it is said that the mother of all the snakes is Kadru.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “बांधवहितैषिणि नागराजन तंगि जरत्कारुवु अवरिगिद्द शांतचित्तनागिद्द आस्तीकनिगॆ हेळिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -182,6 +207,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 Know thou why she cursed in anger her sons.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“मगने! ऎल्ला नागगळ तायि कद्रुवॆंदु ख्यातळागिद्दाळॆ. अवळु रोषगॊंडु तन्न मक्कळिगॆ शापवन्नित्तळु. अदक्कॆ कारणवन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पन्नगानामशेषाणां माता कद्रूरिति श्रुता।  
@@ -214,6 +244,11 @@ _जरत्कारुने कहा—_ वत्स! सम्पूर�
 <details><summary>Ganguli</summary>
 
 Addressing the snakes she said, 'As ye have refused to falsely represent Uchchaihsravas, the prince of horses, for bringing about Vinata's bondage according to the wager, therefore, shall he whose charioteer is Vayu burn you all in Janamejaya's sacrifice. And perishing in that sacrifice, ye shall go to the region of the unredeemed spirits.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“मक्कळे! नानु विनतळॊंदिगॆ दासत्वद पणतॊट्टाग नीवु अश्वराज उच्छैश्रवन बण्णवन्नु सुळ्ळुमाडलु ऒप्पलिल्ल. आदुदरिंद जनमेजयन यज्ञदल्लि अनिलसारथियु निम्मन्नु सुट्टुहाकुत्तानॆ. ई रीति नीवु पंचभूतगळल्लि ऒंदागि प्रेतलोकवन्नु सेरुविरि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -256,6 +291,11 @@ Addressing the snakes she said, 'As ye have refused to falsely represent Uchchai
 The Grandsire of all the worlds spake unto her while uttering this curse, 'Be it so,' and thus approved of her speech.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अवळु शपिसुत्तिरुवाग साक्षात् लोकपितामहनू “हागॆये आगलि!” ऎंदु आ वाख्यगळन्नु अनुमोदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां च शप्तवतीं देवः साक्षाल्लोकपितामहः।  
@@ -279,6 +319,11 @@ The Grandsire of all the worlds spake unto her while uttering this curse, 'Be it
 <details><summary>Ganguli</summary>
 
 Vasuki, having heard that curse and then the words of the Grandsire, sought the protection of the gods, O child, on the occasion when the amrita was being churned for. And the gods, their object fulfilled, for they had obtained the excellent amrita, with Vasuki ahead, approached the Grandsire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु मत्तु पितामहन मातुगळन्नु केळिद वासुकियु अमृत मंथनद नंतर देवतॆगळल्लि शरणुहोदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -306,6 +351,13 @@ Vasuki, having heard that curse and then the words of the Grandsire, sought the 
 <details><summary>Ganguli</summary>
 
 And all the gods, with king Vasuki, sought to incline Him who was born of the lotus to be propitious, so that the curse might be made abortive.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अनुत्तम अमृतवन्नु पडॆद सर्व सुररू नन्न अण्णनन्नु पुरस्करिसि प्रजापतिय बळि बंदरु.
+
+अवनु मत्तु ऎल्ल देवतॆगळु पितामहनल्लि केळिकॊंडरु: “ई शापवु राज वासुकिगॆ तगुलदे इरलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -338,6 +390,11 @@ And all the gods, with king Vasuki, sought to incline Him who was born of the lo
 <details><summary>Ganguli</summary>
 
 "And the gods said, 'O Lord, Vasuki, the king of the snakes, is sorry on account of his relatives. How may his mother's curse prove abortive?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नागराज ई वासुकियु तन्न जातिगोस्करवागि दुःखितनागिद्दानॆ. भगवन्! हेगॆ आ तायिय शापवु तगलदंतॆ माडबहुदु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -375,6 +432,11 @@ _देवता बोले—_ भगवन्! ये नागराज व
 "Brahman thereupon replied, saying, 'Jaratkaru will take unto himself a wife of the name of Jaratkaru; the Brahmana born of her will relieve the snakes.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “जरत्कारुवु जरत्कारुवॆन्नुववळन्नु पत्नियन्नागि स्वीकरिसुवनु. अवरल्लि हुट्टिद द्विजनु नागगळन्नु शापदिंद मुक्तिगॊळिसुवनु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरत्कारुर्जरत्कारुं यां भार्यां समवाप्स्यति।  
@@ -403,6 +465,15 @@ _ब्रह्माजीने कहा—_ जरत्कारु मु
 <details><summary>Ganguli</summary>
 
 "Vasuki, the best of snakes, hearing those words, bestowed me, O thou of godlike looks, on thy high-souled father some time before the commencement of the sacrifice. And from that marriage thou art born of me. That time has come. It behoveth thee to protect us from this danger. It behoveth thee to protect my brother and myself from the fire, so that the object, viz., our relief, for which I was bestowed on thy wise father, may not be unfulfilled. What dost thou think, O son?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जरत्कारुवु हेळिदळु: “ई मातुगळन्नु केळिद पन्नगेश्वर वासुकियु नन्नन्नु निन्न तंदॆ महात्मनिगॆ कॊट्टनु मत्तु समयानुसारवागि नीनु नन्नल्लि जनिसिदॆ.
+
+ईग समयवु प्राप्तवागिदॆ. नम्मन्नु ई भयदिंद रक्षिसु! नन्न अण्णनन्नु पावकनिंद रक्षिसु!
+
+नन्नन्नु निन्न तंदॆगॆ कॊट्टिद्दुदु निष्फलवागुवंतॆ माडबेड. अथवा मगु! निन्न योचनॆ बेरॆ एनादरू इदॆये?””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -449,6 +520,11 @@ _ब्रह्माजीने कहा—_ जरत्कारु मु
 "And Vasuki then said, 'O Astika, my head swims and my heart breaks.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “इदन्नु केळिद आस्तीकनु “हागॆये आगलि!” ऎंदु तन्न तायिगॆ हेळि, दुःखसंतप्त वासुकिगॆ पुनर्जीववन्नु नीडुवंतह ई मातुगळन्नु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तथेत्युक्त्वा सास्तीको मातरं तदा।  
@@ -469,6 +545,11 @@ _उग्रश्रवाजी कहते हैं—_ माताके
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“पन्नगोत्तम वासुकि! नानु निन्नन्नु आ शापदिंद विमुक्तगॊळिसुत्तेनॆ. नानु सत्यवन्नु हेळुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं त्वां मोक्षयिष्यामि वासुके पन्नगोत्तम।  
@@ -488,6 +569,11 @@ _उग्रश्रवाजी कहते हैं—_ माताके
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नाग! स्वस्थमनस्कनागिरु. निनगॆ याव भयवू इल्ल. सौम्य! निन्न श्रेयस्सिगे प्रयत्निसुत्तेनॆ. चेष्टॆयल्लियू कूड ऎंदू नन्न मातु सुळ्ळागलारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -510,6 +596,11 @@ _उग्रश्रवाजी कहते हैं—_ माताके
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्तम! माव! दीक्षॆयल्लिरुव आ नृपवर जनमेजयनल्लि होगि मंगलयुक्त मातुगळिंद अवनन्नु तृप्तिगॊळिसि नृपतिय यज्ञवु कॊनॆगॊळ्ळुवहागॆ माडुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -536,6 +627,11 @@ _उग्रश्रवाजी कहते हैं—_ माताके
 <details><summary>Ganguli</summary>
 
 I cannot discern the points of the earth, as I am afflicted with a mother's curse.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महामति नागेंद्र! निन्न ऎल्ल विश्वासवन्नू नन्नल्लि इडु मत्तु नन्नल्लि नीनिट्ट विश्वासवु ऎंदू सुळ्ळागुवुदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -578,6 +674,11 @@ I cannot discern the points of the earth, as I am afflicted with a mother's curs
 "And Astika said, 'Thou best of snakes, it behoveth thee not to grieve any longer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुकियु हेळिदनु: “आस्तीक! ई ब्रह्मदंड पीडितनाद नानु नडुगुत्तिद्देनॆ मत्तु नन्न हृदयवु ऒडॆयुत्तिदॆ. ननगॆ दिक्के तोचदंतागिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आस्तीक परिघूर्णामि हृदयं मे विदीर्यते।  
@@ -613,6 +714,11 @@ _वासुकि बोले—_ आस्तीक! माताके श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आस्तीकनु हेळिदनु: “पन्नगोत्तम! नीनु यावुदक्कू भय पडबेड. उरियुत्तिरुव अग्नियिंद निनगुंटागिरुव ई भयवन्नु नाशपडिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न संतापस्त्वया कार्यः कथंचित् पन्नगोत्तम।  
@@ -636,6 +742,11 @@ _आस्तीकने कहा—_ नागप्रवर! आपको �
 <details><summary>Ganguli</summary>
 
 I shall dispel this fear of thine from the blazing fire. This terrible punishment, capable of burning like the fire at the end of the Yuga, I shall extinguish. Nurse not thy fear any longer.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कालाग्नियंतॆ उरियुत्तिरुव ई महाघोर ब्रह्मदंडवन्नु नाशपडिसुत्तेनॆ. यावुदे रीतिय भयपडबेड.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -673,6 +784,11 @@ I shall dispel this fear of thine from the blazing fire. This terrible punishmen
 <details><summary>Ganguli</summary>
 
 "Sauti continued, 'Then that best of Brahmanas, Astika, quelling the terrible fear of the Vasuki's heart, and taking it, as it were, on himself, wended, for the relief of the king of the snakes, with speed to Janamejaya's sacrifice blessed with every merit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “नंतर, वासुकिय घोर मनोज्चरवन्नु कित्तु तन्न भुजदमेलॆत्तिकॊंडु आ द्विजसत्तम आस्तीकनु त्वरॆयल्लि हॊरटु भुजगेंद्रर मोक्षार्थवागि सर्वगुण समुदित आ जनमेजयन यज्ञदल्लिगॆ धाविसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -713,6 +829,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 And Astika having gone thither, beheld the excellent sacrificial compound with numerous Sadasyas on it whose splendour was like unto that of the Sun or Agni.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि होगि आस्तीकनु अनेक सूर्यवह्निसमप्रभ सदस्यरिंद आवृतगॊंड उत्तम यज्ञायतवन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गत्वापश्यदास्तीको यज्ञायतनमुत्तमम् ।  
@@ -736,6 +857,13 @@ And Astika having gone thither, beheld the excellent sacrificial compound with n
 <details><summary>Ganguli</summary>
 
 But that best of Brahmanas was refused admittance by the door-keepers. And the mighty ascetic gratified them, being desirous of entering the sacrificial compound.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ द्विजसत्तमनु अल्लिगॆ प्रवेशिसुत्तिरलु द्वारपालकरु अवनन्नु तडॆगट्टिदरु. आदरॆ आ प्रवेशार्थि द्विजोत्तमनु उच्छ ध्वनियल्लि आ यज्ञवन्नु प्रशंसिसतॊडगिदनु[^bmr_01_049_49_1].
+
+[^bmr_01_049_49_1]: नीलकंठीयदल्लि इदर नंतर ई ऒंदु श्लोकविदॆ: स प्राप्य यज्ञायतनं वरिष्ठं द्विजोत्तमः पुण्यकृतां वरिष्ठः। तुष्टाव राजानमनंतकीर्तिमृत्विक्सदस्यांश्च तथैव चाग्निम्।। अर्थात् ई रीति आ परम श्रेष्ठ यज्ञमंडलद हत्तिर होगि पुण्यकृतरल्लि श्रेष्ठ आस्तीकनु अक्षय कीर्तिगळिंद सुशोभित यजमान राजा जनमेजय, ऋत्विजरु, सदस्यरु मत्तु हागॆये अग्निदेवन स्तवनवन्नु आरंभिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -782,6 +910,11 @@ And that best of Brahmanas, that foremost of all virtuous men, having entered th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार उस परम उत्तम यज्ञमण्डपके निकट पहुँचकर पुण्यवानोंमें श्रेष्ठ विप्रवर आस्तीकने अक्षय कीर्तिसे सुशोभित यजमान राजा जनमेजय, ऋत्विजों, सदस्यों तथा अग्निदेवका स्तवन आरम्भ किया॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि सर्पसत्रदल्लि आस्तीकागमनदल्लि नलवत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "251 ब्रह्मवेत्ता ब्राह्मण�
 
 ब्रह्मवेत्ता ब्राह्मणके लक्षण और परब्रह्मकी प्राप्तिका उपाय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्रह्मविद ब्राह्मणन लक्षणगळु; परब्रह्मप्राप्तिय उपाय (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "251 ब्रह्मवेत्ता ब्राह्मण�
 <details><summary>Ganguli</summary>
 
 "Vyasa said, 'One should not show any affection for scents and tastes and other kinds of enjoyment. Nor should one accept ornaments and other articles contributing to the enjoyment of the senses of scent and taste. One should not covet honour and achievements and fame. Even this is the behaviour of a Brahmana possessed of vision.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “गंध-रसगळन्नु उपभोगिसदे अवुगळिंद दॊरॆयुव सुखगळिगॆ आसॆपडदे, अलंकार माडिकॊळ्ळदे, मान-कीर्ति मत्तु यशस्सुगळन्नु आशिसदे इरुवुदे ब्रह्मज्ञानी ब्राह्मणनल्लि काणुव आचार लक्षणगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -61,6 +71,11 @@ _व्यासजी कहते हैं—_ बेटा! साधकक�
 <details><summary>Ganguli</summary>
 
 He that hath studied all the Vedas, having waited dutifully on his preceptor and observed the vow of Brahmacharya, he that knows all the Richs, Yajuses, and Samans, is not a regenerate person.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋक्साम-यजुस्सुगळॆंब सर्व वेदगळ अध्ययनवन्नू माडिरबेकु. ब्रह्मचर्यदल्लिद्दुकॊंडु गुरुशुश्रूषॆयन्नु माडिरबेकु. इदरिंद अवनु ब्राह्मणनागदे इरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -94,6 +109,11 @@ He that hath studied all the Vedas, having waited dutifully on his preceptor and
 One that behaves towards all creatures as if one is their kinsman, and one that is acquainted with Brahma, is said to be conversant with all the Vedas. One that is divested of desire (being contented with knowledge of the Soul), never dies. It is by such a behaviour and such a frame of mind that one becomes a truly regenerate person.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळल्लियू बंधुवंतॆ नडॆदुकॊळ्ळुव, सर्वविदु, सर्ववेदविदुवु कामरहितनागुत्तानॆ. अवनिगॆ मृत्युविल्ल. अंथवनु ब्राह्मणनागदे इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञातिवत् सर्वभूतानां सर्ववित् सर्ववेदवित्।  
@@ -117,6 +137,11 @@ One that behaves towards all creatures as if one is their kinsman, and one that 
 <details><summary>Ganguli</summary>
 
 Having performed only various kinds of religious rites and diverse sacrifices completed with gift of Dakshina, one does not acquire the status of a Brahmana if he is devoid of compassion and hath not given up desire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विविध इष्टिगळन्नू, आप्तदक्षिणॆयुक्त क्रतुगळन्नू माडि ब्रह्मज्ञानवन्नु पडॆदुकॊळ्ळदे इद्दरॆ यावुदे कारणदिंदलू ब्राह्मणनागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -145,6 +170,11 @@ Having performed only various kinds of religious rites and diverse sacrifices co
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इतरर कुरितु भयपडदिरुवाग मत्तु इतररु अवन कुरितु भयपडदिरुवाग, हागू यावाग अवनु इच्छिसुवुदू इल्लवो मत्तु द्वेषिसुवुदू इल्लवो आग अवनु ब्रह्मभाववन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा चायं न बिभेति यदा चास्मान्न बिभ्यति।  
@@ -171,6 +201,11 @@ Having performed only various kinds of religious rites and diverse sacrifices co
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कर्म, मनस्सु मत्तु मातिनिंद यारु सर्वभूतगळिगू पापवन्नॆसगुव भाववन्नु हॊंदुवुदिल्लवो अंथवनु ब्रह्मभाववन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा न कुरुते भावं सर्वभूतेषु पापकम्।  
@@ -196,6 +231,11 @@ Having performed only various kinds of religious rites and diverse sacrifices co
 When one ceases to fear all creatures and when all creatures cease to fear one, when one never desires for anything nor cherishes aversion for anything, then he is said to attain to the status of Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कामबंधनवे एकैकबंधनवु. इल्लि बेराव बंधनवू इल्ल. कामबंधनदिंद मुक्तनादवने ब्रह्मभाववन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामबन्धनमेवैकं नान्यदस्तीह बन्धनम् ।  
@@ -215,6 +255,11 @@ When one ceases to fear all creatures and when all creatures cease to fear one, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कामनॆगळिंद मुक्तनाद धीरनु धूम्रवर्णद मोडगळिंद मुक्तनाद चंद्रमनंतॆ रजोरहितनागि निर्मलनागि धैर्यदिंद कालप्रतीक्षॆयन्नु माडुत्तिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -241,6 +286,13 @@ When one ceases to fear all creatures and when all creatures cease to fear one, 
 <details><summary>Ganguli</summary>
 
 When one abstains from injuring all creatures in thought, speech, and act, then he is said to acquire the status of Brahma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सदा तुंबिकॊंडु सुस्थिर स्थितियन्नु हॊंदिरुव समुद्रवन्नु ऎल्ल नद-नदिगळू हेगॆ प्रवेशिसुत्तवॆयो हागॆ स्थितप्रज्ञनु कामनॆगळिगॆ प्रियनागिरुत्तानॆ. कामनॆगळु अवनन्नु हिंबालिसुत्तवॆ. आदरॆ अवनु मात्र कामापेक्षियागिरुवुदिल्ल. अवनेनादरू कामनॆगळन्नु बयसिद्दे आदरॆ स्वर्गवन्ने पडॆदुकॊळ्ळुत्तानॆ. [^bmr_12_243_243_1]
+
+[^bmr_12_243_243_1]: इदर नंतर ई ऒंदु अधिक श्लोकार्धविदॆ: तद्वत्कामा यं प्रविशंति सर्वे स शांतिमाप्नोति न कामकामः।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -297,6 +349,11 @@ One that is freed from the bondage of desire attains to the status of Brahma. Fr
 The Vedas have truth for their recondite object. Truth hath the subjugation of the senses for its recondite object. The subjugation of the senses hath charity for its recondite object. Charity hath penance for its recondite object. Penance hath renunciation for its recondite object. Renunciation hath happiness for its recondite object.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यवे वेदद रहस्यवु. सत्यद रहस्यवु दमॆ (जितेंद्रियतॆ). दमॆय रहस्यवु दान मत्तु दानद रहस्यवु तपस्सु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदस्योपनिषत् सत्यं सत्यस्योपनिषद् दमः।  
@@ -322,6 +379,11 @@ The Vedas have truth for their recondite object. Truth hath the subjugation of t
 Happiness hath heaven for its recondite object. Heaven hath tranquillity for its recondite object. For the sake of contentment thou shouldst wish to obtain a serene understanding which is a precious possession, being indicative of Emancipation, and which, scorching grief and all purposes or doubts together with thirst, destroys them completely in the end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपस्सिन रहस्यवु त्याग. त्यागद रहस्यवु सुख. सुखद रहस्यवु स्वर्ग. मत्तु स्वर्गद रहस्यवु शमॆ (सर्वोपशमनरूपवाद मुक्ति).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसोपनिषत् त्यागस्त्यागस्योपनिषत् सुखम् ।  
@@ -341,6 +403,11 @@ Happiness hath heaven for its recondite object. Heaven hath tranquillity for its
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संतोषक्कोस्कर सत्त्वगुणवन्नु आश्रयिसबेकु. अदु उत्तम शांतिय लक्षणवे आगिदॆ. अदु तृष्णॆयन्नू, संकल्प-विकल्पगळन्नू, चिंतॆ-दुःखगळ संतापवन्नू होगलाडिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -373,6 +440,13 @@ Happiness hath heaven for its recondite object. Heaven hath tranquillity for its
 One possessed of those six attributes, viz., contentment, grieflessness, freedom from attachment, peacefulness, cheerfulness, and freedom from envy, is sure to become full or complete.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशोक, निर्ममकार, शांति, प्रसन्नात्म, आत्मवित्तम – ई आरु लक्षणगळिंद कूडिदवनु पूर्णतॆयन्नु पडॆदु मोक्षवन्नु हॊंदुत्तानॆ. [^bmr_12_243_243_2]
+
+[^bmr_12_243_243_2]: प्रसन्नात्मा विमत्सरः।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशोको निर्ममः शान्तः प्रसन्नात्मा विमत्सरः।  
@@ -398,6 +472,11 @@ One possessed of those six attributes, viz., contentment, grieflessness, freedom
 They that, transcending all consciousness of body, know the Soul which resides within the body and which is understood by only persons of wisdom with the aid of the six entities (already mentioned, viz., the Vedas and truth, etc.) when endowed with only the attribute of Sattwa, and with the aid also of the other three (viz., instruction, meditation and Yoga), succeed in attaining to Emancipation. The man of wisdom, by understanding the Soul which presides within the body, which is divested of the attributes of birth and death, which exists in its own nature, which being uninvested with attributes requires no act of purification, and which is identical with Brahma, enjoys beatitude that knows no termination.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई आरु लक्षणगळिंद कूडिद सत्त्वगुणोयुक्त प्राज्ञरु यज्ञ-दान-तपस्सुगळॆंब अथवा श्रवण-मनन-निधिध्यासनगळॆंब मूरर मूलक इल्लिये देहदल्लिरुव आत्मनन्नु तिळियुत्तारॆ. अवरु देहावसानद नंतर आत्मभाववन्नु पडॆदुकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षड्‌भिः सत्त्वगुणोपेतैः प्राज्ञैरधिगतं त्रिभिः।  
@@ -417,6 +496,11 @@ They that, transcending all consciousness of body, know the Soul which resides w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उत्पत्तिरहितनाद, अविनाशियाद, स्वभावसिद्धनाद, अविकारियाद मत्तु शरीरदल्लिये इरुव सुकृत ऎन्नुव ब्रह्मनन्नु हॊंदिदवनु अक्षय सुखक्कॆ भागियागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +525,11 @@ They that, transcending all consciousness of body, know the Soul which resides w
 <details><summary>Ganguli</summary>
 
 The gratification that the man of wisdom obtains by restraining his mind from wandering in all directions and fixing it wholly on the Soul is such that its like cannot be attained by one through any other means.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लिंदल्लिगॆ तिरुगाडुव मनस्सन्नु ऎल्लकडॆगळिंदलू तडॆदु आत्मनल्लिये प्रतिष्ठापिसि पडॆयुव तुष्टियन्नु बेरॆ याव विधानदिंदलू पडॆयलु साध्यवागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -468,6 +557,11 @@ The gratification that the man of wisdom obtains by restraining his mind from wa
 He is said to be truly conversant with the Vedas who is conversant with that which gratifies one whose stomach is empty, which pleases one who is indigent, and which invigorates one whose limbs are dry.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तिन्नदे तृप्तियन्नु हॊंदुव, धनविल्लदे तुष्टियन्नु हॊंदुव, स्नेहविल्लदे बलवन्नु नीडुव आ ब्रह्मवस्तुवन्नु तिळिदवने वेदविदुवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन तृप्यत्यभुञ्जानो येन तृप्यत्यवित्तवान्।  
@@ -487,6 +581,11 @@ He is said to be truly conversant with the Vedas who is conversant with that whi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रमादक्कॆ ऒळगागदंतॆ तन्न शरीरद ऎल्ल बागिलुगळन्नू मुच्चि रक्षिसिकॊळ्ळुत्ता अनवरतवू ब्रह्मवस्तुवन्नु ध्यानिसुव ब्राह्मणनन्नु शिष्टनॆंदू आत्मरतियॆंदू हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -515,6 +614,11 @@ Suspending his senses that have been duly restrained from unworthy indulgence, h
 Such a person is said to be distinguished above others. Such a person is said to derive his joys from the Soul. With reference to one who lives after having weakened desire and devoting himself to the highest topic of existence, it should be said that his happiness is continuously enhanced like the lunar disc (in the lighted fortnight).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कामनॆगळन्नु कळॆदुकॊंडु श्रेष्ठ परतत्त्वदल्लि एकाग्रचित्तनागिरुववनु चंद्रन देहदंतॆ ऎल्ल कडॆगळिंदलू आनंददिंद व्याप्तनागिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समाहितं परे तत्त्वे क्षीणकाममवस्थितम्।  
@@ -540,6 +644,11 @@ Such a person is said to be distinguished above others. Such a person is said to
 Like the Sun dispelling darkness, felicity dispels the sorrows of that Yogin who transcends both the gross and the subtile elements, as also Mahat and the Unmanifest. Decrepitude and death cannot assail that Brahmana who has got beyond the sphere of acts, who has transcended the destruction of the Gunas themselves, and who is no longer attached to worldly objects. Indeed, when the Yogin, freed from everything, lives in a state transcending both attachment and aversion, he is said to transcend even in this life his senses and all their objects. That Yogin, who having transcended Prakriti attains to the Highest Cause, becomes freed from the obligation of a return to the world in consequence of his having attained to that which is the highest.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल प्राणिगळन्नू समभावदिंद काणुव, गुणातीतनादवन दुःखवु अंधकारवु भास्करनिंद हॊरटुहोगुवंतॆ अनायासवागि हॊरटु होगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविशेषाणि भूतानि गुणांश्च जहतो मुनेः।  
@@ -559,6 +668,11 @@ Like the Sun dispelling darkness, felicity dispels the sorrows of that Yogin who
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कर्मगळन्नु परित्यजिसि, गुणगळ आश्रयवन्नू अतिक्रमिसि. विषयवासनॆगळिंद रहितनाद ब्राह्मणनन्नु जरामृत्युगळु बाधिसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -580,6 +694,11 @@ Like the Sun dispelling darkness, felicity dispels the sorrows of that Yogin who
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वतः मुक्तनागि समस्थितियल्लिरुववनु शरीरस्थनागिद्दरू इंद्रियगळु मत्तु इंद्रियार्थगळन्नु अतिक्रमिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स यदा सर्वतो मुक्तः समः पर्यवतिष्ठते।  
@@ -600,6 +719,11 @@ Like the Sun dispelling darkness, felicity dispels the sorrows of that Yogin who
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+परमकारणस्वरूपनाद ब्रह्मवन्नु हॊंदि कार्यरूपवाद प्रकृतियन्नु अतिक्रमिसुववनु परमपदवन्नु हॊंदुत्तानॆ मत्तु अवनिगॆ पुनरावर्तनॆयिरुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कारणं परमं प्राप्य अतिक्रान्तस्य कार्यताम्।  
@@ -609,6 +733,11 @@ Like the Sun dispelling darkness, felicity dispels the sorrows of that Yogin who
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार जो परम कारणस्वरूप ब्रह्मको पाकर कार्यमयी प्रकृतिकी सीमाको लाँघ जाता है, वह ज्ञानी परमपदको प्राप्त हो जाता है। उसे पुनः इस संसारमें नहीं लौटना पड़ता है॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि शुकानुप्रश्न ऎन्नुव इन्नूरानल्वत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

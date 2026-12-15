@@ -14,6 +14,11 @@ title_full = "080 नकुलका निवेदन"
 
 नकुलका निवेदन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बरुव आपत्तन्नॆल्लवन्नू नीनु तडॆयबल्लॆ ऎंदु नकुलनु कृष्णनिगॆ हेळिदुदु (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "080 नकुलका निवेदन"
 <details><summary>Ganguli</summary>
 
 "Nakula said, 'Much hath been said, O Madhava, by king Yudhishthira the just who is conversant with morality and endued with liberality, and thou hast heard what hath been said by Falguni also.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नकुलनु हेळिदनु: “माधव! धर्मराजनु बहुविधदल्लि मातुगळन्नाडिद्दानॆ. धर्मज्ञन ई मातुगळु धर्मयुक्तवागियू तत्त्वयुक्तवागियू इवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _नकुल बोले—_ माधव! धर्मज्ञ और उद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+माधव! राजन मतवन्नु तिळिद भीमसेननु शम मत्तु बाहुवीर्य ऎरडर कुरितू मातनाडिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -89,6 +104,11 @@ _नकुल बोले—_ माधव! धर्मज्ञ और उद
 As regards my own opinion, O hero, thou hast repeatedly expressed it, Hearing first what the wishes of the enemy are and disregarding all, do what thou regardest to be proper for the occasion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये फल्गुननु एनु हेळबेकॆंदिद्दनो अदन्नू कूड नीनु केळिद्दीयॆ. वीर! निन्न स्वंत मतवन्नु कूड नीनु पुनः पुनः हेळिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव फाल्गुनेनापि यदुक्तं तत् त्वया श्रुवम्।  
@@ -115,6 +135,11 @@ As regards my own opinion, O hero, thou hast repeatedly expressed it, Hearing fi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषोत्तम! ईग नीनु केळिद ऎल्लवन्नू बदिगॊत्ति, बंदॊदगिरुव ई समयदल्लि एनन्नु माडबेकॆंदु निनगन्निसुत्तदॆयो अदन्नु माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वमेतदतिक्रम्य श्रुत्वा परमतं भवान्।  
@@ -138,6 +163,11 @@ As regards my own opinion, O hero, thou hast repeatedly expressed it, Hearing fi
 <details><summary>Ganguli</summary>
 
 O Kesava, diverse are the conclusions arrived at as regards diverse matters. Success, however, O chastiser of foes, is won when a man doth that which ought to be done in view of the occasion. When a thing is settled in one way on one occasion, it becometh unsuitable when the occasion becometh different. Persons, therefore, in this world, O foremost of men, cannot stick to the same opinion throughout. While we were living in the woods, our hearts were inclined towards a particular course of action. While we were passing the period of concealment, our wishes were of one kind, and now, at the present time, O Krishna, when concealment is no longer necessary, our wishes have become different.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+केशव! अरिंदम! प्रतियॊंदक्कू अभिप्रायगळु इरुत्तवॆ. आदरॆ बंदिरुव कालवन्नु नोडि मनुष्यनु स्वतः कार्यवन्नु निर्धरिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -170,6 +200,11 @@ O Kesava, diverse are the conclusions arrived at as regards diverse matters. Suc
 O thou of the Vrishni race, while we wandered in the woods, attachment for the kingdom was not so great as now.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषसत्तम! विषयवन्नु ऒंदु रीतियल्लि योचिसिदरॆ अदु बेरॆये रीतियल्लि नडॆयबहुदु. ई लोकदल्लि जनर अभिप्रायगळु बदलागुत्तिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यथा चिन्तितो ह्यर्थः पुनर्भवति सोऽन्यथा।  
@@ -194,6 +229,11 @@ O thou of the Vrishni race, while we wandered in the woods, attachment for the k
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! नावु वनवासदल्लिरुवाग नम्मल्लि ऒंदु रीतिय योचनॆयित्तु, अज्ञातवासदल्लिरुवाग बेरॆ योचनॆयित्तु, मत्तु ईग पुनः ऎल्लरिगू काणिसुवंतिरुवाग बेरॆये योचनॆयिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -226,6 +266,11 @@ O thou of the Vrishni race, while we wandered in the woods, attachment for the k
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वार्ष्णेय! अंदु वनदल्लि अलॆयुत्तिरुवाग नमगॆ राज्यद कुरितु, ईग इरुवष्टु आसॆयिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्माकमपि वार्ष्णेय वने विचरतां तदा।  
@@ -254,6 +299,11 @@ O thou of the Vrishni race, while we wandered in the woods, attachment for the k
 <details><summary>Ganguli</summary>
 
 The period of our exile having ceased, hearing, O hero, that we have returned, an army numbering full seven Akshauhinis hath, through thy grace, O Janardana, been assembled.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वीर! जनार्दन! वनवासदिंद हिंदिरुगिद्दारॆ ऎंदु केळिद निन्न प्रसाददिंदले ई एळु अक्षौहिणिगळु बंदु सेरिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -286,6 +336,11 @@ The period of our exile having ceased, hearing, O hero, that we have returned, a
 Beholding these tigers among men, of inconceivable might and prowess, standing equipped for battle armed with weapons, what man is there that will not be struck with fear?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+योचिसलू असाध्यवाद बलपौरुषगळुळ्ळ, शस्त्रगळन्नु हिडियुव ई पुरुषव्याघ्ररन्नु कंडु रणदल्लि याव पुरुषनु व्यथॆगॊळ्ळुवुदिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमान् हि पुरुषव्याघ्रानचिन्त्यबलपौरुषान् ।  
@@ -309,6 +364,11 @@ Beholding these tigers among men, of inconceivable might and prowess, standing e
 <details><summary>Ganguli</summary>
 
 Therefore going into the midst of the Kurus, speak thou first words fraught with mildness and then those fraught with threats, so that the wicked Suyodhana may be agitated with fear.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुमध्यदल्लि नीनु मंदबुद्धि सुयोधननु व्यथितनागदंतॆ सांत्वपूर्वकनागि भयान्वितनागि मातनाडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -340,6 +400,11 @@ Therefore going into the midst of the Kurus, speak thou first words fraught with
 What mortal man is there, of flesh and blood, who would encounter in battle Yudhishthira and Bhimasena, the invincible Vibhatsu and Sahadeva, myself, thyself and Rama, O Kesava, and Satyaki of mighty energy. Virata with his sons, Drupada with his allies, and Dhrishtadyumna, O Madhava, and the ruler of Kasi of great prowess and Dhrishtaketu the lord of the Chedis? No sooner wilt thou go there than thou wilt, without doubt, accomplish, O thou of mighty arms, the desired object of king Yudhishthira the just.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशव! रक्तमांसगळिंद कूडिद याव मनुष्यनु ताने युद्धदल्लि इवर यदुराळियागि होराडुत्तानॆ? - युधिष्ठिर, भीमसेन, अपराजित बीभत्सु, सहदेव, नानु, नीनु, राम, सात्यकि, मक्कळॊंदिगॆ महावीर्य विराट, अमात्य-दृष्टद्युम्ननॊंदिगॆ पार्षत द्रुपद, विक्रांत काशिराज मत्तु चेदिपति धृष्टकेतु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरं भीमसेनं बीभत्सुं चापराजितम्।  
@@ -364,6 +429,11 @@ What mortal man is there, of flesh and blood, who would encounter in battle Yudh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! केवल होगुवुदरिंदले नीनु धर्मराजन इष्टवन्नु ऒळितन्नु साधिसुत्तीयॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भवान् गमनादेव साधयिष्यत्यसंशयम्।  
@@ -387,6 +457,11 @@ What mortal man is there, of flesh and blood, who would encounter in battle Yudh
 <details><summary>Ganguli</summary>
 
 Vidura, and Bhishma and Drona and Vahlika, these talents, O sinless one, will understand thee when thou wouldst utter words of wisdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! नीनु हेळहॊरटिरुवुदु श्रेयस्करवादुदु ऎन्नुवुदन्नु विदुर, भीष्म, द्रोण मत्तु बाह्लीकरु अर्थमाडिकॊळ्ळलु समर्थरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -414,6 +489,11 @@ Vidura, and Bhishma and Drona and Vahlika, these talents, O sinless one, will un
 They will solicit that ruler of men, Dhritarashtra and Suyodhana of sinful disposition, with his counsellors, to act according to the advice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरे जनाधिप धृतराष्ट्रनन्नु, अमात्यरू कूडि पापि सुयोधननन्नु दारिगॆ तरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते चैनमनुनेष्यन्ति धृतराष्ट्रं जनाधिपम्।  
@@ -439,6 +519,11 @@ They will solicit that ruler of men, Dhritarashtra and Suyodhana of sinful dispo
 When thou, O Janardana, art the speaker and Vidura the listener, what subject is there that cannot be rendered smooth and plain?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! उरुळिकॊंडु बरुत्तिरुव एनन्नु ताने अर्थवत्तागि हेळुव नीनु मत्तु केळि अर्थैसिकॊळ्ळुव विदुर इब्बरिगू तडॆदु निल्लिसलिक्कागुवुदिल्ल?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रोता चार्थस्य विदुरस्त्वं च वक्ता जनार्दन।  
@@ -448,6 +533,11 @@ When thou, O Janardana, art the speaker and Vidura the listener, what subject is
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जनार्दन! जहाँ विदुरजी किसी प्रयोजनको सुनें और आप उसका प्रतिपादन करें, वहाँ आप दोनों मिलकर किस बिगड़ते हुए कार्यको सिद्धिके मार्गपर नहीं ला देंगे?॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि नकुलवाक्य ऎन्नुव ऎप्पत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

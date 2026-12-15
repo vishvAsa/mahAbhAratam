@@ -14,6 +14,11 @@ title_full = "191 द्रुपदपत्नीका उत्तर, द�
 
 द्रुपदपत्नीका उत्तर, द्रुपदके द्वारा नगररक्षाकी व्यवस्था और देवाराधन तथा शिखण्डिनीका वनमें जाकर स्थूणाकर्ण नामक यक्षसे अपने दुःखनिवारणके लिये प्रार्थना करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शोकपरायणराद तंदॆ-तायियरु दैवद मॊरॆहॊगलु शिखंडियु दुःखितळागि आत्म हत्यॆ माडिकॊळ्ळलु निर्जन गहन वनक्कॆ होदुदु (1-19). आ प्रदेशवन्नु पालिसुत्तिद्द स्थूलकर्णनॆंब यक्षनु शिखंडियन्नु केळलु अवळु नडॆदुदॆल्लवन्नू हेळिदुदु (20-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "191 द्रुपदपत्नीका उत्तर, द�
 <details><summary>Ganguli</summary>
 
 "Bhishma said. 'Then, O mighty-armed king, Sikhandin's mother represented unto her lord the truth about her daughter, Sikhandin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “महाबाहो! आग शिखंडिनिय मातॆयु कन्यॆ शिखंडिनिय कुरितु इद्दहागॆ नराधिप पतिगॆ हेळिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _भीष्मजी कहते हैं—_ महाबाहु नर�
 And she said, 'Childless, O great king, as I was, from fear of my co-wives, when Sikhandini, my daughter, was born, I represented unto you that it was a son!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! पुत्रनिल्लदिरुव नानु सवतियर भयदिंद कन्यॆ शिखंडिनियु गंडॆंदु अवळु हुट्टिदागिनिंद हेळिकॊंडु बंदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपुत्रया मया राजन् सपत्नीनां भयादिदम्।  
@@ -87,6 +102,11 @@ And she said, 'Childless, O great king, as I was, from fear of my co-wives, when
 <details><summary>Ganguli</summary>
 
 For thy love of me, thou also hadst corroborated it, and, O bull among kings, thou hadst performed all the rites prescribed for a son in respect of this daughter of mine!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरश्रेष्ठ! पार्थिवर्षभ! नीनु नन्न मेलिन प्रीतियिंद ई कन्यॆगॆ पुत्रनिगागबेकाद कर्मगळन्नु माडिदॆ. राजन्! दशार्णाधिपतिय मगळन्नु अवनिगॆ पत्नियन्नागि माडिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -113,6 +133,11 @@ For thy love of me, thou also hadst corroborated it, and, O bull among kings, th
 <details><summary>Ganguli</summary>
 
 Thou then didst marry her, O king, to the daughter of the king of the Dasarnakas. I also approved of this act, remembering the words of the (great) god!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवळु कन्यॆयागि नंतर गंडागुत्ताळॆंदु हिंदॆ देववाक्यवु हेळिदुदरिंद इदन्नु नीनु उपेक्षिसिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -143,6 +168,11 @@ Thou then didst marry her, O king, to the daughter of the king of the Dasarnakas
 Indeed, I did not prevent it, remembering the words of Siva,--Born a daughter, she will become a son!' Hearing all this, Drupada, otherwise called Yajnasena, informed all his counsellors of these facts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि यज्ञसेन द्रुपदनु ऎल्ल सत्यवन्नू तन्न मंत्रिगळिगॆ निवेदिसिदनु. राजन्! आग राजनु मंत्रिगळॊंदिगॆ प्रजॆगळ रक्षणॆगॆ एनु माडबेकॆंदु मंत्रालोचनॆ माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा द्रुपदो यज्ञसेनः  
@@ -170,6 +200,11 @@ Indeed, I did not prevent it, remembering the words of Siva,--Born a daughter, s
 <details><summary>Ganguli</summary>
 
 And, O monarch, the king then took counsel with ministers for the proper protection of his subjects (from the would-be invader). Although he had himself deceived the king of the Dasarnakas, yet giving it out that the alliance he had made was proper, he began to settle his plans with undivided attention.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरेंद्र! दाशार्णकनॊंदिगॆ इन्नू संबंधविदॆ ऎंदु तिळिदु ताने मोसवन्नु माडिद्देनॆंदु स्वीकरिसि मंत्रिगळॊंदिगॆ ऒंदु निश्चयक्कॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -210,6 +245,11 @@ And, O monarch, the king then took counsel with ministers for the proper protect
 King Drupada's city was, O Bharata, naturally well-protected.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! राजेंद्र! स्वभावतः सुरक्षितवागिद्द नगरवन्नु आपत्कालदल्लि इन्नू हॆच्चिन रक्षणॆयन्नु ऎल्ल कडॆयल्लि ऎल्लवन्नू माडि नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वभावगुप्तं नगरमापत्काले तु भारत।  
@@ -229,6 +269,11 @@ King Drupada's city was, O Bharata, naturally well-protected.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! दशार्णपतियॊडनॆ विरोधवन्नु तंदुकॊंडु राजनु पत्नियॊंदिगॆ परम आर्तनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -253,6 +298,11 @@ King Drupada's city was, O Bharata, naturally well-protected.
 <details><summary>Ganguli</summary>
 
 Yet at the advent of danger, O monarch, they began to protect it all the more carefully and fortify it (with defensive works).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“संबंधियॊंदिगॆ नानु हेगॆ ई महा युद्धवन्नु माडबल्लॆ?” ऎंदु चिंतिसि मनस्सिनल्लिये दैववन्नु अर्चिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -284,6 +334,11 @@ Yet at the advent of danger, O monarch, they began to protect it all the more ca
 <details><summary>Ganguli</summary>
 
 The king, however, with his queen, was greatly afflicted, thinking of how a war might not take place with his brother.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवनु देवपरनागिद्दु अर्चनॆगळन्नु माडुत्तिरुवुदन्नु नोडि देवि भार्यॆयु अवनिगॆ हेळिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -318,6 +373,13 @@ The king, however, with his queen, was greatly afflicted, thinking of how a war 
 Reflecting on this, he began to pay his adorations to the gods.
 
 His respected wife, beholding him relying on the god and paying his adorations to them, than addressed him, O king, and said, 'Homage to the gods is productive of benefits! It is, therefore, approved by the righteous. What shall I say, again, of those that are sunk in an ocean of distress? Therefore, pay homage to those that are thy superiors and let all the gods also be worshipped, making large presents the while (unto the Brahmanas)! Let oblations be poured on the fire for pacifying the ruler of the Dasarnakas. O lord, think of the means by which, without a war, thou mayst be able to pacify thy brother! Through the grace of the gods all this will happen. For the preservation of this city, O thou of large eyes, thou hast taken counsel with thy ministers. Do all, O king, that those counsels seem to indicate, for reliance on the gods, when supported by human exertion, always, O king, leadeth to success, If these two do not go hand-in-hand, success becometh unattainable.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“देवतॆगळिगॆ शरणुहोगुवुदन्नु सदा सत्यवॆंदु साधुगळु अभिप्राय पडुत्तारॆ. अदरल्लू नावु दुःखद सागरवन्नु सेरि तुंबा अर्चिसुत्तिद्देवॆ.
+
+भूरिदक्षिणॆगळन्नित्तु सर्व देवतॆगळ पूजॆगळु नडॆयलि. दाशार्णनन्नु तडॆयलु अग्निगळल्लि होमगळू नडॆयलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -362,6 +424,11 @@ His respected wife, beholding him relying on the god and paying his adorations t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्वामी! युद्धमाडदे इवनन्नु हेगॆ हिंदॆ कळुहिसबहुदु ऎन्नुवुदर कुरितु चिंतिसु. देवतॆगळ प्रसाददिंद ऎल्लवू आगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयुद्धेन निवृत्तिं च मनसा चिन्तय प्रभो।  
@@ -382,6 +449,11 @@ His respected wife, beholding him relying on the god and paying his adorations t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पृथुलोचन! मंत्रिगळॊंदिगॆ समालोचनॆ माडि निर्धरिसिदंतॆ पुरद अविनाशक्कॆ एनु बेको अदन्नु माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्त्रिभिर्मन्त्रितं सार्धं त्वया पृथुललोचन।  
@@ -401,6 +473,11 @@ His respected wife, beholding him relying on the god and paying his adorations t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! दैववु निश्चयिसिद्दुदु मनुष्यन प्रयत्नदिंद चॆन्नागि सिद्धियागुत्तदॆ. परस्पर विरोधवागिद्दरॆ यावुदू सिद्धियागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -425,6 +502,11 @@ His respected wife, beholding him relying on the god and paying his adorations t
 <details><summary>Ganguli</summary>
 
 Therefore, with all thy advisers, make such arrangements in thy city as are proper, and pay homage, O monarch, as thou pleasest, to the gods.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! आदुदरिंद सचिवरॊंदिगॆ नगरक्कॆ बेकादुदन्नु माडु. इष्टवादंतॆ देवतॆगळ अर्चनॆयन्नू माडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -454,6 +536,13 @@ Therefore, with all thy advisers, make such arrangements in thy city as are prop
 While husband and wife were conversing with each other thus, both filled with grief, their helpless daughter, Sikhandini, was filled with shame.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बरू शोकपरायणरागि हीगॆ मातनाडिकॊळ्ळुत्तिरुवुदन्नु नोडि आ मनस्विनी कन्यॆ शिखंडिनियु नाचिकॊंडळु.
+
+“नन्निंदागि इवरिब्बरू दुःखितरागिद्दारॆ!” ऎंदु अवळु चिंतिसिदळु. हीगॆ योचिसि अवळु प्राणवन्नु कळॆदुकॊळ्ळलु निश्चयिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं संभाषमाणौ तु दृष्ट्वा शोकपरायणौ।  
@@ -481,6 +570,11 @@ While husband and wife were conversing with each other thus, both filled with gr
 She then reflected, saying, 'It is for me that these two are plunged into grief!' Thinking so, she resolved upon putting an end to her own life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तुंबा शोकपरायणळाद अवळु हीगॆ निश्चयिसि भवनवन्नु तॊरॆदु गहन निर्जन वनक्कॆ तॆरळिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सा निश्चयं कृत्वा भृशं शोकपरायणा।  
@@ -506,6 +600,11 @@ She then reflected, saying, 'It is for me that these two are plunged into grief!
 Having formed this determination, she left home, filled with heavy sorrow, and went into a dense and solitary forest that was the haunt, O king, of a very formidable Yaksha called Sthunakarna. From fear of that Yaksha men never went into that forest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ स्थळवन्नु यक्ष स्थूणाकर्णनु पालिसुत्तिद्दनु. अवन भयदिंद जनरु आ वनवन्नु विसर्जिसिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यक्षेणर्द्धिमता राजन् स्थूणाकर्णेन पालितम्।  
@@ -529,6 +628,11 @@ Having formed this determination, she left home, filled with heavy sorrow, and w
 <details><summary>Ganguli</summary>
 
 And within it stood a mansion with high walls and a gateway, plastered over with powdered earth, and rich with smoke bearing the fragrance of fried paddy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्थूणनु अल्लि लाजद हॊगॆयिंद कूडिद, ऎत्तर गोडॆगळु मत्तु तोरणगळिद्द, सुण्णवन्नु बळिद इट्टिगॆय मनॆयन्नु हॊंदिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -567,6 +671,11 @@ And within it stood a mansion with high walls and a gateway, plastered over with
 Entering that mansion, Sikhandini, the daughter of Drupada, O king, began to reduce herself by foregoing all food for many days.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! अदन्नु प्रवेशिसि द्रुपदन मगळु शिखंडिनियु बहुदिनगळु ऊटमाडदे शरीरवन्नु ऒणगिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् प्रविश्य शिखण्डी सा द्रुपदस्यात्मजा नृप।  
@@ -590,6 +699,11 @@ Entering that mansion, Sikhandini, the daughter of Drupada, O king, began to red
 <details><summary>Ganguli</summary>
 
 Thereupon, the Yaksha named Sthuna, who was endued with kindness, showed himself unto her. And he enquired of her, saying, 'For what object is this endeavour of thine? I will accomplish it, tell me without delay!' Thus asked, the maiden answered him, repeatedly saying, 'Thou art unable to accomplish it!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जेनिन बण्णद कण्णुगळ यक्ष स्थूणनु अवळिगॆ काणिसिकॊंडनु. “एनन्नु माडलु हॊरटिरुवॆ? बेगनॆ हेळु. अदन्नु नानु माडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -617,6 +731,11 @@ Thereupon, the Yaksha named Sthuna, who was endued with kindness, showed himself
 The Guhyaka, however, rejoined, without a moment's delay, saying, 'Accomplish it I will!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु अशक्यवॆंदु अवळु यक्षनिगॆ पुनः पुनः हेळिदळु. गुह्यकनु अवळिगॆ माडुत्तेनॆ ऎंदु उत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशक्यमिति सा यक्षं पुनः पुनरुवाच ह।  
@@ -642,6 +761,11 @@ The Guhyaka, however, rejoined, without a moment's delay, saying, 'Accomplish it
 I am a follower of the Lord of treasures, I can, O princess, grant boons! I will grant thee even that which cannot be given! Tell me what thou hast to say!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नृपात्मजे! धनेश्वरन अनुचरनु नानु. वरगळन्नु नीडुत्तेनॆ. कॊडलागदंतिद्दरू कॊडुत्तेनॆ. एनन्नु हुडुकुत्तिद्दीयो अदन्नु हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनेश्वरस्यानुचरो वरदोऽस्मि नृपात्मजे ।  
@@ -665,6 +789,11 @@ I am a follower of the Lord of treasures, I can, O princess, grant boons! I will
 <details><summary>Ganguli</summary>
 
 Thus assured, Sikhandini represented in detail everything that had happened, unto that chief of Yakshas called Sthunakarna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आग शिखंडिनियु आ यक्षप्रधान स्थूणाकर्णनिगॆ ऎल्लवन्नू निवेदिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -695,6 +824,11 @@ Thus assured, Sikhandini represented in detail everything that had happened, unt
 <details><summary>Ganguli</summary>
 
 And she said, 'My father, O Yaksha, will soon meet with destruction. The ruler of the Dasarnakas marcheth against him in rage. That king eased in golden mail is endued with great might and great courage.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“यक्ष! नन्न तंदॆयु तॊंदरॆयल्लिद्दानॆ मत्तु बेगने विनाश हॊंदुत्तानॆ. संक्रुद्धनाद दशार्णाधिपतियु अवन मेलॆ धाळियिडुत्तिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -729,6 +863,11 @@ _शिखण्डिनी बोली—_ यक्ष! मेरे पु�
 Therefore, O Yaksha, save me, my mother, and my father!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ नृप हेमकवचनु महाबलशालि मत्तु महोत्साही. आदुदरिंद यक्ष! नन्नन्नू, नन्न मातापितृगळन्नू रक्षिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाबलो महोत्साहः सहेमकवचो नृपः।  
@@ -756,6 +895,13 @@ Therefore, O Yaksha, save me, my mother, and my father!
 Indeed, thou hast already pledged thyself to relieve my distress! Through thy grace, O Yaksha, I would become a perfect man! As long as that king may not depart from my city, so long, O great Yaksha, show me grace, O Guhyaka!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न दुःखवन्नु कळॆयुत्तीयॆंदु नीनु प्रतिज्ञॆयन्नु माडिरुवॆ. यक्ष! निन्न प्रसाददिंद नानु अनिंदित पुरुषनागलि.
+
+गुह्यक! महायक्ष! आ राजनु नन्न पुरक्कॆ बरुवुदरॊळगॆ नीनु नन्न मेलॆ करुणॆयन्नु तोरिसु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिज्ञातो हि भवता दुःखप्रतिशमो मम।  
@@ -767,6 +913,11 @@ Indeed, thou hast already pledged thyself to relieve my distress! Through thy gr
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 गुह्यक! महायक्ष! तुमने मेरे दुःखनिवारणके लिये प्रतिज्ञा की है। मैं चाहती हूँ कि तुम्हारी कृपासे एक श्रेष्ठ पुरुष हो जाऊँ। जबतक राजा हिरण्यवर्मा हमारे नगरपर आक्रमण नहीं कर रहे हैं, तभीतक मुझपर कृपा करो॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि अंबोऽपाख्यान पर्वदल्लि स्थूणाकर्णसमागमदल्लि नूरातॊंभत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

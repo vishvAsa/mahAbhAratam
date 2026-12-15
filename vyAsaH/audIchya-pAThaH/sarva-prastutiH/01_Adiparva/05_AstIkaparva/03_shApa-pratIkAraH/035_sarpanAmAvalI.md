@@ -18,6 +18,11 @@ title_full = "035 मुख्य-मुख्य नागोंके ना�
 
 मुख्य-मुख्य नागोंके नाम
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+प्रमुख पन्नगगळ हॆसरुगळु (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "035 मुख्य-मुख्य नागोंके ना�
 (Astika Parva continued)
 
 "Saunaka said, 'O son of Suta, thou hast told us the reason why the snakes were cursed by their mother, and why Vinata also was cursed by her son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शौनकनु हेळिदनु: “सूतनंदन! नागगळु अवर तायियिंद शपिसल्पट्ट मत्तु विनतॆयु तन्न मगनिंद शपिसल्पट्ट कारणवन्नु हेळिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _शौनकजीने कहा—_ सूतनन्दन! सर्प�
 Thou hast also told us about the bestowal of boons, by their husband, on Kadru and Vinata. Thou hast likewise told us the names of Vinata's sons. But thou hast not yet recited to us the names of the snakes. We are anxious to hear the names of the principal ones.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कद्रु मत्तु विनतॆयरिगॆ अवर पतिय वरप्रदान मत्तु विनतॆय ईर्वरु पक्षिपुत्रर हॆसरुगळन्नू हेळिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरप्रदानं भर्त्रा च कद्रूविनतयोस्तथा।  
@@ -93,6 +108,11 @@ Thou hast also told us about the bestowal of boons, by their husband, on Kadru a
 <details><summary>Ganguli</summary>
 
 "Sauti said, O thou whose wealth is asceticism, from fear of being lengthy, I shall not mention the names of all the snakes. But I will recite the names of the chief ones. Listen to me!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतज! नागगळ हॆसरुगळन्नु हेळलिल्ल. प्रधान नागगळ हॆसरुगळन्नादरू केळ बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -125,6 +145,11 @@ Thou hast also told us about the bestowal of boons, by their husband, on Kadru a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “तपोधन! नागगळिगॆ हलवारु  नामधेयगळिवॆ. ऎल्ल हॆसरुगळन्नू हेळुवुदिल्ल. प्रधानवादवुगळ हॆसरुगळन्नु हेळुत्तेनॆ. केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -175,6 +200,11 @@ _उग्रश्रवाजीने कहा—_ तपोधन! सर�
 "Thus, O best of regenerate ones, have I said the names of the principal serpents. From fear of being tedious I do not give names of the rest. O thou whose wealth is asceticism, the sons of these snakes, with their grandsons, are innumerable. Reflecting upon this, I shall not name them to thee. O best ascetics, in this world the number of snakes baffles calculation, there being many thousands and millions of them.'"
 
 So ends the thirty-fifth section in the Astika Parva of the Adi Parva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(१) शेष (२) वासुकि (३) ऐरावत (४) तक्षक (५) कार्कोटक (६) धनंजय (७) कालिय (८) मणि (९) पूरण (१०) पिंजरक (११) एलापत्र (१२) वामन (१३) नील (१४) अनिल (१५) कल्माश (१६) बल (१७) आर्यक (१८) अदिक (१९) शलपोतक (२०) सुमनोमुख (२१) दधिमुख (२२) विमलपिंडक (२३) आप्त (२४) कोटनक (२५) शंख (२६) वालशिख (२७) निष्ठूनक (२८) हेमगुह (२९) नहुष (३०) पिंगल (३१) बाह्यकर्ण (३२) हस्तिपद (३३) मुद्गरपिंडक (३४) कंबल (३५) अश्वतर (३६) कालीयक (३७) वृत्त (३८) संवर्तक (३९) पद्म (४०) अविति (४१) शंखनक (४२) स्पंडक (४३) अपर (४४) क्षेमकक्ष (४५) पिंडारक (४६) करवीर (४७) पुष्पदंष्ट्र (४८) एळक (४९) बिल्वपांडुक (५०) मूषकाद (५१) शंखशिर (५२) पूर्णदंष्ट्र (५३) हरिद्रक (५४) अपराजित (५५) ज्योतिक (५६) पन्नग (५७) श्रीवह (५८) कौरव्य (५९) धृतराष्ट्र (६०) पुष्कर (६१) शल्यक (६२) विरज (६३) सुबाहु (६४) शालिपिंड (६५) हस्तिभद्र (६६) पिठरक (६७) मुखर (६८) कोणवासन (६९) कुंजर (७०) कुरर (७१) प्रभाकर (७२) कुमुद (७३) कुमुदाक्ष (७४) तित्तिरि (७५) हलिक (७६) कर्कर (७७) अकर्कर (७८) कुंडोदर (७९) महोदर
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -247,6 +277,11 @@ So ends the thirty-fifth section in the Astika Parva of the Adi Parva.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! इवुगळु प्रधान नागगळ हॆसरुगळु. इन्नू इतर बहळष्टु नागगळ नामदेयगळन्नु हेळिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते प्राधान्यतो नागाः कीर्तिता द्विजसत्तम।  
@@ -266,6 +301,11 @@ So ends the thirty-fifth section in the Astika Parva of the Adi Parva.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवर मक्कळु मॊम्मक्कळ संतति असंख्य. आदुदरिंद द्विजोत्तम! अवुगळन्नु हेळुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -293,6 +333,11 @@ So ends the thirty-fifth section in the Astika Parva of the Adi Parva.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तपोधन! नागगळु बहळ सहस्र संख्यॆगळल्लिवॆ. अवुगळन्नु ऎणिसलू अशक्य.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहूनीह सहस्राणि प्रयुतान्यर्बुदानि च।  
@@ -302,6 +347,11 @@ So ends the thirty-fifth section in the Astika Parva of the Adi Parva.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तपस्वी शौनकजी! नागोंकी संख्या यहाँ कई हजारोंसे लेकर लाखों-अरबोंतक पहुँच जाती है। अतः उनकी गणना नहीं की जा सकती है॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि सर्पनामकथन ऎन्नुव मूवत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

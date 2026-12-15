@@ -14,6 +14,11 @@ title_full = "011 देवताओं तथा ऋषियोंके अ�
 
 देवताओं तथा ऋषियोंके अनुरोधसे राजा नहुषका इन्द्रके पदपर अभिषिक्त होना एवं काम-भोगमें आसक्त होना और चिन्तामें पड़ी हुई इन्द्राणीको बृहस्पतिका आश्वासन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नहुषनन्नु देवराजनन्नागि अभिषेकिसिदुदु मत्तु “निन्न कण्णमुंदॆ यारे बरलि – देव, दानव, यक्ष, ऋषि, राक्षस, पितृ, गंधर्वरु - अवरन्नु नोडिये अवर तेजस्सन्नु ऎळॆदुकॊंडु बलशालियागुत्तीयॆ” ऎंदु नहुषनिगॆ वरवन्नित्तुदु (1-7). वरदिंद मत्तनाद नहुषनु इंद्राणि शचियन्नु बयसिदुदु (8-15). शरणु बंद शचिगॆ अभयवन्नु नीडि बृहस्पतियु नहुषनन्नु इन्नू कॆरळिसिदुदु (16-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +38,11 @@ title_full = "011 देवताओं तथा ऋषियोंके अ�
 <details><summary>Ganguli</summary>
 
 "Salya said, 'Then all the Rishis and the superior gods said, "Let the handsome Nahusha be crowned as king of the gods. He is powerful and renowned, and devoted to virtue ever more.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शल्यनु हेळिदनु: “आग ऎल्ल ऋषिगळू त्रिदशेश्वररू देवतॆगळू “श्रीमान् नहुषनु देवराजनागि अभिषिक्तनागलि!” ऎंदु हेळिदरु. अवरॆल्लरू अवनल्लिगॆ होगि हेळिदरु: “पार्थिव! नम्म राजनागु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _शल्य कहते हैं—_ युधिष्ठिर! इस प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! तन्न हितवन्नु बयसि आ नहुषनु पितृगळ सहितरिंद देव ऋषिगणगळिगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -108,6 +123,11 @@ _शल्य कहते हैं—_ युधिष्ठिर! इस प
 And they all went and said to him, 'O lord of the earth, be thou our king.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नानु दुर्बलनागिद्देनॆ. निम्मन्नु परिपालिसलु नन्नल्लि शक्तियिल्ल. बलशालियु राजनागुत्तानॆ. शक्रनु यावागलू बलशालियागिद्दनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्बलोऽहं न मे शक्तिर्भवतां परिपालने।  
@@ -141,6 +161,13 @@ And they all went and said to him, 'O lord of the earth, be thou our king.'
 And Nahusha intent on his welfare, spoke to those gods and saints accompanied by the progenitors (of mankind), 'I am feeble; I am not capable of protecting you; it is a powerful person who should be your king; it is Indra who hath always been possessed of strength.' And all the gods, led by the saints, spoke again to him, 'Aided by the virtue of our austerities, rule thou the kingdom of heaven. There is no doubt that we have all our respective fears. Be crowned, O lord of monarchs, as the king of heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळन्नु मुंदिट्टुकॊंड ऎल्ल देवतॆगळू अवनिगॆ पुनः हेळिदरु: “नम्म तपस्सुगळिंद युक्तनागि त्रिविष्टपदल्लि राज्यवन्नु आळु!
+
+नम्म परस्पररल्लि भयविदॆ ऎन्नुवुदु निःसंशय. राजेंद्र! अभिषेकिसिकॊंडु त्रिविष्टपदल्लि राजनागु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रुवन् पुनः सर्वे देवा ऋषिपुरोगमाः।  
@@ -168,6 +195,11 @@ And Nahusha intent on his welfare, spoke to those gods and saints accompanied by
 <details><summary>Ganguli</summary>
 
 Whatever being may stand within thy sight, whether he be a god, an Asura, a Yaksha, a saint, a Pitri, or a Gandharva, thou shalt absorb his power and (thereby) wax strong. Always placing virtue before (all other things), be thou the ruler of the worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न कण्णमुंदॆ यारे बरलि – देव, दानव, यक्ष, ऋषि, राक्षस, पितृ, गंधर्वरु - अवरन्नु नोडिये अवर तेजस्सन्नु ऎळॆदुकॊंडु बलशालियागुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -205,6 +237,11 @@ Whatever being may stand within thy sight, whether he be a god, an Asura, a Yaks
 Protect also the Brahmarsis (Brahmana saints) and the gods in heaven.' Then, O lord of monarchs, Nahusha was crowned king in heaven. And placing virtue before (everything else), he became the ruler of all the worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सदा धर्मवन्ने मॊदलागिरिसिकॊंडु सर्व लोकगळ अधिपतियागु. त्रिविष्टपदल्लि ब्रह्मर्षिगळन्नु मत्तु देवतॆगळन्नु रक्षिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मर्षींश्चापि देवांश्च गोपायस्व त्रिविष्टपे।  
@@ -235,6 +272,11 @@ Protect also the Brahmarsis (Brahmana saints) and the gods in heaven.' Then, O l
 <details><summary>Ganguli</summary>
 
 And though always of a virtuous disposition, yet when he obtained that precious boon and the kingdom of heaven, Nahusha assumed a sensual turn of mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सतत धर्मात्मनागिद्दरू, त्रिविष्टपदल्लि राज्यवन्नु पडॆदु, सुदुर्लभ वरवन्नु पडॆदु अवनु कामात्मनागतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -272,6 +314,13 @@ And though always of a virtuous disposition, yet when he obtained that precious 
 <details><summary>Ganguli</summary>
 
 And when Nahusha became the king of the gods, he surrounded himself with celestial nymphs, and with damsels of celestial birth, and took to enjoyments of various kinds, in the Nandana groves, on mount Kailasa, on the crest of Himavat, on Mandara. the White hill Sahya, Mahendra and Malaya, as, also upon seas and rivers. And he listened to various divine narratives that captivated both the ear and the heart, and to the play of musical instruments of different sorts, and to sweet vocal strains.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग देवराज नहुषनु ऎल्ल देवोद्यानगळल्लि, नंदन उपवनदल्लि, कैलास हिमालयद तप्पलिनल्लि, मंदर श्वेत पर्वतगळल्लि, सह्याद्रि-महेंद्र मलयगळल्लि, समुद्र सरोवरगळल्लि, अप्सरॆयरु मत्तु देव कन्यॆयरिंद समावृतनागि बहुविधद क्रीडॆगळल्लि तॊडगिदनु.
+
+बहुविधद दिव्य कथॆगळन्नू, श्रुतिमनोहर वाद्यगळॆल्लवन्नू, मधुरस्वर गीतॆगळन्नू केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -316,6 +365,11 @@ And when Nahusha became the king of the gods, he surrounded himself with celesti
 And Viswavasu and Narada and bevies of celestial nymphs and bands of Gandharvas and the six seasons in living shapes, attended upon the king of the gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विश्वावसु, नारद, गंधर्व अप्सर गणगळु, मत्तु आरु ऋतुगळु मूर्तिमंतरागि देवेंद्रन उपस्थितियल्लिद्दरु. सुगंधगळन्नु हॊत्तु मारुतनु मनोज्ञ सुखशीतलवागि बीसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वावसुर्नारदश्च गन्धर्वाप्सरसां गणाः ।  
@@ -340,6 +394,11 @@ And Viswavasu and Narada and bevies of celestial nymphs and bands of Gandharvas 
 <details><summary>Ganguli</summary>
 
 And fragrant breezes, refreshingly cool, blew round him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ महात्म नहुषनु क्रीडिसुत्तिरलु, अवनिगॆ शक्रन प्रिय महिषि देविय दर्शनवु दॊरकितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -374,6 +433,13 @@ And fragrant breezes, refreshingly cool, blew round him.
 <details><summary>Ganguli</summary>
 
 And while that wretch was thus enjoying himself, on one occasion the goddess who was the favourite queen of Indra came in his sight. And that vicious soul, having looked at her, said to the courtiers, 'Why doth not this goddess, the queen of Indra, attend upon me? I am the monarch of the gods, and also the ruler of the worlds. Let Sachi make haste and visit me at my house.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळन्नु नोडिद आ दुष्टात्मनु सभासदरॆल्लरल्लि केळिदनु: “इंद्रन महिषि देवियु एकॆ नन्नॊंदिगॆ कुळितुकॊळ्ळुवुदिल्ल?
+
+नानु देवतॆगळ इंद्र मत्तु हागॆये लोकगळ ईश्वर. बेगनॆ शचियु इंदु नन्न निवेशनक्कॆ बरलि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -412,6 +478,13 @@ And while that wretch was thus enjoying himself, on one occasion the goddess who
 <details><summary>Ganguli</summary>
 
 Saddened at hearing this, the goddess said to Vrihaspati, 'Protect me, O Brahmana, from this Nahusha. I come to you as my refuge. You always say, O Brahmana, that I have got on my person all the auspicious marks, being the favourite of the divine king; that I am chaste, devoted to my lord, and destined never to become a widow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदन्नु केळि दुःखितळाद देवियु बृहस्पतिगॆ हेळिदळु: “ब्रह्मन्! नन्नन्नु नहुषनिंद रक्षिसु! निन्न शरणु बंदिद्देनॆ!
+
+ब्रह्मन्! नानु सर्वलक्षणसंपन्नळु. देवराजन प्रियळु. अत्यंत सुखभागिनि. अवैधव्यदिंद संयुक्तळागिद्देनॆ. एकपत्नियागि पतिव्रतॆयागिद्देनॆ ऎंदु ननगॆ नीनु यावागलू हेळुत्तीयॆ मत्तु हिंदॆ हेळिद्दीयॆ. निन्न मातु सुळ्ळागदंतॆ माडु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -453,6 +526,11 @@ Saddened at hearing this, the goddess said to Vrihaspati, 'Protect me, O Brahman
 All this about me you have said before. Let your words be made true. O possessor of great powers, O lord, you never spoke words that were vain. Therefore, O best of Brahmanas, this that you have said ought to be true.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवन्! ईश्वर! हिंदॆ नीनु सुळ्ळन्नु ऎंदू हेळिद्दिल्ल. द्विजसत्तम! आदुदरिंद नीनु हेळिद इदन्नू सत्यवन्नागिसबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तवानसि मां पूर्वमृतां तां कुरु वै गिरम्।  
@@ -486,6 +564,13 @@ All this about me you have said before. Let your words be made true. O possessor
 <details><summary>Ganguli</summary>
 
 Then Vrihaspati said to the queen of Indra who was beside herself through fear, 'What thou hast been told by me will come to be true, be sure, O goddess. Thou shalt see Indra, the lord of the gods, who will soon come back here. I tell thee truly, thou hast no fear from Nahusha; I shall soon unite thee with Indra.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग भयमोहित इंद्राणिगॆ बृहस्पतियु हेळिदनु: “देवि! नानु एनन्नु हेळुत्तेनो अदु सत्यवागुवुदु खंडित.
+
+देवराज इंद्रनु शीघ्रदल्लिये इल्लिगॆ बरुवुदन्नु नोडुत्तीयॆ. नहुषनिंद निनगॆ यावुदू भयविल्ल. सत्यवन्नु हेळुत्तिद्देनॆ. स्वल्पवे समयदल्लि नानु निन्नन्नु शक्रनॊंदिगॆ कूडिसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -531,6 +616,11 @@ Then Vrihaspati said to the queen of Indra who was beside herself through fear, 
 Now Nahusha came to hear that Indra's queen had taken refuge with Vrihaspati, the son of Angiras. And at this, the king became highly enraged.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्राणियु आंगिरस बृहस्पतिय शरणु होगिद्दाळॆ ऎंदु केळिद नृप नहुषनु क्रोधितनादनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ शुश्राव नहुषः शक्राणीं शरणं गताम्।  
@@ -540,6 +630,11 @@ Now Nahusha came to hear that Indra's queen had taken refuge with Vrihaspati, th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जब राजा नहुषने सुना कि इन्द्राणी अंगिराके पुत्र बृहस्पतिकी शरणमें गयी है, तब वे बहुत कुपित हुए॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि उद्योग पर्वदल्लि इंद्राणीभयदल्लि हन्नॊंदनॆय अध्यायवु।
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

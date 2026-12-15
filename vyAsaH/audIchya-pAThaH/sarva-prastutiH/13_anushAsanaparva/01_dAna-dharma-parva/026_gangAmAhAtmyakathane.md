@@ -14,6 +14,11 @@ title_full = "026 श्रीगंगाजीके माहात्म्�
 
 श्रीगङ्गाजीके माहात्म्यका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीष्मनन्नु काणलु अनेक महर्षिगळु आगमिसिदुदु; युधिष्ठिरनु अवरन्नु पूजिसलु, मातुकथॆगळन्नाडि अवरु अंतर्धानरादुदु (1-12). अनंतर युधिष्ठिरनु “याव देशगळु, याव जनपदगळु, याव आश्रमगळु मत्तु पर्वतगळु मत्तु नदिगळु पुण्यतः श्रेष्ठवादवुगळु मत्तु तिळियलु योग्यवादवुगळु?” ऎंदु भीष्मनन्नु केळलु भीष्मनु ओर्व सिद्ध मत्तु शिलावृत्तियल्लिरुववर संवादवन्नु उदाहरिसि गंगॆय महिमॆयन्नु वर्णिसुवुदु (13-105).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "026 श्रीगंगाजीके माहात्म्�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said,--'Equal unto Vrihaspati in intelligence and Brahma himself in forgiveness, resembling Sakra in prowess and Surya in energy, Bhishma the son of Ganga, of infinite might, had been overthrown in battle by Arjuna. Accompanied by his brothers and many other people, king Yudhisthira asked him these questions. The old hero was lying on a bed that is coveted by heroes, in expectation of that auspicious time when he could take leave of the physical frame. Many great Rishis had come there for seeing that foremost one of Bharata's race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “बुद्धियल्लि बृहस्पतिय समनागिद्द, क्षमॆयल्लि ब्रह्मन समनागिद्द, पराक्रमदल्लि शक्रसमनागिद्द, आदित्यन सम तेजस्सिद्द, युद्धदल्लि अर्जुननिंद हतनागिद्द, भ्रातृगळु मत्तु अन्यरॊंदिगॆ युधिष्ठिरनु सुत्तुवरॆदिद्द, वीरशयनदल्लि मलगि कालवन्नु निरीक्षिसुत्तिद्द भूरिवर्चस, अच्युत भरतश्रेष्ठ भीष्मनन्नु नोडलु महर्षिगळु आगमिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -82,6 +92,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Amongst them were Atri and Vasishtha and Bhrigu and Pulastya and Pulaha and Kratu. There were also Angiras and Gotama and Agastya and Sumati of well-restrained soul, and Viswamitra and Sthulasiras and Samvarta and Pramati and Dama. There were also Vrihaspati and Usanas, and Vyasa and Chyavana and Kasyapa and Dhruva, and Durvasas and Jamadagni and Markandeya and Galava, and Bharadwaja and Raibhya and Yavakrita and Trita. There were Sthulaksha and Savalaksha and Kanwa and Medhatithi and Krisa and Narada and Parvata and Sudhanwa and Ekata and Dwita. There were also Nitambhu and Bhuvana and Dhaumya and Satananda and Akritavrana and Rama, the son of Jamadagni and Kacha. All these high-souled and great Rishis came there for seeing Bhishma lying on his bed of arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अत्रि, वसिष्ठ, भृगु, पुलस्त्य, पुलह, क्रतु, अंगिरा, गौतम, अगस्त्य, जितमनस्क सुमति, विश्वामित्र, स्थूलशिर, संवर्त, प्रमति, दम, उशना, बृहस्पति, व्यास, च्यवन, काश्यप, ध्रुव, दुर्वासा, जमदग्नि, मार्कंडेय, गालव, भरद्वाज, रैभ्य, यवक्रीत, त्रित, स्थूलाक्ष, सशकलाक्ष, कण्व, मेधातिथि, कृश, नारद, पर्वत, सुधन्व, एकत, द्वित, नितंभू, भुवन, धौम्य, शतानंद, अकृतव्रण, जामदग्नि राम, काम्य मॊदलाद महात्म महर्षिगळु भीष्मनन्नु नोडलु सेरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रिर्वसिष्ठोऽथ भृगुः पुलस्त्यः पुलहः क्रतुः।  
@@ -116,6 +131,11 @@ Amongst them were Atri and Vasishtha and Bhrigu and Pulastya and Pulaha and Krat
 Yudhishthira with his brothers duly worshipped those high-souled Rishis who had come there, one after another in proper order.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आगमिसिद आ महात्मरन्नु युधिष्ठिरनु भ्रातृगळ सहित यथानुक्रमवागि मत्तु यथाविधियागि पूजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समागता महात्मानो भीष्मं द्रष्टुं महर्षयः।  
@@ -143,6 +163,11 @@ Yudhishthira with his brothers duly worshipped those high-souled Rishis who had 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पूजितरागि सुखासीनराद अ महर्षिगळु भीष्मन बळियल्लि सुमधुरवाद सर्वेंद्रियमनोहरवाद मातुकथॆगळन्नु नडॆसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते पूजिताः सुखासीनाः कथाश्चक्रुर्महर्षयः ॥ १० ॥  
@@ -168,6 +193,11 @@ Yudhishthira with his brothers duly worshipped those high-souled Rishis who had 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ भावितात्म ऋषिगळ मातुगळन्नु केळि परम तृप्तियुतनाद भीष्मनु तानु दिवियल्लिये इद्देनॆंदु तिळिदुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -195,6 +225,11 @@ Yudhishthira with his brothers duly worshipped those high-souled Rishis who had 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ महर्षिगळु ऎल्लरू भीष्म मत्तु पांडवरन्नु बीळ्कॊंडु ऎल्लरू नोडुत्तिद्दंतॆये अल्लिये अंतर्धानरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते भीष्ममामन्त्र्य पाण्डवांश्च महर्षयः ॥ १२ ॥  
@@ -220,6 +255,11 @@ Yudhishthira with his brothers duly worshipped those high-souled Rishis who had 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महाभाग ऋषिगळु अंतर्धानरागि होगिद्दरू पांडवरॆल्लरू अवरन्नु स्तुतिसुत्ता पुनः पुनः नमस्करिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -252,6 +292,11 @@ Yudhishthira with his brothers duly worshipped those high-souled Rishis who had 
 Receiving that worship, those foremost of Rishis sat themselves down and began to converse with one another. Their conversation related to Bhishma, and was highly sweet and agreeable to all the senses. Hearing that talk of theirs having reference to himself, Bhishma became filled with delight and regarded himself to be already in heaven. Those Rishis then, having obtained the leave of Bhishma and of the Pandava princes, made themselves invisible, vanishing in the very sight of all the beholders. The Pandavas repeatedly bowed and offered their adorations to those highly blessed Rishis, even after they had made themselves invisible. They then with cheerful souls waited upon the son of Ganga, even as Brahmanas versed in Mantras wait with reverence upon the rising Sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उदयिसुव सूर्यनन्नु मंत्रकोविदरु हेगो हागॆ कुरुसत्तमरु ऎल्लरू गांगेयनन्नु सुत्तुवरॆदु कुळितरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसन्नमनसः सर्वे गाङ्गेयं कुरुसत्तमम् ॥ १४ ॥  
@@ -278,6 +323,11 @@ Receiving that worship, those foremost of Rishis sat themselves down and began t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व दिक्कुगळन्नू प्रकाशिसिद आ ऋषिगळ तपस्सिन प्रभाववन्नु नोडिद पांडवरॆल्लरू परम विस्मितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभावात् तपसस्तेषामृषीणां वीक्ष्य पाण्डवाः ॥ १५ ॥  
@@ -303,6 +353,11 @@ Receiving that worship, those foremost of Rishis sat themselves down and began t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ ऋषिगळ परम महाभाग्यद कुरितु योचिसुत्ता पांडवरु अवर कुरिते भीष्मनॊंदिगॆ मातनाड तॊडगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -352,6 +407,11 @@ The Pandavas beheld that the points of the compass blazed forth with splendour i
 "Bhishma said, "In this connection is cited the old narrative of a conversation between a Brahmana in the observance of the Sila and the Unccha vows, O Yudhishthira, and a Rishi crowned with ascetic success. Once on a time, a foremost person, having roamed over this entire earth adorned with mountains, arrived at last in the house of a foremost person leading the domestic mode of life in accordance with the Sila vow. The latter welcomed his guest with due rites.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातुकथॆय कॊनॆयल्लि धर्मसुत पांडव युधिष्ठिरनु शिरदिंद भीष्मन पादगळन्नु स्पर्षिसि धर्मयुतवाद ई प्रश्नॆयन्नु केळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथान्ते शिरसा पादौ स्पृष्ट्वा भीष्मस्य पाण्डवः।  
@@ -380,6 +440,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Received with such hospitality, the happy Rishi passed the night happily in the house of his host.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“पितामह! याव देशगळु, याव जनपदगळु, याव आश्रमगळु मत्तु पर्वतगळु मत्तु नदिगळु पुण्यतः श्रेष्ठवादवुगळु मत्तु तिळियलु योग्यवादवुगळु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -412,6 +477,11 @@ _युधिष्ठिर बोले—_ पितामह! कौन-स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “युधिष्ठिर! इदर कुरितु पुरातन इतिहासवाद शिलोंचवृत्तियवनु मत्तु सिद्धन नडुवॆ नडॆद संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -440,6 +510,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पर्वतगळिंद अलंकृतळागिरुव ई भूमियन्नु अदॆष्टो बारि तिरुगुत्तिद्द ओर्व मानव श्रेष्ठनु श्रेष्ठ गृहस्थन मनॆगॆ आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमां कश्चित् परिक्रम्य पृथिवीं शैलभूषणाम्।  
@@ -465,6 +540,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 <details><summary>Ganguli</summary>
 
 The next morning the Brahmana in the observance of the Sila vow, having finished all his morning acts and rites and purified himself duly, very cheerfully approached his guest crowned with ascetic success.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न मनॆगॆ बंद आ अतिथि सिद्धनन्नु शिलवृत्तियल्लिरुववनु विधिवत्तागि अर्चिसि, कृतकृत्यनागि अवन बळि निंतुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -498,6 +578,11 @@ The next morning the Brahmana in the observance of the Sila vow, having finished
 Meeting with each other and seated at their ease, the two began to converse on agreeable subjects connected with the Vedas and the Upanishads.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुखासीनराद अवरिब्बरु महात्मरू ऒट्टिगे वेद-उपनिषत्तुगळ संबंधद विषयगळ कुरितु मातनाडिकॊळ्ळुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ समेत्य महात्मानौ सुखासीनौ कथाः शुभाः।  
@@ -521,6 +606,11 @@ Meeting with each other and seated at their ease, the two began to converse on a
 <details><summary>Ganguli</summary>
 
 Towards the conclusion of the discourse, the Brahmana in the observance of the Sila vow respectfully addressed the Rishi crowned with success.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मातुकथॆय कॊनॆयल्लि शिलवृत्तियवनु प्रयत्नपट्टु आ मेधावियल्लि नीनु नन्नन्नु केळिद प्रश्नॆयन्ने केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -553,6 +643,11 @@ Towards the conclusion of the discourse, the Brahmana in the observance of the S
 Endued with intelligence, he put this very question which thou, O Yudhisthira, hast put to me.'
 
 "The poor Brahmana said, 'What countries, what provinces, what retreats, what mountains, and what rivers should be regarded as the foremost in point of sanctity? Do thou discourse to me on this.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शिलवृत्तियवनु हेळिदनु: “याव देशगळु, याव जनपदगळु, याव आश्रमगळु, याव पर्वतगळु मत्तु याव नदिगळु अच्युतवू, पुण्यतः श्रेष्ठवू आगिवॆ मत्तु तिळियलु श्रेष्ठवागिवॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -597,6 +692,11 @@ _शिलवृत्तिवाले ब्राह्मणने पू�
 "The Rishi crowned with success said, 'Those countries, those provinces, those retreats, and those mountains, should be regarded as the foremost in point of sanctity through which or by the side of which that foremost of all rivers, viz., Bhagirathi flows. That end which a creature is capable of attaining by penances, by Brahmacharyya, by sacrifices, or by practising renunciation, one is sure to attain by only living by the side of the Bhagirathi and bathing in its sacred waters. Those creatures whose bodies have been sprinkled with the sacred waters of Bhagirathi or whose bones have been laid in the channel of that sacred stream, have not to fall away--from heaven at any time. Those men, O learned Brahmana, who use the waters of Bhagirathi in all their acts, surely ascend to heaven after departing from this world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सिद्धनु हेळिदनु: “अवु सरिद्वरॆ भागीरथी गंगॆयु मध्य हरियुव देशगळु, जनपदगळु, आश्रमगळु मत्तु पर्वतगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते देशास्ते जनपदास्तेऽऽश्रमास्ते च पर्वताः।  
@@ -622,6 +722,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गंगॆयन्नु सेविसुवुदरिंद दॊरॆयुव गतियु तपस्सु, ब्रह्मचर्य, यज्ञगळु अथवा मत्तु त्यागदिंदलू दॊरॆयुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसा ब्रह्मचर्येण यज्ञैस्त्यागेन वा पुनः।  
@@ -641,6 +746,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यार शरीरगळु गंगॆय नीरन्नु मुट्टुत्तवॆयो अथवा मरणानंतारवादरू गंगॆयल्लि हाकलागुत्तदॆयो आ देहिगळु स्वर्गवन्नु त्यजिसबेकागिल्ल ऎंदु तिळिदुबरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,6 +782,11 @@ _सिद्धने कहा—_ ब्रह्मन्! वे ही द
 Even those men who, having committed diverse kinds of sinful deeds in the first part of their lives, betake themselves in after years to a residing by the side of Ganga, succeed in attaining to a very superior end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्र! ऎल्ल कार्यगळन्नू गंगॆय नीरिनिंदले माडुव मानव देहिगळु भूमियन्नु त्यजिसि दिवियल्लि अचलरागि निल्लुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वाणि येषां गाङ्गेयैस्तोयैः कार्याणि देहिनाम्।  
@@ -695,6 +810,11 @@ Even those men who, having committed diverse kinds of sinful deeds in the first 
 <details><summary>Ganguli</summary>
 
 Hundreds of sacrifices cannot produce that merit which men of restrained souls are capable of acquiring by bathing in the sacred waters of Ganga.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पूर्व वयस्सिनल्लि पापकर्मगळन्नु माडिद नररु नंतरदल्लि गंगॆयन्नु सेविसिदरॆ अवरू कूड उत्तम गतियन्नु हॊंदुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -722,6 +842,11 @@ Hundreds of sacrifices cannot produce that merit which men of restrained souls a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गंगॆय शुद्धनीरिनल्लि स्नानमाडिद प्रयतात्म मनुष्यर पुण्यवु नूरु क्रतुगळन्नु माडिदरू वृद्धियागदष्टु वृद्धियागुवुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -753,6 +878,11 @@ Hundreds of sacrifices cannot produce that merit which men of restrained souls a
 A person is treated with respect and worshipped in heaven for as long a period as his bones lie in the channel of the Ganga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंगॆय नीरिनल्लि तन्न अस्तियु ऎल्लियवरॆगॆ इरुवुदो आ सहस्र वर्षगळ पर्यंत आ मनुष्यनु स्वर्गवन्नु पडॆदु विराजिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावदस्थि मनुष्यस्य गङ्गातोयेषु तिष्ठति।  
@@ -772,6 +902,11 @@ A person is treated with respect and worshipped in heaven for as long a period a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उदयिसुव रवियु हेगॆ कत्तलॆयन्नु ध्वंसिसि तीव्रवागि विराजिसुत्तानो हागॆ गंगाजलदल्लि स्नानमाडिदवनु तन्न पापगळन्नु नाशगॊळिसि विराजिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -793,6 +928,11 @@ A person is treated with respect and worshipped in heaven for as long a period a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शुभ गंगा जलविल्लद दिक्कु-प्रदेशगळु चंद्रनिल्लद रात्रियिद्दंतॆ अथवा पुष्पगळिल्ल वृक्षगळंतॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विसोमा इव शर्वर्यो विपुष्पास्तरवो यथा।  
@@ -813,6 +953,11 @@ A person is treated with respect and worshipped in heaven for as long a period a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्वधर्मगळ ज्ञानगळिल्लदे वर्णाश्रमगळॆल्लवू हेगो, सोमविल्लद क्रतुगळु हेगो हागॆ गंगॆयिल्लद ई जगत्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्णाश्रमा यथा सर्वे धर्मज्ञानविवर्जिताः।  
@@ -832,6 +977,11 @@ A person is treated with respect and worshipped in heaven for as long a period a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नभवु अर्कनिल्लदिद्दरॆ हेगो, भूमियु शैलगळन्नु हॊत्तिरदे इद्दिद्दरॆ हेगो, अथवा आकाशवु वायुविल्लदे इद्दरॆ हेगो हागॆ गंगॆयिल्लद देश-दिक्कुगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -858,6 +1008,13 @@ A person is treated with respect and worshipped in heaven for as long a period a
 Even as the Sun, when he rises at the dawn of day, blazes forth in splendour, having dispelled the gloom of night, after the same manner the person that has bathed in the waters of Ganga is seen to shine in splendour, cleansed of all his sins. Those countries and those points of the compass that are destitute of the sacred waters of Ganga are like nights without the moon or like trees without flowers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुभ गंगाजलदिंद तर्पणगळन्नु इत्त मूरु लोकगळल्लि एनॆल्ल प्राणिगळिवॆयो अवॆल्लवुगळू परम तृप्तियन्नु हॊंदुत्तवॆ[^bmr_13_027_27_1].
+
+[^bmr_13_027_27_1]: मूरु लोकगळल्लिरुव यावुदे प्राणिगागली अवसान हॊंदिद नंतर गंगॆय शुभजलदल्लि अवुगळ सलुवागि तर्पण माडिदरॆ आ प्राणिगळु यावुदे अवस्थॆयल्लिद्दरू महातृप्तियन्नु हॊंदुत्तवॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिषु लोकेषु ये केचित् प्राणिनः सर्व एव ते।  
@@ -881,6 +1038,13 @@ Even as the Sun, when he rises at the dawn of day, blazes forth in splendour, ha
 <details><summary>Ganguli</summary>
 
 Verily, a world without Ganga is like the different orders and modes of life when they are destitute of righteousness or like sacrifices without Soma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यन बिसिलिनिंद बिसियाद गंगॆय नीरन्नु कुडियुवुदु गोवुगळ सगणियिंद आरिसि तॆगॆद गोधिक काळुगळन्नु बेयिसि तिन्नुव व्रतक्किंतलू[^bmr_13_027_27_2] अधिक फलवन्नु नीडुत्तदॆ.
+
+[^bmr_13_027_27_2]: इदु यावक ऎंब व्रत. व्रतियु गोविन सगणियिंद गोधिकाळुगळन्नु आरिसि तॆगॆदु अदन्ने बेयिसि तिन्नुवुदॆंब व्रत. (भारत दर्शन)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -913,6 +1077,13 @@ Verily, a world without Ganga is like the different orders and modes of life whe
 Without doubt, countries and points of the compass that are without Ganga are like the firmament without the Sun, or the Earth without mountains, or the welkin without air.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+साविर इंदुव्रतगळन्नु[^bmr_13_027_27_3] माडिदवर मत्तु गंगॆय नीरन्नु कुडिदवर कायशोधनवन्नु तुलनॆ माडिदरॆ ऎरडू समवागिरबहुदु अथवा गंगॆय नीरन्नु कुडिदवर कायशोधनॆये अधिकवागिरबहुदु.
+
+[^bmr_13_027_27_3]: ऒंदु साविर चांद्रायण व्रतवन्नु माडुववरु ऎंब अनुवादवू इदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्दुव्रतसहस्रं तु यश्चरेत् कायशोधनम्।  
@@ -937,6 +1108,11 @@ Without doubt, countries and points of the compass that are without Ganga are li
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+साविर युगगळ पर्यंत ऒंदे कालिन मेलॆ निंतु तपस्सुमाडिदवनु मत्तु ऒंदे तिंगळु गंगातीरदल्लि तपस्सुमाडिदवनु इब्बरू ऒंदे समनागिरबहुदु अथवा गंगॆय तीरदल्लि तपस्सुमाडिदवने अधिकवागिरलू बहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -963,6 +1139,11 @@ Without doubt, countries and points of the compass that are without Ganga are li
 The entire body of creatures in the three worlds, if served with the auspicious waters of Ganga, derive a pleasure, the like of which they are incapable of deriving from any other source. He who drinks Ganga water that has been heated by the Sun's rays derives merit much greater than that which attaches to the vow of subsisting upon the wheat or grains of other corn picked up from cowdung. It cannot be said whether the two are equal or not, viz., he who performs a thousand Chandrayana rites for purifying his body and he who drinks the water of Ganga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हत्तु साविर वर्षगळु तलॆयन्नु कॆळगि माडि मरदल्लि नेताडुत्ता तपस्सुमाडुव नरनिगिंतलू बेकादष्टु काल गंगातीरदल्लिरुववनु विशिष्ठनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लंबतेऽवाक्‌शिरा यस्तु युगानामयुतं पुमान्।  
@@ -986,6 +1167,11 @@ The entire body of creatures in the three worlds, if served with the auspicious 
 <details><summary>Ganguli</summary>
 
 It cannot be said whether the two are equal or not, viz., one who stands for a thousand years on one foot and one who lives for only a month by the side of Ganga.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! अग्नियल्लि हाकिद हत्तिय राशियु हेगॆ भस्मवागिहोगुत्तदॆयो हागॆ गंगॆयल्लि मुळुगिदवन सर्व पापगळू भस्मवागिहोगुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1018,6 +1204,11 @@ It cannot be said whether the two are equal or not, viz., one who stands for a t
 One who lives permanently by the side of Ganga is superior in merit to one who stays for ten thousand Yugas with head hanging downwards. As cotton, when it comes into contact with fire, is burnt off without a remnant, even so the sins of the person that has bathed in Ganga become consumed without a remnant. There is no end superior to Ganga for those creatures who with hearts afflicted by sorrow, seek to attain to ends that may dispel that sorrow of theirs. As snakes become deprived of their poison at the very sight of Garuda, even so one becomes cleansed of all one's sins at the very sight of the sacred stream of Ganga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुःखदिंद हतचेतसरागि आश्रयवन्नु हुडुकुव सर्व भूतगळिगू गंगॆयंथह आश्रयवु दॊरकुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूतानामिह सर्वेषां दुःखोपहतचेतसाम् ।  
@@ -1043,6 +1234,11 @@ One who lives permanently by the side of Ganga is superior in merit to one who s
 They that are without good name and that are addicted to deeds of sinfulness, have Ganga for their fame, their protection, their means of rescue, their refuge or cover.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वत्स! तार्क्ष्य गरुडन दर्शनदिंद सर्पगळु हेगॆ निर्विषवागुत्तवॆयो हागॆ गंगॆय दर्शनदिंद मनुष्यनु सर्व पापगळिंद मुक्तनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवन्ति निर्विषाः सर्पा यथा तार्क्ष्यस्य दर्शनात्।  
@@ -1062,6 +1258,11 @@ They that are without good name and that are addicted to deeds of sinfulness, ha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदो अधर्मवन्नाश्रयिसि यारिगॆ यावरीतिय आधारवू इल्लवो अवरिगू गंगॆयु बॆंबलवागुत्ताळॆ, शरण्यळागुत्ताळॆ, सुखकरळागुत्ताळॆ मत्तु रक्षकळागुत्ताळॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1086,6 +1287,11 @@ They that are without good name and that are addicted to deeds of sinfulness, ha
 <details><summary>Ganguli</summary>
 
 Many wretches among men who become afflicted with diverse sins of a heinous nature, when they are about to sink into hell, are rescued by Ganga in the next world (if, notwithstanding their sins, they seek the aid of Ganga in their after-years).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अधिकवाद अशुभ अनेक पापगळन्नु माडि नरकक्कॆ बीळुत्तिरुव पुरुषाधमरु गंगॆयन्नु आश्रयिसिदरॆ मरणानंतर अवरू कूड नरकदिंद पारागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1119,6 +1325,11 @@ Many wretches among men who become afflicted with diverse sins of a heinous natu
 They, O foremost of intelligent men, who plunge every day in the sacred waters of Ganga, become the equals of great Munis and the very deities with Vasava at their head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मतिमतरल्लि श्रेष्ठ! सततवू गंगॆगॆ होगुववरु निश्चयवागियू मुनिगळॊंदिगॆ मत्तु इंद्रसहित सुररॊंदिगॆ स्वर्गसुखक्कॆ पालुदाररागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते संविभक्ता मुनिभिर्नुनं देवैः सवासवैः।  
@@ -1150,6 +1361,11 @@ They, O foremost of intelligent men, who plunge every day in the sacred waters o
 Those wretches among men that are destitute of humility or modesty of behaviour and that are exceedingly sinful, become righteous and good, O Brahmana, by betaking themselves to the side of Ganga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्र! विनयाचार हीन अशुभ नराधमरू गंगॆयन्नु आश्रयिसिदरॆ कल्याणस्वरूपरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विनयाचारहीनाश्च अशिवाश्च नराधमाः ।  
@@ -1173,6 +1389,11 @@ Those wretches among men that are destitute of humility or modesty of behaviour 
 <details><summary>Ganguli</summary>
 
 As Amrita is to the deities, as Swadha is to the Pritis, as Sudha is to the Nagas, even so is Ganga water to human beings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुररिगॆ अमृतवु हेगो, पितृगळिगॆ स्वधॆयु हेगो मत्तु नागगळिगॆ सुधॆयु हेगो हागॆ नररिगॆ गंगाजलवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1200,6 +1421,11 @@ As Amrita is to the deities, as Swadha is to the Pritis, as Sudha is to the Naga
 As children afflicted with hunger solicit their mothers for food, after the same manner do people desirous of their highest good pay court to Ganga. As the region of the self-born Brahma is said to be the foremost of all places, even so is Ganga said to be foremost of all rivers for those that desire to bathe. As the Earth and the cow are said to be the chief sustenance of the deities and other celestials, even so is Ganga the chief sustenance of all living creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हसिवॆयिंद बळलिद बालकरु मातॆयन्नु हेगॆ उपासिसुत्तारो हागॆ श्रेयस्सन्नु बयसुव देहिगळु गंगॆयन्नु उपासिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपासते यथा बाला मातरं क्षुधयार्दिताः।  
@@ -1223,6 +1449,11 @@ As children afflicted with hunger solicit their mothers for food, after the same
 <details><summary>Ganguli</summary>
 
 As the deities support themselves upon the Amrita that occurs in the Sun and the Moon and that is offered in diverse sacrifices, even so do human beings support themselves upon Ganga water. One besmeared with the sand taken from the shores of Ganga regards oneself as a denizen of heaven, adorned with celestial unguents.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वलोकगळल्लि ब्रह्मलोकवु श्रेष्ठवॆंदु हेळुवंतॆ स्नानमाडिदवरिगॆ सरितश्रेष्ठॆ गंगॆयु श्रेष्ठवॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1256,6 +1487,11 @@ As the deities support themselves upon the Amrita that occurs in the Sun and the
 He who bears on his head the mud taken from the banks of Ganga presents an effulgent aspect equal to that of Sun himself bent on dispelling the surrounding darkness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळिगॆ धेनु धरॆयु हेगॆ आश्रयभूतवू हागॆ सर्वप्राणिगळन्नु धरिसिरुव गंगॆयु अवुगळिगॆ आश्रयवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथोपजीविनां धेनुर्देवादीनां धरा स्मृता।  
@@ -1279,6 +1515,11 @@ He who bears on his head the mud taken from the banks of Ganga presents an efful
 <details><summary>Ganguli</summary>
 
 When that wind which is moistened with the particles of Ganga-water touches one's person, it cleanses him immediately of every sin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्रादिगळ मुखेन देवतॆगळु हेगॆ सूर्य-चंद्ररल्लिरुव अमृतवन्नु सेविसि उपजीविसुत्तारो हागॆ नररु गंगाजलद अमृतदिंद उपजीविसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1312,6 +1553,11 @@ When that wind which is moistened with the particles of Ganga-water touches one'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जाह्नविय तीरदल्लि गाळियिंद मेलॆद्द मरळु सोकिदरू पुरुषरु तम्मन्नु शोभिसुव देवतॆगळॆंदे तिळिदुकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जाह्नवीपुलिनोत्थाभिः सिकताभिः समुक्षितम् ।  
@@ -1337,6 +1583,11 @@ When that wind which is moistened with the particles of Ganga-water touches one'
 A person afflicted by calamities and about to sink under their weight, finds all his calamities dispelled by the joy which springs up in his heart at sight of that sacred stream.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जाह्नवी तीरद मण्णन्नु तन्न तलॆगॆ हाकिकॊळ्ळुववनु तमवन्नु नाशपडिसुव निर्मल सूर्यन रूपदिंद बॆळगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जाह्नवीतीरसम्भूतां मृदं मूर्ध्ना बिभर्ति यः।  
@@ -1357,6 +1608,11 @@ A person afflicted by calamities and about to sink under their weight, finds all
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गंगॆय अलॆगळिंद तोय्द गाळियु पुरुषनन्नु स्पर्षिसुत्तले अवन पापगळु कूडले कळॆदुहोगुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गङ्गोर्मिभिरथो दिग्धः पुरुषं पवनो यदा।  
@@ -1376,6 +1632,11 @@ A person afflicted by calamities and about to sink under their weight, finds all
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+व्यसनगळिंद पीडितनागि नाशवागुत्तिरुव मनुष्यनु गंगानदिय दर्शनदिंद व्यसनगळन्नु कळॆदुकॊंडु प्रीतमनस्कनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1407,6 +1668,11 @@ A person afflicted by calamities and about to sink under their weight, finds all
 By the melody of the swans and Kokas and other aquatic fowls that play on her breast, Ganga challenges the very Gandharvas and by her high banks the very mountains on the Earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हंसगळ कूगु, कोकिलगळ कूगु मत्तु अन्य पक्षिगळ कूगिनिंद गंगॆयु गंधर्वरॊंदिगॆ स्पर्धिसुत्ताळॆ. गंगॆय मरळू कूड पर्वतगळॊंदिगॆ स्पर्धिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हंसारावैः कोकरवै रवैरन्यैश्च पक्षिणाम्।  
@@ -1426,6 +1692,11 @@ By the melody of the swans and Kokas and other aquatic fowls that play on her br
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हंसादि बहुविधद पक्षिगळिंद मत्तु गोवुगळिंद तुंबिरुव गंगॆयन्नु नोडिदरॆ स्वर्गवू मरॆतुहोगुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1450,6 +1721,11 @@ By the melody of the swans and Kokas and other aquatic fowls that play on her br
 <details><summary>Ganguli</summary>
 
 Beholding her surface teeming with swans and diverse other aquatic fowls, and having banks adorned with pasture lands with kine grazing on them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंगॆय मरळुदिण्णॆगळल्लि वासिसुवनिगॆ उंटागुव अनिर्वचनीय आनंदवु स्वर्गदल्लिये इद्दु सर्वकामनॆगळन्नु उपभोगिसुववनिगू प्राप्तवागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1477,6 +1753,11 @@ Beholding her surface teeming with swans and diverse other aquatic fowls, and ha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मातु, मनस्सु मत्तु कर्मगळिंद पापगळन्नॆसगिद पुरुषनू कूड गंगॆयन्नु नोडि पवित्रनागुत्तानॆ ऎन्नुवुदरल्लि ननगॆ संशयवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाङ्‌मनःकर्मजैर्ग्रस्तः पापैरपि पुमानिह ।  
@@ -1500,6 +1781,11 @@ Beholding her surface teeming with swans and diverse other aquatic fowls, and ha
 <details><summary>Ganguli</summary>
 
 Heaven herself loses her pride.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंगॆयन्नु नोडुववनु, स्पर्षिसुववनु मत्तु अदरल्लि स्नानमाडुव पुरुषनु तन्नन्नल्लदे तन्न हिंदिन एळु पीळिगॆयवरन्नू मुंदिन एळु पीळिगॆयवरन्नू उद्धरिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1527,6 +1813,11 @@ Heaven herself loses her pride.
 The high happiness which one enjoys by a residence on the banks of Ganga, can never be his who is residing even in heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंगॆय कुरितु केळि, नोडलु अभिलाषिसि, नोडि, मुट्टि, कुडिदु मत्तु स्नानमाडिद मनुष्यनु तन्न तंदॆ-तायिगळ ऎरडू वंशगळन्नू विशेषवागि उद्धरिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुताभिलषिता पीता स्पृष्टा दृष्टावगाहिता।  
@@ -1552,6 +1843,11 @@ The high happiness which one enjoys by a residence on the banks of Ganga, can ne
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गंगॆयु तन्न दर्शनदिंद, स्पर्शदिंद, पानदिंद मत्तु गंगॆयॆंदु भजिसुवुदरिंद नूरारु सहस्रारु पापात्म पुरुषरन्नु पुनीतरन्नागि माडुत्ताळॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1584,6 +1880,11 @@ The high happiness which one enjoys by a residence on the banks of Ganga, can ne
 I have no doubt in this that the person who is afflicted with sins perpetrated in speech and thought and overt act, becomes cleansed at the very sight of Ganga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न जन्म, जीवित मत्तु विद्यॆयु सफलवागबेकॆंदु इच्छिसुववनु गंगॆगॆ होगि पितृगळिगू देवतॆगळिगू तर्पणगळन्नु नीडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य इच्छेत् सफलं जन्म जीवितं श्रुतमेव च।  
@@ -1610,6 +1911,11 @@ I have no doubt in this that the person who is afflicted with sins perpetrated i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गंगॆयन्नु तलुपि पडॆयुव अत्यंत फलवन्नु मनुष्यनु मक्कळिंदलू, वित्तदिंदलू अथव कर्मगळिंदलू पडॆयुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न सुतैर्न च वित्तेन कर्मणा न च तत्फलम्।  
@@ -1629,6 +1935,11 @@ I have no doubt in this that the person who is afflicted with sins perpetrated i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+समर्थरागिद्दरू शिवॆ गंगॆय पुण्यजलवन्नु काणदवरु हुट्टु कुरुडरिगॆ, हुट्टु हॆळवरिगॆ मत्तु सत्तवरिगॆ समानरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1655,6 +1966,11 @@ I have no doubt in this that the person who is afflicted with sins perpetrated i
 By holding that sacred stream, touching it, and bathing in its waters, one rescues one's ancestors to the seventh generation, one's descendants to the seventh generation, as also other ancestors and descendant. By hearing of Ganga, by wishing to repair to that river, by drinking its waters, by touching its waters, and by bathing in them a person rescues both his paternal and maternal races. By seeing, touching, and drinking the waters of Ganga, or even by applauding Ganga, hundreds and thousands of sinful men became cleansed of all their sins. They who wish to make their birth, life and learning fruitful, should repair to Ganga and gratify the Pitris and the deities by offering them oblations of water.
 
 The merit that one earns by bathing in Ganga is such that the like of it is incapable of being earned through the acquisition of sons or wealth or the performance of meritorious acts. Those who, although possessed of the physical ability, do not seek to have a sight of the auspicious Ganga of sacred current, are, without doubt, to be likened to persons afflicted with congenital blindness or those that are dead or those that are destitute of the power of locomotion through palsy or lameness. What man is there that would not reverence this sacred stream that is adored by great Rishis conversant with the Present, the Past, and the Future, as also by the very deities with Indra at their head.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूत-वर्तमान-भविष्यगळन्नु तिळिदिरुव महर्षिगळू मत्तु इंद्रनॊंदिगॆ देवतॆगळू पूजिसुव गंगॆयन्नु याव मानवनु ताने पूजिसुवुदिल्ल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1687,6 +2003,11 @@ The merit that one earns by bathing in Ganga is such that the like of it is inca
 What man is there that would not seek the protection of Ganga whose protection is sought for by forest recluses and householders, and by Yatis and Brahmacharins alike?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वानप्रस्थरु, गृहस्थरु, यतिगळु, ब्रह्मचारिगळु मत्तु विद्यावंतरू आश्रयिसुव गंगॆयन्नु याव पुरुषनु ताने आश्रयिसुवुदिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वानप्रस्थैर्गृहस्थैश्च यतिभिर्ब्रह्मचारिभिः ।  
@@ -1710,6 +2031,11 @@ What man is there that would not seek the protection of Ganga whose protection i
 <details><summary>Ganguli</summary>
 
 The man of righteous conduct who, with rapt soul, thinks of Ganga at the time when his life-breaths are about to leave his body, succeeds in attaining to the highest end.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शिष्टसंमतनू संयमचित्तनू आदवनु प्राणगळु होगुत्तिरुव समयदल्लियादरू मनस्सिनल्लि गंगॆयन्नु स्मरिसिद्दे आदरॆ अवनु परम गतियन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1741,6 +2067,11 @@ The man of righteous conduct who, with rapt soul, thinks of Ganga at the time wh
 <details><summary>Ganguli</summary>
 
 That man who dwells by the side of Ganga up to the time of his death, adoring her with reverence, becomes freed from the fear of every kind of calamity, of sin, and of kings. When that highly sacred stream fell from the firmament.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आजीवपर्यंतवागि गंगॆय उपासनॆमाडुव मनुष्यनिगॆ भयदिंद भयवू, पापगळिंद भयवू मत्तु राजनिंद भयवू इरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1775,6 +2106,11 @@ Maheswara held it on his head. It is that very stream which is adored in heaven.
 The man who uses the waters of that stream becomes certainly crowned with success.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गगनदिंद बीळुत्तिद्द आ महापुण्यॆ गंगॆयन्नु महेश्वरनु शिरसा धरिसिदनु. अदे देवियन्नु दिवियल्लि सुररु सेविसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महापुण्यां च गगनात् पतन्तीं वै महेश्वरः।  
@@ -1794,6 +2130,11 @@ The man who uses the waters of that stream becomes certainly crowned with succes
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूरु निर्मल मार्गगळ मूलक स्वर्ग-भूमि-पाताळगळॆंब मूरु लोकगळिगू अलंकारप्रायळाद गंगॆय जलवन्नु सेविसुव पुरुषनु कृतकृत्यनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1818,6 +2159,11 @@ The man who uses the waters of that stream becomes certainly crowned with succes
 <details><summary>Ganguli</summary>
 
 As the solar ray is to the deities in heaven, as Chandramas is to the Pitris, as the king is to human beings, even such is Ganga unto all streams. One who becomes bereaved of mother or father or sons or spouses or wealth does not fell that grief which becomes one's, when one becomes bereaved of Ganga. One does not obtain that joy through acts that lead to the region of Brahma, or through such sacrifices and rites that lead to heaven, or through children or wealth, which one obtain from a sight of Ganga. The pleasures that men derive from a sight of Ganga is equal to what they derive from a sight of the full moon. That man becomes dear to Ganga who adores her with deep devotion, with mind wholly fixed upon her, with a reverence that refuses to take any other object within its sphere, with a feeling that there is nothing else to the universe worthy of similar adoration, and with a steadiness that knows no failing away. Creatures that live on Earth, in the welkin, or in Heaven, indeed, even beings that are very superior,--should always bathe in Ganga. Verily, this is the foremost of all duties with those that are righteous. The fame of Ganga for sanctity has spread over the entire universe, since she bore all the sons of Sagara, who had been reduced to ashes, from here to Heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दिवियल्लि नक्षत्रगळल्लि आदित्यनु हेगो, पितृगळल्लि चंद्रमनु हेगो मत्तु मानवरल्लि राजनु हेगो हागॆ नदिगळल्लि गंगॆयु श्रेष्ठळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1856,6 +2202,11 @@ As the solar ray is to the deities in heaven, as Chandramas is to the Pitris, as
 Men who are washed by the bright, beautiful, high, and rapidly moving waves, raised by the wind, of Ganga, became cleansed of all their sins and resemble in splendour the Sun with his thousand rays.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तायि, तंदॆ, मक्कळु, हॆंडति अथवा धनद वियोगदिंद उंटागुव दुःखक्किंतलू गंगॆय वियोगदिंद उंटागुवु दुःखवु हॆच्चिनदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मात्रा पित्रा सुतैर्दारैर्विमुक्तस्य धनेन वा।  
@@ -1885,6 +2236,11 @@ Men who are washed by the bright, beautiful, high, and rapidly moving waves, rai
 <details><summary>Ganguli</summary>
 
 Those men of tranquil souls that have cast off their bodies in the waters of Ganga whose sanctity is as great as that of the butter and other liquids poured in sacrifices and which are capable of conferring merits equal to those of the greatest of sacrifices, have certainly attained to a station equal to that of the very deities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये गंगॆयन्नु नोडि मनुष्यरिगॆ दॊरॆयुव प्रसन्नतॆयु वनगळन्नु नोडुवुदरिंदागली, विषय वस्तुगळन्नु नोडुवुदरिंदागली, मक्कळन्नु पडॆयुवुदरिंदागली अथवा धनागमनदिंदागली उंटागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1918,6 +2274,11 @@ Those men of tranquil souls that have cast off their bodies in the waters of Gan
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पूर्णचंद्रनन्नु नोडिद मनुष्यर दृष्टियु हेगॆ प्रसन्नगॊळ्ळुत्तदॆयो हागॆ त्रिपथगॆ गंगॆयन्नु नोडि दृष्टियु प्रसन्नगॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्णमिन्दुं यथा दृष्ट्वा नृणां दृष्टिः प्रसीदति।  
@@ -1941,6 +2302,11 @@ Those men of tranquil souls that have cast off their bodies in the waters of Gan
 <details><summary>Ganguli</summary>
 
 Verily, Ganga, possessed of fame and vast extent and identical with the entire universe and reverenced by the deities with Indra at their head, the Munis and human beings, is competent to bestow the fruition of all their wishes upon them that are blind, them that are idiots, and them that are destitute of all things.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळल्लिये नॆट्टमनस्सुळ्ळवनागि, भक्तियिंद अवळन्ने अनुसरिसि होगुत्ता अवळन्ने आश्रयिसिरुववनु गंगॆय पूर्णप्रीतिगॆ पात्रनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1967,6 +2333,11 @@ Verily, Ganga, possessed of fame and vast extent and identical with the entire u
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भूमियल्लिरुव, आकाशदल्लिरुव मत्तु दिवियल्लिरुव ऎल्ल बगॆय प्राणिगळू सततवू गंगॆयल्लि मीयुत्तिरबेकु. संतरिगॆ ई कार्यवु श्रेष्ठवादुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2001,6 +2372,11 @@ They that sought the refuge of Ganga, that protectress of all the universe, that
 She is identical with the Word or Speech. She is very remote, being incapable of easy attainment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुट्टु भस्मवागिद्द सगरन पुत्ररन्नु दिविगॆ कॊंडॊय्द गंगॆय पुण्यत्व-यशस्सुगळु मूरु लोकगळल्लियू प्रथितवागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वलोकेषु पुण्यत्वाद् गङ्गायाः प्रथितं यशः।  
@@ -2031,6 +2407,11 @@ She is identical with the Word or Speech. She is very remote, being incapable of
 <details><summary>Ganguli</summary>
 
 She is the embodiment of auspiciousness and prosperity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गाळिबीसि वेगदिंद ऎत्तरक्कॆ एरुव सुमनोहर कांतियुक्त गंगॆय अलॆगळिंद पापगळन्नु कळॆदुकॊंडु प्रकाशमानरागुव मनुष्यरु परलोकदल्लि सूर्यसदृशरागि बॆळगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2073,6 +2454,11 @@ She is the embodiment of auspiciousness and prosperity.
 She is capable of bestowing the six well-known attributes beginning with lordship or puissance. She is always inclined to extend her grace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हालिनंतिरुव, तुप्पदंतॆ स्निग्धवाद, समृद्धिनी वेगिनी दाटलसाध्य गंगॆगॆ होगि शरीरवन्नु विसर्जिसिद धीररु देवतॆगळ समत्ववन्नु पडॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पयस्विनीं घृतिनीमत्युदारां  
@@ -2105,6 +2491,11 @@ She is capable of bestowing the six well-known attributes beginning with lordshi
 <details><summary>Ganguli</summary>
 
 She is the displayer of all things in the universe, and she is the high refuge of all creatures. Those who have sought her protection in this life have surely attained heaven. The fame of Ganga has spread all over the welkin, and Heaven, and Earth, and all the points, cardinal and subsidiary, of the compass. Mortal creatures, by using the waters of that foremost of streams, always become crowned with high success. That person who himself beholding Ganga, points her out to others, finds that Ganga rescues him from rebirth and confers Emancipation on him. Ganga held Guha, the generalissimo of the celestial forces, in her womb. She bears the most precious of all metals, viz., gold, also in that womb of hers. They who bathe in her waters every day in the morning, succeed in obtaining the aggregate of three, viz., Righteousness, Wealth and Pleasure.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रनू सेरि देवतॆगळिंद, मुनिगळिंद मत्तु मानवरिंद सेविसल्पडुव यशस्विनी, बृहती, विश्वरूपा गंगॆयु अंधरन्नू, जडरन्नू मत्तु धनहीनरन्नू तारतम्यविल्लदे सकल कामगळिंद संपन्नरागिसुत्ताळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2141,6 +2532,11 @@ Those waters are, again, equal in point of sanctity to the butter that is poured
 Ganga is the daughter of Himavat, the spouse of Hara, and the ornament of both Heaven and Earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उक्किबरुव, मधुमती, महापुण्यॆ, त्रिवर्त्मगामि, त्रिलोकरक्षकि गंगॆयन्नु आश्रयिसदवरु दिवक्कॆ होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊर्जावतीं महापुण्यां मधुमतीं त्रिवर्त्मगाम्।  
@@ -2171,6 +2567,11 @@ Ganga is the daughter of Himavat, the spouse of Hara, and the ornament of both H
 <details><summary>Ganguli</summary>
 
 She is the bestower of everything auspicious, and is competent to confer the six well-known attributes beginning with lordship or puissance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंगॆयल्लि वासिसुव मत्तु गंगॆयन्नु नोडुव मर्त्यरिगॆ देवतॆगळु सुखगळन्नु नीडुत्तारॆ. अवळ दर्शन मत्तु स्पर्शन माडिदवरिगॆ अवळिंदले देवत्ववन्नु पडॆदवरु इष्टगतियन्नु दयपालिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2207,6 +2608,13 @@ She is the bestower of everything auspicious, and is competent to confer the six
 Verily O king, Ganga is the one object of great sanctity in the three worlds and confers merit upon all. Truly, O monarch, Ganga is Righteousness in liquefied form. She is energy also running in a liquid form over the Earth. She is endued with the splendour or puissance that belongs to the butter that is poured with Mantras on the sacrificial fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समर्थळू, पृथ्वी समानळू, महाकायळू, नदिगळल्लिये श्रेष्ठळाद, मंगळमयियाद, अमृतसमानळाद, सुरसॆ, सुप्रसन्नॆ, विभावरी, सर्वभूतप्रतिष्ठॆ गंगॆगॆ होदवरु त्रिदिवक्कॆ होगुत्तारॆ. [^bmr_13_027_27_4]
+
+[^bmr_13_027_27_4]: पृश्नीं अंदरॆ अमृतसमानळाद (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दक्षां पृश्निं बृहतीं विप्रकृष्टां  
@@ -2235,6 +2643,11 @@ Verily O king, Ganga is the one object of great sanctity in the three worlds and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यार ख्यातियु आकाश, स्वर्ग, भूमि, दिक्कु मत्तु उपदिक्कुगळल्लि नित्यवू पसरिसिदॆयो आ सरिद्वरॆय जलवन्नु सेविसुव मर्त्यरॆल्लरू कृतकृत्यरागुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2268,6 +2681,11 @@ Verily O king, Ganga is the one object of great sanctity in the three worlds and
 <details><summary>Ganguli</summary>
 
 She is always adorned with large waves as also with Brahmanas who may at all times be seen performing their ablutions in her waters.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवळे गंगॆ ऎंदु नियतनागि अवळ तीरदल्लि वासिसि प्रातःकालदल्लि त्रिमार्गॆ, तुप्पदंतॆ हरियुव, पापगळन्नु तॊळॆयुव, विश्वक्के पानयोग्यळाद गंगॆयल्लि मिंदरॆ गुह मत्तु रत्नगळन्नु धरिसिद गंगानदियु पुरुषार्थगळन्नु दयपालिसुत्ताळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2334,6 +2752,11 @@ Falling from Heaven, she was held by Siva on his head. The very mother of the he
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गंगॆयु गिरिराज हिमालयन मगळु. हरन भार्यॆ. स्वर्गवन्नू भूमियन्नू तन्नंतॆ पवित्रगॊळिसुववळु. राजन्! स्वर्ग-पृथ्विगळल्लिरुववरिगॆ मंगळवन्नुंटुमाडुवळु. गंगॆयु मूरु लोकगळिगू पुण्यदायकळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुतावनीध्रस्य हरस्य भार्या  
@@ -2372,6 +2795,11 @@ Falling from Heaven, she was held by Siva on his head. The very mother of the he
 <details><summary>Ganguli</summary>
 
 She is the protectress of the universe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंगॆय प्रवाहदल्लि मधुविदॆ. तुप्पद धारॆयंतॆ अवळु हरियुत्ताळॆ. महा अलॆगळिंदलू ब्राह्मणरिंदलू शोभिसुत्ताळॆ. दिवदिंद बिद्द अवळन्नु भवनु शिरदल्लि हॊत्तनु. गंगॆयु त्रिदिवगळ मालॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2414,6 +2842,13 @@ She is the protectress of the universe.
 She is identical with every form. She is very much coveted by persons crowned with success.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंगायोनियु वरिष्ठवादुदु. अवळु रजोगुण रहितळु. अत्यंत सूक्ष्मळु. वेग प्रवाहवुळ्ळवळु. यशस्सन्नु नीडुवळु. जगत्तन्ने रक्षिसुववळु. भक्तर अभीष्टगळन्नु ईडेरिसुववळु. तन्नल्लि स्नानमाडिदवरिगॆ स्वर्गमार्गस्वरूपळु. [^bmr_13_027_27_5]
+
+[^bmr_13_027_27_5]: शय्याचिरा (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योनिर्वरिष्ठा विरजा वितन्वी  
@@ -2448,6 +2883,11 @@ She is identical with every form. She is very much coveted by persons crowned wi
 Verily, Ganga is the path to Heaven of those that have bathed in her current.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शमॆयल्लि, रक्षणॆयल्लि मत्तु धरिसुवुदरल्लि गंगॆयु पृथ्विय समानळु. कांतियल्लि अग्नि मत्तु सूर्यर समानळु. पावित्र्यदल्लि ब्राह्मणरिगॆ सम्मतळु. ब्राह्मणप्रियॆयादुदरिंद गुहनिगू नित्यवू प्रियळादवळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षान्त्या मह्या गोपने धारणे च  
@@ -2476,6 +2916,11 @@ Verily, Ganga is the path to Heaven of those that have bathed in her current.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु स्तुतिसुव, विष्णुपादोद्भवळाद, सनातनळाद, सुपुण्यजलवुळ्ळ गंगॆयन्नु मनस्सिनल्लियादरू यारु सर्वात्मदिंद शरणुहॊंदुत्तारो अवरन्नु जाह्नवियु ब्रह्मसदनक्कॆ कॊंडॊय्युत्ताळॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2509,6 +2954,11 @@ Verily, Ganga is the path to Heaven of those that have bathed in her current.
 <details><summary>Ganguli</summary>
 
 The Brahmanas hold Ganga as equalling the Earth in forgiveness, and in the protection and upholding of those that live by her; further, as equalling Fire and Surya in energy and splendour; and, lastly, as always equalling Guha himself in the matter of showing favours unto the regenerate class. Those men who, in this life, even mentally seek with their whole souls that sacred stream which is praised by the Rishis, which has issued out of the feet of Vishnu, which is very ancient, and which is exceedingly sacred, succeed in repairing to the regions of Brahman. Fully convinced that children and other possessions, as also regions possessed by every kind of felicity, are transitory or liable to destruction, men of subdued souls, who are desirous of attaining to that everlasting station which is identical with Brahma, always pay their adorations to Ganga with that reverence and love which are due from a son to mother.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्ररन्नु जननियु हेगो हागॆ सर्वगुणोपपन्नॆ गंगॆयु सर्वात्मना ई लोकवन्नु नडॆसिकॊंडु होगुत्ताळॆ. आदुदरिंद ब्रह्मलोकवन्नु बयसुव मनुष्यरु सदैव आत्मवशरागि गंगॆयन्नु उपासिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2551,6 +3001,11 @@ The Brahmanas hold Ganga as equalling the Earth in forgiveness, and in the prote
 The men of cleansed soul who is desirous of achieving success should seek the protection of Ganga who is like a cow that yields Amrita instead of ordinary milk, who is prosperity's self, who is possessed of omniscience, who exists for the entire universe of creatures, who is the source of all kinds of food, who is the mother of all mountains, who is the refuge of all righteous persons, who is immeasurable in puissance and energy, and who charms the heart of Brahma himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सिद्धियन्नु बयसुववरु प्रवाहयुक्तळाद, स्तुत्यळाद, ऎल्लक्कू साक्षीभूतळाद, विश्वक्के नीराद, समुद्रगामिनी, वज्री, रेवती, भूधरणॆ, शिष्ठरिगॆ आश्रयवन्नु नीडुव, अमृतस्वरूपी, ब्रह्मकांतॆ गंगॆयन्नु आश्रयिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उस्रां पुष्टां मिषतीं विश्वभोज्या-  
@@ -2585,6 +3040,11 @@ The men of cleansed soul who is desirous of achieving success should seek the pr
 Having, with austere penances, gratified all the deities with the Supreme Lord (Vishnu), Bhagiratha brought Ganga down on the Earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगीरथनु उग्रतपस्सिनिंद समस्त देवतॆगळन्नू शिवनन्नू तृप्तिपडिसि गंगॆयन्नु ई भूमिगॆ करॆतंदनु. अंथह गंगॆयन्नु आश्रयिदवरिगॆ इहदल्लियागली परदल्लियागली भयवॆंबुदु इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसाद्य देवान् सविभून् समस्तान्  
@@ -2617,6 +3077,11 @@ Having, with austere penances, gratified all the deities with the Supreme Lord (
 <details><summary>Ganguli</summary>
 
 Repairing unto her, men always succeed in freeing themselves from every kind of fear both here and hereafter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न बुद्धियिंद संपूर्णविचार माडि गंगॆय अपारगुणगळ ऒंदंशवन्नु मात्र नानु उदाहरिसिद्देनॆ. अवळ सर्वगुणगळन्नू हेळुव अथवा अळॆयुव शक्तियु नन्नल्लिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2659,6 +3124,11 @@ Repairing unto her, men always succeed in freeing themselves from every kind of 
 Observing with the aid of intelligence, I have mentioned to thee only a small part of the merits of Ganga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मेरुविनल्लिरुव कल्लुगळन्नागली, सर्वरत्नगळिंद कूडिरुव समुद्रद जलबिंदुगळन्नागली ऎणिसबहुदेनो. आदरॆ गंगाजलद गुणगळन्नु अळॆयलु मत्तु अदर कुरितु हेळलु शक्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मेरोः समुद्रस्य च सर्वयत्नैः  
@@ -2686,6 +3156,11 @@ Observing with the aid of intelligence, I have mentioned to thee only a small pa
 <details><summary>Ganguli</summary>
 
 My power, however, is inadequate to speak of all the merits of the sacred river, or, indeed, to measure her puissance and sanctity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नानु हेळिरुव जाह्नविय सर्व गुणगळन्नु केळि परम श्रद्धायुक्तनागि, परम भक्तियिंद, नंबिकॆयन्निट्टु वाचा, मनसा मत्तु कर्मणा अवळन्नु भजिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2728,6 +3203,11 @@ My power, however, is inadequate to speak of all the merits of the sacred river,
 One may, by putting forth one's best powers, count the stones that occur in the mountains of Meru or measure the waters that occur in the ocean, but one cannot count all the merits which belong to the waters of Ganga. Hence, having listened to these particular merits of Ganga which I have uttered with great devotion, one should, in thought, word and deed, reverence them with faith and devotion. In consequence of thy having listened to those merits which I have recited, thou art sure to fill all the three regions with fame and attain to a measure of success that is very large and that is difficult of being attained to by any other person.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदरिंद नीनु ई मूरू लोकगळल्लियू निन्न यशस्सन्नु पसरिसि दुर्लभवाद महा सिद्धियन्नु पडॆयुत्तीयॆ. बेगने यथेष्टवाद लोकगळल्लि इच्छानुसारवागि विहरिसुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकानिमांस्त्रीन् यशसा वितत्य  
@@ -2760,6 +3240,11 @@ One may, by putting forth one's best powers, count the stones that occur in the 
 <details><summary>Ganguli</summary>
 
 Verily, thou shalt, soon after that, sport in joy many a region of great felicity created by Ganga herself for those that reverence her. Ganga always extends her grace unto those that are devoted to her with humbleness of heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महानुभावॆ गंगॆयु नन्न मत्तु निन्न बुद्धिगळन्नु स्वधर्मयुक्त गुणगळिंद सततवू तुंबिसलि. गंगॆयु भक्तवत्सलळु. भक्तरन्नु सुखिगळन्नागिसुत्ताळॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2807,6 +3292,11 @@ Verily, thou shalt, soon after that, sport in joy many a region of great felicit
 She unites those that are so devoted to her with every kind of happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हीगॆ आ परममति सिद्धनु त्रिपथॆय अनुयोग रूप अनेक गुणगळ कुरितु शिलवृत्तियवनिगॆ हेळि बहुविधद आश्वासनॆगळन्नित्तु गगनवन्नेरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति परममतिर्गुणानशेषान्  
@@ -2836,6 +3326,11 @@ I pray that the highly-blessed Ganga may always inspire thy heart and mine with 
 "Bhishma continued, 'The learned ascetic endued with high intelligence and great illumination, and crowned with success, having in this manner discoursed unto that poor Brahmana in the observance of the Sila vow, on the subjects of the infinite merits of Ganga, then ascended the firmament. The Brahmana in the observance of Sila vow, awakened by the words of that ascetic crowned with success, duly worshipped Ganga and attained to high success.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिलवृत्तियवनादरो सिद्धन वाक्यगळिंद तिळिदवनागि विधिवत्तागि गंगॆयन्नु उपासिसि सुदुर्लभ सिद्धियन्नु पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिलवृत्तिस्तु सिद्धस्य वाक्यैः सम्बोधितस्तदा।  
@@ -2859,6 +3354,11 @@ I pray that the highly-blessed Ganga may always inspire thy heart and mine with 
 <details><summary>Ganguli</summary>
 
 Do thou also, O son of Kunti, seek Ganga with great devotion, for thou shalt then, as the reward thereof, attain to high and excellent success.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद कौंतेय! नीनू कूड परम भक्तियुतनागि गंगॆयन्नु पूजिसु. सततवू उत्तम सिद्धियन्नु पडॆयुत्तीयॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2891,6 +3391,11 @@ Do thou also, O son of Kunti, seek Ganga with great devotion, for thou shalt the
 "Vaisampayana continued 'Hearing this discourse from Bhishma that was fraught with the praise of Ganga, Yudhishthira with his brothers became filled with great delight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भीष्मनु हेळिद गंगॆय स्तवसंयुतवाद इतिहासवन्नु केळि भ्रातृगळॊंदिगॆ युधिष्ठिरनु परम प्रीतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वेतिहासं भीष्मोक्तं गङ्गायाः स्तवसंयुतम्।  
@@ -2916,6 +3421,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 That person who recites or hears recited this sacred discourse fraught with the praise of Ganga, becomes cleansed of every sin.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंगॆय स्तवसंयुक्तवाद ई पुण्य इतिहासवन्नु केळिदवनु अथवा ओदिदवनु सर्वकिल्बिषगळिंद मुक्तनागुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतिहासमिमं पुण्यं शृणुयाद् यः पठेत वा।  
@@ -2925,6 +3435,11 @@ That person who recites or hears recited this sacred discourse fraught with the 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो गङ्गाजीके स्तवनसे युक्त इस पवित्र इतिहासका श्रवण अथवा पाठ करेगा वह समस्त पापोंसे मुक्त हो जायगा॥१०६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि गंगामहात्म्यकथन ऎन्नुव इप्पत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

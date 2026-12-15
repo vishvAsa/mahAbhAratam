@@ -34,6 +34,11 @@ title_full = "224 इन्द्रका देवसेनाके साथ
 "The lady replied, 'I am a daughter of Prajapati (the lord of all creatures, Brahma) and my name is Devasena. My sister Daityasena has ere this been ravished by Kesin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कन्यॆयु हेळिदळु: “नानु देवसेना ऎंदु विश्रुतळाद प्रजापतिय मगळु. नन्न तंगि दैत्यसेनळन्नु मॊदले केशियु अपहरिसिकॊंडु होगिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं प्रजापतेः कन्या देवसेनेति विश्रुता।  
@@ -71,6 +76,11 @@ _कन्या बोली—_ देवेन्द्र! मैं प्�
 We two sisters with our maids habitually used to come to these Manasa mountains for pleasures with the permission of Prajapati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजापतिय अप्पणॆयन्नु पडॆदु नाविब्बरु सहोदरियरू सखिगळ सहित ई मानस पर्वतक्कॆ संतोषपडलु बरुत्तिद्दॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदैवावां भगिन्यौ तु सखीभिः सह मानसम्।  
@@ -102,6 +112,11 @@ We two sisters with our maids habitually used to come to these Manasa mountains 
 And the great Asura Kesin used daily to pay his court to us. Daityasena, O conqueror of Paka, listened to him, but I did not. Daityasena was, therefore, taken away by him, but, O illustrious one, thou hast rescued me with thy might.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पाकशासन! नित्यवू महासुर केशियु नम्मन्नु बयसि काडुत्तिद्दनु. दैत्यसेनॆयु अवनन्नु केळिदळु. आदरॆ नानु केळलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यं चावां प्रार्थयते हर्तुं केशी महासुरः।  
@@ -125,6 +140,11 @@ And the great Asura Kesin used daily to pay his court to us. Daityasena, O conqu
 <details><summary>Ganguli</summary>
 
 And now, O lord of the celestials, I desire that thou shouldst select an invincible husband for me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन्! अवळन्नु अवनु अपहरिसिकॊंडु होदनु. आदरॆ निन्न बलदिंद नानु बिडुगडॆहॊंदिदॆनु. देवेंद्र! ईग नीनु ननगॆ दुर्जयनाद पतियन्नु निर्धरिसिकॊडबेकॆंदु बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -157,6 +177,11 @@ And now, O lord of the celestials, I desire that thou shouldst select an invinci
 To this Indra replied, 'Thou art a cousin of mine, thy mother being a sister of my mother Dakshayani, and now I desire to hear thee relate thine own prowess.' The lady replied, 'O hero with long arms, I am Avala (weak) but my husband must be powerful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “नीनु नन्न मातॆ दाक्षायणिय तंगिय मगळु. ईग निन्न बलद कुरितु नीने हेळबेकॆंदु नानु बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम मातृष्वसेयी त्वं माता दाक्षायणी मम।  
@@ -187,6 +212,11 @@ _इन्द्र बोले—_ शुभे! तुम मेरी मौ
 And by the potency of my father's boon, he will be respected by gods and Asuras alike.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कन्यॆयु हेळिदळु: “महाबाहो! नानु अबलॆ; आदरॆ नन्न पतियु बलवंत. तंदॆय वरदानदंतॆ अवनन्नु सुरासररिंदलू नमस्करिसल्पडुववनागुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अबलाहं महाबाहो पतिस्तु बलवान् मम।  
@@ -215,6 +245,11 @@ _कन्या बोली—_ महाबाहो! मैं तो अब
 <details><summary>Ganguli</summary>
 
 Indra said, 'O blameless creature, I wish to hear from thee, what sort of power thou wishest thy husband to possess.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “देवि! अनिंदिते! निन्न पतियु यावरीतिय बलवन्नु हॊंदिरुत्तानॆ? इदर कुरिताद निन्न मातन्नु केळलु बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -251,6 +286,11 @@ The lady replied, 'That manly and famous and powerful being devoted to Brahma, w
 [^g3_3_223_1_n1]: Avala is a common name of women. It means one who has no vala or strength or power. The word is also used as an adjective.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कन्यॆयु हेळिदळु: “देव-दानव-यक्ष-किन्नर-उरग- राक्षसरन्नु गॆल्लुव, निन्नॊडनॆ ऎल्ल भूतगळन्नू जयिसबल्ल, दुष्टरन्नु नियंत्रिसुव, महावीर्य, महाबल, कीर्तिवर्धन, ब्रह्मण्यने नन्न पतियागुत्तानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवदानवयक्षाणां किन्नरोरगरक्षसाम् ।  
@@ -283,6 +323,11 @@ _कन्या बोली—_ देवराज! जो देवता, �
 "Markandeya continued, 'On hearing her speech, Indra was grieved and deeply thought within himself, 'There is no husband for this lady, answering to her own description.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “अवळ मातुगळन्नु केळि इंद्रनु तुंबा दुःखितनागि आलोचिसिदनु: “ई देवियु हेळुवंतह पतियु इवळिगॆ इल्लवल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रस्तस्या वचः श्रुत्वा दुःखितोऽचिन्तयद् भृशम्।  
@@ -308,6 +353,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 And that god adorned with sun-like effulgence, then perceived the Sun rising on the Udaya hill, and the great Soma (Moon) gliding into the Sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ भास्करद्युतियु उदयिसुत्तिरुव भास्करनन्नू मत्तु दिवाकरनन्नु प्रवेशिसुत्तिरुव महाभाग सोमनन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथापश्यत् स उदये भास्करं भास्करद्युतिः।  
@@ -331,6 +381,11 @@ And that god adorned with sun-like effulgence, then perceived the Sun rising on 
 <details><summary>Ganguli</summary>
 
 It being the time of the new Moon, he of a hundred sacrifices, at the Raudra moment, observed the gods and Asuras fighting on the Sunrise hill. And he saw that the morning twilight was tinged with red clouds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ अमवास्यॆय रौद्र मुहूर्तदल्लि अवनु उदयगिरियल्लि देवासुरर संग्रामवन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -364,6 +419,11 @@ It being the time of the new Moon, he of a hundred sacrifices, at the Raudra mom
 And he also saw that the abode of Varuna had become blood-red.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शतक्रतुवु आ पूर्व संध्यॆयु कॆंपु मोडगळिंद कविदिरुवुदन्नू, भगवान् समुद्रवु कॆंपागिरुवुदन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोहितैश्च धनैर्युक्तां पूर्वां संध्यां शतक्रतुः।  
@@ -395,6 +455,11 @@ And he also saw that the abode of Varuna had become blood-red.
 And he also observed Agni conveying oblations offered with various hymns by Bhrigu, Angiras, and others and entering the disc of the Sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नियु भृगु मत्तु अंगिरसरु मंत्रगळिंद हाकिद विविध हविस्सुगळन्नु ऎत्तिकॊंडु दिवाकरनन्नु प्रवेशिसुत्तिरुवुदन्नू नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भृगुभिश्चाङ्गिरोभ्यश्च हुतं मन्त्रैः पृथग्विधैः।  
@@ -420,6 +485,11 @@ And he also observed Agni conveying oblations offered with various hymns by Bhri
 And he further saw the twenty four Parvas adorning the Sun, and the terrible Soma also present in the Sun under such surroundings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग हदिनाल्कु पर्वगळू सूर्यन उपस्थितियल्लिरुवुदन्नु मत्तु हागॆये रौद्रनाद सोमनु सूर्यनल्लिगॆ होगुवुदन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्व चैव चतुर्विंशं तदा सूर्यमुपस्थितम्।  
@@ -443,6 +513,11 @@ And he further saw the twenty four Parvas adorning the Sun, and the terrible Som
 <details><summary>Ganguli</summary>
 
 And observing this union of the Sun and the Moon and that fearful conjunction of theirs, Sakra thought within himself, This terrific conjunction of the Sun and the Moon forebodeth a fearful battle on the morrow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीतिय शशि मत्तु भास्कररु ऒंदागुव आ रौद्रसमयवन्नु नोडि शक्रनु योचिसिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -516,6 +591,11 @@ And the river Sindhu (Indus) too is flowing with a current of fresh blood and th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“ई सोम मत्तु सूर्यर अद्भुत समागमद वह्नियु रौद्र मत्तु तेजस्वियागिद्दु महा युद्धवन्नु सूचिसुत्तदॆ. इंदु सोमनल्लि जनिसुव मगनु ई देविय पतियागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष रौद्रश्च सङ्घातो महान् युक्तश्च तेजसा।  
@@ -539,6 +619,11 @@ And the river Sindhu (Indus) too is flowing with a current of fresh blood and th
 <details><summary>Ganguli</summary>
 
 If the two begetteth a son, that son, may become the husband of this lady.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अग्नियू कूड ई गुणगळिंद कूडिद्दु अग्नियू ऎल्लर देवतॆयागिद्दानॆ. इवन गर्भदिंदलू जनिसुववनु ई देविय पतियागुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -568,6 +653,11 @@ If the two begetteth a son, that son, may become the husband of this lady.'
 With these thoughts that illustrious celestial repaired to the regions of Brahma, taking Devasena with him. And saluting the Grandsire he said unto him, 'Do thou fix a renowned warrior as husband of this lady.' Brahma replied, 'O slayer of Asuras, it shall be; as thou hast intended. The issue of that union will be mighty and powerful accordingly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ योचिसि आ भगवाननु देवसेनॆयन्नु करॆदुकॊंडु ब्रह्मलोकक्कॆ होदनु. पितामहनिगॆ वंदिसि “ई देविगॆ नीनु ओर्व साधु शूरनन्नु पतियन्नागि निर्धरिसु” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष चेज्जनयेद् गर्भं सोऽस्या देव्याः पतिर्भवेत्।  
@@ -595,6 +685,11 @@ With these thoughts that illustrious celestial repaired to the regions of Brahma
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “दानवसूदन! नीनु एनन्नु योचिसिद्दीयो हागॆये आगुत्तदॆ. आ गर्भवु बलवाननू विक्रमियू आगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयैतच्चिन्तितं कार्यं त्वया दानवसूदन।  
@@ -618,6 +713,11 @@ _ब्रह्माजीने कहा—_ दानवसूदन! इ�
 <details><summary>Ganguli</summary>
 
 That powerful being will be the husband of this lady and the joint leader of thy forces with thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शतक्रतो! निन्नॊडनॆ अवनु सेनानियागुत्तानॆ. आ वीर्यवाननु ई देविय पतियू आगुत्तानॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -646,6 +746,11 @@ That powerful being will be the husband of this lady and the joint leader of thy
 Thus addressed, the lord of the celestials and the lady bowed unto him and then repaired to the place where those great Brahmanas, the powerful celestial Rishis, Vasistha and others, lived. And with Indra at their head, the other gods also, desirous of drinking the Soma beverage, repaired to the sacrifices of those Rishis to receive their respective shares of the offerings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “इदन्नु केळि अवनिगॆ नमस्करिसि देवेंद्रनु आ कन्यॆयॊडनॆ वसिष्ठ प्रमुखराद मुख्य सुमहाव्रत विप्रेंद्र देवर्षिगळिरुवल्लिगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा नमस्तस्मै कृत्वासौ सह कन्यया।  
@@ -672,6 +777,11 @@ Thus addressed, the lord of the celestials and the lady bowed unto him and then 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सोमद भागार्थिगळागि आ तपस्विगळ अध्वरक्कॆ  शतक्रतुवन्नु मुंदिरिसिकॊंडु देवतॆगळु होदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -709,6 +819,11 @@ Thus addressed, the lord of the celestials and the lady bowed unto him and then 
 Having duly performed the ceremonies with the bright blazing fire, those great-minded persons offered oblations to the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यथान्यायवागि चॆन्नागि उरियुत्तिद्द अग्नियल्लि इष्टियन्नु माडि आ महात्मरु ऎल्ल दिवौकसरिगॆ हविस्सन्नु नीडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इष्टिं कृत्वा यथान्यायं सुसमिद्धे हुताशने ॥ २७ ॥  
@@ -741,6 +856,13 @@ Having duly performed the ceremonies with the bright blazing fire, those great-m
 <details><summary>Ganguli</summary>
 
 And the Adbhuta fire, that carrier of oblations, was invited with mantras. And coming out of the solar disc, that lordly fire duly repaired thither, restraining speech. And, O chief of Bharata's race, that fire entering the sacrificial fire that had been ignited and into which various offerings were made by the Rishis with recitations of hymns, took them with him and made them over to the dwellers of heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यमंडलदिंद अग्नि अद्भुतनन्नु मंत्रगळ मूलक करॆयलायितु. आ प्रभु अग्नियु विधिवत्तागि अल्लिंद हॊरटु द्विजरु मंत्रपूर्वकवागि नीडुत्तिद्द आहुतियन्नु कॊंडॊय्यलु आगमिसिदनु.
+
+भरतश्रेष्ठ! अल्लि ऋषिगळु नीडिद विविध हव्यगळन्नु तॆडॆदुकॊंडु आ अग्नियु दिवौकसरिगॆ नीडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -781,6 +903,11 @@ And the Adbhuta fire, that carrier of oblations, was invited with mantras. And c
 And while returning from that place, he observed the wives of those high-souled Rishis sleeping at their ease on their beds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदिरुगि बरुवाग अवनु महात्म ऋषिगळ पत्नियरु यथासुखवागि हासिगॆगळ मेलॆ मलगिकॊंडिरुवुदन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निष्क्रामंश्चाप्यपश्यत्‌ स पत्नीस्तेषां महात्मनाम्।  
@@ -812,6 +939,11 @@ And while returning from that place, he observed the wives of those high-souled 
 And those ladies had a complexion beautiful like that of an altar of gold, spotless like moon-beams, resembling fiery flames and looking like blazing stars.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू बंगारद वेदिगळंतॆ हॊळॆयुत्तिद्दरु; चंद्रलेखदंतॆ शुभ्ररागिद्दरु; उरियुत्तिरुव अग्नियंतिद्दरु मत्तु नक्षत्रगळंतॆ अद्भुतरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुक्मवेदिनिभास्तास्तु चन्द्रलेखा इवामलाः ।  
@@ -837,6 +969,11 @@ And those ladies had a complexion beautiful like that of an altar of gold, spotl
 And seeing those wives of the illustrious Brahmanas with eager eyes, his mind became agitated and he was smitten with their charms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ द्विजेंद्रर पत्नियरन्नु नोडि अग्निय मनस्सु क्षोभॆगॊंडितु, मत्तु इंद्रियवु कामवशवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तत्र तेन मनसा बभूव क्षुभितेन्द्रियः।  
@@ -856,6 +993,11 @@ And seeing those wives of the illustrious Brahmanas with eager eyes, his mind be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु मत्तॆ मत्तॆ योचिसिदनु: “नानु हीगॆ क्षोभॆगॊळगागुवुदु सरियल्ल. द्विजेंद्रर ई पत्नियरु साध्वियरु. बयसबारदवरन्नु नानु बयसुत्तिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -880,6 +1022,11 @@ And seeing those wives of the illustrious Brahmanas with eager eyes, his mind be
 <details><summary>Ganguli</summary>
 
 Restraining his heart he considered it improper for him to be thus agitated. And he said unto himself, The wives of these great Brahmanas are chaste and faithful and beyond the reach of other people's desires. I am filled with desire to possess them. I cannot lawfully cast my eyes upon them, nor ever touch them when they are not filled with desire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु इवर मेलॆ नन्न दृष्टियन्नु हायिसलू शक्यनिल्ल. अवरागि बयसदे नानु अवरन्नु स्पर्षिसलू साध्यविल्ल. आदुदरिंद नानु गार्हपत्यनागिद्दुकॊंडु अवरन्नु नित्यवू नोडुत्ता तृप्तिपडॆयुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -920,6 +1067,11 @@ I shall, therefore, gratify myself daily with only looking at them by becoming t
 "Markandeya continued, The Adbhuta fire, thus transforming himself into a house-hold one, was highly gratified with seeing those gold-complexioned ladies and touching them with his flames. And influenced by their charms he dwelt there for a long time, giving them his heart and filled with an intense love for them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु गार्हपत्यनागि आ ऎल्ल कांचनप्रभॆगळुळ्ळवरन्नू तन्न ज्वालॆगळिंद स्पर्षिसुत्ता नोडुत्ता मुददिंदिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संस्पृशन्निव सर्वास्ताः शिखाभिः काञ्चनप्रभाः।  
@@ -939,6 +1091,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ वरांगनॆयरन्नु कामिसुत्ता मनस्सन्नु अवर वशदल्लिट्टु अग्नियु अल्लि बहळ काल वासिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -971,6 +1128,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 And baffled in all his efforts to win the hearts of those Brahmana ladies, and his own heart tortured by love, he repaired to a forest with the certain object of destroying himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणस्त्रीयरु दॊरकदे इद्दाग कामसंतप्तहृदयनागि अग्नियु देहत्यागमाडलु निर्धरिसि वनक्कॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामसंतप्तहृदयो देहत्यागविनिश्चितः ।  
@@ -996,6 +1158,11 @@ And baffled in all his efforts to win the hearts of those Brahmana ladies, and h
 A little while before, Swaha, the daughter of Daksha, had bestowed her love on him. The excellent lady had been endeavouring for a long time to detect his weak moments; but that blameless lady did not succeed in finding out any weakness in the calm and collected fire-god.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ मॊदले दक्षन मगळु स्वाहाळु अवनन्नु बयसिद्दळु. अवळु तुंबा समयदिंद अवनल्लिय दुर्बलतॆयन्नु काणलु कादुकॊंडिद्दळु. आदरॆ आ भामिनि अनिंदितॆयु अल्लियवरॆगॆ आ देवनल्लि अप्रमत्ततॆयन्नु कंडिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वाहा तं दक्षदुहिता प्रथमं कामयत् तदा।  
@@ -1016,6 +1183,11 @@ A little while before, Swaha, the daughter of Daksha, had bestowed her love on h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कामसंतप्तनागि अग्नियु वनक्कॆ बंदिरुवुदन्नु तिळिद आ भामिनियु आलोचिसिदळु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1050,6 +1222,11 @@ A little while before, Swaha, the daughter of Daksha, had bestowed her love on h
 But now that the god had betaken himself to a forest, actually tortured by the pangs of love, she thought, 'As I too am distressed with love, I shall assume the guise of the wives of the seven Rishis, and in that disguise I shall seek the fire-god so smitten with their charms. This done, he will be gratified and my desire too will be satisfied.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नानु सप्तर्षिगळ पत्नियर रूपवन्नु ताळि अवर रूपगळिंद मोहितनागि कामार्तनागिरुव पावकनन्नु कामिसुत्तेनॆ. हीगॆ माडुवुदरिंद अवनू संतोषगॊळ्ळुत्तानॆ मत्तु नन्न आसॆयू पूरैसुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं सप्तर्षिपत्नीनां कृत्वा रूपाणि पावकम् ॥ ४१ ॥  
@@ -1060,6 +1237,11 @@ But now that the god had betaken himself to a forest, actually tortured by the p
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मैं अग्निके प्रति कामभावसे पीड़ित हूँ। अतः स्वयं ही सप्तर्षिपत्नियोंके रूप धारण करके अग्निदेवकी कामना करूँगी; क्योंकि वे उनके रूपसे मोहित हो रहे हैं। ऐसा करनेसे उन्हें प्रसन्नता होगी और मेरी कामना भी पूर्ण हो जायगी’॥४१-४२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि मार्कंडेयसमस्या पर्वदल्लि अंगीरसोपाख्यानदल्लि स्कंदोत्पत्तियल्लि इन्नूराहदिमूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

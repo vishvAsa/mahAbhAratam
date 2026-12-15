@@ -14,6 +14,11 @@ title_full = "039 सत्त्व आदि गुणोंका और प�
 
 सत्त्व आदि गुणोंका और प्रकृतिके नामोंका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ मोक्ष विषयक गुरु-शिष्यर संवादवन्नु मुंदुवरिसि हेळिदुदु (1-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "039 सत्त्व आदि गुणोंका और प�
 <details><summary>Ganguli</summary>
 
 "Brahmana said, 'The qualities are incapable of being declared as completely separate from one another. Passion and Goodness and Darkness are seen existing in a state of union.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “ई गुणगळन्नु प्रत्येक प्रत्येकवागि निरूपिसुवुदु शक्यविल्ल. एकॆंदरॆ रज-सत्त्व-तमगळु बेरॆबेरॆयागिरदे अविच्छिन्नवागिये काणुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! स�
 They are attached to one another. They depend on one another. They have one another for their refuge. They likewise follow one another. As long as goodness exists, so long does Passion exist.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई गुणगळु अन्योन्यरन्नु सेरिकॊंडे इरुत्तवॆ. अन्योन्यरन्नु अवलंबिसिये इरुत्तवॆ. अन्योन्यरन्नु आश्रयिसिकॊंडिरुत्तवॆ. हागॆये अन्योन्यरन्नु अनुसरिसिकॊंडिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यमथ रज्यन्ते ह्यन्योन्यं चार्थजीविनः।  
@@ -87,6 +102,11 @@ They are attached to one another. They depend on one another. They have one anot
 <details><summary>Ganguli</summary>
 
 There is no doubt in this. As long as Darkness and Goodness exist, so long does Passion exist. They make their journey together, in union, and moving collectively. They, verily, move in body, when they act with cause or without cause.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लियवरॆगॆ सत्त्वगुणविरुत्तदॆयो अल्लियवरॆगॆ तमोगुणवू इरुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल. हागॆये ऎल्लियवरॆगॆ तमोगुण-सत्वगुणगळिरुत्तवॆयो अल्लियवरॆगॆ रजोगुणवू इद्दे इरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -113,6 +133,11 @@ There is no doubt in this. As long as Darkness and Goodness exist, so long does 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवु ऒट्टिगे संघचारिगळागि यात्रॆमाडुत्तिरुत्तवॆ. शरीरगळल्लि इवु यावागलू परस्पर सेरिकॊंडे इरुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +169,11 @@ There is no doubt in this. As long as Darkness and Goodness exist, so long does 
 Of all these which act with one another, however, much they may differ in their development, the manner in which their increase and diminution take place will now be declared. There where Darkness exists in an increased measure, in the lower creatures (for example), Passion exists in a smaller measure and Goodness in a measure that is still less.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अन्योन्यरन्नु अनुसरिसिकॊंडिद्दरू अवुगळल्लि उद्रेक-अतिरेकगळुंटागुत्तवॆ. कॆलवु समयगळल्लि ऒंदु गुणवु मत्तॊंदु गुणक्किंतलू हॆच्चागिरुवुदू कम्मियागिरुवू कंडुबरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्रेकव्यतिरिक्तानां तेषामन्योन्यवर्तिनाम् ।  
@@ -168,6 +198,11 @@ Of all these which act with one another, however, much they may differ in their 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तिर्यग्योनिगळल्लि (पशु-पक्षिगळल्लि) तमोगुणवु अधिकवागियू, रजोगुणवु अल्पवागियू मत्तु सत्त्वगुणवु अत्यल्पवागियू इरुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -201,6 +236,13 @@ There where Passion exists in a copious measure, in creatures of middle course, 
 They who abide in Passion remain in the middle. They who abide in Darkness, being characterised by qualities that are low, sink downwards.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रजोगुणवु उद्रिक्तवादवरु मध्यस्रोत[^bmr_14_039_39_1] गतियल्लिरुत्तारॆ. अवरल्लि तमोगुणवु अल्पवागियू सत्त्वगुणवु अत्यल्पवागियू इरुत्तवॆ.
+
+[^bmr_14_039_39_1]: तिर्यक् स्रोतसरु पशुगळु; मध्य स्रोतसरु मनुष्यरु मत्तु ऊर्द्वस्रोतसरु योगिगळॆंदु हेळुत्तारॆ. तिंद आहारवु हॊट्टॆयल्लि अड्डड्डवागि (तिर्यग्गति) संचरिसुवुदरिंद प्राणिगळिगॆ तिर्यग्योनिगळॆंदू, मध्यदल्लि संचरिसुवुदरिंद मनुष्यरिगॆ मध्यस्रोतसरॆंदू हेळुत्तारॆ. ऊर्ध्वस्रोतसः = ऊर्ध्वगतं स्रोतः रेतः प्रवाहः यस्य सः अर्थात् रेतस्सिन प्रवाहवन्नु कॆळमुखवागि बिडदे मेल्मुखवागि तडॆदु निल्लिसुव योगियु ऎंदु अर्थैसिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्रिक्तं च रजो यत्र मध्यस्रोतोगतं भवेत्।  
@@ -221,6 +263,11 @@ They who abide in Passion remain in the middle. They who abide in Darkness, bein
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सत्त्वगुणवु उद्रिक्तवादवरु ऊर्ध्वस्रोतगतियल्लिरुत्तारॆ. अवरल्लि रजोगुणवु अल्पवागियू तमोगुणवु अत्यल्पवागियू इरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्रिक्तं च यदा सत्त्वमूर्ध्वस्रोतोगतं भवेत्।  
@@ -240,6 +287,11 @@ They who abide in Passion remain in the middle. They who abide in Darkness, bein
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळिगॆ कारणीभूतवाद सत्त्वगुणवु इंद्रियगळन्नु प्रकाशगॊळिसुत्तदॆ. सत्त्वगुणक्किंतलू मिगिलाद बेरॆ धर्मवु इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -266,6 +318,11 @@ They who abide in Passion remain in the middle. They who abide in Darkness, bein
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सत्त्वगुणदल्लिरुववरु स्वर्गादि उच्छलोकगळिगॆ होगुत्तारॆ. राजसगुणवु हॆच्चागिरुववरु मध्यमवाद मनुष्य लोकदल्लि हुट्टुत्तिरुत्तारॆ. अन्यवाद तामस गुणसंयुक्त जनरु अधोगतियन्नु हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊर्ध्वं गच्छन्ति सत्त्वस्था मध्ये तिष्ठन्ति राजसाः।  
@@ -289,6 +346,11 @@ They who abide in Passion remain in the middle. They who abide in Darkness, bein
 <details><summary>Ganguli</summary>
 
 Darkness occurs in the Sudra; Passion in the Kshatriya; and Goodness, which is the highest, in the Brahmana. The three qualities exist even thus in the three orders.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शूद्रनल्लि तमोगुणवू, क्षत्रियनल्लि रजोगुणवू मत्तु ब्राह्मणनल्लि उत्तम सत्त्वगुणवू प्रधानवागिरुत्तदॆ. हीगॆ ई मूरु वर्णगळल्लि ई मूरु गुणगळु विशेषवागिरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -316,6 +378,11 @@ Darkness occurs in the Sudra; Passion in the Kshatriya; and Goodness, which is t
 Even from a distance, the three qualities of darkness and Goodness and Passion, are seen to exist in a state of union and more collectively. They are never seen in a state of separation. Beholding the sun rising, men of evil deeds become inspired with fear. Travellers on their way become afflicted with heat, and suffer distress.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मूरुगुणगळू जॊतॆ-जॊतॆयल्लि संचरिसुत्ता परस्पररल्लि सेरिकॊंडिरुवुदन्नु नावु दूरदिंदले काणबहुदु. आदरॆ सत्त्व-रज-तमोगुणगळु प्रत्येक-प्रत्येकवागिरुवुदन्नु नावु केळिये इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दूरादपि हि दृश्यन्ते सहिताः संघचारिणः।  
@@ -340,6 +407,11 @@ Even from a distance, the three qualities of darkness and Goodness and Passion, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्योदयवन्नु नोडुत्तिद्दंतॆये दुराचारिगळिगॆ भयवागुत्तदॆ. अंथह दारिहोकरु बायारिकॆयिंद पीडितरागि दुःखदिंद परितपिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -371,6 +443,11 @@ Even from a distance, the three qualities of darkness and Goodness and Passion, 
 The Sun is Goodness developed, men of evil deeds represent Darkness; the heat which travellers on their way feel is said to be a quality of Passion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूर्योदयवे सत्त्वगुणद आविर्भाव. दुराचारिगळ भयवे तमोगुण. दारिहोकर परितापवे राजस गुण ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदित्यः सत्त्वमुद्रिक्तं कुचरास्तु तथा तमः।  
@@ -394,6 +471,11 @@ The Sun is Goodness developed, men of evil deeds represent Darkness; the heat wh
 <details><summary>Ganguli</summary>
 
 The sun representing light is Goodness; the heat is the quality of Passion; the shading (or eclipse) of the sun on Parvana days should be known to represent Darkness. Even thus, the three qualities exist in all luminous bodies. They act by turns in diverse places in diverse ways. Among immobile objects, the quality of Darkness exists in a very large measure.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यन प्रकाशवे सत्त्वगुण. अवनिंद उंटागुव संतापवे राजस गुण. पर्वकालगळल्लि आगुव सूर्यन ग्रहणगळे तम ऎंदु तिळियबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -432,6 +514,11 @@ The sun representing light is Goodness; the heat is the quality of Passion; the 
 The qualities appertaining to Passion are those properties of theirs which undergo constant changes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ऎल्ल ज्योतिगळल्लियू ई मूरु गुणगळु अल्लल्लि ऒंदाद मेलॆ मत्तॊंदरंतॆ प्रकटवागुत्तिरुत्तवॆ मत्तु लीनवागुत्तिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ज्योतिष्षु सर्वेषु निवर्तन्ते गुणास्त्रयः।  
@@ -456,6 +543,11 @@ The qualities appertaining to Passion are those properties of theirs which under
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्थावर मत्तु प्राणिगळल्लि तमोगुणवु अधिकवागिरुत्तदॆ. अवुगळल्लि आगुव परिवर्तनॆगळे रजो गुण. स्नेहभाववे सात्त्विक गुण.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -489,6 +581,11 @@ Their oleaginous attributes appertain to Goodness. The Day should be understood 
 Threefold is sacrifice that flows. Threefold are the worlds; threefold the deities; threefold is knowledge; and threefold the path or end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई गुणगळ प्रभावदिंदले हगलु, रात्रि, मास, पक्ष, वर्ष, ऋतु मत्तु संधिगळु मूरु प्रकारवागिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहस्त्रिधा तु विज्ञेयं त्रिधा रात्रिर्विधीयते।  
@@ -514,6 +611,11 @@ Threefold is sacrifice that flows. Threefold are the worlds; threefold the deiti
 The past, the Present. and the Future; Religion, Wealth. and Pleasure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुणभेदगळिगनुगुणवागि कॊडुव दानगळल्लि मूरु प्रकारगळिवॆ. मूरु प्रकारद यज्ञगळिवॆ, मूरु विधद लोकगळू, मूरु विधद देवतॆगळू, मूरु विधद विद्यॆगळू मत्तु मूरु प्रकारद मार्गगळू इवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिधा दानानि दीयन्ते त्रिधा यज्ञः प्रवर्तते।  
@@ -537,6 +639,11 @@ The past, the Present. and the Future; Religion, Wealth. and Pleasure.
 <details><summary>Ganguli</summary>
 
 Prana, Apana, and Udana; these also are fraught with the three qualities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूत-भव्य-भविष्यगळु, धर्म-अर्थ-कामगळू, प्राण-अपान-उदानगळू त्रिगुणात्मकवागिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -595,6 +702,11 @@ Whatever object exists in this world, everything in it is fraught with the three
 The three qualities act by turns in all things and in all circumstances. Verily, the three qualities always act in an unmanifest form. The creation of those three, viz., Goodness, Passion, and Darkness is eternal. The unmanifest, consisting of the three qualities, is said to be darkness, unperceived, holy, Constant. unborn, womb, eternal.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लिरुव ऎल्लवू ई मूरुगुणगळन्नु हॊंदिरुत्तवॆ. ई मूरु गुणगळु ऎल्लदरल्लियू सदा अव्यक्तवागि कार्यमाडुत्तिरुत्तवॆ. सत्त्व-रज-तमोगुणगळ सृष्टियु सनातनवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयो गुणाः प्रवर्तन्ते ह्यव्यक्ता नित्यमेव तु।  
@@ -621,6 +733,11 @@ The three qualities act by turns in all things and in all circumstances. Verily,
 <details><summary>Ganguli</summary>
 
 Nature, change or modification, destruction, Pradhana, production, and absorption, undeveloped, not small (i.e., vast), unshaking, immovable, fixed, existent, and non-existent. All these names should be known by those who meditate on matters connected with the soul. That person who accurately knows all the names of the unmanifest, and the qualities, as also the pure operations (of the qualities), is well conversant with the truth about all distinctions and freed from the body, becomes liberated from all the qualities and enjoys absolute happiness.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रकृतिगॆ इरुव ई नामधेयगळन्नु – तम, व्यक्त, नित्य, शिव, अज, योनि, सनातन, प्रकृति, विकार, प्रलय, प्रधान, प्रभव, अप्यय, अनुद्रिक्त, अनून, अकंप, अचल, ध्रुव, सत्, असत्, त्रिगुण मत्तु अव्यक्त – आध्यात्म चिंतक मनुष्यरु तिळिदुकॊंडिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -662,6 +779,11 @@ Nature, change or modification, destruction, Pradhana, production, and absorptio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अव्यक्त प्रकृतिय ई हॆसरुगळु, गुणगळु मत्तु गतिगळन्नु ऎल्लवन्नू तिळिदुकॊंडिरुव गुणविभाग तत्त्वज्ञनु सर्वगुणगळिंद मुक्तनागि निरामयनागि देहवन्नु त्यजिसुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्यक्तनामानि गुणांश्च तत्त्वतो  
@@ -673,6 +795,11 @@ Nature, change or modification, destruction, Pradhana, production, and absorptio
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो मनुष्य प्रकृतिके इन नामों, सत्त्वादि गुणों और सम्पूर्ण विशुद्ध गतियोंको ठीक-ठीक जानता है, वह गुण-विभागके तत्त्वका ज्ञाता है। उसके ऊपर सांसारिक दुःखोंका प्रभाव नहीं पड़ता। वह देह-त्यागके पश्चात् सम्पूर्ण गुणोंके बन्धनसे छुटकारा पा जाता है॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अनुगीतायां गुरुशिष्यसंवाद ऎन्नुव मूवत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -26,6 +26,11 @@ title_full = "077 दुःशासनद्वारा पाण्डवो�
 
 दुःशासनद्वारा पाण्डवोंका उपहास एवं भीम, अर्जुन, नकुल और सहदेवकी शत्रुओंको मारनेके लिये भीषण प्रतिज्ञा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवरु जिनवस्त्रगळन्नु उडुत्तिरुवाग दुःशासननु पांडवरु शंडतिलरॆंदू द्रौपदियु बेरॆयारन्नादरू पतियन्नागि स्वीकरिसबेकॆंदू मूदलिसि नगुवुदु (1-15). भीमसेननु रणदल्लि दुःशासनन ऎदॆयन्नु सीळि रक्तवन्नु कुडियुत्तेनॆंदु प्रतिज्ञॆ माडुवुदु (16-22). दुर्योधननु भीमन नडुगॆयन्नु नडॆदु अणकिसुवुदु (23). भीमनु दुर्योधननन्नु रणदल्लि गदॆयिंद हॊडॆदुरुळिसि कालिनिंद तुळियुवॆनॆंदु प्रतिज्ञॆ माडुवुदु (24-29). कर्णनन्नु युद्धदल्लि कॊल्लुवॆनॆंदु अर्जुननु प्रतिज्ञॆ माडुवुदु (30-36). सहदेवनु शकुनियन्नु कॊल्लुवुदागि प्रतिज्ञॆ माडुवुदु (37-41). नकुलन प्रतिज्ञॆ (42-46).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "077 दुःशासनद्वारा पाण्डवो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पराजित पार्थरु वनवासक्कॆ मनस्सुमाडि, ऒब्बॊब्बरागि जिन वस्त्र उत्तरीयगळन्नु तॊट्टरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -78,6 +88,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Vaisampayana said,--"Then the vanquished sons of Pritha prepared for their exile into the woods. And they, one after another, in due order, casting off their royal robes, attired themselves in deer-skins. And Dussasana, beholding those chastisers of foes, dressed in deer-skins and deprived of their kingdom and ready to go into exile, exclaimed 'The absolute sovereignty of the illustrious king Duryodhana hath commenced.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज्यवन्नु कळॆदुकॊंडु जिनवस्त्रगळन्नु सुत्तिकॊंडु वनवासक्कॆ हॊरडुत्तिरुव आ अरिंदमरन्नु नोडि दुःशासननु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजिनैः संवृतान् दृष्ट्वा हृतराज्यानरिंदमान्।  
@@ -97,6 +112,11 @@ Vaisampayana said,--"Then the vanquished sons of Pritha prepared for their exile
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“महात्म राज धार्तराष्ट्रन चक्रवु तिरुगलु प्रारंबिसिदॆ. सोत पांडुपत्ररु परम विपत्तन्नु हॊंदिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -126,6 +146,11 @@ Vaisampayana said,--"Then the vanquished sons of Pritha prepared for their exile
 <details><summary>Ganguli</summary>
 
 The sons of Pandu have been vanquished, and plunged into great affliction. Now have we attained the goal either by broad or narrow paths. For today becoming superior to our foes in point of prosperity as also of duration of rule have we become praiseworthy of men. The sons of Pritha have all been plunged by us into everlasting hell. They have been deprived of happiness and kingdom for ever and ever.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु देवतॆगळु तम्म सुलभ आकाशमार्गगळल्लि बंदिद्दारॆ. याकॆंदरॆ नावु गुणदल्लि अवरिगिंतलू श्रेष्ठरु मत्तु संख्यॆयल्लियू अवरिगिंत हॆच्चागिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -164,6 +189,13 @@ The sons of Pandu have been vanquished, and plunged into great affliction. Now h
 <details><summary>Ganguli</summary>
 
 They who, proud of their wealth, laughed in derision at the son of Dhritarashtra, will now have to go into the woods, defeated and deprived by us of all their wealth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थरु सुखवन्नु कळॆदुकॊंडु, राज्यभ्रष्टरागि बहु वर्षगळ दीर्घकालद कॊनॆये इल्लद नरकदल्लि बिद्दिद्दारॆ!
+
+बलमत्तरागि धार्तराष्ट्ररन्नु गेलिमाडुत्तिद्द पांडवरु ईग सोतु संपत्तन्नु कळॆदुकॊंडु वनवन्नु सेरुत्तिद्दारॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -213,6 +245,11 @@ They who, proud of their wealth, laughed in derision at the son of Dhritarashtra
 Let them now put off their variegated coats of mail, their resplendent robes of celestial make, and let them all attire themselves in deer-skins according to the stake they had accepted of the son of Suvala. They who always used to boast that they had no equals in all the world, will now know and regard themselves in this their calamity as grains of sesame without the kernel.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सौबलन दाळवन्नु ऒप्पिकॊंड अवरॆल्लरू तम्म हॊळॆयुव बण्णद दिव्य अंगि-मेलंगिगळन्नु कळचि रुरु चर्मगळन्नु धरिसबेकागिदॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चित्रान् सन्नाहानवमुच्य पार्था  
@@ -246,6 +283,11 @@ Let them now put off their variegated coats of mail, their resplendent robes of 
 <details><summary>Ganguli</summary>
 
 Although in this dress of theirs the Pandavas seem like unto wise and powerful persons installed in a sacrifice, yet they look like persons not entitled to perform sacrifices, wearing such a guise.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तम्मंथह पुरुषरु लोकदल्लिये इल्ल ऎंदु तिळिदु सदा अभिमानिगळागिद्द पांडवरु इंदु कष्टदल्लि षंडतिलदंतॆ निष्पलरु ऎंदु तम्म कुरितु सरियागि तिळिदुकॊळ्ळलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -282,6 +324,11 @@ Although in this dress of theirs the Pandavas seem like unto wise and powerful p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! निन्न वनवासवु मनस्विगळ वनवासदंतॆ इल्ल. इवुगळु संस्करिसदे इद्द जिनगळु. इवु बलशालि पांडवरद्दु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं हि वासो यदि वेदृशानां  
@@ -316,6 +363,11 @@ Although in this dress of theirs the Pandavas seem like unto wise and powerful p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञ सोमक यज्ञसेननु कन्यॆ पांचालियन्नु पांडवरिगॆ नीडि तप्पु माडिदनु. याकॆंदरॆ नपुंसक पार्थरु याज्ञसेनॆगॆ पतिगळागि उळिदिल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +414,11 @@ Although in this dress of theirs the Pandavas seem like unto wise and powerful p
 The wise Yajnasena of the Somake race, having bestowed his daughter--the princess of Panchala--on the sons of Pandu, acted most unfortunately for the husbands of Yajnaseni--these sons of Pritha are as eunuchs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याज्ञसेनि! सूक्ष्म वस्त्रगळन्नु धरिसिद्दवरु ईग जिनवन्नु धरिसि, निर्धनरागि, अप्रतिष्ठरागि वनवासिगळादुदन्नु नोडि नीनु एनु सुखवन्नु अनुभविसबल्लॆ? इल्लिरुव बेरॆ यारन्नादरन्नु निन्न पतियन्नागि वरिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूक्ष्मप्रावारानजिनोत्तरीयान्  
@@ -390,6 +447,11 @@ The wise Yajnasena of the Somake race, having bestowed his daughter--the princes
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लि सेरिरुव सर्व कुरुगळू गंभीररू, अधिकारवुळ्ळवरू, उत्तम धनवंतरू आगिद्दारॆ. ई काल विपर्यासवु निनगॆ कष्टवागबारदॆंदु इवरल्लि यारन्नादरन्नू निन्न पतियन्नागि आरिसिको.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +486,11 @@ The wise Yajnasena of the Somake race, having bestowed his daughter--the princes
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पॊळ्ळु ऎळ्ळिनंतॆ, केवल चर्ममात्रविरुव जिंकॆयंतॆ मत्तु पॊळ्ळु काकयदंतॆ पांडवरॆल्लरू अफलरागिद्दारॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाफलाः षण्ढतिला यथा चर्ममया मृगाः।  
@@ -457,6 +524,11 @@ The wise Yajnasena of the Somake race, having bestowed his daughter--the princes
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पतित पांडवरन्नु नीनु एकॆ उपासिसुत्तीयॆ? पॊळ्ळु ऎळ्ळन्नु उपासिसि श्रमिसुवुदु व्यर्थ!” ई रीति धृतराष्ट्रन क्रूर पुत्रनु तन्न चुच्चुमातुगळन्नु पार्थरिगॆ केळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं पाण्डवांस्ते पतितानुपास्य  
@@ -485,6 +557,11 @@ The wise Yajnasena of the Somake race, having bestowed his daughter--the princes
 <details><summary>Ganguli</summary>
 
 And O Yajnaseni, what joy will be thine upon beholding in the woods these thy husbands dressed in skins and thread-bare rags, deprived of their wealth and possessions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि अति कुपितनाद भीमसेननु अवनन्नु मूदलिसुत्ता तन्न कोपवन्नु तडॆहिडियुत्ता हिमालयद सिंहवु नरिगॆ हेळुवंतॆ जोरागि कूगि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -518,6 +595,11 @@ And O Yajnaseni, what joy will be thine upon beholding in the woods these thy hu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेननु हेळिदनु: “क्रूर! पापि! दुष्टनंतॆ हुरुळिल्लद मातन्नाडुत्तिद्दीयॆ. राजर मध्यदल्लि गांधारर कौशल्यवन्नु प्रशंसिसुत्तिद्दीयॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -556,6 +638,11 @@ _भीमसेनने कहा—_ क्रूर एवं नीच द�
 Elect thou a husband, whomsoever thou likest, from among all these present here.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नम्म मर्मस्थानगळन्नु निन्न तीक्ष्ण मातुगळिंद हेगॆ चुच्चुत्तिरुवॆयो हागॆ युद्धदल्लि निनगू माडि नॆनपिसिकॊडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा तुदसि मर्माणि वाक्शरैरिह नो भृशम्।  
@@ -586,6 +673,11 @@ Elect thou a husband, whomsoever thou likest, from among all these present here.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कामलोभवशरागि यारु निन्नन्नु हिंबालिसि प्रोत्साहिसि रक्षिसुवरो अवरन्नू कूड अवर संबंधिगळॊंदिगॆ यमसादनक्कॆ कळुहिसुत्तेनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -626,6 +718,11 @@ These Kurus assembled here, are all forbearing and self-controlled, and possesse
 "Thus did Dussasana, the son of Dhritarashtra, utter in the hearing of the Pandavas, harsh words of the most cruel import. And hearing them, the unforbearing Bhima, in wrath suddenly approaching that prince like a Himalayan lion upon a jackal, loudly and chastisingly rebuked him in these words,--Wicked-minded villain, ravest thou so in words that are uttered alone by the sinful? Boastest thou thus in the midst of the kings, advanced as thou art by the skill of the king of Gandhara. As thou piercest our hearts hear with these thy arrowy words, so shall I pierce thy heart in battle, recalling all this to thy mind. And they also who from anger or covetousness are walking behind thee as thy protectors,--them also shall I send to the abode of Yama with their descendants and relatives."
 
 Vaisampayana continued,--Unto Bhima dressed in deer-skins and uttering these words of wrath without doing any thing, for he could not deviate from the path of virtue, Dussasana abandoning all sense of shame, dancing around the Kurus, loudly said, 'O cow! O cow!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “जिनवस्त्रवन्नु धरिसि दुःख पीडितनागि हीगॆ हेळि कुरुगळ मध्यॆ धर्ममार्गदल्लि नडॆयुत्तिद्द अवनन्नु सुत्तुवरॆदु नाचिकॆयन्नु बिट्टु “हसु! हसु!”ऎंदु कुणिदाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -670,6 +767,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Bhima at this once more said,--Wretch darest thou, O Dussasana, use harsh words as these? Whom doth it behove to boast, thus having won wealth by foul means?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमसेननु हेळिदनु: “दुःशासन! ई रीति ऒरटु क्रूर पौरुषद मातनाडलु निनगॆ मात्र साध्य. याकॆंदरॆ, वंचनॆयिंद धनवन्नु तॆगॆदुकॊंड यारु तानॆ ई रीति कॊच्चिकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नृशंस परुषं वक्तुं शक्यं दुःशासन त्वया।  
@@ -693,6 +795,11 @@ _भीमसेन बोले—_ ओ नृशंस दुःशासन! 
 <details><summary>Ganguli</summary>
 
 I tell thee that if Vrikodara, the son of Pritha, drinketh not thy life-blood, piercing open thy breast in battle, let him not attain to regions of blessedness, I tell thee truly that by slaying the sons of Dhritarashtra in battle, before the very eyes of all the warriors, I shall pacify this wrath of mine soon enough.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि निन्न ऎदॆयन्नु सीळि रक्तवन्नु कुडियदे इद्दरॆ ई पार्थ वृकोदरनु सुकृतलोकगळिगॆ होगदिरलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -725,6 +832,11 @@ I tell thee that if Vrikodara, the son of Pritha, drinketh not thy life-blood, p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धार्तराष्ट्ररन्नु रणदल्लि सर्व धन्विगळ ऎदिरु कॊंद कूडले शांतनागुत्तेनॆ. सत्यवन्ने नानु हेळुत्तिद्देनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -769,6 +881,11 @@ I tell thee that if Vrikodara, the son of Pritha, drinketh not thy life-blood, p
 Vaisampayana continued,--"And as the Pandavas were going away from the assembly, the wicked king Duryodhana from excess of joy mimiced by his own steps the playful leonine trade of Bhima.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पांडवरु सभॆयिंद हॊरडुत्तिरुवाग मंदबुद्धि राज दुर्योधननु हर्षदिंद आटवाडुत्ता भीमसेनन सिंह नडुगॆयन्नु ताने नडॆदु अणकिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य राजा सिंहगतेः सखेलं  
@@ -805,6 +922,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Then Vrikodara, half turning towards the king said, Think not ye fool that by this thou gainest any ascendency over me slay thee shall I soon with all thy followers, and answer thee, recalling all this to thy mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न अर्धदेहवन्नु दुर्योधनन कडॆ तिरुगिसि वृकोदरनु हेळिदनु: “आटदल्लि इदु गॆल्ललु सहाय माडुवुदिल्ल! मूढ! निन्नन्नु मत्तु निन्न अनुयायिगळन्नु शीघ्रवे कॊल्लुवाग निनगॆ इदन्नु नॆनपिसिकॊट्टु उत्तर नीडुत्तेनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतावता कृतमित्यब्रवीत् तं  
@@ -833,6 +955,11 @@ Then Vrikodara, half turning towards the king said, Think not ye fool that by th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तनगाद ई अवमानवन्नु ताने वीक्षिसि तन्न सिट्टन्नु तडॆहिडिदुकॊंडु, आ मानिनि बलवान् भीमनु राजनन्नु अनुसरिसि कौरवर संसदियिंद हॊर होगुवाग ई मातन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -877,6 +1004,11 @@ Then Vrikodara, half turning towards the king said, Think not ye fool that by th
 And beholding this insult offered to him, the mighty and proud Bhima, suppressing his rising rage and following the steps of Yudhishthira, also spake these words while going out of the Kaurava court, 'I will slay Duryodhana, and Dhananjaya will slay Karna, and Sahadeva will slay Sakuni that gambler with dice. I also repeat in this assembly these proud words which the gods will assuredly make good, if ever we engage in battle with the Kurus, I will slay this wretched Duryodhana in battle with my mace, and prostrating him on the ground I will place my foot on his head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नानु दुर्योधननन्नु कॊल्लुत्तेनॆ. धनंजयनु कर्णनन्नु कॊल्लुत्तानॆ. मोसद जूजुगार शकुनियन्नु सहदेवनु कॊल्लुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं दुर्योधनं हन्ता कर्णं हन्ता धनंजयः।  
@@ -898,6 +1030,11 @@ _भीमसेनने कहा—_ मैं दुर्योधनका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई सभामध्यदल्लि इन्नॊम्मॆ मुंदागुव ई महा वचनवन्नु हेळुत्तिद्देनॆ: नम्म नडुवॆ युद्धवादाग देवतॆगळु इदन्नु सत्यमाडुत्तारॆ - ई पापि सुयोधननन्नु युद्धदल्लि गदॆयिंद कॊल्लुत्तेनॆ मत्तु इवन शिरवन्नु भूमियमेलॆ उरुळिसि कालिनिंद तुळियुत्तेनॆ. मत्तु ई मातिन मल्ल पौरुषद दुरात्म दुःशासनन रक्तवन्नु सिंहदंतॆ कुडियुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -968,6 +1105,11 @@ And as regards this (other) wicked person--Dussasana who is audacious in speech,
 "And Arjuna said,--O Bhima, the resolutions of superior men are not known in words only. On the fourteenth year from this day, they shall see what happeneth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “भीमन ई निर्धारित मातुगळु केवल मातुगळॆंदु तिळियबेडि. इंदिनिंद हदिमूरनॆय वर्षदल्लि इदु नडॆयुवुदन्नु नोडुविरि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैवं वाचा व्यवसितं भीम विज्ञायते सताम्।  
@@ -1008,6 +1150,11 @@ _अर्जुनने कहा—_ आर्य भीमसेन! सा�
 "And Bhima again said,--'The earth shall drink the blood of Duryodhana, and Karna, and the wicked Sakuni, and Dussasana that maketh the fourth.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमियु दुर्योधन, कर्ण, दुरात्म शकुनि, मत्तु दुःशासन ई नाल्वर रक्तवन्नु कुडियुत्तदॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनस्य कर्णस्य शकुनेश्च दुरात्मनः।  
@@ -1032,6 +1179,11 @@ _भीमसेन बोले—_ यह भूमि दुर्योध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेन! निन्न आज्ञॆयंतॆ नानु दुरात्मरन्नु जोरागि हॊगळुव हॊगळुभट्ट ई कर्णनन्नु कॊल्लुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1068,6 +1220,11 @@ _अर्जुनने कहा—_ भैया भीमसेन! जो 
 "And Arjuna said,--'O Bhima, I will, as thou directest, slay in battle this Karna so malicious and jealous and harsh-speeched and vain. For doing what is agreeable to Bhima, Arjuna voweth that he will slay in battle with his arrows this Karna with all his followers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमनिगॆ संतोषवन्नुंटुमाडलु ई अर्जुननु कर्णनन्नु मत्तु कर्णन अनुयायिगळन्नु गरियुक्त बाणगळिंद कॊल्लुत्तेनॆ ऎंदु भरवसॆयन्नु नीडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनः प्रतिजानीते भीमस्य प्रियकाम्यया।  
@@ -1087,6 +1244,11 @@ _अर्जुनने कहा—_ भैया भीमसेन! जो 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धिगॆट्टु नन्नॊडनॆ होराडुव अन्य सर्व नृपरन्नू कूड तीक्ष्ण बाणगळिंद यमसादनक्कॆ कळुहिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1111,6 +1273,11 @@ _अर्जुनने कहा—_ भैया भीमसेन! जो 
 <details><summary>Ganguli</summary>
 
 And I will send unto the regions of Yama also all those other kings that will from foolishness fight against me. The mountains of Himavat might be removed from where they are, the maker of the day lose his brightness, the moon his coldness, but this vow of mine will ever be cherished.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ नानु ई सत्यदिंद दूरादॆनॆंदरॆ हिमालयवु तन्न स्थानदिंद चलिसलि, दिवाकरनु तन्न प्रभॆयन्नु कळॆदुकॊळ्ळलि, मत्तु चंद्रनु तन्न शीतलवन्नु कळॆदुकॊळ्ळलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1142,6 +1309,11 @@ And I will send unto the regions of Yama also all those other kings that will fr
 <details><summary>Ganguli</summary>
 
 And all this shall assuredly happen if on the fourteenth year from this, Duryodhana doth not, with proper respect, return us our kingdom.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदिनिंद हदिनाल्कनॆय वर्षदल्लि दुर्योधननु गौरवदिंद राज्यवन्नु हिंदॆ कॊडदिद्दरॆ इदु सत्यवागुत्तदॆ!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1177,6 +1349,11 @@ And all this shall assuredly happen if on the fourteenth year from this, Duryodh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई रीति पार्थनु मातनाडलु श्रीमान् माद्रवती सुत प्रतापवान् सहदेवनु तन्न विपुल बाहुवन्नु हिडिदु सौबलन वधॆयन्नु बयसुत्ता सर्पदंतॆ भुसुगुट्टुत्ता क्रोधदिंद कॆंपाद कण्णुगळुळ्ळवनागि ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तवति पार्थे तु श्रीमान् माद्रवतीसुतः।  
@@ -1209,6 +1386,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Vaisampayana continued,--"After Arjuna had said this, Sahadeva the handsome son of Madri, endued with great energy, desirous of slaying Sakuni, waving his mighty arms and sighing like snake, exclaimed, with eyes red with anger--'Thou disgrace of the Gandhara kings, those whom thou thinkest as defeated are not really so.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“गांधारर यशोहर! मूढ! दाळगळॆंदु तिळिदु ऎसॆद दाळगळु दाळगळल्ल! समरदल्लि नीने आरिसिकॊंड तीक्ष्ण बाणगळु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षान् यान् मन्यसे मूढ गान्धाराणां यशोहर।  
@@ -1239,6 +1421,11 @@ _सहदेवने कहा—_ ओ गान्धारनिवासी
 Those are even sharp-pointed arrows from whose wounds thou hast run the risk in battle. I shall certainly accomplish all which Bhima hath said adverting to thee with all thy followers. If therefore thou hast anything to do, do it before that day cometh.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु मत्तु निन्न संबंधिकर कुरितु भीमनु हेळिद ऎल्लवन्नू नानु माडि मुगिसुत्तेनॆ. नीनु निन्न ऎल्ल कार्यगळन्नू माडि मुगिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा चैवोक्तवान् भीमस्त्वामुद्दिश्य सबान्धवम्।  
@@ -1262,6 +1449,11 @@ Those are even sharp-pointed arrows from whose wounds thou hast run the risk in 
 <details><summary>Ganguli</summary>
 
 I shall assuredly slay thee in battle with all thy followers soon enough, it thou, O son of Suvala, stayest in the light pursuant to the Kshatriya usage.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सौबल! क्षत्रधर्मानुसारवागि संग्रामदल्लि निल्लुवॆयादरॆ निन्नन्नु निन्न बांधवरॊडनॆ विक्रमदिंद युद्धदल्लि अल्पवे समयदल्लि कॊल्लुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1289,6 +1481,11 @@ I shall assuredly slay thee in battle with all thy followers soon enough, it tho
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! सहदेवन मातुगळन्नु केळि मनुष्यरल्लॆल्ल अति सुंदर नकुलनू कूड ई मातन्नाडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1324,6 +1521,11 @@ I shall assuredly slay thee in battle with all thy followers soon enough, it tho
 Vaisampayana continued,--"And those tigers among men, all endued with long arms, having thus pledged themselves to virtuous promises approached king Dhritarashtra."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ई द्यूतदल्लि दुर्योधनन प्रियरागि उळिदकॊळ्ळलु ई यज्ञसेन सुतॆगॆ क्रूर मातुगळन्नु केळिसि अपमान माडिद कालचोदित ई दुर्वृत्त धार्तराष्ट्रर बीडिगॆ अवरिगिष्टवाद वैवस्वतक्षयद दारियन्नु तोरिसिकॊडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुतेयं यज्ञसेनस्य द्यूतेऽस्मिन् धृतराष्ट्रजैः।  
@@ -1345,6 +1547,11 @@ _नकुल बोले—_ दुर्योधनके प्रियस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मराजन आदेशदंतॆ द्रौपदिय हॆज्जॆगळल्लि नडॆदु बेगने ई पृथ्वियल्लि धार्तराष्ट्ररिल्लदंतॆ माडुत्तेनॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1376,6 +1583,11 @@ _नकुल बोले—_ दुर्योधनके प्रियस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ पुरषव्याघ्ररॆल्लरू तम्म बाहुगळन्नु मुंदॆ चाचि बहळ प्रतिज्ञॆगळन्नु माडि धृतराष्ट्रन ऎदिरु होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ते पुरुषव्याघ्राः सर्वे व्यायतबाहवः।  
@@ -1385,6 +1597,11 @@ _नकुल बोले—_ दुर्योधनके प्रियस
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ राजन्! इस प्रकार वे सभी पुरुषसिंह महाबाहु पाण्डव बहुत-सी प्रतिज्ञाएँ करके राजा धृतराष्ट्रके पास गये॥४६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि अनुद्यूतपर्वदल्लि पांडवर प्रतिज्ञॆ ऎन्नुव अरवत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

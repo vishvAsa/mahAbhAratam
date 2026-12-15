@@ -19,6 +19,11 @@ title_full = "040 युधिष्ठिरकी चिन्ता और �
 
 युधिष्ठिरकी चिन्ता और भीष्मजीका उन्हें सान्त्वना देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनु यागक्कॆ विघ्नवागबहुदॆंदु भयपडलु, भीष्मनु अवनिगॆ हॆदरबेडवॆंदू, शिशुपालनिगॆ बुद्धि कॆट्टुहोगिदॆयॆंदू हेळिदुदु (1-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "040 युधिष्ठिरकी चिन्ता और �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई रीति सागरसंकाश सर्व नृपतिसागरवु रोषदिंद प्रचलितवादुदन्नु कंड युधिष्ठिरनु मतिमतरल्लि श्रेष्ठ वृद्ध कुरुपितामह बृहस्पतियंतॆ बृहत्तेजस्वि पुरुहूत भीष्मनल्लि ई रीति केळिकॊंडनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ई महानृपतिसागरवु रोषदिंद प्रचलितवागुत्तिदॆ. पितामह! हीगिरुवाग नानु एनन्नु माडबेकॆंदु हेळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -85,6 +100,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पितामह! ई यज्ञवु विघ्नवागदंथॆ मत्तु प्रजॆगळिगॆ शुभवागुवंतॆ नानु एनु माडबहुदॆंदु सर्ववन्नू इंदु ननगॆ हेळु[^bmr_02_037_37_1].”
+
+[^bmr_02_037_37_1]: युधिष्ठिरनिगॆ ई रीतिय अनुमानवु एकुंटायितु? अवनिगॆ कृष्णन देवत्वद कुरितागली अथवा अवनिगे अग्रपूजॆयु दॊरॆयबेकु ऎन्नुवुदर कुरितागली अनुमानविद्दु ई प्रश्नॆयन्नु केळिदने? अथवा, अवनिगॆ सेरिद नृपकुलरु एनु हेळिबिडुत्तारो ऎन्नुव भयवित्ते? अथवा अवन माते सूचिसुवंतॆ केवल यज्ञ निर्विघ्नवागि नॆरवेरबेकु, मत्तु प्रजॆगळॆल्लरिगू शुभवागबेकु ऎन्नुव चिंतॆयिंद ई प्रश्नॆगळन्नु भीष्मनिगॆ केळिदने? ई राजसूयद सहायकनाद कृष्णनल्लिये ई प्रश्नॆयन्नु एकॆ केळलिल्ल? भीष्मनल्लि ई प्रश्नॆयन्नु एकॆ केळिदनु? इवॆल्लवुगळन्नू विश्लेषिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञस्य च न विघ्नः स्यात् प्रजानां च हितं भवेत्।  
@@ -105,6 +127,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मज्ञ धर्मराज युधिष्ठिरनु ई रीति हेळलु कुरुपितामह भीष्मनु ई मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तवति धर्मज्ञे धर्मराजे युधिष्ठिरे।  
@@ -124,6 +151,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“कुरुशार्दूल! भयपडदिरु! नायियु सिंहवन्नु कॊल्लबल्लदे? इदर हिंदॆये नानु ऒंदु मंगळकर सुनीतियुक्त दारियन्नु आरिसिकॊंडिद्देनॆ[^bmr_02_037_37_2].
+
+[^bmr_02_037_37_2]: इन्नू हॆच्चु श्रीकृष्णन गुणगानवन्नु माडि शिशुपालनिंद कृष्णन निंदनॆयागुवुदर मूलक कृष्णनु तन्न प्रतिज्ञॆयन्नु पूरैसलु सहायकवागुव दारियन्नु भीष्मनु इल्लि योचिसिकॊंडिद्दानॆ ऎंदु तिळियबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +184,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई ऎल्ल वसुधाधिपरू सिंहवु मलगिरुव समयदल्लि बॊगळुव नायिगळ पडॆयंतॆ सेरिकॊंडिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +229,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "When king Yudhishthira the just, conversant with morality, said this, Bhishma the grandsire of the Kurus, spoke these words in reply,--'Fear not, O tiger of the Kurus. Can the dog slay the lion? I have before this found out a way that is both beneficial and comfortable to practise. As dogs in a pack approaching the lion that is asleep bark together, so are all these lords of earth. Indeed, O child, like dogs before the lion, these (monarchs) are barking in rage before the sleeping lion of the Vrishni race. Achyuta now is like a lion that is asleep. Until he waketh up, this chief of the Chedis--this lion among men--maketh these monarchs look like lions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवरॆल्लरू मलगिरुव वृष्णिसिंहन ऎदिरु निंतु सिंहन सन्निधियल्लि बॊगळुव नायिगळंतॆ बॊगळुत्तिद्दारॆ.
+
+ऎल्लियवरॆगॆ मलगिरुव सिंहदंतिरुव अच्युतनु एळुवुदिल्लवो अल्लियवरॆगॆ अवरॆल्लरू आ नरसिंह चेदिपुंगवनन्नु सिंहनन्नागि माडुत्तिद्दारॆ.
+
+मगू! पार्थिवश्रेष्ठ! अल्पचेतन शिशुपालनु पार्थिव सर्वरन्नू, यारन्नू बिडदे, तन्नॊंदिगॆ यमलोकक्कॆ करॆदॊय्यलु बयसुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भषन्ते तात संक्रुद्धाः श्वानः सिंहस्य संनिधौ ॥ ८ ॥  
@@ -228,6 +276,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 O child, O thou foremost of all monarchs, this Sisupala possessed of little intelligence is desirous of taking along with him all these kings, through the agency of him who is the soul of the universe, to the regions of Yama. Assuredly, O Bharata Vishnu hath been desirous of taking back unto himself the energy that existeth in this Sisupala.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अधोक्षजनु शिशुपालनल्लिरुव तेजस्सन्नु हिंदॆ तॆगॆदुकॊळ्ळलु बयसुत्तिद्दानॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नूनमेतत् समादातुं पुनरिच्छत्यधोक्षजः ।  
@@ -256,6 +309,11 @@ O child, O thou foremost of all monarchs, this Sisupala possessed of little inte
 <details><summary>Ganguli</summary>
 
 O Chief of all intelligent men, O son of Kunti, the intelligence of this wicked-minded king of the Chedis, as also of all these monarchs, hath become perverse.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धिवंतरल्लि श्रेष्ठ! निनगॆ मंगळवागलि. कौंतेय! चेदिराजन मत्तु सर्व महीक्षितर बुद्धियु कॆट्टुहोगिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -289,6 +347,11 @@ O Chief of all intelligent men, O son of Kunti, the intelligence of this wicked-
 Indeed, the intelligence of all those whom this tiger among men desireth to take unto himself, becometh perverse even like that of this king of the Chedis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याकॆंदरॆ ई नरव्याघ्रनु यारन्नु तॆगॆदुकॊळ्ळलु इच्छिसुत्तानो अवर बुद्धियु चेदिपतिय बुद्धियु हेगॆ कॆट्टुहोगिदॆयो हागॆ कॆट्टुहोगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदातुं च नरव्याघ्रो यं यमिच्छत्ययं तदा।  
@@ -317,6 +380,11 @@ Indeed, the intelligence of all those whom this tiger among men desireth to take
 <details><summary>Ganguli</summary>
 
 O Yudhishthira, Madhava is the progenitor as also the destroyer of all created beings of the four species, (oviparous, etc.,) existing in the three worlds.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! मूरू लोकगळ ऎल्ल चतुर्विध भूतगळिगॆ माधवने प्रभव मत्तु निधन.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -360,6 +428,11 @@ O Yudhishthira, Madhava is the progenitor as also the destroyer of all created b
 "Vaisampayana continued--Then the ruler of Chedis, having heard these words of Bhishma, addressed the latter, O Bharata, in words that were stern and rough."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अवन ई मातुगळन्नु केळिद चेदिपति नृपनु बीष्मनिगॆ सिट्टिनिंद ई मातुगळन्नु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति तस्य वचः श्रुत्वा ततश्चेदिपतिर्नृपः।  
@@ -369,6 +442,11 @@ O Yudhishthira, Madhava is the progenitor as also the destroyer of all created b
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! भीष्मजीकी यह बात सुनकर चेदिराज शिशुपाल उनको बड़ी कठोर बातें सुनाने लगा॥१५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि शिशुपालवधपर्वदल्लि युधिष्ठिराश्वासन ऎन्नुव मूवत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

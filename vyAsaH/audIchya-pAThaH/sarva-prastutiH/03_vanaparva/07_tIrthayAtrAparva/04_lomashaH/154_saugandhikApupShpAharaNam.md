@@ -14,6 +14,11 @@ title_full = "154 भीमसेनके द्वारा क्रोधव
 
 भीमसेनके द्वारा क्रोधवश नामक राक्षसोंकी पराजय और द्रौपदीके लिये सौगन्धिक कमलोंका संग्रह करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीमनिंद सोत राक्षसरु हिंदॆसरिदुदु (1-20). कुबेरनु भीमनु बेकादष्टु पुष्पगळन्नु कॊंडॊय्यलॆंदु अनुमतियन्नु नीडिदुदु (21-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "154 भीमसेनके द्वारा क्रोधव
 <details><summary>Ganguli</summary>
 
 "Bhima said, 'I am the son of Pandu, and next by birth to Yudhishthira the just, and my name is Bhimasena. O Rakshasas, I have come with my brothers to the jujube named Visala. At that place, Panchali saw an excellent Saugandhika lotus, which, of a certainty, was carried thither by the wind from this region. She wisheth to have those flowers in abundance. Know ye, ye Rakshasas, that I am engaged in fulfilling the desire of my wedded wife of faultless features, and have come hither to procure the flowers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमनु हेळिदनु: “राक्षसरे! नानु पांडव भीमसेन. धर्मपुत्रन तम्म. सहोदररॊंदिगॆ विशालवाद बदरिगॆ बंदिद्देनॆ.
+
+अल्लि पांचाली द्रौपदियु गाळियल्लि बीसि बंद अनुत्तम सौगंधिका पुष्पवन्नु कंडळु. तक्षणवे अवळु अंथह बहळष्टु पुष्पगळन्नु बयसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +86,11 @@ _भीमसेन बोले—_ राक्षसो! मैं धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निशाचररे! नन्न आ अनवद्यांगी धर्मपत्नि प्रियॆगोस्करवागि पुष्पगळन्नु कॊंडॊय्यलु नानु इल्लिगॆ बंदिद्देनॆ ऎंदु तिळियिरि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्या मामनवद्याङ्ग्या धर्मपत्न्याः प्रिये स्थितम्।  
@@ -104,6 +121,11 @@ _भीमसेन बोले—_ राक्षसो! मैं धर्�
 Thereat the Rakshasas said, 'O foremost of men, this spot is dear unto Kuvera, and it is his sporting region. Men subject to death cannot sport here.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राक्षसरु हेळिदरु: “पुरुषर्षभ! इदु कुबेरन अती अच्चुमॆच्चिन क्रीडास्थळ. मृत्युधर्मिगळाद मनुष्यरु इल्लि विहरिसलु शक्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आक्रीडोऽयं कुबेरस्य दयितः पुरुषर्षभ।  
@@ -130,6 +152,11 @@ _राक्षसोंने कहा—_ नरश्रेष्ठ! य�
 O Vrikodara. the celestial sages, and the gods taking the permission of the chief of the Yakshas, drink of this lake, and sport herein. And, O Pandava, the Gandharvas and the Apsaras also divert themselves in this lake. That wicked person who, disregarding the lord of treasures, unlawfully attempteth to sport here, without doubt, meeteth with destruction. Disregarding him, thou seekest to take away the lotuses from this place by main force. Why then dost thou say that thou art the brother of Yudhishthira the just?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृकोदर! देवर्षिगळू, यक्षरू, देवतॆगळू, यक्षप्रवर कुबेरन अनुमतियिंद मात्र इल्लिय नीरन्नु कुडियबल्लरु मत्तु इल्लि विहरिसबल्लरु. पांडव! हीगॆ गंधर्व अप्सरॆयरू इल्लि विहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवर्षयस्तथा यक्षा देवाश्चात्र वृकोदर।  
@@ -150,6 +177,11 @@ O Vrikodara. the celestial sages, and the gods taking the permission of the chie
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धनेश्वरनन्नु अपमानिसि इल्लि यारादरू विहरिसलु बयसिदरॆ आ कॆट्ट कॆलसवन्नु माडुववनु विनाशहॊंदुत्तानॆ ऎन्नुवुदरल्लि संशयवे इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -176,6 +208,11 @@ O Vrikodara. the celestial sages, and the gods taking the permission of the chie
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु तिरस्करिसि बलात्कारवागि इल्लिंद हूवुगळन्नु अपहरिसिकॊंडु होगलु बयसुव नीनु हेगॆ तानॆ धर्मराजन तम्मनॆंदु हेळिकॊळ्ळुत्तीयॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -234,6 +271,13 @@ First, taking the permission of the lord of Yakshas, do thou drink of this lake 
 If thou dost not do this, thou shall not be able even to glance at a single lotus Bhimasena said, 'Ye Rakshasas, I do not see the lord of wealth here And even if I did see that mighty king, I would not beseech him Kshatriyas never beseech (any body). This is the eternal morality; and I by no means wish to forsake the Kshatriya morality.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमनु हेळिदनु: “राक्षसरे! इल्लि हत्तिरदल्लि ऎल्लियू नानु धनेश्वर कुबेरनन्नु काणुत्तिल्ल. ऒंदु वेळॆ अवनन्नु नोडिदरू आ महाराजनल्लि बेडुव कष्टवन्नु माडुवुदिल्ल.
+
+याकॆंदरॆ राजरु बेडुवुदिल्ल. इदे सनातन धर्म. मत्तु नानु आ क्षात्रधर्मवन्नु  तॊरॆयलु ऎंदू बयसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राक्षसास्तं न पश्यामि धनेश्वरमिहान्तिके।  
@@ -268,6 +312,11 @@ _भीमसेन बोले—_ राक्षसो! प्रथम त�
 <details><summary>Ganguli</summary>
 
 And, further this lotus-lake hath sprung from the cascades of the mountain; it hath not been excavated in the mansion of Kuvera.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रम्य सरोवरवु पर्वतगळ झरिगळिंद हुट्टिदॆ मत्तु महात्म कुबेरन प्रदेशक्कॆ सेरिल्ल. वैश्रवण कुबेरनन्नू सेरि सर्वरू इदक्कॆ सरिसमनागि ऒडॆयरे. हीगिरुवाग यारु यारल्लि एकॆ बेडबेकु?””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -325,6 +374,11 @@ Therefore it belongeth equally to all creatures with Vaisravana. In regard to a 
 Vaisampayana said, "Having said this unto the Rakshasas, the mighty-armed and exceedingly unforbearing Bhimasena of great strength plunged into the lotus-lake. Thereat that powerful one was forbidden by the Rakshasas, saying, 'Do not do this;' and they from all sides began to abuse him in anger. But slighting these Rakshasas, that mighty one of dreadful prowess plunged (farther and farther).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ ऎल्ल राक्षसरिगू हेळि भीमसेननु सरोवरदल्लि धुमुकिदनु. आग राक्षसरॆल्लरू सरोवरवन्नु सुत्तुवरॆदु बेड बेड ऎंदु सिट्टिनिंद हेळुत्ता आ प्रतापवंतनन्नु तडॆदरु मत्तु बैदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा राक्षसान् सर्वान् भीमसेनो ह्यमर्षणः।  
@@ -370,6 +424,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Now they all prepared for opposing him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु तडॆयुत्तिरुव आ ऎल्ल राक्षसरन्नु गमनिसदे आ महातेजस्वि भीमविक्रमनु सरोवरदल्लिळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कदर्थीकृत्य तु स तान् राक्षसान् भीमविक्रमः।  
@@ -408,6 +467,11 @@ Now they all prepared for opposing him.
 And with eyes rolling, they upraised their arms, and rushed in wrath at Bhimasena, exclaiming, 'Seize him!' 'Bind him! Hew him! We shall cook Bhimasena, and eat him up!' Thereupon that one of great force, taking his ponderous and mighty mace inlaid with golden plates, like unto the mace of Yama himself, turned towards those, and then said, 'Stay!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अवनन्नु हिडियिरि, कट्टिरि, कॊल्लिरि! भीमसेननन्नु अडुगॆमाडि तिन्नोण!” ऎंदु कूगुत्ता कृद्धराद अवरु, शस्त्रगळन्नु मेलक्कॆत्ति कण्णुगळन्नु तिरुगिसुत्ता अवनन्नु बॆन्नट्टिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृह्णीत बध्नीत विकर्ततेमं  
@@ -443,6 +507,11 @@ And with eyes rolling, they upraised their arms, and rushed in wrath at Bhimasen
 At this, they darted at him with vehemence, brandishing lances, and axes, and other weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवनु तन्न अति भारवागिद्द यमदंडदंतिरुव बंगारद पट्टियिंद सुत्तल्पट्ट महा गदॆयन्नु ऎत्ति हिडिदनु. निल्लि निल्लि ऎंदु कूगुत्ता आ सिट्टिगॆद्द बीमनु अवर मेलॆरगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स गुर्वीं यमदण्डकल्पां  
@@ -474,6 +543,13 @@ At this, they darted at him with vehemence, brandishing lances, and axes, and ot
 <details><summary>Ganguli</summary>
 
 And wishing to destroy Bhima, the dreadful and fierce Krodhavasas surrounded Bhima on all sides. But that one, being endued with strength, had been begotten by Vayu in the womb of Kunti; and he was heroic and energetic, and the slayer of foes, and ever devoted to virtue and truth, and incapable of being vanquished by enemies through prowess. Accordingly this high-souled Bhima defeating all the manoeuveres of the foes, and breaking their arms, killed on the banks of the lake more than a hundred, commencing with the foremost. And then witnessing his prowess and strength, and the force of his skill, and also the might of his arms; and unable to bear (the onset), those prime heroes all of a sudden fled on all sides in bands.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवरु तम्म तोमर पट्टिशगळिंद ऒंदे समनॆ अवन मेलॆरगिदरु. तुंबा भयंकररागिद्द क्रोधवशरु कोपदिंद भीमनन्नु सुत्तुवरॆदरु.
+
+वायुविनिंद कुंतियल्लि जनिसिद, विरोधिगळन्नु संहरिसलु चडपडिसुव, सत्य मत्तु धर्मगळल्लि सदा निरतनागिद्द आ बलवान शूरनु पराक्रमदिंद शत्रुगळ दारियन्ने कडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -512,6 +588,11 @@ And wishing to destroy Bhima, the dreadful and fierce Krodhavasas surrounded Bhi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवर शस्त्रगळन्ने मुरिदु हाकि आ महात्मर विविध मार्गगळन्नू तडॆदु, सरोवरद समीपदल्लि नूरक्कू हॆच्चु प्रमुखरन्नु आ वीरनु संहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां स मार्गान् विविधान् महात्मा  
@@ -547,6 +628,11 @@ And wishing to destroy Bhima, the dreadful and fierce Krodhavasas surrounded Bhi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवन वीर्य मत्तु बलवन्नु, हागॆये विद्याबल मत्तु बाहुबलवन्नु कंडु तम्म संख्यॆयिंदलू अवनन्नु ऎदुरिसलागदे नायकरन्नु कळॆदुकॊंडु अवरु तक्षणवे हिंगालिक्किदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तस्य वीर्यं च बलं च दृष्ट्वा  
@@ -579,6 +665,11 @@ And wishing to destroy Bhima, the dreadful and fierce Krodhavasas surrounded Bhi
 <details><summary>Ganguli</summary>
 
 "Beaten and pierced by Bhimasena, those Krodhavasas quitted the field of battle, and in confusion quickly fled towards the Kailasa cliff, supporting themselves in the sky.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संपूर्णवागि पीडॆगॊळगागि तम्म चेतनवन्ने कळॆदुकॊंड आ सेनॆयु तक्षणवे आकाश मार्गवन्नेरितु. भीमनिंद सदॆबडियल्पट्ट क्रोधवशरु भग्नरागि कैशासशिखररद कडॆ ओडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -616,6 +707,11 @@ And wishing to destroy Bhima, the dreadful and fierce Krodhavasas surrounded Bhi
 Having thus by the exercise of his prowess defeated those hosts, even as Sakra had defeated the armies of Daityas and Danavas, he (Bhima), now that he had conquered the enemy, plunged into the lake and began to gather the lotuses, with the object of gaining his purpose.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि तन्न विक्रमदिंद शत्रुगळन्नु गॆद्द इंद्रनंतॆ आ दानव दैत्यरन्नु कॆळगुरुळिसिदनु. शत्रुगळन्नु सोलिसिद अवनु आ सरोवरक्कॆ धुमुकि तनगिष्टबंदहागॆ आ नीरल्लि बॆळॆदिद्द हूवुगळन्नु कित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स शक्रवद् दानवदैत्यसङ्घान्  
@@ -650,6 +746,11 @@ Having thus by the exercise of his prowess defeated those hosts, even as Sakra h
 And as he drank of the waters, like unto nectar, his energy and strength were again fully restored; and he fell to plucking and gathering Saugandhika lotuses of excellent fragrance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवनु अमृतसमान नीरन्नु कुडिदु वीर्य मत्तु तेजस्सिनल्लि इन्नू उत्तमनादनु. अवनु अत्युत्तम सुगंधवन्नु हॊंदिद्द नीरिनल्लि हुट्टिद्द सौगंधिकगळन्नु कित्तु ऒट्टुहाकिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स पीत्वामृतकल्पमम्भो  
@@ -677,6 +778,11 @@ And as he drank of the waters, like unto nectar, his energy and strength were ag
 <details><summary>Ganguli</summary>
 
 On the other hand, the Krodhavasas, being driven by the might of Bhima and exceedingly terrified, presented themselves before the lord of wealth, and gave an exact account of Bhima's prowess and strength in fight. Hearing their words, the god (Kuvera) smiled and then said, 'Let Bhima take for Krishna as many lotuses as he likes. This is already known to me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमन बलक्कॆ सिलुकि सोत क्रोधवशरु ऒंदागि धनेश्वर कुबेरनन्नु भेटियादरु. अतीव दीनरागिद्द अवरु युद्धदल्लि भीमनिगिद्द वीर्य मत्तु बलगळ कुरितु हेगित्तो हागॆ हेळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -708,6 +814,11 @@ On the other hand, the Krodhavasas, being driven by the might of Bhima and excee
 Thereupon taking the permission of the lord of wealth, those (Rakshasas) renouncing anger, went to that foremost of the Kurus, and in that lotus-lake beheld Bhima alone, disporting in delight."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर मातुगळन्नु केळिद देवनु नगुत्ता राक्षसरिगॆ हेळिदनु: “सरोवरदल्लि हुट्टिद पुष्पगळन्नु भीमनु तनगॆ बेकादष्टु तॆगॆदुकॊंडु होगुत्तानॆ. कृष्णॆय उद्देशवन्नु नानु तिळिदिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां वचस्तत् तु निशम्य देवः  
@@ -737,6 +848,11 @@ Thereupon taking the permission of the lord of wealth, those (Rakshasas) renounc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर धनेश्वर कुबेरनु अवरिगॆ अनुमतियन्नित्तनु. अवरु रोषवन्नु तॊरॆदु कुरुगळ नायकनल्लिगॆ होदरु. अल्लि सरोवरदल्लि ऒब्बने तनगिष्टबंदंतॆ आडुत्तिद्द भीमनन्नु नोडिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभ्यनुज्ञाप्य धनेश्वरं ते  
@@ -748,6 +864,11 @@ Thereupon taking the permission of the lord of wealth, those (Rakshasas) renounc
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब धनाध्यक्षकी आज्ञा पाकर वे राक्षस रोषरहित हो कुरुप्रवर भीमके पास गये और उन्हें अकेले ही उस सरोवरमें इच्छानुसार विहार करते देखा॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि सौगंधिकाहरणवॆंब नूराऐवत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

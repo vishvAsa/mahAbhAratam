@@ -14,6 +14,11 @@ title_full = "104 अगस्त्यजीका विन्ध्यपर�
 
 अगस्त्यजीका विन्ध्यपर्वतको बढ़नेसे रोकना और देवताओंके साथ सागर-तटपर जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अगस्त्यनु विंध्य पर्वतवन्नु बॆळॆयदंतॆ तडॆदुदु (1-14). देवतॆगळ बेडिकॆयंतॆ समुद्रवन्नु कुडियलु अगस्त्यनु समुद्रद बळि बंदुदु (15-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "104 अगस्त्यजीका विन्ध्यपर�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'O great saint! I am desirous of hearing in detail why it was that Vindhya, made senseless with wrath, suddenly began to increase his bulk.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “क्रोधमूर्छित विंध्यवु एकॆ तक्षणवे बॆळॆयलु प्रारंभितु? महामुने! इदर कुरितु विस्तारवागि तिळिय बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _युधिष्ठिरने पूछा—_ महामुने! व�
 "Lomasa said, 'The sun between his rising and setting used to revolve round that monarch of mountains--the great Meru of golden lustre.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “भानुवु उदयवागुव मत्तु अस्तनागुव समयगळल्लि अद्रिराज, महाशैल कनकपर्वत मेरुवन्नु प्रदक्षिणॆ माडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्रिराजं महाशैलं मेरुं कनकपर्वतम्।  
@@ -96,6 +111,13 @@ _लोमशजीने कहा—_ राजन्! सूर्यदे�
 <details><summary>Ganguli</summary>
 
 And seeing this the mountain Vindhya spake to Surya saying, 'As thou every day goest round Meru and honourest him by thy circumambulations, do thou even the same by me, O maker of light!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदन्नु कंड विंध्य पर्वतनु सूर्यनिगॆ हेळिदनु: “भास्कर! हेगॆ मेरुवन्नु प्रतिदिन सुत्तुवरॆयुत्तीयो हागॆ नन्नन्नू कूड प्रदक्षिणॆ माडु.”
+
+सूर्यनु शैलेंद्रन ई मातिगॆ उत्तरिसिदनु: “शैल! नन्न इच्छॆयिंद नानु अवनिगॆ प्रदक्षिणॆ माडुत्तिल्ल. ई जगत्तन्नु यारु सृष्टिसिदनो अवने ननगॆ ई मार्गवन्नु हाकि कॊट्टिद्दानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -137,6 +159,11 @@ And seeing this the mountain Vindhya spake to Surya saying, 'As thou every day g
 Thus addressed, the sun replied to the great mountain, saying, 'I do not of my own will honour this mountain by my circumambulations. By those who have built this universe hath that path been assigned to me.' Thus addressed the mountain suddenly began to increase from wrath, desirous, O chastiser of foes, of obstructing the path of the Sun and the Moon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परंतप! इदन्नु केळि कोपगॊंड आ पर्वतवु तक्षणवे बॆळॆदु सूर्य मत्तु चंद्रर मार्गगळन्नु तडॆगट्टिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्ततः क्रोधात् प्रवृद्धः सहसाचलः।  
@@ -162,6 +189,11 @@ Thus addressed, the sun replied to the great mountain, saying, 'I do not of my o
 <details><summary>Ganguli</summary>
 
 And all the assembled gods came to Vindhya, the mighty king of mountains, and tried to dissuade him from his course.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग इंद्रनू सेरि सर्व देवतॆगळू आ महा पर्वतराजनल्लिगॆ होगि अवनन्नु तडॆयलु प्रयत्निसिदरु. आदरॆ अवरु हेळिदंतॆ माडलु अवनु निराकरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -191,6 +223,11 @@ And all the assembled gods came to Vindhya, the mighty king of mountains, and tr
 <details><summary>Ganguli</summary>
 
 But he heeded not what they said. And then all the assembled gods went to the saint, living in the hermitage, engaged in the practice of austerities, and the very best of persons devoted to virtue; and stated all that happened to Agastya, possessed of exceeding marvellous power.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ सुररु ऒट्टिगे आश्रमदल्लिद्द तपस्वि, धार्मिकरल्लिये वरिष्ठ मुनि, अद्भुत वीर्यदीप्त अगस्त्यनल्लिगॆ होगि विषयवन्नु तिळिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -227,6 +264,13 @@ But he heeded not what they said. And then all the assembled gods went to the sa
 "The gods said, 'This king of hills, Vindhya, giving way to wrath, is stopping the path of the Sun and the Moon, and also the course of the stars.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु हेळिदरु: “क्रोधवशनाद शैलराज विंद्यनु सूर्य-चंद्रर मत्तु नक्षत्रगळ गतियन्नु निल्लिसिद्दानॆ.
+
+द्विजोत्तम! महाभाग! निन्न हॊरतागि बेरॆ यारू अवनन्नु निल्लिसलु शक्यरिल्ल. आदुदरिंद इदन्नु निल्लिसु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूर्याचन्द्रमसोर्मार्गं नक्षत्राणां गतिं तथा।  
@@ -252,6 +296,11 @@ _देवता बोले—_ द्विजश्रेष्ठ! यह �
 <details><summary>Ganguli</summary>
 
 O foremost of Brahmanas! O thou great in gifts! excepting thyself, there is none who can prevent him; therefore do thou make him desist.' Hearing these words of the gods the Brahmana came to the mountain. And he with his wife, having arrived there, came near Vindhya and spake to him, saying, 'O thou best of mountains!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “सुरर आ मातुगळन्नु केळिद विप्रनु तन्न पत्नियॊडनॆ विंध्यपर्वतक्कॆ होगि अवनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -280,6 +329,11 @@ O foremost of Brahmanas! O thou great in gifts! excepting thyself, there is none
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“पर्वतोत्तम! निन्निंद नानु दारियन्नु केळुत्तिद्देनॆ. नीडु. यावुदो कार्यक्कागि दक्षिणदिक्किगॆ होगुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मार्गमिच्छाम्यहं दत्तं भवता पर्वतोत्तम।  
@@ -303,6 +357,11 @@ O foremost of Brahmanas! O thou great in gifts! excepting thyself, there is none
 <details><summary>Ganguli</summary>
 
 I wish to have a path given to me by thee, as, for some purpose, I shall have to go to the southern region. Until my return, do thou wait for me. And when I have returned, O king of mountains, thou mayst increase in bulk as much as thou pleasest.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु हिंदिरुगि बरुववरॆगॆ निन्न ऎत्तरवन्नू हीगॆये इट्टिरु. शैलेंद्र! नानु हिंदिरुगिद नंतर निनगिष्टवादष्टु बॆळॆयबहुदु!” हीगॆ आ अमित्रकर्षणनु विंध्यदॊंदिगॆ ऒप्पंदवन्नु माडिकॊंडनु. इदूवरॆगू वारुणियु दक्षिणदेशदिंद हिंदिरुगलिल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -355,6 +414,11 @@ And, O slayer of foes! having made this compact with Vindhya up to the present d
 Thus have I, asked by thee, narrated to thee why Vindhya doth not increase in bulk, by reason of the power of Agastya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु नन्नन्नु केळिकॊंडंतॆ अगस्त्यन प्रभावदिंद विंध्यवु हेगॆ बॆळॆयुत्तिल्ल ऎन्नुवुदन्नॆल्लवन्नू हेळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते सर्वमाख्यातं यथा विन्ध्यो न वर्धते।  
@@ -382,6 +446,11 @@ Now, O king! hear how the Kalakeyas were killed by the gods, after they had obta
 "Having heard the words of the gods, Agastya, the son of Mitra, and Varuna, said, 'Wherefore are ye come?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अगस्त्यनिंद वरवन्नु पडॆदु सुररॆल्लरू हेगॆ कालेयरन्नु नाशपडॆसिदरु ऎंदु हेळुत्तेनॆ, केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालेयास्तु यथा राजन् सुरैः सर्वैर्निषूदिताः।  
@@ -403,6 +472,11 @@ Now, O king! hear how the Kalakeyas were killed by the gods, after they had obta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूवत्तु देवतॆगळ मातुगळन्नु केळिद आ मैत्रावरुणियु हेळिदनु: “नीवु इल्लिगॆ एकॆ बंदिद्दीरि? नन्निंद एनु वरवन्नु केळुत्तिद्दीरि?” अवनु हीगॆ हेळलु देवतॆगळु मुनिगॆ हेळिदरु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -440,6 +514,11 @@ Now, O king! hear how the Kalakeyas were killed by the gods, after they had obta
 What boon do ye solicit from me?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“महर्षे! महात्मन्! नीनु समुद्रवन्नु कुडियबेकु ऎंदु बयसुत्तेवॆ. अनंतर नावु आ सुरद्वेषि कालेयरन्नु अवर बांधवरॊंदिगॆ वधिसुत्तेवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं त्वयेच्छाम कृतं हि कार्यं  
@@ -461,6 +540,11 @@ What boon do ye solicit from me?'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळ मातन्नु केळि मुनियु “हागॆये आगलि! लोकगळ महा हितक्कागि निम्म आसॆयन्नु नॆरवेरिसुत्तेनॆ” ऎंदु हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -487,6 +571,11 @@ What boon do ye solicit from me?'
 Thus addressed by him, the deities then spake to the saint, saying, 'This deed we ask thee to achieve, viz., to drink up the great ocean.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळिद नंतर अवनु ऋषि, तपःसिद्ध, सुव्रतरु मत्तु देवतॆगळॊडगूडि सरितापति समुद्रदबळि होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा ततोऽगच्छत् समुद्रं सरितां पतिम्।  
@@ -506,6 +595,11 @@ Thus addressed by him, the deities then spake to the saint, saying, 'This deed w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनष्य-उरग-गंधर्व-यक्ष-किंपुरुषरु आ महात्मन अद्भुत कार्यवन्नु नोडलु अल्लिगॆ बंदु सेरिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -530,6 +624,11 @@ Thus addressed by him, the deities then spake to the saint, saying, 'This deed w
 <details><summary>Ganguli</summary>
 
 O magnanimous (saint)!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू ऒट्टिगे भयंकरवागि भोर्गरॆयुत्तिरुव, गाळियिंद अल्लोलकल्लोलगॊंड अलॆगळु नाट्यमाडुवंतॆ तोरुत्तिरुव, नगुत्तिरुवंतिरुव नॊरॆय, ऒडॆद कंदरगळुळ्ळ, नाना तरहद मीनुगळिंद मत्तु नाना विधद पक्षिगणगळिंद कूडिद समुद्रद बळि बंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -582,6 +681,11 @@ Then we shall be able to slay those enemies of the gods, known by the name of Ka
 And the deities accompanied by Agastya and celestial choristers and huge snakes and highly-gifted saints, approached the immense watery waste."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अगस्त्यनॊंदिगॆ देवतॆगळु, जॊतॆगॆ गंधर्वरू, महाउरुगगळू, महाभाग ऋषिगळू सुमुद्रतीरदल्लि बंदु सेरिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अगस्त्यसहिता देवाः सगन्धर्वमहोरगाः ।  
@@ -591,6 +695,11 @@ And the deities accompanied by Agastya and celestial choristers and huge snakes 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अगस्त्यजीके साथ देवता, गन्धर्व, बड़े-बड़े नाग और महाभाग ऋषिगण सभी महासागरके तटपर जा पहुँचे॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि अगस्त्योपाख्यानदल्लि नूराऎरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

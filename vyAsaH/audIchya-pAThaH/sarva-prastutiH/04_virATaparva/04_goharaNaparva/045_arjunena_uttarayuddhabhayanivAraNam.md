@@ -14,6 +14,11 @@ title_full = "045 अर्जुनद्वारा युद्धकी त
 
 अर्जुनद्वारा युद्धकी तैयारी, अस्त्र-शस्त्रोंका स्मरण, उनसे वार्तालाप तथा उत्तरके भयका निवारण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननिगॆ नपुंसकत्ववु हेगुंटायितॆंदु उत्तरनु केळलु तानु अण्णन आज्ञॆयंतॆ धर्मयुक्तनागि ऒंदु वर्षद ब्रह्मचर्यव्रतवन्नु कैगॊंडिरुववनॆंदु अर्जुननु हेळुवुदु (1-13). अर्जुननु युद्ध सन्नद्धनागि गांडीववन्नु टेंकरिसुवुदु (14-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "045 अर्जुनद्वारा युद्धकी त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तरनु हेळिदनु: “वीर! नानु सारथियागिरुव ई दॊड्ड रथदल्लि कुळितु नीनु याव सैन्यदत्त होगबयसि हेळुत्तीयो अल्लिगॆ निन्नन्नु ऒय्युत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,11 @@ _उत्तर बोला—_ वीरवर! आप सुन्दर र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “पुरुषश्रेष्ठ! निन्न विषयदल्लि संतुष्टनागिद्देनॆ. निनगिन्नु भयविल्ल. युद्धविशारदने! रणदल्लि निन्न वैरिगळन्नु ओडिसिबिडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीतोऽस्मि पुरुषव्याघ्र न भयं विद्यते तव।  
@@ -84,6 +99,11 @@ _अर्जुनने कहा—_ पुरुषसिंह! अब त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाबुद्धिशालि! स्वस्थनागिरु. नानु ई युद्धदल्लि बयंकरवू महत्तू आदुदन्नु साधिसुत्ता शत्रुगळॊडनॆ होराडुवुदन्नु नोडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वस्थो भव महाबाहो पश्य मां शत्रुभिः सह।  
@@ -108,6 +128,11 @@ _अर्जुनने कहा—_ पुरुषसिंह! अब त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई ऎल्ल बत्तळिकॆगळन्नू नन्न रथक्कॆ बेग बिगि. ई सुवर्णखचित कत्तियन्नु तॆगॆदुको. नानु कुरुगळॊडनॆ होराडुत्तेनॆ. निन्न गोवुगळन्नु गॆद्दु कॊडुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +238,11 @@ _अर्जुन बोले—_ मैं कौरवोंसे यु�
 The passages and alleys and other divisions of this car will be the streets and edifices of that fortified city.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न नगरवु ई रथद मध्यभागदल्लि इदॆयो ऎंबंतॆ नन्निंद रक्षितवागिदॆ. नन्न संकल्पवे नगरद दारिगळु मत्तु ओणिगळु. बाहुगळे कोटॆ मत्तु हॆब्बागिलुगळु. रथद मूरु दंडगळे मूरुबगॆय सेनॆगळु. बत्तळिकॆये रक्षणसामग्रि. नन्न ई ध्वजवे नगरद ध्वजसमूह. ई नन्न बिल्लिन हॆदॆये नगर रक्षणॆय फिरंगि. शत्रुनाशक कोपवे दृढचित्त कार्य. रथचक्रद शब्धवे नगरद दुंदुभिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संकल्पपक्षविक्षेपं बाहुप्राकारतोरणम् ।  
@@ -262,6 +292,11 @@ The passages and alleys and other divisions of this car will be the streets and 
 These my arms will be its ramparts and gateways. This treble pole and my quiver will constitute defensive works inaccessible to the foe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विराटपुत्र! गांडीव धनुवन्नुळ्ळ नानु कुळितिरुव ई रथवु युद्धदल्लि शत्रुसेनॆगॆ अजेयवादुदु. निन्न हॆदरिकॆयु तॊलगलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधिष्ठितो मया संख्ये रथो गाण्डीवधन्वना।  
@@ -299,6 +334,11 @@ This my banner--single and grand--will it not alone be equal unto those of thy c
 "Uttara said, 'I am no longer afraid of these. I know thy steadiness in battle, which is even like unto that of Kesava or Indra himself. But reflecting on this, I am continually bewildered.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तरनु हेळिदनु: “इवरिगॆ नानु इन्नु हॆदरुवुदिल्ल. युद्धदल्लि नीनु स्थिरनॆंबुवुदन्नु नानु बल्लॆ. संग्रामदल्लि नीनु साक्षात् केशवनिगॆ अथवा इंद्रनिगॆ समाननॆंदू बल्लॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बिभेमि नाहमेतेषां जानामि त्वां स्थिरं युधि।  
@@ -329,6 +369,11 @@ _उत्तरने कहा—_ अब मैं उनसे नहीं 
 Foolish as I am, I am incapable of arriving at certain conclusion. By what distressful circumstances could a person of such handsome limbs and auspicious signs become deprived of manhood!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ इदन्नु आलोचिसुत्त नानु संपूर्ण दिग्भ्रांतनागुत्तिद्देनॆ. मंद बुद्धियवनाद नानु यावुदे निर्धारक्कॆ बरलारदवनागिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं तु चिन्तयन्नेवं परिमुह्यामि केवलम्।  
@@ -348,6 +393,11 @@ Foolish as I am, I am incapable of arriving at certain conclusion. By what distr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंथह वीरांगगळिंद कूडिद रूपवुळ्ळ मत्तु सुलक्षणगळिंद श्लाघ्यनाद निनगॆ याव कर्मविपाकदिंद ई नपुंसकत्ववु उंटायितु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +429,11 @@ Foolish as I am, I am incapable of arriving at certain conclusion. By what distr
 Indeed, thou seemest to me to be Mahadeva, or Indra, or the chief of the Gandharvas, dwelling in the guise only of one of the third sex.'
 
 "Arjuna said, 'I tell thee truly that I am only observing this vow for a whole year agreeable to the behest of my elder brother.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नपुंसक वेशदल्लि संचरिसुव शूलपाणियॆंदु, गंधर्वराजसमाननॆंदु अथवा देवेंद्रनॆंदु निन्नन्नु तिळियुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -426,6 +481,11 @@ Indeed, thou seemest to me to be Mahadeva, or Indra, or the chief of the Gandhar
 O thou of mighty arms, I am not truly one of the neuter sex, but I have adopted this vow of eunuchism from subservience to another's will and from desire of religious merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “इदो नानु निनगॆ हेळुत्तिरुवुदु सत्य. अण्णन आज्ञॆयंतॆ ई ब्रह्मचर्यव्रतवन्नु ऒंदु वर्षकाल आचरिसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (उर्वशीशापसम्भूतं क्लैब्यं मां समुपस्थितम्।  
@@ -462,6 +522,11 @@ _अर्जुन बोले—_ महाबाहो! उर्वशी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! नानु नपुंसकनल्ल. पराधीननागि, धर्मयुक्तनागि व्रतवन्नु मुगिसि दडमुट्टिद राजपुत्रनॆंदु नीनु नन्नन्नु तिळि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -506,6 +571,11 @@ O prince, know me now to have completed my vow.'
 "Uttara said, 'Thou hast conferred a great favour on me today, for I now find that my suspicion was not altogether unfounded.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तरनु हेळिदनु: “ननगॆ नीनिंदु परमानुग्रवन्नुंटुमाडिरुवॆ. नन्न तर्क व्यर्थवागलिल्ल. इंतह नरोत्तमरु लोकदल्लि नपुंसकरूपदल्लिरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परमोऽनुग्रहो मेऽद्य यतस्तर्को न मे वृथा।  
@@ -531,6 +601,13 @@ _उत्तरने कहा—_ नरश्रेष्ठ! आज मु�
 <details><summary>Ganguli</summary>
 
 Indeed, such a person as thou, O best of men, cannot be of the neuter sex. I have now an ally in battle. I can now fight with the celestials themselves. My fears have been dispelled. What shall I do? Command me now. Trained in driving cars by a learned preceptor I will, O bull among men, hold the reins of thy horses that are capable of breaking the ranks of hostile cars.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि ननगॆ नीनु सहायमाडुत्तीयॆ. ईग नानु देवतॆगळॊडनॆ कूड होराडबल्लॆ. आ नन्न हॆदरिकॆयु अळिदुहोयितु. मुंदॆ एनु माडलि? ननगॆ हेळु.
+
+शत्रुरथगळन्नु मुरियबल्ल निन्न कुदुरॆगळन्नु नानु हिडिदुकॊळ्ळुत्तेनॆ. पुरुषश्रेष्ठ! सारथ्यदल्लि नानु आचार्यनिंद शिक्षण पडॆदिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -565,6 +642,11 @@ Indeed, such a person as thou, O best of men, cannot be of the neuter sex. I hav
 Know me, O bull among men, to be as competent a charioteer as Daruka of Vasudeva, or Matali of Sakra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरश्रेष्ठ! सारथ्यदल्लि वासुदेवनिगॆ दारुकनु हेगो इंद्रनिगॆ मातलियु हेगो हागॆ नानु निनगॆ सुशिक्षित सारथि ऎंदु तिळिदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दारुको वासुदेवस्य यथा शक्रस्य मातलिः।  
@@ -588,6 +670,11 @@ Know me, O bull among men, to be as competent a charioteer as Daruka of Vasudeva
 <details><summary>Ganguli</summary>
 
 The horse that is yoked unto the right-hand pole (of thy car) and whose hoofs as they light on the ground are scarcely visible when running, is like unto Sugriva of Krishna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बलगडॆयल्लि नॊगक्कॆ कट्टिद कुदुरॆ सुग्रीवदंतिदॆ. अदु चलिसुवाग हॆज्जॆगळु भूमियन्नु सोकिद्दु काणुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -625,6 +712,11 @@ The horse that is yoked unto the right-hand pole (of thy car) and whose hoofs as
 This other handsome horse, the foremost of his race, that is yoked unto the left pole, is, I regard, equal in speed to Meghapushpa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रथद ऎडगडॆय नॊगक्कॆ कट्टिद सुंदरवू कुदुरॆगळल्लि श्रेष्ठवू आद इन्नॊंदु कुदुरॆ वेगदल्लि मेघपुष्पक्कॆ समानवागिदॆयॆंदु भाविसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽयं धुरं धुर्यवरो वामां वहति शोभनः।  
@@ -648,6 +740,11 @@ This other handsome horse, the foremost of his race, that is yoked unto the left
 <details><summary>Ganguli</summary>
 
 This (third) beautiful horse, clad in golden mail, yoked unto the rear-pole on the left, is, I regard, Sivya equal in speed to but superior in strength.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुंदर चिन्नद कवचवन्नुळ्ळ, हिंबागदल्लि ऎडगडॆयिरुव वेगदल्लि बलवत्तरवाद ई मत्तॊंदु कुदुरॆयन्नु सैन्य ऎंदु तिळियुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -686,6 +783,11 @@ This (third) beautiful horse, clad in golden mail, yoked unto the rear-pole on t
 And this (fourth) horse, yoked to the rear-pole on the right, is regarded as superior to Valahaka in speed and strength. This car is worthy of bearing on the field of battle a bowman like thee, and thou also art worthy of fighting on this car. This is what I think!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंबागदल्लि बलगडॆयिरुव ई कुदुरॆ वेगदल्लि बलाहकक्किंत बलवत्तरवादुदॆंदु नन्न अभिप्राय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽयं वहति मे पार्ष्णिं दक्षिणामभितः स्थितः।  
@@ -709,6 +811,11 @@ And this (fourth) horse, yoked to the rear-pole on the right, is regarded as sup
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Then Arjuna, endued with great energy, took off the bracelets from his arms and wore on his hands a pair of beautiful gloves embroidered with gold. And he then tied his black and curling locks with a piece of white cloth. And seated on that excellent car with face turned to the east, the mighty-armed hero, purifying his body and concentrating his soul, recalled to his mind all his weapons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि धनुर्धरनाद निन्नन्ने हॊरलु ई रथ तक्कुदागिदॆ. नीनु कूड ई रथदल्लि कुळितु युद्धमाडलु तक्कवनॆंदु नन्न अभिप्राय.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -741,6 +848,11 @@ And this (fourth) horse, yoked to the rear-pole on the right, is regarded as sup
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “बळिक आ सत्वशालि अर्जुननु तोळुगळिंद बळॆगळन्नु कळचि, सुंदरवागि हॊळॆयुव दुंदुभियंतॆ ध्वनिमाडुव कैगापुगळन्नु तॊट्टुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -861,6 +973,11 @@ These mighty car-warriors are many.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवनु सुरुळि सुरुळियागिरुव कप्पुगूदलन्नु बिळिय बट्टॆयिंद मेलॆत्ति कट्टि, गांडीव धनुस्सिगॆ बेग हॆदॆयेरिसि अदन्नु मिडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिगृह्य ततोऽस्त्राणि प्रहृष्टवदनोऽभवत् ।  
@@ -889,6 +1006,11 @@ These mighty car-warriors are many.
 <details><summary>Ganguli</summary>
 
 How wilt thou vanquish in battle all these that are skilled in every kind of weapon?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महापर्वतवु महापर्वतक्कॆ तागिदंतॆ अवनिंद ठेंकारगॊंड आ बिल्लु महाध्वनियन्नुंटुमाडितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -922,6 +1044,13 @@ How wilt thou vanquish in battle all these that are skilled in every kind of wea
 <details><summary>Ganguli</summary>
 
 Thou, O son of Kunti, art without a follower, while the Kauravas have many.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग भूमियु नडुगितु. दिक्कुदिक्कुगळल्लि गाळि बलवागि बीसितु. आगसदल्लि हक्किगळु दिक्कुगॆट्टवु. महावृक्षगळु नडुगिदवु.
+
+अर्जुननु रथदल्लि कुळितु श्रेष्ठवाद धनुवन्नु तोळुगळिंद मिडिदुदरिंद उंटाद आ शब्धवन्नु सिडिलिन आस्पोटवॆंदु कौरवरु भाविसिदरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1121,6 +1250,11 @@ Trained in arms by the preceptor Drona, by Sakra, and Vaisravana, and Yama, and 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मैं गुरुवर द्रोणाचार्य, इन्द्र, कुबेर, यमराज, वरुण, अग्निदेव, कृपाचार्य, लक्ष्मीपति श्रीकृष्ण तथा पिनाकपाणि भगवान् शंकर—इन सबका आश्रय पा चुका हूँ; फिर भला, इन महारथियोंसे युद्ध क्यों नहीं कर सकूँगा? शीघ्र मेरा रथ हाँको; तुम्हारी मानसिक चिन्ता दूर हो जानी चाहिये॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि उत्तरगोग्रहदल्लि उत्तरार्जुनवाक्यदल्लि नल्वत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

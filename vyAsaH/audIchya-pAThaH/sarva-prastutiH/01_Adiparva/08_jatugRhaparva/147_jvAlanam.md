@@ -18,6 +18,11 @@ title_full = "147 लाक्षागृहका दाह और पाण�
 
 लाक्षागृहका दाह और पाण्डवोंका सुरंगके रास्ते निकल जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अरगिन मनॆयल्लि पुरोचन मत्तु रात्रि भोजनक्कागि तन्न ऐवरु मक्कळॊंदिगॆ बंदिद्द निषादियु मलगिरुवाग भीमनु बॆंकि हच्चिसिदुदु (1-9). पांडवरु सुट्टुहोदरॆंदु पुरजनर हाहाकार (10-14). सुरंगदिंद तप्पिसिकॊंडु भीमन सहायदिंद पांडवरु कुंतियॊंदिगॆ पलायनगैदुदु (15-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "147 लाक्षागृहका दाह और पाण�
 (Jatugriha Parva continued)
 
 "Vaisampayana said, 'Seeing the Pandavas living there cheerfully and without suspicion for a full year, Purochana became exceedingly glad. And beholding Purochana so very glad, Yudhishthira, the virtuous son of Kunti, addressing Bhima and Arjuna and the twins (Nakula and Sahadeva) said, 'The cruel-hearted wretch hath been well-deceived. I think the time is come for our escape. Setting fire to the arsenal and burning Purochana to death and letting his body lie here, let us, six persons, fly hence unobserved by all!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवरु संतोषदिंद एनू संशयविल्लदवर हागॆ ऒंदु वर्ष संपूर्णवागि कळॆदुदन्नु नोडिद पुरोचननु हर्षितनादनु. हागॆ पुरोचननु संतोषदिंदिरलु कौंतेय धर्मविद युधिष्ठिरनु भीमसेन, अर्जुन मत्तु यमळरिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“पापि पुरोचननु नमगेनू संशयविल्लवॆंदु नंबिद्दानॆ. आ नृशंसात्मनन्नु मोसगॊळिसि पलायनमाडुव कालवु प्राप्तवागिदॆ ऎंदु नन्न अभिप्राय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मानयं सुविश्वस्तान् वेत्ति पापः पुरोचनः।  
@@ -88,6 +103,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आयुधागरक्कॆ बॆंकियन्निट्टु पुरोचननन्नू सुट्टु बिडोण. आरु जनरन्नु इल्लि इरिसि, नावु यारिगू काणिसद हागॆ तप्पिसिकॊळ्ळोण.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -126,6 +146,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana continued, 'Then on the occasion of an almsgiving, O king, Kunti fed on a certain night a large number of Brahmanas. There came also a number of ladies who while eating and drinking, enjoyed there as they pleased, and with Kunti's leave returned to their respective homes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग दानद नॆपदिंद कुंतियु ऒंदु रात्रि ब्राह्मणरिगॆ महा भोजनवन्नु नियोजिसिदळु.
+
+भारत! बंदिद्द स्त्रीयरु यथेच्छवागि तिंदु कुडिदु विहरिसिदरु. नंतर माधविय अनुज्ञॆयन्नु पडॆदु तम्म तम्म मनॆगळिगॆ तॆरळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ दानापदेशेन कुन्ती ब्राह्मणभोजनम्।  
@@ -157,6 +184,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Desirous of obtaining food, there came, as though impelled by fate, to that feast, in course of her wanderings, a Nishada woman, the mother of five children, accompanied by all her sons. O king, she, and her children, intoxicated with the wine they drank, became incapable. Deprived of consciousness and more dead than alive, she with all her sons lay down in that mansion to sleep. Then when all the inmates of the house lay down to sleep, there began to blow a violent wind in the night. Bhima then set fire to the house just where Purochana was sleeping.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अन्नवन्नु बेडिकॊंडु कालचोदित निषादियोर्वळु तन्न ऐवरु पुत्ररॊंदिगॆ आ भोजनक्कॆ बंदिद्दळु.
+
+अवळु मत्तु अवळ पुत्ररु मदिरवन्नु कुडिदु अमलिनिंद मदविह्वलरादरु. राजन्! अवरॆल्लरू मक्कळू कूडि अल्लिये उळिदरु. नराधिप! अवरु सत्तवरंतॆ हॊरगिन ज्ञानवे इल्लदे मलगिद्दरु.
+
+विभो! आग भिरुगाळि बीसुत्तिरलु जनरॆल्ल रात्रि मलगिरलु भीमनु पुरोचननु मलगिद्दल्लि बॆंकियन्निट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -192,6 +228,11 @@ Desirous of obtaining food, there came, as though impelled by fate, to that feas
 <details><summary>Ganguli</summary>
 
 Then the son of Pandu set fire to the door of that house of lac. Then he set fire to the mansion in several parts all around.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग जोरागि उरियुत्तिरुव बॆंकिय शब्धदिंद जनरॆल्लरिगू ऎच्चरवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -230,6 +271,13 @@ Then the son of Pandu set fire to the door of that house of lac. Then he set fir
 Then when the sons of Pandu were satisfied that the house had caught fire in several parts those chastisers of foes with their mother, entered the subterranean passage without losing any time. Then the heat and the roar of the fire became intense and awakened the townspeople. Beholding the house in flames, the citizens with sorrowful faces began to say, 'The wretch (Purochana) of wicked soul had under the instruction of Duryodhana built his house for the destruction of his employer's relatives. He indeed hath set fire to it. O, fie on Dhritarashtra's heart which is so partial.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पौररु हेळिदरु: “दुर्योधनन आज्ञॆयंतॆ आ पापि अकृतबुद्धियु ई मनॆयन्नु कट्टि ताने अदरल्लि सुट्टुहोद.
+
+मंत्रिगळ मूलक बालक शुद्ध पांडवरन्नु सुट्टुहाकिद धृतराष्ट्रन कॆट्ट बुद्धिगॆ धिक्कार!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनप्रयुक्तेन पापेनाकृतबुद्धिना ।  
@@ -261,6 +309,11 @@ _पुरवासी बोले—_ अहो! पुरोचनका अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विश्वासदिंदिद्द आ मुग्ध नरोत्तमरन्नु सुडुवुदरॊंदिगॆ आ अतिदुर्मति पापात्मनू सुट्टु होगिद्दुदु ऒळ्ळॆयदे आयितु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या त्विदानीं पापात्मा दग्धोऽयमतिदुर्मतिः।  
@@ -291,6 +344,11 @@ _पुरवासी बोले—_ अहो! पुरोचनका अ�
 He hath burnt to death, as if he were their foe, the sinless heirs of Pandu!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आ रात्रि मनॆयन्नु सुत्तुवरॆदिद्द वारणावतद जनरु ई रीति विलपिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ते विलपन्ति स्म वारणावतका जनाः।  
@@ -310,6 +368,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! दुःखित पांडवरु तम्म तायियॊंदिगॆ बिलद मूलक हॊरटु गुट्टागि यारिगू काणदहागॆ होदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -334,6 +397,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 O, the sinful and wicked-souled (Purochana) who hath burnt those best of men, the innocent and unsuspicious princes, hath himself been burnt to death as fate would have it.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ निद्दॆयु कडिमॆयागिद्दुदरिंद मत्तु भयदिंद तायियॊंदिगिद्द परंतप पांडवरिगॆ बेग बेग होगलु साध्यवागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -363,6 +431,13 @@ O, the sinful and wicked-souled (Purochana) who hath burnt those best of men, th
 "Vaisampayana continued, 'The citizens of Varanavata thus bewailed (the fate of the Pandavas), and waited there for the whole night surrounding that house. The Pandavas, however, accompanied by their mother coming out of the subterranean passage, fled in haste unnoticed. But those chastisers of foes, for sleepiness and fear, could not with their mother proceed in haste. But, O monarch, Bhimasena, endued with terrible prowess and swiftness of motion took upon his body all his brothers and mother and began to push through the darkness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! आग भीमवेगपराक्रमि भीमसेननु तायियन्नू मत्तु भ्रातृगळॆल्लरन्नू ऎत्तिकॊंडु नडॆयतॊडगिदनु.
+
+आ वीरनु तायियन्नु भुजदमेलेरिसिकॊंडनु, यमळरन्नु सॊंटद मेलिरिसिकॊंडनु, मत्तु महाबलशालि पार्थरीर्वरन्नू कैगळल्लि ऎत्ति हिडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनस्तु राजेन्द्र भीमवेगपराक्रमः ।  
@@ -390,6 +465,11 @@ O, the sinful and wicked-souled (Purochana) who hath burnt those best of men, th
 Placing his mother on his shoulder, the twins on his sides, and Yudhishthira and Arjuna on both his arms, Vrikodara of great energy and strength and endued with the speed of the wind, commenced his march, breaking the trees with his breast and pressing deep the earth with his stamp.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न वेगदिंद मरगळन्नु बीळिसिदनु मत्तु तन्न हॆज्जॆगळिंद नॆलवन्नु तुळिदु तत्तरिसिदनु. ई रीति तेजस्वि वृकोदरनु भिरुगाळियंतॆ मुन्नुग्गिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उरसा पादपान् भञ्जन् महीं पद्भ्यां विदारयन्।  
@@ -399,6 +479,11 @@ Placing his mother on his shoulder, the twins on his sides, and Yudhishthira and
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तेजस्वी भीम वायुके समान वेगशाली थे। वे अपनी छातीके धक्केसे वृक्षोंको तोड़ते और पैरोंकी ठोकरसे पृथ्वीको विदीर्ण करते हुए तीव्र गतिसे आगे बढ़े जा रहे थे॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि जतुगृहदाह पर्वदल्लि जतुगृहदाह ऎन्नुव नूरामूवत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

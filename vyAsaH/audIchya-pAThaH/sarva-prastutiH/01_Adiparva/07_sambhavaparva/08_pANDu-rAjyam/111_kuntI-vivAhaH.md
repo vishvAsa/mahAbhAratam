@@ -18,6 +18,11 @@ title_full = "111 कुन्तीद्वारा स्वयंवरम�
 
 कुन्तीद्वारा स्वयंवरमें पाण्डुका वरण और उनके साथ विवाह
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+स्वयंवरदल्लि कुंतियु पांडुवन्नु वरिसिदुदु (1-3). भीष्मनु मद्रदेशदिंद राजकुमारि माद्रियन्नु खरीदिसि तंदु पांडुविगॆ विवाहमाडिसिदुदु (3-5). पांडुविन दिग्विजय (6-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "111 कुन्तीद्वारा स्वयंवरम�
 <details><summary>Ganguli</summary>
 
 (Sambhava Parva continued)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कुंतिभोजन मगळु रूपसत्वगुणोपेतळागिद्दळु. धर्मनिरतळू महा व्रतनिरतळू आगिद्दळु. अवळ तंदॆयु अवळ स्वयंवरवन्नु एर्पडिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -152,6 +162,11 @@ The intelligent Kunti, entering the amphitheatre, beheld Pandu--the foremost of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सहस्रारु भूमिपालर मध्यॆ सिंहदंष्ट्र, गजस्कंध, ऋषभाक्ष, महाबलशालि पांडुवन्नु नोडि मॆच्चिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिंहदर्पं महोरस्कं वृषभाक्षं महाबलम्।  
@@ -249,6 +264,11 @@ The other monarchs, seeing Kunti choose Pandu for her lord, returned to their re
 <details><summary>Ganguli</summary>
 
 The Kuru prince blessed with great good fortune and the daughter of Kuntibhoja formed a couple like Maghavat and Paulomi (the king and queen of the celestials).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ अमितसौभाग्यशालि कुरुनंदननु कुंतिभोजन मगळन्नु इंद्रनु पौलोमियन्नु सेरिदंतॆ सेरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

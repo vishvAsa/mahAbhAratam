@@ -14,6 +14,11 @@ title_full = "079 श्रीकृष्णका अर्जुनको उ
 
 श्रीकृष्णका अर्जुनको उत्तर देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+“मातु मत्तु कर्मगळिंद एनॆल्ल माडलिक्कॆ साध्यविदॆयो अवॆल्लवन्नू माडुत्तेनॆ. आदरॆ अवरॊंदिगॆ शांतियागुत्तदॆ ऎंदु ननगन्निसुवुदिल्ल” ऎंदु कृष्णनु अर्जुननिगॆ उत्तरिसिदुदु (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "079 श्रीकृष्णका अर्जुनको उ
 <details><summary>Ganguli</summary>
 
 "The holy one said, 'It shall be, O thou of mighty arms, what thou, O Pandavas, sayest, I will strive to bring about that which would be beneficial to both the Pandavas and the Kurus. Between the two kinds of acts, war and peace, the latter, O Vibhatsu, is perhaps within my power.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवंतनु हेळिदनु: “महाबाहो! पांडव! इदु नीनु हेळिदंतॆये! बीभत्सो! आदरू इवॆल्लवू ऎरडु रीतिय कर्मगळ मेलॆ अवलंबिसिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _श्रीभगवान् बोले—_ महाबाहु पाण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रसवत्ताद शुद्ध भूमियन्नु कृषिकनु सिद्धगॊळिसबहुदु. आदरॆ, कौंतेय! अल्लि मळॆये बीळदिद्दरॆ बॆळॆयन्नु तॆगॆयलु सोलुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -97,6 +112,11 @@ _श्रीभगवान् बोले—_ महाबाहु पाण
 Behold, the soil is moistened and divested of weeds by human exertion. Without rain, however, O son of Kunti, is never yieldeth crops.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि पुरुषन प्रयत्नदिंद एर्पडिसिद नीरावरिय व्यवस्थॆयु बॆळॆयन्नु तॆगॆयलु साध्यमाडुत्तदॆ ऎंदु हेळुत्तारॆ. आदरॆ अल्लियू कूड दैववु माडिट्टंतॆ ऒणगि होगुवुदन्नु खंडितवागि काणबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र वै पौरुषं ब्रूयुरासेकं यत्र कारितम् ॥ ३ ॥  
@@ -127,6 +147,11 @@ Behold, the soil is moistened and divested of weeds by human exertion. Without r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नम्म महात्म पूर्वजरु तम्म बुद्धियिंद इदर कुरितु निश्चयवन्नु कॊट्टिद्दारॆ: लोकद आगुहोगुगळु दैव मत्तु मानुष कारणगळॆरडर मेलू निंतिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -162,6 +187,11 @@ Behold, the soil is moistened and divested of weeds by human exertion. Without r
 <details><summary>Ganguli</summary>
 
 Indeed, in the absence of rain some speak of artificial irrigation, as a means of success due to human exertion, but even then it may be seen that the water artificially let in is dried up in consequence of providential drought.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानादरो पुरुषनु कॊनॆयदागि एनन्नु माडबल्लनो अदन्नु मात्र माडुत्तेनॆ. आदरॆ दैवद कॆलसवन्नु माडलु नानु ऎंदू शक्यनिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -200,6 +230,11 @@ Indeed, in the absence of rain some speak of artificial irrigation, as a means o
 Beholding all this, the wise men of old have said that human affairs are set agoing in consequence of the cooperation of both providential and human expedients. I will do all that can be done by human exertion at its best. But I shall, by no means, be able to control what is providential. The wicked-souled Duryodhana acteth, defying both virtue and the world. Nor doth he feel any regret in consequence of his acting in that way.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ दुर्मतियादरो सत्य धर्मगळन्नु बिसुटु नडॆदुकॊळ्ळुत्तिद्दानॆ. आ रीतिय कर्मवु अवनन्नु सुडुत्तलू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि धर्मं च लोकं च त्यक्त्वा चरति दुर्मतिः॥६॥  
@@ -236,6 +271,11 @@ Beholding all this, the wise men of old have said that human affairs are set ago
 Moreover, his sinful inclinations are fed by his counsellors Sakuni and Karna and his brother Dussasana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन पापिष्ठ बुद्धियन्नु अवन मंत्रिगळाद शकुनि, सूतपुत्र, मत्तु सहोदर दुःशासनरु बॆळॆसुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथापि बुद्धिं पापिष्ठां वर्धयन्त्यस्य मन्त्रिणः ॥ ७ ॥  
@@ -265,6 +305,11 @@ Moreover, his sinful inclinations are fed by his counsellors Sakuni and Karna an
 <details><summary>Ganguli</summary>
 
 Suyodhana will never make peace by giving up the kingdom, without, O Partha, undergoing at our hands a wholesale destruction with his kinsmen. King Yudhishthira the just doth not wish to give up the kingdom submissively. The wicked-minded Duryodhana also will not at our solicitation surrender the kingdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! अवनु राज्यवन्नु कॊडुवुदर मूलक शांतियन्नु बयसुवुदिल्ल. अदक्कॆ मॊदलु अनुयायिगळॊंदिगॆ सुयोधननन्नु वधिसबेकागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -297,6 +342,11 @@ Suyodhana will never make peace by giving up the kingdom, without, O Partha, und
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शरणु होगुवुदर मूलकवू धर्मराजनु राज्यवन्नु त्यजिसलु बयसुवुदिल्ल. आ दुर्मतियु केळुवुदरिंद राज्यवन्नु कॊडुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +387,13 @@ Suyodhana will never make peace by giving up the kingdom, without, O Partha, und
 I, therefore, think that it is scarcely proper to deliver Yudhishthira's message to him. The sinful Duryodhana of Kuru's race will not, O Bharata, accomplish the objects spoken of by Yudhishthira. If he refuses compliance, he will deserve death at the hands of all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अल्लि धर्मराजनु हेळिद युधिष्ठिरन शासनवन्नु हेळुवुदरिंद एनादरू प्रयोजनविदॆयॆंदु ननगन्निसुवुदिल्ल.
+
+आ पापि कौरवनु हेळिदंतॆ एनन्नू माडुववनल्ल. हागॆ माडदे इद्दल्लि अवनु लोकदल्लि यारिंदलू वधिसल्पडलु अर्ह.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तु मन्ये स तद् वाच्यो यद् युधिष्ठिरशासनम्।  
@@ -371,6 +428,13 @@ I, therefore, think that it is scarcely proper to deliver Yudhishthira's message
 Indeed, he deserves death at my hands, as also, O Bharata, of every one since in your childhood he always persecuted you all, and since that wicked and sinful wretch robbed you of your kingdom and could not bear the sight of Yudhishthira's prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! कुमाररागिरुवागले निम्मॆल्लरन्नू मोसदिंद काडिद अवनन्नु नानू, जगत्तू, कॊल्लबहुदु.
+
+युधिष्ठिरनल्लिद्द ऐश्वर्यवन्नु नोडिद नंतर शांतियन्नु काणद आ दुरात्म पापियु निम्मिंद राज्यवन्नु मोसदिंद अपहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम चापि स वध्यो हि जगतश्चापि भारत।  
@@ -398,6 +462,11 @@ Indeed, he deserves death at my hands, as also, O Bharata, of every one since in
 Many a time, O Partha, he strove to withdraw me from thee, but I never reckoned those wicked attempts of his. Thou knowest, O thou of mighty arms, what the cherished intentions of Duryodhana are, and thou knowest also that I seek the welfare of king Yudhishthira the just.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! नन्न मत्तु निम्म नडुवॆ भेदवन्नु तरलु अवनु बहुबारि प्रयत्निसिद्दानॆ. आदरॆ नानु अवन पाप बुद्धियन्नु स्वीकरिसलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असकृच्चाप्यहं तेन त्वत्कृते पार्थ भेदितः।  
@@ -417,6 +486,11 @@ Many a time, O Partha, he strove to withdraw me from thee, but I never reckoned 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! अवन परम मतवेनॆंदु मत्तु नानु धर्मराजनिगॆ प्रियवादुदन्नु माडलु हॊरटिरुवॆनॆंदु निनगॆ तिळिदिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +515,11 @@ Many a time, O Partha, he strove to withdraw me from thee, but I never reckoned 
 <details><summary>Ganguli</summary>
 
 Knowing, therefore, Duryodhana's heart and what my most cherished wishes are, why then dost thou, O Arjuna, entertain such apprehensions in respect of myself like one unacquainted with everything?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुन! अवन मत्तु नन्न परम मतवन्नू तिळिदिद्दीयॆ. आदरू एनन्नू तिळिदिल्लदवनंतॆ नम्मन्नु शंकिसुत्तिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -473,6 +552,11 @@ Knowing, therefore, Duryodhana's heart and what my most cherished wishes are, wh
 That grave act also which was ordained in heaven is known to thee, How then, O Partha, can peace be concluded with the foe? What, however, O Pandavas, is capable of being done by either speech or act, will all be done by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! परम दैववु एनन्नु निर्धरिसिदॆयो अदू निनगॆ तिळिदिदॆ. हीगिरुवाग अवरॊंदिगॆ शांतियु हेगागुत्तदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्चापि परमं दिव्यं तच्चाप्यनुगतं त्वया।  
@@ -503,6 +587,11 @@ That grave act also which was ordained in heaven is known to thee, How then, O P
 Do not, however, O Partha, expect peace to be possible with the foe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! पार्थ! मातु मत्तु कर्मगळिंद एनॆल्ल माडलिक्कॆ साध्यविदॆयो अवॆल्लवन्नू माडुत्तेनॆ. आदरॆ अवरॊंदिगॆ शांतियागुत्तदॆ ऎंदु ननगन्निसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् तु वाचा मया शक्यं कर्मणा वापि पाण्डव।  
@@ -527,6 +616,11 @@ Do not, however, O Partha, expect peace to be possible with the foe.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कळॆद वर्ष गोहरणद समयदल्लि भीष्मनु केळिकॊंडरू अवनु शांतियन्नु नीडिदने?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -556,6 +650,11 @@ Do not, however, O Partha, expect peace to be possible with the foe.
 <details><summary>Ganguli</summary>
 
 About a year ago, on the occasion of attacking Virata's kine, did not Bhishma, on their way back, solicit Duryodhana about this very peace so beneficial to all? Believe me, they have been defeated even then when their defeat was resolved by thee. Indeed, Suyodhana doth not consent to part with the smallest portion of the kingdom for even the shortest period of time.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदे दिवस नीनु संकल्पिसिदंतॆ अवरन्नु पराजयगॊळिसिदॆ. सुयोधननु स्वल्पवन्नू स्वल्पसमयक्कागियू कॊडलु बयसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -588,6 +687,11 @@ About a year ago, on the occasion of attacking Virata's kine, did not Bhishma, o
 As regards myself, I am ever obedient to the commands of Yudhishthira, and, therefore, the sinful acts of that wicked wretch must have again to be revolved in my mind!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हेगिद्दरू नानु धर्मराजन शासनवन्नु कार्यगतगॊळिसबेकु. आ दुरात्मन पाप कर्मगळन्नु इन्नॊम्मॆ मनस्सिगॆ तॆगॆदुकॊळ्ळबारदु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वथा तु मया कार्यं धर्मराजस्य शासनम्।  
@@ -597,6 +701,11 @@ As regards myself, I am ever obedient to the commands of Yudhishthira, and, ther
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मुझे वहाँ जाकर सबसे पहले धर्मराजकी आज्ञाके अनुसार संधिके लिये सब प्रकारसे प्रयत्न करना है। यदि यह सफल न हुआ तो फिर मुझे यह विचार करना होगा कि दुरात्मा दुर्योधनको उसके पापकर्मका दण्ड कैसे दिया जाय?॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि श्रीकृष्णवाक्य ऎन्नुव ऎप्पत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "087 कौरव-सैनिकोंका उत्साह �
 
 कौरव-सैनिकोंका उत्साह तथा आचार्य द्रोणके द्वारा चक्रशकटव्यूहका निर्माण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+हदिनाल्कनॆय दिन द्रोणनु कौरव सेनॆयन्नु चक्रशकटव्यूहदल्लि रचिसिदुदु (1-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "087 कौरव-सैनिकोंका उत्साह �
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'After that fight had passed away, Drona, that foremost of all wielders of weapons, began to array all his divisions for battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “आ रात्रियु कळॆयलु शस्त्रभृतरल्लि श्रेष्ठ द्रोणनु तन्न सेनॆगळॆल्लवन्नू व्यूहदल्लिरिसलु प्रारंभिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _संजय कहते हैं—_ राजन्! वह रात ब�
 Diverse sounds were heard, O monarch of angry heroes shouting in wrath and desirous of slaying one another. And some stretched their bows, and some rubbed with their hands their bow-strings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अल्लि परस्पररन्नु वधिसलु बयसिद्द संक्रुद्धरागिद्द असहनशीर शूररु विचित्र ध्वनियल्लि गर्जिसुत्तिरुवुदु केळि बरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूराणां गर्जतां राजन् संक्रुद्धानाममर्षिणाम्।  
@@ -94,6 +109,11 @@ Diverse sounds were heard, O monarch of angry heroes shouting in wrath and desir
 <details><summary>Ganguli</summary>
 
 And drawing deep breaths, many of them shouted, saying, Where is that Dhananjaya? And some began to throw upwards (and again seize) their naked swords, unyielding, well-tempered, of the colour of the sky, possessed of great sharpness, and furnished with beautiful hilts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु धनुस्सन्नु टेंकरिसुत्तिद्दरु. कॆलवरु शिंजनियन्नु कैगळिंद तीडुत्तिद्दरु. कॆलवरु निट्टुसिरुबिडुत्ता “ईग आ धनंजयनॆल्लि?” ऎंदु गट्टियागि कूगुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -121,6 +141,11 @@ And drawing deep breaths, many of them shouted, saying, Where is that Dhananjaya
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु आकाशदंतॆ निर्मलवागिद्द, हॊंबण्णद, हरितवाद, सुंदर हिडियल्लिद्द खड्गगळन्नु ऒरॆयिंद तॆगॆदु तिरुगिसतॊडगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -152,6 +177,11 @@ And drawing deep breaths, many of them shouted, saying, Where is that Dhananjaya
 And brave warriors, desirous of battle, by thousands, were seen to perform the evolutions of swordmen and of bowmen, with skill acquired by practice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहस्रारु संग्राम मनस्कराद शूररु तम्म शिक्षणक्कॆ अनुगुणवागि खड्ग वरसॆगळन्नू धनुष्ठेंकारवन्नू माडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चरन्तस्त्वसिमार्गांश्च धनुर्मार्गांश्च शिक्षया ।  
@@ -175,6 +205,11 @@ And brave warriors, desirous of battle, by thousands, were seen to perform the e
 <details><summary>Ganguli</summary>
 
 Some whirling their maces decked with bells, smeared with sandal paste, and adorned with gold and diamonds enquired after the sons of Pandu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवु योधरु घंटॆ-चंदनगळन्नुळ्ळ, चिन्न-वज्रगळिंद विभूषितवाद गदॆगळन्नु मेलक्कॆत्ति पांडवनॆल्लि? ऎंदु केळुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -202,6 +237,11 @@ Some whirling their maces decked with bells, smeared with sandal paste, and ador
 Some intoxicated with the pride of strength, and possessed of massive arms, obstructed the welkin with their spiked clubs that resembled (a forest of flag) staff raised in honour of Indra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलमददिंद हुच्चरागिद्द इन्नु कॆलवरु इंद्रध्वजगळंतिरुव परिघगळन्नु कैगळल्लि हिडिदु आकाशवन्ने संपूर्णवागि मुच्चि बिट्टिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्ये बलमदोन्मत्ताः परिघैर्बाहुशालिनः ।  
@@ -227,6 +267,11 @@ Some intoxicated with the pride of strength, and possessed of massive arms, obst
 Others, brave warriors all, adorned with beautiful garlands of flowers, desirous of battle, occupied diverse portions of the field, armed with diverse weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इतर संग्राममनस्कराद शूररु नाना प्रहरणगळन्नु हिडिदु, विचित्र मालॆगळिंद अलंकृतरागि अल्लि निंतिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानाप्रहरणैश्चान्ये विचित्रस्रगलङ्कृताः ।  
@@ -250,6 +295,11 @@ Others, brave warriors all, adorned with beautiful garlands of flowers, desirous
 <details><summary>Ganguli</summary>
 
 'Where is Arjuna? Where is that Govinda? Where is proud Bhima? Where also are those allies of their?' Even thus did they call upon them in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“अर्जुननॆल्लि? गोविंदनॆल्लि? सॊक्किन वृकोदरनॆल्लि? अवर सुहृदरॆल्लॆ?” ऎंदु रणदल्लि अवरन्नु कूगि करॆयुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -282,6 +332,11 @@ Others, brave warriors all, adorned with beautiful garlands of flowers, desirous
 Then blowing his conch and himself urging the horses to great speed, Drona moved about with great celerity, arraying his troops.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग शंखवन्नूदि द्रोणनु स्वयं ताने कुदुरॆगळन्नु नियंत्रिसुत्ता व्यूहदल्लि रचिसुत्ता वेगदिंद अल्लिंदिल्लिगॆ ओडाडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शङ्खमुपाध्माय त्वरयन् वाजिनः स्वयम्।  
@@ -305,6 +360,11 @@ Then blowing his conch and himself urging the horses to great speed, Drona moved
 <details><summary>Ganguli</summary>
 
 After all those divisions that delight in battle had taken up their stations, Bharadwaja's son, O king, said these words unto Jayadratha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! युद्धदल्लि आनंदवन्निट्टिद्द आ सेनॆगळॆल्लवन्नू निल्लिसि भारद्वाजनु जयद्रथनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -334,6 +394,11 @@ After all those divisions that delight in battle had taken up their stations, Bh
 <details><summary>Ganguli</summary>
 
 'Thyself, Somadatta's son, the mighty car-warrior Karna, Aswatthaman, Salya, Vrishasena and Kripa, with a hundred thousand horse, sixty thousand cars, four and ten thousand elephants with rent temples, one and twenty thousand foot-soldiers clad in mail take up your station behind me at the distance of twelve miles.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“सौमदत्ति भूरिश्रव, महारथ कर्ण, अश्वत्थाम, शल्य, वृषसेन, कृप, मत्तु नूरु साविर कुदुरॆसवाररू, अरवत्तु साविर रथगळू, हदिनाल्कु साविर मदोदकवन्नु सुरिसुत्तिरुव आनॆगळू, कवचधारिगळाद इप्पत्तॊंदु साविर पदातिगळन्नू करॆदुकॊंडु नीनु नन्निंद मूरु गव्यूति4गळ दूरहोगि निल्लु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -370,6 +435,11 @@ After all those divisions that delight in battle had taken up their stations, Bh
 There the very gods with Vasava at their head will not be able to attack thee, what need be said, therefore, of the Pandavas?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सैंधव! अल्लि नीनिरुवाग वासवनॊंदिगॆ देवतॆगळू कूड निन्नन्नु ऎदुरिसि युद्धमाडलाररु. इन्नु पांडवरॆल्लरू सेरि बंदरू एनु? नीनु समाधानदिंदिरु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रस्थं त्वां न संसोढुं शक्ता देवाः सवासवाः।  
@@ -396,6 +466,11 @@ There the very gods with Vasava at their head will not be able to attack thee, w
 Take comfort, O ruler of the Sindhus. Thus addressed (by Drona), Jayadratha, the ruler of the Sindhus, became comforted. And he proceeded to the spot indicated by Drona, accompanied by many Gandhara warriors, and surrounded by those great car-warriors, and with many foot-soldiers clad in mail, prepared to fight vigorously and armed with nooses. The steeds of Jayadratha, well-skilled in bearing of drawing were all, O monarch, decked with yalk-tails and ornaments of gold. And seven thousand such steeds, and three thousand other steeds of the Sindhu breed were with him.'
 
 "Thy son Durmarshana, desirous of doing battle, stationed himself at the head of all the troops, accompanied by a thousand and five hundred infuriated elephants and awful size clad in mail and of fierce deeds, and all ridden by well-trained elephant-riders. Thy two other sons, viz., Duhsasana and Vikarna, took up their position amid the advance-divisions of the army, for the accomplishment of the objects of Jayadratha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु सिंधुराज जयद्रथनु समाधानगॊंडु अवनु हेळिदल्लिगॆ कवचधारि, प्रासगळन्नु हिडिदु निंतिरुव अश्वारोही महारथ गांधाररिंद सुत्तुवरॆयल्पट्टु होगि निंतनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -425,6 +500,11 @@ Take comfort, O ruler of the Sindhus. Thus addressed (by Drona), Jayadratha, the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! जयद्रथन अश्वगळॆल्लवू चामरगळिंद मत्तु बंगारदिंद विभूषितवागिद्दु भारवन्नु हॊरबल्लवुगळागिद्दवु. अंतह एळुसाविर मत्तु ऎरडु साविर कुदुरॆगळु सैंधवनदागिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -457,6 +537,11 @@ Take comfort, O ruler of the Sindhus. Thus addressed (by Drona), Jayadratha, the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कवचगळन्नु धरिसिद्द, भीमरूपद, रौद्रकर्मि मदिसिद ऐनूरु आनॆगळन्नु एरिद्द विशारद गजारोहिगळिंद कूडि सर्वसेनॆगळ मुंदॆ निन्न मग दुर्मर्षणनु युद्धमाडलु निंतिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्तानां सुविरूढानां हस्त्यारोहैर्विशारदैः ।  
@@ -487,6 +572,11 @@ Take comfort, O ruler of the Sindhus. Thus addressed (by Drona), Jayadratha, the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग निन्न मक्कळाद दुःशासन-विकर्णरू कूड सिंधुराजन सिद्धिगोस्कर सेनॆय मुंदॆ निंतिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुःशासनश्चैव विकर्णश्च तवात्मजौ।  
@@ -510,6 +600,11 @@ Take comfort, O ruler of the Sindhus. Thus addressed (by Drona), Jayadratha, the
 <details><summary>Ganguli</summary>
 
 The array that Bharadwaja's son formed, part Sakata and part a circle, was full forty-eight miles long and the width of its rear measured twenty miles.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारद्वाजनु निर्मिसिद चक्रशकटव्यूहवु हन्नॆरडु गव्यूति उद्दवागित्तु मत्तु ऐदूवरॆ गव्यूति अगलवागित्तु5.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -542,6 +637,11 @@ The array that Bharadwaja's son formed, part Sakata and part a circle, was full 
 Drona himself formed that array with countless brave kings, stationed with it, and countless cars and steeds and elephants and foot-soldiers. In the rear of that array was another impenetrable array of the form of lotus. And within that lotus was another dense array called the needle. Having formed his mighty array thus, Drona took up his station.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नाना नृपति वीररन्नु मत्तु रथ-अश्व-गज-पदातिगणगळन्नु स्वयं द्रोणनु अल्लल्लि निल्लिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानानृपतिभिर्वीरैस्तत्र तत्र व्यवस्थितैः ।  
@@ -561,6 +661,11 @@ Drona himself formed that array with countless brave kings, stationed with it, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदर हिंभागदल्लि भेदिसलसाद्यवाद पद्मगर्भ व्यूहवित्तु. आ पद्मद मध्यदल्लि सूजियंतॆ इन्नॊंदु गूढ व्यूहवन्नु रचिसलागित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -585,6 +690,11 @@ Drona himself formed that array with countless brave kings, stationed with it, a
 <details><summary>Ganguli</summary>
 
 At the mouth of that needle, the great bowman Kritavarman took up his stand.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीतिय महाव्यूहवन्नु रचिसि द्रोणनु निंतुकॊंडनु. आ सूजिय मुखदल्लि महेष्वास कृतवर्मनु निंतिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -612,6 +722,11 @@ At the mouth of that needle, the great bowman Kritavarman took up his stand.
 Next to Kritavarman, O sire, stood the ruler of the Kamvojas and Jalasandha. Next to these, stood Duryodhana and Karna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मारिष! अनंतर कांबोजद जलसंधनू, अवन अनंतर अमात्यरॊंदिगॆ दुर्योधननू इद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनन्तरं च काम्बोजो जलसंधश्च मारिष।  
@@ -635,6 +750,11 @@ Next to Kritavarman, O sire, stood the ruler of the Kamvojas and Jalasandha. Nex
 <details><summary>Ganguli</summary>
 
 Behind them hundreds and thousands of unreturning heroes were stationed in that Sakata for protecting its head.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर पलायनमाडदिरुव ऒंदु लक्ष योधरु ऎल्लरू सूजियन्नु रक्षिसुत्ता शकटव्यूहदल्लि निंतिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -662,6 +782,11 @@ Behind them hundreds and thousands of unreturning heroes were stationed in that 
 Behind them all, O monarch, and surrounded by a vast force, was king Jayadratha stationed at one side of that needle-shaped array.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ऎदिरु निंतिरुव आ महा बलदिंद आवृतनागि सूजिय बुडदल्लि राजा जयद्रथनु व्यवस्थितनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां च पृष्ठतो राजा बलेन महता वृतः।  
@@ -685,6 +810,11 @@ Behind them all, O monarch, and surrounded by a vast force, was king Jayadratha 
 <details><summary>Ganguli</summary>
 
 At the entrance of the Sakata, O king, was Bharadwaja's son. Behind Drona was the chief of the Bhojas, who protected him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! शकटद मुंदॆ भारद्वाजनु निंतिद्दनु. अवन हिंदॆ अवनन्नु रक्षिसुत्ता स्वयं भोजनिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -712,6 +842,11 @@ At the entrance of the Sakata, O king, was Bharadwaja's son. Behind Drona was th
 Clad in white armour, with excellent head-gear, of broad chest and mighty arms, Drona stood, stretching his large bow, like the Destroyer himself in wrath.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बिळिय वस्त्र मत्तु मुंडासन्नु धरिसि आ विशालऎदॆय महाभुज द्रोणनु धनुस्सन्नु टेंकरिसि अंतकनंतॆ क्रुद्धनागि निंतिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वेतवर्माम्बरोष्णीषो व्यूढोरस्को महाभुजः ।  
@@ -735,6 +870,11 @@ Clad in white armour, with excellent head-gear, of broad chest and mighty arms, 
 <details><summary>Ganguli</summary>
 
 Beholding Drona's car which was graced with a beautiful standard and had red sacrificial altar and a black deer-skin, the Kauravas were filled with delight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदिय आ पताकॆयन्नु, कृष्णाजिनद ध्वजवन्नु मत्तु कॆंपु कुदुरॆगळु द्रोणन आ रथवन्नु नोडि कुरुगळु प्रहृष्टरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -762,6 +902,11 @@ Beholding Drona's car which was graced with a beautiful standard and had red sac
 Seeing that array formed by Drona, which resembled the ocean itself in agitation, the Siddhas and the Charanas were filled with wonder.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लोलकल्लोलगॊंडिरुव समुद्रदंतिरुव द्रोणरचित व्यूहवन्नु कंडु सिद्धचारणगणगळु तुंबा विस्मितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिद्धचारणसंघानां विस्मयः सुमहानभूत् ।  
@@ -785,6 +930,11 @@ Seeing that array formed by Drona, which resembled the ocean itself in agitation
 <details><summary>Ganguli</summary>
 
 And all creatures thought that array would devour the whole earth with her mountains and seas and forests, and abounding with diverse things.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ व्यूहवु शैल-सागर-वनगळु मत्तु नाना जनपदकुलगळॊंदिगॆ इडी भूमियन्ने नुंगिबिडुवुदो एनो ऎंदु ऎल्ल भूतगळू अंदुकॊंडवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -814,6 +964,11 @@ And all creatures thought that array would devour the whole earth with her mount
 And king Duryodhana, beholding that mighty array in the form of a Sakata, teeming with carts and men and steeds and elephants, roaring dreadful of wonderful form, and capable of riving the hearts of foes, began to rejoice.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भयवन्नुंटुमाडुव शब्धगळॊंदिगॆ अद्भुतवागि काणुत्तिद्द, हृदयवन्नु अहितवागि भेदिसुत्तिद्द आ शकटरूपदल्लिरुव बहळष्टु रथ-मनुष्य-कुदुरॆ-आनॆगळन्नु नोडि राजनु आनंदिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुरथमनुजाश्वपत्तिनागं  
@@ -825,6 +980,11 @@ And king Duryodhana, beholding that mighty array in the form of a Sakata, teemin
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 बहुत-से रथ, पैदल मनुष्य, घोड़े और हाथियोंसे परिपूर्ण, भयंकर कोलाहलसे युक्त एवं शत्रुओंके हृदयको विदीर्ण करनेमें समर्थ, अद्भुत और समयके अनुरूप बने हुए उस महान् शकटव्यूहको देखकर राजा दुर्योधन बहुत प्रसन्न हुआ॥३४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि जयद्रथवध पर्वदल्लि कौरवव्यूहनिर्माण ऎन्नुव अरवत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

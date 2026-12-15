@@ -15,6 +15,11 @@ title_full = "022 युधिष्ठिरके विविध धर्म
 युधिष्ठिरके विविध धर्मयुक्त प्रश्नोंका उत्तर तथा श्राद्ध और दानके उत्तम पात्रोंका लक्षण  
 [मार्कण्डेयजीके द्वारा विविध प्रश्न और नारदजीके द्वारा उनका उत्तर]
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+हव्य-कव्यगळिगॆ मत्तु दानगळिगॆ पात्रराद विप्ररु यारॆन्नुवुदर विषयद कुरितु युधिष्ठिर-भीष्मर संवाद (1-41).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -1122,6 +1127,13 @@ _भीष्मजी कहते हैं—_ इस प्रकार ऋ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भरतश्रेष्ठ! “पात्ररु” सनातन विप्ररु ऎंदु यारिगॆ हेळुत्तारॆ? चिह्नॆगळिरुव ब्राह्मणनन्नो अथवा चिह्नॆगळिल्लदिरुव ब्राह्मणनन्नो?[^bmr_13_023_23_1]”
+
+[^bmr_13_023_23_1]: दंड-कमंडलु मॊदलाद चिह्नॆगळिरुव ब्रह्मचारियन्नो अथवा यावुदे चिह्नॆगळिल्लद गृहस्थनन्नो? (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमाहुर्भरतश्रेष्ठ पात्रं विप्राः सनातनाः।  
@@ -1151,6 +1163,13 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “महाराज! तम्म तम्म वृत्तियन्नु[^bmr_13_023_23_2] आधरिसि चिह्नॆगळिरुव ब्रह्मचारि मत्तु चिह्नॆगळिल्लदिरुव गृहस्थ इब्बरू तपस्विगळे. इवरिब्बरिगू दानमाडबहुदु ऎंदु हेळुत्तारॆ.”
+
+[^bmr_13_023_23_2]: अंदरॆ आश्रमधर्मवन्नु आधरिसि (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1191,6 +1210,11 @@ The Sraddha, however, is not regarded as stained in any way.'
 [^g13_13_22_16_n1]: Anekantam is explained by the commentator as Anekaphalakaram, i.e., of diverse kinds of fruits. The fruits attainable by a correct discharge of duties are of diverse kinds, because the objects of those duties, called Palms are of various kinds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! श्रद्धॆयिंद परम पूतनादवनु ब्राह्मणरिगॆ हव्य, कव्य अथवा दानवन्नु नीडिदरॆ अवनिगॆ याव दोषवु तगलुत्तदॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रद्धया परया पूतो यः प्रयच्छेद् द्विजातये।  
@@ -1224,6 +1248,11 @@ _युधिष्ठिरने पूछा—_ पितामह! जो �
 <details><summary>Ganguli</summary>
 
 Bhishma said, 'Abstention from injury to others, truthfulness, the absence of wrath (forgiveness), compassion, self-restraint, and sincerity or candour, O monarch, are the indications of Righteousness. There are persons who wander over the earth, praising righteousness but without practising what they preach and engaged all the while in sin. O king, He who gives unto such persons gold or gems or steeds, has to sink in hell and to subsist there for ten years, eating the while the faeces of such persons as live upon the flesh of dead kine and buffalos, of men called Pukkasas, of others that live in the outskirts of cities and villages, and of men that publish, under the influence of wrath and folly, the acts and the ommissions of others. Those foolish men who do give unto a Brahmana observant of the vow of Brahmacharyya the offerings made in Sraddhas (unto one's deceased ancestors), have to go, O monarch into regions of great misery.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “मगू! जितेंद्रियनागिरदिद्दरू श्रद्धॆयिरुव मनुष्यनु पूतनॆन्नुवुदरल्लि संशयविल्ल. इन्नु इवॆरडू रीतियल्लि पूतनागिरुव निन्न विषयदल्लि हेळुवुदेनिदॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1262,6 +1291,13 @@ _भीष्मजीने कहा—_ तात! मनुष्य जि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “नरनु देवकार्यगळिगॆ सततवू ब्राह्मणन पात्रत्ववन्नु परीक्षिसबेकागिल्लवॆंदु हेळुत्तारॆ. आदरॆ पितृकार्यगळल्लि ब्राह्मणन पात्रत्ववन्नु परीक्षिसबेकॆंदु तिळिदवरु हेळुत्तारॆ. इदु एकॆ?[^bmr_13_023_23_3]”
+
+[^bmr_13_023_23_3]: मनुस्मृतियल्लि ई अभिप्रायविदॆ: न ब्राह्मणं परीक्षेत दैवे कर्मणि धर्मवित्।   पित्र्ये कर्मणि तु प्राप्ते परीक्षेत प्रयत्नतः।।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ब्राह्मणं परीक्षेत दैवेषु सततं नरः।  
@@ -1299,6 +1335,13 @@ _युधिष्ठिरने पूछा—_ पितामह! वि�
 [^g13_13_22_17_n1]: Verse 22 contains 4 substantives in the genitive plural. All those are connected with vishtham in the previous verse. The commentator points out this clearly. Those living in the outskirts of towns and villages are tanners and other low castes. They who publish the acts and omissions of others are regarded as very vile persons, equivalent to such low caste men mentioned above. It is difficult to differ from the commentator, but it seems that genitives in the verse as are used for datives, in which case the meaning would be that they who give unto such persons shall also sink into hell. The Burdwan translator gives a ridiculous version of verse 22.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “देवकार्यगळाद यज्ञ-यागादिगळल्लि सिद्धियु ब्राह्मणन अधीनवागिरुवुदिल्ल[^bmr_13_023_23_4]. दैवद कृपॆयिद्दरॆ अवु सिद्धिसुत्तवॆ. देवतॆगळ प्रसादिंदले यजमानरु यागमाडुत्तारॆ ऎन्नुवुदरल्लि संशयविल्ल.
+
+[^bmr_13_023_23_4]: आदरॆ श्राद्धादि पितृकर्मगळल्लि सिद्धियु ब्राह्मणन अधीनवागिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ब्राह्मणः साधयते हव्यं दैवात् प्रसिद्‌ध्यति।  
@@ -1323,6 +1366,13 @@ _भीष्मजीने कहा—_ बेटा! यज्ञ-होम 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! हिंदॆ बुद्धिमान् मार्कंडेयनु कव्यविधिगळल्लि अर्थात् पितृसंबंधी श्राद्धादिगळल्लि वेदविद ब्राह्मणरन्ने आमंत्रिसबेकॆंदु हेळिद्दानॆ[^bmr_13_023_23_5].”
+
+[^bmr_13_023_23_5]: श्राद्धादिगळ सिद्धियु सत्पात्र ब्राह्मणरन्ने अवलंबिसिदॆ. (भारत दर्शन)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1357,6 +1407,11 @@ _भीष्मजीने कहा—_ बेटा! यज्ञ-होम 
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Tell me, O grandsire, what is superior to Brahmacharyya?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “अपरिचित, विद्वांस, संबंधि, तपस्वि, मत्तु यज्ञशील – इवरल्लि यारु याव विधद गुणगळिंद युक्तरागिद्दरॆ श्राद्धक्कॆ मत्तु दानक्कॆ उत्तमपात्ररॆनिसुत्तारॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1396,6 +1451,11 @@ What is the highest indication of virtue? What is the highest kind of purity?'
 "Bhishma said,--'I tell thee, O son, that abstention from honey and meat is even superior to Brahmacharyya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “सत्कुलप्रसूत, कर्मठ, वेदविद, दयाळु, लज्जाशील, सरळ, सत्यनिष्ठ – ई ऎल्ल गुणगळिंद संपन्नरागिरुव अपरिचित, विद्वांस मत्तु संबंधिगळु श्राद्ध मत्तु दानगळिगॆ श्रेष्ठपात्ररागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलीनः कर्मकृद् वैद्यस्तथैवाप्यानृशंस्यवान् ।  
@@ -1427,6 +1487,11 @@ _भीष्मजीने कहा—_ कुलीन, कर्मठ, व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! ई विषयदल्लि पृथ्वि, काश्यप, अग्नि मत्तु मार्कंडेय ई नाल्वरु तेजस्विगळ मतवेनॆन्नुवुदन्नु हेळुत्तेनॆ. केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1463,6 +1528,13 @@ _भीष्मजीने कहा—_ कुलीन, कर्मठ, व
 Righteousness consists in keeping within boundaries or in self-restraint, the best indication of Righteousness is Renunciation (which is also the highest kind of purity).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथ्वियु हेळिदळु: “समुद्रदल्लि हाकिद मण्णुहॆंटॆयु हेगॆ अति शीघ्रवागि करगि विनाशहॊंदुत्तदॆयो हागॆ ऎल्ल दुश्चरितगळू मूरु वृत्तिगळन्नु[^bmr_13_023_23_6] अवलंबिसिरुव ब्राह्मणनल्लि मुळुगि विनाशहॊंदुत्तवॆ.”
+
+[^bmr_13_023_23_6]: याजन, अध्यापन मत्तु प्रतिग्रह. (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा महार्णवे क्षिप्तः क्षिप्रं लेष्टुर्विनश्यति।  
@@ -1494,6 +1566,13 @@ _पृथ्वी कहती है—_ जिस प्रकार मह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+काश्यपनु हेळिदनु: “राजन्! शिक्षा-व्याकरणादि आरु अंगगळॊंदिगॆ ऎल्ल वेदगळु, सांख्य, पुराण मत्तु उत्तम कुलदल्लि जन्म इवॆल्लवू शीलविल्लद ब्राह्मणनिगॆ सद्गतियन्नु कॊडलारवु[^bmr_13_023_23_7].”
+
+[^bmr_13_023_23_7]: शीलवे ऎल्लक्किंत उत्तम गुणवु. (भारत दर्शन)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1536,6 +1615,11 @@ _काश्यप कहते हैं—_ नरेश्वर! जो ब
 [^g13_13_22_19_n1]: The Bengal reading Brahmacharyya is better than the Bombay reading of that word in the accusative. Bhishma apparently gives two answers. These however involve three. By maryyada is meant boundaries or limits. The duties of men have known bounds. To transgress those bounds would be to transgress duty. The highest indication of Righteousness is samah or absence of desire for all worldly objects; hence Renunciation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नियु हेळिदनु: “अध्ययन माडि ताने महा पंडितनॆंदु भाविसिकॊळ्ळुववनु मत्तु तन्न पांडित्यदिंद इतरर यशस्सन्नु अपहरिसुववनु धर्मदिंद भ्रष्टनागुत्तानॆ. अंतह ब्राह्मणनु ब्रह्महत्यॆयन्नु माडिदंतॆ. अवनु पडॆयुव लोकगळु शाश्वतवागिरुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधीयानः पण्डितं मन्यमानो  
@@ -1567,6 +1651,11 @@ _अग्नि कहते हैं—_ जो ब्राह्मण अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “सहस्र अश्वमेधगळ फल मत्तु सत्यनिष्टॆय फल इवुगळन्नु तुलनॆ माडिदरॆ सहस्र अश्वमेधगळ फलवु तुलनॆयल्लि सत्यद अर्धदष्टू तूगुवुदो इल्लवो तिळियलारॆनु!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1603,6 +1692,11 @@ _मार्कण्डेयजी कहते हैं—_ यदि त�
 "Yudhishthira said, 'In what time should one practise Righteousness?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ई नाल्वरु अमिततेजस्विगळु – पृथ्वी, काश्यप, अग्नि मत्तु दीर्घायुषि भार्गव मार्कंडेयरु – हीगॆ हेळि हॊरटुहोदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा ते जग्मुराशु चत्वारोऽमिततेजसः।  
@@ -1633,6 +1727,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “ऒंदु वेळॆ लोकदल्लि ब्रह्मचर्यव्रतदल्लिरुव ब्राह्मणनु श्राद्धद हविष्टान्नवन्नु भुंजिसिदरॆ श्रेष्ठ ब्राह्मणनिगॆंदु उद्देशिसिद आ श्राद्धद भोजनवु हेगॆ सफलवागुत्तदॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1673,6 +1772,15 @@ _युधिष्ठिरने पूछा—_ पितामह! यद�
 <details><summary>Ganguli</summary>
 
 In what time should wealth be sought?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजेंद्र! वेदपारगराद आदिष्टि[^bmr_13_023_23_8] ब्राह्मणरु श्रेष्ठब्राह्मणरिगॆंदिरुव श्राद्धभोजनवन्नु भुंजिसिदरॆ अवर व्रतदल्लि लोपवुंटागुत्तदॆ[^bmr_13_023_23_9].”
+
+[^bmr_13_023_23_8]: हन्नॆरडु वर्षपर्यंत ब्रह्मचर्यव्रतानुष्टानदल्लिरुवंतॆ गुरुविन आदेशवागिरुववरु आदिष्टिगळु. (भारत दर्शन).
+
+[^bmr_13_023_23_9]: 16 मत्तु 17ने श्लोकगळल्लि बळसिरुव व्रतिनः मत्तु आदिष्टिनः ऎंब पदगळिगॆ ब्रह्मचारिगळु ऎंदु अर्थैसिद्दारॆ. “ब्रह्मचारिगळिगॆ श्राद्धभोजनवन्नु नीडबहुदे?” ऎन्नुव प्रश्नॆगॆ “नीडबहुदु, आदरॆ अवर ब्रह्मचर्यव्रतक्कॆ लोपवागुत्तदॆ” ऎंब उत्तरविदॆ. सांप्रदायिकवागि श्राद्धकर्मगळिगॆ ब्रह्मचारिगळन्नु आमंत्रिसुवुदिल्ल. (भारत दर्शन)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1720,6 +1828,11 @@ In what time should pleasure be enjoyed? O grandsire, do tell me this.'
 "Bhishma said,--'One should earn wealth in the first part of one's life. Then should one earn Righteousness, and then enjoy pleasure. One should not, however, attach oneself to any of these. One should regard the Brahmanas, worship one's preceptor and seniors, show compassion for all creatures, be of mild disposition and agreeable speech. To utter false-hood in a court of justice, to behave deceitfully towards the king, to act falsely towards preceptors and seniors, are regarded as equivalent (in heinousness) to Brahmanicide. One should never do an act of violence to the king's person. Nor should one ever strike a cow. Both these offences are equivalent to the sin of foeticide. One should never abandon one's (homa) fire. One should also never cast off one's study of the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! धर्मद साधनॆगळिगू मत्तु फलगळिगू बहुद्वारगळिवॆयॆंदु मनीषिणरु हेळुत्तारॆ. ई विषयदल्लि निश्चितवादद्दु एनु ऎन्नुवुदन्नु ननगॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेकान्तं बहुद्वारं धर्ममाहुर्मनीषिणः ।  
@@ -1749,6 +1862,11 @@ _युधिष्ठिरने पूछा—_ पितामह! वि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजेंद्र! अहिंसॆ, सत्य, अक्रोध, दयॆ, दम, सरळतॆ – इवु धर्मद निश्चित लक्षणगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1780,6 +1898,11 @@ _भीष्मजीने कहा—_ राजेन्द्र! अह�
 One should never assail a Brahmana by words or acts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! धर्मवन्नु प्रशंसिसुत्ता, अदरॆ अदे धर्मवन्नु आचरिसदे ई भूमियल्लि तिरुगाडुववरु धर्मसंकरदल्लि निरतरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये तु धर्मं प्रशंसन्तश्चरन्ति पृथिवीमिमाम्।  
@@ -1805,6 +1928,11 @@ One should never assail a Brahmana by words or acts.
 All these offences are equivalent to Brahmanicide.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरिगॆ रत्न, हिरण्य, गोवु अथवा अश्वगळन्नु दानमाडुववनु हत्तुवर्षगळु नरकदल्लिद्दु अमेध्यवन्नु तिन्नुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेभ्यो हिरण्यं रत्नं वा गामश्वं वा ददाति यः।  
@@ -1824,6 +1952,11 @@ All these offences are equivalent to Brahmanicide.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कर्मगळन्नु माडलि अथवा माडदे इरलि आदरॆ राग-मोहगळिंद तावे श्रेष्ठरॆंदु आत्मप्रशंसॆ माडिकॊळ्ळुववरु सत्तहसुविन मांसवन्नु तिन्नुववर, ब्रह्मद्वेषिगळ मत्तु चम्मारर योनिगळल्लि जनिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1853,6 +1986,11 @@ All these offences are equivalent to Brahmanicide.'
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said,--'What kind of Brahmanas should be regarded as good?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! ब्रह्मचारिणी विप्ररिगॆ वैश्वदेवद अन्नवन्नु कॊडद मूढनु अशुभ लोकगळन्नु अनुभविसुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1892,6 +2030,11 @@ By making presents unto (what kind of) Brahmanas one may acquire great merit? Wh
 "Bhishma said, 'Those Brahmanas that are freed from wrath, that are devoted to acts of righteousness, that are firm in Truth, and that practise self-restraint are regarded as good. By making gifts unto them one acquires great merit. One wins great merit by making presents unto such Brahmanas as are free from pride, capable of bearing everything, firm in the pursuit of their objects, endued with mastery over their senses, devoted to the good of all creatures, and disposed to be friendly towards all. One earns great merit by making gifts unto such Brahmanas as are free from cupidity, as are pure of heart and conduct, possessed of learning and modesty, truthful in speech and observant of their own duties as laid down in the scriptures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! परम ब्रह्मचर्यवु यावुदु? परम धर्मलक्षणवु यावुदु? ऎल्लक्किंतलू श्रेष्ठ शौचवु यावुदु? अदन्नु ननगॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं परं ब्रह्मचर्यं च किं परं धर्मलक्षणम्।  
@@ -1921,6 +2064,11 @@ _युधिष्ठिरने पूछा—_ पितामह! उत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “मगू! मधु-मांसगळ वर्जनॆये परम ब्रह्मचर्यवु. मर्यादॆगळॊळगॆ इरुवुदे धर्म. मनस्सु-इंद्रियगळ संयम शमवे शौचद लक्षण.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1952,6 +2100,11 @@ _भीष्मजीने कहा—_ तात! मांस और मद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! यावकालदल्लि धर्मवन्नु आचरिसबेकु? याव कालदल्लि अर्थवन्नु संग्रहिसबेकु? याव कालदल्लि सुखवन्नु बयसबेकु? अदन्नु ननगॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्मिन्‌ काले चरेद् धर्मं कस्मिन् कालेऽर्थमाचरेत्।  
@@ -1982,6 +2135,11 @@ _युधिष्ठिरने पूछा—_ पितामह! मन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “पूर्वाह्णदल्लि धनवन्नु संग्रहिसबेकु. अनंतर धर्माचरणॆयन्नु माडबेकु. बळिक सुखपडबेकु. आदरॆ सुखक्के अंटिकॊंडिरबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कल्यमर्थं निषेवेत ततो धर्ममनन्तरम्।  
@@ -2001,6 +2159,11 @@ _भीष्मजीने कहा—_ राजन्! पूर्वा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरन्नु गौरविसबेकु. हिरियरन्नु पूजिसबेकु. सर्वभूतगळिगू अनुकूलनागिरबेकु. मृदुशीलनू प्रियंवदनू आगिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2028,6 +2191,11 @@ _भीष्मजीने कहा—_ राजन्! पूर्वा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अधिकारदल्लिद्दुकॊंडु सुळ्ळुहेळुवुदु, राजनिगॆ बेरॊब्बर मेलॆ चाडिहेळुवुदु, गुरुविनॊंदिगॆ असत्यवागि व्यवहरिसुवुदु इवु ब्रह्महत्यॆगॆ सम.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधिकारे यदनृतं यच्च राजसु पैशुनम्।  
@@ -2054,6 +2222,11 @@ _भीष्मजीने कहा—_ राजन्! पूर्वा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजरिगॆ हॊडॆयबारदु. गोवुगळन्नु कॊल्लबारदु. ई ऎरडन्नू माडुववनु भ्रूणहत्यॆगॆ समनाद पापवन्नु अनुभविसुवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रहरेन्न नरेन्द्रेषु न हन्याद् गां तथैव च।  
@@ -2077,6 +2250,11 @@ _भीष्मजीने कहा—_ राजन्! पूर्वा�
 <details><summary>Ganguli</summary>
 
 The Rishis have declared that Brahmana to be a deserving object of gifts who studies the four Vedas with all their branches and is devoted to the six well-known duties (laid down in the scriptures).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अग्निकार्यगळन्नु बिडबारदु. वेदाध्ययनवन्नु निल्लिसबारदु. ब्राह्मणरन्नु निंदिसबारदु. इवु ब्रह्महत्यॆगॆ सम.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2103,6 +2281,11 @@ The Rishis have declared that Brahmana to be a deserving object of gifts who stu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! साधु विप्ररु हेगिरुत्तारॆ? यारिगॆ कॊट्ट दानवु हॆच्चिन फलवन्नु नीडुत्तदॆ? ऎंथवरिगॆ भोजनवन्नु नीडबेकु. अदन्नु ननगॆ हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2134,6 +2317,11 @@ _युधिष्ठिरने पूछा—_ पितामह! कै�
 One acquires great merit by making gifts unto Brahmanas possessed of such qualifications.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “क्रोधगॊळ्ळदिरुव धर्मपर सत्यनित्य इंद्रियनिग्रहि विप्ररु साधुगळु. अवरिगॆ कॊट्ट दानवु हॆच्चिन फलवन्नु नीडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्रोधना धर्मपराः सत्यनित्या दमे रताः।  
@@ -2153,6 +2341,11 @@ _भीष्मजीने कहा—_ राजन्! जो क्रो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुरभिमानियागिरद, सर्ववन्नू सहिसिकॊळ्ळुव, अर्थवन्नु कंडुकॊंडिरुव, विजितेंद्रियराद, सर्वभूतगळ हितासक्तरू मित्ररू आदवरिगॆ कॊट्ट दानवु अधिक फलवन्नु नीडुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2179,6 +2372,11 @@ _भीष्मजीने कहा—_ राजन्! जो क्रो�
 The man who makes gifts unto a deserving Brahmana multiplies his merit a thousand-fold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लुब्धरल्लद, शुचिगळाद, विद्यावंतराद, लज्जास्वभावद, सत्यवादिगळू मत्तु स्वकर्मनिरतरू आदवरिगॆ कॊट्ट दानवु महाफलवन्नु नीडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलुब्धाः शुचयो वैद्या ह्रीमन्तः सत्यवादिनः।  
@@ -2198,6 +2396,13 @@ The man who makes gifts unto a deserving Brahmana multiplies his merit a thousan
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अंगगळॊंदिगॆ नाल्कू वेदगळन्नु अध्ययनमाडिरुव मत्तु षट्कर्म[^bmr_13_023_23_10]गळल्लि निरतनागिरुव द्विजर्षभनु दानगळिगॆ पात्रनॆंदु ऋषिगळु तिळिदुकॊंडिद्दारॆ.
+
+[^bmr_13_023_23_10]: यजन-याजन, अध्ययन-अध्यापन मत्तु दान-प्रतिग्रहगळे ब्राह्मणर षट्कर्मगळु. (भारत दर्शन)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2224,6 +2429,11 @@ The man who makes gifts unto a deserving Brahmana multiplies his merit a thousan
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई हिंदॆ हेळिद गुण-गुंपुगळिरुव गुणार्हनिगॆ कॊडुव महादानद फलवु सहस्रपट्टागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये त्वेवंगुणजातीयास्तेभ्यो दत्तं महाफलम्।  
@@ -2247,6 +2457,11 @@ The man who makes gifts unto a deserving Brahmana multiplies his merit a thousan
 <details><summary>Ganguli</summary>
 
 A single righteous Brahmana possessed of wisdom and Vedic lore, observant of the duties laid down in the scriptures, distinguished by purity of behaviour, is competent to rescue a whole race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तम प्रज्ञॆ, शास्त्रज्ञान, सदाचार मत्तु सौशील्य – इवुगळिंद संपन्ननाद ब्राह्मणश्रेष्ठनु दानकॊट्टवन कुलवन्ने उद्धारमाडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2274,6 +2489,11 @@ A single righteous Brahmana possessed of wisdom and Vedic lore, observant of the
 One should make gifts of kine and horses and wealth and food and other kinds of articles unto a Brahmana that is possessed of such qualifications. By making such gifts unto such persons one earns great happiness in the next world. As I have already told thee even one such Brahmana is fully competent to rescue the entire race to which the giver belongs. What need I say, therefore, O dear son, of the merit of making gifts unto many Brahmanas of such qualifications? In making gifts, therefore one should always select the object to whom the gifts are to be made. Hearing of a Brahmana possessed of proper qualifications and regarded with respect by all good people, one should invite him even if he resides at a distance and welcome him when he arrives and one should worship him by all means in his power.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आंथहवनिगॆ गोवन्नागली, कुदुरॆयन्नागली, वित्तवन्नागली अथवा अन्य द्रव्यगळन्नागली नीडुवुदरिंद मरणानंतर दुःखपडबेकागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गामश्वं वित्तमन्नं वा तद्विधे प्रतिपादयेत्।  
@@ -2299,6 +2519,11 @@ One should make gifts of kine and horses and wealth and food and other kinds of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अंथह ऒब्ब द्विजोत्तमने दानवन्नु नीडिदवन कुल सर्ववन्नू उद्धरिसुत्तानॆंद मेलॆ अंथह अनेक ब्राह्मणर विषयदल्लि हेळुवुदेनिदॆ? आदुदरिंद सत्पात्ररन्नु हुडुकि दानमाडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2339,6 +2564,11 @@ One should make gifts of kine and horses and wealth and food and other kinds of 
 [^g13_13_22_23_n1]: i.e., by making gifts unto even a single such Brahmana, one rescues all the ancestors and descendants of one's race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु गुणोपेतनू साधुसम्मतनू ऎन्नुवुदन्नु केळि अवनु दूरदल्लिद्दरू करॆतरिसि सर्वतः पूजिसबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निशम्य च गुणोपेतं ब्राह्मणं साधुसम्मतम्।  
@@ -2348,6 +2578,11 @@ One should make gifts of kine and horses and wealth and food and other kinds of 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सत्पुरुषोंद्वारा सम्मानित गुणवान् ब्राह्मण यदि कहीं दूर भी सुनायी पड़े तो उसको वहाँसे अपने यहाँ बुलाकर उसका हर प्रकारसे पूजन और सत्कार करना चाहिये॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि बहुप्राश्निक ऎन्नुव इप्पत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

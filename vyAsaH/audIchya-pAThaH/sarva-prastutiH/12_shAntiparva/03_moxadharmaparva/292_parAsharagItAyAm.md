@@ -14,6 +14,11 @@ title_full = "292 पराशरगीता-धर्मोपार्जि�
 
 पराशरगीता—धर्मोपार्जित धनकी श्रेष्ठता, अतिथि-सत्कारका महत्त्व, पाँच प्रकारके ऋणोंसे छूटनेकी विधि, भगवत्स्तवनकी महिमा एवं सदाचार तथा गुरुजनोंकी सेवासे महान् लाभ
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धर्मोपार्जित धनद श्रेष्ठतॆ; सदाचार मत्तु गुरुजनर सेवॆयिंद प्राप्तवागुव लाभ (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "292 पराशरगीता-धर्मोपार्जि�
 <details><summary>Ganguli</summary>
 
 "Parasara said, 'That man who, having obtained this car, viz., his body endued with mind, goes on, curbing with the reins of-knowledge the steeds represented by the objects of the senses, should certainly be regarded as possessed of intelligence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पराशरनु हेळिदनु: “यारु यारिगॆ उपकार माडुत्तारॆ? यारु यारिगॆ कॊडुत्तारॆ? ई प्राणियु सर्व कर्मगळन्नू तन्न प्रयोजक्कागिये माडुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -53,6 +63,11 @@ _पराशरजी कहते हैं—_ राजन्! कौन क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒडहुट्टिदवने आगिद्दरू मर्यादॆगॆट्टिद्दरॆ मत्तु स्नेहरहितनागिद्दरॆ त्यजिसबेकु. हीगिरुवाग साधारण मनुष्यर विषयदल्लि हेळुवुदेनिदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -77,6 +92,11 @@ _पराशरजी कहते हैं—_ राजन्! कौन क
 <details><summary>Ganguli</summary>
 
 The homage (in the form of devotion to and concentrated meditation on the Supreme) by a person whose mind is dependent on itself and who has cast off the means of livelihood is worthy of high praise,--that homage, namely, O regenerate one, which is the result of instructions received from one who has succeeded in transcending acts but not obtained from the mutual discussion of men in the same state of progress. Having obtained the allotted period of life, O king, with such difficulty, one should not diminish it (by indulgence of the senses).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+श्रेष्ठ पुरुषनु श्रेष्ठ पुरुषनिगॆ नीडुव दान मत्तु श्रेष्ठ पुरुषनु श्रेष्ठपुरुषनिंद स्वीकरिसुव दान – इवॆरडू महत्वदल्लि समनागिरुत्तवॆ. आदरू द्विजनिगॆ दानवन्नु स्वीकरिसुवुदक्किंत दानवन्नु नीडुवुदे पुण्यतरवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -106,6 +126,11 @@ On the other hand, man should always exert, by righteous acts for his gradual ad
 All sinful acts that are committed unconsciously or in ignorance are destroyed by penances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+न्यायवागि संग्रहिसिद मत्तु न्यायवागिये वृद्धिगॊळिसिद धनवन्नु धर्मकार्यगळिगॆ बळसलु प्रयत्नपट्टु संरक्षिसिकॊळ्ळबेकु ऎंब निश्चयविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न्यायागतं धनं चैव न्यायेनैव विवर्धितम्।  
@@ -125,6 +150,11 @@ All sinful acts that are committed unconsciously or in ignorance are destroyed b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मापेक्षियु क्रूरकर्मगळिंद धनवन्नु गळिसबारदु. सर्वकार्यगळन्नु शक्तिपूर्वकवागि माडबेकु. धनवन्नु वृद्धिगॊळिसुवुदर कुरिते यावागलू चिंतिसुत्तिरबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +179,11 @@ All sinful acts that are committed unconsciously or in ignorance are destroyed b
 <details><summary>Ganguli</summary>
 
 A sinful act, however, that is committed knowingly, produces much sorrow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हसिवॆयिंद बळलिद अतिथिगॆ तण्णगिरुव नीरन्नो, बॆंकियल्लि कायिसिद बिसिनीरन्नो, अन्नवन्नो यथाशक्ति विनयशीलनागि नीडुववनु फलवन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -176,6 +211,11 @@ A sinful act, however, that is committed knowingly, produces much sorrow.
 Hence, one should never commit sinful acts which have for their fruit only sorrow. The man of intelligence would never do an act that is sinful in character even if it leads to the greatest advantage, just as a person that is pure would never touch a Chandala. How miserable is the fruit I see of sinful acts!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+फल-पत्र-मूलगळिंद मुनिगळन्नु अर्चिसुत्तिद्द महात्म रंतिदेवनु लोकवु बयसुव सिद्धियन्नु पडॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रन्तिदेवेन लोकेष्टा सिद्धिः प्राप्ता महात्मना।  
@@ -201,6 +241,11 @@ Hence, one should never commit sinful acts which have for their fruit only sorro
 Through sin the very vision of the sinner becomes perverse, and he confounds his body and its unstable accompaniments with the Soul. That foolish man who does not succeed in betaking himself to Renunciation in this world becomes afflicted with great grief when he departs to the next world. An uncoloured cloth, when dirty, can be cleaned, but not a piece of cloth that is dyed with black; even so, O king, listen to me with care, is it the case with sin. That man who, having knowingly committed sin, acts righteously for expiating that sin, has to enjoy and endure the fruits of his good and bad acts separately. The utterers of Brahma maintain, under the authority of what has been laid down in the Vedas, that all acts of injury committed in ignorance are cancelled by acts of righteousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपति शैब्यनू कूड अदे फल-पत्रगळिंद माठरनन्नु तृप्तिगॊळिसिदनु. अदरिंदागि परम स्थानवन्नु पडॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैरेव फलपत्रैश्च स माठरमतोषयत्।  
@@ -221,6 +266,11 @@ Through sin the very vision of the sinner becomes perverse, and he confounds his
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मर्त्यनु देवतॆगळ, अतिथिगळ, कुटुंबद जनर, पितृगळ मत्तु तन्नदे आद ऋणगळन्नु हॊत्तु हुट्टुत्तानॆ. आदुदरिंद मनुष्यनु आ ऋणगळन्नु तीरिसिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवतातिथिभृत्येभ्यः पितृभ्यश्चात्मनस्तथा ।  
@@ -240,6 +290,11 @@ Through sin the very vision of the sinner becomes perverse, and he confounds his
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वाध्यायदिंद महर्षिगळ, यज्ञकर्मगळिंद देवतॆगळ, श्राद्ध-दानगळिंद पितृगळ मत्तु स्वागत-सत्कार-सेवॆगळिंद मनुष्यर ऋणवन्नु परिहरिसिकॊळ्ळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +319,13 @@ Through sin the very vision of the sinner becomes perverse, and he confounds his
 <details><summary>Ganguli</summary>
 
 A sin, however, that is committed consciously is never cancelled by righteousness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆये वेदशास्त्रद पठण-मननगळिंद, यज्ञशेषवन्नु भुंजिसुवुदरिंद मत्तु आत्म रक्षणॆयिंद आत्मऋणदिंद मुक्तनागुत्तानॆ. यथावत्तागि कुटुंबद जनर भरण-पोषणॆगळन्नु[^bmr_12_281_281_1] माडि भृत्यऋणदिंद मुक्तनागबेकु.
+
+[^bmr_12_281_281_1]: कुटुंबद जनर जातकर्मादि कार्यगळु ऎंदू अनुवादिसिद्दारॆ (दामोदर् सात्वालेकर्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -293,6 +355,11 @@ Thus say the regenerate utterers of Brahma who are conversant with the scripture
 As regards myself, my view is that whatever acts are done, be they righteous or sinful, be they done knowingly or otherwise, remain (and are never destroyed unless their fruits are enjoyed or endured).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनगळिंद विवर्जितरागिद्दरू प्रयत्नदिंदले संसिद्धरागिद्दारॆ. मुनिगळु चॆन्नागि अग्निहोत्रवन्नु माडिकॊंडे सिद्धियन्नु पडॆदुकॊंडिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रयत्नेन च संसिद्धा धनैरपि विवर्जिताः।  
@@ -319,6 +386,11 @@ As regards myself, my view is that whatever acts are done, be they righteous or 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऋचीकन मग महाभाग शुनश्शेफनु यज्ञभागिगळागिद्द देवतॆगळन्नु ऋक्कुगळिंद स्तुतिसिये विश्वामित्रन पुत्रत्ववन्नु पडॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वामित्रस्य पुत्रत्वमृचीकतनयोऽगमत् ।  
@@ -342,6 +414,11 @@ As regards myself, my view is that whatever acts are done, be they righteous or 
 <details><summary>Ganguli</summary>
 
 Whatever acts are done by the mind with full deliberation, produce, according to their grossness or subtility, fruits that are gross or subtile. Those acts, however, O thou of righteous soul, which are fraught with great injury, if done in ignorance, do without fail produce consequences and even consequences that lead to hell, with this difference that those consequences are disproportionate in point of gravity to the acts that produce them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवदेवन प्रसाददिंद उशनसनु शुक्रत्ववन्नु पडॆदुकॊंडनु. देवियन्नु स्तुतिसि अवनु गगनदल्लि तेजोयुक्तनागि मोदिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -373,6 +450,13 @@ Whatever acts are done by the mind with full deliberation, produce, according to
 As to those acts (of a doubtful or unrighteous nature) that may be done by the deities or ascetics of reputation, a righteous man should never do their like or, informed of them, should never censure them. That man who, reflecting with his mind, O king, and ascertaining his own ability, accomplishes righteous acts, certainly obtains what is for his benefit. Water poured into an unbaked vessel gradually becomes less and finally escapes altogether.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+असित-देवल, नारद-पर्वतरु, कक्षीवान्, जामदग्नि राम, तांड्य, अंशुमान्, वसिष्ठ, जमदग्नि, विश्वामित्र, अत्रि, भरद्वाज, हरिश्मश्रु, कुंडधार, श्रुतश्रव – ई महर्षिगळु समाहितरागि विष्णुवन्नु ऋक्कुगळिंद स्तुतिसि आ धीमतन प्रसाददिंद तपस्सिन मूलक सिद्धियन्नु पडॆदरु. [^bmr_12_281_281_2]
+
+[^bmr_12_281_281_2]: रामस्तांड्यस्थथात्मवान्।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असितो देवलश्चैव तथा नारदपर्वतौ।  
@@ -402,6 +486,11 @@ As to those acts (of a doubtful or unrighteous nature) that may be done by the d
 If kept, however, in a baked vessel, it remains without its quantity being diminished.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विष्णुवन्नु स्तुतिसि अनर्हरू अर्हतॆयन्नु पडॆदुकॊंडिद्दारॆ. जुगुप्सित कर्मवन्नु माडि वृद्धियन्नु बयसबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनर्हाश्चार्हतां प्राप्ताः सन्तः स्तुत्वा तमेव ह।  
@@ -427,6 +516,11 @@ If kept, however, in a baked vessel, it remains without its quantity being dimin
 After the same manner, acts done without reflection with the aid of the understanding do not become beneficial; while acts done with judgment remain with undiminished excellence and yield happiness as their result.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मदिंद संग्रहिसिद धनवे सत्यवादुदु. अधर्मदिंद पडॆद धनक्कॆ धिक्कारविरलि. ई लोकदल्लि धर्मवे शाश्वतवु. धनाकांक्षॆयिंद अदन्नु बिडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येऽर्था धर्मेण ते सत्या येऽधर्मेण धिगस्तु तान्।  
@@ -446,6 +540,11 @@ After the same manner, acts done without reflection with the aid of the understa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! प्रभो! अग्निकार्यगळन्नु माडुववने धर्मात्मनु. अवने पुण्यकर्मिगळल्लि उत्तमनु. सर्व वेदगळू दक्षिणाग्नि, गार्हपत्याग्नि मत्तु आहवनीय अग्नि – ई मूरु अग्निगळल्लि वासिसुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -472,6 +571,11 @@ After the same manner, acts done without reflection with the aid of the understa
 If into a vessel containing water other water be poured, the water that was originally there increases in quantity; even so all acts done with judgment, be they equitable or otherwise, only add to one's stock of righteousness. A king should subjugate his foes and all who seek to assert their superiority, and he should properly rule and protect his subjects. One should ignite one's sacred fires and pour libations on them in diverse sacrifices, and retiring in the woods into either one's middle or old age, should live there (practising the duties of the two last modes of life).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रियॆगळु नष्टवागद विप्रनु अग्निहोत्रिये आगुत्तानॆ. क्रियावंतनु अग्निहोत्रवन्नु माडदिद्दरू श्रेयस्सन्नु पडॆयुत्तानॆ. आदरॆ अग्निहोत्रियागिद्दरू निष्क्रियनादवनिगॆ श्रेयस्सुंटागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चाप्यग्न्याहितो विप्रः क्रिया यस्य न हीयते।  
@@ -491,6 +595,11 @@ If into a vessel containing water other water be poured, the water that was orig
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरशार्दूल! अग्नि, आत्म, तायि, जन्मदात तंदॆ मत्तु गुरुवन्नु यथायोग्यवागि सत्करिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -519,6 +628,11 @@ If into a vessel containing water other water be poured, the water that was orig
 Endued with self-restraint, and possessed of righteous behaviour, one should look upon all creatures as on one's own self. One should again reverence one's superiors. By the practice of truth and of good conduct, O king, one is sure to obtain happiness.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मानवन्नु तॊरॆदु वृद्धर सेवॆमाडुव, प्रीतियोगदिंद काणुव कामरहित विद्वांस, आलस्यरहित, धर्मयुक्त, हिंसहीन आर्यनन्नु ई लोकदल्लि सत्पुरुषरू पूजिसुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मानं त्यक्त्वा यो नरो वृद्धसेवी  
@@ -530,6 +644,11 @@ Endued with self-restraint, and possessed of righteous behaviour, one should loo
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो अभिमानका त्याग करके वृद्ध पुरुषोंकी सेवा करता, विद्वान् एवं काम-भोगमें अनासक्त होकर सबको प्रेमभावसे देखता, मनमें चतुराई न रखकर धर्ममें संलग्न रहता और दूसरोंका दमन या हिंसा नहीं करता है, वह मनुष्य इस लोकमें श्रेष्ठ है तथा सत्पुरुष भी उसका आदर करते हैं॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि पराशरगीता ऎन्नुव इन्नूराऎंभत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

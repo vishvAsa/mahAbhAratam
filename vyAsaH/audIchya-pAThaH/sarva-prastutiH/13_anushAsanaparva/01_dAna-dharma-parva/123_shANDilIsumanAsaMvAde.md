@@ -14,6 +14,11 @@ title_full = "123 शाण्डिली और सुमनाका सं�
 
 शाण्डिली और सुमनाका संवाद—पतिव्रता स्त्रियोंके कर्तव्यका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पतिव्रतास्त्रीयर कर्तव्यद वर्णनॆ (1-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "123 शाण्डिली और सुमनाका सं�
 "Yudhishthira said, 'O thou that art conversant with all duties, I desire to hear, in detail, what the excellent behaviour is of good and chaste women. Do thou, O grandsire, discourse to me on this.'
 
 "Bhishma said, 'Once on a time, in the celestial regions, a lady named Sumana of Kekaya's race addressing Sandili possessed of great energy and conversant with the truth relating to everything and endued with omniscience, said, 'By what conduct, O auspicious lady, by what course of acts, hast thou succeeded in attaining to heaven, purged of every sin?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “सर्वधर्मभृतरल्लि श्रेष्ठ! पितामह! सत्स्त्रीयर समुदाचारवन्नु केळबयसुत्तेनॆ. अदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _युधिष्ठिरने पूछा—_ सम्पूर्ण ध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “देवलोकदल्लि सर्वज्ञॆ सर्वधर्मज्ञॆ मनस्विनी शांडिलियन्नु सुमना ऎंब हॆसरिन कैकेयियु प्रश्निसिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वज्ञां सर्वतत्त्वज्ञां देवलोके मनस्विनीम्।  
@@ -91,6 +106,11 @@ _भीष्मजीने कहा—_ राजन्! देवलोक�
 Thou blazest forth with thy own energy like a flame of fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कल्याणी! नीनु याव वर्तनॆयिंद अथवा सदाचारद प्रभावदिंद सर्वपापगळन्नू तॊळॆदुकॊंडु देवलोकक्कॆ आगमिसिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केन वृत्तेन कल्याणि समाचारेण केन वा।  
@@ -110,6 +130,12 @@ Thou blazest forth with thy own energy like a flame of fire.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दिवक्कॆ आगमिसिरुव नीनु अग्निय ज्वालॆयंतॆ निन्न
+तेजस्सिनिंद प्रज्वलिसुत्तिद्दीयॆ. ताराधिप चंद्रन मगळो ऎंब प्रभॆयन्नु हॊंदिरुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +160,11 @@ Thou blazest forth with thy own energy like a flame of fire.
 <details><summary>Ganguli</summary>
 
 Thou seemest to be a daughter of the Lord of stars, come to heaven in thy own effulgence. Thou wearest vestments of pure white, and art quite cheerful and at thy ease. Seated on that celestial chariot, thou shinest, O auspicious dame, with energy multiplied a thousandfold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुभे! निर्मल वस्त्रगळन्नु धरिसि, आयासविल्लदवळागि, विमानस्थळागि नीनु निन्न मॊदलिन तेजस्सिगिंतलू साविरपट्टु मिगिलागि प्रकाशिसुत्तिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -161,6 +192,11 @@ Thou seemest to be a daughter of the Lord of stars, come to heaven in thy own ef
 Thou hast not, I ween, attained to this region of happiness by inconsiderable penances and gifts and vows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु अल्प तपस्सिनिंद, दानदिंद अथवा नियमदिंद ई लोकवन्नु पडॆदिरलिक्किल्ल. नीनु देवलोकक्कॆ हेगॆ बंदॆयॆंदु यथावत्तागि हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वमल्पेन तपसा दानेन नियमेन वा।  
@@ -186,6 +222,11 @@ Thou hast not, I ween, attained to this region of happiness by inconsiderable pe
 Do thou tell me the truth'. Thus questioned sweetly by Sumana, Sandili of sweet smiles, addressing her fair interrogatrix, thus answered her out of the hearing of others, I did not wear yellow robes; nor barks of trees.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुमनॆयु हीगॆ केळलु चारुहासिनी शांडिलियु मधुरवाद मत्तु विनययुक्तवाद ई मातन्नु सुमनॆगॆ हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति पृष्टा सुमनया मधुरं चारुहासिनी।  
@@ -205,6 +246,11 @@ Do thou tell me the truth'. Thus questioned sweetly by Sumana, Sandili of sweet 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नानु काषायवस्त्रगळन्नु उट्टुकॊंडागली, वल्कलगळन्नु धरिसियागली, मुंडन माडिकॊंडागली, संन्यासियागि आगली स्वर्गक्कॆ बंदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +277,11 @@ Do thou tell me the truth'. Thus questioned sweetly by Sumana, Sandili of sweet 
 I did not shave my head; nor did I keep matted locks on my head. It is not in consequence of these acts that I have attained to the status of a celestial. I never, in heedlessness, addressed any disagreeable or evil speech to my husband.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु यावागलू अप्रमत्तळागिद्दु पतियॊंदिगॆ ऒम्मॆयू अहितवाक्यगळन्नागली कठोरमातन्नागली आडलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहितानि च वाक्यानि सर्वाणि परुषाणि च।  
@@ -250,6 +301,11 @@ I did not shave my head; nor did I keep matted locks on my head. It is not in co
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सदा अप्रमत्तळागिद्दु अत्तॆ-मावंदिर अज्ञानुसारवागि नडॆदुकॊळ्ळुत्ता देवतॆगळु, पितृगळु मत्तु ब्राह्मणर पूजॆयल्लि तॊडगिद्दॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +332,11 @@ I did not shave my head; nor did I keep matted locks on my head. It is not in co
 I was always devoted to the worship of the deities, the Pitris, and the Brahmanas. Always heedful I waited upon and served my mother-in-law and father-in-law. Even this was my resolution that I should never behave with deceit. I never used to stay at the door of our house nor did I speak long with anybody.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चाडिय मातुगळन्नु केळि अदरंतॆ नडॆयुत्तिरलिल्ल. बेरॆयवर कुरितु चाडिहेळुवुदन्नू बयसुत्तिरलिल्ल. दुष्टर मनॆय बागिलल्लू निंतवळल्ल. बहळ हॊत्तिनवरॆगॆ बेरॆयवरॊडनॆ मातनाडिदवळल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पैशुन्ये न प्रवर्तामि न ममैतन्मनोगतम्।  
@@ -295,6 +356,11 @@ I was always devoted to the worship of the deities, the Pitris, and the Brahmana
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+एकांतदल्लि अथवा बहिरंगवागि यारॊडनॆयू अश्लीलवागि परिहास्य माडुत्तिरलिल्ल. यारिगू यावुदे रीतिय अहितकार्यगळन्नू माडुत्तिरलिल्ल. रहस्यवागि अथवा बहिरंगवागि नानु इवुगळन्नु माडुत्तिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -321,6 +387,11 @@ I was always devoted to the worship of the deities, the Pitris, and the Brahmana
 I never did any evil act; I never laughed aloud; I never did any injury. I never disclosed any secret. Even thus did I bear myself always. When my husband, having left home upon any business, used to come back, I always served him by giving him a seat, and worshipped him with reverence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कार्यार्थवागि हॊरगॆ होगिद्द पतियु मनॆगॆ बंदॊडनॆये मेलॆद्दु अवनिगॆ आसनवन्नित्तु एकाग्रचित्तळागि अवनन्नु सत्करिसुत्तिद्दॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्यार्थे निर्गतं चापि भर्तारं गृहमागतम्।  
@@ -340,6 +411,11 @@ I never did any evil act; I never laughed aloud; I never did any injury. I never
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु याव भक्ष्य अथवा लेहवन्नु तिन्नलु बयसुत्तिरलिल्लवो मत्तु तिन्नलु योग्यवल्ल ऎंदु तिळिदिद्दनो अवॆल्लवन्नू नानु त्यजिसिद्दॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -364,6 +440,11 @@ I never did any evil act; I never laughed aloud; I never did any injury. I never
 <details><summary>Ganguli</summary>
 
 I never ate food of any kind which was unknown to my husband and at which my husband was not pleased.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुटुंबक्कागि यावुदादरू कार्यवन्नु माडबेकादाग बॆळिग्गॆ ऎद्दु अवॆल्लवन्नु माडुत्तिद्दॆ मत्तु माडिसुत्तिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -421,6 +502,11 @@ Rising at early dawn I did and caused to be done whatever was brought about and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न पतियु यावुदादरू कार्यद सलुवागि प्रवासदल्लिद्दरॆ नानु नियमदिंदिरुत्ता पतिय प्रवासवु सुखमयवागलॆंदे आशिसि अनेक मंगळ कार्यगळन्नु माडुत्तिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रवासं यदि मे याति भर्ता कार्येण केनचित्।  
@@ -451,6 +537,11 @@ Rising at early dawn I did and caused to be done whatever was brought about and 
 Verily, during the absence of my husband I never use collyrium, or ornaments; I never wash myself properly or use garlands and unguents, or deck my feet with lac-dye, or person with ornaments. When my husband sleeps in peace I never awake him even if important business required his attention.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पतियु प्रवासदल्लिद्दाग नानु कण्णुगळिगॆ काडिगॆयन्नु हच्चुत्तिरलिल्ल. तिलकवन्निडुत्तिरलिल्ल. स्नान, माल्यानुलेपनगळन्नु माडिकॊळ्ळुत्तिरलिल्ल. अलंकारवन्नू माडिकॊळ्ळलु बयसुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अञ्जनं रोचनां चैव स्नानं माल्यानुलेपनम्।  
@@ -470,6 +561,11 @@ Verily, during the absence of my husband I never use collyrium, or ornaments; I 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुखसुप्तनागिद्द पतियन्नु ऎंदू नानु ऎब्बिसुत्तिरलिल्ल. यावुदे कॆलसवागबेकागिद्दरू अवनन्नु ऎच्चरगॊळिसुत्तिरलिल्ल. अदरिंद नानु तृप्तळागिद्दॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -496,6 +592,11 @@ Verily, during the absence of my husband I never use collyrium, or ornaments; I 
 I was happy to sit by him lying asleep.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंटुबद विषयदल्लियू नानु सर्वदा पतिगॆ कष्टवन्नु कॊडुत्तिरलिल्ल. गुप्तविषयगळन्नु गोप्यवागिये इडुत्तिद्दॆ. गुडिसि-सारिसि मनॆयन्नु सदा स्वच्छवागिडुत्तिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नायासयामि भर्तारं कुटुम्बार्थेऽपि सर्वदा।  
@@ -519,6 +620,11 @@ I was happy to sit by him lying asleep.
 <details><summary>Ganguli</summary>
 
 I never urged my husband to exert more energetically for earning wealth to support his family and relatives. I always kept secrets without disclosing them to others. I used to keep always our premises clean. That woman who with concentrated attention, adheres to this path of duty, becomes the recipient of considerable honours in heaven like a second Arundhati.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+समाहितळागि ई पथदल्लिद्दु धर्मवन्नु पालिसुववळु नारियरल्लि अरुंधतियंतॆ स्वर्गलोकदल्लि मॆरॆयुत्ताळॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -551,6 +657,11 @@ I never urged my husband to exert more energetically for earning wealth to suppo
 ''Bhishma continued, 'The illustrious and highly blessed Sandili, of righteous conduct, having said these words unto Sumana on the subject of woman's duties towards her husband, disappeared there and then.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “सुमनॆगॆ हीगॆ पतिधर्मवन्नु हेळि आ देवी महाभागॆ तपस्विनी शांडिलियु अदृश्यळादळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदाख्याय सा देवी सुमनायै तपस्विनी।  
@@ -576,6 +687,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 That man, O son of Pandu, who reads this narrative at every full moon and new moon, succeeds in attaining to heaven and enjoying great felicity in the woods of Nandana."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! पर्व-पर्वगळल्लि ई आख्यानवन्नु पठिसुववनु देवलोकवन्नु पडॆदु नंदनवनदल्लि सुखियागि वासिसुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्चेदं पाण्डवाख्यानं पठेत् पर्वणि पर्वणि।  
@@ -585,6 +701,11 @@ That man, O son of Pandu, who reads this narrative at every full moon and new mo
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पाण्डुनन्दन! जो प्रत्येक पर्वके दिन इस आख्यानका पाठ करता है, वह देवलोकमें पहुँचकर नन्दनवनमें सुखपूर्वक निवास करता है॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि शांडिलीसुमनासंवाद ऎन्नुव नूराइप्पत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

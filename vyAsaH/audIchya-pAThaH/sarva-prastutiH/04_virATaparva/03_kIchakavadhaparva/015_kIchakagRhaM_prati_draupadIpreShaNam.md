@@ -14,6 +14,11 @@ title_full = "015 रानी सुदेष्णाका द्रौपद
 
 रानी सुदेष्णाका द्रौपदीको कीचकके घर भेजना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रौपदियु होगुवुदिल्लवॆंदु हेळिदरू ऒत्तायिसि सुदेष्णॆयु अवळन्नु पानीयवन्नु तरलु अवळिगे सिद्धनागि कादु कुळितिद्द कीचकनल्लिगॆ कळुहिसुवुदु (1-17). दैवद शरणु हॊक्कु सूर्यनन्नु प्रार्थिसिद द्रौपदिगॆ अवनु अवळ रक्षणॆगॆंदु अगोचर राक्षसनोर्वनन्नु नेमिसुवुदु (18-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "015 रानी सुदेष्णाका द्रौपद
 "Vaisampayana said, 'Rejected thus by the princess, Kichaka, afflicted with maddening lust and forgetting all sense of propriety, addressed Sudeshna saying, 'Do thou, Kekaya's daughter, so act that thy Sairindhri may come into my arms. Do thou, O Sudeshna, adopt the means by which the damsel of the gait of an elephant may accept me; I am dying of absorbing desire.'
 
 "Vaisampayana continued, 'Hearing his profuse lamentations, that gentle lady, the intelligent queen of Virata, was touched with pity. And having taken counsel with her own self and reflected on Kichaka's purpose and on the anxiety of Krishna, Sudeshna addressed the Suta's son in these words, 'Do thou, on the occasion of some festival, procure viands and wines for me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजपुत्रि द्रौपदियिंद ई रीतिय उत्तरवन्नु पडॆद कीचकनु मितियिल्लद घोर कामदिंद तुंबिदवनागि सुदेष्णॆगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -60,6 +70,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli (vv. 2–10)</summary>
 
 I shall then send my Sairindhri to thee on the pretence of bringing wine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कैकेयी! सुदेष्णे! नन्न प्राणवु होगबारदु ऎन्नुवुदादरॆ नानु सैरंध्रियन्नु सेरुवंतॆ माडु. अवळु नन्नन्नु बयसुवंतॆ माडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -92,6 +107,11 @@ I shall then send my Sairindhri to thee on the pretence of bringing wine.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन आ अतियाद रगळॆय मातुगळन्नु केळि, मनस्विनी विराटमहिषि देवियु अवन मेलॆ कृपॆदोरिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -538,6 +558,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And he soon procured wines well-filtered and worthy of a king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न हितवन्नू, अवन उद्देशवन्नू मत्तु कृष्णॆय उद्वेगवन्नू आलोचिसि सुदेष्णॆयु सूतनिगॆ हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वमन्त्रमभिसंधाय तस्यार्थमनुचिन्त्य च ।  
@@ -574,6 +599,11 @@ And he soon procured wines well-filtered and worthy of a king.
 And employing skilled cooks, he prepared many and various kinds of choice viands and delicious drinks and many and various kinds of meat of different degrees of excellence. And when all this had been done, that gentle lady Sudeshna, as previously counselled by Kichaka, desired her Sairindhri to repair to Kichaka's abode, saying, 'Get up, O Sairindhri and repair to Kichaka's abode to bring wine, for, O beauteous lady, I am afflicted with thirst.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“हब्बद दिनदंदु नीनु मद्यवन्नू ऊटवन्नू सिद्धगॊळिसु. आग मद्यवन्नु तरलु अवळन्नु निन्न बळि कळुहिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्वणि त्वं समुद्दिश्य सुरामन्नं च कारय।  
@@ -598,6 +628,11 @@ And employing skilled cooks, he prepared many and various kinds of choice viands
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिगॆ कळुहलागुव अवळन्नु एकांतदल्लि याव अडतडॆयू इल्लदे मनबंदंतॆ प्रलोभनॆगॊळिसु. सांत्वनगॊंडु अवळु निनगॆ ऒलियबहुदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -635,6 +670,13 @@ And employing skilled cooks, he prepared many and various kinds of choice viands
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अक्कन मातिनंतॆ कीचकनादरो मनॆगॆ तॆरळि राजयोग्यवाद चॆन्नागि सोसिद मद्यवन्नु तरिसिदनु.
+
+आडुकुरिगळ मत्तु बगॆबगॆय प्राणिगळ मांसद अडुगॆयन्नु अन्नपानगळन्नु तज्ञरिंद चॆन्नागि अडुगॆमाडिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -830,6 +872,11 @@ For, surely, Kichaka will insult me.'
 Sudeshna said, 'Sent by me, from my abode, surely he will not harm thee.' And having said this, she handed over a golden vessel furnished with a cover. And filled with apprehension, and weeping, Draupadi mentally prayed for the protection of the gods, and set out for Kichaka's abode for fetching wine. And she said, 'As I do not know another person save my husbands, by virtue of that Truth let Kichaka not be able to overpower me although I may approach his presence.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदाद नंतर कीचकनु केळिकॊंडिद्दंतॆ देवि सुदेष्णॆयु सैरंध्रियन्नु कीचकन मनॆगॆ कळुहिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुदेष्णा प्रेषयामास सैरन्ध्रीं कीचकालयम् ॥ ९ ॥
@@ -865,6 +912,11 @@ Sudeshna said, 'Sent by me, from my abode, surely he will not harm thee.' And ha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुदेष्णॆयु हेळिदळु: “एळु सैरंध्रि! कीचकन मनॆगॆ होगु. कल्याणि! पानीयवन्नु तॆगॆदुकॊंडु बा. बायारिकॆयु नन्नन्नु काडुत्तिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तिष्ठ गच्छ सैरन्ध्रि कीचकस्य निवेशनम्।  
@@ -895,6 +947,11 @@ _सुदेष्णा बोली—_ सैरन्ध्री! उठ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “राजपुत्रि! नानु अवन मनॆगॆ होगलारॆ. राणि! अवनु ऎंतह निर्लज्जनॆंदु निनगे गॊत्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न गच्छेयमहं तस्य राजपुत्रि निवेशनम्।  
@@ -922,6 +979,11 @@ _सैरन्ध्रीने कहा—_ राजकुमारी! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भामिनी! अनवद्यांगि! निन्न मनॆयल्लि कामचारणियू पतिगळिगॆ व्यभिचारिणियू आगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चाहमनवद्याङ्गि तव वेश्मनि भामिनि।  
@@ -941,6 +1003,11 @@ _सैरन्ध्रीने कहा—_ राजकुमारी! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवि! भामिनि! हिंदॆ नानु निन्न मनॆयन्नु प्रवेशिसुवाग माडिकॊंड ऒप्पंदवु निनगॆ तिळिदे इदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -962,6 +1029,11 @@ _सैरन्ध्रीने कहा—_ राजकुमारी! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुंदर कूदलिनवळे! मूढ कीचकनादरो मदनदर्पित. अवनु नन्नन्नु अपमानगॊळिसुत्तानॆ. शोभने! नानु अल्लिगॆ होगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीचकस्तु सुकेशान्ते मूढो मदनदर्पितः।  
@@ -981,6 +1053,11 @@ _सैरन्ध्रीने कहा—_ राजकुमारी! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजपुत्रि! निनगॆ बहळ मंदि दासियरिद्दारॆ. बेरॆ यारन्नादरू कळुहिसु. निनगॆ ऒळितागलि! अवनु नन्नन्नु अपमानगॊळिसुत्तानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1006,6 +1083,11 @@ _सैरन्ध्रीने कहा—_ राजकुमारी! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुदेष्णॆयु हेळिदळु: “इल्लिंद नानु कळुहिसुत्तिरुव निन्नन्नु अवनु हिंसिसुवुदे इल्ल.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1045,6 +1127,11 @@ _सुदेष्णा बोली—_ शुभे! मैंने तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु हेळि अवळिगॆ मुच्चळवुळ्ळ चिन्नद पानपात्रॆयन्नु कॊट्टळु. शंकितळाद अवळु अळुत्ता दैवद शरणु हॊक्कु मद्यवन्नु तरुवुदक्कागि कीचकन मनॆगॆ हॊरटळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा शङ्कमाना रुदती दैवं शरणमीयुषी।  
@@ -1069,6 +1156,11 @@ _सुदेष्णा बोली—_ शुभे! मैंने तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “पांडवरन्नु हॊरतु इतर यारन्नू नानु अरितवळल्ल ऎन्नुवुदु सत्यवागिद्दरॆ अल्लिगॆ होगुव नन्नन्नु कीचकनु वशपडॆसिकॊळ्ळदिरलि.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1102,6 +1194,13 @@ _सैरन्ध्रीने कहा—_ भगवन्! यदि म�
 "Vaisampayana continued, 'And that helpless damsel then adored Surya for a moment. And Surya, having considered all that she urged, commanded a Rakshasa to protect her invisibly. And from that time the Rakshasa began to attend upon that blameless lady under any circumstances. And beholding Krishna in his presence like a frightened doe, the Suta rose up from his seat, and felt the joy that is felt by a person wishing to cross to the other shore, when he obtains a boat.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग आ अबलॆयु ऒंदुक्षण सूर्यनन्नु ध्यानिसिदळु. तक्षणवे सूर्यनु आ तनुमध्यळ कुरितु ऎल्लवन्नू तिळिदुकॊंडनु.
+
+आग अवनु अवळन्नु अगोचरवागि रक्षिसुवंतॆ ऒब्ब राक्षसनिगॆ आज्ञापिसिदनु. आ दोषरहितॆयन्नु अवनु ऎल्ल संदर्भगळल्लि ऎडॆबिडदॆ नोडिकॊळ्ळुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपातिष्ठत सा सूर्यं मुहूर्तमबला ततः।  
@@ -1124,6 +1223,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हॆदरिद हरिणियंतॆ समीपक्कॆ बंद कृष्णॆयन्नु कंड आ सूतनु समुद्रद दडवन्नु सेरबयसुववनिगॆ नावॆ सिक्कि संतोषगॊळ्ळुवंतॆ मेलॆद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां मृगीमिव संत्रस्तां दृष्ट्‌वा कृष्णां समीपगाम्।  
@@ -1133,6 +1237,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 डरी हुई हरिणीकी भाँति भयभीत द्रौपदीको समीप आयी देख सूत कीचक आनन्दमें भरकर खड़ा हो गया; मानो नदीके पार जानेवाला पथिक नौका पाकर प्रसन्न हो गया हो॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराटपर्वदल्लि कीचकवधपर्वदल्लि द्रौपदीसुराहरणदल्लि हदिनाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

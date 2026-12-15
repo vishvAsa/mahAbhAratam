@@ -34,6 +34,11 @@ title_full = "305 क्षर-अक्षर एवं प्रकृति-�
 "'Vasishtha said, 'It is thus, in consequence of his Ignorance and his association with others that are invested with Ignorance, that Jiva has recourse to millions and millions of births every one of which has dissolution in the end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+करालजनकनु हेळिदनु: “भगवन्! अक्षर मत्तु क्षर इवरिब्बर ई संबंधवन्नु स्त्री मत्तु पुरुषर संबंधदंतॆयू हेळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षरक्षरयोरेष द्वयोः सम्बन्ध इष्यते।  
@@ -57,6 +62,11 @@ _राजा जनकने कहा—_ भगवन्! क्षर और
 <details><summary>Ganguli (vv. 2–3)</summary>
 
 In consequence of his transformation into Chit invested with Ignorance, Jiva betakes himself to millions of abodes one of which is liable to end in destruction, among intermediate beings and men and the deities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लि पुरुषनिल्लदे स्त्रीयु गर्भधारण माडलारळु मत्तु स्त्रीयिल्लदे पुरुषनू कूड यावुदे शरीरवन्नु उत्पत्तिमाडलारनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -85,6 +95,11 @@ In consequence of his transformation into Chit invested with Ignorance, Jiva bet
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अन्योन्य संबंधदिंदले अन्योन्यर गुणगळन्नु आश्रयिसि यावुदे शरीरवु निर्माणवागुत्तदॆ. प्रायशः ऎल्ल योनिगळल्लियू इदे परिस्थितियिरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यस्याभिसम्बन्धादन्योन्यगुणसंश्रयात् ।  
@@ -112,6 +127,11 @@ In consequence of his transformation into Chit invested with Ignorance, Jiva bet
 <details><summary>Ganguli</summary>
 
 In consequence of Ignorance, Jiva, like Chandramas, has to wax and wane thousands and thousands of times.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयु ऋतुमतियादाग पुरुषनॊंदिगॆ अवळ रति संबंधवादरॆ इब्बर गुणगळ मिश्रणदिंद शरीरद उत्पत्तियागुत्तदॆ. शरीरदल्लि पुरुषन मत्तु तायिय इब्बर गुणगळू काणिसुत्तवॆ. इदन्नु निदर्शनदिंद हेळुत्तिद्देनॆ. अस्ति, स्नायुगळु मत्तु मज्जॆ इवु तंदॆयिंद प्राप्तवागुत्तवॆ मत्तु चर्म, मांस मत्तु रक्त इवु तायियिंद प्राप्तवागुत्तवॆ ऎंदु ननगन्निसुत्तदॆ मत्तु इदर कुरितु केळिद्देनॆ कूड. द्विजश्रेष्ठ! इदन्नु नानु वेद शास्त्रगळल्लियू ओदिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -153,6 +173,11 @@ In consequence of Ignorance, Jiva, like Chandramas, has to wax and wane thousand
 This is truly the nature of Jiva when invested with ignorance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदगळल्लि कॊट्टिरुव प्रमाणगळु मत्तु शास्त्रगळल्लि हेळिरुव प्रमाणगळन्नु केळबहुदु मत्तु ओदबहुदु. एकॆंदरॆ वेद मत्तु शास्त्र इवॆरडू सनातन प्रमाणगळागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रमाणं यत् स्ववेदोक्तं शास्त्रोक्तं यच्च पठ्यते।  
@@ -173,6 +198,13 @@ This is truly the nature of Jiva when invested with ignorance.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नानु प्रकृति मत्तु पुरुषर नडुवॆ नित्य संबंधवन्नु काणुत्तेनॆ. भगवन्! आदुदरिंद पुरुषनिगॆ मोक्षधर्मद सिद्धियु असंभववॆनिसुत्तदॆ. [^bmr_12_293_293_4]
+
+[^bmr_12_293_293_4]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ:  अन्योन्यगुणसंरोढादन्योन्यगुणसंश्रयात्।   (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -202,6 +234,11 @@ This is truly the nature of Jiva when invested with ignorance.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा पुरुषनिगॆ मोक्ष साक्षात्कारवाद यावुदादरू दृष्टांतविद्दरॆ अदनु ननगॆ हेळबेकु मत्तु ननगॆ सरियागि तिळिसबेकु. एकॆंदरॆ निनगॆ ऎल्लवू प्रत्यक्षवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,6 +272,11 @@ This is truly the nature of Jiva when invested with ignorance.
 Know that Chandramas has in reality full sixteen portions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ननगू कूड मोक्षद अभिलाषॆयिदॆ. आ निर्विकार, अजर, अमर, नित्य मत्तु इंद्रियातीत, अनीश्वर परम पदवन्नु पडॆय बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मोक्षकामा वयं चापि काङ्क्षामो यदनामयम्।  
@@ -259,6 +301,11 @@ Know that Chandramas has in reality full sixteen portions.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठनु हेळिदनु: “वेद-शास्त्रगळ दृष्टांतवन्नु आधरिसि नीनु हेळिदुदु सरियागिये इदॆ. नीनु हेगॆ हेळिद्दीयो अदु हागॆये इदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +332,11 @@ _वसिष्ठजीने कहा—_ राजन्! तुमने �
 Only fifteen of these are subject to increase and decrease.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरेश्वर! वेद-शास्त्रगळल्लि हेळिरुव ऎल्लवू निनगॆ बायिपाठविदॆ ऎन्नुवुदरल्लि संदेहविल्ल. आदरॆ ग्रंथद यथार्थ तत्त्वद सरियाद ज्ञानवु निनगिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धार्यते हि त्वया ग्रन्थ उभयोर्वेदशास्त्रयोः।  
@@ -305,6 +357,11 @@ Only fifteen of these are subject to increase and decrease.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शास्त्रग्रंथगळन्नु बायिपाठमाडुवुदरल्लि तत्परनागिरुववनिगॆ अदर यथार्थ तत्त्वगळु अर्थवागदे इद्दरॆ हागॆ बायिपाठ माडुवुदु व्यर्थवे सरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो हि वेदे च शास्त्रे च ग्रन्थधारणतत्परः।  
@@ -324,6 +381,11 @@ Only fifteen of these are subject to increase and decrease.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ग्रंथद अर्थवन्नु तिळिदुकॊळ्ळदे केवल कंठपाठ माडिकॊळ्ळुववनु ग्रंथगळ भारवन्नु मात्र हॊरुत्तानॆ. आदरॆ ग्रंथगळ अर्थवन्नु तिळिदुकॊळ्ळुववनिगॆ ग्रंथद अध्ययनवु व्यर्थवागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +412,11 @@ Only fifteen of these are subject to increase and decrease.
 The sixteenth (i.e., that portion which remains invisible and which appears on the night of the New-moon) remains constant.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंथवनन्नु यारादरू ग्रंथद अर्थवन्नु केळिदरॆ तानु अर्थमाडिकॊंडंतॆ इन्नॊब्बरिगू हेळबल्लनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ग्रन्थस्यार्थस्य पृष्टः संस्तादृशो वक्तुमर्हति।  
@@ -370,6 +437,11 @@ The sixteenth (i.e., that portion which remains invisible and which appears on t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विद्वांसर सभॆयल्लि शास्त्रग्रंथगळ अर्थवन्नु हेळलिक्कागद मंदबुद्धियु निर्णयपूर्वकवागि ग्रंथद तात्पर्यवन्नादरू हेगॆ हेळबल्लनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न यः संसत्सु कथयेद् ग्रन्थार्थं स्थूलबुद्धिमान्।  
@@ -389,6 +461,11 @@ The sixteenth (i.e., that portion which remains invisible and which appears on t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शास्त्रज्ञानविल्लदिरुववनु ग्रंथद तात्पर्यवन्नु सरियागि निर्णयिसलु साध्यवे इल्ल. ऒंदु वेळॆ अवनु एनादरू हेळिदरॆ जनर उपहास्यक्कॆ पात्रनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -413,6 +490,11 @@ The sixteenth (i.e., that portion which remains invisible and which appears on t
 <details><summary>Ganguli</summary>
 
 After the manner of Chandramas, Jiva too has full sixteen portions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद राजेंद्र! सांख्य मत्तु योग ज्ञानी महात्मरु मोक्षद स्वरूपवन्नु हेगॆ नोडुत्तारॆ ऎन्नुवुदन्नु नानु निनगॆ यथार्थरूपदल्लि हेळुत्तेनॆ. केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -446,6 +528,11 @@ After the manner of Chandramas, Jiva too has full sixteen portions.
 Only fifteen of these, (viz., Prakriti with Chit's reflection, the ten senses of knowledge and action, and the four inner faculties) appear and disappear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+योगियु याव तत्त्वद साक्षात्कार माडिकॊळ्ळुत्तानो सांख्य विद्वांसरू कूड अदर ज्ञानवन्ने पडॆदुकॊळ्ळुत्तारॆ. सांख्य मत्तु योगगळ फलदृष्टियु ऒंदे ऎंदु तिळिदुकॊळ्ळुववने बुद्धिवंतनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदेव योगाः पश्यन्ति सांख्यैस्तदनुगम्यते।  
@@ -465,6 +552,11 @@ Only fifteen of these, (viz., Prakriti with Chit's reflection, the ten senses of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! शरीरद चर्म, मांस, रक्त, मेद, पित्त, मज्जॆ, स्नायुगळु मत्तु इंद्रिय समूहगळ कुरितु नीनु हेळिदॆयल्लवे?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -489,6 +581,11 @@ Only fifteen of these, (viz., Prakriti with Chit's reflection, the ten senses of
 <details><summary>Ganguli</summary>
 
 The sixteenth (viz., Chit in its purity) is subject to no modification.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बीजदिंद बीजवु हेगॆ उत्पन्नवागुत्तदॆयो हागॆ द्रव्यदिंद द्रव्य, इंद्रियदिंद इंद्रिय मत्तु देहदिंद देहद उत्पत्तियागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -516,6 +613,11 @@ The sixteenth (viz., Chit in its purity) is subject to no modification.
 Invested with Ignorance, Jiva repeatedly and continually takes birth in the fifteen portions named above. With the eternal and immutable portion on Jiva primal essence become united and this union takes place repeatedly. That sixteenth portion is subtile. It should be known as Soma (eternal and immutable). It is never upheld by the senses. On the other hand, the senses are upheld by it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ परमात्मनादरो इंद्रिय, बीज, द्रव्य मत्तु देहरहितनु हागू निर्गुणनु. हागिरुवाग अवनल्लि गुणवॆल्लिंद?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निरिन्द्रियस्याबीजस्य निर्द्रव्यस्याप्यदेहिनः ।  
@@ -535,6 +637,11 @@ Invested with Ignorance, Jiva repeatedly and continually takes birth in the fift
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आकाशादि गुणगळु सत्वादि गुणगळिंद हेगॆ उत्पन्नवागि अवुगळल्लिये हेगॆ लीनवागुत्तवॆयो हागॆ सत्त्व-रज-तमोगुणगळू कूड प्रकृतियिंद उत्पन्नवागुत्तवॆ मत्तु अदरल्लिये लीनवागुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -565,6 +672,11 @@ Invested with Ignorance, Jiva repeatedly and continually takes birth in the fift
 <details><summary>Ganguli</summary>
 
 Since those sixteen portions are the cause of the birth of creatures, creatures can never, O monarch, take birth without their aid.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चर्म, मांस, रक्त, मेद, पित्त, मज्जॆ, अस्थि, स्नायु ई ऎंटु वस्तुगळु वीर्यदिंद उत्पन्नवागुत्तवॆ. आदुदरिंद अवु प्राकृतवे आगिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -598,6 +710,11 @@ Since those sixteen portions are the cause of the birth of creatures, creatures 
 They are called Prakriti.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुष मत्तु प्रकृति – इवु ऎरडु तत्त्वगळु. सात्त्विक, राजस मत्तु तापस गुणगळु इवॆरडर स्वरूपवन्नु व्यक्तगॊळिसुव चिह्नॆगळु. इवू कूड प्राकृत ऎंदु परिगणिसिद्दारॆ. आदरॆ इवॆल्लवुगळ आधार आत्मवु पुरुषनू अल्ल मत्तु प्रकृतियू अल्ल. अदु इवॆरडक्किंतलू बेरॆये आगिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुमांश्चैवापुमांश्चैव त्रैलिङ्ग्यं प्राकृतं स्मृतम्।  
@@ -621,6 +738,11 @@ They are called Prakriti.
 <details><summary>Ganguli</summary>
 
 The destruction of Jiva's liability to be united with Prakriti is called Emancipation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुष्प-फलगळिंद सदा निराकार ऋतुवन्नु हेगॆ अनुमानिसबहुदो निराकार पुरुषन संयोगदिंद उत्पन्न पडिसिद महत्तत्व मॊदलाद चिह्नॆगळिंद प्रकृतियन्नु अनुमानिसबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -648,6 +770,11 @@ The destruction of Jiva's liability to be united with Prakriti is called Emancip
 The Mahat-Soul, which is the twenty-fifth, if it regards that body of sixteen portions called the Unmanifest, has to assume it repeatedly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ चिह्नॆगळिल्लद शुद्ध चेतनरूप आत्मवन्नू अनुमानद मूलक तिळिदुकॊळ्ळबहुदु. दृश्यवन्नु प्रकाशगॊळिसुव सूर्यनु हेगॆ दृश्यक्किंत भिन्ननो अदे रीति ज्ञानस्वरूपी आत्मवू ज्ञेय वस्तुगळन्नु प्रकाशगॊळिसुव कारण अवुगळिगिंत भिन्नवागिरुत्तदॆ. अय्या! सर्व लिंगगळल्लि नियतनागि व्याप्तवागिरुव अदे इप्पत्तैदनॆय तत्त्ववु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमप्यनुमानेन ह्यलिङ्गमुपलभ्यते ।  
@@ -673,6 +800,11 @@ The Mahat-Soul, which is the twenty-fifth, if it regards that body of sixteen po
 In consequence of not knowing, That which is stainless and pure, and for its devotion to what is the result of a combination of both Pure and Impure, the Soul, which is in reality pure, becomes, O king Impure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आत्मवादरो जन्म-मृत्यु रहित, अनंत, सर्वदर्शी मत्तु निरामयनु. अदु सत्त्व मॊदलाद गुणगळल्लि केवल अभिमानवन्निट्टिरुवुदर कारणवे गुणस्वरूपवॆंदु करॆयल्पट्टिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनादिनिधनोऽनन्तः सर्वदर्शी निरामयः ।  
@@ -694,6 +826,11 @@ In consequence of not knowing, That which is stainless and pure, and for its dev
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गुणवंतरल्लिये गुणगळिरुत्तवॆ. निर्गुण आत्मनिगॆ गुणगळु ऎल्लिंद? आदुदरिंद गुणगळ स्वरूपवन्नु तिळिद विद्वांसर प्रकार जीवात्मनु ई गुणगळु प्रकृतिय कार्यवॆंदु तिळिदु अवुगळल्लि तन्नतनद अभिमानवन्नु त्यजिसिदाग अदु देहादिगळल्लि आत्मबुद्धियन्नु परित्यजिसि तन्न विशुद्ध परमात्म स्वरूपवन्नु साक्षात्करिसिकॊळ्ळुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -724,6 +861,11 @@ In consequence of not knowing, That which is stainless and pure, and for its dev
 <details><summary>Ganguli (vv. 31–34)</summary>
 
 Indeed, in consequence of its devotion to Ignorance, Jiva, though characterised by Knowledge becomes repeatedly associated with Ignorance. Though, O monarch, free from error of every kind, yet in consequence of its devotion to the three attributes of Prakriti, it becomes endued with those attributes.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सांख्य मत्तु योगगळ संपूर्ण विद्वांसरु बुद्धिगिंतलू आचॆयिरुव परम ज्ञानसंपन्न, अहंकारादि जड तत्त्वगळन्नु परित्यजिसिद नंतर उळियुव अज्ञात, अव्यक्त, सगुण ईश्वर, निर्गुण ईश्वर, नित्य मत्तु अधिष्ठाता ऎंदु करॆयल्पडुव आ परमात्मन कुरितु हेळुत्तारॆ. आ परमात्मने पकृति मत्तु अदर गुणगळिगू (इप्पत्नाल्कु तत्त्वगळु) भिन्नवागिरुव इप्पत्तैदनॆय तत्त्ववु ऎंदु सांख्य मत्तु योगकुशल हागू परमतत्त्ववन्नु अरसुव विद्वांसरु तिळियुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -760,6 +902,11 @@ Indeed, in consequence of its devotion to Ignorance, Jiva, though characterised 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यावाग बाल्य, यौवन मत्तु वृद्धावस्थॆ अथवा जन्म-मरणगळिंद भयभीतनाद विवेकियु चेतन स्वरूप अव्यक्त परमात्मन तत्त्ववन्नु सरियागि तिळिदुकॊळ्ळुत्तानो आग अवनिगॆ परब्रह्म परमात्मन स्वरूपवु प्राप्तवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा प्रबुद्धा ह्यव्यक्तमवस्थाजन्मभीरवः ।  
@@ -785,6 +932,11 @@ Indeed, in consequence of its devotion to Ignorance, Jiva, though characterised 
 [^g12_12_305_1_n1]
 
 [^g12_12_305_1_n1]: Made of Chit and Not-Chit combined.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! ज्ञानिगळ ई ज्ञानवु निदर्शनयुक्तवागिद्दु उत्तमवागिदॆ मत्तु विषयवन्नु सरियागि तोरिसुत्तदॆ. आदरॆ अज्ञानिगळ अप्रामाणिक ज्ञानवु इदरिंद बेरॆयागिरुवुदरिंद अदु सरियाद ज्ञानवॆंदिनिसिकॊळ्ळुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -813,6 +965,11 @@ Indeed, in consequence of its devotion to Ignorance, Jiva, though characterised 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्षर मत्तु अक्षर तत्त्वगळन्नु प्रतिपादिसुव ई दर्शनवन्नु नानु निनगॆ हेळिद्देनॆ. क्षर मत्तु अक्षरगळल्लिरुव अंतरवेनु ऎन्नुवुदन्नु ई रीति अर्थमाडिको: सदा एकरूपनागिरुव परमात्मतत्त्ववन्नु अक्षर ऎंदु हेळुत्तारॆ मत्तु नाना रूपगळल्लि प्रतीतगॊळ्ळुव ई प्राकृत प्रपंचवन्नु क्षर ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परस्परेणैतदुक्तं क्षराक्षरनिदर्शनम् ।  
@@ -832,6 +989,11 @@ Indeed, in consequence of its devotion to Ignorance, Jiva, though characterised 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यावाग ई पुरुषनु इप्पत्तैदनॆय तत्त्वस्वरूप परमात्मनल्लि स्थितनागुत्तानो आग अवन स्थिति उत्तम ऎंदु हेळिद्दारॆ – अवने सरियागि नडॆदुकॊळ्ळुत्तानॆ ऎंब अभिप्रायविदॆ. एकत्त्वद अरिवे ज्ञानवु मत्तु अनेकत्वद नंबिकॆये अज्ञानवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -855,6 +1017,11 @@ Indeed, in consequence of its devotion to Ignorance, Jiva, though characterised 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तत्त्व (क्षर) मत्तु निस्तत्त्व (अक्षर)  गळ ई प्रत्येक प्रत्येक लक्षणगळन्नु तिळिदुकॊळ्ळबेकु. कॆलवु मनीषिणरु इप्पत्तैदु तत्त्वगळन्ने तत्त्व ऎंदु हेळुत्तारॆ. आदरॆ इतर विद्वानरु इप्पत्नाल्कु जड तत्त्वगळन्ने तत्त्व ऎंदु हेळुत्तारॆ मत्तु इप्पत्तैदने चेतन परमात्मनन्नु निस्तत्त्व ऎंदु हेळुत्तारॆ. ई चैतन्यवे परमात्मन लक्षण. महत्तत्व मॊदलाद विकारगळेनिवॆयो अवु क्षरतत्त्वगळु मत्तु परम पुरुष परमात्मनु आ क्षर तत्त्वगळिगिंत भिन्ननागिरुव आदरॆ अवुगळ सनातन आधारनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्त्वनिस्तत्त्वयोरेतत् पृथगेव निदर्शनम् ।  
@@ -866,6 +1033,11 @@ Indeed, in consequence of its devotion to Ignorance, Jiva, though characterised 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तत्त्व (क्षर) और निस्तत्त्व (अक्षर) का यह पृथकृ-पृथक् लक्षण समझना चाहिये। कुछ मनीषी पुरुष पचीस तत्त्वोंको ही तत्त्व कहते हैं; परंतु दूसरे विद्वानोंने चौबीस जड तत्त्वोंको तो तत्त्व कहा है और पचीसवें चेतन परमात्माको निस्तत्त्व (तत्त्वसे भिन्न) बताया है। यह चैतन्य ही परमात्माका लक्षण है। महत्तत्त्व आदि जो विकार हैं, वे क्षरतत्त्व हैं और परम पुरुष परमात्मा उन ‘क्षर’ तत्त्वोंसे भिन्न उनका सनातन आधार है॥३८-३९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि वसिष्ठकरालजनकसंवाद ऎन्नुव इन्नूरातॊंभत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

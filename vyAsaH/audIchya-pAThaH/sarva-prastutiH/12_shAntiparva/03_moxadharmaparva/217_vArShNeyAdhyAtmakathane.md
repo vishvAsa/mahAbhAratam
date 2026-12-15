@@ -14,6 +14,11 @@ title_full = "217 सच्चिदानन्दघन परमात्म�
 
 सच्चिदानन्दघन परमात्मा, दृश्यवर्ग प्रकृति और पुरुष (जीवात्मा) उन चारोंके ज्ञानसे मुक्तिका कथन तथा परमात्मप्राप्तिके अन्य साधनोंका भी वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+परमात्म, व्यक्त, प्रकृति मत्तु पुरुष ई नाल्कर ज्ञानदिंद मुक्ति; परमात्म प्राप्तिगॆ इतर साधनॆगळ वर्णनॆ (1-36).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,19 @@ title_full = "217 सच्चिदानन्दघन परमात्म�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'He cannot be said to know Brahma who does not know the four topics (viz., dreams, dreamless slumber, Brahma as indicated by attributes, and Brahma as transcending all attributes), as also what is Manifest (viz., the body), and what is Unmanifest (the chit-soul), which the great Rishi (Narayana) has described as Tattwam. That which is manifest should be known as liable to death. That which is unmanifest (viz., the chit-soul), should be known as transcending death. The Rishi Narayana has described the religion of Pravritti. Upon that rests the whole universe with its mobile and immobile creatures. The religion of Nivritti again leads to the unmanifest and eternal Brahma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गुरुवु हेळिदनु: “अव्यक्त, व्यक्त, प्रकृति मत्तु पुरुष – ई नाल्कन्नू तिळिदुकॊंडिरद मनुष्यनु परमऋषिगळु पडॆदुकॊंडिरुव परम ज्ञानवन्नु मत्तु धर्मवन्नु तिळियलारनु. [^bmr_12_210_210_10] [^bmr_12_210_210_2]
+
+[^bmr_12_210_210_10]: गत्वा वै (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_12_210_210_2]: संप्रोक्तं (गीता प्रॆस्/भारत दर्शन).
+
+व्यक्तवन्नु मृत्युमुखवॆंदू अव्यक्तवन्नु अमृतपदवॆंदू तिळियबेकु. ऋषि नारायणनु प्रवृत्तिलक्षण धर्मवन्नु हेळिद्दानॆ.
+
+आ प्रवृत्तिधर्मदल्लिये मूरू लोकगळ सर्व चराचरगळू प्रतिष्ठितगॊंडिवॆ. निवृत्ति लक्षण धर्मवु अव्यक्तवाद शाश्वत ब्रह्मवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -78,6 +96,11 @@ _भीष्मजी कहते हैं—_ राजन्! जो मन
 The Creator (Brahma) has described the religion of Pravritti. Pravritti implies rebirth or return.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजापति ब्रह्मनु प्रवृत्तिलक्षण धर्मद कुरितु हीगॆ हेळिद्दानॆ: प्रवृत्ति धर्मवु पुनरावृत्तियन्नुंटुमाडुत्तदॆ मत्तु निवृत्ति धर्मवु परम गतियन्नु नीडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रवृत्तिलक्षणं धर्मं प्रजापतिरथाब्रवीत् ।  
@@ -101,6 +124,11 @@ The Creator (Brahma) has described the religion of Pravritti. Pravritti implies 
 <details><summary>Ganguli</summary>
 
 Nivritti, on the other hand, implies the highest end. The ascetic who desires to discriminate with exactitude between good and evil, who is always bent on understanding the nature of the Soul, and who devotes himself to the religion of Nivritti, attains to that high end.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू शुभाशुभगळन्नु समनागि काणुव ज्ञानतत्त्वपर निवृत्तिपर मुनियु आ परम गतियन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -127,6 +155,13 @@ Nivritti, on the other hand, implies the highest end. The ascetic who desires to
 <details><summary>Ganguli</summary>
 
 One desirous of accomplishing this, should know both the Unmanifest and Purusha of which I shall speak presently. That, again, which is different from both the Unmanifest and Purusha, and which transcends them both, and which is distinguished from all beings, should be particularly viewed by one possessed of intelligence. Both Prakriti and Purusha are without beginning and without end.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद मॊदलु अव्यक्त[^bmr_12_210_210_3]वन्नू पुरुषनन्नू तिळिदुकॊळ्ळबेकु. अनंतर ई अव्यक्त प्रकृति मत्तु पुरुष इवॆरडक्किंतलू महत्तरवादुदन्नु तिळियबेकु. विशेष बुद्धियिंद अवुगळ अंतरवन्नु तिळियबेकु.
+
+[^bmr_12_210_210_3]: ई अध्यायद मॊदल मूरु श्लोकगळल्लि बंदिरुव अव्यक्त शब्दवु परमात्म वाचकवागिदॆ. आदरॆ इल्लि अव्यक्तक्कॆ मूलप्रकृति ऎंब अर्थविदॆ (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -158,6 +193,13 @@ One desirous of accomplishing this, should know both the Unmanifest and Purusha 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अव्यक्त प्रकृति मत्तु पुरुष इब्बरू आदि अंत्यगळिल्लदवरु[^bmr_12_210_210_4]. इब्बरू आकाररहितरु. इब्बरू नित्यरु. अविचलरु. महत्तुगळिगिंतलू महत्तरदवरु. ई विशेषगळॆल्लवू अव्यक्त मत्तु पुरुषरल्लि ऒंदे समनागिवॆ. आदरॆ इवॆरडर अंतर अथवा वैलक्षण्यवु हीगिदॆ.
+
+[^bmr_12_210_210_4]: प्रकृतियु प्रवाहरूपदल्लि अनादि मत्तु अनंतवागिदॆ मत्तु पुरुष (जीवात्म)नु स्वरूपदल्लि अनादि मत्तु अनंतनागिद्दानॆ. (गीता प्रॆस्)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -195,6 +237,13 @@ One desirous of accomplishing this, should know both the Unmanifest and Purusha 
 Both are incapable of being known by their like. Both are eternal and indestructible. Both are greater than the greatest (of being). In these they are similar. They are points of dissimilarity again between them. (Of these I shall speak presently). Prakriti is fraught with the three attributes (of Goodness, Passion, and Darkness). It is also engaged in creation. The true attributes of Kshetrajna (Purusha or the Soul) should be known to be different.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अव्यक्त प्रकृतिय धर्मवे सृष्टिमाडुवुदु. अदु सृष्टियल्लि मूरू गुणगळन्नु बळसुत्तदॆ. आदरॆ क्षेत्रज्ञ पुरुषन लक्षणवु इदक्किंतलू भिन्नवागिदॆयॆंदु तिळियबेकु. [^bmr_12_210_210_5]
+
+[^bmr_12_210_210_5]: त्रिगुणधर्मया।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकृत्या सर्गधर्मिण्या तथा त्रिगुणधर्मया।  
@@ -218,6 +267,11 @@ Both are incapable of being known by their like. Both are eternal and indestruct
 <details><summary>Ganguli</summary>
 
 Purusha is the apprehender of all the transformations of Prakriti (but cannot be apprehended himself). He transcends (in respect of his original nature) all attributes. As regards Purusha and the Supreme Soul again, both of them are in-comprehensible.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गुणगळे इल्लद पुरुषनु प्रकृतिय गुणविकारगळन्नु नोडुत्तानॆ मात्र. पुरुष-प्रकृति इब्बरू आकारगळिल्लदे इरुवुदरिंद ग्रहिसलु असाध्यरु. इब्बरू अव्यक्त स्थितियल्लिये इद्धरू ऒब्बरिगॊब्बरु विलक्षण गुणगळन्नु हॊंदिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -246,6 +300,11 @@ Purusha is the apprehender of all the transformations of Prakriti (but cannot be
 In consequence again of both of them being without attributes by which they can be distinguished, both are highly distinguished from all else. A turbaned person has his head circled with three folds of a piece of cloth. (The person, however, is not identical with the turban he wears). After the same manner the embodied Soul is invested with the three attributes of Goodness, Passion, and Darkness. But though thus invested, the Soul is not identical with those attributes. Hence these four topics, which are covered by these fourfold considerations, should be understood. One who understands all this is never stupefied when one has to draw conclusions (in respect of all subjects of enquiry).
 
 He that is desirous of attaining to high prosperity should become pure in mind, and betaking himself to austere practices in respect of the body and the senses, should devote himself to yoga without desire of fruits. The universe is pervaded by yoga power secretly circulating through every part of it and illumining it brightly. The sun and the moon shine with effulgence in the firmament of the heart in consequence of yoga power. The result of yoga is Knowledge. Yoga is talked of very highly in the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रकृति मत्तु पुरुषर संयोगदिंदले चराचर जगत्तिन उत्पत्तियागुत्तदॆ. इदन्नु कर्मदिंदले ग्रहिसबहुदु. जीववु मन-इंद्रियगळ मूलक कर्मगळन्नु माडुत्तदॆ. अदु याव याव कर्मगळन्नु माडुत्तदॆयो अदु अवुगळ कर्त ऎन्निसिकॊळ्ळुत्तदॆ. “यारु”, “नानु”, “इदु” मत्तु “अदु” ऎन्नुव शब्ध-संज्ञॆगळ मूलकवे अदर वर्णनॆयन्नु माडबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -281,6 +340,11 @@ He that is desirous of attaining to high prosperity should become pure in mind, 
 Whatever acts are destructive of Passion and Darkness constitute yoga in respect of its real character.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुंडासन्नु सुत्तिकॊंडिरुववनु हेगॆ मूरु वस्त्रगळिंद (उडुव पंचॆ, हॊदॆयुव पंचॆ मत्तु मुंडासु) सुत्तुगट्टल्पट्टिरुवनो हागॆ जीवनु सत्त्व-रजस्तमोगुणगळिंद संवृतनागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उष्णीषवान् यथा वस्त्रैस्त्रिभिर्भवति संवृतः।  
@@ -300,6 +364,11 @@ Whatever acts are destructive of Passion and Darkness constitute yoga in respect
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद सत्त्व-रजस्तमोगुणगळिंद आवृतवागिरुव चतुष्टयवन्नु (परमात्मा, व्यक्त, प्रकृति मत्तु पुरुष) तिळिदुकॊळ्ळबेकु. हागॆ तिळिदुकॊंडवनु मरणसमयदल्लि मूढनंतॆ विमोहगॊळ्ळुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -321,6 +390,13 @@ Whatever acts are destructive of Passion and Darkness constitute yoga in respect
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दिव्य श्री ब्रह्मज्ञानवन्नु पडॆदुकॊळ्ळ बयसुववनु तन्न मातु-मनस्सुगळन्नु शुचियागिट्टुकॊंडु शरीरनियमगळिंद निक्षल्मषवाद उग्र तपस्सन्नु आचरिसबेकु. [^bmr_12_210_210_6]
+
+[^bmr_12_210_210_6]: श्रियं दिव्यामभिप्रेप्सुर्वर्ष्मवान्मनसा शुचिः।   (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रियं दिव्यामभिप्रेप्सुर्वर्ष्मवान् मनसा शुचिः।  
@@ -340,6 +416,11 @@ Whatever acts are destructive of Passion and Darkness constitute yoga in respect
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अंतरंगदल्लि माडुव प्रकाशमान तपस्सिनिंद मूरु लोकगळू व्याप्तवागिवॆ. सूर्य-चंद्ररू तम्म तपस्सिनिंदले आकाशदल्लि बॆळगुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -367,6 +448,11 @@ Whatever acts are destructive of Passion and Darkness constitute yoga in respect
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि तपस्सॆंब शब्दवु प्रसिद्धवागिदॆ. तपस्सिन प्रतापवे ज्ञानवु. रजस्तमोगुणगळन्नु नाशगॊळिसुवुदे तपस्सिन उत्तम स्वलक्षणवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकाशस्तपसो ज्ञानं लोके संशब्दितं तपः।  
@@ -390,6 +476,13 @@ Whatever acts are destructive of Passion and Darkness constitute yoga in respect
 <details><summary>Ganguli</summary>
 
 Brahmacharya and abstention from injury are said to constitute yoga of the body; while restraining mind and speech properly are said to constitute yoga of the mind. The food that is obtained in alms from regenerate persons conversant with the ritual is distinguished from all other food. By taking that food abstemiously, one's sins born of Passion begin to fade. A yogin subsisting upon such food finds his senses gradually withdrawn from their objects. Hence, he should take only that measure of food which is strictly necessary for the support of his body. (Another advice that may be offered is that) that knowledge which one obtains gradually by mind devoted to yoga should cheerfully be made one's own during one's last moments by a forcible stretch of power.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मचर्य मत्तु अहिंसॆगळु शारीरिक तपस्सॆंदु हेळुत्तारॆ. मातु-मनस्सुगळ नियम मत्तु साम्यत्ववन्नु मानस तपस्सॆंदु हेळुत्तारॆ. [^bmr_12_210_210_7]
+
+[^bmr_12_210_210_7]: सम्यङ्मानसं (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -417,6 +510,11 @@ Brahmacharya and abstention from injury are said to constitute yoga of the body;
 The embodied Soul, when divested of Rajas (does not immediately attain to Emancipation but) assumes a subtile form with all the senses of perception and moves about in space.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैदिक विधियगळन्नु तिळिदिरुव द्विजातियरवरिंदले अन्नग्रहणमाडुवुदु उत्तमवॆंदु हेळुत्तारॆ. इंतह आहारनियमदिंद राजसगुणदिंद उंटागुव पापगळु नशिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विधिज्ञेभ्यो द्विजातिभ्यो ग्राह्यमन्नं विशिष्यते।  
@@ -442,6 +540,11 @@ The embodied Soul, when divested of Rajas (does not immediately attain to Emanci
 When his mind becomes unaffected by acts, he, in consequence of such renunciation (loses that subtile form and) becomes merged in Prakriti (without however, yet attaining to Brahma or Emancipation which transcends Prakriti). After the destruction of this gross body, one who through absence of heedlessness escapes from all the three bodies (viz., the gross, the subtile and the karana) succeeds in attaining to Emancipation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आहारनियमदिंद इंद्रियगळू तम्म विषयगळिंद विरक्तगॊळ्ळुत्तवॆ. आदुदरिंद जीवरक्षणॆगॆ बेकागुवष्टु आहारवन्नु मात्र पडॆदुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैमनस्यं च विषये यान्त्यस्य करणानि च।  
@@ -461,6 +564,11 @@ When his mind becomes unaffected by acts, he, in consequence of such renunciatio
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ योगयुक्त मनस्सिनिंद प्राप्तवागुव ज्ञानवन्नु अंत्यकालदल्लि संपूर्णशक्तियन्नुपयोगिसि स्वल्प-स्वल्पवागि स्मरणॆगॆ तंदुकॊळ्ळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -487,6 +595,13 @@ When his mind becomes unaffected by acts, he, in consequence of such renunciatio
 The birth and death of creatures always depend upon the cause constituted by original Ignorance (or Avidya).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+योगिय बुद्धियु कार्यगळिंद तडॆयल्पडुवुदिल्ल. अदु वैराग्यवश तन्न स्वभावदल्लिये नॆलसिरुत्तदॆ. रजोगुणवन्नु कळॆदुकॊंडु देहधारियागिद्दरू शब्ददंतॆ अडॆतडॆयिल्लदे सर्वत्र संचरिसुत्तदॆ. देहत्यागपर्यंत प्रमादगॊळ्ळदे इद्दरॆ योगियु देहावसानद नंतर मोक्षवन्नु हॊंदुत्तानॆ. [^bmr_12_210_210_8]
+
+[^bmr_12_210_210_8]: रजोवर्ज्योऽप्ययं (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रजोवर्ज्योऽप्ययं देही देहवाञ्छब्दवच्चरेत् ।  
@@ -506,6 +621,11 @@ The birth and death of creatures always depend upon the cause constituted by ori
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ बंधनक्कॆ कारणभूतवाद अज्ञानदिंद इरुव प्राणिगळु सदा जन्म मत्तु मरणगळन्नु पडॆयुत्तिरुत्तवॆ. ब्रह्मज्ञानवु प्राप्तवागिरुववरन्नु प्रारब्धवु अनुसरिसिहोगुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -530,6 +650,13 @@ The birth and death of creatures always depend upon the cause constituted by ori
 <details><summary>Ganguli</summary>
 
 When knowledge of Brahma arises, necessity no longer pursues the person.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अज्ञानवु दूरवागदे विपरीतस्थितियल्लिरुववरु प्रारब्धवशरागि जन्म-मृत्युगळ चक्रदल्लि सिलुकिरुत्तारॆ. योगिगळु बुद्धियिंद तम्म चित्त[^bmr_12_210_210_9]वन्नु विषयगळिंद हिंतॆगॆदुकॊंडु आसनद दृढतॆयिंद स्थिरतापूर्वक देहधारणॆमाडिकॊंडु इंद्रिय संबंधगळन्नु त्यजिसि सूक्ष्म बुद्धियिंद ब्रह्मन उपासनॆयन्नु माडुत्तारॆ.
+
+[^bmr_12_210_210_9]: इंद्रिय सहित मनस्सु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -584,6 +711,13 @@ Some amongst them, with mind cleansed by yoga, proceeding according to (the stag
 Some repeatedly realise the highest Divinity which has been described to be like a flash of lightning and which is again indestructible. Others who have burnt their sins by penances, attain to Brahma in the end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आगमगळल्लि हेळिरुव ऎल्ल क्रमगळन्नू बळसि बुद्धिय मूलक ब्रह्मनन्नु अनुभविसुत्तारॆ. तम्म बुद्धियन्नु शुद्धगॊळिसिकॊंड योगिगळु देहविरुव तनक निराश्रयरागि तम्मदे महिमॆगळल्लि प्रतिष्ठित ब्रह्मनल्लि नॆलॆसिरुत्तारॆ. कॆलवरु योगधारणॆय मूलक सगुण ब्रह्मनन्नु उपासिसुत्तारॆ. [^bmr_12_210_210_10]
+
+[^bmr_12_210_210_10]: गत्वा वै (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथागमं च गत्वा वै बुद्ध्या तत्रैव बुद्ध्यते।  
@@ -603,6 +737,11 @@ Some repeatedly realise the highest Divinity which has been described to be like
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नु कॆलवरु विद्युत्तिनंतॆ ज्योतिर्मय मत्तु अविनाशियॆंदु हेळिरुव परम देवन चिंतनॆयन्नु माडुत्तारॆ. कॆलवरु तपस्सिनिंद तम्म पापगळन्नु सुट्टु अंत्यकालदल्लि ब्रह्मनन्नु सेरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +766,11 @@ Some repeatedly realise the highest Divinity which has been described to be like
 <details><summary>Ganguli</summary>
 
 All those high-souled persons attain to the highest end. With the eye of scripture one should observe the subtile attributes of these several forms, as distinguished by attributes, of Brahma that are (thus) worshipped by men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई ऎल्ल महात्मरू परम गतियन्ने पडॆयुत्तारॆ. शास्त्रदृष्टियल्लि आ महात्मरल्लिरुव सूक्ष्म विशेषतॆगळन्नु नोडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -661,6 +805,13 @@ All those high-souled persons attain to the highest end. With the eye of scriptu
 The yogin who has transcended the necessity of depending on the body, who has cast off all attachments, and whose mind is devoted to yoga abstraction, should be known as another instance of Infinity, as the Supreme Divinity, or as that which it Unmanifest. They whose hearts are devoted to the acquisition of knowledge succeed first in freeing themselves from the world of mortals. Subsequently, by casting off attachments they partake of the nature of Brahma and at last attain to the highest end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल संग्रहगळिंद विमुक्तनादवनु आ परम देहवन्नु तिळिदुकॊळ्ळुत्तानॆ. धारणासक्त मनस्सिनिंद ऒळगिरुवुदन्नु तिळिदुकॊळ्ळुत्तानॆ. [^bmr_12_210_210_11]
+
+[^bmr_12_210_210_11]: देहांतं (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूक्ष्मं विशेषणं तेषामवेक्षेच्छास्त्रचक्षुषा ।  
@@ -687,6 +838,13 @@ The yogin who has transcended the necessity of depending on the body, who has ca
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विद्यासंयुक्त मानसरु मर्त्यलोकदिंद मुक्तरागुत्तारॆ. रजोगुणरहितरागि ब्रह्मस्वरूपरागि श्रेष्ठ गतियन्नु हॊंदुत्तारॆ. [^bmr_12_210_210_12]
+
+[^bmr_12_210_210_12]: विद्यासंसक्तचेतसः।   भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -745,6 +903,15 @@ The yogin who has transcended the necessity of depending on the body, who has ca
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राग-द्वेषगळन्नु तॊरॆदु अचल ज्ञानवन्नु पडॆदुकॊंडिरुववरु यथा बल विशुद्धरागि परम लोकगळन्नु हॊंदुत्तारॆ. [^bmr_12_210_210_13] [^bmr_12_210_210_14]
+
+[^bmr_12_210_210_13]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: एवमीकायनं धर्ममाहुर्वेदविदो जनाः।   यथाज्ञानमुपासंतः सर्वे यांति परां गतिम्।।   (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_12_210_210_14]: येषामुत्पद्यते चलम्।   (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कषायवर्जितं ज्ञानं येषामुत्पद्यते चलम्।  
@@ -775,6 +942,11 @@ The yogin who has transcended the necessity of depending on the body, who has ca
 <details><summary>Ganguli</summary>
 
 Those persons of pure hearts who have imbibed contentment from knowledge, and who have cast off all desires and attachments, gradually approach in respect of their nature, nearer and nearer to Brahma which has the unmanifest for his attribute, which is divine, and without birth and death.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अज, दिव्य, अव्यक्तनॆंदॆनिसिकॊंडिरुव भगवंत विष्णुवन्नु शुद्धभावदिंद तिळिदिरुव आशारहित ज्ञानतृप्तरु तम्मल्लिये इरुव हरियन्नु साक्षात्करिसिकॊळ्ळुत्तारॆ. अव्यय स्थानवन्नु पडॆद अवरु मरळि बरुवुदिल्ल. अक्षरवू अव्ययवू आद आ परम स्थानवन्नु हॊंदि अल्लिये आनंदिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -822,6 +994,11 @@ Those persons of pure hearts who have imbibed contentment from knowledge, and wh
 Realising that Brahma dwells in their Souls, they become themselves immutable and have never to return (to the earth).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे आध्यात्मद विज्ञानवु. इदु इदॆ मत्तु इल्ल कूड. ई प्रपंचवु आशॆयॆंब पाशदिंद निबद्धवागि चक्रदंतॆ तिरुगुत्तिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावदेतद् विज्ञानमेतदस्ति च नास्ति च।  
@@ -845,6 +1022,11 @@ Realising that Brahma dwells in their Souls, they become themselves immutable an
 <details><summary>Ganguli</summary>
 
 Attaining to that supreme state which is indestructible and eternal, they exist in felicity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कमलद नाळदल्लिरुव तंतुवु हेगॆ नाळदाद्यंत हरडिकॊंडिरुवुदो हागॆ आदि-अंत्यगळिल्ल तृष्णातंतुवु देहधारिय मनस्सन्नु सर्वकालदल्लियू व्यापिसिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -872,6 +1054,11 @@ Attaining to that supreme state which is indestructible and eternal, they exist 
 The knowledge with respect to this world is even this: it exists (in the case of erring persons). It does not exist (in the case of those who have not been stupefied by error). The whole universe, bound up in desire, is revolving like a wheel. As the fibres of a lotus-stalk overspread themselves into every part of the stalk, after the same manner the fibres of desire, which have neither beginning nor end, spread themselves over every part of the body. As a weaver drives his threads into a cloth by means of his shuttle, after the same manner the threads that constitute the fabric of the universe are woven by the shuttle of Desire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नेयुववनु हेगॆ सूजिय मूलक दारवन्नु वस्त्रदल्लि तूरिसुववनो हागॆ तृष्णा ऎंब सूजियिंद संसाररूपद दारवु नेयल्पडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूच्या सूत्रं यथा वस्त्रे संसारयति वायकः।  
@@ -897,6 +1084,11 @@ The knowledge with respect to this world is even this: it exists (in the case of
 He who properly knows transformations of Prakriti, Prakriti herself and Purusha, becomes freed from Desire and attains to Emancipation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अव्यक्त प्रकृतियन्नू, व्यक्तवाद प्रकृतिय विकारगळन्नू, पुरुष (जीवात्म) नन्नू मत्तु सनातन परब्रह्म वस्तुवन्नू तिळिदिरुववनु तृष्णारहितनागि संसारबंधनदिंद विमुक्तनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विकारं प्रकृतिं चैव पुरुषं च सनातनम्।  
@@ -917,6 +1109,11 @@ He who properly knows transformations of Prakriti, Prakriti herself and Purusha,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भूतगळ मेलिन अनुकंपदिंदागि मत्तु जगत्तिन हितक्कागि भगवान् ऋषि नारायणनु ई अमृतमय आध्यात्मज्ञानवन्नु प्रकाशिसिदनु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकाशं भगवानेतदृषिर्नातयणोऽमृतम् ।  
@@ -926,6 +1123,11 @@ He who properly knows transformations of Prakriti, Prakriti herself and Purusha,
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 संसारको शरण देनेवाले ऋषिश्रेष्ठ भगवान् नारायणने जीवोंपर दया करनेके लिये ही इस अमृतमय ज्ञानको प्रकाशित किया॥३८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि वार्ष्णेयाध्यात्मकथन ऎन्नुव इन्नूराहत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

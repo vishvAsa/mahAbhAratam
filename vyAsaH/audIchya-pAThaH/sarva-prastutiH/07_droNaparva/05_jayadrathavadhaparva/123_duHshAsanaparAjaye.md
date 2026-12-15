@@ -14,6 +14,11 @@ title_full = "123 सात्यकिका घोर युद्ध और �
 
 सात्यकिका घोर युद्ध और दुःशासनकी पराजय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सात्यकियिंद दुःशासनन पराजय (1-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "123 सात्यकिका घोर युद्ध और �
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Meanwhile, O king, Duhsasana rushed against the grandson of Sini, scattering thousands of shafts like a mighty cloud pouring torrents of rain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! अनंतर दुःशासननु मळॆगरॆयुत्तिरुव मोडदंतॆ सहस्रारु बाणगळन्नु सुरिसुत्ता शैनेय सात्यकियन्नु आक्रमणिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 <details><summary>Ganguli</summary>
 
 Having pierced Satyaki with sixty arrows and once more with sixteen, he failed to make that hero tremble, for the latter stood it, battle, immovable as the Mainaka mountain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सात्यकियन्नु अरवत्तु मत्तु हागॆये हदिनारु शरगळिंद हॊडॆदरू युद्धदल्लि मैनाकपर्वतदंतॆ स्थिरनागि निंतिद्द अवनन्नु अलुगाडिसलू आगलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -256,6 +271,11 @@ After they had fled away, O monarch, thy son Duhsasana, O king, remained fearles
 Like a spider entangling a gnat within reach by means of its threads, that vanquisher of foes quickly covered Duhsasana with his shafts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वीरनु उक्किबरुत्तिरुव सागरदंतॆ आक्रमणिसुत्तिरुव दुःशासननन्नु सायकगळिंद तुंबा गायगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु दुःशासनं शूरं सायकैरावृणोद् भृशम्।  
@@ -286,6 +306,11 @@ Like a spider entangling a gnat within reach by means of its threads, that vanqu
 <details><summary>Ganguli</summary>
 
 Then King Duryodhana, seeing Duhsasana thus covered with arrows, urged a body of Trigartas towards the car of Yuyudhana. Those Trigarta car-warriors, of fierce deeds, accomplished in battle, and numbering three thousand, proceeded towards Yuyudhana. Firmly resolved upon battle and swearing not to retreat, all of them encompassed Yuyudhana with a large throng of cars, Soon, however, Yuyudhana struck down five hundred of their foremost warriors stationed in the van of the force as it advanced towards him in battle, shooting showers of arrows at him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुःशासननु हागॆ बाणगळिंद पीडितनादुदन्नु नोडि राजा दुर्योधननु युयुधान सात्यकिय रथद कडॆ धाविसुवंतॆ त्रिगर्तरन्नु प्रचोदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -319,6 +344,11 @@ Then King Duryodhana, seeing Duhsasana thus covered with arrows, urged a body of
 Speedily slain by that foremost one amongst the Sinis with his shafts, these fell down, like tall trees from mountain-tops uprooted by a tempest. And the field of battle, strewn with mangled elephants, O monarch, and fallen standards, and bodies of steeds decked in trappings of gold, and torn and lacerated with the shafts of Sini's grandson and weltering in blood, looked beautiful, O king, like a plain overgrown with flowering Kinsukas. Those soldiers of thine, thus slaughtered by Yuyudhana, failed to find a protector like elephants sunk in a morass.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ क्रूरकरिणी युद्धविशारद त्रिगर्तरु मूरु साविर रथगळन्नु कूडिकॊंडु युयुधानन बळि होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽगच्छन् युयुधानस्य समीपं क्रूरकर्मणः ॥ १२ ॥  
@@ -344,6 +374,11 @@ Speedily slain by that foremost one amongst the Sinis with his shafts, these fel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु युद्धदल्लि स्थिरबुद्धियन्निरिसिकॊंडु पलायनमाडुवुदिल्लवॆंदु शपथवन्नु तॊट्टु आ महा रथगुंपिनिंद सात्यकियन्नु सुत्तुवरॆदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -371,6 +406,11 @@ Speedily slain by that foremost one amongst the Sinis with his shafts, these fel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बाणगळ मळॆयन्नु सुरिसुत्ता युद्धदल्लि प्रयत्नपडुत्तिद्द अवर सेनॆगळ ऎदुरिरुव ऐनूरु योधरन्नु सात्यकियु उरुळिसिबिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां प्रपततां युद्धे शरवर्षाणि मुञ्चताम् ॥ १४ ॥  
@@ -396,6 +436,11 @@ Speedily slain by that foremost one amongst the Sinis with his shafts, these fel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कूडले अवरु वेगवागि बीसुत्तिद्द महाचंडमारुतक्कॆ सिलुकि मुरिदुबिद्द महामरगळंतॆ शिनिप्रवरन सायकगळिगॆ सिलुकि हतरागि बिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -430,6 +475,13 @@ Speedily slain by that foremost one amongst the Sinis with his shafts, these fel
 Then all of them turned towards the spot where Drona's car was, like mighty snakes making towards holes from fear of the prince of birds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अनेक रथगळु मत्तु ध्वजगळू तुंडागि मत्तु बंगारदिंद अलंकृत कुदुरॆगळु हतवागि रणभूमियमेलॆ बिद्दिद्दवु.
+
+महाराज! शैनेयन शरगळिंद गायगॊंडु रक्तदिंद तोय्दुहोगिद्द अवु हूबिट्ट किंशुक वृक्षगळंतॆ शोभिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नागैश्च बहुधा च्छिन्नैर्ध्वजैश्चैव विशाम्पते ॥ १६ ॥  
@@ -460,6 +512,11 @@ Then all of them turned towards the spot where Drona's car was, like mighty snak
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+समरदल्लि युयुधाननिंद वधिसल्पडुत्तिद्द निन्नवरु कॆसरिनल्लि सिलुकिद्द आनॆगळंतॆ त्रातारन्यारन्नू पडॆयलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वध्यमानाः समरे युयुधानेन तावकाः ॥ १८ ॥  
@@ -485,6 +542,11 @@ Then all of them turned towards the spot where Drona's car was, like mighty snak
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवरॆल्लरू पतगराजन भयदिंद बिलगळन्नु सेरुव महोरगगळंतॆ द्रोणन रथद बळि सेरिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -519,6 +581,11 @@ Having slain those five hundred brave warriors by in means of his shafts, resemb
 And as that foremost of men was thus proceeding thy son Duhsasana quickly pierced him with nine straight arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विषसर्पगळंतिरुव शरगळिंद आ ऐनूरु योधरन्नु संहरिसि वीर सात्यकियु निधानवागि धनंजयन रथद कडॆ प्रयाणिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हत्वा पञ्चशतान् योधान् शरैराशीविषोपमैः ॥ २० ॥  
@@ -550,6 +617,11 @@ And as that foremost of men was thus proceeding thy son Duhsasana quickly pierce
 That mighty bowman then (Yuyudhana), pierced Duhsasana, in return, with five straight and sharp arrows equipped with golden wings and vulturine feather.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुंदॆ सागुत्तिद्द आ नरश्रेष्ठनन्नु निन्न मग दुशासननु कूडले ऒंभत्तु सन्नतपर्व शरगळिंद हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रयान्तं नरश्रेष्ठं पुत्रो दुःशासनस्तव ॥ २१ ॥  
@@ -575,6 +647,11 @@ That mighty bowman then (Yuyudhana), pierced Duhsasana, in return, with five str
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महेष्वास सात्यकियादरो अवनन्नु ऐदु रुक्मपुंखगळ, हद्दिन गरिगळ निशित जिह्मग शरगळिंद तिरुगि हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -605,6 +682,11 @@ That mighty bowman then (Yuyudhana), pierced Duhsasana, in return, with five str
 <details><summary>Ganguli</summary>
 
 Then Duhsasana, O Bharata, smiling the while, pierced Satyaki, O monarch, with three arrows, and once more with five.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! भारत! दुःशासननादरो नगुत्तिरुवनो ऎन्नुवंतॆ सात्यकियन्नु मूररिंद हॊडॆदु पुनः ऐदरिंद हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -638,6 +720,11 @@ Then Duhsasana, O Bharata, smiling the while, pierced Satyaki, O monarch, with t
 The grandson of Sini, then, striking thy Son with five arrows and Cutting off his bow proceeded smilingly towards Arjuna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शैनेयनु निन्न मगनन्नु ऐदु आशुगगळिंद हॊडॆदु मत्तु रणदल्लि अवन धनुस्सन्नु कत्तरिसि विस्मयनन्नागिसि अर्जुनन कडॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शैनेयस्तव पुत्रं तु हत्वा पञ्चभिराशुगैः ॥ २४ ॥  
@@ -667,6 +754,11 @@ The grandson of Sini, then, striking thy Son with five arrows and Cutting off hi
 <details><summary>Ganguli</summary>
 
 Then Duhsasana, inflamed with wrath and desirous of slaying the Vrishni hero, hurled at him, as he proceeded, a dart made wholly of iron.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृष्णिवीरनु हागॆ होगलु क्रुद्धनाद दुःशासननु अवनन्नु कॊल्ललु बयसि सर्ववू उक्किन मयवागिद्द शक्तियन्नु अवन मेलॆ प्रयोगिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -700,6 +792,11 @@ Then Duhsasana, inflamed with wrath and desirous of slaying the Vrishni hero, hu
 Satyaki, however, O king, cut off, with his shafts, equipped with Kanka feathers, that fierce dart Of thy son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! निन्न मगन आ घोर शक्तियन्नादरो सात्यकियु निशित कंकपत्रिगळिंद नूरुतुंडुगळन्नागि कत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां तु शक्तिं तदा घोरां तव पुत्रस्य सात्यकिः॥२६॥  
@@ -729,6 +826,11 @@ Satyaki, however, O king, cut off, with his shafts, equipped with Kanka feathers
 <details><summary>Ganguli</summary>
 
 Then, O ruler of men, then, thy son, taking up another bow, pierced Satyaki with some arrows and uttered a loud roar.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनेश्वर! आग निन्न मगनु इन्नॊंदु धनुस्सॆन्नॆत्तिकॊंडु सात्यकियन्नु हत्तु बाणगळिंद हॊडॆदु सिंहनादगैदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -761,6 +863,11 @@ Then, O ruler of men, then, thy son, taking up another bow, pierced Satyaki with
 <details><summary>Ganguli</summary>
 
 Then Satyaki excited with wrath, stupefying thy son in that battle, struck him in the centre of the chest with some shafts that resembled flames of fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि क्रुद्धनाद सात्यकियादरो निन्न मगनन्नु मूर्छॆगॊळिसुत्ता अग्निशिखॆगळ आकारदल्लिद्द शरगळन्नु अवन ऎदॆगॆ गुरियिट्टु हॊडॆदनु. पुनः ऎंटु तीक्ष्णमुखगळुळ्ळ उक्किन बाणगळिंद हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -797,6 +904,11 @@ Then Satyaki excited with wrath, stupefying thy son in that battle, struck him i
 And once more, he pierced Duhsasana with eight shafts made wholly of iron and having very keen points. Duhsasana, however, pierced Satyaki in return with twenty arrows. Then, the highly-blessed Satyaki, O monarch, pierced Duhsasana in the centre of the chest with three straight arrows. And the mighty car-warrior Yuyudhana, with some straight shafts slew the steeds of Duhsasana; inflamed with wrath he slew, with some straight arrows, that the latter's charioteer also.
 
 With one broad-headed arrow he then cut off thy son's bow, and with five arrows he cut the leathern fence that encased his hand. Acquainted as he was with highest weapons, Satyaki, then, with a couple of broad-headed shafts, cut off Duhsasana's standard and the wooden shafts of his car.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदक्कॆ प्रतियागि दुःशासननू कूड सात्यकियन्नु इप्पत्तु बाणगळिंद हॊडॆदनु. महाराज! तिरुगि सात्वतनू कूड महावेगदिंद अवन ऎदॆगॆ मूरु सन्नतपर्व शरगळिंद हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -839,6 +951,11 @@ With one broad-headed arrow he then cut off thy son's bow, and with five arrows 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग तुंबा क्रोधितनाद महारथ सात्यकियु दुःशासनन कुदुरॆगळन्नु निशित बाणगळिंद मत्तु सारथियन्नु कूड सन्नत पर्व शरगळिंद हॊडॆदु संहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽस्य वाहान् निशितैः शरैर्जघ्ने महारथः ॥ ३१ ॥  
@@ -863,6 +980,11 @@ With one broad-headed arrow he then cut off thy son's bow, and with five arrows 
 <details><summary>Ganguli</summary>
 
 And then with a number of keen arrows he slew both the Parshni charioteers of thy son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदे भल्लदिंद अवन धनुस्सन्नू, हस्तावापवन्नू कत्तरिसि, ऎरडु भल्लगळिंद ध्वजवन्नू रथशक्तियन्नू तुंडरिसि आ परमास्त्रविदुवु तीक्ष्ण विशिखगळिंद अवन इब्बरु पार्ष्णिसारथिगळन्नू संहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -897,6 +1019,11 @@ And then with a number of keen arrows he slew both the Parshni charioteers of th
 The latter, then, bowless and carless and steedless and driverless, was taken up by the leader of the Trigarta warriors on his car.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनुस्सु मुरिदु विरथनाद, कुदुरॆ-सारथिगळन्नु कळॆदुकॊंड दुःशासननन्नु त्रिगर्तसेनापतियु तन्न रथदल्लि एरिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च्छिन्नधन्वा विरथो हताश्वो हतसारथिः।  
@@ -928,6 +1055,11 @@ The latter, then, bowless and carless and steedless and driverless, was taken up
 The grandson of Sini, then, O Bharata, pursuing him a moment, restrained himself and slew him not, for the mighty-armed hero recollected the words of Bhimasena. Indeed, Bhimasena, O Bharata, vowed in the midst of the assembly the destruction of all thy sons in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! महाबाहु भीमसेनन मातन्नु नॆनपिसिकॊंडु ऒंदु क्षण दॊरकिद्दरू शैनेयनु दुःशासननन्नु कॊल्ललिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमभिद्रुत्य शैनेयो मुहूर्तमिव भारत।  
@@ -953,6 +1085,11 @@ The grandson of Sini, then, O Bharata, pursuing him a moment, restrained himself
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! संयुगदल्लि निन्न ऎल्ल मक्कळ वधॆयन्नू ताने माडुत्तेनॆंदु सभामध्यदल्लि भीमसेननु प्रतिज्ञॆमाडिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -993,6 +1130,11 @@ Then, O lord, Satyaki, having thus vanquished Duhsasana, quickly proceeded, O ki
 "Sanjaya said, 'Listen to me, O king, as I describe, O Bharata, that wonderful battle fought by thy son, that encounter between one and the many. Indeed, the Pandava army was agitated by Duryodhana in that battle, like an assemblage of lotus-stalks in a lake by an elephant. Seeing then that army thus smitten by thy son, O king, the Panchalas headed by Bhimasena rushed at them. Then Duryodhana pierced Bhimasena with ten arrows and each of the twins with three and king Yudhishthira with seven. And he pierced Virata and Drupada with six arrows, and Sikhandin with a hundred. And piercing Dhrishtadyumna with twenty arrows, he struck each of the five sons of Draupadi with three arrows. With his fierce shafts he cut off hundreds of other combatants in that battle, including elephants and car-warriors, like the Destroyer himself in wrath exterminating creatures. In consequence of his skill cultured by practice and of the power of his weapons, he seemed, as he was engaged in striking down his foes, to bend his bow incessantly drawn to a circle whether when aiming or letting off his shafts. Indeed, that formidable bow of his, the back of whose staff was decked with gold, was seen by people to be drawn into a perpetual circle as he was employed in slaying his enemies. Then king Yudhishthira, with a couple of broad-headed shafts, cut off the bow of thy son, O thou of Kuru's race, as the latter struggled in fight. And Yudhishthira also pierced him deeply with ten excellent and foremost of shafts. Those arrows, however, touching the armour of Duryodhana, quickly broke into pieces. Then the Parthas, filled with delight surrounded Yudhishthira, like the celestials and great Rishis in days of old surrounding Sakra on the occasion of the slaughter of Vritra. Thy valiant son then, taking up another bow, addressed king Yudhishthira, the son of Pandu, saying, 'Wait, Wait,' and rushed against him. Beholding thy son thus advancing in great battle, the Panchalas, cheerfully and with hopes of victory, advanced to receive him. Then Drona, desirous of rescuing the (Kuru) king, received the rushing Panchalas, like a mountain receiving masses of rain-charged clouds driven by tempest. The battle then, O king, that took place there was exceedingly fierce, making the hair stand on end, between the Pandavas, O thou of mighty arms, and thy warriors. Dreadful was the carnage of all creatures that then took place, resembling the sport of Rudra himself (at the end of the Yuga). Then there arose a loud uproar at the place where Dhananjaya was. And that uproar, O lord, making the hair stand on end, rose above all other sounds. Thus, O mighty-armed one, progressed the battle between Arjuna and thy bowmen. Thus progressed the battle between Satyaki and thy men in the midst of thy army. And thus continued the fight between Drona and his enemies at the gate of the array. Thus, indeed, O lord of the earth, continued that carnage on the earth, when Arjuna and Drona and the mighty car-warrior Satyaki were all excited with wrath.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! राजन्! हागॆ संयुगदल्लि दुःशासननन्नु गॆद्द सात्यकियु त्वरॆमाडि धनंजयनु होगिरुवल्लिगॆ होदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुःशासनं जित्वा सात्यकिः संयुगे प्रभो।  
@@ -1002,6 +1144,11 @@ Then, O lord, Satyaki, having thus vanquished Duhsasana, quickly proceeded, O ki
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! प्रभो! इस प्रकार समरांगणमें दुःशासनपर विजय पाकर सात्यकि तत्काल ही उसी मार्गपर चल दिये, जिससे अर्जुन गये थे॥३७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि जयद्रथवध पर्वदल्लि सात्यकिप्रवेशे दुःशासनपराजय ऎन्नुव तॊंभत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

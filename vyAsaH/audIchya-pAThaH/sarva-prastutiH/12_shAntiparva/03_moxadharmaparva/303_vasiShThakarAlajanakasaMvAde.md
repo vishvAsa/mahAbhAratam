@@ -14,6 +14,11 @@ title_full = "303 प्रकृति संसर्गके कारण �
 
 प्रकृति-संसर्गके कारण जीवका अपनेको नाना प्रकारके कर्मोंका कर्ता और भोक्ता मानना एवं नाना योनियोंमें बारंबार जन्म ग्रहण करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+प्रकृति संसर्गदिंदागि जीववु तन्नन्नु नाना प्रकारद कर्मगळ कर्ता मत्तु कर्मफलगळ भोक्ता ऎंदु तिळिदु नाना योनिगळल्लि मत्तॆ मत्तॆ जन्मवन्नु स्वीकरिसुवुदु (1-48).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "303 प्रकृति संसर्गके कारण �
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'What is that which is called Undeteriorating and by attaining to which no one has to come back?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठनु हेळिदनु: “हीगॆ जीववु बोधहीननागुवुदर कारण अज्ञानवन्ने अनुसरिसुत्तदॆ. अदक्कागिये अदक्कॆ ऒंदु शरीरदिंद सहस्रारु शरीरगळ भ्रमणमाडबेकागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _वसिष्ठजी कहते हैं—_ राजन्! इस प
 What, again, is that which is called Deteriorating, and by attaining to which one has to return once more?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुणगळॊंदिगॆ संबंधवन्निट्टुकॊंडिरुवुदक्कागि गुणगळ सामर्थ्यदिंद अदु कॆलवॊम्मॆ सहस्रारु बारि तिर्यग्योनियल्लि मत्तु कॆलवॊम्मॆ देवयोनियल्लि जन्मताळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिर्यग्योनिसहस्रेषु कदाचिद् देवतास्वपि ।  
@@ -91,6 +106,11 @@ What, again, is that which is called Deteriorating, and by attaining to which on
 O slayer of foes, I ask thee the distinction that exists, O thou of mighty arms, between the Deteriorating and the Undeteriorating ones for understanding them both truly, O delighter of the Kurus, Brahmanas conversant with the Vedas speak of thee as an Ocean of knowledge. Highly-blessed Rishis and Yatis of high souls do the same. Thou hast very few days to live. When the Sun turns from the southern path for entering into the northern, thou shalt attain to thy high end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मानुष्यत्वदिंद स्वर्गक्कॆ होगुत्तानॆ मत्तु स्वर्गदिंद मनुष्यलोकक्कॆ हिंदिरुगुत्तानॆ. मनुष्यलोकदिंद ऒम्मॆम्मॆ अनंत नरकगळल्लि बीळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मानुषत्वाद् दिवं याति दिवो मानुष्यमेव च।  
@@ -110,6 +130,11 @@ O slayer of foes, I ask thee the distinction that exists, O thou of mighty arms,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रेष्मॆय हुळुवु ताने उत्पन्नपडिसिद तंतुगळिंद तन्नन्नु ताने ऎल्ल कडॆगळिंद हेगॆ कट्टिहाकिकॊळ्ळुत्तदॆयो हागॆये ई निर्गुण आत्मवू कूड ताने प्रकटगॊळिसिद प्राकृत गुणगळिंद तन्नन्नु कट्टिहाकिकॊळ्ळुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -142,6 +167,11 @@ O slayer of foes, I ask thee the distinction that exists, O thou of mighty arms,
 When thou shalt leave us, from whom shall we hear of all that is beneficial for us? Thou art the lamp of Kuru's race. Indeed thou art always blazing with the light of knowledge. O perpetuator of Kuru's race, I desire, therefore to hear all this from thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु स्वयं सुख-दुःख मॊदलाद द्वंद्वगळ रहितनागिद्दरू भिन्न-भिन्न योनिगळल्लि जन्मधारणॆ माडि सुख-दुःखगळन्नु भोगिसुत्तदॆ. अवनिगॆ ऒम्मॆ तलॆनोवागुत्तदॆ, ऒम्मॆ कण्णु नोवागुत्तदॆ, इन्नॊम्मॆ हल्लुनोवागुत्तदॆ मत्तु बेरॆ इन्नॊम्मॆ गंटलु कट्टुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वन्द्वमेति च निर्द्वन्द्वस्तासु तास्विह योनिषु।  
@@ -167,6 +197,11 @@ When thou shalt leave us, from whom shall we hear of all that is beneficial for 
 Listening to thy discourses that are always sweet like nectar, my curiosity, without being satiated is always increasing!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆये अवनु जलोदर, तृषारोग, ज्वर, गलगंड, विषूचिका, कुष्ट, अग्निदाह, सिध्मा, अपस्मार मॊदलाद रोगगळिगॆ शिकारियागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जलोदरे तृषारोगे ज्वरगण्डे विषूचके।  
@@ -188,6 +223,13 @@ Listening to thy discourses that are always sweet like nectar, my curiosity, wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नू अन्य प्रकृतिजन्य विचित्र द्वंद्वगळु शरीरिगळिगॆ उत्पन्नवागुत्तवॆ. इवॆल्लवुगळू अवन अभिमानदिंद उत्पन्नवागुत्तवॆ. ई अभिमानद कारणवे शरीरगळ मूलक माडिद कर्मगळ फलवन्नु अनुभविसुत्तानॆ. [^bmr_12_292_292_1]
+
+[^bmr_12_292_292_1]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: तिर्यग्योनिसहस्रेषु कदाचिद्देवतास्वपि।   (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,6 +277,13 @@ Listening to thy discourses that are always sweet like nectar, my curiosity, wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कर्मफलक्कॆ बद्धनाद मनुष्यनु ऒम्मॆ ऒंदे वस्त्रवन्नु उडुत्तानॆ मत्तु इन्नॊम्मॆ हरकलु हॊलसु बट्टॆयन्नु धरिसुत्तानॆ. ऒम्मॆ नॆलद मेलॆ मलगुत्तानॆ मत्तु इन्नॊम्मॆ कप्पॆयंतॆ कै-कालुगळन्नु मडिचिकॊंडु मलगुत्तानॆ. ऒम्मॆ वीरासनदल्लि कुळितुकॊळ्ळुत्तानॆ. मत्तु इन्नॊम्मॆ मुक्त आकाशद कॆळगॆ कुळितुकॊळ्ळुत्तानॆ. ऒम्मॊम्मॆ चीर मत्तु वल्कलगळन्नु धरिसुत्तानॆ. ऒम्मॆ इट्टिगॆ मत्तु कल्लिन मेलॆ मलगुत्तानॆ मत्तु कुळितुकॊळ्ळुत्तानॆ. इन्नॊम्मॆ मुळ्ळिन हासिगॆय मेलॆ. कॆलवॊम्मॆ भस्मवन्नु चॆल्लि अदर मेलॆ मलगुत्तानॆ इन्नु कॆलवॊम्मॆ नॆलद मेलॆ मलगिकॊळ्ळुत्तानॆ. कॆलवॊम्मॆ यावुदो ऒंदु मरद कॆळगॆ बिद्दिरुत्तानॆ. ऒम्मॆ युद्धभूमियल्लि, कॆलवॊम्मॆ नीरु मत्तु कॆसरिनल्लि, इन्नॊम्मॆ चौकिगळल्लि मत्तु कॆलवॊम्मॆ नानाप्रकारद हासिगॆगळ मेलॆ मलगुत्तानॆ. ऒम्मॆ मुंजद उडदारविरुव कौपीनवन्नु उडुत्तानॆ मत्तु इन्नॊम्मॆ बॆत्तलॆयागि तिरुगुत्तानॆ. ऒम्मॆ रेष्मॆ वस्त्र मत्तु इन्नॊम्मॆ कृष्णमृगचर्मवन्नु धरिसुत्तानॆ. [^bmr_12_292_292_2]
+
+[^bmr_12_292_292_2]: शुक्लवासाश्च (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुक्लवासाश्च दुर्वासाः शायी नित्यमधस्तथा।  
@@ -273,6 +322,11 @@ Listening to thy discourses that are always sweet like nectar, my curiosity, wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवॊम्मॆ सॆणबिनिंद माडिद वस्त्रवन्नु धरिसुत्तानॆ. इन्नॊम्मॆ हुलि अथवा सिंहद चर्मवन्नु धरिसुत्तानॆ. इन्नु कॆलवॊम्मॆ रेष्मॆय पीतांबरवन्नुडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शाणीवालपरीधानो व्याघ्रचर्मपरिच्छदः ।  
@@ -292,6 +346,13 @@ Listening to thy discourses that are always sweet like nectar, my curiosity, wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवॊम्मॆ कीटगळिंद उत्पन्नवाद रेष्मॆय मृदु वस्त्रवन्नु उट्टरॆ इन्नॊम्मॆ नारुमडियन्नु उडुत्तानॆ. आ अज्ञानियु इन्नू अनेक अन्य वस्त्रगळन्नु धरिसुत्तानॆ. विविध रत्नगळन्नू धरिसुत्तानॆ मत्तु विचित्र भोजनगळन्नु माडुत्तानॆ. [^bmr_12_292_292_3]
+
+[^bmr_12_292_292_3]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: फलकपरिधानश्च तथा कंटकवस्त्रधृक्।   (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -338,6 +399,11 @@ Listening to thy discourses that are always sweet like nectar, my curiosity, wit
 "Bhishma said, 'I shall, in this connection, relate to thee the old narrative of the discourse that took place between Vasishtha and king Karala of Janaka's race. Once on a time when that foremost of Rishis, viz., Vasishtha, endued with the effulgence of the Sun, was seated at his ease, king Janaka asked him about that highest knowledge which is for our supreme good.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॊम्मॆ प्रति रात्रिगॊम्मॆ ऊटमाडुत्तानॆ, ऒम्मॆ दिन-रात्रि ऒंदु बारि ऊटमाडुत्तानॆ. कॆलवॊम्मॆ दिनक्कॆ नाल्कु बारि, कॆलवॊम्मॆ ऎंटु बारि मत्तु इन्नु कॆलवॊम्मॆ आरु बारि ऊट माडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकरात्रान्तराशित्वमेककालिकभोजनम् ।  
@@ -363,6 +429,11 @@ Listening to thy discourses that are always sweet like nectar, my curiosity, wit
 Highly proficient in that department of knowledge which is concerned with the Soul and possessed of certain conclusions in respect of all branches of that science, as Maitravaruni, that foremost of Rishis, was seated the king approaching him with joined hands, asked him in humble words, well pronounced and sweet and destitute of all controversial spirit, the question,--O holy one, I desire to hear, of Supreme and Eternal Brahma by attaining to which men of wisdom have not to come back. I desire also to know that which is called Destructible and That into which this universe enters when destroyed. Indeed, what is That which is said to be indestructible, suspicious, beneficial and free from evil of every kind? [^g12_12_303_2_n1]
 
 [^g12_12_303_2_n1]: The commentator explains the compound Adhyatmagatinischayam differently.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवॊम्मॆ आरु रात्रिगळन्नु कळॆदु नंतर ऊटमाडुत्तानॆ. इन्नु कॆलवॊम्मॆ एळु, ऎंटु, हत्तु अथवा हन्नॆरडु दिनगळ नंतर ऊट माडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -396,6 +467,11 @@ Highly proficient in that department of knowledge which is concerned with the So
 "Vasishtha said, Hear, O lord of Earth, as to haw this universe is destroyed, and, of That which was never destroyed and which will never be destroyed at any time. Twelve thousand years, (according to the measure of the celestials), make a Yuga, four such Yugas taken a thousand times, make a Kalpa which measures one day of Brahman. Brahman's night also, O king, is of the same measure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवॊम्मॆ ऒंदु तिंगळवरॆगॆ उपवासदिंदिरुत्तानॆ. कॆलवॊम्मॆ फलाहारियागिरुत्तानॆ मत्तु इन्नॊम्मॆ गॆड्डॆ-गॆणसुगळन्नु तिंदुकॊंडिरुत्तानॆ. कॆलवॊम्मॆ गाळि-नीरन्नु सेविसिकॊंडिरुत्तानॆ मत्तु इन्नु कॆलवॊम्मॆ ऎळ्ळिन हिंडि, कॆलवॊम्मॆ मॊसरु मत्तु इन्नॊम्मॆ गोमयवन्नु तिंदुकॊंडिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मासोपवासी मूलाशी फलाहारस्तथैव च।  
@@ -415,6 +491,11 @@ Highly proficient in that department of knowledge which is concerned with the So
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवॊम्मॆ अवनु गोमूत्रवन्नु कुडियुववनागुत्तानॆ. कॆलवॊम्मॆ अवनु तरकारि-हूवुगळन्नु तिन्नुववनागुत्तानॆ. कॆलवॊम्मॆ पाचियन्नु तिंदुकॊंडिरुववनागुत्तानॆ. इन्नु कॆलवॊम्मॆ केवल आचमनीयवन्नु कुडिदुकॊंडिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -439,6 +520,11 @@ Highly proficient in that department of knowledge which is concerned with the So
 <details><summary>Ganguli</summary>
 
 When Brahman himself is destroyed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवॊम्मॆ ऒणगिद तरगॆलॆगळन्नु मत्तु मरदिंद बिद्द हण्णुगळन्नु तिंदुकॊंडिरुत्तानॆ. हीगॆ सिद्धियन्नु बयसि विविध कठोर नियमगळन्नु पालिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -468,6 +554,11 @@ Sambhu of formless soul and to whom the Yuga attributes of Anima, Laghima, &c, n
 The three worlds of infinite ingredients have been created by Him without assistance from any source and have been overwhelmed by him. In consequence of His manifold forms, He is said to be of universal form. Undergoing modifications He creates Himself by Himself. Endued with mighty energy, He first creates Consciousness and that Great Being called Prajapati endued with Consciousness. The Manifest (or Hiranyagarbha) is created from the Unmanifest. This is called by the learned the Creation of Knowledge. The creation of Mahan (or Virat) and Consciousness, by Hiranyagarbha, is the creation of Ignorance. Ascription of attributes (worthy of worship) and the destruction thereof, called respectively by the names of Ignorance and Knowledge by persons learned by the interpretation of the Srutis, then arose, referring to this, that, or the other of the three (viz., Akshara, Hiranyagarbha, or Virat).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवॊम्मॆ विधिवत्तागि चांद्रायण व्रतवन्नु माडुत्तानॆ मत्तु विविध चिह्नॆगळन्नु धरिसुत्तानॆ. कॆलवॊम्मॆ नाल्कू आश्रमगळ मार्गदल्लि नडॆयुत्तानॆ मत्तु इन्नु कॆलवॊम्मॆ विपरीत मार्गगळन्नू आश्रयिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चान्द्रायणानि विधिवल्लिङ्गानि विविधानि च।  
@@ -487,6 +578,13 @@ The three worlds of infinite ingredients have been created by Him without assist
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवॊम्मॆ धर्मविधिगळन्नु बिट्टिरुव पाषंडरन्नु सेविसुत्तानॆ. इन्नु कॆलवॊम्मॆ ऒब्बंटिगनागि गुहॆगळल्लि, गिरिगळल्लि, शिलॆगळ मेलॆ मत्तु झरिगळल्लि वासिसुत्तानॆ. [^bmr_12_292_292_4]
+
+[^bmr_12_292_292_4]: उपाश्रमानप्यपरान् पाषंडान् विविधानपि।   (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -535,6 +633,15 @@ Know, O king, that the creation of the (subtile) elements from consciousness is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विविध जपगळन्नु, विविध व्रतगळन्नु, विचित्र नियमगळन्नु, विविध तपस्सुगळन्नु, विविधाकारद यज्ञगळन्नू विविध विधिगळन्नू आचरिसुत्तानॆ. [^bmr_12_292_292_5] [^bmr_12_292_292_6]
+
+[^bmr_12_292_292_5]: इदक्कॆ मॊदलु ई श्लोकगळिवॆ: पुलिनानि विविक्तानि विविक्तानि वनानि च।   देवस्थानानि पुण्यानि विविक्तानि सरांसि च।।   विविक्ताश्चापि शैलानां गुहा गृहनिभोपमाः।   (गीता प्रॆस्).
+
+[^bmr_12_292_292_6]: विविक्तानि (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विविक्ताश्चापि शैलानां गुहा गृहनिभोपमाः।  
@@ -560,6 +667,11 @@ Know, O king, that the creation of the (subtile) elements from consciousness is 
 <details><summary>Ganguli</summary>
 
 In all kinds of consciousness is the fourth creation which flows modification of the third.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवॊम्मॆ व्यापार माडुत्तानॆ, कॆलवॊम्मॆ ब्राह्मण, क्षत्रिय, वैश्य, शूद्रनागिरुत्तानॆ. दीन अंध कृपणरिगॆ विविधाकारद दानगळन्नु माडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -591,6 +703,11 @@ In all kinds of consciousness is the fourth creation which flows modification of
 <details><summary>Ganguli</summary>
 
 This fourth creation comprises Wind and Light and Space and Water and Earth, with their properties of sound, touch, form, taste and scent.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अज्ञानवशनागि अवनु तन्नल्लि सत्त्व-रज-तम ई मूरु गुणगळु मत्तु धर्म-अर्थ-कामगळ अभिमानवन्निट्टुकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -646,6 +763,11 @@ This comprises the ear, the skin, the eyes, the tongue, and the nose forming the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवॊम्मॆ अवनु स्वाहा, कॆलवॊम्मॆ स्वधा, कॆलवॊम्मॆ वषट्कार, मत्तु इन्नु कॆलवॊम्मॆ नमस्कारगळन्नु माडुत्तानॆ. कॆलवॊम्मॆ यज्ञ माडिसुत्तानॆ, माडुत्तानॆ. कॆलवॊम्मॆ वेदवन्नु ओदुत्तानॆ मत्तु ओदिसुत्तानॆ. कॆलवॊम्मॆ दानमाडुत्तानॆ, दानवन्नु स्वीकरिसुत्तानॆ. हीगॆ अवनु यावुदादरॊंदु कॆलसवन्नु माडुत्तले इरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 याजनाध्यापनं दानं तथैवाहुः प्रतिग्रहम्।  
@@ -671,6 +793,11 @@ This comprises the ear, the skin, the eyes, the tongue, and the nose forming the
 These constitute the four and twenty topics that exist in the forms of all living creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जन्म ताळुत्तानॆ, मरण हॊंदुत्तानॆ. विवाद-संग्रामगळल्लि तॊडगिसिकॊळ्ळुत्तानॆ. इवॆल्लवू शुभाशुभमय कर्ममार्गवॆंदु विद्वांसरु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जन्ममृत्युविवादे च तथा विशसनेऽपि च।  
@@ -691,6 +818,13 @@ These constitute the four and twenty topics that exist in the forms of all livin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रकृति देविये महाप्रलयवन्नुंटुमाडुत्ताळॆ. दिवसांत्यदल्लि सूर्यनु हेगॆ तन्न किरणगळन्नु सॆळॆदुकॊळ्ळुत्तानो हागॆ ब्रह्मनू कूड अवन दिनद अंत्यदल्लि गुणगळॆल्लवन्नू तन्नॊळगे सॆळॆदुकॊंडु एकांगियागुत्तानॆ. [^bmr_12_292_292_7]
+
+[^bmr_12_292_292_7]: भवं प्रलयमेव च।   (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -719,6 +853,11 @@ These constitute the four and twenty topics that exist in the forms of all livin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ प्रकृतियॊडनॆ कूडिकॊंडु पुरुषनु तन्न हृदयसंतोषद आटक्कागि नाना प्रकारद रूप-गुणगळन्नु धरिसि अवुगळन्नु तन्न कर्त्यव्यवॆंदे तिळिदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेषोऽसकृत्पूर्वं क्रीडार्थमभिमन्यते ॥ ३२ ॥  
@@ -745,6 +884,11 @@ These constitute the four and twenty topics that exist in the forms of all livin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सृष्टि मत्तु प्रलयवे धर्मवागिरुव आ त्रिगुणमयी प्रकृतियन्नु विकृतगॊळिसि मूरू गुणगळ स्वामी आत्मनु कर्ममार्गदल्लि अनुरक्तनागि आ प्रकृतिय मूलक नडॆयुव प्रत्येक त्रिगुणात्मक कर्मगळन्नू तन्नदॆंदे भाविसिकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -811,6 +955,15 @@ Indeed, O king a combination of those is known as such in deities and men and Da
 "This then is the Indestructible. And since the universe, which is made up of Manifest and Unmanifest, meet with destruction, therefore, it is said to be Destructible.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ प्रकृतिय प्रेरणॆयिंद स्वभावतः सुख-दुःखादि द्वंद्वगळ पुनरावृत्तियु सदा नडॆयुत्तिरुत्तदॆ. आदरॆ जीवात्मनु अज्ञानवश इवॆल्ल द्वंद्वगळू तन्निंदले हुट्टुत्तवॆ मत्तु तन्नन्ने बाधिसुत्तवॆ ऎंदु तिळिदुकॊंडिरुत्तानॆ. नराधिप! प्रकृतियॊंदिगॆ सेरिद पुरुषनु अज्ञानवशदिंद तानु देवलोकक्कॆ होगि तन्न समस्त पुण्यफलगळन्नु भोगिसुत्तेनॆ मत्तु पूर्वजन्मदल्लि माडिद शुभाशुभ कर्मगळ फलगळन्नू भोगिसुत्तेनॆ ऎंदु अंदुकॊळ्ळुत्तानॆ. [^bmr_12_292_292_8] [^bmr_12_292_292_9]
+
+[^bmr_12_292_292_8]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: प्रकृत्या सर्ववेवेदं जगदंधीकृतं विभो।   रजसा तमसा चैव व्याप्तं सर्वमनेकधा।।   (गीता प्रॆस्).
+
+[^bmr_12_292_292_9]: धावंते (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं द्वन्द्वान्यथैतानि समावर्तन्ति नित्यशः।  
@@ -840,6 +993,11 @@ Indeed, O king a combination of those is known as such in deities and men and Da
 The very Being called Mahan who is the eldest-born is always spoken of as an instance of the Destructible.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नु तनगॆ सुखक्कॆ साधनवाद पुण्यकर्मगळन्ने माडबेकु. सुकृतगळन्नु ऒम्मॆयादरू माडिदरॆ तनगॆ आजीवन सुखवुंटागुत्तदॆ मत्तु भविष्यदल्लि प्रत्येक जन्मगळल्लियू सुखवु दॊरॆयुत्तदॆ ऎंदु योचिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखमेव तु कर्तव्यं सकृत् कृत्वा सुखं मम।  
@@ -859,6 +1017,11 @@ The very Being called Mahan who is the eldest-born is always spoken of as an ins
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई जन्मदल्लि तानु पापकर्मगळन्नॆसगिदरॆ तनगॆ इल्लियू अनंत दुःखवन्नु अनुभविसबेकागुत्तदॆ. ई मानव जन्मवु महा दुःखगळिंद तुंबिदॆ. इल्लदिद्दरॆ पापद फलवागि नरकदल्लिये मुळुगिरबेकागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -885,6 +1048,11 @@ The very Being called Mahan who is the eldest-born is always spoken of as an ins
 I have now told thee, O monarch, all that thou hadst asked me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दीर्घकालद नंतर नरकदिंद बिडुगडॆयाद मेलॆ तानु पुनः मनुष्यलोकदल्लि जन्मताळुत्तेनॆ. मनुष्ययोनियल्लि माडिद पुण्यद फलस्वरूपवागि देवयोनियल्लि हुट्टुत्तेनॆ मत्तु पुण्य क्षीणवाद नंतर पुनः मानव शरीरदल्लि जन्म ताळुत्तेनॆ. हीगॆ मत्तॆ मत्तॆ आ जीववु मानव योनियिंद नरक मत्तु नरकदिंद मानव योनिगॆ बंदु-होगुत्तिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निरयाच्चापि मानुष्यं कालेनैष्याम्यहं पुनः।  
@@ -905,6 +1073,11 @@ I have now told thee, O monarch, all that thou hadst asked me.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्नदल्लद गुणगळिंद आवृतनाद अवनु नित्यवू हीगॆये तिळिदुकॊंडु कॆलवॊम्मॆ देवतॆगळल्लि, कॆलवॊम्मॆ मनुष्यरल्लि मत्तु कॆलवॊम्मॆ नरकदल्लि  संचरिसुत्तिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -938,6 +1111,11 @@ I have now told thee, O monarch, all that thou hadst asked me.
 Transcending the four and twenty topics already adverted to is the twenty-fifth called Vishnu. That Vishnu in consequence of the absence of all attributes, is not a topic (of knowledge) though as then which pervades all the topics, he has been called so by the wise. Since that which is destructible has caused all this that is Manifest, therefore, all this is endued with form. The twenty-fourth, which is Prakriti, is said to preside over all this (which has sprung from her modifications). The twenty-fifth, which is Vishnu, is formless and, therefore, cannot be said to preside over the universe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ममत्वदिंद आवृतनागि, सहस्रारु कोटि सृष्टिपर्यंत नश्वर शरीरगळल्लिये नित्यवू सुत्तुत्तिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममत्वेनावृतो नित्यं तत्रैव परिवर्तते ॥ ४३ ॥  
@@ -963,6 +1141,11 @@ Transcending the four and twenty topics already adverted to is the twenty-fifth 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ शुभाशुभफलगळन्नु नीडुव कर्मगळन्नु माडुत्तिरुत्तानॆ मत्तु अवुगळ फलवन्नु मूरू लोकगळल्लि शरीरधारणॆमाडि अनुभविसुत्तिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -993,6 +1176,11 @@ Transcending the four and twenty topics already adverted to is the twenty-fifth 
 <details><summary>Ganguli</summary>
 
 It is that Unmanifest (Prakriti), which, when endued with body (in consequence of union with Chit) dwells in the hearts of all creatures endued with body.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वास्तववागि प्रकृतिये शुभाशुभ फलगळन्नु नीडुव कर्मगळन्नु माडुत्तदॆ मत्तु मूरु लोकगळल्लि इच्छानुसार संचरिसुव प्रकृतिये आ कर्मफलगळन्नु भोगिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1027,6 +1215,11 @@ It is that Unmanifest (Prakriti), which, when endued with body (in consequence o
 As regards eternal Chetana (the Indestructible), although he is without attributes and without form, yet he (in consequence of a union with Prakriti) assumes all forms. Uniting with Prakriti which has the attributes of birth and death, he also assumes the attributes of birth and death. And in consequence of such union he becomes an object of perception and though in reality divested of all attributes yet he comes to be invested therewith. It is in this way that the Mahan-Soul (Hiranyagarbha), becoming united with Prakriti and invested with Ignorance, undergoes modifications and becomes conscious of Self. Uniting with the attributes of Sattwa and Rajas and Tamas, he becomes identified with diverse creatures belonging to diverse orders of Being, in consequence of his forgetfulness and his waiting upon Ignorance. In consequence of his birth and destruction arising from the fact of his dwelling in upon with Prakriti, he thinks himself to be no other than what he apparently is. Regarding himself as this or that, he follows the attributes of Sattwa, Rajas, and Tamas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तिर्यग्योनि, मनुष्ययोनि मत्तु देवलोकदल्लि देवयोनि – इवे कर्मफलभोगद मूरु स्थानगळु. इवु मूरू प्राकृत स्थानगळॆंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिर्यग्योनिमनुष्यत्वं देवलोके तथैव च।  
@@ -1047,6 +1240,11 @@ As regards eternal Chetana (the Indestructible), although he is without attribut
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रकृतियन्नु लिंगरहित ऎंदु हेळुत्तारॆ. आदरॆ विशेष हेतुगळ मूलक नावु अदर अनुमान माडबहुदु. हागॆये अनुमानद मूलकवे नमगॆ पुरुषन स्वरूपद अरिवु अर्थात् अवन ज्ञानवुंटागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलिङ्गां प्रकृतिं त्वाहुर्लिङ्गैरनुमिमीमहे ।  
@@ -1066,6 +1264,11 @@ As regards eternal Chetana (the Indestructible), although he is without attribut
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वयं छिद्ररहितनागिद्दरू प्रकृतिनिर्मित चिह्नस्वरूप विभिन्न शरीरगळ अवलंबितनागि छिद्रगळिंद कूडिरुव इंद्रियगळ अधिष्ठातनागिद्दुकॊंडु अवुगळ कर्मगळन्नु तन्नदॆंदे तिळिदुकॊंडिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1098,6 +1301,11 @@ As regards eternal Chetana (the Indestructible), although he is without attribut
 Under the influence of Tamas, he attains to diverse kinds of conditions that are affected by Tamas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रोत्रादि पंच ज्ञानेंद्रियगळु मत्तु वाक् आदि ऐदु कर्मेंद्रियगळु तम्म तम्म गुणगळॊंदिगॆ गुणमय शरीरदल्लि कार्यगतवागिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रोत्रादीनि तु सर्वाणि पञ्चकर्मेन्द्रियाण्यथ।  
@@ -1123,6 +1331,11 @@ Under the influence of Tamas, he attains to diverse kinds of conditions that are
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ जीववु वास्तववागि इंद्रिय रहितनागिद्दरू ताने ई ऎल्ल कर्मगळन्नू माडुत्तिद्देनॆ मत्तु तन्नल्लिये ई ऎल्ल इंद्रियगळू इवॆ ऎंदु तिळिदुकॊळ्ळुत्तानॆ. हीगॆ अवनु छिद्ररहितनागिद्दरू तन्नन्नु छिद्रयुक्तनॆंदु तिळिदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1155,6 +1368,11 @@ Under the influence of Tamas, he attains to diverse kinds of conditions that are
 Under the influence of Rajas and Sattwa, he attains similarly to conditions that are affected by Rajas and Sattwa. There are three colours in all, viz., White, Red, and Dark. All those colours appertain to Prakriti (so that He it is who becomes White or Red or Dark according as the nature of the Prakriti with which is He becomes identified for the time being). Through Tamas one goes to hell. Through Rajas one attains to and remains in the status of humanity. Through Sattwa, people ascend to the regions of the deities and become sharers of great felicity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लिंगरहितनागिद्दरू तन्नन्नु लिंगयुक्तनागिद्देनॆंदु तिळिदुकॊळ्ळुत्तानॆ. कालधर्म रहितनागिद्दरू कालधर्मियॆंदु तिळिदुकॊळ्ळुत्तानॆ. सत्त्वक्कॆ भिन्ननागिद्दरू सत्त्वरूपियॆंदु तिळिदुकॊळ्ळुत्तानॆ. हागॆये महाभूतादि तत्त्वगळिंद रहितनागिद्दरू तन्नन्नु तत्त्वस्वरूपी ऎंदु तिळिदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलिङ्गो लिङ्गमात्मानमकालः कालमात्मनः ।  
@@ -1178,6 +1396,11 @@ Under the influence of Rajas and Sattwa, he attains similarly to conditions that
 <details><summary>Ganguli</summary>
 
 By adhering to sin continuously one sinks into the intermediate order of beings. By acting both righteously and sinfully one attains to the status of the deities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु सर्वथा मृत्युरहितनु. आदरू तन्नन्नु मृत्युग्रस्तनॆंदु तिळिदुकॊंडिरुत्तानॆ. अचरनागिद्दरू चरनॆंदु तिळियुत्तानॆ. क्षेत्रदिंद भिन्ननागिद्दरू क्षेत्रवॆंदे तिळिदुकॊळ्ळुत्तानॆ. सृष्टिगू तनगू यावुदे संबंधविल्लदे इद्दरू सृष्टियु तन्नदे ऎंदु तिळिदुकॊंडिरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1208,6 +1431,11 @@ In this way the twenty-fifth, viz., Akshara (the Indestructible), the wise say, 
 [^g12_12_303_4_n1]: The meanings of such verses depend upon the grammatical significations of certain words that are used. They can scarcely be rendered accurately into any other language not derived from Sanskrit. What is said here is that it is Prakriti which must be said to be the Adhishthatri of the universe. Vishnu is not so. Vishnu, Brahma, Akshara, or the Indestructible, however, is said to cover or pervade the universe (vyapnoti). Vishnu is Vyapka but not Adhishthatri.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु ऎंदू तपवन्नाचरिसदे इद्दरू तन्नन्नु तपस्वी ऎंदु तिळियुत्तानॆ. ऎंदू होगि-बंदु माडदे इद्दरू तन्नन्नु होगि-बरुववनु ऎंदु तिळियुत्तानॆ. संसाररहितनागिद्दरू तन्नन्नु संसारी ऎंदु  तिळिदुकॊंडिरुत्तानॆ. निर्भयनागिद्दरू तन्नन्नु भयभीतनॆंदु तिळिदुकॊंडिरुत्तानॆ. अक्षर अविनाशियागिद्दरू तन्नन्नु क्षर नाशनीय ऎंदु तिळिदिरुत्तानॆ. बुद्धिगिंत भिन्ननागिद्दरू बुद्धिवंतनॆंब अभिमानवन्निट्टुकॊंडिरुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतपास्तप आत्मानमगतिर्गतिमात्मनः ।  
@@ -1218,6 +1446,11 @@ In this way the twenty-fifth, viz., Akshara (the Indestructible), the wise say, 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वह कभी तप नहीं करता तो भी अपनेको तपस्वी मानता है। कहीं गमन नहीं करता तो भी अपनेको आने-जानेवाला समझता है। संसाररहित होकर भी अपनेको संसारी और निर्भय होकर भी अपनेको भयभीत मानता है। यद्यपि वह अक्षर (अविनाशी) है तो भी अपनेको क्षर (नाशवान्) समझता है तथा बुद्धिसे परे होनेपर भी बुद्धिमत्ताका अभिमान रखता है॥५३-५४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि वसिष्ठकरालजनकसंवाद ऎन्नुव इन्नूरातॊंभत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

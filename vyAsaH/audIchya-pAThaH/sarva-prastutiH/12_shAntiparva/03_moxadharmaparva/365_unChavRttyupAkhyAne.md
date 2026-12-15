@@ -14,6 +14,11 @@ title_full = "365 नागराजसे विदा ले ब्राह�
 
 नागराजसे विदा ले ब्राह्मणका च्यवनमुनिसे उञ्छवृत्तिकी दीक्षा लेकर साधनपरायण होना और इस कथाकी परम्पराका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नागराजनिंद बीळ्कॊंड ब्राह्मणनु च्यवन महर्षियिंद उंछवृत्तिय दीक्षॆयन्नु पडॆदु साधनपरायणनागुवुदु मत्तु उंचवृत्युपाख्यानद समाप्ति (1-9).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ NOTE: There was no section CCLXIV in the source edition.--JBH
 "Bhishma said, 'Having saluted that foremost of Nagas in this way, the Brahmana (named Dharmaranya), firmly resolved to follow the Unccha mode of life, proceeded to the presence, O king, of Chyavana of Bhrigu's race, from desire of being formally instructed and initiated in that vow. Chyavana performed the Samskara rites of the Brahmana and formally initiated him into the Unccha mode of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजन्! आ उरगश्रेष्ठनिंद अनुमतियन्नु पडॆदु कृतनिश्चयनाद ब्राह्मणनु दीक्षाकांक्षियागि च्यवन भार्गवन मॊरॆहॊक्कनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चामन्त्र्योरगश्रेष्ठं ब्राह्मणः कृतनिश्चयः।  
@@ -61,6 +71,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवनिंद संस्कारवन्नु पडॆदु अवनु धर्मदल्लिये नॆलॆगॊंडनु. ई कथॆयन्नु अवनु च्यवननिगू हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -87,6 +102,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 The son of Bhrigu, O monarch, recited this history to king Janaka in his place. King Janaka, in his turn, narrated it to the celestial Rishi Narada of high soul. The celestial Rishi Narada too, of stainless acts, repairing on one occasion to the abode of Indra, the chief of the deities, gave to Indra this history upon being asked by him. The chief of the celestials, having obtained it thus from Narada, recited this blessed history to a conclave consisting of all the foremost Brahmanas, O monarch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! भार्गवनू कूड जनकन निवेशनदल्लि ई पुण्य कथॆयन्नु महात्म नारदनिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भार्गवेणापि राजेन्द्र जनकस्य निवेशने।  
@@ -106,6 +126,11 @@ The son of Bhrigu, O monarch, recited this history to king Janaka in his place. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! राजेंद्र! नारदनु देवेंद्रन निवेशनदल्लि आ अक्लिष्टकर्मियु केळलु अवनिगॆ ई कथॆयन्नु हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +157,11 @@ The son of Bhrigu, O monarch, recited this history to king Janaka in his place. 
 On the occasion, again, of my dreadful encounter with Rama of Bhrigu's race (on the field of Kurukshetra), the celestial Vasus, O king, recited this history to me. Asked by thee, O foremost of righteous men, I have recited this history that is excellent and sacred and fraught with great merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वसुधाधिप! हिंदॆ देवराजनु ई शुभ कथॆयन्नु समस्थ वसुगळिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवराजेन च पुरा कथितैषा कथा शुभा।  
@@ -151,6 +181,11 @@ On the occasion, again, of my dreadful encounter with Rama of Bhrigu's race (on 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! रामनॊंदिगॆ नन्न दारुण युद्धवु नडॆयुत्तिद्दाग वसुगळु ननगॆ ई कथॆयन्नु हेळिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -177,6 +212,11 @@ On the occasion, again, of my dreadful encounter with Rama of Bhrigu's race (on 
 Thou hadst asked me about that constitutes the highest duty, O king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! धर्मभृतरल्लि श्रेष्ठ! नीनु केळलु ई पुण्य धर्मद कथॆयन्नु नानु निनगॆ इद्दहागॆ हेळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृच्छमानाय तत्त्वेन मया चैवोत्तमा तव।  
@@ -196,6 +236,11 @@ Thou hadst asked me about that constitutes the highest duty, O king.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! नृप! नीनु केळिद परम धर्मवे इदु. आ धीर ब्राह्मणनु अनाकांक्षियागि धर्मार्थगळल्लि निरतनागिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -224,6 +269,11 @@ Thou hadst asked me about that constitutes the highest duty, O king.
 This history is my answer to thy query. A brave man he was, O monarch, that betook himself to the practice of the Unccha vow in this way, without expectation of any fruit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भुजगपतियु उपदेशिसिदन्नु आचरिसुवुदे तन्न कर्तव्यवॆंदु भाविसि अवनु उंचवृत्तियन्नु आचरिसलु दृढनिश्चयवन्नु माडिदनु. नंतर अवनु इन्नॊंदु वनक्कॆ होगि यमनियम समाहितनागि उंचशिलाव्रतद प्रकार नियमित आहारवन्नु भुंजिसुत्तिद्दु अदरिंदले सिद्धियन्नु पडॆदुकॊंडनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च किल कृतनिश्चयो द्विजो  
@@ -235,6 +285,14 @@ This history is my answer to thy query. A brave man he was, O monarch, that beto
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नागराजके उपदेशके अनुसार अपने कर्तव्यको समझकर उस ब्राह्मणने उसके पालनका दृढ़ निश्चय कर लिया और दूसरे वनमें जाकर उञ्छशिलवृत्तिसे प्राप्त हुए परिमित अन्नका भोजन करता हुआ यम-नियमका पालन करने लगा॥९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि उंचवृत्युपाख्यान ऎन्नुव मुन्नूराऐवत्मूरने अध्यायवु.  
+इदु श्री महाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्ववु।  
+इदु श्री महाभारतदल्लि शांति पर्ववु।।  
+इदूवरॆगिन ऒट्टु महापर्वगळु – 12/18, उपपर्वगळु-86/100, अध्यायगळु-1681/1995, श्लोकगळु-62873/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "059 भगवान् श्रीकृष्णका द्व
 
 भगवान् श्रीकृष्णका द्वारकामें जाकर रैवतक पर्वतपर महोत्सवमें सम्मिलित होना और सबसे मिलना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्वारवतियल्लि रैवतक उत्सवद वर्णनॆ (1-14). नेरवागि अल्लिगॆ बंद कृष्णनु तंदॆ वसुदेवनन्नु संदर्शिसिदुदु (15-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "059 भगवान् श्रीकृष्णका द्व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “द्विजसत्तम! उत्तंकनिगॆ वरवन्नित्त नंतर महाबाहु महायशस्वि गोविंदनु एनु माडिदनु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -66,6 +76,11 @@ _जनमेजयने पूछा—_ द्विजश्रेष्ठ!
 "Vaisampayana said, 'Having granted that boon to Utanka, Govinda, accompanied by Satyaki, proceeded to Dwaraka on his car drawn by his large steeds endued with great speed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “उत्तंकनिगॆ वरवन्नित्तु सात्यकियॊडनॆ महाहयगळ शीघ्र वेगदॊंदिगॆ गोविंदनु द्वारकॆगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तङ्काय वरं दत्त्वा प्रायात् सात्यकिना सह।  
@@ -98,6 +113,13 @@ _वैशम्पायनजीने कहा—_ उत्तंकको 
 <details><summary>Ganguli</summary>
 
 Passing many lakes and rivers and forests and hills, he at last came upon the delightful city of Dwaravati. It was at the time, O king, when the festival of Raivataka had begun, that he of eyes like lotus-petals arrived with Satyaki as his companion. Adorned with many beautiful things and covered with diverse Koshas made of jewels and gems, the Raivataka hill shone, O king, with great splendour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विविध सरोवरगळन्नू, नदिगळन्नू मत्तु वनगळन्नू दाटि अवनु रम्य द्वारवती पुरवन्नु तलुपिदनु.
+
+महाराज! रैवतक गिरियल्लि नडॆयुत्तिद्द महा उत्सवक्कॆ पुंडरीकाक्षनु युयुधान सात्यकियॊडनॆ नेरवागि होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -135,6 +157,11 @@ Passing many lakes and rivers and forests and hills, he at last came upon the de
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! आ गिरियादरो नाना रूप-बण्णगळिंद, सुवर्णदिंद माडिद्द डेरॆगळिंद ऎल्लॆल्लू अलंकृतवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलंकृतस्तु स गिरिर्नानारूपैर्विचित्रितैः ।  
@@ -166,6 +193,11 @@ Passing many lakes and rivers and forests and hills, he at last came upon the de
 That high mountain, decked with excellent garlands of gold and gay festoons of flowers, with many large trees that looked like the Kalpa trees of Indra's garden, and with many golden poles on which were lighted lamps, shone in beauty through day and night.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रेष्ठवू सुमनोहरवू आद सुवर्ण हारगळिंदलू, वस्त्रगळिंदलू आ महाशैलवु अलंकृतगॊंडित्तु. सुत्तलू कल्पवृक्षगळिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काञ्चनस्रग्भिरग्र्याभिः सुमनोभिस्तथैव च ।  
@@ -185,6 +217,11 @@ That high mountain, decked with excellent garlands of gold and gay festoons of f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुवर्णमय दीपवृक्षगळिंद आ पर्वतद गुहॆ-चिलुमॆगळ प्रदेशगळल्लि सदा हगलागिरुवंतॆये काणुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +253,11 @@ That high mountain, decked with excellent garlands of gold and gay festoons of f
 By the caves and fountains the light was so great that it seemed to be broad day. On all sides beautiful flags waved on the air with little bells that jingled continuously. The entire hill resounded with the melodious songs of men and women. Raivataka presented a most charming prospect like Meru with all his jewels and gems.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुत्तलू हाराडुत्तिद्द घंटॆगळिंद कूडिद पताकॆगळिंदलू मत्तु स्त्री-पुरुषर गुंपुमातुगळिंदलू संगीतमयवागिद्द आ पर्वतवु मुनिगणगळिंद कंगॊळिसुव मेरु पर्वतदंतॆ प्रेक्षणीयवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पताकाभिर्विचित्राभिः सघण्टाभिः समन्ततः ।  
@@ -240,6 +282,11 @@ By the caves and fountains the light was so great that it seemed to be broad day
 <details><summary>Ganguli</summary>
 
 Men and women, excited and filled with delight, O Bharata, sang aloud.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आ पर्वतेंद्रन मेलॆ संतसदिंद मत्तेरिद स्त्री-पुरुषर गायनगळु आकाशवन्नु तट्टुत्तिरुववो ऎंबंतॆ केळिबरुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -272,6 +319,11 @@ Men and women, excited and filled with delight, O Bharata, sang aloud.
 <details><summary>Ganguli</summary>
 
 The swell of music that thus rose from that foremost of mountains seemed to touch the very heavens. Everywhere were heard spouts and loud whoops of men who were in all stages of excitement. The cackle of thousands of voices made that mountain delightful and charming. It was adorned with many shops and stalls filled with diverse viands and enjoyable articles.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रमत्त, मत्त मत्तु सम्मत्त गुंपुगळ किल-किल शब्धगळिंद आ पर्वतवु सुमनोहरवागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -313,6 +365,13 @@ The swell of music that thus rose from that foremost of mountains seemed to touc
 There were heaps of cloths and garlands, and the music of Vinas and flutes and Mridangas was heard everywhere.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु अंगडि-मारुकट्टॆगळिंदलू, रम्यवाद भक्ष-भोज्य विहारगळिंदलू, वस्त्र-मालॆगळ राशिगळिंदलू, वेणु-मृदंग वादिगळिंदलू तुंबिहोगित्तु.
+
+सुरा-मैरेय मिश्रित भक्ष्य-भोज्यगळन्नु दीन-अंध-कृपणरिगॆ निरंतरवागि नीडुत्तिद्द आ महागिरिय महोत्सवु परमकल्याणयुक्तवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विपणापणवान् रम्यो भक्ष्यभोज्यविहारवान् ॥ ११ ॥  
@@ -350,6 +409,11 @@ There were heaps of cloths and garlands, and the music of Vinas and flutes and M
 <details><summary>Ganguli</summary>
 
 Food mixed with wines of diverse kinds was stored here and there. Gifts were being ceaselessly made to those that were distressed, or blind, or helpless. In consequence of all this, the festival of that mountain became highly auspicious. There were many sacred abodes built on the breast of that mountain, O hero, within which resided many men of righteous deeds. Even thus did the heroes of Vrishni's race sport in that festival of Raivataka. Equipt with those mansions, that mountain shone like a second Heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वीर! अल्लि पुण्यकर्मिगळु वासिसलु पुण्य शिबिरगळिद्दवु. आ रैवतकद महोत्सवदल्लि वृष्णिवीरर विहारक्कागि निर्मिसिद्द आ भवन-संकीर्णगळिंद अदु देवलोकदंतॆये कंगॊळिसुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -451,6 +515,11 @@ _देवता और गन्धर्व बोले—_ भगवन्! 
 Worshipped (by his relatives), Krishna then entered a beautiful mansion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आग कृष्णन सान्निध्यवन्नु पडॆद आ शैलराजनु इंद्रन अरमनॆयंतॆये कंगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति स्तुतेऽमानुषैश्च पूजिते देवकीसुते।)  
@@ -474,6 +543,11 @@ _वैशम्पायनजी कहते हैं—_ इस प्र�
 <details><summary>Ganguli</summary>
 
 Satyaki also went to his own quarters with a delighted soul. Govinda entered his residence after a long absence, having accomplished feats of great difficulty like Vasava amid the Danava host.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग पूजिसल्पट्टु गोविंदनु शुभ भवनवन्नु प्रवेशिसिदनु. सात्यकियू कूड तन्न भवनवन्नु प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -501,6 +575,11 @@ Satyaki also went to his own quarters with a delighted soul. Govinda entered his
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दानवरन्नु संहरिसिद इंद्रनंतॆ दुष्कर कर्मवन्नु माडि दीर्घ प्रवासद नंतर हिंदिरुगिद कृष्णनु हृष्टात्मनागि तन्न भवनवन्नु प्रवेशिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -531,6 +610,11 @@ Satyaki also went to his own quarters with a delighted soul. Govinda entered his
 <details><summary>Ganguli</summary>
 
 The heroes of the Bhoja, Vrishni, and Andhaka races, all came forward to receive that high-souled one like the deities advancing to receive him of a hundred sacrifices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु शतक्रतु इंद्रनन्नु हेगो हागॆ भोज-वृष्णि-अंधकरु मुंदॆहोगि महात्म वार्ष्णेयनन्नु स्वागतिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -564,6 +648,11 @@ The heroes of the Bhoja, Vrishni, and Andhaka races, all came forward to receive
 Endued with great intelligence, he honoured them in return and enquired after their welfare. With a gratified heart he then saluted his father and mother. The mighty-armed hero was embraced by both of them and comforted too (by numerous evidences of affection).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरन्नू गौरविसि, अवर कुशलगळन्नु केळि मेधावी कृष्णनु प्रीतनागि तन्न तंदॆ-तायंदिरन्नु अभिवादिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तानभ्यर्च्य मेधावी पृष्ट्वा च कुशलं तदा।  
@@ -591,6 +680,11 @@ Endued with great intelligence, he honoured them in return and enquired after th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बरू अवनन्नु तब्बिकॊंडु संतैसिदरु. अवरॊंदिगॆ कुळितुकॊंड महाभुज कृष्णन सुत्तलू सर्व वृर्ष्णिगळू कुळितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताभ्यां स सम्परिष्वक्तः सान्त्वितश्च महाभुजः।  
@@ -616,6 +710,11 @@ Endued with great intelligence, he honoured them in return and enquired after th
 He then took his seat with all the Vrishnis sitting around him. Having washed his feet and dispelled his fatigue, Krishna of mighty energy, as he sat there, then recounted the chief incidents of the great battle in answer to the questions put to him by his sire.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कैकालुगळन्नु तॊळॆदुकॊंडु विश्रांतिपडॆद कृष्णनु तंदॆय प्रश्नॆगॆ महायुद्धद कुरितु हेळतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विश्रान्तो महातेजाः कृतपादावनेजनः।  
@@ -625,6 +724,11 @@ He then took his seat with all the Vrishnis sitting around him. Having washed hi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महातेजस्वी श्रीकृष्ण जब हाथ-पैर धोकर विश्राम कर चुके, तब पिताके पूछनेपर उन्होंने उस महायुद्धकी सारी घटना कह सुनायी॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि कृष्णस्यद्वारकाप्रवेश ऎन्नुव ऐवत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

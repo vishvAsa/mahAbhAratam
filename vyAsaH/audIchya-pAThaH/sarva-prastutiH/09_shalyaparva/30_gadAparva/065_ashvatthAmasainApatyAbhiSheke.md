@@ -14,6 +14,11 @@ title_full = "065 दुर्योधनकी दशा देखकर अ�
 
 दुर्योधनकी दशा देखकर अश्वत्थामाका विषाद, प्रतिज्ञा और सेनापतिके पदपर अभिषेक
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृप-अश्वत्थाम-कृतवर्मरु दुर्योधननु हतनादुदन्नु केळि रणरंगक्कॆ बंदु अवनन्नु नोडिदुदु (1-10). अश्वत्थामन वाक्य (11-19). दुर्योधन वाक्य (20-30). अश्वत्थामनिगॆ कुरुसेनापत्यद अभिषेक (31-43).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -35,6 +40,11 @@ title_full = "065 दुर्योधनकी दशा देखकर अ�
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Having heard of Duryodhana's fall from the messengers, those mighty car-warriors, the unslain remnant of the Kaurava army, exceedingly wounded with keen shafts, and maces and lances and darts, those three, Ashvatthama and Kripa and Kritavarma of the Satwata race, came quickly on their fleet steeds to the field of battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! वार्तावाहिगळिंद दुर्योधननु हतनादनॆंदु केळि हतरागदे उळिदिद्द आदरॆ निशित बाणगळिंद, गदॆ-तोमर-शक्तिगळ हॊडॆतदिंद गायगॊंडिद्द कौरवर महारथरु – अश्वत्थाम, कृप मत्तु सात्वत कृतवर्मरु – त्वरॆमाडि वेगशाली कुदुरॆगळॊंदिगॆ रणरंगवन्नु तलुपिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -82,6 +92,15 @@ _संजय कहते हैं—_ राजन्! संदेशवा�
 They beheld there the high-souled son of Dhritarashtra prostrate on the ground like a gigantic Sala tree laid low in the forest by a tempest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवरु चंडमारुतदिंद वनदल्लि मुरिदुबिद्द महाशाल वृक्षदंतॆ कॆळगॆ बिद्दिद्द महात्म धार्तराष्ट्रनन्नु नोडिदरु.
+
+अरण्यदल्लि व्याधनिंद कॆळगुरुळिसल्पट्ट महागजदंतॆ अवनु रक्तदल्लि तोय्दुहोगि नॆलदमेलॆ चडपडिसुत्तिद्दनु.
+
+रक्तद कोडियल्लिये मुळुगि होगि प्राणसंकटदिंद हॊरळाडुत्तिद्द अवनु तन्न इच्छॆयिंदले कॆळगॆ बिद्दिद्द सूर्यन चक्रदंतॆ काणुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रापश्यन् महात्मानं धार्तराष्ट्रं निपातितम् ॥ ३ ॥  
@@ -117,6 +136,11 @@ They beheld there the high-souled son of Dhritarashtra prostrate on the ground l
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मेलॆद्द भिरुगाळियिंद ऒणगिद सागरदंतॆ मत्तु हिमदिंद आवृतवाद आकाशमंडलदिंद कूडिद पूर्णचंद्रनंतॆ दुर्योधननु काणुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदृच्छया निपतितं चक्रमादित्यगोचरम् ।  
@@ -149,6 +173,11 @@ They beheld there the high-souled son of Dhritarashtra prostrate on the ground l
 They beheld him writhing on the bare ground and covered with blood even like a mighty elephant in the forest laid low by a hunter. They saw him weltering in agony and bathed in profuse streams of blood.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातंगसम विक्रमियागिद्द आ दीर्घभुज नृपतिसत्तमनु धूळिनिंद तुंबिहोगिद्दु, धनवन्नु कसिदुकॊळ्ळुव इच्छॆयिंद सेवकरु मुत्तुवंतॆ सुत्तलू घोर भूतगणगळिंदलू मांसाशि मृग-पक्षिगळिंदलू आवृतनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृतं भूतगणैर्घोरैः क्रव्यादैश्च समन्ततः।  
@@ -174,6 +203,11 @@ They beheld him writhing on the bare ground and covered with blood even like a m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆळगुरुळि सिट्टाद व्याघ्रनंतिद्द आ नरव्याघ्रन क्रोधदिंद गंटुकट्टिद्द हुब्बुगळु बायियवरॆगू प्रसरिसिद्दवु. कण्णुगळु हॊरचाचिदंतिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +240,11 @@ They beheld him writhing on the bare ground and covered with blood even like a m
 Indeed, they saw him lying on the ground like the sun dropped on the earth or like the ocean dried by a mighty wind, or like the full Moon in the firmament with his disc shrouded by a fog. Equal to an elephant in prowess and possessed of long arms, the king lay on the earth, covered with dust. Around him were many terrible creatures and carnivorous animals like wealth-coveting dependants around a monarch in state. His forehead was contracted into furrows of rage and his eyes were rolling in wrath. They beheld the king, that tiger among men, full of rage, like a tiger struck down (by hunters). Those great archers Kripa and others, beholding the monarch laid low on the Earth, became stupefied. Alighting from their cars, they ran towards the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूतलदल्लि बिद्दिरुव आ नृपनन्नु कंडु कृपने मॊदलाद आ महेष्वास महारथरिगॆ मोहवु आवेशगॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तं दृष्ट्वा महेष्वासं भूतले पतितं नृपम्।  
@@ -229,6 +268,11 @@ Indeed, they saw him lying on the ground like the sun dropped on the earth or li
 <details><summary>Ganguli</summary>
 
 Seeing Duryodhana, all of them sat on the earth around him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रथदिंद कॆळगिळिदु राजसन्निधिगॆ ओडिबंदु दुर्योधननन्नु नोडि ऎल्लरू नॆलद मेलॆ कुळितुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -262,6 +306,11 @@ Seeing Duryodhana, all of them sat on the earth around him.
 Then Drona's son, O monarch, with tearful eyes and breathing like a snake, said these words unto that chief of Bharata's race, that foremost of all the kings on earth, "Truly, there is nothing stable in the world of men, since thou, O tiger among men, liest on the bare earth, stained with dust!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आग कंबनिदुंबिद कण्णुगळिंद कूडिद्द द्रौणियु निट्टुसिरु बिडुत्ता सर्व लोकेश्वरेश्वर भरतश्रेष्ठनिगॆ हीगॆंदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रौणिर्महाराज बाष्पपूर्णेक्षणः श्वसन्।  
@@ -281,6 +330,11 @@ Then Drona's son, O monarch, with tearful eyes and breathing like a snake, said 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“पुरुषव्याघ्र! निन्नंतवने कॆसरिनल्लि हॊरळाडुत्तिरुवंतायितॆंदरॆ मनुष्यनिगॆ सहिसलागदंतहदु किंचित्तू इल्लवॆंदायितल्लवे?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -305,6 +359,11 @@ Then Drona's son, O monarch, with tearful eyes and breathing like a snake, said 
 <details><summary>Ganguli</summary>
 
 Thou wert a king who had laid thy commands on the whole Earth! Why then, O foremost of monarchs, dost thou lie alone on the bare ground in such a lonely wilderness?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! हिंदॆ नृपतियागि इडी मेदिनिगे आज्ञॆनीडुत्तिद्द नीनु इंदु एकांगियागि निर्जन वनदल्लि हेगिरुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -332,6 +391,11 @@ Thou wert a king who had laid thy commands on the whole Earth! Why then, O forem
 I do not see Duhshasana beside thee, nor the great car-warrior Karna, nor those friends of thine numbering in hundreds!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! दुःशासननन्नु काणुत्तिल्ल. महारथ कर्णनू काणुत्तिल्ल. सर्व सुहृद्गणगळन्नू काणुत्तिल्ल! इदेनागिहोयितु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनं न पश्यामि नापि कर्णं महारथम्।  
@@ -351,6 +415,11 @@ I do not see Duhshasana beside thee, nor the great car-warrior Karna, nor those 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆसरिनल्लि हॊरळाडुत्ता नीनु मलगिरुवुदन्नु नोडिदरॆ कृतांतनु लोकगळन्नु नडॆसुव मत्तु दुःखवन्नु तंदॊड्डुव बगॆयन्नु अरितुकॊळ्ळुवुदु कष्टसाध्य ऎंदॆनिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -377,6 +446,11 @@ I do not see Duhshasana beside thee, nor the great car-warrior Karna, nor those 
 What is this, O bull among men? Without doubt, it is difficult to learn the ways of Yama, since thou, O lord of all the worlds, thus liest on the bare ground, stained with dust!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूर्धाभिषिक्तराद राजर मुंदाळुवागिद्द ई परंतपनु हुल्लिनॊंदिगॆ मिश्रणवागिरुव धूळन्नु तिन्नुत्तिद्दानॆ! कालद वैपरीत्यवन्नादरू नोडि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष मूर्धाभिषिक्तानामग्रे गत्वा परंतपः।  
@@ -400,6 +474,11 @@ What is this, O bull among men? Without doubt, it is difficult to learn the ways
 <details><summary>Ganguli</summary>
 
 Alas, this scorcher of foes used to walk at the head of all Kshatriyas that had their locks sprinkled with holy water at ceremonies of coronation! Alas, he now eateth the dust!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! निन्न आ अमल चत्रवॆल्लि? निन्न आ चामरवॆल्लि? पार्थिवोत्तम! निन्न आ महासेनॆयु ऎल्लि होयितु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -433,6 +512,11 @@ Alas, this scorcher of foes used to walk at the head of all Kshatriyas that had 
 Behold the reverses that Time bringeth on its course! Where is that pure white umbrella of thine? Where is that fanning yak-tail also, O king? Where hath that vast army of thine now gone, O best of monarchs? The course of events is certainly a mystery when causes other than those relied upon are at book, since even thou that wert the master of the world hast been reduced to this plight!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोकगुरुवागिद्द निनगॆ ई दशॆयुंटायितॆंदरॆ आगु होगुगळ कारणगळन्नु तिळिदुकॊळ्ळुवुदु कष्टवॆंदायितल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्विज्ञेया गतिर्नूनं कार्याणां कारणान्तरे।  
@@ -461,6 +545,11 @@ Behold the reverses that Time bringeth on its course! Where is that pure white u
 <details><summary>Ganguli</summary>
 
 Without doubt, the prosperity of all mortals is very unstable, since thou that wert equal unto Shakra himself hast now been reduced to such a sorry plight!" Hearing these words of the sorrowing Ashvatthama, thy son answered him in these words that were suited to the occasion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संपत्तिनल्लि शक्रनॊडनॆ कूड स्पर्धिसुवंतिद्द निनगे ई व्यसनवुंटायितॆंदरॆ सर्व मनुष्यरल्लि संपत्तु अनिश्चितवादुदु ऎन्नुवुदु निश्चय!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -496,6 +585,11 @@ Without doubt, the prosperity of all mortals is very unstable, since thou that w
 He wiped his eyes with his hands and shed tears of grief anew.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! विशेषवागि दुःखितनागिद्द अवन आ मातन्नु केळि निन्न मग नराधिपनु शोकदिंद उक्किबरुत्तिद्द कण्णीरन्नु ऎरडू कैगळिंद ऒरॆसिकॊळ्ळुत्ता कृपने मॊदलाद आ सर्व वीररिगॆ समयक्कॆ तक्कुदाद ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा दुःखितस्य विशेषतः।  
@@ -526,6 +620,11 @@ He wiped his eyes with his hands and shed tears of grief anew.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“कालद उरुळुविकॆयिंद सर्वभूतगळ विनाशवागुत्तदॆ. इदे मनुष्यधर्मवॆंदू इदन्नु धातारने निर्धरिसिद्दानॆंदू हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईदृशो लोकधर्मोऽयं धात्रा निर्दिष्ट उच्यते।  
@@ -549,6 +648,11 @@ He wiped his eyes with his hands and shed tears of grief anew.
 <details><summary>Ganguli</summary>
 
 The king then addressed all those heroes headed by Kripa and said, "This liability to death (of all living creatures) is said to have been ordained by the Creator himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदे विनाशवन्नु नानु निम्म समक्षमदल्लि हॊंदिद्देनॆ. पृथ्वियन्नु पालिसुत्तिद्द नानु ई परिस्थितियन्नु हॊंदिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -576,6 +680,11 @@ The king then addressed all those heroes headed by Kripa and said, "This liabili
 Death comes to all beings in course of time. That death hath now come to me, before the eyes of you all! I who reigned over the whole earth have now been reduced to this plight! By good luck, I never turned back from battle whatever calamities overtook me. By good luck, I have been slain by those sinful men, by the aid particularly of deception. By good luck, while engaged in hostilities, I always displayed courage and perseverance. By good luck, I am slain in battle, along with all my kinsmen and friends. By good luck, I behold you escaped with life from this great slaughter, and safe and sound.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒळ्ळॆयदायितु! नानु युद्धदिंद ऎंदू हिंदॆसरियलिल्ल! ऒळ्ळॆयदायितु! पापिष्टरु नन्नन्नु मोसदिंदले कॊंदरु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्‌या नाहं परावृत्तो युद्धे कस्यांचिदापदि।  
@@ -595,6 +704,11 @@ Death comes to all beings in course of time. That death hath now come to me, bef
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒळ्ळॆयदायितु! नानु नित्यवू उत्साहदिंदले युद्धमाडिदॆ! ऒळ्ळॆयदायितु! नन्न ज्ञातिबांधवरॆल्लरू युद्धदल्लि हतनाद नंतरवे नानु हतनादॆनु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -621,6 +735,11 @@ Death comes to all beings in course of time. That death hath now come to me, bef
 This is highly agreeable to me. Do not, from affection, grieve for my death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒळ्ळॆयदायितु! ई जनक्षययुद्धदिंद मुक्तरागिरुव निम्मन्नु नानु नोडुत्तिद्देनॆ! कुशलरागिरुविरि मत्तु कार्यसमर्थरागिद्दीरि ऎंदु नोडि अत्यंत संतोषवू आगिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्‌या च वोऽहं पश्यामि मुक्तानस्माज्जनक्षयात्।  
@@ -644,6 +763,11 @@ This is highly agreeable to me. Do not, from affection, grieve for my death.
 <details><summary>Ganguli</summary>
 
 If the Vedas are any authority, I have certainly acquired many eternal regions! I am not ignorant of the glory of Krishna of immeasurable energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न निधनद कुरितु स्नेहभावदिंद नीवु परितपिसबेकागिल्ल! वेदगळिगॆ प्रमाणविदॆयॆंदादरॆ नानु अक्षय लोकगळन्नु गॆद्दुकॊंडिद्देनॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -674,6 +798,11 @@ He hath not caused me to fall off from the proper observance of Kshatriya duties
 Ye have done what persons like ye should do. Ye have always striven for my success. Destiny, however, is incapable of being frustrated." Having said this much, the king, with eyes laved with tears, became silent, O monarch, agitated as he was with agony.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमिततेजस्वि कृष्णन प्रभाववन्नु तिळिदुकॊंडिद्दरू अवन प्रेरणॆगॆ बारदे नानु क्षत्रधर्मदल्लिये निरतनागिद्दॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्यमानः प्रभावं च कृष्णस्यामिततेजसः।  
@@ -701,6 +830,11 @@ Ye have done what persons like ye should do. Ye have always striven for my succe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ क्षत्रधर्मद फलवन्नु नानु पडॆदुकॊंडिद्देनॆ. अदरल्लि शोकिसुवंताद्दु एनू इल्ल. नीवु निमगॆ अनुरूपवाद रीतिगळल्लि युद्धमाडिरुविरि! नित्यवू नन्न विजयक्कॆ प्रयत्निसिदरू दैववन्नु अतिक्रमिसलु यारिगू साध्यविल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतं भवद्भिः सदृशमनुरूपमिवात्मनः ॥ ३० ॥  
@@ -726,6 +860,11 @@ Ye have done what persons like ye should do. Ye have always striven for my succe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि प्राणप्रयाणदिंद तुंबा विह्वलनागिद्द राजेंद्रनु, कण्णीरु मत्तु व्याकुलगळु अवन कण्णुगळन्नु तुंबिरलु, सुम्मनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -758,6 +897,11 @@ Ye have done what persons like ye should do. Ye have always striven for my succe
 Beholding the king in tears and grief, Drona's son flamed up in anger like the fire that is seen at the universal destruction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ बाष्पशोकसमन्वितनाद राजनन्नु नोडि द्रौणियु जगत् क्षयदल्लि वह्नियु हेगो हागॆ क्रोधदिंद प्रज्वलिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा दृष्ट्वा तु राजानं बाष्पशोकसमन्वितम् ॥ ३२ ॥  
@@ -783,6 +927,11 @@ Beholding the king in tears and grief, Drona's son flamed up in anger like the f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनादरो कैयिंद कैयन्नु उज्जिकॊळ्ळुत्ता राजनिगॆ ई बाष्पविह्वल मातुगळन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -813,6 +962,11 @@ Beholding the king in tears and grief, Drona's son flamed up in anger like the f
 <details><summary>Ganguli</summary>
 
 Overwhelmed with rage, he squeezed his hand and addressing the king in a voice hoarse with tears, he said these words, "My sire was slain by those wretches with a cruel contrivance. That act, however, doth not burn me so keenly as this plight to which thou hast been reduced, O king! Listen to these words of mine that I utter, swearing by Truth itself, O lord, and by all my acts of piety, all my gifts, my religion, and the religious merits I have won.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“आ क्षुद्ररु अत्यंत क्रूरकर्मदिंद नन्न तंदॆयन्नु संहरिसिदागलू इंदु निन्न ई परिस्थितियन्नु नोडि परितापपडुवष्टु परितपिसिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -847,6 +1001,13 @@ Overwhelmed with rage, he squeezed his hand and addressing the king in a voice h
 <details><summary>Ganguli</summary>
 
 I shall today, in the very presence of Vasudeva, despatch all the Pancalas, by all means in my power, to the abode of Yama?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! नानु पूरैसिद इष्टिगळ, दान-धर्म मत्तु सुकृतगळ मेलॆ आणॆयन्निट्टु हेळुव ई नन्न सत्यवचनवन्नु केळु!
+
+इंदु नानु वासुदेवनु नोडुत्तिद्दंतॆये सर्वपांचालरन्नु सर्वोपायगळन्नु बळसि प्रेतराजन निवेशनक्कॆ कळुहिसुत्तेनॆ. महाराज! नीनु ननगॆ अनुज्ञॆयन्नु नीडबेकु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -888,6 +1049,11 @@ I shall today, in the very presence of Vasudeva, despatch all the Pancalas, by a
 It behoveth thee, O monarch, to grant me permission!" Hearing these words of Drona's son, that were highly agreeable to his heart, the Kuru king addressing Kripa, said, "O preceptor, bring me without delay a pot full of water!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनस्सिगॆ संतोषवन्नुंटुमाडिद द्रोणपुत्रन आ मातन्नु केळि कौरवनु कृपनिगॆ “आचार्य! शीघ्रवागि जलपूर्ण कलशवन्नु तरिसि!” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति श्रुत्वा तु वचनं द्रोणपुत्रस्य कौरवः।  
@@ -914,6 +1080,11 @@ It behoveth thee, O monarch, to grant me permission!" Hearing these words of Dro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन आ मातन्नु केळि ब्राह्मणसत्तमनु पूर्णकलशवन्नु हिडिदु राजन बळिबंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -945,6 +1116,11 @@ It behoveth thee, O monarch, to grant me permission!" Hearing these words of Dro
 <details><summary>Ganguli</summary>
 
 At these words of the king, that foremost of Brahmanas soon brought a vessel full of water and approached the king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! विशांपते! अवनिगॆ निन्न मगनु हेळिदनु: “द्विजश्रेष्ठ! निमगॆ मंगळवागलि! ननगॆ प्रियवादुदन्नु बयसुविरादरॆ नन्न आज्ञॆयंतॆ  द्रोणपुत्रनन्नु सेनापत्यदिंद अभिषेकिसिरि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -983,6 +1159,11 @@ Thy son then, O monarch, said unto Kripa, "Let the son of Drona, O foremost of B
 At the command of the king, even a Brahmana may fight, specially one that has adopted Kshatriya practices! Those learned in the scriptures say this!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन नियोगदंतॆ युद्धमाडबेकु! अदरल्लू विशेषवागि क्षत्रधर्मदिंद वर्तिसुव ब्राह्मणनु हीगे माडबेकॆंदु धर्मविदरु तिळिसुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञो नियोगाद् योद्धव्यं ब्राह्मणेन विशेषतः।  
@@ -1008,6 +1189,11 @@ At the command of the king, even a Brahmana may fight, specially one that has ad
 Hearing these words of the king, Kripa, the son of Saradwat, installed Drona's son as generalissimo, at the king's command! The installation over, O monarch, Ashvatthama embraced that best of kings and left the spot, having caused the ten points to resound with his leonine roars.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन मातन्नु केळि शारद्वत कृपनु राजन नियोगदंतॆ द्रौणियन्नु सेनापतियागि अभिषेकिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञस्तु वचनं श्रुत्वा कृपः शारद्वतस्तथा।  
@@ -1027,6 +1213,11 @@ Hearing these words of the king, Kripa, the son of Saradwat, installed Drona's s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! हागॆ अभिषिक्तनाद अश्वत्थामनु नृपोत्तमनन्नु आलंगिसि सर्व दिशगळल्लियू प्रतिध्वनियागुवंतॆ सिंहनाद माडुत्ता हॊरटुहोदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1055,6 +1246,11 @@ That foremost of kings, Duryodhana, profusely covered with blood, began to pass 
 The End of Shalya-parva
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! रक्तदिंद तोय्दुहोगिद्द दुर्योधननादरो सर्वभूतगळिगू भयंकरवागिद्द आ रात्रियन्नु अल्लिये कळॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनोऽपि राजेन्द्र शोणितेन परिप्लुतः।  
@@ -1075,6 +1271,11 @@ The End of Shalya-parva
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! अल्लिंद शीघ्रवागि हॊरटुहोद अवरु शोकसंविग्नमनस्करागि चिंताध्यानपररादरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपक्रम्य तु ते तूर्णं तस्मादायोधनान्नृप।  
@@ -1084,6 +1285,14 @@ The End of Shalya-parva
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरेश्वर! शोकसे व्याकुलचित्त हुए वे तीनों महारथी उस युद्धभूमिसे तुरंत ही दूर हट गये और चिन्ता एवं कर्तव्यके विचारमें निमग्न हो गये॥४६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शल्य पर्वदल्लि गदायुद्ध पर्वदल्लि अश्वत्थामसैनापत्याभिषेक ऎन्नुव अरवत्नाल्कने अध्यायवु.  
+इदु श्री महाभारतदल्लि शल्य पर्वदल्लि गदायुद्ध पर्ववु.  
+इदु श्री महाभारतदल्लि शल्यपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-9/18, उपपर्वगळु-77/100, अध्यायगळु-1283/1995, श्लोकगळु-48508/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

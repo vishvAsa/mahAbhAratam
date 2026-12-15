@@ -14,6 +14,11 @@ title_full = "007 कर्मोंके फलका वर्णन"
 
 कर्मोंके फलका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरन प्रश्नॆगॆ भीष्मनु शुभकर्मगळ फलगळ कुरितु हेळिदुदु (1-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "007 कर्मोंके फलका वर्णन"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भरतर्षभ! महात्मरल्लि श्रेष्ठ! नानु केळुव शुभ कर्मगळ समस्त फलगळ कुरितू हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -65,6 +75,11 @@ _युधिष्ठिरने पूछा—_ महापुरुषो�
 "Yudhishthira said, 'O the best of Bharata's race and the foremost of great men, I wish to know what the fruits are of good deed. Do thou enlighten me on this point.'"
 
 "Bhishma said, 'I shall tell thee what thou hast asked. Do thou, O Yudhishthira, listen to this which constitutes the secret knowledge of the Rishis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “युधिष्ठिर! मरणानंतर बहळ कालदिंदलू अपेक्षिसुव याव गतियु दॊरॆयुत्तदॆ ऎन्नुवुदु ऋषिगळिगू रहस्यवादुदु. अदन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -105,6 +120,11 @@ _भीष्मजीने कहा—_ भरतनन्दन युधि
 Listen to me as I explain what the ends, long coveted, are which are attained by men after death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव याव शरीरदिंद याव याव कर्मवन्नु माडुत्तानो आया शरीरगळिंदले अवुगळ फलवन्नु अनुभविसबेकागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन येन शरीरेण यद् यत् कर्म करोति यः।  
@@ -136,6 +156,13 @@ Listen to me as I explain what the ends, long coveted, are which are attained by
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+याव याव अवस्थॆयल्लि[^bmr_13_007_7_1] याव याव शुभाशुभ कर्मगळन्नु माडुत्तेवॆयो आया अवस्थॆयल्लिये जन्म जन्मांतरगळल्लि अवुगळ फलवन्नु अनुभविसुत्तेवॆ.
+
+[^bmr_13_007_7_1]: बाल्य, यौवन, वार्धक्यादि अवस्थॆगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्यां यस्यामवस्थायां यत् करोति शुभाशुभम्।  
@@ -166,6 +193,11 @@ Listen to me as I explain what the ends, long coveted, are which are attained by
 Whatever actions are performed by particular corporeal beings, the fruits thereof are reaped by the doers while endued with similar corporeal bodies; for example, the fruits of actions done with mind are enjoyed at the time of dreams, and those of actions performed physically are enjoyed in the working state physically. In whatever states creatures perform good or evil deeds, they reap the fruits thereof in similar states of succeeding lives. No act done with the aid of the five organs of sensual perception, is ever lost. The five sensual organs and the immortal soul which is the sixth, remain its witnesses. One should devote one's eye to the service of the guest and should devote one's heart on the same; one should utter words that are agreeable; one should also follow and worship (one's guest).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पंचेंद्रियगळिंद माडिद कर्मवु ऎंदू नाशवागुवुदिल्ल. ऐदु इंद्रियगळु मत्तु आरनॆयदागि आत्म – इवु कर्मगळ नित्य साक्षिगळागिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न नश्यति कृतं कर्म सदा पञ्चेन्द्रियैरिह।  
@@ -194,6 +226,11 @@ Whatever actions are performed by particular corporeal beings, the fruits thereo
 <details><summary>Ganguli</summary>
 
 This is called Panchadakshin Sacrifice, (the sacrifice with five gifts). He who offers good food to the unknown and weary travellers fatigued by a long journey, attains to great merit. Those that use the sacrificial platform as their only bed obtain commodious mansions and beds (in subsequent births).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनॆगॆ बंद अतिथियन्नु प्रसन्न दृष्टियिंद नोडुवुदु, मनःपूर्वकवागि सेवॆ सल्लिसुवुदु, सुमधुर मातन्नाडुवुदु, मनॆयल्लि इरुववरॆगॆ सेवानिरतनागिरुवुदु, मत्तु हिंदिरुगुवाग अवनन्ने अनुसरिसि स्वल्पदूरदवरॆगॆ होगुवुदु – ई ऐदु कर्मगळू गृहस्थनादवनिगॆ पंचदक्षिण युक्तवाद यज्ञदंतॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -232,6 +269,11 @@ This is called Panchadakshin Sacrifice, (the sacrifice with five gifts). He who 
 Those that wear only rags and barks of trees for dress, obtain good apparel and ornaments in next birth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆंदू नोडिरद बळलिद अपरिचितनिगॆ मनस्सिगॆ नोवागद रीतियल्लि सुलभवागि तिन्नबहुदाद आहारवन्नु नीडुववनिगॆ महा पुण्यफलवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो दद्यादपरिक्लिष्टमन्नमध्वनि वर्तते ।  
@@ -257,6 +299,11 @@ Those that wear only rags and barks of trees for dress, obtain good apparel and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नॆलद मेलॆ मलगुववनिगॆ मनॆ-शयनगळू, चीरवल्कलवन्नु धरिसुववनिगॆ वस्त्र-आभरणगळू दॊरॆयुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थण्डिलेषु शयानानां गृहाणि शयनानि च।  
@@ -280,6 +327,11 @@ Those that wear only rags and barks of trees for dress, obtain good apparel and 
 <details><summary>Ganguli</summary>
 
 One possessed of penances and having his soul on Yoga, get vehicles and riding animals (as the fruit of their renunciation in this life).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+योगात्मनाद तपोधननिगॆ वाहन-आसन-यानगळू, अग्नियन्नु उपासनॆ माडुव राजनिगॆ पौरुषवू दॊरॆयुत्तदॆयॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -307,6 +359,11 @@ One possessed of penances and having his soul on Yoga, get vehicles and riding a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मद्य मॊदलाद रसगळन्नु तॊरॆयुवुदरिंद सौभाग्यवु दॊरॆयुत्तदॆ. मांसवन्नु तॊरॆयुवुदरिंद पशु-पुत्ररु दॊरॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रसानां प्रतिसंहारे सौभाग्यमनुगच्छति ।  
@@ -330,6 +387,11 @@ One possessed of penances and having his soul on Yoga, get vehicles and riding a
 <details><summary>Ganguli</summary>
 
 The monarch that lies down by the side of the sacrificial fire, attains to vigour and valour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तलॆकॆळमाडि तपस्सन्नाचरिसुव, नीरिनल्लि निंतु तपस्सन्नाचरिसुव मत्तु सततवू एकांगियागि मलगि तपस्सन्नाचरिसुववनिगॆ बयसिद गतियु दॊरॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -357,6 +419,11 @@ The monarch that lies down by the side of the sacrificial fire, attains to vigou
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पाद्य, आसन, दीप, अन्न मत्तु उळियलु स्थळ - इवुगळन्नु अतिथिपूजॆयल्लि नीडुवुदु पंचदक्षिणॆगळ यज्ञक्कॆ समान.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाद्यमासनमेवाथ दीपमन्नं प्रतिश्रयम् ।  
@@ -376,6 +443,11 @@ The monarch that lies down by the side of the sacrificial fire, attains to vigou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वीरासन, वीरशयन मत्तु वीरस्थानगळिगॆ होगुववरिगॆ सर्वकामगळन्नू पडॆयुव अक्षय लोकगळु दॊरॆयुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +479,11 @@ The monarch that lies down by the side of the sacrificial fire, attains to vigou
 The man who renounces the enjoyment of all delicacies, attains to prosperity, and he that abstains from animal food, obtains children and cattle, He who lies down with his head downwards, or who lives in water, or who lives secluded and alone in the practice of Brahmacharya, attains to all the desired ends. He who offers shelter to a guest and welcomes him with water to wash his feet as also with food, light and bed, attains to the merits of the sacrifice with the five gifts. He who lays himself down on a warrior's bed on the battle-field in the posture of a warrior, goes to those eternal regions where all the objects of desire are fulfilled. A man, O king, attains to riches that makes charitable gifts. One secures obedience to one's command by the vow of silence, all the enjoyments of life by practice of austerities, long life by Brahmacharya, and beauty, prosperity and freedom from disease by abstaining from injury to others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! दानमाडुवुदरिंद धनवन्नू, मौनियागिरुवुदरिंद इतररिगॆ आज्ञॆयन्नु नीडुव अवकाशवन्नू, तपस्सिनिंद उपभोगगळन्नू मत्तु ब्रह्मचर्यदिंद जीवितवन्नू पडॆदुकॊळ्ळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनं लभेत दानेन मौनेनाज्ञां विशाम्पते।  
@@ -431,6 +508,11 @@ The man who renounces the enjoyment of all delicacies, attains to prosperity, an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अहिंसाधर्मदिंद रूप, ऐश्वर्य, मत्तु आरोग्यगळु फलवागि दॊरॆयुत्तवॆ. फल-मूलगळन्नु तिन्नुववरिगॆ राज्यवू, ऎलॆगळन्नु मात्र तिन्नुववरिगॆ स्वर्गवू दॊरॆयुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -461,6 +543,11 @@ The man who renounces the enjoyment of all delicacies, attains to prosperity, an
 <details><summary>Ganguli</summary>
 
 Sovereignty falls to the lot of those that subsist on fruits and roots only.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! प्रायोपवेशवन्नु माडुवुदरिंद सर्वत्र सुखवु दॊरॆयुत्तदॆ. सत्यदिंद स्वर्गवू मत्तु व्रतधारणॆयिंद उत्तम कुलवू दॊरॆयुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -495,6 +582,11 @@ Residence in heaven is attained by those that live on only leaves of trees. A ma
 By living on grass one attains to the celestial regions. By foregoing all intercourse with one's wife and making ablutions three times during the day and by inhaling the air only for purposes of subsistence, one obtains the merit of a sacrifice. Heaven is attained by the practice of truth, nobility of birth by sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शाकाहारियादनु गोसमृद्धियन्नु हॊंदुत्तानॆ. हुल्लन्ने तिन्नुववनु स्वर्गक्कॆ होगुत्तानॆ. दिनद मूरु कालगळल्लि स्नानमाडुववनु स्त्रीसौख्यवन्नु पडॆयुत्तानॆ. वायुभक्षकनागिरुववनिगॆ यज्ञद फलवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रियस्त्रिषवणं स्नात्वा वायुं पीत्वा क्रतुं लभेत्।  
@@ -525,6 +617,11 @@ By living on grass one attains to the celestial regions. By foregoing all interc
 The Brahmana of pure practices that subsists on water only, and performs the Agnihotra ceaselessly, and recites the Gayatri, obtains a kingdom. By abstaining food or by regulating it, one attains to residence in heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीरन्ने सेविसुववनु सदा अग्नियन्नु पूजिसुव उत्तम द्विजनागुत्तानॆ. मंत्रसाधकनु राज्यवन्नु पडॆदुकॊळ्ळुत्तानॆ. निराहारियादवनु स्वर्गवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सलिलाशी भवेद् यस्तु सदाग्निः संस्कृतो द्विजः।  
@@ -549,6 +646,11 @@ The Brahmana of pure practices that subsists on water only, and performs the Agn
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! हन्नॆरडु वर्षगळ उपवास दीक्षॆयन्नु कैगॊंडु तीर्थगळल्लि मीयुववनिगॆ वीरर स्थानवु दॊरॆयुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -578,6 +680,11 @@ The Brahmana of pure practices that subsists on water only, and performs the Agn
 <details><summary>Ganguli</summary>
 
 O king, by abstaining from all but the prescribed diet while engaged in sacrifices, and by making pilgrimage for twelve years, one attains to a place better than the abodes reserved for heroes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्ववेदगळन्नु अध्ययनमाडिदवनु सद्यद दुःखगळिंद मुक्तनागुत्तानॆ. मानसधर्मवन्नु पालिसुववनु स्वर्गलोकवन्नु पडॆदुकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -610,6 +717,11 @@ O king, by abstaining from all but the prescribed diet while engaged in sacrific
 By reading all the Vedas, one is instantly liberated from misery, and by practising virtue in thought, one attains to the heavenly regions. That man who is able to renounce that intense yearning of the heart for happiness and material enjoyments,--a yearning that is difficult of conquest by the foolish and that doth not abate with the abatement of bodily vigour and that clings like a fatal disease unto him,--is able to secure happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुष्टबुद्धिगळिंद त्यजिसलु साध्यवागिरद, मुदुकनादरू जीर्णवागदे इरुव, प्राणांतिक रोगरूपवागिरुव तृष्णॆयन्नु त्यजिसिदवनु सुखियागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 या दुस्त्यजा दुर्मतिभिर्या न जीर्यति जीर्यतः।  
@@ -634,6 +746,11 @@ By reading all the Vedas, one is instantly liberated from misery, and by practis
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+साविर हसुगळ मध्यदल्लियू करुवु हेगॆ तन्न तायियन्ने होगि सेरुवुदो हागॆ हिंदॆ माडिद कर्मफलवु तन्न कर्तृवन्ने अनुसरिसि बरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -668,6 +785,11 @@ As the young calf is able to recognise its dam from among a thousand cows, so do
 As the flowers and fruits of a tree, unurged by visible influences, never miss their proper season, so does Karma done in a previous existence bring about its fruits in proper time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ माडिद कर्मगळु यार प्रेरणॆयू इल्लदे, तम्म कालवन्नु अतिक्रमिसदे, सरियाद समयदल्लि पुष्प-फलगळंतॆ काणिसिकॊळ्ळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अचोद्यमानानि यथा पुष्पाणि च फलानि च।  
@@ -691,6 +813,11 @@ As the flowers and fruits of a tree, unurged by visible influences, never miss t
 <details><summary>Ganguli</summary>
 
 With age, man's hair grows grey, his teeth become loose; his eyes and ears too become dim in action; but the only thing that does not abate is his desire for enjoyments.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु वृद्धनादंतॆ कूदलु नॆरॆयुत्तदॆ. हल्लुगळु जीर्णवागुत्तवॆ. कण्णु-किविगळु जीर्णवागुत्तवॆ. आदरॆ तृष्णॆयु मात्र जीर्णवागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -719,6 +846,11 @@ With age, man's hair grows grey, his teeth become loose; his eyes and ears too b
 Prajapati is pleased with those acts that please one's father, and the Earth is pleased with those acts that please one's mother, and Brahma is adored with those acts that please one's preceptor.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆयन्नु प्रीतिसुववनु प्रजापतिगॆ प्रीतनागुत्तानॆ. तायियन्नु प्रीतिसुववनु भूमिगॆ प्रीतनागुत्तानॆ. उपाध्यायनन्नु प्रीतिसुववनु ब्रह्मनिंद पूजितनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन प्रीणाति पितरं तेन प्रीतः प्रजापतिः।  
@@ -743,6 +875,11 @@ Prajapati is pleased with those acts that please one's father, and the Earth is 
 <details><summary>Ganguli</summary>
 
 Virtue is honoured by him who honours these three. The acts of those that despise these three do not avail them.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई मूवरन्नू सदा आदरिसुव मत्तु शुश्रूषादिगळिंद प्रसन्न गॊळिसुववनु ऎल्ल धर्मगळन्नू अनुसरिसिदंतॆ. ई मूवरन्नू अनादरिसुववन समस्त क्रियॆगळू असफलवागुत्तवॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -775,6 +912,11 @@ Virtue is honoured by him who honours these three. The acts of those that despis
 "Vaisampayana said, 'The princes of Kuru's race became filled with wonder upon listening to this speech of Bhishma. All of them became pleased in mind and overpowered with joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भीष्मन आ मातन्नु केळि कुरुपुंगवरु विस्मितरादरु. अवरु हृष्टमनस्करू प्रीतिमंतरू आदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मस्यैतद् वचःश्रुत्वा विस्मिताः कुरुपुङ्गवाः।  
@@ -805,6 +947,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 As Mantras applied with a desire to win victory, or the performance of the Shoma sacrifice made without proper gifts, or oblations poured on the fire without proper hymns, become useless and lead to evil consequences, even so sin and evil results flow from falsehood in speech.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+[^bmr_13_007_7_2]“वृथा मंत्रगळन्नु पठिसुवुदरिंद दॊरॆयुव पाप, वृथा सोमवन्नु हिंडुवुदरिंद दॊरॆयुव पाप मत्तु अग्नियल्लि वृथा होममाडुवुदरिंद बरुव पाप इवॆल्ल पापगळू वृथा आलापमाडुववनिगॆ दॊरॆयुत्तवॆ.
+
+[^bmr_13_007_7_2]: इदु भीष्मनु हेळिद मातु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -847,6 +996,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 O prince, I have thus related to thee this doctrine of the fruition of good and evil acts, as narrated by the Rishis of old. What else dost thou wish to hear?"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! ऋषिगळु हेळिरुव शुभाशुभफलगळ प्राप्तियन्नु हेळिद्दायितु. इन्नू एनन्नु केळलु बयसुत्तीयॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येतदृषिणा प्रोक्तमुक्तवानस्मि यद् विभो।  
@@ -856,6 +1010,11 @@ O prince, I have thus related to thee this doctrine of the fruition of good and 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! शुभ और अशुभ फलकी प्राप्तिके विषयमें महर्षि व्यासने ये सब बातें बतायी थीं, जिन्हें मैंने इस समय तुमसे कहा है। अब और क्या सुनना चाहते हो?॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि कर्मफलिकोपाख्यान ऎन्नुव एळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,18 @@ title_full = "146 पार्वतीजीके द्वारा स्त
 
 पार्वतीजीके द्वारा स्त्री-धर्मका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विष्णुविन सहस्रनाम स्तोत्र[^bmr_13_135_135_s_1] मत्तु फलश्रुति (1-142).
+
+[^bmr_13_135_135_s_1]: महाभारतद इल्लि बरुव विष्णुसहस्रनामस्तोत्रवल्लदे इन्नू मूरु विष्णुसहस्रनाम स्तोत्रगळिवॆ: (1) गरुड पुराणद पूर्वखंडदल्लि प्रथमांशाख्यदल्लि आचारकांडद अध्याय 15रल्लि हरियु रुद्रनिगॆ हेळिदुदु; (2) पद्मपुराणद उत्तरखंडद अध्याय 72रल्लि महादेवनु पार्वतिगॆ हेळिदुदु; मत्तु (3) स्कंदपुराणद अवंतीखंडद अध्याय 63रल्लि मार्कंडेयनु ब्रह्मनिगॆ हेळिदुदु. ई स्तोत्रगळन्नु अनुबंधदल्लि नीडलागिदॆ.
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पार्वतियु स्त्रीधर्मगळन्नु वर्णिसिदुदु (1-57).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +85,13 @@ _नारदजी कहते हैं—_ ऐसा कहकर महा�
 Thou art endued with every virtue, possessed of beautiful eyebrows and hair ending in the fairest curls, O daughter of Himavat, the king of mountains! Thou art skilled in every work. Thou art endued with self-restraint and thou lookest impartially upon all creatures. Divested of the sense of meum, thou art devoted to the practice of all the duties. O thou of beautiful features, I desire to ask thee about something. I wish that, asked by me, thou wilt discourse to me on that topic.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महेश्वरनु हेळिदनु: “परावरज्ञे! धर्मज्ञे! तपोवननिवासिनि! साध्वि! सुभ्रु! सुंदर केशवुळ्ळवळे! हिमवत्पर्वतात्मजे! दक्षे! इंद्रियनिग्रह-मनोनिग्रहवुळ्ळवळे! निर्ममे! धर्मचारिणि! वरारोहे! नानू निन्नन्नु केळुत्तेनॆ. ननगॆ हेळु. [^bmr_13_134_134_1]
+
+[^bmr_13_134_134_1]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: नारद उवाच।   एवमुक्त्वा महादेवः श्रोतुकामः स्वयं प्रभुः।   अनुकूलां प्रियां भार्यां पार्श्वस्थां समभाषत।।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परावरज्ञे धर्मज्ञे तपोवननिवासिनि ।  
@@ -113,6 +132,13 @@ _श्रीमहेश्वर बोले—_ तपोवनमें न
 Savitri is the chaste wife of Brahma. The chaste Sachi is the wife of Indra. Dhumrorna is the spouse of Markandeya, and Riddhi of (king) Vaisravana. Varuna has Gauri for his spouse, and Surya has Suvarchala. Rohini is the chaste wife of Sasin, and Swaha of Vibhavasu. Kasyapa has Aditi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन पत्नि सावित्री, कौशिक इंद्रन सति शची, मार्तंडजन पत्नि धूमोर्णा, वैश्रवण कुबेरन पत्नि ऋद्धि, वरुणन पत्नि गौरी, सूर्यन पत्नि सुवर्चला, शशिय पत्नि रोहिणी, विभावसु अग्निय पत्नि स्वाहा, कश्यपन पत्नि अदिति – इवरॆल्लरू पतिये देवरॆंदु तिळिदिरुववरु. [^bmr_13_134_134_2]
+
+[^bmr_13_134_134_2]: मार्कंडेयस्य (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सावित्री ब्रह्मणःसाध्वी कौशिकस्य शची सती।  
@@ -148,6 +174,11 @@ Savitri is the chaste wife of Brahma. The chaste Sachi is the wife of Indra. Dhu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवि! इवरन्नु नीनु नित्यवू पूजिसुत्तीयॆ. धर्मद विषयवागि इवरन्नु नीनु केळिरुवॆ कूड. धर्मज्ञे! धर्मवादिनि! ई कारणदिंद निन्नन्नु नानु प्रश्निसुत्तिद्देनॆ. स्त्रीधर्मवन्नु संपूर्णवागि केळबयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन त्वां परिपृच्छामि धर्मज्ञे धर्मवादिनि।  
@@ -171,6 +202,11 @@ Savitri is the chaste wife of Brahma. The chaste Sachi is the wife of Indra. Dhu
 <details><summary>Ganguli</summary>
 
 All these regard their husbands as their gods. Thou hast, O goddess, conversed and associated with all of them every day. It is for this reason, O thou that art conversant with every duty, that I desire to question thee about the duties of women, O thou whose words are always consistent with righteousness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु नन्न सहधर्मचारिणियागिरुवॆ. नीनु नन्न समशीलळू समव्रतळू आगिरुवॆ. सार-वीर्यगळल्लि नीनु नन्न समळागिरुवॆ मत्तु नीनु तीव्र तपस्सन्नु आचरिसिद्दीयॆ कूड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -228,6 +264,13 @@ I desire to hear thee discourse on that subject from the beginning.
 Thou practisest all the duties of righteousness with me. Thy conduct is exactly like mine, and the vows thou observest are the same that are observed by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयरे विशेषवागि स्त्रीजनरिगॆ सदा परमगतियागिद्दारॆ. सुश्रोणि! गोवुगळु गोवुगळन्ने अनुसरिसुव इदे सदा लोकस्थितियागिदॆ. [^bmr_13_134_134_3]
+
+[^bmr_13_134_134_3]: गौर्यां (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रियश्चैव विशेषेण स्त्रीजनस्य गतिः परा।  
@@ -256,6 +299,13 @@ Thou practisest all the duties of righteousness with me. Thy conduct is exactly 
 <details><summary>Ganguli</summary>
 
 Thy puissance and energy are equal to mine, and thou hast undergone the austerest penances. The subject, when discoursed upon by thee, will become endued with great merit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न अर्ध शरीरवन्नु धरिसिरुवॆ. नन्न शरीरार्धदिंद हॊरहॊम्मिरुवॆ. सुरर कार्यवन्नु माडुत्तिरुवॆ मत्तु नीने लोकसंतानकारिणियागिरुवॆ. [^bmr_13_134_134_4]
+
+[^bmr_13_134_134_4]: तव चार्धेन निर्मितम्।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -312,6 +362,11 @@ Indeed, that discourse will then become authoritative in the world. Women, in es
 "Uma said, 'O holy one, O lord of all created things, O source of all that is past, present, and future, it is through thy grace that the words I am uttering are taking their rise in my mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुभे! शाश्वत स्त्रीधर्मवॆल्लवू निनगॆ चॆन्नागि तिळिदिवॆ. आदुदरिंद स्त्रीधर्मवन्नु विस्तारवागि एनन्नू बिडदे ननगॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव सर्वः सुविदितः स्त्रीधर्मः शाश्वतः शुभे।  
@@ -346,6 +401,15 @@ Indeed, that discourse will then become authoritative in the world. Women, in es
 All these Rivers (that are of my sex), O god of gods, endued with the waters of all the Tirthas, are approaching thy presence for enabling thee to perform thy ablutions in them. After consulting them I shall discourse on the topic named, in due order. That person who, though competent, is still free from egotism, is rightly called a Purusha. As regards woman, O lord of all beings, she follows persons of her sex.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उमॆयु हेळिदळु: “भगवन्! सर्वभूतेश! भूतभव्यभवोद्भव! देव! निन्न प्रभावदिंदले ननगॆ मातुगळु हॊळॆयुत्तवॆ.
+
+आदरॆ देवेश! ई नदिगळु निन्न स्नान-आचमनगळिगागि मत्तु निन्न पादगळन्नु स्पर्शिसुव सलुवागि निन्न समीप आगमिसिवॆ.
+
+इवुगळॊंदिगॆ समालोचिसि नानु निनगॆ स्त्रीधर्मवन्नु प्रारंभदिंद हेळुत्तेनॆ. ऎष्टे समर्थनागिद्दरू अहंकारविल्लदवनन्ने पुरुष ऎन्नुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् सर्वभूतेश भूतभव्यभवोत्तम ।  
@@ -375,6 +439,11 @@ _उमाने कहा—_ भगवन्! सर्वभूतेश्�
 By consulting these foremost of Rivers, they will be honoured by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूतेश! स्त्रीयु सततवू स्त्रीयन्ने अनुसरणॆ माडुत्ताळॆ. ई सरिद्वरॆयरू कूड नन्निंद सम्मानितरागिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्री च भूतेश सततं स्त्रियमेवानुधावति।  
@@ -401,6 +470,11 @@ By consulting these foremost of Rivers, they will be honoured by me.
 <details><summary>Ganguli</summary>
 
 The sacred Saraswati is the foremost river of all rivers. She courses towards the ocean and is truly the first of all streams. Vipasa also here, and Vitasta, and Chandrabhaga, and Iravati, and Satadru, and the river Devika, and Kausiki, and Gomati. and this celestial River who has in her all the sacred Tirthas, viz., the goddess Ganga, who having her rise in Heaven hath descended on the Earth and is regarded as the foremost of all streams; Having said this, the spouse of that god of gods, that foremost of all righteous persons, smilingly addressed all those Rivers of her sex. Indeed, the spouse of the great god, devoted to the performance of all duties, questioned those individuals of her sex about the duties of women.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नदिगळल्लिये उत्तम नदियाद इदु पुण्यॆ सरस्वती नदि. सागरगामिनी ई नदियु सर्वसरित्तुगळल्लि प्रथमळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -445,6 +519,11 @@ Verily, those foremost of rivers having Ganga for their first are all conversant
 [^g13_13_146_3_n3]: The word Sindhu in this verse does not imply the river Indus, but stands for a river in general. Grammatically, it qualifies Devika before it. Devika is another name of Sarayu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विपाशा, वितस्ता, चंद्रभागा, इरावती, शतद्रु, देविका, सिंधु, कौशिकी, मत्तु गोमती ई पुण्य नदिगळू इल्लिवॆ. हागॆये सर्वतीर्थगळू सेविसुव, ऎल्ल नदिगळल्लिये श्रेष्ठळाद, आकाशदिंद भूमिगॆ इळिदु बंदिरुव, देवनदि गंगॆयू इल्लि उपस्थितळागिद्दाळॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा देवनदी चेयं सर्वतीर्थाभिसम्भृता।  
@@ -470,6 +549,11 @@ Verily, those foremost of rivers having Ganga for their first are all conversant
 <details><summary>Ganguli</summary>
 
 "Uma said, 'The illustrious god has asked a question relating to the duties of women.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि देवदेवन पत्नि, धर्मभृतरल्लि श्रेष्ठॆ, देवमहिषि, धर्मवत्सलॆयु स्त्रीधर्मदल्लि कुशलरागिद्द गंगॆये मॊदलाद श्रेष्ठ नदिगळन्नु मंदहासपूर्वकवागि स्त्रीधर्मद विषयदल्लि प्रश्निसिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -506,6 +590,11 @@ Verily, those foremost of rivers having Ganga for their first are all conversant
 I desire to answer Sankara after having consulted with you.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भगवाननु स्त्रीधर्मद कुरिताद ई प्रश्नॆयन्नु नीडिरुवनु. निम्मॊंदिगॆ समालोचिसि शंकरनिगॆ उत्तरिस बयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (हे पुण्याः सरितः श्रेष्ठाः सर्वपापविनाशिकाः।  
@@ -540,6 +629,11 @@ _उमा बोलीं—_ हे समस्त पापोंका व�
 I do not see any branch of knowledge on Earth or Heaven that is capable of being mastered by any unaided individual. Ye rivers that run towards the ocean, it is for this that I seek your opinions!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सागरगामि नदिगळे! स्वर्गदल्लियागली भूमियल्लियागली विज्ञानवॆल्लवू ऒब्बनिगे तिळिदिरुवुदु असाध्य ऎंदु नानु कंडिद्देनॆ. आदुदरिंद निम्म मतगळन्नु नानु मन्निसुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैकसाध्यं पश्यामि विज्ञानं भुवि कस्यचित्।  
@@ -563,6 +657,11 @@ I do not see any branch of knowledge on Earth or Heaven that is capable of being
 <details><summary>Ganguli</summary>
 
 It was in this way that those foremost of Rivers, all of whom were auspicious and highly sacred, were questioned by Siva's spouse. Then the celestial River Ganga, who worshipped the daughter of the prince of mountains in return, was selected for answering the question.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हीगॆ अवळु आ ऎल्ल पुण्यतमॆ मंगळकर नदिश्रेष्ठरन्नु केळलु पार्वतिगॆ उत्तरकॊडलु अवरु देवनदी गंगॆयन्नु गौरविसि नियोजिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -592,6 +691,11 @@ It was in this way that those foremost of Rivers, all of whom were auspicious an
 Verily, she of sweet smiles is held as swelling with diverse kinds of understanding and well-conversant with the duties of women. The sacred goddess, capable of dispelling all fear of sin, possessed of humility in consequence of her intelligence, well acquainted with all duties, and enriched with an intelligence exceedingly comprehensive, sweetly smiling, uttered these, words, 'O goddess, thou art always devoted to the due performance of all duties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग नानाविषयगळ परिज्ञानविद्द, स्त्रीधर्मवन्नु तिळिद, शुचिस्मितॆ, बुद्धि-विनय संपन्नॆ सर्वज्ञानविशारदॆ बहुबुद्ध्याढ्यॆ गंगॆयु नसुनगुत्ता शैलराजसुतॆ पुण्यॆ पापनाशिनी शिवॆ देविगॆ हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बह्वीभिर्बुद्धिभिः स्फीता स्त्रीधर्मज्ञा शुचिस्मिता।  
@@ -619,6 +723,11 @@ Verily, she of sweet smiles is held as swelling with diverse kinds of understand
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“अनघे! देवि! धर्मपरायणे! नानु धन्यळागिद्देनॆ. अनुगृहीतळागिद्देनॆ. सर्वजगत्तिगू मान्यळागिरुव नीनु नदियाद नन्नन्नु गौरविसुत्तिरुवॆयल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धन्यास्म्यनुगृहीतास्मि देवि धर्मपरायणे ।  
@@ -644,6 +753,11 @@ _गंगाजीने कहा—_ देवि! धर्मपराय�
 Thou hast favoured me highly by thus questioning me!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समर्थनागिद्दरू, यावुदे दुष्टभावविल्लदे इन्नॊब्बरन्नु सम्मानिसि केळुववरु पंडितरॆंब ख्यातियन्नु पडॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभवन् पृच्छते यो हि सम्मानयति वा पुनः।  
@@ -665,6 +779,13 @@ Thou hast favoured me highly by thus questioning me!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संशयविद्द विषयद कुरितु ज्ञान-विज्ञानसंपन्नरन्नु मत्तु ऊहापोहविशारदरन्नु केळुववनु आपत्तिनल्लि बीळुवुदिल्ल.
+
+बहुबुद्ध्याढ्यनु संसदियल्लि बेरॆ रीतियल्लि मातनाडुत्तानॆ. मत्तु अहंकारि दुर्बलनु बेरॆये रीतियल्लि मातनाडुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -693,6 +814,11 @@ Thou hast favoured me highly by thus questioning me!
 O sinless one, thou art honoured by the entire universe, yet thou askest me that am but a river.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिव्यज्ञानि! दिवियल्लि श्रेष्ठळे! दिव्यपुण्ये! सदा उत्साहशीलॆ! देवि! स्त्रीधर्मद कुरितागि नम्मॆल्लरिगॆ उपदेशिसलु नीने अर्हळागिरुवॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्यज्ञाने दिवि श्रेष्ठे दिव्यपुण्यैः सहोत्थिते।  
@@ -716,6 +842,11 @@ O sinless one, thou art honoured by the entire universe, yet thou askest me that
 <details><summary>Ganguli</summary>
 
 That person who, though himself competent (to discourse on a topic) yet asks another, or who pays a graceful tribute to another, certainly deserves, I think, to be regarded as righteous-souled. Verily, such a person deserves to be called learned and wise. That person never falls into disgrace who asks such speakers as are endued with knowledge and science and as are well-conversant with premises and inferences. A proud man, even when enriched with intelligence, by speaking in the midst of an assembly otherwise (that is, by relying upon his own powers alone and without reference to or consultation with others), finds himself uttering only words of weak import. Thou art possessed of spiritual insight, Thou art the foremost of all denizens in Heaven. Thou hast taken thy rise accompanied by diverse kinds of excellent merit. Thou, O goddess, art fully competent to discourse on the duties of women! In this way, the goddess Uma was worshipped by Ganga and honoured with the ascription of many high merits.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हीगॆ गंगॆयु बहुगुणगळिंद देवियन्नु आराधिसलु सुरसुंदरी उमॆयु स्त्रीधर्मवन्नु समग्रवागि हेळिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -742,6 +873,11 @@ That person who, though himself competent (to discourse on a topic) yet asks ano
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नन्न बुद्धिगॆ हॊळॆयुवंतॆ यथाविधियागि नानु निनगॆ स्त्रीधर्मवन्नु हेळुत्तेनॆ. हीगॆये इदु लोकप्रथितवागलि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -775,6 +911,11 @@ _उमा बोलीं—_ स्त्री-धर्मका स्व�
 The beautiful, goddess, thus praised, then began to discourse upon all the duties of women in full.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु विवाहसमयदल्लिये बंधुगळु स्त्रीधर्मवन्नु उपदेशिसुत्तारॆ. अग्निसमीपदल्लिये अवळु पतिय सहधर्मचारिणियागुत्ताळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रीधर्मः पूर्व एवायं विवाहे बन्धुभिः कृतः।  
@@ -796,6 +937,13 @@ The beautiful, goddess, thus praised, then began to discourse upon all the dutie
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒळ्ळॆय स्वभावविरुव, ऒळ्ळॆय मातनाडुव, ऒळ्ळॆय नडतॆगळिरुव, नोडिदरॆ सुखवन्नीडुव, अन्यर कुरितु मनस्सन्नु हरिसद, पतिय सम्मुखदल्लि नगुमुखदिंदिरुववळु स्त्रीधर्मचारिणियु.
+
+सततवू पतियन्नु देवतॆयंतॆ काणुववळे परम धर्मिष्ठळु. अवळे धर्मफलक्कॆ भागियागुत्ताळॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -826,6 +974,11 @@ The beautiful, goddess, thus praised, then began to discourse upon all the dutie
 "Uma said, 'I shall, according to the ordinance, discourse on the subject of women's duties as far as they are known to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवनॆंदु तिळिदु पतिय शुश्रूषॆ परिचारगळन्नु माडुव, अन्यरल्लि प्रेमभाववन्निट्टिरद, मगन मुखवन्नु नोडुवंतॆ पतिय मुखवन्नू नोडुव, विमनस्कळागिरद, सुव्रतॆ, सुखदर्शनॆ, साध्वी, नियमगळन्नु आचरिसुववळु धर्मचारिणियु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुश्रूषां परिचारं च देववद् या करोति च।  
@@ -847,6 +1000,11 @@ The beautiful, goddess, thus praised, then began to discourse upon all the dutie
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दंपतिधर्मवन्नु केळि सहधर्मिगळागिये शुभकर्मगळन्नु माडुत्ता अनन्यचित्तळागि पतिगॆ सुमुखियागिरुववळु धर्मचारिणियु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -901,6 +1059,13 @@ Do ye all listen with concentrated attention!
 The duties of women arise as created at the outset by kinsmen in the rites of wedding. Indeed, a woman becomes, in the presence of the nuptial fire, the associate of her lord in the performance of all righteous deeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पतियु कठोरवागि मातनाडिदरू अथवा क्रूर दृष्टियिंद नोडिदरू पतिय ऎदिरु सुप्रसन्नमुखियागिये इरुव नारियु पतिव्रतॆयु. [^bmr_13_134_134_5]
+
+[^bmr_13_134_134_5]: दृष्टा दुष्टेन चक्षुषा।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुश्रूषां परिचारं च देवतुल्यं प्रकुर्वती।  
@@ -947,6 +1112,15 @@ Possessed of a good disposition, endued with sweet speech, sweet conduct, and sw
 That wife who, even when addressed harshly and looked upon with angry eyes by her lord, presents a cheerful aspect to him, is said to be truly devoted to her husband. She who does not cast her eyes upon the Moon or the Sun or a tree that has a masculine name, who is adored by her husband and who is possessed of beautiful features, is regarded as truly righteous. That woman who treats her husband with the affection which she shows towards her child, even when he (the husband) happens to be poor or diseased or weak or worn out with the toil of travelling, is regarded as truly righteous in her conduct. That woman who is endued with self-control, who has given birth to children, who serves her husband with devotion, and whose whole heart is devoted to him, is regarded as truly righteous in her conduct.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पतियन्नु बिट्टु सूर्यनन्नागली, चंद्रनन्नागली, अथवा वृक्षवन्नागली पुरुषनॆंब भावनॆयिंद नोडदिरुव वरारोहॆयु धर्मचारिणियु.
+
+पतियु दरिद्रनागिरलि, व्याधितनागिरलि, अथवा नडॆदु दणिदिरलि, अवनन्नु पुत्रनंतॆ उपचरिसुव नारियु धर्मभागिनियागुत्ताळॆ[^bmr_13_134_134_6].
+
+[^bmr_13_134_134_6]: स्त्रीधर्मद फलवन्नु पडॆयुत्ताळॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चन्द्रसूर्यौ न तरुं पुंनाम्ना या निरीक्षते।  
@@ -976,6 +1150,13 @@ That wife who, even when addressed harshly and looked upon with angry eyes by he
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+परिशुद्ध अंतःकरणद नारि, दक्षनारि, पुत्ररन्नु पडॆद, पतिगॆ प्रियळाद मत्तु पतियन्ने प्राणवॆंदु तिळिद नारियु धर्मभागिनियागुत्ताळॆ.
+
+पतिय मेलिन विश्वासदॊंदिगॆ प्रसन्न मनस्सिनिंद, विनीतळागि सदा शुश्रूषॆ-परिचर्यगळन्नु माडुव नारियु धर्मभागिनियागुत्ताळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 या नारी प्रयता दक्षा या नारी पुत्रिणी भवेत्।  
@@ -1001,6 +1182,11 @@ That wife who, even when addressed harshly and looked upon with angry eyes by he
 <details><summary>Ganguli</summary>
 
 That woman who waits upon and serves her lord with a cheerful heart, who is always cheerful of heart, and who is possessed of humility, is regarded as truly righteous in her conduct.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पतियल्लिरुवष्टु प्रीतियु कामगळल्लागली, भोगगळल्लागली, ऐश्वर्यदल्लागली, सुखदल्लागली इल्लदिरुव नारियु धर्मभागिनियागुत्ताळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1030,6 +1216,13 @@ That woman who waits upon and serves her lord with a cheerful heart, who is alwa
 <details><summary>Ganguli</summary>
 
 That woman who always supports her kinsmen and relatives by giving them food, and whose relish in gratifying her desires or for articles of enjoyment, or for the affluence of which she is possessed, or for the happiness with which she is surrounded, falls short of her relish for her husband, is regarded as truly righteous in her conduct.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बॆळिग्गॆ बेग एळुव, नित्यवू गुरुशुश्रूषणॆयल्लि निरतळाद, मनॆयन्नु गुडिसि गोमयदिंद सारिसि चॊक्कवागि इट्टुकॊळ्ळुव, नित्यवू अग्निकार्यमाडुव, सदा पुष्पबलियन्नु नीडुव, देवतॆ-अतिथिगळु-भृत्यर भोजनवाद नंतर शेषान्नवन्नु पतियॊंदिगॆ यथान्यायवागि यथाविधियागि उण्णुव, मनॆय जनरु नित्यवू तुष्टपुष्टरागिरुवंतॆ नोडिकॊळ्ळुव नारियु धर्मदिंदिरुववळु. [^bmr_13_134_134_7]
+
+[^bmr_13_134_134_7]: गृह (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1078,6 +1271,13 @@ That woman who always supports her kinsmen and relatives by giving them food, an
 That woman who always takes a pleasure in rising at early down, who is devoted to the discharge of all household duties, who always keeps her house clean, who rubs her house daily with cowdung, who always attends to the domestic fire (for pouring libations upon it), who never neglects to make offerings of flowers and other articles to the deities, who with her husband gratifies the deities and guests and all servants and dependants of the family with that share of food which is theirs by the ordinances, and who always takes, according to the ordinance, for herself, what food remains in the house after the needs have been met of gods and guests and servants, and who gratifies all people who come in contact with her family and feed them to their fill, succeeds in acquiring great merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अत्तॆ-मावर पादसेवॆयल्लि निरतळागिरुव मत्तु नित्यवू माता-पितृपरळागिरुव गुणान्वितॆ नारियु तपोधनळु.
+
+ब्राह्मणरन्नू, दुर्बलरन्नू, अनाथरन्नू, दीनरन्नू, अंध-कृपणरन्नू अन्नवन्नित्तु पोषिसुव नारियु पतिव्रतपुण्यद भागियागुत्ताळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वश्रूश्वशुरयोः पादौ जोषयन्ती गुणान्विता।  
@@ -1099,6 +1299,11 @@ That woman who always takes a pleasure in rising at early down, who is devoted t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुश्चर व्रतवन्नू नित्यवू सराळवागि माडुव, पतियल्लिये चित्तवन्निट्टिरुव, पतियहितदल्लिये इरुववळु पतिव्रतपुण्यद भागियागुत्ताळॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1130,6 +1335,11 @@ That woman who always takes a pleasure in rising at early down, who is devoted t
 That woman who is endued with accomplishments, who gratifies the feet of her father-in-law and mother-in-law, and who is always devoted to her father and mother, is regarded as possessed of ascetic wealth. That woman who supports with food Brahmanas that are weak and helpless, that are distressed or blind or destitute, comes to be regarded as entitled to share the merit of her husband.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पतियन्ने परम दैववॆंदु तिळिदु पतिव्रतळागिरुव कल्याणी नारिगॆ अदे तपस्सिन पुण्यवन्नु नीडुत्तदॆ मत्तु अदे सनातन स्वर्गवन्नू दॊरकिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्यमेतत् तपश्चैतत् स्वर्गश्चैष सनातनः।  
@@ -1157,6 +1367,13 @@ That woman who always observes, with a light heart vows that are difficult of ob
 Merit, penances, and Heaven become hers who looks upon her husband as her all in all, and who, endued with chastity, seeks to devote herself to her lord in all things. The husband is the god which women have. The husband is their friend, The husband is their high refuge. Women have no refuge that can compare with their husbands, and no god that can compare with him. The husband's grace and Heaven, are equal in the estimation of a woman; or, if unequal, the inequality is very trivial.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारियरिगॆ पतिये देवनु. पतिये बंधुवु. पतिये गति. पतिय समनाद गतियिल्ल मत्तु पतियंथह देवतॆयिल्ल. [^bmr_13_134_134_8]
+
+[^bmr_13_134_134_8]: पतिर्बंधः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतिर्हि देवो नारीणां पतिर्बन्धुः पतिर्गतिः।  
@@ -1182,6 +1399,11 @@ Merit, penances, and Heaven become hers who looks upon her husband as her all in
 O Maheswara, I do not desire Heaven itself if thou are not satisfied with me. If the husband that is poor, or diseased or distressed or fallen among foes, or afflicted by a Brahmana's curse, were to command the wife to accomplish anything that is improper or unrighteous or that may lead to destruction of life itself, the wife should, without any hesitation, accomplish it, guided by the code whose propriety is sanctioned by the law of Distress.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पतिय अनुग्रह मत्तु स्वर्ग इवॆरडु नारिगॆ समनागिरबहुदु अथवा इल्लदे इरबहुदु. महेश्वर! नीनु अप्रीतनादरॆ नानु मात्र स्वर्गवन्नू बयसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतिप्रसादः स्वर्गो वा तुल्यो नार्या न वा भवेत्।  
@@ -1203,6 +1425,11 @@ O Maheswara, I do not desire Heaven itself if thou are not satisfied with me. If
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पतियु दरिद्रनागिरलि, व्याधितनागिरलि, आपत्तिनल्लिरलि, शत्रुगळ मध्यॆ इरलि, ब्रह्मशापदिंद पीडितनागिरलि – नारियु अवनु हेळुवुदन्नु – अदु अकार्यवागिरलि, अधर्मवागिरलि, अथवा प्राणनाशकवागिरलि – आपद्धर्मवॆंदु तिळिदु माडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1231,6 +1458,11 @@ O Maheswara, I do not desire Heaven itself if thou are not satisfied with me. If
 I have thus, O god, expounded, at thy command, what the duties of women are, Verily, that woman who conducts herself in this way becomes entitled to a share of the merits won by her husband,'
 
 "Narada continued, 'Thus addressed, the great god applauded the daughter of the prince of mountains and then dismissed all persons that had assembled there, together with all his own attendants.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देव! निन्न मातिनंतॆ नानु स्त्रीधर्मवन्नु हेळिद्देनॆ. हीगिरुव नारियु धर्मभागिनियागुत्ताळॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1271,6 +1503,19 @@ I have thus, O god, expounded, at thy command, what the duties of women are, Ver
 The diverse tribes of ghostly beings, as also all the embodied Rivers, and the Gandharvas and Apsaras, all bowed their heads unto Mahadeva and departed for returning to the places whence they had come."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अवळु हीगॆ हेळलु देवेशनु गिरिसुतॆयन्नु प्रतिपूजिसि सर्व अनुचररॊंदिगॆ अल्लिद्द ऎल्लरन्नू बीळ्कॊट्टनु.
+
+अनंतर भवनन्नु शिरसा नमस्करिसि भूतगणगळु, नदिगळु, गंधर्व-अप्सरॆयरु ऎल्लिंद बंदिद्दरो अल्लिगॆ हॊरटु होदरु.””
+
+[^bmr_13_135_135_2]वैशंपायननु हेळिदनु: “पावन धर्मगळॆल्लवन्नू संपूर्णवागि केळिद युधिष्ठिरनु शांतनवनिगॆ पुनः ई मातन्नाडिदनु:
+
+[^bmr_13_135_135_2]: इदक्कॆ मॊदलु दक्षिणात्य पाठदल्लि मंगलाचरणॆय ई श्लोकगळिवॆ: हरिः ॐ।   शुक्लांबरधरं विष्णुं शशिवर्णं चतुर्भुजं।   प्रसन्नवदनं ध्यायेत् सर्वविघ्नोपशांतये।।   यस्य द्विरदवक्त्राध्याः पारिषध्याः परःशतं।   विघ्नं निघ्नंति सततं विष्वक्सेनं तमाश्रये।।   व्यासं वसिष्ठनप्तारं शक्तेः पौत्रमकल्मषं।   पराशरात्मजं वंदे शुकतातं तपोनिधिं।।   व्यासाय विष्णुरूपाय व्यासरूपाय विष्णुवे।   नमो वै ब्रह्मनिधये वासिष्ठाय नमो नमः।।   अविकाराय शुद्धाय नित्याय परमात्मने।   सदैकरूपरूपाय विष्णवे सर्वजिष्णवे।।   यस्य स्मरणमात्रेण जन्मसंसारबंधनात्।   विमुच्यते नमस्तस्मै विष्णवे प्रभविष्णवे।।   ॐ नमो विष्णवे प्रभविष्णवे।।
+
+“ई लोकदल्लि देवनॊब्बने यारु? यारॊब्बनन्ने परायणमाडबहुदु? यारन्नु स्तुतिसि मानवरु शुभफलगळन्नु पडॆयबहुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स तु देवेशः प्रतिपूज्य गिरेः सुताम्।  
@@ -1282,6 +1527,11 @@ The diverse tribes of ghostly beings, as also all the embodied Rivers, and the G
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _भीष्मजी कहते हैं—_ युधिष्ठिर! पार्वतीजीके द्वारा इस प्रकार नारीधर्मका वर्णन सुनकर देवाधिदेव महादेवजीने गिरिराजकुमारीका बड़ा आदर किया और वहाँ समस्त अनुचरोंके साथ आये हुए लोगोंको जानेकी आज्ञा दी। तब समस्त भूतगण, सरिताएँ गन्धर्व और अप्सराएँ भगवान् शंकरको सिरसे प्रणाम करके अपने-अपने स्थानको चली गयीं॥६०-६१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि उमामहेश्वरसंवादे स्त्रीधर्मकथन ऎन्नुव नूरामूवत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

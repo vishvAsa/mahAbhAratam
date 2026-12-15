@@ -14,6 +14,11 @@ title_full = "021 गान्धारीके द्वारा कर्ण
 
 गान्धारीके द्वारा कर्णको देखकर उसके शौर्य तथा उसकी स्त्रीके विलापका श्रीकृष्णके सम्मुख वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+हतनागि बिद्दिद्द कर्णनन्नु कृष्णनिगॆ तोरिसुत्ता गांधारियु विलपिसिदुदु (1-14).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "021 गान्धारीके द्वारा कर्ण
 <details><summary>Ganguli</summary>
 
 "Gandhari said, ‘Then the mighty Karna, that great bowman, lieth on the ground! In battle he was like a blazing fire! That fire, however, hath now been extinguished by the energy of Partha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गांधारियु हेळिदळु: “पार्थन तेजस्सिनिंद युद्धदल्लि शांतगॊंड प्रज्वलिसुत्तिरुव अग्नियंतिद्द महारथ महेष्वास वैकर्तननु इल्लि मलगिद्दानॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _गान्धारी बोलीं—_ श्रीकृष्ण! द�
 Behold, Vikartana’s son Karna, after having slain many atirathas, has been prostrated on the bare ground, and is drenched with blood. Wrathful and possessed of great energy, he was a great bowman and a mighty car-warrior.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनेक अतिरथरन्नु संहरिसि अंगांगगळु रक्तदिंद तोय्दुहोगि भूमिय मेलॆ बिद्दु मलगिरुव वैकर्तन कर्णनन्नु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य वैकर्तनं कर्णं निहत्यातिरथान् बहून्।  
@@ -93,6 +108,11 @@ Behold, Vikartana’s son Karna, after having slain many atirathas, has been pro
 <details><summary>Ganguli</summary>
 
 Slain in battle by the wielder of gandiva, that hero now sleepeth on the ground. My sons, those mighty car-warriors, from fear of the Pandavas, fought, placing Karna at their head, like a herd of elephants with its leader to the fore.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+असहनशीलनू, दीर्घकोपियू आगिद्द आ महेष्वास महारथि शूरनु गांडीवधन्वियिंद रणदल्लि हतनागि मलगिद्दानॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -126,6 +146,13 @@ Slain in battle by the wielder of gandiva, that hero now sleepeth on the ground.
 <details><summary>Ganguli</summary>
 
 Alas, like a tiger slain by a lion, or an elephant by an infuriated elephant, that warrior hath been slain in battle by Savyasaci.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवरिगॆ भयगॊंड नन्न महारथ पुत्ररु आनॆगळु सलगवन्नु मुंदॆ बिट्टुकॊंडु होगुवंतॆ कर्णनन्नु मुंदिट्टुकॊंडु युद्धमाडिदरु.
+
+सिंहवु इन्नॊंदु सिंहवन्नु हेगो हागॆ मत्तु मदिसिद आनॆयन्नु इन्नॊंदु आनॆयु हेगो हागॆ सव्यसाचियु समरदल्लि इवनन्नु कॆळगुरुळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -163,6 +190,11 @@ Alas, like a tiger slain by a lion, or an elephant by an infuriated elephant, th
 Assembled together, O tiger among men, the wives of that warrior, with dishevelled tresses and loud wails of grief, are sitting around that fallen hero!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! तलॆगॆदरिद अवन पत्नियरु गोळाडुत्ता युद्धदल्लि हतनागिरुव आ शूरनन्नु सुत्तुवरॆदु कुळितिद्दारॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समेताः पुरुषव्याघ्र निहतं शूरमाहवे।  
@@ -190,6 +222,11 @@ Assembled together, O tiger among men, the wives of that warrior, with dishevell
 <details><summary>Ganguli</summary>
 
 Filled with anxiety caused by the thoughts of that warrior, king Yudhishthira the just could not, for thirteen years, obtain a wink of sleep! Incapable of being checked by foes in battle like Maghavat himself who is invincible by enemies, Karna was like the all-destroying fire of fierce flames at the end of the yuga, and immovable like Himavat himself! That hero became the protector of Dhritarashtra’s son, O Madhava! Alas, deprived of life, he now lieth on the bare ground, like a tree prostrated by the wind!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+माधव! यार पराक्रमदिंद उद्विग्ननागि धर्मराज युधिष्ठिरनु हदिमूरु वर्षगळु चिंतॆयिंद निद्रॆमाडलिल्लवो, इंद्रनंतॆ शत्रुगळु ऎदुरिसलु असाध्यनागिद्द, यारु प्रळयकालद अग्नियंतॆ तेजस्वियू हिमवंतनंतॆ दृढनू आगिद्दनो, याव वीरनन्नु धार्तराष्ट्ररु शरणुहॊंदिद्दरो आ कर्णनु भिरुगाळिसि सिलुकिद मरदंतॆ हतनागि नॆलदमेलॆ मलगिद्दानॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -231,6 +268,11 @@ Filled with anxiety caused by the thoughts of that warrior, king Yudhishthira th
 Behold, the wife of Karna and mother of Vrishasena, is indulging in piteous lamentations and crying and weeping and falling upon the ground! Even now she exclaims, "Without doubt, thy preceptor’s curse hath pursued thee!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णन पत्नि मत्तु वृषसेनन तायियु भूमिय मेलॆ बिद्दुकॊंडु कारुण्यदिंद रोदिसुत्तिरुवुदन्नु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य कर्णस्य पत्नीं त्वं वृषसेनस्य मातरम्।  
@@ -256,6 +298,11 @@ Behold, the wife of Karna and mother of Vrishasena, is indulging in piteous lame
 <details><summary>Ganguli</summary>
 
 When the wheel of thy car was swallowed up by the Earth, the cruel Dhananjaya cut off thy head with an arrow! Alas, fie (on the heroism and skill)!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“निश्चयवागियू आचार्यन शापवु निन्नन्ने अनुसरिसि बंदु निन्न रथचक्रवु भूमियल्लि हुगिदुहोयितु! आग युद्धदल्लि शत्रुगळ मध्यॆ धनंजयनु शरदिंद निन्न शिरवन्नु अपहरिसिदनु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -287,6 +334,11 @@ When the wheel of thy car was swallowed up by the Earth, the cruel Dhananjaya cu
 That lady, the mother of Sushena, exceedingly afflicted and uttering cries of woe, is falling down, deprived of her senses, at the sight of the mighty-armed and brave Karna prostrated on the earth, with his waist still encircled with a belt of gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्यो! अल्लि नोडु! सुषेणन तायियु हीगॆ हेळुत्तिरुवंतॆये सुवर्णमय कवचधारि, महाबाहु, महासत्व कर्णनन्नु नोडि गट्टियागि अळुत्ता अवळु मूर्छितळागि कॆळगॆ बिद्दळु! युद्धक्कॆ धिक्कार!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हाहा धिगेषा पतिता विसंज्ञा  
@@ -314,6 +366,11 @@ That lady, the mother of Sushena, exceedingly afflicted and uttering cries of wo
 <details><summary>Ganguli</summary>
 
 Carnivorous creatures, feeding on the body of that illustrious hero, have reduced it to very small dimensions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शरीरगळन्नु भक्षिसुव प्राणिगळु महात्म कर्णन शरीरवन्नु आतुरवागि भक्षिसुत्तिद्दु स्वल्प भाग मात्रवे उळिदुकॊंडिदॆ! कृष्णपक्षद चतुर्दशिय चंद्रनंतॆ बहुभाग नशिसिहोद शरीरदिंद कूडिद कर्णनन्नु नोडलु नमगॆ साध्यवे आगुत्तिल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -345,6 +402,11 @@ Carnivorous creatures, feeding on the body of that illustrious hero, have reduce
 The sight is not gladdening, like that of the moon on the fourteenth night of the dark fortnight. Falling down on the earth, the cheerless dame is rising up again. Burning with grief on account of the death of her son also, she cometh and smelleth the face of her lord!’"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमिय मेलॆ बिद्दु सुषेणन तायियु पुनः ऎद्दु कर्णन मुखवन्नु चुंबिसुत्ता पत्रवधॆयिंद परितप्तळागि रोदिसुत्तिद्दाळॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा वर्तमाना पतिता पृथिव्या-  
@@ -356,6 +418,11 @@ The sight is not gladdening, like that of the moon on the fourteenth night of th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वह बेचारी कर्णकी पत्नी पृथ्वीपर गिरकर उठी और उठकर पुनः गिर पड़ी। कर्णका मुख सूँघती हुई यह नारी अपने पुत्रके वधसे संतप्त हो फूट-फूटकर रो रही है॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि स्त्रीपर्वदल्लि कर्णदर्शन ऎन्नुव इप्पत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

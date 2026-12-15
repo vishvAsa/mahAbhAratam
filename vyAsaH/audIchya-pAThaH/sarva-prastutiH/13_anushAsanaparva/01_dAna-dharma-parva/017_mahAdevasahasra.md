@@ -14,6 +14,13 @@ title_full = "017 शिवसहस्रनामस्तोत्र और 
 
 शिवसहस्रनामस्तोत्र और उसके पाठका फल
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+उपमन्युवु कृष्णनिगॆ तंडिकृत महादेवन नामावळिगळन्नु हेळुव मॊदल पीठिकॆ (1-30). शिवन साविरद ऎंटु नामावळिगळु[^bmr_13_017_17_s_1] (31-150). शिवसहस्रनामद महात्मॆ (151-171).
+
+[^bmr_13_017_17_s_1]: महाभारतद इल्लि बरुव शिवसहस्रनामवल्लदे इन्नू ऐदु शिवसहस्रनामगळिवॆ: (1) पद्मपुराण (2) लिंगपुराण (3) सौर पुराण (4) शिवपुराण मत्तु (5) वेदसार. इवुगळन्नु अनुबंधदल्लि नीडलागिदॆ.
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +39,13 @@ title_full = "017 शिवसहस्रनामस्तोत्र और 
 <details><summary>Ganguli</summary>
 
 "Vasudeva said, 'Concentrating his mind, O Yudhishthira. the regenerate Rishi Upamanyu, with hands joined together in reverence uttered this abstract of names (applying to Mahadeva), commencing from the beginning.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “अय्या! युधिष्ठिर! आग नन्न ऎदिरु आ विप्रर्षियु कैगळन्नु मुगिदु विनीतनागि शिवन नामसंग्रहवन्नु मॊदलिनिंद हेळतॊडगिदनु. [^bmr_13_017_17_2]
+
+[^bmr_13_017_17_2]: प्रांजलिः प्राह विप्रर्षिर्नामसंग्रहमादितः।।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -67,6 +81,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ त�
 <details><summary>Ganguli</summary>
 
 "Upamanyu said, 'I shall adore that great Deity who deserves the adorations of all creatures, by uttering those names that are celebrated over all the worlds,--names some of which were uttered by the Grandsire Brahma, some by the Rishis, and some of which occur in the Vedas and the Vedangas. Those names have been applied (unto the great Deity) by persons that are eminent.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उपमन्युवु हेळिदनु: “ब्रह्मप्रोक्त, ऋषिप्रोक्त, मत्तु वेदवेदांगगळल्लि मूडिबंदिरुव सर्वलोकगळल्लियू विख्यात नामगळिंद स्थाणुवन्नु स्तुतिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -120,6 +139,11 @@ Thou art Supreme Brahman (being a state of pure felicitous existence). Thou art 
 Thou art the slayer of the mighty Asura who had come in the form of an infuriate elephant for destroying thy sacred city of Varanasi. Thou art the slayer of such Daityas as become the oppressors of the universe. Thou art Kala or Time which is the universal destroyer. Thou art the supreme ordainer of the universe. Thou art a mine of excellent accomplishments. Thou art of the form of the lion and the tiger. Thou art he that is clad in the skin of an elephant. Thou art the Yogin who deceives Time by transcending its irresistible influence. Thou art the original sound. Thou art the fruition of all desires. Thou art he that is adored in four ways. Thou art a night-wanderer (like Vetala and others). Thou art he that wanders in the company of spirits. Thou art he that wanders in the company of ghostly beings. Thou art the Supreme Lord of even Indra and the other celestials. Thou art he that hast multiplied himself infinitely in the form of all existent and non-existent things. Thou art the upholder of both Mahat and all the innumerable combinations of the five primal elements. Thou art the primeval Ignorance or Tamas that is known by the name of Rahu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यदुकुलश्रेष्ठ! सर्वार्थगळन्नु साधिसिद सत्यनिष्ठ महासिद्धरिंद आविष्कारगॊंडिरुव; कृतात्म ऋषि तंडियु भक्तियिंद देवनन्नु स्तुतिसिद; विख्यात तत्त्वदर्शि मुनिगळिंद पुनरुक्तवाद; ब्रह्मलोकदिंद हिडिदु जगत्तिन ऎल्ल लोकगळल्लियू केळिबरुव; प्रवरवू, प्रथमवू, स्वर्गदायकवू, सर्वभूतहितरतवू, शुभवू आगिरुव सनातन ब्रह्मनु हेळिरुव रहस्यवन्नु हेळुत्तेनॆ. एकाग्रचित्तनागि केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महद्भिर्विहितैः सत्यैः सिद्धैः सर्वार्थसाधकैः।  
@@ -165,6 +189,15 @@ Thou art the slayer of the mighty Asura who had come in the form of an infuriate
 Thou art without measure and hence infinite.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु देव भव परमेश्वरन परम भक्तनागिरुवुदरिंद निनगॆ ई सनातन ब्रह्मवन्नु हेळुत्तिद्देनॆ.
+
+शर्वन संपूर्ण नामावळिगळन्नु विस्तारवागि हेळलु यारिगू शक्यविल्ल. योगयुक्तनागिद्दरू अवन विभूतिगळन्नु नूरु वर्ष हेळिदरू अदु मुगियलारदु.
+
+माधव! यार आदि-मध्य-अंत्यगळु सुररिगू अर्थवागुवुदिल्लवो अवन गुणगळन्नु संपूर्णवागि हेळलु यारिगॆ शक्य?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन ते श्रावयिष्यामि यत् तद् ब्रह्म सनातनम्।  
@@ -204,6 +237,13 @@ Thou art without measure and hence infinite.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अवन प्रसाददिंद नन्न शक्तिगनुसारवागि आ देवन महत्व चरित्रॆयन्नु संक्षिप्तवागि अर्थपदाक्षरगळिंद हेळुत्तेनॆ.
+
+अवन अनुज्ञॆयन्नु पडॆदुकॊळ्ळदे ईश्वरनन्नु स्तुतिसलु शक्यनागुवुदिल्ल. सदा अवन अनुज्ञॆयादाग मात्र नानु भवनन्नु स्तुतिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं तु देवस्य महतः संक्षिप्तार्थपदाक्षरम् ॥ ९ ॥  
@@ -239,6 +279,11 @@ Thou art without measure and hence infinite.
 Thou art the supreme End that is attained by the Emancipate.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनादिनिधन, सर्वयोनि, महात्म, अव्यक्तयोनिय कॆलवे नामगळन्नु नानु निनगोस्कर हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा तेनाभ्यनुज्ञातः स्तुतो वै स तदा मया।  
@@ -265,6 +310,11 @@ Thou art the supreme End that is attained by the Emancipate.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पद्मयोनि ब्रह्मनु हेळिद वरद, वरण्य, विश्वरूप, धीमतन नामसंग्रहवन्नु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -297,6 +347,11 @@ Thou art the supreme End that is attained by the Emancipate.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रपितामहनु हेळिद्द हत्तुसाविर नामगळन्नु मनस्सिनल्लि मथिसि, मॊसरिनिंद तुप्पवन्नु हेगो हागॆ उद्धरिसलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशनामसहस्राणि यान्याह प्रपितामहः ॥ १३ ॥  
@@ -322,6 +377,11 @@ Thou art the supreme End that is attained by the Emancipate.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चिन्नवु गिरिय सारवागिरुवंतॆ, मधुवु पुष्पगळ सारवागिरुवंतॆ, तुप्पवु मज्जिगॆय सारवागिरुवंतॆ, ई सहस्र नामगळु आ हत्तु साविर नामगळ सारवागिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -355,6 +415,11 @@ Thou art the supreme End that is attained by the Emancipate.
 Thou art fond of dancing. Thou art he that is always engaged in dancing. Thou art he that causes others to dance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चतुर्वेदसमन्वितवागिरुव इदु सर्व पापगळन्नू नाशपडिसुत्तदॆ. शांतियन्नू, पुष्ठियन्नू नीडुव मत्तु राक्षसरन्नु संहरिसुव ई महा पावन नामगळन्नु प्रयत्नपट्टु मनदट्टुमाडिकॊळ्ळबेकु. प्रयतात्मनागि सदा मनस्सिनल्लि धरिसिकॊंडिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वपापापहमिदं चतुर्वेदसमन्वितम् ॥ १५ ॥  
@@ -384,6 +449,11 @@ Thou art fond of dancing. Thou art he that is always engaged in dancing. Thou ar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु श्रद्दॆयिरुव आस्तीक भक्तनिगॆ नीडबेकु. श्रद्धॆयिल्लद अजितात्म नास्तिकनिगॆ कॊडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं भक्ताय दातव्यं श्रद्दधानास्तिकाय च।  
@@ -404,6 +474,11 @@ Thou art fond of dancing. Thou art he that is always engaged in dancing. Thou ar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! भूतात्मनू पिनाकियू आद देवनन्नु यारु असूयॆपडुत्तारो अवरु तम्म पूर्वजरु मत्तु अनुयायिगळॊंदिगॆ नरकक्कॆ होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्चाभ्यसूयते देवं कारणात्मानमीश्वरम् ।  
@@ -423,6 +498,11 @@ Thou art fond of dancing. Thou art he that is always engaged in dancing. Thou ar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदु ध्यान. इदु योग. इदु अनुत्तम ध्येय. इदु जप. इदु रहस्यवाद उत्तम ज्ञान. इदन्नु अंत्यकालदल्लि तिळिदुकॊंडरू परम गतियन्नु पडॆयुत्तानॆ ऎंदु तिळि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +536,15 @@ Thou art fond of dancing. Thou art he that is always engaged in dancing. Thou ar
 <details><summary>Ganguli</summary>
 
 Thou art the friend of the universe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! पवित्रवू, मंगलवू, पुण्यवू, कल्याणवू आद ई उत्तम – स्तवगळल्लिये उत्तमवागिरुव – स्तववन्नु हेळुत्तेनॆ.
+
+हिंदॆ सर्वलोकपितामह ब्रह्मनु इदन्नु रचिसि सर्व दिव्य स्तवगळल्लि राजत्ववन्नु इदक्कॆ कल्पिसिकॊट्टनु.
+
+अंदिनिंद महात्म ईश्वरन ई स्तववु स्तवराजवॆंदु विख्यातवागि अमररिंद पूजिसिकॊंडु बंदिदॆ. ब्रह्मलोकदिंद हिडिदु ऎल्लकडॆ इदन्नु स्तवराजवॆंदे करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -497,6 +586,11 @@ Thou art the friend of the universe.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्वर्गलोकदिंद भूलोकक्कॆ इदन्नु तंडियु इळिसिदनु. हिंदॆ तंडियु इदन्नु हेळिदुदरिंद इदु तंडिकृत ऎंदॆनिसिकॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मलोकादयं स्वर्गे स्तवराजोऽवतारितः ।  
@@ -521,6 +615,11 @@ Thou art the friend of the universe.
 <details><summary>Ganguli</summary>
 
 Thou art he whose aspect is calm and mild.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! सर्वमंगलमंगल्यवू सर्वपापप्रणाशनवू आद स्तवगळल्लिये उत्तमवाद ई स्तववन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -563,6 +662,11 @@ Thou art he whose aspect is calm and mild.
 <details><summary>Ganguli</summary>
 
 Thou art endued with penances puissant enough to create and destroy the universe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनिगिंतलू ब्रह्मनागिरुव, उत्तमक्कू उत्तमनागिरुव, तेजस्सुगळिगू तेजसनागिरुव, तपस्सुगळिगू तपवागिरुव, शांतिगळिगू शांतनागिरुव, द्युतिगळिगू द्युतियागिरुव, दांतरिगू दांतनागिरुव, धीमंतरिगू धीमंतनागिरुव, देवतॆगळिगू देवनागिरुव, मुनिगळिगू मुनियागिरुव, यज्ञगळिगू यज्ञवागिरुव, मंगळक्कू मंगळनागिरुव, रुद्ररिगू रुद्रनागिरुव, प्रभुगळिगू प्रभुवागिरुव, यारिंदागि लोकगळु  पुनः पुनः हुट्टि इल्लवागुत्तवॆयो आ सर्वभूतात्मभूत, अमिततेजस्वि हर शर्वन साविरदॆंटु नामगळन्नु केळु. मनुजश्रेष्ठ! इवन्नु केळि निन्न सर्व कामनॆगळन्नू पडॆदुकॊळ्ळुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -625,6 +729,15 @@ Thou art endued with penances puissant enough to create and destroy the universe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+[^bmr_13_017_17_4](१) स्थिरः – गमनागमरहितनु, कूटस्थनु, नित्यनु. (२) स्थाणुः – मनॆगॆ आधारभूतवाद कंबदंतॆ जगत्तिन आधारस्तंभनु. (३) प्रभुः – समर्थनु. (४) भानुः – सूर्यनु. (५) प्रवरः – सर्वश्रेष्ठनु. (६) वरदः – वरवन्नीयुववनु. (७) वरः – वरिसलु योग्यनादवनु, वरस्वरूपनु. (८) सर्वात्मः – सर्वरिगू आत्मस्वरूपनु. (९) सर्वविख्यातः – सर्वत्र विख्यातनु. (१०) सर्वः – सर्वस्वरूपनु. (११) सर्वकरः – संपूर्ण जगत्तिन सृष्टिकर्तनु, सर्ववन्नू माडुववनु. (१२) भवः – चराचरगळ उत्पत्तिस्थाननु. [^bmr_13_017_17_3]
+
+[^bmr_13_017_17_4]: इल्लि प्रतिनामक्कू संख्यॆगळन्नु कॊट्टिद्देनॆ. आदरॆ ई संख्यॆगळु बेरॆ बेरॆ अनुवादगळल्लि बेरॆ बेरॆयागिवॆ. हलवारु विधगळल्लि नामगळन्नु विभजिसबहुदागिदॆ.
+
+[^bmr_13_017_17_3]: स्थिरः स्थाणुः प्रभुर्भीमः प्रवरो वरदो वरः।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थिरः स्थाणुः प्रभुर्भीमः प्रवरो वरदो वरः।  
@@ -649,6 +762,13 @@ _१ स्थिरः—_ चंचलतारहित, कूटस्थ �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(१३) जटी – जटाधारियु. (१४) चर्मी – व्याघ्रचर्मधरनु. (१५) शिखंडी – शिखॆयन्निट्टुकॊंडिरुववनु. (१६) सर्वांगः – संपूर्ण अंगगळिंद संपन्ननागिरुववनु. (१७) सर्वभावनः – सर्ववन्नू सृष्टिसिदवनु. (१८) हरिः – संसारवन्नु कारणसहितवागि हरणमाडुववनु; भक्तर आपत्तुगळन्नु हरणमाडुववनु. (१९) हरिणाक्षः – जिंकॆय कण्णुगळंतॆ चंचल विशाल कण्णुगळुळ्ळवनु. (२०) सर्वभूतहरः – सर्वभूतगळन्नू संहरिसुववनु. (२१) प्रभुः – स्वामियु. [^bmr_13_017_17_5]
+
+[^bmr_13_017_17_5]: हरश्च हरिणाक्षश्च सर्वभूतहरः प्रभुः।।   (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -675,6 +795,11 @@ _१३ जटी—_ जटाधारी, _१४ चर्मी—_ व्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+(२२) प्रवृत्तिः – प्रवृत्तिमार्गस्वरूपनु. (२३) निवृत्तिः – निवृत्तिमार्गस्वरूपनु. (२४) नियतः – नियमपरायणनु. (२५) शाश्वतः – नित्यनु. (२६) ध्रुवः – अचलनु. (२७) श्मशानचारी – श्मशानसंचारियु. (२८) भगवानः – ऐश्वर्य, ज्ञान, यशस्सु, श्री, वैराग्य मत्तु धर्मगळिंद संपन्ननागिरुव भगवंतनु. (२९) खचरः – आकाशदल्लि संचरिसुववनु. (३०) गोचरः – पृथ्वियल्लि संचरिसुववनु, इंद्रियगळल्लि संचरिसुत्त इंद्रियसुखगळन्नु अनुभविसुववनु. (३१) आर्दनः – संहारकनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रवृत्तिश्च निवृत्तिश्च नियतः शाश्वतो ध्रुवः।  
@@ -700,6 +825,11 @@ _२२ प्रवृत्तिः—_ प्रवृत्तिमार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+(३२) अभिवाद्यः – नमस्कारक्कॆ योग्यनु. (३३) महाकर्मः  – महत्तर कर्मगळन्नु माडुववनु. (३४) तपस्वी – तपस्सन्नाचरिसुववनु. (३५) भूतभावनः – संकल्पमात्रदिंदले आकाश मॊदलाद महाभूतगळन्नु सृष्टिसुववनु. (३६) उन्मत्तवेशप्रच्छन्नः – उन्मत्तनंतॆ वेषधरिसि निगूढनागिरुववनु. (३७) सर्वलोकप्रजापतिः – सर्वलोकगळ प्रजॆगळन्नू पालिसुववनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवाद्यो महाकर्मा तपस्वी भूतभावनः।  
@@ -723,6 +853,13 @@ _३२ अभिवाद्यः—_ नमस्कारके योग्
 <details><summary>Ganguli</summary>
 
 Thou art he who binds all creatures with the bonds of thy illusion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(३८) महारूपः – महारूपियु. (३९) महाकायः – महाकायनु. (४०) सर्वरूपः – सर्वरूपवुळ्ळवनु. (४१) महायशः – महायशस्वियु. (४२) महात्मः – महात्मनु. (४३) सर्वभूतः – इरुव ऎल्लवू आदवनु. (४४) विरूपः – विश्वरूपनु. (४५) वामनः – कुळ्ळनु. (४६) मनुः – मॊदलनॆय मनुष्यनु. [^bmr_13_017_17_6]
+
+[^bmr_13_017_17_6]: महारूपो महाकायो वृषरूपो महायशाः।   महात्मा सर्वभूतात्मा विश्वरूपो महाहनुः।।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -755,6 +892,15 @@ _३८ महारूपः—_ महान् रूपवाले, _३९
 Thou art he that transcends destruction. Thou art he who dwells on the mount Kailasa. Thou transcendest all bonds and art unattached in respect of all things, like Space. Thou art possessed of a thousand arms. Thou art victory. Thou art that perseverance which is the cause of success or victory. Thou art without idleness or procrastination that interferes with persevering activity. Thou art dauntless. Thou art fear, Thou art he who put a stop to Vali's sacrifice. Thou fulfillest the desires of all thy devotees.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(४७) लोकपालः – लोकरक्षकनु. (४८) अंतर्हितात्मा – अदृश्यनागिरुववनु. (४९) प्रसादः – प्रसन्नतॆयिंद पूर्णनागिरुववनु. (५०) हयगर्दभिः – हेसरगत्तॆगळन्नु कट्टिद रथदल्लि संचरिसुववनु[^bmr_13_017_17_7]. (५१) पवित्रः – संसारवॆंब वज्रपातदिंद रक्षिसुववनु; शुद्धवस्तुस्वरूपनु. (५२) महान् – पूजनीयनु. (५३) नियमः – नियमगळुळ्ळवनु[^bmr_13_017_17_8]. (५४) नियमाश्रयः – नियमगळिगॆ आश्रयनागिरुववनु.
+
+[^bmr_13_017_17_7]: रुद्रो वा एष यदग्निः।   अश्वतरीरथेनाग्निराजिमधावत्।।   अर्थात् अग्निरूपनाद रुद्रनु हेसरगत्तॆगळन्नु कट्टिद रथदल्लि प्रयाणमाडुववनु ऎंब श्रुतिवाक्यविदॆ.
+
+[^bmr_13_017_17_8]: शौच, संतोष, तपस्सु, स्वाध्याय, ऐश्वर्य, प्रणिधानगळॆंब नियमगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकपालोऽन्तर्हितात्मा प्रसादो हयगर्दभिः ।  
@@ -783,6 +929,13 @@ _४६ लोकपालः—_ लोकरक्षक, _४७ अन्त
 <details><summary>Ganguli</summary>
 
 Thou art the destroyer of Daksha's sacrifice. Thou art amiable. Thou art slightly amiable. Thou art exceedingly fierce and robbest all creatures of their energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(५५) सर्वकर्मा – सकल शिल्पाचारी विश्वकर्मनु. (५६) स्वयंभू – नित्यसिद्धनु. (५७) आदिः – मॊदलिगनु. (५८) आदिकरः – आदिपुरुषनन्नु सृष्टिसिदवनु. (५९) निधिः – सकल ऐश्वर्यगळ भंडारनु. (६०) सहस्राक्षः – साविर कण्णुगळुळ्ळवनु. (६१) विरूपाक्षः – विरूपकण्णुळ्ळवनु. (६२) सोमः – चंद्रस्वरूपनु. (६३) नक्षत्रसाधकः – नक्षत्रगळागबल्ल साधनगळिगॆ[^bmr_13_017_17_9] कारणनागिरुववनु.
+
+[^bmr_13_017_17_9]: सुकृतां वा एतानि जोतिग् षि।   यन्नक्षत्राणि।।   ऎंब श्रुतिवचनदंतॆ सुकृतिगळ ज्योतिगळे नक्षत्ररूपवागि आकाशदल्लि बॆळगुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -815,6 +968,13 @@ _५४ सर्वकर्मा—_ सारा जगत् जिनक�
 Thou art the slayer of the Asura Vala. Thou art always cheerful. Thou art of the form of wealth which is coveted by all. Thou hast never been vanquished. There is none more adorable than thou. Thou art he who utters deep roars (in the form of Ocean). Thou art that which is so deep that no one can measure it (because thou art of the form of space). Thou art he whose puissance and the might of whose companions and of the bull have never been measured by anybody.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(६४) चंद्रसूर्यगतिः – चंद्रसूर्यर मार्ग. (६५) केतुः – केतुग्रह स्वरूपनु. (६६) ग्रहः – राहुरूपनागि चंद्र-सूर्यरन्नु नुंगुववनु. (६७) ग्रहपतिः – ग्रहगळ ऒडॆयनु. (६८) वरः – पूज्यनु. (६९) अद्रिः – पर्वतनु. (७०) अद्र्यालयः – समुद्रनु. (७१) कर्ता – कर्तृवु. (७२) मृगबाणार्पणः – मृगरूपियाद यज्ञद मेलॆ बाणवन्नु प्रयोगिसिदवनु. (७३) अनघः – पापरहितनु. [^bmr_13_017_17_10]
+
+[^bmr_13_017_17_10]: चंद्रः सूर्यः शनिः केतुर्ग्रहो ग्रहपतिर्वरः।   अत्रिरत्र्या नमस्कर्ता मृगबाणार्पणोऽनघः।।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चन्द्रः सूर्यः शनिः केतुर्ग्रहो ग्रहपतिर्वरः।  
@@ -839,6 +999,11 @@ _६३ चन्द्रः—_ चन्द्रमारूपसे आह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(७४) महातपाः – विश्वसृष्टिगॆ समर्थवाद महा तपस्सन्नु माडिदवनु. (७५) घोरतपाः – विश्वसंहारक्कॆ समर्थवाद घोर तपस्सन्नु माडिदवनु. (७६) अदीनः – महा उदारियु.  (७७) दीनसाधकः – शरणागतर इष्टसाधकनु. (७८) संवत्सरकरः – संवत्सरगळन्नुंटुमाडुववनु, कालचक्रप्रवर्तकनु. (७९) मंत्रः – प्रणवादि मंत्रस्वरूपनु. (८०) प्रमाणः – वेदशास्त्रादि प्रमाणरूपनु. (८१) परमं तपः – उत्कृष्ट तपःस्वरूपनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -872,6 +1037,13 @@ Thou art the tree of the world (whose roots extend upwards and branches hang dow
 Thou art he that sleeps on a human leaf when the universe, after dissolution, becomes one infinite expanse of water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(८२) योगी – योगनिष्ठनु. (८३) योज्यः – भक्तर मनस्सन्नु परब्रह्मनॊडनॆ सेरिसुववनु. (८४) महाबीजः – कारणक्कू कारणनु. (८५) महारेताः – महावीर्यशालियु. (८६) महातपाः – महातपस्वियु. (८७) सुवर्णरेता – हिरण्मय ब्रह्मांडवन्नु सृष्टिसिदवनु. (८८) सर्वज्ञः – सर्ववन्नू तिळिदवनु. (८९) सुबीजः – उत्तम बीजरूपनु. (९०) वृषवाहनः – वृषभवाहननु. [^bmr_13_017_17_11]
+
+[^bmr_13_017_17_11]: योगी यज्यो महाबीजो महारेता महाबलः।   सुवर्णरेता सर्वज्ञः सुबीजो बीजवाहनः।।   (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योगी योज्यो महाबीजो महारेता महाबलः।  
@@ -902,6 +1074,13 @@ _८२ योगी—_ योगनिष्ठ, _८३ योज्यः—
 Thou art he that shows compassion to all worshippers assuming as thou listest, the form of Hari or Hara or Ganesa or Arka or Agni or Wind, etc. Thou art possessed of teeth that are exceedingly sharp (since thou art competent to chew innumerable worlds even as one munches nuts and swallows them speedily). Thou art of vast dimensions in respect of thy forms. Thou art possessed of a mouth that is hast enough to swallow the universe at once.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(९१) दशबाहुः – हत्तु तोळुगळुळ्ळवनु. (९२) अनिमिषः – कण्णुरॆप्पगळन्नु मुच्चदे इरुववनु. (९३) नीलकंठः – हालाहल विषवन्नु कंठदल्लि धरिसिदवनु. (९४) उमापतिः – उमॆय पतियु. (९५) विश्वरूपः – विश्ववे तानागिरुववनु. (९६) स्वयंश्रेष्ठः  - स्वयंसिद्धवाद श्रेष्ठतॆयुळ्ळवनु. (९७) बलवीरः – बलवे पराक्रमवागुळ्ळवनु. (९८) बलोगणः – बलिष्ठ गणसमुदायवुळ्ळवनु. [^bmr_13_017_17_12]
+
+[^bmr_13_017_17_12]: विश्वरूपः स्वयं श्रेष्ठो बलवीरोऽबलो गणः।।   (गीता प्रॆस्/ भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशबाहुस्त्वनिमिषो नीलकण्ठ उमापतिः ।  
@@ -930,6 +1109,13 @@ _९१ दशबाहुः—_ दस भुजाओंसे युक्�
 <details><summary>Ganguli</summary>
 
 Thou art he whose troops are adored everywhere. Thou art he who dispelled all the fears of the deities when the prince of elephants had to be captured. Thou art the seed of the universe. Thou art he who has for his vehicle the same bull that forms again the device on his banner in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(९९) गणकर्ता – पार्षदगणगळन्नु संघटिसुववनु. (१००) गणपतिः – प्रमथगणगळ ऒडॆयनु. (१०१) दिग्वासाः – दिगंबरनु. (१०२) काम्य – बयसल्पडुववनु. (१०३) पवित्रं – परिशुद्धनु. (१०४) परमं – उत्कृष्टनु. (१०५) मंत्रः –मंत्रस्वरूपनु. (१०६) सर्वभावकरः – समस्तगळ सृष्टिकर्तनु. (१०७) हरः – दुःखवन्नु नाशगॊळिसुववनु. [^bmr_13_017_17_13]
+
+[^bmr_13_017_17_13]: गणकर्ता गणपतिर्दिग्वासाः काम एव च।   मंत्रवित्परमो मंत्रः सर्वभावकरो हरः।।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -964,6 +1150,11 @@ Thou hast Agni for thy soul. Thou art Surya who has green steeds yoked unto his 
 Thou art of tranquil soul like the ocean when at rest and unstirred by the mildest breeze. Thou art Agni that drinks the libations of clarified butter poured in sacrifices with the aid of Mantras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(१०८) कमंडलुधरः – कमंडलुवन्नु हिडिदिरुववनु. (१०९) धन्वी – धनुस्सन्नु हिडिदिरुववनु. (११०) बाणहस्तः – बाणवन्नु हिडिदिरुववनु. (१११) कपालवान् – कपालवन्नु हिडिदिरुववनु. (११२) अशनी – वज्रायुधन्नु हिडिदिरुववनु. (११३) शतघ्नी – शतघ्नियन्नु हिडिदिरुववनु. (११४) खड्गी – खड्गवन्नु हिडिदिरुववनु. (११५) पट्टिशी – पट्टिशवन्नु हिडिदिरुववनु. (११६) आयुधी – त्रिशूलायुधवन्नु हिडिदिरुववनु. (११७) महान् – सर्वश्रेष्ठनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कमण्डलुधरो धन्वी बाणहस्तः कपालवान्।  
@@ -988,6 +1179,11 @@ _१०७ कमण्डलुधरः—_ एक हाथमें कम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(११८) स्रुवहस्तः – कैयल्लि स्रुव, यज्ञपात्रॆयन्नु हिडिदिरुववनु. (११९) सुरूपः – सुंदर रूपियु. (१२०) तेजः – तेजोराशियु. (१२१) तेजस्करो – तेजस्सन्नुंटुमाडुववनु. (१२२) निधिः – निधिस्वरूपनु. (१२३) उष्णीषी – किरीटधारियु. (१२४) सुवक्त्रः – सुंदर मुखवुळ्ळवनु. (१२५) उदग्रः – ओजस्वियु. (१२६) विनतः – विनयशीलनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1014,6 +1210,15 @@ _११७ स्रुवहस्तः—_ दसवें हाथमें
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+(१२७) दीर्घः – ऎत्तरवागिरुववनु. (१२८) हरिकेशः – कंदुहळदी बण्णद कूदलुगळुळ्ळवनु, इंद्रियगळन्नु रश्मिगळन्नागि हिडिदुकॊंडिरुवनु, त्रिमूर्तिस्वरूपनु. (१२९) सुतीर्थः – उत्तम तिर्थस्वरूपनु. (१३०) कृष्णः – सच्चिदानंद स्वरूपनु[^bmr_13_017_17_15]. (१३१) सृगालरूपः – नरिय रूपवन्नु धरिसिरुववनु. (१३२) सर्वार्थः – सर्वप्रयोजनगळुळ्ळवनु. (१३३) मुंडः – मुंडन माडिसिकॊंडिरुव भिक्षुवु. (१३४) कुंडी - गिंडियन्नु हिडिदवनु. (१३५) कमंडलुः – कमंडलुवन्नु धरिसिरुववनु. [^bmr_13_017_17_14]
+
+[^bmr_13_017_17_15]: कृषिर्भूवाचकः शब्धो णश्च निर्वृत्तिवाचकः।   तयोरैक्यं परं ब्रह्म कृष्ण इत्यभिदीयते।।   अर्थात् कृषिः ऎंबुदु भू-सत्तायां ऎंब भावार्तदंतॆ सत् वाचकशब्धवु. णः ऎंबुदु आनंदवाचक शब्ध. ई ऎरडर ऐक्यवे सदानंद अथवा परब्रह्म. आ परब्रह्मवस्तुवे कृष्ण.
+
+[^bmr_13_017_17_14]: शृगालरूपः सिद्धार्थो मुंडः सर्वशुभंकरः।।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीर्घश्च हरिकेशश्च सुतीर्थः कृष्ण एव च।  
@@ -1039,6 +1244,15 @@ _१२५ दीर्घः—_ ऊँचे कदवाले, _१२६ �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+(१३६) अजः – जन्मविल्लदवनु. (१३७) मृगरूपः - जिंकॆय रूपवन्नु तळॆदिरुववनु. (१३८) गंधधारी – कस्तूरी-चंदनादि सुगंधद्रव्यगळन्नु लेपिसिकॊंडिरुववनु. (१३९) कपर्दी – जटासमूहवन्नु धरिसिरुववनु. (१४०) ऊर्ध्वरेताः – अस्खलित ब्रह्मचारी. (१४१) ऊर्ध्वलिंगः – मेल्मुखवाद लिंगविरुववनादुदरिंद अस्खलितरेतस्कनु[^bmr_13_017_17_17]. (१४२) ऊर्ध्वशायी – मेल्मुखनागि मलगुववनु. (१४३) नभस्थलः – आकाशवे वासस्थानवागुळ्ळवनु. [^bmr_13_017_17_16]
+
+[^bmr_13_017_17_17]: अधोलिंगो हि रेतः सिंचतिन तूर्ध्वलिंगः।
+
+[^bmr_13_017_17_16]: अजश्च बहुरूपश्च गंधधारी कपर्द्यपि।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजश्च बहुरूपश्च गन्धधारी कपर्द्यपि।  
@@ -1063,6 +1277,15 @@ _१३३ अजः—_ अजन्मा, _१३४ बहुरूपः—
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(१४४) त्रिजटः – मूरु जटॆगळन्नु धरिसिदवनु. (१४५) चीरवासाः – नारुमडियन्नुट्टिरुववनु. (१४६) रुद्रः – सर्वरिगू प्राणरूप[^bmr_13_017_17_19]. (१४७) सेनापतिः – सेनानायकनु. (१४८) विभुः – सर्वव्यापियु. (१४९) अहश्चरः – हगलिनल्लि संचरिसुववनु. (१५०) नक्तंचरः – रात्रियल्लि संचरिसुववनु. (१५१) तिग्ममन्युः – तीक्ष्ण कोपवुळ्ळवनु. (१५२) सुवर्चसः – अध्ययन-तपस्सुगळिंद प्राप्तवाद सुंदर वर्चस्सुळ्ळवनु. [^bmr_13_017_17_18]
+
+[^bmr_13_017_17_19]: प्राणा एव रुद्रा एते हीदं सर्वं रोदयंति! ऎंब शृतिवचनवन्नु आधरिसि व्याख्यानकाररु रुद्र ऎंब नामक्कॆ प्राणस्वरूप ऎंदु अर्थैसिरुत्तारॆ.
+
+[^bmr_13_017_17_18]: अहश्चरो नक्तंचरस्तिग्ममन्युः सुवर्चस।।   (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1092,6 +1315,11 @@ _१४१ त्रिजटी—_ तीन जटा धारण करन�
 <details><summary>Ganguli</summary>
 
 Thou art he whom it is difficult to approach.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(१५३) गजहा – गजासुरनन्नु कॊंदवनु. (१५४) दैत्यहा – दैत्यरन्नु संहरिसिदवनु. (१५५) लोकः – जगत्तु (१५६) लोकधाता – लोकगळ धारणॆ-पोषणॆगळन्नु माडुववनु. (१५७) गुणाकरः – सद्गुणगळिगॆ समुद्रप्रायनागिरुववनु. (१५८) सिंहशार्दूलरूपः – सिंह मत्तु हुलिगळ रूपवन्नु धरिसतक्कवनु. (१५९) आर्द्रचर्मांबरावृतः – गजासुरन रक्तदिंद ऒद्दॆयाद चर्मवन्ने बट्टॆयन्नागि हॊदॆदुकॊंडिरुववनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1124,6 +1352,15 @@ _१५० गजहा—_ गजरूपधारी महान् अस�
 Thou art he whose effulgence spreads over the infinite universe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(१६०) कालयोगी – योगबलदिंद कालनन्नू जयिसिदवनु. (१६१) महानादः – अनाहतध्वनिस्वरूपनु. (१६२) सर्ववासः – ऎल्लवुगळल्लियू वासिसुववनु. (१६३) चतुष्पथः – नाल्कु मार्गगळिंद[^bmr_13_017_17_21] हॊंदतक्कवनु. (१६४) निशाचरः – रात्रियल्लि संचरिसुववनु. (१६५) प्रेतचारी – प्रेतगळॊडनॆ संचरिसुववनु. (१६६) भूतचारी – भूतगळॊडनॆ संचरिसुववनु. (१६७) महेश्वरः – इंद्रने मॊदलाद लोकेश्वररिगू दॊड्डवनु. [^bmr_13_017_17_20]
+
+[^bmr_13_017_17_21]: वैश्व, तैजस, प्राज्ञ, शिवध्यानगळॆंब नाल्कुविधद उपासनॆगळिंद लभिसतक्कवनु अथवा कर्मयोग, ज्ञानयोग, भक्तियोग मत्तु अष्टांगयोगगळॆंब नाल्कुविधद योगमार्गगळिंद लभिसतक्कवनु.
+
+[^bmr_13_017_17_20]: कालयोगी महानादः सर्वकर्मश्चतुष्पथः।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालयोगी महानादः सर्वकामश्चतुष्पथः ।  
@@ -1148,6 +1385,13 @@ _१५७ कालयोगी—_ कालको भी योगबलस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(१६८) बहुभूतः – ऒब्बने अनेकभूतनागिरुववनु. (१६९) बहुधनः – अनेक धनगळुळ्ळवनु. (१७०) सर्वाधारः – ऎल्लवक्कू आधारभूतनु. (१७१) अमितः – अनंतनु. (१७२) गतिः – भक्तरिगू योगिगळिगू परमाश्रयनु. (१७३) नृत्यप्रियः – तांडव नृत्य प्रियनु. (१७४) नित्यनर्तः – निरंतरवू नर्तिसुत्तिरुववनु. (१७५) नर्तकः – नर्तिसुववनु. (१७६) सर्वलासकः – ऎल्लरल्लियू प्रेमविरुववनु. [^bmr_13_017_17_22]
+
+[^bmr_13_017_17_22]: बहुभूतो बहुधरः स्वर्भानुरमितो गतिः।   नृत्यप्रियो नित्यनर्तो नर्तकः सर्वलालसः।।   (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1179,6 +1423,13 @@ _१६५ बहुभूतः—_ सृष्टिकालमें एक
 Thou art ever skilful in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(१७७) घोरः – भयंकर रूपवन्नु धरिसुववनु. (१७८) महातपाः – महातपस्वियु. (१७९) पाशः – प्राणिगळन्नु बंधिसुव मायारूपद पाशवन्नु हॊंदिरुववनु. (१८०) नित्यः – विनाशरहितनु. (१८१) गिरिचरः – पर्वतगळल्लि संचरिसुववनु. (१८२) नभः – आकाशदंतॆ संगरहितनु. (१८३) सहस्रहस्तः – साविर कैगळुळ्ळवनु. (१८४) विजयः – शत्रगळन्नु गॆल्लुववनु. (१८५) व्यवसायः – दृढनिश्चयनु. (१८६) अनिंदितः – निंदनॆयिल्लदवनु. [^bmr_13_017_17_23]
+
+[^bmr_13_017_17_23]: सहस्रहस्तो विजयो व्यवसायो ह्यतंद्रितः।।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घोरो महातपाः पाशो नित्यो गिरिरुहो नभः।  
@@ -1203,6 +1454,13 @@ _१७४ घोरः—_ भयंकर रूपधारी, _१७५ �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(१८७) अमर्षणः – कोपिष्ठनु. (१८८) मर्षणात्मा – कोपस्वरूपनु. (१८९) यज्ञहा – दक्षन यज्ञवन्नु नाशगॊळिसिदवनु. (१९०) कामनाशनः – कामदेवनन्नु विनाशगॊळिसिदवनु. (१९१) दक्षयज्ञापहारी – दक्षन यज्ञवन्ने अपहरिसिदवनु. (१९२) सुसहः – अत्यंत सहनशीलनु. (१९३) मध्यमः – मध्यस्थनु. [^bmr_13_017_17_24]
+
+[^bmr_13_017_17_24]: अधर्षणो धर्षणात्मा यज्ञहा कामनाशकः।   (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1234,6 +1492,11 @@ _१८४ अधर्षणः—_ अजेय, _१८५ धर्षणा
 Thou art well conversant with the time when one should engage in battle so that victory may be achieved.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(१९४) तेजोपहारी – ऎदुराळिगळ तेजस्सन्नु अपहरिसुववनु. (१९५) बलहा – बलनॆंब दैत्यनन्नु संहरिसिदवनु. (१९६) मुदितः – आनंदस्वरूपनु. (१९७) अर्थः – अर्थस्वरूपनु. (१९८) जितः – गॆल्लल्पट्टवनु. (१९९) वरः – श्रेष्ठनु. (२००) गंभीरघोषः – गंभीर निनादवुळ्ळवनु. (२०१) गंभीरः – गांभीर्ययुक्तनु. (२०२) गंभीरबलवाहनः – गंभीरनू बलिष्ठनू आद वृषभवन्नु वाहनवन्नागि हॊंदिरुववनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेजोऽपहारी बलहा मुदितोऽर्थोऽजितोऽवरः ।  
@@ -1262,6 +1525,13 @@ _१९१ तेजोपहारी—_ दूसरोंके तेजक
 <details><summary>Ganguli</summary>
 
 Thou art that science which treats of the motions of heavenly bodies. Thou art of the form of success or victory. Thou art he whose body is Time (for thy body is never subject to destruction).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(२०३) न्यग्रोधरूपः – वटवृक्षस्वरूपनु. (२०४) न्यग्रोधः – वटवृक्षदल्लि वासिसुववनु. (२०५) वृक्षकर्णस्थितिः – वटवृक्षद ऎलॆयमेलॆ मलगिरुव बालमुकुंद स्वरूपनु. (२०६) विभुः – विविध रूपगळिंद प्रकटवागुववनु. (२०७) तीक्ष्णतापः – तीक्ष्ण तापवन्नुंटुमाडुववनु. (२०८) हर्यश्वः – कंदु-हळदी बण्णद कुदुरॆय सवारनु. (२०९) सहायः – सहायकनु. (२१०) कर्मकालविदुः – कर्मगळन्नु माडबेकाद कालवन्नु चॆन्नागि तिळिदिरुववनु. [^bmr_13_017_17_25]
+
+[^bmr_13_017_17_25]: सुतीक्ष्णदशनश्चैव महाकायो महाननः।।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1324,6 +1594,13 @@ _२०७ विष्वक्सेनः—_ दैत्योंकी स
 Thou wearest matted locks on thy head (being, as thou art, a Vanaprastha).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(२११) विष्णुप्रसादितः – विष्णुविनिंद प्रसन्नगॊळिसल्पट्टवनु. (२१२) यज्ञः – विष्णुस्वरूपनु[^bmr_13_017_17_26]. (२१३) समुद्रः – महासागरस्वरूपनु. (२१४) वडवामुखः – समुद्रदल्लिरुव वडवानल स्वरूपनु. (२१५) हुताशनसहायः – अग्निसख वायुविन स्वरूपनु. (२१६) प्रशांतात्मा – शांतचित्तनु. (२१७) हुताशनः – अग्निस्वरूपनु.
+
+[^bmr_13_017_17_26]: यज्ञो वै विष्णुः ऎंब श्रुतिवचनदंतॆ यज्ञवे विष्णुवॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विष्णुप्रसादितो यज्ञः समुद्रो वडवामुखः।  
@@ -1349,6 +1626,13 @@ _२१५ विष्णुप्रसादितः—_ भगवान् 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+(२१८) उग्रतेजा – उग्र तेजस्सुळ्ळवनु. (२१९) महातेजा – महातेजस्सुळ्ळवनु. (२२०) जयः – विजयनु. (२२१) विजयकालविदुः – विजयदॊरॆयुव कालवन्नु तिळिदुकॊंडिरुववनु. (२२२) ज्योतिषामयनं – सकलज्योतिगळिगू आश्रयस्थाननु. (२२३) सिद्धिः – सिद्धस्वरूपनु. (२२४) संधिः – जोडिसुववनु. (२२५) विग्रहः – युद्धस्वरूपनु. [^bmr_13_017_17_27]
+
+[^bmr_13_017_17_27]: उग्रतेजा महातेजा जन्मो विजयकालवित्।   ज्योतिषामयनं सिद्धिः सर्वविग्रह एव च।।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उग्रतेजा महातेजा जन्यो विजयकालवित्।  
@@ -1373,6 +1657,13 @@ _२२२ उग्रतेजाः—_ भयंकर तेजवाले
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(२२६) शिखी – शिखाधारियाद गृहस्थनु. (२२७) दंडी – दंडवन्नु हिडिदिरुववनु. (२२८) जटी – जटाधारियाद वानप्रस्थनु. (२२९) ज्वाली – प्रज्वलिसुव ज्वालॆयल्लि समित्तुगळन्नु हाकुव ब्रह्मचारियु. (२३०) मूर्तिजः – साकारनागि काणिसिकॊळ्ळुववनु. (२३१) मूर्धगः – सहस्रारचक्रदल्लि ध्येयरूपनागिरुववनु. (२३२) बली – बलिष्ठनु. (२३३) वैणवी – कॊळलन्नु बारिसुव कृष्णस्वरूपनु. (२३४) पणवी – पणववॆंब वाद्यवन्नु बारिसुववनु. (२३५) ताली – ताळवन्नु हाकुववनु. (२३६) कालः – कालस्वरूपनु. (२३७) कालकटंकटः – यमनिगू ईश्वरी मायॆय आवरणवन्नु हॊदिसुववनु. [^bmr_13_017_17_28]
+
+[^bmr_13_017_17_28]: शिखी मुंडी जटी ज्वाली मूर्तिजो मूर्धगो बली।   वेणवी पणवी ताली खली कालकटंकटः।।   (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1410,6 +1701,13 @@ _२२९ शिखी—_ शिखाधारी गृहस्थस्व
 Thou art distinguished for thy fiery rays (for the effulgent path by which the righteous proceed is identical with thee).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(२३८) नक्षत्रविग्रहविधिः – नक्षत्रगळ निग्रहवन्नु तिळिदिरुववनु. (२३९) गुणवृद्धिः – सद्गुणगळन्नु वृद्धिगॊळिसुववनु. (२४०) लयः – प्रळयस्थाननु. (२४१) आगमः – सामान्यरिंद पडॆयलसाध्यनु. (२४२) प्रजापतिः – विराटस्वरूपनु. (२४३) दिशाबाहुः – दिक्कुगळे बाहुगळागुळ्ळवनु. (२४४) विभागः – व्यष्टिकार्यरूपनु. (२४५) सर्वतोमुखः – ऎल्लकडॆ मुखवुळ्ळवनु. [^bmr_13_017_17_29]
+
+[^bmr_13_017_17_29]: नक्षत्रविग्रहमतिर्गुणबुद्धिर्लयोऽगमः।   प्रजापतिर्विश्वबाहुर्विभागः सर्वगोऽमुखः।।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नक्षत्रविग्रहमतिर्गुणबुद्धिर्लयोऽगमः ।  
@@ -1434,6 +1732,15 @@ _२४१ नक्षत्रविग्रहमतिः—_ नक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(२४६) विमोचनः – संसारचक्रदिंद विमोचनगॊळिसुववनु. (२४७) सुरगणः – सुरर सेनास्वरूपनु. (२४८) हिरण्यकवचोद्भवः – ब्रह्मन उत्पत्तिस्थाननु. (२४९) मेढ्रजः – लिंगरूपदल्लि प्रकटवागिरुववनु. (२५०) बलचारी – अरण्य[^bmr_13_017_17_31]दल्लि संचरिसुववनु. (२५१) महाचारी – भूमियल्लि संचरिसुववनु. (२५२) स्तुतः – स्तुतिसल्पडुववनु. [^bmr_13_017_17_30]
+
+[^bmr_13_017_17_31]: देवा वै बले गाः पर्यपश्यन् ऎंब ब्राह्मणश्रुतिवचनदंतॆ बल शब्धक्कॆ वन ऎंब अर्थविदॆ.
+
+[^bmr_13_017_17_30]: विमोचनः सुसरणो हिरण्यकवचोद्भवः।   मेढ्रजो बलचारी च महीचारी स्रुतस्तथा।।   (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1465,6 +1772,13 @@ _२५० विमोचनः—_ संसार-बन्धनसे छ�
 Thou art he that appears in the firmament in the heart encased in the body of every creature. Thou art he who enters into the cranium (brain) of every creature. Thou bearest the wrinkles of age. Thou bearest the bamboo flute. Thou hast also the tabour. Thou bearest the musical instrument called Tali. Thou hast the wooden vessel used for husking grain. Thou art he who covers that illusion which covers Yama.
 
 Thou art an astrologer inasmuch as thy understanding is always directed towards the motion of the wheel of time which is made up of the luminaries in the firmament. Thou art Jiva whose understanding is directed to things that are the result of the attributes of Sattwa, Rajas, and Tamas. Thou art that in which all things merge when dissolution overtakes them. Thou art stable and fixed, there being nothing in thee that is subject to change or mutation of any kind. Thou art the Lord of all creatures. Thy arms extend all over the vast universe. Thou art displayed in innumerable forms that are but fractions of thyself. Thou pervadest all things. Thou art he that has no mouth (for thou enjoyest not the objects of thy own creation). Thou art he who frees thy creatures from the bonds of the world. Thou art easily attainable. Thou art he that manifested himself with a golden mail. Thou art he that appears in the phallic emblem.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(२५३) सर्वतूर्यनिनादी – सकलविधद मंगलवाद्यगळन्नू बारिसुववनु. (२५४) सर्ववाद्यपरिग्रहः – सकलविधद मंगलवाद्यगळन्नू इरिसिकॊंडिरुववनु. (२५५) व्यालरूपः – शेषनाग स्वरूपनु. (२५६) बिलावासी – ऎल्लर हृदयगळ बिलगळल्लि वासिसिरुववनु. (२५७) हेममाली – चिन्नद मालॆयन्नु धरिसिरुववनु. (२५८) तरंगविदुः – तरंगसदृश विषयसुखगळन्नु तिळिदिरुववनु. [^bmr_13_017_17_32]
+
+[^bmr_13_017_17_32]: सर्वतूर्यनिनादी च सर्वातोद्यपरिग्रहः।   व्यालरूपो गुहावासी गुहो माली तरंगवित्।।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1499,6 +1813,11 @@ _२५७ सर्वतूर्यनिनादी—_ सब प्रक
 Thou art he who enjoys the happiness that springs from the possession of worldly objects. Thou art he from whom all creatures have derived their three states of birth, existence, and destruction. Thou art he that upholds all things that exist or occur in the three stages of time viz., the Past, the Present, and the Future. Thou art he that frees creatures from the effects of all acts belonging to previous lives as well as those accomplished in the present life and from all the bonds due to Ignorance and Desire. Thou art he who is the binder or Asura chiefs. Thou art he who is the slayer of foes in battle. Thou art that which is attainable by knowledge alone.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(२५९) त्रिदशः – प्राणिगळ जन्म-स्थिति-मरणगळिगॆ कारणनु. (२६०) त्रिकालधृक् – भूत-भविष्य-वर्तमानगळॆंब मूरु कालगळन्नू धरिसिरुववनु. (२६१) कर्मसर्वबंधविमोचनः – कर्मगळ समस्त बंधनगळिंदलू मुक्तनु. (२६२) असुरेंद्राणां बंधनः – बलिये मॊदलाद असुर राजरन्नु बंधिसिदवनु. (२६३) युधि शत्रुविनाशनः – युद्धदल्लि शत्रुगळन्नु विनाशगॊळिसुववनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिदशस्त्रिकालधृक् कर्मसर्वबन्धविमोचनः ।  
@@ -1527,6 +1846,13 @@ _२६४ त्रिदशः—_ प्राणियोंकी तीन
 <details><summary>Ganguli</summary>
 
 Thou art Durvasas. Thou art he who is waited upon and adored by all the righteous. Thou art he who causes the fall of even Brahma and the others. Thou art he that gives unto all creatures the just share of joy and grief that each deserves according to his own acts. Thou art he that is incomparable. Thou art well conversant with the shares that are given and appropriated in sacrifices. Thou residest in every place. Thou wanderest everywhere. Thou art he that has mean vestments.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(२६४) सांख्यप्रसादः – सांख्यज्ञानदिंद प्रसन्ननागुववनु. (२६५) दुर्वासाः – दुर्वासमुनि स्वरूपनु. (२६६) सर्वसाधुनिषेवितः – समस्त साधुपुरुषरिंदलू सेविसल्पडुववनु. (२६७) प्रस्कंदनः – ब्रह्मादिगळन्नू स्थानभ्रष्टरन्नागिसुव सामर्थ्यवुळ्ळवनु. (२६८) विभागः – प्राणिगळ कर्मगळन्नु विभागिसुववनु. (२६९) अतुल्यः – अननुरूपनु. (२७०) यज्ञभागविदुः – यज्ञद हविस्सुगळल्लि यारिगॆ ऎष्टु भागगळु सल्लबेकॆन्नुवदन्नु तिळिदिरुववनु. [^bmr_13_017_17_33]
+
+[^bmr_13_017_17_33]: प्रस्कंदनो विभागज्ञोऽतुल्यो यज्ञभागवित्।।   ऎंब पाठांतरविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1565,6 +1891,13 @@ _२६९ सांख्यप्रसादः—_ आत्मा और �
 Thou art Vasava.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(२७१) सर्वावासः – सर्वत्र वासिसुववनु. (२७२) सर्वचारी – सर्वत्र संचरिसुववनु. (२७३) दुर्वासा – अनंतनू अपारनू आदुदरिंद वस्त्रवन्नु हॊदिसलु दुःसाध्यनादवनु. (२७४) वासवः – इंद्रस्वरूपनु. (२७५) अमरः – अविनाशियु. (२७६) हेमः – चिन्नस्वरूपनु. (२७७) हेमकरः – चिन्नद उत्पादकनु. (२७८) यज्ञः – यज्ञस्वरूपनु. (२७९) सर्वधारी – ऎल्लवन्नू धरिसिरुववनु. (२८०) धरोत्तमः – धरिसुववरल्लि उत्तमनु; पर्वतगळल्लि श्रेष्ठ मेरुपर्वत स्वरूपनु. [^bmr_13_017_17_34]
+
+[^bmr_13_017_17_34]: सर्ववासः सर्वचारी दुर्वासा वासवोऽमरः।   हैमो हेमकरोऽयज्ञः सर्वधारी धरोत्तमः।।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्ववासः सर्वचारी दुर्वासा वासवोऽमरः।  
@@ -1589,6 +1922,11 @@ _२७६ सर्ववासः—_ सर्वत्र निवास �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(२८१) लोहिताक्षः – रक्तनेत्रनु. (२८२) महाक्षः – विशाल कण्णुगळिरुववनु. (२८३) विजयाक्षः – विजयशील रथविरुववनु. (२८४) विशारदः – विद्वांसनु. (२८५) संग्रहः – संग्रहिसुववनु. (२८६) निग्रहः – उद्धटरन्नु निग्रहिसुववनु. (२८७) कर्ता – यजमाननु. (२८८) सर्पचीरनिवासनः – सर्पमय वस्त्रवन्नु धरिसिरुववनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1622,6 +1960,13 @@ _२८६ लोहिताक्षः—_ रक्तनेत्र, _२�
 Thou art immortal. Thou art identical with the Himavat mountains. Thou art the maker of pure gold. Thou art without acts. Thou upholdest in thyself the fruits of all acts. Thou art the foremost of all creatures that are regarded as upholders. Thou art he that has bloody eyes.
 
 Thou art he that has eyes whose vision extends over the infinite universe. Thou art he that has a car whose wheels are ever victorious. Thou art he that is possessed of vast learning. Thou art he that accepts thy devotees for thy servants. Thou art he that restrains and subjugates thy senses. Thou art he that acts. Thou wearest clothes whose warp and woof are made of snakes. Thou art Supreme. Thou art he who is the lowest of the celestials. Thou art he that is well-grown. Thou ownest the musical instrument called Kahala. Thou art the giver of every wish. Thou art the embodiment of grace in all the three stages of Time, viz., the Past, the Present, and the Future. Thou art possessed of might that is always well spent. Thou art he who had assumed the form of Valarama (the elder brother of Krishna). Thou art the foremost of all colleted things, being Emancipation or the highest of all ends to which creatures attain. Thou art the giver of all things. Thy face is turned towards all directions, Thou art he from whom diverse creatures have sprung even as all forms have sprung from space or are modifications or that primal element. Thou art he who falls into the pit called body. Thou art he that is helpless (for, falling into the pit constituted by the body, thou canst not transcend the sorrow that is thy portion). Thou residest in the firmament of the heart. Thou art exceedingly fierce in form. Thou art the Deity called Ansu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(२८९) मुख्यः – सर्वश्रेष्ठनु. (२९०) अमुख्यः – तनगिंतलू अधिकनादवनु बेरॆ यारू इल्लदवनु.  (२९१) देहः – देहस्वरूपनु. (२९२) देहर्द्धिः – देहवन्नु तिळिदुकॊंडिरुववनु. (२९३) सर्वकामदः – भक्तर सर्वकामनॆगळन्नू दॊरकिसिकॊडुववनु. (२९४) सर्वकालप्रसादः – सर्वकालगळल्लियू कृपॆदोरुववनु. (२९५) सुबलः – उत्तम बलसंपन्ननु. (२९६) बलरूपधृक् – बल-रूपगळिगॆ आधारभूतनु. [^bmr_13_017_17_35]
+
+[^bmr_13_017_17_35]: मुख्योऽमुख्यश्च देहश्च काहलिः सर्वकामदः।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1662,6 +2007,13 @@ Thou art possessed of innumerable rays. Thou art endued with dazzling effulgence
 Thou art the most ancient (having existed from a time when there was no other existent thing). Thou art competent to cover with a single footstep of thine all the three worlds. Thou art Vamana (the dwarf) who deceived the Asura chief Vali (and depriving him of his sovereignty restored it unto Indra). Thou art the Yogin crowned with success (like Sanatkumara and others).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(२९७) आकाशनिधिरूपः – आकाशनिधिस्वरूपनु. (२९८) निपाती – पापिष्टरन्नु नरकदल्लि बीळिसुववनु. (२९९) उरगः – सर्पस्वरूपनु. (३००) खगः – आकाशदल्लि संचरिसुववनु. (३०१) रौद्ररूपः – भयंकर रूपवुळ्ळवनु. (३०२) अंशुः – किरणस्वरूपनु. (३०३) आदित्यः – अदितिय मगनु. (३०४) वसुरश्मिः – असंख्य किरणगळुळ्ळवनु. (३०५) सुवर्चसी – उत्तम तेजस्सिनिंद कूडिदवनु. [^bmr_13_017_17_36]
+
+[^bmr_13_017_17_36]: आकाशनिर्विरूपश्च निपाती ह्यवशः खगः।   रौद्ररूपोंऽशुरादित्यो बहुरश्मिः सुवर्चसी।।   (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रौद्ररूपोंऽशुरादित्यो बहुरश्मिः सुवर्चसी ।  
@@ -1692,6 +2044,17 @@ _३०९ रौद्ररूपः—_ भयंकर रूपधारी
 Thou art a great Rishi (like Vasishtha and others).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(३०६) वसुवेगः – वायु[^bmr_13_017_17_38]वेगक्कॆ समान वेगवुळ्ळवनु. (३०७) महावेगः – वायुविगिंतलू अधिक वेगवुळ्ळवनु. (३०८) मनोवेगः – मनस्सिन वेगक्कॆ समान वेगवुळ्ळवनु. (३०९) निशाचरः – रात्रियल्लि संचरिसुववनु. (३१०) सर्वावासी – सर्वप्राणिगळल्लि आत्मस्वरूपनागि वासिसिरुववनु. (३११) श्रियावासी – ऋक्सामयजुस्सुगळॊडनॆ[^bmr_13_017_17_39] वासिसिरुववनु. (३१२) उपदेशकरः – जिज्ञासुगळिगॆ तत्त्वोपदेशगळन्नु माडुववनु; काशियल्लि मरणहॊंदुववरिगॆ तारकमंत्रोपदेशवन्नु माडुववनु. (३१३) हरः – भक्तर दुःखगळन्नु हरण माडुववनु. [^bmr_13_017_17_37]
+
+[^bmr_13_017_17_38]: वासयति स्थापयति एतत्सर्वं आत्मनि इति वसुः – ऎल्लवन्नू आत्मनल्लि संस्थापिसिरुवुदरिंद वसु; अवने वायुवु ऎंदु व्याख्यानकाररु वसु शब्दक्कॆ वायु ऎंदु अर्थैसिरुत्तारॆ.
+
+[^bmr_13_017_17_39]: ऋचः सामानि यजूङ् पि सा हि श्रीरमृता सतां ऎंब श्रुतिवाक्यदंतॆ ऋग्यजुस्सामगळे श्री.
+
+[^bmr_13_017_17_37]: सर्ववासी श्रीयावासी उपदेशकरोऽकरः।।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्ववासी श्रियावासी उपदेशकरोऽकरः ।  
@@ -1716,6 +2079,13 @@ _३१८ सर्ववासी—_ सम्पूर्ण प्राण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(३१४) मुनिः – मननशीलनु. (३१५) आत्मपतिः –आत्मगळ ऒडॆयनु. (३१६) लोकः – लोकस्वरूपनु. (३१७) संभोज्यः – चॆन्नागि पूजिसल्पडुववनु. (३१८) सहस्रदः – साविरारु वरगळन्नु नीडुववनु (३१९) पक्षी – गरुडस्वरूपियु. (३२०) पक्षिरूपी – पक्षिय रूपधरिसुववनु. (३२१) अतिदीप्तः – परमप्रकाशनु. (३२२) विशांपतिः – प्रजॆगळ नायकनु. [^bmr_13_017_17_40]
+
+[^bmr_13_017_17_40]: मुनिरात्मनिरालोकः संभग्नश्च सहस्रदः।   पक्षी च पक्षरूपश्च अतिदीप्तो विशांपतिः।।   (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1742,6 +2112,13 @@ _३२६ पक्षी—_ गरुडरूपधारी, _३२७ प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+(३२३) उन्मादः – प्रेमदिंद उन्मत्तनागिरुववनु. (३२४) मदनाकारः – मदन/मन्मथन आकारदल्लिरुववनु. (३२५) अर्थार्थकरः – गुरिगळन्नु साधिसुववनु; गुरिगळन्नु साधिसुवंतॆ माडुववनु. (३२६) रोमशः – रोमगळुळ्ळवनु. (३२७) वामदेवः – वामदेवमुनिस्वरूपियु. (३२८) वामः – पापिष्ठरिगॆ प्रतिकूलनु. (३२९) प्राग्दक्षिण्यः – आग्नेय दिक्किनल्लिरुववनु. (३३०) वामनः – वामनस्वरूपनु. [^bmr_13_017_17_41]
+
+[^bmr_13_017_17_41]: उन्मादो मदनः कामो ह्यश्वत्थोऽर्थकरो यशः।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वामदेवश्च वामश्च प्राग् दक्षिणश्च वामनः।  
@@ -1767,6 +2144,13 @@ _३३६ वामदेवः—_ वामदेव ऋषिस्वरू
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+(३३१) सिद्धयोगापहारी – योगसिद्धिगळन्नु अपहरिसुववनु. (३३२) सिद्धः – योग सिद्धियन्नु हॊंदिदवनु. (३३३) सर्वार्थसाधकः – ऎल्लवन्नू साधिसुववनु. (३३४) भिक्षुः – संन्यासियु. (३३५) भिक्षुरूपः – परमहंसस्वरूपनु. (३३६) विषाणी – तलॆय मेलॆ जुट्टिरुववनु. (३३७) मृदुः – कोमलस्वभाववुळ्ळवनु. (३३८) अव्ययः – अविनाशियु. [^bmr_13_017_17_42]
+
+[^bmr_13_017_17_42]: सिद्धयोगी महर्षिष्च सिद्धार्थः सिद्धसाधकः।   भिक्षुश्च भिक्षुरूपश्च विपणो वृदुरव्ययः।।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भिक्षुश्च भिक्षुरूपश्च विपणो मृदुरव्ययः।  
@@ -1791,6 +2175,13 @@ _३४५ भिक्षुः—_ संन्यासी, _३४६ भि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(३३९) महासेनः – देवसेनापति कार्तिकेय स्वरूपनु. (३४०) विशाखः – कार्तिकेयन पार्शद विशाखन स्वरूपनु. (३४१) षष्टिभागः – अरवत्तु संवत्सरगळ स्वरूपनु. (३४२) गवांपतिः – इंद्रियगळिगॆ स्वामियु. (३४३) वज्रहस्तः – कैयल्लि वज्रायुधवन्नु धरिसिरुव इंद्रस्वरूपनु. (३४४) विष्कंभी – विस्तारवागि हरडिकॊंडिरुववनु. (३४५) चमूस्तंभनः – दैत्यर सैन्यवन्नु स्तंभनगॊळिसुववनु. [^bmr_13_017_17_43]
+
+[^bmr_13_017_17_43]: चमूस्तंभव (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1820,6 +2211,13 @@ _३५४ वज्रहस्तः—_ हाथमें वज्र ध�
 <details><summary>Ganguli</summary>
 
 Thou art one whose objects are always crowned with success (like Rishava or Dattatreya).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(३४६) ऋतुः – ऋतुस्वरूपनु. (३४७) ऋतुकरः – ऋतुगळन्नुंटुमाडुववनु. (३४८) कालः – कालनु; समय. (३४९) मधुः – वसंतऋतु स्वरूपनु. (३५०) मधुकरः – मधुवन्नुंटुमाडुववनु. (३५१) अचलः – अलुगाडदे इरुववनु. (३५२) वानस्पत्यः – वृक्षगळल्लि नॆलॆसिरुववनु. (३५३) वाजसेनः – यजुगळिंद स्तुतिसल्पडुववनु. (३५४) नित्यं – नित्यस्वरूपियु. (३५५) आश्रमपूजितः – चतुराश्रमिगळिंद पूजिसल्पडुववनु. [^bmr_13_017_17_44]
+
+[^bmr_13_017_17_44]: वृत्तावृत्तकरस्तालो मधुर्मधुकलोचनः।   वाचस्पत्यो वाजसनो नित्यमाश्रमपूजितः।।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1852,6 +2250,15 @@ _३६१ वाचस्पत्यः—_ पुरोहितका का
 Thou art a Sanyasin (like Yajnavalkya and others).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(३५६) ब्रह्मचारी – ब्रह्मनिष्ठनु. (३५७) लोकचारी – ऎल्ल लोकगळल्लियू संचरिसुववनु. (३५८) सर्वचारी – सर्वत्र संचरिसुववनु. (३५९) सुचारवित् – सद्विचारगळन्नु तिळिदिरुववनु. (३६०) ईशानः – नियंत्रकनु. (३६१) ईश्वरः – शासकनु. (३६२) कालः – कालस्वरूपियु. (३६३) निशाचारी – प्रळयकालद रात्रियल्लि संचरिसुववनु. (३६४) पिनाकधृक् – पिनाकवॆंब धनुस्सन्नु हिडिदिरुववनु. [^bmr_13_017_17_45] [^bmr_13_017_17_46]
+
+[^bmr_13_017_17_45]: विचारवित् (भारत दर्शन).
+
+[^bmr_13_017_17_46]: पिनाकवान् (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईशान ईश्वरः कालो निशाचारी पिनाकवान्।  
@@ -1880,6 +2287,13 @@ _३६८ ईशानः—_ नियन्ता, _३६९ ईश्वर
 <details><summary>Ganguli</summary>
 
 Thou art he that is adorned with the marks of the mendicant order. Thou art he that is without such marks. Thou art he that transcends the usages of the mendicant order.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(३६५) नंदीश्वरः – नंदी ऎंब हॆसरिन पार्षदन स्वामियु. (३६६) नंदी – परमानंद रूपी देहवुळ्ळवनु. (३६७) नंदनः – परमानंदवन्नुंटुमाडुववनु. (३६८) नंदिवर्धनः – समृद्धियन्नु हॆच्चिसुववनु. (३६९) भगस्याक्षिनिहंता – भगन कण्णुगळन्नु कित्तवनु. (३७०) कालः – कालस्वरूपियु. (३७१) ब्रह्मविदां वरः – ब्रह्मवन्नु तिळिदिरुववरल्लि श्रेष्ठनु. [^bmr_13_017_17_47]
+
+[^bmr_13_017_17_47]: भगहारी निहंता च कालो ब्रह्मा पितामहः।।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1918,6 +2332,13 @@ Thou art the lord of those Ganas that are thy associates, Thou art each member o
 Thou art the author of the great treatise on Grammar that has been named after the Moon. Thou art he who chastises his foes. Thou art he whom none can chastise. Thou art he who is sincere in respect of all his religious acts and observances. Thou art he that becomes obedient to those that are devoted to thee. Thou art he that is capable of reducing others to subjection. Thou art he who foments quarrels among the deities and the Asuras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(३७२) चतुर्मुखः – नाल्कु मुखगळुळ्ळवनु. (३७३) महालिंगः – महालिंगस्वरूपियु. (३७४) चारुलिंगः – रमणीय वेषधारियु. (३७५) लिंगाध्यक्षः – प्रमाणगळिगॆ अध्यक्षनु; प्रवृत्ति-निवृत्तिगळ नियामकनु. (३७६) सुराध्यक्षः – देवतॆगळिगॆ अधिपतियु. (३७७) लोकाध्यक्षः – लोकगळ अधिपतियु. (३७८) युगावहः – चतुर्युगगळ निर्वाहकनु. [^bmr_13_017_17_48]
+
+[^bmr_13_017_17_48]: योगाध्यक्षो (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्मुखो महालिङ्गश्चारुलिङ्गस्तथैव च ।  
@@ -1942,6 +2363,13 @@ _३८७ चतुर्मुखः—_ चार मुखवाले, _३
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(३७९) बीजाध्यक्षः – कारणगळिगॆ अध्यक्षनु. (३८०) बीजकर्तः – कारणगळन्नुंटुमाडुववनु. (३८१) अध्यात्मानुगतः – आध्यात्मवन्नु अनुसरिसुववनु. (३८२) बलः – बलिष्ठनु. (३८३) इतिहासकरः – इतिहासवन्नुंटुमाडुववनु. (३८४) कल्पः – कल्पस्वरूपनु. (३८५) गौतमः – तर्कशास्त्रप्रणेतार गौतम मुनिस्वरूपियु. (३८६) जलेश्वरः – जलगळिगॆ ऒडॆय वरुणस्वरूपियु. [^bmr_13_017_17_49]
+
+[^bmr_13_017_17_49]: इतिहासः सकल्पश्च गौतमोऽथ निशाकरः।।   (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1973,6 +2401,15 @@ _३९४ बीजाध्यक्षः—_ कारणोंके अध
 Thou art he who has created the four and ten worlds (beginning with Bhu). Thou art the protector and cherisher of all Beings commencing from Brahma and ending with the lowest forms of vegetable life (like grass and straw). Thou art the Creator of even the five original elements. Thou art he that never enjoys anything (for thou art always unattached). Thou art free from deterioration. Thou art the highest form of felicity. Thou art a deity proud of his might.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(३८७) दंभः – शत्रुगळन्नु दमनमाडुववनु. (३८८) अदंभः – दंभरहितनु. (३८९) वैदंभः – दंभरहितरिगॆ प्रियनु. (३९०) वश्यः – भक्तरिगॆ वशनादवनु. (३९१) वश्यकरः – इतररन्नु वशीकरिसिकॊळ्ळुववनु. (३९२) कविः – सर्ववन्नू तिळिदिरुववनु. (३९३) लोककर्तः – लोककर्तनु. (३९४) पशुपतिः – पशुगळ पतियु. (३९५) महाकर्तः – पंचमहाभूतगळन्नु सृष्टिसिदवनु. (३९६) महौषधिः – महा औषधिस्वरूपनु. [^bmr_13_017_17_50] [^bmr_13_017_17_51]
+
+[^bmr_13_017_17_50]: कलिः (भारत दर्शन).
+
+[^bmr_13_017_17_51]: ह्यनौषधः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दम्भो ह्यदम्भो वैदम्भो वश्यो वशकरः कलिः।  
@@ -2001,6 +2438,15 @@ _४०२ दम्भः—_ शत्रुओंका दमन करन�
 <details><summary>Ganguli</summary>
 
 Thou art Sakra. Thou art the chastisement that is spoken of in treatises on morality and is inflicted on offenders. Thou art of the form of that tyranny which prevails over the world. Thou art of pure Soul. Thou art stainless (being above faults of every kind). Thou art worthy of adoration. Thou art the world that appears and disappears ceaselessly. Thou art he whose grace is of the largest measure. Thou art he that has good dreams. Thou art a mirror in which the universe is reflected. Thou art he that has subjugated all internal and external foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(३९७) अक्षरः – अविनाशी ब्रह्मनु. (३९८) परमं ब्रह्मः – सर्वोत्कृष्ठ ब्रह्मनु. (३९९) बलवानः – शक्तिशालियु. (४००) शक्रः – शक्रस्वरूपियु. (४०१) नीतिः – न्यायस्वरूपनु. (४०२) अनीतिः – साम, दान, भेद, दंडनीतिगळ रहितनु. (४०३) शुद्धात्मा – शुद्धस्वरूपनु. (४०४) शुद्धः – परमपवित्रनु. (४०५) मान्यः – सन्मानक्कॆ योग्यनु. (४०६) मनोगतिः – मनस्सिन वेगदल्लि चलिसुववनु. [^bmr_13_017_17_52] [^bmr_13_017_17_53]
+
+[^bmr_13_017_17_52]: बलवच्छक्र (भारत दर्शन).
+
+[^bmr_13_017_17_53]: गतागतः (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2035,6 +2481,15 @@ Thou art the maker of the Vedas.
 Thou art the maker of those declarations that are contained in the Tantras and the Puranas and that are embodied in language that is human. Thou art possessed of great learning. Thou art the grinder of foes in battle. Thou art he that resides in the awful clouds that appear at the time of the universal dissolution. Thou art most terrible (in consequence of the dissolution of the universe that thou bringest about). Thou art he who succeeds in bringing all persons and all things into thy subjection. Thou art the great Destroyer. Thou art he that has fire for his energy. Thou art he whose energy is mightier than fire. Thou art the Yuga-fire that consumes all things. Thou art he that is capable of being gratified by means of sacrificial libations. Thou art water and other liquids that are poured in sacrifices with the aid of Mantras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(४०७) बहुप्रसादः – अधिक प्रसन्नतॆयुळ्ळवनु. (४०८) स्वपनः – निद्रा मत्तु स्वप्न स्वरूपनु. (४०९) दर्पणः – कन्नडियंतॆ स्वच्छनागिरुववनु. (४१०) अमित्रजित् – शत्रुगळन्नु जयिसुववनु. (४११) वेदकारः – वेदगळन्नु सृष्टिसिदवनु. (४१२) सूत्रकारः – सूत्रगळन्नु सृष्टिसिदवनु. (४१३) विद्वान् – सर्वज्ञनु. (४१४) समरमर्दनः – युद्धदल्लि शत्रुगळन्नु मर्दिसुववनु. [^bmr_13_017_17_54] [^bmr_13_017_17_55]
+
+[^bmr_13_017_17_54]: सुस्वप्नो (भारत दर्शन).
+
+[^bmr_13_017_17_55]: मंत्रकारो (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुप्रसादः सुस्वप्नो दर्पणोऽथ त्वमित्रजित्।  
@@ -2059,6 +2514,11 @@ _४२२ बहुप्रसादः—_ भक्तोंपर अधि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(४१५) महामेघनिवासी – प्रळयकालद महामेघदल्लि वासिसुववनु. (४१६) महाघोरः – महाघोर प्रळयवन्नुंटुमाडुववनु. (४१७) वशीकरः – ऎल्लवन्नू वशदल्लिट्टुकॊळ्ळुववनु. (४१८) अग्निज्वालः – अग्निय ज्वालॆय समनाद तेजस्सुळ्ळवनु. (४१९) महाज्वालः – अग्निय ज्वालॆगिंतलू अधिक तेजस्सुळ्ळवनु. (४२०) अतिधूम्रः – धूम्रवर्णदवनु. (४२१) हुतः – आहुतिगळन्नु स्वीकरिसि प्रसन्ननागुव अग्निस्वरूपनु. (४२२) हविः – आज्यवे मॊदलाद हविःस्वरूपनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2092,6 +2552,11 @@ Thou art in the form of the Deity of Righteousness, the distributor of the fruit
 Thou art endued with great speed. Thou art he that is dissociated from all things. Thou art he that is possessed of the mightiest limb. Thou art he that is employed in the act of generation. Thou art of a dark complexion, (being of the form of Vishnu). Thou art of a white complexion (being of the form of Samva, the son of Krishna). Thou art the senses of all embodied creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(४२३) वृषणः – कर्मफलवन्नु वर्धिसुव धर्मस्वरूपनु. (४२४) शंकरः – कल्याणकारियु. (४२५) नित्यः – नित्यस्वरूपनु. (४२६) वर्चस्वी – तेजःपुंजनु. (४२७) धूमकेतनः – अग्निस्वरूपनु. (४२८) नीलः – श्यामलवर्णि श्रीहरिय स्वरूपनु. (४२९) अंगलुब्धः – तन्न अंगगळ कुरितु हॆच्चु अभिमानवुळ्ळवनु; तन्न अंगगळ सौंदर्यक्कॆ न्यूनतॆयुंटादीतॆंब लोभदिंदिरुववनु. (४३०) शोभनः – सर्वत्र शोभिसुववनु. (४३१) निरवग्रहः – प्रतिबंधरहितनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृषणः शङ्करो नित्यं वर्चस्वी धूमकेतनः।  
@@ -2122,6 +2587,13 @@ _४३९ वृषणः—_ कर्मफलकी वर्षा कर�
 Thou art possessed of vast feet. Thou hast vast hands. Thou art of vast body. Thou art endued with wide extending fame. Thou hast a vast head. Thou art of vast measurements. Thou art of vast vision. Thou art the home of the darkness of ignorance. Thou art the Destroyer of the Destroyer. Thou art possessed of vast years. Thou hast vast lips. Thou art he that has vast cheeks. Thou hast a vast nose. Thou art of a vast throat. Thou hast a vast neck. Thou art he that tears the bond of body. Thou hast a vast chest. Thou hast a vast bosom. Thou art the inner soul which resides in all creatures. Thou hast a deer on thy lap. Thou art he from whom innumerable worlds hang down like fruits hanging down from a tree. Thou art he who stretches his lips at the time of the universal dissolution for swallowing the universe. Thou art the ocean of milk. Thou hast vast teeth. Thou hast vast jaws. Thou hast a vast bristle. Thou hast hair of infinite length. Thou hast a vast stomach. Thou hast matted locks of vast length.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(४३२) स्वस्तिदः – कल्याणदायकनु. (४३३) स्वस्तिभावः – मंगळ स्वभावविरुववनु. (४३४) भागी – यज्ञद भागवन्नु प्रतिग्रहिसुववनु. (४३५) भागकरः – यज्ञद हविस्सन्नु विभजनॆ माडुववनु. (४३६) लघुः – शीघ्रकारियु. (४३७) उत्संगः – संगरहितनु. (४३८) महांगः – श्रेष्ठ अंगगळुळ्ळवनु. (४३९) महागर्भः – हिरण्यगर्भनु. (४४०) परः – श्रेष्ठनु. (४४१) युवः – युवकनु. [^bmr_13_017_17_56]
+
+[^bmr_13_017_17_56]: महागर्भपरायणः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वस्तिदः स्वस्तिभावश्च भागी भागकरो लघुः।  
@@ -2146,6 +2618,11 @@ _४४७ स्वस्तिदः—_ कल्याणदायक, _४�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(४४२) कृष्णवर्णः – कृष्णवर्णद विष्णु स्वरूपियु. (४४३) सुवर्णः – उत्तम वर्णविरुववनु. (४४४) सर्वदेहिनां इंद्रियः – सर्व देहधारिगळिगू इंद्रियग्राम स्वरूपनु. (४४५) महापादः – महापादगळुळ्ळ त्रिविक्रमस्वरूपियु. (४४६) महाहस्तः – दॊड्डदाद कैगळुळ्ळवनु. (४४७) महाकायः – दॊड्ड देहवुळ्ळ विश्वरूपियु. (४४८) महायशाः – महोयशोवंतनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2175,6 +2652,17 @@ _४५५ कृष्णवर्णः—_ श्यामवर्ण वि
 <details><summary>Ganguli</summary>
 
 Thou art ever cheerful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(४४९) महामूर्धः – दॊड्डदाद तलॆयुळ्ळवनु. (४५०) महामात्रः – महागात्रवुळ्ळवनु. (४५१) महानेत्रः – विशालनेत्रनु. (४५२) दिगालयः – दिक्कुगळे मनॆयागिरुववनु. (४५३) महादंतः – दॊड्ड हल्लुगळुळ्ळवनु. (४५४) महाकर्णः – दॊड्डकिविगळुळ्ळवनु. (४५५) महामेढ्रः – दॊड्ड लिंगवुळ्ळवनु. (४५६) महाहनुः – दॊड्ड दवडॆगळुळ्ळवनु. [^bmr_13_017_17_57] [^bmr_13_017_17_58] [^bmr_13_017_17_59]
+
+[^bmr_13_017_17_57]: निशालयः (भारत दर्शन).
+
+[^bmr_13_017_17_58]: महांतको (भारत दर्शन).
+
+[^bmr_13_017_17_59]: महोष्ठश्च (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2209,6 +2697,13 @@ Thou art of the form of grace. Thou art of the form of belief.
 Thou art he that has mountains for his bow (or weapons in battle). Thou art he that is full of affection to all creatures like a parent towards his offspring. Thou art he that has no affection.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(४५७) महानसः – दॊड्डमूगुळ्ळवनु. (४५८) महाकंबुः – कंठदल्लि दॊड्ड शंखरेखॆयुळ्ळवनु. (४५९) महाग्रीवः – दॊड्ड कुत्तिगॆयुळ्ळवनु. (४६०) श्मशानधृक् – श्मशानदल्लि तिरुगाडुववनु. (४६१) महावक्षः – विशाल वक्षस्थळवुळ्ळवनु. (४६२) महोरस्कः – अगलवाद ऎदॆयुळ्ळवनु. (४६३) अंतरात्मा – ऎल्लर अंतरंगगळल्लिरुव आत्मस्वरूपनु. (४६४) मृगालयः – मृगद मरियन्नु तॊडॆयमेलिट्टुकॊंडिरुववनु. [^bmr_13_017_17_60]
+
+[^bmr_13_017_17_60]: श्मशानभाक् (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महानासो महाकम्बुर्महाग्रीवः श्मशानभाक् ।  
@@ -2239,6 +2734,11 @@ _४७० महानासः—_ बड़ी नासिकावाले
 Thou art unvanquished.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(४६५) लंबनः – अनेक ब्रह्मांडगळिगॆ आश्रयनागिरुववनु. (४६६) लंबितोष्ठः – प्रळयकालदल्लि विश्ववॆल्लवन्नू नुंगलु दीर्घतुटिगळिंद कूडिरुववनु. (४६७) महामायः – महामायावियु. (४६८) पयोनिधिः – क्षीरसागरस्वरूपनु. (४६९) महादंतः – दॊड्ड दंतगळुळ्ळवनु. (४७०) महादंष्ट्रः – दॊड्ड कोरॆदाडॆगळुळ्ळवनु. (४७१) महाजिह्वः – उद्द नालिगॆयुळ्ळवनु. (४७२) महामुखः – अगल मुखवुळ्ळवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लम्बनो लम्बितोष्ठश्च महामायः पयोनिधिः।  
@@ -2263,6 +2763,15 @@ _४७८ लम्बनः—_ अनेक ब्रह्माण्डो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(४७३) महानखः – दॊड्ड उगुरुगळुळ्ळ नरसिंहस्वरूपियु. (४७४) महारोमः – उद्द रोमगळुळ्ळ वराहस्वरूपियु. (४७५) महाकेशः – उद्द कूदलुगळुळ्ळवनु. (४७६) महाजटः – दॊड्ड जटॆयन्नु धरिसिदवनु. (४७७) असपत्नः – स्पर्धिसुववरिल्लदवनु. (४७८) प्रसादः – प्रसन्नतॆय मूर्तिस्वरूपनु (४७९) प्रत्ययः – ज्ञानस्वरूपियु. (४८०) गिरिसाधनः – पर्वतवन्ने आयुधवन्नागि बळसुववनु. [^bmr_13_017_17_61] [^bmr_13_017_17_62]
+
+[^bmr_13_017_17_61]: महाकोशो (भारत दर्शन).
+
+[^bmr_13_017_17_62]: प्रसन्नश्च (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2300,6 +2809,11 @@ _४८६ महानखः—_ बड़े-बड़े नखवाले �
 Thou art exceedingly devoted to (Yoga) contemplation. Thou art of the form of the tree of the world. Thou art he that is indicated by the tree of the world. Thou art never satiated when eating (because of thy being of the form of fire, for of all elements, fire is never satiated with the quantity offered it for consumption). Thou art he that has the Wind for thy vehicle for going from place to place (in consequence of thy identity with fire). Thou art he that rangest over hills and little eminences. Thou art he that has his residence on the mountains of Meru. Thou art the chief of the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(४८१) स्नेहनः – अत्यंत प्रीतियुळ्ळवनु. (४८२) अस्नेहनः – अनासक्तनु. (४८३) अजितः – अपराजितनु. (४८४) महामुनिः – अत्यंत मननशीलनु. (४८५) वृक्षाकारः – संसारवृक्ष स्वरूपियु. (४८६) वृक्षकेतुः – वृक्षदंतॆ ऎत्तरवाद ध्वजवुळ्ळवनु. (४८७) अनलः – अग्निस्वरूपियु. (४८८) वायुवाहनः – वायुवन्ने वाहनवन्नागि बळसुववनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्नेहनोऽस्नेहनश्चैव अजितश्च महामुनिः ।  
@@ -2328,6 +2842,13 @@ _४९४ स्नेहनः—_ प्रजाओंके प्रति
 <details><summary>Ganguli</summary>
 
 Thou hast the Atharvans for thy head. Thou hast the Samans for thy mouth. Thou hast the thousand Richs for thy immeasurable eyes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(४८९) मंडली – मंडलद मध्यदल्लिरुववनु. (४९०) मेरुधामा – मेरुपर्वतवन्ने निवासस्थानवन्नागि माडिकॊंडवनु. (४९१) देवदानवदर्पहः – देवदानवर दर्पवन्नु नाशपडिसिदवनु. (४९२) अथर्वशीर्षः – अथर्ववेदवे शिरवागुळ्ळवनु. (४९३) सामास्यः – सामवेदवे मुखवागुळ्ळवनु. (४९४) ऋक्सहस्रामितेक्षणः – साविरारु ऋक्कुगळे कण्णुगळागिरुववनु. [^bmr_13_017_17_63]
+
+[^bmr_13_017_17_63]: गंडली मेरुधामा च देवाधिपतिरेव च।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2360,6 +2881,11 @@ _५०२ गण्डली—_ पहाड़ोंकी गुफाओं
 Thou hast the Yajushes for thy feet and hands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(४९५) यजुःपादभुजः – यजुर्वेदवे पाद-भुजगळागिरुववनु. (४९६) गुह्यः – गोपनीयस्वरूपियु. (४९७) प्रकाशः – स्वयं प्रकाशनु. (४९८) जंगमः – तिरुगाडुववनु. (४९९) अमोघार्थः – माडिकॊंड प्रार्थनॆयन्नु सफलगॊळिसुववनु. (५००) प्रसादः – शीघ्रवागि प्रसन्ननागुववनु. (५०१) अभिगम्यः – सुखवागि हॊंदलु साध्यनादवनु. (५०२) सुदर्शनः – सुंदरवागि काणिसुववनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यजुःपादभुजो गुह्यः प्रकाशो जङ्गमस्तथा।  
@@ -2384,6 +2910,15 @@ _५०८ यजुःपादभुजः—_ यजुर्वेद जि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(५०३) उपहारप्रियः – उपहारगळन्नु इष्टपडुववनु. (५०४) शर्वः – शर्वनु. (५०५) कनकः – सुवर्णस्वरूपियु. (५०६) कांचनः – कांचनस्वरूपियु. (५०७) स्थिरः – स्थिरनादवनु. (५०८) नाभिः – समस्तभुवनगळिगू नाभिस्वरूपनागिरुववनु. (५०९) नंदिकरः – आनंदवन्नुंटुमाडुववनु. (५१०) भाव्यः – भावनॆगॆ सिलुकुववनु. (५११) पुष्करस्थपतिः – ब्रह्मांडस्वरूपी पुष्करवन्नु निर्मिसिरुववनु (५१२) स्थिरः – स्थिरस्वरूपियु. [^bmr_13_017_17_64] [^bmr_13_017_17_65]
+
+[^bmr_13_017_17_64]: उपकारः प्रियः (भारत दर्शन).
+
+[^bmr_13_017_17_65]: कांचनच्छविः (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2410,6 +2945,13 @@ _५१६ उपकारः—_ उपकार करनेवाले, _५
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+(५१३) द्वादशः – मोक्षस्वरूपियु[^bmr_13_017_17_66]. (५१४) त्रासनः – भयवन्नुंटुमाडुववनु. (५१५) आद्यः – मॊदलिगनु. (५१६) यज्ञः – यज्ञपुरुषनु. (५१७) यज्ञसमाहितः – यज्ञदल्लि उपस्थितनागिरुववनु. (५१८) नक्तः – प्रळयकालद रात्रि स्वरूपियु. (५१९) कलिः – कलिस्वरूपनु. (५२०) कालः – कालस्वरूपनु. (५२१) मकरः – मकराकारद शिंशुमारचक्रस्वरूपियु. (५२२) कालपूजितः – मृत्युवू पूजिसुववनु.
+
+[^bmr_13_017_17_66]: मनुष्यनिगॆ गर्भावासदिंद मृत्युविन वरॆगिन हत्तु दशगळु. मृत्युवे हत्तनॆयदु. हन्नॊंदनॆयदु स्वर्ग मत्तु हन्नॆरडनॆयदु मोक्ष. आदुदरिंद द्वादशनॆंदरॆ मोक्षस्वरूपी.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वादशस्त्रासनश्चाद्यो यज्ञो यज्ञसमाहितः ।  
@@ -2434,6 +2976,13 @@ _५२६ द्वादशः—_ ग्यारह रुद्रोंस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(५२३) सगणः – प्रमथगणगळिंद कूडिरुववनु. (५२४) गणकारः – भक्तरन्नु तन्न गणदल्लि सेरिसिकॊळ्ळुववनु. (५२५) भूतभावनसारथिः – त्रिपुरासुरसंहार संदर्भदल्लि ब्रह्मनन्ने सारथियन्नागिरिसिकॊंडवनु. (५२६) भस्मशायी – भस्मदमेलॆ मलगुववनु. (५२७) भस्मगोप्ता – भस्मद मूलक भक्तरन्नु रक्षिसुववनु. (५२८) भस्मभूतः – भस्मस्वरूपियु. (५२९) तरुः – कल्पवृक्षस्वरूपियु. (५३०) गणः – पार्षद गण स्वरूपियु. [^bmr_13_017_17_67]
+
+[^bmr_13_017_17_67]: भूतवाहनसारथिः (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2465,6 +3014,15 @@ _५३६ सगणः—_ प्रमथ आदि गणोंसे यु�
 Thou art the Upanishads. Thou art the entire body of rituals (occurring in the scriptures). Thou art all that is mobile. Thou art he whose solicitations are never unfulfilled. Thou art he who is always inclined to grace. Thou art he that is of beautiful form. Thou art of the form of the good that one does to another. Thou art that which is dear. Thou art he that always advances towards thy devotees (in proportion as these advance for meeting thee).
 
 Thou art gold and other precious metals that are held dear by all. Thy effulgence is like that of burnished gold. Thou art the navel (of the universe). Thou art he that makes the fruits of sacrifices grow (for the benefit of those that perform sacrifices to thy glory). Thou art of the form of that faith and devotion which the righteous have in respect of sacrifices. Thou art the artificer of the universe. Thou art all that is immobile (in the form of mountains and other inert objects). Thou art the two and ten stages of life through which a person passes. Thou art he that causes fright (by assuming the intermediate states between the ten enumerated).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(५३१) अगणः – जॊतॆगिल्लदवनु; एकांगियु. (५३२) लोपः – जगत्तन्नु लोपगॊळिसुववनु. (५३३) महात्मा – महा आत्मवुळ्ळवनु. (५३४) सर्वपूजितः – सर्वरिंदलू पूजिसल्पडुववनु. (५३५) शंकुः – लोकस्तंभनु; जगत्तिगे कंबदंतिरुववनु. (५३६) त्रिशंकुः – त्रिशंकु स्वरूपियु. (५३७) संपन्नः – ऎल्लवन्नू पडॆदवनु. (५३८) शुचिः – परमपवित्रनु. (५३९) भूतनिषेवितः – समस्तप्राणिगळिंदलू सेविसल्पडुववनु. [^bmr_13_017_17_68] [^bmr_13_017_17_69]
+
+[^bmr_13_017_17_68]: लोकपालस्तथालोको (भारत दर्शन).
+
+[^bmr_13_017_17_69]: सुक्लस्त्रिशुक्लः (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2499,6 +3057,13 @@ Thou art the beginning of all things. Thou art he that unites Jiva with Supreme 
 Thou protectest the universe with ashes. Thou art he whose body is made of ashes. Thou art the tree that grants the fruition of all wishes. Thou art of the form of those that constitute thy Gana. Thou art the protector of the four and ten regions. Thou transcendent all the regions. Thou art full, (there being no deficiency). Thou art adored by all creatures. Thou art white (being pure and stainless). Thou art he that has his body, speech and mind perfectly stainless. Thou art he who has attained to that purity of existence which is called Emancipation. Thou art he who is incapable of being stained by impurity of any kind. Thou art he who has been attained to by the great preceptors of old. Thou residest in the form of Righteousness or duly in the four modes of life. Thou art that Righteousness which is of the form of rites and sacrifices. Thou art of the form of that skill which is possessed by the celestial artificer of the universe. Thou art he who is adored as the primeval form of the universe. Thou art of vast arms. Thy lips are of a coppery hue. Thou art of the form of the vast waters that are contained in the Ocean. Thou art exceedingly stable and fixed (being of the form of mountains and hills).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(५४०) आश्रमस्थः – नाल्कु आश्रमगळल्लियू धर्मरूपदल्लि इरुववनु. (५४१) कपोतस्थः – पारिवाळगळल्लिरुववनु. (५४२) विश्वकर्मा – विश्ववन्नु निर्मिसिदवनु. (५४३) पतिः – ऒडॆयनु. (५४४) वरः – सर्वश्रेष्ठनु. (५४५) शाखः – वृक्षदंतॆ शाखॆगळुळ्ळवनु. (५४६) विशाखः – शाखॆगळिल्लवनु. (५४७) ताम्रोष्ठः - कॆंपाद तुटिगळुळ्ळवनु. (५४८) अंबुजालः – सागरस्वरूपियु. (५४९) सुनिश्चयः – उत्तम निश्चयगळुळ्ळवनु. [^bmr_13_017_17_70]
+
+[^bmr_13_017_17_70]: आश्रमस्थो क्रियावस्थो विश्वकर्मर्मतिर्वरः।   विशालशाखस्ताम्रोष्ठो ह्यंबुजालः सुनिश्चलः।।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्रमस्थः क्रियावस्थो विश्वकर्ममतिर्वरः ।  
@@ -2531,6 +3096,17 @@ Thou art Kapila. Thou art brown. Thou art all the hues whose mixture produces wh
 Thou art the mother of the celestials in the form of Aditi (or the mother of all things, in the form of Earth). Thou art Garuda, the prince of birds, born of Vinata by Kasyapa, otherwise called Tarkshya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(५५०) कपिलः – कपिल[^bmr_13_017_17_73]वर्णदवनु. (५५१) अकपिलः – कपिलवर्णदल्लदवनु. (५५२) शूरः – शूरनु. (५५३) आयुः – जीवनस्वरूपियु. (५५४) परः – प्राचीननु. (५५५) अपरः – अर्वाचीननु. (५५६) गंधर्वः – गंधर्वस्वरूपियु. (५५७) अदितिः – देवमातॆ अदिति स्वरूपियु. (५५८) तार्क्ष्यः – गरुडस्वरूपियु. (५५९) सुविज्ञेयः – भक्तरिंद सुलभवागि तिळियल्पडुववनु. (५६०) सुसारथिः – उत्तम सारथियु. [^bmr_13_017_17_71] [^bmr_13_017_17_72]
+
+[^bmr_13_017_17_73]: कॆंपु मत्तु हळदि मिश्रित बण्ण.
+
+[^bmr_13_017_17_71]: कपिलः कपिशः (भारत दर्शन).
+
+[^bmr_13_017_17_72]: सुशारदः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कपिलः कपिशः शुक्ल आयुश्चैव परोऽपरः।  
@@ -2555,6 +3131,15 @@ _५६१ कपिलः—_ कपिल वर्ण, _५६२ कपि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(५६१) परश्वायुधः – परशुवन्नु आयुधवन्नागि धरिसिरुववनु. (५६२) देवः – महादेवनु. (५६३) अर्थकारी – उद्देशगळन्नु परिपूर्णगॊळिसुववनु. (५६४) सुबांधवः – भक्तरिगॆ उत्तम बंधुवु. (५६५) तुंबवीणी - तुंबुवीणॆयन्नु नुडिसुववनु. (५६६) महाकोपः – प्रळयकालदल्लि महाकोपवन्नु ताळुववनु. (५६७) ऊर्ध्वरेतः – अस्खलितवीर्यनु. (५६८) जलेशयः – क्षीरसागरदल्लि मलगिरुव विष्णुस्वरूपियु. [^bmr_13_017_17_74] [^bmr_13_017_17_75]
+
+[^bmr_13_017_17_74]: अनुकारी (भारत दर्शन).
+
+[^bmr_13_017_17_75]: महाक्रोध (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2592,6 +3177,11 @@ _५७२ परश्वधायुधः—_ फरसेका आयुध
 Thou art capable of being comprehended with ease.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(५६९) उग्रः – प्रळयकालदल्लि भयंकर रूपताळुववनु. (५७०) वंशकरः – वंशप्रवर्तकनु. (५७१) वंशः – वंशस्वरूपियु. (५७२) वंशनादः – वेणुनादलोलनु. (५७३) अनिंदितः – निंदनारहितनु. (५७४) सर्वांगरूपः – सर्वांगगळल्लियू परिपूर्ण रूपवुळ्ळवनु. (५७५) मायावी – मायावियु. (५७६) सुहृदः – उत्तम स्नेहितनु. (५७७) अनिलः – वायुस्वरूपियु. (५७८) अनलः – अग्निस्वरूपियु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उग्रो वंशकरो वंशों वंशनादो ह्यनिन्दितः।  
@@ -2623,6 +3213,15 @@ _५८० उग्रः—_ प्रलयकालमें भयंकर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+(५७९) बंधनः – स्नेहबंधनदिंद बंधिसुववनु. (५८०) बंधकर्ता – बंधनरूपद संसारवन्नु निर्मिसिदवनु. (५८१) सुबंधनविमोचनः – मायॆय सुदृढ बंधनदिंद विमोचनगॊळिसुववनु. (५८२) सयज्ञारिः – यज्ञनाशक दैत्यरॊडनॆयू इरुववनु. (५८३) सकामारिः – कामन शत्रुगळाद योगिगळॊडनॆयू इरुववनु. (५८४) महादंष्ट्रः – दॊड्ड कोरॆदाडॆगळन्नुळ्ळ नरसिंह स्वरूपियु. (५८५) महायुधः – दॊड्ड आयुधवन्नु धरिसिदवनु. [^bmr_13_017_17_76] [^bmr_13_017_17_77]
+
+[^bmr_13_017_17_76]: सयज्ञारिः (भारत दर्शन).
+
+[^bmr_13_017_17_77]: सकामारिः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बन्धनो बन्धकर्ता च सुबन्धनविमोचनः।  
@@ -2653,6 +3252,13 @@ _५९० बन्धनः—_ स्नेहबन्धनमें बा
 Thou art of excellent and agreeable speech. Thou art he that is armed with the battle-axe. Thou art he that is desirous of victory. Thou art he that assists others in the accomplishment of their designs. Thou art an excellent friend. Thou art he that bears a Vina made of two hollow gourds. Thou art of terrible wrath (which thou displayest at the time of the universal dissolution). Thou ownest for thy offspring, beings higher than men and deities (viz., Brahma and Vishnu). Thou art of the form of that Vishnu who floats on the waters after the universal dissolution. Thou devourest all things with great ferocity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(५८६) बाहुः – वीरबाहुगळुळ्ळवनु. (५८७) अनिंदितः – निंदनॆयिल्लदवनु. (५८८) शर्वः – प्रळयकालदल्लि सर्ववन्नू नाशगॊळिसुववनु. (५८९) शंकरः – भक्तरिगॆ आनंदवन्नुंटुमाडुववनु. (५९०) शंकरः – मंगळकरनु. (५९१) अधनः – धनरहितनागिरुववनु. (५९२) अमरेशः – अमरर ऒडॆयनु. (५९३) महादेवः – देवतॆगळिगू देवनु. (५९४) विश्वदेवः – संपूर्ण विश्वद देवनु. (५९५) सुरारिहा – देवशत्रुगळ संहारकनु. [^bmr_13_017_17_78]
+
+[^bmr_13_017_17_78]: बहुधा निंदितः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुधा निन्दितः शर्वः शङ्करः शङ्करोऽधनः।  
@@ -2677,6 +3283,13 @@ _५९७ बहुधा निन्दितः—_ दक्ष और उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(५९६) अहिर्बुध्न्यः – शेषनाग स्वरूपियु. (५९७) निरृतिः – विनाश, मृत्युवु. (५९८) चेकितानः – अतिशय ज्ञानवुळ्ळवनु. (५९९) हरिः – हरि स्वरूपनु. (६००) अजैकपाद – एकादश रुद्ररल्लि ऒब्बनाद अजैकपादनु. (६०१) कापाली – सकल ब्रह्मांडक्कू अधीशनु. (६०२) त्रिशंकुः – त्रिशंकु स्वरूपियु. (६०३) अजितः – अपराजितनु. (६०४) शिवः – मंगळस्वरूपियु. [^bmr_13_017_17_79]
+
+[^bmr_13_017_17_79]: अहिर्बुध्न्योऽनिलाभश्च (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2718,6 +3331,11 @@ Thou dwellest with those that are the foes of all acts (and that have abandoned 
 Thou art of the form of all Jivas in the universe (in consequence of thy being covered by the three well-known attributes of Sattwa, Rajas, and Tamas). Thou art he that is not subject to those three attributes. Thou art he that transcends all attributes and is a state of pure existence which is incapable of being described with the aid of any adjective that language can yield. Thou art the prince of physicians called Dhanwantari. Thou art a comet (in consequence of the calamities that flow from thee unto the sinful). Thou art the celestial generalissimo called Skanda. Thou art the king of the Yakshas, called Kuvera, who is thy inseparable associate and who is the Lord of all treasures in the world. Thou art Dhatri. Thou art Sakra. Thou art Vishnu. Thou art Mitra. Thou art Tashtri (the celestial artificer). Thou art the Pole Star. Thou art he that upholds all things. Thou art he called Prabhava amongst the Vasus. Thou art the wind which is capable of going everywhere (being the Sutra-atma that connects all things in the universe with a thread).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(६०५) धन्वंतरिः – महावैद्य धन्वंतरि स्वरूपियु. (६०६) धूमकेतुः – अग्निस्वरूपियु. (६०७) स्कंदः – कार्तिकेय स्वरूपियु. (६०८) वैश्रवणः – कुबेर स्वरूपियु. (६०९) धाता – ब्रह्मस्वरूपियु. (६१०) शक्रः – इंद्रस्वरूपियु. (६११) विष्णुः – सर्वव्यापी विष्णुस्वरूपियु. (६१२) मित्रः – द्वादशादित्यरल्लि ऒब्बनाद मित्र स्वरूपियु. (६१३) त्वष्टः – देवशिल्पि विश्वकर्मस्वरूपियु. (६१४) ध्रुवः – नित्यनु. (६१५) धरः – अष्टवसुगळल्लि ऒब्बनाद धरस्वरूपियु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धन्वन्तरिर्धूमकेतुः स्कन्दो वैश्रवणस्तथा ।  
@@ -2750,6 +3368,13 @@ Thou art Aryaman. Thou art Savitri. Thou art Ravi. Thou art that ancient king of
 Thou art he who upholds all desires and all attributes (because of these flowing from thee). Thou art he who has the lotus on thy navel. Thou art he within whose womb are innumerable mighty creatures. Thou art of face as beautiful as the moon. Thou art wind. Thou art fire. Thou art possessed of exceeding might. Thou art endued with tranquillity of soul. Thou art old. Thou art he that is known with the aid of Righteousness. Thou art Lakshmi. Thou art the maker of the field of those actions (by which persons adore the supreme Deity). Thou art he who lives in the field of action. Thou art the soul of the field of action. Thou art the medicine or provoker of the attributes of sovereignty and the others. All things lie in thee (for, as the Srutis declare, all things becomes one in thee, thyself being of the nature of that unconsciousness which exhibits itself in dreamless slumber). Thou art the lord of all creatures endued with life-breaths. Thou art the god of the gods. Thou art he who is attached to felicity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(६१६) प्रभावः – उत्कृष्ट भाव संपन्ननु. (६१७) सर्वगो वायुः – सर्वव्यापी वायुस्वरूपियु. (६१८) अर्यमा – द्वादशादित्यरल्लि ऒब्बनाद आर्यम स्वरूपियु. (६१९) सविता – संपूर्ण जगत्तन्नू उत्पत्तिमाडुववनु. (६२०) रविः – सूर्यस्वरूपियु. (६२१) उदग्रः – ओजस्वियु. (६२२) विधाता – प्राणिगळ धारण-पोषणॆगळन्नु माडुववनु. (६२३) मांधाता – जीवक्कॆ तृप्तियन्नुंटुमाडुववनु. (६२४) भूतभावनः – समस्त प्राणिगळ उत्पादकनु. [^bmr_13_017_17_80]
+
+[^bmr_13_017_17_80]: उषंगश्च (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभावः सर्वगो वायुरर्यमा सविता रविः।  
@@ -2774,6 +3399,13 @@ _६२६ प्रभावः—_ उत्कृष्टभावसे स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(६२५) रतितीर्थः – ऎल्ल रतिगळिगॆ धामनु. (६२६) वाग्मी – चतुर वाग्मियु. (६२७) सर्वकामगुणावहः – सर्वभोगगळन्नू गुणगळन्नू प्राप्तगॊळिसुववनु. (६२८) पद्मगर्भः – पद्मदल्लि हुट्टिदवनु. (६२९) महागर्भः – विशाल ब्रह्मांडवन्नू उदरदल्लि धरिसिदवनु. (६३०) चंद्रवक्त्रः – चंद्रमनंथह मनोहर मुखवुळ्ळवनु. (६३१) मनोरमः – मनस्सिगॆ आनंदवन्नुंटुमाडुव रूपवुळ्ळवनु. [^bmr_13_017_17_81]
+
+[^bmr_13_017_17_81]: विभूर्वर्णविभावी च सर्वकामगुणावहः।   पद्मनाभो महागर्भश्चंद्रवक्त्रोऽनिलोऽनलः।।   (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2803,6 +3435,13 @@ _६३५ विभुः—_ विविधरूपसे विद्यम
 <details><summary>Ganguli</summary>
 
 Thou art Sat (in the form of cause).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(६३२) बलवानः – शक्तिशालियु. (६३३) उपशांतः – शांत स्वरूपनु. (६३४) पुराणः – पुराण पुरुषनु. (६३५) पुण्यचंचुः – पुण्यद मूलक अरियलु साध्यनादवनु. (६३६) कुरुकर्ता- कुरुक्षेत्रद निर्माता; कर्मगळन्नु माडिसुववनु. (६३७) कालरूपी – कालरूपियु. (६३८) कुरुभूतः – कर्ममंडलवन्नु रचिसुववनु. (६३९) महेश्वरः – महा ईश्वरनु. [^bmr_13_017_17_82]
+
+[^bmr_13_017_17_82]: कुरुकर्ता कुरुवासी कुरुभूतो गुणौषधः।।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2835,6 +3474,15 @@ _६४३ बलवान्—_ शक्तिशाली, _६४४ उप
 Thou art Asat (in the form of effect). Thou art he who possesses the best of all things.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(६४०) सर्वाशयः – ऎल्लवुगळ आश्रयनु. (६४१) दर्भशायी – दर्भॆगळ मेलॆ मलगुववनु. (६४२) सर्वेषां प्राणिनां पतिः – समस्त प्राणिगळ स्वामियु. (६४३) देवदेवमुखः – देवतॆगळल्लिये मुख्य देवनु. (६४४) असक्तः – अंटिकॊळ्ळदवनु. (६४५) सदसतः – इरुववनु, इल्लदिरुववनु.  (६४६) सर्वरत्नविदुः – संपूर्ण रत्नगळ ज्ञाता. [^bmr_13_017_17_83] [^bmr_13_017_17_84]
+
+[^bmr_13_017_17_83]: दर्भचारी (भारत दर्शन).
+
+[^bmr_13_017_17_84]: देवदेवः सुखासक्तः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वाशयो दर्भचारी सर्वेषां प्राणिनां पतिः।  
@@ -2858,6 +3506,11 @@ _६५२ सर्वाशयः—_ सबके आश्रय, _६५३
 <details><summary>Ganguli</summary>
 
 Thou art he who resides on the mountains of Kailasa. Thou art he who repairs to the mountains of Himavat. Thou washest away all things besides thee like a mighty current washing away trees and other objects standing on its banks.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(६४७) कैलासशिखरवासी – कैलासपर्वतद मेलॆ निवासिसुववनु. (६४८) हिमवद्गिरिसंश्रयः – हिमालय पर्वतद निवासी. (६४९) कूलहारी – प्रबल प्रवाहद रूपदल्लि नदीतटगळन्नु कॊच्चिकॊंडु होगुववनु. (६५०) कूलकर्ता – पुष्करादि विशाल सरोवरगळन्नु निर्मिसिदवनु. (६५१) बहुविद्यः – अनेक विद्यॆगळन्नु तिळिदिरुववनु. (६५२) बहुप्रदः – अधिकवागि नीडुववनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2892,6 +3545,15 @@ Thou art the maker of Pushkara and other large lakes and pieces of natural water
 Thou art possessed of knowledge of infinite kinds. Thou art the giver of infinite blessings. Thou art a merchant (who conveys the goods of this country to that country and brings the goods of that country to this for the convenience of human beings). Thou art a carpenter. Thou art the tree (of the world that supplies the timber for thy axe). Thou art the tree called Vakula (Mimusops Elengi, Linn.) Thou art the sandal-wood tree (Santalum album, Linn.). Thou art the tree called Chcchada (Alstonia Scholaris, syn Echitis, Scholaris, Roxb.). Thou art he whose neck is very strong. Thou art he whose shoulder joint is vast. Thou art not restless (but endued with steadiness in all thy acts and in respect of all thy faculties). Thou art the principal herbs and plants with their produce (in the form of rice and wheat and the other varieties of grain).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(६५३) वणिजः – वैश्यरूपनु. (६५४) वर्धनः – वृद्धिसुववनु. (६५५) वृक्षः – संसाररूपी वृक्षस्वरूपियु. (६५६) नकुलः – नकुल वृक्ष स्वरूपनु. (६५७) चंदनः – चंदन वृक्ष स्वरूपनु. (६५८) छदः – छितवन वृक्ष स्वरूपनु. (६५९) सारग्रीवः – सदृढ कंठवुळ्ळवनु. (६६०) महाजत्रुः – अतिदॊड्ड कुत्तिगॆयुळ्ळवनु. (६६१) अलोलः – अचंचलनु. (६६२) महौषधः – महा औषध स्वरूपनु. [^bmr_13_017_17_85] [^bmr_13_017_17_86]
+
+[^bmr_13_017_17_85]: वर्धकी (भारत दर्शन).
+
+[^bmr_13_017_17_86]: बकुलः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वणिजो वर्धकी वृक्षो बकुलश्चन्दनश्छदः।  
@@ -2916,6 +3578,11 @@ _६६६ वणिजो—_ वैश्यरूप, _६६७ वर्ध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(६६३) सिद्धार्थकारी – आश्रित जनर मनोरथगळन्नु सफलगॊळिसुववनु. (६६४) सिद्धार्थः – अर्थगळन्नु सिद्धिसिदवनु. (६६५) छंदोव्याकरणोत्तरः - वेदगळ व्याख्यॆगळु निर्णयिसिरुव सिद्धांतस्वरूपनु. (६६६) सिंहनादः – सिंहदंतॆ गर्जिसुववनु. (६६७) सिंहदंष्ट्रः – सिंहदंतह हल्लुगळुळ्ळवनु. (६६८) सिंहगः – सिंहवन्नेरि चलिसुववनु; सिंहदंतॆ नडॆयुववनु. (६६९) सिंहवाहनः – सिंहवन्नु एरुववनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2949,6 +3616,11 @@ Thou art he that grants success upon others in respect of the objects upon which
 Thou art the bird called Saranga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(६७०) प्रभावात्मः – उत्कृष्ट सत्त्वस्वरूपनु. (६७१) जगत्कालस्थालः – प्रलयकालदल्लि जगत्तिन संहारगैयुव कालन स्थानदल्लिरुववनु. (६७२) लोकहितः – लोकहितैषियु. (६७३) तरुः – दाटिसुववनु. (६७४) सारंगः – चातकस्वरूपनु. (६७५) नवचक्रांगः – नूतन हंसरूपनु. (६७६) केतुमाली – ध्वज-पाताकॆगळ मालॆगळिंद अलंकृतनादवनु. (६७७) सभावनः – धर्मस्थानद रक्षकनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभावात्मा जगत्कालस्थालो लोकहितस्तरुः ।  
@@ -2972,6 +3644,11 @@ _६८२ प्रभावात्मा—_ उत्कृष्ट सत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(६७८) भूतालयः – समस्त भूतगळ आलयनु. (६७९) भूतपतिः – समस्त भूतगळ स्वामियु. (६८०) अहोरात्रः – दिन-रात्रि स्वरूपनु. (६८१) अनिंदितः – निंदारहितनु. (६८२) सर्वभूतानां वाहिता – सर्वभूतगळ भारवन्नू हॊत्तवनु. (६८३) सर्वभूतानां निलयः – सर्वभूतगळ निलयनु. (६८४) विभुः – सर्वव्यापियु. (६८५) भवः - सत्तारूपनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3007,6 +3684,11 @@ _६९० भूतालयः—_ सम्पूर्ण भूतोंक
 Thou art a new (Young) swan.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(६८६) अमोघः – ऎंदू असफलनागदिरुववनु. (६८७) संयतः – संयमशीलनु. (६८८) अश्वः – उच्छैश्रववे मॊदलाद उत्तम अश्वरूपनु. (६८९) भोजनः – अन्नदातनु. (६९०) प्राणधारणः – सर्वप्राणगळन्नु रक्षिसुववनु. (६९१) धृतिमानः – धैर्यशालियु. (६९२) मतिमानः – बुद्धिवंतनु. (६९३) दक्षः – चतुरनु. (६९४) सत्कृतः – ऎल्लरिंद सम्मानितनु. (६९५) युगाधिपः – युगगळ स्वामियु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाहिता सर्वभूतानां निलयश्च विभुर्भवः।  
@@ -3031,6 +3713,13 @@ _६९४ सर्वभूतानां वाहिता—_ सम्प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(६९६) गोपालिः – इंद्रियगळ पालकनु. (६९७) गोपतिः – गोवुगळ स्वामियु. (६९८) ग्रामः – समूहरूपनु. (६९९) गोचर्मवसनः – गोचर्ममय वस्त्रवन्नु धरिसिदवनु. (७००) हरः – भक्तर दुःखवन्नु संहरिसुववनु. (७०१) हिरण्यबाहुः – हॊळॆयुत्तिरुव कांतियुक्त सुंदर बाहुगळिंद सुशोभितनु. (७०२) प्रवेशिनां गुहापालः – गुहॆयॊळगॆ प्रवेशिसुव योगिगळ रक्षकनु. [^bmr_13_017_17_87]
+
+[^bmr_13_017_17_87]: हरिः (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3060,6 +3749,15 @@ _७०३ धृतिमान्—_ धैर्यशाली, _७०४ 
 <details><summary>Ganguli</summary>
 
 Thou art he who is displayed in beauty in consequence of the crest thou bearest on thy head (like the cock or the peacock).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(७०३) प्रतिष्ठायी – प्रतिष्ठापिसुववनु. (७०४) महाहर्षः – परमानंद स्वरूपनु. (७०५) जितकामः – कामविजयियु. (७०६) जितेंद्रियः – इंद्रियविजयियु. (७०७) गंधारः – सप्तस्वरगळल्लि गंधार स्वरनु. (७०८) सुरालः – देवतॆगळ आलयनु. (७०९) तपःकर्मरति – तपस्सन्नु माडुवुदरल्लिये आनंदवन्नु हॊंदुववनु. (७१०) धनुः – धनुस्सिन स्वरूपियु. [^bmr_13_017_17_88] [^bmr_13_017_17_89]
+
+[^bmr_13_017_17_88]: प्रकृष्टारि (भारत दर्शन).
+
+[^bmr_13_017_17_89]: गांधारश्च सुवासश्च तपःसक्तो रतिर्नरः।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3092,6 +3790,15 @@ _७१३ हिरण्यबाहुः—_ सुनहरी कान्
 Thou art he who protects the place where assemblies of the wise sit for dispensing justice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(७११) महागीतः – वेदशास्त्रगळल्लि यार महात्मॆय गुणगानमाडिदॆयो अवनु. (७१२) महानृत्तः – प्रकांड तांडववन्नु नर्तिसुववनु. (७१३) अप्सरोगणसेवितः – अप्सरसमुदायगळिंद सेवितनु. (७१४) महाकेतुः – धर्मरूप महाध्वजवुळ्ळवनु. (७१५) धनुः – धनुस्सिन स्वरूपियु. (७१६) धातुः – मूलकारणनु. (७१७) नैकसानुचरः – मेरुगिरिय अनेक शिखरगळल्लि संचरिसुववनु. (७१८) चलः – यार हिडितक्कू सिलुकदवनु. [^bmr_13_017_17_90] [^bmr_13_017_17_91]
+
+[^bmr_13_017_17_90]: महानृत्यः (भारत दर्शन).
+
+[^bmr_13_017_17_91]: महाधातुः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गान्धारश्च सुवासश्च तपःसक्तो रतिर्नरः।  
@@ -3120,6 +3827,15 @@ _७१९ गान्धारः—_ गान्धार नामक स�
 <details><summary>Ganguli</summary>
 
 Thou art the abode of all creatures. Thou art the cherisher of all creatures. Thou art Day and Night (which are the constituent elements of Eternity). Thou art he that is without fault and therefore, never censured. Thou art the upholder of all creatures. Thou art the refuge of all creatures. Thou art without birth. Thou art existent. Thou art ever fruitful. Thou art endued with Dharana and Dhyana and Samadhi. Thou art the steed Uchchaisravas. Thou art the giver of food. Thou art he who upholds the life-breaths of living creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(७१९) आवेदनीयः – प्रार्थिसलु योग्यनु. (७२०) आवेशः – आवेशवुळ्ळवनु. (७२१) सर्वगंधसुखावहः – गंधादि संपूर्ण विषय सुखगळन्नु प्राप्तगॊळिसुववनु. (७२२) तोरणः – मुक्तिद्वार स्वरूपनु. (७२३) तारणः – दाटिसुववनु. (७२४) वायुः – वायुस्वरूपनु. (७२५) एकतः परिधावतिः – ऒंदेकडॆ कॊंडॊय्युववनु. [^bmr_13_017_17_92] [^bmr_13_017_17_93]
+
+[^bmr_13_017_17_92]: आदेशः (भारत दर्शन).
+
+[^bmr_13_017_17_93]: तोरणस्तारणो वातः  परिधी पतिखेचरः (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3152,6 +3868,13 @@ _७२७ महाकेतुः—_ धर्मरूप महान् �
 Thou art endued with patience.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(७२६) वर्धनः - वृद्धिय कारणनु. (७२७) संयोगः – स्त्री-पुरुष संयोगनु. (७२८) वृद्धः – गुणगळल्लि हिरियवनु. (७२९) महावृद्धः – ऎल्लरिगिंत पुरातननादुदरिंद महावृद्धनु. (७३०) गणाधिपः – गणगळ ऒडॆयनु. (७३१) नित्य आत्मसहायः – आत्मक्कॆ सदा सहायमाडुववनु. (७३२) देवासुरपतिः – देवासुरर स्वामियु. (७३३) पतिः – ऎल्लर स्वामियु. [^bmr_13_017_17_94]
+
+[^bmr_13_017_17_94]: अतिवृद्धो गुणाधिकः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तोरणस्तारणो वातः परिधी पतिखेचरः।  
@@ -3176,6 +3899,15 @@ _७३४ तोरणः—_ मुक्तिद्वारस्वरू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(७३४) युक्तः – भक्तर उद्धारदल्लि सदा युक्तनागिरुववनु. (७३५) युक्तबाहुः – ऎल्लदर रक्षणॆगागि बाहुगळन्नु ऎत्तिहिडिदिरुववनु. (७३६) द्विविधः – ऎरडु विधगळल्लिरुवनु. (७३७) सुपर्वणः – उच्छस्थानदल्लिरुववनु. (७३८) आषाढः – भक्तरिगॆ ऎल्लवन्नू सहिसिकॊळ्ळुव शक्तियन्नु कॊडुववनु. (७३९) सुषाढः – उत्तम सहनशीलनु. (७४०) ध्रुवः – अविचल स्वरूपनु. (७४१) हरिहणः – हरि(ब्रह्म)यन्नु संहरिसिदवनु. (७४२) हरः – पापहारियु. [^bmr_13_017_17_95] [^bmr_13_017_17_96]
+
+[^bmr_13_017_17_95]: देवो दिविसुपर्वणः (भारत दर्शन).
+
+[^bmr_13_017_17_96]: ध्रुवोऽथ हरिणो हरः (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3205,6 +3937,13 @@ _७४३ नित्य आत्मसहायः—_ आत्माकी
 <details><summary>Ganguli</summary>
 
 Thou art possessed of intelligence. Thou art endued with exertion and cleverness. Thou art honoured by all. Thou art the giver of the fruits of Righteousness and sin. Thou art the cherisher of the senses (for the senses succeed in performing their respective functions in consequence of thee that presidest over them).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(७४३) आवर्तमानेभ्यो वपुः – स्वर्गलोकदिंद हिंदिरुगुववरिगॆ नूतन शरीरवन्नु नीडुववनु. (७४४) वसुश्रेष्ठः – श्रेष्ठ धनस्वरूप अर्थात् मुक्तिस्वरूपनु. (७४५) महापथः – सर्वोत्तम मार्गस्वरूपनु. (७४६) विमर्शः शिरोहारी – विवेकपूर्वकवागि दुष्टर शिरवन्नु अपहरिसुववनु. (७४७) सर्वलक्षणभूषितः – समस्त शुभ लक्षणगळिंद विभूषितनु. [^bmr_13_017_17_97]
+
+[^bmr_13_017_17_97]: सर्वलक्षणलक्षितः (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3237,6 +3976,11 @@ _७४९ आषाढः—_ भक्तोंको सब कुछ सह�
 Thou art the lord of all the luminaries. Thou art all collections of objects. Thou art he whose vestments are made of cowhides. Thou art he who dispels the grief of his devotees. Thou hast a golden arm. Thou art he who protects the bodies of Yogins who seek to enter their own selves.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(७४८) अक्षः रथयोगी – रथक्कॆ संबंधिसिद अक्षस्वरूपियु. (७४९) सर्वयोगी – ऎल्ल कालदल्लियू योगयुक्तनागिरुववनु. (७५०) महाबलः – अनंत शक्तिसंपन्ननु. (७५१) समाम्नायः – वेदस्वरूपनु. (७५२) असमाम्नायः – वेदभिन्न स्मृति, इतिहास, पुराण मत्तु आगम स्वरूपनु. (७५३) तीर्थदेवः – संपूर्ण तीर्थगळ देवस्वरूपनु. (७५४) महारथः – त्रिपुरसंहारद समयदल्लि पृथ्वीरूपी विशाल रथारूढनागिद्दवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिरोहारी विमर्शश्च सर्वलक्षणलक्षितः ।  
@@ -3261,6 +4005,13 @@ _७५७ विमर्शः शिरोहारी—_ विवेकप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(७५५) निर्जीवः – जडप्रपंच स्वरूपनु. (७५६) जीवनः – जीवनदातनु. (७५७) मंत्रः – प्रणवादि मंत्रस्वरूपनु. (७५८) शुभाक्षः – मंगलमय दृष्टियुळ्ळवनु. (७५९) बहुकर्कशः – संहारकालदल्लि अत्यंत कठोर स्वभाववुळ्ळवनु. (७६०) रत्नप्रभूतः – अनेक रत्नगळ भंडाररूप. (७६१) रक्तांगः – रक्तमय अंगवुळ्ळवनु. (७६२) महार्णवनिपानवित् – महासागरस्वरूपी निपानगळन्नु तिळिदुकॊंडिरुववनु. [^bmr_13_017_17_98]
+
+[^bmr_13_017_17_98]: रत्नांगो (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3298,6 +4049,13 @@ _७६२ समाम्नायः—_ वेदस्वरूप, _७६�
 Thou art he who has reduced to nothingness all his foes. Thou art he the measure of whose gladness is very great. Thou art he who achieved victory over the deity of desire that is irresistible. Thou art he who has subjugated his senses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(७६३) मूलः – संसाररूपी वृक्षद बेरु. (७६४) विशालः – अत्यंत शोभायमाननु. (७६५) अमृतः – अमृतस्वरूपनु, मुक्तिस्वरूपनु. (७६६) व्यक्ताव्यक्तः – साकार-निराकार स्वरूपनु. (७६७) तपोनिधिः – तपस्सिन भंडारनु. (७६८) आरोहणः – परमपदवन्नेरलु द्वारस्वरूपनु. (७६९) निरोहः – मेलॆ होगदवनु. (७७०) शैलहारी – पर्वतशिखरगळ मेलिद्दुदन्नु तिन्नुववनु. (७७१) महातपाः – महातपस्वियु. [^bmr_13_017_17_99]
+
+[^bmr_13_017_17_99]: आरोहणोऽधिरोहश्च शीलधारी महायशाः।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रत्नप्रभूतो रत्नाङ्गो महार्णवनिपानवित् ।  
@@ -3322,6 +4080,15 @@ _७७१ रत्नप्रभूतः—_ अनेक रत्नों
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(७७२) सेनाकल्पः – सेनॆगळ आभूषण स्वरूपनु. (७७३) महाकल्पः – बहुमूल्य अलंकारगळिंद अलंकृतनु. (७७४) युगायुगकरः – युगप्रवर्तकनु. (७७५) हरिः – भक्तर दुःखवन्नु कळॆयुववनु. (७७६) युगरूपः – युगस्वरूपनु. (७७७) महारूपः – महान् रूपवंतनु. (७७८) पवनः – वायुस्वरूपनु. (७७९) गहनः – आळवागिरुववनु; दट्टवागिरुववनु. (७८०) नगः – पर्वत स्वरूपियु. [^bmr_13_017_17_100] [^bmr_13_017_17_101]
+
+[^bmr_13_017_17_100]: योगो युगकरो (भारत दर्शन).
+
+[^bmr_13_017_17_101]: महानागहनोऽवधः (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3351,6 +4118,13 @@ _७७९ आरोहणः—_ परम पदपर आरूढ़ हो�
 <details><summary>Ganguli</summary>
 
 Thou art the note called Gandhara in the musical octave.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(७८१) न्यायनिर्वापणः – न्यायोचित दानमाडुववनु. (७८२) पादः – शरणुहोगलु योग्यनु. (७८३) पंडितः – ज्ञानियु. (७८४) अचलोपमः – पर्वत समान अचलनु. (७८५) बहुमालः – अनेक मालॆगळन्नु धरिसिरुववनु. (७८६) महामालः – पादगळ वरॆगू मुट्टुव दॊड्ड मालॆयन्नु धरिसिदवनु. (७८७) सुमालः – सुंदर मालॆयन्नु धरिसिदवनु. (७८८) बहुलोचनः – अनेक कण्णुगळुळ्ळवनु. [^bmr_13_017_17_102]
+
+[^bmr_13_017_17_102]: शशी हरसुलोचनः (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3383,6 +4157,15 @@ _७८८ युगरूपः—_ युगस्वरूप, _७८९ म
 Thou art he who has an excellent and beautiful home (in consequence of its being placed upon the delightful mountains of Kailasa). Thou art he who is ever attached to penances. Thou art of the form of cheerfulness and contentment. Thou art he called vast or infinite. Thou art he in whose honour the foremost of hymns has been composed. Thou art he whose dancing is characterised by vast strides and large leaps. Thou art he who is adored with reverence by the diverse tribes of Apsaras. Thou art he who owns a vast standard (bearing the device of the bull). Thou art the mountains of Meru. Thou art he who roves among all the summits of that great mountain. Thou art so mobile that it is very difficult to seize thee. Thou art capable of being explained by preceptors to disciples, although thou art incapable of being described in words. Thou art of the form of that instruction which preceptors impart to disciples. Thou art he that can perceive all agreeable scents simultaneously or at the same instant of time. Thou art of the form of the porched gates of cities and palaces. Thou art of the form of the moats and ditches that surround fortified towns and give the victory to the besieged garrison.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(७८९) विस्तारः – विस्तृतनु (७९०) लवणः कूपः –क्षारसमुद्रस्वरूपनु. (७९१) कुसुमः – कुसुमस्वरूपनु. (७९२) सफलोदयः – यार अवतारवु सफलवागुत्तदॆयो अवनु (७९३) वृषभः – होरियु. (७९४) वृषभांकांगः – होरिय चिह्नॆय अंगांगवुळ्ळवनु. (७९५) मणिबिल्वः – बिल्ववृक्षद मणि. (७९६) जटाधरः - जटाधारियु. [^bmr_13_017_17_103] [^bmr_13_017_17_104]
+
+[^bmr_13_017_17_103]: त्रियुगः (भारत दर्शन).
+
+[^bmr_13_017_17_104]: ्रिलोचनो विषण्णांगो मणिविद्धो जटाधरः।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुमालो महामालः शशी हरसुलोचनः।  
@@ -3411,6 +4194,15 @@ _७९६ बहुमालः—_ बहुत-सी मालाएँ ध�
 <details><summary>Ganguli</summary>
 
 Thou art the Wind. Thou art of the form of fortified cities and towns encompassed by walls and moats. Thou art the prince of all winged creatures, (being, as thou art, of the form of Garuda). Thou art he who multiplies the creation by union with the opposite sexes. Thou art the first of all in respect of virtues and knowledge. Thou art superior to even him who is the first of all in virtues and knowledge. Thou transcendest all the virtue and knowledge. Thou art eternal and immutable as also dependent on thyself. Thou art the master and protector of the deities and Asuras. Thou art the master and protector of all creatures. Thou art he who wears a coat of mail. Thou art he whose arms are competent to grind all foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(७९७) इंदुः – चंद्रस्वरूपनु. (७९८) विसर्गः – विसर्जनीय स्वरूपनु. (७९९) सुमुखः – सुंदर मुखवुळ्ळवनु. (८००) सुरः – सुरनु. (८०१) सर्वायुधः – संपूर्ण आयुधगळिंद युक्तनु. (८०२) सहः – सहनशीलनु. (८०३) निवेदनः – सर्व प्रकारद वृत्तिगळिंद रहित ज्ञानियु. (८०४) सुधाजातः – सुधॆयल्लि हुट्टिदवनु. (८०५) सुगंधारः – उत्तम गंधयुक्तनु. (८०६) महाधनुः – पिनाकवॆंब विशाल धनुस्सन्नु धरिसिरुववनु. [^bmr_13_017_17_105] [^bmr_13_017_17_106]
+
+[^bmr_13_017_17_105]: विंदुर्विसर्गः सुमुखः शरः सर्वायुधः सहः।   (भारत दर्शन).
+
+[^bmr_13_017_17_106]: सुखाजातः (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3455,6 +4247,13 @@ Thou art the great Master or preceptor. Thou art he who has a thousand arms. Tho
 Thou art he who is endued with a vast womb. Thou art he who has the Vedas in his womb. Thou art he who takes his rise from that infinite waste of waters which succeeds the dissolution of the universe. Thou art he who is endued with rays of effulgent light. Thou art the creator of the Vedas. Thou art he who studies the Vedas. Thou art he who is conversant with the meaning of the Vedas. Thou art devoted to Brahman. Thou art the refuge of all persons devoted to Brahman. Thou art of infinite forms. Thou art the bearer of innumerable bodies. Thou art endued with irresistible prowess. Thou art the soul or nature that transcends the three universal attributes (of Sattwa, Rajas, and Tamas). Thou art the lord of all Jivas. Thou art endued with the speed of the wind. Thou art possessed of the fleetness of the mind. Thou art always smeared with sandal-paste.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(८०७) भगवान् – भगवंतनु. (८०८) गंधमाली – सुगंधयुक्त मालॆगळन्नु धरिसिरुववनु. (८०९) सर्वकर्माणां उत्थानः – समस्त कर्मगळ उत्थानस्थाननु. (८१०) मंथानो बहुलो बाहुः – विश्ववन्ने मथिसबल्ल अनेक बाहुगळुळ्ळवनु. (८११) सकलः – संपूर्ण कलायुक्तनु. (८१२) सर्वलोचनः – ऎल्लवन्नू नोडुववनु. [^bmr_13_017_17_107]
+
+[^bmr_13_017_17_107]: वायुः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवेदनः सुखाजातः सुगन्धारो महाधनुः।  
@@ -3491,6 +4290,11 @@ _८१२ निवेदनः—_ सब प्रकारकी वृत�
 Thou art the end of the stalk of the primeval lotus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(८१३) तरस्ताली – अंगैयिंद गदॆगॆ हॊडॆदु शब्दवन्नुंटुमाडुववनु. (८१४) करस्ताली – कैयन्ने भोजनपात्रॆयन्नागि बळसुववनु. (८१५) ऊर्ध्वसंवहनः सदृढ शरीरी – हॊडॆदु मेलक्कॆ कळुहिसुव सदृढ शरीरियु. (८१६) वहः – हॊरुववनु. (८१७) छत्रं – छत्रदंतॆ पापतापदिंद रक्षिसुववनु. (८१८) सुच्छत्रः – उत्तम छत्रस्वरूपनु. (८१९) विख्यातः – विख्यातनादवनु. (८२०) सर्वलोकाश्रयः – सर्वलोकगळिगू आश्रयनु. (८२१) महान् - श्रेष्ठतमनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्थानो बहुलो वायुः सकलः सर्वलोचनः।  
@@ -3515,6 +4319,15 @@ _८१८ मन्थानो बहुलो वायुः—_ विश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(८२२) मुंडः – मुंडन माडिकॊंड मस्तकवुळ्ळवनु. (८२३) विरूपः – विकट रूपवुळ्ळवनु. (८२४) विकृतः – संपूर्ण विपरीत क्रियॆगळन्नु धरिसुववनु. (८२५) दंडिमुंडः – तलॆ बोळिसिकॊंडु दंडवन्नु हिडिदवनु.  (८२६) विकुर्वणः – क्रियॆयिंद लभ्यवागदवनु. (८२७) हर्यक्षः – सिंहस्वरूपनु. (८२८) ककुभः – संपूर्णदिशा स्वरूपनु. (८२९) वज्री – वज्रधारियु. [^bmr_13_017_17_108] [^bmr_13_017_17_109]
+
+[^bmr_13_017_17_108]: दंडी कुंडी (भारत दर्शन).
+
+[^bmr_13_017_17_109]: शतजिह्वः (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3541,6 +4354,11 @@ _८२५ छत्रम्—_ छत्रके समान पाप-त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+(८३०) दीप्तजिह्वः – उरियुत्तिरुव नालिगॆयुळ्ळवनु. (८३१) सहस्रपात् – सहस्र पादवुळ्ळवनु. (८३२) सहस्रमूर्धः – सहस्र शिरगळुळ्ळवनु. (८३३) देवेंद्रः – देवतॆगळ राजनु. (८३४) सर्वदेवमयः – संपूर्ण देवस्वरूपनु. (८३५) गुरुः – सर्वरिगू ज्ञानदातनु. (८३६) सहस्रबाहुः – सहस्रभुजगळुळ्ळवनु. (८३७) सर्वांगः – समस्त अंगगळिंद संपन्ननु. (८३८) शरण्यः – शरणु होगलु योग्यनु. (८३९) सर्वलोककृत् – संपूर्ण लोकगळन्नु उत्पत्तिमाडुववनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हर्यक्षः ककुभो वज्री शतजिह्वः सहस्रपात्।  
@@ -3565,6 +4383,15 @@ _८३५ हर्यक्षः—_ सिंहस्वरूप, _८३�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(८४०) पवित्रः – परम पावननु. (८४१) त्रिमधुर्मंत्रः – ऋक्, यजु मत्तु सामगळॆंब मूरु मधुर मंत्रगळुळ्ळवनु. (८४२) कनिष्ठः – अदितिय पुत्ररल्लि किरियवनु, वामनरूपधारी विष्णुवु. (८४३) कृष्णपिंगलः – कप्पु-बिळीवर्णगळ हरिहरमूर्तियु. (८४४) ब्रह्मदंडविनिर्मातः – ब्रह्मदंडवन्नु निर्मिसिदवनु. (८४५) शतघ्नी – शतघ्नियन्नु हिडिदवनु. (८४६) शतपाशधृक् – शतपाशगळिंद युक्तनादवनु. [^bmr_13_017_17_110] [^bmr_13_017_17_111]
+
+[^bmr_13_017_17_110]: त्रिककुन्मंत्रः (भारत दर्शन).
+
+[^bmr_13_017_17_111]: शतघ्नीपाशशक्तिमान् (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3591,6 +4418,11 @@ _८४३ सहस्रबाहुः—_ सहस्रों भुजा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+(८४७) पद्मगर्भः – ब्रह्मस्वरूपनु. (८४८) महागर्भः – जगत्स्वरूपी गर्भवन्नु धरिसिरुवुदरिंद महागर्भनु. (८४९) ब्रह्मगर्भः – वेदगळन्नु उदरदल्लि धरिसिरुववनु. (८५०) जलोद्भवः – एकार्णव जलदल्लि प्रकटनागुववनु. (८५१) गभस्तिः – सूर्यस्वरूपनु. (८५२) ब्रह्मकृद् – वेदगळन्नु आविष्करिसुववनु. (८५३) ब्रह्मा – ब्रह्मनु. (८५४) ब्रह्मविदुः – वेदार्थविदुवु. (८५५) ब्राह्मणः – ब्रह्मनिष्ठनु. (८५६) गतिः – ब्रह्मनिष्ठॆय परमगतियु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मदण्डविनिर्माता शतघ्नीपाशशक्तिमान् ।  
@@ -3615,6 +4447,11 @@ _८५१ ब्रह्मदण्डविनिर्माता—_ ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(८५७) अनंतरूपः – अनंतरूपगळुळ्ळवनु. (८५८) नैकात्मा – अनेक शरीरधारियु. (८५९) तिग्मतेजाः - प्रचंड तेजस्वियु. (८६०) स्वयंभुवः – ब्रह्मनु. (८६१) ऊर्ध्वगात्मा – देश-काल-वस्तुगळ उपाधिगळिगिंतलू अतीत स्वरूपवुळ्ळवनु. (८६२) पशुपतिः – जीविगळ स्वामियु. (८६३) वातरंहा – वायुसमान वेगशालियु. (८६४) मनोजवः – मनस्सिन समान वेगशालियु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3646,6 +4483,11 @@ _८५७ गभस्तिः_ —सूर्यस्वरूप, _८५�
 Thou art he who brought the celestial cow Surabhi down from a superior station to an inferior one by denouncing a curse upon her. Thou art that Brahma who was unable to see thy end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(८६५) चंदनी – चंदन विभूषित अंगवुळ्ळवनु. (८६६) पद्ममालाग्र्यः – पद्मनाळद अग्रदल्लिरुव विष्णुस्वरूपनु. (८६७) सुरभ्युत्तरणः – कामधेनुवन्नु शापद मूलक स्वर्गदिंद भूमिगिळिसिदवनु. (८६८) नरः – पुरुषरूपनु. (८६९) कर्णिकारमहास्रग्वी – कर्णिकार (बॆट्टद कणगिलॆ) पुष्पगळ महा मालॆयन्नु धरिसिदवनु. (८७०) नीलमौलिः – तलॆय मेलॆ नीलमणिमय किरीटवन्नु धरिसिदवनु. (८७१) पिनाकधृक् – पिनाकवॆंब धनुस्सन्नु धरिसिदवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊर्ध्वगात्मा पशुपतिर्वातरंहा मनोजवः ।  
@@ -3669,6 +4511,13 @@ _८६६ ऊर्ध्वगात्मा—_ देश-काल-वस�
 <details><summary>Ganguli</summary>
 
 Thou art adorned with a large wreath of Karnikara flowers. Thou art adorned with a diadem of blue gems. Thou art the wielder of the bow called Pinaka.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(८७२) उमापतिः – ब्रह्मविद्यॆय स्वामियु. (८७३) उमाकांतः – उमॆ पार्वतिय प्रियतमनु. (८७४) जाह्नवीधृग् – गंगॆयन्नु शिरस्सिनल्लि धरिसिदवनु. (८७५) उमाधवः – उमॆ पार्वतिय पतियु. (८७६) वरः – श्रेष्ठनु. (८७७) वराहः –वराहस्वामि रूपनु. (८७८) वरदः – भक्तरिगॆ वरवन्नीयुववनु. (८७९) वरेशः – श्रेष्ठ स्वामियु. (८८०) सुमहास्वनः – महागर्जनॆयन्नु माडुववनु. [^bmr_13_017_17_112]
+
+[^bmr_13_017_17_112]: वरेण्यः (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3703,6 +4552,13 @@ Thou art the master of that knowledge which treats of Brahman. Thou art he who h
 Thou art mighty (in consequence of thy having assumed the form of the vast Boar for raising the submerged Earth).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(८८१) महाप्रसादः – भक्तरिगॆ महानुग्रहवन्नु माडुववनु.  (८८२) दमनः – दुष्टरन्नु निग्रहिसुववनु. (८८३) शत्रुहा – शत्रुनाशकनु. (८८४) श्वेतपिंगलः – अर्धनारीश्वर स्वरूपदल्लि बलभागदल्लि श्वेतवर्णदिंदलू ऎडभागदल्लि कनकपिंगळ वर्णदिंदलू शोभिसुववनु. (८८५) प्रीतात्मा – प्रीतात्मनु. (८८६) प्रयतात्मा – विशुद्धचित्तनु. (८८७) संयतात्मा – नियंत्रित आत्मवुळ्ळवनु. (८८८) प्रधानधृक् – सृष्टिगॆ कारणवाद त्रिगुणमय प्रकृति प्रधानवन्नु धरिसिरुववनु. [^bmr_13_017_17_113]
+
+[^bmr_13_017_17_113]: पीतात्मा परमात्मा च प्रयतात्मा प्रधानदृत्।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरो वराहो वरदो वरेण्यः सुमहास्वनः।  
@@ -3731,6 +4587,13 @@ _८८१ वरो वराहः—_ श्रेष्ठ वराहर�
 <details><summary>Ganguli</summary>
 
 Thou art he who protects the universe by assuming diverse incarnations. Thou art worthy of adoration. Thou art that primeval Being with the equine head who recited the Vedas with a thundering voice. Thou art he whose grace is very great. Thou art the great subjugator. Thou art he who has slain all his foes (in the form of passions). Thou art both white and tawny (being as thou art half male and half female). Thou art possessed of a body whose complexion is like that of gold. Thou art he that is of the form of pure joy, (being, as thou art, above the five sheathes which the Jiva consists of, viz., the Anna-maya, the Prana-maya, the Mano-maya, the Vijnana-maya, and the Ananda-maya ones). Thou art of a restrained soul. Thou art the foundation upon which rests that Ignorance which is called Pradhana and which, consisting of the three attributes of Sattwa, Rajas, and Tamas is the cause whence the universe has sprung. Thou art he whose faces are turned to every direction. Thou art he who has three eyes (in the forms of the Sun, the Moon, and Fire).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(८८९) सर्वपार्श्वसुतः – ऎल्ल दिक्कुगळल्लियू मुखगळिरुववनु. (८९०) तार्क्ष्यः – त्रिनेत्रनु. (८९१) धर्मसाधारणो वरः – धर्मपालनॆगॆ अनुसारवागि वरगळन्नु नीडुववनु. (८९२) चराचरात्मा – चराचर प्राणिगळिगॆ आत्मभूतनागिरुववनु. (८९३) सूक्ष्मात्मा – अतिसूक्ष्म स्वरूपनु. (८९४) सुवृषः – सुंदर वृषभनु. (८९५) गोवृषेश्वरः – निष्कामधर्मक्कॆ अमृतरूप मोक्षवन्नु दयपालिसुववनु. [^bmr_13_017_17_114]
+
+[^bmr_13_017_17_114]: अमृतो (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3771,6 +4634,11 @@ Thou art he who is superior to all creatures (in consequence of thy righteousnes
 Thou art the giver of immortality in the form of Emancipation as the fruit of all acts of righteousness achieved by creatures without the desire of fruits. Thou art the preceptor of even those that are the gods of the gods. Thou art Vasu, the son of Aditi. Thou art he who is endued with innumerable rays of light, who brings forth the universe, and who is of the form of that Soma which is drunk in sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(८९६) साध्यर्षिः – साध्य देवतॆगळ आचार्यनु. (८९७) आदित्यो वसुः – अदितिय मगनाद वसुस्वरूपनु. (८९८) विवस्वान् सविता मृडः – किरणगळॆंब सुशोभित जगत्तन्नु सृष्टिसुव सूर्यस्वरूपनु. (८९९) व्यासः – पुराण-इतिहासगळन्नु रचिसिरुव वेदव्यास स्वरूपनु. (९००) सर्वस्य संक्षेपो विस्तरः – ऎल्लवुगळ संक्षिप्त मत्तु विस्तृत स्वरूपनु (९०१) पर्ययो नयः – सर्वत्रव्याप्तवागिरुव वैश्वानराग्निय स्वरूपनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चराचरात्मा सूक्ष्मात्मा अमृतो गोवृषेश्वरः।  
@@ -3807,6 +4675,11 @@ _८९६ चराचरात्मा—_ चराचर प्राणि
 Thou art Vyasa, the author of the Puranas and other sacred histories. Thou art the creations of Vyasa's brain (because of thy being identical with the Puranas and other sacred histories) both abridged and unabridged. Thou art the sum total of Jivas. Thou art the Season. Thou art the Year. Thou art the Month. Thou art the Fortnight. Thou art those sacred Days that end or conclude these periods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(९०२) ऋतुः – ऋतुस्वरूपनु. (९०३) संवत्सरः – सवंत्सर स्वरूपनु. (९०४) मासः – मासस्वरूपनु. (९०५) पक्षः – पक्ष स्वरूपनु. (९०६)  संख्यासमापनः – ऋतु-मासगळ संख्यॆयन्नु समापनगॊळिसुववनु. (९०७) कला – कलास्वरूपनु. (९०८) काष्ठा – काष्ठा स्वरूपनु. (९०९) लवः – लव स्वरूपनु. (९१०) मात्रः – मात्राकाल स्वरूपनु. (९११) मुहूर्तः – मुहूर्तस्वरूपनु. (९१२) अहः – दिनस्वरूपनु. (९१३) क्षपाः – क्षपास्वरूपनु. (९१४) क्षणाः – क्षणास्वरूपनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यासः सर्गः सुसंक्षेपो विस्तरः पर्ययो नरः।  
@@ -3835,6 +4708,11 @@ _९०२ व्यासः—_ पुराण-इतिहास आदि�
 <details><summary>Ganguli</summary>
 
 Thou art the Kalas. Thou art the Kashthas. Thou art the Lavas. Thou art the Matras. Thou art the Muhurtas and Days and Nights.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(९१५) विश्वक्षेत्रः – ब्रह्मांडस्वरूप वृक्षक्कॆ आधारनागिरुववनु. (९१६) प्रजाबीजः – प्रजॆगळ उत्पत्तिगॆ कारणीभूतनु. (९१७) लिंगः – महत्तत्त्वस्वरूपनु. (९१८) आद्यः – ऎल्लरिगिंत मॊदलु प्रकटवागुववनु. (९१९) अनिंदितः – निंदनॆगळिल्लदवनु. (९२०) सत् – सत्स्वरूपनु. (९२१) असत् – असत्स्वरूपनु. (९२२) व्यक्तं – साकारस्वरूपनु. (९२३) अव्यक्तः – निराकार स्वरूपनु. (९२४) पितः – पितृस्वरूपनु. (९२५) मातः – मातृस्वरूपनु. (९२६) पितामहः – पितामह स्वरूपनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3868,6 +4746,11 @@ _९१० कलाः, ९११ काष्ठाः, ९१२ लवाः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+(९२७) स्वर्गद्वारः – स्वर्गक्कॆ साधन स्वरूपनु. (९२८) प्रजाद्वारः – प्रजॆगळ हुट्टिगॆ कारणनादवनु. (९२९) मोक्षद्वारः – मोक्षक्कॆ साधन स्वरूपनु. (९३०) त्रिविष्टपः – स्वर्ग-मर्त्य-पाताळलोक स्वरूपनु. (९३१) निर्वाणः – मोक्ष स्वरूपनु. (९३२) ह्लादनः – आनंदवन्नुंटुमाडुववनु. (९३३) ब्रह्मलोकः – ब्रह्मलोकस्वरूपनु. (९३४) परागतिः – सर्वोत्कृष्टगति स्वरूपनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदसद् व्यक्तमव्यक्तं पिता माता पितामहः।  
@@ -3892,6 +4775,11 @@ _९२० सत्—_ सत्स्वरूप, _९२१ असत्—
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(९३५) देवासुरविनिर्मातः – देवतॆगळिगू असुररिगू जन्मवित्तवनु. (९३६) देवासुरपरायणः – देवतॆगळिगू असुररिगू परमाश्रयनु. (९३७) देवासुरगुरुः – देवतॆगळिगू असुररिगू गुरुवागिरुववनु. (९३८) देवः – महादेवस्वरूपनु. (९३९) देवासुरनमस्कृतः – देवतॆगळिंदलू असुररिंदलू नमस्करिसल्पडुववनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3923,6 +4811,11 @@ _९३१ निर्वाणम्—_ मोक्षस्वरूप, _�
 Thou art the Kshanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(९४०) देवासुरमहामात्रः – देवासुररिगिंतलू अत्यंत श्रेष्ठनादवनु. (९४१) देवासुरगणाश्रयः – देवगण मत्तु असुरगणगळिगॆ आश्रयदातनु. (९४२) देवासुरगणाध्यक्षः – देवासुर समूहक्कॆ अध्यक्षनु.  (९४३) देवासुरगणाग्रणिः – देवासुरगणगळ अग्रेसरनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवासुरगुरुर्देवो देवासुरनमस्कृतः ।  
@@ -3951,6 +4844,13 @@ _९३७ देवासुरगुरुः—_ देवताओं और
 <details><summary>Ganguli</summary>
 
 Thou art the soil upon which the tree of the universe stands. Thou art the seed of all creatures [being of the form of that Unmanifest Chaitanya (consciousness) endued with Maya or illusion whence all creatures spring].
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(९४४) देवातिदेवः – देवतॆगळन्नू अतिक्रमिसिद महादेवनु. (९४५) देवर्षिः – देवर्षि नारदस्वरूपनु. (९४६) देवासुरवरप्रदः – देवतॆगळिगू असुररिगू वरवन्नीडुववनु. (९४७) देवासुरेश्वरः – देवतॆगळिगू असुररिगू ईश्वरनु. (९४८) देवः – महादेवनु. (९४९) देवासुरमहेश्वरः – देवतॆगळिगू असुरररिगू महेश्वरनु. [^bmr_13_017_17_115]
+
+[^bmr_13_017_17_115]: विश्वो (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3993,6 +4893,13 @@ Thou art the door to Heaven (because of thy identity with Penances). Thou art th
 Thou art he who is the leader in battle of both the deities and the Asuras (being as thou art of the form of Karttikeya and Kesi, the leaders of the celestial and the Daitya armies). Thou art he who transcends the senses and shines by himself. Thou art of the form of the celestial Rishis like Narada and others. Thou art the grantor of boons unto the deities and Asuras (in the form of Brahman and Rudra). Thou art he who rules the hearts of the deities and the Asuras. Thou art he into whom the universe enters (when it is dissolved). Thus art the refuge of even him who is the ruler of the hearts of both the deities and the Asuras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(९५०) सर्वदेवमयः – सकलदेवता स्वरूपनु. (९५१) अचिंत्यः – अचिंत्यस्वरूपनु. (९५२) देवतात्मा – देवतॆगळिगू आत्मस्वरूपनु. (९५३) आत्मसंभवः – स्वयंभुवु. (९५४) उद्भिदः – कारंजियु. (९५५) त्रिक्रमो – मूरु हॆज्जॆगळन्निट्ट त्रिविक्रम वामन स्वरूपनु. (९५६) वैद्यः – वैद्यस्वरूपनु. (९५७) विरजः – रजोगुणरहितनु. (९५८) विरजोंबरः – हाराडुव वस्त्रगळुळ्ळवनु; शुभ्रवस्त्रगळन्नुट्टवनु. [^bmr_13_017_17_116]
+
+[^bmr_13_017_17_116]: उद्भित्त्रिविक्रमो वैद्यो विरजो नीरजोऽमरः।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवासुरेश्वरो विश्वो देवासुरमहेश्वरः ।  
@@ -4017,6 +4924,11 @@ _९४७ देवासुरेश्वरः—_ देवताओं औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(९५९) ईड्यः – स्तोत्रार्हनु. (९६०) हस्ती – हस्तिस्वरूपनु. (९६१) सुरव्याघ्रः – सुररल्लिये व्याघ्रनु. (९६२) देवसिंहः – देवश्रेष्ठनु. (९६३) नरर्षभः – पुरुषश्रेष्ठनु. (९६४) विबुधः – विशेष ज्ञानवुळ्ळवनु. (९६५) अग्रवरः – यज्ञदल्लि ऎल्लरिगिंतलू मॊदलु हविर्भागवन्नु पडॆयुववनु. (९६६) श्रेष्ठः – अत्युत्तमनु. (९६७) सर्वदेवः – सर्वरिगू देवनु. (९६८) उत्तमोत्तमः – उत्तमरल्लियू उत्तमनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4046,6 +4958,15 @@ _९५४ उद्‌भित्—_ वृक्षादिस्वरू�
 <details><summary>Ganguli</summary>
 
 Thou art he whose body is made up of all the deities. Thou art he who has no Being superior to thee of whom to think. Thou art he who is the inner soul of the deities. Thou art he who has sprung from his own self. Thou art of the form of immobile things. Thou art he who covers the three worlds with three steps of his. Thou art possessed of great learning. Thou art stainless.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(९६९) प्रयुक्तः – योगबद्धनु. (९७०) शोभनः – कल्याणमयनु. (९७१) वज्रः – वज्ररूपनु. (९७२) ईशानः – ईशाननु. (९७३) प्रभुः – प्रभुवु. (९७४) अव्ययः – विनाशरहितनु. (९७५) गुरुः – गुरुवु. (९७६) कांतः – कमनीय स्वरूपनु. (९७७) निजः सर्गः – सृष्टियिंद अभिन्ननादवनु. (९७८) पवित्रः – परम पवित्रनु. (९७९) सर्ववाहनः – ऎल्लवन्नू सागिसुववनु. [^bmr_13_017_17_117] [^bmr_13_017_17_118]
+
+[^bmr_13_017_17_117]: विबुधोऽग्रवरः सूक्ष्मः सर्वदेवस्तपोमयः।   (भारत दर्शन).
+
+[^bmr_13_017_17_118]: गुहः कांतो निजः सर्गः पवित्रं सर्वपावनः।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4079,6 +5000,11 @@ _९६५ विबुधः—_ विशेष ज्ञानवान्, _
 Thou art he who is freed from the quality of Rajas. Thou art he who transcends destruction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(९८०) शृंगी – वृषभादिरूपनु. (९८१) शृंगप्रियः – पर्वतशिखरवास प्रियनु. (९८२) बभ्रुः – विष्णु स्वरूपनु. (९८३) राजराजः – कुबेर स्वरूपनु. (९८४) निरामयः – रोग रहितनु. (९८५) अभिरामः – आनंद दायकनु. (९८६) सुरगणः – देवगण स्वरूपनु. (९८७) विरामः – ऎल्लदरिंदलू उपरतनागिरुववनु. (९८८) सर्वसाधनः ऎल्ल विधद साधनॆगळन्नू हॊंदबल्लवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुहः कान्तो निजः सर्गः पवित्रं सर्वपावनः।  
@@ -4103,6 +5029,11 @@ _९७५ गुहः—_ कुमार कार्तिकेयस्व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(९८९) ललाटाक्षः – हणॆयल्लि कण्णुळ्ळवनु. (९९०) विश्वदेहः – विश्ववन्ने देहवागुळ्ळवनु. (९९१) हरिणः – मृगस्वरूपनु. (९९२) ब्रह्मवर्चसः – ब्रह्मतेजस्वियु. (९९३) स्थावराणां पतिः – पर्वतादिगळिगॆ ऒडॆयनु. (९९४) नियमेंद्रियवर्धनः – नियम पूर्वक मनस्सिनिंद इंद्रियगळन्नु निग्रहिसुववनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4132,6 +5063,11 @@ _९८५ अभिरामः—_ आनन्ददायक, _९८६ स
 <details><summary>Ganguli</summary>
 
 Thou art he in whose honour hymns should be sung.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+(९९५) सिद्धार्थः – आप्तकामनु. (९९६) सर्वभूतार्थः – सर्वभूतगळ उद्देशनु. (९९७) अचिंत्यः – मनस्सिनिंद चिंतिसलु अशक्यनादवनु. (९९८) सत्यव्रतः – सत्यप्रतिज्ञनु. (९९९) शुचिः – सर्वथा शुद्धनु. (१०००) व्रताधिपः – व्रतगळिगॆ अधिपतियु. (१००१) परं – परमश्रेष्ठनु. (१००२) ब्रह्मः – देश-काल-वस्तुगळिंद अपरिच्छिन्न चिन्मय तत्त्वस्वरूपनु. (१००३) मुक्तानां परमागतिः – मुक्तियन्नरसुववरिगॆ परमाश्रयनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4166,6 +5102,11 @@ Thou art the master of the irresistible elephant represented by Time. Thou art o
 Thou art he who first takes a share of the offerings in sacrifice. Thou art imperceptible.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(१००४) विमुक्तः – नित्यमुक्तनु. (१००५) मुक्ततेजाः – शत्रुगळ मेलॆ तेजस्सन्नु बीरुववनु. (१००६) श्रीमानः – योगैश्वर्यसंपन्ननु. (१००७) श्रीवर्धनः – भक्तर संपत्तन्नु वृद्धिगॊळिसुववनु. (१००८) जगत् – जगत् स्वरूपनु. हीगॆ नानु प्रधानवागि भगवाननन्नु भक्तियिंद स्तुतिसिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्रताधिपः परं ब्रह्म भक्तानां परमा गतिः।  
@@ -4195,6 +5136,11 @@ _१००० व्रताधिपः—_ व्रतोंके अधि
 <details><summary>Ganguli</summary>
 
 Thou art the sum-total of all the deities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारन्नु ब्रह्मादिगळू देवतॆगळू मत्तु महर्षिगळू अरियरो आ जगत्पति, स्तव्य, अर्च्य मत्तु वंद्यनन्नु यारुताने तृप्तिगॊळिसबल्लरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4234,6 +5180,11 @@ Thou art the sum-total of all the deities.
 Thou art he in whom penances predominate.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ भक्तियन्ने पुरस्करिसि आ यज्ञपति, वसु, मतिवंतरल्लि श्रेष्ठन अनुज्ञॆयन्नु पडॆदु अवनन्नु स्तुतिसिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भक्त्या त्वेवं पुरस्कृत्य मया यज्ञपतिर्विभुः ॥ १५५ ॥  
@@ -4259,6 +5210,11 @@ Thou art he in whom penances predominate.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सदा योगयुक्तनागि पवित्रभावदिंद पुष्टिवर्धकवाद ई नामगळिंद शिवनन्नु स्तोत्रमाडुव भक्तनु आत्मरूपी शिवनन्नु तानू हॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4292,6 +5248,11 @@ Thou art he in whom penances predominate.
 Thou art always in excellent Yoga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परम ब्रह्मवागिरुव इदन्नु पारायणमाडुववनु स्वयंभु स्वयं शिवनन्ने हॊंदुत्तानॆ. ऋषिगळु मत्तु देवतॆगळु इदरिंदले आ तत्परनन्नु स्तुतिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद्धि परमं ब्रह्म परं ब्रह्माधिगच्छति।  
@@ -4320,6 +5281,13 @@ Thou art always in excellent Yoga.
 <details><summary>Ganguli</summary>
 
 Thou art auspicious. Thou art armed with the thunder-bolt. Thou art the source whence the weapons called Prasas have taken their origin. Thou art he whom thy devotees attain to in diverse ways. Thou art Guha (the celestial generalissimo). Thou art the supreme limit of felicity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भक्तानुकंपी भगवान् महादेवनु तन्न ई नामगळिंद स्तुतिसुववर मेलॆ प्रीतनागि अवरन्नु तन्नल्लिये इरिसिकॊळ्ळुत्तानॆ. [^bmr_13_017_17_119]
+
+[^bmr_13_017_17_119]: स्तूयमानो महादेवस्तुष्यते नियतात्मभिः।   भक्तानुकंपी भगवानात्मसंस्थाकरो विभुः।।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4362,6 +5330,13 @@ Thou art identical with Emancipation. Thou art different from him whom we worshi
 "I have thus, 'O Krishna, hymned the praises of the illustrious Deity by reciting his names in the order of their importance. Who is there that can hymn the praises of the lord of the universe, that great Lord of all who deserves our adorations and worship and reverence, whom the very gods with Brahma at their head are unable to praise and whom the Rishis also fail to sing? Aided, however, by my devotion to him, and having received his permission, I have praised that Lord of sacrifices, that Deity of supreme puissance, that foremost of all creatures endued with intelligence. By praising with these names that enhance one's auspiciousness of the great lord of blessedness, a worshipper of devoted soul and pure heart succeeds in attaining to his own self. These names constitute a hymn that furnishes the best means of attaining to Brahman. With the aid of this hymn one is sure to succeed in attaining to Emancipation. Rishis and the deities all praise the highest deity by uttering this hymn. Hymned by persons of restrained soul Mahadeva becomes gratified with those that hymn his praises so. The illustrious deity is always full of compassion towards his devotees. Endued with omnipotence, he it is that gives Emancipation to those that worship him. So also, they among men that are foremost, that are possessed of faith and devotion hear and recite for others and utter with reverence the praises of that highest and eternal Lord viz.
 
 Isana, in all their successive lives and adore him in thought, word, and deed, and adoring him thus at all times, viz. when they are lying or seated or walking or awake or opening the eyelids or shutting them, and thinking of him repeatedly, become objects of reverence with all their fellowmen and derive great gratification and exceeding joy. When a creature becomes cleansed of all his sins in course of millions of births in diverse orders of being, it is then that devotion springs up in his heart for Mahadeva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ मनुष्यरु, अवरल्लू प्रधानवागि आस्तीकरु, श्रद्धॆयिरुववरु, अनेक जन्मगळल्लि माडिद स्तवगळिंद ऎच्चरवागिरुवाग, मलगिरुवाग, मार्गदल्लि प्रयाणिसुत्तिरुवाग शिवनन्नु स्तुतिसुत्तिरुत्तारॆ. स्तुतिसुववरु तुष्टरागि आनंदिसुत्तारॆ. [^bmr_13_017_17_120]
+
+[^bmr_13_017_17_120]: ई श्लोकद मॊदलु भक्त्याह्यनन्यमीशानं परं देवं सनातनम्।   कर्मणा मनसा वाचा भावेनामिततेजसः।।   शयाना जाग्रमाणाश्च व्रजन्नुपविशंस्तथा।   उन्मिषन्निमिषंश्चैव निंतयंतः पुनः पुनः।।   शृण्वंतः श्रावयंतश्च कथयंतश्च ते भवम्।   ऎंब अधिक श्लोकगळिवॆ (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4411,6 +5386,11 @@ Isana, in all their successive lives and adore him in thought, word, and deed, a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सहस्रकोटि जन्मगळल्लि नानाविधद संसार योनिगळल्लि हुट्टि पापगळॆल्लवन्नू संपूर्णवागि कळॆदुकॊंड मनुष्यनिगॆ भवनल्लि भक्तियुंटागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जन्मकोटिसहस्रेषु नानासंसारयोनिषु ।  
@@ -4440,6 +5420,11 @@ Isana, in all their successive lives and adore him in thought, word, and deed, a
 <details><summary>Ganguli</summary>
 
 It is through good luck alone that undivided devotion to Bhava who is the original cause (of the universe) fully springs up in the heart of one that is conversant with every mode of worshipping that great Deity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वसाधनसंपन्ननागिरुववनिगॆ जगत्कारणनाद भगवंतनाद शिवनल्लि संपूर्णभावदिंद कूडिद अनन्य भक्तियुंटागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4472,6 +5457,11 @@ It is through good luck alone that undivided devotion to Bhava who is the origin
 Such stainless and pure devotion to Rudra, that has singleness of purpose and that is simply irresistible in its course, is seldom to be found among even the deities, and never among men. It is through the grace of Rudra that such devotion arises in the hearts of human beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रुद्रनल्लि निर्विघ्नवाद, निश्चलवाद मत्तु अव्यभिचारद भक्तियु देवतॆगळिगू दुर्लभवु. मनुष्यरिगॆ अदु दॊरकुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् देवेषु दुष्प्रापं मनुष्येषु न लभ्यते।  
@@ -4491,6 +5481,11 @@ Such stainless and pure devotion to Rudra, that has singleness of purpose and th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन प्रसाददिंद मात्र मनुष्यरिगॆ अवनल्लि भक्तियु उत्पन्नवागुत्तदॆ. अंथवरु अवन भाव-चिंतनॆगळल्लिये तॊडगि परम सिद्धियन्नु हॊंदुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4517,6 +5512,13 @@ Such stainless and pure devotion to Rudra, that has singleness of purpose and th
 In consequence of such devotion, men, identifying themselves wholly with Mahadeva, succeed in attaining to the highest success.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभावगळिंद याव मनुष्यरु इवन शरणुहॊगुत्तारो अवरन्नु प्रपन्नवत्सल देवनु संसारदिंद उद्धरिसुत्तानॆ. [^bmr_13_017_17_121]
+
+[^bmr_13_017_17_121]: ये सर्वभावानुगताः प्रपद्यंते महेश्वरम्।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये सर्वभावानुगताः प्रपद्यन्ते महेश्वरम्।  
@@ -4540,6 +5542,13 @@ In consequence of such devotion, men, identifying themselves wholly with Mahadev
 <details><summary>Ganguli</summary>
 
 The illustrious Deity who is always inclined to extend his grace towards them that seek him with humility, and throw themselves with their whole soul upon him rescues them from the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ महादेवनन्नु बिट्टु अन्य याव देवतॆगळू मनुष्यरन्नु संसारदिंद बिडुगडॆमाडुवुदिल्ल. तपोबलदिंदलू अदु साध्यविल्ल. [^bmr_13_017_17_122]
+
+[^bmr_13_017_17_122]: एवमन्ये विकुर्वंति देवाः संसारमोचनम्।   मनुष्याणामृत देवं नान्या शक्तिस्तपोबलम्।।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4572,6 +5581,11 @@ The illustrious Deity who is always inclined to extend his grace towards them th
 Except the great Deity who frees creatures from rebirth, all other gods constantly nullify the penances of men, for men have no other source of puissance that is as great as these. It was even thus Tandi of tranquil soul, resembling Indra himself in splendour, praised the illustrious Lord of all existent and non-existent things,--that great Deity clad in animal skins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! हीगॆ इंद्रकल्पनाद तंडियु शुद्धबुद्धियिंद आ सदसत्पति भगवान् कृत्तिवाससनन्नु स्तुतिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति तेनेन्द्रकल्पेन भगवान् सदसत्पतिः।  
@@ -4600,6 +5614,15 @@ Except the great Deity who frees creatures from rebirth, all other gods constant
 <details><summary>Ganguli</summary>
 
 Indeed, Brahma had sung this hymn in the presence of Sankara. Thou art a Brahmana (being conversant with Brahman and devoted to those that are conversant with Brahman). Thou shalt, therefore, comprehend it well. This is cleansing, and washes away all sins.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवंतन ई स्तववन्नु स्वयं ब्रह्मनु तन्न हृदयदल्लि धारणॆमाडिकॊंडनु. ब्रह्मनु इदन्नु शक्रनिगॆ हेळिकॊट्टनु. शक्रनु मृत्युविगॆ हेळिकॊट्टनु. [^bmr_13_017_17_123] [^bmr_13_017_17_124]
+
+[^bmr_13_017_17_123]: इदक्कॆ मॊदलु ई कॆळगिन श्लोकगळिवॆ: इदं पुण्यं पवित्रं च सर्वदा पापनाशनम्।   योगदं मोक्षदं चैव स्वर्गदं तोषदं तथा।।   ऎवमेतत्पठंते य एकभक्त्या तु शंकरम्।   या गतिः सांख्ययोगानां व्रजन्येतां गतिं तदा।।   स्तवमेतं प्रयत्नेन सदा रुद्रस्य संनिधौ।   अब्दमेकं चरेद्भक्तः प्राप्नुयादीप्सितं फलम्।।   (भारत दर्शन)
+
+[^bmr_13_017_17_124]: एतद्रहस्यं परमं ब्रह्मणो हृदि संस्थितम्।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4732,6 +5755,11 @@ Brahma imparted it unto Sakra. Sakra imparted unto Mrityu.
 Mrityu imparted it unto the Rudras. From the Rudras Tandi got it. Indeed Tandi acquired it in the region of Brahman as the reward of his severe austerities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मृत्युवु रुद्ररिगॆ इदन्नु हेळिकॊट्टनु. रुद्ररिंद इदु तंडिगॆ दॊरकितु. ब्रह्मलोकदल्लि महा तपस्सन्नु माडि तंडियु इदन्नु पडॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृत्युः प्रोवाच रुद्रेभ्यो रुद्रेभ्यस्तण्डिमागमत्।  
@@ -4755,6 +5783,11 @@ Mrityu imparted it unto the Rudras. From the Rudras Tandi got it. Indeed Tandi a
 <details><summary>Ganguli</summary>
 
 Tandi communicated it to Sukra, and Sukra of Bhrigu's race communicated it to Gautama. Gautama in his turn, O descendant of Madhu, communicated it to Vaivaswata-Manu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+माधव! मुंदॆ तंडियु इदन्नु शुक्रनिगू, शुक्रनु गौतमनिगू, गौतमनु वैवस्वत मनुविगू क्रमवागि उपदेशिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4782,6 +5815,11 @@ Tandi communicated it to Sukra, and Sukra of Bhrigu's race communicated it to Ga
 Manu communicated it unto Narayana of great intelligence, numbered among the Sadhyas and held exceedingly dear by him. The illustrious Narayana, numbered among the Sadhyas and possessed of glory that knows no diminution, communicated it to Yama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुवु ई स्तोत्रवन्नु समाधिनिष्टनागिद्द धीमत नारायणनॆंब साध्यनिगॆ उपदेशिसिदनु. अच्युत भगवान् साध्य नारायणनु इदन्नु यमनिगॆ हेळिकॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारायणाय साध्याय समाधिष्ठाय धीमते।  
@@ -4805,6 +5843,11 @@ Manu communicated it unto Narayana of great intelligence, numbered among the Sad
 <details><summary>Ganguli</summary>
 
 Vaivaswat Yama communicated it to Nachiketa. Nachiketa, O thou of Vrishni's race, communicated to Markandeya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वार्ष्णेय! भगवान् वैवस्वत यमनु इदन्नु नाचिकेतनिगू मत्तु नाचिकेतनु मार्कंडेयनिगू उपदेशिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4834,6 +5877,13 @@ From Markandeya, O Janarddana, I obtained it as the reward of my vows and fasts.
 "Krishna continued, 'That person, O Partha, who recites this hymn with a pure heart observing the vow of Brahmacharyya, and with his senses under control, regularly for one whole year, succeeds in obtaining the fruits of a horse-sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! अमित्रघ्न! मार्कंडेयनिंद नानु नियमपूर्वकवागि इदन्नु पडॆदुकॊंडॆनु. विख्यातवाद ई स्तववन्नु इंदु नानु निनगॆ उपदेशिसिद्देनॆ. ई स्तोत्रवु स्वर्ग, आरोग्य, आयुष्य, धन्यतॆ, हागू बलगळन्नु नीडुत्तदॆ. [^bmr_13_017_17_125]
+
+[^bmr_13_017_17_125]: स्वर्गमारोग्यमायुष्यं धन्यं वेदेन सम्मितम्।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मार्कण्डेयान्मया प्राप्तो नियमेन जनार्दन।  
@@ -4858,6 +5908,11 @@ From Markandeya, O Janarddana, I obtained it as the reward of my vows and fasts.
 <details><summary>Ganguli</summary>
 
 Danavas and Yakshas and Rakshasas and Pisachas and Yatudhanas and Guhyakas and snakes can do no injury to him.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुचियागि, ब्रह्मचारियागि मत्तु जितेंद्रियनागि यारु इदन्नु पठिसुत्तारो अवरिगॆ दानवरागली, यक्ष-राक्षसरागली, पिशाचि-यातुधानरागली, गुह्यक-भुजगरागली विघ्नवन्नुंटुमाडुवुदिल्ल. इदन्नु ऒंदु वर्षकाल सततवागि पठिसुववनिगॆ अश्वमेधद फलवु लभिसुत्तदॆ.”””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4890,6 +5945,11 @@ Danavas and Yakshas and Rakshasas and Pisachas and Yatudhanas and Guhyakas and s
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 (श्रीकृष्ण कहते हैं—) कुन्तीनन्दन युधिष्ठिर! जो मनुष्य पवित्रभावसे ब्रह्मचर्यके पालनपूर्वक इन्द्रियोंको संयममें रखकर एक वर्षतक योगयुक्त रहते हुए इस स्तोत्रका पाठ करता है, उसे अश्वमेध यज्ञका फल मिलता है॥१८२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि महादेवसहस्रनामस्तोत्र ऎन्नुव हदिनेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "140 सात्यकिद्वारा राजा अलम
 
 सात्यकिद्वारा राजा अलम्बुषका और दुःशासनके घोड़ोंका वध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सात्यकियिंद अलंबुसन वधॆ (1-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "140 सात्यकिद्वारा राजा अलम
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, 'Day by day, O Sanjaya, my blazing fame is being darkened. A great many warriors of mine have fallen. I think, all this is due to the reverse brought about by time.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! दिन दिनवू नन्न यशस्सिन दीपवु कंदुत्तिदॆ. नन्न बहळष्टु योधरु हतरागिद्दारॆ. इदु कालद पर्ययवॆंदु ननगन्निसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _धृतराष्ट्र बोले—_ संजय! प्रति�
 Dhananjaya, excited with rage, hath penetrated into my host which is protected by Drona's son, and Karna and which, therefore, is incapable of being penetrated by the very gods. United with those two of blazing energy viz., Krishna and Bhima, as also with that bull among the Sinis, his prowess hath been increased. Since I have heard of Dhananjaya's entry, grief is consuming my heart, like fire consuming a heap of dry grass, I see that all the kings of the earth with the ruler of the Sindhus amongst them, are affected by evil destiny.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोण-कर्णादिगळिंद रक्षिसल्पट्ट, सुररिगू प्रवेशिसलु असाध्यवाद नन्न सेनॆयन्नु संक्रुद्ध धनंजयनु प्रवेशिसिबिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनंजयः सुसंक्रुद्धः प्रविष्टो मामकं बलम्।  
@@ -84,6 +99,11 @@ Dhananjaya, excited with rage, hath penetrated into my host which is protected b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण-भीमर मत्तु शिनिगळ वृषभ वीर्य मत्तु पराक्रमगळॊडनॆ सेरि इवन वीर्य पराक्रमगळु इन्नू हॆच्चागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताभ्यामूर्जितवीर्याभ्यामाप्यायितपराक्रमः ।  
@@ -103,6 +123,11 @@ Dhananjaya, excited with rage, hath penetrated into my host which is protected b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आवागिनिंद अग्नियंतॆ शोकवु नन्नन्नु सुडुत्तिदॆ. सैंधवनॊंदिगॆ ऎल्ल भूमिपालरू ग्रस्तरागिरुवुदन्नु नोडुत्तिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +154,11 @@ Dhananjaya, excited with rage, hath penetrated into my host which is protected b
 Having done a great wrong to the diadem-decked (Arjuna), how can the ruler of the Sindhus, if he falls within Arjuna's sight, save his life?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+किरीटिगॆ महा अप्रिय कार्यवन्नु माडि सिंधुराजनु अवन कण्णिगॆ बिद्दु हेगॆ ताने जीवंत उळिदानु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्रियं सुमहत् कृत्वा सिन्धुराजः किरीटिनः।  
@@ -152,6 +182,11 @@ Having done a great wrong to the diadem-decked (Arjuna), how can the ruler of th
 <details><summary>Ganguli</summary>
 
 From circumstantial inference, I see, O Sanjaya, how can the ruler of the Sindhus, if he falls within Arjuna's sight, save his life? From circumstantial inference, I see, O Sanjaya, that the ruler of the Sindhus is already dead. Tell me, however, truly how the battle raged.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! अनुमानदिंद ननगॆ सैंधवनु ईगले इल्लवागिद्दानॆ ऎंदु तोरुत्तिदॆ. युद्धवादरो हेगॆ नडॆयितो हागॆये केळुत्तिरुव ननगॆ हेळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -181,6 +216,11 @@ From circumstantial inference, I see, O Sanjaya, how can the ruler of the Sindhu
 Thou art skilled in narration, O Sanjaya, tell me truly how the Vrishni hero Satyaki fought, who striving resolutely for Dhananjaya's sake, alone entered in rage the vast force, disturbing and agitating it repeatedly, like an elephant plunging into a lake overgrown with lotuses.'
 
 "Sanjaya said, 'Beholding that foremost of men, viz., Bhima, to proceed, afflicted with Karna's shafts in the midst, O king, or many heroes, that foremost warrior amongst the Sinis followed him on his car.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनंजयनिगागि प्रयत्नपडुत्ता, संक्रुद्ध आनॆयॊंदु कमलगळिंद कूडिद सरोवरवन्नु हेगो हागॆ महा सेनॆयन्नु अल्लोलकल्लोलगॊळिसिद आ वृष्णिप्रवीरन युद्धवन्नु यथावत्तागि हेळु. संजय! नीनु हेळुवुदरल्लि कुशलनागिद्दीयॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -220,6 +260,11 @@ Thou art skilled in narration, O Sanjaya, tell me truly how the Vrishni hero Sat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! हागॆ वैकर्तननिंद पीडितनागि नरवीरर मध्यॆ होगुत्तिद्द पुरुषप्रवीर भीमनन्नु नोडि शिनिप्रवीरनु अवनन्नु रथदल्लि हिंबालिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तु वैकर्तनपीडितं तं  
@@ -249,6 +294,11 @@ _संजयने कहा—_ राजन्! पुरुषोंमे�
 Roaring like the clouds at the close of summer, and blazing like the autumnal sun, he began to slaughter with his formidable bow the host of thy son, causing it to tremble repeatedly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बेसगॆय अंत्यदल्लि वज्रधरनु हेगॆ गुडुगुवनो, मळॆगालद अंत्यदल्लि सूर्यनु हेगॆ सुडुवनो हागॆ दृढ धनुस्सिनिंद शत्रुगळन्नु वधिसुत्ता अवनु निन्न मगन सेनॆयन्नु नडुगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नदन् यथा वज्रधरस्तपान्ते  
@@ -276,6 +326,11 @@ Roaring like the clouds at the close of summer, and blazing like the autumnal su
 <details><summary>Ganguli</summary>
 
 And as the foremost one of Madhu's race, O Bharata, thus proceeded along the field on his car, drawn by steeds of the hue of silver and himself roaring terribly, none amongst thy warriors could check his progress. Then that foremost of kings, viz., Alamvusha, full of rage, never retreating from battle, armed with bow, and clad in a golden coat of mail rushing quickly, impeded the progress of Satyaki, that foremost warrior of Madhu's race. The encounter, then, O Bharata, that took place between them was such that its like had never been. All thy warriors and the enemy, abstaining from the fight, became spectators of that engagement between those two ornaments of battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! बॆळ्ळिय प्रकाशद कुदुरॆगळॊंदिगॆ गर्जिसुत्ता बरुत्तिद्द, रणदल्लि संचरिसुत्तिद्द नरवीर माधवाग्रनन्नु निन्न कडॆय ऎल्ल रथरिगू तडॆयलु साद्यवागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -313,6 +368,11 @@ And as the foremost one of Madhu's race, O Bharata, thus proceeded along the fie
 Then that foremost of kings, viz., Alamvusha forcibly pierced Satyaki with ten arrows. That bull of Sini's race, however, with shafts, cut all those arrows before they could reach him. And once more, Alamvusha struck Satyaki with three sharp arrows equipped with beautiful wings, blazing as fire, and shot from his bow drawn to the ear. Those piercing through Satyaki's coat of mail, penetrated into his body. Having pierced Satyaki's body with those sharp and blazing arrows, endued with the force of fire or the wind, Alamvusha forcibly struck the four steeds of Satyaki, white as silver, with four other arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजवर, कोपदिंद तुंबिकॊंडिद्द, पलायनगैयद योध, धनुस्सन्नु हिडिद, कांचनद कवचवन्नु धरिसिद्द अलंबुस59नु माधवाग्र सात्यकियन्नु ऎदुरिसि तडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमर्षपूर्णस्त्वनिवृत्तयोधी  
@@ -336,6 +396,11 @@ Then that foremost of kings, viz., Alamvusha forcibly pierced Satyaki with ten a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बर नडुवॆ हिंदॆंदू नडॆयद प्रहारगळु नडॆदवु. ई इब्बरु आहवशोभरन्नु निन्नवरु मत्तु शत्रुसेनॆयवरु नोडुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -372,6 +437,11 @@ Then that foremost of kings, viz., Alamvusha forcibly pierced Satyaki with ten a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजवर अलंबुसनु जोरागि नक्कु अवनन्नु हत्तु पृषत्करगळिंद हॊडॆदनु. आदरॆ शिनिपुंगवनु आ पृषत्कगळन्नु बंदु तलुपुवुदरॊळगे बाणगळिंद तुंडरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आविध्यदेनं दशभिः पृषत्कै-  
@@ -406,6 +476,11 @@ Then that foremost of kings, viz., Alamvusha forcibly pierced Satyaki with ten a
 The grandson of Sini, endued with great activity and prowess like that of (Kesava himself), the bearer of the discus, thus struck by him, slew with four shafts of great impetuosity the four steeds of Alamvusha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुनः अवनु अग्नियंतिद्द पुंखगळ मूरु निशित बाणगळन्नु आकर्णपूर्णवागि ऎळॆदु हॊडॆयलु अवु सात्यकिय कवचवन्नु सीळि शरीरवन्नु प्रवेशिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनः स बाणैस्त्रिभिरग्निकल्पै-  
@@ -429,6 +504,11 @@ The grandson of Sini, endued with great activity and prowess like that of (Kesav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनिल-अग्नियर प्रभावद आ बाणगळिंद अवन देहवन्नु सीळि, अलंबुसनु उरियुत्तिरुव बाणगळिंद अवन बॆळ्ळिय प्रकाशद नाल्कु कुदुरॆगळन्नू हॊडॆदु जोरागि नक्कनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -465,6 +545,11 @@ The grandson of Sini, endued with great activity and prowess like that of (Kesav
 Having then cut off the head, beautiful as the full moon and decked with excellent car-rings with a broad-headed arrow, fierce as the Yuga-fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ अवनिंद हॊडॆयल्पट्ट चक्रधर कृष्णन प्रभावविद्द तरस्वी शिनिय मॊम्मगनु उत्तम वेगद बाणगळिंद अलंबुसन नाल्कु कुदुरॆगळन्नु संहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तु तेनाभिहतस्तरस्वी  
@@ -488,6 +573,11 @@ Having then cut off the head, beautiful as the full moon and decked with excelle
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवन सूतन शिरवन्नु कत्तरिसि, कालाग्नियंतॆ बॆळगुत्तिद्द भल्लदिंद, पूर्णचंद्रनंतॆ प्रकाशिसुत्ता ऎल्लॆडॆ हॊळॆयुत्तिद्द अवन कुंडलसहित मुखवन्नु देहदिंद कत्तरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -516,6 +606,11 @@ Having then cut off the head, beautiful as the full moon and decked with excelle
 <details><summary>Ganguli</summary>
 
 Having slain that descendant of many kings in battle, that bull among the Yadus, that hero capable of grinding hostile hosts, proceeded towards Arjuna, O king, resisting, as he went, the enemy's troops. Indeed, O king, thus careering in the midst of the foe, the Vrishni hero, while proceeding in the wake (of Arjuna), was seen repeatedly to destroy with his shafts the Kuru host, like the hurricane dispersing gathering masses of clouds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! रणदल्लि आ राजपुत्रपौत्रनन्नु संहरिसि मधुगळ ऋषभ प्रमाथि वीरनु निन्न सेनॆगळन्नु हिंदॆ सरिसि अर्जुनन बळि होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -555,6 +650,15 @@ Having slain that descendant of many kings in battle, that bull among the Yadus,
 Whithersoever that lion among men desired to go, thither he was borne by those excellent steeds of his, of the Sindhu breed, well-broken, docile, white as milk of the Kunda flower or the moon or snow, and adorned with trappings of warriors, viz., Duhsasana,--their commander. Those leaders of divisions, encompassing the grandson of Sini on all sides in that battle, began to strike him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुंदॆहोगुत्तिरुव आ वृष्णिवरनु शत्रुगळ मध्यॆ होगुवाग पुनः पुनः भिरुगाळियु मोडगळ राशियन्नु चदुरिबिडुवंतॆ बाणगळिंद कुरुगळ सेनॆयन्नु संहरिसुत्तिद्दनु.
+
+आ नरसिंहनु ऎल्लॆल्लि होगलु बयसुत्तिद्दनो अल्लल्लिगॆ सिंधुदेशद, साधु, ताळ्मॆयुळ्ळ, गोविन हालु-कुंद-चंद्र-हिमगळ प्रकाशवुळ्ळ, सुवर्णजालॆगळिंद अलंकृतगॊंड अवन कुदुरॆगळु कॊंडॊय्युत्तिद्दवु.
+
+आजमीढ! भारत! आग निन्न सुत दुःशासनन्नु योधमख्यनन्नागि माडिकॊंडु निन्न मक्कळु मत्तु अन्य योधरु त्वरॆमाडि अवनन्नु मुत्तिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्वागतं वृष्णिवीरं समीक्ष्य  
@@ -592,6 +696,11 @@ Whithersoever that lion among men desired to go, thither he was borne by those e
 That foremost one among the Satwatas, that hero, viz., Satyaki also, resisted them all with showers of arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु शैनेयनन्नु ऎल्ल कडॆगळिंद सुत्तुवरॆदु रणदल्लि सेनॆगळ सहायदिंद आक्रमणिसिदरु. सात्वतर प्रवर आ वीरनू कूड बाणजालगळिंद अवरन्नु तडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते सर्वतः सम्परिवार्य संख्ये  
@@ -619,6 +728,11 @@ That foremost one among the Satwatas, that hero, viz., Satyaki also, resisted th
 <details><summary>Ganguli</summary>
 
 Quickly checking all of them by means of his fiery shafts, that slayer of foes, viz., the grandson of Sini, forcibly uplifting his bow, O Ajamida, slew the steeds of Duhsasana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आजमीढ! आ अमित्रघाति शैनियु तक्षणवे अग्निकल्प पत्रियिंद अवरन्नु तडॆदु बिल्लन्नु ऎत्ति दुःशासनन कुदुरॆगळन्नु संहरिसिदनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -657,6 +771,11 @@ Then, Arjuna and Krishna, beholding that foremost of men, (viz., Satyaki) in tha
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उस समय श्रीकृष्ण और अर्जुन पुरुषोंमें प्रधान वीर सात्यकिको उस युद्धभूमिमें उपस्थित देख बड़े प्रसन्न हुए॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि जयद्रथवध पर्वदल्लि अलंबुषवध ऎन्नुव नूराहदिनैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

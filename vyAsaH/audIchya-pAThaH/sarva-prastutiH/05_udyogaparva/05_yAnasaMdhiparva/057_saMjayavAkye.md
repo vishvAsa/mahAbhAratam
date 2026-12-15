@@ -14,6 +14,11 @@ title_full = "057 संजयद्वारा पाण्डवोंकी 
 
 संजयद्वारा पाण्डवोंकी युद्धविषयक तैयारीका वर्णन, धृतराष्ट्रका विलाप, दुर्योधनद्वारा अपनी प्रबलताका प्रतिपादन, धृतराष्ट्रका उसपर अविश्वास तथा संजयद्वारा धृष्टद्युम्नकी शक्ति एवं संदेशका कथन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवर सेनॆयल्लि यार्यारन्नु नीनु नोडिदॆ ऎंदु धृतराष्ट्रनु केळलु संजयनु पांडवर सेनॆयल्लिरुव प्रमुखर कुरितु हेळि (1-11) अवरिल्लिरुव यारु कुरुसेनॆय यारन्नु गुरियन्नागिट्टुकॊंडिद्दारॆंदु (12-25) हेळिदुदु. अदन्नु केळि धृतराष्ट्रनु युद्धक्कॆ हॆदरि तन्न मातुगळन्नु केळदे मक्कळु युद्धमाडबयसुत्तारॆंदु विषादिसुवुदु (26-35). दुर्योधननु धृतराष्ट्रनिगॆ भरवसॆयन्नित्तरू (36-42), धृतराष्ट्रनु पुनः संजयनन्नु पांडवर कुरितु प्रश्निसुवुदु (43-46). आग संजयनु धृष्टद्युम्नन संदेशवन्नु सभॆयल्लि हेळुवुदु (47-60).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "057 संजयद्वारा पाण्डवोंकी 
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, 'Whom hast thou, O Sanjaya, seen to have, from affection, arrived there, and who will, on behalf of the Pandavas, fight my son's forces?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! अल्लि. बेरॆ बेरॆ कारणगळिंद पांडवरिगागि नन्न सेनॆयॊडनॆ युद्धमाडलु सेरिरुव यार्यारन्नु नीनु नोडिदॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _धृतराष्ट्रने पूछा—_ संजय! तुम�
 "Sanjaya said, 'I have seen Krishna, the foremost of the Andhakas and the Vrishnis, arrived there, and Chekitana, as also Satyaki, otherwise called Yuyudhana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “अंधक-वृष्णियर मुख्य कृष्णनु बंदिरुवुदन्नु नोडिदॆ. चेकितान मत्तु युयुधान सात्यकियू अल्लिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुख्यमन्धकवृष्णीनामपश्यं कृष्णमागतम् ।  
@@ -92,6 +107,11 @@ _संजयने कहा—_ राजन्! मैंने वहाँ 
 <details><summary>Ganguli</summary>
 
 And those two mighty car-warriors, proud of their strength and famed over all the world, have joined the Pandavas, each with a separate Akshauhini of troops.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषमानिगळाद अवरिब्बरु महारथिगळू ऒंदॊंदु अक्षौहिणीगळॊंदिगॆ पांडवनन्नु सेरिरुवरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -119,6 +139,11 @@ And those two mighty car-warriors, proud of their strength and famed over all th
 <details><summary>Ganguli</summary>
 
 And Drupada, the king of the Panchalas, surrounded by his ten heroic sons--Satyajit and others--headed by Dhrishtadyumna, and well-protected by Sikhandin, and having furnished his soldiers with every necessary thing, hath come there with a full Akshauhini, desirous of honouring Yudhishthira.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांचाल्य द्रुपदनु अवर मानवन्नु हॆच्चिसलु तन्न हत्तु मक्कळिंद आवृतवागिरुव, सत्यजितने मॊदलाद प्रमुख वीररिंद कूडिद, वीर धृष्टद्युम्नन नायकत्वदल्लिरुव, शिखंडियिंद रक्षितवागिरुव, अक्षौहिणियन्नु तंदिद्दानॆ. अवन सेनॆयॆल्लवक्कू उडुपिन व्यवस्थॆयिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -150,6 +175,11 @@ And Drupada, the king of the Panchalas, surrounded by his ten heroic sons--Satya
 And that lord of earth, Virata, with his two sons Sankha and Uttara, as also with those heroes Suryadatta and others--headed by Madiraksha and surrounded by one Akshauhini of troops, hath thus accompanied by brothers and sons, joined the son of Pritha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपाल विराटनु शंख मत्तु उत्तर ई इब्बरु पुत्ररॊंदिगॆ, सूर्यदत्तने मॊदलाद वीररॊंदिगॆ, मदिराश्वन नायकत्वदल्लि, सहोदररु मक्कळॊंदिगॆ अक्षौहिणी सेनॆयॊंदिगॆ पार्थनन्नु सेरिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विराटः सह पुत्राभ्यां शङ्खेनैवोत्तरेण च।  
@@ -175,6 +205,11 @@ And that lord of earth, Virata, with his two sons Sankha and Uttara, as also wit
 <details><summary>Ganguli</summary>
 
 And the son of Jarasandha, the king of Magadha, and Dhrishtaketu, the king of the Chedis, have separately come there, each accompanied by an Akshauhini of troops.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मागधि जरासंधन मग मत्तु चेदिराज धृष्टकेतु इब्बरू ऒंदॊंदु अक्षौहिणी सेनॆयॊंदिगॆ बंदिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -208,6 +243,11 @@ And the son of Jarasandha, the king of Magadha, and Dhrishtaketu, the king of th
 And the five brothers of Kekaya, all having purple flags, have joined the Pandavas, surrounded by an Akshauhini of troops.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऐवरु केकय सहोदररॆल्लरू अवर कॆंपुध्वजगळन्नु हारिसि, ऒंदु अक्षौहिणियिंद परिवृतरागि पांडवरन्नु सेरिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केकया भ्रातरः पञ्च सर्वे लोहितकध्वजाः।  
@@ -231,6 +271,11 @@ And the five brothers of Kekaya, all having purple flags, have joined the Pandav
 <details><summary>Ganguli</summary>
 
 Then numbering to this extent, have I seen assembled there, and these, on behalf of the Pandavas, will encounter the Dhartarashtra host.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवरॆल्ल अल्लि पांडवरिगागि धार्तराष्ट्रन सेनॆयन्नु ऎदुरिसलु बंदु सेरिरुवुदन्नु नानु नोडिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -258,6 +303,11 @@ Then numbering to this extent, have I seen assembled there, and these, on behalf
 That great car-warrior, Dhrishtadyumna, who is acquainted with human, celestial, Gandharva and Asura arrays of battle, leadeth that host.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मानुष, देव, गंधर्व, असुर व्यूहगळन्नु तिळिदिरुव महामनस्वि धृष्टद्युम्ननु अवन आ सेनॆय प्रमुखनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो वेद मानुषं व्यूहं दैवं गान्धर्वमासुरम्।  
@@ -281,6 +331,11 @@ That great car-warrior, Dhrishtadyumna, who is acquainted with human, celestial,
 <details><summary>Ganguli</summary>
 
 O king, Bhishma, the son of Santanu, has been assigned to Sikhandin as his share; and Virata with all his Matsya warriors will support Sikhandin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! भीष्म शांतनवनन्नु शिखंडिय पालिगॆ बिट्टुकॊट्टिद्दारॆ. सैनिक अमात्यरॊंदिगॆ मत्स्य विराटनु अवनिगॆ सहाय माडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -314,6 +369,11 @@ O king, Bhishma, the son of Santanu, has been assigned to Sikhandin as his share
 The mighty king of the Madras hath been assigned to the eldest son of Pandu as his share, though some are of opinion that those two are not well-matched.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलशाली मद्राधिपनु हिरिय पांडुपुत्रन पालिगॆ होगिद्दानॆ. अल्लिद्द कॆलवरु अवरिब्बरू विषमरु ऎंदू अभिप्राय पट्टिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्येष्ठस्य पाण्डुपुत्रस्य भागो मद्राधिपो बली।  
@@ -337,6 +397,11 @@ The mighty king of the Madras hath been assigned to the eldest son of Pandu as h
 <details><summary>Ganguli</summary>
 
 Duryodhana with his sons and his ninety-nine brothers, as also the rulers of the east and the south, have been assigned to Bhimasena as his share.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगनॊंदिगॆ दुर्योधन मत्तु जॊतॆयल्लि अवन नूरु तम्मंदिरु, हागॆये पूर्व मत्तु दक्षिणद राजरु भीमसेनन पालिगॆ होगिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -364,6 +429,11 @@ Duryodhana with his sons and his ninety-nine brothers, as also the rulers of the
 Karna, the son of Vikartana, and Jayadratha the king of the Sindhus, have been assigned to Arjuna as his share.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुनन पालिगॆ कर्ण वैकर्तन, अश्वत्थाम, विकर्ण मत्तु सैंधव जयद्रथरु बरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनस्य तु भागेन कर्णो वैकर्तनो मतः।  
@@ -387,6 +457,11 @@ Karna, the son of Vikartana, and Jayadratha the king of the Sindhus, have been a
 <details><summary>Ganguli</summary>
 
 And those heroes also on the earth who are incapable of being withstood and who are proud of their might, have been accepted by Arjuna as his share.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूमियल्लिये शूररॆंदु तिळिदिरुव इतर गॆल्ललसाध्यरॆल्लरू पार्थ अर्जुनन पालिगॆंदू योचिसलागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -414,6 +489,11 @@ And those heroes also on the earth who are incapable of being withstood and who 
 And those mighty bowmen, the five royal brothers of Kekaya, will put forth their strength in battle, accepting the Kekaya warriors (on Dhritarashtra's side) as antagonists.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऐवरु महेष्वास राजपुत्र केकय सहोदररु युद्धदल्लि केकयरन्नु तम्म पालिगिरिसिकॊंडु युद्धमाडुवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महेष्वासा राजपुत्रा भ्रातरः पञ्च केकयाः।  
@@ -439,6 +519,11 @@ And those mighty bowmen, the five royal brothers of Kekaya, will put forth their
 And in their share are included the Malavas also, and the Salwakas, as also, the two famous warriors of the Trigarta host who have sworn to conquer or die.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु तम्म पालिगॆ मालवरु, शाल्वरु, केकयरु, मत्तु त्रिगर्थर इब्बरु प्रमुखराद संशप्तकरन्नु माडिकॊंडिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामेव कृतो भागो मालवाः शाल्वकास्तथा।  
@@ -462,6 +547,11 @@ And in their share are included the Malavas also, and the Salwakas, as also, the
 <details><summary>Ganguli</summary>
 
 And all the sons of Duryodhana and Dussasana, as also king Vrihadvala, have been assigned to Subhadra's son as his share.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधन मत्तु दुःशासनन मक्कळु हागू राजा बृहद्बलनन्नु सौभद्रियु तन्न पालिगॆ माडिकॊंडिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -495,6 +585,11 @@ And all the sons of Duryodhana and Dussasana, as also king Vrihadvala, have been
 And those great bowmen, the sons of Draupadi, having cars furnished with gold-embroidered banners, all headed by Dhrishtadyumna, will, O Bharata, advance against Drona.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! सुवर्णदिंद माडल्पट्ट ध्वजगळन्नु हॊंदिद महेष्वास द्रौपदेयरु धृष्टद्युम्नन नेतृत्वदल्लि द्रोणनन्नु ऎदुरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपदेया महेष्वासाः सुवर्णविकृतध्वजाः ।  
@@ -520,6 +615,11 @@ And those great bowmen, the sons of Draupadi, having cars furnished with gold-em
 And Chekitana on his car desireth to encounter Somadatta in single combat with him, while Satyaki is anxious to battle against the Bhoja chief, Kritavarman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चेकिताननु सोमदत्तनॊडनॆ द्वंद्वरथ युद्धमाडलु बयसुत्तानॆ. युयुधाननु भोज कृतवर्मनॊडनॆ युद्ध माडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चेकितानः सोमदत्तं द्वैरथे योद्धुमिच्छति।  
@@ -543,6 +643,11 @@ And Chekitana on his car desireth to encounter Somadatta in single combat with h
 <details><summary>Ganguli</summary>
 
 And the heroic son of Madri, Sahadeva, who setteth up terrible roars in battle, hath intended to take as his share thy brother-in-law, the son of Suvala.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि आक्रंदनगैयुव शूर माद्रेय सहदेवनु निन्न बाव सुबलात्मजनु तनगॆंदु योचिसिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -572,6 +677,11 @@ And Nakula also, the son of Madravati, hath intended to take as his share the de
 "Dhritarashtra said, 'Alas, all my foolish sons, addicted to deceitful dice, are already dead when it is the mighty Bhima with whom they desire to encounter in the field of battle. All the kings of the earth too, consecrated by Death himself for sacrifice, will rush to the Gandiva, like so many moths into fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उलूक कैतव्य मत्तु सारस्वत गणगळु माद्रवतीसुत नकुलन पालिगॆंदु योचिसिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उलूकं चैव कैतव्यं ये च सारस्वता गणाः।  
@@ -591,6 +701,11 @@ And Nakula also, the son of Madravati, hath intended to take as his share the de
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! इतर पार्थिवरन्नु पांडुपुत्ररु युद्धदल्लि यारु यारन्नु ऎदुरिसुवरो अदरंतॆ पालुहंचुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -622,6 +737,11 @@ And Nakula also, the son of Madravati, hath intended to take as his share the de
 Methinks my host is already put to flight by those illustrious warriors formerly injured by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीतियल्लि सेनॆगळु भाग भागगळागि हंचल्पट्टिवॆ. ईग नीनु मत्तु निन्न मगनु कार्यवॆसगुवुदरल्लि विळंब माडबारदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेषामनीकानि प्रविभक्तानि भागशः ।  
@@ -651,6 +771,11 @@ Methinks my host is already put to flight by those illustrious warriors formerly
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “कॆट्ट द्यूतवन्नाडिद जूजुगार मूढ नन्न मक्कळु जोरागि नडॆयुव रणदल्लि बलवंत भीमनॊडनॆ युद्धमाडि इल्लवागुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -684,6 +809,11 @@ _धृतराष्ट्र बोले—_ संजय! समरभू�
 Who, indeed, shall follow to battle my warriors, whose ranks will be broken by the sons of Pandu in the encounter?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालधर्मदिंद प्रोक्षितराद पार्थिव राजरॆल्लरू बॆंकिगॆ बीळुव पतंगगळंतॆ गांडीवाग्नियन्नु प्रवेशिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजानः पार्थिवाः सर्वे प्रोक्षिताः कालधर्मणा।  
@@ -714,6 +844,11 @@ Who, indeed, shall follow to battle my warriors, whose ranks will be broken by t
 All of them are mighty car-warriors, possessed of great bravery, of famous achievements, endued with great prowess, equal unto the fiery sun in energy, and all victorious in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महात्मर वैरसाधनॆयिंद नन्न सेनॆयु नाशवादुदन्नु ईगले काणुत्तिद्देनॆ. रणदल्लि पांडवरॊंदिगॆ युद्धमाडि पुडियागिरुव सेनॆयन्नु यारुताने अनुसरिसुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्रुतां वाहिनीं मन्ये कृतवैरैर्महात्मभिः।  
@@ -733,6 +868,11 @@ All of them are mighty car-warriors, possessed of great bravery, of famous achie
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरन नेतृत्वदल्लिरुव मत्तु मधुसूदनन रक्षणॆयल्लिरुव इवरॆल्लरू - इब्बरु पांडव वीर योधराद सव्यसाचि-वृकोदररु. नकुल-सहदेवरु, पार्षत धृष्टद्युम्न, सात्यकि, द्रुपद, धृष्टद्युम्नन मग, उत्तमौज पांचाल्य, युधामन्यु दुर्जय, शिखंडि, क्षत्रदेव, वैराटी उत्तर, काशिराज, चेदिराज, मत्स्यरु, सर्व सृंजयरु, विराटपुत्र बभ्रु, पांचाल प्रभद्रक - ऎल्लरू अतिरथरु, शूररु, कीर्तिमंतरु, प्रतापिगळु, तेजस्सिनल्लि सूर्य-पावकर समानरु मत्तु युद्धगळल्लि जयगळिसिदवरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -769,6 +909,13 @@ All of them are mighty car-warriors, possessed of great bravery, of famous achie
 Those that have Yudhishthira for their leader, the slayer of Madhu for their protector, the heroic Savyasachin and Vrikodara for their warriors, and Nakula, and Sahadeva, and Dhrishtadyumna, the son of Prishata, and Satyaki, and Drupada, and Dhrishtaketu with his son, and Uttamaujas, and the unconquerable Yudhamanyu of the Panchalas, and Sikhandin, and Kshatradeva, and Uttara, the son of Virata, and Kasayas, the Chedis, the Matsyas, the Srinjayas, Vabhru the son of Virata, the Panchalas, and the Prabhadrakas, for fighting for them, those, indeed, from whom Indra himself cannot, if they are unwilling, snatch this earth,--those heroes, cool and steady, in fight, who can split the very mountains--alas, it is with them that are endued with every virtue and possessed of superhuman prowess that this wicked son of mine, O Sanjaya, desireth to fight, disregarding me even though I am crying myself hoarse!'
 
 "Duryodhana said, 'Both the Pandavas and ourselves are of the same race; both they and we tread upon the same earth, why dost thou think that victory will declare itself for only the Pandavas?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवरु बयसदिद्दरॆ इंद्रनू कूड इवरिंद ई भूमियन्नु कसिदुकॊळ्ळलार. ई वीररु, रणधीररु पर्वतवन्नू पुडिमाडियारु!
+
+आ ऎल्ल गुणसंपन्नरन्नू, अमनुष्यरन्नू, प्रतापिगळन्नू, नानु कूगि अळुत्तिद्दरू, नन्न दुष्पुत्ररु युद्धमाडबयसुत्तारॆ संजय!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -822,6 +969,11 @@ Those that have Yudhishthira for their leader, the slayer of Madhu for their pro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “नाविब्बरू ऒंदे जातियवरु. हागॆये इब्बरू भूमिय मेले नडॆयुववरु. हागिरुवाग पांडवरिगॆ मात्र जयवॆंदु नीनु हेगॆ हेळुत्तीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभौ स्व एकजातीयौ तथोभौ भूमिगोचरौ।  
@@ -849,6 +1001,11 @@ _दुर्योधन बोला—_ पिताजी! हम कौर�
 Bhishma, Drona, Kripa, the unconquerable Karna, Jayadratha, Somadatta, and Aswatthaman-all mighty bowmen and endued with great energy,--are incapable of being vanquished by Indra himself united with the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पितामह, द्रोण, कृप, दुर्जय कर्ण, जयद्रथ, सोमदत्त, अश्वत्थाम इवरू कूड सुचेतसरु, महेष्वासरु, मत्तु समरदल्लि अवरन्नु देवतॆगळ सहित इंद्रनू गॆल्ललु अशक्तनागिरुवाग इन्नु पांडवरु याव लॆख्कक्कॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहं च द्रोणं च कृपं कर्णं च दुर्जयम्।  
@@ -871,6 +1028,11 @@ Bhishma, Drona, Kripa, the unconquerable Karna, Jayadratha, Somadatta, and Aswat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अप्पा! ई भूमियॆल्लवू ननगागिये सृष्टियागिदॆ - आर्यराद, धृतिमतराद, अग्नियंतॆ शूरराद पांडवरन्नु काडिसलु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे च पृथिवीपाला मदर्थे तात पाण्डवान्।  
@@ -890,6 +1052,11 @@ Bhishma, Drona, Kripa, the unconquerable Karna, Jayadratha, Somadatta, and Aswat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्नवरन्नु निन्न पांडवरु तिरुगि नोडलू असमर्थरु. पाराक्रांतराद इवरु पांडवरन्नु अवर मक्कळॊंदिगॆ युद्धदल्लि होराडुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -917,6 +1084,11 @@ Bhishma, Drona, Kripa, the unconquerable Karna, Jayadratha, Somadatta, and Aswat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! नन्न ई प्रिय पार्थिवरॆल्लरू बलॆयन्नु बीसि जिंकॆगळन्नु तडॆयुवंतॆ अवरन्नु तडॆयलु बयसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्प्रियं पार्थिवाः सर्वे ये चिकीर्षन्ति भारत।  
@@ -941,6 +1113,11 @@ Bhishma, Drona, Kripa, the unconquerable Karna, Jayadratha, Somadatta, and Aswat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्नवर महा रथसमूहगळिंद मत्तु शरजालगळिंद पांचालरॊंदिगॆ पांडवरु इल्लवागुत्तारॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -973,6 +1150,11 @@ Bhishma, Drona, Kripa, the unconquerable Karna, Jayadratha, Somadatta, and Aswat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! हुच्चुहिडिदवनंतॆ नन्न मगनु विलपिसुत्तिद्दानॆ. धर्मराज युधिष्ठिरनन्नु युद्धदल्लि गॆल्लुवुदक्कॆ इवनु शक्तनिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उन्मत्त इव मे पुत्रो विलपत्येष संजय।  
@@ -997,6 +1179,11 @@ _धृतराष्ट्र बोले—_ संजय! मेरा य�
 <details><summary>Ganguli</summary>
 
 What sayst thou then, O father of the Pandavas? Ali these noble and heroic kings of the earth, bearing weapons, O father, are quite capable, for my sake, of withstanding the Pandavas, while the latter are not capable of even gazing at my troops. I am powerful enough to encounter in battle the Pandavas with their sons. O Bharata, all those rulers of the earth, who are anxious for my welfare, will certainly seize all the Pandavas like a herd of young deer by means of net. I tell thee, in consequence of our crowds of cars and snares of arrows, the Panchalas and the Pandavas will all be routed.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुपुत्रराद, बलवत्तरागिरुव, धर्मज्ञराद, महात्म, यशस्वि पांडवर कुरितु भीष्मनिगॆ सदा तिळिदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1032,6 +1219,13 @@ What sayst thou then, O father of the Pandavas? Ali these noble and heroic kings
 "Dhritarashtra said, 'O Sanjaya, this my son speaketh like a mad man, for he is incapable of vanquishing in battle Yudhishthira the just. This Bhishma truly knoweth the might of the famous, powerful, virtuous, and high-souled Pandavas and their sons, for he doth not wish a battle with those illustrious ones. But tell me again O Sanjaya, of their movements. Tell me, who are inciting those illustrious and mighty bowmen endued with great activity, like priests enkindling (Homa) fires with libations of clarified butter?'
 
 "Sanjaya said, 'O Bharata, Dhrishtadyumna is always urging the Pandavas to war, saying, 'Fight ye, best among the Bharatas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु आ महात्मरॊडनॆ युद्धमाडलु इष्टपडुवुदिल्ल. संजय! ननगॆ इन्नू पुनः अवरु एनुमाडुत्तिद्दारॆ ऎन्नुवुदन्नु हेळु.
+
+याव तरस्वियु महेष्वास पांडवरन्नु पुनः पुनः, याज्ञिकरु तुप्पद आहुतियन्नु अग्नियल्लि हागि उरिसुवंतॆ उरिसुत्तिद्दानॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1073,6 +1267,11 @@ What sayst thou then, O father of the Pandavas? Ali these noble and heroic kings
 Do not entertain the least fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “भारत! “युद्धमाडि! युद्धक्कॆ हॆदरबेडि!” ऎंदु धृष्टद्युम्ननु सदा आ भरतसत्तमरन्नु उरिसुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नः सदैवैतान् संदीपयति भारत।  
@@ -1098,6 +1297,13 @@ _संजयने कहा—_ भारत! धृष्टद्युम�
 <details><summary>Ganguli</summary>
 
 All those rulers of the earth, who, courted by Dhritarashtra's son, will become in that fierce encounter target of showers of weapons,--indeed, I alone will encounter all those angry kings assembled together with their relatives, like a whale seizing little fishes from the water.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“धार्तराष्ट्रनन्नु सुत्तुवरॆदिरुव आ कॆलवु पार्थिवरु युद्धद होराटदल्लि आयुधगळ हॊडॆतवन्नु ऎदुरिसुववरिद्दारॆ.
+
+तिमिंगिलवु नीरिनल्लिरुव मीनुगळन्नु हेगो हागॆ नानॊब्बने कृद्धरागि बंधुगळॊंदिगॆ सेरिरुव ऎल्लरन्नू युद्धदल्लि नाशगॊळिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1135,6 +1341,11 @@ All those rulers of the earth, who, courted by Dhritarashtra's son, will become 
 Bhishma and Drona and Kripa and Karna and Drona's son and Salya and Suyodhana,--them all I withstand, like the bank resisting the swelling sea.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्म, द्रोण, कृप, कर्ण, द्रौणि, शल्य, सुयोधन इवरन्नू कूड समुद्रद दडवु अलॆगळन्नु तडॆयुवंतॆ तडॆयुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मं द्रोणं कृपं कर्णं द्रौणिं शल्यं सुयोधनम्।  
@@ -1162,6 +1373,13 @@ Bhishma and Drona and Kripa and Karna and Drona's son and Salya and Suyodhana,--
 <details><summary>Ganguli</summary>
 
 Unto him saying thus, the virtuous king Yudhishthira said, 'The Panchalas and the Pandavas wholly depend upon thy prowess and steadiness. Rescue us safely from the war. I know, O mighty-armed one, that thou art firm in the duties of the Kshatriya order. Thou art, indeed, quite competent to smite alone the Kauravas. When the latter, eager for fight, will stand before us, what thou, O repressor of foes, wilt arrange, will certainly be for our good.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆ हेळुत्तिद्द अवनिगॆ धर्मात्म राजा युधिष्ठिरनु हेळिदनु: “पांचालरॊंदिगॆ पांडवरु ऎल्लरू निन्न धैर्य, वीर्यगळन्नु अवलंबिसिद्दारॆ. ई संग्रामदिंद नम्मन्नु रक्षिसि उद्धरिसु.
+
+महाबाहो! नीनु क्षत्रधर्मदल्लि व्यवस्थितनागिद्दीयॆ ऎंदु तिळिदिद्देनॆ. कौरवरॊंदिगॆ युद्धमाडलु नीनॊब्बने समर्थनागिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1205,6 +1423,13 @@ Unto him saying thus, the virtuous king Yudhishthira said, 'The Panchalas and th
 Even this is the opinion of those acquainted with the scriptures, that the hero, who, displaying his prowess, relieth those that after the rout run away from the battle-field, seeking for protection, is to be bought with a thousand. Thou, O bull among men, art brave, mighty, and powerful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परंतप! संग्रामक्कॆ सिद्धरागि अवरु नम्म ऎदिरु बंदाग नीनु रचिसुव व्यूहवु नमगॆ श्रेयस्करवागिरुत्तदॆ.
+
+पौरुषवन्नु तोरिसिद शूरनु सैनिकरन्नु मुंदॆ निल्लिसिकॊंडु होराडुववनन्नु सहस्रवन्नु कॊट्टादरू पडॆयबेकॆंदु नीतियन्नु तिळिदवरु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवता यद् विधातव्यं तन्नः श्रेयः परंतप।  
@@ -1240,6 +1465,11 @@ Even this is the opinion of those acquainted with the scriptures, that the hero,
 Without doubt, thou art that deliverer of those that are over-powered with fear on the field of battle.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरर्षभ! नीनु शूर, वीर मत्तु विक्रांत. युद्धदल्लि भयार्तर परित्राता ऎन्नुवुदरल्लि संशयविल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वं शूरश्च वीरश्च विक्रान्तश्च नरर्षभ।  
@@ -1268,6 +1498,13 @@ Without doubt, thou art that deliverer of those that are over-powered with fear 
 <details><summary>Ganguli</summary>
 
 And when the righteous Yudhishthira the son of Kunti said this, Dhrishtadyumna fearlessly addressed me in these words, 'Go thou, O Suta, without delay, and say unto all those that have come to fight for Duryodhana, say unto the Kurus of the Pratipa dynasty with the Vahlikas, the son of Saradwata and Karna and Drona, and Drona's son, and Jayadratha, and Dussasana, and Vikarna and king Duryodhana, and Bhishma,--Do not suffer yourselves to be slain by Arjuna, who is protected by the celestials. Before that happens, let some good man approach Yudhishthira and entreat that son of Pandu, that best of men, to accept the kingdom (surrendered by them) without delay.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मात्म कौंतेय युधिष्ठिरनु ई रीति हेळलु धृष्टद्युम्ननु, भयविल्लदे, ननगॆ ई मातुगळन्नु हेळिदनु:
+
+“सूत! दुर्योधननल्लिरुव ऎल्ल जनपद योधरिगॆ, बाह्लीकने मॊदलाद प्रातिपेय कुरुगळिगॆ, शरद्वत, सूतपुत्र, द्रोण, अवन मग, जयद्रथ, दुःशासन, विकर्ण मत्तु नृप दुर्योधननिगॆ हेळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1302,6 +1539,11 @@ And when the righteous Yudhishthira the son of Kunti said this, Dhrishtadyumna f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनिगॆ कूड होगि हेळु. “युधिष्ठिरनॊंदिगॆ ऒळ्ळॆयदागि नडॆदुकॊळ्ळि. देवतॆगळिंद रक्षिसल्पट्टिरुव अर्जुननिंद वधॆगॊळ्ळबेडि. बेगने लोकवीर पांडवनन्नु बेडिकॊळ्ळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरः साधुनैवाभ्युपेयो  
@@ -1334,6 +1576,11 @@ And when the righteous Yudhishthira the son of Kunti said this, Dhrishtadyumna f
 There is no warrior on the earth like unto Savyasachin, son of Pandu, of prowess incapable of being baffled.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शस्त्रवित्तम पांडव सव्यसाचियिरुव हागॆ बेरॆ याव योधनू ई भूमिय मेलॆ इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतादृशो हि योधोऽस्ति पृथिव्यामिह कश्चन।  
@@ -1359,6 +1606,11 @@ There is no warrior on the earth like unto Savyasachin, son of Pandu, of prowess
 The celestial car of the holder of Gandiva is protected by the very gods. He is incapable of being vanquished by human beings. Do not, therefore, bend your mind to war!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गांडीवधन्विय दिव्य रथवु देवतॆगळिंदले रक्षितवागिदॆ. मनुष्यरिंद अवनन्नु गॆल्ललिक्कागुवुदिल्ल. आदुदररिंद युद्धक्कॆ मनस्सु माडबेडि!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवैर्हि सम्भृतो दिव्यो रथो गाण्डीवधन्वनः।  
@@ -1368,6 +1620,11 @@ The celestial car of the holder of Gandiva is protected by the very gods. He is 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘गाण्डीव धनुष धारण करनेवाले वीर अर्जुनका दिव्य रथ देवताओंद्वारा सुरक्षित है। कोई भी मनुष्य उन्हें जीत नहीं सकता, अतः तुमलोग अपने मनको युद्धकी ओर न जाने दो’॥६२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि यानसंधि पर्वदल्लि संजयवाक्यदल्लि ऐवत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

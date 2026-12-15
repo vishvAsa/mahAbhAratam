@@ -14,6 +14,11 @@ title_full = "028 युधिष्ठिरकी महिमा कहते
 
 युधिष्ठिरकी महिमा कहते हुए भीष्मकी पाण्डवोंके अन्वेषणके विषयमें सम्मति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनिरुव राज्यवु हॆच्चु अभिवृद्धियन्नु हॊंदिरुत्तदॆयॆंदू (1-24), आदरॆ आ धर्मात्मनु ब्राह्मणरिगू काणदंतागिद्दानॆंदु भीष्मनु सूचिसिदुदु (25-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "028 युधिष्ठिरकी महिमा कहते
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Then that grandsire of the Bharatas, Bhishma the son of Sutanu, conversant with the Vedas, acquainted with the proprieties of time and place, and possessing a knowledge of every duty of morality, after the conclusion of Drona's speech, applauded the words of the preceptor and spake unto the Bharatas for their benefit these words consistent with virtue, expressive of his attachment to the virtuous Yudhishthira, rarely spoken by men that are dishonest, and always meeting with the approbation of the honest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आचार्यन मातु निंत बळिक भरतर पितामह, वेदपारंगत, देशकालज्ञ, तत्त्वज्ञ, सर्वधर्मज्ञ, शंतनुपुत्र भीष्मनु अदक्कॆ ऒप्पिगॆ कॊडुत्त अवर हितार्थवागि भारतरन्नु कुरितु ई मातुगळन्नाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +75,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मवन्नु आश्रयिसिद धर्मज्ञ युधिष्ठिरनल्लि आसक्ति तोरुव दुर्जनरिगॆ दुर्लभवू सत्पुरुषरिगॆ सदा सम्मतवू साधुपूजितवू आद मातन्नु भीष्मनु अल्लि आडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरे समासक्तां धर्मज्ञे धर्मसंवृताम्।  
@@ -88,6 +103,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 And the words that Bhishma spake were thoroughly impartial and worshipped by the wise.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“सर्वार्थतत्त्ववन्नू बल्ल ई ब्राह्मण द्रोणनु हेळिद्दुदु सरि. सर्वलक्षणसंपन्नराद पांडवरु नाशहॊंदुववरल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -116,6 +136,11 @@ And the words that Bhishma spake were thoroughly impartial and worshipped by the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वेदज्ञरू, शीलसंपन्नरू, ऒळ्ळॆय व्रतगळन्नुळ्ळवरू, हिरियर अनुशासनक्कॆ निष्ठरू, सत्यव्रतपरायणरू, समयज्ञरू, कट्टुपाडन्नु पालिसुववरू, शुचिव्रतरू, सत्पुरुषर कर्तव्यवन्नु निर्वहिसुववरू आद अवरु नाशगॊळ्ळतक्कवरल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -183,6 +208,11 @@ And the grandsire of the Kurus said, 'The words that the regenerate Drona acquai
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मदिंदलू स्वपराक्रमदिंदलू रक्षितराद आ पांडवरु नाशगॊळ्ळुवुदिल्ल ऎंदु नन्न बुद्धिगॆ तोरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मतश्चैव गुप्तास्ते सुवीर्येण च पाण्डवाः।  
@@ -210,6 +240,11 @@ I have no hesitation in saying so. Endued with every auspicious mark, observant 
 Aided by their own energy, sons of Pandu who are now leading a life of concealment in obedience to virtue, will surely never perish. It is even this that my mind surmiseth. Therefore, O Bharata, I am for employing the aid of honest counsel in our behaviour towards the sons of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आद्दरिंद भारत! पांडवरन्नु कुरित नन्न आलोचनॆगळन्नु मुंदिडुत्तेनॆ. नीतिज्ञन नीतियन्नु कंडुहिडियुवुदु शत्रुगळिगॆ साध्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र बुद्धिं प्रवक्ष्यामि पाण्डवान् प्रति भारत।  
@@ -234,6 +269,11 @@ Aided by their own energy, sons of Pandu who are now leading a life of concealme
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ पांडवरिगॆ ईग नावेनु माडलु साध्यवॆंबुदन्नु बुद्धियिंद चिंतिसि हेळुत्तेनॆ. द्रोहदिंद हेळुवुदिल्ल. इदन्नु तिळिदुको.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -265,6 +305,11 @@ Aided by their own energy, sons of Pandu who are now leading a life of concealme
 It would not be the policy of any wise man to cause them to be discovered now by means of spies, what we should do unto the sons of Pandu, I shall say, reflecting with the aid of the intellect. Know that I shall say nothing from ill will to thee. People like me should never give such counsels to him that is dishonest, for only counsels (like those I would give) should be offered unto them that are honest. Counsels, however, that are evil, should under no circumstances be offered. He, O child, that is devoted to truth and obedient to the aged, he, indeed, that is wise, while speaking in the midst of an assembly, should under all circumstances speak the truth, if the acquisition of virtue be an object with him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगु! हिरियर अनुशासनवन्नु पालिसुव सत्यशीलनिगॆ ऎंदू ऒळ्ळॆय नीतियन्नु हेळबेके हॊरतु अनीतियन्नल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वियं मादृशैर्नीतिस्तस्य वाच्या कथंचन।  
@@ -290,6 +335,11 @@ It would not be the policy of any wise man to cause them to be discovered now by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सज्जनर नडुवॆ मातनाडुव धीरनु ऎल्ल संदर्भगळल्लियू अवश्यवागि तन्न बुद्धिगॆ तोचिदंतॆ धर्मार्जनॆय आसॆयिंद मातनाडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -431,6 +481,11 @@ The people of the place, where Yudhishthira is, cannot be envious or malicious, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नानु ईग ई इतरॆ जनरंतॆ भाविसुवुदिल्ल. पुरदल्लागली जनपददल्लागली दॊरॆ युधिष्ठिरनिरुवल्लि असूयॆ उळ्ळवनागली, ईर्ष्यॆ उळ्ळवनागली, अतिमातिनवनागली, हॊट्टॆकिच्चिनवनागली इरुवुदिल्ल. अल्लि प्रतियॊब्बनू धर्मवन्नु आचरिसुत्तिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नासूयको न चापीर्षुर्नाभिमानी न मत्सरी।  
@@ -456,6 +511,11 @@ The people of the place, where Yudhishthira is, cannot be envious or malicious, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि वेदघोषगळू, अंतॆये विपुल पूर्णाहुतिगळू, यागगळू, भूरिदक्षिणॆगळु इरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मघोषाश्च भूयांसः पूर्णाहुत्यस्तथैव च।  
@@ -475,6 +535,11 @@ The people of the place, where Yudhishthira is, cannot be envious or malicious, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि यावागलू मोडगळु निस्संदेहवागि समृद्ध मळॆ सुरिसुत्तवॆ. भूमि सस्यसंपन्नवागि ईतिबाधॆगळिल्लदॆ इरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -501,6 +566,11 @@ The people of the place, where Yudhishthira is, cannot be envious or malicious, 
 There the paddy will not be without grain, fruits will not be bereft of juice, floral garlands will not be without fragrance, and the conversation of men will always be full of agreeable words.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धान्यगळु रसदिंदलू, फलगळु गुणगळिंदलू, मालॆगळु गंधदिंदलू, मातुगळु शुभशब्धगळिंदलू कूडिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणवन्ति च धान्यानि रसवन्ति फलानि च।  
@@ -524,6 +594,11 @@ There the paddy will not be without grain, fruits will not be bereft of juice, f
 <details><summary>Ganguli</summary>
 
 There where king Yudhishthira resides, the breezes will be delicious, the meetings of men will always be friendly, and cause of fear there will be none.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राज युधिष्ठिरनिरुवल्लि गाळियु सुखस्पर्श हितकरवागिरुत्तदॆ. जनर समागमगळु निरातंकवागिरुत्तवॆ. भयवु अल्लिगॆ प्रवेशिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -556,6 +631,11 @@ There where king Yudhishthira resides, the breezes will be delicious, the meetin
 There kine will be plentiful, without any of them being lean-fleshed or weak, and milk and curds and butter will all be savoury and nutritious.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि बेकादष्टु हसुगळु इरुत्तवॆ. अवु बडकलागिरुवुदिल्ल. हालु कॊडदिरुवुदिल्ल. हालु, मॊसरु, तुप्पगळु सवियागियू हितवागियू इरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गावश्च बहुलास्तत्र न कृशा न च दुर्बलाः।  
@@ -581,6 +661,11 @@ There kine will be plentiful, without any of them being lean-fleshed or weak, an
 There where king Yudhishthira resides, every kind of corn will be full of nutrition and every edible full of flavour. There where king Yudhishthira resides, the objects of all the senses, viz.,--taste, touch, smell, and hearing, will be endued with excellent attributes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनिरुव देशदल्लि पानीयगळु गुणयुक्तवागियू भोज्यगळु रसवत्तागियू इरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणवन्ति च पेयानि भोज्यानि रसवन्ति च।  
@@ -604,6 +689,11 @@ There where king Yudhishthira resides, every kind of corn will be full of nutrit
 <details><summary>Ganguli</summary>
 
 There where king Yudhishthira resides, the sights and scenes will be gladdening. And the regenerate ones of that place will be virtuous and steady in observing their respective duties.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनिरुवल्लि रस, स्पर्श, गंध, शब्धगळु गुणान्वितवागियू दृश्यगळु प्रसन्नवागियू इरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -636,6 +726,11 @@ There where king Yudhishthira resides, the sights and scenes will be gladdening.
 Indeed, in the country where the sons of Pandu may have taken up their abode during this thirteenth year of their exile, the people will be contented and cheerful, pure in conduct and without misery of any kind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! ई हदिमूरनॆय वर्षदल्लि पांडवरिरुव देशदल्लि जनरु तम्म तम्म गुणधर्मगळिंद कूडिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्माश्च तत्र सर्वैस्तु सेविताश्च द्विजातिभिः।  
@@ -655,6 +750,11 @@ Indeed, in the country where the sons of Pandu may have taken up their abode dur
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि जनरु संप्रीतरू, संतुष्टरू, शुचिगळू, क्षीणस्थिति इल्लदवरू, देवतॆगळ मत्तु अतिथिगळ पूजॆगळल्लि तॊडगिदवरू, सर्वजीविगळल्लि अनुरागवुळ्ळवरू आगिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -711,6 +811,11 @@ Devoted to gods and guests and the worship of these with their whole soul, they 
 There where king Yudhishthira resides, the people, eschewing all that is evil, will be desirous of achieving only what is good. Always observant of sacrifices and pure vows, and hating untruth in speech, the people of the place where king Yudhishthira may reside will always be desirous of obtaining what is good, auspicious and beneficial.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज युधिष्ठिरनिरुवल्लि जनरु दान कॊडुवुदरल्लि आसक्तरू, महोत्साहवुळ्ळवरू, सदा धर्म परायणरू, अशुभवन्नु द्वेषिसुववरू, शुभाकांक्षिगळू, नित्य यज्ञमाडुववरू, शुभव्रतवुळ्ळवरू आगिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशुभाद्धि शुभप्रेप्सुरिष्टयज्ञः शुभव्रतः ।  
@@ -741,6 +846,11 @@ There where king Yudhishthira resides, the people, eschewing all that is evil, w
 There where Yudhishthira resides, the people will certainly be desirous of achieving what is good, and their hearts will always incline towards virtue, and their vows being agreeable they themselves are ever-engaged in the acquisition of religious merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! राज युधिष्ठिरनिरुवल्लि जनरु सुळ्ळुहेळुवुदन्नु तॊरॆदवरू, शुभ कल्याण मंगळ कार्यपररू, शुभार्थवन्नु बयसुववरू, शुभमतिगळू, सदा प्रियव्रतर आसक्तरागिरुववरू आगिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्यक्तवाक्यानृतस्तात शुभकल्याणमङ्गलः ।  
@@ -763,6 +873,11 @@ There where Yudhishthira resides, the people will certainly be desirous of achie
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! सत्य, धृति, दान, परमशांति, क्षमॆ, स्थिरवाद बुद्धि, विनय, संपत्तु, कीर्ति, परम तेजस्सु, करुणॆ, सरळतॆगळु नॆलॆगॊंडिरुव आ धर्मात्मनु कॊनॆयदागि ब्राह्मणरिगू काणदंतिद्दानॆ. इन्नु आ युधिष्ठिरनन्नु कंडुहिडियुवुदु सामान्य जनरिगॆ साध्यवे?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -807,6 +922,11 @@ O child, that son of Pritha in whom are intelligence and charity, the highest tr
 The wise Yudhishthira is living in close disguise in regions whose characteristics I have described. Regarding his excellent mode of life, I dare not say anything more.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आद्दरिंद आ धीमंतनु वेष मरॆसिकॊंडु वासिसुत्तिद्दानॆ. इदक्किंत श्रेष्ठवाद अवन मार्गद कुरितु नानु मत्तेनन्नू हेळलारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् तत्र निवासं तु छन्नं यत्नेन धीमतः।  
@@ -844,6 +964,11 @@ The wise Yudhishthira is living in close disguise in regions whose characteristi
 Reflecting well upon all this, do without loss of time what thou mayst think to be beneficial, O prince of the Kuru race, if indeed, thou hast any faith in me.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! निनगॆ नन्नल्लि नंबिकॆयिद्दरॆ इदर कुरितु हीगॆ आलोचिसि, निनगॆ हितवॆनिसुव कार्यवन्नु बेग माडु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतत् तु संचिन्त्य यत्कृते मन्यसे हितम्।  
@@ -853,6 +978,11 @@ Reflecting well upon all this, do without loss of time what thou mayst think to 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘कुरुनन्दन! यदि मेरी बातोंपर तुम्हें विश्वास हो, तो इसी प्रकार सोच-विचारकर जो काम करनेसे तुम्हें अपना हित जान पड़े, उसे शीघ्र करो’॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि भीष्मवाक्यदल्लि इप्पत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

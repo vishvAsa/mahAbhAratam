@@ -20,6 +20,11 @@ title_full = "146 विदुरके भेजे हुए खनकद्�
 
 विदुरके भेजे हुए खनकद्वारा लाक्षागृहमें सुरंगका निर्माण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विदुरन स्नेहित खनकनु बंदु अरगिन मनॆयिंद काडिगॆ तप्पिसिकॊंडु होगलु सुरंगवन्नु तोडुवुदु (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "146 विदुरके भेजे हुए खनकद्�
 (Jatugriha Parva continued)
 
 "Vaisampayana continued, 'A friend of Vidura's, well-skilled in mining, coming unto the Pandavas, addressed them in secret, saying, 'I have been sent by Vidura and am a skilful miner. I am to serve the Pandavas. Tell me what I am to do for ye. From the trust he reposeth in me Vidura hath said unto me, 'Go thou unto the Pandavas and accomplish thou their good.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! ऒम्मॆ विदुरन ओर्व स्नेहित खनकनु पांडवरु ऒब्बरे इरुवाग हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 What shall I do for you?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नानॊब्ब अगॆयुवुदरल्लि कुशल खनक. विदुरनु पांडवरिगॆ ऒळ्ळॆयदन्नु माडलोसुग नन्नन्नु कळुहिसिद्दानॆ. निमगॆ नानु एनु माडलि?
+
+पांडवरिगॆ श्रेयस्सुंटागुवंतॆ माडु, अवरिगॆ विश्वासवन्नु नीडु ऎंदु विदुरनु ननगॆ गुट्टिनल्लि हेळिदनु. निमगॆ नानु एनु माडलि?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +131,11 @@ What shall I do for you?
 Purochana will set fire to the door of thy house on the fourteenth night of this dark fortnight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई कृष्णपक्षद चतुर्दशिय रात्रि पुरोचननु निम्म ई भवनद द्वारदल्लि बॆंकियन्नु हच्चुववनिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णपक्षे चतुर्दश्यां रात्रावस्यां पुरोचनः।  
@@ -139,6 +161,11 @@ Purochana will set fire to the door of thy house on the fourteenth night of this
 To burn to death those tigers among men, the Pandavas, with their mother, is the design of that wicked wretch, the son of Dhritarashtra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! धार्तराष्ट्रनु पुरुषर्षभ पांडवरन्नु अवर मातॆय सहित सुट्टुहाकलु निर्धरिसिद्दानॆ ऎंदु केळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मात्रा सह प्रदग्धव्याः पाण्डवाः पुरुषर्षभाः।  
@@ -162,6 +189,11 @@ To burn to death those tigers among men, the Pandavas, with their mother, is the
 <details><summary>Ganguli</summary>
 
 O son of Pandu, Vidura also told thee something in the Mlechchha tongue to which thou also didst reply in same language. I state these particulars as my credentials.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! विदुरनु निन्नल्लि म्लेच्छ भाषॆयल्लि एनन्नो हेळिद्दनु. मत्तु नीनु अदक्कॆ हागॆये आगलि ऎंदु हेळिद्दॆ. ई विषयवे निनगॆ नन्नल्लि विश्वासवन्नु तरबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -196,6 +228,11 @@ O son of Pandu, Vidura also told thee something in the Mlechchha tongue to which
 Hearing these words, Yudhishthira, the truthful son of Kunti replied, 'O amiable one, I now know thee as a dear and trusted friend of Vidura, true and ever devoted to him. There is nothing that the learned Vidura doth not know.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवनिगॆ सत्यधृति कुंतिपुत्र युधिष्ठिरनु हेळिदनु: “सौम्य! निन्नन्नु नानु विदुरन सुहृदनॆंदू, शुचियादवनॆंदू, दृढभक्तियुळ्ळवनॆंदू, प्रियकरनॆंदू गुरुतिसुत्तेनॆ. कवियिंद यावुदे रीतिय अभिज्ञानवन्नु बळसुव अवश्यकतॆयिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवाच तं सत्यधृतिः कुन्तीपुत्रो युधिष्ठिरः।  
@@ -226,6 +263,11 @@ Hearing these words, Yudhishthira, the truthful son of Kunti replied, 'O amiable
 <details><summary>Ganguli</summary>
 
 As his, so ours art thou. Make no difference between him and us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हेगॆ नम्मवनो नीनू कूड नम्मवने; निन्नन्नु नम्मल्लिये ऒब्बनॆंदु परिगणिसुत्तेवॆ. नावु हेगॆ अवनिगॆ सेरिद्देवो हागॆ निनगू सेरिद्देवॆ. आ कवियु नम्मन्नु पालिसुवंतॆ पालिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -263,6 +305,11 @@ As his, so ours art thou. Make no difference between him and us.
 We are as much thine as his. O, protect us as the learned Vidura ever protecteth us. I know that this house, so inflammable, hath been contrived for me by Purochana at the command of Dhritarashtra's son. That wicked wretch commanding wealth and allies pursueth us without intermission.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धार्तराष्ट्रन शासनदंतॆ पुरोचननु ननगागि ई अग्निजालद मनॆयन्नु निर्मिसिद्दानॆ ऎन्नुवुदु विहितवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं शरणमाग्नेयं मदर्थमिति मे मतिः।  
@@ -291,6 +338,11 @@ We are as much thine as his. O, protect us as the learned Vidura ever protecteth
 <details><summary>Ganguli</summary>
 
 O, save us with a little exertion from the impending conflagration.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ पापियल्लि कोशवू इदॆ सहायकरू इद्दारॆ. आ दुर्मति दुष्टात्मनु यावागलू नम्मन्नु बाधिसलु निरतनागिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -322,6 +374,11 @@ O, save us with a little exertion from the impending conflagration.
 <details><summary>Ganguli</summary>
 
 If we are burnt to death here, Duryodhana's most cherished desire will be satisfied. Here is that wretch's well-furnished arsenal. This large mansion hath been built abutting the high ramparts of the arsenal without any outlet.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नॆल्ल प्रयत्नगळिंद बॆंकियिंद तप्पिसिकॊळ्ळलु सहाय माडु. नावु सुट्टुहोदरॆ सुयोधननु बयसिदंतॆये आगुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -357,6 +414,13 @@ If we are burnt to death here, Duryodhana's most cherished desire will be satisf
 But this unholy contrivance of Duryodhana was known to Vidura from the first, and he it was who enlightened us beforehand.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदो अल्लिरुवुदु आ दुरात्मन समृद्ध आयुधागार. ई विशाल अरमनॆयन्नु अदर गोडॆगॆ हॊंदिकॊंडे कट्टिसिद्दारॆ.
+
+ई अशुभ कर्मदकुरितु विदुरनिगॆ मॊदले तिळिदित्तु. आदुदरिंदले अवनु नमगॆ ऎच्चरिकॆयन्नु नीडिद्द.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समृद्धमायुधागारमिदं तस्य दुरात्मनः ।  
@@ -389,6 +453,11 @@ But this unholy contrivance of Duryodhana was known to Vidura from the first, an
 The danger of which Kshattri had foreknowledge is now at our door. Save us from it without Purochana's knowledge thereof.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदले क्षत्तनु वीक्षिसिद्द आपत्तु नमगॆ ईग बंदागिदॆ. पुरोचननिगॆ तिळियद रीतियल्लि नावु इदरिंद तप्पिसिकॊळ्ळलु सहाय माडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सेयमापदनुप्राप्ता क्षत्ता यां दृष्टवान् पुरा।  
@@ -408,6 +477,11 @@ The danger of which Kshattri had foreknowledge is now at our door. Save us from 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये आगलॆंदु हेळि खनकनु तन्न कॆलसदल्लि निरतनादनु. अवनु ऒंदु दॊड्ड गुंडियन्नु तॆगॆदु अदरल्लि विशाल बिलवन्नु अगॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -442,6 +516,11 @@ The danger of which Kshattri had foreknowledge is now at our door. Save us from 
 <details><summary>Ganguli</summary>
 
 On hearing these words, the miner said, 'So be it,' and carefully beginning his work of excavation, made a large subterranean passage. And the mouth of that passage was in the centre of that house, and it was on a level with the floor and closed up with planks.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अवनु अदन्नु मनॆय मध्यदल्लि अति दॊड्ड बायियिल्लदे निर्मिसिदनु. अदर बायन्नु भूमिगॆ समान हलगॆगळिंद मुच्चिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -483,6 +562,15 @@ On hearing these words, the miner said, 'So be it,' and carefully beginning his 
 The mouth was so covered from fear of Purochana, that wicked wretch who kept a constant watch at the door of the house. The Pandavas used to sleep within their chambers with arms ready for use, while, during the day, they went a-hunting from forest to forest. Thus, O king, they lived (in that mansion) very guardedly, deceiving Purochana by a show of trustfulness and contentment while in reality they were trustless and discontented. Nor did the citizens of Varanavata know anything about these plans of the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सदा अवर गृहद्वारदल्लिये वासिसुत्तिद्द अशुभ पुरोचनन भयदिंद अवरु अदर बायन्नु चॆन्नागि मुच्चिदरु.
+
+नृप! पांडवेयरॆल्लरू आयुधगळ जॊतॆ आ बिलदल्लिये मलगुत्तिद्दरु. हगलिनल्लि अवरु बेटॆगॆंदु वनदिंद वनक्कॆ संचरिसुत्तिद्दरु.
+
+अवरु अल्लि विश्वासविल्लदवरादरू विश्वासविद्दवरंतॆ, असंतुष्टरागिद्दरू संतुष्टरादवरंतॆ पुरोचननन्नु वंचिसि परमदुःखितरागि वासिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरोचनभयादेव व्यदधात् संवृतं मुखम्।  
@@ -519,6 +607,11 @@ The mouth was so covered from fear of Purochana, that wicked wretch who kept a c
 In fact, none else knew of them except Vidura's friend, that good miner.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरन अमात्य खनकसत्तमनन्नु बिट्टु नगरवासिगळल्लि बेरॆ यारू अवरन्नु अर्थमाडिकॊळ्ळलिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैनानन्वबुध्यन्त नरा नगरवासिनः।  
@@ -528,6 +621,11 @@ In fact, none else knew of them except Vidura's friend, that good miner.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 विदुरके मन्त्री और खोदाईके काममें श्रेष्ठ उस खनकको छोड़कर नगरके निवासी भी पाण्डवोंके विषयमें कुछ नहीं जान पाते थे॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि जतुगृहदाह पर्वदल्लि जतुगृहवास ऎन्नुव नूरामूवत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

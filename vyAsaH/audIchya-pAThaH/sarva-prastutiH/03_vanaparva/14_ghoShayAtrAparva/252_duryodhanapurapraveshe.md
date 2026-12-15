@@ -14,6 +14,11 @@ title_full = "252 दानवोंका दुर्योधनको सम
 
 दानवोंका दुर्योधनको समझाना और कर्णके अनुरोध करनेपर दुर्योधनका अनशन त्याग करके हस्तिनापुरको प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवरन्नु कॊल्ललु नावु सहाय माडुत्तेवॆ, दुःखिसबेड, नीने ई भूमियन्नु आळुत्तीयॆ, नीनु सत्तरॆ नम्म पक्षवु दुर्बलवागुत्तदॆ ऎंदॆल्ल हेळि दैत्य-दानवरु दुर्योधननिगॆ आश्वासनॆ नीडुवुदु; हुरिदुंबिसुवुदु; अवनन्नु पुनः हिंदिरुगिसुवुदु (1-28). दुर्योधननु पांडवरन्नु जयिसुत्तेनॆंदु दृढनादुदु (29-31). कर्णनु अर्जुननन्नु वधिसुव क्रूर निश्चयवन्नु माडिदुदु (32-39). दुर्योधननु प्रयाणवन्नु मुंदुवरॆसिदुदु (40-47).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "252 दानवोंका दुर्योधनको सम
 <details><summary>Ganguli</summary>
 
 "The Danavas said, 'O Suyodhana, O great king? O perpetuator of the race of Bharata, thou art ever surrounded by heroes and illustrious men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दानवरु हेळिदरु: “भो! सुयोधन! राजेंद्र! भरतर कुलोद्वह! नीनु नित्यवू शूररिंद मत्तु महात्मरिंद सुत्तुवरॆदिद्दीयॆ.
+
+प्रायोपवेश माडुवंथह ई साहसवन्नु नीनु एकॆ कैगॊंडिरुवॆ? आत्मत्यागियु नरकक्कॆ होगुत्तानॆ मत्तु अयशस्करवाद मातुगळिगॊळगागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +80,11 @@ _दानव बोले—_ भरतवंशका भार वहन क�
 Why hast thou, then, undertaken to do such a rash act as the vow of starvation? The suicide ever sinketh into hell and becometh the subject of calumnious speech. Nor do intelligent persons like thee ever set their hands to acts that are sinful and opposed to their best interests and striking at the very root of their purposes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बुद्धिवंतरु विरुद्धवागिरुव कार्यदल्लि, मूलवन्ने नाशमाडुव कार्यदल्लि कैहाकलु बयसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि कार्यविरुद्धेषु बहुपापेषु कर्मसु।  
@@ -92,6 +109,11 @@ Why hast thou, then, undertaken to do such a rash act as the vow of starvation? 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! धर्म, अर्थ मत्तु सुखवन्नु नाशपडिसुव, यशस्सन्नु अपहरिसुव, धैर्यवन्नु कॊल्लुव मत्तु शत्रुगळ हर्षवन्नु वृद्धिसुव ई निश्चयवन्नु हिंदॆ तॆगॆदुको!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -123,6 +145,11 @@ Why hast thou, then, undertaken to do such a rash act as the vow of starvation? 
 Restrain this resolve of thine, therefore, O king, which is destructive of morality, profit, and happiness, of fame, prowess, and energy, and which enhanceth the joy of foes O exalted king, know the truth, the celestial origin of thy soul, and the maker of thy body, and then summon thou patience to thy aid. In days of old.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! नृप! निन्न दिव्य आत्म मत्तु शरीरगळ निर्माणद कुरितु केळिद नंतर नीनु धैर्यवन्नु तळॆयुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रूयतां तु प्रभो तत्त्वं दिव्यतां चात्मनो नृप।  
@@ -146,6 +173,11 @@ Restrain this resolve of thine, therefore, O king, which is destructive of moral
 <details><summary>Ganguli</summary>
 
 O king, we have obtained thee, by ascetic austerities from Maheswara. The upper part of thy body is wholly made of an assemblage of Vajras, and is, therefore, invulnerable to weapons of every description, O sinless one. The lower part of thy body, capable of captivating the female heart by its comeliness was made of flowers by the goddess herself--the wife of Mahadeva. Thy body is thus, O best of kings, the creation of Maheswara himself and his goddess.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नम्मॆल्लर तपस्सिन मूलक देव महेश्वरनिंद निन्नन्नु पडॆदिद्दॆवु. निन्न देहद मेलिन भागवु ऎल्लवू वज्रदिंद निर्मितवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -173,6 +205,11 @@ O king, we have obtained thee, by ascetic austerities from Maheswara. The upper 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! निन्न ई अर्ध देहवु अस्त्रगळिंद मत्तु शस्त्रगळिंद अभेद्यवागिदॆ. सुंदरवागिरुव स्त्रीमनोहरवाद देहद कॆळगिन भागवन्नु देवियु पुष्पगळिंद माडिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्रैरभेद्यः शस्त्रैश्चाप्यधः कायश्च तेऽनघ।  
@@ -196,6 +233,11 @@ O king, we have obtained thee, by ascetic austerities from Maheswara. The upper 
 <details><summary>Ganguli</summary>
 
 Therefore, O tiger among kings, thou art of celestial origin, not human.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृपोत्तम! राजशार्दूल! ई रीतियागि ईश्वर मत्तु देवियिंद माडल्पट्ट निन्न देहवु दिव्यवादुदु. मानुषवादुदल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -225,6 +267,11 @@ Other brave Kshatriyas of mighty energy headed by Bhagadatta, and all acquainted
 Thou hast no cause for fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगदत्तने मॊदलाद महावीर क्षत्रियरु दिव्यास्त्र विदुषरू शूररू आद निन्न शत्रुगळन्नु कळॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियाश्च महावीर्या भगदत्तपुरोगमाः ।  
@@ -248,6 +295,11 @@ Thou hast no cause for fear.
 <details><summary>Ganguli</summary>
 
 For aiding thee, many heroic Danavas have been born on the earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद निन्न ई विषाद मत्तु भयवु अर्थवागुत्तिल्लवल्ल! निन्न सहायक्कागिये वीर दानवरु भुवियल्लि अवतरिसिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -281,6 +333,11 @@ For aiding thee, many heroic Danavas have been born on the earth.
 Other Asuras will also possess Bhishma and Drona and Kama and others. Possessed by those Asuras, these heroes will cast away their kindness and fight with thy foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इतर असुररू कूड भीष्म, द्रोण मत्तु कृपरन्नु प्रवेशिसुवरु. इवरिंद आविष्टराद अवरु करुणॆयन्नु तॊरॆदु निन्न वैरिगळॊडनॆ होराडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मद्रोणकृपादींश्च प्रवेक्ष्यन्त्यपरेऽसुराः ।  
@@ -311,6 +368,11 @@ Other Asuras will also possess Bhishma and Drona and Kama and others. Possessed 
 <details><summary>Ganguli</summary>
 
 Indeed, when the Danavas will enter their heart and possess them completely, flinging all affections to a distance, becoming hard-hearted, these warriors will strike every body opposed to them in battle without sparing sons, brothers, fathers, friends, disciples, relatives, even children and old men. Blinded by ignorance and wrath, and impelled by that destiny which hath been ordained by the Creator, these tigers among men, with hearts steeped in sin, will, O thou foremost of the Kurus, depopulate the earth by hurling and shooting all kinds of weapons, with great manliness and strength and always addressing one another boastfully with words such as these, 'Thou shall not escape from me today with life.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुसत्तम! दानवरिंद आविष्टरागि इवरु अंतरात्मवन्नु अतिक्रमिसि युद्धदल्लि यारन्नू बिडदे - मक्कळु, सहोदररु, तंदॆ, बांधवरु, शिष्यरु, कुलदवरु, बालकरु, वृद्धरु - ऎल्लरन्नू संहरिसि मोक्षवन्नु नीडुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -348,6 +410,11 @@ Indeed, when the Danavas will enter their heart and possess them completely, fli
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कलुषित मनस्सिनवरागि, अविज्ञानदिंद विमूढरागि, विधिनिर्मिसिद दैवदंतॆ ई पुरुषशार्दूलरु नन्निंद नीनु जीवविद्दु होगुवुदिल्ल ऎंदु अन्योन्यरिगॆ कूगि हेळुत्ता स्नेहवन्नु दूर बिसाडि बंधुगळ मेलॆ प्रहार माडुत्तारॆ. कुरुश्रेष्ठ! ऎल्ल शस्त्रास्त्रगळन्नु प्रयोगिसि पौरुषदिंद अन्योन्यरन्नु हॊगळुत्ता जनरन्नु कडिमॆमाडुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -413,6 +480,11 @@ Indeed, when the Danavas will enter their heart and possess them completely, fli
 And these illustrious sons of Pandu also, five in number, will fight with these.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महात्म पांडवरू कूड शक्तियन्नुपयोगिसि विरुद्धवागि होराडुत्तारॆ मत्तु दैवदिंदॊडगूडि आ महाबलरु इवर वधॆयन्नु माडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽपि पञ्च महात्मानः प्रतियोत्स्यन्ति पाण्डवाः ॥ १६ ॥  
@@ -444,6 +516,11 @@ And these illustrious sons of Pandu also, five in number, will fight with these.
 <details><summary>Ganguli</summary>
 
 And, endued with mighty strength and favoured by Fate, they will compass the destruction of these. And, O king, many Daityas and Rakshasas also that have been born in the Kshatriya order, will fight with great prowess in the battle with thy foes, using maces and clubs and lances and various weapons of a superior kind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! दैत्य-राक्षस गणगळु क्षत्रिय योनिगळल्लि हुट्टि निन्न शत्रुगळॊंदिगॆ युद्धदल्लि विक्रमदिंद गदॆ, मुसल, खड्ग, शस्त्र, मत्तु इन्नू मेल्तरद आयुधगळिंद होराडुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -481,6 +558,11 @@ And, endued with mighty strength and favoured by Fate, they will compass the des
 And, O hero, with respect to the fear that is in thy heart rising from Arjuna, we have already settled the means for slaying Arjuna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर अर्जुननिंद निन्न ऒळगॆ हुट्टिरुव भयवेनिदॆयो अल्लि अर्जुन वधॆगॆ कूड नावु ऒंदु उपायवन्नु माडिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च तेऽन्तर्गतं वीर भयमर्जुनसम्भवम्।  
@@ -504,6 +586,11 @@ And, O hero, with respect to the fear that is in thy heart rising from Arjuna, w
 <details><summary>Ganguli</summary>
 
 The soul of the slain Naraka hath assumed the form of Karna. Recollecting his former hostility he will encounter both Kesava and Arjuna. And that mighty warrior and foremost of smiters, proud of his prowess will vanquish Arjuna in battle as also all thy enemies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हतनाद नरकन आत्मवु कर्णन देहदल्लि नॆलॆसिदॆ. आ वीरनु वैरवन्नु नॆनपिसिकॊंडु केशवार्जुनरॊडनॆ होराडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -531,6 +618,11 @@ The soul of the slain Naraka hath assumed the form of Karna. Recollecting his fo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रहरिगळल्लि श्रेष्ठनाद विक्रमि वीर महारथि कर्णनु पार्थनन्नु मत्तु ऎल्ल शत्रुगळन्नू गॆल्लुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -563,6 +655,11 @@ The soul of the slain Naraka hath assumed the form of Karna. Recollecting his fo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इवॆल्लवन्नू तिळिदिरुव वज्रि इंद्रनु सव्यसाचिय रक्षणॆगागि कर्णन कवच कुंडलगळन्नु अपहरिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञात्वैतच्छद्मना वज्री रक्षार्थं सव्यसाचिनः।  
@@ -590,6 +687,11 @@ The soul of the slain Naraka hath assumed the form of Karna. Recollecting his fo
 The wielder of the thunder-bolt, knowing all this, and desirous of saving Arjuna, will in disguise take away from Karna his ear-rings and coat of mail. We also have for that reason appointed hundreds upon hundreds and thousands upon thousands of Daityas and Rakshasas, viz., those that are known by the name of Samsaptakas. These celebrated warriors will slay the heroic Arjuna. Therefore, grieve not, O king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद अल्लियू कूड नावु नूरारु सहस्रारु दैत्य-राक्षसरन्नु संशप्तकरॆंदु नियुक्तगॊळिसिद्देवॆ. आ प्रख्यातरु वीर अर्जुननन्नु कॊल्लुवरु. शोकिसबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादस्माभिरप्यत्र दैत्याः शतसहस्रशः ।  
@@ -611,6 +713,11 @@ The wielder of the thunder-bolt, knowing all this, and desirous of saving Arjuna
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद दुःखिसबेड. नृप! नीने ई भूमियन्नु आळुत्तीयॆ. विषादिसबेड. ई रीतिय नडतॆयु निनगॆ सरियल्ल. कौरव! नीनु सत्तरॆ नम्म पक्षवु दुर्बलवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -635,6 +742,11 @@ The wielder of the thunder-bolt, knowing all this, and desirous of saving Arjuna
 <details><summary>Ganguli</summary>
 
 Thou wilt rule the whole earth, O monarch, without a rival. Do not yield to despondency. Conduct such as this does not suit thee. O thou of the Kuru race, if thou diest, our party becometh weak. Go thou, O hero, and let not thy mind be directed to any other course of action. Thou art ever our refuge as, indeed, the Pandavas are the refuge of the gods.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वीर! होगु. निन्न बुद्धियु ऎंदू अन्य कार्यगळत्त होगदिरलि. पांडवरु देवतॆगळिगॆ हेगो हागॆ नीनु नित्यवू नम्म गति.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -674,6 +786,13 @@ Thou wilt rule the whole earth, O monarch, without a rival. Do not yield to desp
 Vaisampayana continued, "Having addressed him thus, those Daityas embraced that elephant among kings, and those bulls among the Danavas cheered that irrepressible one like a son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई रीति हेळि दानवर्षभ दैत्यरु आ दुर्धर्ष राजकुंजरनन्नु आलंगिसि समाधानगॊळिसिदरु.
+
+भारत! प्रीतिय मातुगळन्नाडि अवन बुद्धियन्नु स्थिरगॊळिसि “होगु! जयवन्नु पडॆ!” ऎंदु हेळि होगलु अनुज्ञॆयन्नित्तरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा परिष्वज्य दैत्यास्तं राजकुञ्जरम्।  
@@ -701,6 +820,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ महाबाहुवन्नु अवरु बीळ्कॊट्टाग आ देविये पुनः अवनन्नु ऎल्लि प्रायोपविष्टनागि कुळितिद्दनो अल्लिगॆ तंदु बिट्टळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैर्विसृष्टं महाबाहुं कृत्या सैवानयत् पुनः।  
@@ -727,6 +851,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ वीरनन्नु हिंदिरुगिट्टु, अवनन्नु गौरविसि, राजनिंद अप्पणॆयन्नु पडॆदु अवळु अल्लिये अंतर्धानळादळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिनिक्षिप्य तं वीरं कृत्या समभिपूज्य च।  
@@ -752,6 +881,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 And, O Bharata, pacifying his mind by soft speech, they permitted him to depart, saying, 'Go and attain victory!' And when they had given leave to the mighty-armed one, that very goddess carried him back to the spot where he had sat down, intent upon putting an end to his life. And having set that hero down and paid him homage, the goddess vanished, taking the king's permission. O Bharata, when she had gone, king Duryodhana considered all (that had happened) as a dream. He then thought within himself, 'I shall defeat the Pandavas in battle.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अवळु हॊरटु होद नंतर राजा दुर्योधननु इवॆल्लवू स्वप्नवॆंदु योचिसिदनु. नानु रणदल्लि पांडवरन्नु जयिसुत्तेनॆ ऎंदु अवनु योचिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -787,6 +921,11 @@ And, O Bharata, pacifying his mind by soft speech, they permitted him to depart,
 And Suyodhana thought that Karna and the Samsaptaka army were both able (to destroy) and intent upon destroying that slayer of foes, Partha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्ण मत्तु संशप्तकरु अमित्रघ्न पार्थन वधॆगॆ समर्थरु मत्तु सरियादवरु ऎंदु सुयोधननु अलोचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णं संशप्तकांश्चैव पार्थस्यामित्रघातिनः ॥ ३२ ॥  
@@ -818,6 +957,11 @@ And Suyodhana thought that Karna and the Samsaptaka army were both able (to dest
 Thus, O bull of the Bharata race, the hope was strengthened of the wicked minded son of Dhritarashtra, of conquering the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! ई आशयदिंद दुर्मति धार्तराष्ट्रनु  पांडवरन्नु जयिसुत्तेवॆ ऎंदु दृढनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमाशा दृढा तस्य धार्तराष्ट्रस्य दुर्मतेः ॥ ३३ ॥  
@@ -847,6 +991,11 @@ Thus, O bull of the Bharata race, the hope was strengthened of the wicked minded
 <details><summary>Ganguli</summary>
 
 And Karna also, his soul and faculties possessed by the inmost soul of Naraka, had at that time cruelly determined to slay Arjuna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदे समयदल्लि चित्त मत्तु आत्मगळल्लि नरकन अंतरात्मनिंद आविष्टनाद कर्णनू कूड अर्जुननन्नु वधिसुव क्रूर निश्चयवन्नु माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -885,6 +1034,11 @@ And Karna also, his soul and faculties possessed by the inmost soul of Naraka, h
 And those heroes--the Samsaptakas also--having their sense possessed by the Rakshasas, and influenced by the qualities of emotion and darkness, were desirous of slaying Phalguna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राक्षसर चेतनदिंद आविष्टराद, रजस्सु तमगळिंद आक्रांतराद वीर संशप्तकरू कूड फल्गुनन वधॆयन्नु बयसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संशप्तकाश्च ते वीरा राक्षसाविष्टचेतसः ॥ ३५ ॥  
@@ -914,6 +1068,11 @@ And those heroes--the Samsaptakas also--having their sense possessed by the Raks
 <details><summary>Ganguli</summary>
 
 And, O king, others with Bhishma, Drona, and Kripa at their head, having their faculties influenced by the Danavas, were not so affectionate towards the sons of Pandu as they had been.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! भीष्म, द्रोण, कृपरू कूड दानवाक्रंत चेतसरागि पांडुपुत्रर मेलॆ मॊदलिनष्टु स्नेहभाववन्नु तोरिसलिल्ल. आदरॆ राजा सुयोधननु इदन्नु यारिगू हेळलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -983,6 +1142,11 @@ But king Suyodhana did not tell any one of this.
 "When the night passed away, Karna, that offspring of the Sun, with joined hands, smilingly addressed these wise words to king Duryodhana, 'No dead man conquereth his foes: it is when he is alive that he can see his good.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रात्रियु कळॆयलु वैकर्तन कर्णनु कैमुगिदु नसुनगुत्ता पार्थिव दुर्योधननिगॆ ई युक्त मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनं निशान्ते च कर्णो वैकर्तनोऽब्रवीत्।  
@@ -1008,6 +1172,11 @@ But king Suyodhana did not tell any one of this.
 Where is the good of the dead person; and, O Kauraveya, where is his victory? Therefore, this is no time for grief, or fear or death.' And having, with his arms embraced that mighty-armed one, he further said, 'Rise up, O king! Why dost thou lie down? Why dost thou grieve, O slayer of foes?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“मृतनादवनु शत्रुगळन्नु जयिसलार. जीवितविरुववनु मात्र सरियागि नोडबल्ल. कौरव्य! मृतनिगॆ ऎल्लिय ऒळ्ळॆयदु? ऎल्लिय जय? आदुदरिंद इदु विषादक्कागली, भयक्कागली मरणक्कागली समयवल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मृतो जयते शत्रूञ्जीवन् भद्राणि पश्यति।  
@@ -1027,6 +1196,11 @@ Where is the good of the dead person; and, O Kauraveya, where is his victory? Th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महाबाहुवन्नु बाहुगळिंद बिगिदप्पि पुनः हेळिदनु: “राजन्! एळु! शत्रुहन्! एकॆ कॆळगॆ कुळितिद्दीयॆ? एकॆ शोकिसुत्तिरुवॆ? निन्न वीर्यदिंद शत्रुगळन्नु सुट्टु एकॆ मृत्युवन्नु बयसुत्तीयॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1078,6 +1252,11 @@ Having afflicted thy enemies by thy prowess, why dost thou wish for death?
 Or (perhaps) fear hath possessed thee at the sight of Arjuna's prowess. I truly promise unto thee that I will slay Arjuna in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा अर्जुनन पराक्रमवन्नु नोडि नीनु भयपडुत्तिद्दरॆ, सत्यवन्नु तिळिसुत्तिद्देनॆ - रणदल्लि अर्जुननन्नु संहरिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा ते भयं जातं दृष्ट्वार्जुनपराक्रमम्।  
@@ -1103,6 +1282,11 @@ Or (perhaps) fear hath possessed thee at the sight of Arjuna's prowess. I truly 
 O lord of men, I swear by my weapon that when the three and ten years shall have passed away, I will bring the sons of Pritha under thy subjection.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! नन्न आयुधगळ मेलॆ आणॆयिट्टु हेळुत्तिद्देनॆ - हदिमूरु वर्षगळु कळॆद नंतर नानु पार्थरन्नु निन्न वशदल्लि तरुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गते त्रयोदशे वर्षे सत्येनायुधमालभे।  
@@ -1126,6 +1310,11 @@ O lord of men, I swear by my weapon that when the three and ten years shall have
 <details><summary>Ganguli</summary>
 
 Thus addressed by Karna, and remembering the words of the Daityas and supplications made by them (his brothers), Suyodhana rose up. And having heard those words of the Daityas that tiger among men, with a firm resolve in his heart arrayed his army, abounding in horses and elephants and cars and infantry.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हीगॆ हेळलु दैत्यर वचनगळन्नु नॆनपिसिकॊंडु, मत्तु अन्यर आश्वासनॆयन्नु केळि सुयोधननु मेलॆद्दनु. दैत्यर आ मातुगळन्नु केळि हृदय मत्तु बुद्धिगळन्नु गट्टि माडिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1160,6 +1349,11 @@ Thus addressed by Karna, and remembering the words of the Daityas and supplicati
 And, O monarch, immensely swarming with white umbrellas, and pennons, and white Chamaras, and cars, and elephants, and foot-soldiers, that mighty army, as it moved like the waters of the Ganga, looked graceful like the firmament, at a season when the clouds have dispersed and the signs of autumn have been but partially developed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ मनुजशार्दूलनु रथ, आनॆ, कुदुरॆ मत्तु पदातिजन संकुलवागिद्द सेनॆयन्नु कूडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैत्यानां तद् वचः श्रुत्वा हृदि कृत्वा स्थिरां मतिम्।  
@@ -1182,6 +1376,11 @@ And, O monarch, immensely swarming with white umbrellas, and pennons, and white 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! गंगॆयंतॆ हरिद आ महासेनॆयु श्वेत छत्र, बिळिय पताकॆ, चामरगळिंद कूडि, रथ, आनॆ, पदातिसंकुलगळिंद कूडि अदु घन कप्पु मोडगळु चदुरिद आकाशदल्लि शरदृतुविन मॊदल चिह्नॆगळंतॆ तोरितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1219,6 +1418,11 @@ And, O monarch, immensely swarming with white umbrellas, and pennons, and white 
 <details><summary>Ganguli</summary>
 
 And, O foremost of kings, eulogised like a monarch by the best of the Brahmanas blessing with victory, that lord of men Suyodhana, Dhritarashtra's son, receiving honours paid with innumerable joined palms, and flaming in exceeding splendour, went in the front, accompanied by Karna, and that gambler, the son of Suvala.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विजयद आशीर्वादगळिंद स्तुतिसुत्तिरुव ब्राह्मणरिंद कूडि अधिराजनंतॆ सालागि निंतिरुववर वंदनॆगळन्नु स्वीकरिसुत्ता जनाधिप धार्तराष्ट्र सुयोधननु परम विजृंभणॆयिंद बॆळगुत्ता, कर्ण मत्तु जूजुगार सौबलनॊंदिगॆ मुंदॆनिंतु हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1266,6 +1470,11 @@ And, O foremost of kings, eulogised like a monarch by the best of the Brahmanas 
 And all his brothers with Dussasana at their head, and Bhurisrava, and Somadatta, and the mighty king Vahlika, followed that lion among kings on his way, with cars of various forms, and horses, and the best of elephants. And, O prime among monarchs, in a short time, those perpetuators of the Kuru race entered their own city."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुःशासननन्नु मुंदिट्टुकॊंडु अवन ऎल्ल सहोदररू, भूरिश्रव, सोमदत्त, महाराज बाह्लीकरु नाना आकारद रथ, कुदुरॆ मत्तु श्रेष्ठ गजगळॊंदिगॆ आ नृपसिंहनन्नु हिंबालिसि होदरु. राजन्! अल्पकालदल्लिये अवरु तम्म पुरवन्नु प्रवेशिसिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णेन सार्धं राजेन्द्र सौबलेन च देविना।  
@@ -1279,6 +1488,11 @@ And all his brothers with Dussasana at their head, and Bhurisrava, and Somadatta
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजेन्द्र! कर्ण तथा द्यूतकुशल शकुनिके साथ दुःशासन आदि सब भाई, भूरिश्रवा, सोमदत्त तथा महाराज बाह्लीक—ये सभी कुरुकुलरत्न नाना प्रकारके रथों, गजराजों तथा घोड़ोंपर बैठकर राजसिंह दुर्योधनके पीछे-पीछे चल रहे थे। जनमेजय! थोड़े समयमें उन सबने अपनी राजधानी हस्तिनापुरमें प्रवेश किया॥५०—५२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि घोषयात्रा पर्वदल्लि दुर्योधनपुरप्रवेशदल्लि इन्नूरानल्वत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

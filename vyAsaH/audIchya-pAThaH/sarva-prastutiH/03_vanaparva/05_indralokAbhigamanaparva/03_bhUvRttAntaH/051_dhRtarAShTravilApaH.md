@@ -14,6 +14,11 @@ title_full = "051 संजयका धृतराष्ट्रके प्
 
 संजयका धृतराष्ट्रके प्रति श्रीकृष्णादिके द्वारा की हुई दुर्योधनादिके वधकी प्रतिज्ञाका वृत्तान्त सुनाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवरन्नु युद्धदल्लि सोलिसलु साध्यवागुवुदिल्लवॆंदु धृतराष्ट्रनु संजयनल्लि संताप पडुवुदु (1-10). संजयनु वृष्णि, अंधक, पांचालरु काम्यकदल्लि पांडवरन्नु नोडलु बंदाग माडिद प्रतिज्ञॆगळन्नु वरदि माडिदुदु (11-39). मुंदॆ युद्धवागुवुदरल्लि संशयविल्लवॆंदु धृतराष्ट्रनु हेळुवुदु (40-41).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "051 संजयका धृतराष्ट्रके प्
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "That bull among men--Dhritarashtra--the son of Amvika, having heard of this wonderful way of life--so above that of men--of the sons of Pandu, was filled with anxiety and grief. And overwhelmed with melancholy and sighing heavily and hot, that monarch, addressing his charioteer Sanjaya, said, 'O charioteer, a moment's peace I have not, either during the day or the night, thinking of the terrible misbehaviour of my sons arising out of their past gambling, and thinking also of the heroism, the patience, the high intelligence, the unbearable prowess, and the extraordinary love unto one another of the sons of Pandu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भरतर्षभ! सुदीर्घवागि बिसिश्वासवन्नु बिट्टु अंबिकासुत धृतराष्ट्रनु सूतनन्नु करॆयिसि संजयनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -117,6 +127,11 @@ _वैशम्पायनजी कहते हैं—_ पुरुषर
 Amongst the Pandavas, the illustrious Nakula and Sahadeva, of celestial origin and equal unto the chief himself of the celestials in splendour, are invincible in battle. They are firm in the wielding of weapons, capable of shooting at a long distance, resolute in battle, of remarkable lightness of hand, of wrath that is not easily quelled, possessed of great steadiness, and endued with activity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पांडुविन मक्कळु, देवराजसम द्युतियुळ्ळ महाभाग देवपुत्र नकुल सहदेवरु युद्धदल्लि दुर्मदरू, दृढायुधरू, बहुदूरदवरॆगॆ बाणबिडबल्लवरू, युद्धवन्नु गॆल्लुव निर्धारमाडिदवरू, बहुबेग कै बळसुववरू, क्रोधवु दृढवागिरुववरू, यावागलू अचलितरागियू, उल्लासवुळ्ळवरू आगिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवपुत्रौ महाभागौ देवराजसमद्युती ।  
@@ -170,6 +185,11 @@ Amongst the Pandavas, the illustrious Nakula and Sahadeva, of celestial origin a
 Possessed of the prowess of lions and unbearable as the Aswins themselves, when they will come to the field of battle with Bhima and Arjuna in front, I see, O Sanjaya, that my soldiers will all be slain without a remnant. Those mighty warriors of celestial origin, unrivalled in battle by anybody, filled with rage at the remembrance of that insult to Draupadi, will show no forgiveness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! अश्विनियरंतॆ दुःसहरू सिंहविक्रांतरू आद अवरिब्बरु भीमार्जुनरन्नु मुंदिट्टुकॊंडु रणदल्लि निंतरॆ ई सैन्यवु उळियुत्तदॆ ऎंदु ननगॆ तोरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमार्जुनौ पुरोधाय यदा तौ रणमूर्धनि।  
@@ -207,6 +227,13 @@ Possessed of the prowess of lions and unbearable as the Aswins themselves, when 
 The mighty warriors of the Vrishnis also, and the Panchalas of great energy, and the sons of Pritha themselves, led by Vasudeva of unbaffled prowess, will blast my legions. O charioteer, all the warriors on my side assembled together, are not competent to bear the impetus of the Vrishnis alone when commanded by Rama and Krishna. And amongst them will move that great warrior Bhima of terrible prowess, armed with his iron mace held on high and capable of slaying every hero. And high above the din will be heard the twang of the Gandiva loud as the thunder of heaven. The impetus of Bhima's mace and the loud twang of the Gandiva are incapable of being stood against by any of the kings on my side.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ इब्बरू युद्धदल्लि अप्रतिरथरु, देवपुत्ररु, महारथरु द्रौपदिगॆ नीडिद कष्टवन्नु नोडि सिट्टागि ऎंदू क्षमिसुवुदिल्ल.
+
+सत्यसंध वासुदेवनिंद युद्धदल्लि रक्षित महेष्वास वृष्णिगळु, महौजस पांचालरु मत्तु पार्थरु रणदल्लि नन्न मक्कळ सेनॆयन्नु भस्ममाडिबिडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपद्यास्तं परिक्लेशं न क्षंस्येते त्वमर्षिणौ।  
@@ -234,6 +261,11 @@ The mighty warriors of the Vrishnis also, and the Panchalas of great energy, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनंदन! ऒंदुवेळॆ युद्धवागुत्तदॆ ऎंदादरॆ बलराम-कृष्णर नायकत्वदल्लिद्द वृष्णिगळ वेगवन्नु पर्वतगळू कूड सहिसलु शक्यवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामकृष्णप्रणीतानां वृष्णीनां सूतनन्दन ।  
@@ -260,6 +292,13 @@ The mighty warriors of the Vrishnis also, and the Panchalas of great energy, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवर मध्यदल्लि महेष्वास भीमपराक्रमि भीमनु वीररन्नु घायगॊळिसुव लोहद मॊळॆगळन्नुळ्ळ गदॆयॊंदिगॆ ओडाडुत्तिरुत्तानॆ.
+
+हागॆये सिडिलिनंतॆ गर्जिसुव गांडीवद ठेंकारवन्नू भीमन गदॆय वेगवन्नू नराधिपरिगॆ सहिसलु साध्यवागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -293,6 +332,11 @@ The mighty warriors of the Vrishnis also, and the Panchalas of great energy, and
 It is then, O Sanjaya, that obedient as I have been to the voice of Duryodhana, I shall have to call back the rejected counsels of my friends--counsels that I should have attended to in time.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवुगळन्नु आग नानु नॆनपिनल्लिट्टुकॊंडिरबेकागित्तु. आदरॆ दुर्योधनन वशक्कॆ सिलुकि अदरंतॆ नडॆदुकॊळ्ळदे होदॆ. ईग अवुगळन्नु नॆनपिसिकॊळ्ळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं सुहृदां वाचो दुर्योधनवशानुगः।  
@@ -317,6 +361,11 @@ It is then, O Sanjaya, that obedient as I have been to the voice of Duryodhana, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! अदॊंदु महा तप्पन्नु नीनु उपेक्षिसि माडिदॆ. पुत्रन मेलिन व्यामोहदिंद नीनु अदन्नु निल्लिसलु समर्थनागिद्दरू तडॆयलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -346,6 +395,11 @@ _संजयने कहा—_ राजन्! आपके द्वार�
 <details><summary>Ganguli</summary>
 
 Sanjaya said, "This hath been thy great fault, O king, viz., that though capable, thou didst not, from affection prevent thy son from doing what he hath done. The slayer of Madhu, that hero of unfading glory, hearing that the Pandavas had been defeated at dice, soon went to the woods of Kamyaka and consoled them there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवरु द्यूतदल्लि सोतरु ऎंदु तिळिदकूडले अच्युत मधुसूदननु काम्यकवनदल्लि पार्थरन्नु भॆट्टियादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -379,6 +433,11 @@ Sanjaya said, "This hath been thy great fault, O king, viz., that though capable
 And Draupadi's sons also headed by Dhrishtadyumna, and Virata, and Dhrishtaketu, and those mighty warriors, the Kekayas, all went there. All that was said by these warriors at the sight of Pandu's son defeated at dice, was learnt by me through our spies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये धृष्टद्युम्नन नायकत्वदल्लि द्रुपदन मक्कळु, विराट धृष्टकेतु मत्तु महारथि केकयनू पांडवरन्नु भॆट्टियादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रुपदस्य तथा पुत्रा धृष्टद्युम्नपुरोगमाः।  
@@ -402,6 +461,11 @@ And Draupadi's sons also headed by Dhrishtadyumna, and Virata, and Dhrishtaketu,
 <details><summary>Ganguli</summary>
 
 I have also told thee all, O king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पराजितराद पार्थरन्नु कंडु अवरु अल्लि एनेनु मातनाडिदरु ऎन्नुवुदन्नु चाररिंद तिळिदु ऎल्लवन्नू नानु निनगॆ तिळिसिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -429,6 +493,11 @@ I have also told thee all, O king.
 When the slayer of Madhu met the Pandavas, they requested him to become the charioteer of Phalguna in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धद प्रसंगवु बंदरॆ अदरल्लि मधुसूदननु फल्गुनन सारथियागलि ऎंदु पांडवरु अल्लि सेरिद्दवरॊंदिगॆ निर्धरिसिदाग हरियु अदक्कॆ ऒप्पिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समागम्य वृतस्तत्र पाण्डवैर्मधुसूदनः ।  
@@ -448,6 +517,11 @@ When the slayer of Madhu met the Pandavas, they requested him to become the char
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णनू कूड कृष्णाजिनवन्नु उत्तरीयवागि हॊदॆयुव परिस्थितियल्लिद्द पार्थरन्नु नोडि कोपगॊंडु युधिष्ठिरनिगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +552,11 @@ When the slayer of Madhu met the Pandavas, they requested him to become the char
 <details><summary>Ganguli</summary>
 
 Hari himself, thus requested, answered them, saying, 'so be it.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“अन्य राजरिगॆ दुर्लभवाद समृद्धियन्नु इंद्रप्रस्थदल्लि राजसूययागद समयदल्लि पार्थरल्लि नानु नोडिद्दॆ. भरतर्षभ! अल्लि पांडवर शस्त्रतेजस्सिनिंद भयपट्ट ऎल्ल महीपालरू - वंगरु, अंगरु, पौंड्ररु, ओड्ररु, चोळरु, द्रविडरु, अंधकरु, सागरतीरदल्लि पट्टणगळल्लि वासिसुववरु, सिंहळीयरु, बर्बररु, काडिनल्लि वासिसुव म्लेच्छरु, सागरद कॊनॆयवरॆगॆ वासिसुव नूरारु पश्चिमदेशदवरु, पल्लवरु, दरदरु, किरातरु, यवनरु, शकरु, हारहूणरु, चीनरु, तुखाररु, सैंधवरु, जागुडरु, रमठरु, मुंडरु, राणियरु आळुव देशदवरु, तंगणरु मत्तु इतर बहळष्टु राजरु निन्न सेवकरागि यज्ञदल्लि पाल्गॊळ्ळलु बंदिद्दरु. आ महा समृद्धियु चपलवागि अष्टु बेगनॆ बेरॆयवर कैसेरितल्ल! अदन्नु कसिदुकॊंडवरन्नु जीवंतवागि बिडुवुदिल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -590,6 +669,11 @@ And even Krishna himself beholding the sons of Pritha dressed in deer skins, bec
 I shall, O chief of the Kurus, assisted by Rama and Bhima and Arjuna and the twins and Akrura and Gada and Shamva and Pradyumna and Ahuka and the heroic Dhrishtadyumna and the son of Sisupala, slay in battle in course of a day Duryodhana and Karna and Dussasana and Suvala's son and all others who may fight against us. And thou shalt, O Bharata, living at Hastinapura along with thy brothers, and snatching from Dhritarashtra's party the prosperity they are enjoying, rule this earth.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! भारत! राम, भीमार्जुनरु, यमळरु, अक्रूर, गद, सांब, प्रद्युम्न, आहुक, वीर धृष्टद्युम्न मत्तु शिशुपालन मगन जॊतॆगूडि इंदे रणदल्लि दुर्योधन, कर्ण, दुःशासन, सौबल मत्तु विरोधिसुव इतररन्नु कॊल्लुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामेण सह कौरव्य भीमार्जुनयमैस्तथा।  
@@ -624,6 +708,11 @@ I shall, O chief of the Kurus, assisted by Rama and Bhima and Arjuna and the twi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर हस्तिनापुरदल्लि सहोदररॊंदिगॆ नीनु वासिसि धृतराष्ट्रन संपत्तन्नु पडॆदु इडी भुवियन्ने आळबहुदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -660,6 +749,11 @@ I shall, O chief of the Kurus, assisted by Rama and Bhima and Arjuna and the twi
 Even these, O king, were Krishna's words unto Yudhishthira, who, on the conclusion of Krishna's speech, addressed him in that meeting of heroes and in the hearing of all those brave warriors headed by Dhrishtadyumna, saying, 'O Janardana, I accept these words of thine as truth. O thou of mighty arms, do thou, however, slay my enemies along with all their followers on the expiry of thirteen years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजनु वीरर आ समागमदल्लि धृष्टद्युम्ननू सेरि ऎल्लरू केळुत्तिरलु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिगृह्णामि ते वाचमिमां सत्यां जनार्दन ॥ ३२ ॥
@@ -690,6 +784,11 @@ _युधिष्ठिर बोले—_ जनार्दन! मैं �
 <details><summary>Ganguli</summary>
 
 O Kesava, promise this truly unto me. I promised in the presence of the king to live in the forest as I am now living.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“जनार्दन! निन्न मातन्नु सत्यवॆंदे स्वीकरिसुत्तेनॆ. महाबाहो! नन्न शत्रुगळन्नु अवर संबंधिकरॊंदिगॆ कॊल्लुत्तीयॆ. आदरॆ केशव! इदन्नु हदिमूरु वर्षगळ नंतर सत्यवागिसु. याकॆंदरॆ, राजर मध्यदल्लि नानु वनवासद प्रतिज्ञॆयन्नु माडिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -723,6 +822,11 @@ O Kesava, promise this truly unto me. I promised in the presence of the king to 
 <details><summary>Ganguli</summary>
 
 Consenting to these words of king Yudhishthira the just, his counsellors headed by Dhrishtadyumna soon pacified the incensed Kesava with sweet words and expressions suitable to the occasion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मराजन आ मातुगळन्नु केळिद धृष्टद्युम्नने मॊदलाद सभासदरु ऒप्पिगॆ मत्तु भरवसॆयन्नित्तु सिट्टागिद्द केशवनन्नु आ समयक्कॆ उचितवाद मृदुमातुगळिंद संतविसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -764,6 +868,11 @@ Consenting to these words of king Yudhishthira the just, his counsellors headed 
 And they also said unto Draupadi of pure deeds in the hearing of Vasudeva himself, these words, 'O lady, in consequence of thy anger, Duryodhana shall lay down his life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु वासुदेवनु केळिसिकॊळ्ळुवंतॆ बहळ कष्टदल्लिद्द द्रौपदिगॆ हेळिदरु: “वरवर्णिनी! देवी! निन्न क्रोधदिंदागि दुर्योधननु तन्न जीववन्नु कळॆदुकॊळ्ळुत्तानॆ. इदु सत्यवॆंदु तिळि. दुःखपडबेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाञ्चालीं प्राहुरक्लिष्टां वासुदेवस्य शृण्वतः।  
@@ -784,6 +893,11 @@ And they also said unto Draupadi of pure deeds in the hearing of Vasudeva himsel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न सिट्टन्नु नोडि निन्न मेलॆ हास्यमाडि नक्क अवरॆल्लर मांसवन्नू प्राणि पक्षिगळु तिंदु नगुत्तवॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -813,6 +927,11 @@ We promise it, O thou of the fairest complexion. Therefore, grieve no more.
 O Krishna, those that mocked thee, beholding thee won at dice, shall reap the fruit of their act. Beasts of prey and birds shall eat their flesh, and mock them thus. Jackals and vultures will drink their blood. And, O Krishna, thou shalt behold the bodies of those wretches that dragged thee by the hair prostrate on the earth, dragged and eaten by carnivorous animals.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न उत्तमांगगळन्नु हिडिदु सभॆगॆ ऎळॆदु तंदवर रुंडवन्नु ऎळॆदाडुत्ता हद्दु नरिगळु रक्तवन्नु कुडियुत्तवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पास्यन्ति रुधिंर तेषां गृध्रा गोमायवस्तथा।  
@@ -839,6 +958,11 @@ O Krishna, those that mocked thee, beholding thee won at dice, shall reap the fr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांचालि! क्रूर मृगगळु अवर हॆणगळन्नु नॆलदमेलॆ ऎळॆदाडि, ऎडॆबिडदॆ कबळिसुत्तिरुवुदन्नु नीनु नोडुत्तीयॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां द्रक्ष्यसि पाञ्चालि गात्राणि पृथिवीतले।  
@@ -864,6 +988,11 @@ O Krishna, those that mocked thee, beholding thee won at dice, shall reap the fr
 They also that gave thee pain and disregarded thee shall lie on the earth destitute of their heads, and the earth herself shall drink their blood.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्नन्नु काडिसिद मत्तु अदन्नु निर्लक्षिसि नोडुत्तिद्दवर शिरगळु कत्तरिसि बिद्दु भूमियु अवर रक्तवन्नु कुडियुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिक्लिष्टासि यैस्तत्र यैश्चासि समुपेक्षिता।  
@@ -887,6 +1016,11 @@ They also that gave thee pain and disregarded thee shall lie on the earth destit
 <details><summary>Ganguli</summary>
 
 These and other speeches of various kinds were uttered there, O king, by those bulls of the Bharata race. All of them are endued with energy and bravery, and marked with the marks of battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति अल्लि सेरिद्द ऎल्ल उत्तमगुणगळ तेजस्वि शूर पुरुषर्षभरु बहुविधदल्लि मातनाडिकॊळ्ळुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -925,6 +1059,11 @@ These and other speeches of various kinds were uttered there, O king, by those b
 On the expiration of the thirteenth year, those mighty warriors, chosen by Yudhishthira and headed by Vasudeva, will come (to the field of battle).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हदिमूरु वर्षगळु तुंबिद नंतर धर्मराजनु आरिसिद ई महारथिगळु वासुदेवन नायकत्वदल्लि नम्ममेलॆ आक्रमण माडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते धर्मराजेन वृता वर्षादूर्ध्वं त्रयोदशात्।  
@@ -954,6 +1093,11 @@ On the expiration of the thirteenth year, those mighty warriors, chosen by Yudhi
 <details><summary>Ganguli</summary>
 
 Rama and Krishna and Dhananjaya and Pradyumna and Shamva and Yuyudhana and Bhima and the sons of Madri and the Kekaya princes and the Panchala princes, accompanied by the king of Matsya, these all, illustrious and celebrated and invincible heroes, with their followers and troops, will come. Who is there that, desiring to live, will encounter these in battle, resembling angry lions of erect manes?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मराजनॊंदिगॆ राम, कृष्ण, धनंजय, प्रद्युम्न, सांब, युयुधान, भीम, माद्री सुतरु, केकयराजपुत्र, पांचालपुत्ररु - इवरॆल्ल लोकवीररू, अजेयरू, महात्मरू, समरदल्लि होराडि तम्म जीववन्नु उळिसिकॊळ्ळलु मुंदागुव तम्म बांधवरु मत्तु सैन्यगळॊडनॆ केसरि सिंहदंतॆ कुपितरागिद्दारॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1001,6 +1145,11 @@ Rama and Krishna and Dhananjaya and Pradyumna and Shamva and Yuyudhana and Bhima
 "Dhritarashtra said, "What Vidura told me at the time of the game at dice, 'If thou seekest, O king, to vanquish the Pandavas (at dice), then certainly a terrible blood-shed ending in the destruction of all the Kurus will be the result,' I think it is about to be realised. As Vidura told me of old, without doubt a terrible battle will take place, as soon as the pledged period of the Pandavas expireth.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “द्यूतद समयदल्लि विदुरनु ननगॆ हेळिद्द – “नरेंद्र! ऒंदु वेळॆ नीनु पांडवरन्नु सोलिसिदरॆ अदु खंडितवागियू कुरुगळ अंत्यवागुत्तदॆ. महाभयंकर रक्तद प्रवाहवु हरियुवुदु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यन्माब्रवीद् विदुरो द्यूतकाले  
@@ -1025,6 +1174,11 @@ _धृतराष्ट्र बोले—_ संजय! जब जूआ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सूत! हिंदॆ क्षत्तनु ननगॆ हेळिद हागॆये आगुत्तदॆ ऎंदु ननगन्निसुत्तदॆ. पांडवरु ऒप्पिकॊंड समयद नंतर मुंदॆ युद्धवागुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्ये तथा तद् भवितेति सूत  
@@ -1036,6 +1190,11 @@ _धृतराष्ट्र बोले—_ संजय! जब जूआ 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सूत! विदुरने पहले जो बात कही थी, वह अवश्य ही उसी प्रकार होगी, ऐसा मेरा विश्वास है। वनवासका समय व्यतीत होनेपर पाण्डवोंके कथनानुसार यह घोर युद्ध होकर ही रहेगा, इसमें संशय नहीं॥४६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि धृतराष्ट्रविलापवॆंब नल्वत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

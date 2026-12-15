@@ -14,6 +14,11 @@ title_full = "084 भीष्मजीका अपने पिता शा�
 
 भीष्मजीका अपने पिता शान्तनुके हाथमें पिण्ड न देकर कुशपर देना, सुवर्णकी उत्पत्ति और उसके दानकी महिमाके सम्बन्धमें वसिष्ठ और परशुरामका संवाद, पार्वतीका देवताओंको शाप, तारकासुरसे डरे हुए देवताओंका ब्रह्माजीकी शरणमें जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीष्मनु पिंडवन्नु तंदॆय कैयल्लिडदे दर्भॆय मेलिट्टिदुदु; सुवर्णद उत्पत्ति (1-27). सुवर्णदानद महिमॆय विषयवागि वसिष्ठ -परशुरामर संवाददल्लि देवतॆगळिगॆ पार्वतिय शाप मत्तु तारकासुरनिगॆ हॆदरि देवतॆगळु ब्रह्मन शरणुहोद कथॆ (28-57).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "084 भीष्मजीका अपने पिता शा�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Thou hast, O grandsire, discoursed to me on the gift of kine that is fraught with great merit. In the case of kings observant of their duties, that gift is most meritorious. Sovereignty is always painful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! उत्तम गोदानद कुरितु, अदरल्लियू विशेषवागि धर्मदृष्टियुळ्ळ नरेंद्ररु माडबल्ल गोदानद विषयवन्नु नीनु हेळिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _युधिष्ठिरने कहा—_ पितामह! आपन�
 It is incapable of being borne by persons of uncleansed souls. In the generality of cases, kings fail to attain to auspicious ends. By always making, however, gifts of earth, they succeed in cleansing themselves (of all their sins).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज्यवॆन्नुवुदु सततवू दुःखदायकवादुदु. मनस्सन्नु वशदल्लिट्टुकॊंडिरदवरिगंतू तम्म राज्यवन्नु सुरक्षितवागिट्टुकॊळ्ळुवुदु अत्यंत कठिणवु. प्रायशः इदरिंदागि राजरिगॆ शुभगतियु प्राप्तवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्यं हि सततं दुःखं दुर्धरं चाकृतात्मभिः।  
@@ -92,6 +107,11 @@ It is incapable of being borne by persons of uncleansed souls. In the generality
 <details><summary>Ganguli</summary>
 
 Thou hast, O prince of Kuru's race, discoursed to me on many duties. Thou hast discoursed to me on the gifts of kine made by king Nriga in days of old.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरल्लि नियमपूर्वकवागि भूमियन्नु दानमाडुववरे पुनीतरागुत्तारॆ. कुरुनंदन! मॊदलु नीनु ननगॆ धर्मगळ कुरितु हेळिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -124,6 +144,11 @@ Thou hast, O prince of Kuru's race, discoursed to me on many duties. Thou hast d
 The Rishi Nachiketa, in ancient times, had discoursed on the merits of this act.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये नृग मत्तु ऋषि नाचिकेतरु गोदानमाडिदुदर कुरितु मॊदले हेळि निर्देशिसिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेव गवामुक्तं प्रदानं ते नृगेण ह।  
@@ -147,6 +172,11 @@ The Rishi Nachiketa, in ancient times, had discoursed on the merits of this act.
 <details><summary>Ganguli</summary>
 
 The Vedas and the Upanishads also have laid down that in all sacrifices,--in fact, in all kinds of religious acts,--the Dakshina should be earth or kine or gold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदोपनिषत्तुगळल्लियू कूड सर्वकर्मगळिगॆ दक्षिणॆय विधियन्नु हेळिद्दारॆ. ऎल्ल यज्ञगळल्लि भूमि, गोवु मत्तु सुवर्ण दक्षिणॆयन्नु हेळिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -174,6 +204,11 @@ The Vedas and the Upanishads also have laid down that in all sacrifices,--in fac
 The Srutis, however, declare that in all Dakshinas, gold is superior and is, indeed, the best. I desire, O grandsire, to hear thee discourse truly on this topic. What is gold? How did it spring up? When did it come into existence? What is its essence? Who is its presiding deity? What are its fruits? Why is it regarded as the foremost of all things? For what reason do men of wisdom applaud the gift of gold? For what reason is gold regarded as the best Dakshinas in all sacrifices? Why also is gold regarded as a cleanser superior to earth itself and kine? Why, indeed, is it regarded so superior as a Dakshina? Do thou, O grandsire, discourse to me on all this!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवुगळल्लि सुवर्णवु परम दक्षिणॆयॆंदु शृतियिदॆ. आदुदरिंद पितामह! ई विषयद कुरितु यथार्थरूपदल्लि केळबयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र श्रुतिस्तु परमा सुवर्णं दक्षिणेति वै।  
@@ -193,6 +228,11 @@ The Srutis, however, declare that in all Dakshinas, gold is superior and is, ind
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुवर्णवॆंदरॆ एनु? यावाग मत्तु हेगॆ अदु उत्पन्नवायितु? सुवर्णवु ऎंथहुदु? इदर दानद फलवेनु? मत्तु सुवर्णवन्नु एकॆ उत्तम दक्षिणॆयॆंदु हेळुत्तारॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +254,11 @@ The Srutis, however, declare that in all Dakshinas, gold is superior and is, ind
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनीषिणरु एकॆ सुवर्ण दानवन्नु अधिक गौरविसुत्तारॆ? मत्तु यज्ञकर्मगळल्लि सुवर्ण दक्षिणॆगळन्नु एकॆ प्रशंसिसुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्माद् दानं सुवर्णस्य पूजयन्ति मनीषिणः।  
@@ -233,6 +278,11 @@ The Srutis, however, declare that in all Dakshinas, gold is superior and is, ind
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पितामह! सुवर्णवु भूमि मत्तु गोवुगळिगिंतलू एकॆ श्रेष्ठ मत्तु पावनवॆनिसिकॊंडिदॆ? दक्षिणॆगागि अदु ऎल्लक्किंतलू श्रेष्ठ ऎंदु एकॆ हेळुत्तारॆ? अदन्नु हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +314,11 @@ The Srutis, however, declare that in all Dakshinas, gold is superior and is, ind
 "Bhishma said, Listen, O king, with concentrated attention to me as I recite to thee in detail the circumstances connected with the origin of gold as understood by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजन्! मनगॊट्टु केळु. सुवर्णद उत्पत्तिय कारणवु बहळ विस्तारवागिदॆ. ई विषयदल्लि ननगाद अनुभवदंतॆ ऎल्लवन्नू हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन्नवहितो बहुकारणविस्तरम् ।  
@@ -287,6 +342,11 @@ _भीष्मजीने कहा—_ राजन्! ध्यान द�
 <details><summary>Ganguli</summary>
 
 When my father Santanu of great energy departed from this world, I proceeded to Gangadwara for performing his Sraddha. Arrived there, I commenced the Sraddha of my father.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न महातेजस्वी पित शंतनुविन निधनवादाग नानु अवन श्राद्धवन्नु माडलु गंगाद्वारक्कॆ होदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -314,6 +374,11 @@ When my father Santanu of great energy departed from this world, I proceeded to 
 My mother Jahnavi, coming there, rendered me great help.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र! अल्लि आगमिसि नानु तंदॆय श्राद्धवन्नु आरंभिसिदॆनु. नन्न मातॆ जाह्नवियू कूड ननगॆ सहायवन्नु माडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रागम्य पितुः पुत्र श्राद्धकर्म समारभम्।  
@@ -334,6 +399,11 @@ My mother Jahnavi, coming there, rendered me great help.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर ऎदिरु अनेक सिद्ध महर्षिगळन्नु कुळ्ळिरिसि नानु जलदानादि कार्यगळन्नु आरंभिसिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽग्रतस्ततः सिद्धानुपवेश्य बहूनृषीन् ।  
@@ -353,6 +423,11 @@ My mother Jahnavi, coming there, rendered me great help.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+एकाग्रचित्तनागि शास्त्रोक्तविधियिंद पिंडदानद मॊदलिन ऎल्ल कार्यगळन्नू मुगिसि विधिवत्तागि पिंडदानवन्नु माडलु प्रारंभिसिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -377,6 +452,11 @@ My mother Jahnavi, coming there, rendered me great help.
 <details><summary>Ganguli</summary>
 
 Inviting many ascetics crowned with success and causing them to take their seats before me, I commenced the preliminary rites consisting of gifts of water and of other things. Having with a concentrated mind performed all preliminary rites as laid down in the scriptures, I set myself to duly offer the obsequial cake. I then saw, O king, that a handsome arm, adorned with Angadas and other ornaments, rose up, piercing the ground, through the blades of Kusa grass which I had spread. Beholding that arm rise from the ground, I became filled with wonder.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! आग पिंडदानक्कागि हरडिद्द दर्बॆगळन्नु सरिसि ऒंदु अत्यंत सुंदरवाद कैयु हॊरचाचितु. आ विशाल भुजदल्लि तोळ्बंदिये मॊदलाद अनेक आभरणगळु शोभिसुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -409,6 +489,15 @@ Inviting many ascetics crowned with success and causing them to take their seats
 Indeed, O chief of Bharata's race, I thought that my father had come himself for accepting the cake I was about to offer. Reflecting then, by the light of the scriptures, the conviction soon came upon me that the ordinance does occur in the Vedas that the cake should not be presented into the hand of him whose Sraddha is performed. Even this was the conviction that took possession of my mind, viz., that the obsequial cake should never be presented in this world by a man into the visible hand of the man whose obsequial rites are performed.
 
 The Pitris do not come in their visible forms for taking the cake. On the other hand, the ordinance provides that it should be presented on the blades of Kusa grass spread on the earth for the purpose. I then, disregarding that hand which constituted an indication of my father's presence, and recollecting the true ordinance depending upon the authority of the scriptures respecting the mode of presenting the cake, offered the entire cake, O chief of the Bharatas, upon those blades of Kusa grass that were spread before me. Know, O prince of men, that what I did was perfectly consistent with the scriptural ordinance. After this, the arm of my sire, O monarch, vanished in our very sight. On that night as I slept, the Pitris appeared to me in a dream. Gratified with me they said, O chief of Bharata's race, even these words, 'We have been pleased with thee, for the indication thou hast afforded today of thy adherence to the ordinance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! मेलॆद्दिद्द अदन्नु नोडि ननगॆ परमविस्मयवायितु. साक्षात् नन्न तंदॆये पिंडवन्नु स्वीकरिसलु अल्लि उपस्थितनागिद्दनु!
+
+प्रभो! आदरॆ शास्त्रविधिय कुरितु विचारिसिदाग नन्न मनस्सिनल्लि कूडले “मनुष्यरिगॆ कैयल्लि पिंडवन्नु नीडुव विधियु वेदगळल्लि विहितवागिल्ल” ऎंब विषयवु नॆनपिगॆ बंदितु.
+
+साक्षात् तंदॆये प्रकटनागि मनुष्यन कैयिंद पिंडवन्नु ऎंदू तॆगॆदुकॊळ्ळुवुदिल्ल. शास्त्रवु पिंडवन्नु दर्बॆय मेले इडबेकॆंदु विहिसिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -452,6 +541,11 @@ The Pitris do not come in their visible forms for taking the cake. On the other 
 It has pleased us to see that thou hast not swerved from the injunctions of the scriptures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ योचिसिद नानु प्रत्यक्ष काणुत्तिद्द तंदॆय कैयन्नु अनादरिसि शास्त्रद प्रमाणदंतॆ पिंडदानद सूक्ष्मविधियन्नु नॆनपिसिकॊंडु दर्बॆगळ मेलॆये पिंडदानवन्नु माडिदॆ. मनुजर्षभ! शास्त्रमार्गवन्नु अनुसरिसुवुदक्कागिये नानु हागॆ माडिदॆ ऎंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं तदनादृत्य पितुर्हस्तनिदर्शनम् ॥ १९ ॥  
@@ -486,6 +580,11 @@ It has pleased us to see that thou hast not swerved from the injunctions of the 
 The scriptural ordinance, having been followed by thee, has become more authoritative, O king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! आग नन्न तंदॆय बाहुवु अंतर्हितवायितु. अनंतर स्वप्नदल्लि तंदॆयु ननगॆ काणिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शास्त्रमार्गानुसारेण तद् विद्धि मनुजर्षभ।  
@@ -506,6 +605,11 @@ The scriptural ordinance, having been followed by thee, has become more authorit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संतोषदिंद अवनु ननगॆ हेळिदनु: “भरतर्षभ! निन्न ई शास्त्रज्ञानदिंद प्रसन्ननागिद्देनॆ. एकॆंदरॆ नीनु धर्मद विषयदल्लि मोहितनागलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -539,6 +643,11 @@ The scriptural ordinance, having been followed by thee, has become more authorit
 <details><summary>Ganguli</summary>
 
 By such conduct thou hast honoured and maintained the authority of thyself, the scriptures, the auditions of the Vedas, the Pitris and the Rishis, the Grandsire Brahman himself, and those seniors, viz., the Prajapatis. Adherence to the scriptures has been maintained.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! नीनु इल्लि शास्त्रगळ प्रमाणगळन्नु स्वीकरिसि आत्म, धर्म, वेद, पितृगण, महर्षिगळु, साक्षात् पितामह ब्रह्म, गुरु प्रजापति – इवरॆल्लर गौरववन्नू हॆच्चिसिदॆ मत्तु धर्मनिरतरादवरिगॆ निन्न ई आदर्शवन्नु तोरिसि विचलितरागलु बिडलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -578,6 +687,11 @@ Thou hast today, O chief of the Bharatas, acted very properly. Thou hast made gi
 Do thou make gifts of gold. The gifts of gold is very cleansing. O thou that art well-conversant with duties, know that by such acts of thine, both ourselves and our forefathers will all be cleansed of all our sins. Such gifts rescue both ancestors and descendants to the tenth degree of the person who makes them.' Even these were the words that my ancestors, appearing unto me in a dream, said unto me, I then awoke, O king, and became filled with wonder. Indeed, O chief of Bharata's race, I set my heart then upon making gifts of gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! इंदु नीनु उत्तमवागि प्रारंभिसिद्दीयॆ. आदरॆ ईग नीनु भूदान मत्तु गोदानगळ निष्क्रयरूपदल्लि स्वल्प सुवर्णदानवन्नू माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदिदं सम्यगारब्धं त्वयाद्य भरतर्षभ ॥ २५ ॥  
@@ -603,6 +717,11 @@ Do thou make gifts of gold. The gifts of gold is very cleansing. O thou that art
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ माडुवुदरिंद नम्म मत्तु नम्म ऎल्ल पितामहरू पवित्ररागुत्तारॆ. एकॆंदरॆ सुवर्णवु परम पावनवादुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -635,6 +754,11 @@ Do thou make gifts of gold. The gifts of gold is very cleansing. O thou that art
 <details><summary>Ganguli</summary>
 
 Listen now, monarch, to this old history.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुवर्णदानवन्नु माडुववरु तम्म हिंदिन मत्तु मुंदिन हत्तु हत्तु तलॆमारुगळन्नु उद्धरिसुत्तारॆ.” राजन्! नन्न तंदॆयु हीगॆ हेळलु ननगॆ ऎच्चरवायितु. स्वप्नवन्नु नॆनपिसिकॊंडु ननगॆ बहळ विस्मयवायितु. विशांपते! भरतसत्तम! आग नानु सुवर्णदानवन्नु माडलु निश्चयिसिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -672,6 +796,11 @@ Listen now, monarch, to this old history.
 It is highly praiseworthy and it extends the period of his life who listens to it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! विभो! जामदग्निय कुरिताद ई पुरातन इतिहासवन्नु केळु. ई आख्यानवु धन मत्तु आयुस्सन्नु वृद्धिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतिहासमिमं चापि शृणु राजन् पुरातनम् ॥ २९ ॥  
@@ -703,6 +832,11 @@ It is highly praiseworthy and it extends the period of his life who listens to i
 It was first recited to Rama, the son of Jamadagni In former days Jamadagni's son Rama, filled with great wrath, exterminated the Kshatriyas from off the face of the earth for thrice seven times. Having subjugated the entire earth the heroic Rama of eyes like lotus-petals began to make preparations for performing a Horse-sacrifice, O king, that is praised by all Brahmanas and Kshatriyas and that is capable of granting the fruition of every wish.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ जामदग्नि रामनु तीव्र रोषान्वितनागि इप्पत्तॊंदु बारि भूमियन्नु निःक्षत्रियरन्नागि माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जामदग्न्येन रामेण तीव्ररोषान्वितेन वै ॥ ३० ॥  
@@ -729,6 +863,11 @@ It was first recited to Rama, the son of Jamadagni In former days Jamadagni's so
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! आग संपूर्ण पृथ्वियन्नु गॆद्दु वीर राजीवलोचन रामनु ब्राह्मणरु मत्तु क्षत्रियरु सन्मानिसुव मत्तु सर्वकामगळन्नू पूरैसुव अश्वमेधवन्नु नडॆसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -765,6 +904,11 @@ It was first recited to Rama, the son of Jamadagni In former days Jamadagni's so
 That sacrifice cleanses all creatures and enhances the energy and splendour of those who succeed in performing it. Endued with great energy, Rama, by the performance of that sacrifice became purified.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अश्वमेधवु सर्वभूतगळन्नु पावनगॊळिसुत्तदॆयादरू मत्तु तेजोद्युतिगळन्नु वृद्धिसुत्तदॆयादरू आ तेजस्वियु आ क्रतुविन फलदिंद पापमुक्तनागलिल्ल. इदरिंदागि अवनिगॆ तन्न लघुत्वद अनुभववायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पावनं सर्वभूतानां तेजोद्युतिविवर्धनम् ।  
@@ -798,6 +942,11 @@ That sacrifice cleanses all creatures and enhances the energy and splendour of t
 <details><summary>Ganguli</summary>
 
 Having, however, performed that foremost of sacrifices, the high-souled Rama failed yet to attain to perfect lightness of heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रचुर दक्षिणॆगळिंद संपन्नवागिद्द आ श्रेष्ठ यज्ञवन्नु पूर्णगॊळिसि महामनस्वी भार्गवनु मनस्सिनल्लि दयाभाववन्नु ताळि शास्त्रज्ञ ऋषिगळु मत्तु देवतॆगळल्लि हीगॆ प्रश्निसिदनु: “महाभागरे! उग्रकर्मदल्लि तॊडगिद मनुष्यनिगॆ परम पावन वस्तु यावुदु अदन्नु ननगॆ हेळि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1329,6 +1478,13 @@ Of all kinds of Dakshina, gold is the best. They who make gifts of gold are said
 Agni is all the deities in one, and gold has Agni for its essence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुवर्णवन्नु दानमाडुववरु देवतॆगळन्ने दानमाडिदंतॆ. एकॆंदरॆ अग्नियु सर्वदेवतामयनु मत्तु सुवर्णवु अग्निस्वरूपवु. [^bmr_13_083_83_1]
+
+[^bmr_13_083_83_1]: इदक्कॆ मॊदलु ई अधिक श्लोकगळिवॆ: इत्युक्त्वा वेदशास्त्रज्ञास्तमूचुस्तं महर्षयः।   राम विप्राः सत्क्रियंतां वेदप्रामाण्यदर्शनात्।   भूयश्च विप्रर्षिगणाः प्रष्ठव्याः पावनं प्रति।।   ये तद् ब्रूयुर्महाप्राज्ञास्तच्चैव समुदाचर।   ततो वसिष्ठं देवर्षिमगस्त्यमथ काशपम्।।   तमेवार्थं महातेजाः पप्रच्छ भृगुनंदनः।   जाता मतिर्मे विप्रेंद्राः कथं पूयेयमित्युत।।   केन वा कर्मयोगेन प्रदानेनेह केन वा।   यदि वोऽनुग्रहकृता बुद्धिर्मां प्रति सत्तमाः।   प्रब्रूत पावनं किं मे भवेदिति तपोधनाः।।   ऋषय ऊचुः।   गाश्च भूमिं च वित्तं च दत्वेह भृगुनंदन।   पापकृत्पूयते मर्त्य इति भार्गव शुशृम।।   अन्यद्दानं तु विप्रर्षे श्रूयतां पावनं महत्।   दिव्यमत्यद्भुताकारमपत्यं जातवेदसः।।   दग्ध्वा लोकान्पुरा वीर्यात्संभूतमिहषुश्रुम।   सुवर्णमिति विख्यातं तद्ददत्सिद्धमेष्यसि।।   ततोऽब्रवीद्वसिष्ठस्तं भगवान् संशितव्रतः।   शृणु राम यथोत्पन्नं सुवर्णमनलप्रभम्।।   फलं दास्यति ते यत्तु दानं परमिहोच्यते।   सुवर्णं यच्च यस्माच्च यथा च गुणवत्तमम्।।   तन्निबोध महाबाहो सर्वं निगदतो मम।   अग्नीषोमात्मकमिदं सुवर्णं विद्धि निश्चये।।   अजोऽग्निर्वरुणो मेषः सूर्योऽश्व इति दर्शनम्।   कुंजराश्च मृगा नाग महिषाश्चासुरा इति।।   कुक्कुटाश्च वराहाश्च राक्षसा भृगुनंदन।   इडा गावः पयः सोमो भूमिरित्येव च स्मृतिः।।   जगत्सर्वं च निर्मथ्य तेजोराशिः समुत्थितः।   सुवर्णमेभ्यो विप्रर्षे रत्नं परममुत्तमम्।।   एतस्मात् कारणाद्देवा गंधर्वोरगराक्षसाः।   मनुष्याश्च विशाचाश्च प्रयता धारयंति तत्।।   मुकुटैरंगदयुतैरलंकारैः पृथग्विधैः।   सुवर्णविकृतैस्तत्र विराजंते भृगूत्तम।।   तस्मात्सर्वपवित्रेभ्यः पवित्रं परमं स्मृतम्।   भूमेर्गोभ्योऽथ रत्नेभ्यस्तद्विद्धि मनुजर्षभ।।   पृथिवीं गाश्च दत्वेह यच्चान्यदपि किंचन।   विशिष्यते सुवर्णस्य दानं परमकं विभो।।   अक्षयं पावनं चैव सुवर्णममरद्युते।   प्रयच्छ द्विजमुख्येभ्यः पावनं ह्येतदुत्तमम्।।   सुवर्णमेव सर्वासु दक्षिणासु विधीयते।   सुवर्णं ये प्रयच्छंति दर्वदास्ते भवन्त्युत।।   (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवतास्ते प्रयच्छन्ति ये सुवर्णं ददत्यथ।  
@@ -1348,6 +1504,11 @@ Agni is all the deities in one, and gold has Agni for its essence.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! आदुदरिंद सुवर्णवन्नु दानमाडुववरु सर्व देवतॆगळन्नू दानमाडिदंतॆ. इदरिंदागि विद्वांसरु सुवर्णदानक्किंत हॆच्चिन दानविल्ल ऎन्नुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1378,6 +1539,11 @@ Hence it is that the person who makes gifts of gold gives away all the deities. 
 "Vasishtha continued, 'Hear once more, O regenerate Rishi, as I discourse upon it, the pre-eminence of gold, O foremost of all wielders of weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्रर्षे! सर्वशस्त्रभृतरल्लि श्रेष्ठ! नानु हेळुव सुवर्णद महात्मॆयन्नु इन्नू केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूय एव च माहात्म्यं सुवर्णस्य निबोध मे।  
@@ -1401,6 +1567,13 @@ Hence it is that the person who makes gifts of gold gives away all the deities. 
 <details><summary>Ganguli</summary>
 
 I heard this formerly in the Purana, O son of Bhrigu's race. I represent the speech of Prajapati himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भृगुनंदन! हिंदॆ प्रजापतियु मनु स्वायंभुवुविगॆ हेळिद ई पुराणवन्नु केळिद्देनॆ. [^bmr_13_083_83_2]
+
+[^bmr_13_083_83_2]: यथान्यायं तु तस्य वै।।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1430,6 +1603,11 @@ I heard this formerly in the Purana, O son of Bhrigu's race. I represent the spe
 After the wedding was over of the illustrious and high-souled Rudra armed with the trident, O son of Bhrigu's race, with the goddess who became his spouse, on the breast of that foremost of mountains, viz., Himavat, the illustrious and high-souled deity wished to unite himself with the goddess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुकुलोद्वह! भृगुनंदन! श्रेष्ठ पर्वत हिमालयदल्लि शूलपाणी महात्मा भगवान् रुद्रनिगॆ देवी रुद्राणियॊडनॆ विवाहवु नडॆयितु मत्तु महामन भगवान् शिवनु उमादेवियॊडनॆ समागम-सुखवन्नु पडॆयुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूलपाणेर्भगवतो रुद्रस्य च महात्मनः।  
@@ -1457,6 +1635,11 @@ After the wedding was over of the illustrious and high-souled Rudra armed with t
 Thereupon all the deities, penetrated with anxiety, approached Rudra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगूद्वह! आग ऎल्ल देवतॆगळू उद्विग्नरागि कैलासशिखरदल्लि कुळितिद्द महादेव मत्तु वरदायिनी देवी उमॆय बळि होगि शिरसा समस्करिसि रुद्रनिगॆ हेळिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वे समुद्विग्ना देवा रुद्रमुपागमन्।  
@@ -1481,6 +1664,11 @@ Thereupon all the deities, penetrated with anxiety, approached Rudra.
 <details><summary>Ganguli</summary>
 
 Bending their heads with reverence and gratifying Mahadeva and his boon giving spouse Uma, both of whom were seated together, they addressed Rudra, O perpetuator of Bhrigu's race, saying, 'This union, O illustrious and sinless one, of thine with the goddess, is a union of one endued with penances with another of penances as severe!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“अनघ! देव! देवियॊडनॆ निन्न ई समागमवु तपस्विनियॊडनॆ तपस्विय मत्तु तेजस्विनियॊडनॆ महातेजस्विय संयोगवागिदॆ. देव! निन्न तेजस्सु अमोघवादुदु. अंतॆये देवि उमॆय तेजस्सू कूड अमोघवादुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1510,6 +1698,11 @@ Bending their heads with reverence and gratifying Mahadeva and his boon giving s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! निम्मिब्बर संतानवु अत्यंत प्रबलवागुवुदु. निश्चयवागियू अवनु मूरु लोकगळल्लि यारन्नू उळिसलारनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1543,6 +1736,13 @@ Bending their heads with reverence and gratifying Mahadeva and his boon giving s
 <details><summary>Ganguli</summary>
 
 Verily, it is the union, O lord, of one possessed of very great energy with another whose energy is scarcely less! Thou, O illustrious one, art of energy that is irresistible. The goddess Uma, also is possessed of energy that is equally irresistible. The offspring that will result from a union like this, will, without doubt, O illustrious deity, be endued with very great might.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथुलोचन! लोकेश! देवतॆगळु निन्न चरणगळिगॆ नमस्करिसुत्तिद्दारॆ. त्रैलोक्यद हितवन्नु बयसि नमगॆ वरवन्नु नीडु. संतानक्कागि प्रकटवागुव निन्न आ उत्तम ज्वलित तेजस्सन्नु निन्नल्लिये हिडिदिट्टुको!” [^bmr_13_083_83_3]
+
+[^bmr_13_083_83_3]: इदर नंतर ई मूरु अधिक श्लोकगळिवॆ: त्रैलोक्यसारौ हि युवां लोकं संतापयिष्यथः।   तदपत्यं हि युवयोर्देवानभिभवेद्ध्रुवम्।   न हि ते पृथिवी देवी न च धौर्न दिवं विभो।।   नेदं धारयितुं शक्ताः समस्ता इति मे मतिः।   तेजःपभावनिर्दग्धं तस्मात्सर्वमिदं जगत्।।   तस्मात्प्रसादं भगवन्कर्तुमर्हसि नः प्रभो।   न देव्यां संभवेत्पुत्रो भवतः सुरसत्तम।   धैर्यादेव निगृह्णीष्व तेजो ज्वलितमुत्तमम्।।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1648,6 +1848,11 @@ Unto the deities that said so the holy Mahadeva having the bull for his sign, O 
 Having said so, the deity that has the bull for his vehicle, drew up his vital seed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्रर्षे! देवतॆगळु हीगॆ हेळलु भगवान् वृषध्वजनु “हागॆये आगलि!” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति तेषां कथयतां भगवान् वृषभध्वजः।  
@@ -1671,6 +1876,11 @@ Having said so, the deity that has the bull for his vehicle, drew up his vital s
 <details><summary>Ganguli</summary>
 
 From that time he came to be called by the name, of Urdhvaretas (one that has drawn up the vital seed).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि वृषवाहननु तन्न रेतस्सन्नु मेलक्कॆळॆदुकॊंडनु. अंदिनिंद अवनु ऊर्ध्वरेत ऎंदु विख्यातनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1700,6 +1910,11 @@ The spouse of Rudra, however, at this endeavour of the deities to stop procreati
 In consequence of her being of the opposite sex (and, therefore, endued with little control upon her temper) she used harsh words, thus, 'Since ye have opposed my lord in the matter of procreating a child when he was desirous of procreating one upon me, as the consequence of this act, ye deities, ye all shall become sonless. Verily, since ye have opposed the birth of issue from me, therefore, ye shall have no offspring of your own.' At the time this curse was denounced, O perpetuator of Bhrigu's race, the deity of fire was not there. It is in consequence of this curse of the goddess that the deities have become childless. Rudra, solicited by them, held in himself his energy of incomparable puissance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न संतानवन्नु कित्तुहाकिदुदरिंद क्रुद्धळाद रुद्राणियु स्त्रीभावदिंद देवतॆगळिगॆ ई कठोर मातन्नाडिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुद्राणीति ततः क्रुद्धा प्रजोच्छेदे तदा कृते।  
@@ -1725,6 +1940,11 @@ In consequence of her being of the opposite sex (and, therefore, endued with lit
 A small quantity, however, that came out of his body fell down on the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“सुररे! नन्न पतियु नन्नल्लि संतानवन्नु पडॆयलु इच्छिसिदाग नीवु अवनन्नु तडॆदिरि. आदुदरिंद नीवॆल्लरू संतानविल्लदवरागुत्तीरि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मादपत्यकामो वै भर्ता मे विनिवर्तितः।  
@@ -1744,6 +1964,11 @@ A small quantity, however, that came out of his body fell down on the earth.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आकाशचारी देवतॆगळे! नीवॆल्ल सेरि नन्न संततियन्नु तुंडुमाडिदिरि. आदुदरिंद निम्मॆल्लरिगू संतानवागुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1768,6 +1993,11 @@ A small quantity, however, that came out of his body fell down on the earth.
 <details><summary>Ganguli</summary>
 
 That seed, falling on the earth, leaped into a blazing fire and there began to grow (in size and power) most wonderfully.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भृगूद्वह! आ समयदल्लि अग्निदेवनु अल्लिरलिल्ल. आदुदरिंद अवनिगॆ आ शापवु तगललिल्ल. उळिद ऎल्ल देवतॆगळू देविय शापदिंद संतानहीनरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1795,6 +2025,11 @@ That seed, falling on the earth, leaped into a blazing fire and there began to g
 The energy of Rudra, coming in contact with another energy of great puissance, became identified with it in respect of essence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रुद्रनु आग तन्न प्रतिम तेजस्सन्नु ऎळॆदुकॊंडिद्दरू स्वल्प वीर्यवु स्खलितवागि अल्लिये भूमिय मेलॆ बिद्दितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुद्रस्तु तेजोऽप्रतिमं धारयामास वै तदा।  
@@ -1814,6 +2049,11 @@ The energy of Rudra, coming in contact with another energy of great puissance, b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ अद्भुत तेजस्सु अग्नियल्लि बिद्दु वृद्धियायितु. तेजस्सु तेजस्सिनल्लि सेरि ऒंदु स्वयंभू पुरुषन रूपदल्लि अभिव्यक्तवागतॊडगितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1840,6 +2080,11 @@ The energy of Rudra, coming in contact with another energy of great puissance, b
 Meanwhile, all the deities having Sakra at their head, were scorched a good deal by the Asura named Taraka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे समयदल्लि तारक ऎंब हॆसरिन असुरनु शक्रने मॊदलाद देवतॆगळन्नु अतियागि काडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नेव काले तु देवाः शक्रपुरोगमाः।  
@@ -1863,6 +2108,11 @@ Meanwhile, all the deities having Sakra at their head, were scorched a good deal
 <details><summary>Ganguli</summary>
 
 The Adityas, the Vasus, the Rudras, the Maruts, the Aswins, and the Sadhyas all became exceedingly afflicted in consequence of the prowess of that son of Diti.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदित्यरु, वसुगळु, रुद्ररु, मरुतरु मत्तु अश्विनी देवतॆगळु, साध्यरु ऎल्लरू आ दैत्यन पराक्रमदिंद संत्रस्तरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1892,6 +2142,11 @@ All the regions of the deities, their beautiful cars, and their palatial mansion
 Then the deities and the Rishis, with cheerless hearts, sought the protection of the illustrious and puissant Brahman of unfading glory.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळ स्थान-विमान मत्तु पुरगळन्नू हागू ऋषिगळ आश्रमगळन्नू आ असुरनु अपहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थानानि देवतानां हि विमानानि पुराणि च।  
@@ -1912,6 +2167,11 @@ Then the deities and the Rishis, with cheerless hearts, sought the protection of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दीनमनस्कराद देवतॆगळु मत्तु ऋषिगळॆल्लरू देव अजर प्रभु ब्रह्मन शरणु होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते दीनमनसः सर्वे देवता ऋषयश्च ये।  
@@ -1921,6 +2181,11 @@ Then the deities and the Rishis, with cheerless hearts, sought the protection of
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वे सब देवता और ऋषि दीनचित्त हो अजर-अमर एवं सर्वव्यापी देवता भगवान् ब्रह्माकी शरणमें गये॥८२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि सुवर्णोत्पत्ति ऎन्नुव ऎंभत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

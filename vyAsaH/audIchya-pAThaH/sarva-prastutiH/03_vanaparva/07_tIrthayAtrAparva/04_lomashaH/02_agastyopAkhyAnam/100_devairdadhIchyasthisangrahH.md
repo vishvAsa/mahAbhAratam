@@ -14,6 +14,11 @@ title_full = "100 वृत्रासुरसे त्रस्त देव
 
 वृत्रासुरसे त्रस्त देवताओंको महर्षि दधीचका अस्थिदान एवं वज्रका निर्माण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वृत्रन आश्रयदल्लि कालेयरॆंब असुरर बाधॆगॊळगागि सुररु मॊरॆबरलु ब्रह्मनु ऋषि दधीचिय अस्तिगळिंद तयारिसिद वज्रायुधदिंद वृत्रन वधॆयागुवुदॆंदु हेळुवुदु (1-11). वज्रायुधवन्नु तयारिसिदुदु (12-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "100 वृत्रासुरसे त्रस्त देव
 "Yudhishthira said, 'O best of regenerate ones, I desire again to hear of the achievements in detail of Agastya--that illustrious Rishi endued with great intelligence.'"
 
 "Lomasa said, 'Listen now, O king, to the excellent and wonderful and extraordinary history of Agastya, as also, O monarch, about the prowess of that Rishi of immeasurable energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “द्विजोत्तम! आ धीमंत महर्षि अगस्त्यन इन्नू इतर कर्मगळन्नु विस्तारवागि केळबयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _युधिष्ठिरने कहा—_ द्विजश्रेष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “राजन्! महाराज! दिव्य, अद्भुत, अमानुष बुद्धियुळ्ळ अमितात्म अगस्त्यन प्रभावद कुरितु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन् कथां दिव्यामद्भुतामतिमानुषीम्।  
@@ -89,6 +104,11 @@ _लोमशजीने कहा—_ महाराज! अमितते�
 <details><summary>Ganguli</summary>
 
 There were in the Krita age certain tribes of fierce Danavas that were invincible in battle. And they were known by the name of Kalakeyas and were endued with terrible prowess.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृतयुगदल्लि कालेयरॆंदु विख्यात युद्ध दुर्मद घोर, परम दारुण दानवर गणवित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -116,6 +136,11 @@ There were in the Krita age certain tribes of fierce Danavas that were invincibl
 Placing themselves under Vritra and arming themselves with diverse weapons they pursued the celestials with Indra at their head in all directions. The gods then all resolved upon the destruction of Vritra, and went with Indra at their head to Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू ऒंदागि वृत्रन आश्रयदल्लि नाना आयुधगळॊंदिगॆ दंगॆयॆद्दु महेंद्रन नेतृत्वदल्लिद्द सुरर मेलॆ धाळिमाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तु वृत्रं समाश्रित्य नानाप्रहरणोद्यताः।  
@@ -135,6 +160,11 @@ Placing themselves under Vritra and arming themselves with diverse weapons they 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग वृत्रनन्नु कॊल्ललु मॊदले प्रयत्नमाडिद्द मूवत्तु देवतॆगळु पुरंदरनन्नु मुंदिट्टुकॊंडु ब्रह्मन उपस्थितिगॆ बंदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +189,11 @@ Placing themselves under Vritra and arming themselves with diverse weapons they 
 <details><summary>Ganguli</summary>
 
 And beholding them standing before him with joined hands, Parameshthi addressed them all and said, "Everything is known to me, ye gods, about what ye seek.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कैजोडिसिद अवरॆल्लरिगॆ परमेष्ठियु हेळिदनु: “सुररे! नीवु एनु माडबेकॆंदिरुविरॆंदु ननगॆ तिळिदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -186,6 +221,13 @@ And beholding them standing before him with joined hands, Parameshthi addressed 
 <details><summary>Ganguli</summary>
 
 I shall indicate now the means by which ye may slay Vritra. There is a high-souled and great Rishi known by the name of Dadhicha. Go ye all together unto him and solicit of him a boon. With well-pleased heart, that Rishi of virtuous soul will even grant you the boon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृत्रनन्नु कॊल्लुव उपायवन्नु हेळुत्तेनॆ. दधीच ऎंदु विख्यातनाद उदारबुद्धिय महा ऋषियिद्दानॆ.
+
+नीवॆल्लरू अवनल्लिगॆ होगि वरवॊंदन्नु केळिकॊळ्ळि. आ धर्मात्मनु अंतरात्मदल्लिय संतोषदिंद निमगॆ अदन्नु नीडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -220,6 +262,11 @@ I shall indicate now the means by which ye may slay Vritra. There is a high-soul
 Desirous as ye are of victory, go ye all together unto him and tell him, 'For the good of the three worlds, give us thy bones.' Renouncing his body, he will give you his bones.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीवु ऎल्लरू ऒट्टिगे विजयाकांक्षिगळागि त्रिलोकगळ हितक्कागि निन्न अस्थियन्नु कॊडु ऎंदु केळिकॊंडरॆ अवनु तन्न शरीरवन्नु तॊरॆदु निमगॆ अवन अस्तियन्नु नीडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वाच्यः सहितैः सर्वैर्भवद्भिर्जयकाङ्क्षिभिः।  
@@ -245,6 +292,11 @@ Desirous as ye are of victory, go ye all together unto him and tell him, 'For th
 With these bones of his, make ye a fierce and powerful weapon to be called Vajra, endued with six sides and terrible roar and capable of destroying even the most powerful enemies. With that weapon will he of a hundred sacrifices slay Vritia.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन अस्तियिंद महाघोर, धृढवाद, तीक्ष्णवाद, आरु अरगळुळ्ळ, भयंकर शब्धवन्नुळ्ळ महाशत्रुवन्नु संहरिसबल्ल वज्रायुधवन्नु तयारिसिरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स शरीरं समुत्सृज्य स्वान्यस्थीनि प्रदास्यति।  
@@ -268,6 +320,11 @@ With these bones of his, make ye a fierce and powerful weapon to be called Vajra
 <details><summary>Ganguli</summary>
 
 I have now told you all. See that all this is done speedily.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई वज्रदिंद शतक्रतुवु आ वृत्रनन्नु वधिसुत्तानॆ. निमगॆ ऎल्लवन्नू हेळि तिळिसिद्देनॆ. शीघ्रदल्लिये इदन्नु कार्यगतगॊळिसि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -313,6 +370,11 @@ I have now told you all. See that all this is done speedily.'
 Thus addressed by him, the gods with the Grandsire's leave (came away), and with Narayana at their head proceeded to the asylum of Dadhicha. That asylum was on the other bank of the river Saraswati and covered with diverse trees and creepers. And it resounded with the hum of bees as if they were reciting Samans.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति हेळलु देवतॆगळु पितामहनिंद बीळ्कॊंडु नारायणनन्नु मुंदिट्टुकॊंडु सरस्वती नदिय आचॆय दडदल्लिरुव नाना मर बळ्ळिगळिंद आवृतवाद दधीचिय आश्रमक्कॆ बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् वः सर्वमाख्यातं तस्माच्छीघ्रं विधीयताम्।  
@@ -348,6 +410,11 @@ Thus addressed by him, the gods with the Grandsire's leave (came away), and with
 And it also echoed with the melodious notes of the male Kokila and the Chakora. And buffaloes and boars and deer and Chamaras wandered there at pleasure freed from the fear of tigers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ आश्रमवु सामगानदंतिरुव दुंबिगळ गीतनाददिंद तुंबित्तु. गंडु कोकिलगळ कलरवदिंद मिश्रितवागित्तु मत्तु कीटगळ झींकारदिंद तुंबित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षट्‌पदोद्‌गीतनिनदैर्विघुष्टं सामगैरिव ।  
@@ -373,6 +440,11 @@ And it also echoed with the melodious notes of the male Kokila and the Chakora. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि ऎम्मॆ, हंदि, जिंकॆगळु शार्दूलगळ भयवन्नु तॊरॆदु अल्लल्लि संचरिसुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महिषैश्च वराहैश्च सृमरैश्चमरैरपि ।  
@@ -396,6 +468,11 @@ And it also echoed with the melodious notes of the male Kokila and the Chakora. 
 <details><summary>Ganguli</summary>
 
 And elephants with the juice trickling down from rent temples, plunging in the stream, sported with the she-elephants and made the entire region resound with their roars.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆन्नॆगळु ऒडॆदु मदवन्नु सुरिसुत्तिरुव गंडु आनॆगळु हॆण्णु आनॆगळॊंदिगॆ कॆरॆगळल्लि धुमुकि आडुत्ता ऒट्टिगे निनादिसुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -423,6 +500,11 @@ And elephants with the juice trickling down from rent temples, plunging in the s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सिंह, हुलि मत्तु गुहॆगळल्लि वासिसुव इतर प्राणिगळ महानाददिंद आ आश्रमवु भोर्गरॆयुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिंहव्याघ्रैर्महानादान्नदद्भिरनुनादितम् ।  
@@ -446,6 +528,11 @@ And elephants with the juice trickling down from rent temples, plunging in the s
 <details><summary>Ganguli</summary>
 
 And the place also echoed with the loud roars of lions and tigers, while at intervals might be seen those grisly monarchs of the forest lying stretched in caves and glens and beautifying them with their presence And such was the asylum, like unto heaven itself, of Dadhicha, that the gods entered. And there they beheld Dadhicha looking like the sun himself in splendour and blazing in grace of person like the Grandsire himself. And the celestials saluted the feet of the Rishi and bowed unto him and begged of him the boon that the Grandsire had bade them do.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति सुमनोहरवागि शोभिसुत्तिद्द दधीचिय आश्रमक्कॆ त्रिविष्टपरु आगमिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -478,6 +565,11 @@ And the place also echoed with the loud roars of lions and tigers, while at inte
 Then Dadhicha, well pleased, addressing those foremost of celestials, said, 'Ye celestials, I will do what is for your benefit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि दिवाकरनंतॆ बॆळगुत्तिद्द, लक्ष्मियॊंदिगॆ पितामहनंतॆ जाज्वल्यमाननाद दधीचियन्नु नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रापश्यन् दधीचं ते दिवाकरसमद्युतिम्।  
@@ -503,6 +595,11 @@ Then Dadhicha, well pleased, addressing those foremost of celestials, said, 'Ye 
 I will even renounce this body of mine myself.' And that foremost of men with soul under control, having said this, suddenly renounced his life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! सुररु अवन पादगळिंद तलॆबागि वंदिसिदरु मत्तु अवरॆल्लरू परमेष्ठियु हेळिदंतॆ अवनल्लि वरवन्नु बेडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पादौ सुरा राजन्नभिवाद्य प्रणम्य च।  
@@ -524,6 +621,11 @@ I will even renounce this body of mine myself.' And that foremost of men with so
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग परमप्रीतनाद दधीचियु आ सुरोत्तमरिगॆ हेळिदनु: “निमगॆ हितवादुदन्नु नानु इंदु माडुत्तेनॆ. निमगोस्कर नन्न देहवन्नू त्यजिसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -552,6 +654,11 @@ I will even renounce this body of mine myself.' And that foremost of men with so
 <details><summary>Ganguli</summary>
 
 The gods then took the bones of the deceased Rishi as directed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळिद आ मनुष्यरल्लिये श्रेष्ठ नियंत्रकनु तन्न प्राणवन्नु तक्षणवे त्यजिसिदनु. अनंतर सुररु संतोष मत्तु भरवसॆगळॊंदिगॆ अवन अस्तियन्नु ब्रह्मन उपदेशदंतॆ तॆगॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -592,6 +699,13 @@ The gods then took the bones of the deceased Rishi as directed.
 And the celestials, glad at heart, went to Twashtri (the celestial Artificer) and spake to him of the means of victory. And Twashtri, hearing those words of theirs, became filled with joy, and constructed (out of those bones) with great attention and care the fierce weapons called Vajra. And having manufactured it, he joyfully addressed Indra, saying, 'With this foremost of weapons, O exalted one, reduce that fierce foe of the gods to ashes. And having slain the foe, rule thou happily the entire domain of heaven, O chief of the celestials, with those that follow thee.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जयवु दॊरॆयुवुदॆंब संतोषदिंद देवतॆगळु त्वष्टारनल्लिगॆ होगि अवनिगॆ विवरिसि हेळिदरु. अवर वचनवन्नु केळिद त्वष्टनु संतोषदिंद, प्रयत्नदिंद कॆलसदल्लि तॊडगिदनु.
+
+हरितवाद उग्ररूपद हरित वज्रवन्नु तयारिसि संतोषदिंद इंद्रनिगॆ हेळिदनु: “देव! ई श्रेष्ठ वज्रदिंद उग्र सुरारिगळन्नु इंदु भस्ममाडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रहृष्टरूपाश्च जयाय देवा-  
@@ -625,6 +739,11 @@ And the celestials, glad at heart, went to Twashtri (the celestial Artificer) an
 And thus addressed by Twashtri, Purandara took the Vajra from his hand, joyfully and with proper respect."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरन्नु संहरिसि नीनु निन्न गणगळॊंदिगॆ त्रिदिवदल्लि सुखवागि विराजिसु.” त्वष्टनु हीगॆ हेळलु पुरंदरनु संतोषदिंद विनीतनागि वज्रवन्नु हिडिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो हतारिः सगणः सुखं वै  
@@ -636,6 +755,11 @@ And thus addressed by Twashtri, Purandara took the Vajra from his hand, joyfully
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘इस प्रकार शत्रुके मारे जानेपर आप देवगणोंके साथ स्वर्गमें रहकर सुखपूर्वक सम्पूर्ण स्वर्गका शासन एवं पालन कीजिये।’ त्वष्टा प्रजापतिके ऐसा कहनेपर इन्द्रको बड़ी प्रसन्नता हुई। उन्होंने शुद्धचित्त होकर उनके हाथसे वह वज्र ले लिया॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि अगस्त्योपाख्यानदल्लि तॊंभत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

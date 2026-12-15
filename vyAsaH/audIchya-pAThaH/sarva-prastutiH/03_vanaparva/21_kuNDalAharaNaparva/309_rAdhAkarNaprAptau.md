@@ -14,6 +14,11 @@ title_full = "309 अधिरथ सूत तथा उसकी पत्न�
 
 अधिरथ सूत तथा उसकी पत्नी राधाको बालक कर्णकी प्राप्ति, राधाके द्वारा उसका पालन, हस्तिनापुरमें उसकी शिक्षा-दीक्षा तथा कर्णके पास इन्द्रका आगमन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अदे समयदल्लि गंगा तीरक्कॆ विहारक्कॆंदु बंदिद्द, धृतराष्ट्रन सख, सूत अधिरथनु आ पॆट्टिगॆयल्लिद्द मगुवन्नु मक्कळिल्लदवर पुत्रनिवनु ऎंदु पत्नि राधॆगॆ कॊट्टिदुदु (1-10). बॆळॆदु दॊड्डवनागि द्रोणनिंद कलितु दुर्योधनन सख्यदल्लि बंदिद्द कर्णन अभेद्य कवच कुंडलगळे युधिष्ठिरन चिंतॆगॆ कारणवादुदु (11-20). इंद्रनु ब्राह्मण वेषदल्लि भिक्षवन्नु केळिकॊंडु कर्णनल्लिगॆ बरुवुदु (21-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "309 अधिरथ सूत तथा उसकी पत्न�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "And it came to pass that at this time a Suta named Adhiratha, who was a friend of Dhritarashtra, came to the river Ganga, accompanied by his wife.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदे समयदल्लि धृतराष्ट्रन सख सूत अधिरथनु तन्न पत्नियॊंदिगॆ अदे जाह्नवी तीरक्कॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And, O king, his wife named Radha was unparalleled on earth for beauty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवन भार्यॆयु रूपदल्लि भुवियल्लिये असदृशळागिद्दळु. राधा ऎंब हॆसरिन आ महाभागॆयु मक्कळिगागि विशेषवागि परम प्रयत्नपट्टिद्दरू मक्कळन्नु पडॆदिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -129,6 +144,11 @@ And although that highly blessed dame had made great endeavours to obtain a son,
 And containing articles capable of protecting from dangers and decked with unguents, that box was brought before her by the waves of the Janhavi. And attracted by curiosity, the lady caused it to be seized.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळु नदियल्लि तेलिबरुत्तिरुव, बण्णद बट्टॆगळिंद कट्टिद्द, कीलदिंद अलंकृतगॊंडिद्द पॆट्टिगॆयन्नु नोडिदळु. जाह्नविय अलॆगळु अदन्नु अवळ कडॆगे तळ्ळिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दत्तरक्षाप्रतिसरामन्वालम्भनशोभनाम् ।  
@@ -159,6 +179,11 @@ And containing articles capable of protecting from dangers and decked with ungue
 And she then related all unto Adhiratha of the charioteer caste. And hearing this Adhiratha took away the box from the water-side, and opened it by means of instruments. And then he beheld a boy resembling the morning Sun. And the infant was furnished with golden mail, and looked exceedingly beautiful with a face decked in ear-rings. And thereupon the charioteer, together with his wife, was struck with such astonishment that their eyes expanded in wonder. And taking the infant on his lap, Adhiratha said unto his wife, 'Ever since I was born, O timid lady, I had never seen such a wonder.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ भामिनियु कुतूहलदिंद अदन्नु हिडिदळु मत्तु सूत अधिरथनिगॆ निवेदिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तु कौतूहलात् प्राप्तां ग्राहयामास भाविनी।  
@@ -178,6 +203,11 @@ And she then related all unto Adhiratha of the charioteer caste. And hearing thi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु आ पॆट्टिगॆयन्नु नीरिनिंद मेलक्कॆ ऎत्ति तरिसिदनु. यंत्रगळिंद अदन्नु ऒडॆदु तॆरॆयलु अल्लि तरुण आदित्यनंतिरुव, बंगारद कवचवन्नु धरिसिद्द, थळथळिसुत्तिद्द कुंडलगळिंद विराजिसुत्तिद्द मुखद बालकनन्नु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,6 +265,11 @@ This child that hath come to us must be of celestial birth.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सूतन मत्तु अवन पत्निय कण्णुगळु आश्चर्यदिंद अरळिदवु. अवनन्नु तन्न तॊडॆयमेलिरिसिकॊंडु पत्निगॆ ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सूतो भार्यया सार्धं विम्मयोत्फुल्ललोचनः।  
@@ -264,6 +299,11 @@ This child that hath come to us must be of celestial birth.
 <details><summary>Ganguli</summary>
 
 Surely, sonless as I am, it is the gods that have sent him unto me!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भीरु! भामिनी! हुट्टिदागिनिंद ई वरॆगॆ इंथह अद्भुतवन्नु नोडिरलिल्ल. नमगागिये ई देवगर्भवु बंदिदॆ ऎंदु ननगन्निसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -302,6 +342,11 @@ Surely, sonless as I am, it is the gods that have sent him unto me!'
 Saying this, O lord of earth, he gave the infant to Radha. And thereat, Radha adopted, according to the ordinance, that child of celestial form and divine origin, and possessed of the splendour of the filaments of the lotus and furnished with excellent grace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मक्कळिल्लदवर पुत्रनिवनु. देवतॆगळे ननगॆ कॊट्टिद्दुदु ऎन्नुवुदु निश्चित.” महीपते! हीगॆ हेळि आ मगनन्नु राधॆगॆ कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनपत्यस्य पुत्रोऽयं देवैर्दत्तो ध्रुवं मम।  
@@ -322,6 +367,11 @@ Saying this, O lord of earth, he gave the infant to Radha. And thereat, Radha ad
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राधॆयु आ कमलगर्भदंतॆ बॆळगुत्तिरुव, देवगर्भ, श्रीयिंद आवृतनागिद्द आ दिव्यरूपि पुत्रनन्नु विधिवत्तागि स्वीकरिसिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -355,6 +405,11 @@ Saying this, O lord of earth, he gave the infant to Radha. And thereat, Radha ad
 And duly reared by her, that child endued with great prowess began to grow up.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळु अवनन्नु विधिवत्तागि बॆळसिदळु. अवनू वीर्यवंतनागि बॆळॆदनु. अवन नंतर अवळु इतर पुत्ररन्नू पडॆदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुपोष चैनं विधिवद् ववृधे स च वीर्यवान्।  
@@ -378,6 +433,11 @@ And duly reared by her, that child endued with great prowess began to grow up.
 <details><summary>Ganguli</summary>
 
 And after Karna's adoption, Adhiratha had other sons begotten by himself. And seeing the child furnished with bright mail and golden ear-rings, the twice-born ones named him Vasusena. And thus did that child endued with great splendour and immeasurable prowess became the son of the charioteer, and came to be known as Vasusena and Vrisha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बंगारद कवचगळन्नु मत्तु हेमकुंडलगळन्नु धरिसिद्द आ बालकनन्नु नोडि द्विजरु अवन हॆसरन्नु वसुषेण ऎंदिट्टरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -405,6 +465,11 @@ And after Karna's adoption, Adhiratha had other sons begotten by himself. And se
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति अमितविक्रमि प्रभुवु सूतपुत्रत्ववन्नु पडॆदु वसुषेण ऎंदु, वृष ऎंदू ख्यातनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स सूतपुत्रत्वं जगामामितविक्रमः।  
@@ -424,6 +489,11 @@ And after Karna's adoption, Adhiratha had other sons begotten by himself. And se
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूतन आ ज्येष्ठपुत्रनु अंगगळल्लि वीर्यवंतनागि बॆळॆदनु. पृथॆयु अवन दिव्य कवचद कुरितु चाररिंद तिळिदुकॊंडळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -455,6 +525,11 @@ And after Karna's adoption, Adhiratha had other sons begotten by himself. And se
 And Pritha learnt through spies that her own son clad in celestial mail was growing up amongst the Angas as the eldest son of a charioteer (Adhiratha). And seeing that in process of time his son had grown up, Adhiratha sent him to the city named after the elephant.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूत अधिरथनु तन्न मगनु कालक्कॆ तक्कंतॆ बॆळॆदिद्दुदन्नु नोडि वारणावत पुरक्कॆ कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूतस्त्वधिरथः पुत्रं विवृद्धं समयेन तम्।  
@@ -478,6 +553,13 @@ And Pritha learnt through spies that her own son clad in celestial mail was grow
 <details><summary>Ganguli</summary>
 
 And there Karna put up with Drona, for the purpose of learning arms. And that powerful youth contracted a friendship with Duryodhana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवनु अस्त्रगळिगागि द्रोणन बळिहोदनु. मत्तु आ वीर्यवंतनु दुर्योधनन सख्यदल्लि बंदनु[^bmr_03_293_293_1].
+
+[^bmr_03_293_293_1]: कर्णनु दुर्योधनन सख्यदल्लि बरुव विषयवु आदि पर्वद अध्याय 126रल्लि बंदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -508,6 +590,13 @@ And there Karna put up with Drona, for the purpose of learning arms. And that po
 <details><summary>Ganguli</summary>
 
 And having acquired all the four kinds of weapons from Drona, Kripa, and Rama, he became famous in the world as a mighty bowman.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु चतुर्विध संग्रामवन्नु द्रोणनिंद, कृपनिंद मत्तु रामनिंद पडॆदु[^bmr_03_293_293_2] लोकदल्लि महा बिल्लुगारनॆंदु ख्यातिगॆ बंदनु.
+
+[^bmr_03_293_293_2]: परशुरामनिंद कर्णनु अस्त्रगळन्नु पडॆदुकॊंड विषयवन्नु नारदनु युधिष्ठिरनिगॆ तिळिसुव प्रसंगवु शांति पर्वद अध्याय 3रल्लि बरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -546,6 +635,11 @@ And having acquired all the four kinds of weapons from Drona, Kripa, and Rama, h
 And after having contracted a friendship with Dhritarashtra's son, he became intent on injuring the sons of Pritha. And he was always desirous of fighting with the high-souled Falguna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धार्तराष्ट्ररन्नु सेरिकॊंडु पार्थर वैरियागि निंतनु. महात्म फल्गुननॊंदिगॆ नित्यवू युद्धक्कागि कायुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संधाय धार्तराष्ट्रेण पार्थानां विप्रिये रतः।  
@@ -569,6 +663,11 @@ And after having contracted a friendship with Dhritarashtra's son, he became int
 <details><summary>Ganguli</summary>
 
 And, O king, ever since they first saw each other, Karna always used to challenge Arjuna, and Arjuna, on his part, used to challenge him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अवनिगॆ यावागलू अर्जुननॊंदिगॆ स्पर्धॆयिरुत्तित्तु. अर्जुननू कूड कर्णनन्नु हागॆये काणुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -626,6 +725,11 @@ This, O foremost of kings, was without doubt, the secret known to the Sun, viz.,
 And beholding him decked with his ear-rings and mail, Yudhishthira thought him to be unslayable in fight, and was exceedingly pained at it. And when, O foremost of monarchs, Karna after rising from the water, used at mid-day to worship the effulgent Surya with joined hands, the Brahmanas used to solicit him for wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु कुंडलगळिंद मत्तु कवचदिंद समन्वितनागिरुवुदन्नु कंडु मत्तु समरदल्लि अवध्यनॆंदु तिळिदु युधिष्ठिरनु परितपिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तु कुण्डलिनं दृष्ट्‌वा वर्मणा च समन्वितम्।  
@@ -651,6 +755,11 @@ And beholding him decked with his ear-rings and mail, Yudhishthira thought him t
 <details><summary>Ganguli</summary>
 
 And at that time there was nothing that he would not give away to the twice-born ones. And Indra, assuming the guise of a Brahmana, appeared before him (at such a time) and said, 'Give me!' And thereupon Radha's son replied unto him, 'Thou art welcome!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! मध्याह्नवु प्राप्तवागलु अवनु भानुमंत दिवाकरनन्नु कैमुगिदु नीरिनल्लि निंतु स्तुतिसलु अल्लि ब्राह्मणरु धनक्कागि कायुत्ता निंतिरुत्तिद्दरु. आ समयदल्लि द्विजरु एनन्नु केळिदरू अवनु कॊडदे इरुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -683,6 +792,11 @@ And at that time there was nothing that he would not give away to the twice-born
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग इंद्रनु ब्राह्मणनागि “भिक्षांदेहि!” ऎंदु निंतुकॊळ्ळलु निनगॆ स्वागत ऎंदु राधेयनु अवनिगॆ उत्तरिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमिन्द्रो ब्राह्मणो भूत्वा भिक्षां देहीत्युपस्थितः।  
@@ -692,6 +806,11 @@ And at that time there was nothing that he would not give away to the twice-born
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इन्द्र भी उसी समय ब्राह्मण बनकर वहाँ उपस्थित हुए और बोले—‘मुझे भिक्षा दो।’ यह सुनकर राधानन्दन कर्णने उत्तर दिया—‘विप्रवर! आपका स्वागत है’॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि कुंडलाहरण पर्वदल्लि राधाकर्णप्राप्तियल्लि इन्नूरातॊंभत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -18,6 +18,11 @@ title_full = "196 व्यासजीका द्रुपदको पाण
 
 व्यासजीका द्रुपदको पाण्डवों तथा द्रौपदीके पूर्वजन्मकी कथा सुनाकर दिव्य दृष्टि देना और द्रुपदका उनके दिव्य रूपोंकी झाँकी करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+हिंदॆ देवलोकदल्लि नडॆद घटनॆगळन्नू, पांडवरु ऐवरु इंद्ररॆन्नुवुदन्नू हेळि व्यासनु द्रुपदनिगॆ अवरन्नु तोरिसुवुदु (1-40). द्रौपदिय पूर्वजन्मवृत्तांतवन्नु हेळुवुदु (41-49).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "196 व्यासजीका द्रुपदको पाण
 (Vaivahika Parva continued)
 
 "Vaisampayana said, 'Vyasa continued, 'In days of yore, the celestials had once commenced a grand sacrifice in the forest of Naimisha. At that sacrifice, O king, Yama, the son of Vivaswat, became the slayer of the devoted animals.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “राजन्! बहळ हिंदॆ देवतॆगळु नैमिषारण्यद सत्रवॊंदरल्लि उपस्थितरिद्दरु. वैवस्वतनु अदरल्लि ऋत्विकनागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _व्यासजीने कहा—_ पांचालनरेश! प�
 <details><summary>Ganguli</summary>
 
 Yama, thus employed in that sacrifice, did not (during that period), O king, kill a single human being. Death being suspended in the world, the number of human beings increased very greatly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! दीक्षॆगॊंडिद्द आ समयदल्लि यमनु प्रजॆगळ्यारन्नू कॊल्ललिल्ल. हागागि कालद हॊडॆत मत्तु मरणदिंद तप्पिसिकॊंड प्रजॆगळु हॆच्चिन संख्यॆयल्लि वर्धिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -108,6 +123,13 @@ Yama, thus employed in that sacrifice, did not (during that period), O king, kil
 <details><summary>Ganguli</summary>
 
 Then Soma and Sakra and Varuna and Kuvera, the Sadhyas, the Rudras, the Vasus, the twin Aswins,--these and other celestials went unto Prajapati, the Creator of the universe. Struck with fear for the increase of the human population of the world they addressed the Master of creation and said, 'Alarmed, O lord, at the increase of human beings on earth, we come to thee for relief. Indeed, we crave thy protection.' Hearing those words the Grandsire said, 'Ye have little cause to be frightened at this increase of human beings. Ye all are immortal. It behoveth you not to take fright at human beings.' The celestials replied, 'The mortals have all become immortal. There is no distinction now between us and them. Vexed at the disappearance of all distinction, we have come to thee in order that thou mayest distinguish us from them.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग शक्र, वरुण, कुबेर, साध्यरु, रुद्ररु, वसुगळु, अश्विनियरु मत्तु अन्य देवतॆगळु भुवन प्रजापतिय बळि होगि सेरिदरु.
+
+अल्लि समेतराद अवरु लोकगुरुविगॆ हेळिदरु: “मनुष्यरु वृद्धियागुत्तिरुवुदरन्नु नोडिदरॆ नमगॆ तीव्र भयवुंटागिदॆ. आ भयदिंद नडुगुत्ता, सुखवन्नरसुत्ता निन्न शरणरागि नावॆल्लरू बंदिद्देवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -154,6 +176,11 @@ Then Soma and Sakra and Varuna and Kuvera, the Sadhyas, the Rudras, the Vasus, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “अमररागिरुव नीवॆल्लरू मनुष्यरिंद एकॆ भयपडबेकु? मर्त्यरिंद निमगॆ ऎंदू भयवागदिरलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं वो भयं मानुषेभ्यो यूयं सर्वे यदामराः।  
@@ -178,6 +205,11 @@ _ब्रह्माजीने कहा—_ तुम्हें मनु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु हेळिदरु: “मर्त्यरु अमर्त्यरागिद्दुदरिंद नम्मीर्वरल्लि व्यत्यासवे इल्लदंतागिदॆ. नम्मीर्वरल्लि व्यत्यासविरबेकॆंदु केळिकॊंडे नावु निन्नल्लिगॆ बंदिद्देवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -215,6 +247,13 @@ _देवता बोले—_ जो मरणशील थे, वे अ�
 The Creator then said, 'The son of Vivaswat is even now engaged in the grand sacrifice. It is for this that men are not dying. But when Yama's work in connection with the sacrifice terminates, men will again begin to die as before. Strengthened by your respective energies, Yama will, when that time comes, sweep away by thousands the inhabitants on earth who will scarcely have then any energy left in them.'
 
 "Vyasa continued, 'Hearing these words of the first-born deity, the celestials returned to the spot where the grand sacrifice was being performed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “वैवस्वतनु सत्रदल्लि मग्ननागिद्दानॆ. आदुदरिंदले मनुष्यरु सायुत्तिल्ल. एकाग्रचित्तदिंद आ कार्यगळॆल्लवन्नू मुगिसिद नंतर आ अंतकालनु अवरिद्दल्लिगॆ हिंदिरुगुत्तानॆ.
+
+निम्म वीर्यगळिंद प्रचोदनॆगॊंड वैवस्वतन देहवु पुष्टियागुत्तदॆ. आग अवनु नररल्लि हिंदिरुगि कालवु अंत्यवागुत्तदॆयो ऎन्नुवंतॆ बहुजनर नाशमाडुत्तानॆ3.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -283,6 +322,11 @@ _भगवान् ब्रह्माजीने कहा—_ सूर्
 And the mighty one sitting by the side of the Bhagirathi saw a (golden) lotus being carried along by the current. And beholding that (golden) lotus, they wondered much. And amongst them, that foremost of celestials, viz., Indra, desirous of ascertaining whence it came, proceeded up along the course of the Bhagirathi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “पूर्वजन देववाक्यवन्नु केळिद महाबलि देवतॆगळु, देवतॆगळु यज्ञमाडुत्तिरुव स्थळक्कॆ होगि ऒट्टिगे कुळितुकॊंडरु. आग अवरु भागीरथियल्लि तेलुत्तिद्द ऒंदु पुंडरीकवन्नु कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु ते पूर्वजदेववाक्यं  
@@ -314,6 +358,11 @@ And reaching that spot whence the goddess Ganga issues perennially, Indra beheld
 "Vyasa continued, 'The woman thereupon answered, 'O Sakra, thou mayest know who I am and why, unfortunate that I am, I weep, if only, O chief of the celestials, thou comest with me as I lead the way. Thou shall then see what it is I weep for." Hearing these words of the lady, Indra followed her as she led the way. And soon he saw, not far off from where he was, a handsome youth with a young lady seated on a throne placed on one of the peaks of Himavat and playing at dice. Beholding that youth, the thief of the celestials said, 'Know, intelligent youth, that this universe is under my sway.' Seeing, however, that the person addressed was so engrossed in dice that he took no notice of what he said, Indra was possessed by anger and repeated, 'I am the lord of the universe. The youth who was none else than the god Mahadeva (the god of the gods), seeing Indra filled with wrath, only smiled, having cast a glance at him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु नोडिद अवरु विस्मितरादरु. अवरल्लि शूर इंद्रनु अल्लिगॆ होदनु. सतत हरियुव गंगॆयल्लि अवनु अग्निसमान ओर्व स्त्रीयन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्‌वा च तद् विस्मितास्ते बभूवु-  
@@ -343,6 +392,11 @@ And reaching that spot whence the goddess Ganga issues perennially, Indra beheld
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जलार्थिनियाद अवळु देवि गंगॆयल्लि इळिदु निंतु अळुत्तिद्दाग अवळ कण्णीरु नीरिनल्लि बिद्दु कांचनद कमलगळागि तेलुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तत्र योषा रुदती जलार्थिनी  
@@ -371,6 +425,11 @@ And reaching that spot whence the goddess Ganga issues perennially, Indra beheld
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ अद्भुतवन्नु नोडिद वज्रियु अवळ बळिबंदु अवळन्नु प्रश्निसिदनु: “नीनु यारु मत्तु याव कारणक्कागि नीनु अळुत्तिरुवॆ? निनगॆ इष्टवादरॆ सत्यवेनॆंदु हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +465,11 @@ And reaching that spot whence the goddess Ganga issues perennially, Indra beheld
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयु हेळिदळु: “शक्र! नानु यारु मत्तु याव कारणक्कागि मंदभाग्यॆ नानु रोदिसुत्तिद्देनॆ ऎंदु निनगॆ तिळिदिरले बेकु. राजन्! नानु मुंदॆ होगुत्तेनॆ. नीनु नन्नन्नु हिंबालिसि बा. नानु एकॆ अळुत्तिद्देनॆ ऎन्नुवुदन्नु नीने नोडुवॆयंतॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं वेत्स्यसे मामिह यास्मि शक्र  
@@ -434,6 +498,11 @@ _युवती बोली—_ देवराज इन्द्र! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “अवळु मुंदॆ होगुत्तिरलु अवनु अवळन्नु हिंबालिसिदनु. अल्लिये हत्तिरद पर्वत शिखरदल्लि सिंहासनदल्लि कुळितु युवतियर जॊतॆ पगडॆयाडुत्तिद्द ओर्व सुंदर तरुणनन्नु अवनु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -476,6 +545,11 @@ _व्यासजी कहते हैं—_ राजन्! यों क
 At that glance, however, the chief of the celestials was at once paralysed and stood there like a stake.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु पगडॆयाटदल्लि मग्ननागिद्दुदन्नु कंडु सिट्टिगॆद्दु हेळिदनु: “नानु देवराजनॆंदु तिळि. विश्व भुवनवॆल्ल नन्न वशदल्लिदॆ. नाने ऒडॆय.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीद् देवराजो ममेदं  
@@ -514,6 +588,11 @@ At that glance, however, the chief of the celestials was at once paralysed and s
 <details><summary>Ganguli</summary>
 
 When the game at dice was over, Isana addressing the weeping woman said, 'Bring Sakra hither, for I shall soon so deal with him that pride may not again enter his heart.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ देवनु क्रुद्ध शक्रनन्नु नोडि निधानवागि मुगुळ्नक्कु दिट्टिसि नोडिदनु. अवन नोटदडियल्लि देवराजनु संस्तंभितनागि स्थाणुविनंतॆ अल्लिये निंतु बिट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -556,6 +635,11 @@ When the game at dice was over, Isana addressing the weeping woman said, 'Bring 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्रीडॆयल्लि उत्साहवन्नु कळॆदुकॊंड अवनु रोदिसुत्तिरुव देवियल्लि हेळिदनु: “अवनन्नु नन्न हत्तिर करॆदुकॊंडु बा. अवनु तन्न दर्पदिंद इन्नू हॆच्चु आवेशगॊळ्ळद हागॆ नोडिकॊळ्ळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा तु पर्याप्तमिहास्य क्रीडया  
@@ -595,6 +679,11 @@ When the game at dice was over, Isana addressing the weeping woman said, 'Bring 
 As soon as Sakra was touched by that woman, the chief of the celestials with limbs paralysed by that touch, fell down on the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळ स्पर्षमात्रदिंदले शक्रनु तन्न अंगांगगळु शक्तियन्ने कळॆदुकॊंडंतागि धरणियमेलॆ कुसिदु बिद्दनु. उग्रतेजस्वि आ भगवाननु अवनिगॆ हेळिदनु: “शक्र! इन्नु ऎंदू पुनः हीगॆ माडबेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शक्रः स्पृष्टमात्रस्तया तु  
@@ -622,6 +711,11 @@ As soon as Sakra was touched by that woman, the chief of the celestials with lim
 <details><summary>Ganguli</summary>
 
 The illustrious Isana of fierce energy then said unto him, 'Act not, O Sakra, ever again in this way. Remove this huge stone, for thy strength and energy are immeasurable, and enter the hole (it will disclose) where await some others possessing the splendour of the sun and who are all like unto thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बल मत्तु वीर्यदल्लि अप्रमेय नीनु ई महाद्रिराजनन्नु तळ्ळि उरुळिसु. उरुळिसिद नंतर अदर मध्यवन्नु प्रवेशिसु. अल्लि निन्नंतॆ सूर्यभास इतररन्नु काणुत्तीयॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -667,6 +761,11 @@ The illustrious Isana of fierce energy then said unto him, 'Act not, O Sakra, ev
 Indra, then, on removing that stone, beheld a cave in the breast of that king of mountains, within which were four others resembling himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महागिरिय शिखरवन्नु उरुळिसि, अल्लि तन्न कांतियन्नु होलुव इतररन्नु नोडिदनु. अदन्नु नोडि अवनु “नानू इवर हागॆ आगिबिडुत्तेनॆये?” ऎंदु दुःखितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तद् विवृत्य विवरं महागिरे-  
@@ -694,6 +793,11 @@ Indra, then, on removing that stone, beheld a cave in the breast of that king of
 <details><summary>Ganguli</summary>
 
 Beholding their plight, Sakra became seized with grief and exclaimed, 'Shall I be even like these?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग कुपित देव गिरीशनु कण्णुगळन्नु तिरुगिसुत्ता वज्रपाणिगॆ हेळिदनु: “शतक्रतो! निन्न हुडुगाटिकॆयल्लि नन्नन्नु अवमानिसिद्दुदरिंद नीनू ई बिलवन्नु प्रवेशिसु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -730,6 +834,11 @@ Beholding their plight, Sakra became seized with grief and exclaimed, 'Shall I b
 Then the god Girisha, looking full at Indra with expanded eyes, said in anger, 'O thou of a hundred sacrifices, enter this cave without loss of time, for thou hast from folly insulted me.' Thus addressed by the lord Isana, the chief of the celestials, in consequence of that terrible imprecation, was deeply pained, and with limbs weakened by fear trembled like the wind-shaken leaf of a Himalayan fig.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभुवु ई रीति हेळिद नंतर देवराजनु आ शापदिंद नडुगिदनु. अवन अंगांगगळु पर्वत शिखरद मेलिद्द अश्वत्थ वृक्षद ऎलॆगळु भिरुगाळिगॆ सिलुकिदरॆ हेगो हागॆ तत्तरिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तस्त्वेवं विभुना देवराजः  
@@ -758,6 +867,11 @@ Then the god Girisha, looking full at Indra with expanded eyes, said in anger, '
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवनु कैजोडिसि, मुखवन्नु कॆळमाडि, ऒम्मिंदॊम्मिगे बंद मातुगळन्नु केळि कंपिसुत्ता आ बहुरूपि उग्रनिगॆ हेळिदनु: “भगवन्! इंदु इदरिंद बिडुगडॆयन्नु तोरिसु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -805,6 +919,11 @@ Then the god Girisha, looking full at Indra with expanded eyes, said in anger, '
 And cursed unexpectedly by the god owning a bull for his vehicle, Indra, with joined hands and shaking from head to foot, addressed that fierce god of multi-form manifestations, saving, 'Thou art, O Bhava, the over-looker of the infinite Universe!' Hearing these words the god of fiery energy smiled and said, 'Those that are of disposition like thine never obtain my grace. These others (within the cave) had at one time been like thee. Enter thou this cave, therefore, and lie there for some time. The fate of you all shall certainly be the same.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ उग्रधन्वियु नगुत्ता हेळिदनु: “हीगॆ नडॆदुकॊळ्ळुववरिगॆ इल्लिंद बिडुगडॆये इल्ल. मुंदॆ इवरू कूड निन्नंतॆ आगुत्तारॆ. आदुदरिंद ई गुहॆयन्नु प्रवेशिसि अल्लिये इरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीदुग्रवर्चाः प्रहस्य  
@@ -847,6 +966,11 @@ And cursed unexpectedly by the god owning a bull for his vehicle, Indra, with jo
 <details><summary>Ganguli</summary>
 
 All of you shall have to take your birth in the world of men, where, having achieved many difficult feats and slaying a large number of men, ye shall again by the merits of your respective deeds, regain the valued region of Indra. Ye shall accomplish all I have said and much more besides, of other kinds of work.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निमगॆल्ल इदरिंद बिडुगडॆ दॊरॆयुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल. नीवॆल्लरू मनुष्य योनियन्नु प्रवेशिसि, अल्लि बहळष्टु कष्टकर्मगळन्नु अनुभविसि, बेरॆ हलवारु जनरन्नु संहरिसि, पुनः इंद्रलोकवन्नु तॆरळुत्तीरि. निम्मदे कर्मगळिंद ई महालोकवन्नु पडॆदिद्दीरि. नानु हेळिद इवॆल्लवन्नू माडबेकागुत्तदॆ. इदल्लदे बेरेनू आगुवुदिल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -892,6 +1016,11 @@ All of you shall have to take your birth in the world of men, where, having achi
 <details><summary>Ganguli</summary>
 
 Then those Indras, of their shorn glory said, 'We shall go from our celestial regions even unto the region of men where salvation is ordained to be difficult of acquisition.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पूर्वेंद्ररु हेळिदरु: “देवलोकदिंद मोक्षवु दुराधरवॆंदु विहितवागिरुव मानुष लोकक्कॆ नावु होगुत्तेवॆ. आदरॆ धर्म, वायु, मघवत् मत्तु अश्विनी देवतॆगळु नम्मन्नु नम्म तायियिंद पडॆयबेकु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -987,6 +1116,11 @@ Fighting with men by means of both celestial and human weapons, we shall again c
 "Vyasa continued, 'Hearing these words of the former Indras, the wielder of the thunderbolt once more addressed that foremost of gods, saying, 'Instead of going myself, I shall, with a portion of my energy, create from myself a person for the accomplishment of the task (thou assignest) to form the fifth among these!' Vishwabhuk, Bhutadhaman, Sivi of great energy, Santi the fourth, and Tejaswin, these it is said were the five Indras of old. And the illustrious god of the formidable bow, from his kindness, granted unto the five Indras the desire they cherished.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “ई मातुगळन्नु केळिद वज्रपाणियु देवश्रेष्ठनल्लि पुनः हेळिदनु: “ई कार्यगळन्नु नॆरवेरिसुव अवरल्लिय ऐदनॆय पुरुषनन्नु नन्न वीर्यदिंद मगनन्नागि पडॆयुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा वज्रपाणिर्वचस्तु  
@@ -1023,6 +1157,11 @@ _व्यासजी कहते हैं—_ राजन्! पूर्�
 <details><summary>Ganguli</summary>
 
 And he also appointed that woman of extraordinary beauty, who was none else than celestial Sri (goddess of grace) herself, to be their common wife in the world of men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उग्रधन्वि भगवंतनु अवर इष्टवन्नु अवरु केळिदहागॆये अनुग्रहिसिदनु. लोककांतॆ श्रीये मनुष्यलोकदल्लि अवर भार्यॆयागलॆंदु अप्पणॆ माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1062,6 +1201,11 @@ And he also appointed that woman of extraordinary beauty, who was none else than
 <details><summary>Ganguli</summary>
 
 Accompanied by all those Indras, the god Isana then went unto Narayana of immeasurable energy, the Infinite, the Immaterial, the Uncreate, the Old, the Eternal, and the Spirit of these universes without limits. Narayana approved of everything. Those Indras then were born in the world of men. And Hari (Narayana) took up two hairs from his body, one of which hairs was black and the other white.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर जॊतॆगे आ देवनु अप्रमेय नारायणनल्लि सेरिकॊंडनु. अवनू कूड ऎल्लवू हागॆये आगलॆंदु अनुमोदिसिदनु. नंतर ऎल्लरू धरणियल्लि जनिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1140,6 +1284,11 @@ Accompanied by all those Indras, the god Isana then went unto Narayana of immeas
 And those two hairs entered the wombs of two of the Yadu race, by name Devaki and Rohini. And one of these hairs viz., that which was white, became Valadeva. And the hair that was black was born as Kesava's self, Krishna. And those Indras of old who had been confined in the cave on the Himavat are none else than the sons of Pandu, endued with great energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग हरियु तन्न शिरदिंद ऎरडु कूदलुगळन्नु कित्तनु. अदरल्लि ऒंदु बिळियागित्तु. इन्नॊंदु कप्पागित्तु. ई कूदलुगळु यदु कुलद स्त्रीयराद रोहिणि मत्तु देवकियरन्नु प्रवेशिसिदवु. अवुगळल्लि ऒंदु बलदेवनायितु. ऎरडने कप्पु बण्णद्दु केशवनागि जनिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ चापि केशौ निविशेतां यदूनां  
@@ -1178,6 +1327,11 @@ And those two hairs entered the wombs of two of the Yadu race, by name Devaki an
 And Arjuna amongst the Pandavas, called also Savyasachin (using both hands with equal dexterity) is a portion of Sakra.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पर्वत कणिवॆय गुहॆयल्लि बंधिगळागिद्द पूर्व शक्ररे इल्लि वीर्यवंत पांडवरागि जनिसिद्दारॆ. पांडव सव्यसाचियु शक्रन अंशदवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये ते पूर्वं शक्ररूपा निबद्धा-  
@@ -1209,6 +1363,13 @@ And Arjuna amongst the Pandavas, called also Savyasachin (using both hands with 
 <details><summary>Ganguli</summary>
 
 "Vyasa continued, 'Thus, O king, they who have been born as the Pandavas are none else than those Indras of old. And the celestial Sri herself who had been appointed as their wife is this Draupadi of extraordinary beauty. How could she whose effulgence is like that of the sun or the moon, whose fragrance spreads for two miles around, take her birth in any other than an extraordinary way, viz., from within the earth, by virtue of the sacrificial rites? Unto thee, O king, I cheerfully grant this other boon in the form of spiritual sight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! पूर्वदल्लि इंद्ररागिद्दवरे पांडवरागि हुट्टिद्दारॆ. पूर्वदल्लिये इवर पत्नियागलॆंदु निर्धरिसल्पट्ट लक्ष्मियु दिव्यरूपि द्रौपदियागि जनिसिद्दाळॆ.
+
+दैवयोगद हॊरतु बेरॆ हेगॆ कर्मांतरदल्लि महीतलदिंद सोमसूर्यप्रकाशद रूप मत्तु कोशमात्रदवरॆगॆ पसरिसुव सुगंधवन्नु हॊंदिद स्त्रीयु उद्भविसबल्लळु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1257,6 +1418,11 @@ And Arjuna amongst the Pandavas, called also Savyasachin (using both hands with 
 Behold now the sons of Kunti endued with their sacred and celestial bodies of old!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरेंद्र! प्रीतिपूर्वकवागि निनगॆ अद्भुत वरवन्नु नीडुत्तेनॆ. दिव्य चक्षुगळिंद कुंतीपुत्ररन्नु अवर पुण्य दिव्य पूर्व देहरूपगळल्लि नोडु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं चान्यत् प्रीतिपूर्वं नरेन्द्र  
@@ -1296,6 +1462,11 @@ Behold now the sons of Kunti endued with their sacred and celestial bodies of ol
 "Vaisampayana continued, 'Saying this, that sacred Brahmana Vyasa of generous deeds, by means of his ascetic power, granted celestial sight unto the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “परम उदारकर्मि शुचि विप्र व्यासनु तन्न तपस्सिनिंद राजनिगॆ दिव्य दृष्टियन्नु नीडिदनु. राजनु अवरॆल्लरन्नू अवर पूर्वदेहदल्लि हेगिद्दरो हागॆ नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो व्यासः परमोदारकर्मा  
@@ -1330,6 +1501,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Thereupon the king beheld all the Pandavas endued with their former bodies. And the king saw them possessed of celestial bodies, with golden crowns and celestial garlands, and each resembling Indra himself, with complexions radiant as fire or the sun, and decked with every ornament, and handsome, and youthful, with broad chests and statures measuring about five cubits.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिव्य हेमकिरीटमालॆगळन्नु धरिसि, पावकादित्य वर्णिगळाद, आभरणगळन्नु धरिसिद्द, विशाल ऎदॆगळ, ऎत्तरवागि, इंद्ररंतिद्द प्रतियॊब्ब युवकनन्नू नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दिव्यान् हेमकिरीटमालिनः  
@@ -1362,6 +1538,11 @@ Thereupon the king beheld all the Pandavas endued with their former bodies. And 
 <details><summary>Ganguli</summary>
 
 Endued with every accomplishment, and decked with celestial robes of great beauty and fragrant garlands of excellent making the king beheld them as so many three-eyed gods (Mahadeva), or Vasus, or Rudras, or Adityas themselves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मलिनवागद दिव्य सुवर्ण वस्त्रगळन्नु धरिसिद्द, आरिसिद्द मालॆगळिंद अतीव शोभायमानराद, साक्षात् मुक्कण्णनो अथवा दिव्य वसवरो ऎंदु तोरुत्तिद्द, आदित्यरंतॆ सर्वगुणोपपन्नराद, अभिरूपि आ पूर्वेंद्ररन्नु नोडिद राज द्रुपदनु विस्मितनू संप्रीतनू आदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1428,6 +1609,11 @@ And observing the Pandavas in the forms of those Indras of old, and Arjuna also 
 And the monarch wondered much on beholding that manifestation of celestial power under deep disguise. The king looking at his daughter, that foremost of women endued with great beauty, like unto a celestial damsel and possessed of the splendour of fire or the moon, regarded her as the worthy wife of those celestial beings, for her beauty, splendour and fame.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिवेंद्रनु अप्याप्रमेय दिव्य मायॆयिंद अवर रूपतेजस्सु मत्तु यशस्सन्नु होलुव आ रूपिणि श्रीयन्नू नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां चैवाग्र्यां स्त्रियमतिरूपयुक्तां  
@@ -1457,6 +1643,11 @@ And the monarch wondered much on beholding that manifestation of celestial power
 And beholding that wonderful sight, the monarch touched the feet of Satyavati's son, exclaiming, 'O great Rishi, nothing is miraculous in thee!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महादाश्चर्य रूपवन्नु नोडि प्रसन्ननाद अवनु सत्यवतीसुतन पादगळन्नु हिडिदु “परमर्षि! निनगॆ इदु अद्भुतवेनल्ल!” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तद् दृष्ट््वा महदाश्चर्यरूपं  
@@ -1484,6 +1675,11 @@ And beholding that wonderful sight, the monarch touched the feet of Satyavati's 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “ऒम्मॆ यावुदो तपोवनदल्लि महात्मनोर्वन मगळिद्दळु. सती रूपवतियागिद्दरू आ कन्यॆगॆ पतियु दॊरॆयलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसीत् तपोवने काचिदृषेः कन्या महात्मनः।  
@@ -1503,6 +1699,11 @@ _व्यासजीने कहा—_ राजन्! (अपनी पु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बेरॆयवरु हेळुवंतॆ अवळु उग्र तपस्सिनिंद शंकरनन्नु तृप्तिपडिसिदळु. प्रीत ईश्वरनु तानागिये “निनगिष्ट वरवन्नु केळु!” ऎंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1527,6 +1728,11 @@ _व्यासजीने कहा—_ राजन्! (अपनी पु
 <details><summary>Ganguli</summary>
 
 The Rishi then cheerfully continued, 'In a certain hermitage there was an illustrious Rishi's daughter, who, though handsome and chaste, obtained not a husband.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वरद ईश्वर देवनल्लि आ कन्यॆयु “सर्वगुणोपेत पतियन्नु बयसुत्तेनॆ!” ऎंदु पुनः पुनः केळिकॊंडळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1560,6 +1766,11 @@ The Rishi then cheerfully continued, 'In a certain hermitage there was an illust
 The maiden gratified, by severe ascetic penances, the god Sankara (Mahadeva). The lord Sankara, gratified at her penances, told her himself. 'Ask thou the boon thou desirest' Thus addressed, the maiden repeatedly said unto the boon-giving Supreme Lord, 'I desire to obtain a husband possessed of every accomplishment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रीतिमान् देव शंकरनु अवळिगॆ “निनगॆ ऐवरु श्रेष्ठ पतिगळागुत्तारॆ!” ऎंदु वरवन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददौ तस्यै स देवेशस्तं वरं प्रीतमानसः।  
@@ -1583,6 +1794,11 @@ The maiden gratified, by severe ascetic penances, the god Sankara (Mahadeva). Th
 <details><summary>Ganguli</summary>
 
 Sankara, the chief of the gods, gratified with her, gave her the boon she asked, saying, 'Thou shall have, amiable maiden, five husbands.' The maiden, who had succeeded in gratifying the god, said again, 'O Sankara, I desire to have from thee only one husband possessed of every virtue?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुनः पूजिसुत्ता अवळु देवनिगॆ हेळिदळु: “निन्निंद नानु ऒब्बने गुणोपेत पतियन्नु केळुत्तिद्देनॆ.” आग आ प्रीतात्म देवदेवनु पुनः ई शुभवचनगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1612,6 +1828,11 @@ Sankara, the chief of the gods, gratified with her, gave her the boon she asked,
 The god of gods, well-pleased with her, spake again, saying, 'Thou hast, O maiden, addressed me five full times, repeating, 'Give me a husband.' Therefore, O amiable one, it shall even be as thou hast asked. Blessed be thou. All this, however, will happen in a future life of thine!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नीनु नन्नल्लि पतियन्नु कॊडु ऎंदु ऐदु बारि पुनः पुनः केळिकॊंडॆ. भद्रे! अदु हागॆये आगुत्तदॆ. निनगॆ मंगळवागलि. अन्य देहवन्नु सेरिदाग नीनु केळिदंतॆये आगुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां देवदेवः प्रीतात्मा पुनः प्राह शुभं वचः।  
@@ -1639,6 +1860,11 @@ The god of gods, well-pleased with her, spake again, saying, 'Thou hast, O maide
 "Vyasa continued, 'O Drupada, this thy daughter of celestial beauty is that maiden. Indeed, the faultless Krishna sprung from Prishata's race hath been pre-ordained to become the common wife of five husbands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रुपद! अवळे निन्न ई देवरूपिणि मगळागि जनिसिद्दाळॆ. कृष्णा पांचालियु ऐवर पत्नियागियू अनिंदितॆयागिरुत्ताळॆंदु विहितवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रुपदैषा हि सा जज्ञे सुता वै देवरूपिणी।  
@@ -1662,6 +1888,11 @@ The god of gods, well-pleased with her, spake again, saying, 'Thou hast, O maide
 <details><summary>Ganguli</summary>
 
 The celestial Sri, having undergone severe ascetic penances, hath, for the sake of the Pandavas, had her birth as thy daughter, in the course of thy grand sacrifice. That handsome goddess, waited upon by all the celestials, as a consequence of her own acts becomes the (common) wife of five husbands. It is for this that the self-create had created her.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+घोर तपस्सन्नु तपिसि, पांडवरिगागि स्वर्गश्रीयु महामखदल्लि निन्न मगळागि हुट्टिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1691,6 +1922,11 @@ The celestial Sri, having undergone severe ascetic penances, hath, for the sake 
 Having listened to all this, O king Drupada, do what thou desirest.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वयं स्वयंभुवनिंद सृष्टळाद देवतॆगळू बयसुव ई देवपत्नि देवियु ताने माडिद कर्मगळिंद ई ऐवरिगॆ ऒब्बळे पत्नियागुवळु. राजन्! द्रुपद! इदन्नु केळिद नीनु निनगिष्टवादुदन्नु माडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैषा देवी रुचिरा देवजुष्टा  
@@ -1702,6 +1938,11 @@ Having listened to all this, O king Drupada, do what thou desirest.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज द्रुपद! वही यह देवसेवित सुन्दरी देवी अपने ही कर्मसे पाँच पुरुषोंकी एक ही पत्नी नियत की गयी है। स्वयं ब्रह्माजीने इसे देवस्वरूप पाण्डवोंकी पत्नी होनेके लिये रचा है। यह सब सुनकर तुम्हें जो अच्छा लगे, वह करो॥५३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि वैवाहिकपर्वदल्लि पंचेंद्रोपाख्यानदल्लि नूराऎंभत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

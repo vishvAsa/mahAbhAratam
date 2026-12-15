@@ -23,6 +23,11 @@ title_full = "227 देवताओंकी पराजय, खाण्ड�
 
 देवताओंकी पराजय, खाण्डववनका विनाश और मयासुरकी रक्षा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तक्षकनु सुरक्षितनागिद्दानॆ मत्तु कृष्णार्जुनरु अजेयरु ऎंब अशरीरवाणियन्नु केळि इंद्रनु युद्धदिंद हिंदॆ सरिदुदु (1-20). दानव मयनु आर्तनागि सहायवन्नु केळलु अर्जुननु अभयवन्नु नीडिदुदु (21-40).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -37,6 +42,11 @@ title_full = "227 देवताओंकी पराजय, खाण्ड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग बीळुत्तिरुव शैलक्कॆ भयपट्टु खांडववासिगळाद नूरारु दानवरु, राक्षसरु, नागगळु, चिरतॆगळु, करडिगळु, कॊब्बिद आनॆगळु, हुलिगळु, केसरि सिंहगळु, जिंकॆगळु, ऎम्मॆगळु मत्तु इतर भूतजातिगळु हागू पक्षिगळु उद्विग्नरागि चॆल्लापिल्लि ओडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -103,6 +113,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 (Khandava-daha Parva continued)
 
 "Vaisampayana said, 'Then the inhabitants of the forest of Khandava, the Danavas and Rakshasas and Nagas and wolves and bears and other wild animals, and elephants with rent temples, and tigers, and lions with manes and deer and buffaloes by hundreds, and birds, and various other creatures, frightened at the falling stones and extremely anxious, began to fly in all directions. They saw the forest (burning all around) and Krishna and Arjuna also ready with their weapons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बॆंकियु उरियुत्तिरुवुदन्नु नोडुत्ता आयुधगळिंद सिद्धरागिद्द कृष्णरिब्बरू नादशब्ध उत्पातगळिंद अवुगळन्नु काडिसि कॆळगुरिळिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -237,6 +252,11 @@ The forest-dwellers including the Danavas and the Rakshasas, afflicted by that w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जनार्दननु तन्न तेजस्सिनिंद बॆळगुत्तिद्द चक्रवन्नु प्रयोगिसिदनु. अदरिंद दानव निशाचररॊडनॆ आ ऎल्ल क्षुद्र जातियवरू नूरारु संख्यॆगळल्लि तुंडागि क्षणदल्लि बॆंकिगॆ बिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निकृत्ताः शतशः सर्वा निपेतुरनलं क्षणात्।
@@ -259,6 +279,11 @@ The forest-dwellers including the Danavas and the Rakshasas, afflicted by that w
 <details><summary>Ganguli</summary>
 
 Mangled by Krishna's discus, the Asuras were besmeared with blood and fat and looked like evening clouds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णन चक्रदिंद घातराद राक्षसरु तम्म मांस मत्तु रक्तगळिंद आवृतरागि संध्याकालद मोडगळंतॆ तोरुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -292,6 +317,11 @@ Mangled by Krishna's discus, the Asuras were besmeared with blood and fat and lo
 And, O Bharata, he of the Vrishni race moved able like death itself, slaying Pisachas and birds and Nagas and other creatures by thousands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! वार्ष्णेयनु कालनंतॆ सहस्रारु संख्यॆगळल्लि पिशाच, पक्षि, नाग, मत्तु पशुगळन्नु संहरिसुत्ता नडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिशाचान् पक्षिणो नागान् पशूंश्चैव सहस्रशः ॥ ९ ॥  
@@ -321,6 +351,11 @@ And, O Bharata, he of the Vrishni race moved able like death itself, slaying Pis
 <details><summary>Ganguli</summary>
 
 The discus itself, repeatedly hurled from the hands of Krishna, that slayer of all foes, came back to his hands after slaughtering numberless creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमित्रघाति कृष्णनु याव यावाग आ चक्रवन्नु प्रयोगिसिदरू अदु अनेक जीविगळन्नु संहरिसि पुनः पुनः अवन कैगे बंदु सेरुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -354,6 +389,11 @@ The discus itself, repeatedly hurled from the hands of Krishna, that slayer of a
 The face and form of Krishna that soul of every created thing--became fierce to behold while he was thus employed in the slaughter of the Pisachas, Nagas and Rakshasas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ई रीति सर्वसत्वगळन्नु संहरिसुत्तिरलु आ सर्वभूतात्मनु अती उग्ररूपनागि तोरुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तु निघ्नतस्तस्य पिशाचोरगराक्षसान् ॥ ११ ॥  
@@ -380,6 +420,11 @@ The face and form of Krishna that soul of every created thing--became fierce to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि नॆरॆदिद्द सर्व देवतॆगळल्लि अथवा दानवरल्लि युद्धदल्लि कृष्णपांडवरन्नु जयिसुववरु यारू इरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समेतानां च सर्वेषां दानवानां च सर्वशः ॥ १२ ॥  
@@ -405,6 +450,11 @@ The face and form of Krishna that soul of every created thing--became fierce to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुररु यावाग तम्म बलदिंद आ वनवन्नु सुट्टुहोगुवुदरिंद रक्षिसलु मत्तु बॆंकियन्नु आरिसलु साध्यवागलिल्लवो आग अवरु पराङ्मुखरादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -437,6 +487,11 @@ The face and form of Krishna that soul of every created thing--became fierce to 
 No one among the celestials, who had mustered there could vanquish in battle Krishna and Arjuna. When the celestials saw that they could not protect that forest from the might of Krishna and Arjuna by extinguishing that conflagration, they retired from the scene. Then, O monarch, he of a hundred sacrifices (Indra), beholding the immortals retreat, became filled with joy and applauded Krishna and Arjuna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवगणगळु हिंदिरुगि होगुत्तिद्दुदन्नु नोडिद शतक्रतुवु प्रीतनागि कृष्ण-पांडवरन्नु प्रशंसिसुत्ता अल्लिये निंतनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतक्रतुस्तु सम्प्रेक्ष्य विमुखानमरांस्तथा ॥ १४ ॥  
@@ -462,6 +517,11 @@ No one among the celestials, who had mustered there could vanquish in battle Kri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु निवृत्तरागलु शतक्रतुवन्नु उद्देशिसि महागंभीरनिःस्वनदल्लि ऒंदु अशरीरवाणियायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -492,6 +552,11 @@ No one among the celestials, who had mustered there could vanquish in battle Kri
 <details><summary>Ganguli</summary>
 
 And when the celestials gave up the fight, an incorporeal voice, deep and loud, addressing him of a hundred sacrifices, said, 'Thy friend Takshaka, that chief of snakes, hath not been slain! Before the conflagration commenced in Khandava he had journeyed to Kurukshetra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“निन्न सख पन्नगोत्तम तक्षकनु खांडव दहनद कालदल्लि कुरुक्षेत्रक्कॆ होगिरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -526,6 +591,15 @@ And when the celestials gave up the fight, an incorporeal voice, deep and loud, 
 <details><summary>Ganguli</summary>
 
 Know from my words, O Vasava, that Vasudeva and Arjuna are incapable of being vanquished in battle by any one! They are Nara and Narayana--those gods of old heard of in heaven! Thou knowest what their energy is and what their prowess. Invincible in battle, these best of old Rishis are unconquerable by any one in all the worlds!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्र! नन्न मातुगळन्नु केळु! युद्धदल्लि निरतराद वासुदेवार्जुनरन्नु नीनु गॆल्ललु साध्यविल्ल.
+
+अवरु दिवियल्लि विश्रुतराद नर-नारायण देवरुगळु. ई वीरर पराक्रमवेनॆंदु निनगॆ कूड तिळिदिदॆ.
+
+ई दुराधर्ष अजित पुरातन ऋषिसत्तमरन्नु गॆल्ललु सर्व लोकदल्लि यारिगू शक्यविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -567,6 +641,11 @@ Know from my words, O Vasava, that Vasudeva and Arjuna are incapable of being va
 They deserve the most reverential worship of all the celestials and Asuras; of Yakshas and Rakshasas and Gandharvas, of human beings and Kinnaras and Nagas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु यक्ष राक्षस गंधर्व नर किन्नर पन्नगळ सहित सर्व सुरासुररिगॆ पूजनीयरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि सर्वेषु लोकेषु पुराणावृषिसत्तमौ।  
@@ -599,6 +678,11 @@ They deserve the most reverential worship of all the celestials and Asuras; of Y
 Therefore, O Vasava, it behoveth thee to go hence with all the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासव! आदुदरिंद सुरर सहित नीनु इल्लिंद होगबेकु. मत्तु विधिनिर्मित ई खांडव विनाशनवन्नु नोडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादितः सुरैः सार्धं गन्तुमर्हसि वासव ॥ २१ ॥  
@@ -624,6 +708,11 @@ Therefore, O Vasava, it behoveth thee to go hence with all the celestials.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई मातन्नु केळि अदु सत्यवन्ने नुडियुत्तिदॆ ऎन्नुवुदन्नु तिळिद अमरेश्वरनु कोप मत्तु सिडुकन्नु तॊरॆदु दिवक्कॆ तॆरळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -654,6 +743,11 @@ Therefore, O Vasava, it behoveth thee to go hence with all the celestials.
 <details><summary>Ganguli</summary>
 
 The destruction of Khandava hath been ordained by Fate!' Then the chief of the immortals, ascertaining those words to be true abandoned his wrath and jealousy, and went back to heaven. The dwellers in heaven, O monarch, beholding the illustrious Indra abandon the fight, followed him with all their soldiers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! महात्म शतक्रतुवु हिंदिरुगुत्तिरुवुदन्नु नोडिद दिवौकसरू त्वरॆमाडि अवनॊंदिगॆ हिंदिरुगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -687,6 +781,11 @@ The destruction of Khandava hath been ordained by Fate!' Then the chief of the i
 Then those heroes, Vasudeva and Arjuna, when they saw the chief of the celestials retreat accompanied by all the gods, set up a leonine roar.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळॊडनॆ हिंदिरुगुत्तिरुव देवराजनन्नु नोडि वीर वासुदेवार्जुनरु सिंहनादगैदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवराजं तदा यान्तं सह देवैरवेक्ष्य तु ॥ २४ ॥  
@@ -716,6 +815,11 @@ Then those heroes, Vasudeva and Arjuna, when they saw the chief of the celestial
 <details><summary>Ganguli</summary>
 
 And, O monarch, Kesava and Arjuna, after Indra had left the scene, became exceedingly glad. Those heroes then fearlessly assisted at the conflagration of the forest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! देवराजनु हॊरटुहोगलु प्रहृष्ट कृष्ण-पांडवरु निर्विशंकरादरु. पुनः अग्नियु सुडलु तॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -749,6 +853,11 @@ And, O monarch, Kesava and Arjuna, after Indra had left the scene, became exceed
 Arjuna scattered the celestials like the wind scattering the clouds, and slew with showers of his arrows, numberless creatures that dwelt in Khandava. Cut off by Arjuna's arrows, no one amongst the innumerable creatures could escape from the burning forest. Far from fighting with him, none amongst even the strongest creatures mustered there could look at Arjuna whose weapons were never futile. Sometimes piercing hundred creatures with one shaft and sometimes a single creature with hundred shafts, Arjuna moved about in his car.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मारुतवु मोडगळन्नु हेगो हागॆ सुररन्नु नाशपडिसिद अर्जुननु तन्न बल बाणगळिंद खांडवदल्लि वासिसुत्तिद्द प्राणिगळन्नु कॊंदु हाकिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मारुत इवाभ्राणि नाशयित्वार्जुनः सुरान् ॥ २६ ॥  
@@ -774,6 +883,11 @@ Arjuna scattered the celestials like the wind scattering the clouds, and slew wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिरुव यावुदू अल्लिंद हॊरगॆ होगलु शक्यविरलिल्ल. सव्यसाचियु प्रयोगिसिद शरगळु ऎल्लवन्नू कत्तरिसि कॆळगॆ बीळिसिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -807,6 +921,11 @@ Arjuna scattered the celestials like the wind scattering the clouds, and slew wi
 The creatures themselves, deprived of life, began to fall into the mouth of Agni (god of fire), struck down as it were by death itself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि इरुववॆल्लवन्नू अमोघवागि नाशपडिसुत्तिद्द अर्जुननन्नु महात्मरू नोडलिक्कागुत्तिरलिल्ल. इन्नु अवनॊडनॆ कादाडुववरु यारिद्दरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाशक्नुवंश्च भूतानि महान्त्यपि रणेऽर्जुनम् ॥ २८ ॥  
@@ -835,6 +954,11 @@ The creatures themselves, deprived of life, began to fall into the mouth of Agni
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु नूरु शरगळिंद ऒंदन्नु अथवा नूरन्नु ऒंदे शरदिंद हॊडॆयुत्तिरलु अवॆल्लवू जीववन्नु कळॆदुकॊंडु कालनिंद हॊडॆत तिंदवरंतॆ अग्नियल्लि बिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -867,6 +991,11 @@ The creatures themselves, deprived of life, began to fall into the mouth of Agni
 On the banks of rivers or on uneven plains or on crematoriums, go where they did, the creatures (dwelling in Khandava) found no ease, for wherever they sought shelter there they were afflicted by the heat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बॆंकिय संतापवु हॆच्चुत्तिरलु अवुगळिगॆ दडद हिंदॆयागली अथवा विषम प्रदेशगळल्लियागली अथवा पितृदेवनिवासगळल्लियागली आश्रय दॊरॆयलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितृदेवनिवासेषु संतापश्चाप्यजायत ।  
@@ -890,6 +1019,11 @@ On the banks of rivers or on uneven plains or on crematoriums, go where they did
 <details><summary>Ganguli</summary>
 
 And hosts of creatures roared in pain, and elephants and deer and wolves set up cries of affliction.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सहस्रारु भूतसंकुलगळु दीनरागि महास्वरदल्लि कूगिदवु, आनॆगळु मत्तु मृगपक्षिगळु चीरिदवु. अवुगळ शब्धदिंद गंगॆ मत्तु सागरगळल्लि वासिसुववरु भयभीतरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -921,6 +1055,11 @@ And hosts of creatures roared in pain, and elephants and deer and wolves set up 
 <details><summary>Ganguli</summary>
 
 At that sound the fishes of the Ganges and the sea, and the various tribes of Vidyadharas dwelling in that forest all became frightened. O thou of mighty arms, let alone battling with them, no one, could even gaze at Arjuna and Janardana of dark hue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहु अर्जुन मत्तु महाबलि कृष्णनन्नु, युद्धदल्लि ऎदुरिसुवुदिरलि, नोडलिक्कॆ कूड यारिगू साध्यवागुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -955,6 +1094,11 @@ At that sound the fishes of the Ganges and the sea, and the various tribes of Vi
 Hari slew with his discus those Rakshasas and Danavas and Nagas that rushed at him in bands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर दारियल्लि यारे बंदरू अवरु अल्लिये बीळुत्तिद्दरु. हरियु चक्रदिंद राक्षसरनन्नु, दानवरन्नु मत्तु नागगळन्नु संहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकायनगता येऽपि निष्पेतुस्तत्र केचन ॥ ३४ ॥  
@@ -986,6 +1130,11 @@ Hari slew with his discus those Rakshasas and Danavas and Nagas that rushed at h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+चक्रद वेगदिंद विभिन्नगॊंड शिर-देहगळुळ्ळ महाकायरु उरियुत्तिरुव बॆंकिय बायल्लि सत्तु बिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तु भिन्नशिरोदेहाश्चक्रवेगाद् गतासवः ॥ ३५ ॥  
@@ -1016,6 +1165,11 @@ Hari slew with his discus those Rakshasas and Danavas and Nagas that rushed at h
 <details><summary>Ganguli</summary>
 
 Of huge bodies, their heads and trunks were cut off by the swift motion of the discus, and deprived of life they fell down into the blazing fire. Gratified with large quantities of flesh, blood, and fat, the flames rose up to a great height without a curling wreath of smoke.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मांस-रक्तद हॊळॆयिंद मत्तु कॊब्बिन हॊळॆयिंद भुगिलॆद्द वह्नियु हॊगॆयिल्लदॆ आकाशवन्नु मुट्टुत्तिदॆयो ऎन्नुवंतॆ तोरुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1051,6 +1205,11 @@ Of huge bodies, their heads and trunks were cut off by the swift motion of the d
 <details><summary>Ganguli</summary>
 
 Hutasana (fire-god) with blazing and coppery eyes, and flaming tongue and large mouth, and the hair on the crown of his head all fiery, drinking, with the help of Krishna and Arjuna, that nectar-like stream of animal fat, became filled with joy. Gratified greatly, Agni derived much happiness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उरियुत्तिरुव कण्णुगळ, उरियुत्तिरुव नालिगॆय, उरियुत्तिरुव महानन ऊर्ध्वकेश, पिंगाक्ष हुताशननु प्राणिगळ देहगळन्नु कुडिदु कृष्णार्जुनरु नीडिद आ सुधॆयन्नु पडॆदु तृप्तनागि संतोषगॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1090,6 +1249,11 @@ Hutasana (fire-god) with blazing and coppery eyes, and flaming tongue and large 
 "And it so happened that the slayer of Madhu suddenly beheld an Asura of the name of Maya escaping from the abode of Takshaka. Agni having Vayu for his car-driver, assuming a body with matted locks on head, and roaring like the clouds, pursued the Asura, desirous of consuming him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग तक्षणवे तक्षकन निवेशनदिंद हॊरबरुत्तिद्द मय ऎंब हॆसरिन असुरनन्नु मधुसूदननु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथासुरं मयं नाम तक्षकस्य निवेशनात् ॥ ३९ ॥  
@@ -1115,6 +1279,11 @@ Hutasana (fire-god) with blazing and coppery eyes, and flaming tongue and large 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वायुवे सारथियागिद्द अग्नियु जटाधर ब्राह्मणन देहवन्नु धरिसि गुडुगिनंतॆ गर्जिसुत्ता अवनन्नु सुडलु बॆन्नट्टिदनु. आग वासुदेवनु अवनन्नु कॊल्ललु चक्रवन्नु हिडिदु ऎदिरु बंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1147,6 +1316,11 @@ Hutasana (fire-god) with blazing and coppery eyes, and flaming tongue and large 
 <details><summary>Ganguli</summary>
 
 Beholding the Asura, Vasudeva stood with his weapon upraised, ready to smite him down, seeing the discus uplifted and Agni pursuing from behind to burn him, Maya said 'Run to me, O Arjuna, and protect me!' Hearing his affrighted voice Arjuna said, 'Fear not!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अवनु चक्रवन्नु मेलॆत्तिदुदन्नु मत्तु सुडलु कातरनागिद्द हुताशननन्नु नोडिद मयनु “अर्जुन! सहाय माडु!” ऎंदु कूगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1182,6 +1356,11 @@ Beholding the Asura, Vasudeva stood with his weapon upraised, ready to smite him
 <details><summary>Ganguli</summary>
 
 That voice of Arjuna, O Bharata, seemed to give Maya his life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अवन भयभरित ध्वनियन्नु केळिद पार्थ धनंजयनु मयनिगॆ पुनर्जीववन्नु नीडुत्तिद्दानो ऎन्नुवंतॆ “हॆदरबेड!” ऎंदु उत्तरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1233,6 +1412,11 @@ That voice of Arjuna, O Bharata, seemed to give Maya his life.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नमूचिय भ्रातर मयनिगॆ पार्थनु अभयवन्नु नीडलु दाशार्हनु अवनन्नु कॊल्ललु बयसलिल्ल मत्तु पावकनु अवनन्नु सुडलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1286,6 +1470,11 @@ As the merciful son of Pritha said unto Maya that there was nothing to fear, he 
 "Vaisampayana continued, 'Protected from Indra by Krishna and Partha, Agni gifted with great intelligence, burned that forest for five and ten days. And while the forest burned Agni spared only six of its dwellers, viz., Aswasena, Maya, and four birds called Sarngakas.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वनवु सुडुत्तिरुवाग आरुमंदि सुडलिल्ल - अश्वसेन, मय मत्तु नाल्कु सारंगगळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् वने दह्यमाने षडग्निर्न ददाह च।  
@@ -1295,6 +1484,11 @@ As the merciful son of Pritha said unto Maya that there was nothing to fear, he 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उस वनके जलाये जाते समय अश्वसेन नाग, मयासुर तथा चार शाङ्‌र्गक नामवाले पक्षियोंको अग्निने नहीं जलाया॥४७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि खांडवदाहपर्वदल्लि मयदर्शन ऎन्नुव इन्नूरा हत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

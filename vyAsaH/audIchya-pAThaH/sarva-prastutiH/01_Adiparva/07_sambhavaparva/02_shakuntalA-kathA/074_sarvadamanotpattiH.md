@@ -29,6 +29,16 @@ title_full = "074 शकुन्तलाके पुत्रका जन्
 आकाशवाणीद्वारा शकुन्तलाकी शुद्धिका समर्थन  
 और भरतका राज्याभिषेक
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शकुंतलॆयु दुःषंतनन्नु निंदिसुवुदु (1-25). दुःषंतनु शकुंतलॆ-सर्वदमनरन्नु स्वीकरिसि, मगनिगॆ भरतनॆंब हॆसरन्नु कॊडुवुदु (26-40). भरतन राज्यभार (41-51).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शकुंतलॆयल्लि सर्वदमनन जनन (1-10). शकुंतलॆयु मगनन्नु दुःषंतनिगॆ ऒप्पिसुवुदु; दुःषंतनु मरॆयदिद्दरू नॆनपिल्लवॆंदु हेळुवुदु (11-15). शकुंतलॆयु राजनिगॆ तिळिसि हेळलु प्रयत्निसुवुदु (16-80).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -55,6 +65,11 @@ title_full = "074 शकुन्तलाके पुत्रका जन्
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'After Dushmanta had left the asylum having made those promises unto Sakuntala, the latter of tapering thighs brought forth a boy of immeasurable energy. And when the child was three years old, he became in splendour like the blazing fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: ““हिंदिरुगुत्तेनॆ” ऎंदु प्रतिज्ञॆ माडि दुःषंतनु हॊरटु होद नंतर आ वामोरु शकुंतलॆयु अमितौजस कुमारनिगॆ जन्मवन्नित्तळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -87,6 +102,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And, O Janamejaya, he was possessed of beauty and magnanimity and every accomplishment. And that first of virtuous men, Kanwa, caused all the rites of religion to be performed in respect of that intelligent child thriving day by day. And the boy gifted with pearly teeth and shining locks, capable of slaying lions even then, with all auspicious signs on his palm, and broad expansive forehead, grew up in beauty and strength. And like unto a celestial child in splendour, he began to grow up rapidly. And when he was only six years of age, endued with great strength he used to seize and bind to the trees that stood around that asylum, lions and tigers and bears and buffaloes and elephants.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! मूरु वर्षगळु तुंबिदागले दुःषंतन आ मगनु अग्निय तेजस्सिनल्लि बॆळगुत्तिद्दनु मत्तु रूप औदार्य गुणगळिंद तुंबिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -196,6 +216,11 @@ _इन्द्र बोले—_ शकुन्तले! तुम्ह�
 The dwellers at Kanwa's asylum thereupon bestowed on him a name. And they said, because he seizes and restrains an animals however strong, let him, be called Sarvadamana (the subduer of all). And it was thus that the boy came to be named Sarvadamana, endued as he was with prowess, and energy and strength. And the Rishi seeing the boy and marking also his extraordinary acts, told Sakuntala that the time had come for his installation as the heir-apparent. And beholding the strength of the boy, Kanwa commanded his disciples, saying, 'Bear ye without delay this Sakuntala with her son from this abode to that of her husband, blessed with every auspicious sign. Women should not live long in the houses of their paternal or maternal relations. Such residence is destructive of their reputation, their good conduct, their virtue. Therefore, delay not in bearing her hence.' These disciples of the Rishi thereupon, saying 'So be it,' went towards the city named after an elephant (Hastinapura) with Sakuntala and her son ahead of them. And then she of fair eye-brows, taking with her that boy of celestial beauty, endued with eyes like lotus petals, left the woods where she had been first known by Dushmanta. And having approached the king, she with her boy resembling in splendour the rising sun was introduced to him. And the disciples of the Rishi having introduced her, returned to the asylum. And Sakuntala having worshipped the king according to proper form, told him, 'This is thy son, O king!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुण्यकृतरल्लि श्रेष्ठ कण्वनु बॆळॆयुत्तिरुव आ धीमंतनिगॆ जातकर्म मॊदलाद संस्कारगळन्नु नडॆयिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवतानां वचः श्रुत्वा कण्वाश्रमनिवासिनः।  
@@ -226,6 +251,11 @@ _वैशम्पायनजी कहते हैं—_ इन्द्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन हल्लुगळु बिळियागिद्दवु, सिंहवन्नू कॊल्लबल्ल शक्तियन्नु हॊंदिद्दनु, चक्रद गुरुतन्नु हॊंदिद्दनु, श्रीमान् कुमारनु अगलवाद हणॆ, महाबलशालि, देवगर्भदल्लि जनिसिदनो अन्नुव हागॆ कांतियिंद अल्लि बॆळॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दन्तैः शुक्लैः शिखरिभिः सिंहसंहननो महान्।  
@@ -253,6 +283,11 @@ _वैशम्पायनजी कहते हैं—_ इन्द्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आरुवर्षदवनाग आ बालकनु कण्वाश्रमद बळियल्लि हुलि, सिंह, वराह, आनॆ, मत्तु काडॆम्मॆगळन्नु मरगळिगॆ कट्टि अवुगळ मेलॆ सवारि माडुत्तिद्दनु अथवा हॊडॆदु ओडिसि आटवाडुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +334,11 @@ Let him be installed as thy heir-apparent. O king, this child, like unto a celes
 But he is observed by the gods and by Him also who is in every heart. The Sun, the Moon, the Air, the Fire, the Earth, the Sky, Water, the heart, Yama, the day, the night, both twilights, and Dharma, all witness the acts of man. Yama, the son of Surya, takes no account of the sins of him with whom Narayana the witness of all acts, is gratified. But he with whom Narayana is not gratified is tortured for his sins by Yama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व प्राणिगळन्नू हतोटियल्लिडुत्तिद्दुदरिंद “अवनु सर्वदमन” ऎंदु कण्वाश्रमवासिगळु अवनिगॆ हॆसरन्नित्तरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरोहन् दमयंश्चैव क्रीडंश्च परिधावति।  
@@ -339,6 +379,11 @@ But he is observed by the gods and by Him also who is in every heart. The Sun, t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ विक्रम, तेजस्सु मत्तु बलगळिंदॊडगूडिद आ कुमारनु ‘सर्वदमन’ ऎंब हॆसरिनिंद करॆयल्पट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -397,6 +442,11 @@ Him who degradeth himself by representing his self falsely, the gods never bless
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन अमानुष कृत्यगळन्नु नोडिद ऋषियु “इवनु युवराजनागुव समय बंदिदॆ” ऎंदु शकुंतलॆगॆ हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -631,6 +681,11 @@ _कण्व बोले—_ वत्स! चन्द्रवंशमे�
 In the presence of so many, why dost thou treat me like an ordinary woman?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न शिष्यबलवन्नु करॆदु कण्वनु हेळिदनु: “ई सर्व लक्षण पूजित शकुंतलॆयन्नु अवळ पुत्रनॊंदिगॆ शीघ्रदल्लि आश्रमदिंद अवळ पतिय मनॆगॆ करॆदॊय्यिरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् बलमाज्ञाय कण्वः शिष्यानुवाच ह ॥ १० ॥  
@@ -659,6 +714,11 @@ In the presence of so many, why dost thou treat me like an ordinary woman?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न बांधवरल्लिये सदा वासिसिरुवुदु नारिगॆ ऒळ्ळॆयदल्ल. हीगॆ इरुवुदरिंद अवळ कीर्ति, चारित्र मत्तु धर्मक्कॆ धक्कॆयुंटागुत्तदॆ. आदुदरिंद अवळन्नु शीघ्रदल्लिये करॆदॊय्यिरि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -872,6 +932,11 @@ And because the son rescueth ancestors from the hell call Put, therefore, hath h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हीगॆ हेळिद बळिक सर्व अमितौजस शिष्यरू शकुंतलॆयन्नु अवळ पुत्रन सहित करॆदुकॊंडु गजसाह्वयक्कॆ हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्युक्त्वा तु ते सर्वे प्रातिष्ठन्त महौजसः।  
@@ -897,6 +962,11 @@ And because the son rescueth ancestors from the hell call Put, therefore, hath h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कमललोचनॆ शुभ्रॆयु अमरगर्भद कांतियुळ्ळ तन्न पुत्रनन्नु करॆदुकॊंडु दुःषंतनन्नु मॊदलबारि भॆट्टियाद आ वनवन्नु बिट्टु हॊरटळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -924,6 +994,11 @@ And because the son rescueth ancestors from the hell call Put, therefore, hath h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजनिगॆ वार्तॆयन्नु कळुहिसि अवळु तन्न आदित्यवर्चस पुत्रनॊंदिगॆ प्रवेशिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिसृत्य च राजानं विदिता च प्रवेशिता।  
@@ -943,6 +1018,11 @@ And because the son rescueth ancestors from the hell call Put, therefore, hath h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यथावत्तागि अवनन्नु पूजिसि शकुंतलॆयु “राजन्! इवनु निन्न पुत्र. इवनिगॆ युवराज्याभिषेकवन्नु माडु” ऎंदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1047,6 +1127,11 @@ _शकुन्तलाने कहा—_ महाराज! आप प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! ई सुरोपमनु नन्नल्लि हुट्टिद निन्न सुत. पुरुषोत्तम! नीनु वचनवित्तिद्दहागॆ नडॆदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं पुत्रस्त्वया राजन् यौवराज्येऽभिषिच्यताम्।  
@@ -1075,6 +1160,11 @@ _शकुन्तलाने कहा—_ महाराज! आप प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाभाग! हिंदॆ कण्वाश्रमदल्लि नम्म समागमद समयदल्लि नीनु कॊट्टिद्द वचनवन्नु नॆनपिसिको.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा मत्सङ्गमे पूर्वं यः कृतः समयस्त्वया।  
@@ -1101,6 +1191,11 @@ _शकुन्तलाने कहा—_ महाराज! आप प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवळ ई मातुगळन्नु केळिद राजनु ऎल्ल नॆनपिसिकॊंडरू मरॆतुहोदवन हागॆ हेळिदनु: “दुष्ट तापसि! नीनु यारवळु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽथ श्रुत्वैव तद् वाक्यं  
@@ -1124,6 +1219,11 @@ _शकुन्तलाने कहा—_ महाराज! आप प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नॊंदिगॆ धर्म, अर्थ अथवा कामदल्लि यावुदे रीतिय संबंधवन्निट्टिद्दुदू ननगॆ नॆनपिल्ल. हॊरटु होगु अथवा इल्लिये इरु अथवा निनगिष्टवाद हागॆ माडु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1156,6 +1256,11 @@ _शकुन्तलाने कहा—_ महाराज! आप प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद आ वरारोहॆ मनस्विनियु नाचिकॆ-दुःखगळिंद मूर्छॆगॊंडवळ हागॆ मरद कंभदंतॆ अचलळागि अल्लिये निंतळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैवमुक्ता वरारोहा व्रीडितेव तपस्विनी।  
@@ -1183,6 +1288,11 @@ _शकुन्तलाने कहा—_ महाराज! आप प्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तक्षणवे आ सुंदरिय कण्णुगळु कॆंपादवु, तुटिगळु कंपिसतॊडगिदवु, मत्तु राजनन्नु सुट्टुबिडुत्ताळो ऎन्नुवंतॆ अवन कडॆ नोडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संरम्भामर्षताम्राक्षी स्फुरमाणौष्ठसम्पुटा ।  
@@ -1204,6 +1314,11 @@ _शकुन्तलाने कहा—_ महाराज! आप प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवळु तन्न तपो बलदिंद एरुत्तिरुव सिट्टिन तेजस्सन्नु तडॆहिडियलु प्रयत्निसिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1233,6 +1348,13 @@ _शकुन्तलाने कहा—_ महाराज! आप प्�
 <details><summary>Ganguli</summary>
 
 And by a grandson's son great-grand-fathers enjoy everlasting happiness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वल्प हॊत्तु योचिसि दुःख मत्तु कोपसमन्वितळागि सिट्टिनिंद तन्न पतियन्नु नेरवागि नोडुत्ता हेळिदळु:
+
+“महाराज! ऎल्लवन्नु तिळिदिद्दरू एनू तिळियदिरुवन हागॆ ऒब्ब कीळु मनुष्यनंतॆ हेगॆ ई रीति मातनाडुत्तिरुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1266,6 +1388,11 @@ And by a grandson's son great-grand-fathers enjoy everlasting happiness.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न ई मातुगळ सत्य-असत्यतॆय कुरितु निन्न हृदयवे तिळिदिदॆ. आदुदरिंद सत्यवन्नु हेळु. निन्नन्नु नीने अपमानिसबेड.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1309,6 +1436,11 @@ And by a grandson's son great-grand-fathers enjoy everlasting happiness.
 She is a true wife who is skilful in household affairs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनस्सिनल्लि ऒंदन्नु योचिसि इतररिगॆ बेरॆयदन्ने तोरिसुववनु तन्न आत्मवन्ने अपहरिसुव कळ्ळनल्लवे? अवनु पाप माडिद हागल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽन्यथा सन्तमात्मानमन्यथा प्रतिपद्यते ।  
@@ -1330,6 +1462,11 @@ She is a true wife who is skilful in household affairs.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनॊब्बने माडिद्दुदु निनगॊब्बनिगे गॊत्तु ऎंदु तिळियबेड. निन्न हृदयदल्लि वासिसुव अवनिगॆ ऎल्लवू तिळिदिदॆ. ऎल्ल पापगळन्नू नोडुव अवन ऎदुरिनल्लिये नीनु हेगॆ पापवन्नॆसगुत्तिरुवॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1363,6 +1500,11 @@ She is a true wife who is skilful in household affairs.
 <details><summary>Ganguli</summary>
 
 She is a true wife who hath borne a son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पापियु पापवन्नॆसगि इदु बेरॆ यारिगू तिळियुवुदिल्ल ऎंदु भाविसुत्तानॆ. आदरॆ देवतॆगळु मत्तु तन्नल्लिये इरुव पुरुषनु नोडुत्तिद्दानॆ ऎंदु तिळियुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1400,6 +1542,11 @@ She is a true wife who hath borne a son.
 She is a true wife whose heart is devoted to her lord.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदित्य, चंद्र, अनिल, अनल, आकाश, भूमि, आप, हृदय, यम, हगलु, रात्रि, संध्या, धर्म इवॆल्लवू नरन प्रतियॊंदु कार्यवन्नू तिळिदिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदित्यचन्द्रावनिलानलौ च  
@@ -1425,6 +1572,11 @@ She is a true wife whose heart is devoted to her lord.
 <details><summary>Ganguli</summary>
 
 She is a true wife who knoweth none but her lord. The wife is a man's half. The wife is the first of friends. The wife is the root of religion, profit, and desire. The wife is the root of salvation. They that have wives can perform religious acts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हृदयस्थित कर्मसाक्षी केत्रज्ञनन्नु संतुष्टगॊळिसुववन दुष्कृतवन्नु वैवस्वत यमनू सह गणनॆगॆ तॆगॆदुकॊळ्ळुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1457,6 +1609,11 @@ She is a true wife who knoweth none but her lord. The wife is a man's half. The 
 They that have wives can lead domestic lives. They that have wives have the means to be cheerful. They that have wives can achieve good fortune. Sweet-speeched wives are friends on occasions of joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ आ पुरुषनन्नु तृप्तिगॊळिसद दुरात्मन पाप कर्मगळन्नु यमनु दुष्कृतवॆंदु परिगणिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तु तुष्यति यस्यैष पुरुषस्य दुरात्मनः।  
@@ -1483,6 +1640,13 @@ They that have wives can lead domestic lives. They that have wives have the mean
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न आत्मवन्नु अनादरणिसि, तन्नन्नु अन्यथा प्रतिपादिसुववनिगॆ देवतॆगळु श्रेयस्सन्नु नीडुवुदिल्ल. अवन स्वंत आत्मवू कूड अवनिगॆ श्रेयस्सन्नु नीडुवुदिल्ल.
+
+स्वयं तानागिये इल्लिगॆ बंदिरुव पतिव्रतॆयन्नु अपमानिसबेड. अर्घ्यार्ह नन्नन्नु निन्न भार्यॆयन्नु सत्करिसदे अवहेळनमाडबेड.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1516,6 +1680,11 @@ They that have wives can lead domestic lives. They that have wives have the mean
 They are as fathers on occasions of religious acts. They are mothers in sickness and woe. Even in the deep woods to a traveller a wife is his refreshment and solace. He that hath a wife is trusted by all. A wife, therefore, is one's most valuable possession. Even when the husband leaving this world goeth into the region of Yama, it is the devoted wife that accompanies him thither. A wife going before waits for the husband.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई संसत्तिनल्लि नन्नन्नु एकॆ ओर्व सामान्य स्त्रीयंतॆ काणुत्तिरुवॆ? नानु सुम्मने इल्लि रोदिसुत्तिल्लवल्ल! नन्न मातुगळन्नु नीनु एकॆ केळुत्तिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमर्थं मां प्राकृतवदुपप्रेक्षसि संसदि।  
@@ -1541,6 +1710,11 @@ They are as fathers on occasions of religious acts. They are mothers in sickness
 But if the husband goeth before, the chaste wife followeth close.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुःषंत! याचिसुत्तिरुव नन्न मातिनंतॆ नडॆदुकॊळ्ळदिद्दरॆ निन्न तलॆयु नूरारु चूरुगळागि ऒडॆदुहोगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि मे याचमानाया वचनं न करिष्यसि।  
@@ -1560,6 +1734,11 @@ But if the husband goeth before, the chaste wife followeth close.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पतियु तन्न भार्यॆयन्नु प्रवेशिसि पुनः हुट्टिबरुवुदरिंद भार्यॆयन्नु जाया ऎंदु पुराणगळु, कविगळु मत्तु विद्वांसरु करॆयुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1591,6 +1770,11 @@ But if the husband goeth before, the chaste wife followeth close.
 For these reasons, O king, doth marriage exist.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒळ्ळॆयवनु तन्न पत्नियल्लि मगनन्नु पडॆयुत्तानॆ मत्तु आ संततियिंद तन्न पूर्व पितामहर प्रेतात्मगळन्नु कापाडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदागमवतः पुंसस्तदपत्यं प्रजायते ।  
@@ -1619,6 +1803,11 @@ For these reasons, O king, doth marriage exist.
 <details><summary>Ganguli</summary>
 
 The husband enjoyth the companionship of the wife both in this and in the other worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुतनु पु ऎंब हॆसरिन नरकदिंद तन्न पितृगळन्नु दाटिसुवुदरिंद स्वयं स्वयंभुवे अवनन्नु पुत्र ऎंदु करॆदिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1677,6 +1866,11 @@ The husband enjoyth the companionship of the wife both in this and in the other 
 It hath been said by learned persons that one is himself born as one's son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गृहवन्नु दक्षतॆयिंद नडॆसिकॊंडु होगुववळे भार्यॆ. मक्कळिगॆ तायियागुववळे भार्यॆ. पतियल्लिये प्राणवन्निट्टवळु भार्यॆ. मत्तु पतिव्रतॆयादवळे भार्यॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा भार्या या गृहे दक्षा सा भार्या या प्रजावती।  
@@ -1703,6 +1897,11 @@ It hath been said by learned persons that one is himself born as one's son.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यन अर्धवे भार्यॆ. भार्यॆये अवन श्रेष्ठतम सखि. भार्यॆयु त्रिवर्गगळ (धर्म, अर्थ मत्तु काम) मूल. मत्तु भार्यॆये मनुष्यन मित्रॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्धं भार्या मनुष्यस्य भार्या श्रेष्ठतमः सखा।  
@@ -1728,6 +1927,11 @@ It hath been said by learned persons that one is himself born as one's son.
 Therefore, a man whose wife hath borne a son should look upon her as his mother.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भार्यॆयन्नु पडॆदवनु क्रियॆगळन्नु माडबहुदु. भार्यॆयन्नु हॊंदिदवनु गृहस्थाश्रमवन्नु नडॆसबहुदु. भार्यॆयन्नु  हॊंदिदवरु संतोषदिंदिरुवरु. मत्तु भार्यॆयन्नु हॊंदिदवरु धनवन्नू हॊंदुवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भार्यावन्तः क्रियावन्तः सभार्या गृहमेधिनः।  
@@ -1747,6 +1951,11 @@ Therefore, a man whose wife hath borne a son should look upon her as his mother.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवळु ऎकांतदल्लि सखनंतॆ प्रीतिय मातुगळन्नाडुत्ताळॆ, धर्मकार्यगळल्लि तंदॆयंतिरुत्ताळॆ मत्तु आर्त समयदल्लि तायियंतिरुत्ताळॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1778,6 +1987,11 @@ Therefore, a man whose wife hath borne a son should look upon her as his mother.
 Beholding the face of the son one hath begotten upon his wife, like his own face in a mirror, one feeleth as happy as a virtuous man, on attaining to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+काननदल्लि अलॆयुत्तिरुववनिगॆ कूड अवळु विश्रामविद्दंतॆ. पत्निसहितनादवनन्नु ऎल्लरू विश्वासदिंद काणुत्तारॆ. आदुदरिंद पत्नियु परम गतियन्नु नीडुत्ताळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कान्तारेष्वपि विश्रामो जनस्याध्वनिकस्य वै।  
@@ -1803,6 +2017,11 @@ Beholding the face of the son one hath begotten upon his wife, like his own face
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पतियु यमलोकक्कॆ होदाग अवनन्नु हिंबालिसुववळु अवन पतिव्रतॆ पत्निये!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1840,6 +2059,11 @@ Beholding the face of the son one hath begotten upon his wife, like his own face
 Men scorched by mental grief, or suffering under bodily pain, feel as much refreshed in the companionship of their wives as a perspiring person in a cool bath.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ भार्यॆये मॊदलु तीरिकॊंडरॆ अवळु तन्न पतिगागि अल्लि कायुत्ताळॆ. गंडने मॊदलु तीरिकॊंडरॆ, आ साध्वियु अवनन्नु अनुसरिसुत्ताळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रथमं संस्थिता भार्या पतिं प्रेत्य प्रतीक्षते।  
@@ -1865,6 +2089,11 @@ Men scorched by mental grief, or suffering under bodily pain, feel as much refre
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई ऎल्ल कारणगळिंद पाणिग्रहणविदॆ. पतियु तन्न भार्यॆयन्नु ई लोकदल्लियू परलोकदल्लियू अनुभविसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1895,6 +2124,11 @@ Men scorched by mental grief, or suffering under bodily pain, feel as much refre
 <details><summary>Ganguli</summary>
 
 No man, even in anger, should ever do anything that is disagreeable to his wife, seeing that happiness, joy, and virtue,--everything dependeth on the wife.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ताने तन्न पुत्रनागि जनिसुत्तानॆ ऎंदु तिळिदवरु हेळुत्तारॆ. आद्दरिंद मनुष्यनु तन्न मगन तायियन्नु तन्न तायिय हागॆये काणबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1957,6 +2191,11 @@ No man, even in anger, should ever do anything that is disagreeable to his wife,
 A wife is the sacred field in which the husband is born himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कन्नडियल्लि कंडंतॆ भार्यॆयिंद जनिसिद पुत्रन मुखदल्लि तन्नन्नु ताने काणुत्तानॆ मत्तु पुण्यकर्मगळिंद स्वर्गवन्नु सेरिद संतोषवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भार्यायां जनितं पुत्रमादर्शेष्विव चाननम्।  
@@ -1980,6 +2219,11 @@ A wife is the sacred field in which the husband is born himself.
 <details><summary>Ganguli</summary>
 
 Even Rishis cannot create creatures without women. What happiness is greater than what the father feeleth when the son running towards him, even though his body be covered with dust, claspeth his limbs?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनोदुःख, व्याधि मत्तु आतुरतॆयिंद सुडुत्तिद्द नरनिगॆ तन्न हॆंडतियन्नु नोडिदरॆ बेसिगॆय बिसिलिनिंद बळलित्तिरुववनिगॆ तण्णीरिन स्नानमाडिदष्टु संतोषवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2030,6 +2274,11 @@ Why then dost thou treat with indifference such a son, who hath approached thee 
 <details><summary>Ganguli</summary>
 
 As a Brahmana is the foremost of all bipeds, a cow, the foremost of all quadrupeds, a protector, the foremost of all superiors, so is the son the foremost of all objects, agreeable to the touch.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तिळिदवनु कोपदल्लियू तन्न पत्निगॆ इष्टवागिल्लदुदन्नु माडबारदु; याकॆंदरॆ, संतोष, प्रीति, धर्म मत्तु ऎल्लवू पत्नियन्नु अवलंबिसिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2088,6 +2337,11 @@ As a Brahmana is the foremost of all bipeds, a cow, the foremost of all quadrupe
 Let, therefore, this handsome child touch thee in embrace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्नन्नु ताने हुट्टिसिकॊळ्ळुव सनातन पुण्य क्षेत्र हॆण्णु. ऋषिगळिगू कूड हॆण्णिल्लदे संततियन्नु हुट्टिसलु शक्तियॆल्लिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मनो जन्मनः क्षेत्रं पुण्यं रामाः सनातनम्।  
@@ -2107,6 +2361,11 @@ Let, therefore, this handsome child touch thee in embrace.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धूळु कॊळकुगळिंद तुंबिद्दरू तन्न मगनु ओडि बंदु बिगिदप्पिदाग आगुव संतोषक्किंतलू हॆच्चिन संतोष इन्नु यावुदिदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2138,6 +2397,13 @@ Let, therefore, this handsome child touch thee in embrace.
 <details><summary>Ganguli</summary>
 
 There is nothing in the world more agreeable to the touch than the embrace of one's son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तानागिये बंदिरुव, निन्नन्नु अभिलाषॆय दृष्ठियिंद नोडुत्तिरुव ई निन्न मगनन्नु नीनु एकॆ तिरस्कार दृष्ठियिंद नोडुत्तिरुवॆ?
+
+इरुवॆगळू कूड तम्म मॊट्टॆगळन्नु ऒडॆयद हागॆ रक्षिसुत्तवॆ. धर्मज्ञनाद नीनु एकॆ निन्न स्वंत मगनन्नु पालिसुवुदिल्ल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2199,6 +2465,11 @@ There is nothing in the world more agreeable to the touch than the embrace of on
 O chastiser of foes, I have brought forth this child, O monarch, capable of dispelling all thy sorrows after bearing him in my womb for full three years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न मगुविन गाढ आलिंगन, स्पर्ष मत्तु सुवासनॆयु कॊडुवष्टु सुखवन्नु सुगंधवागली, स्त्रीयागली, नीरागली कॊडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वाससां न रामाणां नापां स्पर्शस्तथाविधः।  
@@ -2223,6 +2494,11 @@ O chastiser of foes, I have brought forth this child, O monarch, capable of disp
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विपदरल्लि ब्राह्मणरु हेगॆ श्रेष्ठरो, चतुष्पदरल्लि गोवुगळु हेगॆ श्रेष्ठवो, हिरियरल्लि गुरुवु हेगॆ श्रेष्ठवो, हागॆ स्पर्षदल्लि पुत्रने श्रेष्ठ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2255,6 +2531,11 @@ O chastiser of foes, I have brought forth this child, O monarch, capable of disp
 O monarch of Puru's race, 'He shall perform a hundred horse-sacrifices'--these were the words uttered from the sky when I was in the lying-in room.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई प्रियदर्शन पुत्रनु निन्नन्नु आलिंगिसि स्पर्षिसलि. पुत्रस्पर्ष सुखक्किंत हॆच्चिनदु ई लोकदल्लि इन्निल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्पृशतु त्वां समाश्लिष्य पुत्रोऽयं प्रियदर्शनः।  
@@ -2280,6 +2561,13 @@ O monarch of Puru's race, 'He shall perform a hundred horse-sacrifices'--these w
 <details><summary>Ganguli</summary>
 
 Indeed, men going into places remote from their homes take up there others' children on their laps and smelling their heads feel great happiness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! राजेंद्र! मूरु वर्षगळु पूर्णवाद नंतर नानु निन्न ई शोकप्राणाश कुमारनिगॆ जन्मवित्तिद्देनॆ.
+
+पौरव! हिंदॆ नानु सूतकदल्लिद्दाग इवनु ऒंदु नूरु अश्वमेध यज्ञगळन्नु नडॆसुत्तानॆ ऎंदु आकाशदल्लि अशरीरवाणियायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2312,6 +2600,11 @@ Indeed, men going into places remote from their homes take up there others' chil
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनॆयन्नु बिट्टु दूर प्रयाणमाडुववरु बेरॊब्बर मक्कळन्नु तम्म तॊडॆयमेलिरिसि, अवर तलॆयन्नु सूसि तम्म मक्कळ आनंदवन्नु पडॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ननु नामाङ्कमारोप्य स्नेहाद् ग्रामान्तरं गताः।  
@@ -2335,6 +2628,11 @@ Indeed, men going into places remote from their homes take up there others' chil
 <details><summary>Ganguli</summary>
 
 Thou knowest that Brahmanas repeat these Vedic mantras on the occasion of the consecrating rites of infancy.--Thou art born, O son, of my body! Thou art sprung from my heart. Thou art myself in the form of a son. Live thou to a hundred years! My life dependeth on thee, and the continuation of my race also, on thee. Therefore, O son, live thou in great happiness to a hundred years. He hath sprung from thy body, this second being from thee! Behold thyself in thy son, as thou beholdest thy image in the clear lake. As the sacrificial fire is kindled from the domestic one, so hath this one sprung from thee. Though one, thou hast divided thyself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मक्कळ जातकर्मद समयदल्लि द्विजरु हेळुव ई मंत्रगळन्नु नीनू कूड केळिरबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2362,6 +2660,11 @@ Thou knowest that Brahmanas repeat these Vedic mantras on the occasion of the co
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नीनु नन्न अंगगळिंद संभविसिरुवॆ. हृदयदिंद हुट्टिरुवॆ. पुत्रनागिरुव नीनु नाने. नूरु संवत्सरगळन्नु जीविसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2393,6 +2696,11 @@ Thou knowest that Brahmanas repeat these Vedic mantras on the occasion of the co
 In course of hunting while engaged in pursuit of the deer, I was approached by thee, O king, I who was then a virgin in the asylum of my father.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न पोषणॆयु निन्नन्नवलंबिसिदॆ. नन्न संतानवू निन्निंद अक्षयवागुत्तदॆ. निन्निंदले ननगॆ जीव. वत्स! नूरु संवत्सरगळु सुखवागि बाळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जीवितं त्वदधीनं मे संतानमपि चाक्षयम्।  
@@ -2418,6 +2726,11 @@ In course of hunting while engaged in pursuit of the deer, I was approached by t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवनु निन्न अंगगळिंद हुट्टिदवनु, पुरुषनिंद हुट्टिद इन्नॊब्ब पुरुषनु. तिळि कॊळदंतिरुव निन्न मगनल्लि निन्नन्ने काणु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2451,6 +2764,13 @@ In course of hunting while engaged in pursuit of the deer, I was approached by t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गार्हपत्यद अग्नियिंद हेगॆ यज्ञेश्वरनु हुट्टुत्तानो हागॆ ई मगुवू कूड निन्निंदले हुट्टिदवनु. नीनु ऒब्बने आदरू निन्नन्नु नीने ऎरडागि विभजनॆगॊंडिद्दीयॆ.
+
+राजन्! मृगगळ बेटॆगॆंदु बंदु आयासगॊंडाग नीनु कुमारियागिद्द नन्नन्नु नन्न तंदॆय आश्रमदल्लि पडॆदिद्दॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2492,6 +2812,11 @@ In course of hunting while engaged in pursuit of the deer, I was approached by t
 Urvasi, Purvachitti, Sahajanya, Menaka, Viswachi and Ghritachi, these are the six foremost of Apsaras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऊर्वशी, पूर्वचित्ति, सहजन्य, मेनका, विश्वा, मत्तु घृताची ई आरु मंदि अप्सरॆयरल्लि श्रेष्ठरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उर्वशी पूर्वचित्तिश्च सहजन्या च मेनका।  
@@ -2515,6 +2840,11 @@ Urvasi, Purvachitti, Sahajanya, Menaka, Viswachi and Ghritachi, these are the si
 <details><summary>Ganguli</summary>
 
 Amongst them again, Menaka, born of Brahman, is the first.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरल्लिये श्रेष्ठ ब्रह्मयोनियल्लि जनिसिद मेनका ऎंब हॆसरिन अप्सरॆयु स्वर्गदिंद कॆळगिळिदु विश्वामित्रनिंद ननगॆ जन्मवित्तळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2576,6 +2906,11 @@ Descending from heaven on Earth, after intercourse with Viswamitra, she gave bir
 <details><summary>Ganguli</summary>
 
 That celebrated Apsara, Menaka, brought me forth in a valley of Himavat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अप्सरॆ मेनका नन्नन्नु हिमालयद तप्पलिनल्लि जन्मवित्तळु. आ वात्सल्यविहीनळु बेरॆ यारद्दो मगुविनंतॆ नन्नन्नु अल्लिये बिट्टु हॊरटुहोदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2665,6 +3000,11 @@ That celebrated Apsara, Menaka, brought me forth in a valley of Himavat.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदिन जन्मदल्लि नानु याव अशुभ कर्मवन्नु माडिद्दॆनो एनो बाल्यदल्लिये नन्न तंदॆतायिगळु बिट्टुहोदरु. ईग निन्निंद नानु परित्यजिसल्पट्टिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नु कर्माशुभं पूर्वं कृतवत्यन्यजन्मनि।  
@@ -2690,6 +3030,11 @@ That celebrated Apsara, Menaka, brought me forth in a valley of Himavat.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्निंद परित्यक्तळादरॆ नानु आश्रमक्कॆ हिंदिरुगलु सिद्धळिद्देनॆ. आदरॆ निन्नदे मगनागिरुव ई बालकनन्नु नीनु त्यजिसुवुदु सरियल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2725,6 +3070,13 @@ Bereft of all affection, she went away, cast me there as if I were the child of 
 "Hearing all this, Dushmanta said, 'O Sakuntala, I do not know having begot upon thee this son. Women generally speak untruths. Who shall believe in thy words? Destitute of all affection, the lewd Menaka is thy mother, and she cast thee off on the surface of the Himavat as one throws away, after the worship is over, the flowery offering made to his gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुःषंतनु हेळिदनु: “शकुंतले! निन्नल्लि हुट्टिद ई पुत्रनु ननगॆ गॊत्ते इल्ल. साधारणवागि नारियरु असत्यवन्ने नुडियुवरु. निन्न ई मातुगळन्नु यारुतानॆ नंबुवरु?
+
+अनुकंपविल्लद वेश्यॆ निन्न जननि मेनकॆयु देवरिगेरिसिद मालॆयन्नु हेगो हागॆ निन्नन्नु हिमालयदल्लि बिसुटु होदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न पुत्रमभिजानामि त्वयि जातं शकुन्तले।  
@@ -2750,6 +3102,11 @@ _दुष्यन्त बोले—_ शकुन्तले! मैं �
 <details><summary>Ganguli</summary>
 
 Thy father too of the Kshatriya race, the lustful Viswamitra, who was tempted to become a Brahmana, is destitute of all affection.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियनागि हुट्टियू बाह्मणत्वद आसॆगॊळगाद कामपरायण निन्न पित विश्वामित्रनिगू अनुकंपविरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2780,6 +3137,11 @@ Thy father too of the Kshatriya race, the lustful Viswamitra, who was tempted to
 <details><summary>Ganguli</summary>
 
 However, Menaka is the first of Apsaras, and thy father also is the first of Rishis. Being their daughter, why dost thou speak like a lewd woman? Thy words deserve no credit. Art thou not ashamed to speak them, especially before me?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मेनकॆयु अप्सरॆयरल्लि मत्तु निन्न पितनु महर्षिगळल्लि श्रेष्ठरॆनिसिदरू अवर मगळाद नीनु याव कारणक्कागि ई रीति नॆलॆगोस्कर अलॆयुत्तिरुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2813,6 +3175,11 @@ However, Menaka is the first of Apsaras, and thy father also is the first of Ris
 Go hence, O wicked woman in ascetic guise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न ई मातुगळल्लि स्वल्पवू विश्वास बरुत्तिल्ल. ई रीति विशेषतः नन्न ऎदिरु इदन्नॆल्ला हेळिकॊळ्ळलु नाचिकॆयादरू आगुत्तिल्लवे? दुष्ट तापसि! हॊरटु होगु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्रद्धेयमिदं वाक्यं कथयन्ती न लज्जसे।  
@@ -2836,6 +3203,11 @@ Go hence, O wicked woman in ascetic guise.
 <details><summary>Ganguli</summary>
 
 Where is that foremost of great Rishis, where also is that Apsara Menaka? And why art thou, low as thou art, in the guise of an ascetic? Thy child too is grown up. Thou sayest he is a boy, but he is very strong.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सदैवरल्लि अग्र महर्षियॆल्लि? अप्सरॆ मेनकॆ ऎल्लि? तापसी वेषधारिणि कृपणॆ नीनादरू ऎल्लिद्दीयॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2869,6 +3241,11 @@ Where is that foremost of great Rishis, where also is that Apsara Menaka? And wh
 How hath he soon grown like a Sala sprout? Thy birth is low. Thou speakest like a lewd woman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न ई पुत्रनु अतिकायनागि तोरुत्तिद्दानॆ, बालकनादरू बलशालियागिद्दानॆ. ई अल्प कालदल्लिये इवनु हेगॆ शालस्कंधद हागॆ बॆळॆदिद्दानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिकायश्च ते पुत्रो बालोऽतिबलवानयम्।  
@@ -2892,6 +3269,11 @@ How hath he soon grown like a Sala sprout? Thy birth is low. Thou speakest like 
 <details><summary>Ganguli</summary>
 
 Lustfully hast thou been begotten by Menaka. O woman of ascetic guise, all that thou sayest is quite unknown to me. I don't know thee. Go withersoever thou choosest.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मेनकॆय कामरागदिंद जनिसिद नीनु नीच योनियल्लि जनिसिदवळु. ननगॆ व्यभिचारिणियंतॆ तोरुत्तिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2923,6 +3305,11 @@ Lustfully hast thou been begotten by Menaka. O woman of ascetic guise, all that 
 <details><summary>Ganguli</summary>
 
 "Sakuntala replied, 'Thou seest, O king, the fault of others, even though they be as small as a mustard seed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तापसि! नीनु हेळुत्तिरुव सर्ववू ननगॆ तिळियदागिदॆ. ननगॆ नीनु गॊत्ते इल्ल. निनगिष्टवादल्लि नीनु होगबहुदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2966,6 +3353,11 @@ Lustfully hast thou been begotten by Menaka. O woman of ascetic guise, all that 
 But seeing, thou noticest not thy own faults even though they be as large as the Vilwa fruit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शकुंतलॆयु हेळिदळु: “राजन्! नीनु इन्नॊब्बर तप्पु सासिवॆ काळिनष्टु सण्णदागिद्दरू गमनिसुत्तीयॆ. आदरॆ निन्न तप्पु बिल्वदष्टु दॊड्डदागिद्दरू नोडिदरू नोडदंतॆ इद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजन् सर्षपमात्राणि परच्छिद्राणि पश्यसि।  
@@ -2989,6 +3381,11 @@ _शकुन्तलाने कहा—_ राजन्! आप दूस�
 <details><summary>Ganguli</summary>
 
 Menaka is one of the celestials. Indeed, Menaka is reckoned as the first of celestials.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मेनकॆयु देवलोकदवळु मत्तु देवतॆगळल्ले श्रेष्ठळॆंदॆनिसिकॊंडवळु. दुःषंत! हीगॆ नन्न जन्मवु निन्न जन्मक्किंतलू श्रेष्ठवादद्दु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3016,6 +3413,11 @@ Menaka is one of the celestials. Indeed, Menaka is reckoned as the first of cele
 My birth, therefore, O Dushmanta, is far higher than thine. Thou walkest upon the Earth, O king, but I roam in the skies! Behold, the difference between ourselves is as that between (the mountain) Meru and a mustard seed! Behold my power, O king!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नीनु भूमिय मेलॆ नडॆयुत्तीयॆ. नानु अंतरिक्षदल्लि संचरिसुत्तेनॆ. नन्न मत्तु निन्न नडुविन अंतर मेरु मत्तु सासिवॆ काळुगळ नडुविरुव अंतरवॆंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षितावटसि राजेन्द्र अन्तरिक्षे चराम्यहम्।  
@@ -3039,6 +3441,11 @@ My birth, therefore, O Dushmanta, is far higher than thine. Thou walkest upon th
 <details><summary>Ganguli</summary>
 
 I can repair to the abodes of Indra, Kuvera, Yama, and Varuna! The saying is true which I shall refer to before thee, O sinless one! I refer to it for example's sake and not from evil motives. Therefore, it behoveth thee to pardon me after thou hast heard it. An ugly person considereth himself handsomer than others until he sees his own face in the mirror. But when he sees his own ugly face in the mirror, it is then that he perceiveth the difference between himself and others. He that is really handsome never taunts anybody.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! नन्न प्रभाववन्नु नोडु. नानु महेंद्र, कुबेर, यम, मत्तु वरुणर भवनगळिगॆ होगबल्लॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3066,6 +3473,11 @@ I can repair to the abodes of Indra, Kuvera, Yama, and Varuna! The saying is tru
 And he that always talketh evil becometh a reviler.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! सत्यवन्नु तोरिसबल्ल ऒंदु गादॆयन्नु हेळुत्तेनॆ केळु. इदन्नु द्वेषदिंद हेळुत्तिल्ल. ऒंदु निदर्शनद रूपदल्लि हेळुत्तिद्देनॆ. इदन्नु केळि नन्नन्नु क्षमिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यश्चापि प्रवादोऽयं यं प्रवक्ष्यामि तेऽनघ।  
@@ -3085,6 +3497,11 @@ And he that always talketh evil becometh a reviler.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विरूपनु कन्नडियल्लि तन्न मुखवन्नु नोडुववरॆगॆ ऎल्लरिगिंत ताने रूपवंतनॆंदु तिळिदुकॊंडिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3111,6 +3528,11 @@ And he that always talketh evil becometh a reviler.
 And as the swine always look for dirt and filth even when in the midst of a flower-garden, so the wicked always choose the evil out of both evil and good that others speak.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न विकृत मुखवन्नु कन्नडियल्लि नोडिदागले अवनिगॆ तन्न मत्तु इतरर नडुविन व्यत्यास अरिवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा स्वमुखमादर्शे विकृतं सोऽभिवीक्षते।  
@@ -3134,6 +3556,11 @@ And as the swine always look for dirt and filth even when in the midst of a flow
 <details><summary>Ganguli</summary>
 
 Those, however, that are wise, on hearing the speeches of others that are intermixed with both good and evil, accept only what is good, like geese that always extract the milk only, though it be mixed with water. As the honest are always pained at speaking ill of others, so do the wicked always rejoice in doing the same thing. As the honest always feel pleasure in showing regard for the old, so do the wicked always take delight in aspersing the good. The honest are happy in not seeking for faults. The wicked are happy in seeking for them. The wicked ever speak ill of the honest. But the latter never injure the former, even if injured by them. What can be more ridiculous in the world than that those that are themselves wicked should represent the really honest as wicked?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अतीव रूपसंपन्ननु इतररन्नु ऎंदू अवहेळन माडुवुदिल्ल. अन्यरन्नु अतीववागि अवहेळन माडुववनु विहटकनॆंदु अन्निसिकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3166,6 +3593,11 @@ Those, however, that are wise, on hearing the speeches of others that are interm
 When even atheists are annoyed with those that have fallen off from truth and virtue and who are really like angry snakes of virulent poison, what shall I say of myself who am nurtured in faith?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हंदियु हेगॆ हूविन तोटदिंदलू हॊलसन्ने हॆक्कुत्तदॆयो हागॆ मूर्खनू कूड शुभाशुभमातुगळल्लि अशुभ मातुगळन्ने आरिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मूर्खो हि जल्पतां पुंसां श्रुत्वा वाचः शुभाशुभाः।  
@@ -3185,6 +3617,11 @@ When even atheists are annoyed with those that have fallen off from truth and vi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीरिनिंद कूडिद क्षीरदिंद हंसवु क्षीरवन्ने हेगॆ आरिसुत्तदॆयो हागॆ प्राज्ञरू कूड शुभाशुभ वचनगळिंद शुभमातुगळन्ने केळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3217,6 +3654,11 @@ When even atheists are annoyed with those that have fallen off from truth and vi
 He that having begotten a son who is his own image, regardeth him not, never attaineth to the worlds he coveteth, and verily the gods destroy his good fortune and possessions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+साधु जनरु अन्यर कुरितु कीळु मातन्नाडुवाग बहळष्टु वेदनॆगॊळगागुत्तारॆ. आदरॆ दुर्जनरु अन्यर निंदनॆगैयुवुदरल्लिये संतुष्टरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यान् परिवदन् साधुर्यथा हि परितप्यते।  
@@ -3244,6 +3686,13 @@ He that having begotten a son who is his own image, regardeth him not, never att
 The Pitris have said that the son continueth the race and the line and is, therefore, the best of all religious acts. Therefore, none should abandon a son. Manu hath said that there are five kinds of sons;
 
 those begotten by one's self upon his own wife, those obtained (as gift) from others, those purchased for a consideration, those reared with affection and those begotten upon other women than upon wedded wives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संतरु वृद्धरन्नु गौरविसुवुदरल्लि संतोष हॊंदुत्तारॆ. आदरॆ मूर्ख जनरु सज्जनरन्नु अवहेळन माडुवुदरल्लि संतोष हॊंदुत्तारॆ.
+
+संतरु इन्नॊब्बरल्लि दोषवन्नु काणदॆये सुखदिंदिरुवरु; मूर्खरु दोषवन्नु हुडुकुवुदरल्लिये सुखवन्नु हॊंदुवरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3283,6 +3732,11 @@ those begotten by one's self upon his own wife, those obtained (as gift) from ot
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लि इदक्किंत बेरॆ हास्यद विषयवादरू एनिदॆ? इल्लि सज्जनरन्नु स्वयं दुर्जनरे दुर्जनरॆंदु करॆयुत्तिरुवरल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतो हास्यतरं लोके किंचिदन्यन्न विद्यते।  
@@ -3306,6 +3760,11 @@ those begotten by one's self upon his own wife, those obtained (as gift) from ot
 <details><summary>Ganguli</summary>
 
 Sons support the religion and achievements of men, enhance their joys, and rescue deceased ancestors from hell. It behoveth thee not, therefore, O tiger among kings, to abandon a son who is such. Therefore, O lord of Earth, cherish thy own self, truth, and virtue by cherishing thy son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नास्तिकरू कूड सत्यधर्मदिंद च्युतरादवरन्नु कंडरॆ घोर विषसर्पवन्नु कंडंतॆ भयपडुत्तारॆ. नन्नंथह आस्तीकर गतियेनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3332,6 +3791,11 @@ Sons support the religion and achievements of men, enhance their joys, and rescu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सदृश पुत्रनन्नु स्वयं हुट्टिसि अवनन्नु स्वीकरिसदिरुववन श्रियन्नु देवतॆगळु नाशपडिसुत्तारॆ मत्तु अवनिगॆ उत्तम लोकवु दॊरॆयुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3369,6 +3833,11 @@ Sons support the religion and achievements of men, enhance their joys, and rescu
 O lion among monarchs, it behoveth thee not to support this deceitfulness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रनु कुलवंश प्रतिष्ठनॆंदु पितृगळु हेळुत्तारॆ. पुत्रनिगॆ जन्म नीडुवुदु सर्वधर्मगळल्लि उत्तमवॆंदु हेळुत्तारॆ.  आदुदरिंद पुत्रनन्नु त्यजिसबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलवंशप्रतिष्ठां हि पितरः पुत्रमब्रुवन्।  
@@ -3392,6 +3861,11 @@ O lion among monarchs, it behoveth thee not to support this deceitfulness.
 <details><summary>Ganguli</summary>
 
 The dedication of a tank is more meritorious than that of a hundred wells. A sacrifice again is more meritorious than the dedication of a tank. A son is more meritorious than a sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वपत्नियल्लि पडॆदवनु, बेरॆयवरिंद पडॆदवनु, खरीदिसिकॊंडवनु, वात्सल्यदिंद बॆळॆसल्पट्टवनु, मत्तु अपत्नियिंद जनिसिदवनु हीगॆ ऐदु तरहद पुत्रर कुरितु मनुवु हेळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3425,6 +3899,11 @@ The dedication of a tank is more meritorious than that of a hundred wells. A sac
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्ररु नरन धर्म कीर्तियन्नु वृद्धिसुत्तारॆ. मनस्सिन संतोषवन्नु वर्धिसुत्तारॆ. नरकक्कॆ होगबहुदादवरन्नु बिडुगडॆगॊळिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मकीर्त्यावहा नॄणां मनसः प्रीतिवर्धनाः।  
@@ -3449,6 +3928,11 @@ The dedication of a tank is more meritorious than that of a hundred wells. A sac
 <details><summary>Ganguli</summary>
 
 Truth is more meritorious than a hundred sons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृपतिशार्दूल! आदुदरिंद निन्न पुत्रनन्नु त्यजिसुवुदु सरियल्ल. महीपते! निन्न सत्य-धर्मवन्नु परिपालिसु. नरेंद्रसिंह! निन्नंथवनिगॆ ई विषयदल्लि कपटनागुवुदु सरियल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3476,6 +3960,11 @@ Truth is more meritorious than a hundred sons.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नूरु यागगळन्नु माडुवुदक्किंत नूरु बाविगळन्नु तोडुवुदे श्रेष्ठ; नूरु यागगळन्नु माडुवुदक्किंथ ऒंदु पुत्रनन्नु पडॆयुवुदु श्रेष्ठ; आदरॆ नूरु पुत्ररिगिंतलू श्रेष्ठवादद्दु सत्य.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3506,6 +3995,11 @@ Truth is more meritorious than a hundred sons.
 <details><summary>Ganguli</summary>
 
 A hundred horse-sacrifices had once been weighed against Truth, and Truth was found heavier than a hundred horse-sacrifices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सहस्र अश्वमेधगळन्नु मत्तु सत्यवन्नू तुलनॆ माडिदरॆ, सहस्र अश्वमेधगळिगिंतलू सत्यवे विशेषवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3539,6 +4033,11 @@ A hundred horse-sacrifices had once been weighed against Truth, and Truth was fo
 O king, Truth, I ween, may be equal to the study of, the entire Vedas and ablutions in all holy places.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! सत्यवु सर्ववेदगळ पांडित्य मत्तु सर्व तीर्थगळ यात्रॆगॆ समवॆंदु हेळुत्तारॆ. इदक्कॆ सरियादुदु इन्नु यावुदू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्ववेदाधिगमनं सर्वतीर्थावगाहनम् ।  
@@ -3570,6 +4069,11 @@ O king, Truth, I ween, may be equal to the study of, the entire Vedas and abluti
 There is no virtue equal to Truth: there is nothing superior to Truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यक्किंतलू श्रेष्ठवाद धर्मविल्ल, सत्यक्किंतलू श्रेष्ठवादद्दु यावुदू इल्ल. अनृतक्किंतलू तीव्रतर पापवादरू एनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्ति सत्यसमो धर्मो न सत्याद् विद्यते परम्।  
@@ -3589,6 +4093,11 @@ There is no virtue equal to Truth: there is nothing superior to Truth.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! सत्यवे परब्रह्म, सत्यवे परम तपस्सु. निन्न वचनवन्नु तॊरॆयबेड राजन्! नीनु सत्यदल्लि ऒंदागु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3618,6 +4127,11 @@ There is no virtue equal to Truth: there is nothing superior to Truth.
 <details><summary>Ganguli</summary>
 
 O king, Truth is God himself; Truth is the highest vow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुळ्ळु निन्नन्नु बिडदिद्दरॆ अथवा नन्नल्लि निनगॆ विश्वासविल्लदिद्दरॆ नाने इल्लिंद हॊरटु होगुत्तेनॆ. ननगॆ निन्न जॊतॆ इरुवुदु बेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3672,6 +4186,11 @@ Therefore, violate not thy pledge, O monarch!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुःषंत! निन्न नंतर नाल्कू ऎडॆयल्लि समुद्रदिंद कूडिद ई शैलराजवतंसक भूमियन्नु नन्न ई पुत्रनु आळुवनु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3735,6 +4254,11 @@ Let Truth and thee be even united.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई मातुगळन्नाडिद शकुंतलॆयु हिंदिरुगुत्तिद्दंतॆये ऋत्विजरु, पुरोहितरु, आचार्यरु मत्तु मंत्रिगळिंद सुत्तुवरॆयल्पट्टिद्द दुःषंतनन्नुद्देशिसि अंतरिक्षदिंद अशरीरवाणियॊंदु केळिबंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावदुक्त्वा राजानं प्रातिष्ठत शकुन्तला।  
@@ -3779,6 +4303,13 @@ If thou placest no credit in my words, I shall of my own accord go hence. Indeed
 But thou, O Dushmanta, that when thou art gone, this son of mine shall rule the whole Earth surrounded by the four seas and adorned with the king of the mountains."
 
 "Vaisampayana continued, 'Sakuntala having spoken to the monarch in this wise, left his presence. But as soon as she had left, a voice from the skies, emanating from no visible shape, thus spoke unto Dushmanta as he was sitting surrounded by his occasional and household priests, his preceptors, and ministers. And the voice said, 'The mother is but the sheath of flesh; the son sprung from the father is the father himself. Therefore, O Dushmanta, cherish thy son, and insult not Sakuntala. O best of men, the son, who is but a form of one's own seed, rescueth (ancestors) from the region of Yama. Thou art the progenitor of this boy. Sakuntala hath spoken the truth. The husband, dividing his body in twain, is born of his wife in the form of son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“दुःषंत! तायियु मगन मांस मत्तु चर्म. आदरॆ तंदॆयु अवन आत्म. आदुदरिंद निन्न ई मगनन्नु स्वीकरिसु. शकुंतलॆयन्नु अवमानिसबेड.
+
+तन्न रेतदिंद पडॆद मगनु नरनन्नु यमक्षयदिंद रक्षिसुत्तानॆ. नीने ई गर्भवन्नित्तवनु. शकुंतलॆयु सत्यवन्नु नुडिदिद्दाळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3834,6 +4365,11 @@ But thou, O Dushmanta, that when thou art gone, this son of mine shall rule the 
 Therefore, O Dushmanta, cherish, O monarch, thy son born of Sakuntala. To live by forsaking one's living son is a great, misfortune.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरनु तन्नन्नु ऎरडु भागगळन्नागि माडिकॊंडु पत्नियल्लि हुट्टुत्तानॆ. आदुदरिंद नृप दुःषंत! शकुंतलॆयल्लि जनिसिद निन्न ई पुत्रनन्नु स्वीकरिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् भरस्व दुष्यन्त पुत्रं शाकुन्तलं नृप।  
@@ -3873,6 +4409,13 @@ Therefore, O thou of Puru's race, cherish thy high-souled son born of Sakuntala-
 "Vaisampayana continued, 'The monarch, then, O thou of Bharata's race, seeing the purity of his son established by the celestial messenger, became exceedingly glad.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न मगनन्नु परित्यजिसि जीविसुवुदु अति दुरादृष्ट विषय. पौरव! महात्म! दौःषंत मत्तु शकुंतलॆयन्नु पालिसु.
+
+नम्म ई मातुगळ आधारद मेलॆ नीनु इवनन्नु पालिसुवुदरिंद इंदिनिंद निन्न ई मगन हॆसरु भरत ऎंदागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शाकुन्तलं महात्मानं दौष्यन्तिं भर पौरव।  
@@ -3902,6 +4445,11 @@ Therefore, O thou of Puru's race, cherish thy high-souled son born of Sakuntala-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दिवौकसर ई मातुगळन्नु केळिद राज पौरवनु संप्रहृष्टनागि तन्न पुरोहितरु मत्तु अमात्यरन्नुद्देशिसि हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3940,6 +4488,13 @@ Therefore, O thou of Puru's race, cherish thy high-souled son born of Sakuntala-
 And he took unto him that son with joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“देवदूतनाडिद ई मातुगळन्नु केळि. इवनु नन्न मगने ऎंदु ननगू तिळिदित्तु.
+
+केवल इवळ मातिन आधारद मेलॆ इवनन्नु नानु स्वीकरिसिद्दरॆ लोकद जनरु शंकितरागुत्तिद्दरु, मत्तु इवनन्नु परिशुद्धनॆंदु परिगणिसुत्तिरलिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं चाप्येवमेवैनं जानामि स्वयमात्मजम्।  
@@ -3976,6 +4531,11 @@ And he took unto him that son with joy.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! तन्न मगन जन्मद पवित्रतॆयु तिळिदाद नंतर राजनु तुंबा संतोषगॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4040,6 +4600,11 @@ And the king with a joyous heart then performed all those rites upon his son tha
 And the king smelt his child's head and hugged him with affection. And the Brahmanas began to utter blessings upon him and the bards began to applaud him. And the monarch then experienced the great delight that one feeleth at the touch of one's son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न मगन नॆत्तियन्नु आघ्राणिसि स्नेहदिंद अप्पिकॊंडनु. सभॆयल्लिद्द विप्ररॆल्लरू आशीर्वदिसिदरु. सूतरु हॊगळिदरु. राजनु तन्न मगुविन स्पर्षद परम संतसवन्नु अनुभविसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मूर्ध्नि चैनमुपाघ्राय सस्नेहं परिषस्वजे।  
@@ -4071,6 +4636,11 @@ And the king smelt his child's head and hugged him with affection. And the Brahm
 And Dushmanta also received mat wife of his with affection.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मज्ञ राजनु तन्न भार्यॆयन्नू धार्मिकवागि गौरविसिदनु मत्तु अवळिगॆ सांत्वनद ई मातुगळन्नु नुडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां चैव भार्यां दुष्यन्तः पूजयामास धर्मतः।  
@@ -4090,6 +4660,11 @@ And Dushmanta also received mat wife of his with affection.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“देवि! निन्नॊडनॆ नन्न संबंधवु लोक परोक्षवागि नडॆयितु. आदुदरिंद निन्न शुद्धतॆयन्नु प्रतिपादिसुवुदु हेगॆंदु विचारिसुत्तिद्दॆ. इल्लदिद्दरॆ लोकद जनरु निन्न मत्तु नन्न संगमवु केवल कामदिंदायितॆंदु तिळिदारु. मत्तु नन्न राज्यद ऒडॆयनागुव नन्न ई मगनन्नु अनैतिकवागि हुट्टिदवनॆंदु तिळियुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4168,6 +4743,11 @@ And he told her these words, pacifying her affectionately, 'O goddess, my union 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रिये! विशालाक्षि! कोपदल्लि नीनु ननगॆ हेळिद ऎल्ल अप्रिय मातुगळन्नू क्षमिसिद्देनॆ. नीनु नन्न प्रियॆ शुभे!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च कोपितयात्यर्थं त्वयोक्तोऽस्म्यप्रियं प्रिये।  
@@ -4209,6 +4789,11 @@ And he told her these words, pacifying her affectionately, 'O goddess, my union 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! राजर्षि दुःषंतनु तन्न प्रिय महिषिगॆ ई रीति हेळि अवळन्नु वस्त्र, आहार मत्तु पानीयगळन्नित्तु सत्करिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4288,6 +4873,11 @@ My people might think that we were only lustfully united and not as husband and 
 And the famous and bright wheels of Bharata's car, invincible and like unto the wheels of the cars owned by the gods, traversed every region, filling the whole Earth with their rattle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर, राज दुःषंतनु शकुंतलॆय पुत्रनिगॆ भरतनॆंब हॆसरिनल्लि युवराज्याभिषेकवन्नु नडॆसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुष्यन्तस्तु तदा राजा पुत्रं शाकुन्तलं तदा।  
@@ -4335,6 +4925,11 @@ And the son of Dushmanta reduced to subjection all kings of the Earth.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अंदिन नंतर देवतॆगळ रथदंतिरुव आ महात्मन रथद हॊळॆयुत्तिरुव चक्रगळु तम्म ध्वनियन्नु लोकदल्लॆल्ल तुंबिसुत्ता इडी भूमियन्ने तिरुगिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तत् प्रथितं चक्रं प्रावर्तत महात्मनः।  
@@ -4362,6 +4957,11 @@ And the son of Dushmanta reduced to subjection all kings of the Earth.
 And he ruled virtuously and earned great fame.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल महीपालरन्नू गॆद्दु धर्मदिंद प्रजॆगळन्नु पालिसुत्ता अनुत्तम यशस्सन्नु गळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विजित्य महीपालांश्चकार वशवर्तिनः।  
@@ -4385,6 +4985,11 @@ And he ruled virtuously and earned great fame.
 <details><summary>Ganguli</summary>
 
 And that monarch of great prowess was known by the titles of Chakravarti and Sarvabhauma. And he performed many sacrifices like Sakra, the lord of the Maruts. And Kanwa was the chief priest at those sacrifices, in which the offerings to Brahmanas were great. And the blessed monarch performed both the cow and the horse-sacrifices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ प्रतापि राजनु चक्रवर्ति सार्वभौमनॆंदु करॆयल्पट्टनु. मरुत्पति इंद्रनंतॆ अवनु हलवारु यज्ञगळन्नु नडॆसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4412,6 +5017,11 @@ And that monarch of great prowess was known by the titles of Chakravarti and Sar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कण्वनु ई यज्ञगळल्लि पुरोहितनागिद्दनु, मत्तु ब्राह्मणरिगॆ साकष्टु दक्षिणॆगळन्नु नीडलायितु. आ श्रीमंतनु गोमेध-अश्वमेधगळॆरडन्नू नॆरवेरिसिदनु. भरतनु कण्वनिगॆ सहस्र चिन्नद नाण्यगळन्नु दक्षिणॆयन्नागि इत्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4444,6 +5054,11 @@ And that monarch of great prowess was known by the titles of Chakravarti and Sar
 And Bharata gave unto Kanwa a thousand gold coins as the sacerdotal fee. It is that Bharata from whom have emanated so many mighty achievements. It is from him that the great race called after him in his race are called after him. And in the Bharata race there have been born many godlike monarchs gifted with great energy, and like unto Brahman himself. Their number cannot be counted.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतनिंद भारत कुलवु हुट्टितु, अवन नंतर हुट्टिद राजरु भारतरॆंदु विश्रुतरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भरताद् भारती कीर्तिर्येनेदं भारतं कुलम्।  
@@ -4472,6 +5087,13 @@ And Bharata gave unto Kanwa a thousand gold coins as the sacerdotal fee. It is t
 But, O thou of Bharata's race, I shall name the principal ones that were blessed with great good fortune, like unto the gods, and devoted to truth and honesty.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतन कुलदल्लि हलवारु देवकल्प-ब्रह्मकल्प महौजस राजसत्तमरु जनिसिदरु.
+
+भारत! इवरॆल्लर हॆसरुगळु अपरिमित. आदुदरिंद अवरल्लि मुख्यराद, महाभाग, देवकल्पर, सत्यार्जव परायणर हॆसरुगळन्नु हेळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भरतस्यान्ववाये हि देवकल्पा महौजसः।  
@@ -4484,6 +5106,16 @@ But, O thou of Bharata's race, I shall name the principal ones that were blessed
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतके कुलमें देवताओंके समान महापराक्रमी तथा ब्रह्माजीके समान तेजस्वी बहुत-से राजर्षि हो गये हैं; जिनके सम्पूर्ण नामोंकी गणना असम्भव है। जनमेजय! इनमें जो मुख्य हैं, उन्हींके नामोंका तुमसे वर्णन करूँगा। वे सभी महाभाग नरेश देवताओंके समान तेजस्वी तथा सत्य, सरलता आदि धर्मोंमें तत्पर रहनेवाले थे॥१३२-१३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि शकुंतलोपाख्यानदल्लि अरवत्तॊंभत्तनॆय अध्यायवु.
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि शकुंतलोपाख्यानदल्लि अरवत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "147 श्रीहनुमान् और भीमसेनक
 
 श्रीहनुमान् और भीमसेनका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीमनु दारियन्नु केळलु बेकादरॆ तन्न मेलॆ हारिहोगॆंदु हनुमंतनु हेळुवुदु (1-7). तन्न बालवन्नु ऎत्ति सरिसि मुंदॆ सागबेकॆंदु केळिकॊळ्ळलु भीमनु हनुमंतन बालवन्नु सरिसलु प्रयत्निसि सोतुदु (8-19). नाचिकॊंड भीमनु यारॆंदु केळलु हनुमंतनु तन्न निजस्वरूपवन्नु हेळिदुदु; संक्षिप्त रामायण (20-41).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "147 श्रीहनुमान् और भीमसेनक
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "O represser of foes, hearing these words of the intelligent monkey-chief, the heroic Bhima answered, 'Who art thou? And why also hast thou assumed the shape of a monkey?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आ धीमंत वानरेंद्रन मातुगळन्नु केळि अमित्रकर्शन वीर भीमसेननु उत्तरिसिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -67,6 +77,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 It is a Kshatriya--one of a race next to the Brahmanas--that asketh thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नीनु यारु? याव कारणक्कॆ नीनु ई रीति कपिय रूपवन्नु तळॆदिरुवॆ? ब्राह्मणर नंतरद जातियव क्षत्रियनु निन्नन्नु प्रश्निसुत्तिद्देनॆ. कौरव, सोमवंशदवनु, कुंतिय गर्भदल्लि हुट्टिद, पांडव, वायुतनय भीमसेननॆंदु करॆयुत्तारॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +129,11 @@ And he belongeth to the Kuru race and the lunar stock, and was borne by Kunti in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीमसेनन आ मातुगळन्नु नसुनक्कु स्वीकरिसिद वायुतनय हनुमंतनु वायुपुत्रनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वाक्यं कुरुवीरस्य स्मितेन प्रतिगृह्य तत्।  
@@ -138,6 +158,11 @@ And he belongeth to the Kuru race and the lunar stock, and was borne by Kunti in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नानॊब्ब वानर मत्तु नानु निनगॆ इष्टवादंतॆ मार्गवन्नु नीडुवुदिल्ल. नीनु हिंदिरुगॆ होदरॆ ऒळ्ळॆयदु. इल्लवादरॆ निन्न नाशवन्नु हॊंदुत्तीयॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +194,11 @@ _हनुमान्‌जी बोले—_ भैया! मैं वा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीमनु हेळिदनु: “वानर! नन्न नाशवागुत्तदॆयो इल्लवो ऎंदु नानु निन्नल्लि केळुत्तिल्ल. ऎद्देळु मत्तु ननगॆ दारियन्नु माडिकॊडु. इल्लवादरॆ नीने निन्न नाशवन्नु हॊंदुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैशसं वास्तु यद्वान्यन्न त्वां पृच्छामि वानर।  
@@ -193,6 +223,11 @@ _भीमसेनने कहा—_ वानर! मेरे प्रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीमनु हेळिदनु: “निर्गुणनॆनॆसिकॊंड परमात्मनु निन्न देहदल्लि व्याप्तवागिद्दानॆ. विशेष ज्ञानदिंद मात्र तिळियबहुदादंथह अवन मेलॆ हारि अवनन्नु अपमानिसलु बयसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -256,6 +291,13 @@ _भीमसेनने कहा—_ निर्गुण परमात्
 Do thou give me passage. Arise! Do not come by grief at my hands.' Hanuman said, 'I have no strength to rise; I am suffering from illness. If go thou must, do thou go by overleaping me.' Bhima said, 'The Supreme Soul void of the properties pervadeth a body all over. Him knowable alone by knowledge, I cannot disregard. And therefore, will I not overleap thee. If I had not known Him from Whom become manifest all creatures, I would have leapt over thee and also the mountain, even as Hanuman had bounded over the ocean.' Thereupon Hanuman said, 'Who is that Hanuman, who had bounded over the ocean? I ask thee, O best of men. Relate if thou canst.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ भूतभावनन कुरितु अध्ययन माडि तिळिदुकॊळ्ळदे इद्दिद्दरॆ नानू कूड हनुमंतनु सागरवन्ने हेगॆ हारि दाटिदनो हागॆ निन्नन्नू ई पर्वतवन्नू हारि होगुत्तिद्दॆ!”[^bmr_03_147_147_1]
+
+[^bmr_03_147_147_1]: इल्लि भीमनु तानु मनुष्य –अध्ययन माडि परमात्मनन्नु तिळिदुकॊळ्ळबल्लवनु. आदरॆ हनुमंतनु वानर - अवनिगॆ परमात्मनन्नु तिळिदुकॊळ्ळुव बुद्धि इरलिल्ल ऎंदु तिळिदुकॊंडिद्द ऎन्नुवुदन्नु सूचिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यागमैर्न विद्यां च तमहं भूतभावनम्।  
@@ -285,6 +327,11 @@ Do thou give me passage. Arise! Do not come by grief at my hands.' Hanuman said,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हनुमंतनु हेळिदनु: “सागरवन्नु लंघिसि दाटिद आ हनुमंतनॆन्नुवनु यारु? कुरुश्रेष्ठ! इदन्नु केळुत्तिद्देनॆ. निनगॆ साध्यवादरॆ उत्तरिसु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -323,6 +370,11 @@ _हनुमान्‌जी बोले—_ नरश्रेष्ठ! �
 Bhima replied, "He is even my brother, excellent with every perfection, and endued with intelligence and strength both of mind and body. And he is the illustrious chief of monkeys, renowned in the Ramayana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमनु हेळिदनु: “गुणवंतनू, बुद्धि, सत्व बलान्वितनू आद अवनु नन्न अण्ण. रामायणदल्लि शूरनॆंदू, वानरपुंगवनॆंदू ख्यातिगॊंडवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्राता मम गुणश्लाघ्यो बुद्धिसत्त्वबलान्वितः।  
@@ -346,6 +398,11 @@ _भीमसेनने कहा—_ वानरप्रवर श्री
 <details><summary>Ganguli</summary>
 
 And for Rama's queen, that king of the monkeys even with one leap crossed the ocean extending over a hundred yojanas. That mighty one is my brother. I am equal unto him in energy, strength and prowess and also in fight. And able am I to punish thee. So arise. Either give me passage or witness my prowess to-day.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रामन पत्निय सलुवागि अवनु नूरुयोजन अगलवागिद्द सागरवन्नु ई कपींद्रनु ऒंदे ऒंदु नॆगॆतवन्नु हारि दाटिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -373,6 +430,11 @@ And for Rama's queen, that king of the monkeys even with one leap crossed the oc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ महावीरनु नन्न अण्ण. नानू कूड तेजस्सु, बल मत्तु पराक्रमदल्लि अवनंतॆये इद्देनॆ. निन्नन्नु युद्धदल्लि निग्रहिसलु समर्थनागिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मे भ्राता महावीर्यस्तुल्योऽहं तस्य तेजसा।  
@@ -396,6 +458,11 @@ And for Rama's queen, that king of the monkeys even with one leap crossed the oc
 <details><summary>Ganguli</summary>
 
 If thou do not listen to my bidding, I shall send thee to the abode of Yama."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎद्देळु. ननगॆ दारियन्नु बिट्टुकॊडु. इल्लवादरॆ इंदु नन्न पौरुषवन्नु नोडु. नन्न आज्ञॆयन्नु पालिसदे यमलोकक्कॆ प्रयाणमाडबेड!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -422,6 +489,11 @@ If thou do not listen to my bidding, I shall send thee to the abode of Yama."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवनु बलोन्मत्तनागिद्दानॆ मत्तु बाहुवीर्यदिंद गर्वितनागिद्दानॆ ऎंदु तिळिदु हनुमंतनु हृदयदल्लिये अवन कुरितु नक्कु हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -451,6 +523,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued. "Then knowing him (Bhima) to be intoxicated with strength, and proud of the might of his arms, Hanuman, slighting him at heart, said the following words, 'Relent thou, O sinless one. In consequence of age, I have no strength to get up. From pity for me, do thou go, moving aside my tail.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नन्न मेलॆ कृपॆतोरु! ननगॆ एळलु आगुत्तिल्ल! अनघ! नानु मुदुक! नन्न मेलॆ अनुकंप तोरिसि नन्न ई बालवन्नु ऎत्ति सरिसि मुंदॆ सागबेकु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -533,6 +610,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Thereat, with a smile he slightingly took hold of the tail with his left hand; but could not move that tail of the mighty monkey.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तुच्छभावनॆय मुगुळ्नगॆयन्नु नगुत्ता भीमनु तन्न ऎडगैयिंद आ महाकपिय बालवन्नु हिडिदनु. आदरॆ अदन्नु अलुगाडिसलू अवनिगॆ आगलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सावज्ञमथ वामेन स्मयञ्जग्राह पाणिना।  
@@ -556,6 +638,11 @@ Thereat, with a smile he slightingly took hold of the tail with his left hand; b
 <details><summary>Ganguli</summary>
 
 Then with both arms he pulled it, resembling the pole reared in honour of Indra. Still the mighty Bhima could not raise the tail with both his arms. And his eye-brows were contracted up, and his eyes rolled, and his face was contracted into wrinkles and his body was covered with sweat; and yet he could not raise it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर इंद्रायुधदंतॆ ऎत्तरवागि बॆळॆदिद्द अदन्नु तन्न ऎरडू कैगळिंद ऎळॆदाडिदनु. तन्न ऎरडू कैगळिंदलू आ महाबलि भीमनु अदन्नु ऎत्तलु अशक्तनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -587,6 +674,11 @@ Then with both arms he pulled it, resembling the pole reared in honour of Indra.
 <details><summary>Ganguli</summary>
 
 And when after having striven, the illustrious Bhima failed in raising the tail, he approached the side of the monkey, and stood with a bashful countenance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कण्णिन हुब्बुगळन्नु बिगिदु, कण्णुगळन्नु अगलुमाडि, कण्णुगळन्नु मेलॆ कळगॆ माडि ऎत्तिदरू अवन बाहुगळु बॆवरिदवे हॊरतु आ भीमनु अदन्नु हंदाडिसलू अशक्तनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -622,6 +714,13 @@ And when after having striven, the illustrious Bhima failed in raising the tail,
 And bowing down, Kunti's son, with joined hands, spake these words, 'Relent thou, O foremost of monkeys; and forgive me for my harsh words.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बहळष्टु प्रयत्निसि सोतुहोद भीमनु आ महाकपिय पक्कदल्लि नाचिकॆयिंद तलॆबागिसि निंतुकॊंडनु.
+
+कौंतेयनु अंजली बद्धनागि कैमुगिदु हेळिदनु: “कपिशार्दूल! कृपॆतोरु! नन्न अपमानगॊळिसुव मातुगळन्नु क्षमिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्नवानपि तु श्रीमाल्ँलाङ्गूलोद्धरणोद्धुरः ।  
@@ -655,6 +754,11 @@ And bowing down, Kunti's son, with joined hands, spake these words, 'Relent thou
 <details><summary>Ganguli</summary>
 
 Art thou a Siddha, or a god, or a Gandharva, or a Guhyaka? I ask thee out of curiosity. Tell me who thou art that hast assumed the shape of monkey, if it be not a secret, O long-armed one, and if I can well hear it. I ask thee as a disciple, and I, O sinless one, seek thy refuge.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वानररूपवन्नु धरिसिरुव नीनु यारु? सिद्धनो, अथवा देवतॆयो, गंधर्वनो अथवा गुह्यकनो? नानु केळिद प्रश्नॆगॆ उत्तरिसुव कृपॆतोरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -713,6 +817,11 @@ Art thou a Siddha, or a god, or a Gandharva, or a Guhyaka? I ask thee out of cur
 Thereupon Hanuman said, 'O represser of foes, even to the extent of thy curiosity to know me, shall I relate all at length. Listen, O son of Pandu!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हनुमंतनु हेळिदनु: “अरिंदम! पांडवनंदन! नन्न कुरितु तिळिदुकॊळ्ळलु निनगॆ ऎष्टु कुतूहलविदॆल्लवो अदॆल्लवन्नू निनगॆ हेळुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् ते मम परिज्ञाने कौतूहलमरिंदम।  
@@ -736,6 +845,11 @@ _हनुमान्‌जी बोले—_ शत्रुदमन पा
 <details><summary>Ganguli</summary>
 
 O lotus-eyed one, I was begotten by the wind-god that life of the world--upon the wife of Kesari. I am a monkey, by name Hanuman.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु केसरिय गर्भदल्लि वायुविनिंद हुट्टिद्देनॆ मत्तु कमलपत्राक्ष! हनूमान् ऎंब हॆसरिन नानॊब्ब वानर.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -769,6 +883,11 @@ O lotus-eyed one, I was begotten by the wind-god that life of the world--upon th
 <details><summary>Ganguli</summary>
 
 All the mighty monkey-kings, and monkey-chiefs used to wait upon that son of the sun, Sugriva, and that son of Sakra, Vali. And, O represser of foes, a friendship subsisted between me and Sugriva, even as between the wind and fire. And for some cause, Sugriva, driven out by his brother, for a long time dwelt with me at the Hrisyamukh.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वानररॆल्लर राजराद सूर्यपुत्र सुग्रीव मत्तु इंद्रन मग वालि इब्बरन्नू ऎल्ल महावीर वानर पंगडगळू सेविसुत्तिद्दरु. नानु मत्तु आ अमित्रकर्षण सुग्रीवनु बॆंकियॊंदिगॆ गाळियु हेगो हागॆ प्रीतियिंद अन्योन्यरागिद्दॆवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -806,6 +925,11 @@ All the mighty monkey-kings, and monkey-chiefs used to wait upon that son of the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदो कारणांतरदिंद तन्न अण्णनिंद मोसगॊंडु सुग्रीवनु नन्नॊडनॆ ऋष्यमूक पर्वतदल्लि वासिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निकृतः स ततो भ्रात्रा कस्मिंश्चित् कारणान्तरे।  
@@ -842,6 +966,11 @@ All the mighty monkey-kings, and monkey-chiefs used to wait upon that son of the
 And it came to pass that the mighty son of Dasaratha the heroic Rama, who is Vishnu's self in the shape of a human being, took his birth in this world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग दशरथन मग रामनॆंब हॆसरिन वीर महाबलशालि, मनुष्यरूपदल्लिद्द विष्णुवु ई भूमियुल्लि अलॆदाडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ दाशरथिर्वीरो रामो नाम महाबलः।  
@@ -865,6 +994,11 @@ And it came to pass that the mighty son of Dasaratha the heroic Rama, who is Vis
 <details><summary>Ganguli</summary>
 
 And in company with his queen and brother, taking his bow, that foremost of bowmen with the view of compassing his father's welfare, began to reside in the Dandaka forest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न तंदॆगॆ प्रियवादुदन्नु माडलोसुग धन्विगळल्लि श्रेष्ठनाद अवनु पत्नियॊंदिगॆ मत्तु तम्मनॊंदिगॆ दंडकारण्यदल्लि वासिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -898,6 +1032,11 @@ And in company with his queen and brother, taking his bow, that foremost of bowm
 <details><summary>Ganguli</summary>
 
 And from Janasthana, that mighty Rakshasa monarch, the wicked Ravana, carried away his (Rama's) queen by stratagem and force, deceiving, O sinless one, that foremost of men, through the agency of a Rakshasa, Maricha, who assumed the form of a deer marked with gem-like and golden spots."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन पत्नियन्नु रावणनु जनस्थानदल्लि जिंकॆय रूपदल्लि आ महाबुद्धि राघवनन्नु मोसगॊळिसि बलात्कारवागि अपहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

@@ -46,6 +46,11 @@ title_full = "070 दुर्योधनके छल-कपटयुक्त
 Vaisampayana said,--"The kings present in that assembly, from tear of Duryodhana, uttered not a word, good or ill, although they beheld Draupadi crying piteously in affliction like a female osprey, and repeatedly appealing to them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “बहळष्टु नडॆदुहोदवुगळन्नु मत्तु कुररी पक्षियंतॆ आर्तळागि रोधिसुत्तिद्द अवळन्नु नोडिद महीक्षितरु धार्तराष्ट्रन भीतियिंद ऒळ्ळॆय अथवा कॆट्ट याव मातुगळन्नू आडलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तु दृष्ट्वा बहु तत्र देवीं  
@@ -74,6 +79,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव पुत्रपौत्ररॆल्लरू सुम्मनिद्दुदन्नु नोडिद धृतराष्ट्रपुत्रनु मुगुळ्नगुत्ता पांचालराज सुतॆगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -109,6 +119,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And the son of Dhritarashtra beholding those kings and sons and grand sons of kings all remaining silent, smiled a little, and addressing the daughter of the king of Panchala, said,--O Yajnaseni, the question thou hast put dependeth on thy husbands--on Bhima of mighty strength, on Arjuna, on Nakula, on Sahadeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“याज्ञसेनि! निन्न ई प्रश्नॆयन्नु निन्न सत्वशालि पतिगळु - भीम, अर्जुन, सहदेव मत्तु नकुलरल्लि इडु. नीनु केळिदुदर उत्तर अवरिंद बरलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिष्ठत्वयं प्रश्न उदारसत्त्वे  
@@ -139,6 +154,11 @@ _दुर्योधन बोला—_ द्रौपदी! तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांचालि! युधिष्ठिरनु निन्न ऒडॆयनल्ल ऎंदु इवरॆल्लरू ई अर्यर मध्यदल्लि हेळलि. आग पांचाली! नीनु धर्मराजनन्नु दासभावदिंद मुक्तनन्नागिसबल्लॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +194,11 @@ _दुर्योधन बोला—_ द्रौपदी! तुम्�
 Let them answer thy question. O Panchali, let them for thy sake declare in the midst of these respectable men that Yudhishthira is not their lord, let them thereby make king Yudhishthira the just a liar.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु निन्न ऒडॆय अथवा ऒडॆयनल्लवॆंदु स्वयं धर्मस्थित इंद्रसमान महात्म धर्मराजनु हेळलि. अवन मातिन प्रकार नीनु यावुदादरू ऒंदरंतॆ माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मे स्थितो धर्मसुतो महात्मा  
@@ -197,6 +222,11 @@ Let them answer thy question. O Panchali, let them for thy sake declare in the m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई सभॆयल्लिरुव सर्व कौरवरू वर्तमानदल्लि निन्न दुःखदल्लि मुळुगिहोगिद्दारॆ. आ आर्यसत्वरु यथावत्तागि उत्तरिसलागदे निन्न अल्प भाग्य पतिगळ कडॆ नोडुत्तिद्दारॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +266,11 @@ Let them answer thy question. O Panchali, let them for thy sake declare in the m
 <details><summary>Ganguli</summary>
 
 Thou shalt then be freed from the condition of slavery. Let the illustrious son of Dharma, always adhering to virtue, who is even like Indra, himself declare whether he is not thy lord.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग सभॆयल्लिद्द सर्वरू कुरुराजन आ मातन्नु उच्छ स्वरगळल्लि प्रशंसिसिदरु. कॆलवरु संतोषदिंद करवस्त्रगळन्नु मेलॆ हारिसिदरॆ इन्नु कॆलवरु “हा! हा!” ऎंदु जोरागि कूगिदरु. अल्लिद्द सर्व पार्थिवरू संतोषदिंद धार्मिक कुरुश्रेष्ठनन्नु गौरविसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -307,6 +342,11 @@ Vaisampayana continued,--"Hearing these words of the Kuru king, all who were pre
 And the kings, with faces turned sideways, looked upon Yudhishthira conversant with the rules of morality, curious to hear what he would say.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व पार्थिवरू धर्मज्ञनु एनु हेळुत्तानॆ ऎंदु मुख तिरुगिसि युधिष्ठिरनॆडॆगॆ नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरं च ते सर्वे समुदैक्षन्त पार्थिवाः।  
@@ -337,6 +377,11 @@ And the kings, with faces turned sideways, looked upon Yudhishthira conversant w
 And every one present in that assembly became curious to hear what Arjuna, the son of Pandu never defeated in battle, and what Bhimasena, and what the twins also would say.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि गॆल्ललारद पांडव बीभत्सुवु एनु हेळुत्तानॆ? भीमसेन मत्तु यमळरु एनु हेळुत्तारॆ? ऎंदु तुंबा कुतूहलगॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नु वक्ष्यति बीभत्सुरजितो युधि पाण्डवः।  
@@ -360,6 +405,11 @@ And every one present in that assembly became curious to hear what Arjuna, the s
 <details><summary>Ganguli</summary>
 
 And when that busy hum of many voices became still, Bhimasena, waving his strong and well-formed arms smeared with sandalpaste spake these words,--'If this high-souled king Yudhishthira the just, who is our eldest brother, had not been our lord, we would never have forgiven the Kuru race (for all this). He is the lord of all our religious and ascetic merits, the lord of even our lives. If he regardeth himself as won, we too have all been won. If this were not so, who is there amongst creatures touching the earth with their feet and mortal, that would escape from me with his life after having touched those locks of the princess of Panchala?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ शब्धवु कडिमॆयागलु भीमसेननु चंदनलेपित विपुल भुजवन्नु हिडिदु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -386,6 +436,11 @@ And when that busy hum of many voices became still, Bhimasena, waving his strong
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“धर्मराज युधिष्ठिरनु नम्म गुरु मत्तु ई कुलद प्रभुवागिरदिद्दरॆ नावु ई रीति नोवन्ननुभविसुत्तिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -419,6 +474,15 @@ _भीमसेनने कहा—_ यदि ये महामना ध�
 <details><summary>Ganguli</summary>
 
 Behold these mighty, well-formed arms of mine, even like maces of iron. Having once come within them, even he of a hundred sacrifices is incapable of effecting an escape.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु नम्म पुण्य मत्तु तपस्सिन ईश्वर मात्र अल्ल प्राणगळ ईश्वरनू हौदु. अवनु तन्नन्नु तानु सोतॆनॆंदु तिळिदरॆ नावू कूड सोतॆवॆंदे तिळियुत्तेवॆ.
+
+पांचालिय कूदलन्नु स्पर्षिसिद ई भूमिय मेलिन याव नरनू जीव सहित नन्निंद उळियुत्तिरलिल्ल.
+
+परिघदंतॆ उरुटाद नन्न ई भुजगळन्नु नोडि. इवुगळल्लि सिलुकिकॊंड शतक्रतुवू कूड बिडुगडॆ हॊंदलु साध्यविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -463,6 +527,11 @@ Behold these mighty, well-formed arms of mine, even like maces of iron. Having o
 Bound by the ties of virtue and the reverence that is due to our eldest brother, and repeatedly urged by Arjuna to remain silent, I am not doing anything terrible.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ ईग धर्मपाशदल्लि सिलुकिद नानु गौरव मत्तु अर्जुनन निग्रहदिंद संकटवन्नु तरुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मपाशसितस्त्वेवं नाधिगच्छामि संकटम् ।  
@@ -497,6 +566,11 @@ Bound by the ties of virtue and the reverence that is due to our eldest brother,
 <details><summary>Ganguli</summary>
 
 If however, I am once commanded by king Yudhishthira the just, I would slay these wretched sons of Dhritarashtra, making slaps do the work of swords, like a lion slaying a number of little animals."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मराजनु नन्नन्नु बिडुगडॆमाडिदरॆ सिंहवु क्षुद्रमृगगळन्नु हेगो हागॆ ई पापि धार्तराष्ट्ररन्नु निश्येषवागि सममाडुत्तिद्दॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -534,6 +608,11 @@ If however, I am once commanded by king Yudhishthira the just, I would slay thes
 Vaisampayana continued,--"Unto Bhima who had spoken these words Bhishma and Drona and Vidura said, 'Forbear, O Bhima. Everything is possible with thee.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग भीष्म, द्रोण मत्तु विदुररु “शांतनागु! निन्निंद सर्ववू संभवविदॆ!” ऎंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच तदा भीष्मो द्रोणो विदुर एव च।  
@@ -543,6 +622,11 @@ Vaisampayana continued,--"Unto Bhima who had spoken these words Bhishma and Dron
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ राजन्! तब भीष्म, द्रोण और विदुरने भीमसेनको शान्त करते हुए कहा—‘भीम! क्षमा करो, तुम सब कुछ कर सकते हो’॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि द्यूतपर्वदल्लि भीमवाक्य ऎन्नुव अरवत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

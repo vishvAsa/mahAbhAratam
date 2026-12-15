@@ -14,6 +14,11 @@ title_full = "091 महर्षि लोमशका आगमन और य�
 
 महर्षि लोमशका आगमन और युधिष्ठिरसे अर्जुनके पाशुपत आदि दिव्यास्त्रोंकी प्राप्तिका वर्णन तथा इन्द्रका संदेश सुनाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+महर्षि लोमशन आगमन; शक्रसभॆयल्लि अर्जुननन्नु नोडिदुदन्नू, अवन अस्त्र, गीत, नृत्य अभ्यासद कुरितु, इंद्रनु युधिष्ठिरनिगॆ कळुहिसिद्द संदेशवन्नु वरदिमाडिदुदु (1-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "091 महर्षि लोमशका आगमन और य�
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, "O son of the Kuru race, while Dhaumya was speaking thus, there arrived at the spot the Rishi Lomasa of great energy. And the king, who was the eldest of Pandu's sons, with his followers and those Brahmanas sat round the highly righteous one, like celestials in heaven sitting round Sakra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कौरवनंदन! ई रीति धौम्यनु मातनाडुत्तिरलु अल्लिगॆ सुमहातेजस्वि ऋषि लोमशनु आगमिसिदनु.
+
+आग पांडवाग्रज राजनु ब्राह्मणरु मत्तु गुंपिनॊडनॆ दिवदल्लि शक्रनु बंदाग अमररु हेगो हागॆ आ महाभागनु बंदॊडने ऎद्दु निंतनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +80,11 @@ _वैशम्पायनजी कहते हैं—_ कौरवनन
 And having received him duly, Yudhishthira the just enquired after the reason of his arrival, and the object also of his wanderings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मराज युधिष्ठिरनु अवनन्नु यथान्यायवागि अर्चिसि अवन आगमनद कारण मत्तु संचारद उद्देशद कुरितु केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समभ्यर्च्य यथान्यायं धर्मपुत्रो युधिष्ठिरः।  
@@ -87,6 +104,11 @@ And having received him duly, Yudhishthira the just enquired after the reason of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडुपुत्रन प्रश्नॆयिंद संतोषगॊंड महामनस्वियु मृदुवागि हर्षदिंद पांडवनिगॆ हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -111,6 +133,11 @@ And having received him duly, Yudhishthira the just enquired after the reason of
 <details><summary>Ganguli</summary>
 
 Thus asked by Pandu's son, the illustrious ascetic, well-pleased, replied in sweet words delighting the Pandavas, 'Travelling at will, O Kaunteya, over all the regions, I came to Sakra's abode, and saw there the lord of the celestials.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कौंतेय! इष्टबंदंतॆ सर्व लोकगळन्नू संचरिसुत्तिरुवाग शक्रन अरमनॆगॆ होगि अल्लि सुरेश्वरनन्नु कंडॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -144,6 +171,11 @@ Thus asked by Pandu's son, the illustrious ascetic, well-pleased, replied in swe
 There, I saw thy heroic brother capable of wielding the bow with his left hand, seated on the same seat with Sakra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषशार्दूल! अल्लि निन्न तम्म वीर सव्यसाचियु शक्रन आसनद अर्धभागदल्लि कुळितिरुवुदन्नु नोडिदॆ. पार्थनु अल्लिगॆ होगि हागॆ कुळितिरुवुदन्नु कंडु ननगॆ महदाश्चर्यवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव च भ्रातरं वीरमपश्यं सव्यसाचिनम्।  
@@ -169,6 +201,11 @@ There, I saw thy heroic brother capable of wielding the bow with his left hand, 
 And beholding Partha on that seat I was greatly astonished, O tiger among men! And the lord of the celestials then said unto me, 'Go thou unto the sons of Pandu.' At the request, therefore, of Indra as also of the high-souled son of Pritha have I come hither with speed, desiring to see thee with thy younger brothers. O child, I will relate what will please thee highly, O son of Pandu!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि ननगॆ देवेशनु पांडुसुतर बळि होगु ऎंदु हेळिदनु. ईग नानु क्षिप्रवागि अनुजरॊंदिगिरुव निन्नन्नु नोडलु बंदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसीत् पुरुषशार्दूल दृष्ट्वा पार्थं तथागतम्।  
@@ -192,6 +229,11 @@ And beholding Partha on that seat I was greatly astonished, O tiger among men! A
 <details><summary>Ganguli</summary>
 
 Do thou listen to it, O king, with Krishna and the Rishis that are with thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुहूतन मत्तु महात्म पार्थन मातुगळंतॆ मगू! पांडुनंदन! निनगॆ नानु अत्यंत प्रियकर विषयगळन्नु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -227,6 +269,11 @@ Do thou listen to it, O king, with Krishna and the Rishis that are with thee.
 O bull of the Bharata race, Partha hath obtained from Rudra that incomparable weapon for the acquisition of which thou hadst sent him to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! निन्न सहोदररु मत्तु कृष्णॆयॊंदिगॆ अदन्नु केळु. पांडवर्षभ! आ महाबाहुविगॆ अस्त्रगळन्नु तरलु नीनु हेळिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आख्यास्ये ते प्रियं तात महत् पाण्डवनन्दन।  
@@ -254,6 +301,11 @@ O bull of the Bharata race, Partha hath obtained from Rudra that incomparable we
 That fierce weapon, known by the name of Brahma-sira which arose after Amrita, and which Rudra had obtained by means of ascetic austerities, hath been acquired by Arjuna together with the Mantras for hurling and withdrawing it, and the rites of expiation and revival.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रुद्रनिंद पार्थनु ब्रह्मशिर ऎंब हॆसरिन आ महास्त्रवन्नु पडॆदनु. रुद्रनु अदन्नु तपस्सुमाडि पडॆदुकॊंडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् तद् ब्रह्मशिरो नाम तपसा रुद्रमागमत्।  
@@ -273,6 +325,11 @@ That fierce weapon, known by the name of Brahma-sira which arose after Amrita, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अमृतदिंद उत्पत्तियाद आ रौद्र अस्त्रवन्नु सव्यसाचियु अदर मंत्र, संहार, सप्राय मत्तु मंगलदॊंदिगॆ पडॆदिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -304,6 +361,11 @@ That fierce weapon, known by the name of Brahma-sira which arose after Amrita, a
 And, O Yudhishthira, Arjuna of immeasurable prowess hath also acquired Vajras and Dandas and other celestial weapons from Yama and Kuvera and Varuna and Indra, O son of the Kuru race!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! कुरुनंदन! अमितविक्रमि पार्थनु वज्र मत्तु दंडवे मॊदलाद इतर दिव्यास्त्रगळन्नु यम, कुबेर, वरुण मत्तु इंद्ररिंद पडॆदुकॊंडिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमात् कुबेराद् वरुणादिन्द्राच्च कुरुनन्दन।  
@@ -327,6 +389,11 @@ And, O Yudhishthira, Arjuna of immeasurable prowess hath also acquired Vajras an
 <details><summary>Ganguli</summary>
 
 And he hath also thoroughly learnt music, both vocal and instrumental, and dancing and proper recitation of the Saman (Veda) from Vishwavasu's son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विश्वावसुविन मगनिंद अवनु यथान्यायवागि यथाविधियागि गीत, नृत्य, साम मत्तु वाद्यगळन्नु कलितुकॊंडिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -359,6 +426,11 @@ And he hath also thoroughly learnt music, both vocal and instrumental, and danci
 And having thus acquired weapons and mastered the Gandharva Veda, thy third brother Vibhatsu liveth happily (in heaven).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अस्त्रगळन्नु पडॆदु, गांधर्वविद्यॆयन्नु पडॆदु निन्न तम्मन तम्म कौंतेय बीभत्सुवु अल्लि सुखदिंद वासिसुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं कृतास्त्रः कौन्तेयो गान्धर्वं वेदमाप्तवान्।  
@@ -389,6 +461,11 @@ And having thus acquired weapons and mastered the Gandharva Veda, thy third brot
 Listen to me, O Yudhishthira, for I shall now deliver to thee the message of that foremost of celestials. He hath commanded me saying, "Thou wilt, no doubt, go to the world of men. O best of Brahmanas, tell thou Yudhishthira these words of mine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुरश्रेष्ठनु ननगॆ हेळिकळुहिसिद संदेशद अर्थवन्नु हेळुत्तेनॆ. युधिष्ठिर! नन्नन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदर्थं मां सुरश्रेष्ठ इदं वचनमब्रवीत्।  
@@ -416,6 +493,15 @@ Listen to me, O Yudhishthira, for I shall now deliver to thee the message of tha
 <details><summary>Ganguli</summary>
 
 Soon will thy brother Arjuna come to thee, having acquired arms and accomplished a great deed for the celestials that is incapable of being accomplished by themselves. Do thou meanwhile devote thyself to ascetic austerities, with thy brothers. There is nothing superior to asceticism, and it is by asceticism that a person achieveth great results.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“द्विजोत्तम! नीनु निस्संशयवागियू मनुष्यलोकक्कॆ होगि अल्लि युधिष्ठिरनिगॆ नन्न ई मातुगळन्नु हेळु.
+
+निन्न तम्म अर्जुननु अस्त्रगळन्नु पडॆदु, देवतॆगळिगू असाध्यवाद महा सुरकार्यवॊंदन्नु पूरैसि क्षिप्रवागि बरुत्तानॆ.
+
+निन्न सहोदररॊंदिगॆ नीनु तपस्सिनल्लिये निन्नन्नु तॊडगिसिको. तपस्सिगिंत श्रेष्ठवादुदु इन्नॊंदिल्ल. तपस्से अतिदॊड्डदॆंदु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -462,6 +548,11 @@ Soon will thy brother Arjuna come to thee, having acquired arms and accomplished
 And, O bull of the Bharata race, well do I know that Karna is endued with great ardour and energy and strength and prowess that is incapable of being baffled. Well do I know that, skilled in fierce conflict, he hath not his rival in battle; that he is a mighty bowman, a hero deft in the use of fierce weapons and cased in the best of mail.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! नानू कूड कर्णनन्नु तिळिदुकॊंडिद्देनॆ. संग्रामदल्लि अवनु पार्थन हदिनारर अंशवू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं च कर्णं जानामि यथावद् भरतर्षभ।  
@@ -497,6 +588,15 @@ And, O bull of the Bharata race, well do I know that Karna is endued with great 
 <details><summary>Ganguli</summary>
 
 Well do I know that that exalted son of Aditya resembleth the son of Maheswara himself. Well do I also know the high natural prowess of the broad-shouldered Arjuna. In battle Karna is not equal unto even a sixteenth part of Pritha's son. And as for the fear of Karna which is in thy heart, O repressor of foes, I shall dispel when Savyasachin will have left heaven. And as regards thy purpose, O hero, to set out on a pilgrimage to tirthas, the great Rishi Lomasa will, without doubt, speak unto thee. And whatever that regenerate Rishi will relate unto thee touching the merits of asceticism and tirthas, thou shouldst receive with respect and not otherwise!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! निन्न मनस्सिनल्लिट्टुकॊंडिरुव अवन भयवन्नु सव्यसाचियु हिंदिरुगिद कूडले नानु तॆगॆदुहाकुत्तेनॆ[^bmr_03_089_89_1].
+
+[^bmr_03_089_89_1]: युधिष्ठिरनिगॆ कळुहिसिद ई संदेशदंतॆये मुंदॆ इंद्रनु कर्णन सहज कवच-कुंडलगळन्नु पडॆदुकॊळ्ळुत्तानॆ (आरण्यक पर्व, कुंडलाहरण पर्व).
+
+वीर! तीर्थयात्रॆय कुरितु नीनु मनस्सु माडिरुवुदर कुरितु निस्संशयवागि लोमशनु ऎल्लवन्नू निनगॆ तिळिसिकॊडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -548,6 +648,11 @@ Well do I know that that exalted son of Aditya resembleth the son of Maheswara h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! तीर्थगळल्लि तपोयुक्तनागिरुवुदर फलद कुरितु महर्षियु एनॆल्ला हेळुत्तानो अदरल्लि श्रद्धॆयिडु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च किंचित् तपोयुक्तं फलं तीर्थेषु भारत।  
@@ -557,6 +662,11 @@ Well do I know that that exalted son of Aditya resembleth the son of Maheswara h
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 “भरतनन्दन! तीर्थोंमें जो कुछ तपस्यायुक्त फल प्राप्त होता है, वह सब ये ब्रह्मर्षि लोमश तुम्हें बतायेंगे, तुम्हें उसपर विश्वास करना चाहिये। उसमें अन्यथाबुद्धि नहीं करनी चाहिये”॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशसंवाद ऎन्नुव ऎंभत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

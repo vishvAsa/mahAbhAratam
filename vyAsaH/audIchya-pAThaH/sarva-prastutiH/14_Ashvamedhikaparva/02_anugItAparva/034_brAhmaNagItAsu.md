@@ -14,6 +14,11 @@ title_full = "034 भगवान् श्रीकृष्णके द्व
 
 भगवान् श्रीकृष्णके द्वारा ब्राह्मण, ब्राह्मणी और क्षेत्रज्ञका रहस्य बतलाते हुए ब्राह्मणगीताका उपसंहार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ ब्राह्मण दंपतिगळ संवादवन्नु मुंदुवरॆसि हेळिदुदु (1-12).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "034 भगवान् श्रीकृष्णके द्व
 <details><summary>Ganguli</summary>
 
 "The Brahmana's wife said, 'This is incapable of being understood by a person of little intelligence as also by one whose soul has not been cleansed. My intelligence is very little, and contracted, and confused.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणियु हेळिदळु: “जितेंद्रियळल्लद अल्पात्मळाद नानु इदन्नु तिळियलु शक्यळागिल्ल. नीनु संक्षिप्तवागि स्वल्पवन्ने हेळिरुवुदरिंद अदु नन्नल्लि गॊंदलवन्नुंटुमाडिदॆयॆंदु ननगन्निसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _ब्राह्मणी बोली—_ नाथ! मेरी बुद�
 Do thou tell me the means by which the knowledge (of which thou speakest) may be acquired. I wish to learn from thee the source from which this knowledge flows.'
 
 "The Brahmana said, 'Know that intelligence devoted to Brahman, is the lower Arani; the preceptor is the upper Arani; penances and conversance wit tithe scriptures are to cause the attrition.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानू कूड अदे मतियन्नु पडॆयलु एनादरू उपायविद्दरॆ अदन्नु हेळु. आ उपायवन्नु निन्निंदले तिळियबल्लॆ ऎंब विश्वासवु ननगिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -99,6 +114,11 @@ Do thou tell me the means by which the knowledge (of which thou speakest) may be
 <details><summary>Ganguli</summary>
 
 From this is produced the fire of knowledge.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “बुद्धियु ऒंदु अरणियॆंदू गुरुवु इन्नॊंदु अरणियॆंदू तिळिदुको. इवॆरडन्नू तपस्सु, वेदश्रवणगळ मूलक मथिसिदाग ज्ञानवॆंब अग्नियु हुट्टुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -145,6 +165,11 @@ _ब्राह्मणने कहा—_ देवि! तुम बुद�
 "The Brahmana said, 'He is without symbols, and without qualities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणियु हेळिदळु: “ब्रह्मन लक्षणगळन्नु हॊंदिरुव मत्तु क्षेत्रज्ञनॆंदु करॆयल्पडुव अदन्नु गुरुतिसलु अदर लक्षणगळेनु ऎन्नुवुदन्नु हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदिदं ब्राह्मणो लिङ्गं क्षेत्रज्ञ इति संज्ञितम्।  
@@ -180,6 +205,11 @@ _ब्राह्मणीने पूछा—_ नाथ! क्षेत�
 Nothing exists that may be regarded as his cause. I shall, however, tell thee the means by which he can be seized or not. A good means may be found; viz., perception of hearing, etc. as flowers are perceived by bees.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “लक्षणगळिल्लद निर्गुणवाद इदर कारणगळेनु तिळिदिल्ल. याव उपायदिंद अदन्नु ग्रहिसिकॊळ्ळबहुदु अथवा ग्रहिसदे इरबहुदु ऎन्नुवुदन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलिङ्गो निर्गुणश्चैव कारणं नास्य लक्ष्यते।  
@@ -210,6 +240,13 @@ _ब्राह्मणने कहा—_ देवि! क्षेत्�
 That means consists of an understanding cleansed by action. Those whose understandings have not been so cleansed, regard that entity, through their own ignorance, as invested with the properties of knowledge and others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎष्टे उपदेशगळन्नु हेळिदरू दुंबियु वासनॆयिंद पुष्परसवन्नु गुरुतिसुवंतॆ केवल संस्कारदिंदले ब्रह्मन स्वरूपवन्नु तिळिदुकॊळ्ळबहुदु[^bmr_14_034_34_1]. कर्मबुद्धियु अबुद्धियु. अदर मूलक नोडिदरॆ ब्रह्मक्कॆ लक्षणगळिवॆयॆंदु तोरुत्तदॆ.
+
+[^bmr_14_034_34_1]: यावुदे शिक्षण-उपदेशगळिल्लदे दुंबियु याव हूविनल्लि रसविदॆ ऎन्नुवुदन्नु गुरुतिसुत्तदॆ. हागॆये उत्तम संस्कारगळन्नु पडॆदिरुव मनुष्यनु – अवनिगॆ ऎष्टे उपदेशविद्दरू अथवा इल्लदिद्दरू – स्वाभाविकवागिये ब्रह्मद स्वरूपवन्नु गुरुतिसबल्लनु. ब्रह्मद स्वरूपवन्नु अर्थमाडिकॊळ्ळलु उपदेशगळ अवश्यकतॆयिल्ल. उत्तम संस्कारद अवश्यकतॆयिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्यगुपायो दृष्टश्च भ्रमरैरिव लक्ष्यते।  
@@ -234,6 +271,11 @@ That means consists of an understanding cleansed by action. Those whose understa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मोक्षक्कॆ इदन्नु माडबेकु इदन्नु माडबारदु ऎंदु हेळुवुदिल्ल. नोडुव मत्तु केळुव बुद्धियु आत्मनिंदले हुट्टिरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +305,11 @@ That means consists of an understanding cleansed by action. Those whose understa
 <details><summary>Ganguli</summary>
 
 It is not laid down that this should be done, of that this should not be done, in the rules for achieving Emancipation,--those, that is, in which a knowledge of the soul arises only in him who sees and hears. One should comprehend as many parts, unmanifest and manifest by hundreds and thousands, as one is capable of comprehending here.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्यक्त मत्तु अव्यक्त रूपगळल्लि ऎष्टु साध्यवागुत्तदॆयो अष्टु संख्यॆगळल्लि नूरारु साविर अंशगळल्लि ब्रह्मनन्ने भाविसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -299,6 +346,11 @@ Indeed, one should comprehend diverse objects of diverse import, and all objects
 [^g14_14_34_4_n2]: What is stated here is this. In the matter of achieving Emancipation, no ordinances have been laid down, positive or negative, like those in respect of other things. If one wishes to attain to Heaven, he should do this and abstain from the other. For achieving Emancipation, however, only seeing and hearing are prescribed. Seeing implies contemplation, and hearing, the receiving of instructions from the preceptor. Nilakantha explains hearing as Vedantadisravanam (vide his comment on the word 'srutam' in verse 3 above).
 
 [^g14_14_34_4_n3]: The speaker wishes to inculcate that one should first contemplate an object of direct perception, such as earth, etc. Then on such 'unperceived' objects as operations of the mind. Such contemplation will gradually lead to that which is Supreme. The abhyasa or practice referred to in the second line is the practice of sama, dama, etc. I do not think that Telang's version of 8 and 9 brings out the meaning clearly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानाप्रकारगळल्लिरुव ऎल्लदरल्लियू मत्तु प्रत्यक्षप्रमाणद ऎल्लवू ब्रह्मभाववॆंदू तिळियबेकु. इदु अभ्यासदिंद सिद्धियागुत्तदॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -344,6 +396,11 @@ Indeed, one should comprehend diverse objects of diverse import, and all objects
 [^g14_14_34_5_n1]: The sense is that when her individual soul became merged into the Supreme soul, she became identified with Brahman. This, was, of course, due to the knowledge of Kshetra as something separate from Kshetrajna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “नंतर आ ब्राह्मणिय बुद्धियु जीवरूपदल्लिरुव क्षेत्रज्ञनिगिंत परदल्लिरुव परमात्मनॆंब क्षेत्रज्ञनिंदले जीवरूपद क्षेत्रज्ञनु नियमिसल्पडुत्तानॆ ऎंब निश्चयक्कॆ बंदितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु तस्या ब्राह्मण्या मतिः क्षेत्रज्ञसंक्षये।  
@@ -381,6 +438,11 @@ _भगवान् श्रीकृष्णने कहा—_ पार्
 "The blessed and holy one said, 'Know that my mind is the Brahmana, and that my understanding is the Brahmana's wife.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “कृष्ण! अच्युत! ई सिद्धियन्नु पडॆद आ दंपतिगळल्लि ब्राह्मणियु यारु मत्तु आ ब्राह्मणर्षभनु यारु ऎन्नुवुदन्नु हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्व नु सा ब्राह्मणी कृष्ण क्व चासौ ब्राह्मणर्षभः।  
@@ -411,6 +473,11 @@ _अर्जुनने पूछा—_ श्रीकृष्ण! वह �
 He who has been spoken of as Kshetrajna is I myself, O Dhananjaya!"'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “धनंजय! मनस्से आ ब्राह्मणनॆंदु तिळि. बुद्धिये आ ब्राह्मणियॆंदु तिळि. अल्लि हेळिरुव क्षेत्रज्ञनु नाने ऎंदु तिळि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनो मे ब्राह्मणं विद्धि बुद्धिं मे विद्धि ब्राह्मणीम्।  
@@ -420,6 +487,11 @@ He who has been spoken of as Kshetrajna is I myself, O Dhananjaya!"'
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _भगवान् श्रीकृष्ण बोले—_ अर्जुन! मेरे मनको तो तुम ब्राह्मण समझो और मेरी बुद्धिको ब्राह्मणी समझो एवं जिसको क्षेत्रज्ञ—ऐसा कहा गया है, वह मैं ही हूँ॥१२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अनुगीतायां ब्राह्मणगीता ऎन्नुव मूवत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

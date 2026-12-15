@@ -14,6 +14,11 @@ title_full = "077 नलके प्रकट होनेपर विदर�
 
 नलके प्रकट होनेपर विदर्भनगरमें महान् उत्सवका आयोजन, ऋतुपर्णके साथ नलका वार्तालाप और ऋतुपर्णका नलसे अश्वविद्या सीखकर अयोध्या जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नलनु आगमिसिद संतसवन्नु नगरवे आचरिसुवुदु (1-7). नल-ऋतुपर्णरु परस्पररल्लि क्षमॆ केळि बीळ्कॊंडिदुदु (8-17). नलनिंद अश्वविद्यॆयन्नु पडॆदु, बेरॊब्ब सारथियॊंदिगॆ ऋतुपर्णनु मरळिदुदु (18-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "077 नलके प्रकट होनेपर विदर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “आ रात्रियन्नु कळॆद नंतर राज नलनु स्वलंकृतनागि वैदर्भिय सहित वसुधाधिपनन्नु कंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -68,6 +78,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 "Vrihadaswa said, 'Having passed that night, king Nala decked in ornaments and with Damayanti by his side, presented himself in due time before the king. And Nala saluted his father-in-law with becoming humility and after him the fair Damayanti paid her respects to her father.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नलनु तन्न मावनिगॆ विनयदिंद नमस्करिसिदनु मत्तु अवन नंतरदल्लि शुभॆ दमयंतियु तंदॆगॆ वंदिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभिवादयामास प्रयतः श्वशुरं नलः।  
@@ -92,6 +107,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 <details><summary>Ganguli</summary>
 
 And the exalted Bhima, with great joy, received him as a son, and honouring him duly along with his devoted wife, comforted them in proper words.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमनु तन्न मगनो ऎन्नुव रीतियल्लि अवनन्नु संतोषदिंद स्वागतिसिदनु मत्तु तक्कुदाद गौरववन्नित्तनु. नलन जॊतॆगिद्द पतिव्रतॆ दमयंतियन्नु प्रभुवु संतविसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -128,6 +148,13 @@ And the exalted Bhima, with great joy, received him as a son, and honouring him 
 And duly accepting the homage rendered unto him, king Nala offered his father-in-law his services as became him. And seeing Nala arrived, the citizens were in great joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यथाविधियल्लि गौरववन्नु स्पीकरिसि राज नलनु अवनिगॆ तन्न गौरववन्नु अर्पिसिदनु.
+
+ई रीति नलन आगमनवन्नु नोडि नगरदल्लॆल्ला संप्रहृष्ट जनर महत्तर हर्षोद्गारवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामर्हणां नलो राजा प्रतिगृह्य यथाविधि ॥ ४ ॥  
@@ -158,6 +185,11 @@ And duly accepting the homage rendered unto him, king Nala offered his father-in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पताक ध्वज मालॆगळिंद नगरवु शोभॆगॊंडितु. राज मार्गवु सिंचिसल्पट्टितु मत्तु पुष्पगळिंद हासिसल्पट्टितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +231,11 @@ And duly accepting the homage rendered unto him, king Nala offered his father-in
 And there arose in the city a loud uproar of delight. And the citizens decorated the city with flags and standards and garlands of flowers. And the streets were watered and decked in floral wreaths and other ornaments. And at their gates citizens piled flowers, and their temples and shrines were all adorned with flowers. And Rituparna heard that Vahuka had already been united with Damayanti. And the king was glad to hear of all this. And calling unto him king Nala, he asked his forgiveness. And the intelligent Nala also asked Rituparna's forgiveness, showing diverse reasons. And that foremost of speakers versed in the truth, king Rituparna, after being thus honoured by Nala, said, with a countenance expressive of wonder, these words unto the ruler of the Nishadhas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पौरर द्वार द्वारगळल्लि पुष्पगुच्चगळन्नु इडलागित्तु मत्तु ऎल्ला देवालयगळल्लि अर्चनॆगळन्नु एर्पडिसलायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्चितानि च सर्वाणि देवतायतनानि च।  
@@ -228,6 +265,11 @@ And there arose in the city a loud uproar of delight. And the citizens decorated
 <details><summary>Ganguli</summary>
 
 'By good fortune it is that regaining the company of thy own wife, thou hast obtained happiness. O Naishadha, while dwelling in disguise at my house, I hope I did not wrong thee in any way, O lord of the earth! If knowingly I have done thee any wrong, it behoveth thee to forgive me.' Hearing this, Nala replied, 'Thou hast not, O monarch, done me ever so little an injury.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप ऋतुपर्णनू कूड बाहुकनु वेषबदलिसि नलनागिद्दुदन्नु मत्तु दमयंतियन्नु पुनः सेरिदुदन्नु केळि बहळ हर्षितनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -261,6 +303,11 @@ And there arose in the city a loud uproar of delight. And the citizens decorated
 And if thou hast, it hath not awakened my ire, for surely thou shouldst be forgiven by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज नलनु अवनन्नु करॆयिसि पार्थिवन क्षमॆयन्नु केळिदनु. अवनु कूड बुद्धिसम्मत कारणगळिगागि क्षमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च तं क्षमयामास हेतुभिर्बुद्धिसम्मितः।  
@@ -287,6 +334,11 @@ And if thou hast, it hath not awakened my ire, for surely thou shouldst be forgi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सत्कृत महीपालनु विस्मयान्वितनागि नैषधनु तन्न पत्नियन्नु पुनः सेरिद्दुदक्कागि अभिनंदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या समेतो दारैः स्वैर्भवानित्यभ्यनन्दत ॥ ११ ॥
@@ -312,6 +364,11 @@ And if thou hast, it hath not awakened my ire, for surely thou shouldst be forgi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नैषध! निषधाधिप! अज्ञातवासियागि नन्न मनॆयल्लि वासिसुत्तिरुवाग निनगॆ ऎनादरू अपराधवन्नु माडिरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किंचित् तु नापराधं ते कृतवानस्मि नैषध।  
@@ -331,6 +388,11 @@ And if thou hast, it hath not awakened my ire, for surely thou shouldst be forgi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ नानु तिळिदो अथवा तिळियदॆयो निनगॆ नन्निंद ऎनादरू तप्पागिद्दरॆ नन्नन्नु नीनु क्षमिस तक्कद्दु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +424,11 @@ And if thou hast, it hath not awakened my ire, for surely thou shouldst be forgi
 Thou wert formerly my friend, and, O ruler of men, thou art also related to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नलनु हेळिदनु: “पार्थिव! निन्निंद नन्न मेलॆ स्वल्पवू अपराधवागलिल्ल. ऒम्मॆ आगिद्दरू ननगॆ अदर कुरितु कोपविल्ल.  नानु अदन्नु क्षमिसले बेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मेऽपराधं कृतवांस्त्वं स्वल्पमपि पार्थिव।  
@@ -381,6 +448,11 @@ _नलने कहा—_ ‘राजन्! आपने मेरा कभ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! ई पूर्वदल्लि नीनु नन्न सखनू मत्तु संबंधियू आगिरुवॆ. इन्नु मुंदॆयू कूड नन्न मेलॆ निन्न प्रीतियिरतक्कद्दु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +479,11 @@ _नलने कहा—_ ‘राजन्! आपने मेरा कभ
 Henceforth I shall find greater delight in thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नन्न मनॆयल्लिगिंतलू निन्न मनॆयल्लि नन्न ऎल्ल आसॆगळू विहितवागि सुखवागिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वकामैः सुविहितैः सुखमस्म्युषितस्त्वयि ।  
@@ -427,6 +504,13 @@ Henceforth I shall find greater delight in thee.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! निन्न अनुमतियिद्दरॆ नन्नल्लिरुव ई अश्वज्ञानवन्नु निनगॆ कॊडलु इच्चिसुत्तेनॆ.””
+
+बृहदश्वनु हेळिदनु: “हीगॆ हेळि नैषधनु ऋतुपर्णनिगॆ विद्यॆयन्नित्तनु; मत्तु अवनु अदन्नु विधिकर्मपूरकवागि स्वीकरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -459,6 +543,11 @@ Henceforth I shall find greater delight in thee.
 <details><summary>Ganguli</summary>
 
 O king, with all my desires gratified, I lived happily in thy abode, in fact more happily there than in my own house. This thy horse-lore is in my keeping. If thou wishest, O king, I will make it over to thee.' Saying this, Naishadha gave unto Rituparna that science and the latter took it with the ordained rites. And, O monarch, the royal son of Bhangasura, having obtained the mysteries of equestrian science and having given unto the ruler of the Naishadhas the mysteries of dice, went to his own city, employing another person for his charioteer.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अश्वहृदयवन्नु पडॆद नंतर नृप भांगस्वरियु बेरॆ सूतनॊब्बनन्नु नियोजिसि तन्न नगरिगॆ तॆरळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -496,6 +585,11 @@ O king, with all my desires gratified, I lived happily in thy abode, in fact mor
 And, O king, after Rituparna had gone, king Nala did not stay long in the city of Kundina!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! ऋतुपर्णनु तॆरळिद नंतर राज नलनु कुंडिनी नगरदल्लि दीर्घकालदवरॆगॆ वासिसलिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋतुपर्णे गते राजन् नलो राजा विशाम्पते।  
@@ -505,6 +599,11 @@ And, O king, after Rituparna had gone, king Nala did not stay long in the city o
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! ऋतुपर्णके चले जानेपर राजा नल कुण्डिनपुरमें कुछ समयतक रहे। वह काल उन्हें थोड़े समयके समान ही प्रतीत हुआ॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि नलोपाख्यानदल्लि ऋतुपर्णस्वदेशगमन ऎन्नुव ऎप्पत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

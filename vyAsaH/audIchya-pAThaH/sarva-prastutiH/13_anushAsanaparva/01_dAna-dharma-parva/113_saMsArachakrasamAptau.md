@@ -14,6 +14,11 @@ title_full = "113 बृहस्पतिजीका युधिष्ठि�
 
 बृहस्पतिजीका युधिष्ठिरको अहिंसा एवं धर्मकी महिमा बताकर स्वर्गलोकको प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बृहस्पतियु युधिष्ठिरनिगॆ अहिंसॆय महिमॆयन्नु तिळिसि स्वर्गक्कॆ हिंदिरुगिदुदु (1-11).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "113 बृहस्पतिजीका युधिष्ठि�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Abstention from injury, the observance of the Vedic ritual, meditation, subjugation of the senses, penances, and obedient services rendered to the preceptors,--which amongst these is fraught with the greatest merit with respect to a person?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “अहिंसॆ, वैदिक कर्म, ध्यान, इंद्रिय संयम, तपस्सु मत्तु गुरुशुश्रूषॆ इवुगळल्लि यावुदु पुरुषनिगॆ श्रेयस्सन्नुंटुमाडुत्तदॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _युधिष्ठिरने पूछा—_ भगवन्! अहि�
 "Vrihaspati said, All these six are fraught with merit. They are different doors of piety. I shall discourse upon them presently. Do thou listen to them, O chief of the Bharatas!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बृहस्पतियु हेळिदनु: “भरतर्षभ! इवॆल्लवू धर्मक्कॆ बेरॆ बेरॆ द्वारगळागिवॆ. ई आररल्लि याव द्वारद मूलक होदरू धर्मद साधनॆयागुत्तदॆ. ई आरन्नू विवरिसुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वाण्येतानि धर्म्याणि पृथग्द्वाराणि सर्वशः।  
@@ -94,6 +109,11 @@ _बृहस्पतिजीने कहा—_ भरतश्रेष्�
 <details><summary>Ganguli</summary>
 
 I shall tell thee what constitutes the highest good of a human being. That man who practises the religion of universal compassion achieves his highest good. That man who keeps under control the three faults, viz., lust, wrath, and cupidity, by throwing them upon all creatures (and practises the virtue of compassion), attains to success.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग नानु मनुष्यर श्रेयस्सिगागिरुव सर्वश्रेष्ठ उपायवन्नु हेळुत्तेनॆ. अहिंसायुक्त धर्मवन्नु पालिसुत्ता अपराध, अपचार मत्तु अपकारगळॆंब मूरु दोषगळन्नू यार कुरितू माडुवुदिल्लवॆंब नियमवन्निट्टुकॊंडु कामक्रोधगळन्नु संयमिसिदवनु सिद्धियन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -123,6 +143,11 @@ I shall tell thee what constitutes the highest good of a human being. That man w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न सुखक्कागि अहिंसक प्राणिगळन्नु कोलिनिंद हॊडॆयुववनु परलोकदल्लि सुखियागिरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहिंसकानि भूतानि दण्डेन विनिहन्ति यः।  
@@ -146,6 +171,11 @@ I shall tell thee what constitutes the highest good of a human being. That man w
 <details><summary>Ganguli</summary>
 
 He who, from motives of his own happiness, slays other harmless creatures with the rod of chastisement, never attains to happiness, in the next world. That man who regards all creatures as his own self, and behaves towards them as towards his own self, laying aside the rod of chastisement and completely subjugating his wrath, succeeds in attaining to happiness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्नंतॆये ऎल्लरू ऎंदु भाविसि दंडवन्नु त्यजिसि क्रोधवन्नु जयिसिदवनु परलोकदल्लि सुखवन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -173,6 +203,13 @@ He who, from motives of his own happiness, slays other harmless creatures with t
 The very deities, who are desirous of a fixed abode, become stupefied in ascertaining the track of that person who constitutes himself the soul of all creatures and looks upon them all as his own self, for such a person leaves no track behind. One should never do that to another which one regards as injurious to one's own self. This, in brief, is the rule of Righteousness. One by acting in a different way by yielding to desire, becomes guilty of unrighteousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतात्मभूतनन्नु सर्वप्राणिगळल्लि काणुव अपदद पदवन्नु[^bmr_13_114_114_1] बयसुववनन्नु नोडि मार्गदल्लि देवतॆगळू मोहगॊळ्ळुत्तारॆ.
+
+[^bmr_13_114_114_1]: हॆज्जॆय गुरुतिल्लद पदवन्नु बयसुववनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वभूतात्मभूतस्य सर्वभूतानि पश्यतः ।  
@@ -198,6 +235,11 @@ The very deities, who are desirous of a fixed abode, become stupefied in ascerta
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तनगॆ प्रतिकूलवादुदन्नु इतरर विषयदल्लि आचरिसबारदु. इदु धर्मद संक्षिप्त लक्षण. इदक्कॆ हॊरतादुदॆल्लवू कामजन्यवादवुगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तत् परस्य संदध्यात् प्रतिकूलं यदात्मनः।  
@@ -221,6 +263,11 @@ The very deities, who are desirous of a fixed abode, become stupefied in ascerta
 <details><summary>Ganguli</summary>
 
 In refusals and gifts, in happiness and misery, in the agreeable, and the disagreeable, one should judge of their effects by a reference to one's own self. When One injures another, the injured turns round and injures the injurer.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तिरस्कार, दान, सुख-दुःखगळु मत्तु प्रिय-अप्रियगळु तनगॆ उंटादाग हेगॆ हर्ष-शोकगळुंटागुववो हागॆ इतररिगू आगुत्तवॆयॆंदु भाविसबेकु. हीगॆ भाविसुववनु समाधिस्थितियन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -254,6 +301,11 @@ Similarly, when one cherishes another, that other cherishes the cherisher. One s
 [^g13_13_113_2_n2]: In the first line, after Sarvabhutani, atmatwena is understood. The sense of this verse seems to be this; such a man leaves no trace behind him, for he becomes identified with Brahma, He is, therefore, said to be apada. The deities on the other hand, are padaishinah, for they desire a fixed abode such as heaven or a spot fraught with felicity.
 
 [^g13_13_113_2_n3]: The sense is that when one refuses a solicitation one should think how one would feel if another were to refuse the solicitations one addressed to that other. So with regard to the rest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु इतरर विषयदल्लि हेगॆ नडॆदुकॊळ्ळुत्तानो हागॆ मुंदॆ अवन विषयदल्लियू इतररु नडॆदुकॊळ्ळुत्तारॆ. जीवलोकदल्लि इदन्ने नीनु दृष्टांतवागिट्टुकॊंडु इतरर विषयदल्लि सरियागि नडॆदुको. हीगॆ नानु नैपुण्यदिंद धर्मवन्नु उपदेशिसिद्देनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -293,6 +345,13 @@ Similarly, when one cherishes another, that other cherishes the cherisher. One s
 "Vaisampayana continued, 'The preceptor of the deities, possessed of great intelligence, having said this unto king Yudhishthira the just, ascended upwards for proceeding to Heaven, before our eyes.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “धर्मराज युधिष्ठिरनिगॆ हीगॆ हेळि आ धीमान् सुरगुरुवु नावॆल्लरू[^bmr_13_114_114_2] नोडुत्तिद्दंतॆये दिववन्नेरिदनु.”
+
+[^bmr_13_114_114_2]: युधिष्ठिर-भीष्मर संवादवु नडॆयुत्तिरुवाग अल्लि वैशंपायननू इद्दनॆंदु इदु सूचिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा तं सुरगुरुर्धर्मराजं युधिष्ठिरम्।  
@@ -302,6 +361,11 @@ Similarly, when one cherishes another, that other cherishes the cherisher. One s
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! धर्मराज युधिष्ठिरसे इस प्रकार कहकर परम बुद्धिमान् देवगुरु बृहस्पतिजी उस समय हमलोगोंके देखते-देखते स्वर्ग-लोकको चले गये॥११॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि संसारचक्रसमाप्ति ऎन्नुव नूराहदिनाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

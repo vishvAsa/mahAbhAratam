@@ -14,6 +14,11 @@ title_full = "109 दक्षिण दिशाका वर्णन"
 
 दक्षिणदिशाका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गरुडनु गालवनिगॆ दक्षिण दिक्कन्नु वर्णिसिदुदु (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "109 दक्षिण दिशाका वर्णन"
 <details><summary>Ganguli</summary>
 
 "Garuda continued, 'In days of yore, Vivaswat, having performed a sacrifice, gave this quarter away as a present (Dakshina) unto his preceptor, And it is for this that this region is known by the name of Dakshina (south).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुपर्णनु हेळिदनु: “पूर्वदल्लि श्रौति विवस्वतनु इदन्नु गुरुविगॆ दक्षिणॆयन्नागित्तनल्लवे? अदरिंदले ई दिक्किगॆ दक्षिण ऎंब हॆसरु बंदितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _गरुड़ कहते हैं—_ गालव! यह प्रसि
 It is here that the Pitris of the three worlds have their habitation. And, O Brahmana, it is said that a class of celestials subsisting upon smoke alone also live there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि मूरू लोकगळ पितृगळु नॆलॆसिरुत्तारॆ. द्विज! धूमवन्नु कुडियुव देवतॆगळू अल्लि निवासिसुत्तारॆ ऎंदु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र लोकत्रयस्यास्य पितृपक्षः प्रतिष्ठितः।  
@@ -92,6 +107,11 @@ It is here that the Pitris of the three worlds have their habitation. And, O Bra
 <details><summary>Ganguli</summary>
 
 Those celestials also that go by the name of Viswedevas always dwell in this region along with the Pitris. Worshipped in sacrifices in all the worlds, they are equal sharers with the Pitris. This quarter is called the second door of Yama.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि विश्वेदेवरू कूड पितृगळॊंदिगॆ वासिसुत्तारॆ. लोकगळल्लिय यज्ञगळल्लि अवरू कूड हविस्सुगळ समभागिगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -130,6 +150,11 @@ Those celestials also that go by the name of Viswedevas always dwell in this reg
 It is here that the periods allotted to men are calculated in Trutis and Lavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विज! इदन्नु धर्मन ऎरडनॆय द्वारवॆंदु करॆयुत्तारॆ. इल्लिरुववर कालवन्नु त्रुटिश मत्तु लवशगळंतॆ लॆख्कमाडि निश्चयिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् द्वितीयं देवस्य द्वारमाचक्षते द्विज।  
@@ -166,6 +191,11 @@ It is here that the periods allotted to men are calculated in Trutis and Lavas.
 In this region always dwell the celestial Rishis, the Pitriloka Rishis, and the royal Rishis, in great happiness. Here are religion and truth. It is here that the acts (of persons) exhibit their fruits.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लि नित्यवू देवऋषिगळु, पितृलोकद ऋषिगळु मत्तु राजर्षिगळु ऎल्लरू गतव्यथरागि वासिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र देवर्षयो नित्यं पितृलोकर्षयस्तथा।  
@@ -185,6 +215,11 @@ In this region always dwell the celestial Rishis, the Pitriloka Rishis, and the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजश्रेष्ठ! अल्लि दर्म मत्तु सत्यगळिवॆ. अल्लि कर्मगळु फलवन्नीयुत्तवॆ. तीरिकॊंडवर कर्मगळ दारिये इदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +249,11 @@ In this region always dwell the celestial Rishis, the Pitriloka Rishis, and the 
 <details><summary>Ganguli</summary>
 
 This region, O best of the twice-born, is the goal of the acts of the dead. It is this region, O best of regenerate persons, whither all must repair. And as creatures are all overwhelmed by darkness, they cannot, therefore, come hither in bliss.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजश्रेष्ठ! ऎल्लरू दुस्तररागुव (विश्रांति पडॆदु पुनः चेतनगॊळ्ळुव) स्थळवॆंदरॆ ई दिक्कु. कत्तलॆयिंद आवरिसल्पडुवुदरिंद अवरु सुखवन्नु हॊंदुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -246,6 +286,11 @@ This region, O best of the twice-born, is the goal of the acts of the dead. It i
 Here, O bull among regenerate persons, are many thousands of Malevolent Rakshasas in order to be seen by the sinful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजर्षभ! अल्लि अकृतात्मरु नोडलॆंदु सृष्टिसल्पट्ट बहु सहस्रारु नैरृतरु वासिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैर्ऋतानां सहस्राणि बहून्यत्र द्विजर्षभ।  
@@ -269,6 +314,11 @@ Here, O bull among regenerate persons, are many thousands of Malevolent Rakshasa
 <details><summary>Ganguli</summary>
 
 Here, O Brahmana, in the bowers on the breast of Mandara and in the abodes of regenerate Rishis, the Gandharvas chant psalms, stealing away both the heart and the intellect.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विज! अल्लि मंदरद कणिवॆगळल्लि विप्रर्षिसदनगळल्लि गंधर्वरु चित्त-बुद्धिगळन्नु अपहरिसुव गीतॆगळन्नु हाडुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -299,6 +349,11 @@ Here, O Brahmana, in the bowers on the breast of Mandara and in the abodes of re
 <details><summary>Ganguli</summary>
 
 It was here that Raivata (a Daitya), hearing the Sama hymns sung in a sweet voice, retired to the woods, leaving his wife and friends and kingdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिये सामद हाडु-गीतॆगळन्नु केळि रैवतनु पत्नियन्नु, अमात्यरन्नु, मत्तु राज्यवन्नु तॊरॆदु वनक्कॆ तॆरळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -333,6 +388,11 @@ It was here that Raivata (a Daitya), hearing the Sama hymns sung in a sweet voic
 In this region, O Brahmana, Manu and Yavakrita's son together set a limit which Surya can never overstep.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! अल्लि सावर्णि मत्तु यवक्रीतन मगनु सूर्यनिगॆ गडिहाकि, अवनु अदन्नु दाटदे हिंदिरुगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र सावर्णिना चैव यवक्रीतात्मजेन च।  
@@ -363,6 +423,11 @@ In this region, O Brahmana, Manu and Yavakrita's son together set a limit which 
 It was here that the illustrious descendant of Pulastya, Ravana, the king of the Rakshasas, undergoing ascetic austerities, solicited (the boon of) immortality from the gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि महात्म, राक्षसराज, पौलस्त्य, रावणनु तपस्सन्नु तपिसि सुररिंद अमरत्ववन्नु केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र राक्षसराजेन पौलस्त्येन महात्मना।  
@@ -386,6 +451,11 @@ It was here that the illustrious descendant of Pulastya, Ravana, the king of the
 <details><summary>Ganguli</summary>
 
 It was here that (the Asura) Vritra, in consequence of his wicked conduct, incurred the enmity of Sakra. It is in this region that lives of diverse forms all come and are then dissociated into their five (constituent) elements.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि तन्न पापवर्तनॆयिंद वृत्रनु शक्रनॊंदिगॆ शत्रुत्ववन्नु बॆळॆसिदनु. ऎल्ल जीविगळु इल्लि बंदु पुनः पंचभूतगळल्लि सेरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -416,6 +486,11 @@ It was here that (the Asura) Vritra, in consequence of his wicked conduct, incur
 <details><summary>Ganguli</summary>
 
 It is in this region, O Galava, that men of wicked deeds rot (in tortures). It is here that the river Vaitarani flows, filled with the bodies of persons condemned to hell. Arrived here, persons attain to the extremes of happiness and misery.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गालव! इल्लि दुष्कृतकर्मगळन्नु माडिद नररु पचनवागुत्तारॆ. इल्लिये वितरणगळिंद कूडिद वैतरणी ऎंब नदियु हरियुत्तदॆ. इल्लिगॆ बंदु जीविगळु अत्यंत सुखवन्नू अत्यंत दुःखवन्नू अनुभविसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -449,6 +524,11 @@ It is in this region, O Galava, that men of wicked deeds rot (in tortures). It i
 Reaching this region, the sun droppeth sweet waters and thence proceeding again to the direction named after (Vasishtha), once more droppeth dew, It was here that I once obtained (for food), a prodigious elephant battling with an enormous tortoise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लिगॆ तलुपिद दिवाकरनु सुरस नीरन्नु सुरिसुत्तानॆ. धनिष्ठा दिक्किगॆ होगि पुनः हिमवन्नु सुरिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र गत्वा सुखस्यान्तं दुःखस्यान्तं प्रपद्यते।  
@@ -480,6 +560,11 @@ Reaching this region, the sun droppeth sweet waters and thence proceeding again 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गालव! हिंदॆ नानु हसिदु चिंतॆयल्लिद्दाग अल्लिये युद्धमाडुत्तिरुव बृहदाकारद गज-कच्छपरीर्वरन्नु पडॆदिद्दॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -517,6 +602,11 @@ Reaching this region, the sun droppeth sweet waters and thence proceeding again 
 It was here that the great sage Chakradhanu took his birth from Surya. That divine sage afterwards came to be known by the name of Kapila, and it was by him that the (sixty thousand) sons of Sagara were afflicted.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि सूर्यनिंद शक्रधनुवॆंब हॆसरिन महानृषियु हुट्टिदनु. अवनु नंतर कपिलदेवनॆंदादनु. अवनिंदले सगरात्मजरु नाशगॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र चक्रधनुर्नाम सूर्याज्जातो महानृषिः ॥ १७ ॥  
@@ -546,6 +636,11 @@ It was here that the great sage Chakradhanu took his birth from Surya. That divi
 <details><summary>Ganguli</summary>
 
 It was here that a class of Brahmanas named Sivas, fully mastering the Vedas, became crowned with (ascetic) success. Having studied all the Vedas they at last attained eternal salvation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिये शिवा ऎंब हॆसरिन वेदपारंगतरु सिद्धियन्नु पडॆदरु. अखिल वेदगळन्नू गॆद्दु कॊनॆयल्लि यमक्षयवन्नु हॊंदिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -579,6 +674,11 @@ It was here that a class of Brahmanas named Sivas, fully mastering the Vedas, be
 In this region is the city called Bhogavati that is ruled by Vasuki, by the Naga Takshaka and also by Airavata. They that have to journey hither (after death) encounter here a thick gloom. And so thick is that gloom that it cannot be penetrated by either the Sun himself or by Agni.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि वासुकि, तक्षक, नाग ऐरावतनिंद पालितवाद भोगवती ऎंब हॆसरिन पुरियिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र भोगवती नाम पुरी वासुकिपालिता ॥ १९ ॥  
@@ -604,6 +704,11 @@ In this region is the city called Bhogavati that is ruled by Vasuki, by the Naga
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निर्याणकालदल्लि अल्लि स्वयं भास्करनिंद अथवा अग्नियिंद भेदिसलसाध्यवाद महा कत्तलॆयु सिगुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -643,6 +748,11 @@ Worthy of worship as thou art, even thou shalt have to pass this road. Tell me n
 [^g5_5_109_1_n1]: Small divisions of time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गालव! तपस्सन्नु तपिसिरुव नीनु कूड ई मार्गदल्लि प्रयाणिसबेकागुत्तदॆ. ई दिक्किगॆ होगबेका हेळु. इल्लदिद्दरॆ पश्चिमद कुरितु नन्निंद केळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष तस्यापि ते मार्गः परिचार्यस्य गालव।  
@@ -652,6 +762,11 @@ Worthy of worship as thou art, even thou shalt have to pass this road. Tell me n
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 गालव! तुम मेरे द्वारा परिचर्या पाने (सेवा ग्रहण करने)-के योग्य हो, अतः तुम्हें यह दक्षिण मार्ग बताया है; यदि इस दिशामें चलना हो तो मुझसे कहो अथवा अब तीसरी पश्चिम दिशाका वर्णन सुनो॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि गालवचरितॆयल्लि नूराएळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

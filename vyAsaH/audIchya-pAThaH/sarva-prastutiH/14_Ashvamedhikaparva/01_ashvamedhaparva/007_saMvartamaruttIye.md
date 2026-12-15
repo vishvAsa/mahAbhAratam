@@ -14,6 +14,11 @@ title_full = "007 संवर्त और मरुत्तकी बात�
 
 संवर्त और मरुत्तकी बातचीत, मरुत्तके विशेष आग्रहपर संवर्तका यज्ञ करानेकी स्वीकृति देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+व्यासनु संवर्त-मरुत्तर कथॆयन्नु मुंदुवरॆसिदुदु (1-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "007 संवर्त और मरुत्तकी बात�
 <details><summary>Ganguli</summary>
 
 "Samvarta said, 'How hast thou come to know me, and who has referred thee to me, do thou tell this to me truly, if thou wishest me to do what is good to thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संवर्तनु हेळिदनु: “नन्न कुरितु निनगॆ हेगॆ तिळियितु? नन्न कुरितु निनगॆ यारु हेळिदरु? ननगॆ प्रियवादुदन्नु माडलु बयसिदरॆ नीनु अदन्नु ननगॆ हेळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _संवर्त बोले—_ राजन्! तुमने मुझ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्यवन्ने हेळिदरॆ निन्न ऎल्ल मनोरथगळू पूर्णवागुत्तवॆ. सुळ्ळन्नु हेळिदरॆ निन्न तलॆयु एळु चूरुगळागि ऒडॆदुहोगुत्तदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -87,6 +102,11 @@ _संवर्त बोले—_ राजन्! तुमने मुझ�
 <details><summary>Ganguli</summary>
 
 And if thou speak truly, thou shalt attain all the objects of thy desire, and shouldst thou tell a lie, thy head shall be riven in a hundred pieces.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मरुत्तनु हेळिदनु: “दारियल्लि अलॆदाडुत्तिद्दाग नारदनु नीनु नन्न गुरुविन मगनॆंदु निन्न कुरितु ननगॆ हेळिदनु. आग ननगॆ निन्न मेलॆ अतियाद प्रीतियुंटायितु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -130,6 +150,11 @@ Samvarta said, 'Thou hast told this to me truly. He (Narada) knows me to be a pe
 Marutta said, 'That prince of celestial saints (Narada) having given me this information about thee, and commended me to thy care, has entered into the fire.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संवर्तनु हेळिदनु: “नीनु सत्यवन्ने हेळिरुवॆ. नानु यज्ञगळन्नु माडिसुवॆनॆंदु अवनिगॆ तिळिदिदॆ. ननगॆ ई ऒंदु विषयवन्नु हेळु. ईग नारदनु ऎल्लिद्दानॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यमेतद् भवानाह स मां जानाति सत्रिणम्।  
@@ -167,6 +192,11 @@ _संवर्त बोले—_ राजन्! तुम ठीक कह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मरुत्तनु हेळिदनु: “ननगॆ निन्न कुरितु हेळि आ देवर्षिसत्तमनु ननगॆ अप्पणॆयन्नित्तु अग्नियन्नु प्रवेशिसिदनु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवन्तं कथयित्वा तु मम देवर्षिसत्तमः।  
@@ -192,6 +222,11 @@ _मरुत्तने कहा—_ मुने! मुझे आपका 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “राजनन्नु केळि संवर्तनु परम मुदितनागि नानु निनगॆ यज्ञवन्नु माडिसबल्लॆ ऎंदु अवनिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा तु पार्थिवस्यैतत् संवर्तः प्रमुदं गतः।  
@@ -215,6 +250,11 @@ _व्यासजी कहते हैं—_ राजन्! राजा�
 <details><summary>Ganguli</summary>
 
 Vyasa said, 'Hearing these words from the king (Marutta) Samvarta was highly gratified, and he said (addressing Marutta). 'I too am quite able to do all that.' Then, O prince, that Brahmana, raving like a lunatic, and repeatedly scolding Marutta with rude words, again accosted him thus, 'I am afflicted with a cerebral disorder, and, I always act according to the random caprices of my own mind. Why art thou bent upon having this sacrifice performed by a priest of such a singular disposition?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग उन्मत्त ब्राह्मणनु मातिनिंदले बॆदरिसुत्तिरुवनो ऎन्नुवंतॆ मरुत्तनिगॆ मत्तॊम्मॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -242,6 +282,11 @@ Vyasa said, 'Hearing these words from the king (Marutta) Samvarta was highly gra
 My brother is able to officiate at sacrifices, and he has gone over to Vasava (Indra), and is engaged in performing his sacrifices, do thou therefore have thy sacrifice performed by him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“वातद दोषदिंदागि नन्न मनस्सु नन्न हिडितदल्लिल्लदंतागिदॆ. ई रीतिय विकृत रूपियिंद नीनु हेगॆताने यज्ञवन्नु माडलु बयसुत्तीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वातप्रधानेन मया स्वचित्तवशवर्तिना ।  
@@ -262,6 +307,11 @@ My brother is able to officiate at sacrifices, and he has gone over to Vasava (I
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वासवनिंद सत्कृतनागिरुव नन्न अण्णनु इदक्कॆ समर्थनादवनु. यज्ञगळन्नु कूड माडिसुत्तानॆ. अवनिंद निन्न कार्यगळन्नु माडिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्राता मम समर्थश्च वासवेन च संगतः।  
@@ -281,6 +331,11 @@ My brother is able to officiate at sacrifices, and he has gone over to Vasava (I
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न मनॆ, यज्ञसामग्रिगळु, मनॆय देवतॆगळु ऎल्लवन्नू नन्न अण्णनु हिंदॆये कसिदुकॊंडिद्दानॆ. नन्न ई शरीरवन्नु मात्र ननगागि बिट्टिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -307,6 +362,11 @@ My brother is able to officiate at sacrifices, and he has gone over to Vasava (I
 My elder brother has forcibly taken away from me all my household goods and mystical gods, and sacrificing clients, and has now left to me only this physical body of mine, and, O son of Avikshit, as he is worthy of all respect from me, I cannot by any means officiate at thy sacrifice, unless with his permission.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आविक्षित! अवन अनुज्ञॆयिल्लदे नानु ऎंदू निनगॆ यज्ञमाडिसुवुदिल्ल. ननगिंतलू हॆच्चु पूज्यनाद अवनिरुवाग नानु हेगॆ निनगॆ इदन्नु माडिकॊडलि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं तेनाननुज्ञातस्त्वामाविक्षित कर्हिचित् ।  
@@ -330,6 +390,11 @@ My elder brother has forcibly taken away from me all my household goods and myst
 <details><summary>Ganguli</summary>
 
 Thou must therefore go to Vrihaspati first, and taking his permission thou canst come back to me, if thou hast any desire to perform a sacrifice, and then only shall I officiate at thy sacrifice.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निनगॆ यज्ञमाडलु इच्छॆयिद्दरॆ नीनु बृहस्पतियल्लिगॆ होगि अवन अप्पणॆयन्नु केळु. आग नानु निन्न यज्ञवन्नु माडिसिकॊडुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -362,6 +427,11 @@ Thou must therefore go to Vrihaspati first, and taking his permission thou canst
 Marutta said, 'Do thou listen to me, O Samvarta, I did go to Vrihaspati first, but desiring the patronage of Vasava, he did not wish to have me as his sacrificer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मरुत्तनु हेळिदनु: “संवर्त! नानु ई हिंदॆये बृहस्पतिय बळि होगिद्दॆ. अदर कुरितु केळु. वासवनिंद तडॆयल्पट्ट अवनु नन्न यज्ञवन्नु माडिसिकॊडलु बयसुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहस्पतिं गतः पूर्वमहं संवर्त तच्छृणु।  
@@ -387,6 +457,13 @@ _मरुत्तने कहा—_ संवर्तजी! मैं प�
 <details><summary>Ganguli</summary>
 
 He said, 'Having secured the priesthood of the Immortals, I do not desire to act for mortals, and, I have been forbidden by Sakra (Indra) to officiate at Marutta's sacrifice, as he told me that Marutta having become lord of the earth, was always filled with a desire to rival him.' And to this thy brother assented by saying to the Slayer of Vala (Indra),--Be it so. Know thou, O best of ascetics, that as he had succeeded in securing the protection of the Lord of the Celestials, I repaired to him with gratified heart, but he did not agree to act as my priest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ऋषे! अमरनाद नन्नन्नु यजमानन्नागिसिकॊंडु मनुष्यनिगॆ यज्ञमाडिसबेड. मनुष्यधर्मवन्नु पालिसुव मरुत्तनिगॆ पुरोहितनागबेड.
+
+विप्र! आ पार्थिवनु नन्नॊडनॆयू सदा स्पर्धिसुत्तले इरुत्तानॆ.” बलवृत्रहनु हीगॆ हेळलु निन्न अण्णनु अवनिगॆ हागॆये आगलॆंदु हेळिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -419,6 +496,11 @@ He said, 'Having secured the priesthood of the Immortals, I do not desire to act
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मुनिपुंगव! नन्न यज्ञवन्नु माडिसिकॊडु ऎंदु प्रीतियिंद अवन बळि होदाग देवराजनन्नु उपाश्रयिसिद्द अवनु नन्नन्नु तिरस्करिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मामधिगतं प्रेम्णा याज्यत्वेन बुभूषति।  
@@ -442,6 +524,11 @@ He said, 'Having secured the priesthood of the Immortals, I do not desire to act
 <details><summary>Ganguli</summary>
 
 And thus repulsed, I now desire to spend all I possess, to have this sacrifice performed by thee, and to outstrip Vasava by the merit of thy good offices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न सर्वस्ववन्नु बळसियू निन्निंद यज्ञवन्नु माडिसिकॊळ्ळलु बयसुत्तेनॆ. निन्न कर्मगुणगळिंद नानु वासवनन्नु मीरिसलु बयसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -469,6 +556,11 @@ And thus repulsed, I now desire to spend all I possess, to have this sacrifice p
 As I have been repulsed by Vrihaspati for no fault of mine, I have now no desire, O Brahmana, to go to him to seek his aid in this sacrifice."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! बृहस्पतिय बळिगॆ पुनः होगलु ननगॆ मनस्सागुत्तिल्ल. नानु यावुदे तप्पन्नु माडदे इद्दरू अवनु नन्नन्नु तिरस्करिसिद्दानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि मे वर्तते बुद्धिर्गन्तुं ब्रह्मन् बृहस्पतिम्।  
@@ -494,6 +586,11 @@ As I have been repulsed by Vrihaspati for no fault of mine, I have now no desire
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संवर्तनु हेळिदनु: “पार्थिव! नन्न अभिप्रायदंतॆ नीनु ऎल्लवन्नू माडिद्दे आदरॆ निन्न सर्वकामगळन्नू पडॆयुत्तीयॆ ऎन्नुवुदु निश्चित.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिकीर्षसि यथाकामं सर्वमेतत् त्वयि ध्रुवम्।  
@@ -517,6 +614,11 @@ _संवर्तने कहा—_ पृथ्वीनाथ! यदि �
 <details><summary>Ganguli</summary>
 
 Samvarta said, 'I can certainly, O king, accomplish all that thou desirest, if only thou agree to do all that I shall ask thee to do, but I apprehend that Vrihaspati and Purandara (Indra) when they will learn that I am engaged in performing thy sacrifice, will be filled with wrath, and do all they can to injure thee. Therefore, do thou assure me of thy steadfastness, so as to ensure my coolness and constancy, as otherwise. if I am filled with wrath against thee, I shall reduce (destroy) thee and thy kindred to ashes."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु निनगॆ यज्ञमाडिसुवाग द्वेषदिंद बृहस्पति-पुरंदररु क्रुद्धरादरू नीनु नन्नन्ने समर्थिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -545,6 +647,11 @@ Samvarta said, 'I can certainly, O king, accomplish all that thou desirest, if o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निःसंशयवागि नीनु हेगादरू स्थैर्यदिंदिरबेकु. हागॆ माडदिद्दरॆ क्रुद्धनागि बांधवरॊंदिगॆ निन्नन्नु भस्ममाडिबिडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थैर्यमत्र कथं मे स्यात् सत्त्वं निःसंशयं कुरु।  
@@ -570,6 +677,11 @@ Samvarta said, 'I can certainly, O king, accomplish all that thou desirest, if o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मरुत्तनु हेळिदनु: “नानेनादरू निन्न संगवन्नु त्यजिसिदरॆ सूर्यनु सुडुववरॆगू मत्तु पर्वतगळु स्थिरवागिरुव वरॆगू ननगॆ उत्तम लोकगळु दॊरकदंतागलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावत् तपेत् सहस्रांशुस्तिष्ठेरंश्चापि पर्वताः।  
@@ -593,6 +705,11 @@ _मरुत्तने कहा—_ ब्रह्मन्! यदि म�
 <details><summary>Ganguli</summary>
 
 Marutta said, 'If ever I forsake thee, may I never attain the blessed regions as long as the mountains shall exist, and the thousand-rayed sun continue to emit heat: if I forsake dice, may I never attain true wisdom, and remain for ever addicted to worldly (material) pursuits."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानेनादरू निन्न संगवन्नु तॊरॆदरॆ ननगॆ ऎंदू शुभबुद्धियु दॊरॆयदिरलि. विषयगळल्लि बुद्धिलंपटवुंटागलि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -626,6 +743,11 @@ Marutta said, 'If ever I forsake thee, may I never attain the blessed regions as
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संवर्तनु हेळिदनु: “आविक्षित! नीनु माडुव कर्मगळल्लि निनगॆ यावागलू शुभ बुद्धिये इरलि. पार्थिव! निन्निंद यज्ञवन्नु माडिसबेकॆंदु ननगू इच्छॆयागुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आविक्षित शुभा बुद्धिर्वर्ततां तव कर्मसु।  
@@ -651,6 +773,11 @@ _संवर्तने कहा—_ अविक्षित्-कुमा
 Samvarta said, "Listen, O son of Avikshit, excellent as it is the bent of thy mind to perform this act, so too, O king, have I in my mind the ability to perform the sacrifice, I tell thee, O king, that thy good things will become imperishable, and that thou shalt lord it over Sakra and the Celestials with Gandharvas. For myself, I have no desire to amass wealth or sacrificial presents, I shall only do what is disagreeable to both Indra and my brother, I shall certainly make thee attain equality with Sakra, and I tell thee truly that I shall do what is agreeable to thee."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! निनगॆ अक्षयवाद उत्तम द्रव्यवन्नु ऒदगिसिकॊडुत्तेनॆ. अदरिंद नीनु गंधर्व-देवतॆगळॊंदिगॆ शक्रनन्नू मीरिसुवंतागुत्तीयॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिधास्ये च ते राजन्नक्षयं द्रव्यमुत्तमम्।  
@@ -670,6 +797,11 @@ Samvarta said, "Listen, O son of Avikshit, excellent as it is the bent of thy mi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धनदल्लियागली अथवा यज्ञगळन्नु माडिसुवुदरल्लियागली ननगॆ मनस्सिल्ल. आदरॆ नन्न अण्ण मत्तु इंद्र इवरिब्बरिगू अप्रियवादुदन्नु माडलु बयसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -691,6 +823,11 @@ Samvarta said, "Listen, O son of Avikshit, excellent as it is the bent of thy mi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निजवागियू निन्नन्नु इंद्रन समनागि माडुत्तेनॆ. निनगॆ प्रियवादुदन्ने माडुत्तेनॆ. नानु निनगॆ हेळुत्तिरुवुदु सत्य.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गमयिष्यामि शक्रेण समतामपि ते ध्रुवम्।  
@@ -700,6 +837,11 @@ Samvarta said, "Listen, O son of Avikshit, excellent as it is the bent of thy mi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 निश्चय ही मैं तुम्हें इन्द्रकी बराबरीमें बैठाऊँगा और तुम्हारा प्रिय करूँगा। मैं यह बात तुमसे सत्य कहता हूँ॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि संवर्तमरुत्तीय ऎन्नुव एळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

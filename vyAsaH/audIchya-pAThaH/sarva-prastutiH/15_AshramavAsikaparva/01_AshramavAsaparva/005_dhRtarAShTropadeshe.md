@@ -14,6 +14,16 @@ title_full = "005 धृतराष्ट्रके द्वारा यु
 
 धृतराष्ट्रके द्वारा युधिष्ठिरको राजनीतिका उपदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनिगॆ धृतराष्ट्रन उपदेश (1-16).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धृतराष्ट्र-गांधारियरु ऊट माडिदुदु (1-6). धृतराष्ट्रनु युधिष्ठिरनिगॆ राज्य सुरक्षणॆय कुरितु उपदेशिसिदुदु (7-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +42,11 @@ title_full = "005 धृतराष्ट्रके द्वारा यु
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, 'O best of kings, thou shouldst also reflect properly on war and peace.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर राज युधिष्ठिरनिंद अनुज्ञॆ पडॆद प्रतापवान् राजा धृतराष्ट्रनु स्वभवनक्कॆ तॆरळिदनु. गांधारियू अवनन्नु हिंबालिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 Each is of two kinds. The means are various, and the circumstances also, under which war or peace may be made, are various, O Yudhishthira.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बहळवागि शक्तिगुंदिद्द धीमान् महीपालनु मुदि सलगदंतॆ कष्टपट्टु हॆज्जॆयिडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्दप्राणगतिर्धीमान् कृच्छ्रादिव समुद्वहन् ।  
@@ -78,6 +98,11 @@ Each is of two kinds. The means are various, and the circumstances also, under w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विद्वान् विदुर, सूत संजय, मत्तु हागॆये परमेष्वास कृप शारद्वतरु अवनन्नु हिंबालिसि होदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -102,6 +127,11 @@ Each is of two kinds. The means are various, and the circumstances also, under w
 <details><summary>Ganguli</summary>
 
 O thou of Kuru's race, thou shouldst, with coolness, reflect on the two (viz., thy strength and weakness) with regard to thyself. Thou shouldst not suddenly march against a foe that is possessed of contented and healthy soldiers, and that is endued with intelligence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनॆयन्नु सेरि राजनु पूर्वाह्णिक क्रियॆगळन्नु पूरैसि द्विजश्रेष्ठरन्नु तृप्तिगॊळिसि, भोजन माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -129,6 +159,11 @@ O thou of Kuru's race, thou shouldst, with coolness, reflect on the two (viz., t
 On the other hand, thou shouldst think carefully of the means of vanquishing him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! मनस्विनी धर्मज्ञॆ गांधारियू कूड कुंतियॊडनॆ सॊसॆयंदिरिंद उपचरिसि पूजिसल्पट्टु भोजन माडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गान्धारी चैव धर्मज्ञा कुन्त्या सह मनस्विनी।  
@@ -154,6 +189,11 @@ On the other hand, thou shouldst think carefully of the means of vanquishing him
 Thou shouldst march against a foe that is not provided with contented and healthy combatants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु ऊटमाडिद नंतर विदुरादिगळु मत्तु पांडवरू कूड ऊटमाडि कुरुश्रेष्ठ नृपन बळियल्लि कुळितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृताहारं कृताहाराः सर्वे ते विदुरादयः।  
@@ -173,6 +213,11 @@ Thou shouldst march against a foe that is not provided with contented and health
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग महाराज अंबिकासुतनु समीपदल्लिये कुळितिद्द कुंतीपुत्र युधिष्ठिरन बॆन्नन्नु कैयिंद सवरुत्ता हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +244,13 @@ Thou shouldst march against a foe that is not provided with contented and health
 When everything is favourable, the foe may be beaten.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कुरुनंदन! राजशार्दूल! अष्टांगयुक्तवाद[^bmr_15_009_9_1] मत्तु धर्मपुरस्कृतवाद राज्यदल्लि नीनू यावागलू जागरूकनागिरबेकु.
+
+[^bmr_15_009_9_1]: अरसु, मंत्रि, स्नेहित, बॊक्कस, नाडु, दुर्ग, सेनॆ मत्तु प्रजॆगळु राज्यद अष्टांगगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्रमादस्त्वया कार्यः सर्वथा कुरुनन्दन।  
@@ -218,6 +270,11 @@ When everything is favourable, the foe may be beaten.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मगू पांडुनंदन! कौंतेय! नीनु राज्यधर्मवन्नु तिळिदिरुवॆ. आदरू राज्यवन्नु हेगॆ रक्षिसलु शक्य ऎन्नुवुदन्नु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +299,11 @@ When everything is favourable, the foe may be beaten.
 <details><summary>Ganguli</summary>
 
 After that, however, the victor should retire (and stay in a strong position).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विद्यॆयिंद वृद्धरादवरन्नु नीनु सदा उपासिसुत्तिरबेकु. अवरु हेळुवुदन्नु केळबेकु मत्तु विचारमाडदे अवरु हेळिदंतॆ माडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -269,6 +331,11 @@ After that, however, the victor should retire (and stay in a strong position).
 He should next cause the foe to be plunged into various calamities, and sow dissensions among his allies. He should afflict the foe and inspire terror in his heart, and attacking him weaken his forces. The king, conversant with the scriptures that marches against a foe, should think of the three kinds of strength, and, indeed, reflect on his own strength and of his foe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! प्रातःकालदल्लि ऎद्दु, यथाविधियागि अवरन्नु पूजिसि, राजकार्यद समयदल्लि निन्न कार्यगळ कुरितु अवरन्नु प्रश्निसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रातरुत्थाय तान् राजन् पूजयित्वा यथाविधि।  
@@ -294,6 +361,11 @@ He should next cause the foe to be plunged into various calamities, and sow diss
 Only that king, O Bharata, who is endued with alacrity, discipline, and strength of counsels, should march against a foe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! मगू! कौरवनंदन! निन्निंद सम्मानितराद आ राज्यहितार्थिगळु निनगॆ हितवादवुगळन्ने हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तु सम्मानिता राजंस्त्वया कार्यहितार्थिना।  
@@ -314,6 +386,11 @@ Only that king, O Bharata, who is endued with alacrity, discipline, and strength
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सारथियु कुदुरॆगळन्नु हतोटियल्लिट्टुकॊळ्ळुवंतॆ इंद्रियगळॆल्लवन्नू हतोटियल्लिकॊंडु रक्षिसु. रक्षिसल्पट्ट संपत्तिनंतॆ भविष्यदल्लि इंद्रियगळू निन्न हितक्कागिये बरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणि च सर्वाणि वाजिवत् परिपालय।  
@@ -333,6 +410,11 @@ Only that king, O Bharata, who is endued with alacrity, discipline, and strength
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल मुख्य कर्मगळल्लि वंचनॆयिल्लदे कॆलसमाडुव, पितृ-पितामहर कालदिंद वंशपारंपर्यवागि कॆलसमाडिकॊंडु बंदिरुव, शुद्धांतःकरणराद, जितेंद्रियराद मुख्यरन्नु तॊडगिसिको!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +441,11 @@ Only that king, O Bharata, who is endued with alacrity, discipline, and strength
 When his position is otherwise, he should avoid defensive operations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बहुविधवागि परीक्षिसल्पट्ट चाररिंद सततवू निन्न मत्तु परर राष्ट्रगळल्लि नडॆयुव विद्यमानगळन्नु तिळिदुकॊळ्ळुत्ता इरु. आदरॆ निन्न विषयगळु मात्र शत्रुगळिगॆ तिळियबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चारयेथाश्च सततं चारैरविदितः परैः।  
@@ -378,6 +465,11 @@ When his position is otherwise, he should avoid defensive operations.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न नगरवु सुरक्षितवागिरबेकु. प्राकारगळू मुख्यद्वारगळू सुदृढवागिरबेकु. आरु विधद दुर्गगळु ऎल्ल दिक्कुगळल्लियू इरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +496,11 @@ When his position is otherwise, he should avoid defensive operations.
 The king should provide himself with power of wealth, power of allies, power of foresters, power of paid soldiery, and power of the mechanical and trading classes, O puissant one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नगरद द्वारगळु साकष्टु विशालवागियू दॊड्डदागियू इरबेकु. अवुगळन्नु ऎल्लकडॆगळल्लि सरियागि अळॆदु कट्टिरबेकु मत्तु अवुगळ रक्षणॆगळिगॆ यंत्रगळन्निरिसिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य द्वाराणि सर्वाणि पर्याप्तानि बृहन्ति च।  
@@ -423,6 +520,11 @@ The king should provide himself with power of wealth, power of allies, power of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! भोजनादिगळ, विहार-आहारगळ, मालॆगळन्नु धरिसुव मत्तु मलगुव समयगळल्लि सततवू कुलशीलगळुळ्ळ, अर्थज्ञराद, तिळिदुकॊंडिरुव पुरुषरन्नु निन्न रक्षणॆगॆ इरिसिकॊंडिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -448,6 +550,11 @@ The king should provide himself with power of wealth, power of allies, power of 
 <details><summary>Ganguli</summary>
 
 Among all these, power of allies and power of wealth are superior to the rest. The power of classes and that of the standing army are equal. The power of spies is regarded by the king as equal in efficacy to either of the above, on many occasions, when the time comes for applying each.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! कुलीनर, शीलवंतर, विद्वांसर, विश्वासपात्रर मत्तु वृद्धर मेल्विचारणॆयल्लि अंतःपुरद स्त्रीयरन्नु ऎच्चरदिंद रक्षिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -477,6 +584,11 @@ Among all these, power of allies and power of wealth are superior to the rest. T
 Calamity, O king, as it overtakes rulers should be regarded as of many forms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विद्याविशारदरू, विनीतरू, कुलीनरू, धर्मार्थकुशलरू, सत्यवंतरू आद द्विजरन्नु मंत्रिगळन्नागि माडिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्त्रिणश्चैव कुर्वीथा द्विजान्‌ विद्याविशारदान् ॥ २० ॥  
@@ -497,6 +609,11 @@ Calamity, O king, as it overtakes rulers should be regarded as of many forms.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरॊंदिगॆ मंत्रालोचनॆयन्नु माडबेकु. आदरॆ अनेकरॊंदिगॆ मत्तु बहळ हॊत्तिनवरॆगॆ मंत्रालोचनॆ माडकूडदु. ऎल्ल कडॆ आवरणविरुव मंत्रगृहदल्लियागली अथवा बयलिनल्लियागली मंत्रालोचनॆमाडबेकु. हुल्लु-मुळ्ळुगळिल्लद अरण्यदल्लि कूड मंत्रालोचनॆ माडबहुदु. आदर अल्लि रात्रि वेळॆ मंत्रालोचनॆमाडबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -519,6 +636,11 @@ Calamity, O king, as it overtakes rulers should be regarded as of many forms.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यरॊंदिगॆ कपिगळन्नागली, पक्षिगळन्नागली, मूर्खरन्नागली, मत्तु हॆळवरन्नागली मंत्रालोचना स्थळक्कॆ करॆतरबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरण्ये निःशलाके वा न च रात्रौ कथंचन।  
@@ -540,6 +662,11 @@ Calamity, O king, as it overtakes rulers should be regarded as of many forms.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ राजन गुप्तविषयगळु इतररिगॆ तिळियितॆंदादरॆ उंटागुव दोषगळन्नु सरिपडिसलु साध्यवे इल्लवॆंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्त्रभेदे हि ये दोषा भवन्ति पृथिवीक्षिताम् ॥ २४ ॥  
@@ -559,6 +686,11 @@ Calamity, O king, as it overtakes rulers should be regarded as of many forms.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अरिंदम! आदुदरिंद मंत्रभेददिंद आगुव अनर्थगळन्नू मंत्रगोपनदिंद आगुव लाभगळन्नू पुनः पुनः विचारिसुत्तिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -585,6 +717,11 @@ Calamity, O king, as it overtakes rulers should be regarded as of many forms.
 Listen, O thou of Kuru's race, as to what those diverge forms are.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! अरिंदम! राजन्! पौर मत्तु ग्रामीण जनर ऒळ्ळॆय मत्तु कॆट्ट भावनॆगळ्यावुवु ऎंदु तिळिदु कार्यगळन्नु कैगॊळ्ळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौरजानपदानां च शौचाशौचे युधिष्ठिर ॥ २६ ॥  
@@ -605,6 +742,11 @@ Listen, O thou of Kuru's race, as to what those diverge forms are.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “व्यवहारगळन्नु यावागलू आप्तरू, संतुष्टरू आद हितैषिगळिगॆ वहिसिकॊडबेकु मत्तु चारर मूलक अवर व्यवहारगळन्नु परिशीलिसुत्तिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यवहारश्च ते राजन् नित्यमाप्तैरधिष्ठितः ॥ २७ ॥  
@@ -624,6 +766,11 @@ Listen, O thou of Kuru's race, as to what those diverge forms are.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! युधिष्ठिर! नीनु नियोजिसिद पुरुषरु यथान्यायवागि अपराधद परिणामवन्नु चॆन्नागि परिशीलिसि दंडार्हरिगॆ शिक्षॆयन्नु विधिसुववरागिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -648,6 +795,11 @@ Listen, O thou of Kuru's race, as to what those diverge forms are.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+याव अधिकारिगळु लंचवन्नु तॆगॆदुकॊळ्ळुवुदरल्लि अभिरुचियुळ्ळवरो, परस्त्रीयरॊडनॆ संपर्कवन्निट्टुकॊंडिरुवरो, उग्रशिक्षॆयन्नु कॊडुव स्वभाववुळ्ळवरो, सुळ्ळुतीर्पन्नु कॊडुवरो, साहसकार्यगळल्लि अभिरुचियुळ्ळवरो, सभामंदिरगळन्नू विहारस्थानगळन्नू नाशगॊळिसुवरो, वर्णाश्रम धर्मगळन्नु दूषिसुवरो अंथवरन्नु देश-कालगळन्ननुसरिसि सुवर्णदंडद अथवा प्राणदंडद मूलक शिक्षिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदानरुचयश्चैव परदाराभिमर्शिनः ॥ २९ ॥  
@@ -670,6 +822,11 @@ Listen, O thou of Kuru's race, as to what those diverge forms are.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बॆळिग्गॆये मॊदलु आदाय-वॆच्चगळ अधिकारिगळन्नु नोडबेकु. अदर नंतरवे अलंकार मत्तु भोजनगळ कुरितु गमनकॊडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -696,6 +853,11 @@ Listen, O thou of Kuru's race, as to what those diverge forms are.
 Verily of various kinds are calamities, O son of Pandu. Thou shouldst always count them, distinguishing their forms, O king, and strive to meet them by applying the well-known ways of conciliation and the rest (without concealing them through idleness). The king should, when equipt with a good force, march (out against a foe), O scorcher of enemies. He should attend also to the considerations of time and place, while preparing to march, as also to the forces he has collected and his own merits (in other respects). That king who is attentive to his own growth and advancement should not march unless equipt with cheerful and healthy warriors. When strong, O son of Pandu, he may march in even an unfavourable season.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर योधरन्नु काणबेकु. अवरन्नु नीनु सदा हर्षगॊळिसुत्तले इरबेकु. दूतरन्नु मत्तु चाररन्नु सदा सायंकालद समयदल्लि काणबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्येथाश्च ततो योधान् सदा त्वं प्रतिहर्षयन्।  
@@ -715,6 +877,11 @@ Verily of various kinds are calamities, O son of Pandu. Thou shouldst always cou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रात्रिय कडॆय भागदल्लि अथवा बॆळगिन जावदल्लि मरुदिनद कार्यक्रमगळन्नु निश्चयिसबेकु. मध्यरात्रियल्लि अथवा मध्याह्नदल्लि विहरिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -736,6 +903,11 @@ Verily of various kinds are calamities, O son of Pandu. Thou shouldst always cou
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! कार्यमाडलु ऎल्ल समयगळू उपयुक्तवागिये इरुत्तवॆ. आदुदरिंद आयाया कालगळल्लि अलंकृतनागि कार्यगैयलु सिद्धनागिरबेकु. चक्रदोपादियल्लि कार्यगळु ऒंदाद मेलॆ ऒंदरंतॆ निरंतरवागि नडॆयुत्तले इरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे त्वौपयिकाः कालाः कार्याणां भरतर्षभ।  
@@ -756,6 +928,11 @@ Verily of various kinds are calamities, O son of Pandu. Thou shouldst always cou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! सदा न्यायसम्मतवागि कोशवन्नु तुंबिसुव प्रयत्नमाडुत्तिरबेकु. आदरॆ द्विविधा भाववन्नू विपरीत भाववन्नू परित्यजिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -783,6 +960,11 @@ Verily of various kinds are calamities, O son of Pandu. Thou shouldst always cou
 The king should make a river having quivers for its stones, steeds and cars for its current, and standards for the trees that cover its banks, and which is miry with foot-soldiers and elephants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजर नडुवॆ परस्पर भेदवन्नुंटुमाडुववरु यारॆन्नुवुदन्नु गूढचाररिंद तिळिदु अंथवरन्नु आप्तपुरुषर मूलक दूरदिंदले निग्रहिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चारैर्विदित्वा शत्रूंश्च ये राज्ञामन्तरैषिणः ॥ ३७ ॥  
@@ -803,6 +985,11 @@ The king should make a river having quivers for its stones, steeds and cars for 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कुरूद्वह! सेवकर कॆलसगळन्नु मॊदलु नोडि नंतर अवरन्नु नीनु आरिसिकॊळ्ळबेकु. ऒम्मॆ अवरन्नु सेवकरन्नागि नियमिसिकॊंड नंतर अवरु योग्यरागिरलि अयोग्यरागिरलि अवरिंद कार्यगळन्नु माडिसिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्म दृष्ट्वाथ भृत्यांस्त्वं वरयेथाः कुरूद्वह ॥ ३८ ॥  
@@ -822,6 +1009,11 @@ The king should make a river having quivers for its stones, steeds and cars for 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! निन्न सेनापतियु दृढव्रतनागिरबेकु, शूरनागिरबेकु, क्लेशगळन्नु सहिसिकॊळ्ळुववनागिरबेकु मत्तु निनगॆ प्रियनादवनू आगिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -848,6 +1040,11 @@ The king should make a river having quivers for its stones, steeds and cars for 
 Even such a river should the king apply for the destruction of his foe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! ग्रामीण, नगरद मत्तु सभॆगळिगॆ संबंधिसिद निन्न कर्मगळॆल्लवन्नू व्यवहारिगळिंद माडिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे जनपदाश्चैव तव कर्माणि पाण्डव ॥ ४० ॥  
@@ -867,6 +1064,11 @@ Even such a river should the king apply for the destruction of his foe.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! नित्यवू नीनु निन्नल्लिरुव दोषगळन्नु मत्तु शत्रुगळल्लिरुव दोषगळन्नु निन्नवरिंद मत्तु शत्रुगळिंद तिळिदुकॊळ्ळुत्ता इरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -890,6 +1092,13 @@ Even such a river should the king apply for the destruction of his foe.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न देशद तम्म तम्म कर्मगळल्लि कुशलरागिरुव, निनगॆ हितरागिरुव पुरुषरन्नु अवरिगॆ अनुरूप जीविकॆगळन्नु कल्पिसिकॊट्टु अनुग्रहिसबेकु.
+
+जनाधिप! गुणार्थि विदुषरिगॆ गुणयुक्त कार्यगळन्नु वहिसिकॊडबेकु. अवरु यावागलू मेरु महागिरियंतॆ निश्चलरागिरुत्तारॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देशजाश्चैव पुरुषा विक्रान्ताः स्वेषु कर्मसु ॥ ४२ ॥  
@@ -901,6 +1110,16 @@ Even such a river should the king apply for the destruction of his foe.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘जनेश्वर! अपने देशमें उत्पन्न होनेवाले पुरुषोंमेंसे जो लोग अपने कार्यमें विशेष कुशल और हितैषी हों, उन्हें उनके योग्य आजीविका देकर अनुग्रहपूर्वक अपनाना चाहिये। विद्वान् राजाको उचित है कि वह गुणार्थी मनुष्यके गुण बढ़ानेका प्रयत्न करता रहे। उनके सम्बन्धमें तुम्हें कोई विचार नहीं करना चाहिये। वे तुम्हारे लिये सदा पर्वतके समान अविचल सहायक सिद्ध होंगे’॥४२-४३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि आश्रमवासिकपर्वदल्लि आश्रमवासपर्वदल्लि धृतराष्ट्रोपदेश ऎन्नुव हत्तने अध्यायवु.
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि आश्रमवासिकपर्वदल्लि आश्रमवासपर्वदल्लि धृतराष्ट्रोपदेश ऎन्नुव ऒंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

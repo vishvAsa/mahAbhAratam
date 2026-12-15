@@ -14,6 +14,11 @@ title_full = "024 पाण्डवों तथा पुरवासियो
 
 पाण्डवों तथा पुरवासियोंका कुन्ती, गान्धारी और धृतराष्ट्रके दर्शन करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवर मत्तु धृतराष्ट्रादिगळ मिलन (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "024 पाण्डवों तथा पुरवासियो
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'The Pandavas alighted, at a distance, from their cars and proceeded on foot to the retreat of the king, bending themselves in humility.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर पांडवरु दूरदल्लिये इळिदु विनयदिंद काल्नडुगॆयल्लिये नरपतिय आश्रमद कडॆ नडॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -53,6 +63,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्व पौरजनरू, राष्ट्र निवासिगळू, कुरुमुख्य स्त्रीयरू कूड पदातिगळागिये आश्रमवन्नु प्रवेशिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +94,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 All the combatants also, and all the denizens of the kingdom, and the spouses of the Kuru chiefs, followed them on foot. The Pandavas then reached the sacred retreat of Dhritarashtra which abounded with herds of deer and which was adorned with plantain plants. Many ascetics of rigid vows, filled with curiosity, came there for beholding the Pandavas who had arrived at the retreat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ पांडवरु निर्जनवागिद्द, मृगगणगळिंद तुंबिद्द, बाळॆय तोटदिंद शोभिसुत्तिद्द धृतराष्ट्रन आश्रमवन्नु तलुपिदरु.
+
+आग अल्लिगॆ आगमिसिद्द पांडवरन्नु नोडलु कुतूहलदिंद कूडिद्द विविध व्रतगळल्लि निरतरागिद्द तापसरु बंदु सेरिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -108,6 +130,11 @@ All the combatants also, and all the denizens of the kingdom, and the spouses of
 The king, with tears in his eyes, asked them, saying,--'Where has my eldest sire, the perpetuator of Kuru's race, gone?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरन्नु कौरववंशधारकनाद राजा युधिष्ठिरनु कंबनिदुंबिदवनागि – “नम्म ज्येष्ठ पितनु ऎल्लिगॆ होगिद्दानॆ?” ऎंदु प्रश्निसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानपृच्छत् ततो राजा क्वासौ कौरववंशभृत्।  
@@ -127,6 +154,11 @@ The king, with tears in his eyes, asked them, saying,--'Where has my eldest sire
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆ केळलु अवरु “प्रभो! अवनु स्नानक्कॆंदु, मत्तु हूवु-नीरन्नु तरलु यमुना नदिगॆ होगिद्दानॆ” ऎंदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +185,11 @@ The king, with tears in his eyes, asked them, saying,--'Where has my eldest sire
 They answered, O monarch, telling him that he had gone to the Yamuna for his ablutions, as also for fetching flowers and waters.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु हेळिद मार्गदल्लिये मुंदुवरॆयलु पांडवरु अनतिदूरदल्लिये काल्नडुगॆयल्लि बरुत्तिद्द धृतराष्ट्रादि ऎल्लरन्नू कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैराख्यातेन मार्गेण ततस्ते जग्मुरञ्जसा।  
@@ -177,6 +214,11 @@ They answered, O monarch, telling him that he had gone to the Yamuna for his abl
 <details><summary>Ganguli</summary>
 
 Proceeding quickly on foot along the path pointed out by them, the Pandavas beheld all of them from a distance. Desirous of meeting with their sire they walked with a rapid pace. Then Sahadeva ran with speed towards the spot where Pritha was. Touching the feet of his mother, he began to weep aloud. With tears gushing down her cheeks, she saw her darling child.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆयन्नु काणुव बयकॆयिंद अवरु बहळ शीघ्रवागि मुंदुवरॆदरु. सहदेवनादरो बहळ वेगवागि ओडि होगि पृथॆय कालुगळन्नु हिडुदुकॊंडु जोरागि अळतॊडगिदनु. कुंतियू कूड कंबनिदुंबिद कण्णुगळिंद तन्न प्रिय सुतनन्नु नोडिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -212,6 +254,13 @@ Raising her son up and embracing him with her arms, she informed Gandhari of Sah
 "Sanjaya said, 'This one that is as fair of complexion as pure gold, that is endued with a body which looks like that of a full-grown lion, that is possessed of a large aquiline nose, and wide and expansive eyes that are, again, of a coppery hue, is the Kuru king. This one, whose tread resembles that of an infuriate elephant, whose complexion is as fair as that of heated gold, whose frame is of large and expansive proportions and whose arms are long and stout, is Vrikodara. Behold him well! The mighty bowman who sits besides him, of darkish complexion and youthful frame, who resembles the leader of an elephantine herd, whose shoulders are as high as those of a lion, who walks like a sporting elephant, and whose eyes are as expansive as the petals of a lotus, is the hero called Arjuna. Those two foremost of men, that are sitting besides Kunti, are the twins, resembling Vishnu and Mahendra. In this whole world of men, they have not their equals in beauty and strength and excellence of conduct. This lady, of eyes as expansive as lotus petals, who seems to have touched the middle age of life, whose complexion resembles that of the blue lotus, and who looks like a goddess of Heaven, is Krishna, the embodied form of the goddess of prosperity. She who sits besides her, possessed of the complexion of pure gold, who looks like the embodied rays of the moon, in the midst of the other ladies, is, ye foremost of regenerate ones, the sister of that unrivalled hero who wields the discus. This other, as fair as pure gold, is the daughter of the snake-chief and wife of Arjuna. This other whose complexion is like that of pure gold or like that of Madhuka flowers, is the princess Chitrangada. This one, that is possessed of the complexion of an assemblage of blue lotuses, is the sister of that monarch, that lord of hosts, who used to always challenge Krishna. She is the foremost wife of Vrikodara. This is the daughter of the king of Magadha who was known by the name of Jarasandha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगनन्नु मेलक्कॆत्ति बाहुगळिंद बिगिदप्पि कुंतियु सहदेवनु बंदिरुवुदन्नु गांधारिगू तिळिसिदळु.
+
+हत्तिरदल्लिये इद्द राज युधिष्ठिर, भीमसेन, अर्जुन मत्तु नकुलरन्नु नोडि पृथॆयु त्वरॆमाडि मुंदॆबंदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा च बाष्पाकुलमुखी ददर्श दयितं सुतम् ॥ ९ ॥  
@@ -235,6 +284,11 @@ Raising her son up and embracing him with her arms, she informed Gandhari of Sah
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्ररन्नु कळॆदुकॊंड आ दंपतिगळन्नु ऎळॆदुकॊंडु मुंदॆ मुंदॆ बरुत्तिद्द अवळन्नु नोडि पांडवरु भूमिय मेलॆये अड्डबिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा ह्यग्रे गच्छति तयोर्दम्पत्योर्हतपुत्रयोः।  
@@ -254,6 +308,11 @@ Raising her son up and embracing him with her arms, she informed Gandhari of Sah
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महामनस्वि मेधावी प्रभु राजा धृतराष्ट्रनु स्वरगळिंद मत्तु स्पर्शदिंद प्रतियॊब्बरन्नू गुरुतिसि समाधानगॊळिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -275,6 +334,11 @@ Raising her son up and embracing him with her arms, she informed Gandhari of Sah
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ महात्मरु कण्णीरु सुरिसुत्ता गांधारी सहितनाद नृपनिगू मत्तु तायिगू यथाविधियागि नमस्करिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते बाष्पमुत्सृज्य गान्धारीसहितं नृपम्।  
@@ -294,6 +358,11 @@ Raising her son up and embracing him with her arms, she informed Gandhari of Sah
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तायियिंद समाधानगॊळिसल्पट्ट पांडवरु पुनः चेतरिसिकॊंडु नीरिन ऎल्ल कॊडगळन्नू स्वयं तावे ऎत्तिकॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -320,6 +389,11 @@ Raising her son up and embracing him with her arms, she informed Gandhari of Sah
 Possessed of the complexion of an assemblage of Champakas, she is the wife of the youngest son of Madravati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर नरसिंहर नारियरु, योधजनरु, पौर-जानपद जनरु नराधिप धृतराष्ट्रनन्नु संदर्शिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा नार्यो नृसिंहानां सोऽवरोधजनस्तदा।  
@@ -343,6 +417,11 @@ Possessed of the complexion of an assemblage of Champakas, she is the wife of th
 <details><summary>Ganguli</summary>
 
 Possessed of a complexion as darkish as that of the blue lotus, she who sits there on the earth, and whose eyes are as expansive as lotus-petals, is the wife of the eldest son of Madravati, This lady whose complexion is as fair as that of heated gold and who sits with her child on her lap, is the daughter of king Virata. She is the wife of that Abhimanyu who, while divested of his car, was slain by Drona and others fighting from their cars.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु अवरॆल्लरन्नू नाम-गोत्रगळन्नु हेळि परिचय माडिकॊट्ट नंतर नरपति धृतराष्ट्रनु अवरन्नु अभिनंदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -376,6 +455,11 @@ These ladies, the hair on whose heads shows not the parted line, and who are cla
 [^g15_15_25_2_n3]: Implying the unfair character of the fight, for one on the earth should never be assailed by one on his car.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरजनरिंद परिवृतनाद राजनु आनंद भाष्पगळन्नु सुरिसुत्ता तानु हिंदिनंतॆये हस्तिनापुरद अरमनॆयल्लिरुवनो ऎंदु भाविसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तैः परिवृतो मेने हर्षबाष्पाविलेक्षणः।  
@@ -401,6 +485,11 @@ These ladies, the hair on whose heads shows not the parted line, and who are cla
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Thus that king of Kuru's race, of very advanced years, having met with those sons of him that was a deity among men. enquired about their welfare after all the ascetics had gone away. The warriors who had accompanied the Pandavas, leaving the retreat, sat themselves down at a little distance, alighting from their cars and the animals they rode.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णॆये मॊदलाद सॊसॆयंदिरू कूड कुंति-गांधारियर सहित पार्थिवनन्नु अभिनंदिसलु प्रतियागि अवनू अवरन्नु अभिनंदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -430,6 +519,11 @@ These ladies, the hair on whose heads shows not the parted line, and who are cla
 Indeed, after all the crowd, viz., the ladies, the old men, and the children, had been seated, the old king duly addressed them, making the usual enquiries of politeness."'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवनु सिद्ध-चारणरिंद संसेवितवागिद्द तन्न आश्रमक्कॆ होदनु. प्रेक्षकरिंद तुंबिहोगिद्द आ आश्रमवु आग नक्षत्रगळिंद तुंबिद आकाशदंतॆ काणुत्तित्तु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततश्चाश्रममागच्छत् सिद्धचारणसेवितम् ।  
@@ -439,6 +533,11 @@ Indeed, after all the crowd, viz., the ladies, the old men, and the children, ha
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इसके बाद वे सबके साथ सिद्ध और चारणोंसे सेवित अपने आश्रमपर आये। उस समय उनका आश्रम तारोंसे व्याप्त हुए आकाशकी भाँति दर्शकोंसे भरा था॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि आश्रमवासिकपर्वदल्लि आश्रमवासपर्वदल्लि युधिष्ठिरादिधृतराष्ट्रसमागम ऎन्नुव मूवत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

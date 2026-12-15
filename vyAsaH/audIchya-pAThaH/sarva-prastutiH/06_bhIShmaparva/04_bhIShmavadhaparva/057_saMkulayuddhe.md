@@ -14,6 +14,11 @@ title_full = "057 उभयपक्षकी सेनाओंका घमा
 
 उभय पक्षकी सेनाओंका घमासान युद्ध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+संकुल युद्ध (1-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "057 उभयपक्षकी सेनाओंका घमा
 <details><summary>Ganguli</summary>
 
 Sanjaya said, "After the ranks of thy army and theirs had been disposed in battle-array, that mighty car-warrior, Dhananjaya, felling in that conflict leaders of car-divisions with his arrows, caused a great carnage, O Bharata, among the car-ranks.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “भारत! आग निन्नवरु मत्तु शत्रुसेनॆगळु व्यूहवन्नु रचिसिकॊंडिरलु अतिरथ धनंजयनु युद्धल्लि अल्पवे समयदल्लि शरगळिंद निन्न रथसेनॆयन्नु वधिसि रथयूथपरन्नु बीळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +75,11 @@ _संजय कहते हैं—_ भारत! आपकी और प�
 The Dhartarashtras, (thus) slaughtered in battle by Pritha's son, like the Destroyer himself at the end of the Yuga, still fought perseveringly with the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युगक्षयदल्लि कालनंतॆ पार्थनु अवरन्नु वधिसुत्तिरलु बॆळगुव यशस्सन्नु बयसुत्ता मृत्युवन्ने पलायनवन्नागि माडिकॊंडु धार्तराष्ट्ररु रणदल्लि पांडवनॊंदिगॆ प्रतियुद्धमाडलु, प्रयत्निसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरैरतिरथो युद्धे दारयन् रथयूथपान्।  
@@ -96,6 +111,11 @@ The Dhartarashtras, (thus) slaughtered in battle by Pritha's son, like the Destr
 <details><summary>Ganguli</summary>
 
 Desirous. of (winning) blazing glory and (bent upon) making death (the only ground for) a cessation of the fight, with minds undirected to anything else, they broke the Pandava ranks in many places and were also themselves broken.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संयुगदल्लि एकाग्रचित्तरागि अवरु पांडवर सेनॆगळन्नु अनेक बारि ध्वंसगॊळिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -137,6 +157,11 @@ Desirous. of (winning) blazing glory and (bent upon) making death (the only grou
 Then both the Pandava and the Kaurava troops broke, changed positions, and fled away.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रथगळु मुरिदु ओडिहोगुत्तिद्दरु. हिंदिरुगि बरुत्तिद्दरु कूड. अवरल्लि पांडवर्यारु कौरवर्यारु यारिगू गॊत्तागुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रवद्भिरथ भग्नैश्च परिवर्तद्भिरेव च।  
@@ -156,6 +181,11 @@ Then both the Pandava and the Kaurava troops broke, changed positions, and fled 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दिवाकरनन्नु मुसुकुवष्टु धूळु भूमियल्लि ऎद्दितु. अल्लि दिक्कुगळ्यावुवु उपदिक्कुगळ्यावु यावुदू तिळियुत्तिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +210,11 @@ Then both the Pandava and the Kaurava troops broke, changed positions, and fled 
 <details><summary>Ganguli</summary>
 
 Nothing could be distinguished. An earthly dust arose, shrouding the very sun. And nobody there could distinguish, either the cardinal or the subsidiary directions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! संयुगद अल्लल्लि अनुमानदिंद हॆसरु-गोत्रगळन्नु हेळिकॊंडु युद्धमाडुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -212,6 +247,11 @@ Nothing could be distinguished. An earthly dust arose, shrouding the very sun. A
 And everywhere the battle raged, O king, the combatants being guided by the indications afforded by colours, by watch-words, names and tribal distinctions. And the array of the Kauravas, O king, could not be broken, duly protected as it was by Bharadwaja's son, O sire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि एनु माडिदरू धीमत सत्यसंध भारद्वाजनिंद रक्षितवाद कौरवर व्यूहवन्नु भेदिसलु साध्यवागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न व्यूहो भिद्यते तत्र कौरवाणां कथंचन।  
@@ -237,6 +277,11 @@ And everywhere the battle raged, O king, the combatants being guided by the indi
 And so the formidable array of the Pandava also, protected by Savyasachin, and well-guarded by Bhima, could not be broken. And the cars and elephants in close ranks, O king, of both the armies, and other combatants, coming out of their respective arrays, engaged in conflict.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये सव्यसाचियिंद रक्षितवाद, भीमनिंद सुरक्षितवाद महाव्यूहवन्नु भेदिसलागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव पाण्डवानां च रक्षितः सव्यसाचिना।  
@@ -256,6 +301,11 @@ And so the formidable array of the Pandava also, protected by Savyasachin, and w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ऎरडू सेनॆगळल्लि सेनॆय अग्रभागवन्नु बिट्टु, रथ-गजगळन्नु तॊरॆदु हॊरगॆ निंतु युद्धमाडुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +332,11 @@ And so the formidable array of the Pandava also, protected by Savyasachin, and w
 And in that fierce battle cavalry soldiers felled cavalry soldiers, with polished swords of sharp edges and long lances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महाहव संयुगदल्लि हॊळॆयुत्तिरुव तुदिय ऋष्टिगळिंद मत्तु प्रासगळिंद हयारोहिगळु हयारोहिगळन्नु बीळिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हयारोहैर्हयारोहाः पात्यन्ते स्म महाहवे।  
@@ -301,6 +356,11 @@ And in that fierce battle cavalry soldiers felled cavalry soldiers, with polishe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ अतिभयंकर समरदल्लि रथिगळु कनकभूषण शरगळिंद हॊडॆदु रथिगळन्नु कॆळगुरुळिसुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -325,6 +385,11 @@ And in that fierce battle cavalry soldiers felled cavalry soldiers, with polishe
 <details><summary>Ganguli</summary>
 
 And car-warriors, getting car-warriors (within reach) in that fierce conflict, felled them with shafts decked with golden wings. And elephant-riders, of thy side and theirs, felled large numbers of elephant-riders in close ranks, with broad-headed shafts and arrows and lances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नवरल्लिरुव मत्तु अवरल्लिरुव गजारोहिगळु गजारोहिगळन्नु ऒट्टुगूडि, संसक्तरागि, नाराच-शर-तोमरगळिंद बीळिसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -423,6 +488,11 @@ And car-warriors, O king, getting elephant-riders (within reach) in that conflic
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि परस्पररन्नु कॊल्ललु बयसि संहृष्ट पदातिगळु पदातिगळन्नु भिंडिपाल-परशुगळिंद हॊडॆदु कॆळगुरुळिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पत्तिसङ्घा रणे पत्तीन् भिन्दिपालपरश्वधैः।  
@@ -499,6 +569,11 @@ And, O bull of Bharata's race, the cavalry soldier with his lance felled the car
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि ऎरडू सेनॆगळल्लि पदातिगळु रथिगळन्नू, रथिगळु पदातिगळन्नू निशित शरगळिंद कॆळगॆ बीळिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पदाती रथिनं संख्ये रथी चापि पदातिनम्।  
@@ -522,6 +597,11 @@ And, O bull of Bharata's race, the cavalry soldier with his lance felled the car
 <details><summary>Ganguli</summary>
 
 And bands of foot-soldiers, by hundreds and thousands, were seen to be felled by horse-riders and horse-riders by foot-soldiers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग गजारोहिगळु हयारोहिगळन्नू हयारोहिगळु गजारोहिगळन्नू बीळिसलु तॊडगि अल्लि अद्भुतवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -549,6 +629,11 @@ And bands of foot-soldiers, by hundreds and thousands, were seen to be felled by
 And strewn with broken standards and bows and lances and housings of elephants, and costly blankets and bearded darts, and maces, and clubs furnished with spikes, and Kampanas, and darts, and variegated coats of mail and Kunapas, and iron hooks, and polished scimitars, and shafts furnished with golden wings, the field, O best of Bharata's race, shone as if with floral wreaths. And the earth, miry with flesh and blood, became impassable with the bodies of men and steeds and elephants slain in that dreadful battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लल्लि पदातिगळु गजारोहिगळन्नू, अवरन्नु गजयोधरू उरुळिसुवुदु कंडुबंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गजारोहवरैश्चापि तत्र तत्र पदातयः।  
@@ -572,6 +657,11 @@ And strewn with broken standards and bows and lances and housings of elephants, 
 <details><summary>Ganguli</summary>
 
 And drenched with human blood, the earthy dust disappeared.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नूरारु सहस्रारु हयारोहिगळु पदातिसंघगळन्नु मत्तु पदातिसंघगळु सादिसंघगळन्नु बीळिसुवुदु कंडुबंदितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -607,6 +697,11 @@ And drenched with human blood, the earthy dust disappeared.
 <details><summary>Ganguli</summary>
 
 And the cardinal points, all around, became perfectly clear, O Bharata.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ रणांगणद सुत्तलू ध्वजगळु, धनुस्सुगळु, तोमरगळु प्रासगळु, गदॆगळु, परिघगळु, कंपनगळु, शक्त्यायुधगळु, चित्र-विचित्र कवचगळु, कणपगळु, अंकुशगळु, थळथळिसुत्तिद्द खड्गगळु, सुवर्णमय रॆक्कॆगळिद्द बाणगळु, शूलगळु, बण्णद कंबळिगळु, बहुमूल्य रत्नगंबळिगळु चॆल्लापिल्लियागि बिद्दिरलु आ भूमियु नाना बण्णद पुष्पहारगळिंद अलंकृतवागिदॆयो ऎन्नुवंतॆ तोरुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -648,6 +743,11 @@ And the cardinal points, all around, became perfectly clear, O Bharata.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाहवदल्लि बिद्दिद्द नर-अश्व-आनॆगळ कायगळिंद मत्तु  मांसशोणितकर्दमगळिंद कूडिद भूमियु अगम्यरूपवागिद्दितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नराश्वकायैः पतितैर्दन्तिभिश्च महाहवे ।  
@@ -667,6 +767,11 @@ And the cardinal points, all around, became perfectly clear, O Bharata.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनेश्वर! भूमिय धूळु रणशोणितदॊंदिगॆ सेरि कॆसरुंटायितु. ऎल्ल दिक्कुगळू धूळिल्लदे निर्मलवादवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -693,6 +798,11 @@ And the cardinal points, all around, became perfectly clear, O Bharata.
 And innumerable headless trunks rose up all around indicating, O Bharata, of the destruction of the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ऎल्लॆडॆयल्लियू अगणित कबंधगळु (रुंडगळिल्लद मुंडगळु) ऎद्दु ओडाडुत्तिरुवुदु कंडुबंदितु. इदु जगत्तिन भूतगळ विनाशद चिह्नॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्थितान्यगणेयानि कबन्धानि समन्ततः ।  
@@ -712,6 +822,11 @@ And innumerable headless trunks rose up all around indicating, O Bharata, of the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नडॆयुत्तिद्द आ महारौद्र सुदारुण युद्धदल्लि रथिगळु ऎल्लकडॆ ओडिहोगुत्तिरुवुदु कंडुबंदितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -746,6 +861,11 @@ And innumerable headless trunks rose up all around indicating, O Bharata, of the
 And in that terrible and awful battle, car-warriors were seen to run away in all directions. Then Bhishma and Drona, and Jayadratha, the ruler of the Sindhus and Purumitra, and Vikarna, and Sakuni the son of Suvala-these warriors invincible in battle and possessed of leonine prowess-staying in battle broke the ranks of the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग द्रोण, भीष्म, सैंधव जयद्रथ, पुरुमित्र, विकर्ण, सौबल शकुनि - ई समरदुर्धर्ष सिंहतुल्यपराक्रमिगळु पुनः पुनः पांडवर सेनॆगळन्नु सदॆबडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भीष्मश्च द्रोणश्च सैन्धवश्च जयद्रथः।  
@@ -773,6 +893,11 @@ And in that terrible and awful battle, car-warriors were seen to run away in all
 <details><summary>Ganguli</summary>
 
 And so Bhimasena and the Rakshasa Ghatotkacha, and Satyaki, and Chekitana, and the sons of Draupadi, O Bharata, supported by all the kings (on their side), began to grind thy troops and thy sons stationed in battle, like the gods grinding the Danavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! हागॆये भीमसेन, राक्षस घटोत्कच, सात्यकि, चेकितान मत्तु द्रौपदेयरू कूड निन्नवरन्नु, सर्वराजरॊंदिगॆ निन्न पुत्ररन्नु देवतॆगळु दानवरन्नु हेगो हागॆ ओडिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -810,6 +935,11 @@ And so Bhimasena and the Rakshasa Ghatotkacha, and Satyaki, and Chekitana, and t
 And those bulls among Kshatriyas, striking one another in battle, became terrible to behold and covered with blood shone like Kinsukas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ समरदल्लि अन्योन्यरन्नु संहरिसुत्तिद्द क्षत्रियर्षभरु रक्तदिंद तोय्दु घोररूपिगळागि दानवरंतॆ राजिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा ते समरेऽन्योन्यं निघ्नन्तः क्षत्रियर्षभाः।  
@@ -833,6 +963,11 @@ And those bulls among Kshatriyas, striking one another in battle, became terribl
 <details><summary>Ganguli</summary>
 
 And the foremost warriors of both armies, vanquishing their opponents, looked, O king, like the planetary luminaries in the firmament.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎरडू सेनॆगळल्लि वीररु रिपुगळन्नु सोलिसि नभस्तलदल्लिरुव महामात्र ग्रहगळंतॆ तोरुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -865,6 +1000,11 @@ And the foremost warriors of both armies, vanquishing their opponents, looked, O
 Then thy son Duryodhana, supported by a thousand cars, rushed to battle with the Pandavas and the Rakshasa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग निन्न पुत्र दुर्योधननु सहस्र रथगळॊंदिगॆ युद्धदल्लि पांडवरन्नु मत्तु राक्षस घटोत्कचनन्नु ऎदुरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रथसहस्रेण पुत्रो दुर्योधनस्तव।  
@@ -890,6 +1030,11 @@ Then thy son Duryodhana, supported by a thousand cars, rushed to battle with the
 And so all the Pandavas, with a large body of combatants rushed in battle against those chastisers of foes, the heroic Bhishma and Drona.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये पांडवरॆल्लरू महासेनॆयॊंदिगॆ रणदल्लि अरिंदम शूर द्रोण-भीष्मरॊंदिगॆ प्रतियुद्ध माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव पाण्डवाः सर्वे महत्या सेनया सह।  
@@ -913,6 +1058,11 @@ And so all the Pandavas, with a large body of combatants rushed in battle agains
 <details><summary>Ganguli</summary>
 
 And the diadem-decked (Arjuna) also, excited with rage rushed against the foremost of kings. And Arjuna's son (Abhimanyu), and Satyaki, both advanced against the forces of Suvala's son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्रुद्ध किरीटियु समर्थिसुत्तिद्द पार्थिवोत्तमर मेलॆरगिदनु. आर्जुनि-सात्यकियरु सौबलन बलवन्नु ऎदुरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -946,6 +1096,11 @@ And the diadem-decked (Arjuna) also, excited with rage rushed against the foremo
 And then commenced once more a fearful battle, making the hair to stand on end, between thine and the enemy's troops both desirous of vanquishing each other."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग पुनः समरदल्लि जयवन्नु बयसुत्तिद्द निन्नवरु मत्तु शत्रुगळ नडुवॆ लोमहर्षण संग्रामवु नडॆयितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रववृते भूयः संग्रामो लोमहर्षणः।  
@@ -955,6 +1110,11 @@ And then commenced once more a fearful battle, making the hair to stand on end, 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार युद्धमें विजय चाहनेवाले आपके और पाण्डवोंके सैनिकोंमें पुनः रोमांचकारी संग्राम छिड़ गया॥४०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भीष्मवध पर्वदल्लि तृतीययुद्धदिवसे संकुलयुद्ध ऎन्नुव ऐवत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

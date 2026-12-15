@@ -14,6 +14,11 @@ title_full = "118 कीड़ेका क्रमशः क्षत्रि
 
 कीड़ेका क्रमशः क्षत्रिययोनिमें जन्म लेकर व्यासजीका दर्शन करना और व्यासजीका उसे ब्राह्मण होने तथा स्वर्गसुख और अक्षय सुखकी प्राप्ति होनेका वरदान देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कीटवु हत्तु जन्मगळ नंतर राजपुत्रनागि हुट्टि, व्यासनन्नु पुनः संदर्शिसि पूजिसिदुदु (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "118 कीड़ेका क्रमशः क्षत्रि
 <details><summary>Ganguli</summary>
 
 "Vyasa said, 'It is in consequence of a meritorious act, O worm, that thou, though born in the intermediate order of being, art not stupefied. That act is mine, O worm, in consequence of which thou art not stupefied. In consequence of the puissance of my penances, I am able to rescue a being of demerit by granting him a sight only of my person. There is no stronger might than the might that attaches to penances, I know, O worm, that thou hast taken birth in the order of worms through the evil acts of thy past life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “कीटवे! नीनु माडिद आ ऎरडु शुभ कर्मगळिंद ई तिर्यग्योनियल्लि मोहक्कॊळगागलिल्ल. आ शुभ कर्मगळिंदले निनगॆ नन्न दर्शनवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _व्यासजीने कहा—_ कीट! तुम जिस शु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न दर्शनमाडिद्दुदरिंद नन्न तपोबलदिंदले निन्नन्नु उद्धरिसुत्तेनॆ. तपोबलक्किंतलू बलवाद इन्नॊंदु बलविल्ल ऎंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं त्वां दर्शनादेव तारयामि तपोबलात्।  
@@ -82,6 +97,11 @@ _व्यासजीने कहा—_ कीट! तुम जिस शु
 <details><summary>Ganguli</summary>
 
 If, however, thou thinkest of attaining to righteousness and merit, thou mayst again attain to it. Deities as well as beings crowned with ascetic success, enjoy or endure the consequence of acts done by them in this field of action. Amongst men also, when acts of merit are performed, they are performed from desire of fruit (and not with disregard for fruit). The very accomplishment that one seeks to acquire are sought from desire of the happiness they will bring.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कीटवे! हिंदॆ नीने माडिद पापगळिंद ई कीटत्ववन्नु पडॆदिद्दीयॆ ऎंदु ननगॆ तिळिदिदॆ. नीनु धर्मस्थनागिरलु बयसिदरॆ परम धर्मवन्नु पडॆदुकॊळ्ळुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +129,11 @@ If, however, thou thinkest of attaining to righteousness and merit, thou mayst a
 Learned or ignorant (in a former life) the creature that is, in this life, destitute of speech and understanding and hands and feet, is really destitute of everything.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्मभूमियल्लि माडिद कर्मगळ फलवन्नु देवतॆगळू मत्तु तिर्यग्योनिगळवरू उपभोगिसुत्तारॆ. गुणगळिंद मनुष्यनिगॆ कामार्थगळु सिद्धिसुवंतॆ धर्मदिंदलू कामार्थगळु सिद्धिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्म भूमिकृतं देवा भुञ्जते तिर्यगाश्च ये।  
@@ -133,6 +158,13 @@ Learned or ignorant (in a former life) the creature that is, in this life, desti
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु मूर्खनागिरलि अथवा विद्वांसनागिरलि, मातु, बुद्धि, मत्तु कैकालुगळिंद युक्तनागिद्दरॆ जीविसिरुवाग अवनन्नु यावुदु ताने नाशगॊळिसुत्तदॆ? [^bmr_13_119_119_1]
+
+[^bmr_13_119_119_1]: हास्यति (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +196,11 @@ Learned or ignorant (in a former life) the creature that is, in this life, desti
 He that becomes a superior Brahmana adores, while alive, the deities of the sun and the moon, uttering diverse sacred Mantras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणश्रेष्ठनोर्वनु सूर्य-चंद्ररन्नु पूजिसुत्ता पुण्यकथॆगळन्नु हेळुत्ता जीविसुत्तिद्दानॆ. कीटवे! नीनु अवन पुत्रनागि जनिसुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जीवन् हि कुरुते पूजां विप्राग्र्यः शशिसूर्ययोः।  
@@ -188,6 +225,11 @@ He that becomes a superior Brahmana adores, while alive, the deities of the sun 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि नीनु विषयगळन्नु पंचभूतगळ विकारगळॆंदु तिळिदु अनासक्तभावदिंद उपभोगिसुत्तीयॆ. अल्लि नानु पुनः बंदु ब्रह्मतत्त्ववन्नु उपदेशिसि मुंदॆ नीनु याव पुण्यलोकक्कॆ होगलु बयसुवॆयो अल्लिगॆ कळुहिसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -218,6 +260,11 @@ He that becomes a superior Brahmana adores, while alive, the deities of the sun 
 <details><summary>Ganguli</summary>
 
 O worm, thou shalt attain to that state of existence. Attaining to that status, thou wilt enjoy all the elements converted into articles of enjoyment. When thou hast attained to that state, I shall impart to thee Brahma. Or, if thou wishest, I may place thee in any other status!' The worm, agreeing to the words of Vyasa, did not leave the road, but remained on it. Meanwhile, the large vehicle which was coming in that direction came to that spot. Torn to pieces by the assault of the wheels, the worm gave up his life-breath.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये आगलॆंदु हेळि कीटवु बंडिय मार्गदल्लिये निंतुकॊंडितु. मरणानंतर अदु अनुक्रमवागि मुळ्ळुहंदि, नीरुड, हंदि, मृगगळु, पक्षिगळु, चंडाल, शूद्र, वैश्य, मत्तु क्षत्रिय कुलगळल्लि हुट्टितु. प्रौढनाद नंतर हिंदिन जन्मगळ स्मरणॆयिद्द आ क्षत्रिय कुमारनु व्यासनन्नु संदर्शिसुव सलुवागि अवन बळि होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -294,6 +341,11 @@ Born at last in the Kshatriya order through the grace of Vyasa of immeasurable p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तानु कीटवागिद्दाग सत्यवादि ऋषियु हेळिद्द मातन्नु स्मरिसि अवन ऎरडू पादगळल्लि तन्न तलॆयन्निट्टु कृतांजलियागि नमस्करिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कीट एवमाभाष्य ऋषिणा सत्यवादिना।  
@@ -336,6 +388,11 @@ Born at last in the Kshatriya order through the grace of Vyasa of immeasurable p
 Indeed, I who was formerly a worm have thus attained to the status of a prince. Elephants of great strength, decked with golden chains, bear me on their backs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रिय कुमारनागिद्द कीटवु हेळितु: “हत्तु जन्मगळ नंतर नानु ई श्रेष्ठवाद स्थानवन्नु बयसिद्दॆनु. कीटनागिद्द नानु राजपुत्रत्ववन्नु हॊंदि निन्नल्लिगॆ आगमिसिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं तदतुलं स्थानमीप्सितं दशभिर्गुणैः।  
@@ -361,6 +418,11 @@ _कीट (क्षत्रिय) ने कहा—_ भगवन्! आ�
 Unto my cars are yoked Kamvoja steeds of high mettle. Numerous vehicles, unto which are attached camels and mules, bear me. With all my relatives and friends I now eat food rich with meat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुवर्णमालॆगळिंद सुशोभितवाद महाबलिष्ठ आनॆगळु नन्नन्नु नानु बयसिदल्लिगॆ कॊंडॊय्युत्तवॆ. नन्न रथगळु कांबोजद श्रेष्ठ कुदुरॆगळिंद युक्तवागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वहन्ति मामतिबलाः कुञ्जरा हेममालिनः।  
@@ -380,6 +442,11 @@ Unto my cars are yoked Kamvoja steeds of high mettle. Numerous vehicles, unto wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंटॆगळिंदलू हेसरगत्तॆगळिंदलू युक्तवाद यानगळु नन्नन्नु कॊंडॊय्युत्तवॆ. बांधवरु मत्तु अमात्यरॊंदिगॆ मांससहित अन्नवन्नु उटमाडुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +471,11 @@ Unto my cars are yoked Kamvoja steeds of high mettle. Numerous vehicles, unto wh
 <details><summary>Ganguli</summary>
 
 Worshipped by all, sleep, O highly blessed one, on costly beds in delightful rooms into which disagreeable winds cannot blow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाभाग! वासमाडलु योग्यवाद मनॆगळल्लि बहुमूल्य सुख शयनगळल्लि सुपूजितनागि मलगुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -437,6 +509,11 @@ Worshipped by all, sleep, O highly blessed one, on costly beds in delightful roo
 Towards the small hours of every night, Sutas and Magadhas and encomiasts utter my praises even as the deities utter the agreeable praises of Indra, their chief. Through the grace of thyself that art firm in truth and endued with immeasurable energy, I who was before a worm have now become a person of the royal order.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल अपर रात्रिगळल्लि सूत-मागध-बंदिगळु प्रियवादिगळु देव महेंद्रनन्नु हेगो हागॆ नन्नन्नु स्तुतिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेष्वपररात्रेषु सूमागधबन्दिनः ।  
@@ -468,6 +545,11 @@ Towards the small hours of every night, Sutas and Magadhas and encomiasts utter 
 I bow my head to thee, O thou of great wisdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यसंधनू अमिततेजस्वियू आद निन्न प्रसाददिंद कीटत्ववन्नु पडॆदिद्द नानु राजपुत्रत्ववन्नु पडॆदुकॊंडिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसादात् सत्यसंधस्य भवतोऽमिततेजसः ।  
@@ -487,6 +569,11 @@ I bow my head to thee, O thou of great wisdom.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञ! निनगॆ नमस्कारवु. नानीग एनु माडबेकु ऎंदु आज्ञापिसु. निन्न तपोबलदिंदले ननगॆ ई पदवियु दॊरकिदॆयॆन्नुवुदु निर्दिष्टवागिदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -518,6 +605,11 @@ I bow my head to thee, O thou of great wisdom.
 Do thou command me as to what I should do now.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “राजन्! उत्तम मातुगळिंद नीनु नन्नन्नु अर्चिसिद्दीयॆ. इंदु निनगॆ आ जुगुप्सित कीटत्वद स्मृतियुंटागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्चितोऽहं त्वया राजन् वाग्भिरद्य यदृच्छया।  
@@ -541,6 +633,11 @@ _व्यासजीने कहा—_ राजन्! आज तुमन�
 <details><summary>Ganguli</summary>
 
 Ordained by the puissance of thy penances, even this happy status hath now become mine!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नीनु शूद्रनागि धनवन्ने प्रधानवन्नागिरिसिकॊंडु क्रूरि पापिष्टनागि माडिद कर्मगळ पापवु नाशवागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -575,6 +672,11 @@ Ordained by the puissance of thy penances, even this happy status hath now becom
 "Vyasa said, 'I have today been worshipped by thee, O king, with diverse words expressive of reverence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नीनु माडिद सुकृतगळिंदागि तिर्यग्योनियल्लि जनिसिद्दरू निनगॆ नन्न दर्शनवागित्तु. ईग नन्नन्नु अर्चिसिद्दीयॆ कूड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम ते दर्शनं प्राप्तं तच्च वै सुकृतं त्वया।  
@@ -606,6 +708,13 @@ Ordained by the puissance of thy penances, even this happy status hath now becom
 <details><summary>Ganguli</summary>
 
 Transformed into a worm, thy memory had become clouded. That memory has again appeared.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गो-ब्राह्मणर रक्षणार्थवागि माडुव युद्धदल्लि प्राणगळन्नु आहुतियन्नागित्तु नीनु राजपुत्रत्वदिंद ब्राह्मणत्ववन्नु पडॆयुत्तीयॆ.
+
+राजपुत्रनागि सुखवन्नु हॊंदि आप्तदक्षिणॆगळिंदॊडगूडिद यज्ञगळन्नु माडि स्वर्गदल्लि ब्रह्मभूतवू अव्ययवू आद सुखवन्नु हॊंदुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -649,6 +758,11 @@ Transformed into a worm, thy memory had become clouded. That memory has again ap
 The sin thou committed in a former life has not yet been destroyed,--that sin, viz., which was earned by thee while thou wert a Sudra covetous of wealth and cruel in behaviour and hostile to the Brahmanas. Thou wert able to obtain a sight of my person. That was an act of merit to thee while thou wert a worm. In consequence of thy having saluted and worshipped me thou shalt rise higher, for, from the Kshatriya order thou shalt rise to the status of a Brahmana, if only thou castest off thy life-breaths on the field of battle for the sake of kine or Brahmanas. O prince, enjoying much felicity and performing many sacrifices with copious presents, thou shalt attain to heaven and transformed into eternal Brahma, thou wilt have perfect beatitude. Those that take birth in the intermediate order (of animals) become (when they rise) Sudras. The Sudra rises to the status of the Vaisya; and the Vaisya to that of the Kshatriya. The Kshatriya who takes pride in the discharge of the duties of his order, succeeds in attaining to the status of a Brahmana. The Brahmana, by following a righteous conduct, attains to heaven that is fraught with great felicity.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तिर्यग्योनियल्लि हुट्टिद जीवनु मेलु-मेलिन गतिगळन्नु हॊंदलु प्रारंभिसिदाग मॊदलु शूद्रत्ववन्नु पडॆयुत्तानॆ. शूद्रनु वैश्वत्ववन्नू, वैश्यनु क्षत्रियत्ववन्नू पडॆयुत्तानॆ.  श्लाघनीय वर्तनॆय क्षत्रियनु ब्राह्मणत्ववन्नु पडॆयुत्तानॆ. साधुनडतॆय ब्राह्मणनु स्वर्गद पुण्यवन्नु पडॆयुत्तानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिर्यग्योन्याः शूद्रतामभ्युपैति  
@@ -660,6 +774,11 @@ The sin thou committed in a former life has not yet been destroyed,--that sin, v
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तिर्यग्-योनिमें पड़ा हुआ जीव जब ऊपरकी ओर उठता है, तब वहाँसे पहले शूद्र-भावको प्राप्त होता है। शूद्र वैश्ययोनिको, वैश्य क्षत्रिययोनिको और सदाचारसे सुशोभित क्षत्रिय ब्राह्मणयोनिको प्राप्त होता है। फिर सदाचारी ब्राह्मण पुण्यमय स्वर्गलोकको जाता है॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि कीटोपाख्यान ऎन्नुव नूराहत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

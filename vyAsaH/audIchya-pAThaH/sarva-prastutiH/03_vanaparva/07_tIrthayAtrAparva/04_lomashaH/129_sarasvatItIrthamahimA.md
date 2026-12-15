@@ -14,6 +14,11 @@ title_full = "129 कुरुक्षेत्रके द्वारभू�
 
 कुरुक्षेत्रके द्वारभूत प्लक्षप्रस्रवण नामक यमुनातीर्थ एवं सरस्वतीतीर्थकी महिमा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+यमुना तीरद इतर महत्वगळु (1-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "129 कुरुक्षेत्रके द्वारभू�
 <details><summary>Ganguli</summary>
 
 "Lomasa said, 'Here, O king! The lord of born beings himself performed a sacrifice in former times,--the ceremony called Ishtikrita, which occupied one thousand years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “राजन्! इल्लिये स्वयं प्रजापतियु सहस्रवर्षगळ पुरातन इष्टीकृत ऎंब हॆसरिन सत्रवन्नु - याजिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,13 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! प�
 And Amvarisha, son of Nabhaga, sacrificed near the Yamuna river. And having sacrificed there, he gave away ten Padmas (of gold coins) to the attendant priests, and he obtained the highest success by his sacrifices and austerities. And, O Kunti's son!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नाभाग अंबरीषनु यमुनातीरदल्लि इष्टियन्नु नॆरवेरिसिदनु. यज्ञ मत्तु तपस्सिन मूलक अवनु परम सिद्धियन्नु हॊंदिदनु.
+
+नृप! इदे पुण्यतम प्रदेशदल्लि नाहुष ययातियु सदस्यरिगॆ हत्तु पद्मगळष्टन्नु कॊट्टु यज्ञमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अम्बरीषश्च नाभाग इष्टवान् यमुनामनु।  
@@ -108,6 +125,11 @@ And Amvarisha, son of Nabhaga, sacrificed near the Yamuna river. And having sacr
 <details><summary>Ganguli</summary>
 
 This is the spot where that sovereign of the entire earth, Nahusha's son, Yayati, of unmeasured force, and who led a holy life, performed his sacrificial rites. He competed with Indra and performed his sacrifice here.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! इदन्नु नोडु! अमितौजस ययातियु इल्लि यज्ञमाडि शक्रनॊडनॆ स्पर्धिसि सार्वभौमत्ववन्नु पडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -149,6 +171,11 @@ This is the spot where that sovereign of the entire earth, Nahusha's son, Yayati
 Behold how the ground is studded with places for the sacrificial fires of various forms, and how the earth seems to be subsiding here under the pressure of Yayati's pious works. This is the Sami tree, which hath got but a single leaf, and this is a most excellent lake.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नोडु! ययातिय यज्ञकर्मगळिंद नानाविधद अग्निवेदि राशिगळ भारदिंद भूमियु सोतु तग्गादंतॆ काणुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य नानाविधाकारैरग्निभिर्निचितां महीम् ।  
@@ -177,6 +204,11 @@ Behold how the ground is studded with places for the sacrificial fires of variou
 <details><summary>Ganguli</summary>
 
 Behold these lakes of Parasurama, and the hermitage of Narayana. O protector of earth!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदु ऒंदे ऎलॆय शमी वृक्ष, इदु उत्तम चैत्य. इल्लिये रामसरोवरन्नु नोडु मत्तु नारायणाश्रमवन्नू नोडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -209,6 +241,11 @@ Behold these lakes of Parasurama, and the hermitage of Narayana. O protector of 
 This is the path which was followed by Richika's son, of unmeasured energy, who roamed over the earth, practising the Yoga rites in the river Raupya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीपाल! इल्लि अमितौजस आर्चीकन मगनु रौप्यनदियल्लि तन्न योगदिंद भूमियन्नु संचरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्चर्चीकपुत्रस्य योगैर्विचरतो महीम् ।  
@@ -237,6 +274,11 @@ This is the path which was followed by Richika's son, of unmeasured energy, who 
 <details><summary>Ganguli</summary>
 
 And, O delight of the tribe of Kurus! Hear what a Pisacha woman (she-goblin), who was decked with pestles for her ornaments, said (to a Brahmana woman), as I was reciting here the table of genealogy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! उलूखल आभरणगळन्नु धरिसिद पिशाचिगळु हेळिद ई अनुवंशवन्नु ओदुत्तेनॆ. केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -272,6 +314,11 @@ And, O delight of the tribe of Kurus! Hear what a Pisacha woman (she-goblin), wh
 <details><summary>Ganguli</summary>
 
 (She said), "Having eaten curd in Yugandhara, and lived in Achutasthala, and also bathed in Bhutilaya, thou shouldst live with thy sons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“युगंधरदल्लि मॊसरन्नु तिंदु अच्युतस्थलदल्लि ऒंदु रात्रियन्नु उळिदु नंतर भूमिलयदल्लि स्नानमाडि पुत्रनॊंदिगॆ इल्लि वासिसलु बयसुत्तीयॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -310,6 +357,11 @@ And, O delight of the tribe of Kurus! Hear what a Pisacha woman (she-goblin), wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु रात्रि इल्लि उळिदु ऎरडने दिनवू इल्लिये उळिदरॆ हगलु माडिदुदू रात्रि माडिदुदू बदलागुववु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -352,6 +404,11 @@ And, O delight of the tribe of Kurus! Hear what a Pisacha woman (she-goblin), wh
 Having passed a single night here, if thou wilt spend the second, the events of the night will be different from those that have happened to thee in the day-time, O most righteous of Bharata's race! Today we shall spend the night at this very spot. O scion of Bharata's race! this is the threshold of the field of the Kurus. O king!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! इंदु इल्लिये उळियोण. भारत कौंतेय! इदु कुरुक्षेत्रद द्वारवॆंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य चात्र निवत्स्यामः क्षपां भरतसत्तम।  
@@ -380,6 +437,11 @@ Having passed a single night here, if thou wilt spend the second, the events of 
 <details><summary>Ganguli</summary>
 
 At this very spot, the monarch Yayati, son of Nahusha, performed sacrificial rites, and made gifts of an abundance of gems. And Indra was pleased with those sacred rites.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! इल्लिये राजा नाहुष ययातियु बहुरत्नगळिंद देवेंद्रनु संतोषगॊंड क्रतुवन्नु नॆरवेरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -412,6 +474,11 @@ At this very spot, the monarch Yayati, son of Nahusha, performed sacrificial rit
 This is an excellent holy bathing-place on the river Yamuna, known as Plakshavatarana (descent of the banian tree). Men of cultured minds call it the entrance to the region of heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई यमुना तीर्थवन्नु प्लक्षावतरण ऎंदु करॆयुत्तारॆ. इदे नाकपृष्टद द्वारवॆंदु तिळिदवरु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् प्लक्षावतरणं यमुनातीर्थमुत्तमम् ।  
@@ -435,6 +502,11 @@ This is an excellent holy bathing-place on the river Yamuna, known as Plakshavat
 <details><summary>Ganguli</summary>
 
 O respected sir! here, after having performed sacrificial rites of the Saraswata king, and making use of the sacrificial stake for their pestle, the highest order of saints performed the holy plunge prescribed at the end of a sacred ceremony. O monarch!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लि सारस्वत यज्ञवन्नु मुगिसि परम ऋषिगळु यूप उलूखगळन्नु हिडिदु अवभृतस्नानक्कॆ होदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -479,6 +551,15 @@ King Bharata here performed sacrificial rites. To celebrate the horse-sacrifice,
 Vaisampayana said, "Then that most praiseworthy of Pandu's sons, there bathed with his brothers, while the mighty saints were uttering laudatory words to him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लिये राजा भरतनु कृष्णसारंगवन्नु हॊदिसि अश्वमेधद कुदुरॆयन्नु बिट्टु धर्मदिंद भूमियन्नु पडॆदनु.
+
+पुरुषव्याघ्र! इल्लिये मरुत्तनु उत्तम सत्रवन्नु देवर्षिगळ मुखदिंद संवर्तनन रक्षणॆयल्लि नॆरवेरिसिदनु.
+
+राजेंद्र! इल्लि स्नानमाडु! भारत! सर्वलोकगळन्नू नोडुत्तीयॆ मत्तु ऎल्ल दुष्कृतगळिंदलू शुद्धनागुत्तीयॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र वै भरतो राजा राजन् क्रतुभिरिष्टवान्।  
@@ -514,6 +595,11 @@ Vaisampayana said, "Then that most praiseworthy of Pandu's sons, there bathed wi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अल्लि तम्मंदिरॊडनॆ स्नानमाडि, महर्षिगळु हॊगळुत्तिरलु पांडवश्रेष्ठनु लोमशनिगॆ ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र सभ्रातृकः स्नात्वा स्तूयमानो महर्षिभिः।  
@@ -539,6 +625,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And he addressed the following words to Lomasa, 'O thou whose strength lieth in truthfulness! By virtue of this pious act, I behold all the worlds. And from this place, I behold that most praiseworthy of Pandu's sons Arjuna, the rider of white steed."
 
 'Lomasa said, 'It is even so, O thou of powerful arms! The saints of the highest order thus behold all the regions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“सत्यविक्रम! तपस्सिनिंद सर्व लोकगळन्नु कंडॆ. इल्लि निंतिरुवाग पांडवश्रेष्ठ श्वेतवाहननन्नु काणुत्तिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -577,6 +668,11 @@ And he addressed the following words to Lomasa, 'O thou whose strength lieth in 
 Behold this holy Saraswati here, thronged by persons who look upon her as their sole refuge. O most praise worthy of men! having bathed here, thou wilt be free from all thy sins. O Kunti's son! here the celestial saints performed sacrificial rites of Saraswata king: and so did the saints and the royal saints.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “महाबाहो! परमऋषिगळू अदन्ने नोडुत्तारॆ. सुत्तुवरॆदिरुववर एकैक शरणॆयाद ई पुण्य सरस्वतियन्नु नोडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतन्महाबाहो पश्यन्ति परमर्षयः ।  
@@ -611,6 +707,11 @@ _लोमशजीने कहा—_ महाबाहो! तुम ठी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नरश्रेष्ठ! इल्लि स्नानमाडिदरॆ पापगळॆल्लवू तॊळॆयल्पडुत्तवॆ. कौंतेय! इल्लि इष्टवंत सुरर्षिगळु, ऋषिगळू, मत्तु राजर्षिगळू कूड सारस्वत यज्ञवन्नु नडॆसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र स्नात्वा नरश्रेष्ठ धूतपाप्मा भविष्यसि।  
@@ -637,6 +738,11 @@ _लोमशजीने कहा—_ महाबाहो! तुम ठी�
 This is the altar of the lord of beings, five yojanas in extent on all sides round. And this is the field of the magnanimous Kurus, whose habit it was to perform sacrifices.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदु ऐदु योजनॆ परिधियिरुव प्रजापतिय वेदि. इदु यज्ञशील महात्म कुरुविन क्षेत्र.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदी प्रजापतेरेषा समन्तात् पञ्चयोजना।  
@@ -646,6 +752,11 @@ This is the altar of the lord of beings, five yojanas in extent on all sides rou
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यह सब ओर पाँच योजन फैली हुई प्रजापतिकी यज्ञवेदी है। यही यज्ञपरायण महात्मा राजा कुरुका क्षेत्र है॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि नूराइप्पत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

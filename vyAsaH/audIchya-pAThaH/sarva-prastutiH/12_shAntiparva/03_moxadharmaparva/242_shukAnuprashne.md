@@ -14,6 +14,11 @@ title_full = "242 आश्रमधर्मकी प्रस्तावन�
 
 आश्रमधर्मकी प्रस्तावना करते हुए ब्रह्मचर्य-आश्रमका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्रह्मचर्याश्रम वर्णनॆ (1-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "242 आश्रमधर्मकी प्रस्तावन�
 <details><summary>Ganguli</summary>
 
 "Suka said, 'I have now understood that there are two kinds of creation, viz., one commencing with Kshara (which is universal), and which is from the (universal) Soul. The other, consisting of the senses with their objects, is traceable to the puissance of the knowledge. This last transcends the other and is regarded to be the foremost. I desire, however, to once more hear of that course of righteousness which runs in this world, regulated by the virtue of Time and according to which all good men frame their conduct. In the Vedas there are both kinds of declarations, viz., do acts and avoid acts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुकनु हेळिदनु: “प्रकृतियिंद मॊदल्गॊंडु इप्पत्नाल्कु तत्त्वात्मक साधारण सृष्टि मत्तु विषययुक्त इंद्रिय मत्तु बुद्धि-ऐश्वर्यगळ अद्भुत सृष्टि – इवॆरडू शुभ आत्मनदे ऎंदु केळिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -53,6 +63,11 @@ _शुकदेवजीने पूछा—_ पिताजी! क्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लिरुव सद्वृत्ति मत्तु आ सद्वृत्तिय कारणगळ हागू सत्पुरुषर सदाचारगळ वर्णनॆयन्नु इन्नू हॆच्चु केळबयसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +94,13 @@ _शुकदेवजीने पूछा—_ पिताजी! क्ष�
 How shall I succeed in ascertaining the propriety of this or that? It behoveth thee to expound this clearly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदगळु कर्मवन्नु माडु मत्तु कर्मवन्नु त्यजिसु ई ऎरडू वाक्यगळन्नु हेळुत्तवॆ. यावुदन्नु माडबेकु मत्तु यावुदन्नु बिडबेकु ऎन्नुवुदन्नु हेगॆ तिळिदुकॊळ्ळबेकु[^bmr_12_234_234_1]? अदर कुरितु विवरिसबेकु.
+
+[^bmr_12_234_234_1]: अथवा कर्मवन्नु माडु अथवा कर्मवन्नु त्यजिसु – इवॆरडरल्लि यावुदु श्रेयस्करवॆंदु हेगॆ तिळिदुकॊळ्ळबेकु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदे वचनमुक्तं तु कुरु कर्म त्यजेति च।  
@@ -98,6 +120,11 @@ How shall I succeed in ascertaining the propriety of this or that? It behoveth t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गुरुविन उपदेशदिंद नानु पवित्रनागिद्देनॆ. लोकवृत्तांतद तत्त्वगळन्नु तिळिदुकॊंडिद्देनॆ. बुद्धिय मूलक आत्मनन्नु शरीरदिंद बेर्पडिसि, आ अव्ययनन्नु पडॆदुकॊळ्ळुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -137,6 +164,11 @@ Having obtained, through thy instructions, a thorough knowledge of the course of
 [^g12_12_242_1_n4]: The course of conduct of human beings,' i.e., the distinctions between right and wrong. Vimuktatma is taken by the commentator to imply tyaktadehah. The second line may also mean 'having cast off (by Yoga) the consciousness of body, I shall behold my own Soul.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “हिंदॆ स्वयं ब्रह्मनु याव आचार-व्यवहारगळन्नु विहिसिद्दनो अवन्ने हिंदिन सत्पुरुषरु मत्तु परम ऋषिगळु आचरिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा वै विहिता वृत्तिः पुरस्ताद् ब्रह्मणा स्वयम्।  
@@ -162,6 +194,11 @@ _व्यासजीने कहा—_ बेटा! पूर्वका�
 "Vyasa said, 'The course of conduct that was first established by Brahma himself was duly observed by the wise and pious persons of old, viz., the great Rishis of ancient times. The great Rishis conquer all the worlds by the practice of Brahmacharya. Seeking all things that are good for himself by fixing the mind on the knowledge, practising severe austerities by residing in the forest and subsisting on fruits and roots, by treading on sacred spots, by practising universal benevolence, and by going on his rounds of mendicancy at the proper time to the huts of forest recluses when these become smokeless and the sound of the husking rod is hushed, a person succeeds in attaining to Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परमऋषिगळु ब्रह्मचर्यदिंद लोकगळन्नु जयिसिदरु. मनस्सिन मूलक बुद्धियन्नु बळसि तम्म श्रेयस्सिन्नु इच्छिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मचर्येण वै लोकान् जयन्ति परमर्षयः।  
@@ -181,6 +218,11 @@ _व्यासजीने कहा—_ बेटा! पूर्वका�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वनगळल्लि फलमूलगळन्नु तिंदुकॊंडु विपुल तपस्सन्नु तपिसि तीर्थक्षेत्रगळल्लि संचरिसुत्ता भूतगळिगॆ अहिंसकरागिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +251,11 @@ Abstaining from flattery and from bowing thy heads to others, and avoiding both 
 [^g12_12_242_2_n1]: I do not follow the commentator in his interpretation of this line.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनॆयल्लि हॊगॆयु काणदे इरुवाग मत्तु ऒनकॆय शब्दवु केळदे इरुवाग भिक्षॆयन्नु बेडि जीविसुव वानप्रस्थाश्रमियु कालप्राप्तवादाग ब्रह्मभाववन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विधूमे सन्नमुसले वानप्रस्थप्रतिश्रये ।  
@@ -234,6 +281,11 @@ Abstaining from flattery and from bowing thy heads to others, and avoiding both 
 [^g12_12_242_2_n2]
 
 [^g12_12_242_2_n2]: 'When the huts become smokeless,' i.e., when the cooking and the eating of the inmates are over. 'When the sound of the husking rod is hushed,' i.e., when the pestle for cleaning rice no longer works, and consequently when the inmates are not likely to be able to give much to the mendicant.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यार स्तुतियन्नू माडदे, यारिगू नमस्करिसदे, शुभाशुभगळन्नु परित्यजिसि, अरण्यदल्लि एकाकियागि संचरिसुत्ता यारिंद एनन्नू आशिसबारदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -274,6 +326,13 @@ Abstaining from flattery and from bowing thy heads to others, and avoiding both 
 "Suka said, 'The declarations of the Vedas (already referred to in respect of acts) are, in the opinion of the vulgar, contradictory.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुकनु हेळिदनु: “लोकवादद प्रकार वेदवचनगळु ऒंदक्कॊंदु विरोधिसुवंतिवॆ. इवक्कॆ प्रमाणविरलि अथवा प्रमाणविल्लदिरलि, शास्त्रतः इवु विरुद्धवागिरलु हेगॆ साध्य?
+
+भगवन्! इदन्नु केळबयसुत्तेनॆ. ननगॆ हेळबेकु. शास्त्रगळल्लि हेळिरुव कर्मगळन्नु विरोधिसदे हेगॆ नडॆदुकॊळ्ळबेकु?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदिदं वेदवचनं लोकवादे विरुध्यते।  
@@ -310,6 +369,11 @@ Whether this is authoritative or that is so, when there is this conflict, how ca
 "Bhishma continued, 'Thus addressed, the son of Gandhavati, viz., the Rishi, applauding these words of his son possessed of immeasurable energy, replied unto him, saying the following.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “इदन्नु केळिद गंधवतिय सुत ऋषियु अमित तेजस्वी मगन मातन्नु गौरविसुत्ता सुतनिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः प्रत्युवाचेदं गन्धवत्याः सुतः सुतम्।  
@@ -340,6 +404,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 "Vyasa said, 'One that is a Brahmacharin, one that leads a life of domesticity, one that is a forest recluse, and one that leads a life of (religious) mendicancy, all reach the same high end by duly observing the duties of their respective modes of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गृहस्थ, ब्रह्मचारि, वानप्रस्थ मत्तु संन्यासि – इवरॆल्लरू तम्म तम्म आश्रमगळिगॆ हेळिरुव कर्मगळन्नु माडुवुदरिंदले परम गतियन्नु हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मचारी गृहस्थश्च वानप्रस्थोऽथ भिक्षुकः।  
@@ -359,6 +428,11 @@ _व्यासजी बोले—_ बेटा! ब्रह्मचा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राग-द्वेषगळन्नु तॊरॆदु इवुगळल्लि यावुदे ऒंदु आश्रमदल्लि यथाविधियागि नडॆदुकॊंडरॆ अंथवनु मरणानंतर मॆरॆयुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -383,6 +457,11 @@ _व्यासजी बोले—_ बेटा! ब्रह्मचा�
 <details><summary>Ganguli</summary>
 
 Or, if one and the same person, freed from desire and aversion, practises (one after another) all these four modes of life according to the ordinances that have been laid down, he is certainly fitted (by such conduct) to understand Brahma. The four modes of life constitute a ladder or flight of steps. That flight is attached to Brahma. By ascending that Right one--succeeds in reaching the region of Brahma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनल्लिये प्रतिष्ठितवागिरुव ई नाल्कु आश्रमगळु ब्रह्मनन्नु सेरलिक्किरुव नाल्कु पादगळ एणियंतॆ. ई एणियन्नु हत्ति होदवनु ब्रह्मलोकदल्लि मॆरॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -410,6 +489,13 @@ Or, if one and the same person, freed from desire and aversion, practises (one a
 For the fourth part of his life, the Brahmacharin, conversant--with the distinctions of duty and freed from malice, should live with his preceptor or his preceptor's son. While residing in the preceptor's house, he should go to bed after the preceptor has gone to his, and rise therefrom before the preceptor rises from his.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आयुस्सिन नाल्कनॆय ऒंदु भागवन्नु अनसूयकनागि ब्रह्मचर्यवन्नु पालिसुत्ता कळॆयबेकु. गुरु अथवा गुरुपुत्रन बळियल्लि वासिसिकॊंडु धर्मार्थकोविदनागबेकु.
+
+कर्मगळन्नु मुगिसि अवनु गुरुवु करॆदाग मात्र गुरुविन बळि होगि अध्ययन माडबेकु. ऎल्लर विषयदल्लियू उदारियागिरबेकु. यार मेलू अपवादवन्नु हॊरिसबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आयुषस्तु चतुर्भागं ब्रह्मचार्यनसूयकः ।  
@@ -435,6 +521,11 @@ For the fourth part of his life, the Brahmacharin, conversant--with the distinct
 All such acts again as should be done by the disciple, as also those which should be done by a menial servant, should be accomplished by him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुवु मलगिद नंतर अवनिगिंतलू कॆळ स्थानदल्लि मलगबेकु. गुरुवु एळुवुदक्किंतलू मॊदलु एळबेकु. पुनः शिष्य अथवा दासनु माडबेकाद ऎल्ल कार्यगळन्नु माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जघन्यशायी पूर्वं स्यादुत्थाय गुरुवेश्मनि।  
@@ -454,6 +545,11 @@ All such acts again as should be done by the disciple, as also those which shoul
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल कॆलसगळन्नू माडि माडियायितु ऎंदु हेळि गुरुविन पार्श्वदल्लि निंतुकॊळ्ळबेकु. ऎल्ल कर्मगळल्लियू कोविदनागि किंकरनंतॆ ऎल्लवन्नू माडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -505,6 +601,11 @@ Finishing these he should humbly take his stand by the side of the preceptor.
 Skilled in every kind of work, he should conduct himself like a menial servant, doing every act for his preceptor.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुचियू, दक्षनू, गुणवंतनू आगिरबेकु. मातु कडिमॆयागिरबेकु मत्तु प्रियवागिरबेकु. जितेंद्रियनागि एकाग्रचित्तनागि गुरुवन्नु अव्यग्रनागिये नोडुत्तिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुचिर्दक्षो गुणोपेतो ब्रूयादिष्टमिवान्तरा ।  
@@ -524,6 +625,11 @@ Skilled in every kind of work, he should conduct himself like a menial servant, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गुरुवु ऊटमाडदिरुवाग तानू ऊटमाडबारदु. गुरुवु कुडियदिद्दरॆ तानू कुडियबारदु. गुरुवु निंतिरुवाग तानु कुळितुकॊळ्ळबारदु. गुरुवु मलगदे इरुवाग तानू मलगबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -550,6 +656,11 @@ Skilled in every kind of work, he should conduct himself like a menial servant, 
 Having accomplished all acts (without leaving any portion undone), he should study, sitting at the feet of his preceptor, with eager desire to learn. He should always behave with simplicity, avoid evil, speech, and take lessons only when his preceptor invites him for it. Become pure in body and mind, and acquiring cleverness and other virtues, he should now and then speak what is agreeable. Subduing his senses, he should look at his preceptor without eyes of longing curiosity. He should never eat before his preceptor has eaten; never drink before his preceptor has drunk; never sit down before his preceptor has sat down; and never go to bed before his preceptor has gone to bed. He should gently touch his preceptor's feet with upturned palms, the right foot with the right and the left with the left. Reverentially saluting the preceptor, he should say unto him, 'O illustrious one, teach me. I shall accomplish this (work), O illustrious one! This (other work) I have already accomplished.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुवन्नु नमस्करिसुवाग ऎरडू कैगळन्नु मेलॆत्ति गुरुगळ ऎरडू पादगळन्नु मृदुवागि मुट्टबेकु. हागॆ मुट्टुवाग बलगैयिंद गुरुविन बलगालन्नू ऎडगैयिंद अवन ऎडगालन्नू ऒत्तबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तानाभ्यां च पाणिभ्यां पादावस्य मृदु स्पृशेत्।  
@@ -569,6 +680,11 @@ Having accomplished all acts (without leaving any portion undone), he should stu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ गुरुविगॆ नमस्करिसि “भगवन्! ननगॆ विद्यॆयन्नु हेळिकॊडि! निम्म कॆलसवन्नु माडिद्देनॆ. इन्नु बेरॆ यावुदादरू इद्दरॆ अदन्नू माडुत्तेनॆ.” ऎंदु हेळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -594,6 +710,11 @@ Having accomplished all acts (without leaving any portion undone), he should stu
 <details><summary>Ganguli</summary>
 
 O regenerate one, I am ready to accomplish whatever else thy reverend self may be pleased to command.' Having said all this, and having duly offered himself unto him (thus), he should accomplish whatever acts of his preceptor wait for accomplishment, and having completed them inform the preceptor once more of their completion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ऎल्लवन्नू गुरुविगॆ निवेदिसि गुरुविगॆ धनवन्नू ऒप्पिसबेकु. माडिद कॆलसगळन्नॆल्ला निवेदिसि पुनः कॆलसवन्नु हेळबेकॆंदु गुरुवल्लि केळिकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -628,6 +749,11 @@ O regenerate one, I am ready to accomplish whatever else thy reverend self may b
 Whatever scents or tastes the Brahmacharin may abstain from while actually leading a life of Brahmacharya may be used by him after his return from the preceptor's abode. This is consistent with the ordinance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधगळन्नू रसगळन्नु ब्रह्मचारियु सेविसबारदु. समावर्तनॆयाद नंतर इवन्नु सेविसबहुदु ऎंदु धर्म निश्चयविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यांस्तु गन्धान् रसान् वापि ब्रह्मचारी न सेवते ॥ २५ ॥  
@@ -657,6 +783,11 @@ Whatever scents or tastes the Brahmacharin may abstain from while actually leadi
 <details><summary>Ganguli</summary>
 
 Whatever observances have been elaborately laid down for Brahmacharins (in the scriptures) should all be regularly practised by him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मचारिय एनॆल्ल नियमगळन्नु शास्त्रगळल्लि हेळिवॆयो अवॆल्लवन्नू पालिसबेकु. यावागलू गुरुविन बळिये इरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -690,6 +821,11 @@ Whatever observances have been elaborately laid down for Brahmacharins (in the s
 He should, again, be always near his preceptor (ready within call). Having contributed to his preceptor's gratification in this way to the best of his powers, the disciple should, from that mode of life, pass into the others (one after another) and practise the duties of each.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ गुरुविगॆ यथाशक्ति सेवॆगैदु गुरुविन प्रीतियन्नु गळिसबेकु. इदाद नंतर शिष्यनु ब्रह्मचर्याश्रमवन्नु बिट्टु बेरॊंदु आश्रमवन्नु प्रारंभिसबेकु. आ आश्रमदल्लियू धर्मानुसारवागि कर्मगळन्नु माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवं गुरवे प्रीतिमुपहृत्य यथाबलम् ॥ २७ ॥  
@@ -719,6 +855,11 @@ He should, again, be always near his preceptor (ready within call). Having contr
 <details><summary>Ganguli</summary>
 
 Having (thus) passed a fourth part of his life in the study of the Vedas, and observance of vows and fasts, and having given the preceptor the (final) fee, the disciple should, according to the ordinance, take his leave and return home (for entering into a life of domesticity).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ वेदाध्ययन, व्रत मत्तु उपवासगळिंद आयुस्सिन नाल्कनॆय ऒंदु भागवन्नु कळॆदु गुरुविगॆ दक्षिणॆयन्नित्तु यथाविधियागि समावर्तनॆयन्नु माडिकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -761,6 +902,11 @@ Then, having taken spouses, obtaining them in the ways indicated in the ordinanc
 [^g12_12_242_5_n4]: Learning was never sold in this country in ancient times. The final fee is not a return for the services of the preceptor but a token of gratitude from the pupil. Its value depended upon the ability of the disciple, though there are stories in the scriptures of disciples coming to grief on account of their persistent forwardness in pressing the acceptance of this fee. Vide the story of Galava in the Udyoga Parva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मानुकूलवागि दॊरॆद कन्यॆयन्नु पाणिग्रहण माडिकॊंडु अवळॊंदिगॆ धर्मतः अग्निगळन्नु प्रतिष्ठापिसबेकु. हीगॆ तन्न आयुस्सिन ऎरडने भागवन्नु उत्तम शीलव्रतनागि गृहस्थनागि कळॆयबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मलब्धैर्युतो दारैरग्नीनुत्पाद्य यत्नतः ।  
@@ -770,6 +916,11 @@ Then, having taken spouses, obtaining them in the ways indicated in the ordinanc
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 धर्मतः पत्नीका पाणिग्रहण करके उसके साथ यत्नपूर्वक अग्निकी स्थापना करे और आयुके द्वितीय भाग अर्थात् पचास वर्षकी अवस्थातक उत्तम व्रतका पालन करते हुए गृहस्थ बना रहे॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि शुकानुप्रश्न ऎन्नुव इन्नूरामूवत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "124 धृतराष्ट्रके अनुरोधसे 
 
 धृतराष्ट्रके अनुरोधसे भगवान् श्रीकृष्णका दुर्योधनको समझाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तनगॆ अधिकारविल्लवॆंदु नारदनिगॆ हेळि धृतराष्ट्रनु दुर्योधनन्नु बदलायिसलु प्रयत्निसॆंदु कृष्णनल्लि केळिकॊळ्ळुवुदु (1-4). आग कृष्णनु दुर्योधननिगॆ “तंदॆय निबंधनॆगळन्नु पालिसुवुदु श्रेयवादुदु...हुट्टिदागिनिंद नित्यवू नीनु कौंतेयरन्नु काडिसुत्तिद्दीयॆ. धर्मात्मरागिरुवुदरिंद पांडवरु निन्न मेलॆ कोपगॊंडिल्ल. आदरॆ कुपितराद भीमार्जुनरन्नु यारू ऎदुरिसि उळियलाररु...निन्नन्नु कुलघ्न मत्तु कीर्तिनाशकनॆंदु करॆयदिरलि...पांडवरॊंदिगॆ शांतियन्नु माडिकॊंडु सुहृदयर मातिनंतॆ माडु” ऎंदु हेळुवुदु (5-61).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "124 धृतराष्ट्रके अनुरोधसे 
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, 'O holy one, it is even so as thou, O Narada, sayest. My wish also is precisely such, but, O holy one, I have no power (to carry them out)!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “भगवन्! नारद! नीनु हेळिदुदु सरि. नानू कूड अदन्ने बयसुत्तेनॆ. आदरॆ भगवन्! ननगॆ अधिकारविल्ल!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _धृतराष्ट्र बोले—_ भगवन् नारद! �
 "Vaisampayana continued, 'The Kuru king, having said these words unto Narada, then addressed Krishna and said, 'Thou hast, O Kesava, told me that which leadeth to heaven, what is beneficial to the world, consistent with virtue, and fraught with reason. I am not, however, O sire, independent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! हीगॆ हेळि धृतराष्ट्रनु कृष्णनन्नुद्देशिसि हेळिदनु: “केशव! नीनु हेळिदुदु स्वर्गवन्नु नीडुवंतहुदु, लोकक्कॆ हितवादुदु, धर्म मत्तु न्यायगळिगॆ सम्मतवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा ततः कृष्णमभ्यभाषत कौरवः।  
@@ -94,6 +109,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Duryodhana never doth what is agreeable to me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अय्या! नानु स्ववशनागिल्ल. ननगॆ इष्टवादुदन्नु इवनु माडुवुदिल्ल. कृष्ण! महाबाहो! पुरुषोत्तम! नन्न आज्ञॆगळन्नु अनुसरिसदे इरुव ई मंद दुर्योधननन्नु गॆल्ललु नीने प्रयत्निसु. जनार्दन! इदरिंद निन्न स्नेहितरिगॆ ऒंदु महत्कार्यवन्नु माडुवॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -192,6 +212,11 @@ By doing this, O Janardana, thou shalt have done that noble act which a friend s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग वार्ष्णेयनु अमर्षण दुर्योधनन कडॆ तिरुगि ई सर्व धर्मार्थ तत्वगळुळ्ळ मधुर मातन्नु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभ्यावृत्य वार्ष्णेयो दुर्योधनममर्षणम् ॥ ७ ॥  
@@ -228,6 +253,11 @@ By doing this, O Janardana, thou shalt have done that noble act which a friend s
 Thus addressed, he of Vrishni's race, conversant with the truths of virtue and profit, approached nearer to the ever-wrathful Duryodhana and said unto him these sweet words, 'O Duryodhana, O best of the Kurus, listen to these words of mine, uttered especially for thy good, as also, O Bharata, for that of thy followers, Thou art born in a race that is distinguished for its great wisdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“दुर्योधन! कुरुसत्तम! भारत! निन्न मत्तु निन्न अनुयायिगळ आसक्तियन्निट्टुकॊंडु नानु हेळुव मातुगळन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधन निबोधेदं मद्वाक्यं कुरुसत्तम ॥ ८ ॥  
@@ -259,6 +289,11 @@ Thus addressed, he of Vrishni's race, conversant with the truths of virtue and p
 It behoveth thee to act righteously as I indicate. Possessed of learning and endued with excellent behaviour, thou art adorned with every excellent quality.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञनाद नीनु उच्च कुलदल्लि जनिसिद्दीयॆ. आदुदरिंद नीनु ऒळ्ळॆयवनंतॆ नडॆदुकॊळ्ळबेकु. नीनु विद्यावंत, उत्तम नडतॆयुळ्ळवनु मत्तु ऎल्ल गुणगळिंदलू कूडिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाप्राज्ञकुले जातः साध्वेतत् कर्तुमर्हसि ॥ ९ ॥  
@@ -284,6 +319,11 @@ It behoveth thee to act righteously as I indicate. Possessed of learning and end
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! नीनु योचिसिरुवंतह कॆलसवन्नु दुष्कुलदल्लि हुट्टिदवरु, दुरात्मरु, क्रूरिगळु मत्तु नाचिकॆयिल्लदवरु माडुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -316,6 +356,11 @@ It behoveth thee to act righteously as I indicate. Possessed of learning and end
 They that are born in ignoble families, or are wicked-souled, cruel, and shameless, they only, O sire, act in the way that seemeth acceptable to thee. In this world, the inclinations of those only that are righteous seem to be consistent with the dictates of virtue and profit. The inclinations, however, of those that are unrighteous seem to be perverse.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! ई लोकदल्लि संतर प्रवृत्तियन्नु धर्मार्थयुक्तवॆंदु काणुत्तारॆ. संतरदल्लद प्रवृत्तियन्नु विपरीतवॆंदु काणुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मार्थयुक्ता लोकेऽस्मिन् प्रवृत्तिर्लक्ष्यते सताम् ॥ ११ ॥  
@@ -346,6 +391,11 @@ They that are born in ignoble families, or are wicked-souled, cruel, and shamele
 <details><summary>Ganguli</summary>
 
 O bull of Bharata's race, the disposition that thou art repeatedly manifesting is of that perverse kind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई विषयदल्लि नीनु नडॆदुकॊळ्ळुत्तिरुव रीतियु विपरीतवॆंदु तोरुत्तिदॆ - निन्न ई अधर्म हठवु घोर, मत्तु महा प्राणहरण माडुवंतहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -382,6 +432,13 @@ O bull of Bharata's race, the disposition that thou art repeatedly manifesting i
 Persistence in such behaviour is sinful, frightful, highly wicked, and capable of leading to death itself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ईगागले नीनु अनेक अयशस्करवादवुगळन्नु माडिरुवॆ. आदरॆ ईग आ अनर्थवन्नु बिट्टरॆ निनगे श्रेयस्करवादुदन्नु माडिदंतागुत्तदॆ.
+
+परंतप! नीनु निन्न भ्रातृगळन्नू, भृत्यरन्नू अधर्म मत्तु अयशस्कर कर्मगळिंद बिडुगडॆ माडबल्लॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमनर्थं परिहरन्नात्मश्रेयः करिष्यसि ।  
@@ -406,6 +463,11 @@ Persistence in such behaviour is sinful, frightful, highly wicked, and capable o
 <details><summary>Ganguli</summary>
 
 It is besides, causeless, while, again, thou canst not, O Bharata, adhere to it long. If by avoiding this which is productive only of woe, thou wilt achieve thy own good, if, O chastiser of foes, thou wilt escape from the sinful and disreputable deeds of thy brothers, followers, and counsellors, then, O tiger among men, make peace, O bull among the Bharatas, with the sons of Pandu who are all endued with great wisdom and great bravery with great exertion and great learning an all of whom have their souls under complete control.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! भरतर्षभ! प्राज्ञरू, शूररू, महोत्साहरू, आत्मवंतरू, बहुश्रुतरू आद पांडवरॊंदिगॆ संधि माडिको.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -443,6 +505,11 @@ It is besides, causeless, while, again, thou canst not, O Bharata, adhere to it 
 Such conduct will be agreeable to and conducive to the happiness of Dhritarashtra who is endued with great wisdom, of grandsire (Bhishma), Drona, the high-souled Kripa, Somadatta, wise Vahlika, Aswatthaman, Vikarna, Sanjaya, Vivingsati, and of many of thy kinsmen, O chastiser of foes, and many of thy friends also.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदु हितवादुदु. परंतप! विशांपते! इदु धीमत धृतराष्ट्रनिगू, पितामहनिगू, द्रोणनिगू, महामति विदुरनिगू, कृपनिगू, सोमदत्तनिगू, धीमत बाह्लीकनिगू, अश्वत्थाम-विकर्णरिगू, संजयनिगू, बांधवरिगू, मित्ररिगू इष्टवादुदु मत्तु ऒळ्ळॆयदादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद्धितं च प्रियं चैव धृतराष्ट्रस्य धीमतः ॥ १६ ॥  
@@ -476,6 +543,11 @@ Such conduct will be agreeable to and conducive to the happiness of Dhritarashtr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! शांतियल्लि सर्व जगत्तू आसरॆयन्नु पडॆयुत्तदॆ. निन्नल्लि मानविदॆ. उच्च कुलदल्लि जनिसिद्दीयॆ. विद्यावंतनागिद्दीयॆ. क्रूरनागिल्ल. अय्या! भरतर्षभ! निन्न तंदॆ-तायियर शासनदंतॆ नडॆदुको!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -515,6 +587,11 @@ Such conduct will be agreeable to and conducive to the happiness of Dhritarashtr
 The whole world, O sire, will derive benefit from that peace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! तंदॆय निबंधनॆगळन्नु पालिसुवुदु श्रेयवादुदु. एकॆंदरॆ आपत्तिनल्लि ऎल्लरू तंदॆयु हेळिदुदन्नु उत्तमवादुदॆंदु स्मरिसिकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रेयो हि मन्यन्ते पिता यच्छास्ति भारत।  
@@ -534,6 +611,11 @@ The whole world, O sire, will derive benefit from that peace.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! पांडवरॊंदिगॆ नीनु ऒंदागु ऎंदे निन्न तंदॆयु बयसुत्तानॆ. कुरुश्रेष्ठ! अय्या! अमात्यरॊंदिगॆ नीनू कूड अदन्ने बयसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -566,6 +648,11 @@ The whole world, O sire, will derive benefit from that peace.
 Thou art endued with modesty, born in a noble race, hast learning and kindness of heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुहृदयर मातन्नु केळि अदरंतॆ नडॆदुकॊळ्ळदे इद्दरॆ अदु नंतर अवनन्नु किंपाकवन्नु तिंदिद्दानो ऎन्नुवंतॆ सुडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा यः सुहृदां शास्त्रं मर्त्यो न प्रतिपद्यते।  
@@ -591,6 +678,11 @@ Thou art endued with modesty, born in a noble race, hast learning and kindness o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+श्रेयस्करवाद मातन्नु मोहदिंद अनुसरिसदे इरुव दीर्घसूत्रनु अवन उद्देशवन्नु कळॆदुकॊंडु पश्चात्तापदिंद बळलुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु निःश्रेयसं वाक्यं मोहान्न प्रतिपद्यते।  
@@ -610,6 +702,11 @@ Thou art endued with modesty, born in a noble race, hast learning and kindness o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ यारु तन्न अभिप्रायगळन्नु बदिगॊत्ति श्रेयस्करवादुदन्नु केळि अदरंतॆ नडॆदुकॊळ्ळुत्तानो अवनु लोकदल्लि सुखवन्नु पडॆयुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -635,6 +732,11 @@ Thou art endued with modesty, born in a noble race, hast learning and kindness o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारु अवनिगॆ उत्तमवन्नु बयसुववर मातन्नु तनगॆ प्रतिकूलवॆंदु स्वीकरिसुवुदिल्लवो मत्तु अवनिगॆ प्रतिकूलरादवन्नु केळुत्तानो अवनु शत्रुगळ वशवागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -667,6 +769,11 @@ Thou art endued with modesty, born in a noble race, hast learning and kindness o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒळ्ळॆयवर मतवन्नु उल्लंघिसि ऒळ्ळॆयवरल्लदवर मतदंतॆ नडॆदुकॊळ्ळुववन सुहृदयिगळु स्वल्पवे समयदल्लि अवन कुरितु चिंतिसि शोकिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सतां मतमतिक्रम्य योऽसतां वर्तते मते।  
@@ -687,6 +794,11 @@ Thou art endued with modesty, born in a noble race, hast learning and kindness o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यारु मुख्य अमात्यरन्नु दूरविट्टु कीळुजनरन्नु केळुत्तानो अवनु घोर आपत्तन्नु हॊंदि एळिगॆय भरवसॆयन्ने कळॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुख्यानमात्यानुत्सृज्य योनिहीनान् निषेवते ।  
@@ -706,6 +818,11 @@ Thou art endued with modesty, born in a noble race, hast learning and kindness o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! यारु दुष्टरन्नु केळुत्तारो, सुहृदरन्नु सदा केळुवुदिल्लवो, मत्तु तन्नवरन्नु द्वेषिसि पररन्नु आरिसिकॊळ्ळुत्तारो अवरन्नु भूमियु शपिसुत्ताळॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -734,6 +851,11 @@ Be obedient, O sire, to the commands of thy father, and also of thy mother, O bu
 Forsaking superior counsellors he that seeketh the advice of inferior ones, soon falleth into great distress and succeedeth not in saving himself. That companion of the sinful, who behaveth falsely and never listeneth to good friends, who honoureth strangers but hateth those that are his own, is soon, O Bharata, cast off by the Earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! नीनु आ वीररन्नु विरोधिसि अन्यर - अशिष्ट, असभ्य मत्तु मूढर - सहायवन्नु पडॆयलु बयसुत्तिद्दीयॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वं विरुध्य तैर्वीरैरन्येभ्यस्त्राणमिच्छसि।  
@@ -759,6 +881,11 @@ Forsaking superior counsellors he that seeketh the advice of inferior ones, soon
 O bull of Bharata's race, having quarrelled with those (the sons of Pandu), thou seekest protection from others viz., those that are sinful, incapable, and foolish. What other man is there on earth besides thee, who, disregarding kinsmen, that are all mighty charioteers, and each of whom resembleth Sakra himself, would seek protection and aid from strangers?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्नन्नु बिट्टु बेरॆ याव मानवनु ताने ई भूमियल्लि शक्रसमराद महारथि दयादिगळन्नु अतिक्रमिसि अन्यर सहाय मत्तु नॆरळन्नु बयसुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 को हि शक्रसमान् ज्ञातीनतिक्रम्य महारथान्।  
@@ -778,6 +905,11 @@ O bull of Bharata's race, having quarrelled with those (the sons of Pandu), thou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हुट्टिदागिनिंद नित्यवू नीनु कौंतेयरन्नु काडिसुत्तिद्दीयॆ. धर्मात्मरागिरुवुदरिंद पांडवरु निन्न मेलॆ कोपगॊंडिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -802,6 +934,11 @@ O bull of Bharata's race, having quarrelled with those (the sons of Pandu), thou
 <details><summary>Ganguli</summary>
 
 Thou hast persecuted the sons of Kunti, from their very birth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या महाबाहो! हुट्टिदागिनिंद पांडवरॊंदिगॆ नीनु मोसदिंद नडॆदुकॊंडिद्दरू आ यशस्विगळु निन्नॊडनॆ संयमदिंद नडॆदुकॊंडिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -840,6 +977,11 @@ Thou hast persecuted the sons of Kunti, from their very birth.
 They have not been angry with thee, for the sons of Pandu are indeed virtuous.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! नीनू कूड आ निन्न मुख्य बंधुगळॊडनॆ हागॆये व्यवहरिसबेकु. सिट्टिन वशदल्लि बरबेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वयापि प्रतिपत्तव्यं तथैव भरतर्षभ।  
@@ -871,6 +1013,11 @@ They have not been angry with thee, for the sons of Pandu are indeed virtuous.
 Although thou hast behaved deceitfully towards the Pandavas from their very birth, yet, O mighty-armed one, those distinguished persons have acted generously towards thee. It behoveth thee, therefore, O bull of Bharata's race, to act towards those principal kinsmen of thine with equal generosity. Do not yield thyself to the influence of wrath. O bull of Bharata's race, the exertions of the wise are always associated with virtue, profit, and desire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! प्राज्ञर कॆलसगळु त्रिवर्गयुक्तवागिरुत्तवॆ - धर्म, अर्थ मत्तु काम. ई मूरू असंभववागिद्दरॆ नररु धर्म-अर्थगळन्नादरू अनुसरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिवर्गयुक्तः प्राज्ञानामारम्भो भरतर्षभ ।  
@@ -890,6 +1037,11 @@ Although thou hast behaved deceitfully towards the Pandavas from their very birt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई मूरन्नू बेरॆ बेरॆयागि साधिसुववरन्नु नोडिदरॆ धीररु धर्मवन्नु अनुसरिसुत्तारॆ, मध्यमरु अर्थवन्नु, मत्तु कीळु जनरु बालकरंतॆ कामवन्ने अनुसरिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -921,6 +1073,11 @@ Although thou hast behaved deceitfully towards the Pandavas from their very birt
 If, indeed, all these three cannot be attained, men follow at least virtue and profit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोभदिंद धर्मवन्नु तॊरॆदु काम-अर्थगळ हिंदॆ मात्र होगुववनन्नु इंद्रियगळु नाशपडिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियैः प्राकृतो लोभाद् धर्मं विप्रजहाति यः।  
@@ -946,6 +1103,11 @@ If, indeed, all these three cannot be attained, men follow at least virtue and p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कामार्थगळ बग्गॆ मातनाडुववनू धर्मवन्ने आचरिसबेकु. एकॆंदरॆ अर्थवागली कामवागली ऎंदू धर्मदिंद बेरॆयागिरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामार्थौ लिप्समानस्तु धर्ममेवादितश्चरेत् ।  
@@ -965,6 +1127,11 @@ If, indeed, all these three cannot be attained, men follow at least virtue and p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! धर्मवे त्रिवर्गद उपायवॆंदु हेळुत्तारॆ. एकॆंदरॆ अदक्कॆ तगलिदवनु ऒण हुल्लिगॆ तगलिद बॆंकियंतॆ वृद्धियागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -999,6 +1166,11 @@ If, again, these three are pursued separately, it is seen that they that have th
 they that are neither good nor bad but occupy a middle station, choose profit, which is always the subject of dispute; while they that are fools choose the gratification of desire. The fool that from temptation giveth up virtue and pursueth profit and desire by unrighteous means, is soon destroyed by his senses. He that speaketh profit and desire, should yet practise virtue at the outset, for neither profit nor desire is (really) dissociated from virtue. O king, it hath been said that virtue alone is the cause of the three, for he that seeketh the three, may, by the aid of virtue alone, grow like fire when brought into contact with a heap of dry grass. O bull of Bharata's race, thou seeketh, O sire, by unrighteous means this extensive empire, flourishing with prosperity and well-known to all the monarchs of the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या भरतर्षभ! सर्वराजरल्लि प्रथितवागिरुव, हॆच्चागि बॆळगुत्तिरुव ई अधिराज्यवन्नु अनुपायदिंद आसॆ पडुत्तिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वं तातानुपायेन लिप्ससे भरतर्षभ।  
@@ -1028,6 +1200,11 @@ they that are neither good nor bad but occupy a middle station, choose profit, w
 <details><summary>Ganguli</summary>
 
 O king, he that behaveth falsely towards those that live and conduct themselves righteously, certainly cutteth down his own self, like a forest with an axe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! यारु उत्तमवागि नडॆदुकॊळ्ळुववरॊडनॆ मोसदिंद व्यवहरिसुत्तारो अवरु वनवन्नु कॊडलियिंद हेगो हागॆ तम्मन्नु तावे कडिदुकॊळ्ळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1063,6 +1240,13 @@ O king, he that behaveth falsely towards those that live and conduct themselves 
 One must not seek to confound his understanding whose overthrow one doth not like, for, if one's understanding is confounded, one can never devote his attention to what is beneficial.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सोलन्नु बयसदिरुववनु अवन बुद्धियल्लि ऒडकन्नु तंदुकॊळ्ळबारदु. एकॆंदरॆ अविच्छिन्न बुद्धियुळ्ळवनिगॆ कल्याणवागुत्तदॆ ऎंदु तिळिदवर अभिप्राय.
+
+भारत! तम्म आत्मवन्नु नियंत्रणदल्लिट्टुकॊंडिरुववरु मूरु लोकगळल्लि यावुदन्नू – अति कीळॆनिसिदुदन्नू – तिरस्करिसुवुदिल्ल. इन्नु आ भरतर्षभरन्नेनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तस्य हि मतिं छिन्द्याद् यस्य नेच्छेत्‌ पराभवम्।  
@@ -1089,6 +1273,13 @@ One must not seek to confound his understanding whose overthrow one doth not lik
 <details><summary>Ganguli</summary>
 
 One that hath his soul under control never, O Bharata, disregardeth anybody in the three worlds,--no, not even the commonest creature, far less those bulls among men, the sons of Pandu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कोपक्कॆ वशनागुववनु सरियावुदु कॆट्टद्द्यावुदु ऎन्नुव बुद्धियन्नु कळॆदुकॊळ्ळुत्तानॆ. भारत! इवॆल्लवन्नू कित्तु हाकबेकु. इदक्कॆ प्रमाणवन्नु नोडु.
+
+ईग अय्या! दुर्जनरॊंदिगिंत पांडवरॊडनॆ सेरिकॊळ्ळुवुदु निन्न श्रेयस्सिनल्लिदॆ. अवरॊंदिगॆ प्रीतियिंदिद्दरॆ निन्न ऎल्ल कामनॆगळन्नू पूरैसिकॊळ्ळुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1128,6 +1319,11 @@ One that hath his soul under control never, O Bharata, disregardeth anybody in t
 He that surrendereth himself to the influence of anger loseth his sense of right and wrong. Rank growth must always be cut off.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! पांडवरु गॆद्दिरुव ई भूमियन्नु भोगिसुवाग नीनु पांडवरन्नु हिंदॆ हाकि अन्यर बॆंबलवन्नु केळुत्तिरुवॆयल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैर्हि सम्प्रीयमाणस्त्वं सर्वान् कामानवाप्स्यसि।  
@@ -1165,6 +1361,11 @@ He that surrendereth himself to the influence of anger loseth his sense of right
 Behold, O Bharata, this is the proof. At present, O sire, union with the sons of Pandu is better for thee than thy union with the wicked. If thou makest peace with them, thou mayst obtain the fruition of all thy wishes. O best of kings, while enjoying the kingdom that has been founded by the Pandavas, thou seekest protection from others, disregarding the Pandavas themselves. Reposing the cares of thy state on Dussasana, Durvisaha, Karna, and Suvala's son, thou desirest the continuance of thy prosperity, O Bharata. These, however, are far inferior to the Pandavas in knowledge, in virtue, in capacity for acquiring wealth, and in prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! दुःशासन, दुर्विषह, कर्ण-सौबलरिगॆ ई ऐश्वर्यवन्नु कॊट्टु इन्नू बॆळॆयलु इच्छिसुत्तिरुवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासने दुर्विषहे कर्णे चापि ससौबले ॥ ४५ ॥  
@@ -1194,6 +1395,11 @@ Behold, O Bharata, this is the proof. At present, O sire, union with the sons of
 <details><summary>Ganguli</summary>
 
 Indeed, O Bharata, (let alone the four I have mentioned) all these kings together, with thee at their head, are incapable of even looking at the face of Bhima, when angry, on the field of battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! निनगू पर्याप्तरागिल्लदे इरुव इवरु ज्ञानदल्लि, धर्म-अर्थगळल्लि, विक्रमदल्लि पांडवरिगिंतलू अपर्याप्तरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1227,6 +1433,11 @@ Indeed, O Bharata, (let alone the four I have mentioned) all these kings togethe
 O sire, this force consisting of all the kings of the earth is, indeed, at thy elbow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्नन्नू सेरि ई ऎल्ल राजरू युद्धदल्लि क्रुद्धनागिरुव भीमसेनन मुखवन्नु नोडलू समर्थरिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हीमे सर्वराजानः पर्याप्ताः सहितास्त्वया ॥ ४७ ॥  
@@ -1258,6 +1469,11 @@ O sire, this force consisting of all the kings of the earth is, indeed, at thy e
 <details><summary>Ganguli</summary>
 
 There are also Bhishma, and Drona, and this Karna, and Kripa, and Bhurisrava, and Somadatta, and Aswatthaman, and Jayadratha. All these together are incapable of fighting against Dhananjaya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! ई समग्र पार्थिव बलवू निन्नल्लिदॆ. इल्लि भीष्मनिद्दानॆ. द्रोणनिद्दानॆ. हागॆये कर्णनू इद्दानॆ. सौमदत्ति भूरिश्रव, अश्वत्थामा मत्तु जयद्रथरिद्दारॆ. आदरॆ इवरॆल्लरू धनंजयन विरुद्ध होराडलु अशक्तरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1297,6 +1513,11 @@ Indeed, Arjuna is incapable of being vanquished in battle even by all the gods, 
 Show me a single man who will defeat that Arjuna, by defeating whom alone victory may be thine?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ कृद्धनाद अर्जुननु ऎल्लरिगू अजेय. सुरासुररिगू, मनुष्यरिगू, गंधर्वरिगू अवनन्नु मीरिसलु साध्यविल्ल. युद्धदल्लिरुव मनस्सन्नु तॆगॆदुहाकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजेयो ह्यर्जुनः संख्ये सर्वैरपि सुरासुरैः।  
@@ -1324,6 +1545,11 @@ Show me a single man who will defeat that Arjuna, by defeating whom alone victor
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+समरदल्लि अर्जुननन्नु ऎदुरिसि ऒळ्ळॆयदागि मनॆगॆ हिंदिरुगिरुव यारादरू बलशाली पुरुष पार्थिवनन्नु नोडिद्देवॆये?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृश्यतां वा पुमान् कश्चित् समग्रे पार्थिवे बले।  
@@ -1343,6 +1569,11 @@ Show me a single man who will defeat that Arjuna, by defeating whom alone victor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! जनक्षयदल्लि प्रयोजनवेनिदॆ? अवनन्नु गॆद्दु निनगॆ गॆलुवन्नु तरुव यारादरू ऒब्ब पुरुषनु निनगॆ तोरिदरॆ हेळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1380,6 +1611,11 @@ Show me a single man who will defeat that Arjuna, by defeating whom alone victor
 Who will encounter that son of Pandu in battle, who had vanquished all the celestials with the Gandharvas, Yakshas and Pannagas at Khandavaprastha?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+खांडवप्रस्थदल्लि गंधर्वरॊंदिगॆ, यक्ष-असुर-पन्नगरॊंदिगॆ बंदिद्द देवतॆगळन्नु सोलिसिद अवनॊडनॆ याव मानवनु ताने युद्धमाडुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः स देवान् सगन्धर्वान् सयक्षासुरपन्नगान्।  
@@ -1399,6 +1635,11 @@ Who will encounter that son of Pandu in battle, who had vanquished all the celes
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विराटनगरदल्लि नडॆद महदद्भुतवन्नु केळिद्देवल्ल! ऒब्बने बहुसेनॆगॆ पर्याप्तनादनु. अदे निदर्शन.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1424,6 +1665,11 @@ Who will encounter that son of Pandu in battle, who had vanquished all the celes
 <details><summary>Ganguli</summary>
 
 Then also the marvellous account that is heard of what happened at Virata's city, touching that encounter between one and many, is sufficient proof of this, Hopest thou to vanquish in battle Arjuna who when excited with rage is invincible, irresistible, ever-victorious, and undeteriorating Arjuna, that hero, who gratified the God of gods, Siva himself in fight? With myself again as his second when that son of Pritha will rush to the field of battle against an enemy, who is there that is competent to challenge him then?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु अजेयनू, अनाधृष्यनू आद जिष्णु अच्युत वीर अर्जुननन्नु समरदल्लि गॆल्लुव भरवसॆयन्निट्टुकॊंडिरुवॆयल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1459,6 +1705,11 @@ Then also the marvellous account that is heard of what happened at Virata's city
 Can Purandara himself do so?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुनः नन्न सहायदिंद बरुव पार्थनन्नु यारु ऎदुरिसलु अर्हरागिद्दारॆ? साक्षात् पुरंदरनु युद्धदल्लि ऎदुरिसबल्लने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मद् द्वितीयं पुनः पार्थं कः प्रार्थयितुमर्हति।  
@@ -1490,6 +1741,11 @@ Can Purandara himself do so?
 He that would vanquish Arjuna in battle would support the Earth on his arms, consume in rage the whole population of the Earth, and hurl the very gods from heaven. Look at thy sons, thy brothers, kinsmen, and other relatives.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननन्नु समरदल्लि जयिसुववनु तन्न बाहुगळिंद भूमियन्नु ऎत्ति हिडियबल्लनु, क्रोधदिंद ई प्रजॆगळन्नु सुट्टुहाकबल्लनु मत्तु दिवदिंद देवतॆगळन्नु बीळिसबल्लनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाहुभ्यामुद्वहेद् भूमिं दहेत् क्रुद्ध इमाः प्रजाः।  
@@ -1515,6 +1771,11 @@ He that would vanquish Arjuna in battle would support the Earth on his arms, con
 Let not these chiefs of Bharata's race all perish on thy account.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! निन्निंदागि निन्न ई पुत्ररु, सहोदररु, कुलबांधवरु, संबंधिगळू विनाशहॊंददंतॆ नोडिको!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य पुत्रांस्तथा भ्रातॄञ्ज्ञातीन् सम्बन्धिनस्तथा।  
@@ -1538,6 +1799,11 @@ Let not these chiefs of Bharata's race all perish on thy account.
 <details><summary>Ganguli</summary>
 
 Let not the race of Kauravas be exterminated or reduced. O king, let not people say that thou art the exterminator of thy race and the destroyer of its achievements.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! कौरवर ई कुलवु निर्विशेषवागदिरलि अथवा क्षीणिसदिरलि! निन्नन्नु कुलघ्न मत्तु कीर्तिनाशकनॆंदु करॆयदिरलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1567,6 +1833,11 @@ Those mighty car-warriors, the Pandavas (if peace be made) will install thee as 
 Do not, O sire, disregard the prosperity that is awaiting thee and is sure to come.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महारथिगळु निन्नन्ने युवराजनन्नागि स्थापिसुत्तारॆ. मत्तु निन्न तंदॆ धृतराष्ट्रनु ई महाराज्यद जनेश्वरनागिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वामेव स्थापयिष्यन्ति यौवराज्ये महारथाः।  
@@ -1586,6 +1857,11 @@ Do not, O sire, disregard the prosperity that is awaiting thee and is sure to co
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! निनगागि कादुकॊंडिरुव, खंडितवागियू बरलिरुव श्रीयन्नु अवमानिसबेड! पार्थरिगॆ अर्धवन्नु कॊट्टु महा श्रीयन्नु पडॆयुत्तीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1612,6 +1888,11 @@ Do not, O sire, disregard the prosperity that is awaiting thee and is sure to co
 Giving to the sons of Pritha half the kingdom, win thou great prosperity. Making peace with the Pandavas and acting according to the counsels of thy friends, and rejoicing with them, thou art sure to obtain what is for thy good for ever and ever.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरॊंदिगॆ शांतियन्नु माडिकॊंडु सुहृदयर मातिनंतॆ माडि, मित्ररिगू संतोष तरुत्तीयॆ मत्तु चिरवाद रक्षणॆयन्नु पडॆयुत्तीयॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवैः संशमं कृत्वा कृत्वा च सुहृदां वचः।  
@@ -1621,6 +1902,11 @@ Giving to the sons of Pritha half the kingdom, win thou great prosperity. Making
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘पाण्डवोंके साथ संधि करके और अपने हितैषी सुहृदोंकी बात मानकर मित्रोंके साथ प्रसन्नता-पूर्वक रहते हुए तुम दीर्घकालतक कल्याणके भागी बने रहोगे’॥६२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि भगवद्वाक्यदल्लि नूराइप्पत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

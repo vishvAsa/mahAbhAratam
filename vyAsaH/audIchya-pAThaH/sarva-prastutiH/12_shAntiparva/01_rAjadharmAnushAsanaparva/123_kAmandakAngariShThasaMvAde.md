@@ -14,6 +14,11 @@ title_full = "123 त्रिवर्गका विचार तथा प�
 
 त्रिवर्गका विचार तथा पापके कारण पदच्युत हुए राजाके पुनरुत्थानके विषयमें आंगरिष्ठ और कामन्दकका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+त्रिवर्गद विचार मत्तु पापद कारणदिंदागि पदच्युतनाद राजन पुनरुत्थानद विषयदल्लि अंगारिष्ट मत्तु कामंदर संवाद (1-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "123 त्रिवर्गका विचार तथा प�
 "Yudhishthira said, 'I wish, O sire, to hear the settled conclusions on the subject of Virtue, Wealth, and Pleasure. Depending upon which of these does the course of life proceed? What are the respective roots of Virtue, Wealth, and Pleasure? What are again the results of those three? They are sometimes see n to mingle with one another, and sometimes to exist separately and independently of one another.'
 
 "Bhishma said, 'When men in this world endeavour with good hearts to achieve Wealth with the aid of Virtue, then those three, viz., Virtue, Wealth, and Pleasure, may be seen to co-exist in a state of union in respect of time, cause, and action. Wealth has its root in Virtue, and Pleasure is said to be the fruit of Wealth. All the three again have their root in Will. Will is concerned with objects. All objects, again, in their entirety, exist for gratifying the desire of enjoyment. Upon these then does the aggregate of three depend.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “तात! धर्मार्तकामगळ कुरितु निश्चयवन्नु केळबयसुत्तेनॆ. एकॆंदरॆ लोकयात्रॆयु संपूर्णवागि ई मूररल्लि प्रतिष्ठितवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ _युधिष्ठिरने पूछा—_ तात! मैं धर�
 Entire abstraction from all objects is Emancipation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मार्थकामगळ मूलवु यावुदु? अवुगळ उत्पत्तिगॆ कारणर्यारु? अवु एकॆ कॆलवॊम्मॆ ऒंदागिये इरुत्तवॆ मत्तु इन्नॊम्मॆ बेरॆ बेरॆयागिरुत्तवॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मार्थकामाः किंमूलास्त्रयाणां प्रभवश्च कः।  
@@ -103,6 +118,13 @@ Entire abstraction from all objects is Emancipation.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “यावाग जनरु सुमनसरागिद्दु अर्थनिश्चयवन्नु माडि काल-कारण-अनुष्ठानगळु ऒदगिरुवाग आ मूरू ऒंदागिरुत्तवॆ. [^bmr_12_123_123_1]
+
+[^bmr_12_123_123_1]: लोके धर्मार्थनिश्चये। (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा ते स्युः सुमनसो लोके धर्मार्थनिश्चये।  
@@ -127,6 +149,13 @@ _भीष्मजीने कहा—_ राजन्! संसारम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्थक्कॆ धर्मवे मूल. कामवु अर्थद फलवॆंदु हेळल्पट्टिदॆ. आदरॆ इवक्कॆ संकल्पवे मूलकारणवु. मत्तु संकल्पवु विषयात्मवु. [^bmr_12_123_123_2]
+
+[^bmr_12_123_123_2]: धर्ममूलः सदैवार्थः (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -158,6 +187,11 @@ _भीष्मजीने कहा—_ राजन्! संसारम�
 It is said that Virtue is sought for the protection of the body, and Wealth is for the acquisition of Virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल विषयगळू संपूर्णवागि इंद्रियगळ उपभोगक्कागिये इवॆ. इवे त्रिवर्गद मूलवागिवॆ. इवुगळिंद निवृत्तिये मोक्षवॆनिसिकॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विषयाश्चैव कार्त्स्न्येन सर्व आहारसिद्धये।  
@@ -181,6 +215,11 @@ It is said that Virtue is sought for the protection of the body, and Wealth is f
 <details><summary>Ganguli</summary>
 
 Pleasure is only the gratification of the senses. All the three have, therefore, the quality of Passion. Virtue, Wealth, and Pleasure, when sought for the sake of heaven or such other rewards, are said to be remote because the rewards themselves are remote. When sought, however, for the sake of Knowledge of Self, they are said to be proximate. One should seek them when they are of such a character.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मदिंद शरीरद रक्षणॆयागुत्तदॆ. धर्मद उपार्जनॆगागिये अर्थवन्नु बयसुत्तेवॆ. रतिफलवन्नु कॊडुवुदु काम. इवॆल्लवू रजोगुणस्वरूपवागिरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -207,6 +246,13 @@ Pleasure is only the gratification of the senses. All the three have, therefore,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सन्निहितवागिरुव धर्मार्थकामगळन्नु तनगॆ हितवागुव रीतियल्लि सेविसबेकु. मनस्सिनिंद धर्मार्थकामगळन्नु त्यजिसबारदु. तपस्सिनिंदलू विचारपरतॆयिंदलू इवुगळिंद मुक्तरागबेकु[^bmr_12_123_123_3].
+
+[^bmr_12_123_123_3]: धर्मार्थकामगळन्नु आसक्तिरहितनागि फलत्यागद मूलक सेविसबेकु (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +282,13 @@ Pleasure is only the gratification of the senses. All the three have, therefore,
 <details><summary>Ganguli</summary>
 
 One should not cast them off even mentally. If Virtue, Wealth, and Pleasure are to be abandoned, one should abandon them when one has freed one's self by ascetic penances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मार्थकामगळल्लिरुव श्रेष्ठबुद्धियु मोक्षदल्लिये इद्दिद्दरॆ अदन्नु क्षणदल्लिये पडॆदुकॊळ्ळबहुदागित्तु. आदरॆ निकृष्टबुद्धियिरुववनु तन्न बुद्धियिंद इदन्नु तिळिदुकॊंडिरुवुदिल्ल. [^bmr_12_123_123_4]
+
+[^bmr_12_123_123_4]: बुद्ध्या बुद्धिरिहार्थेन तदज्ञाननिकृष्टया। (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -295,6 +348,13 @@ The aim of the triple aggregate is towards emancipation. Would that man could ob
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+फलापेक्षॆये धर्मद मल. कूडिडुवुदे अर्थद मल. संप्रमोदवे कामद मल. आदरॆ इवुगळ स्वगुणगळे फलापेक्षॆ, कूडिदुवुदु मत्तु संप्रमत्तनागिरुवुदु. [^bmr_12_123_123_5]
+
+[^bmr_12_123_123_5]: इदक्कॆ मॊदलु ई ऒंदु श्लोकविदॆ: अर्थार्थमन्यद्भवति विपरीतमथापरम्। अनर्थार्थमवप्यार्थमन्यत्राद्योपकारकम्।।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपध्यानमलो धर्मो मलोऽर्थस्य निगूहनम्।  
@@ -325,6 +385,11 @@ The aim of the triple aggregate is towards emancipation. Would that man could ob
 There is again a contrary opinion (for some say that Wealth is earned through chance or birth or like causes). In some instances, Wealth acquired has been productive of evil. Other things again that Wealth (such as fasts and vows) have led to the acquisition of Virtue. As regards this topic, therefore, a dullard whose understanding has been debased by ignorance, never succeeds in acquiring the highest aim of Virtue and Wealth, viz., Emancipation. Virtue's dross consists in the desire of reward; the dross of Wealth consists in hoarding it; when purged of these impurities, they are productive of great results. In this connection is cited the narrative of the discourse that look place in days of old between Kamandaka and Angaristha. One day, king Angaristha, having waited for the opportunity, saluted the Rishi Kamandaka as he was seated at his ease and asked him the following questions, 'If a king, forced by lust and folly, commits sin for which he afterwards repents, by what acts, O Rishi, can those sins be destroyed?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद कामंद मत्तु अंगारिष्ठर नडुविन संवदवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -349,6 +414,11 @@ There is again a contrary opinion (for some say that Wealth is earned through ch
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप अंगारिष्ठनु कुळितिद्द कामंदऋषियन्नु नमस्करिसि समयवु बंदॊदगिदॆयॆंदु भाविसि, केळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -388,6 +458,11 @@ If again a man impelled by ignorance, does what is sinful in the belief that he 
 [^g12_12_123_2_n4]: Dharmadinkamanaishthikan, i.e., having Dharma for the first and Karna for the last, hence Virtue, Wealth and Pleasure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ऋषे! काममोहगळ बलदिंद सॆळॆयल्पट्टु राजनु पापगळन्नु माडुत्तानॆ. अवनु याव प्रायश्चित्तवन्नु माडिकॊंडु तन्न पापवन्नु होगलाडिसिकॊळ्ळबहुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः पापं कुरुते राजा काममोहबलात्कृतः।  
@@ -418,6 +493,11 @@ If again a man impelled by ignorance, does what is sinful in the belief that he 
 "Kamandaka said, 'That man who, abandoning Virtue and Wealth pursues only Pleasure, reaps as the consequence of such conduct the destruction of his intelligence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अज्ञानदिंद अधर्मवन्नु धर्मवॆंदे तिळिदु आचरिसुत्तिरुव लोक विख्यातनादवनन्नु राजनु हेगॆ अधर्मदिंद तडॆयबेकु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मं धर्म इति च योऽज्ञानादाचरेन्नरः।  
@@ -442,6 +522,11 @@ If again a man impelled by ignorance, does what is sinful in the belief that he 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कामंदनु हेळिदनु: “धर्मार्थगळन्नु बिट्टु कामवन्ने अनुसरिसुववनु धर्मार्थपरित्यागदिंदागि प्रज्ञॆयन्ने कळॆदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -480,6 +565,11 @@ _कामन्दकने कहा—_ राजन्! जो धर्म 
 The destruction of intelligence is followed by heedlessness that is at once destructive of both Virtue and Wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रज्ञानाशवे मोह. अदु धर्मार्थगळॆरडन्नू नाशमाडुत्तदॆ. अदरिंद नास्तिकतॆयू दुराचारगळू हुट्टुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रज्ञानाशात्मको मोहस्तथा धर्मार्थनाशकः ।  
@@ -506,6 +596,11 @@ The destruction of intelligence is followed by heedlessness that is at once dest
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दुराचारिगळन्नु मत्तु दुष्टरन्नु राजनु नियंत्रिसदे इद्दरॆ मनॆयॊळगॆ हावु हॊक्किकॊंडरॆ हेगो हागॆ जनरु उद्विग्नरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुराचारान् यदा राजा प्रदुष्टान् न नियच्छति।  
@@ -531,6 +626,13 @@ The destruction of intelligence is followed by heedlessness that is at once dest
 From such heedlessness proceed dire atheism and systematic wickedness of conduct. If the king does not restrain those wicked men of sinful conduct, all good subjects then live in fear of him like the inmate of a room within which a snake has concealed itself. The subjects do not follow such a king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंथह राजनन्नु ब्राह्मणरू साधुगळू अनुसरिसुवुदिल्ल. अवनु वध्यनॆंदु निर्णयिसि अवरे अवनन्नु नाशगॊळिसुत्तारॆ. [^bmr_12_123_123_6]
+
+[^bmr_12_123_123_6]: संशयमाप्नोति (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रजा नानुवर्तन्ते ब्राह्मणा न च साधवः।  
@@ -550,6 +652,11 @@ From such heedlessness proceed dire atheism and systematic wickedness of conduct
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ वधिसल्पडदिद्दरू अवनु राजपदवियिंद भ्रष्टनागि दुःखद जीवनवन्नु जीविसुत्तानॆ. भ्रष्टनादनंतरवू अवनु जीविसिद्दरॆ आ जीवनवु अवनिगॆ स्पष्ट मरणवागिये परिणमिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -574,6 +681,11 @@ From such heedlessness proceed dire atheism and systematic wickedness of conduct
 <details><summary>Ganguli</summary>
 
 Brahmanas and all pious persons also act in the same way. As a consequence the king incurs great danger, and ultimately the risk of destruction itself. Overtaken by infamy and insult, he has to drag on a miserable existence. A life of infamy, however, is equal to death. Men learned in the scriptures have indicated the following means for checking sin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंतह संदर्भदल्लि राजनु पापक्कॆ पश्चात्ताप पडबेकु. वेदगळ अध्ययन माडबेकु मत्तु ब्राह्मणरन्नु सत्करिसबेकु ऎंदु आचार्यरु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -606,6 +718,11 @@ Brahmanas and all pious persons also act in the same way. As a consequence the k
 The king should always devote himself to the study of the three Vedas. He should respect the Brahmanas and do good offices unto them. He should be devoted to righteousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मदल्लिये महामनस्सन्निडबेकु. महाकुलद कन्यॆयॊंदिगॆ विवाहवागबेकु. मनस्विगळू क्षयायुक्तरू आद ब्राह्मणरन्नु सेविसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महामना भवेद् धर्मे विवहेच्च महाकुले।  
@@ -631,6 +748,11 @@ The king should always devote himself to the study of the three Vedas. He should
 He should make alliance (of marriage) with high families. He should wait upon high-minded Brahmanas adorned with the virtue of forgiveness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीरिनल्लि निंतु जपिसबेकु. प्रसन्नवदननागिरबेकु. धर्मार्वितर सहवासवन्नु माडबेकु. पापिष्ठरन्नु देशद हॊरहाकबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जपेदुदकशीलः स्यात् सततं सुखमास्थितः।  
@@ -650,6 +772,11 @@ He should make alliance (of marriage) with high families. He should wait upon hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुमधुर मातुगळिंद मत्तु उत्तम कर्मगळिंद ऎल्लरन्नू प्रसन्नगॊळिसबेकु. इतरर गुणगळन्नु कॊंडाडुत्ता ऎल्लरॊडनॆयू नानु निम्मवनागिद्देनॆ ऎंदु हेळिकॊळ्ळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -674,6 +801,11 @@ He should make alliance (of marriage) with high families. He should wait upon hi
 <details><summary>Ganguli</summary>
 
 He should perform ablutions and recite sacred mantras and thus pass his time happily.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आचरिसुववनु क्षिप्रवागि अपापियागुत्तानॆ म्त्तु बहुजनर सन्मानक्कॆ पात्रनागुत्तानॆ. इदरिंद कठोर पापगळन्नु माडिद्दरू अदन्नु उपशमनगॊळिसबहुदु. अदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -701,6 +833,11 @@ He should perform ablutions and recite sacred mantras and thus pass his time hap
 Banishing all wicked subjects from himself and his kingdom, he should seek the companionship of virtuous men. He should gratify all persons by speeches or good acts. He should say unto all--'I am yours,'--proclaim the virtues of even his foes. By pursuing such conduct he may soon cleanse himself of his sins and win the high regard of all. Without doubt, by conduct such as this all his sins will be destroyed. Thou shouldst accomplish all those high duties which thy seniors and preceptors would indicate. Thou art sure to obtain great blessing through the grace of thy seniors and preceptors.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुवे परम धर्मवु. अवनु हेळिद हागॆ माडु. गुरुजनर कृपॆयिंदले नीनु परम श्रेयस्सन्नु पडॆदुकॊळ्ळुत्तीयॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरवो हि परं धर्मं यं ब्रूयुस्तं तथा कुरु।  
@@ -710,6 +847,11 @@ Banishing all wicked subjects from himself and his kingdom, he should seek the c
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! गुरुजन तुम्हारे लिये जिस उत्तम धर्मका उपदेश करें, उसका उसी रूपमें पालन करो। गुरुजनोंकी कृपासे तुम परम कल्याणके भागी होओगे॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि शांति पर्वदल्लि राजधर्म पर्वदल्लि कामांदकांगरिष्टसंवाद ऎन्नुव नूराइप्पत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

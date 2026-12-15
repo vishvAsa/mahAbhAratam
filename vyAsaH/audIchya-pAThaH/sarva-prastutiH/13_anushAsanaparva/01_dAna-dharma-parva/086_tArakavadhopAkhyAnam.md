@@ -14,6 +14,11 @@ title_full = "086 कार्तिकेयकी उत्पत्ति, �
 
 कार्तिकेयकी उत्पत्ति, पालन-पोषण और उनका देवसेनापति-पदपर अभिषेक, उनके द्वारा तारकासुरका वध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कार्तिकेयन उत्पत्ति, पालनॆ-पोषणॆ मत्तु देवसेनापत्याभिषेक, तारकवधॆ (1-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "086 कार्तिकेयकी उत्पत्ति, �
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Thou hast, O grandsire, discoursed to me, in detail on the merits that attach to the gift of gold agreeably with the ordinances laid down in the scriptures as indicated in the auditions of the Veda. Thou hast also narrated what the origin is of gold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! सुवर्णवन्नु विधिवत्तागि दानमाडुवुदरिंद दॊरॆयुव फलगळन्नू श्रुतिलक्षणगळन्नू विस्तारवागि हेळिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _युधिष्ठिरने पूछा—_ पितामह! सु�
 Do thou tell me now how Taraka met with destruction. Thou hast said, O king, that Asura had become unslayable by the gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव कारणदिंद सुवर्णद उत्पत्तियायितु ऎन्नुवुदन्नू हेळिद्दीयॆ. तारकनु हेगॆ निधननादनु ऎन्नुवुदन्नु ननगॆ हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्तु कारणमुत्पत्तेः सुवर्णस्य प्रकीर्तितम्।  
@@ -87,6 +102,11 @@ Do thou tell me now how Taraka met with destruction. Thou hast said, O king, tha
 <details><summary>Ganguli</summary>
 
 Do thou tell me in detail how his destruction was brought about.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! देवतॆगळिगू अवनु अवध्य ऎंदु नीनु हेळिद्दॆ. आदरॆ अवन मृत्युवु हेगायितॆंदु विस्तारवागि हेळिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -120,6 +140,11 @@ Do thou tell me in detail how his destruction was brought about.
 O perpetuator of Kuru's race, I desire to hear this from thee. I mean the details of Taraka's slaughter. Great is my curiosity to hear the narrative.'
 
 "Bhishma said, 'The gods and the Rishis, O monarch, reduced to great distress (by Taraka's prowess and the conduct of Ganga in casting off Agni's seed), urged the six Krittikas to rear that child. Amongst the celestial ladies there were none, save these, that could, by their energy, bear the seed of Agni in their wombs. The god of fire became exceedingly gratified with those goddesses for their readiness to sustain the conception caused by the cast off seed of Agni which was endued with his own high energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुकुलोद्वह! तारक वधॆय कुरितु संपूर्णवागि तत्त्वतः केळबयसुत्तेनॆ. अदर कुरितु ननगॆ परम कुतूहलवुंटागिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -158,6 +183,11 @@ O perpetuator of Kuru's race, I desire to hear this from thee. I mean the detail
 When the energy of Agni, O king, was divided into six portions and placed within the channels (leading to the womb), the six Krittikas began to nourish the portion that each held in her womb.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजेंद्र! तम्म कॆलसवु आगलिल्लवॆंदु तिळिद देवतॆगळु मत्तु ऋषिगळु गंगॆयु तॊरॆदिद्द गर्भवन्नु पॊरॆयुवंतॆ कृत्तिकॆयरन्नु प्रचोदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विपन्नकृत्या राजेन्द्र देवता ऋषयस्तथा।  
@@ -182,6 +212,11 @@ _भीष्मजीने कहा—_ राजेन्द्र! जब �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जातवेदसन ओजस्सिनिंदाद आ गर्भवन्नु धरिसलु देवतॆगळल्लि यारॊब्बरू शक्तरागिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +248,11 @@ _भीष्मजीने कहा—_ राजेन्द्र! जब �
 As the high-souled Kumara, however, began to grow within their wombs, their bodies being afflicted by his energy, they failed to obtain peace anywhere (in heaven or on earth). Filled with energy as their bodies were, the time at last came for delivery.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न तेजस्विसर्गदिंद मत्तु परम वीर्यदिंद युक्तवाद आ गर्भवन्नु धरिसिदुदक्कागि आ आरु कृत्तिकॆयर कुरितु पावकनु प्रीतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षण्णां तासां ततः प्रीतः पावको गर्भधारणात्।  
@@ -237,6 +277,11 @@ As the high-souled Kumara, however, began to grow within their wombs, their bodi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आरु कृत्तिकॆयरू जातवेदसन आ गर्भवन्नु पोषिसिदरु. प्रभो! अग्निय आ तेजस्सु ऎल्लवू आरु मार्गगळल्लि अवरल्लि प्रतिष्ठितगॊंडित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -274,6 +319,11 @@ As the high-souled Kumara, however, began to grow within their wombs, their bodi
 All of them, it so happened, O prince of men, delivered at the same time. Though held in six different wombs, yet all the portions, as they came out, united into one. The goddess Earth held the child, taking it up from a heap of gold. Verily, the child, endued with excellent form, blazed with splendour even like the god of Fire. Of beautiful features, he began to grow in a delightful forest of reeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बॆळॆयुत्तिरुव आ महात्म कुमारन तेजस्सिनिंद परितपिसिद कृत्तिकॆयरिगॆ स्वल्पवू नॆम्मदियागिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ता वर्धमानस्य कुमारस्य महात्मनः।  
@@ -299,6 +349,11 @@ All of them, it so happened, O prince of men, delivered at the same time. Though
 The six Krittikas beheld that child of theirs looking like the morning sun in splendour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरर्षभ! आग अंगांगगळु तेजस्सिनिंद तुंबिद्द कृत्तिकॆयरु समय बंदाग ऎल्लरू ऒट्टिगे आ गर्भक्कॆ जन्मवित्तरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तेजःपरीताङ्‌ग्यः सर्वाः काल उपस्थिते।  
@@ -319,6 +374,13 @@ The six Krittikas beheld that child of theirs looking like the morning sun in sp
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आरु अधिष्ठानगळल्लि बॆळॆदिद्द आ गर्भवु हुट्टुत्तले ऒंदायितु. सुवर्णद समीपदल्लिद्द शिशुवन्नु पृथ्वियु प्रतिग्रहिसिदळु. [^bmr_13_086_86_1]
+
+[^bmr_13_086_86_1]: कार्तस्वरसमीपतः।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तं षडधिष्ठानं गर्भमेकत्वमागतम् ।  
@@ -338,6 +400,11 @@ The six Krittikas beheld that child of theirs looking like the morning sun in sp
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पावकप्रभॆयिंद बॆळगुत्तिद्द आ गर्भवु दिव्य सुंदर देहवन्नु धरिसि दिव्य शरवणवन्नु आश्रयिसि बॆळॆयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -364,6 +431,13 @@ The six Krittikas beheld that child of theirs looking like the morning sun in sp
 Filled with affection for him,--indeed, loving him very much,--they began to rear him with the sustenance of their breasts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अग्निसमद्युति बालकन्नु कृत्तिकॆयरु नोडिदरु. अवन मेलॆ स्नेहवु हुट्टलु अवरु सौहार्दतॆयिंद स्तनगळन्नु सुरिसि अवनन्नु पोषिसिदरु. [^bmr_13_086_86_2]
+
+[^bmr_13_086_86_2]: अर्कसमद्युतिम्।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददृशुः कृत्तिकास्तं तु बालमर्कसमद्युतिम्।  
@@ -387,6 +461,11 @@ Filled with affection for him,--indeed, loving him very much,--they began to rea
 <details><summary>Ganguli</summary>
 
 In consequence of his having been born of the Krittikas and reared by them, he came to be known throughout the three worlds as Kartikeya. Having sprung from the seed which had fallen off from Rudra he was named Skanda, and because of his birth in the solitude of a forest of reeds he came to be called by the name of Guha (the secret-born).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवनु त्रैलोक्य सचराचरगळल्लि कार्तिकेयनॆंदादनु. स्कलनदिंद स्कंदनॆंदादनु मत्तु गुहावासदिंद गुहनॆंदादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -416,6 +495,11 @@ In consequence of his having been born of the Krittikas and reared by them, he c
 <details><summary>Ganguli</summary>
 
 The gods numbering three and thirty, the points of the compass (in their embodied forms) together with the deities presiding over them, and Rudra and Dhatri and Vishnu and Yama and Pushan and Aryaman and Bhaga, and Angas and Mitra and the Sadhyas and Vasava and the Vasus and the Aswins and the Waters and the Wind and the Firmament and Chandramas and all the Constellations and the Planets and Surya, and all the Ricks and Samans and Yajuses in their embodied forms, came there to behold that wonderful child who was the son of the deity of blazing flames.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग मूवत्मूरु देवतॆगळू, दशदिक्कुगळू, दिक्पालकरू, रुद्र-ब्रह्म-विष्णुवू, यज्ञ, पूष, आर्यमा, भग, अंश, मित्र, साध्यरु, वसुगळु, वासव, अश्विनियरु, आप, वायु, नभ, चंद्र, नक्षत्रगळु, ग्रहगळु, रवि, प्रत्येक भूतगळु, अन्य देवार्पणगळु अग्निय मग कुमारनन्नु नोडलु अल्लिगॆ आगमिसिदरु. ऋषिगळु अवनन्नु स्तुतिसिदरु मत्तु गंधर्वरु अवनिगॆ जयकारमाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -456,6 +540,11 @@ The gods numbering three and thirty, the points of the compass (in their embodie
 The Rishis uttered hymns of praise and the Gandharvas sang in honour of that child called Kumara of six heads, twice six eyes, and exceedingly devoted to the Brahmanas. His shoulders were broad, and he had a dozen arms, and the splendour of his person resembled that of fire and Aditya. As he lay stretched on a clump of heath, the gods with the Rishis, beholding him, became filled with great delight and regarded the great Asura as already slain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हन्नॆरडु कण्णुगळिद्द, स्थूल हॆगलुगळ, हन्नॆरडु भुजगळ, अग्नि-आदित्यवर्चस, शरवणगळ मेलॆ मलगिद्द द्विजप्रिय षडानन कुमारनन्नु नोडि ऋषिगळॊंदिगॆ देवतॆगळु परम हर्षितरादरु मत्तु असुरनु हतनादनॆंदे तिळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषयस्तुष्टुवुश्चैव गन्धर्वाश्च जगुस्तथा ।  
@@ -480,6 +569,11 @@ The Rishis uttered hymns of praise and the Gandharvas sang in honour of that chi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग देवतॆगळु अवनिगॆ प्रियवाद ऎल्लवन्नू माडिदरु. आडुत्तिद्द अवनिगॆ आटिगॆगळन्नु पक्षिगळू तंदुकॊट्टवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रीडतः क्रीडनीयानि ददुः पक्षिगणाश्च ह।  
@@ -503,6 +597,13 @@ The Rishis uttered hymns of praise and the Gandharvas sang in honour of that chi
 <details><summary>Ganguli</summary>
 
 The deities then began to bring him diverse kinds of toys and articles that could amuse him. As he played like a child, diverse kinds of toys and birds were given unto him. Garuda of excellent feathers gave unto him a child of his, viz., a peacock endued with plumes of variegated hue. The Rakshasas gave unto him a boar and a buffalo. Aruna himself gave him a cock of fiery splendour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुपर्णनु अवनिगॆ विचित्र रॆक्कॆगळिद्द तन्न पुत्र मयूरनन्नु कॊट्टनु. राक्षसरु अवनिगॆ वराह-महिषगळन्नु कॊट्टरु. [^bmr_13_086_86_3]
+
+[^bmr_13_086_86_3]: पुत्रं (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -530,6 +631,11 @@ The deities then began to bring him diverse kinds of toys and articles that coul
 Chandramas gave him a sheep, and Aditya gave him some dazzling rays of his. The mother of all kine, viz., Surabhi, gave him kine by hundreds and thousands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वयं वरुणनु अवनिगॆ अग्निसंकाश कोळियन्नु कॊट्टनु. चंद्रमनु कुरियन्नू आदित्यनु सुंदर प्रभॆयन्नू कॊट्टरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चन्द्रमाः प्रददौ मेषमादित्यो रुचिरां प्रभाम्।  
@@ -553,6 +659,11 @@ Chandramas gave him a sheep, and Aditya gave him some dazzling rays of his. The 
 <details><summary>Ganguli</summary>
 
 Agni gave him a goat possessed of many good qualities. Ila gave him an abundant quantity of flowers and fruit. Sudhanwan gave him a riding chariot and a car of Kuvara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गोवुगळ मातॆ सुरभियु अवनिगॆ ऒंदु लक्ष गोवुगळन्नु नीडिदळु. अग्नियु गुणोपेत आडन्नू, इलॆयु अनेक फल-पुष्पगळन्नू नीडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -585,6 +696,13 @@ Agni gave him a goat possessed of many good qualities. Ila gave him an abundant 
 <details><summary>Ganguli</summary>
 
 Varuna gave him many auspicious and excellent, products of the Ocean, with some elephants. The chief of the celestials gave him lions and tigers and pards and diverse kinds of feathery denizens of the air, and many terrible beasts of prey and many umbrellas also of diverse kinds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुधन्वनु सुंदर बंडियन्नू विशाल मूकियिरुव रथवन्नू कॊट्टनु. वरुणनु दिव्य आनॆगळन्नू शुभ सर्पगळन्नू नीडिदनु. सुरेंद्रनु अवनिगॆ सिंहगळन्नू, हुलिगळन्नू, चिरतॆगळन्नू, अन्य दंष्ट्रमृगगळन्नू, अनेक क्रूरमृगळन्नू मत्तु विविध चत्रगळन्नू नीडिदनु. राक्षस-असुर संघगळू आ ईश्वरन अनुयायिगळादवु. [^bmr_13_086_86_4]
+
+[^bmr_13_086_86_4]: सगजान् (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -622,6 +740,11 @@ Rakshasas and Asuras, in large bands, began to walk in the train of that puissan
 The generalissimo of the celestial forces grew up and became possessed of great energy and puissance. In time Guha slew Taraka, with his irresistible dart. Verily, Kumara slew the Asura as easily as if in sport.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वर्धिसुत्तिरुव अवनन्नु नोडि तारकनु युद्धक्कॆ आह्वानिसिदनु. अनेक उपायगळिंदलू आ विभुवन्नु संहरिसलु अवनिगॆ साध्यवागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राक्षसासुरसंघाश्च अनुजग्मुस्तमीश्वरम् ॥ २६ ॥  
@@ -656,6 +779,11 @@ The generalissimo of the celestial forces grew up and became possessed of great 
 Having accomplished the destruction of Taraka he re-established the chief of the deities in his sovereignty of the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु आ गुहालयनन्नु सेनापतियन्नागि पूजिसि अवनिगॆ तारकनु माडिद्द दुष्कृत्यगळॆल्लवन्नू वरदिमाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैनापत्येन तं देवाः पूजयित्वा गुहालयम्।  
@@ -675,6 +803,11 @@ Having accomplished the destruction of Taraka he re-established the chief of the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवसेनापति प्रभु महावीर्यनु वर्धिसिदनु मत्तु गुहनु अमोघ शक्तियिंद दानव तारकनन्नु संहरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -699,6 +832,11 @@ Having accomplished the destruction of Taraka he re-established the chief of the
 <details><summary>Ganguli</summary>
 
 Endued with mighty prowess, the celestial generalissimo blazed with beauty and splendour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आडुत्तिद्द आ कुमारनिंद असुरनु हतनागलु ईश्वर सुरेंद्रनु पुनः देवराज्यदल्लि स्थापितनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -726,6 +864,11 @@ Endued with mighty prowess, the celestial generalissimo blazed with beauty and s
 The puissant Skanda became the protector of the deities and did what was agreeable to Sankara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रतापवान् स्कंदनु देवतॆगळ सेनापतियादनु. अवर ईश मत्तु रक्षकनादनु. शंकरनिगू प्रियनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सेनापतिरेवाथ बभौ स्कन्दः प्रतापवान्।  
@@ -751,6 +894,11 @@ The puissant Skanda became the protector of the deities and did what was agreeab
 The illustrious son of Pavaka was endued with a golden form. Verily, Kumara is always the leader of the celestial forces.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवने हिरण्यमूर्ति. भगवंत. पावकि. कुमारनु सदा देवतॆगळ सेनापत्यवन्नु पडॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यमूर्तिर्भगवानेष एव च पावकिः।  
@@ -774,6 +922,11 @@ The illustrious son of Pavaka was endued with a golden form. Verily, Kumara is a
 <details><summary>Ganguli</summary>
 
 Gold is the puissant energy of the god of fire and was born with Kartikeya (from the same seed). Hence is Gold highly auspicious and, as a valuable, is excellent and endued with inexhaustible merit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद सुवर्णवु मंगलकरवु. उत्तम अक्षय रत्नवु. कार्तिकेयनॊंदिगॆ इदु अग्निय परम तेजस्सिनिंद हुट्टितॆंब मतविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -807,6 +960,11 @@ Gold is the puissant energy of the god of fire and was born with Kartikeya (from
 Even thus, O son of Kuru's race, did Vasishtha recite this discourse unto Rama of Bhrigu's race in days of old.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! नराधिप! हीगॆ हिंदॆ वसिष्ठनु रामनिगॆ हेळिद्दनु. आदुदरिंद सुवर्णदानक्कॆ प्रयत्निसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं रामाय कौरव्य वसिष्ठोऽकथयत् पुरा।  
@@ -838,6 +996,11 @@ Even thus, O son of Kuru's race, did Vasishtha recite this discourse unto Rama o
 Do thou, therefore, O king of men, try to make gifts of Gold. By making gifts of Gold, Rama became cleansed of all his sins, and finally attained to a high place in heaven that is unattainable by other men.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रामनु सुवर्णदानवन्नु माडि सर्वकिल्बिषगळिंद विमुक्तनागि त्रिविष्टपदल्लि नररिगॆ सुलभवल्लद महा स्थानवन्नु पडॆदुकॊंडनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामः सुवर्णं दत्त्वा हि विमुक्तः सर्वकिल्बिषैः।  
@@ -847,6 +1010,11 @@ Do thou, therefore, O king of men, try to make gifts of Gold. By making gifts of
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 परशुरामजी सुवर्णका दान करके सब पापोंसे मुक्त हो गये और स्वर्गमें उस महान् स्थानको प्राप्त हुए जो दूसरे मनुष्योंके लिये सर्वथा दुर्लभ है॥३५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि तारकवधोपाख्यान ऎन्नुव ऎंभत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

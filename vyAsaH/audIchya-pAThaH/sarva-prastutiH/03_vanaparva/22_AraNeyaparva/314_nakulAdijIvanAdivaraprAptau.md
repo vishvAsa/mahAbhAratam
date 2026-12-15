@@ -14,6 +14,11 @@ title_full = "314 यक्षका चारों भाइयोंको �
 
 यक्षका चारों भाइयोंको जिलाकर धर्मके रूपमें प्रकट हो युधिष्ठिरको वरदान देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+यक्षनु तानु युधिष्ठिरन तंदॆ धर्मनॆंदु हेळिकॊळ्ळुवुदु; युधिष्ठिरनु ब्राह्मणन अरणिगळन्नु, हदिमूरनॆय वर्ष यारू तम्मन्नु गुरुतिसदिरलॆंदू, धर्मदल्लि नॆलॆसिरुवंतॆयू वरगळन्नु पडॆयुवुदु (1-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "314 यक्षका चारों भाइयोंको �
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued,--"Then agreeable to the words of the Yaksha the Pandavas rose up; and in a moment their hunger and thirst left them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग आ यक्षन वचनदंतॆ पांडवरु ऎद्दु निंतरु मत्तु अवरॆल्लर हसिवु बायारिकॆगळु क्षणमात्रदल्लि इल्लवादवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Thereupon Yudhishthira said, 'I ask thee that art incapable of being vanquished and that standest on one leg in the tank, what god art thou, for I cannot take thee for a Yaksha!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युदिष्ठिरनु हेळिदनु: “ई सरोवरदल्लि ऒंदे कालिन मेलॆ अपराजितनागि निंतिरुव नीनु याव देवतॆयॆंदु केळुत्तेनॆ. नीनु यक्षनागिरलिक्किल्ल ऎंदु नन्न अभिप्राय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरस्येकेन पादेन तिष्ठन्तमपराजितम् ।  
@@ -92,6 +107,11 @@ _युधिष्ठिर बोले—_ इस सरोवरमें �
 <details><summary>Ganguli</summary>
 
 Art thou the foremost of the Vasus, or of the Rudras, or of the chief of the Maruts? Or art thou the lord himself of the celestials, wielder of the thunder-bolt!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु वसुगळल्लि ऒब्बनागिरबहुदे अथवा रुद्ररल्लि ऒब्बनागिरबहुदे? अथवा मरुतर श्रेष्ठनागिरबहुदे? अथवा वज्रि त्रिदशेश्वरनिरबहुदे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -119,6 +139,11 @@ Art thou the foremost of the Vasus, or of the Rudras, or of the chief of the Mar
 Each of these my brothers is capable of fighting as hundred thousand warriors, and I see not the warrior that can slay them all! I see also that their senses have refreshed, as if they have sweetly awaked from slumber. Art thou a friend of ours, or even our father himself?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याकॆंदरॆ नन्न ई तम्मंदिरु नूरारु सहस्रारु योधरन्नु होराडबल्लरु. अवरु हेगॆ कॆळगुरिळिसल्पट्टरु ऎन्नुवुदे ननगॆ तोचदागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम हि भ्रातर इमे सहस्रशतयोधिनः।  
@@ -142,6 +167,11 @@ Each of these my brothers is capable of fighting as hundred thousand warriors, a
 <details><summary>Ganguli</summary>
 
 At this the Yaksha replied,-'O child, I am even thy father, the Lord of justice, possessed of great prowess!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु तम्म बुद्धियन्नू इंद्रियगळन्नू सुखवागि पडॆदिरुवुदन्नु नोडिदरॆ नीनु नम्म सुहृदयनिरबहुदु. अथवा नीनु नन्न तंदॆयल्लवे?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -184,6 +214,11 @@ At this the Yaksha replied,-'O child, I am even thy father, the Lord of justice,
 Know, bull of the Bharata race, that I came hither desirous of beholding thee!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “मगू! मृदुपराक्रमि! नानु निन्न जनक धर्म. भरतर्षभ! निन्नन्नु नोडलु नानु बंदिद्देनॆ ऎंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं ते जनकस्तात धर्मोऽमृदुपराक्रम।  
@@ -207,6 +242,11 @@ _यक्षने कहा—_ प्रचण्ड पराक्रमी
 <details><summary>Ganguli</summary>
 
 Fame, truth, self-restraint, purity, candour, modesty, steadiness, charity, austerities and Brahmacharya, these are my body! And abstention from injury, impartiality, peace, penances, sanctity, and freedom from malice are the doors (through which I am accessible).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यशस्सु, सत्य, दम, शौच, आर्जव, विनयतॆ, अचपलतॆ, दान, तपस्सु, ब्रह्मचर्य इवे नन्न देह.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -239,6 +279,11 @@ Fame, truth, self-restraint, purity, candour, modesty, steadiness, charity, aust
 Thou art always dear to me! By good luck thou art devoted to the five; and by good luck also thou hast conquered the six. Of the six, two appear in the first part of life; two in the middle part thereof; and the remaining two at the end, in order to make men repair to the next world. I am, good betide thee, the lord of justice! I came hither to test thy merit. I am well-pleased to witness thy harmlessness; and, O sinless one, I will confer boons on thee. Do thou, O foremost of kings, ask of me boons. I shall surely confer them, O sinless one! Those that revere me, never come by distress!' Yudhishthira said,--'A deer was carrying away the Brahmana's fire-sticks.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अहिंसॆ, समतॆ, शांति, तपस्सु, शौच, अमात्सर्य, इवु नन्न द्वारगळु मत्तु ननगॆ सदा प्रियवादुवुगळॆंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहिंसा समता शान्तिरानृशंस्यममत्सरः ।  
@@ -269,6 +314,11 @@ Thou art always dear to me! By good luck thou art devoted to the five; and by go
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदृष्टवॆंदरॆ नीवु ऐदरल्लि अनुरक्तरागिद्दीरि. परलोकवन्नु नीडुव आरन्नु – मॊदलु बरुव ऎरडु, मध्यदल्लि बरुव ऎरडु मत्तु कॊनॆयल्लि बरुव ऎरडु - गॆद्दिद्दीरि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +365,11 @@ Thou art always dear to me! By good luck thou art devoted to the five; and by go
 Therefore, the first boon that I shall ask, is, may that Brahmana's adorations to Agni be not interrupted!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु धर्म! निनगॆ मंगळवागलि! निन्नॊडनॆ जिज्ञासिसलु इल्लिगॆ बंदिद्देनॆ. अनघ! निन्न सत्यतॆयिंद तुष्टनागिद्देनॆ. निनगॆ वरवन्नु कॊडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मोऽहमिति भद्रं ते जिज्ञासुस्त्वामिहागतः।  
@@ -339,6 +394,11 @@ Therefore, the first boon that I shall ask, is, may that Brahmana's adorations t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अनघ! वरवन्नु बेडु. कॊडुत्तिद्देनॆ. नन्न भक्त पुरुषरिगॆ दुर्गतियुंटागुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -380,6 +440,11 @@ The Yaksha said,--'O Kunti's son endued with splendour, it was I who for examini
 [^g3_3_312_1_n2]: That is, hunger, thirst, sorrow, bluntness of mortal feeling, decrepitude, and death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “यार अरणिगळन्नु ऎत्तिकॊंडु जिंकॆयु ओडिहोयितो अवन अग्नियु निल्लदिरलि. इदे नन्न मॊदलनॆय वर.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरणीसहितं यस्य मृगो ह्यादाय गच्छति।  
@@ -415,6 +480,11 @@ _युधिष्ठिर बोले—_ भगवन्! पहला व�
 Vaisampayana continued,--"Thereupon that worshipful one said,--'I give thee this boon! Good betide thee! O thou that are like unto an immortal, ask thou a fresh boon!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मनु हेळिदनु: “कौंतेय! प्रभो! निन्नन्नु परीक्षिसलोसुग मृगवेषदिंद नाने आ ब्राह्मणन अरणिगळन्नु अपहरिसिद्दॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरणीसहितं ह्यस्य ब्राह्मणस्य हृतं मया।  
@@ -439,6 +509,11 @@ _यक्षने कहा—_ कुन्तीनन्दन महार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: ““इदन्नु कॊडुत्तेनॆ” ऎंदु भगवाननु उत्तरवन्नित्तनु. “निनगॆ मंगळवागलि! अमरोपम! नीनु बेरॆ वरवन्नु केळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -468,6 +543,11 @@ _वैशम्पायनजी कहते हैं—_ इसके ब�
 <details><summary>Ganguli</summary>
 
 Yudhishthira said,--'We have spent these twelve years in the forest; and the thirteenth year is come. May no one recognise us, as we spend this year somewhere.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “अरण्यदल्लि हन्नॆरडु वर्षगळु कळॆदवु. हदिमूरनॆय वर्षवु उळिदिदॆ. नावॆल्लि वासिसिदरू अल्लि मनुष्यरु नम्मन्नु गुरुतिसदे इरलि.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -505,6 +585,11 @@ _युधिष्ठिर बोले—_ हम बारह वर्ष�
 Vaisampayana continued,-'Thereat that worshipful one replied,--'I give this boon unto thee!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: ““अदन्नू कॊट्टिद्देनॆ” ऎंदु भगवाननु उत्तरिसिदनु मत्तु मत्तॊम्मॆ सत्यविक्रमि कौंतेयनिगॆ आश्वासनॆयन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददानीत्येव भगवानुत्तरं प्रत्यपद्यत ।  
@@ -528,6 +613,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 And then reassuring Kunti's son having truth for prowess, he also said, 'Even if, O Bharata, ye range this (entire) earth in your proper forms none in the three worlds shall recognise you.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भारत! ऒंदुवेळॆ निम्म रूपदल्लिये ई भूमियल्लि संचरिसिदरू ई मूरुलोकगळल्लि यारू निम्मन्नु गुरुतिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -555,6 +645,11 @@ And then reassuring Kunti's son having truth for prowess, he also said, 'Even if
 Ye perpetuators of the Kuru race, through my grace, ye will spend this thirteenth year, secretly and unrecognised, in Virata's kingdom! And every one of you will be able at will to assume any form he likes! Do ye now present the Brahmana with his fire-sticks. It was only to test you that I carried them away in the form of a deer! O amiable Yudhishthira, do thou ask for another boon that thou mayst like!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरूद्वहरे! नन्न प्रसाददिंद नीवु ई हदिमूरनॆय वर्षवन्नु विराटनगरदल्लि गूढरागि अविज्ञातरागि वासमाडिकॊंडिरुत्तीरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्षं त्रयोदशमिदं मत्प्रसादात् कुरूद्वहाः।  
@@ -574,6 +669,11 @@ Ye perpetuators of the Kuru race, through my grace, ye will spend this thirteent
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निमगिष्टवाद याव रूपदल्लिरबेकॆंदु नीवु संकल्पिसुत्तीरो अदे रूपवन्नु नीवॆल्लरू धरिसुत्तीरि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -603,6 +703,11 @@ Ye perpetuators of the Kuru race, through my grace, ye will spend this thirteent
 <details><summary>Ganguli</summary>
 
 I will confer it on thee. O foremost of men, I have not yet been satisfied by granting boons to thee!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नन्नु परीक्षिसलु मृगरूपवन्नु धरिसि नानु अपहरिसिद ई अरणिगळन्नु आ ब्राह्मणनिगॆ तलुपिसि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -655,6 +760,11 @@ Do thou my son, accept a third boon that is great and incomparable!
 Thou, O king, art born of me, and Vidura of portion or mine!" Thereat Yudhishthira said,--'It is enough that I have beheld thee with my senses, eternal God of gods as thou art! O father, whatever boon thou wilt confer on me I shall surely accept gladly!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र! मूरनॆय महत्तर अप्रतिम वरवन्नु स्वीकरिसु. राजन्! नीनु नन्न प्रभावदिंदले इद्दीयॆ. विदुरनू कूड नन्न अंशकने.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तृतीयं गृह्यतां पुत्र वरमप्रतिमं महत्।  
@@ -691,6 +801,11 @@ Thou, O king, art born of me, and Vidura of portion or mine!" Thereat Yudhishthi
 May I, O lord, always conquer covetousness and folly and anger, and may my mind be ever devoted to charity, truth, and ascetic austerities! The Lord of justice said,--'Even by nature, O Pandava, hast thou been endued with these qualities, for thou art the Lord of justice himself!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “देवदेव! सनातननाद निन्नन्नु साक्षात् नोडि नानु संतोषगॊंडॆनु. तंदॆये! नीनागिये ननगॆ याव वरवन्नु कॊडुत्तीयो अदन्नु तृप्तियिंद स्वीकरिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवदेवो मया दृष्टो भवान् साक्षात् सनातनः।  
@@ -714,6 +829,11 @@ _युधिष्ठिर बोले—_ पिताजी! आप सन�
 <details><summary>Ganguli</summary>
 
 Do thou again attain what thou asked for!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! सदा नानु लोभ-मोहगळन्नु मत्तु क्रोधवन्नू जयिसिरलि. दान, तपस्सु मत्तु सत्यदल्लि सततवू नन्न मनस्सु इरलि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -746,6 +866,11 @@ Do thou again attain what thou asked for!"
 Vaisampayana continued,--"Having said these words, the worshipful Lord of justice, who is the object of contemplation of all the worlds, vanished therefrom; and the high-souled Pandavas after they had slept sweetly were united with one another. And their fatigue dispelled, those heroes returned to the hermitage, and gave back that Brahmana his firesticks.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मनु हेळिदनु: “पांडव! ई ऎल्ल गुणगळू निन्नल्लि स्वाभाविकवागिये नॆलसिवॆ. नीने धर्म. पुनः नीनु हेळिदुदॆल्लवू हागॆये आगुत्तवॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपपन्नो गुणैरेतैः स्वभावेनासि पाण्डव।  
@@ -776,6 +901,13 @@ _धर्मराजने कहा—_ पाण्डुपुत्र! �
 <details><summary>Ganguli</summary>
 
 That man who pursueth this illustrious and fame-enhancing story of the revival (of the Pandavas) and the meeting of father and son (Dharma and Yudhishthira), obtaineth perfect tranquillity of mind, and sons and grandsons, and also a life extending over a hundred years!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ हेळि भगवान् लोकभावन धर्मनु अंतर्धाननादनु. मनस्वि पांडवरू कूड ऒट्टिगे मनस्सिनल्लि सुखवन्नु हॊंदिदरु.
+
+आयासवन्नॆल्ल कळॆदुकॊंड आ वीररॆल्लरू आश्रमक्कॆ बंदु आरणेयवन्नु आ तपस्वि ब्राह्मणनिगॆ कॊट्टरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -821,6 +953,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 And the mind of that man that layeth this story to heart, never delighteth in unrighteousness, or in disunion among friends, or misappropriation of other person's property, or staining other people's wives, or in foul thoughts!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई कीर्तिवर्धक तंदॆ मत्तु मगन महा समुत्थान समागमवन्नु जितींद्रियनागिद्दुकॊंडु, तन्नन्नु तानु वशदल्लिट्टुकॊंडु, याव नरनु ओदुत्तानो अवनु तन्न पुत्र पौत्ररॊंदिगॆ नूरुवर्षगळु जीविसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं समुत्थानसमागतं महत्  
@@ -850,6 +987,11 @@ And the mind of that man that layeth this story to heart, never delighteth in un
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई सदाख्यानवन्नु तिळिद नररु अधर्मदल्लि रुचियन्निडुवुदिल्ल, सुहृदरॊंदिगॆ बेरागुवुदिल्ल, पररिंद कदियुवुदरल्लि मत्तु परर स्त्रीयरल्लि आसॆयिडुवुदिल्ल. सदा कदर्यभावदल्लि मनस्सन्नु रंजिसुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चाप्यधर्मे न सुहृद्विभेदने  
@@ -861,6 +1003,11 @@ And the mind of that man that layeth this story to heart, never delighteth in un
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तथा जो लोग सदा इस मनोहर उपाख्यानको स्मरण रखेंगे; उनका मन अधर्ममें, सुहृदोंके भीतर फूट डालनेमें, दूसरोंका धन हरनेमें, परस्त्रीगमनमें अथवा कृपणतामें कभी प्रवृत्त नहीं होगा॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि आरणेयपर्वदल्लि नकुलादिजीवनादिवरप्राप्तियल्लि इन्नूरातॊंभत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

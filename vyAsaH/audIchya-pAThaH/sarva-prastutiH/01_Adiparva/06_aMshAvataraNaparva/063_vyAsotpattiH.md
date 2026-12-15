@@ -32,6 +32,11 @@ title_full = "063 राजा उपरिचरका चरित्र त�
 
 राजा उपरिचरका चरित्र तथा सत्यवती, व्यासादि प्रमुख पात्रोंकी संक्षिप्त जन्मकथा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वसु उपरिचरन कथॆ (1-30). सत्यवतिय जनन (31-55). व्यासन जनन (56-75). इतरर अद्भुत जननगळु (76-105).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -52,6 +57,11 @@ title_full = "063 राजा उपरिचरका चरित्र त�
 (Adivansavatarana Parva continued)
 
 "Vaisampayana said, 'There was a king of the name of Uparichara. That monarch was devoted to virtue. He was very much addicted also to hunting.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ऒंदु कालदल्लि बेटॆयाडुवुदरल्लि आसक्तियन्निट्टिद्द धर्मनित्य, सत्यव्रत, महीपति, उपरिचर ऎंब हॆसरिन राजनिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -82,6 +92,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 That king of the Paurava race, called also Vasu, conquered the excellent and delightful kingdom of Chedi under instructions from Indra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ पौरवनंदन महीपतियु इंद्रन उपदेशदंतॆ रम्य संपद्भरित चेदिराज्यवन्नु तन्नदागिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -116,6 +131,17 @@ That king of the Paurava race, called also Vasu, conquered the excellent and del
 Some time after, the king gave up the use of arms and, dwelling in a secluded retreat, practised the most severe austerities. The gods with Indra at their head once approached the monarch during this period, believing that he sought the headship of the gods, by those severe austerities of his. The celestials, becoming objects of his sight, by soft speeches succeeded in winning him away from his ascetic austerities.'
 
 "The gods said, 'O lord of the earth, thou shouldst take care so that virtue may not sustain a diminution on earth! Protected by thee, virtue itself will in return protect the universe.' And Indra said, 'O king, protect virtue on earth attentively and rigidly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शस्त्रगळन्नु परित्यजिसि आश्रमदल्लि वासिसुत्ता तपोनिरतनागिरलु आ महीपतिय बळि साक्षात् देव वज्रिये स्वयं बंदनु. [^bmr_01_057_57_1]
+
+[^bmr_01_057_57_1]: इदक्कॆ मॊदलु नीलकंठीयदल्लि इंद्रनॊडनॆ इतर देवतॆगळू इद्दरॆंदु सूचिसुव ई अधिक श्लोकार्धविदॆ: देवाः शक्रपुरोगा वै राजानामुपतस्थिरे।
+
+तन्न तपस्सिन मूलक राजनु इंद्रत्वक्कॆ अर्हनागबल्लनॆंदु चिंतिसि अवनु नृपनिगॆ तपस्सन्नु तॊरॆयलु सलहॆयन्नित्तनु. [^bmr_01_057_57_2]
+
+[^bmr_01_057_57_2]: नीलकंठीयदल्लि इदक्कॆ बदलाद ऒंदु श्लोकविदॆ: देवा ऊचुः। नसंकर्येत धर्मोऽयं पृथिव्यां पृथिवीपते। त्वया हि धर्मो विधृतः कृत्सं धारयते जगत्।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -155,6 +181,11 @@ Some time after, the king gave up the use of arms and, dwelling in a secluded re
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “पृथ्वीपते! पृथ्वियल्लि धर्म संकरवु नडॆयदिरलि. धर्मवन्नु रक्षिसु. याकॆंदरॆ धृत धर्मवु इडी जगत्तन्ने ऎत्ति हिडियुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +227,11 @@ _देवता बोले—_ पृथ्वीपते! तुम्ह�
 Being virtuous, thou shalt, for all time, behold (in after life) many sacred regions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्ययुक्तनू समाहितनू आगि लोकधर्मवन्नु पालिसु. धर्मयुक्तनागिद्दरॆ लोकगळल्लि शाश्वत पुण्यगळन्नु संपादिसुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोके धर्मं पालय त्वं नित्ययुक्तः समाहितः।  
@@ -219,6 +255,13 @@ _इन्द्रने कहा—_ राजन्! तुम इस लो
 <details><summary>Ganguli</summary>
 
 And though I am of Heaven, and thou art of earth, yet art thou my friend and dear to me. And, O king of men, dwell thou in that region on earth which is delightful, and aboundeth in animals, is sacred, full of wealth and corn, is well-protected like heaven, which is of agreeable climate, graced with every object of enjoyment, and blessed with fertility.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु दिवि मत्तु नीनु भुविगॆ सेरिद्दरू नीनु नन्न प्रिय सखनागिरु. नराधिप! पृथ्वियल्लि पशुभरित, पुण्य, सुस्थिर, धनधान्यगळिंद तुंबिद, सुरक्ष, सौम्य, सुगुणगळन्नु हॊंदिद्द भोग्यभूमियन्नु निन्न देशवन्नागिसि आळु. [^bmr_01_057_57_3]
+
+[^bmr_01_057_57_3]: रम्यः पृथिव्यां ऎंब पाठांतरविदॆ (नीलकंठ).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -263,6 +306,17 @@ And though I am of Heaven, and thou art of earth, yet art thou my friend and dea
 <details><summary>Ganguli</summary>
 
 And, O monarch of Chedi, this thy dominion is full of riches, of gems and precious stones, and containeth, besides, much mineral wealth. The cities and towns of this region are all devoted to virtue; the people are honest and contented; they never lie even in jest. Sons never divide their wealth with their fathers and are ever mindful of the welfare of their parents.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चेदिप! ई वसुधॆयल्लि चेदिये धनरत्नभरित, संपूर्ण संपत्तन्नु हॊंदिद देश. अल्लि वासिसु.
+
+इल्लिय नागरिकरॆल्ल धर्मशीलरू, सुसंतोषरू, साधुगळू आगिद्दारॆ. इल्लि चेष्टॆगू कूड सुळ्ळन्नाडुवुदिल्ल. हागिरुवाग बेरॆ याव संदर्भगळल्लि सुळ्ळन्नाडुत्तारॆ?
+
+अल्लिय जनरु गुरुहितरतरागिरुद्दारॆ. तंदॆयिंद बेरॆयागुवुदिल्ल. नेगिलिगॆ अथवा बंडिगळिगॆ हसुगळन्नु कट्टुवुदिल्ल. बडकलु गोवुगळू कूड समृद्ध हालन्नु कॊडुत्तवॆ.
+
+मानद! चेदियल्लि सर्व वर्णदवरू सदा स्वधर्म निरतरागिद्दारॆ. ई मूरू लोकगळल्लि इल्लिरुव निनगॆ तिळियदे इरुवंथहदु यावुदू नडॆयुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -317,6 +371,11 @@ And, O monarch of Chedi, this thy dominion is full of riches, of gems and precio
 Lean cattle are never yoked to the plough or the cart or engaged in carrying merchandise; on the other hand, they are well-fed and fattened.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवोपभोग्य दिव्य, आकाशदल्लिरुव महा स्फटिकद ई आकाशग विमानवन्नु निनगॆ नानु उडुगॊरॆयागि कॊडुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवोपभोग्यं दिव्यं त्वामाकाशे स्फाटिकं महत्।  
@@ -353,6 +412,11 @@ Lean cattle are never yoked to the plough or the cart or engaged in carrying mer
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व मर्त्यरल्लि नीनॊब्बने विमानदल्लि कुळितु देव विग्रहनंतॆ संचरिसबल्लवनागुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमेकः सर्वमर्त्येषु विमानवरमास्थितः ।  
@@ -376,6 +440,11 @@ Lean cattle are never yoked to the plough or the cart or engaged in carrying mer
 <details><summary>Ganguli</summary>
 
 In Chedi the four orders are always engaged in their respective vocations. Let nothing be unknown to thee that happens in the three worlds. I shall give thee a crystal car such as the celestials alone are capable of carrying the car through mid air. Thou alone, of all mortals on earth, riding on that best of cars, shall course through mid-air like a celestial endued with a physical frame. I shall also give thee a triumphal garland of unfading lotuses, with which on, in battle, thou shall not be wounded by weapons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बाडदे इरुव कमलगळिंद रचिसिद ई वैजयंति मालॆयन्नु कॊडुत्तेनॆ. इदन्नु धरिसिदरॆ संग्रामदल्लि निनगॆ शस्त्रगळिंद रक्षणॆ दॊरॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -410,6 +479,11 @@ And, O king, this blessed and incomparable garland, widely known on earth as Ind
 "The slayer of Vritra (Indra) also gave the king, for his gratification, a bamboo pole for protecting the honest and the peaceful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! इंद्रमाला ऎंदु विख्यात ई धन्य, अप्रतिम महत्तर मालॆयु निनगॆ देवतॆगळित्त गुरुतागिरुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लक्षणं चैतदेवेह भविता ते नराधिप।  
@@ -434,6 +508,11 @@ And, O king, this blessed and incomparable garland, widely known on earth as Ind
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “वृत्रनिशूदननु अवनिगॆ इष्टप्रदान मत्तु शिष्ट परिपालनॆगोस्कर ऒंदु बिदिरिन कंबवन्नू कॊट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -471,6 +550,11 @@ And, O king, this blessed and incomparable garland, widely known on earth as Ind
 After the expiry of a year, the king planted it in the ground for the purpose of worshipping the giver thereof, viz., Sakra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु संवत्सरवु कळॆद नंतर भूमिपतियु शक्रन पूजार्थवागि अदन्नु भूमियल्लि हुगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याः शक्रस्य पूजार्थं भूमौ भूमिपतिस्तदा।  
@@ -502,6 +586,11 @@ After the expiry of a year, the king planted it in the ground for the purpose of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अंदिनिंद यावॆल्ल क्षितिपतिसत्तमरादरो अवरॆल्लरू अवनु माडिद रीतियल्लि बिदिरिन कंबवन्नु भूमियल्लि हुगियुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रभृति चाद्यापि यष्टेः क्षितिपसत्तमैः।  
@@ -531,6 +620,11 @@ After the expiry of a year, the king planted it in the ground for the purpose of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृपरु अदन्नु नेरवागि निल्लिसि, वस्त्रद मुंडासु, गंध मत्तु मालॆ भूषणगळिंद अलंकरिसि मालॆगळिंद सुत्ति विधिवत्तागि पूजिसुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -584,6 +678,15 @@ After the expiry of a year, the king planted it in the ground for the purpose of
 <details><summary>Ganguli</summary>
 
 From that time forth, O monarch, all kings, following Vasu's example, began to plant a pole for the celebration of Indra's worship. After erecting the pole they decked it with golden cloth and scents and garlands and various ornaments. And the god Vasava is worshipped in due form with such garlands and ornaments. And the god, for the gratification of the illustrious Vasu, assuming the form of a swan, came himself to accept the worship thus offered. And the god, beholding the auspicious worship thus made by Vasu, that first of monarchs, was delighted, and said unto him, 'Those men, and kings also, who will worship me and joyously observe this festival of mine like the king of Chedi, shall have glory and victory for their countries and kingdom. Their cities also shall expand and be ever in joy.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति पूजिसिकॊंड भगवान् शंकर इंद्रनु स्वयं ताने हंसरूपदल्लि बंदु महात्म वसुविन पूजॆयन्नु स्वीकरिसिदनु.
+
+विभु महेंद्रनादरो ई मंगळकर पूजॆयन्नु नोडि संतृप्तनागि राजमुख्य वसुविगॆ हेळिदनु:
+
+“चेदिपति नृपन हागॆ संतसदिंद याव नर अथवा राजनु नन्न ई महा पूजॆयन्नु माडुत्तानो अवनिगॆ संपत्तु, विजय मत्तु राज्यगळु दॊरॆयुत्तवॆ. अवन जनपदवू विस्तारगॊळ्ळुत्तदॆ मत्तु सदा संतसदल्लिरुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -643,6 +746,11 @@ From that time forth, O monarch, all kings, following Vasu's example, began to p
 "King Vasu was thus blessed by the gratified Maghavat, the high-souled chief of the gods. Indeed, those men who cause this festivity of Sakra to be observed with gifts of land, of gems and precious stones, become the respected of the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति नराधिप महाराज वसुवु संप्रीत महात्म महेंद्र मघवतनिंद हरसल्पट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा स्फीतो जनपदो मुदितश्च भविष्यति।  
@@ -677,6 +785,11 @@ From that time forth, O monarch, all kings, following Vasu's example, began to p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+याव मानवरु सदा भूमिदान मत्तु इतर दानगळॊंदिगॆ ई शक्रन उत्सववन्नु नडॆसुत्तारो अवरु पवित्ररागुत्तारॆ. वरदान महायज्ञगळॊडगूडिद ई शक्रोत्सवदिंद अवरु चेदिपति वसुविनंतॆ मघवतनिंद संपूजितरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्पूजितो मघवता वसुश्चेदीश्वरो नृपः।  
@@ -702,6 +815,11 @@ From that time forth, O monarch, all kings, following Vasu's example, began to p
 And king Vasu, the lord of Chedis bestowing boons and performing great sacrifices and observing the festivity of Sakra, was much respected by Indra. And from Chedi he ruled the whole world virtuously. And for the gratification of Indra, Vasu, the lord of the Chedis, observed the festivity of Indra.
 
 "And Vasu had five sons of great energy and immeasurable prowess. And the emperor installed his sons as governors of various provinces.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूमिपति वसुवु चेदियल्लिद्दुकॊंडु इडी पृथ्वियन्नु धर्मदिंद पालिसिदनु मत्तु इंद्रन प्रीतिगोस्कर प्रतिवर्ष इंद्रमहोत्सवन्नु नडॆसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -741,6 +859,11 @@ And king Vasu, the lord of Chedis bestowing boons and performing great sacrifice
 "And his son Vrihadratha was installed in Magadha and was known by the name of Maharatha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ ऐदु अमितौजस महावीर्यवंत पुत्ररादरु मत्तु अवनु तन्न मक्कळन्नु नाना राज्यगळल्लि साम्राटरन्नागि नियोजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानाराज्येषु च सुतान् स सम्राडभ्यषेचयत्।  
@@ -774,6 +897,13 @@ Another son of his was Pratyagraha; and another, Kusamva, who was also called Ma
 "These, O monarch, were the sons of that royal sage of mighty energy. And the five sons of Vasu planted kingdoms and towns after their own names and founded separate dynasties that lasted for long ages.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महारथियॆंदु विश्रुत मगधराज बृहद्रथ, प्रत्यग्रह, मणिवाहननॆंदू करॆयल्पट्ट कुशांब, मच्छिल मत्तु यदु – ऎल्ल राजरू अपराजितरु. [^bmr_01_057_57_4]
+
+[^bmr_01_057_57_4]: मावेल्लश्च ऎंब पाठांतरविदॆ (नीलकंठ).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्यग्रहः कुशाम्बश्च यमाहुर्मणिवाहनम् ।  
@@ -793,6 +923,11 @@ Another son of his was Pratyagraha; and another, Kusamva, who was also called Ma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भूरितेजस राजर्षि राजन ई मक्कळु तम्म हॆसरुगळन्ने हॊंदिद देश मत्तु पुरगळन्नु स्थापिसिदरु; ई ऐदु वासव राजरु मुंदॆ तम्म शाश्वत वंशगळन्नु स्थापिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -825,6 +960,11 @@ Another son of his was Pratyagraha; and another, Kusamva, who was also called Ma
 <details><summary>Ganguli</summary>
 
 "And when king Vasu took his seat in that crystal car, with the gift of Indra, and coursed through the sky, he was approached by Gandharvas and Apsaras (the celestial singers and dancers). And as he coursed through the upper regions, he was called Uparichara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु नीडिद स्फटिक विमानदल्लि आकाशदल्लि होगुत्तिरुवाग महात्म नृप वसुवन्नु गंधर्व अप्सरॆयरु उपचरिसुत्तिद्दरु. आदुदरिंद अवनिगॆ राज उपरिचर ऎंब हॆसरु बंदितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -864,6 +1004,11 @@ Another son of his was Pratyagraha; and another, Kusamva, who was also called Ma
 <details><summary>Ganguli</summary>
 
 And by his capital flowed a river called Suktimati. And that river was once attacked by a life-endued mountain called Kolahala maddened by lust.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ पुरद बळि हरियुत्तिद्द शुक्तिमति नदियन्नु कोलाहलवॆंब कामपीडित गिरियु बलत्कारमाडितु ऎंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -907,6 +1052,11 @@ And by his capital flowed a river called Suktimati. And that river was once atta
 And Vasu, beholding the foul attempt, struck the mountain with his foot. And by the indentation caused by Vasu's stamp, the river came out (of the embraces of Kolahala). But the mountain begat on the river two children that were twins. And the river, grateful to Vasu for his having set her free from Kolahala's embraces, gave them both to Vasu. And the son was made the generalissimo to his forces by Vasu, that best of royal sages and giver of wealth and punisher of enemies. And the daughter called Girika, was wedded by Vasu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग वसुवु कोलाहल पर्वतवन्नु तन्न कालिनिंद ऒद्दाग अवन ई ऒदॆतदिंद उंटाद कणिवॆयल्लि नदियु हरियलु प्रारंभिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गिरिं कोलाहलं तं तु पदा वसुरताडयत्।  
@@ -926,6 +1076,11 @@ And Vasu, beholding the foul attempt, struck the mountain with his foot. And by 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वयं पर्वतनॊंदिगॆ कूडिद नदियल्लि अवळि मक्कळु जनिसिदरु; मत्तु संतोषदिंद नदियु तनगॆ मोक्षवन्नु नीडिद राजनिगॆ अवरन्नु कॊट्टळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -963,6 +1118,11 @@ And Vasu, beholding the foul attempt, struck the mountain with his foot. And by 
 'And Girika, the wife of Vasu, after her menstrual course, purifying herself by a bath, represented her state unto her lord. But that very day the Pitris of Vasu came unto that best of monarchs and foremost of wise men, and asked him to slay deer (for their Sraddha).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरल्लि ओर्वनु हुडुगनागिद्दनु. आ अरिंदमनन्नु राजर्षिसत्तम वसुवु तन्न सेनापतियनागि नियुक्तिसि कॊंडनु. मगळु गिरिकॆयन्नु नृपनु तन्न पत्नियन्नागि माडिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः पुमानभवत् तत्र तं स राजर्षिसत्तमः।  
@@ -992,6 +1152,15 @@ And Vasu, beholding the foul attempt, struck the mountain with his foot. And by 
 <details><summary>Ganguli</summary>
 
 And the king, thinking that the command of the Pitris should not be disobeyed, went a-hunting thinking of Girika alone who was gifted with great beauty and like unto another Sri herself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ वसुविन पत्नि गिरिकॆयु तानु कामकालदल्लिद्देनॆंदु तिळिसि ऋतुकालवन्नु मुगिसि स्नानमाडि शुचिर्भूतळागि पुंसवनळादळु.
+
+आदरॆ अदे दिवस अवन प्रीत पितृगळु मतिवंतरल्लि श्रेष्ठ आ राजसत्तमनिगॆ “जिंकॆयन्नु हॊडॆदु ता!” ऎंदरु.
+
+तन्न पितृगळ नियोगवन्नु अतिक्रमिसलागदॆ आ पार्थिवनु कामदल्लिद्द साक्षात् श्रीयन्नु मीरिद अतीव रूपसंपन्न गरिकॆयन्ने नॆनॆयुत्ता जिंकॆयन्नु बेटॆयाडलु होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1172,6 +1341,13 @@ Maddened by desire he was roaming hither and thither, when he saw a beautiful As
 And the king sat at his ease in the shade of that tree.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ सुंदर वनदल्लि तिरुगुत्तिरुवाग अवन वीर्य स्खलनवायितु. स्खलनवाद कूडले भूमिपनु आ वीर्यवन्नु ऒंदु मरद ऎलॆयल्लि हिडिदनु. [^bmr_01_057_57_5]
+
+[^bmr_01_057_57_5]: इदक्कॆ मॊदलु नीलकंठीयदल्लि वनसौंदर्यवन्नु वर्णिसुव ई अधिक श्लोकगळिवॆ: अशोकैश्चंपकैश्चूतैरनेकैरतिमुक्तकैः। पुन्नागैः कर्णिकारैश्च बकुलैर्दिव्यपाटलैः।। पाटलैर्नारिकेलैष्च चंदनैश्चार्जुनैस्तथा। एतै रमैमहावृक्षैः पुण्यैः स्वादुफलेर्युतम्। कोकिलाकुलसंनादं मत्तभ्रमरनादितम्।। वसंतकाले तत्तस्य वनं चैत्ररथोपमम्। मन्मथाभिपरीतात्मा नापश्यद्गिरिकां तदा।। अपश्यन् कामसंतप्तश्चरमाणे यदृच्छया। पुण्यसंछन्नशाखायां पल्लवैरुपशोभितम्।। अशोकं स्तवकैश्छन्नं रमणीयमपश्यत। अधस्तात्तस्य छायायां सुखासीनो नराधिपः।। मधुर्गंधैश्च संयुक्तं पुष्पगंधमनोहरम्। वायुना प्रेर्यमाणस्तु धूम्राय मुदमन्वगात्।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वायुना प्रेर्यमाणस्तु धूम्राय मुदमन्वगात्।  
@@ -1196,6 +1372,11 @@ And the king sat at his ease in the shade of that tree.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिडिदु “नन्न ई स्खलित वीर्यवु हाळागबारदु मत्तु नन्न पत्निय ऋतुकालवू व्यर्थवागबारदु” ऎंदु प्रभुवु योचिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1229,6 +1410,11 @@ And the king sat at his ease in the shade of that tree.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई योचनॆ बंदकूडले राजनु पुनः पुनः विचारमाडिदनु. राजसत्तमनु वीर्यवु बीळुव वेळॆयल्लि राणियु ऋतुमतियागिद्दाळॆ ऎंदु तिळिदु तन्न वीर्यवु नष्टवागकूडदॆंदु निश्चयिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं मिथ्या परिस्कन्नं रेतो मे न भवेदिति।  
@@ -1258,6 +1444,13 @@ And the king sat at his ease in the shade of that tree.
 <details><summary>Ganguli</summary>
 
 And excited by the fragrance of the season and the charming odours of the flowers around, and excited also by the delicious breeze, the king could not keep his mind away from the thought of the beautiful Girika. And beholding that a swift hawk was resting very near to him, the king, acquainted with the subtle truths of Dharma and Artha, went unto him and said, 'Amiable one, carry thou this seed (semen) for my wife Girika and give it unto her.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मार्थगळ सूक्ष्मतॆयन्नु तिळिदिद्द अवनु वीर्यवन्नु अभिमंत्रिसि हत्तिरदल्लिये कुळितिद्द ऒंदु वेगवाहिनि गिडुगवन्नुद्देशिसि हेळिदनु:
+
+“सौम्य! नन्न प्रियॆय सलुवागि ई वीर्यवन्नु तॆगॆदुकॊंडु नन्न मनॆगॆ होगि गिरिकॆगॆ कॊडु. इंदु अवळु ऋतुमतियागिद्दाळॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1306,6 +1499,11 @@ And excited by the fragrance of the season and the charming odours of the flower
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गिडुगवु अदन्नु हिडिदु तक्षणवे मेलॆ हारितु. आ पक्षियु तक्षणवे अत्यंत वेगदल्लि हारतॊडगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जवं परममास्थाय प्रदुद्राव विहंगमः।  
@@ -1325,6 +1523,11 @@ And excited by the fragrance of the season and the charming odours of the flower
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बरुत्तिद्द गिडुगवन्नु इन्नॊंदु गिडुगवु नोडि, नोडिदाक्षणवे, अदु हिडिदिद्दुदु मांसद तुंडॆंदु शंकिसि अदन्नु बॆन्नट्टितु मत्तु अवॆरडू आकाशदल्लि कित्ताड तॊडगिदवु. हीगॆ कित्ताडुत्तिरुवाग आ वीर्यवु यमुना नदियल्लि बिद्दितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1357,6 +1560,15 @@ And excited by the fragrance of the season and the charming odours of the flower
 Her season hath arrived.'
 
 "The hawk, swift of speed, took it from the king and rapidly coursed through the air. While thus passing, the hawk was seen by another of his species. Thinking that the first one was carrying meat, the second one flew at him. The two fought with each other in the sky with their beaks. While they were fighting, the seed fell into the waters of the Yamuna. And in those waters dwelt an Apsara of the higher rank, known by the name of Adrika, transformed by a Brahmana's curse into a fish. As soon as Vasu's seed fell into the water from the claws of the hawk, Adrika rapidly approached and swallowed it at once. That fish was, some time after, caught by the fishermen. And it was the tenth month of the fish's having swallowed the seed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि आद्रिक ऎंब विख्यात अप्सर श्रेष्ठळु ब्रह्मशापदिंदागि मीनिन रूपवन्नु हॊंदि यमुनॆयल्लि ईसुत्तिद्दळु.
+
+गिडुगन कालिनिंद बिद्द वासवन वीर्यवन्नु तक्षणवे मत्स्यरूपिणियागि ईसुत्तिद्द आद्रिकॆयु नुंगिदळु.
+
+भरतसत्तम! हत्तु तिंगळुगळु कळॆद नंतर ऒम्मॆ बॆस्तरु आ मत्स्यॆयन्नु हिडिदरु, मत्तु अदर हॊट्टॆयल्लि ऒंदु हॆण्णु मत्तु गंडु अवळि नररन्नु कंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1421,6 +1633,11 @@ Her season hath arrived.'
 From the stomach of that fish came out a male and a female child of human form.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आश्चर्यगॊंड अवरु राजनल्लिगॆ होगि निवेदिसिदरु: “राजन्! ई मनुष्य अवळिगळु मत्स्यॆय देहदिंद जनिसिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्चर्यभूतं तद् गत्वा राज्ञेऽथ प्रत्यवेदयन्।  
@@ -1449,6 +1666,11 @@ From the stomach of that fish came out a male and a female child of human form.
 <details><summary>Ganguli</summary>
 
 The fishermen wondered much, and wending unto king Uparichara (for they were his subjects) told him all. They said, 'O king, these two beings of human shape have been found in the body of a fish!' The male child amongst the two was taken by Uparichara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरीर्वरल्लि गंडुमगुवन्नु राज उपरिचरनु तॆगॆदुकॊंडनु, मत्तु अवनु धार्मिक सत्यसंगर मत्स्य ऎंब हॆसरिन राजनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1484,6 +1706,13 @@ That child afterwards became the virtuous and truthful monarch Matsya.
 "The fish-smelling daughter of the Apsara in her piscatorial form was then given by the king unto the fishermen, saying, 'Let this one be thy daughter.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“शुभे! नीनु प्राणियोनियल्लिरुवाग नीनु ईर्वरु नरपुत्ररिगॆ जन्मवित्ताग शापदिंद विमुक्तळागुत्तीयॆ!” ऎंदु हिंदॆ भगवंतनु हेळिद हागॆये आ अप्सरॆयु क्षणदल्लिये शाप विमुक्तळादळु.
+
+अवरीर्वरिगॆ जन्मवित्तु बॆस्तरिंद कॊल्लल्पट्ट आ अप्सर श्रेष्ठॆयु मत्स्यरूपवन्नु त्यजिसि तन्न दिव्य रूपवन्नु हॊंदि सिद्ध ऋषि चरणर दारियल्लि हॊरटु होदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साप्सरा मुक्तशापा च क्षणेन समपद्यत।  
@@ -1517,6 +1746,11 @@ That child afterwards became the virtuous and truthful monarch Matsya.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मीनिन वासनॆयन्नु हॊंदिद्द आ मीनिन मगळु रूपसत्व समायुक्तळागिद्दळु. सर्व सुमुदित गुणगळिंद कूडिद आ कन्यॆयन्नु राजनु दाशनिगॆ “इवळु निन्न मगळागिरलि!” ऎंदु कॊट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1559,6 +1793,13 @@ That girl was known by the name of Satyavati. And gifted with great beauty and p
 "While engaged in this vocation, Satyavati was seen one day by the great Rishi Parasara, in course of his wanderings. As she was gifted with great beauty, an object of desire even with an anchorite, and of graceful smiles, the wise sage, as soon as he beheld her, desired to have her. And that bull amongst Munis addressed the daughter of Vasu of celestial beauty and tapering thighs, saying, 'Accept my embraces, O blessed one!' Satyavati replied, 'O holy one, behold the Rishis standing on either bank of the river.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यवती ऎंब हॆसरिन आ शुचिस्मितॆयु बॆस्तरॊंदिगॆ वासिसुत्तिद्दुदरिंद कॆलवु कालदवरॆगॆ मीनिन वासनॆयन्नु हॊंदिद्दळु.
+
+तंदॆय शुश्रूषॆ माडलोसुग नदियल्लि दोणियन्नु नडॆसुत्तिद्द अवळन्नु ऒम्मॆ तीर्थयात्रॆ माडुत्ता तिरुगुत्तिद्द पराशरनु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रूपसत्त्वसमायुक्ता सर्वैः समुदिता गुणैः।  
@@ -1593,6 +1834,13 @@ That girl was known by the name of Satyavati. And gifted with great beauty and p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सिद्धर मनवन्नू सॆळॆयुव आ अतीव रूपसंपन्नॆयन्नु नोडिद आ धीमंत विद्वांस मुनिपुंगवनु अवळ सौंदर्यवन्नु बयसि वासवि कन्यॆयॊडनॆ कार्यनिरतनादनु. [^bmr_01_057_57_6]
+
+[^bmr_01_057_57_6]: दिव्यां तां वासवीं कन्यां रंभोरुं मुनिपुंगवः। ऎंब पाठांतरविदॆ (नीलकंठ).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वैव स च तां धीमांश्चकमे चारुहासिनीम्।  
@@ -1624,6 +1872,13 @@ That girl was known by the name of Satyavati. And gifted with great beauty and p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवळु हेळिदळु: “भगवन्! नोडु! दंडॆगळल्लि ऋषिगळु निंतिद्दारॆ. अवरु नम्मन्नु नोडुत्तिद्दंतॆ नावु हेगॆ परस्पर समागम हॊंदोण?” [^bmr_01_057_57_7]
+
+[^bmr_01_057_57_7]: इदर मॊदलु नीलकंठीयदल्लि ई श्लोकार्धविदॆ: संगमं मम कल्याणी कुरुष्वेत्यभ्यभाषत।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संगमं मम कल्याणि कुरुष्वेत्यभ्यभाषत।  
@@ -1649,6 +1904,11 @@ That girl was known by the name of Satyavati. And gifted with great beauty and p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद भगवान् प्रभुवु आ स्थळदल्लि कत्तलॆ कवियुवंतॆ मंजन्नु निर्मिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1682,6 +1942,11 @@ That girl was known by the name of Satyavati. And gifted with great beauty and p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+परमऋषियु तक्षणवे सृष्टिसिद कत्तलॆय आवरणवन्नु कंडु विस्मित मनस्विनियु नाचुत्ता हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन देशः स सर्वस्तु तमोभूत इवाभवत्।  
@@ -1712,6 +1977,11 @@ That girl was known by the name of Satyavati. And gifted with great beauty and p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! सदा पितृवशदल्लिद्दु अवनन्ने अनुसरिसुत्तिरुव नानु कन्यॆयॆंदु तिळि. अनघ! निन्नॊडनॆ सेरुवुदरिंद नन्न कन्याभावदल्लि दोषवुंटागुवुदल्लवे?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1746,6 +2016,11 @@ _सत्यवतीने कहा—_ भगवन्! आपको मा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! कन्यत्व दूषित नानु हेगॆ मनॆगॆ हिंदिरुगलि? धीमंत! आग नानु मनॆयल्लि वासिसलु उत्सुकळागुवुदिल्ल. भगवन्! इवॆल्लवन्नू योचिसि, नंतर निनगॆ तिळिदद्दन्नु माडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वत्संयोगाच्च दुष्येत कन्याभावो ममानघ।  
@@ -1774,6 +2049,13 @@ _सत्यवतीने कहा—_ भगवन्! आपको मा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळिद अवळल्लि बहळ संतसगॊंड आ ऋषिसत्तमनु “नन्न प्रिय कार्यवन्नु माडिद नंतरवू नीनु कन्यॆयागिये उळियुवॆ” ऎंदनु.
+
+“भामिनि! भीरु! निनगिष्टवाद वरवन्नु केळु. शुचिस्मिते! नन्न प्रसादवु ई हिंदॆ ऎंदू वृथवागिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1804,6 +2086,11 @@ _सत्यवतीने कहा—_ भगवन्! आपको मा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद अवळु तन्न देहवु उत्तम सुगंधवन्नु हॊंदलि ऎंदु वरवन्नु केळलु अवळ मनस्सिन आकांक्षॆयन्नु भगवान् प्रभुवु नीडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1841,6 +2128,13 @@ Seen by them, how can I grant thy wish?'
 "Thus addressed by her, the ascetic thereupon created a fog (which existed not before and) which enveloped the whole region in darkness. And the maiden, beholding the fog that was created by the great Rishi wondered much. And the helpless one became suffused with the blushes of bashfulness. And she said, 'O holy one, note that I am a maiden under the control of my father. O sinless one, by accepting your embraces my virginity will be sullied. O best of Brahmanas, my virginity being sullied, how shall I, O Rishi, be able to return home? Indeed, I shall not then be able to bear life. Reflecting upon all this, O illustrious one, do that which should be done.' That best of Rishis, gratified with all she said, replied, "Thou shall remain a virgin even if thou grantest my wish. And, O timid one, O beauteous lady, solicit the boon that thou desirest. O thou of fair smiles, my grace hath never before proved fruitless.' Thus addressed, the maiden asked for the boon that her body might emit a sweet scent (instead of the fish-odour that it had). And the illustrious Rishi thereupon granted that wish of her heart.
 
 "Having obtained her boon, she became highly pleased, and her season immediately came. And she accepted the embraces of that Rishi of wonderful deeds. And she thenceforth became known among men by the name of Gandhavati (the sweet-scented one). And men could perceive her scent from the distance of a yojana. And for this she was known by another name which was Yojanagandha (one who scatters her scent for a yojana all around).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई वरवन्नु पडॆदु प्रीतळाद अवळु स्त्रीभावगुण भूषितळागि आ अद्भुत कर्मणि ऋषिय बळि सारि कूडिदळु.
+
+अंदिनिंद अवळु गंधवती ऎंब हॆसरिनिंद भुवियल्लि प्रथितगॊंडळु. भुवियल्लि नररिगॆ अवळ सुगंधवु ऒंदु योजन दूरदिंदलू सूसुवंतित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1884,6 +2178,13 @@ Seen by them, how can I grant thy wish?'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद अवळु योजनगंधि ऎंब हॆसरिनिंदलू करॆयल्पडुत्ताळॆ. भगवान् पराशरनु तन्न निवेशनक्कॆ तॆरळिदनु.
+
+ई रीति अनुत्तम वरवन्नु पडॆद सत्यवतियु हर्षितळादळु. पराशरनन्नु सेरिद कूडले अवळु आ यमुना द्वीपदल्लि वीर्यवंत पारशर्यनिगॆ जन्मवित्तळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति सत्यवती हृष्टा लब्ध्वा वरमनुत्तमम् ॥ ८३ ॥  
@@ -1918,6 +2219,11 @@ Seen by them, how can I grant thy wish?'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तपस्सन्ने मनदल्लिट्टुकॊंडिद्द अवनु तायिय ऎदुरु निंतु “नीनु ऎंदु नन्नन्नु नॆनॆदुकॊळ्ळुत्तीयो आग निनगॆ काणिसिकॊळ्ळुत्तेनॆ मत्तु बेकाद कार्यवन्नु नडॆसिकॊडुत्तेनॆ” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मातरमनुज्ञाप्य तपस्येव मनो दधे।  
@@ -1945,6 +2251,11 @@ And the illustrious Parasara, after this, went to his own asylum.
 "And Satyavati gratified with having obtained the excellent boon in consequence of which she became sweet-scented and her virginity remained unsullied conceived through Parasara's embraces. And she brought forth the very day, on an island in the Yamuna, the child begot upon her by Parasara and gifted with great energy. And the child, with the permission of his mother, set his mind on asceticism. And he went away saying, 'As soon as thou rememberest me when occasion comes, I shall appear unto thee.'
 
 "And it was thus that Vyasa was born of Satyavati through Parasara. And because he was born in an island, he was called Dwaipayana (Dwaipa or islandborn).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति द्वैपायननु पराशरनिंद सत्यवतियल्लि जनिसिदनु. द्वीपदल्लि अवन जन्मवादुदरिंद अवनु द्वैपायननादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2066,6 +2377,13 @@ _सत्यवती बोली—_ पिताजी! महर्षि �
 And the learned Dwaipayana, beholding that virtue is destined to become lame by one leg each yuga (she having four legs in all) and that the period of life and the strength of men followed the yugas, and moved by the desire of obtaining the favour of Brahman and the Brahmanas, arranged the Vedas. And for this he came to be called Vyasa (the arranger or compiler).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युगयुगदल्लियू धर्मद ऒंदॊंदु कालु कुंटागुवुदॆंदू मत्तु मनुष्यर आयस्सु-शक्तिगळु युगनियमगळन्नु अनुसरिसिदॆ ऎंदु तिळिद अवनु ब्रह्म मत्तु ब्राह्मणरिगॆ अनुग्रहकार्य माडबेकॆंदु बयसि वेदगळन्नु विंगडिसिदनु, मत्तु इदरिंदले अवनु व्यासनॆंदु प्रसिद्धनादनु. [^bmr_01_057_57_8]
+
+[^bmr_01_057_57_8]: इदक्कॆ मॊदलु नीलकंठीयदल्लि सत्यवतिय सुगंधत्वद कुरितु दाशनु प्रश्निसुव सन्निवेशवन्नु वर्णिसुव ई अधिक श्लोकगळिवॆ: ततः सत्यवती हृष्टा जगाम स्वं निवेशनम्। तस्यास्त्वायोजनाद् गंधमाजिघ्नंति नरा भुवि।। दाशराजस्तु तद्गंधमाजिघ्नन् प्रीतिमाहवत्। दाश उवाच। त्वामाहुर्मत्य्सगंधेति कथं बाले सुगंधता। आपस्य मत्स्यगंधत्वं केन दत्ता सुगंधता।। सत्यवत्युवाच: शक्तेः पुत्रो महाप्राज्ञः पराशर इति स्मृतः। नावं वाहयमानाया मम दृष्ट्वा सुगर्हितं। अपास्य मत्स्यगंधत्वं योजनाद् गंधतां ददौ।। ऋषेः प्रसादं दृष्ट्वा तु जनाः प्रीतिमुपागमन्।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पादापसारिणं धर्मं स तु विद्वान् युगे युगे।  
@@ -2115,6 +2433,11 @@ And the learned Dwaipayana, beholding that virtue is destined to become lame by 
 The boon-giving great one then taught Sumanta, Jaimini, Paila, his son Suka, and Vaisampayana, the Vedas having the Mahabharata for their fifth. And the compilation of the Bharata was published by him through them separately.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वरिष्ठ वरद प्रभुवु वेदगळन्नु मत्तु ऐदनॆयदाद महाभारतवन्नु सुमंत, जैमिनि, पैल, तन्न मग शुक मत्तु वैशंपायननिगॆ हेळिकॊट्टनु. इवरु तम्म तम्म शैलिगळल्लि भारतवन्नु प्रकाशिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदानध्यापयामास महाभारतपञ्चमान् ।  
@@ -2149,6 +2472,11 @@ The boon-giving great one then taught Sumanta, Jaimini, Paila, his son Suka, and
 "Then Bhishma, of great energy and fame and of immeasurable splendour, and sprung from the component parts of the Vasus, was born in the womb of Ganga through king Santanu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर शांतनवनिंद गंगॆयल्लि अमितध्युति महावीर महायशस्वि भीष्मनु वसुवीर्यदिंद हुट्टिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा भीष्मः शान्तनवो गङ्गायाममितद्युतिः।  
@@ -2179,6 +2507,11 @@ The boon-giving great one then taught Sumanta, Jaimini, Paila, his son Suka, and
 <details><summary>Ganguli</summary>
 
 And there was a Rishi of the name of Animandavya of great fame. And he was conversant with the interpretations of the Vedas, was illustrious, gifted with great energy, and of great reputation. And, accused of theft, though innocent, the old Rishi was impaled. He thereupon summoned Dharma and told him these words, 'In my childhood I had pierced a little fly on a blade of grass, O Dharma!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ ऒम्मॆ सुमहायश विख्यात अणीमांडव्य ऎन्नुव ऋषियन्नु कळ्ळनल्लदिद्दरू कळ्ळनॆन्नुव अनुमानदिंद शूलक्केरिसलागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2216,6 +2549,11 @@ And there was a Rishi of the name of Animandavya of great fame. And he was conve
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग ई महर्षियु धर्मनन्नु करॆदु हेळिदनु: “बाल्यदल्लि नानु ऒंदु पक्षियन्नु दर्बॆय तुदियिंद चुच्चिद्दॆ अष्टॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इषीकया मया बाल्याद् विद्धा ह्येका शकुन्तिका।  
@@ -2239,6 +2577,11 @@ And there was a Rishi of the name of Animandavya of great fame. And he was conve
 <details><summary>Ganguli</summary>
 
 I recollect that one sin: but I cannot call to mind any other.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई अपराध मात्र ननगॆ नॆनपिदॆ. धर्म! बेरॆ याव पापवू नन्निंदादद्दु नॆनपिल्ल. इदन्नु नानु सहस्रारु वर्षगळ तपस्सुगळिंदलू हेगॆ जयिसलिल्ल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2277,6 +2620,11 @@ I recollect that one sin: but I cannot call to mind any other.
 I have, however, since practised penances a thousandfold. Hath not that one sin been conquered by this my asceticism? And because the killing of a Brahmana is more heinous than that of any other living thing, therefore, hast thou, O Dharma, been sinful. Thou shalt, therefore, be born on earth in the Sudra order.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व भूतवधॆगळिगिंतलू ब्राह्मणवधॆयु दॊड्डदु. आदुदरिंद निन्न ई पापदिंद नीनु शूद्रयोनियल्लि जनिसुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् त्वं किल्बिषी धर्म शूद्रयोनौ जनिष्यसि।  
@@ -2308,6 +2656,11 @@ I have, however, since practised penances a thousandfold. Hath not that one sin 
 And for that curse Dharma was born a Sudra in the form of the learned Vidura of pure body who was perfectly sinless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन ई शापदिंद धर्मनू कूड दोषगळिल्लद देहवन्नु हॊंदिद धार्मिक विद्वान् विदुरन रूपदल्लि शूद्रयोनियल्लि जनिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्वान् विदुररूपेण धार्मी तनुरकिल्बिषी।  
@@ -2331,6 +2684,11 @@ And for that curse Dharma was born a Sudra in the form of the learned Vidura of 
 <details><summary>Ganguli</summary>
 
 And the Suta was born of Kunti in her maidenhood through Surya. And he came out of his mother's womb with a natural coat of mail and face brightened by ear-rings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मुनिसमान संजयनु गावल्गणनल्लि सूतनागि जनिसिदनु. महारथि कर्णनु हुट्टुवागले सहज कवच मत्तु मुखवन्नु बॆळगिसुत्ता हॊळॆयुत्तिद्द कुंडलगळन्नु धरिसि सूर्यनिंद कन्यॆ कुंतियल्लि जनिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2363,6 +2721,11 @@ And the Suta was born of Kunti in her maidenhood through Surya. And he came out 
 And Vishnu himself, of world-wide fame, and worshipped of all the worlds, was born of Devaki through Vasudeva, for the benefit of the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोकनमस्कृत विष्णुवु लोक अनुग्रहार्थवागि महायश वसुदेव देवकियरल्लि जनिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुग्रहार्थं लोकानां विष्णुर्लोकनमस्कृतः ।  
@@ -2386,6 +2749,13 @@ And Vishnu himself, of world-wide fame, and worshipped of all the worlds, was bo
 <details><summary>Ganguli</summary>
 
 He is without birth and death, of radiant splendour, the Creator of the universe and the Lord of all!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ अनादिनिधन, देव, कर्ता, जगत् प्रभु, अव्यक्त, अक्षर, ब्रह्म, प्रधान, निर्गुणात्मक, आत्म, अव्यय, प्रकृतिय परम प्रभावि, पुरुष, विश्वकर्म, सत्वयोगि, धृव, अक्षर, अनंत, अचल, देव, हंस, नारायण, प्रभु, धातार, अजर, नित्य, परमव्यय, पुरुष, विभु, कर्त, सर्वभूतपितामहनॆंदु करॆयल्पडुववनु धर्मसंवर्धनक्कागि अंधक-वृष्णिगळल्लि जनिसिदनु. [^bmr_01_057_57_9]
+
+[^bmr_01_057_57_9]: नीलकंठीयदल्लि इदक्कॆ मॊदलु ई श्लोकार्धविदॆ: कैवल्यं निर्गुणं विश्वमनादिमजमव्ययम्।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2506,6 +2876,11 @@ Indeed, he who is the invisible cause of all, who knoweth no deterioration, who 
 "And Satyaki and Kritavarma, conversant with (the use of) weapons possessed of mighty energy, well-versed in all branches of knowledge, and obedient to Narayana in everything and competent in the use of weapons, had their births from Satyaka and Hridika.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारायणन अनुव्रत अस्त्रज्ञरू, महावीर्यरू, सर्वशास्त्रविशारदरू अस्त्रविशारदरू आद सात्यकि-कृतवर्मरु सत्यक मत्तु हृदीकरल्लि जनिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सात्यकिः कृतवर्मा च नारायणमनुव्रतौ।  
@@ -2542,6 +2917,11 @@ Indeed, he who is the invisible cause of all, who knoweth no deterioration, who 
 And the seed of the great Rishi Bharadwaja of severe penances, kept in a pot, began to develop. And from that seed came Drona (the pot-born).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरद्वाजन स्खलित वीर्यवु द्रोणियल्लि बॆळॆयतॊडगितु. अदरिंद महर्षि उग्रतपस्वि द्रोणनु जनिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भरद्वाजस्य च स्कन्नं द्रोण्यां शुक्रमवर्धत।  
@@ -2570,6 +2950,11 @@ And the seed of the great Rishi Bharadwaja of severe penances, kept in a pot, be
 <details><summary>Ganguli</summary>
 
 And from the seed of Gautama, fallen upon a clump of reeds, were born two that were twins, the mother of Aswatthaman (called Kripi), and Kripa of great strength.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शरद्वत गौतमनिंद, हुल्लिन राशियल्लि अवळिगळु जनिसिदरु - अश्वत्थामन जननि मत्तु महाबलि कृप. अस्त्रभृतरल्लि श्रेष्ठ अश्वत्थामनु द्रोणनिंद जनिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2602,6 +2987,11 @@ And from the seed of Gautama, fallen upon a clump of reeds, were born two that w
 <details><summary>Ganguli</summary>
 
 Then was born Dhrishtadyumna, of the splendour of Agni himself, from the sacrificial fire. And the mighty hero was born with bow in hand for the destruction of Drona.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+साक्षात् अग्निसमद्युति वीर वीर्यवान् धृष्टध्युम्ननू कूड द्रोणविनाशक्कागि धनुस्सन्नु हिडिदे यज्ञवु नडॆयुत्तिरुवाग उरियुत्तिरुव बॆंकियल्लि जनिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2644,6 +3034,11 @@ Then was born Dhrishtadyumna, of the splendour of Agni himself, from the sacrifi
 And from the sacrificial altar was born Krishna (Draupadi) resplendent and handsome, of bright features and excellent beauty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदे यज्ञकुंडदल्लि तेजस्विनि, शुभॆ, उत्तम रूपिणि, तन्न रूपदिंद विभ्राजमान कृष्णॆयू जनिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रैव वेद्यां कृष्णापि जज्ञे तेजस्विनी शुभा।  
@@ -2675,6 +3070,11 @@ And from the sacrificial altar was born Krishna (Draupadi) resplendent and hands
 <details><summary>Ganguli</summary>
 
 Then was born the disciple of Prahlada, viz., Nagnajit, and also Suvala. And from Suvala was born a son, Sakuni, who from the curse of the gods became the slayer of creatures and the foe of virtue. And unto him was also born a daughter (Gandhari), the mother of Duryodhana. And both were well-versed in the arts of acquiring worldly profits.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रह्रादन शिष्यनागिद्द नग्नजितुवु सुबलनागि हुट्टिदनु. देवप्रकोपनदिंद अवन संततियु धर्मनाशकवायितु. अवनिगॆ गांधार राजपुत्र सौबल शकुनि मत्तु दुर्योधनन मातॆ – ई इब्बरु मक्कळु हुट्टिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2713,6 +3113,15 @@ Then was born the disciple of Prahlada, viz., Nagnajit, and also Suvala. And fro
 And from Krishna was born, in the soil of Vichitravirya, Dhritarashtra, the lord of men, and Pandu of great strength. And from Dwaipayana also born, in the Sudra caste, the wise and intelligent Vidura, conversant with both religion and profit, and free from all sins. And unto Pandu by his two wives were born five sons like the celestials. The eldest of them was Yudhishthira.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णद्वैपायननिंद विचित्रवीर्यन क्षेत्रदल्लि जनेश्वर धृतराष्ट्र मत्तु महाबलि पांडुवु जनिसिदरु.
+
+पांडुविगॆ अवन ईर्वरु पत्नियरल्लि देवसमान ऐवरु पुत्ररु जनिसिदरु. अवरल्लि ज्येष्ठनु गुणवंत युधिष्ठिर. [^bmr_01_057_57_10]
+
+[^bmr_01_057_57_10]: नीलकंठीयदल्लि इदक्कॆ मॊदलु विदुरन कुरिताद ई श्लोकविदॆ: धर्मार्थकुशलो धीमान् मेधावी धूतकल्मषः। विदुरः शूद्रयूनौ तु जज्ञे द्वैपायनादपि।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णद्वैपायनाज्जज्ञे धृतराष्ट्रो जनेश्वरः ।  
@@ -2749,6 +3158,13 @@ And from Krishna was born, in the soil of Vichitravirya, Dhritarashtra, the lord
 And Yudhishthira was born (of the seed) of Dharma (Yama, the god of justice); and Bhima of the wolf's stomach was born of Marut (the god of wind), and Dhananjaya, blessed with good fortune and the first of all wielders of weapons, was born of Indra; and Nakula and Sahadeva, of handsome features and ever engaged in the service of their superiors, were born of the twin Aswins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मनिंद युधिष्ठिर, मारुतनिंद वृकोदर, इंद्रनिंद सर्वशस्त्रभृतरल्लि श्रेष्ठ श्रीमान् धनंजय – इवरु जनिसिदरु.
+
+रूप संपन्नरू गुरुशुश्रूषणा निरतरू आद अवळि नकुल मत्तु सहदेवरु अश्विनियरिंद जनिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्माद् युधिष्ठिरो जज्ञे मारुताच्च वृकोदरः।  
@@ -2774,6 +3190,11 @@ And Yudhishthira was born (of the seed) of Dharma (Yama, the god of justice); an
 <details><summary>Ganguli</summary>
 
 And unto the wise Dhritarashtra were born a hundred sons, viz., Duryodhana and others, and another, named Yuyutsu, who was born of a vaisya woman.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धीमंत धृतराष्ट्रनिगॆ दुर्योधननू सेरि नूरु पुत्ररु मत्तु युयुत्सुवू जनिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2837,6 +3258,13 @@ And amongst those hundred and one, eleven, viz., Duhsasana, Duhsaha, Durmarshana
 And Abhimanyu was born of Subhadra, the sister of Vasudeva through Arjuna, and was, therefore, the grandson of the illustrious Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननिंद सुभद्रॆयल्लि वासुदेवन अळिय मत्तु महात्म पांडुविन मॊम्मग अभिमन्युवु जनिसिदनु. [^bmr_01_057_57_11]
+
+[^bmr_01_057_57_11]: नीलकंठीयदल्लि धृतराष्ट्रन मक्कळल्लि एकादश महारथरन्नु सूचिसुव ई श्लोकगळिवॆ: ततो दुःशासनश्चैव दुःसहश्चापि भारत। दुर्मर्षणो विकर्णश्च चित्रसेनो विविंशतिः।। जयः सत्यव्रतश्चैव पुरुमित्रश्च भारत। वैश्यापुत्रो युयुत्सुश्च एकादश महारथाः।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिमन्युः सुभद्रायामर्जुनादभ्यजायत ।  
@@ -2856,6 +3284,11 @@ And Abhimanyu was born of Subhadra, the sister of Vasudeva through Arjuna, and w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पंच पांडवरिगॆ कृष्णॆयल्लियू सह ऐवरु रूपसंपन्न सर्वशस्त्रविशारद कुमाररु जनिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2882,6 +3315,13 @@ And Abhimanyu was born of Subhadra, the sister of Vasudeva through Arjuna, and w
 <details><summary>Ganguli</summary>
 
 And unto the five Pandavas were born five sons by (their common wife) Panchali. And these princes were all very handsome and conversant with all branches of knowledge. From Yudhishthira was born Pritivindhya; from Vrikodara, Sutasoma; from Arjuna, Srutakirti; from Nakula, Satanika; and from Sahadeva, Srutasena of great prowess; and Bhima, in the forest begot on Hidimva a son named Ghatotkacha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनिंद प्रतिविंद्य, वृकोदरनिंद सुतसोम, अर्जुननिंद चारुकीर्ति, मत्तु नकुलनिंद शतानीक.
+
+मत्तु सहदेवनिंद प्रतापवंत शृतसेन. वनदल्लि हिडिंबॆयल्लि भीमनिंद घटोत्कचनु हुट्टिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2913,6 +3353,11 @@ And from Drupada was born a daughter Sikhandin who was afterwards transformed in
 "In that great battle of the Kurus came hundreds of thousands of monarchs for fighting against one another. The names of the innumerable host I am unable to recount even in ten thousand years. I have named, however, the principal ones who have been mentioned in this history.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिखंडियु द्रुपदनल्लि कन्यॆयागि हुट्टि पुत्रत्ववन्नु पडॆदळु. अवळिगॆ प्रियवादुदन्नु माडलोसुग यक्ष स्थूलनु पुरुषत्ववन्नु नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिखण्डी द्रुपदाज्जज्ञे कन्या पुत्रत्वमागता।  
@@ -2941,6 +3386,13 @@ And from Drupada was born a daughter Sikhandin who was afterwards transformed in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल कुरु राजरू मत्तु सेनॆगळू आ बृहत् युद्धदल्लि परस्पररॊडनॆ होराडलु सेरिद्दरु.
+
+आ अपरिमेयरॆल्लर हॆसरुगळन्नु ऒंदु वर्षदल्लियू हेळलु शक्यविल्ल. ई आख्यानदल्लि सूचितगॊंड कॆलवु मुख्यर हॆसरुगळन्नु मात्र नानु हेळिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरूणां विग्रहे तस्मिन् समागच्छन् बहून्‌ यथा।  
@@ -2953,6 +3405,11 @@ And from Drupada was born a daughter Sikhandin who was afterwards transformed in
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कौरवोंके उस महासमरमें युद्ध करनेके लिये राजाओंके कई लाख योद्धा आये थे। दस हजार वर्षोंतक गिनती की जाय तो भी उन असंख्य योद्धाओंके नाम पूर्णतः नहीं बताये जा सकते। यहाँ कुछ मुख्य-मुख्य राजाओंके नाम बताये गये हैं, जिनके चरित्रोंसे इस महाभारत-कथाका विस्तार हुआ है॥१२६-१२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आदिवंशावतरण पर्वदल्लि व्यासाद्युत्पत्ति ऎन्नुव ऐवत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

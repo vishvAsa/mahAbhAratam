@@ -14,6 +14,11 @@ title_full = "134 बन्दी और अष्टावक्रका श�
 
 बन्दी और अष्टावक्रका शास्त्रार्थ, बन्दीकी पराजय तथा समङ्गामें स्नानसे अष्टावक्रके अंगोंका सीधा होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बंदिन् मत्तु अष्टावक्रर नडुवॆ वाद; बंदिय सोलु (1-21). बंदियु वरुणन मगनॆंदू, तंदॆय यज्ञक्कॆ योग्य विप्ररन्नु कळुहिसुत्तिद्दनॆंदू तिळिदुबंदुदु (22-25). कहोडनु पुनः बदुकि बरुवुदु; बंदियु सागरवन्नु प्रवेशिसिदुदु (26-39).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -30,6 +35,11 @@ title_full = "134 बन्दी और अष्टावक्रका श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु हेळिदनु: “राजन्! ई उग्रसेनॆय समितियल्लि अप्रतिम राजरुगळ समावेशदल्लि महासरोवरदल्लि हंसगळ निनाददंतॆ वादिगळिगॆ तप्पिसिकॊंडु होगलु अवकाशविरलिक्किल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -70,6 +80,11 @@ _अष्टावक्र बोले—_ भयंकर सेनाओं
 "Ashtavakra said, 'O king, O leader of fierce legions, in this assembly of monarchs of unrivalled power who have met together, I am unable to find out Vandin, chief of the controversialists. But I am searching for him, even as one doth for a swan on a vast expanse of water. O Vandin, thou regardest thyself as the foremost of controversialists. When though wilt engage with me in staking, thou wilt not be able to flow like the current of a river. I am like a full-flaming fire. Be silent before me, O Vandin! Do not awaken a sleeping tiger.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अतिवादियॆंदु तिळिदवनु इंदु वेगवागि हरियुत्तिरुव नदियंतॆ नन्नन्नु कॊच्चिकॊंडु होगदिरलि! समित्तन्नु सुडुत्तिरुव अग्निय तेजस्सुळ्ळ नन्न मुंदॆ बंदु निल्लु बंदिन्!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मेऽद्य वक्ष्यस्यतिवादिमानिन्  
@@ -107,6 +122,11 @@ _अष्टावक्र बोले—_ भयंकर सेनाओं
 <details><summary>Ganguli</summary>
 
 Know that thou shalt not escape unstung, after trampling on the head of a venomous snake, licking the corners of its mouth with its tongue, and who hath been hurt by thy foot.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बंदियु हेळिदनु: “निद्दॆयल्लिद्द हुलियन्नु अथवा तन्न बायियन्नु सवरुत्तिरुव विषभरित हावन्नु करॆदु ऎब्बिसबेड! निन्न पाददिंद अवन तलॆयन्नु ऒद्दॆयादरॆ अदु कच्चदे इरुवुदिल्ल ऎन्नुवुदन्नु चॆन्नागि तिळिदुको!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -149,6 +169,11 @@ _बन्दीने कहा—_ मुझे सोता हुआ सि�
 That weak man who, in pride of strength, attempts to strike a blow at a mountain, only gets his hands and nails hurt, but no wound is left on the mountain itself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गट्टियाद देहविद्दरू दुर्बलनागि दर्पदिंद पर्वतवन्नु हॊडॆदरॆ अवनदे कै मत्तु उगुरुगळु गायगॊळ्ळुत्तवॆ. आ पर्वतद मेलॆ यावुदे रीतिय गायवु काणुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो वै दर्पात् संहननोपपन्नः  
@@ -184,6 +209,11 @@ That weak man who, in pride of strength, attempts to strike a blow at a mountain
 <details><summary>Ganguli</summary>
 
 As the other mountains are inferior to the Mainaka, and as calves are inferior to the ox, so are all other kings of the earth inferior to the lord of Mithila.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मिथिलद राजनिगॆ ऎल्ल राजरुगळु मैनाकपर्वतदडियल्लिरुव पर्वतगळंतॆ. ऎत्तिन ऎदुरिगॆ करुगळु हेगो हागॆ ई राजरुगळु अवनिगिंत चिक्कवरु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -258,6 +288,11 @@ And as Indra is the foremost of celestials, and as the Ganga is the best of rive
 "Lomasa said, 'Saying this, O Yudhishthira, wroth with Vandin, Ashtavakra thus thundered in the assembly, and addressed him in these words, 'Do thou answer my questions, and I shall answer thine.' Thereat Vandin said, 'One only fire blazeth forth in various shapes; one only sun illumineth this whole world; one only hero, Indra, the lord of celestials, destroyeth enemies; and one only Yama is the sole lord of the Pitris.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “राजन्! आ समितियल्लि क्रोधिष्ठनागि अष्टावक्रनु गर्जिसुत्ता बंदिगॆ हेळिदनु: “नानु हेळुव वाक्यक्कॆ उत्तरवन्नु कॊडु. मत्तु नीनु हेळिदुदक्कॆ नानु उत्तरवन्नु कॊडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमष्टावक्रः समितौ हि गर्जन्-  
@@ -286,6 +321,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! (ब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बंदियु हेळिदनु: “ऒंदे ऒंदु अग्नियु बहळ रूपगळल्लि उरियुत्तदॆ. ऒब्बने सूर्यनु इवॆल्लवन्नू बॆळगिसुत्तानॆ. ऒब्बने वीर संहरिसुव देवराज. मत्तु पितृगळ ईश्वरनू ऒब्बने यम.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -324,6 +364,11 @@ _तब बन्दीने कहा—_ अष्टावक्र! एक 
 <details><summary>Ganguli</summary>
 
 Ashtavakra said, 'The two friends, Indra and Agni, ever move together; the two celestial sages are Narada and Parvata; twins are the Aswinikumaras; two is the number of the wheels of a car; and it is as a couple that husband and wife live together, as ordained by the deity.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु हेळिदनु: “इंद्र मत्तु अग्निगळीर्वरु सखरंतॆ नडॆयुत्तारॆ. नारद पर्वतरॆंब इब्बरु देवर्षिगळिद्दारॆ. अश्विनियरिब्बरु, रथक्कॆ चक्रगळॆरडु, मत्तु विधात्रनु पति पत्नियरॆंदु इब्बरन्नु माडिदनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -365,6 +410,11 @@ _अष्टावक्र बोले—_ जो दो मित्रो�
 Vandin said, 'Three kinds of born beings are produced by acts; the three Vedas together perform the sacrifice, Vajapeya; at three different times, the Adhwaryus commence sacrificial rites; three is the number of words: and three also are the divine lights.' Ashtavakra said, 'Four are the Asramas of the Brahmanas; the four orders perform sacrifices; four are the cardinal points; four is the number of letters; and four also, as is ever known, are the legs of a cow.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बंदियु हेळिदनु: “ई प्रजॆगळु मूरु कर्मगळिंद हुट्टुत्तारॆ. मूरु वेदगळु सेरि वाजपेयवॆनिसुत्तदॆ. अध्वर्यरु मूरु बारि ऒत्तुत्तारॆ. मूरु लोकगळु मत्तु मूरु ज्योतिगळिवॆ ऎंदु हेळुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिः सूयते कर्मणा वै प्रजेयं  
@@ -403,6 +453,11 @@ _बन्दीने कहा—_ यह सम्पूर्ण प्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु हेळिदनु: “ब्राह्मणरिगॆ नाल्कु घट्टगळिवॆ, नाल्वरु सेरि ई यज्ञवन्नु नडॆसुत्तारॆ. दिक्कुगळु नाल्कु. नाल्कु वर्णगळु मत्तु गोविगॆ नाल्कु कालुगळिवॆ ऎंदु सदा हेळुत्तारॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +511,11 @@ _अष्टावक्र बोले—_ ब्राह्मणोंक�
 <details><summary>Ganguli</summary>
 
 Vandin said, 'Five is the number of fires; five are the feet of the metre called Punki; five are the sacrifices; five locks, it is said in the Vedas, are on the heads of the Apsaras; and five sacred rivers are known in the world.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बंदियु हेळिदनु: “अग्निगळु ऐदु मत्तु पंक्तिगॆ ऐदु पादगळु. यज्ञगळु ऐदु विधदवु मत्तु इंद्रियगळु ऐदु. वेदगळल्लि काणुववु ऐदु मत्तु चूडगळू ऐदु. लोकदल्लि पुण्यवॆंदु ऐदु नदिगळु प्रख्यातवागिवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -512,6 +572,11 @@ _बन्दीने कहा—_ यज्ञकी अग्नि गा�
 Ashtavakra said. 'Six cows, it is asserted by some, and paid as a gratuity on the occasion of establishing the sacred fire; six are the seasons belonging to the wheel of time; six is the number of the senses; six stars constitute the constellation Kirtika; and six, it is found in all the Vedas, is the number of the Sadyaska sacrifice.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु हेळिदनु: “अग्नियन्नु इडुवुदक्कॆ आरु आकळुगळन्नु दानवन्नागि नीडबेकु. कालचक्रदल्लि आरे ऋतुगळिवॆ. इंद्रियगळु आरु. कृत्तिकगळु आरु. सर्व वेदगळल्लि कंडुबंदंतॆ साध्यकरु आरु मंदि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षडाधाने दक्षिणामाहुरेके  
@@ -549,6 +614,11 @@ _अष्टावक्र बोले—_ कुछ विद्वानो
 <details><summary>Ganguli</summary>
 
 Vandin said, 'Seven is the number of the domesticated animals; seven are the wild animals; seven metres are used in completing a sacrifice; seven are the Rishis, seven forms of paying homage are extant (in the world); and seven, it is known, are the strings of the Vina.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बंदियु हेळिदनु: “एळु बगॆय पळगिसिद मत्तु एळु बगॆय वन्य पशुगळिवॆ. एळु चंदस्सुगळु ऒंदु क्रतुवन्नु माडुत्तवॆ. ऋषिगळु एळु. एळु गौरवगळु. वीणॆयल्लि सप्त तंत्रिगळिवॆ ऎंदु प्रथितवागिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -596,6 +666,11 @@ _बन्दीने कहा—_ ग्राम्य पशु सात �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु हेळिदनु: “ऎंटु शाणगळु सेरि ऒंदु नूरागुत्तदॆ. सिंहवन्नु कॊल्लुव शरभक्कॆ ऎंटु कालुगळिवॆ. देवतॆगळल्लि वसुगळु ऎंटु ऎंदु केळिद्देवॆ. सर्वयज्ञवु ऎंटु यूपगळन्नु हॊंदिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अष्टौ शाणाः शतमानं वहन्ति  
@@ -638,6 +713,11 @@ _अष्टावक्र बोले—_ तराजूमें लगी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बंदियु हेळिदनु: “पितृगळिगॆ ऒंभत्तु सामिधगळन्नु हेळुत्तारॆ. सृष्टियु ऒंभत्तु हंतगळल्लि नडॆयुत्तदॆ ऎंदु हेळुत्तारॆ. बृहति संप्रदिष्टदल्लि ऒंभत्तु अक्षरगळिवॆ. लॆक्कदल्लि शाश्वतवागि ऒंभत्ते इरुवुदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -684,6 +764,11 @@ _बन्दीने कहा—_ पितृयज्ञमें समि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु हेळिदनु: “लोकदल्लि पुरुषनिगॆ हत्तु दशॆगळिवॆ ऎंदु हेळुत्तारॆ. ऒंदु साविरदल्लि संपूर्णवागि हत्तु नूरुगळिवॆ ऎंदु हेळुत्तारॆ. गर्भवतियु हत्तु तिंगळुगळु गर्भवन्नु धरिसुत्ताळॆ. इरकगळु हत्तु. दाशरु हत्तु मत्तु आर्णरु हत्तु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -732,6 +817,11 @@ _अष्टावक्रने कहा—_ पुरुषके लिय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बंदियु हेळिदनु: “एकादशिगॆ हन्नॊंदु पशुगळु, अदरल्लि हन्नॊंदु यूपगळू इरुत्तवॆ. प्राणविरुवक्कॆ विकारगळु हन्नॊंदु. दिविय देवरल्लि हन्नॊंदु रुद्ररन्नु ऎणिसुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकादशैकादशिनः पशूना-  
@@ -772,6 +862,11 @@ _बन्दीने कहा—_ प्राणधारी पशुओं
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु हेळिदनु: “ऒंदु संवत्सरदल्लि हन्नॆरडु तिंगळुगळिवॆ ऎंदु हेळुत्तारॆ. जगतिय पाददल्लि अक्षरगळु हन्नॆरडु. प्राकृत यज्ञवु हन्नॆरडु दिनगळु नडॆयुत्तवॆ ऎंदु हेळुत्तारॆ. विप्ररु हन्नॆरडु आदित्यरिद्दारॆंदु हेळुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संवत्सरं द्वादशमासमाहु-  
@@ -805,6 +900,11 @@ _अष्टावक्र बोले—_ एक संवत्सरमे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बंदियु हेळिदनु: “त्रयोदशी तिथियु महा उग्रवॆंदु हेळुत्तारॆ. ई भूमियु हदिमूरु द्वीपगळन्नु हॊंदिदॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -862,6 +962,11 @@ Ashtavakra said, 'Eight are the bags containing a hundred fold; eight is the num
 [^g3_3_134_2_n13]: According to some, endeavours to attain emancipation can be successful not in this world but in the world of Brahma. Others say that to that end a special yoga is necessary. By bringing forward the objects numbering thirteen. Vandin advances the opinion that, virtue, etc., are not sufficient for purposes of emancipation but that suitable time and place are also essential.
 
 Lomasa said, 'Having proceeded thus far, Vandin stopped. Thereupon Ashtavakra supplied the latter half of the sloka. Ashtavakra said, 'Thirteen sacrifices are presided over by Kesi; and thirteen are devoured by Atichhandas, (the longer metres) of the Veda.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “इदन्नु हेळि बंदियु निल्लिसिदनु. आ श्लोकद इन्नॊंदु अर्धवन्नु अष्टावक्रनु संपूर्णमाडिदनु: “केशियु हदिमूरु दिनगळु होराडिदनु. अतिच्चंदांसियु हदिमूररिंद प्रारंभवागुत्तदॆ ऎंदु हेळुत्तारॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -939,6 +1044,11 @@ _अष्टावक्र बोले—_ केशी नामक दा�
 And seeing Ashtavakra speaking and the Suta's son silent, and pensive, and with head downcast, the assembly broke into a long uproar.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतपुत्रनु सुम्मनागिद्दुदन्नु, अवनु तलॆतग्गिसि निंतिदुदन्नु, मत्तु अष्टावक्रनु मुंदुवरॆदुदन्नु नोडि अति दॊड्ड निनादवु हुट्टिबंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो महानुदतिष्ठन्निनाद-  
@@ -977,6 +1087,11 @@ And when the tumult thus arose in the splendid sacrifice performed by king Janak
 "Thereupon Ashtavakra said, 'Before this, this man, defeating the Brahmanas in controversy, used to cast them into water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज जनकन आ समृद्ध यज्ञदल्लि ई रीतिय तुमुलवु नडॆयुत्तिरुवाग, ऎल्ल विप्ररू कैमुगिदु अष्टावक्रनन्नु गौरविसलु मुंदादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्तथा संकुले वर्तमाने  
@@ -1009,6 +1124,11 @@ And when the tumult thus arose in the splendid sacrifice performed by king Janak
 <details><summary>Ganguli</summary>
 
 Let Vandin today meet with the same fate. Seize him and drown him in water.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु हेळिदनु: “वाददल्लि सोत अनेक ब्राह्मणरन्नु इवनु नीरिनल्लि मुळुगिसिद्दानॆ ऎंदु केळिद्देनॆ. इंदु बंदियु अदे धर्मवन्नु अनुसरिसलि. अवनन्नू हिडिदु मुळुगिसि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1057,6 +1177,11 @@ _तत्पश्चात् अष्टावक्रने कहा—_ 
 Vandin said. 'O Janaka, I am the son of king Varuna. Simultaneously with thy sacrifice, there also hath commenced a sacrifice extending over twelve years. It is for this that I have despatched the principal Brahmanas thither.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बंदियु हेळिदनु: “नानु राजा वरुणन मग. अल्लि अवन हन्नॆरडु वर्षगळ सत्रवु नडॆयुत्तिदॆ. जनक! निन्न सत्रक्कॆ सरिसमनागि नडॆयुत्तिरुव अदक्कागि नानु द्विजाग्ररन्नु अल्लिगॆ कळुहिसुत्तिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं पुत्रो वरुणस्योत राज्ञ-  
@@ -1086,6 +1211,11 @@ _बन्दी बोला—_ महाराज जनक! मैं रा
 They have gone to witness Varuna's sacrifice. Lo! there they are returning. I pay homage to the worshipful Ashtavakra, by whose grace to-day I shall join him who hath begot me.'
 
 "Ashtavakra said, 'Defeating the Brahmanas either by words or subtlety.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वरुणन यज्ञवन्नु नोडलु होगिरुव अवरॆल्लरू पुनः हिंदिरुगि बरुत्तारॆ. पूजनीयनाद अष्टावक्रनन्नु पूजिसुत्तेनॆ. याकॆंदरॆ अवन कारणदिंद नानु नन्न तंदॆयन्नु सेरुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1128,6 +1258,11 @@ They have gone to witness Varuna's sacrifice. Lo! there they are returning. I pa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु हेळिदनु: “निन्निंद समुद्रदल्लि मुळुगिसल्पट्ट विप्ररु कलितवरागिद्दरू बुद्धि मत्तु मातुगळल्लि सोतरु. संतरु योचनॆमाडि मातनाडुवंतॆ नानु अवरन्नु मातिन मूलक नीरिनिंद मेलॆ ऎत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विप्राः समुद्राम्भसि मज्जिता ये  
@@ -1157,6 +1292,11 @@ _अष्टावक्र बोले—_ राजन्! बन्दी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जातवेदाग्नियु सत्यवंतर मनॆगळन्नु हेगॆ सुडुवुदिल्लवो हागॆ बालक पुत्ररु कृपण मातुगळन्नाडिदरॆ संतरु आ मातुगळ कुरितु योचिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निर्दहञ्जातवेदाः सतां गृहान्  
@@ -1185,6 +1325,11 @@ _अष्टावक्र बोले—_ राजन्! बन्दी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्लेष्मातकियिंद निन्न वर्चस्सु क्षीणवागिदॆयो अथवा नीनु केळिद हॊगळिकॆगळिंद मत्तेरिदॆयो? जनक! नीनु मावुतनिंद सूचितगॊंड आनॆयंतिद्दीयॆ. नन्न ई मातुगळन्नु केळबेड.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1238,6 +1383,11 @@ Vandin had cast them into the waters of the sea. (That Vedic truth which he had 
 "Janaka said, 'Listening to thy words, I take them to be excellent and superhuman. Thy form also standeth manifest as superhuman. As thou hast to-day defeated Vandin in discussion, I place even him at thy disposal.' Ashtavakra said, 'O king, Vandin remaining alive, will not serve any purpose of mine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनकनु हेळिदनु: “निन्न दिव्यरूपी मातन्नु केळुत्तिद्देनॆ. नीनु अमानुषियागिद्दु साक्षात् दिव्यरूपियागिद्दीयॆ. बंदियन्नु नीनु विवाददल्लि सोलिसिद्दीयॆ. ईग नीनु बंदियन्नु निनगिष्टवादहागॆ बिडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणोमि वाचं तव दिव्यरूपा-  
@@ -1284,6 +1434,11 @@ If his father be really Varuna, let him be drowned in the sea.'
 Vandin said, 'I am King Varuna's son. I have no fear (therefore) in being drowned. Even at this moment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु हेळिदनु: “राजन्! ई बंदियु जीवितविरुवुदरिंद ननगेनू प्रयोजनविल्ल. वरुणनु अवन तंदॆयादरॆ अवनन्नु जलाशयदल्लि मुळुगिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानेन जीवता कश्चिदर्थो मे बन्दिना नृप।  
@@ -1314,6 +1469,11 @@ _अष्टावक्र बोले—_ महाराज! इस बन�
 <details><summary>Ganguli</summary>
 
 Ashtavakra shall see his long-lost sire, Kahoda.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बंदियु हेळिदनु: “राजन्! नानु वरुणन मग. नीरिनल्लि मुळुगुवुदक्कॆ ननगॆ भयविल्ल. स्वल्पये समयदल्लि अष्टावक्रनु बहुकालद हिंदॆ कळॆदुकॊंडिद्द तन्न तंदॆ कहोडनन्नु काणुत्तानॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1348,6 +1508,11 @@ _बन्दीने कहा—_ राजन्! मैं वास्त�
 "Lomasa said, 'Then rose before Janaka all the Brahmanas, after having been duly worshipped by the magnanimous Varuna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “अनंतर महात्म वरुणनिंद पूजितराद विप्ररॆल्लरू जनकन मुंदॆ ऎद्दुनिंतरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते पूजिता विप्रा वरुणेन महात्मना।  
@@ -1376,6 +1541,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 <details><summary>Ganguli</summary>
 
 Kahoda said, 'It is for this, O Janaka, that men pray for sons, by performing meritorious acts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कहोडनु हेळिदनु: “जनक! इदक्कागिये जनरु तम्म कर्मगळिंद मक्कळन्नु बयसुत्तारॆ. नानु माडलिक्कॆ असाध्यवादुदन्नु नन्न मगनु माडिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1415,6 +1585,11 @@ _उस समय कहोडने कहा—_ जनकराज! लोग
 That in which I had failed hath been achieved by my son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनक! अबलनिगॆ बलवंतनु जनिसिद्दानॆ, दड्डनिगॆ पंडितनु जनिसिद्दानॆ मत्तु तिळियदे इद्दवनिगॆ तिळिद मगनु जनिसिद्दानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उताबलस्य बलवानुत बालस्य पण्डितः।  
@@ -1439,6 +1614,11 @@ That in which I had failed hath been achieved by my son.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बंदियु हेळिदनु: “हरित परशुविनिंद स्वयं अंतकनु निन्न शत्रुगळ शिरवन्नु कत्तरिसुत्तानॆ. राज! निनगॆ रक्षणॆयिरलि!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1481,6 +1661,11 @@ That in which I had failed hath been achieved by my son.
 <details><summary>Ganguli</summary>
 
 Weak persons may have sons endued with strength; dunces may have intelligent sons; and the illiterate may have sons possessed of learning.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “महा उक्थवन्नु हागू महा सामवन्नु हाडलायितु. आ सत्रदल्लि चॆन्नागि सोमवन्नु कुडियलायितु. जनकन यज्ञदल्लि संतोषगॊंड साक्षात् देवतॆगळु शुचियाद तम्म तम्म भागगळन्नु स्वीकरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1537,6 +1722,11 @@ Vandin said, 'It is with thy sharpened axe, O monarch, that even Yama severeth t
 "Lomasa said, 'When in enhanced splendour, the Brahmanas had risen up, Vandin, taking king Janaka's permission, entered into the waters of the sea.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ऎल्ल विप्ररू मॊदलिगिंत प्रकाशमानरागि मेलॆद्द नंतर राजा जनकन अनुज्ञॆयन्नु पडॆदु बंदियु सागरद नीरन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुत्थितेष्वथ सर्वेषु राजन्  
@@ -1564,6 +1754,13 @@ _लोमशजी कहते हैं—_ राजन्! बन्दी�
 <details><summary>Ganguli</summary>
 
 And then Ashtavakra worshipped his father, and he himself also was worshipped by the Brahmanas. And having thus defeated the Suta's son. Ashtavakra returned to his own excellent hermitage, in company with his uncle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु तंदॆयन्नु पूजिसि, यथावत्तागि ब्राह्मणरिंद पूजिसिकॊंडु, तन्न मावनॊडनॆ बंदियन्नु सोलिसि तन्न उत्तम आश्रमक्कॆ हिंदिरुगिदनु[^bmr_03_134_134_1].
+
+[^bmr_03_134_134_1]: जनकनु अष्टावक्रन शिष्यनादनु. जनक-अष्टावक्रर संवादवु अष्टावक्र गीतॆयॆंदु प्रसिद्ध आध्यात्मिक ग्रंथवॆनिसिकॊंडिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1664,6 +1861,11 @@ And from that day that river came to be called Samanga and she became invested w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! इल्लि निन्न तम्मंदिरॊडनॆ मत्तु विप्ररॊडनॆ सुखवागि नीनु वासिसु. अजमीढ! अनंतर नन्नॊडनॆ शुचिकर्मगळु मत्तु भक्तियॊंदिगॆ पुण्यक्षेत्रगळिगॆ प्रयाणमाडुवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र कौन्तेय सहितो भ्रातृभिस्त्वं  
@@ -1675,6 +1877,11 @@ And from that day that river came to be called Samanga and she became invested w
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अजमीढकुलभूषण कुन्तीनन्दन! तुम विश्वासपूर्वक अपने भाइयों और ब्राह्मणोंके साथ यहाँ एक रात सुखसे रहकर कलसे पुनः मेरे साथ पवित्र कर्मोंमें अविचल श्रद्धा-भक्ति रखते हुए दूसरे-दूसरे पुण्यतीर्थोंकी यात्रा करना॥४१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि अष्टावक्रदल्लि नूरामूवत्त्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

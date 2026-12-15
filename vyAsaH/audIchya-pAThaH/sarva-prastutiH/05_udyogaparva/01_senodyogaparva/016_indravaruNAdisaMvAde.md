@@ -14,6 +14,11 @@ title_full = "016 बृहस्पतिद्वारा अग्नि औ
 
 बृहस्पतिद्वारा अग्नि और इन्द्रका स्तवन तथा बृहस्पति एवं लोकपालोंकी इन्द्रसे बातचीत
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बृहस्पतियु अग्नियन्नु स्तुतिसलु (1-9), अग्नियु इंद्रन इरुवन्नु बृहस्पतिगॆ सूचिसुवुदु (10-12). इंद्रनिद्दल्लिगॆ होगि बृहस्पतियु अवनिगॆ नहुषन कुरितु संपूर्णवागि तिळिसिदुदु (13-26). कुबेर, यम, सोम मत्तु वरुणरु इंद्रनन्नु भेटियादुदु (27-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "016 बृहस्पतिद्वारा अग्नि औ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बृहस्पतियु हेळिदनु: “अग्ने! नीनु ऎल्ल देवतॆगळ बायि! हव्यगळन्नु कॊंडॊय्युववनु. नीनु सर्वभूतगळ अंत्य. साक्षियागि गूढवागि संचरिसुत्तीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -60,6 +70,11 @@ _बृहस्पति बोले—_ अग्निदेव! आप स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कविगळु नीनु ऒब्बने ऎंदु मत्तु मूरु विधगळवनॆंदू हेळुत्तारॆ. हुताशन! नीनु हॊरटुहोदरॆ ई जगत्तु सद्यदल्लिये नाशवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वामाहुरेकं कवयस्त्वामाहुस्त्रिविधं पुनः ।  
@@ -84,6 +99,11 @@ _बृहस्पति बोले—_ अग्निदेव! आप स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नन्नु नमस्करिसि विप्ररु स्वकर्मगळिंद गॆद्द शाश्वत गतिगळिगॆ पत्नि सुतरॊंदिगॆ होगुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -110,6 +130,11 @@ _बृहस्पति बोले—_ अग्निदेव! आप स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अग्ने! नीने हव्यवाहन! नीने परम हविस्सु. सत्रगळल्लि निन्नन्ने यजिसुत्तारॆ. नीने यज्ञ मत्तु परम अध्वर.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमेवाग्ने हव्यवाहस्त्वमेव परमं हविः।  
@@ -131,6 +156,11 @@ _बृहस्पति बोले—_ अग्निदेव! आप स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हव्यवाह! ई मूरु लोकगळन्नु सृष्टिसि कालवु प्राप्तवादाग पुनः इदन्नु समिद्धवन्नागि जीर्णिसिकॊळ्ळुत्तीयॆ. ई सर्व भुवनगळु निन्निंद हुट्टिवॆ. अग्ने! नीने इवुगळ अंत्य.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -158,6 +188,11 @@ _बृहस्पति बोले—_ अग्निदेव! आप स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अग्ने! निन्नन्नु मोडवॆंदू करॆयुत्तारॆ. विद्युत्तू नीने. निन्निंद हॊरडुव ज्वालॆगळिंद सर्वभूतगळन्नु सुडुत्तीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +225,11 @@ _बृहस्पति बोले—_ अग्निदेव! आप स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीरु निन्नल्लिये तुंबिकॊंडिदॆ. ई जगत्तॆल्लवू निन्नन्ने अवलंबिसिदॆ. पावक! मूरु लोकगळल्लि निनगॆ तिळियदे इरुवुदु यावुदू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वय्यापो निहिताः सर्वास्त्वयि सर्वमिदं जगत्।  
@@ -209,6 +249,11 @@ _बृहस्पति बोले—_ अग्निदेव! आप स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्नल्लि हुट्टिदवुगळन्नु सर्ववू प्रीतिसुत्तवॆ. नीरन्नु प्रवेशिसु. शंकिसबेड! सनातन ब्राह्मी मंत्रगळिंद निन्नन्नु वृद्धिसुत्तेनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -234,6 +279,11 @@ _बृहस्पति बोले—_ अग्निदेव! आप स�
 <details><summary>Ganguli</summary>
 
 "Vrihaspati said, 'Thou art the mouth, O Agni, of all the gods. Thou art the carrier of sacred offerings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शल्यनु हेळिदनु: “भगवान् उत्तम कवियु हीगॆ हव्यवाहनन्नु स्तुतिसलु अवनु बृहस्पतिगॆ प्रीतियिंद ई उत्तम मातुगळन्नाडिदनु: “निनगॆ शक्रनन्नु तोरिसुत्तेनॆ. सत्यवन्ने निनगॆ हेळुत्तिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -271,6 +321,11 @@ _बृहस्पति बोले—_ अग्निदेव! आप स�
 <details><summary>Ganguli</summary>
 
 Thou, like a witness, hast access to the inner souls of all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग वह्नियु समुद्र मत्तु चिक्क हॊंडगळन्नू प्रवेशिसिदनु. शतक्रतुवु अडगिद्द सरोवरक्कू होदनु. भरतर्षभ! अल्लि पद्मगळल्लि हुडुकुत्तिरुवाग दंटिन मध्यदल्लिद्द देवेद्रनन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -331,6 +386,11 @@ _शल्य कहते हैं—_ युधिष्ठिर! तदन�
 The poets call thee single, and again three-fold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तक्षणवे हिंदिरुगि हेगॆ प्रभुवु अणुमात्रद रूपदरिसि कमलद दंटिनल्लि नॆलॆसिद्दानॆ ऎन्नुवुदनु बृहस्पतिगॆ तिळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आगत्य च ततस्तूर्णं तमाचष्ट बृहस्पतेः।  
@@ -350,6 +410,11 @@ The poets call thee single, and again three-fold.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग बृहस्पतियु देवर्षि-गंधर्वरॊडनॆ अल्लिगॆ होगि बलसूदननन्नु अवन हिंदिन कर्मगळन्नु हेळि स्तुतिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -376,6 +441,11 @@ The poets call thee single, and again three-fold.
 O eater of burnt offerings, abandoned by thee the Universe would forthwith cease to be.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“शक्र! दारुण महासुर नमुचि, मत्तु हागॆये घोरविक्रमिगळाद शंबर मत्तु बलरीर्वरू निन्निंद हतनादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महासुरो हतः शक्र नमुचिर्दारुणस्त्वया।  
@@ -399,6 +469,11 @@ O eater of burnt offerings, abandoned by thee the Universe would forthwith cease
 <details><summary>Ganguli</summary>
 
 The Brahmanas by bowing to thee, win with their wives and sons an eternal region, the reward of their own meritorious deeds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शतक्रतो! वृद्धिहॊंदु! ऎल्ला शत्रुगळन्नू निषूदिसु. वज्रिन्! ऎद्देळु! सेरिरुव देव-ऋषिगळन्नु नोडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -428,6 +503,11 @@ The Brahmanas by bowing to thee, win with their wives and sons an eternal region
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महेंद्र! विभो! दानवरन्नु संहरिसि नीनु लोकगळन्नु उद्धरिसिद्दीयॆ. देवराज! जगत्पते! नीरिन नॊरॆयन्नु सेरिसि, विष्णु तेजस्सिनिंद बलिष्टनागि हिंदॆ वृत्रनु निन्निंद हतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महेन्द्र दानवान् हत्वा लोकास्त्रातास्त्वया विभो।  
@@ -450,6 +530,11 @@ The Brahmanas by bowing to thee, win with their wives and sons an eternal region
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु सर्वभूतगळल्लि श्रेष्ठ, मत्तु मॆच्चिनवनु. निन्न समनाद भूतगळिरुवुदे गॊत्तिल्ल. शक्र! सर्वभूतगळू निन्नन्नु आधरिसिवॆ. नीनु देवतॆगळ महिमॆयन्नु हॆच्चिसिद्दीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +563,11 @@ The Brahmanas by bowing to thee, win with their wives and sons an eternal region
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महेंद्र! बलवन्नु पडॆदु देवतॆगळन्नू ऎल्ल लोकगळन्नू रक्षिसु.” ई रीति स्तुतिसल्पट्ट अवनु निधानवागि वर्धिसिदनु. तन्नदे रूपवन्नु तळॆदु बलान्वितनागि ऎदुरिगिद्द देव गुरु बृहस्पतिगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -525,6 +615,11 @@ The Brahmanas by bowing to thee, win with their wives and sons an eternal region
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“त्वष्ट्रिय मग महासुर मत्तु सुमहाकायनागि लोकगळन्ने नुंगलिद्द वृत्रन संहारवाद नंतर इन्नेनु कार्यवु उळिदुकॊंडिदॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं कार्यमवशिष्टं वो हतस्त्वाष्ट्रो महासुरः।  
@@ -549,6 +644,11 @@ The Brahmanas by bowing to thee, win with their wives and sons an eternal region
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बृहस्पतियु हेळिदनु: “मनुष्यर राज नहुषनु देवर्षिगणगळ तेजस्सिनिंद देवराज्यवन्नु पडॆदु ऎल्लरन्नू तुंबा बाधिसुत्तिद्दानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -575,6 +675,11 @@ _बृहस्पति बोले—_ देवेन्द्र! मन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “दुर्लभवाद देवतॆगळ राज्यवन्नु नहुषनु हेगॆ पडॆदनु? बृहस्पते! याव तपस्सन्नु अवनु माडिदनु? अवन वीर्यवॆष्टु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -615,6 +720,11 @@ _इन्द्र बोले—_ बृहस्पते! नहुषन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बृहस्पतियु हेळिदनु: “नीनु महेंद्र पदवियन्नु त्यजिसिदाग भीतराद देवतॆगळु शक्रनन्नु बयसिदरु. शक्र! आग देवतॆगळु, पितृगळु मत्तु ऋषिगळु गंधर्वगणगळन्नू कूडि ऎल्लरू नहुषनल्लिगॆ होगि “नीनु भुवनद राजनू गोप्तनू आगु” ऎंदु अल्लि हेळिदरु. अवरिगॆ नहुषनु “नानु शक्रनागुवुदिल्ल. निम्म तपस्सु मत्तु तेजस्सन्नु नन्नल्लि तुंबि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवा भीताः शक्रमकामयन्त  
@@ -643,6 +753,11 @@ _बृहस्पति बोले—_ शक्र! आपने जब उ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु अवनन्नु देवतॆगळु वर्धिसिदरु. घोरवीर्यद नहुषनु राजनादनु. त्रैलोक्यद राज्यवन्नु पडॆदु तपस्विगळन्नु वाहनवन्नागिट्टुकॊंडु आ दुरात्मनु लोकगळल्लि संचरिसुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तैर्वर्धितश्चापि देवै  
@@ -666,6 +781,11 @@ _बृहस्पति बोले—_ शक्र! आपने जब उ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तेजोहरनाद, दृष्टिविषनाद, सुघोरनाद नहुषनन्नु नीनु ऎंदू नोडबारदु. देवतॆगळॆल्लरू नहुषनिगॆ हॆदरि वेषमरॆसिकॊंडु नडॆयुत्तारॆ मत्तु अवनन्नु नोडुवुदे इल्ल.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -702,6 +822,11 @@ _बृहस्पति बोले—_ शक्र! आपने जब उ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शल्यनु हेळिदनु: “ई रीतियागि अंगिरसरल्लि हिरियवनाद बृहस्पतियु मातनाडुत्तिरलु अल्लिगॆ लोकपाल कुबेर, वैचस्वत पुराण यम, देव सोम मत्तु वरुणरु आगमिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं वदत्यङ्गिरसां वरिष्ठे  
@@ -733,6 +858,11 @@ _शल्य कहते हैं—_ राजन्! अंगिराक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु अल्लि बंदु सेरि महेंद्रनिगॆ हेळिदरु: “ऒळ्ळॆयदायितु त्वष्टन मग मत्तु वृत्ररु हतरादरु. शक्र! ऒळ्ळॆयदायितु अरिगळन्नु संहरिसिद निन्नन्नु नावु कुशलनागिरुवुदन्नू क्षयिसदॆ इरुवुदन्नू नोडुत्तिद्देवॆ.’
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वै समागम्य महेन्द्रमूचु-  
@@ -760,6 +890,11 @@ _शल्य कहते हैं—_ राजन्! अंगिराक�
 <details><summary>Ganguli</summary>
 
 O Agni, it is thou who art the bearer of sacred offerings. Thou, O Agni, art thyself the best offering. In a sacrificial ceremony of the supreme order, it is thee that they worship with incessant gifts and offerings. O bearer of offerings, having created the three worlds, thou when the hour cometh, consumeth them in thy unkindled form.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रनु अवरिगॆ, नहुषन विरुद्धवागि प्रतिचोदिसि उत्तरिसिदनु: “घोररूपि देवतॆगळ राज नहुषन कुरितु ननगॆ निम्म सहायवन्नु नीडबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -794,6 +929,11 @@ O Agni, it is thou who art the bearer of sacred offerings. Thou, O Agni, art thy
 <details><summary>Ganguli</summary>
 
 Thou art the mother of the whole Universe; and thou again, O Agni, art its termination.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु हेळिदरु: “घोररूपी नहुषन दृष्टियु विष. देव! नावु हॆदरिद्देवॆ. शक्र! राजन्! नहुषनन्नु नीनु पराजयगॊळिसिदरॆ नावु हविस्सिन भागगळिगॆ अर्हरागुत्तेवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -841,6 +981,13 @@ The wise call thee identical with the clouds and with the lightning; flames issu
 "Salya continued, While that best of Angira's race was thus speaking, there came that guardian of the world, Kuvera, and also Yama the son of Surya, and the old god Soma, and Varuna. And arrived there they said to the great Indra, 'How lucky that the son of Twashtri hath been killed, and Vritra also! How lucky, O Indra, that we are beholding thee safe and sound, while all thy enemies have been killed!' Indra received all those guardians of the worlds, and with a glad heart greeted them in proper form with a view to requesting them in connection with Nahusha. And he said, 'Nahusha of terrible mien is the king of the gods; therein lend me your assistance.' They replied, 'Nahusha is of awful mien; his sight is poison; we are afraid of him, O God. If thou overthrowest Nahusha, then we shall be entitled to our shares of sacrificial offerings, O Indra.' Indra said, 'Let it be so. You and the ruler of the waters, and Yama, and Kuvera shall this day be crowned along with me. Aided by all the gods, let us overthrow the foe Nahusha of terrible gaze.' Then Agni also said to Indra, 'Give me a share in sacrificial offerings. I also shall lend you my assistance.' Indra said to him, 'O Agni, thou also shalt get a share in great sacrifices,--there will be a single share (in such) for both Indra and Agni.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “हागॆये आगलि! इंदु नीनु, अपांपति, यम, कुबेररु नन्नॊंदिगॆ अभिषिक्तरागोण. घोरदृष्टिय शत्रु नहुषनन्नु जयिसोण.”
+
+आग अग्नियु शक्रनिगॆ हेळिदनु: “हविस्सिनल्लि ननगू भागवन्नु नीडु. नानू कूड निनगॆ सहाय माडुत्तेनॆ.” शक्रनु अवनिगॆ हेळिदनु: “अग्ने! नीनु कूड महाक्रतुगळल्लि इंद्र मत्तु अग्निगळॆंब ऒंदे भागक्कॆ अर्हनागुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं चेद् राजानं नहुषं पराजये-  
@@ -879,6 +1026,11 @@ The wise call thee identical with the clouds and with the lightning; flames issu
 "Salya continued, 'Thus did the illustrious lord Indra, the chastiser of Paka, the giver of boons, bestow, after deliberation upon Kuvera the sovereignty over the Yakshas, and all the wealth of the world; upon Yama, the sovereignty over the Pitris; and upon Varuna, that over the waters.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ समालोचिसि पाकशासन भगवान् महेंद्रनु कुबेरनिगॆ सर्वयक्षर मत्तु धनगळ प्रभुत्ववन्न्नु, वैवस्वतनिगॆ पितृगळ, वरुणनिगॆ नीरुगळ अधिपत्यवन्नु कॊट्टनु. शक्रनु अवरन्नु सत्करिसि हरसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं संचिन्त्य भगवान् महेन्द्रः पाकशासनः।  
@@ -908,6 +1060,11 @@ _शल्य कहते हैं—_ राजन्! इस प्रका
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इसी प्रकार वरदायक इन्द्रने खूब सोच-समझकर वैवस्वत यमको पितरोंका तथा वरुणको जलका स्वामित्व प्रदान किया॥३४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि उद्योग पर्वदल्लि इंद्रवरुणादिसंवाददल्लि हदिनारनॆय अध्यायवु।
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

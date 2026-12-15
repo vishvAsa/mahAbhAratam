@@ -14,6 +14,11 @@ title_full = "073 श्रीकृष्णका युधिष्ठिर�
 
 श्रीकृष्णका युधिष्ठिरको युद्धके लिये प्रोत्साहन देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+“भिक्षॆबेडुवुदु क्षत्रियन कॆलसवल्ल... ऎल्लियवरॆगॆ नीनु करुणॆयिंद अवरॊडनॆ नडॆदुकॊळ्ळुत्तीयो अल्लियवरगॆ अवरु निन्न राज्यवन्नु निन्निंद दूरविट्टुकॊळ्ळुत्तारॆ... अनार्य चारित्र्यवुळ्ळ कौरवरन्नु कॊल्लुवुदु, बेरुगळन्नु कळॆदुकॊंडु केवल बुडद मेलॆ निंतिरुव मरवन्नु कॆडहुवंतॆ, अती सुलभ... पौर जानपदरल्लि, वृद्ध बालकरल्लि, नाल्कु वर्णदवरु सेरुवल्लि अवने तप्पितस्थनॆंदु हेळुत्तेनॆ... एने आदरू अवरॊंदिगॆ युद्धवन्ने नानु शंकिसुत्तिद्देनॆ. निमित्तगळॆल्लवू ननगॆ अदन्ने सूचिसुत्तिवॆ...संग्रामक्कॆ सिद्धनागु” ऎंदु युधिष्ठिरनिगॆ हेळि कृष्णनु रायभारक्कॆ ऒप्पिकॊळ्ळुवुदु (1-37).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "073 श्रीकृष्णका युधिष्ठिर�
 <details><summary>Ganguli</summary>
 
 "The holy one said, 'I have heard Sanjaya's words and now I have heard thine. I know all about his purposes as also of thyself. Thy heart inclineth to righteousness, whereas their inclination is towards enmity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवंतनु हेळिदनु: “संजयन मातन्नू निन्नदन्नू केळिद्देनॆ. अवर मत्तु निन्न ऎल्ल अभिप्रायगळन्नू तिळिदिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _श्रीभगवान् बोले—_ राजन्! मैंन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न बुद्धियु धर्मवन्नु आश्रयिसिद्दरॆ अवर मतियु वैरवन्नु आश्रयिसिदॆ. युद्धविल्लदे एनॆल्ल दॊरॆयुत्तदॆयो अदु निन्न बहुमतवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव धर्माश्रिता बुद्धिस्तेषां वैराश्रया मतिः।  
@@ -82,6 +97,11 @@ _श्रीभगवान् बोले—_ राजन्! मैंन�
 <details><summary>Ganguli</summary>
 
 That which is obtained without war is of great value to thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! भिक्षॆबेडुवुदु क्षत्रियन कॆलसवल्ल. आश्रमगळन्नु तिळिदवरु क्षत्रियरु एनन्नु बेडबेकॆंदु हेळिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +134,11 @@ That which is obtained without war is of great value to thee.
 A long-life Brahmacharya is not, O lord of earth, the duty of a Kshatriya. Indeed, men of all the four orders have said that a Kshatriya should never subsist on alms; victory or death in battle, hath been eternally ordained by the Creator; even that is the duty of a Kshatriya. Cowardice is not applauded (in a Kshatriya).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संग्रामदल्लि जय अथवा सावु. इदे सनातनवागि धात्रनु तोरिसिकॊट्ट क्षत्रियर स्वधर्म. हेडितनवु हेळिद्दुदल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जयो वधो वा संग्रामे धात्राऽऽदिष्टः सनातनः।  
@@ -142,6 +167,11 @@ A long-life Brahmacharya is not, O lord of earth, the duty of a Kshatriya. Indee
 <details><summary>Ganguli</summary>
 
 Subsistence, O Yudhishthira, is not possible by Cowardice, O thou of mighty arms. Display thy prowess, and vanquish, O chastiser of foes, thy enemies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! हेडितनवन्नु बळसि जीवन माडुवुदु शक्यविल्ल. महाबाहो! अरिंदम! विक्रमदिंद शत्रुगळन्नु जयिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -174,6 +204,11 @@ Subsistence, O Yudhishthira, is not possible by Cowardice, O thou of mighty arms
 The covetous son of Dhritarashtra, O chastiser of foes, living for a long time (with many kings) has by affection and friendship become very powerful. Therefore, O king, there is no hope of making his peace with thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परंतप! अति आसॆयिंद दीर्घकाल स्नेहवन्नु बळसि, संतोषगॊळिसि धार्तराष्ट्ररु मित्ररन्नु माडिकॊंडिद्दारॆ. सेनॆगळन्नु ऒट्टुगूडिसिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिगृद्धाः कृतस्नेहा दीर्घकालं सहोषिताः।  
@@ -204,6 +239,11 @@ The covetous son of Dhritarashtra, O chastiser of foes, living for a long time (
 They regard themselves strong, having Bhishma and Drona and Kripa and others with them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अवरु निन्नन्नु ऎंदू सरिसमनॆंदु परिगणिसुवुदिल्ल. भीष्म, द्रोण, कृप, मॊदलादवर कारणदिंद तावे बलवंतरॆंदु तिळिदुकॊंडिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न पर्यायोऽस्ति यत् साम्यं त्वयि कुर्युर्विशाम्पते।  
@@ -232,6 +272,11 @@ They regard themselves strong, having Bhishma and Drona and Kripa and others wit
 <details><summary>Ganguli</summary>
 
 As long, O king, as thou, O grinder of foes, wilt behave with them mildly, they will withhold thy kingdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! राजन्! ऎल्लियवरॆगॆ नीनु करुणॆयिंद अवरॊडनॆ नडॆदुकॊळ्ळुत्तीयो अल्लियवरगॆ अवरु निन्न राज्यवन्नु निन्निंद दूरविट्टुकॊळ्ळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -265,6 +310,11 @@ As long, O king, as thou, O grinder of foes, wilt behave with them mildly, they 
 Neither from compassion, nor from mildness, nor from a sense of righteousness, will the sons of Dhritarashtra, O chastiser of foes, fulfil thy wishes. This, O son of Pandu, is another proof that they will not make peace with thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! अनुक्रोशवागली, कार्पण्यवागली, धर्मार्थकारणवागली धार्तराष्ट्रनु निनगिष्टबंदंतॆ नडॆदुकॊळ्ळुवंतॆ माडलारवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानुक्रोशान्न कार्पण्यान्न च धर्मार्थकारणात्।  
@@ -293,6 +343,11 @@ Neither from compassion, nor from mildness, nor from a sense of righteousness, w
 <details><summary>Ganguli</summary>
 
 Having pained thee so deeply by making thee put on a Kaupina, they were not stung with remorse.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! यावाग निनगॆ कौपीनवन्नु तॊडिसि बिट्टरो आग अवरु तम्म तप्पिगॆ परितपिसलिल्ल ऎन्नुवुदे निनगॆ इदर कुरिताद साक्षि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -329,6 +384,11 @@ Having pained thee so deeply by making thee put on a Kaupina, they were not stun
 In the very sight of the Grandsire (Bhishma) and Drona and the wise Vidura, of many holy Brahmanas, the king, the citizens, and all the chief Kauravas, the cruel Duryodhana, deceitfully defeating thee at dice,--thee that are charitable, gentle, self-restrained, virtuous, and of rigid vows was not, O king, ashamed of his vile act. Do not, O monarch, show any compassion for that wretch of such disposition.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पितामह, द्रोण, धीमत विदुर मत्तु ऎल्ल कुरुमुख्यरू नोडुत्तिरुवागले दानशीलनाद, मृदुवाद, नियंत्रणदल्लिरुव, धर्मवन्नु बयसुव, मातिनंतॆ नडॆदुकॊळ्ळुव निन्नन्नु द्यूतदल्लि मोसगॊळिसि, आ क्रूर कर्मदिंद नाचि मुदुडिहोगदे इद्द आ पापि, नडतॆ विचारगळिल्लदिरुववनॊंदिगॆ राजन्! स्वल्पवू प्रीतियन्नु तोरिसबेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहस्य द्रोणस्य विदुरस्य च धीमतः।  
@@ -363,6 +423,11 @@ In the very sight of the Grandsire (Bhishma) and Drona and the wise Vidura, of m
 They deserve death at the hands of all, how much more then of thee, O Bharata?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु लोकदल्लि ऎल्लरिंद वधार्हरु. पुनः निन्निंदादरेनु भारत! अवनु सहोदररॊंदिगॆ जंबदिंद नगुत्ता हॊलसु मातुगळिंद निन्नन्नु ई रीति हेळि नोयिसलिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथाशीलसमाचारे राजन् मा प्रणयं कृथाः।  
@@ -384,6 +449,11 @@ They deserve death at the hands of all, how much more then of thee, O Bharata?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ईग पांडवरल्लि तम्मदु ऎंदु हेळिकॊळ्ळुवुदु एनू उळिदिल्ल! अवर हॆसरू गोत्रवू कूड अवरद्दागि उळियुवुदिल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +481,11 @@ They deserve death at the hands of all, how much more then of thee, O Bharata?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बहु कालद नंतर अवर पराभववागुत्तदॆ. तम्म प्रकृतियन्नु कळॆदुकॊंडु प्रकृतियन्ने सेरिकॊळ्ळुत्तारॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -486,6 +561,11 @@ They deserve death at the hands of all, how much more then of thee, O Bharata?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु वनक्कॆ हॊरटिरुवाग कुलबांधवर नडुवॆ अवनु इदु मत्तु इन्नू इतर पौरुषद जंबद मातनाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एताश्चान्याश्च परुषा वाचः स समुदीरयन्।  
@@ -505,6 +585,11 @@ They deserve death at the hands of all, how much more then of thee, O Bharata?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तप्पिल्लद निन्नन्नु नोडि अल्लि सभॆयल्लि सेरिद्द ऎल्लरू गंटलल्लि कण्णीरन्नु तुंबिसिकॊंडु अळुत्ता कुळितिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -539,6 +624,11 @@ O Bharata, with what improper speeches did Duryodhana with his brothers, filled 
 Knowing thee innocent, they that were assembled sat silent in the assembly-house, weeping with choked voice. The assembled kings with the Brahmanas did not applaud him for this. Indeed, all the courtiers present there censured him. To a man of noble descent, O grinder of foes, even censure is death. Death is even many times better than a life of blame. Even then, O king, he died when, upon being censured by all the kings of the earth, he felt no shame! He whose character is so abominable may easily be destroyed even like a rootless tree standing erect on a single weak root. The sinful and evil-minded Duryodhana deserveth death at the hands of every one, even like a serpent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजरू ब्राह्मणरू अवनन्नु अभिनंदिसलिल्ल. अल्लि ऎल्ल सभासदरू दुर्योधननन्नु निंदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैनमभ्यनन्दंस्ते राजानो ब्राह्मणैः सह।  
@@ -558,6 +648,11 @@ Knowing thee innocent, they that were assembled sat silent in the assembly-house
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अमित्रकर्शन! कुलीननिगॆ निंदॆ मत्तु साविदॆ. आदरॆ राजन्! कुजीविकन निंदॆगिंत सावे अवनिगॆ बेकादुदागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -579,6 +674,11 @@ Knowing thee innocent, they that were assembled sat silent in the assembly-house
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! महाराज! ऎंदु भूमिय सर्व राजरुगळु अवन नाचिकॆगेडुतनवन्नु निंदिसिदरो अंदे अवनु सत्तुहोद!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदैव निहतो राजन् यदैव निरपत्रपः।  
@@ -598,6 +698,11 @@ Knowing thee innocent, they that were assembled sat silent in the assembly-house
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यार चारित्र्यवु ई रीति इदॆयो अवनन्नु कॊल्लुवुदु, बेरुगळन्नु कळॆदुकॊंडु केवल बुडद मेलॆ निंतिरुव मरवन्नु कॆडहुवंतॆ, अती सुलभ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -635,6 +740,11 @@ Knowing thee innocent, they that were assembled sat silent in the assembly-house
 Slay him, therefore, O killer of foes, and hesitate not in the least.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनार्यनाद, सर्वलोक्कॆ दुर्मतियाद, इवनन्नु सर्पदंतॆ कॊल्लबेकु. अमित्रघ्न! राजन्! शंकिसबेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वध्यः सर्प इवानार्यः सर्वलोकस्य दुर्मतिः।  
@@ -658,6 +768,11 @@ Slay him, therefore, O killer of foes, and hesitate not in the least.
 <details><summary>Ganguli</summary>
 
 It behoveth thee, O sinless one, and I like it too, that thou shouldst pay homage unto thy father Dhritarashtra and also unto Bhishma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! अदेने इद्दरू, तंदॆ मत्तु भीष्मरिगॆ शरणुहोगुव निन्न ई क्षमाबुद्धियु ननगॆ हिडिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -687,6 +802,11 @@ Going thither I will remove the doubts of all men who are still undecided as to 
 I will also tell the vice of Duryodhana, before both the citizens and the inhabitants of the country, before both the young and the old, of all the four orders that will be collected there. And as thou askest for peace no one will charge thee sinful, while all the chiefs of the earth will censure the Kurus and Dhritarashtra; and when Duryodhana will be dead in consequence of his being forsaken by all men, there will be nothing left to do.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नानु होगि दुर्योधनन कुरितु इन्नू द्वंद्वभाववन्नु हॊंदिरुव ऎल्लर संशयवन्नु कॊनॆगॊळिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं तु सर्वलोकस्य गत्वा छेत्स्यामि संशयम्।  
@@ -711,6 +831,11 @@ I will also tell the vice of Duryodhana, before both the citizens and the inhabi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजरुगळ मध्यॆ निन्नल्लिरुव पौरुष गुणगळ मत्तु अवन दुर्नडतॆय संकीर्तन माडुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -738,6 +863,11 @@ I will also tell the vice of Duryodhana, before both the citizens and the inhabi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि नानु हेळुव धर्मार्थसंहितवाद हितवाद मातुगळन्नु केळि सर्व पार्थिवरू, नाना जनपदेश्वररू नीनु धर्मात्म मत्तु सत्यवन्नु हेळुववनॆंदू अवनु लोभदिंद नडॆदुकॊळ्ळुत्तिद्दानॆंदू तिळियुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -769,6 +899,11 @@ I will also tell the vice of Duryodhana, before both the citizens and the inhabi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पौर जानपदरल्लि, वृद्ध बालकरल्लि, नाल्कु वर्णदवरु सेरुवल्लि अवने तप्पितस्थनॆंदु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गर्हयिष्यामि चैवैनं पौरजानपदेष्वपि ।  
@@ -788,6 +923,11 @@ I will also tell the vice of Duryodhana, before both the citizens and the inhabi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शांतियन्नु अरसुवाग नीनु अल्लि याव अधर्मवन्नू ऎसगुवुदिल्ल. राजरु कुरुगळन्नू धृतराष्ट्रनन्नू निंदिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -812,6 +952,11 @@ I will also tell the vice of Duryodhana, before both the citizens and the inhabi
 <details><summary>Ganguli</summary>
 
 Do then what should now be done.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोकवे अवरन्नु परित्यजिसिदाग माडुवुदेनु उळियुत्तदॆ? राजन्! दुर्योधननु हतनाद नंतर माडुवुदादरू एनिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -845,6 +990,11 @@ Do then what should now be done.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु मनस्सिनल्लिट्टुकॊंडु नानु कुरुगळॆल्लर बळि होगुत्तेनॆ. निन्न लाभवन्नु कडॆगॆणिसदे शांतियन्नु तरलु प्रयत्निसुत्तेनॆ मत्तु अदक्कॆ अवर प्रतिक्रियॆयन्नु गमनिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यात्वा चाहं कुरून् सर्वान् युष्मदर्थमहापयन्।  
@@ -873,6 +1023,11 @@ Do then what should now be done.
 <details><summary>Ganguli</summary>
 
 Going unto the Kurus, I shall strive to make peace without sacrificing thy interests, and marking their inclination for war and all their proceedings, I will soon come back, O Bharata, for thy victory. I think war with the enemy to be certain. All the omens that are noticeable by me point to that. Birds and animals set up frightful screeches and howls at the approach of dusk. The foremost of elephants and steeds assume horrible shapes; the very fire exhibiteth diverse kinds of terrible hues! This would never have been the case but for the fact of the world-destroying Havoc's self coming into our midst!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरवर युद्धद तयारियन्नु नोडिकॊंडु, भारत! निनगॆ जयवन्नु तरलु हिंदिरुगुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -905,6 +1060,11 @@ Going unto the Kurus, I shall strive to make peace without sacrificing thy inter
 Making ready their weapons, machines, coats of mail, and cars, elephants, and steeds, let all thy warriors be prepared for battle, and let them take care of their elephants and horses and cars.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एने आदरू अवरॊंदिगॆ युद्धवन्ने नानु शंकिसुत्तिद्देनॆ. निमित्तगळॆल्लवू ननगॆ अदन्ने सूचिसुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वथा युद्धमेवाहमाशंसामि परैः सह।  
@@ -926,6 +1086,11 @@ Making ready their weapons, machines, coats of mail, and cars, elephants, and st
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मृगपक्षिगळु घोरवागि कूगुत्तिवॆ. रात्रियागुवाग आनॆ कुदुरॆगळु घोर रूपवन्नु ताळुत्तिवॆ. मत्तु बॆंकियु बहु बण्णगळन्नु तळॆदु घोररूपगळन्नु करॆयुत्तिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -958,6 +1123,13 @@ Making ready their weapons, machines, coats of mail, and cars, elephants, and st
 <details><summary>Ganguli</summary>
 
 And, O king, collect everything that thou needest for the impending war.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्य लोकवन्नु कॊनॆगॊळिसलु घोर अंतकनु बरुत्तिद्दानल्लदे ई रीति तोरिसिकॊळ्ळुत्तिरलिल्ल. शस्त्रगळु, बाणगळु, कवचगळु, रथगळु, आनॆगळु मत्तु ध्वजगळु सिद्धवागिरलि.
+
+नरेंद्र! निन्न ऎल्ल योधरू तम्म तरबेतिगळन्नु मुगिसि, कुदुरॆ, आनॆ मत्तु रथगळल्लि सिद्धरागिरलि. संग्रामक्कॆ बेकादुदॆल्लवू सिद्धवागिदॆयॆंदु नोडिको.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1008,6 +1180,11 @@ As long as he liveth, Duryodhana will, by no means, be able to give back unto th
 O king, that kingdom of thine which, abounding in prosperity, have before been taken by him at dice!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपते! पांडवमुख्य! हिंदॆ निन्नदागिद्द मत्तॆ द्यूतदल्लि अपहरिसल्पट्ट समृद्ध राज्यवन्नु जीवविरुववरॆगॆ दुर्योधननु निनगॆ कॊडलु एनु माडिदरू सिद्धनिरुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनो न ह्यलमद्य दातुं  
@@ -1019,6 +1196,11 @@ O king, that kingdom of thine which, abounding in prosperity, have before been t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवप्रवर! नरेश्वर! यह निश्चय मानिये, आपके पास पहले जो समृद्धिशाली राज्य-वैभव था और जिसे आपने जूएमें खो दिया था, वह सारा राज्य अब दुर्योधन अपने जीते-जी आपको कभी नहीं दे सकता॥४२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि कृष्णवाक्य ऎन्नुव ऎप्पत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

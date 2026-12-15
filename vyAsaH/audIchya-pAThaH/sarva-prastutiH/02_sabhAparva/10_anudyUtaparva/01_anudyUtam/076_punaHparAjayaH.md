@@ -25,6 +25,11 @@ title_full = "076 सबके मना करनेपर भी धृतर�
 
 सबके मना करनेपर भी धृतराष्ट्रकी आज्ञासे युधिष्ठिरका पुनः जूआ खेलना और हारना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धृतराष्ट्रन आज्ञॆयंतॆ प्रतिकामियु हिंदिरुगि होगुत्तिद्द युधिष्ठिरनिगॆ पुनः द्यूतद आह्वानवन्नु नीडुवुदु (1-2). युधिष्ठिरनु चिंतिसि द्यूतक्कॆ सभॆगॆ मरळुवुदु (3-7). शकुनियु द्यूतद निबंधनॆगळन्नु विवरिसुवुदु (8-13). सभासदर उद्गार (14). युधिष्ठिरनु निबंधनॆगळिगॆ ऒप्पिकॊळ्ळुवुदु (15-17). शकुनियु पणवन्निट्टु दाळगळन्नु हिडिदु गॆद्दॆ ऎन्नुवुदु (18-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -39,6 +44,11 @@ title_full = "076 सबके मना करनेपर भी धृतर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “धीमंत राज धृतराष्ट्रन वचनदंतॆ प्रतिकामियोर्वनु बहळष्टु दूर प्रयाणिसिद्द युधिष्ठिरनिगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -77,6 +87,11 @@ Vaisampayana said,--'The royal messenger, agreeably to the commands of the intel
 Yudhishthira said,--'Creatures obtain fruits good and ill according to the dispensation of the Ordainer of the creation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! युधिष्ठिर! सभॆयु हासि तयारागिदॆ. दाळगळन्नु ऎसॆयलागिदॆ. भारत! पांडव! बंदु आडु! ऎंदु निन्न तंदॆयु निनगॆ हेळिद्दानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपास्तीर्णा सभा राजन्नक्षानुप्त्वा युधिष्ठिर।  
@@ -107,6 +122,11 @@ Yudhishthira said,--'Creatures obtain fruits good and ill according to the dispe
 Those fruits are inevitable whether I play or not.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “धातुविन नियोगदिंदले जीविगळु शुभाशुभगळन्नु हॊंदुत्तवॆ. नावु पुनः द्यूतवन्नाडबेकॆंदिद्दरॆ अदन्नु तडॆयलु साध्यविल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धातुर्नियोगाद् भूतानि प्राप्नुवन्ति शुभाशुभम्।  
@@ -126,6 +146,11 @@ _युधिष्ठिरने कहा—_ समस्त प्राण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वयोवृद्धन नियोगदंतॆ अक्षद्यूतद आह्वानवन्नु स्वीकरिसुवुदु क्षयकर ऎंदु तिळिदिद्दरू अवन मातुगळन्नु अतिक्रमिसलारॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +206,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ हेळि पार्थ पांडवनु शकुनिय मायॆयन्नु तिळिदिद्दरू द्यूतक्कॆ तन्न तम्मंदिरॊडनॆ हिंदिरुगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति ब्रुवन् निववृते भ्रातृभिः सह पाण्डवः।  
@@ -202,6 +232,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुनः आ महारथि भरतर्षभरु तम्म सुहृदयर मनस्सन्नु चिंतॆगॊळपडिसुत्ता आ सभॆयन्नु प्रवेशिसिदरु.
+
+सर्वलोकविनाशद दैव निश्चयदिंद पीडितराद अवरु कुळितुकॊंडु पुनः द्यूतवन्नु पारंभिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,6 +272,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शकुनियु हेळिदनु: “भरतर्षभ! ई वयोवृद्धनु निन्न धनवन्नु निनगॆ बिडुगडॆ माडिदनु. अदक्कॆ अवनन्नु गौरविसुत्तेनॆ. आदरॆ ई महाधनक्कागि ऒंदे ऒंदु आटविदॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमुञ्चत् स्थविरो यद् वो धनं पूजितमेव तत्।  
@@ -259,6 +301,11 @@ _शकुनिने कहा—_ राजन्! भरतश्रेष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निम्मिंद नावु द्यूतदल्लि सोतरॆ रुरु मत्तु जिंकॆय चर्मगळ वस्त्रधारणॆ माडि हन्नॆरडु वर्ष महारण्यवन्नु प्रवेशिसुत्तेवॆ. मत्तु हदिमूरनॆय वर्ष जनर मध्यदल्लि अज्ञातवास माडुत्तेवॆ. आ ऒंदु वर्षदल्लि गुरुतिसल्पट्टरॆ पुनः हन्नॆरडु वर्षगळ वनवासवन्नु मुगिसुत्तेवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -300,6 +347,11 @@ _शकुनिने कहा—_ राजन्! भरतश्रेष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा नावु निम्मन्नु सोलिसिदरॆ नीवु कृष्णॆयॊडनॆ हन्नॆरडु वर्षगळु जिनवन्नु धरिसि वनदल्लि वासिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्माभिर्निर्जिता यूयं वने द्वादश वत्सरान्।  
@@ -340,6 +392,11 @@ _शकुनिने कहा—_ राजन्! भरतश्रेष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हदिमूरनॆय वर्षवु मुगिद नंतर पुनः यथोचितवागि तम्म राज्यवन्नु ऒब्बरु इन्नॊब्बरिंद हिंदॆ तॆगॆदुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयोदशे च निर्वृत्ते पुनरेव यथोचितम्।  
@@ -363,6 +420,11 @@ _शकुनिने कहा—_ राजन्! भरतश्रेष�
 <details><summary>Ganguli</summary>
 
 This is a summons to dice; it is, besides the command of the old king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! युधिष्ठिर! ई ऒप्पंददॊंदिगॆ पुनः नम्मॊंदिगॆ दाळवन्नॆसॆदु पणवन्निट्टु द्यूतवन्नाडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -430,6 +492,11 @@ Although I know that it will prove destructive to me, yet I cannot refuse.'
 Vaisampayana continued,--"Although (a living) animal made of gold was an impossibility, yet Rama suffered himself to be tempted by a (golden) deer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सभासदरु हेळिदरु: “अहो! धिक्कार! ई बांधवनु महा भयवन्नु तिळिदिल्ल! यारू कूड इदन्नु तिळियबहुदु. आदरॆ स्वयं भरतर्षभरे इदन्नु अर्थमाडिकॊळ्ळुत्तिल्ल!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो धिग् बान्धवा नैनं बोधयन्ति महद् भयम्।  
@@ -472,6 +539,11 @@ _सभासद् बोले—_ अहो धिक्कार है! य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नराधिप पार्थनु जनर कूगन्नु केळिसिकॊंडरू तनगाद नाचिकॆयिंद मत्तु धर्मदॊंदिगिरबेकॆंब इच्छॆयिंद पुनः द्यूतक्कॆ ऒप्पिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जनप्रवादान् सुबहूञ्छृण्वन्नपि नराधिपः ।  
@@ -509,6 +581,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Indeed, the minds of men over whom calamities hang, became deranged and out of order.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महाबुद्धियु तिळिदिद्दरू “इदु कुरुगळ विनाशवन्नु तरुवुदिल्लवे?” ऎंदु चिंतिसि पुनः द्यूतक्कॆ मरळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानन्नपि महाबुद्धिः पुनर्द्यूतमवर्तयत् ।  
@@ -539,6 +616,11 @@ Indeed, the minds of men over whom calamities hang, became deranged and out of o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “स्वधर्मवन्नु अनुसरिसुव नन्नंथह राजनु आह्वानिसल्पट्टाग हिंदिरुगि बरदे इरलु हेगॆ साध्य? शकुनि! निन्नॊंदिगॆ आडुत्तेनॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -617,6 +699,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शकुनियु हेळिदनु: “गोवुगळु, कुदुरॆगळु, हालुकॊडुव हसुगळु, लॆक्कविल्लदष्टु कुरिगळु मत्तु आडुगळु, आनॆगळु, कोश, हिरण्य मत्तु दासियरु ऎल्लवू पणवागिरलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गवाश्वं बहुधेनूकमपर्यन्तमजाविकम् ।  
@@ -648,6 +735,11 @@ _शकुनिने कहा—_ राजन्! हमलोगोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवरे! इदु नन्न ऒंदे ऒंदु ऎसॆत! इदरल्लि सोत नीवु अथवा नावु वनवन्नु सेरि वासिसोण. भरतर्षभ! ई ऒप्पंददॊंदिगॆ आडोण. भारत! ऒंदे ऒंदु दाळदिंद वनवास!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -712,6 +804,11 @@ And knowing full well the deception practised by Sakuni, the son of Pritha came 
 "O Bharata, this proposal about a stay in the woods was uttered but once. The son of Pritha, however, accepted it and Sakuni took up the dice. And casting them he said unto Yudhishthira,--'Lo, I have won."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पार्थनु अदक्कॆ ऒप्पिकॊळ्ळलु सौबल शकुनियु दाळगळन्नु हिडिदु युधिष्ठिरनिगॆ “गॆद्दॆ!” ऎंदु कूगि हेळिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुत्क्षेपेण चैकेन वनवासाय भारत।  
@@ -722,6 +819,11 @@ And knowing full well the deception practised by Sakuni, the son of Pritha came 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भारत! वनवासकी शर्त रखकर केवल एक ही बार पासा फेंकनेसे जूएका खेल पूरा हो जायगा। युधिष्ठिरने उसकी बात स्वीकार कर ली। तत्पश्चात् सुबलपुत्र शकुनिने पासा हाथमें उठाया और उसे फेंककर युधिष्ठिरसे कहा—मेरी जीत हो गयी॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि अनुद्यूतपर्वदल्लि पुनः युधिष्ठिरन पराजय ऎन्नुव अरवत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

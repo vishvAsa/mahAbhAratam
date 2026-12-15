@@ -14,6 +14,11 @@ title_full = "310 इन्द्रका कर्णको अमोघ श�
 
 इन्द्रका कर्णको अमोघ शक्ति देकर बदलेमें उसके कवच-कुण्डल लेना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्राह्मणनु कर्णनल्लि कवच-कुंडलगळन्नु केळुवुदु; बहुविधदल्लि कर्णनु याचिसिदरू ब्राह्मणनु तन्न बेडिकॆयन्नु बदलायिसदिरुवुदु (1-12). ऒब्बने वीरनन्नु कॊल्लबहुदादंतह अमोघशक्तियन्नु इंद्रनिंद स्वीकरिसि कर्णनु तन्न कवच-कुंडलगळन्नु कॊट्टिदुदु (13-39). विषयवन्नु तिळिद पांडवरु संतोषवन्नाचरिसिदुदु (40-43).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "310 इन्द्रका कर्णको अमोघ श�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "And when the king of the celestials presented himself in the guise of a Brahmana, beholding him, Kama said, 'Welcome!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ब्राह्मणवेषदल्लि मुच्चिकॊंडु बंदिद्द देवराजनन्नु नोडिद वृषनु अवनिगॆ “स्वागत!” ऎंदु हेळिदनु. अवन मनस्सु अवनिगॆ तिळिदिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And not knowing his intention, Adhiratha's son addressed the Brahmana, saying, 'Of a necklace of gold, and beauteous damsels, and villages with plenty of kine, which shall I give thee?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“बंगारद कॊरळिन सुंदरियरन्नु कॊडले अथवा बहळ गोकुलगळन्नु हॊंदिद ग्रामगळन्नु कॊडले?” ऎंदु आधिरथियु विप्रनिगॆ केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यकण्ठीः प्रमदा ग्रामान् वा बहुगोकुलान्।  
@@ -101,6 +116,11 @@ And not knowing his intention, Adhiratha's son addressed the Brahmana, saying, '
 Thereupon the Brahmana replied, 'I ask thee not to give me either a necklace of gold, or fair damsels, or any other agreeable object. To those do thou give them that ask for them. If, O sinless one, thou art sincere in thy vow, then wilt thou, cutting off (from thy person) this coat of mail born with thy body, and these ear-rings also, bestow them on me!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “हिरण्यकंठद सुंदरियरागली अथवा सुखवन्नु हॆच्चिसुव इतर वस्तुगळागली ननगॆ दानवागि बेड. अवुगळ बेकॆनिसुववरिगॆ अवुगळन्नु नीडुववनागु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यकण्ठ्यः प्रमदा यच्चान्यत् प्रीतिवर्धनम्।  
@@ -126,6 +146,11 @@ _ब्राह्मण बोले—_ वीरवर! तुम्हा�
 I desire, O chastiser of foes, that thou mayst speedily give me these; for, this one gain of mine will be considered as superior to every other gain!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! निन्न ई सहजवागिरुव कवच-कुंडलगळु ननगॆ बेकु. नीनु सत्यव्रतनागिरुवॆयादरॆ अवुगळन्नु कत्तरिसि ननगॆ कॊडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदेतत् सहजं वर्म कुण्डले च तवानघ।  
@@ -145,6 +170,11 @@ I desire, O chastiser of foes, that thou mayst speedily give me these; for, this
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! अवुगळन्नु ननगॆ बेगनॆ कॊडबेकॆंदु बयसुत्तेनॆ. अदन्नु ऎल्ल दानक्किंतलू मिगिलादद्दु ऎंदु तिळियुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +204,11 @@ I desire, O chastiser of foes, that thou mayst speedily give me these; for, this
 <details><summary>Ganguli</summary>
 
 Hearing these words, Kama, said, 'O Brahmana, I will give thee homestead land, and fair damsels, and kine, and fields; but my mail and ear-rings I am unable to give thee!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “ब्राह्मण! नानु निनगॆ भूमि, सुंदरियरु, गोवुगळु मत्तु बहळ वर्षक्कॆ बेकागुवष्टु अक्कियन्नु कॊडुत्तेनॆ. आदरॆ ई कवच कुंडलगळन्नल्ल.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -223,6 +258,11 @@ _कर्णने कहा—_ ब्रह्मन्! यदि आप घ
 Vaisampayana continued, "Although thus urged with various words by Karna, still, O chief of the Bharata race, that Brahmana did not ask for any other boon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भरतश्रेष्ठ! ई रीति बहुविधदल्लि बहुवाक्यगळल्लि आ द्विजनन्नु याचिसिदरू अवनु कर्णनिंद बेरॆ वरवन्नु केळलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं बहुविधैर्वाक्यैर्याच्यमानः स तु द्विजः।  
@@ -242,6 +282,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यथाशक्तियागि संतविसल्पट्टरू यथाविधियागि पूजिसल्पट्टरू आ द्विजश्रेष्ठनु बेरॆ याव वरवन्नू बयसलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +312,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 <details><summary>Ganguli</summary>
 
 And although Karna sought to pacify him to the best of his power, and worshipped him duly, yet that best of Brahmanas did not ask for any other boon. And when that foremost of Brahmanas did not ask for any other boon, Radha's son again spake unto him with a smile, 'My mail, O regenerate one, hath been born with my body, and this pair of ear-rings hath arisen from Amrita.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ द्विजसत्तमनु बेरॆ याव वरवन्नू केळदिद्दाग राधेयनु नक्कु पुनः ई मातुगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -301,6 +351,11 @@ And although Karna sought to pacify him to the best of his power, and worshipped
 It is for these that I am unslayable in the worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“विप्र! नानु लोकदल्लि अवध्यनागिरलॆंदु अमृतदिंद उद्भविसिद ई कवच कुंडलगळन्नु धरिसि नानु हुट्टिद्देनॆ. आदुदरिंद इवुगळन्नु नानु कॊडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहजं वर्म मे विप्र कुण्डले चामृतोद्‌भवे।  
@@ -320,6 +375,11 @@ It is for these that I am unslayable in the worlds.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणपुंगव! क्षेमदिंदिरुव, शत्रुगळन्नु नाशपडिसिरुव, नन्न ई विशाल पृथिवी राज्यवन्नु विश्वासदिंद स्वीकरिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +404,11 @@ It is for these that I am unslayable in the worlds.
 <details><summary>Ganguli</summary>
 
 Therefore, I cannot part with them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! सहजवागिरुव ई कुंडल मत्तु कवचगळिंद विमुक्तनाद नानु शत्रुगळिगॆ गमनीयनागुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -383,6 +448,11 @@ Do thou, O bull among Brahmanas, accept from me the entire kingdom of the earth,
 Vaisampayana continued, "When the illustrious slayer of Paka refused to ask for any other boon, Kama with a smile again addressed him, saying, 'O god of gods, even before this, I had recognised thee, O Lord!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भगवान् पाकशासननु बेरॆ याव वरवन्नू केळदिद्दाग नगुत्त कर्णनु पुनः हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदान्यं न वरं वव्रे भगवान् पाकशासनः।  
@@ -420,6 +490,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 O Sakra, it is not proper for me to confer on thee any unprofitable boon, for thou art the very lord of the celestials! On the contrary, being as thou art the Creator and lord of all beings, it is thou that shouldst confer boons on me! If, O god, I give thee this coat of mail and ear-rings, then I am sure to meet with destruction, and thou shalt also undergo ridicule! Therefore, O Sakra, take my earrings and excellent mail in exchange for something conferred by thee on me!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“प्रभो! देवदेवेश! नीनु यारॆंदु ननगॆ मॊदले गॊत्तित्तु. शक्र! निन्निंद वरवन्नु पडॆयदे नानु निनगॆ कॊडुवुदु न्यायवल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदितो देवदेवेश प्रागेवासि मम प्रभो।  
@@ -451,6 +526,11 @@ O Sakra, it is not proper for me to confer on thee any unprofitable boon, for th
 Otherwise, I will not bestow them on thee!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+साक्षात् देवेश्वरनाद नीने ननगॆ वरवन्नु कॊडबेकु. याकॆंदरॆ नीनु अन्य ऎल्ल भूतगळ सृष्टिकर्त मत्तु भूतगळ ईश्वर!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं हि देवेश्वरः साक्षात् त्वया देयो वरो मम।  
@@ -476,6 +556,13 @@ Otherwise, I will not bestow them on thee!'
 <details><summary>Ganguli</summary>
 
 Thereupon Sakra replied, 'Even before I had come to thee, Surya had known of my purpose and without doubt, it is he that hath unfolded everything unto thee! O Karna, be it as thou wishest!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देव! ऒंदुवेळॆ नानु निनगॆ कुंडल कवचगळन्नु कॊट्टरॆ नानु वध्यनागुत्तेनॆ मत्तु शक्र! नीनु नगॆगॊळगागुत्तीयॆ.
+
+ई ऒप्पंदवन्नु माडिकॊंडु नीनु नन्न ई उत्तम कुंडल कवचगळन्नु तॆगॆदुको. शक्र! अन्यथा नानु इवुगळन्नु कॊडबयसुवुदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -513,6 +600,11 @@ Thereupon Sakra replied, 'Even before I had come to thee, Surya had known of my 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “नानु बरुववनिद्देनॆंदु निनगॆ रवियु हेळिद्दनु. अवनु निनगॆ ऎल्लवन्नू हेळिरबहुदु. अदरल्लि संशयवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदितोऽहं रवेः पूर्वमायानेव तवान्तिकम्।  
@@ -543,6 +635,11 @@ _इन्द्र बोले—_ कर्ण! जब मैं तुम्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कर्ण! मगू! निनगॆ बेकादुदन्नु बयसु. ई वज्रवन्नु बिट्टु नन्निंद एनु बेको अदन्नु केळिको.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काममस्तु तथा तात तव कर्ण यथेच्छसि।  
@@ -567,6 +664,11 @@ _इन्द्र बोले—_ कर्ण! जब मैं तुम्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग कर्णनु संतोषगॊंडु वासवन बळिसारि संपूर्णमानसनागि अवन अमोघ शक्तियन्नु वरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -600,6 +702,11 @@ O son, except the thunder-bolt alone, tell me what it is that thou desirest to h
 Vaisampayana continued, "Hearing these words of Indra, Karna was filled with delight and seeing that his purpose was about to be accomplished he approached Vasava, and intent upon obtaining a dart incapable of being baffled, he addressed Indra, saying, 'Do thou, O Vasava, in exchange for my coat of mail and ear-rings, give me a dart incapable of being baffled, and competent to destroy hosts of enemies when arrayed in order of battle!' Thereupon, O ruler of earth, fixing his mind for a moment on the dart (for bringing it there), Vasava thus spake unto Karna, 'Do thou give me thy ear-rings, and the coat of mail born with thy body, and in return take this dart on these terms! When I encounter the Daitya in battle, this dart that is incapable of being baffled, hurled by my hand, destroyeth enemies by hundreds, and cometh back to my hand after achieving its purpose. In thy hand, however, this dart, O son of Suta, will slay only one powerful enemy of thine. And having achieved that feat, it will, roaring and blazing, return to me!' Thereat Karna said, 'I desire to slay in fierce fight even one enemy of mine, who roareth fiercely and is hot as fire, and of whom I am in fear!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “वासव! कवच कुंडलगळिगॆ बदलागि ननगॆ रणरंगदल्लि शत्रुसंघगळन्नु घातिसुव ई अमोघ शक्तियन्नु कॊडु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्मणा कुण्डलाभ्यां च शक्तिं मे देहि वासव।  
@@ -619,6 +726,11 @@ _कर्ण बोला—_ वासव! मेरे कवच और क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पृथिवीपाल! आग ऒंदु मुहूर्त मनस्सिनल्लिये योचिसि वासवनु  शक्तियन्नु केळिद कर्णनिगॆ ई मातुगळन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -645,6 +757,11 @@ _कर्ण बोला—_ वासव! मेरे कवच और क�
 At this, Indra said, 'Thou shall slay such a roaring and powerful foe in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कर्ण! निन्न शरीरदॊंदिगॆ जनिसिद ई कुंडलगळन्नु मत्तु कवचवन्नु कॊडु. नंतर ऒप्पंददंतॆ नन्न ई शक्तियन्नु पडॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुण्डले मे प्रयच्छस्व वर्म चैव शरीरजम्।  
@@ -664,6 +781,11 @@ At this, Indra said, 'Thou shall slay such a roaring and powerful foe in battle.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु दैत्यरॊंदिगॆ होराडुवाग ई अमोघ शक्तियु नन्न कैयिंद बिट्टाग नूरारु शत्रुगळन्नु कॊंदु पुनः नन्न कैगॆ बंदु सेरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -690,6 +812,11 @@ At this, Indra said, 'Thou shall slay such a roaring and powerful foe in battle.
 But that one whom thou seekest to slay, is protected by an illustrious personage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतज! निन्न कैयल्लि ई शक्तियु ऒब्बने शक्तिशालि गर्जिसुव मत्तु हॊळॆयुत्तिरुव वैरियन्नु कॊंदु मरळि नन्न कैयन्नु सेरुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सेयं तव करप्राप्ता हत्वैकं रिपुमूर्जितम्।  
@@ -714,6 +841,11 @@ But that one whom thou seekest to slay, is protected by an illustrious personage
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “महायुद्धदल्लि गर्जिसुव, सुडुत्तिरुव मत्तु ननगॆ भयवन्नु कॊडुव ऒब्बने रिपुवन्नु कॊल्ललु बयसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -747,6 +879,13 @@ _कर्ण बोला—_ देवेन्द्र! मैं महा�
 Even He whom persons versed in the Vedas call 'the invincible Boar,' and 'the incomprehensible Narayana,' even that Krishna himself, is protecting him!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “रणदल्लि गर्जिसुव बलशालि रिपु ओर्वनन्ने नीनु कॊल्लबल्लॆ. नीनु बयसुव ओर्व पार्थनु वराह, अजित, हरि, नारायण, अचिंत्य ऎंदु विद्वांसरु यारन्नु करॆयुत्तारो आ महात्म कृष्णन रक्षणॆयल्लिद्दानॆ[^bmr_03_294_294_1].”
+
+[^bmr_03_294_294_1]: मुंदॆ महाभारतद युद्धद हदिनाल्कनॆय रात्रि कर्णन ई शक्तियिंद अर्जुननन्नु रक्षिसुव सलुवागि कृष्णनु घटोत्कचनन्नु युद्धक्कॆ कळुहिसि कर्णन शक्तियिंद घटोत्कचननन्नु कॊल्लिसिद कथॆयु द्रोणपर्वदल्लि बरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकं हनिष्यसि रिपुं गर्जन्तं बलिनं रणे।  
@@ -774,6 +913,11 @@ _इन्द्रने कहा—_ कर्ण! तुम (इस शक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “भगवन्! यावुदरिंद प्रतापियन्नु नानु कॊल्लुवॆनो ई अमोघ प्रवर शक्तियु ऒब्ब वीरनन्नु वधिसुववरॆगॆ नन्न बळियिरलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमप्यस्तु भगवन्नेकवीरवधे मम ।  
@@ -797,6 +941,11 @@ _कर्ण बोला—_ भगवन्! ऐसा ही हो। त�
 <details><summary>Ganguli</summary>
 
 Thereupon Karna replied, 'Even if this be so, do thou, O illustrious one give me the weapon that will destroy only one powerful foe!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न कुंडल कवचगळन्नु कित्तु निनगॆ कॊडुत्तेनॆ. गायगॊंड नन्न देहवु बीभत्सवागदिरलि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -824,6 +973,11 @@ Thereupon Karna replied, 'Even if this be so, do thou, O illustrious one give me
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “कर्ण! नीनु ऎंदू विरूपनागुवुदिल्ल. नीनु बयसिदंतॆ निन्न देहदमेलॆ गायगळु काणिसिकॊळ्ळुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ते बीभत्सता कर्ण भविष्यति कथञ्चन।  
@@ -849,6 +1003,13 @@ _इन्द्रने कहा—_ कर्ण! तुम्हारा �
 <details><summary>Ganguli</summary>
 
 I shall, on my part, bestow on thee my mail and ear-rings, cutting them off my person.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मातुगाररल्लि श्रेष्ठ कर्ण! नीनु पुनः बण्णदल्लि मत्तु तेजस्सिनल्लि निन्न तंदॆयंतॆ आगुत्तीयॆ.
+
+आदरॆ निन्न बळि इतर आयुधगळिद्दरू प्रमत्तनागि ई अमोघ शक्तियन्नु प्रयोगिसिदरॆ, अदु निन्न मेलॆये बंदु बीळुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -891,6 +1052,11 @@ I shall, on my part, bestow on thee my mail and ear-rings, cutting them off my p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “शक्र! नीनु हेळिदंतॆ वासवन ई शक्तियन्नु नानु अत्यंत अपायदल्लिद्दाग मात्र बळसुत्तेनॆ. ई सत्यवन्नु निनगॆ हेळुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संशयं परमं प्राप्य विमोक्ष्ये वासवीमिमाम्।  
@@ -915,6 +1081,11 @@ _कर्ण बोला—_ देवेन्द्र! आप जैसा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “विशांपते! आग आ प्रज्वलिसुत्तिरुव शक्तियन्नु कर्णनु स्वीकरिसिदनु. निशित खड्गवन्नु हिडिदु तन्न संपूर्णदेहदमेलॆ गुरुतुहाकिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -950,6 +1121,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Do thou, however, grant that my body, thus wounded, may not be unsightly!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग देवतॆगळु, मानवरु, देवतॆगळु कर्णनु तन्नन्नु ताने कत्तरिसिकॊळ्ळुत्तिरुवदन्नु नोडि सिद्धसंघगळॆल्लवू उद्गरिसिदवु. नोविद्दरू अवन ऒंदु मांसखंडवू कंपिसलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो देवा मानवा दानवाश्च  
@@ -973,6 +1149,11 @@ Do thou, however, grant that my body, thus wounded, may not be unsightly!'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनु खड्गदिंद तन्न देहवन्नु कत्तरिसुवुदन्नु मत्तु मनुष्यरल्लि वीरनु मत्तॆ मत्तॆ मुगुळ्नगुत्तिरुवुदन्नु नोडि, दिव्य दुंदुभिगळु मॊळगिदवु. मेलिंद दिव्य पुष्पगळ मळॆयु बिद्दितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1009,6 +1190,11 @@ Do thou, however, grant that my body, thus wounded, may not be unsightly!'
 Hearing this, Indra said, 'As thou, O Karna, art bent upon observing the truth, thy person shall not be unsightly, or shall any scar remain on it. And, O thou best of those that are graced with speech, O Karna, thou shall be possessed of complexion and energy of thy father him self. And if, maddened by wrath, thou hurlest this dart, while there are still other weapons with thee, and when thy life also is not in imminent peril, it will fall even on thyself.' Karna answered, 'As thou directest me, O Sakra, I shall hurl this Vasavi dart only when I am in imminent peril! Truly I tell thee this!'"
 
 Vaisampayana continued, "Thereupon, O king, taking the blazing dart, Karna began to peel off his natural mail. And beholding Karna cutting his own body, the entire host of celestials and men and Danavas set up a leonine roar. And Karna betrayed no contortions of face while peeling his mail. And beholding that hero among men thus cutting his body with an weapon, smiling ever and anon, celestial kettle-drums began to be played upon and celestial flowers began to be showered on him. And Karna cutting off the excellent mail from his person, gave it to Vasava, still dripping. And cutting off his ear-rings also from off his ears, he made them over to Indra. And it is for this fact that he came to be called Karna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न देहदिंद कवचवन्नु कित्तु, ऒद्दॆयिरुवागले अदन्नु वासवनिगॆ कॊट्टनु. कुंडलगळन्नू कित्तु अवनिगॆ कॊट्टनु. ई कर्मदिंद कर्णनु वैकर्तननॆनिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1051,6 +1237,11 @@ Vaisampayana continued, "Thereupon, O king, taking the blazing dart, Karna began
 And Sakra, having thus beguiled Karna that made him famous in the world, thought with a smile that the business of the sons of Pandu had already been completed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग शक्रनु कर्णनन्नु लोकदल्लि यशस्वियन्नागि माडिद तन्न मोसक्कॆ नक्कनु. पांडवर हित कार्यवन्नु माडिदॆनॆंदु तिळिदु अवनु दिविगॆ हारिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शक्रः प्रहसन् वञ्चयित्वा  
@@ -1074,6 +1265,11 @@ And Sakra, having thus beguiled Karna that made him famous in the world, thought
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनु मोसहोदुदन्नु केळि धार्तराष्ट्ररॆल्लरू दीनरागि दर्पगळु मुरिदंतॆ आदरु. सूतपुत्रनु याव अवस्थॆगॆ होदनॆंदु केळि काननदल्लिद्द पांडवरु हर्षवन्नाचरिसिदरु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1107,6 +1303,11 @@ And Sakra, having thus beguiled Karna that made him famous in the world, thought
 <details><summary>Ganguli</summary>
 
 And having done all this, he ascended to heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “आदरॆ वीर पांडवरु आग ऎल्लिद्दरु मत्तु अवरु ई संतोषद वृत्तांतवन्नु ऎल्लिंद केळिदरु? हन्नॆरडनॆय वर्षवु मुगियलु अवरु एनु माडिदरु? भगवन्! अवॆल्लवन्नू ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1154,6 +1355,11 @@ Janamejaya said, "When were those heroes, the sons of Pandu, at that time? And f
 Vaisampayana said, "Having defeated the chief of the Saindhavas, and rescued Krishna, and having outlived the entire term of their painful exile in the woods, and having listened to the ancient stories about gods and Rishis recited by Markandeya, those heroes among men returned from their asylum in Kamyaka to the sacred Dwaitavana, with all their cars, and followers, and accompanied by their charioteers, their kine, and the citizens who had followed them."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “सैंधवनन्नु ओडिसि कृष्णॆयन्नु पडॆदु विप्ररॊंदिगॆ काम्यक आश्रमदल्लि मार्कंडेयनु हेळुत्तिद्द पुराण देवर्षिगळ चरित्रॆगळन्नु विस्तारवागि केळुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लब्ध्वा कृष्णां सैन्धवं द्रावयित्वा  
@@ -1185,6 +1391,11 @@ _वैशम्पायनजीने कहा—_ राजन्! द्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर सारथिगळु मत्तु अनुयायिगळॊडनॆ, जॊतॆगिद्द ऎल्लरॊडनॆ, अडुगॆयवरु मत्तु पौररॊंदिगॆ पुण्य द्वैतवनक्कॆ बंदु अल्लि आ उग्र वनवासवन्नु पूरैसिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (प्रत्याजग्मुः सरथाः सानुयात्राः  
@@ -1196,6 +1407,13 @@ _वैशम्पायनजीने कहा—_ राजन्! द्�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार वनवासकी पूरी अवधि बिताकर वे नरवीर पाण्डव अपने रथ, अनुचर, सूत तथा रसोइयोंके साथ पुनः द्वैतवनमें लौट आये॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि कुंडलाहरण पर्वदल्लि कवचकुंडलदानदल्लि इन्नूरातॊंभत्नाल्कनॆय अध्यायवु.  
+इदु महाभारतद आरण्यक पर्वदल्लि कुंडलाहरण पर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-२/१८, उपपर्वगळु-४३/१००, अध्यायगळु-५९१/१९९५, श्लोकगळु-१९७०३/७३७८४
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

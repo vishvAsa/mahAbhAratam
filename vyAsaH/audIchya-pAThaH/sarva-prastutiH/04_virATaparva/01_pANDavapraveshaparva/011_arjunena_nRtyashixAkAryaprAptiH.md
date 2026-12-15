@@ -20,6 +20,11 @@ title_full = "011 अर्जुनका राजा विराटसे �
 
 अर्जुनका राजा विराटसे मिलना और राजाके द्वारा कन्याओंको नृत्य आदिकी शिक्षा देनेके लिये उनको नियुक्त करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नपुंसकन वेषदल्लि तन्न आस्थानवन्नु प्रवेशिसिद अर्जुनन्नु यारॆंदु राजा विराटनु प्रश्निसिदुदु (1-7). अर्जुन-विराटर संभाषणॆ मत्तु अर्जुननु बृहन्नडा ऎंब हॆसरिनल्लि विराटन अंतःपुरदल्लि अवन मगळु उत्तरॆगॆ गीत-नाट्यगळ गुरुवागि नेमकगॊळ्ळुवुदु (8-13).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "011 अर्जुनका राजा विराटसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “बळिक रूपसंपददिंद कूडि स्त्रीयर अलंकारवन्नु धरिसिद्द, दीर्घ कुंडलगळन्नू, सुंदरवाद शंखद तोळ्बळॆगळन्नू तॊट्टिद्द मत्तॊब्ब बृहत् पुरुषनु प्राकारद्वारदल्लि काणिसिकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -69,6 +79,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Next appeared at the gate of the ramparts another person of enormous size and exquisite beauty decked in the ornaments of women, and wearing large ear-rings and beautiful conch-bracelets overlaid with gold. And that mighty-armed individual with long and abundant hair floating about his neck, resembled an elephant in gait. And shaking the very earth with his tread, he approached Virata and stood in his court.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मदिसिद आनॆय नडुगॆय आ महाभुजनु दट्टवाद नीळ कूदलन्नु इळिबिट्टुकॊंडु, नडुगॆयिंद भूमियन्ने नडुगिसुत्त, सभॆयन्नु प्रवेशिसि विराटन बळि बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +124,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And beholding the son of the great Indra, shining with exquisite lustre and having the gait of a mighty elephant,--that grinder of foes having his true form concealed in disguise, entering the council-hall and advancing towards the monarch, the king addressed all his courtiers, saying, 'Whence doth this person come?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेषमरॆसिकॊंडु सभॆगॆ बंद आ शत्रुनाशक, परमवर्चस्सिनिंद विराजमाननागिद्द, गजेंद्रविक्रमि, महेंद्र सुत अर्जुननन्नु नोडि राजनु “इवनु ऎल्लिंद बरुत्तिद्दानॆ? इदक्कू मॊदलु नानु इवन बग्गॆ केळिरलिल्ल” ऎंदु समीपदल्लिद्दवरॆल्लरन्नु प्रश्निसिदनु. नमगू इवनु गॊत्तिल्ल ऎंदु जनराडलु, विस्मितनागि दॊरॆयु ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रेक्ष्य राजोपगतं सभातले  
@@ -141,6 +161,11 @@ And beholding the son of the great Indra, shining with exquisite lustre and havi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“सर्वलक्षण संपन्ननाद मनोरम पुरुष! श्यामवर्णद युवक! आनॆय हिंडिन ऒडॆयनंतिरुवॆ. सुंदर स्वर्णखचित तोळ्बळॆगळन्नू, जडॆयन्नू, कुंडलगळन्नू तॊट्टु, जुट्टु मत्तु उत्तम केशवुळ्ळवनागिरुवॆ. धनुस्सु, कवच मत्तु बाणगळ सहित वाहनवन्नेरि संचरिसुववनागिरु. नन्न मक्कळिगॆ अथवा ननगॆ नीनु समाननागिरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्त्वोपपन्नः पुरुषोऽमरोपमः  
@@ -172,6 +197,11 @@ And beholding the son of the great Indra, shining with exquisite lustre and havi
 <details><summary>Ganguli</summary>
 
 I have never heard of him before.' And when the men present spoke of the newcomer as one unknown to them, the king wonderingly said, 'Possessed of great strength, thou art like unto a celestial, and young and of darkish hue, thou resemblest the leader of a herd of elephants. Wearing conch-bracelets overlaid with gold, a braid, and ear-rings, thou shinest yet like one amongst those that riding on chariots wander about equipped with mail and bow and arrows and decked with garlands and fine hair. I am old and desirous of relinquishing my burden. Be thou like my son, or rule thou like myself all the Matsyas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृद्धनाद नानु परिहारवन्नु बयसुत्तिद्देनॆ. निन्न शक्तियिंद मत्स्यरॆल्लरन्नू पालिसु. इंथवरु यावरीतियल्लियू नपुंसकरागिरुवुदिल्ल ऎंदु नन्न मनस्सिगॆ तोरुत्तिदॆ. ”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -314,6 +344,11 @@ _विराटने कहा—_ नरदेवसिंह! ओज और 
 O lord of men, assign me unto (the princess) Uttara. I shall be dancing-master to the royal maiden. As to how I have come by this form, what will it avail thee to hear the account which will only augment my pain?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “हाडुत्तेनॆ, नर्तिसुत्तेनॆ मत्तु वाद्यगळन्नु नुडिसुत्तेनॆ. नृत्यदल्लि निपुण, गायदल्लि कुशल. नरदेव! स्वयं नन्नन्नु उत्तरॆगॆ कॊडु. आ देविगॆ नानु नाट्यवन्नु कलिसुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गायामि नृत्याम्यथ वादयामि  
@@ -355,6 +390,11 @@ _अर्जुनने कहा—_ नरदेव! मैं गाता,
 Know me, O king of men, to be Vrihannala, a son or daughter without father or mother.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न ई रूपवु हेगॆ बंदितॆंदु यातक्कॆ? अदन्नु विवरिसुवुदरिंद नन्न शोकवु अतियागुत्तदॆ. नरदेव! नन्नन्नु बृहन्नडॆयॆंदु, तायितंदॆगळिंद दूरनाद मग अथवा मगळॆंदु तिळि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं तु रूपं मम येन किं तव  
@@ -388,6 +428,11 @@ Know me, O king of men, to be Vrihannala, a son or daughter without father or mo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विराटनु हेळिदनु: “”बृहन्नडे! निनगॆ वरवन्नु कॊडुत्तेनॆ. मगळिगू मत्तु अवळंथवरिगू नर्तनवन्नु कलिसु. ई कॆलसवु निनगॆ समनादुदल्लवॆंदु नन्न अभिप्राय. समुद्रवे गडियागिरुव इडी भूमिगॆ नीनु अर्हनागिद्दीयॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -432,6 +477,11 @@ _विराट बोले—_ बृहन्नले! मैं तुम�
 "Vaisampayana continued, 'The king of the Matsyas then tested Vrihannala in dancing, music, and other fine arts, and consulting with his various ministers forthwith caused him to be examined by women.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “मत्स्यराजनु आ बृहन्नडॆयन्नु कलॆगळल्लि, नृत्यदल्लि, मत्तु वादनदल्लि परीक्षिसि. मत्तु अवन नपुंसकत्ववू स्थिरवादुदॆंदु निश्चयिसिद नंतर अवनन्नु कुमारियर अंतःपुरक्कॆ कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहन्नलां तामभिवीक्ष्य मत्स्यराट्  
@@ -474,6 +524,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And learning that this impotency was of a permanent nature, he sent him to the maiden's apartments. And there the mighty Arjuna began giving lessons in singing and instrumental music to the daughter of Virata, her friends, and her waiting-maids, and soon won their good graces. And in this manner the self-possessed Arjuna lived there in disguise, partaking of pleasures in their company, and unknown to the people within or without the palace.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ प्रभु धनंजयनु विराटन मगळिगॆ गायन वादनगळन्नु कलिसतॊडगिदनु. आ पांडवनु अवळ सखियरिगू परिचारिकॆयरिगू प्रियनागि अवळल्लि इद्दनु.
+
+आ अत्मवंत धनंजयनु हागॆ अवरिगॆ प्रियवादुदन्नु माडुत्ता अवरॊडनॆ मारुवेषदल्लि वासमाडुत्तिद्दनु. हागॆ इद्द अवनन्नु अल्लि हॊरगिनवरागली ऒळगिनवरागली गुरुतिसलिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स शिक्षयामास च गीतवादितं  
@@ -489,6 +546,11 @@ And learning that this impotency was of a permanent nature, he sent him to the m
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 शक्तिशाली अर्जुन विराटकन्या उत्तरा, उसकी सखियों तथा सेविकाओंको भी गीत, वाद्य एवं नृत्यकलाकी शिक्षा देने लगे। इससे वे उन सबके प्रिय हो गये। छद्मवेशमें कन्याओंके साथ रहते हुए भी अर्जुन अपने मनको सदा पूर्णरूपसे वशमें रखते और उन सबको प्रिय लगनेवाले कार्य करते थे। इस रूपमें वहाँ रहते हुए अर्जुनको बाहर अथवा अन्तःपुरके कोई भी मनुष्य पहचान न सके॥१२—१४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद विराटपर्वदल्लि वैराटपर्वदल्लि पुरप्रवेशदल्लि अर्जुनप्रवेशवॆन्नुव हत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

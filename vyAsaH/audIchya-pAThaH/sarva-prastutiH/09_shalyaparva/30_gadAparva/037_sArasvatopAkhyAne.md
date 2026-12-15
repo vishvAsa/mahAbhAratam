@@ -14,6 +14,11 @@ title_full = "037 विनशन, सुभूमिक, गन्धर्व,
 
 विनशन, सुभूमिक, गन्धर्व, गर्गस्रोत, शंख, द्वैतवन तथा नैमिषेय आदि तीर्थोंमें होते हुए बलभद्रजीका सप्त सारस्वततीर्थमें प्रवेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बलरामन तीर्थायत्रा वर्णनॆ (1-36). सरस्वती नदियु पश्चिम दिक्किगॆ तिरुगिदुदर कुरिताद कथॆ (37-63).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +38,11 @@ title_full = "037 विनशन, सुभूमिक, गन्धर्व,
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "Then Valadeva, O king, proceeded to Vinasana where the Sarasvati hath become invisible in consequence of her contempt for Sudras and Abhiras. And since the Sarasvati, in consequence of such contempt, is lost at that spot, the Rishis, for that reason, O chief of the Bharatas, always name the place as Vinasana. Having bathed in that tirtha of the Sarasvati, the mighty Baladeva then proceeded to Subhumika, situated on the excellent bank of the same river.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! अनंतर हलायुधनु शूद्ररु मत्तु अभीरर द्वेषदिंदागि ऎल्लि सरस्वतियु नष्टळागि होगिद्दळो आ विनशनक्कॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! द्वेषदिंद सरस्वतियु नष्टळागि होगिद्द आ स्थळवन्नु ऋषिगळु नित्यवू विनशनवॆंदु करॆयुत्तारॆ.
+
+महाबल बलरामनु आ सरस्वतियल्लि नीरन्नु मुट्टि सरस्वती तटदल्लिद्द श्रेष्ठ सुभूमिकक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राप्युपस्पृश्य बलः सरस्वत्यां महाबलः ॥ २ ॥  
@@ -97,6 +114,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 There many fair-complexioned Apsaras, of beautiful faces, are always engaged in sports of a pure character without any intermission.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि विमल-शुभ्र-दोषरहित-विमलाननॆ अप्सरॆयरू कूड क्रीडॆगळन्नु आडुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -135,6 +157,11 @@ There many fair-complexioned Apsaras, of beautiful faces, are always engaged in 
 The gods and the Gandharvas, every month, O ruler of men, repair to that sacred tirtha which is the resort of Brahman himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनेश्वर! गंधर्वरॊडनॆ देवतॆगळु प्रतिमासवू ब्राह्मणसेवित आ पुण्यतीर्थक्कॆ बरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र देवाः सगन्धर्वा मासि मासि जनेश्वर ॥ ४ ॥  
@@ -164,6 +191,11 @@ The gods and the Gandharvas, every month, O ruler of men, repair to that sacred 
 <details><summary>Ganguli</summary>
 
 The Gandharvas and diverse tribes of Apsaras are to be seen there, O king, assembled together and passing the time as happily as they like.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अल्लि गंधर्व मत्तु अप्सर गणगळु ऒट्टागि बंदु संतोषपडुत्तिरुवुदु कंडुबरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -197,6 +229,11 @@ The Gandharvas and diverse tribes of Apsaras are to be seen there, O king, assem
 There the gods and the Pitris sport in joy, with sacred and auspicious flowers repeatedly rained over them, and all the creepers also were adorned with flowery loads.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि देवतॆगळु मत्तु बळ्ळिगळन्नाश्रयिसिरुव पितृगळु तम्म मेलॆ पुनः पुनः दिव्य पुण्य पुष्पगळ मळॆयागुत्तिरुवुदरिंद आनंदपडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र मोदन्ति देवाश्च पितरश्च सवीरुधः ॥ ६ ॥  
@@ -226,6 +263,11 @@ There the gods and the Pitris sport in joy, with sacred and auspicious flowers r
 <details><summary>Ganguli</summary>
 
 And because, O king, that spot is the beautiful sporting ground of those Apsaras, therefore is that tirtha on the excellent bank of the Sarasvati called Subhumika.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ श्रेष्ठ सरस्वती तटवु अप्सरॆयर शुभ क्रीडाभूमियागिद्दु सुभूमिका ऎंदु विख्यातवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -263,6 +305,13 @@ Baladeva of Madhu's race, having bathed in that tirtha and given away much wealt
 The son of Rohini then proceeded to the tirtha of the Gandharvas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माधवनु अल्लि स्नानमाडि विप्ररिगॆ धनवन्नु दानमाडि, दिव्य गीतवन्नू वाद्यगळ निःस्वनवन्नू केळिदनु.
+
+देव-गंधर्व-राक्षसर विपुल छायॆगळन्नु नोडि रोहिणीसुतनु गंधर्वर तीर्थक्कॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र स्नात्वा च दत्त्वा च वसु विप्राय माधवः॥८॥  
@@ -298,6 +347,11 @@ The son of Rohini then proceeded to the tirtha of the Gandharvas.
 There many Gandharvas headed by Viswavasu and possessed of ascetic merit, pass their time in dance and song of the most charming kind. Giving away diverse kinds of wealth unto the Brahmanas, as also goats and sheep and kine and mules and camels and gold and silver, and feeding many Brahmanas and gratifying them with many costly gifts that were desired by them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि विश्वावसुवे मॊदलाद तपसान्वितरु सुमनोरम नृत्य-वाद्य-गीतॆगळन्नु माडुत्तिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वावसुमुखास्तत्र गन्धर्वास्तपसान्विताः ॥ १० ॥  
@@ -329,6 +383,13 @@ There many Gandharvas headed by Viswavasu and possessed of ascetic merit, pass t
 <details><summary>Ganguli</summary>
 
 Baladeva of Madhu's race proceeded thence, accompanied by many Brahmanas and eulogised by them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हलधरनु अल्लि विप्ररिगॆ विविध संपत्तुगळन्नु – आडु, कुरि, हसु, कत्तॆ मत्तु ऒंटॆगळन्नू, सुवर्ण-रजतगळन्नू दानवन्नागित्तनु.
+
+द्विजरिगॆ बेकाद भोजनगळन्नित्तु महाधनगळिंद तृप्तिगॊळिसि माधवनु स्तुतिसुत्तिरुव विप्ररॊंदिगॆ मुंदुवरॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -366,6 +427,11 @@ Baladeva of Madhu's race proceeded thence, accompanied by many Brahmanas and eul
 Leaving that tirtha resorted to by Gandharvas, that mighty-armed chastiser of foes, having but one earring, then proceeded to the famous tirtha called Gargasrota.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ गंधर्वतीर्थदिंद ऒंदे किवियल्लि कुंडलवन्नु धरिसिद्द महाबाहु अरिंदमनु गर्गस्रोत महातीर्थक्कॆ आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् गन्धर्वतीर्थाच्च महाबाहुररिंदमः ॥ १३ ॥  
@@ -398,6 +464,11 @@ Leaving that tirtha resorted to by Gandharvas, that mighty-armed chastiser of fo
 <details><summary>Ganguli</summary>
 
 There, in that sacred tirtha of the Sarasvati, the illustrious Garga of venerable years and soul cleansed by ascetic penances, O Janamejaya, had acquired a knowledge of Time and its course, of the deviations of luminous bodies (in the firmament), and of all auspicious and inauspicious portents. That tirtha, for this reason, came to be called after his name as Gargasrota.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! अल्लि भावितात्म वृद्ध गर्गनु तपस्सिनिंद कालज्ञानवन्नू, नक्षत्रगळ गतियन्नू, दारुण मत्तु शुभ उत्पातगळन्नू तिळिदुकॊंडिद्दनु. सरस्वतिय शुभ तीर्थदल्लि आ महात्मनिद्दुदरिंद आ तीर्थवु गर्गस्रोतवॆंब हॆसरिनिंद प्रसिद्धवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -438,6 +509,11 @@ There, in that sacred tirtha of the Sarasvati, the illustrious Garga of venerabl
 There, O king, highly blessed Rishis of excellent vows always waited upon Garga, O lord, for obtaining a knowledge of Time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! प्रभो! अल्लि सुव्रत ऋषिगळु कालज्ञानक्कागि महाभाग गर्गनन्नु नित्यवू उपासिसुत्तिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र गर्गं महाभागमृषयः सुव्रता नृप।  
@@ -468,6 +544,11 @@ There, O king, highly blessed Rishis of excellent vows always waited upon Garga,
 <details><summary>Ganguli</summary>
 
 Smeared with white sandal-paste, O king, Baladeva, repairing to that tirtha, duly gave away wealth unto many ascetics of cleansed souls. Having given also many kinds of costly viands unto the Brahmanas, that illustrious one attired in blue robes then proceeded to the tirtha called Sankha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! श्वेतानुलेपन नीलावास बलरामनु अल्लि होगि भावितात्म मुनिगळिगॆ विधिवत्तागि धनवन्नु दानवन्नागित्तु, द्विजरिगॆ उत्तम भक्षगळ बोजनगळन्नित्तु अल्लिंद महायशस्वि शंखतीर्थक्कॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -504,6 +585,11 @@ Smeared with white sandal-paste, O king, Baladeva, repairing to that tirtha, dul
 <details><summary>Ganguli</summary>
 
 There, on the bank of the Sarasvati, that mighty hero having the palmyra on his banner beheld a gigantic tree, called Mohasankha, tall as Meru, looking like the White-mountain, and resorted to by Rishis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बलशाली तालध्वजनु श्वेतपर्वतद बळि ऋषिगणगळिंद सेविसल्पट्टिद्द महामेरुविनंतॆ ऎत्तरवागिद्द, सरस्वती तटदल्लि हुट्टिद्द, महाशंखवॆंब वृक्षवन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -543,6 +629,11 @@ There, on the bank of the Sarasvati, that mighty hero having the palmyra on his 
 There dwell Yakshas, and Vidyadharas, and Rakshasas of immeasurable energy and Pisachas of immeasurable might, and Siddhas, numbering thousands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि यक्षरू, विद्याधररू, अमितौजस राक्षसरू, अमित बलशाली पिशाचरू मत्तु सहस्रारु सिद्धरू इद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यक्षा विद्याधराश्चैव राक्षसाश्चामितौजसः ॥ २१ ॥  
@@ -579,6 +670,11 @@ There dwell Yakshas, and Vidyadharas, and Rakshasas of immeasurable energy and P
 All of them, abandoning other kinds of food, observe vows and regulations, and take at due seasons the fruits of that lord of the forest for their sustenance and wander in separate bands, unseen by men, O foremost of human beings!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू व्रत-नियमगळॊंदिगॆ आहारवन्नु तॊरॆदु आ वनस्पतिय फलवन्नु काल कालदल्लि भुंजिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते सर्वे ह्यशनं त्यक्त्वा फलं तस्य वनस्पतेः ॥ २२ ॥  
@@ -609,6 +705,11 @@ All of them, abandoning other kinds of food, observe vows and regulations, and t
 <details><summary>Ganguli</summary>
 
 That monarch of the forest, O king, is known for this throughout the world!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! अवरवर नियमगळन्नु पालिसुत्ता प्रत्येक प्रत्येकवागि अवरुगळु मनुष्यरिगॆ अदृश्यरागि अल्लि संचरिसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -647,6 +748,15 @@ That monarch of the forest, O king, is known for this throughout the world!
 That tree is the cause of this celebrated and sacred tirtha on the Sarasvati. Having given away in that tirtha many milch cows, and vessels of copper and iron, and diverse kinds of other vessels, that tiger of Yadu's race, Baladeva, having the plough for his weapon, worshipped the Brahmanas and was worshipped by them in return. He then, O king, proceeded to the Dwaita lake. Arrived there, Vala saw diverse kinds of ascetics in diverse kinds of attire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरपते! ई रीति सरस्वती तीरदल्लिरुव आ वनस्पतियु ई लोकदल्लि पावन तीर्थवॆंदु लोकविश्रुतवागिदॆ.
+
+आ यशस्वी तीर्थदल्लि यदुशार्दूलनु ताम्रद पात्रॆगळन्नू विविध वस्त्रगळन्नू दानवन्नागित्तनु.
+
+राजन्! अल्लि द्विजरन्नु पूजिसि मत्तु तपोधनरिंद पूजिसल्पट्टु हलायुधनु पुण्य द्वैतवनक्कॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तीर्थं सरस्वत्याः पावनं लोकविश्रुतम्।  
@@ -678,6 +788,11 @@ That tree is the cause of this celebrated and sacred tirtha on the Sarasvati. Ha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि बलरामनु नानावेषगळन्नु धरिसिद्द मुनिगळन्नु नोडि, नीरिनल्लि स्नानमाडि, द्विजरन्नु पूजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्यं द्वैतवनं राजन्नाजगाम हलायुधः।  
@@ -708,6 +823,11 @@ That tree is the cause of this celebrated and sacred tirtha on the Sarasvati. Ha
 <details><summary>Ganguli</summary>
 
 Bathing in its waters, he worshipped the Brahmanas. Having given away unto the Brahmanas diverse articles of enjoyment in profusion, Baladeva then, O king, proceeded along the southern bank of the Sarasvati.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अल्लि कूड विप्ररिगॆ पुष्कळ भोगवस्तुगळन्नु दानवन्नागित्तु बलरामनु सरस्वतिय दक्षिण तीरद कडॆ प्रयाणिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -742,6 +862,13 @@ Bathing in its waters, he worshipped the Brahmanas. Having given away unto the B
 <details><summary>Ganguli</summary>
 
 The mighty-armed and illustrious Rama of virtuous soul and unfading glory then proceeded to the tirtha called Nagadhanwana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनतिदूरदल्लिये महाबाहु आच्युत धर्मात्म महायशस्वियु नागधन्व ऎंब तीर्थक्कॆ आगमिसिदनु.
+
+महाराज! अल्लि अनेक पन्नगगळिंद आवृतनाद महाद्युति पन्नगराज वासुकिय निवेशनविदॆ. अल्लि हदिनाल्कु सहस्र सिद्ध-ऋषिगळु वासिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -782,6 +909,11 @@ The mighty-armed and illustrious Rama of virtuous soul and unfading glory then p
 Swarming with numerous snakes, O monarch, it was the abode of Vasuki of great splendour, the king of the snakes. There 14,000 Rishis also had their permanent home. The celestials, having come there (in days of yore), had according to due rites, installed the excellent snake Vasuki as king of all the snakes. There is no fear of snakes in that place, O thou of Kuru's race!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि देवतॆगळु ऒट्टागि पन्नगोत्तम वासुकियन्नु सर्वपन्नगगळ राजनागि यथाविधियागि अभिषेकिसिदरु. कौरव! अल्लिद्द सर्पगळिंद नमगॆ याव भयवू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र देवाः समागम्य वासुकिं पन्नगोत्तमम्।  
@@ -807,6 +939,15 @@ Swarming with numerous snakes, O monarch, it was the abode of Vasuki of great sp
 <details><summary>Ganguli</summary>
 
 Duly giving away many valuables there unto the Brahmanas, Baladeva then set out with face towards the east and reached, one after another, hundreds and thousands of famous tirthas that occurred at every step.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! तन्नदे तेजस्सिनिंद बॆळगुत्तिद्द बलरामनु अल्लि कूड विधिवत्तागि विप्ररिगॆ रत्नसंचयगळन्नु दानवन्नागित्तु पूर्व दिक्किगॆ प्रयाणिसिदनु.
+
+अनेक तीर्थगळल्लि मिंदु हृष्टनागि लांगलियु द्विजरिगॆ धनवन्नु दानवन्नागित्तु तपस्विगळॊडनॆ मुंदुवरॆदनु.
+
+अल्लिद्द ऋषिसंघगळिगॆ अभिवंदिसि हलायुध रामनु ऋषिगळिंद सेवित महा तीर्थक्कॆ आगमिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -847,6 +988,11 @@ Duly giving away many valuables there unto the Brahmanas, Baladeva then set out 
 Bathing in all those tirthas, and observing fasts and other vows as directed by the Rishis, and giving away wealth in profusion, and saluting all the ascetics who had taken up their residence there, Baladeva once more set out, along the way that those ascetics pointed out to him, for reaching that spot where the Sarasvati turns in an eastward direction, like torrents of rain bent by the action of the wind. The river took that course for beholding the high-souled Rishis dwelling in the forest of Naimisha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि नैमिषारण्यवासिगळागिद्द महात्म ऋषिगळिगोस्करवागि सरस्वतियु पूर्वक्कॆ तिरुगि हरियुत्तिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आप्लुत्य तत्र तीर्थेषु यथोक्तं तत्र चर्षिभिः।  
@@ -882,6 +1028,11 @@ Bathing in all those tirthas, and observing fasts and other vows as directed by 
 <details><summary>Ganguli</summary>
 
 Always smeared with white sandalpaste, Vala, having the plough for his weapon, beholding that foremost of rivers change her course, became, O king, filled with wonder."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! श्वेतानुलेपन लांगुली बलरामनु तिरुगिद्द आ श्रेष्ठ नदियन्नु नोडि विस्मितनादनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -930,6 +1081,13 @@ Always smeared with white sandalpaste, Vala, having the plough for his weapon, b
 Janamejaya said, "Why, O Brahmana, did the Sarasvati bend her course there in an easternly direction? O best of Adharyus, it behoveth thee to tell me everything relating to this! For what reason was that daughter of the Yadus filled with wonder?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “सत्तम! ब्रह्मन्! सरस्वतियु एकॆ पश्चिमदिक्किगॆ तिरुगिदळु? इदन्नु केळलु बयसुत्तेनॆ. सर्ववन्नू हेळबेकु.
+
+याव कारणदिंदागि यदुनंदननु अल्लि विस्मितनादनु? द्विजोत्तम! आ श्रेष्ठ नदियु हिंदक्कॆ एकॆ तिरुगितु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्मात्‌ सरस्वती ब्रह्मन्‌ निवृत्ता प्राङ्‌मुखीभवत्।  
@@ -963,6 +1121,11 @@ _जनमेजयने पूछा—_ यजुर्वेदके ज्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! हिंदॆ कृतयुगदल्लि नैमिषारण्यद तपस्विगळु द्वादशवार्षिकद अति दॊड्ड सत्रदल्लि तॊडगिरलु अल्लि अनेक ऋषिगळु भागवहिसिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वं कृतयुगे राजन् नैमिषेयास्तपस्विनः।  
@@ -995,6 +1158,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 <details><summary>Ganguli</summary>
 
 Why, indeed, did that foremost of rivers thus alter her course?"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ सत्रदल्लि यथाविधियागि उळिदुकॊंड आ महाभागरु नैमिषारण्यदल्लि सत्रद हन्नॆरडु वर्षगळू उळिदुकॊंडिद्दरु. अनेक ऋषिगळु तीर्थकारणदिंद अल्लि आगमिसिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1031,6 +1199,11 @@ Why, indeed, did that foremost of rivers thus alter her course?"
 Vaishampayana said, "Formerly, in the Krita age, O king, the ascetics dwelling in Naimisha were engaged in a grand sacrifice extending for twelve years. Many were the Rishis, O king, that came to that sacrifice. Passing their days, according to due rites, in the performance of that sacrifice, those highly blessed ones, after the completion of that twelve years' sacrifice at Naimisha, set out in large number for visiting the tirthas. In consequence of the number of the Rishis, O king, the tirthas on the southern banks of the Sarasvati all looked like towns and cities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अनेक ऋषिगळिंद कूडिद्द सरस्वतिय आ दक्षिण तीर्थसमूहगळु नगरगळंतॆ तोरुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषीणां बहुलत्वात्तु सरस्वत्या विशाम्पते।  
@@ -1054,6 +1227,11 @@ Vaishampayana said, "Formerly, in the Krita age, O king, the ascetics dwelling i
 <details><summary>Ganguli</summary>
 
 Those foremost of Brahmanas, O tiger among men, in consequence of their eagerness for enjoying the merits of tirthas, took up their abodes on the bank of the river up to the site of Samantapanchaka.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! तीर्थलोभराद आ द्विजसत्तमरु सरस्वती तीरदल्लि समंतपंचकद वरॆगॆ वासमाडिकॊंडिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1081,6 +1259,11 @@ Those foremost of Brahmanas, O tiger among men, in consequence of their eagernes
 The whole region seemed to resound with the loud Vedic recitations of those Rishis of cleansed souls, all employed in pouring libations on sacrificial fires.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हवनगैयुत्तिद्द आ भावितात्म मुनिगळ स्वाध्यायगळु जोरागि दिक्कुगळन्ने तुंबिकॊंडवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जुह्वतां तत्र तेषां तु मुनीनां भावितात्मनाम्।  
@@ -1104,6 +1287,11 @@ The whole region seemed to resound with the loud Vedic recitations of those Rish
 <details><summary>Ganguli</summary>
 
 That foremost of rivers looked exceedingly beautiful with those blazing homa fires all around, over which those high-souled ascetics poured libations of clarified butter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग्निहोत्रगळल्लि होममाडुत्तिद्द आ महात्मरिंद श्रेष्ठ नदियु ऎल्ल कडॆगळिंद बॆळगि शोभिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1135,6 +1323,13 @@ That foremost of rivers looked exceedingly beautiful with those blazing homa fir
 Valkhilyas and Asmakuttas, Dantolakhalinas, Samprakshanas and other ascetics, as also those that subsisted on air, and those that lived on water, and those that lived on dry leaves of trees, and diverse others that were observant of diverse kinds of vows, and those that forswore beds for the bare and hard earth, all came to that spot in the vicinity of the Sarasvati.
 
 And they made that foremost of rivers exceedingly beautiful, like the celestials beautifying (with their presence) the heavenly stream called Mandakini. Hundreds upon hundreds of Rishis, all given to the observance of sacrifices, came thither.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! वाल्यखिल्यरु, अश्मकुट्ट तापसरु, दंतोलूखलिगळु, संप्रक्षालरु, वायुभक्षकरु, जलाहारिगळु, पर्णभक्षक तापसरु, स्थंडिलशायिगळु मत्तु हागॆये नाना नियमयुक्त तापसरु अल्लिद्दरु.
+
+सरस्वतिय समीपदल्लिये वासिसुत्तिद्द आ मुनिगळु नदिश्रेष्ठॆ गंगॆय बळियिद्द दिवौकसरंतॆये शोभिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1172,6 +1367,11 @@ And they made that foremost of rivers exceedingly beautiful, like the celestials
 Those practisers of high vows, however, failed to find sufficient room on the banks of the Sarasvati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्रदल्लि याजिगळागि अल्लिगॆ बंदु सेरिद्द महाव्रत ऋषिगळिगॆ कुरुक्षेत्रदल्लि स्नानमाडलु अवकाशवे दॊरकलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतशश्च समापेतुर्ऋषयः सत्रयाजिनः ।  
@@ -1195,6 +1395,11 @@ Those practisers of high vows, however, failed to find sufficient room on the ba
 <details><summary>Ganguli</summary>
 
 Measuring small plots of land with their sacred threads, they performed their Agnihotras and diverse other rites.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवरु यज्ञोपवीतगळल्लिये तीर्थगळन्नु संकल्पिसि अग्निहोत्रदल्लि आहुतिगळन्नु विधिवत्तागि नीडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1227,6 +1432,11 @@ Measuring small plots of land with their sacred threads, they performed their Ag
 The river Sarasvati beheld, O monarch, that large body of Rishis penetrated with despair and plunged into anxiety for want of a broad tirtha wherein to perform their rites.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! ऋषिगळिगाद निराशॆयिंद चिंतान्वितळाद सरस्वतियु अवरिगोस्करवागि अल्लि काणिसिकॊंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तमृषिसंघातं निराशं चिन्तयान्वितम् ।  
@@ -1255,6 +1465,11 @@ The river Sarasvati beheld, O monarch, that large body of Rishis penetrated with
 <details><summary>Ganguli</summary>
 
 For their sake, that foremost of streams came there, having made many abodes for herself in that spot, through kindness for those Rishis of sacred penances, O Janamejaya!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! पुण्यतपस्वि ऋषिगळ मेलिन कारुण्यदिंद आ सरिद्वरॆयु अवरिगॆ अनेक विश्राम कुंजरगळन्नु कल्पिसिकॊट्टु हिंदिरुगिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1293,6 +1508,11 @@ For their sake, that foremost of streams came there, having made many abodes for
 Having thus, O monarch, turned her course for their sake, the Sarasvati, that foremost of rivers, once more flowed in a westerly direction, as if she said, 'I must go hence, having prevented the arrival of these Rishis from becoming futile!' This wonderful feat, O king, was accomplished there by that great river.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अवरिगोस्करवागि अल्लिगॆ बंद नदिश्रेष्ठॆ सरस्वतियु पुनः पश्चिमाभिमुखळागि प्रवहिसतॊडगिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निवृत्य राजेन्द्र तेषामर्थे सरस्वती।  
@@ -1316,6 +1536,11 @@ Having thus, O monarch, turned her course for their sake, the Sarasvati, that fo
 <details><summary>Ganguli</summary>
 
 Even thus those receptacles of water, O king, were formed in Naimisha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आवर आगमनवन्नु सफलगॊळिसि पुनः हिंदिनंतॆये हरियुत्तेनॆ ऎंदु संकल्पिसिद्द आ महानदियु आ अद्भुत क्रियॆयन्नु माडिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1349,6 +1574,11 @@ Even thus those receptacles of water, O king, were formed in Naimisha.
 There, at Kurukshetra, O foremost of Kuru's care, do thou perform grand sacrifices and rites!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! आ कुंजवु नैमिषेय ऎंदु करॆयल्पट्टितु. कुरुश्रेष्ठ! कुरुक्षेत्रदल्लि नीनु कूड महाक्रियॆगळन्नु नडॆसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स कुञ्जो राजन् वै नैमिषीय इति स्मृतः।  
@@ -1368,6 +1598,11 @@ There, at Kurukshetra, O foremost of Kuru's care, do thou perform grand sacrific
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिद्द अनेक लताकुंजगळन्नू मत्तु आ नदियु तिरुगिकॊंडिरुवुदन्नू नोडि महात्म रामनिगॆ अच्चरियुंटायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1394,6 +1629,11 @@ There, at Kurukshetra, O foremost of Kuru's care, do thou perform grand sacrific
 <details><summary>Ganguli</summary>
 
 As he beheld those many receptacles of water and seeing that foremost of rivers turn her course, wonder filled the heart of the high-souled Rama.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यदुनंदननु अल्लि कूड विधिवत्तागि स्नानाचमनीयगळन्नु माडि द्विजातियवरिगॆ विविध भांडगळन्नु दानमाडिदनु. ब्राह्मणरिगॆ विविध भक्ष्य-पानीयगळन्नु ऒदगिसिकॊट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1434,6 +1674,11 @@ As he beheld those many receptacles of water and seeing that foremost of rivers 
 Bathing in those tirthas duly and giving away wealth and diverse articles of enjoyment unto the Brahmanas, that delighter of Yadu's race also gave away diverse kinds of food and diverse desirable articles unto them. Worshipped by those regenerate ones, Vala, O king, then set out from that foremost of all tirthas on the Sarasvati (Sapta-Saraswat). Numerous feathery creatures have their home there. And it abounded with Vadari, Inguda, Ksamarya, Plaksha, Aswattha, Vibhitaka, Kakkola, Palasa, Karira, Pilu, and diverse other kinds of trees that grow on the banks of the Sarasvati. And it was adorned with forest of Karushakas, Vilwas, and Amratakas, and Atimuktas and Kashandas and Parijatas. Agreeable to the sight and most charming, it abounded with forests of plantains. And it was resorted to by diverse tribes of ascetics, some living on air, some on water, some on fruit, some on leaves, some on raw grain which they husked with the aid only of stones, and some that were called Vaneyas. And it resounded with the chanting of the Vedas, and teemed with diverse kinds of animals. And it was the favourite abode of men without malice and devoted to righteousness. Valadeva, having the plough for his weapon, arrived at that tirtha called Sapta-Saraswat, where the great ascetic Mankanaka had performed his penances and became crowned with success."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! द्विजातियवरिंद गौरविसल्पट्ट हलायुध बलरामनु मुंदॆ प्रयाण बॆळॆसि नाना द्विजगण सहस्ररिंद कूडिद्द सरस्वतिय तीर्थगळल्लिये अति श्रेष्ठवाद सप्तसारस्वती तीर्थक्कॆ बंदनु. आ क्षेत्रवु बदर, इंगुद, काश्मर्य, प्लक्ष, अश्वत्थ, विभीतक, पनस, पलाश, करीर, पीलु, मॊदलाद सरस्वती तीरदल्लि बॆळॆयुव इन्नू अनेक वृक्षगळिंद, परूषकवनगळु, बिल्व, आम्र, अतिमुक्त, पारिजात मॊदलाद वृक्षवनगळिंद शोभितवागिद्दु. अल्लि साकष्टु बाळॆय वनगळिद्दु सुंदरवागि मनोरमवागिद्दवु. अल्लि केवल वायु-नीरु-फल-पर्णगळन्नु तिन्नुव दंतलूखलिकरू, आश्मकुट्टरू मत्तु अनेक वानप्रस्थरू सेरिकॊंडिद्दरु. स्वाध्यायिगळ मंत्रघोषगळिंद मॊळगुत्तित्तु. जिंकॆगळ नूरारु गुंपुगळु सुत्तलू संचरिसुत्तिद्दवु. अहिंसाव्रतनिष्ठ धर्मनिष्ठ अनेक जनरिद्द अल्लिये महामुनि सिद्ध मंकणनु तपस्सु माडुत्तिद्दनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरस्वतीतीर्थवरं नानाद्विजगणायुतम् ।  
@@ -1454,6 +1699,11 @@ Bathing in those tirthas duly and giving away wealth and diverse articles of enj
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर हलायुध बलदेवजी सप्तसारस्वत नामक तीर्थमें आये जो सरस्वतीके तीर्थोंमें सबसे श्रेष्ठ हैं। वहाँ अनेकानेक ब्राह्मणोंके समुदाय निवास करते थे। वेर, इंगुद, काश्मर्य (गम्भारी), पाकर, पीपल, बहेड़े, कंकोल, पलाश, करीर, पीलु, करूष, बिल्व, अमड़ा, अतिमुक्त, पारिजात तथा सरस्वतीके तटपर उगे हुए अन्य नाना प्रकारके वृक्षोंसे सुशोभित वह तीर्थ देखनेमें कमनीय और मनको मोह लेनेवाला है। वहाँ केलेके बहुत-से बगीचे हैं। उस तीर्थमें वायु, जल, फल और पत्ते चबाकर रहनेवाले, दाँतोंसे ही ओखलीका काम लेनेवाले और पत्थरसे फोड़े हुए फल खानेवाले बहुतेरे वानप्रस्थ मुनि भरे हुए थे। वहाँ वेदोंके स्वाध्यायकी गम्भीर ध्वनि गूँज रही थी। मृगोंके सैकड़ों यूथ सब ओर फैले हुए थे। हिंसारहित धर्मपरायण मनुष्य उस तीर्थका अधिक सेवन करते थे। वहीं सिद्ध महामुनि मंकणकने बड़ी भारी तपस्या की थी॥६१—६७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शल्यपर्वदल्लि सारस्वतपर्वदल्लि बलदेवतीर्थयात्रायां सारस्वतोपाख्यान ऎन्नुव मूवत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

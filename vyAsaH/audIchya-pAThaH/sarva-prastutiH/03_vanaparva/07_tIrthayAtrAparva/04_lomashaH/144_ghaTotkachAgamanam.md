@@ -14,6 +14,11 @@ title_full = "144 द्रौपदीकी मूर्छा, पाण्�
 
 द्रौपदीकी मूर्छा, पाण्डवोंके उपचारसे उसका सचेत होना तथा भीमसेनके स्मरण करनेपर घटोत्कचका आगमन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+चंडमारुतक्कॆ सिलुकिद द्रौपदियु मूर्छितळादुदु (1-5). युधिष्ठिरन विलाप (6-15). द्रौपदियु ऎच्चरगॊळ्ळलु, भीमनु घटोत्कचनन्नु स्मरिसि करॆसिकॊंडिदुदु (16-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "144 द्रौपदीकी मूर्छा, पाण्�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "When the high-souled sons of Pandu had proceeded only two miles, Draupadi unaccustomed to travel on foot, sank down. Weary and afflicted as she was, the poor daughter of Panchala became faint, on account of the hailstorm and also of her extreme delicacy. And trembling with faintness, the black-eyed one supported herself on her thighs with her plump arms, becoming (her graceful form). And thus resting for support on her thighs resembling the trunk of an elephant, and which were in contract with each other, she suddenly dropped upon the ground, trembling like a plantain tree.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महात्म पांडवरु अनंतर प्रयाणमाडुत्तिद्दरष्टे काल्नडुगॆगॆ अनुचितळाद द्रौपदियु कुसिदु बिद्दळु.
+
+भिरुगाळि मत्तु मळॆगॆ सिलुकि आयासगॊंडवळू दुःखितळू आद आ सुकुमारि यशस्विनी पांचालियु मूर्छॆतप्पि बिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -63,6 +75,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मूर्छॆतप्पि बिद्द आ कप्पु कण्णिनवळु तन्न ऎरडू तोळुगळिंद तॊडॆगळन्नु बळसि हिडिदु बिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा कम्पमाना मोहेन बाहुभ्यामसितेक्षणा।  
@@ -88,6 +105,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And finding that the beautiful one was falling down like a twisted creeper, Nakula ran forward and supported, her.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आनॆय सॊंडिलिनंतिद्द आ तॊडॆगळन्नु हिडिदु नडुगुत्ता बाळॆय मरदंतॆ दॊप्पनॆ नॆलद मेलॆ बिद्दळु.
+
+बळ्ळियंतॆ बग्गि बीळुत्तिरुव आ वरारोहॆयन्नु नोडिद वीर्यवान् नकुलनु बेगने होगि अवळन्नु हिडिदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -122,6 +146,11 @@ And finding that the beautiful one was falling down like a twisted creeper, Naku
 And he said, 'O king, this black-eyed daughter of Panchala, being weary, hath fallen down upon the ground. Do thou, therefore, tend her, O son of Bharata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नकुलनु हेळिदनु: “राजन्! पांचालराजन मगळु कप्पु कण्णिनवळु आयासगॊंडु नॆलद मेलॆ बिद्दिद्दाळॆ. भारत! अवळन्नु स्वल्प नोडिको!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजन् पञ्चालराजस्य सुतेयमसितेक्षणा ।  
@@ -141,6 +170,11 @@ _तत्पश्चात् नकुलने कहा—_ भरतकु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुःखक्कॆ अर्हळागिरद ई मृदुवागि नडॆयुववळु परम दुःखवन्नु हॊंदिद्दाळॆ. महाराज! आयासगॊंडु पीडितळाद इवळिगॆ आश्वासनॆ नीडु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,6 +206,11 @@ _तत्पश्चात् नकुलने कहा—_ भरतकु
 Undeserving as she is of misery, this lady of slow pace hath been subject to great hardships, and she is also worn out with the fatigues of the journey. O mighty king, do thou therefore, comfort her.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवन मातुगळिंद राजनु तुंबा दुःखभरितनादनु. भीमनू सहदेवनू तक्षणवे अवळ बळि ओडि बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा तु वचनात् तस्य भृशं दुःखसमन्वितः।  
@@ -195,6 +234,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Having heard these words of Nakula, the king as also Bhima and Sahadeva, became sorely afflicted, and hastily ran towards her. And finding her weak, and her countenance pale, the pious son of Kunti began to lament in grief, taking her on his lap.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बडकलागिद्द आयासगॊंडु मुखद बण्णवन्ने कळॆदुकॊंडिद्द अवळन्नु नोडिद कौंतेयनु अवळन्नु तन्न तॊडॆय मेलॆ ऎत्तिट्टुकॊंडु दुःखदिंद विलपिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -227,6 +271,11 @@ Vaisampayana said, "Having heard these words of Nakula, the king as also Bhima a
 Yudhishthira said. 'Accustomed to ease, and deserving to sleep in wellprotected rooms, on beds spread over with fine sheets, how doth this beautiful one sleep prostrate on the ground! Alas! On my account (alone), the delicate feet and the lotus-like face of this one deserving of all excellent things, have contracted a dark-blue hue. O what have I done!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“चॆन्नागि हासिद हासिगॆय मेलॆ पहरिगळिरुव मनॆयल्लि मलगुव सुखक्कॆ अर्हळाद ई वरवर्णिनियु ईग हेगॆ भूमिय मेलॆ बिद्दु मलगिद्दाळॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं वेश्मसु गुप्तेषु स्वास्तीर्णशयनोचिता।  
@@ -246,6 +295,11 @@ _युधिष्ठिर बोले—_ अहो! जो सुरक्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वरगळिगॆ अर्हळाद इवळ कोमलवाद कालुगळु मत्तु कमलदंतिद्द मुख नानु माडिद कर्मगळिंदागि इंदु हेगॆ कप्पागिवॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -270,6 +324,11 @@ _युधिष्ठिर बोले—_ अहो! जो सुरक्�
 <details><summary>Ganguli</summary>
 
 Fool that I am, having been addicted to dice, I have been wandering in the forest full of wild beasts, taking Krishna in my company.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न द्यूतवन्नाडुव चटदिंद बुद्धियन्नु उपयोगिसदे माडिद कर्मद मूलक कृष्णॆगॆ ई मृगगणगळिंद कूडिद वनदल्लि तिरुगुव परिस्थितियन्नु नानेकॆ तंदुकॊट्टॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -297,6 +356,13 @@ Fool that I am, having been addicted to dice, I have been wandering in the fores
 <details><summary>Ganguli</summary>
 
 This large-eyed one had been bestowed by her father, the king of the Drupadas, in the hope that the blessed girl would be happy, by obtaining the sons of Pandu for her lords.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवरन्नु गंडंदिरन्नागि पडॆद द्रौपदियु इन्नु सुखवन्ने हॊंदुत्ताळॆ ऎंदु हेळि द्रुपदराजनु ई कप्पुकण्णिनवळन्नु कॊट्टिद्दनु.
+
+हागॆ एनन्नू इवळु पडॆयलिल्ल. नन्न पाप कर्मगळिंदागि आयास मत्तु शोकदिंद सॊरगि इवळु बिद्दु नॆलदमेलॆ मलगिकॊंडिद्दाळॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -333,6 +399,11 @@ It is on account of my wretched self, that without obtaining anything hoped for,
 Vaisampayana said, "While king Yudhishthira the just was lamenting thus, Dhaumya with all the other principal Brahmanas came to the spot. And they began to console him and to honour him with blessings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीतियागि धर्मराज युधिष्ठिरनु विलपिसुत्तिरलु धौम्यने मॊदलाद ऎल्ल ब्राह्मणोत्तमरू अल्लिगॆ बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा लालप्यमाने तु धर्मराजे युधिष्ठिरे।  
@@ -358,6 +429,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And they recited mantras capable of dispelling Rakshasas and (to that end) also performed rites. And on the mantras being recited by the great ascetics, in order to the restoration of (Panchali's) health, Panchali frequently touched by the Pandavas with their soothing palms and fanned by cool breezes surcharged with particles of water, felt ease, and gradually regained her senses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ आश्वासनॆयित्तु आशीर्वचनगळिंद गौरविसि राक्षोघ्न मत्तु हागॆये इतर मंत्रगळन्नु जपिसिदरु मत्तु क्रियॆगळन्नु नडॆसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते समाश्वासयामासुराशीर्भिश्चाप्यपूजयन् ।  
@@ -381,6 +457,11 @@ And they recited mantras capable of dispelling Rakshasas and (to that end) also 
 <details><summary>Ganguli</summary>
 
 And finding that exhausted poor lady restored to her senses, the sons of Pritha, placing her on deer-skin, caused her to take rest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शांतिगोस्करवागि आ परमऋषिगळु ई रीति मंत्रगळन्नु पठिसुत्तिरलु पांडवरु तम्म शीतल कैगळिंद अवळन्नु मत्तॆ मत्तॆ सवरुत्तिरलु, जलमिश्रणवाद तण्णगिन गाळियु बीसुत्तिरलु सुखवन्नु हॊंदिद पांचालियु मॆल्लने चेतरिसिकॊंडळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -430,6 +511,13 @@ And finding that exhausted poor lady restored to her senses, the sons of Pritha,
 And taking her feet of red soles, bearing auspicious marks, the twins began to press them gently with their hands, scarred by the bow-string.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णाजिनवन्नु हासि अदर मेलॆ कृष्णॆ द्रौपदियन्नु मलगिसिदरु मत्तु आ तपस्विनियु संपूर्णवागि ऎच्चरवागुववरॆगॆ विश्रांतियन्नु नीडिदरु.
+
+अवळि नकुल सहदेवरु कॆळ कॆंपागिद्द, मंगळ लक्षणगळिंद कूडिद्द अवळ पादगळन्नु तम्म ऎरडू कैगळिंद मॆल्लनॆ ऒत्तुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिगृह्य च तां दीनां कृष्णामजिनसंस्तरे।  
@@ -457,6 +545,11 @@ And taking her feet of red soles, bearing auspicious marks, the twins began to p
 And Yudhishthira the just, the foremost of the Kurus, also comforted her and addressed Bhima in the following words: 'O Bhima, there yet remain many mountains (before us), rugged, and inaccessible because of snow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मराज युधिष्ठिरनु अवळिगॆ सांत्वनवन्नु नीडिदनु. आग आ कुरुश्रेष्ठनु भीमनिगॆ ई मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्याश्वासयदप्येनां धर्मराजो युधिष्ठिरः ।  
@@ -480,6 +573,11 @@ And Yudhishthira the just, the foremost of the Kurus, also comforted her and add
 <details><summary>Ganguli</summary>
 
 How, long-armed one, will Krishna pass over them?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“महाबाहु बीम! बहळष्टु विषमवाद हिमदिंद कूडि दुर्गमवाद पर्वतगळिवॆ. कृष्णॆयु हेगॆताने अवुगळन्नु एरि प्रयाणिसबल्लळु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -512,6 +610,11 @@ How, long-armed one, will Krishna pass over them?'
 Thereupon Bhima said, 'O king, I myself shall carry thee, together with this princess and these bulls among men, the twins; therefore, O king of kings, resign not thy mind unto despair.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमसेननु हेळिदनु: “राजन्! राजेंद्र! निन्नन्नु, राजपुत्रियन्नु मत्तु पुरुषर्षभराद ई नकुल सहदेवरन्नु स्वयं नाने ऎत्तिकॊंडु होगुत्तेनॆ. निन्न मनस्सु दुःखिसदिरलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वां राजन् राजपुत्रीं च यमौ च पुरुषर्षभ।  
@@ -535,6 +638,11 @@ _भीमसेनने कहा—_ पुरुषरत्न! महा�
 <details><summary>Ganguli</summary>
 
 Or, at thy bidding, O sinless one, Hidimava's son, the mighty Ghatotkacha, who is capable of ranging the skies and who is like unto me in strength, will carry us all.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा अनघ! नीनु हेळुवुदादरॆ नन्न हागॆये बलशालियाद, हारिहोगबल्ल नन्न मग घटोत्कनु नम्मॆल्लरन्नू ऎत्तिकॊंडु होगुत्तानॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -578,6 +686,15 @@ Or, at thy bidding, O sinless one, Hidimava's son, the mighty Ghatotkacha, who i
 Vaisampayana said, "Then with Yudhishthira's permission, Bhima thought of his Rakshasa son. And no sooner was he thought of by his father, than the pious Ghatotkacha made his appearance and, saluting the Pandavas and the Brahmanas, stood with joined hands. And they also caressed him of mighty arms. He then addressed his father, Bhimasena of dreadful prowess, saying, 'Having been thought of by thee I have come here with speed, in order to serve thee. Do thou, O longarmed one, command me. I shall certainly be able to perform whatever thou bidst.' Hearing this, Bhimasena hugged the Rakshasa to his breast."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “धर्मराजन अनुमतियन्नु पडॆदु अवनु तन्न राक्षस मगनन्नु स्मरिसिदनु. तन्न तंदॆयु स्मरिसिद कूडले धर्मात्म घटोत्कचनु कैजोडिसि पांडवरिगॆ नमस्करिसि निंतुकॊंडनु.
+
+आ महाबाहुवु ब्राह्मणरिगू वंदिसिदनु मत्तु अवरिंद स्वागतिसल्पट्टनु. आ सत्यविक्रमनु तन्न तंदॆ भीमसेननिगॆ हेळिदनु:
+
+“नीनु नन्नन्नु स्मरिसिद कूडले निन्न सेवॆगॆंदु इल्लिगॆ बंदिद्देनॆ. महाबाहो! आज्ञापिसु. ऎल्लवन्नू निस्संशयवागि माडुत्तेनॆ.” अदन्नु केळिद भीमसेननु आ राक्षसनन्नु बिगिदप्पिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुज्ञातो धर्मराज्ञा पुत्रं सस्मार राक्षसम्।  
@@ -593,6 +710,11 @@ Vaisampayana said, "Then with Yudhishthira's permission, Bhima thought of his Ra
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ राजन्! तदनन्तर धर्मराजकी आज्ञा पाकर भीमसेनने अपने राक्षसपुत्रका स्मरण किया। पिताके स्मरण करते ही धर्मात्मा घटोत्कच हाथ जोड़े हुए वहाँ उपस्थित हुआ। उस महाबाहु वीरने पाण्डवों तथा ब्राह्मणोंको प्रणाम करके उनके द्वारा सम्मानित हो अपने भयंकर पराक्रमी पिता भीमसेनसे कहा—‘महाबाहो! आपने मेरा स्मरण किया है और मैं शीघ्र ही सेवाकी भावनासे आया हूँ, आज्ञा कीजिये; मैं आपका सब कार्य अवश्य ही पूर्ण करूँगा।’ यह सुनकर भीमसेनने राक्षस घटोत्कचको हृदयसे लगा लिया॥२५—२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि गंधमादनप्रवेशवॆंब नूरानल्वत्त्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

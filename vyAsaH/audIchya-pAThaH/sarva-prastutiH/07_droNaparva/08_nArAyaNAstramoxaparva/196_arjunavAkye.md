@@ -14,6 +14,11 @@ title_full = "196 कौरव-सेनाका सिंहनाद सु�
 
 कौरव-सेनाका सिंहनाद सुनकर युधिष्ठिरका अर्जुनसे कारण पूछना और अर्जुनके द्वारा अश्वत्थामाके क्रोध एवं गुरुहत्याके भीषण परिणामका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कौरव सेनॆयिंद केळि बरुत्तिद्द भयंकर तुमुल शब्धवन्नु केळिद युधिष्ठिरनु द्रोणन वधॆय नंतर ओडि होगुत्तिद्द कौरव सेनॆयन्नु पुनः ऒंदुगूडिसि युद्धक्कॆ बरुत्तिरुव कौरव योधनु यारॆंदु युधिष्ठिरनु अर्जुननन्नु केळिदुदु (1-24). युद्धक्कॆ बरुत्तिरुववनु अश्वत्थामनॆंदू द्रोणन वधॆयु अधर्मवादुदॆंदू अर्जुननु युधिष्ठिरनिगॆ हेळि दुःखिसिदुदु (25-50).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "196 कौरव-सेनाका सिंहनाद सु�
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'When the weapon called Narayana was invoked, violent winds began to blow with showers of rain, and peals of thunder were heard although the sky was cloudless.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “नारायणास्त्रवु प्रादुर्भूतवागलु तुंतुरुहनिगळॊंदिगॆ गाळियु बीसतॊडगितु. मोडगळिल्लदिद्दरू आकाशवु गर्जिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _संजय कहते हैं—_ प्रभो! तदनन्तर 
 The earth trembled, and the seas swelled up in agitation. The rivers began to run in a contrary course.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमियु नडुगितु. महासागरवु अल्लोलकल्लोलगॊंडितु. समुद्रगामि मुख्यनदिगळु हिंदक्कॆ हरियतॊडगिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चचाल पृथिवी चापि चुक्षुभे च महोदधिः।  
@@ -89,6 +104,11 @@ The earth trembled, and the seas swelled up in agitation. The rivers began to ru
 The summits of mountains, O Bharata, began to split.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! पर्वतगळिंद शिखरगळु बिरिबिट्टवु. मृगगळु पांडुपुत्ररन्नु अप्रदक्षिणवागि सुत्ततॊडगिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिखराणि व्यशीर्यन्त गिरीणां तत्र भारत।  
@@ -108,6 +128,11 @@ The summits of mountains, O Bharata, began to split.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल कडॆगळल्लियू कत्तलॆयु आवरिसितु. सूर्यनु मालिन्यहॊंदिदनु. मांसाहारी पक्षिगळु संतोषदिंद हाराडतॊडगिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +157,11 @@ The summits of mountains, O Bharata, began to split.
 <details><summary>Ganguli</summary>
 
 Diverse animals began to pass by the left side of the Pandavas. Darkness set in, the sun became obscure. Diverse kinds of carnivorous creatures began to alight on the field in joy. The gods, the Danavas, and the Gandharvas, O monarch, all became inspired with fear. Beholding that tremendous agitation (in nature), all began to ask one another loudly about its cause.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! देवदानवगंधर्वरु अस्वस्तरादरु. आ तीव्रतॆगळन्नु नोडि इदु हेगायितु? मुंदॆ एनागुत्तदॆ? ऎंदु पांडवरु महाव्याकुलक्कॊळगादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -166,6 +196,11 @@ Indeed, seeing that fierce and terrible weapon invoked by Drona's son, all the k
 [^g7_7_197_1_n1]: Literally, "the animals kept the Pandavas to their right."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौणिय आ घोररूपद भयावह अस्त्रवन्नु नोडि सर्वराजरू विचेतसरागि व्यथितरादरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यथिताः सर्वराजानस्त्रस्ताश्चासन् विशाम्पते ।  
@@ -196,6 +231,11 @@ Indeed, seeing that fierce and terrible weapon invoked by Drona's son, all the k
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, 'Tell me, O Sanjaya, what counsel was adopted by the Pandavas for the protection of Dhrishtadyumna when they saw the Kauravas once more advance to battle, rallied by Drona's son who was scorched by grief and unable to brook the slaughter of his sire?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “पित्रुवधॆयन्नु सहिसिकॊळ्ळलागदे अत्यंत शोकाभितप्तनागिद्द द्रोणपुत्रनिंदागि युद्धदल्लि सेनॆगळु हिंदिरुगिदुदन्नु मत्तु कुरुगळु आक्रमण माडुत्तिरुवुदन्नु नोडि धृष्टद्युम्ननन्नु रक्षिसलु पांडवरिगॆ यारु सलहॆगळन्नित्तरु? अदन्नु ननगॆ हेळु संजय!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -235,6 +275,11 @@ _धृतराष्ट्रने पूछा—_ संजय! अपन�
 "Sanjaya continued, 'Having behold before the Dhartarashtras fly away, Yudhishthira, seeing them once more prepared for furious battle, addressed Arjuna, saying, 'After the preceptor Drona had been slain in battle by Dhrishtadyumna, like the mighty Asura, Vritra, by the wielder of the thunderbolt, (the Kurus), O Dhananjaya, becoming cheerless, gave up all hopes of victory.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “युधिष्ठिरनु स्वल्प हॊत्तिन मॊदले धार्तराष्ट्ररु ओडि होगुत्तिद्दुदन्नु नोडिद्दनु. आदरॆ पुनः तुमुलशब्धवन्नु केळि अर्जुननन्नु प्रश्निसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रागेव विद्रुतान्‌ दृष्ट्‌वा धार्तराष्ट्रान्‌ युधिष्ठिरः।  
@@ -267,6 +312,13 @@ _संजयने कहा—_ राजन्! राजा युधिष�
 Desirous of saving themselves, all of them fled away from battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“वज्रहस्तनिंद महासुर वृत्रनु हेगॆ हतनादनो हागॆ युद्धदल्लि आचार्य द्रोणनु धृष्टद्युम्ननिंद हतनागिद्दानॆ.
+
+धनंजय! विजयद आसॆयन्ने तॊरॆदु तम्मन्नु उळिसिकॊळ्ळलु निर्धरिसि दीनात्म कुरुगळु पलायनमाडिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचार्ये निहते द्रोणे धृष्टद्युम्नेन संयुगे।  
@@ -296,6 +348,11 @@ _युधिष्ठिर बोले—_ धनंजय! पूर्व�
 Some kings fled, riding on cars borne along irregular course without Parshni drivers, and divested of standards and banners and umbrellas, and with their Kuvaras and boxes broken, and all their equipments displaced. Others, struck with panic and deprived of their senses, themselves striking the steeds of their cars with their feet, fled precipitately. Others, riding on cars with broken yokes and wheels and Akshas, fled afflicted with fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्ष्णि सारथिगळु हतरागलु मत्तु मूकिगळु सीळिहोगिरलु कॆलवु पार्थिवरु भ्रांतरागि तक्षणवे रथगळल्लि पताक-ध्वज-चत्रगळिल्लदे रथगळल्लि ओडि होगुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केचिद् भ्रान्तै रथैस्तूर्णं निहतैः पार्ष्णियन्तृभिः।  
@@ -323,6 +380,11 @@ Some kings fled, riding on cars borne along irregular course without Parshni dri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नु कॆलवरु रथद आसनगळु भग्नवागिहोगिदुदरिंद, कुदुरॆगळु व्याकुलगॊंडु विचेतनगॊंडिद्दुदरिंद भीतरागि तावे कालुगळिंद कुदुरॆगळन्नु तिविदुकॊळ्ळुत्ता ओडिहोगुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -363,6 +425,11 @@ Some kings fled, riding on cars borne along irregular course without Parshni dri
 Others on horseback were carried away, their bodies half displaced from their saddles. Others, dislodged from their seats, and pinned by shafts to the necks of elephants, were quickly carried away by those animals. Others wore trodden to death all around by elephants, afflicted and mangled with arrows. Others, deprived of weapons and divested of armour, fell from their vehicles and animal down upon the earth. Others were cut by car-wheels, or crushed by steeds and elephants. Others loudly calling after their sires and sons, fled away in fear, without recognising one another, deprived of all energy by grief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नु कॆलवरु नाराचगळिंद आसनहीनरागि आनॆगळ भुजगळ मेलिंद नेताडुत्ता भयातुररागि ओडिहोगुत्तिद्दरु. बाणगळिंद गायगॊंड मत्तु मावटिगरिल्लद कॆलवु आनॆगळु योधरन्नॆळॆदुकॊंडु दिक्कापालागि ओडिहोगुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हयपृष्ठगताश्चान्ये कृष्यन्तेऽर्धच्युतासनाः ।  
@@ -390,6 +457,11 @@ Others on horseback were carried away, their bodies half displaced from their sa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मत्तॆ कॆलवरु कवच-आयुधगळन्नु कळचिकॊंडु वाहनगळिंद कुसिदु नॆलदमेलॆ बिद्दिद्दवरु रथगालिगळिंद मत्तु आनॆ-कुदुरॆगळिंद तुळियल्पट्टु कत्तरिसल्पट्टिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशस्त्रकवचाश्चान्ये वाहनेभ्यः क्षितिं गताः ॥ १६ ॥  
@@ -415,6 +487,11 @@ Others on horseback were carried away, their bodies half displaced from their sa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मत्तॆ कॆलवरु हा पुत्रक! हा तात! ऎंदु भयदिंद कूगिकॊळ्ळुत्ता पलायनगैयुत्तिद्दरु. संकटदिंद निरुत्साहिगळागिद्द अवरु अन्योन्यरन्नु गुरुतिसुत्तिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -447,6 +524,11 @@ Others on horseback were carried away, their bodies half displaced from their sa
 Some, placing their sons and sires and friends and brothers (on vehicles) and taking off their armour, were seen washing them with water. After the slaughter of Drona, (the Kuru) army, fallen into such a plight, fled away precipitously. By whom then hath it been rallied? Tell me, if thou knowest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मत्तॆ कॆलवरु गाढवागि गायगॊंडिद्द मक्कळन्नो, तंदॆयन्नो, स्नेहितरन्नो, सहोदररन्नो तॊडॆयमेलिरिसिकॊंडु कवचगळन्नु कळचि नीरिनिंद उपचरिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रान् पितॄन् सखीन् भ्रातॄन् समारोप्य दृढक्षतान् ॥ १८ ॥  
@@ -472,6 +554,11 @@ Some, placing their sons and sires and friends and brothers (on vehicles) and ta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु हतनादाग ई रीतिय अवस्थॆयन्नु हॊंदि ओडि होगुत्तिद्द अवर सेनॆयन्नु पुनः यारु करॆदुकॊंडु बंदिद्दारॆ? इदर कुरितु निनगेनादरू तिळिदिद्दरॆ ननगॆ हेळु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -502,6 +589,11 @@ Some, placing their sons and sires and friends and brothers (on vehicles) and ta
 <details><summary>Ganguli</summary>
 
 The sound of neighing steeds and trumpeting elephants, mingled with the clatter of car-wheels, is heard loud.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुदुरॆगळ हेंकारवू, आनॆगळ घींकारवू, रथचक्रगळ ध्वनियू मिश्रितवागि जोरागि केळिबरुत्तिदॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -535,6 +627,11 @@ The sound of neighing steeds and trumpeting elephants, mingled with the clatter 
 These sounds, so fierce, occuring in the Kuru ocean, are repeatedly swelling up and causing my troops to tremble.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुसेनॆय महासागरदल्लि उत्पन्नवाद ई शब्धवु क्षण क्षणवू तीव्रवागुत्तिदॆ. पुनः पुनः केळिबरुत्तिरुव ई शब्धवु नम्मवरन्नु नडुगिसुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते शब्दा भृशं तीव्राः प्रवृत्ताः कुरुसागरे ॥ २१ ॥  
@@ -564,6 +661,11 @@ These sounds, so fierce, occuring in the Kuru ocean, are repeatedly swelling up 
 <details><summary>Ganguli</summary>
 
 This terrific uproar, making the hair stand on end, that is now heard, would, it seems, swallow the three worlds with Indra at their head. I think this terrible uproar is uttered by the wielder of the thunderbolt himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रोमांचकारियागि केळिबरुत्तिरुव ई तुमुल शब्धवु इंद्रनन्नू कूडि ई मूरु लोकगळन्नू नुंगिबिडुत्तदॆयो ऎंदु ननगन्निसुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -597,6 +699,11 @@ This terrific uproar, making the hair stand on end, that is now heard, would, it
 It is evident that upon the fall of Drona, Vasava himself is approaching (against us) for the sake of the Kauravas. Our hairs have stood on their ends, our foremost of car-warriors are all afflicted with anxiety.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई निनादवु द्रोणनु हतनागलु कौरवर सहायार्थवागि बरुत्तिरुव वज्रधर वासवन भैरवध्वनियागिरबहुदु ऎंदु ननगॆ अन्निसुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्ये वज्रधरस्यैष निनादो भैरवस्वनः ॥ २३ ॥  
@@ -628,6 +735,11 @@ It is evident that upon the fall of Drona, Vasava himself is approaching (agains
 O Dhanaujaya, hearing this loud and terrible noise, I ask thee who is that mighty car-warrior, like the lord of the celestials himself, that rallying this terrible and swelling host, is causing it to return?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनंजय! अल्लिय आ सुभीषण जोराद नादवन्नु केळि संविग्नराद नम्म महारथर मत्तु आनॆगळ रोमगळु निमिरिनिंतिवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रहृष्टरोमकूपाश्च संविग्ना रथपुङ्गवाः ॥ २४ ॥  
@@ -653,6 +765,11 @@ O Dhanaujaya, hearing this loud and terrible noise, I ask thee who is that might
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चदुरिहोगिद्द सेनॆगळन्नु ऒंदुगूडिसि युद्धक्कागि देवेश्वरनंतॆ बरुत्तिरुव कौरवर ई महारथन्यारु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -696,6 +813,13 @@ O Dhanaujaya, hearing this loud and terrible noise, I ask thee who is that might
 "Arjuna said, 'He, relying upon whose energy the Kauravas, having addressed themselves to the accomplishment of fierce feats, are blowing their conchs and staying with patience, he about whom thou hast thy doubts. O king, as to who he may be that is roaring so loud, having rallied the Dhartarashtras after the fall of the disarmed preceptor, he, who is endued with modesty, possessed of mighty arms, has the tread of an infuriated elephant, owns a face like that of a tiger, always achieves fierce feats, and dispels the fears of the Kurus, he upon whose birth Drona gave away a thousand kine unto Brahmanas of high worth, he O king, that is roaring so loud, is Aswatthaman. As soon as he was born, that hero neighed like Indra's steed and caused the three worlds to tremble at that sound.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “राजन्! शस्त्रसंन्यासमाडिद गुरुवु हतनाद नंतर धार्तराष्ट्ररन्नु पुनः ऒंदुगूडिसि गर्जिसुत्तिरुववन्यारॆंदु, यार वीर्यवन्नु उपाश्रयिसि तम्मन्नु ई उग्र कर्मक्कॆ धैर्यवन्नु तळॆदु मेलेरिसिकॊंडु कौरवरु शंखगळन्नु ऊदुत्तिरुववरु ऎंदु निनगॆ संशयवागुत्तिदॆयल्लवे?
+
+मदिसिद अनॆय नडुगॆयुळ्ळ, कुरुगळिगॆ अभयंकरनाद, ह्रीमंतनाद आ उग्रकर्मि महाबाहुवु यारॆंदु निनगॆ हेळुत्तेनॆ. केळु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्यम्यात्मानमुग्राय कर्मणे वीर्यमास्थिताः ॥ २६ ॥  
@@ -732,6 +856,11 @@ _अर्जुनने कहा—_ राजन्! जिसके वि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारु हुट्टिदॊडनॆये द्रोणनु ऒंदुसाविर गोवुगळन्नु योग्य ब्राह्मणरिगॆ दानमाडिदनो आ अश्वत्थामने हीगॆ गर्जिसुत्तिद्दानॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -773,6 +902,11 @@ Hearing that sound, an invisible being, O lord, (speaking audibly) bestowed upon
 Thy ill fame, in consequence of the slaughter of Drona, will be eternal in the three worlds with their mobile and immobile creatures, like Rama's in consequence of the slaughter of Bali! About thyself, Drona had thought, 'The son of Pandu is possessed of every virtue; he is, besides, my disciple.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! हुट्टिदॊडनॆये याव वीरनु उच्छैःश्रवदंतॆ हेषारव माडि भूमियन्नू मूरु लोकगळन्नु कंपिसिदनो, यार हेषारववन्नु केळि अंतर्हित भूतगळु अवनिगॆ अश्वत्थाम ऎंब हॆसरन्निट्टरो आ शूरने इंदु गर्जिसुत्तिद्दानॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातमात्रेण वीरेण येनोच्चैःश्रवसा यथा ॥ ३० ॥  
@@ -803,6 +937,11 @@ Thy ill fame, in consequence of the slaughter of Drona, will be eternal in the t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यारन्नु अनाथनंतॆ अत्यंतक्रूर कर्मदिंद पार्षतनु आक्रमणिसि संहरिसिदनो अवन नाथने ईग रणांगणदल्लि उपस्थितनागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो ह्यनाथ इवाक्रम्य पार्षतेन हतस्तथा ॥ ३२ ॥  
@@ -829,6 +968,11 @@ Thy ill fame, in consequence of the slaughter of Drona, will be eternal in the t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न पौरुषवु ऎष्टिरुवुदॆंदु तिळिदिरुव द्रौणियु नन्न गुरुविन मुडियन्नु हिडिदु कॊंदिरुववनन्नु खंडितवागियू क्षमिसुवुदिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरुं मे यत्र पाञ्चाल्यः केशपक्षे परामृशत् ॥ ३३ ॥  
@@ -854,6 +998,11 @@ Thy ill fame, in consequence of the slaughter of Drona, will be eternal in the t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मज्ञनू मत्तु सत्पुरुषनू आगिद्दरू राज्यद कारणदिंद नीनु गुरुविगॆ सुळ्ळन्नु हेळि मोसगॊळिसि महा अधर्मवन्नु माडिरुवॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -912,6 +1061,11 @@ He will never speak an untruth to me.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“ई पांडवनु सर्वधर्मोपपन्ननु. नन्न शिष्यनू कूड. इवनु सुळ्ळु हेळुवुदिल्ल” ऎंब दृढविश्वासवन्नु अवनु निन्नल्लिट्टिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वधर्मोपपन्नोऽयं स मे शिष्यश्च पाण्डवः ॥ ३६ ॥  
@@ -941,6 +1095,11 @@ He will never speak an untruth to me.'
 <details><summary>Ganguli</summary>
 
 Thinking so, he gave credence to what thou hadst said.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ नीनु सत्यवॆंब अंगियन्नु तॊट्टु अश्वत्थामन हॆसरिनवनु हतनादनॆंब सुळ्ळन्नु आचार्यनिगॆ हेळि अनंतर कुंजर ऎंदु हेळिदॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -974,6 +1133,11 @@ Thinking so, he gave credence to what thou hadst said.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! विभो! आग अवनु शस्त्रवन्नु बिसुटु ममकारवन्नु तॊरॆदु बुद्दिगॆट्टवनागि अत्यंत विह्वलनादुदन्नु नीनू नोडिदॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शस्त्रं समुत्सृज्य निर्ममो गतचेतनः ॥ ३८ ॥  
@@ -1003,6 +1167,11 @@ Thinking so, he gave credence to what thou hadst said.
 <details><summary>Ganguli</summary>
 
 Although in speaking of Aswatthaman's death thou hadst added the world elephant, yet thy answer to the preceptor was, after all, an untruth in the garb of truth. Thus told by thee, the puissant Drona laid aside his weapons and, as thou sawest, became indifferent (to everything), exceedingly agitated, and almost deprived of his senses. It was even a disciple who, abandoning all morality, thus slew his own preceptor, full of affection for his son, while, indeed, that preceptor was filled with grief and unwilling to fight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆ शोकाविष्टनागि युद्धदिंद विमुखनागिद्द आ पुत्रवत्सल गुरुवु शाश्वत धर्मवन्नु बिसुट शिष्यनिंद घातितनादनु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1035,6 +1204,11 @@ Although in speaking of Aswatthaman's death thou hadst added the world elephant,
 <details><summary>Ganguli</summary>
 
 Having caused him, who had laid his weapons to be unrighteously slain, protect the son of Prishata if thou canst, with all thy counsellors.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शस्त्रगळन्नु कॆळगिट्ट गुरुवन्नु अधर्मदिंद कॊल्लिसिद नीनु शक्यनादरॆ अमात्यरॊंदिगॆ ई पार्षतनन्नु रक्षिसु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1074,6 +1248,13 @@ All of us, uniting together, shall not be able to protect Prishata's son today, 
 Although I cried repeatedly at the top of my voice for saving the preceptor's life, yet, disregarding my cries and abandoning mortality, a disciple took the life of that preceptor. All of us have passed the greater part of our lives. The days that remain to us are limited. This exceedingly unrighteous act that we have perpetrated has stained that remnant.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆयन्नु कळॆदुकॊंडु क्रुद्धनागिरुव आचार्यपुत्रनिंद ग्रस्तनागिरुव पार्षतनन्नु इंदु नावॆल्ल सेरिदरू रक्षिसलु शक्यरागिरलिक्किल्ल.
+
+इरुव ऎल्लवुगळॊडनॆ सौहार्दतॆयिंदिरुव अश्वत्थामनु तन्न तंदॆय मुडियन्नु हिडियलायितु ऎंदु केळि नम्मन्नु रणदल्लि इंदु सुडलिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे वयं परित्रातुं न शक्ष्यामोऽद्य पार्षतम्।  
@@ -1094,6 +1275,11 @@ Although I cried repeatedly at the top of my voice for saving the preceptor's li
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आचार्यनन्नु उळिसबेकॆंब आसॆयिंद नानु तुंबा कूगिकॊळ्ळुत्तिद्दरू नन्न गुरुवु स्वधर्मवन्नु तॊरॆद शिष्यनिंद हतनागिबिट्टनु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1120,6 +1306,11 @@ Although I cried repeatedly at the top of my voice for saving the preceptor's li
 In consequence of the affection he bore to us, he was a sire unto us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नम्म आयुष्यदल्लि बहुभागवु कळॆदुहोगिदॆ. स्वल्पवे उळिदुकॊंडिदॆ. ई समयदल्लि नावु महा अधर्मवन्नु माडिद्देवॆ, मत्तु उळिद आयुष्यवन्नु कळंकितगॊळिसिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा गतं वयो भूयः शिष्टमल्पतरं च नः।  
@@ -1143,6 +1334,11 @@ In consequence of the affection he bore to us, he was a sire unto us.
 <details><summary>Ganguli</summary>
 
 According to the dictates of the scriptures also, he was a sire unto us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू तंदॆयंतॆ सौहार्दतॆयिंदिद्द मत्तु धर्मदल्लि तंदॆयंतिद्द गुरुवन्नु नावु अल्पकालद राज्य कारणदिंदागि संहरिसिदॆवु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1176,6 +1372,11 @@ According to the dictates of the scriptures also, he was a sire unto us.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! तत्पररागिद्द भीष्म-द्रोणरिगॆ धृतराष्ट्रनु तन्न पुत्ररॊंदिगॆ सर्व पृथ्वियन्नू ऒप्पिसिबिट्टिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रेण भीष्माय द्रोणाय च विशाम्पते।  
@@ -1199,6 +1400,11 @@ According to the dictates of the scriptures also, he was a sire unto us.
 <details><summary>Ganguli</summary>
 
 Yet he, that preceptor of ours, has been slain by us for the sake of short-lived sovereignty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ वृत्तियन्नु पडॆदु शत्रुगळिंदलू सततवागि सत्कृतनागिद्द आ गुरुवु नन्नन्नु तन्न मगनिगिंतलू अधिकवागि स्वीकरिसिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1226,6 +1432,11 @@ Yet he, that preceptor of ours, has been slain by us for the sake of short-lived
 Dhritarashtra, O king, had given unto Bhishma and Drona the whole earth, and what was still more valuable, all his children.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न मातिनिंद दुःखितनाद अवनु युद्धदल्लि अस्त्रवन्नु त्यजिसि हतनादनु. युद्धमाडुत्तिरुव अवनन्नु शतक्रतुवु कूड संहरिसलारदवनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवेक्षमाणस्त्वां मां च न्यस्तास्त्रश्चाहवे हतः।  
@@ -1245,6 +1456,11 @@ Dhritarashtra, O king, had given unto Bhishma and Drona the whole earth, and wha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नित्योपकारियागिद्द वृद्ध आचार्यनिगॆ द्रोहवॆसगि राज्यक्कागि सण्णबुद्धियवराद नावु अनार्यरंतॆ संहरिसिदॆवु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1299,6 +1515,11 @@ My preceptor had all along been under the impression that in consequence of my l
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न मेलिन प्रेमदिंद गुरुवु “ई वासवियु ननगागि सहोदररु, तंदॆ, मत्तु जीव ऎल्लवन्नू त्यजिसबल्लनु” ऎंदु तिळिदिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रान् भ्रातॄन् पितॄन्‌ दाराञ्जीवितं चैव वासविः।  
@@ -1330,6 +1551,11 @@ My preceptor had all along been under the impression that in consequence of my l
 And yet moved by the desire of sovereignty, I interfered not when he was about to be slain. For this fault, O king, I have, O lord, already sunk into hell, overcome with shame. Having, for the sake of kingdom, caused the slaughter of one who was a Brahmana, who was venerable in years, who was my preceptor, who had laid aside his weapons, and who was then devoted, like a great ascetic, to Yoga, death has become preferable to me to life!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! राज्यद आसॆयिंद संहरिसल्पडुत्तिद्दरू नानु उपेक्षॆयिंदिद्दुबिट्टॆनु. राजन्! अदरिंदागि नानु तलॆतग्गिसि नरकवन्नु अनुभविसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मया राज्यकामेन हन्यमानो ह्युपेक्षितः।  
@@ -1350,6 +1576,11 @@ And yet moved by the desire of sovereignty, I interfered not when he was about t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनाद, वृद्धनाद, आचार्यनाद, शस्त्रवन्नु त्यजिसिद्द मुनियन्नु राज्यार्थवागि संहरिसिद ननगॆ सावे श्रेयस्सॆनिसुत्तदॆ. जीवितवागिरुवुदल्ल!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणं वृद्धमाचार्यं न्यस्तशस्त्रं महामुनिम्।  
@@ -1359,6 +1590,11 @@ And yet moved by the desire of sovereignty, I interfered not when he was about t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 एक तो वे ब्राह्मण, दूसरे वृद्ध और तीसरे अपने आचार्य थे। इसके सिवा उन्होंने हथियार नीचे डाल दिया था और महान् मुनिवृत्तिका आश्रय लेकर बैठे हुए थे। इस अवस्थामें राज्यके लिये उनकी हत्या कराकर मैं जीनेकी अपेक्षा मर जाना ही अच्छा समझता हूँ॥५३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोणपर्वदल्लि नारायणास्त्रमोक्षणपर्वदल्लि अर्जुनवाक्य ऎन्नुव नूराअरवत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

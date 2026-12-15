@@ -14,6 +14,11 @@ title_full = "218 राजा जनकके दरबारमें पं�
 
 राजा जनकके दरबारमें पञ्चशिखका आगमन और उनके द्वारा नास्तिक मतोंके निराकरणपूर्वक शरीरसे भिन्न आत्माकी नित्य सत्ताका प्रतिपादन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नास्तिक मतवन्नु खंडिसि देहक्कू भिन्नवाद अत्मवन्नु प्रतिपादिसुव जनक-पंचशिखर संवाद (1-48).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "218 राजा जनकके दरबारमें पं�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'By following what conduct, O thou that art conversant with all courses of conduct, did Janaka, the ruler of Mithila versed in the religion of Emancipation, succeed in attaining to Emancipation, after casting off all worldly enjoyments?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “मिथिलाधिप वृत्तज्ञ धर्मज्ञ जनकनु याव आचरणॆयिंद मानुष भोगगळन्नु तॊरॆदु मोक्षवन्नु हॊंदिदनु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _युधिष्ठिरने पूछा—_ सदाचारके ज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “याव आचरणॆयिंद वृत्तज्ञ जनकनु महा सुखवन्नु पडॆदनु ऎन्नुवुदक्कॆ पुरातन इतिहासवाद इदन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -84,6 +99,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 "Bhishma said, 'In this connection is cited the following old narrative of the particular conduct by which that ruler, thoroughly conversant with all courses of conduct, succeeded in achieving the highest felicity. There was a ruler in Mithila of the name of Janadeva of Janaka's race. He was ever engaged in reflecting upon the courses of conduct that might lead to the attainment of Brahma. A century of preceptors always used to live in his palace, lecturing him upon the diverse courses of duty followed by people who had betaken themselves to diverse modes of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मिथिलॆय जनाधिप जनक जनदेवनादरो और्ध्वदेहिक धर्मगळ कुरिते आसक्तनागि अदर चिंतनॆयल्लिये तॊडगिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जनको जनदेवस्तु मिथिलायां जनाधिपः।  
@@ -103,6 +123,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बेरॆ बेरॆ आश्रमगळल्लिद्द भिन्न-भिन्न धर्मगळन्नु उपदेशिसुत्तिद्द नूरु आचार्यरु सततवू अवन गृहदल्लि वासिसुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -127,6 +152,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 <details><summary>Ganguli</summary>
 
 Given to the study of the Vedas, he was not very well satisfied with the speculations of his instructors on the character of the Soul, and in their doctrines of extinction upon the dissolution of the body or of rebirth after death.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शरीरत्यागद नंतर जीवद अस्तित्ववु इरुत्तदॆयो इल्लवो अथवा देहत्यागद नंतर अदर पुनर्जन्मवागुत्तदॆयो इल्लवो ई विषयदल्लि आ आचार्यर सुनिश्चित सिद्धांतगळिंद मत्तु आत्मतत्त्वद विषयवन्नु अवरु हेगॆ मंडिसुत्तिद्दरो अदरिंद शास्त्रानुयायी राजा जनदेवनु विशेष संतुष्टनागिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -154,6 +184,13 @@ Given to the study of the Vedas, he was not very well satisfied with the specula
 Once upon a time a great ascetic of the name of Panchasikha, the son of Kapila, having roamed over the whole world, arrived at Mithila. Endued with correct conclusions in respect of all speculations about the diverse duties connected with renunciation, he was above all pairs of opposites (such as heat and cold, happiness and misery), and of doubts he had none. He was regarded as the foremost of Rishis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कपिलॆय मग पंचशिख[^bmr_12_211_211_1] ऎंब हॆसरिन महामुनियु संपूर्ण पृथ्वियन्नु सुत्ताडुत्ता मिथिलानगरिगू होदनु.
+
+[^bmr_12_211_211_1]: पंचशिख ऋषियु सांख्यसिद्धांतद प्रतिपादक कपिल महर्षिय शिष्य आसुरी ऎंब ऋषिय शिष्यनु. 60,000 श्लोकगळिरुव षष्टि तंत्र ऎंब कृतियु पंचशिख मुनियद्दॆंब प्रतीतियिदॆ. इदरल्लि प्रकृति मत्तु पुरुषर विषद वर्णनॆयिदॆ. कृष्णनिगॆ उपदेशवन्नित्त उलूक अथवा कानड, वैशेषिक सूत्र ऎंब कृतिय कर्तृवु पंचशिखन शिष्यनागिद्दनु. कपिलॆयॆंब ब्राह्मणियु तन्न हालिनिंद पंचशिखनन्नु पोषिसिद्दळु. वेदोक्त तर्पणविधियल्लि मनुष्य तर्पणद मंत्रवु पंचशिखनन्नु गौरविसुत्तदॆ: ॐ सनकश्च सनंदश्च तृतीयश्च सनातनः।   कपिलश्चासुरीश्चैव वोढुः पंचशिखस्तथा।   सर्वे ते तृप्तिमायांतु मद्दत्तेनांबुना सदा।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र पञ्चशिखो नाम कापिलेयो महामुनिः।  
@@ -173,6 +210,11 @@ Once upon a time a great ascetic of the name of Panchasikha, the son of Kapila, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु सर्वसंन्यास धर्मगळन्नू तिळिदिद्दनु. तत्त्वज्ञान निर्णयदल्लि ऒंदु सुनिश्चित सिद्धांतवन्नु हॊंदिद्दनु. निर्द्वंद्वनागिद्दनु मत्तु ऎल्ल संशयगळन्नू कळॆदुकॊंडिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -197,6 +239,11 @@ Once upon a time a great ascetic of the name of Panchasikha, the son of Kapila, 
 <details><summary>Ganguli</summary>
 
 Dwelling wherever he pleased, he desired to place before the reach of all men eternal felicity that is so difficult of attainment.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळल्लिये अद्वितीयनॆंदॆनिसिकॊंडिद्दनु. कामनॆगळिंद सर्वथा शून्यनागिद्दनु. अवनु मनुष्यर हृदयदल्लि तन्न उपदेशद मूलक अत्यंत दुर्लभवाद सनातन सुखवन्नु प्रतिष्ठापिसलु इच्छिसिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -224,6 +271,11 @@ Dwelling wherever he pleased, he desired to place before the reach of all men et
 It seemed that he went about, amazing the world, having assumed the form of none else than that great Rishi, that lord of creatures, whom the followers of the Sankhya doctrine knew by the name of Kapila.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सांख्यद विद्वांसरु अवनन्नु साक्षात् प्रजापति परम ऋषि कपिलन स्वरूपवॆंदे हेळुत्तारॆ. अवनन्नु नोडिदरॆ स्वयं कपिल महर्षिये पंचशिखन रूपदल्लि बंदु जनरन्नु विस्मितगॊळिसुत्तिद्दानो ऎन्नुवंतॆ तोरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमाहुः कपिलं सांख्याः परमर्षिं प्रजापतिम्।  
@@ -247,6 +299,11 @@ It seemed that he went about, amazing the world, having assumed the form of none
 <details><summary>Ganguli</summary>
 
 He was the foremost of all the disciples of Asuri and was called the undying. He had performed a mental Sacrifice that had lasted for thousand years. He was firm in mind, and had completed all the rites and sacrifices that are enjoined in the scriptures and that lead to the attainment of Brahma. He was fully conversant with the five sheaths that cover the soul. He was devoted to the five acts connected with the adoration of Brahma, and had the five qualities (of tranquillity, self-restraint, etc.). Known (as already said) by the name of Panchasikha, he had approached one day a large concourse of Rishis following the Sankhya doctrines and enquired of them about the highest object of human acquisition, viz., the Unmanifest or that upon which the five Purushas or sheaths (already named) rest. For the sake of obtaining a knowledge of the Soul, Asuri had enquired of his preceptor. In consequence of the latter's instructions and of his own penances, Asuri understood the distinction between the body and the Soul and had acquired celestial vision. In that concourse of ascetics, Asuri made his exposition of the Immutable One, and Indestructible Brahma which is seen in diverse forms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आसुरिय प्रथम शिष्यनाद अवनन्नु चिरंजीवियॆंदु हेळुत्तारॆ. अवनु ऒंदु साविर वर्षगळु मानस यज्ञद अनुष्ठानवन्नु माडिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -276,6 +333,13 @@ He was the foremost of all the disciples of Asuri and was called the undying. He
 Panchasikha became a disciple of Asuri. He lived on human milk.
 
 There was a certain Brahmani of the name of Kapila.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ आसुरि मुनियु तन्न आश्रमदल्लि कुळितिद्दाग कपिलमतावलंबी मुनिगळ महा समुदायवु अल्लिगॆ आगमिसितु मत्तु प्रत्येक पुरुषन ऒळगिरुव अव्यक्त मत्तु परमार्थ तत्त्वद विषयद कुरितु हेळबेकॆंदु अवनल्लि केळिकॊंडितु. [^bmr_12_211_211_2]
+
+[^bmr_12_211_211_2]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: पंचस्रोतसि निष्णातः पंचरात्रविशारदः।   पंचज्ञः पंचकृत्पंचगुणः पंचशिखः स्मृतः।।   अर्थात् अवनु ऐदु इंद्रियगळ प्रवाहगळन्नु तिळिदिद्दनु. पंचरात्र आगमद विशेषज्ञनागिद्दनु. ऐदु कोशगळन्नु मत्तु अवुगळन्नु उपासनॆय ऐदु विधिगळन्नु तिळिदिद्दनु. शम, दम, उपरति, तितिक्षा, मत्तु समाधान ई ऐदु गुणगळन्नु हॊंदिद्दनु. आदुदरिंद अवनु पंचशिखनॆंदॆनिसिकॊंडिद्दनु. (गीता प्रॆस्/भारत दर्शन)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -313,6 +377,11 @@ There was a certain Brahmani of the name of Kapila.
 She was the wife of Asuri.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आसुरी मुनियु तपोबलदिंद दिव्यदृष्टियन्नु पडॆदुकॊंडिद्दनु. ज्ञानयज्ञद मूलक सिद्धियन्नु पडॆदुकॊंडु अवनु क्षेत्र मत्तु क्षेत्रज्ञर भेदस्वरूपगळन्नु अर्थमाडिकॊंडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इष्टसत्रेण संसिद्धो भूयश्च तपसाऽऽसुरिः।  
@@ -338,6 +407,11 @@ She was the wife of Asuri.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नाना रूपगळल्लि काणुव आ एकमात्र अक्षर अव्यय ब्रह्मन ज्ञानवन्नु आसुरियु आ मुनिमंडलदल्लि प्रतिपादिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +442,11 @@ Panchasikha was accepted by her as a son and he used to suck her breasts. In con
 He also discoursed upon that Delusion for whose sake is the practice of religion, and acts, and their fruits, and which is highly untrustworthy, destructible, unsteady, and uncertain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्य स्त्रीय हालिनिंद पालितगॊंडिद्द पंचशिखनु अवन शिष्यनागिद्दनु. कपिला ऎंब हॆसरिनवळु ओर्व ब्राह्मणी कुटुंबिनियागिद्दळु. आ स्त्रीय पुत्रत्ववन्नु पडॆदुकॊंडु अवनु अवळ स्तनगळन्नु कुडिदिद्दनु. आदुदरिंद कापिलेयत्ववन्नु पडॆदुकॊंडनु. अवनु ब्रह्मनल्लि निष्ठाबुद्धियन्निट्टिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पञ्चशिखः शिष्यो मानुष्या पयसा भृतः।  
@@ -389,6 +468,11 @@ He also discoursed upon that Delusion for whose sake is the practice of religion
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कापिलेयन हुट्टिन कुरिताद ई विषयवन्नु भगवाननु ननगॆ हेळिद्दनु. अवन कापिलेयत्व मत्तु सर्वविदुत्वद अनुत्तम वृत्तांतविदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -421,6 +505,13 @@ He also discoursed upon that Delusion for whose sake is the practice of religion
 Sceptics say that when death (of the body) is seen and is a matter of direct evidence witnessed by all, they who maintain, in consequence of their faith in the scriptures, that something distinct from the body, called the Soul, exists are necessarily vanquished in argument. They also urge that one's death means the extinction of one's Soul, and that sorrow, decrepitude, and disease imply (partial) death of the Soul. He that maintains, owing to error, that the Soul is distinct from the body and exists after the loss of body, cherishes an opinion that is unreasonable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कपिल महर्षिय अनुत्तम ज्ञानवन्नु पडॆदिद्द धर्मज्ञ पंचशिखनु राजा जनकन नूरु आचार्यरु समानभावदिंदिरुवरॆंदु तिळिदु अल्लिगॆ होगि तन्न युक्तियुक्त मातुगळिंद अवरन्नु मोहितगॊळिसिदनु. [^bmr_12_211_211_3]
+
+[^bmr_12_211_211_3]: जनकं (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सामान्यं जनकं ज्ञात्वा धर्मज्ञो ज्ञानमुत्तमम्।  
@@ -440,6 +531,11 @@ Sceptics say that when death (of the body) is seen and is a matter of direct evi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग महाराज जनकनु कापिलेयन ज्ञानवन्नु कंडु अवन मेलॆ आकर्षितनागि तन्न नूरु आचार्यरन्नु बिट्टु अवन हिंदॆये होदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -466,6 +562,11 @@ Sceptics say that when death (of the body) is seen and is a matter of direct evi
 If that be regarded as existent which does not really exist in the world, then it may be mentioned that the king, being regarded so, is really never liable to decrepitude or death. But is he, on that account, to be really believed to be above decrepitude and death? When the question is whether an object exists or does not exist, and when that whose existence is asserted presents all the indications of non-existence, what is that upon which ordinary people rely in settling the affairs of life?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मानुसार तन्न चरणगळल्लि नमस्करिसिद अवनन्नु योग्य अधिकारियॆंदु तिळिदु पंचशिखनु अवनिगॆ सांख्यशास्त्रदल्लि तिळिसिरुव परम मोक्षद कुरितु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मै परमकल्याय प्रणताय च धर्मतः।  
@@ -489,6 +590,18 @@ If that be regarded as existent which does not really exist in the world, then i
 <details><summary>Ganguli</summary>
 
 Direct evidence is the root of both inference and the scriptures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हुट्टुवुदरिंद मोक्षगॊळिसुव जातिनिर्वेद[^bmr_12_211_211_4]वन्नु हेळि कर्मगळिंद मोक्षगॊळिसुव कर्मनिर्वेद[^bmr_12_211_211_5]वन्नु
+हेळिदनु. कर्मनिर्वेदवन्नु हेळि ऎल्लवुगळिंदलू मोक्षवन्नु पडॆयुव सर्वनिर्वेद[^bmr_12_211_211_6]वन्नू हेळिदनु.
+
+[^bmr_12_211_211_4]: गर्भावासदल्लि आगुव ऎष्टो यातनॆगळन्नु तिळिदु विचारिसि शरीरद मेलॆ जुगुप्सॆयन्नु ताळुवुदु जातिनिर्वेद (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_12_211_211_5]: नानायोनिगळन्नु हुट्टुवुदन्नू मत्तु पापकर्मगळिंद प्राप्तवागुव नरकयातनॆयन्नू परिशीलिसि काम्यकर्मगळिंद विरतनागुवुदु कर्मनिर्वेद (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_12_211_211_6]: जगत्तिन ऎल्लवू अशाश्वतवॆंदू दुःखजनकवॆंदू विमर्शिसि ऎल्लदरिंदलू विरक्तनागुवुदु सर्वनिर्वेद (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -526,6 +639,15 @@ Whatever be the topic, cease to reason on inference alone. There is nothing else
 If, indeed, body and Soul had been the same thing, both would have disappeared at the same instant of time. Instead of this, the dead body may be seen for some time after the occurrence of death. Death, therefore, means the flight from the body of something that is different from the body). The supplication of the deities by the very men who deny the separate existence of the Soul is another good argument for the proposition that the Soul is separate from the body or has existence that may be independent of a gross material case. The deities to whom these men pray are incapable of being seen or touched.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“इह परगळल्लि दॊरॆयुव कर्मफलगळ भोगक्कागि याव कर्मगळन्नु माडुत्तेवो अवु नश्वरवु. अवुगळ मेलॆ विश्वासवन्निडुवुदु उचितवल्ल. अदु निष्फलवादुदु. विनाशवागुवंथहुदु. चंचलवादुदु मत्तु अस्थिरवादुदु. [^bmr_12_211_211_7] [^bmr_12_211_211_8]
+
+[^bmr_12_211_211_7]: धर्म (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_12_211_211_8]: मोहं (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदर्थं धर्मसंसर्गः कर्मणां च फलोदयः।  
@@ -545,6 +667,11 @@ If, indeed, body and Soul had been the same thing, both would have disappeared a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु इदन्नु हेळुत्तारॆ: “देहरूपियाद आत्मन विनाशवन्नु प्रत्यक्षवागिये काणबहुदु. लोकवे इदक्कॆ साक्षियागिदॆ. यारादरू शास्त्रप्रमाणवन्नु तोरिसि देह नाशवादरू आत्मवु नाशवागुवुदिल्ल ऎन्नुवुदन्नु हेळिदरॆ अवरु सोलुत्तारॆ. एकॆंदरॆ अंतह मातु लोकानुभवक्कॆ विरुद्धवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -571,6 +698,11 @@ If, indeed, body and Soul had been the same thing, both would have disappeared a
 They are believed to exist in subtile forms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आत्मवॆन्नुवुदु बेरॆयल्ल. अदर स्वरूपवाद शरीरवु नाशवागुवुदे मृत्यु. देहदॊडनॆ आत्मवू विनाशवागुत्तदॆ. हीगॆ दुःख, मुप्पु मत्तु रोगगळु अंशमात्र मृत्युगळु. आत्मवॆंब बेरॆयदिदॆ ऎंदु तिळियुवुदु मूढतन मत्तु असंगतवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनात्मा ह्यात्मनो मृत्युः क्लेशो मृत्युर्जरामयः।  
@@ -594,6 +726,11 @@ They are believed to exist in subtile forms.
 <details><summary>Ganguli</summary>
 
 (Really, if a belief in deities divested of gross material forms does no violence to their reason, why should the existence of an immaterial Soul alone do their reason such violence)?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि ऎल्लियू सिगदिरुव, शरीरदिंद भिन्नवाद आत्म ऎंब वस्तुविरुवुदादरॆ शास्त्रगळन्ने आधरिसि अंतह आत्मवन्नु अजर-अमर ऎंदु हॊगळुवुदादरॆ वंधि-मागधरु हेळुवंतॆ राजनू अजर-अमरनागबेकित्तु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -622,6 +759,11 @@ They are believed to exist in subtile forms.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वस्तुवु इदॆ अथवा इल्ल ऎन्नुवुदन्नु अदर अस्तित्वद लक्षणगळ आधारद मेलॆ निर्धरिसबेकु. आत्मवु इदॆ अथवा इल्ल ऎंदु संशयवुंटादाग अनुमानदिंद अदर अस्तित्ववन्नु साधिसबेकादरू अदक्कॆ याव लक्षणगळू इल्ल. हीगिरुवाग लोकव्यवहारदल्लि इदर निश्चयवन्नादरू यावुदन्नु आधरिसि माडलु साध्यवागुत्तदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्ति नास्तीति चाप्येतत् तस्मिन्नसति लक्षणे।  
@@ -645,6 +787,13 @@ They are believed to exist in subtile forms.
 <details><summary>Ganguli</summary>
 
 Another argument against the sceptic is that his proposition implies a destruction of acts (for if body and Soul die together, the acts also of this life would perish,--a conclusion which no man can possibly come to if he is to explain the inequalities or condition witnessed in the universe).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निश्चयगळु प्रत्यक्ष प्रमाणगळन्नु आधरिसिरबेकु. आगम-शास्त्रगळु बेरॆये निश्चयवन्नु हेळिदरू, प्रत्यक्ष प्रमाणविल्लदे अदे सरियॆंदु हेळलागदु[^bmr_12_211_211_9].
+
+[^bmr_12_211_211_9]: कृतांत (अदृष्ट अथवा अनुमान) मत्तु आगमगळिगॆ हेगो हागॆ ई आस्तिक-नास्तिकवादगळिगू प्रत्यक्षवे मूल प्रमाणवु. प्रत्यक्षक्कॆ हॊरताद बेरॆ अनुमानवागली आगमवागली इल्ल. (भारत दर्शन)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -673,6 +822,13 @@ Another argument against the sceptic is that his proposition implies a destructi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भावनॆगळु अनुमानवन्नु आधरिसिरबारदु. आदुदरिंद शरीरक्किंतलू भिन्नवाद जीवविदॆ ऎन्नुवुदु नास्तिकर मतवॆंदु तिळियबेकागुत्तदॆ[^bmr_12_211_211_10].
+
+[^bmr_12_211_211_10]: देहातिरिक्तनाद आत्मनु प्रत्यक्षप्रमाणदल्लि दॊरॆयुवुदिल्ल. यावुदादरू अनुमानदिंद आत्मन अस्तित्ववन्नु भाविसुवुदादरॆ अदु व्यर्थ. आदुदरिंद देहक्किंत अन्यनाद जीवात्मवॊंदु इल्ल ऎन्नुवुदे नास्तिकर मतवागिदॆ. (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र यत्रानुमानेऽस्मिन् कृतं भावयतोऽपि च।  
@@ -698,6 +854,13 @@ Another argument against the sceptic is that his proposition implies a destructi
 These that have been mentioned, and that have material forms, cannot possibly be the causes (of the immaterial Soul and its immaterial accompaniments of perception, memory, and the like). The identity of immaterial existences with objects that are material cannot be comprehended.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वटवृक्षवु ऒंदे ऒंदु बीजदिंद उत्पन्नवागुत्तदॆ. तुप्पवु बॆण्णॆयन्नु कायिसुवुदरिंद दॊरॆयुत्तदॆ. इवु बेरॆ बेरॆ जातिगळिगॆ सेरिद वस्तुगळु. अयस्कांत मत्तु सूर्यकांतगळु नीरन्नु कुडियुत्तवॆ[^bmr_12_211_211_11].
+
+[^bmr_12_211_211_11]: वटवृक्षद बीजदल्लि ऎलॆ, पुष्प, फल, बेरु मत्तु तॊगटॆगळु हेगॆ अडगिरुत्तवॆयो, गोवु तिन्नुव हुल्लिनिंद हेगॆ तुप्प, हालु मॊदलादवुगळु प्रकटवागुत्तवॆयो मत्तु अनेक औषध द्रव्यगळन्नु बेयिसि स्वल्प दिन इट्टरॆ अवुगळल्लि हेगॆ नशॆय पदार्थवु उत्पन्नवागुत्तदॆयो अदे प्रकारवागि वीर्यदिंदले शरीरादिगळॊडनॆ चेतनवू प्रकटवागुत्तदॆ. स्मृति, अयस्कांत, सूर्यकांतमणि, मत्तु नीरन्नु भक्षिसुव बडवानल इवुगळ दृष्टांतगळन्नु कॊट्टु देहातिरिक्तवाद चैत्यन्यविदॆ ऎन्नुवुदु सिद्धवागुवुदिल्ल. (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रेतो वटकणीकायां घृतपाकाधिवासनम् ।  
@@ -720,6 +883,13 @@ These that have been mentioned, and that have material forms, cannot possibly be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्तनंतर देवतॆगळन्नु याचिसलु होगुव यावुदादरू हेगिरुत्तदॆ? मृतन कर्मगळु निंतुहोगुत्तवॆ ऎन्नुवुदु प्रमाणपूर्वक निश्चयवु[^bmr_12_211_211_12].
+
+[^bmr_12_211_211_12]: सत्तवन शरीरदल्लि चैतन्यविल्लदिरुवुदे देहक्किंतलू भिन्नवाद चैतन्यविरुवुदॆंबुदक्कॆ प्रमाणवागिदॆ. चेतनवु शरीरदल्लि इरुववरॆगू यारू अवनु सत्तनॆंदु हेळुवुदिल्ल. चेतनवु होदनंतरवे मनुष्यनु सत्तनॆंदु हेळुत्तारॆ. आदुदरिंद देहवु आत्मक्किंतलू भिन्नवॆन्नुवुदु स्पष्टवागुत्तदॆ. (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -752,6 +922,13 @@ These that have been mentioned, and that have material forms, cannot possibly be
 (Hence objects that are themselves material cannot by any means be causes for the production of things immaterial).--Some are of opinion that there is rebirth and that it is caused by Ignorance, the desire for acts, cupidity, heedlessness, and adherence to other faults.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ यावुदक्कॆ आकारवे इल्लवो अदर विषयदल्लि ई रीतिय वादवु सरियल्ल. सायदे इरुवुदन्नु सायुवंथह सामान्य देहवु नोडलारदु[^bmr_12_211_211_13].
+
+[^bmr_12_211_211_13]: स्वाभाविकवागि मूर्तवाद जडपदार्थदिंद मूर्तवाद जडपदार्थवे हुट्टुत्तदॆ. उदाहरणॆगॆ ऎरडु कट्टिगॆगळन्नु मथिसिदरॆ मूर्तवाद अग्नियु हुट्टिकॊळ्ळुत्तदॆ. आदरॆ मूर्त पदार्थगळिंद अमूर्त अथवा अव्यक्त पदार्थगळु ऎंदू हुट्टुवुदिल्ल. हागॆ हुट्टुवुदागिद्दरॆ मूर्तवाद पृथ्वि, नीरु, तेजस्सु, मत्तु वायुगळिंद अमूर्तवाद आकाशवु हुट्टबेकागित्तु. आदरॆ अदु हागागुवुदिल्ल. अदे रीति मूर्तवाद देहवु अमूर्तवाद आत्मक्कॆ कारणवागुवुदिल्ल. आत्मवु अव्यक्त पदार्थवु मत्तु देहवु व्यक्तपदार्थवु. इवॆरडक्कू समानतॆयिल्ल. देह मत्तु आत्म ऒंदे आगुवुदिल्ल. देहक्किंतलू आत्मवु भिन्नवागिदॆ. (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नन्वेते हेतवः सन्ति ये केचिन्मूर्तिसंस्थिताः।  
@@ -775,6 +952,13 @@ These that have been mentioned, and that have material forms, cannot possibly be
 <details><summary>Ganguli</summary>
 
 They say that Ignorance (Avidya) is the soul. Acts constitute the seed that is placed in that soil.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अविद्यॆ मत्तु माडिद कर्मगळु – इवु पुनःजन्मक्कॆ कारणगळॆंदु कॆलवरु हेळुत्तारॆ. लोभ-मोहगळु मत्तु दोषगळन्नुंटुमाडिकॊळ्ळुवुदु इदक्कॆ कारणवु. [^bmr_12_211_211_14]
+
+[^bmr_12_211_211_14]: अविद्या कर्म तृष्णा च।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -803,6 +987,11 @@ They say that Ignorance (Avidya) is the soul. Acts constitute the seed that is p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अविद्यॆयन्नु क्षेत्रवॆंदू माडुव कर्मगळु बीजवॆंदू हेळुत्तारॆ. बीजवु मॊळकॆगॊळ्ळलु सहायकवाद तेवांशवे तृष्णॆयु. इवुगळिंदले पुनर्जन्मवुंटागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविद्यां क्षेत्रमाहुर्हि कर्म बीजं तथा कृतम्।  
@@ -826,6 +1015,15 @@ They say that Ignorance (Avidya) is the soul. Acts constitute the seed that is p
 <details><summary>Ganguli</summary>
 
 Desire is the water that causes that seed to grow, in this way they explain rebirth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदु चित्तदल्लि अडगिरुत्तदॆ. मरणधर्मविरुव देहवन्नु सुट्टरू अदु सत्त्ववन्नु उळिसिकॊंडु इन्नॊंदु देहदल्लि हुट्टुत्तदॆ ऎन्नुत्तारॆ.[^bmr_12_211_211_16] [^bmr_12_211_211_15]
+
+[^bmr_12_211_211_16]: सायुव धर्मवुळ्ळ ई देहवन्नु हूतरू, सुट्टुहाकिदरू अधवा भेदिसिदरू शुभाशुभ कर्मबीजदिंद मत्तॊंदु देहवु उंटागुत्तदॆ. आ बीजवु ज्ञानदिंद नाशहॊंदिदरॆ मरुहुट्टू नाशवागुत्तदॆ. (भारत दर्शन)
+
+[^bmr_12_211_211_15]: तस्मिन्गूढे (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -853,6 +1051,11 @@ Desire is the water that causes that seed to grow, in this way they explain rebi
 They maintain that that ignorance being ingrained in an imperceptible way, one mortal body being destroyed, another starts I up immediately from it; and that when it is burnt by the aid of knowledge, the destruction of existence itself follows or the person attains to what is called Nirvana. This opinion also is erroneous. [This is the doctrine of Buddhists]. It may be asked that when the being that is thus reborn is a different one in respect of its nature, birth, and purposes connected with virtue and vice why should I then be regarded to have any identity with the being that was? Indeed, the only inference that can be drawn is that the entire chain of existences of a particular being is not really a chain of connected links (but that existences in succession are unconnected with one another).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अन्य देहवु बेरॆये रूपद्दागिरुवाग मॊदलिन मत्तु नंतरद देहगळ नडुवॆ हेगॆ ताने संबंधगळन्नु कल्पिसबहुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा स्वरूपतश्चान्यो जातितः शुभतोऽर्थतः।  
@@ -878,6 +1081,11 @@ They maintain that that ignorance being ingrained in an imperceptible way, one m
 Then, again if the being that is the result of a rebirth be really different from what it was in a previous phase of existence, it may be asked what satisfaction can arise to a person from the exercise of the virtue of charity, or from the acquisition of knowledge or of ascetic power, since the acts performed by one are to concentrate upon another person in another phase of existence (without the performer himself being existent to enjoy them?) Another result of the doctrine under refutation would be that one in this life may be rendered miserable by the acts of another in a previous life, or having become miserable may again be rendered happy. By seeing, however, what actually takes place in the world, a proper conclusion may be drawn with respect to the unseen. The separate Consciousness that is the result of rebirth is (according to what may be inferred from the Buddhistic theory of life) different from the Consciousness that had preceded it in a previous life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु देहवु आचरिसिद कर्मफलगळॆल्लवन्नू इन्नॊंदु देहवु अनुभविसुत्तदॆ ऎंदादरॆ दान, विद्यॆ मत्तु तपोबलगळल्लि यारिगॆ ताने याव आसक्तियुंटागबहुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सति च का प्रीतिर्दानविद्यातपोबलैः।  
@@ -897,6 +1105,11 @@ Then, again if the being that is the result of a rebirth be really different fro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अन्यरु ऒंदु देहदल्लि हिंदॆ माडिद कर्मगळिंद अदे देहदल्लिरुवागले दुःखितरागुत्तारॆ. आदुदरिंद सुख-दुःखगळन्नु नोडिकॊंडे निर्णयक्कॆ बरबेकागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -921,6 +1134,11 @@ Then, again if the being that is the result of a rebirth be really different fro
 <details><summary>Ganguli</summary>
 
 The manner, however, in which the rise or appearance of that separate Consciousness is explained by that theory does not seem to be consistent or reasonable.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मुसलदिंद हॊडॆदु तीरिकॊंड शरीरवु पुनः हुट्टिकॊळ्ळुत्तदॆ ऎंदादरू अवुगळ ज्ञानवु बेरॆ बेरॆयागिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -950,6 +1168,11 @@ The Consciousness (as it existed in the previous life) was the very reverse of e
 If, again, the very loss of the previous Consciousness be regarded as the cause of the production of the second Consciousness, then upon the death of a human body being brought about by a heavy bludgeon, a second body would arise from the body that is thus deprived of animation. Once more, their doctrine of extinction of life (or Nirvana or Sattwasankshaya) is exposed to the objection that that extinction will become a recurring phenomenon like that of the seasons, or the year, or the yuga, or heat, or cold, or objects that are agreeable or disagreeable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋतुगळु, संवत्सरगळु, तिथिगळु, छळिगाल बेसगॆ कालगळु मत्तु प्रिय-अप्रिय समयगळु हेगॆ कळॆयुत्ता होगुत्तदॆयो हागॆ शरीरगळू ऒंदाद मेलॆ इन्नॊंदरंतॆ कळॆयुत्ता होगुत्तवॆ. आदरॆ सत्त्ववु मात्र बीजरूपदल्लि उळिदुकॊंडिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋतुसंवत्सरौ तिष्यः शीतोष्णेऽथ प्रियाप्रिये।  
@@ -969,6 +1192,11 @@ If, again, the very loss of the previous Consciousness be regarded as the cause 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शरीरवादरो मुप्पिनिंद पीडितवागि मृत्युविनिंद नाशवागुत्तदॆ. दुर्बलवागुत्तिरुव मनॆयु कालक्रमेण कुसिदु बीळुवंतॆ पदे पदे दुर्बलवागुव देहवू नाशवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -995,6 +1223,11 @@ If, again, the very loss of the previous Consciousness be regarded as the cause 
 If for the purpose of avoiding these objections, the followers of this doctrine assert the existence of a Soul that is permanent and unto which each new Consciousness attaches, they expose themselves to the new objection that that permanent substance, by being overcome with decrepitude, and with death that brings about destruction, may in time be itself weakened and destroyed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळु, मनस्सु, वायु, रक्त, मांस मत्तु ऎलुबुगळु ऎल्लवू ऒंदाद मेलॆ ऒंदरंतॆ नाशहॊंदि यावुदरिंद उत्पन्नवागिद्दवो आ मूलधातुगळन्नु सेरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणि मनो वायुः शोणितं मांसमस्थि च।  
@@ -1018,6 +1251,17 @@ If for the purpose of avoiding these objections, the followers of this doctrine 
 <details><summary>Ganguli</summary>
 
 If the supports of a mansion are weakened by time, the mansion itself is sure to fall down at last.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोकयात्राविधानगळु, दान-धर्मगळ फलगळन्नु पडॆयुवुदु, वेदशब्दगळन्नु अर्थैसुवुदु मत्तु लौकिक व्यवहारगळु – इवॆल्लवुगळिंद मनस्सिनल्लि अनेक तर्कगळुंटागुत्तवॆ. आदरॆ ई तर्कगळिंद आत्मवॆन्नुवुदु इदॆ अथवा इल्ल ऎन्नुवुदन्नु प्रतिपादिसलु साध्यविल्ल[^bmr_12_211_211_19]. [^bmr_12_211_211_17] [^bmr_12_211_211_18]
+
+[^bmr_12_211_211_19]: शरीरभिन्नवाद आत्मद अस्तित्ववन्नु ऒप्पिकॊळ्ळदे इद्दरॆ लोक व्यवहारद निर्वहणॆये आगुवुदिल्ल. दान मत्तु इतर धर्मगळिंद फलवन्नु पडॆदुकॊळ्ळुव आस्थॆये यारिगू इरुवुदिल्ल. वैदिक शब्दगळू मत्तु लौकिक व्यवहारगळू आत्मक्कॆ सुखवन्नुंटुमाडुव सलुवागिये हेळल्पट्टिवॆ. हीगॆ मनस्सिनल्लि आत्मनिगॆ संबंधिसिदंतॆ अनेक विधवाद तर्क-वितर्कगळु हुट्टुत्तले इरुत्तवॆ. आदरॆ “एतदस्ति” इदु इदॆ मत्तु “इदमस्ति” ई आत्मविदॆ ऎंदु हेळुवुदरिंदागली निर्धार माडुवुदरिंदागली आत्मवन्नु हॊंदलु साध्यवागुवुदिल्ल. (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_12_211_211_17]: लोकयात्राविघातश्च (भारत दर्शन).
+
+[^bmr_12_211_211_18]: तदर्थं (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1078,6 +1322,13 @@ If again the existence of an eternal Soul be asserted that is immutable, that is
 Thus diverse kinds of speculations arise in the mind. Whether this opinion is right or that is right, there is no means of settling.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवुगळ कुरितु विमर्शॆमाडुत्तले जनरु बेरॆ बेरॆ दिक्कुगळल्लि होगुत्तारॆ. कॆलवरु ई विषयदल्लि तम्म बुद्धियन्ने मुळुगिसुत्तारॆ. इन्नुकॆलवरु वृक्षगळंतॆ मुप्पागुत्तारॆ[^bmr_12_211_211_20].
+
+[^bmr_12_211_211_20]: हीगॆ अनेक प्रकारवागि आत्मन सत्तॆयन्नु विमर्शिसुत्ता नाना मतगळ कडॆगॆ धाविसुत्ता यावुदो ऒंदु सिद्धांतक्कॆ अंटिकॊंड बुद्धियु वृक्षदंतॆ जडभाववन्नु हॊंदि जीर्णवागि होगुत्तदॆ (बुद्धिय कसरत्तिनिंद आत्मवन्नु कंडुकॊळ्ळलु साध्यवागुवुदिल्ल). (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां विमृशतामेव तत् तत्समभिधावताम्।  
@@ -1103,6 +1354,11 @@ Thus diverse kinds of speculations arise in the mind. Whether this opinion is ri
 Engaged in reflecting on those opinions, particular persons follow particular lines of speculation. The understandings of these, directed to particular theories, become wholly taken up with them and are at last entirely lost in them. Thus all men are rendered miserable by pursuits, good or bad. The Vedas along, bringing them back to the right path, guide them along it, like grooms conducting their elephants. Many men, with weakened minds, covet objects that are fraught with great happiness.
 
 These, however, have soon to meet with a much larger measure of sorrow, and then, forcibly torn from their coveted meat, they have to own the sway of death.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ऎल्ल मनुष्यरू अर्थ-अनर्थगळिंद दुःखितरागुत्तारॆ. मावटिगनु आनॆगळन्नु अंकुशदिंद नियंत्रिसुवंतॆ आगम शास्त्रगळु मात्र मनुष्यरन्नु सन्मार्गदल्लिरुवंतॆ नियंत्रिसुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1132,6 +1388,11 @@ These, however, have soon to meet with a much larger measure of sorrow, and then
 What use has one, who is destined to destruction and whose life is unstable, with kinsmen and friends and wives and other possessions of this kind?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अत्यंत सुखवन्नु पडॆयलिच्छिसुववरु बहुमंदि इद्दारॆ, आदरॆ अवरु अदन्नु यावुदे शुल्कविल्लदे पडॆयलु बयसुत्तारॆ. इदरिंदागि अवरु महत्तर दुःखवन्नु ऎदुरिसि कॊनॆगॆ सुखोपभोगगळॆल्लवन्नु तॊरॆदु मृत्युवशरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थांस्तथात्यन्तसुखावहांश्च  
@@ -1155,6 +1416,11 @@ What use has one, who is destined to destruction and whose life is unstable, wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नाशवु निश्चितवागिरुव ई जीविगॆ बंधुगळु, मित्ररु मत्तु संग्रहगळिंद याव प्रयोजनविदॆ? तक्षणवे इवॆल्लवन्नू बिट्टु हॊरटुहोगुववनु पुनः हिंदिरुगुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1191,6 +1457,11 @@ What use has one, who is destined to destruction and whose life is unstable, wit
 He who encounters death after having cast off all these, passes easily out of the world and has never to return. Earth, space, water, heat and wind, always support and nourish the body. Reflecting upon this, how can one feel any affection for one's body? Indeed, the body, which is subject to destruction, has no joy in it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमि, आकाश, नीरु, अग्नि मत्तु वायुगळु सदा शरीरवन्नु परिपालिसुत्तिरुत्तवॆ. इदन्नु नोडिदरॆ शरीरद मेलॆ अनुरागवादरू हेगॆ इरुत्तदॆ? नाशवागुव ई शरीरदिंद याव सुखवू इल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूव्योमतोयानलवायवोऽपि  
@@ -1220,6 +1491,11 @@ He who encounters death after having cast off all these, passes easily out of th
 Having heard these words of Panchasikha that were free from deception, unconnected with delusion (because discouraging sacrifices and other Vedic acts), highly salutary, and treating of the Soul, king Janadeva became filled with wonder, and prepared himself to address the Rishi once more.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भ्रमॆयन्नु होगलाडिसुव, वंचनारहितवाद, दोषरहितवाद मत्तु आत्मसाक्षात्कारवन्नु हॊंदिसुव पंचशिखन ई मातुगळन्नु केळि नरपति जनकनु विस्मितनादनु. पुनः अवनु ई प्रश्नॆगळन्नु केळलु प्रारंभिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदमनुपधिवाक्यमच्छलं  
@@ -1231,6 +1507,11 @@ Having heard these words of Panchasikha that were free from deception, unconnect
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पंचशिखका यह उपदेश जो भ्रम और वंचनासे रहित, सर्वथा निर्दोष तथा आत्माका साक्षात्कार करानेवाला था, सुनकर राजा जनकको बड़ा विस्मय हुआ; अतः उन्होंने पुनः प्रश्न करनेका विचार किया॥४९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि पंचशिखवाक्ये पाखंडखंडन ऎन्नुव इन्नूराहन्नॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

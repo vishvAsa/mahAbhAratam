@@ -14,6 +14,11 @@ title_full = "087 विविध तिथियोंमें श्राद
 
 विविध तिथियोंमें श्राद्ध करनेका फल
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीष्मनु युधिष्ठिरनिगॆ प्रति तिथिगळल्लि माडुव श्राद्धगळ फलगळन्नु वर्णिसुवुदु (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "087 विविध तिथियोंमें श्राद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “अनघ! धर्मात्मन्! चातुर्वणगळ धर्मवन्नु नीनु हेळिद्दीयॆ. हागॆये श्राद्दविधिय कुरितू संपूर्णवागि हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -66,6 +76,11 @@ _युधिष्ठिरने कहा—_ धर्मात्मन्!
 "Vaisampayana continued, 'Thus addressed by Yudhishthira, the son of Santanu set himself to declare unto him the following ritual, consistent with the ordinance of the Sraddha.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “युधिष्ठिरनु हीगॆ हेळलु भीष्म शांतनवनु ई श्राद्धविधिय सकलवन्नू हेळलु प्रारंभिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरेणैवमुक्तो भीष्मः शान्तनवस्तदा ।  
@@ -94,6 +109,11 @@ _वैशम्पायनजी कहते हैं—_ (जनमेज�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Listen, O king, with close attention, to me as I discourse to you on the ritual of the Sraddha. That ritual is auspicious, worthy of praise, productive of fame and progeny, and is regarded as a sacrifice, O scorcher of foes, in honour of the Pitris.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळीदनु: “राजन्! परंतप! शुभवाद, धन्यगॊळिसुव, यशस्सन्नू पुत्ररन्नू नीडुव श्राद्धकल्पवॆंब ई पितृयज्ञद कुरितु एकाग्रचित्तनागि केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -127,6 +147,11 @@ _भीष्मजी बोले—_ शत्रुओंको संता
 Gods or Asuras or human beings, Gandharvas or Uragas or Rakshasas, Pisachas or Kinnaras,--every one should always worship the Pitris.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवासुरमनुष्यरिगॆ गंधर्वोरगराक्षसरिगॆ मत्तु पिशाचकिन्नररिगॆ पितृगळु सदा पूज्यरे.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवासुरमनुष्याणां गन्धर्वोरगरक्षसाम् ।  
@@ -150,6 +175,11 @@ Gods or Asuras or human beings, Gandharvas or Uragas or Rakshasas, Pisachas or K
 <details><summary>Ganguli</summary>
 
 It is seen that people worship the Pitris first, and gratify the deities next by offering them their adorations. Hence, one should always worship the Pitris with every care.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलु पितृगळन्नु पूजिसि नंतर देवतॆगळन्नु तृप्तिपडिसुत्तारॆ. आदुदरिंद पुरुषनु इवरन्नु सर्वप्रयत्नदिंद सदा पूजिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -182,6 +212,17 @@ It is seen that people worship the Pitris first, and gratify the deities next by
 It is said, O king, that the Sraddha performed in honour of the Pitris is performable afterwards. But this general rule is restrained by a special one (which directs that the Sraddha in honour of the Pitris should be performed on the afternoon of the day of the New moon). The (deceased) grandsires become gratified with the Sraddha that may be performed on any day. I shall, however, tell thee now what the merits and demerits are of the respective lunar days (in view of their adaptability to the performance of the Sraddha). I shall discourse to thee, O sinless one, what fruits are attained on what days by performing the Sraddha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! पितृगळ श्राद्धवन्नु अन्वाहार्य[^bmr_13_087_87_2] ऎंदु हेळुत्तारॆ. विधिवत्तागि आमिष[^bmr_13_087_87_3]गळिंद ई विधियन्नु मॊदलु माडुव संप्रदायविदॆ. [^bmr_13_087_87_1]
+
+[^bmr_13_087_87_2]: मासिक श्राद्ध, प्रतितिंगळू माडुव श्राद्ध, अमवास्यॆ माडुव श्राद्ध (संस्कृत-कन्नड निघंटु: जि. ऎन्. चक्रवर्ति, 2009).
+
+[^bmr_13_087_87_3]: मांस, भोग्य वस्तु, सुखसामग्रि (संस्कृत-कन्नड निघंटु: जि. ऎन्. चक्रवर्ति, 2009).
+
+[^bmr_13_087_87_1]: तस्माद्विशेषविधिना (गीता प्रॆस्, संपुट 6).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्वाहार्यं महाराज पितॄणां श्राद्धमुच्यते।  
@@ -206,6 +247,11 @@ It is said, O king, that the Sraddha performed in honour of the Pitris is perfor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रतिनित्यमाडुव श्राद्धगळिंद पितामहरु तृप्तरागुत्तारॆ. ऎल्ल तिथिगळन्नू मत्तु आयातिथिगळ गुणागुणगळन्नु हेळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -237,6 +283,11 @@ It is said, O king, that the Sraddha performed in honour of the Pitris is perfor
 Do thou listen to me with close attention.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! याव तिथियल्लि माडिद श्राद्धवु याव फलवन्नु कॊडुत्तदॆ ऎन्नुवुदॆल्लवन्नू यथावत्तागि हेळुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येष्वहःसु कृतैः श्राद्धैर्यत् फलं प्राप्यतेऽनघ।  
@@ -262,6 +313,11 @@ Do thou listen to me with close attention.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पाड्य प्रतिपदियल्लि स्वगृहदल्लि श्राद्धमाडिदरॆ तन्नंतॆये इरुव बहुसंतानवुळ्ळ सुंदर स्त्रीयन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -293,6 +349,11 @@ Do thou listen to me with close attention.
 By adoring the Pitris on the first day of the lighted fortnight, one obtains in one's abode beautiful spouses capable of producing many children all possessed of desirable accomplishments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्वितीय बिदिगॆयल्लि श्राद्धमाडिदरॆ हॆण्णुमक्कळु हुट्टुत्तारॆ. तदिगॆय दिवस माडिदरॆ मनॆयल्लि अश्वसमृद्धियागुत्तदॆ. चतुर्थिय दिवस माडिदरॆ सण्ण-सण्ण प्राणिगळ समृद्धियागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रियो द्वितीयां जायन्ते तृतीयायां तु वाजिनः।  
@@ -318,6 +379,11 @@ By adoring the Pitris on the first day of the lighted fortnight, one obtains in 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! पंचमियंदु माडिदरॆ बहुपुत्ररु जनिसुत्तारॆ. षष्ठियल्लि माडुव नररु कांतियुतरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चम्यां बहवः पुत्रा जायन्ते कुर्वतां नृप।  
@@ -337,6 +403,13 @@ By adoring the Pitris on the first day of the lighted fortnight, one obtains in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! सप्तमियंदु श्राद्धवन्नु माडुववनु कृषिभागि[^bmr_13_087_87_4]यागुत्तानॆ. अष्टमियंदु माडुववनु वाणिज्यदल्लि लाभवन्नु पडॆदुकॊळ्ळुत्तानॆ.
+
+[^bmr_13_087_87_4]: कृषियल्लि लाभ (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -363,6 +436,13 @@ By adoring the Pitris on the first day of the lighted fortnight, one obtains in 
 By performing the Sraddha on the second day of the lighted fortnight one gets many daughters. By performing it on the third day, one acquires many steeds. By performing it on the fourth day, one gets a large herd of smaller animals (such as goats and sheep) in one's house. They, O king, who perform the Sraddha on the fifth day, get many sons. Those men who perform the Sraddha on the sixth day acquire great splendour. By performing it on the seventh day, O monarch, one acquires great fame. By performing it on the eighth day one makes great profits in trade. By performing it on the ninth day one acquires many animals of uncloven hoofs. By performing it on the tenth day one acquires much wealth in kine. By performing it on the eleventh day one becomes the possessor of much wealth in clothes and utensils (of brass and other metals).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नवमियल्लि श्राद्धवन्नु माडुववन एकशफ[^bmr_13_087_87_5]गळु अनेकवागुत्तवॆ. दशमियल्लि श्राद्धवन्नु माडुववन गोवुगळु वृद्धियागुत्तदॆ.
+
+[^bmr_13_087_87_5]: ऒंदे गॊरसिरुव कुदुरॆ मॊदलाद प्राणिगळु (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नवम्यां कुर्वतः श्राद्धं भवत्येकशफं बहु।  
@@ -382,6 +462,13 @@ By performing the Sraddha on the second day of the lighted fortnight one gets ma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! एकादशियल्लि श्राद्धवन्नु माडुव मनुष्यनु कुप्यभागि[^bmr_13_087_87_6]यागुत्तानॆ. अवन मनॆयल्लि ब्रह्मवर्चस्वी पुत्ररु हुट्टुत्तारॆ.
+
+[^bmr_13_087_87_6]: बॆळ्ळि-चिन्नगळन्नु बिट्टु उळिद लोहगळ समृद्धि (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -413,6 +500,11 @@ By performing the Sraddha on the second day of the lighted fortnight one gets ma
 Such a man also obtains many sons all of whom become endued with Brahma splendour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्वादशियल्लि श्राद्धमाडुववनिगॆ नित्यवू अनेक बॆळ्ळिय मत्तु चिन्नगळ मनोहर चित्रगळु नोडदॊरॆयुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वादश्यामीहमानस्य नित्यमेव प्रदृश्यते ।  
@@ -438,6 +530,17 @@ Such a man also obtains many sons all of whom become endued with Brahma splendou
 <details><summary>Ganguli</summary>
 
 By performing the Sraddha on the twelfth day one always beholds, if one desires, diverse kinds of beautiful articles made of silver and gold. By performing the Sraddha on the thirteenth day one attains to eminence over one's kinsmen. Without doubt, all the young men in the family of him who performs the Sraddha on the fourteenth day meet with death. Such a man becomes entangled in war, By performing the Sraddha on the day of the new moon, one obtains the fruition of every wish.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+त्रयोदशियल्लि श्राद्धवन्नु माडि ज्ञातिबांधवरल्लि श्रेष्ठनागबहुदु.
+
+आदरॆ चतुर्दशियल्लि श्राद्धवन्नु माडुव मनुष्यनु युद्धभागि[^bmr_13_087_87_7]यागुत्तानॆ मत्तु अवन मनॆयल्लि युवकरु अवश्यवागि सायुत्तारॆ.
+
+[^bmr_13_087_87_7]: तानूकूड युद्धदल्लि भागवहिसबेकागुत्तदॆ (भारत दर्शन).
+
+अवावास्यॆयंदु माडिदरंतू यजमाननु सर्वकामनॆगळन्नू पडॆदुकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -480,6 +583,13 @@ By performing the Sraddha on the twelfth day one always beholds, if one desires,
 In the dark fortnight, all the days commencing with the tenth (and ending with that of the new moon), leaving only the fourteenth day out, are laudable days for the performance of the Sraddha. Other days of that fortnight are not so.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णपक्षदल्लि चतुर्दशियन्नु बिट्टु दशमियिंद अमवास्यॆयवरॆगिन तिथि श्राद्धगळु बहळ प्रशस्तवागिवॆ. इतर तिथिश्राद्धगळु[^bmr_13_087_87_8] अष्टॊंदु प्रशस्तवल्ल.
+
+[^bmr_13_087_87_8]: पाड्यदिंद नवमिय वरॆगिन श्राद्धगळु (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णपक्षे दशम्यादौ वर्जयित्वा चतुर्दशीम्।  
@@ -520,6 +630,19 @@ Then, again, as the dark fortnight is better than the lighted one, so the aftern
 [^g13_13_87_3_n2]: Anwaharyam, the commentator explains, is paschatkartavyam, i.e., subsequently performable (subsequent, i.e., to the worship of the gods). There is a special ordinance, however, which lays down that the Sraddha should be performed on the afternoon of the day of the new moon. The gods should be adored on the first day of the lighted fortnight. Hence, owing to this especial ordinance, the Sraddha must precede the worship of the gods, and not succeed it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हेगॆ श्राद्धगळिगॆ पूर्वपक्ष[^bmr_13_087_87_9]क्किंत अपरपक्ष[^bmr_13_087_87_10]वु श्रेष्ठवो हागॆ श्राद्धक्कॆ पूर्वाह्ण[^bmr_13_087_87_11]क्किंतलू अपराह्ण[^bmr_13_087_87_12]वु श्रेष्ठवु.”
+
+[^bmr_13_087_87_9]: शुक्लपक्षद इन्नॊंदु हॆसरु
+
+[^bmr_13_087_87_10]: कृष्णपक्षद इन्नॊंदु हॆसरु
+
+[^bmr_13_087_87_11]: सूर्योदयदिंद मध्याह्नदवरॆगॆ
+
+[^bmr_13_087_87_12]: मध्याह्नदिंद सूर्यास्तदवरॆगॆ
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा चैवापरः पक्षः पूर्वपक्षाद् विशिष्यते।  
@@ -529,6 +652,11 @@ Then, again, as the dark fortnight is better than the lighted one, so the aftern
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जैसे पूर्व (शुक्ल) पक्षकी अपेक्षा अपर (कृष्ण) पक्ष श्राद्धके लिये श्रेष्ठ माना है, उसी प्रकार पूर्वाह्नकी अपेक्षा अपराह्न उत्तम माना जाता है॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि श्राद्धकल्प ऎन्नुव ऎंभत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

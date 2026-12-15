@@ -40,6 +40,11 @@ title_full = "115 दुःशलाके जन्मकी कथा"
 "Janamejaya said, 'O sinless one, thou hast narrated to me from the beginning all about the birth of Dhritarashtra's hundred sons owing to the boon granted by the Rishi. But thou hast not told me as yet any particulars about the birth of the daughter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई प्रकार धीमंत धृतराष्ट्रनिगॆ नूरु महारथि वीर पुत्ररु मत्तु ओर्व कन्यॆ दुःशला जनिसिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रस्य पुत्राणामादितः कथितं त्वया।  
@@ -295,6 +300,11 @@ _व्यासजी बोले—_ गान्धारी! मैंन�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यों कहकर महातपस्वी व्यासजीने घीसे भरा हुआ एक और घड़ा मँगाया और उन तपोधन मुनिने उस कन्याभागको उसीमें डाल दिया। भरतवंशी नरेश! इस प्रकार मैंने तुम्हें दुःशलाके जन्मका प्रसंग सुना दिया। अनघ! बोलो, अब पुनः और क्या कहूँ॥१७-१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि गांधारीपुत्रोत्पत्ति ऎन्नुव नूराएळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

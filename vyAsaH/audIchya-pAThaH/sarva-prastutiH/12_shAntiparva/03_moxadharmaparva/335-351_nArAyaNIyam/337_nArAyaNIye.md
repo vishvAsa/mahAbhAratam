@@ -14,6 +14,11 @@ title_full = "337 यज्ञमें आहुतिके लिये अ�
 
 यज्ञमें आहुतिके लिये अजका अर्थ अन्न है, बकरा नहीं—इस बातको जानते हुए भी पक्षपात करनेके कारण राजा उपरिचरके अधःपतनकी और भगवत्कृपासे उनके पुनरुत्थानकी कथा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+यज्ञदल्लि हविस्सागि उपयोगिसबेकाद ’अज”द शब्धार्थवु “धान्यबीज” ऎंदे हॊरतु आडल्ल ऎंब विषयवन्नु तिळिदिद्दरू पक्षपातवन्नु तोरिद कारण उपरिचरवसुवु स्वर्गदिंद भ्रष्टनादुदु (1-16); भगवंतन कृपॆयिंद पुनः स्वस्थानवन्नु सेरिदुदु (17-39).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "337 यज्ञमें आहुतिके लिये अ�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Then upon the expiration of the great Kalpa, when the celestial Purohita Vrihaspati was born in the race of Angiras, all the deities became very happy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “मह वसुवु भगवंत भक्तनागिद्दरू कूड याव कारणक्कागि परिभ्रष्टनागि भूमिय बिलवन्नु सेरिदनु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _युधिष्ठिरने पूछा—_ पितामह! रा�
 The words, Vrihat, Brahma, and Mahat all bear the same sense.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भारत! इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद ऋषिगळ मत्तु त्रिदशर संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -94,6 +109,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! इस व�
 <details><summary>Ganguli</summary>
 
 The celestial Purohita, O king came to be called Vrihaspati because he was endued with all these attributes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आडिनिंद यज्ञमाडबेकु ऎंदु देवतॆगळु द्विजोत्तमरिगॆ हेळुत्तिद्दरु. अज ऎंदरॆ पशु आडु. बेरॆ यावुदू अल्ल ऎंदु अवर मतवागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -121,6 +141,11 @@ The celestial Purohita, O king came to be called Vrihaspati because he was endue
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु हेळिदरु: “बीजगळिंद यज्ञगळल्लि आहुतियन्नु नीडबेकॆंदु वैदिकी श्रुतियिदॆ. अज ऎंदरॆ बीजगळु. आदुदरिंद आडन्नु कॊल्लबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बीजैर्यज्ञेषु यष्टव्यमिति वै वैदिकी श्रुतिः।  
@@ -140,6 +165,11 @@ _ऋषियोंने कहा—_  देवताओ! यज्ञों�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळे! पशुवन्नु वधिसुवुदु सत्पुरुषर धर्मवल्ल. श्रेष्ठवाद ई कृतयुगदल्लि पशुवन्नु हेगॆ वधिसबेकु?””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -165,6 +195,11 @@ _ऋषियोंने कहा—_  देवताओ! यज्ञों�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आ ऋषिगळु विबुधरॊंदिगॆ ई रीति मातनाडुत्तिरलु समग्रबलवाहनागि अंतरिक्षचरनागि मार्गदल्लि होगुत्तिद्द नृपश्रेष्ठ वसुवु आ प्रदेशवन्नु तलुपिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -203,6 +238,13 @@ King Uparichara, otherwise called Vasu, became a disciple of Vrihaspati and soon
 "Bhishma continued, 'When Vrihaspati gave way to wrath, the great king Vasu and all his Sadasyas sought to pacify the great Rishi. With cool heads, all of them addressed Vrihaspati, saying,--It behoveth thee not to give way to anger. In this Krita age, this anger to which thou hast given way, should not be the characteristic of any one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆले अल्लिगॆ बरुत्तिद्द अंतरिक्षग वसुवन्नु नोडि द्विजातयरु देवतॆगळिगॆ “इवनु संशयवन्नु बगॆहरिसुत्तानॆ” ऎंदु हेळिदरु.
+
+“सर्वभूतहितप्रियनाद यज्ञगळन्नु माडिरुव दानपति श्रेष्ठनाद ई महान् वसुवु ई वाक्यक्कॆ अन्यथा हेगॆ ताने हेळबल्लनु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तरिक्षचरः श्रीमान् समग्रबलवाहनः ।  
@@ -225,6 +267,11 @@ King Uparichara, otherwise called Vasu, became a disciple of Vrihaspati and soon
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ऒप्पंदवन्नु माडिकॊंडु विबुधरु मत्तु ऋषिगळु कूडले राज वसुविन हत्तिरहोगि केळिदरु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -252,6 +299,11 @@ King Uparichara, otherwise called Vasu, became a disciple of Vrihaspati and soon
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“भो राजन्! आडु अथवा धान्य यावुदरिंद यज्ञवन्नु माडबेकु? नम्म ई संशयवन्नु निवारिसु. नीनु इदक्कॆ प्रमाणनॆंदु नम्म मतवागिदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +334,11 @@ King Uparichara, otherwise called Vasu, became a disciple of Vrihaspati and soon
 <details><summary>Ganguli</summary>
 
 The great deity for whom the share of the sacrificial offerings was designed by thee, is himself free from anger.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अंजलीबद्धनागि वसुवु अवरन्नु प्रश्निसिदनु: “निम्मल्लि यारिगॆ यार मतवु अपेक्षितवागिदॆ ऎन्नुवुदन्नु सत्यवागि हेळिरि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -315,6 +372,11 @@ The great deity for whom the share of the sacrificial offerings was designed by 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु हेळिदरु: “नराधिप! धानदिंद यज्ञमाडबेकॆंदु नम्म पक्ष. देवतॆगळद्दादरो पशु ऎन्नुव पक्ष. राजन्! निन्न मतवेनॆंदु नमगॆ हेळु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धान्यैर्यष्टव्यमित्येव पक्षोऽस्माकं नराधिप ॥ १२ ॥  
@@ -347,6 +409,11 @@ _ऋषि बोले—_ नरेश्वर! हमलोगोंका �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “देवतॆगळ मतवन्नु तिळिदु अवर पक्षवन्नु सेरलु बयसि वसुवु अज अर्थात् आडिनिंदले यज्ञमाडबेकु ऎंदु हेळिबिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवानां तु मतं ज्ञात्वा वसुना पक्षसंश्रयात् ॥ १३ ॥  
@@ -373,6 +440,11 @@ _भीष्मजी कहते हैं—_ राजन्! देवत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग कुपितराद आ ऎल्ल सूर्यवर्चस्वी मुनिगळु देवपक्षवन्नु अनुमोदिसि मातनाडिद विमानस्थनिगॆ हेळिदरु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +476,11 @@ _भीष्मजी कहते हैं—_ राजन्! देवत�
 <details><summary>Ganguli</summary>
 
 He is incapable of being seen either by ourselves or by thee, O Vrihaspati! Only he can see Him to whom He becomes gracious.--Then the Rishis Ekata, Dwita, and Trita, who were well conversant with the science of morality and duties compiled by the seven Rishis, addressed that conclave and began the following narration.--We are the sons of Brahman, begotten by a fiat of his will (and not in the ordinary way). Once on a time we repaired to the north for obtaining what is for our highest good. Having undergone penances for thousands of years and acquired great ascetic merit, we again stood on only one foot like fixed stakes of wood. The country where we underwent the austerest of penances, lies to the north of the mountains of Meru and on the shores of the Ocean of Milk.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“सुरपक्षवन्नु ऎत्तिहिडिदुदरिंद नीनु दिवदिंद बीळु. राजन्! आकाशमार्गदल्लि हाराडुत्तिरुव नीनु इंदिनिंद नम्म शापद आघातदिंद भूमियन्नु सीळि प्रवेशिसुवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -455,6 +532,11 @@ He is incapable of being seen either by ourselves or by thee, O Vrihaspati! Only
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ मुहूर्तदल्लिये राज उपरिचरनु अधोमुखनागि बिद्दु भूमिय बिलवन्नु प्रवेशिसि पाताळलोकक्कॆ होदनु. आदरॆ नारायणन अनुग्रहदिंद अवनु तन्न स्मृतियन्नु कळॆदुकॊळ्ळलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्मिन् मुहूर्तेऽथ राजोपरिचरस्तदा ।  
@@ -484,6 +566,11 @@ The object we had in mind was how to behold the divine Narayana in his own form.
 Upon the completion of our penances and after we had performed the final ablutions, an incorporeal voice was heard by us, O puissant Vrihaspati, at once deep as that of the clouds and exceedingly sweet and filling the heart with joy. The voice said,--Ye Brahmanas, well have ye performed these penances with cheerful souls. Devoted unto Narayana, ye seek to know how ye may succeed in beholding that god of great puissance! On the northern shores of the Ocean of Milk there is an island of great splendour called by the name of White Island. The men that inhabit that island have complexions as white as the rays of the Moon and that are devoted to Narayana. Worshippers of that foremost of all Beings, they are devoted to Him with their whole souls. They all enter that eternal and illustrious deity of a thousand rays. They are divested of senses. They do not subsist on any kind of food. Their eyes are winkless. Their bodies always emit a fragrance. Indeed, the denizens of White Island believe and worship only one God. Go thither, ye ascetics, for there I have revealed myself!--All of us, hearing these incorporeal words, proceeded by the way indicated to the country described. Eagerly desirous of beholding Him and our hearts full of Him, we arrived at last at that large island called White Island. Arrived there, we could see nothing. Indeed, our vision was blinded by the energy of the great deity and accordingly we could not see Him.
 
 At this, the idea, due to the grace of the great God Himself, arose in our minds that one that had not undergone sufficient penances could not speedily behold Narayana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अव्यग्रराद देवतॆगळॆल्लरू वसुविन शापविमोचनॆय कुरितु योचिसि नृपनिगॆ सुकृतवन्नॆसगलु निश्चयिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -517,6 +604,13 @@ At this, the idea, due to the grace of the great God Himself, arose in our minds
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नम्म सलुवागि महात्म राजनु शापवन्नु पडॆदुकॊंडनु. दिवौकसराद नावु ऒट्टागि अवन प्रति प्रियकार्यवन्नु माडबेकु.”
+
+हीगॆ योचिसि पाताळक्कॆ होगि आ ईश्वररु हृष्टमनस्करागि राजा उपरिचरनिगॆ हेळिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्य प्रतिप्रियं कार्यं सहितैर्नो दिवौकसः।  
@@ -549,6 +643,11 @@ At this, the idea, due to the grace of the great God Himself, arose in our minds
 Under the influence of this idea we once more set ourselves to the practice of some severe austerities, suited to the time and place, for a hundred years. Upon the completion of our vows, we beheld a number of men of auspicious features. All of them were white and looked like the Moon (in colour) and possessed of every mark of blessedness. Their hands were always joined in prayer. The faces of some were turned towards the North and of some towards the East. They were engaged in silently thinking on Brahma. The Yapa performed by those high-souled persons was a mental yapa (and did not consist of the actual recitation of any mantras in words). In consequence of their hearts having been entirely set upon Him, Hari became highly pleased with them. The effulgence that was emitted by each of those men resembled, O foremost of ascetics, the splendours which Surya assumes when the time comes for the dissolution of the universe. Indeed, we thought that Island was the home of all Energy. All the inhabitants were perfectly equal in energy. There was no superiority or inferiority there among them. We then suddenly beheld once more a light arise, that seemed to be the concentrated effulgence of a thousand Suns, O Vrihaspati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नीनु ब्रह्मण्यदेव सुरासुरगुरु हरिय भक्तनागिरुवॆ. तुष्टात्मनाद अवनु निन्न शापविमोचनॆयन्नु माडलु बयसबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मण्यदेवभक्तस्त्वं सुरासुरगुरुर्हरिः ॥ २१ ॥  
@@ -575,6 +674,11 @@ Under the influence of this idea we once more set ourselves to the practice of s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृपोत्तम! महात्म द्विजातियवरन्नु गौरविसबेकु. अवर तपस्सु अवश्यवागि फलिसुत्तदॆ. आदुदरिंदले नीनु कूडले आकाशदिंद भ्रष्टनागि मेदिनीतलवन्नु प्रवेशिसिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -612,6 +716,11 @@ Under the influence of this idea we once more set ourselves to the practice of s
 The inhabitants, assembling together, ran towards that light, with hands joined in reverential attitude, full of joy, and uttering the one word Namas (we bow thee!)
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपसत्तम! अनघ! नावु निनगॆ ऒंदु अनुग्रहवन्नु नीडुत्तेवॆ. ऎष्टुकालदवरॆगॆ शापदोषदिंद नीनु भूमिय बिलवन्नु प्रवेशिसि वासिसुत्तीयो अष्टु कालद वरॆगॆ यज्ञगळल्लि महात्म विप्ररु नीडुव वसोर्धारा ऎन्नुव उत्तम आहुतियन्नु नीनु पडॆदुकॊळ्ळुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकं त्वनुग्रहं तुभ्यं दद्मो वै नृपसत्तम।  
@@ -643,6 +752,13 @@ We then heard a very loud noise uttered by all of them together. It seemed that 
 As we stood among those thousands of men all of whom were of pure descent, no one honoured us with a glance or nod. Those ascetics, all of whom were cheerful and filled with devotion and who were all practising the Brahma-frame of mind, did not show any kind of feeling for us. We had been exceedingly tired.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! नम्म अनुध्यानवन्नु माडुवुदरिंद नीनु अदन्नु पडॆदुकॊंडाग आयासवु निन्नन्नु मुट्टुवुदिल्ल. भूमिय बिलदल्लि निनगॆ हसिवु-बायारिकॆगळू आगुवुदिल्ल.
+
+नम्म वरदिंद वसोर्धारवन्नु कुडिदु तेजस्सिनिंद उब्बिद निन्नन्नु प्रीतनाद देवनु ब्रह्मलोकक्कॆ कॊंडॊय्युत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्स्यसेऽस्मदनुध्यानान्मा च त्वां ग्लानिरस्पृशत्।  
@@ -664,6 +780,11 @@ As we stood among those thousands of men all of whom were of pure descent, no on
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनिगॆ ई रीतिय वरवन्नित्तु सर्व दिवौकस देवतॆगळू तपोधन ऋषिगळु स्वभवनगळिगॆ तॆरळिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -691,6 +812,11 @@ As we stood among those thousands of men all of whom were of pure descent, no on
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! उपरिचरनु सततवू विष्वक्सेनन पूजॆयन्नु माडिदनु. मत्तु सततवू नारायणमुखोद्गतवाद जपवन्नु जपिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्रे वसुस्ततः पूजां विष्वक्सेनाय भारत।  
@@ -714,6 +840,11 @@ As we stood among those thousands of men all of whom were of pure descent, no on
 <details><summary>Ganguli</summary>
 
 Our penances had emaciated us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! भूमिय बिलदल्लिद्दुकॊंडू अवनु पंचयज्ञगळिंद मत्तु पंचकालगळिंद सुरपति हरियन्नु यजिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -743,6 +874,11 @@ At that time, an incorporeal Being addressed us from the sky and said unto us th
 When with the aid of even such austere penances and of offerings devoutly given in sacrifices, we failed to have a sight of the great Deity, how, indeed, can you expect to behold Him so easily? Narayana is a Great Being, He is the Creator of the universe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ अनन्यभक्तन, सततवू तन्नन्ने ध्यानिसुत्तिद्द आ जितात्मन भक्तियिंद भगवान् हरि नारायणनु तुष्टनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽस्य तुष्टो भगवान् भक्त्या नारायणो हरिः।  
@@ -763,6 +899,11 @@ When with the aid of even such austere penances and of offerings devoutly given 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग वरद भगवान् विष्णुवु समीपदल्लिद्द महावेगशाली द्विजोत्तम गरुत्मंतनिगॆ नसुनगुत्ता हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरदो भगवान् विष्णुः समीपस्थं द्विजोत्तमम्।  
@@ -782,6 +923,11 @@ When with the aid of even such austere penances and of offerings devoutly given 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“द्विजोत्तम! महाभाग! नन्न वचनदंतॆ नीनु नन्नन्ने आश्रयिसिरुव धर्मात्मा वसुवॆंब साम्राट् राजन बळि होगबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -814,6 +960,11 @@ When with the aid of even such austere penances and of offerings devoutly given 
 He is adorned in sacrifices with offerings of clarified butter and other food dedicated with the aid of Vedic mantras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणर प्रकोपदिंद अवनु वसुधातलवन्नु प्रवेशिसिद्दानॆ. अवनु आ विप्रेंद्ररन्नु गौरविसियायितु. द्विजोत्तम! नीनु अवन बळि होगु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणानां प्रकोपेन प्रविष्टो वसुधातलम्।  
@@ -833,6 +984,11 @@ He is adorned in sacrifices with offerings of clarified butter and other food de
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गरुड! नन्न ई आज्ञॆयंतॆ भूमिय बिलदल्लि गुप्तनागि कॆळगे संचरिसुत्तिरुव आ नृपश्रेष्ठनन्नु कूडले खेचरनन्नागि माडु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -857,6 +1013,11 @@ He is adorned in sacrifices with offerings of clarified butter and other food de
 <details><summary>Ganguli</summary>
 
 He has no beginning and no end. He is Unmanifest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कूडले मारुतवेगवान् गरुत्माननु तन्न रॆक्कॆगळन्नु हरडि वसुवु इद्द भूमिय बिलवन्नु प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -890,6 +1051,11 @@ He has no beginning and no end. He is Unmanifest.
 Both the Deities and the Danavas worship Him.--Induced by these words spoken by Ekata and approved by his companions, viz., Dwita and Trita, and solicited also by the other Sadasyas, the high-minded Vrihaspati brought that sacrifice to a completion after duly offering the accustomed adorations to the Deities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विनतासुतनु अल्लिद्द राजनन्नु मेलॆत्तिकॊंडु ऒडनॆये आकाशद कडॆ हारि राजनन्नु आकाशदल्लिये बिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत एनं समुत्क्षिप्य सहसा विनतासुतः।  
@@ -915,6 +1081,11 @@ Both the Deities and the Danavas worship Him.--Induced by these words spoken by 
 King Uparichara also, having completed his great sacrifice, began to rule his subjects righteously. At last, casting off his body, he ascended to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदे मुहूर्तदल्लि राजनु पुनः उपरिचरनॆंदादनु. आ नृपोत्तमनु सशरीरियागिये ब्रह्मलोकक्कॆ होदनु कूड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन् मुहूर्ते संजज्ञे राजोपरिचरः पुनः।  
@@ -934,6 +1105,11 @@ King Uparichara also, having completed his great sacrifice, began to rule his su
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! ई रीति देवतॆगळिगागि माडिद वाग्दोषदिंद द्विजर शापक्कॊळगागि आ महात्मनु अधोगतियन्नु हॊंदिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -958,6 +1134,11 @@ King Uparichara also, having completed his great sacrifice, began to rule his su
 <details><summary>Ganguli</summary>
 
 After some time, through the curse of the Brahmanas, he fell down from those regions of felicity and sank deep into the bowels of the Earth. King Vasu, O tiger among monarchs, was always devoted to the true religion. Although sunk deep into the bowels of the Earth, his devotion to virtue did not abate.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+केवल हरि ईश्वर पुरुषनन्ने अवनु पूजिसुत्तिद्दुदरिंद शीघ्रवागि अवनु शापवन्नु कळॆदुकॊंडु ब्रह्मलोकवन्नु पडॆदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -993,6 +1174,11 @@ Ever devoted to Narayana, and ever reciting sacred mantras having Narayana for t
 Ascending from the bowels of the Earth, king Vasu in consequence of the very highest end that he attained, proceeded to a spot that is even higher than the region of Brahman himself.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! श्वेत द्वीपद मानवरु हेगॆ ऎन्नुवुदॆल्लवन्नू निनगॆ हेळियायितु. ऋषि नारदनू कूड हेगॆ श्वेतद्वीपवन्नु  हेगॆ तलुपिदनु ऎन्नुवुदर कुरितु ऎल्लवन्नू हेळुत्तेनॆ. एकमनस्कनागि केळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते सर्वमाख्यातं सम्भूता मानवा यथा।  
@@ -1003,6 +1189,11 @@ Ascending from the bowels of the Earth, king Vasu in consequence of the very hig
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _भीष्मजी कहते हैं—_ युधिष्ठिर! श्वेतद्वीपके निवासी पुरुष जैसे हैं, उनकी सारी स्थिति मैंने तुमसे कह सुनायी। अब देवर्षि नारद जिस प्रकार श्वेतद्वीपमें गये, वह सब प्रसंग तुमसे कहूँगा। तुम एकचित्त होकर सुनो॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि नारायणीय ऎन्नुव मुन्नूराइप्पत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

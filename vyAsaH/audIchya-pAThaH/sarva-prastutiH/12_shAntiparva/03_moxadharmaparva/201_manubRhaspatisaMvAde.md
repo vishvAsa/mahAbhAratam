@@ -14,6 +14,11 @@ title_full = "201 बृहस्पतिके प्रश्नके उत
 
 बृहस्पतिके प्रश्नके उत्तरमें मनुद्वारा कामनाओंके त्यागकी एवं ज्ञानकी प्रशंसा तथा परमात्मतत्त्वका निरूपण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बृहस्पतिय प्रश्नॆगॆ उत्तरवागि मनुवु कामना त्याग मत्तु ज्ञानवन्नु प्रशंसिदुदु; परमात्मतत्त्वद निरूपणॆ (1-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "201 बृहस्पतिके प्रश्नके उत
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'What are the fruits of the yoga represented by Knowledge, of all the Vedas, and of the (various) observances and vows? How also may the creature-soul be known?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! ज्ञानयोग, वेदगळु मत्तु नियमगळु इवुगळ प्रयोजनवादरू एनु? भूतात्मनन्नु नावु हेगॆ तिळियबल्लॆवु? अदर कुरितु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _युधिष्ठिरने पूछा—_ पितामह! ज्�
 <details><summary>Ganguli</summary>
 
 Tell us, this, O grandsire!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद प्रजापति मनु मत्तु महर्षि बृहस्पतिय संवादवन्नु उदाहरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -98,6 +113,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 "Bhishma said, 'In this connection is cited the old narrative of the discourse between that lord of creatures, viz., Manu, and the great Rishi, Vrihaspati. In days of old, the foremost of celestial Rishis, viz., Vrihaspati, who was a disciple of Manu, bowed to his preceptor and addressing that lord and first of all creatures, said, 'What is the cause (of the universe)? Whence have the ordinances (about sacrifices and other pious observances) flowed?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देव-ऋषिमंडलदल्लि प्रमुखनाद महर्षि बृहस्पतियु पृथ्वियल्लिये श्रेष्ठतम प्रजापतिगॆ शिष्यनु गुरुविगॆ हेगो हागॆ वंदिसि ई पुराण प्रश्नॆयन्नु केळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजापतिं श्रेष्ठतमं प्रजानां  
@@ -121,6 +141,13 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! याव जगत्कारणद कुरितु मंत्रविधिगळल्लि प्रवृत्तरागुत्तारो, यावुदु ज्ञानद फलवॆंदु विप्ररु हेळुत्तारो मत्तु यावुदु मंत्र शब्दगळिंद संपूर्णप्रकाशितवागुवुदिल्लवो अदर कुरितु ननगॆ यथावत्तागि हेळबेकु. [^bmr_12_194_194_1]
+
+[^bmr_12_194_194_1]: यत्र (गीता प्रॆस्/भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -157,6 +184,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 What are those fruits which the learned say are attached to Knowledge?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्थशास्त्र-आगम मंत्रगळ विद्वांसरु अनेक यज्ञगळु मत्तु गोदानगळ मूलक उपासिसुव आ सुखमय फलवु यावुदु? अदु हेगॆ प्राप्तवागुत्तदॆ मत्तु अदर स्थितियेनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्चार्थशास्त्रागममन्त्रविद्भि-  
@@ -180,6 +212,11 @@ What are those fruits which the learned say are attached to Knowledge?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन्! भूमि, भूमियल्लि हुट्टिदवुगळु, पवन, अंतरिक्ष, जलजंतुगळु, जल, स्वर्ग, दिवौकसरु यावुदरिंद हुट्टिवॆयो आ पुरातन वस्तुवु यावुदु? अदन्नु ननगॆ हेळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -210,6 +247,11 @@ What are those fruits which the learned say are attached to Knowledge?
 Tell me also truly, O illustrious one, what is that which the very, Vedas have not been able to reveal? What are those fruits which are adored by eminent personages conversant with the science of Artha, with the Vedas, and with the Mantras, through sacrifices and plentiful gifts of kine? Whence do those fruits arise? Where are they to be found? Tell me also this old history, viz., whence have the earth, all earthly objects, wind, sky, aquatic creatures, water, heaven, and the denizens of heaven, all sprung?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनिगॆ तिळिदिरुवुदन्ने अवनु बयसुत्तानॆ. अनंतर अदन्नु पडॆयलु प्रवृत्तनागुत्तानॆ. आदरॆ ननगॆ आ परम पुराण वस्तुविन कुरितु ज्ञानवे इल्ल. हागिरुवाग अदन्नु पडॆयुव मिथ्याप्रवृत्तियन्नु नानु एकॆ माडबेकु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानं यतः प्रार्थयते नरो वै  
@@ -237,6 +279,11 @@ Tell me also truly, O illustrious one, what is that which the very, Vedas have n
 <details><summary>Ganguli</summary>
 
 Man's inclinations tend towards that object about which he seeks knowledge. I have no knowledge of that Ancient and Supreme one. How shall I rescue myself from a false display of inclinations towards Him? The Riks, all the Samanas, all the Yajuses, the Chhandas, Astronomy, Nirukta, Grammar, Sankalpa, and Siksha, I have studied. But I pave no knowledge of the nature of the great creatures (the five primal elements) that enter into the composition of everything. Tell me all I have asked thee, by using only simple assertions and distinguishing adjectives or attributes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु ऋक्, साम मत्तु यजुर्वेद हागू छंद, नक्षत्रगळ गति, निरुक्त, व्याकरण, कल्प, मत्तु शिक्षॆगळ अध्ययन माडियू ननगॆ आकाशवे मॊदलाद पंचभूतगळ प्रकृतिय ज्ञानवुंटागिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -274,6 +321,13 @@ Tell me what the fruits are of Knowledge and what those fruits that are attached
 [^g12_12_201_2_n2]: The Chhandas are the rules of Prosody as applicable to the Vedic hymns. Jyotish is astronomy. It forms an Anga of the Vedas. Nirukta furnishes rules for interpreting obscure passages of the Vedas, and also gives the meanings of technical or obscure words used therein. Kalpa is the description of religious rites. Siksha is the science of Pronunciation as applied to Vedic hymns and mantras.
 
 "Manu said, 'That which is agreeable to one is said to constitute one's happiness. Similarly, that which is disagreeable to one is said to constitute one's misery.--By this I shall obtain happiness and keep off misery--from a sentiment like this flow all religious acts. The efforts for the acquisition of Knowledge, however, arise from a sentiment for avoiding both happiness and misery. The ordinances about sacrifices and other observances, that occur in the Vedas, are all connected with desire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ज्ञानद फलवेनु? कर्मगळ फलवेनु? शरीरियु देहदिंद हेगॆ हॊरबीळुत्तानॆ मत्तु पुनः शरीरवन्नु हेगॆ सेरिकॊळ्ळुत्तानॆ? इवॆल्लवन्नू ननगॆ वर्णिसबेकु.” [^bmr_12_194_194_2]
+
+[^bmr_12_194_194_2]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: सामान्यशब्धैश्च विशेषणैश्च स मे भवान् शंसतु तावदेत।   (गीता प्रॆस्/भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -320,6 +374,11 @@ Tell me what the fruits are of Knowledge and what those fruits that are attached
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनुवु हेळिदनु: “यारिगॆ यावुदु प्रियवो अदन्ने सुखवॆंदु हेळुत्तारॆ. हागॆये अप्रियवादुदन्नु दुःखवॆंदु हेळुत्तारॆ. ननगॆ इष्टवादुदु आगलि मत्तु अनिष्टद निवारणॆयागलि ऎंदु कर्मविधियु प्रारंभगॊंडितु. इष्ट-अनिष्टगळॆरडू ननगॆ प्राप्तवागदिरलॆंदु ज्ञानविधियु प्रारंभगॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद् यत्प्रियं यस्य सुखं तदाहु-  
@@ -360,6 +419,13 @@ _मनुने कहा—_ जिसको जो-जो विषय प्
 He, however, who liberates himself from desire, succeeds in attaining to Brahma. That man who, from desire of winning happiness, walks in the path of acts which are of diverse kinds, has to go to hell.' [^g12_12_201_3_n1]
 
 [^g12_12_201_3_n1]: They who believe that happiness is not eternal and that, therefore, they should not Pursue it, withdraw themselves from pious acts which lead to that happiness. They seek Knowledge as the best means for avoiding all that is transitory and changeful. They seek moksha or complete Emancipation which has been described in the previous sections.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदगळल्लिरुव कर्मयोगगळु कामात्मकवागिवॆ. इवुगळिंद मुक्तनादवने परमात्मनन्नु पडॆदुकॊळ्ळबल्लनु. सुखार्थियागि नाना विधद कर्मपथदल्लि प्रवृत्तनाद नरनु परमात्मनन्नु हॊंदुवुदिल्ल. आदरॆ निष्कामनागि अदे कर्मपथदल्लिरुववनु अवश्यवागियू परब्रह्मनन्नु पडॆदुकॊळ्ळुत्तानॆ. [^bmr_12_194_194_3]
+
+[^bmr_12_194_194_3]: इदक्कॆ मॊदलु ई अधिक श्लोकगळिवॆ: बृहस्पतिरुवाच।   इष्टं त्वनिष्टं च सुखासुखे च साशीस्त्ववच्छंदति कर्मभिश्च।   मनुरुवाच।   एभिर्विमुक्तः परमाविवेश एतत्कृते दर्मविधिः प्रवृत्तः।   कामात्मकांश्छंदति कर्मयोग एभिर्विमुक्तः परमाददीत।।   आत्मादिभिः कर्मभिरिंध्यमानो धर्मे प्रवृत्तो द्युतिमान्सुखार्थी।   अर्थात्: बृहस्पतियु हेळिदनु: “सुखवु इष्टवागिरुत्तदॆ मत्तु दुःखवु अनिष्टवागिरुत्तदॆ. अंतह सुखद प्राप्तियु वेदोक्तकर्मगळन्नु माडुवुदरिंद लभिसुत्तदॆ.” मनुवु हेळिदनु: “कामगळिंद विमुक्तनागि निष्कामभावदिंद कर्मगळन्नु माडुववनु परब्रह्मपरमात्मनन्नु सेरुत्तानॆ. ई कारणदिंदले निष्कामकर्मयोगवॆंब विधियु प्रवृत्तवागिदॆ. (गीता प्रॆस्/भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -499,6 +565,13 @@ The ordinances about acts have flowed for that very end. The ordinances about ac
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनस्सु मत्तु कर्मगळॊंदिगॆ प्रजॆगळ सृष्टियायितु. आदुदरिंद इवॆरडू लोकसेवित सन्मार्गरूपगळागिवॆ. नोडिदरॆ कर्मगळल्लि शाश्वत मत्तु नश्वर[^bmr_12_194_194_4] ऎंब ऎरडु विधगळिवॆ. मनस्सिन कर्मफलद त्यागवे कर्मगळन्नु शाश्वतगॊळिसुत्तदॆ. बेरॆ एनू इल्ल.
+
+[^bmr_12_194_194_4]: मोक्षद हेतुभूत कर्मवु सनातनवु मत्तु नश्वर भोगगळ प्राप्तिगागि माडुव कर्मगळु नाशयुक्त कर्मगळु (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजाः सृष्टा मनसा कर्मणा च  
@@ -526,6 +599,11 @@ The ordinances about acts have flowed for that very end. The ordinances about ac
 <details><summary>Ganguli</summary>
 
 For acquiring the latter there is no other means than abandonment of fruits by the mind. As the eye, when night passes away and the veil of darkness is removed from it, leads its possessor by its own power, so the Understanding, when it becomes endued with Knowledge, succeeds in beholding all evils that are worthy of avoidance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रात्रियु कळॆदु अंधकारद आवरणवु हॊरटु होगलु कण्णुगळु हेगॆ तम्म स्वरूपवन्नु पडॆदुकॊंडु मार्गदल्लिरुव, बिट्टु नडॆयबेकाद मुळ्ळु-कल्लु इत्यादिगळन्नु नोडुत्तवॆयो हागॆ मोहद परॆयु सरिदु ज्ञानप्रकाशयुक्त बुद्धिगू कूड त्यजिसलु योग्यवाद अशुभकर्मगळु सरियागि काणुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -557,6 +635,11 @@ For acquiring the latter there is no other means than abandonment of fruits by t
 Snakes, sharp-pointed kusa blades, and pits, men avoid when they perceive them lie on their way. If some tread upon or fall into them, they do so through ignorance. Behold the superiority of the fruits of knowledge (over those of ignorance). Mantras applied duly, sacrifices, the presents called Dakshina, gift of food, and concentration of the mind (for divine contemplation),--these are the five acts that are said to be productive of fruits, there being none else. Acts have (the three) attributes (of Sattwa, Rajas, and Tamas) for their soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्गदल्लि सर्पगळिवॆ, मुळ्ळुगळिवॆ मत्तु बाविगळिवॆ ऎंदु तिळिद मनुष्यनु अवुगळन्नु दूरदिंदले वर्जिसि नडॆयुत्तानॆ. अवुगळिरुव कडॆ होगुवुदिल्ल. मूढ अज्ञानिगळु अवुगळल्लि बीळुत्तारॆ. ज्ञानद फलवु ऎष्टु विशिष्ट ऎन्नुवुदन्नु नोडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्पान् कुशाग्राणि तथोदपानं  
@@ -580,6 +663,11 @@ Snakes, sharp-pointed kusa blades, and pits, men avoid when they perceive them l
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मंत्रवन्नु विधिवत्तागि मत्तु संपूर्णवागि उच्छरिसुवुदु, वेदोक्तवागि यज्ञगळन्नु नडॆसुवुदु, यथोक्त दक्षिणॆगळन्नु कॊडुवुदु, अन्नदान मत्तु ऎल्ल कर्मानुष्ठानगळल्लि मनस्सिन एकाग्रतॆयल्लिरुवुदु – ई पंचात्मक कर्मगळे फलवन्नु नीडुत्तवॆ ऎंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -608,6 +696,13 @@ Snakes, sharp-pointed kusa blades, and pits, men avoid when they perceive them l
 <details><summary>Ganguli</summary>
 
 The Vedas say this. (The Vedas consist of Mantras). The Mantras, therefore, have the same three attributes, since it is with Mantras that acts are to be accomplished.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्मगळु गुणात्मकवॆंदु हेळुत्तारॆ. मंत्रगळल्लियू गुणभेदगळिवॆ[^bmr_12_194_194_5]. ई मंत्रगळिगॆ संबंधिसिद विधिगळल्लियू गुणभेदगळिवॆ. ई कर्मगळ प्रयोगगळू सत्त्व-रजस्तमोगुणात्मगळागिवॆ. ई कर्मगळन्नु माडुववर मनस्सिन आशयगळू त्रिगुणात्मकवागिरुत्तवॆ. फलवन्नु अनुभविसुव मनुष्यनू कूड सात्त्विक, राजसिक अथवा तामसिकनागिरुत्तानॆ.
+
+[^bmr_12_194_194_5]: अग्निमीळे पुरोहितं ऎंब मंत्रवु सात्त्वक मंत्र. इष्टत्वोर्जेत्वा ऎंब मंत्रवु राजसमंत्र. सर्वं प्रविध्य हृदयं प्रविध्य ऎंब मंत्रवु तामस मंत्र (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -639,6 +734,11 @@ The Vedas say this. (The Vedas consist of Mantras). The Mantras, therefore, have
 The ritual also must be liable to the same three attributes. The fruits of action depend upon the mind. It is the embodied creature that enjoys those fruits. All excellent kinds of sound, form, taste, touch, and scent, are the fruits of acts, being attainable in the region of acts (i.e., heaven). As regards, however, the fruits of knowledge, man acquires them even here before death. Whatever acts are accomplished by means of the body, one enjoys the fruits thereof in a state of physical existence. The body is, indeed, the framework to which happiness inheres, as also the framework to which misery inheres. Whatever acts are accomplished by means of words, their fruits are to be enjoyed in a state in which words can be spoken. Similarly, whatever acts are accomplished by the mind, their fruits are enjoyed in a state in which one is not freed from the mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्मलोकदल्लि शब्दगळु, रूपगळु, रसगळु, पुण्य स्पर्शगळू, शुभगंधगळू सिद्धिसुत्तवॆ. सत्कर्मिगळिगॆ भूलोकदल्लि इवॆल्लवू दॊरॆयुत्तवॆ. सकाम कर्मिगळिगॆ प्रभुविन सामीप्यवु दॊरॆयुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शब्दाश्च रूपाणि रसाश्च पुण्याः  
@@ -662,6 +762,11 @@ The ritual also must be liable to the same three attributes. The fruits of actio
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शरीरदिंद माडुव कर्मगळ फलगळन्नु शरीरयुक्तनागिये अनुभविसुत्तानॆ. आदुदरिंद शरीरवे सुखक्कॆ अनुभवस्थानवु मत्तु शरीरवे दुःखक्के अनुभवस्थानवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -687,6 +792,11 @@ The ritual also must be liable to the same three attributes. The fruits of actio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु मातिनिंद माडिद कर्मफलवॆल्लवन्नू मातिन मूलकवे उपभोगिसुत्तानॆ. हागॆये मनस्सिनिंद माडिद कर्मगळ फलवन्नु अवनु मनस्सिन मूलकवे पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाचा तु यत् कर्म करोति किंचिद्  
@@ -710,6 +820,13 @@ The ritual also must be liable to the same three attributes. The fruits of actio
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्त्वरजस्तमोगुणगळिंद प्रेरितनाद फलार्थियु याव गुणद कर्मगळन्नु हेगॆ माडुवनो आया कर्मगळ त्रिगुणात्मिक रूपद फलवन्नु हागॆये अनुभविसुत्तानॆ. [^bmr_12_194_194_6]
+
+[^bmr_12_194_194_6]: यथा यथा कर्मगुणं (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -738,6 +855,11 @@ The ritual also must be liable to the same three attributes. The fruits of actio
 <details><summary>Ganguli</summary>
 
 Devoted to the fruits of acts, whatever kind of acts (Sattwika or Rajasika or Tamasika) a person covetous of fruits accomplishes, the fruits, good or bad, that he actually enjoys partake of their character. Like fishes going against a current of water, the acts of a past life come to the actor. The embodied creature experiences happiness for his good acts, and misery for his evil ones. Him from whom this universe hath sprung.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मीनुगळु प्रवाहवन्ननुसरिसि होगुवंतॆ मनुष्यनु तानु हिंदॆमाडिद कर्मफलगळॊडनॆ ई संसारसागरदल्लि तेलिकॊंडु होगुत्तिरुत्तानॆ. परम श्रेष्ठवाद मनुष्यन शरीरदल्लिरुव जीववु शुभफलगळिंद आनंदिसुत्तानॆ मत्तु दुष्फलगळिंद दुःखिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -769,6 +891,11 @@ Devoted to the fruits of acts, whatever kind of acts (Sattwika or Rajasika or Ta
 Him by knowing whom persons of cleansed souls transgress this world, Him who has not been expressed by Vedic mantras and words. I will now indicate. Listen to me as I speak of that highest of the high. Himself liberated from the several kinds of taste and scent, and sound and touch and form.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदरिंद ई जगत्तॆल्लवू हुट्टिदॆयो, यावुदर ज्ञानदिंद आत्मवंतरु परमपदवन्नु पडॆयुत्तारो मत्तु यावुदन्नु मंत्रशब्दगळू संपूर्णवागि तोरिसलारवो आ परम वस्तुविन वर्णनॆयन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यतो जगत् सर्वमिदं प्रसूतं  
@@ -796,6 +923,11 @@ Him by knowing whom persons of cleansed souls transgress this world, Him who has
 <details><summary>Ganguli</summary>
 
 He is incapable of being grasped by the senses, unmanifest, without colour, the One, and He has created the five kinds of objects for His creatures. He is neither female, nor male, nor of the neuter sex. He is neither existent, nor non-existent, nor existent-nonexistent.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ ब्रह्मवस्तुवु विविध रसगळिंदलू विविध गंधगळिंदलू वियुक्तवागिदॆ. अदक्कॆ शब्दविल्ल, स्पर्शविल्ल मत्तु रूपवू इल्ल. अदन्नु ग्रहिसलु साध्यविल्ल. अदु अव्यक्तवु. अवर्णनीयवु. अदु ऒंदे आगिद्दरू ऐदु प्रकारद विषयगळन्नु प्रजॆगळिगागि सृष्टिसिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -845,6 +977,11 @@ Only those that are acquainted with Brahma behold Him. He knoweth no direction."
 [^g12_12_201_5_n9]: Existent, line atom; non-existent, line space; existent-nonexistent, line Maya or illusion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ ब्रह्मवस्तुवु स्त्रीयू अल्ल पुरुषनू अल्ल, नपुंसकनू अल्ल. अदु इदॆ. अदु इल्ल कूड. मनुष्यरु तम्मल्लिये काणुव आ ब्रह्मवस्तुवु अक्षरवादुदु. अदक्कॆ नाशवॆन्नुवुदिल्ल ऎंदु तिळि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न स्त्री पुमान् नापि नपुंसकं च  
@@ -856,6 +993,11 @@ Only those that are acquainted with Brahma behold Him. He knoweth no direction."
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वह न तो स्त्री है, न पुरुष है और न नपुंसक ही है। न सत् है, न असत् है और न सदसत् उभयरूप ही है। ब्रह्मज्ञानी पुरुष ही उसका साक्षात्कार करते हैं। उसका कभी क्षय नहीं होता; इसलिये वह अविनाशी परब्रह्म परमात्मा अक्षर कहलाता है, इस बातको अच्छी तरह समझ लो॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि मनुबृहस्पतिसंवाद ऎन्नुव नूरातॊंभत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

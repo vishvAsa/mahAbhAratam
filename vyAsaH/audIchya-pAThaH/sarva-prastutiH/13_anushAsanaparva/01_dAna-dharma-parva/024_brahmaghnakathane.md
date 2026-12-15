@@ -14,6 +14,11 @@ title_full = "024 ब्रह्महत्याके समान पाप
 
 ब्रह्महत्याके समान पापोंका निरूपण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्राह्मणनन्नु हिंसिसदे इद्दरू ब्रह्महत्यादोषवु हेगॆ बरबहुदॆंदु युधिष्ठिरनु केळलु भीष्मनु तन्न अदे प्रश्नॆगॆ व्यासनु उत्तरिसिदुदन्नु हेळिदुदु (1-12).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "024 ब्रह्महत्याके समान पाप
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'O royal son of Bharata's race, it behoveth thee to answer this question of mine truly and in detail. What are those circumstances under which a person may become guilty of Brahmanicide without actually slaying a Brahmana!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “राजन्! भारत! ब्राह्मणनन्नु हिंसिसदिद्दरू यावुदरिंद ब्रह्महत्या दोषवु उंटागुत्तदॆ? इदर कुरितु तत्त्वतः हेळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _युधिष्ठिरने पूछा—_ भरतवंशी नर
 "Bhishma said, 'Formerly, O monarch, I had one day requested Vyasa to explain to me this very subject. I shall now narrate to thee what Vyasa told me on that occasion. Do thou listen to it with undivided attention.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजेंद्र! हिंदॆ नानु व्यासनन्नु आमंत्रिसि इदे प्रश्नॆयन्नु अवनल्लि केळिद्दॆनु. अदन्ने नानु हेळुत्तेनॆ. एकाग्रचित्तनागि केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यासमामन्त्र्य राजेन्द्र पुरा यत् पृष्टवानहम्।  
@@ -92,6 +107,11 @@ _भीष्मजीने कहा—_ राजेन्द्र! पू�
 <details><summary>Ganguli</summary>
 
 Repairing to the presence of Vyasa, I addressed him, saying,--Thou, O great ascetic, art the fourth in descent from Vasishtha. Do thou explain to me this.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“मुने! नीनु वसिष्ठन वंशदल्लि नाल्कनॆयवनागिरुवॆ. ब्राह्मणनन्नु हिंसिसदिद्दरू यावुदरिंद ब्रह्महत्या दोषवुंटागुत्तदॆ ऎन्नुवुदन्नु तत्त्वतः ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -119,6 +139,11 @@ Repairing to the presence of Vyasa, I addressed him, saying,--Thou, O great asce
 What are those circumstances under which one becomes guilty of Brahmanicide without actually slaying a Brahmana,--Thus addressed by me, the son of Parasara's loins, O king, well-skilled 'n the science of morality, made me the following answer, at once excellent and fraught with certainty, Thou shouldst know that man as guilty of Brahmanicide who having of his own will invited a Brahmana of righteous conduct to his house for giving him alms subsequently refuses to give anything to him on the pretence of there being nothing in the house.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! हीगॆ केळलु पराशरशरीरज निपुणनु निःसंशयवू अनुत्तमवू आद धर्मवन्नु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति पृष्टो मया राजन् पराशरशरीरजः।  
@@ -138,6 +163,11 @@ What are those circumstances under which one becomes guilty of Brahmanicide with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“कृशवृत्तियल्लिरुव ब्राह्मणनन्नु स्वयं ताने भिक्षॆगॆंदु आह्वानिसि अवनु बंद नंतर “इल्ल” ऎंदु हेळुववनु ब्रह्मघातियॆंदु तिळियबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +194,11 @@ What are those circumstances under which one becomes guilty of Brahmanicide with
 Thou shouldst, O Bharata, know that man as guilty of Brahmanicide who destroys the means of living of a Brahmana learned in the Vedas and all their branches, and who is freed from attachments to worldly creatures and goods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! यार तंटॆगू होगदे मध्यस्थनागि तन्न वृत्तियल्लिरुव विद्वांस ब्राह्मणन वृत्तियन्नु अपहरिसुव दुर्बुद्धियु ब्रह्मघातियॆंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मध्यस्थस्येह विप्रस्य योऽनूचानस्य भारत।  
@@ -183,6 +218,11 @@ Thou shouldst, O Bharata, know that man as guilty of Brahmanicide who destroys t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वसुधाधिप! बायारिद हसुगळिगॆ नीरन्नु कुडिसुवुदरल्लि विघ्नवन्नुंटुमाडुववनन्नु ब्रह्मघातियॆंदु तिळियबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +249,11 @@ Thou shouldst, O Bharata, know that man as guilty of Brahmanicide who destroys t
 Thou shouldst, O king, know that man to be guilty of Brahmanicide, who causes obstructions in the way of thirsty kine while employed in quenching that thirst. Thou shouldst take that man as guilty of Brahmanicide who, without studying the Srutis that have flowed from preceptor to pupil for ages and ages together, finds fault with the Srutis or with those scriptures that have been composed by the Rishis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रवृत्तवागिरुव श्रुति, अथवा मुनिगळु माडिट्टिरुव संपूर्ण शास्त्रवन्नु अध्ययन माडदे अदन्नु यारु दूषिसुत्तारो अवरु ब्रह्मघातिगळॆंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः प्रवृत्तां श्रुतिं सम्यक् शास्त्रं वा मुनिभिः कृतम्।  
@@ -228,6 +273,11 @@ Thou shouldst, O king, know that man to be guilty of Brahmanicide, who causes ob
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बॆळॆदिरुव रूपसंपन्न मगळु कन्यॆयन्नु सदृश वरनिगॆ यारु कॊडुवुदिल्लवो अवनन्नु ब्रह्मघातियॆंदु तिळियबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +304,11 @@ Thou shouldst, O king, know that man to be guilty of Brahmanicide, who causes ob
 Thou shouldst know that man as guilty of Brahmanicide who does not bestow upon a suitable bride-groom his daughter possessed of beauty and other excellent accomplishments. Thou shouldst know that foolish and sinful person to be guilty of Brahmanicide who inflicts such grief upon Brahmanas as afflict the very core of their hearts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजातियवरिगॆ मर्मगळन्नु बेधिसुव शोकवन्नु तरुव अधर्मनिरत मूढ सुळ्ळुगारनु ब्रह्मघातियॆंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मनिरतो मूढो मिथ्या यो वै द्विजातिषु।  
@@ -273,6 +328,11 @@ Thou shouldst know that man as guilty of Brahmanicide who does not bestow upon a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुड, कुंट अथवा मूर्खन सर्वस्ववन्नू अपहरिसुववनु ब्रह्मघातियॆंदु तिळियबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +359,11 @@ Thou shouldst know that man as guilty of Brahmanicide who does not bestow upon a
 Thou shouldst know that man to be guilty of Brahmanicide who robs the blind, the lame, and idiots of their all. Thou shouldst know that man to be guilty of Brahmanicide who sets fire to the retreats of ascetics or to woods or to a village or a town.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मोहदिंद यारु आश्रम, वन, ग्राम अथवा नगरक्कॆ बॆंकियन्निडुत्तानो अवनु ब्रह्मघातियॆंदु तिळियबेकु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्रमे वा वने वापि ग्रामे वा यदि वा पुरे।  
@@ -308,6 +373,11 @@ Thou shouldst know that man to be guilty of Brahmanicide who robs the blind, the
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘जो मोहवश आश्रम, वन, गाँव अथवा नगरमें आग लगा देता है, उसे भी ब्रह्मघाती ही समझना चाहिये’॥१२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि ब्रह्मघ्नकथन ऎन्नुव इप्पत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

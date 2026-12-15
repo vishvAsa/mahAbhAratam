@@ -14,6 +14,11 @@ title_full = "033 व्यासजीका युधिष्ठिरको 
 
 व्यासजीका युधिष्ठिरको समझाते हुए कालकी प्रबलता बताकर देवासुरसंग्रामके उदाहरणसे धर्मद्रोहियोंके दमनका औचित्य सिद्ध करना और प्रायश्चित्त करनेकी आवश्यकता बनाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+प्रायश्चित्तीयोपाख्यान (1-12)
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,13 @@ title_full = "033 व्यासजीका युधिष्ठिरको 
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Sons and grandsons and brothers and sires and fathers-in-law and preceptors and maternal uncles and grandsires, many high-souled Kshatriyas, many relatives (by marriage), friends, companions, sister's sons, and kinsmen, O grandsire, and many foremost of men coming from diverse countries, have fallen. All these, O grandsire, have been caused to be slain by myself alone, from desire of kingdom. Having caused so many heroic kings who were always devoted to righteousness and all of whom had quaffed Soma in sacrifices, what end shall I attain, O great ascetic!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! पुत्र-पौत्ररु, सहोदररु, तंदॆयरु, मावंदिरु, गुरुगळु, सोदरमावंदिरु, पितामहरु, हागॆये महात्म क्षत्रिय संबंधिगळु, समान वयस्करु, बांधवरु मत्तु भ्रातररु हतरादरु!
+
+पितामह! नाना देशगळिंद बंदु सेरिद्द अनेक मनुष्येंद्ररू कूड नन्न ऒब्बन राज्यलोभदिंदागि हतरादरु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -67,6 +79,11 @@ _युधिष्ठिर बोले—_ पितामह! अकेल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तपोधन! अंथह धर्मनित्य राजरन्नु, सोमवन्नु कुडिदिद्द वीररन्नु संहरिसिद नानु ऎंथह फलवन्नु अनुभविसियेनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्तादृशानहं हत्वा धर्मनित्यान् महीक्षितः।  
@@ -92,6 +109,13 @@ _युधिष्ठिर बोले—_ पितामह! अकेल�
 <details><summary>Ganguli</summary>
 
 Thinking that this earth has been bereft of many lions among kings, all of whom were in the enjoyment of great prosperity, I burn continually to this day.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+श्रीमंतरागिद्द पार्थिवसिंहरिंद हीनगॊंडिरुव ई पृथ्विय कुरितु पुनः पुनः चिंतिसुत्ता संकटदिंद बॆंदुहोगिद्देनॆ.
+
+पितामह! घोरवाद कुलवधॆयन्नू, नूरारु शत्रुगळु मत्तु कोटि-कोटि अन्यरु हतरादुदन्नु नोडि परितपिसुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -129,6 +153,11 @@ Thinking that this earth has been bereft of many lions among kings, all of whom 
 Having witnessed this slaughter of kinsmen and millions of other men, I burn with grief, O grandsire! Oh, what will be the plight of those foremost of ladies who have been deprived of sons, of husbands, and of brothers. Reproaching the Pandavas and the Vrishnis as cruel murderers, those ladies, with emaciated features and plunged in grief, will throw themselves on the earth! Not beholding their sires and brothers and husbands and sons, those ladies, through affliction, casting off their life-breath, will go to the abode of Yama, O foremost of Brahmanas! I have no doubt of this. The course of morality is very subtle. It is plain that we shall be stained with the guilt of slaughtering women for this. Having slain our kinsmen and friends and thereby committed an inexpiable sin, we shall have to fall into hell with heads downwards. O best of men, we shall, therefore, waste our limbs with the austerest of penances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तम्म पुत्ररु मत्तु पतियंदिरिंद विहीनराद ई वरस्त्रीयर अवस्थॆयु एनागुवुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 का नु तासां वरस्त्रीणामवस्थाद्य भविष्यति।  
@@ -149,6 +178,11 @@ Having witnessed this slaughter of kinsmen and millions of other men, I burn wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवर घोर अंत्यक्कॆ कारणराद नम्मन्नु - पांडवरु मत्तु वृष्णिगळन्नु - ऒट्टिगे सेरिसि शपिसुत्ता अवरु कृश-दीनरागि भूमिय मेलॆ बीळुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मानन्तकरान् घोरान् पाण्डवान्‌ वृष्णिसंहतान्।  
@@ -168,6 +202,11 @@ Having witnessed this slaughter of kinsmen and millions of other men, I burn wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजश्रेष्ठ! तंदॆयरु, सहोदररु, पतिगळु, मत्तु पुत्ररन्नु काणदे ई ऎल्ल स्त्रीयरू अवर मेलिन वात्सल्यदिंद तम्म प्रिय प्राणगळन्ने तॊरॆदु यमक्षयक्कॆ होगुत्तारॆ ऎन्नुवुदरल्लि संशयविल्ल! धर्मद सूक्ष्मतॆयन्नु नोडिदरॆ ई स्त्रीवधॆय पापवन्नू नावु पडॆयुत्तेवॆ ऎन्नुवुदु व्यक्तवागुत्तिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -221,6 +260,11 @@ Having witnessed this slaughter of kinsmen and millions of other men, I burn wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुहृदयर ई वधॆयन्नु माडि नावु कॊनॆयिल्लद पापवन्नु माडिद्देवॆ. इदक्कागि नावु नरकदल्लि तलॆकॆळगागि बिद्दिरुत्तेवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद् वयं सुहृदो हत्वा कृत्वा पापमनन्तकम्।  
@@ -249,6 +293,11 @@ Having witnessed this slaughter of kinsmen and millions of other men, I burn wit
 <details><summary>Ganguli</summary>
 
 Tell me, O grandsire, to what mode of life I should betake myself then.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितामह! सत्तम! आदुदरिंद उग्र तपस्सिनिंद ई शरीरगळन्नु तॊरॆयुत्तेवॆ. ई आश्रमगळ विशेषगुणगळन्नु तिळिसु!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -286,6 +335,11 @@ Tell me, O grandsire, to what mode of life I should betake myself then.'"
 Vaisampayana continued, "Hearing these words of Yudhishthira, the Island-born Rishi, having reflected keenly for some time, addressed the son of Pandu as follows:
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “युधिष्ठिरन आ मातन्नु केळि ऋषि द्वैपायननु निपुण बुद्धियिंद समीक्षिसि पांडवनिगॆ इंतॆंदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरस्य तद् वाक्यं श्रुत्वा द्वैपायनस्तदा।  
@@ -316,6 +370,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vyasa said, 'Remembering the duties of a Kshatriya, O king, do not give way to grief. All those Kshatriyas, O bull among Kshatriyas, have fallen in the observance of their proper duties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! क्षत्रियर्षभ! विषादिसबेड! क्षत्रिय धर्मवन्नु स्मरिसिको! ई क्षत्रियरॆल्लरू स्वधर्मानुसारवागिये हतरागिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा विषादं कृथा राजन् क्षत्रधर्ममनुस्मरन्।  
@@ -339,6 +398,11 @@ _व्यासजी बोले—_ राजन्! क्षत्रि�
 <details><summary>Ganguli</summary>
 
 In the pursuit of great prosperity and of great fame on earth, those foremost of men, all of whom were liable to death, have perished through the influence of Time.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथ्विय समग्र राज्यलक्ष्मियन्नू महा यशस्सन्नू आकांक्षिसुत्ता इवरु यमनु विधिसिद कालवु सन्निहितवागुत्तले निधन हॊंदिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -371,6 +435,11 @@ In the pursuit of great prosperity and of great fame on earth, those foremost of
 Thou hast not been their slayer, nor this Bhima, nor Arjuna, nor the twins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु अवरन्नु संहरिसलिल्ल. भीमनागली, अर्जुननागली अथवा नकुल-सहदेवरागली अवरन्नु संहरिसिल्ल. पर्यायधर्मद प्रकार कालनु आ देहिगळ प्राणगळन्नु तॆगॆदुकॊंडिद्दानॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वं हन्ता न भीमोऽयं नार्जुनो न यमावपि।  
@@ -395,6 +464,11 @@ Thou hast not been their slayer, nor this Bhima, nor Arjuna, nor the twins.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारिगॆ तायि-तंदॆयरिल्लवो, यारु यारिगू ऎंदू अनुग्रहमाडुवुदिल्लवो आ प्रजॆगळ कर्मसाक्षी कालनिंद अवरॆल्लरू हतरादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -421,6 +495,11 @@ Thou hast not been their slayer, nor this Bhima, nor Arjuna, nor the twins.
 It is Time that took away their life-breaths according to the great law of change. Time hath neither mother, nor father, nor anybody for whom he is disposed to show any favour. He is the witness of the acts of all creatures. By him have they been taken away. This battle, O bull of Bharata's race, was only an occasion ordained by him. He causes creatures to be slain through the instrumentality of creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! प्राणिगळन्नु प्राणिगळ मूलकवे संहरिसुव ईश्वरीय रूपविरुव कालनिगॆ इदॊंदु केवल निमित्तवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हेतुमात्रमिदं तस्य विहितं भरतर्षभ।  
@@ -445,6 +524,11 @@ It is Time that took away their life-breaths according to the great law of chang
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शुभ-पापकर्मगळिगॆ साक्षियागिरुव, कर्मगळ मूर्तिमत्तागिरुव आ कालने कालांतरदल्लि प्राणिगळिगॆ सुख-दुःखगळ रूपदल्लि कर्मफलगळन्नु नीडुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -476,6 +560,11 @@ It is Time that took away their life-breaths according to the great law of chang
 This is the manner in which it puts forth its irresistible power.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! अवर कर्मगळ कुरितू आलोचिसु! विनाशकार्यगळन्ने माडिद अवरु कालवशरादरु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामपि महाबाहो कर्माणि परिचिन्तय।  
@@ -495,6 +584,11 @@ This is the manner in which it puts forth its irresistible power.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न नियम-व्रतशीलतॆगळन्नादरू गमनिसु. विधियु निन्नंथवनन्नु अधीननन्नागिसि अवर विनाशद कर्मवन्नु माडिसिदॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -526,6 +620,11 @@ This is the manner in which it puts forth its irresistible power.
 Know that Time (in his dealings with creatures) is dependent upon the bond of action and is the witness of all actions good and bad.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बडगियु माडिद यंत्रवु हेगॆ आडिसुववन वशदल्लिद्दु आडिसिदंतॆ आडुत्तिरुत्तदॆयो अदे रीति ब्रह्मनिर्मित ई जगत्तु कालन वशवागि कालवु आडिसिदंतॆये आडुत्तिरुत्तदॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वष्ट्रेव विहितं यन्त्रं यथा चेष्टयितुर्वशे।  
@@ -545,6 +644,11 @@ Know that Time (in his dealings with creatures) is dependent upon the bond of ac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कारणवेनॆंदु तिळियद पुरुषन हुट्टु मत्तु सावुगळु कालद वशदल्लिवॆ. आदुदरिंद अवुगळिगॆ शोक-हर्षगळन्नु ताळुवुदक्कॆ अर्थविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -574,6 +678,11 @@ Know that Time (in his dealings with creatures) is dependent upon the bond of ac
 <details><summary>Ganguli</summary>
 
 It is Time that brings about the fruits, fraught with bliss or woe, of our actions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आदरू इवॆल्लवन्नू नीने माडिरुवॆयॆंब पीडॆयु निन्न मनस्सन्नु कलकिसि पीडिसुत्तिदॆ. अदक्कागि प्रायश्चित्तविदॆ. अदन्नु माडिको!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -610,6 +719,13 @@ Think, O mighty-armed one, of the acts of those Kshatriyas that have fallen. Tho
 And think also how thou hast been forced by the Supreme Ordainer to do such an act (as the slaughter of so many human beings). As a weapon made by a smith or carpenter is under the control of the person that is handling it, and moves as he moves it, similarly this universe, controlled by actions done in Time, moves as those actions move it. Seeing that the births and deaths of creatures take place without any (assignable) cause and in perfect wantonness, grief and joy are perfectly needless. Although this entanglement of thy heart is a mere delusion, still, if it pleaseth thee, O king, perform expiatory rites (for washing thyself free of thy so-called sin). It is heard, O Partha, that the gods and the Asuras fought against each other. The Asuras were the elder, and the gods the younger brothers. Covetous of prosperity, fierce was the battle fought between them. The fight lasted for two and thirty thousand years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! हिंदॆ देवासुरर नडुवॆ नडॆद युद्धद कुरितु केळु. सहोदररागिद्द देवासुररल्लि असुररु हिरियरू देवतॆगळु किरियरू आगिद्दरु.
+
+संपत्तिन कारणदिंदागि अवर नडुवॆ कूड महा युद्धवे नडॆयितु. आ युद्धवु मूवत्तॆरडु साविर वर्षगळ पर्यंत नडॆयितंतॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं तु श्रूयते पार्थ युद्धे देवासुरे पुरा।  
@@ -644,6 +760,11 @@ And think also how thou hast been forced by the Supreme Ordainer to do such an a
 Making the earth one vast expanse of blood, the gods slew the Daityas and gained possession of heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमियन्नु रक्तदल्लिये मुळुगिसि दैत्यरन्नु संहरिसि देवतॆगळु स्वर्गवन्नु पडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकार्णवां महीं कृत्वा रुधिरेण परिप्लुताम्।  
@@ -669,6 +790,11 @@ Making the earth one vast expanse of blood, the gods slew the Daityas and gained
 <details><summary>Ganguli</summary>
 
 Having obtained possession of the earth, a (large) number of Brahmanas, conversant with the Vedas, armed themselves, stupefied with pride, with the Danavas for giving them help in the fight. They were known by the name of Salavrika and numbered eight and eighty thousand.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! वेदपारंगतरागिद्द शालावृकरॆंदु मूरू लोकगळल्लि प्रसिद्धरागिद्द ऎंबत्तॆंटु साविर ब्राह्मणरू दर्पमोहितरागि दानवर सहायार्थवागि अवर पक्षवन्नु सेरिद्दरु. अवरन्नु कूड संहरिसि देवतॆगळु भूमियन्नु पडॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -705,6 +831,11 @@ All of them, however, were slain by the gods.
 Those wicked-souled persons who desire the extinction of virtue and who set sinfulness agoing deserve to be slain even as the furious Daityas were slain by the gods. If by slaying a single individual a family may be saved, or, if by slaying a single family the whole kingdom may be saved, such an act of slaughter will not be a transgression. Sin, O king, sometimes assumes the form of virtue, and virtue sometimes assumes the form of sin. They, however, that are learned, know which is which.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्ममार्गवे संपूर्णवागि कडिदुहोगबेकॆंदु बयसि यारु अधर्मप्रवर्तकरागुत्तारो अंतह दुरात्मरन्नु देवतॆगळु उद्धतराद दैत्यरन्नु हेगो हागॆ संहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मव्युच्छित्तिमिच्छन्तो येऽधर्मस्य प्रवर्तकाः ।  
@@ -729,6 +860,11 @@ Those wicked-souled persons who desire the extinction of virtue and who set sinf
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुलदल्लि ऒब्बनन्नु संहरिसुवुदरिंद उळिद शिष्टरिगॆ क्षेमवुंटागुत्तदॆ ऎंदादरॆ अवनन्नु संहरिसुवुदे युक्तवादुदु. हागॆये ऒंदु कुलवन्नु संहरिसि राष्ट्रवन्नु विपत्तिनिंद पारुमाडबहुदादरॆ अंतह कुलवन्ने विनाशगॊळिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -766,6 +902,11 @@ Those wicked-souled persons who desire the extinction of virtue and who set sinf
 Therefore, console thyself, O son of Pandu, for thou art well versed in the scriptures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! कॆलवॊम्मॆ अधर्मवागि काणुव कार्यवु धर्मकार्यवे आगिरुत्तदॆ. हागॆये धर्मकार्यवागि काणुव कार्यवु अधर्मकार्यवे आगिरबहुदु. अदन्नु विचारिसि तिळिदुकॊळ्ळबेकागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मरूपो धर्मो हि कश्चिदस्ति नराधिप।  
@@ -796,6 +937,11 @@ Therefore, console thyself, O son of Pandu, for thou art well versed in the scri
 Thou hast, O Bharata, only followed the path formerly trodden by the very gods. Men like yourselves never go to hell, O bull of Pandu's race! Comfort these thy brothers and all thy friends, O scorcher of foes!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! भारत! नीनु तिळिदवनु. आदुदरिंद निन्नन्नु नीनु स्थिरगॊळिसिको! हिंदॆ देवतॆगळु हिडिद मार्गवन्ने नीनू कूड अनुसरिसिवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् संस्तम्भयात्मानं श्रुतवानसि पाण्डव।  
@@ -821,6 +967,11 @@ Thou hast, O Bharata, only followed the path formerly trodden by the very gods. 
 He who deliberately engages himself in sinful acts, and committing sinful acts feels no shame but continues the same as before, is called (in the scripture) a great sinner.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवर्षभ! परंतप! हीगिरुवाग नीनु नरकक्कॆ होगुवुदिल्ल. निन्न सहोदररन्नू सुहृदयरन्नू संतयिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हीदृशा गमिष्यन्ति नरकं पाण्डवर्षभ।  
@@ -842,6 +993,11 @@ He who deliberately engages himself in sinful acts, and committing sinful acts f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारु पापभावदिंद कार्यवन्नु प्रारंभिसि अदे पापभावदिंद मुंदुवरॆदु कार्यवन्नु पूर्णगॊळिसिद नंतरवू नाचिकॆपट्टुकॊळ्ळुवुदिल्लवो अंथवनल्लि आ महापापवु संपूर्णवागि प्रतिष्ठितवागिरुत्तदॆ ऎंदु हेळुत्तारॆ. अंथवनिगॆ याव प्रायश्चित्तवू इरुवुदिल्ल. आ पापकर्मिय पापवु स्वल्पवू कडिमॆयागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -877,6 +1033,11 @@ He who deliberately engages himself in sinful acts, and committing sinful acts f
 There is no expiation for him and his sins know no diminution. Thou art born in noble race. Forced by the faults of others, thou hast most unwillingly done this, and having done this thou repentest of it. The Horse-sacrifice, that grand rite, has been indicated as an expiation for thee. Make preparations for that sacrifice, O monarch, and thou shalt be freed from thy sins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनादरो हुट्टिनिंदले शुद्धस्वभावनागिरुवॆ! इतररु माडिद दोषगळिंदागि, निनगिष्टविल्लदिद्दरू, युद्धवॆंब ई कर्मवन्नु नडॆसि, ईग परितपिसुत्तिद्दीयॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं तु शुक्लाभिजातीयः परदोषेण कारितः।  
@@ -902,6 +1063,11 @@ There is no expiation for him and his sins know no diminution. Thou art born in 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! इदक्कॆ अश्वमेध महायज्ञवु प्रायश्चित्तवॆंदु हेळल्पट्टिदॆ. अदन्नु माडु. अदरिंद पापवन्नु कळॆदुकॊळ्ळुवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वमेधो महायज्ञः प्रायश्चित्तमुदाहृतम् ।  
@@ -925,6 +1091,11 @@ There is no expiation for him and his sins know no diminution. Thou art born in 
 <details><summary>Ganguli</summary>
 
 The divine chastiser of Paka, having vanquished his foes with the assistance of the Maruts, gradually performed a hundred sacrifices and became Satakratu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मरुत्तुगळॊंदिगॆ शत्रुगळन्नु जयिसुत्ता मघवान् पाकशासननु, गॆद्दागलॆल्ला ऒंदॊंदु अश्वमेधवन्नु – हागॆ नूरु यागगळन्नु माडि – शत्रुक्रतुवॆंदॆनिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -958,6 +1129,11 @@ The divine chastiser of Paka, having vanquished his foes with the assistance of 
 Freed from sin, possessed of heaven, and having obtained many regions of bliss and great happiness and prosperity, Sakra, surrounded by the Maruts, is shining in beauty, and illuminating all the quarters with his splendour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पापरहितनागि स्वर्गवन्नु जयिसि सुखोदय लोकगळन्नु पडॆदु मरुद्गणगळिंद आवृतनागि शक्रनु दिक्कुगळन्नु बॆळगिसुत्ता शोभिसुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धूतपाप्माजितस्वर्गो लोकान् प्राप्य सुखोदयान्।  
@@ -981,6 +1157,11 @@ Freed from sin, possessed of heaven, and having obtained many regions of bliss a
 <details><summary>Ganguli</summary>
 
 The lord of Sachi is adored in the heavens by the Apsaras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वर्गलोकदल्लि मॆरॆयुत्तिरुव शचीपति विबुधेश्वरनन्नु अप्सरॆयरू, ऋषिगळू मत्तु देवतॆगळू उपासनॆगैयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1007,6 +1188,11 @@ The lord of Sachi is adored in the heavens by the Apsaras.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! नीनू कूड विक्रमदिंद महीपालरन्नु सोलिसि ई वसुंधरॆयन्नु वशपडिसिकॊंडिरुवॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1039,6 +1225,11 @@ The lord of Sachi is adored in the heavens by the Apsaras.
 The Rishis and the other gods all worship him with reverence. Thou hast got the earth through thy prowess. All the kings have been vanquished by thee, O sinless one, through thy prowess. Proceeding with thy friends to their kingdom, O king, install their brothers, sons, or grandsons on their thrones.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! सुहृदयरॊंदिगॆ कूडिकॊंडु निन्निंद हतरादवर राष्ट्र-पुरगळिगॆ होगि अल्लि अवर सहोदररन्नो, पुत्ररन्नो, पौत्ररन्नो, राज्याभिषेक माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां पुराणि राष्ट्राणि गत्वा राजन् सुहृद्‌वृतः।  
@@ -1064,6 +1255,11 @@ The Rishis and the other gods all worship him with reverence. Thou hast got the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बालकरन्नागली गर्भदल्लिरुववरन्नागली राजनन्नागिसुवुदागि संतविसि ऎल्ल प्रजॆगळन्नू रंजिसुत्ता ई वसुंधरॆयन्नु पालिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बालानपि च गर्भस्थान् सान्त्वेन समुदाचरन्।  
@@ -1087,6 +1283,11 @@ The Rishis and the other gods all worship him with reverence. Thou hast got the 
 <details><summary>Ganguli</summary>
 
 Behaving with kindness towards even the children in the womb, make thy subjects glad and happy, and rule the earth. Install on their thrones the daughters of those that have no sons. Women are fond of pleasure and power. Through this means they will castoff their sorrows and become happy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुमारर्यारू इल्लदिद्द राजवंशदल्लि कन्यॆयरिद्दरॆ अवरिगे पट्टाभिषेकवन्नु माडिसु. हीगॆ स्त्रीवर्गद कामनॆगळन्नु पूरैसि अवर शोकवन्नू दूरमाडिदंतागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1119,6 +1320,11 @@ Behaving with kindness towards even the children in the womb, make thy subjects 
 Having comforted the whole empire in this way, O Bharata, adore the gods in a Horse-sacrifice as the virtuous Indra did in days of old.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! हीगॆ सर्वराष्ट्रगळिगू आश्वासनॆयन्नित्तु हिंदॆ विजयी इंद्रनंतॆ अश्वमेधयागवन्नु माडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमाश्वासनं कृत्वा सर्वराष्ट्रेषु भारत।  
@@ -1142,6 +1348,11 @@ Having comforted the whole empire in this way, O Bharata, adore the gods in a Ho
 <details><summary>Ganguli</summary>
 
 It is not proper for us to grieve for those high-souled Kshatriyas, O bull of thy order (that have fallen in battle). Stupefied by the power of the destroyer, they have perished in the observance of the duties of their own order. Thou hast discharged the duties of a Kshatriya and obtained the earth without a thorn in it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियर्षभ! तम्मदे कर्मगळिंद मत्तु कृतांतन बलक्कॆ सिलुकि मोहितराद महात्म क्षत्रियर कुरितु नीनु शोकिसबेकागिल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1169,6 +1380,11 @@ It is not proper for us to grieve for those high-souled Kshatriyas, O bull of th
 Observe thy own duties, O son of Kunti, for then, O Bharata, thou shalt be able to obtain happiness in the other world.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! क्षत्रधर्मद प्रकारवागि दॊरकिरुव ई अकल्मष राज्यवन्नु पडॆदु, इहदल्लि मत्तु परदल्लि श्रेयस्करवागिरुव धर्मदल्लिये नडॆदुको!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवाप्तः क्षत्रधर्मस्ते राज्यं प्राप्तमकण्टकम्।  
@@ -1178,6 +1394,16 @@ Observe thy own duties, O son of Kunti, for then, O Bharata, thou shalt be able 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कुन्तीकुमार! भरतनन्दन! तुमने क्षत्रियधर्मका पालन किया है और इस समय तुम्हें यह निष्कण्टक राज्य मिला है; अतः अब तुम उस धर्मकी ही रक्षा करो, जो मृत्युके पश्चात् सबका कल्याण करनेवाला है॥४८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि प्रायश्चित्तीयोपाख्यान ऎन्नुव मूवत्नाल्कने अध्यायवु.
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि प्रायश्चित्तीयोपाख्यान ऎन्नुव मूवत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

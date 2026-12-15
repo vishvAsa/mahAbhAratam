@@ -14,6 +14,11 @@ title_full = "319 जरा-मृत्युका उल्लंघन क�
 
 जरा-मृत्युका उल्लंघन करनेके विषयमें पञ्चशिख और राजा जनकका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जरामृत्युगळन्नु अतिक्रमिसुव विषयदल्लि जनक मत्तु पंचशिखर संवाद (1-14).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "319 जरा-मृत्युका उल्लंघन क�
 <details><summary>Ganguli</summary>
 
 "Yajnavalkya said, 'Thou hast asked me, O monarch, of that Supreme Brahma which resides in the Unmanifest. Thy question relates to a deep mystery. Listen to me with close attention, O king! Having conducted myself with humility according to the ordinances laid down by the Rishis I obtained the Yajushes, O king, from Surya. Without the austerest penances I formerly adored the heat-giving deity. The puissant Surya, O sinless one, gratified with me, saying,--Solicit thou, O regenerate Rishi, the boon upon which thou hast set thy heart, however, difficult it may be of acquisition, I shall, with cheerful Soul, grant it to thee. It is very difficult to incline me to grace! Bowing unto him with a bend of my head, that foremost of heat-giving luminaries was addressed by me in these words, I have no knowledge of the Yajushes. I desire to know them without loss of time!--The holy one, thus solicited, told me,--I shall impart the Yajushes unto thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भरतर्षभ! महा ऐश्वर्यवन्नागली धनवन्नागली अथवा दीर्घ आयुष्यवन्नागली पडॆद बळिक मनुष्यनु हेगॆ मृत्युवन्नु दाटबल्लनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -57,6 +67,11 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 <details><summary>Ganguli</summary>
 
 Made up of the essence of speech, the goddess Saraswati will enter into thy body. The deity then commanded me to open my mouth. I did as I was commanded. The goddess Saraswati then entered into my body, O sinless one. At this, I began to burn. Unable to endure the pain I plunged into a stream. Not understanding that what the high-souled Surya had done for me was for my good, I became even angry with him. While I was burning with the energy of the goddess, the holy Surya told me,--Do thou endure this burning sensation for only a little while. That will soon cease and thou wilt be cool. Indeed I became cool. Seeing me restored to ease, the Maker of light said unto me,--The whole Vedas, with even those parts that are regarded as its appendix, together with the Upanishads, will appear in thee by inward light, O regenerate one! The entire Satapathas also thou wilt edit, O foremost of regenerate ones. After that, thy understanding will turn to the path of Emancipation. Thou wilt also attain to that end which is desirable and which is coveted by both Sankhyas and Yogins!--Having said these words unto me, the divine Surya proceeded to the Asta hills. Hearing his last words, and after he had departed from the spot where I was, I came home in joy and then remembered the goddess Saraswati. Thought of by me, the auspicious Saraswati appeared instantly before my eyes, adorned with all the vowels and the consonants and having placed the syllable Om in the van, I then, according to the ordinance, offered unto the goddess the usual Arghya, and dedicated another to Surya, that foremost of all heat-giving deities. Discharging this duty I took my seat, devoted to both those deities. Thereupon, the entire Satapatha Brahmanas, with all their mysteries and with all their abstracts as also their appendices, appeared of themselves before my mental vision, at which I became filled with great joy. I then taught them to a hundred good disciples and thereby did what was disagreeable to my high-souled maternal uncle (Vaisampayana) with the disciples gathered round him. Then shining in the midst of my disciples like the Sun himself with his rays, I took the management of the Sacrifice of thy high-souled sire, O king. In that Sacrifice a dispute arose between me and my maternal uncle as to who should be permitted to appropriate the Dakshina that was paid for the recitation of the Vedas. In the very presence of Devala, I took half of that Dakshina (the other half going to my maternal uncle).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महा तपस्सिनिंदागलि अथवा कर्मगळिंदागली अथवा वेदशास्त्रगळ अध्ययनदिंदागली, रसायनगळ प्रयोगदिंदागली अथवा बेरॆ यावुदरिंदागली मनुष्यनु जरा-मृत्युगळिंद तप्पिसिकॊळ्ळबल्लने?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -97,6 +112,11 @@ Thy sire and Sumantra and Paila and Jaimini and other articles all acquiesced in
 'I had thus got from Surya the five times ten Yajushes, O monarch. I then studied the Puranas with Romaharshan. Keeping before me those (original) Mantras and the goddess Saraswati I, then, O king, aided by the inspiration of Surya, set myself to compile the excellent Satapatha Brahmanas, and succeeded in achieving the task never before undertaken by any one else. That path which I had desired to take has been taken by me and I have also taught it to my disciples.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद भिक्षु पंचशिख मत्तु जनकर संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -124,6 +144,11 @@ Indeed, the whole of those Vedas with their abstracts have been imparted by me t
 What is Varuna? What is Knowledge? What is Object of knowledge? What is Unintelligent? What is Intelligent? Who is Kah? Who is possessed of the principle of change? Who is not possessed of the same? What is he that devours the Sun and what is the Sun? What is Vidya and what is Avidya? What is Immobile and what Mobile? What is without beginning, what is Indestructible, and what is Destructible? These were the excellent questions put to me by that foremost of Gandharvas. After king Viswavasu, that foremost of Gandharvas, had asked me these questions one after another, I answered them properly. At first, however, I told him, Wait for a brief space of time, till I reflect on thy questions! So be it, Gandharva said, and sat in silence. I then thought once again of the goddess Saraswati in my mind. The replies then to those questions naturally arose in my mind like butter from curds. Keeping in view the high science of inferential ratiocination, I churned with my mind, O monarch, the Upanishads and the supplementary scriptures relating to the Vedas. The fourth science then that treats of Emancipation, O foremost of kings, and on which I have already discoursed to thee, and which is based upon the twenty-fifth, viz., Jiva, I then expounded to him. Having said all this, O monarch, to king Viswavasu, I then addressed him, saying, Listen now to the answers that I give unto the several questions that thou hast put to me.
 
 I now turn to the question, which, O Gandharva, thou askest, viz., What is Universe and what is not-universe? The Universe is Unmanifest and original Prakriti endued with the principles of birth and death which are terrible (to those that are desirous of Emancipation). It is, besides, possessed of the three attributes (of Sattwa, Rajas, and Tamas), in consequence of its producing principles all of which are fraught with those attributes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विदेहद राजा जनकनु महर्षि वेदवित्तम पंचशिखनन्नु कॆलवु धर्मार्थसंशयिक प्रश्नॆगळन्नु केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -159,6 +184,11 @@ That which is Not-universe is Purusha divested of all attributes. By Aswa and As
 The Immobile is Purusha, for without himself undergoing modifications he assists at Creation and Destruction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! याव नडतॆयिंद तपस्सु अथवा बुद्धि अथवा कर्म अथवा वेदाध्ययनन – मुप्पु मत्तु सावुगळन्नु उल्लंघिसलु साध्यवागुत्तदॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केन वृत्तेन भगवन्नतिक्रामेज्जरान्तकौ ।  
@@ -182,6 +212,11 @@ The Immobile is Purusha, for without himself undergoing modifications he assists
 <details><summary>Ganguli</summary>
 
 (According to a different system of philosophy) that which is Vedya is Prakriti; while that which is Avedya is Purusha. Both Prakriti and Purusha are said to be unintelligent, stable, indestructible, unborn, and eternal, according to the conclusions arrived at by philosophers conversant with the topics included in the name of Adhyatma. In consequence of the indestructibility of Prakriti in the matter of Creation, Prakriti, which is unborn, is regarded as not subject to decay or destruction. Purusha, again, is indestructible and unchangeable, for change it has none. The attributes that reside in Prakriti are destructible, but not Prakriti herself. The learned, therefore, call Prakriti indestructible. Prakriti also, by undergoing modifications, operates as the cause of Creation. The created results appear and disappear, but not original Prakriti. Hence also is Prakriti called indestructible.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई प्रश्नॆगॆ परोक्षज्ञानि पंचशिखनु वैदेहनिगॆ उत्तरिसिदनु: “मुप्पु मत्तु मृत्युगळिंद तप्पिसिकॊळ्ळलु साध्यविल्ल. आदरॆ अवुगळिंद निवृत्तियागुवुदिल्ल ऎन्नुवुदू इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -215,6 +250,11 @@ They are endued with wisdom that behold both these as truly one and the same. Fr
 "Viswavasu then said, 'Thou hast, O foremost of Brahmanas, said that Jiva-soul is indestructible and truly undistinguished from the Supreme Soul. This, however, is difficult to understand. It behoveth thee to once more discourse on this topic to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिनगळु, मासगळु मत्तु क्षणगळु चलिसुत्तले इरुत्तवॆ. यावुवू हिंदिरुगि बरुवुदिल्ल. आदरॆ दीर्घकालद नंतर मनुष्यनु शाश्वत मोक्षमार्गवन्नु आश्रयिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्यहानि निवर्तन्ते न मासा न पुनः क्षपाः।  
@@ -239,6 +279,11 @@ They are endued with wisdom that behold both these as truly one and the same. Fr
 <details><summary>Ganguli</summary>
 
 I have heard discourses on this subject from Jaigishavya, Aista, Devala, the regenerate sage Parasara, the intelligent Varshaganya, Bhrigu, Panchasikha Kapila, Suka, Gautama, Arshtisena, the high-souled Garga, Narada, Asuri, the intelligent Paulastya, Sanatkumara, the high-souled Sukra, and my sire Kasyapa. Subsequently I heard the discourses of Rudra and the intelligent Viswarupa, of several of the deities, of the Pitris. and the Daityas. I have acquired all that they say, for they generally discourse that eternal object of all knowledge. I desire, however, to hear what thou mayst say on those topics with the aid of thy intelligence. Thou art the foremost of all persons, and a learned lecturer on the scriptures, and endued with great intelligence. There is nothing that is unknown to thee. Thou art an ocean of the Srutis, as described, O Brahmana, in the world of both the deities and Pitris. The great Rishis residing in the region of Brahma say that Aditya himself, the eternal lord of all luminaries, is thy preceptor (in the matter of this branch of knowledge). O Yajnavalkya, thou hast obtained the entire science, O Brahmana, of the Sankhyas, as also the scriptures of the Yogins in particular. Without doubt, thou art enlightened, fully conversant with the mobile immobile universe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नदिय प्रवाहवु वस्तुगळन्नु तेलिसिकॊंडु होगुवंतॆ सर्वप्राणिगळन्नू विनाशगॊळिसुव कालनु तन्न प्रवाहदल्लि प्राणिगळन्नु ऒय्युत्तिरुत्तानॆ. मुप्पु मत्तु सावुगळॆंब मॊसळॆगळिंद कूडिरुव मत्तु नौकॆयिल्लद कालसमुद्रदल्लि मुळुगुत्तिरुव जीवनन्नु यारू पारुमाडलाररु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -288,6 +333,11 @@ I desire to hear thee discourse on that knowledge, which may be likened to clari
 "Viswavasu said, 'O puissant one, thou hast duly and adequately discoursed on that which is the origin of all the deities and which is productive of Emancipation. Thou hast said what is true and excellent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई जीवक्कॆ तन्नदॆंबुदु यावुदू इल्ल. इदु बॆरॆ यारिगू सेरिल्ल. दारिहोकरु ऒंदॆडॆयल्लि सेरुवंतॆ पत्नि मत्तु इतर बंधुगळु जीवनॊंदिगॆ सेरिकॊंडिरुत्तारॆ. आदरॆ इदूवरॆगॆ यारू यारॊडनॆयू अंत्यविल्लद सहवासवन्नु माडिकॊंडिरुवुदु इल्लवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैवास्य कश्चिद् भवति नासौ भवति कस्यचित् ॥ ९ ॥  
@@ -322,6 +372,11 @@ I desire to hear thee discourse on that knowledge, which may be likened to clari
 May inexhaustible blessings always attend thee, and may thy mind be ever united with intelligence!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गाळियु मेघसंकुलगळन्नु हेगो हागॆ कालनु जीविगळन्नु तन्न चक्रदल्लि सिलुकिसि कालाग्नियल्लि बेयिसि अनंतर ऎल्लॆल्लिगो ऎसॆदुबिडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षिप्यन्ते तेन तेनैव निष्टनन्तः पुनः पुनः।  
@@ -347,6 +402,11 @@ May inexhaustible blessings always attend thee, and may thy mind be ever united 
 "Yajnavalkya continued, 'Having said those words, the prince of Gandharvas proceeded towards heaven, shining in resplendence of beauty. Before leaving me, the high-souled one duly honoured me by taking the accustomed turns round my person, and I looked upon him, highly pleased. He inculcated the science he had obtained from me unto those celestials that dwell in the regions of Brahman and other deities, unto those that dwell on Earth, unto also the denizens of the nether regions, and unto them that had adopted the path of Emancipation, O king. The Sankhyas are devoted to the practices of their system. The Yogins are devoted to the practices inculcated by their system. Others there are that are desirous of achieving their Emancipation. Unto these latter this science is productive of visible fruits, O lion among king. Emancipation flows from Knowledge. Without Knowledge it can never be attained. The wise have said it, O monarch. Hence, one should strive one's best for acquiring true Knowledge in all its details, by which one may succeed in freeing oneself from birth and death. Obtaining knowledge from a Brahmana or a Kshatriya or Vaisya or even a Sudra who is of low birth, one endued with faith should always show reverence for such knowledge. Birth and death cannot assail one that is endued with faith. All orders of men are Brahmanas. All are sprung from Brahma. All men utter Brahma. Aided by an understanding that is derived from and directed to Brahma. I inculcated this science treating of Prakriti and Purusha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलशालिगळागिरलि, दुर्बलरागिरलि, कुब्जरागिरलि, दॊड्डदेहदवरागिरलि जीविगळन्नु तोळगळंतिरुव जरा-मृत्युगळु तिंदुहाकुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरामृत्यू हि भूतानां खादितारौ वृकाविव।  
@@ -370,6 +430,11 @@ May inexhaustible blessings always attend thee, and may thy mind be ever united 
 <details><summary>Ganguli</summary>
 
 Indeed, this whole universe is Brahma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ इरुववॆल्लवू अशाश्वतवागिरुवा नित्यनाद आत्मनु हुट्टिदरॆ ऎकॆ संतोषपडबेकु? मत्तु सत्तरॆ एकॆ दुःखिसबेकु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -409,6 +474,11 @@ From the mouth of Brahma sprung the Brahmanas; from his arms, sprung the Kshatri
 "Bhishma continued--Thus instructed by the intelligent Yajnavalkya the king of Mithila became filled with joy. The king honoured that foremost of ascetics by walking round his person. Dismissed by the monarch, he departed from his court. King Daivarati, having obtained the knowledge of the religion of Emancipation, took his seat, and touching a million of kine and a quantity of gold and a measure of gems and jewels, gave them away unto a number of Brahmanas. Installing his son in the sovereignty of the Videhas, the old king began to live, adopting the practices of the Yatis. Thinking mainly of all ordinary duties and their derelictions (as laid down in the scriptures), the king began to study the science of the Sankhyas and the Yogins in their entirety. Regarding himself to be Infinite, he began to reflect on only the Eternal and Independent One. He cast off all ordinary duties and their derelictions, Virtue and Vice, Truth and Falsehood, Birth and Death, and all other things appertaining to the principles produced by Prakriti. Both Sankhyas and Yogins, agreeably to the teachings of their sciences, regard this universe to be due to the action of the Manifest and the Unmanifest. The learned say that Brahma is freed from good and evil, is self-dependent, the highest of the high, Eternal, and Pure. Do thou, therefore, O monarch, become Pure! The giver, the receiver of the gift, the gift itself, and that which is ordered to be given away, are all to be deemed as the unmanifest Soul. The Soul is the Soul's one possession. Who, therefore, can be a stranger to one? Do thou think always in this way. Never think otherwise. He who does not know what is Prakriti possessed of attributes and what is Purusha transcending attributes, only he, not possessed as he is of knowledge, repairs to sacred waters and performs sacrifices. Not by study of the Vedas, not by penances, not by sacrifices O son of Kuru, can one attain to the status of Brahma. Only when one succeeds in apprehending the Supreme or Unmanifest, one comes to be regarded with reverence. They who wait upon Mahat attain to regions of Mahat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु यारु? ऎल्लिंद बंदॆनु? ऎल्लिगॆ होगुत्तेनॆ? नानु यारिगॆ संबंधिसिदवनु? नानीग ऎल्लिद्देनॆ? पुनः ऎल्लि हुट्टुत्तेनॆ? इवॆल्लवन्नू यॊचिसिदरॆ यारिगोस्कर एकॆ शोकिसबेकु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुतोऽहमागतः कोऽस्मि क्व गमिष्यामि कस्य वा।  
@@ -436,6 +506,11 @@ They who wait upon Consciousness, attain to the spot that belongs to Consciousne
 [^g12_12_319_7_n1]: Literally, 'these are not obstacles by external nature,' and are therefore irremovable by personal exertion of the ordinary kind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ज्ञानिगळल्लदे बेरॆ यारु ताने स्वर्ग अथवा नरकवन्नु नोडिद्दारॆ? आदरॆ आगमगळन्नु उल्लंघिसिददे दानमाडबेकु मत्तु यजिसबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रष्टा स्वर्गस्य कोऽन्योऽस्ति तथैव नरकस्य च।  
@@ -445,6 +520,11 @@ They who wait upon Consciousness, attain to the spot that belongs to Consciousne
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो शुभ और अशुभ कर्म करता है, उसके सिवा दूसरा कौन ऐसा है जो उन कर्मोंके फलस्वरूप स्वर्ग और नरकका दर्शन एवं उपभोग करेगा; अतः शास्त्रकी आज्ञाका उल्लंघन न करते हुए सब लोगोंको दान और यज्ञ आदि सत्कर्म करते रहना चाहिये॥१५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि पंचशिखजनकसंवाद ऎन्नुव मुन्नूराएळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "130 दुर्योधनके षड्\u200cयन्त्�
 
 दुर्योधनके षड्‌यन्त्रका सात्यकिद्वारा भंडाफोड़, श्रीकृष्णकी सिंहगर्जना तथा धृतराष्ट्र और विदुरका दुर्योधनको पुनः समझाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तायिय मातन्नु केळि कोपगॊंडु पुनः सभात्याग माडिद दुर्योधननु तन्न आप्तरॊंदिगॆ समालोचनॆमाडि कृष्णनन्ने सॆरॆहिडियलु योचिसिदुदु (1-8). सन्नॆगळन्नु अर्थमाडिकॊळ्ळुव सात्यकियु अवर इंगितवन्नु तिळिदु कृतवर्मनिगॆ सेनॆयन्नु सिद्धमाडि द्वारदल्लिरुवंतॆ हेळि सभॆगॆ बंदु कृष्णनिगू विदुर-धृतराष्ट्ररिगू अवर योजनॆयन्नु तिळिसिदुदु (9-16). आग विदुरनु धृतराष्ट्रनिगॆ कृष्णन निजस्वरूपवन्नु वर्णिसिदुदु (17-22). “ई दुर्योधनननिगॆ मत्तु इतर ऎल्लरिगू एनु माडबेकॆंदु बयसिरुवरो अदन्नु माडलु ऒप्पिगॆयन्नु कॊडुत्तेनॆ.” ऎंदु कृष्णनु हेळलु (23-29) धृतराष्ट्रनु दुर्योधननन्नु करॆयिसि “कैयल्लि हिडिदिट्टुकॊळ्ळलारद गाळियंतॆ, कैयिंद मुट्टलागद शशियंतॆ, तलॆयल्लि हॊरलिक्कागद भूमियंतॆ केशवनन्नु बलवन्नुपयोगिसि हिडियलिक्कागुवुदिल्ल!” ऎंदु ऎच्चरिसिदुदु (30-39). विदुरनू दुर्योधननिगॆ कृष्णनु यारु मत्तु अवन पराक्रमवेनॆंदु तिळिसिदुदु (40-52).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "130 दुर्योधनके षड्\u200cयन्त्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “तायियु हेळिद अर्थवत्ताद मातुगळन्नु अनादरिसि पुनः सिट्टिनिंद अवनु हॊरटु अकृतात्मर बळि होदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -54,6 +64,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग सभॆयिंद निर्गमिसि कौरवनु जूजुकोर राज सौबल शकुनियॊडनॆ मंत्रालोचनॆ माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सभाया निर्गम्य मन्त्रयामास कौरवः।  
@@ -77,6 +92,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Disregarding these words of grave import, spoken by his mother, Duryodhana went away, in anger, from that place to the presence of wicked persons. And wending away from the court, the Kuru prince began to consult with Suvala's royal son, Sakuni, most clever in dice. And this was the resolution which Duryodhana and Karna and Suvala's son Sakuni, with Dussasana as their fourth, arrived at, 'This Janardana, quick in action, seeketh, with the king Dhritarashtra and Santanu's son, to seize us first.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधन, कर्ण, सौबल शकुनि मत्तु दुःशासन ई नाल्वर नडुवॆ ई चर्चॆयायितु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -104,6 +124,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 We, however, shall forcibly seize this tiger among men, Hrishikesa, first, like Indra forcibly seizing Virochana's son (Vali).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“क्षिप्रकारी जनार्दननु राज धृतराष्ट्र मत्तु शांतनवन सहायदिंद नम्मन्नु सॆरॆहिडियुव मॊदलु नावे इंद्रनु वैरोचनियन्नु हेगो हागॆ बलवन्नुपयोगिसि सोलिसि पुरुषव्याघ्र हृषीकेशनन्नु बंधिसोण!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -138,6 +163,11 @@ We, however, shall forcibly seize this tiger among men, Hrishikesa, first, like 
 Hearing that this one of Vrishni's race hath been seized, the Pandavas will lose their heart and become incapable of exertion, like snakes whose fangs have been broken. This mighty-armed one is, indeed, the refuge and protection of them all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वार्ष्णेयनु बंधियादुदन्नु केळि हतचेतसराद पांडवरु हल्लु मुरिद हाविनंतॆ निरुत्साहिगळागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा गृहीतं वार्ष्णेयं पाण्डवा हतचेतसः।  
@@ -162,6 +192,11 @@ Hearing that this one of Vrishni's race hath been seized, the Pandavas will lose
 <details><summary>Ganguli</summary>
 
 If this grantor of wishes, this bull of all the Satwatas, be confined, the Pandavas with the Somakas will become depressed and incapable of any exertion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ ई महाबाहुवु अवरॆल्लरिगॆ नॆरळु मत्तु रक्षॆ. सर्वसात्वतर वरद ई ऋषभनन्नु सॆरॆहिडिदरॆ सोमकरॊंदिगॆ पांडवरु निरुद्यमरागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -194,6 +229,11 @@ If this grantor of wishes, this bull of all the Satwatas, be confined, the Panda
 <details><summary>Ganguli</summary>
 
 Therefore, disregarding Dhritarashtra's cries, we will seize even here this Kesava, who is quick in action, and then fight with the foe.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद ई क्षिप्रकारिणी केशवनन्नु नावे, धृतराष्ट्रनु कूगाडिदरू, बंधिसिट्टु, शत्रुगळ मेलॆ आक्रमण माडोण!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -234,6 +274,11 @@ After those sinful men of wicked souls had come to this sinful resolution, highl
 And Satyaki addressed Kritavarman, saying, 'Array the troops soon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सन्नॆगळन्नु अर्थमाडिकॊळ्ळुव कवि सात्यकियु आ पापि दुष्टचेतसर अभिप्रायवन्नु कूडले तिळिदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां पापमभिप्रायं पापानां दुष्टचेतसाम् ॥ ९ ॥  
@@ -260,6 +305,11 @@ And Satyaki addressed Kritavarman, saying, 'Array the troops soon.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदक्कागि हॊरबंदु हत्तिरदल्लि निंतिद्द हार्दिक्य कृतवर्मनिगॆ हेळिदनु: “बेगने सेनॆयन्नु सिद्धगॊळिसु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -294,6 +344,11 @@ And Satyaki addressed Kritavarman, saying, 'Array the troops soon.
 And accoutred in mail and with thy troops arrayed for battle, wait thou at the entrance of the court, till I represent this matter unto Krishna, unwearied by exertion.' Saying this, that hero re-entered the court, like a lion entering a mountain-cave.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु अक्लिष्टकर्मिगॆ हेळुवुदरॊळगॆ नीनु सन्नद्ध सेनॆयन्नु सभाद्वारदल्लि तंदु निल्लिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावदाख्याम्यहं चैतत्‌ कृष्णायाक्लिष्टकारिणे ।
@@ -317,6 +372,11 @@ And accoutred in mail and with thy troops arrayed for battle, wait thou at the e
 <details><summary>Ganguli</summary>
 
 And he (first) informed the high-souled Kesava and then Dhritarashtra, and then Vidura of that conspiracy. And having informed them of that resolution, he laughingly said, 'These wicked men intended to commit an act here, that is disapproved by the good from consideration of virtue, profit, and desire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सिंहवु गिरिगुहॆयन्नु प्रवेशिसुवंतॆ आ वीरनु सभॆयन्नु प्रवेशिसि अवर अभिप्रायवन्नु महात्म केशवनिगॆ हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -348,6 +408,13 @@ And he (first) informed the high-souled Kesava and then Dhritarashtra, and then 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्र-विदुररिगू इदन्नु हेळिदनु. अवर उपायद कुरितु हेळि नसुनगुत्ता हेळिदनु:
+
+“ई मूढरु इल्लि साधुगळु निषेधिसुव, धर्म-अर्थ-कामगळिगॆ सल्लद कॆलसवन्नु माडलु बयसुत्तिद्दारॆ. आदरॆ अवरु अदन्नु ऎंदू साधिसराररु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +453,11 @@ And he (first) informed the high-souled Kesava and then Dhritarashtra, and then 
 They will, however, never be able to actually achieve it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मूढरु पापात्मरु ऒंदागि क्रोधलोभवशानुगरागि, काम मत्तु सिट्टिनिंद धर्षितरागि माडबारदुदन्नु माडलु हॊरटिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा विकुर्वते मूढाः पापात्मानः समागताः ॥ १५ ॥  
@@ -422,6 +494,11 @@ They will, however, never be able to actually achieve it.
 These fools of sinful souls assembled together, these wretches overwhelmed by lust, anger and yielding themselves up to wrath and covetousness, are about to perpetrate a highly unbecoming deed. Those wretches of little understanding and desirous of seizing the lotus-eyed, are like idiots and children desiring to seize a blazing fire by means of their garments.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई अल्पचेतसरु उत्तरीयदल्लि उरियुत्तिरुव बॆंकियन्नु हिडिदिट्टुकॊळ्ळलु प्रयत्निसुव बालकरंतॆ ई पुंडरीकाक्षनन्नु सॆरॆहिडियलु हॊरटिद्दारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमं हि पुण्डरीकाक्षं जिघृक्षन्त्यल्पचेतसः ॥ १६ ॥  
@@ -453,6 +530,13 @@ These fools of sinful souls assembled together, these wretches overwhelmed by lu
 <details><summary>Ganguli</summary>
 
 Hearing these words of Satyaki, Vidura, endued with great foresight, said these words unto the mighty-armed Dhritarashtra in the midst of the Kurus, 'O king, O chastiser of foes, the hour of all thy sons is come, for they are endeavouring to perpetrate a highly infamous act, however incapable they may be of actually accomplishing it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सात्यकिय आ मातन्नु केळि दीर्घदर्शि विदुरनु कुरुसंसदियल्लि महाबाहु धृतराष्ट्रनिगॆ हेळिदनु.
+
+“राजन्! परंतप! निन्न मक्कळॆल्लरिगू कॊनॆय गळिगॆयु बंदुबिट्टिदॆ! अशक्यरागिद्दरू अयशस्सन्नु तरुव कॆलसवन्नु माडलु उद्युक्तरागिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -492,6 +576,13 @@ Hearing these words of Satyaki, Vidura, endued with great foresight, said these 
 Alas, united together they desire to vanquish this younger brother of Vasava, and seize this lotus-eyed one.
 
 Indeed, encountering this tiger among men, this invincible and irresistible one, they will all perish like insects in a blazing fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरू ऒंदागि ई वासवन अनुज पुंडरीकाक्षन मेलॆ अक्रमण माडि सॆरॆहिडियलु बयसुत्तिद्दारल्ल!
+
+बॆंकिय बळि होगलु पतंगगळिगॆ हेगॆ असाध्यवो हागॆ ई पुरुष शार्दूल, अप्रधृष्य, दुरासदन बळिहोगलू अवरिगॆ साद्यविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -536,6 +627,11 @@ Indeed, encountering this tiger among men, this invincible and irresistible one,
 If Janardana wisheth, he can send all of them, even if they fight in a body, unto the abode of Yama, like an enraged lion dispatching a herd of elephants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनार्दननु बयसिदरॆ प्रयत्निसुत्तिरुव इवरॆल्लरन्नू कृद्ध सिंहवु मृगगळन्नु हेगो हागॆ यमसादनक्कॆ कळुहिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयमिच्छन्‌ हि तान्‌ सर्वान् युध्यमानाञ्जनार्दनः ॥ २१ ॥  
@@ -566,6 +662,11 @@ If Janardana wisheth, he can send all of them, even if they fight in a body, unt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ कृष्णनु ई निंदनीय कॆसलवन्नु ऎंदू माडुवुदिल्ल. ई अच्युत पुरुषोत्तमनु धर्मवन्नु दाटुववनल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -738,6 +839,13 @@ This best of persons, of unfading glory, will never deviate from virtue.'
 After Vidura had said these words, Kesava, casting his eyes on Dhritarashtra, said in the midst of those well-meaning persons, who listen to others' words, 'O king, if these (men) desire to chastise me by using violence, permit them to chastise me. O monarch, as regards my chastising them, for I dare chastise all of them together that are so excited with rage, I will not, however, perpetrate any sinful and censurable act.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हीगॆ हेळलु केशवनु, धृतराष्ट्रनन्नु नोडि, सुहृदयरु केळुवंतॆ ई मातुगळन्नाडिदनु.
+
+“राजन्! पार्थिव! इवरु तम्म बलवन्नुपयोगिसि नन्न सॆरॆहिडिय बयसिदरॆ अवरिगॆ अदन्नु माडुवुदक्कॆ बिडु. अवरन्नु नानु एनु माडबेकॆंदु ननगॆ तिळिदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुरेणैवमुक्ते तु केशवो वाक्यमब्रवीत् ॥ २३ ॥  
@@ -773,6 +881,11 @@ After Vidura had said these words, Kesava, casting his eyes on Dhritarashtra, sa
 Coveting the possessions of the Pandavas, thy sons will lose their own.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवरॆल्लरू सिट्टागि महा उत्साहदिंद आक्रमण माडलु बंदरू नानु निंदनीय पाप कर्मवन्नु ऎंदू माडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतान् हि सर्वान् संरब्धान् नियन्तुमहमुत्सहे ॥ २५ ॥  
@@ -802,6 +915,11 @@ Coveting the possessions of the Pandavas, thy sons will lose their own.
 <details><summary>Ganguli</summary>
 
 If they desire to perpetrate such a deed, Yudhishthira's object will then be (easily) accomplished, for, this very day, O Bharata, seizing these with all that follow them, I can make them over to the sons of Pritha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवरद्दन्नु हिडिदिट्टुकॊंडु निन्न मक्कळु तम्मद्दन्नू कळॆदुकॊळ्ळुत्तारॆ. आदरॆ इदन्ने माडलु अवरु इच्छिसिदरॆ, युधिष्ठिरन कॆलसवु मुगिदंतॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -840,6 +958,11 @@ If they desire to perpetrate such a deed, Yudhishthira's object will then be (ea
 What is there that is difficult of attainment by me?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ भारत! राजन्! इंदे नानु इवरन्नु मत्तु इवरन्नु अनुसरिसि बरुववरन्नु हिडिदु पार्थरिगॆ कॊडबहुदु. ननगॆ यावुदु असाध्यवादुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्यैव ह्यहमेनांश्च ये चैनाननु भारत ॥ २७ ॥  
@@ -869,6 +992,11 @@ What is there that is difficult of attainment by me?
 <details><summary>Ganguli</summary>
 
 I will not, however, O Bharata, commit in thy presence, O great monarch, any such censurable deed, that can proceed only from wrath and a sinful understanding.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ भारत! महाराज! निन्न सन्निधियल्लि कोप मत्तु पापबुद्धियल्लि हुट्टुव ई निंदनीय कॆलसवन्नु माडुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -902,6 +1030,11 @@ I will not, however, O Bharata, commit in thy presence, O great monarch, any suc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! भारत! ई दुर्योधनननिगॆ मत्तु इतर ऎल्लरिगू एनु माडबेकॆंदु बयसिरुवरो अदन्नु माडलु ऒप्पिगॆयन्नु कॊडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष दुर्योधनो राजन् यथेच्छति तथास्तु तत् ॥ २९ ॥  
@@ -929,6 +1062,11 @@ I will not, however, O Bharata, commit in thy presence, O great monarch, any suc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि धृतराष्ट्रनु विदुरनिगॆ हेळिदनु: “आ पापि, राज्यलुब्ध सुयोधननन्नु अवन मित्ररु, अमात्यरु, सोदररु मत्तु अनुयायिगळॊंदिगॆ बेगनॆ करॆदुकॊंडु बा! अवरन्नु दारिगॆ तरलु मत्तॊम्मॆ प्रयत्निसोण.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -975,6 +1113,11 @@ Let it be, O king, as this Duryodhana desireth. I give permission, O monarch, to
 'Thus addressed by Dhritarashtra, Kshattri once more caused unwilling Duryodhana to enter the court with his brothers, and surrounded by the kings (that followed him).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग क्षत्तनु बेडवंतिद्द, राजरिंद सुत्तुवरॆयल्पट्टिद्द दुर्योधननन्नु अवन सहोदररॊंदिगॆ सभॆगॆ प्रवेशगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनं क्षत्ता पुनः प्रावेशयत् सभाम्।  
@@ -1000,6 +1143,11 @@ Let it be, O king, as this Duryodhana desireth. I give permission, O monarch, to
 King Dhritarashtra then addressed Duryodhana, surrounded by Karna and Dussasana and all those kings, saying, 'O wretch of accumulated sins, having for thy allies men of despicable acts, infamous is the deed that thou, uniting with sinful friends, seekest to do.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजा धृतराष्ट्रनु कर्ण-दुःशासनरॊडनिद्द, राजरिंद सुत्तुवरॆयल्पट्टिद्द दुर्योधननिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ दुर्योधनं राजा धृतराष्ट्रोऽभ्यभाषत।  
@@ -1019,6 +1167,11 @@ King Dhritarashtra then addressed Duryodhana, surrounded by Karna and Dussasana 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“क्रूरि! पापभूयिष्ठ! क्षुद्रकर्मिगळ सहायदिंद, पापिगळॊंदिगॆ पाप कर्मवन्नॆसगलु बयसुत्तिद्दीयॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1046,6 +1199,11 @@ King Dhritarashtra then addressed Duryodhana, surrounded by Karna and Dussasana 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कुलपांसन! अशक्यवादरू अयशस्सन्नु तरुव, साधुगळु निंदिसुव, मूढनाद नीनॊब्बने माडबहुदाद कॆलसवन्नु माडलु हॊरटिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशक्यमयशस्यं च सद्भिश्चापि विगर्हितम्।  
@@ -1065,6 +1223,11 @@ King Dhritarashtra then addressed Duryodhana, surrounded by Karna and Dussasana 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अप्रधृष्ठनाद, दुरासदनाद ई पुंडरीकाक्षनन्नु नीनु पापिगळ सहायदिंद निर्बलनन्नागिसि सॆरॆहिडियलु बयसुत्तीयल्ला!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1089,6 +1252,11 @@ King Dhritarashtra then addressed Duryodhana, surrounded by Karna and Dussasana 
 <details><summary>Ganguli</summary>
 
 Of little understanding, thou, infamy of thy race, one like thee alone can seek to do an act so infamous and disapproved by the good, however impossible it may be of being actually achieved. Uniting with sinful allies, wishest thou to chastise this invincible and irresistible one of eyes like lotus-leaves? Like a child wishing to have the moon, seekest thou, O fool, to do what cannot be done by the very gods, headed by Vasava with all their strength?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मंद! बालकनु चंद्रनन्नु बयसुवंतॆ वासवनॊंदिगॆ देवतॆगळू बलात्करिसलु शक्यनल्लद इवनन्नु हिडियलु नीनु बयसुत्तिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1116,6 +1284,11 @@ Of little understanding, thou, infamy of thy race, one like thee alone can seek 
 Knowest thou not, that Kesava is incapable of being withstood in battle by gods and men and Gandharvas and Asuras and Uragas? Like the wind which none can seize of being seized with his hands, like the moon which no hand can reach, like the Earth which none can support on his head, Kesava is incapable by force.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशवनन्नु समरदल्लि देव-मनुष्य-गंधर्व-सुर-उरुगरू कूड सोलिसलाररु ऎंदु निनगॆ तिळिदिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवैर्मनुष्यैर्गन्धर्वैरसुरैरुरगैश्च यः ।  
@@ -1135,6 +1308,11 @@ Knowest thou not, that Kesava is incapable of being withstood in battle by gods 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कैयल्लि हिडिदिट्टुकॊळ्ळलारद गाळियंतॆ, कैयिंद मुट्टलागद शशियंतॆ, तलॆयल्लि हॊरलिक्कागद भूमियंतॆ केशवनन्नु बलवन्नुपयोगिसि हिडियलिक्कागुवुदिल्ल!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1165,6 +1343,11 @@ Knowest thou not, that Kesava is incapable of being withstood in battle by gods 
 <details><summary>Ganguli</summary>
 
 "After Dhritarashtra had said these words, Vidura (casting) his eyes on Duryodhana, addressed that vindictive son of Dhritarashtra, saying, 'O Duryodhana, listen now to these words of mine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हीगॆ हेळलु क्षत्त विदुरनू कूड अमर्षण धार्तराष्ट्र दुर्योधननन्नु नोडि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1198,6 +1381,11 @@ Knowest thou not, that Kesava is incapable of being withstood in battle by gods 
 At the gates of Saubha, that foremost of monkeys, known by the name of Dwivida, covered Kesava with a mighty shower of stones. Desirous of seizing Madhava by putting forth all his prowess and exertion, he did not yet succeed in seizing him. Seekest thou to apprehend that Kesava by force?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“सौभद्वारदल्लि द्विविद ऎंब हॆसरिन वानरेंद्रनु अति दॊड्ड शिलावर्षदिंद केशवनन्नु मुच्चिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधन निबोधेदं वचनं मम साम्प्रतम्।  
@@ -1226,6 +1414,11 @@ _विदुर बोले—_ दुर्योधन! इस समय म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+माधवनन्नु हिडियलु बयसि विक्रमदिंद सर्वयत्नगळन्नु माडिदरू हिडियलु आगलिल्ल. अंथवनन्नु बलवन्नुपयोगिसि हिडियलु बयसुत्तिरुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1256,6 +1449,11 @@ _विदुर बोले—_ दुर्योधन! इस समय म
 <details><summary>Ganguli</summary>
 
 When Sauri went to Pragjyotisha, Naraka with all the Danavas succeeded not in seizing him there. Seekest thou to seize him by force?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निर्मोचनदल्लि महासुररु आरुसाविर पाशगळिंदलू हिडियलु असमर्थराद इवनन्नु बलवन्नुपयोगिसि हिडियलु बयसुत्तिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1308,6 +1506,11 @@ Slaying that Naraka in battle, he brought away (from his city) a thousand damsel
 In the city of Nirmochana, six thousand mighty Asuras failed to seize him with their nooses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्राग्ज्योतिषक्कॆ होगिद्द शौरियन्नु दानवर सहित नरकनु हिडियलु असमर्थनाद. इवनन्नु नीनु बलवन्नुपयोगिसि हिडियलु बयसुत्तिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्मोचने षट् सहस्राः पाशैर्बद्धा महासुराः।  
@@ -1344,6 +1547,11 @@ In the city of Nirmochana, six thousand mighty Asuras failed to seize him with t
 Seekest thou to seize that Kesava by force? While only a child, he slew Putana and two Asuras assuming the shape of birds, and O bull of Bharata's race, he held up the mountains of Govardhana (on his little finger) for protecting the kine (from a continuous rain).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! इवनु बाल्यदल्लिये शिशुवागिद्दाग पूतनियन्नु कॊंदनु मत्तु गोवुगळन्नु रक्षिसलु गोवर्धनवन्नु ऎत्ति हिडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेन हि हता बाल्ये पूतना शकुनी तथा।  
@@ -1369,6 +1577,11 @@ Seekest thou to seize that Kesava by force? While only a child, he slew Putana a
 He hath also slain Aristha, and Dhenuka and Chanura of great strength, and Aswaraja, and Kansa, the doer of evil.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवनु अरिष्ट, धेनुक, महाबल चाणूर, अश्वराज मत्तु दुराचारि कंसनन्नु कॊंदिरुवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरिष्टो धेनुकश्चैव चाणूरश्च महाबलः।  
@@ -1392,6 +1605,11 @@ He hath also slain Aristha, and Dhenuka and Chanura of great strength, and Aswar
 <details><summary>Ganguli</summary>
 
 He hath slain Jarasandha, and Vakra, and Sisupala of mighty energy, and Vana in battle, and numerous other kings also have been slain by him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवनु जरासंध, वक्र, वीर्यवान् शिशुपाल मत्तु बाणरन्नु संहरिसिद्दानॆ. समरदल्लि राजरन्नु सदॆबडिदिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1425,6 +1643,11 @@ He hath slain Jarasandha, and Vakra, and Sisupala of mighty energy, and Vana in 
 Of immeasurable might, he vanquished king Varuna and also Pavaka (Agni), and on the occasion of bringing (down from the celestial regions) the (heavenly flower called) Parijata, he defeated the lord of Sachi himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवनु राजा वरुण मत्तु अमितौजस पावकनन्नु सोलिसिद्दानॆ. साक्षात् शचीपतियन्नु गॆद्दु पारिजातवन्नु अपहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरुणो निर्जितो राजा पावकश्चामितौजसा।  
@@ -1448,6 +1671,11 @@ Of immeasurable might, he vanquished king Varuna and also Pavaka (Agni), and on 
 <details><summary>Ganguli</summary>
 
 While floating on the vast deep, he slew Madhu and Kaitabha, and in another birth he slew Hayagriva (Horse-necked). He is the maker of everything but is himself made by none.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+एकार्णवदल्लि मलगिरुवाग इवनु मधु-कैटभरन्नु संहरिसिदनु. इन्नॊंदु जन्मदल्लि हयग्रीवनन्नु कॊंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1475,6 +1703,11 @@ While floating on the vast deep, he slew Madhu and Kaitabha, and in another birt
 He is the Cause of all power. Whatever Sauri wisheth, he accomplisheth without any effort.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवनु कर्त. इवनन्नु यारू माडिल्ल. इवनु पौरुषगळ कारण. यावुदन्नु बयसुत्तानो अदन्नु शौरियु निरायासवागि माडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं कर्ता न क्रियते कारणं चापि पौरुषे।  
@@ -1498,6 +1731,11 @@ He is the Cause of all power. Whatever Sauri wisheth, he accomplisheth without a
 <details><summary>Ganguli</summary>
 
 Knowest thou not sinless Govinda, of terrible prowess and incapable of deterioration? This one, resembling an angry snake of virulent poison, is the never-ending source of energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्ल! निनगॆ ई गोविंद, घोरविक्रमि, अच्युत, कृद्धनादरॆ घोरविषदंतिरुव, तेजोराशि, अनिर्जितनु गॊत्तिल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1525,6 +1763,11 @@ Knowest thou not sinless Govinda, of terrible prowess and incapable of deteriora
 In seeking to use violence towards Krishna, endued with mighty arms and unwearied by exertion, thou wilt, with all thy followers, perish like an insect failing into fire.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्निय बळिसारुव पतंगगळंतॆ ई अक्लिष्टकर्मि, महाबाहु कृष्णन मेलॆरगि नीनु मत्तु अमात्यरु इल्लवागुत्तीरि!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रधर्षयन् महाबाहुं कृष्णमक्लिष्टकारिणम् ।  
@@ -1534,6 +1777,11 @@ In seeking to use violence towards Krishna, endued with mighty arms and unwearie
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अनायास ही महान् पराक्रम करनेवाले महाबाहु भगवान् श्रीकृष्णका तिरस्कार करनेपर तुम अपने मन्त्रियोंसहित उसी प्रकार नष्ट हो जाओगे, जैसे पतंग आगमें पड़कर भस्म हो जाता है॥५३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि विदुरवाक्यदल्लि नूराइप्पत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

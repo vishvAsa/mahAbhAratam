@@ -14,6 +14,11 @@ title_full = "027 संजयका युधिष्ठिरको युद
 
 संजयका युधिष्ठिरको युद्धमें दोषकी सम्भावना बतलाकर उन्हें युद्धसे उपरत करनेका प्रयत्न करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धर्ममार्गवन्नु बिट्टु, कोपक्कॆ सिलुकि, जीवनाशक्कॆ कारणनागबेडवॆंदू “ऒंदुवेळॆ निन्न अमात्यर बयकॆयन्नु पूरैसलु नीनु ई तप्पन्नु माडलु हॊरटिरुवॆयादरॆ निन्नल्लिरुव ऎल्लवन्नू अवरिगॆ कॊट्टु ओडि होगु! देवयानद निन्न दारियन्नु तप्पि नडॆयबेड!” ऎंदु संजयनु युधिष्ठिरनिगॆ उपदेशिसुवुदु (1-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -30,6 +35,11 @@ title_full = "027 संजयका युधिष्ठिरको युद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “पार्थ! पांडव! नीनु नित्यवू धर्मदल्लिये निरतनागिद्दीयॆ ऎंदु लोकवु हेळुत्तदॆ. काणुत्तदॆ कूड. महा प्रवाहद ई जीवितवु अनित्य. अदर नाशवन्नु नीनु काण बयसबेड!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -65,6 +75,11 @@ _संजय बोला—_ पाण्डुनन्दन! आपकी �
 "Sanjaya said, 'O Pandava, the world hath heard thy conduct being righteous.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अजातशत्रो! युद्धविल्लदे कुरुगळु निन्न भागवन्नु कॊडदे इद्दरॆ, नीनु युद्धदिंद राज्यवन्नु पडॆयुवुदक्किंत अंधक-वृष्णि राज्यदल्लि भिक्षाटनॆयन्नु माडि जीवुसुवुदु श्रेयवॆंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चेद् भागं कुरवोऽन्यत्र युद्धात्  
@@ -89,6 +104,11 @@ _संजय बोला—_ पाण्डुनन्दन! आपकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! ई मनुष्य जीवनवु अल्पकालद महाप्रवाहवु. नित्यवू दुःखवन्नु तरुवंथहुदु. चंचलवादुदु. बदुकिन आसॆयन्नु नीगिसलु अनुरूपवल्लद्दु. आदुदरिंद पापवन्नु पसरिसबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अल्पकालं जीवितं यन्मनुष्ये  
@@ -112,6 +132,11 @@ _संजय बोला—_ पाण्डुनन्दन! आपकी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरेंद्र! कामवु मनुष्यनन्नु अंटिकॊंडिरुवुदे धर्मद विघ्नक्कॆ मूल. धृतिवंतनागि अवुगळन्नु मॊदले नाशपडिसिद नरनु लोकदल्लि कळंकविल्लद प्रशंसॆयन्नु पडॆयुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -148,6 +173,11 @@ _संजय बोला—_ पाण्डुनन्दन! आपकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! धनद दाहवु बंधनविद्दंतॆ. इवन्नु बयसुववन धर्मवु कुंदागुत्तदॆ. धर्मवन्ने तन्नदागिसिकॊळ्ळुववनु तिळिदवनु. कामवन्नु हॆच्चिसिकॊंडवनु अर्थवन्नु आसॆपट्टु नाशहॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निबन्धनी ह्यर्थतृष्णेह पार्थ  
@@ -176,6 +206,11 @@ _संजय बोला—_ पाण्डुनन्दन! आपकी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तात! धर्मकर्मगळन्नु मुख्यवन्नागि माडिकॊंडवनु महाप्रतापि सूर्यनंतॆ हॊळॆयुत्तानॆ. धर्मद कॊरतॆयिरुव, पाप बुद्धि नरनु ई भूमियन्ने पडॆदरू नाशहॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +248,11 @@ I see it also to be so, O son of Pritha. Life is transient, that may end in grea
 Even remembering the highest position (attainable by beings), thou hast also devoted thy soul for years and years to the pursuit of pleasure. He who, devoting himself excessively to the pleasures and joys of life, never employeth himself in the practice of religious meditation, must be exceedingly miserable. His joys forsake him after his wealth is gone and his strong instincts goad him on towards his wonted pursuit of pleasure. Similarly, he who, never having lived a continent life, forsaketh the path of virtue and commiteth sin, hath no faith in existence of a world to come. Dull as he is after death he hath torment (for his lot). In the world to come, whether one's deeds be good or evil these deeds are in no case, annihilated. Deeds, good and evil, precede the agent (in his journey to the world to come); the agent is sure to follow in their path. Your work (in this life) is celebrated by all as comparable to that food, savoury and dainty, which is proper to be offered with reverence to the Brahmanas--the food which is offered in religious ceremonies with large donations (to the officiating priests). All acts are done, so long as this body lasts, O son of Pritha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु वेदवन्नु कलितिरुवॆ, ब्रह्मचर्यवन्नु आचरिसिरुवॆ. यज्ञ-इष्टिगळल्लि ब्राह्मणरिगॆ नीडिद्दीयॆ. परम स्थानवन्नु मन्निसि नीनु हलवारु वर्षगळ सुखवन्नु निनगॆ नीने ऒदगिसि कॊंडिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदोऽधीतश्चरितं ब्रह्मचर्यं  
@@ -241,6 +281,11 @@ Even remembering the highest position (attainable by beings), thou hast also dev
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुख मत्तु बयकॆगळ सेवॆयल्लि अतियागि तॊडगिदवनु योगाभ्यासद कॆलसवन्नु माडुवुदिल्ल. अवन वित्तवु क्षयवादाग सुखवू कडिमॆयागि, अत्यंत दुःखवन्नु अनुभविसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +321,11 @@ Even remembering the highest position (attainable by beings), thou hast also dev
 After death there is nothing to be done.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये अर्थवन्ने काणद जीवनवन्नु नडॆसुववनु धर्मवन्नु तॊरॆदु अधर्मदल्लि निरतनागिरुत्तानॆ. आ मूढनु परलोकदल्लि श्रद्धॆयन्निट्टुकॊळ्ळुवुदिल्ल. आ मंदबुद्धियु देहवन्नु तॊरॆद नंतरवू तपिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं पुनर्ब्रह्मचर्याप्रसक्तो  
@@ -304,6 +354,11 @@ After death there is nothing to be done.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदर नंतरद लोकदल्लि पुण्यगळिरलि अथवा पापगळिरलि नाशवागुवुदिल्ल. कर्तुविन मॊदले पुण्यपापगळु होगुत्तवॆ. अवुगळ नंतर कर्तनु हिंबालिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,6 +396,11 @@ And thou hast done mighty deeds that will do good to thee in the world to come, 
 there is nothing to be done in that place, unless it be to delight one's senses. Of this kind, O ruler of men, is the result of our deeds. Therefore, do not from desire act any longer in this world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न कर्मवु न्यायोपेतवागि ब्राह्मणरिगॆ कॊडुव श्रद्धापूरित अन्न, गंध, रस उपपन्नगळंतॆ मत्तु उत्तम दक्षिणॆगळन्नित्तु नडॆसुव देवताकार्यगळंतॆ ऎंदु हेळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न्यायोपेतं ब्राह्मणेभ्योऽथ दत्तं  
@@ -370,6 +430,11 @@ there is nothing to be done in that place, unless it be to delight one's senses.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! ई देहविरुववरॆगॆ कार्यगळन्नु माडुत्तेवॆ. मरणद नंतर माडबेकादुदु एनू इल्ल. नीनु परलोकक्कॆ बेकागुव कार्यगळन्नु माडिद्दीयॆ. महा पुण्यवन्नू जनर प्रशस्तियन्नू पडॆदिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इह क्षेत्रे क्रियते पार्थ कार्यं  
@@ -398,6 +463,11 @@ there is nothing to be done in that place, unless it be to delight one's senses.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परलोकदल्लि मृत्युविनिंद स्वतंत्रविदॆ, मुप्पिन भयविल्ल, मनस्सिगॆ अप्रियवाद हसिवु बायारिकॆगळिल्ल. इंद्रियगळन्नु तृप्तिपडिसुव हॊरतागि बेरॆ एनू अल्लि इरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -435,6 +505,11 @@ there is nothing to be done in that place, unless it be to delight one's senses.
 Do not, O Pandu's son, betake to action in this world and thereby thus take leave of truth and sobriety and candour and humanity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरेंद्र! कर्मफलवु ई रूपद्दु. आदुदरिंद हृदयक्कॆ प्रियवादुदरंतॆ मात्र नडॆदुकॊळ्ळबेड. पांडव! ई लोकदल्लि क्रोध मत्तु हर्ष इवॆरडन्नू नीडुवंथहुदन्नु माडबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवंरूपं कर्मफलं नरेन्द्र  
@@ -467,6 +542,11 @@ Do not, O Pandu's son, betake to action in this world and thereby thus take leav
 <details><summary>Ganguli</summary>
 
 Thou mayst perform the Rajasuya and the Aswamedha sacrifices, but do not even come near an action which in itself is sin! If after such a length of time, ye sons of Pritha, you now give way to hate, and commit the sinful deed, in vain, for virtue's sake, did ye dwell for years and years in the woods in such misery!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्मगळ अंत्यदल्लि प्रशंसॆयिदॆ - सत्य, आत्मनिग्रह, प्रामाणिकतॆ, मृदुत्व, अश्वमेध, राजसूयगळु, इष्टिगळु इवॆ. आदरॆ पापकर्मगळ कॊनॆयन्नु अरसि होगबेड!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -503,6 +583,11 @@ Thou mayst perform the Rajasuya and the Aswamedha sacrifices, but do not even co
 It was in vain that you went to exile, after parting with all your army; for this army was entirely in your control then.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इष्टॊंदु समयद नंतर पांडवरु पद्धतियन्नु अनुसरिसि पाप कर्मवन्ने माडबेकादरॆ धर्महेतुगळाद पांडवरु बहु वर्षगळु वनदल्लि एकॆ दुःखद वासवन्नु वासिसिदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्चेदेवं द्वेषरूपेण पार्थाः  
@@ -531,6 +616,11 @@ It was in vain that you went to exile, after parting with all your army; for thi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हॊरहाकल्पडदे नीवु मॊदले निम्मदागिद्द सेनॆयन्नु कूडिसबहुदागित्तु – पांचालरु, जनार्दन मत्तु वीर युयुधानरु नित्यवू निम्म सचिवरागिद्दवरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -564,6 +654,11 @@ It was in vain that you went to exile, after parting with all your army; for thi
 <details><summary>Ganguli</summary>
 
 And these persons who are now assisting you, have been always obedient to you,--this Krishna, and Satyaki, and Virata of the golden car, of Matsya land, with his son at the head of martial warriors. All the kings, formerly vanquished by you would have espoused your cause at first.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्रनॊडनॆ राजा मत्स्य विराटनु बंगारद रथदल्लि, प्रहारि पुत्ररॊंदिगॆ, मत्तु हिंदॆ नीवु सोलिसिद्द राजरु ऎल्लरू निम्मकडॆये सेरुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -601,6 +696,11 @@ And these persons who are now assisting you, have been always obedient to you,--
 Possessed of mighty resources, dreaded by all, having an army, and followed behind by Krishna and Arjuna, you might have slain your foremost of foes on the field of battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरन्नू सुडुव महासेनॆय बलवन्नु पडॆदु वासुदेव-अर्जुनरन्नु मुंदिट्टुकॊंडु, रणमध्यदल्लि श्रेष्ठ द्वेषिगळन्नु संहरिसि धार्तराष्ट्रर दर्पवन्नु कॆळगिळिसबहुदागित्तु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महासहायः प्रतपन् बलस्थः  
@@ -624,6 +724,11 @@ Possessed of mighty resources, dreaded by all, having an army, and followed behi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! कालवन्नु मीरि युद्धमाडलिच्छिसुव नीनु एकॆ निन्न वैरिगळ बलवन्नु हॆच्चुगॊळिसलु अवकाश नीडिदॆ? एकॆ निन्न बलवन्नु कडिमॆमाडिकॊंडॆ? एकॆ बहुवर्षगळु वनगळल्लि कळॆदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -653,6 +758,11 @@ Possessed of mighty resources, dreaded by all, having an army, and followed behi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! तिळुवळिकॆयिल्लदवनु युद्धमाडुत्तानॆ. अथवा धर्मवन्नु तिळियदे इरुववनु ऒळितिन दारियन्नु बिडुत्तानॆ. अथवा प्रज्ञावंतनागिद्दरू, बुद्धिवंतनागिद्दरू कूड कोपदिंद धर्मद दारियन्नु बिडबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -689,6 +799,11 @@ Possessed of mighty resources, dreaded by all, having an army, and followed behi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! आदरॆ निन्न बुद्धियु अधर्मवन्नु योचिसुवुदिल्ल. नीनु कोपगॊंडु पाप कर्मवन्नु माडुववनल्ल. हागिद्दाग याव कारणक्कागि यावुदन्नु बयसि प्रज्ञाविरुद्धवाद कर्मवन्नु माडलु हॊरटिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाधर्मे ते धीयते पार्थ बुद्धि-  
@@ -718,6 +833,11 @@ Possessed of mighty resources, dreaded by all, having an army, and followed behi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! संतरु कुडिदुबिडुव, असंतरु कुडियदे इरुव, व्याधियिंद हुट्टद, कहियाद तलॆनोवन्नु कॊडुव, यशस्सन्नु क्षीणगॊळिसुव, पापफलवन्नु नीडुव सिट्टन्नु कुडिदु शांतगॊळिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्याधिजं कटुकं शीर्षरोगि  
@@ -746,6 +866,11 @@ Possessed of mighty resources, dreaded by all, having an army, and followed behi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि शांतनव भीष्मनु हतनागबल्लनो, ऎल्लि पुत्रनॊंदिगॆ द्रोणनु हतनागुवनो, कृप, शल्य, सौमदत्ति, विकर्ण, विविंशति मत्तु कर्ण-दुर्योधनरु हतरागुवरो आ पापवन्नु तंदु कट्टिसुवुदन्नु यारुताने बयसुत्तारॆ? भोगगळ हिंदॆ होगुवुदक्किंत निनगॆ क्षमॆये ऒळ्ळॆयदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -807,6 +932,11 @@ Why are you now desirous of fighting, having let the proper opportunity slip? An
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! इवरन्नॆल्ला कॊंदु अदरल्लि निनगॆ याव सुखवु सिगुत्तदॆ ऎन्नुवुदन्नु हेळु. सागरगळे अंचागिरुव ई भूमियन्नु पडॆदरू नीनु मुप्पु-मृत्युगळिंद, प्रिय-अप्रियगळिंद, मत्तु सुख-दुःखगळिंद तप्पिसिकॊळ्ळलारॆ. राजन्! इवन्नु तिळिदू युद्धमाडबेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लब्ध्वापीमां पृथिवीं सागरान्तां  
@@ -838,6 +968,11 @@ Even having won the entire sea-girt earth, you will never be free from decrepitu
 If you are desirous of taking this course, because your counsellors desire the same, then give up (everything) to them, and run away. You should not fall away from this path which leads to the region of the gods!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ निन्न अमात्यर बयकॆयन्नु पूरैसलु नीनु ई तप्पन्नु माडलु हॊरटिरुवॆयादरॆ निन्नल्लिरुव ऎल्लवन्नू अवरिगॆ कॊट्टु ओडि होगु! देवयानद निन्न दारियन्नु तप्पि नडॆयबेड!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमात्यानां यदि कामस्य हेतो-  
@@ -849,6 +984,11 @@ If you are desirous of taking this course, because your counsellors desire the s
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यदि आप अपने मन्त्रियोंकी इच्छासे ही ऐसा पापमय युद्ध करना चाहते हैं तो अपना सर्वस्व उन मन्त्रियोंको ही देकर वानप्रस्थ ग्रहण कर लीजिये; परंतु अपने कुटुम्बका वध करके देवयानमार्गसे भ्रष्ट न होइये॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि संजययान पर्वदल्लि संजयवाक्यदल्लि इप्पत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "055 च्यवनका कुशिकके पूछनेप
 
 च्यवनका कुशिकके पूछनेपर उनके घरमें अपने निवासका कारण बताना और उन्हें वरदान देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुशिकन प्रश्नॆगॆ उत्तरवागि च्यवननु कुशिकन अरमनॆगॆ बंद कारणवन्नु हेळिदुदु (1-27). कुशिकनिगॆ वरगळन्नु कॊट्टिदुदु (28-35).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "055 च्यवनका कुशिकके पूछनेप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+च्यवननु हेळिदनु: “नन्निंद वरवन्नु पडॆदुको. नरश्रेष्ठ! निन्न हृदयदल्लिरुव संशयवन्नु हेळु. ऎल्लवन्नू होगलाडिसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,11 @@ _च्यवन बोले—_ नरश्रेष्ठ! तुम मु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुशिकनु हेळिदनु: “भगवन्! भार्गव! नीनु प्रीतनागिद्दरॆ ननगॆ हेळु. नन्न मनॆयल्लि नीनु वासमाडिदुदर कारणवन्नु केळ बयसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -95,6 +110,11 @@ _कुशिकने कहा—_ भगवन्! भृगुनन्द�
 "Chyavana said, 'Do thou accept a boon from me. Do thou also, O chief of men, tell me what the doubt is that is in thy mind. I shall certainly accomplish all thy purposes.'
 
 "Kusika said, 'If thou hast been gratified by me, O holy one, do thou then, O son of Bhrigu, tell me thy object in residing in my palace for sometime, for I desire to hear it. What was thy object in sleeping on the bed I assigned thee for one and twenty days continuously, without changing sides? O foremost of ascetics, what also was thy object, again, in going out of the room without speaking a single word? Why didst thou, again, without any ostensible reason, make thyself invisible, and once more become visible? Why, O learned Brahmana, didst thou again, lay thyself down on the bed and sleep as before for one and twenty days? For what reason didst thou go out after thou wert rubbed by us with oil in view of thy bath? Why also, after having caused diverse kinds of food in my palace to be collected, didst thou consume them with the aid of fire? What was the cause of thy sudden journey through my city on the car? What object hadst thou in view in giving away so much wealth? What was thy motive in showing us the wonders of the forest created by the Yoga-puissance? What indeed was thy motive for showing, O great ascetic, so many palatial mansions made of gold and so many bedsteads supported on posts of jewels, and gems? Why also did all these wonders vanish from our sight? I wish to hear the cause of all this. In thinking of all these acts of thine, O perpetuator of Bhrigu's race, I became stupefied repeatedly. I fail to find what the certain motive was which influenced thee! O thou, that art endued with wealth of penances, I wish to hear the truth about all those acts of thine in detail.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मुनिपुंगव! विप्र! महामुने! इप्पत्तॊंदु दिवसगळ पर्यंत ऒंदे मग्गुलिनल्लि मलगिकॊंडिदुदु, एनन्नू हेळदे हॊरक्कॆ हॊरटुहोदुदु, अकस्मात्तागि अंतर्धाननादुदु मत्तु पुनः काणिसिकॊंडिदुदु, पुनः इप्पत्तॊंदु दिवसगळु मलगिकॊंडिद्दुदु, तैलाभ्यंजनक्कॆ होदुदु मत्तु नन्न मनॆयल्लि भोजन माडिदुदु, जातवेदसनिंद वस्तुगळॆल्लवू दग्धवागिहोदुदु, नंतर ऒम्मॆले नीनु रथदल्लि हॊरटिदुदु, नीनु माडिद धनगळ वितरणॆ, वनद दर्शन, कांचनद अनेक भवनगळु, मत्तु मणिविद्रुम वृक्ष-पर्यंकगळ दर्शन हागू पुनः अवुगळु काणदंतादुदु, इवॆल्लवुगळ कारणवन्नु केळबयसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -143,6 +163,11 @@ _कुशिकने कहा—_ भगवन्! भृगुनन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तपोधन! हगलु-रात्रि इदर कुरितु चिंतिसुत्ता मोहितनागिद्देनॆ. आदरू इवॆल्लवुगळ कुरितु निश्चयिसलागदवनागिद्देनॆ. संपूर्ण सत्यवन्नु केळबयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैवात्राधिगच्छामि सर्वस्यास्य विनिश्चयम्।  
@@ -168,6 +193,11 @@ _कुशिकने कहा—_ भगवन्! भृगुनन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+च्यवननु हेळिदनु: “पार्थिव! इवुगळ कारणगळन्नु इद्दहागॆ संपूर्णवागि केळु. नीनु केळिदुदक्कॆ हेळदे इरलु शक्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु सर्वमशेषेण यदिदं येन हेतुना।  
@@ -191,6 +221,11 @@ _च्यवनने कहा—_ भूपाल! जिस कारणस�
 <details><summary>Ganguli</summary>
 
 "Chyavana said, 'Listen to me as I tell thee in detail the reasons which had impelled me in all these acts of mine. Asked by thee, O monarch, I cannot refuse to enlighten thee. In days past, on one occasion, when the deities had assembled together, the Grandsire Brahman said some words I heard them, O king, and shall presently repeat them to thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! हिंदॆ देवसमागमदल्लि पितामहनु हेळिद्दुदन्नु नानु केळिद्दॆ. अदन्ने निनगॆ हेळुत्तेनॆ. केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -218,6 +253,11 @@ _च्यवनने कहा—_ भूपाल! जिस कारणस�
 In consequence of a contention between Brahmana and Kshatriya energy, there will occur an intermixture in my race. Thy grandson, O king, will become endued with great energy and puissance. Hearing this, I came hither, resolved to exterminate thy race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मक्षत्रविरोधदिंद कुलसंकरवागलिक्किदॆ. राजन्! निन्न मॊम्मगनु तेजोवीर्यसमन्वितनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मक्षत्रविरोधेन भविता कुलसंकरः ।  
@@ -241,6 +281,11 @@ In consequence of a contention between Brahmana and Kshatriya energy, there will
 <details><summary>Ganguli</summary>
 
 Indeed, I came, O Kusika, seeking the utter extermination of thy race,--in fact, for consuming into ashes all thy descendants. Impelled by this motive I came to thy palace, O monarch, and said unto thee, 'I shall observe some vow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न कुलद रक्षणार्थवागि नानु निन्न बळिबंदॆनु. कुशिक! निन्न कुलवन्नु भस्ममाडलु बयसिद्दॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -270,6 +315,13 @@ Indeed, I came, O Kusika, seeking the utter extermination of thy race,--in fact,
 Do thou attend upon me and serve me dutifully.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीपते! आग नीनु हेळिदंतॆ हिंदॆ निन्न पुरक्कॆ आगमिसि यावुदो नियमवन्नु प्रारंभिसुत्तिद्देनॆ, शुश्रूषॆमाडु ऎंदु केळिदॆनु.
+
+राजर्षे! नानु निन्न गृहदल्लि वासमाडुत्तिरुवाग नीनु यावुदे दुष्कृतवन्नू माडलिल्ल. अदरिंदले नीनु जीविसिरुवॆ. अन्यथा नीनु जीविसुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहमागम्य पुरे त्वामवोचं महीपते।  
@@ -291,6 +343,11 @@ Do thou attend upon me and serve me dutifully.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! यारादरू नन्नन्नु ऎब्बिसुत्तारॆ ऎंदु योचिसि नानु इप्पत्तॊंदु दिनगळु मलगिकॊंडे इद्दॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -323,6 +380,11 @@ Do thou attend upon me and serve me dutifully.
 While residing, however, in thy house I failed to find any laches in thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! मलगिरुव नन्नन्नु भार्यॆयॊडनॆ नीनु ऎब्बिसलिल्ल. आगले नानु निन्नमेलॆ प्रीतनादॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा त्वया सभार्येण संसुप्तो न प्रबोधितः।  
@@ -342,6 +404,11 @@ While residing, however, in thy house I failed to find any laches in thee.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महीपते! प्रभो! ऎल्लिगॆ होगुत्तिद्दीयॆ ऎंदु नीनु केळुत्तीयॆ मत्तु आग नानु निन्नन्नु शपिसबहुदु ऎंदु नानु ऎद्दु हॊर हॊरटॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -370,6 +437,11 @@ It is for that reason, O royal sage, that thou art still alive, for otherwise th
 I did this, O monarch, in the hope that thou wouldst ask me and thus I would have an opportunity of cursing thee. I then made myself invisible, and again showed myself in the room of thy palace, and, once more betaking myself to Yoga, slept for one and twenty days.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुनः अंतर्हितनादॆ मत्तु पुनः निन्न गृहदल्लि योगवन्नाश्रयिसि इप्पत्तॊंदु दिवसगळु निद्रिसिदॆ..
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तर्हितः पुनश्चास्मि पुनरेव च ते गृहे।  
@@ -389,6 +461,11 @@ I did this, O monarch, in the hope that thou wouldst ask me and thus I would hav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! नीविब्बरू बेसत्तु नन्नन्नु निंदिसुविरॆंदु योचिसि निम्मन्नु हसिवु-बायारिकॆगळिंद मत्तु श्रमदिंद बळलिसिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -415,6 +492,11 @@ I did this, O monarch, in the hope that thou wouldst ask me and thus I would hav
 The motive that impelled me was this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! भार्यॆयॊडनॆ निन्नल्लि अणुवष्टू कोपविल्ल. नरश्रेष्ठ! अदरिंद नानु निन्न मेलॆ प्रीतनादॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च तेऽभूत् सुसूक्ष्मोऽपि मन्युर्मनसि पार्थिव।  
@@ -438,6 +520,11 @@ The motive that impelled me was this.
 <details><summary>Ganguli</summary>
 
 Worn out with toil and hunger you two would be angry with me and do what would be unpleasant to me. It was from this intention that I caused thyself and thy spouse to be afflicted with hunger. In thy heart however, O king, the slightest feeling of wrath or vexation did not rise.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भोजनवन्नू तरिसिदॆ मत्तु ऎल्लवन्नू सुट्टुबिट्टॆ. आदरू क्रोधवागली मात्सर्यवागली निन्नन्नु मुट्टलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -466,6 +553,11 @@ Worn out with toil and hunger you two would be angry with me and do what would b
 For this, O monarch, I became highly delighted with thee. When I caused diverse kinds of food to be brought and then set fire to them, I hoped that thyself with thy wife wouldst give way to wrath at the sight. Even that act however, of mine was tolerated by thee. I then ascended the car, O monarch, and addressed thee, saying, 'Do thou with thy wife bear me.' Thou didst what I bade, without the least scruple, O king! I became filled with delight at this. The gifts of wealth I made could not provoke thy anger. Pleased with thee, O king, I created with the aid of my Yoga puissance that forest which thyself with thy wife didst behold here. Listen, O monarch, to the object I had. For gratifying thee and thy queen I caused thee to have a glimpse of heaven. All those things which thou hast seen in these woods, O monarch, are a foretaste of heaven.
 
 O best of kings, for a little while I caused thee and thy spouse to behold, in even your earthly bodies, some sights of heaven. All this was done for showing the puissance of penances and the reward that is in store for righteousness. The desire that arose in thy heart, O monarch, at the sight of those delightful objects, is known to me. Thou becamest desirous of obtaining the status of a Brahmana and the merit of penances, O lord of Earth, disregarding the sovereignty of the earth, nay, the sovereignty of very heaven! That Which thou thoughtest, O king, was even this. The status of a Brahmana is exceedingly difficult to obtain; after becoming a Brahmana, it is exceedingly difficult to obtain the status of a Rishi; for even a Rishi it is difficult to become an ascetic! I tell thee that thy desire will be gratified. From thee, O Kusika, will spring a Brahmana, who shall be called after thy name. The person that will be the third in descent from thee shall attain to the status of a Brahmana. Through the energy of the Bhrigus, thy grandson, O monarch, will be an ascetic endued with the splendour of fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! अनंतर नानु रथवन्नेरि भार्यॆयॊंदिगॆ नन्न रथवन्नु ऎळॆदुकॊंडु होगु ऎंदु हेळिदॆ. अदन्नू कूड नीनु माडिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -502,6 +594,13 @@ O best of kings, for a little while I caused thee and thy spouse to behold, in e
 He shall always strike all men, indeed, the inhabitants of the three worlds, with fear. I tell thee the truth. O royal sage, do thou accept the boon that is now in thy mind. I shall soon set out on a tour to all the sacred waters.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरपते! आगलू अविशंकनागिद्द निन्न मेलॆ नानु प्रीतनादॆ. धनवन्नु हंचुत्तिरुवागलू नीनु क्रोधवन्नु प्रदर्शिसलिल्ल.
+
+राजन्! मनुजाधिप! अनंतर भार्यॆयॊंदिगॆ निनगॆ ई वनवन्नु तोरिसि प्रियवादुदन्नु माडिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनोत्सर्गेऽपि च कृते न त्वां क्रोधः प्रधर्षयत् ॥ २४ ॥  
@@ -533,6 +632,13 @@ He shall always strike all men, indeed, the inhabitants of the three worlds, wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृपते! निन्न प्रीत्यर्थवागि ई वनदल्लि निनगॆ स्वर्गद संदर्शनवन्नु माडिसिदॆनु. दिव्य निदर्शनवन्नु तोरिसिदॆनु.
+
+पार्थिव! नृपोत्तम! भार्यॆयॊंदिगॆ सशरीरियागिये नीनु स्वर्गप्रदेशवन्नु अनुभविसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् ते वनेऽस्मिन् नृपते दृष्टं दिव्यं निदर्शनम् ॥ २६ ॥  
@@ -562,6 +668,11 @@ He shall always strike all men, indeed, the inhabitants of the three worlds, wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! तपस्सु मत्तु धर्मद निदर्शनार्थवागि नानु इवॆल्लवन्नू सृष्टिसिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निदर्शनार्थं तपसो धर्मस्य च नराधिप।  
@@ -581,6 +692,11 @@ He shall always strike all men, indeed, the inhabitants of the three worlds, wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! पार्थिव! नरेंद्रत्व मत्तु देवेंद्रत्ववन्नु तिरस्करिसि नीनु ब्राह्मण्यवन्नु पडॆदु तपस्सन्नाचरिसलु आकांक्षिसुत्तिद्दीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -605,6 +721,11 @@ He shall always strike all men, indeed, the inhabitants of the three worlds, wit
 <details><summary>Ganguli</summary>
 
 Time is expiring.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! नीनु उद्गरिसिदुदु निजवु. ब्राह्मण्यवु दुर्लभवु. ब्राह्मण्यक्किंतलू ऋषित्ववु दुर्लभवु. ऋषित्वक्किंतलू तपस्वित्ववु दुर्लभवादुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -632,6 +753,11 @@ Time is expiring.'
 "Kusika said, 'Even this, O great ascetic, is a high boon, in my case, for thou hast been gratified by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न बयकॆयु भविष्यदल्लि पूरैसुत्तदॆ. कुशिकनिंद कौशिकनॆंब द्विजनागुत्तानॆ. निन्निंद मूरनॆय पुरुषनु ब्राह्मणत्ववन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भविष्यत्येष ते कामः कुशिकात्‌ कौशिको द्विजः।  
@@ -651,6 +777,11 @@ Time is expiring.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिवश्रेष्ठ! भृगुवंशीयर तेजस्सिनिंद निन्न मॊम्मगनु पावकद्युति तपस्वी विप्रनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -678,6 +809,11 @@ Time is expiring.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु देव-मनुष्यरल्लि मत्तु मूरु लोकगळल्लियू भयवन्नुंटुमाडुत्तानॆ. निनगॆ सत्यवन्ने हेळुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः स देवमनुष्याणां भयमुत्पादयिष्यति।  
@@ -701,6 +837,11 @@ Time is expiring.'
 <details><summary>Ganguli</summary>
 
 Let that take place which thou hast said. Let my grandson become a Brahmana, O sinless one!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजर्षे! निन्न मनस्सिनल्लिरुवुदन्नु वरवागि पडॆदुको. कालवु कळॆयुव मॊदले तीर्थयात्रॆगॆ होगुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -731,6 +872,11 @@ Let that take place which thou hast said. Let my grandson become a Brahmana, O s
 <details><summary>Ganguli</summary>
 
 Indeed, let the status of Brahmanahood attach to my race, O holy one. This is the boon I ask for. I desire to once more ask thee in detail, O holy one! In what way, O delighter of Bhrigu, will the status of Brahmanahood attach to my race?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुशिकनु हेळिदनु: “महामुने! अनघ! नीनु नन्न मेलॆ प्रीतनागिरुवुदे ननगॆ इंदु वरवागिदॆ. नीनु हेळिदंतॆये आगलि. नन्न पौत्रनु तपस्वियागलि. नन्न कुलवु ब्राह्मण्यवागलि. भगवन्! अदे नन्न वर.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -780,6 +926,11 @@ Who will be my friend? Who will have my affection and respect?'" [^g13_13_55_4_n
 [^g13_13_55_4_n1]: The sense seems to be that Kusika wishes to know what person of Bhrigu's race will confer this high benefit upon his race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवन्! भृगुनंदन! नन्न कुलक्कॆ विप्रत्ववु हेगॆ बरुत्तदॆ ऎन्नुवुदन्नु पुनः विस्तारवागि केळबयसुत्तेनॆ. सर्वसम्मतनागुव आ नन्न बंधुवु यारु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथमेष्यति विप्रत्वं कुलं मे भृगुनन्दन।  
@@ -789,6 +940,11 @@ Who will be my friend? Who will have my affection and respect?'" [^g13_13_55_4_n
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भृगुनन्दन! मेरा कुल किस प्रकार ब्राह्मणत्वको प्राप्त होगा? मेरा वह बन्धु, वह सम्मानित पौत्र कौन होगा जो सर्वप्रथम ब्राह्मण होनेवाला है?॥३७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि च्यवनकुशिकसंवाद ऎन्नुव ऐवत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

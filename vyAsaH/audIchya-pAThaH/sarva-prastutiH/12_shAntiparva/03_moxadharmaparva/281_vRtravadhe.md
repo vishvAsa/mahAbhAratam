@@ -14,6 +14,11 @@ title_full = "281 इन्द्र और वृत्रासुरके �
 
 इन्द्र और वृत्रासुरके युद्धका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+इंद्र-वृत्रर युद्धवर्णनॆ (1-44).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "281 इन्द्र और वृत्रासुरके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “अय्या! अमिततेजस्वी वृत्रन धर्मिष्ठतॆयु अद्भुतवागित्तु. अवन विज्ञानवू अतुलवागित्तु मत्तु विष्णुविन कुरिताद अवन भक्तियू हागॆये इत्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -49,6 +59,11 @@ _युधिष्ठिरने पूछा—_ दादाजी! अम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! अमित तेजस्वी विष्णुविन कुरितु तिळियलु दुःस्साध्यवु. राजशार्दूल! अवनु हेगॆ आ पदद ज्ञानवन्नु पडॆदुकॊंडनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्विज्ञेयं पदं तात विष्णोरमिततेजसः।  
@@ -68,6 +83,11 @@ _युधिष्ठिरने पूछा—_ दादाजी! अम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अच्युत! नीनु हेळिरुवॆयादुदरिंद इदरल्लि श्रद्धॆयन्निट्टिद्देनॆ. आदरू बुद्धिगॆ इदु व्यक्तवागि काणदे इरुवुदरिंद नन्नल्लि ई प्रश्नॆयुंटागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -95,6 +115,13 @@ _युधिष्ठिरने पूछा—_ दादाजी! अम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! धर्मिष्ठनू, विष्णुभक्तनू, तत्त्वज्ञनू, पदान्वयनू[^bmr_12_272_272_1] आद वृत्रनु शक्रनिंद हेगॆ हतनादनु?
+
+[^bmr_12_272_272_1]: वेदवाक्यगळन्नु समन्वयिसि हेळुवुदरल्लि कुशलनागिद्दवनु (गीता प्रॆस्/भारत दर्शन) अथवा विष्णुपदवन्नु अरसुत्तिद्दवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं विनिहतो वृत्रः शक्रेण पुरुषर्षभ।  
@@ -115,6 +142,11 @@ _युधिष्ठिरने पूछा—_ दादाजी! अम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! राजशार्दूल! केळुत्तिरुव ननगॆ ई संशयद कुरितु हेळु. वृत्रनादरो शक्रनिगॆ हेगॆ सोतनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतन्मे संशयं ब्रूहि पृच्छते भरतर्षभ।  
@@ -134,6 +166,11 @@ _युधिष्ठिरने पूछा—_ दादाजी! अम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पितामह! महाबाहो! अवर नडुवॆ युद्धवु हेगॆ नडॆयितो अदन्नु विस्तारवागि हेळु. नन्नल्लि परम कुतूहलवुंटागिदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +197,11 @@ _युधिष्ठिरने पूछा—_ दादाजी! अम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हिंदॆ सुरगणगळन्नु कूडिकॊंडु इंद्रनु रथवन्नेरि तन्न मुंदॆ पर्वतदंतॆ बॆळॆदु निंतिद्द वृत्रनन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथेनेन्द्रः प्रयातो वै सार्धं देवगणैः पुरा।  
@@ -179,6 +221,11 @@ _भीष्मजीने कहा—_ राजन्! प्राची�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! अवनु ऐनूरु योजनॆगळष्टु उद्दवागियू मुन्नूरु योजनॆगळिगिंतलू हॆच्चु अगलवागियू बॆळॆदिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +253,11 @@ _भीष्मजीने कहा—_ राजन्! प्राची�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मूरुलोकगळिगू दुर्जयनाद वृत्रन अंथह रूपवन्नु नोडि देवतॆगळु भयगॊंडरु. अवरिगॆ शांतिये इल्लवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् प्रेक्ष्य तादृशं रूपं त्रैलोक्येनापि दुर्जयम्।  
@@ -225,6 +277,11 @@ _भीष्मजीने कहा—_ राजन्! प्राची�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! वृत्रन आ उत्तम रोपवन्नु नोडि शक्रन तॊडॆगळु ऒम्मॆले सॆटॆदु निंतवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -257,6 +314,11 @@ _भीष्मजीने कहा—_ राजन्! प्राची�
 Bhishma said, 'In days of yore, Indra, accompanied by the celestial forces, proceeded on his car, and beheld the Asura Vritra stationed before him like a mountain. He was full five hundred Yojanas in height, O chastiser of foes, and three hundred Yojanas in circumference. Beholding that form of Vritra, which was incapable of being vanquished by the three worlds united together, the celestial became penetrated with fear and full of anxiety. Indeed, suddenly seeing that gigantic form of his antagonist, O king, Indra was struck with palsy in the lower extremities. Then, on the eve of that great battle between the deities and the Asuras, there arose loud shouts from both sides, and drums and other musical instruments began to beat and blow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धवु सन्निहितवागलु समस्त देवतॆगळ मत्तु असुरर सैन्यगळल्लि रणवाद्यगळु मॊळगिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो नादः समभवद् वादित्राणां च निःस्वनः।  
@@ -280,6 +342,11 @@ Bhishma said, 'In days of yore, Indra, accompanied by the celestial forces, proc
 <details><summary>Ganguli</summary>
 
 Beholding Sakra stationed before him, O thou of Kuru's race, Vritra felt neither awe nor fear, nor was he disposed to muster all his energies for the fight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! शक्रनु तन्नॆदुरु निंतिरुवुदन्नु नोडि वृत्रनिगॆ गाबरियू आगलिल्ल. भयवू आगलिल्ल. मिगिलागि अवनिगॆ याव आसॆगळू उंटागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -313,6 +380,11 @@ Beholding Sakra stationed before him, O thou of Kuru's race, Vritra felt neither
 Then the encounter commenced, inspiring the three worlds with terror, between Indra, the chief of the deities, and Vritra of high soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर सुरेंद्र शक्र मत्तु महात्म वृत्रर नडुवॆ मूरुलोकगळिगू भयंकरवाद युद्धवु नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समभवद् युद्धं त्रैलोक्यस्य भयंकरम्।  
@@ -338,6 +410,11 @@ Then the encounter commenced, inspiring the three worlds with terror, between In
 <details><summary>Ganguli</summary>
 
 The entire welkin was enveloped by the combats of both sides with swords and axes and lances and darts and spears and heavy clubs and rocks of diverse sizes and bows of loud twang and diverse kinds of celestial weapons and fires and burning brands.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+खड्गगळिंदलू, पट्टिशगळिंदलू, शूलगळिंदलू, शक्त्यायुधगळिंदलू, तोमरगळिंदलू, मुद्गरगळिंदलू, नाना प्रकारद शिलॆगळिंदलू, भयंकर शब्दमाडुत्तिद्द महा धनुस्सुगळिंदलू, अनेक प्रकारद दिव्यशस्त्रास्त्रगळिंदलू, ज्वालॆगळॊंदिगॆ उरियुत्तिद्द पंजुगळिंदलू देवासुरर आ सैन्यगळॆल्लवू समाकुलवागिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -377,6 +454,11 @@ The entire welkin was enveloped by the combats of both sides with swords and axe
 All the celestials with Grandsire at their head, and all the highly-blessed Rishis, came to witness the battle, on their foremost of cars; and the Siddhas also, O bull of Bharata's race, and the Gandharvas, with the Apsaras, on their own beautiful and foremost of cars, came there (for the same purpose). Then Vritra, that foremost of virtuous persons, quickly overwhelmed the welkin and the chief of the deities with a thick shower of rocks. The celestials, at this, filled with rage, dispelled with their showers of arrows that thick downpour of rocks showered by Vritra in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! पितामहने मॊदल्गॊंडु सर्व देवगणगळू, महाभाग ऋषिगळू आ युद्धवन्नु नोडलु विमानगळल्लि अल्लिगॆ बंदरु. भरतर्षभ! सिद्धरू गंधर्वरू, अप्सरॆयरू विमानगळल्लि बंदु सेरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहपुरोगाश्च सर्वे देवगणास्तथा ।  
@@ -398,6 +480,11 @@ All the celestials with Grandsire at their head, and all the highly-blessed Rish
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग धर्मभृतरल्लि श्रेष्ठ वृत्रनु अंतरिक्षवन्नु आवरिसि कल्लिन मळॆयिंद मत्तु पर्वतगळिंद देवेंद्रनन्नु मुच्चिबिट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +511,11 @@ All the celestials with Grandsire at their head, and all the highly-blessed Rish
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग युद्धदल्लि देवगणगळु क्रुद्धरागि ऎल्लकडॆगळिंदलू शस्त्रगळ मळॆयन्नु सुरिसि वृत्रनिंद प्रेरितवाद कल्लिनमळॆयन्नु होगलाडिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +548,13 @@ Then Vritra, O tiger among the Kurus, possessed of mighty strength and endued wi
 [^g12_12_281_2_n2]: Rathantara is another name for certain Samans, which are so called because of men being able to cross the world with their aid as by a car. (Ratha car, and tri to cross).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुशार्दूल! महाबल महामायावी वृत्रनादरो मायायुद्धदिंद ऎल्लकडॆगळिंदलू देवेंद्रनन्नु मोहगॊळिसिदनु.
+
+वृत्रनिंद पीडितनाद शतक्रतुवु मूर्छॆहोदनु. आग रथंतरसामगायनदिंद वसिष्ठनु अवनन्नु ऎब्बिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृत्रस्तु कुरुशार्दूल महामायो महाबलः।  
@@ -486,6 +585,11 @@ Then Vritra, O tiger among the Kurus, possessed of mighty strength and endued wi
 <details><summary>Ganguli</summary>
 
 "Vasishtha said, 'Thou art the foremost of the gods, O chief of the deities, O slayer of Daityas and Asuras!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठनु हेळिदनु: “देवेंद्र! शक्र! देवश्रेष्ठनागिद्दीयॆ. सुरारिगळन्नु संहरिसुववने! मूरू लोकगळ बलदिंद संपन्ननागिद्दीयॆ. नीनु एकॆ विषादिसुत्तिद्दीयॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -521,6 +625,11 @@ _वसिष्ठजीने कहा—_ देवेन्द्र! त�
 The strength of the three worlds is in thee!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इगो इल्लि ब्रह्म, विष्णु, जगत्प्रभु शिव, भगवान् सोमदेव, मत्तु ऎल्ल परमऋषिगळू सेरिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष ब्रह्मा च विष्णुश्च शिवश्चैव जगत्पतिः।  
@@ -553,6 +662,13 @@ The strength of the three worlds is in thee!
 Why, then, O Sakra, dost thou languish so!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुरेश्वर! साधारण व्यक्तियंतॆ विमोहगॊळ्ळबेड. श्रेष्ठ बुद्धियन्नाश्रयिसि युद्धदल्लि शत्रुवन्नु संहरिसु. [^bmr_12_272_272_2]
+
+[^bmr_12_272_272_2]: दक्षिणात्य पाठदल्लि इदक्कॆ मॊदलु ई ऒंद अधिक श्लोकार्धविदॆ: समुद्विग्नं समीक्ष्य त्वां स्वस्तीत्यूचुर्जयाय ते।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा कार्षीः कश्मलं शक्र कश्चिदेवेतरो यथा।  
@@ -576,6 +692,11 @@ Why, then, O Sakra, dost thou languish so!
 <details><summary>Ganguli</summary>
 
 There, Brahman, and Vishnu, and Siva, that lord of the universe, the illustrious and divine Soma, and all the highest Rishis (stand, beholding thee)!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुरेश्वर! ई लोकगुरु सर्वलोकनमस्कृत भगवान् त्रिनेत्रनु निन्नन्नु निरीक्षिसुत्तिद्दानॆ. मोहवन्नु त्यजिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -603,6 +724,11 @@ There, Brahman, and Vishnu, and Siva, that lord of the universe, the illustrious
 Do not, O Sakra, yield to weakness, like an ordinary person! Firmly resolved on battle, slay thy foes, O chief of the celestials! There, that Master of all the worlds, viz., the Three-eyed (Siva), the adored of all the worlds, is eyeing thee! Cast off this stupefaction, O chief of the celestials! There, those regenerate Rishis, headed by Vrihaspati, are praising thee, for thy victory, in celestial hymns.' [^g12_12_281_3_n1]
 
 [^g12_12_281_3_n1]: 'Praising thee, for thy victory, etc.,' i.e.. the Rishis are uttering hymns of praise for conferring victory on thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्र! इदो बृहस्पतिये मॊदलाद ब्रह्मर्षिगळु दिव्य स्तवदिंद निन्न जयक्कागि स्तुतिसुत्तिद्दारॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -635,6 +761,11 @@ Do not, O Sakra, yield to weakness, like an ordinary person! Firmly resolved on 
 "Bhishma continued, 'While Vasava of great energy was thus being restored to consciousness by the high-souled Vasishtha, his strength became greatly enhanced.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “महात्म वसिष्ठनु ई रीति संबोधिसलु उत्तम तेजस्वी वासवन बलवु अतियायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सम्बोध्यमानस्य वसिष्ठेन महात्मना।  
@@ -658,6 +789,11 @@ _भीष्मजी कहते हैं—_ राजन्! महात�
 <details><summary>Ganguli</summary>
 
 The illustrious chastiser of Paka then, relying upon his intelligence, had recourse to high Yoga and with its aid dispelled these illusions of Vritra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग भगवान् पाकशासननु बुद्धियन्नु आश्रयिसि महा योगयुक्तनागि आ मायॆयन्नु होगलाडिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -684,6 +820,11 @@ The illustrious chastiser of Paka then, relying upon his intelligence, had recou
 <details><summary>Ganguli</summary>
 
 Then Vrihaspati, the son of Angiras, and those foremost of Rishis possessed of great prosperity, beholding the prowess of Vritra, repaired to Mahadeva, and impelled by the desire of benefiting the three worlds, urged him to destroy the great Asura.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर अंगिरस सुत श्रीमान् बृहस्पति मत्तु परम ऋषिगळु वृत्रन विक्रांतवन्नु नोडि महेश्वरन बळिसारि लोकगळ हितवन्नु बयसि वृत्रविनाशद कुरितु हेळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -718,6 +859,11 @@ Then Vrihaspati, the son of Angiras, and those foremost of Rishis possessed of g
 The energy of that illustrious lord of the universe thereupon assumed the character of a fierce fever and penetrated the body of Vritra the lord of Asuras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग जगत्पतिय तेजस्सु ज्वरवागि महारौद्र दैत्यवर वृत्रनन्नु समावेशगॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भगवतस्तेजो ज्वरो भूत्वा जगत्पतेः ॥ ३० ॥  
@@ -747,6 +893,11 @@ The energy of that illustrious lord of the universe thereupon assumed the charac
 <details><summary>Ganguli</summary>
 
 The illustrious and divine Vishnu, adored of all the worlds, bent upon protecting the universe, entered the thunderbolt of Indra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वलोकपूजित लोकसंरक्षणानिरत भगवान् देव विष्णुवू कूड इंद्रन वज्रवन्नु समावेशगॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -780,6 +931,11 @@ The illustrious and divine Vishnu, adored of all the worlds, bent upon protectin
 <details><summary>Ganguli</summary>
 
 Then Vrihaspati of great intelligence and Vasishtha of exceeding energy, and all the other foremost of Rishis, repairing to Him of a hundred sacrifices, viz., the boon-giving Vasava, the adored of all the worlds, addressed him, saying, 'Slay Vritra, O puissant one, without delay!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! अनंतर धीमान् बृहस्पति, महातेजस्वी वसिष्ठ मत्तु सर्व परम ऋषिगळू शतक्रतु लोकपूजित वरद वासवन बळिसारि एकाग्रमनस्करागि वृत्रनन्नु कॊल्लु ऎंदु हेळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -825,6 +981,11 @@ Then Vrihaspati of great intelligence and Vasishtha of exceeding energy, and all
 [^g12_12_281_4_n1]: Raudrah may mean also 'appertaining to Rudra, which is another name of Mahadeva.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महेश्वरनु हेळिदनु: “शक्र! ई वृत्रनु महा बलदिंद आवृतनागिद्दानॆ. विश्वात्मनाद इवनु ऎल्लकडॆ होगबल्लनु. बहुमायनॆंदू विश्रुतनागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष वृत्रो महान् शक्र बलेन महता वृतः।  
@@ -857,6 +1018,11 @@ _महेश्वर बोले—_ इन्द्र! यह महान�
 "Maheswara said, 'Yonder, O Sakra, stands the great Vritra, accompanied by a great force. He is the soul of the universe, capable of going everywhere, endued with large powers of illusion, and possessed of great celebrity. This foremost of Asuras is, therefore, incapable of being vanquished by even the three worlds united together. Aided by Yoga, do thou slay him, O chief of the deities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुरेश्वर! त्रैलोक्यगळिगू दुर्जयनागिरुव ई असुरश्रेष्ठनन्नु योगवन्नाश्रयसि संहरिसु. आदरॆ इवनन्नु अपमानिसबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदेनमसुरश्रेष्ठं त्रैलोक्येनापि दुर्जयम् ।  
@@ -880,6 +1046,11 @@ _महेश्वर बोले—_ इन्द्र! यह महान�
 <details><summary>Ganguli</summary>
 
 Do not disregard him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमराधिप! बलक्कागिये इवनु अरवत्तु साविर वर्षगळु तपस्सन्नु तपिसिदनु. सुरेश्वर! ब्रह्मनु इवनिगॆ योगिगळ महत्त्ववन्नू, महामायत्ववन्नू, महाबलत्ववन्नू, मत्तु उत्तम तेजस्सन्नू वरवागि नीडिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -938,6 +1109,11 @@ For full sixty thousand years, O chief of the celestials, Vritra practised the s
 I impart to thee my energy, O Vasava! The Danava has now lost his coolness. Do thou, therefore, slay him now with thy thunderbolt!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासव! इदो नोडु. नन्न तेजस्सु निन्नल्लि समावेशगॊळ्ळुत्तदॆ. ई दानव वृत्रनन्नु वज्रदिंद नीने संहरिसु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् त्वां मामकं तेजः समाविशति वासव।  
@@ -966,6 +1142,11 @@ I impart to thee my energy, O Vasava! The Danava has now lost his coolness. Do t
 <details><summary>Ganguli</summary>
 
 "Sakra said, 'Before thy eyes, O foremost of gods, I shall, through thy grace, slay with my thunderbolt this invincible son of Diti.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “भगवन्! सुरर्षभ! निन्न प्रसाददिंद नीनु नोडुत्तिरुवागले ई दितिय मग दुरासदनन्नु वज्रदिंद संहरिसुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -998,6 +1179,11 @@ _इन्द्रने कहा—_ भगवन्! सुरश्रे�
 "Bhishma continued, 'When the great Asura or Daitya was overtaken by that fever (born of Mahadeva's energy), the deities and the Rishis, filled with joy, uttered loud cheers, At the same time drums, and conchs of loud blare, and kettle drums and tabors began to beat and blow by thousands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “महासुर दैत्यनल्लि ज्वरवु आवेशगॊळ्ळलु देवतॆगळु मत्तु ऋषिगळल्लि महा हर्षनादवुंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आविश्यमाने दैत्ये तु ज्वरेणाथ महासुरे।  
@@ -1017,6 +1203,11 @@ _भीष्मजी कहते हैं—_ राजन्! जब मह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर सहस्रारु दुंदुभिगळू, महास्वनद शंखगळू, मुरज-डिंडिमगळू मॊळगिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1043,6 +1234,13 @@ _भीष्मजी कहते हैं—_ राजन्! जब मह
 Suddenly all the Asuras became afflicted with the loss of memory. In a trice, their powers of illusion also disappeared.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षणदल्लिये सर्व असुरर महा स्मृतिलोपवुंटायितु. आ बलशालिगळ प्रज्ञॆयू नाशवागतॊडगितु. [^bmr_12_272_272_3]
+
+[^bmr_12_272_272_3]: मायानाशाश्च (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असुराणां तु सर्वेषां स्मृतिलोपो महानभूत्।  
@@ -1066,6 +1264,11 @@ Suddenly all the Asuras became afflicted with the loss of memory. In a trice, th
 <details><summary>Ganguli</summary>
 
 The Rishis and the deities, ascertaining the foe to be thus possessed, uttered the praises of both Sakra and Isana, and began to urge the former (to make no delay in destroying Vritra).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ज्वरवु आविष्टवादुदन्नु तिळिदु ऋषिगळु मत्तु देवतॆगळु ईशान शक्रनन्नु स्तुतिसुत्ता प्रचोदिसिदरू कूड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1095,6 +1298,11 @@ The form that Indra assumed on the eve of the encounter, while seated on his car
 [^g12_12_281_7_n1]: This account of the encounter between Vritra and Indra is substantially different from what occurs in the Vana Parva. Then again the part the Rishis are made to take in the slaughter of the Asura is certainly censurable. The great Rishis, even for benefiting the three worlds, would not certainly injure any creature. In the above account, Vasishtha and Vrihaspati and the others are very much represented as persons who have bet largely on Indra's success. In the account occurring in the Vana Parva, Indra is represented as standing in awful dread of Vritra and hurling his thunderbolt without even deliberate aim, and refusing to believe that his foe was dead till assured by all the deities. The present account seems to be a much older than that in the Vana Parva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ युद्धकालदल्लि ऋषिगळिंद स्तुतिसल्पडुत्तिद्द रथस्थनागिद्द शक्रन रूपवु नोडलू कष्टवागुवंतित्तु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथस्थस्य हि शक्रस्य युद्धकाले महात्मनः।  
@@ -1104,6 +1312,11 @@ The form that Indra assumed on the eve of the encounter, while seated on his car
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 युद्धके समय रथपर बैठकर ऋषियोंके द्वारा अपनी स्तुति सुनते हुए महामना इन्द्रका रूप ऐसा तेजस्वी प्रतीत होता था कि उसकी ओर देखना भी अत्यन्त कठिन जान पड़ता था॥४४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि वृत्रवध ऎन्नुव इन्नूराऎप्पत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

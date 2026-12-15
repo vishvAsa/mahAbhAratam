@@ -14,6 +14,11 @@ title_full = "018 अर्जुनका राजा जनक और उन�
 
 अर्जुनका राजा जनक और उनकी रानीका दृष्टान्त देते हुए युधिष्ठिरको संन्यास ग्रहण करनेसे रोकना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननु राजा जनक मत्तु अवन राणिय दृष्टांतवन्नित्तु युधिष्ठिरनु संन्यासग्रहण माडुवुदन्नु तडॆयुवुदु (1-38).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "018 अर्जुनका राजा जनक और उन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन मातिन मुळ्ळुगळिंद पीडितनाद मत्तु शोक-दुःखगळिंद संतप्तनाद अर्जुननु सुम्मनागि कुळितिद्द राजनिगॆ पुनः हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -71,6 +81,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Vaisampayana said, "When Yudhishthira, after saying these words, became silent, Arjuna, afflicted by that speech of the king, and burning with sorrow and grief, once more addressed his eldest brother, saying, 'People recite this old history, O Bharata, about the discourse between the ruler of the Videhas and his queen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भारत! हिंदॆ विदेहराज मत्तु अवन पत्नि इवर नडुवॆ नडॆद संवादवन्नु जनरु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथयन्ति पुरावृत्तमितिहासमिमं जनाः ।  
@@ -101,6 +116,11 @@ _अर्जुनने कहा—_ भारत! विज्ञ पुर�
 That history has reference to the words which the grief-stricken spouse of the ruler of the Videhas had said to her lord when the latter, abandoning his kingdom, had resolved to lead a life of mendicancy. Casting off wealth and children and wives and precious possessions of various kinds and the established path for acquiring religious merit and fire itself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज्यवन्नु त्यजिसि भिक्षुवागिरलु निश्चयिसिद जनेश्वर विदेहराजनिगॆ दुःखितळाद राणियु हेळिदुदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्सृज्य राज्यं भिक्षार्थं कृतबुद्धिं नरेश्वरम्।  
@@ -128,6 +148,15 @@ That history has reference to the words which the grief-stricken spouse of the r
 <details><summary>Ganguli</summary>
 
 King Janaka shaved his head (and assumed the garb of a mendicant).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऐश्वर्य, मक्कळु, मित्ररु, विविध रत्नगळु, मत्तु पावन गृहस्थाश्रमवन्नु त्यजिसि जनकनु तलॆबोळिसिकॊंडु भिक्षुवागलु निश्चयिसिदनु.
+
+भिक्षावृत्तियन्नु अवलंबिसि ऒंदु मुष्टि धान्यद हिट्टन्ने तिन्नुत्तिद्द, निरीहनागिद्द, मत्सरवन्नु तॊरॆदिद्द अवनन्नु अवन प्रिय भार्यॆयु नोडिदळु.
+
+आ मनस्विनी पत्नियु क्रुद्धळागि भयवन्ने तॊरॆदिद्द पतिय बळिसारि युक्तियुक्तवाद ई मातुगळन्नाडिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -163,6 +192,11 @@ King Janaka shaved his head (and assumed the garb of a mendicant).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“धन-धान्य समृद्धवागिरुव निन्न ई राज्यवन्नु नीने तॊरॆदु कापाल वृत्तियन्नेकॆ हिडिदिरुवॆ? मुष्टि धान्यवन्नु तिन्नुवुदु वनचररिगॆ सरियादुदु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथमुत्सृज्य राज्यं स्वं धनधान्यसमन्वितम्।  
@@ -193,6 +227,11 @@ King Janaka shaved his head (and assumed the garb of a mendicant).
 His dear spouse beheld him deprived of wealth, installed in the observance of the vow of mendicancy, resolved to abstain from inflicting any kind of injury on others, free from vanity of every kind, and prepared to subsist upon a handful of barley fallen off from the stalk and to be got by picking the grains from crevices in the field. Approaching her lord at a time when no one was with him, the queen, endued with great strength of mind, fearlessly and in wrath, told him these words fraught with reason: 'Why hast thou adopted a life of mendicancy, abandoning thy kingdom full of wealth and corn? A handful of fallen off barley cannot be proper for thee.
 
 Thy resolution tallies not with thy acts, since abandoning thy large kingdom thou covetest, O king, a handful of grain! With this handful of barley, O king, wilt thou succeed in gratifying thy guests, gods. Rishis and Pitris? This thy labour, therefore, is bootless.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! निन्न प्रतिज्ञॆये ऒंदागिद्दरॆ नीनु माडुत्तिरुवुदु इन्नॊंदागिदॆ! पार्थिव! महाराज्यवन्नु त्यजिसि स्वल्पदल्लिये तृप्तिपडॆयुववनागिबिट्टॆयल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -231,6 +270,11 @@ Thy resolution tallies not with thy acts, since abandoning thy large kingdom tho
 Alas, abandoned by all these, viz., gods, guest and Pitris, thou leadest a life, of wandering mendicancy, O king, having cast off all action. Thou wert, before this, the supporter of thousands of Brahmanas versed in the three Vedas and of many more besides. How canst thou desire to beg of them thy own food today? Abandoning thy blazing prosperity, thou castest thy eyes around like a dog (for his food).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इंदु नीनु अतिथिगळन्नु, देवर्षि-पितृगळन्नु सत्करिसलु शक्यनागिल्ल. निन्न परिश्रमगळॆल्लवू व्यर्थवादंतॆये!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतेनातिथयो राजन् देवर्षिपितरस्तथा ।  
@@ -256,6 +300,11 @@ Alas, abandoned by all these, viz., gods, guest and Pitris, thou leadest a life,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! देवतॆगळु, अतिथिगळु मत्तु पितृगळु ऎल्लरन्नू परित्यजिसि नीनु निष्कर्मियागिद्दुकॊंडु तिरुगुवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवतातिथिभिश्चैव पितृभिश्चैव पार्थिव ।  
@@ -280,6 +329,11 @@ Alas, abandoned by all these, viz., gods, guest and Pitris, thou leadest a life,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूरुवेदगळन्नु तिळिदिरुव सहस्रारु वृद्ध ब्राह्मणर पोषकनागिद्दुकॊंडु ईग लोकद अन्यरिंद पोषणॆगॊळ्ळलु बयसुत्तिरुवॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -311,6 +365,11 @@ Alas, abandoned by all these, viz., gods, guest and Pitris, thou leadest a life,
 Thy mother hath today been made sonless by thee, and thy spouse, the princess of Kosala, a widow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बॆळगुत्तिरुव संपत्तन्नु त्यजिसि नीनु नायियंतॆये तोरुत्तिरुवॆ! इंदु निन्न तायियु बंजॆयादळु मत्तु निन्न पत्नियाद कौसल्यॆ नानु पतिहीनळादॆनु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रियं हित्वा प्रदीप्तां त्वं श्ववत् सम्प्रति वीक्ष्यसे।  
@@ -336,6 +395,11 @@ Thy mother hath today been made sonless by thee, and thy spouse, the princess of
 These helpless Kshatriyas, expectant of fruit and religious merit, wait upon thee, placing all their hopes on thee. By killing those hopes of theirs, to what regions shalt thou go, O king, especially when salvation is doubtful and creatures are dependent on actions? Sinful as thou art, thou hast neither this world nor the other, since thou wishest to live, having cast off thy wedded wife? Why, indeed, dost thou lead a life of wandering mendicancy, abstaining from all actions, after having abandoned garlands and perfumes and ornaments and robes of diverse kinds?
 
 Having been, as it were, a large and sacred take unto all creatures, having been a mighty tree worthy of adoration and granting its shelter unto all, alas, how canst thou wait upon and worship others?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्म-कामनॆगळन्नु साधिसिकॊळ्ळलु ई क्षत्रियरु निन्नन्ने उपासनॆमाडुत्तिद्दारॆ. आकांक्षॆगळन्नु हॊंदिरुव ई दीनरु फलक्कागि निन्न सेवॆयल्लि तत्पररागिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -368,6 +432,11 @@ Having been, as it were, a large and sacred take unto all creatures, having been
 If even an elephant desists from all work, carnivorous creatures coming in packs and innumerable worms would eat it up.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवरन्नु विफलरन्नागिसि नीनु याव लोकगळिगॆ होगुत्तीयॆ? राजन्! परतंत्रराद मनुष्यरिगॆ मोक्षवु निश्चयवादुदल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांश्च त्वं विफलान् कुर्वन् कं नु लोकं गमिष्यसि।  
@@ -393,6 +462,11 @@ If even an elephant desists from all work, carnivorous creatures coming in packs
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मपत्नियन्नु परित्यजिसि जीविसलु बयसुव निनगॆ ई पापकर्मदिंद ई लोकदल्लियू परलोकदल्लियू सुखवु दॊरकलारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव तेऽस्ति परो लोको नापरः पापकर्मणः।  
@@ -416,6 +490,11 @@ If even an elephant desists from all work, carnivorous creatures coming in packs
 <details><summary>Ganguli</summary>
 
 What need be said of thyself that art so powerless? How couldst thy heart be set on that mode of life which recommends an earthen pot, and a triple-headed stick, and which forces one to abandon his very clothes and which permits the acceptance of only a handful of barley after abandonment of everything? If, again, thou sayest that kingdom and a handful of barley are the same to thee, then why dost thou abandon the former!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हार-गंध-अलंकार मत्तु विविध वस्त्रगळन्नु त्यजिसि कर्तव्य हीननागि नीनु एकॆ परिव्राजकनागलु बयसुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -449,6 +528,11 @@ What need be said of thyself that art so powerless? How couldst thy heart be set
 If, again, a handful of barley becomes an object of attachment with thee, then, thy original resolution (of abandoning everything) falls to the ground, If, again, thou canst act up to thy resolution of abandoning everything! then who am I to thee, who art thou to me, and what can be thy grace to me?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळिगू सरोवरदंतिद्दु नीनु महा पावननागिद्दॆ. विशाल वृक्षदंतॆ नीनु ऎल्लरिगू नॆरळन्नित्तु सेवॆसल्लिसुत्तिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निपानं सर्वभूतानां भूत्वा त्वं पावनं महत्।  
@@ -473,6 +557,11 @@ If, again, a handful of barley becomes an object of attachment with thee, then, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लवन्नू तॊरॆदु बिद्दिरुव आनॆयन्नु मांसाशि प्राणिगळू क्रिमिगळू जीवसहित तिंदुहाकिबिडुत्तवॆ. इन्नु निष्कर्मियागुव निन्न कुरितेनु हेळुवुदिदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -504,6 +593,11 @@ If, again, a handful of barley becomes an object of attachment with thee, then, 
 If thou beest inclined to grace, rule then this Earth!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न ई कमंडलुवन्नु यारादरू अपहरिसिकॊळ्ळबहुदु. निन्न ई त्रिदंडवन्ने अपहरिसिकॊंडु होगबहुदु. नीनु उट्टिरुव वस्त्रवन्नू कित्तुकॊळ्ळबहुदु. आग निन्न मनोस्थितियु हेगिरुत्तदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य इमां कुण्डिकां भिन्द्यात् त्रिविष्टब्धं च यो हरेत्।  
@@ -528,6 +622,13 @@ If thou beest inclined to grace, rule then this Earth!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लवन्नू त्यागमाडि ऒंदु मुष्टि हुरिधान्यवन्नु अवलंबिसलु हॊरट निनगॆ ऎल्लवू समवॆंदु हेगॆ तोरुत्तिदॆ ऎन्नुवुदु ननगॆ अर्थवागुत्तिल्ल! मुष्टि हुरिधान्यवन्नु केळुवुदरिंद निन्न ई ऎल्लवन्नू समवॆंदु काणुवॆ ऎन्नुव प्रतिज्ञॆयु भंगवागुवुदिल्लवे?[^bmr_12_018_18_1]
+
+[^bmr_12_018_18_1]: नीनु संन्यासियादरू निनगॊंदु वस्तुविन अगत्यविदॆ ऎंदायितु. हुरिद हिट्टिगू राज्यक्कू याव व्यत्यासवन्नू नीनु काणद नंतर राज्यवन्नादरू नीनु एकॆ त्यजिसुवॆ? कल्लिगू चिन्नक्कू व्यत्यासविल्लवॆंदु तिळिद मात्रक्कॆ इरुव चिन्नवॆल्लवन्नू हॊरगॆ ऎसॆयुवुदक्कॆ अर्थविल्ल. जीवनक्कागि हुरिद हिट्टादरू बेके बेकु. ऒंदु बेकादरॆ इन्नॊंदु एकॆ बेड? यावुदू बेड ऎंदु हेळिकॊंडु मनुष्यनु जीविसिरलारनु. हुरिद हिट्टन्नु बिडलारदंतॆ राज्यवन्नू बिडुव अगत्यविल्ल. (भारत दर्शन)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -590,6 +691,11 @@ They that are desirous of happiness but are very poor and indigent and abandoned
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग नानु निनगॆ ऎनागुत्तेनॆ? इंदु नन्न मेलॆ निनगिरुव अनुग्रहक्कॆ एनागुत्तदॆ? राजन्! निन्न अनुग्रहविद्दरॆ भूमियन्नु आळु! अरमनॆ, उत्तम हासिगॆ, वाहन, वस्त्रा-भरणगळन्नु भोगिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रशाधि पृथिवीं राजन् यदि तेऽनुग्रहो भवेत्।  
@@ -622,6 +728,13 @@ But he who imitates those men by abandoning palatial mansions and beds and vehic
 Who, indeed, of these two shouldst be regarded the superior?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रीयिंद निराशॆगॊंड, निर्धन, बंधु-मित्ररिल्लद मत्तु अकिंचनराद संन्यासिगळु सुखक्कागिये तमगॆ बेकाद सलकरणॆगळन्नु (कमंडलु-कृष्णाजिन इत्यादि) संगहिसिट्टुकॊंडिरुत्तारॆ.[^bmr_12_018_18_2]
+
+[^bmr_12_018_18_2]: नीलकंठरु ई श्लोकक्कॆ हीगॆ अर्थैसिद्दारॆ: सौखिकैः परम सुखार्थिभिः संन्यासिभिः संभृतानर्थान् कुंडिकादीन् वीक्ष्य यः स्वयमपि तथा करोति किं नु तत् राज्यादिकं त्यजत्यपि नैव त्यजति किं तु उचितं परिग्रहं त्यक्त्वा दैवोपहतत्त्वादनुचितं परिग्रहांतरमेव करोति. इत्यसंगत्यं अस्य दुर्लभमित्यर्थः – अर्थात् – परमसुखाभिलाषिगळाद संन्यासिगळिंद संपादिसल्पट्ट कमंडलुवे मॊदलादवुगळन्नु नोडि यावनु तानू हागॆये माडलु होगुत्तानो अवनु राज्यादिगळन्नु परित्यागमाडिदरू राजोचितवाद परिग्रहकार्यवन्नु त्यजिसि दैवोपहतनादुदरिंद अनुचितवाद बेरॆ रीतिय परिग्रहवन्ने माडुत्तानॆ. राजनिगॆ युक्तवाद करादि परिग्रहवन्नु बिट्टंतायितु. अहितवाद धानामुष्टियन्नु परिग्रहिसिदंतायितु. आदुदरिंद संन्यासियादरू संगवु तप्पले इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रिया विहीनैरधनैस्त्यक्तमित्रैरकिंचनैः ।  
@@ -646,6 +759,11 @@ Who, indeed, of these two shouldst be regarded the superior?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यावागलू वस्तुगळन्नु संग्रहिसुवुदरल्लि निरतरादवर मत्तु यावागलू दानमाडुववर नडुविन अंतरवन्नु तिळिदुको! इवरिब्बरल्लि यारु श्रेष्ठरॆनिसिकॊळ्ळुत्तारॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -677,6 +795,13 @@ Who, indeed, of these two shouldst be regarded the superior?
 If a gift be made to one who always accepts gifts, or to one that is possessed of pride, that gift becomes bootless like the clarified butter that is poured upon a forest-conflagration.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+साधुगळल्लि मत्तु दंभवन्नु तॊरॆदवरल्लि यावागलू बेडुववरिगॆ दानमाडिद दक्षिणॆयु दावाग्नियल्लि होममाडिदंतॆ व्यर्थवागुत्तदॆ. [^bmr_12_018_18_3]
+
+[^bmr_12_018_18_3]: भारत दर्शनदल्लि ई श्लोकार्धद बदलागि सदैव याचमानेषु तथा दंभान्वितेषु च।   अर्थात् यावागलू बेडुववरिगॆ मत्तु दांभिकनिगॆ ऎंदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदैव याचमानेषु तथा दम्भान्वितेषु च।  
@@ -701,6 +826,11 @@ If a gift be made to one who always accepts gifts, or to one that is possessed o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! तन्नल्लि हाकिद कट्टिगॆयन्नु संपूर्णवागि सुडदे अग्नियु हेगॆ प्रशमनगॊळ्ळुवुदिल्लवो हागॆ सदा बेडुव द्विजनु बेडुत्तिरुवुदु दॊरॆयदे शांतनागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -738,6 +868,13 @@ If a gift be made to one who always accepts gifts, or to one that is possessed o
 As a fire, O king, never dies till it has consumed all that has been thrown into it, even so a beggar can never be silenced tilt he receives a donative.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्पुरुषरु, वेदगळु मत्तु अन्नगळन्नु अवलंबिसिये ई लोकदल्लि प्रकृतियु स्थिरवागि नॆलॆसिदॆ. दानमाडुव दानिगळु इरदिद्दरॆ मोक्षगळन्नु बयसुव मुनिगळु ऎल्लिरुत्तिद्दरु? [^bmr_12_018_18_4]
+
+[^bmr_12_018_18_4]: भारत दर्शनदल्लि ई श्लोकक्कॆ व्यत्यासवागिरुव श्लोकविदॆ: सतां वै ददतोऽन्नं च लोकेऽस्मिन् प्रकृतिध्रुवा। न चेद्राजा भवेद्धाता कुतःस्युमोक्षकांक्षिणः।। अर्थात् ई लोकदल्लि दानिगळु कॊडुव अन्नवे सत्पुरुषर जीविकॆगॆ शाश्वत आधारवागिरुत्तदॆ. सत्पुरुषरिगॆ दानमाडुव राजनिगॆ राज्यवु स्थिरवागिरुत्तदॆ. राजनु दानियागिरदिद्दरॆ मोक्षापेक्षिगळाद मुनिगळु ऎल्लिरुत्तिद्दरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सतां वै ददतोऽन्नं च लोकेऽस्मिन् प्रकृतिर्ध्रुवा।  
@@ -762,6 +899,11 @@ As a fire, O king, never dies till it has consumed all that has been thrown into
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लि अन्नवन्नु दानमाडुवुदरिंद गृहस्थनॆनिसिकॊळ्ळुत्तानॆ. अदे अन्नवन्नु बेडुववरु संन्यासिगळॆनिसिकॊळ्ळुत्तारॆ. अन्नदिंदले प्राणवु बॆळॆयुत्तदॆ. आदुदरिंद अन्नवन्नु दानमाडुववनु प्राणवन्नु दानमाडुववनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -788,6 +930,11 @@ As a fire, O king, never dies till it has consumed all that has been thrown into
 In this world, the food that is given by a charitable person is the sure support of the pious. If, therefore, the king does not give (food) where will the pious that are desirous of salvation go? They that have food (in their houses) are house-holders. Mendicants are supported by them. Life flows from food. Therefore, the giver of food is the giver of life. Coming out from among those that lead a domestic mode of life, mendicants depend upon those very persons from whom they come. Those self-restrained men, by doing this, acquire and enjoy fame and power. One is not to be called a mendicant for his having only renounced his possessions, or for his having only adopted a life of dependence on eleemosynary charity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संन्यासिगळु गृहस्थाश्रमदिंद निर्वृत्तरादरू गृहस्थरन्ने आश्रयिसिरुत्तारॆ. आदुदरिंद गृहस्थाश्रमवे संन्यासद उगम, नॆलॆ मत्तु आश्रयवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहस्थेभ्योऽपि निर्मुक्ता गृहस्थानेव संश्रिताः।  
@@ -811,6 +958,11 @@ In this world, the food that is given by a charitable person is the sure support
 <details><summary>Ganguli</summary>
 
 He who renounces the possessions and pleasures of the world in a sincere frame of mind is to be regarded a true mendicant.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+त्यागदिंद, विद्यॆयिंद, मुंडनमाडिकॊंडिरुवुदरिंद मत्तु बेडुवुदरिंद भिक्षुवॆनिसिकॊळ्ळुवुदिल्ल. सरळनागिद्दु यारु अर्थवन्नु त्यजिसुत्तानो अवने सुखी भिक्षुकनॆंदु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -846,6 +998,11 @@ Unattached at heart, though attached in outward show, standing aloof from the wo
 Having shaved their heads clean and adopted the brown robe, men may be seen to betake themselves to a life of wandering mendicancy, though bound by various ties and though ever on the lookout for bootless wealth. They who, casting off the three Vedas, their usual occupations, and children, adopt a life or mendicancy by taking up the triple-headed crutch and the brown robe, are really persons of little understanding. Without having cast off anger and other faults, the adoption of only the brown robe, know, O king, is due to the desire of earning the means of sustenance. Those persons of clean-shaven heads that have set up the banner of virtue, have this only (viz., the acquisition of sustenance) for their object in life. Therefore, O king, keeping thy passions under control, do thou win regions of bliss hereafter by supporting them that are truly pious amongst men of matted locks or clean-shaven heads, naked or clad in rags, or skins or brown robes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीपते! आसक्तियिल्लदिद्दरू आसक्तनंतॆ लोकव्यवहारगळन्नु नडॆसिकॊंडु होगुत्ता निस्संगनागि बंधनगळिंद मुक्तनागि, मित्र-शत्रुगळल्लि समभावदिंद इरुववनु राजनागिद्दरू मुक्तनादंतॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असक्तः सक्तवद् गच्छन् निःसंगो मुक्तबन्धनः।  
@@ -870,6 +1027,11 @@ Having shaved their heads clean and adopted the brown robe, men may be seen to b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मुंडनमाडिकॊंडु काषायवस्त्रगळन्नु धरिसि दानगळिगॆ अलॆदाडुववरु अनेकविधद पाशगळिंद बद्धरागि वृथा कूडिसिकॊळ्ळुव आसॆयिंदिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -898,6 +1060,11 @@ Having shaved their heads clean and adopted the brown robe, men may be seen to b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यारु मूरु वेदगळन्नू, अवुगळु हेळिरुव कर्मगळन्नू, पुत्ररन्नू परित्यजिसि त्रिदंडवन्नु हिडिदु काषायवस्त्रवन्नु परिग्रहिसुत्तारो अवरु बुद्धिहीनरे सरि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयीं च नाम वार्तां च त्यक्त्वा पुत्रान् व्रजन्ति ये।  
@@ -917,6 +1084,11 @@ Having shaved their heads clean and adopted the brown robe, men may be seen to b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हृदयदल्लि आसॆगळन्निट्टुकॊंडु काषायवन्नु धरिसुवुदु ऒंदु सोगु ऎंदे नीनु तिळि. धर्मद सोगन्नु हाकिकॊंडु तिरुगाडुव मुंडरिगॆ संन्यासिगळॆन्नुवुदु व्यर्थवे सरि ऎंदु ननगन्निसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -949,6 +1121,11 @@ Having shaved their heads clean and adopted the brown robe, men may be seen to b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! नीनु जितेंद्रियनागिद्दुकॊंडु काषायवस्त्रधारिगळन्नु, कृष्णाजिन-वल्कलगळन्नु उट्टवरन्नू, दिगंबरराद अवधूतरन्नू, मुंडन माडिसिकॊंडवरन्नू, जटाधारिगळन्नू, साधुगळन्नू पालिसुत्ता लोकगळन्नु गॆल्लु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काषायैरजिनैश्चीरैर्नग्नान् मुण्डान् जटाधरान् ।  
@@ -977,6 +1154,11 @@ Having shaved their heads clean and adopted the brown robe, men may be seen to b
 <details><summary>Ganguli</summary>
 
 Who is there that is more virtuous than he who maintains his sacred fire, who performs sacrifices with presents of animals and Dakshina, and who practises charity day and night?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गुरुगळ अग्निकार्य-दानगळिगॆ, मत्तु पशु-दक्षिणॆगळिंद कूडिद क्रतुगळिगॆ द्रव्यसंग्रहगळन्नु माडुववरिगिंतलू हॆच्चु धर्मपरायणरादवरु बेरॆ यारिद्दारॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1009,6 +1191,11 @@ Who is there that is more virtuous than he who maintains his sacred fire, who pe
 "Arjuna continued, 'King Janaka is regarded to have been a truth-knowing person in this world. Even he, in this matter (viz., the ascertainment of duty) had become stupefied. Do not yield to stupefaction! Even thus the duties of Domesticity are observed by persons practising charity. By abstaining from injuries of all kinds, by casting off desire and wrath, by being engaged in protecting all creatures, by observing the excellent duty of charity, and lastly by cherishing superiors and persons of age, we shall succeed in attaining such regions of bliss as we like.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तत्त्वज्ञ राजा जनकन कुरितु लोकवु ई गीतॆयन्नु हाडुत्तदॆ. अवनू कूड मोहसंपन्ननागिद्दनु. अवनंतॆ नीनु मोहवशनागबेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्त्वज्ञो जनको राजा लोकेऽस्मिन्निति गीयते।  
@@ -1030,6 +1217,13 @@ _अर्जुन कहते हैं—_ महाराज! राजा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नावू कूड धर्मवन्ननुसरिसुत्ता सदा इतररिगॆ दानगळन्नु नीडुत्ता, दयागुणसंपन्नरागि, काम-क्रोधगळन्नु तॊरॆदु, उत्तम दानगळन्नु नीडुत्ता प्रजॆगळन्नु पालिसोण! ब्राह्मणप्रियरागिद्दु सत्यवादिगळागिद्दुकॊंडु इष्टवाद लोकगळन्नु पडॆदुकॊळ्ळोण!” [^bmr_12_018_18_5]
+
+[^bmr_12_018_18_5]: इदर नंतर ई ऒंदु अधिक श्लोकविदॆ: देवताथितिभूतानां निर्वपंतो यथाविधि।   स्थानमिष्टमवाप्स्यामो ब्रह्मण्याः सत्यवादिनः।। (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1075,6 +1269,11 @@ By duly gratifying gods, guests, and all creatures, by worshipping Brahmanas, an
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इसी प्रकार देवता, अतिथि और समस्त प्राणियोंको विधिपूर्वक उनका भाग अर्पण करते हुए यदि हम ब्राह्मणभक्त और सत्यवादी बने रहेंगे तो हमें अभीष्ट स्थानकी प्राप्ति अवश्य होगी॥४०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि अर्जुनवाक्य ऎन्नुव हदिनॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

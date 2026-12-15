@@ -26,6 +26,11 @@ title_full = "001 राजा विराटकी सभामें भग�
 
 राजा विराटकी सभामें भगवान् श्रीकृष्णका भाषण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विवाहद नंतर विराटन सभॆयल्लि पांडवरु, वृष्णिगळु, पांचालरु मत्तु विराटरु आसीनरादुदु (1-9). ऒप्पंददंतॆ पांडवरु वनवास-अज्ञातवासगळन्नु मुगिसिद्दारॆंदू, अवर राज्यवु अवरिगॆ दॊरॆयबेकॆंदू, ऒंदुवेळॆ दुर्योधननु अवरिगॆ राज्यवन्नु हिंदिरुगिसदे इद्दरॆ ईग पांडवरिगॆ सहायकरिद्दारॆंदू, आदरॆ निर्धरिसुवुदर मॊदलु कौरवर विचारगळेनॆंदु तिळिदुकॊळ्ळलु अवरल्लिगॆ समर्थ दूतनन्नु कळुहिसबेकॆंदु कृष्णनु सभॆयल्लि विषयवन्नु प्रस्तापिसिदुदु (10-25).
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -70,6 +75,11 @@ OM! HAVING BOWED down to Narayana, and Nara the most exalted of male beings, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अभिमन्युविन विवाहवन्नु पूरैसि आ कुरुप्रवीररु तम्म पक्षदवरॊंदिगॆ नाल्कु रात्रिगळन्नु संतोषदिंद कळॆदु मारनॆय दिन विराटन सभॆयन्नु प्रवेशिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वा विवाहं तु कुरुप्रवीरा-  
@@ -98,6 +108,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ मत्स्यपतिय सभॆयु मणिगळिंद तुंबिद्दु उत्तम रत्नगळिंदलू बण्णबण्णद मालॆगळिंद सुगंधित आसनगळिंदलू शोभिसुत्तित्तु. अल्लिगॆ नरवर्यरॆल्लरू आगमिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +148,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And those mighty monarchs of men all came to that place, And on the seats in front sat the two kings Virata and Drupada.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎदुरिगॆ आसनगळल्लि पृथिवीपतिगळल्लिये मान्यराद वृद्ध विराट-द्रुपद राजरीर्वरु, मत्तु तंदॆयॊंदिगॆ बलराम जनार्दनरिब्बरू कुळितिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथासनान्याविशतां पुरस्ता-  
@@ -165,6 +185,11 @@ And those mighty monarchs of men all came to that place, And on the seats in fro
 <details><summary>Ganguli</summary>
 
 And the revered and aged rulers of the earth, and Valarama and Krishna along with their father, all sat there. And close to the king of Panchala was seated the great hero of the race of Sini, together with the son of Rohini.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांचालन समीपदल्लि शिनिप्रवीरनु रौहिणीयन सहितलू, मत्स्यराजन हत्तिर जनार्दननू, युधिष्ठिरनू, राज द्रुपदन ऎल्ल मक्कळू, भीमार्जुनरू, माद्रिय मक्कळीर्वरू, युद्धप्रवीर प्रद्युम्न-सांबरू, विराटपुत्ररॊंदिगॆ अभिमन्युवू कुळितिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -205,6 +230,11 @@ And the revered and aged rulers of the earth, and Valarama and Krishna along wit
 And side by side with the king of the Matsya sat Krishna and Yudhishthira, and all the sons of king Drupada, and Bhima and Arjuna, and the two sons of Madri, and Pradyumna and Samva, both valiant in battle, and Abhimanyu with Virata's sons. And those princes, the sons of Draupadi, rivalling their fathers in valour, strength, grace, and prowess, sat upon excellent seats inlaid with gold. And when those mighty heroes wearing shining ornaments and robes had set themselves down, that gorgeous assembly of kings looked beautiful like the firmament spangled with resplendent stars.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर्य रूप बलगळल्लि तंदॆयंदिर समानरागिद्द शूरराद ऎल्ल द्रौपदेय कुमाररू बण्णबण्णद सुवर्णखचित श्रेष्ठ आसनगळल्लि कुळितिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुताश्च सर्वे द्रुपदस्य राज्ञो  
@@ -232,6 +262,11 @@ And side by side with the king of the Matsya sat Krishna and Yudhishthira, and a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वस्त्रभूषणगळिंद विभ्राजमानरागि अल्लि कुळितिद्द महारथिगळिंद समृद्ध आ राजसभॆयु विमल आकाशदल्लि काणुव ग्रहगळंतॆ तोरुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +297,11 @@ And side by side with the king of the Matsya sat Krishna and Yudhishthira, and a
 And those valiant men, assembled together, having conversed with one another upon various topics, remained for some time in a pensive mood, with their eyes fixed upon Krishna. And at the end of their talk, Krishna drew their attention to the affairs of the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग परस्पररल्लि बेरॆ बेरॆ विषयगळ कुरितु मातनाडि आ पुरुषप्रवीररु ऒंदु क्षण परिचिंतिसुत्ता कृष्णनन्ने नोडुत्ता सुम्मनादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कथास्ते समवाययुक्ताः  
@@ -289,6 +329,11 @@ And those valiant men, assembled together, having conversed with one another upo
 <details><summary>Ganguli</summary>
 
 And those powerful kings together listened to Krishna's speech, pregnant and lofty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर मातुगळ कॊनॆयल्लि माधवनु पांडवर विषयद कुरितु अवर मनस्सन्नु सॆळॆदनु. आ राजसिंहरु ऒट्टिगे अवन महार्थवुळ्ळ महोदयकारक वाक्यगळन्नु केळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -336,6 +381,11 @@ And those powerful kings together listened to Krishna's speech, pregnant and lof
 And Krishna said, It is known to you all, how this Yudhishthira was deceitfully defeated at dice by the son of Suvala, and how he was robbed of his kingdom and how a stipulation was made by him concerning his exile in the forest. And capable as they were of conquering the earth by force, the sons of Pandu remained firm in their plighted faith. And accordingly for six and seven years these incomparable men accomplished the cruel task imposed upon them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णनु हेळिदनु: “सौबलनिंद दाळदाटदल्लि गॆल्लल्पट्टु मोसदिंद हेगॆ युधिष्ठिरन राज्यवु अपहरिसल्पट्टितु मत्तु नंतरद ऒप्पंददंतॆ अवरु हॊरगॆ वासिसिद्दुदन्नू नीवॆल्लरू चॆन्नागि तिळिदिद्दीरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वैर्भवद्भिर्विदितं यथायं  
@@ -368,6 +418,11 @@ _श्रीकृष्णने भाषण देना प्रारम�
 <details><summary>Ganguli</summary>
 
 And this last, the thirteenth year, was exceedingly hard for them to pass. Yet unrecognised by any one they have passed it, as known to you, suffering unendurable hardships of various kinds. This is known to you all. These illustrious men have spent the thirteenth year, employed in menial service of others.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षणदल्लिये महियन्नु गॆल्ललु शक्तरागिद्दरू सत्यदल्लि स्थितराद भारताग्र पांडुसुतरु यथावत्तागि नडॆदुकॊंडु हदिमूरु वर्षगळ आ उग्ररूपी व्रतवन्नु पूरैसिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -405,6 +460,11 @@ And this last, the thirteenth year, was exceedingly hard for them to pass. Yet u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुदुस्तरवागिद्द ई हदिमूरनॆय वर्षवन्नू कूड निम्म समीपदल्लिये यारिगू तिळियदंतॆ ऎल्ल रीतिय क्लेशगळन्नु सहिसिकॊंडु हेगॆ कळॆदरु ऎन्नुवुदू निमगॆल्लरिगॆ तिळिदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयोदशश्चैव सुदुस्तरोऽय-  
@@ -440,6 +500,11 @@ This being so, it is for you to consider what will be for the good of both Yudhi
 But righteously he would accept the rule even of a single village.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगिरलु राज धर्मसुतनिगू दुर्योधननिगू इब्बरिगू ऒळ्ळॆयदागुव हागॆ कुरुपांडवरिगॆ धर्मवू, युक्तवू, यशस्करवू आदुदु एनु ऎंदु योचिसबेकागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतैः परप्रेष्यनियोगयुक्तै-  
@@ -471,6 +536,13 @@ But righteously he would accept the rule even of a single village.
 <details><summary>Ganguli</summary>
 
 How the sons of Dhritarashtra fraudulently robbed him of his paternal kingdom, and how he hath passed a life of unendurable hardships, are known to all the kings assembled here.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मराजनु सुरर राज्यवे आदरू अधर्मयुक्तवादुदन्नु बयसुवुदिल्ल. आदरॆ ऒंदे ग्रामद ऒडॆतनवन्नादरू, अदु धर्मार्थयुक्तवागिद्दरॆ, अवनु स्वीकरिसुत्तानॆ.
+
+धृतराष्ट्रन मक्कळु इवन पित्रार्जित राज्यवन्नु हेगॆ सुळ्ळुकॆलसवन्नु माडि अपहरिसिदरु मत्तु इवनु हेगॆ सहिसलसाध्य महा कष्टगळन्नु अनुभविसिदनु ऎन्नुवुदु नृपरॆल्लरिगू तिळिदे इदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -513,6 +585,11 @@ How the sons of Dhritarashtra fraudulently robbed him of his paternal kingdom, a
 The sons of Dhritarashtra are incapable of overcoming by strength Arjuna, the son of Pritha. Nevertheless, king Yudhishthira and his friends have no other desire than the good of Dhritarashtra's son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रन मक्कळिगॆ तम्मदे बलदिंद पार्थनन्नु रणदल्लि गॆल्ललु साध्यविल्ल. आदरू कूड हितैषिगळॊंदिगॆ राजनु अवरिगॆ ऒळ्ळॆयदागुवुदर हॊरतागि एनन्नू बयसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मिथ्योपचारेण यथा ह्यनेन  
@@ -546,6 +623,13 @@ The sons of Dhritarashtra are incapable of overcoming by strength Arjuna, the so
 <details><summary>Ganguli</summary>
 
 These brave sons of Kunti, and the two sons of Madri, ask for only what they themselves, achieving victory in battle, had won from the defeated kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वप्रयत्नदिंद भूमिपतिगळन्नु सोलिसि गॆद्दु ऒट्टुगूडिसिदुदन्ने ई पुरुषप्रवीर, पांडुसुतरू, कुंतीसुतरू, माद्रवतीसुतरीर्वरू केळुत्तिद्दारॆ.
+
+इवरु बालकरागिरुवाग कूड इवर अ अमित्ररु हेगॆ राज्यवन्नु तम्मदन्नागिये माडिकॊळ्ळलु विविध उपायगळिंद इवरन्नु कॊल्ललु प्रयत्निसिदरु ऎन्नुवुदन्नु यथावत्तागि नीवॆल्लरू तिळिदिद्दीरि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -598,6 +682,11 @@ These brave sons of Kunti, and the two sons of Madri, ask for only what they the
 You, no doubt, know full well how those enemies of the Pandavas--with the object of possessing themselves of the kingdom, endeavoured by various means to destroy them, when they were yet mere boys. So wicked and rancorous they were. Consider, how grasping they are and how virtuous Yudhishthira is. Consider also the relationship that exists between them. I beseech you all to consult together and also think separately. The Pandavas have always had a regard for truth. They have fulfilled their promise to the very letter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बॆळॆदिरुव अवर लोभवन्नु मत्तु युधिष्ठिरन धर्मात्मतॆयन्नू नोडि, अवरीर्वर नडुवॆयिरुव संबंधवन्नू नोडि नीवॆल्लरू ऒंदागि मत्तु प्रत्येकवागि विचारमाडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां च लोभं प्रसमीक्ष्य वृद्धं  
@@ -642,6 +731,11 @@ You, no doubt, know full well how those enemies of the Pandavas--with the object
 If now treated wrongfully by the sons of Dhritarashtra, they would slay them all though banded together. They have friends, who, on being informed of their unworthy treatment at the hands of others, would stand by them, engaged in fight with their persecutors, and willingly slay them even if they should lose their own lives for it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सदा सत्यनिरतरागिरुव इवरु आ ऒप्पंदवन्नु यथावत्तागि पालिसिद्दारॆ. ईग धृतराष्ट्र पुत्ररु अवरॊंदिगॆ अन्यथा नडॆदुकॊंडरॆ अवरन्नु अवर बॆंबलिगरॊंदिगॆ इवरु कॊल्लुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतोऽन्यथा तैरुपचर्यमाणा  
@@ -674,6 +768,11 @@ If now treated wrongfully by the sons of Dhritarashtra, they would slay them all
 <details><summary>Ganguli</summary>
 
 If you suppose them to be too few to be capable of winning a victory over their enemies, you must know that united together and followed by their friends, they would, no doubt, try their utmost to destroy those enemies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग राजनिंद इवरिगॆ तप्पु नडॆयितॆंदरॆ इवरन्नु सुत्तुवरॆदिरुव स्नेहितरिद्दारॆ. युद्धदल्लि तावु सत्तरू अवर शत्रुगळॊंदिगॆ होराडुववरु अवरिगॆ ईग इद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -716,6 +815,11 @@ If you suppose them to be too few to be capable of winning a victory over their 
 What Duryodhana thinks is not exactly known, nor what he may do.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंथवरु स्वल्पवे मंदि इद्दु इवरिगॆ जयवन्नु पडॆयुव समर्थरिल्लरॆंदु नीवु तिळिदरू कूड इवर सुहृदयिगळाद ऎल्लरू सेरि ऒट्टिगे अवर विनाशक्कॆ यत्निसबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समेत्य सर्वे सहिताः सुहृद्भि-  
@@ -745,6 +849,11 @@ What Duryodhana thinks is not exactly known, nor what he may do.
 When the mind of the other side is not known, what opinion can be formed by you as to what is best to be done?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधन विचारवेनु मत्तु अवनु एनु माडुववनिद्दानॆ ऎन्नुवुदु नमगॆ तिळिदिल्ल. इन्नॊंदु पक्षदवर विचारवेनॆंदु तिळियदे नावादरू माडबेकादुदरल्लि ऒळ्ळॆयदु एनु ऎंदु हेगॆ ताने निर्धरिसबहुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अज्ञायमाने च मते परस्य  
@@ -770,6 +879,11 @@ When the mind of the other side is not known, what opinion can be formed by you 
 <details><summary>Ganguli</summary>
 
 Therefore, let a person, virtuous and honest and of respectable birth, and wary,--an able ambassador, set out to beseech them mildly for inducing them to give half the kingdom to Yudhishthira.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद अवर कडॆ युधिष्ठिरन अर्धराज्यवन्नु नीडबेकॆंदु समर्थ दूतनन्नु – धर्मशील, शुचि, कुलीन, अप्रमत्त – पुरुषनन्नु कळुहिसबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -799,6 +913,11 @@ Therefore, let a person, virtuous and honest and of respectable birth, and wary,
 Having listened to the speech of Krishna, marked by prudence and a regard for virtue and showing a pacific and impartial spirit, his elder brother then addressed the assembly bestowing high encomiums on the words of the younger brother.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! जनार्दनन आ मधुर, सम, धर्मार्थयुक्त मातन्नु केळि अवन अण्णनु अवन मतवन्नु गौरविसि ई मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निशम्य वाक्यं तु जनार्दनस्य  
@@ -810,6 +929,11 @@ Having listened to the speech of Krishna, marked by prudence and a regard for vi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! भगवान् श्रीकृष्णका धर्म और अर्थसे युक्त, मधुर एवं उभयपक्षके लिये समानरूपसे हितकर वचन सुनकर उनके बड़े भाई बलरामजीने उस भाषणकी भूरि-भूरि प्रशंसा करके अपना वक्तव्य आरम्भ किया॥२५-२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि उद्योग पर्वदल्लि कृष्णवाक्यदल्लि ऒंदनॆय अध्यायवु।
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

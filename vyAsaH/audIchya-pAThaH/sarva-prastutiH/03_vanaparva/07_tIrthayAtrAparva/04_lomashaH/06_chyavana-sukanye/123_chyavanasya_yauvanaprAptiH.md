@@ -14,6 +14,11 @@ title_full = "123 अश्विनीकुमारोंकी कृपा�
 
 अश्विनीकुमारोंकी कृपासे महर्षि च्यवनको सुन्दर रूप और युवावस्थाकी प्राप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ऒम्मॆ बत्तलॆयागि स्नानमाडुत्तिद्द सुकन्यॆयन्नु नोडि अश्विनी कुमाररु तम्मल्लि ऒब्बनन्नु वरिसॆंदु केळिकॊंडिदुदु (1-9). च्यवननल्ले अवळु अनुरतळॆंदु हेळलु, अश्चिनी कुमाररु च्यवननन्नू युव रूपवंतनागि माडिद नंतर मूवरल्लि यारन्नादरू अवळु आरिसिकॊळ्ळबेकॆंदु केळुवुदु (10-12). च्यवननु ऒप्पिकॊळ्ळलु अश्विनी कुमाररु मत्तु च्यवन मूवरू सरोवरक्किळिदुदु; ऒंदे रूपवन्नु धरिसि मेलॆद्दुदु (13-18). सुकन्यॆयु तन्न गंडनन्ने वरिसिद्दुदु (19). संतोषगॊंड च्यवननु इंद्रनु नोडुत्तिद्दंतॆये अश्विनीकुमाररिगॆ सोमवन्नु कुडिसुत्तेनॆंदु हेळिदुदु (20-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "123 अश्विनीकुमारोंकी कृपा�
 <details><summary>Ganguli</summary>
 
 "Lomasa said, 'Once on a time, O king, those celestials, namely the twin Aswins, happened to behold Sukanya, when she had (just) bathed, and when her person was bare. And seeing that one of excellent limbs, and like unto the daughter of the lord of celestials, the nose-born Aswins neared her, and addressed her, saying, 'O thou of shapely thighs, whose daughter art thou?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “नृप! कॆलवु कालद नंतर सुरर अश्विनी कुमाररु बत्तलॆयागि स्नानमाडुत्तिद्द सुकन्यॆयन्नु नोडिदरु.
+
+इंद्रन मगळंतिरुव आ सुंदरांगियन्नु नोडि नासत्य अश्विनी कुमाररु अवसरदल्लि अवळ बळि होगि हेळिदरु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +80,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 And what doest thou in this wood? O auspicious one, O thou of excellent grace, we desire to know this, do thou therefore tell us.' Thereupon she replied bashfully unto those foremost of celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भद्रे! शोभने! वामोरु! नीनु यारवळु मत्तु ई वनदल्लि एनु माडुतिद्दीयॆ? निन्न कुरितु तिळियबयसिद्देवॆ. हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्य त्वमसि वामोरु वनेऽस्मिन् किं करोषि च।  
@@ -91,6 +108,11 @@ And what doest thou in this wood? O auspicious one, O thou of excellent grace, w
 <details><summary>Ganguli</summary>
 
 'Know me as Sarayati's daughter, and Chyavana's wife.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग सुकन्यॆयु मैमुच्चिकॊंडु आ सुरोत्तमरिगॆ हेळिदळु: “नानु शर्यातिय मगळु मत्तु च्यवनन पत्नियॆंदु तिळियिरि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -120,6 +142,13 @@ And what doest thou in this wood? O auspicious one, O thou of excellent grace, w
 <details><summary>Ganguli</summary>
 
 Thereat the Aswins again spake unto her, smiling. 'What for, O fortunate one, hath thy father bestowed thee on a person who is verging on death? Surely, O timid girl, thou shinest in this wood like lightning.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अश्विनी कुमाररु जोरागि नक्कु पुनः अवळिगॆ हेळिदरु: “निन्न तंदॆयु निन्नंथह कल्याणियन्नु हेगॆ मुदुकनिगॆ कॊट्ट?
+
+काडिन मध्यदल्लि नीनु मिंचिन मालॆयंतॆ बॆळगुत्तिद्दीयॆ. भामिनि! देवतॆगळल्लियू कूड निन्न सरिसमळादवळन्नु नावु कंडिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -189,6 +218,11 @@ Not in the regions of the celestials themselves, O girl, have our eyes lighted o
 Still, O thou of faultless limbs, thou canst not look so beautiful, when (as at present) thou art soiled with mud and dirt, as thou couldst, if decked with every ornament and wearing gorgeous apparel.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वाभरण भूषितॆयागि उत्तम उडुपुगळन्नु धरिसिदरॆ अनवद्यांगि नीनु शोभिसुत्तीयॆ. हीगॆ कॊळकु तुंबि इद्दरॆ इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वाभरणसम्पन्ना परमाम्बरधारिणी ।  
@@ -212,6 +246,11 @@ Still, O thou of faultless limbs, thou canst not look so beautiful, when (as at 
 <details><summary>Ganguli</summary>
 
 Why, O excellent girl in such plight servest thou a decrepit old husband, and one that hath become incapable of realising pleasure and also of maintaining thee, O thou of luminous smiles?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कल्याणि! शुचिस्मिते! ई रीति इरुव नीनु याव कारणक्कागि कामभोगगळिल्लदे मुदितनदिंद हाळुबिद्द, पोषणॆ मत्तु रक्षणॆगळिगॆ असमर्थनाद गंडन सेवॆयन्नु माडुत्तिद्दीयॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -239,6 +278,11 @@ Why, O excellent girl in such plight servest thou a decrepit old husband, and on
 O divinely beautiful damsel, do thou, forsaking Chyavana accept one of us for husband. It behoveth thee not to spend thy youth fruitlessly.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+च्यवननन्नु बिट्टु नम्मल्लि यारादरॊब्बनन्नु निन्न पतियन्नागि स्वीकरिसिदरॆ ऒळ्ळॆयदु. वृथा निन्न यौवनवन्नु कळॆयबेड!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असमर्थं परित्राणे पोषणे तु शुचिस्मिते।  
@@ -262,6 +306,11 @@ O divinely beautiful damsel, do thou, forsaking Chyavana accept one of us for hu
 <details><summary>Ganguli</summary>
 
 "Thus addressed Sukanya answered the celestials saying.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई मातुगळिगॆ सुकन्यॆयु आ सुररिगॆ हेळिदळु: “नानु पति च्यवननल्लि अनुरतळागिद्देनॆ. नन्नन्नु शंकिसबेडि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -298,6 +347,11 @@ O divinely beautiful damsel, do thou, forsaking Chyavana accept one of us for hu
 'I am devoted to my husband, Chyavana: do ye not entertain any doubts (regarding my fidelity). Thereupon they again spake unto her, 'We two are the celestial physicians of note. We will make thy lord young and graceful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुनः अवरु हेळिदरु: “नावु देवतॆगळ वैद्यरु. निन्न पतियन्नु युवकनन्नागियू रूप संपन्ननन्नागियू माडुत्तेवॆ. अनंतर नावु मूररल्लि ऒब्बनन्नु पतियन्नागि वरिसु. वराननॆ! ई ऒप्पंदवन्नु अवनिगॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रताहं च्यवने पत्यौ मैवं मां पर्यशङ्कतम्।  
@@ -329,6 +383,11 @@ O divinely beautiful damsel, do thou, forsaking Chyavana accept one of us for hu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवर मातिनंतॆ अवळु भार्गवन बळि होगि अवरु हेळिद मातन्नु भृगुसुतनिगॆ पुनः हेळिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -366,6 +425,15 @@ O divinely beautiful damsel, do thou, forsaking Chyavana accept one of us for hu
 Do thou then select one of us, viz., ourselves and thy husband,--for thy partner. Promising this do thou, O auspicious one, bring hither thy husband.'.. O king, agreeably to their words she went to Bhrigu's son and communicated to him what the two celestials had said. Hearing her message, Chyavana said unto his wife, 'Do thou so.' Having received the permission of her lord, (she returned to the celestials) and said, 'Do ye so.' Then hearing her words, viz., 'Do ye so,' they spoke unto the king's daughter. 'Let thy husband enter into water.' Thereat Chyavana desirous of obtaining beauty, quickly entered into water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु केळिद च्यवननु पत्निगॆ “हागॆये माडोण” ऎंदनु. गंडन ऒप्पिगॆयन्नु पडॆदु अवळु “हागॆये माडोण” ऎंदळु.
+
+“हागॆये माडोण” ऎंदु अवळ मातन्नु केळि अश्विनी देवतॆगळु राजकुमारिगॆ “निन्न पतियु नीरिगिळियबेकु” ऎंदरु.
+
+प्रभो! राजन्! आग रूपवन्नु बयसिद च्यवननु बेगनॆ सरोवरवन्नु प्रवेशिसिदनु. अश्विनी कुमाररू अदे सरोवरक्कॆ इळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (सा भर्त्रा समनुज्ञाता क्रियतामिति चाब्रवीत्।  
@@ -401,6 +469,11 @@ Do thou then select one of us, viz., ourselves and thy husband,--for thy partner
 The twin Aswins also, O king, sank into the sheet of water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर क्षणदल्लिये अवरॆल्लरू सरोवरदिंद मेलॆद्दरु. ऎल्लरू दिव्यरूपगळन्नु धरिसिद्दरु, युवकरागिद्दरु, हॊळॆयुव कर्णकुंडलगळन्नु धरिसिद्दरु. ऒंदेसमनाद रूप धरिसिद्द अवरु अवळ मनस्सिनल्लि प्रीतियन्नु हॆच्चिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्विनावपि तद् राजन् सरः प्राविशतां तदा।  
@@ -426,6 +499,11 @@ The twin Aswins also, O king, sank into the sheet of water.
 <details><summary>Ganguli</summary>
 
 And the next moment they all came out of the tank in surpassingly beautiful forms, and young and wearing burnished earrings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू ऒंदे ध्वनियल्लि अवळिगॆ हेळिदरु: “शुभे! भद्रे! वरवर्णिनी! सुशोभने! नम्मल्लि निनगिष्टनाद ऒब्बनन्नु निन्न पतियन्नागि आरिसिको!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -460,6 +538,15 @@ And the next moment they all came out of the tank in surpassingly beautiful form
 And all, possessed of the same appearance pleasing to behold, addressed her saying, 'O fortunate one, do thou choose one of us for spouse. And O beauteous one, do thou select him for lord who may please thy fancy.' Finding, however, all of them of the same appearance she deliberated; and at last ascertaining the identity of her husband, even selected him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदे रूपधरिसि निंतिद्द अवरॆल्लरन्नू मनस्सु मत्तु बुद्धिगळॆरडरिंदलू वीक्षिसि, आ देवियु तन्न गंडनन्ने वरिसिदळु.
+
+तानु बयसिद्द वयस्सन्नू रूपवन्नू मत्तु पत्नियन्नू पडॆदु संतोषगॊंड च्यवननु आ महातेजस्वि नासत्य अश्विनी देवतॆगळिगॆ वचनवन्नित्तनु:
+
+“वृद्धनागिद्द नन्नन्नु ईग रूपसंपन्ननागियू वयस्सिनल्लि सरियादवनन्नागियू नीवु माडि ननगॆ इवळन्नु पत्नियन्नागि ऒदगिसिद्दीरि. आदुदरिंद संतोषगॊंड नानु देवराजन कण्णॆदुरिगे नीवु सोमवन्नु कुडियुव हागॆ माडुत्तेनॆ. नानु सत्यवन्ने हेळुत्तिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र वाप्यभिकामासि तं वृणीष्व सुशोभने।  
@@ -492,6 +579,11 @@ And all, possessed of the same appearance pleasing to behold, addressed her sayi
 "Having obtained coveted beauty and also his wife, Chyavana, of exceeding energy, well pleased, spake these words unto the nose-born celestials: 'Since at your hands, an old man, I have obtained youth, and beauty, and also this wife of mine, I will, well pleased, make you quaffers of the Soma juice in the presence of the lord of celestials himself. This I tell you truly.' Hearing this, highly delighted, the twins ascendedto heaven; and Chyavana and Sukanya too passed their days happily even like celestials."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु केळि संतोषगॊंड अश्विनी कुमाररीर्वरु दिविगॆ तॆरळिदरु. च्यवन-सुकन्यॆयरादरो सुररंतॆ ऒंदागि विहरिसिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा हृष्टमनसौ दिवं तौ प्रतिजग्मतुः।  
@@ -501,6 +593,11 @@ And all, possessed of the same appearance pleasing to behold, addressed her sayi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यह सुनकर दोनों अश्विनीकुमार प्रसन्नचित्त हो देवलोकको लौट गये और च्यवन तथा सुकन्या देवदम्पतिकी भाँति विहार करने लगे॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि सौकन्यदल्लि नूराइप्पत्त्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

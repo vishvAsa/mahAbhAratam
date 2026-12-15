@@ -845,6 +845,11 @@ Thus cautioned by the righteous Yudhishthira, they all, with Yudhishthira himsel
 And lest negligence might occur on the part of the sons of Kunti, Vidura continually offered them sage advice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎच्चरवादाग भीमनु सर्व सर्पगळन्नू अरॆदु कॊंदनु मत्तु तन्न प्रिय सारथिय बॆन्नमेलॆ तन्न कैयिंद हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सारथिं चास्य दयितमपहस्तेन जघ्निवान्।  
@@ -864,6 +869,11 @@ And lest negligence might occur on the part of the sons of Kunti, Vidura continu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुनः भीमसेनन भोजनदल्लि नविरेळिसुव तीक्ष्ण कालकूट विषवन्नु सेरिसिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -891,6 +901,11 @@ And lest negligence might occur on the part of the sons of Kunti, Vidura continu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थर हितकामि वैश्यापुत्रनु अवरिगॆ हेळिदनु. आदरू वृकोदरनु अदन्नु तिंदु एनू कॆट्टपरिणामविल्लदॆ जीर्णिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैश्यापुत्रस्तदाचष्ट पार्थानां हितकाम्यया ।  
@@ -910,6 +925,11 @@ And lest negligence might occur on the part of the sons of Kunti, Vidura continu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ विषवु भीमसंहन भीमनल्लि स्वल्पवू विकारगळन्नुंटुमाडलिल्ल; अदन्नु सुम्मने जीर्णिसिबिट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -944,6 +964,11 @@ And lest negligence might occur on the part of the sons of Kunti, Vidura continu
 "When that terrible poison intended for the destruction of Bhima failed of its effect, Duryodhana. Karna and Sakuni, without giving up their wicked design had recourse to numerous other contrivances for accomplishing the death of the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति दुर्योधन, कर्ण मत्तु सौबल शकुनियरु पांडवरन्नु कॊल्ललु अनेक प्रयत्नगळन्नु माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं दुर्योधनः कर्णः शकुनिश्चापि सौबलः।  
@@ -972,6 +997,11 @@ And lest negligence might occur on the part of the sons of Kunti, Vidura continu
 <details><summary>Ganguli</summary>
 
 And though every one of these contrivances was fully known to the Pandavas, yet in accordance with the advice of Vidura they suppressed their indignation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम पांडवरादरू अवॆल्लवन्नू तिळिदिद्दरू विदुरन अनुमतियंतॆ अवुगळन्नु बहिरंग पडिसलिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1012,6 +1042,11 @@ And though every one of these contrivances was fully known to the Pandavas, yet 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजा धृतराष्ट्रने उन कुमारोंको खेल-कूदमें लगे रहनेसे अत्यन्त उद्दण्ड होते देख उन्हें शिक्षा देनेके लिये गौतम-गोत्रीय कृपाचार्यकी खोज करायी, जो सरकंडेके समूहसे उत्पन्न हुए और विविध शास्त्रोंके पारंगत विद्वान् थे। उन्हींको गुरु बनाकर कुरुकुलके उन सभी कुमारोंको उन्हें सौंप दिया गया; फिर वे कुरुवंशी बालक कृपाचार्यसे धनुर्वेदका अध्ययन करने लगे॥४२-४३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि भीमसेनरसपान ऎन्नुव नूराहत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

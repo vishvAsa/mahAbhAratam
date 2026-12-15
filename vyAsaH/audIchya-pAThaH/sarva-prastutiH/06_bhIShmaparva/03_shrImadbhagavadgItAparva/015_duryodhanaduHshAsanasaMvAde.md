@@ -14,6 +14,11 @@ title_full = "015 संजयका युद्धके वृत्तान
 
 संजयका युद्धके वृत्तान्तका वर्णन आरम्भ करना—दुर्योधनका दुःशासनको भीष्मकी रक्षाके लिये समुचित व्यवस्था करनेका आदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+संजयनु युद्धद वर्णनॆयन्नु प्रारंभिसिदुदु (1-10). दुर्योधननु सर्वप्रयत्नदिंद भीष्मनन्नु रक्षिसलु मत्तु शिखंडियन्नु वधिसलु दुःशासननिगॆ हेळिदुदु (11-20). सैन्यवर्णनॆ (21-46).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "015 संजयका युद्धके वृत्तान
 <details><summary>Ganguli</summary>
 
 Sanjaya said,--"Deserving as thou art, this question is, indeed, worthy of thee, O great king. It behoveth thee not, however, to impute this fault to Duryodhana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “महाराज! अर्हनागिरुव नीनु केळुत्तिरुव ई प्रश्नॆगळु निनगॆ तक्कुदागिये इवॆ. आदरॆ ई दोषवन्नु दुर्योधनन मेलॆ हाकुवुदु सरियल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _संजयने कहा—_ महाराज! आपने जो ये
 The man who incurreth evil as the consequence of his own misconduct, should not attribute that misconduct to others. O great king, the man that doth every kind of injury to other men, deserveth to be slain by all men in consequence of those censurable deeds of his.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न दुश्चरितगळिंदागि अशुभवन्नु पडॆद नरनु अदु अन्यनु माडिद्दु ऎंदु हॊरिसबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य आत्मनो दुश्चरितादशुभं प्राप्नुयान्नरः।  
@@ -89,6 +104,11 @@ The man who incurreth evil as the consequence of his own misconduct, should not 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! इतररिगॆ यारु ऎल्ल रीतियल्लि निंदनीयवागि नडॆदुकॊळ्ळुत्तानो अदन्नु माडिदवनु सर्वलोकगळ निंदनॆगॆ मत्तु वधॆगॆ अर्ह.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाराज मनुष्येषु निन्द्यं यः सर्वमाचरेत्।  
@@ -112,6 +132,11 @@ The man who incurreth evil as the consequence of his own misconduct, should not 
 <details><summary>Ganguli</summary>
 
 The Pandavas unacquainted with the ways of wickedness had, for a long time, with their friends and counsellors, looking up to thy face, borne the injuries (done to them) and forgiven them, dwelling in the woods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मोसगळन्नु अरियदे इद्द पांडवरु निन्नन्नु नोडिकॊंडु अमात्यरॊंदिगॆ क्षांतरागि बहुकाल वनदल्लि अनुभविसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -139,6 +164,11 @@ The Pandavas unacquainted with the ways of wickedness had, for a long time, with
 <details><summary>Ganguli</summary>
 
 "Of steeds and elephants and kings of immeasurable energy that which hath been seen by the aid of Yoga-power, hear, O lord of earth, and do not set thy heart on sorrow. All this was pre-destined, O king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महीपाल! योगबलदिंद नानु प्रत्यक्षवागि कंड कुदुरॆगळ, आनॆगळ, अमितौजस शूरर दृश्यगळन्नु नोडिरुवुदन्नु केळु. मनस्सन्नु शोकक्कॊळपडिसबेड. नराधिप! इदु हीगॆये आगुत्तदॆयॆंदु हिंदॆये दैव निर्धितवागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -178,6 +208,15 @@ Having bowed down to thy father, that (wise and high-souled) son of Parasara, th
 [^g6_6_15_2_n2]: Vyotthiopatti vijananam, Vyutthita is a very doubtful word.
 
 "When the combatants were arrayed according to rule and when they were addrest for battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यार प्रसाददिंद ननगॆ ई दिव्यवाद अनुत्तम ज्ञानवु प्राप्तवायितो आ निन्न तंदॆ धीमत पारशर्यनिगॆ नमस्करिसुत्तेनॆ.
+
+राजन्! अतींद्रिय दृष्टि, दूरद्दन्नू केळुव, इन्नॊब्बर चित्तवन्नु – अतीतवन्नू अनागतवन्नू – तिळियुव विशेष ज्ञान, सदा आकाशदल्लियू संचरिसबल्ल, युद्धदल्लि शस्त्रगळु तागद वरदानवन्नु नानु आ महात्मनिंद पडॆदॆ.
+
+विचित्रवाद, परमाद्भुतवाद, लोमहर्षणवाद ई भारतर महायुद्धवन्नु नडॆद हागॆ नन्निंद केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -228,6 +267,11 @@ Having bowed down to thy father, that (wise and high-souled) son of Parasara, th
 Duryodhana, O king, said these words to Dussasana,--O Dussasana, let cars be speedily directed for the protection of Bhishma, and do thou speedily urge all our divisions (to advance).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आ सेनॆगळन्नु विधानतः व्यूहगळल्लि रचिसुवाग दुर्योधननु दुःशासननिगॆ हीगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेष्वनीकेषु यत्तेषु व्यूढेषु च विधानतः।  
@@ -253,6 +297,11 @@ Duryodhana, O king, said these words to Dussasana,--O Dussasana, let cars be spe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“दुःशासन! ई रथगळन्नु तक्षणवे भीष्मन रक्षणॆगॆ बळसु. ऎल्ल सेनॆगळन्नू शीघ्रवागि प्रचोदिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासन रथास्तूर्णं युज्यन्तां भीष्मरक्षिणः।  
@@ -276,6 +325,11 @@ Duryodhana, O king, said these words to Dussasana,--O Dussasana, let cars be spe
 <details><summary>Ganguli</summary>
 
 That hath now come to me of which I had been thinking for a series of years, viz., the meeting of the Pandavas and the Kurus at the head of their respective troops.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बहळ वर्षगळिंद बयसुत्तिरुव, सेनॆगळॊंदिगॆ पांडवर मत्तु  कौरवर समागमद आ अवकाशवु ईग बंदॊदगिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -303,6 +357,11 @@ That hath now come to me of which I had been thinking for a series of years, viz
 I do not think that there is any act more important (for us) in this battle than the protecting of Bhishma. If protected he will slay the Pandavas, the Somakas, and the Srinjayas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मन रक्षणॆयन्नु बिट्टु बेरॆ याव कॆलसवू मुख्यवादुदल्लवॆंदु तिळिदिद्देनॆ. एकॆंदरॆ उळिसिकॊंडरॆ इवनु सोमक-सृंजयरॊंदिगॆ पार्थरन्नु संहरिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नातः कार्यतमं मन्ये रणे भीष्मस्य रक्षणात्।  
@@ -328,6 +387,11 @@ I do not think that there is any act more important (for us) in this battle than
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नानु शिखंडियन्नु संहरिसुवुदिल्ल. अवनु हिंदॆ स्त्रीयागिद्दनॆंदु हेळुत्तारॆ. आदुदरिंद रणदल्लि नानु अवनन्नु वर्जिसुत्तेनॆ” ऎंदु आ विशुद्धात्मनु हेळिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -360,6 +424,11 @@ I do not think that there is any act more important (for us) in this battle than
 That warrior of pure soul said,--'I will not slay Sikhandin. It is heard that he was a female before. For this reason he should be renounced by me in battle. For this, Bhishma should be particularly protected. Let all my warriors take up their positions, resolved to slay Sikhandin. Let also all the troops from the east, the west, the south, and the north, accomplished in every kind of weapon, protect the grandsire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद विशेषवागि भीष्मनन्नु रक्षिसबेकॆंदु नन्न विचार. नन्नवरॆल्लरू शिखंडिय वधॆगॆ निल्ललि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् भीष्मो रक्षितव्यो विशेषेणेति मे मतिः।  
@@ -383,6 +452,11 @@ That warrior of pure soul said,--'I will not slay Sikhandin. It is heard that he
 <details><summary>Ganguli</summary>
 
 Even the lion of mighty strength, if left unprotected may be slain by the wolf.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये पूर्व, पश्चिम, उत्तर, दक्षिणगळिंद बंद सर्व शस्त्रास्त्रकुशलरू पितामहनन्नु रक्षिसलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -410,6 +484,11 @@ Even the lion of mighty strength, if left unprotected may be slain by the wolf.
 Let us not, therefore, cause Bhishma to be slain by Sikhandin like the lion slain by the jackal.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सिंहवु महाबलशालियागिद्दरू रक्षणॆयिल्लदिद्दरॆ तोळवु कॊंदुहाकुत्तदॆ. नरियंतिरुव शिखंडियिंद कॊल्लल्पडदंतॆ ई सिंहवन्नु रक्षिसोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरक्ष्यमाणं हि वृको हन्यात् सिंहं महाबलम्।  
@@ -435,6 +514,11 @@ Let us not, therefore, cause Bhishma to be slain by Sikhandin like the lion slai
 Yudhamanyu protects the left wheel, and Uttamauja protects the right wheel of Phalguni. Protected by those two, Phalguni himself protects Sikhandin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधामन्युवु ऎड चक्रवन्नू उत्तमौजसनु बल चक्रवन्नू रक्षिसुत्तिद्दारॆ. शिखंडियन्नु रक्षिसुव फल्गुननंतॆ ई इब्बरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वामं चक्रं युधामन्युरुत्तमौजाश्च दक्षिणम्।  
@@ -458,6 +542,11 @@ Yudhamanyu protects the left wheel, and Uttamauja protects the right wheel of Ph
 <details><summary>Ganguli</summary>
 
 O Dussasana, act in such a way that Sikhandin who is protected by Phalguni and whom Bhishma will renounce, may not slay Ganga's son."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुःशासन! पार्थनिंद संरक्षिसल्पट्ट मत्तु भीष्मनिंद विवर्जितनाद अवनु गांगेयनन्नु कॊल्लदहागॆ माडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

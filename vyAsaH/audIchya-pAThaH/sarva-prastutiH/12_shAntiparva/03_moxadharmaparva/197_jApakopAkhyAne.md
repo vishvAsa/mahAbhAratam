@@ -14,6 +14,11 @@ title_full = "197 जापकमें दोष आनेके कारण �
 
 जापकमें दोष आनेके कारण उसे नरककी प्राप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जपयज्ञदल्लि दोषवुंटादरॆ नरक (पुनर्जन्म) प्राप्ति (1-13).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,13 @@ title_full = "197 जापकमें दोष आनेके कारण �
 [^g12_12_197_1_n1]: The end declared by Bhishma in the previous section is the success of yoga, or freedom from decrepitude and death, or death at will, or absorption into Brahma, or independent, existence in a beatific condition.
 
 "Bhishma said, 'Listen with concentrated attention, O puissant monarch, to the end that silent Reciters attain, and to the diverse kinds of hell into which they sink, O bull among men!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “जापकरिगॆ उत्तम गतिगळु प्राप्तवागुत्तवॆ ऎंदु हेळिदॆ. अवरु ऎल्लरू ऒंदे गतियन्नु हॊंदुत्तारो अथवा बेरॆ बेरॆ गतिगळन्नु हॊंदुत्तारो[^bmr_12_190_190_1]?”
+
+[^bmr_12_190_190_1]: एकैवैषा गतिस्तेषामुत यांत्यपरामपि।   ऎन्नुवुदक्कॆ इतर अनुवादगळू इवॆ: अवरॆल्लरिगू प्राप्तवागुवुदु इदॊंदे स्थानवे? बेरॆ यावुदादरू स्थानक्कू अवरु होगुवरे? (भारत दर्शन). अवरिगॆ एकमात्र गतियुंटागुत्तदॆये? अथवा अवरु बेरॆ यावुदे गतियन्नू हॊंदुत्तारॆये? (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -79,6 +91,13 @@ _युधिष्ठिरने पूछा—_ पितामह! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजन्! पुरुषर्षभ! विभो! जापकरु हेगॆ अनेक नरकगळिगू[^bmr_12_190_190_2] होगुत्तारॆ ऎन्नुवुदन्नु हेळुत्तेनॆ. एकाग्रचित्तनागि केळु.
+
+[^bmr_12_190_190_2]: ई अध्यायदल्लि बंदिरुव निरय ऎंब शब्दक्कॆ भोगैश्वर्यद गति अथवा पुनर्जन्म ऎंदु अर्थैसुवुदु ऒळ्ळॆयदु. फलाभिसंधियिल्लदे महामंत्रगळ जपद मूलक ध्यानयोगदल्लि निष्ठनादरॆ अंतह योगिगॆ आत्मसाक्षात्कारवागुत्तद अथवा ब्रह्मलोकवु प्राप्तवागुत्तदॆ ऎंदु हिंदिन अध्यायदल्लि हेळिदॆ. ई अध्यायदल्लि जपद दोषगळन्नु हेळुवाग काम्यफलगळल्लि आसक्तनागि जपमाडिदरॆ ब्रह्मसाक्षात्कारवागुवुदिल्ल. अणिमादि अष्टसिद्धिगळन्नू जपदिंदले पडॆदुकॊळ्ळबहुदु. ई जन्मदल्लि यावुदो फलाभिसंधियिंद जपमाडिदरॆ मुंदिन जन्मक्कागियादरू अदु लभ्यवागुत्तदॆ. आदरॆ हीगॆ फलाभिलाषॆयिंद जपमाडुववनु ब्रह्मभावदिंद बहळ दूरविरुत्तानॆ. अंथवनिगॆ सांसारचक्रवु तप्पिद्दल्ल – ऎंब अभिप्रायवन्नु ई अध्यायवु सूचिसुत्तदॆ. योगिय दृष्टियिंद संसारवे नरकप्रायवागिरुत्तदॆ. (भारत दर्शन). आदुदरिंद ई अध्यायदल्लि बरुव निरय ऎंब शब्दक्कॆ पुनर्जन्म ऎंदु अर्थैसिद्दारॆ. (गीता प्रॆस्). मुंदिन अध्यायदल्लि भीष्मनु परंधामक्कॆ होलिसिदरॆ देवलोकवू नरकवे सरि ऎंदु प्रतिपादिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणुष्वावहितो राजन् जापकानां गतिं विभो।  
@@ -113,6 +132,11 @@ _भीष्मजीने कहा—_ राजन्! तुम साव�
 That Reciter who does not at first conduct himself according to the method that has been laid down, and who cannot complete the ritual or course of discipline laid down, has to go to hell.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ हेळिरुव ऎल्ल नियमगळन्नू यथाविधियागि अनुष्ठानमाडदे यावुदे ऒंदु नियमवन्नु मात्र पालिसुववनु नरकक्कॆ होगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथोक्तपूर्वं पूर्वं यो नानुतिष्ठति जापकः।  
@@ -143,6 +167,13 @@ That Reciter who does not at first conduct himself according to the method that 
 <details><summary>Ganguli</summary>
 
 That Reciter who goes on without faith, who is not contented with his work, and who takes no pleasure in it, goes to hell, without doubt. They who follow the ritual with pride in their hearts, all go to hell. That Reciter who insults and disregards others has to go to hell.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जपविधियन्नु तिळिदुकॊळ्ळदे जपमाडुव, तृप्तियिल्लदे जपमाडुव, जपमाडि शोकिसुव जापकनु नरकक्कॆ होगुत्तानॆ ऎन्नुवुदरल्लि संशयविल्ल. [^bmr_12_190_190_3]
+
+[^bmr_12_190_190_3]: अवमानेन कुरुते न प्रीयति न हृष्यति।   (गीता प्रॆस्/भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -177,6 +208,11 @@ That Reciter who goes on without faith, who is not contented with his work, and 
 That man who betakes himself to silent recitation under the influence of stupefaction and from desire of fruit, obtains all those things upon which his heart becomes set. That Reciter whose heart becomes set upon the attributes that go by the name of divinity, has to incur hell and never becomes freed from it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जपदिंद अहंकारपडुव ऎल्लरू नरकक्कॆ होगुत्तारॆ. इतररन्नु अपमानिसुव पुरुषनू नरकक्कॆ होगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहङ्कारकृतश्चैव सर्वे निरयगामिनः ।  
@@ -203,6 +239,11 @@ That man who betakes himself to silent recitation under the influence of stupefa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मोहितनागि फलद इच्छॆयन्निट्टुकॊंडु जपमाडुववनु याव फलद कुरितु चिंतिसुत्तिरुत्तानो अदक्कॆ उपयुक्तवाद नरकदल्लि बीळुत्तानॆ159bgv
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +283,11 @@ That man who betakes himself to silent recitation under the influence of stupefa
 That Reciter who betakes himself to recitation under the influence of attachments (to earthly objects such as wealth, wives etc.) obtain those objects upon which their hearts are set. That Reciter of wicked understanding and uncleansed soul who sets himself to his work with an unstable mind, obtains an unstable end or goes into hell.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ जपमाडुव साधकनिगॆ अणिमादि अष्टसिद्धिगळु प्राप्तवादरॆ मत्तु अवनु अदरल्लिये अनुरक्तनादरॆ अदे अवनिगॆ नरकवागुत्तदॆ. अदरिंद अवनिगॆ ऎंदू बिडुगडॆयागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैश्वर्यप्रवृत्तेषु जापकस्तत्र रज्यते ।  
@@ -272,6 +318,13 @@ That Reciter who betakes himself to recitation under the influence of attachment
 <details><summary>Ganguli</summary>
 
 That Reciter who is not endued with wisdom and who is foolish, becomes stupefied or deluded; and in consequence of such delusion has to go to hell where he is obliged to indulge in regrets.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मोहवशनागि विषयासक्तिपूर्वक जपमाडुव जापकन मनस्सु यावुदरल्लि आसक्तवागिरुवुदो अदक्कॆ अनुरूपवाद शरीरवन्ने पडॆदुकॊळ्ळुत्तानॆ[^bmr_12_190_190_4].
+
+[^bmr_12_190_190_4]: यारु वर्ण-रति-प्रमोद मॊदलाद भोगगळन्नु ध्यानिसुत्ता मोहवशनागि जपमाडुवनो मत्तु हॊंदबेकाद फलवन्ने यावागलू मनस्सिनल्लि चिंतिसुवनो अंथवनु नरकक्कॆ होगुत्तानॆ (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -310,6 +363,13 @@ If a person of even firm heart, resolving to complete the discipline, betakes hi
 [^g12_12_197_2_n2]: Even this is a kind of hell, for there is re-birth attached to it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्बुद्धि मत्तु अविवेकी जापकनु मनस्सु चंचलवागिरुवाग जपवन्नु माडिदरॆ चंचल गतियन्ने[^bmr_12_190_190_5] पडॆयुत्तानॆ अथवा नरकगळल्लि बीळुत्तानॆ.
+
+[^bmr_12_190_190_5]: दॊड्डदॊंदु अरमनॆयु बेकॆंदु जपमाडिदरॆ पुनर्जन्मदल्लि अवनु राजनागि अरमनॆय सुखवन्ने पडॆयुत्तानॆ. जापकनु परमात्मन चिंतनॆयिंद अवनन्नु सेरुवंतॆ, विषय चिंतनॆयिंद विषयोपभोगगळिगॆ अनुकूलवाद जन्मवन्ने पडॆयुत्तानॆ. (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्बुद्धिरकृतप्रज्ञश्चले मनसि तिष्ठति ।  
@@ -336,6 +396,11 @@ If a person of even firm heart, resolving to complete the discipline, betakes hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विवेकशून्य मूढ जापकनु मोहग्रस्तनागुत्तानॆ मत्तु अदे मोहद कारणदिंदागि अवनु नरकक्कॆ होगि अल्लि शोकिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -364,6 +429,11 @@ If a person of even firm heart, resolving to complete the discipline, betakes hi
 [^g12_12_197_2_n3]
 
 [^g12_12_197_2_n3]: Aiswvarya or the attributes of godhead are certain extraordinary powers attained by yogins and Reciters. They are the power to become minute or huge in shape, or go whither soever one will, etc. These are likened to hell, because of the obligation of re-birth that attaches to them. Nothing less than Emancipation or the absorption into the Supreme Soul is the end that should be striven for.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जपवन्नु माडुत्तेनॆंदु दृढनिश्चयवन्नु माडिद जापकनु जपवन्नु पूर्णगॊळिसदे इद्दरॆ अथवा जपवन्नु माडदे इद्दरॆ नरकक्कॆ होगुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -403,6 +473,15 @@ If a person of even firm heart, resolving to complete the discipline, betakes hi
 "Yudhishthira said, 'When the Reciter attains to the essence of that which exists in its own nature (without being anything like created or born objects), which is Supreme, which is indescribable and inconceivable, and which dwells in the syllable om forming the subject of both recitation and meditation (indeed, when Reciters to a state of Brahma), why is it that they have again to take birth in embodied forms?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “अनिमित्तवाद अव्यक्त परब्रह्मनल्लि[^bmr_12_190_190_7] स्थितनाद जापकनु यावकारणदिंद पुनर्जन्मवन्नु हॊंदुत्तानॆ?” [^bmr_12_190_190_6]
+
+[^bmr_12_190_190_7]: अनिवृत्तं (गीता प्रॆस्/भारत दर्शन).
+
+[^bmr_12_190_190_6]: चलामेव गतिं ऎन्नुवुदक्कॆ विनाशशील अथवा स्वर्गादि विचलित स्वभावविरुव लोकगळु ऎंब अनुवादविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिवृत्तं परं यत्तदव्यक्तं ब्रह्मणि स्थितम्।  
@@ -440,6 +519,11 @@ _युधिष्ठिरने पूछा—_ जो कभी निव�
 "Bhishma, said, 'In consequence of the absence of true knowledge and wisdom, Reciters obtain diverse descriptions of hell. The discipline followed by Reciters is certainly very superior. These, however, that I have spoken of, are the faults that appertain to it.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “कामादि बुद्धिदोषगळिंदागिये जापकनिगॆ अनेक नरकगळ प्राप्तियागुत्तदॆ मत्तु नाना योनिगळल्लि जन्मताळबेकागुत्तदॆ. जापकत्ववु प्रशस्तवादुदु. आदरॆ मेलॆ हेळिद दोषगळु जापकनल्लि उंटागबहुदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुष्प्रज्ञानेन निरया बहवः समुदाहृताः।  
@@ -449,6 +533,11 @@ _युधिष्ठिरने पूछा—_ जो कभी निव�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _भीष्मजीने कहा—_ राजन्! काम आदिसे बुद्धि दूषित होनेके कारण ही उसके लिये बहुत-से नरकोंकी प्राप्ति अर्थात् नाना योनियोंमें जन्म ग्रहण करनेकी बात कही गयी है। जापक होना तो बहुत उत्तम है। वे उपर्युक्त राग आदि दोष तो उसमें दूषित बुद्धिके कारण ही आते हैं॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि जापकोपाख्यान ऎन्नुव नूरातॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

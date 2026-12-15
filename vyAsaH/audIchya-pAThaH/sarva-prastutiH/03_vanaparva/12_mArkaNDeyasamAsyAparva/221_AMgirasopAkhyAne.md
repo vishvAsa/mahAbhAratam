@@ -14,6 +14,11 @@ title_full = "221 अग्निस्वरूप तप और भानु (
 
 अग्निस्वरूप तप और भानु (मनु)-की संततिका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भानु (मनु) संततिय अग्निगळ वर्णनॆ (1-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +38,11 @@ title_full = "221 अग्निस्वरूप तप और भानु (
 <details><summary>Ganguli</summary>
 
 "Markandeya continued, 'The fire called Bharata was bound by severe rules of asceticism. Pushtimati is another name of his fire; for when he is satisfied he vouchsafes pushti (development) to all creatures, and for this reason he is called Bharata (or the Cherisher).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “भरत ऎंब हॆसरिन पावकनु भारद नियमगळिगॆ बद्धनागिद्दनु. तुष्टनादाग पुष्टियन्नु तरुवुदरिंद पुष्टिमति ऎंबुदु ई अग्निय इन्नॊंदु हॆसरु. प्रजॆगळॆल्लरन्नू पॊरॆयुवुदरिंद इदक्कॆ भरत ऎंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +84,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 And that other fire, by name Siva, is devoted to the worship of Sakti (the forces of the presiding deity of the forces of Nature), and because he always relieves the sufferings of all creatures afflicted with misery, he is called Siva (the giver of good).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नॊंदु अग्निय हॆसरु शिव. शक्तिपूजॆयल्लि निरतनादवनु. दुःखार्तरॆल्लरिगॆ मंगळवन्नुंटुमाडुवुदरिंद इवनु शिव.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निर्यश्च शिवो नाम शक्तिपूजापरश्च सः।  
@@ -102,6 +117,11 @@ And that other fire, by name Siva, is devoted to the worship of Sakti (the force
 <details><summary>Ganguli</summary>
 
 And on the acquisition of great ascetic wealth by Tapa, an intelligent son named Puranda was born to inherit the same. Another son named Ushma was also born. This fire is observed in the vapour of all matter. A third son Manu was born.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महातपस्सिन फलवु प्रवृद्धवादुदन्नु नोडि तपनु कामोद्युक्तनादाग अवनिगॆ पुरंदरनॆंब मतिवंत पुत्रनु जनिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -142,6 +162,11 @@ And on the acquisition of great ascetic wealth by Tapa, an intelligent son named
 He officiated as Prajapati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उष्म ऎन्नुव इन्नॊब्ब मगनू हुट्टिदनु. भूतगळु आवियादाग ई अग्नियु काणिसिकॊळ्ळुत्तानॆ. मनु ऎंब हॆसरिन अग्नियु प्रजापतियादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊष्मा चैवोष्मणो जज्ञे सोऽग्निधूतस्य लक्ष्यते।  
@@ -178,6 +203,11 @@ He officiated as Prajapati.
 The Brahmanas who are learned in the Vedas, then speak of the exploits of the fire Sambhu. And after that the bright Avasathya fire of great refulgence is spoken of by the Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदपारंगतराद ब्राह्मणरु शंभु ऎन्नुव अग्निय कुरितु हेळुत्तारॆ. अनंतर द्विजरु महाप्रभॆय अवसथ्य ऎन्नुव अग्निय कुरितु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शम्भुमग्निमथ प्राहुर्ब्राह्मणा वेदपारगाः ।  
@@ -207,6 +237,11 @@ The Brahmanas who are learned in the Vedas, then speak of the exploits of the fi
 <details><summary>Ganguli</summary>
 
 Tapa thus created the five Urjaskara fires, all bright as gold. These all share the Soma drink in sacrifices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ तपनु ऐदु सुवर्णसदृश फ्रभॆयुळ्ळ हव्यवाहन अग्निगळन्नु हुट्टिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -239,6 +274,11 @@ Tapa thus created the five Urjaskara fires, all bright as gold. These all share 
 The great sun-god when fatigued (after his day's labours) is known as the Prasanta fire. He created the terrible Asuras and various other creatures of the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परिश्रांतनाद महाभाग गवांपति (सूर्य) यन्नु प्राशांत अग्नियॆंदु हेळुत्तारॆ. अवनु भूमियमेलॆ घोर असुररन्नू मत्तु इतर मर्त्यरन्नु हुट्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रशान्तेऽग्निर्महाभाग परिश्रान्तो गवां पतिः।  
@@ -269,6 +309,11 @@ The great sun-god when fatigued (after his day's labours) is known as the Prasan
 <details><summary>Ganguli</summary>
 
 Angiras, too created the Prajapati Bhanu, the son of Tapa. He is also called Vrihadbhanu (the great Bhanu) by Brahmanas learned in the Vedas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंगिरसनु तपन मग मनु भानुवन्नु सृष्टिसिदनु. अवनन्नु वेदपारंगत ब्राह्मणरु बृदद्भानुवॆंदु करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -309,6 +354,11 @@ Bhanu married Supraja, and Brihadbhanu the daughter of Surya (the sun-god). They
 do thou hear of their progeny.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भानुविन पत्नियरु सुप्रजा मत्तु सोमन मगळु बृहद्भासा. अवरिगॆ आरु पुत्ररु हुट्टिदरु. अवर हुट्टुविकॆयन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भानोर्भार्या सुप्रजा तु बृहद्भासा तु सूर्यजा।  
@@ -345,6 +395,11 @@ do thou hear of their progeny.
 The fire who gives strength to the weak is called Valada (or the giver of strength).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्बल जीविगळिगॆ बलवन्नु नीडुववनिगॆ बलदनॆंदु करॆयुत्तारॆ. इवनु भानुविन मॊदलनॆय मग.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्बलानां तु भूतानामसून् यः सम्प्रयच्छति।  
@@ -374,6 +429,11 @@ The fire who gives strength to the weak is called Valada (or the giver of streng
 <details><summary>Ganguli</summary>
 
 He is the first son of Bhanu, and that other fire who looks terrible when all the elements are in a tranquil state is called the Manjuman fire; he is the second son of Bhanu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूतगळु प्रशांतरागिरुवाग दारुण कोपनागिरुव अग्नियु मन्यु ऎंब हॆसरिन भानुविन ऎरडनॆय मग.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -412,6 +472,11 @@ He is the first son of Bhanu, and that other fire who looks terrible when all th
 And the fire in whose honour oblations of clarified butter are enjoined to be made here at the Darsa and Paurnamasya sacrifices and who is known as Vishnu in this world, is (the third son of Bhanu) called Angiras, or Dhritiman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लि दर्श मत्तु पौर्णिमॆगळल्लि यारिगॆ हविस्सन्नु हाकुत्तेवो अवने विष्णुवॆंब अग्नि – धृति ऎंब हॆसरिदॆ. अंगिरस ऎंदू इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दर्शे च पौर्णमासे च यस्येह हविरुच्यते।  
@@ -446,6 +511,11 @@ And the fire in whose honour oblations of clarified butter are enjoined to be ma
 And the fire to whom with Indra, the Agrayana oblation is enjoined to be made is called the Agrayana fire. He is the (fourth) son of Bhanu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रन सहित अग्रयन हविस्सन्नु सेरिसलागुव आ अग्नियु अग्रयण ऎंब हॆसरिन भानुविन इन्नॊब्ब पुत्र.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रेण सहितं यस्य हविराग्रयणं स्मृतम्।  
@@ -474,6 +544,11 @@ And the fire to whom with Indra, the Agrayana oblation is enjoined to be made is
 <details><summary>Ganguli</summary>
 
 The fifth son of Bhanu is Agraha who is the source of the oblations which are daily made for the performance of the Chaturmasya (four-monthly) rites. And Stuva is the sixth son of Bhanu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चातुर्मास्यगळल्लि नित्यवू हविस्सन्नु हाकुव निरग्रहनु भानुविन ऐदनॆय मग.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -506,6 +581,11 @@ The fifth son of Bhanu is Agraha who is the source of the oblations which are da
 Nisa was the name of another wife of that Manu who is known by the name of Bhanu. She gave birth to one daughter, the two Agnishomas, and also five other fire-gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निशा ऎन्नुववळु मनुविन इन्नॊब्ब पत्नि. अवळु ओर्व कन्यॆयन्नू, इब्बरु अग्निष्टोमरन्नू मत्तु ऐदु पावकरन्नू जनिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निशा त्वजनयत् कन्यामग्नीषोमावुभौ तथा।  
@@ -534,6 +614,11 @@ Nisa was the name of another wife of that Manu who is known by the name of Bhanu
 <details><summary>Ganguli</summary>
 
 The resplendent fire-god who is honoured with the first oblations in company with the presiding deity of the clouds is called Vaiswanara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चातुर्मास्यदल्लि हविस्सिन मॊदलु पर्जन्यन सहित पूजिसुव पावकनन्नु श्रीमान् वैश्वानरनॆंदु करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -565,6 +650,11 @@ The resplendent fire-god who is honoured with the first oblations in company wit
 <details><summary>Ganguli</summary>
 
 And that other fire who is called the lord of all the worlds is Viswapati, the second son of Manu. And the daughter of Manu is called Swistakrit, because by oblations unto her one acquires great merit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई लोकगळॆल्लवुगळ पतियारिद्दानो आ मनुविन ऎरडनॆय मग अग्नियन्नु विश्पपति ऎंब हॆसरिनिंद करॆयुत्तारॆ. मनुविन मगळन्नु स्विष्टकृत् ऎंदु करॆयुत्तारॆ. एकॆंदरॆ अवळिगॆ आज्यवन्नु नीडुवुदरिंद परम पुण्यवु दॊरॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -604,6 +694,11 @@ And that other fire who is called the lord of all the worlds is Viswapati, the s
 Though she was the daughter of Hiranyakasipu, she yet became his wife for her evil deeds. She is, however, one of the Prajapatis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रोहिणी ऎंब हॆसरिन हिरण्यकशिपुविन मगळु कन्यॆयु तन्न कर्मगळिंद अवन भार्यॆयादळु. अवळू कूड प्रजापति अग्नि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कन्या सा रोहिणी नाम हिरण्यकशिपोः सुता ॥ १८ ॥  
@@ -638,6 +733,11 @@ Though she was the daughter of Hiranyakasipu, she yet became his wife for her ev
 <details><summary>Ganguli</summary>
 
 And that other fire which has its seats in the vital airs of all creatures and animates their bodies, is called Sannihita. It is the cause of our perceptions of sound and form.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देहद प्राणदल्लि नॆलॆसिकॊंडु देहिगळन्नु नडॆसुववन हॆसरु संनिहित - अवनु शब्ध रूपगळ साधन.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -679,6 +779,11 @@ And that other fire which has its seats in the vital airs of all creatures and a
 That divine spirit whose course is marked with black and white stains, who is the supporter of fire, and who, though free from sin, is the accomplisher of desired karma, whom the wise regard as a great Rishi, is the fire Kapila, the propounder of the Yoga system called Sankhya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुक्ल मत्तु कृष्ण गतियल्लि होगुव, हुताशननन्नु कापाडुव अकल्मष, कल्मषर क्रोधाश्रितर कर्त देवनन्नु कपिल महर्षियॆंदु यतिगळु सदा हेळुत्तारॆ. अवने सांख्ययोग प्रवर्तक कपिल ऎंब हॆसरिन अग्नि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुक्लकृष्णगतिर्देवो यो बिभर्ति हुताशनम्।  
@@ -713,6 +818,11 @@ That divine spirit whose course is marked with black and white stains, who is th
 The fire through whom the elementary spirits always receive the offerings called Agra made by other creatures at the performance of all the peculiar rites in this world is called Agrani.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव अग्नियल्लि भूतगळु भूतगळिगॆ नित्यवू आहुतिगळन्नु विचित्र कर्मदल्लि नीडुत्तवॆयो अदन्नु अग्रणी वह्नियॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्रं यच्छन्ति भूतानां येन भूतानि नित्यदा।  
@@ -743,6 +853,11 @@ The fire through whom the elementary spirits always receive the offerings called
 And these other bright fires famous in the world, were created for the rectification of the Agnihotra rites when marred by any defects.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्निहोत्रद दोषगळन्नु उल्बणवागदे प्रायश्चित्तक्कागि इवु मत्तु अन्य पावकगळन्नु भूमियल्लि सृष्टिसलायितु ऎंदु प्रथितवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमानन्यान्‌ समसृजत्‌ पावकान् प्रथितान् भुवि।  
@@ -768,6 +883,13 @@ And these other bright fires famous in the world, were created for the rectifica
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वायुविनिंदागि अग्निगळु अन्योन्यरन्नु मुट्टिदरॆ अष्टाकपाल अग्नियिंद इष्टिय[^bmr_03_211_211_1] मूलक शुचियन्नु पूजिसबेकु.
+
+[^bmr_03_211_211_1]: चरु-पुरोडाशादि द्रव्यगळिंद माडुव दर्श-पूर्णमासगळे मॊदलाद यागगळु इष्टिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संस्पृशेयुर्यदान्योन्यं कथञ्चिद् वायुनाग्नयः ।  
@@ -787,6 +909,11 @@ And these other bright fires famous in the world, were created for the rectifica
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दक्षिणाग्नियु इतर ऎरडु अग्निगळन्नु मुट्टिदरॆ अष्टाकपाल इष्टियिंद वीत अग्नियन्नु पूजिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -815,6 +942,11 @@ If the fires interlap each other by the action of the wind, then the rectificati
 If at the time of the performance of this Agnihotra rites the death of any creature is spoken of, or if animals die, then rectification must be made with the performance of the Ashtakapala rites in honour of the Suraman fire. The Brahmana, who while suffering from a disease is unable to offer oblations to the sacred fire for three nights, must make amends for the same by performing the Ashtakapala rites in honour of the northern fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निवेश ऎंब अग्नियु दवा ऎंब अग्नियॊंदिगॆ सेरिदरॆ अष्टाकपाल इष्टियिंद शुची अग्नियन्नु पूजिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यग्नयो हि स्पृश्येयुर्निवेशस्था दवाग्निना।  
@@ -834,6 +966,11 @@ If at the time of the performance of this Agnihotra rites the death of any creat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अग्निहोत्रकन अग्नियन्नु रजस्वलॆयु स्पर्शिसिदरॆ अष्टाकपाल इष्टियिंद दस्युमति अग्नियन्नु पूजिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -855,6 +992,11 @@ If at the time of the performance of this Agnihotra rites the death of any creat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अग्निहोत्रवन्नु नडॆसुवाग यारादरू सत्त विषयवन्नु केळिदरॆ अथवा प्राणियु सत्तरॆ अष्टाकपाल इष्टियन्नु माडि अभिमत अग्नियन्नु पूजिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृतः श्रूयेत यो जीवः परेयुः पशवो यदा।  
@@ -874,6 +1016,11 @@ If at the time of the performance of this Agnihotra rites the death of any creat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ खायिलॆयल्लिद्दुकॊंडु ब्राह्मणनु मूरु रात्रिगळु अग्निकार्यवन्नु माडलिक्कागलिल्लवादरॆ अष्टाकपाल इष्टियन्नु माडि उत्तराग्नियन्नु पूजिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -904,6 +1051,11 @@ If at the time of the performance of this Agnihotra rites the death of any creat
 <details><summary>Ganguli</summary>
 
 He who has performed the Darsa and the Paurnamasya rites must make the rectification with the performance of the Ashtakapala rites in honour of the Patikrit fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दर्श मत्तु पौर्णमासगळल्लि यज्ञवन्नु नडॆसुववनु अष्टाकपाल इष्टियिंद पथिकृत अग्नियन्नु पूजिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -937,6 +1089,11 @@ He who has performed the Darsa and the Paurnamasya rites must make the rectifica
 If the fire of a lying-in room comes in contact with the perpetual sacred fire, then rectification must be made with the performance of Ashtakapala rites in honour of the Agniman fire.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतिकागृहदल्लिरुव अग्नियु अग्निहोत्रदॊंदिगॆ सेरिदरॆ अष्टाकपाल इष्टियिंद अग्निमत अग्नियन्नु पूजिसबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूतिकाग्निर्यदा चाग्निं संस्पृशेदग्निहोत्रिकम् ।  
@@ -946,6 +1103,11 @@ If the fire of a lying-in room comes in contact with the perpetual sacred fire, 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जब सूतिकागृहकी अग्नि, अग्निहोत्रकी अग्निका स्पर्श कर ले, तब मिट्टीके आठ पुरवोंमें संस्कृत पुरोडाशद्वारा ‘अग्निमान्’ नामक अग्निको आहुति देनी चाहिये॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि मार्कंडेयसमस्या पर्वदल्लि अंगिरसोपाख्यानदल्लि इन्नूराहन्नॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

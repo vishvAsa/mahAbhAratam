@@ -38,6 +38,11 @@ title_full = "031 सहदेवके द्वारा दक्षिण �
 
 सहदेवके द्वारा दक्षिण दिशाकी विजय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सहदेवन दक्षिण दिग्विजय (1-10). सहदेवनु अग्निय कारणदिंद नीलनिंद पराजयगॊंडिदुदु, अग्नियन्नु स्तुतिसि जयगळिसिद्दुदु (11-37). इतर राजरन्नु सोलिसि सहदेवनु हिंदिरुगिदुदु (38-55).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -56,6 +61,11 @@ title_full = "031 सहदेवके द्वारा दक्षिण �
 <details><summary>Ganguli</summary>
 
 Vaisampayana said,--"thus also Sahadeva, dismissed with affection by king Yudhisthira the just, marched towards the southern direction accompanied by a mighty host.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हागॆये सहदेवनू कूड धर्मराजनिंद गौरविसल्पट्टु महासेनॆयॊंदिगॆ दक्षिण दिक्किगॆ प्रयाणिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -95,6 +105,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Strong in strength, that mighty prince of the Kuru race, vanquishing completely at the outset the Surasenas, brought the king of Matsya under his sway.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु प्रभुवु शूरसेनन संपूर्ण राज्यवन्नु जयिसिदनु. मत्तु आ कौरव्यनु बलि मत्स्य[^bmr_02_028_28_1] राजनन्नु बलवंतवागि वशपडिसिकॊंडनु.
+
+[^bmr_02_028_28_1]: भीमनु पूर्वदिक्किनल्लि जयिसिद मत्स्यराज मत्तु सहदेवनु दक्षिणदल्लि जयिसिद मत्स्यराज इवरु बेरॆ बेरॆ इद्दिरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स शूरसेनान् कार्त्स्न्येन पूर्वमेवाजयत् प्रभुः।  
@@ -118,6 +135,13 @@ Strong in strength, that mighty prince of the Kuru race, vanquishing completely 
 <details><summary>Ganguli</summary>
 
 And the hero then, defeating Dantavakra, the mighty king of the Adhirajas and making him pay tribute, re-established him on his throne.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महायुद्धदल्लि अधिराजाधिप दंतवक्त्र[^bmr_02_028_28_2]नन्नु गॆद्दु करदनन्नागि माडि तन्न राज्यदॊडनॆ सेरिसिकॊंडनु.
+
+[^bmr_02_028_28_2]: महाविष्णुवु द्वापर युगदल्लि श्रीकृष्णनागि अवतरिसिद्दुदु सनकादि मुनिगळ शापदिंद शिशुपाल-दंतवक्त्ररागि जनिसिद्द वैकुंठद द्वारपालकरागिद्द जय-विजयरॆंदु पुराणगळु हेळुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -151,6 +175,13 @@ And the hero then, defeating Dantavakra, the mighty king of the Adhirajas and ma
 <details><summary>Ganguli</summary>
 
 The prince then brought under his sway Sukumara and then king Sumitra, and he next vanquished the other Matsyas and then the Patacharas. Endued with great intelligence, the Kuru warrior then conquered soon enough the country of the Nishadas and also the high hill called Gosringa, and that lord of earth called Srenimat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु नराधिप सुकुमार, सुमित्ररन्नु वशपडॆसिकॊंडु पश्चिम मत्स्यरन्नू पटच्चरन्नू जयिसिदनु.
+
+वेगदल्लि निषधभूमियन्नू, पर्वतप्रवर गोशृंगवन्नू, धीमंत पार्थिव श्रेणिमंतनन्नू जयिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -190,6 +221,11 @@ The prince then brought under his sway Sukumara and then king Sumitra, and he ne
 And subjugating next the country called Navarashtra, the hero marched against Kuntibhoja, who with great willingness accepted the sway of the conquering hero.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नवराष्ट्रवन्नु गॆद्दु कुंतिभोजन बळि बरलु अवनु प्रीतिपूर्वकवागि शासनवन्नु स्वीकरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरराष्ट्रं च निर्जित्य कुन्तिभोजमुपाद्रवत्।  
@@ -213,6 +249,11 @@ And subjugating next the country called Navarashtra, the hero marched against Ku
 <details><summary>Ganguli</summary>
 
 And marching thence to the banks of the Charmanwati, the Kuru warrior met the son of king Jamvaka, who had, on account of old hostilities, been defeated before by Vasudeva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर चर्मण्वती तीरदल्लि हिंदॆ वासुदेवनिंद उळिसलट्ट नृप जंभकन मगनन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -240,6 +281,11 @@ And marching thence to the banks of the Charmanwati, the Kuru warrior met the so
 O Bharata, the son of Jamvaka gave battle to Sahadeva. And Sahadeva defeating the prince marched towards the south.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अल्लिये भोजनॊंदिगॆ संग्रामवन्नु माडि अवन्नु सोलिसि दक्षिणाभिमुखवागि प्रयाणिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्रे तेन स संग्रामं सहदेवेन भारत।  
@@ -264,6 +310,11 @@ O Bharata, the son of Jamvaka gave battle to Sahadeva. And Sahadeva defeating th
 <details><summary>Ganguli</summary>
 
 The mighty warrior then vanquished the Sekas and others, and exacted tributes from them and also various kinds of gems and wealth. Allying himself with the vanquished tribes the prince then marched towards the countries that lay on the banks of the Narmada.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिंद विविध रत्नगळन्नु करवन्नागि पडॆदु अवरॆल्लर सहित नर्मदानदिय कडॆ हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -546,6 +597,11 @@ Those illustrious kings however, without being tired an the encounter, were grat
 And joyfully addressing the Kuru prince, they said,--'O tiger among the sons of Pandu, go hence, taking with the tribute from us all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीरवान्, प्रतापवान् अश्विनेयनु महासेनॆगळन्नु हॊंदिद्द अवंतिय विंदानुविंदरन्नु समरदल्लि जयिसि अवरिंद रत्नगळन्नु पडॆदु माहिष्मती पुरवन्नु सेरिदनु. अल्लि नरर्षभ पांडव परवीरघ्न तापवान् सहदेवनु भगवान् हव्यवाहननु सहाय नीडिद राज नीलनॊंदिगॆ सैन्यक्षयकर, तन्न प्राणक्के संशयतरुवंथह युद्धवन्नु नडॆसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रत्नान्युपादाय पुरीं माहिष्मतीं ययौ।  
@@ -602,6 +658,11 @@ Let the mission of the king Yudhishthira the just possessed of great intelligenc
 Then the cars, heroes, elephants, and the soldiers in their coats of mail of Sahadeva's army all appeared to be on fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहदेवन सेनॆयल्लि कुदुरॆगळु, रथगळु, आनॆगळु, सैनिकरु, कवचगळु इद्दक्किद्द हागॆ बॆंकि हिडियुत्तिरुवुदु कंडुबंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रथा हया नागाः पुरुषाः कवचानि च।  
@@ -631,6 +692,11 @@ Janamejaya said,--O regenerate one, why was it that the god Agni become hostile 
 Vaisampayana said,--'It is said, O Janamejaya, that the god Agni while residing in Mahishmati, earned the reputation of a lover.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! आग कुरुनंदननु तुंबा संभ्रांत मनस्कनादनु मत्तु अदक्कॆ प्रत्युत्तरवन्नु कॊडलु असमर्थनादनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुसम्भ्रान्तमना बभूव कुरुनन्दनः।  
@@ -655,6 +721,11 @@ Vaisampayana said,--'It is said, O Janamejaya, that the god Agni while residing 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “द्विज! यावकारणक्कागि भगवान् अग्नियु यज्ञक्कागि होराडुत्तिरुव आ युद्धदल्लि सहदेवन ऎदुरु शत्रुवादनु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -685,6 +756,13 @@ _जनमेजयने पूछा—_ ब्रह्मन्! सहद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अल्लि माहिष्मतीवासि भगवान् हव्यवाहननु हिंदॆ पारदारिकॆ[^bmr_02_028_28_3]गोस्कर बंधियागिद्द ऎंदु केळिद्देवॆ.
+
+[^bmr_02_028_28_3]: राजनिगॆ तिळियदंतॆ कद्दु राजकुमारियॊंदिगॆ अग्नियु संबंधवन्नु इट्टुकॊंडिद्द
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -771,6 +849,13 @@ She used always to stay near the sacred fire of her father, causing it to blaze 
 And it so happened that king Nila's fire, even if fanned, would not blaze up till agitated by the gentle breath of that girl's fair lips. And it was said in King Nila's palace and in the house of all his subjects that the god Agni desired that beautiful girl for his bride.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग ब्राह्मणरूपदल्लि कद्दु नडॆयुत्तिद्द अवनन्नु हिंदिन राज नील[^bmr_02_028_28_4]न मुंदॆ करॆदॊय्यलायितु.
+
+[^bmr_02_028_28_4]: ईगिन राजन हॆसरु नीलनॆंदिरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स भगवानग्निश्चकमे तां सुदर्शनाम्।  
@@ -840,6 +925,11 @@ And it so happened that king Nila's fire, even if fanned, would not blaze up til
 And it so happened that he was accepted by the girl herself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धार्मिक राजनु यथाशास्त्रवागि दंडिसलु कोपदिंद भगवान् हव्यवाहननु उरिदॆद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजज्वाल ततः कोपाद् भगवान् हव्यवाहनः।  
@@ -861,6 +951,11 @@ And it so happened that he was accepted by the girl herself.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु नोडि विस्मितनाद राजनु आ कविगॆ शिरसा नमस्करिसलु आ विभावसुवु राजनिगॆ करुणॆतोरिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -895,6 +990,11 @@ And it so happened that he was accepted by the girl herself.
 <details><summary>Ganguli (vv. 35–36)</summary>
 
 One day the deity assuming the form of a Brahmana, was happily enjoying the society of the fair one, when he was discovered by the king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्विष्टकृत्तमनु नृपनिगॆ वरदिंद तृप्तिगॊळिसलु महीपतियु तन्न सैन्यक्कॆ अभयवन्नु बेडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -933,6 +1033,11 @@ One day the deity assuming the form of a Brahmana, was happily enjoying the soci
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अंदिनिंद अज्ञानदिंद नृपरु आ पुरियन्नु बलवंतवागि जयिसलु प्रयत्निसिदरॆ अल्लिये वह्नियिंद सुट्टुहोगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रभृति ये केचिदज्ञानात् तां पुरीं नृपाः।  
@@ -956,6 +1061,11 @@ One day the deity assuming the form of a Brahmana, was happily enjoying the soci
 <details><summary>Ganguli</summary>
 
 And the virtuous king thereupon ordered the Brahmana to be punished according to law.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरूद्दह! अदक्कू मॊदलु माहिष्मतिय स्त्रीयरन्नु हिडिदिट्टिरुत्तिद्दरु. आग अग्नियु अवरन्नु बेरॆयागि इडबारदु याकॆंदरॆ नारियरु स्वतंत्ररु मत्तु तमगिष्टबंदहागॆ नडॆदुकॊळ्ळबहुदु ऎंदु स्त्रीयरिगॆ वरवन्नित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1029,6 +1139,13 @@ At this the illustrious deity flamed up in wrath. And beholding this, the king w
 And, O bull of the Bharata race, from that time the monarchs (of other countries) forsake this city for fear of Agni.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! जनमेजय! अंदिनिंद राजरु आ राष्ट्रवन्नु अग्निय भयदिंद सर्वदा वर्जिसिद्दारॆ[^bmr_02_028_28_5].
+
+[^bmr_02_028_28_5]: इदक्कॆ संबंधिसिद कथॆयॊंदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्जयन्ति च राजानस्तत् पुरं भरतर्षभ।  
@@ -1063,6 +1180,11 @@ And the virtuous Sahadeva, beholding his troops afflicted with fear and surround
 'I bow unto thee, O thou whose track is always marked with smoke. These my exertions are all for thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! भयार्दित सेनॆयन्नु नोडि धर्मात्म सहदेवनु अग्नियिंद सुत्तुवरॆयल्पट्ट गिरियंतॆ नडुगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवस्तु धर्मात्मा सैन्यं दृष्ट्वा भयार्दितम्।  
@@ -1094,6 +1216,13 @@ And the virtuous Sahadeva, beholding his troops afflicted with fear and surround
 O thou sanctifier of all, thou art the mouth of the gods and thou art Sacrifice personified.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीरन्नु मुट्टि शुचिर्भूतनागि अवनु पावकनन्नुद्देशिसि हेळिदनु: “निनगागिये ई समारंभवन्नु कैगॊडिद्देवॆ. कृष्णवर्त्म[^bmr_02_028_28_6]! निनगॆ नमस्कार.
+
+[^bmr_02_028_28_6]: कप्पु बालगळन्नु हॊंदिरुवव
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वदर्थोऽयं समारम्भः कृष्णवर्त्मन् नमोऽस्तु ते।  
@@ -1117,6 +1246,11 @@ _सहदेव बोले—_ कृष्णवर्त्मन्! ह�
 <details><summary>Ganguli (vv. 42–43)</summary>
 
 Thou art called Pavaka because thou sanctifiest everything, and thou art Havyavahana, because thou carriest the clarified butter that is poured on thee. The Veda have sprung for ministering unto thee, and, therefore, thou art called Jataveda.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु देवतॆगळ बायि. पावक! नीनु यज्ञ. पावन माडुव नीनु पावक! हविस्सन्नु कॊंडॊय्युव वाहन नीनु हव्यवाहन!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1356,6 +1490,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निनगोस्करवे वेदगळु हुट्टिरुवुदरिंद नीनु जातवेदस. हव्यवाहन! ई यज्ञक्कॆ विघ्नवन्नु तंदॊड्डुवुदु निनगॆ सरियल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञविघ्नमिमं कर्तुं नार्हस्त्वं हव्यवाहन।
@@ -1375,6 +1514,11 @@ _सहदेव बोले—_ हव्यवाहन! आपको यज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! भूमिय मेलॆ कुशवन्नेरि कुळितु पुरुषव्याघ्र माद्रेयनु ई रीति विधिवत्तागि स्तुतिसलु पावकनु भीत उद्विग्नवागिद्द सर्व सेनॆय ऎदिरु काणिसिकॊंडनु. महोदधियु प्रवाहद रेखॆयन्नु हेगॆ दाटुवुदिल्लवो हागॆ अवनन्नु दाटि मुंदुवरॆयलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1416,6 +1560,13 @@ Let the rays of truth emanating from thee, while thou exhibitest thyself in thos
 Vaisampayana continued.--'He that will pour clarified butter into Agni reciting these mantras, will ever be blessed with prosperity, and having his soul under complete control will also be cleansed from all his sins.
 
 "Sahadeva, addressing Agni again, said,--'O carrier of the sacrificial libations, it behoveth thee not to obstruct a sacrifice!' Having said this, that tiger among men--the son of Madri--spreading some kusa grass on earth sat down in expectation of the (approaching) fire and in front of those terrified and anxious troops of his. And Agni, too, like the ocean that never transgresseth its continents, did not pass over his head. On the other hand approaching Sahadeva quietly and addressing that prince of the Kuru race, Agni that god of men gave him every assurance and said,--'O thou of the Kuru race, rise up from this posture. O rise up, I was only trying thee. I know all thy purpose, as also those of the son of Dharma (Yudhisthira).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन हत्तिर बंदु वह्नियु कुरुनंदन मनुष्यर देव सहदेवनिगॆ मॆल्लनॆ सांत्वपूर्वक ई मातुगळन्नु हेळिदनु.
+
+“कौरव्य! मेलेळु! निन्नन्नु परीक्षिसलु नानु हीगॆ माडिदॆ. निन्न मत्तु धर्मसुतन सर्व अभिप्रायवन्नु अरितिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1460,6 +1611,11 @@ Vaisampayana continued.--'He that will pour clarified butter into Agni reciting 
 But, O best of the Bharata race, as long as there is a descendant of king Nila's line, so long should this town be protected by me. I will, however O son of Pandu, gratify the desires of thy heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! आदरू राज नीलन कुलवंशधररु इरुववरॆगॆ ई पुरवन्नु नानु रक्षिसबेकागिदॆ. पांडव! निन्न मनस्सिनल्लिरुव आसॆयंतॆ नडॆसिकॊडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया तु रक्षितव्येयं पुरी भरतसत्तम।  
@@ -1499,6 +1655,11 @@ But, O best of the Bharata race, as long as there is a descendant of king Nila's
 And at these words of Agni, O bull of the Bharata race, the son of Madri rose up with a cheerful heart, and joining his hands and bending his head worshipped that god of fire, sanctifier of all beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग पुरुषर्षभ माद्रेयनु संतोषगॊंडु ऎद्दुनिंतु अंजली बद्धनागि तलॆबागि पावकनन्नु पूजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत उत्थाय हृष्टात्मा प्राञ्जलिः शिरसा नतः।  
@@ -1523,6 +1684,11 @@ And at these words of Agni, O bull of the Bharata race, the son of Madri rose up
 <details><summary>Ganguli</summary>
 
 And at last, after Agni had disappeared, king Nila came there, and at the command of that deity, worshipped with due rites Sahadeva, that tiger among men--that master of battle. And Sahadeva accepted that worship and made him pay tribute.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पावकनु हिंदॆसरियलु राज नीलनु आगमिसि, योद्धर नायक नरव्याघ्र सहदेवनन्नु सत्करिसि स्वागतिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1557,6 +1723,11 @@ And at last, after Agni had disappeared, king Nila came there, and at the comman
 And having brought king Nila under his sway thus, the victorious son of Madri then went further towards the south.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन सत्कारवन्नु स्वीकरिसि अवनन्नु करनीडुववनन्नागि माडिदनु. नंतर विजयी माद्रीसुतनु दक्षिण दिक्किनल्लि मुंदुवरॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिगृह्य च तां पूजां करे च विनिवेश्य च॥५९॥  
@@ -1588,6 +1759,13 @@ And having brought king Nila under his sway thus, the victorious son of Madri th
 <details><summary>Ganguli</summary>
 
 The long-armed hero then brought the king of Tripura of immeasurable energy under his sway. And next turning his forces against the Paurava kingdom, he vanquished and reduced to subjection the monarch thereof. And the prince, after this, with great efforts brought Akriti, the king of Saurashtra and preceptor of the Kausikas under his sway.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महाबाहुवु अमितौजस त्रिपुर राजनन्नु वशपडॆसिकॊंडु बेगनॆ पोतनेरनन्नु जयिसिदनु.
+
+अनंतर आ महाबाहुवु कौशिकनु आचार्यनागिद्द सुराष्ट्राधिपति आहृतियन्नु महा प्रयत्नदिंद वशपडॆसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1627,6 +1805,11 @@ The long-armed hero then brought the king of Tripura of immeasurable energy unde
 <details><summary>Ganguli</summary>
 
 The virtuous prince, while staying in the kingdom of Saurashtra sent an ambassador unto king Rukmin of Bhishmaka within the territories of Bhojakata, who, rich in possessions and intelligence, was the friend of Indra himself. And the monarch along with his son, remembering their relationship with Krishna, cheerfully accepted, O king, the sway of the son of Pandu. And the master of battle then, having exacted jewels and wealth from king Rukmin, marched further to the south.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुराष्ट्रदेशदल्लिद्दाग भोजकटदल्लिद्द धीमंत धर्मात्म साक्षात् इंद्रन सख भीष्मक राज मत्तु रुक्मिगॆ रायभारियन्नु कळुहिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1670,6 +1853,15 @@ The virtuous prince, while staying in the kingdom of Saurashtra sent an ambassad
 And, endued with great energy and great strength, the hero then, reduced to subjection, Surparaka and Talakata, and the Dandakas also. The Kuru warrior then vanquished and brought under his subjection numberless kings of the Mlechchha tribe living on the sea coast, and the Nishadas and the cannibals and even the Karnapravarnas, and those tribes also called the Kalamukhas who were a cross between human beings and Rakshasas, and the whole of the Cole mountains, and also Surabhipatna, and the island called the Copper island, and the mountain called Ramaka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! मगनॊंदिगॆ अवनु[^bmr_02_028_28_7] महाबाहु वासुदेवनन्नु गमनिसि[^bmr_02_028_28_8] प्रीतिपूर्वकवागि अवन शासनवन्नु स्वीकरिसिदनु. रत्नगळन्नु पडॆदु अल्लिंद महाबल युधांपतियु पुनः हॊरटु शूर्परक गण मत्तु उपकृत देशगळन्नु हागू दंडकरन्नु वशपडिसिकॊंडनु.
+
+[^bmr_02_028_28_7]: मग रुक्मियॊंदिगॆ राजा भीष्मकनु
+
+[^bmr_02_028_28_8]: अळिय श्रीकृष्णन पांडवर संबंधि, मित्र मत्तु हितचिंतकनॆंदु गमनिसि
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शूर्पारकं चैव तालाकटमथापि च ॥ ६५ ॥  
@@ -1700,6 +1892,11 @@ And, endued with great energy and great strength, the hero then, reduced to subj
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महामतियु सागरद्वीपवासि म्लेच्छयोनिज नृपतिगळन्नु, निषादरन्नू, कर्णप्रावरणरन्नू, राक्षस योनिय कालमुखरॆंब हॆसरिन नररन्नू, कोल्लगिरि मत्तु मुरचीपत्तन, हागू ताम्राह्वय द्वीपवन्नू, रामक ऎन्नुव पर्वतवन्नू, तिमिंगिलद नृपतियन्नू वशपडॆसिकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1733,6 +1930,11 @@ And, endued with great energy and great strength, the hero then, reduced to subj
 <details><summary>Ganguli</summary>
 
 The high-souled warrior, having brought under subjection king Timingila, conquered a wild tribe known by the name of the Kerakas who were men with one leg. The son of Pandu also conquered the town of Sanjayanti and the country of the Pashandas and the Karahatakas by means of his messengers alone, and made all of them pay tributes to him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+केवल वनवासिगळाद ऒंदे कालिन पुरुषरन्नु, संजयंती नगरवन्नु, पिच्छंडरन्नु, मत्तु करहाटकरन्नु केवल दूतर मूलक वशपडॆसिकॊंडु कप्प कॊडुववरन्नागि माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1774,6 +1976,11 @@ The high-souled warrior, having brought under subjection king Timingila, conquer
 <details><summary>Ganguli</summary>
 
 The hero brought under his subjection and exacted tributes from the Paundrayas and the Dravidas along with the Udrakeralas and the Andhras and the Talavanas, the Kalingas and the Ushtrakarnikas, and also the delightful city of Atavi and that of the Yavanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदेरीति दूतर मूलक पांड्यरन्नु, द्रविडरन्नु, चोड्र केरळीयर सहित आंध्ररन्नु, तलवरन्नु, कलिंगरन्नु, ऊष्ट्रकर्णिकरन्नु, अंताखीयरन्नु रोमनरन्नू मत्तु यवनर पुरवन्नु वश पडॆसिकॊंडु कप्पवन्नु कॊडुववरन्नागि माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2079,6 +2286,13 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अनंतर अरिंदम धीमान् माद्रवतीसुतनु भरूकच्छक्कॆ [लंकॆय इन्नॊंदु हॆसरु?] होगि पौलस्त्य, महात्म, धर्मात्म विभीषणनिगॆ पृतिपूर्वक दूतरन्नु कळुहिसिदनु[^bmr_02_028_28_9].
+
+[^bmr_02_028_28_9]: रावणन तम्म विभीषणनु त्रेतायुगदिंद द्वापर युगद वरॆगॆ इद्दने? अवनिगॆ अमरनॆंब वरवित्तॆंदु हेळुत्तारॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3305,6 +3519,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु शासनवन्नु  प्रीतिपूर्वकवागि स्वीकरिसि, आ धीमंतनु कालकृत प्रभुविगॆ ऒप्पिगॆयन्नित्तनु[^bmr_02_028_28_10].
+
+[^bmr_02_028_28_10]: हिंदॆ श्रीरामचंद्रनन्नु प्रभुवन्नागि स्वीकरिसिद विभीषणनु ईग ऒंदु युगवे कळॆद नंतर युधिष्ठिरनन्नु प्रभुवन्नागि स्वीकरिसुवुदु कालद महिमॆये सरि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चास्य प्रतिजग्राह शासनं प्रीतिपूर्वकम्।  
@@ -3473,6 +3694,11 @@ And the intelligent Sahadeva, accepting them all, returned to his own kingdom.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु विविध रत्नगळन्नू, चंदर, अगरु, प्रमुख दिव्याभरणगळन्नू कळुहिसिकॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सम्प्रेषयामास रत्नानि विविधानि च।  
@@ -3625,6 +3851,11 @@ And the intelligent Sahadeva, accepting them all, returned to his own kingdom.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति सांत्वनदिंद मत्तु विजयदिंद बेगनॆ पार्थिवरन्नु करदन्नागिमाडि आ अरिंदम धीमान्, प्रतापवान् सहदेवनु बॆलॆबाळुव वस्त्रगळन्नू, मणि महाधनगळन्नु पडॆदु हिंदिरुगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न्यवर्तत ततो धीमान् सहदेवः प्रतापवान् ॥ ७६ ॥
@@ -3742,6 +3973,11 @@ And the intelligent Sahadeva, accepting them all, returned to his own kingdom.
 The bull of the Bharata race, having presented the whole of that wealth unto king Yudhisthira the just regarded himself, O Janamejaya, as crowned with success and continued to live happily."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! जनमेजय! राजन्! अवॆल्लवन्नू धर्मराजनिगॆ निवेदिसि अवनु कृतकर्मनागि सुखदिंद वासिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कोटीसहस्रमधिकं हिरण्यस्य महात्मने ।  
@@ -3753,6 +3989,11 @@ The bull of the Bharata race, having presented the whole of that wealth unto kin
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतश्रेष्ठ जनमेजय! उस धनराशिमें सहस्र कोटिसे भी अधिक सुवर्ण था। विचित्र मणि एवं रत्न थे। गाय, भैंस, भेड़ और बकरियोंकी संख्या भी अधिक थी। राजन्! इन सबको महात्मा धर्मराजकी सेवामें समर्पित करके कृतकृत्य हो सहदेव सुखपूर्वक राजधानीमें रहने लगे॥७८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि दिग्विजयपर्वदल्लि सहदेवदक्षिणदिग्विजय ऎन्नुव इप्पत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "215 आसक्ति छोड़कर सनातन ब्�
 
 आसक्ति छोड़कर सनातन ब्रह्मकी प्राप्तिके लिये प्रयत्न करनेका उपदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+संसारदल्लि आसक्तियन्नु तॊरॆदु ब्रह्मपदद प्राप्तिगॆ प्रयत्निसलु उपदेश (1-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,13 @@ title_full = "215 आसक्ति छोड़कर सनातन ब्�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Living creatures, by being attached to objects of the senses which are always fraught with evil, become helpless. Those high-souled persons, however, who are not attached to them, attain to the highest end. The man of intelligence, beholding the world over-whelmed with the evils constituted by birth, death, decrepitude, sorrow, disease, and anxieties, should exert themselves for the attainment of Emancipation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गुरुवु हेळिदनु: “दुरंतक्कीडुमाडुव इंद्रियार्थगळल्लि आसक्तगॊंडु जंतुगळु नाशहॊंदुत्तवॆ. आदरॆ इवुगळल्लि आसक्तियन्निडद महात्मरु परम गतियन्नु हॊंदुत्तारॆ. [^bmr_12_208_208_1]
+
+[^bmr_12_208_208_1]: भीष्म उवाच।   (गीता प्रॆस्/भारत दर्शन)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -53,6 +65,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई लोकवु सततवू जन्म, मृत्यु, मुप्पु, दुःख, व्याधि मत्तु मानसिक क्लेशगळिंद तुंबिरुवुदन्नु नोडि बुद्धिवंतनु तन्न मोक्षक्कॆ प्रयत्निसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +96,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 He should be pure in speech, thought, and body; he should be free from pride. Of tranquil soul and possessed of knowledge, he should lead a life of mendicancy, and pursue happiness without being attached to any worldly object. Again, if attachment be seen to possess the mind in consequence of compassion to creatures, he should, seeing that the universe is the result of acts, show indifference in respect of compassion itself. Whatever good, acts are performed, or whatever sin (is perpetrated), the doer tastes the consequences. Hence, one should, in speech, thought, and deed, do only acts that are good. He succeeds in obtaining happiness who practises abstention from injuring (others), truthfulness of speech, honesty towards all creatures, and forgiveness, and who is never heedless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु तन्न मातु, मनस्सु मत्तु शरीरगळल्लि शुचियागि, अनहंकारियागिरबेकु. अवनु प्रशांतनू, ज्ञानवाननू, निरपेक्षनू आद भिक्षुवागिरबेकु. अवनु सुखवागि संचरिसुत्तिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाङ्‌मनोभ्यां शरीरेण शुचिः स्यादनहंकृतः।  
@@ -98,6 +120,11 @@ He should be pure in speech, thought, and body; he should be free from pride. Of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ अनुकंपदिंदागि प्राणिगळ मेलिन स्नेहवु अवन मनस्सिनल्लि उंटादरॆ जगत्तिनल्लि ऎल्लरू तम्म तम्म कर्मफलवन्नु अनुभविसुत्तारॆ ऎंदु तिळिदु अदन्नू उपेक्षिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +151,11 @@ He should be pure in speech, thought, and body; he should be free from pride. Of
 Hence one, exercising one's intelligence, should dispose one's mind, after training it, on peace towards all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु पाप अथवा शुभ कर्मवे आगिरलि, मॊदलु माडिद कर्मगळ फलगळन्नु अनुभविसले बेकु. आदुदरिंद मातु, बुद्धि मत्तु कर्मगळिंद शुभ कर्मगळन्ने माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् कृतं स्याच्छुभं कर्म पापं वा यदि वाश्नुते।  
@@ -143,6 +175,11 @@ Hence one, exercising one's intelligence, should dispose one's mind, after train
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अहिंसॆ, सत्यवचन, सर्वभूतगळल्लि सरळतॆ, क्षमॆ, मत्तु अप्रमाद इवुगळन्नु अळवडिसिकॊंडिरुववनु सुखियागिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -175,6 +212,11 @@ Hence one, exercising one's intelligence, should dispose one's mind, after train
 That man who regards the practice of the virtues enumerated above as the highest duty, as conducive to the happiness of all creatures, and as destructive of all kinds of sorrow, is possessed of the highest knowledge, and succeeds in obtaining happiness. Hence (as already said), one should, exercising one's intelligence, dispose one's mind, after training it, on peace towards all creatures. One should never think of doing evil to others. One should not covet what is far above one's power to attain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळिगू सुखवन्नीयुव इदे परम धर्मवु. इदु ऎल्ल दुःखगळन्नू तॆगॆदुहाकुत्तदॆ ऎंदु तिळि. ई तत्त्ववन्नु तिळिदवनु सुखियागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्चैनं परमं धर्मं सर्वभूतसुखावहम्।  
@@ -202,6 +244,13 @@ That man who regards the practice of the virtues enumerated above as the highest
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद बुद्धिय मूलक मनस्सन्नु एकाग्रगॊळिसि समस्त प्राणिगळल्लियू इरुव परमात्मनल्लि समावेषगॊळिसबेकु. यारिगू अहितवन्नु योचिसबारदु. अपेक्षॆपडबारदु. अबद्धवादुदन्नु मत्तु कॆट्टविषयगळन्नु योचिसबारदु[^bmr_12_208_208_2].
+
+[^bmr_12_208_208_2]: One must use one’s intelligence to control one’s mind and sustain all beings. One must not desire to injure them and one must not allow one’s thoughts to bind one down. (Bibek Debroy)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +289,15 @@ That man who regards the practice of the virtues enumerated above as the highest
 One should not turn one's thoughts towards objects that are non-existent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातु मत्तु मनस्सुगळन्नु अंथह कर्मगळल्लिये तॊडगिसिकॊळ्ळबेकु. सदा उत्तम मातुगळन्ने आडबेकु. धर्मद सूक्ष्मतॆयन्नु अवलोकिसि सत्यवाद मत्तु हिंसारहित परनिंदारहित मातुगळन्ने आडबेकु. [^bmr_12_208_208_3]
+
+[^bmr_12_208_208_3]: अथामोघप्रयत्नेन मनो ज्ञाने निवेशयेत्।   वाचामोघप्रयासेन मनोज्ञं तत्प्रवर्तते।।   (गीता प्रॆस्/भारत दर्शन).
+
+शाठ्य, कठोरतॆ, क्रौर्य, मत्तु चाडिकोरतन मॊदलाद दोषगळिल्लद मातुगळन्नाडबेकु. हीगिरुव मातन्नु स्वल्पवे आडबेकु. मातनाडुवाग सुस्थिर मनस्सिनिंद कूडिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विवक्षता च सद्वाक्यं धर्मं सूक्ष्ममवेक्षता।  
@@ -261,6 +319,13 @@ One should not turn one's thoughts towards objects that are non-existent.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मातु संरागवन्नु हॆच्चिसुत्तदॆ. विरागदिंद व्यवहरिसबेकु. बुद्धि मत्तु मनस्सिनिंद तामसकर्मगळन्नु तॊरॆयबेकु. रजोगुणदिंदागि कर्मगळल्लि तॊडगिदरॆ अदर फलगळन्नु अनुभविसबेकागुत्तदॆ. [^bmr_12_208_208_4]
+
+[^bmr_12_208_208_4]: वाक्प्रबद्धो हि संसारो (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -288,6 +353,11 @@ One should not turn one's thoughts towards objects that are non-existent.
 One should, on the other hand, direct one's mind towards knowledge by such persistent efforts as are sure to succeed. With the aid of the declarations of the Srutis and of persistent efforts calculated to bring success, that Knowledge is sure to flow. One that is desirous of saying good words or observing a religion that is refined of all dross, should utter only truth that is not fraught with any malice or censure. One that is possessed of a sound heart should utter words that are not fraught with dishonesty, that are not harsh, that are not cruel, that are not evil, and that are not characterised by garrulity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंथवनु ई लोकदल्लि दुःखवन्नु हॊंदि नरकक्कॆ होगुत्तानॆ. आदुदरिंद मनस्सु, मातु मत्तु शरीरगळिंद सहनॆयन्नु तोरिसि अदरंतॆये वर्तिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रजोभूतैर्हि करणैः कर्मणि प्रतिपद्यते।  
@@ -312,6 +382,11 @@ One should, on the other hand, direct one's mind towards knowledge by such persi
 <details><summary>Ganguli</summary>
 
 The universe is bound in speech.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कत्तरिसिद कुरिगळ मांसद भारवन्नु हॊत्तुकॊंडु होगुत्तिरुव दरोडॆकोररु तम्मन्नु यारादरू बॆन्नट्टि बरुत्तारॆंब भयदिंद दिग्भ्रांतरागि ओडुत्तिरुत्तारॆ. अदे रीति अज्ञानियु संसारद भारवन्नु हॊत्तिरुववरॆगॆ अवनिगॆ दुःख-भयगळु तप्पिद्दल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -341,6 +416,11 @@ If disposed to renunciation (of all worldly objects) then should one proclaim, w
 He who betakes himself to action, impelled thereto by propensities fraught with the attribute of Passion, obtains much misery in this world and at last sinks into hell.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कळ्ळरु आ भारवन्नु बिसुटु अनायासवागि याव भयवू इल्लदॆ तमगॆ बेकादल्लिगॆ हेगॆ होगबल्लरो हागॆ मनुष्यनु राजस-तामस कर्मगळन्नु त्यजिसि सुखवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमेव च यथा दस्युः क्षिप्त्वा गच्छेच्छिवां दिशम्।  
@@ -368,6 +448,11 @@ He who betakes himself to action, impelled thereto by propensities fraught with 
 One should, therefore, practise self-restraint in body, speech, and mind. Ignorant persons bearing the burdens of the world are like robbers laden with their booty of straggling sheep (secreted from herds taken out for pasture). The latter are always regardful of roads that are unfavourable to them (owing to the presence of the king's watch). Indeed, as robbers have to throw away their spoil if they wish for safety, even so should a person cast off all acts dictated by Passion and Darkness if he is to obtain felicity. Without doubt, a person that is without desire, free from the bonds of the world, contented to live in solitude, abstemious in diet, devoted to penances and with senses under control, that has burnt all his sorrows by (the acquisition of) knowledge, that takes a pleasure in practising all the particulars of yoga discipline, and that has a cleansed soul, succeeds, in consequence of his mind being withdrawn into itself, in attaining to Brahma or Emancipation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंथवनु संदिग्धमनस्सुळ्ळवनागिरुवुदिल्ल. एनन्नू बयसुवुदिल्ल. सर्व संग्रहगळिंदलू मुक्तनागिरुत्तानॆ. ऒब्बने संचरिसुत्तिरुत्तानॆ. लघु आहारवन्नु सेविसुत्तानॆ. अवनु तपस्वियू जितेंद्रियनू आगिरुत्तानॆ. ज्ञानदिंद दुःखगळन्नु सुट्टिरुत्तानॆ. योगदल्लि रमिसुत्तानॆ. अंथवनु स्थिरवाद मनस्सिनिंद परम पदवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निःसंदिग्धमनीहो वै मुक्तः सर्वपरिग्रहैः।  
@@ -390,6 +475,11 @@ One should, therefore, practise self-restraint in body, speech, and mind. Ignora
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धृतिमाननु तन्न बुद्धियन्नु हिडितदल्लिट्टुकॊंडिरबेकु ऎन्नुवुदरल्लि संशयवे इल्ल. बुद्धिय मूलक मनस्सन्नु निग्रहिसबेकु. मनस्सिनिंद इंद्रियगळन्नु इंद्रियार्थगळिंद निरोधिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतिमानात्मवान् बुद्धिं निगृह्णीयादसंशयम् ।  
@@ -410,6 +500,11 @@ One should, therefore, practise self-restraint in body, speech, and mind. Ignora
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ मनस्सन्नु वशपडिसिकॊंडु इंद्रियगळन्नु निग्रहिसिकॊंडवनिगॆ इंद्रियगळ अधिदेवतॆगळु प्रकाशमानरागुत्तारॆ मत्तु हृष्टरागि तमगॆ संबंधिसिद इंद्रियगळॊडनॆ साधकन हृदयगुहॆयल्लिरुव ईश्वरनन्नु हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निगृहीतेन्द्रियस्यास्य कुर्वाणस्य मनो वशे।  
@@ -429,6 +524,11 @@ One should, therefore, practise self-restraint in body, speech, and mind. Ignora
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रिय अधिदेवतॆगळिंद संसक्तवुळ्ळ मनस्सिगॆ ब्रह्मवस्तुवु प्रकाशिसुत्तदॆ. हीगॆ ऎल्लवू नियंत्रणदल्लिरुवाग ब्रह्मनु काणिसिकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -457,6 +557,13 @@ One endued with patience and a cleansed soul, should, without doubt, control one
 Upon the mind being thus brought under control and the senses being all subdued, the senses will become luminous and gladly enter into Brahma. When one's senses are withdrawn into the mind, the result that occurs is that Brahma becomes manifested in it. Indeed, when the senses are destroyed., and the soul returns to the attribute of pure existence, it comes to be regarded as transformed into Brahma. Then again, one should never make a display of one's yoga power. On the other hand, one should always exert to restrain one's senses by practising the rules of yoga. Indeed, one engaged in the practice of yoga rules should do all those acts by which one's conduct and disposition may become pure. (Without making one's yoga powers the means of one's subsistence) one should rather live upon broken grains of corn, ripe beans, dry cakes of seeds from which the oil has been pressed out, pot-herbs, half-ripe barley, flour of fried pulses, fruits, and roots, obtained in alms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु सुलभवागि माडलु साध्यवागदे इद्दाग साधकनु योगतंत्रगळन्नु आरंभिसबेकु. याव योगतंत्रदिंद ब्रह्मज्ञानवुंटागुवुदो अदे विधानवन्नु अनुसरिसि अभ्यासमाडबेकु.[^bmr_12_208_208_5]
+
+[^bmr_12_208_208_5]: One must not engage in yoga and tantra, in any form at all. Instead, one must act so that one’s conduct is permeated by the warp of that tantra. (Bibek Debroy)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा न प्रवर्तेत योगतन्त्रैरुपक्रमेत्।  
@@ -480,6 +587,11 @@ Upon the mind being thus brought under control and the senses being all subdued,
 <details><summary>Ganguli</summary>
 
 Reflecting upon the characteristics of time and place, one should according to one's inclinations observe, after proper examination, vows and rules about fasts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अक्किय नुच्चु, अंबलि, हिंडि, कायिपल्य, गंजि, गोधिहिट्टु, गॆड्डॆ-गॆणसु, फल – इवुगळल्लि यावुदु भिक्षारूपदल्लि दॊरॆयुत्तदॆयो अवुगळन्नु तन्न जीवन निर्वहणॆगॆ उपयोगिसिकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -515,6 +627,13 @@ One should not suspend an observance that has been begun. Like one slowly creati
 The Ignorance which has Knowledge for its resting ground, extends its influence over all the three states (of waking, dreaming and dreamless slumber).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देश-कालगळिगनुगुणवागि नियतवागि सात्त्विक आहारवन्ने सेविसबेकु. आहारपदार्थगळन्नु परीक्षिसि योगसिद्धिगॆ अनुकूलवागुवुदादरॆ मात्रवे अवुगळन्नु सेविसबेकु. [^bmr_12_208_208_6]
+
+[^bmr_12_208_208_6]: आहारनियमं (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहारनियमं चैव देशे काले च सात्त्विकम्।  
@@ -540,6 +659,11 @@ The Ignorance which has Knowledge for its resting ground, extends its influence 
 The Knowledge, again, that follows the Understanding, is assailed by Ignorance. The evil-hearted person fails to obtain a knowledge of the Soul in consequence of taking it as united with the three states although in reality it transcends them all. When, however, he succeeds in apprehending the limits under which the two, viz., union with the three states and separation from them, are manifested, it is then that he becomes divested of attachment and attains to Emancipation. When such an apprehension has been attained, one transcends the effects of age, rises superior to the consequences of decrepitude and death, and obtains Brahma which is eternal, deathless, immutable, undeteriorating.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+योगसाधनॆयन्नु प्रारंभिसिद नंतर मध्यदल्लि निल्लिसबारदु. कट्टिगॆयल्लिरुव बॆंकियु स्वल्प-स्वल्पवागि हॊत्तिकॊळ्ळुत्ता मॆल्लने धगधगिसि उरियुवंतॆ योगसाधकनु ज्ञानाग्नियन्नु स्वल्प-स्वल्पवागि उद्दीपनगॊळिसुत्ता प्रज्वलिसुवंतॆ माडबेकु. हीगॆ माडिदरॆ ज्ञानवु सूर्यनंतॆ प्रकाशिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रवृत्तं नोपरुन्धेत शनैरग्निमिवेन्धयेत् ।  
@@ -559,6 +683,11 @@ The Knowledge, again, that follows the Understanding, is assailed by Ignorance. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूरुलोकगळन्नू आश्रयिसिरुव अज्ञानक्कू ज्ञानवे आश्रयवु. विज्ञानदिंद पडॆदुकॊंड ज्ञानवु अज्ञानदिंद हिंदॆ सॆळॆयल्पडुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -586,6 +715,13 @@ The Knowledge, again, that follows the Understanding, is assailed by Ignorance. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बेरॆबेरॆयागि हेळिरुवुदरिंद शाश्वतवन्नु तिळियुवुदु कष्ट. इवॆरडर प्रत्येकतॆयन्नु तिळिदु रागवन्नु कळॆदुकॊंडवनु मुक्तनागुत्तानॆ[^bmr_12_208_208_7].
+
+[^bmr_12_208_208_7]: ई ज्ञान मत्तु अज्ञान (कर्म) गळन्नु ऎरडन्नू सेरिसि हेळिरुवुदू उंटु. इवुगळन्नु हेगॆ मोक्षक्कॆ विनियोगिसिकॊळ्ळबेकु ऎंब अरिविल्लदे अपार्थमाडिकॊळ्ळुव असूयापरनु शाश्वत ब्रह्मवस्तुवन्नु तिळियलारनु. अवॆरडरिंद मोक्षवन्नरित विरागियु मोक्षवन्नु पडॆयुत्तानॆ. (भारत दर्शन) शास्त्रॊमें कहीं जीवात्मा और परमात्माकी पृथक्ताका प्रतिपादन करनॆवालॆ वचन उपलब्ढ हॊतॆ हैं और कहीं उनकी ऎकताका । यह परस्पर विरॊध दॆखकर दॊषदृष्टि न करतॆ हुयॆ सनातन ज्ञानकॊ प्राप्त करॆ । जॊ उन दॊनॊं प्रकारकॆ वचनॊंका तात्पर्य समझकर मॊक्षकॆ तत्त्वकॊ जाल लॆता है, वह वीतराग पुरुष संसारबंधनसॆ मुक्त हॊ जाता है। (गीता प्रॆस्) One does not know the eternal because they seem to be separate. A person who knows about renunciation is devoid of attachment and is freed. (Bibek Debroy)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथक्त्वात् सम्प्रयोगाच्च नासूयुर्वेद शाश्वतम्।  
@@ -606,6 +742,11 @@ The Knowledge, again, that follows the Understanding, is assailed by Ignorance. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अंतह विरागियु मुप्पन्नु दाटि मृत्युवन्नु गॆद्दु आ सनातन ब्रह्म अमृत अक्षर अव्ययवन्नु सेरुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वीतजरामृत्युर्ज्ञात्वा ब्रह्म सनातनम्।  
@@ -615,6 +756,11 @@ The Knowledge, again, that follows the Understanding, is assailed by Ignorance. 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ऐसा पुरुष जरा और मृत्युका उल्लंघनकर सनातन ब्रह्मको जानकर उस अक्षर, अविकारी एवं अमृत ब्रह्मको प्राप्त कर लेता है॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि वार्ष्णेयाध्यात्मकथन ऎन्नुव इन्नूराऎंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

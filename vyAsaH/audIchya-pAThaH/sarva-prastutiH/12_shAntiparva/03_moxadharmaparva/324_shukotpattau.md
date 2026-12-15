@@ -14,6 +14,11 @@ title_full = "324 शुकदेवजीकी उत्पत्ति और
 
 शुकदेवजीकी उत्पत्ति और उनके यज्ञोपवीत, वेदाध्ययन एवं समावर्तन-संस्कारका वृत्तान्त
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+व्यासन शुक्रद मंथनदिंद अरणिगळल्लि शुकनु उत्पन्ननादुदु (1-11). महादेवनु अवनिगॆ उपनयनवन्नु माडिसिद्दुदु, देव-देवर्षिगळ सन्मान (12-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "324 शुकदेवजीकी उत्पत्ति और
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “देवनिंद आ परम वरवन्नु पडॆदु सत्यवतीसुतनु अग्नियन्नु पडॆयुव सलुवागि अरणिगळन्नु हिडिदुकॊंडु मंथिसतॊडगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -48,6 +58,11 @@ _भीष्मजी कहते हैं—_ राजन्! महाद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग भगवान् ऋषियु तन्नदे तेजस्सिनिंद परम रूपदिंद बॆळगुत्तिद्द घृताची ऎंब हॆसरिन अप्सरॆयन्नु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -74,6 +89,13 @@ _भीष्मजी कहते हैं—_ राजन्! महाद�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Tell me, O grandsire, how the high-souled Suka of austere penances took birth as the son of Vyasa, and how did he succeed in attaining to the highest success? Upon what woman did Vyasa, endued with wealth of asceticism, beget that son of his? We do not know who was Suka's mother, nor do we know anything of the birth of that high-souled ascetic. How was it that, when he was a mere boy, his mind became directed to the knowledge of the subtile (Brahma)? Indeed, in this world no second person can be seen in whom such predilections could be marked at so early an age.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! आ वनदल्लि अप्सरॆयन्नु नोडि ऋषि व्यासनु कूडले काममोहितनादनु.
+
+महाराज! हागॆ व्यासनन्नु कामसंविग्नमानसनन्नागि माडि घृताचियु गिळियागि अवन बळिबंदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -111,6 +133,11 @@ _भीष्मजी कहते हैं—_ राजन्! महाद�
 I desire to hear all this in detail, O thou of great intelligence. I am never satiated with hearing thy excellent and nectar-like words. Tell me, O grandsire in their proper order, of the greatness, and the knowledge of Suka and of his union with the (Supreme) Soul!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अन्य रूपवन्नु धरिसिद आ अप्सरॆयन्नु नोडि शरीरदल्लि हुट्टिद कामवेदनॆयिंद शरीराद्यंत नॊंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तामप्सरसं दृष्ट्वा रूपेणान्येन संवृताम्।  
@@ -134,6 +161,11 @@ I desire to hear all this in detail, O thou of great intelligence. I am never sa
 <details><summary>Ganguli</summary>
 
 "Bhishma continued, 'The Rishis did not make merit depend upon years or decrepitude or wealth or friends.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ मुनियु महा धैर्यदिंद शरीरवन्नु सुडुत्तिद्द कामवन्नु निग्रहिसलु प्रयत्निसिदनु. आदरू अवळ कडॆ हरिदिद्द मनवन्नु नियंत्रिसलु व्यासनिगॆ साध्यवागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -168,6 +200,11 @@ I desire to hear all this in detail, O thou of great intelligence. I am never sa
 They said that he amongst them was great that studied the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+घृताचिय रूपदिंद अपहृतवाद अवन भाववन्नु प्रयत्नपट्टु तडॆयुत्तिद्दरू ऒडनॆये आ मुनियन वीर्यवु अग्नियन्नु बयसि मथिसुत्तिद्द अरणिगळ मेलॆये बिद्दितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भावित्वाच्चैव भावस्य घृताच्या वपुषा हृतः।  
@@ -198,6 +235,11 @@ They said that he amongst them was great that studied the Vedas.
 <details><summary>Ganguli</summary>
 
 All this that thou enquirest bout has penances for its root. That penance, again, O son of Pandu, rises from the subjugation of the senses. Without doubt, one incurs fault by giving one's senses the reins. It is only by restraining them that one succeeds in earning success. The merit that attaches to a thousand Horse-sacrifices or a hundred Vajapeyas cannot come up to even a sixteenth portion of the merit that arises from Yoga, I shall, on the present occasion, recite to thee the circumstances of Suka's birth, the fruits he won f his penances, and the foremost end he achieved (by his acts), topics that are incapable of being understood by persons of uncleansed soul.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! मनस्सिनल्लि अविशंकनागि आ द्विजसत्तमनु हागॆये अरणियन्नु मथिसुत्तिरलु आ अरणिगळिंद शुकनु हुट्टिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -231,6 +273,11 @@ All this that thou enquirest bout has penances for its root. That penance, again
 Once on a time on the summit of Meru adorned with karnikara flowers, Mahadeva sported, accompanied by the terrible spirits that were his associates.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुक्रवन्नु मथिसुत्तिरुवाग महातपस्वि शुकनु जनिसिदनु. आ परम ऋषि महायोगियु अरणीगर्भसंभवनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुक्रे निर्मथ्यामाने स शुको जज्ञे महातपाः ॥ ९ ॥  
@@ -262,6 +309,11 @@ Once on a time on the summit of Meru adorned with karnikara flowers, Mahadeva sp
 The daughter of the king of mountains, viz., the goddess Parvati, was also there. There at the close vicinity of that summit, the Island-born (Vyasa) underwent extraordinary austerities. O best of the Kurus, devoted to the practices of Yoga, the great ascetic withdrawing himself by Yoga into his own Soul, and engaged in Dharana, practised many austerities for the sake of (obtaining) a son. The prayer he addressed to the great God was,--O puissant one, let me have a son that will have he puissance of Fire and Earth and Water and Wind and Space.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अध्वरदल्लि समित्तन्नु हाकि हॊत्तिसिद अग्नियु हव्यवन्नु हॊत्तु बॆळगुत्तानो अदे रूपदल्लि तेजस्सिनिंद प्रज्वलिसुत्ता शुकनु हुट्टिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाध्वरे समिद्धोऽग्निर्भाति हव्यमुदावहम् ॥ १० ॥  
@@ -288,6 +340,11 @@ The daughter of the king of mountains, viz., the goddess Parvati, was also there
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! तंदॆय अनुत्तम रूप-वर्णगळन्नु ऒंदिद्द आ भावितात्मनु हॊगॆयिल्लद अग्नियंतॆ प्रज्वलिसुत्ता प्रकाशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बिभ्रत् पितुश्च कौरव्य रूपवर्णमनुत्तमम् ॥ ११ ॥  
@@ -313,6 +370,11 @@ The daughter of the king of mountains, viz., the goddess Parvati, was also there
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनेश्वर! आग सरित्तुगळल्लि श्रेष्ठ स्वरूपिणी गंगॆयु मेरुपर्वद मेलॆ आगमिसि नीरिनिंद अवनिगॆ स्नानमाडिसिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +405,11 @@ The daughter of the king of mountains, viz., the goddess Parvati, was also there
 <details><summary>Ganguli</summary>
 
 Engaged in the austerest of penances, the Island-born Rishi begged of that at God who is incapable of being approached by persons of uncleansed souls, (not by words but) by his Yoga-resolution.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! राजेंद्र! अंतरिक्षदिंद दंड, कृष्णाजिनगळु महात्म शुकनिगागि भूमिय मेलॆ बिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -376,6 +443,13 @@ Engaged in the austerest of penances, the Island-born Rishi begged of that at Go
 <details><summary>Ganguli</summary>
 
 The puissant Vyasa remained there for a hundred years, subsisting on air alone, engaged in adoring Mahadeva of multifarious form, the lord of Uma. Thither all the regenerate Rishis and royal sages and the Regents of the world and the Sadhyas along with the Vasus, and the Adityas, the Rudras, and Surya and Chandramas, and the Maruts, and the Oceans, and the Rivers and the Aswins, the Deities, the Gandharvas, and Narada and Parvata and the Gandharva Viswavasu, and the Siddhas, and the Apsaras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंधर्वरु जयकारमाडि हाडुत्तिद्दरॆ अप्सरगणगळु नृत्तिसिदवु. देवदुंदुभिगळू कूड महास्वनदल्लि मॊळगिदवु.
+
+शुकसंभवदिंद गंधर्व विश्वावसु, तुंबुरु-नारदरु मत्तु गंधर्वराद हाहा हूहू इब्बरू तुष्टरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -413,6 +487,11 @@ The puissant Vyasa remained there for a hundred years, subsisting on air alone, 
 There Mahadeva, called also by the name of Rudra, sat, decked with an excellent garland of Karnikara flowers, and blazed with effulgence like the Moon with his rays.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रनन्नु मुंदिरिसिकॊंडु अल्लि लोकपालकरु, देवतॆगळु, देवर्षिगळु मत्तु ब्रह्मर्षिगळु सेरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र शक्रपुरोगाश्च लोकपालाः समागताः ॥ १६ ॥  
@@ -438,6 +517,11 @@ There Mahadeva, called also by the name of Rudra, sat, decked with an excellent 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मारुतनु अल्लि सर्व दिव्यपुष्पगळ मळॆयन्नु सुरिसिदनु. जगत्तिन ऎल्ल स्थावर-जंगमगळू प्रहृष्टवादवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -470,6 +554,11 @@ There Mahadeva, called also by the name of Rudra, sat, decked with an excellent 
 In those delightful and celestial woods populous with deities and heavenly Rishis, the great Rishi remained, engaged in high Yoga-contemplation, from desire of obtaining a son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्मा महाद्युति शिवनु प्रीतनागि देविय सहित स्वयं ताने बंदु आगताने हुट्टिद्द मुनिय पुत्रनिगॆ विधिवत्तागि उपनयनवन्नु माडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं महात्मा स्वयं प्रीत्या देव्या सह महाद्युतिः ॥ १८ ॥  
@@ -495,6 +584,11 @@ In those delightful and celestial woods populous with deities and heavenly Rishi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! देवेश्वर शक्रनु प्रीतियिंद अवनिगॆ दिव्यवाद अद्भुतवागि काणुत्तिद्द कमंडलुवन्नु मत्तु देववस्त्रगळन्नु नीडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -527,6 +621,11 @@ In those delightful and celestial woods populous with deities and heavenly Rishi
 His strength suffered no diminution, nor did he feel any pain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! सहस्रारु हंसगळु, शतपत्रगळु, सारसगळु, गिळिगळु मत्तु आषगळु अवनिगॆ प्रदक्षिणॆमाडिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हंसाश्च शतपत्राश्च सारसाश्च सहस्रशः ॥ २० ॥  
@@ -552,6 +651,11 @@ His strength suffered no diminution, nor did he feel any pain.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आरणेयगळिंद दिव्य जन्मवन्नु पडॆद महाद्युति मेधावी व्रतचारी शुकनु अल्लिये समाहितनागि वासिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -584,6 +688,11 @@ His strength suffered no diminution, nor did he feel any pain.
 At this the three worlds were much amazed. While the Rishi, possessed of immeasurable energy, sat in Yoga, his matted locks, in con-sequence of his energy, were seen to blaze like flames of fire. The illustrious Markandeya it was from whom I heard of this. He used always to recite to me the acts of the deities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! अवनु उत्पन्ननागुत्तले रहस्य संग्रहगळॊंदिगॆ वेदगळु, अवन तंदॆयन्नु हेगो हागॆ, उपासिसतॊडगिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पन्नमात्रं तं वेदाः सरहस्याः ससंग्रहाः ॥ २२ ॥  
@@ -609,6 +718,11 @@ At this the three worlds were much amazed. While the Rishi, possessed of immeasu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! धर्मद कुरिते चिंतिसुत्ता अवनु वेदवेदांग भाष्यविदु बृहस्पतियन्नु उपाध्यायनन्नागि वरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -640,6 +754,11 @@ At this the three worlds were much amazed. While the Rishi, possessed of immeasu
 <details><summary>Ganguli</summary>
 
 It is for this that the matted locks of the high-souled and (Island-born) Krishna, thus emblazed by his energy on that occasion, seem to this day to be endued with the complexion of fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! अवनु वेदगळन्नु अवुगळ अखिल रहस्यगळु मत्तु संग्रहगळॊडनॆ हागू संपूर्ण इतिहास मत्तु राजशास्त्रगळन्नू तिळिदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -677,6 +796,13 @@ It is for this that the matted locks of the high-souled and (Island-born) Krishn
 Gratified with such penances and such devotion, O Bharata, of the Rishi, the great God resolved (to grant him his wish). The Three-eyed deity, smiling with pleasure, addressed him and said,--O Island-born one, thou shalt get a son like to what thou wishest! Possessed of greatness, he shall be as pure as Fire, as Wind, as Earth, as Water, and as Space!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुविगॆ दक्षिणॆयन्नित्तु समावृत्तनाद आ महामुनियु ब्रह्मचर्यदल्लिये समाहितनागि उग्र तपस्सन्नु प्रारंभिसिदनु.
+
+तन्न ज्ञान मत्तु तपस्सुगळिंद आ महातपस्वियु बाल्यदिंदले देवतॆगळु मत्तु ऋषिगळ सलहॆगारनू मान्यनू आगिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उग्रं तपः समारेभे ब्रह्मचारी समाहितः।  
@@ -703,6 +829,11 @@ Gratified with such penances and such devotion, O Bharata, of the Rishi, the gre
 He shall be possessed of the consciousness of his being Brahma's self; his understanding and soul shall be devoted to Brahma, and he shall completely depend upon Brahma so as to be identifiable with it!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! मोक्षधर्मवन्ने कंडिद्द अवन बुद्धियु गृहस्थाश्रमवे मॊदलाद मूरु आश्रमगळल्लि रुचिसले इल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वस्य रमते बुद्धिराश्रमेषु नराधिप।  
@@ -712,6 +843,11 @@ He shall be possessed of the consciousness of his being Brahma's self; his under
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरेश्वर! वे मोक्षधर्मपर ही दृष्टि रखते थे; अतः उनकी बुद्धि गार्हस्थ्य आश्रमपर अवलम्बित रहनेवाले तीनों आश्रमोंमें प्रसन्नताका अनुभव नहीं करती थी॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि शुकोत्पत्ति ऎन्नुव मुन्नूराहन्नॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

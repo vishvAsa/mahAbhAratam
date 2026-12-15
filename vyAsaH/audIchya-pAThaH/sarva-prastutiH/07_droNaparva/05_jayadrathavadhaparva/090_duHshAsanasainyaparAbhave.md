@@ -14,6 +14,11 @@ title_full = "090 अर्जुनके बाणोंसे हताहत
 
 अर्जुनके बाणोंसे हताहत होकर सेनासहित दुःशासनका पलायन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुःशासनन गजसेनॆयॊंदिगॆ अर्जुनन युद्ध; गजसेनॆय विनाश (1-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "090 अर्जुनके बाणोंसे हताहत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “किरीटियिंद वधिसल्पट्ट आ सेनॆय अग्रभागवु ऒडॆदुहोगलु अल्लि रणदल्लि याव वीरनु धनंजयनन्नु ऎदुरिसि युद्धमाडिदनु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -53,6 +63,11 @@ _धृतराष्ट्रने पूछा—_ संजय! किर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्यो! निश्चयगळु कैगॊळ्ळदे द्रोणवन्नु आश्रयिसि निंतिद्दवरु प्राकारदंतिद्द भयविल्लदिद्द शकटव्यूहवन्नु प्रवेशिसिदरे?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -90,6 +105,13 @@ _धृतराष्ट्रने पूछा—_ संजय! किर�
 <details><summary>Ganguli</summary>
 
 Then, thy son Duhsasana, O king, beholding that state of the troops, became filled with wrath and rushed against Arjuna for battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “हागॆ अर्जुननिंद निन्न सेनॆयु नुच्चुनूरागि वीररु हतरागलु, उत्साहवन्नु कळॆदुकॊंड अवरु पलायनक्कॆ समय कायुत्तिद्दरु.
+
+पाकशासनियु ऎदिरु बंदवरॆल्लरन्नू उत्तम शरगळिंद वधिसुत्तिद्दनु. आग संग्रामदल्लि अर्जुननन्नु नोडलु यारिगू शक्यवागुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -133,6 +155,11 @@ _संजयने कहा—_ निष्पाप नरेश! जब इ
 That hero of fierce prowess, cased in a beautiful coat of mail, made of gold, and his head covered with a turban decked with gold, caused Arjuna to be surrounded by a large elephant-force which seemed capable of devouring the whole earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजन्! निन्न मग दुःशासननु सैन्यवु हागादुदन्नु नोडि तुंबा क्रुद्धनागि युद्धदल्लि अर्जुननन्नु ऎदुरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तव सुतो राजन् दृष्ट्वा सैन्यं तथागतम्।  
@@ -158,6 +185,11 @@ That hero of fierce prowess, cased in a beautiful coat of mail, made of gold, an
 With sound of the elephants' bells, the blare of conchs, the twang of bow-strings, and the grunts of the tuskers, the earth, the points of compass, and the welkin, seemed to be entirely filled.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु कांचनद विचित्र कवचदिंद आवृतनागिद्दनु. आ तीव्रपराक्रमियु बंगारद शिरस्त्राणवन्नु धरिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स काञ्चनविचित्रेण कवचेन समावृतः।  
@@ -177,6 +209,11 @@ With sound of the elephants' bells, the blare of conchs, the twang of bow-string
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! इडी भूमियन्ने नुंगिबिडुवंतिद्द महा गजसेनॆयॊंदिगॆ दुःशासननु सव्यसाचियन्नु आक्रमणिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -203,6 +240,11 @@ With sound of the elephants' bells, the blare of conchs, the twang of bow-string
 <details><summary>Ganguli</summary>
 
 That period of time became fierce and awful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आनॆगळ घंटॆगळ मत्तु शंखगळ निनाददिंद, टेंकार ध्वनियिंद मत्तु आनॆगळ घीळिनिंद भूमि-दिक्कु-अंतरिक्षगळु शब्धदिंद तुंबिकॊंडवु. आ मुहूर्तवु भयवन्नुंटु माडुव दारुण समयवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -247,6 +289,11 @@ That period of time became fierce and awful.
 Beholding those huge beasts with extended trunks filled with wrath and rushing quickly towards him, like winged mountains urged on with hooks, Dhananjaya, that lion among men, uttering a leonine shout, began to pierce and slay that elephant-force with his shafts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंकुशगळिंद चोदितरागि तन्न मेलॆ बेगनॆ बंदु बीळुत्तिद्द कोपदिंद आवेशगॊंडिरुव, रॆक्कॆगळुळ्ळ पर्वतगळंतिद्द आ आनॆगळन्नु नोडि नरसिंह धनंजयनु जोरागि सिंहनादगैदु, अमित्रर आ गजसेनॆयन्नु शरगळिंद वधिसलु उपक्रमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् दृष्ट्‌वा पततस्तूणमङ्कुशैरभिचोदितान् ।  
@@ -282,6 +329,11 @@ Beholding those huge beasts with extended trunks filled with wrath and rushing q
 And like a Makara penetrating into the vast deep, surging into mountain waves when agitated by the tempest, the diadem-decked (Arjuna) penetrated into that elephant-host.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भिरुगाळिगॆ सिलुकिद समुद्रवु दॊड्ड दॊड्ड अलॆगळॊंदिगॆ मेलुक्कि बरुवंतिद्द आ गजसेनॆयन्नु किरीटियु मॊसळॆयोपादियल्लि प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महोर्मिणमिवोद्धूतं श्वसनेन महार्णवम् ।  
@@ -305,6 +357,11 @@ And like a Makara penetrating into the vast deep, surging into mountain waves wh
 <details><summary>Ganguli</summary>
 
 Indeed, Partha, that subjugator of hostile cities, was then seen by all on every side to resemble the scorching sun that rises, transgressing the rule about direction and hour, on the day of the universal destruction.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युगसंक्षयदल्लि आदित्यनु ऎल्लॆमीरि सुडुवंतॆ परपुरंजय पार्थनु ऎल्ल दिक्कुगळन्नू सुडुवंतॆ कंडुबंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -341,6 +398,11 @@ Indeed, Partha, that subjugator of hostile cities, was then seen by all on every
 And in consequence of the sound of horses' hoofs, rattle of car-wheels, the shouts of combatants, the twang of bow-strings, the noise of diverse musical instruments, the blare of Panchajanya and Devadatta, and roar of Gandiva, men and elephants were dispirited and deprived of their senses. And men and elephants were riven by Savyasachin with his shafts whose touch resembled that of snakes of virulent poison.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अश्वगळ गॊरसिन शब्धगळिंद, रथचक्रद घोषगळिंद, टेंकारद उत्कृष्ट निनाददिंद, देवदत्त शंखद घोषदिंद, गांडीवद निनाददिंद आनॆगळ वेगवु कुंठितवायितु. विषसर्पगळंतिद्द सव्यसाचिय शरगळु तागि अवु निर्भिन्नवागि मूर्छॆहोदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 खुरशब्देन चाश्वानां नेमिघोषेण तेन च।  
@@ -368,6 +430,11 @@ And in consequence of the sound of horses' hoofs, rattle of car-wheels, the shou
 <details><summary>Ganguli (vv. 17–18)</summary>
 
 And those elephants, in that battle, were pierced all over their bodies with shafts, numbering thousands upon thousands shot from Gandiva. While thus mangled by the diadem-decked (Arjuna), they uttered loud noises and incessantly fell down on the earth like mountains shorn of their wings. Others struck at the jaw, or frontal globes, or temples with long shafts, uttered cries resembling those of cranes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि गांडीवदिंद बिडल्पट्ट तीक्ष्ण विशिखगळिंद सर्वांगगळल्लि गायगॊंडु अनेक नूरु साविर आनॆगळु जोरागि कूगिकॊळ्ळुत्ता रॆक्कॆगळन्नु कत्तरिसल्पट्ट गिरिपर्वतगळंतॆ किरीटियिंद वधिसल्पट्टु भूमिय मेलॆ बिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -415,6 +482,11 @@ And those elephants, in that battle, were pierced all over their bodies with sha
 The diadem-decked (Arjuna) began to cut off, with his straight arrows the heads of warriors standing on the necks of elephants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवु आनॆगळु दंतगळ कॆळभागदल्लियू, कुंभस्थळदल्लि, मत्तु कपोलगळल्लि बाणगळिंद चुच्चल्पट्टु क्रौंचपक्षिगळंतॆ मत्तॆ मत्तॆ किरुचुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपरे दन्तवेष्टेषु कुम्भेषु च कटेषु च।  
@@ -439,6 +511,11 @@ The diadem-decked (Arjuna) began to cut off, with his straight arrows the heads 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+किरीटियु आनॆगळ हॆगल मेलिद्द पुरुषर शिरगळन्नु सन्नतपर्व भल्लगळिंद कत्तरिसुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -473,6 +550,11 @@ Those heads decked with ear-rings, constantly falling on the earth, resembled a 
 And while the elephants wandered on the field, many warriors were seen to hang from their bodies, divested of armour, afflicted with wounds, covered with blood, and looking like painted pictures. In some instances, two or three warriors, pierced by one arrow winged with beautiful feathers and well-shot (from Gandiva), fell down on the earth. Many elephants deeply pierced with long shafts, fell down, vomiting blood from their mouths, with the riders on their backs, like hills overgrown with forests tumbling down through some convulsion of nature. Partha, by means of his straight shafts, cut into fragments the bow-strings, standards, bows, yokes, and shafts of the car-warriors opposed to him. None could notice when Arjuna took up his arrows, when he fixed them on the bow-string, when he drew the string, and when he let them off. All that could be seen was that Partha seemed to dance on his car with his bow incessantly drawn to a circle. Elephants, deeply pierced with long shafts and vomiting blood from their mouths, fell down, as soon as they were struck, on the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धरणीतलदल्लि कुंडलगळॊंदिगॆ बीळुत्तिद्द शिरस्सुगळु पार्थनु पद्मगळ राशिगळिंद भूमियन्नु पूजिसुत्तिरुवनो ऎंबंतॆ तोरुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सकुण्डलानां पततां शिरसां धरणीतले।  
@@ -503,6 +585,11 @@ And while the elephants wandered on the field, many warriors were seen to hang f
 And in the midst of that great carnage, O monarch, innumerable headless trunks were seen to stand up.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि तिरुगुत्तिद्द आनॆगळ मेलॆ यंत्रगळिगॆ कट्टल्पट्टिरुवरो ऎंबंतॆ कवचगळन्नु कळॆदुकॊंडु, गायगळिंद आर्तरागि, रक्तदिंद तोय्दु मनुष्यरु नेताडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यन्त्रबद्धा विकवचा व्रणार्ता रुधिरोक्षिताः।  
@@ -527,6 +614,11 @@ And in the midst of that great carnage, O monarch, innumerable headless trunks w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चॆन्नागि प्रयोगिसल्पट्ट ऒंदे पतत्रियिंद कॆलवॊम्मॆ ऒब्बरे तुंडागि मत्तु इन्नु कॆलवॊम्मॆ इब्बरु मूरुमंदि ऒट्टिगे कत्तरिसल्पट्टु बीळुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -568,6 +660,11 @@ And in the midst of that great carnage, O monarch, innumerable headless trunks w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु सन्नतपर्व भल्लगळिंद रथिगळ शिंजिनियन्नू, धनुस्सु-ध्वजगळन्नू, नॊग-ईषादंडगळन्नू तुंडरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मौर्वीं ध्वजं धनुश्चैव युगमीषां तथैव च।  
@@ -587,6 +684,11 @@ And in the midst of that great carnage, O monarch, innumerable headless trunks w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धनुस्सन्नु मंडलाकारवागिरिसिकॊंड पार्थनु नर्तिसुत्तिरुववनंतॆ तोरुत्तिद्दनु. अवनु चापक्कॆ बाणगळन्नु हूडुवुदू, प्रयोगिसुवुदू काणुत्तले इरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -614,6 +716,11 @@ And in the midst of that great carnage, O monarch, innumerable headless trunks w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नाराचगळिंद अतियागि गायगॊंडु बायियिंद रक्तवन्नु कारुत्ता अन्य आनॆगळु वसुधातलदल्लि बीळुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिविद्धाश्च नाराचैर्वमन्तो रुधिरं मुखैः।  
@@ -633,6 +740,11 @@ And in the midst of that great carnage, O monarch, innumerable headless trunks w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! आ परम संकुलयुद्धदल्लि अगणित कबंधगळु मेलॆद्दु कुणियुत्तिरुवुदु ऎल्ल कडॆ कंडुबंदितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -657,6 +769,11 @@ And in the midst of that great carnage, O monarch, innumerable headless trunks w
 <details><summary>Ganguli</summary>
 
 Arms, with bows in grasp, or whose fingers were cased in leathern gloves, holding swords, or decked with Angadas and other ornaments of gold, cut off from trunks, were seen lying about.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चापगळॊंदिगॆ, अंगुलित्राणगळॊंदिगॆ, खड्गगळॊंदिगॆ, अंगदगळॊंदिगॆ हेमाभरण भूषित भुजगळु तुंडागि बिद्दिरुवुदु कंडुबंदितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -692,6 +809,11 @@ Arms, with bows in grasp, or whose fingers were cased in leathern gloves, holdin
 <details><summary>Ganguli</summary>
 
 And the field of battle was strewn with innumerable Upashkaras and Adhishthanas, and shafts, and crowns, crushed car-wheels, and broken Akshas, and yokes, and warriors armed with shields and bows, and floral garlands, and ornaments and robes and fallen standards. And in consequence of those slain elephants and steeds, and the fallen bodies of Kshatriyas, the earth there assumed an awful aspect.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+छिन्न छिन्नवाद रथोपकरणगळिंदलू, आसनगळिंदलू, ईषादंडगळिंदलू, नॊगगळिंदलू, अल्लल्लि हरडि बिद्दिरुव कवच-चाप-शरगळिंदलू, कॆळगॆ बिद्दिद्द हार-आभरण-वस्त्रगळिंदलू, ध्वजगळिंदलू, हतरागि बिद्दिद्द आनॆ-कुदुरॆ-क्षत्रियरिंदलू आ रणभूमियु नोडलु दारुणवागि तोरुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -733,6 +855,11 @@ And the field of battle was strewn with innumerable Upashkaras and Adhishthanas,
 Duhsasana's forces, thus slaughtered, O king, by the diadem-decked (Arjuna), fled away.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! हीगॆ किरीटियिंद वधिसल्पट्ट आ दुःशासनन सेनॆयु व्यथितगॊंडु नायकनॊंदिगॆ ओडिहोयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं दुःशासनबलं वध्यमानं किरीटिना।  
@@ -758,6 +885,11 @@ Duhsasana's forces, thus slaughtered, O king, by the diadem-decked (Arjuna), fle
 Their leader himself was in great pain, for Duhsasana, greatly afflicted by those shafts, overcome by fear entered with his division the Sakata array, seeking Drona as his deliverer.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग शरार्दितनाद दुःशासननु सेनॆयॊंदिगॆ द्रोणनन्नु रक्षकनागि बयसुत्ता शकटव्यूहवन्नु प्रवेशिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुःशासनस्त्रस्तः सहानीकः शरार्दितः।  
@@ -767,6 +899,11 @@ Their leader himself was in great pain, for Duhsasana, greatly afflicted by thos
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब अर्जुनके बाणोंसे अत्यन्त पीड़ित और भयभीत हो सेनाओंसहित दुःशासन अपने रक्षक द्रोणाचार्यके आश्रयमें जानेकी इच्छा रखकर शकटव्यूहके भीतर घुस गया॥३४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि जयद्रथवध पर्वदल्लि दुःशासनसैन्यपराभव ऎन्नुव अरवत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

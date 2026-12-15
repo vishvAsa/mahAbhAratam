@@ -14,6 +14,11 @@ title_full = "235 सत्यभामाका द्रौपदीको आ
 
 सत्यभामाका द्रौपदीको आश्वासन देकर श्रीकृष्णके साथ द्वारकाको प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मार्कंडेयादि विप्ररॊंदिगॆ मत्तु पांडवरॊंदिगॆ बीळ्कॊंडु कृष्णनु हॊरडलु सिद्धनागलु सत्यभामॆयु द्रौपदियन्नु संतविसि बीळ्कॊंडिदुदु (1-14). कृष्ण-सत्यभामॆयरु हिंदिरुगि होदुदु (15-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "235 सत्यभामाका द्रौपदीको आ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “जनार्दन मधुसूदननु मार्कंडेयादि विप्ररॊंदिगॆ मत्तु महात्म पांडवरॊंदिगॆ अनुकूलकरवाद मातुकथॆगळन्नाडि अवरॊंदिगॆ यथाविधियागि बीळ्कॊंडनु मत्तु रथवन्नेरलु सिद्धनाद केशवनु सत्यभामॆयन्नु करॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -89,6 +99,11 @@ Vaisampayana said, "Then Kesava, the slayer of Madhu, also called Janardana, hav
 And Satyabhama then, having embraced the daughter of Drupada, addressed her in these cordial words expressive of her feelings towards her: 'O Krishna, let there be no anxiety, no grief, for thee!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग सत्यभामॆयु द्रुपदात्मजॆयन्नु बिगिदप्पि, हृदयदल्लि भाववन्नु तुंबिसिकॊंडु ई मातुगळन्नाडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यभामा ततस्तत्र स्वजित्वा द्रुपदात्मजाम्।  
@@ -119,6 +134,11 @@ And Satyabhama then, having embraced the daughter of Drupada, addressed her in t
 Thou hast no cause to pass thy nights in sleeplessness, for thou wilt surely obtain back the earth subjugated by thy husbands, who are all equal unto the gods. O thou of black eyes, women endued with such disposition and possessed of such auspicious marks, can never suffer misfortune long.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कृष्णे! दुगुडगॊळ्ळबेड! व्यथॆमाडबेड! निद्दॆयन्नु कळॆदुकॊळ्ळबेड! देवसंकाश पतिगळु गॆल्लुव मेदिनियन्नु हॊंदुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णे मा भूत् तवोत्कण्ठा मा व्यथा मा प्रजागरः।  
@@ -144,6 +164,11 @@ Thou hast no cause to pass thy nights in sleeplessness, for thou wilt surely obt
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+असितेक्षणे! निन्न हागॆ पूजित लक्षणगळन्नुळ्ळ, शीलसंपन्नॆयु तुंबा समयदवरॆगॆ क्लेशवन्नु हॊंदुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्येवं शीलसम्पन्ना नैवं पूजितलक्षणाः।  
@@ -167,6 +192,11 @@ Thou hast no cause to pass thy nights in sleeplessness, for thou wilt surely obt
 <details><summary>Ganguli</summary>
 
 It hath been heard by me that thou shall, with thy husbands, certainly enjoy this earth peacefully and freed from all thorns!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवश्यवागियू कंटकरु निहतरागि नीनु ई भूमियन्नु पतिगळॊंदिगॆ, प्रतिस्पर्धिगळिल्लदे भोगिसुत्तीयॆ ऎंदु केळिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -197,6 +227,11 @@ It hath been heard by me that thou shall, with thy husbands, certainly enjoy thi
 <details><summary>Ganguli</summary>
 
 And, O daughter of Drupada, thou shalt certainly behold the earth ruled by Yudhishthira after the sons of Dhritarashtra have been slain and the deeds of their hostility avenged!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रुपदात्मजे! धार्तराष्ट्रर वधॆयन्नु माडि, वैरक्कॆ प्रतीकारवन्नु माडि, पृथ्वियु युधिष्ठिरनल्लि नॆलॆसुवुदन्नु नानु कंडिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -230,6 +265,11 @@ And, O daughter of Drupada, thou shalt certainly behold the earth ruled by Yudhi
 Thou wilt soon behold those wives of the Kurus, who, deprived of sense by pride, laughed at thee while on thy way to exile, themselves reduced to a state of helplessness and despair!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु वनदल्लिरुवाग दर्पमोहितरागि नक्क कुरुस्त्रीयरु बेगने हतसंकल्परागुवुदन्नु नीनु नोडुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यास्ताः प्रव्रजमानां त्वां प्राहसन् दर्पमोहिताः।  
@@ -261,6 +301,11 @@ Thou wilt soon behold those wives of the Kurus, who, deprived of sense by pride,
 Know them all, O Krishna, that did thee any injury while thou wert afflicted, to have already gone to the abode of Yama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णे! नीनु दुःखदल्लिरुवाग यारु कॆट्टदागि नडॆदुकॊंडरो अवरॆल्लरू यमसादनक्कॆ होगुत्तारॆंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव दुःखोपपन्नाया यैराचरितमप्रियम् ।  
@@ -288,6 +333,11 @@ Know them all, O Krishna, that did thee any injury while thou wert afflicted, to
 Thy brave sons, Prativindhya by Yudhishthira and Sutasoma by Bhima, and Srutakarman by Arjuna, and Satanika by Nakula, and Srutasena begot by Sahadeva, are well and have become skilled in weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न मक्कळु प्रतिविंध्य मत्तु राजकुमार सुतसोम, अर्जुनन श्रुतकर्म, नकुलन शतानीक मत्तु सहदेवनिंद हुट्टिद निन्न मग श्रुतसेन ई ऎल्ल मक्कळू कुशलरू कृतास्त्ररू आगिद्दारॆ. अभिमन्युविनंतॆ अवरॆल्लरू संतोषदिंद द्वारावतियन्नु तुंबा इष्टपडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रस्ते प्रतिविन्ध्यश्च सुतसोमस्तथाविधः ।  
@@ -313,6 +363,11 @@ Thy brave sons, Prativindhya by Yudhishthira and Sutasoma by Bhima, and Srutakar
 <details><summary>Ganguli</summary>
 
 Like Abhimanyu they are all staying at Dwaravati, delighted with the place. And Subhadra also, cheerfully and with her whole soul, looketh after them like thee, and like thee joyeth in them and deriveth much happiness from them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुभद्रॆयु निन्न हागॆ अवरन्नु संपूर्णवागि प्रीतिसुत्ताळॆ. प्रीतिगॆ प्रतिस्पर्धिगळल्लदे प्रीतिसि, अवर कुरितु स्वल्पवू चिंतिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -371,6 +426,11 @@ Indeed, she grieveth in their griefs and joyeth in their joys.
 And the mother of Pradyumna also loveth them with her whole soul. And Kesava with his sons Bhanu and others watcheth over them with especial affection. And my mother-in-law is ever attentive in feeding and clothing them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रद्युम्नन तायियू कूड अवरन्नु संपूर्णवागि नोडिकॊळ्ळुत्ताळॆ. केशवनू कूड भानुविनॊंदिगॆ अवर मेल्विचारणॆ माडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भजेत् सर्वात्मना चैव प्रद्युम्नजननी तथा।  
@@ -394,6 +454,11 @@ And the mother of Pradyumna also loveth them with her whole soul. And Kesava wit
 <details><summary>Ganguli</summary>
 
 And the Andhakas and Vrishnis, including Rama and others, regard them with affection.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न मावनु यावागलू अवर ऊट उपचारगळन्नु नोडिकॊळ्ळुत्तानॆ. रामनू सेरि ऎल्ल अंधक-वृष्णिगळु कूड अवरन्नु इष्टपडुत्तारॆ. भामिनी! प्रद्युम्ननष्टे अवरन्नू अवरु प्रीतिसुत्तारॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -425,6 +490,13 @@ And, O beautiful lady, their affection for thy sons is equal unto what they feel
 "Having said these agreeable and truthful and cordial words, Satyabhama desired to go to Vasudeva's car.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति मनस्सिगॆ हिडियुव, हृदयदिंद हॊरट प्रियवाद मातुगळन्नु प्रीतियिंद हेळि, हॊरडलु मनस्सुमाडि वासुदेवन रथद कडॆ होदळु.
+
+कृष्णन महिषि भामिनी सत्यभामॆयु कृष्णॆगॆ प्रदक्षिणॆ माडि शौरिय रथवन्नेरिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुल्यो हि प्रणयस्तेषां प्रद्युम्नस्य च भाविनि।  
@@ -453,6 +525,11 @@ And, O beautiful lady, their affection for thy sons is equal unto what they feel
 And the wife of Krishna then walked round the queen of the Pandavas. And having done so the beautiful Satyabhama mounted the car of Krishna. And the chief of the Yadavas, comforting Draupadi with a smile and causing the Pandavas to return, set out for his own city, with swift horses (yoked unto his car)."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुगुळ्नक्कु द्रौपदियन्नु संतविसि परंतप यदुश्रेष्ठनु शीघ्र हयगळॊडनॆ हिंतिरुगि होदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरुरोह रथं शौरेः सत्यभामाथ भाविनी।  
@@ -463,6 +540,13 @@ And the wife of Krishna then walked round the queen of the Pandavas. And having 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर भामिनी सत्यभामा श्रीकृष्णके रथपर आरूढ़ हो गयी। यदुश्रेष्ठ श्रीकृष्णने मुसकराकर द्रौपदीको सान्त्वना दी और उसे लौटाकर शीघ्रगामी घोड़ोंद्वारा अपनी पुरी द्वारकाको प्रस्थान किया॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि द्रौपदीसत्यभामासंवाद पर्वदल्लि इन्नूराइप्पत्नाल्कनॆय अध्यायवु.  
+इदु महाभारतद आरण्यक पर्वदल्लि द्रौपदी-सत्यभामासंवाद पर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-2/18, उपपर्वगळु-38/100, अध्यायगळु-521/1995, श्लोकगळु-17512/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

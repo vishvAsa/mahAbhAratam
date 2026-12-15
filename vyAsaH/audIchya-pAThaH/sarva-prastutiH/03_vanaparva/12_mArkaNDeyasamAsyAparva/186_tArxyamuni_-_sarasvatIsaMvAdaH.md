@@ -14,6 +14,11 @@ title_full = "186 तार्क्ष्यमुनि और सरस्व
 
 तार्क्ष्यमुनि और सरस्वतीका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तार्क्ष्यनिगॆ सरस्वतियु हेळिद गीतॆ (1-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "186 तार्क्ष्यमुनि और सरस्व
 <details><summary>Ganguli (vv. 1–2)</summary>
 
 "Markandeya continued, 'O thou conqueror of hostile cities, in this connection Saraswati too, when interrogated by that intelligent Muni Tarkshya, had said (this).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “परपुरंजय! वीर! अल्लिये धीमंत तार्क्ष्य मुनियु ई विषयद कुरितु केळिकॊंडाग सरस्वतियु हेळिद गीतॆयिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +75,11 @@ _मार्कण्डेयजी कहते हैं—_ शत्रु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तार्क्ष्यनु हेळिदनु: “भद्रे! इल्लि पुरुषरिगॆ यावुदु श्रेयस्सु? स्वधर्मदिंद च्युतिहॊंददिरलु एनन्नु माडबेकु? चारुसर्वांगी! ननगॆ ऎल्लवन्नू हेळु. निन्निंद उपदेशिसल्पट्ट नानु स्वधर्मदिंद च्युतनागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -105,6 +120,11 @@ _तार्क्ष्यने पूछा—_ भद्रे! इस स�
 <details><summary>Ganguli</summary>
 
 Do thou listen to her words!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मवु नष्टवागद रीतियल्लि हेगॆ मत्तु यावाग अग्नियन्नु पूजिसबेकु मत्तु अवनल्लि आहुतियन्नु नीडबेकु? सुभगे! इवॆल्लवन्नू हेळु. इदरिंद नानु लोकगळल्लि विरजनागि संचरिसबल्लॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -150,6 +170,11 @@ Tarkshya had asked, saying, 'Excellent lady, what is the best thing for a man to
 "Saraswati said, 'He who is engaged in the study of the Vedas, and with sanctity and equanimity perceives the supreme Godhead in his proper sphere, ascends the celestial regions and attains supreme beatitude with the Immortals.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “प्रीतियुक्तनाद अवनु हीगॆ केळलु अवन उत्तम बुद्धियन्नु बॆळॆसुव इच्छॆयिंद आ धर्मयुक्त मत्तु हितनाद विप्र तार्क्ष्यनिगॆ सरस्वतियु ई मातुगळन्नाडिदळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं पृष्टा प्रीतियुक्तेन तेन  
@@ -178,6 +203,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सरस्वतियु हेळिदळु: “प्रदेशवन्नु हेगो हागॆ ब्रह्मनन्नु यारु तिळिदिरुवनो, नित्यवू स्वाध्यायदल्लिद्दु, शुचियू अप्रमत्तनू आगिरुत्तानो अवने देवपुरद पुरक्कॆ होगुत्तानॆ मत्तु अल्लि अमररॊंदिगॆ प्रीतियोगवन्नु पडॆयुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +241,11 @@ _सरस्वती बोली—_ मुने! जो प्रमाद 
 <details><summary>Ganguli</summary>
 
 Many large, beautiful, pellucid and sacred lakes are there, abounding with fish, flowers, and golden lilies. They are like shrines and their very sight is calculated to assuage grief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि विशालवाद विशोकवाद रम्य पुष्पभरित सुपुण्य पुष्करिणिगळिवॆ. कॆसरिल्लद मीनुगळन्नु हॊंदिद, हिरण्मय पुंडरीकगळिंद आवृतवाद पुण्यतीर्थगळिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -253,6 +288,11 @@ Many large, beautiful, pellucid and sacred lakes are there, abounding with fish,
 Pious men, distinctively worshipped by virtuous well-adorned golden-complexioned Apsaras, dwell in contentment on the shores of those lakes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवुगळ तीरदल्लि पुण्यकर्मियु सुपुण्य गंध मत्तु अलंकारगळिंद शोभित, मत्तु बंगारद मैबण्णवुळ्ळ अप्सरॆयरिंद गौरविसिकॊंडु वासिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तासां तीरेष्वासते पुण्यभाजो  
@@ -276,6 +316,11 @@ Pious men, distinctively worshipped by virtuous well-adorned golden-complexioned
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गोवुगळन्नु दानवागित्तवरु परम लोकवन्नु पडॆयुत्तारॆ. होरियन्नु दानवन्नागित्तवरु सोर्यलोकवन्नु पडॆयुत्तारॆ. मनॆगळन्नु दानवन्नागित्तवरु चंद्रलोकक्कॆ होगुत्तारॆ. बंगारवन्नु दानवन्नागित्तवरु अमृतत्ववन्नु पडॆयुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -317,6 +362,11 @@ Pious men, distinctively worshipped by virtuous well-adorned golden-complexioned
 He who giveth cows (to Brahmanas) attaineth the highest regions; by giving bullocks he reacheth the solar regions, by giving clothes he getteth to the lunar world, and by giving gold he attaineth to the state of the Immortals.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुव्रत, चॆन्नागि हालुकॊडुव, कल्याण करुविद्द, बिट्टु होगदे इरुव धेनुवन्नु दानवन्नागित्तवनु अदरल्लि रोमगळु ऎष्टिवॆयो अष्टु वर्षगळ पर्यंत स्वर्गलोकवन्नु सुखिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धेनुं दत्त्वा सुप्रभां सुप्रदोहां  
@@ -355,6 +405,11 @@ He who giveth cows (to Brahmanas) attaineth the highest regions; by giving bullo
 <details><summary>Ganguli</summary>
 
 He who giveth a beautiful cow with a fine calf, and which is easily milked and which doth not run away, is (destined) to live for as many years in the celestial regions as there are hairs on the body of that animal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारु सुव्रतवू, नेगिलन्नु ऎळॆयुवंथह, अनंतवीर्यवुळ्ळ, धुरंधर, बलवंत, युव होरियन्नु दानवन्नागि कॊडुत्तानो अवनु गोवन्नु कॊट्टवनिगिंत हत्तुपट्टु लोकगळन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -529,6 +584,11 @@ O Tarkshya, the virtuous man who is constant in presenting oblations to the sacr
 "Tarkshya said, 'O beautiful lady, explain to me who ask thee, the rules for the maintenance of the sacred fire as inculcated in the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तार्क्ष्य! एळु वर्षगळु अग्नियल्लि हव्यवन्निडुववनु, सुव्रतनु, साधुशीलनु तन्न हिंदिन एळु पितामहरन्नु मत्तु मुंदिन एळु पीळिगॆगळन्नु तन्न स्वकर्मगळिंद पुनीतगॊळिसुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः सप्त वर्षाणि जुहोति तार्क्ष्य  
@@ -562,6 +622,11 @@ O Tarkshya, the virtuous man who is constant in presenting oblations to the sacr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तार्क्ष्यनु हेळिदनु: “चारुरूपे! पुराणव्रतवाद अग्निहोत्रवु एनॆंदु केळुव ननगॆ हेळु. निन्निंद उपदेशिसल्पट्ट नानु पुराणव्रत अग्निहोत्रवेनॆंदु तिळिदुकॊळ्ळुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -609,6 +674,11 @@ _तार्क्ष्यने पूछा—_ मनोहर रूपव
 I shall now learn from thee the time-honoured rules for perpetually keeping up the sacred fire.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सरस्वतियु हेळिदळु: “अशुचियादवनु, कैतॊळॆयदे इरुववनु, ब्रह्मविदुवल्लदवनु अग्नियल्लि आहुतिगळन्नु नीडबारदु. हविस्सु शुचियागिरबेकॆंदु भोगिसुव देवतॆगळु बयसुत्तारॆ मत्तु नंबिकॆयिल्लदिरुववनिंद हविस्सन्नु स्वीकरिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चाशुचिर्नाप्यनिर्णिक्तपाणि-  
@@ -644,6 +714,11 @@ _सरस्वतीने कहा—_ मुने! जो अपवित�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवहव्यक्कॆ श्रोत्रियनन्नु नियोजिसबेकु. इतररु आहुतियन्नु ऎल्लॆडॆ चॆल्लिबिडुत्तारॆ. तार्क्ष्य! श्रोत्रियनल्लद बेरॆ यारू अग्निहोत्रक्कॆ आहुतियन्नु कॊडबारदॆंदु नानु हेळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -682,6 +757,11 @@ _सरस्वतीने कहा—_ मुने! जो अपवित�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यारु श्रद्धॆयिंद अग्नियल्लि हविस्सन्नु हाकुत्तानो मत्तु उळिद हविस्सन्नु तिन्नुत्तानो अंतह सत्यव्रतनु पुण्यगंधद गोलोकवन्नु हॊंदि अल्लि परम सत्य देवनन्नु काणुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृशाश्च ये जुह्वति श्रद्दधानाः  
@@ -715,6 +795,11 @@ _सरस्वतीने कहा—_ मुने! जो अपवित�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तार्क्ष्यनु हेळिदनु: “क्षेत्रज्ञभूते! परलोकभावे! कर्मदिंदागुव फलगळन्नु चॆन्नागि तिळिदिरुववळे! प्राज्ञॆ! देवी! सुभगे! चारुरूपे! नीनु यारॆंदु केळुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -757,6 +842,11 @@ _तार्क्ष्यने पूछा—_ सुन्दर रूप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सरस्वतियु हेळिदळु: “विप्रर्षभर संशयवन्नु होगलाडिसलु नानु अग्निहोत्रदिंद ऎद्दु बंदवळागिद्देनॆ. निन्नन्नु भेटियागि संतोषगॊंडु अवुगळ अर्थवन्नु यथावत्तागि निनगॆ हेळिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निहोत्रादहमभ्यागतास्मि  
@@ -790,6 +880,11 @@ _सरस्वती बोली—_ मुने! मैं [विद्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तार्क्ष्यनु हेळिदनु: “श्रीयष्टे विभ्राजिसुव निन्नंथह बेरॆ यारू इल्ल. निन्न रूपवू दिव्यवागिद्दु अत्यंत आकर्षणीयवागिदॆ. सुभगे! देवि! नीनु देवतॆगळ प्रज्ञॆयन्नु प्रदर्शिसुत्तिद्दीयॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -825,6 +920,11 @@ _तार्क्ष्यने पूछा—_ सुभगे! तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सरस्वतियु हेळिदळु: “मनुष्यश्रेष्ठ! विप्र! यज्ञगळल्लि आहुतिगळन्नु हाकुत्तिरुवाग मत्तु अल्लिय दक्षिणॆगळिंद नानु बॆळॆदिद्देनॆ मत्तु आकर्षणीय रूपवतियू आगिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रेष्ठानि यानि द्विपदां वरिष्ठ  
@@ -853,6 +953,11 @@ _सरस्वती बोली—_ नरश्रेष्ठ! विद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदे द्रव्यवन्नु दानद वस्तुवन्नागि कॊडलि – मरदिंद माडिद्दिरबहुदु, कब्बिणवागिरबहुदु अथवा मण्णिनदे आगिरबहुदु - अवनु दिव्यवाद रूप मत्तु प्रज्ञॆयन्नु पडॆयुत्तानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -900,6 +1005,11 @@ _सरस्वती बोली—_ नरश्रेष्ठ! विद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तार्क्ष्यनु हेळिदनु: “इदु परम श्रेयस्करवॆंदु मन्निसि मुनिगळु संप्रतीतरागि इदन्नु अरसुत्तारॆ. नन्ननु केळिदरॆ आ परम विशोकवादद्दु तिळिदवरु पडॆयलु प्रयत्निसुव मरम मोक्षवे सरि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -950,6 +1060,11 @@ _तार्क्ष्यने पूछा—_ देवि! जिसे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सरस्वतियु हेळिदळु: “वेदविदरु अदे परम परनिगॆ प्रथितनिगॆ पुराणनिगॆ मॊरॆहोगुत्तारॆ. स्वध्यायदिंद, दान, व्रत मत्तु पुण्ययोगगळिंद तपोधनरु शोकवन्नु कळॆदुकॊंडु विमुक्तरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं वै परं वेदविदः प्रपन्नाः  
@@ -983,6 +1098,11 @@ _सरस्वती बोली—_ स्वाध्यायरूप य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदर मध्यॆ पुण्यगंधवन्नु नीडुव, सहस्र शाखॆगळ, विमलवागि हॊळॆयुत्तिरुव बिदिरु मॆळॆयु निंतिदॆ. अदर मूलदल्लि सिहि नीरिन रम्य नदिगळु हरियुत्तवॆ. महानदिगळु शाखॆ शाखॆगळ मेलॆ मरळिनंतॆ धान्य, पूप, मांस, तरकारिगळु, पायसगळन्नु सदा सिंपडिसुत्तिरुत्तवॆ. मुने! क्रतुगळ मूलक अग्निमुखदल्लि इंद्र-मरुद्गणगळॊंदिगॆ देवतॆगळिगॆ हविस्सन्नु नीडुवुदे श्रेष्ठवाद परम पद.”””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1058,6 +1178,11 @@ _सरस्वती बोली—_ स्वाध्यायरूप य
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मुने! इन्द्र, अग्नि और पवन आदि मरुद्‌गणोंके साथ देवतालोग जिस ब्रह्मको प्राप्त करनेके लिये श्रेष्ठ यज्ञोंद्वारा उसका पूजन करते हैं, वह मेरा परमपद है॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि मार्कंडेयसमस्यापर्वदल्लि सरस्वतीतार्क्ष्यसंवाददल्लि नूराऎंभत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

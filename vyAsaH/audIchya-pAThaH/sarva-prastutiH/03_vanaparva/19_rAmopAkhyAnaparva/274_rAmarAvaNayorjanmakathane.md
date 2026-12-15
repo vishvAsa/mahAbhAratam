@@ -14,6 +14,11 @@ title_full = "274 श्रीराम आदिका जन्म तथा �
 
 श्रीराम आदिका जन्म तथा कुबेरकी उत्पत्ति और उन्हें ऐश्वर्यकी प्राप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+रामनु पत्नि सीतॆय अपहरणदिंद पट्ट अप्रतिम दुःखद कुरितु मार्कंडेयनु हेळलु युधिष्ठिरनु संपूर्ण रामकथॆयन्नु केळलु बयसुवुदु (1-5). इक्ष्वाकुवंशद दशरथनिगॆ रामादि नाल्वरु मक्कळु - कौसल्यॆयल्लि राम, कैकेयियल्लि भरत मत्तु सुमित्रॆयल्लि लक्ष्मण-शत्रुघ्नर जनन; जनकन मगळु सीतॆयॊंदिगॆ रामन विवाह (6-10). पुलस्त्यन मग वैश्रवणनु पितामह ब्रह्मनॊंदिगे हॆच्चुकाल इरुवुदन्नु कंडु कुपितनागि तन्निंद विश्रव ऎन्नुववन्नु सृष्टिसुवुदु; ब्रह्मनु वैश्रवण (कुबेर)निगॆ अमरत्ववन्नू, लोकपालत्ववन्नू, धनाधिपत्यवन्नू, लंकॆयन्नू नीडिदुदु (11-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "274 श्रीराम आदिका जन्म तथा �
 <details><summary>Ganguli</summary>
 
 "Markandeya said, 'O bull of the Bharata race, even Rama suffered unparalleled misery, for the evil-minded Ravana, king of the Rakshasas, having recourse to deceit and overpowering the vulture Jatayu, forcibly carried away his wife Sita from his asylum in the woods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “भरतर्षभ! तन्न पत्नि जानकियन्नु राक्षसनु बलात्कारवागि अपहरिसिकॊंडु होदाग रामनु अप्रतिम दुःखवन्नु अनुभविसिदनु.
+
+राक्षसेंद्र रावणनु मायॆयिंद अवळन्नु आश्रमदिंद कद्दु, हद्दु जटायुवन्नु संहरिसि क्षणमात्रदल्लि आकाशमार्गदल्लि होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +82,11 @@ _मार्कण्डेयजीने कहा—_ भरतश्रे�
 Indeed, Rama, with the help of Sugriva, brought her back, constructing a bridge across the sea, and consuming Lanka with his keen-edged arrows.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रामनु सुग्रीवन सेनॆय सहायदिंद समुद्रक्कॆ सेतुवॆयन्नु कट्टि तीक्ष्णशरगळिंद लंकॆयन्नु सुट्टु अवळन्नु पुनः पडॆदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्याजहार तां रामः सुग्रीवबलमाश्रितः।  
@@ -100,6 +117,11 @@ Indeed, Rama, with the help of Sugriva, brought her back, constructing a bridge 
 "Yudhishthira said, 'In what race was Rama born and what was the measure of his might and prowess?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “रामनु यावकुलदल्लि जनिसिदनु मत्तु अवनु ऎष्टु वीरनू पराक्रमियू आगिद्दनु? रावणनु यार मग मत्तु रामनॊंदिगॆ अवन द्वेषवादरू एनित्तु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्मिन् रामः कुले जातः किंवीर्यः किम्पराक्रमः।  
@@ -123,6 +145,11 @@ _युधिष्ठिरने पूछा—_ भगवन्! श्र�
 <details><summary>Ganguli</summary>
 
 Whose son also was Ravana and for what was it that he had any misunderstanding with Rama? It behoveth thee, O illustrious one, to tell me all this in detail; for I long to hear the story of Rama of great achievements!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन्! इवॆल्लवन्नू नीनु ननगॆ हेळबेकु. अक्लिष्टकर्मि रामन कथॆयन्नु केळलु बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -155,6 +182,11 @@ Whose son also was Ravana and for what was it that he had any misunderstanding w
 "Markandeya said, 'Listen, O prince of Bharata's race, to this old history exactly as it happened! I will tell thee all about the distress suffered by Rama together with his wife. There was a great king named Aja sprung from me race of Ikshwaku. He had a son named Dasaratha who was devoted to the study of the Vedas and was ever pure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “महान् इक्ष्वाकु वंशदल्लि हुट्टिद अज ऎंब हॆसरिन राजनिद्दनु. अवन पुत्र दशरथनु यावागलू स्वाध्यायदल्लि तॊडगिद्दु शुचियागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजो नामाभवद् राजा महानिक्ष्वाकुवंशजः।  
@@ -178,6 +210,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! इ�
 <details><summary>Ganguli</summary>
 
 And Dasaratha had four sons conversant with morality and profit known by the names, respectively, of Rama, Lakshmana, Satrughna, and the mighty Bharata.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ धर्मार्थकोविदराद महाबलशालिगळाद राम, लक्ष्मण, शत्रुघ्न मत्तु भरतरॆंब नाल्वरु पुत्ररादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -205,6 +242,11 @@ And Dasaratha had four sons conversant with morality and profit known by the nam
 And Rama had for his mother Kausalya, and Bharata had for his mother Kaikeyi, while those scourge of their enemies Lakshmana and Satrughna were the sons of Sumitra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रामन तायि कौसल्यॆ, भरतन तायि कैकेयी मत्तु परंतपराद लक्षण-शत्रुघ्नरु सुमित्रॆय मक्कळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामस्य माता कौसल्या कैकेयी भरतस्य तु।  
@@ -228,6 +270,11 @@ And Rama had for his mother Kausalya, and Bharata had for his mother Kaikeyi, wh
 <details><summary>Ganguli</summary>
 
 And Janaka was the king of Videha, and Sita was his daughter. And Tashtri himself created her, desiring to make her the beloved wife of Rama.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! विदेहराज जनक मत्तु अवन मगळु सीतॆ. स्वयं ब्रह्मने अवळन्नु रामन प्रिय महिषियन्नागि माडिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -260,6 +307,11 @@ And Janaka was the king of Videha, and Sita was his daughter. And Tashtri himsel
 I have now told thee the history of both Rama's and Sita's birth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदु राम मत्तु सीतॆयर जन्मकथॆ. जनेश्वर! ईग रावणन जन्मद कुरितू हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् रामस्य ते जन्म सीतायाश्च प्रकीर्तितम्।  
@@ -279,6 +331,11 @@ I have now told thee the history of both Rama's and Sita's birth.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+साक्षात् देव प्रजापति, स्वयंभू, सर्वलोकगळ प्रभु, सृष्टिकर्त, महातपने रावणन पितामह.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -304,6 +361,11 @@ I have now told thee the history of both Rama's and Sita's birth.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ पुलस्त्य ऎंब हॆसरिन मनस्सिनिंद हुट्टिद मगनिद्दनु. आ प्रभुविगॆ गोविनल्लि वैश्रवण ऎंब हॆसरिन पुत्रनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +399,13 @@ I have now told thee the history of both Rama's and Sita's birth.
 And now, O king, I will relate unto thee birth of Ravana. That Lord of all creatures and the Creator of the Universe viz., the Self-create Prajapati himself--that god possessed of great ascetic merit--is the grandfather of Ravana. And Pulastya hath a mighty son called Vaisravana begotten of a cow. But his son, leaving his father, went to his grandfather. And, O king, angered at this, his father then created a second self of himself. And with half of his own self that regenerate one became born of Visrava for wrecking a vengeance on Vaisravana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु तंदॆयन्नु तॊरॆदु पितामहनल्लि वासिसिदनु. राजन्! इदरिंद कोपगॊंड तंदॆयु तन्निंदले तन्नन्नु सृष्टिसिकॊंडनु.
+
+हीगॆ ऎरडुबारि जनिसिद अवनु वैश्रवणन मेलिन क्रोधदिंद प्रतीकारवन्नु माडलु, तन्न अर्धदिंद विश्रवा ऎंब हॆसरिनवनन्नु हुट्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितरं स समुत्सृज्य पितामहमुपस्थितः।  
@@ -363,6 +432,11 @@ And now, O king, I will relate unto thee birth of Ravana. That Lord of all creat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पितामहनादरो वैश्रवणन मेलॆ संतोषगॊंडु अवनिगॆ अमरत्ववन्नू धनेशत्ववन्नू लोकपालत्ववन्नू, ईशानन सख्यवन्नू, नलकूबरनॆन्नुव पुत्रनन्नू, राक्षसगणगळिंदॊडगूडिद लंकॆयन्नु राजधानियागियू निवासस्थानवागियू नीडिदनु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -423,6 +497,11 @@ And he also gave him for his capital Lanka, which was guarded by hosts of Raksha
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 साथ ही उन्हें इच्छानुसार विचरनेवाला पुष्पक नामका एक विमान दिया। इसके सिवा ब्रह्माजीने कुबेरको यक्षोंका स्वामी बना दिया और उन्हें ‘राजराज’की पदवी प्रदान की॥१७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि द्रौपदीहरण पर्वदल्लि रामोपाख्यानदल्लि रामरावणर जन्मकथनदल्लि इन्नूराऐवत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

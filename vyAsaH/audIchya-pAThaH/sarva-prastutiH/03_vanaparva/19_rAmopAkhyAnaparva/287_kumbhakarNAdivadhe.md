@@ -14,6 +14,11 @@ title_full = "287 कुम्भकर्ण, वज्रवेग और प�
 
 कुम्भकर्ण, वज्रवेग और प्रमाथीका वध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+लक्ष्मणनु ब्रह्मास्त्रदिंद कुंभकर्णनन्नु वधिसिदुदु (1-18). दूषणन तम्मंदिराद वज्रवेग-पमथियरन्नु हनुमंत-नळरु वधिसिदुदु (19-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "287 कुम्भकर्ण, वज्रवेग और प�
 <details><summary>Ganguli</summary>
 
 "Markandeya said, "Then Kumbhakarna set out from the city, accompanied by his followers. And soon he beheld the victorious monkey troops encamped before him. And passing them by with the object of seeking out Rama, he beheld the son of Sumitra standing at his post, bow in hand.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “आग अनुयायिगळॊंदिगॆ पुरदिंद हॊरट कुंभकर्णनु विजयदिंद सॊक्कु निंतिद्द कपिसेनॆयन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -84,6 +94,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 Then the monkey warriors, speedily advancing towards him, surrounded him on all sides.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कपिगळु अवनॆडॆगॆ ओडि बंदु, ऎल्लकडॆयिंदलू सुत्तुवरॆदु, आ महाकायनन्नु हलवारु दॊड्ड मरगळिंद हॊडॆदरु मत्तु उत्तम भयवन्नु तॊरॆदु  कैबॆरळिन उगुरुगळिंद कॆरॆदु गायगॊळिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमभ्येत्याशु हरयः परिवव्रुः समन्ततः।  
@@ -108,6 +123,11 @@ Then the monkey warriors, speedily advancing towards him, surrounded him on all 
 <details><summary>Ganguli</summary>
 
 And then they commenced to strike him with numberless large trees. And many amongst them fearlessly began to tear his body with their nails.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धमार्गदल्लि बहुरीतियल्लि युद्धमाडुत्तिद्द वानररु आ भयंकर राक्षसनन्नु नाना आयुधगळिंद हॊडॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -142,6 +162,11 @@ And then they commenced to strike him with numberless large trees. And many amon
 And those monkeys began to fight with him in various ways approved by the laws of warfare.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हॊडॆयुत्तिरलु अवनु जोरागि नगुत्ता पनस, गवाक्ष, वज्रबाहुवे मॊदलाद वानररन्नु भक्षिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ताड्यमानः प्रहसन् भक्षयामास वानरान् ॥ ५ ॥  
@@ -173,6 +198,11 @@ And those monkeys began to fight with him in various ways approved by the laws o
 And they soon overwhelmed that chief of the Rakshasas with a shower of terrible weapons of various kinds. And attacked by them thus, Kumbhakarna only laughed at them and began to eat them up. And he devoured those foremost of monkeys known by the name of Chala, and Chandachala, and Vajravahu. And beholding that fearful act of the Rakshasa, other monkeys were frightened and set forth a loud wail of fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राक्षस कुंभकर्णन आ दुःखकर कृत्यवन्नु नोडि तारने मॊदलादवरु कष्टदल्लि किरुचिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् दृष्ट्‌वा व्यथनं कर्म कुम्भकर्णस्य रक्षसः ॥ ६ ॥  
@@ -198,6 +228,11 @@ And they soon overwhelmed that chief of the Rakshasas with a shower of terrible 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जोरागि किरुचिकॊळ्ळुत्तिरुव तार मत्तु इतर कपिगुंपुगळ बळि कुंभकर्णन ऎदुरिगॆ सुग्रीवनु भयविल्लदे ओडि बंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +260,11 @@ And they soon overwhelmed that chief of the Rakshasas with a shower of terrible 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ महामनस्वि कपिकुंजरनु वेगदिंद शालवृक्षवन्नु कुंभकर्णन तलॆगॆ बलवत्तागि बडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निपत्य वेगेन कुम्भकर्णं महामनाः ॥ ८ ॥  
@@ -250,6 +290,11 @@ And they soon overwhelmed that chief of the Rakshasas with a shower of terrible 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महात्म महावेग सुग्रीवनु कुंभकर्णन नॆत्तियमेलॆ हॊडॆद शालवृक्षवु पुडिपुडियायिते विनः अवनन्नु हंदाडिसलू आगलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +325,11 @@ And they soon overwhelmed that chief of the Rakshasas with a shower of terrible 
 <details><summary>Ganguli</summary>
 
 And hearing the screams of those monkey-leaders, Sugriva boldly advanced towards Kumbhakarna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शालवु तागिदुदरिंद संपूर्णवागि ऎच्चॆत्त कुंभकर्णनु सुग्रीवन तोळुगळन्नु बिडिदु बलवागि ऎळॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -315,6 +365,11 @@ And that high-souled king of the monkeys swiftly approaching the Rakshasa, viole
 And then, as if roused from his torpor by that blow, Kumbhakarna stretching forth his arms seized Sugriva by main force. And beholding Sugriva dragged away by the Rakshasa, the heroic son of Sumitra, that delighter of his friends, rushed towards Kumbhakarna. And that slayer of hostile heroes, Lakshmana, advancing towards Kumbhakarna, discharged at him an impetuous and mighty arrow furnished with golden wings. And that arrow, cutting through his coat of mail and penetrating into his body, passed through it outright and struck into the earth, stained with the Rakshasa's blood. Kumbhakarna then, having his breast thus bored through, released the king of monkeys. And taking up a huge mass of stone as his weapon, the mighty warrior Kumbhakarna then rushed towards the son of Sumitra, aiming it at him. And as the Rakshasa rushed towards him, Lakshmana cut off his upraised arms by means of a couple of keen-edged shafts furnished with heads resembling razors. But as soon as the two arms of the Rakshasa were thus cut off, double that number of arms soon appeared on his person. Sumitra's son, however, displaying his skill in weapon, soon by means of similar arrows cut off those arms also, each of which had seized a mass of stone. At this, that Rakshasa assumed a form enormously huge and furnished with numerous heads and legs and arms. Then the son of Sumitra rived, with a Brahma weapon, that warrior looking like an assemblage of hill.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राक्षस कुंभकर्णनिंद ऎत्तिकॊंडु होगल्पट्ट सुग्रीवनन्नु नोडि मित्रनंदन, वीर सौमित्रियु अवनल्लिगॆ धाविसि बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ह्रियमाणं तु सुग्रीवं कुम्भकर्णेन रक्षसा ॥ ११ ॥  
@@ -340,6 +395,11 @@ And then, as if roused from his torpor by that blow, Kumbhakarna stretching fort
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परवीरह लक्ष्मणनु उद्दवाद महावेगद बंगारद रॆक्कॆगळन्नुळ्ळ महाशरवन्नु कुंभकर्णन मेलॆ प्रयोगिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -372,6 +432,11 @@ And then, as if roused from his torpor by that blow, Kumbhakarna stretching fort
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदु अवन देहावरणवन्नु बिरिदु, देहवन्नु हॊक्कु, रक्तदिंद तोय्दु हिंदिनिंद बंदु नॆलवन्नु हॊक्कितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तस्य देहावरणं भित्त्वा देहं च सायकः ॥ १३ ॥  
@@ -399,6 +464,11 @@ And then, as if roused from his torpor by that blow, Kumbhakarna stretching fort
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन हृदयवु सीळिहोगलु महेष्वास कुंभकर्णनु कपीश्वरनन्नु बिसुटु, शिलायुधवन्नु हिडिदु आ महाशिलवन्नु ऎत्ति सौमित्रिय मेलॆ ऎरगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -430,6 +500,11 @@ And then, as if roused from his torpor by that blow, Kumbhakarna stretching fort
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न कडॆ धाविसि बरुत्तिद्द अवन ऎत्तिद तोळुगळन्नु ऎरडु कोडुगळिरुव हरित बाणगळिंद कत्तरिसिदनु. आग अवनु चतुर्भुजनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याभिपततस्तूर्णं क्षुराभ्यामुच्छ्रितौ करौ ।  
@@ -449,6 +524,11 @@ And then, as if roused from his torpor by that blow, Kumbhakarna stretching fort
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग शिलायुधगळन्नु हिडिदिरुव ऎल्ल भुजगळन्नू हरित बाणगळिंद कत्तरिसि सौमित्रियु तन्न अस्त्र लघुत्ववन्नु प्रदर्शिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -476,6 +556,11 @@ And then, as if roused from his torpor by that blow, Kumbhakarna stretching fort
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवनु बहुपादशिरोभुजगळ अतिकायनागि बॆळॆयलु, पर्वतगळ राशियंतिद्द अवनन्नु सौमित्रियु ब्रह्मास्त्रदिंद सुट्टुहाकिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स बभूवातिकायश्च बहुपादशिरोभुजः ।  
@@ -495,6 +580,11 @@ And then, as if roused from his torpor by that blow, Kumbhakarna stretching fort
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दिव्यास्त्रदिंद हॊडॆयल्पट्ट आ महावीरनु रणदल्लि चिगुरिद मरवु महामिंचिन हॊडॆतक्कॆ सिक्कि सुट्टु बीळुवंतॆ बिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -526,6 +616,11 @@ And then, as if roused from his torpor by that blow, Kumbhakarna stretching fort
 And rent by means of that celestial weapon, that Rakshasa fell on the field of battle like a huge tree with spreading branches suddenly consumed by heaven's thunderbolt. And beholding Kumbhakarna endued with great activity and resembling the Asura Vritra himself, deprived of life and prostrated on the field of battle, the Rakshasa warriors fled in fear. And beholding the Rakshasa warriors running away from the field of battle, the younger brother of Dushana, rallying them, rushed in great wrath upon the son of Sumitra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वृत्रसंकाश तरस्वि कुंभकर्णनु नॆलद मेलॆ बिद्दु असुनीगिदुदन्नु कंडु राक्षसरु हॆदरि ओडि होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्‌वा वृत्रसंकाशं कुम्भकर्णं तरस्विनम्।  
@@ -545,6 +640,11 @@ And rent by means of that celestial weapon, that Rakshasa fell on the field of b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆ ओडि होगुत्तिरुव योधरन्नु नोडि दूषणन तम्मंदिरीर्वरु संकृद्धरागि ओडिबंदु सौमित्रियन्नु ऎदुरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -569,6 +669,11 @@ And rent by means of that celestial weapon, that Rakshasa fell on the field of b
 <details><summary>Ganguli</summary>
 
 Sumitra's son, however, with a loud roar, received with his winged shafts both those wrathful warriors, Vajravega and Promathin, rushing towards him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सौमित्रियु संकृद्धरागिद्द वज्रवेग मत्तु प्रमथियरीर्वरन्नू रॆक्कॆगळुळ्ळ बाणगळिंद बरमाडिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -602,6 +707,11 @@ Sumitra's son, however, with a loud roar, received with his winged shafts both t
 The battle then, O son of Pritha, that took place between those two younger brothers of Dushana on the one hand and the intelligent Lakshmana on the other, was exceedingly furious and made the bristles of the spectators stand on end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! आग दूषणन तम्मंदिर मत्तु दीमत लक्ष्मणन नडुवॆ लोमहर्षण तुमुल युद्धवु नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुतुमुलं युद्धमभवल्लोमहर्षणम् ।  
@@ -621,6 +731,11 @@ The battle then, O son of Pritha, that took place between those two younger brot
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु राक्षसर मेलॆ महाशरगळ मळॆयन्नु सुरिसिदनु. संकृद्दराद आ वीररिब्बरू कूड अवन मेलॆ शरगळ मळॆयन्नु सुरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -647,6 +762,11 @@ The battle then, O son of Pritha, that took place between those two younger brot
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वज्रवेग-प्रमथियर मत्तु संप्रहार महाबाहु सौमित्रिय नडुविन ई दारुण युद्धवु स्वल्प काल नडॆयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -675,6 +795,11 @@ And Lakshmana overwhelmed the two Rakshasas with a perfect shower of arrows. And
 And that mighty monkey, Nala, also, with a large mass of rock, crushed Promathin, that other younger brother of Dushana. The deadly struggle, however, between the soldiers of Rama and Ravana, rushing against one another, instead of coming to an end even after this, raged on as before. And hundreds of Rakshasas were slain by the denizens of the forest, while many of the latter were slain by the former. The loss, however, in killed, of the Rakshasas was far greater than that of the monkeys.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग मारुतात्मज हनूमंतनु गिरिय शिखरवन्नु हिडिदु, अक्रमण माडि राक्षस वज्रवेगन प्राणवन्नु तॆगॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाद्रिशृङ्गमादाय हनुमान् मारुतात्मजः ।  
@@ -694,6 +819,11 @@ And that mighty monkey, Nala, also, with a large mass of rock, crushed Promathin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाबलि कपि नीलनु दॊड्ड बंडॆयॊंदिगॆ दूषणन तम्म प्रमाथियन्नु आक्रमण माडि जज्जिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -715,6 +845,11 @@ And that mighty monkey, Nala, also, with a large mass of rock, crushed Promathin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग राम-रावणर सेनॆगळ नडुवॆ अन्योन्यरन्नु कॊल्लुव कटुक संग्रामवु पुनः प्रारंभवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रावर्तत पुनः संग्रामः कटुकोदयः।  
@@ -735,6 +870,11 @@ And that mighty monkey, Nala, also, with a large mass of rock, crushed Promathin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ वनवासिगळु नूरारु संख्यॆगळल्लि राक्षसरन्नु कॊंदरु, राक्षसरू वनवासिगळन्नु कॊंदरु. आदरॆ अल्लि सत्त राक्षसर संख्यॆ वानररक्किंतलू प्रायशः अधिकवागित्तु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतशो नैर्ऋतान् वन्या जघ्नुर्वन्यांश्च नैर्ऋताः।  
@@ -744,6 +884,11 @@ And that mighty monkey, Nala, also, with a large mass of rock, crushed Promathin
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वनवासी वानरोंने सैकड़ों राक्षसोंको तथा राक्षसोंने वानरोंको घायल किया। उस युद्धमें अधिकांश राक्षस ही मारे जा रहे थे, वानर नहीं॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि द्रौपदीहरण पर्वदल्लि रामोपाख्यानदल्लि कुंभकर्णादिवधॆयल्लि इन्नूराऎप्पत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "067 विजयी अर्जुन और उत्तरक�
 
 विजयी अर्जुन और उत्तरका राजधानीकी ओर प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अळिदुळिद कुरुयोधरिगॆ अर्जुननु अभयवन्नु नीडि (1-5), नगरक्कॆ विजयद विषयवन्नु तिळिसुवंतॆ गोपालकरन्नु कळिसॆंदु उत्तरनिगॆ हेळुवुदु (6-11).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "067 विजयी अर्जुन और उत्तरक�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Having speedily recovered his wealth Virata owning a large army entered his city with a cheerful heart, accompanied by the four Pandavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर युद्धदल्लि कौरवरन्नु गॆद्दु गूळिगण्णिन अर्जुननु विराटन दॊड्ड गोधनवन्नु मरळि तंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +84,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And having vanquished the Trigartas in battle and recovered all the kine, that mighty monarch, along with the sons of Pritha, looked resplendent and blazed forth in beauty. And as the brave king, that enhancer of the joys of friends, was seated on his throne, all his subjects headed by the Brahmanas stood before him. And worshipped by them, the king of the Matsyas, at the head of his army, saluted the Brahmanas and his subjects in return and dismissed them cheerfully. And Virata, the king of the Matsyas owning a large army, enquired after Uttara, saying, 'Where hath Uttara gone?' And the women and the maidens of the palace and the other females living in the inner apartments joyfully said unto him, 'Our kine having been seized by the Kurus, Bhuminjaya incensed at this and from excess of bravery hath issued forth alone with only Vrihannala as his second, for vanquishing the six mighty car-warriors, Bhishma the son of Santanu, and Kripa, and Karna, and Duryodhana, and Drona, and Drona's son who have all come with the Kuru army.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरवरु ऎल्लरीतियिंद भग्नरागि होगलु बहुमंदि कुरुसैनिनिकरु अडगिद्द काडिनिंद हॊरबिद्दु भयगॊंड मनस्सुळ्ळवरागि बेरॆबेरॆ कडॆयिंद पार्थन बळि बंदरु. कॆरळिद तलॆयवरागि कंडुबंद अवरु आग कैजोडिसि निंतरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गतेषु च प्रभग्नेषु धार्तराष्ट्रेषु सर्वतः।  
@@ -109,6 +124,11 @@ And having vanquished the Trigartas in battle and recovered all the kine, that m
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Then king Virata, hearing that his brave son had gone forth with only one car and with Vrihannala as his car-driver, became filled with grief, and addressing his chief counsellors, said, 'Without doubt, the Kauravas and other lords of earth, learning the defeat of the Trigartas, will never keep their ground.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हसिवु बायारिकॆगळिंद बळलिद्दवरू विदेशदल्लिद्दवरू चैतन्यहीनरू आगिद्द अवरु नमस्करिसि “पार्थ! नावु निनगॆ एनु माडबेकु?” ऎंदु दिग्भ्रांतरागि केळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -152,6 +172,11 @@ And having vanquished the Trigartas in battle and recovered all the kine, that m
 Therefore, let those of my warriors that have not been wounded by the Trigartas go out, accompanied by a mighty force, for the protection of Uttara.' And saying this, the king speedily despatched, for the sake of his son, horses and elephants and cars and a large number of foot-soldiers, equipped and decked with various kinds of weapons and ornaments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “ऒळ्ळॆयदु! होगि! निमगॆ मंगळवागलि! यावकारणदिंदलू हॆदरबेकागिल्ल. आर्तरन्नु नानु कॊल्लबयसुवुदिल्ल. निमगॆ बहळवागि भरवसॆयन्नु कॊडुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनाथान् दुःखितान् दीनान्  
@@ -193,6 +218,11 @@ _अर्जुनने कहा—_ सैनिको! जो लोग अ
 And it was thus that Virata, the king of the Matsyas, owning a large army, quickly ordered out a large division consisting of four kinds of troops. And having done this, he said, 'Learn ye, without loss of time whether the prince liveth still or not! I myself think that he who hath got a person of the neuter sex for his car-driver is not alive.'
 
 "Vaisampayana continued, 'Then king Yudhishthira the just, smilingly said unto the afflicted king Virata, 'If, O monarch, Vrihannala hath been his charioteer, the foe will never be able to take away thy kine today. Protected by that charioteer, thy son will be able to vanquish in battle all the lords of earth allied with the Kurus, indeed, even the gods and the Asuras and the Siddhas and the Yakshas together.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “बंदिद्द योधरु अवन आ अभयवाक्यवन्नु केळि अवनिगॆ आयुष्य, कीर्ति, यशस्सुगळन्नु हारैसि अवनन्नु अभिनंदिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -543,6 +573,11 @@ For this, I am averse to gambling. But if thou likest, O king, I will play.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ भग्न कुरुयोधरु हिंदिरुगिदरु. तन्न दारिहिडिद अर्जुनननु उत्तरनिगॆ ई मातन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निवृत्ताः कुरवः प्रभग्ना वशमास्थिताः।  
@@ -574,6 +609,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 It is he who had vanquished the celestials and the Asuras and human beings fighting together. With such a one for his ally, why should not thy son conquer the foe? Virata said, 'Repeatedly forbidden by me, thou dost not yet restrain thy tongue. If there is none to punish, no one would practise virtue.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“राजपुत्र! महाबाहो! वीर! गोपालकरॊडनॆ गोसमूहवन्नॆल्ल हिंदक्कॆ तंदिद्दीवॆयो नोडु. कुदुरॆगळन्नु सांत्वनगॊळिसि, नीरु कुडियिसि, मीयिसि, अनंतर सायंकाल विराटनगरक्कॆ होगोण.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -611,6 +651,11 @@ It is he who had vanquished the celestials and the Asuras and human beings fight
 "Vaisampayana continued, 'Saying this, the king inflamed with anger forcibly struck Yudhishthira in the face with a dice, and reproached him angrily, saying, 'Let it not occur again! And having been violently struck, blood began to flow from his nose. But the son of Pritha held it in his hands before it fell on the ground. And the virtuous Yudhishthira then glanced at Draupadi who was standing by his side. Ever obedient to the wishes of her lord, the faultless Draupadi, understanding his meaning, and bringing a golden vessel filled with water, received the blood that flowed from his nose. Meanwhile; Uttara, entertained with sweet perfumes of diverse kinds and decked with floral chaplets, slowly entered the city, received with respect by the citizens, the women, and the people of the provinces. And approaching the gate of the palace he sent the news of his arrival to his father.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु कळुहिसुव ई गोपालकरु बेग नगरक्कॆ होगलि. प्रियवन्नु हेळुवुदक्कागि निन्न जयघोष माडलि.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छन्तु त्वरिताश्चेमे गोपालाः प्रेषितास्त्वया।  
@@ -641,6 +686,11 @@ It is he who had vanquished the celestials and the Asuras and human beings fight
 <details><summary>Ganguli</summary>
 
 And the porter then, approaching the king, said, 'Thy son Uttara, waiteth at the gate with Vrihannala as his companion.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “बळिक उत्तरनु अर्जुनन मातिनंतॆ “नन्न विजयवन्नु सारि!” ऎंदु शीघ्रवागि दूतरिगॆ अप्पणॆ माडिदनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -717,6 +767,13 @@ Then Yudhishthira, the king of t e Kurus, gently whispered unto the ears of the 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस तरह शत्रुओंकी सम्पूर्ण सेनाको पराजित करके कौरवोंसे सारा गोधन छीनकर विराटकुमार वीर उत्तर बृहन्नला सारथिके साथ प्रसन्नतापूर्वक नगरकी ओर प्रस्थित हुआ॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि उत्तरागमनदल्लि अरवत्तॆरडनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-3/18, उपपर्वगळु-47/100, अध्यायगळु-658/1995, श्लोकगळु-21539/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

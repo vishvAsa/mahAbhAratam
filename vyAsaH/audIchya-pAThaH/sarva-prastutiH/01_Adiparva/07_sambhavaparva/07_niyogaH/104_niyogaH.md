@@ -18,6 +18,11 @@ title_full = "104 भीष्मकी सम्मतिसे सत्यव
 
 भीष्मकी सम्मतिसे सत्यवतीद्वारा व्यासका आवाहन और व्यासजीका माताकी आज्ञासे कुरुवंश-की वृद्धिके लिये विचित्रवीर्यकी पत्नियोंके गर्भसे संतानोत्पादन करनेकी स्वीकृति देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सत्यवतियु भीष्मनिगॆ मदुवॆगॆ मॊदलु तनगॆ पराशर मुनियिंद हुट्टिद मगनॊब्बनिद्दानॆ ऎंदु विवरिसुत्ताळॆ (1-16). भीष्मन ऒप्पिगॆयन्नु पडॆदु सत्यवतियु मग व्यासनन्नु करॆयिसिकॊळ्ळुवुदु (17-22). तम्मन विधवॆयरल्लि कुलसंतानवन्नु पडॆयुवंतॆ व्यासनल्लि केळिकॊळ्ळुवुदु (23-35). ऒंदुवर्ष तडॆयलु हेळिदरू सत्यवतियु व्यासनन्नु ऒत्तायिसि नियोगक्कॆ ऒप्पिसुवुदु (36-49).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,13 @@ title_full = "104 भीष्मकी सम्मतिसे सत्यव
 (Sambhava Parva continued)
 
 "Bhishma, continued, 'Listen, O mother, to me as I indicate the means by which the Bharata line may be perpetuated. Let an accomplished Brahmana be invited by an offer of wealth, and let him raise offspring upon the wives of Vichitravirya.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “माता! भरतवंशद पुनः संतान वृद्धियन्नु हेगॆ मुंदुवरिसिकॊंडु होगबहुदॆंदु हेळुत्तेनॆ. केळु.
+
+यारादरू गुणवंत ब्राह्मणनिगॆ धनवन्नित्तु, विचित्रवीर्यन पत्नियरल्लि मक्कळन्नु पडॆयलु करॆयिसु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -81,6 +93,11 @@ _भीष्मजी कहते हैं—_ मातः! भरतवं�
 "Vaisampayana continued, 'Satyavati, then, smiling softly and in voice broken in bashfulness, addressed Bhishma saying, 'O Bharata of mighty arms, what thou sayest is true. From my confidence in thee I shall now indicate the means of perpetuating our line.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग सत्यवतियु नाचिकॊंडु मुगुळ्नगुत्ता नडुगुत्तिरुव दनियल्लि भीष्मनिगॆ हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सत्यवती भीष्मं वाचा संसज्जमानया।  
@@ -113,6 +130,11 @@ Thou shall not be able to reject it, being conversant, as thou art, with the pra
 "My father was a virtuous man. For virtue's sake he had kept a (ferry) boat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“महाबाहु भारत! नीनु सत्यवन्ने हेळिद्दीयॆ. निन्न मेलॆ ननगॆ विश्वासविदॆ. कुलद संतानक्कागि नानु हेळुत्तेनॆ. ई आपत्तिन समयदल्लि ई विधियन्नु निनगॆ हेळलु ननगॆ यावुदे रीतिय शंकॆयू आगुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यमेतन्महाबाहो यथा वदसि भारत।  
@@ -137,6 +159,11 @@ Thou shall not be able to reject it, being conversant, as thou art, with the pra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीने ई कुलद धर्म, सत्य मत्तु परम गति. आदुदरिंद नन्न ई मातुगळन्नु केळिद नंतर निनगॆ सरियॆनिसिदुदन्नु माडु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -170,6 +197,11 @@ Thou shall not be able to reject it, being conversant, as thou art, with the pra
 <details><summary>Ganguli</summary>
 
 One day, in the prime of my youth, I went to ply that boat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मयुक्त धर्मात्म नन्न तंदॆयु ऒंदु दोणियन्नु हॊंदिद्दनु. नानु यौवनवन्नु पडॆद मॊदल दिनगळल्लि ऒम्मॆ अदन्नु नडॆसलु होगिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -217,6 +249,13 @@ One day, in the prime of my youth, I went to ply that boat.
 It so happened that the great and wise Rishi Parasara, that foremost of all virtuous men, came, and betook himself to my boat for crossing the Yamuna. As I was rowing him across the river, the Rishi became excited with desire and began to address me in soft words. The fear of my father was uppermost in my mind. But the terror of the Rishi's curse at last prevailed. And having obtained from him a precious boon, I could not refuse his solicitations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग धर्मभृतरल्लि श्रेष्ठ परमर्षि धीमान् पराशरनु यमुना नदियन्नु दाटलु बयसि नन्न दोणिय बळि बंदनु.
+
+यमुना नदियन्नु दाटिसुत्तिरुवाग आ कामार्त मुनिश्रेष्ठनु नन्नल्लि बंदु सांत्वनद मधुर मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा कदाचिदहं तत्र गता प्रथमयौवनम्।  
@@ -246,6 +285,11 @@ It so happened that the great and wise Rishi Parasara, that foremost of all virt
 The Rishi by his energy brought me under his complete control, and gratified his desire then and there, having first enveloped the region in a thick fog. Before this there was a revolting fishy odour in my body; but the Rishi dispelled it and gave me my present fragrance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अवन शापद भीतियिंद, नन्न तंदॆय भीतियिंद मत्तु सुलभवागि दॊरॆयदिरुव वरगळिगोस्कर नानु अवनन्नु तिरस्करिसलारदे होदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमहं शापभीता च पितुर्भीता च भारत।  
@@ -272,6 +316,13 @@ The Rishi by his energy brought me under his complete control, and gratified his
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! तन्न तेजस्सिनिंद सुत्तलू कत्तलॆयु आवरिसुवंतॆ माडि बालकि नन्नन्नु आ नौकॆयल्लिये वशीकरिसि तन्नवळन्नागि माडिकॊंडनु.
+
+अदर हिंदॆ ननगॆ जिगुप्सॆयन्नु तरुत्तिद्द अति तीक्ष्ण मीनिन वासनॆयित्तु. अदन्नु हिंतॆगॆदुकॊंडु आ मुनियु ननगॆ ई शुभ सुगंधवन्नित्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -305,6 +356,11 @@ The Rishi by his energy brought me under his complete control, and gratified his
 The Rishi also told me that by bringing forth his child in an island of the river, I would still continue (to be) a virgin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन मगुवन्नु नानु नदिय मद्यद ऒंदु द्वीपदल्लि हॆत्त नंतरवू नानु कन्यॆयागिये उळियुत्तेनॆ ऎंदू आ मुनियु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मामाह स मुनिर्गर्भमुत्सृज्य मामकम्।  
@@ -333,6 +389,11 @@ The Rishi also told me that by bringing forth his child in an island of the rive
 <details><summary>Ganguli</summary>
 
 And the child of Parasara so born of me in my maidenhood hath become a great Rishi endued with large ascetic powers and known by the name of Dwaipayana (the island-born).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति महायोगि महान् ऋषि पारशर्यनु नन्न कन्यापुत्रनागि हुट्टिदनु मत्तु द्वैपायननॆंदु ख्यातनादनु. तन्न तपस्सिनिंद आ भगवान् ऋषियु नाल्कू वेदगळन्नु विंगडिसिदनु. इदरिंद अवनिगॆ व्यासनॆंब हॆसरु बंदितु. कप्पाद अवनन्नु कृष्ण ऎंदू करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -390,6 +451,11 @@ That illustrious Rishi having by his ascetic power divided the Vedas into four p
 Appointed by me and thee also, that Rishi of incomparable splendour will certainly beget good children upon the wives of thy brother. He told me when he went away, 'Mother, think of me when thou art in difficulty.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यवादियू, शमपर तपस्वियू, दग्धकिल्बिषनू अमितद्युतियू आद अवनु, नानु मत्तु नीनु केळिकॊंडरॆ, निन्न तम्मन पत्नियरल्लि कल्याणवन्नु तरुव मक्कळन्नु पडॆयबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यवादी शमपरस्तपस्वी दग्धकिल्बिषः ।  
@@ -440,6 +506,11 @@ Appointed by me and thee also, that Rishi of incomparable splendour will certain
 I will now call him up, if thou, O Bhishma of mighty arms so desirest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“एनादरू आगबेकॆंदिद्दाग नन्नन्नु नॆनपिसिको. बरुत्तेनॆ!” ऎंदु अवनु मातुकॊट्टिद्दानॆ. महाबाहु भीष्म! नीनु बेकॆंदरॆ ईगले नानु अवनन्नु स्मरिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि मामुक्तवांस्तत्र स्मरेः कृच्छ्रेषु मामिति।  
@@ -463,6 +534,11 @@ I will now call him up, if thou, O Bhishma of mighty arms so desirest.
 <details><summary>Ganguli</summary>
 
 If thou art willing, O Bhishma, I am sure that great ascetic will beget children upon Vichitravirya's field.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्म! निन्न अनुमतिय नंतरवे आ महातपस्वियु विचित्रवीर्यन पत्नियरल्लि पुत्ररन्नु पडॆयबहुदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -494,6 +570,13 @@ If thou art willing, O Bhishma, I am sure that great ascetic will beget children
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महर्षिय कुरितु हेळिद्दुदन्नु केळिद भीष्मनु कैमुगिदु हेळिदनु: “धर्म, अर्थ, काम ई मूरन्नू यारु नोडिकॊळ्ळुत्तानो, अर्थ-अर्थानुबंधगळन्नू, धर्म-धर्मानुबंधगळन्नू, काम-कामानुबंधगळन्नू मत्तु इवुगळ विपरीतगळ कुरितु पुनः पुनः बुद्धिपूर्वकवागि चिंतिसि ऒळ्ळॆय निर्धारगळन्नु यारु तॆगॆदुकॊळ्ळुत्तानो अवनु बुद्धिवंतने सरि.
+
+नीनु हेळिद्दुदु धर्मयुक्तवू हौदु मत्तु नम्म कुलक्कॆ हितकारियू हौदु. इदु श्रेयकारकवादुदु. ननगॆ इदु तुंबा इष्टवायितु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -551,6 +634,15 @@ _वैशम्पायनजी कहते हैं—_ महर्षि
 "Vaisampayana continued, 'Mention being made of the great Rishi, Bhishma with joined palms said, 'That man is truly intelligent who fixes his eyes judiciously on virtue, profit, and pleasure, and who after reflecting with patience, acteth in such a way that virtue may lead to future virtue, profit to future profit and pleasure to future pleasure. Therefore, that which hath been said by thee and which, besides being beneficial to us, is consistent with virtue, is certainly the best advice and hath my full approval.' And when Bhishma had said this, O thou of Kuru's race, Kali (Satyavati) thought of the Muni Dwaipayana and Dwaipayana who was then engaged in interpreting the Vedas, learning that he was being called up by his mother, came instantly unto her without anybody's knowing it. Satayavati then duly greeted her son and embraced him with arms, bathing him in her tears, for the daughter of the fisherman wept bitterly at the sight of her son after so long a time. And her first son, the great Vyasa, beholding her weeping, washed her with cool water, and bowing unto her, said, 'I have come, O mother, to fulfil thy wishes. Therefore, O virtuous one, command me without delay.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन भीष्मन ऒप्पिगॆयन्नु पडॆद आ कप्पुवर्णदवळु मुनि कृष्णद्वैपायननन्नु स्मरिसिदळु.
+
+कुरुनंदन! वेदाध्ययनमाडुत्तिद्द आ धीमंतनु तायियु स्मरिसुत्तिरुवुदन्नु तिळिदु अदे क्षणदल्लि यारिगू तिळियद रीतियल्लि अवळ ऎदिरु काणिसिकॊंडनु.
+
+सुतनिगॆ विधिपूर्वक पूजॆयन्नित्तु, बाहुगळिंद बिगिदप्पि, कण्णीरिनिंद तोयिसिदळु. बहळ कालद नंतर पुत्रनन्नु कंड आ दाशेयियु कण्णीरु सुरिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्मिन् प्रतिज्ञाते भीष्मेण कुरुनन्दन ॥ २३ ॥  
@@ -589,6 +681,11 @@ _वैशम्पायनजी कहते हैं—_ कुरुनन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिरिय पुत्र महर्षि व्यासनु तन्न आर्त तायियन्नु नीरिनिंद परिशिंचिसि नमस्करिसि, ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामद्भिः परिषिच्यार्तां महर्षिरभिवाद्य च।  
@@ -614,6 +711,11 @@ _वैशम्पायनजी कहते हैं—_ कुरुनन
 I shall accomplish thy desire.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“निन्न मनस्सिनल्लिरुवुदन्नु नडॆसिकॊडलु इल्लिगॆ बंदिद्देनॆ. धर्मतत्वज्ञळागिद्दीयॆ. निनगॆ प्रियवाद एनन्नु माडबेकु. अप्पणॆ कॊडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवत्या यदभिप्रेतं तदहं कर्तुमागतः।  
@@ -637,6 +739,11 @@ I shall accomplish thy desire.'
 <details><summary>Ganguli</summary>
 
 The family priest of the Bharatas then worshipped the great Rishi duly, and the latter accepted the offerings of worship, uttering the usual mantras. And gratified with the worship he received, he took his seat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुल पुरोहितरु आ परम ऋषियन्नु बरमाडिकॊंडु विधिवत्तागि मंत्रपूरक पूजॆ सत्कारगळन्नु सल्लिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -669,6 +776,11 @@ The family priest of the Bharatas then worshipped the great Rishi duly, and the 
 <details><summary>Ganguli</summary>
 
 Satyavati, beholding him seated at his ease, after the usual inquiries, addressed him and said, 'O learned one, sons derive their birth both from the father and the mother. They are, therefore, the common property of both parents. There cannot be the least doubt about it that the mother, hath as much power over them as the father.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु आसनवन्नु स्वीकरिसिद नंतर तायियु अवन अव्यय कुशलतॆय कुरितु प्रश्निसिदळु. नंतर सत्यवतियु अवनन्ने नोडुत्ता हेळिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -706,6 +818,15 @@ Satyavati, beholding him seated at his ease, after the usual inquiries, addresse
 <details><summary>Ganguli</summary>
 
 As thou art, indeed, my eldest son according to the ordinance, O Brahmarshi, so is Vichitravirya my youngest son. And as Bhishma is Vichitravirya's brother on the father's side, so art thou his brother on the same mother's side. I do not know what you may think, but this is what, O son, I think. This Bhishma, the son of Santanu, devoted to truth, doth not, for the sake, of truth, entertain the desire of either begetting children or ruling the kingdom. Therefore, from affection for thy brother Vichitravirya, for the perpetuation of our dynasty, for the sake of this Bhishma's request and my command, for kindness to all creatures, for the protection of the people and from the liberality of thy heart, O sinless one, it behoveth thee to do what I say. Thy younger brother hath left two widows like unto the daughters of the celestials themselves, endued with youth and great beauty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कविये! पुत्ररु तंदॆ मत्तु तायि इब्बरद्दू आगि हुट्टिरुत्तारॆ. अवर मेलॆ तंदॆगॆ ऎष्टु अधिकारविदॆयो अष्टे तायिगू इदॆ ऎन्नुवुदरल्लि संशयविल्ल.
+
+ब्रह्मर्षि! नीनु हेगॆ नन्न विधातविहित प्रथम सुतनो हागॆये विचित्रवीर्यनु नन्न कॊनॆय मग.
+
+पुत्र! नीनु ऒप्पिकॊळ्ळुवॆयादरॆ, तंदॆय कडॆयिंद अवनिगॆ भीष्मनु हेगॆ अण्णनागुत्तानो हागॆ नीनु अवनिगॆ तायिय कडॆयिंद अण्णनागुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -760,6 +881,17 @@ As thou art, indeed, my eldest son according to the ordinance, O Brahmarshi, so 
 <details><summary>Ganguli</summary>
 
 For the sake of virtue and religion, they have become desirous of offspring. Thou art the fittest person to be appointed. Therefore beget upon them children worthy of our race and for the continuance of our line.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्यविक्रम ई शांतनुवु सत्यवन्नु परिपालिसि राज्यानुशासनक्कागि मक्कळन्नु पडॆयुव मनस्सन्नु माडुत्तिल्ल.
+
+अनघ! ईग नीनु निन्न तम्मन मेलिन गौरवदिंद, कुलसंतानक्कागि, नन्न मत्तु भीष्मन वचन नियोगदंतॆ, जीविगळ मेलिन अनुकंपदिंद, सर्वर रक्षणॆगोस्कर, यावुदे रीतिय बेसरविल्लदॆ नानु हेळुवुदन्नु माडबेकु.
+
+निन्न तम्मन सुरसुतॆयरंतिरुव रूपयौवनसंपन्न भार्यॆयरु धर्मपूर्वकवागि पुत्ररन्नु पडॆयलु बयसुत्तिद्दारॆ.
+
+पुत्रक! अवरल्लि नीनु ई कुलक्कॆ अनुरूपराद ई संततियन्नु मुंदुवरॆसिकॊंडु होगबल्ल मक्कळन्नु पडॆ. इदक्कॆ नीनु समर्थनागिद्दीयॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -825,6 +957,11 @@ For the sake of virtue and religion, they have become desirous of offspring. Tho
 "Satyavati then said, 'O sinless one, it must be as thou sayest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “सत्यवति! नीनु पर मत्तु अपर धर्मगळॆरडन्नू तिळिदिरुवॆ. धर्मज्ञळाद निन्न मनस्सु सदा धर्मदल्लिये निरतवागिदॆ. आदुदरिंद निन्न नियोगदंतॆ, धर्मवन्नु गौरविसुव कारणदिंद, निन्न इष्टदंतॆ माडुत्तेनॆ. इदु ऒंदु पुरातन पद्धतियागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेत्थ धर्मं सत्यवति परं चापरमेव च ॥ ३९ ॥  
@@ -870,6 +1007,11 @@ _व्यासजीने कहा—_ माता सत्यवती! �
 Take such steps that the ladies may conceive immediately.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न तम्मनिगॆ मित्र-वरुणर समान पुत्ररन्नु नीडुत्तेनॆ. आ देवियरीर्वरू ऒंदु संवत्सर पर्यंत नानु हेळिद निर्दिष्ट व्रतवन्नु पालिसि शुद्धरागबेकु. याकॆंदरॆ आ व्रतवन्नु माडद याव स्त्रीगू नन्नॊडनॆ कूडलिक्कागदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्रतं चरेतां ते देव्यौ निर्दिष्टमिह यन्मया।  
@@ -909,6 +1051,11 @@ Take such steps that the ladies may conceive immediately.
 <details><summary>Ganguli</summary>
 
 In a kingdom where there is no king, the people perish from want of protection; sacrifices and other holy acts are suspended; the clouds send no showers; and the gods disappear.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्यवतियु हेळिदळु: “ईग सद्यदल्लिये देवियु गर्भवतियागुव हागॆ माडु. याकॆंदरॆ, राजनिल्लद राष्ट्रदल्लि मळॆयू देवतॆगळू बरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -962,6 +1109,11 @@ _सत्यवतीने कहा—_ बेटा! ये दोनों 
 How can a kingdom be protected that hath no king? Therefore, see thou that the ladies conceive.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभु! राजनिल्लद राष्ट्रवन्नु हेगॆ ताने कापाडिकॊंडु बरलु साद्य? आदुदरिंद गर्भवन्नु नीडु. अदर बॆळवणिगॆयन्नु भीष्मनु नोडिकॊळ्ळुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं चाराजंक राष्ट्रं शक्यं धारयितुं प्रभो।  
@@ -993,6 +1145,11 @@ How can a kingdom be protected that hath no king? Therefore, see thou that the l
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “तक्षणवे कालबरुव मॊदले पुत्ररन्नु नीडबेकादरॆ नन्न विरूपवन्नु सहिसुवुदे अवळिगॆ ऒंदु परम व्रत.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि पुत्रः प्रदातव्यो मया भ्रातुरकालिकः।  
@@ -1016,6 +1173,11 @@ _व्यासजी बोले—_ माँ! यदि मुझे सम
 <details><summary>Ganguli</summary>
 
 Bhishma will watch over the children as long as they are in their mother's wombs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ अवळु नन्न ई वासनॆ, रूप, वेष, मत्तु देहवन्नु सहिसुत्ताळादरॆ, कौसल्यॆगॆ इंदे विशिष्ठ गर्भवन्नु नीडुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1052,6 +1214,11 @@ Bhishma will watch over the children as long as they are in their mother's wombs
 "Vyasa replied, 'If I am to give unto my brother children so unseasonably, then let the ladies bear my ugliness. That in itself shall, in their case, be the austerest of penances. If the princess of Kosala can bear my strong odour, my ugly and grim visage, my attire and body, she shall then conceive an excellent child.'"
 
 "Vaisampayana continued, 'Having spoken thus unto Satyavati, Vyasa of great energy addressed her and said, 'Let the princess of Kosala clad in clean attire and checked with ornaments wait for me in her bed-chamber.' Saying this, the Rishi disappeared, Satyavati then went to her daughter-in-law and seeing her in private spoke to her these words of beneficial and virtuous import, 'O princess of Kosala, listen to what I say. It is consistent with virtue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “समागमक्कॆ कायुत्तिरलि” ऎंदु हेळि आ मुनियु अंतर्गतनादनु. नंतर आ देवियु तन्न सॊसॆयन्नु गौप्यवागि भॆट्टियागि धर्मार्थसमायुक्त ई हितनुडिगळन्नाडिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1096,6 +1263,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 The dynasty of the Bharatas hath become extinct from my misfortune. Beholding my affliction and the extinction of his paternal line, the wise Bhishma, impelled also by the desire of perpetuating our race, hath made me a suggestion, which suggestion, however, for its accomplishment is dependent on thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कौसल्या! नानु हेळुव ई धर्मतंत्रवन्नु केळु. भरत कुलवु निंतुहोगिरुवुदु नन्न दुर्भाग्य.
+
+भीष्मनु नन्न ई व्यथॆयन्नु मत्तु अवन पितृवंशद पीडनॆयन्नु गमनिसि, धर्मवन्नु वृद्धिसुव बुद्धिवंत मार्गवन्नु तोरिसिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भरतानां समुच्छेदो व्यक्तं मद्भाग्यसंक्षयात्।  
@@ -1131,6 +1305,13 @@ Accomplish it, O daughter, and restore the lost line of the Bharatas. O thou of 
 "Satyavati having succeeded with great difficulty in procuring the assent of her virtuous daughter-in-law to her proposal which was not inconsistent with virtue, then fed Brahmanas and Rishis and numberless guests who arrived on die occasion.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रि! आदरॆ इदु निन्न मनस्सन्नु अवलंबिसिदॆ ऎंदु ननगॆ तिळिदिदॆ. नष्टवागुत्तिरुव भरत वंशवन्नु पुनः उद्धरिसु.
+
+सुश्रोणि! देवराजसमप्रभ पुत्रनिगॆ जन्मनीडु. अवने ई कुल मत्तु राज्यभारगळॆरडर भारवन्नू हॊरुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नष्टं च भारतं वंशं पुनरेव समुद्धर।  
@@ -1163,6 +1344,11 @@ Accomplish it, O daughter, and restore the lost line of the Bharatas. O thou of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ धर्मचारिणियन्नु हेगादरू माडि धर्मदॆडॆगॆ कॊंडॊय्युवुदरल्लि यशस्वियाद अवळु विप्ररिगू देवर्षिगळिगू अतिथिगळिगू भोजनवन्नु नीडिदळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा धर्मतोऽनुनीयैनां कथंचिद् धर्मचारिणीम्।  
@@ -1172,6 +1358,11 @@ Accomplish it, O daughter, and restore the lost line of the Bharatas. O thou of 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कौसल्या धर्मका आचरण करनेवाली थी। सत्यवतीने धर्मको सामने रखकर ही उसे किसी प्रकार समझा-बुझाकर (बड़ी कठिनतासे) इस कार्यके लिये तैयार किया। उसके बाद ब्राह्मणों, देवर्षियों तथा अतिथियोंको भोजन कराया॥५४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि सत्यवती उपदेश विषयक तॊंभत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

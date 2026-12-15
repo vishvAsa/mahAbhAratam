@@ -45,6 +45,13 @@ title_full = "098 शान्तनु और गंगाका कुछ श�
 (Sambhava Parva continued)
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुगुळ्नगॆयंतॆ मृदुसिहियाद राजन ई मातुगळन्नु केळिद आ अनिंदितॆयु वसुगळॊंदिगॆ माडिकॊंडिद्द ऒप्पंदवन्नु नॆनपिसिकॊंडु अवन बळि बंदळु.
+
+राजन मनस्सन्नु आह्लादिसुत्तिरुव मातुगळिंद हेळिदळु: “महीपाल! निन्न वशदल्लिये इरुव निन्न महिषियागुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा वचो राज्ञः सस्मितं मृदु वल्गु च।  
@@ -100,6 +107,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'The maiden then, hearing those soft and sweet words of the smiling monarch, and remembering her promise to the Vasus, addressed the king in reply. Of faultless features, the damsel sending a thrill of pleasure into the heart by every word she uttered, said, 'O king, I shall become thy wife and obey thy commands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आदरॆ नन्निंद यावुदे शुभ अथवा अशुभ कार्यवादरू कूड नन्नन्नु तडॆयबारदु मत्तु नन्नल्लि अप्रिय मातुगळन्नाडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् तु कुर्यामहं राजञ्छुभं वा यदि वाशुभम्।  
@@ -126,6 +138,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! नीनु ई रीति वर्तिसुवॆयादरॆ नानु निन्नॊडनॆ वासिसबल्लॆ. आदरॆ नीनु नन्नन्नु तडॆदरॆ अथवा नन्नॊडनॆ अप्रिय मातुगळन्नाडिदरॆ निस्संशयवागियू नानु निन्नन्नु त्यजिसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं हि वर्तमानेऽहं त्वयि वत्स्यामि पार्थिव।  
@@ -149,6 +166,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 But, O monarch, thou must not interfere with me in anything I do, be it agreeable or disagreeable.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ राज भरतसत्तमनु “हागॆये आगलि” ऎंदु हेळिदनु. अवळन्नु पडॆद आ पार्थिवोत्तमनु अतुल हर्षवन्नु हॊंदिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -196,6 +218,11 @@ But, O monarch, thou must not interfere with me in anything I do, be it agreeabl
 Nor shall thou ever address me unkindly. As long as thou shalt behave kindly I promise to live with thee. But I shall certainly leave thee the moment thou interferest with me or speakest to me an unkind word.' The king answered, 'Be it so.' And thereupon the damsel obtaining that excellent monarch, that foremost one of the Bharata race for her husband, became highly pleased. And king Santanu also, obtaining her for his wife, enjoyed to the full the pleasure of her company. And adhering to his promise, he refrained from asking her anything. And the lord of earth, Santanu, became exceedingly gratified with her conduct, beauty, magnanimity, and attention to his comforts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळन्नु पडॆद शंतनुवु मन बंदंतॆ अवळन्नु कामिसिदनु. आदरॆ अवळन्नु प्रश्निसबारदॆंबुदन्नु नॆनपिनल्लिट्टुकॊंडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसाद्य शान्तनुस्तां च बुभुजे कामतो वशी।  
@@ -215,6 +242,11 @@ Nor shall thou ever address me unkindly. As long as thou shalt behave kindly I p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवळ शीलवृत्ति, रूप, औदार्यगुण, उपचार, मत्तु रहस्यगळिंद आ जगत्पतियु संतुष्ठनागिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -241,6 +273,11 @@ Nor shall thou ever address me unkindly. As long as thou shalt behave kindly I p
 <details><summary>Ganguli</summary>
 
 And the goddess Ganga also, of three courses (celestial, terrestrial, and subterranean) assuming a human form of superior complexion and endued with celestial beauty, lived happily as the wife of Santanu, having as the fruit of her virtuous acts, obtained for her husband, that tiger among kings equal unto Indra himself in splendour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दिव्यरूपि, त्रिपतगॆ, देवि गंगा नदियु वरवर्णिनि श्रीयंतॆ मनुष्यरूपवन्नु ताळि, देवराजसमद्युति, राजसिंह शंतनुविन भार्यॆयागि अवन भाग्य मत्तु कामगळॆरडन्नू वृद्धिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -278,6 +315,11 @@ And the goddess Ganga also, of three courses (celestial, terrestrial, and subter
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संभोग स्नेह चातुर्यदिंद मत्तु मनोहर हाव लास्यगळिंद राजनु तन्नन्नु रमिसुवंतॆ माडिदळु मत्तु अवनू सह अवळन्नु रमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्भोगस्नेहचातुर्यैर्हावभावसमन्वितैः ।  
@@ -314,6 +356,11 @@ And the goddess Ganga also, of three courses (celestial, terrestrial, and subter
 And she gratified the king by her attractiveness and affection, by her wiles and love, by her music and dance, and became herself gratified.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ उत्तम स्त्रीय गुणगळिंद अपहरिसल्पट्टु अवळल्लिये रतिसक्तनाद राजनिगॆ ऎष्टु संवत्सरगळु, ऋतुगळु मत्तु मासगळु कळॆदवु ऎंदे तिळियलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजा रतिसक्तत्वादुत्तमस्त्रीगुणैर्हृतः ।  
@@ -337,6 +384,11 @@ And she gratified the king by her attractiveness and affection, by her wiles and
 <details><summary>Ganguli</summary>
 
 And the monarch was so enraptured with his beautiful wife that months, seasons, and years rolled on without his being conscious of them. And the king, while thus enjoying himself with his wife, had eight children born unto him who in beauty were like the very celestials themselves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ जनेश्वरनु अवळन्नु ई रीति कामिसुत्तिरुवाग आ  अमरवर्णिनियिंद ऎंटु पुत्ररन्नु पडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -367,6 +419,11 @@ And the monarch was so enraptured with his beautiful wife that months, seasons, 
 <details><summary>Ganguli</summary>
 
 But, O Bharata, those children, one after another, as soon as they were born, were thrown into the river by Ganga who said, 'This is for thy good.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! पुत्ररु हुट्टुत्तिद्द हागॆये अवळु अवरन्नु  “निमगॆ ऒळ्ळॆयदन्ने माडुत्तिद्देनॆ!” ऎंदु हेळुत्ता गंगानदियल्लि हाकि अवरन्नु मुळुगिसुत्तिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -400,6 +457,11 @@ But, O Bharata, those children, one after another, as soon as they were born, we
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवळ ई कार्यवु राज शंतनुविगॆ इष्टवागलिल्ल. आदरू अवळु तन्नन्नु बिट्टु होगुत्ताळॆ ऎंब भीतियिंद महीपालनु अवळिगॆ एनन्नू हेळलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तन्न प्रियं राज्ञः शान्तनोरभवत् तदा।  
@@ -425,6 +487,11 @@ But, O Bharata, those children, one after another, as soon as they were born, we
 And the children sank to rise no more. The king, however, could not be pleased with such conduct. But he spoke not a word about it lest his wife should leave him. But when the eighth child was born, and when his wife as before was about to throw it smilingly into the river, the king with a sorrowful countenance and desirous of saving it from destruction, addressed her and said, 'Kill it not!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎंटनॆय पुत्रनु जनिसिदाग अवळु मुगुळ्नगुत्तिरुवुदन्नु कंडु तन्न पुत्रनिगोस्कर हंबलिसुत्ता दुःखार्तनागि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैनामष्टमे पुत्रे जाते प्रहसतीमिव।  
@@ -444,6 +511,11 @@ And the children sank to rise no more. The king, however, could not be pleased w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“इवनन्नु कॊल्लबेड! नीनु यारु मत्तु यारवळु? ई रीति नन्न मक्कळन्नु एकॆ कॊल्लुत्तिरुवॆ? पुत्रहत्यॆय महत्तर पाप माडबेड. गर्विते! निल्लु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -486,6 +558,11 @@ And the children sank to rise no more. The king, however, could not be pleased w
 Who art thou and whose? Why dost thou kill thy own children?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्री हेळिदळु: “पुत्रवंतरल्लि श्रेष्ठ! पुत्रनन्नु बयसुत्तिरुववने! निन्न ई पुत्रनन्नु कॊल्लुवुदिल्ल. आदरॆ नावु माडिकॊंड ऒप्पंददंतॆ निन्नॊडनॆ नन्न वासवु कॊनॆयायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रकाम न ते हन्मि पुत्रं पुत्रवतां वर।  
@@ -525,6 +602,11 @@ _स्त्री बोली—_ पुत्रकी इच्छा र�
 Murderess of thy sons, the load of thy sins is great!'" His wife, thus addressed, replied, 'O thou desirous of offspring, thou hast already become the first of those that have children. I shall not destroy this child of thine. But according to our agreement, the period of my stay with thee is at an end. I am Ganga, the daughter of Jahnu. I am ever worshipped by the great sages; I have lived with thee so long for accomplishing the purposes of the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु महर्षिगणसेवितॆ जह्नुसुतॆ गंगॆ. देवकार्यवॊंदन्नु सिद्धिगॊळिसलु निन्नॊडनॆ बाळ्वॆ माडिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं गङ्गा जह्नुसुता महर्षिगणसेविता।  
@@ -548,6 +630,11 @@ Murderess of thy sons, the load of thy sins is great!'" His wife, thus addressed
 <details><summary>Ganguli</summary>
 
 The eight illustrious Vasus endued with great energy had, from Vasishtha's curse, to assume human forms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाभाग! अवरु ऎंटु महौजस वसुदेवतॆगळु. वसिष्ठन शापदोशदिंदागि मनुष्यत्ववन्नु पडॆदिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -575,6 +662,11 @@ The eight illustrious Vasus endued with great energy had, from Vasishtha's curse
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई भुवियल्लि अवरन्नु हुट्टिसुववरु निन्न हॊरतु यारू इल्ल मत्तु नन्नंथह मानुषियु ई धरित्रियल्लिये इल्ल. आदुदरिंद अवर जननियागलोसुगवे नानु मानुषियागि बंदिद्देनॆ. ई ऎंटु वसुगळ जन्मवित्तु नीनु अक्षय लोकगळन्नु गॆद्दिद्दीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -636,6 +728,11 @@ On earth, besides thee, there was none else to deserve the honour of being their
 Thou also, having become the father of the eight Vasus, hast acquired many regions of perennial bliss. It was also agreed between myself and the Vasus that I should free them from their human forms as soon as they would be born.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रतियॊब्बरन्नू हुट्टुत्तिद्दागले मानुष जन्मदिंद बिडुगडॆ माडबेकॆंदु नन्न मत्तु ई वसुदेवतॆगळ नडुविन ऒप्पंदवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवानां समयस्त्वेष वसूनां संश्रुतो मया।  
@@ -669,6 +766,11 @@ Thou also, having become the father of the eight Vasus, hast acquired many regio
 <details><summary>Ganguli</summary>
 
 I have thus freed them from the curse of the Rishi Apava.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति अवरु महात्म आपवन शापदिंद विमुक्तरागिद्दारॆ. निनगॆ मंगळवागलि. नानु होगुत्तिद्देनॆ. ई महाव्रत पुत्रनन्नु पालिसु. वसुगळ सन्निधियल्लि माडिद नन्न ई वासवु तात्कालिकवादद्दु. नन्न ई मगनन्नु गंगादत्तनॆंदु तिळि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -740,6 +842,11 @@ That I should live with thee so long was the promise I gave to the Vasus. And le
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यह बालक वसुओंमेंसे प्रत्येकके एक-एक अंशका आश्रय है—सम्पूर्ण वसुओंके अंशसे इसकी उत्पत्ति हुई है। मैंने तुम्हारे लिये वसुओंके समीप प्रार्थना की थी कि ‘राजाका एक पुत्र जीवित रहे’। इसे मेरा बालक समझना और इसका नाम ‘गंगादत्त’ रखना॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि शांतनूपाख्यानदल्लि तॊंभत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

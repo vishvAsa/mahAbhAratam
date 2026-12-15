@@ -14,6 +14,11 @@ title_full = "180 सद्\u200cबुद्धिका आश्रय ले
 
 सद्‌बुद्धिका आश्रय लेकर आत्महत्यादि पापकर्मसे निवृत्त होनेके सम्बन्धमें काश्यप ब्राह्मण और इन्द्रका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मनुष्ययोनिय महत्ववन्नु हेळुत्ता आत्महत्यॆय दोषगळन्नु निरूपिसुव काश्यप मत्तु नरिय रूपदल्लिद्द इंद्रन संवाद (1-52).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "180 सद्\u200cबुद्धिका आश्रय ले
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Which of these, O grandsire, viz., kinsmen, or acts, or wealth, or wisdom should be the refuge of a person? Questioned by me, answer me this!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! मनुष्यनु बांधवरु, कर्म, वित्त अथवा प्रज्ञॆ इवुगळल्लि यावुदन्नु आश्रयिसबेकु? नन्न ई प्रश्नॆगॆ उत्तरिसु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _युधिष्ठिरने पूछा—_ पितामह! अब �
 "Bhishma said, 'Wisdom is the refuge of creatures. Wisdom is regarded as the highest of acquisitions. Wisdom is the highest felicity in the world. Wisdom is heaven in the estimation of the good and virtuous.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “प्रज्ञॆये भूतगळिगॆ प्रधानवादुदु. प्रज्ञॆये परम लाभवु. लोकदल्लि प्रज्ञॆये श्रेयस्सन्नुंटुमाडुत्तदॆ. सत्पुरुषर प्रकार प्रज्ञॆये स्वर्गवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रज्ञा प्रतिष्ठा भूतानां प्रज्ञा लाभः परो मतः।  
@@ -92,6 +107,11 @@ _भीष्मजीने कहा—_ राजन्! प्राणि�
 <details><summary>Ganguli</summary>
 
 It was through wisdom that Vali, Prahlada, Namuchi, and Manki, when they lost their (earthly) prosperity, succeeded in acquiring felicity. What is there that is superior to wisdom?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न ऐश्वर्यवु क्षीणवादाग बलियु प्रज्ञॆयिंदले अदन्नु पडॆदुकॊंडनु. प्रह्राद, नमुचि, मंकि इवरू कूड प्रज्ञॆयन्ने आश्रयिसिद्दरु. लोकदल्लि प्रज्ञॆगिंत हॆच्चिनदु यावुदिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -125,6 +145,11 @@ It was through wisdom that Vali, Prahlada, Namuchi, and Manki, when they lost th
 In this connection is cited the old story of the discourse between Indra and Kasyapa. Listen to it, O Yudhishthira!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद इंद्र मत्तु काश्यपर संवादवन्नु उदाहरिसुत्तारॆ. युधिष्ठिर! अदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -153,6 +178,11 @@ In this connection is cited the old story of the discourse between Indra and Kas
 <details><summary>Ganguli</summary>
 
 Once on a time a prosperous Vaisya, in the enjoyment of prosperity, and proud of his affluence, threw down, by negligently driving his car, a Rishi's son of rigid vows named Kasyapa, devoted to penances. Prostrated on the ground, the young man, in exceeding pain, gave way to his wrath; and under the influence of despair resolved, saying, 'I shall cast off my life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! श्रीमंत वैश्यनॊब्बनु सॊक्किनिंद ओर्व संशितव्रत ऋषि काश्यप तपस्वियन्नु रथदिंद कॆळगॆ बीळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -185,6 +215,11 @@ Once on a time a prosperous Vaisya, in the enjoyment of prosperity, and proud of
 A poor man has no need of life in this world.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आर्तनागि कॆळगॆ बिद्दु क्रुद्धनाद अवनु आत्महत्यॆगॆ उद्युक्तनागि इदन्नु हेळिदनु: “ईग नानु नन्न प्राणवन्नु तॆगॆदुकॊळ्ळुत्तेनॆ. एकॆंदरॆ ई संसारदल्लि निर्धन मनुष्यन जीवनवु व्यर्थवादुदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्तः स पतितः क्रुद्धस्त्यक्त्वाऽऽत्मानमथाब्रवीत्।  
@@ -213,6 +248,12 @@ A poor man has no need of life in this world.'
 <details><summary>Ganguli</summary>
 
 While the Brahmana was lying in that state, silent and agitated, deprived of energy and at the point of death, Indra appeared on the scene in the form of a jackal and addressing him, said, 'All (inferior) creatures covet birth in the human race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ सायुव इच्छॆयन्निट्टुकॊंडु कुळितु मूर्छितनागि
+एनन्नू मातनाडदे मनस्सिनल्लिये धनक्कागि आसॆपडुत्तिद्द अवनन्नु नोडि इंद्रनु नरिय रूपवन्नु धरिसि क्रुद्धमानसनागिद्द अवनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -256,6 +297,11 @@ While the Brahmana was lying in that state, silent and agitated, deprived of ene
 Among men again, the status of a Brahmana is much desired.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“सर्वभूतगळू सर्वप्रकारगळिंदलू मनुष्ययोनियन्नु बयसुत्तवॆ. मनुष्यरल्लियू ब्राह्मणत्ववन्नु ऎल्लरू प्रशंसिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनुष्ययोनिमिच्छन्ति सर्वभूतानि सर्वशः ।  
@@ -284,6 +330,11 @@ Among men again, the status of a Brahmana is much desired.
 <details><summary>Ganguli</summary>
 
 Thou, O Kasyapa, art a human being! Amongst human beings, thou art again a Brahmana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+काश्यप! नीनादरू मनुष्यनु. ब्राह्मणनु मत्तु अदरल्लू श्रुतिगळन्नु अध्ययनमाडिदवनु. इंथह परम दुर्लभ शरीरवन्नु पडॆदू अदरल्लियू दोषवन्नु कंडु आत्महत्यॆयन्नु माडिकॊळ्ळुवुदु उचितवल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -318,6 +369,11 @@ Among Brahmanas, thou art again one that is conversant with the Vedas. Having ob
 All kinds Of (worldly) acquisitions are fraught with pride. The declaration of the Srutis in that respect is perfectly true. Thou lookest the picture of contentment. In forming such a resolve (which is so derogatory of thy own self) about casting off thy life, thou actest from cupidity!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल लाभगळू अभिमानयुक्तवादवु ऎंब सत्यवन्नु श्रुतिगळु हेळुत्तवॆ. निन्न रूपवादरो संतोषणीयवागिदॆ. नीनु लोभवशनागि अदर अवहेळन माडुत्तिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे लाभाः साभिमाना इति सत्यवती श्रुतिः।  
@@ -343,6 +399,13 @@ All kinds Of (worldly) acquisitions are fraught with pride. The declaration of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अहो! यारल्लि ऎरडु कैगळिवॆयो अवनन्ने कृतार्थनॆंदु मन्निसुत्तेनॆ. निनगॆ हेगॆ धनद अभिलाषॆयिदॆयो हागॆ नन्नंथवरिगॆ मनुष्यर ऎरडु कैगळन्नु पडॆदुकॊळ्ळुव अभिलाषॆयिरुत्तदॆ. [^bmr_12_173_173_1]
+
+[^bmr_12_173_173_1]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: अतीव स्पृहये तेषां येषां संतीह पाणयः।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो सिद्धार्थता तेषां येषां सन्तीह पाणयः।  
@@ -366,6 +429,13 @@ All kinds Of (worldly) acquisitions are fraught with pride. The declaration of t
 <details><summary>Ganguli</summary>
 
 O, they are crowned with success that have hands! I eagerly wish for the status of those creatures that have hands! We covet hands as eagerly as you covet riches. There is no acquisition that is more valuable than the acquisition of hands. Behold, O Brahmana, I cannot extract this thorn that has entered my body, or crush these insects and worms that are biting and afflicting me greatly!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नम्म प्रकार कैगळु दॊरॆयुवष्टु अधिक लाभवु बेरॆ यावुदू इल्ल. ब्रह्मन्! नम्म शरीरदल्लि मुळ्ळुगळु चुच्चिकॊळ्ळुत्तवॆ. आदरॆ कैयिल्लदे इरुव कारण नावु अवुगळन्नु कीळलारॆवु. [^bmr_12_173_173_2]
+
+[^bmr_12_173_173_2]: इदर नंतर ई ऒंदु अधिक श्लोकार्धविदॆ: जंतूनुच्चावचानंगे दशतो न कषाम वा।।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -424,6 +494,11 @@ O, they are crowned with success that have hands! I eagerly wish for the status 
 They that have bestowed upon them two hands with ten fingers, succeed in throwing away or crushing the worms (by scratching) that bite their limbs. They succeed in constructing shelters for themselves from rain, cold, and heat. They succeed also in enjoying excellent clothes for themselves, good food, comfortable beds, and excellent habitations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ देवदत्तवाद हत्तु बॆरळुगळिरुव ऎरडु कैगळु यारिगिदॆयो अवरु तम्मन्नु पीडिसुव कीटगळन्नु अंगगळिंद कीळबहुदु अथवा सायिसबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ येषां पुनः पाणी देवदत्तौ दशाङ्‌गुली।  
@@ -448,6 +523,11 @@ They that have bestowed upon them two hands with ten fingers, succeed in throwin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+छळि-मळॆ-बिसिलुगळिंद तम्मन्नु रक्षिसिकॊळ्ळुत्तारॆ. बट्टॆगळन्नु धरिसुत्तारॆ. सुखवागि अन्नवन्नु उण्णुत्तारॆ. हासिगॆयन्नु हासि मलगुत्तारॆ मत्तु एकांतवन्नु उपभोगिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -474,6 +554,11 @@ They that have bestowed upon them two hands with ten fingers, succeed in throwin
 Lying on this Earth, they that have hands enjoy kine and other animals and cause them to carry burthens or drag their vehicles, and by the aid of diverse means bring those animals under sway (for their own purposes). Those living creatures that are without tongues, that are helpless, of little strength, and destitute of hands, bear all the several kinds of misery (indicated above).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कैगळिरुव मनुष्यनु ऎत्तुगळन्नु कट्टिद बंडियल्लि कुळितु अदन्नु चलिसुत्तारॆ मत्तु अनेक उपायगळन्नुपयोगिसि पशुगळन्नु तम्म वशमाडिकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधिष्ठाय च गां लोके भुञ्जते वाहयन्ति च।  
@@ -498,6 +583,11 @@ Lying on this Earth, they that have hands enjoy kine and other animals and cause
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मुने! कैगळिल्लदे दीन दुर्बल मत्तु अल्पप्राण प्राणिगळु याव दुःखगळन्नु सहिसबेकागुत्तदॆयो आ दुःखगळन्नु अदृष्टवशात् निमगॆ सहिसबेकागिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -531,6 +621,11 @@ By good luck, O ascetic, thou art not like them.
 By good luck, thou art not a jackal, nor a worm, nor a mouse, nor a frog, nor an animal of any other miserable order.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदु निन्न सौभाग्यवु एकॆंदरॆ नीनु नरियल्लि, क्रिमियल्ल, इलियल्ल, सर्पवल्ल, कप्पॆयल्ल मत्तु अन्य पापयोनिगळल्लि हुट्टिदवनल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या त्वं न शृगालो वै न कृमिर्न च मूषकः।  
@@ -554,6 +649,11 @@ By good luck, thou art not a jackal, nor a worm, nor a mouse, nor a frog, nor an
 <details><summary>Ganguli</summary>
 
 With this measure of gain (that thou hast won), thou shouldst, O Kasyapa, be contented! How happy, again, shouldst thou feel at the thought that amongst living creatures thou art a superior Brahmana! These worms are biting me! For want of hands I am unable to drive them off.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+काश्यप! इष्टे लाभदिंद नीनु संतुष्टनागबेकु. नीनु ऎल्ल प्राणिगळिगिंतलू श्रेष्ठनाद ब्राह्मण ऎन्नुवुदक्किंत अधिक लाभवादरू यावुदिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -581,6 +681,11 @@ With this measure of gain (that thou hast won), thou shouldst, O Kasyapa, be con
 Behold this my miserable plight! I do not cast off life because to do so is a very sinful act, and lest, indeed, I fall into a more miserable order of existence! This order of existence, viz., that of a jackal, to which I now belong is rather tolerable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्नन्नु ई क्रिमिगळु तिन्नुत्तिवॆ. आदरॆ अवुगळन्नु कित्तु बिसाडुव शक्तियु नन्नल्लिल्ल. कैगळिल्लदे उंटाद नन्न ई दुर्दशॆयन्नु नीनु प्रत्यक्ष नोडुत्तिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमे मां कृमयोऽदन्ति येषामुद्धरणाय वै।  
@@ -605,6 +710,11 @@ Behold this my miserable plight! I do not cast off life because to do so is a ve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आत्महत्यॆयु पाप ऎंदु योचिसिये नानु नन्न शरीरवन्नु त्यजिसुत्तिल्ल. आत्महत्यॆमाडिकॊंडरॆ इदक्किंतलू पापीयवाद योनियल्लि बीळुत्तेनॆ ऎन्नुव भयविदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -634,6 +744,11 @@ Behold this my miserable plight! I do not cast off life because to do so is a ve
 <details><summary>Ganguli</summary>
 
 Miserable as it is, there are many orders of existence below it that are more miserable still. By birth certain classes of creatures become happier than others who become subject to great woe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न ईगिन ई नरियोनियु पापयोनिगळ गणनॆयल्लियू बरुत्तदॆयादरू इदक्किंतलू नीच श्रेणियल्लि अनेक पापयोनिगळिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -666,6 +781,11 @@ Miserable as it is, there are many orders of existence below it that are more mi
 But I never see that there is any order of being which can be said to be in the possession of perfect happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवु योनिगळल्लि हुट्टिदरॆ हॆच्चिन सुखवुंटागुत्तदॆ मत्तु इन्नु कॆलवु योनिगळल्लि हुट्टिदरॆ हॆच्चिन दुःखवुंटागुत्तदॆ. आदरॆ नानु ऒंदु योनियल्लि हुट्टि सुखवे सुखवन्नु पडॆदिरुवुदन्नु नोडिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जात्यैवैके सुखितराः सन्त्यन्ये भृशदुःखिताः।  
@@ -694,6 +814,11 @@ But I never see that there is any order of being which can be said to be in the 
 <details><summary>Ganguli</summary>
 
 Human beings, obtaining affluence, next wish for sovereignty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु श्रीमंतिकॆयन्नु पडॆदनंतर राज्यवन्नु बयसुत्तानॆ. राज्यदिंद देवत्ववन्नु बयसुत्तानॆ मत्तु देवत्वदिंद मत्तॆ इंद्रपदवियन्नु पडॆदुकॊळ्ळलु बयसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -726,6 +851,11 @@ Human beings, obtaining affluence, next wish for sovereignty.
 Having achieved sovereignty their next wish is for the status of gods. Having won that status they then wish for the chiefdom of the celestials. If thou becomest affluent, thou wilt never succeed in becoming a king (for thou art a Brahmana by birth), nor in becoming a god (because, in reality, thy status of Brahmanahood is equal if not superior to that of a god).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ नीनु धनिकनागिद्दरू राजनागलु साध्यविरलिल्ल एकॆंदरॆ नीनु ओर्व ब्राह्मण. ऒंदु वेळॆ नीनु राजनादरू देवतॆयागलारॆ. देवत्व मत्तु इंद्रपदवियन्नु पडॆदुकॊंडरू नीनु अदरिंदलू संतुष्टनागलारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवेस्त्वं यद्यपि त्वाढ्यो न राजा न च दैवतम्।  
@@ -751,6 +881,11 @@ Having achieved sovereignty their next wish is for the status of gods. Having wo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रियवादवुगळन्नु पडॆदुकॊळ्ळुवुदरिंद तृष्णॆयु ऎंदू शांतवागुवुदिल्ल. हॆच्चुत्तिरुव तृष्णॆयु नीरिनिंदलू तण्णगागुवुदिल्ल. उरियुत्तिरुव बॆंकिगॆ इंधनवन्नु हाकिदरॆ अदु इन्नू प्रज्वलितवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तृप्तिः प्रियलाभेऽस्ति तृष्णा नाद्भिः प्रशाम्यति।  
@@ -774,6 +909,11 @@ Having achieved sovereignty their next wish is for the status of gods. Having wo
 <details><summary>Ganguli</summary>
 
 If by any means (led away by the alluring prospect of heavenly bliss) thou becomest a god (instead of attaining to a superior position), thou wilt then covet for the chiefdom of the gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नल्लिये शोकविदॆ मत्तु निन्नल्लिये हर्षवू इदॆ. सुखदुःखगळॆरडू निन्नल्लिये इरुवाग ई परिवेदनॆयु एकॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -810,6 +950,13 @@ If by any means (led away by the alluring prospect of heavenly bliss) thou becom
 <details><summary>Ganguli</summary>
 
 In no condition wilt thou be contented.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल कामनॆ मत्तु कर्मगळ मूलवाद इंद्रियग्रामवन्नु पंजरदल्लिट्टिरुव हक्कियंतॆ तडॆदिट्टुकॊंडिरबेकु. आग भयविरुवुदिल्ल. [^bmr_12_173_173_3]
+
+[^bmr_12_173_173_3]: बुद्धींद्रियग्रामं (गीता प्रॆस्/भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -872,6 +1019,11 @@ Contentment does not result from acquisition of desirable objects. Thirst is nev
 One that is not acquainted with the enjoyment a certain object affords, never feels a desire for that object. Desires arise from the actual experience of the pleasures that touch or sight, or hearing gives.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदे विषयद रसवन्नु तिळियदवनिगॆ अवन मनस्सिनल्लि अदक्कागि याव कामनॆगळु उंटागुवुदिल्ल. स्पर्श, नोडुवुदु मत्तु केळुवुदरिंदलू कामनॆगळ उत्पन्नवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न खल्वप्यरसज्ञस्य कामः क्वचन जायते।  
@@ -900,6 +1052,11 @@ One that is not acquainted with the enjoyment a certain object affords, never fe
 <details><summary>Ganguli</summary>
 
 Thou hast no idea of the taste of the wine called Varuni or of the meat of the birds called Ladwaka. There is no drink and no food more delicious than these.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु वारुणी मद्यद मत्तु लट्वाकवॆंब पक्षिय मांसद रुचियन्नु ऎंदू स्मरिसिकॊळ्ळलारॆ. एकॆंदरॆ नीनु मद्य-मांसगळन्नु सेविसुवुदिल्ल. अदरॆ अवुगळन्नु तिंदवर प्रकार इवॆरडक्किंतलू मिगिलाद पेय-भक्ष्यगळे बेरॊंदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -932,6 +1089,13 @@ Thou hast no idea of the taste of the wine called Varuni or of the meat of the b
 Thou hast no idea also, O Kasyapa, of every other superior kind of drink and food that exists among men, for thou hast never tasted it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+काश्यप! याव प्राणिगॆ याव भोजनवु प्रियवादुदु ऎन्नुवुदु निनगॆ तिळियदु. नीनु आ पदार्थगळन्नु तिन्नदे इरुवुदरिंद अवुगळ स्मरणॆयू निनगिल्ल. आदुदरिंद अवुगळ अभावद बग्गॆ दुःखवू निनगिल्ल. [^bmr_12_173_173_4]
+
+[^bmr_12_173_173_4]: भूतेषु (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यानि चान्यानि भूतेषु भक्ष्यजातानि कस्यचित्।  
@@ -957,6 +1121,11 @@ Thou hast no idea also, O Kasyapa, of every other superior kind of drink and foo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कुडियदे इरुवुदु अथवा तिन्नदे इरुवुदु, मुट्टदे इरुवुदु मत्तु नोडदे इरुवुदु  - ई नियमगळन्नु अनुसरिसुवुदु पुरुषन श्रेयस्सिगॆ कारणगळु ऎन्नुवुदरल्लि संशयवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्राशनमसंस्पर्शमसंदर्शनमेव च ।  
@@ -981,6 +1150,11 @@ Thou hast no idea also, O Kasyapa, of every other superior kind of drink and foo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कैगळिरुववरु बलिष्ठरु मत्तु धनवंतरु ऎन्नुवुदरल्लि संशयविल्ल. धनवंत मनुष्यरु मनुष्यरन्ने दासरन्नागि माडिकॊळ्ळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1012,6 +1186,11 @@ Thou hast no idea also, O Kasyapa, of every other superior kind of drink and foo
 Without doubt, therefore, not to taste, not to see, should be the vow of a man if he is to win happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनवंतरिंद दासरु वधॆ-बंधन मॊदलाद कष्टगळन्नु पुनः पुनः अनुभविसुत्तिरुत्तारॆ. हागॆ पीडितरादवरू कूड रमिसुत्तारॆ, संतोषपडुत्तारॆ मत्तु नगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वधबन्धपरिक्लेशैः क्लिश्यन्ते च पुनः पुनः।  
@@ -1035,6 +1214,11 @@ Without doubt, therefore, not to taste, not to see, should be the vow of a man i
 <details><summary>Ganguli</summary>
 
 Creatures that have hands, without doubt, become strong and earn wealth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बाहुबलवुळ्ळ, विद्यावंतराद मत्तु मनस्वी जनरु अनेक मंदि जुगुप्सित, निंद्य मत्तु पापपूर्ण वृत्तियिंदले जीविसुत्तिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1062,6 +1246,11 @@ Creatures that have hands, without doubt, become strong and earn wealth.
 Men are reduced by men to a state of servitude, and are repeatedly afflicted (at the hands of their own species) with death, imprisonment, and other tortures. Although such is their condition, yet even they (without yielding to grief) laugh and sport and indulge in merriment. Others again, though endued with might of arms, and possessed of knowledge and great energy of mind, follow censurable, sinful, and miserable professions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पापवृत्तियन्नु बिट्टु अवरु अन्य वृत्तिगळन्नु आश्रयिसलु उत्सुकरागिरुत्तारॆ. आदरॆ अवरवर प्रारब्ध कर्मगळिगनुसारवागि याव वृत्तियु अवरिगॆ नियतवागिरुवुदो अदे वृत्तियल्लि इरबेकादुदु अवरिगॆ अनिवार्यवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्सहन्ते च ते वृत्तिमन्यामप्युपसेवितुम्।  
@@ -1087,6 +1276,11 @@ Men are reduced by men to a state of servitude, and are repeatedly afflicted (at
 They seek to change such professions for other pursuits (that are more dignified) but then they are bound by their own acts (of a previous life) and by the force of Destiny.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुल्कसनागली चांडालनागली कीळु जातियल्लि हुट्टिद कारणक्कागिये प्राणपरित्याग माडलु इच्छिसुवुदिल्ल. अवनु तन्न हुट्टिन विषयदल्लि संतुष्टनागिये इरुत्तानॆ. भगवंतन मायॆयु हेगिरुवुदु ऎन्नुवुदन्नादरू नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न पुल्कसो न चाण्डाल आत्मानं त्यक्तुमिच्छति।  
@@ -1110,6 +1304,11 @@ They seek to change such professions for other pursuits (that are more dignified
 <details><summary>Ganguli</summary>
 
 The vilest man of the Pukkasa or the Chandala orders never wishes to cast off his life. He is quite contented with the order of his birth. Behold the illusion in this respect! Beholding those amongst thy species that are destitute of arms, or struck with palsy, or afflicted with other diseases, thou canst regard thyself as very happy and possessed of valuable accompaniments amongst the members of thy own order. If this thy regenerated body remains safe and sound, and free from disease, and all thy limbs remain perfect, thou art sure of never incurring any reproach amongst men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+काश्यप! लोकदल्लि कुरुडरिद्दारॆ, किवुडरिद्दारॆ, हॆळवरिद्दारॆ, कुंटरिद्दारॆ, पार्श्वहॊडॆदु ऒंदु भागवन्ने कळॆदुकॊंडिरुववरिद्दारॆ मत्तु यावागलू रोगस्थरागिरुववरिद्दारॆ. अंतह याव न्यूनतॆगळू इल्लदे नीनु सर्वांगगळिंद परिपूर्णनागिरुवॆ. जन्मदिंद ब्राह्मणत्ववु निनगॆ लभिसिदॆ. इदु निनगॆ लाभदायकवल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1144,6 +1343,11 @@ It would not behove thee, O Brahmana, to cast off thy life even if any blame, fo
 It is not meet that thou shouldst throw away thy life! If, O regenerate one, thou listen to me and place credence on my words, thou wilt then obtain the highest reward of the religion inculcated in the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण! निन्न देहवु निरातंकवू निरामयवू आगिदॆ. निन्न अंगगळु समग्रवागिवॆ. लोकवू निन्नन्नु धिक्करिसुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि ब्राह्मण देहस्ते निरातङ्को निरामयः।  
@@ -1163,6 +1367,11 @@ It is not meet that thou shouldst throw away thy life! If, O regenerate one, tho
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विप्रर्षे! जातिभ्रंशकवाद सत्यवाद याव कळंकवू निनगिल्ल. आदुदरिंद धर्मकार्यगळन्नु माडलु ऎद्देळु. आत्महत्यॆयु निनगॆ योग्यवल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1192,6 +1401,11 @@ It is not meet that thou shouldst throw away thy life! If, O regenerate one, tho
 <details><summary>Ganguli</summary>
 
 Do thou set thyself to Vedic studies, and duly maintain thy sacred fire, and observe truth, and self-restraint, and charity. Never compare thyself boastfully with another.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! नीनेनादरू नन्न मातन्नु केळुवुदादरॆ मत्तु नन्न मातिनल्लि श्रद्धॆयिडुवुदादरॆ, वेदोक्त धर्मद मुख्य फलवन्ने पडॆदुकॊळ्ळुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1224,6 +1438,11 @@ Do thou set thyself to Vedic studies, and duly maintain thy sacred fire, and obs
 They who, by devoting themselves to the study of the Vedas, become competent for performing sacrifices for themselves and others, have no need to indulge in any kind of regret or fear any kind of evil.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु अप्रमत्तनागिद्दुकॊंडु स्वाध्याय मत्तु अग्निसंस्कारगळन्नु अनुसरिसु. सत्य, दम, दानगळन्नु आचरिसु मत्तु यारॊंदिगू स्पर्धिसबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वाध्यायमग्निसंस्कारमप्रमत्तोऽनुपालय ।  
@@ -1244,6 +1463,11 @@ They who, by devoting themselves to the study of the Vedas, become competent for
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नंतॆये चॆन्नागि अध्ययन माडि यज्ञ-याजनगळल्लि निरतराद ब्राह्मणरु याव कारणदिंद दुःखपडुत्तारॆ? प्राणपरित्यागवॆंब अशुभकार्यवन्नु एकॆ चिंतिसुत्तारॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1278,6 +1502,11 @@ They who, by devoting themselves to the study of the Vedas, become competent for
 They that are born under an auspicious constellation on an auspicious lunation and at an auspicious hour, strive their best for performing sacrifices, practising charity, and procreating children, and desiring to pass their time cheerfully in those acts, at last win very great happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒळ्ळॆय नक्षत्र. शुभतिथि, मत्तु ऒळ्ळॆय मुहूर्तदल्लि हुट्टिदवरु यज्ञ-याजनगळन्नु बयसि महा सुखवन्नु पडॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत जाताः सुनक्षत्रे सुतिथौ सुमुहूर्तजाः।  
@@ -1306,6 +1535,11 @@ They that are born under an auspicious constellation on an auspicious lunation a
 <details><summary>Ganguli</summary>
 
 They, on the other hand, that are born under evil constellations, inauspicious lunations, and at evil hours, become destitute of sacrifices and progeny and at last fall into the Asura order. In my former life I had much useless learning. I always sought for reasons and had very little faith.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+असुरनक्षत्रदल्लि, दूषित तिथियल्लि, मत्तु अशुभ मुहूर्तदल्लि हुट्टिरुव कॆलवरु यज्ञमाडदे मक्कळन्नु पडॆदुकॊळ्ळदे अवसानानंतरदल्लि असुरी योनिगळल्लि हुट्टुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1344,6 +1578,11 @@ They, on the other hand, that are born under evil constellations, inauspicious l
 I was a slanderer of the Vedas. I was destitute of the (fourfold) objects of life, and was devoted to that science of argumentation which is based upon ocular or tangible proofs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदिन जन्मदल्लि नानु ओर्व पंडितनागिद्दॆ. कुतर्कगळन्नु बळसि वेदगळन्नु निंदिसुत्तिद्दॆ. प्रत्यक्षप्रमाणवन्ने आधरिसि निरर्थक तर्कविद्यॆयल्लि ननगॆ हॆच्चिन अनुरागवित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमासं पण्डितको हैतुको वेदनिन्दकः।  
@@ -1374,6 +1613,11 @@ I was a slanderer of the Vedas. I was destitute of the (fourfold) objects of lif
 I used to utter words based on (plausible) reasons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विद्वत्सभॆगळल्लि नानु युक्तियुक्तमातुगळन्नु तर्कबद्धवागि हेळि इतर द्विजरु श्रद्धापूर्वकवागि वेदवाक्यगळन्नु विचारमाडुत्तिद्दरॆ अवरन्नु खंडिसुत्तिद्दॆनु मत्तु निंदिसुत्तिद्दॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हेतुवादान् प्रवदिता वक्ता संसत्सु हेतुमत्।  
@@ -1398,6 +1642,11 @@ I used to utter words based on (plausible) reasons.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विज! नानु नास्तिकनागिद्दॆ मत्तु ऎल्लवन्नू संशयदिंदले काणुत्तिद्दॆ. मूर्खने आगिद्दरू नानॊब्ब महापंडितनॆंब दुरभिमानवित्तु. अदर फलवागिये ईग ननगॆ ई नरिय जन्मवुंटागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1433,6 +1682,11 @@ I used to utter words based on (plausible) reasons.
 <details><summary>Ganguli</summary>
 
 Indeed, in assemblies, I always spoke of reasons (and never faith).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरियागिरुव नानु हगलु-रात्रि नूरारु दिनगळु अनवरतवागि साधनॆ माडिदरू पापगळन्नु कळॆदुकॊंडु मनुष्यजन्मवन्नु मुंदॆ यावागलादरू पडॆदुकॊळ्ळुत्तेनॆये?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1471,6 +1725,11 @@ Indeed, in assemblies, I always spoke of reasons (and never faith).
 I used to speak irreverently of the declarations of the Srutis and address Brahmanas in domineering tones. I was an unbeliever, skeptical of everything, and though really ignorant, proud of my learning. This status of a jackal that I have obtained in this life is the consequence, O regenerate one, of those sins of mine! If even after hundreds of days and nights I that am a jackal can once again obtain the status of humanity, I shall then pass my life in contentment, heedful of the true objects of existence, and engaged in sacrifices and gifts. I shall then know what should be known, and avoid what should be avoided!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुंदेनादरू नानु मनुष्यनागि हुट्टिदरॆ संतुष्टनागिरुत्तेनॆ. अप्रमत्तनागिरुत्तेनॆ. यज्ञ-दान-तपस्सिनल्लि निरतनागिरुत्तेनॆ. यावुदन्नु तिळियबेको अदन्नु तिळिदुकॊळ्ळुत्तेनॆ. त्यागमाडबेकादुदन्नु त्यागमाडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संतुष्टश्चाप्रमत्तश्च यज्ञदानतपोरतिः ।  
@@ -1496,6 +1755,11 @@ I used to speak irreverently of the declarations of the Srutis and address Brahm
 Thus addressed, the ascetic Kasyapa, rising up, said, 'O, thou art certainly possessed of knowledge and great intelligence! I am really surprised at all this!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग मुनि काश्यप मेलॆद्दु हेळिदनु: “अत्याश्चर्य! नीनु मातनाडुवुदरल्लि कुशलनागिरुवॆ मत्तु बुद्धिवंतनू आगिरुवॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स मुनिरुत्थाय काश्यपस्तमुवाच ह।  
@@ -1519,6 +1783,11 @@ Thus addressed, the ascetic Kasyapa, rising up, said, 'O, thou art certainly pos
 <details><summary>Ganguli</summary>
 
 With eyes whose vision was extended by knowledge, the Brahmana then beheld that being who had addressed him to be Indra, chief of the gods and the lord of Sachi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि आ विप्रनु तन्न ज्ञानचक्षुविनिंद दीर्घवागि नरियन्नु नोडिदनु. आग अवनु अल्लि देवतॆगळ इंद्र देव शचीपतियन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1551,6 +1820,11 @@ With eyes whose vision was extended by knowledge, the Brahmana then beheld that 
 Kasyapa then worshipped that god having the best of steeds for the animal that bore him. Receiving afterwards the god's permission, the Brahmana returned to his abode.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग काश्यपनु हरिवाहननन्नु पूजिसि, अवन अनुज्ञॆयन्नु पडॆदु तन्न आश्रमवन्नु प्रवेशिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सम्पूजयामास काश्यपो हरिवाहनम्।  
@@ -1560,6 +1834,11 @@ Kasyapa then worshipped that god having the best of steeds for the animal that b
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर काश्यपने इन्द्रदेवका पूजन किया और उनकी आज्ञा लेकर वे पुनः अपने घरको लौट गये॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि सृगालकाश्यपसंवाद ऎन्नुव नूराऎप्पत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

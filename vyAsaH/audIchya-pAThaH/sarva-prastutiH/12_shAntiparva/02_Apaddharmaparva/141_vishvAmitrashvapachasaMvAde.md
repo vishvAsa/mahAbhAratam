@@ -14,6 +14,11 @@ title_full = "141 ‘ब्राह्मण भयंकर संकटका
 
 ‘ब्राह्मण भयंकर संकटकालमें किस तरह जीवन-निर्वाह करे’ इस विषयमें विश्वामित्र मुनि और चाण्डालका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भयंकर संकटकालदल्लि ब्राह्मणनु हेगॆ जीवन निर्वहणॆ माडबेकु ऎन्नुवुदर कुरितु विश्वामित्र-चांडालर संवाद (1-94).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "141 ‘ब्राह्मण भयंकर संकटका
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'When the high righteousness suffers decay and is transgressed by all, when unrighteousness becomes righteousness, and righteousness assumes the form of its reverse, when all wholesome restraints disappear, and all truths in respect of righteousness are disturbed and confounded, when people are oppressed by kings and robbers, when men of all the four modes of life become stupefied in respect of their duties, and all acts lose their merit, when men see cause of fear on every direction in consequence of lust and covetousness and folly, when all creatures cease to trust one another, when they slay one another by deceitful means and deceive one another in their mutual dealings, when houses are burnt down throughout the country, when the Brahmanas become exceedingly afflicted, when the clouds do not pour a drop of rain, when every one's hand is turned against every one's neighbour, when all the necessaries of life fall under the power of robbers, when, indeed, such a season of terrible distress sets in, by what means should a Brahmana live who is unwilling to cast off compassion and his children?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “विशांपते! भारत! पार्थिव! ऎल्लरू धर्मवन्नु उल्लंघिसुत्तिरुवुदरिंद धर्मवु क्षीणिसुत्तिरुवाग, अधर्मवन्नु धर्मवॆंदू धर्मवन्नु अधर्मवॆंदू जनरु तिळिदुकॊंडिरुवाग, ऎल्ल कट्टुपाडुगळू ऒडॆदुहोदाग, धर्मद निश्चयवु डोलायमानवागुवाग, जनरु राज मत्तु कळ्ळरिंद पीडितरादाग, ऎल्ल आश्रमगळल्लिरुववरू मूढरागि कर्मगळिंद लुप्तरादाग, काम-मोह-लोभगळिंद भयवे काणिसिकॊंडाग, ऎल्लरल्लियू अविश्वासवे इद्दाग मत्तु नित्यवू भीतियिरुवाग, जनरु मोसदिंद कॊल्लुत्तिरुवाग मत्तु परस्पररन्नु वंचिसुत्तिरुवाग, देशदल्लॆल्ला बॆंकियु सुडुत्तिरुवाग, ब्राह्मणरु पीडितरागिरुवाग, मळॆयु सुरियदे इरुवाग मत्तु मिथ्य भेदगळु उंटादाग, ऎल्लॆल्लियू दस्युगळे तुंबिकॊंडाग मत्तु भूमिय मेलॆ उपजीवनवन्नु माडुवुदे कष्टवादाग, अंथह अधम समयदल्लि ब्राह्मणनु याव उपायदिंद जीवनिर्वहणॆयन्नु माडबेकु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -79,6 +89,11 @@ _युधिष्ठिरने पूछा—_ प्रजानाथ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! पितामह! इंथह आपत्तिनल्लि सिलुकिकॊंड ब्राह्मणनु दयावशनागि तन्न पुत्र-पौत्ररन्नु परित्यजिसलारदे इद्दाग अवनु हेगॆ जीवनवन्नु नडॆसबेकु? इदन्नु ननगॆ हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतितिक्षुः पुत्रपौत्राननुक्रोशान् नराधिप ।  
@@ -107,6 +122,11 @@ _युधिष्ठिरने पूछा—_ प्रजानाथ! �
 <details><summary>Ganguli</summary>
 
 How, indeed, should a Brahmana maintain himself at such a time? Tell me this, O grandsire! How also should the king live at such a time when sinfulness overtakes the world?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! लोकवु कलुषितगॊंडाग, अर्थ मत्तु धर्मगळु क्षीणिसदंतॆ राजनु हेगॆ नडॆदुकॊळ्ळबेकु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -141,6 +161,11 @@ How, O scorcher of foes, should the king live so that he might not fall away fro
 "Bhishma said, 'O mighty-armed one, the peace and prosperity of subjects, sufficiency and seasonableness of rain, disease, death and other fears, are all dependent on the king. I have no doubt also in this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “महाराज! प्रजॆगळ योगक्षेम, उत्तम मळॆ, व्याधि, मृत्यु मत्तु भय इवॆल्लवक्कॆ मुख्य कारणनु राजने आगिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजमूला महाबाहो योगक्षेमसुवृष्टयः ।  
@@ -171,6 +196,11 @@ _भीष्मजीने कहा—_ महाबाहो! प्रज�
 O bull of Bharata's race, that Krita, Treta, Dwapara, and Kali, as regards their setting in, are all dependent on the king's conduct.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! कृत, त्रेता, द्वापर मत्तु कलि ई ऎल्ल युगगळिगू राजने मूल ऎन्नुवुदरल्लि ननगॆ संशयवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतं त्रेतां द्वापरं च कलिश्च भरतर्षभ।  
@@ -196,6 +226,11 @@ O bull of Bharata's race, that Krita, Treta, Dwapara, and Kali, as regards their
 When such a season of misery as has been described by thee sets in, the righteous should support life by the aid of judgment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजॆगळल्लि दोषकारकवाद इंथह कालवु बंदाग विज्ञानबलवन्नु उपयोगिसि जीवनवन्नु निर्वहिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्त्वभ्यागते काले प्रजानां दोषकारके।  
@@ -219,6 +254,11 @@ When such a season of misery as has been described by thee sets in, the righteou
 <details><summary>Ganguli</summary>
 
 In this connection is cited the old story of the discourse between Viswamitra and the Chandala in a hamlet inhabited by Chandalas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद चांडालन मनॆयल्लि विश्वामित्र मत्तु चांडालन नडुवॆ नडॆद संवादवन्नु उदाहरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -251,6 +291,13 @@ In this connection is cited the old story of the discourse between Viswamitra an
 Towards the end of Treta and the beginning of Dwapara, a frightful drought occurred, extending over twelve years, in consequence of what the gods had ordained. At that time which was the end of Treta and the commencement of Dwapara, when the period came for many creatures superannuated by age to lay down their lives, the thousand-eyed deity of heaven poured no rain. The planet Vrihaspati began to move in a retrograde course, and Soma abandoning his own orbit, receded towards the south.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हिंदॆ दैवविधिक्रमदंतॆ त्रेत मत्तु द्वापरगळ संधियल्लि हन्नॆरडु वर्षगळ घोर आनावृष्टि[^bmr_12_139_139_1]यु उंटायितु.
+
+[^bmr_12_139_139_1]: बरगाल .
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रेताद्वापरयोः संधौ तदा दैवविधिक्रमात्।  
@@ -276,6 +323,11 @@ Towards the end of Treta and the beginning of Dwapara, a frightful drought occur
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+त्रेतायुगवु मुगियुत्तिरुवाग मत्तु द्वापर युगवु कालिडुत्तिरुवाग, प्रजॆगळ संख्यॆयु हॆच्चागित्तु मत्तु युगांतवु समीपिसित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजानामतिवृद्धानां युगान्ते समुपस्थिते ।  
@@ -299,6 +351,11 @@ Towards the end of Treta and the beginning of Dwapara, a frightful drought occur
 <details><summary>Ganguli</summary>
 
 Not even could a dew-drop be seen, what need then be said of clouds gathering together?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सहस्राक्षनु मळॆसुरिसलिल्ल. गुरुवु वक्रियादनु. चंद्रनु विकृतनागि दक्षिणमार्गदल्लि हॊरटु होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -337,6 +394,11 @@ Not even could a dew-drop be seen, what need then be said of clouds gathering to
 The rivers all shrank into narrow streamlets. Everywhere lakes and wells and springs disappeared and lost their beauty in consequence of that order of things which the gods brought about.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बॆळगिन मंजू इरलिल्ल, मोडगळु ऎल्लिंद उत्पन्नवागुत्तिद्दवु? नदिगळु बत्तिहोगिद्दवु मत्तु ऎष्टो नदिगळु अदृश्यवागिबिट्टिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नावश्यायोऽपि तत्राभूत् कुत एवाभ्रजातयः।  
@@ -369,6 +431,11 @@ Water having become scarce, the places set up by charity for its distribution be
 The Brahmanas abstained from sacrifices and recitation of the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सरोवरगळु, नदिगळु, बाविगळु मत्तु कारंजिगळु दैवद कारणदिंद अथवा स्वाभाविक अनावृष्टियिंद नीरिल्लदे काणुत्तले इरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरांसि सरितश्चैव कूपाः प्रस्रवणानि च।  
@@ -394,6 +461,11 @@ The Brahmanas abstained from sacrifices and recitation of the Vedas.
 <details><summary>Ganguli</summary>
 
 They no longer uttered Vashats and performed other propitiatory rites.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सण्ण सण्ण जलाशयगळु ऒणगिहोदवु. पानीयशालॆगळु मुच्चल्पट्टवु. यज्ञ-स्वाध्यायगळु निंतुहोदवु. वषट्कार-मंगलकार्यगळु इल्लवादवु. कृषि मत्तु गोरक्षॆगळु निंतुबिट्टवु. संतॆ-मारुकट्टॆगळु निंतुहोदवु. कूटसमारंभगळु निंतुहोदवु. महोत्सवगळु नष्टवादवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -425,6 +497,11 @@ They no longer uttered Vashats and performed other propitiatory rites.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अस्थिगळ राशिगळु काणिसिकॊंडवु. जनरल्लि हाहाकारवुंटायितु. नगरगळु शून्यवादवु मत्तु ग्रामनिवेशनगळु सुट्टुहोदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्थिसंचयसंकीर्णा महाभूतरवाकुला ।  
@@ -448,6 +525,11 @@ They no longer uttered Vashats and performed other propitiatory rites.
 <details><summary>Ganguli</summary>
 
 Agriculture and keep of cattle were given up.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवॆडॆ कळ्ळकाकरिंद, कॆलवॆडॆ शस्त्रगळिंद मत्तु इन्नु कॆलवॆडॆ राजरिंद पीडितराद जनर परस्पर भयदिंद भूमियु निर्जनगॊंडु शून्यवागिबिट्टित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -481,6 +563,11 @@ Agriculture and keep of cattle were given up.
 Markets and shops were abandoned.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दैवसंकल्पगळु हॊरटु होगि वृद्ध-बालकरु इल्लदंतागि मत्तु गोवुगळु-कुरिगळु मत्तु ऎम्मॆगळु इल्लवंतागि प्राणिगळु हसिवॆयिंद परस्पररन्नु संहरिसतॊडगिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गतदैवतसंस्थाना वृद्धबालविनाकृता ।  
@@ -512,6 +599,13 @@ Markets and shops were abandoned.
 Stakes for tethering sacrificial animals disappeared. People no longer collected diverse kinds of articles for sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्ररु हतरागिद्दरु. रक्षकरू हतरागिद्दरु. औषधिसंचयगळू नष्टवागिद्दवु. आग वसुधॆयु नरर हाहाकारदिंद तुंबिहोगित्तु. [^bmr_12_139_139_2]
+
+[^bmr_12_139_139_2]: सर्वभूतरुतप्राया ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतविप्रा हतारक्षा प्रणष्टौषधिसंचया ।  
@@ -540,6 +634,11 @@ Stakes for tethering sacrificial animals disappeared. People no longer collected
 <details><summary>Ganguli</summary>
 
 All festivals and amusements perished. Everywhere heaps of bones were visible and every place resounded with the shrill cries and yells of fierce creatures. The cities and towns of the earth became empty of inhabitants. Villages and hamlets were burnt down. Some afflicted by robbers, some by weapons, and some by bad kings, and in fear of one another, began to fly away. Temples and places of worship became desolate. They that were aged were forcibly turned out of their houses. Kine and goats and sheep and buffaloes fought (for food) and perished in large numbers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! इंतह भयंकर समयदल्लि धर्मवु क्षीणिसुत्तिरलु हसिवॆयिंद पीडितराद मनुष्यरु परस्पररन्ने तिन्नतॊडगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -573,6 +672,11 @@ All festivals and amusements perished. Everywhere heaps of bones were visible an
 The Brahmanas began to die on all sides. Protection was at an end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु नियमगळन्नु त्यजिसि, अग्निदेवतॆयन्नु परित्यजिसि, आश्रमगळन्नु परित्यजिसि अल्लल्लि ओड तॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषयो नियमांस्त्यक्त्वा परित्यज्याग्निदेवताः ।  
@@ -592,6 +696,13 @@ The Brahmanas began to die on all sides. Protection was at an end.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनिकेतन[^bmr_12_139_139_3] भगवान् महर्षि विश्वामित्रनू कूड हसिवॆयिंद पीडितनागि ऎल्लकडॆ ओडुत्तिद्दनु.
+
+[^bmr_12_139_139_3]: गुरुते सिगदंतागिद्द?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -638,6 +749,13 @@ Herbs and plants were dried up.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ अवनु परितपिसुत्ता वनदल्लि प्राणिगळन्नु कॊल्लुव हिंसक चांडालर बसदियन्नु हेगो तलुपिदनु. [^bmr_12_139_139_4]
+
+[^bmr_12_139_139_4]: गीता प्रॆस् नल्लि इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: त्यक्त्वा दारांश्च पुत्रांश्च कस्मिंश्च जनसंसधि।   भक्ष्याभक्ष्यसमो भूत्वा निरग्निरनिकेतनः।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कदाचित् परिपतन् श्वपचानां निवेशनम्।  
@@ -669,6 +787,11 @@ Herbs and plants were dried up.
 The earth became shorn of all her beauty and exceedingly awful like the trees in a crematorium.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि ऒडॆद मडकॆगळु हरडिकॊंडिद्दवु. नायिय चर्मगळन्नु सुलियुव उपकरणगळिद्दवु. हंदि मत्तु कत्तॆगळ ऎलुबुगळु मत्तु तलॆबुरुडॆगळु हरडिकॊंडिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विभिन्नकलशाकीर्णं श्वचर्मच्छेदनायुतम् ।  
@@ -692,6 +815,11 @@ The earth became shorn of all her beauty and exceedingly awful like the trees in
 <details><summary>Ganguli</summary>
 
 In that period of terror, when righteousness was nowhere, O Yudhishthira, men in hunger lost their senses and began to eat one another.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मृतर शरीरगळिंद कळचिद वस्त्रगळन्नु ऎल्लॆल्लियू हरडलागित्तु. मत्तु आ शवगळिंद तॆगॆदिद्द हूमालॆगळिंदलू अलंकरिसलागित्तु. चांडालर मनॆगळु सर्पगळ पॊरॆगळिंदलू विभूषितगॊंडिद्दवु मत्तु चित्रितवागिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -739,6 +867,11 @@ In that period of terror, when righteousness was nowhere, O Yudhishthira, men in
 The very Rishis, giving up their vows and abandoning their fires and deities, and deserting their retreats in woods, began to wander hither and thither (in search of food).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिद्द यावुदो देवालयदिंद गूबॆय कूगु केळिबरुत्तित्तु. लोहद पात्रॆगळन्नु जोडिसिडलागित्तु. नायिगळ हिंडुगळु मनॆगळल्लि सेरिकॊंडिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उलूकपक्षिध्वनिभिर्देवतायतनैर्वृतम् ।  
@@ -764,6 +897,11 @@ The very Rishis, giving up their vows and abandoning their fires and deities, an
 The holy and great Rishi Viswamitra, possessed of great intelligence, wandered homeless and afflicted with hunger. Leaving his wife and son in some place of shelter, the Rishi wandered, fireless and homeless, and regardless of food clean and unclean. One day he came upon a hamlet, in the midst of a forest, inhabited by cruel hunters addicted to the slaughter of living creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ बसदियन्नु प्रवेशिसि हसिवॆयिंद पीडितनागिद्द गाधिय पुत्र महानृषियु आहारवन्नु हुडुकुत्ता परम यत्नवन्नु माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् प्रविश्य क्षुधाविष्टो विश्वामित्रो महानृषिः।  
@@ -783,6 +921,11 @@ The holy and great Rishi Viswamitra, possessed of great intelligence, wandered h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भिक्षॆबेडुत्तिद्द कौशिकनिगॆ अल्लि मांसवागली, अन्नवागली, फल-मूलगळागली दॊरकलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -809,6 +952,11 @@ The holy and great Rishi Viswamitra, possessed of great intelligence, wandered h
 The little hamlet abounded with broken jars and pots made of earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अय्यो! ऎंतह कष्टवु बंदॊदगितु?” ऎंदु योचिसुत्ता कौशिकनु दौर्बल्यद कारणदिंद आ चांडालर बसदियल्लिये नॆलद मेलॆ बिद्दुबिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो कृच्छ्रं मया प्राप्तमिति निश्चित्य कौशिकः।  
@@ -832,6 +980,11 @@ The little hamlet abounded with broken jars and pots made of earth.
 <details><summary>Ganguli</summary>
 
 Dog-skins were spread here and there. Bones and skulls, gathered in heaps, of boars and asses, lay in different places. Cloths stripped from the dead lay here and there, and the huts were adorned with garlands of used up flowers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिवसत्तम! “ननगॆ हेगॆ ऒळितागबहुदु? हेगॆ वृथा नन्न मृत्युवागबारदु?” ऎंदु अवनु योचिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -862,6 +1015,11 @@ Dog-skins were spread here and there. Bones and skulls, gathered in heaps, of bo
 <details><summary>Ganguli</summary>
 
 Many of the habitations again were filled with sloughs cast off by snakes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अष्टरल्लिये अवनु चांडालन मनॆयल्लि आगष्टे शस्त्रदिंद कॊंदिद्द नायिय मॊणकालिन भागद ऒंदु दॊड्ड तुंडु बिद्दुदन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -900,6 +1058,11 @@ Many of the habitations again were filled with sloughs cast off by snakes.
 The place resounded with the loud crowing of cocks and hens and the dissonant bray of asses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ई मांसवन्नु इल्लिंद कद्दुकॊंडु होगुत्तेनॆ एकॆंदरॆ ई समयदल्लि नन्न प्राणगळन्नु रक्षिसिकॊळ्ळलु बेरॆ याव उपायवू इल्लवागिदॆ” ऎंदु अवनु योचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चिन्तयामास तदा स्तैन्यं कार्यमितो मया।  
@@ -923,6 +1086,11 @@ The place resounded with the loud crowing of cocks and hens and the dissonant br
 <details><summary>Ganguli</summary>
 
 Here and there the inhabitants disputed with one another, uttering harsh words in shrill voices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“आपत्कालदल्लि प्राणरक्षणॆगागि ब्राह्मणनिगॆ श्रेष्ठ, समान मत्तु हीन मनुष्यर मनॆयिंद कळ्ळतन माडुवुदु उचितवे आगिदॆ. इदु शास्त्रद निश्चित विधान.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -956,6 +1124,11 @@ Here and there the inhabitants disputed with one another, uttering harsh words i
 Here and there were temples of gods bearing devices of owls and other birds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु हीन पुरुषन मनॆयिंद भक्ष्य पदार्थवन्नु कदियबेकु. अदरिंद अवन उद्देशवु पूर्णवागदे इद्दरॆ समान व्यक्तिय मनॆयिंद वस्तुवन्नु कदियबेकु. अल्लियू कूड अभीष्टसिद्धियागदे इद्दरॆ तनगिंतलू विशिष्ठ धर्मात्म पुरुषनल्लिंद अवनु खाद्य वस्तुवन्नु अपहरिसबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हीनादादेयमादौ स्यात् समानात् तदनन्तरम्।  
@@ -985,6 +1158,11 @@ Here and there were temples of gods bearing devices of owls and other birds.
 <details><summary>Ganguli</summary>
 
 Resounding with the tinkle of iron bells, the hamlet abounded with canine packs standing or lying on every side.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद ई चांडलर मनॆयिंद ई नायिय मांसवन्नु कद्देबिडुत्तेनॆ. इल्लि यारिंदलादरू दानवन्नु केळि पडॆयुवुदक्किंत हॆच्चिन दोषवु ई कदियुवुदरिंद ननगॆ काणुत्तिल्ल. आदुदरिंद अवश्यवागि इदन्नु अपहरिसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1017,6 +1195,11 @@ Resounding with the tinkle of iron bells, the hamlet abounded with canine packs 
 The great Rishi Viswamitra, urged by pangs of hunger and engaged in search after food, entered that hamlet and endeavoured his best to find something to eat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ई निश्चयवन्नु माडि महामुनि विश्वामित्रनु  चांडालरु वासिसुत्तिद्द अदे स्थानदल्लिये मलगिकॊंडुबिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतां बुद्धिं समास्थाय विश्वामित्रो महामुनिः।  
@@ -1040,6 +1223,11 @@ The great Rishi Viswamitra, urged by pangs of hunger and engaged in search after
 <details><summary>Ganguli</summary>
 
 Though the son of Kusika begged repeatedly, yet he failed to obtain any meat or rice or fruit or root or any other kind of food.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गाढ अंधकारयुक्त रात्रियागलु मत्तु चांडलर बसदिय ऎल्लरू निद्रिसुत्तिरलु भगवान् विश्वामित्रनु मॆल्लने ऎद्दु आ चांडालन मनॆयन्नु प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1073,6 +1261,11 @@ Though the son of Kusika begged repeatedly, yet he failed to obtain any meat or 
 He then, exclaiming, 'Alas, great is the distress that has overtaken me!' fell down from weakness in that hamlet of the Chandalas. The sage began to reflect, saying to himself, 'What is best for me to do now?' Indeed, O best of kings, the thought that occupied him was of the means by which he could avoid immediate death. He beheld, O king, a large piece of flesh, of a dog that had recently been slain with a weapon, spread on the floor of a Chandala's hut. The sage reflected and arrived at the conclusion that he should steal that meat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मलगिद्दंतॆ तोरुत्तिद्द चांडालन कण्णुगळु कॊळॆयिंद मुच्चिकॊंडिद्दवु. आदरॆ अवनु ऎच्चॆत्तिद्दनु. नोडलु भयानकनागिद्द स्वभावतः क्रूरियागि काणुत्तिद्द अवनु ऒळगॆ बंद मुनियन्नु नोडि गडसु स्वरदल्लि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सुप्त इव चाण्डालः श्लेष्मापिहितलोचनः।  
@@ -1103,6 +1296,11 @@ He then, exclaiming, 'Alas, great is the distress that has overtaken me!' fell d
 <details><summary>Ganguli</summary>
 
 And he said unto himself, 'I have no means now of sustaining life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“अरे! चांडालर मनॆगळल्लि ऎल्लरू मलगिबिट्टिद्दारॆ. मत्तॆ यारु इल्लि बंदु नायिय मांसवन्नु कदियुव यत्नवन्नु माडुत्तिद्दानॆ? नानु ऎच्चॆत्तिद्देनॆ. निद्रॆमाडुत्तिल्ल. ईग नीनु हतनादंतॆये!” अवन मातन्नु केळि भयदिंद गाबरिगॊंड विश्वामित्रनु तानु माडुत्तिरुव कॆलसदिंद उद्विग्ननागि “नानु विश्वामित्र!” ऎंदु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1171,6 +1369,13 @@ _चाण्डालने कहा—_ अरे! चाण्डालो�
 Theft is allowable in a season of distress for even an eminent person.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भावितात्म महर्षिय आ मातन्नु केळि चांडालनु गाबरिगॊंडु कूडले हासिगॆयिंद मेलॆद्दु ऋषिय बळि होदनु. [^bmr_12_139_139_5]
+
+[^bmr_12_139_139_5]: इदक्कॆ मॊदलु गीता प्रॆस् नल्लि ई ऒंदु अधिक श्लोकविदॆ: विश्वामित्रोऽहमायुष्मन्नागतोऽहं बुभुक्षितः।   मा वधीर्मम सद्बुद्धे यदि सम्यक् प्रपश्यसि।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चाण्डालस्तद् वचः श्रुत्वा महर्षेर्भावितात्मनः।  
@@ -1194,6 +1399,11 @@ Theft is allowable in a season of distress for even an eminent person.
 <details><summary>Ganguli</summary>
 
 It will not detract from his glory. Even a Brahmana for saving his life may do it. This is certain. In the first place one should steal from a low person. Failing such a person one may steal from one's equal. Failing an equal, one may steal from even an eminent and righteous man. I shall then, at this time when my life itself is ebbing away, steal this meat. I do not see demerit in such theft. I shall, therefore, rob this haunch of dog's meat.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु आदरदॊंदिगॆ कैमुगिदु कण्णीरु सुरिसुत्ता कौशिकनिगॆ इंतॆंदनु: “ब्रह्मन्! ई रात्रियल्लि इल्लि नीनु एनु माडुत्तिरुवॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1230,6 +1440,11 @@ Of disagreeable visage, he said these harsh words in a broken and dissonant voic
 "The Chandala said, 'Who is there, engaged in undoing the latch? The whole Chandala hamlet is asleep. I, however, am awake and not asleep. Whoever thou art, thou art about to be slain.' These were the harsh words that greeted the sage's ears. Filled with fear, his face crimson with blushes of shame, and his heart agitated by anxiety caused by that act of theft which he had attempted, he answered, saying, 'O thou that art blest with a long life, I am Viswamitra. I have come here oppressed by the pangs of hunger. O thou of righteous understanding, do not slay me, if thy sight be clear.' Hearing these words of that great Rishi of cleansed soul, the Chandala rose up in terror from his bed and approached the sage. Joining his palms from reverence and with eyes bathed in tears, he addressed Kusika's son, saying, 'What do you seek here in the night, O Brahmana?' Conciliating the Chandala, Viswamitra said, 'I am exceedingly hungry and about to die of starvation. I desire to take away that haunch of dog's meat. Being hungry, I have become sinful. One solicitous of food has no shame. It is hunger that is urging me to this misdeed. It is for this that I desire to take away that haunch of dog's meat. My life-breaths are languishing. Hunger has destroyed my Vedic lore. I am weak and have lost my senses. I have no scruple about clean or unclean food. Although I know that it is sinful, still I wish to take away that haunch of dog's meat.
 
 After I had filed to obtain any alms, having wandered from house to house in this your hamlet, I set my heart upon this sinful act of taking away this haunch of dog's meat. Fire is the mouth of the gods. He is also their priest. He should, therefore, take nothing save things that are pure and clean. At times, however, that great god becomes a consumer of everything.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विश्वामित्रनादरो मातंगनन्नु समाधानपडिसुत्ता हेळिदनु: “नानु हसिदिद्देनॆ. प्राणहोगुत्तिदॆ. ई नायिय मांसवन्नु कदियुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1282,6 +1497,15 @@ After I had filed to obtain any alms, having wandered from house to house in thi
 Know that I have now become even like him in that respect.' Hearing these words of the great Rishi, the Chandala answered him, saying, 'Listen to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न प्राणगळु कुसियुत्तिवॆ. हसिवॆयिंद नन्न स्मरणशक्तियु कुंठितवागुत्तिदॆ. स्वधर्मवन्नु तिळिदिद्दरू ई नायिय मांसवन्नु कदियुत्तिद्देनॆ. [^bmr_12_139_139_6] [^bmr_12_139_139_7]
+
+[^bmr_12_139_139_6]: श्रुतिर्मे ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+
+[^bmr_12_139_139_7]: इदक्कॆ मॊदलु गीता प्रॆस् नल्लि ई अधिक श्लोकार्धविदॆ: दुर्बलो नष्टसंज्ञश्च भक्ष्याभक्ष्यविवर्जितः।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवसीदन्ति मे प्राणाः श्रुतिर्मे नश्यति क्षुधा।  
@@ -1302,6 +1526,11 @@ Know that I have now become even like him in that respect.' Hearing these words 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निम्म मनॆगळल्लि सुत्ताडिदरू ननगॆ भिक्षवु दॊरॆयलिल्ल. आग ई नायिय मांसवन्नु कदियुव पापबुद्धियन्नु माडिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1335,6 +1564,13 @@ Know that I have now become even like him in that respect.' Hearing these words 
 Having heard the words of truth that I say, act in such a way that thy religious merit may not perish.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आहारवन्नु अरसुत्तिरुववनिगॆ कलुषित अहारदिंदलादरू तृप्तियादरॆ अदरल्लि दोषवेनिल्ल. ई हसिवॆय धर्मवन्नु दूषिसुत्ता नानु ई नायिय मांसवन्नु कदियुत्तिद्देनॆ.
+
+देवतॆगळ मुखनाद अग्नियु पुरोहितनु. पवित्र द्रव्यवन्ने परिग्रहिसुत्तानॆ. आ प्रभुवु हेगॆ सर्वभक्षियो हागॆ नानू कूड सर्वभक्षियागुत्तेनॆ. आदुदरिंद नीनु धर्मतः नन्नन्नु ब्राह्मणनॆंदे तिळिदुको.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निर्मुखं पुरोधाश्च देवानां शुचिषाड् विभुः ॥ ५४ ॥  
@@ -1365,6 +1601,11 @@ Having heard the words of truth that I say, act in such a way that thy religious
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग चांडालनु अवनिगॆ हेळिदनु: “महर्षे! नन्न मातन्नु केळु. अदन्नु केळि निन्न धर्मवु नष्टवागद रीतियल्लि माडु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1403,6 +1644,13 @@ Having heard the words of truth that I say, act in such a way that thy religious
 Hear, O regenerate Rishi, what I say unto thee about thy duty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नायियु प्राणिगळल्लिये अधमप्राणि ऎंदु मनीषिणरु हेळुत्तारॆ. नायिय शरीरदल्लियू मॊणकालिन भागवु अधमवादुदु. [^bmr_12_139_139_8]
+
+[^bmr_12_139_139_8]: गीता प्रॆस् नल्लि इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: धर्मं वापि विप्रर्षे शृणु यत्ते ब्रवीम्यहम्।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मं तवापि विप्रर्षे शृणु यत् ते ब्रवीम्यहम् ॥ ५६ ॥  
@@ -1437,6 +1685,11 @@ Hear, O regenerate Rishi, what I say unto thee about thy duty.
 The wise say that a dog is less clean than a jackal. The haunch, again, of a dog is a much worse part than other parts of his body. This was not wisely resolved by thee, therefore, O great Rishi, this act that is inconsistent with righteousness, this theft of what belongs to a Chandala, this theft, besides, of food that is unclean. Blessed be thou, do thou look for some other means for preserving thy life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महर्षे! निन्न ई निश्चयवु सरियादुदल्ल. चांडालन धनवन्नु, अदरल्लू विशेषवागि अभक्ष्य पदार्थवन्नु अपहरिसुवुदु धर्मदृष्टियल्लि अत्यंत निंदनीयवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेदं सम्यग् व्यवसितं महर्षे धर्मगर्हितम्।  
@@ -1460,6 +1713,11 @@ The wise say that a dog is less clean than a jackal. The haunch, again, of a dog
 <details><summary>Ganguli</summary>
 
 O great sage, let not thy penances suffer destruction in consequence of this thy strong desire for dog's meat. Knowing as thou dost the duties laid down in the scriptures, thou shouldst not do an act whose consequence is a confusion of duties.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महामुने! निन्न प्राणरक्षणॆगागि अन्य उपायवन्नु नोडिकॊळ्ळबेकु. मांसद लोभदिंद निन्न तपस्सु नाशवागबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1487,6 +1745,11 @@ O great sage, let not thy penances suffer destruction in consequence of this thy
 Do not cast off righteousness, for thou art the foremost of all persons observant of righteousness.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्ममार्गवन्नु नीनु तिळिदिद्दीयॆ. धर्मसंकरद कार्यवन्नु माडबेड. धर्मवन्नु परित्यजिसबेड. एकॆंदरॆ नीनु धर्मविदुगळल्लिये उत्तमनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानता विहितं धर्मं न कार्यो धर्मसंकरः।  
@@ -1512,6 +1775,11 @@ Do not cast off righteousness, for thou art the foremost of all persons observan
 Thus addressed, O king, the great Rishi Viswamitra, afflicted by hunger, O bull of Bharata's race, once more said, 'A long time has passed away without my having taken any food. I do not see any means again for preserving my life. One should, when one is dying, preserve one's life by any means in one's power without judging of their character.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! राजन्! चांडलनु हीगॆ हेळलु हसिवॆयिंद बळलिद्द महामुनि विश्वामित्रनु पुनः हीगॆ उत्तरिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वामित्रस्ततो राजन्नित्युक्तो भरतर्षभ ।  
@@ -1531,6 +1799,11 @@ Thus addressed, O king, the great Rishi Viswamitra, afflicted by hunger, O bull 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निराहारनागि नानु आहारवन्नु हुडुकुत्ता बहळ कालदिंद अल्लिंदिल्लिगॆ ओडुत्तिद्देनॆ. आदरॆ नन्न प्राणगळ रक्षणॆगॆ याव उपायवू दॊरकलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1555,6 +1828,11 @@ Thus addressed, O king, the great Rishi Viswamitra, afflicted by hunger, O bull 
 <details><summary>Ganguli</summary>
 
 Afterwards, when competent, one should seek the acquisition of merit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सायुत्तिरुववनु यावुदादरू विशेष कर्मदिंद मत्तु यावुदरिंदलादरू तन्न जीववन्नु उळिसिकॊंडरॆ अवनु धर्मवन्नु आचरिसलु समर्थनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1586,6 +1864,13 @@ Afterwards, when competent, one should seek the acquisition of merit.
 <details><summary>Ganguli</summary>
 
 The Kshatriyas should observe the practices of Indra. It is the duty of the Brahmanas to behave like Agni. The Vedas are fire. They constitute my strength. I shall, therefore, eat even this unclean food for appeasing my hunger. That by which life may be preserved should certainly be accomplished without scruple. Life is better than death. Living, one may acquire virtue. Solicitous of preserving my life, I desire, with the full exercise of my understanding, to eat this unclean food. Let me receive thy permission. Continuing to live I shall seek the acquisition of virtue and shall destroy by penances and by knowledge the calamities consequent on my present conduct, like the luminaries of the firmament destroying even the thickest gloom.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रन पालनारूप धर्मवु क्षत्रियर धर्म. मत्तु अग्निय सर्वभक्षित्व गुणवु ब्राह्मणर गुण. नन्न बलवु देवरूपी अग्नियु. आदुदरिंद नानु हसिवॆगागि ऎल्लवन्नू भक्षिसुत्तेनॆ. [^bmr_12_139_139_9]
+
+[^bmr_12_139_139_9]: शमयन् क्षुधाम्।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1620,6 +1905,13 @@ The Kshatriyas should observe the practices of Indra. It is the duty of the Brah
 "Viswamitra said, 'Any other kind of meat is not to be easily had during a famine like this. Besides, O Chandala, I have no wealth (wherewith to buy food). I am exceedingly hungry. I cannot move any longer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव्यावुदरिंद जीववुळियुवुदो आ कर्मगळन्नु नाचिकॊळ्ळदे माडबेकु. मरणक्किंतलू जीवितवागिरुवुदु श्रेयस्करवु. जीवविद्दरॆ धर्मवन्नु पडॆदुकॊळ्ळबहुदु. [^bmr_12_139_139_10]
+
+[^bmr_12_139_139_10]: तत्कर्तव्यमहेलया।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा यथैव जीवेद्धि तत् कर्तव्यमहेलया।  
@@ -1639,6 +1931,11 @@ The Kshatriyas should observe the practices of Indra. It is the duty of the Brah
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नानु जीवनद आकांक्षॆयन्निट्टुकॊंडु अभक्ष्य पदार्थवन्नू भक्षिसुव बुद्धिपूर्वक निश्चयवन्नु माडिद्देनॆ. अदन्नु नीनु अनुमोदिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1663,6 +1960,13 @@ The Kshatriyas should observe the practices of Indra. It is the duty of the Brah
 <details><summary>Ganguli</summary>
 
 I am utterly hopeless.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलु जीवन धर्मवन्नु आचरिसुत्तेनॆ. अनंतर महत्तम तपस्सु मत्तु विद्यॆय मूलक सूर्यचंद्ररु कत्तलॆयन्नु होगलाडिसुवंतॆ ऎल्ल अशुभकर्मगळन्नू नाशपडिसुत्तेनॆ.” [^bmr_12_139_139_11]
+
+[^bmr_12_139_139_11]: बलवंतं करिष्यामि ऎंब पाठांतरविदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1697,6 +2001,11 @@ I am utterly hopeless.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+श्वपचनु हेळिदनु: “इदन्नु तिन्नुवुदरिंद अति दॊड्ड आयुस्सेनू दॊरकुवुदिल्ल. इदरिंद प्राणशक्तियू दॊरॆयुवुदिल्ल मत्तु अमृतक्कॆ समान तृप्तियू उंटागुवुदिल्ल. आदुदरिंद नीनु बेरॆ एनन्नादरू भिक्षारूपदल्लि केळु. नायिय मांसवन्नु तिन्नुव मनस्सुमाडबारदु. द्विजरिगॆ नायियु अभक्ष्यवादुदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतत् खादन् प्राप्नुते दीर्घमायु-  
@@ -1729,6 +2038,11 @@ _चाण्डालने कहा—_ मुने! इसे खाकर 
 <details><summary>Ganguli</summary>
 
 I think that all the six kinds of taste are to be found in that piece of dog's meat.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विश्वामित्रनु हेळिदनु: “श्वपाक! दुर्भिक्षवु नडॆयुत्तिरुवाग अन्य अन्न अथवा मांसवु सुलभवागि दॊरॆयुवुदिल्ल ऎंदु ननगॆ तिळिदिदॆ. नन्नल्लि धनवू इल्ल. क्षुधार्तनागिद्देनॆ. निराश्रयनू निराशनू आगिद्देनॆ. ई नायिय मांसदिंदले ननगॆ षड्रस भोजनद आनंदवु प्राप्तवागुत्तदॆ ऎंदु ननगन्निसुत्तिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1770,6 +2084,11 @@ _विश्वामित्र बोले—_ श्वपाक! सा�
 "The Chandala said, 'Only the five kinds of five-clawed animals are clean food for Brahmanas and Kshatriyas and Vaisyas, as laid down in the scriptures. Do not set thy heart upon what is unclean (for thee).'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्वपचनु हेळिदनु: “ब्राह्मण, क्षत्रिय मत्तु वैश्यरिगॆ ऐदु उगुरिरुव ऐदु प्राणिगळु आपत्कालदल्लि भक्ष्ययोग्यवॆंदु हेळिद्दारॆ. शास्त्रद प्रमाणवन्नु स्वीकरिसुवॆयादरॆ नीनु अभक्ष्य पदार्थद कडॆ मनगॊडबारदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्च पञ्चनखा भक्ष्या ब्रह्मक्षत्रस्य वै विशः।  
@@ -1805,6 +2124,11 @@ _चाण्डालने कहा—_ ब्राह्मण, क्ष�
 "Viswamitra said, 'The great Rishi Agastya, while hungry, ate up the Asura named Vatapi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विश्वामित्रनु हेळिदनु: “हसिदिद्द अगस्त्यनु वातापि ऎंब हॆसरिन असुरनन्नु तिंदिद्दनु. नानादरो हसिवॆयिंद महा आपत्तिनल्लि सिलुकिकॊंडिद्देनॆ. आदुदरिंद नायिय मॊणकालन्नु नानु अवश्यवागि तिन्नुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अगस्त्येनासुरो जग्धो वातापिः क्षुधितेन वै।  
@@ -1829,6 +2153,11 @@ _विश्वामित्र बोले—_ भूखे हुए म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्वपचनु हेळिदनु: “नीनु अन्य भिक्षॆयन्नु तॆगॆदुकॊंडु होगु. हीगॆ माडबारदु. बेकादरॆ ई नायिय मॊणकालन्नु तॆगॆदुकॊंडु होगु. आदरॆ इदन्नु भक्षिसबारदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1859,6 +2188,11 @@ _चाण्डालने कहा—_ मुने! आप दूसरी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विश्वामित्रनु हेळिदनु: “शिष्टरे धर्मक्कॆ कारणरु. नानू अवर शिष्टाचारवन्ने अनुसरिसुत्तेनॆ. आदुदरिंद ई नायिय मॊणकालन्ने पवित्र भोजनद समवॆंदू भक्षणीयवॆंदू तिळियुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1902,6 +2236,11 @@ _विश्वामित्र बोले—_ शिष्टपुरु�
 I am fallen into distress. I am hungry.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्वपचनु हेळिदनु: “असाधु पुरुषनु माडिद अनुचित कार्यवु सनातन धर्मवॆनिसिकॊळ्ळुवुदिल्ल. आदुदरिंद नीनु इल्लि अयोग्यकर्मवन्नॆसगबेड. यावुदो नॆपवन्नु हेळिकॊंडु पापवन्नॆसगलु मुंदागबेड.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असता यत् समाचीर्णं न च धर्मः सनातनः।  
@@ -1926,6 +2265,11 @@ _चाण्डालने कहा—_ किसी असाधु पु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विश्वामित्रनु हेळिदनु: “याव श्रेष्ठ ऋषिगू पातक अथवा निंदनीयवाद इंतह कर्मवन्नॆसगलु साध्यविल्ल. नायि मत्तु मृग इवॆरडू पशुगळे आदुदरिंद नन्न मतदल्लि समानवागिवॆ. आदुदरिंद नानु ई नायिय मॊणकालभागवन्नु अवश्यवागि तिन्नुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1962,6 +2306,11 @@ _विश्वामित्र बोले—_ कोई श्रेष्
 <details><summary>Ganguli</summary>
 
 I shall therefore, eat that haunch of dog's meat.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+श्वपचनु हेळिदनु: “ब्राह्मणरु प्रार्थिसिकॊंडाग ऋषि अगस्त्यनु वातापियन्नु भक्षिसिद्दनु. पापविल्लदिरुवुदे धर्मवु. ब्राह्मणनु गुरुवु. आदुदरिंद सर्वोपायगळिंद अवनन्नु मत्तु अवन धर्मवन्नु रक्षिसबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2021,6 +2370,11 @@ _चाण्डालने कहा—_ महर्षि अगस्त्
 "The Chandala said, 'It is my settled conclusion that I should endeavour my best to restrain thee from this sin. A Brahmana by doing a wicked act falls off from his high state. It is for this that I am reproving thee.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विश्वामित्रनु हेळिदनु: “ई ब्राह्मण शरीरवु नन्न मित्र. इडी जगत्तिनल्लि इदु ननगॆ अत्यंत प्रियवू आदरणीयवू आगिदॆ. इदन्नु जीवितविरिसिकॊळ्ळलु नानु ई नायिय मॊणकालिन भागवन्नु कॊंडॊय्य बयसुत्तेनॆ. आदुदरिंद इंतह हिंसाकर्मदिंद ननगॆ स्वल्पवू भयवागुत्तिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मित्रं च मे ब्राह्मणस्यायमात्मा  
@@ -2060,6 +2414,11 @@ _विश्वामित्र बोले—_ (यदि अगस्त�
 "Viswamitra said, 'Kine continue to drink, regardless of the croaking of the frogs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्वपचनु हेळिदनु: “विद्वन्! उत्तम पुरुषनु तन्न प्राणगळन्नु त्यजिसबारदादरू ऎंदू अभक्ष्यवन्नु भक्षिसुव विचारवन्नु माडबारदु. इदरिंदले अवरु तम्म सर्वकामनॆगळन्नु पूरैसिकॊळ्ळुत्तारॆ. आदुदरिंद नीनू कूड हसिवॆयिंदले उपवासद मूलक निन्न मनोकामनॆगळन्नु पूरैसिको.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामं नरा जीवितं संत्यजन्ति  
@@ -2093,6 +2452,11 @@ _चाण्डालने कहा—_ विद्वन्! अच्छ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विश्वामित्रनु हेळिदनु: “उपवासमाडि प्राणवु हॊरटुहोदरॆ नंतर एनागुत्तदॆ? इदु संशययुक्तवाद विषय. आदरॆ हीगॆ माडुवुदरिंद पुण्यकर्मगळ विनाशवागुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल. आदुदरिंद नानु जीवनरक्षणॆय नंतर पुनः प्रतिदिन व्रत मत्तु शम, दम मॊदलादवुगळल्लि तत्परनागि पापकर्मगळ प्रायश्चित्तवन्नु माडिकॊळ्ळुत्तेनॆ. ई समयदल्लंतू धर्मद मूलवाद शरीरवन्नु रक्षिसिकॊळ्ळुवुदु अवश्यकवागिदॆ. आदुदरिंद नानु ई अभक्ष्य पदार्थवन्नु तिन्नुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2128,6 +2492,11 @@ _विश्वामित्र बोले—_ यदि उपवास �
 Thou canst lay no claim to what constitutes righteousness (and what not).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई नायिय मांससेवनॆयु ऎरडु प्रकारदल्लागबहुदु: बुद्धि मत्तु विचारपूर्वकवागि ऒंदु मत्तु इन्नॊंदु अज्ञान हागू आसक्तिपूर्वकवागि. मॊदलनॆय प्रकारदंतॆ धर्मद मूल मत्तु ज्ञानप्राप्तिगॆ साधकवाद शरीरद रक्षणॆयल्लि पुण्यविदॆ. ई विषयवु स्पष्टवागिदॆ. इदे तरह मोह मत्तु आसक्तिपूर्वक कर्मदल्लि प्रवृत्तनागुवुदरिंद आगुव दोषगळू स्पष्टवागिवॆ. ऒंदुवेळॆ नानु संशययुक्तनागिये ई कार्यवन्नु माडलु हॊरटिरुवॆनादरू ननगॆ ई नायिय मांसवन्नु तिंदु निन्नंतॆ नानु चांडालनागुवुदिल्ल ऎंब दृढ विश्वासविदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बुद्ध्यात्मके व्यक्तमस्तीति पुण्यं  
@@ -2159,6 +2528,11 @@ Thou canst lay no claim to what constitutes righteousness (and what not).
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्वपचनु हेळिदनु: “ई नायिय मांसवन्नु तिन्नुवुदु निनगॆ दुःखदायक पतनवागुत्तदॆ ऎंदु ननगन्निसुत्तदॆ. आदुदरिंद पापियादरू नानु उत्तम ब्राह्मणनाद निनगॆ मत्तॆ मत्तॆ हेळुत्तिद्देनॆ. ई रीति नानु निनगॆ धर्मद उपदेशवन्नु माडुवुदु अवश्यवागियू धूर्ततनवे सरि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2195,6 +2569,11 @@ _चाण्डालने कहा—_ यह कुत्तेका म�
 Do not be a self-eulogiser.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विश्वामित्रनु हेळिदनु: “कप्पॆगळु गॊटरुहाकुत्तिद्दरू गोवुगळु कॆरॆयल्लि नीरन्नु कुडियुत्तवॆ. धर्मोपदेशवन्नु माडुव याव अधिकारवू निनगिल्ल. आदुदरिंद नीनु निन्नदे प्रशंसॆयन्नु माडिकॊळ्ळबेड!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिबन्त्येवोदकं गावो मण्डूकेषु रुवत्स्वपि।  
@@ -2224,6 +2603,11 @@ _विश्वामित्र बोले—_ मेढकोंके ट
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्वपचनु हेळिदनु: “द्विज! नानु निन्न हितैषी मत्तु स्नेहितनागि निनगॆ ई धर्माचरणॆय सलहॆयन्नु नीडुत्तिद्देनॆ. एकॆंदरॆ ननगॆ निन्नमेलॆ दयॆयुंटागिदॆ. ई कल्याणकारी मातन्नु स्वीकरिसु. लोभदिंद ई नायिय मांसवन्नु कॊंडॊय्यबेड.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2259,6 +2643,11 @@ _चाण्डालने कहा—_ ब्रह्मन्! मैं �
 "The Chandala said, 'I dare not make a present of this piece of meat to thee, nor can I quietly suffer thee to rob me of my own food. If I give thee this meat and if thou take it, thyself being a Brahmana, both of us will become liable to sink in regions of woe in the next world.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विश्वामित्रनु हेळिदनु: “नीनु नन्न स्नेहितनागिद्दरॆ मत्तु ननगॆ सुखवन्नु नीडलु बयसिद्दरॆ ई आपत्तिनिंद नन्नन्नु उद्धरिसु. नानु नन्न धर्मवन्नु अरितिद्देनॆ. नीनु ई नायिय मॊणकाल भागवन्नु ननगॆ कॊट्टुबिडु. साकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुहृन्मे त्वं सुखेप्सुश्चेदापदो मां समुद्धर।  
@@ -2289,6 +2678,11 @@ _विश्वामित्र बोले—_ भैया! यदि त�
 <details><summary>Ganguli</summary>
 
 "Viswamitra said, 'By committing this sinful act today I shall certainly save my life which is very sacred. Having saved my life, I shall afterwards practise virtue and cleanse my soul. Tell me which of these two is preferable (to die without food, or save my life by taking this food that is unclean).'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+श्वपचनु हेळिदनु: “ई अभक्ष्यवस्तुवन्नु निनगॆ कॊडलु बयसुवुदिल्ल मत्तु नीनु ई अन्नवन्नु अपहरिसुवुदन्नू उपेक्षिसुवुदिल्ल. इदन्नु नीडुव नानु मत्तु तॆगॆदुकॊळ्ळुव ब्राह्मण नीनु इब्बरू पापलिप्तरागि नरकदल्लि बीळुत्तेवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2337,6 +2731,11 @@ _चाण्डालने कहा—_ ब्रह्मन्! मैं �
 "The Chandala said: 'In discharging the duties that appertain to one's order or race, one's own self is the best judge (of its propriety or impropriety). Thou thyself knowest which of those two acts is sinful. He who would regard dog's meat as clean food, I think, would in matters of food abstain from nothing!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विश्वामित्रनु हेळिदनु: “इंदु नानु ई पापकर्मवन्नु माडियू जीवितनागि उळिदरॆ परम पवित्र धर्मद अनुष्ठानवन्नु माडुत्तेनॆ. अदरिंद नन्न तनुमनगळु पवित्रवागुववु मत्तु नानु धर्मद फलवन्ने पडॆदुकॊळ्ळुत्तेनॆ. जीवितनागिद्दु धर्माचरणॆयन्नु माडुवुदु मत्तु उपवास माडि प्राणवन्नु कॊडुवुदु – ई ऎरडरल्लि यावुदु दॊड्डदु ऎन्नुवुदन्नु ननगॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्याहमेतद् वृजिनं कर्म कृत्वा  
@@ -2371,6 +2770,13 @@ _विश्वामित्र बोले—_ आज यह पापक�
 "Viswamitra said, 'In accepting (an unclean present) or in eating (unclean food) there is sin. When one's life, however, is in danger there is no sin in accepting such a present or eating such food.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्वपचनु हेळिदनु: “याव जनरिगॆ याव कार्यवु धर्म ऎन्नुवुदक्कॆ आत्मवे साक्षियु. ई अभक्ष्यवन्नु तिन्नुवुदरल्लिरुव पापवन्नु नीनू कूड तिळिदिद्दीयॆ. नन्न अनिसिकॆयंतॆ नायिय मांसवन्नु भक्षणीय ऎंदु आदरिसुववनिगॆ संसारदल्लि यावुदू त्याज्यविल्ल.” [^bmr_12_139_139_12]
+
+[^bmr_12_139_139_12]: कुलधर्मकृत्ये ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मैव साक्षी कुलधर्मकृत्ये  
@@ -2403,6 +2809,11 @@ _चाण्डालने कहा—_ किस कुलके लिय�
 <details><summary>Ganguli</summary>
 
 Besides, the eating of unclean food, when unaccompanied by slaughter and deception and when the act will provoke only mild rebuke, is not matter of much consequence.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विश्वामित्रनु हेळिदनु: “निन्निंद दानवन्नु स्वीकरिसुवुदु मत्तु अभक्ष्य वस्तुवन्नु तिन्नुवुदु इवॆरडू दोषयुक्तवादुदु ऎन्नुवुदन्नु ऒप्पिकॊळ्ळुत्तेनॆ. आदरू तिन्नदे इरुवुदरिंद प्राणहोगुव संभवविरुवाग ई विषयदल्लि शास्त्रगळल्लि सदा अपवाद वचनगळे दॊरॆयुत्तवॆ. इदरल्लि हिंसॆ मतु असत्यद दोषगळंतू इल्लवे इल्ल मत्तु लेशमात्र निंदारूप दोषविदॆ. प्राणहोगुव समयदल्लियू अभक्ष्य-भक्षणवन्नु निषेधिसुव मातु आदरणीयवल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2444,6 +2855,11 @@ _विश्वामित्र बोले—_ चाण्डाल! म�
 "The Chandala said, 'If this be thy reason for eating unclean food, it is then clear thou dost not regard the Veda and Arya morality.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्वपचनु हेळिदनु: “द्विजेंद्र! ई अभक्ष्यवन्नु तिन्नुवुदक्किंत निनगॆ प्राणरक्षणॆये प्रधानवादरॆ निनगॆ वेदगळु प्रमाणवल्लवॆंदू श्रेष्ठ पुरुषर आचरणॆयु धर्मवल्लवॆंदू आदंतायितु. आदुदरिंद नानु निनगोक्षर भक्ष्यवस्तुवन्नु तिन्नदे इरुवुदरिंद अथवा अभक्ष्य वस्तुवन्नु तिन्नुवुदरिंद याव दोषवन्नू काणुत्तिल्ल. इल्लि ई मांसक्कागि निन्न महा आग्रहवन्नु नोडिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्येष हेतुस्तव खादने स्या-  
@@ -2477,6 +2893,11 @@ _चाण्डालने कहा—_ द्विजेन्द्र! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विश्वामित्रनु हेळिदनु: “अभक्ष्य वस्तुवन्नु तिन्नुवुदरिंद ब्रह्महत्यादि महा पातकगळु तगलुत्तवॆ ऎंदु याव शास्त्रवचनवू इल्ल. मद्यसेवनॆयिंद ब्राह्मणनु पतितनागुत्तानॆ ऎंब शास्त्रवाक्यवु स्पष्टवागिदॆ हौदु. आदुदरिंद ब्राह्मणरिगॆ सुरापानवु अवश्य त्याज्यवु. इतर कर्मगळु हेगॆ निषिद्धवो हागॆ अभक्ष्य-भक्षणवू निषिद्धवे. आपत्तिन समयदल्लि ऒंदु सल माडिद यावुदे सामान्य पापवु अवनु आजीवन पर्यंत माडिद पुण्यकर्मगळन्नु नाशगॊळिसुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2524,6 +2945,11 @@ _विश्वामित्र बोले—_ अखाद्य वस्
 Taught by what thou art going to do, I see, O foremost of Brahmanas, that there is no sin in disregarding the distinction between food that is clean and food that is unclean.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्वपचनु हेळिदनु: “अयोग्य स्थानदल्लिद्दुकॊंडु अनुचित कर्मवन्नु माडुव हागू निंदित पुरुषनिंद निषिद्ध वस्तुवन्नु तॆगॆदुकॊळ्ळुव विद्वांसनिगॆ अवन सदाचारवे हागॆ माडुवुदन्नु तडॆयुत्तदॆ. आदरॆ यारु पुनः पुनः अत्यंत आग्रहदिंद नायिय मांसवन्नु स्वीकरिसुत्तानो अवनिगे अदर दंडवन्नू सहिसबेकागुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्थानतो हीनतः कुत्सिताद् वा  
@@ -2565,6 +2991,11 @@ _चाण्डालने कहा—_ जो अयोग्य स्थ�
 "Bhishma continued, 'The Chandala, having said these words unto Kusika's son, became silent. Viswamitra then, of cultivated understanding, took away that haunch of dog's meat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हीगॆ हेळि मातंगनु कौशिकनन्नु तडॆयुवुदरिंद हिंदॆसरिदनु. विश्वामित्रनु नायिय मॊणकालभागवन्नु तॆगॆदुकॊंडु होगुव निश्चयवन्नु माडिबिट्टिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा निववृते मातङ्गः कौशिकं तदा।  
@@ -2591,6 +3022,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जीवितार्थियाद महामुनियु आ मांसद तुंडन्नु तॆगॆदुकॊंडनु. पत्नियॊंदिगॆ अदन्नु सेविसलु महामुनियु वनक्कॆ तॆरळिदनु. [^bmr_12_139_139_13]
+
+[^bmr_12_139_139_13]: स श्वांगं ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2698,6 +3136,13 @@ He then, O Bharata, began the ceremonies in honour of the gods and the Pitris, b
 Meanwhile, the chief of the celestials began to pour copiously. Reviving all creatures by those showers, he caused plants and herbs to grow once more.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदे समयदल्लि वासवनु मळॆसुरिसिदनु. प्रजॆगळॆल्लवन्नू संजीवनगॊळिसि औषधिगळन्नू हुट्टिसिदनु. [^bmr_12_139_139_14]
+
+[^bmr_12_139_139_14]: इदक्कॆ मॊदलु गीता प्रॆस् नल्लि ई मूरु अधिक श्लोकगळिवॆ: अथास्य बुद्धिरभवद्विधिनाहं स्वजाघनीम्।   भक्ष्यामि यथाकामं पूर्वं संतर्प्य देवताः।।   ततोऽग्निमुपसंहृत्य ब्राह्मेण विधिना मुनिः।   ऐंद्राग्नेयेन विधिना चरुं श्रपयत् स्वयम्।।   ततः समारभत्कर्म दैवं पित्र्यंच भारत।   आहूय देवानिंद्रादीन् भागं भागं विधिक्रमात्।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नेव काले तु प्रववर्ष स वासवः।  
@@ -2721,6 +3166,11 @@ Meanwhile, the chief of the celestials began to pour copiously. Reviving all cre
 <details><summary>Ganguli</summary>
 
 Viswamitra, however, having completed the rites in honour of the gods and the Pitris and having gratified them duly, himself ate that meat. Burning all his sins afterwards by his penances, the sage, after a long time, acquired the most wonderful (ascetic) success. Even thus, when the end in view is the preservation of life itself, should a high-souled person possessed of learning and acquainted with means rescue his own cheerless self, when fallen into distress, by all means in his power. By having recourse to such understanding one should always preserve one's life. A person, if alive, can win religious merit and enjoy happiness and prosperity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवान् विश्वामित्रनू कूड तपस्सिनिंद पापगळन्नु सुट्टु महा समयद नंतर परमाद्भुत सिद्धियन्नु पडॆदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2768,6 +3218,13 @@ Viswamitra, however, having completed the rites in honour of the gods and the Pi
 For this reason, O son of Kunti, a person of cleansed soul and possessed of learning should live and act in this world, relying upon his own intelligence in discriminating between righteousness and its reverse.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ संकटदल्लि बिद्दु जीवद रक्षणॆयन्नु बयसुव विद्वाननु दीनचित्तनागदे यावुदादरू उपायवन्नु हुडुकबेकु मत्तु ऎल्ल उपायगळिंद तन्नन्नु तानु आपत्कालदिंद उद्धरिसिकॊळ्ळबेकु. [^bmr_12_139_139_15]
+
+[^bmr_12_139_139_15]: इदक्कॆ मॊदलु गीता प्रॆस् नल्लि ई ऒंदु अधिक श्लोकविदॆ: स संहृत्य च तत्कर्म अनास्वाध्य च दद्दविः।   तोषयामास देवांश्च पितॄंश्च द्विजसत्तमः।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विद्वानदीनात्मा व्यसनस्थो जिजीविषुः।  
@@ -2787,6 +3244,11 @@ For this reason, O son of Kunti, a person of cleansed soul and possessed of lear
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई बुद्धियन्नु आश्रयिसि जीवितवागिरलु प्रयत्निसबेकु. एकॆंदरॆ जीवितवागिरुव पुरुषनु पुण्य माडुव अवकाशवन्नु पडॆदुकॊळ्ळुत्तानॆ मत्तु कल्याणद भागियागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2808,6 +3270,11 @@ For this reason, O son of Kunti, a person of cleansed soul and possessed of lear
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! आदुदरिंद तन्न मनस्सन्नु वशदल्लिरिसिकॊंडिरुव विद्वाननु ई जगत्तिनल्लि धर्म मत्तु अधर्मगळ निर्णयवन्नु माडलु तन्नदे विशुद्ध बुद्धियन्नु आश्रयिसि यथायोग्यवागि नडॆदुकॊळ्ळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् कौन्तेय विदुषा धर्माधर्मविनिश्चये।  
@@ -2817,6 +3284,11 @@ For this reason, O son of Kunti, a person of cleansed soul and possessed of lear
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अतः कुन्तीनन्दन! अपने मनको वशमें रखनेवाले विद्वान् पुरुषको चाहिये कि वह इस जगत्‌में धर्म और अधर्मका निर्णय करनेके लिये अपनी ही विशुद्ध बुद्धिका आश्रय लेकर यथायोग्य बर्ताव करे॥१०२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि आपद्धर्मपर्वदल्लि  विश्वामित्रश्वपचसंवाद ऎन्नुव नूरामूवत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

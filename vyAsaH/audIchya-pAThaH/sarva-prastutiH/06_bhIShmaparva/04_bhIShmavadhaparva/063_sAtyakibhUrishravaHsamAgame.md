@@ -14,6 +14,11 @@ title_full = "063 युद्धस्थलमें प्रचण्ड प
 
 युद्धस्थलमें प्रचण्ड पराक्रमकारी भीमसेनका भीष्मके साथ युद्ध तथा सात्यकि और भूरिश्रवाकी मुठभेड़
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीमसेनन पराक्रम (1-20). सात्यकि-भूरिश्रवरु परस्पररन्नु ऎदुरिसिदुदु (21-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "063 युद्धस्थलमें प्रचण्ड प
 <details><summary>Ganguli</summary>
 
 Sanjaya said, "When that elephant division was exterminated, thy son Duryodhana urged his entire army, commanding the warriors to slay Bhimasena.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “आ गजसेनॆयु हतवागलु निन्न मग दुर्योधननु भीमसेननॆन्नु कॊल्लबेकॆंदु सर्व सेनॆगळन्नु प्रचोदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _संजय कहते हैं—_ महाराज! हाथियो�
 Then the entire army at the command of thy son, rushed towards Bhimasena who was uttering fierce shouts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग निन्न मगन शासनदंतॆ सर्व सेनॆगळू भैरव कूगन्नु कूगुत्ता भीमसेनन मेलॆ ऎरगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वाण्यनीकानि तव पुत्रस्य शासनात्।  
@@ -87,6 +102,11 @@ Then the entire army at the command of thy son, rushed towards Bhimasena who was
 <details><summary>Ganguli</summary>
 
 That vast and unlimited host difficult of being borne by the very gods, incapable of being crossed like the surging sea on the day of full moon or new moon, abounding with cars, elephants, and steeds, resounding with the blare of conches and the beat of drums, numbering untold foot-soldiers and car-warriors, and shrouded by the dust (raised), that very sea of hostile troops incapable of being agitated, thus coming towards him, Bhimasena checked in battle, O king, like the bank resisting the ocean.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरत बंदाग मेलुक्कुव सागरदंतॆ बीळुत्तिद्द आ दुष्टार सेनॆयु देवतॆगळिगू दुरुत्सहवागि अपारवागित्तु. रथ-गज-अश्वगळिंद तुंबित्तु. शंख दुंदुभिगळ नाददिंद कूडित्तु. नरेंद्र! अमित सरोवरदंतॆ अनंतवू अपारवू आगित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -140,6 +160,11 @@ That vast and unlimited host difficult of being borne by the very gods, incapabl
 That feat, O king, which we beheld, of Bhimasena the high-souled son of Pandu, was exceedingly wonderful and superhuman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महासागरवन्नु दडवु हेगो हागॆ समरदल्लि क्षोभॆगॊंडु मेलेळुत्तिद्द आ सेनासागरवन्नु भीमसेननु बलदिंद तडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं भीमसेनः समरे महोदधिमिवापरम्।  
@@ -165,6 +190,11 @@ That feat, O king, which we beheld, of Bhimasena the high-souled son of Pandu, w
 With his mace, he fearlessly checked all those kings angrily rushing towards him, with their steeds and cars, and elephants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! समरदल्लि नंबलिक्कागद भीमसेनन आ अमानुष अद्भुत आश्चर्य कृत्यगळन्नु नोडिदॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदाश्चर्यमपश्याम पाण्डवस्य महात्मनः ।  
@@ -184,6 +214,11 @@ With his mace, he fearlessly checked all those kings angrily rushing towards him
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भूमियन्नु नडुगिसुत्ता बरुत्तिद्द आ ऎल्लरन्नू कुदुरॆ, रथ, कुंजरगळॊंदिगॆ, स्वल्पवू भयपडदे भीमसेननु गदॆयिंद हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -208,6 +243,11 @@ With his mace, he fearlessly checked all those kings angrily rushing towards him
 <details><summary>Ganguli</summary>
 
 Checking that vast force with mace, that foremost of mighty men, Bhima, stood in that fierce melee, immovable as the mountain Meru.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रथिगळल्लि श्रेष्ठ भीमनु गदॆयिंद आ बलगळन्नु तडॆदु तुमुलदल्लि मेरुगिरियंतॆ अचलनागि निंतनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -237,6 +277,11 @@ Checking that vast force with mace, that foremost of mighty men, Bhima, stood in
 And in that dreadful, fierce, and terrific encounter his brother and sons and Dhrishtadyumna of Prishata's race, and the sons of Draupadi and Abhimanyu, and the unvanquished Sikhandin--these mighty warriors,--did not abandon him from fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ घोर परमदारुण तुमुलद समयदल्लि अवन सहोदररु, पुत्ररु, पार्षत धृष्टद्युम्न, द्रौपदेयरु, अभिमन्यु मत्तु महारथ शिखंडियरु महाबल भयगॊंडु भीमसेननन्नु बिट्टु होगलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् सुतुमुले घोरे काले परमदारुणे।  
@@ -264,6 +309,11 @@ And in that dreadful, fierce, and terrific encounter his brother and sons and Dh
 Taking up his massive and weighty mace made of Saika iron, he rushed towards the warriors of thy army like the Destroyer himself, armed with his club.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अंतक दंडपाणियंतॆ उक्किनिंद माडिद भार महा गदॆयन्नु हिडिदु अवनु निन्न योधर मेलॆ बिद्दु रथवृंदगळन्नू वाजिवृंदगळन्नू सदॆबडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शैक्यायसीं गुर्वीं प्रगृह्य महतीं गदाम्।  
@@ -288,6 +338,11 @@ Taking up his massive and weighty mace made of Saika iron, he rushed towards the
 <details><summary>Ganguli</summary>
 
 And pressing crowds of cars and crowds of horsemen down into the earth, Bhima wandered over the field like the fire at the end of the Yuga. And Pandu's son of infinite prowess crushing crowds of cars with the impetus of his thighs and slaying thy warriors in battle, wandered like the Destroyer himself at the end of the Yuga.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युगांतदल्लि अग्नियंतॆ विभु भीमनु समरदल्लि संचरिसुत्ता युगांत कालनंतॆ सर्वरन्नू संहरिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -322,6 +377,11 @@ And pressing crowds of cars and crowds of horsemen down into the earth, Bhima wa
 And he began to grind thy troops with the greatest ease like an elephant crushing a forest of reeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवनु तन्न तॊडॆगळ वेगदिंदले रथजालगळन्नु सॆळॆदु आनॆगळु जॊंडुहुल्लन्नु मुरिदु ध्वंसमाडुवंतॆ मर्दिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊरुवेगेन संकर्षन् रथजालानि पाण्डवः ॥ १३ ॥  
@@ -353,6 +413,11 @@ And he began to grind thy troops with the greatest ease like an elephant crushin
 <details><summary>Ganguli</summary>
 
 And dragging car-warriors down from their cars, and warriors fighting from the backs of heroes, and foot soldiers as they stood on the ground, in the army of thy son, the mighty-armed Bhimasena slew them all with his mace like the wind crushing trees by its force.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रथगळिंद रथिकरन्नू, आनॆगळिंद गजयोधरन्नू, कुदुरॆगळिंद सवाररन्नू कॆळक्कॆ सॆळॆदु, भूमियल्लिरुव पदातिगळन्नू कॆडवि कॊल्लुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -421,6 +486,11 @@ And that mace of his, slaying elephants and steeds, became smeared with fat, mar
 And with the bodies of slain men and cavalry lying scattered about, the field of battle wore the appearance of the abode of Yama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लल्लि सत्तु बिद्दिद्द मनुष्य-गज-वाजिगळिंद आ रणांगणवु मृत्युविनिंद आघातगॊंडिदॆयो ऎंबंतॆ आयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तत्र हतैश्चापि मनुष्यगजवाजिभिः ॥ १७ ॥  
@@ -453,6 +523,11 @@ And with the bodies of slain men and cavalry lying scattered about, the field of
 And the terrible and slaughtering mace of Bhimasena, resembling the fierce bludgeon of Death and endued with the effulgence of Indra's bolt, looked like Pinaka of the angry Rudra while destroying living creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पशुगळन्नु संहरिसुव क्रुद्ध रुद्रन पिनाकदंतॆ मत्तु यमदंडदंतॆ उग्रवाद, इंद्रन वज्रदंतॆ रौद्रवागि शब्धमाडुत्तिद्द भीमन गदॆयन्नु नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिनाकमिव रुद्रस्य क्रुद्धस्याभिघ्नतः पशून् ॥ १८ ॥  
@@ -482,6 +557,11 @@ And the terrible and slaughtering mace of Bhimasena, resembling the fierce bludg
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गदॆयन्नु तिरुगिसुत्तिद्द आ महात्म कौंतेयन रूपवु युगक्षयदल्लि कालनंतॆ महाघोरवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आविद्ध्यतो गदां तस्य कौन्तेयस्य महात्मनः।  
@@ -507,6 +587,11 @@ And the terrible and slaughtering mace of Bhimasena, resembling the fierce bludg
 Indeed, that mace of the high-souled son of Kunti, who was slaying all around, looked fiercely resplendent like the bludgeon of the Destroyer himself at the time of the universal dissolution. And beholding him thus routing that large army repeatedly and advancing like Death's self, all the warriors became cheerless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महासेनॆयु पुनः पुनः पलायनगॊळ्ळुत्तिरलु, मृत्युविनंतॆ बरुत्तिद्द अवनन्नु नोडि सर्वरू बेसत्तरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तथा महतीं सेनां द्रावयन्तं पुनः पुनः।  
@@ -530,6 +615,13 @@ Indeed, that mace of the high-souled son of Kunti, who was slaying all around, l
 <details><summary>Ganguli</summary>
 
 Withersoever the son of Pandu, raising his mace, cast his eyes, in consequence of his look alone, O Bharata, all the troops there seemed to melt away.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! ऎल्लॆल्लि पांडवनु गदॆयन्नॆत्ति बरुत्तिरुवुदन्नु नोडुत्तिद्दरो अल्लल्लि सर्व सैन्यगळु हिम्मॆट्टुत्तिद्दरु[^bmr_06_059_59_1].
+
+[^bmr_06_059_59_1]: सैन्यदल्लि बिरुकु बीळुत्तित्तु
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -559,6 +651,11 @@ Withersoever the son of Pandu, raising his mace, cast his eyes, in consequence o
 Beholding Vrikodara of terrible deeds, thus routing the army and unvanquished by even so large a force and devouring the (hostile) division like the Destroyer himself with wide-open mouth, Bhimasena speedily came towards him, on his car of solar effulgence and rattle loud as that of the clouds, (shrouding the welkin) with his arrowy showers like a vapoury canopy charged with rain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सैन्यगळन्नु सीळुत्तिद्द, अंतकनु बायि तॆरॆदु जीवकोटियन्नु नुंगुवंतॆ काणुत्तिद्द, महागदॆयन्नु हिडिदिद्द, बलौघ, अपराजित, भीमकर्मि, वृकोदरनन्नु नोडि भीष्मनु तक्षणवे अल्लिगॆ धाविसि बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रदारयन्तं सैन्यानि बलेनामितविक्रमम् ।  
@@ -580,6 +677,11 @@ Beholding Vrikodara of terrible deeds, thus routing the army and unvanquished by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महामेघघोषद रथदल्लि आदित्यवर्चननागि मळॆसुरिसुव मेघगळंतॆ शरवर्षगळिंद मुसुकु हाकिद्द, अंतकनंतॆ बायितॆरॆदु बरुत्तिद्द भीष्मनन्नु नोडि महाबाहु भीमनु परम कुपितनागि अवनन्नु ऎदुरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -628,6 +730,11 @@ Beholding Vrikodara of terrible deeds, thus routing the army and unvanquished by
 Then the mighty-armed Bhimasena, beholding Bhishma thus advancing like the Destroyer himself with wide-open mouth, rushed towards him, excited with wrath. At that moment, that foremost hero of Sini's race viz., Satyaki of sure aim, fell upon the grandsire, slaying his enemies (along the way) with his firm bow and causing thy son's army to tremble.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदे क्षणदल्लि सत्यसंध शिनिप्रवीर सात्यकियु दृढ धनुस्सिनिंद शत्रुगळन्नु संहरिसि निन्न मगन सेनॆयन्नु नडुगिसुत्ता पितामहन मेलॆ ऎरगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् क्षणे सात्यकिः सत्यसंधः  
@@ -657,6 +764,11 @@ Then the mighty-armed Bhimasena, beholding Bhishma thus advancing like the Destr
 And all the combatants who belonged to thy army were then, O Bharata, unable to impede the progress of that hero thus advancing with his steeds of silvery hue and scattering his sharp shafts furnished with handsome wings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! रजतप्रकाशदिंद हॊळॆयुत्तिद्द कुदुरॆगळिद्द रथदल्लि बरुत्तिद्द, दृढ धनुस्सिनिंद शरगळन्नु सुरिसुत्तिद्द अवनन्नु निन्न सर्वगणगळल्लि यारू तडॆयलु शक्यरागिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं यान्तमश्वै रजतप्रकाशैः  
@@ -684,6 +796,11 @@ And all the combatants who belonged to thy army were then, O Bharata, unable to 
 <details><summary>Ganguli</summary>
 
 At that time the Rakshasa Alamvusha (only) succeeded in piercing him with ten shafts. But piercing Alamvusha in return with four shafts, the grandson of Sini proceeded on his car.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग राक्षस राज अलंबुसनु निशित शराग्रगळिंद अवनन्नु हॊडॆयलु शिनिप्रवीरनु अवनन्नु नाल्कु बाणगळिंद गायगॊळिसि आक्रमण माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -725,6 +842,11 @@ At that time the Rakshasa Alamvusha (only) succeeded in piercing him with ten sh
 Beholding that hero of Vrishni's race thus advancing and rolling (as it were) through the very midst of his enemies, and checking (as he proceeded) the foremost of Kuru warriors, and repeatedly uttering loud shouts in that battle, thy warriors then like masses of clouds pouring rain in torrents on the mountain breast, showered their arrowy downpours on him. They were, however, incapable of impeding the progress of that hero who looked like the noon-day sun in his glory.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृष्णिवरनु शत्रुगळ मध्यदल्लि बाणगळन्नु सुरिसुत्ता तन्न मेलॆ बीळलु बरुत्तिद्द कुरुपुंगवरन्नु बारि बारि हॊडॆदट्टुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्वागतं वृष्णिवरं निशम्य  
@@ -760,6 +882,13 @@ Beholding that hero of Vrishni's race thus advancing and rolling (as it were) th
 And there was none who was not then cheerless, save Somadatta's son, O king, and Bhurisravas, the son of Somadatta, O Bharata, beholding the car-warriors of his own side driven away, rushed against Satyaki from desire of battle, taking up his bow of fierce impetus."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! मध्याह्नदल्लि सुडुत्तिरुव सूर्यनंतिद्द आ वरिष्ठनन्नु तडॆयलु सोमदत्तन मगन हॊरतागि अल्लि बेरॆ यारू इरलिल्ल.
+
+भारत! तन्न रथरु पलायनमाडुत्तिरुवुदन्नु नोडि सात्यकियॊडनॆ प्रतियुद्ध माडलु इच्छिसि सौमदत्ति भूरिश्रवनु उग्रवेगद धनुस्सन्नु हिडिदु मुंदॆ बंदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तत्र कश्चिन्नविषण्ण आसी-  
@@ -773,6 +902,11 @@ And there was none who was not then cheerless, save Somadatta's son, O king, and
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! उस समय वहाँ सोमदत्तपुत्र भूरिश्रवाको छोड़कर दूसरा कोई ऐसा योद्धा नहीं था, जो विषाद-ग्रस्त न हुआ हो। भारत! सोमदत्तकुमार महामना भूरिश्रवाने अपने रथियोंको विवश होकर भागते देख धनुष ले युद्ध करनेकी इच्छासे सात्यकिपर चढ़ाई की॥३२-३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भीष्मवध पर्वदल्लि सात्यकिभूरिश्रवसमागम ऎन्नुव ऐवत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

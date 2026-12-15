@@ -22,6 +22,11 @@ title_full = "162 भीमसेनका भोजन-सामग्री �
 
 भीमसेनका भोजन-सामग्री लेकर बकासुरके पास जाना और स्वयं भोजन करना तथा युद्ध करके उसे मार गिराना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+आहारवन्नु तॆगॆदुकॊंडु भीमनु राक्षस बकनल्लिगॆ होगि आहारवन्नु तिंदु मुगिसुवुदु (1-10). कोपगॊंड बकनु भीमनॊंदिगॆ युद्धक्कॆ बरुवुदु; बकन सावु (11-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "162 भीमसेनका भोजन-सामग्री �
 <details><summary>Ganguli</summary>
 
 (Vaka-vadha Parva continued)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “मातॆ! बुद्धिपूर्वकवागि नीनु माडलु तॊडगिरुवुदु सरियागिये इदॆ. आर्त ब्राह्मणन मेलिन दयॆयिंद इदन्नु माडुत्तिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -87,6 +97,11 @@ _युधिष्ठिर बोले—_ माँ! आपने समझ-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ ब्राह्मणनु ई विषयवन्नु बेरॆ यारल्लियू हेळदंतॆ ऎच्चर वहिसबेकु. नगरवासिगळिगॆ इदर कुरितु एनू तिळियबारदु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा त्विदं न विन्देयुर्नरा नगरवासिनः।  
@@ -128,6 +143,13 @@ _युधिष्ठिर बोले—_ माँ! आपने समझ-
 "Vaisampayana continued, 'Then, when the night passed away, Bhimasena, the son of Pandu, taking with him the Rakshasa's food set out for the place where the cannibal lived.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “रात्रि कळॆद नंतर पांडव भीमसेननु आहारवन्नु तॆगॆदुकॊंडु आ पुरुषादकनु वासिसुत्तिरुवल्लिगॆ होदनु.
+
+राक्षसन आ वनवन्नु तलुपिद बलशालि पांडवनु अवनन्नु अवन हॆसरिनिंद कूगि करॆदु आहारवन्नु तिन्न तॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (युधिष्ठिरेण सम्मन्त्र्य ब्राह्मणार्थमरिंदम ।  
@@ -166,6 +188,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 The mighty son of Pandu, approaching the forest where the Rakshasa dwelt, began to eat himself the food he carried, calling loudly to the Rakshasa by name. The Rakshasa, inflamed with anger at Bhima's words, came out and approached the place where Bhima was.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमसेनन आ कूगन्नु केळिद आ राक्षसनु संकृद्धनागि भीमनु निंतिरुवल्लिगॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स राक्षसः क्रुद्धो भीमस्य वचनात् तदा।  
@@ -185,6 +212,11 @@ The mighty son of Pandu, approaching the forest where the Rakshasa dwelt, began 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूरु हुब्बुगळन्नु शिखगळन्नागि कट्टि हल्लुगळ मॊसडॆगळन्नु कडियुत्ता आ महाकायनु मेदिनियन्नु पुडिमाडुत्तानो ऎन्नुवंतॆ महावेगदल्लि बंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -247,6 +279,11 @@ The mighty son of Pandu, approaching the forest where the Rakshasa dwelt, began 
 Beholding Bhima eating his food, the Rakshasa advanced, biting his nether lip and expanding his eyes in wrath.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अन्नवन्नु तिन्नुत्तिरुव भीमसेननन्नु नोडिद आ राक्षसनु सिट्टिनिंद कण्णुगळन्नु अगलिसि ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भुञ्जानमन्नं तं दृष्ट्वा भीमसेनं स राक्षसः।  
@@ -270,6 +307,11 @@ Beholding Bhima eating his food, the Rakshasa advanced, biting his nether lip an
 <details><summary>Ganguli</summary>
 
 And addressing Bhima he said, 'Who is this fool, who desiring to go to the abode of Yama, eateth in my very sight the food intended for me?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ननगागि कळुहिसिद ई अहारवन्नु, नानु नोडुत्तिरुव हागॆये तिन्नुत्तिरुव दुर्बुद्धि नीनु यारु? यमसादनक्कॆ होगलु बयसुत्तिद्दीया?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -302,6 +344,11 @@ And addressing Bhima he said, 'Who is this fool, who desiring to go to the abode
 Hearing these words, Bhima, O Bharata, smiled in derision and disregarding the Rakshasa, continued eating with averted face.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अवनन्नु केळिद भीमसेननु नगुत्ता आ राक्षसनन्नु तिरस्करिसि बेरॆ कडॆ मुख तिरुगिसि तिन्नुवुदन्नु मुंदुवरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनस्ततः श्रुत्वा प्रहसन्निव भारत।  
@@ -325,6 +372,11 @@ Hearing these words, Bhima, O Bharata, smiled in derision and disregarding the R
 <details><summary>Ganguli</summary>
 
 Beholding this, the cannibal uttered a frightful yell and with both arms upraised ran at Bhima desiring to kill him, there and then.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ पुरुषाधकनु ऒंदु भैरव कूगन्नु कूगि, ऎरडू तोळुगळन्नू मेलक्कॆत्ति भीमसेननन्नु कॊल्ललु अवनॆडॆगॆ मुन्नुग्गिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -354,6 +406,13 @@ Beholding this, the cannibal uttered a frightful yell and with both arms upraise
 Even then disregarding the Rakshasa and casting only a single glance at him, Vrikodara, that slayer of hostile heroes continued to eat the Rakshasa's food. Filled with wrath at this, the Rakshasa struck, from behind with both his arms a heavy blow on the back of Vrikodara, the son of Kunti.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरू परवीर पांडव वृकोदरनु आ राक्षसनिगॆ गमनकॊडदे आहारवन्नु तिन्नुवुदन्नु मुंदुवरिसिदनु.
+
+रोषगॊंड राक्षसनु कुंतीपुत्रन हिंदॆ निंतु तन्न ऎरडू कैगळिंद अवन बॆन्निन मेलॆ गुद्दतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथापि परिभूयैनं प्रेक्षमाणो वृकोदरः।  
@@ -379,6 +438,11 @@ Even then disregarding the Rakshasa and casting only a single glance at him, Vri
 <details><summary>Ganguli</summary>
 
 But Bhima, though struck heavily by the mighty Rakshasa, with both his hands, did not even look up at the Rakshasa but continued to eat as before.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राक्षसन कैगळिंद नोविन पॆट्टुगळु बीळुत्तिद्दरू बलवंत भीमनु अवनन्नु अवलोकिसदे तिन्नुत्तले इद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -411,6 +475,11 @@ But Bhima, though struck heavily by the mighty Rakshasa, with both his hands, di
 Then the mighty Rakshasa, inflamed with wrath, tore up a tree and ran at Bhima for striking him again.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नू संकृद्धनाद राक्षसनु ऒंदु मरवन्नु कित्तॆत्ति बलि भीमनन्नु हॊडॆयलोसुग पुनः ओडि बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स भूयः संक्रुद्धो वृक्षमादाय राक्षसः।  
@@ -430,6 +499,11 @@ Then the mighty Rakshasa, inflamed with wrath, tore up a tree and ran at Bhima f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अष्टरल्लिये पुरुषर्षभ भीमनु तन्न ऊटवन्नु मुगिसिद्दनु. बायि कैगळन्नु तॊळॆद आ महाबलियु संतोषदिंद युद्धक्कॆ ऎदुरादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -462,6 +536,11 @@ Then the mighty Rakshasa, inflamed with wrath, tore up a tree and ran at Bhima f
 Meanwhile the mighty Bhima, that bull among men had leisurely eaten up the whole of that food and washing himself stood cheerfully for fight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! सिट्टिगॆद्द राक्षसनु ऎसॆद वृक्षवन्नु ऎडगैयिंद बेगनॆ हिडिदु भीमनु जोरागि नगतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षिप्तं क्रुद्धेन तं वृक्षं प्रतिजग्राह वीर्यवान्।  
@@ -481,6 +560,11 @@ Meanwhile the mighty Bhima, that bull among men had leisurely eaten up the whole
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुनः आ बलियु बहुविध वृक्षगळन्नु कित्तु पांडव भीमसेनन मेलॆ ऎसॆयतॊडगिदनु. भीमनू कूड अवन मेलॆ ऎसॆयतॊडगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -507,6 +591,11 @@ Meanwhile the mighty Bhima, that bull among men had leisurely eaten up the whole
 Then, O Bharata, possessed of great energy, Bhima, smiling in derision, caught with his left hand the tree hurled at him by the Rakshasa in wrath. Then that mighty Rakshasa, tearing up many more trees, hurled them at Bhima, and the Pandava also hurled as many at the Rakshasa. Then, O king, the combat with trees between that human being and the Rakshasa, became so terrible that the region around soon became destitute of trees. Then the Rakshasa, saying that he was none else than Vaka, sprang upon the Pandava and seized the mighty Bhima with his arms. That mighty hero also clasping with his own strong arms the strong-armed Rakshasa, and exerting himself actively, began to drag him violently.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! ई रीति बक मत्तु पांडवन मध्यॆ काडन्ने नाशपडिसिद घोररूपि वृक्षयुद्धवु नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् वृक्षयुद्धमभवन्महीरुहविनाशनम् ।  
@@ -526,6 +615,11 @@ Then, O Bharata, possessed of great energy, Bhima, smiling in derision, caught w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हॆसरन्नु कूगुत्ता बकनु पांडवन कडॆ ओडिबंदु महाबलगळन्नुळ्ळ तन्न ऎरडू भुजगळिंद भीमसेननन्नु हिडिदुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -557,6 +651,11 @@ Then, O Bharata, possessed of great energy, Bhima, smiling in derision, caught w
 Dragged by Bhima and dragging Bhima also, the cannibal was overcome with great fatigue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमसेननू कूड तन्न महाभुजगळिंद आ राक्षसनन्नु हिडिदु भुसुगुट्टुत्तिद्द आ बलशालियन्नु बलात्कारवागि महावेगदल्लि ऎळॆदाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनोऽपि तद् रक्षः परिरभ्य महाभुजः।  
@@ -581,6 +680,11 @@ Dragged by Bhima and dragging Bhima also, the cannibal was overcome with great f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीमनिंद ऎळॆयल्पट्ट, पांडवनन्नू ऎळॆयुत्तिद्द आ पुरुषादकनु बेगने तीव्र आयासवन्नु हॊंदिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -613,6 +717,11 @@ Dragged by Bhima and dragging Bhima also, the cannibal was overcome with great f
 The earth began to tremble in consequence of the strength they both exerted, and large trees that stood there broke in pieces.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु महाकायद मरगळन्नु पुडिपुडि माडुत्तिद्द महावेगदिंद पृथ्विये नडुगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोर्वेगेन महता पृथिवी समकम्पत।  
@@ -632,6 +741,11 @@ The earth began to tremble in consequence of the strength they both exerted, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आ राक्षसनु क्षीणगॊळ्ळुत्तिद्दानॆ ऎंदु नोडिद वृकोदरनु अवनन्नु नॆलद मेलॆ बीळिसि मुष्ठिगळिंद हॊडॆयतॊडगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -658,6 +772,11 @@ The earth began to tremble in consequence of the strength they both exerted, and
 <details><summary>Ganguli</summary>
 
 Then Bhima, beholding the cannibal overcome with fatigue, pressed him down on the earth with his knees and began to strike him with great force.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर अवन बॆन्नन्नु तन्न तॊडॆयिंद बिगियागि कॆळक्कॆ ऒत्तिहिडिदु बलगैयिंद अवन शिरवन्नु हिडिदु ऎडगैयिंद अवन सॊंटद पट्टियन्नु हिडिदु पांडवनु भैरववागि कूगिकॊळ्ळुत्तिद्द आ राक्षसनन्नु ऎरडु तुंडुमाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -702,6 +821,11 @@ Then Bhima, beholding the cannibal overcome with fatigue, pressed him down on th
 Then placing one knee on the middle of the Rakshasa's back, Bhima seized his neck with his right hand and the cloth on his waist with his left, and bent him double with great force. The cannibal then roared frightfully. And, O monarch, he also began to vomit blood while he was being thus broken on Bhima's knee.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! भीमनु आ घोर राक्षसनन्नु तुंडरिसुत्तिद्दंतॆ अवन बायियिंद रक्तवु हॊरचॆल्लितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽस्य रुधिरं वक्त्रात् प्रादुरासीद् विशाम्पते।  
@@ -711,6 +835,16 @@ Then placing one knee on the middle of the Rakshasa's back, Bhima seized his nec
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! भीमसेनके द्वारा उस घोर राक्षसकी जब कमर तोड़ी जा रही थी, उस समय उसके मुखसे (बहुत-सा) खून गिरा॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि बकवधपर्वदल्लि नूराऐवत्तॊंदनॆय अध्यायवु.
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि बकवधपर्वदल्लि नूराऐवत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "077 भीमसेन, धृष्टद्युम्न त�
 
 भीमसेन, धृष्टद्युम्न तथा द्रोणाचार्यका पराक्रम
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुरुसेनॆयन्नु नाशपडिसुत्ता पदातियागिये सेनामध्यवन्नु सेरिद्द भीमसेननन्नु धृष्टद्युम्ननु हिंबालिसि होगि तन्न रथद मेलेरिसिकॊंडिदुदु (1-38). धृष्टद्युम्ननु प्रमोहास्त्रदिंद तन्नॊडनॆ युद्धमाडुत्तिद्द धार्तराष्ट्ररन्नु मूर्छॆगॊळिसिदुदु (39-43). द्रोणपराक्रम (44-71).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "077 भीमसेन, धृष्टद्युम्न त�
 <details><summary>Ganguli (vv. 1–5)</summary>
 
 Sanjaya said, "Then king Duryodhana, regaining his senses, once more began to resist Bhima with showers of arrows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! निन्नदे दोषदिंद ई तरहद व्यसनवु निनगॆ बंदॊदगिदॆ. भरतर्षभ! राजन्! अधर्मदल्लि माडिदवुगळन्नु नीनु तिळिदुकॊंडिद्दीयॆ. आदरॆ अवुगळु दुर्योधननिगॆ काणुत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -63,6 +73,11 @@ _संजय कहते हैं—_ राजन्! आपने अपन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! हिंदॆ निन्न दोषदिंदले आ द्यूतवु नडॆयितु. मत्तु निन्न ई दोषदिंदले पांडवरॊंदिगॆ युद्धवू प्रारंभवायितु. नीनु स्वयं तप्पु माडि, इंदु अदर फलवन्नु भोगिसुत्तिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव दोषेण युद्धं च प्रवृत्तं सह पाण्डवैः।  
@@ -89,6 +104,11 @@ _संजय कहते हैं—_ राजन्! आपने अपन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इहलोकदल्लियागली परलोकदल्लियागली तानु माडिद कर्मगळ फलवन्नु ताने अनुभविसबेकागुत्तदॆ. अदरंतॆ निनगू कूड तक्क फलवे प्राप्तवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मनैव कृतं कर्म आत्मनैवोपभुज्यते।  
@@ -108,6 +128,11 @@ _संजय कहते हैं—_ राजन्! आपने अपन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद मारिष! राजन्! स्थिरवागिद्दुकॊंडु ई महा व्यसनवन्नु सैरिसिको. नडॆदंतॆ नानु हेळुव युद्धद कुरितु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +157,11 @@ _संजय कहते हैं—_ राजन्! आपने अपन
 <details><summary>Ganguli</summary>
 
 And once more those mighty car-warriors viz., thy sons, united together, began to fight valiantly with Bhimasena. And Bhimasena also of mighty arms during that battle, having got his car, ascended it and proceeded to the spot where thy sons were. And taking up a strong and very tough bow adorned with gold and capable of taking the lives of foes he pierced thy sons in that conflict, with his shafts. Then king Duryodhana struck the mighty Bhimasena at the very vitals with a long shaft of exceeding sharpness. Then that mighty bowman, pierced thus deeply by thy son, bow in hand, forcibly drawing his own with eyes red in wrath, struck Duryodhana in his two arms and the breast with three shafts. But struck thus, O king, he moved not, like a prince of mountains. Beholding then those two heroes excited with rage and smiting each other, the younger brothers of Duryodhana, all of whom were heroes prepared to lay down their lives, remembering their previously formed scheme of afflicting Vrikodara of terrible deeds, set about firmly resolved, for smiting him down. And as they fell upon him in battle, Bhimasena of great strength rushed against them, O king, like an elephant rushing against an attacking compeer.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेननादरो निशितबाणगळिंद महाचमुवन्नु भेदिसि नंतर आ वीरनु दुर्योधनन अनुजरॆल्लरन्नू ऎदुरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -163,6 +193,11 @@ And once more those mighty car-warriors viz., thy sons, united together, began t
 Excited with fury and endued with great energy, that celebrated hero then, O king, afflicted thy son Chitrasena with a long arrow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समरदल्लि भीष्मनिंद रक्षिसल्पट्टिद्द समीपदल्लिद्द दुःशासन, दुर्विषह, दुःस्सह, दुर्मद, जय, जयत्सेन, विकर्ण, चित्रसेन, सुदर्शन, चारुचित्र, सुवर्म, दुष्कर्ण, कर्ण मॊदलाद अनेक संक्रुद्ध महारथ धार्तराष्ट्ररन्नु नोडि महाबल भीमनु महाचमुवन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनं दुर्विषहं दुःसहं दुर्मदं जयम्।  
@@ -187,6 +222,11 @@ Excited with fury and endued with great energy, that celebrated hero then, O kin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ नुग्गि बरुत्तिरुव वृकोदरनन्नु समीपिसि नम्म नराधिपरु अन्योन्यरल्लि “इवनन्नु जीवसहितवागिये सॆरॆहिडियोण!” ऎंदु मातनाडिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथालोक्य प्रविष्टं तमूचुस्ते सर्व एव तु।  
@@ -206,6 +246,11 @@ Excited with fury and endued with great energy, that celebrated hero then, O kin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ निश्चयमाडिकॊंड सहोदररु प्रजासंहरण कालदल्लि क्रूर महाग्रहगळु सूर्यनन्नु सुत्तुवरॆयुवंतॆ पार्थनन्नु सुत्तुवरॆदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -227,6 +272,11 @@ Excited with fury and endued with great energy, that celebrated hero then, O kin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवासुरर युद्धदल्लि दानवरन्नु तलुपिद महेंद्रनिगॆ हेगॆ भीतियुंटागलिल्लवो हागॆ व्यूहद मध्यवन्नु प्रवेशिसिद पांडवनिगॆ भयवॆंबुदे आगलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्राप्य मध्यं सैन्यस्य न भीः पाण्डवमाविशत्।  
@@ -246,6 +296,11 @@ Excited with fury and endued with great energy, that celebrated hero then, O kin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग प्रभो! नूरारु सहस्रारु रथिगळु ऎल्ल कडॆगळिंदलू घोर शरगळन्नु सुरिसुत्ता एकांगियागिद्द अवनन्नु आक्रमिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +322,11 @@ Excited with fury and endued with great energy, that celebrated hero then, O kin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ समरदल्लि आ शूरनु धार्तराष्ट्ररन्नु गमनक्कॆ तॆगॆदुकॊळ्ळदे निन्न पक्षद श्रेष्ठ योधरन्नू, रथ-अश्व-आनॆ-पदातिगळ सेनॆगळन्नू अपार संख्यॆगळल्लि संहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेषां प्रवरान् योधान् हस्त्यश्वरथसादिनः।  
@@ -286,6 +346,11 @@ Excited with fury and endued with great energy, that celebrated hero then, O kin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवरु तन्नन्नु सॆरॆहिडियलु व्यवस्थितरागिद्दारॆंदु तिळिद भीमसेननु महामनस्कराद अवरॆल्लरन्नू वधिसलु मनस्सु माडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -312,6 +377,11 @@ Excited with fury and endued with great energy, that celebrated hero then, O kin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग पांडवनु गदॆयन्नु हिडिदु रथदिंदिळिदु महासागरदंतिद्द धार्तराष्ट्रर आ सेनॆयन्नु ध्वंसमाडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -397,6 +467,11 @@ Excited with fury and endued with great energy, that celebrated hero then, O kin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीमसेननु सेनॆयन्नु प्रवेशिसिद नंतर पार्षत धृष्टद्युम्ननु द्रोणनॊडनॆ युद्धमाडुवुदन्नु बिट्टु सौबलनिद्दल्लिगॆ अवसरदिंद बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेने प्रविष्टे तु धृष्टद्युम्नोऽपि पार्षतः।  
@@ -416,6 +491,11 @@ Excited with fury and endued with great energy, that celebrated hero then, O kin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरर्षभ! निन्न महासेनॆयन्नु सीळिकॊंडु बंद अवनु संयुगदल्लि भीमसेनन खालि रथवन्नु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -437,6 +517,11 @@ Excited with fury and endued with great energy, that celebrated hero then, O kin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+समरदल्लि भीमसेनन सारथि विशोकनॊब्बनन्ने नोडि महाराज! धृष्टद्युम्ननु दुःखितनू बुद्धिगॆट्टवनू आदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्‌वा विशोकं समरे भीमसेनस्य सारथिम्।  
@@ -456,6 +541,11 @@ Excited with fury and endued with great energy, that celebrated hero then, O kin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुदीर्घवागि निट्टुसिरुबिडुत्ता कण्णीरु तुंबिदवनागि गद्गद स्वरदल्लि “नन्न प्राणगळिगिंतलू प्रियतमनाद भीमनॆल्लि?” ऎंदु दुःखितनागि केळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +573,11 @@ Excited with fury and endued with great energy, that celebrated hero then, O kin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग विशोकनु धृष्टद्युम्ननिगॆ कैमुगिदु हेळिदनु: “नन्नन्नु इल्लिरिसि प्रतापवान् बलशालि पांडवेयनु महासागरदंतिरुव धार्तराष्ट्रर ई सेनॆयन्नु प्रवेशिसिदनु. पुरुषव्याघ्र! अवनु ननगॆ ई प्रीतियुक्तवाद मातुगळन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -512,6 +607,11 @@ Excited with fury and endued with great energy, that celebrated hero then, O kin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“सूत! नीनु मुहूर्तकाल ई अश्वगळन्नु तडॆहिडिदुकॊंडु प्रतिपालिसु. नन्नन्नु वधिसलु उद्युक्तरागिरुव इवरन्नु ईगले संहरिसि बंदुबिडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मामुक्त्वा पुरुषव्याघ्रः प्रीतियुक्तमिदं वचः ॥ २२ ॥  
@@ -540,6 +640,11 @@ Excited with fury and endued with great energy, that celebrated hero then, O kin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग गदॆयन्नु हिडिदु ओडि बरुत्तिरुव महाबलनन्नु नोडि ऎल्लर सेनॆगळॊंदिगॆ संघर्षवुंटायितु. राजन्! भयानकवाद तुमुल युद्धवु नडॆयुत्तिरलु निन्न सखनु महाव्यूहवन्नु भेदिसि प्रवेशिसिदनु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -581,6 +686,11 @@ Excited with fury and endued with great energy, that celebrated hero then, O kin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशोकन मातन्नु केळि महाबल पार्षत धृष्टद्युम्ननु रणमध्यदल्लि सूतनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशोकस्य वचः श्रुत्वा धृष्टद्युम्नोऽथ पार्षतः।  
@@ -600,6 +710,11 @@ Excited with fury and endued with great energy, that celebrated hero then, O kin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“सूत! रणदल्लि भीमसेननन्नु बिट्टु पांडवर स्नेहवन्नू कळॆदुकॊंडु जीविसिरुवुदरल्लि प्रयोजनविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -621,6 +736,11 @@ Excited with fury and endued with great energy, that celebrated hero then, O kin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒब्बने होगिरुव भीमनन्नु युद्धदल्लि हागॆये बिट्टु भीमनिल्लदे नानु हिंदिरुगिदरॆ क्षत्रियरु नन्नन्नु एनॆंदु हेळिकॊंडारु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि यामि विना भीमं किं मां क्षत्रं वदिष्यति।  
@@ -640,6 +760,11 @@ Excited with fury and endued with great energy, that celebrated hero then, O kin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सहायकनन्नु बिट्टु तानु सुकुशलियागि मनॆगॆ होगुववनिगॆ अग्निये मॊदलाद देवतॆगळु कॆट्टद्दन्नु माडुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -661,6 +786,11 @@ Excited with fury and endued with great energy, that celebrated hero then, O kin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ननगॆ भीमनु सखनू हौदु. अ महाबलनु संबंधियू हौदु. अवनु नम्म भक्त. नावू आ अरिनिशूदनन भक्तरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम भीमः सखा चैव सम्बन्धी च महाबलः।  
@@ -680,6 +810,11 @@ Excited with fury and endued with great energy, that celebrated hero then, O kin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नानू कूड वृकोदरनु ऎल्लि होगिद्दानो अल्लिगॆ होगुत्तेनॆ. वासवनु दानवरन्नु हेगो हागॆ नानु अरिगळन्नु संहरिसुवुदन्नु नोडु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -706,6 +841,11 @@ Excited with fury and endued with great energy, that celebrated hero then, O kin
 And as regards thy other sons, that descendant of Bharata smote them all in that battle, with diverse kinds of shafts furnished with wings of gold and endued with great impetus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि वीरनु गदॆगळिंद आनॆगळन्नु संहरिसि होगिद्द भीमसेनन मार्गदल्लिये होगि भारती सेनॆय मध्यक्कॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा ततो वीरो ययौ मध्येन भारत।  
@@ -726,6 +866,11 @@ And as regards thy other sons, that descendant of Bharata smote them all in that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि रिपुवाहिनियन्नु दहिसुत्तिद्द, भिरुगाळियु मरगळन्नु भग्नगॊळिसुवंतॆ रणदल्लि नृपरन्नु बलवागि ध्वंसिसुत्तिद्द भीमनन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ददर्श तदा भीमं दहन्तं रिपुवाहिनीम्।  
@@ -745,6 +890,11 @@ And as regards thy other sons, that descendant of Bharata smote them all in that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+समरदल्लि अवनिंद वधिसल्पडुत्तिद्द रथिगळु, अश्वारोहिगळु, पदातिगळु मत्तु आनॆगळु जोरागि आर्तस्वरदल्लि कूगुत्तिद्दरु/वु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -772,6 +922,11 @@ And as regards thy other sons, that descendant of Bharata smote them all in that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मारिष! आ चित्रयोधि युद्धकुशलि भीमसेननिंद वधिसल्पडुत्तिद्द निन्न सेनॆयल्लि दॊड्ड हाहाकारवॆद्दितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हाहाकारश्च संजज्ञे तव सैन्यस्य मारिष।  
@@ -791,6 +946,11 @@ And as regards thy other sons, that descendant of Bharata smote them all in that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अस्त्रगळल्लि परिणितरादवरु ऎल्लरू भयपडदे वृकोदरनन्नु सुत्तुवरॆदु शस्त्रवृष्टियिंद ऎल्ल कडॆगळिंदलू आक्रमिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -823,6 +983,11 @@ And as regards thy other sons, that descendant of Bharata smote them all in that
 Then king Yudhishthira the just, disposing all his own divisions properly despatched twelve mighty car-warriors including Abhimanyu and others to follow Bhimasena behind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धाविसिबंदु शस्त्रभृतरल्लि श्रेष्ठनाद, लोकवीररिंद ऎल्लकडॆगळिंद मुत्तल्पट्ट पांडवनन्नु, घोर सेनॆयॊंदिगॆ चॆन्नागि युद्धमाडुत्तिद्द बली भीमसेननन्नु नोडि पार्षतनु अंगांगळल्लि गायगॊंडिद्द, क्रोधविषवन्नु कारुत्ता नॆलद मेलॆये निंतु युद्धमाडुत्तिद्द अंतकालदल्लि कालनंतॆ गदॆयन्नु हिडिदिद्द भीमसेननिगॆ आश्वासनॆ नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिद्रुतं शस्त्रभृतां वरिष्ठं  
@@ -851,6 +1016,11 @@ Then king Yudhishthira the just, disposing all his own divisions properly despat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ महात्मनु तक्षणवे भीमसेननन्नु तन्न रथद मेलेरिसिकॊंडु अवन अंगांगळॆल्लवन्नू चुच्चिद्द बाणगळन्नु तॆगॆदु गांढवागि आलंगिसि शत्रुगळ मध्यदल्लि अवनन्नु संतैसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशल्यमेनं च चकार तूर्ण-  
@@ -876,6 +1046,11 @@ Then king Yudhishthira the just, disposing all his own divisions properly despat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महा विमर्दन कार्यवु नडॆयुत्तिरलु निन्न पुत्रनु सहोदररन्नु समीपिसि हेळिदनु: “ई दुरात्मा द्रुपदन मगनु भीमसेनन नॆरविगॆ बंदुबिट्टनल्ल! इवनन्नु ऎल्लरू ऒट्टिगे संहरिसलु आक्रमणिसोण. ई शत्रुवु नम्म सेनॆगॆ हानियन्नुंटुमाडदंतॆ नोडिकॊळ्ळबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -911,6 +1086,11 @@ Then king Yudhishthira the just, disposing all his own divisions properly despat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन मातुगळन्नु केळि, धृष्टद्युम्ननन्नु सहिसिकॊळ्ळदे, हिरियण्णन आज्ञॆयिंद चोदितराद धार्तराष्ट्ररु युगक्षयददल्लि उग्र धूमकेतुगळंतॆ आयुधगळन्नॆत्तिकॊंडु अवनन्नु वधिसलु अवन मेलॆ ऎरगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा तु वाक्यं तममृष्यमाणा  
@@ -945,6 +1125,11 @@ Then king Yudhishthira the just, disposing all his own divisions properly despat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ वीररु चित्र धनुस्सुगळन्नु हिडिदु रथचक्रनेमिगळ गड-गडाशब्धदिंद भूमियन्नु नडुगिसुत्ता मेघगळु पर्वतद मेलॆ मळॆगरॆयुवंतॆ द्रुपदन मगनन्नु बाणगळिंद मुच्चिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरैरवर्षन् द्रुपदस्य पुत्रं  
@@ -968,6 +1153,11 @@ Then king Yudhishthira the just, disposing all his own divisions properly despat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ आ चित्रयोधि वीरनु अवर सुतीक्ष्ण शरगळु मेलॆ बीळुत्तिद्दरू समरदल्लि विचलितनागदे निन्न मक्कळ बाणगळन्नु तन्नदे बाणगळिंद कत्तरिसि रणदल्लि निंतनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -993,6 +1183,11 @@ Then king Yudhishthira the just, disposing all his own divisions properly despat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! निन्न पुत्रर मेलॆ तुंबा क्रुद्धनागि अवरन्नु कॊल्ललु द्रुपदात्मज युवक महारथनु दैत्यर मेलॆ समरदल्लि महेंद्रनु हेगो हागॆ प्रमोहनास्त्रवन्नु हूडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रुद्धो भृशं तव पुत्रेषु राजन्  
@@ -1017,6 +1212,11 @@ Then king Yudhishthira the just, disposing all his own divisions properly despat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग रणदल्लि नरवीररु प्रमोहनास्त्रदिंद हॊडॆयल्पट्टु बुद्धिसत्त्वगळन्नु कळॆदुकॊंडु प्रज्ञाहीनरादरु. आयुस्सन्नु कळॆदुकॊंडवरंतॆ प्रज्ञाहीनरागि बिद्दिरुव निन्न पुत्ररन्नु नोडि कुरुगळॆल्लरू कुदुरॆ-आनॆ-रथगळॊंदिगॆ ऎल्लकडॆ पलायनमाडतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रदुद्रुवुः कुरवश्चैव सर्वे  
@@ -1039,6 +1239,11 @@ Then king Yudhishthira the just, disposing all his own divisions properly despat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदे समयदल्लि शस्त्रभृतरल्लि श्रेष्ठनाद द्रोणनु द्रुपदनन्नु ऎदुरिसि अवनन्नु मूरु दारुण शरगळिंद हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नेव काले तु द्रोणः शस्त्रभृतां वरः।  
@@ -1058,6 +1263,11 @@ Then king Yudhishthira the just, disposing all his own divisions properly despat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! द्रोणन प्रहारदिंद बहुवागि गायगॊंड द्रुपदनु हिंदिन वैरवन्नु स्मरिसुत्ता रणदिंद बहुदूर हॊरटुहोदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1085,6 +1295,11 @@ Then king Yudhishthira the just, disposing all his own divisions properly despat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्रुपदनन्नु गॆद्दु प्रतापवान् द्रोणनु शंखवन्नु ऊदिदनु. अवन शंखस्वनवन्नु कीळि सर्व सोमकरू नडुगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जित्वा तु द्रुपदं द्रोणः शङ्खं दध्मौ प्रतापवान्।  
@@ -1104,6 +1319,11 @@ Then king Yudhishthira the just, disposing all his own divisions properly despat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग तेजस्वी शस्त्रभृतरल्लि श्रेष्ठ द्रोणनु निन्न मक्कळु रणदल्लि प्रमोहनास्त्रदिंद मूर्छितरागिद्दारॆंदु केळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1130,6 +1350,11 @@ Then king Yudhishthira the just, disposing all his own divisions properly despat
 <details><summary>Ganguli (vv. 51–70)</summary>
 
 Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग राजगृद्धी द्रोणनु त्वरॆमाडि आ रणक्कॆ धाविसिदनु. अल्लि प्रतापवान् महेष्वास भारद्वाजनु महारणदल्लि संचरिसुत्तिरुव धृष्टद्युम्ननन्नू भीमनन्नू नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1162,6 +1387,13 @@ Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मोहाविष्टरागिद्द निन्न पुत्ररन्नु नोडि आ महारथनु प्रज्ञास्त्रवन्नु बळसि मोहनास्त्रवन्नु नाशगॊळिसिदनु.
+
+आग हिंदॆ प्राणवन्नु पडॆद निन्न पुत्र महारथरु पुनः समरदल्लि भीम-पार्षतरॊंदिगॆ युद्ध माडतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रज्ञास्त्रमादाय मोहनास्त्रं व्यनाशयत्।  
@@ -1190,6 +1422,13 @@ Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग युधिष्ठिरनु तन्न सैनिकरन्नु ऒट्टुगूडिसि करॆदु हेळिदनु: “नीवु ऒट्टु शक्तियिंद युद्धदल्लि भीम-पार्षतरिगॆ सहायमाडि.
+
+सौभद्रने मॊदलाद हन्नॆरडु मंदि वीर रथरु कवचगळन्नु धरिसि अवरिद्दल्लिगॆ होगि. इल्लवादरॆ नन्न मनस्सु निश्चिंतवागिरलारदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1223,6 +1462,11 @@ Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अनुज्ञातराद शूर विक्रांतयोधिगळु हागॆये आगलॆंदु हेळि आ ऎल्ल पुरुषमानिनरू सूर्यनु मध्याकाशदल्लि बरलु तॆरळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त एवं समनुज्ञाताः शूरा विक्रान्तयोधिनः ॥ ५६ ॥  
@@ -1254,6 +1498,11 @@ Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अरिंदम केकयरु, द्रौपदेयरु, मत्तु वीर्यवान् धृष्टकेतुवु अभिमन्युवन्नु मुंदॆ माडिकॊंडु महासेनॆयिंद आवृतरागि समरदल्लि सूचीमुखवॆंब व्यूहवन्नु रचिसिकॊंडु आहवदल्लि धार्तराष्ट्रर रथसेनॆयन्नु भेदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केकया द्रौपदेयाश्च धृष्टकेतुश्च वीर्यवान्।  
@@ -1278,6 +1527,11 @@ Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! अभिमन्युवन्नु मुंदिट्टुकॊंडु आ महेष्वासरु बरलु भीमसेननिंद भयाविष्टरागिद्द मत्तु धृष्टद्युम्ननिंद विमोहितरागिद्द निन्न सेनॆयु तडॆदुकॊळ्ळलारदे मत्तेरिद अथवा मुर्छितरादवरंतॆ कूगाडुत्ता निंतित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् प्रयातान् महेष्वासानभिमन्युपुरोगमान् ।  
@@ -1300,6 +1554,11 @@ Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुवर्णविकृत ध्वजगळन्नु हॊंदिद्द आ महेष्वासरु धृष्टद्युम्न वृकोदररिगॆ सहाय माडलु धाविसि बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽभिजाता महेष्वासाः सुवर्णविकृतध्वजाः ।  
@@ -1319,6 +1578,11 @@ Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बॆंगावलागि बंद अभिमन्युपुरोगम महेष्वासरन्नु नोडि निन्न सेनॆयन्नु संहरिसुवल्लि निरतरागिद्द अवरिब्बरू संतोषगॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1340,6 +1604,11 @@ Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिगॆ सहायुकनागि बरुत्तिद्द गुरु द्रोणनन्नु नोडि पांचाल्य पार्षत वीरनु निन्न मक्कळन्नु वधिसलु मनस्सु माडलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1368,6 +1637,11 @@ Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग वृकोदरनन्नु केकयन रथद मेलेरिसि सुसंक्रुद्धनाद धृष्टद्युम्ननु अस्त्रपारग द्रोणनन्नु ऎदुरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रथं समारोप्य कैकेयस्य वृकोदरम्।  
@@ -1394,6 +1668,11 @@ Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु तम्म मेलॆ बेगनॆ बीळुत्तिद्दुदन्नु नोडि प्रतापवान् शत्रुनिषूदन भारद्वाजनु क्रुद्धनागि अवन बिल्लन्नु ऒंदे ऒंदु भल्लदिंद तुंडरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याभिपततस्तूर्णं भारद्वाजः प्रतापवान् ।  
@@ -1414,6 +1693,11 @@ Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अन्नविट्ट स्वामियन्नु स्मरिसुत्ता दुर्योधनन हितक्कागि पार्षतन मेलॆ अन्य नूरारु बाणगळन्नु प्रयोगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यांश्च शतशो बाणान् प्रेषयामास पार्षते।  
@@ -1433,6 +1717,11 @@ Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग इन्नॊंदु बिल्लन्नु ऎत्तिकॊंडु परवीरह पार्षतनु द्रोणनन्नु एळु शिलाशित रुक्मपुंखगळिंद हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1455,6 +1744,11 @@ Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अमित्रकर्शन द्रोणनु पुनः अवन चापवन्नु कत्तरिसिदनु मत्तु नाल्कु उत्तम सायकगळिंद बेगने अवन नाल्कु कुदुरॆगळन्नु घोर वैवस्वतक्षयक्कॆ कळुहिसिदनु. वीर्यवाननु भल्लदिंद अवन सारथियन्नु मृत्युलोकक्कॆ कळुहिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1483,6 +1777,11 @@ Those, O king, all proceeded against those mighty car-warriors, viz., thy sons.
 Beholding those heroes on their cars, resembling the Sun himself or the fire in splendour-those great bowmen of blazing effulgence and superb beauty, looking resplendent in that dreadful conflict with ornaments of gold,--thy mighty sons abandoned Bhima (with whom they had been fighting).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अश्वगळु हतगॊळ्ळलु तक्षणवे आ महारथनु रथदिंद हारि महाबाहु अभिमन्युविन महारथवन्नेरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हताश्वात् स रथात् तूर्णमवप्लुत्य महारथः।  
@@ -1502,6 +1801,11 @@ Beholding those heroes on their cars, resembling the Sun himself or the fire in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग भीमसेन पार्षतरु नोडुत्तिद्दंतॆये रथ-आनॆ-कुदुरॆगळॊंदिगॆ सेनॆयु नडुगुत्तिरुवुदु कंडुबंदितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1528,6 +1832,11 @@ Beholding those heroes on their cars, resembling the Sun himself or the fire in 
 The sons of Kunti, however, could not bear the sight of their abandoning the conflict alive."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमिततेजस्वि द्रोणनिंद सदॆबडियल्पडुत्तिद्द सेनॆयन्नु नोडि आ महारथरु ऎष्टे प्रयत्निसिदरू अवनन्नु तडॆयलु शक्यरागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्प्रभग्नं बलं दृष्ट्‌वा द्रोणेनामिततेजसा।  
@@ -1547,6 +1856,11 @@ The sons of Kunti, however, could not bear the sight of their abandoning the con
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणन निशित शरगळिंद वधिसल्पडुत्तिद्द आ सेनॆयु अल्लोलकल्लोलवाद महा सागरदंतॆ अल्लल्लिये सुत्ति सुत्ति बरुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1569,6 +1883,11 @@ The sons of Kunti, however, could not bear the sight of their abandoning the con
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ रीतियल्लिद्द अवरन्नु कंडु निन्न सेनॆयवरु बहळ हर्षितरादरु. क्रुद्धनागि शत्रुसेनॆयन्नु सुडुत्तिद्द आचार्यनन्नु नोडि ऎल्लकडॆगळिंद योधरु “साधु! साधु!” ऎंदु कूगिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा दृष्ट्वा च तत्सैन्यं जहृषे तावकं बलम्।  
@@ -1579,6 +1898,11 @@ The sons of Kunti, however, could not bear the sight of their abandoning the con
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 द्रोणाचार्यको अत्यन्त कुपित होकर शत्रुसेनापर टूटते और पाण्डव-सेनाको भागते देख आपके सैनिकोंको बड़ा हर्ष हुआ। भारत! आपके सभी योद्धा सब ओरसे द्रोणाचार्यको साधुवाद देने लगे॥७५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भीष्मवध पर्वदल्लि संकुलयुद्धदल्लि द्रोणपराक्रम ऎन्नुव ऎप्पत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -34,6 +34,11 @@ title_full = "157 सेमलका हार स्वीकार करन�
 "Bhishma said, 'Having settled this in his mind, the Salmali. in sorrow, himself caused all his branches, principal and subsidiary, to be cut off. Casting off his branches and leaves and flowers, at morn the tree looked steadily at the Wind, as he came towards him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनस्सिनल्लि ई रीति निश्चयिसि शाल्मलियु क्षुभितनागि स्वयं ताने तन्न शाखॆगळन्नू, रॆंबॆगळन्नू, उपशाखॆगळन्नू कॆळगॆ बीळिसिबिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निश्चित्य मनसा शाल्मलिः क्षुभितस्तदा।  
@@ -59,6 +64,11 @@ _भीष्मजीने कहा—_ राजन्! मन-ही-मन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ वृक्षवु रॆंबॆगळन्नू, ऎलॆ-कुसुमगळन्नू बीळिसि बॆळगागुवाग वायुवु बरुवुदन्नु निरीक्षिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स परित्यज्य शाखाश्च पत्राणि कुसुमानि च।  
@@ -82,6 +92,11 @@ _भीष्मजीने कहा—_ राजन्! मन-ही-मन
 <details><summary>Ganguli</summary>
 
 Filled with rage and breathing hard, the Wind advanced, felling large trees, towards that spot where the Salmali stood.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग वायुवु क्रुद्धनागि एदुसिरुबिडुत्ता महावृक्षगळन्नु बीळिसुत्ता शाल्मलियु इद्द प्रदेशक्कॆ आगमिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -111,6 +126,11 @@ Filled with rage and breathing hard, the Wind advanced, felling large trees, tow
 Beholding him divested of top and branches and leaves and flowers, the Wind, filled with joy, smilingly addressed that lord of the forest which had before such a gigantic appearance, these words.'
 
 "The Wind said, 'Filled with rage, O Salmali, I would have done to thee precisely what thou hast done to thyself by lopping off all thy branches.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎलॆगळिंद रहितनागिद्द, मुख्य शाखॆगळु कॆळगॆ बिद्दिद्द, पुष्पगळन्नु नॆलद मेलॆ हासिद्द मत्तु रॆंबॆगळु कत्तरिसल्पट्ट आ वृक्षवन्नु नोडि वायुवु मुदितनागि मुगुळ्नगुत्ता हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -147,6 +167,11 @@ Beholding him divested of top and branches and leaves and flowers, the Wind, fil
 Thou art now divested of thy proud top and flowers, and thou art now without thy shoots and leaves.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“शाल्मले! नानू कूड रोषगॊंडु निन्नन्नु हीगॆये माडबेकॆंदिद्दॆ. स्वयं नीने ई कष्ट कॆलसवन्नु माडिकॊंडुबिट्टिद्दीयॆ. निन्न रॆंबॆगळु कॆळगॆ बिद्दुबिट्टिवॆ. हूवुगळु, ऎलॆगळु, मॊग्गुगळु मत्तु अंकुरगळु ऎल्लवू नाशवागिबिट्टिवॆ. नीनु निन्नदे दुर्बुद्दियिंद ई विपत्तन्नु तंदुकॊंडिद्दीयॆ. निनगॆ नन्न बलवीर्यगळ बलियागबेकायितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमप्येवमेव त्वां कुर्वाणः शाल्मले रुषा।  
@@ -178,6 +203,11 @@ _वायुने कहा—_ शाल्मले! मैं भी रो
 In consequence of thy own evil counsels, thou hast been brought under my power.'
 
 "Bhishma continued, 'Hearing these words of the Wind, the Salmali felt great shame.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वायुविन ई मातन्नु केळि शाल्मलियु लज्जितगॊंडु नारदनु हेळिद्द मातुगळन्नु स्मरिसिकॊंडु पश्चात्ताप पट्टितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -216,6 +246,11 @@ _भीष्मजी कहते हैं—_ राजन्! वायु�
 Remembering also the words that Narada had said, he began to repent greatly for his folly. Even in this way, O tiger among kings, a weak and foolish person, by provoking the enmity of a powerful one, is at last obliged to repent like the Salmali in fable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजशार्दूल! इदे रीतियल्लि स्वयं दुर्बलनागिद्दु बलशालियॊंदिगॆ वैरवन्नु कट्टिकॊळ्ळुव मूर्खनु शाल्मलियंतॆ पश्चात्तापपडबेकागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं हि राजशार्दूल दुर्बलः सन् बलीयसा।  
@@ -235,6 +270,11 @@ Remembering also the words that Narada had said, he began to repent greatly for 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद दुर्बलनु बलवत्तरवादवरॊडनॆ वैरवन्नु कट्टिकॊळ्ळबारदु. हागॆ वैरवन्नु कट्टिकॊळ्ळुववनु शाल्मलियंतॆ शोचनीय स्थितियन्नु हॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -256,6 +296,11 @@ Remembering also the words that Narada had said, he began to repent greatly for 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! महामनस्वी पुरुषनु तन्नन्नु अवहेळन माडुववन मेलॆ वैरभाववन्नु प्रकटिसुवुदिल्ल. अवरु निधानवागि तम्म बलवन्नु तोरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि वैरं महात्मानो विवृण्वन्त्यपकारिषु।  
@@ -275,6 +320,13 @@ Remembering also the words that Narada had said, he began to repent greatly for 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्बुद्धि नरनु बुद्धिजीवियॊडनॆ वैरवन्नु माडबारदु. एकॆंदरॆ हत्तिय राशियन्नु हुताशननु हेगो हागॆ बुद्धिमानन बुद्धियु सुडुत्तदॆ. [^bmr_12_151_151_5]
+
+[^bmr_12_151_151_5]: तृणेष्विव ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +351,11 @@ Remembering also the words that Narada had said, he began to repent greatly for 
 <details><summary>Ganguli</summary>
 
 Even when possessed of equal might, people do not suddenly wage hostilities with those that have injured them. On the other hand, they display their might gradually, O king! A person of foolish understanding should never provoke the hostility of one that is possessed of intelligence. In such cases the intelligence of the intelligent man penetrates (the subject upon which it is employed) like fire penetrating a heap of dry grass. Intelligence is the most precious possession that a person call have. Similarly, O king, a man can have nothing here more valuable than might.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! नृप! पुरुषनल्लि बुद्धिय समान बेरॆ यावुदू इल्ल. जगत्तिनल्लि बुद्धिबलदिंद युक्तनागिरुववनन्नु ऎदुरिसुव बेरॆ याव पुरुषनू इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -332,6 +389,13 @@ Even when possessed of equal might, people do not suddenly wage hostilities with
 One should, therefore, overlook the wrongs inflicted by a person possessed of superior strength, even as one should overlook (from compassion) the acts of a child, and idiot, or one that is blind or deaf. The wisdom of this saying is witnessed in thy case, O slayer of foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! शत्रुहन्! आदुदरिंद बालक, जड, किवुड मत्तु बलदल्लि तनगिंतलू अधिकनागिरुववनु – इवरॆल्लरू माडिद प्रतिकूल कर्मगळन्नु क्षमिसिबिडबेकु. ई क्षमाभाववन्नु निन्नल्लि काणुत्तिद्देनॆ. [^bmr_12_151_151_6]
+
+[^bmr_12_151_151_6]: जडांधबधिराय च ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् क्षमेत बालाय जडान्धबधिराय च।  
@@ -357,6 +421,11 @@ One should, therefore, overlook the wrongs inflicted by a person possessed of su
 The eleven Akshauhinis (of Duryodhana), O thou of great splendour, and the seven (collected by thyself), were not, in might equal to the single-handed Arjuna of high soul. All the troops (of Duryodhana), therefore, were routed and slain by that illustrious Pandava, that son of Paka's chastiser, as he coursed on the field of battle, relying on his own strength.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाद्युते! राजन्! हदिनॆंटु अक्षौहिणी सेनॆयू महात्मा अर्जुनन समनागिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षौहिण्यो दशैका च सप्त चैव महाद्युते।  
@@ -380,6 +449,11 @@ The eleven Akshauhinis (of Duryodhana), O thou of great splendour, and the seven
 <details><summary>Ganguli</summary>
 
 I have.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडु मत्तु इंद्रर यशस्वी पुत्रनु तन्न बलवन्नाश्रयिसि इल्लि रणदल्लि संचरिसुत्तिद्द समस्त सेनॆगळन्नू सदॆबडिदु नाशगॊळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -413,6 +487,11 @@ I have.
 O Bharata, discoursed to thee of the duties of kings and the morality of duties in detail. What else. O king, dost thou wish to hear!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! महाराज! नानु निनगॆ राजधर्म मत्तु आपद्धर्मगळ कुरितु विस्तारवागि हेळिद्देनॆ. निनगॆ इन्नू एनन्नु हेळबेकु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्ताश्च ते राजधर्मा आपद्धर्माश्च भारत।  
@@ -422,6 +501,11 @@ O Bharata, discoursed to thee of the duties of kings and the morality of duties 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतनन्दन! महाराज! मैंने तुमसे राजधर्म और आपद्धर्मका विस्तारपूर्वक वर्णन किया है, अब और क्या सुनना चाहते हो॥१६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि आपद्धर्म पर्वदल्लि पवनशाल्मलिसंवाद ऎन्नुव नूराऐवत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "011 श्रीकृष्णका युधिष्ठिर�
 
 श्रीकृष्णका युधिष्ठिरको इन्द्रद्वारा शरीरस्थ वृत्रासुरका संहार करनेका इतिहास सुनाकर समझाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+“निन्न शरीरदल्लिये इरुव शत्रुवन्नु नीनु इन्नू जयिसिल्ल!” ऎंदु वासुदेवनु युधिष्ठिरनिगॆ इंद्र-वृत्रर युद्धद धर्मरहस्यवन्नु उदाहरिसिदुदु (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "011 श्रीकृष्णका युधिष्ठिर�
 Vaisampayana said, "When Vyasa of wonderful achievements had concluded his speech to the king, the highly-puissant son of Vasudeva (Krishna) also addressed him. Knowing the king, the son of Pritha, afflicted in mind, and bereft of his relatives and kinsmen slain in battle, and appearing crest-fallen like the sun darkened eclipse, or fire smothered by smoke, that prop of the Vrishni race (Krishna), comforting the son of Dharma, essayed to address him thus."
 
 Vasudeva said, "All crookedness of heart leads to destruction (perdition?) and all rectitude leads to Brahman (spiritual excellence).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अद्भुत कर्मि व्यासनु नृपतिगॆ हीगॆ हेळलु महातेजस्वि वासुदेवनु अवनिगॆ ई मातुगळन्नाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ज्ञातिबांधवर संहारदिंद दीनमनस्कनागिद्द, मुळुगुत्तिरुव सूर्यनंतिद्द मत्तु हॊगॆयिरुव अग्नियंतिद्द, निर्विण्ण मनस्कनाद पार्थ नृपनन्नु अर्थमाडिकॊंड वृष्णिकुलोद्वहनु धर्मसुतनन्नु समाधानपडिसुत्ता हेळलु उपक्रमिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +109,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “कुटिलतॆयु मृत्युविगॆ दारि मत्तु सरळतॆयु ब्रह्मपद. ई विषयवन्नु तिळिद नीनु एकॆ प्रलपिसुत्तिरुवॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +152,11 @@ _भगवान् श्रीकृष्णने कहा—_ धर्म
 If this and this only is the aim and object of all true wisdom, then what can mental distraction do (to one who understands this)? Thy Karma has not yet been annihilated, nor have thy enemies been subjugated, for thou dost not yet know the enemies that are still lurking within thine own flesh.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नू नीनु माडबेकाद कर्मगळॆल्लवन्नू माडिमुगिसिल्ल मत्तु निन्न शत्रुगळॆल्लरन्नू नीनु जयिसिल्ल. निन्न शरीरदल्लिये इरुव शत्रुवन्नु नीनु हेगॆ अरितुकॊळ्ळुत्तिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव ते निष्ठितं कर्म नैव ते शत्रवो जिताः।  
@@ -162,6 +187,11 @@ If this and this only is the aim and object of all true wisdom, then what can me
 I shall (therefore) relate to thee truly as I have heard it, the story of the war of Indra with Vritra as it took place. In ancient times the Prithivi (earth), O king, was encompassed by Vritra, and by this abstraction of earthly matter, the seat of all odour, there arose bad odours on all sides, and the Performer of a hundred sacrifices (Indra), being much enraged by this act, hurled his thunderbolt at Vritra. And being deeply wounded by the thunderbolt of mighty Indra, Vritra entered into the (waters), and by doing so he destroyed their property. The waters being seized by Vritra, their liquid property left them. At this Indra became highly enraged and again smote him with his thunderbolt. And he (Vritra) smitten by the thunderbolt by the most powerful Indra betook himself to the Jyoti (luminous matter) and abstracted its inherent property. The luminous matter being overwhelmed by Vritra and its property, colour and form being thereby lost, the wrathful Indra again hurled his thunderbolt at him. And thus wounded again by Indra of immeasurable power, Vritra entered all on a sudden into the Vayu (gaseous matter). and thereafter made away with its inherent property. And this matter being overpowered by Vritra and its property, viz., touch being lost, Indra became again filled with wrath and flung his thunderbolt at him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ संबंधिसिदंतॆ वृत्रनॊंदिगॆ नडॆद युद्धद कुरितु यथाधर्मवागि केळिदंतॆ निनगॆ हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ते वर्तयिष्यामि यथाधर्मं यथाश्रुतम्।  
@@ -188,6 +218,11 @@ I shall (therefore) relate to thee truly as I have heard it, the story of the wa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! हिंदॆ वृत्रनिंद इडी पृथ्विये व्याप्तवागिबिट्टित्तल्लवे? अवनु पृथ्वियन्नु व्यापिसि भूमियिंद अदर सुगंधवन्नू अपहरिसिबिट्टिद्दनु. आग भूमियल्लॆल्ल दुर्गंधवे पसरिसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -227,6 +262,13 @@ I shall (therefore) relate to thee truly as I have heard it, the story of the wa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भूमियिंद गंधवन्नु अपहरिसलु शतक्रतुविगॆ कोपवुंटायितु. क्रुद्धनाद अवनु वृत्रन मेलॆ घोर वज्रवन्नु प्रयोगिसिदनु.
+
+अत्यंत तेजस्सिद्द वज्रदिंद कॊल्लल्पडुत्तिद्द वृत्रनु ऒडनॆये भूमियन्नु बिट्टु जलप्रदेशवन्नु आवरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृत्रस्य स ततः क्रुद्धो घोरं वज्रमवासृजत्।  
@@ -259,6 +301,11 @@ I shall (therefore) relate to thee truly as I have heard it, the story of the wa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीरिनल्लि व्याप्तनाद वृत्रनु अदरल्लिरुव रसवन्नु अपहरिसलु शतक्रतुवु पुनः क्रुद्धनागि अवन मेलॆ वज्रवन्नु प्रयोगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्सु वृत्रगृहीतासु रसे च विषये हृते ॥ १० ॥  
@@ -290,6 +337,11 @@ I shall (therefore) relate to thee truly as I have heard it, the story of the wa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अत्यंत तेजोयुक्त वज्रदिंद वधिसल्पडुत्तिद्द वृत्रनु कूडलॆ ज्योतियन्नु प्रवेशिसि आ प्रदेशवन्नु आवरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वध्यमानो वज्रेण तस्मिन्नमिततेजसा ॥ ११ ॥  
@@ -315,6 +367,11 @@ I shall (therefore) relate to thee truly as I have heard it, the story of the wa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ज्योतियन्नु व्यापिसि वृत्रनु अदरल्लिरुव रूपवन्नु अपहरिसलु शतुक्रतुवु क्रुद्धनागि पुनः अवन मेलॆ वज्रवन्नु प्रयोगिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +404,11 @@ I shall (therefore) relate to thee truly as I have heard it, the story of the wa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अत्यंत तेजोयुक्त वज्रदिंद वधिसल्पडुत्तिद्द वृत्रनु कूडले वायुवन्नु प्रवेशिसि अदन्नु व्यापिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वध्यमानो वज्रेण तस्मिन्नमिततेजसा ॥ १३ ॥  
@@ -372,6 +434,11 @@ I shall (therefore) relate to thee truly as I have heard it, the story of the wa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वायुवन्नु व्यापिसि वृत्रनु अदरल्लिरुव स्पर्शगुणवन्नु अपहरिसलु शतक्रतुवु क्रुद्धनागि अवन मेलॆ पुनः वज्रवन्नु प्रयोगिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -409,6 +476,11 @@ I shall (therefore) relate to thee truly as I have heard it, the story of the wa
 And wounded therein by the mighty (Indra), he overwhelmed the Akasa (ether), and took away its inherent property, and the Akasa being overwhelmed by Vritra, and its property, sound being destroyed, the god of a hundred sacrifices highly incensed, again smote him with his thunderbolt.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अमित तेजस्वी वज्रदिंद वधिसल्पडुत्तिद्द वृत्रनु कूडले आकाशक्कॆ हारि आ प्रदेशवन्नु व्यापिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वध्यमानो वज्रेण तस्मिन्नमिततेजसा ॥ १५ ॥  
@@ -434,6 +506,11 @@ And wounded therein by the mighty (Indra), he overwhelmed the Akasa (ether), and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अकाशवन्नु व्यापिसि वृत्रनु अदरल्लिरुव शब्धवन्नु अपहरिसलु क्रुद्धनाद शतक्रतुवु अवन मेलॆ पुनः वज्रवन्नु प्रयोगिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -471,6 +548,11 @@ And wounded therein by the mighty (Indra), he overwhelmed the Akasa (ether), and
 And thus smitten by the mighty Indra, he suddenly entered into his (Sakra's) body, and took away its essential attributes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अमित तेजस वज्रदिंद वधिसल्पडुतिद्द वृत्रनु कूडले शक्रनन्नु प्रवेशिसि अवन विषयवन्नु व्यापिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वध्यमानो वज्रेण तस्मिन्नमिततेजसा ॥ १७ ॥  
@@ -500,6 +582,11 @@ And thus smitten by the mighty Indra, he suddenly entered into his (Sakra's) bod
 <details><summary>Ganguli</summary>
 
 And overtaken by Vritra, he was filled with great illusion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृत्रासुरनु हिडिद अवनल्लि महा मोहवुंटायितु. मगू! आग रथंतर मंत्रदिंद वसिष्ठनु शक्रनन्नु पुनः ऎच्चरगॊळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -538,6 +625,11 @@ And overtaken by Vritra, he was filled with great illusion.
 And, O venerable sir, the mightiest of Bharata's race, we have heard that Vasistha comforted Indra (when he was thus afflicted) and that the god of a hundred sacrifices slew Vritra in his body by means of his invisible thunderbolt, and know, O prince, that this religious mystery was recited by Sakra to the great sages, and they in turn told it to me."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आग शरीरस्थनागिद्द वृत्रनन्नु शतक्रतुवु अदृश्य वज्रदिंदले संहरिसिदनॆंदु नावु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वृत्रं शरीरस्थं जघान भरतर्षभ।  
@@ -570,6 +662,11 @@ And, O venerable sir, the mightiest of Bharata's race, we have heard that Vasist
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! ई धर्मरहस्यवन्नु इंद्रने महर्षिगळिगॆ हेळिदनु. ऋषिगळु ननगॆ हेळिदुदन्नु नीनु केळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं धर्म्यं रहस्यं वै शक्रेणोक्तं महर्षिषु।  
@@ -579,6 +676,11 @@ And, O venerable sir, the mightiest of Bharata's race, we have heard that Vasist
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जनेश्वर! यह धर्मसम्मत रहस्य इन्द्रने महर्षियोंको बताया और महर्षियोंने मुझसे कहा। वही रहस्य मैंने आपको सुनाया है। आप इसे अच्छी तरह समझें॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि कृष्णधर्मसंवाद ऎन्नुव हन्नॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

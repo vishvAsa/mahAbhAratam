@@ -14,6 +14,11 @@ title_full = "055 धृतराष्ट्रको धैर्य देत
 
 धृतराष्ट्रको धैर्य देते हुए दुर्योधनद्वारा अपने उत्कर्ष और पाण्डवोंके अपकर्षका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+“नमगागि नीनु शोकिसबेकिल्ल. हॆदरबेकिल्ल. नावु शत्रुगळन्नु समरदल्लि जयिसलु समर्थरागिद्देवॆ.” ऎंदु तन्न जॊतॆगिरुव भीष्म, द्रोण, कृप, कर्ण मॊदलादवर पराक्रमवन्नु वर्णिसुत्ता दुर्योधननु धृतराष्ट्रनिगॆ आश्वासनॆयन्नु नीडिदुदु (1-66).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "055 धृतराष्ट्रको धैर्य देत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “महाराज! नमगागि नीनु शोकिसबेकिल्ल. हॆदरबेकिल्ल. राजन्! विभो! नावु शत्रुगळन्नु समरदल्लि जयिसलु समर्थरागिद्देवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,11 @@ _दुर्योधन बोला—_ महाराज! आप डरे�
 <details><summary>Ganguli</summary>
 
 "Duryodhana said, 'Fear not, O king. Nor shouldest thou grieve for us. O monarch, O lord, we are quite able to vanquish the foe in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थरु वनक्कॆ तॆरळिदाग मधुसूदननु परराष्ट्रगळन्नु मर्दिसिद केकय, धृष्टकेतु, पार्षत धृष्टद्युम्न मत्तु पार्थरन्नु अनुयायिसिद अन्य राजर बृहत्ताद महा सेनॆयन्नु ऒंदुगूडिसि बंदिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -101,6 +116,11 @@ _दुर्योधन बोला—_ महाराज! आप डरे�
 When the Parthas had been exiled to the woods, there came unto them the slayer of Madhu with a vast army in battle array and capable of crushing hostile kingdoms; and there also came unto them the Kekayas, and Dhrishtaketu, and Dhrishtadyumna of Pritha's race and numerous other kings in their train; and all those great car-warriors were assembled in a place not far from Indraprastha; and having assembled together they censured thee and all the Kurus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रप्रस्थद अनतिदूरदल्लिये आ महारथरु बंदु सेरि निन्न मत्तु कुरुगळ विरुद्ध व्यवहरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रप्रस्थस्य चादूरात् समाजग्मुर्महारथाः ।  
@@ -126,6 +146,13 @@ When the Parthas had been exiled to the woods, there came unto them the slayer o
 <details><summary>Ganguli</summary>
 
 And O Bharata, all those warriors with Krishna at their head paid their homage unto Yudhishthira clad in deerskin and seated in their midst. And all those kings then suggested to Yudhishthira that he should take back the kingdom. And all of them desired to slay thee with all the followers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! पक्कदल्लि वासिसुव अवरु कृष्णनन्नु प्रधाननन्नागि इट्टुकॊंडु जिनगळ मेलॆ कुळितिद्द युधिष्ठिरनन्नु पूजिसिदरु.
+
+आ नराधिपरु राज्यवन्नु हिंदॆ तॆगॆदुकॊळ्ळलु हेळिदरु. अवरु निन्नन्नु, निन्न बंधुगळॊंदिगॆ, तॆगॆदुहाकलु बयसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -155,6 +182,13 @@ And O Bharata, all those warriors with Krishna at their head paid their homage u
 <details><summary>Ganguli</summary>
 
 And hearing of all this, O bull of the Bharata race, I addressed Bhishma and Drona and Kripa, struck with fear, O king, at the prospect of the ruin that threatened our kindred. And I said unto them, 'I think the Pandavas will not abide by the agreement made by them; Vasudeva desireth our utter extinction.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि राजन्! भरतर्षभ! नानु बांधवर क्षयद भयदिंद भीतनागि भीष्म, द्रोण, कृपरिगॆ आग हेळिद्दॆनु:
+
+“वासुदेवनु नम्मन्नु संपूर्णवागि कित्तॊगॆयलु बयसुत्तानॆ. आदुदरिंद पांडवरु ऒप्पंददंतॆ नडॆदुकॊळ्ळुवुदिल्ल ऎंदु ननगन्निसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -187,6 +221,11 @@ And hearing of all this, O bull of the Bharata race, I addressed Bhishma and Dro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरनन्नु बिट्टु नीवॆल्ल महात्मरू वध्यरु. कुरुसत्तम धर्मज्ञ धृतराष्ट्रनु वध्यनल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋते च विदुरात् सर्वे यूयं वध्या मता मम।  
@@ -217,6 +256,11 @@ And hearing of all this, O bull of the Bharata race, I addressed Bhishma and Dro
 I think also that with the exception of Vidura all of you will be slain, although the chief of the Kurus, Dhritarashtra, conversant with morality, will not be included in the slaughter, O sire, effecting our complete destruction, Janardana wisheth to bestow upon Yudhishthira the entire kingdom of the Kurus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नम्मन्नु संपूर्णवागि कित्तॊगॆदु युधिष्ठिरनडियल्लि कुरुगळ ऒंदु राज्यवन्नु माडलु जनार्दननु बयसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुच्छेदं च कृत्स्नं नः कृत्वा तात जनार्दनः।  
@@ -240,6 +284,11 @@ I think also that with the exception of Vidura all of you will be slain, althoug
 <details><summary>Ganguli</summary>
 
 What should be done? Shall we surrender, or fly, or shall we fight the foe giving up every hope of life?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग समयवु प्राप्तवागिदॆ. यावुदक्कॆ? शरणुहोगलु? पलायन माडलु? अथवा प्राणगळन्नु तॊरॆदु शत्रुगळ विरुद्ध युद्ध माडबेके?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -274,6 +323,13 @@ What should be done? Shall we surrender, or fly, or shall we fight the foe givin
 If, indeed, we stand up against them, our defeat is certain, for all the kings of the earth are under Yudhishthira's command. The people of the realm are all annoyed with us, and all our friends also are angry with us. All the kings of the earth are speaking ill of us, and especially all our friends and relatives. There can be no fault in our surrender, for from time immemorial, the weaker party is known to conclude peace. I grieve, however, for that lord of men, my, blind father, who may, on my account, be overtaken by woe and misery that is endless. [It is known to thee, O king, even before this, that thy other sons were all opposed to the foe for pleasing me only].
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎदुरिसि युद्धमाडिदरॆ अदरल्लि नम्म पराजयवु निश्चितवादुदु. एकॆंदरॆ ऎल्ल पार्थिवरू युधिष्ठिरन वशदल्लिद्दारॆ.
+
+नम्म राष्ट्रवु विरक्तवागुत्तदॆ. मित्ररु कुपितरागुत्तारॆ. ऎल्ल पार्थिवरू, स्वजनरू ऎल्ल कडॆगळिंद नम्मन्नु धिक्करिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतियुद्धे तु नियतः स्यादस्माकं पराजयः।  
@@ -299,6 +355,11 @@ If, indeed, we stand up against them, our defeat is certain, for all the kings o
 <details><summary>Ganguli</summary>
 
 Those mighty car-warriors, the sons of Pandu, will, indeed, avenge their wrongs by destroying the whole race of king Dhritarashtra with all his counsellors.--(It was thus that I addressed them, and) seeing me afflicted by great anxiety and my senses tortured, Drona and Bhishma and Kripa and Drona's son then addressed me, saying, 'Fear not, O represser of foes, for if the foe wage hostilities with us, they will not be able to vanquish us when we take the field.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शरणु होदरॆ शाश्वत वर्षगळ वरॆगॆ बंधुगळल्लि दोषवुळियुत्तदॆ. प्रज्ञानेत्र, जनेश्वर, तंदे निन्न कुरितु शोकिसुत्तेनॆ. नन्निंदागि अवनु कॊनॆयिल्लद कष्टगळन्नु पडॆदिद्दानॆ. दुःखवन्नु हॊंदिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -332,6 +393,11 @@ Those mighty car-warriors, the sons of Pandu, will, indeed, avenge their wrongs 
 Every one of us is singly capable of vanquishing all the kings of the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ ननगॆ प्रियवादुदन्नु माडलोसुग निन्न पुत्ररे शत्रुगळु मुंदुवरॆयुवुदन्नु तडॆदिद्दारॆ. नरोत्तम! इदु निनगॆ संपूर्णवागि तिळिदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्कृते दुःखमापन्नं क्लेशं प्राप्तमनन्तकम्।  
@@ -357,6 +423,11 @@ Every one of us is singly capable of vanquishing all the kings of the earth.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महारथि पांडवरु अमात्यरॊंदिगॆ राज धृतराष्ट्रन कुलवन्नु कित्तॊगॆदु वैरक्कॆ प्रतीकारगॊळिसुत्तारॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -390,6 +461,13 @@ Every one of us is singly capable of vanquishing all the kings of the earth.
 Let them come.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आग द्रोण, भीष्म, कृप मत्तु द्रौणियरु, नानु महा चिंतॆयल्लिद्देनॆंदु मत्तु नन्न इंद्रियगळु व्यथितवागिवॆयॆंदु आलोचिसि हेळिद्दरु:
+
+“परंतप! जनेश्वर! इतररु नमगॆ बॆदरिकॆ हाकिदरॆ नावु भयपडबेकागिल्ल. इतररु नम्मन्नु युद्धदल्लि जयिसलु असमर्थरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रोणोऽब्रवीद् भीष्मः कृपो द्रौणिश्च भारत।  
@@ -419,6 +497,11 @@ Let them come.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒब्बॊब्बरागि नावु सर्व पार्थिवरन्नु गॆल्ललु समर्थरु. बरलि! अवर दर्पवन्नु ई हरित बाणगळिंद नाशपडिसुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकैकशः समर्थाः स्मो विजेतुं सर्वपार्थिवान्।  
@@ -442,6 +525,11 @@ Let them come.
 <details><summary>Ganguli</summary>
 
 With keen-edged arrows we will curb their pride. Inflamed with anger upon the death of his father, this Bhishma (amongst us) in days of old had conquered all the kings of the earth, on a single car.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! हिंदॆ अवन तंदॆयु मृतनाद नंतर भीष्मनु क्रुद्धनागि सर्व पार्थिवरन्नु ऒंदे रथदिंद गॆद्दिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -475,6 +563,11 @@ With keen-edged arrows we will curb their pride. Inflamed with anger upon the de
 O Bharata, his wrath excited, that best of the Kurus smote numberless ones amongst them, whereupon from fear, they are surrendered to this Devavrata seeking his protection.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कोपदिंद कुरुसत्तमनु अवरल्लि बहळरन्नु संहरिसिदनु. आग अवरु भयदिंद देवव्रतन शरणु होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जघान सुबहूंस्तेषां संरब्धः कुरुसत्तमः।  
@@ -494,6 +587,11 @@ O Bharata, his wrath excited, that best of the Kurus smote numberless ones among
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नम्मॊंदिगॆ ई भीष्मनु रणदल्लि शत्रुगळन्नु गॆल्ललु सुसमर्थनु. आदुदरिंद भरतर्षभ! निन्न भीतियन्नु कळॆदुको!” इदु आ समयदल्लि ई अमितौजसर निश्चयवागित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -520,6 +618,11 @@ O Bharata, his wrath excited, that best of the Kurus smote numberless ones among
 <details><summary>Ganguli</summary>
 
 That Bhishma, united with us, is still capable of vanquishing the foe in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ इडी भूमियु शत्रुगळ वशदल्लित्तु. ईग अवरु युद्धदल्लि नम्मन्नु गॆल्ललु समर्थरिल्ल. एकॆंदरॆ शत्रु पक्षवु ऒडॆदिदॆ. पांडवरु इंदु तम्म वीर्यवन्नु कळॆदुकॊंडिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -549,6 +652,11 @@ That Bhishma, united with us, is still capable of vanquishing the foe in battle.
 Let thy fears, therefore, O bull of the Bharata race, be all dispelled.'
 
 "Duryodhana continued, 'Even this was the resolve then formed by these heroes of immeasurable energy. The whole earth was formerly under the foe's command. Now, however, they are incapable of vanquishing us in battle, for our enemies, the sons of Pandu, are now without allies and destitute of energy. O bull of the Bharata race, the sovereignty of the earth now resteth in me, and the kings also, assembled by me, are of the same mind with me in weal or woe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! ईग पृथ्विय आगुहोगुगळु नम्म मेलॆ निंतिवॆ. नानु करॆदु तंदिरुव राजरु सुख दुःखगळल्लि ऒंदे उद्देशवन्निट्टुकॊंडिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -581,6 +689,11 @@ Let thy fears, therefore, O bull of the Bharata race, be all dispelled.'
 Know thou, O best of the Kuru race, that all these kings, O slayer of foes, can, for my sake, enter into the fire or the sea.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुसत्तम! परंतप! ननगागि ई राजरु ऎल्लरू अग्नियन्नादरू अथवा समुद्रवन्नादरू हॊगबल्लरु. अदन्नु तिळिदुको!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्यग्निं प्रविशेयुस्ते समुद्रं वा परंतप।  
@@ -600,6 +713,11 @@ Know thou, O best of the Kuru race, that all these kings, O slayer of foes, can,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु दुःखिसुत्तिरुवुदन्नु नोडि निनगॆ हुच्चेनादरू हिडिदिदॆयो ऎंदु अवरु नगुत्तिद्दारॆ. भीतनागि बहुविधदल्लि विलपिसुत्तिरुव नीनु शत्रुगळन्नु हॊगळुत्तिद्दीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -631,6 +749,11 @@ Know thou, O best of the Kuru race, that all these kings, O slayer of foes, can,
 They are all laughing at thee, beholding thee filled with grief and including in these lamentations like one out of his wits, and affrighted at the praises of the foe. Every one amongst these kings is able to withstand the Pandavas. Indeed, sire, every one regardeth himself; let thy fears, therefore, be dispelled.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लिरुव ऒब्बॊब्ब राजनू पांडवरन्नु ऎदुरिसलु समर्थनु. ऎल्लरू आत्मपूर्वकवागि अदन्नु तिळिदिद्दारॆ. निनगॆ बंदिरुव भयवन्नु तॆगॆदुहाकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषां ह्येकैकशो राज्ञां समर्थः पाण्डवान् प्रति।  
@@ -654,6 +777,11 @@ They are all laughing at thee, beholding thee filled with grief and including in
 <details><summary>Ganguli</summary>
 
 Even Vasava himself is not capable of vanquishing my vast host. The Self-create Brahma himself, if desirous of slaying it, cannot annihilate it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नम्म ई समग्र सेनॆयॆल्लवन्नू नाशगॊळिसलु वासवनिगू, अक्षयरूपी, स्वयंभु ब्रह्मनिगू साध्यविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -692,6 +820,11 @@ Even Vasava himself is not capable of vanquishing my vast host. The Self-create 
 Having given up all hopes of a city, Yudhishthira craveth only five villages, affrighted, O lord, at the army I have assembled and at my power.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! नन्न प्रभाव मत्तु सेनॆगॆ हॆदरि युधिष्ठिरनु पुरवन्नु बिट्टु ऐदु ग्रामगळन्नु बेडुत्तिद्दानॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरः पुरं हित्वा पञ्च ग्रामान् स याचति।  
@@ -717,6 +850,11 @@ Having given up all hopes of a city, Yudhishthira craveth only five villages, af
 The belief thou entertainest in the prowess of Vrikodara, the son of Kunti, is unfounded. O Bharata, thou knowest not the extent of my prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंतीपुत्र वृकोदरनु समर्थ ऎंदु नीनु एनु अभिप्राय पडुत्तीयो अदु सुळ्ळु. भारत! निनगॆ नन्न संपूर्ण प्रभाववु तिळिदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समर्थं मन्यसे यच्च कुन्तीपुत्रं वृकोदरम्।  
@@ -736,6 +874,11 @@ The belief thou entertainest in the prowess of Vrikodara, the son of Kunti, is u
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गदायुद्धदल्लि ननगॆ समनादवनु भूमियल्लिये यारू इल्ल. यारू नन्नन्नु मीरिसिल्ल. यारू मीरिसुवुदू इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -762,6 +905,11 @@ The belief thou entertainest in the prowess of Vrikodara, the son of Kunti, is u
 There is none on earth equal to me in an encounter with the mace. None have ever surpassed me in such an encounter, nor will any surpass me.
 
 With devoted application and undergoing many privations, I have lived in my preceptor's abode. I have completed my knowledge and exercises there. It is for this that I have no fear either of Bhima or of others.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उद्देशवन्निट्टुकॊंडे कष्टपट्टु नानु ई विद्यॆयल्लि पारंगतनागिद्देनॆ. आदुदरिंद ननगॆ भीमन स्वल्पवे भयवॆन्नुवुदन्नू तिळिदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -794,6 +942,11 @@ With devoted application and undergoing many privations, I have lived in my prec
 When I humbly waited upon Sankarshana (my preceptor), blessed be thou, it was his firm conviction that Duryodhana hath no equal in the mace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संकर्षणनल्लि नानु कलियुत्तिद्दाग गदायुद्धदल्लि दुर्योधनन समनिल्ल ऎंदु निश्चयवागित्तु. निनगॆ मंगळवागलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनसमो नास्ति गदायामिति निश्चयः।  
@@ -824,6 +977,11 @@ When I humbly waited upon Sankarshana (my preceptor), blessed be thou, it was hi
 In battle I am Sankarshana's equal, and in might there is none superior to me on earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि नानु संकर्षणन सम. बलदल्लि भुवियल्लि अवनिगिंतलू अधिक. युद्धदल्लि भीमनु नन्न गदाप्रहारवन्नु सहिसिकॊळ्ळुवुदन्नु तिळिदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युद्धे संकर्षणसमो बलेनाभ्यधिको भुवि।  
@@ -843,6 +1001,11 @@ In battle I am Sankarshana's equal, and in might there is none superior to me on
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! रोषदिंद ऒंदे ऒंदु हॊडॆतवन्नु भीमनिगॆ कॊट्टरॆ अवनन्नु बेगनॆ वैवस्वतक्षयक्कॆ कॊंडॊय्यलु साकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -875,6 +1038,11 @@ In battle I am Sankarshana's equal, and in might there is none superior to me on
 Bhima will never be able to bear the blow of my mace in battle. A single blow, O king, that I may wrathfully deal unto Bhima will certainly, O hero, carry him without delay to the abode of Yama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! वृकोदरनु कैयल्लि गदॆयन्नु हिडिदिरुवुदन्नु नोडलु बयसुत्तेनॆ. अदक्कागिये नानु बहुकालदिंद प्रार्थिसुत्तिद्दॆ. अदे नन्न नित्य मनोरथवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इच्छेयं च गदाहस्तं राजन् द्रष्टुं वृकोदरम्।  
@@ -898,6 +1066,11 @@ Bhima will never be able to bear the blow of my mace in battle. A single blow, O
 <details><summary>Ganguli</summary>
 
 O king, I wish to see Vrikodara mace in hand. This hath been my long-cherished desire. Struck in battle with my mace, Vrikodara, the son of Pritha, will fall dead on the ground, his limbs shattered.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न गदॆयिंद हॊडॆयल्पट्टु पार्थ वृकोदरनु तन्न देहवु जज्जिहोगि भूमिय मेलॆ असुनीगि बीळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -925,6 +1098,11 @@ O king, I wish to see Vrikodara mace in hand. This hath been my long-cherished d
 Smitten with a blow of my mace, the mountains of Himavat may split into a hundred thousands fragments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न गदॆय प्रहारक्कॆ सिलुकिद हिमालय पर्वतवू सह नूरारु सहस्रारु पुडियागि कॆळगुरुळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदाप्रहाराभिहतो हिमवानपि पर्वतः ।  
@@ -948,6 +1126,11 @@ Smitten with a blow of my mace, the mountains of Himavat may split into a hundre
 <details><summary>Ganguli</summary>
 
 Vrikodra himself knoweth this truth, as also Vasudeva and Arjuna, that there is no one equal to Duryodhana in the use of mace.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदु अवनिगॆ मत्तु हागॆये वासुदेव-अर्जुनरिब्बरिगू कूड तिळिदिदॆ. गदायुद्धदल्लि दुर्योधनन समनादवनु इल्ल ऎन्नुवुदु निश्चयवागिहोगिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -975,6 +1158,11 @@ Vrikodra himself knoweth this truth, as also Vasudeva and Arjuna, that there is 
 Let thy fears, therefore, caused by Vrikodara. be dispelled, for I will certainly slay him in fierce conflict. Do not, O king, give way to melancholy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद महाहवदल्लि वृकोदरन कुरितु भयवन्नु तॆगॆदुहाकु. राजन्! नानु अवनन्नु कळुहिसुत्तेनॆ. चिंतॆयिल्लदवनागु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् ते वृकोदरमयं भयं व्येतु महाहवे।  
@@ -998,6 +1186,11 @@ Let thy fears, therefore, caused by Vrikodara. be dispelled, for I will certainl
 <details><summary>Ganguli</summary>
 
 And after I have slain him, numerous car-warriors of equal or superior energy, will, O bull among the Bharatas, speedily throw Arjuna down.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अवनु नन्निंद हतनाद तक्षण सरिसाटियराद मत्तु अवनिगिंतलू मीरिद रथिगळु अर्जुननन्नु सोलिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1025,6 +1218,11 @@ And after I have slain him, numerous car-warriors of equal or superior energy, w
 <details><summary>Ganguli</summary>
 
 Bhishma, Drona Kripa and Drona's son, Karna and, Bhurisravas, Salya, the king of Pragjyotish, and Jayadratha, the king of the Sindhus,--every one of these, O Bharata, is singly capable of slaying the Pandavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! भीष्म, द्रोण, कृप, द्रौणि, कर्ण, भूरिश्रव, प्राग्ज्योतिषाधिप, शल्य, सिंधुराज जयद्रथ इवरु ऒब्बॊब्बरे पांडवरन्नु संहरिसलु शक्तरु. ऒट्टागि इवरु क्षणदल्लि अवरन्नु यमसादनक्कॆ कळुहिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1060,6 +1258,11 @@ Bhishma, Drona Kripa and Drona's son, Karna and, Bhurisravas, Salya, the king of
 When united together, they will, within a moment, send Arjuna to the abode of Yama. There, indeed, is no reason why the united army of all the kings will be incapable of vanquishing Dhananjaya singly. A hundred times shrouded by immeasurable arrows shot by Bhishma and Drona and Drona's son and Kripa, and deprived of strength, Partha will have to go unto Yama's abode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समग्र पार्थिवर सेनॆयु पार्थ धनंजयनन्नु ऒब्बनन्ने सोलिसलु अशक्तरागिरुवुदु हेगॆ? कारणवु तिळियुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समग्रा पार्थिवी सेना पार्थमेकं धनंजयम् ॥ ४४ ॥  
@@ -1091,6 +1294,11 @@ When united together, they will, within a moment, send Arjuna to the abode of Ya
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनिंद, द्रोण, द्रौणि, कृपरिंद प्रयोगिसल्पट्ट नूरारु सहस्रारु बाणगळु पार्थनन्नु यमक्षयक्कॆ कळुहिसुववु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1149,6 +1357,11 @@ Our grandsire born of Ganga is, O Bharata, superior to Santanu himself.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! पितामह गांगेयनादरो ब्रह्मर्षिसदृषनाद, देवतॆगळिगू गॆल्ललु असाध्यनाद शंतनुविगॆ जनिसिदनु. “नीनु बयसदे सायुवुदिल्ल!” ऎंदु प्रसन्ननाद अवन तंदॆयु हेळिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हन्ता विद्यते चापि राजन् भीष्मस्य कश्चन ॥ ४७ ॥  
@@ -1180,6 +1393,11 @@ Our grandsire born of Ganga is, O Bharata, superior to Santanu himself.
 Like unto a regenerate saint, and incapable of being withstood by the very celestials, he took his birth amongst men. There is no slayer of Bhishma, O king, on earth, for his father, being gratified, gave him the boon,--Thou shalt not die except when it is thy own wish. And Drona took his birth in a water-pot from the regenerate saint Bharadwaja. And from Drona hath taken birth his son, having a knowledge of the highest weapons. And this the foremost of preceptors. Kripa also, hath taken his birth from the great Rishi Gautama. Born in a clump of heath this illustrious one, I think, is incapable of being slain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु द्रोणियल्लि ब्रह्मर्षि भरद्वाजनिगॆ जनिसिदनु. द्रोणनल्लि परमास्त्रवन्नु तिळिदिरुव द्रौणियु जनिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मर्षेश्च भरद्वाजाद् द्रोणो द्रोण्यामजायत ॥ ४८ ॥  
@@ -1205,6 +1423,11 @@ Like unto a regenerate saint, and incapable of being withstood by the very celes
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आचार्य मुख्यनागिरुव ई कृपनु महर्षि गौतमनिगॆ शरस्तंभदल्लि जनिसिदनु. ई श्रीमाननु अवध्यनॆंदु ननगन्निसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1236,6 +1459,11 @@ Like unto a regenerate saint, and incapable of being withstood by the very celes
 <details><summary>Ganguli</summary>
 
 Then again, O king, the father, mother and maternal uncle of Aswatthaman,--these three,--are not born of woman's womb. I have that hero also on my side.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! ई मूवरु अयोनिजरन्नु तंदॆ, तायि मत्तु सोदर मावनन्नागि पडॆद अश्वत्थामनु ननगॆ शूरनागिये इद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1272,6 +1500,11 @@ Then again, O king, the father, mother and maternal uncle of Aswatthaman,--these
 All these mighty car-warriors, O king, are like unto celestials, and can, O bull of the Bharata race, inflict pain on Sakra himself in battle. Arjuna is incapable of even looking at any one of these singly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! महाराज! इवरॆल्लरू देवसमान महारथिगळु. इवरु युद्धदल्लि शक्रनन्नू व्यथॆगॊळिसबल्लरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्रस्यापि व्यथां कुर्युः संयुगे भरतर्षभ।  
@@ -1295,6 +1528,11 @@ All these mighty car-warriors, O king, are like unto celestials, and can, O bull
 <details><summary>Ganguli</summary>
 
 When united together, these tigers among men will certainly slay Dhananjaya. Karna also, I suppose, is equal unto Bhishma and Drona and Kripa.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्म-द्रोण-कृपरन्नु कर्णनु होलुत्तानॆंदु ननगन्निसुत्तदॆ. भारत! “नन्न समनागिद्दीयॆ!” ऎंदु रामनिंद अवनु हेळिसिकॊंडिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1347,6 +1585,11 @@ O Bharata, Rama himself had told him,--Thou art equal unto me.
 Karna had two ear-rings born with him, of great brilliance and beauty; for Sachi's gratification Indra begged them of that repressor of foes, in exchange, O king, of an infallible and terrible shaft.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हुट्टुवागले कर्णनु हॊळॆयुव सुंदर कुंडलगळन्नु पडॆदिद्दनु. अदन्नु शचिगोस्करवागि महेंद्रनु परंतपनिंद केळि पडॆदनु. महाराज! बदलागि परम भयंकर शक्तियन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते शच्यर्थं महेन्द्रेण याचितः स परंतपः।  
@@ -1377,6 +1620,11 @@ Karna had two ear-rings born with him, of great brilliance and beauty; for Sachi
 How would Dhananjaya, therefore, escape with life from Karna who is protected by that arrow? My success, therefore, O king, is as certain as a fruit held fast in my own grasp. The utter defeat also of my foes is already bruited about on earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ शक्तियिंद रक्षितनाद अवनन्नु धनंजयनु हेगॆ गॆल्लुत्तानॆ? राजन्! कैयल्लि हिडिद फलदंतॆ विजयवु ननगॆ निश्चयवादुदु. शत्रुगळ संपूर्ण पराजयवु भूमियल्लि अभिव्यक्तवागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य शक्त्योपगूढस्य कस्माज्जीवेद् धनंजयः।  
@@ -1405,6 +1653,11 @@ How would Dhananjaya, therefore, escape with life from Karna who is protected by
 <details><summary>Ganguli</summary>
 
 This Bhishma, O Bharata, killeth every day ten thousand soldiers. Equal unto him are these bowmen, Drona, Drona's son and Kripa.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई भीष्मनु ऒंदे दिनदल्लि हत्तुसाविर योधरन्नु संहरिसुत्तानॆ. द्रोण, द्रौणि, कृपरू कूड अवनिगॆ सरिसमनागिरुववरे.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1439,6 +1692,13 @@ This Bhishma, O Bharata, killeth every day ten thousand soldiers. Equal unto him
 <details><summary>Ganguli</summary>
 
 Then, O repressor of foes, the ranks of the Samsaptaka warriors have made this resolution,--Either we will slay Arjuna or that Ape-bannered warrior will slay us. There are other kings also, who firm in their resolve of slaying Savyasachin, regard him as unequal to themselves. Why dost thou then apprehend danger from the Pandavas?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! क्षत्रिय संशप्तकर गुंपु “नावु अर्जुननन्नु अथवा अर्जुननु नम्मन्नु कॊल्लबेकु!” ऎंदु प्रतिज्ञॆयन्नु माडिरुवरु.
+
+विभो! हागॆये इन्नू अनेक राजरु सव्यसाचियन्नु वधिसुत्तेवॆ ऎंदु तिळिदिद्दारॆ. राजन्! एकॆ नीनु व्यथॆगॊळ्ळुत्तिरुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1482,6 +1742,11 @@ Then, O repressor of foes, the ranks of the Samsaptaka warriors have made this r
 When Bhimasena will be slain, O Bharata, who else (amongst them) will fight? Tell me this, O repressor of foes, if thou knowest any amongst the foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! परंतप! भीमसेननु हतनाद नंतर युद्धमाडलु बेरॆ यारिद्दारॆ? शत्रुगळ कुरितु नीनु तिळिदुकॊंडिद्दे आदरॆ इदन्नु ननगॆ हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेने च निहते कोऽन्यो युध्येत भारत ॥ ६० ॥  
@@ -1518,6 +1783,11 @@ When Bhimasena will be slain, O Bharata, who else (amongst them) will fight? Tel
 The five brothers, with Dhrishtadyumna and Satyaki,--these seven warriors of the enemy, O king, are regarded as their chief strength.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवरु ऎल्ल ऐवरु सहोदररु, धृष्टद्युम्न मत्तु सात्यकि ई एळु मंदि मात्र शत्रुगळ परम बलशालि योद्धरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्च ते भ्रातरः सर्वे धृष्टद्युम्नोऽथ सात्यकिः ॥ ६१ ॥  
@@ -1551,6 +1821,11 @@ The five brothers, with Dhrishtadyumna and Satyaki,--these seven warriors of the
 <details><summary>Ganguli</summary>
 
 Those, however, amongst us, that are our chief warriors, are Bhishma, Drona, Kripa, Drona's son, Karna, Somadatta, Vahlika, and Salya, the king of Pragjyotisha, the two kings (Vindha and Anuvinda) of Avanti, and Jayadratha; and then, O king, thy sons Dussasana, Durmukha, Dussaha, Srutayu; Chitrasena, Purumitra, Vivingsati, Sala, Bhurisravas, and Vikarna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! आदरॆ नम्मल्लि इवरु विशिष्टरागिद्दारॆ: भीष्म, द्रोण, कृप, द्रौणि, वैकर्तन कर्ण, सोमदत्त, बाह्लीक, प्राग्ज्योतिषाधिप, शल्य, अवंतियवरिब्बरु (विंद मत्तु अनुविंद), जयद्रथ, दुःशासन, दुर्मुख, दुःस्सह, श्रुतायु, चित्रसेन, पुरुमित्र, विविंशति, शल, भूरिश्रव मत्तु निन्न मग विकर्ण.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1592,6 +1867,11 @@ Those, however, amongst us, that are our chief warriors, are Bhishma, Drona, Kri
 O king, I have assembled one and ten Akshauhinis. The army of the enemy is less than mine, amounting only to seven Akshauhinis. How then can I be defeated?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नानु हन्नॊंदु अक्षौहिणिगळन्नु ऒट्टुहाकिद्देनॆ. शत्रुगळद्दु एळे इरुवाग नानु हेगॆ पराजय हॊंदुत्तेनॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षौहिण्यो हि मे राजन् दशैका च समाहृताः।  
@@ -1621,6 +1901,11 @@ O king, I have assembled one and ten Akshauhinis. The army of the enemy is less 
 <details><summary>Ganguli</summary>
 
 Vrihaspati hath said that an army which is less by a third ought to be encountered. My army, O king, exceedeth that of the foe by a third.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मूरने ऒंदु भाग कडिमॆयिरुव सेनॆयॊंदिगॆ युद्धमाडबेकॆंदु बृहस्पतियु हेळिद्दानॆ. राजन्! नन्न सेनॆयु शत्रुगळ सेनॆगिंत मूरने ऒंदु भाग हॆच्चिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1660,6 +1945,11 @@ Vrihaspati hath said that an army which is less by a third ought to be encounter
 Besides, O Bharata, I know that the enemy hath many defects, while mine, O lord, are endued with many good virtues.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! शत्रुगळल्लि नानु बहळष्टु गुणहीनतॆयन्नु मत्तु नम्मल्लि बहुमट्टिन गुणोदयवन्नु काणुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणहीनं परेषां च बहु पश्यामि भारत।  
@@ -1683,6 +1973,11 @@ Besides, O Bharata, I know that the enemy hath many defects, while mine, O lord,
 <details><summary>Ganguli</summary>
 
 Knowing all this, O Bharata, as also the superiority of my force and the inferiority of the Pandavas, it behoveth thee not to lose thy senses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! ई ऎल्ल नन्न बलद हॆच्चिनदन्नु मत्तु पांडवर न्यूनतॆगळन्नु अर्थमाडिकॊंडु नीनु दुःखिसबारदु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1710,6 +2005,11 @@ Knowing all this, O Bharata, as also the superiority of my force and the inferio
 'Having said this, O Bharata, that conqueror of hostile chiefs, Duryodhana, asked Sanjaya again, anxious to known more about the doings of the Pandavas.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! हीगॆ हेळि आ समयदल्लि एनन्नु तिळिदुकॊळ्ळबेकु ऎंदु अरितिरुव आ परपुरंजयनु संजयनन्नु पुनः केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा संजयं भूयः पर्यपृच्छत भारत।  
@@ -1719,6 +2019,11 @@ Knowing all this, O Bharata, as also the superiority of my force and the inferio
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जनमेजय! ऐसा कहकर शत्रुनगरविजयी दुर्योधनने शत्रुओंकी स्थिति जान लेनेके पश्चात् समयोचित कर्तव्योंकी जानकारीके लिये पुनः संजयसे प्रश्न किया॥६९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि यानसंधि पर्वदल्लि दुर्योधनवाक्यदल्लि ऐवत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

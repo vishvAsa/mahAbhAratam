@@ -14,6 +14,11 @@ title_full = "109 घटोत्कचद्वारा अलम्बुष�
 
 घटोत्कचद्वारा अलम्बुषका वध और पाण्डव-सेनामें हर्ष-ध्वनि
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+घटोत्कचनिंद अलंबुसन वधॆ (1-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "109 घटोत्कचद्वारा अलम्बुष�
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Having fled away from Bhima, Alamvusha, in another part of the field, careered fearlessly in battle. And while he was thus fearlessly careering in battle, the son of Hidimva rushed impetuously at him and pierced him with keen shafts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “हीगॆ अलंबुसनु युद्धदल्लि भीतियिल्लदवनंतॆ संचरिसुत्तिरलु हैडिंबनु बेगनॆ बंदु निशित शरगळिंद हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _संजय कहते हैं—_ राजन्! युद्धमे�
 <details><summary>Ganguli</summary>
 
 The battle between those two lions among Rakshasas became terrible. Both of them invoked into existence illusions like Sakra and Samvara (in days of old).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ इब्बरु राक्षससिंहर नडुवॆ परस्पररिगॆ भयवन्नुंटुमाडुव युद्धवु नडॆयितु. शक्र-शंबररंतॆ अवरु विविध मायॆगळन्नु निर्मिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -127,6 +142,11 @@ Alamvusha, excited with rage, attacked Ghatotkacha. Indeed, that encounter betwe
 Then Ghatotkacha having pierced Alamvusha, in the centre of the chest with twenty long shafts, repeatedly roared like a lion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अलंबुसनु तुंबा क्रुद्धनागि घटोत्कचनन्नु हॊडॆदनु. घटोत्कचनादरो अलंबुसन ऎदॆगॆ इप्पत्तु नाराचगळिंद हॊडॆदु मत्तॆ मत्तॆ सिंहनादगैदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घटोत्कचस्तु विंशत्या नाराचानां स्तनान्तरे ॥ ४ ॥  
@@ -156,6 +176,11 @@ Then Ghatotkacha having pierced Alamvusha, in the centre of the chest with twent
 <details><summary>Ganguli</summary>
 
 Smilingly, O king, Alamvusha also, repeatedly piercing the invincible son of Hidimva, uttered loud roars in joy, filling the entire welkin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! हागॆये अलंबुसनु युद्धदुर्मद हैडिंबनन्नु हॊडॆदु आकाशवन्नु ऎल्लकडॆ तुंबुवंतॆ जोरागि गर्जिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -189,6 +214,11 @@ Smilingly, O king, Alamvusha also, repeatedly piercing the invincible son of Hid
 Then, those two foremost of Rakshasas, endued with great might, became filled with rage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ तुंबा संक्रुद्धरागिद्द आ इब्बरु महाबल राक्षसेंद्ररु मायायुद्धदल्लि तॊडगिदरु. आदरॆ अवरिब्बरल्लि यारू ऒब्बरन्नॊब्बरु मीरिसुवंतिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तौ भृशसंक्रुद्धौ राक्षसेन्द्रौ महाबलौ ॥ ६ ॥  
@@ -214,6 +244,11 @@ Then, those two foremost of Rakshasas, endued with great might, became filled wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नूरारु मायॆगळन्नु सृष्टिसि परस्पररन्नु मरुळुमाडिदरु. मायायुद्धदल्लि कुशलराद अवब्बरू मायायुद्धवन्नाडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -244,6 +279,11 @@ Then, those two foremost of Rakshasas, endued with great might, became filled wi
 <details><summary>Ganguli</summary>
 
 They fought with each other, displaying their powers of illusion, but without any of them getting any advantage over the other. Each, creating a hundred illusions, stupefied the other. Both accomplished in producing' illusions, O king, that Ghatotkacha displayed in battle, were all destroyed, O monarch, by Alamvusha, producing similar illusions of his own.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! राजन्! घटोत्कचनु युद्धदल्लि एनेनु मायॆगळन्नु तोरिसुत्तिद्दनो अवुगळन्नु अलंबुसनु मायॆयिंदले नाशगॊळिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -277,6 +317,11 @@ They fought with each other, displaying their powers of illusion, but without an
 Beholding that prince of Rakshasas, viz., Alamvusha, who was accomplished in producing illusions, fight in that manner, the Pandavas became filled with anxiety, they then caused him to be surrounded by many foremost of car-warriors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ युद्धमाडुत्तिद्द आ मायायुद्धविशारद राक्षसेंद्र अलंबुसनन्नु नोडि पांडवरु क्रुद्धरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तथा युध्यमानं तु मायायुद्धविशारदम् ॥ ९ ॥  
@@ -306,6 +351,11 @@ Beholding that prince of Rakshasas, viz., Alamvusha, who was accomplished in pro
 <details><summary>Ganguli</summary>
 
 Bhimasena and others, O monarch, all rushed in rage against him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! आग तुंबा संक्रुद्धराद भीमसेनादि रथप्रवररु संक्रुद्धरागि धाविसि बंदु अवनन्नु सुत्तुवरॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -339,6 +389,11 @@ Bhimasena and others, O monarch, all rushed in rage against him.
 Hemming him, O sire, on all sides by means of numberless cars, they shrouded him from every side with shafts, like men in a forest encompassing an elephant with blazing brands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मारिष! अवनन्नु रथसमूहगळिंद सुत्तुवरॆदु ऎल्लकडॆगळिंदलू आनॆयन्नु उल्कॆगळिंदलो ऎंबंतॆ बाणगळिंद मुच्चिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त एनं कोष्ठकीकृत्य रथवंशेन मारिष ॥ ११ ॥  
@@ -364,6 +419,11 @@ Hemming him, O sire, on all sides by means of numberless cars, they shrouded him
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु अवर अस्त्रवेगवन्नु तन्न अस्त्रमायॆयिंद नाशगॊळिसि काड्गिच्चिनिंद आनॆयु बिडिसिकॊळ्ळुवंतॆ आ रथसमूहगळिंद मुक्तनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +454,11 @@ Hemming him, O sire, on all sides by means of numberless cars, they shrouded him
 <details><summary>Ganguli</summary>
 
 Baffling that shower of weapons by means of the illusion of his own weapons, freed himself from that press of cars like an elephant from a forest conflagration.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मारिष! अवनु इंद्रन वज्रायुधदंत ध्वनियुळ्ळ घोर धनुस्सन्नु टेंकरिसि मारुतियन्नु इप्पत्तैदु, भैमसेनियन्नु ऐदु, मत्तु युधिष्ठिरनन्नु मूररिंद हॊडॆदु, सहदेवनन्नु एळरिंद, नकुलनन्नु इप्पत्तॊंदरिंद, मत्तु ऐवरु द्रौपदेयरन्नु ऐदैदु शरगळिंद हॊडॆदु घोरवागि सिंहनादगैदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -462,6 +527,11 @@ Then drawing his terrible bow whose twang resembled the thunder of Indra, he pie
 Then Bhimasena pierced him in return with nine shafts, and Sahadeva with five. And Yudhishthira pierced the Rakshasa with a hundred shafts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदक्कॆ प्रतियागि आ राक्षसनन्नु भीमसेननु ऒंभत्तु, सहदेवनु ऐदु, नकुलनु अरवत्नाल्कु, द्रौपदेयरु तला मूरु मत्तु युधिष्ठिरनु नूररिंद हॊडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं भीमसेनो नवभिः सहदेवस्तु पञ्चभिः।  
@@ -486,6 +556,11 @@ Then Bhimasena pierced him in return with nine shafts, and Sahadeva with five. A
 <details><summary>Ganguli</summary>
 
 And Nakula pierced him with three shafts. The son of Hidimva having pierced him with five hundred shafts, Alamvusha once more pierced him with seventy, and that mighty warrior uttered a loud roar.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबल हैडिंबनु राक्षसनन्नु ऐनूरु शरगळिंद हॊडॆदु पुनः ऎप्पत्तरिंद हॊडॆदु गर्जिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -548,6 +623,11 @@ With that loud roar of Ghatotkacha the earth shook, O king, with her mountains a
 Deeply pierced on all sides by those great bowmen and mighty car-warriors, Alamvusha pierced each of them in return with five arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल महारथरिंद ऎल्लकडॆगळिंद हागॆ प्रहरिसल्पट्ट आ महेष्वासनु अवरॆल्लरन्नू ऐदैदु शरगळिंद तिरुगि हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽतिविद्धो महेष्वासैः सर्वतस्तैर्महारथैः ॥ १९ ॥  
@@ -579,6 +659,11 @@ Deeply pierced on all sides by those great bowmen and mighty car-warriors, Alamv
 Then that Rakshasa, O chief of the Bharatas, viz., the son of Hidimva, filled with rage, pierced that other angry Rakshasa in battle with many shafts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! युद्धदल्लि क्रुद्धनागिरुव आ राक्षसनन्नु तिरुगि क्रुद्धनाद हैडिंबनु एळु शरगळिंद हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं क्रुद्धं राक्षसं युद्धे प्रतिक्रुद्धस्तु राक्षसः ॥ २० ॥  
@@ -604,6 +689,11 @@ Then that Rakshasa, O chief of the Bharatas, viz., the son of Hidimva, filled wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अतियागि गायगॊंड आ महाबल राक्षसेंद्रनु तक्षणवे बलवन्नु उपयोगिसि स्वर्णपुंखगळ शिलाशित बाणगळन्नु प्रयोगिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -636,6 +726,11 @@ Then that Rakshasa, O chief of the Bharatas, viz., the son of Hidimva, filled wi
 Then that mighty prince of Rakshasas, viz., Alamvusha, deeply pierced, quickly shot countless shafts equipped with wings of gold and whetted on stone.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ नतपर्व शरगळु रोषगॊंड महाबलशालि उग्र सर्पगळु गिरिगळन्नु हॊगुवंतॆ राक्षसनन्नु प्रवेशिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते शरा नतपर्वाणो विविशू राक्षसं तदा ॥ २२ ॥  
@@ -665,6 +760,11 @@ Then that mighty prince of Rakshasas, viz., Alamvusha, deeply pierced, quickly s
 <details><summary>Ganguli</summary>
 
 Those shafts, perfectly straight, all entered the body of Ghatotkacha, like angry snakes of great strength entering a mountain summit. Then the Pandavas, O king, filled with anxiety, and Hidimva's son Ghatotkacha, also sped at their foe from every side clouds of keen shafts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग आ पांडवरु मत्तु हैडिंब घटोत्कचरु उद्विग्नरागि ऎल्लकडॆगळिंद निशित शरगळन्नु प्रयोगिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -791,6 +891,11 @@ He rushed with great impetuosity towards the car of the prince of Rakshasas, tha
 He then took him up from the car, like Garuda taking up a snake.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समरदल्लि विजयाकांक्षिगळाद पांडवरिंद प्रहरिसल्पडुत्तिरुव अवनु सुट्टुहोद पर्वत शिखरदंतॆ मत्तु ऒडॆदुहोद काडिगॆय राशियंतॆ हॊळॆयुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथाद् रथमभिद्रुत्य क्रुद्धो हैडिम्बिराक्षिपत् ॥ २७ ॥  
@@ -825,6 +930,11 @@ He then took him up from the car, like Garuda taking up a snake.
 <details><summary>Ganguli</summary>
 
 Thus dragging him up with his arms, he began to whirl him repeatedly, and then crushed him into pieces, hurling him down on the earth, like a man crushing an earthen pot into fragments by hurling it against a rock.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+घटोत्कचनु अवनन्नु ऎरडू बाहुगळिंद मेलक्कॆत्ति, पुनः पुनः हॊडॆदु, तुंबिद कॊडवन्नु कल्लमेलॆ अप्पळिसि ऒडॆयुवंतॆ बेगने नॆलक्कॆ कुक्किदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -863,6 +973,11 @@ Thus dragging him up with his arms, he began to whirl him repeatedly, and then c
 Endued with strength and activity, possessed of great prowess, the son of Bhimasena, inflamed with wrath in battle, inspired all the troops with fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बल मत्तु लघुत्वगळ संपन्ननागिद्द, विक्रमदिंदलू संपन्ननाद भैमसेनियु रणदल्लि क्रुद्धनागि सर्वसेनॆगळन्नू हॆदरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बललाघवसम्पन्नः सम्पन्नो विक्रमेण च ॥ २९ ॥  
@@ -892,6 +1007,11 @@ Endued with strength and activity, possessed of great prowess, the son of Bhimas
 <details><summary>Ganguli</summary>
 
 All the limbs broken and bones reduced to fragments, the frightful Rakshasa Alamvusha, thus slain by the heroic Ghatotkacha, resembled a tall Sala uprooted and broken by the wind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वांगगळू ऒडॆदुहोगिरुव, मांस-ऎलुबुगळिंद विभूषितनागिद्द, घटोत्कचनिंद हतनाद आ वीरनु मुरिदु बिद्द सालवृक्षदंतॆ तोरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -930,6 +1050,11 @@ All the limbs broken and bones reduced to fragments, the frightful Rakshasa Alam
 Upon the slaughter of that wanderer of the night, the Parthas became very cheerful. And they uttered leonine roars and waved their garments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ निशाचरनु हतनागलु सुमनस्कराद पार्थरु सिंहनाद माडिदरु मत्तु उत्तरीयगळन्नु मेलॆ हारिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुमनसः पार्था हते तस्मिन् निशाचरे ॥ ३१ ॥  
@@ -962,6 +1087,11 @@ Upon the slaughter of that wanderer of the night, the Parthas became very cheerf
 Thy brave warriors, however, beholding that mighty prince or Rakshasas, viz., Alamvusha, slain and lying like a crushed mountain, uttered cries, O monarch, of Oh and Alas. And people, possessed with curiosity, went to view that Rakshasa lying helplessly on the earth like a piece of charcoal (no longer capable of burning). The Rakshasa Ghatotkacha, then, that foremost of mighty beings, having thus slain his foe, uttered a loud shout, like Vasava after slaying (the Asura) Vala.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आ भीमरूप महाबल राक्षसेंद्र अलंबुसनु सीळिहोद पर्वतदंतॆ हतनादुदन्नु कंडु निन्न सेनॆगळु हाहाकारगैदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावकाश्च हतं दृष्ट्‌वा राक्षसेन्द्रं महाबलम् ॥ ३२ ॥  
@@ -991,6 +1121,11 @@ Thy brave warriors, however, beholding that mighty prince or Rakshasas, viz., Al
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कुतूहलविद्द जनरु भूमिय मेलॆ अंगारकनंतॆ (इद्दिलिनंतॆ) बिद्दिरुव आ राक्षसनन्नु नोडलिक्के बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जनाश्च तद् ददृशिरे रक्षः कौतूहलान्विताः।  
@@ -1014,6 +1149,11 @@ Thy brave warriors, however, beholding that mighty prince or Rakshasas, viz., Al
 <details><summary>Ganguli</summary>
 
 Having achieved that exceedingly difficult feat, Ghatotkacha, was much applauded by his sires as also by his relatives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+घटोत्कचनादरो बलवंतरल्लि श्रेष्ठनाद आ राक्षसनन्नु कॊंदु बलनन्नु संहरिसिद वासवनंतॆ बलवत्तागि कूगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1073,6 +1213,11 @@ Indeed, having felled Alamvusha, like an Alamvusha fruit, he rejoiced exceedingl
 Hearing that noise the Kauravas uttered loud shouts in reply, filling the whole earth with its echoes.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ दुष्कर कर्मवन्नॆसगिद घटोत्कचनन्नु अवन पितृगळु बांधवरु गौरविसिदरु. गळित अलंबुस हण्णन्नु हेगो हागॆ शत्रु अलंबुसनन्नु संहरिसिद अवनु बहळवागि आनंदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पूज्यमानः पितृभिः सबान्धवै-  
@@ -1097,6 +1242,11 @@ Hearing that noise the Kauravas uttered loud shouts in reply, filling the whole 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग महा शब्धवु - शंख मत्तु नाना विधद बाणगळ घोषवु उंटायितु. अदन्नु केळि कौरवरु प्रतियागि कूगलु, अवर ध्वनियु भुवनगळन्नू मुट्टुवंतित्तु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निनादः सुमहान् समुत्थितः  
@@ -1108,6 +1258,11 @@ Hearing that noise the Kauravas uttered loud shouts in reply, filling the whole 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तत्पश्चात् पाण्डवपक्षमें शंखध्वनि तथा नाना प्रकारके बाणोंकी सनसनाहटके शब्दसे मिला हुआ बड़ा भारी आनन्द-कोलाहल प्रकट हुआ। उसे सुनकर समस्त पाण्डव बड़े प्रसन्न हुए। वह आनन्दध्वनि जगत्‌में बहुत दूरतक फैल गयी॥३७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि जयद्रथवध पर्वदल्लि अलंबुषवधॆ ऎन्नुव ऎंभत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

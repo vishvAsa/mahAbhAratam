@@ -18,6 +18,11 @@ title_full = "096 महाभिषको ब्रह्माजीका श
 
 महाभिषको ब्रह्माजीका शाप तथा शापग्रस्त वसुओंके साथ गंगाकी बातचीत
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+स्वर्गवन्नु सेरिद्द इक्ष्वाकुवंशद महाभिषनु गंगॆयन्नु मोहिसिदुदक्कागि पितामहनिंद शपिसल्पट्टु कुरुवंशदल्लि प्रतीपन मग शंतनुवागि जनिसिदुदु (1-7). वसिष्ठनिंद भूमियल्लि जन्मताळि ऎंदु शापग्रस्थराद अष्टवसुगळु मनुष्य योनियन्नु तिरस्करिसि तम्म तायियागबेकॆंदु गंगॆयल्लि केळिकॊळ्ळुवुदु, शंतनुवन्नु कर्तनन्नागि आरिसिकॊळ्ळुवुदु (8-17). हुट्टिद कूडले अवरिगॆ मनुष्य जीवदिंद मुक्तगॊळिसबेकॆंदु वसुगळु केळलु, शंतनुविगोस्कर ऎंटरल्लि ऒब्बनन्नु उळिसुवॆनॆंदु गंगॆयु ऒप्पिकॊळ्ळुवुदु (18-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,13 @@ title_full = "096 महाभिषको ब्रह्माजीका श
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'There was a king known by the name of Mahabhisha born in the race of Ikshvaku. He was the lord of all the earth, and was truthful (in speech) and of true prowess. By a thousand horse-sacrifices and a hundred Rajasuyas he had gratified the chief of the celestials and ultimately attained to heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इक्ष्वाकु वंशदल्लि हुट्टिद महाभिषनॆंदु ख्यात सत्यविक्रमि, सत्यवाक्य पृथ्वीपति राजनिद्दनु.
+
+साविर अश्वमेध मत्तु नूरु वाजपेयगळिंद प्रभु देवेंद्रनन्नु तृप्तिगॊळिसि अवनु स्वर्गवन्नु सेरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -83,6 +95,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "One day the celestials had assembled together and were worshipping Brahman. Many royal sages and king Mahabhisha also were present on the spot.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि ऒम्मॆ सुररॆल्लरू ब्रह्मन उपासनॆयल्लि तॊडगिद्दाग राजर्षिगळॊडनॆ महाभिषनू आसीनरागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कदाचिद् ब्रह्माणमुपासांचक्रिरे सुराः।  
@@ -112,6 +129,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And Ganga, the queen of rivers, also came there to pay her adorations to the Grandsire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग नदिगळल्लॆल्ल श्रेष्ठ गंगॆयु पितामहनिगॆ गौरविसलु बंदळु. शशिप्रभॆय अवळ वस्त्रवु गाळियल्लि हारिहोयितु. अल्लि नॆरॆदिद्द सुरगणवु तक्षणवे मुखगळन्नु कॆळगॆ माडितु. आदरॆ राजर्षि महाभिषनु निःशंकॆयिंद अवळन्ने नोडुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -170,6 +192,11 @@ And her garments white as the beams of the moon was displaced by the action of t
 <details><summary>Ganguli</summary>
 
 And Mahabhisha was for this cursed by Brahman, who said, 'Wretch, as thou hast forgotten thyself at the sight of Ganga, thou shalt be re-born on earth. But thou shall again and again attain to these regions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवान् ब्रह्मनु महाभिषनन्नु अवहेळन माडुत्ता “मर्त्यनागि हुट्टि पुनः लोकगळन्नु हॊंदुत्तीयॆ!” ऎंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -245,6 +272,15 @@ And she, too, shall be born in the world of men and shall do thee injuries. But 
 "Vaisampayana continued, 'King Mahabhisha then recollecting all the monarchs and ascetics on earth, wished to be born as son to Pratipa of great prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ नृपतियु ऎल्ला राजरु मत्तु तपोधनरन्नु योचिसि भूरिवर्चस प्रतीपनन्नु तंदॆयन्नागि आरिसिकॊंडनु.
+
+महाभिषनु ई रीति धैर्यवन्नु कळॆदुकॊंडिद्दुदन्नु नोडि सरिद्वरॆ नदियु आ नृपनन्ने मनस्सिनल्लि नॆनॆयुत्ता होदळु.
+
+होगुत्तिरुव दारियल्लि अवळु तम्म मुखगळ कांतियन्नु कळॆदुकॊंडु दुःखिसुत्तिरुव दिवौकस वसु देवतॆगळन्नु कंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चिन्तयित्वा नृपतिर्नृपानन्यांस्तपोधनान् ॥ ८ ॥  
@@ -297,6 +333,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And the queen of rivers, too, seeing king Mahabhisha lose his firmness, went away, thinking of him wishfully.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ परिस्थितियल्लि अवरन्नु नोडिद गंगॆयु केळिदळु: “हीगेकॆ एनन्नो कळॆदुकॊंडवरंतॆ काणुत्तिद्दीरि? दिवौकसरिगॆ क्षेमविल्लवे?”
+
+आग वसु देवतॆगळु हेळिदरु: “महानदी! नम्म ऒंदु सण्ण अपराधक्कागि नावु महात्म वसिष्ठनिंद शप्तरागिद्देवॆ. नावॆल्ल विमूढरू संध्यावंदनॆगॆंदु कुळितिद्द ऋषिसत्तम वसिष्ठनन्नु नोडदॆये अवनन्नु उल्लंघिसिदॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमिदं नष्टरूपाः स्थ कच्चित् क्षेमं दिवौकसाम्।  
@@ -329,6 +372,11 @@ And the queen of rivers, too, seeing king Mahabhisha lose his firmness, went awa
 <details><summary>Ganguli</summary>
 
 And on her way, she saw those dwellers in heaven, the Vasus, also pursuing the same path. And the queen of rivers beholding them in the predicament, asked them, 'Why look ye so dejected? Ye dwellers in heaven, is everything right with you?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदरिंद कोपगॊंड अवनु “योनियल्लि हुट्टिरि!” ऎंदु शापवन्नित्तनु. ब्रह्मवादिय मातन्नु बदलायिसलु साद्यविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -367,6 +415,11 @@ And on her way, she saw those dwellers in heaven, the Vasus, also pursuing the s
 Those celestials, the Vasus, answered her, saying, 'O queen of rivers, we have been cursed, for a venial fault, by the illustrious Vasishtha in anger. The foremost of excellent Rishis, Vasishtha, had been engaged in his twilight adorations and seated as he was, he could not be seen by us. We crossed him in ignorance. Therefore, in wrath he hath cursed us, saying, Be ye born among men!' It is beyond our power to frustrate what hath been said by that utterance of Brahma. Therefore, O river, thyself becoming a human female make us the Vasus, thy children.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नीनु मानुषियागि भूमियल्लि वसुगळन्नु पुत्ररन्नागि जनिसु. मानुषिय जठरवन्नु प्रवेशिसुवुदु नमगॆ अशुभ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मानुषीणां जठरं प्रविशेम वयं शुभे।  
@@ -390,6 +443,11 @@ Those celestials, the Vasus, answered her, saying, 'O queen of rivers, we have b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“हागॆये आगलि!” ऎंदु वचनवन्नित्त गंगॆयु आ वसुगळन्नुद्देशिसि हेळिदळु: “मर्त्यरल्लि याव पुरुषश्रेष्ठनु निम्म कर्तनागुत्तानॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -420,6 +478,11 @@ _गंगाजीने कहा—_ वसुओ! मर्त्यलो�
 O amiable one, we are unwilling to enter the womb of any human female.' Thus addressed, the queen of rivers told them, 'Be it so and asked them, 'On earth, who is that foremost of men whom ye will make your father?'
 
 "The Vasus replied, 'On earth, unto Pratipa shall be born a son, Santanu, who will be a king of world-wide fame.' Ganga then said, 'Ye celestials, that is exactly my wish which ye sinless ones have expressed. I shall, indeed, do good to that Santanu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वसुगळु हेळिदरु: “शांतनु ऎंब हॆसरिन धार्मिक राजनॊब्बनु प्रतीपन मगनागि मनुष्य लोकदल्लि जन्मवॆत्तलिद्दानॆ. अवने नम्म कर्तनागुत्तानॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -455,6 +518,11 @@ _वसुगण बोले—_ प्रतीपके पुत्र र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गंगॆयु हेळिदळु: “मानघ देवतॆगळे! नन्न मनस्सिनल्लियू नीवु हेळिद माते इत्तु. अवनिगॆ प्रियवादुदन्नु माडुवुदर जॊतॆगॆ निम्म इच्छॆयन्नू नॆरवेरिसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -493,6 +561,11 @@ _गंगाजीने कहा—_ निष्पाप देवताओ
 That is also your desire as just expressed.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वसुगळु हेळिदरु: “त्रिलोकसंचारिणी! ई निष्कृतियन्नु दीर्घकाल अनुभविसलु अवकाशकॊडद रीतियल्लि हुट्टिद कूडले मक्कळन्नु नीरिनल्लि हाकिबिडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातान् कुमारान् स्वानप्सु प्रक्षेप्तुं वै त्वमर्हसि।  
@@ -522,6 +595,11 @@ _वसुगण बोले—_ तीनों लोकोंमें प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गंगॆयु हेळिदळु: “हागॆये माडुत्तेनॆ. आदरॆ पुत्राकांक्षियागि नन्नॊडनॆ सेरुव अवन यत्नवु निष्पलवागद हागॆ अवनिगॆ ऒब्बनादरू मगनन्नु कॊडबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -553,6 +631,11 @@ _गंगाजीने कहा—_ ठीक है, मैं ऐसा �
 The Vasus then said, 'It behoveth thee to throw thy children after birth, into the water, so that, O thou of three courses (celestial, terrestrial, and subterranean) we may be rescued soon without having to live on earth for any length of time.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वसुगळु हेळिदरु: “नावु प्रतियॊब्बरू नम्म नम्म वीर्यगळ ऎंटरल्लि ऒंदु अंशवन्नु बिट्टुकॊडुत्तेवॆ. आ वीर्यदिंद निनगॆ मत्तु अवनिगॆ इष्टवाद मगनु जनिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुरीयार्धं प्रदास्यामो वीर्यस्यैकैकशो वयम्।  
@@ -577,6 +660,11 @@ _वसुगण बोले—_ हम सब लोग अपने तेज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अवनु मर्त्यरल्लि पुनः याव संततियन्नू पडॆयलार. हीगॆ निन्न वीर्यवान् पुत्रनु अपुत्रनागिये इरुत्तानॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -605,6 +693,11 @@ Ganga then answered, 'I shall do what ye desire. But in order that his intercour
 "The Vasus, making this arrangement with Ganga, went away without Waiting to the place they liked.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई रीति गंगॆयॊडनॆ ऒप्पंद माडिकॊंड वसुगळु संतुष्टरागि तमगिष्टबंदल्लि तॆरळिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ते समयं कृत्वा गङ्गया वसवः सह।  
@@ -614,6 +707,11 @@ Ganga then answered, 'I shall do what ye desire. But in order that his intercour
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार गंगाजीके साथ शर्त करके वसुगण प्रसन्नतापूर्वक अपनी इच्छाके अनुसार चले गये॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि महाभिषोपाख्यानदल्लि तॊंभत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "200 जापक ब्राह्मण और राजा इ�
 
 जापक ब्राह्मण और राजा इक्ष्वाकुकी उत्तम गतिका वर्णन तथा जापकको मिलनेवाले फलकी उत्कृष्टता
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जापक ब्राह्मणनिगू इक्ष्वाकुविगू उत्तम गतिगळु लभिसिदुदु; जापकनिगॆ लभिसुव फलद उत्कृष्टतॆ (1-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "200 जापक ब्राह्मण और राजा इ�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Tell me, O grandsire, what reply was given by either the Brahmana or the monarch to Virupa after the conclusion of the latter's speech. What kind of end was it, amongst those described by thee, that they obtained? What, indeed, was the discourse that happened between them, and what did they do there?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! विरूपनु तन्न निजस्वरूपवन्नु तिळिसि, ब्राह्मणनिगू मत्तु राजनिगू समान लोकगळे दॊरॆयुवुदॆंदु हेळिद नंतर ब्राह्मणनागली अथवा राजनागली एनु माडिदरु ऎन्नुवुदन्नु ननगॆ हेळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _युधिष्ठिरने पूछा—_ पितामह! उस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा नीनु हेळिदंतॆ अवरिब्बरू पुण्यलोकगळिगॆ हॊरटु होदरे? अवरिब्बर नडुवॆ याव संवादवु नडॆयितु? अल्लि अवरु मुंदॆ एनु माडिदरु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -96,6 +111,13 @@ _युधिष्ठिरने पूछा—_ पितामह! उस �
 "Bhishma said, 'The Brahmana, saying, 'Let it be as thou hast said, 'worshipped Dharma and Yama and Time and Mrityu and Heaven, all of whom were worthy of worship. He also worshipped all those foremost of Brahmanas that had come there by bending his head unto them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “विभो! राजन आ मातिगॆ ब्राह्मणनु हागॆये आगलॆंदु हेळि धर्म, यम, काल, मृत्यु मत्तु स्वर्ग इवरन्नु यथार्हवागि पूजिसिदनु.
+
+मॊदले अल्लिद्द मत्तु आ समयदल्लि बंदु सेरिद्द ब्राह्मणर्षभरॆल्लरन्नू शिरसा पूजिसि ब्राह्मणनु राजनिगॆ इंतॆंदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्येवं प्रतिश्रुत्य धर्मं सम्पूज्य च प्रभो।  
@@ -123,6 +145,11 @@ _भीष्मजीने कहा—_ प्रभो! तब ‘बहु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“राजर्षे! नानु नीडिद ई जपफलदिंद युक्तनागि पुण्यलोकगळिगॆ होगु. नानु निन्न अनुज्ञॆयन्नु पडॆदु पुनः जपदल्लि तॊडगुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 फलेनानेन संयुक्तो राजर्षे गच्छ मुख्यताम्।  
@@ -146,6 +173,11 @@ _भीष्मजीने कहा—_ प्रभो! तब ‘बहु�
 <details><summary>Ganguli</summary>
 
 Addressing the monarch then, he said, 'Endued with the reward of my recitations, O royal sage, attain thou to a position of eminence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबल! विशांपते! हिंदॆ देवियु “निनगॆ नित्यवू जपदल्लिये श्रद्धॆयिरलि” ऎंब वरवन्नित्तळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -172,6 +204,11 @@ Addressing the monarch then, he said, 'Endued with the reward of my recitations,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “इन्नू जपिसुवुदरल्लिये निनगॆ श्रद्धॆयिद्दरॆ अदु अफलवागुत्तदॆ. विप्र! नन्न जॊतॆयल्लिये बा! नन्नॊडनॆ नीनु जपद फलवन्नु उपभोगिसबहुदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +243,11 @@ _राजाने कहा—_ विप्रवर! यदि इस प्
 <details><summary>Ganguli</summary>
 
 With thy leave I shall set myself to my recitations again.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “इल्लि ऎल्लर सन्निधानदल्लि निनगॆ नन्न जपफलवन्नु संपूर्णवागि निनगॆ नीडलु नानु प्रयत्निसिदॆ. आदरॆ ईग इब्बरू समनाद फलवन्नु पडॆदुकॊंडु नम्मिब्बरिगू याव गतिगळिवॆयो अल्लिगॆ ऒट्टिगे होगोण.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -264,6 +306,15 @@ O thou of great might, the goddess Savitri gave me a boon, saying, 'Let thy devo
 "The Brahmana said, 'Thou hast made strenuous efforts before all these persons (for making me a sharer of the rewards in store for thee as the consequences of thy own acts). Let us then become equal in respect of our rewards (in next life), and let us go to receive that end which is ours.' Knowing the resolve to which they came there, the chief of the gods came to that spot, accompanied by the deities and the Regents of the world. The Sadhyas, the Viswas, the Mantras, diverse kinds of loud and sweet music, the Rivers, the Mountains, the Seas, the Sacred Waters, the Penances, the Ordinances about yoga, the Vedas, the Sounds that accompany the singing of the Samans, Saraswati, Narada, Parvata, Viswavasu, the Hahas, the Huhus, the Gandharva Chitrasena with all the members of his family, the Nagas, the Sadhyas, the Munis, the god of gods, viz., Prajapati, and the inconceivable and thousand-headed Vishnu himself, came there. Drums and trumpets were beat and blown in the firmament. Celestial flowers were rained down upon those high-souled beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अवरिब्बर आ निर्धारवन्नु तिळिद त्रिदशेश्वरनु देवतॆगळु मत्तु लोकपालरॊंदिगॆ अल्लिगॆ आगमिसिदनु.
+
+अवनॊडनॆ साध्यरु, विश्वेदेवरु, मरुत्तरु, महा नक्षत्रगळु, नदिगळु, पर्वतगळु, समुद्रगळु, विविध तीर्थगळु, तपस्सुगळु, संयोगविधिगळु, वेदगळु, स्तोभगळु, सरस्वति, नारद, पर्वत, विश्वावसु, हहा, हुहू, परिवार गणगळॊंदिगॆ गंधर्व चित्रसेन, नागरु, सिद्धरु, मुनिगळु, देवदेव प्रजापति, सहस्रशीर्ष देव अचिंत्य विष्णु – इवरॆल्लरू अल्लि सेरिदरु. [^bmr_12_193_193_1]
+
+[^bmr_12_193_193_1]: वाद्यानि (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यवसायं तयोस्तत्र विदित्वा त्रिदशेश्वरः।  
@@ -304,6 +355,11 @@ _भीष्मजी कहते हैं—_ राजन्! उन दो
 Bands of Apsaras danced all around.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! अंतरिक्षदल्लि भेरि-तूर्यगळु मॊळगिदवु. आ महात्मर मेलॆ दिव्य पुष्पवृष्टियू आयितु. अल्लि सुत्तलू अप्सरगणगळु नर्तिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुष्पवर्षाणि दिव्यानि तत्र तेषां महात्मनाम्।  
@@ -323,6 +379,11 @@ Bands of Apsaras danced all around.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग मूर्तिमत्तागि बंदिद्द स्वर्गपुरुषनु ब्राह्मण-राजरन्नु कुरितु हेळिदनु: “महाभाग! नीनु सिद्धियन्नु पडॆदिरुवॆ. नृप! नीनू संसिद्धनागिरुवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -355,6 +416,11 @@ Bands of Apsaras danced all around.
 Heaven, in his embodied form, came there. Addressing the Brahmana, he said, 'Thou hast attained to success. Thou art highly blessed.' Next addressing the monarch, he said, 'Thou also, O king, hast attained to success.' Those two persons then, O monarch (viz., the Brahmana and the king), having done good to each other, withdrew their senses from the objects of the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग अवरिब्बरू अन्योन्यविधियिंद ऒट्टिगे तम्म मनस्सन्नु विषयगळ मेलिंद हिंतॆगॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तौ सहितौ राजन्नन्योन्यविधिना ततः।  
@@ -385,6 +451,13 @@ Heaven, in his embodied form, came there. Addressing the Brahmana, he said, 'Tho
 <details><summary>Ganguli</summary>
 
 Fixing the vital breaths Prana, Apana, Samana, Udana and Vyana in the heart, they concentrated the mind in Prana and Apana united together.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर प्राण-अपान-उदान-समान-व्यानगळन्नु हृदयदल्लि स्थापिसि, आ प्राणगळल्लि मनस्सन्नु स्थापिसिदरु.
+
+कुळितिद्द अवरिब्बरू ऎरडु हुब्बुगळ कॆळभागदल्लि नासिकाग्रदल्लि दृष्टियन्निट्टु भृकुटियिंदलू मनस्सिनिंदलू प्राणापानगळन्नु आज्ञाचक्रदल्लि निल्लिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -424,6 +497,11 @@ Fixing the vital breaths Prana, Apana, Samana, Udana and Vyana in the heart, the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अवरु चेष्टारहित शरीरवुळ्ळवरागि जितात्मरागि भ्रूमध्यदल्लिरुव आज्ञाचक्रदल्लिये स्थिरवाद दृष्टियन्निट्टु प्राणापानगळॊंदिगिद्द मनस्सन्नु सुषुम्नानाडिय मूलक सहस्रारदल्लि स्थापिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निश्चेष्टाभ्यां शरीराभ्यां स्थिरदृष्टी समाहितौ।  
@@ -452,6 +530,13 @@ Fixing the vital breaths Prana, Apana, Samana, Udana and Vyana in the heart, the
 <details><summary>Ganguli</summary>
 
 They then placed the two united breaths in the abdomen, and directed their gaze to the tip of the nose and then immediately below the two eye-brows. They next held the two breaths, with the aid of the mind, in the spot that intervenes between the two eye-brows, bringing them there very gradually.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग महात्म ब्राह्मणन तालुदेश[^bmr_12_193_193_2]वन्नु भेदिसिकॊंडु ज्योतिर्मय विशाल ज्वालॆयॊंदु हॊरबंदु स्वर्गलोकद कडॆ हॊरटुहोयितु.
+
+[^bmr_12_193_193_2]: विशुद्ध चक्र (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -484,6 +569,11 @@ They then placed the two united breaths in the abdomen, and directed their gaze 
 <details><summary>Ganguli</summary>
 
 With bodies perfectly inactive, they were absorbed with fixed gaze. Having control over their souls, they then placed the soul within the brain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! आग सर्व दिक्कुगळल्लिय हाहाकारवुंटायितु. स्तुतिसल्पडुत्तिद्द आ ज्योतियु ब्रह्मनन्नु प्रवेशिसितु. आग प्रपितामहनु आ तेजस्सिगॆ स्वागत ऎंदु हेळिदनु. आग ब्रह्मनु मुंदॆहोगि चोटुद्दमात्रविद्द आ ज्योतिर्मय पुरुषनन्नु बरमाडिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -519,6 +609,11 @@ With bodies perfectly inactive, they were absorbed with fixed gaze. Having contr
 <details><summary>Ganguli</summary>
 
 Then piercing the crown of the high-souled Brahmana a fiery flame of great splendour ascended to heaven. Loud exclamations of woe, uttered by all creatures, were then heard on all sides. Its praises hymned by all, that splendour then entered Brahman's self. The Great grandsire, advancing forward, addressed that splendour which had assumed a form of the tallness of a span, saying, 'Welcome!' And once more he uttered these words, 'Verily, Reciters attain to the same end with the yogins.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवनिगॆ ई मधुर मातुगळन्नू आडिदनु: “जापकरिगॆ मत्तु योगशीलरिगॆ समान फलवु लभिसुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -557,6 +652,13 @@ Then piercing the crown of the high-souled Brahmana a fiery flame of great splen
 The attainment by the yogin of his end is an object of direct vision unto all these (here assembled).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+योगिगळिगॆ दॊरॆयुव फलवन्नु प्रत्यक्षवागिये नोडिद्दारॆ. जापकरिगॆ योगिगळिगिंतलू विशिष्ठ फलवु दॊरकुवुदॆंबुदन्नु तोरिसुवुदक्कागिये नानु आसनदिंद मेलॆद्दु निन्नन्नु स्वागतिसिदॆ. [^bmr_12_193_193_3]
+
+[^bmr_12_193_193_3]: समाहितम्।   (गीटा प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योगस्य तावदेतेभ्यः प्रत्यक्षं फलदर्शनम्।  
@@ -581,6 +683,11 @@ The attainment by the yogin of his end is an object of direct vision unto all th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नु नन्नल्लिये वासिसु!” ऎंदु हेळि अवनिगॆ पुनः तत्त्वज्ञानवन्नु नीडिदनु. अनंतर ब्राह्मणनु विगतज्वरनागि ब्रह्मनन्नु प्रवेशिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -620,6 +727,11 @@ The attainment by the yogin of his end is an object of direct vision unto all th
 As regards Reciters, there is this distinction, that the honour is ordained for them of Brahman's advancing forward to receive them (after their departure from earth). Dwell thou in me.' Thus spoke Brahman and once more imparted consciousness into that splendour. Indeed, the Brahmana then, freed from all anxieties, entered the mouth of the Creator. The monarch (Ikshvaku) also, after the same manner, entered the divine Grandsire like that foremost of Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनू कूड अदे विधियिंद पितामह भगवंतनन्नु द्विजशार्दूलनु हेगो हागॆये प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजाप्येतेन विधिना भगवन्तं पितामहम्।  
@@ -639,6 +751,13 @@ As regards Reciters, there is this distinction, that the honour is ordained for 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग देवतॆगळु स्वयंभुविगॆ अभिवंदिसि हेळिदरु: “जापकनिगागि नीनु माडिद ई यत्नवन्नु नोडलोसुगवे नावु बंदिद्देवॆ. [^bmr_12_193_193_4]
+
+[^bmr_12_193_193_4]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: जापकानां विशिष्ठं तु प्रत्युत्थानं समाहितम्।   (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -699,6 +818,11 @@ The high end that is reserved for both yogins and Reciters has been seen by us t
 "Brahman said, 'He also that would read the great Smriti (viz., the Veda), and he too, who would read the other auspicious Smritis that follow the former (viz., Manu's and the rest), would, in this way, attain to the same region with me. He also who is devoted to yoga, will, without doubt, acquire in this manner, after death, the regions that are mine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु इवरिब्बरन्नू समानरूपदिंद आदरिसिदॆ मत्तु इब्बरू ऒंदे स्थितियल्लि तलुपि समान फलगळिगॆ भागिगळादरु. योगि मतु जापकरिगॆ दॊरॆयुव महाफलगळन्नु नावु प्रत्यक्ष नोडिदॆवु. अवरु संपूर्णलोकगळन्नू हारि अवरिगॆ इच्छॆयिरुवल्लिगॆ होगबल्लरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योगजापकयोर्दृष्टं फलं सुमहदद्य वै।  
@@ -737,6 +861,11 @@ The high end that is reserved for both yogins and Reciters has been seen by us t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “महास्मृति मत्तु शुभ अनुस्मृतियन्नु पठिसुववनू इदे विधानदिंद नन्न लोकवन्नु सेरुत्तानॆ. योगद भक्तनागिरुववनू कूड इदे विधियिंद देहांतदल्लि नन्न लोकगळन्नु पडॆयुत्तानॆ ऎन्नुवुदरल्लि संशयविल्ल. ईग नीवु यथास्थानगळिगॆ तॆरळिरि. नानू कूड निम्म अभीष्टसिद्धिगागि साधिसुत्तिरुत्तेनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -780,6 +909,11 @@ I go hence. Go ye all to your respective places for the accomplishment of your e
 "Bhishma continued, 'Having said these words, that foremost of gods disappeared there and then. The assembled deities, having previously taken his leave, returned to their respective abodes. All those high-souled beings, having honoured Dharma, proceeded with well-pleased hearts, O monarch, walking behind that great deity. These are the rewards of reciters and this their end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हीगॆ हेळि आ देवनु अल्लिये अंतर्धाननादनु. अवन अनुज्ञॆयन्नु पडॆदु देवतॆगळू तम्म तम्म निवेशनगळिगॆ तॆरळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा स तदा देवस्तत्रैवान्तरधीयत।  
@@ -799,6 +933,11 @@ _भीष्मजी कहते हैं—_ राजन्! ऐसा क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! यम, काल, मृत्यु – ई ऎल्ल महात्मरू कूड धर्मनन्नु सत्करिसि सुप्रीतमानसरागि अवनन्ने मुंदॆमाडिकॊंडु तॆरळिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -825,6 +964,11 @@ _भीष्मजी कहते हैं—_ राजन्! ऐसा क
 I have described them to thee as I myself had heard of them. What else, O monarch, dost thou wish to hear of?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! हीगॆ जापकर फल मत्तु गतिगळ कुरितु केळिद हागॆ हेळिद्देनॆ. इन्नू एनन्नु केळलु बयसुत्तीयॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् फलं जापकानां गतिश्चैषा प्रकीर्तिता।  
@@ -834,6 +978,11 @@ I have described them to thee as I myself had heard of them. What else, O monarc
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज! मैंने जैसा सुना था, उसके अनुसार जापकोंको मिलनेवाले इस उत्तम फल और गतिका वर्णन किया। अब तुम और क्या सुनना चाहते हो?॥३४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि जापकोपाख्यान ऎन्नुव नूरातॊंभत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

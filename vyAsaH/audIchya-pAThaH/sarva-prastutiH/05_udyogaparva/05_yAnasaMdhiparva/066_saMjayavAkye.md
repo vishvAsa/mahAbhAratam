@@ -14,6 +14,11 @@ title_full = "066 संजयका धृतराष्ट्रको अर
 
 संजयका धृतराष्ट्रको अर्जुनका संदेश सुनाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+“वासुदेवन नंतर अर्जुननु हेळिदुदरल्लि नमगॆ हेळदे बिट्टिद्दुदन्नु हेळु” ऎंदु धृतराष्ट्रनु संजयनन्नु केळलु, संजयनु अर्जुनन संदेशवन्नु पूर्णगॊळिसुवुदु (1-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "066 संजयका धृतराष्ट्रको अर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “सुयोधननिगॆ हीगॆ हेळि महाप्राज्ञ, महाभाग धृतराष्ट्रनु संजयनन्नु पुनः प्रश्निसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'Having addressed Suyodhana thus, the highly blessed and wise Dhritarashtra again asked Sanjaya, saying, 'Tell me, O Sanjaya, what thou hast not yet said, viz., what Arjuna told thee after the conclusion of Vasudeva's speech, for great is my curiosity to hear it.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“संजय! वासुदेवन नंतर अर्जुननु हेळिदुदरल्लि नमगॆ हेळदे बिट्टिद्दुदन्नु हेळु. एकॆंदरॆ अदरल्लि ननगॆ अत्यंत कुतूहलविदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रूहि संजय यच्छेषं वासुदेवादनन्तरम्।  
@@ -87,6 +102,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Having heard the words spoken by Vasudeva, the irresistible Dhananjaya, the son of Kunti, when the opportunity came, said these words in the hearing of Vasudeva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “वासुदेवन मातन्नु केळि कुंतीपुत्र धनंजयनु दुर्धर्ष वासुदेवनु केळुवंतॆ कालोचित मातन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -130,6 +150,15 @@ _संजयने कहा—_ महाराज! वसुदेवनन�
 <details><summary>Ganguli</summary>
 
 'O Sanjaya, our grandsire, the son of Santanu, and Dhritarashtra, and Drona, and Kripa, and Karna, and king Vahlika, and Drona's son, and Somadatta, and Sakuni the son of Suvala; and Dussasana, and Sala, and Purumitra, and Vivingsati; Vikarna, and Chitrasena, and king Jayatsena, and Vinda and Anuvinda, the two chiefs of Avanti, and Bhurisravas, and king Bhagadatta, and king Jarasandha and other rulers of the earth, assembled there to fight for the good of the Kauravas, are all on the eve of death. They have been assembled by Dhritarashtra's son for being offered up as libations on the blazing Pandava-fire. In my name, Sanjaya, enquire after the welfare of those assembled kings according to their respective ranks, paying them proper regard at the same time. Thou shouldest also, O Sanjaya, say this, in the presence of all kings, unto Suyodhana-that foremost of all sinful men. Wrathful and wicked, of sinful soul and exceedingly covetous, do thou, O Sanjaya, see that that fool with his counsellors hears all that I say.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+‘सूत! संजय! कौरवर प्रीतिगागि युद्धमाडलु अल्लि सेरिरुव पितामह शांतनव, धृतराष्ट्र, द्रोण, कृप, कर्ण, महाराज बाह्लीक, द्रौणि, सोमदत्त, शकुनि सौबल, दुःशासन, शल, पुरुमित्र, विविंशति, विकर्ण, चित्रसेन, पार्थिव जयत्सेन, अवंतिय विंद-अनुविंदरु, कौरव दुर्मुख, सैंधव, दुःसह, भूरिश्रव, राज भगदत्त, पार्थिव जलसंध - इवरु मत्तु इतर पार्थिवरन्नु धार्तराष्ट्रनु पांडवर अग्नियल्लि आहुतियन्नागिसलु सेरिसिद्दानॆ.
+
+संजय! यथान्यायवागि नन्न मातिनल्लिये अल्लि सेरिरुवरिगॆ कुशलवन्नु केळु मत्तु वंदनॆगळन्नु हेळबेकु. पापकृतरल्लि प्रधाननागिरुव सुयोधननिगॆ राजर मध्यदल्लि इदन्नु हेळु.
+
+संजय! नन्न ई मातन्नु ऎल्लवन्नू समग्रवागि अमात्यरॊंदिगॆ आ अमर्षण, दुर्मति, लुब्ध, राजपुत्र धार्तराष्ट्रनिगॆ केळिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -195,6 +224,11 @@ _संजयने कहा—_ महाराज! वसुदेवनन�
 And with this preface, Pritha's son Dhananjaya, endued with great wisdom, and possessed of large eyes with red corners, glancing at Vasudeva, then spoke unto me these words pregnant with both virtue and profit, 'Thou hast already heard the measured words spoken by the high-souled chief of the Madhu's race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ पीठिकॆयन्नु हाकि कॆंपु कॊनॆगळ दॊड्ड कण्णुगळ धीमान् धनंजय पार्थनु वासुदेवनन्नु नोडुत्ता अर्थ-धर्मगळन्नॊडगूडिद ई मातन्नु ननगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं प्रतिष्ठाप्य धनंजयो मां  
@@ -230,6 +264,11 @@ And with this preface, Pritha's son Dhananjaya, endued with great wisdom, and po
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नीनु ईगागले महात्म मधुप्रवीरनु हेळिद समाहित मातन्नु केळिद्दीयॆ. अदे नन्न मातुगळू कूड ऎंदु अल्लि सेरिरुव ऎल्ल क्षितिपरिगॆ हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा श्रुतं ते वदतो महात्मनो  
@@ -257,6 +296,11 @@ And with this preface, Pritha's son Dhananjaya, endued with great wisdom, and po
 <details><summary>Ganguli</summary>
 
 Say unto the assembled kings that those are also my words. And say this also for me, unto those kings,--Do ye together try to act in such a way that libations may not have to be poured into the arrowy fire of the great sacrifice of battle, in which the rattle of car-wheels will sound as mantras, and the rank-routing bow will act as the ladle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीवॆल्लरू सेरि शरगळॆब्बिसुव अग्निधूमगळ, रथगालिगळ निनाददिंद कूडिद, बलप्रहारि धनुस्सुगळॆंब हुट्टिनिंद महा यज्ञदल्लि आहुतियागदंतॆ एनादरू प्रयत्न माडि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -291,6 +335,11 @@ Say unto the assembled kings that those are also my words. And say this also for
 <details><summary>Ganguli</summary>
 
 If, indeed, ye do not give up unto Yudhishthira, that slayer of foes, his own share in the kingdom asked back by him, I shall then, by means of my arrows, send all of you, with cavalry, infantry, and elephants, into the inauspicious regions of departed spirits.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमित्रघाति युधिष्ठिरनु केळुव तन्न पालन्नु नीवु कॊडदे इद्दरॆ नावु हरित बाणगळिंद निम्मन्नु अश्व-पदाति-कुंजरगळ सहित अमंगळवाद पित्रुगळ दिक्किगॆ कळुहिसुत्तेवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -328,6 +377,11 @@ If, indeed, ye do not give up unto Yudhishthira, that slayer of foes, his own sh
 Then bidding adieu unto Dhananjaya and Hari of four arms and bowing unto them both, I have with great speed come hither to convey those words of grave import to thee, O thou that art endued with effulgence equal that of the very gods.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमरद्युते! आग नानु चतुर्भुज हरि मत्तु धनंजयरिगॆ नमस्करिसि बीळ्कॊंडु वेगदिंद आ महा मातन्नु तलुपिसलु निन्नल्लिगॆ बंदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहमामन्त्र्य तदा धनंजयं  
@@ -339,6 +393,11 @@ Then bidding adieu unto Dhananjaya and Hari of four arms and bowing unto them bo
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 देवताओंके समान तेजस्वी महाराज! इसके बाद मैं अर्जुनसे विदा ले चतुर्भुज भगवान् श्रीकृष्णको नमस्कार करके उनका वह महत्त्वपूर्ण संदेश आपके पास पहुँचानेके लिये बड़े वेगसे तुरंत यहाँ चला आया हूँ॥१५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि यानसंधि पर्वदल्लि संजयवाक्यदल्लि अरवत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

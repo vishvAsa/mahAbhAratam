@@ -14,6 +14,16 @@ title_full = "003 व्यासजीके द्वारा अमंगल
 
 व्यासजीके द्वारा अमंगलसूचक उत्पातों तथा विजयसूचक लक्षणोंका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+व्यास-धृतराष्ट्रर संवाद (1-14). संग्रामदल्लि विजयिगळागुववर लक्षणगळेनु ऎंब धृतराष्ट्रन प्रश्नॆगॆ व्यासनु उत्तरिसिदुदु (15-35).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युद्धदल्लि महाक्षयवन्नु सूचिसुव निमित्तगळ कुरितु व्यासनु धृतराष्ट्रनिगॆ मुंदुवरिसि हेळिदुदु (1-46).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +38,11 @@ title_full = "003 व्यासजीके द्वारा अमंगल
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “कत्तॆगळु गोवुगळन्नु हुट्टिसुत्तिवॆ. गंडु मक्कळु तायियरॊंदिगॆ रमिसुत्तिद्दारॆ. वनदल्लि मरगळु अकालदल्लि हूवु-हण्णुगळन्नु बिडुत्तिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -53,6 +68,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गर्भिणि राजपुत्रियरु विभीषणरादवरन्नु हुट्टिसुत्तिद्दारॆ. मांसभक्षक प्राणिगळु पक्षिगळॊंदिगॆ सेरि मृगगळन्नु भक्षिसुत्तिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -85,6 +105,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 "Vyasa said,--'Asses are taking births in kine. Some are having sexual pleasure with mothers. The trees in the forests are exhibiting unseasonable flowers and fruits. Women quick with child, and even those that are not so, are giving birth to monsters. Carnivorous beasts, mingling with (carnivorous) birds, are feeding together. Ill-omened beasts, some having three horns, some with four eyes, some with five legs, some with two sexual organs, some with two heads, some with two tails, some having fierce teeth, are being born, and with mouths wide open are uttering unholy cries.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूरु कोडुगळ, नाल्कु कण्णुगळ, ऐदु कालुगळ, ऎरडु लिंगगळिरुव, ऎरडु तलॆगळिरुव, ऎरडु बालगळिरुव, मत्तु हल्लुगळिरुव, मूरु पादगळ, कोडुगळिरुव, नाल्कु हल्लुगळिरुव, कुदुरॆगळु मत्तु अशिव पशुगळु हुट्टि, अगलवागि बायिगळन्नु कळॆदु अशिव स्वरगळल्लि कूगुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिविषाणाश्चतुर्नेत्राः पञ्चपादा द्विमेहनाः ।  
@@ -112,6 +137,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न पुरदल्लि ब्रह्मवादिगळ स्त्रीयरु मत्तु इतररु गरुड मत्तु मयूरगळिगॆ जन्म नीडुत्तिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -152,6 +182,11 @@ _व्यासजीने कहा—_ राजन्! गायोंक�
 Horses with three legs, furnished with crests, having four teeth, and endued with horns, are also being born. O king! in thy city is also seen that the wives of many utterers of Brahma are bringing forth Garudas and peacocks.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीपते! कुदुरॆगळु हसुविन करुगळिगॆ मत्तु नायियु नरि मत्तु कोळिगळिगॆ जन्म नीडुत्तिवॆ. जिंकॆगळू गिळिगळू अशुभवागि कूगुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोवत्सं वडवा सूते श्वा सृगालं महीपते।  
@@ -180,6 +215,11 @@ Horses with three legs, furnished with crests, having four teeth, and endued wit
 <details><summary>Ganguli</summary>
 
 The mare is bringing forth the cow-calf and the bitch is bringing forth, O king, jackals and cocks, and antelopes and parrots are all uttering inauspicious cries. Certain women are bringing forth four or five daughters (at a time), and these as soon as they are born, dance and sing and laugh. The members of the lowest orders are laughing and dancing and singing, and thus indicating direful consequences.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवु स्त्रीयरु नाल्कु-ऐदु कन्यॆगळिगॆ जन्मनीडुत्तिद्दारॆ. हुट्टिदकूडले अवरु नर्तिसुत्तारॆ, हाडुत्तारॆ मत्तु नगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -213,6 +253,11 @@ The mare is bringing forth the cow-calf and the bitch is bringing forth, O king,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अति कीळुस्तरद जनरु नगुत्तिद्दारॆ, कुणियुत्तिद्दारॆ मत्तु हाडुत्तिद्दारॆ. इदु महा भयवन्नु सूचिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथग्जनस्य सर्वस्य क्षुद्रकाः प्रहसन्ति च।  
@@ -245,6 +290,11 @@ Infants, as if urged by death, are drawing armed images, and are running against
 Strong winds are blowing fiercely and the dust ceaseth not.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालचोदित शिशुगळु सशस्त्रर चित्रगळन्नु बरॆयुत्तिवॆ. दंडगळन्नु हिडिदु अन्योन्यरन्नु ओडिसुत्तिद्दारॆ. युद्धद उत्सुकरागि नगरवन्ने पुडिमाड तॊडगिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिमाश्चालिखन्त्येताः सशस्त्राः कालचोदिताः ।  
@@ -264,6 +314,11 @@ Strong winds are blowing fiercely and the dust ceaseth not.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कमलगळु मत्तु कुमुदगळु मरगळल्लि बॆळॆयुत्तिवॆ. उग्रवाद भिरुगाळियु बीसुत्तिदॆ. धूळु कडिमॆयागुत्तिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +386,13 @@ The earth is frequently trembling, and Rahu approacheth towards the sun.
 The white planet (Ketu) stayeth, having passed beyond the constellation Chitra. All this particularly bodeth the destruction of the Kurus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमियु कंपिसुत्तिदॆ. राहुवु सूर्यग्रस्त माडुत्तिद्दानॆ. श्वेत (केतु) ग्रहवु चित्रानक्षत्रवन्नु दाटि निंतिदॆ[^bmr_06_003_3_1].
+
+[^bmr_06_003_3_1]: केतुवु स्वाती नक्षत्रदल्लिदॆ. 11नॆय श्लोकदल्लि अर्कं राहुस्तथाग्रसत्। ऎंदिदॆ. युद्धवु कार्तीक मासदल्लि प्रारंभवादुदरिंद आ मासदल्लि सूर्यनु तुलाराशियल्लिरुत्तानॆ. सूर्यग्रहण अंदरॆ राहुवू कूड तुला राशियल्लि ऎंदरॆ स्वाति नक्षत्रदल्लि बंदिद्दानॆ ऎंदु. आदरॆ ई श्लोकदल्लि श्वेतग्रह - हलवु व्याख्यानकारर प्रकार - केतुग्रहवू कूड स्वातियल्लि इदॆ ऎंदु हेळुत्तदॆ. आदरॆ राहु-केतुगळु यावागलू परस्पर एळनॆय स्थानदल्लिये इरुत्तारॆ. हीगिरुवाग, राहु-केतुगळॆरडू ऒंदे नक्षत्रदल्लिरलु हेगॆ साध्य? श्वेतो ग्रहः केतुः चित्रामतिक्रामति स्वात्यादौ वर्तते. समसप्तकस राहुकेतू इदानीमेकराशिगतौ महनिष्टसूचकामिति भावः। ग्रहनिघंटुविनल्लि केतु ग्रहक्कॆ श्वेतग्रहवॆंब हॆसरू इदॆ ऎंदु हेळुवुदिल्ल – केतुःशिखी ध्वजो धूम्र उत्पातो बहुरूपकृत्। शिरोहीनो घोररूपश्चित्रवर्णः सुकेतनः।। ग्रहनिघंटुविनल्लि याव ग्रहक्कू श्वेत ऎंब हॆसरु उक्तवागिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वेतो ग्रहस्तथा चित्रां समतिक्रम्य तिष्ठति।  
@@ -363,6 +425,11 @@ The white planet (Ketu) stayeth, having passed beyond the constellation Chitra. 
 A fierce comet riseth, afflicting the constellation Pusya. This great planet will cause frightful mischief to both the armies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवु विशेषवागि कुरुगळ अभाववन्नु सूचिसुत्तवॆ. महाघोर धूमकेतुवु पुष्यवन्नु दाटि निंतिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धूमकेतुर्महाघोरः पुष्यं चाक्रम्य तिष्ठति।  
@@ -391,6 +458,11 @@ A fierce comet riseth, afflicting the constellation Pusya. This great planet wil
 <details><summary>Ganguli</summary>
 
 Mars wheeleth towards Magha and Vrihaspati (Jupiter) towards Sravana. The Sun's offspring (Sani) approaching towards the constellation Bhaga, afflicteth it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई महाग्रहवु ऎरडू सेनॆगळिगॆ घोरवाद अमंगळवन्नुंटुमाडुत्तदॆ. अंगारक (मंगळ) नु मघदल्लि मत्तु श्रवणदल्लि बृहस्पति (गुरु) यु वक्रवागिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -423,6 +495,11 @@ Mars wheeleth towards Magha and Vrihaspati (Jupiter) towards Sravana. The Sun's 
 The planet Sukra, ascending towards Purva Bhadra, shineth brilliantly, and wheeling towards the Uttara Bhadra, looketh towards it, having effected a junction (with a smaller planet).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूर्यपुत्र (शनि) नु भगा (उत्तरा) नक्षत्रवन्नु दाटि पीडिसुत्तिद्दानॆ. विशांपते! शुक्रग्रहवु पूर्वभाद्रपदवन्नु हिंदॆ हाकि उत्तरभाद्रपदवन्नु नोडुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुक्रः प्रोष्ठपदे पूर्वे समारुह्य विरोचते।  
@@ -451,6 +528,13 @@ The planet Sukra, ascending towards Purva Bhadra, shineth brilliantly, and wheel
 <details><summary>Ganguli</summary>
 
 The white planet (Ketu), blazing up like fire mixed with smoke, stayeth, having attacked the bright constellation Jeshtha that is sacred to Indra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बॆंकि हॊगॆगळिंद प्रज्वलिसुत्तिरुव कप्पु ग्रह (राहु)वु इंद्रन तेजस्वि ज्येष्ठा नक्षत्रवन्नु दाटि निंतिद्दानॆ. [^bmr_06_003_3_2]
+
+[^bmr_06_003_3_2]: भारत दर्शनदल्लि “श्वेतो ग्रहः” अंदरॆ केतु ग्रह ऎंब पाठांतरविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -484,6 +568,13 @@ The white planet (Ketu), blazing up like fire mixed with smoke, stayeth, having 
 The constellation Dhruva, blazing fiercely, wheeleth towards the right. Both the Moon and the Sun are afflicting Rohini. The fierce planet (Rahu) hath taken up its position between the constellations Chitra and Swati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+घोरवागि प्रज्वसिसुत्तिरुव ध्रुव नक्षत्रवु बलगडॆ उरुळुत्तिदॆ. क्रूर ग्रह (राहु)वु चित्रा मत्तु स्वाति नक्षत्रगळ नडुवॆ निंतिद्दानॆ. [^bmr_06_003_3_3]
+
+[^bmr_06_003_3_3]: भारत दर्शनदल्लि “पुरुषग्रहः” ऎंब पाठांतरविद्दु अदु राहुग्रहविरबदुदे ऎंदु तर्किसलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्रुवं प्रज्वलितो घोरमपसव्यं प्रवर्तते।  
@@ -513,6 +604,11 @@ The constellation Dhruva, blazing fiercely, wheeleth towards the right. Both the
 <details><summary>Ganguli</summary>
 
 The red-bodied (Mars) possessed of the effulgence of fire, wheeling circuitously, stayeth in a line with the constellation Sravana over-ridden by Vrihaspati. The earth that produceth particular crops at particular seasons is now covered with the crops of every season. Every barley-stalk is graced with five ears, and every paddy-stalk with a hundred.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पावकप्रभ लोहितांग (मंगळ)नु वक्र वक्रवागि माडिकॊंडु ब्रह्मराशि (गुरु) यॊंदिगॆ श्रवणा नक्षत्रदल्लि व्यवस्थितनागिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -545,6 +641,11 @@ The red-bodied (Mars) possessed of the effulgence of fire, wheeling circuitously
 They that are the best of creatures in the worlds and upon whom depends the universe, viz., kine, when milked after the calves have their suck, yield only blood.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+फलमालिनी पृथ्वियु सर्व सस्यगळन्नु हॊत्तिद्दाळॆ. गोधिय सस्यगळिगॆ ऐदु तलॆगळिवॆ मत्तु भत्तक्कॆ हत्तु तलॆगळिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वसस्यपरिच्छन्ना पृथिवी सस्यमालिनी ।  
@@ -570,6 +671,11 @@ They that are the best of creatures in the worlds and upon whom depends the univ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई जगत्तिनल्लिये सर्वलोकगळल्लियू प्रधानवॆनिसिकॊंड गोवुगळु करुगळन्नु हॆत्त नंतर रक्तवन्ने हालन्नागि नीडुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रधानाः सर्वलोकस्य यास्वायत्तमिदं जगत्।  
@@ -593,6 +699,11 @@ They that are the best of creatures in the worlds and upon whom depends the univ
 <details><summary>Ganguli</summary>
 
 Radiant rays of light emanate from bows, and swords blaze forth brilliantly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनुस्सुगळिंद हॊळॆयुव किरणगळु हॊरसूसुत्तिवॆ. खड्गगळु चॆन्नागि हॊळॆयुत्तिवॆ. संग्रामवु बंदागिदॆ ऎन्नुवुदन्नु शस्त्रगळु व्यक्तपडिसुत्तिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -620,6 +731,11 @@ Radiant rays of light emanate from bows, and swords blaze forth brilliantly.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शस्त्रगळ, नीरिन, कवचगळ मत्तु ध्वजगळ बण्णवु अग्निवर्णदंतॆ तोरुत्तिदॆ. महा क्षयवागुवुदिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -676,6 +792,11 @@ It is evident that the weapons behold (before them) the battle, as if it were al
 The hue of weapons and the water, as also of coats of mail and standards, is like that of fire. A great slaughter will take place. In this battle, O Bharata, of the Kurus with the Pandavas, the earth, O monarch, will be a river of blood with the standards (of warriors) as its rafts. Animals and birds on all sides, with mouths blazing like fire, uttering fierce cries, and displaying these evil omens, are foreboding terrible consequences. A (fierce) bird with but one wing, one eye, and one leg, hovering over the sky in the night, screameth frightfully in wrath, as if for making the hearers vomit blood? It seemeth, O great king, that all weapons are now blazing with radiance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मृगपक्षिगळु उरियुत्तिरुव मुखगळिंद घोर कूगुगळन्नु कूगुत्ता ओडाडुत्तिवॆ. महाभयवन्नु सूचिसुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिक्षु प्रज्वलितास्याश्च व्याहरन्ति मृगद्विजाः।  
@@ -701,6 +822,11 @@ The hue of weapons and the water, as also of coats of mail and standards, is lik
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदे रॆक्कॆयुळ्ळ, ऒंदे कण्णुळ्ळ, ऒंदे कालिरुव घोर पक्षियॊंदु रात्रि आकाशदल्लि, केळुववरु रक्तकारुव हागॆ, रौद्रवागि कूगि भयपडिसुत्तिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -738,6 +864,11 @@ The hue of weapons and the water, as also of coats of mail and standards, is lik
 The effulgence of the constellation known by the name of the seven high-souled Rishis, hath been dimmed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆंपु मत्तु बिळिय शिखॆगळ ऎरडु ग्रहगळु प्रज्वलिसुत्ता निंतिवॆ. उदार सप्तर्षिगळ नक्षत्रमंडलगळ प्रभॆयन्नु मुच्चिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शस्त्राणि चैव राजेन्द्र प्रज्वलन्तीव सम्प्रति।  
@@ -766,6 +897,13 @@ The effulgence of the constellation known by the name of the seven high-souled R
 <details><summary>Ganguli</summary>
 
 Those two blazing planets, viz., Vrihaspati and Sani, having approached the constellation called Visakha, have become stationary there for a whole year. Three lunations twice meeting together in course of the same lunar fortnight, the duration of the latter is shortened by two days.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रज्वलिसुत्तिरुव ऎरडु ग्रहगळु बृहस्पति-शनैश्चररु विशाखा नक्षत्रद समीपदल्लि ऒंदु वर्ष नॆलॆसिद्दारॆ[^bmr_06_003_3_4].
+
+[^bmr_06_003_3_4]: Verifying all double eclipses of 501-3000 B.C. and when Saturn + Jupiter were near Vishaka, Prof. R.N. Iyengar (I.I.Sc., Bangalore) concluded that 1478 B.C. was the most likely year of the war.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -853,6 +991,13 @@ On the thirteenth day therefore, from the first lunation, according as it is the
 Such strange eclipses, both lunar and solar, forebode a great slaughter. All the quarters of the earth, being overwhelmed by showers of dust, look inauspicious. Fierce clouds, portentous of danger, drop bloody showers during the night. Rahu of fierce deeds is also, O monarch, afflicting the constellation Kirtika. Rough winds, portending fierce danger, are constantly blowing. All these beget a war characterised by many sad incidents. The constellations are divided into three classes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृत्तिका नक्षत्रद प्रथमदल्लि तीव्र ग्रहवु प्रज्वलिसुत्ता, धूमकेतुविनंतॆ हॊळॆयुत्ता अदर मुखवन्नु अड्डकट्टुत्तिदॆ. [^bmr_06_003_3_5]
+
+[^bmr_06_003_3_5]: ई श्लोकद मॊदलु ई श्लोकवन्नु भारत दर्शनदल्लि नीडलागिदॆ: चंद्रादित्यावुभौ ग्रस्तावेकाह्ना हि त्रयोदशीं। अपर्वणि ग्रहं यातौ प्रजासंक्षयमिच्छतः।। - पक्षद हदिमूरनॆय दिवसवे सूर्यचंद्ररु राहुग्रस्तरागिद्दारॆ. महाभारत युद्धवु नडॆद पक्षदल्लि ऎरडु तिथिगळु उपरियागि बंदु हदिमूरनॆय दिवसवे अमवास्यॆ अंदर सूर्य-चंद्रर समागमवागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्तिकां पीडयंस्तीक्ष्णैर्नक्षत्रं पृथिवीपते ।  
@@ -878,6 +1023,13 @@ Such strange eclipses, both lunar and solar, forebode a great slaughter. All the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! पूर्वदल्लिरुव ऎल्ल मूरु नक्षत्रगळ मेलॆ बुधनु अभीक्ष्ण दृष्ठियन्नु बीरि महा भयवन्नु हुट्टिसुत्तिद्दानॆ[^bmr_06_003_3_6].
+
+[^bmr_06_003_3_6]: भारत दर्शनददल्लिरुव पाठांतर - त्रिषु सर्वेषु नक्षत्र नक्षत्रेषु विशांपते। गृध्रः संपतते शीर्षं जनयन् भयमुत्तमं।। - इप्पत्तेळु नक्षत्रगळन्नू मूरु विभागगळन्नागि माडिदरॆ ऒंभत्तॊंभत्तु नक्षत्रगळिगॆ ऒंदु भागवागुत्तदॆ. ई मूरु समुदायक्कू क्रमशः अश्वपतिछत्र, गजपतिछत्र, मत्तु नरपति छत्र ऎंदु करॆयुत्तारॆ. ई मूरू समुदायगळल्लि मुख्यनक्षत्रगळिगॆ पापग्रहगळ बाधॆयिद्दरॆ महाभयवुंटागुत्तदॆ. महाभारत युद्धद समयदल्लि अश्वपतिछत्रदल्लिरुव कृत्तिका, रोहिणी मत्तु पुष्य नक्षत्रगळिगॆ पापग्रहगळ बाधॆयित्तु. गजपतिछत्रदल्लिरुव मघानक्षत्रदल्लि अंगारकनू, स्वातियल्लि सूर्य-चंद्र-राहुगळू इद्दवु. नरपतिछत्रदल्लिरुव श्रवण-पोष्ठपदगळल्लि बृहस्पति-शुक्ररु इद्दरु. उत्तरा नक्षत्रदल्लि शनैश्चरनिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -909,6 +1061,11 @@ Such strange eclipses, both lunar and solar, forebode a great slaughter. All the
 <details><summary>Ganguli</summary>
 
 Upon one or another of each class, a planet of evil omen has shed its influence, foreboding terrible dangers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ हदिनाल्कनॆय, हदिनैदनॆय अथवा हदिनारनॆय दिन अमवास्यॆयागुत्तित्तु. ईगिन हागॆ त्रयोदशियंदु अमवास्यॆयादद्दन्नु नानु अरियॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -950,6 +1107,17 @@ Upon one or another of each class, a planet of evil omen has shed its influence,
 A lunar fortnight had hitherto consisted of fourteen days, or fifteen days (as usual), or sixteen days. This, however, I never knew that the day of new-moon would be on the thirteenth day from the first lunation, or the day of full-moon on the thirteenth day from the same. And yet in course of the same month both the Moon and the Sun have undergone eclipses on the thirteenth days from the day of the first lunation. The Sun and the Moon therefore, by undergoing eclipses on unusual days, will cause a great slaughter of the creatures of the earth. Indeed, Rakshasas, though drinking blood by mouthful, will yet not be satiated.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदे तिंगळिनल्लि चंद्र मत्तु सूर्यग्रहणगळॆरडू त्रयोदशियंदु नडॆदिदॆ[^bmr_06_003_3_7]. अकालदल्लाद ई ग्रहणगळु प्रजॆगळ नाशवन्नु सूचिसुत्तवॆ.
+
+[^bmr_06_003_3_7]: Dr. S. Balakrishna (NASA, USA) proved the occurrence of 'two eclipses in (a span of) 13 days prior to Mahabharata'.  Analysing the astronomical possibility of Vyasa's statement in Bhishma Parva "Amavasya occured on the 13th day.  Two eclipses in a month, on the thirteenth day." he presented the data of eclipses during the period 3300 BCJ (Before the Calendar of Julian Ceaser) to 700 BCJ visible at Kuruxethra, using Lodestar Pro software.  He stated the possibility of 672 eclipse pairs, ten 'thirteen day lunar first' eclipse pairs and concluded that 2559 BC eclipse pair was nearest to the text of Mahabharata ['Date of Kurukshetra War based on astronomical data.'  Colloquium, held on January 5 and 6, 2003 at the Mythic Society, Bangalore http://ignca.nic.in/nl002503.htm]
+
+दिक्कुगळल्लॆल्ला धूळुतुंबि ऎल्लकडॆगळिंदलू आनॆकल्लिन मळॆयागुत्तिदॆ. उत्पातवन्नु सूचिसुव मेघगळु रात्रियल्लि रक्तद रौद्र मळॆयन्नु सुरिसुत्तिवॆ.
+
+कृष्णपक्षद चतुर्दशियंदु पुनः तीव्र मांसद मळॆयु आयितु. अर्धरात्रियल्लि महाघोर राक्षसरु अतृप्तरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपर्वणि ग्रहेणैतौ प्रजाः संक्षपयिष्यतः।  
@@ -975,6 +1143,11 @@ A lunar fortnight had hitherto consisted of fourteen days, or fifteen days (as u
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नदिगळु विरुद्ध दिक्कुगळल्लि हरियुत्तवॆ. नदिगळ नीरु रक्तवागिदॆ. नॊरॆतुंबि बाविगळु होरिगळंतॆ भुसुगुट्टुत्तिवॆ. ऒणगिद वज्रदंतॆ उल्कॆगळु भुसुगुट्टुत्ता कॆळगॆ बीळुत्तिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1004,6 +1177,11 @@ A lunar fortnight had hitherto consisted of fourteen days, or fifteen days (as u
 <details><summary>Ganguli</summary>
 
 The great rivers are flowing in opposite directions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदिन ई रात्रियु कळॆदु उदयदल्लि भानु मेलॆद्दाग नाल्कू कडॆगळल्लि ऎल्लदिक्कुगळल्लि उरियुत्तिरुव महा उल्कॆयु काणिसिकॊळ्ळुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1037,6 +1215,11 @@ The great rivers are flowing in opposite directions.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदित्यवु मेलॆद्दाग भूमियु सहस्रारु भूमिपालर रक्तवन्नु कुडियुत्तदॆ ऎंदु महर्षिगळु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विनिःसृत्य महोल्काभिस्तिमिरं सर्वतोदिशम् ।  
@@ -1069,6 +1252,11 @@ The great rivers are flowing in opposite directions.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कैलास-मंदरगळॆरडरल्लि मत्तु हागॆये हिमवत् गिरियल्लि सहस्रारु शिखरगळु महाशब्धदॊंदिगॆ बीळुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूमिपालसहस्राणां भूमिः पास्यति शोणितम्।  
@@ -1095,6 +1283,11 @@ The great rivers are flowing in opposite directions.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भूमिय महा कंपनदिंद नाल्कु सागरगळु पुनः पुनः क्षोभॆगॊंडु दडगळन्नु नुंगुववो ऎन्नुवहागॆ मेलॆ एरुत्तिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1134,6 +1327,11 @@ The great rivers are flowing in opposite directions.
 The waters of rivers have become bloody.
 
 The wells, foaming up, are bellowing like bulls. Meteors, effulgent like Indra's thunder-bolt, fall with loud hisses. When this night passeth away, evil consequences will overtake you. People, for meeting together, coming out of their houses with lighted brands, have still to encounter a thick gloom all round. Great Rishis have said that in view of such circumstances the earth drinks the blood of thousands of kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उग्र गाळिगळु वृक्षगळन्नु कित्तु बीळिसुत्तिवॆ. ग्राम मत्तु नगरगळल्लि चैत्य वृक्षगळु बीळुत्तिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1176,6 +1374,11 @@ From the mountains of Kailasa and Mandara and Himavat thousands of explosions ar
 All of them again are uttering frightful cries of pakka, pakka and are perching upon the tops of standards for the destruction of the kings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजरु आहुतियन्नु हाकिदाग अग्नियु हळदि, कॆंपु मत्तु नीलि बण्णगळन्नु ताळुत्तिदॆ. अदर ज्वालॆयु ऎडक्कॆ बागि धूमयुक्त दुर्गंधवन्नु नीडुत्तिदॆ, पटपट शब्धमाडुत्तिदॆ. महीपते! स्पर्ष, गंध, रसगळु विपरीतवागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नीललोहितपीतश्च भवत्यग्निर्हुतो द्विजैः ॥ ४० ॥  
@@ -1205,6 +1408,11 @@ All of them again are uttering frightful cries of pakka, pakka and are perching 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजर ध्वजगळु मत्तॆ मत्तॆ कंपिसुत्ता हॊगॆयाडुत्तिवॆ. किडिगळ मळॆयन्नु सुरिसुत्तिवॆ. भेरिगळु बूदियन्नु चॆल्लुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धूमं ध्वजाः प्रमुञ्चन्ति कम्पमाना मुहुर्मुहुः।  
@@ -1228,6 +1436,11 @@ All of them again are uttering frightful cries of pakka, pakka and are perching 
 <details><summary>Ganguli</summary>
 
 Vicious elephants, trembling all over, are running hither and thither, urinating and ejecting excreta.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रासाद शिखरगळ तुदियल्लि मत्तु पुरद्वारगळल्लि हद्दुगळु ऎडगडॆयिंद मंडलाकारदल्लि कुळितु उग्रवागि परितपिसुत्तिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1254,6 +1467,13 @@ Vicious elephants, trembling all over, are running hither and thither, urinating
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पृथिवीक्षितर सावन्नु सूचिसुत्ता ध्वजाग्रदल्लि निंतु ऎल्ल पक्षिगळू पक्वा पक्वा[^bmr_06_003_3_8] ऎंदु जोरागि कूगुत्तिवॆ.
+
+[^bmr_06_003_3_8]: पक्वं परिणतेऽपि स्याद्विनाशाभिमुखे त्रिशु - विनाशवु सन्निहितवागिदॆ ऎंदर्थ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1283,6 +1503,11 @@ Vicious elephants, trembling all over, are running hither and thither, urinating
 <details><summary>Ganguli</summary>
 
 The horses are all melancholy, while the elephants are resorting to the water.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदो योचनॆयल्लिद्दुकॊंडु नडुगुत्तिरुव आनॆगळु मल-मूत्रगळन्नु माडुत्ता अल्लल्लि होगुत्तिवॆ. सहस्रारु आनॆ-कुदुरॆगळु दीनगॊंडु रोदिसुत्तिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1315,6 +1540,11 @@ The horses are all melancholy, while the elephants are resorting to the water.
 Hearing all this, let that be done which is suitable, so that, O Bharata, the world may not be depopulated.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! इदन्नु केळि नीनु कालक्कॆ तक्कुदागिदुदन्नु – ई लोकवु प्रजॆगळिल्लदंतॆ तडॆगट्टलु एनु बेको अदन्नु एर्पडिसु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा भवानत्र प्राप्तकालं व्यवस्यताम्।  
@@ -1345,6 +1575,11 @@ Hearing all this, let that be done which is suitable, so that, O Bharata, the wo
 Vaisampayana continued,--"Hearing these words of his father, Dhritarashtra said,--'I think all this hath been ordained of old. A great slaughter of human beings will take place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “तंदॆय मातन्नु केळि धृतराष्ट्रनु ई मातन्नाडिदनु: “मॊदले विधियु इष्टपट्टंतॆ नडॆयुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितुर्वचो निशम्यैतद् धृतराष्ट्रोऽब्रवीदिदम् ।  
@@ -1370,6 +1605,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 If the kings die in battle observing the duties of the Kshatriya order, they will then, attaining to the regions reserved for heroes, obtain only happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियरु क्षत्रधर्मदंतॆ युद्धदल्लि वधिसल्पट्टरॆ अवरु केवल वीरलोकवन्नु पडॆदु सुखवन्नु हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजानः क्षत्रधर्मेण यदि वध्यन्ति संयुगे।  
@@ -1393,6 +1633,11 @@ If the kings die in battle observing the duties of the Kshatriya order, they wil
 <details><summary>Ganguli</summary>
 
 These tigers among men, casting away their lives in great battle, will win fame in this and great bliss for ever in the next world.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई पुरुषव्याघ्ररु महाहवदल्लि प्राणगळन्नु त्यजिसि ई लोकदल्लि कीर्तियन्नू परलोकदल्लि दीर्घकालद महा सुखवन्नू पडॆयुत्तारॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1423,6 +1668,11 @@ These tigers among men, casting away their lives in great battle, will win fame 
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued,--"O best of kings, thus addressed by his son Dhritarashtra, that prince of poets, the Muni (Vyasa) concentrated his mind in supreme Yoga. Having contemplated for only a short space of time, Vyasa once more said,--'Without doubt, O king of kings, it is Time that destroyeth the universe. It is Time also that createth the worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु:  “राजसत्तम! पुत्र धृतराष्ट्रनु हीगॆ हेळलु आ कवींद्र मुनियु परम ध्याननिरतनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1463,6 +1713,11 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 There is nothing here that is eternal.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ कालवादी महातपस्वियु पुनः ई मातुगळन्नाडिदनु: “पार्थिवेंद्र! कालवु जगत्तन्नु संक्षिप्तगॊळिसुत्तदॆ ऎन्नुवुदु निस्संशय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मुहूर्तं तथा ध्यात्वा पुनरेवाब्रवीद् वचः।  
@@ -1501,6 +1756,11 @@ There is nothing here that is eternal.
 Show the path of righteousness to the Kurus, to thy kinsmen, relatives, and friends. Thou art competent to restrain them. The slaughter of kinsmen hath been said to be sinful. Do not do that which is disagreeable to me. O king, Death himself hath been born in the shape of thy son. Slaughter is never applauded in the Vedas. It can never be beneficial. The usages of one's race are as one's own body. Those usages slay him that destroyeth them. For the destruction of this race and of those kings of the earth it is Time that maketh thee deviate into the wrong path like one in distress, although thou art competent (to walk along the path of righteousness).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदे पुनः लोकगळन्नु सृष्टिसुत्तदॆ. इल्लि यावुदू शाश्वतवल्लवॆंदु तिळि. आदुदरिंद निन्न दायादिगळिगॆ, कुरुगळिगॆ, संबंधिगळिगॆ मत्तु स्नेहितरिगॆ धर्मद दारियन्नु तोरिसि इदन्नु तडॆयलु नीनु समर्थनिद्दीयॆ. ज्ञातिवधॆयु पापवॆंदु हेळुत्तारॆ. ननगॆ अप्रियवागुव हागॆ माडबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञातीनां वै कुरूणां च सम्बन्धिसुहृदां तथा ॥ ५२ ॥  
@@ -1535,6 +1795,11 @@ Show the path of righteousness to the Kurus, to thy kinsmen, relatives, and frie
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! कालने निन्न ई पुत्ररूपदल्लि जनिसिद्दानॆ. वेदगळल्लि वधॆय पूजनॆयिल्ल. इदु ऎंदू हितवादुदल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालोऽयं पुत्ररूपेण तव जातो विशाम्पते।  
@@ -1563,6 +1828,11 @@ Show the path of righteousness to the Kurus, to thy kinsmen, relatives, and frie
 <details><summary>Ganguli</summary>
 
 O king, in the shape of thy kingdom hath calamity come to thee. Thy virtue is sustaining a very great diminution. Show what righteousness is unto thy sons. O thou that art invincible, of what value is that kingdom to thee which bringeth sin to thee?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुलधर्मवन्नु कॊल्लुववनु तन्न देहवन्ने कॊंदुकॊंडंतॆ. ऒळ्ळॆय दारियल्लि होगलु शक्यनादरू कालवु नडॆसिदंतॆ नडॆयुत्तिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1595,6 +1865,11 @@ O king, in the shape of thy kingdom hath calamity come to thee. Thy virtue is su
 Take care of thy good name, thy virtue, and thy fame. Thou wilt then win heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई कुलद मत्तु हागॆये महीक्षितर विनाशक्कॆ राज्यद रूपदल्लि अनर्थवु आगमिसिदॆ. असुखवन्नुंटुमाडुवुदन्नु त्यजिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलस्यास्य विनाशाय तथैव च महीक्षिताम्।  
@@ -1624,6 +1899,11 @@ Let the Pandavas have their kingdom, and let the Kauravas have peace." [^g6_6_3_
 "While that best of Brahmanas was saying these words in a sorrowful tone, Dhritarashtra, the son of Ambika, accomplished in speech, once more addressed him, saying.---'My knowledge of life and death is similar to thine. The truth is known to me as regards these. Man, however, in what concerns his own interests, is deprived of judgment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रज्ञॆयन्नु कळॆदुकॊळ्ळुत्तिरुवॆ. निन्न सुतरिगॆ परम धर्मवन्नु तोरिसिकॊडु. दुर्धर्ष! यावुदरिंद पापवन्नु पडॆयुवॆयो आ राज्यदिंद निनगेनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लुप्तधर्मा परेणासि धर्मं दर्शय वै सुतान्।  
@@ -1649,6 +1929,11 @@ Let the Pandavas have their kingdom, and let the Kauravas have peace." [^g6_6_3_
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्म मत्तु कीर्तिगळन्नु पालिसि यशस्सु स्वर्गगळन्नु पडॆयुत्तीयॆ. पांडवरिगॆ राज्यवु दॊरॆयलि. कौरवरु शांतियल्लि नडॆदुकॊळ्ळलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यशो धर्मं च कीर्तिं च पालयन् स्वर्गमाप्स्यसि।  
@@ -1672,6 +1957,11 @@ Let the Pandavas have their kingdom, and let the Kauravas have peace." [^g6_6_3_
 <details><summary>Ganguli</summary>
 
 O sire, know me to be one who is an ordinary person. Of immeasurable power thou art. I pray thee to extend thine towards us. Of soul under complete control, thou art our refuge and instructor. My sons are not obedient to me, O great Rishi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विप्रेंद्रनु हीगॆ हेळुत्तिरलु अंबिकासुत वाक्यज्ञ धृतराष्ट्रनु मध्यदल्लिये बायिहाकि दुःखदिंद वाक्पतिगॆ पुनः हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1712,6 +2002,13 @@ O sire, know me to be one who is an ordinary person. Of immeasurable power thou 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “भावाभावगळॆरडू निनगॆष्टु तिळिदिदॆयो अष्टु ननगू यथावत्तागि तिळिदिदॆ. अप्पा! लोकदल्लि स्वार्थवु सम्मोहनगॊळिसुत्तदॆ. नानू कूड लोकात्मकनंतॆ ऎंदु तिळि[^bmr_06_004_4_1].
+
+[^bmr_06_004_4_1]: स्वार्थद विषयदल्लि प्रपंचवे मोहगॊळ्ळुत्तदॆ. इन्नॊब्बरिगॆ हेळुवाग सरियागि हेळबहुदु. आदरॆ तावु नडॆयुवाग मोहक्कॆ गुरियागुत्तारॆ. स्वार्थक्कॆ हॊरतादवनु ई प्रपंचदल्लिये यारू इरलारनु. नानू सह ई लोकदल्लिद्दु संसारदिंद अभिन्ननागिद्देनॆ. नानू स्वार्थक्कॆ बलियागिद्देनॆ ऎंदु नीनु मनगाणबेकु..
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा भवान् वेत्ति तथैव वेत्ता  
@@ -1746,6 +2043,13 @@ _धृतराष्ट्र बोले—_ तात! जैसा आप 
 My understanding too is not inclined to commit sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+[^bmr_06_004_4_2]निन्न अतुलप्रभाववन्नु प्रसादिसु. नीने ननगॆ गतियन्नु तोरिसुव धीर. महर्षे! अवरु नन्न वशदल्लियू इल्ल. कॆट्टद्दन्नु माडलु ननगॆ मनस्सिल्ल.
+
+[^bmr_06_004_4_2]: इष्टु स्पष्टवागि इष्टु दिट्टतनदिंद मातनाडिद धृतराष्ट्रनु व्यासन व्यक्तित्ववन्नु स्मरिसि मरुक्षणदल्लिये विनम्रतॆयन्नु बॆरॆसिकॊंडु मातनाडुत्तानॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसादये त्वामतुलप्रभावं  
@@ -1778,6 +2082,11 @@ My understanding too is not inclined to commit sin.
 Thou art the cause of the fame, the achievements, and the inclination for virtue, of the Bharatas. Thou art the reverend grandsire of both the Kurus and the Pandavas.' [^g6_6_3_4_n1]
 
 [^g6_6_3_4_n1]: Some of the Bengal texts read anugraham (making the initial a silent after maharshe, in the vocative case). There can be no doubt however, that this is incorrect. The true reading is nadharmam which I have adopted. The Bombay text reads na cha dharmam. The introduction of the article cha needlessly makes the line incorrect as to metre.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीने धर्म, पवित्र, कीर्ति मत्तु धृति-स्मृति. नीनु कुरुगळ मत्तु पांडवर पितामहनू कूड.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1815,6 +2124,11 @@ Thou art the cause of the fame, the achievements, and the inclination for virtue
 "Vyasa said,--'O royal son of Vichitravirya, tell me freely what is in thy mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “वैचित्रवीर्य! नृपते! निन्न मनस्सिनल्लि एनु नडॆयुत्तिदॆयो अदन्नु इष्टविद्दष्टु हेळु. निन्न संशयवन्नु होगलाडिसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैचित्रवीर्य नृपते यत् ते मनसि वर्तते।  
@@ -1839,6 +2153,11 @@ _व्यासजी बोले—_ विचित्रवीर्यक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “भगवन्! संग्रामदल्लि विजयिगळागुववरल्लिरुव लक्षणगळॆल्लवन्नू तत्वतः तिळिय बयसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1870,6 +2189,11 @@ _धृतराष्ट्र बोले—_ भगवन्! युद्�
 <details><summary>Ganguli</summary>
 
 I will remove thy doubts."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “अवर अग्नियु प्रसन्न प्रभॆयन्नु हॊंदिरुवनु. ज्वालॆगळु ऊर्ध्वमुखवागिरुत्तवॆ. ज्वालॆगळु बलबदिगॆ वालिरुत्तवॆ. धूमविरुवुदिल्ल. अदरल्लि हाकिद आहुतिगळु पुण्य गंधवन्नु सूसुत्तवॆ. इवुगळु मुंदागुव जयवन्नु सूचिसुत्तवॆ ऎंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1913,6 +2237,11 @@ _व्यासजीने कहा—_ अग्निकी प्रभा
 "Dhritarashtra said,--'O holy one, I desire to hear from thee of all those indications that happen unto those that become victorious in battle."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि शंख मृदंगगळु गंभीर घोषगळन्नू महास्वनगळन्नु नुडिसुत्तवॆ. सूर्य-चंद्ररु अती शुद्ध बॆळकन्नु नीडुत्तवॆ. इवुगळु मुंदागुव जयवन्नु सूचिसुत्तवॆ ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गम्भीरघोषाश्च महास्वनाश्च  
@@ -1946,6 +2275,11 @@ _व्यासजीने कहा—_ अग्निकी प्रभा
 <details><summary>Ganguli</summary>
 
 "Vyasa said,--'The (sacred) fire assumes a cheerful radiance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हॊरटिरुवाग ऎदुरिनिंद कागॆगळ विकारवल्लद ध्वनियु केळिसिदरॆ अदु कार्यसिद्धियन्नु सूचिसुत्तदॆ. राजन्! अवु हिंदिनिंद ध्वनिमाडिदरॆ “बेग होगु! कॆलसवागुत्तदॆ!” ऎंदू मुंदॆ बंदु कूगिदरॆ “नीनिंदु हॊरट कार्यवु आगुवुदिल्ल! हिंदिरुगुवुदु ऒळ्ळॆयदु!” ऎंदू सूचिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1982,6 +2316,11 @@ _व्यासजीने कहा—_ अग्निकी प्रभा
 Its light ascends upwards. Its flame bends towards the right.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि पक्षिगळु, राजहंसगळु, गिळिगळु, क्रौंचगळु, मत्तु मरकुटुगगळु कल्याणध्वनियल्लि कूगुत्तवॆयो, गुंपुगुंपागि प्रदक्षिणाकारदल्लि हारुत्तवॆयो अल्लि जयवु निश्चितवॆंदु विप्ररु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कल्याणवाचः शकुना राजहंसाः  
@@ -2011,6 +2350,11 @@ Its light ascends upwards. Its flame bends towards the right.
 It blazes up without being smoky.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यार अलंकारगळु, कवचगळु मत्तु गुराणिगळु, सैनिकर मुखगळु प्रशांतवागि बंगारद बण्णदल्लि हॊळॆदु कण्णुकुक्कि अवुगळन्नु नोडलू कष्टवागिरुत्तदॆयो अवर सेनॆयु शत्रुगळन्नु जयिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलङ्कारैः कवचैः केतुभिश्च  
@@ -2036,6 +2380,11 @@ It blazes up without being smoky.
 <details><summary>Ganguli</summary>
 
 The libations poured on it yield a fragrant scent. It is said that these are the indications of future success. The conches and cymbals yield sounds that are deep and loud. The Sun as well as the Moon gives pure rays. It is said that these are the indications of future success. Crows, whether stationary or on their wings, utter cries that are agreeable. They again that are behind, urge the warriors to advance; while they that are ahead, forbid all advance. Where vultures, swans, parrots, cranes, and wood-peckers utter delightful cries, and wheel towards the right, the Brahmanas say that their victory in battle is certain. They whose divisions, in consequence of ornaments, coats of mail, and standards, or the melodious neigh of their steeds, become resplendent and incapable of being gazed at, always conquer their foes. They who utter cheerful shouts, those warriors, O Bharata, whose energies are not damped and whose garlands do not fade, always cross the ocean of battle. They who utter cheerful shouts having penetrated into the divisions of the foe, who utter even kind words, to the enemy, and who, before striking, forewarn the foe, win victory. The objects of hearing, vision, taste, touch, and smell, without undergoing any change for the worse, become auspicious. This also is another indication of a victorious army, viz., there is joy among the combatants at all time.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! ऎल्लि योधर संतोषद कूगु, सत्व मत्तु मालॆगळु मासुवुदिल्लवो अवरु रणदल्लि रिपुगळन्नु गॆल्लुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2075,6 +2424,13 @@ This also is another indication of success, viz. the winds that blow, the clouds
 and the rain-bows drop beneficial showers. These, O king, are the indications of armies to be crowned with victory, while O monarch, all these become otherwise in the case of those that are about to be destroyed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धरंगवन्नु प्रवेशिसुववनिगॆ इष्टवाद गाळिबीसिदरॆ, युद्धक्कॆ हॊरडुववनिगॆ हणवन्नित्तरॆ, मॊदले युद्धवन्नु प्रतिषेदिसिदरॆ अंथवरु युद्धद प्रयोजनवन्नु मॊदले कंडुकॊळ्ळुत्तारॆ[^bmr_06_004_4_3].
+
+[^bmr_06_004_4_3]: ई श्लोकक्कॆ अनेक पाठांतरगळिवॆ: इष्टा वाचः; इष्टो वातः; इष्टो वामः; इष्टा वाचप्रविष्टस्य; इष्टोवामस्त्वरिष्टस्य; प्रायेण वायसो वामे; प्रयाणे वायसे वामात्। दक्षिणाः; दक्षिणः; दक्षिणस्य; दक्षिणे; दक्षिणा प्रवक्षितः मॊदलागि...
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इष्टा वाचः प्रविष्टस्य दक्षिणाः प्रविविक्षतः।  
@@ -2111,6 +2467,11 @@ and the rain-bows drop beneficial showers. These, O king, are the indications of
 Whether the army be small or large, cheerfulness, as an attribute of the combatants, is said to be a certain indication of victory.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शब्ध, रूप, रस, स्पर्श मत्तु गंधगळु ऎल्लि बदलागदे शुभवागिरुववो, ऎल्लि योधरु सदा हृष्टरागिरुवरो अवर जयवु निश्चयिसिद्दु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शब्दरूपरसस्पर्शगन्धाश्चाविकृताः शुभाः ।  
@@ -2132,6 +2493,11 @@ Whether the army be small or large, cheerfulness, as an attribute of the combata
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गाळि, मोड, पक्षिगळु अवर हिंदिनिंद बरुत्तवॆ. मोडदल्लि कामन बिल्लुगळु अवरन्नु अनुसरिसुत्तवॆ. विशांपते! इवु जयहॊंदुववर लक्षणगळु. जनाधिप! आदरॆ बेगनॆ सायुववरल्लि ई चिह्नॆगळु विरुद्धवागिरुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2160,6 +2526,11 @@ Whether the army be small or large, cheerfulness, as an attribute of the combata
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सेनॆयु सण्णदागिरलि अथवा दॊड्डदागिरलि, योधगणगळ हर्षवॊंदे जयद लक्षणवॆनिसिकॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अल्पायां वा महत्यां वा सेनायामिति निश्चयः।  
@@ -2179,6 +2550,11 @@ Whether the army be small or large, cheerfulness, as an attribute of the combata
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ओर्वने सैनिकनु भयपट्टु ओडिहोगुवाग अति दॊड्ड सेनॆयन्नू ऒडॆयबल्ल. भयगॊंड अवनु शूरयोधरन्नू कूड हॆदरिसबल्लनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2205,6 +2581,11 @@ Whether the army be small or large, cheerfulness, as an attribute of the combata
 One soldier, struck with panic, can cause even a large army to take fright and fly. And when an army, struck with panic, takes to flight, it causes even heroic warriors to take fright.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒडॆदु चदुरिहोद महा सेनॆयन्नु, ओडि होद मृगगणगळंतॆ अथवा महावेगदिंद हरियुव नीरिनंतॆ, पुनः ऒट्टुगूडिसुवुदु बहळ कष्ट.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्निवर्त्या तदा चैव प्रभग्ना महती चमूः।  
@@ -2224,6 +2605,11 @@ One soldier, struck with panic, can cause even a large army to take fright and f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लकडॆयिंदलू बिद्द महासेनॆयन्नु समाधानपडिसुवुदु साध्यविल्ल. भयपट्टुकॊंडवरु शूर योधरन्नु कूड हॆदरिसुत्तारॆ. भीतरादवरन्नु, भग्नरादवरन्नु नोडि भयवु इन्नू हॆच्चागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2250,6 +2636,11 @@ One soldier, struck with panic, can cause even a large army to take fright and f
 If a large army is once broken and put to rout, it cannot like a herd of deer disordered in fright or a mighty current of water be easily checked.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! शत्रुगळिंद ऒडॆयल्पट्टु दिक्कुगळिगॆ चदुरिहोद महासेनॆयन्नु महासेनॆय चतुरंग बलगळ महीपतियु शूरनागिद्दरू पुनः स्थापिसलु शक्यविरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीतान् भग्नांश्च सम्प्रेक्ष्य भयं भूयोऽभिवर्धते।  
@@ -2271,6 +2662,11 @@ If a large army is once broken and put to rout, it cannot like a herd of deer di
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदले सतत प्रयत्नमाडि, परस्परर ऒप्पंद माडिकॊंडु गळिसिद विजयवन्नु श्रेष्ठवाददॆंदू, शत्रुगळल्लि भेदद उपायदिंद गळिसिद विजयवु मध्यमवादुदॆंदू हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव स्थापयितुं शक्या शूरैरपि महाचमूः।  
@@ -2291,6 +2687,11 @@ If a large army is once broken and put to rout, it cannot like a herd of deer di
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! युद्धदल्लि कॊंदु गळिसिद विजयवन्नु, हॊडिदुरिळिसिद महादोषविरुवुदरिंद व्यंग्यवादुदॆंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2322,6 +2723,11 @@ If a large army is once broken and put to rout, it cannot like a herd of deer di
 <details><summary>Ganguli</summary>
 
 If a large army is once routed, it is incapable of being rallied; on the other hand, beholding it broken, even those well-skilled in battle, O Bharata, become heartless. Beholding soldiers struck with fear and flying, the panic spreads in other directions, and soon, O king, the whole army is broken and flies in all directions. And when an army is routed, even brave leaders, O king, at the head of large divisions consisting of the four kinds of forces, are incapable of rallying them. An intelligent man, always exerting himself with activity, should strive (to win success) by the aid of means. It is said that that success which is won by negotiation and other means is the very best. That which is achieved by producing disunion (among the foe) is indifferent. While that success, O king, which is won by battle, is the worst. In battle are many evils, the initial one, as it is said, being slaughter. Even fifty brave men who know one another, who are underpressed, who are free from family ties, and who are firmly resolved, can crush a large army. Even five, six, seven men, who are unretreating, win victory.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परस्पररन्नु चॆन्नागि तिळिदुकॊंडिरुव, परस्पररॊंदिगॆ संतोषदिंदिरुव, अवधूतरागिरुव, सुनिश्चितरागिरुव ऐवत्तु शूररादरू महा सेनॆयन्नु मथिसबल्लरु. ऐवरु अथवा आरु अथवा एळु मंदियादरू विजयवन्नु हिंदिरुगिसबल्लरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2364,6 +2770,11 @@ If a large army is once routed, it is incapable of being rallied; on the other h
 Vinata's son Garuda, O Bharata, beholding even a large concourse of birds, asketh not the aid of many followers (to vanquish them).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! वैनतेय गरुडनु पक्षिगळ महागुंपे बंदरू इन्नॊब्बर सहायवन्नु केळुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वैनतेयो गरुडः प्रशंसति महाजनम्।  
@@ -2395,6 +2806,11 @@ Vinata's son Garuda, O Bharata, beholding even a large concourse of birds, asket
 The strength in number, therefore of an army is not always the cause of victory. Victory is uncertain. It depends on chance. Even they that become victorious have to sustain loss.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! सेनॆयु दॊड्डदागिदॆयॆंदु जयवागुवुदिल्ल. दैवद मेलॆ अवलंबिसिरुव जयवु निश्चयवादुदल्ल. संग्रामदल्लि जयवादवरिगू अत्यंत क्षयवागुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न बाहुल्येन सेनाया जयो भवति नित्यशः।  
@@ -2405,6 +2821,16 @@ The strength in number, therefore of an army is not always the cause of victory.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सदा अधिक सेना होनेसे ही विजय नहीं होती है। युद्धमें जीत प्रायः अनिश्चित होती है। उसमें दैव ही सबसे बड़ा सहारा है। जो संग्राममें विजयी होते हैं, वे ही कृतकार्य होते हैं॥८५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि जंबूखंडविनिर्माण पर्वदल्लि निमित्ताख्यान ऎन्नुव नाल्कने अध्यायवु.
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि जंबूखंडविनिर्माण पर्वदल्लि निमित्ताख्यान ऎन्नुव मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

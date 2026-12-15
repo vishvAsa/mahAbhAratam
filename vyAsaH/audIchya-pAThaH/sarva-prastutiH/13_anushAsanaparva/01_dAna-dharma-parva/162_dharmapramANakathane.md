@@ -14,6 +14,16 @@ title_full = "162 धर्मके विषयमें आगम-प्र�
 
 धर्मके विषयमें आगम-प्रमाणकी श्रेष्ठता, धर्माधर्मके फल, साधु-असाधुके लक्षण तथा शिष्टाचारका निरूपण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धर्मनिंदकरु मत्तु दर्माचररु याव याव लोकगळिगॆ होगुत्तारॆ हागू असत्पुरुषरु-सत्पुरुषरु हेगिरुत्तारॆ ऎन्नुवुदर विवरणॆ (1-36).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धर्मद विषयदल्लि वेदप्रमाणद श्रेष्ठतॆ (1-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +42,11 @@ title_full = "162 धर्मके विषयमें आगम-प्र�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'After Krishna, the son of Devaki, had said these words, Yudhishthira once more asked Bhishma the son of Santanu, saying, 'O thou of great intelligence; O foremost of all persons conversant with duties, which, indeed, of the two, direct perception and the scriptures, is to be regarded as authority for arriving at a conclusion?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “देवकिनंदन कृष्णनु हीगॆ हेळलु युधिष्ठिरनु भीष्म शांतनवनन्नु पुनः केळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +77,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'I think, there is no doubt in this. Listen to me, O thou of great wisdom! I shall answer thee. The question thou hast asked is certainly proper. It is easy to cherish doubt. But the solution of that doubt is difficult.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“महाबुद्धे! सर्वधर्मभृतरल्लि श्रेष्ठ! धर्मवन्नु निर्णयिसुवाग प्रत्यक्ष प्रमाण मत्तु आगम शास्त्रगळु इवुगळल्लि यावुदन्नु एकॆ आश्रयिसबेकु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -99,6 +119,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Innumerable are the instances, in respect of both direct perception and audition (or the scriptures), in which doubts may arise. Certain persons, who delight in the name of logicians, verily imagining themselves to be possessed of superior wisdom, affirm that direct perception is the only authority.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “प्राज्ञ! ई विषयदल्लि संशयवॆन्नुवुदे इल्ल ऎंदु नन्न बुद्धियु हेळुत्तदॆ. निन्न प्रश्नॆयु चॆन्नागिये इदॆ. हेळुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्त्यत्र संशयः कश्चिदिति मे वर्तते मतिः।  
@@ -118,6 +143,11 @@ _भीष्मजीने कहा—_ बुद्धिमान् नर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! धर्मद विषयदल्लि संशयपडुवुदु सुलभ. आदरॆ अदन्नु निर्णयिसुवुदु कष्टकरवादुदु. प्रत्यक्ष प्रमाण मत्तु आगम शास्त्रगळु इवॆरडू अनंतवादवुगळु. इवॆरडर कुरितू संदेहगळुंटागुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +177,13 @@ _भीष्मजीने कहा—_ बुद्धिमान् नर
 <details><summary>Ganguli</summary>
 
 They assert that nothing, however true, is existent which is not directly perceivable; or, at least they doubt the existence of those objects.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तम्मन्नु प्राज्ञरॆंदु तिळिदुकॊळ्ळुव तार्किकरु प्रत्यक्षवागि काणुव कारणगळ मेले तम्म दृष्टियन्निट्टिरुत्तारॆ. परोक्ष कारणगळन्नु गणनॆगॆ तॆगॆदुकॊळ्ळुवुदिल्ल. सत्यवागिरुवुदन्नू नास्ति ऎंदु संशयपडुत्तिरुत्तारॆ. आदरॆ अवरु बालकरु. अहंकारवशरागि तम्मन्नु तावु पंडितरॆंदु तिळिदिरुत्तारॆ[^bmr_13_147_147_1].
+
+[^bmr_13_147_147_1]: आकाशवन्नु नोडिदरॆ अदु नीलिय बण्णदंतॆ काणुत्तदॆ. वस्तुतः आकाशक्कॆ बण्णवागली आकारवागली इल्ल. आदुदरिंद प्रत्यक्षप्रमाणदिंदले सत्यद निर्णयवागुवुदिल्ल. धर्म, ईश्वर, मत्तु परलोकादिगळ विषयदल्लि आगम प्रमाणवे मुख्यवादुदु. एकॆंदरॆ इतर प्रमाणगळिगॆ अल्लिगॆ होगुव साध्यतॆये इल्ल. (भारत दर्शन)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -180,6 +217,11 @@ They assert that nothing, however true, is existent which is not directly percei
 <details><summary>Ganguli</summary>
 
 Indeed, such assertions involve an absurdity and they who make them are of foolish understanding, whatever may be their pride of learning. If, on the other hand, thou doubtest as to how the one (indivisible Brahman) could be the cause, I answer that one would understand it only after a long course of years and with the assistance of Yoga practised without idleness. Indeed, O Bharata, one that lives according to such means as present themselves (without, i.e., one's being wedded to this or that settled mode of life), and one that is devoted (to the solution of the question), would be capable of understanding it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अप्रत्यक्षवाद एकमात्र ब्रह्मवस्तुवु ऎल्लक्कू कारणवु हेगागुत्तदॆ ऎंब शंकॆगॆ परिहारवन्नु दीर्घकाल आलस्यवन्नु तॊरॆदु योगयुक्तनागि निरंतर प्रयत्नपट्टरे कंडुकॊळ्ळबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -225,6 +267,13 @@ Indeed, such assertions involve an absurdity and they who make them are of fooli
 None else, truly, is competent for comprehending it. When one attains to the very end of reasons (or reasoning processes), one then attains to that excellent and all comprehending knowledge--that vast mass of effulgence which illumines all the universe (called Brahma).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बेरॆ यावुदू अल्लदे ब्रह्मसाक्षात्कारदल्लिये तत्परनागिद्दरॆ मात्र आ एकमात्र अनंत कारणवन्नु कंडु विपुल उत्तम ज्ञानवन्नु पडॆयलु साध्य. आ ज्ञानवे सर्व लोकगळिगू विपुल ज्योतियागिदॆ.
+
+राजन्! तर्कदिंद पडॆयुव ज्ञानवु निश्चयवागियू ज्ञानवे अल्ल. आदुदरिंद तर्कगम्यवाद ज्ञानक्कॆ मान्यतॆयन्नु कॊडबारदु. वेदगळु प्रतिपादिसदे इरुववुगळन्नु परित्यजिसबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हेतूनामन्तमासाद्य विपुलं ज्ञानमुत्तमम् ॥ ८ ॥  
@@ -268,6 +317,11 @@ None else, truly, is competent for comprehending it. When one attains to the ver
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! प्रत्यक्षप्रमाणवु लोकतः सिद्धवागिदॆ. लोकगळल्लि आगमपूर्वक, शिष्टाचार मॊदलाद अनेक विधद प्रमाणगळू इवॆ. इवुगळल्लि यावुदु प्रबलवादुदु अदन्नु ननगॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्यक्षं लोकतः सिद्धिर्लोकश्चागमपूर्वकः ।  
@@ -305,6 +359,11 @@ That knowledge, O king, which is derived from reason (or inferences) can scarcel
 [^g13_13_162_2_n1]: Verses 4 to 9 are extremely difficult. They represent so many surceases. Nilakantha, however, has shown great ingenuity in expounding them. In the first line of 4, drishtam refers to pratyaksham, and srutam to sruti or agama. Hence, what is meant by the first line is,--Innumerable are the cases of both direct perception and scriptural assertion in which the scriptures are regarded as more authoritative, and those is which direct perception is regarded as more authoritative. In 5, the speaker refers to the atomic and other theories of the creation derived from Reason. Bhishma declares it as his opinion that all such theories are untenable or groundless. In the first line of 6, the word Ekam implies Brahma. The sense is, if thou thinkest that Brahma alone is the cause of the universe and in thinking so becomest landed on doubt. The reply to this is that Yoga for a long course of years will enable thee to comprehend the sufficiency of unassisted Brahma to evolve the universe. In 7, anekam pranayatram kalpamanena refers to one who without leading any particular or settled mode of life lives just as it suits him to live, that is, who leads the life of a religious mendicant never thinking of the morrow. In 9, anihaddham vacha implies what is not defined or indicated by the words of the Vedas or scriptures. The Burdwan Pundits have made a mess of the whole passage, or, rather, of nearly the whole of this section.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “बलिष्ठ दुरात्मरु धर्मक्कॆ हानियन्नुंटुमाड तॊडगिदरॆ सामान्य जनरु धर्मवन्नु रक्षिसलु माडिद प्रयत्नगळू बहुबेग विपलवागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मस्य ह्रियमाणस्य बलवद्भिर्दुरात्मभिः ।  
@@ -337,6 +396,11 @@ _भीष्मजीने कहा—_ बेटा! जब बलवान�
 "Bhishma said, 'While Righteousness is sought to be destroyed by wicked persons possessed of great might, it is capable of being protected for the time being by those that are good exerting themselves with care and earnestness. Such protection, however, avails not in the long run, for destruction does overtake Righteousness at the end. Then, again, Righteousness often proves a mask for covering Unrighteousness, like grass and straw covering the mouth of a deep pit and concealing it from the view. Hear, again, O Yudhisthira! In consequence of this, the practices of the good are interfered with and destroyed by the wicked.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! हुल्लु मुच्चिद बावियंतॆ अधर्मवु धर्मद हॊदिकॆयन्नु हॊदॆदुकॊंडिरुत्तदॆ. आग दुराचारिगळु शिष्टाचारगळन्नु ऒडॆयुत्तारॆ. इदर कुरितु इन्नू केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मो धर्मरूपेण तृणैः कूप इवावृतः।  
@@ -365,6 +429,11 @@ _भीष्मजीने कहा—_ बेटा! जब बलवान�
 <details><summary>Ganguli</summary>
 
 Those persons who are of evil conduct, who discard the Srutis--indeed, those wicked wights who are haters of Righteousness,--destroy that good course of conduct (which could otherwise be set up as a standard). Hence, doubts attach to direct perception, inference, and good conduct.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आचारहीन, वेद-शास्त्रगळन्नु त्यजिसिरुव, धर्मद्वेषी मूर्खरु सज्जनरु अनुसरिसुव धर्मगळन्नू शिष्टाचारगळन्नू भग्नगॊळिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -397,6 +466,13 @@ Those persons who are of evil conduct, who discard the Srutis--indeed, those wic
 <details><summary>Ganguli</summary>
 
 Those, therefore, among the good that are possessed of understanding born of (or cleansed by) the scriptures and that are ever contented, are to be regarded as the foremost.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंतह समयगळल्लि सत्पुरुषरिगॆ तृप्तियन्नुंटुमाडुव, वेदोक्तकर्मगळन्नु आचरिसबेकॆंदिरुव, वेदोक्तप्रमाणवे श्रेष्ठवॆंदिरुव, नित्यतृप्त विद्वांसर उपासनॆयन्नु माडु मत्तु धर्मद विषयदल्लि अवरन्नु प्रश्निसु.
+
+लोभमोहगळन्नु अनुसरिसि होगुव अर्थ-कामगळन्नु हिंदिट्टु धर्मवे परमश्रेष्ठवॆंदु भाविसिरुव विद्वांसरन्नु सेविसु मत्तु अवरन्नु धर्मद विषयदल्लि प्रश्निसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -439,6 +515,11 @@ Those, therefore, among the good that are possessed of understanding born of (or
 Let those that are anxious and deprived of tranquillity of soul, approach these.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंतह सत्पुरुषर आचारगळागली, यज्ञ-स्वाध्यायगळागली नाशहॊंदुवुदिल्ल. अवर आचार, आचारवन्नु तिळिसिकॊडुव आगम मत्तु धर्म ई मूरु पुनः ऒंदे आगुत्तवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तेषां भिद्यते वृत्तं यज्ञाः स्वाध्यायकर्म च।  
@@ -474,6 +555,11 @@ Let those that are anxious and deprived of tranquillity of soul, approach these.
 Indeed, O Yudhishthira., do thou pay court to them and seek of them the solutions of thy doubt! Disregarding both pleasure and wealth which always follow cupidity and awakened into the belief that only Righteousness should be sought, do thou, O Yudhishthira, wait upon and ask those persons (for enlightening thyself). The conduct of those persons never goes wrong or meets with destruction, as also their sacrifices and Vedic study and rites.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “नीनु ऎष्टु विवरिसि हेळिदरू नन्न बुद्धियु संशयदल्लि मुळुगिहोगिदॆ. ई अपार संशयवन्नु दाटबेकॆंदिद्दरू दडवु काणुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनरेव हि मे बुद्धिः संशये परिमुह्यति।  
@@ -499,6 +585,11 @@ _युधिष्ठिरने पूछा—_ पितामह! मे�
 Indeed, these three, viz., conduct as consisting of overt acts, behaviour in respect of (mental) purity, and the Vedas together constitute Righteousness.' [^g13_13_162_4_n1]
 
 [^g13_13_162_4_n1]: Teshu is equivalent to praryakshanumanachareshu. The sense, therefore, is that the three, viz., direct perception, inference, and good conduct being, for these reasons, fallible, the only infallible standard that remain, is audition or the scriptures, or, as verse 14 puts it, men with understandings born of the scriptures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेद, प्रत्यक्ष मत्तु सदाचार ई मूरु धर्मक्कॆ प्रमाणगळादरॆ धर्मवू अवुगळिगॆ तक्कंतॆ बेरॆ बेरॆयागबेकागुत्तदॆ. आदरॆ धर्म ऎन्नुवुदु ऒंदे आदरू मूरु हेगागुत्तदॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -538,6 +629,11 @@ Indeed, these three, viz., conduct as consisting of overt acts, behaviour in res
 [^g13_13_162_4_n2]: Atripyantah are men who like Yudhishthira are filled with anxiety: as to what they should do. Seekers after the right are so called.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजन्! बलशाली दुरात्मरिंद धर्मवु हीनवागुत्तिरुवाग धर्मवु प्रमाणभेददिंद मूरायितॆंदु तिळियबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मस्य ह्रियमाणस्य बलवद्भिर्दुरात्मभिः ।  
@@ -568,6 +664,11 @@ _भीष्मजीने कहा—_ राजन्! प्रबल द�
 "Yudhishthira said, 'O grandsire, my understanding is once more stupefied by doubt.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मवु ऒंदे ऎन्नुवुदन्नु स्पष्टवागि तिळिदुको. मूरू प्रमाणगळ मूलक ई ऒंदे धर्मद सम्यग्दर्शवागुत्तदॆ. आ मूरू प्रमाणगळू प्रत्येक-प्रत्येकवागि मूरु धर्मगळन्नु प्रतिपादिसुत्तवॆयॆंदु ननगनिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एक एवेति जानीहि त्रिधा धर्मस्य दर्शनम्।  
@@ -592,6 +693,11 @@ _भीष्मजीने कहा—_ राजन्! प्रबल द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूरु प्रमाणगळ मूलक प्रतिपादितवागिरुव धर्ममार्गवन्ने अनुसरिसु. तर्कवन्नु बळसि धर्मद जिज्ञासॆमाडुवुदु सरियल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -618,6 +724,11 @@ _भीष्मजीने कहा—_ राजन्! प्रबल द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! नन्न ई मातिनल्लि निनगॆ सदैव संशयवुंटागदिरलि. नानु हेळुवुदन्नु अंध अथवा जडनंतॆ याव शंकॆयू इल्लदे आचरिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदैव भरतश्रेष्ठ मा तेऽभूदत्र संशयः।  
@@ -642,6 +753,11 @@ _भीष्मजीने कहा—_ राजन्! प्रबल द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अजातशत्रो! अहिंसॆ, सत्य, अक्रोध मत्तु दान ई नाल्कन्नू सदा सेविसुत्तिरु. इदे सनातन धर्मवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -670,6 +786,13 @@ I am on this side the ocean, employed in searching after the means of crossing i
 "Bhishma said, 'Righteousness is sometimes seen to be destroyed by wicked wights of great power.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! निन्न पितृ-पितामहरु ब्राह्मणरॊडनॆ हेगॆ वर्तिसुत्तिद्दरो हागॆये नीनू कूड अवर विषयदल्लि व्यवहरिसु. एकॆंदरॆ ब्राह्मणरे स्वर्गवन्नु तोरिसुववरु. [^bmr_13_147_147_2]
+
+[^bmr_13_147_147_2]: धर्मस्यैते (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणेषु च वृत्तिर्या पितृपैतामहोचिता।  
@@ -695,6 +818,11 @@ I am on this side the ocean, employed in searching after the means of crossing i
 If thou thinkest, O king, that Righteousness should really be of three kinds, my reply is that thy conclusion is warranted by reason. The truth is that Righteousness is one and indivisible, although it is capable of being viewed from three different points. The paths (indications) of those three that constitute the foundation of Righteousness have each been laid down. Do thou act according to the instructions laid down. Thou shouldst never wrangle about Righteousness and then seek to have those doubts solved into which thou mayst arrive. O chief of the Bharatas, let no doubts like these ever take possession of thy mind! Do thou obey what I say without scruple of any kind. Follow me like a blind man or like one who, without being possessed of sense himself, has to depend upon that of another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रमाणवन्नु अप्रमाणवॆंदु तर्कवन्नु बळसि साधिसुव मूर्खन मातिनल्लि विश्वासवन्निडबारदु. एकॆंदरॆ अवनु यावागलू विवादवन्ने उंटुमाडुत्तिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रमाणमप्रमाणं वै यः कुर्यादबुधो जनः।  
@@ -714,6 +842,11 @@ If thou thinkest, O king, that Righteousness should really be of three kinds, my
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरन्ने सत्करिसि गौरविसुत्ता अवर सेवॆयल्लिये निरतनागिरु. अवरल्लिये समग्र लोकगळॆल्लवू प्रतिष्ठितगॊंडिवॆयॆंदु तिळि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -743,6 +876,11 @@ If thou thinkest, O king, that Righteousness should really be of three kinds, my
 <details><summary>Ganguli</summary>
 
 Abstention from injury, truth, absence of wrath (or forgiveness), and liberality of gifts,--these four, O king, that hast no foe, do thou practise, for these four constitute eternal Righteousness! Do thou also, O mighty-armed prince, pursue that conduct towards the Brahmanas which is consistent with what has been observed towards them by thy sires and grandsires. These are the principal indications of Righteousness. That man of little intelligence who would destroy the weight of authority by denying that to be a standard which has always been accepted as such would himself fail to become an authority among men. Such a man becomes the cause of much grief in the world. Do thou reverence the Brahmanas and treat them with hospitality. Do thou always serve them in this way. The universe rests on them. Do thou understand them to be such!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “धर्मवन्नु निंदिसुववरु याव लोकक्कॆ होगुत्तारॆ मत्तु धर्मवन्नु आचरिसुववरु याव लोकक्कॆ होगुत्तारॆ ऎन्नुवुदन्नु हेळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -777,6 +915,11 @@ _युधिष्ठिरने पूछा—_ पितामह! जो �
 "Bhishma said, 'Those men that hate Righteousness are said to have their hearts overwhelmed by the attributes of passion and darkness. Such men have always to go to Hell.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “रजोगुण तमोगुणगळिंद कूडिद मलिन मनस्सिन धर्म द्वेषी नररु नरकक्कॆ होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रजसा तमसा चैव समवस्तीर्णचेतसः।  
@@ -802,6 +945,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! जो �
 Those men, on the other hand, O monarch, who always adore and observe Righteousness, those men who are devoted to truth and sincerity, are called good.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! सततवू धर्मवन्नु उपासिसुव सत्य-सरळतॆयिंदिरुव संत नररु स्वर्गवन्नु भोगिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये तु धर्मं महाराज सततं पर्युपासते।  
@@ -822,6 +970,11 @@ Those men, on the other hand, O monarch, who always adore and observe Righteousn
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आचार्यर उपासनॆयिंद धर्मदल्लिये अभिरुचियुंटागुत्तदॆ. धर्मवन्नु उपासिसुववरु देवलोकवन्नु पडॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्म एव गतिस्तेषामाचार्योपासनाद् भवेत्।  
@@ -841,6 +994,11 @@ Those men, on the other hand, O monarch, who always adore and observe Righteousn
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यरागली देवतॆगळागली शरीरवन्नु परितापगॊळिसुवुदरिंद धर्मिगळागुत्तारॆ. लोभद्वेषगळन्नु वर्जिसिदवरु सुखवन्नु हॊंदुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -865,6 +1023,11 @@ Those men, on the other hand, O monarch, who always adore and observe Righteousn
 <details><summary>Ganguli</summary>
 
 They always enjoy the pleasures or felicity of heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मनु ब्रह्मन हिरिय पुत्रनॆंदु मनीषिणरु हेळुत्तारॆ. पक्ववाद हण्णन्ने तिन्नलु बयसुवंतॆ धर्मवन्ने उपासिसबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -903,6 +1066,11 @@ They always enjoy the pleasures or felicity of heaven.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “असत्पुरुषर रूपवु हेगिरुत्तदॆ? सत्पुरुषरु एनु माडुत्तारॆ? सत्पुरुषरु मत्तु असत्पुरुषरु हेगिरुत्तारॆ? इदन्नु ननगॆ हेळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असतां कीदृशं रूपं साधवः किं च कुर्वते।  
@@ -938,6 +1106,11 @@ _युधिष्ठिरने पूछा—_ पितामह! अस�
 In consequence of their waiting upon their preceptors with reverence their hearts always turn towards Righteousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “असत्पुरुषरु दुराचारिगळु, दुर्धर्षरु मत्तु दुर्मुखरु. सत्पुरुषरु शीलसंपन्नरु. शिष्टाचारवु अवर लक्षण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुराचाराश्च दुर्धर्षा दुर्मुखाश्चाप्यसाधवः ।  
@@ -957,6 +1130,13 @@ _भीष्मजीने कहा—_ युधिष्ठिर! अस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! धार्मिकरु राजमार्गदल्लि, गोवुगळ मध्यदल्लि, मत्तु गोविन कॊट्टिगॆयल्लि मल-मूत्रगळन्नु विसर्जिसुवुदिल्ल. [^bmr_13_148_148_1]
+
+[^bmr_13_148_148_1]: धान्य (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -992,6 +1172,13 @@ _भीष्मजीने कहा—_ युधिष्ठिर! अस�
 <details><summary>Ganguli</summary>
 
 Verily, they who adore Righteousness attain to the regions of the deities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्पुरुषरु ऐवरिगॆ[^bmr_13_148_148_2] अन्नवन्नु नीडि उळिदुदन्नु तिन्नुत्तारॆ. ऊटमाडुवाग हरटुवुदिल्ल मत्तु कैगळु ऒद्दॆयागिरुवाग मलगुवुदिल्ल.
+
+[^bmr_13_148_148_2]: देवतॆगळु, पितृगळु, ऋषिगळु, अतिथिगळु मत्तु भूतगळु (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1032,6 +1219,15 @@ Verily, they who adore Righteousness attain to the regions of the deities.
 Those individuals, whether human beings or deities who divest themselves of cupidity and malice and who emaciate or afflict their bodies by the observance of austerities, succeed, in consequence of the Righteousness which then becomes theirs to attain to great felicity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु अग्नियन्नू, ऎत्तन्नू, देवतॆयन्नू, कॊट्टिगॆयन्नू, नाल्कु हादिगळु सेरुव चौकवन्नू, ब्राह्मणनन्नू, धार्मिकनन्नू प्रदक्षिणॆ माडि होगुत्तारॆ.
+
+अवरु वृद्धरिगू, भारवन्नु हॊत्तवरिगू, स्त्रीयरिगू, आतुररागिरुव बालकरिगू, ब्राह्मणरिगू, गोवुगळिगू मत्तु राजरिगू दारिनीडुत्तारॆ. [^bmr_13_148_148_3]
+
+[^bmr_13_148_148_3]: चक्रधरस्य (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चित्रभानुमनड्‌वाहं देवं गोष्ठं चतुष्पथम्।  
@@ -1070,6 +1266,13 @@ Those that are gifted with wisdom have said that the Brahmanas, who are the elde
 "Bhishma said, 'They that are wicked are evil in their practices, ungovernable or incapable of being kept within the restraints of rules, and foul mouthed. They, on the other hand, they are good, are always good in their acts. Verily, the acts these men do are regarded as the indications of that course of conduct which is called good. They that are good or righteous, O monarch, never answer the two calls of nature on the public road, or in the midst of a cow-pen, or on a field of paddy, After feeding the five they take their own food. They never talk while eating, and never go to sleep with wet hands (i.e., without rubbing them dry with towels or napkins). Whenever they see any of the following, they circumambulate them for showing them reverence, viz., a blazing fire, a bull, the image of a deity, a cow-pen, a place where four roads meet, and an old and virtuous Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्पुरुषनु सर्व अतिथिगळिगू, सेवकरिगू, स्वजनरिगू मत्तु शरणुबंदवरिगू रक्षकनू स्वागत कोरुववनू आगिरुत्तानॆ.
+
+मनुष्यरु सायंकाल मत्तु प्रातःकाल भोजन माडबेकॆन्नुवुदु देवनिर्मित नियमवु. ई ऎरडु भोजनगळ मध्यॆ उटमाडबारदु. इदन्ने उपवासविधियॆंदू हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिथीनां च सर्वेषां प्रेष्याणां स्वजनस्य च।  
@@ -1091,6 +1294,11 @@ Those that are gifted with wisdom have said that the Brahmanas, who are the elde
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+होमकालवु प्राप्तवादॊडनॆये अग्नियु हेगॆ होमवन्नु प्रतीक्षिसुत्तानो हागॆ ऋतुकालदल्लि नारियु पतिसमागमवन्नु निरीक्षिसुत्ताळॆ. अन्य कालदल्लि पत्नियॊंदिगॆ कूडदे इद्दरॆ अदे ब्रह्मचर्यवॆंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1118,6 +1326,13 @@ Those that are gifted with wisdom have said that the Brahmanas, who are the elde
 They give the way, themselves standing aside, unto those that are old, those that are afflicted with burdens, ladies, those that hold high appointments in the village or town administration, Brahmanas, kine, and kings. The righteous or good man is he that protects his guests, servants and other dependents, his own relatives, and all those that seek his protection. Such a man always welcomes these with the usual enquiries of politeness. Two times have been appointed by the deities for human beings to take their food, viz., morning and evening. During the interval one should not eat anything.
 
 By following this rule about eating, one is said to observe a fast. As the sacred fire waits for libations to be poured upon it when the hour for Homa arrives, even so a woman, when her functional period is over, expects an act of congress with her husband. One that never approaches one's spouses at any other time save after the functional period, is said to observe the vow of Brahmacharya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमृत, ब्राह्मणरु मत्तु गोवुगळु ई मूरू ऒंदे. आदुदरिंद गो-ब्राह्मणरन्नु नित्यवू यथाविधियागि अर्चिसबेकु.
+
+यजुस्सिनिंद संस्कृतवाद मांसवन्नु सेविसुवुदरिंद दोषवुंटागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1150,6 +1365,11 @@ By following this rule about eating, one is said to observe a fast. As the sacre
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्वदेशदल्लियागली परदेशदल्लियागली अतिथियन्नु उपवासकॆडिसबारदु. गुरुगळु हेळिद कार्यवन्नु सफलवागि माडि अवरिगॆ तिळिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वदेशे परदेशे वाप्यतिथिं नोपवासयेत्।  
@@ -1180,6 +1400,11 @@ By following this rule about eating, one is said to observe a fast. As the sacre
 Amrita (nectar), Brahmanas, and kine,--these three are regarded as equal. Hence, one should always worship, with due rites, Brahmanas and kine. One does not incur any fault or stain by eating the meat of animals slain in sacrifices with the aid of Tantras from the Yajur Veda. The flesh of the back-bone, or that of animals not slain in sacrifice, should be avoided even as one avoids the flesh of one's own son. One should never cause one's guest to go without food whether when one resides in one's own country or in a foreign land.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुवन्नु नमस्करिसि पूजिसि आसनवन्नु नीडबेकु. गुरुजनरन्नु अर्चिसुवुदरिंद आयुस्सु, यशस्सु मत्तु संपत्तुगळु वर्धिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरुभ्यस्त्वासनं देयमभिवाद्याभिपूज्य च ।  
@@ -1205,6 +1430,11 @@ Amrita (nectar), Brahmanas, and kine,--these three are regarded as equal. Hence,
 After completing one's study one should present the Dakshina unto one's preceptor. When one sees one's preceptor, one should congratulate him with reverence and worshipping him present him a seat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृद्धरन्नु यावागलू तिरस्करिसबारदु. अवरन्नु कॆलसक्कॆ कळुहिसबारदु. अवरु निंतिरुवाग तानु कुळितुकॊळ्ळबारदु. हीगॆ माडुववन आयुस्सु क्षीणिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृद्धान् नाभिभवेज्जातु न चैतान् प्रेषयेदिति।  
@@ -1224,6 +1454,13 @@ After completing one's study one should present the Dakshina unto one's precepto
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बॆत्तलॆयागिरुव नारिय कडॆ नोडबारदु. नग्नराद पुरुषरन्नू नोडबारदु. मैथुनवन्नागली भोजनवन्नागली एकांतदल्लि माडबेकु. [^bmr_13_148_148_4]
+
+[^bmr_13_148_148_4]: नग्नान्पुरुषानपि।   (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1252,6 +1489,11 @@ By worshipping one's preceptor, one increases the period of one's life as also o
 One should never indulge in sexual congress except in privacy. One should eat also without being seen by others. Preceptors are the foremost of Tirthas; the heart is the foremost of all sacred objects; knowledge is the foremost of all objects of search; and contentment is the foremost of all happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तीर्थगळलॆल्ला गुरुवे सर्वोत्तम तीर्थवु. शुचियादवरल्लि हृदयशुद्धविरुववरे सर्वोत्तम शुचिगळु. दर्शनगळल्लि ज्ञानवे श्रेष्ठवादुदु मत्तु संतोषवे परम सुखवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तीर्थानां गुरवस्तीर्थं चोक्षाणां हृदयं शुचि।  
@@ -1271,6 +1513,11 @@ One should never indulge in sexual congress except in privacy. One should eat al
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सायंकाल मत्तु प्रातःकाल वृद्धर पुष्कल मातुगळन्नु केळुत्तिरबेकु. सततवू वृद्धसेवॆयल्लिरुव नरनु शास्त्रज्ञानवन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1295,6 +1542,11 @@ One should never indulge in sexual congress except in privacy. One should eat al
 <details><summary>Ganguli</summary>
 
 Morning and evening one should listen to the grave counsels of those that are aged. One attains to wisdom by constant waiting upon those that are venerable for years. While reading the Vedas or employed in eating, one should use one's right hand. One should always keep one's speech and mind under thorough control, as also one's senses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वाध्यायदल्लि मत्तु भोजनदल्लि बलगैयन्ने उपयोगिसबेकु. मातन्नू, मनस्सन्नू, इंद्रियगळन्नू नित्यवू स्वच्छंदवागिरलु बिडबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1327,6 +1579,15 @@ Morning and evening one should listen to the grave counsels of those that are ag
 With well-cooked frumenty, Yavaka, Krisara, and Havi (clarified butter), one should worship the Pitris and the deities in the Sraddha called Ashtaka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चॆन्नागि माडिद पायस, गंजि, तिलान्न, मत्तु हविस्सन्नु अष्टका श्राद्धगळल्लि[^bmr_13_148_148_6] पितृदेवतॆगळिगॆ अर्पिसबेकु. वृद्धरन्नु पूजिसबेकु. [^bmr_13_148_148_5]
+
+[^bmr_13_148_148_6]: मार्गशीर्षद मॊदल नाल्कु तिंगळुगळ (मार्गशीर्ष, पुष्य, माघ मत्तु फाल्गुण) कृष्णपक्षद सप्तमी, अष्टमी मत्तु नवमी ई मूरु तिथिगळल्लि माडुव श्राद्धक्कॆ अष्टका श्राद्धवॆंदु हॆसरु (भारत दर्शन).
+
+[^bmr_13_148_148_5]: ग्रहाणामभिपूजनम् (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संस्कृतं पायसं नित्यं यवागूं कृसरं हविः।  
@@ -1351,6 +1612,11 @@ With well-cooked frumenty, Yavaka, Krisara, and Havi (clarified butter), one sho
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+क्षौरकर्मवु नडॆयुवाग मंगळकर शब्दगळन्नु केळबेकु. सीनिदाग आशीर्वदिसबेकु. व्याधिग्रस्तरागिरुव ऎल्लरन्नू दीर्घायुगळागलॆंदु हरसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1388,6 +1654,11 @@ With well-cooked frumenty, Yavaka, Krisara, and Havi (clarified butter), one sho
 The same should be used in worshipping the Planets. One should not undergo a shave without calling down a blessing upon oneself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदे महाकष्टदल्लिद्दरू गुरुजनर विषयदल्लि नीनु ऎंब शब्दवन्नु प्रयोगिसबारदु. नीनु ऎंदु एकवचनदल्लि मातनाडुवुदु मत्तु वधॆ इवॆरडरल्लि भेदविल्लवॆंदु हेळुत्तारॆ. तनगॆ समनादवर, किरियर मत्तु शिष्यर विषयदल्लि नीनु ऎंब शब्दवन्नु उपयोगिसबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न जातु त्वमिति ब्रूयादापन्नोऽपि महत्तरम्।  
@@ -1407,6 +1678,13 @@ The same should be used in worshipping the Planets. One should not undergo a sha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पापकर्मिगळ हृदयवु नित्यवू पापकर्मगळ कुरितु हेळुत्तिरुत्तदॆ. ज्ञानपूर्वकवागि माडिद पापवन्नु महाजनरिंद बच्चिडुववनु विनाशहॊंदुत्तानॆ. [^bmr_13_148_148_7]
+
+[^bmr_13_148_148_7]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: ज्ञानपूर्वकृतं कर्म च्छादयंते ह्यसाधवः।   (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1458,6 +1736,11 @@ If one sneezes, one should be blessed by those present.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दुष्टरु ज्ञानपूर्वकवागि माडिद कर्मगळन्नु मुच्चिडुत्तारॆ. “नन्नन्नु बेरॆ याव मनुष्यनू नोडुवुदिल्ल. नन्नन्नु देवतॆगळू नोडुवुदिल्ल” ऎंदु भाविसिकॊंडु पापदिंद मुच्चिहोगिरुववनु पुनः पुनः पापकर्मगळन्ने माडुत्तिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मां मनुष्याः पश्यन्ति न मां पश्यन्ति देवताः।  
@@ -1489,6 +1772,11 @@ If one sneezes, one should be blessed by those present.
 All that are ill or afflicted with disease, should be blessed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बड्डिहणदिंद जीविसुववनु दिनवुरुळुत्तले तन्न बड्डिय हणवु हॆच्चागुवुदन्नु हेगॆ निरीक्षिसुत्तिरुत्तानो हागॆ धर्मकार्यगळन्ने हॆच्चु हॆच्चु माडुत्तिद्दरॆ अदरिंद पापवु मुच्चल्पट्टु धर्मवे हॆच्चागुत्ता होगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा वार्धुषिको वृद्धिं दिनभेदे प्रतीक्षते।  
@@ -1516,6 +1804,11 @@ The extension of their lives should be prayed for. One should never address an e
 The heart of the sinful man always proclaims the sins he has committed. Those men who have deliberately committed sins meet with destruction by seeking to conceal them from the good. Indeed, they that are confirmed sinners seek to conceal their sinful acts from others. Such persons think that their sins are witnessed by neither men nor the deities. The sinful man, overwhelmed by his sins, takes birth in a miserable order of being. The sins of such a man continually grow, even as the interest the usurer charge (on the loans he grants) increase from day to day. If, having committed a sin, one seeks to have it covered by righteousness, that sin becomes destroyed and leads to righteousness instead of other sins. If a quantity of water be poured upon salt, the latter immediately dissolves away. Even so when expiation is performed, sin dissolves away.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीरिनल्लि हाकिद उप्पु कूडले करगिहोगुवंतॆ प्रायश्चित्तदिंद हतगॊंड पापवु कूडले नाशवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा लवणमम्भोभिराप्लुतं प्रविलीयते ।  
@@ -1535,6 +1828,11 @@ The heart of the sinful man always proclaims the sins he has committed. Those me
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद पापवन्नु गुट्टागिडबारदु. गुट्टागिट्टरॆ पापवु वर्धिसुत्तदॆ. माडिद पापकर्मगळन्नु सत्पुरुषरल्लि हेळिकॊळ्ळबेकु. अवरु अदन्नु प्रशमनगॊळिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1561,6 +1859,11 @@ The heart of the sinful man always proclaims the sins he has committed. Those me
 For these reasons one should never conceal a sin. Concealed, it is certain to increase. Having committed a sin, one should confess it in the presence of those that are good. They would destroy it immediately. If one does not enjoy in good time what one has stored with hope, the consequence is that the stored wealth finds another owner after the death of him who has stored it. The wise have said that the mind of every creature is the true test of Righteousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आसॆयिंद कूडिट्ट धनवन्नु ऒंदे समयदल्लि भोगिसलु साध्यविल्ल. आदरॆ अदक्कॆ मॊदले देहद वियोगवादरॆ आ धनवन्नु इतररु बळसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आशया संचितं द्रव्यं कालेनैवोपभुज्यते।  
@@ -1580,6 +1883,11 @@ For these reasons one should never conceal a sin. Concealed, it is certain to in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळ धर्मवू मनस्से ऎंदु मनीषिणरु हेळुत्तारॆ. आदुदरिंद सर्व भूतगळू धर्मवन्ने अवलंबिसिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1604,6 +1912,11 @@ For these reasons one should never conceal a sin. Concealed, it is certain to in
 <details><summary>Ganguli</summary>
 
 Hence, all creatures in the world have an innate tendency to achieve Righteousness. One should achieve Righteousness alone or single-handed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु एकाकियागिये धर्मवन्नु आचरिसबेकु. धर्मध्वजियागबारदु. धर्मकार्यगळ मूलक जीविसुववरु धर्मद व्यापारिगळागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1636,6 +1949,11 @@ Hence, all creatures in the world have an innate tendency to achieve Righteousne
 Verily, one should not proclaim oneself Righteous and walk with the standard of Righteousness borne aloft for purpose of exhibition. They are said to be traders in Righteousness who practise it for enjoying the fruits it brings about. One should adore the deities without giving way to sentiments of pride. Similarly, one should serve one's preceptor without deceit. One should make arrangements for securing to oneself invaluable wealth in the hereafter which consists in gifts made here to deserving persons.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दांभिकतॆयिल्लदे देवतॆगळन्नु पूजिसबेकु. कपटविल्लदे गुरुजनर सेवॆयन्नु माडबेकु. परलोकद यात्रॆगागि दानवॆंब निधियन्नु संग्रहिसिकॊळ्ळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्चेद् देवानदम्भेन सेवेतामायया गुरून्।  
@@ -1645,6 +1963,16 @@ Verily, one should not proclaim oneself Righteous and walk with the standard of 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 दम्भका परित्याग करके देवताओंकी पूजा करे। छल-कपट छोड़कर गुरुजनोंकी सेवा करे और परलोककी यात्राके लिये दान नामक निधिका संग्रह करे; अर्थात् पारलौकिक लाभके लिये मुक्तहस्त होकर दान करे॥६२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि धर्मप्रमाणकथन ऎन्नुव नूरानल्वत्तॆंटने अध्यायवु.
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि धर्मप्रमाणकथन ऎन्नुव नूरानल्वत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

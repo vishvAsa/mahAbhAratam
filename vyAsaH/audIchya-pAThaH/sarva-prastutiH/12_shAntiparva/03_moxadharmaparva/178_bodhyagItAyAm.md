@@ -34,6 +34,13 @@ title_full = "178 जनककी उक्ति तथा राजा नह�
 "Bhishma continued, 'In this connection is also cited the old narrative of the verses sung by Janaka the ruler of the Videhas, who had attained to tranquillity of soul. What the monarch said was, 'Unlimited is my wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे विषयदल्लि पुरातन इतिहासवाद विदेहराज जनकनु शांतभाववन्नु हॊंदि हाडिद गीतॆयन्नु उदाहरिसुत्तारॆ. [^bmr_12_171_171_17]
+
+[^bmr_12_171_171_17]: मुंदिन 7 श्लोकगळन्नु गीता प्रॆस्/भारत दर्शनगळल्लि बोध्यगीतॆयॆंदु बेरॆये अध्यायदल्लि कॊट्टिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -62,6 +69,13 @@ _भीष्मजी कहते हैं—_ राजन्! इसी व
 <details><summary>Ganguli</summary>
 
 At the same time I have nothing, if the whole of (my kingdom) Mithila be consumed in a conflagration, I shall incur no loss.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नन्नल्लि अनंत धन-वैभवगळिवॆ. आदरू नन्नल्लि एनू इल्ल. ई मिथिलापुरिगॆ बॆंकिहत्तिकॊंडरू नन्नदाद एनू सुट्टुहोगुवुदिल्ल.” [^bmr_12_171_171_18]
+
+[^bmr_12_171_171_18]: ई श्लोकार्धक्कॆ इन्नॊंदु रीतिय अनुवादवू इदॆ: नानु भौतिकवागि एनू इल्लद दरिद्रनु. आदरॆ नन्नल्लि आध्यात्मवॆंब अनंतवाद संपत्तु तुंबिदॆ (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -94,6 +108,11 @@ At the same time I have nothing, if the whole of (my kingdom) Mithila be consume
 In the connection is also cited the speech of Vodhya uttered in respect of this very topic, viz., freedom from attachments. Listen to it O Yudhishthira! Once on a time the royal son of Nahusha (Yayati) questioned the Rishi Vodhya who had, in consequence of the abandonment of desire, attained to tranquillity of soul and who had an intimate acquaintance with the scriptures. The monarch said, 'O thou of great wisdom, give me instructions about tranquillity. What is that under standing relying upon which thou succeedest in wandering over the world in tranquillity of soul and disengaged from all acts?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! ई विषयदल्लि वैराग्यवन्नु लक्ष्यदल्लिट्टुकॊंडु बोध्यमुनियु हेळिद पदसंचयवन्नु उदाहरिसुत्तारॆ. अदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रैवोदाहरन्तीमं बोध्यस्य पदसंचयम् ।  
@@ -124,6 +143,11 @@ In the connection is also cited the speech of Vodhya uttered in respect of this 
 "Vodhya said, 'I conduct myself according to the instructions of others but never instruct others myself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैराग्यदिंद शांतियन्नु पडॆदिद्द शांत, प्रज्ञॆयिंद परितृप्तनागिद्द दांत ऋषि बोध्यनन्नु राजा नहुषनु प्रश्निसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बोध्यं शान्तमृषिं राजा नाहुषः पर्यपृच्छत।  
@@ -143,6 +167,11 @@ In the connection is also cited the speech of Vodhya uttered in respect of this 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“महाप्राज्ञ! ननगॆ शांतिय उपदेशवन्नु नीडु. याव बुद्धियन्नु आश्रयिसि नीनु शांति मत्तु संतोषदिंद संचरिसुत्तिद्दीयॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,6 +201,11 @@ In the connection is also cited the speech of Vodhya uttered in respect of this 
 <details><summary>Ganguli</summary>
 
 I shall, however, mention the indications of those instructions (according to which my conduct is framed).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बोध्यनु हेळिदनु: “नानु यारिगू उपदेशवन्नु माडुवुदिल्ल. ननगॆ प्राप्तवागिरुव उपदेशदंतॆ आचरिसुत्तेनॆ. यारिंद स्वयं नानु उपदेशवन्नु पडॆदुकॊंडिरुवॆनो अवर लक्षणवन्नु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -209,6 +243,13 @@ _बोध्यने कहा—_ राजन्! मैं किसीक�
 <details><summary>Ganguli</summary>
 
 Thou mayst catch their spirit by reflection.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेश्यॆ पिंगला, कुररपक्षि, सर्प, अरण्यदल्लि सारंगद अन्वेषणॆ, बाणवन्नु तयारिसुववनु मत्तु कुमारी – इवरे नन्न आरु गुरुगळु.”” [^bmr_12_171_171_19]
+
+[^bmr_12_171_171_19]: इदर नंतर ई कॆळगिन ६ अधिक श्लोकगळिवॆ: भीष्म उवाच। आशा बलवती रजन्नैराश्यं परमं सुखम्। आशां निराशां कृत्वा तु सुखं स्वपिति पिंगला।। सामिषं कुररं दृष्ट्वा वद्यमानं निरामिषैः। आमिषस्य परित्यागत् कुररः सुखमेधते।। गृहारंभो हि दुःखाय न सुखाय कदाचन। सर्पः परकृतं वेश्म प्रविश्य सुखमेधते।। सुखं जीवंति मुनयो भैक्ष्यवृत्तिं समाश्रिताः। अद्रोहेणैव भूतानाम् सारंगा इव पक्षिणः।।   इषुकारो नरः कश्चिदिषावासक्तमानसः।   समीपेनापि गच्छंतं राजानं नावबुद्धवान्।।   बहूनां कलहो नित्यं द्वयोः संकथनं धृवम्।   एकाकी विचरिष्यामि कुमारीसंखको यथा।।   (गीता प्रॆस्/भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -406,6 +447,11 @@ Even when two reside together, they are sure to converse. I, however, wander alo
 बहुत मनुष्य एक साथ रहें तो उनमें प्रतिदिन कलह होता है और दो रहें तो भी उनमें बातचीत तो अवश्य ही होती है; अतः मैं कुमारी कन्याके हाथमें धारण की हुई शंखकी एक-एक चूड़ीके समान अकेला ही विचरूँगा[*]॥१३॥
 
 [*]: एक गृहस्थके घरपर कुछ अतिथि आ गये। घरके सब लोग कहीं बाहर चले गये थे। भीतर केवल एक कुमारी कन्या थी, जिसपर उन अतिथियोंके भोजन आदिका भार आ पड़ा। वह उनके निमित्त रसोई बनानेके लिये धान कूटने लगी। उसके हाथोंमें शंखकी बनी हुई कई चूड़ियाँ थीं, जो धान कूटते समय खनखना उठीं। अतिथियोंको इस बातका पता न चल जाय; इसलिये एक-एक करके उसने चूड़ियाँ निकाल लीं, दोनों हाथोंमें केवल एक-एक चूड़ी ही शेष रह गयी; फिर उनका बजना बंद हो गया। इस तरह एकाकी रहनेका उपदेश देनेके कारण वह कुमारी गुरु हुई।
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि मंकिगीता ऎन्नुव नूराऎप्पत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "012 नकुलका गृहस्थ-धर्मकी प�
 
 नकुलका गृहस्थ-धर्मकी प्रशंसा करते हुए राजा युधिष्ठिरको समझाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गृहस्थधर्मवन्नु प्रशंसिसुत्ता नकुलनु राजा युधिष्ठिरनिगॆ तिळिय हेळुवुदु (1-36).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "012 नकुलका गृहस्थ-धर्मकी प�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Hearing these words of Arjuna, O chastiser of foes, Nakula of mighty arms and a broad chest, temperate in speech and possessed of great wisdom, with face whose colour then resembled that of copper, looked at the king, that foremost of all righteous persons, and spoke these words, besieging his brother's heart (with reason).'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अर्जुनन मातन्नु केळि अरिंदम महाबाहु विशालवक्ष मितभाषी महाप्राज्ञ नकुलनु अण्णन मनस्सन्नु बदलायिसलु धर्मभृतरल्लि श्रेष्ठनाद राज युधिष्ठिरनन्नु नोडि हीगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -75,6 +85,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 "Nakula said, 'The very gods had established their fires in the region called Visakha-yupa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“महाराज! विशाखयूपदल्लि देवतॆगळॆल्लरू अग्निगळन्नु प्रतिष्ठापिसिद्दरु. इदरिंद देवतॆगळू कर्मपथदल्लि निरतरागिरुत्तारॆ ऎंदु तिळियबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशाखयूपे देवानां सर्वेषामग्नयश्चिताः ।  
@@ -103,6 +118,11 @@ _नकुल बोले—_ महाराज! विशाखयूप न�
 <details><summary>Ganguli</summary>
 
 Know, therefore, O king, that the gods themselves depend upon the fruits of action.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! आस्तिक-अनास्तिकरिगॆ अन्नवन्नु दयपालिसुव पितृगळू कूड विधिदृष्टवाद कर्मगळन्ने माडुत्तारॆ नोडु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -144,6 +164,11 @@ The Pitris, that support (by rain) the lives of even all disbelievers, observing
 This (domestic mode of life again) has been said by all persons acquainted with Vedic truths to be superior to all the (other) modes of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदवादगळिंद मोहगॊंडवरु हॆच्चु नास्तिकरॆंदु तिळि. भारत! ऎल्ल कर्मगळल्लि वेदोक्तवादवुगळन्नु बिट्टुमाडुव विप्रनु देवयानद मूलक मेलिन स्वर्गवन्नु तलुपलार!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदवादापविद्धांस्तु तान् विद्धि भृशनास्तिकान्।  
@@ -179,6 +204,11 @@ This (domestic mode of life again) has been said by all persons acquainted with 
 <details><summary>Ganguli</summary>
 
 Knowing this, O king, that the person who in sacrifices gives away his righteously acquired wealth unto those Brahmanas that are well conversant with the Vedas, and restrains his soul, is, O monarch, regarded as the true renouncer.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदनिश्चयगळन्नु तिळिदिरुव मत्तु शृतिसंपन्नराद ब्राह्मणरु ई गृहस्थाश्रमवु ऎल्ल आश्रमगळिगिंत अतिशयवादुदु ऎन्नुत्तारॆ. नराधिप! अवरु हेळुवुदन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -217,6 +247,11 @@ Knowing this, O king, that the person who in sacrifices gives away his righteous
 He, however, who, disregarding (a life of domesticity, that is) the source of much happiness, jumps to the next mode of life,--that renouncer of his own self, O monarch, is a renouncer labouring under the quality of darkness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! धर्मदिंद गळिसिद वित्तवन्नु मुख्य क्रतुगळिगॆ उपयोगिसि कृतात्मनाद नरनन्ने त्यागी ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वित्तानि धर्मलब्धानि क्रतुमुख्येष्ववासृजन् ॥ ७ ॥  
@@ -251,6 +286,11 @@ He, however, who, disregarding (a life of domesticity, that is) the source of mu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! प्रभो! गृहस्थाश्रमदल्लिरुव सुखवन्नु त्यजिसि नंतरद वानप्रस्थ-सन्यास आश्रमगळल्लि निष्ठॆयन्नु हॊंदि आत्मत्याग माडुववनन्नु तामसत्यागी ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनवेक्ष्य सुखादानं तथैवोर्ध्वं प्रतिष्ठितः।  
@@ -278,6 +318,11 @@ He, however, who, disregarding (a life of domesticity, that is) the source of mu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! मनॆयिल्लदे तन्न आहारवन्नु ताने तयारिसदे भिक्षॆगागि ऎल्लॆल्लियो तिरुगाडुत्ता मरगळ बुडवन्ने आश्रयिसि सदा योगयुक्तनागि सर्वकर्मगळन्नु त्यागमाडिदवनन्नु भिक्षुकनॆंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +354,11 @@ He, however, who, disregarding (a life of domesticity, that is) the source of mu
 That man who is homeless, who roves over the world (in his mendicant rounds), who has the foot of a tree for his shelter, who observes the vow of taciturnity, never cooks for himself, and seeks to restrain all the functions of his senses, is, O Partha, a renouncer in the observance of the vow of mendicancy. That Brahmana who, disregarding wrath and joy, and especially deceitfulness, always employs his time in the study of the Vedas, is a renouncer in the observance of the vow of mendicancy. The four different modes of life were at one time weighed in the balance. The wise have said, O king, that when domesticity was placed on one scale, it required the three others to be placed on the other for balancing it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! क्रोध-हर्षगळन्नु अनादरिसि, अदरल्लू विशेषवागि, इन्नॊब्बरन्नु द्वेषिसुवुदन्नु बिट्टु, वेदाध्ययनदल्लि निरतनागि गुरुपूजकनाद विप्रने त्यागि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोधहर्षावनादृत्य पैशुन्यं च विशेषतः।  
@@ -335,6 +385,11 @@ That man who is homeless, who roves over the world (in his mendicant rounds), wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ऒम्मॆ विद्वांसरु ऒंदु कडॆ गृहस्थाश्रमवन्नू मत्तॊंदु कडॆ उळिद – ब्रह्मचर्य, वानप्रस्थ मत्तु सन्यास – ई मूरु आश्रमगळन्नु इट्टु सर्व आश्रमगळन्नू तुलनॆमाडिदरॆंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -367,6 +422,11 @@ That man who is homeless, who roves over the world (in his mendicant rounds), wh
 Beholding the result of this examination by scales, O Partha, and seeing further, O Bharata, that domesticity alone contained both heaven and pleasure, that became the way of the great Rishis and the refuge of all persons conversant with the ways of the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! समीक्षिसिदाग गृहस्थाश्रमवे हॆच्चिनदॆंदु तिळियुत्तदॆ. एकॆंदरॆ ई आश्रमदिंद इहदल्लि कामभोगगळन्नू नंतर स्वर्गवन्नू पडॆयबहुदु. इदे महर्षिगळू लोकविदरू बळसुव मार्ग.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समीक्ष्य तुलया पार्थ कामं स्वर्गं च भारत।  
@@ -397,6 +457,11 @@ Beholding the result of this examination by scales, O Partha, and seeing further
 He, therefore, O bull of Bharata's race, who betakes himself to this mode of life, thinking it to be his duty and abandoning all desire for fruit, is a real renouncer, and not that man of clouded understanding who goes to the woods, abandoning home and its surroundings. A person, again, who under the hypocritical garb of righteousness, fails to forget his desires (even while living in the woods), is bound by the grim King of death with his deadly fetters round the neck.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! ई भावदंतॆ माडुववने त्यागी. मनॆगळन्नु परित्यजिसि विमूढनागि वनक्कॆ होगुववनल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति यः कुरुते भावं स त्यागी भरतर्षभ।  
@@ -422,6 +487,11 @@ He, therefore, O bull of Bharata's race, who betakes himself to this mode of lif
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मद सोगिनिंद अरण्यदल्लि वासमाडुववनु कामासक्तनादरॆ मृत्युराजनु कूडले अवन कुत्तिगॆयन्नु मृत्युपाशदिंद बंधिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा कामान् समीक्षेत धर्मवैतंसिको नरः।  
@@ -446,6 +516,11 @@ He, therefore, O bull of Bharata's race, who betakes himself to this mode of lif
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! अभिमानदिंद माडिद कर्मगळु ऎंदिगू फलवन्नु कॊडुवुदिल्लवॆंदु हेळुत्तारॆ. त्यागबुद्धियिंद माडिदुदॆल्लवू महाफलगळन्नु कॊडुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -475,6 +550,11 @@ He, therefore, O bull of Bharata's race, who betakes himself to this mode of lif
 <details><summary>Ganguli</summary>
 
 Those acts that are done from vanity, are said to be unproductive of fruit. Those acts, on the other hand, O monarch I that are done from a spirit of renunciation, always bear abundant fruits.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शम, दम, तपस्सु, दान, सत्य, शौच, सरळतॆ, यज्ञ, धृति, धर्म – इवु ऋषिगळ नित्यविधियॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -513,6 +593,11 @@ Those acts that are done from vanity, are said to be unproductive of fruit. Thos
 Tranquillity, self-restraint, fortitude, truth, purity, simplicity, sacrifices, perseverance, and righteousness,--these are always regarded as virtues recommended by the Rishis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! गृहस्थाश्रमदल्लि पितृ-देवतॆगळु मत्तु अतिथिगळ पूजॆगळु कूडिकॊंडिरुवुदरिंद अदन्नु प्रशंसिसिद्दारॆ. इदरल्लिये धर्म-अर्थ-कामगळॆंब मूरु फलगळु प्राप्तवागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितृदेवातिथिकृते समारम्भोऽत्र शस्यते ।  
@@ -538,6 +623,11 @@ Tranquillity, self-restraint, fortitude, truth, purity, simplicity, sacrifices, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गृहस्थाश्रमदल्लिये इद्दुकॊंडु वेदविहित विप्रकर्मगळन्नु फलापेक्षॆगळिल्लदे निष्ठॆयिंद माडुत्तिरुव त्यागिगॆ परलौकिक उन्नतियू कडिदुहोगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन् वर्तमानस्य विधावप्रतिषेधिते ।  
@@ -562,6 +652,11 @@ Tranquillity, self-restraint, fortitude, truth, purity, simplicity, sacrifices, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! विविध दक्षिणॆगळिंद युक्तवाद यज्ञगळिंद नन्नन्नु आराधिसुत्तारॆ ऎंदे शांतात्मा अकल्मष प्रजापतियु प्रजॆगळन्नु सृष्टिसिदनु. यज्ञक्कागिये अवनु औषधि-लतॆगळन्नू, वृक्षगळन्नू, पशुगळन्नू मत्तु मेध-अन्नगळन्नू, हविस्सुगळन्नू सृष्टिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -603,6 +698,13 @@ Tranquillity, self-restraint, fortitude, truth, purity, simplicity, sacrifices, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गृहस्थाश्रमिगॆ यज्ञकर्मगळु माडले बेकाद ऒंदु बंधन[^bmr_12_012_12_1]. इदरिंदागि गृहस्थाश्रमवु दुष्करवू दुर्लभवू आगिरुत्तदॆ.
+
+[^bmr_12_012_12_1]: साधारणवागि विरोधकं ऎंब शब्धक्कॆ विरोध अथवा तॊंदरॆयन्नुंटुमाडुवुदु ऎंब अर्थविदॆ. आदरॆ ई श्लोकदल्लि ई शब्धक्कॆ व्याख्यानकाररु – निगडं विशेषणं रोधकं – सरपळियंतॆ विशेषवागि बंधिसतक्कुदु – ऎंब अर्थवन्नु कॊट्टिद्दारॆ. गृहस्थनिगॆ यज्ञकर्मवु ऒंदु बंधन. माडले बेकाद कर्म ऎंदु अर्थैसिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहस्थाश्रमिणस्तच्च यज्ञकर्म विरोधकम् ।  
@@ -635,6 +737,11 @@ In domesticity, it is said, are acts intended for Pitris, gods, guests. In this 
 The sinless Lord of all creatures, of righteous soul, created creatures, with the intention that they would adore him by sacrifices with profuse presents.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! पशुधान्यगळन्नु संपादिसिद याव गृहस्थनु यज्ञ माडुवुदिल्लवो अवनु शाश्वत पापियागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् सम्प्राप्य गृहस्था ये पशुधान्यधनान्विताः।  
@@ -665,6 +772,11 @@ The sinless Lord of all creatures, of righteous soul, created creatures, with th
 Creepers and trees and deciduous herbs, and animals that are clean, and clarified butter, were created as ingredients of sacrifice. For one in the observance of domesticity the performance of sacrifice is fraught with impediments. For this, that mode of life has been said to be exceedingly difficult and unattainable. Those persons, therefore, in the observance of the domestic mode of life, who, possessed of wealth and corn and animals, do not perform sacrifices, earn, O monarch, eternal sin. Amongst Rishis, there are some that regard the study of the Vedas to be a sacrifice: and some that regard contemplation to be a great sacrifice which they perform in their minds. The very gods, O monarch, covet the companionship of a regenerate person like this, who in consequence of his treading along such a way which consists in the concentration of the mind, has become equal to Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु स्वाध्यायवॆंब यज्ञवन्नु माडुत्तारॆ. इन्नु कॆलवरु ज्ञानयज्ञवन्नु माडुत्तारॆ. इन्नू इतररु मनस्सिनल्लिये महायज्ञगळन्नु माडुत्तिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वाध्याययज्ञा ऋषयो ज्ञानयज्ञास्तथा परे।  
@@ -690,6 +802,11 @@ Creepers and trees and deciduous herbs, and animals that are clean, and clarifie
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! हीगॆ दान-समाधानगळ मार्गवन्नु हिडिदिरुव ब्रह्मभूत द्विजरन्नु नोडलु देवतॆगळू अपेक्षिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं मनःसमाधानं मार्गमातिष्ठतो नृप।  
@@ -713,6 +830,11 @@ Creepers and trees and deciduous herbs, and animals that are clean, and clarifie
 <details><summary>Ganguli</summary>
 
 By refusing to spend in sacrifice the diverse kinds of wealth that thou hast taken from thy foes, thou art only displaying thy want of faith.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लल्लिंद संग्रहिसिरुव विचित्र रत्नगळन्नु नावु यज्ञगळ मूलकवागि हंचबेकागिदॆ. हीगिरुवाग नीनु नास्तिकनंतॆ मातनाडुत्तिरुवॆ! नराधिप! कुटुंबदल्लिद्दुकॊंडु सर्वसंगपरित्यागियागुवुदन्नु नानॆल्लू नोडिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -775,6 +897,11 @@ I have never seen, O monarch, a king in the observance of a life of domesticity 
 Like Sakra, the chief of the celestial, O sire, perform those other sacrifices that are praised by the Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! देवपति शक्रनंतॆ राजसूय, अश्वमेध, सर्वमेध अथवा ब्राह्मणरिंद पूजितवाद इन्नु बेरॆ यावुदे क्रतुगळन्नु याजिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये चान्ये क्रतवस्तात ब्राह्मणैरभिपूजिताः।  
@@ -799,6 +926,11 @@ Like Sakra, the chief of the celestial, O sire, perform those other sacrifices t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रमाददोषदिंद याव राजनु प्रजॆगळिगॆ कळ्ळ-काकरिंद रक्षणॆयन्नु नीडुवुदिल्लवो अंतह राजनिगॆ कलि ऎंदु करॆयुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -832,6 +964,11 @@ Like Sakra, the chief of the celestial, O sire, perform those other sacrifices t
 That king, through whose heedlessness the subjects are plunged by robbers, and who does not offer protection to those whom he is called upon to govern, is said to be the very embodiment of Kati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! कुदुरॆगळु, गोवुगळु, दासियरु, अलंकृत आनॆगळु, ग्रामगळु, जनपदगळु, क्षेत्रगळु मत्तु गृहगळन्नु मात्सर्यविल्लदे द्विजरिगॆ कॊडदे इद्दरॆ नावू कूड कलिराजरागुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वान्‌ गाश्चैव दासीश्च करेणूश्च स्वलंकृताः।  
@@ -858,6 +995,11 @@ That king, through whose heedlessness the subjects are plunged by robbers, and w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दानमाडदिरुववरु मत्तु रक्षणॆनीडदिरुववरु राजकिल्बिषगळिगॆ भागिगळागुत्तारॆ मत्तु दुःखवन्ने अनुभविसुत्तारॆये हॊरतु ऎंदू सुखिगळागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -890,6 +1032,11 @@ That king, through whose heedlessness the subjects are plunged by robbers, and w
 <details><summary>Ganguli</summary>
 
 If, without giving away steeds, and kine, and female slaves, and elephants adorned with trappings, and villages, and populous regions, and fields, and houses, unto Brahmanas, we retire into the woods with hearts not harbouring friendly feeling towards kinsmen, even we shall be, O monarch, such Kalis of the kingly order.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इष्टिगळन्नु मत्तु महायज्ञगळन्नु माडदे, पितृगळन्नु पूजिसदे, तीर्थगळल्लि मीयदे नीनु अरण्यक्कॆ हॊरटॆयॆंदादरॆ भिरुगाळिय हॊडॆतक्कॆ सिलुकि ऒडॆदु चदुरिहोगुव मोडदंतॆ नाशवागुवॆ. इह-पर लोकगळॆरडरिंदलू भ्रष्टनागि मध्यदल्लिये सिलुकिगॊळ्ळुवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -932,6 +1079,11 @@ If, without giving away steeds, and kine, and female slaves, and elephants adorn
 Those members of the kingly order that do not practise charity and give protection (to others), incur sin. Woe is their portion hereafter and not bliss. If, O lord, without performing great sacrifices and the rites in honour of thy deceased ancestors, and it, without bathing in sacred waters, thou betakest thyself to a wandering life, thou shalt then meet with destruction like a small cloud separated from a mass and dashed by the winds. Thou shalt then fall off from both worlds and have to take thy birth in the Pisacha order. A person becomes a true renouncer by casting off every internal and external attachment, and not simply by abandoning home for dwelling in the woods. A Brahmana that lives in the observance of these ordinances in which there are no impediments, does not fall off from this or the other world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बहिरंगवागि मत्तु अंतरंगवागि मनस्सन्नु यावागलू संगदल्लि तॊडगिसुवंतह अहंकार-ममकारगळन्नु तॊरॆयुवुदरिंद मात्र त्यागी ऎनिसिकॊळ्ळुत्तानॆये हॊरतु केवल गृहस्थाश्रमवन्नु तॊरॆयुवुदरिंदल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तर्बहिश्च यत् किंचिन्मनोव्यासंगकारकम् ।  
@@ -956,6 +1108,11 @@ Those members of the kingly order that do not practise charity and give protecti
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! इंतह गृहस्थाश्रमदल्लिद्दुकॊंडु वेदप्रणीतवाद मत्तु विप्ररु गौरविसुव रीतियल्लि नडॆदुकॊंड ब्राह्मणनिगॆ ऎंदू पतनवॆन्नुवुदिरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -982,6 +1139,14 @@ Those members of the kingly order that do not practise charity and give protecti
 <details><summary>Ganguli</summary>
 
 Observant of the duties of one's own order,--duties respected by the ancients and practised by the best of men, who is there, O Partha, that would grieve, O king, for having in a trice stain in battle his foes that swelled with prosperity, like Sakra slaying the forces of the Daityas?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रो यथा दैत्यबलानि संख्ये।
+
+पूर्वैः स्मृते पार्थिव शिष्टजुष्टे।।  
+पार्थ! युद्धदल्लि शक्रनु हेगॆ दैत्यबलगळन्नो हागॆ समृद्धरागिद्द शत्रुगळन्नु बेगनॆ संहरिसि शोकिसुत्तिरुव निन्नंतॆ ई हिंदॆ राजरिगॆ तक्कदॆनिसिद स्वधर्मदल्लि निरतनागिद्द याव राजनु ताने शोकिसिद्दनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1013,6 +1178,14 @@ Observant of the duties of one's own order,--duties respected by the ancients an
 Having in the observance of Kshatriya duties subjugated the world by the aid of thy prowess, and having made presents unto persons conversant with the Vedas, thou canst, O monarch, go to regions higher than heaven. It behoves thee not, O Partha, to indulge in grief."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जित्वा महीं मंत्रविद्भ्यः प्रदाय।
+
+न शोचितव्यं भवताद्य पार्थ।।  
+पार्थ! नरेंद्र! क्षात्रधर्मद प्रकार पराक्रमदिंद ई महियन्नु गॆद्दु, मंत्रवत्तागि अदन्नु द्विजरिगॆ दानमाडि, नाकक्किंतलू मेलिरुव लोकगळिगॆ होगुत्तीयॆ. आदुदरिंद नीनु शोकिसुव अवश्यकतॆयिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षात्रेण धर्मेण पराक्रमेण  
@@ -1024,6 +1197,11 @@ Having in the observance of Kshatriya duties subjugated the world by the aid of 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरेन्द्र! कुन्तीकुमार! आप क्षत्रियधर्मके अनुसार पराक्रमद्वारा इस पृथ्वीपर विजय पाकर मन्त्रवेत्ता ब्राह्मणोंको यज्ञमें बहुत-सी दक्षिणाएँ देकर स्वर्गसे भी ऊपर चले जायँगे? अतः आज आपको शोक नहीं करना चाहिये॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि नकुलवाक्य ऎन्नुव हन्नॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "168 भीष्मजीका प्राणत्याग, �
 
 भीष्मजीका प्राणत्याग, धृतराष्ट्र आदिके द्वारा उनका दाह-संस्कार, कौरवोंका गंगाके जलसे भीष्मको जलांजलि देना, गंगाजीका प्रकट होकर पुत्रके लिये शोक करना और श्रीकृष्णका उन्हें समझाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीष्मन प्राणत्याग (1-7). भीष्मन दहन संस्कार मत्तु जलतर्पण (8-17). दुःखिसुत्तिद्द गंगॆयन्नु वासुदेव कृष्णनु समाधानपडिसिद्दुदु (18-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "168 भीष्मजीका प्राणत्याग, �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अरिंदम! कुरुगळिगॆल्लरिगू हीगॆ हेळि कौरव्य भीष्म शांतनवनु मुहूर्तकाल सुम्मनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -53,6 +63,13 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महात्मनु आत्मनन्नु यथाक्रमवागि धारणॆ[^bmr_13_154_154_1]गळल्लि स्थापिसतॊडगिदनु. आग अवन संनिरुद्ध प्राणगळु ऊर्ध्वमुखवागि होगतॊडगिदवु.
+
+[^bmr_13_154_154_1]: अष्टांग योगगळल्लि धारणॆयु ऒंदु अंग. धारण ऎंदरॆ मनस्सन्नु स्थिरगॊळिसुव स्थळगळु ऎंदर्थ. यमादि गुणयुक्तस्य मनसः स्थितिरात्मनि।   धारणेत्युचते सद्धिः योगशास्त्र विशारदैः।।   नाभिचक्रे हृदयपुंडरीके मूर्ध्निज्योतिषि नासाग्रे जिह्वाग्रे इत्येवमादिषु।   बाह्ये वा विषये चित्तस्य वृत्तिमात्रेण बंधः।।   अर्थात् नाभि चक्र, हृदय, नालिगॆय तुदि, शिरस्सु मॊदलाद शरीरद अवयवगळल्लि अथवा हॊरगिन शुभ वस्तुगळल्लि चित्तवन्नु स्थिरवागि निल्लिसुव अभ्यासवे धारणॆ. (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -84,6 +101,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Having said so unto all the Kurus, Bhishma, the son of Santanu, remained silent for sometime, O chastiser of foes He then held forth his life-breaths successively in those parts of his body which are indicated in Yoga. The life-breaths of that high-souled one, restrained duly, then rose up. Those parts of the body of Santanu's son, in consequence of the adoption, of Yoga, from which the life-breaths went up, became soreless one after another. In the midst of those high-souled persons, including those great Rishis with Vyasa at their head, the sight seemed to be a strange one, O king. Within a short time, the entire body of Bhishma became shaftless and soreless.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महात्मर मध्यॆ ई आश्चर्यवु नडॆयितु. शंतनु सुतनु शरीरद याव याव अंगांगगळल्लि योगयुक्तनागुत्तिद्दनो आ अंगांगगळिंद चुच्चिद्द शरगळु कॆळगॆ बीळुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -119,6 +141,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 Beholding it, all those distinguished personages with Vasudeva at their head, and all the ascetics with Vyasa, became filled with wonder.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू नोडुत्तिद्दंतॆये क्षणमात्रदल्लि अवनु विशल्य (बाणगळु चुच्चदे इरुववनु) नादनु. नृप! अदन्नु नोडिद, वासुदेवने मॊदलागि व्यासादि सर्व मुनिगळू कूडि ऎल्लरू विस्मितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षणेन प्रेक्षतां तेषां विशल्यः सोऽभवत् तदा।  
@@ -145,6 +172,11 @@ Beholding it, all those distinguished personages with Vasudeva at their head, an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल द्वारगळल्लियू तडॆयल्पट्ट अवन आत्मवु नॆत्तिय ब्रह्मरंध्रवन्नु भेदिसिकॊंडु दिवक्कॆ हारिहोयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +245,11 @@ The life-breaths, restrained and unable to escape through any of the outlets, at
 'The life-breaths of Bhishma, piercing through the crown of his head, shot up through the welkin like a large meteor and soon became invisible.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! प्राणवु भीष्मन नॆत्तियिंद महाउल्कॆयंतॆ हॊरटु आकाशवन्नु सेरि क्षणांतरदल्लि अंतर्धानवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महोल्केव च भीष्मस्य मूर्धदेशाज्जनाधिप ॥ ८ ॥  
@@ -242,6 +279,11 @@ The life-breaths, restrained and unable to escape through any of the outlets, at
 <details><summary>Ganguli</summary>
 
 Even thus, O great king, did Santanu's son, that pillar of Bharata's race, united himself with eternity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृपशार्दूल! हीगॆ नृप शांतनव, भरतर कुलोद्वहनु तन्नदे लोकगळल्लि सेरिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -274,6 +316,11 @@ Even thus, O great king, did Santanu's son, that pillar of Bharata's race, unite
 <details><summary>Ganguli</summary>
 
 Then the high-souled Pandavas and Vidura, taking a large quantity of wood and diverse kinds of fragrant scents, made a funeral pyre. Yuyutsu and others stood as spectators of the preparations.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर महात्म पांडवरु, विदुर मत्तु कौरव्य युयुत्सुवु कट्टिगॆगळन्नु मत्तु अनेक विधद गंधगळन्नु तंदु चितॆयन्नु सिद्धपडिसिदरु. इतररु प्रेक्षकरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -310,6 +357,11 @@ Then the high-souled Pandavas and Vidura, taking a large quantity of wood and di
 Then Yudhishthira and the high-souled Vidura wrapped Bhishma's body with silken cloth and floral garlands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर मत्तु महामति विदुररु रेष्मॆय वस्त्रगळिंदलू पुष्पमालॆगळिंदलू कौरव गांगेयनन्नु आच्चादिसि चितॆय मेलेरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरश्च गाङ्गेयं विदुरश्च महामतिः।  
@@ -341,6 +393,11 @@ Then Yudhishthira and the high-souled Vidura wrapped Bhishma's body with silken 
 Yuyutsu held an excellent umbrella, over it Bhimasena and Arjuna both held in their hands a couple of yak-tails of pure white.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युयुत्सुवु अवन मेलॆ उत्तम चत्रवन्नु हिडिदनु. भीमसेन-अर्जुनरु शुभ्र चामरगळन्नु बीसिदरु. माद्रीपुत्ररीर्वरु किरीटवन्नु अवन तलॆय कडॆ इट्टरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धारयामास तस्याथ युयुत्सुश्छत्रमुत्तमम् ।  
@@ -365,6 +422,11 @@ Yuyutsu held an excellent umbrella, over it Bhimasena and Arjuna both held in th
 <details><summary>Ganguli</summary>
 
 The two sons of Madri held two head-gears in their hands. Yudhishthira and Dhritarashtra stood at the feet of the lord of the Kurus, taking up palmyra fans, stood around the body and began to fan it softly. The Pitri sacrifice of the high-souled Bhishma was then duly performed. Many libations were poured upon the sacred fire. The singers of Samans sang many Samans.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयरु तालपत्रद बीसणिगॆयन्नु हिडिदु कुरुकुलोद्भव कौरव नाथ भीष्मन सुत्तलू बीसतॊडगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -406,6 +468,13 @@ The two sons of Madri held two head-gears in their hands. Yudhishthira and Dhrit
 <details><summary>Ganguli</summary>
 
 Then covering the body of Ganga's son with sandal wood and black aloe and the bark wood, other fragrant fuel, and setting fire to the same, the Kurus with Dhritarashtra and others, stood on the right sight of the funeral pyre.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ महात्मन पितृमेध संस्कारवु विधिवत्तागि नडॆयितु. याजकरु अग्नियल्लि आहुतिगळन्नित्तरु. सामगरु सामगळन्नु हाडिदरु.
+
+अनंतर चंदन मत्तु कप्पुचंदन काष्ठगळु हागु कालागरुवे मॊदलाद उत्तम सुगंधद्रव्यगळिंद गांगेयनन्नु मुच्चि अग्नियन्नु प्रज्वलिसि, धृतराष्ट्र मुख्य नृपरु अपसव्यवन्नु माडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -451,6 +520,15 @@ Then covering the body of Ganga's son with sandal wood and black aloe and the ba
 Those foremost ones of Kuru's race, having thus cremated the body of the son of Ganga, proceeded to the sacred Bhagirathi, accompanied by the Rishis. They were followed by Vyasa, by Narada, by Asita, by Krishna, by the ladies of the Bharata race, as also by such of the citizens of Hastinapore as had come to the place. All of them, arrived at the sacred river, duly offered oblation of water unto the high-souled son of Ganga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुश्रेष्ठ गांगेयनिगॆ ई रीति संस्कारवन्नॆसगि कुरूद्वह कुरुसत्तमरु ऋषिजुष्ट भागीरथी तीरक्कॆ होदरु.
+
+अल्लि सेरिद्द व्यास, नारद, असित, कृष्ण, भरत स्त्रीयरु मत्तु पौर जनरु अवरन्नु अनुसरिसि होदरु.
+
+आ क्षत्रिय श्रेष्ठरू ऎल्ल जनरू विधिवत्तागि महात्म गांगेयन उदक क्रिययन्नु नडॆसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संस्कृत्य च कुरुश्रेष्ठं गाङ्गेयं कुरुसत्तमाः ॥ १८ ॥  
@@ -493,6 +571,13 @@ Those foremost ones of Kuru's race, having thus cremated the body of the son of 
 The goddess Bhagirathi, after those oblations of water had been offered by them unto her son, rose up from the stream, weeping and distracted by sorrow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न मगन उदक क्रियॆगळु मुगियलु देवी भागीरथियु शोकलालसळागि रोदिसुत्ता नीरिनिंद मेलॆद्दळु.
+
+परिवेदिसुत्तिरुव अवळु कौरवरिगॆ हेळिदळु: “अनघरे! नानु ईग हेळुवुदन्नु केळि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भागीरथी देवी तनयस्योदके कृते ॥ २१ ॥  
@@ -532,6 +617,13 @@ The goddess Bhagirathi, after those oblations of water had been offered by them 
 In the midst of her lamentations, she addressed the Kurus, 'Ye sinless ones, listen to me as I say unto you all that occurred (with respect to my son). Possessed of royal conduct and disposition, and endued with wisdom and high birth, my son was the benefactor of all the seniors of his race. He was devoted to his sire and was of high vows. He could not be vanquished by even Rama of Jamadagni's race with his celestial weapons of great energy. Alas, that hero has been slain by Sikhandin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवनु राजवृत्तियिंद संपन्ननागिद्दनु. प्रज्ञावंतनागिद्दनु. उत्तम कुलदल्लि जनिसिद्दनु. दृढव्रतनागि कुरुवृद्धरन्नु सत्करिसिदनु. पितृभक्तनागिद्दनु.
+
+हिंदॆ जामदग्नि रामन दिव्यास्त्रगळिंदलू पराजितनागिरदिद्द ई महावीर्यनु इंदु शिखंडियिंद हतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्कर्ता कुरुवृद्धानां पितृभक्तो महाव्रतः।  
@@ -562,6 +654,11 @@ In the midst of her lamentations, she addressed the Kurus, 'Ye sinless ones, lis
 <details><summary>Ganguli</summary>
 
 Ye kings, without doubt, my heart is made of adamant, for it does not break even at the disappearance of that son from my sight!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिवरे! निश्चयवागियू नन्न हृदयवु लोहदिंद माडल्पट्टिदॆ! नन्न प्रियपुत्रनन्नु कळॆदुकॊंडू नन्न हृदयवु इंदु ऒडॆयदे हागॆये इदॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -595,6 +692,11 @@ Ye kings, without doubt, my heart is made of adamant, for it does not break even
 At the Self choice at Kasi, he vanquished on a single car the assembled Kshatriyas and ravished the three princesses (for his step-brother Vichitravirya)!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+काशीपुरिय स्वयंवरदल्लि सेरिद्द क्षत्रिय राजरन्नु एकरथनागि सोलिसि आ कन्यॆयरन्नु इवनु अपहरिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समेतं पार्थिवं क्षत्रं काशिपुर्यां स्वयंवरे ॥ २६ ॥  
@@ -624,6 +726,11 @@ At the Self choice at Kasi, he vanquished on a single car the assembled Kshatriy
 <details><summary>Ganguli</summary>
 
 There was no one on earth that equalled him in might.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूमिय मेलॆ इवन समनाद बलशालियु यारू इल्लदिरुवाग इवनु शिखंडियिंद हतनादनॆंदु केळि नन्न मनस्सु सीळिहोगुत्तिल्लवल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -657,6 +764,11 @@ There was no one on earth that equalled him in might.
 Alas, my heart does not break upon hearing the slaughter of that son of mine by Sikhandin!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुक्षेत्रद युद्धदल्लि महात्म जामदग्नियन्नु अतियत्नदिंद पीडिसिद अवनु शिखंडियिंद हतनादनु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जामदग्न्यः कुरुक्षेत्रे युधि येन महात्मना ॥ २८ ॥  
@@ -682,6 +794,11 @@ Alas, my heart does not break upon hearing the slaughter of that son of mine by 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति बहुविधवागि विलपिसुत्तिद्द महानदियन्नु विभु दामोदरनु आश्वासनॆयन्नित्तु समाधानगॊळिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -712,6 +829,11 @@ Alas, my heart does not break upon hearing the slaughter of that son of mine by 
 <details><summary>Ganguli</summary>
 
 The puissant Krishna, hearing the goddess of the great river indulging in these lamentations consoled her with many soothing words. Krishna said, 'O amiable one, be comforted. Do not yield to grief, O thou of beautiful features! Without doubt, thy son has gone to the highest region of felicity!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भद्रे! शुभदर्शने! समाधानगॊळ्ळु! शोकिसबेड! निन्न पुत्रनु  परम सिद्धियन्नु पडॆदिद्दानॆ ऎन्नुवुदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -745,6 +867,11 @@ The puissant Krishna, hearing the goddess of the great river indulging in these 
 He was one of the Vasus of great energy. Through a curse, O thou of beautiful features, he had to take birth among men.
 
 It behoveth thee not to grieve for him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शोभने! शापदोषदिंद मनुष्यत्ववन्नु पडॆदिद्द इवनु महातेजस्वि वसुवु. इवन कुरितु शोकिसबारदु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -781,6 +908,11 @@ It behoveth thee not to grieve for him.
 <details><summary>Ganguli</summary>
 
 Agreeably to Kshatriya duties, he was slain by Dhananjaya on the field of battle while engaged in battle. He has not been slain, O goddess, by Sikhandin. The very chief of the celestials himself could not slay Bhishma in battle when he stood with stretched bow in hand. O thou of beautiful face, thy son has, in felicity, gone to heaven. All the gods assembled together could not slay him in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रणाजिरदल्लि क्षत्रधर्मदंतॆ युद्धमाडुत्तिरुवाग इवनु धनंजयनिंद हतनादनु. शिखंडियिंदल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -822,6 +954,11 @@ Do not, therefore, O goddess Ganga, grieve for that son of Kuru's race. He was o
 "Vaisampayana continued, 'That foremost of all rivers, thus addressed by Krishna and Vyasa, cast off her grief, O great king, and became restored to equanimity. All the kings there present, headed by Krishna, O monarch, having honoured that goddess duly, received her permission to depart from her banks.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महारणदल्लि आयुधगळन्नु मेलॆत्तिद्द कुरुशार्दूल भीष्मनन्नु युद्धदल्लि संहरिसलु साक्षात् शतक्रतुवू शक्यनिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मं हि कुरुशार्दूलमुद्यतेषुं महारणे ॥ ३३ ॥  
@@ -860,6 +997,11 @@ Do not, therefore, O goddess Ganga, grieve for that son of Kuru's race. He was o
 <details><summary>Ganguli</summary>
 
 The end of Anusasana Parva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुभानने! निन्न मगनु स्वच्चंददिंद स्वर्गक्कॆ होगिद्दानॆ. रणदल्लि अवनन्नु संहरिसलु सर्वदेवतॆगळू शक्यरिल्ल!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -917,6 +1059,31 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरेश्वर! श्रीकृष्ण आदि सब नरेश गंगाजीका सत्कार करके उनकी आज्ञा ले वहाँसे लौट आये॥३७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि भीष्मस्वर्गारोहणपर्वदल्लि भीष्ममुक्ति ऎन्नुव नूराऐवत्नाल्कने अध्यायवु.  
+इदु श्री महाभारतदल्लि अनुशासनपर्वदल्लि भीष्मस्वर्गारोहणपर्ववु।  
+इदु श्री महाभारतदल्लि अनुशासनपर्ववु।।  
+इदूवरॆगिन ऒट्टु महापर्वगळु – १3/18, उपपर्वगळु-88/100, अध्यायगळु-1835/1995, श्लोकगळु-69407/73784.  
+***  
+स्वस्तिप्रजाभ्यः परिपालयंताम्  
+न्यायेन मार्गेण महीं महीशाः।  
+गोब्राह्मणेभ्यः शुभमस्तु नित्यं  
+लोकाः समस्ताः सुखिनो भवंतु।।  
+काले वर्षतु पर्जन्यः पृथिवी सस्यशालिनी।  
+देशोऽयं क्षोभरहितो ब्राह्मणाः संतु निर्भयाः।।  
+अपुत्राः पुत्रिणः संतु पुत्रिणः संतु पौत्रिणः।  
+अधनाः सधनाः संतु जीवंतु शरदां शतम्।।  
+कायेन वाचा मनसेंद्रियैर्वा  
+बुद्ध्यात्मना वा प्रकृतेः स्वभावात्।  
+करोमि यद्यत्सकलं परस्मै  
+नारायणायेति समर्पयामि।।  
+यदक्षरपदभ्रष्टं मात्राहीनं तु यद्भवेत्।  
+तत्सर्वं क्षम्यतां देव नारायण नमोऽस्तु ते।।  
+।।   हरिः ॐ कृष्णार्पणमस्तु ।।  
+***
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

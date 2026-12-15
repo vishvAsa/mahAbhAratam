@@ -14,6 +14,11 @@ title_full = "054 प्लक्षप्रस्रवण आदि तीर
 
 प्लक्षप्रस्रवण आदि तीर्थों तथा सरस्वतीकी महिमा एवं नारदजीसे कौरवोंके विनाश और भीम तथा दुर्योधनके युद्धका समाचार सुनकर बलरामजीका उसे देखनेके लिये जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बलरामनु तीर्थयात्रॆयन्नु मुंदुवरिसि  सरस्वतिय उगम स्थान प्लक्षप्रस्रवणक्कॆ बंदुदु (1-14). अल्लिये नारदनिंद महाभारत युद्धद कुरितु केळिद बलरामनु तन्न शिष्यर गदायुद्धवन्नु नोडलु हॊरटिदुदु (15-37).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "054 प्लक्षप्रस्रवण आदि तीर
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "Having visited Kurukshetra and given away wealth there, he of the Satwata race then proceeded, O Janamejaya, to a large and exceedingly beautiful hermitage.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “जनमेजय! अनंतर सात्वतनु कुरुक्षेत्रवन्नु नोडि अल्लि दानगळन्नित्तु अल्लिये इद्द दिव्य महा आश्रमवॊंदक्कॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 That hermitage was overgrown with Madhuka and mango trees, and abounded with Plakshas and Nyagrodhas. And it contained many Vilwas and many excellent jack and Arjuna trees.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पुण्याश्रमदल्लि हिप्पॆ, मावु, अश्वत्थ, आल, चिरबिल्व, हलसु, मत्ति मॊदलाद वृक्षसंकुलगळिद्दवु.
+
+पुण्यलक्षणगळिंद कूडिद्द आ मुख्य आश्रमवन्नु कंडु यादवश्रेष्ठनु अल्लिद्द ऋषिगळॆल्लरन्नू “निम्म ई आश्रमवु यारद्दु?” ऎंदु प्रश्निसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मधूकाम्रवणोपेतं प्लक्षन्यग्रोधसंकुलम् ।  
@@ -87,6 +104,11 @@ That hermitage was overgrown with Madhuka and mango trees, and abounded with Pla
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवरॆल्ल महात्मरु हलायुधनिगॆ हेळिदरु: “राम! हिंदॆ ई आश्रमवु यारद्दागित्तॆंदु नावु विस्तरिसि हेळुत्तेवॆ. केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -119,6 +141,11 @@ That hermitage was overgrown with Madhuka and mango trees, and abounded with Pla
 Beholding that goodly asylum with many marks of sacredness, Baladeva asked the Rishis as to whose it was. Those high-souled ones, O king, said unto Baladeva, 'Listen in detail, O Rama, as to whose asylum this was in days of yore! Here the god Vishnu in days of yore performed austere penances. Here he performed duly all the eternal sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ इल्लि देव विष्णुवु उत्तम तपस्सन्नु तपिसिदनु. इल्लिये अवनु विविध सनातन यज्ञगळन्नु नॆरवेरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र विष्णुः पुरा देवस्तप्तवांस्तप उत्तमम्।  
@@ -142,6 +169,11 @@ Beholding that goodly asylum with many marks of sacredness, Baladeva asked the R
 <details><summary>Ganguli</summary>
 
 Here a Brahmani maiden, leading from youth the vow of Brahmacharya, became crowned with ascetic success. Ultimately, in the possession of Yoga powers, that lady of ascetic penances proceeded to heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लिये कौमार्यदिंदले ब्रह्मचारिणियागिद्द योगयुक्तळागि तपःसिद्धियन्नु पडॆदु स्वर्गवन्नु सेरिद सिद्धॆ तपस्विनी ब्राह्मणियु इरुत्तिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -169,6 +201,11 @@ Here a Brahmani maiden, leading from youth the vow of Brahmacharya, became crown
 The high-souled Sandilya, O king, got a beautiful daughter who was chaste, wedded to severe vows, self-restrained, and observant of Brahmacharya. Having performed the severest of penances such as are incapable of being performed by women, the blessed lady at last went to heaven, worshipped by the gods and Brahmanas!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवळु महात्म शांडिल्यन मगळु. धृतव्रतॆ, साध्वी, ब्रह्मचारिणी मत्तु नियतॆयागिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बभूव श्रीमती राजन् शाण्डिल्यस्य महात्मनः।  
@@ -192,6 +229,11 @@ The high-souled Sandilya, O king, got a beautiful daughter who was chaste, wedde
 <details><summary>Ganguli</summary>
 
 Having heard these words of the Rishis, Baladeva entered that asylum. Bidding farewell to the Rishis, Baladeva of unfading glory went through the performance of all the rites and ceremonies of the evening twilight on the side of Himavat and then began his ascent of the mountain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळु परमयोगवन्नु पडॆदु अनुत्तम स्वर्गक्कॆ होदळु. ई आश्रमदल्लि अश्वमेधद शुभ फलवन्नु पडॆदु स्वर्गक्कॆ होद आ महाभागॆयन्नु नियतात्मरु पूजिसुत्तारॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -220,6 +262,11 @@ Having heard these words of the Rishis, Baladeva entered that asylum. Bidding fa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिमालयद पार्श्वदल्लिद्द अ पुण्याश्रमक्कॆ होगि नोडि अच्युत यदुपुंगवनु अल्लिद्द ऋषिगळन्नु अभिवंदिसिदनु. नंतर ऎल्लवन्नू भुजगळ मेलॆ हॊत्तु पर्वतवन्नु एरलु उपक्रमिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -252,6 +299,11 @@ Having heard these words of the Rishis, Baladeva entered that asylum. Bidding fa
 <details><summary>Ganguli</summary>
 
 The mighty Balarama having the device of the palmyra on his banner had not proceeded far in his ascent when he beheld a sacred and goodly tirtha and wondered at the sight. Beholding the glory of the Sarasvati, as also the tirtha called Plakshaprasravana, Vala next reached another excellent and foremost of tirthas called Karavapana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ पर्वतदमेलॆ स्वल्प दूर होगुत्तले बलशालि तालध्वजनु पुण्यवाद श्रेष्ठ तीर्थ, सरस्वतिय उगमस्थान, प्लक्षप्रस्रवणवन्नु नोडि परम विस्मितनादनु. नंतर अवनु तीर्थप्रवर उत्तम कारपचनवन्नु तलुपिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -292,6 +344,11 @@ The mighty Balarama having the device of the palmyra on his banner had not proce
 The hero of the plough, of great strength, having made many presents there, bathed in the cool, clear, sacred, and sin-cleansing water (of that tirtha). Passing one night there with the ascetics and the Brahmanas, Rama then proceeded to the sacred asylum of the Mitra-Varunas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि कूड बहाबल हलायुधनु दानवन्नु नीडि शीतल नीरिनल्लि स्नानमाडि अल्लिंद मुंदुवरॆदनु. कारपचनदिंद अवनु यमुनॆय तीरदल्लिद्द मित्रावरुणर आश्रमवन्नु तलुपि परमप्रीतनादनु. अल्लि हिंदॆ इंद्र, अग्नि मत्तु यमरु प्रसन्नतॆयन्नु पडॆदुकॊंडिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्राप्तः कारपवनं प्रवरं तीर्थमुत्तमम्।  
@@ -322,6 +379,11 @@ The hero of the plough, of great strength, having made many presents there, bath
 <details><summary>Ganguli</summary>
 
 From Karavapana he proceeded to that spot on the Yamuna where in days of yore Indra and Agni and Aryaman had obtained great happiness. Bathing there, that bull of Yadu's race, of righteous soul, obtained great happiness. The hero then sat himself down with the Rishis and the Siddhas there for listening to their excellent talk.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि कूड आ धर्मात्म महाबल यदुपुंगवनु स्नानमाडि, ऋषिगळु मत्तु सिद्धर सहित कुळितु शुभ्र कथॆगळन्नु केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -360,6 +422,11 @@ From Karavapana he proceeded to that spot on the Yamuna where in days of yore In
 There where Rama sat in the midst of that conclave, the adorable Rishi Narada came (in course of his wandering).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ अवरॊडनॆ उळिदुकॊंडिरलु, रामनिद्द प्रदेशक्कॆ भगवान् ऋषि नारदनु आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तु तिष्ठतां तेषां नारदो भगवानृषिः ॥ १७ ॥  
@@ -386,6 +453,11 @@ There where Rama sat in the midst of that conclave, the adorable Rishi Narada ca
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ महातपस्वियु जटामंडलवन्नु धरिसिद्दनु. स्वर्णवर्णद नारुमडियन्नुट्टिद्दनु. हेमदंडवन्नू कमंडलुवन्नू हिडिदिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -421,6 +493,13 @@ There where Rama sat in the midst of that conclave, the adorable Rishi Narada ca
 Covered with matted locks and attired in golden rays, he bore in his hands, O king, a staff made of gold and a waterpot made of the same precious metal. Accomplished in song and dance and adored by gods and Brahmanas, he had with him a beautiful Vina of melodious notes, made of the tortoise-shell. A provoker of quarrels and ever fond of quarrels, the celestial Rishi came to that spot where the handsome Rama was resting.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृत्यगीतॆगळल्लि कुशलनागिद्द देवब्राह्मणपूजितनागिद्द अवनु सुखशब्धवुळ्ळ कच्चपी ऎंब मनोरम वीणॆयन्नु हिडिदिद्दनु.
+
+नित्यवू कलहगळन्नुंटुमाडुव आ कलहप्रियनु श्रीमान् रामनु इद्द प्रदेशक्कॆ आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नृत्ये गीते च कुशलो देवब्राह्मणपूजितः।  
@@ -445,6 +524,11 @@ Covered with matted locks and attired in golden rays, he bore in his hands, O ki
 <details><summary>Ganguli</summary>
 
 Standing up and sufficiently honouring the celestial Rishi of regulated vows, Rama asked him about all that had happened to the Kurus.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू मेलॆद्दु यतव्रतनन्नु पूजिसिदरु. नंतर अवनु कुरुगळ समाचारवेनॆंदु देवर्षियन्नु प्रश्निसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -479,6 +563,11 @@ Standing up and sufficiently honouring the celestial Rishi of regulated vows, Ra
 Conversant with every duty and usage, Narada then, O king, told him everything, as it had happened, about the awful extermination of the Kurus. The son of Rohini then, in sorrowful words, enquired of the Rishi, saying, 'What is the state of the field? How are those kings now that had assembled there? I have heard everything before, O thou that art possessed of the wealth of penances, but my curiosity is great for hearing it in detail!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! सर्वधर्मगळन्नु तिळिदिरुव नारदनु कुरुसंक्षयद कुरितु नडॆदंतॆ ऎल्लवन्नू हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽस्याकथयद् राजन् नारदः सर्वधर्मवित् ॥ २२ ॥  
@@ -510,6 +599,11 @@ Conversant with every duty and usage, Narada then, O king, told him everything, 
 <details><summary>Ganguli</summary>
 
 "Narada said, 'Already Bhishma and Drona and the lord of the Sindhus have fallen!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग रौहिणेयनु दीनस्वरदल्लि नारदनिगॆ हेळिदनु: “तपोधन! क्षत्रियरिगॆ ऎंथह दुरवस्थॆयुंटायितु! अल्लिद्द नृपरिगेनायितु? ई हिंदॆ नानु इदर कुरितु अल्लल्लि केळुत्तिद्दॆनु. आदरॆ विस्तारवागि निन्निंद केळलु नन्नल्लि कुतूहलवुंटागिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -551,6 +645,11 @@ Conversant with every duty and usage, Narada then, O king, told him everything, 
 <details><summary>Ganguli</summary>
 
 Vikartana's son Karna also hath fallen, with his sons, those great car-warriors! Bhurishrava too, O son of Rohini, and the valiant chief of the Madras have fallen!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “ऎल्लरिगिंत मॊदलु भीष्मनु हतनादनु. अनंतर द्रोण, सिंधुपति, वैकर्तन कर्ण मत्तु अवन महारथ पुत्ररु हतरादरु. रौहिणेय! भूरिश्रव, वीर्यवान् मद्रराज, मत्तु इन्नू इतर अनेक महाबल, समरदिंद हिंदिरुगदे इद्द, राजरु मत्तु राजपुत्ररु कौरवन प्रीतिगागि प्रिय प्राणगळन्नु तॊरॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -617,6 +716,11 @@ _नारदजीने कहा—_ रोहिणीनन्दन! भ�
 Those and many other mighty heroes that had assembled there, ready to lay down their lives for the victory of Duryodhana, those kings and princes unreturning from battle, have all fallen! Listen now to me, O Madhava, about those that are yet alive! In the army of Dhritarashtra's son, only three grinders of hosts are yet alive! They are Kripa and Kritavarma and the valiant son of Drona!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! माधव! नानु निनगॆ हेळुवुदन्नु केळु. अल्लि धार्तराष्ट्रन बलदल्लि उळिदिरुववरु कृप, वीर्यवान् भोज मत्तु विक्रांत अश्वत्थाम. सेनॆगळु भग्नवागि दिक्कापालागि होगिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहतांस्तु महाबाहो शृणु मे तत्र माधव ॥ २८ ॥  
@@ -652,6 +756,11 @@ Those and many other mighty heroes that had assembled there, ready to lay down t
 These also, O Rama, have from fear fled away to the ten points of the compass! After Shalya's fall and the flight of Kripa and the others, Duryodhana, in great grief, had entered the depths of the Dvaipayana lake. While lying stretched for rest at the bottom of the lake after stupefying its waters, Duryodhana was approached by the Pandavas with Krishna and pierced by them with their cruel words. Pierced with wordy darts, O Rama, from every side, the mighty and heroic Duryodhana hath risen from the lake armed with his heavy mace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सेनॆयु हतवागलु मत्तु कृपादिगळु पलायनगैयलु तुंबा दुःखितनाद दुर्योधननु द्वैपायनवॆंब हॆसरिन सरोवरवन्नु हॊक्कनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽपि वै विद्रुता राम दिशो दश भयात् तदा।  
@@ -678,6 +787,11 @@ These also, O Rama, have from fear fled away to the ten points of the compass! A
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीरन्नु स्तंभिसि मलगिद्द धार्तराष्ट्रनन्नु कृष्णनॊंदिगॆ पांडवरु उग्र मातुगळिंद निंदिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -708,6 +822,11 @@ These also, O Rama, have from fear fled away to the ten points of the compass! A
 <details><summary>Ganguli</summary>
 
 He hath come forward for fighting Bhima for the present. Their terrible encounter, O Rama, will take place today!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राम! ऎल्ल कडॆगळिंद मातिन बाणगळिंद चुच्चल्पट्ट बलवान् वीर दुर्योधननु महा गदॆयन्नु हिडिदु मेलॆद्दु बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -741,6 +860,13 @@ He hath come forward for fighting Bhima for the present. Their terrible encounte
 <details><summary>Ganguli</summary>
 
 If thou feelest any curiosity, then hasten, O Madhava, without tarrying here! Go, if thou wishest, and witness that terrible battle between thy two disciples!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग अवनु भीमनॊडनॆ युद्धमाडलु होगुत्तिद्दानॆ. राम! अवरिब्बर नडुवॆ सुदारुण युद्धवु नडॆयलिक्किदॆ.
+
+माधव! निन्नल्लि कुतूहलविद्दरॆ ईगले हॊरडु! तडमाडबेड! निनगॆ इष्टवादरॆ निन्न शिष्यर नडुवॆ नडॆयुव महाघोर युद्धवन्नु नोडु!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -785,6 +911,11 @@ If thou feelest any curiosity, then hasten, O Madhava, without tarrying here! Go
 Vaishampayana continued, "Hearing these words of Narada, Rama bade a respectful farewell to those foremost of Brahmanas and dismissed all those that had accompanied him (in his pilgrimage). Indeed, he ordered his attendants, saying, 'Return ye to Dwaraka!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नारदन मातन्नु केळि अवनु तन्नॊंदिगॆ बंदिद्द द्विजर्षभरॆल्लरन्नु पूजिसि, कळुहिसिकॊट्टनु. तन्न अनुयायिगळिगॆ द्वारकॆगॆ तॆरळि ऎंदु आदेशवन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदस्य वचः श्रुत्वा तानभ्यर्च्य द्विजर्षभान्।  
@@ -817,6 +948,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 He then descended from that prince of mountains and that fair hermitage called Plakshaprasravana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+श्रेष्ठ पर्वत शुभ प्लक्षप्रस्रवणदिंद कॆळगिळिदु, तीर्थगळ महाफलगळ कुरितु केळि प्रीतमनस्कनाद अच्युत रामनु विप्रर सन्निधियल्लि ई गीतॆयन्नु हाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -855,6 +991,11 @@ He then descended from that prince of mountains and that fair hermitage called P
 Having listened to the discourse of the sages about the great merits of tirthas, Rama of unfading glory sang this verse in the midst of the Brahmanas, 'Where else is such happiness as that in a residence by the Sarasvati? Where also such merits as those in a residence by the Sarasvati?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“सरस्वती तीरदल्लि वासिसुवुदरिंद मनस्सिगॆ उंटागुव आह्लादवु मत्तॆल्लि लभिसुत्तदॆ? सरस्वती तीरदल्लि वासिसुवुदरिंद लभिसुव गुणवु मत्तॆल्लि दॊरॆयुत्तदॆ? सरस्वती तीरदल्लिद्दुकॊंडु स्वर्गक्कॆ होद जनरु अल्लियू कूड सदा सरस्वती नदियन्नु स्मरिसिकॊंडिरुत्तारॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरस्वतीवाससमा कुतो रतिः  
@@ -884,6 +1025,11 @@ Having listened to the discourse of the sages about the great merits of tirthas,
 Men have departed for heaven, having approached the Sarasvati! All should ever remember the Sarasvati! Sarasvati is the most sacred of rivers! Sarasvati always bestows the greatest happiness on men!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वनदिगळल्लि सरस्वतियु पुण्यॆयु. सरस्वतियु सदा लोकसुखक्कागि हरियुवळु. सरस्वतियन्नु सेरिद दुष्कृत जनरु इल्लियागली अल्लियागली सदा शोकिसुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरस्वती सर्वनदीषु पुण्या  
@@ -909,6 +1055,11 @@ Men have departed for heaven, having approached the Sarasvati! All should ever r
 <details><summary>Ganguli</summary>
 
 Men, after approaching the Sarasvati, will not have to grieve for their sins either here or hereafter!' Repeatedly casting his eyes with joy on the Sarasvati, that scorcher of foes then ascended an excellent car unto which were yoked goodly steeds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर प्रीतियिंद मत्तॆ मत्तॆ सरस्वतियन्नु नोडुत्ता आ परंतपनु कुदुरॆगळन्नु हूडिद्द शुभ्र रथवन्नेरिदनु. शीघ्रगामि आ रथदल्लि कुळितु यदुपुंगवनु शिष्यर युद्धवन्नु नोडुव सलुवागि अवर समीपक्कॆ आगमिसिदनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -945,6 +1096,13 @@ Journeying then on that car of great fleetness, Baladeva, that bull of Yadu's ra
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उसी शीघ्रगामी रथके द्वारा तत्काल उपस्थित हुए दोनों शिष्योंका युद्ध देखनेके लिये यदुपुंगव बलरामजी उनके पास जा पहुँचे॥४१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शल्यपर्वदल्लि सारस्वतपर्वदल्लि बलदेवतीर्थयात्रॆ ऎन्नुव ऐवत्मूरने अध्यायवु.  
+इदु श्री महाभारतदल्लि शल्यपर्वदल्लि सारस्वतपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-8/18, उपपर्वगळु-76/100, अध्यायगळु-1272/1995, श्लोकगळु-47962/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

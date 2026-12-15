@@ -14,6 +14,11 @@ title_full = "044 सब पदार्थोंके आदि-अन्त�
 
 सब पदार्थोंके आदि-अन्तका और ज्ञानकी नित्यताका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ मोक्ष विषयक गुरु-शिष्यर संवादवन्नु मुंदुवरिसि हेळिदुदु (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "044 सब पदार्थोंके आदि-अन्त�
 <details><summary>Ganguli</summary>
 
 "Brahmana said, 'I shall now tell you truly about all that which has a beginning, middle, and end, and which is endued with name and characteristics, together with the means of apprehension. It has been said that the Day was first, Then arose Night. The Months are said to have the lighted fortnights first.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “नानीग ऎल्लवुगळ नाम-लक्षण संयुतवाद आदि-मध्य-अंत्यगळन्नु मत्तु अवुगळन्नु ग्रहिसुव उपायगळन्नु इद्दहागॆ हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _ब्रह्माजीने कहा—_ महर्षिगण! अ�
 The constellations have Sravana for their first; the Seasons have that of dews (viz., Winter) for their first.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु रात्रि, नंतर हगलु. मासगळु शुक्लपक्षदिंद प्रारंभिसिदवु. श्रवणदिंद नक्षत्रगळु प्रारंभवादवु. शिशिरदिंद ऋतुगळु प्रारंभिसिदवु ऎंदु नॆनपिनल्लिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहः पूर्वं ततो रात्रिर्मासाः शुक्लादयः स्मृताः।  
@@ -84,6 +99,11 @@ The constellations have Sravana for their first; the Seasons have that of dews (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भूमियु गंधगळ मत्तु आपवु रसगळ आदि. रूपगळ आदियु ज्योति मत्तु स्पर्शगळ आदियु वायु ऎंदु हेळुत्तारॆ. हागॆये शब्धद आदि आकाश. इवु पंचभूतगळु उंटुमाडिद गुणगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +136,11 @@ The constellations have Sravana for their first; the Seasons have that of dews (
 <details><summary>Ganguli</summary>
 
 Earth is the source of all smells; and Water of all tastes. The solar light is the source of all colours: the Wind of all sensations of touch. Likewise, of sound the source is space (or Ether). These are the qualities of elements. I shall, after this, declare that which is the first and the highest of all entities. The sun is the first of all lighted bodies. Fire is said to be the first of all the elements. Savitri is the first of all branches of learning. Prajapati is the first of all the deities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नु मुंदॆ उत्तम भूतगळल्लि मॊदलनॆयदु यावुवॆंदु हेळुत्तेनॆ. ज्योतियिरुव समस्तक्कॆ आदित्यनु मॊदलनॆयवनु. भूतगळिगॆल्ल अग्नियु आदियॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -157,6 +182,11 @@ Earth is the source of all smells; and Water of all tastes. The solar light is t
 The syllable Om is the first of all the Vedas, and the life-wind Prana is the first of all winds. All that is called Savitri which is prescribed in this world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वविद्यॆगळिगू सावित्रियु आदि. देवतॆगळल्लि मॊदलनॆयवनु प्रजापति. सर्ववेदगळल्लि ॐकारवु आदि. वाक्किगॆ प्राणवु आदि. ई लोकदल्लि नियत वाक्कुगळॆल्लवक्कू सावित्रिये मूलवॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ओङ्कारः सर्ववेदानां वचसां प्राण एव च।  
@@ -187,6 +217,11 @@ The syllable Om is the first of all the Vedas, and the life-wind Prana is the fi
 The Gayatri is the first of all metres; of all (sacrificial) animals the first is the goat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+छंदस्सुगळल्लि गायत्रिये मॊदलनॆयदु. पशुगळल्लि मॊदलिनवनु अज ऎंदु हेळुत्तारॆ. गोवे नाल्कु कालुगळुळ्ळ प्राणिगळल्लि मॊदलनॆयदु. द्विजातियवरे मनुष्यरल्लि मॊदलु हुट्टिदवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गायत्री च्छन्दसामादिः प्रजानां सर्ग उच्यते।  
@@ -211,6 +246,11 @@ The Gayatri is the first of all metres; of all (sacrificial) animals the first i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तमरे! पक्षिगळल्लि गिडुगवु मॊदलनॆयदु. यज्ञगळल्लि आहुतियु मॊदलनॆयदु. हरिदाडुव प्राणिगळॆल्लवुगळल्लि सर्पवु हिरियदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +282,11 @@ The Gayatri is the first of all metres; of all (sacrificial) animals the first i
 Kine are the first of all quadrupeds. The twiceborn ones are the first of all human beings. The hawk is the first of all birds. Of sacrifices the first is the pouring of clarified butter on the fire. Of all reptiles the first, O foremost of regenerate ones, is the snake. The Krita is the first of all the Yugas; there is no doubt in this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व युगगळल्लि कृतवु मॊदलनॆयदु ऎन्नुवुदरल्लि संशयविल्ल. सर्वरत्नगळल्लि हिरण्यवु मॊदलनॆयदु मत्तु औषधिगळल्लि गोधिये मॊदलनॆयदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतमादिर्युगानां च सर्वेषां नात्र संशयः।  
@@ -268,6 +313,11 @@ Kine are the first of all quadrupeds. The twiceborn ones are the first of all hu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व भक्ष्यभोज्यगळल्लि अन्नवे परमवॆंदु हेळुत्तारॆ. ऎल्ल द्रवगळल्लि मत्तु पानीयगळल्लि नीरे उत्तमवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषां भक्ष्यभोज्यानामन्नं परममुच्यते ।  
@@ -291,6 +341,11 @@ Kine are the first of all quadrupeds. The twiceborn ones are the first of all hu
 <details><summary>Ganguli</summary>
 
 Gold is the first of all precious things. Barley is the first of all plants. Food is the first of all things to be eaten or swallowed. Of all liquid substances to be drunk, water is the foremost. Of all immobile entities without distinction, Plaksha is said to be the first, that ever holy field of Brahman.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+समस्त स्थावरगळल्लि पुष्करक्षेत्रवु सदा पुण्यकरवादुदु. अश्वत्थवु वृक्षगळलॆल्ला मॊदलनॆयदॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -318,6 +373,11 @@ Gold is the first of all precious things. Barley is the first of all plants. Foo
 Of all the Prajapatis I am the first. There is no doubt in this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व प्रजापतिगळल्लि नाने मॊदलनॆयवनु ऎन्नुवुदरल्लि संशयविल्ल. ननगिंतलू मॊदलनॆयवनु अचिंत्यात्मा विष्णु. अवनन्नु स्वयंभू ऎंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं प्रजापतीनां च सर्वेषां नात्र संशयः।  
@@ -343,6 +403,13 @@ Of all the Prajapatis I am the first. There is no doubt in this.
 Of inconceivable soul, the self-existent Vishnu is said to be my superior. Of all the mountains the great Meru is said to be the first-born.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पर्वतगळिगॆल्ला महामेरुवु मॊदलनॆयदॆंदु हेळुत्तारॆ. हागॆये दिक्कु उपदिक्कुगळल्लि पूर्ववु मॊदलनॆयदु. [^bmr_14_044_44_1]
+
+[^bmr_14_044_44_1]: दिशां प्रदिशां चोर्ध्वं दिक्पूर्वा प्रथमा तथा।।   ऎंब पाठांतरविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्वतानां महामेरुः सर्वेषामग्रजः स्मृतः।  
@@ -366,6 +433,11 @@ Of inconceivable soul, the self-existent Vishnu is said to be my superior. Of al
 <details><summary>Ganguli</summary>
 
 Of all the cardinal and subsidiary points of the horizon, the eastern is said to be the foremost and first-born. Ganga of three courses is said to be the firstborn of all rivers. Likewise, of all wells and reservoirs of waters, the ocean is said to be the first-born.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये नदिगळल्लि त्रिपथगॆ गंगॆयु अग्रजळॆंदु हेळुत्तारॆ. हागॆये सरोवर-जलाशयगळॆल्लवुगळल्लि अग्रजवु सागर.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -398,6 +470,11 @@ Of all the cardinal and subsidiary points of the horizon, the eastern is said to
 Iswara is the supreme Lord of all the deities and Danavas and ghostly beings and Pisachas, and snakes and Makshasas and human beings and Kinnaras and Yakshas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देव, दानव, भूत, पिशाच, उरग, राक्षस, नर, किन्नर, यक्षरॆल्लर प्रभुवु ईश्वरनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवदानवभूतानां पिशाचोरगरक्षसाम् ।  
@@ -423,6 +500,11 @@ Iswara is the supreme Lord of all the deities and Danavas and ghostly beings and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्ममयनाद महान् विष्णुवु ई जगत्तु-विश्वद आदियु. अवनिगिंतलू अधिकरादवरु मूरु लोकगळल्लि यारू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदिर्विश्वस्य जगतो विष्णुर्ब्रह्ममयो महान्।  
@@ -446,6 +528,11 @@ Iswara is the supreme Lord of all the deities and Danavas and ghostly beings and
 <details><summary>Ganguli</summary>
 
 The great Vishnu, who is full of Brahma, than whom there is no higher being in the three worlds, is the first of all the universe. Of all the modes of life, that of the householder is the first. Of this there is no doubt. The Unmanifest is the source of all the worlds as, indeed, that is the end of every thing.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आश्रमगळलॆल्ला गृहस्थाश्रमवु अधिक ऎन्नुवुदरल्लि संशयविल्ल. सर्व लोकगळ आदि मत्तु अंत्यवु अव्यक्त प्रकृति.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -473,6 +560,11 @@ The great Vishnu, who is full of Brahma, than whom there is no higher being in t
 Days end with the sun's setting and Nights with the sun's rising. The end of pleasure is always sorrow, and the end of sorrow is always pleasure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हगलिगॆ कत्तलॆयु कॊनॆ. रात्रिगॆ उदयवु कॊनॆ. सुखवु सदा दुःखदल्लि अंत्यगॊळ्ळुत्तदॆ मत्तु दुःखवु सदा सुखदल्लि अंत्यगॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहान्यस्तमयान्तानि उदयान्ता च शर्वरी।  
@@ -498,6 +590,11 @@ Days end with the sun's setting and Nights with the sun's rising. The end of ple
 All accumulations have exhaustion for their end, and all ascent have falls for their end. All associations have dissociations for their end, and life has death for its end. All action ends in destruction, and all that is born is certain to meet with death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व संग्रहगळू नाशदल्लि कॊनॆगॊळ्ळुत्तवॆ. उच्छ्रायस्थितियु अधःपतनदल्लि कॊनॆगॊळ्ळुत्तदॆ. संयोगवु वियोगदल्लि कॊनॆगॊळ्ळुत्तदॆ. जीवनवु मरणदल्लि अंत्यगॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे क्षयान्ता निचयाः पतनान्ताः समुच्छ्रयाः।  
@@ -521,6 +618,11 @@ All accumulations have exhaustion for their end, and all ascent have falls for t
 <details><summary>Ganguli</summary>
 
 Every mobile and immobile thing in this world is transient.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+माडिदुदॆल्लवू विनाशदल्लि कॊनॆगॊळ्ळुत्तवॆ. हुट्टिदवनिगॆ मरणवु निश्चित. ई लोकदल्लिरुव याव स्थावर-जंगमगळू शाश्वतवादवुगळल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -552,6 +654,11 @@ Sacrifice, gift, penances, study, vows, observances,--all these have destruction
 [^g14_14_44_1_n2]: Telang, I think, renders this verse wrongly. In the first line it is said that Brahman is superior to the Prajapatis. In the second it is pointed out that Vishnu is superior to Brahman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यज्ञ, दान, तपस्सु, अध्ययन, व्रत, नियम इवॆल्लवू अंत्यदल्लि विनाशगॊळ्ळुत्तवॆ. आदरॆ ज्ञानक्कॆ अंत्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इष्टं दत्तं तपोऽधीतं व्रतानि नियमाश्च ये।  
@@ -572,6 +679,11 @@ Sacrifice, gift, penances, study, vows, observances,--all these have destruction
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद प्रसन्नात्म समाहितनु निर्ममनागिद्दुकॊंडु निरहंकारनागिद्दुकॊंडु शुद्ध ज्ञानद मूलक सर्वपापगळिंदलू मुक्तनागुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माज्ज्ञानेन शुद्धेन प्रशान्तात्मा जितेन्द्रियः।  
@@ -581,6 +693,11 @@ Sacrifice, gift, penances, study, vows, observances,--all these have destruction
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इसलिये विशुद्ध ज्ञानके द्वारा जिसका चित्त शान्त हो गया है, जिसकी इन्द्रियाँ वशमें हो चुकी हैं तथा जो ममता और अहंकारसे रहित हो गया है, वह सब पापोंसे मुक्त हो जाता है॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अनुगीतायां गुरुशिष्यसंवाद ऎन्नुव नल्वत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

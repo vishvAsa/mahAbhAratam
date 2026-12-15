@@ -14,6 +14,11 @@ title_full = "006 सुदर्शनके वर्ष, पर्वत, म
 
 सुदर्शनके वर्ष, पर्वत, मेरुगिरि, गंगानदी तथा शशाकृतिका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+संजयनु धृतराष्ट्रनिगॆ भूमि मॊदलादवुगळ परिमाणगळन्नु वर्णिसिदुदु (1-53).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +75,11 @@ _धृतराष्ट्र बोले—_ बुद्धिमान् 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! द्वीपद कुरितु संक्षेपवागि हेळिद्दीयॆ. विस्तारवागि हेळु. शशखंडदल्लि भूमिय अवकाशवॆष्टिरुवुदु? अनंतर पिप्पल खंडवन्नु विवरिसुवॆयंतॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावान् भूम्यवकाशोऽयं दृश्यते शशलक्षणे।  
@@ -123,6 +133,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ हेळिद राजनिगॆ संजयनु हेळिदनु: “महाराज! पूर्व-पश्चिमवागि समुद्रद पर्यंत आरु पर्वतरत्नगळिवॆ. इवुगळ पूर्व मत्तु पश्चिमगळल्लि ऎरडु समुद्रगळिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रागायता महाराज षडेते वर्षपर्वताः।  
@@ -164,6 +179,11 @@ _संजय बोले—_ महाराज! पूर्वदिशा�
 They are Himavat, Hemakuta, that best of mountains called Nishadha, Nila abounding with stones of lapis lazuli, Sweta white as the moon, and the mountains called Sringavat composed of all kinds of metals. These are the six mountains, O king, which are always the resorts of Siddhas and Charanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवुगळु - हिमालय, हेमकूट, नगोत्तम निषध, वैडूर्यमय नील, रजतप्रभॆयुळ्ळ श्वेत, सर्वधातुगळिंद कूडिरुव शृंगवॆंब हॆसरिन पर्वत.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिमवान् हेमकूटश्च निषधश्च नगोत्तमः।  
@@ -197,6 +217,11 @@ They are Himavat, Hemakuta, that best of mountains called Nishadha, Nila aboundi
 <details><summary>Ganguli</summary>
 
 The space lying between each of these measures a thousand Yojanas, and thereon are many delightful kingdoms. And these divisions are called Varshas, O Bharata. In all those kingdoms reside creatures of diverse species.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई पर्वतगळु सिद्ध-चारणर वासस्थानगळु. इवुगळ ऒळभागवु सहस्रारु योजन विशालवागिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -233,6 +258,15 @@ The space lying between each of these measures a thousand Yojanas, and thereon a
 <details><summary>Ganguli</summary>
 
 This (the land where we are) is in the Varsha that is called after Bharata. Next to it (northwards) is the Varsha called after Himavat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अल्लि पुण्य जनपदगळिरुव वर्ष[^bmr_06_007_7_1]गळिवॆ. अल्लि नाना जातिय ऎल्ल सत्वगळू वासिसुत्तवॆ.
+
+[^bmr_06_007_7_1]: वर्षाणि ऎंदरॆ खंडगळु. मेलॆ हेळिद आरु पर्वतगळ नडुवॆ ऐदु खंडगळू पूर्व-पश्चिम समुद्रांतवागि ऎरडु खंडगळू - ऒट्टिगॆ एळु खंडगळॆंदु व्याख्यानकाररु अर्थमाडिरुत्तारॆ.
+
+इदु भारत वर्ष. इदर नंतरद्दु हैमवत. हेमकूटद नंतरद्दु हरिवर्षवॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -273,6 +307,11 @@ This (the land where we are) is in the Varsha that is called after Bharata. Next
 The land that is beyond Hemakuta is called Harivarsha, South of the Nila range and on the north of the Nishadha is a mountain, O king, called Malyavat that stretches from east to west. Beyond Malyavat northwards is the mountain called Gandhamadana. Between these two (viz., Malyavat and Gandhamadana) is a globular mountain called Meru made of gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! नीलपर्वतद दक्षिणक्कू निषध पर्वतद उत्तरक्कू पूर्व-पश्चिमवागि माल्यवत् ऎंब हॆसरिन पर्वतविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हेमकूटात् परं चैव हरिवर्षं प्रचक्षते।  
@@ -307,6 +346,11 @@ The land that is beyond Hemakuta is called Harivarsha, South of the Nila range a
 Effulgent as the morning sun, it is like fire without smoke.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माल्यवत्पर्वतदिंदाचॆ गंधमादन पर्वतविदॆ. ई ऎरडु पर्वतगळ मध्यॆ गोलाकारद कनकपर्वत मेरुविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिमण्डलस्तयोर्मध्ये मेरुः कनकपर्वतः ।  
@@ -337,6 +381,11 @@ Effulgent as the morning sun, it is like fire without smoke.
 It is eighty-four thousand Yojanas high, and, O king, its depth also is eighty-four Yojanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उदयिसुव सूर्यनंतॆ, हॊगॆयिल्लद अग्नियंतॆ हॊळॆयुव इदर आळवु हदिनारु सहस्र योजनॆगळॆंदु हेळुवुदिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योजनानां सहस्राणि चतुरशीतिरुच्छ्रितः ।  
@@ -365,6 +414,11 @@ It is eighty-four thousand Yojanas high, and, O king, its depth also is eighty-f
 <details><summary>Ganguli</summary>
 
 It standeth bearing the worlds above, below and transversely.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महीपते! इदर ऎत्तरवु ऎंभत्नाल्कु योजनॆगळु. इदर अगलवू अष्टे आगिरुत्तदॆ. इदर मेलॆ, कॆळगॆ, मत्तु सुत्तलू लोकगळु आवरिसिकॊंडु निंतिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -403,6 +457,11 @@ It standeth bearing the worlds above, below and transversely.
 Besides Meru are situated, O lord, these four islands, viz., Bhadraswa, and Ketumala, and Jamvudwipa otherwise called Bharata, and Uttar-Kuru which is the abode of persons who have achieved the merit of righteousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! भारत! अदर पार्श्वगळल्लि नाल्कु द्वीपगळिवॆ: भद्र, केतुमाल, जंबूद्वीप, मत्तु पुण्यकृतरिगॆ आश्रयवागिरुव उत्तर कुरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भद्राश्वः केतुमालश्च जम्बूद्वीपश्च भारत।  
@@ -435,6 +494,11 @@ Besides Meru are situated, O lord, these four islands, viz., Bhadraswa, and Ketu
 The bird Sumukha, the son of Suparna, beholding that all the birds on Meru were of golden plumage, reflected that he should leave that mountain inasmuch as there was no difference between the good, middling, and bad birds. The foremost of luminaries, the sun, always circumambulates Meru, as also the moon with (his) attendant constellation, and the Wind-god too.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुपर्णन मग सुमुखनॆंब पक्षियु सुवर्णमय कागॆगळन्नु नोडि योचिसिदनु: “ई मेरुवु पक्षिगळल्लि उत्तम, मद्यम मत्तु अधमरल्लि व्यत्यासवन्ने काणुत्तिल्ल. आदुदरिंद इदन्नु नानु त्यजिसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विहगः सुमुखो यस्तु सुपर्णस्यात्मजः किल।  
@@ -463,6 +527,11 @@ The bird Sumukha, the son of Suparna, beholding that all the birds on Meru were 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मेरुपर्वतवन्नु ग्रहगळ अधिपति सूर्यनु सुत्तुहाकुत्तानॆ. नक्षत्रगळॊंदिगॆ चंद्रनू, मत्तु वायुवू अदक्कॆ प्रदक्षिणॆ माडुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -494,6 +563,11 @@ The bird Sumukha, the son of Suparna, beholding that all the birds on Meru were 
 The mountain, O king, is endued with celestial fruits and flowers, and it is covered all over with mansions made of furnished gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! दिव्य पुष्प फलभरितवाद आ पर्वतवु ऎल्लकडॆगळल्लियू बंगारगळिंद माडल्पट्ट शुभ भवनगळिंद आवृतगॊंडिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पर्वतो महाराज दिव्यपुष्पफलान्वितः।  
@@ -517,6 +591,11 @@ The mountain, O king, is endued with celestial fruits and flowers, and it is cov
 <details><summary>Ganguli</summary>
 
 There, on that mountain, O king, the celestials, the Gandharvas, the Asuras, and the Rakshasas, accompanied by the tribes of Apsaras, always sport.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ शैलदल्लि नित्यवू देवगणगळु, गंधर्व-असुर-राक्षस-अप्सर गणगळु ऒट्टुगूडि आटवाडुत्तिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -544,6 +623,11 @@ There, on that mountain, O king, the celestials, the Gandharvas, the Asuras, and
 There Brahman, and Rudra, and also Sakra the chief of the celestials, assembled together, performed diverse kinds of sacrifices with plentiful gifts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि ब्रह्म, रुद्र मत्तु सुरेश्वर शक्रनू कूड ऒट्टु सेरि अनेक दक्षिणॆगळिंद कूडिद विविध यज्ञगळन्नु याजिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र ब्रह्मा च रुद्रश्च शक्रश्चापि सुरेश्वरः।  
@@ -567,6 +651,11 @@ There Brahman, and Rudra, and also Sakra the chief of the celestials, assembled 
 <details><summary>Ganguli</summary>
 
 Tumvuru, and Narada and Viswavasu, and the Hahas and the Huhus, repairing thither, adored the foremost of the celestials with diverse hymns.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि तुंबुरु, नारद, विश्वावसु, हहा हुहू ऎंब गंधर्वरु मत्तु अमरश्रेष्ठरु विभुवन्नु स्तोत्रगळिंद स्तुतिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -594,6 +683,11 @@ Tumvuru, and Narada and Viswavasu, and the Hahas and the Huhus, repairing thithe
 The high-souled seven Rishis, and Kasyapa the lord of creatures, repair thither, blessed be thou, on every parva day.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निनगॆ मंगळवागलि! अल्लिगॆ पर्व पर्वगळल्लि सदा महात्म सप्तर्षिगळु मत्तु प्रजापति कश्यपरु बरुत्तिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्तर्षयो महात्मानः कश्यपश्च प्रजापतिः।  
@@ -617,6 +711,11 @@ The high-souled seven Rishis, and Kasyapa the lord of creatures, repair thither,
 <details><summary>Ganguli</summary>
 
 Upon the summit of that mountain, Usanas, otherwise called the Poet, sporteth with the Daityas (his disciples). The jewels and gems (that we see) and all the mountains abounding in precious stones are of Meru.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महीपते! इदर शिखरदल्लिये उशन काव्यनन्नु दैत्यरु गौरविसुत्तारॆ. चिन्न, रत्नगळु मत्तु रत्न पर्वतवू इदर संबंधिगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -647,6 +746,11 @@ Upon the summit of that mountain, Usanas, otherwise called the Poet, sporteth wi
 <details><summary>Ganguli</summary>
 
 Therefrom a fourth part is enjoyed by the holy Kuvera. Only a sixteenth part of that wealth he giveth unto men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवान्! अदर नाल्कने ऒंदु भागवु कुबेरनिगॆ सेरिदॆ. अवन वित्तद हदिनारर ऒंदंशवन्नु अवनु मनुष्यरिगॆ नीडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -685,6 +789,11 @@ Therefrom a fourth part is enjoyed by the holy Kuvera. Only a sixteenth part of 
 On the northern side of Meru is a delightful and excellent forest of Karnikaras, covered with the flowers of every season, and occupying a range of hills.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदर उत्तर भागदल्लि सर्वऋतुगळल्लियू कुसुमगळिरुव शुभवाद रम्यवाद बॆट्टदावरॆ कर्णिका वनविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्श्वे तस्योत्तरे दिव्यं सर्वर्तुकुसुमैश्चितम्।  
@@ -717,6 +826,13 @@ On the northern side of Meru is a delightful and excellent forest of Karnikaras,
 There the illustrious Pasupati himself, the creator of all things, surrounded by his celestial attendants and accompanied by Uma, sporteth bearing a chain of Karnikara flowers (on his neck) reaching down to his feet, and blazing with radiance with his three eyes resembling three risen suns.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि साक्षात् पशुपति भगवान् भूतभावननु उमॆयॊंदिगॆ दिव्य भूतगळिंद समावृतनागि रमिसुत्तानॆ.
+
+अल्लि अवनु पाददवरॆगू कर्णिकारगळिंद माडिद मालॆयन्नु धरिसि उदयिसुत्तिरुव मूरु सूर्यगळंतिरुव मूरुकण्णुगळिंद बॆळगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र साक्षात् पशुपतिर्दिव्यैर्भूतैः समावृतः।  
@@ -742,6 +858,11 @@ There the illustrious Pasupati himself, the creator of all things, surrounded by
 <details><summary>Ganguli</summary>
 
 Him Siddhas truthful in speech, of excellent vows and austere ascetic penances, can behold. Indeed, Maheswara is incapable of being seen by persons of wicked conduct.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु उग्रतपस्वि, सुव्रत, सत्यवादि सिद्धरु मात्र नोडुत्तारॆ. दुर्वृत्तरु महेश्वरनन्नु नोडलु शक्तरिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -777,6 +898,11 @@ Him Siddhas truthful in speech, of excellent vows and austere ascetic penances, 
 From the summit of that mountain, like a stream of milk, O ruler of men, the sacred and auspicious Ganga, otherwise called Bhagirathi, adored by the most righteous, of universal form and immeasurable and issuing out with terrific noise, falleth with impetuous force on the delightful lake of Chandramas. Indeed that sacred lake, like an ocean, hath been formed by Ganga herself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरेश्वर! आ शैलद शिखरदिंद हालिनंतॆ बॆळ्ळगॆ, मूरु कवलुगळागि, भयंकर निर्घात निस्वनदॊंदिगॆ, पुण्यॆ पुण्यतमॆ, जुष्टॆ, गंगा, भागीरथि, शुभॆयु अति वेगदिंद धुमिकि शुभ चांद्रमस सरोवरक्कॆ बीळुत्ताळॆ. अवळिंद निर्माणगॊंड आ सरोवरवु सागरदंतिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य शैलस्य शिखरात् क्षीरधारा नरेश्वर।  
@@ -808,6 +934,13 @@ From the summit of that mountain, like a stream of milk, O ruler of men, the sac
 <details><summary>Ganguli</summary>
 
 (While leaping from the mountains), Ganga, incapable of being supported by even the mountains, was held for a hundred thousand years by the bearer of Pinaka on his head.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पर्वतगळिगू हॊरलु असाध्यवाद अवळन्नु हिंदॆ महेश्वरनु नूरु साविर वर्षगळु तलॆयल्लि हॊत्तिद्दनु[^bmr_06_007_7_2].
+
+[^bmr_06_007_7_2]: अरण्यकपर्वद अध्याय 108रल्लि गंगावतरणद समयदल्लि शिवनु गंगॆयन्नु धरिसिद पुराण कथॆयन्नु लोमशनु युधिष्ठिरनिगॆ हेळिदुदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -848,6 +981,13 @@ From the summit of that mountain, like a stream of milk, O ruler of men, the sac
 On the western side of Meru, O king, is Ketumala. And there also is Jamvukhanda.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीपते! आ मेरुविन पश्चिम पार्श्वदल्लि केतुमालवॆंब प्रदेशविदॆ. अल्लिये नंदनदंतिरुव तुंबा विशालवागिरुव जंबूखंडविदॆ. [^bmr_06_007_7_3]
+
+[^bmr_06_007_7_3]: जंबूखंडस्तु ऎंब पाठांतविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मेरोस्तु पश्चिमे पार्श्वे केतुमालो महीपते ॥ ३१ ॥  
@@ -884,6 +1024,13 @@ Both are great seats of humanity, O king. There, O Bharata, the measure of human
 The men are all of a golden complexion, and the women are like Apsaras. And all the residents are without sickness, without sorrow, and always cheerful. The men born there are of the effulgence of melted gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अल्लिरुववर आयुस्सु हत्तु साविर वर्षगळु. मनुष्यरु बंगारद वर्णदवरागिरुत्तारॆ मत्तु स्त्रीयरु अप्सरॆयरंतॆ इरुत्तारॆ.
+
+अवरु नित्य अनामयरू, शोकविल्लदवरू, मुदितमानसरू आगिरुत्तारॆ. अल्लि हुट्टुव मानवरु करगिसिद अप्पट चिन्नद प्रभॆयन्नु हॊंदिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुवर्णवर्णाश्च नराः स्त्रियश्चाप्सरसोपमाः ।  
@@ -913,6 +1060,11 @@ The men are all of a golden complexion, and the women are like Apsaras. And all 
 <details><summary>Ganguli</summary>
 
 On the summits of Gandhamadana, Kuvera the lord of the Guhyakas, with many Rakshasas and accompanied by tribes of Apsaras, passeth his time in joy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंधमादनद शृंगदल्लि गुह्यकाधिप कुबेरनु राक्षसरॊंदिगॆ मत्तु अप्सरगणगळॊंदिगॆ संवृतनागि मोदिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -952,6 +1104,11 @@ On the summits of Gandhamadana, Kuvera the lord of the Guhyakas, with many Raksh
 Besides Gandhamadana there are many smaller mountains and hills. The measure of human life there is eleven thousand years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधमादनद बुडदल्लि इन्नॊंदुकडॆ इरुव गंडिकरु हन्नॊंदु साविर वर्षगळ परमायुषिगळागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धमादनपादेषु परेष्वपरगण्डिकाः ॥ ३५ ॥  
@@ -986,6 +1143,11 @@ Besides Gandhamadana there are many smaller mountains and hills. The measure of 
 <details><summary>Ganguli</summary>
 
 There, O king, the men are cheerful, and endued with great energy and great strength and the women are all of the complexion of the lotus and highly beautiful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अल्लिरुव कप्पु मनुष्यरु महाबलशालिगळू, तेजोयुक्तरू आगिद्दु, स्त्रीयरॆल्लरू कुवलयद कांतियिंद कूडिद्दु, नोडलु तुंबा चॆन्नागिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1025,6 +1187,11 @@ There, O king, the men are cheerful, and endued with great energy and great stre
 Beyond Nila is (the Varsha called) Sweta, beyond Sweta is (the Varsha called) Hiranyaka. Beyond Hiranyaka is (the Varsha called) Airavata covered with provinces. The last Varsha in the (extreme) north and Bharata's Varsha in the (extreme) south are both, O king, of the form of a bow. These five Varshas (viz., Sweta, Hiranyaka, Elavrita, Harivarsha, and Haimavat-varsha) are in the middle, of which Elavrita exists in the very middle of all. Amongst these seven Varshas (the five already mentioned and Airavata and Bharata) that which is further north excels the one to its immediate south in respect of these attributes, viz., the period of life, stature, health, righteousness, pleasure, and profit. In these Varshas, O Bharata, creatures (though of diverse species) yet, live together.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीलद आचॆयिरुवुदु श्वेत. श्वेतद आचॆयिरुवुदु हिरण्यक. अनंतर ऐरावत वर्ष मत्तु अदक्कू आचॆ शृंगवत.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नीलात् परतरं श्वेतं श्वेताद्धैरण्यकं परम्।  
@@ -1055,6 +1222,13 @@ Beyond Nila is (the Varsha called) Sweta, beyond Sweta is (the Varsha called) Hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! दक्षिण मत्तु उत्तरगळल्लि धनुस्सिन आकारदल्लि ऎरडु वर्षगळिवॆ. मध्यदल्लिरुव इलावृतवू सेरि ऒट्टु ऐदु वर्षगळु[^bmr_06_007_7_4].
+
+[^bmr_06_007_7_4]: धनुस्सिन रूपदल्लिरुव दक्षिणोत्तर पर्वतगळ सालिन दक्षिण तुदियल्लि श्वेत-हिरण्यकगळु, मध्यदल्लि इलावृत, अनंतर हरिवर्ष-हैमवत खंडगळु, उत्तरद तुदियल्लि ऐरावतखंड मत्तु भरतखंड - हीगॆ एळु खंडगळिवॆ. ई एळु खंडगळ स्थानवु ई कॆळगिनंतिवॆ: (1) हिमपत्पर्वतद दक्षिणभागदल्लि भरतखंड (2) हिमवत्पर्वतद उत्तर भागदल्लि हैमवत खंड (3) हेमकूटपर्वतद उत्तरदल्लि हरिवर्ष (4) निषधपर्वतद उत्तरदल्लि नीलपर्वतद उत्तरदल्लि मेरुपर्वतद सुत्तलू इलावृतखंड - इदरल्लि भदश्व अथवा रम्यक मत्तु केतुमाल खंडगळिवॆयॆंदू - ऒट्टु नवमखंडगळॆंदू हेळुत्तारॆ (5) नीलपर्वतद उत्तरदल्लि श्वेतवर्ष (6) श्वेतपर्वतद उत्तरदल्लि हैरण्यकवर्ष (7) शृंगवत्पर्वतद सुत्तलू इरुवुदु ऐरावतवर्ष.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1090,6 +1264,13 @@ Beyond Nila is (the Varsha called) Sweta, beyond Sweta is (the Varsha called) Hi
 <details><summary>Ganguli</summary>
 
 Thus, O king, is Earth covered with mountains.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! ईग हेळिरुव वर्षगळल्लि वासिसुववरु गुणगळल्लि, आयुष्प्रमाणगळल्लि, आरोग्यदल्लि, धर्म-काम-अर्थगळल्लि उत्तरोत्तर समन्वितरु[^bmr_06_007_7_5]. महाराज! हीगॆ पृथ्वियु पर्वतगळिंद हॆणॆयल्पट्टिदॆ.
+
+[^bmr_06_007_7_5]: भारत वर्षदिंद प्रारंभिसि अनुक्रमवागि आ ऎल्ल खंडगळू उत्तरोत्तरवागि अतिशयिसुत्तवॆ. भारतदल्लि आयुःप्रमाणवु 120 वर्षगळादरॆ हैमवतखंडदल्लि साविर वर्षगळु. ई रीति ऒंदु खंडदिंद मुत्तॊंदु खंडक्कॆ आयुरारोग्य धर्मकामार्थगळु अधिकवागुत्ता होगुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1147,6 +1328,11 @@ The huge mountains of Hemakuta are otherwise called Kailasa.
 There, O king, Vaisravana passeth his time in joy with his Guhyakas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कैलास पर्वतद ऒंदु भागवागिरुव हेमकूटवॆंब दॊड्ड पर्वतदल्लि राजा वैश्रवणनु गुह्यकरॊंदिगॆ मोदिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हेमकूटस्तु सुमहान् कैलासो नाम पर्वतः।  
@@ -1175,6 +1361,11 @@ There, O king, Vaisravana passeth his time in joy with his Guhyakas.
 <details><summary>Ganguli</summary>
 
 Immediately to the north of Kailasa and near the mountains of Mainaka there is a huge and beautiful mountain called Manimaya endued with golden summits.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई कैलासदिंद उत्तरक्कॆ मैनाक पर्वतद कडॆ हिरण्यशृंगवॆंब अति दॊड्ड, दिव्य मणिमय गिरियिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1209,6 +1400,11 @@ Immediately to the north of Kailasa and near the mountains of Mainaka there is a
 Beside this mountain is a large, beautiful, crystal and delightful lake called Vindusaras with golden sands (on its beach). There king Bhagiratha, beholding Ganga (since) called after his own name, resided for many years. There may be seen innumerable sacrificial stakes made of gems, and Chaitya tree made of gold. It was there that he of a thousand eyes and great fame won (ascetic) success by performing sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदर मग्गुलल्लि महा दिव्यवाद, शुभ कांचनवालुकविदॆ. अल्लि बिंदुवॆंब हॆसरिन रम्य सरोवरदल्लि राजा भगीरथनु गंगॆ भागीरथियन्नु साक्षात्करिसि बहळष्टु वर्षगळु वासिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पार्श्वे महद् दिव्यं शुभ्रं काञ्चनवालुकम्।  
@@ -1241,6 +1437,11 @@ Beside this mountain is a large, beautiful, crystal and delightful lake called V
 There the Lord of all creatures, the eternal Creator of all the worlds, endued with supreme energy surrounded by his ghostly attendants, is adored.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिय नॆलवु हिरण्मयवु, यूपगळु मणिमयवु. अल्लि सहस्राक्षनु महायश इष्टिगळन्नु माडि सिद्धियन्नु पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यूपा मणिमयास्तत्र चैत्याश्चापि हिरण्मयाः ॥ ४४ ॥  
@@ -1271,6 +1472,11 @@ There the Lord of all creatures, the eternal Creator of all the worlds, endued w
 <details><summary>Ganguli</summary>
 
 There Nara and Narayana, Brahman, and Manu, and Sthanu as the fifth, are (ever present).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि सर्वलोकगळन्नू सृष्टिसि भूतपति, सनातननु तिग्मतेजस्सिनिंद आवृतनागि भूतगळल्लि समागतनागि उपासिसल्पडुत्तानॆ. अल्लि नर-नारायणरिब्बरु, ब्रह्म, मनु मत्तु ऐदनॆयवनागि स्थाणुवु इद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1306,6 +1512,11 @@ There Nara and Narayana, Brahman, and Manu, and Sthanu as the fifth, are (ever p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि त्रिपथगॆ देवियु मॊदलु प्रतिष्ठितळागिद्दळु. ब्रह्मलोकदिंद अवळु एळु धारॆगळागि – वस्वोकसारा नलिनी, पावनी, सरस्वती, जंबूनदी, सीता, गंगा मत्तु एळनॆयदागि सिंधु - कॆळगिळिदळॆंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1368,6 +1579,11 @@ And there the celestial stream Ganga having three currents, issuing out of the r
 It is there that sacrifices have been performed (by gods and Rishis) on a thousand occasions after the end of the Yuga (when creation begins).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळु अचिंत्यॆ, दिव्यसंकल्पॆ मत्तु प्रभुवु इल्लिये संविधाननागिरुवनु. इल्लि सहस्रयुगपर्यंतवागि सत्रगळिंद उपासनॆ नडॆयुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अचिन्त्या दिव्यसंकाशा प्रभोरेषैव संविधिः।  
@@ -1396,6 +1612,11 @@ It is there that sacrifices have been performed (by gods and Rishis) on a thousa
 <details><summary>Ganguli</summary>
 
 As regards the Saraswati, in some parts (of her course) she becometh visible and in some parts not so. This celestial sevenfold Ganga is widely known over the three worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सरस्वतियु अल्लल्लि काणुत्ताळॆ मत्तु अदृष्यळागुत्ताळॆ. ई दिव्य सप्त गंगॆयरु मूरु लोकगळल्लि विश्रुतरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1429,6 +1650,11 @@ As regards the Saraswati, in some parts (of her course) she becometh visible and
 Rakshasas reside on Himavat, Guhyakas on Hemakuta, and serpents and Nagas on Nishadha, and ascetics on Gokarna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिमवत्पर्वतदल्लि राक्षसरु, हेमकूटदल्लि गुह्यकरु इरुवरु. निषध पर्वतदल्लि सर्परू, नागरू मत्तु गोकर्णरॆंब तपोधनरू इद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्षांसि वै हिमवति हेमकूटे तु गुह्यकाः।  
@@ -1453,6 +1679,11 @@ Rakshasas reside on Himavat, Guhyakas on Hemakuta, and serpents and Nagas on Nis
 <details><summary>Ganguli</summary>
 
 The Sweta mountains are said to be the abode of the celestial and the Asuras. The Gandharvas always reside on Nishadhas, and the regenerate Rishis on Nila. The mountains of Sringavat also are regarded as the resort of the celestials.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! महाराज! श्वेत पर्वतवन्नु देवासुरर गृहवॆंदु, निषध पर्वतवन्नु गंधर्वर गृहवॆंदू, नील पर्वतवन्नु ब्रह्मर्षिगळ गृहवॆंदू हेळुत्तारॆ. शृंग पर्वतदल्लि पितृगळु संचरिसिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1493,6 +1724,11 @@ The Sweta mountains are said to be the abode of the celestial and the Asuras. Th
 "'These then, O great king, are the seven Varshas of the world as they are divided. Diverse creatures, mobile and immobile, are placed in them all. Diverse kinds of prosperity, both providential and human, are noticeable in them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! इवे विभजनॆगॊंडिरुव एळु वर्षगळु. चलिसुव मत्तु अचलवागिरुववु इवुगळल्लि कूडिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येतानि महाराज सप्त वर्षाणि भागशः।  
@@ -1521,6 +1757,11 @@ The Sweta mountains are said to be the abode of the celestial and the Asuras. Th
 <details><summary>Ganguli</summary>
 
 They are incapable of being counted.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवुगळल्लि दैव-मानुषवाद बहुविधद लक्षणगळु काणुत्तवॆ. अवुगळन्नु ऎणिसुवुदु अशक्य. श्रद्धॆयुळ्ळवरु इदन्नु नंबुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1553,6 +1794,11 @@ They are incapable of being counted.
 <details><summary>Ganguli</summary>
 
 Those desirous, however, of their own good believe (all this), I have now told thee of that delightful region (of land) of the form of a hare about which thou hadst asked me. At the extremities of that region are the two Varshas, viz., one on the north and the other on the south. Those two also have now been told to thee. Then again the two islands Naga-dwipa and Kasyapa-dwipa are the two ears of this region of the form of a hare.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! दिव्य शशाकृतियल्लिरुव इवुगळ कुरितु नीनु नन्नन्नु केळिदॆयष्टे? आ शशद ऎरडू पक्कगळल्लि, ऎड-बलगळल्लि, ऎरडु वर्षगळिवॆ. ई नागद्वीप मत्तु कश्यप द्वीपगळु आ मॊलद किविगळिद्दंतॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1596,6 +1842,11 @@ The beautiful mountains of Maleya, O king, having rocks like plates of copper, f
 [^g6_6_6_4_n1]: The correct reading is Gatimanti. Many of the Bengal texts incorrectly read matimanti, which is unmeaning.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ताम्रवर्णद श्रीमान् मलयपर्वतवु मॊलद आकारदल्लिरुव द्वीपद शिरदंतिरुव ऎरडनॆयदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताम्रपर्णः शिरो राजञ्छ्रीमान् मलयपर्वतः।  
@@ -1605,6 +1856,11 @@ The beautiful mountains of Maleya, O king, having rocks like plates of copper, f
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! ताम्रवर्णके वृक्षों और पत्रोंसे सुशोभित श्रीमान् मलयपर्वत ही इसका सिर है। इस प्रकार यह सुदर्शनद्वीपका दूसरा भाग खरगोशके आकारमें दृष्टिगोचर होता है॥५६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि जंबूखंडविनिर्माण पर्वदल्लि भूम्यादिपरिमाणविवरण ऎन्नुव एळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

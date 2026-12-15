@@ -14,6 +14,11 @@ title_full = "204 धुन्धुकी तपस्या और वरप�
 
 धुन्धुकी तपस्या और वरप्राप्ति, कुवलाश्वद्वारा धुन्धुका वध और देवताओंका कुवलाश्वको वर देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मधु-कैटभर मग धुंधुवु ब्रह्मनिंद वरवन्नु पडॆदुदु (1-9). नारायणन तेजस्सिनिंद बलगॊंड कुवलाश्वनु धुंधुवन्नु संहरिसलु हॊरटिदुदु (10-21). धुंधुवन्नु संहरिसि कुवलाश्वनु धुंधुमारनादुदु (22-39).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "204 धुन्धुकी तपस्या और वरप�
 <details><summary>Ganguli</summary>
 
 "Markandeya said, 'The illustrious Dhundhu, O king, was the son of Madhu and Kaitabha, and possessed of great energy and prowess, he underwent ascetic penances of great austerity and he stood erect on one leg and reduced his body to a mass of only veins and arteries, and Brahma, gratified with him, gave him a boon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “महाध्युति धुंधु ऎंब हॆसरिनवर आ महातेजस्विगळ मग. आ महावीर्यपराक्रमियु महा तपस्सन्नु तपिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _मार्कण्डेयजी कहते हैं—_ महारा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धमनिगळु मात्र काणुवष्टु कृशनाद अवनु ऒंदे कालिन मेलॆ निंतुकॊंडिद्दनु. प्रीतनागि ब्रह्मनु अवनिगॆ वरवन्नु कॊट्टनु. आ प्रभुवु ई वरवन्नु बेडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिष्ठदेकपादेन कृशो धमनिसंततः ।  
@@ -84,6 +99,11 @@ _मार्कण्डेयजी कहते हैं—_ महारा
 And the boon he had asked of the lord Prajapati was in these words, 'Let no one among the gods, the Danavas, the Rakshas, the Snakes, the Gandharvas and the Rakshasas be capable of slaying me. Even this is the boon that I ask of thee.' And the Grandsire replied unto him saying, 'Let it be as thou wishest. Go thy way.' And thus addressed by the Grandsire, the Danava placed the feet of the Deity on his head and having thus touched with reverence the Deity's feet he went away and possessed of mighty energy and prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“देव, दानव, यक्ष, सर्प, गंधर्व, राक्षसरिगॆ नानु अवध्यनागलि. इदे नानु केळुव वर.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवदानवयक्षाणां सर्पगन्धर्वरक्षसाम् ।  
@@ -104,6 +124,11 @@ And the boon he had asked of the lord Prajapati was in these words, 'Let no one 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“हागॆये आगुत्तदॆ! होगु!” ऎंदु पितामहनु अवनिगॆ हेळिदनु. इदन्नु केळिद अवनु अवन पादगळिगॆ तलॆयन्निरिसि होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं भवतु गच्छेति तमुवाच पितामहः।  
@@ -123,6 +148,11 @@ And the boon he had asked of the lord Prajapati was in these words, 'Let no one 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ वरवन्नु पडॆदु महावीर्यपराक्रमि धुंधुवु पितृगळ वधॆयन्नु नॆनपिसिकॊंडु विष्णुविगॆ उपद्रविसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +177,11 @@ And the boon he had asked of the lord Prajapati was in these words, 'Let no one 
 <details><summary>Ganguli</summary>
 
 Dhundhu, having obtained the boon hastily approached Vishnu remembering the death of his father at the hands of that Deity, and the wrathful Dhundhu having vanquished the gods with the Gandharvas began to distress all the celestials with Vishnu at their head.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ अमर्षण धुंधुवु देव-गंधर्वरन्नु जयिसि ऎल्ल देवतॆगळन्नू विष्णुवन्नू चॆन्नागि बाधिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -174,6 +209,11 @@ Dhundhu, having obtained the boon hastily approached Vishnu remembering the deat
 <details><summary>Ganguli</summary>
 
 And at last O bull of the Bharata race, that wicked souled Asura arriving at a sea of sands known by the name of Ujjalaka, began to distress to the utmost of his might the asylum of Utanka.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! प्रभो! उज्जानकवॆंदु प्रसिद्धवाद मरळिन समुद्रक्कॆ होगि, आ प्रदेशदल्लिरुव उत्तंकन आ आश्रमवन्नु परम शक्तियिंद बाधिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -206,6 +246,11 @@ And at last O bull of the Bharata race, that wicked souled Asura arriving at a s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि भूमिय ऒळगॆ होगि, मरळिनल्लि भीमपराक्रमि, मधु-कैटभर पुत्र धुंधुवु, तपोबलवन्नाश्रयिसि लोकविनाशक्कागि उत्तंकन आश्रमद बळि बॆंकियन्नु उसिराडुत्ता मलगिकॊंडिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +314,11 @@ And endued with fierce energy, Dhundhu, the son of Madhu and Kaitabha, lay in hi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदे समयदल्लि नरपति अरिमर्दन कुवलाश्वनु सेवक, बल वाहनगळिंद कूडिदवनागि इप्पत्तॊंदु साविर बलशालि पुत्ररॊंदिगॆ धुंधुविन वासस्थळक्कॆ हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रैरेकविंशत्या पुत्राणामरिमर्दनः ।  
@@ -300,6 +350,11 @@ And endued with fierce energy, Dhundhu, the son of Madhu and Kaitabha, lay in hi
 And the gods began to shower upon him celestial flowers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग प्रभु भगवान् विष्णुवु उत्तंकन नियोगदंतॆ लोकगळ हितवन्नु बयसि तेजस्सिनिंद अवरल्लि आवेशगॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमाविशत् ततो विष्णुर्भगवांस्तेजसा प्रभुः।  
@@ -319,6 +374,11 @@ And the gods began to shower upon him celestial flowers.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ दुर्धर्षरु हॊरडुवाग दिवियल्लि ई श्रीमान् नृपसुतनु धुंधुमारनागुत्तानॆ ऎंदु महा शब्धवुंटायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -345,6 +405,11 @@ And the gods began to shower upon him celestial flowers.
 And the celestial kettle drums began to sound their music although none played upon them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु दिव्य पुष्पगळन्नु ऎल्लॆडॆयू चॆल्लिदरु. देवदुंदुभिगळन्ने अवरु मॊळगिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्यैश्च पुष्पैस्तं देवाः समन्तात् पर्यवारयन्।  
@@ -364,6 +429,11 @@ And the celestial kettle drums began to sound their music although none played u
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ धीमंतन प्रयाणदल्लि शीतल गाळियु बीसितु. सुरेश्वरनु मळॆसुरिसि नॆलवन्नु धूळिल्लदंतॆ माडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -388,6 +458,11 @@ And the celestial kettle drums began to sound their music although none played u
 <details><summary>Ganguli</summary>
 
 And during the march of that wise one, cool breezes began to blow and the chief of the celestials poured gentle showers wetting the dust on the roads and, O Yudhishthira, the cars of the celestials could be seen high over the spot where the mighty Asura Dhundhu was.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! महासुर धुंधुविरुवल्लि अंतरिक्षदल्लि देवतॆगळ विमानगळु कंडुबंदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -415,6 +490,11 @@ And during the march of that wise one, cool breezes began to blow and the chief 
 The gods and Gandharvas and great Rishis urged by curiosity, came there to behold the encounter between Dhundhu and Kuvalaswa and, O thou of the Kuru race, filled by Narayana with his own energy, king Kuvalaswa, aided by his sons, soon surrounded that sea of sands and the king ordered that wilderness to be excavated and after the king's sons had excavated that sea of sands for seven days, they could see the mighty Asura Dhundhu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुवलाश्व मत्तु धुंधुविन युद्धवन्नु नोडलु कुतूहलगॊंड महर्षिगळु देव-गंधर्वरॊडनॆ सेरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुवलाश्वस्य धुन्धोश्च युद्धकौतूहलान्विताः ।  
@@ -435,6 +515,11 @@ The gods and Gandharvas and great Rishis urged by curiosity, came there to behol
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! नारायणन तेजस्सिनिंद बलगॊंड नृपतियु तन्न पुत्ररॊंदिगॆ ऎल्ल दिक्कुगळिंदलू क्षिप्रवागि मुंदुवरॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -462,6 +547,11 @@ The gods and Gandharvas and great Rishis urged by curiosity, came there to behol
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुवलाश्वनु मरळिन राशियन्नु अगॆयिसिदनु. आ मरळिन राशियन्नु एळु दिवसगळु अगॆद नंतर कुवलाश्वन पुत्ररु महाबलि धुंधुवन्नु कंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -494,6 +584,11 @@ The gods and Gandharvas and great Rishis urged by curiosity, came there to behol
 And, O bull of the Bharata race, the huge body of that Asura lay within those sands, effulgent in its own energy like the Sun himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मरळिनॊळगिद्द अवन महाकायवु घोरवागित्तु. भरतर्षभ! सूर्यन तेजस्सिनंतॆ बॆळगुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसीद् घोरं वपुस्तस्य बालुकान्तर्हितं महत् ॥ २१ ॥  
@@ -519,6 +614,11 @@ And, O bull of the Bharata race, the huge body of that Asura lay within those sa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! राजशार्दूल! अल्लि धुंधुवु पश्चिम दिक्कन्नु मुच्चि कालानलनंतॆ बॆळगि मलगिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -554,6 +654,13 @@ And, O bull of the Bharata race, the huge body of that Asura lay within those sa
 And Dhundhu, O king, was lying covering the western region of the desert and surrounded on all sides by the sons of Kuvalaswa, the Danava was assaulted with sharp-pointed shafts and maces and heavy and short clubs and axes and clubs, with iron spikes and darts and bright and keen-edged swords, and thus assaulted, the mighty Danava rose from his recumbent posture in wrath.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुवलाश्वन पुत्ररु ऎल्लकडॆयिंद सुत्तुवरॆदु, तीक्ष्ण शरगळिंद, गदॆगळिंद मत्तु मुसल, पट्टिश, परिघ, प्रास, हरित विमल खड्गगळिंद अवनन्नु तिविदरु.
+
+हीगॆ पॆट्टु तिंद आ महाबलनु संक्रुद्दनागि मेलॆद्दु कोपदिंद विविध शस्त्रगळन्नु भक्षिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुवलाश्वस्य पुत्रैस्तु सर्वतः परिवारितः ॥ २३ ॥  
@@ -587,6 +694,11 @@ And Dhundhu, O king, was lying covering the western region of the desert and sur
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बायियिंद संवर्तकन समनाद बॆंकियन्नु कारुत्ता, अदर तेजस्सिनिंद अवनु नृपतिय ऎल्ल मक्कळन्नू सुट्टुहाकिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आस्याद् वमन् पावकं स संवर्तकसमं तदा।  
@@ -611,6 +723,11 @@ And Dhundhu, O king, was lying covering the western region of the desert and sur
 <details><summary>Ganguli</summary>
 
 And enraged, the Asura began to swallow those various weapons that were hurled at him and he vomited from his mouth fiery flames like unto those of the fire called Samvarta that appeareth at the end of the Yuga and by those flames of his, the Asura consumed all the sons of the king and, O tiger among men, like the Lord Kapila of old consuming the sons of king Sagara, the infuriated Asura overwhelming the triple world with the flames vomited from his mouth, achieved that wonderful feat in a moment.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजशार्दूल! मुखदिंद हुट्टिद अग्नियिंद लोकगळन्नु कॊनॆगॊळिसुवनो ऎंबंतॆ कृद्धनागि, हिंदॆ प्रभु कपिलनु कृद्धनागि सगरन मक्कळन्नु सुट्टंतॆ, क्षणार्धदल्लि अवरन्नु सुट्टु अद्भुतवन्नॆसगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -646,6 +763,11 @@ And enraged, the Asura began to swallow those various weapons that were hurled a
 And, O thou best of the Bharatas, when all those sons of king Kuvalaswa were consumed by the fire emitted by the Asura in wrath, the monarch, possessed as he was of mighty energy, then approached the Danava who, like unto a second Kumbhakarna of mighty energy, had come to the encounter after waking from his slumbers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! अवरु क्रोधाग्नियल्लि सुट्टुहोगलु, महातेजस्वि महीपति कुवलाश्वनु कुंभकर्णनंतॆ बॆळॆदिद्द आ महात्मनन्नु ऎदुरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषु क्रोधाग्निदग्धेषु तदा भरतसत्तम ॥ २८ ॥  
@@ -677,6 +799,11 @@ And, O thou best of the Bharatas, when all those sons of king Kuvalaswa were con
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! अवन देहदिंद बहळष्टु नीरु हरियितु. राज नृपनिंद हरिद आ नीरिन राशियु आ तेजस्सन्नु कुडियितु. आ योगियु योगद नीरिनिंद आ बॆंकियन्नु आरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -710,6 +837,11 @@ And, O thou best of the Bharatas, when all those sons of king Kuvalaswa were con
 <details><summary>Ganguli</summary>
 
 From the body of the king, O monarch, then began to flow a mighty and copious stream of water and that stream soon extinguished, O king, the fiery flames emitted by the Asura.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! आग राजनु सर्वलोकभयवन्नु निवारिसलु ब्रह्मास्त्रदिंद आ क्रूरपराक्रमि दैत्यनन्नु सुट्टुहाकिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -747,6 +879,11 @@ From the body of the king, O monarch, then began to flow a mighty and copious st
 And, O great king, the royal Kuvalaswa, filled with Yoga force, having extinguished those flames by the water that issued from his body, consumed that Daitya of wicked prowess with the celebrated weapon called Brahma for relieving the triple world of its fears, and the royal sage Kuvalaswa, having consumed that great Asura, that foe of the celestials and slayer of all enemies, by means of that weapon became like unto a second chief of the triple world and the high-souled king Kuvalaswa having slain the the Asura Dhundhu, became from that time known by the name of Dhundhumara and from that time he came to be regarded as invincible in battle, and the gods and the great Rishis who had come to witness that encounter were so far gratified with him that they addressed him saying, 'Ask thou a boon of us!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ सुरशत्रु, अमित्रघ्न, इन्नॊब्ब त्रिलोकेशनंतिरुव महासुरनन्नु अस्त्रदिंद सुट्टिदुदरिंद राजर्षि कुवलाश्वनु धुंधुमार ऎंब हॆसरिनिंद ख्यातनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धुन्धोर्वधात् तदा राजा कुवलाश्वो महामनाः ॥ ३३ ॥  
@@ -773,6 +910,11 @@ And, O great king, the royal Kuvalaswa, filled with Yoga force, having extinguis
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मुदितरागि सर्व महर्षिगळ सहित त्रिदशरु अवनिगॆ वरवन्नु केळिको ऎंदु हेळिदरु. आग अतीव मुदितनाद राजनु अंजलीबद्दनागि हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -810,6 +952,11 @@ And thus solicited by the gods, the king bowed to them and filled with joy, the 
 Let me be invincible as regards all foes! Let there be friendship between myself and Vishnu! Let me have no ill-feeling towards any creature! Let my heart always turn to virtue!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नानु द्विजाग्ररिगॆ वित्तवन्नु कॊडुवंथवनागलि, शत्रुगळिगॆ दुर्जयनागलि, विष्णुविनॊंदिगॆ नन्न सख्यवु इरलि, भूतगळिगॆ एनू द्रोहवन्नॆसगदे इरलि. सततवू धर्मदल्लि संतोषहॊंदुववनागलि, मत्तु स्वर्गवासवु अक्षयवागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दद्यां वित्तं द्विजाग्र्येभ्यः शत्रूणां चापि दुर्जयः।  
@@ -835,6 +982,11 @@ Let me be invincible as regards all foes! Let there be friendship between myself
 And let me (finally) dwell in heaven for ever!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“हागॆये आगलि” ऎंदु देवतॆगळु, ऋषिगळु, गंधर्वरु मत्तु धीमत उत्तंकनू सेरि, प्रीतियिंद राजनिगॆ उत्तरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मे रतिश्च सततं स्वर्गे वासस्तथाक्षयः।  
@@ -858,6 +1010,11 @@ And let me (finally) dwell in heaven for ever!'
 <details><summary>Ganguli</summary>
 
 And the gods and the Rishis and Utanka, hearing this were exceedingly gratified and all of them said, 'Let it be as thou wishest!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनिगॆ विविध आशीर्वादगळन्नित्तु देवतॆगळू महर्षिगळू तम्म तम्म स्थानगळिगॆ तॆरळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -911,6 +1068,11 @@ And, O king, having also blessed him with many other speeches, the gods and the 
 And, O Yudhishthira, after the slaughter of all his sons, king Kuvalaswa had still three sons left, and, O thou of the Bharata race, they were called Dridaswa and Kapilaswa and Chandraswa. It is from them, O king, that the illustrious line of kings belonging to Ikshvaku's race, all possessed of immeasurable prowess, hath sprung.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! भारत! राजन्! अवनिगॆ मूवरु शिष्ठराद पुत्ररादरु - दृढाश्व, कपिलाश्व मत्तु चंद्राश्व. अवरिंद महात्म इक्ष्वाकुगळ परंपरॆयु मुंदुवरॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृढाश्वः कपिलाश्वश्च चन्द्राश्वश्चैव भारत।  
@@ -946,6 +1108,11 @@ And, O Yudhishthira, after the slaughter of all his sons, king Kuvalaswa had sti
 "I have now told thee all that thou hadst asked me, viz., all about that person in consequence of whose act the story of Dhundhu's death hath become famous. He that listeneth to this holy history connected with the glory of Vishnu, becometh virtuous and obtaineth children. By listening to this story on particular lunations, one becometh blessed with long life and great good fortune.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आ मधु-कैटभर मग महावीर्य दैत्य धुंधुवु सत्तम कुवलाश्वनिंद हतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स निहतस्तेन कुवलाश्वेन सत्तम ॥ ४१ ॥  
@@ -975,6 +1142,13 @@ And, O Yudhishthira, after the slaughter of all his sons, king Kuvalaswa had sti
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अंदिनिंद गुणसंयुक्त नृपति कुवलाश्वनादरो धुंधुमारनॆंब हॆसरिनिंद प्रसिद्धनादनु.
+
+हीगॆ नीनु केळिद यार कर्मदिंद प्रथितवागिदॆयो आ धुंधुमारन उपाख्यानवन्नु निनगॆ हेळिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1010,6 +1184,13 @@ And, O Yudhishthira, after the slaughter of all his sons, king Kuvalaswa had sti
 And freed from every anxiety one ceaseth to have any fear of diseases."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारु, विष्णुविन कीर्तनॆयिरुव, ई पुण्यकथॆयन्नु केळुत्तारो आ नरनु धर्मात्मनू पुत्रवंतनू आगुत्तानॆ.
+
+पर्वगळल्लि केळुववनु धृतिवंतनू आयुष्मंतनू आगुत्तानॆ. व्याधिभय यावुदन्नू हॊंददे विगतज्वरनागुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं तु पुण्यमाख्यानं विष्णोः समनुकीर्तनम् ॥ ४४ ॥  
@@ -1021,6 +1202,11 @@ And freed from every anxiety one ceaseth to have any fear of diseases."
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो मनुष्य भगवान् विष्णुके कीर्तनरूप इस पवित्र उपाख्यानको सुनता है वह धर्मात्मा और पुत्रवान् होता है। जो पर्वोंपर इस कथाको सुनता है वह दीर्घायु तथा ऐश्वर्यशाली होता है। उसे रोग आदिका कुछ भी भय नहीं होता। उसकी सारी चिन्ताएँ दूर हो जाती हैं॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि मार्कंडेयसमस्यापर्वदल्लि धुंधुमारोपाख्यानदल्लि नूरातॊंभत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

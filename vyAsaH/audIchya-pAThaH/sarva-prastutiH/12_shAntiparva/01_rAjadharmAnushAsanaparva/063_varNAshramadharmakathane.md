@@ -36,6 +36,11 @@ title_full = "063 वर्णाश्रमधर्मका वर्णन 
 "Bhishma said, 'Drawing the bow-string, destruction of foes, agriculture, trade, tending cattle, and serving others for wealth, these are improper for a Brahmana. An intelligent Brahmana, leading a domestic mode of life, should duly perform the six Vedic acts. The retirement of a Brahmana into the woods, after having duly discharged all the duties of the domestic mode of life, is applauded.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “धनुस्सन्नु सॆळॆयुवुदु, शत्रुगळन्नु संहरिसुवुदु, कृषि, वाणिज्य, पशुपालनॆ, संपत्तिगागि इतरर शुश्रूषॆमाडुवुदु इवुगळु द्विजनिगॆ परम अकार्यगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्याकर्षणं शत्रुनिबर्हणं च  
@@ -68,6 +73,11 @@ _भीष्मजी कहते हैं—_ राजन्! धनुष�
 A Brahmana should avoid service of the king, wealth obtained by agriculture, sustenance derived from trade, all kinds of crooked behaviour, companionship with any but his wedded wives, and usury.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गृहस्थनागिरुवाग ब्राह्मणनु आरु ब्रह्मकर्मगळल्लि तॊडगिरबेकु. गृहस्थाश्रमदल्लि कृतकृत्यनाद नंतर अरण्यदल्लि वानप्रस्थाश्रमवन्ननुसरिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सेव्यं तु ब्रह्म षट्कर्म गृहस्थेन मनीषिणा।  
@@ -87,6 +97,11 @@ A Brahmana should avoid service of the king, wealth obtained by agriculture, sus
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु राजसेवॆ, कृषियिंद संपादनॆ, वाणिज्यदिंद जीवन, कुटिलतॆ, व्यभिचारिणियॊंदिगॆ सहवास मत्तु बड्डी हणदिंद जीविसुवुदु – इवुगळन्नु वर्जिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -115,6 +130,11 @@ A Brahmana should avoid service of the king, wealth obtained by agriculture, sus
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! दुश्चरितनू, धर्महीननू, चाडिकोरनू, कॆळजातियवळन्नु मदुवॆयागिरुववनू, नर्तकनू, राजसेवकनू मत्तु ब्राह्मणरिगॆ विरोधवाद कर्मगळन्नु माडुववनू अवनु ब्राह्मणनागिद्दरू शूद्रनंतॆये!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूद्रो राजन् भवति ब्रह्मबन्धु-  
@@ -142,6 +162,11 @@ A Brahmana should avoid service of the king, wealth obtained by agriculture, sus
 <details><summary>Ganguli</summary>
 
 That wretched Brahmana who falls away from his duties and whose behaviour becomes wicked, becomes, O king, a Sudra. The Brahmana who weds a Sudra woman, who becomes vile in conduct or a dancer or a village servant or does other improper acts, becomes a Sudra. Whether he recites the Vedas or not, O king, if he does such improper acts, he becomes equal to a Sudra and on occasions of feeding he should be assigned a place amongst Sudras. Such Brahmanas become equal to Sudras, O king, and should be discarded on occasions of worshipping the Gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! इंथवरु वेदगळन्नु जपिसलि अथवा जपिसदिरलि; अवरु शूद्रसमरागुत्तारॆ. भोजनदल्लि दासरन्नु हेगो हागॆ राजन्! ई शूद्रसमानरन्नु देवकार्यगळल्लि वर्जिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -179,6 +204,11 @@ That wretched Brahmana who falls away from his duties and whose behaviour become
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! तिन्नुवुदरल्लि मर्यादॆये इरद, क्रूरवृत्तिमाडुव, हिंसात्मकनाद, धर्मवन्नु त्यजिसि तन्नदे वृत्तियल्लि निरतनागिरुव ब्राह्मणनन्नु हव्यकव्यगळल्लि आह्वानिसिदरॆ मत्तु अंथह ब्राह्मणनिगॆ दानगळन्नु नीडिदरॆ अवुगळन्नु माडिदरू माडिदंतॆ आगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्मर्यादे चाशुचौ क्रूरवृत्तौ  
@@ -203,6 +233,11 @@ That wretched Brahmana who falls away from his duties and whose behaviour become
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आदुदरिंद ब्राह्मणनिगॆ इंद्रिय निग्रह, शौच, सरळतॆ, इवुगळे धर्मगळॆंदु विहितवागिवॆ. हागॆये नाल्कु आश्रम धर्मगळू ब्राह्मणनिगॆ विहितवागिरुत्तवॆ. एकॆंदरॆ ऎल्लरिगिंतलू मॊदलु ब्राह्मणन सृष्टियागिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् धर्मो विहितो ब्राह्मणस्य  
@@ -226,6 +261,11 @@ That wretched Brahmana who falls away from his duties and whose behaviour become
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळन्नु संयमगळल्लिट्टुकॊंडिरुव, सोमवन्नु कुडिदिरुव, आर्यशील, अनुकंपवुळ्ळ, सर्ववन्नू सहिसिकॊळ्ळुव, आसॆगळन्निट्टुकॊंडिरद, निष्कपटि, मृदु, अहिंसात्म, क्षमावंतनु मात्र विप्रनु. इतररु पापकर्मिगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -257,6 +297,11 @@ That wretched Brahmana who falls away from his duties and whose behaviour become
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडुपुत्र! राजन्! लोकदल्लि धर्म-अर्थ-कामगळन्नु अरसुव ऎल्लरू शूद्र, वैश्य मत्तु राजनन्नु संश्रयिसुत्तारॆ. आदुदरिंद याव वर्णदवरु मोक्षधर्मदल्लि आसक्तरागिरुवुदिल्लवो अवरिगॆ विष्णुवु उपदेशिसलु इच्छिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूद्रं वैश्यं राजपुत्रं च राजन्-  
@@ -286,6 +331,11 @@ That wretched Brahmana who falls away from his duties and whose behaviour become
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ इदु हीगागदिद्दरॆ ई लोकदल्लि मत्तु सर्व लोकगळल्लि चातुर्वर्णगळू, वेदवादगळू, ऎल्ल यज्ञगळू, सर्वलोकक्रियॆगळू इरुत्तिरलिल्ल. यारू आश्रमधर्मगळल्लियू इरुत्तिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -320,6 +370,11 @@ That wretched Brahmana who falls away from his duties and whose behaviour become
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! ब्राह्मण-वैश्य-शूद्र ई मूरु वर्णदवरु तम्म तम्म आश्रमधर्मगळन्नु पालिसबेकॆंदु बयसुवुदादरॆ आश्रमगळिगॆ हेळल्पट्टिरुव धर्मगळ कुरितु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्च त्रयाणां वर्णानामिच्छेदाश्रमसेवनम् ।  
@@ -346,6 +401,11 @@ That wretched Brahmana who falls away from his duties and whose behaviour become
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जगतीपते! सेवॆगळन्नु माडि कृतकृत्यनाद, संतानकर्मगळन्नु पूरैसिद, दशधर्मगळल्लि इतररॊंदिगॆ हॆच्चु अंतरवन्निट्टुकॊंडिरद शूद्रनु राजन अनुमतियन्नु पडॆदु संन्यासवन्नु बिट्टु वानप्रस्थाश्रमवन्नु स्वीकरिसबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +446,11 @@ That wretched Brahmana who falls away from his duties and whose behaviour become
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! हागॆये वैश्यन मत्तु राजपुत्रन धर्मचारिगळिगॆ कूड संन्यासाश्रमवन्नु हेळिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भैक्ष्यचर्यां ततः प्राहुस्तस्य तद्धर्मचारिणः।  
@@ -410,6 +475,11 @@ That wretched Brahmana who falls away from his duties and whose behaviour become
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परिश्रमगळिंद कृतकृत्यनाद मत्तु वयोवृद्धनाद वैश्यनु राजन अनुमतियन्नु पडॆदु राजर वानप्रस्थाश्रम मंडलवन्नु सेरबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +522,11 @@ Whatever presents of food dedicated to the gods and the Pitris are made unto Bra
 Having studied the Vedas duly and the treatises on the duties of kings, O sinless one, having begotten children and performed other acts of a like nature, having quaffed the Soma and ruled over and protected all his subjects righteously, O foremost of speakers, having performed the Rajasuya, the horse sacrifice, and other great sacrifices, having invited learned Brahmanas for reciting the scriptures and made presents unto them according to their desires, having obtained victories small or great in battle, having placed on his throne the son of his loins or some Kshatriya of good birth for the protection of subjects, having worshipped the Pitris by performing with due rites the sacrifices laid down for honouring them, having attentively worshipped the gods by performing sacrifices and the Rishis by studying the Vedas, the Kshatriya, who in old age desires another mode of life, may, O king, adopt it by leaving that one which immediately precedes it, and by that means he is sure to obtain (ascetic) success. A Kshatriya, for leading the life of a Rishi, O king, may adopt the Bhikshu mode of life; but he should never do so for the sake of enjoying the pleasures of the world. Having left the domestic mode of life, he may adopt the life of mendicancy by begging, what would barely support his life. A life of mendicancy is not obligatory upon the three orders (viz. Kshatriyas, Vaisyas. and Sudras), O giver of profuse presents!
 
 Inasmuch, however, as they can adopt it if they choose, this mode of life, therefore, is open to the four orders. Amongst men, the highest duties are those which are practised by Kshatriyas. The whole world is subject to the might of their arms. All the duties, principal and subordinate, of the three other orders, are dependent (for their observance) upon the duties of the Kshatriya. The Vedas have declared this. Know that as the footprints of all other animals are engulfed in those of the elephant, even so all the duties of the other orders, under every circumstance, are engulfed, in those of the Kshatriya. Men conversant with the scriptures say that the duties of the other three orders afford small relief or protection, and produce small rewards. The learned have said that the duties of the Kshatriya afford great relief and produce great rewards.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! मातनाडुववरल्लि श्रेष्ठ! पांडव! क्षत्रियर्षभ! राजन्! धर्मपूर्वकवागि वेदगळन्नू राजशास्त्रगळन्नू कलितु, संतानादि कर्मगळन्नु पूरैसि, सोमवन्नु सेविसि, धर्मदिंद प्रजॆगळॆल्लरन्नू पालिसि, वेदगळल्लि हेळिरुवंतॆ राजसूय-अश्वमेधवे मॊदलाद मुख्य यज्ञगळन्नु द्विजरिगॆ दक्षिणॆगळन्नित्तु पूरैसि, स्वल्प अथवा अधिक संग्रामगळल्लि विजयियागि, प्रजापालनॆगागि राज्यदल्लि मगनन्नु अथवा अन्य गोत्रद प्रशस्त क्षत्रियनन्नु स्थापिसि, प्रयत्नपट्टु यथाविधि यज्ञगळन्नु रचिसि पितृगळन्नू, देवतॆगळन्नू मत्तु ऋषिगळन्नू अर्चिसि, अंत्यकालवु संप्राप्तवादाग आश्रमांतरवाद वानप्रस्थवन्नु स्वीकरिसिदरॆ अंथह क्षत्रियनु क्रमानुबद्धवागि आश्रमधर्मगळन्नु स्वीकरिसिदवनागि सिद्धियन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -500,6 +575,11 @@ Inasmuch, however, as they can adopt it if they choose, this mode of life, there
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! हीगॆ राजर्षियादवनु गृहस्थधर्मवन्नु त्यागमाडिदरू जीवन निर्वहणॆगागि भिक्षॆयन्ने माडबेकु. इतरर सेवॆयन्नु माडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजर्षित्वेन राजेन्द्र भैक्ष्यचर्यां न सेवया।  
@@ -528,6 +608,11 @@ Inasmuch, however, as they can adopt it if they choose, this mode of life, there
 <details><summary>Ganguli</summary>
 
 All duties have kingly duties for their foremost. All the orders are protected by them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! राजशार्दूल! ई ऐष्ठिक कर्मवु मूरु वर्णदवरिगॆ मात्र सीमितवागिल्ल. नाल्कू वर्णदवरिगू ई वानप्रस्थाश्रमवन्नु हेळिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -562,6 +647,11 @@ All duties have kingly duties for their foremost. All the orders are protected b
 Every kind of renunciation occurs in kingly duties, O monarch, and renunciation has been said to be in eternal virtue and the foremost of all. If the science of chastisement disappears, the Vedas will disappear. All those scriptures also that inculcate the duties of men become lost. Indeed, if these ancient duties belonging to the Kshatriyas be abandoned, all the duties in respect of all the modes of life, become lost.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बाहुबलवन्नाश्रयिसिरुव ई क्षत्रिय धर्मवु सर्वमानवर सेवॆगैयुवुदरिंद लोकश्रेष्ठवादुदु. ब्राह्मण-वैश्य-शूद्र ई मूरु वर्णदवर सर्व धर्म-उपधर्मगळू राजधर्मदिंदले संरक्षिसल्पडुवुदु ऎंदु वेदगळिंद केळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाह्वायत्तं क्षत्रियैर्मानवानां  
@@ -590,6 +680,11 @@ Every kind of renunciation occurs in kingly duties, O monarch, and renunciation 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आनॆय पदचिह्नॆयल्लि इतर ऎल्ल प्राणिगळ हॆज्जॆगळ गुरुतुगळू हेगॆ लीनवागिबिडुत्तवॆयो हागॆ ऎल्ल धर्मगळू मत्त अवुगळ ऎल्ल अवस्थॆ-भेदगळू राजधर्मदल्लि लीनवागिबिडुत्तवॆ ऎंदु तिळि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -626,6 +721,11 @@ Every kind of renunciation occurs in kingly duties, O monarch, and renunciation 
 All kinds of renunciation are seen in kingly duties: all kinds or initiation occur in them;
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अन्य धर्मगळ आश्रयवु अल्पफलगळन्नु नीडुत्तवॆ ऎंदु धर्मविद मनुष्यरु हेळुत्तारॆ. क्षात्रधर्मक्किंतलू महाश्रय नीडुव मत्तु बहुकल्याणरूपवाद इतर धर्मविल्ल ऎंदु आर्यरु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अल्पाश्रयानल्पफलान् वदन्ति  
@@ -649,6 +749,11 @@ All kinds of renunciation are seen in kingly duties: all kinds or initiation occ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वधर्मगळल्लि राजधर्मवे प्रधानवादुदु. ऎल्ल धर्मगळ पालनॆयू राजधर्मदिंद नडॆयुत्तदॆ. राजन्! राजधर्मदल्लि सर्व त्यागगळू ऒळगॊंडिवॆ मत्तु त्यागवे पुराण मत्तु अग्र धर्मवॆंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -684,6 +789,11 @@ All kinds of renunciation are seen in kingly duties: all kinds or initiation occ
 all kinds of learning are connected with them; and all kinds of worldly behaviour enter into them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दंडनीतियु नाशवागलु मूरु वेदगळू पाताळदल्लि मुळुगिकॊळ्ळुत्तवॆ. सर्व धर्मगळू नाशगॊळ्ळुत्तवॆ. सनातनवाद क्षत्रियर राजधर्मवु इल्लवादरॆ सर्व आश्रम धर्मगळू नाशगॊंडंतॆये.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मज्जेत् त्रयी दण्डनीतौ हतायां  
@@ -707,6 +817,11 @@ all kinds of learning are connected with them; and all kinds of worldly behaviou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्व त्यागगळू राजधर्मदल्लि काणुत्तवॆ. सर्व दीक्षॆगळु राजधर्मदल्लिदॆ ऎंदु हेळिदॆ. सर्व योगगळू राजधर्मदल्लिवॆयॆंदु हेळिदॆ. सर्व लोकगळू राजधर्मदल्लि सेरिकॊंडिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -737,6 +852,11 @@ all kinds of learning are connected with them; and all kinds of worldly behaviou
 As animals, if slaughtered by the vulgar, become the means of destroying the virtue and the religious acts of the slaughterers, even so all other duties, if deprived of the protection given by kingly duties, become liable to attack and destruction, and men, full of anxiety, disregard the practices laid down for them.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रकृतियल्लि जीविगळु वधिसल्पडुवाग धर्माश्रितरु हेगॆ पीडॆगॊळगागुत्तारो हागॆ राजधर्मविल्लद सर्वावस्थॆय सर्व स्वधर्मगळू पीडॆगॊळगागुत्तवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा जीवाः प्राकृतैर्वध्यमाना  
@@ -748,6 +868,11 @@ As animals, if slaughtered by the vulgar, become the means of destroying the vir
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 व्याध आदि नीच प्रकृतिके मनुष्योंद्वारा मारे जाते हुए पशु-पक्षी आदि जीव जिस प्रकार घातकके धर्मका विनाश करनेवाले होते हैं, उसी प्रकार धर्मात्मा पुरुष यदि राजधर्मसे रहित हो जायँ तो धर्मका अनुसंधान करते हुए भी वे चोर-डाकुओंके उत्पातसे स्वधर्मके प्रति आदरका भाव नहीं रख पाते हैं और इस प्रकार जगत्‌की हानिमें कारण बन जाते हैं (अतः राजधर्म सबसे श्रेष्ठ है)॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि वर्णाश्रमधर्मकथन ऎन्नुव अरवत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

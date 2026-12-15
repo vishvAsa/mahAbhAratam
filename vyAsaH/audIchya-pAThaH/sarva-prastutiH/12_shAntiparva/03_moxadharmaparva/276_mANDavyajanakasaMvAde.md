@@ -14,6 +14,11 @@ title_full = "276 तृष्णाके परित्यागके वि
 
 तृष्णाके परित्यागके विषयमें माण्डव्य मुनि और जनकका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तृष्णॆयन्नु त्यजिसुव विषयदल्लि मांडव्य मुनि-जनकर नडुविन संवाद (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "276 तृष्णाके परित्यागके वि
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Cruel and sinful that we are, alas, we have slain brothers and sires and grandsons and kinsmen and friends and sons. How, O grandsire, shall we dispel this thirst for wealth. Alas, through that thirst we have perpetrated many sinful deeds.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “संपत्तिगागि नम्म क्रूरतनदिंद मत्तु पापबुद्धियिंद सहोदररु, पितरु, पुत्ररु, बंधुगळु मत्तु सुहृदयरु हतरादरु.
+
+पितामह! ई तृष्णॆयु संपत्तिगागिये हुट्टिकॊंडितु. तृष्णॆयिंद नावु माडिद ई पापवन्नु हेगॆ कळॆदुकॊळ्ळबहुदु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +80,11 @@ _युधिष्ठिरने पूछा—_ पितामह! हम�
 "Bhishma said, 'In this connection is cited the old narrative of what was said by the ruler of the Videhas unto the enquiring Mandavya. The ruler of the Videhas said, 'I have nothing (in this world), yet I live in great happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ई विषयदल्लि पुरातन इतिहासवाद मांडव्यन प्रश्नॆगॆ उत्तरवाद विदेहराजन गीतॆयन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -91,6 +108,11 @@ _भीष्मजी बोले—_ राजन्! एक बार मा
 <details><summary>Ganguli</summary>
 
 If the whole of Mithila (which is said to be my kingdom) burn in a conflagration, nothing of mine will be burnt down.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नन्नदॆन्नुवुदु यावुदू इल्ल. आदरू नानु अत्यंत सुखदिंद जीविसुत्तिद्देनॆ. मिथॆलॆयु हत्तिकॊंडु उरियुत्तिद्दरू नन्नद्यावुदू सुट्टुहोगुत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -120,6 +142,13 @@ If the whole of Mithila (which is said to be my kingdom) burn in a conflagration
 Tangible possessions, however valuable, are a source of sorrow to men of knowledge; while possessions of even little value fascinate the foolish.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संपत्तु समृद्धियन्नु तरुवुदेनो सरि. आदरॆ तिळिदवरु इदु दुःखक्कॆ कारणवॆंदु तिळिदिद्दारॆ. तिळियदे इरुववरन्नु संपत्तु, समृद्धियन्नु तरदिद्दरू, मोहिसुत्तदॆ.
+
+ई लोकद कामसुख मत्तु स्वर्गलोकद महासुख इवॆरडू तृष्णाक्षय सुखद हदिनारने ऒंदु अंशक्कू समनागिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थाः खलु समृद्धा हि बाढं दुःखं विजानताम्।  
@@ -147,6 +176,11 @@ Tangible possessions, however valuable, are a source of sorrow to men of knowled
 Whatever happiness exists here, derivable from the gratification of desire, and whatever heavenly happiness exists of high value, do not come up to even a sixteenth part of the felicity that attends the total disappearance of desire. As the horns of a cow grow with the growth of the cow itself, after the same manner the thirst for wealth increases with increasing acquisitions of wealth. Whatever the object for which one feels an attachment, that object becomes a source of pain when it is lost.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालक्कॆ तक्कंतॆ गोवु बॆळॆयुत्ता बंदंतॆ अदर कॊंबू बॆळॆयुत्तदॆ. अदे रीति संपत्तु हॆच्चागुत्ता बंदंतॆ तृष्णॆयू हॆच्चागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैव शृङ्गं गोः काले वर्धमानस्य वर्धते।  
@@ -166,6 +200,11 @@ Whatever happiness exists here, derivable from the gratification of desire, and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव वस्तुविन मेलादरू ममत्ववॆन्नुवन्नु कल्पिसिकॊंडरॆ अदु नाशवादाग पुनः परितापवुंटागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +229,11 @@ Whatever happiness exists here, derivable from the gratification of desire, and 
 <details><summary>Ganguli</summary>
 
 One should not cherish desire. Attachment to desire leads to sorrow. When wealth has been acquired, one should apply it to purposes of virtue. One should even then give up desire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कामनॆगळन्नु अनुसरिसिकॊंडु होगबारदु. कामनॆगळल्लिय आसक्तियु दुःखवन्नु तरुत्तदॆ. धनप्राप्तियादरू अदन्नु धर्मक्कॆ बळसबेकु. कामवन्नु वर्जिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -217,6 +261,13 @@ One should not cherish desire. Attachment to desire leads to sorrow. When wealth
 The man of knowledge always looks upon other creatures even as he looks upon himself. Having cleansed his soul and attained to success, he casts off everything here.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विद्वांसनु सर्वभूतगळल्लियू – हुलि मत्तु मांसद मुद्दॆ – ऎन्नुवंतॆ समनागिरबेकु. विशुद्धात्मनागि कृतकृत्यनादवनु ऎल्लवन्नू त्यजिसुत्तानॆ. [^bmr_12_268_268_1]
+
+[^bmr_12_268_268_1]: आत्मना सोपमो (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्वान् सर्वेषु भूतेषु आत्मना सोपमो भवेत्।  
@@ -242,6 +293,11 @@ The man of knowledge always looks upon other creatures even as he looks upon him
 By casting off both truth and falsehood, grief and joy, the agreeable and disagreeable, fearlessness and fear, one attains to tranquillity, and becomes free from every anxiety.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्य-सुळ्ळु, शोक-आनंद, प्रिय-अप्रिय, भय-अभय ई द्वंद्वगळन्नु त्यजिसिदवनु प्रशांतनू निरामयनू आगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभे सत्यानृते त्यक्त्वा शोकानन्दौ प्रियाप्रिये।  
@@ -265,6 +321,11 @@ By casting off both truth and falsehood, grief and joy, the agreeable and disagr
 <details><summary>Ganguli</summary>
 
 That thirst (for earthly things) which is difficult of being cast off by men of foolish understanding, which wanes not with the wane of the body, and which is regarded as a fatal disease (by men of knowledge), one who succeeds in casting off is sure to find felicity. The man of virtuous soul, by beholding his own behaviour that has become bright as the moon and free from evil of every kind, succeeds in happily attaining to great fame both here and hereafter.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्मतिगळिगॆ इदन्नु त्यजिसुवुदु कष्टवु. देहवु जीर्णवादरू अदु जीर्णवागुवुदिल्ल. इदु प्राणांतिक रोगदंतिरुत्तदॆ. तृष्णॆयन्नु त्यजिसिदरॆ सुखवुंटागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -296,6 +357,11 @@ Hearing these words of the king, the Brahmana became filled with joy, and applau
 [^g12_12_276_2_n2]: The commentator explains that one should not cherish 'the desire for wealth even for the sake of acquiring virtue therewith. When, however, wealth is obtained without effort, such wealth should be applied to the acquisition of virtue. One is also directed to give up the desire of acquiring wealth (by even innocent means) the reason being that desire, when cherished, is sure to increase and get the better of one's heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आत्मनल्लि धर्मविरुववनु शुद्ध चंद्रनंतॆ तन्न निर्मल आत्मनन्नु काणुत्तानॆ. अवनु इल्लि कीर्तियन्नू मत्तु मरणानंतर यथासुखवन्नू पडॆयुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चारित्रमात्मनः पश्यंश्चन्द्रशुद्धमनामयम् ।  
@@ -323,6 +389,11 @@ Hearing these words of the king, the Brahmana became filled with joy, and applau
 [^g12_12_276_2_n3]: The commentator observes that the first line means that the man of knowledge should wish for happiness to all, and never wish sorrow to any one. Sarvam includes virtue and vice. Of course, the practice of nishkama dharma is recommended.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन मातन्नु केळि द्विजनु प्रीतनादनु. आ मातन्नु पूजिसि मांडव्यनु मोक्षमार्गवन्नाश्रयिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञस्तद् वचनं श्रुत्वा प्रीतिमानभवद् द्विजः।  
@@ -332,6 +403,11 @@ Hearing these words of the king, the Brahmana became filled with joy, and applau
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजाके ये वचन सुनकर ब्रह्मर्षि माण्डव्य बड़े प्रसन्न हुए। उनके कथनकी प्रशंसा करके मुनिने मोक्षमार्गका आश्रय लिया॥१४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि मांडव्यजनकसंवाद ऎन्नुव इन्नूराअरवत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "094 दुर्योधनका उपालम्भ सुन
 
 दुर्योधनका उपालम्भ सुनकर द्रोणाचार्यका उसके शरीरमें दिव्य कवच बाँधकर उसीको अर्जुनके साथ युद्धके लिये भेजना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननु व्यूहवन्नु भेदिसि ऒळनुग्गिदुदन्नु कंड दुर्योधननु “नीवु ननगॆ पांडवनन्नु निग्रहिसुत्तेनॆ ऎन्नुव वरवन्नु कॊट्टिरदे इद्दरॆ नानु मनॆगॆ होगुत्तिद्द सिंधुपतियन्नु तडॆयुत्तिरलिल्ल” ऎंदु द्रोणनन्नु निंदिसि मातनाडिदुदु (1-18). अर्जुननिंद दूरागिरुव युधिष्ठिरनन्नु सॆरॆहिडियलु प्रयत्निसुत्तिरुव तानु अर्जुनन हिंदॆ होगुवुदिल्ल; नीने अवनन्नु धैर्यदिंद ऎदुरिसु ऎंदु द्रोणनु दुर्योधननिगॆ हेळिदुदु (19-26). “निम्मन्ने अतिक्रमिसि होद आ सर्वशस्त्रभृतरल्लि श्रेष्ठ धनंजयनन्नु हेगॆ ताने नानु हिंदिरुगि होगि बाधिसबल्लॆ?” ऎंब दुर्योधनन प्रश्नॆगॆ उत्तरवागि द्रोणनु दुर्योधननिगॆ कवचवन्नु तॊडिसिदुदु (27-75).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -37,6 +42,11 @@ title_full = "094 दुर्योधनका उपालम्भ सुन
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'After the son of Kunti, impelled by the desire of slaying the ruler of the Sindhus, had penetrated (into the Bharata host) having pierced through the irresistible divisions of both Drona and the Bhojas, after the heir of the ruler of the Kamvojas, viz., prince Sudakshina, had been slain, after Savyasachin had killed the valiant Srutayudha also, after the (Kuru) ranks had fled away and confusion had set in on all sides, thy son, beholding his army broken, repaired to Drona.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “कौंतेयनु सिंधुराजनन्नु कॊल्ललु बयसि द्रोणन सेनॆयन्नु मत्तु दुस्तरवाद भोजन सेनॆयन्नू भेदिसि प्रवेशिसलु, कांबोज मत्तु अवन मग सुदक्षिणरु हतरागलु, सव्यसाचियिंद विक्रांत श्रुतायुधनू हतनागलु, सदॆबडियल्पट्ट निन्न सेनॆगळु ऎल्ल कडॆ ओडि होगुत्तिरलु, तन्न सेनॆयु भग्नवादुदन्नु नोडि निन्न मगनु द्रोणन बळि बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -88,6 +98,15 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 Quickly coming on his car to Drona, Duryodhana said: 'That tiger among men (viz., Arjuna), having crushed this vast host hath already passed through it. Aided by thy judgment, think now what should be done next for the slaughter of Arjuna in view of awful carnage. Blessed be thou, adopt such measures that that tiger among men may not succeed in slaying Jayadratha. Thou art our sole refuge.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+त्वरॆमाडि रथदल्लि ऒब्बने द्रोणन बळिबंदु हेळिदनु: “पुरुषव्याघ्र! ई महासेनॆयु नुच्चुनूरागुत्तिदॆ.
+
+दारुणवाद ई जनक्षयवु नडॆयुत्तिरुवाग अर्जुनन्नु कॊल्ललु नावु एनु माडबेकॆंबुदन्नु बुद्धियिंद कूलंकुशवागि विमर्शिसि.
+
+आ पुरुषव्याघ्रनु जयद्रथनन्नु कॊल्ललारद हागॆ उपायवन्नु माडि. निमगॆ मंगळवागलि! नीवे नमगॆ परम गति.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गतः स पुरुषव्याघ्रः प्रमथ्यैतां महाचमूम् ॥ ४ ॥  
@@ -126,6 +145,11 @@ Quickly coming on his car to Drona, Duryodhana said: 'That tiger among men (viz.
 Like a raging conflagration consuming heaps of dry grass and straw, Dhananjaya-fire, urged by the wind of his wrath, is consuming the grass and straw constituted by my troops.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कोपवॆंब भिरुगाळियिंद प्रचोदितनागि धनंजयनॆंब अग्नियु, ऒणपॊदॆयन्नु सुडुवंतॆ नन्न सेनॆयॆंब पॊदॆयन्नु सुडुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असौ धनंजयाग्निर्हि कोपमारुतचोदितः ।  
@@ -149,6 +173,11 @@ Like a raging conflagration consuming heaps of dry grass and straw, Dhananjaya-f
 <details><summary>Ganguli</summary>
 
 O scorcher of foes, seeing the son of Kunti pass, having pierced through this host, those warriors that are protecting Jayadratha have become doubtful (of their ability to resist Partha).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! सेनॆयन्नु भेदिसि दाटि होगुत्तिरुव कौंतेयनिंद जयद्रथनन्नु रक्षिसुवुदु परम संशयवागि काणुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -176,6 +205,11 @@ O scorcher of foes, seeing the son of Kunti pass, having pierced through this ho
 O foremost of those acquainted with Brahma, it was the settled conviction of the kings that Dhananjaya would never, with life, succeed in transgressing Drona.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मविदरल्लि श्रेष्ठ! द्रोणरन्नु अतिक्रमिसि धनंजयनु जीववन्निट्टुकॊंडु होगुवुदिल्लवॆंदु नरेंद्रर निश्चल योचनॆयागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थिरा बुद्धिर्नरेन्द्राणामासीद् ब्रह्मविदां वर।  
@@ -199,6 +233,11 @@ O foremost of those acquainted with Brahma, it was the settled conviction of the
 <details><summary>Ganguli</summary>
 
 O thou of great splendour, when, however, Partha has pierced through thy division in the very sight, I regard my army to be very weak.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाद्युते! आदरॆ निम्म कण्णॆदुरिगे पार्थनु निम्मन्नू अतिक्रमिसि होगिद्दानॆ. नन्न सेनॆयु उळियलारदॆंदु अभिप्रायपट्टु ऎल्लरू पीडितरागिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -226,6 +265,11 @@ O thou of great splendour, when, however, Partha has pierced through thy divisio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाभाग! ब्रह्मन्! नीनु पांडवर हितदल्लिये आसक्तियन्निट्टिरुवॆयॆंदु ननगॆ तिळिदिदॆ. आदुदरिंदले नीवु ऎष्टु कार्यमग्नरागिरुवरॆंदु चिंतिसि भ्रांतनागिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानामि त्वां महाभाग पाण्डवानां हिते रतम्।  
@@ -249,6 +293,11 @@ O thou of great splendour, when, however, Partha has pierced through thy divisio
 <details><summary>Ganguli</summary>
 
 Indeed, I think that I have no troops.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! निम्म उत्तम वृत्तिगॆ यथाशक्तियागि एर्पडिसिद्देनॆ. निम्म संतोषक्कू यथाशक्ति माडुत्तिद्देनॆ. आदरू नीवु अदर कुरितु योचिसुत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -281,6 +330,11 @@ Indeed, I think that I have no troops.
 O thou that art highly blessed, I know thou art devoted to the welfare of the Pandavas. I lose my reason, o regenerate one, in thinking what should be done. To the best of my power, I also seek to gratify thee. Thou, however, dost not bear all this in mind. O thou of immeasurable prowess, although we are devoted to thee, still thou never seekest our welfare. Thou art always well-pleased with the Pandavas and always engaged in doing us evil.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमितविक्रम! नावु सदा निम्म भक्तरागिद्दरू नीवु नम्म ऒळ्ळॆयदन्नु बयसुत्तिल्ल. पांडवरन्नु सततवू प्रीतिसुत्तिरुविरि मत्तु नमगॆ विप्रियवादुदन्नु माडुवुदरल्लि निरतरागिरुविरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मान्न त्वं सदा भक्तानिच्छस्यमितविक्रम।  
@@ -309,6 +363,11 @@ O thou that art highly blessed, I know thou art devoted to the welfare of the Pa
 <details><summary>Ganguli</summary>
 
 Though deriving thy livelihood from us, still thou art engaged in doing evil to us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नम्मिंद निम्म उपजीववन्नु पडॆयुत्तिद्दरू नमगॆ विप्रियवादुदन्नु माडुवुदरल्लि निरतरागिरुविरि. नीवु जेनुतुप्पदल्लि अद्दिसिद कत्तियॆंदु ननगॆ तिळिदिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -342,6 +401,11 @@ Though deriving thy livelihood from us, still thou art engaged in doing evil to 
 I was not aware that thou art but a razor steeped in honey.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीवु ननगॆ पांडवनन्नु निग्रहिसुत्तेनॆ ऎन्नुव वरवन्नु कॊट्टिरदे इद्दरॆ नानु मनॆगॆ होगुत्तिद्द सिंधुपतियन्नु तडॆयुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नादास्यच्चेद् वरं मह्यं भवान् पाण्डवनिग्रहे।  
@@ -367,6 +431,11 @@ I was not aware that thou art but a razor steeped in honey.
 If thou hadst not granted me the boon about humiliating and checking the Pandavas, I would never have prevented the ruler of the Sindhus from returning to his own country. Fool that I am, expecting protection from thee, I assured the ruler of the Sindhus, and through my folly offered him as a victim to death. A man may escape, having entered the very jaws of death, but there is no escape for Jayadratha, when once he comes within reach of Dhananjaya's arms. O thou that ownest red steeds, do that by which the ruler of the Sindhus may yet be saved. Do not give way to wrath on hearing the delirious ravings of my afflicted self, O, protect ye the ruler of the Sindhus.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न दड्डतनदिंदागि निम्मिंद रक्षणॆयन्नु निरीक्षिसि, तिळियदे सिंधुपतिगॆ आश्वासनॆयन्नित्तु अवनन्नु मृत्युविन दवडॆगॆ दूडिदंतायितल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया त्वाशंसमानेन त्वत्तस्त्राणमबुद्धिना ।  
@@ -386,6 +455,11 @@ If thou hadst not granted me the boon about humiliating and checking the Pandava
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यमन दवडॆयल्लि सिलुकिद मनुष्यनादरू बिडुगडॆ हॊंदबल्लनु. आदरॆ आर्जुनन वशक्कॆ बंद जयद्रथनु बिडुगडॆ हॊंदलार.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -410,6 +484,11 @@ If thou hadst not granted me the boon about humiliating and checking the Pandava
 <details><summary>Ganguli</summary>
 
 "Drona said, 'I do not find fault with thy words.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शोणाश्व! सैंधवनन्नु रक्षिसुवंतॆ एनादरू माडि. नन्न ई आर्त प्रलापगळिंद क्रोधितरागबेडि. सैंधवनन्नु रक्षिसिरि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -440,6 +519,11 @@ If thou hadst not granted me the boon about humiliating and checking the Pandava
 <details><summary>Ganguli</summary>
 
 Thou art as dear to me as Aswatthaman himself. I tell thee truly. Act, however, now according to my words, O king! Of all drivers of cars, Krishna is the foremost. His steeds are also the foremost of their species.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु हेळिदनु: “विशांपते! निन्न मातिनल्लि नानु तप्पन्नु काणुत्तिल्ल. नीनु ननगॆ अश्वत्थामन समनागिद्दीयॆ. आदरॆ निनगॆ नानु सत्यवन्नु हेळुत्तिद्देनॆ. अदरंतॆये नडॆदुको.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -474,6 +558,11 @@ _द्रोणाचार्यने कहा—_ राजन्! तु�
 Obtaining only a very small space, Dhananjaya can pass very quickly through it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णनु ऎल्ल सारथिगळल्लि श्रेष्ठनादवनु. अवन उत्तम कुदुरॆगळु शीघ्रवागि ओडबल्लवु. स्वल्पवे जागवन्नू माडिकॊंडरू धनंजयनु वेगवागि होगबल्लनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सारथिः प्रवरः कृष्णः शीघ्राश्चास्य हयोत्तमाः।  
@@ -497,6 +586,11 @@ Obtaining only a very small space, Dhananjaya can pass very quickly through it.
 <details><summary>Ganguli</summary>
 
 Seest thou not that the shafts of the diadem-decked (Arjuna), countless in number, shot from his bow, are falling full two miles behind his car as he is proceeding?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मुंदुवरॆयुत्तिरुव अवन मेलॆ नावु प्रयोगिसुव बाणगळ समूहगळु अवनिगिंत ऎरडु क्रोश हिंदॆये बीळुत्तिरुवुदन्नु नीनु नोडुत्तिल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -524,6 +618,11 @@ Seest thou not that the shafts of the diadem-decked (Arjuna), countless in numbe
 Burdened with the weight of years, I am now incapable of going so fast. The whole army of the Parthas, again, is now close upon our van.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वयस्साद नानु इंदु अष्टॊंदु शीघ्रवागि होगलु असमर्थनागिद्देनॆ. पार्थर सेनॆगळ मुंबागवू ईग नम्म सेनॆय हत्तिर बंदुबिट्टिदॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चाहं शीघ्रयानेऽद्य समर्थो वयसान्वितः।  
@@ -547,6 +646,11 @@ Burdened with the weight of years, I am now incapable of going so fast. The whol
 <details><summary>Ganguli</summary>
 
 Yudhishthira also should be seized by me. Even so, O thou of mighty arms, hath been the vow made by me in the Presence of all bowmen and in the midst of all the Kshatriyas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाभुज! ऎल्ल धन्विगळू नोडुत्तिरुवंतॆ युधिष्ठिरनन्नु नानु सॆरॆहिडियुत्तेनॆ ऎन्नुवुदु क्षत्रियर मध्यदल्लि नानु माडिद प्रतिज्ञॆयागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -574,6 +678,11 @@ Yudhishthira also should be seized by me. Even so, O thou of mighty arms, hath b
 O king! he is now staying at the head of his troops, abandoned by Dhananjaya. I shall not, therefore, abandoning the gate of our array, fight with Phalguna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु धनंजयनिंद दूरनागि ईग नन्न ऎदिरे बरुत्तिद्दानॆ. आदुदरिंद नानु व्यूहद मुंभागवन्नु बिट्टु फल्गुनन हिंदॆ होगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनंजयेन चोत्सृष्टो वर्तते प्रमुखे नृप।  
@@ -598,6 +707,11 @@ O king! he is now staying at the head of his troops, abandoned by Dhananjaya. I 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हुट्टु मत्तु कर्मगळल्लि निनगॆ समनागिरुव, ऒब्बंटियागिरुव आ शत्रुवन्नु नीने साहायवन्नु पडॆदु होराडबेकु. होगि होराडु! हॆदर बेड! नीनु ईग जगत्तिगे ऒडॆयनागिद्दीयॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -624,6 +738,11 @@ O king! he is now staying at the head of his troops, abandoned by Dhananjaya. I 
 It is meet that thyself, properly supported, shouldst fight With that foe of thine, who is alone and who is thy equal in lineage and feats. Do not fear. Go and fight with him. Thou art the ruler of the world. Thou art a king. Thou art a hero. Possessed of fame, thou art accomplished in vanquishing (thy foes). O brave subjugator of hostile towns, go thyself to that spot where Dhananjaya the son of Pritha is.'
 
 "Duryodhana said, 'O preceptor, how is it possible for me to resist Dhananjaya who has transgressed even thee that art the foremost of all wielders of arms?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु राज. शूर. कृत्यगळल्लि यशस्वियादवनु. दक्ष. पांडवरॊंदिगॆ वैरवन्नु बॆळॆसिकॊंडु बंदवनु. वीर! धनंजयनु ऎल्लि होगुत्तिद्दानो अल्लिगॆ स्वयं नीने होगि युद्धमाडु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -657,6 +776,11 @@ It is meet that thyself, properly supported, shouldst fight With that foe of thi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “आचार्य! निम्मन्ने अतिक्रमिसि होद आ सर्वशस्त्रभृतरल्लि श्रेष्ठ धनंजयनन्नु हेगॆ ताने नानु हिंदिरुगि होगि बाधिसबल्लॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं त्वामप्यतिक्रान्तः सर्वशस्त्रभृतां बरम्।  
@@ -689,6 +813,11 @@ _दुर्योधन बोला—_ आचार्य! आप सम्�
 The very chief of celestials, armed with the thunder, is capable of being vanquished in battle, but Arjuna that subjugator of hostile towns, cannot be vanquished in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि वज्रहस्त पुरंदरनन्नादरू गॆल्ललु शक्यनागिरबहुदु. आदरॆ समरदल्लि परपुरंजय अर्जुननन्नु गॆल्लुवुदु शक्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि शक्यो रणे जेतुं वज्रहस्तः पुरंदरः।  
@@ -718,6 +847,11 @@ The very chief of celestials, armed with the thunder, is capable of being vanqui
 He by whom Hridika's son (Kritavarman), the ruler of the Bhojas, and thyself equal unto a celestial, have both been vanquished by the power of his weapons, he by whom Srutayus hath been slain, as also Sudakshina, and king Srutayus too, he by whom both Srutayus and Achyutayus and myriads of Mlecchas also have been slain, how can I contend in battle with that invincible son of Pandu, that accomplished master of weapons, who is even like an all-consuming fire?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अस्त्रकोविद! यार अस्त्रप्रतापदिंद भोज हार्दिक्य मत्तु त्रिदशरिगॆ समराद निम्मन्नू सोलिसि, श्रुतायुवन्नु संहरिसि, सुदक्षिणनन्नू राजा श्रुतायुधनन्नू संहरिसि, श्रुतायु-अच्युतायु इवरन्नू, नूरारु म्लेच्छरन्नू संहरिसिद, अनेकरन्नु अहितवागि सुडुत्तिरुव दुर्धर्ष पांडवनन्नु युद्धदल्लि नानु हेगॆ ऎदुरिसबल्लॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन भोजश्च हार्दिक्यो भवांश्च त्रिदशोपमः।  
@@ -745,6 +879,11 @@ He by whom Hridika's son (Kritavarman), the ruler of the Bhojas, and thyself equ
 <details><summary>Ganguli</summary>
 
 How also dost thou think me competent to fight with him today? I am dependent on thee like a slave. Protect my fame.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु नानु अवनॊंदिगॆ युद्धमाडलु समर्थनॆंदु नीवु हेगॆ हेळुत्तिरुविरि? नानु निम्म गुलामनागिद्देनॆ. नन्न यशस्सन्नु रक्षिसिरि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -777,6 +916,11 @@ How also dost thou think me competent to fight with him today? I am dependent on
 "Drona said, 'Thou sayest truly, O thou of Kuru's race, that Dhananjaya is irresistible. I, however, will do that by which thou shalt be able to bear him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु हेळिदनु: “कौरव्य! सत्यवन्ने हेळुत्तिरुवॆ. धनंजयनु दुराधर्ष. आदरॆ अवनन्नु नीनु सहिसिकॊळ्ळुवंतॆ नानु माडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं वदसि कौरव्य दुराधर्षो धनंजयः।  
@@ -802,6 +946,11 @@ _द्रोणाचार्यने कहा—_ कुरुनन्द�
 Let all the bowmen in the world behold today the wonderful feat of the son of Kunti being held in check by thee in the very sight of Vasudeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि सर्वधनुर्धररू इंदु ऒंदु अद्भुतवन्नु नोडलि! कौंतेयनन्नु नीनु तडॆयुवुदन्नु वासुदेवनू नोडलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्भुतं चाद्य पश्यन्तु लोके सर्वधनुर्धराः।  
@@ -825,6 +974,11 @@ Let all the bowmen in the world behold today the wonderful feat of the son of Ku
 <details><summary>Ganguli</summary>
 
 This thy armour of gold, O king, I will tie on thy body in such a way that no weapon used by man will be able to strike thee in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! रणदल्लि निन्नन्नु अस्त्रगळु मत्तु बाणगळु तागद हागॆ इदो ई कांचन कवचवन्नु कट्टुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -857,6 +1011,11 @@ This thy armour of gold, O king, I will tie on thy body in such a way that no we
 If even the three worlds with the Asuras and the celestials, the Yakshas, the Uragas, and the Rakshasas, together with all human beings, fight with thee today, thou needst still entertain no fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ नीनु सुरासुर, यक्षोरगराक्षसरु मत्तु नररॊंदिगॆ ई मूरू लोकगळ विरुद्ध युद्धमाडिदरू निनगॆ भयविरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि त्वां सासुरसुराः सयक्षोरगराक्षसाः।  
@@ -882,6 +1041,11 @@ If even the three worlds with the Asuras and the celestials, the Yakshas, the Ur
 Neither Krishna, nor the son of Kunti, nor any other wielder of weapons in battle, will be able to pierce this armour of thine with arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णनागली, कौंतेयनागली, अन्य शस्त्रधारियागली रणदल्लि यारू निन्न ई कवचवन्नु शरगळिंद बेधिसलाररु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कृष्णो न च कौन्तेयो न चान्यः शस्त्रभृद् रणे।  
@@ -905,6 +1069,11 @@ Neither Krishna, nor the son of Kunti, nor any other wielder of weapons in battl
 <details><summary>Ganguli</summary>
 
 Cased in that coat of mail, quickly go thou today against angry Arjuna in battle. He will not be able to bear thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु कवचवन्नु तॊट्टु त्वरॆमाडि स्वयं नीने इंदु रणदल्लि क्रुद्धनाद अर्जुननन्नु ऎदुरिसु. अवनु निन्नन्नु सहिसिकॊळ्ळलार!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -937,6 +1106,13 @@ Cased in that coat of mail, quickly go thou today against angry Arjuna in battle
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Having said these words, Drona, that foremost of persons conversant with Brahma, touching water, and duly uttering certain Mantras, speedily tied that highly wonderful and bright armour on Duryodhana's body for the victory of thy son in that dreadful battle and causing (by that act) all persons there to be filled with amazement. And Drona said, 'Let the Vedas, and Brahman, and the Brahmanas, bless thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “हीगॆ हेळि त्वरॆयल्लि आचमन माडि यथाविधियागि मंत्रवन्नु जपिसि अत्यद्भुतवागि हॊळॆयुत्तिरुव कवचवन्नु अवनिगॆ तॊडिसिदनु.
+
+आ महारणदल्लि निन्न मगन विजयक्कागि ब्रह्मवित्तमनु तन्न विद्यॆयिंद लोकवन्नु विस्मयगॊळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -980,6 +1156,11 @@ _संजय कहते हैं—_ राजन्! ऐसा कहकर
 Let all the higher classes of reptiles be a source of blessings to thee, O Bharata!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु हेळिदनु: “भारत! ब्रह्मनु निनगॆ मंगळवन्नुंटुमाडलि. द्विजरु निनगॆ मंगळवन्नुंटु माडलि. श्रेष्ठराद नागगळू कूड निनगॆ मंगळवन्नुंटुमाडलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 करोतु स्वस्ति ते ब्रह्म ब्रह्मा चापि द्विजातयः।  
@@ -1003,6 +1184,11 @@ _द्रोणाचार्य बोले—_ भरतनन्दन! �
 <details><summary>Ganguli</summary>
 
 Let Yayati and Nahusha, and Dhundhumara, and Bhagiratha, and the other royal sages, all do what is beneficial to thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ययाति, नहुष, दुंधुमार, भगीरथ, मत्तु ऎल्ल राजर्षिगळू निन्नन्नु ऎल्लदरल्लियू मंगळवन्नुंटुमाडलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1030,6 +1216,11 @@ Let Yayati and Nahusha, and Dhundhumara, and Bhagiratha, and the other royal sag
 Let blessings be to thee from creatures having but one leg, and from those that have many legs. Let blessings be to thee, in this great battle from creatures that have no legs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महारण्यदल्लि नित्यवू निनगॆ ऒंदुकालिन, अनेक कालिन मत्तु काले इल्लदिरुववु मंगळवन्नुंटुमाडलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वस्ति तेऽस्त्वेकपादेभ्यो बहुपादेभ्य एव च।  
@@ -1053,6 +1244,11 @@ Let blessings be to thee from creatures having but one leg, and from those that 
 <details><summary>Ganguli</summary>
 
 Let Swaha, and Swadha, and Sachi, also, all do what is beneficial to thee. O sinless one, let Lakshmi and Arundhati too do what is beneficial to thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! स्वाहा, स्वधा, मत्तु शची इवरू सदा निनगॆ मंगळवन्नुंटुमाडलि. लक्ष्मी मत्तु अरुंधतियरू कूड निनगॆ मंगळवन्नुंटुमाडलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1080,6 +1276,11 @@ Let Swaha, and Swadha, and Sachi, also, all do what is beneficial to thee. O sin
 Let Asita, and Devala and Viswamitra, and Angiras, and Vasishtha, and Kasyapa, O king, do what is beneficial to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! असित-देवलरू, विश्वामित्र-अंगिरसरू, वसिष्ठ-कश्यपरू निनगॆ मंगळवन्नुंटुमाडलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असितो देवलश्चैव विश्वामित्रस्तथाङ्गिराः ।  
@@ -1105,6 +1306,11 @@ Let Asita, and Devala and Viswamitra, and Angiras, and Vasishtha, and Kasyapa, O
 Let Dhatri, and the lord of the worlds and the points of the compass and the regents of those points, and the six-faced Karttikeya, all give thee what is beneficial.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोकेश्वरराद धाता-विधातरू, दिक्कु-उपदिक्कुगळ ईश्वररू, कार्तिकेय षण्मुखनू इंदु निनगॆ मंगळवन्नु नीडलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धाता विधाता लोकेशो दिशश्च सदिगीश्वराः।  
@@ -1128,6 +1334,11 @@ Let Dhatri, and the lord of the worlds and the points of the compass and the reg
 <details><summary>Ganguli</summary>
 
 Let the divine Vivaswat benefit thee completely.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवान् विवस्वंत, नाल्कु दिग्गजगळू, भूमि, आकाश, गगन मत्तु ग्रहगळू सर्वशः निनगॆ मंगळवन्नुंटुमाडलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1160,6 +1371,11 @@ Let the divine Vivaswat benefit thee completely.
 Let the four elephants, of the four quarters, the earth, the firmament, the planets, and he who is underneath the earth and holds her (on his head), O king, viz., Sesha, that foremost of snakes, give thee what is for thy benefit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! धरणियन्नु कॆळगिनिंद सदा यारु हॊरुत्तानो आ पन्नगश्रेष्ठ शेषनु निनगॆ मंगळवन्नु नीडलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधस्ताद् धरणीं योऽसौ सदा धारयते नृप।  
@@ -1183,6 +1399,11 @@ Let the four elephants, of the four quarters, the earth, the firmament, the plan
 <details><summary>Ganguli</summary>
 
 O son of Gandhari, formerly the Asura named Vritra, displaying his prowess in battle, had defeated the best of celestials in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गांधारे! हिंदॆ सुरसत्तमरु युद्धदल्लि दैत्य वृत्रन विक्रमदिंद गॆल्लल्पट्टु सहस्रारु भिन्नदेहरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1210,6 +1431,11 @@ O son of Gandhari, formerly the Asura named Vritra, displaying his prowess in ba
 The latter, numbering thousands upon thousands, with mangled bodies, those denizens of heaven, with Indra at their head, deprived of energy and might, all repaired to Brahman and sought his protection, afraid of the great Asura Vritra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग तेजोबलगळन्नु कळॆदुकॊंडु महासुर वृत्रनिंद भीतरागि ऎल्ल दिवौकसरू इंद्रनॊंदिगॆ ब्रह्मन शरणु हॊक्करु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हृततेजोबलाः सर्वे तदा सेन्द्रा दिवौकसः।  
@@ -1235,6 +1461,11 @@ The latter, numbering thousands upon thousands, with mangled bodies, those deniz
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु हेळिदरु: “देवसत्तम! वृत्रनिंद सदॆबडियल्पट्ट देवतॆगळिगॆ नीने गति! सुरश्रेष्ठ! नम्मन्नु ई महाभयदिंद पारुमाडु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रमर्दितानां वृत्रेण देवानां देवसत्तम।  
@@ -1258,6 +1489,11 @@ _देवता बोले—_ देवप्रवर! सुरश्र�
 <details><summary>Ganguli</summary>
 
 And the gods said, 'O best of gods, O foremost of celestials, be thou the refuge of the gods now crushed by Vritra. Indeed, rescue us from this great fear.' Then Brahmana, addressing Vishnu staying beside him as also those best of celestials headed by Sakra, said unto them that were all cheerless, these words fraught with truth: Indeed, the gods with Indra at their head, and the Brahmanas also, should ever be protected by me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु हेळिदनु: “आग अवनु पक्कदल्लिये निंतिद्द विष्णुविगू, विषण्णरागिद्द शुक्ररे मॊदलाद सुरोत्तम सुरसत्तमरिगॆ इदन्नु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1285,6 +1521,11 @@ And the gods said, 'O best of gods, O foremost of celestials, be thou the refuge
 The energy of Tvashtri from which Vritra hath been created is invincible.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“इंद्रनॊंदिगॆ देवतॆगळन्नू, उत्तम द्विजातियवरन्नू नानु सततवागि रक्षिसबेकु. आदरॆ यावुदरिंद वृत्रनु निर्मितनागिरुवनो आ त्वष्टन तेजस्सु सहिसलु तुंबा असाध्यवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्ष्या मे सततं देवाः सहेन्द्राः सद्विजातयः।  
@@ -1308,6 +1549,11 @@ The energy of Tvashtri from which Vritra hath been created is invincible.
 <details><summary>Ganguli</summary>
 
 Having in days of yore performed ascetic penances for a million of years, Tvashtri, then, ye gods, created Vritra, obtaining permission from Maheswara. That mighty foe of yours hath succeeded in smiting you through the grace of that god of gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ त्वष्टनु हत्तु लक्ष वर्षगळ तपस्सन्नु तपिसि महेश्वरन अनुज्ञॆयन्नु पडॆदु वृत्रनन्नु निर्मिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1340,6 +1586,11 @@ Having in days of yore performed ascetic penances for a million of years, Tvasht
 Without going to the place where Sankara stayeth, ye cannot see the divine Hara. Having seen that god, ye will be able to vanquish Vritra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनदे प्रसाददिंद ई बलशाली रिपुवु संहरिसुत्तिद्दानॆ. शंकरन स्थानक्कॆ होगदे भगवान् हरनन्नु काणलारिरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तस्यैव प्रसादाद् वो हन्यादेव रिपुर्बली।  
@@ -1369,6 +1620,11 @@ Without going to the place where Sankara stayeth, ye cannot see the divine Hara.
 <details><summary>Ganguli</summary>
 
 Therefore, go ye without delay to the mountains of Mandara. There stayeth that origin of ascetic penances, that destroyer of Daksha's sacrifice, that wielder of Pinaka, that lord of all creatures, that slayer of the Asura called Bhaganetra.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु नोडि नीवु आ शत्रुवन्नु संहरिसबल्लिरि. आदुदरिंद क्षिप्रवागि मंदरक्कॆ होगि. अल्लि आ तपस्सिन योनि, दक्षयज्ञ विनाशक, पिनाकी, सर्व भूतेश, भगनेत्रनिपातियु इद्दानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1403,6 +1659,11 @@ Therefore, go ye without delay to the mountains of Mandara. There stayeth that o
 Thus addressed by Brahman, the gods proceeding to Mandara with Brahman in their company, beheld there that heap of energy, that Supreme god endued with the splendour of a million suns.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ देवतॆगळु ब्रह्मनॊंदिगॆ मंदरक्कॆ होगि सूर्यकोटिसमप्रभनाद तेजस्सिन राशियन्नु कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते गत्वा सहिता देवा ब्रह्मणा सह मन्दरम् ॥ ५७ ॥  
@@ -1428,6 +1689,11 @@ Thus addressed by Brahman, the gods proceeding to Mandara with Brahman in their 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हेळिदनु: “देवतॆगळे! स्वागत! हेळि! नानेनु माडबेकु? नन्न ई अमोघ दर्शनवु नीवु बयसिदुदन्नु पडॆयुवंतवरागि!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1460,6 +1726,13 @@ Thus addressed by Brahman, the gods proceeding to Mandara with Brahman in their 
 <details><summary>Ganguli</summary>
 
 Seeing the gods Maheswara welcomed them and enquired what he was to do for them. 'The sight of ray person can never be fruitless. Let the fruition of your desires proceed from this.' Thus addressed by him, the dwellers of heaven replied, 'We have been deprived of our energy by Vritra. Be thou the refuge of the dwellers of heaven. Behold, O lord, our bodies beaten and bruised by his strokes. We seek thy protection. Be thou our refuge, O Maheswara!' The god of gods, called Sarva, then said, 'Ye gods, it is well-known to you how this action, fraught with great strength, terrible and incapable of being resisted by persons destitute of ascetic merit, originated, springing from the energy of Tvashtri (the divine artificer).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु दिवौकसरॆल्लरू अवनिगॆ उत्तरिसिदरु: “वृत्रन तेजस्सन्नु अपहरिसि दिवौकसर गतियागु!
+
+महेश्वर! देव! अवन प्रहारगळिंद जर्जरितवागि माडल्पट्ट ई शरीरगळन्नु नोडु! नावु निनगे शरणु बंदिद्देवॆ. नम्म गतियागु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1503,6 +1776,11 @@ Seeing the gods Maheswara welcomed them and enquired what he was to do for them.
 As regards myself, it is certainly my duty to render aid to the dwellers of heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महेश्वरनु हेळिदनु: “देवतॆगळे! त्वष्टन तेजस्सिनिंद ई सुमहाबल घोर कृतात्मरिंदलू तडॆयलु असाध्यनादवनु माडल्पट्टनु ऎन्नुवुदु तिळिदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदितं वो यथा देवाः कृत्येयं सुमहाबला।  
@@ -1526,6 +1804,11 @@ _भगवान् शिव बोले—_ देवताओ! तुम्�
 <details><summary>Ganguli</summary>
 
 O Sakra, take this effulgent armour from off my body.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ सर्व दिवौकसरिगॆ सहायवन्नु माडुवुदु नन्न अवश्य कार्यवागिदॆ. शक्र! नन्न देहदिंद हुट्टिद हॊळॆयुत्तिरुव कवचवन्नु तॆगॆदुको! सुरेश्वर! मनस्सिनल्लिये ई मंत्रगळन्नु हेळि धरिसु!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1585,6 +1868,11 @@ And, O chief of the celestials, put it on, mentally uttering these mantras.'
 "Drona continued, 'Having said these words, the boon-giving (Siva) gave that armour with the mantras (to be uttered by the wearer).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु हेळिदनु: “हीगॆ हेळि वरदनु आ कवचवन्नू मंत्रवन्नू नीडिदनु. अवनु आ कवचदिंद रक्षितनागि वृत्रन सेनॆय कडॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा वरदः प्रादाद् वर्म तन्मन्त्रमेव च।  
@@ -1608,6 +1896,11 @@ _द्रोणाचार्य कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 Protected by that armour, Sakra proceeded against the host of Vritra in battle. And although diverse kinds of weapons were hurled at him in that dreadful battle, yet the joints of that armour could not be cut open.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महारणदल्लि बीळुव नानाविधद शस्त्रौघगळु तागिदरू ई कवचवन्नु धरिसिदवनन्नु भेदिसलु साध्यविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1635,6 +1928,11 @@ Protected by that armour, Sakra proceeded against the host of Vritra in battle. 
 Then the lord of the celestials slew Vritra, and afterwards gave unto Angiras that armour, whose joints were made up of mantras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग स्वयं देवपतियु वृत्रनन्नु समरदल्लि संहरिसिदनु. अनंतर आ मंत्रमयवागि कट्टुव कवचवन्नु आंगिरसनिगॆ नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो जघान समरे वृत्रं देवपतिः स्वयम्।  
@@ -1658,6 +1956,11 @@ Then the lord of the celestials slew Vritra, and afterwards gave unto Angiras th
 <details><summary>Ganguli</summary>
 
 And Angiras imparted those mantras to his son Vrihaspati, having a knowledge of all mantras. And Vrihaspati imparted that knowledge to Agnivesya of great intelligence. And Agnivesya imparted it to me, and it is with the aid of those mantras, O best of kings, that I, for protecting thy body, tie this armour on thy body.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आंगिरसनु अदन्नु मंत्रज्ञ बृहस्पतिगॆ हेळिदनु. बृहस्पतियु धीमत अग्निवेशनिगॆ हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1685,6 +1988,11 @@ And Angiras imparted those mantras to his son Vrihaspati, having a knowledge of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृपसत्तम! अग्निवेश्यनु ननगॆ नीडिद कवचवन्नु नानु निनगॆ इंदु निन्न देहरक्षणार्थवागि मंत्रगळिंद कट्टिद्देनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1722,6 +2030,11 @@ And Angiras imparted those mantras to his son Vrihaspati, having a knowledge of 
 `Sanjaya continued, Having said these words Drona, that bull among preceptors, once more addressed thy son, of great splendour, saying, 'O king, I put this armour on thy body, joining its pieces with the aid of Brahma strings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “हीगॆ निन्न मग महाद्युतिगॆ हेळि आचार्यपुंगव द्रोणनु पुनः मॆल्लने ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा ततो द्रोणस्तव पुत्रं महाद्युतिम्।  
@@ -1745,6 +2058,11 @@ _संजय कहते हैं—_ महाराज! वहाँ आप
 <details><summary>Ganguli</summary>
 
 In days of yore, Brahma himself had thus put it on Vishnu in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“पार्थिव! हिंदॆ रणदल्लि हिरण्यगर्भनु विष्णुविगॆ हेगॆ इदन्नु कट्टिद्दनो हागॆ निनगॆ नानु ई कवचवन्नु ब्रह्मसूत्रदिंद कट्टुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1777,6 +2095,11 @@ In days of yore, Brahma himself had thus put it on Vishnu in battle.
 Even as Brahma himself had put this celestial armour on Sakra in the battle caused by the abduction of Taraka, I put it on thee.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हेगॆ तारकसुरन संग्रामदल्लि ब्रह्मनु शक्रनिगॆ कट्टिद्दनो हागॆ कवचवन्नु निनगॆ नानु कट्टुत्तिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा च ब्रह्मणा बद्धं संग्रामे तारकामये।  
@@ -1796,6 +2119,11 @@ Even as Brahma himself had put this celestial armour on Sakra in the battle caus
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मंत्रदिंद विधिपूर्वकवागि अवनिगॆ कवचवन्नु कट्टि द्विजनु राजनन्नु महा युद्धक्कॆ कळुहिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1824,6 +2152,11 @@ Even as Brahma himself had put this celestial armour on Sakra in the battle caus
 <details><summary>Ganguli</summary>
 
 Having thus, with mantras, donned that armour duly on Duryodhana, the regenerate Drona sent the king to battle. And the mighty-armed king, cased in armour by the high-souled preceptor, and accomplished in smiting, and a thousand infuriated elephants endued with great prowess, and a hundred thousand horses, and many other mighty car-warriors, proceeded towards the car of Arjuna. And the mighty-armed king proceeded, with the sound of diverse kinds of musical instruments, against his foe, like Virochana's son (Vali in days of yore).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आचार्य महात्मनिंद सन्नद्धगॊंडु आ महाबाहुवु प्रहारिगळाद सहस्र त्रिगर्तर रथरॊंदिगॆ, हागॆये वीर्यशालिगळाद मदिसिद सहस्र आनॆगळिंद, हत्तु साविर अश्वगळिंद मत्तु अष्टे महारथिगळिंद सुत्तुवरॆयल्पट्टु, नाना वाद्यगळ घोषगळॊंदिगॆ, वैरोचनियु हेगो हागॆ, महाबाहु अर्जुनन रथद कडॆ हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1865,6 +2198,11 @@ Having thus, with mantras, donned that armour duly on Duryodhana, the regenerate
 Then, O Bharata, a loud uproar arose among thy troops, beholding the Kuru king proceeding like a fathomless ocean.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अगाध समुद्रदंतॆ हॊरट कौरवनन्नु नोडि निन्न सेनॆयल्लि महा शब्धवुंटायितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शब्दो महानासीत् सैन्यानां तव भारत।  
@@ -1874,6 +2212,11 @@ Then, O Bharata, a loud uproar arose among thy troops, beholding the Kuru king p
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भारत! उस समय अगाध समुद्रके समान कुरुनन्दन दुर्योधनको युद्धके लिये प्रस्थान करते देख आपकी सेनामें बड़े जोरसे कोलाहल होने लगा॥७६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि जयद्रथवध पर्वदल्लि दुर्योधनकवचबंधन ऎन्नुव अरवत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

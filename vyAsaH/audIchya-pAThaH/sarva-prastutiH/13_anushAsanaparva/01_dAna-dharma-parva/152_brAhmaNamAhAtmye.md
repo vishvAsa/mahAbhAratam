@@ -14,6 +14,11 @@ title_full = "152 कार्तवीर्य अर्जुनको दत
 
 कार्तवीर्य अर्जुनको दत्तात्रेयजीसे चार वरदान प्राप्त होनेका एवं उनमें अभिमानकी उत्पत्तिका वर्णन तथा ब्राह्मणोंकी महिमाके विषयमें कार्तवीर्य अर्जुन और वायुदेवताके संवादका उल्लेख
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दत्तात्रेयनिंद नाल्कु वरगळन्नु पडॆदु गर्विष्टनाद कार्तवीर्यार्जुननु तनगिंतलू ब्राह्मणरु श्रेष्ठ ऎन्नुवुदन्नु आकाशवाणि मत्तु वायुविनिंद केळिदुदु (1-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "152 कार्तवीर्य अर्जुनको दत
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Tell us, O king, what is that reward attached to the worship of Brahmanas, seeing which thou worshippest them, O thou of superior intelligence! Indeed, what is that success, flowing from their worship, guided by which thou worshippest them?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “जनाधिप! महामते! ब्राह्मणपूजॆयल्लि याव प्रयोजनवन्नु कंडु नीनु अवरन्नु पूजिसुत्तीयॆ? अथवा याव कर्मद अभ्युदयवागुवुदॆंदु भाविसि नीनु अवरन्नु अर्चिसुत्तीयॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _युधिष्ठिरने कहा—_ जनेश्वर! आप �
 "Bhishma said, 'In this connection is cited this old narrative of a conversation between Pavana and Arjuna, O Bharata!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भारत! इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद पवन मत्तु अर्जुनर संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -94,6 +109,13 @@ _भीष्मजीने कहा—_ भरतनन्दन! इस व�
 <details><summary>Ganguli</summary>
 
 Endued with a thousand arms and great beauty the mighty Kartavirya, in days of yore, became the lord of all the world. He had his capital in the city of Mahishmati.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+माहिष्मतियल्लि सहस्रभुजि श्रीमान् महाबल कार्यवीर्यनु ई समस्त लोकद प्रभुवागिद्दनु.
+
+आ सत्यविक्रम हैहयनु रत्नाकरवति सागरांबरॆ पृथ्वियन्नु संपूर्णवागि आळुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -130,6 +152,11 @@ Endued with a thousand arms and great beauty the mighty Kartavirya, in days of y
 <details><summary>Ganguli</summary>
 
 Of unbaffled prowess, that chief of the Haihaya race of Kshatriyas swayed the whole earth with her belt of seas, together with all her islands and all her precious mines of gold and gems. Keeping before him the duties of the Kshatriya order, as also humility and Vedic knowledge, the king made large gifts of wealth unto the Rishi Dattatreya. Indeed, the son of Kritavirya thus adored the great ascetic who, becoming pleased with him, asked him to solicit three boons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृतवीर्यन मगनु क्षत्रधर्मवन्नु पुरस्करिसि विनय मत्तु शास्त्रविधिगळिंद मुनि दत्तात्रेयनिगॆ तन्न वित्तवॆल्लवन्नू दानमाडि आराधिसिदनु. आ कारणदिंद संहृष्टनाद द्विज दत्तात्रेयनु अवनिगॆ मूरु वरगळन्नु केळलु आमंत्रिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -169,6 +196,16 @@ Of unbaffled prowess, that chief of the Haihaya race of Kshatriyas swayed the wh
 <details><summary>Ganguli</summary>
 
 Thus requested by the Rishi in respect of boons, the king addressed him, saying, 'Let me become endued with a thousand arms when I am in the midst of my troops. While, however, I remain at home let me have, as usual only two arms! Indeed, let combatants, when engaged in battle, behold me possessed of a thousand arms, observant also of high vows, let me succeed in subjugating the whole earth by dint of my prowess. Having acquired the earth righteously, let me sway her with vigilance. There is a fourth boon which, O foremost of regenerate persons, I solicit thee to grant. O faultless one, in consequence of the disposition to favour me, it behoveth thee to grant it to me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु वरवन्नु केळॆंदु हेळलु नृपनु ई मातन्नाडिदनु: “विपुलव्रत! सेनामध्यदल्लि नानु सहस्रबाहुवागबेकु. मनॆयल्लिरुवाग द्विबाहुवागिये इरबेकु. नन्न
+सहस्रबाहुगळन्नु रणदल्लि सैनिकरु नोडुवंतागलि. विक्रमदिंद इडी महियन्नु गॆद्दु अदन्नु नानु धर्मदिंद आलस्यरहितनागि पालिसुवंतागलि.
+
+द्विजसत्तम! नानु निन्निंद नाल्कनॆय ई वरवन्नू केळुत्तेनॆ. अनिंदित! नन्नमेलॆ अनुग्रह माडुवुदादरॆ ननगॆ ई वरवन्नू कॊडबेकु. नानेनादरू मिथ्याचारवन्नु आश्रयिसिदरॆ सत्पुरुषरु नन्नन्नु शिक्षिसि सन्मार्गक्कॆ तरुवंतागलि.” [^bmr_13_137_137_1]
+
+[^bmr_13_137_137_1]: त्वदाश्रयम् (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -212,6 +249,11 @@ Thus requested by the Rishi in respect of boons, the king addressed him, saying,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु हेळिद नराधिपनिगॆ आ द्विजनु हागॆये आगलि ऎंदु हेळिदनु. हीगॆ आ दीप्ततेजस्विगॆ ई वरगळु दॊरकिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स द्विजः प्राह तथास्त्विति नराधिपम्।  
@@ -236,6 +278,11 @@ Thus requested by the Rishi in respect of boons, the king addressed him, saying,
 <details><summary>Ganguli</summary>
 
 Dependent that I am on thee, whenever I may happen to go wrong, let the righteous come forth to instruct and set me right!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ ज्वलनार्कसमद्युतियु रथवन्नेरि “वीर्य, धैर्य, यशस्सु, शौच, विक्रम अथवा ओजस्सिनल्लि नन्न समनादवरु यारिद्दारॆ?” ऎंदु उद्घोषिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -269,6 +316,11 @@ Dependent that I am on thee, whenever I may happen to go wrong, let the righteou
 <details><summary>Ganguli</summary>
 
 Thus addressed, the Brahmana replied unto the king, saying, 'So let it be!' Even thus were those boons acquired by that king of blazing effulgence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु आ मातन्नु मुगिसुवुदरॊळगागिये अंतरिक्षदल्लि अशरीरवाणियु हेळितु: “मूढ! क्षत्रियनिगिंतलू ब्राह्मणनु श्रेष्ठनॆंब विषयवु निनगॆ तिळियदु. ब्राह्मणन जॊतॆगूडिये क्षत्रियनु प्रजॆगळन्नु रक्षिसुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -305,6 +357,11 @@ Thus addressed, the Brahmana replied unto the king, saying, 'So let it be!' Even
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “प्रसन्ननादरॆ नानु भूतगळन्नु सृष्टिसबल्लॆनु. कृद्धनादरॆ अवुगळन्नु विनाशगॊळिसबल्लॆनु. कर्म, मनसा अथवा वाचा ब्राह्मणनु ननगिंतलू श्रेष्ठनल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुर्यां भूतानि तुष्टोऽहं क्रुद्धो नाशं तथानये।  
@@ -328,6 +385,11 @@ _कार्तवीर्य अर्जुनने कहा_ —मैं
 <details><summary>Ganguli</summary>
 
 Riding then on his car whose splendour resembled that of fire or the Sun, the monarch, blinded by his great prowess, said, 'Who, indeed, is there that can be regarded as my equal in patience and energy, in fame and heroism, in prowess and strength?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु श्रेष्ठनु ऎन्नुवुदु हिंदिन वादवायितु. ईग क्षत्रियने श्रेष्ठनॆंबुदु सिद्धांतवागिदॆ. प्रजापालनॆयल्लि इवरिब्बरू सेरिरुवरॆंदु हेळुत्तीयॆ. आदरॆ इदरल्लि ऒंदु विशेषवु काणुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -362,6 +424,11 @@ After he had uttered these words, an invisible voice in the welkin said, 'O igno
 "Arjuna said, 'When gratified, I am able to create many creatures. When angry, I am able to destroy all. In thought, word, and deed, I am the foremost. The Brahmana is certainly not above me!' The first proposition here is that the Brahmana is superior to the Kshatriya. The counter-proposition is that the Kshatriya is superior. Thou hast said, O invisible being that the two are united together (in the act upon which the Kshatriya's superiority is sought to be based). A distinction, however, is observable in this. It is seen that Brahmanas take refuge with Kshatriyas. The Kshatriyas never seek the refuge of Brahmanas. indeed, throughout the earth, the Brahmanas, accepting such refuge under the pretence of teaching the Vedas, draw their sustenance from the Kshatriyas. The duty of protecting all creatures is vested in Kshatriyas. It is from the Kshatriyas that the Brahmanas derive their sustenance. How then can the Brahmana be superior to the Kshatriyas?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरु क्षत्रियनन्नु आश्रयिसिरुत्तारॆये हॊरतु क्षत्रियनु ब्राह्मणरन्नु आश्रयिसिरुवुदिल्ल. भुवियल्लि वेदगळ अध्ययन-अध्यापनगळन्नु आश्रयिसिरुव विप्ररु क्षत्रियर अन्नवन्ने ऊटमाडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणाः संश्रिताः क्षत्रं न क्षत्रं ब्राह्मणाश्रितम्।  
@@ -392,6 +459,11 @@ After he had uttered these words, an invisible voice in the welkin said, 'O igno
 Well, I shall from today, bring under my subjection, your Brahmanas who are superior to all creatures but who have mendicancy for their occupation and who are so self-conceited!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजॆगळ परिपालना धर्मवु क्षत्रियरन्ने आश्रयिसिदॆ. क्षत्रियरिंदले ब्राह्मणर वृत्तियु नडॆयुत्तिरुवाग ब्राह्मणनु हेगॆ श्रेष्ठनागुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियेष्वाश्रितो धर्मः प्रजानां परिपालनम्।  
@@ -411,6 +483,11 @@ Well, I shall from today, bring under my subjection, your Brahmanas who are supe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंदिनिंद नानु सर्वभूतप्रधानरॆंदु हेळिकॊळ्ळुव, सदा भैक्षवृत्तियल्लिये इरुव, तम्मन्ने संभावितरॆंदु तिळिदिरुव विप्ररन्नु नन्न वशदल्लि इरिसिकॊळ्ळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -437,6 +514,13 @@ Well, I shall from today, bring under my subjection, your Brahmanas who are supe
 <details><summary>Ganguli</summary>
 
 What the virgin Gayatri has said from the welkin is not true.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दिवियल्लि कन्यॆ गायत्रियु हेळुव ई मातु सत्यवल्ल. इदूवरॆगॆ अवशरागिरुव मृगचर्मधारी ब्राह्मणरॆल्लरन्नू नानु जयिसुत्तेनॆ. मूरु लोकगळल्लि यारू – अवरु देवतॆगळे आगिरलि अथवा मनुष्यरागिरलि – नन्नन्नु राज्यभ्रष्टनन्नागि माडलाररु. आदुदरिंद ब्राह्मणरिगिंत नाने श्रेष्ठनु. [^bmr_13_137_137_2]
+
+[^bmr_13_137_137_2]: त्वनयासत्यं (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -479,6 +563,11 @@ What the virgin Gayatri has said from the welkin is not true.
 Robed in skins, the Brahmanas move about in independence. I shall bring those independent wights under my subjection. Deity or man, there is none in the three worlds who can hurl me from the sovereignty I enjoy. Hence, I am certainly superior to the Brahmanas. This world that is now regarded as having Brahmanas for its foremost denizens shall soon be made such as to have Kshatriyas for its foremost denizens. There is none that is capable of bearing my might in battle!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु ब्राह्मणने श्रेष्ठवॆंब लोकवन्नु क्षत्रियने श्रेष्ठनॆन्नुवंतॆ माडुत्तेनॆ. युद्धदल्लि नन्न बलवन्नु सहिसलु यारिगॆ उत्साहविदॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य ब्रह्मोत्तरं लोकं करिष्ये क्षत्रियोत्तरम्।  
@@ -511,6 +600,11 @@ Hearing these words of Arjuna, the welkin-ranging goddess became agitated. Then 
 "Arjuna said, 'Oh, I see that thou hast today shown thy devotion and attachment to the Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुनन मातन्नु केळि निशाचरी आकाशवाणियु भयग्रस्तळादळु. आग अंतरिक्षदल्लिद्द वायुवु मातनाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनस्य वचः श्रुत्वा वित्रस्ताभून्निशाचरी।  
@@ -536,6 +630,11 @@ Hearing these words of Arjuna, the welkin-ranging goddess became agitated. Then 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“ई कलुष भाववन्नु तॊरॆदु ब्राह्मणरिगॆ नमस्करिसु. अवर कुरितु पापवन्नॆसगुववन राष्ट्रदल्लि क्षोभॆयुंतागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्यजैनं कलुषं भावं ब्राह्मणेभ्यो नमस्कुरु।  
@@ -555,6 +654,11 @@ Hearing these words of Arjuna, the welkin-ranging goddess became agitated. Then 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महीपाल! इल्लदिद्दरॆ ब्राह्मणरे निन्न ई गर्ववन्नु उपशमनगॊळिसुत्तारॆ. महाबलशालिगळु हतोत्साहिगळागि निन्न राष्ट्रवन्ने बिट्टु होगुत्तारॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -581,6 +685,11 @@ Hearing these words of Arjuna, the welkin-ranging goddess became agitated. Then 
 Tell me now what kind of earthly creature is the Brahmana!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीन्यारॆंदु राजनु केळलु मारुतनु हेळिदनु: “नानु देवदूत वायुवु. निनगॆ हितवादुदन्ने हेळुत्तिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं राजा कस्त्वमित्याह ततस्तं प्राह मारुतः।  
@@ -605,6 +714,11 @@ Tell me now what kind of earthly creature is the Brahmana!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “अहो! इंदु नीनु विप्रर कुरितु भक्तिरागवन्नु प्रदर्शिसुत्तिद्दीयॆ. भूमियंतिरुव ब्राह्मणनु यारादरू इद्दरॆ अवनु यारॆंदु हेळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -636,6 +750,11 @@ _कार्तवीर्य अर्जुनने कहा—_ वाय
 Tell me, does a superior Brahmana resemble the Wind in any respect? Or, is he like Water, or Fire, or the Sun, or the Firmament?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा गुणदल्लि वायु, जल, अग्नि, सूर्य, आकाश इवुगळिगॆ समनाद ब्राह्मणोत्तमनिद्दरॆ ननगॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वायोर्वा सदृशं किंचिद् ब्रूहि त्वं ब्राह्मणोत्तमम्।  
@@ -645,6 +764,11 @@ Tell me, does a superior Brahmana resemble the Wind in any respect? Or, is he li
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अथवा यदि कोई जल, अग्नि, सूर्य, वायु एवं आकाशके समान श्रेष्ठ ब्राह्मण हो तो उसको भी बताइये॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि पवनार्जुनसंवादे ब्राह्मणमहात्म्यॆ ऎन्नुव नूरामूवत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

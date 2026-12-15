@@ -14,6 +14,11 @@ title_full = "004 दारुकका अर्जुनको सूचना
 
 दारुकका अर्जुनको सूचना देनेके लिये हस्तिनापुर जाना, बभ्रुका देहावसान एवं बलराम और श्रीकृष्णका परमधाम-गमन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननन्नु बरहेळि कृष्णनु दारुकनन्नु हस्तिनापुरक्कॆ कळुहिसिदुदु; स्त्रीयरन्नु रक्षिसलु द्वारकॆगॆ कळुहिसिद बभ्रुवू हतनागलु ताने द्वारकॆगॆ होगि वसुदेवनिगॆ अर्जुननु बरुवव वरॆगॆ कायलु हेळिदुदु (1-11). बलरामनु महानागन रूपवन्नु तळॆदु समुद्रवन्नु सेरिदुदु (12-15). जरनॆंब व्याधनिंद हॊडॆयल्पट्ट कृष्णनु दिववन्नु सेरिदुदु (16-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "004 दारुकका अर्जुनको सूचना
 <details><summary>Ganguli</summary>
 
 Vaishampayana said: "Then Daruka and Keshava and Vabhru left that spot, following in the wake of Rama (for discovering his retreat). They beheld that hero of infinite energy sitting thoughtfully, reclining his back against a tree, in a solitary spot of earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर दारुक, बभ्रु मत्तु केशवरु बलरामन हॆज्जॆय गुरुतन्ने हिडिदुकॊंडु हॊरटरु. अवरु अल्लि ऒंदु वृक्षदडियल्लि चिंतामग्ननागि निंतिरुव अनंतवीर्य रामनन्नु कंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Finding Rama of great soul, Krishna commanded Daruka, saying, ‘Going to the Kurus, inform Partha of this great slaughter of the Yadus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन बळिहोदनंतर महानुभाव कृष्णनु दारुकनिगॆ आज्ञापिसिदनु: “शीघ्रवे कुरुगळल्लिगॆ होगि यदुगळ वधॆयन्नू ई महा अंत्यवन्नू पार्थनिगॆ तिळिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समासाद्य महानुभावं  
@@ -101,6 +116,11 @@ Let Arjuna come here quickly, hearing of the destruction of the Yadavas through 
 "Thus addressed, Daruka, deprived of his senses by grief, proceeded on a car to the (capital of the) Kurus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणर शापदिंद यादवरु मृतरादुदन्नु केळि कूडले अर्जुननु इल्लिगॆ बरलि!” इदन्नु केळिद दारुकनु चेतनवन्ने कळॆदुकॊंडंथवनागि रथदल्लि कुरुगळ कडॆ नडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनः क्षिप्रमिहोपयातु  
@@ -128,6 +148,11 @@ Let Arjuna come here quickly, hearing of the destruction of the Yadavas through 
 <details><summary>Ganguli</summary>
 
 After Daruka had gone away, Keshava, seeing Vabhru waiting on him, told him these words: ‘Do thou go quickly for protecting the ladies. Let not robbers do them any injury, tempted by the wealth (that is with them).’
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दारुकनु हॊरटुहोगलु केशवनु हत्तिरदल्लिद्द बभ्रुवन्नु नोडि हेळिदनु: “नीनु शीघ्रवागि होगि स्त्रीयरन्नु रक्षिसु. वित्तलोभदिंद दस्युगळु अवरन्नु हिंसिसदिरलि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -161,6 +186,11 @@ After Daruka had gone away, Keshava, seeing Vabhru waiting on him, told him thes
 <details><summary>Ganguli</summary>
 
 Thus commanded by Keshava, Vabhru, still helpless with wine but cheerless at the slaughter of his kinsmen, departed. He had rested for a while by the side of Keshava, but as soon as he had proceeded to a distance, the iron-bolt, attaching itself to a mallet in the hands of a hunter, suddenly sprang of itself upon that solitary survivor of the Yadava race and slew him, who also had been included in the curse of the Brahmanas. Beholding Vabhru slain, Keshava of great energy addressed his elder brother and said, ‘Do thou, O Rama wait for me here till I place the ladies under the care of kinsmen.’
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+केशवन निर्देशनदंतॆ आ बांधवर वधॆयिंद आर्दितनागिद्द मत्तु कुडिदु अमलेरिद्द बभ्रुवु हॊरटनु. केशवन सन्निधियिंद अवनु हॊरटिद्दष्टे ऒम्मॆले आ गुंपिनिंद यारो ऎसॆद मुसुलवॊंदु अवनिगॆ हॊडॆदु ब्राह्मणर शापक्कॆ गुरियागिद्द बभ्रुवू मरणहॊंदिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -209,6 +239,11 @@ Thus commanded by Keshava, Vabhru, still helpless with wine but cheerless at the
 "Entering the city of Dwaravati, Janardana said these words unto his father, ‘Do thou protect all the ladies of our house, till Dhananjaya comes. At the skirts of the forest Rama is waiting for me. I shall meet him today.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बभ्रुवु हतनादुदन्नु नोडि कृष्णनु अग्रज अण्णनिगॆ हीगॆंदनु: “राम! स्त्रीयरन्नु यारादरू नम्म बांधवरिगॆ ऒप्पिसि बरुववरॆगू इल्लिये नन्न प्रतीक्षॆयिंदिरु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इहैव त्वं मां प्रतीक्षस्व राम  
@@ -236,6 +271,11 @@ Thus commanded by Keshava, Vabhru, still helpless with wine but cheerless at the
 <details><summary>Ganguli</summary>
 
 This great carnage of the Yadus has been beheld by me even as I beheld before the carnage of those Kshatriyas who were the foremost ones of Kuru’s race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर द्वारकापुरियन्नु प्रवेशिसि जनार्दननु तन्न तंदॆगॆ हेळिदनु: “धनंजयन आगमनवन्नु प्रतीक्षिसुत्ता नीनु नम्म स्त्रीयरन्नु रक्षिसबेकु! बलरामनु वनदल्लि ननगागि कायुत्तिद्दानॆ. नानु अवनन्नु सेरुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -267,6 +307,11 @@ This great carnage of the Yadus has been beheld by me even as I beheld before th
 It is impossible for me to see this city of the Yadavas without the Yadus beside me. Know that proceeding to the woods I shall practise penances with Rama in my company.’
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु इल्लि यदुगळ ई निधनवन्नू हिंदॆ कुरुपुंगव राजर निधनवन्नू नोडिदॆ. यादवरिल्लद ई पुरियन्नु नानु इंदु नोडलु शक्यनिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्टं मयेदं निधनं यदूनां  
@@ -294,6 +339,11 @@ It is impossible for me to see this city of the Yadavas without the Yadus beside
 <details><summary>Ganguli</summary>
 
 Having said these words, Krishna touched the feet of his father with his head, and quickly left his presence. Then a loud wail of sorrow arose from the ladies and children of his house.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रामनॊंदिगॆ वनवन्नु सेरि तपस्सन्नाचरिसुत्तेनॆ!” हीगॆ हेळि शिरसा अवन पादगळन्नु स्पर्शिसि नमस्करिसि कृष्णनु त्वरॆमाडि हॊरटुहोदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -325,6 +375,11 @@ Having said these words, Krishna touched the feet of his father with his head, a
 Hearing that loud sound of wailing uttered by the weeping ladies, Keshava retraced his foot-steps and said unto them, ‘Arjuna will come here. That foremost of man will relieve you of your grief.’
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग पुरदल्लिद्द स्त्री-कुमारर महा कूगु केळिबंदितु. रोदिसुत्तिरुव स्त्रीयर शब्धवन्नु केळि केशवनु अवरन्नु हिंदिरुगलु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो महान् निनदः प्रादुरासीत्  
@@ -352,6 +407,11 @@ Hearing that loud sound of wailing uttered by the weeping ladies, Keshava retrac
 <details><summary>Ganguli</summary>
 
 "Proceeding then to the forest, Keshava beheld Rama sitting in a solitary spot thereof.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ई पुरक्कॆ सव्यसाचियु बरुत्तानॆ मत्तु आ नराग्र्यनु निम्मन्नु दुःखदिंद बिडुगडॆगॊळिसुत्तानॆ.” अनंतर केशवनु होगि वनद पक्कदल्लि एकांगियागि योचनामग्ननागि निंतिद्द बलरामनन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -383,6 +443,11 @@ Hearing that loud sound of wailing uttered by the weeping ladies, Keshava retrac
 He also saw that Rama had set himself to Yoga and that from out his mouth was issuing a mighty snake. The colour of that snake was white.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+योगयुक्तनागिद्द अवन मुखदिंद महानागवॊंदु हॊरबरुत्तिरुवुदन्नु अवनु नोडिदनु. अवनु नोडुत्तिद्दंतॆये श्वेतवर्णद आ महा सर्पवु समुद्रद कडॆ हरिदु होयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथापश्यद् योगयुक्तस्य तस्य  
@@ -410,6 +475,11 @@ He also saw that Rama had set himself to Yoga and that from out his mouth was is
 <details><summary>Ganguli</summary>
 
 Leaving the human body (in which he had dwelt so long), that high-souled naga of a 1,000 heads and having a form as large as that of a mountain, endued besides with red eyes, proceeded along that way which led to the ocean. Ocean himself, and many celestial snakes, and many sacred Rivers were there, for receiving him with honour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ देहवन्नु बिट्टु हॊरबंद पर्वतदष्टे ऎत्तर हॆडॆयन्नु ऎत्तिद्द आ साविर हॆडॆगळ, कॆंपु बायिय नागवन्नु दिव्य पुण्य नदिगळॊडनॆ समुद्रवु स्वागतिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -443,6 +513,11 @@ Leaving the human body (in which he had dwelt so long), that high-souled naga of
 <details><summary>Ganguli</summary>
 
 There were Karkotaka and Vasuki and Takshaka and Prithusravas and Varuna and Kunjara, and Misri and Sankha and Kumuda and Pundarika, and the high-souled Dhritarashtra, and Hrada and Kratha and Sitikantha of fierce energy, and Chakramanda and Atishanda, and that foremost of Nagas called Durmukha, and Amvarisha, and king Varuna himself, O monarch.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! कार्कोटक, वासुकि, तक्षक, पृथुश्रवा, वरुण, कुंजर, मिश्री, शंख, कुमुद, पुंडरीक, हागॆये महात्म नाग धृतराष्ट्र, ह्राद, क्राथ, उग्रतेजस्वि शितिकंठ, मत्तु स्वयं राजा वरुणनु मेलॆद्दु अवनन्नु अभिनंदिसि स्वागतिसि अर्घ्यपाद्यगळिंद पूजिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -484,6 +559,12 @@ Advancing forward and offering him the Arghya and water to wash his feet, and wi
 "After his brother had thus departed from the (human) world, Vasudeva of celestial vision, who was fully acquainted with the end of all things, wandered for some time in that lonely forest thoughtfully. Endued with great energy he then sat down on the bare earth. He had thought before this of everything that had been fore-shadowed by the words uttered by Gandhari in former days.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अण्णनु हॊरटुहोगलु दिव्यदृष्टियॆल्लवू
+हॊरटुहोयितॆंदु तिळिदु वासुदेवनु शून्य वनदल्लि चिंतिसुत्ता तिरुगाडुत्तिद्दनु. अनंतर, आ अग्र्यतेजस्वियु भूमिय मेलॆ मलगिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्युद्‌गम्य स्वागतेनाभ्यनन्दं-  
@@ -517,6 +598,11 @@ Advancing forward and offering him the Arghya and water to wash his feet, and wi
 He also recollected the words that Durvasas had spoken at the time his body was smeared by that Rishi with the remnant of the Payasa he had eaten (while a guest at Krishna’s house). The high-souled one, thinking of the destruction of the Vrishnis and the Andhakas, as also of the previous slaughter of the Kurus, concluded that the hour (for his own departure from the world) had come.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लवू हीगॆये आगुत्तदॆ ऎंदु अवनिगॆ मॊदले तिळिदित्तु. हिंदॆ गांधारियु हेळिद मातुगळन्नू, दुर्वासनु ऎंजलु पायसवन्नु मैगॆ हच्चिकॊळ्ळलु हेळिदुदन्नू कृष्णनु नॆनपिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्वाससा पायसोच्छिष्टलिप्ते  
@@ -540,6 +626,13 @@ He also recollected the words that Durvasas had spoken at the time his body was 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अंधक-वृष्णिगळ विनाश मत्तु कुरुक्षयद कुरितु चिंतिसुत्तिद्द आ महानुभावनु संक्रमण[^bmr_16_005_5_1] कालवु बंदितॆंदु तिळिदु इंद्रियगळन्नु नियंत्रिसिकॊंडनु.
+
+[^bmr_16_005_5_1]: तानु कालातीतनागुव काल
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -568,6 +661,11 @@ He also recollected the words that Durvasas had spoken at the time his body was 
 <details><summary>Ganguli</summary>
 
 He then restrained his senses (in Yoga).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळु, मातु, मत्तु मनस्सुगळन्नु नियंत्रिसिकॊंडु महायोगदल्लि कृष्णनु मलगिकॊंडनु. आग उग्र बेटॆगार जरनु जिंकॆयन्नु अरसुत्ता अल्लिगॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -611,6 +709,11 @@ Conversant with the truth of every topic, Vasudeva, though he was the Supreme De
 "A fierce hunter of the name of Jara then came there, desirous of deer. The hunter, mistaking Keshava, who was stretched on the earth in high Yoga, for a deer, pierced him at the heel with a shaft and quickly came to that spot for capturing his prey. Coming up, Jara beheld a man dressed in yellow robes, rapt in Yoga and endued with many arms. Regarding himself an offender, and filled with fear, he touched the feet of Keshava.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+योगयुक्तनागि मलगिद्द केशवनन्नु जिंकॆयॆंदु शंकिसिद आ बेटॆगार जरनु तिळियदॆ सायकदिंद अवन पादद हिम्मडिगॆ हॊडॆदु, तानु हॊडॆद बेटॆयन्नु हिडियलु त्वरॆमाडि मुंदॆ होदनु. अल्लि आ लुब्धकनु पीतांबरवन्नु धरिसिद्द अनेक बाहुगळन्नु हॊंदिद्द योगयुक्त पुरुषनन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जराथ तं देशमुपाजगाम  
@@ -652,6 +755,11 @@ Conversant with the truth of every topic, Vasudeva, though he was the Supreme De
 The high-souled one comforted him and then ascended upwards, filling the entire welkin with splendour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महा अपराधवन्नॆसगिदॆनॆंदु तिळिदु आर्तरूपनाद अवनु कृष्णन पादगळन्नु शिरसा समस्करिसि हिडिदुकॊंडनु. अवनन्नु समाधानपडिसि महात्म कृष्णनु तन्न कांतियिंद भूम्याकाशगळन्नु बॆळगिसुत्ता मेलेरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्वाऽऽत्मानं त्वपराद्धं स तस्य  
@@ -679,6 +787,11 @@ The high-souled one comforted him and then ascended upwards, filling the entire 
 <details><summary>Ganguli</summary>
 
 When he reached Heaven, Vasava and the twin Ashvinis and Rudra and the Adityas and the Vasus and the Viswedevas, and Munis and Siddhas and many foremost ones among the Gandharvas, with the Apsaras, advanced to receive him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वर्गवन्नु सेरिद अवनन्नु वासव इंद्र, अश्विनी देवतॆगळु, रुद्र-आदित्यरु, वसवरु, विश्वेदेवरु, मुनिगळु, सिद्धरु, गंधर्वमुख्यरु मत्तु जॊतॆगॆ अप्सरॆयरु स्वागतिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -710,6 +823,11 @@ When he reached Heaven, Vasava and the twin Ashvinis and Rudra and the Adityas a
 Then, O king, the illustrious Narayana of fierce energy, the Creator and Destroyer of all, that preceptor of Yoga, filling Heaven with his splendour, reached his own inconceivable region.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अनंतर आ उग्रतेजस्वी, ऎल्लवक्कू मूलनू अंत्यनू आद, योगाचार्य भगवान् नारायणनु तन्न कांतियिंद भूम्याकाशगळन्नु बॆळगिसुत्ता तन्न महात्म अप्रमेय स्थानवन्नु अलंकरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राजन् भगवानुग्रतेजा  
@@ -737,6 +855,11 @@ Then, O king, the illustrious Narayana of fierce energy, the Creator and Destroy
 <details><summary>Ganguli</summary>
 
 Krishna then met the deities and (celestial) Rishis and Charanas, O king, and the foremost ones among the Gandharvas and many beautiful Apsaras and Siddhas and Saddhyas. All of them, bending in humility, worshipped him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अल्लि कृष्णनु देव-ऋषिगळु मत्तु चारणरॊंदिगॆ सेरिदनु. गंधर्वाग्ररू, श्रेष्ठ अप्सरॆयरू, सिद्धरू, साध्यरू अवनिगॆ तलॆबागि पूजिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -774,6 +897,11 @@ Krishna then met the deities and (celestial) Rishis and Charanas, O king, and th
 The deities all saluted him, O monarch, and many foremost of Munis and Rishis worshipped him who was the Lord of all. The Gandharvas waited on him, hymning his praises, and Indra also joyfully praised him."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! देवतॆगळु आनंददिंद अवनन्नु स्वागतिसिदरु. मुनिश्रेष्ठरु वेदमंत्रगळिंद आ ईशनन्नु अर्चिसिदरु. गंधर्वरु अवनन्नु स्तुतिसि, पूजिसिदरु. इंद्रनू कूड प्रीतियिंद अवनन्नु अभिनंदिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं वै देवाः प्रत्यनन्दन्त राजन्  
@@ -785,6 +913,11 @@ The deities all saluted him, O monarch, and many foremost of Munis and Rishis wo
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! देवताओंने भगवान्‌का अभिनन्दन किया। श्रेष्ठ महर्षियोंने ऋग्वेदकी ऋचाओंद्वारा उनकी पूजा की। गन्धर्व स्तुति करते हुए खड़े रहे तथा इन्द्रने भी प्रेमवश उनका अभिनन्दन किया॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि मौसलपर्वणि श्रीकृष्णस्य स्वलोकगमन ऎन्नुव ऐदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

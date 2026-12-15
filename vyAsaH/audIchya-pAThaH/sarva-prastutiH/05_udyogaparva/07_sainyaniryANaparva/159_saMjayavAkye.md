@@ -14,6 +14,11 @@ title_full = "159 धृतराष्ट्र और संजयका स�
 
 धृतराष्ट्र और संजयका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+“दोषगळॆल्लवन्नू दुर्योधनन मेलॆ हाकुवुदु सरियल्ल” ऎंदु संजयनु धृतराष्ट्रनिगॆ हेळिदुदु (1-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "159 धृतराष्ट्र और संजयका स�
 <details><summary>Ganguli</summary>
 
 "Janamejaya said, 'After the soldiers had been arrayed thus in order of battle (on the field of Kurukshetra), what, O bull among Brahmanas, did the Kauravas then do, urged as they were by destiny itself?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “द्विजर्षभ! हीगॆ कुरुक्षेत्रदल्लि युद्धक्कॆ सेनॆगळु सेरलु कालदिंद प्रचोदितराद कौरवरु एनु माडिदरु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _जनमेजयने पूछा—_ द्विजश्रेष्ठ!
 "Dhritarashtra said, 'Come, O Sanjaya, tell me with the fullest details all that hath happened in the encampment of the Kuru and the Pandava troops.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भरतर्षभ! होराडलु सेनॆगळु सेरिरलु महाराज धृतराष्ट्रनु संजयनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा व्यूढेष्वनीकेषु यत्तेषु भरतर्षभ।  
@@ -90,6 +105,11 @@ _वैशम्पायनजीने कहा—_ भरतकुलभू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“संजय! बा! कुरुपांडव सेनॆगळल्लि सेना निवेशनगळल्लि एनॆल्ल नडॆयितो अवॆल्लवन्नू एनन्नू बिडदे ननगॆ हेळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +136,13 @@ _वैशम्पायनजीने कहा—_ भरतकुलभू�
 <details><summary>Ganguli</summary>
 
 I regard destiny to be superior, and exertion useless, for although I understand the evil consequences of war that will lead only to ruin, still I am unable to restrain my son who rejoices in gambling and considers deceit to be wisdom. Understanding everything, I am not yet able to secure my own welfare.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दैववे हॆच्चिनदु मत्तु पुरुषप्रयत्नगळु अनर्थकवॆंदु तिळिदुकॊंडिद्देनॆ. क्षयवन्नु प्रारंभिसुव युद्धद दोषगळन्नू तिळिदुकॊंडिद्देनॆ.
+
+आदरू कॆट्ट प्रज्ञॆयुळ्ळ, मोसद द्यूतवन्नाडुव पुत्रनन्नु नियंत्रिसलु मत्तु नन्न हितदल्लिरुवंतॆ माडलू अशक्तनागिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -160,6 +187,11 @@ I regard destiny to be superior, and exertion useless, for although I understand
 O Suta, my understanding is capable of seeing the defects (of measures), but when I approach Duryodhana, that understanding of mine turneth away (from that right path).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूत! दुर्योधनन बळियिरुवाग नन्न बुद्धियु दोषगळन्नु काणुवुदिल्ल. आदरॆ अवनिल्लदिरुवाग पुनः अदु हिंदिन स्थितिगॆ बरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवत्येव हि मे सूत बुद्धिर्दोषानुदर्शिनी।  
@@ -185,6 +217,11 @@ O Suta, my understanding is capable of seeing the defects (of measures), but whe
 When such is the case, O Sanjaya, that will be which must be. Indeed, the sacrifice of one's corporeal body in battle is the laudable duty of every Kshatriya.'
 
 "Sanjaya said, 'This question, O great king, that thou hast put, is indeed, worthy of thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! आगबेकादुदु आगिये आगुत्तदॆ. हागिरुवाग रणदल्लि देहवन्नु त्यागिसुवुदु पूजितवाद क्षत्रियधर्मवल्लवे?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -217,6 +254,11 @@ When such is the case, O Sanjaya, that will be which must be. Indeed, the sacrif
 It behoveth thee not, however, to impute entire fault to Duryodhana only.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “महाराज! नीनु केळिरुव ई प्रश्नॆयु युक्तवादुदे. निनगॆ तक्कुदे आगिदॆ. आदरॆ दोषगळन्नॆल्लवन्नू दुर्योधनन मेलॆ हाकुवुदु सरियल्ल. पार्थिव! इदर कुरितु नानु हेळुव मातुगळन्नु संपूर्णवागि केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वद्युक्तोऽयमनुप्रश्नो महाराज यथेच्छसि ।  
@@ -241,6 +283,11 @@ _संजयने कहा—_ महाराज! आपने जो कु
 <details><summary>Ganguli</summary>
 
 Listen to me, O king, as I speak of this exhaustively. That man who cometh by evil in consequence of his own misconduct, should never impute the fault to either time or the gods. O great king, he amongst men who perpetrateth every wicked act, deserveth to be slain in consequence of his perpetrating those acts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्नदे कॆट्ट नडतॆयिंद अशुभवन्नु पडॆद नरनु दैववन्नागली कालवन्नागली निंदिसुवुदु सरियल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -281,6 +328,11 @@ Listen to me, O king, as I speak of this exhaustively. That man who cometh by ev
 Afflicted with injuries in consequence of the match at dice, the sons of Pandu, however, with all their counsellors quietly bore all those injuries, looking up, O best of men, to thy face alone. Hear from me fully, O king, of the slaughter that is about to take place in battle, of steeds and elephants and kings endued with immeasurable energy. Hearing patiently, O thou that art endued with great wisdom, of the destruction of the world in the fierce battle that has been brought about, come to this conclusion and no other, viz., that man is never the agent of his acts right or wrong. Indeed, like a wooden machine, man is not an agent (in all he does).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! सर्व दुष्टप्रवृत्तियन्नु मुंदुवरिसिकॊंडु होगुव मनुष्यनन्नु निंदनीयवादुगळन्नु मुंदुवरॆसिकॊंडु होगिद्दुदक्कॆ सर्वलोकदल्लियू वध्यनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाराज मनुष्येषु निन्द्यं यः सर्वमाचरेत्।  
@@ -300,6 +352,11 @@ Afflicted with injuries in consequence of the match at dice, the sons of Pandu, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुजश्रेष्ठ! मोसदिंद द्यूतदल्लि सोलिसल्पट्ट पांडवरु अमात्यरॊंदिगॆ निन्न मुखवन्ने नोडिकॊंडु ऎल्ल दुःखगळन्नू सहिसिकॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -325,6 +382,11 @@ Afflicted with injuries in consequence of the match at dice, the sons of Pandu, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+समरदल्लि कुदुरॆगळ, आनॆगळ, अमिततेजस राजर संहारवु नडॆयुवुदॆल्लवन्नू नन्निंद केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +424,11 @@ Afflicted with injuries in consequence of the match at dice, the sons of Pandu, 
 In this respect, three opinions are entertained; some say that everything is ordained by God; some say that our acts are the result of free-will; and others say that our acts are the result of those of our past lives.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! स्थिरवागिद्दुकॊंडु सर्वलोकगळ क्षयवन्नु तरुव महायुद्धवु हेगॆ नडॆयितॆन्नुवुदन्नु नन्निंद केळि विमनस्कनागु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थिरो भूत्वा महाप्राज्ञ सर्वलोकक्षयोदयम्।  
@@ -381,6 +448,11 @@ In this respect, three opinions are entertained; some say that everything is ord
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषनु शुभ अथवा अशुभ याव कर्मगळ कर्तारनू अल्ल. अस्वतंत्रनागिरुव पुरुषनु दारक्कॆ कट्टिद यंत्रदंतॆ कर्मगळन्नु माडुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -408,6 +480,11 @@ In this respect, three opinions are entertained; some say that everything is ord
 Listen then, therefore, with patience, to the evil that hath come upon us.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु ईश्वरनु निर्धरिसुत्तानॆ ऎंदू कॆलवरु नडॆयुवुदॆल्लवू नम्म स्व-इच्छॆयिंद आगुवुदॆंदू मत्तु अन्यरु पूर्वकर्मगळिंद ऎल्लवू नडॆयुववॆंदु - हीगॆ मूरु रीतिय अभिप्रायगळिवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केचिदीश्वरनिर्दिष्टाः केचिदेव यदृच्छया ।  
@@ -418,6 +495,13 @@ Listen then, therefore, with patience, to the evil that hath come upon us.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कोई ईश्वरकी प्रेरणासे कार्य करते हैं, कुछ लोग आकस्मिक संयोगवश कर्मोंमें प्रवृत्त होते हैं तथा दूसरे बहुत-से लोग अपने पूर्वकर्मोंकी प्रेरणासे कार्य करते हैं। इस प्रकार ये कार्यकी त्रिविध अवस्थाएँ देखी जाती हैं, इसलिये इस महान् संकटमें पड़कर आप स्थिरभावसे (स्वस्थ चित्त होकर) सारा वृत्तान्त सुनिये॥१५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भीष्माभिषेचन पर्वदल्लि संजयवाक्यदल्लि नूराऐवत्तारनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भीष्माभिषेचन पर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-4/18, उपपर्वगळु-57/100, अध्यायगळु-819/1995, श्लोकगळु-26687/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

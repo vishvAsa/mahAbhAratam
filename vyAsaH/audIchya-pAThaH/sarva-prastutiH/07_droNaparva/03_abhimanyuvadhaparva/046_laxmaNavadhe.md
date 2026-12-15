@@ -14,6 +14,11 @@ title_full = "046 अभिमन्युके द्वारा लक्ष
 
 अभिमन्युके द्वारा लक्ष्मण तथा क्राथपुत्रका वध और सेनासहित छः महारथियोंका पलायन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अभिमन्युविनिंद दुर्योधनन मग लक्ष्मणन वधॆ (1-17). द्रोण, कृप, कर्ण, अश्वत्थाम, बृहद्बल, कृतवर्म ई षड्रथरु अभिमन्युवन्नु आक्रमणिसलु अभिमन्युवु अवरन्नु हिम्मॆट्टिसि जयद्रथननन्नु आक्रमणिसि, क्राथनन्नु वधिसिदुदु (18-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "046 अभिमन्युके द्वारा लक्ष
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, 'That which thou tellest me, O Suta, about the battle, fierce and terrible, between the one and the many, and the victory of that illustrious one, that story of the prowess of Subhadra's son is highly wonderful and almost incredible. I do not, however, regard it as a marvel that is absolutely beyond belief in the case of those that have righteousness for their refuge.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “सूत! अनेकरॊंदिगॆ ऒब्बन घोर तुमुल संग्रामदल्लि जयवु आ महात्मनदे आगुत्तित्तॆंदु नीनु हेळुत्तिरुवॆ.
+
+सौभद्रन ई विक्रमवु आश्चर्यकरवू नंबलसाध्यवू आगिदॆ. आदरॆ धर्मवु यार आश्रयवागिरुवुदो अंथवरिगॆ इवु अद्भुतवेनल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +89,11 @@ _धृतराष्ट्र बोले—_ सूत! जैसा कि 
 After Duryodhana was beaten back and a hundred princes slain, what course was pursued by the warriors of my army against the son of Subhadra?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नूरु राजपुत्ररू हतरागि दुर्योधननु विमुखनागलु सौभद्रनन्नु ऎदुरिसलु नन्नवरु याव उपायवन्नु हूडिदरु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधने च विमुखे राजपुत्रशते हते।  
@@ -106,6 +123,11 @@ After Duryodhana was beaten back and a hundred princes slain, what course was pu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “मुखवु ऒणगि होगि, कण्णुगळु तिरुगुत्तिरलु, शरीरगळु बॆवतिरलु, रोमगळु निमिरॆद्दु, पलायनदल्लिये उत्साहिगळागि, शत्रुगळन्नु जयिसुवुदरल्लि निरुत्साहिगळागि, हतरागिद्द सहोदररु-तंदॆयंदिरु-पुत्ररु-मित्ररु-संबंधिगळु-बांधवरन्नु अल्लल्लिये बिट्टु तावु कुळितिद्द कुदुरॆ आनॆगळन्नु अवसर पडिसुत्ता ओडि होगुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +181,11 @@ _संजयने कहा—_ महाराज! आपके सभी स
 Beholding them broken and routed, Drona and Drona's son, and Vrihadvala, and Kripa, and Duryodhana, and Karna, and Kritavarman, and Suvala's son (Sakuni), rushed in great wrath against the unvanquished son of Subhadra. Almost all these, O king, were beaten back by thy grandson. Only one warrior then, viz., Lakshmana, brought up in luxury, accomplished in arrows, endued with great energy, and fearless in consequence of inexperience and pride, proceeded against the son of Arjuna. Anxious about his son, his father (Duryodhana) turned back for following him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु हागॆ प्रभग्नरादुदन्नु नोडि द्रोण, द्रौणि, बृहद्बल, कृप, दुर्योधन, कर्ण, कृतवर्म, मत्तु सौबलरु संक्रुद्धरागि अपराजित सौभद्रनन्नु आक्रमणिसिदरु. राजन्! अवरन्नू कूड हॆच्चुपालु निन्न मॊम्मगनु विमुखरन्नागि माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् प्रभग्नांस्तथा दृष्ट्वा द्रोणो द्रौणिर्बृहद्बलः।  
@@ -180,6 +207,11 @@ Beholding them broken and routed, Drona and Drona's son, and Vrihadvala, and Kri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अवरल्लि ऒब्ब – सुखदल्लिये बॆळॆदिद्द, बाल्यदिंदलू दर्प-भयगळन्नु तॊरॆदिद्द, इष्वस्त्रगळन्नु चॆन्नागि तिळिदिद्द, महातेजस्वि लक्ष्मणनु आर्जुनियन्नु ऎदुरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +238,11 @@ Beholding them broken and routed, Drona and Drona's son, and Vrihadvala, and Kri
 Other mighty car warriors, turned back for following Duryodhana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगन मेलिन प्रीतियिंद अवन तंदॆ दुर्योधननू अवनन्नु हिंबालिसिदनु. इतर महारथरू हिंदिरुगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमन्वगेवास्य पिता पुत्रगृद्धी न्यवर्तत।  
@@ -225,6 +262,11 @@ Other mighty car warriors, turned back for following Duryodhana.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मोडगळु मळॆगरॆदु पर्वतवन्नु मुच्चुवंतॆ अवनु मत्तु अवन अनुयायिगळु बाणगळिंद अभिमन्युवन्नु मुच्चिबिट्टरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -256,6 +298,11 @@ Other mighty car warriors, turned back for following Duryodhana.
 <details><summary>Ganguli</summary>
 
 All of them then drenched Abhimanyu with showers of arrows, like clouds pouring rain on the mountain-breast. Abhimanyu, however, single-handed, began to crush them like the dry wind that blows in every direction destroying gathering masses of clouds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मदिसिद सलगवन्नु इन्नॊंदु मदिसिद सलगवु ऎदुरिसुवंतॆ रणदल्लि कार्ष्णियु तन्न तंदॆय समीपदल्लिये निंतु कार्मुकवन्नु ऎत्ति हिडिदिद्द निन्न मॊम्मग, दुर्धर्ष, नोडलु सुंदरनागिद्द, अत्यंत सुखदल्लि बॆळॆदिद्द, धनेश्वरन मगनंतिद्द शूर लक्ष्मणनन्नु ऎदुरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -293,6 +340,11 @@ All of them then drenched Abhimanyu with showers of arrows, like clouds pouring 
 Like one infuriated elephant encountering another, Arjuna's son then encountered thy invincible grandson, Lakshmana, of great personal beauty, endued with great bravery, staying near his father with outstretched bow, brought up in every luxury, and resembling a second prince of the Yakshas. Encountering Lakshmana, that slayer of hostile heroes, viz., the son of Subhadra, had his two arms and chest struck with his sharp shafts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎदुरिसलु परवीरह सौभद्रनु लक्ष्मणन निशित तीक्ष्ण शरगळिंद बाहुगळु मत्तु ऎदॆयल्लि हॊडॆयल्पट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लक्ष्मणेन तु संगम्य सौभद्रः परवीरहा।  
@@ -319,6 +371,11 @@ Like one infuriated elephant encountering another, Arjuna's son then encountered
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! कोलिनिंद हॊडॆयल्पट्ट सर्पदंतॆ संक्रुद्धनाद निन्न मॊम्मगनु निन्न मॊम्मगनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संक्रुद्धो वै महाराज दण्डाहत इवोरगः।  
@@ -344,6 +401,11 @@ Like one infuriated elephant encountering another, Arjuna's son then encountered
 Thy grandson, the mighty-armed Abhimanyu then, filled with rage like a snake struck (with a rod), addressing, O king, thy (other) grandson, said, 'Look well on this world, for thou shalt (soon) have to go to the other. In the very sight of all thy kinsmen, I will despatch thee to Yama's abode.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ई लोकवन्नॆल्ल ऒम्मॆ चॆन्नागि नोडिको! इन्नॊंदु लोकक्कॆ होगलिरुवॆ. बांधवरॆल्लरू नोडुत्तिरुवंतॆ निन्नन्नु नानु यमसादनक्कॆ कळुहिसुत्तेनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुदृष्टः क्रियतां लोको ह्यमुं लोकं गमिष्यसि।  
@@ -367,6 +429,11 @@ Thy grandson, the mighty-armed Abhimanyu then, filled with rage like a snake str
 <details><summary>Ganguli</summary>
 
 Saying thus that slayer of hostile heroes, viz., the mighty-armed son of Subhadra, took out a broad-headed arrow that resembled a snake just emerged from its slough.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि परवीरह महाबाहु सौभद्रनु पॊरॆबिट्ट सर्पदंतिद्द भल्लवन्नु तॆगॆदु प्रयोगिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -398,6 +465,11 @@ Saying thus that slayer of hostile heroes, viz., the mighty-armed son of Subhadr
 <details><summary>Ganguli</summary>
 
 That shaft, sped by Abhimanyu's arms, cut off the beautiful head, decked with ear-rings, of Lakshmana, that was graced with a beautiful nose, beautiful eye-brows, and exceedingly good-looking curls.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदु सुंदरनागिद्द लक्ष्मणन सुंदर मूगु, सुंदर हुब्बु, मुंगुरुळुगळ, कुंडलगळन्नु धरिसिद्द, शिरवन्नु अपहरिसितु. लक्ष्मणनु हतनादुदन्नु नोडि जनरु हाहाकार माडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -437,6 +509,11 @@ That shaft, sped by Abhimanyu's arms, cut off the beautiful head, decked with ea
 Beholding Lakshmana slain, thy troops uttered exclamations of Oh and, Alas. Upon the slaughter of his dear son, Duryodhana became filled with rage. That bull among Kshatriyas then loudly urged the Kshatriyas under him, saying, 'Slay this one!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न प्रियपुत्रनु कॆळगुरुळलु क्रुद्धनागि क्षत्रियर्षभ दुर्योधननु “इवनन्नु कॊल्लि!” ऎंदु क्षत्रियरिगॆ कूगि हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लक्ष्मणं निहतं दृष्ट्वा हाहेत्युच्चुक्रुशुर्जनाः।  
@@ -467,6 +544,11 @@ Beholding Lakshmana slain, thy troops uttered exclamations of Oh and, Alas. Upon
 <details><summary>Ganguli</summary>
 
 Then Drona, and Kripa, and Karna, and Drona's son and Vrihadvala, and Kritavarman, the son of Hridika,--these six car-warriors,---encompassed Abhimanyu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग द्रोण, कृप, कर्ण, द्रोणपुत्र, बृहद्बल, हार्दिक्य कृतवर्म ई षड्रथरु अवनन्नु मुत्तिगॆ हाकिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -500,6 +582,11 @@ Then Drona, and Kripa, and Karna, and Drona's son and Vrihadvala, and Kritavarma
 Piercing them with sharp arrows and beating them off from him, the son of Arjuna fell with great speed and fury upon the vast forces of Jayadratha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरन्नु निशित बाणगळिंद गायगॊळिसि विमुखरन्नागि माडि आर्जुनियु क्रुद्धनागि वेगदिंद सैंधवन महाबलद मेलॆ ऎरगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्तु विद्ध्वा शितैर्बाणैर्विमुखीकृत्य चार्जुनिः ॥ २० ॥  
@@ -529,6 +616,11 @@ Piercing them with sharp arrows and beating them off from him, the son of Arjuna
 <details><summary>Ganguli</summary>
 
 Thereupon, the Kalingas, the Nishadas, and the valiant son of Kratha, all clad in mail, cut off his path by encompassing him with their elephant-division.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दारियल्लिये गजसेनॆयिंद रक्षितराद कलिंगरु, निषादरु मत्तु वीर्यवान् क्राथपुत्रनु अवनन्नु आक्रमणिसिदरु. विशांपते! आगले इत्यर्थवागुवंतह युद्धवु नडॆयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -561,6 +653,11 @@ Thereupon, the Kalingas, the Nishadas, and the valiant son of Kratha, all clad i
 <details><summary>Ganguli</summary>
 
 The battle then that took place between Phalguni's son and those warriors was obstinate and fierce.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आर्जुनियु आ गजसेनॆयन्नु अंबरदल्लिरुव नूरारु कप्पु मोडगळन्नु भिरुगाळियु चदुरिसुत्तदॆयो हागॆ चॆल्लापिल्लि माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -602,6 +699,11 @@ The battle then that took place between Phalguni's son and those warriors was ob
 Then the son of Arjuna began to destroy that elephant-division as the wind coursing in every direction destroys vast masses of gathering clouds in the welkin. Then Kratha covered the son of Arjuna with showers of arrows, while many other car-warriors headed by Drona, having returned to the field, rushed at him, scattering sharp and mighty weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग क्राथनु शरव्रातगळिंद आर्जुनियन्नु मुसुकिदनु. अष्टरल्लिये द्रोणप्रमुख रथरु हिंदिरुगि बंदु पुनः परमास्त्रगळन्नु प्रयोगिसुत्ता सौभद्रनन्नु आक्रमणिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः क्राथः शरव्रातैरार्जुनिं समवाकिरत्।  
@@ -625,6 +727,11 @@ Then the son of Arjuna began to destroy that elephant-division as the wind cours
 <details><summary>Ganguli</summary>
 
 Checking all those weapons by means of his own arrows, the son of Arjuna began to afflict the son of Kratha with ceaseless showers of shafts, with great despatch and inspired by the desire of slaying his antagonist. The latter's bow and shafts, and bracelets, and arms, and head decked with diadem, and umbrella, and standard, and charioteer, and steeds, were all cut off and felled by Abhimanyu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवुगळन्नु तप्पिसिकॊंडु आर्जुनियु त्वरॆमाडि अवनन्नु कॊल्ललु बयसि क्राथपुत्रनन्नु अप्रमेय शरौघदिंद हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -651,6 +758,11 @@ Checking all those weapons by means of his own arrows, the son of Arjuna began t
 <details><summary>Ganguli</summary>
 
 When Kratha's son, possessed of nobility of lineage, good behaviour, acquaintance with the scriptures, great strength, fame, and power of arms, was slain, the other heroic combatants almost all turned away from the fight.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवुगळु धनुस्सु-बाण-केयूरगळॊंदिगॆ अवन बाहुगळन्नू, मुकुट धरिसिद शिरवन्नू, चत्र-ध्वजगळन्नू, सारथि-कुदुरॆगळन्नू कॆळगॆ बीळिसिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -680,6 +792,11 @@ When Kratha's son, possessed of nobility of lineage, good behaviour, acquaintanc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कुल-शील-शिक्षण-शक्ति, कीर्ति मत्तु अस्त्रबलगळिंद कूडिद अवनु हतनागलु निम्मवरल्लि प्रायशः ऎल्ल वीररू युद्धदिंद हिम्मॆट्टिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलशीलश्रुतिबलैः कीर्त्या चास्त्रबलेन च।  
@@ -689,6 +806,11 @@ When Kratha's son, possessed of nobility of lineage, good behaviour, acquaintanc
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कुल, शील, शास्त्रज्ञान, बल, कीर्ति तथा अस्त्र-बलसे सम्पन्न उस वीर क्राथपुत्रके मारे जानेपर आपकी सेनाके प्रायः सभी शूरवीर सैनिक युद्ध छोड़कर भाग गये॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोणपर्वदल्लि अभिमन्युवधपर्वदल्लि लक्ष्मणवध ऎन्नुव नल्वत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

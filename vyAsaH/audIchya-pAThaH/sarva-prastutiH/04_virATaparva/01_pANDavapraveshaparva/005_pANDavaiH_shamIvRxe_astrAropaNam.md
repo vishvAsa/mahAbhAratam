@@ -24,6 +24,11 @@ title_full = "005 पाण्डवोंका विराटनगरके 
 
 पाण्डवोंका विराटनगरके समीप पहुँचकर श्मशानमें एक शमीवृक्षपर अपने अस्त्र-शस्त्र रखना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवरु विराटनगरद बळि तलुपिदुदु (1-8). तम्म तम्म आयुधगळन्नु इळिसि, ऒट्टिगे कट्टि, नगरद हॊरगिन श्मशानद समीपदल्लिद्द शमीवृक्षद मेलिरिसि, मरद रॆंबॆगॆ ऒंदु शववन्नु नेतुहाकिसि पांडवरु विराटनगरवन्नु प्रवेशिसिदुदु (9-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "005 पाण्डवोंका विराटनगरके 
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Girding their waists with swords, and equipped with finger-protectors made of iguana skins and with various weapons, those heroes proceeded in the direction of the river Yamuna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आ वीररु खड्गगळन्नु बिगिदु, आयुधधारिगळागि, तोळ्बंदि मत्तु बॆरळु बंदिगळन्नु कट्टिकॊंडु कालिंदी नदियॆडॆगॆ नडॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +84,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And those bowmen desirous of (speedily) recovering their kingdom, hitherto living in inaccessible hills and forest fastnesses, now terminated their forest-life and proceeded to the southern bank of that river.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर आ धन्विगळु गिरिदुर्ग वनदुर्गगळल्लि तंगुत्ता काल्नडुगॆयल्लि दक्षिण तीरक्कॆ सागिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -111,6 +126,11 @@ And those bowmen desirous of (speedily) recovering their kingdom, hitherto livin
 <details><summary>Ganguli</summary>
 
 And those mighty warriors endued with great strength and hitherto leading the lives of hunters by killing the deer of the forest, passed through Yakrilloma and Surasena, leaving behind, on their right, the country of the Panchalas, and on their left, that of the Dasarnas. And those bowmen, looking wan and wearing beards and equipped with swords, entered Matsya's dominions leaving the forest, giving themselves out as hunters.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महेष्वास महाबल पांडवरु मृगगळन्नु बेटॆयाडुत्ता उत्तरदल्लि दशार्ण मत्तु दक्षिणदल्लि पांचालगळ मध्यॆ यकृल्लोम शूरसेनगळ मूलक, बेडरॆंदु हेळिकॊळ्ळुत्ता, काडिन कडॆयिंद मत्स्यदेशवन्नु प्रवेशिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -159,6 +179,13 @@ And those mighty warriors endued with great strength and hitherto leading the li
 And on arriving at that country, Krishna addressed Yudhishthira, saying, 'We see footpaths here, and various fields.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनपदवन्नु सेरिद नंतर कृष्णॆयु राजनिगॆ हेळिदळु: “ऒंदु कालुदारियू हलवारु हॊलगद्दॆगळू काणुत्तिवॆ. नोडु!
+
+विराटन राजधानियु इन्नू दूरदल्लिदॆ ऎंदु तोरुत्तदॆ. बलवान्! इन्नॊंदु रात्रियन्नु इल्लिये कळॆयोण. ननगॆ आयासवागुत्तिदॆ. ”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यैकपद्यो दृश्यन्ते क्षेत्राणि विविधानि च।  
@@ -204,6 +231,11 @@ From this it appears that Virata's metropolis is still at a distance. Pass we he
 Yudhishthira answered, "O Dhananjaya of Bharata's race, do thou take up Panchali and carry her. Just on emerging from this forest, we arrive at the city."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भारत! धनंजय! पांचालियन्नु ऎत्तिकॊंडु नडॆ! काडन्नु दाटि राजधानियल्लिये तंगोण!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनंजय समुद्यम्य पाञ्चालीं वह भारत।  
@@ -236,6 +268,11 @@ Vaisampayana continued, "Thereupon like the leader of a herd of elephants, Arjun
 Arjuna said, "Hard by yon cemetery and near that inaccessible peak is a mighty Sami tree, throwing-about its gigantic branches and difficult to ascend.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अर्जुननु गजराजनंतॆ द्रौपदियन्नु ऎत्तिकॊंडु नगरवन्नु तलुपि अवळन्नु कॆळगिळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामादायार्जुनस्तूर्णं द्रौपदीं गजराडिव ।  
@@ -263,6 +300,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजधानियन्नु तलुपि कौंतेयनु अर्जुननिगॆ हेळिदनु: “आयुधगळन्नु नावु ऎल्लिरिसि पुरवन्नु प्रवेशिसोण?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजधानीं सम्प्राप्य कौन्तेयोऽर्जुनमब्रवीत्।  
@@ -282,6 +324,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! आयुधगळॊंदिगॆ नावु पुरवन्नु प्रवेशिसिदरॆ जनरल्लि उद्वेगवन्नुंटुमाडुत्तेवॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -330,6 +377,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Nor is there any human being, who, I think, O Pandu's son, will espy us depositing our arms at that place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नम्मवरल्लि ऒब्बरादरू गुरुतिसल्पट्टरु ऎंदरॆ पुनः हन्नॆरडु वर्षगळ वनवासवन्नु प्रवेशिसुत्तेवॆ ऎंदु प्रतिज्ञॆयन्ने माडिल्लवे?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्वादश वर्षाणि प्रवेष्टव्यं वने पुनः।  
@@ -354,6 +406,11 @@ Nor is there any human being, who, I think, O Pandu's son, will espy us depositi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “मनुष्येंद्र! ई दुरारोह श्मशानद समीपदल्लिये गुड्डद मेलॆ दट्टवाद विशाल रॆंभॆगळन्नुळ्ळ दॊड्ड शमी वृक्षविदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -385,6 +442,11 @@ _अर्जुनने कहा—_ राजन्! श्मशानभ�
 That tree is in the midst of an out-of-the way forest abounding in beasts and snakes, and is in the vicinity of a dreary cemetery.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! मृगसर्पगळिंद कूडिद काडिन दारियल्लिरुव ई मरद बळि याव मनुष्यर सुळियू काणुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चापि विद्यते कश्चिन्मनुष्य इति मे मतिः।  
@@ -410,6 +472,11 @@ That tree is in the midst of an out-of-the way forest abounding in beasts and sn
 <details><summary>Ganguli</summary>
 
 Stowing away our weapons on the Sami tree, let us, O Bharata, go to the city, and live there, free from anxiety!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आयुधगळन्नु इदरल्लि कट्टिट्टु नावु नगरक्कॆ होगोण. अल्लि नावु बेकादष्टु समय इरबहुदु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -449,6 +516,11 @@ Stowing away our weapons on the Sami tree, let us, O Bharata, go to the city, an
 Vaisampayana continued, "Having O bull of the Bharata race spoken thus to king Yudhishthira the just, Arjuna prepared to deposit the weapons (on the tree).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भरतर्षभ! धर्मात्म युधिष्ठिरनिगॆ ई रीति हेळि अवनु शस्त्रगळन्नु इरिसलु हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा स राजानं धर्मराजं युधिष्ठिरम्।  
@@ -474,6 +546,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And that bull among the Kurus, then loosened the string of the large and dreadful Gandiva, ever producing thundering twang and always destructive of hostile hosts, and with which he had conquered, on a single car, gods and men and Nagas and swelling provinces.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदरिंद देव-मनुष्य-सर्पगळन्नू, अनेक जनपदगळन्नू एकरथनागि जयिसिदनो आ उदार महाघोषवन्नुंटुमाडुव, शत्रुगणगळन्नु संहरिसुव आ भयंकर गांडीवद हॆदॆयन्नु कुरुनंदननु सडिलिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -508,6 +585,11 @@ And that bull among the Kurus, then loosened the string of the large and dreadfu
 And the warlike Yudhishthira, that represser of foes, unfastened the undecaying string of that bow with which he had defended the field of Kurukshstra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परंतप वीर युधिष्ठिरनु यावुदरिंद कुरुक्षेत्रवन्नु रक्षिसिदनो आ सवॆयद धनुस्सिन हॆदॆयन्नु बिच्चिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन वीरः कुरुक्षेत्रमभ्यरक्षत् परंतपः।  
@@ -535,6 +617,11 @@ And the warlike Yudhishthira, that represser of foes, unfastened the undecaying 
 <details><summary>Ganguli</summary>
 
 And the illustrious Bhimasena unstrung that bow by means of which that sinless one had vanquished in fight the Panchals and the lord of Sindhu, and with which, during his career of conquest, he had, single-handed, opposed innumerable foes, and hearing whose twang which was like unto the roar of the thunder or the splitting of a mountain, enemies always fly (in panic) from the field of battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! यावुदरिंद प्रभु भीमसेननु संग्रामदल्लि पांचालरन्नु जयिसिद्दनो, दिग्विजयदल्लि बहुशत्रुगळन्नु एकांगियागि तडॆडिद्दनो, छेदित पर्वतद अथवा सिडिलिन स्फोटदंतिद्द यावुदर ठेंकारवन्नु केळि शत्रुगळु रणदिंद ओडिहोगुत्तिद्दरो, यावुदरिंद राज सैंधवनन्नु सदॆबडिदिद्दनो, आ बिल्लिन हॆदॆयन्नु भीमसेननु इळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -583,6 +670,11 @@ And the illustrious Bhimasena unstrung that bow by means of which that sinless o
 And that son of Pandu of coppery complexion and mild speech who is endued with great prowess in the field, and is called Nakula in consequence of his unexampled beauty in the family, then unfastened the string of that bow with which he had conquered all the regions of the west.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदरिंद पश्चिम दिक्कन्नु गॆद्दिद्दनो, यावुदन्नु ऎळॆदु युद्धदल्लि अरिगळन्नु गोळाडिसिद्दनो आ बिल्लिन हॆदॆयन्नु पांडवनु सडिसिलिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजयत् पश्चिमामाशां धनुषा येन पाण्डवः।  
@@ -623,6 +715,11 @@ And that son of Pandu of coppery complexion and mild speech who is endued with g
 And the heroic Sahadeva also, possessed of a mild disposition, then united the string of that bow with which he had subjugated the countries of the south.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर, दाक्षिण्यशील प्रभु सहदेवनु दक्षिण दिक्कन्नु जयिसिद आयुधद हॆदॆयन्नु बिच्चिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दक्षिणां दक्षिणाचारो दिशं येनाजयत् प्रभुः।  
@@ -651,6 +748,11 @@ And the heroic Sahadeva also, possessed of a mild disposition, then united the s
 <details><summary>Ganguli</summary>
 
 And with their bows, they put together their long and flashing swords, their precious quivers, and their arrows sharp as razors.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हॊंबण्णद नीळ खड्गगळन्नू, बहुबॆलॆय भत्तळिकॆगळन्नू, चूपाद मॊनॆय बाणगळन्नू, बिल्लुगळॊडनॆ इरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -713,6 +815,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्वतः नकुलने आ मरवन्नु हत्ति सुरक्षितवागिरलॆंदु तानु तिळिदॆडॆगळल्लि बिल्लुगळन्नु इरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामुपारुह्य नकुलो धनूंषि निदधे स्वयम्।  
@@ -741,6 +848,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 And he tied them fast on those parts of the tree which he thought would not break, and where the rain would not penetrate.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मळॆय नीरिनिंद तोयुत्तदॆयॆंदु कंडुबंदल्लॆल्ला अवुगळन्नु गट्टि हग्गगळिंद बिगियागि कट्टिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -783,6 +895,13 @@ And he tied them fast on those parts of the tree which he thought would not brea
 <details><summary>Ganguli</summary>
 
 And the Pandavas hung up a corpse (on the tree), knowing that people smelling the stench of the corpse would say--here sure, is a dead body, and avoid the tree from a distance. And on being asked by the shepherds and cowherds regarding the corpse, those repressers of foes said unto them, 'This is our mother, aged one hundred and eighty years. We have hung up her dead body, in accordance with the custom observed by our forefathers.' And then those resisters of foes approached the city.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दूरदिंदले दुर्गंधवन्नु मूसि इल्लि शववन्नु कट्टिदॆयॆंदु तिळिदु मनुष्यरु ई शमी वृक्षवन्नु वर्जिसुवरॆंदु पांडवरु मृतशरीरवॊंदन्नु अदक्कॆ कट्टिदरु.
+
+दनकायुववरु मत्तु कुरिकायुववरु केळिदरॆ “इवळु नोरॆंभत्तु वर्षगळ नम्म तायि. नम्मु पूर्वजरु नडॆसिकॊंडु बंद कुलधर्मदंतॆ नावु अवळ शरीरवन्नु मरक्कॆ तगुलिहाकिद्देवॆ” ऎंदु हेळुत्ता, आ परंतप, शत्रुनाशक पांडवरु नगरवन्नु प्रवेशिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -837,6 +956,11 @@ And the Pandavas hung up a corpse (on the tree), knowing that people smelling th
 And for purposes of non-discovery Yudhisthira kept these (five) names for himself and his brothers respectively, viz., Jaya, Jayanta, Vijaya, Jayatsena, and Jayatvala.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु तमगॆ जय, जयंत, विजय, जयत्सेन मत्तु जयद्बल ऎंदु गुप्तनामगळन्नु इट्टुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जयो जयन्तो विजयो जयत्सेनो जयद्बलः।  
@@ -868,6 +992,11 @@ And for purposes of non-discovery Yudhisthira kept these (five) names for himsel
 Then they entered the great city, with the view to passing the thirteenth year undiscovered in that kingdom, agreeably to the promise (to Duryodhana)."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर प्रतिज्ञॆयंतॆ हदिमूरनॆय वर्षदल्लि जनरमध्यॆ वेष मरॆयिसिकॊंडु वासिसलु आ महानगरवन्नु प्रवेशिसिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो यथाप्रतिज्ञाभिः प्राविशन् नगरं महत्।  
@@ -877,6 +1006,11 @@ Then they entered the great city, with the view to passing the thirteenth year u
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तत्पश्चात् उन्होंने अपनी प्रतिज्ञाके अनुसार तेरहवें वर्षका अज्ञातवास पूर्ण करनेके लिये मत्स्यराष्ट्रके उस विशाल नगरमें प्रवेश किया॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद विराटपर्वदल्लि वैराटपर्वदल्लि पुरप्रवेशदल्लि अस्त्रसंस्थापनॆयॆन्नुव ऐदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

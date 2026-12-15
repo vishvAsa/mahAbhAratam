@@ -14,6 +14,11 @@ title_full = "114 युधिष्ठिरका कौशिकी, गं�
 
 युधिष्ठिरका कौशिकी, गंगासागर एवं वैतरणी नदी होते हुए महेन्द्रपर्वतपर गमन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वैतरणी नदिय महात्मॆ (1-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,13 @@ title_full = "114 युधिष्ठिरका कौशिकी, गं�
 (Tirtha-yatra Parva continued)
 
 "Vaisampayana said, 'Then, O Janamejaya, the son of Pandu started from the river Kausiki and repaired in succession to all the sacred shrines. And, O protector of men, he came to the sea where the river Ganga falls into it; and there in the centre of five hundred rivers, he performed the holy ceremony of a plunge.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “जनमेजय! अनंतर पांडवनु कौशिकी नदिगॆ प्रयाण माडि ऒंदाद नंतर इन्नॊंदरंतॆ ऎल्ल पुण्यक्षेत्रगळिगॆ होदनु.
+
+नृप! अवनु सागरवन्नु तलुपि गंगा संगमदल्लि ऐनूरु नदिगळ मध्यॆ स्नानमाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +82,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Then, O ruler of the earth, accompanied by his brothers, the valiant prince proceeded by the shore of the sea towards the land where the Kalinga tribes dwell."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अनंतर वीर वसुधाधिपनु सहोदररॊंदिगॆ समुद्रतीरदल्लि कलिंग देशद कडॆ प्रयाण माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समुद्रतीरेण जगाम वसुधाधिपः।  
@@ -98,6 +115,11 @@ Then, O ruler of the earth, accompanied by his brothers, the valiant prince proc
 <details><summary>Ganguli</summary>
 
 "Lomasa said, 'There is the land, O Kunti's son, where the Kalinga tribes dwell.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “कौंतेय! इदु वैतरणी नदियिरुव कलिंग. इल्लि धर्मनू कूड यज्ञमाडि देवतॆगळ शरणु होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -132,6 +154,11 @@ _तब लोमशजीने कहा—_ कुन्तीकुमार
 Through it passeth the river Vaitarani, on the banks whereof even the god of virtue performed religious river, having first placed himself under the protection of the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सततवू द्विजरु सेविसुव ई उत्तर तीरदल्लि गिरिगळिंद शोभिसुव यज्ञभूमिगॆ ऋषिगळु बरुत्तिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिभिः समुपायुक्तं यज्ञियं गिरिशोभितम्।  
@@ -160,6 +187,11 @@ Through it passeth the river Vaitarani, on the banks whereof even the god of vir
 <details><summary>Ganguli</summary>
 
 Verily, this is the northern bank, inhabited by saints, suitable for the performance of religious rites beautified by a hill, and frequented by persons of the regenerate caste. This spot (in holiness) rivals the path whereby a virtuous man, fit for going to heaven, repairs to the region inhabited by gods. And verily at this spot in former times, other saints likewise worshipped the immortals by the performance of religious rites.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि हिंदॆ ऋषिगळू मत्तु इतररू क्रतुगळन्नु याजिसि देवयानगळ समनाद दारियल्लि स्वर्गक्कॆ होगिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -193,6 +225,11 @@ Verily, this is the northern bank, inhabited by saints, suitable for the perform
 And at the very spot it was that the god Rudra, O king of kings, seized the sacrificial beast and exclaimed, 'This is my share!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! मानवेंद्र! अल्लिये रुद्रनु यागदल्लि ई पशुवु नन्न भाग ऎंदु हेळि पशुवन्नु तॆगॆदकॊंडु होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रैव रुद्रो राजेन्द्र पशुमादत्तवान् मखे।  
@@ -216,6 +253,11 @@ And at the very spot it was that the god Rudra, O king of kings, seized the sacr
 <details><summary>Ganguli</summary>
 
 O chief of the descendants of Bharata, then when the beast was carried away by Siva, the gods spake to him saying, 'Cast not a covetous glance at the property of others, disregarding all the righteous rules.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! पशुवु कळवादाग देवतॆगळु अवनिगॆ हेळिदरु: “बेरॆयवरिगॆ सल्लबेकादुदन्नु तॆगॆदुकॊळ्ळबेड! सकल धर्मवन्नू नाशगॊळिसबेड!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -248,6 +290,11 @@ O chief of the descendants of Bharata, then when the beast was carried away by S
 Then they addressed words of glorification of a pleasing kind to the god Rudra. And they satisfied him by offering a sacrifice, and paid him suitable honours. Thereupon he gave up the beast, and went by the path trodden by the gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवरु रुद्रनन्नु कल्याणरूपि मातुगळिंद स्तुतिसिदरु. इष्टिय मूलक अवनन्नु तृप्तिपडिसि गौरविसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कल्याणरूपाभिर्वाग्भिस्ते रुद्रमस्तुवन् ।  
@@ -273,6 +320,11 @@ Then they addressed words of glorification of a pleasing kind to the god Rudra. 
 Thereupon what happened to Rudra, learn from me, O Yudhishthira!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवनु पशुवन्नु बिट्टु देवयानदल्लि हॊरटु होदनु. युधिष्ठिर! अल्लि रुद्रन कुरितु ऒंदु अनुवंशविदॆ. केळु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स पशुमुत्सृज्य देवयानेन जग्मिवान्।  
@@ -296,6 +348,11 @@ Thereupon what happened to Rudra, learn from me, O Yudhishthira!
 <details><summary>Ganguli</summary>
 
 Influenced by the dread of Rudra, the gods set apart for evermore, the best allotment out of all shares, such as was fresh and not stale (to be appropriated by the god).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“सर्व भोगगळल्लिन उत्तम भागवु रुद्रनिगॆ सेरबेकु ऎंदु रुद्रन मेलिन भयदिंद देवतॆगळु शाश्वत संकल्प माडिकॊंडरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -326,6 +383,11 @@ Influenced by the dread of Rudra, the gods set apart for evermore, the best allo
 <details><summary>Ganguli</summary>
 
 Whosoever performs his ablutions at this spot, while reciting this ancient story, beholds with his mortal eyes the path that leads to the region of the gods.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीरन्नु मुट्टि ई श्लोकवन्नु याव नरनु हाडुत्तानो अवनु देवयानदल्लि प्रयाणिसुत्तानॆ मत्तु अवन कण्णुगळु प्रकाशिसुत्तवॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -364,6 +426,11 @@ Whosoever performs his ablutions at this spot, while reciting this ancient story
 "Vaisampayana said, 'Then all the sons of Pandu and likewise the daughter of Drupada--all of whom were the favoured of Fate--descended to the river Vaitarani, and made libations to the names of their fathers.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर महाभाग सर्व पांडवरू मत्तु द्रौपदियू वैतरणियल्लि इळिदु पितृगळिगॆ तर्पणवन्नित्तरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वैतरणीं सर्वे पाण्डवा द्रौपदी तथा।  
@@ -389,6 +456,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “तपोधन लोमश! भगवन्! नोडु! ई नदिय नीरन्नु मुट्टिदकूडले मानुषलोकवन्नु दाटुत्तेनॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपस्पृश्येह विधिवदस्यां नद्यां तपोबलात्।  
@@ -408,6 +480,11 @@ _उस समय युधिष्ठिर बोले—_ लोमशज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुव्रत! निन्न प्रसाददिंद सर्वलोकगळन्नू काणुत्तिद्देनॆ. इदु महात्म वैखानसर जपद शब्ध!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -447,6 +524,11 @@ _उस समय युधिष्ठिर बोले—_ लोमशज�
 "Lomasa said, 'O Yudhishthira, the place whence this noise comes and reaches thy ears is at the distance of three hundred thousand yojanas, to be sure. O lord of men, rest thou quiet and utter no word. O king, this is the divine forest of the Self-existent One, which hath now come to our view.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “युधिष्ठिर! नीनु केळुत्तिरुव ई ध्वनियु मूरुनूरु साविर (मूरु लक्ष) योजनॆय दूरदिंद बरुवुदु. विशांपते! निःशब्धनागिरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिशतं वै सहस्राणि योजनानां युधिष्ठिर।  
@@ -479,6 +561,11 @@ _लोमशजीने कहा—_ राजा युधिष्ठिर
 There, O king, Viswakarma of a dreaded name performed religious rites.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! राजन्! रम्यवागि प्रकाशिसुत्तिरुव ई वनवु प्रतापवान् विश्वकर्मनु यज्ञमाडिद प्रदेश.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् स्वयम्भुवो राजन् वनं दिव्यं प्रकाशते।  
@@ -504,6 +591,11 @@ There, O king, Viswakarma of a dreaded name performed religious rites.
 On the mighty occasion of that sacrifice, the Self-existent One made a gift of this entire earth with all its hilly and forest tracts, to Kasyapa, by way of gratuity, for ministering as a priest. And then, O Kuru's son, as soon as that goddess Earth was giving away, she became sad at heart, and wrathfully spake the following words to that great lord, the ruler of the worlds, 'O mighty god, it is unworthy of thee to give me away to an ordinary mortal. And this act of gift on thy part will come to nothing; (for) here am I going to descend into the bottom of the nether world.' Then when the blessed saint Kasyapa beheld the goddess Earth, despondent and sad, he, O protector of men, performed a propitiatory act calculated to appease her wrath.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई यज्ञदल्लिये स्वयंभुवु पर्वत, वन प्रदेशगळॊंदिगॆ भूमियन्नु महात्म कश्यपनिगॆ दानवन्नागित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मिन् यज्ञे हि भूर्दत्ता कश्यपाय महात्मने।  
@@ -526,6 +618,13 @@ On the mighty occasion of that sacrifice, the Self-existent One made a gift of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! दानवन्नागित्त कूडले भूमियु दुःखितळागि कोपदिंद लोकेश्वर प्रभुविगॆ हेळिदळु:
+
+“भगवन्! नीनु नन्नन्नु याव मर्त्यनिगू कॊडबारदु. निन्न दानवु निरर्थक. नानु रसातळक्कॆ होगुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवासीदच्च कौन्तेय दत्तमात्रा मही तदा।  
@@ -547,6 +646,11 @@ On the mighty occasion of that sacrifice, the Self-existent One made a gift of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अवळु विषादगॊंडिद्दुदन्नु नोडिद भगवान् ऋषि कश्यपनु भूमियन्नु मॆच्चिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -573,6 +677,11 @@ On the mighty occasion of that sacrifice, the Self-existent One made a gift of t
 And then, O Pandu's son, the Earth was pleased with his pious deed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! अवन तपस्सिगॆ प्रसन्नळाद भूमियु नीरिनिंद मेलॆद्दु वेदिरूपदल्लि बंदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रसन्ना पृथिवी तपसा तस्य पाण्डव।  
@@ -596,6 +705,11 @@ And then, O Pandu's son, the Earth was pleased with his pious deed.
 <details><summary>Ganguli</summary>
 
 And she uprose again from within the waters, and showed herself in the form of a sacred altar. This, O king, is the spot which distinctly manifests the form of an altar. O great monarch, ascend over it, and thou wilt gain valour and strength. And, O king, this is the very altar which reaches as far as the sea, and rests itself upon its bosom. May good luck be thine, do thou mount hereupon, and of thyself cross the sea.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवळे ई संस्थानलक्षणगळिंद वेदियंतॆ प्रकाशिसुत्ताळॆ. महाराज! ई वेदियन्नेरु. नीनु वीर्यवंतनागुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -643,6 +757,11 @@ And she uprose again from within the waters, and showed herself in the form of a
 <details><summary>Ganguli</summary>
 
 And while thou this day mountest upon it, I shall administer the ceremony for averting all evil from thee; for this altar here, as soon as it gets a mortal's touch, at once enters into the sea.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! नीनु वेदियन्नु एरिद तक्षणवे नाने निनगॆ आशीर्वचनगळन्नु नीडुवॆ. अजमीढ! मर्त्यनु ई वेदियन्नु मुट्टिद कूडले अदु समुद्रवन्नु प्रवेशिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -697,6 +816,11 @@ And while thou this day mountest upon it, I shall administer the ceremony for av
 <details><summary>Ganguli</summary>
 
 Salutation to the god who protects the universe!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! “नीनु अग्नि, मित्र, योनि, दिव्य आप मत्तु विष्णुविन रेत हागु अमृतद नाभि!” ऎंब ई सत्यवाक्यवन्नु हेळुत्ता ईग सावकाशवागि ई वेदियन्नु एरु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -797,6 +921,11 @@ Salutation to thee that art beyond the universe! O Lord of gods, vouchsafe thy p
 "Vaisampayana said, 'Then when the ceremony for averting evil had been completed in his behalf, the magnanimous Yudhishthira went into the sea, and having performed all that the saint had bid, repaired to the skirts of the Mahendra hill, and spent the night at that spot.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवनिगॆ आशीर्वचनगळन्नु हेळिद नंतर महात्म युधिष्ठिरनु सागरवन्नु प्रवेशिसिदनु. अवनु हेळिदंतॆ ऎल्लवन्नू माडिद नंतर, महेंद्रपर्वतक्कॆ होगि रात्रियन्नु कळॆदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कृतस्वस्त्ययनो महात्मा  
@@ -808,6 +937,11 @@ Salutation to thee that art beyond the universe! O Lord of gods, vouchsafe thy p
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! तदनन्तर लोमशजीके स्वस्तिवाचन करनेके पश्चात् महात्मा राजा युधिष्ठिरने उनकी बतायी हुई सारी विधियोंका पालन करते हुए समुद्रमें स्नान करनेके लिये प्रवेश किया। इसके बाद महेन्द्रपर्वतपर जाकर रात्रि बितायी॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि महेंद्राचलगमनदल्लि नूराहदिनाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

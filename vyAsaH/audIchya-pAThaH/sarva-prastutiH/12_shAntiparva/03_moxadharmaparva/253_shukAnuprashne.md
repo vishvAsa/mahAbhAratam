@@ -14,6 +14,11 @@ title_full = "253 स्थूल, सूक्ष्म और कारण-श
 
 स्थूल, सूक्ष्म और कारण-शरीरसे भिन्न जीवात्माका और परमात्माका योगके द्वारा साक्षात्कार करनेका प्रकार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+स्थूल, सूक्ष्म मत्तु कारण शरीरगळिंद भिन्नराद जीवात्म-परमात्मरन्नु योगद मूलक साक्षात्करिसुव विधान (1-14).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "253 स्थूल, सूक्ष्म और कारण-श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “शास्त्रचेतसनु शरीरदिंद हॊर बरुव सूक्ष्मभूत जीवात्मनन्नु शास्त्रोक्त कर्मगळिंद नोडुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -56,6 +66,11 @@ _व्यासजी कहते हैं—_ पुत्र! योगश�
 "Vyasa said, 'Those that are conversant with the scriptures behold, with the aid of acts laid down in the scriptures, the Soul which is clothed in a subtile body and is exceedingly subtile and which is dissociated from the gross body in which it resides.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूर्यकिरणगळु हेगॆ ऒंदक्कॊंदु हॊंदिकॊंडु ऎल्लकडॆ चलिसुत्तवॆयो हागू निंतिरुवंतॆ होगुत्तिरुवंतॆ काणुत्तवॆयो हागॆ देहदिंद हॊरट अमानुष सत्त्वगळु लोकगळल्लि संचरिसुत्तिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा मरीच्यः सहिताश्चरन्ति  
@@ -77,6 +92,11 @@ _व्यासजी कहते हैं—_ पुत्र! योगश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीरिनल्लि हेगॆ सूर्यन प्रतिरूप मत्तु तापवु काणुत्तवॆयो हागॆ योगियु शरीरगळल्लि जीवात्मन प्रतिरूपवन्नु काणुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -101,6 +121,11 @@ _व्यासजी कहते हैं—_ पुत्र! योगश�
 <details><summary>Ganguli</summary>
 
 As the rays of the Sun that course in dense masses through every part of the firmament are incapable of being seen by the naked eye though their existence is capable of being inferred by reason, after the same manner, existent beings freed from gross bodies and wandering in the universe are beyond the ken of human vision.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शरीरतत्त्ववन्नु तिळिदिरुव जितेंद्रिय योगिगळु स्थूलशरीरदिंद हॊरटु सूक्ष्म लिंगशरीरवन्नु धरिसिरुव जीवगळन्नु तम्म आत्मन मूलकवागिये नोडुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -136,6 +161,11 @@ As the rays of the Sun that course in dense masses through every part of the fir
 As the effulgent disc of the Sun is beheld in the water in a counter-image, after the same manner the Yogin beholds within gross bodies the existent self in its counter-image. All those souls again that are encased in subtile forms after being freed from the gross bodies in which they resided, are perceptible to Yogins who have subjugated their senses and who are endued with knowledge of the soul. Indeed, aided by their own souls, Yogins behold those invisible beings. Whether asleep or awake, during the day as in the night, and during the night as in day time, they who apply themselves to Yoga after casting off all the creations of the understanding and the Rajas born of acts, as also the very puissance that Yoga begets, succeed in keeping their linga form under complete control. The Jiva that dwells in such Yogins, always endued with the seven subtile entities (viz., Mahat, consciousness, and the five tanmatras of the five elemental entities), roves in all regions of bliss, freed from decrepitude and death. I say 'always', and 'freed from death' only in accordance with the common form of speech, for in reality, that linga form is terminable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्मजनित रजोगुणवन्नु परित्यजिसिरुव मत्तु प्रकृतिसंबंध द्वंद्वगळिंद विमुक्तरागिरुव योगिगळिगॆ मलगिद्दाग मत्तु ऎच्चॆत्तिरुवाग आत्मनु वशनागुत्तानॆ. अवरिगॆ हगलिनंतॆ रात्रियल्लियू, रात्रियंतॆ हगलिनल्लियू निरंतरवागि आत्मदर्शनवागुत्तिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वपतां जाग्रतां चैष सर्वेषामात्मचिन्तितम्।  
@@ -166,6 +196,13 @@ As the effulgent disc of the Sun is beheld in the water in a counter-image, afte
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अंथवरिगॆ नित्यनू, एळु सूक्ष्मगुणगळिंद[^bmr_12_245_245_1] कूडिरुववनू, संचरिसुव स्वभाववुळ्ळवनू, मुप्पु-सावुगळिल्लदवनू मत्तु सर्वव्यापकनू आद भूतात्मनु काणिसिकॊळ्ळुत्तानॆ.
+
+[^bmr_12_245_245_1]: महत्तत्त्व, अहंकार मत्तु पंचमहाभूतगळु (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां नित्यं सदा नित्यो भूतात्मा सततं गुणैः।  
@@ -191,6 +228,11 @@ As the effulgent disc of the Sun is beheld in the water in a counter-image, afte
 That man, however, who (without having been able to transcend them) is under the influence of his mind and understanding, discriminates, even in his dreams, his own body from that of another and experiences (even then) both pleasure and pain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनोबुद्धिगळिगॆ सोत मत्तु स्वदेह-परदेहगळन्नु तिळिदिरुववनु कनसिनल्लियू सुख-दुःखगळन्नु अरियुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनोबुद्धिपराभूतः स्वदेहपरदेहवित् ।  
@@ -214,6 +256,11 @@ That man, however, who (without having been able to transcend them) is under the
 <details><summary>Ganguli</summary>
 
 Yes, in even his dreams he enjoys happiness and suffers misery; and yielding to wrath and cupidity, meets with calamities of various kinds. In his dreams he acquires great wealth and feels highly gratified: accomplishes meritorious acts, and (sees and hears, etc.) as he does in his wakeful hours.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंथवनु कनसिनल्लियू दुःखवन्नु अनुभविसुत्तानॆ. सुखवन्नू अनुभविसुत्तानॆ. निद्रॆयल्लियू कूड क्रोध-लोभगळिगॆ अधीननागि व्यसनवन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -245,6 +292,11 @@ Yes, in even his dreams he enjoys happiness and suffers misery; and yielding to 
 <details><summary>Ganguli</summary>
 
 Wonderful it is to note that jiva, which has to lie within the uterus and amid much internal heat, and which has to pass a period of full ten months in that place, is not digested and reduced to destruction like food within the stomach. Men overwhelmed by the qualities of Rajas and Tamas never succeed in beholding within the gross body: the Jiva-soul which is a portion of the Supreme Soul of transcendent effulgence and which lies within the heart of every creature.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वप्नावस्थॆयल्लिये महा ऐश्वर्यवन्नु पडॆदु संतोषपडुत्तानॆ. अल्लिये पुण्य कार्यगळन्नू माडुत्तानॆ. जाग्रतावस्थॆयल्लिरुववनंतॆ अल्लियू ऎल्लवन्नू नोडुत्तानॆ मत्तु अनुभविसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -292,6 +344,11 @@ They who betake themselves to the science of Yoga for the purpose of obtaining (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तमस्सु मत्तु रजोगुणगळिंद आविष्टरादवरु शरीरदल्लिरुव, हृदयदल्लि स्थितनागिरुव, अतितेजोंशभूतनाद भूतात्मनन्नु काणलाररु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमेतमतितेजोंऽशं भूतात्मानं हृदि स्थितम्।  
@@ -317,6 +374,11 @@ They who betake themselves to the science of Yoga for the purpose of obtaining (
 Amongst the duties that have been laid down for the different modes of life including the fourth mode (or Sannyasa), these to which I have adverted, which have yoga for their foremost, and which imply a cessation of every operation of the Mind and the understanding, have been laid down by Sandilya (in the Chandogya Upanishad).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आत्मदर्शनद इच्छुक शास्त्रयोगपररु जडवाद स्थूल शरीरवन्नू, अमूर्तवाद सूक्ष्मशरीरवन्नू मत्तु वज्रदंतॆ सुदृढवाद कारणशरीरवन्नू दाटबल्लरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योगशास्त्रपरा भूत्वा तमात्मानं परीप्सवः।  
@@ -336,6 +398,13 @@ Amongst the duties that have been laid down for the different modes of life incl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संन्यासाश्रमद कर्मगळन्नु भिन्न-भिन्न रीतियल्लि हेळिद्दारॆ. समाधिय योगवन्ने शांडिल्यनु शम ऎंब हॆसरिनिंद करॆदिद्दानॆ[^bmr_12_245_245_2].
+
+[^bmr_12_245_245_2]: छांदोग्योपनिषत्तिन शांडिल्य ब्राह्मणदल्लि इदु बरुत्तदॆ (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -374,6 +443,11 @@ Having comprehended the seven subtile entities (viz., the senses, the objects of
 [^g12_12_253_1_n6]: The meaning is this: like Yogins, ordinary men even have the linga-sariram. In dreams, the gross body is inactive. Only the subtile body acts and feels. The Burdwan translator misunderstands this verse completely.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पंचतन्मात्रगळु, मनस्सु मत्तु बुद्धिगळॆंब एळु सूक्ष्म तत्त्वगळन्नु तिळिदुकॊंडु, षड्गुणैश्वर्य संपन्ननाद महेश्वरन ज्ञानवन्नु पडॆदु, त्रिगुणात्मिकवाद प्रकृतिय परिणामवे ई जगत्तॆंबुदन्नु तिळिदुकॊंडवनु परब्रह्मवस्तुवन्नु साक्षात्करिसिकॊळ्ळुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदित्वा सप्त सूक्ष्माणि षडङ्गं च महेश्वरम्।  
@@ -383,6 +457,11 @@ Having comprehended the seven subtile entities (viz., the senses, the objects of
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो पञ्चतन्मात्रा तथा मन और बुद्धि—इन सात सूक्ष्म तत्त्वोंको शाश्वत जानकर एवं छः अंगोंसे यानी ऐश्वर्योंसे युक्त महेश्वरका ज्ञान प्राप्त करके इस बातको जान लेता है कि त्रिगुणात्मिका प्रकृतिका परिणाम ही यह सम्पूर्ण जगत् है, वह परब्रह्म परमात्माका साक्षात्कार कर लेता है॥१५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि शुकानुप्रश्न ऎन्नुव इन्नूरानल्वत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

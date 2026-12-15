@@ -18,6 +18,11 @@ title_full = "006 महर्षि च्यवनका जन्म, उन�
 
 महर्षि च्यवनका जन्म, उनके तेजसे पुलोमा राक्षसका भस्म होना तथा भृगुका अग्निदेवको शाप देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पुलोमनु पुलोमळन्नु ऎत्तिकॊंडु होगुवुदु; भृगुविन मग च्यवननु पुलोमनन्नु नाशपडिसुवुदु, पुलोमळ कण्णीरु नदियागि हरियुवुदु (1-5). अग्नियु पुलोमनिगित्त उत्तरवन्नु तिळिदु भृगुवु कोपदिंद अग्नियन्नु शपिसुवुदु (5-10).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "006 महर्षि च्यवनका जन्म, उन�
 (Pauloma Parva continued)
 
 "Sauti said, 'O Brahmana, having heard these words from the god of fire, the Rakshasa assumed the form of a boar, and seizing the lady carried her away with the speed of the wind--even of thought.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “ब्राह्मण! अग्निय आ मातुगळन्नु केळि राक्षसनु मुगुळ्नक्कु, वराह रूपवन्नु तळॆदु ऒंदे क्षणदल्लि मनोवेगदिंद अवळन्नु कॊंडॊय्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -82,6 +92,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 Then the child of Bhrigu lying in her body enraged at such violence, dropped from his mother's womb, for which he obtained the name of Chyavana. And the Rakshasa perceiving the infant drop from the mother's womb, shining like the sun, quitted his grasp of the woman, fell down and was instantly converted into ashes. And the beautiful Pauloma, distracted with grief, O Brahmana of the Bhrigu race, took up her offspring Chyavana, the son of Bhrigu and walked away.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवळ गर्भदल्लि बॆळॆयुत्तिद्द भृगुकुलोद्भव भ्रूणवु रोषगॊंडु तायियिंद हॊरबिद्दितु. आ गर्भवे मुंदॆ च्यवननॆंदु करॆयल्पट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स गर्भो निवसन् कुक्षौ भृगुकुलोद्वह।  
@@ -112,6 +127,11 @@ Then the child of Bhrigu lying in her body enraged at such violence, dropped fro
 And Brahma, the Grandfather of all, himself saw her, the faultless wife of his son, weeping. And the Grandfather of all comforted her who was attached to her son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तायिय उदरदिंद कॆळगॆ बीळुत्तिद्द आ आदित्यवर्चसनन्नु नोडिद राक्षसनु भस्मवागि अवळन्नु बिट्टु कॆळगॆ बिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्वा मातुरुदराच्च्युतमादित्यवर्चसम् ।  
@@ -131,6 +151,11 @@ And Brahma, the Grandfather of all, himself saw her, the faultless wife of his s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ सुश्रोणि पुलोमॆयु भृगुनंदन भार्गव च्यवननन्नु हिडिदु दुःखमूर्छितळादळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +189,13 @@ And Brahma, the Grandfather of all, himself saw her, the faultless wife of his s
 And the drops of tears which rolled down her eyes formed a great river. And that river began to follow the foot-steps of the wife of the great ascetic Bhrigu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रोदिसुत्तिरुव आ अनिंदितॆ, भृगुभार्यॆ, बाष्प पूर्णाक्षियन्नु नोडि सर्वलोक पितामह स्वयं भगवान् ब्रह्म पितामहने बंदु आ वधुवन्नु संतविसिदनु.
+
+अवळ कण्णीरिनिंद ऒंदु महानदिये हुट्टिकॊंडु आ यशस्विनी भृगुपत्नियन्नु हिंबालिसुत्ता हॊरटितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां ददर्श स्वयं ब्रह्मा सर्वलोकपितामहः।  
@@ -191,6 +223,11 @@ And the drops of tears which rolled down her eyes formed a great river. And that
 <details><summary>Ganguli</summary>
 
 And the Grandfather of the worlds seeing that river follow the path of his son's wife gave it a name himself, and he called it Vadhusara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न सॊसॆय दारियल्लिये हरियुत्तिरुव आ नदियन्नु नोडि भगवान् लोकपितामहनु आ नदिगॆ वधूसर ऎंब हॆसरन्नित्तनु. अदर बळिये च्यवनन आश्रमविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -245,6 +282,11 @@ And it passeth by the hermitage of Chyavana. And in this manner was born Chyavan
 "And Bhrigu saw his child Chyavana and its beautiful mother.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति भृगु पुत्र प्रतापि च्यवननु हुट्टिदनु. अल्लि अवन तंदॆयु च्यवन मत्तु तन्न पत्नियन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एव च्यवनो जज्ञे भृगोः पुत्रः प्रतापवान्।  
@@ -283,6 +325,11 @@ And it passeth by the hermitage of Chyavana. And in this manner was born Chyavan
 And the Rishi in a rage asked her, 'By whom wast thou made known to that Rakshasa who resolved to carry thee away? O thou of agreeable smiles, the Rakshasa could not know thee as my wile. Therefore tell me who it was that told the Rakshasa so, in order that I may curse him through anger.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुपित भृगुवु तन्न भार्यॆ पुलोमॆयन्नु प्रश्निसिदनु: “यारिंद आ राक्षसनिगॆ निन्न कुरितु तिळियितु मत्तु हेगॆ निन्नन्नु अपहरिसिदनु? चारुहासिनि! नीनु नन्न भार्यॆयॆंदु अवनिगॆ हेळिदवनु यारु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केनासि रक्षसे तस्मै कथिता त्वं जिहीर्षते।  
@@ -319,6 +366,11 @@ _भृगु बोले—_ कल्याणी! तुम्हें ह�
 And Pauloma replied, 'O possessor of the six attributes!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रोषदिंद इंदु अवनन्नु शपिसलु इच्चिसुत्तेनॆ. नन्न कोपदिंद हुट्टिद शापदिंद यारू उळियलु साध्यविल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्त्वमाख्याहि तं ह्यद्य शप्तुमिच्छाम्यहं रुषा।  
@@ -351,6 +403,13 @@ I was identified to the Rakshasa by Agni (the god of fire). And he (the Rakshasa
 "Sauti continued, 'Bhrigu, upon hearing this account from Pauloma, became exceedingly enraged.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुलोमॆयु हेळिदळु: “भगवन्! निन्न कुरितु राक्षसनिगॆ अग्निय मूलक तिळियितु[^bmr_01_006_6_1]. नंतरदल्लि आ राक्षसनु कुरियंतॆ कूगुत्तिरुव नन्नन्नु ऎत्तिकॊंडु होदनु.
+
+[^bmr_01_006_6_1]: पद्मपुराणद प्रकार महर्षि भृगुवु समित्तुगळन्नु हुडुकिकॊंडु होदाग दमन ऎंब राक्षसनु ऋषिय पत्नियन्नु हुडुकिकॊंडु अवन आश्रमक्कॆ होदनु. राक्षसनिगॆ हॆदरिद अग्नियु आश्रमदल्लि पुलोमळु अडगिकॊंडिद्द स्थानवन्नु हेळिदनु. भृगुवु आश्रमक्कॆ हिंदिरुगि, अग्निय कृत्यवन्नु तिळिदु अवनिगॆ शापवन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निना भगवंस्तस्मै रक्षसेऽहं निवेदिता।  
@@ -375,6 +434,11 @@ _पुलोमा बोली—_ भगवन्! अग्निदेव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न सुतन परम तेजस्सिनिंद नानु रक्षितळादॆ मत्तु आ राक्षसनु भस्मीभूतनागि नन्न कैबिट्टु बिद्दनु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -414,6 +478,11 @@ And in excess of passion the Rishi cursed Agni, saying, 'Thou shalt eat of all t
 So ends the sixth section called "the curse on Agni" in the Adi Parva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “पुलोमळिंद इदन्नु केळिद भृगुवु कृद्धनागि परम कोपदिंद अग्नियन्नु “सर्वभक्षो भव!” ऎंदु शपिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति श्रुत्वा पुलोमाया भृगुः परममन्युमान्।  
@@ -423,6 +492,11 @@ So ends the sixth section called "the curse on Agni" in the Adi Parva.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _उग्रश्रवाजी कहते हैं—_ पुलोमाका यह वचन सुनकर परम क्रोधी महर्षि भृगुका क्रोध और भी बढ़ गया। उन्होंने अग्निदेवको शाप दिया—‘तुम सर्वभक्षी हो जाओगे’॥१४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि पौलोमपर्वदल्लि अग्निशापवॆंब आरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

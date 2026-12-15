@@ -14,6 +14,11 @@ title_full = "308 क्षर-अक्षर और परमात्मत�
 
 क्षर-अक्षर और परमात्म-तत्त्वका वर्णन, जीवके नानात्व और एकत्वका दृष्टान्त, उपदेशके अधिकारी और अनधिकारी तथा इस ज्ञानकी परम्पराको बताते हुए वसिष्ठ-करालजनक-संवादका उपसंहार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+क्षर-अक्षर मत्तु परमात्म तत्त्वद वर्णनॆ, जीवद नानात्व मत्तु एकत्वद दृष्टांत. उपदेशद अधिकारी मत्तु अनधिकारिगळ वर्णनॆ मत्तु ई ज्ञानद परंपरॆयॊंदिगॆ वसिष्ठ-करालजनकर संवादद उपसंहार (1-50).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "308 क्षर-अक्षर और परमात्मत�
 <details><summary>Ganguli</summary>
 
 "'Vasishtha said, I have thus far discoursed to thee on the Sankhya philosophy. Listen now to me as I tell thee what is Vidya (knowledge) and what is Avidya (Ignorance), one after the other.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठनु हेळिदनु: “ईग बुद्ध (परमात्म), अबुद्ध (जीवात्म) मत्तु ई गुणमयी सृष्टि (प्राकृत प्रपंच) इवुगळ वर्णनॆयन्नु केळु. जीवात्मनु प्रकृतिय गुणगळन्नु धरिसि पुनः पुनः हुट्टि-सायुत्तिरुत्तानॆ. नराधिप! आटक्कागि विकारवन्नु हॊंदि तन्नन्नु तानु अनेक रूपगळल्लि प्रकटपडिसिकॊंडु आ रूपगळे सत्य ऎंदु तिळिदु नोडुत्तिरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -79,6 +89,11 @@ _वसिष्ठजी कहते हैं—_ राजन्! अब ब
 The learned say that that Prakriti, which is fraught with the attributes of Creation and Destruction, is called Avidya; while Purusha, who is freed from the attributes of Creation and Destruction and who transcends the four and twenty topics or principles, is called Vidya. Listen to me first as I tell thee what is Vidya among successive sets of other things, as expounded in the Sankhya philosophy. Among the senses of knowledge and those of action, the senses of knowledge are said to constitute what is known as Vidya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वास्तववागि ज्ञानसंपन्ननागिद्दरू हीगॆ प्रकृतिय संसर्गदिंद विकारगॊंड जीवात्मनु ब्रह्मनन्नु तिळियलारनु. आदरॆ अवनु अव्यक्त प्रकृतियन्नु तिळिदिरुत्तानादुदरिंद अवनन्नु “बुध्यमान” ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजस्रं त्विह क्रीडार्थं विकरोति जनाधिप।  
@@ -98,6 +113,11 @@ The learned say that that Prakriti, which is fraught with the attributes of Crea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परब्रह्म परमात्मनु सगुणनागिरलि अथवा निर्गुणनागिरलि, प्रकृतियु अवनन्नु ऎंदू तिळियलारळु. एकॆंदरॆ अवळु जडस्वरूपळु. आदुदरिंद सांख्यविद्वांसरु प्रकृतियन्नु “अप्रतिबुद्ध” (ज्ञानशून्य) ऎंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -131,6 +151,11 @@ The learned say that that Prakriti, which is fraught with the attributes of Crea
 Of the senses of knowledge and their object, the former constitute Vidya as has been heard by us. Of objects of the senses and the mind, the wise have said that the mind constitute Vidya. Of mind and the five subtile essences, the five subtile essences constitutes Vidya. Of the five subtile essences and Consciousness, Consciousness constitutes Vidya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ प्रकृतियू तिळिदुकॊळ्ळुत्तदॆ ऎंदादरू अदु केवल इप्पत्तैदनॆय तत्त्व पुरुषनन्नु अवनॊंदिगॆ सेरि तिळिदुकॊळ्ळबहुदु. प्रकृतियॊंदिगॆ संयुक्तनागुव कारणदिंदले जीववु संगात्मकवागुत्तदॆ ऎंब श्रुतिवाक्यविदॆ. ई संगदोषद कारणदिंदले अव्यक्त मत्तु अविकारी जीवात्मगळन्नु जनरु “मूढ”रु ऎंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बुध्यते यदि वाव्यक्तमेतद् वै पञ्चविंशकम्।  
@@ -153,6 +178,13 @@ Of the senses of knowledge and their object, the former constitute Vidya as has 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इप्पत्तैदनॆय तत्त्वरूप महा आत्मवु अव्यक्त प्रकृतियन्नु तिळिदिरुत्तानादुदरिंद अवनन्नु “बुध्यमान” ऎंदु करॆयुत्तारॆ. आदरॆ अवनू कूड इप्पत्तारनॆय तत्त्वरूप निर्मल नित्य शुद्ध बुद्ध अप्रमेय सनातन परमात्मनन्नु तिळिदिरुवुदिल्ल. आदरॆ आ सनातन परमात्मनु आ इप्पत्तैदनॆय तत्त्वरूप जीवात्मनन्नु मत्तु इप्पत्नाल्कनॆय प्रकृतियन्नू चॆन्नागि तिळिदिरुत्तानॆ. [^bmr_12_296_296_1]
+
+[^bmr_12_296_296_1]: स तु तं (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -189,6 +221,11 @@ Of the senses of knowledge and their object, the former constitute Vidya as has 
 Of Consciousness and Mahat, Mahat, O king, is Vidya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाद्युते! तात! आ अव्यक्त अद्वितीय ब्रह्मनु इल्लिरुव दृश्य मत्तु अदृश्य ऎल्ल वस्तुगळल्लियू स्वभावतः व्याप्तगॊंडिरुवुदरिंद अवनु ऎल्लवन्नू तिळिदिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृश्यादृश्ये ह्यनुगतं स्वभावेन महाद्युते।  
@@ -219,6 +256,11 @@ Of all knowledge that which is the Object of Knowledge has been said to be the U
 When the Yogin withdraws and merges all the principles into the Unmanifest Soul (or Brahma) then the twenty-fifth (viz., Jiva or Purusha) also, with all those principles disappears into it. When the principles become merged each into its progenitor, then the one that remains is Prakriti. When Kshetrajna too, O son, becomes merged into his own producing cause then (all that remains is Brahma and, therefore) Prakriti with all the principles in it becomes Kshara (or meets with destruction), and attains also to the condition of being without attributes in consequence of her dissociation from all the principles. Thus it is that Kshetrajna, when his knowledge of Kshetra disappears, becomes, by his nature, destitute of attributes, as it has been heard by us. When he becomes Kshara he then assumes attributes. When, however, he attains to his own real nature, he then succeeds in understanding his own condition of being really destitute of attributes. By casting off Prakriti and beginning to realise that he is different from her, the intelligent Kshetrajna then comes to be regarded as pure and stainless. When Jiva ceases to exist in a state of union with Prakriti, then does he become identifiable with Brahma. When, however, he exists united with Prakriti, he then, O king, seems to be different from Brahma. Indeed, when Jiva shows no affection for Prakriti and her principles, he then succeeds in beholding the Supreme and having once beheld Him wishes not to fall away from that felicity.
 
 When the knowledge of truth dawns upon him, Jiva begins to lament in this strain: Alas, how foolishly have I acted by falling through ignorance, into this frame composed of Prakriti like a fish entangled in a net! Alas, through ignorance, I have migrated from body to body like a fish from water to water thinking that water is the element in which alone it can live. Indeed, like a fish that does not know anything else than water to be its element, I also have never known anything else than children and spouses to be my own! Fie on me that through ignorance, I have been repeatedly migrating from body to body in forgetfulness (of the Supreme Soul)! The Supreme Soul alone is my friend. I have capacity for friendship with Him. Whatever be my nature and whoever I may be, I am competent to be like Him and to attain an identity with Him. I see my similarity with Him. I am indeed, like Him. He is stainless. It is evident that I am of the same nature. Through ignorance and stupefaction, I have become associated with inanimate Prakriti. Though really without attachments, I have passed this long time in a state of attachment with Prakriti.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इप्पत्नाल्कनॆय अव्यक्त प्रकृतियु अद्वितीय ब्रह्मनन्नू नोडुवुदिल्ल मत्तु इप्पत्तैदनॆय तत्त्वरूप जीवात्मनन्नू नोडुवुदिल्ल. यावाग जीवात्मनु अव्यक्त ब्रह्मन मेलॆ दृष्टियन्निट्टु तन्नन्नु प्रकृतियिंद भिन्ननॆंदु तिळियुत्तानो आग अवनु प्रकृतिय अधिपतियागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -252,6 +294,11 @@ When the knowledge of truth dawns upon him, Jiva begins to lament in this strain
 <details><summary>Ganguli</summary>
 
 Alas, by her was I so long subdued without having been able to know it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजशार्दूल! यावाग जीवात्मनु शुद्ध ब्रह्मविषयक निर्मल सर्वोत्कृष्ट बुद्धियन्नु हॊंदुत्तानो आग अवनु इप्पत्तारने तत्त्वरूप परब्रह्मनन्नु साक्षात्करिसि अवन तद्रूपनागुत्तानॆ. आ स्थितियल्लि अवनु नित्य शुद्ध-बुद्ध ब्रह्मभावदल्लि नॆलॆसुत्तानॆ. आगलंतू अवनु सृष्टि-प्रलयधर्मी अव्यक्त प्रकृतियन्नु सर्वथा त्यजिसिबिडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -288,6 +335,11 @@ Alas, by her was I so long subdued without having been able to know it.
 Various are the forms--high, middling, and low, that Prakriti assume. Oh, how shall I dwell in those forms?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निर्गुणनाद अवनु गुणयुक्त जड प्रकृतियन्नु आग अर्थमाडिकॊळ्ळुत्तानॆ. हीगॆ तन्नन्नु प्रकृतिगिंत भिन्ननॆंदु तिळियुवुदरिंद कैवल्यधर्मवन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्गुणः प्रकृतिं वेद गुणयुक्तामचेतनाम्।  
@@ -307,6 +359,11 @@ Various are the forms--high, middling, and low, that Prakriti assume. Oh, how sh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+केवल (अद्वितीय) ब्रह्मनन्नु सेरि ऎल्ल प्रकारद बंधनगळिंद मुक्तनागि तन्न परमार्थस्वरूप परमात्मनन्नु पडॆदुकॊळ्ळुत्तानॆ. इदन्ने परमार्थ तत्त्व ऎंदु हेळुत्तारॆ. इदु ऎल्ल तत्त्वगळिगिंत अतीतवागिद्दु जरा-मरण रहितवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -333,6 +390,11 @@ Various are the forms--high, middling, and low, that Prakriti assume. Oh, how sh
 How shall I live conjointly with her?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मानद! जीवात्मवु तत्त्वगळन्नु आश्रयिसिरुवुदरिंदले तत्त्व-सदृशवागि काणुत्तदॆ. वास्तवदल्लि तत्त्वगळ द्रष्टमात्रनागिरुवुदर कारणदिंद अदु तत्त्ववल्ल – तत्त्वगळिगिंत सर्वथा भिन्नवागिदॆ. हीगॆ जीवात्मनन्नू ऒंदु तत्त्ववॆंदु तिळिदु ऒट्टु इप्पत्तैदु तत्त्वगळन्नु प्रतिपादिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्त्वसंश्रयणादेतत् तत्त्ववन्न च मानद।  
@@ -352,6 +414,11 @@ How shall I live conjointly with her?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! ई जीवात्मवु वास्तवदल्लि तत्त्वगळिगॆ अतीतवागिदॆ. आदुदरिंद अदु तद्रूपवागिरुवुदिल्ल. आदरू ज्ञानवंतनागिरुवुदरिंद ब्रह्मज्ञानवु उदयवादाग अवनु शीघ्रदल्लिये प्राकृत तत्त्वगळन्नु त्यजिसिबिडुत्तानॆ मत्तु अवनल्लि नित्य शुद्ध-बुद्ध ब्रह्मन लक्षणगळु प्रकटगॊळ्ळुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -382,6 +449,11 @@ How shall I live conjointly with her?
 <details><summary>Ganguli</summary>
 
 In consequence only of my ignorance I repair to her companionship.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नानु इप्पत्तैदु तत्त्वगळिगिंत भिन्न इप्पत्तारने परमात्मनु. नित्य ज्ञानसंपन्न मत्तु तिळियलु योग्य अजर-अमर स्वरूपनु.” हीगॆ विचारिसुत्ता जीवात्मनु केवल विवेक बलदिंदले ब्रह्मभाववन्नु पडॆदुकॊळ्ळुत्तानॆ. इदरल्लि संशयवे इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -415,6 +487,11 @@ Casting off that sense of meum which I always have with respect to her and whose
 "'I have now told thee what the indications are of what is Indestructible and what is Destructible, according to the best of my knowledge and according to what has been expounded in the scriptures. I shall now tell thee, according to what I have heard, as to how Knowledge that is subtile, stainless, and certain arises. Do thou listen to me. I have already discoursed to thee what the Sankhya and the Yoga systems are according to their respective indications as expounded in their respective scriptures. Verily, the science that has been expounded in Sankhya treatises is identical with what has been laid down in the Yoga scriptures. The knowledge, O monarch, which the Sankhya preach, is capable of awakening every one. In the Sankhya scriptures, that Knowledge has been inculcated very clearly for the benefit of disciples. The learned say that this Sankhya system is very extensive. Yogin have great regard for that system as also for the Vedas. In the Sankhya system no topic or principle transcending the twenty-fifth is admitted. That which the Sankhyas regard-as their highest topic of principles has been duly described (by me).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इप्पत्तारने तत्त्व ज्ञानस्वरूप परमात्मन प्रकाशदिंदले जीवनु जडवर्गवन्नु तिळिदुकॊळ्ळुत्तानॆ. आदरॆ अदन्नु तिळिदुकॊंडू परमात्मनन्नु तिळियदे इरुव कारणदिंद अवनु अज्ञानियागिये उळिदुकॊळ्ळुत्तानॆ. ई अज्ञानवे जीविय नानात्वरूप बंधनक्कॆ कारणवॆंदु हेळिद्दारॆ. इदे सांख्यश्रुतिनिदर्शनवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षड्‌विंशेन प्रबुद्धेन बुध्यमानोऽप्यबुद्धिमान् ।  
@@ -435,6 +512,11 @@ Casting off that sense of meum which I always have with respect to her and whose
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यावाग जीवात्मनु बुद्धिय मूलक जडवर्गवु तनगॆ सेरिद्दल्लवॆंदु तिळिदुकॊळ्ळुत्तानो अर्थात् अदरॊंदिगॆ संबंधवन्निट्टुकॊळ्ळुवुदिल्लवो आग नित्य चेतन परमात्मनॊडनॆ संयुक्तनाद आ जीवात्मनु परमात्मनॊडनॆ एकतॆयन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चेतनेन समेतस्य पञ्चविंशतिकस्य ह।  
@@ -454,6 +536,11 @@ Casting off that sense of meum which I always have with respect to her and whose
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मैथिल! ऎल्लियवरॆगॆ जीवात्मवु जडवर्गवु तनगॆ सेरिद्दु ऎंदु तिळिदुकॊळ्ळुत्तदॆयो अल्लियवरॆगॆ अदु जडवर्गद साम्यतॆयन्ने पडॆदुकॊंडिरुत्तदॆ. स्वरूपदल्लि अदु असंगियागिद्दरू प्रकृतिय संपर्कदिंद आसक्तिरूपी धर्मवन्नु पडॆदुकॊळ्ळुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -479,6 +566,11 @@ Casting off that sense of meum which I always have with respect to her and whose
 <details><summary>Ganguli</summary>
 
 In the Yoga philosophy, it is said that Brahma, which is the essence of knowledge without duality, becomes Jiva only when invested with Ignorance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इप्पत्तारने तत्त्व परमात्मनु अजन्मि, सर्वव्यापी मत्तु संगदोषरहितनु. अवनिगॆ शरणु होगाद जीवात्मनु अवनदे स्वरूपवन्नु साक्षात्करिसिकॊळ्ळुत्तानॆ मत्तु परमात्मज्ञानद प्रभावदिंद स्वयं ताने सर्वव्यापियागिबिडुत्तानॆ. मत्तु इप्पत्नाल्कु तत्त्वगळिंद कूडिद प्रकृतियन्नु असारवॆंदु तिळिदु त्यजिसिबिडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -509,6 +601,11 @@ In the Yoga philosophy, it is said that Brahma, which is the essence of knowledg
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! हीगॆ नानु निनगॆ अप्रतिबुद्ध (क्षर), बुध्यमान (अक्षर जीवात्मा) मत्तु बुद्ध (ज्ञानस्वरूपी परमात्म) ई मूवर कुरितु श्रुतिनिर्देशनगळॊंदिगॆ यथार्थरूपदल्लि वर्णिसिद्देनॆ. शास्त्रीय दृष्टियल्लि जीवात्मन नानात्व मत्तु एकत्ववन्नु हीगॆये तिळिदुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष ह्यप्रतिबुद्धश्च बुध्यमानश्च तेऽनघ ॥ २१ ॥  
@@ -538,6 +635,11 @@ In the Yoga philosophy, it is said that Brahma, which is the essence of knowledg
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अत्तिहण्णु मत्तु अदरल्लिरुव कीटगळु हेगॆ जॊतॆयल्लिद्दरू परस्पर भिन्नरो अदे रीति प्रकृति मत्तु पुरुषरु ऒट्टिगिद्दरू भिन्नरु. मीनु मत्तु नीरु हेगॆ परस्पररिंद भिन्नरो हागॆ प्रकृति मत्तु पुरुषरू बेरॆ बेरॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मशकोदुम्बरे यद्वदन्यत्वं तद्वदेतयोः ।  
@@ -557,6 +659,11 @@ In the Yoga philosophy, it is said that Brahma, which is the essence of knowledg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ प्रकृति मत्तु पुरुषर एकतॆ मत्तु अनेकतॆयन्नु तिळिदुकॊळ्ळबेकु. अव्यक्त प्रकृतियु नित्यवू पुरुषनिगिंत भिन्नवु. अदर यथार्थ ज्ञानदिंद पुरुषनु प्रकृतिय बंधनदिंद मुक्तनागुत्तानॆ. इदन्ने मोक्ष ऎंदु करॆयुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -578,6 +685,11 @@ In the Yoga philosophy, it is said that Brahma, which is the essence of knowledg
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई शरीरदल्लि इप्पत्तैदनॆय तत्त्व अंतर्यामी पुरुषनु विद्यमाननागिद्दानॆ. अवनन्नु अव्यक्तद कार्यभूतगळाद महत्तत्त्वादिगळ बंधनदिंद मुक्तगॊळिसबेकु. हीगॆ विद्वानरु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चविंशतिकस्यास्य योऽयं देहेषु वर्तते।  
@@ -597,6 +709,11 @@ In the Yoga philosophy, it is said that Brahma, which is the essence of knowledg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ जीवात्मनु नानु हिंदॆ हेळिद रीतियिंदले मुक्तनागलु साध्य. अन्यथा इल्ल. इदे विद्वांसर निश्चयवु. इदु इन्नॊंदरॊंदिगॆ सेरि अदरद्दे समानधर्मियागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -624,6 +741,11 @@ In the Yoga philosophy, it is said that Brahma, which is the essence of knowledg
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! जीवात्मनु शुद्ध पुरुषन संगदिंद विशुद्धधर्मियागुत्तानॆ. बुद्धिवंतन संगदिंद बुद्धिवंतनागुत्तानॆ. मुक्तन संगदिंद विमुक्तधर्मियागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशुद्धधर्मा शुद्धेन बुद्धेन च स बुद्धिमान्।  
@@ -647,6 +769,13 @@ In the Yoga philosophy, it is said that Brahma, which is the essence of knowledg
 <details><summary>Ganguli</summary>
 
 In the Yoga scriptures, therefore, both Brahma and Jiva are spoken of,--'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नियोगधर्मिय संगदिंद नियोगात्मनागुत्तानॆ. मोक्षधर्मिगळ सहवासदिंद मोक्षप्राप्तियागुत्तदॆ. [^bmr_12_296_296_2]
+
+[^bmr_12_296_296_2]: वियोगधर्मिणा चैव विमुक्तात्मा भवत्यथ।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -675,6 +804,11 @@ In the Yoga scriptures, therefore, both Brahma and Jiva are spoken of,--'"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शुद्ध कर्मिय संगदिंद शुचियागुत्तानॆ. विमलात्मनन्नु सेरि निर्मलात्मा मत्तु अमित तेजोवंतनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुचिकर्मा शुचिश्चैव भवत्यमितदीप्तिमान् ।  
@@ -694,6 +828,11 @@ In the Yoga scriptures, therefore, both Brahma and Jiva are spoken of,--'"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अद्वितीय परमात्मनॊंदिगॆ संबंधवन्नु स्थापिसिकॊंडाग अवनु तद्रूपवन्नु पडॆदुकॊळ्ळुत्तानॆ. स्वतंत्र परमेश्वरनॊडनॆ संपर्कवन्निट्टुकॊंडिरुवुदरिंद स्वतंत्रनागि वास्तवदल्लि स्वतंत्रवन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -716,6 +855,11 @@ In the Yoga scriptures, therefore, both Brahma and Jiva are spoken of,--'"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! नानु अमत्सरत्ववन्नु स्वीकरिसि मत्तु निन्न प्रयोजनवन्नु तिळिदु निनगॆ प्रेमपूर्वकवागि ई शुद्ध सनातन मत्तु ऎल्लदर आदिभूत सत्यस्वरूप ब्रह्मन यथार्थ तत्त्वद रूपवन्नु वर्णिसिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -740,6 +884,11 @@ In the Yoga scriptures, therefore, both Brahma and Jiva are spoken of,--'"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! वेदनिष्ठनल्लदवरिगॆ नीनु ई उत्तम ज्ञानवन्नु उपदेशिसकूडदु. यारल्लि ज्ञानद अधिक बायारिकॆयिदॆयो मत्तु यारु जिज्ञासाभावदिंद शरणु बरुत्तारो अवरु मात्र ई उपदेशवन्नु पडॆयुव अधिकारिगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -771,6 +920,11 @@ In the Yoga scriptures, therefore, both Brahma and Jiva are spoken of,--'"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+असत्यवादी, शठ, नीच, कपटि, तन्नन्नु पंडितनॆंदु तिळिदुकॊंडिरुव, मत्तु इतररिगॆ कष्टवन्नीडुव मनुष्यनिगू इदर उपदेशवन्नु नीडबारदु. ऎंथवरिगॆ ई ज्ञानद उपदेशवन्नु अवश्यवागि नीडबेकु अदर कुरितू हेळुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न देयमेतच्च तथानृतात्मने  
@@ -798,6 +952,13 @@ In the Yoga scriptures, therefore, both Brahma and Jiva are spoken of,--'"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्रद्धान्वित, गुणवंत, परनिंदनॆयिंद सदा दूरविरुव, विशुद्ध योगी, विद्वान्, सदा शास्त्रोक्तकर्मगळन्नु माडुव, क्षमाशील, ऎल्लर हितैषि, एकांतवासी, शास्त्रविधिगळन्नु आदरिसुव, विवादहीन, बहुज्ञ, विज्ञ, यारिगू अहितवन्नुंटुमाडद, मत्तु इंद्रियसंयम-मनोनिग्रहगळ समर्थ पुरुषनिगॆ ई ज्ञानद उपदेशवन्नु नीडबेकु. [^bmr_12_296_296_3]
+
+[^bmr_12_296_296_3]: देयम्।   (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -827,6 +988,11 @@ In the Yoga scriptures, therefore, both Brahma and Jiva are spoken of,--'"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यारु ई सद्गुणगळिंद अत्यंत हीनरो अवरिगॆ इदन्नु उपदेशिसबारदु. इदु विशुद्ध ब्रह्मन ज्ञानवॆंदु हेळिद्दारॆ. गुणहीनरिगॆ नीडिद ई ज्ञानवु कल्याणकारियागुवुदिल्ल मत्तु कुपात्ररिगॆ उपदेशनीडुवुदरिंद उपदेशिसिदवनिगू कल्याणवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतैर्गुणैर्हीनतमे न देय-  
@@ -850,6 +1016,11 @@ In the Yoga scriptures, therefore, both Brahma and Jiva are spoken of,--'"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरेंद्र! व्रत-नियमगळन्नु पालिसदे इरुववनु रत्नगळिंद तुंबिद ई भूमियन्ने कॊडुत्तेनॆ ऎंदरू अवनिगॆ ई ज्ञानोपदेशवन्नु नीडबारदु. आदरॆ जितेंद्रिय पुरुषनिगॆ निस्संदेहवागि ई परम उत्तम ज्ञानद उपदेशवन्नु नीडुवुदु निनगॆ उचितवे आगिरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -879,6 +1050,11 @@ In the Yoga scriptures, therefore, both Brahma and Jiva are spoken of,--'"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कराल! इंदु नीनु नन्निंद परब्रह्मन ज्ञानद कुरितु केळिद्दीयॆ. ईग निन्न मनस्सिनल्लि स्वल्पवू भयवुंटागबारदु. आ परब्रह्मनु परम पवित्र, शोकरहित, आदि-मध्य-अंत्यशून्यनु, जन्म-मृत्युगळिंद उळिसुववनु, निरामय, निर्भय मत्तु कल्याणमयनु. राजन्! नानु अवनन्नु यथावत्तागि प्रतिपादिसिद्देनॆ. अवने संपूर्ण ज्ञानगळ तात्त्विक अर्थवु. हीगॆ तिळिदु अवन ज्ञानवन्नु पडॆदुकॊंडु इंदु नीनु मोहवन्नु परित्यजिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कराल मा ते भयमस्तु किञ्चि-  
@@ -906,6 +1082,11 @@ In the Yoga scriptures, therefore, both Brahma and Jiva are spoken of,--'"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! याव प्रकारवागि इंदु नीनु नन्निंद सनातन ब्रह्मज्ञानवन्नु पडॆदुकॊंडिद्दीयो अदे प्रकारवागि नानू कूड इदन्नु हिरण्यगर्भ ऎंब हॆसरिनिंद प्रसिद्धनाद सनातन उग्रचेतस ब्रह्मन मुखदिंद, अवनन्नु अतिदॊड्ड यज्ञद मूलक प्रसन्नगॊळिसि पडॆदुकॊंडिद्दॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -937,6 +1118,11 @@ In the Yoga scriptures, therefore, both Brahma and Jiva are spoken of,--'"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नरेंद्र! नीनु नन्नन्नु केळिदंतॆ मत्तु नानु इंदु निनगॆ ई ज्ञानोपदेशवन्नु नीडिदंतॆ नानू कूड ब्रह्मनन्नु प्रश्निसि अवन मुखदिंद ई महा ज्ञानवन्नु पडॆदुकॊंडिद्देनॆ. इदु मोक्षविदुगळ परम आश्रयवु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृष्टस्त्वया चास्मि यथा नरेन्द्र  
@@ -964,6 +1150,11 @@ In the Yoga scriptures, therefore, both Brahma and Jiva are spoken of,--'"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! परम ऋषि वसिष्ठनु हेळिद ई परब्रह्मन स्वरूपवन्नु नानु निनगॆ हेळिदॆ. इदन्नु पडॆदु जीवात्मनु मत्तॆ ई संसारक्कॆ मरळुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदुक्तं परं ब्रह्म यस्मान्नावर्तते पुनः।  
@@ -984,6 +1175,11 @@ _भीष्मजी कहते हैं—_ महाराज! महर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई उत्तम ज्ञानवन्नु गुरुविन मुखदिंद पडॆदू चॆन्नागि अर्थमाडिकॊळ्ळदे इद्दरॆ अवनु पुनरावृत्तियन्नु हॊंदुत्तानॆ मत्तु यारिगॆ इदु तत्त्वतः अर्थवागुत्तदॆयो अवनु जरामृत्युरहित परब्रह्म परमात्मनन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनरावृत्तिमाप्नोति परं ज्ञानमवाप्य च।  
@@ -1003,6 +1199,11 @@ _भीष्मजी कहते हैं—_ महाराज! महर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या नृप! ई परम कल्याणकारी उत्तम ज्ञानवन्नु नानु देवर्षि नारदन बायियिंद केळिदॆ. अदन्ने यथार्थरूपदल्लि निनगॆ हेळिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1026,6 +1227,11 @@ _भीष्मजी कहते हैं—_ महाराज! महर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिरण्यगर्भनिंद महात्मा वसिष्ठनु ई ज्ञानवन्नु पडॆदुकॊंडनु. ऋषिशार्दूल वसिष्ठनिंद इदन्नु नारदनु पडॆदुकॊंडनु. नारदनिंद ई सनातन ब्रह्मज्ञानद उपदेशवन्नु नानु पडॆदुकॊंडॆनु. कौरवेंद्र! ई परम पदवन्नु केळिद्दीयॆ. शोकिसबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यगर्भादृषिणा वसिष्ठेन महात्मना ।  
@@ -1048,6 +1254,11 @@ _भीष्मजी कहते हैं—_ महाराज! महर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! यारु क्षर मत्तु अक्षर तत्त्वगळन्नु अरितुकॊंडिद्दानो अवनल्लि यावुदे प्रकारद भयवुंटागुवुदिल्ल. इदन्नु यारु तिळिदुकॊंडिल्लवो अवनल्लि मात्र भयवु इरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन क्षराक्षरे वित्ते भयं तस्य न विद्यते।  
@@ -1067,6 +1278,11 @@ _भीष्मजी कहते हैं—_ महाराज! महर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूढनु ई तत्त्ववन्नु तिळियदे इरुव कारणदिंद अवनु मत्तॆ मत्तॆ संसारक्कॆ बरुत्तानॆ मत्तु साविरारु योनिगळल्लि जन्म-मरणगळ कष्टवन्नु अनुभविसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1088,6 +1304,13 @@ _भीष्मजी कहते हैं—_ महाराज! महर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु देव, मनुष्य मत्तु पशु-पक्षी मॊदलाद योनिगळल्लि अलॆयुत्तिरुत्तानॆ. ऒंदु वेळॆ ऎंदादरू समयानुसारवागि शुद्धनादरॆ आ अगाध अज्ञानसमुद्रदिंद पारागि परम कल्याणद भागियागुत्तानॆ. [^bmr_12_296_296_4]
+
+[^bmr_12_296_296_4]: इदर नंतर ई ऒंदु अधिक श्लोकार्धविदॆ: उत्तीर्णोऽस्मादगाधात् स परमाप्नोति शोभनम्।   (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1116,6 +1339,11 @@ _भीष्मजी कहते हैं—_ महाराज! महर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अज्ञानसागरवन्नु घोर, अव्यक्त मत्तु अगाध ऎंदु हेळिद्दारॆ. इदरल्लि प्रतिदिन असंख्य भूतगळु मुळुगुत्तिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अज्ञानसागरो घोरो ह्यव्यक्तोऽगाध उच्यते।  
@@ -1136,6 +1364,11 @@ _भीष्मजी कहते हैं—_ महाराज! महर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! नन्न उपदेशवन्नु पडॆदु ई अव्यक्त, अगाध मत्तु प्रवाहरूपदल्लिरुव भवसागरदिंद पारागिद्दीयॆ. आदुदरिंद ईग नीनु रजोगुण-तमोगुणगळिंदलू रहितनागिद्दीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मादगाधादव्यक्तादुत्तीर्णस्त्वं सनातनात् ।  
@@ -1145,6 +1378,11 @@ _भीष्मजी कहते हैं—_ महाराज! महर�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! तुम मेरा उपदेश पाकर इस अव्यक्त, अगाध एवं प्रवाहरूपमें सदा रहनेवाले भवसागरसे पार हो गये हो, इसलिये अब तुम रजोगुण और तमोगुणसे भी रहित हो गये हो॥५१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्ष धर्मपर्वदल्लि वसिष्ठकरालजनकसंवादसमाप्ति ऎन्नुव इन्नूरातॊंभत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

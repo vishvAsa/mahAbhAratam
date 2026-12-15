@@ -14,6 +14,11 @@ title_full = "009 भारतवर्षकी नदियों, देश�
 
 भारतवर्षकी नदियों, देशों तथा जनपदोंके नाम और भूमिका महत्त्व
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भारतद नदी-देशगळ वर्णनॆ (1-74).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "009 भारतवर्षकी नदियों, देश�
 "Dhritarashtra said,--'Tell me truly (O Sanjaya) of this Varsha that is called after Bharata, where this senseless force hath been collected, in respect of which this my son Duryodhana hath been so very covetous, which the sons of Pandu also are desirous of obtaining, and in which my mind too sinketh. O, tell me this, for thou art, in my judgment endued with intelligence.
 
 "Sanjaya said,--'Listen to me, O king The sons of Pandu are not covetous about this country.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! ऎल्लि ई बुद्धियिल्लद बलवु सेरिदॆयो, यावुदर आसॆयिंद नन्न मग दुर्योधननु प्रयत्निसुत्तिद्दानो, यावुदन्नु पडॆयलु पांडुसुतरु आसॆपडुत्तिद्दारो, ऎल्लि नन्न मनस्सु कुसियुत्तदो ई भारत वर्षद कुरितु ननगॆ हेळु. इदरल्लि नीनु कुशलनागिद्दीयॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -86,6 +96,13 @@ _धृतराष्ट्र बोले—_ संजय! यह जो भ
 On the other hand, it is Duryodhana that is covetous, and Sakuni the son of Suvala, as also many other Kshatriyas who are rulers of the provinces, who being covetous of this country are not able to bear one another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु[^bmr_06_010_10_1]: “राजन्! इदरल्लि पांडवरु आसॆपडुत्तिल्ल. नन्न मातन्नु केळु. इदरल्लि सौबल शकुनि मत्तु दुर्योधनरु आसॆपडुत्तिद्दारॆ.
+
+[^bmr_06_010_10_1]: “यत्र गृद्धाः पांडुसुता” - यावुदरल्लि पांडवरु आसॆयन्निट्टिद्दारो ऎंब धृतराष्ट्रन मातु संजयनिगॆ हिडिसलिल्ल. अदन्नु अल्लगळॆदु हेळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तत्र पाण्डवा गृद्धाः शृणु राजन् वचो मम।  
@@ -105,6 +122,11 @@ _संजयने कहा—_ राजन्! आप मेरी बात
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इतर नाना जपदेश्वर क्षत्रियरू कूड भारतवर्षवन्नु बयसि परस्पररन्नु द्वेषिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +151,11 @@ _संजयने कहा—_ राजन्! आप मेरी बात
 <details><summary>Ganguli</summary>
 
 I will now will thee, O thou of Bharata's race, of the tract of land known by Bharata's name.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! राजन्! ईग नानु निनगॆ भारत वर्षवन्नु वर्णिसुत्तेनॆ. इदु देव इंद्रनिगॆ, वैवस्वत मनुविगॆ, वैन्यन मग पृथुविगॆ, महात्म इक्ष्वाकुविगॆ, ययातिगॆ, अंबरीषनिगॆ, मांधातनिगॆ, नहुषनिगॆ, हागॆये मुचुकुंदनिगॆ, शिबि औशीनरनिगॆ, ऋषभनिगॆ, इलनिगॆ, मत्तु नृपति नृगनिगॆ प्रियवादुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -167,6 +194,11 @@ I will now will thee, O thou of Bharata's race, of the tract of land known by Bh
 This land is the beloved one of Indra, and, O thou of Bharata's race, this land, O monarch, that is called after Bharata, is also the beloved land of Manu, the son of Vivaswat, of Prithu, of Vainya, of the high-souled Ikshwaku, of Yayati, of Amvarisha, of Mandhatri, of Nahusha, of Muchukunda, of Sivi the son of Usinara, of Rishava, of Ila, of king Nriga, of Kusika, O invincible one, of the high-souled Gadhi, of Somaka, O irrepressible one, and of Dilipa, and also, O monarch, of many other mighty Kshatriyas. I will now, O chastiser of foes, describe to thee that country as I have heard of it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! राजेंद्र! भारत! इन्नू इतर बलशालि क्षत्रियरॆल्लरिगू भारतवु प्रियवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथोस्तु राजन् वैन्यस्य तथेक्ष्वाकोर्महात्मनः।  
@@ -203,6 +235,11 @@ This land is the beloved one of Indra, and, O thou of Bharata's race, this land,
 Listen to me, O king, as I speak of what thou hast asked me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अरिंदम! आ वर्षद कुरितु केळिदहागॆ निनगॆ हेळुत्तेनॆ. नीनु केळिदुदक्कॆ नानु एनु हेळुत्तीनो अदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् ते वर्षं प्रवक्ष्यामि यथायथमरिंदम।  
@@ -234,6 +271,11 @@ Listen to me, O king, as I speak of what thou hast asked me.
 Mahendra, Malaya, Sahya, Suktimat, Rakshavat, Vindhya, and Paripatra,--these seven are the Kala-mountains (of Bharatvarsha). Besides these, O king, there are thousands of mountains that are unknown, of hard make, huge, and having excellent valleys.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महेंद्र, मलय, सह्य, शुक्तिमान, ऋक्षवान्, विंध्य, पारियात्र ई एळु कुलपर्वतगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महेन्द्रो मलयः सह्यः शुक्तिमानृक्षवानपि।  
@@ -257,6 +299,11 @@ Mahendra, Malaya, Sahya, Suktimat, Rakshavat, Vindhya, and Paripatra,--these sev
 <details><summary>Ganguli</summary>
 
 Besides these there are many other smaller mountains inhabited by barbarous tribes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवुगळ समीपदल्लि सहस्रारु तिळियदे इरुव, सारवंत, विपुल चित्र कणिवॆगळुळ्ळ पर्वतगळिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -290,6 +337,11 @@ Besides these there are many other smaller mountains inhabited by barbarous trib
 <details><summary>Ganguli</summary>
 
 Aryans and Mlecchas, O Kauravya, and many races, O lord, mixed of the two elements, drink the waters of the following rivers, viz., magnificent Ganga, Sindhu, and Saraswati; of Godavari, and Narmada, and the large river called Yamuna; of Dhrishadwati, and Vipapa, and Vipasa and Sthulavaluka; of the river Vetravati, and that other one called Krishna-vena; of Iravati, and Vitasta, and Payosyini, and Devika; of Vedasmrita and Vedavati, and Tridiva, and Ikshumalavi; of Karishini, and Chitravaha, and the river called Chitrasena; of Gomati, and Dhutapada and the large river called Gandaki, of Kausiki, and Nischitra, and Kirtya, and Nichita, and Lohatarini; of Rashasi and Satakumbha, and also Sarayu; of Charmanwati, and Vetravati, and Hastisoma, and Disa; of the river called Saravati, and Venna, and Bhimarathi; of Kaveri, and Chuluka, and Vina, and Satavala; of Nivara, and Mahila, and Suprayoga, O king; of Pavitra, and Kundala, and Rajani, and Puramalini; of Purvabhirama, and Vira, and Bhima, and Oghavati; of Palasini, and Papahara, and Mahendra, and Patalavati, of Karishini, and Asikni, and the large river Kusachira: of Makari, and Pravara, and Mena, and Hema, and Dhritavati; of Puravati, and Anushna, and Saivya, and Kapi, O Bharata; of Sadanira, and Adhrishya, and the mighty stream Kusadhara; of Sadakanta, and Siva, and Viravati; of Vatsu, and Suvastu, and Kampana with Hiranwati; of Vara, and the mighty river Panchami, of Rathachitra, and Jyotiratha, and Viswamitra, and Kapinjala;
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! विभो! इन्नू इतर सण्ण पर्वतगळिवॆ - इवुगळ मेलॆ सण्ण मनुष्यरु वासिसुत्तारॆ. भारतवर्षदल्लि आर्यरु, म्लेच्छरु, मत्तु अवरिब्बर संपर्कदिंद हुट्टिद मिश्र जनरु कूड इद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -337,6 +389,11 @@ Aryans and Mlecchas, O Kauravya, and many races, O lord, mixed of the two elemen
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लियवरु बहळष्टु नदिगळ नीरन्नु कुडियुत्तारॆ - गंगा, सिंधु, सरस्वती, गोदावरी, नर्मदा, बाहुदा, महानदी, शतद्रु, चंद्रभागा, महानदी यमुना, दृषध्वती, विपाशा, विपापा, स्थूलवालुका, नदी वेत्रवती, कृष्णवेणा, इरावती, वितस्ता, पयोष्णी, देविका, वेदस्मृति, वेतसिनि, त्रिदिवा, इष्कुमालिनी, करीषिणी, चित्रवहा, चित्रसेना, गोमती, धूतपापा, वंदना, महानदी कौशिकी, त्रिदिवा, कृत्या, विचिता, लोहतारिणी, रथस्था, शतकुंभा, सरयू, चर्मण्वती, वेत्रवती, हस्तिसोमा, दिश, शतावरी, पयोष्णी, परा, भैमरथी, कावेरी, चुलुका, वापी, शतबला, निचीरा, महिता, सुप्रयोगा, पवित्रा, कुंडला, सिंधु, वाजिनी, पुरमालिनी, पूराभिरामा, वीरा, भीमा, ओघवती, पलाशिनी, पापहरा, महेंद्रा, पिप्पलावती, पारिषेण, असिक्नी, सरला, भारमर्दिनी, पुरुही, प्रवरा, मेना, मोघा, घृतवती, धूपत्यामति, कृष्णा, सूची, चावी, सदानी, रामधृष्यां, कुशधारां, महानदी शशिकांता, शिवा, वीरवती, वास्तु, सुवास्तु, गौरी, कंपना, हिरण्वती, चित्रवती, चित्रसेना, रथचित्रा, ज्योतिरथा, विश्वामित्रा, कपिंजला, उपेंद्रा, बहुला, कुचरा, अंबुवाहिनी, वैनंदी, पिंजला, वेण्णा, ताम्रा, कपिला, शलु, सुवाम, वेदाश्वा, हरिस्रावा, महापगा, शीघ्रा, पिच्छिला, भारद्वाजी, कौशिकी, शोणा, बाहुदा, चंदना, दुर्गा, अंतःशिला, ब्रह्ममेध्या, बृहद्वती, चरक्षा, महिरोही, जंबुनदी, सुनसा, तपसा, दासी, त्रसामन्या, वराणसी, लोलोधृतकरा, पूर्णाशा, महानदी मानवी, वृषभा, महानदी सदानिरामया, वृत्या, मंदगा, मंदवाहिनी, ब्रह्माणी, महागौरी, दुर्गा, चित्रोपला, चित्रबर्हा, मंजु, मकरवाहिनी, मंदाकिनी, वैतरणी, कोका, महानदी, शुक्तिमती, अरण्या, पुष्पवेणी, उत्पलावती, लोहिता, करतोया, वृषभंगिनी, कुमारी, ऋषिकुल्या, ब्रह्मकुल्या, सरस्वती, सुपुण्या, सर्वा, मत्तु विश्व मातर, गंगा - ऎल्लदक्कॆ ऎल्लवू महाबल नदिगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -546,6 +603,11 @@ These and many other large rivers, O king, such as Sadonirmaya and Krishna, and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इन्नू नूरारु सहस्रारु नदिगळु काणिसिकॊळ्ळुत्तवॆ. ई नदिगळु स्मृतिगळल्लि हेळिरुवंतॆ मुख्यवादवुगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वस्य मातरः सर्वाः सर्वाश्चैव महाफलाः।  
@@ -595,6 +657,11 @@ These and many other large rivers, O king, such as Sadonirmaya and Krishna, and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ईग अल्लिरुव जनपदगळन्नु हेळुत्तेनॆ. केळु. अल्लिवॆ - कुरु, पांचाल, शाल्व, माद्रेय जांगलगळु, शूरसेनरु, कलिंगरु, बोधा-मौकरु, मत्यरु, सुकुट्टरु, सौबलरु, कुंतलरु, काशि-कोशलरु, चेदिवत्सरु, करूषरु, भोजरु, सिंधु-पुलिंदकरु, उत्तमौजसरु, दशार्णरु, मेकल-उत्कलरु, पांचालरु, कौशिजरु, एकपृष्ठरु, युगंधररु, सौधरु, मद्ररु, भुजिंगरु, काशयरु, अपरकाशयरु, जठररु, कुक्कुशरु, सुदाशार्णरु, कुंतयरु, अवंतयरु, अपरकुंतयरु, गोविंदरु, मंदकरु, षंडरु, विदर्भरु, अनूपवासिकरु, अश्मकरु, पांसुराष्ट्ररु, गोपराष्ट्ररु, पनीतकरु, आदिराष्ट्ररु, सुकुट्टरु, बलिराष्ट्ररु, केवलरु, वानरास्यरु, प्रवाहरु, वक्ररु, वक्रभयरु, शकरु, विदेहकरु, मागधरु, सुह्मारु, विजयरु, अंगरु, वंगरु, कलिंगरु, यकृल्लोमरु, मल्लरु, सुदेष्णरु, प्राहूतरु, माहिषकार्षिकरु, वाहीकरु, वाटधानरु, आभीररु, कालतोयकरु, अपरंध्रारु, शूद्ररु, पह्लवरु, चर्मखंडिकरु, अटवीशबररु, मरुभौमरु, उपवृशरु, अनुपावृशरु, सुराष्ट्ररु, केकयरु, कुट्टापपरांतरु, द्वैधेयरु, काक्षरु, सामुद्रनिष्कुटरु, आंध्ररु, मत्तु बहळ अंतर्गियरु, बहिर्गियरु, अंगमलदरु, मागधरु, मानवर्जकरु, मह्युत्तररु, प्रावृषेयरु, भार्गवरु, पुंड्ररु, भार्गरु, किरातरु, सुदोष्णरु, प्रमुदरु, शकरु, निषादरु, निषधरु, आनर्तरु, नैरृतरु, दुगूलरु, प्रतिमत्स्यरु, कुशलरु, कुनटरु, तीरग्राहरु, तरतोयरु, राजिकरु, रस्यकागणरु, तिलकरु, पारसीकरु, मधुमंत, प्रकुत्सका, काश्मीररु, सिंधुसौवीररु, गांधाररु, दर्शकरु, अभीसाररु, कुलूतरु, शैवलरु, बाह्लिकरु, दर्वीकरु, सकचरु, दर्वारु, वातजामरु, उरगरु, बहुवाद्याश्च, सुदामानरु, सुमल्लिकरु, वध्ररु, कुलिंदरु, करीषकरु, पत्यकरु, वनायवरु, दशापार्श्वरु, रोमाणरु, कुशबिंदवरु, कच्छरु, गोपलकच्छरु, लांगलरु, परवल्लकरु, किरातरु, बर्बररु, सिद्धरु, विदेहरु, ताम्रलिंगकरु, ओष्ट्ररु, पुंड्ररु, सैरंध्ररु, पार्वतीयरु, इन्नू इतर दक्षिण जनपदगळाद द्रविडरु, केरलरु, प्राच्यरु, भूषिकरु, वनवासिगळु, उन्नत्यकरु, माहीषकरु, विकल्परु, मूषकरु, कर्णिकरु, कुंतिकरु, सौद्भिदरु, नलकालकरु, कौकुट्टकरु, चोलरु, कोंकणरु, मालवाणकरु, समंगरु, कोपनरु, कुकुरांगदरु, ध्वजिगळु, उत्सवसंकेतरु, त्रिगर्तरु, सर्वसेनरु, त्र्यंगरु, केकरकरु, प्रोष्ठरु, परसंचरकरु, विंध्यपुलकरु, पुलिंदरु, कल्कलरु, मालकरु, मल्लकरु, वर्तकरु, कुलिंदरु, कुलकरु, करण्यरु, कुरकरु, मूषकरु, स्तनबालरु, सतियरु, पत्तिपंजकरु, आदिदायारु, सिरालरु, स्तूबकरु, स्तनपारु, हृषीविदर्भरु, कांतीकास्तरु, परतंगणरु, मत्तु उत्तरद इतर जनराद म्लेच्छरु, यवनरु, कंबोजरु, दारुण म्लेच्छजातीयरु, क्षद्द्रुहरु, कुंतलरु, हूणरु, पारतकरु, हागॆये मरधरु, चीनरु, दशमालिकरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -840,6 +907,11 @@ They are the Kuru-Panchalas, the Salwas, the Madreyas, the Jangalas, the Surasen
 These countries are, besides, the abodes of many Kshatriya, Vaisya, and Sudra tribes. Then again there are the Sudra-abhiras, the Dardas, the Kasmiras, and the Pattis; the Khasiras; the Atreyas, the Bharadwajas, the Stanaposhikas, the Poshakas, the Kalingas, and diverse tribes of Kiratas; the Tomaras, the Hansamargas, and the Karamanjakas. These and other kingdoms are on the east and on the north. O lord, alluding to them briefly I have told thee all. Earth, if its resources are properly developed according to its qualities and prowess, is like an ever-yielding cow, from which the three-fold fruits of virtue, profit and pleasure, may be milked. Brave kings conversant with virtue and profit have become covetous of Earth. Endued with activity, they would even cast away their lives in battle, from hunger of wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लि क्षत्रिय, वैश्य, शूद्र कुलगळू, शूद्रराद अभीररु, दरदरु, काश्मीररु पशुगळॊंदिगॆ वासिसुत्तारॆ. खशिकरू, तुखररु, पल्लवरू, गिरिगह्वरू, आत्रेयरु, भरद्वाजरू, स्तनयोषिकरू, औपकरू, कलिंगरू, किरातर जातियवरू, तामररू, हंसमार्गरू, हागॆये करभंजकरू वासिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सकृद्ग्रहाः कुलत्थाश्च हूणाः पारसिकैः सह।  
@@ -886,6 +958,11 @@ These countries are, besides, the abodes of many Kshatriya, Vaisya, and Sudra tr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! ई देशगळ कुरितु नानु निनगॆ वर्णिसिद्देनॆ. अदर गुण मत्तु बलगळंतॆ सरियागि अभिवृद्धिगॊळिसिदरॆ ई भूमियु कामधेनुवन्नु हालुकरॆदरॆ हेगो हागॆ त्रिवर्गद महाफलवन्नु कॊडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथागुणबलं चापि त्रिवर्गस्य महाफलम्।  
@@ -917,6 +994,11 @@ These countries are, besides, the abodes of many Kshatriya, Vaisya, and Sudra tr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवळन्नु धर्मार्थकोविदराद शूर राजरु बयसुत्तिद्दारॆ. अदर रसवन्नु आशिसि आ तरस्विगळु रणदल्लि प्राणगळन्नु त्यजिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां गृद्ध्यन्ति राजानः शूरा धर्मार्थकोविदाः।  
@@ -947,6 +1029,13 @@ These countries are, besides, the abodes of many Kshatriya, Vaisya, and Sudra tr
 <details><summary>Ganguli</summary>
 
 Earth is certainly the refuge of creatures endued with celestial bodies as also of creatures endued with human bodies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूमियु देव-मनुष्य कायदल्लिरुववर बयकॆ मत्तु परायण[^bmr_06_010_10_2]. भरतश्रेष्ठ!  वसुंधरॆयन्नु भोगिसलु बयसि राजरु आमिषक्कॆ हॊडॆदाडुव नायिगळंतॆ अन्योन्यरल्लि कच्चाडुत्तिद्दारॆ. अवर आसॆगळिगॆ तृप्तियॆंबुदे इल्ल.
+
+[^bmr_06_010_10_2]: देव-मानवरिब्बरिगू विशेषवागि ई भूमिये आश्रयस्थानवागिदॆ. हविर्भुजराद देवतॆगळु भूमियल्लि नडॆयुव यज्ञ-यागादिगळिंद हविस्सन्नु पडॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -987,6 +1076,11 @@ Desirous of enjoying Earth, the kings, O chief of the Bharatas, have become like
 [^g6_6_9_4_n3]: I render the last line a little too freely. If the saying is intended to be general, the translation should run thus: "Up to this day there is no man whose desires can be satiated."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! आदुदरिंद कुरु-पांडवरु ई भूमियन्नु पडॆयलु साम, दान, भेद मत्तु दंडगळन्नु बळसि प्रयत्निसुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् परिग्रहे भूमेर्यतन्ते कुरुपाण्डवाः।  
@@ -1012,6 +1106,13 @@ Desirous of enjoying Earth, the kings, O chief of the Bharatas, have become like
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नरपुंगव! संपूर्णवागि मत्तु चॆन्नागि परिपालिसल्पट्टरॆ[^bmr_06_010_10_3] भूमियु इरुववुगळ तंदॆ, तायि, पुत्र, आकाश मत्तु स्वर्गवागुत्तदॆ.”
+
+[^bmr_06_010_10_3]: “सम्यगच्छिद्रदर्शिनी” ऎन्नुवुदक्कॆ “भूमिय निजस्वरूपवेनॆंदु एकाग्रतॆयिंद परिशीलिसिदरॆ” ऎंदू अर्थैसिद्दारॆ (भारत दर्शन, सं. 12, पु.88)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिता भ्राता च पुत्राश्च खं द्यौश्च नरपुङ्गव।  
@@ -1021,6 +1122,11 @@ Desirous of enjoying Earth, the kings, O chief of the Bharatas, have become like
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरश्रेष्ठ! यदि भूमिके यथार्थ स्वरूपका सम्पूर्णरूपसे ज्ञान हो जाय तो यह परमात्मासे अभिन्न होनेके कारण प्राणियोंके लिये स्वयं ही पिता, भ्राता, पुत्र, आकाशवर्ती पुण्यलोक तथा स्वर्ग भी बन जाती है॥७६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि जंबूखंडविनिर्माण पर्वदल्लि भारतीयनदीदेशानिनामकथन ऎन्नुव हत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -19,6 +19,11 @@ title_full = "156 ब्राह्मणपरिवारका कष्ट 
 
 ब्राह्मणपरिवारका कष्ट दूर करनेके लिये कुन्तीकी भीमसेनसे बातचीत तथा ब्राह्मणके चिन्तापूर्ण उद्‌गार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+एकचक्रनगरदल्लि भिक्षॆबेडिकॊंडु पांडवरु तापसरंतॆ ब्राह्मणन मनॆयल्लि वासिसिदुदु (1-8). ऒंदु दिन ब्राह्मणन मनॆयल्लि रोदनवन्नु केळि कुंतियु होगि विचारिसिदुदु (9-19). ब्राह्मणनु ताने सायुवुदु ऒळ्ळॆयदॆंदु तन्न हॆंडति-मगळिगॆ हेळुवुदु (20-40).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -43,6 +48,11 @@ title_full = "156 ब्राह्मणपरिवारका कष्ट 
 "Vaisampayana said, 'Those mighty car-warriors, the sons of Kunti, on arriving at Ekachakra, lived for a short time in the abode of a Brahmana. Leading an eleemosynary life, they behold (in course of their wanderings) various delightful forests and earthly regions, and many rivers and lakes, and they became great favourites of the inhabitants of that town in consequence of their own accomplishments. At nightfall they placed before Kunti all they gathered in their mendicant tours, and Kunti used to divide the whole amongst them, each taking what was allotted to him. And those heroic chastisers of foes, with their mother, together took one moiety of the whole, while the mighty Bhima alone took the other moiety. In this way, O bull of Bharata's race, the illustrious Pandavas lived there for some time.
 
 "One day, while those bulls of the Bharata race were out on their tour of mendicancy, it so happened that Bhima was (at home) with (his mother) Pritha. That day, O Bharata, Kunti heard a loud and heart-rending wail of sorrow coming from within the apartments of the Brahmana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “द्विजश्रेष्ठ! महारथि कुंतीपुत्र पांडवरु एकचक्रक्कॆ होगि एनु माडिदरु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -80,6 +90,11 @@ _जनमेजयने पूछा—_ द्विजश्रेष्ठ!
 Hearing the inmates of the Brahmana's house wailing and indulging in piteous lamentations, Kunti, O king, from compassion and the goodness of her heart, could not bear it with indifference.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महारथि कुंतीपुत्ररु एकचक्रक्कॆ होगि ब्राह्मणन मनॆयल्लि स्वल्प समय उळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकचक्रां गतास्ते तु कुन्तीपुत्रा महारथाः।  
@@ -112,6 +127,11 @@ _वैशम्पायनजीने कहा—_ राजन्! एक�
 <details><summary>Ganguli</summary>
 
 Afflicted with sorrow, the amiable Pritha, addressing Bhima, said these words full of compassion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अवरॆल्लरू भिक्षॆबेडलु होगुत्तिद्दाग रमणीय विविध वन, राजर देश मत्तु नदी सरोवरगळन्नु कंडरु. तम्म सुगुणगळिंदागि नगरवासिगळिगॆ प्रियदर्शनरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -195,6 +215,11 @@ Afflicted with sorrow, the amiable Pritha, addressing Bhima, said these words fu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रति रात्रियू अवरु भिक्षवन्नु कुंतिगॆ तंदु ऒप्पिसुत्तिद्दरु. अदन्नु अवळु विंगडिसिद नंतर अवरवर पालुगळन्नु सेविसुत्तिद्दरु: अर्धवन्नु तायियू सेरि परंतप वीररु तिन्नुत्तिद्दरु. इन्नॊंदु अर्ध भागवन्नॆल्ला महाबलि भीमनु तिन्नुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवेदयन्ति स्म तदा कुन्त्या भैक्षं सदा निशि।  
@@ -251,6 +276,11 @@ O son, I always think of the good I should do to this Brahmana, like what they d
 O child, he is a true man upon whom favours are never lost.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! राजन्! ई रीति आ महात्मरु अल्लि वासिसुत्ता बहळष्टु समय कळॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तु तेषां वसतां तस्मिन् राष्ट्रे महात्मनाम्।  
@@ -275,6 +305,11 @@ O child, he is a true man upon whom favours are never lost.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ भरतर्षभरु भिक्षॆगॆंदु होगिद्दाग, पृथॆगॆ संगातियागि भीमनु मनॆयल्लिये उळिदुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -302,6 +337,11 @@ O child, he is a true man upon whom favours are never lost.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आग इद्दक्किद्दहागॆ कुंतियु ब्राह्मणन मनॆयिंद दुःखभरित, घोर महाशब्दवन्नु केळिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथार्तिजं महाशब्दं ब्राह्मणस्य निवेशने।  
@@ -325,6 +365,11 @@ O child, he is a true man upon whom favours are never lost.
 <details><summary>Ganguli</summary>
 
 He payeth back to others more than what he receiveth at their hands.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! परिवेदनॆयल्लि अळुत्तिरुव ऎल्लरन्नू केळि, साधुस्वभावद आ देविगॆ सहिसलु साध्यवागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -359,6 +404,13 @@ He payeth back to others more than what he receiveth at their hands.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुःखदिंद अवळ हृदयवु तुमुलदल्लिरलु कल्याणि पृथॆयु भीमनिगॆ ई कृपान्वित मातुगळन्नु हेळिदळु:
+
+“पुत्र! धार्तराष्ट्ररिगॆ तिळियदंतॆ ई ब्राह्मणन मनॆयल्लि नावु सुखदिंद वासिसुत्तिद्देवॆ. मत्तु नावु इल्लि सत्कृतरागिद्देवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -395,6 +447,11 @@ He payeth back to others more than what he receiveth at their hands.
 There is no doubt, some affliction hath overtaken this Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र! बेरॆयवर मनॆयल्लि सुखवागि वासिसुत्तिरुववरु बयसुवंतॆ नानू कूड ई ब्राह्मणनिगॆ एनन्नादरू ऒळ्ळॆयदन्नु माडबेकॆंदु सदा योचिसुत्तिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा चिन्तये सदा पुत्र ब्राह्मणस्यास्य किं न्वहम्।  
@@ -419,6 +476,11 @@ There is no doubt, some affliction hath overtaken this Brahmana.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषनु माडिद इंथहदु ऎंदू नष्टवागुवुदिल्ल. बेरॆयवरिगॆ यारु सहायमाडुत्तानो अवनिगॆ अदक्किंतलू हॆच्चिन सहायवन्नु माडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -448,6 +510,11 @@ There is no doubt, some affliction hath overtaken this Brahmana.
 <details><summary>Ganguli</summary>
 
 If we could be of any help to him, we should then be requiting his services.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई ब्राह्मणनिगॆ यावुदो ऒंदु दुःखवु बंदॊदगिदॆयॆंदु तोरुत्तिदॆ. ईग अवनिगॆ सहाय माडिदरॆ ऒळ्ळॆयदागुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -480,6 +547,11 @@ If we could be of any help to him, we should then be requiting his services.'
 "Hearing these words of his mother, Bhima said, 'Ascertain, O mother the nature of the Brahmana's distress and whence also it hath arisen. Learning all about it, relieve it I will however difficult may the task prove.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमनु हेळिदनु: “अवनिगॆ बंद दुःख एनु मत्तु ऎल्लिंद ऎंदु तिळिदुकॊळ्ळोण. अदन्नु तिळिद नंतर ऎष्टे दुष्करवागिरलि एनु माडबेकॆंदु निर्धरिसोण.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञायतामस्य यद् दुःखं यतश्चैव समुत्थितम्।  
@@ -508,6 +580,11 @@ _भीमसेन बोले—_ माँ! पहले यह मालू
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued 'While mother and son were thus talking with each other, they heard again, O king, another wail of sorrow proceeding from the Brahmana and his wife.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “विशांपते! हीगॆ अवरीर्वरू मातनाडिकॊळ्ळुत्तिरुवाग आ ब्राह्मण मत्तु अवन पत्निय आर्तस्वरवु मत्तॊम्मॆ केळिबंदितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -542,6 +619,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Then Kunti quickly entered the inner apartments of that illustrious Brahmana, like unto a cow running towards her tethered calf. She beheld the Brahmana with his wife, son and daughter, sitting with a woeful face, and she heard the Brahmana say, 'Oh, fie on this earthly life which is hollow as the reed and so fruitless after all which is based on sorrow and hath no freedom, and which hath misery for its lot!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंतियु तक्षण त्वरॆमाडि कट्टिद करुवन्नु नोडलु बरुव गोविनंतॆ आ महात्म ब्राह्मणन अंतःपुरवन्नु प्रवेशिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तःपुरं ततस्तस्य ब्राह्मणस्य महात्मनः।  
@@ -570,6 +652,11 @@ Then Kunti quickly entered the inner apartments of that illustrious Brahmana, li
 <details><summary>Ganguli</summary>
 
 Life is sorrow and disease; life is truly a record of misery! The soul is one: but it hath to pursue virtue, wealth and pleasure.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवळु दुःखदिंद विकृतानन ब्राह्मणनन्नु अवन भार्यॆ, मग मत्तु मगळॊडनॆ कंडळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -603,6 +690,11 @@ Life is sorrow and disease; life is truly a record of misery! The soul is one: b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “बॆंकियंतॆ केवल दुःखवन्ने कॊडुव ई अनर्थक, दुःखमूल, पराधीन लोक जीवनक्के धिक्कार!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धिगिदं जीवितं लोके गतसारमनर्थकम्।  
@@ -626,6 +718,11 @@ _ब्राह्मणदेवता कह रहे थे—_ जगत�
 <details><summary>Ganguli</summary>
 
 And because these are pursued at one and the same time, there frequently occurs a disagreement that is the source of much misery. Some say that salvation is the highest object of our desire. But I believe it can never be attained. The acquisition of wealth is hell; the pursuit of wealth is attended with misery; there is more misery after one has acquired it, for one loves one's possessions, and if any mishap befalls them, the possessor becomes afflicted with woe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जीवनवे परम दुःख; जीवनवे परम ज्वर; मत्तु बदुकु केवल दुःखगळ आय्कॆयन्नु नीडुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -659,6 +756,11 @@ And because these are pursued at one and the same time, there frequently occurs 
 I do not see by what means I can escape from this danger, nor how I can fly hence, with my wife to some region free from danger. Remember, O wife, that I endeavoured to migrate to some other place where we would be happy, but thou didst not then listen to me. Though frequently solicited by me, thou, O simple woman, said to me, 'I have been born here, and here have I grown old; this is my ancestral homestead.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्म, अर्थ, काम ऎल्लवू ऒब्बनिगे दॊरॆयुवुदिल्ल. इदे जनर परम दुःख.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मा ह्येको हि धर्मार्थौ कामं चैव निषेवते।  
@@ -683,6 +785,11 @@ I do not see by what means I can escape from this danger, nor how I can fly henc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु मोक्षवे परवॆंदु हेळुत्तारॆ. आदरॆ अदे ऎल्लियू इल्ल. हणसंपादनॆयु केवल नरकवन्ने कॊडुत्तदॆ. हणद हिंदॆ होगुवुदु बहळ दुःखवन्नु तंदॊड्डुत्तदॆ. हॆच्चु हणवन्नु हॊंदिदवनिगॆ दुःखवू हॆच्चागिरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -731,6 +838,11 @@ Thy venerable father, O wife, and thy mother also, have, a long time ago, ascend
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न मक्कळु मत्तु पत्निय सहित सुरक्षितवादल्लिगॆ होगुवुदर हॊरतागि ई आपत्तिनिंद तप्पिसिकॊळ्ळलु ननगॆ बेरॆ याव मार्गवू तोरुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि योगं प्रपश्यामि येन मुच्येयमापदः।  
@@ -761,6 +873,11 @@ Thy venerable father, O wife, and thy mother also, have, a long time ago, ascend
 Thy relations also had all been dead. Oh why then didst thou yet like to live here? Led by affection for thy relatives thou didst not then hear what I said.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणि! हिंदॆये नानु क्षेमकर बेरॆ ऎल्लियादरू होगोण ऎंदु हेळिद्दॆ. आदरॆ नीनु नन्न मातुगळन्नु केळलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यतितं वै मया पूर्वं वेत्थ ब्राह्मणि तत् तथा।  
@@ -784,6 +901,11 @@ Thy relations also had all been dead. Oh why then didst thou yet like to live he
 <details><summary>Ganguli</summary>
 
 But the time is now come when thou art to witness the death of a relative.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“इल्लिये हुट्टि बॆळॆदिद्देनॆ. नन्न तंदॆयू इल्लिये इरुत्तानॆ” ऎन्नुव दड्ड मातुगळिंद नन्न ऎल्ल ऒत्तायगळन्नू दूरमाडिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -811,6 +933,11 @@ But the time is now come when thou art to witness the death of a relative.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ईग निन्न तंदॆ तायियरु स्वर्गवासिगळागिद्दारॆ, बंधुगळु कूड तीरिकॊंडिद्दारॆ. इल्लिये वासिसुवुदरिंद संतोषवादरू एनु दॊरॆयुत्तिदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -847,6 +974,11 @@ But the time is now come when thou art to witness the death of a relative.
 Oh, how sad is that spectacle for me!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंदु नीनु बंधुगळ सलुवागि नन्न मातुगळन्नु केळदे इद्दुदरिंद ईग नम्म कुटुंबवन्नु कळॆदुकॊळ्ळुव काल बंदॊदगितल्ल ऎंदु ननगॆ अत्यंत दुःखवागुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽयं ते बन्धुकामाया अशृण्वत्या वचो मम।  
@@ -873,6 +1005,11 @@ Oh, how sad is that spectacle for me!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा इदु नन्न विनाशवन्ने तरुत्तदॆ. एकॆंदरॆ, करुणॆयिल्लदवनंतॆ बंधु यारन्नू बलिकॊट्टु स्वयं नानु जीविसिरुवुदन्नु सहिसिकॊळ्ळलु साध्यविल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा मद्विनाशोऽयं न हि शक्ष्यामि कंचन।  
@@ -896,6 +1033,11 @@ Oh, how sad is that spectacle for me!
 <details><summary>Ganguli</summary>
 
 Or perhaps the time is come for my own death, for I shall never be able to abandon cruelly one of my own as long as I myself am alive. Thou art my helpmate in all good deeds, self-denying and always affectionate unto me as a mother. The gods have given thee to me as a true friend and thou art ever my prime stay.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू नन्न तायिय समनागिरुव सहधर्मचारिणि निन्नन्नु देवरिंदले नन्न सखियागि पडॆदिद्देनॆ. नीने नन्न परम गति.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -928,6 +1070,11 @@ Or perhaps the time is come for my own death, for I shall never be able to aband
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सदा नन्न गार्हस्थ्यभागियागिरॆंदु निन्न तंदॆ तायिगळु निन्ननु ननगॆ मदुवॆ माडिकॊट्टरु. नानू कूड न्यायदंतॆ निन्नन्नु मॆच्चि मंत्रपूर्वकवागि मदुवॆयादॆ. ईग नन्न जीवनवन्नु उळिसिकॊळ्ळलोसुग कुलीनॆ, शीलसंपन्नॆ, साध्वि, अनपकारिणी, नित्यवू अनुव्रतळाद, नन्न मक्कळ तायियाद निन्नन्नु परित्यजिसलु शक्तनिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पित्रा मात्रा च विहितां सदा गार्हस्थ्यभागिनीम्।  
@@ -953,6 +1100,13 @@ Or perhaps the time is come for my own death, for I shall never be able to aband
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यौवनद चिह्नॆगळिन्नू कंडुबंदिरद ई बालकि अप्राप्तवयस्क नन्न ई मगळन्नु नानागिये हेगॆ परित्यागमाडबल्लॆ?
+
+महात्म धात्रुवु भर्तुवोर्वनिगागि अवळन्नु नन्नल्लि ऒत्तॆ इट्टिद्दानॆ. मगळ मगनिंद तॆरॆयल्पडुव लोकगळिगॆ नन्न पितृगळ सहित नानू भागधारियागिद्देनॆ. आदुदरिंद नाने जन्मवित्तिरुव ई बालकियन्नु हेगॆ तानॆ परित्याग माडबल्लॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1002,6 +1156,11 @@ Or perhaps the time is come for my own death, for I shall never be able to aband
 Thou hast, by my parents, been made the participator in my domestic concerns. Thou art of pure lineage and good disposition, the mother of children, devoted to me, and so innocent; having chosen and wedded thee with due rites, I cannot abandon thee, my wife, so constant in thy vows, to save my life. How shall I myself be able to sacrifice my son a child of tender years and yet without the hirsute appendages (of manhood)? How shall I sacrifice my daughter whom I have begotten myself, who hath been placed, as a pledge, in my hands by the Creator himself for bestowal on a husband and through whom I hope to enjoy, along with my ancestors, the regions attainable by those only that have daughters' sons? Some people think that the father's affection for a son is greater; others, that his affection for a daughter is greater, mine, however, is equal. How can I be prepared to give up the innocent daughter upon whom rest the regions of bliss obtainable by me in after life and my own lineage and perpetual happiness?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆयादवनिगॆ मगनल्लि हॆच्चु प्रीतियिरुत्तदॆ मत्तु पुत्रियरल्लि प्रीति अष्टु इरुवुदिल्ल ऎंदु कॆलवरु अभिप्रायपडुत्तारॆ. आदरॆ ननगॆ इब्बरू ऒंदे. उत्तम लोकगळ, संतानद मत्तु शाश्वत सुखद नॆलॆयागिरुव पापरहित ई बालॆयन्नु नानु हेगॆ तानॆ परित्याग माडलु प्रयत्निसुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्यन्ते केचिदधिकं स्नेहं पुत्रे पितुर्नराः।  
@@ -1047,6 +1206,11 @@ Thou hast, by my parents, been made the participator in my domestic concerns. Th
 If, again, I sacrifice myself and go to the other world, I should scarcely know any peace, for, indeed, it is evident that, left by me these would not be able to support life. The sacrifice of any of these would be cruel and censurable. On the other hand, if I sacrifice myself, these, without me, will certainly perish.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्नन्नु नाने बलिकॊट्टु प्रेतवशनादरू परितपिसुत्तेनॆ. एकॆंदरॆ नन्निंद विमुक्तराद इवरु ई लोकदल्लि जीविसलाररु ऎन्नुवुदु स्पष्व.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मानमपि चोत्सृज्य तप्स्यामि परलोकगः।  
@@ -1066,6 +1230,11 @@ If, again, I sacrifice myself and go to the other world, I should scarcely know 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवरल्लि यारन्नु परित्यागमाडिदरू तिळिदवरु गर्हितनॆंदु निंदिसुत्तारॆ. आदरॆ अत्मपरित्याग माडिदरू इवरॆल्लरू नन्न विनह नाशगॊळ्ळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1093,6 +1262,11 @@ If, again, I sacrifice myself and go to the other world, I should scarcely know 
 The distress into which I have fallen is great; nor do I know the means of escape. Alas, what course shall I take today with my near ones. It is well that I should die with all these, for I can live no longer.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई कष्टकर महा आपत्तिनल्लि सिलुकिरुव ननगॆ पारागलु शक्यवागुत्तिल्ल. सबांधवनाद ननगॆ होगलिक्कॆ दारियादरु एनिदॆ? ऎल्लरू कूडि सायुवुदे श्रेयस्सु. नानु बदुकिरुवुदंतू साध्यविल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कृच्छ्रामहमापन्नो न शक्तस्तर्तुमापदम्।  
@@ -1103,6 +1277,11 @@ The distress into which I have fallen is great; nor do I know the means of escap
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अहो! मैं बड़ी कठिन विपत्तिमें फँस गया हूँ। इससे पार होनेकी मुझमें शक्ति नहीं है। धिक्कार है इस जीवनको। हाय! मैं बन्धु-बान्धवोंके साथ आज किस गतिको प्राप्त होऊँगा? सबके साथ मर जाना ही अच्छा है। मेरा जीवित रहना कदापि उचित नहीं है॥४१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि बकवधपर्वदल्लि नूरानल्वत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

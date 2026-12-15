@@ -20,6 +20,11 @@ title_full = "010 व्यासजीका जाना, मैत्रे�
 
 व्यासजीका जाना, मैत्रेयजीका धृतराष्ट्र और दुर्योधनसे पाण्डवोंके प्रति सद्भावका अनुरोध तथा दुर्योधनके अशिष्ट व्यवहारसे रुष्ट होकर उसे शाप देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नीने आ दुरात्म दुर्योधननिगॆ भोदिसबेकॆंदु धृतराष्ट्रनु केळिकॊळ्ळलु व्यासनु ऋषि मैत्रेयनु बंदु अवनिगॆ अनुशासनवन्नु नीडुत्तानॆ मत्तु हेळिदंतॆ नडॆदुकॊळ्ळदिद्दरॆ शपिसुत्तानॆ ऎंदु हेळि होदुदु (1-6). धृतराष्ट्रनु आगमिसिद मैत्रेयनन्नु स्वागतिसि सत्करिसि पांडवरु ऒप्पंददंतॆ नडॆदुकॊळ्ळलु बयसुत्तारॆ ताने ऎंदु केळिदुदु (7-10). मैत्रेयनु धृतराष्ट्रनिगॆ एकॆ ई घोर अन्यायवु आगलु बिट्टॆ ऎंदु केळि, दुर्योधननु पांडवरॊंदिगॆ शांतियिंदिरबेकॆंदु हेळिदुदु (11-27). मैत्रेयनु मातनाडुत्तिरुवाग दुर्योधननु तन्न तॊडॆयन्नु तट्टलु क्रोधाविष्ठनाद ऋषियु युद्धदल्लि भीमनु आ तॊडॆयन्नु मुरियुत्तानॆ ऎंदु शपिसुवुदु (28-34). हागागदंतॆ माडॆंदु धृतराष्ट्रनु केळिकॊळ्ळलु पांडवरॊंदिगॆ शांतियिंदिद्दरॆ शापदंतॆ नडॆयुवुदिल्लवॆंदु हेळुवुदु (35-36). भीमनु राक्षस किर्मीरनन्नु वधिसिदुदर कुरितु धृतराष्ट्रनु केळलु “असूयॆगॊंडिरुव निनगागली अविधेयनागिरुव निन्न ई मगनिगागली नानु इदन्नु हेळुवुदिल्ल! नानु होद नंतर ऎल्लवन्नू विदुरनु निनगॆ हेळुत्तानॆ.” ऎंदु हेळि मैत्रेयनु हॊरटु होदुदु (37-39).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "010 व्यासजीका जाना, मैत्रे�
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, 'O Muni of profound wisdom, it is even as thou sayest! I know it well as do all these kings!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “महाप्राज्ञ! मुने! नीनु हेळिदुदन्नु नानू मत्तु इल्लिरुव सर्व नराधिपरू तिळिदिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _धृतराष्ट्र बोले—_ महाप्राज्ञ 
 Indeed, what thou considerest to be beneficial for the Kurus was pointed out to me, O Muni, by Vidura and Bhishma and Drona.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुने! नीनु कुरुगळ सुखोदयक्कॆ यावुदु ऒळ्ळॆयदु ऎंदु हेळिदॆयो अदन्ने ननगॆ विदुर, भीष्म मत्तु द्रोणरू हेळिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवांश्च मन्यते साधु यत् कुरूणां महोदयम्।  
@@ -93,6 +108,11 @@ Indeed, what thou considerest to be beneficial for the Kurus was pointed out to 
 <details><summary>Ganguli</summary>
 
 And, if I deserve thy favour, and if thou hast kindness for the Kurus, do thou exhort my wicked son Duryodhana!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ नानु निन्न अनुग्रहक्कॆ अर्हनॆंदादरॆ मत्तु निनगॆ कौरवर मेलॆ दयॆयिद्दरॆ नन्न पुत्र दुरात्म दुर्योधननिगॆ बोधिसबेकु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -125,6 +145,13 @@ And, if I deserve thy favour, and if thou hast kindness for the Kurus, do thou e
 "Vyasa said, 'O king, after having seen the Pandava brothers, here cometh the holy Rishi Maitreya, with the desire of seeing us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “राजन्! ईग इल्लिगॆ भगवान् ऋषि मैत्रेय[^bmr_03_011_11_1]नु, पांडव सहोदररन्नु भेटियाद नंतर निन्नन्नु काणलु बरुत्तिद्दानॆ.
+
+[^bmr_03_011_11_1]: मैत्रेयनु व्यासमहर्षिय तंदॆ पराशर मुनिय शिष्य. पराशरनु मैत्रेयनिगॆ विष्णुपुराणवन्नु हेळिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयमायाति वै राजन् मैत्रेयो भगवानृषिः।  
@@ -155,6 +182,11 @@ _व्यासजीने कहा—_ राजन्! ये महर्�
 That mighty Rishi, O king, will admonish thy son for the welfare of this race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई महानृषियु निन्न कुलक्कॆ शांतियन्नु तरुवुदक्कॆ यावुदु न्यायवो अदर अनुशासनवन्नु निन्न पुत्र दुर्योधननिगॆ नीडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष दुर्योधनं पुत्रं तव राजन् महानृषिः।  
@@ -183,6 +215,11 @@ That mighty Rishi, O king, will admonish thy son for the welfare of this race.
 <details><summary>Ganguli</summary>
 
 And, O Kauravya, what he adviseth must be followed undoubtingly, for if what he recommendeth is not done, the sage will curse thy son in anger.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अवनु एने हेळिदरू अदन्नु शंकिसदे कार्यगतगॊळिसु. अदन्नु कार्यगतगॊळिसदिद्दरॆ अवनु रोषगॊंडु निन्न मगनिगॆ शापवन्नु नीडबल्लरु!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -220,6 +257,11 @@ And, O Kauravya, what he adviseth must be followed undoubtingly, for if what he 
 "Vaisampayana continued, 'Saying this, Vyasa departed, and Maitreya made his appearance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु हेळिद व्यासनु होगुत्तिद्दंतॆ मैत्रेयनु काणिसिकॊंडनु मत्तु नराधिपनु पुत्ररॊंदिगॆ अवनन्नु पूजिसि बरमाडिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा ययौ व्यासो मैत्रेयः प्रत्यदृश्यत।  
@@ -243,6 +285,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And the king with his son respectfully received that way-worn chief of Munis, with offerings of the Arghya and other rites.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंबिकासुत राज धृतराष्ट्रनु आ मुनिपुंगवनिगॆ अर्घ्यादि ऎल्ल सत्कारक्रियॆगळन्नु पूरैसि, अवनु विश्रांतगॊळ्ळलु विनयदिंद केळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -281,6 +328,11 @@ And the king with his son respectfully received that way-worn chief of Munis, wi
 And king Dhritarashtra, the son of Amvika, in words of respect thus addressed the sage, 'O holy one, hath journey from the Kuru-jangala been a pleasant one? Are those heroes, the five Pandavas living happily?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! कुरुजंगलक्कॆ निम्म आगमनवु सुखकरवागित्ते? ऐवरु वीर पांडव सहोदररु कुशलरागिरुवरष्टे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखेनागमनं कच्चिद् भगवन् कुरुजाङ्गलान्।  
@@ -304,6 +356,11 @@ And king Dhritarashtra, the son of Amvika, in words of respect thus addressed th
 <details><summary>Ganguli</summary>
 
 Do those bulls of the Kuru race intend to stay out their time? Will the brotherly affection of the Kauravas ever be impaired?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ पुरुषर्षभरु ऒप्पंददंतॆ इरलु बयसुत्तारॆ ताने? कुरुगळ ऒळ्ळॆय भ्रातृत्ववु अविच्छिन्नवागि उळिदुकॊळ्ळुत्तदॆ ताने?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -336,6 +393,11 @@ Do those bulls of the Kuru race intend to stay out their time? Will the brotherl
 "Maitreya said, 'Setting out on a pilgrimage to the different shrines, I arrived at Kuru-jangala, and there I unexpectedly saw Yudhishthira the just in the woods of Kamyaka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मैत्रेयनु हेळिदनु: “तीर्थयात्रॆयन्नु माडुत्ता अनुक्रमवागि कुरुजंगलवन्नु सेरिदॆनु. अल्लि काम्यकवनदल्लि धर्मराजनन्नु नोडिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तीर्थयात्रामनुक्रामन् प्राप्तोऽस्मि कुरुजाङ्गलान् ।  
@@ -361,6 +423,11 @@ _मैत्रेयजीने कहा—_ राजन्! मैं त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! जटाजिन धारिणि तपोवन वासिनि आ महात्मनन्नु नोडलु मुनिगणगळु ऒट्टागि बंदु सेरिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं जटाजिनसंवीतं तपोवननिवासिनम् ।  
@@ -380,6 +447,11 @@ _मैत्रेयजीने कहा—_ राजन्! मैं त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! अल्लि निन्न पुत्रर कपटतन, मत्तु अन्यायवागि द्यूतरूपदल्लि बंदॊदगिद महा अपायद कुरितु केळिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +483,11 @@ _मैत्रेयजीने कहा—_ राजन्! मैं त�
 And, O exalted one, many Munis had come there to behold the high-souled Yudhishthira, dwelling in an ascetic asylum, clad in deer-skin and wearing matted locks. It was there, O king of kings, that I heard of the grave error committed by thy sons and the calamity and terrible danger arisen from dice that had overtaken them. Therefore, it is that I have come to thee, for the good of the Kauravas, since, O exalted one, my affection is great for thee and I am delighted with thee! O king, it is not fit that thy sons should on any account quarrel with one another, thyself and Bhishma living. Thou art, O king, the stake at which bulls are tied (in treading cord), and thou art competent to punish and reward!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! आग कौरवर कुरितु योचिसिद नानु निन्नल्लिगॆ बंदॆ. निन्न मेलॆ ननगॆ सदा अधिक स्नेह मत्तु प्रीतियिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं त्वामनुप्राप्तः कौरवाणामवेक्षया ।  
@@ -430,6 +507,11 @@ And, O exalted one, many Munis had come there to behold the high-souled Yudhisht
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नराधिप! नीनु मत्तु भीष्मरु जीवंतवागिरुवागले निन्न पुत्ररु अन्योन्यरन्नु विरोधिसुवुदु सरियल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -472,6 +554,11 @@ And, O exalted one, many Munis had come there to behold the high-souled Yudhisht
 Why dost thou overlook then this great evil that is about to overtake all?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! स्वयं नीने प्रग्रह निग्रहगळ मध्यदल्लिद्दीयॆ. आदरू नीनु एकॆ बॆळॆदिरुव ई घोर अन्यायवन्नु उपेक्षिसुत्तिद्दीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मेढीभूतः स्वयं राजन् निग्रहे प्रग्रहे भवान्।  
@@ -500,6 +587,11 @@ Why dost thou overlook then this great evil that is about to overtake all?
 <details><summary>Ganguli</summary>
 
 And, O descendant of the Kurus, for those wrongs that have been perpetrated in thy court, which are even like the acts of wretched outcasts, thou art not well-thought amongst the ascetics!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! निन्न सभॆयल्लि नडॆदुदु दस्युगळ वर्तनॆयंतित्तु! राजन्! तापसिगळ समागमदल्लि अदु निन्न कीर्तियन्नु हॆच्चिसुवुदिल्ल!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -537,6 +629,11 @@ And, O descendant of the Kurus, for those wrongs that have been perpetrated in t
 "Vaisampayana continued, 'Then turning to the wrathful prince Duryodhana, the illustrious Rishi Maitreya addressed him in these soft words, 'O mighty-armed Duryodhana, O best of all eloquent men, O illustrious one, give heed unto the words I utter for my good!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग भगवान् ऋषि मैत्रेयनु राज अमर्षण दुर्योधनन कडॆ तिरुगि ई मृदु मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो व्यावृत्य राजानं दुर्योधनममर्षणम्।  
@@ -572,6 +669,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 O king, seek not to quarrel with the Pandavas!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“मातनाडुववरल्लि श्रेष्ठ! महाबाहु दुर्योधन! निन्नदे ऒळितागि हेळुव नन्न ई तिळुवळिकॆय मातुगळन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधन महाबाहो निबोध वदतां वर।  
@@ -597,6 +699,11 @@ _मैत्रेयजीने कहा—_ महाबाहु दुर
 And, O bull among men, compass thou thy own good as also of the Pandavas, of the Kurus and of the world!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! पांडवरन्नु द्वेषिसबेड. नरर्षभ! निन्न, पांडवर, कौरवर मत्तु लोकक्के एनु हितवो अदन्नु माडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा द्रुहः पाण्डवान् राजन् कुरुष्व प्रियमात्मनः।  
@@ -616,6 +723,11 @@ And, O bull among men, compass thou thy own good as also of the Pandavas, of the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्ल नरव्याघ्ररू शूररु, विक्रांत योद्धरु. ऎल्लरू आनॆगळ बलवुळ्ळवरु मत्तु वज्रदंतॆ दृढरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -646,6 +758,11 @@ And, O bull among men, compass thou thy own good as also of the Pandavas, of the
 <details><summary>Ganguli</summary>
 
 All those tigers among men are heroes of high prowess in war, gifted with the strength of ten thousand elephants, with bodies hard as the thunderbolt, holding fast by their promises, and proud of their manliness! they have slain the enemies of the celestials--those Rakshasas capable of assuming any form at will, such as were headed by Hidimva and Kirmira! When those high-souled ones went from hence that Rakshasa of fierce soul obstructed their nocturnal path even like an immoveable hill. And even as a tiger slayeth a little deer, Bhima, that foremost of all endued with strength, and ever delighted in fight, slew that monster.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू सत्यव्रत परायणरु. ऎल्लरू अभिमानि पुरुषरु. देवशत्रुगळाद कामरूपिणि राक्षरन्नु -मुख्यवागि हिडिंब, बक मत्तु राक्षस किर्मीररन्नु संहरिसिदवरु. इवरल्लि कॊनॆय रौद्रात्मनु आ महात्मरन्नु रात्रियल्लि मार्गदल्लि सुत्तुवरॆदु पर्वतदंतॆ अचलवागि निंतिरलु समरश्लाघी बलिगळल्लिये श्रेष्ठ भीमनु क्षुद्रमृगवन्नु व्याघ्रवॊंदु कॊल्लुवंतॆ बलदिंद संहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -683,6 +800,11 @@ All those tigers among men are heroes of high prowess in war, gifted with the st
 <details><summary>Ganguli</summary>
 
 Consider also, O king, how while out on his campaign of conquest, Bhima slew in battle that mighty warrior, Jarasandha, possessing the strength of ten thousand elephants. Related to Vasudeva and having the sons of king Drupada as their brothers-in-law, who that is subject to decrepitude and death would undertake to cope with them in battle?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नोडु! दिग्विजयदल्लि भीमनु हेगॆ जरासंधनन्नु उरुळिसिदनु. आ महेष्वास जरासंधनु युद्धदल्लि हत्तुसाविर आनॆगळ बलवन्नु हॊंदिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -741,6 +863,11 @@ Consider also, O king, how while out on his campaign of conquest, Bhima slew in 
 O bull of the Bharata race, let there be peace between thee and Pandavas!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यार संबंधियु वासुदेवनो मत्तु बावनु पार्षतनो अवरन्नु मुप्पु मत्तु साविगॆ अधीननाद याव नरनु ताने युद्धदल्लि ऎदुरिसियानु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्तान् युधि समासीत जरामरणवान् नरः।  
@@ -763,6 +890,11 @@ O bull of the Bharata race, let there be peace between thee and Pandavas!
 <details><summary>Ganguli</summary>
 
 Follow thou my counsels and surrender not thyself to anger!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! निन्न मत्तु पांडवर मध्यॆ शांतियिरबेकु. राजन्! नानु हेळिदंतॆ माडु. इल्लदिद्दरॆ मृत्युवशनागुत्तीयॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -808,6 +940,11 @@ Follow thou my counsels and surrender not thyself to anger!
 'O king, thus admonished by Maitreya, Duryodhana began to slap his thigh resembling the trunk of the elephant, and smilingly began to scratch the ground with his foot. And the wicked wretch spake not a word, but hung down his head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! हीगॆ मैत्रेयनु हेळुत्तिरलु अवनु आनॆय सॊंडिलिनंतिद्द तन्न तॊडॆयन्नु तट्टिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तु ब्रुवतस्तस्य मैत्रेयस्य विशाम्पते ॥ २८ ॥  
@@ -842,6 +979,15 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 And, O monarch, beholding Duryodhana thus offer him a slight by scratching the earth silently, Maitreya became angry. And, as if commissioned by fate, Maitreya, the best of Munis, overwhelmed by wrath, set his mind upon cursing Duryodhana!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नगुवंतॆ माडि आ दुर्मति दुर्योधननु एनन्नू हेळदे तलॆयन्नु तग्गिसि तन्न काल बॆरळिनिंद नॆलद मेलॆ बरॆयतॊडगिदनु.
+
+राजन्! हेळिद्दुदन्नु केळदे दुर्योधननु नॆलद मेलॆ बरॆयुत्तिरुवुदन्नु नोडि मैत्रेयनु कोपाविष्टनादनु.
+
+कोपाविष्टनाद आ मुनिसत्तम मैत्रेयनु विधिय सॆळॆतक्कॆ सिक्कि अवनन्नु शपिसलु निर्धरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न किंचिदुक्त्वा दुर्मेधास्तस्थौ किंचिदवाङ्‌मुखः।  
@@ -870,6 +1016,11 @@ And, O monarch, beholding Duryodhana thus offer him a slight by scratching the e
 And then, with eyes red in anger, Maitreya, touching water, caused the evil-minded son of Dhritarashtra, saying, 'Since, slighting me thou declinest to act according to my words, thou shalt speedily reap the fruit of this thy insolence!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कोपदिंद अवन कण्णुगळु कॆंपागलु, नीरन्नु मुट्टि मैत्रेयनु आ दुष्टचेतस धार्तराष्ट्रनन्नु शपिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विधिना सम्प्रणुदितः शापायास्य मनो दधे।  
@@ -895,6 +1046,11 @@ And then, with eyes red in anger, Maitreya, touching water, caused the evil-mind
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नन्नन्नु अनादरिसि नन्न मातुगळंतॆ नडॆदुकॊळ्ळदे इद्दुदक्कॆ नीनु सद्यवे निन्न अभिमानद फलवन्नु हॊंदुत्तीयॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -927,6 +1083,11 @@ And then, with eyes red in anger, Maitreya, touching water, caused the evil-mind
 In the great war which shall spring out of the wrongs perpetrated by thee, the mighty Bhima shall smash that thigh of thine with a stroke of his mace!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न विद्रोहदिंद नडॆयुव महा युद्धदल्लि बलि भीमनु तन्न गदाप्रहारदिंद निन्न तॊडॆयन्नु ऒडॆयुत्तानॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वदभिद्रोहसंयुक्तं युद्धमुत्पत्स्यते महत् ।  
@@ -950,6 +1111,11 @@ In the great war which shall spring out of the wrongs perpetrated by thee, the m
 <details><summary>Ganguli</summary>
 
 'When the Muni had spoken so, king Dhritarashtra began to pacify the sage, in order that what he had said might not happen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई मातन्नु आडुत्तिद्दंतॆये महीपति धृतराष्ट्रनु “ई रीति आगदंतॆ माडु!” इंदु आ मुनियन्नु बेडिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -976,6 +1142,11 @@ In the great war which shall spring out of the wrongs perpetrated by thee, the m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मैत्रेयनु हेळिदनु: “राजन्! निन्न मगनु शांतियन्नु केळिकॊंडरॆ शापदंतॆ नडॆयुवुदिल्ल. मगू! इदक्कॆ विपरीतवागि नडॆदुकॊंडरॆ शापदंतॆये नडॆयुत्तदॆ!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1009,6 +1180,11 @@ But Maitreya said, 'O king, if thy son concludeth peace with the Pandavas, this 
 "Vaisampayana said, 'Desirous of ascertaining the might of Bhima, that foremost of kings, the father of Duryodhana, then asked Maitreya, saying, 'How was Kirmira slain by Bhima?'
 
 "Maitreya said, 'I shall not speak again unto thee, O king, for my words are not regarded by thy son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजेंद्र! अदन्नु विलक्षणॆ माडि दुर्योधनन तंदॆयु मैत्रेयनन्नु केळिदनु: “भीमसेननु किर्मीरनन्नु हेगॆ उरुळिसिदनु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1046,6 +1222,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 After I have gone away, Vidura will relate everything unto thee!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मैत्रेयनु हेळिदनु: “असूयॆगॊंडिरुव निनगागली अविधेयनागिरुव निन्न ई मगनिगागली नानु इदन्नु हेळुवुदिल्ल! नानु हॊरटु होद नंतर ऎल्लवन्नू विदुरनु निनगॆ हेळुत्तानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं वक्ष्यामि ते भूयो न ते शुश्रूषते सुतः।  
@@ -1081,6 +1262,11 @@ _मैत्रेयजीने कहा—_ राजन्! तुम्�
 And saying this, Maitreya went away to the place whence he had come. And Duryodhana also went out perturbed at the tidings of Kirmira's death (at the hand of Bhima).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु हेळि मैत्रेयनु ऎद्दुकॊंडु ऎल्लिंद बंदिद्दनो अल्लिगॆ हॊरटुहोदनु. किर्मीरन वधॆयिंद चिंतितनाद दुर्योधननु हॊरगॆ हॊरटुहोदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवमुक्त्वा मैत्रेयः प्रातिष्ठत यथाऽऽगतम्।  
@@ -1090,6 +1276,13 @@ And saying this, Maitreya went away to the place whence he had come. And Duryodh
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ राजन्! ऐसा कहकर मैत्रेयजी जैसे आये थे वैसे ही चले गये। किर्मीरवधका समाचार सुनकर उद्विग्न हो दुर्योधन भी बाहर निकल गया॥३९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि वनपर्वदल्लि अरण्यकपर्वदल्लि मैत्रेयशाप ऎन्नुव हन्नॊंदनॆयु अध्यायवु.  
+इदु श्री महाभारतदल्लि आरण्यक पर्वदल्लि अरण्यकपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-2/18, उपपर्वगळु-29/100, अध्यायगळु-308/1995, श्लोकगळु-9908/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

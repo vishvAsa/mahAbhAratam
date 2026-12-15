@@ -14,6 +14,11 @@ title_full = "169 गौतमका समुद्रकी ओर प्र�
 
 गौतमका समुद्रकी ओर प्रस्थान और संध्याके समय एक दिव्य बकपक्षीके घरपर अतिथि होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गौतमनु समुद्रद कडॆ प्रयाणबॆळॆसुवुदु, संजॆ ऒंदु दिव्य बकपक्षिगळ राज राजधर्मन मनॆयल्लि अतिथियागि उळियुवुदु (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "169 गौतमका समुद्रकी ओर प्र�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'After that night had passed away and that best of Brahmanas had left the house, Gautama, issuing from his abode, began to proceed towards the sea, O Bharata!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भारत! रात्रियु कळॆयलु आ द्विजोत्तमनु हॊरटु होगनु मत्तु गौतमनू कूड हॊरटु समुद्रद कडॆ प्रयाणबॆळॆसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _भीष्मजी कहते हैं—_ भारत! जब रात
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मार्गदल्लि समुद्रद हत्तिर कॆलवु वणिजरु तंगिद्दुदन्नु नोडिदनु. अवर जॊतॆगूडि अवनु सागरद कडॆ प्रयाणिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -89,6 +104,11 @@ _भीष्मजी कहते हैं—_ भारत! जब रात
 On the way he beheld some merchants that used to make voyages on the sea.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! यावुदो ऒंदु गिरिय गुहॆयल्लि तंगिद्द आ वैश्यरन्नु ऒंदु मदिसिद आनॆयु आक्रमणिसि दळद बहळष्टु मंदि हतरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु सार्थो महान् राजन्‌ कस्मिंश्चिद्‌ गिरिगह्वरे।  
@@ -108,6 +128,11 @@ On the way he beheld some merchants that used to make voyages on the sea.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हेगो माडि आ द्विजनु दळदिंद विमुक्तनागि जीवनवन्नु उळिसिकॊळ्ळलु याव दिक्किनल्लि होगबेकु ऎंदु निर्णयिसि उत्तर दिक्किन कडॆ ओडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +164,11 @@ On the way he beheld some merchants that used to make voyages on the sea.
 With that caravan of merchants he proceeded towards the ocean. It so happened however, O king, that that large caravan was assailed, while passing through a valley, by an infuriated elephant. Almost all the persons were killed. Somehow escaping from that great danger, the Brahmana fled towards the north for saving his life not knowing whither he proceeded. Separated from the caravan and led far away from that spot, he began to wander alone in a forest, like Kimpurusha. At last coming upon a road that led towards the ocean he journeyed on till he reached a delightful and heavenly forest abounding in flowering trees.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वर्तकर दळवन्नू बिट्टु एकाकियाद अवनु आ देशदिंद भ्रष्टनागि, किंपुरुषनो ऎन्नुवंतॆ ओर्वने वनदल्लि तिरुगाडतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु सार्थपरिभ्रष्टस्तस्माद् देशात् तथा च्युतः।  
@@ -162,6 +192,13 @@ With that caravan of merchants he proceeded towards the ocean. It so happened ho
 <details><summary>Ganguli</summary>
 
 It was adorned with mango trees that put forth flowers and fruits throughout the year.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवनिगॆ समुद्रद कडॆ होगुव मार्गवु दॊरकलु अदे मार्गवन्नु हिडिदु अनेक पुष्पभरित मरगळिंद कूडिद्द ऒंदु रम्य वनक्कॆ बंदनु. [^bmr_12_163_163_1]
+
+[^bmr_12_163_163_1]: दिव्यं पुश्पितपादपम्।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -189,6 +226,11 @@ It was adorned with mango trees that put forth flowers and fruits throughout the
 It resembled the very woods of Nandana (in heaven) and was inhabited by Yakshas and Kinnaras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वऋतुगळल्लियू हूबिडुव माविन मरगळ सालिनिंद अदु शोभिसुत्तित्तु. यक्ष-किन्नररु बळसुत्तिद्द आ वनवु नंदनवनदंतॆ तोरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वर्तुकैराम्रवणैः पुष्पितैरुपशोभितम् ।  
@@ -214,6 +256,15 @@ It resembled the very woods of Nandana (in heaven) and was inhabited by Yakshas 
 <details><summary>Ganguli</summary>
 
 It was also adorned with Salas and palmyras and Tamalas, with clusters of black aloes, and many large sandal trees. Upon the delightful tablelands that he saw there, fragrant with perfumes of diverse kinds, birds of the foremost species were always heard to pour forth their melodies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शाल, ताल, धवा, अश्वत्थ, अगुरुविन वन, हागू श्रेष्ठ चंदन वृक्षगळु आ वनक्कॆ शोभॆनीडुत्तिद्दवु. अल्लिय रमणीय मत्तु सुगंधित पर्वत तप्पलु प्रदेशगळल्लि ऎल्लकडॆ उत्तमोत्तम पक्षिगळु कलरव माडुत्तिद्दवु. कॆलवु मनुष्यन मुखवुळ्ळ भारुंड ऎंब पक्षिगळिद्दवु. इन्नु कॆलवु समुद्रद सुत्तलू इरुव भूलिंगपक्षिगळु इद्दवु. [^bmr_12_163_163_2] [^bmr_12_163_163_3]
+
+[^bmr_12_163_163_2]: शालैस्तालैस्तमालैश्च कालागुरुवनैस्तथा।   (गीता प्रॆस्).
+
+[^bmr_12_163_163_3]: समुद्राः पर्वतोद्भवाः।।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -281,6 +332,11 @@ Other winged denizens of the air, called Bharundas, and having faces resembling 
 On his way he beheld a very delightful and level spot of land covered with golden sands and resembling heaven itself, O king, for its beauty. On that plot stood a large and beautiful banian with a spherical top. Possessed of many branches that corresponded with the parent tree in beauty and size, that banian looked like an umbrella set over the plain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पक्षिगळ आ मधुर मनोहर मत्तु रमणीय कलरवगळन्नु केळुत्ता विप्र गौतमनु मुंदॆ नडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तान्यतिमनोज्ञानि विहगानां रुतानि वै ॥ १० ॥  
@@ -313,6 +369,11 @@ On his way he beheld a very delightful and level spot of land covered with golde
 <details><summary>Ganguli</summary>
 
 The spot underneath that magnificent tree was drenched with water perfumed with the most fragrant sandal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवनिगॆ चिन्नद मरळिन राशिगळिंद समावृतवागिद्द ऒंदु समतल सुरम्य स्थळवु सिक्कितु. सुखदायकवाद आ स्थळवु विचित्रवागियू स्वर्गक्कॆ समनागियू इत्तु. अल्लि मंडलाकारद अत्यंत कांतियुक्तवाद ऒंदु आलद महावृक्षवन्नु कंडनु. तक्कुदाद दॊड्ड दॊड्ड रॆंबॆगळिंद कूडिद्द आ वृक्षवु तॆरॆदिट्ट छत्रियंतॆये तोरुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -358,6 +419,11 @@ The spot underneath that magnificent tree was drenched with water perfumed with 
 Endued with great beauty and abounding in delicious flowers all around, the spot looked like the court of the Grandsire himself. Beholding that charming and unrivalled spot, abounding with flowering trees, sacred, and looking like the abode of a very celestial, Gautama became very much delighted. Arrived there, he sat himself down with a well-pleased heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदर बुडवु श्रेष्ठ चंदनद नीरिनिंद ऒद्दॆयागित्तु. पितामह ब्रह्मन सभॆयंतॆ शोभायमानवागिद्द आ आलद मरवु दिव्य पुष्पगळिंद कूडित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्यपुष्पान्वितं श्रीमत् पितामहसभोपमम् ।  
@@ -381,6 +447,13 @@ Endued with great beauty and abounding in delicious flowers all around, the spot
 <details><summary>Ganguli</summary>
 
 As he sat there, O son of Kunti, a delicious, charming, and auspicious breeze, bearing the perfume of many kinds of flowers, began to blow softly, cooling the limbs of Gautama and filling him with celestial pleasure, O monarch!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्सिगॆ आह्लादकरवागिद्द आ अनुत्तम वृक्षवन्नु नोडि गौतमनु प्रीतनादनु. सुपुष्पित वृक्षगळिंद सुत्तुवरॆयल्पट्टिद्द आ आलदमरवु पवित्र देवगृहक्कॆ समानवागित्तु. गौतमनु आ वृक्षद समीप होगि आश्चर्यदिंद नोडुत्ता अदर कॆळगॆ कुळितुकॊंडनु. [^bmr_12_163_163_4]
+
+[^bmr_12_163_163_4]: मनःकांतमनुत्तमम्।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -409,6 +482,11 @@ As he sat there, O son of Kunti, a delicious, charming, and auspicious breeze, b
 Fanned by that perfumed breeze the Brahmana became refreshed, and in consequence of the pleasure he felt he soon fell asleep.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! नृप! गौतमनु अल्लि कुळितुकॊळ्ळलु सुखकर मत्तु मंगळमयनाद शुभ शुचि अनिलनु हूवुगळन्नु स्पर्शिसि गौतमन सर्वांगगळन्नू आह्लादगॊळिसुत्ता मंदमंदवागि अवन मेलॆ बीसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रासीनस्य कौन्तेय गौतमस्य सुखः शिवः।  
@@ -433,6 +511,11 @@ Fanned by that perfumed breeze the Brahmana became refreshed, and in consequence
 <details><summary>Ganguli</summary>
 
 Meanwhile the sun set behind the Asta hills.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुण्य वायुविन स्पर्शदिंद परिश्रांतनागिद्द विप्रनु सुखवन्नु हॊंदि अल्लिये मलगिबिट्टनु. अष्टरल्लिये सूर्यनू मुळुगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -460,6 +543,11 @@ Meanwhile the sun set behind the Asta hills.
 When the resplendent luminary entered his chambers in the west and the evening twilight came, a bird that was the foremost of his species, returned to that spot, which was his home, from the regions of Brahman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भास्करनु मुळुगि संध्याकालवागलु ब्रह्मलोकदिंद पक्षिश्रेष्ठनु ब्रह्मलोकदिंद तन्न मनॆगॆ हिंदिरुगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽस्तं भास्करे याते संध्याकाल उपस्थिते।  
@@ -483,6 +571,11 @@ When the resplendent luminary entered his chambers in the west and the evening t
 <details><summary>Ganguli</summary>
 
 His name was Nadijangha and he was a dear friend of the creator. He was a prince of Cranes, possessed of great wisdom, and a son of (the sage) Kasyapa.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नाडीजंघ ऎंदु ख्यातनागिद्द अवनु ब्रह्मन सखनागिद्दनु. कश्यपन मगनागिद्द अवनु बकपक्षिगळ राजनू आगिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -514,6 +607,11 @@ He was also known extensively on earth by the name of Rajadharman. Indeed, he su
 "Rajadharman said, 'Welcome, O Brahmana!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु राजधर्मनॆंदु विख्यातनागि भुवियल्लिये अप्रतिमनॆनिसिकॊंडिद्दनु. देवकन्यॆय सुतनागिद्द आ श्रीमाननु विद्वत्तन्नू देवपतिय कांतियन्नू हॊंदिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजधर्मेति विख्यातो बभूवाप्रतिमो भुवि।  
@@ -533,6 +631,11 @@ He was also known extensively on earth by the name of Rajadharman. Indeed, he su
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु अंगांगगळल्लि सूर्यनंतॆ हॊळॆयुत्तिद्द भूषणगळन्नु धरिसिद्दनु. आ देवगर्भनु तन्न सर्व अंगांगगळल्लियू दिव्य आभरणगळन्नु धरिसि दिव्यकांतियिंद देदीप्यमाननागिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -563,6 +666,11 @@ He was also known extensively on earth by the name of Rajadharman. Indeed, he su
 <details><summary>Ganguli</summary>
 
 By good luck have I got thee today in my abode. The sun is set.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आगमिसिद पक्षियन्नु नोडि गौतमनु विस्मितनादनु. हसिवु-बायारिकॆगळिंद बळलिद्द अवनु आ पक्षियन्नु कॊल्लुव इच्छॆयिंद अवन कडॆ नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -596,6 +704,11 @@ By good luck have I got thee today in my abode. The sun is set.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजधर्मनु हेळिदनु: “विप्र! निनगॆ स्वागत! ऒळ्ळॆयदायितु नीनु नन्न मनॆगॆ बंदिद्दीयॆ. सूर्यनू मुळुगिद्दानॆ. सायंकालवागिबिट्टिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वागतं भवतो विप्र दिष्ट्या प्राप्तोऽसि मे गृहम्।  
@@ -621,6 +734,11 @@ _राजधर्मा (पास आकर) बोला—_ विप्र
 The evening twilight is come. Having come to my abode, thou art today my dear and excellent guest. Having received my worship according to the rites laid down in the scriptures, thou mayst go whither thou wilt tomorrow morning.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु नन्न मनॆगॆ बंदिरुव प्रीतिय मत्तु उत्तम अतिथियु. बॆळिग्गॆ नानु विधिवत्ताद कर्मगळिंद निन्नन्नु पूजिसिद नंतर नीनु हॊरडबहुदु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम त्वं निलयं प्राप्तः प्रियातिथिरनिन्दितः।  
@@ -630,6 +748,11 @@ The evening twilight is come. Having come to my abode, thou art today my dear an
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 आप मेरे घर आये हुए प्रिय एवं उत्तम अतिथि हैं। मैं शास्त्रीय विधिके अनुसार आज आपकी पूजा करूँगा। रातमें मेरा आतिथ्य स्वीकार करके कल प्रातःकाल यहाँसे जाइयेगा॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि आपद्धर्म पर्वदल्लि कृतघ्नोपाख्यान ऎन्नुव नूराअरवत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

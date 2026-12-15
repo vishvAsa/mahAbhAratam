@@ -18,6 +18,11 @@ title_full = "053 सर्पयज्ञके ऋत्विजोंकी 
 
 सर्पयज्ञके ऋत्विजोंकी नामावली, सर्पोंका भयंकर विनाश, तक्षकका इन्द्रकी शरणमें जाना तथा वासुकिका अपनी बहिनसे आस्तीकको यज्ञमें भेजनेके लिये कहना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+यागदल्लि पुरोहित प्रमुखर हॆसरुगळु (1-10). तक्षकनु इंद्रन रक्षणॆयल्लि बरुवुदु (11-20). वासुकियु आस्तीकनन्नु करॆयुवंतॆ तंगिगॆ हेळुवुदु (21-2).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "053 सर्पयज्ञके ऋत्विजोंकी 
 (Astika Parva continued)
 
 "Saunaka asked, 'What great Rishis became the Ritwiks at the snake-sacrifice of the wise king Janamejaya of the Pandava line?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शौनकनु हेळिदनु: “धीमंत पांडवेय राज जनमेजयन सर्पसत्रदल्लि यारु यारु परम ऋषिगळु मत्तु ऋत्विजरु भागवहिसिद्दरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _शौनकजीने पूछा—_ सूतनन्दन! पाण�
 Who also became the Sadasyas in that terrible snake-sacrifice, so frightful to the snakes, and begetting such sorrow in them?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पन्नगगळिगॆ महाभय विषादगळन्नुंटुमाडुव उद्देशवन्नु हॊंदिद्द आ दारुण सर्पसत्रदल्लि सदस्यरु यारिद्दरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 के सदस्या बभूवुश्च सर्पसत्रे सुदारुणे।  
@@ -98,6 +113,11 @@ Who also became the Sadasyas in that terrible snake-sacrifice, so frightful to t
 <details><summary>Ganguli</summary>
 
 It behoveth thee to describe all these in detail, so that, O son of Suta, we may know who were acquainted with the rituals of the snake-sacrifice.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतज! तात! सर्पसत्रद विधानगळन्नु तिळिद यार्यारु अल्लि इद्दरु ऎंदु तिळिसलोसुग सर्ववन्नू विस्तारवागि विवरिसु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -137,6 +157,15 @@ It behoveth thee to describe all these in detail, so that, O son of Suta, we may
 <details><summary>Ganguli</summary>
 
 "Sauti replied, 'I will recite the names of those wise ones who became the monarch's Ritwiks and Sadasyas. The Brahmana Chandabhargava became the Hotri in that sacrifice. He was of great reputation, and was born in the race of Chyavana and was the foremost of those acquainted with the Vedas. The learned old Brahmana, Kautsa, became the Udgatri, the chanter of the Vedic hymns.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “आ नृपतिगॆ ऋत्विजरु मत्तु सदस्यरागिद्दवर हॆसरुगळन्नु हेळुत्तेनॆ.
+
+च्यवनन कुलदल्लि हुट्टि वेदविदरल्लि श्रेष्ठनाद, ख्यात ब्राह्मण चंडभार्गवनु अल्लि होतनागिद्दनु.
+
+वृद्धनू विद्वांसनू आद ब्राह्मण कौत्सनु उद्गात, जैमिनियु ब्रह्म हागु शार्ङरव मत्त्तु पिंगलरु अध्वर्यियागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -185,6 +214,21 @@ _उग्रश्रवाजीने कहा—_ शौनकजी! म�
 Jaimini became the Brahmana, and Sarngarva and Pingala the Adhvaryus, Vyasa with his son and disciples, and Uddalaka, Pramataka, Swetaketu, Pingala, Asita, Devala, Narada, Parvata, Atreya, Kundajathara, the Brahmana Kalaghata, Vatsya, old Srutasravas ever engaged in japa and the study of the Vedas. Kohala Devasarman, Maudgalya, Samasaurava, and many other Brahmanas who had got through the Vedas became the Sadasyas at that sacrifice of the son of Parikshit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र मत्तु शिष्यरिंदॊडगूडिद व्यास, उद्दालक, शमटक, श्वेतकेतु, पंचम, असित, देवल, नारद, पर्वत, आत्रेय, कुंड, जटर, द्विज कुटिघट, वात्स्य, वृद्ध तपस्वि स्वाध्यायशील शृतश्रव, कहोढ, देवशर्म, मौद्गल्य, शमसौभर, मत्तु इन्नू इतर बहळष्टु संशितव्रत ब्राह्मणरु पारिक्षितन आ सत्रदल्लि सदस्यरागिद्दरु. [^bmr_01_048_48_1] [^bmr_01_048_48_2] [^bmr_01_048_48_3] [^bmr_01_048_48_4] [^bmr_01_048_48_5]
+
+[^bmr_01_048_48_1]: प्रमथकः ऎंब पाठांतरविदॆ (नीलकंठ).
+
+[^bmr_01_048_48_2]: पिंगलः ऎंब पाठांतरविदॆ (नीलकंठ).
+
+[^bmr_01_048_48_3]: कालघटस्तथा ऎंब पाठांतरविदॆ (नीलकंठ).
+
+[^bmr_01_048_48_4]: कोहलो ऎंब पाठांतरविदॆ (नीलकंठ).
+
+[^bmr_01_048_48_5]: समसौरभः ऎंब पाठांतरविदॆ (नीलकंठ).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदस्यश्चाभवद् व्यासः पुत्रशिष्यसहायवान् ।  
@@ -228,6 +272,11 @@ Jaimini became the Brahmana, and Sarngarva and Pingala the Adhvaryus, Vyasa with
 "When the Ritwiks in that snake-sacrifice began to pour clarified butter into the fire, terrible snakes, striking fear into every creature, began to fall into it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋत्विजरु आ महाक्रतु सर्प सत्रदल्लि आहुतिगळन्नु हाकुत्तिद्दंतॆ, प्राणिगळिगॆ भयकारक घोर सर्पगळु उरियुत्तिरुव बॆंकियल्लि बंदु बीळुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जुह्वत्स्वृत्विक्ष्वथ तदा सर्पसत्रे महाक्रतौ।  
@@ -247,6 +296,11 @@ Jaimini became the Brahmana, and Sarngarva and Pingala the Adhvaryus, Vyasa with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नागगळ कॊब्बु-मांसगळ हॊळॆये हरिदित्तु मत्तु ऒंदे समनॆ सुडुत्तिद्द अवुगळ दुर्गंधवु ऎल्लॆडॆयू हरडि तडॆयलसाध्यवागित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -271,6 +325,11 @@ Jaimini became the Brahmana, and Sarngarva and Pingala the Adhvaryus, Vyasa with
 <details><summary>Ganguli</summary>
 
 And the fat and the marrow of the snakes thus falling into the fire began to flow in rivers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बीळुत्तिरुव, आकाशदल्लिये निंतिद्द मत्तु अग्नियल्लि बेयुत्तिद्द नागगळ आक्रोशवु ऎल्लॆडॆयू केळिबरुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -305,6 +364,11 @@ And the atmosphere was filled with an insufferable stench owing to the incessant
 'Meanwhile, Takshaka, that prince of snakes, as soon as he heard that king Janamejaya was engaged in the sacrifice, went to the palace of Purandara (Indra). And that best of snakes, having represented all that had taken place, sought in terror the protection of Indra after having acknowledged his fault. And Indra, gratified, told him, 'O prince of snakes, O Takshaka, here thou hast no fear from that snake-sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज जनमेजयनु दीक्षॆगॊंडिरुवनॆंदु तिळिदाक्षणवे नागेंद्र तक्षकनु पुरंदरन अरमनॆयन्नु सेरिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तक्षकस्तु स नागेन्द्रः पुरन्दरनिवेशनम्।  
@@ -328,6 +392,11 @@ And the atmosphere was filled with an insufferable stench owing to the incessant
 <details><summary>Ganguli</summary>
 
 The Grandsire was pacified by me for thy sake. Therefore, thou hast no fear. Let this fear of thy heart be allayed.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीत भुजगोत्तमनु पुरंदरनिगॆ शरणुबंदु अवनिगॆ सर्ववन्नू यथावत्तागि वरदि माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -366,6 +435,11 @@ The Grandsire was pacified by me for thy sake. Therefore, thou hast no fear. Let
 Sauti continued, 'Thus encouraged by him, that best of snakes began to dwell in Indra's abode in joy and happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुप्रीत इंद्रनु अवनिगॆ हेळिदनु: “नागेंद्र तक्षक! इल्लि नीनु सर्पसत्रदिंद यावुदे रीतिय भयपडुव अवश्यकतॆयिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमिन्द्रः प्राह सुप्रीतो न तवास्तीह तक्षक।  
@@ -385,6 +459,11 @@ Sauti continued, 'Thus encouraged by him, that best of snakes began to dwell in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पूर्वदल्लि निन्न परवागि नानु पितामहनन्नु बेडिकॊंडिद्दॆ. आदुदरिंद नीनु भयपडबेकाद्देनू इल्ल. निन्न मनस्सिनिंद ई ज्वरवन्नु तॆगॆदुहाकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -410,6 +489,11 @@ Sauti continued, 'Thus encouraged by him, that best of snakes began to dwell in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिंद ई रीतिय आश्वासनॆयन्नु पडॆद आ भुजगोत्तमनु शक्रन भवनदल्लिये सुख-संतोषदिंद वासिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +525,11 @@ _उग्रश्रवाजी कहते हैं—_ इन्द्र
 <details><summary>Ganguli</summary>
 
 But Vasuki, seeing that the snakes were incessantly falling into the fire and that his family was reduced to only a few, became exceedingly sorry.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अग्नियल्लि सततवागि नागगळु बीळुत्तिरलु वासुकियु क्षीणवागुत्तिरुव तन्न वंशवन्नु नोडि दुःखदिंद नॊंदु परितपिसिदनु. पन्नगेश्वर वासुकियन्नु घोर कश्मलवु आवरिसितु. कंपिसुत्तिरुव हृदयदिंद अवनु तन्न तंगियल्लि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -496,6 +585,13 @@ But Vasuki, seeing that the snakes were incessantly falling into the fire and th
 And the king of the snakes was afflicted with great grief, and his heart was about to break. And summoning his sister, he spake unto her, saying, 'O amiable one, my limbs are burning and I no longer see the points of the heavens. I am about to fall down from loss of consciousness. My mind is turning, my sight is falling and my heart is breaking. Benumbed, I may fall today into that blazing fire!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भद्रे! नन्न अंगांगगळु सुडुत्तिवॆ मत्तु दिक्के तोचदंतागिदॆ. मूर्छॆगॊंडंतॆ कुसियुत्तिद्देनॆ मत्तु नन्न मनस्सु भ्रमिसुत्तिदॆ.
+
+नन्न दृष्टियु भ्रमिसुत्तिदॆ, हृदयवु ऒडॆदुहोगुत्तिदॆ. यावुदे रीतिय प्रतिभटनॆयन्नू माडदे नानु आ उरियुत्तिरुव बॆंकियल्लि बीळुववनिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दह्यन्त्यङ्गानि मे भद्रे न दिशः प्रतिभान्ति च।  
@@ -531,6 +627,11 @@ And the king of the snakes was afflicted with great grief, and his heart was abo
 This sacrifice of the son of Parikshit is for the extermination of our race. It is evident I also shall have to go to the abode of the king of the dead.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नम्म कुलद विनाशक्कागि पारिक्षितन यज्ञवु प्रारंभवागिदॆ. नानू कूड पितृराजन मनॆगॆ होगुत्तेनॆन्नुवुदु खचितवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पारिक्षितस्य यज्ञोऽसौ वर्ततेऽस्मज्जिघांसया ।  
@@ -554,6 +655,11 @@ This sacrifice of the son of Parikshit is for the extermination of our race. It 
 <details><summary>Ganguli</summary>
 
 The time is come, O my sister, on account of which thou wert bestowed by me on Jaratkaru to protect us with our relatives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तंगि! निन्नन्नु याव कारणक्कागि हिंदॆ जरत्कारुविगॆ कॊट्टिद्दॆनो अदर काल संप्राप्तियागिदॆ. बांधवरॆल्लरॊडनॆ नम्मन्नु रक्षिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -587,6 +693,11 @@ The time is come, O my sister, on account of which thou wert bestowed by me on J
 O best of the women of the snake race, Astika will put an end to the sacrifice that is going on. The Grandsire told me this of old.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भुजगोत्तमे! पूर्वदल्लि पितामहनु स्वयं ननगॆ आस्तीकनॊब्बने नडॆयुत्तिरुव ई यज्ञवन्नु निल्लिसबल्लनॆंदु हेळिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आस्तीकः किल यज्ञं तं वर्तन्तं भुजगोत्तमे।  
@@ -612,6 +723,11 @@ O best of the women of the snake race, Astika will put an end to the sacrifice t
 Therefore, O child, solicit thy dear son who is fully conversant with the Vedas and regarded even by the old, for the protection of myself and also of those dependent on me."'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद तंगि! वृद्धरिंदलू गौरविसल्पडुत्तिरुव निन्न प्रीतिय वेदवित्तम मगनिगॆ अवनन्ने अवलंबिसिरुव नम्मॆल्लरन्नू इंदु ई संकटदिंद बिडुगडॆमाडलु हेळु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् वत्से ब्रूहि वत्सं स्वं कुमारं वृद्धसम्मतम्।  
@@ -621,6 +737,11 @@ Therefore, O child, solicit thy dear son who is fully conversant with the Vedas 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘अतः वत्से! आज तुम बन्धु-बान्धवोंसहित मेरे जीवनको संकटसे छुड़ानेके लिये वेदवेत्ताओंमें श्रेष्ठ अपने पुत्र कुमार आस्तीकसे कहो। वह बालक होनेपर भी वृद्ध पुरुषोंके लिये भी आदरणीय है’॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि सर्पसत्रदल्लि वासुकिवाक्यदल्लि नलवत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

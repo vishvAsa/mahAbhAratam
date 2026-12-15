@@ -15,6 +15,11 @@ title_full = "233 द्रौपदीका सत्यभामाको स
 
 द्रौपदीका सत्यभामाको सती स्त्रीके कर्तव्यकी शिक्षा देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सत्यभामॆयु द्रौपदियल्लि अवळु हेगॆ लोकपालरंतॆ वीररू सुंदररू आद पांडवरन्नु आळुत्ताळॆ ऎंदु केळिदुदु (1-7). स्त्रीयरु अनुसरिसुव पापद दारिगळन्नु हेळि, तानु पांडवरॊंदिगॆ नडॆदुकॊळ्ळुव रीतियन्नु द्रौपदियु हेळुवुदु (8-59).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -35,6 +40,13 @@ title_full = "233 द्रौपदीका सत्यभामाको स
 <details><summary>Ganguli</summary>
 
 (Draupadi-Satyabhama Samvada)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महात्म विप्ररु मत्तु पांडवरु कुळितुकॊंडिरलु द्रौपदी मत्तु सत्यभामॆयरु आश्रमवन्नु प्रवेशिसिदरु. अल्लि नगुत्ता संतोषदिंद सुखवागि कालकळॆदरु.
+
+राजेंद्र! बहुकालद नंतर नोडिद अवरु अन्योन्यरॊंदिगॆ प्रियवागि मातनाडुत्ता कुरु मत्तु यदुगळ कुरिताद विचित्र कथॆगळन्नु हेळतॊडगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -75,6 +87,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Vaisampayana said, "After those Brahmanas and the illustrious sons of Pandu had taken their seats, Draupadi and Satyabhama entered the hermitage. And with hearts full of joy the two ladies laughed merrily and seated themselves at their ease. And, O king, those ladies, who always spake sweetly to each other, having met after a long time, began to talk upon various delightful topics arising out of the stories of the Kurus and the Yadus. And the slender-waisted Satyabhama, the favourite wife of Krishna and the daughter of Satrajit, then asked Draupadi in private, saying, 'By what behaviour is it, O daughter of Drupada, that thou art able to rule the sons of Pandu--those heroes endued with strength and beauty and like unto the Lokapalas themselves?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कृष्णन प्रिय महिषी सत्राजितन मगळु सुमध्यमॆ सत्यभामॆयु याज्ञसेनियल्लि रहस्यदल्लि केळिदळु:
+
+“द्रौपदि! याव नडतॆयिंद नीनु लोकपालरंतॆ वीररू सुंदररू आद पांडवरन्नु आळुत्तीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथयामासतुश्चित्राः कथाः कुरुयदूत्थिताः ।  
@@ -111,6 +130,11 @@ Vaisampayana said, "After those Brahmanas and the illustrious sons of Pandu had 
 Beautiful lady, how is it that they are so obedient to thee and are never angry with thee? Without doubt the sons of Pandu, O thou of lovely features, are ever submissive to thee and watchful to do thy bidding!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुभे! हेगॆ अवरु निन्न वशदल्लिये नडॆदुकॊळ्ळुत्तारॆ? निन्न मेलॆ कोपिसिकॊळ्ळुवुदिल्ल? नोडलु सुंदररागिरुव पांडवरु हेगॆ सततवू निन्न वशदल्लिये इरुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव वश्या हि सततं पाण्डवाः प्रियदर्शने।  
@@ -136,6 +160,13 @@ Beautiful lady, how is it that they are so obedient to thee and are never angry 
 <details><summary>Ganguli</summary>
 
 Tell me, O lady, the reason of this. Is it practice of vows, or asceticism, or incantation or drug at the time of the bath (in season) or the efficacy of science, or the influence of youthful appearance, or the recitation of particular formulae, or Homa, or collyrium and other medicaments? Tell me now, O princess of Panchala, of that blessed and auspicious thing by which, O Krishna, Krishna may ever be obedient to me."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ननगॆ एनन्नु हेळुत्ताळॆ ऎंदु अवरॆल्लरू निन्न मुखवन्ने नोडुत्तिरुत्तारॆ. हागागलु एनादरू व्रताचरणॆ, तपस्सु, मंत्रस्नान, औषधि, अथवा विद्याशक्ति अथवा मूलिकॆय शक्ति, अथवा जप, होमगळिवे?
+
+पांचालि! कृष्णे! कृष्णनन्नु नित्यवू नन्न वशानुगनागिरिसबल्ल आ संभोगद यशस्सन्नु ननगॆ हेळिकॊडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -172,6 +203,11 @@ Tell me, O lady, the reason of this. Is it practice of vows, or asceticism, or i
 "When the celebrated Satyabhama, having said this, ceased, the chaste and blessed daughter of Drupada answered her, saying, 'Thou askedest me, O Satyabhama, of the practices of women that are wicked. How can I answer thee, O lady, about the cause that is pursued by wicked females?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि यशस्विनी सत्यभामॆयु सुम्मनादळु. आग अवळिगॆ पतिव्रतॆ, महाभागॆ, द्रौपदियु उत्तरिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा सत्यभामा विरराम यशस्विनी।  
@@ -195,6 +231,11 @@ Tell me, O lady, the reason of this. Is it practice of vows, or asceticism, or i
 <details><summary>Ganguli</summary>
 
 It doth not become thee, lady, to pursue the questions, or doubt me, after this, for thou art endued with intelligence and art the favourite wife of Krishna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“सत्ये! कॆट्ट स्त्रीयर समाचारवन्नु नन्नल्लि केळुत्तिद्दीयॆ! कॆट्ट मार्गदल्लि होगुवुदर कुरितु नानादरू हेगॆ हेळलि?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -221,6 +262,11 @@ It doth not become thee, lady, to pursue the questions, or doubt me, after this,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई प्रश्नॆयन्नु मुंदुवरॆसुवुदु अथवा नन्नन्नु संशयिसुवुदु बुद्धिवंतळाद मत्तु कृष्णन प्रिय महिषियाद निनगॆ सरियादुदल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -253,6 +299,11 @@ It doth not become thee, lady, to pursue the questions, or doubt me, after this,
 When the husband learns that his wife is addicted to incantations and drugs, from that hour he beginneth to dread her like a serpent ensconced in his sleeping chamber. And can a man that is troubled with fear have peace, and how can one that hath no peace have happiness? A husband can never be made obedient by his wife's incantations. We hear of painful diseases being transmitted by enemies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयु मंत्र मूलिकॆगळन्नु बळसुत्ताळॆ ऎंदु तिळिदाक्षणदिंदले मलगुव कोणॆयल्लि वासिसुत्तिरुव सर्पवो ऎंबंतॆ पतियु अवळिगॆ हॆदरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदैव भर्ता जानीयान्मन्त्रमूलपरां स्त्रियम्।  
@@ -272,6 +323,11 @@ When the husband learns that his wife is addicted to incantations and drugs, fro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उद्विग्ननागिरुववनिगॆ ऎल्लिंद शांति मत्तु शांतियिल्लदवनिगॆ ऎल्लिंद सुख? स्त्रीयु मंत्रगळन्नु बळसुवुदरिंद पतियु ऎंदू वशदल्लि बरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -301,6 +357,11 @@ When the husband learns that his wife is addicted to incantations and drugs, fro
 <details><summary>Ganguli</summary>
 
 Indeed, they that desire to slay others, send poison in the shape of customary gifts, so that the man that taketh the powders so sent, by tongue or skin, is, without doubt, speedily deprived of life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परम दारुण रोगगळन्नु शत्रुगळु हरडुत्तारॆ ऎंदु केळिद्देवॆ. कॊल्ललु बयसि अवरु सांप्रदायिक उडुगॊरॆगळ मूलक विषवन्नु कळुहिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -333,6 +394,11 @@ Indeed, they that desire to slay others, send poison in the shape of customary g
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषनु आ पुडियन्नु नालिगॆयल्लागली चर्मदल्लियागली सेविसि तक्षणवे सावन्नु हॊंदुत्तानॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जिह्वया यानि पुरुषस्त्वचा वाप्युपसेवते।  
@@ -356,6 +422,11 @@ Indeed, they that desire to slay others, send poison in the shape of customary g
 <details><summary>Ganguli</summary>
 
 Women have sometimes caused dropsy and leprosy, decrepitude and impotence and idiocy and blindness and deafness in men. These wicked women, ever treading in the path of sin, do sometimes (by these means) injure their husbands. But the wife should never do the least injury to her lord.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयरु कॆलवॊम्मॆ शिष्णदिंद सोरुविकॆ मत्तु गायगळन्नु, पुरुषत्ववन्नु कळॆदुकॊळ्ळुवुदन्नु, जडतॆ, किवुडुतन मत्तु अंधत्ववन्नु उंटुमाडुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -393,6 +464,11 @@ Women have sometimes caused dropsy and leprosy, decrepitude and impotence and id
 Hear now, O illustrious lady, of the behaviour I adopt towards the high-souled sons of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पापद दारियन्नु अनुसरिसुव ई पापि स्त्रीयरु पतिगळिगॆ गायगळन्नुंटुमाडिद्दू इदॆ. आदरॆ स्त्रीयु ऎंदू तन्न पतिगॆ विप्रियवन्नुंटु माडुव कार्यवन्नु माडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पापानुगास्तु पापास्ताः पतीनुपसृजन्त्युत ।  
@@ -417,6 +493,11 @@ Hear now, O illustrious lady, of the behaviour I adopt towards the high-souled s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यशस्विनि! सत्यभामॆ! नानु महात्म पांडवरॊंदिगॆ याव रीतियल्लि नडॆदुकॊळ्ळुत्तेनॆ ऎन्नुवुदन्नु सत्यवागि हेळुत्तेनॆ. केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -443,6 +524,11 @@ Hear now, O illustrious lady, of the behaviour I adopt towards the high-souled s
 Keeping aside vanity, and controlling desire and wrath, I always serve with devotion the sons of Pandu with their wives.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वदा अहंकार, काम क्रोधगळन्नु तॊरॆदु नानु नित्यवू पांडवरन्नु, अवर पत्नियरॊंदिगॆ, उपचार माडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहंकारं विहायाहं कामक्रोधौ च सर्वदा।  
@@ -467,6 +553,11 @@ Keeping aside vanity, and controlling desire and wrath, I always serve with devo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+असूयॆ पडदे, आत्मदल्लि प्रणयभाववन्नु इट्टुकॊंडु, नानु माडुव शुश्रूषॆगळल्लि यावुदे असह्यपट्टुकॊळ्ळदे नानु नन्न पतिगळ मनस्सिनंतॆ नडॆदुकॊळ्ळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -498,6 +589,11 @@ Keeping aside vanity, and controlling desire and wrath, I always serve with devo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यावागलू कॆट्टदागि नडॆदुकॊळ्ळुवॆनो, अथवा सरियागि कुळितुकॊळ्ळलिल्लवो, निंतुकॊळ्ळलिल्लवो, नडॆयलिल्लवो, नोटदल्लियू मनस्सिन इंगितवन्नु तोरिसदे इद्देनॆयो ऎंदु नन्न मेलॆ नाने शंकिसुत्ता, अग्नि मत्तु सूर्यरंतॆ तेजस्विगळाद, सोमन समराद, महारथि, उग्रतेजस्विगळू, प्रतापिगळू आद पार्थर सेवॆयन्नु नानु माडुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -565,6 +661,11 @@ Keeping aside vanity, and controlling desire and wrath, I always serve with devo
 Restraining jealousy, with deep devotion of heart, without a sense of degradation at the services I perform, I wait upon my husbands. Ever fearing to utter what is evil or false, or to look or sit or walk with impropriety, or cast glances indicative of the feelings of the heart, do I serve the sons of Pritha--those mighty warriors blazing like the sun or fire, and handsome as the moon, those endued with fierce energy and prowess, and capable of slaying their foes by a glance of the eye. Celestial, or man, or Gandharva, young or decked with ornaments, wealthy or comely of person, none else my heart liketh.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆयागिरलि, मनुष्यनागिरलि, गंधर्वनागिरलि, अथवा स्वलंकृतनाद श्रीमंतनागिरलि, सुंदरनागिरलि, युवकनागिरलि, ननगॆ अन्य पुरुषरु हिडिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवो मनुष्यो गन्धर्वो युवा चापि स्वलंकृतः।  
@@ -593,6 +694,11 @@ Restraining jealousy, with deep devotion of heart, without a sense of degradatio
 <details><summary>Ganguli</summary>
 
 I never bathe or eat or sleep till he that is my husband hath bathed or eaten or slept,--till, in fact, our attendants have bathed, eaten, or slept. Whether returning from the field, the forest, or the town, hastily rising up I always salute my husband with water and a seat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु नन्न पतियंदिरु मत्तु अष्टे एकॆ, सेवकरू कूड ऊटमाडदे, स्नानमाडदे, मलगिकॊळ्ळदे नानु उण्णुवुदिल्ल, स्नानमाडुवुदिल्ल मत्तु मलगिकॊळ्ळुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -625,6 +731,11 @@ I never bathe or eat or sleep till he that is my husband hath bathed or eaten or
 I always keep the house and all household articles and the food that is to be taken well-ordered and clean.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षेत्रदिंदागली, वनदिंदागली अथवा ग्रामगळिंदागली पतियंदिरु मनॆगॆ बंदाग नानु मेलॆद्दु, आसन नीरुगळन्नित्तु अवरन्नु अभिनंदिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षेत्राद् वनाद् वा ग्रामाद् वा भर्तारं गृहमागतम्।  
@@ -644,6 +755,11 @@ I always keep the house and all household articles and the food that is to be ta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न अडुगॆमनॆयन्नु स्वच्छवागिट्टुकॊंडिरुत्तेनॆ मत्तु सरियाद कालक्कॆ मृष्टान्न भोजनवन्नु नीडुत्तेनॆ. मनॆय ऎल्ल वस्तुगळन्नू जोडिसि स्वच्छवागिरिसिकॊंडिरुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -673,6 +789,11 @@ I always keep the house and all household articles and the food that is to be ta
 <details><summary>Ganguli</summary>
 
 Carefully do I keep the rice, and serve the food at the proper time. I never indulge in angry and fretful speech, and never imitate women that are wicked.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु ऎंदू सिट्टिनिंद अवहेळनद मातुगळन्नाडुवुदिल्ल मत्तु कॆट्ट स्त्रीयरन्नु अनुसरिसुवुदिल्ल. सोमारितनवन्नु बदिगॊत्ति नित्यवू एनु माडबेको अवॆल्लवन्नू माडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -705,6 +826,11 @@ Carefully do I keep the rice, and serve the food at the proper time. I never ind
 Keeping idleness at distance I always do what is agreeable. I never laugh except at a jest, and never stay for any length of time at the house-gate.
 
 I never stay long in places for answering calls of nature, nor in pleasure-gardens attached to the house. I always refrain from laughing loudly and indulging in high passion, and from everything that may give offence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कारणविल्लदे नानु नगुवुदिल्ल, बागिलिनल्लि तुंबा हॊत्तु निल्लुवुदिल्ल, बयलिनल्लियागली उद्यानवनदल्लियागली तुंबा हॊत्तु निल्लुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -742,6 +868,11 @@ I never stay long in places for answering calls of nature, nor in pleasure-garde
 <details><summary>Ganguli</summary>
 
 Indeed, O Satyabhama, I always am engaged in waiting upon my lords. A separation from my lords is never agreeable to me. When my husband leaveth home for the sake of any relative, then renouncing flowers and fragrant paste of every kind, I begin to undergo penances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु यावागलू अतियागि नगुवुदरिंद, अतियागि सिट्टुमाडिकॊळ्ळुवुदरिंद, मत्तु अवरिगॆ कोपवन्नुंटुमाडुव स्थळगळिंद दूरविरुत्तेनॆ. सत्ये! नानु सदा पतिगळ सेवॆयल्लिये निरतळागिरुत्तेनॆ. पतिगळिल्लदे इरलु ननगॆ सर्वथा ऎंदू इष्टविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -782,6 +913,11 @@ Indeed, O Satyabhama, I always am engaged in waiting upon my lords. A separation
 Whatever my husband drinketh not, whatever my husband eateth not, whatever my husband enjoyeth not, I ever renounce.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ कुटुंबद कॆलसक्कागि पतियंदिरु हॊरगॆ होगबेकागि बंदरॆ नानु हूवु सुगंधगळन्नु तॊरॆदु व्रतचारिणियागिरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वथा भर्तृरहितं न ममेष्टं कथंचन।  
@@ -819,6 +955,11 @@ Whatever my husband drinketh not, whatever my husband eateth not, whatever my hu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न पतिगळु कुडियदे इरुवुदन्नु, तिन्नदे इरुवुदन्नु, संतोषपडदे इरुवुदन्नॆल्लवन्नू नानु त्यजिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च भर्ता न पिबति यच्च भर्ता न सेवते॥३१॥  
@@ -855,6 +996,11 @@ Whatever my husband drinketh not, whatever my husband eateth not, whatever my hu
 <details><summary>Ganguli</summary>
 
 O beautiful lady, decked in ornaments and ever controlled by the instruction imparted to me, I always devotedly seek the good of my lord. Those duties that my mother-in-law had told me of in respect of relatives, as also the duties of alms-giving, of offering worship to the gods, of oblations to the diseased, of boiling food in pots on auspicious days for offer to ancestors and guests of reverence and service to those that deserve our regards, and all else that is known to me, I always discharge day and night, without idleness of any kind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वरांगने! हेगॆ उपदेशविदॆयो हागॆ नडॆदुकॊंडु स्वलंकृतळागिद्दुकॊंडु पतिगळ प्रीति मत्तु हितगळ प्रयत्नगळल्लिये निरतळागिरुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -899,6 +1045,11 @@ O beautiful lady, decked in ornaments and ever controlled by the instruction imp
 Having with my whole heart recourse to humility and approved rules I serve my meek and truthful lords ever observant of virtue, regarding them as poisonous snakes capable of being excited at a trifle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नन्न अत्तॆयु हेळिद्द कुटुंबद धर्मगळॆल्लवन्नू – भिक्षॆ, बलि, श्राद्ध, पर्वगळल्लि चरिगॆ अन्न, मान्यर सत्कार इवु मत्तु ननगॆ तिळिद इतरॆगळु - इवॆल्लवन्नू हगलु रात्रि आयासविल्लदे नानु अनुसरिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भिक्षाबलिश्राद्धमिति स्थालीपाकाश्च पर्वसु ।  
@@ -934,6 +1085,11 @@ Having with my whole heart recourse to humility and approved rules I serve my me
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सदा नन्नन्नु विनय मत्तु नियमगळल्लिरिसिकॊंडु मृदु, ऒळ्ळॆय, सत्यशील, सत्यधर्मानुपालिगळाद पतिगळु यावाग विषपूरित सर्पगळंतॆ कृद्धरागुत्तारो ऎंदु योचिसुत्ता नानु अवर सेवॆ माडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृदून् सतः सत्यशीलान् सत्यधर्मानुपालिनः।  
@@ -959,6 +1115,11 @@ Having with my whole heart recourse to humility and approved rules I serve my me
 I think that to be eternal virtue for women which is based upon a regard for the husband. The husband is the wife's god, and he is her refuge.
 
 Indeed, there is no other refuge for her. How can, then, the wife do the least injury to her lord?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पतिय आश्रयदल्लिरुवुदे स्त्रीय सनातन धर्मवॆंदु नन्न मत. अवळिगॆ अवन हॊरताद देवनिल्ल, गतियिल्ल. अवनल्लि हेगॆ अवळु विप्रियवागि नडॆदुकॊळ्ळबहुदु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -989,6 +1150,11 @@ Indeed, there is no other refuge for her. How can, then, the wife do the least i
 <details><summary>Ganguli</summary>
 
 I never, in sleeping or eating or adorning any person, act against the wishes of my lord, and always guided by my husbands, I never speak ill of my mother-in-law.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मलगुवुदरल्लागली, ऊटमाडुवुदरल्लागली, अलंकार माडिकॊळ्ळुवुदरल्लागली नानु नन्न पतिगळन्नु मीरुवुदिल्ल. सर्वदा नानु अत्तॆयन्नु निंदिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1027,6 +1193,11 @@ I never, in sleeping or eating or adorning any person, act against the wishes of
 O blessed lady, my husbands have become obedient to me in consequence of my diligence, my alacrity, and the humility with which I serve superiors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुभगे! नन्न नित्यद अवधान, कुळितुकॊळ्ळुव मत्तु निंतुकॊळ्ळुव रीति मत्तु हिरियर सेवॆगळिंद पतिगळु नन्न वशरागिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवधानेन सुभगे नित्योत्थिततयैव च।  
@@ -1055,6 +1226,11 @@ O blessed lady, my husbands have become obedient to me in consequence of my dili
 <details><summary>Ganguli</summary>
 
 Personally do I wait every day with food and drink and clothes upon the revered and truthful Kunti--that mother of heroes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई वीरर तायि सत्यवादिनी कुंतियन्नु नित्यवू नानु ऒब्बळे स्नान, बट्टॆ मत्तु भोजनगळ कुरितु अवळ सेवॆ माडुत्तेनॆ. नानु वस्त्र भूषण भोजनगळल्लि अवळन्नु मीरुवुदिल्ल. पृथ्विय समळाद  पृथाळन्नु नानु ऎंदू नोयिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1102,6 +1278,11 @@ Personally do I wait every day with food and drink and clothes upon the revered 
 Never do I show any preference for myself over her in matters of food and attire, and never do I reprove in words that princess equal unto the Earth herself in forgiveness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु युधिष्ठिरन मनॆयल्लि नित्यवू ऎंटुसाविर ब्राह्मणरु बंगारद तट्टॆगळल्लि ऊटमाडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अष्टावग्रे ब्राह्मणानां सहस्राणि स्म नित्यदा।  
@@ -1125,6 +1306,11 @@ Never do I show any preference for myself over her in matters of food and attire
 <details><summary>Ganguli</summary>
 
 Formerly, eight thousand Brahmanas were daily fed in the palace of Yudhishthira from off plates of gold. And eighty thousand Brahmanas also of the Snataka sect leading domestic lives were entertained by Yudhishthira with thirty serving-maids assigned to each.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎंभत्तु साविर गृहस्थरागिद्द स्नातकरु ऊटमाडुत्तिद्दरु. अवरल्लि प्रतियॊब्बरिगू युधिष्ठिरनु मूवत्तु दासियरन्नु बिट्टिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1152,6 +1338,11 @@ Formerly, eight thousand Brahmanas were daily fed in the palace of Yudhishthira 
 Besides these, ten thousand yatis with the vital seed drawn up, had their pure food carried unto them in plates of gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदल्लदे इन्नू हत्तुसाविर ऊर्ध्वरेतस यतिगळिगॆ बंगारद पात्रॆगळल्लि शुद्धवाद ऊटवन्नु कॊंडॊय्युत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशान्यानि सहस्राणि येषामन्नं सुसंस्कृतम्।  
@@ -1175,6 +1366,11 @@ Besides these, ten thousand yatis with the vital seed drawn up, had their pure f
 <details><summary>Ganguli</summary>
 
 All these Brahamanas that were the utterers of the Veda, I used to worship duly with food, drink, and raiment taken from stores only after a portion thereof had been dedicated to the Viswadeva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ ऎल्ल अग्रहारि ब्रह्मवादि ब्राह्मणरन्नु नानु पानीय, वस्त्र भोजनगळिंद यथार्हवागि पूजिसुत्तिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1212,6 +1408,11 @@ All these Brahamanas that were the utterers of the Veda, I used to worship duly 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म कौंतेयन - कंबुकेयूरगळन्नु धरिसिद्द, निष्ककंठराद, स्वलंकृतरागिद्द, महा बॆलॆबाळुव मालॆ आभरणगळन्नु धरिसिद्द, सुवर्ण, चंदनगळन्नु लेपिसिकॊंडिद्द, मणि हेमगळिंद बॆळगुत्तिद्द, नृत्यगीतविशारदराद - नूरुसाविर दासियर हॆसरु, रूप, ऊट-उडुगॆगळु, एनु माडुत्तिद्दरु, एनु माडुत्तिरलिल्ल इवॆल्लवन्नू नानु तिळिदुकॊंडिद्दॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1283,6 +1484,11 @@ All these Brahamanas that were the utterers of the Veda, I used to worship duly 
 The illustrious son of Kunti had a hundred thousand well-dressed serving-maids with bracelets on arms and golden ornaments on necks, and decked with costly garlands and wreaths and gold in profusion, and sprinkled with sandal paste. And adorned with jewels and gold they were all skilled in singing and dancing. O lady, I knew the names and features of all those girls, as also what they are and what they were, and what they did not. Kunti's son of great intelligence had also a hundred thousand maid-servants who daily used to feed guests, with plates of gold in their hands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धीमंत कुंतीपुत्रन नूरुसाविर दासियरु हगलु रात्रि कैगळल्लि पात्रॆगळन्नु हिडिदु अतिथिगळिगॆ भोजनवन्नु बडिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतं दासीसहस्राणि कुन्तीपुत्रस्य धीमतः।  
@@ -1308,6 +1514,13 @@ The illustrious son of Kunti had a hundred thousand well-dressed serving-maids w
 <details><summary>Ganguli</summary>
 
 And while Yudhishthira lived in Indraprastha a hundred thousand horses and a hundred thousand elephants used to follow in his train. These were the possessions of Yudhisthira while he ruled the earth. It was I however, O lady, who regulated their number and framed the rules to be observed in respect of them; and it was I who had to listen to all complaints about them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु इंद्रप्रस्थदल्लि वासिसुत्तिरुवाग नूरु साविर कुदुरॆगळू, हत्तु साविर आनॆगळू अवनन्नु हिंबालिसि होगुत्तिद्दवु.
+
+राजनु भूमियन्नु आळुत्तिरुवाग इवॆल्लवू इद्दवु. इवुगळ संख्यॆयन्नु नाने निर्धरिसुत्तिद्दॆ मत्तु अवर तकरारुगळन्नु नाने केळुत्तिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1360,6 +1573,11 @@ And while Yudhishthira lived in Indraprastha a hundred thousand horses and a hun
 Indeed, I knew everything about what the maid-servants of the palace and other classes of attendants, even the cow-herds and the shepherds of the royal establishment, did or did not.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंतःपुरदलिद्द ऎल्लर कुरितु सेवकरु, गोपालकरु, विपालरु ऎल्लरू एनु माडुत्तिद्दरु एनु माडुत्तिरलिल्ल ऎल्लवन्नू नानु तिळिदुकॊंडिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तःपुराणां सर्वेषां भृत्यानां चैव सर्वशः।  
@@ -1390,6 +1608,11 @@ Indeed, I knew everything about what the maid-servants of the palace and other c
 O blessed and illustrious lady, it was I alone amongst the Pandavas who knew the income and expenditure of the king and what their whole wealth was.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कल्याणी! यशस्वि पांडवरल्लि ननगॊब्बळिगे राजन आदाय-वॆच्चगळेनु, ऒट्टु संपत्तेनु ऎन्नुवुदु तिळिदित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वं राज्ञः समुदयमायं च व्ययमेव च।  
@@ -1415,6 +1638,11 @@ O blessed and illustrious lady, it was I alone amongst the Pandavas who knew the
 And those bulls among the Bharatas, throwing upon me the burden of looking after all those that were to be fed by them, would, O thou of handsome face, pay their court to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुभानने! अवर कुटुंबद समस्यॆगळ भारवॆल्लवन्नू नन्न मेलॆ हाकि ऎल्लरू नन्नन्नु मॆच्चिसुवल्लि निरतरागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयि सर्वं समासज्य कुटुम्बं भरतर्षभाः।  
@@ -1438,6 +1666,11 @@ And those bulls among the Bharatas, throwing upon me the burden of looking after
 <details><summary>Ganguli</summary>
 
 And this load, so heavy and incapable of being borne by persons of evil heart, I used to bear day and night, sacrificing my ease, and all the while affectionately devoted to them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुरात्मरिगॆ असाध्यवाद ई भारवन्नु नानु सुखवॆल्लवन्नू तॊरॆदु, हगलु रात्रि अवरल्लि आसक्तियन्निट्टुकॊंडु हॊरुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1470,6 +1703,11 @@ And this load, so heavy and incapable of being borne by persons of evil heart, I
 And while my husbands were engaged in the pursuit of virtue, I only supervised their treasury inexhaustible like the ever-filled receptacle of Varuna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पतिगळु धर्मदल्लि नडॆदुकॊंडिरलु नानु वरुणन महा सागरवु हेगॆ तुंबिदॆयो हागॆ अवर कोशवु तुंबिकॊंडिरुवंतॆ नानॊब्बळे नोडिकॊंडिरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधृष्यं वरुणस्येव निधिपूर्णमिवोदधिम् ।  
@@ -1495,6 +1733,11 @@ And while my husbands were engaged in the pursuit of virtue, I only supervised t
 Day and night bearing hunger and thirst, I used to serve the Kuru princes, so that my nights and days were equal to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हसिवु बायारिकॆगळन्नु तॊरॆदु हगलु रात्रि कौरवरन्नु आराधिसुत्तिरुव ननगॆ हगलु रात्रिगळॆरडू ऒंदे समनागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिशायां निशायां च सहा या क्षुत्पिपासयोः।  
@@ -1514,6 +1757,11 @@ Day and night bearing hunger and thirst, I used to serve the Kuru princes, so th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु मॊदलु एळुत्तेनॆ मत्तु कॊनॆयल्लि मलगिकॊळ्ळुत्तेनॆ. सत्ये! नित्यवू ई रीति नडॆदुकॊंडिरुवुदे अवरन्नु नन्नॆडॆगॆ ऎळॆदिट्टिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1556,6 +1804,11 @@ Day and night bearing hunger and thirst, I used to serve the Kuru princes, so th
 I used to wake up first and go to bed last.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पतियंदिरन्नु नन्नॊडनिट्टुकॊंडिरुव ई महा कार्यवु ननगॆ तिळिदिदॆ. असत् स्त्रीयर समाचारवन्नु नानु माडुवुदिल्ल मत्तु माडुवुदन्नु बयसुवुदू इल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतज्जानाम्यहं कर्तुं भर्तृसंवननं महत्।  
@@ -1590,6 +1843,13 @@ This, O Satyabhama, hath ever been my charm for making my husbands obedient to m
 Vaisampayana continued, "Hearing those words of virtuous import uttered by Krishna, Satyabhama, having first reverenced the virtuous princess of Panchala, answered saying, 'O princess of Panchala, I have been guilty, O daughter of Yajnasena, forgive me! Among friends, conversations in jest arise naturally, and without premeditation."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णॆयु मातनाडिद ई धर्मसहित मातुगळन्नु केळि सत्यॆयु धर्मचारिणी पांचालियन्नु गौरविसि हेळिदळु:
+
+“पांचाली! याज्ञसेनी! तप्पुमाडिदॆ. नन्नन्नु क्षमिसु. सखियरल्लि उद्देशगळिल्लदे उपहासद मातुगळु नडॆयुत्तवॆयल्लवे?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा धर्मसहितं व्याहृतं कृष्णया तदा।  
@@ -1601,6 +1861,11 @@ Vaisampayana continued, "Hearing those words of virtuous import uttered by Krish
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! द्रौपदीकी ये धर्मयुक्त बातें सुनकर सत्यभामाने उस धर्मपरायणा पाञ्चालीका समादर करते हुए कहा—‘पाञ्चालराजकुमारी! याज्ञसेनी! मैं तुम्हारी शरणमें आयी हूँ; (मैंने जो अनुचित प्रश्न किया है), उसके लिये मुझे क्षमा कर दो। सखियोंमें परस्पर स्वेच्छापूर्वक ऐसी हास-परिहासकी बातें हो जाया करती हैं’॥६०-६१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि द्रौपदीसत्यभामासंवाद पर्वदल्लि इन्नूराइप्पत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

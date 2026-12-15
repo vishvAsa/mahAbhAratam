@@ -14,6 +14,11 @@ title_full = "358 नागराजके दर्शनके लिये �
 
 नागराजके दर्शनके लिये ब्राह्मणकी तपस्या तथा नागराजके परिवारवालोंका भोजनके लिये ब्राह्मणसे आग्रह करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नागराजन दर्शनक्कागि ब्राह्मणन तपस्सु मत्तु नागराजन परिवारदवरु भोजनमाडलु ब्राह्मणनन्नु ऒत्तायिसिदुदु (1-13).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "358 नागराजके दर्शनके लिये �
 <details><summary>Ganguli</summary>
 
 "Bhishma continued, 'The Nagas of that city became exceedingly distressed when they saw that that Brahmana, devoted to the practice of penances, continued to reside in the forest, entirely abstaining all the while from food, in expectation of the arrival of the Naga chief. All the kinsmen and relatives of the great Naga, including his brother and children and wife, assembling together, repaired to the spot where the Brahmana was staying. Arrived on the banks of the Gomati, they beheld that regenerate person seated in a secluded spot, abstaining from food of every kind, observant the while of excellent vows, and engaged in silently reciting certain Mantras. Approaching the presence of the Brahmana and offering him due worship, the kinsmen and relatives of the great Naga said unto him these words fraught with candour:--O Brahmana, endued with wealth of asceticism, this is the sixth day of thy arrival here, but thou sayest no word about thy food, O regenerate one, thou art devoted to righteousness. Thou hast come to us. We two are here in attendance upon thee. It is absolutely necessary that we should do the duties of hospitality to thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “नरश्रेष्ठ! आग आ तपस्वि ब्राह्मणनु निराहारनागि वासिसुत्तिरलु भुजंगमरु दुःखितरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _भीष्मजी कहते हैं—_ नरश्रेष्ठ! �
 We are all relations of the Naga chief with whom thou hast business.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ नागन बांधवरु, सहोदररु, मक्कळु, पत्नि ऎल्लरू ऒट्टागि सेरि आ ब्राह्मणन बळि होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे सम्भूय सहिता ह्यस्य नागस्य बान्धवाः।  
@@ -78,6 +93,11 @@ We are all relations of the Naga chief with whom thou hast business.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ निर्जन नदीतीरदल्लि इंद्रियगळन्नु निग्रहिसिकॊंडु निराहारनागि जपपरायणनागिद्द आ नियतव्रतनन्नु नोडि आ बांधवरॆल्लरू विप्रन बळिसारि अर्चिसि आतिथ्यद ई संदिग्ध मातुगळन्नाडिदरु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -119,6 +139,11 @@ We are all relations of the Naga chief with whom thou hast business.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“तपोधन! नीनु इल्लिगॆ बंदु आरु दिवसगळादवु. अदरॆ धर्मवत्सल! नीनु स्वल्पवू आहारवन्नु सेविसलु बयसुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्ठो हि दिवसस्तेऽद्य प्राप्तस्येह तपोधन।  
@@ -138,6 +163,11 @@ We are all relations of the Naga chief with whom thou hast business.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु नम्मल्लिगॆ आगमिसिद्दीयॆ मत्तु नावु इल्लि निन्न सेवॆगागि उपस्थितरागिद्देवॆ. कुटुंबिगळागिरुव नम्मॆल्लरिगू निनगॆ आतिथ्यवन्नु नीडुवुदु कर्तव्यवे आगिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -162,6 +192,11 @@ We are all relations of the Naga chief with whom thou hast business.
 <details><summary>Ganguli</summary>
 
 Roots or fruits, leaves, or water, or rice or meat, O best of Brahmanas, it behoveth thee to take for thy food.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! ब्राह्मण! मूल-फल अथवा ऎलॆगळु अथवा नीरु, अथवा इतर अन्नवन्नु नीनु आहारवन्नागि सेविसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -189,6 +224,11 @@ Roots or fruits, leaves, or water, or rice or meat, O best of Brahmanas, it beho
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु आहारवन्नु त्यजिसि ई वनदल्लि वासिसुत्तिरुवुदु बालवृद्धराद नम्मॆल्लरन्नू धर्मसंकटदिंद पीडिसुत्तिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +263,11 @@ In consequence of thy dwelling in this forest under such circumstances of total 
 "The Brahmana said, 'In consequence of these solicitations of you all, I may be regarded to have broken my fast.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई नम्म कुलदल्लि भ्रूणहत्यॆयन्नु माडिदवनु अथव राजन नियमवन्नु उल्लंघिसिदवनु अथवा सुळ्ळाडिदवनु अथवा देवतॆगळिगॆ निवेदनॆ माडुव मॊदलु मत्तु अतिथि-बंधुगळु ऊटमाडुव मॊदलु भोजन माडुववरु यारू इल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि नो भ्रूणहा कश्चिज्जातापद्यनृतोऽपि वा।  
@@ -253,6 +298,11 @@ In consequence of thy dwelling in this forest under such circumstances of total 
 Eight days are wanting for the day to come when the chief of the Nagas will return.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “निम्म ई उपदेशदिंद नानु आहारवन्नु सेविसिदंतॆये आयितु. नागन आगमनक्कॆ इन्नु ऎंटु रात्रिगळु मात्रवे उळिदिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपदेशेन युष्माकमाहारोऽयं कृतो मया।  
@@ -278,6 +328,11 @@ _ब्राह्मणने कहा—_ नागगण! आपलोग�
 If, on the expiry of the eighth night hence, the chief of the Nagas does not come back, I shall then break this fast by eating. Indeed, this vow of abstaining from all food that I am observing is in consequence of my regard for the Naga chief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ ऎंटने रात्रियू पन्नग नागनु हिंदिरुगदे इद्दरॆ आग नानु आहारवन्नु सेविसुत्तेनॆ. अवनिगागिये नन्न ई व्रतवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यष्टरात्रेऽतिक्रान्ते नागमिष्यति पन्नगः ।  
@@ -301,6 +356,11 @@ If, on the expiry of the eighth night hence, the chief of the Nagas does not com
 <details><summary>Ganguli</summary>
 
 You should not grieve for what I am doing. Do you all return to whence you came. This my vow is on his account.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संताप पडबेडि. ऎल्लिंद बंदिरो अल्लिगॆ होगबेकु. अवन निमित्तवागिये नडॆसुत्तिरुव ई व्रतवन्नु नीवु भंगगॊळिसबारदु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -330,6 +390,11 @@ You should not do anything in consequence of which this my vow may be broken.--T
 [^g12_12_358_2_n1]: Some of the Bengal texts have dwigunam for dwiruna. Less than ten by two is the meaning.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “नरर्षभ! हीगॆ आ ब्राह्मणनिंद अनुज्ञातरागि भुजंगमरु असफलरागिये तम्म मनॆगळिगॆ तॆरळिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तेन समनुज्ञाता ब्राह्मणेन भुजङ्गमाः।  
@@ -339,6 +404,11 @@ You should not do anything in consequence of which this my vow may be broken.--T
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरश्रेष्ठ! उस ब्राह्मणके इस प्रकार आदेश देनेपर वे नाग अपने प्रयत्नमें असफल हो घरको ही लौट गये॥१३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि उंचवृत्युपाख्यान ऎन्नुव मुन्नूरानल्वत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

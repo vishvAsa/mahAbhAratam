@@ -14,6 +14,11 @@ title_full = "034 मरे हुए पुरुषोंका अपने �
 
 मरे हुए पुरुषोंका अपने पूर्व शरीरसे ही यहाँ पुनः दर्शन देना कैसे सम्भव है, जनमेजयकी इस शंकाका वैशम्पायनद्वारा समाधान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जनमेजयन प्रश्नॆगॆ वैशंपायननु उत्तरिसिदुदु (1-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "034 मरे हुए पुरुषोंका अपने �
 <details><summary>Ganguli</summary>
 
 "Sauti said, 'Hearing this story of the re-appearance and departure of his forefathers, king Janamejaya of great intelligence became highly pleased.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: "तन्न पितामहरॆल्लर गमन-आगमनगळ कुरितु केळि नृप विद्वान् जनमेजयनु हृष्टनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -53,6 +63,11 @@ _सौति कहते हैं—_ अपने समस्त पित�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवर पुनरागमनद कुरितु हर्षितनाद अवनु "देहवन्नु त्यजिसिदवरु पुनः हेगॆ अदे रूपदल्लि काणिसिकॊंडरु?" ऎंदु केळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +94,11 @@ _सौति कहते हैं—_ अपने समस्त पित�
 Filled with joy, he once more questioned Vaisampayana on the subject of the reappearance of dead men, saying,--"How is it possible for persons whose bodies have been destroyed to re-appear in those very forms?" Thus asked, that foremost of regenerate persons, viz., the disciple of Vyasa, that first of speakers, possessed of great energy, thus answered Janamejaya.
 
 "Vaisampayana said, 'This is certain, viz., that acts are never destroyed (without their consequences being enjoyed or endured). Bodies, O king, are born of acts; so also are features.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ केळलु द्विजश्रेष्ठ व्यासशिष्य प्रतापवान् मातुगाररल्लि श्रेष्ठ वैशंपायननु नृप जनमेजयनिगॆ इंतॆंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -111,6 +131,11 @@ Filled with joy, he once more questioned Vaisampayana on the subject of the reap
 The great primal elements are eternal (indestructible) in consequence of the union with them of the Lord of all beings. They exist with what is eternal. Accordingly, they have no destruction when the non-eternal are destroyed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+"नृप! कर्मगळॆल्लवू (अवुगळ फलवॆल्लवन्नू अनुभविसदे) विनाशहॊंदुवुदिल्लवॆन्नुवुदु निश्चित. (जीवात्मनिगॆ) शरीरगळू आकृतिगळू कर्मदिंदले प्राप्तवागुववु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविप्रणाशः सर्वेषां कर्मणामिति निश्चयः।  
@@ -134,6 +159,11 @@ _वैशम्पायनजी बोले—_ नरेश्वर! य�
 <details><summary>Ganguli</summary>
 
 Acts done without exertion are true and foremost, and bear real fruit. The soul, united however with such acts as require exertion for their accomplishment, enjoys pleasure and pain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूताधिपन संश्रयदल्लि महाभूतगळु नित्यवू इरुत्तवॆ. नित्यवागिरुव ई महाभूतगळु परस्पररॊडनॆ सहवासहॊंदिदरू परस्परर वियोगदिंद नाशहॊंदुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -161,6 +191,11 @@ Acts done without exertion are true and foremost, and bear real fruit. The soul,
 Though united so (that is, with pleasure and pain), yet it is a certain inference that the soul is never modified by them, like the reflection of creatures in a mirror. It is never destroyed. As long as one's acts are not exhausted (by enjoyment or endurance of their fruits good and bad), so long does one regard the body to be oneself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माडिद कर्मद फलवु मुंदॆ अदर अनुभववागुव वरॆगॆ नाशवागदे हागॆये इरुत्तदॆ. मुंदॆ फलवु ऒदगिदाग जीवात्मवु सुख-दुःखगळन्नु हॊंदुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनायासकृतं कर्म सत्यः श्रेष्ठः फलागमः।  
@@ -186,6 +221,11 @@ Though united so (that is, with pleasure and pain), yet it is a certain inferenc
 The man, however, whose acts have been exhausted, without regarding the body to be self, takes the self to be something otherwise. Diverse existent objects (such as the primal elements and the senses, etc.) attaining to a body, become united as one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षेत्रज्ञनु वास्तववागि अविनाशि ऎन्नुवुदु निश्चित. आदरॆ जीवनु भूतगळॊडनॆ तादात्म्यवन्नु बॆळॆसिकॊंडिरुवुदरिंद आत्मज्ञानद हॊरतागि अवुगळिंद प्रत्येकवागिरलु साध्यवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविनाश्यस्तथायुक्तः क्षेत्रज्ञ इति निश्चयः।  
@@ -205,6 +245,11 @@ The man, however, whose acts have been exhausted, without regarding the body to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लियवरॆगॆ शरीरद प्रारब्धकर्मगळु क्षयवागुवुदिल्लवो अल्लियवरॆगॆ जीवक्कॆ आ शरीरदॊडनॆ एकरूपतॆयिरुत्तदॆ. यावाग प्रारब्ध कर्मगळु क्षयवागुत्तवॆयो आग आ जीववु बेरॆय स्वरूपवन्नु हॊंदुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -229,6 +274,11 @@ The man, however, whose acts have been exhausted, without regarding the body to 
 <details><summary>Ganguli</summary>
 
 To men of knowledge who understand the difference (between the body and self), those very objects become eternal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानाभावगळु शरीरवन्नु हॊंदि एकत्ववन्नु हॊंदिरुत्तवॆ. यारु आत्मवु देहदिंद प्रत्येकवॆंदु भाविसुववरो अवरिगॆ आ भावगळु नित्यवाद आत्मस्वरूपगळे आगिबिडुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -256,6 +306,11 @@ To men of knowledge who understand the difference (between the body and self), t
 In the Horse-sacrifice, this Sruti is heard in the matter of the slaying of the horse. Those which are the certain possessions of embodied creatures, viz., their life-breaths (and the senses, etc.), exist eternally even when they are borne to the other world. I shall tell thee what is beneficial, if it be agreeable to thee, O king. Thou hast, while employed in thy sacrifices, heard of the paths of the deities. When preparations were made for any sacrifice of thine, the deities became beneficially inclined to thee. When indeed, the deities were thus disposed and came to thy sacrifices, they were lords in the matter of the passage (from this to the next world) of the animals slain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अश्वमेधदल्लि अश्ववन्नु विशसनमाडुवाग हेळुव मंत्रगळंतॆ देहधारिगळ प्राण मत्तु इंद्रियगळु सर्वदा लोकांतरदल्लिये इरुत्तवॆ ऎंदु सूचितवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वमेधे श्रुतिश्चेयमश्वसंज्ञपनं प्रति ।  
@@ -275,6 +330,11 @@ In the Horse-sacrifice, this Sruti is heard in the matter of the slaying of the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! निनगॆ प्रियवादरॆ ई हितकर मातन्नु हेळुत्तेनॆ. यज्ञवन्नु प्रारंभिसुवाग नीनु देवयान मार्गद विषयवागि केळिरुत्तीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +359,11 @@ In the Horse-sacrifice, this Sruti is heard in the matter of the slaying of the 
 <details><summary>Ganguli</summary>
 
 For this reason, the eternal ones (viz., Jivas), by adoring the deities in sacrifices, succeed in attaining to excellent goals.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यज्ञदंतह उत्तम कर्मवन्नु माडुवाग यज्ञदल्लि देवतॆगळु निन्न हितैषिगळागुत्तारॆ. देवतॆगळु तृप्तिहॊंदिदाग अवरु जीविगळु अभीष्टलोकगळन्नु पडॆयुवंतॆ माडुत्तारॆ. हागॆ जीविगळु इष्टवाद लोकगळिगॆ होगुव शक्तियन्नु पडॆयुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -328,6 +393,11 @@ For this reason, the eternal ones (viz., Jivas), by adoring the deities in sacri
 When the five primal elements are eternal, when the soul also is eternal, he called Purusha (viz., the soul invested with case) is equally so. When such is the case, he who beholds a creature as disposed to take diverse forms, is regarded as having an erroneous understanding. He who indulges in too much grief at separation is, I think, a foolish person. He who sees evil in separation should abandon union. By standing aloof, no unions are formed, and sorrow is cast off, for sorrow in the world is born of separation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई पंचक वर्गवू आत्मनू नित्यरागिरुवरु. आदरॆ ई शरीरद हुट्टु-सावुगळंतॆ आत्मनिगू हुट्टु-सावुगळिवॆयॆंदु तिळियुववन बुद्धियु व्यर्थवे सरि. हीगॆये सुहृदयर वियोगदिंद दुःखपडुववनू मूर्खनॆंदे नन्न अभिप्रायवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गतिमन्तश्च तेनेष्ट्वा नान्ये नित्या भवत्न्युत।  
@@ -349,6 +419,11 @@ When the five primal elements are eternal, when the soul also is eternal, he cal
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वियोगदल्लि दोषवन्नु काणुववनु संयोगवन्नु त्यजिसबेकु. असंगनाद आत्मनिगॆ संगवॆन्नुवुदे इल्ल ऎंदु तिळिदुकॊंडवनिगॆ भूमियल्लि वियोगदिंद दुःखवे उंटागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -375,6 +450,11 @@ When the five primal elements are eternal, when the soul also is eternal, he cal
 Only he who understands the distinction between body and self, and not another, becomes freed from the erroneous conviction. He that knows the other (viz., self) attains to the highest understanding and becomes freed from error. As regards creatures. they appear from an invisible state, and once more disappear into invisibleness. I do not know him. He also does not know me. As regards myself, renunciation is not yet mine. He that is not possessed of puissance enjoys or endures the fruits of all his acts in those too dies in which he does them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पर मत्तु अपरगळन्नु तिळिदवने बेरॆ. अवनन्नु देहाभिमानियॆंदु हेळुवुदिल्ल. अपरवन्नु तिळिदवनू कूड पराबुद्धियन्नु पडॆदु मोहदिंद बिडुगडॆहॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परापरज्ञस्त्वपरो नाभिमानादुदीरितः ।  
@@ -394,6 +474,11 @@ Only he who understands the distinction between body and self, and not another, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई जीववु ऎल्लिंद बंदितॆंदू मत्तॆ ऎल्लिगॆ होयितॆंदू नावु काणॆवु. नानु अवनन्नु तिळिदिल्ल मत्तु अवनिगू नन्न विषयवु तिळियुवुदिल्ल. आदरू ननगॆ वैराग्यवुंटागिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +526,11 @@ If the act be a mental one, its consequences are enjoyed or endured mentally; if
 [^g15_15_34_2_n8]: The sense seems to be this: we spring from the unmanifest and disappear once more in the unmanifest. The Bengal texts read the first line incorrectly. It is adarsanalapatitah. The second line is unintelligible. Naham tam vedini is taken by Nilakantha as implying 'I do not know him,' i.e., him that is Emancipate. Asau cha no vetti mam is explained as a due to karanabhat. But who is asau? 'I have no renunciation,' or 'renunciation is not yet mine,' implies that Emancipation, which directly flows from renunciation, is not mine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पराधीनवागिरुव ई जीववु याव याव शरीरदिंद कर्मवन्नु माडुवुदो अदे शरीरदिंदले कर्मद फलवन्नु अवश्यवागि अनुभविसुत्तदॆ. मानसिक कर्मद फलवन्नु मनस्सिनिंदलू शारीरिक कर्मगळ फलवन्नु शरीरद मूलकवू जीवनु अनुभविसुत्तानॆ."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन येन शरीरेण करोत्ययमनीश्वरः।  
@@ -451,6 +541,11 @@ If the act be a mental one, its consequences are enjoyed or endured mentally; if
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यह पराधीन जीव जिस-जिस शरीरसे कर्म करता है, उस-उस शरीरसे उसका फल अवश्य भोगता है। मानस कर्मका फल मनसे और शारीरिक कर्मका फल शरीर धारण करके भोगता है॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि आश्रमवासिकपर्वदल्लि पुत्रदर्शनपर्वदल्लि जनमेजयं प्रति वैशंपायनवाक्य ऎन्नुव नल्वत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

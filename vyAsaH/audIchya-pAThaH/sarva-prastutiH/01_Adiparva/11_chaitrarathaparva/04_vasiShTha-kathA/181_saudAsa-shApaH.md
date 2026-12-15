@@ -22,6 +22,11 @@ title_full = "181 राजा कल्माषपादको ब्राह
 
 राजा कल्माषपादको ब्राह्मणी आंगिरसीका शाप
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कल्माषपादनु वसिष्ठनिंद पुत्रनन्नु पडॆदुदक्कॆ अर्जुननु कारणवन्नु केळलु, चित्ररथनु कल्माषपादनिगॆ ब्राह्मण पत्नियोर्वळिंद दॊरकिद शापद कुरितु हेळिदुदु (1-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "181 राजा कल्माषपादको ब्राह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “याव कारणक्कागि राज कल्माषपादनु तन्न भार्यॆयन्नु ऒप्पिसि ब्रह्मविदरल्लिये श्रेष्ठ तन्न गुरुवु कूडुव हागॆ माडिदनु? लोकद परम धर्मवन्नु अरितिद्द महात्म वसिष्ठनु याव कारणक्कागि अवळन्नु सेरिदनु? हिंदॆ नडॆद सर्ववन्नू हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -112,6 +122,11 @@ _अर्जुनने पूछा—_ गन्धर्वराज! क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वनु हेळिदनु: “धनंजय! दुर्धर्ष वसिष्ठ मत्तु अमित्रसह नृपन कुरितु नीनु केळिदुदन्नु नन्निंद तिळिदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनंजय निबोधेदं यन्मां त्वं परिपृच्छसि।  
@@ -148,6 +163,11 @@ _गन्धर्वने कहा—_ दुर्धर्ष वीर �
 "The Gandharva replied, saying, 'O irrepressible Dhananjaya, listen to me as I answer the question thou hast asked in respect of Vasishtha and king Kalmashapada that cherisher of friends. O thou best of the Bharatas, I have told thee all about the curse of king Kalmashapada by Saktri, the illustrious son of Vasishtha. Brought under the influence of the curse, that smiter of all foes--king Kalmashapada--with eyes whirling in anger went out of his capital accompanied by his wife. And entering with his wife the solitary woods the king began to wander about. And one day while the king under the influence of the curse was wandering through that forest abounding in several kinds of deer and various other animals and overgrown with numerous large trees and shrubs and creepers and resounding with terrible cries, he became exceedingly hungry. And the monarch thereupon began to search for some food. Pinched with hunger, the king at last saw, in a very solitary part of the woods, a Brahmana and his wife enjoying each other.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारतश्रेष्ठ! महात्म वासिष्ठ शक्तियिंद आ पार्थिवनु शपितनाद कुरितु नानु निनगॆ ईगागले हेळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथितं ते मया सर्वं यथा शप्तः स पार्थिवः।  
@@ -167,6 +187,11 @@ _गन्धर्वने कहा—_ दुर्धर्ष वीर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शापवश आ परंतप राजनु क्रोधदिंद तन्न कण्णुगळन्नु तिरुगिसुत्ता पत्नियॊडगूडि पुरवन्नु तॊरॆदु हॊरटनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +216,11 @@ _गन्धर्वने कहा—_ दुर्धर्ष वीर �
 <details><summary>Ganguli</summary>
 
 Alarmed at beholding the monarch the couple ran away, their desire ungratified.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळॊंदिगॆ अवनु निर्जन अरण्यवन्नु सेरि नानामृगगण संकीर्णगळन्नू नाना सत्वसमाकुलवन्नु अरसुत्ता तिरुगुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -219,6 +249,11 @@ Alarmed at beholding the monarch the couple ran away, their desire ungratified.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नाना तरहद हू बळ्ळिगळिंद मुच्चल्पट्ट, नाना तरहद मरगळिंद कूडिद, घोर कूगुगळु केळिबरुत्तिरुव अरण्यदल्लि शापग्रस्तनु परिभ्रमिसुत्तिद्दनु. ऒम्मॆ हसिवॆयिंद बळलि तनगॆ आहारक्कागि बेटॆयाडुत्तिरुवाग ऒंदु दट्ट वनदल्लि ब्राह्मण मत्तु ब्राह्मणियरु संभोगदल्लि निरतरागिद्दुदन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानागुल्मलताच्छन्नं नानाद्रुमसमावृतम् ।  
@@ -244,6 +279,11 @@ Alarmed at beholding the monarch the couple ran away, their desire ungratified.
 <details><summary>Ganguli</summary>
 
 Pursuing the retreating pair, the king forcibly seized the Brahmana. Then the Brahmani, beholding her lord seized, addressed the monarch, saying, 'Listen to what I say, O monarch of excellent vows! It is known all over the world that thou art born in the solar race, and that thou art ever vigilant in the practice of morality and devoted to the service of thy superiors.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नू तृप्तिहॊंददे इद्द अवरु अवनन्नु नोडि भयभीतरागि ओडलु तॊडगिदरु. आग आ नृपतियु ब्राह्मणनन्नु बलवंतवागि हिडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -273,6 +313,11 @@ Pursuing the retreating pair, the king forcibly seized the Brahmana. Then the Br
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न पतियु सिक्किकॊंडिद्दन्नु नोडिद ब्राह्मणियु हेळिदळु: “सुव्रत राजन्! नानु ईग हेळुव मातुगळन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोः प्रद्रवतोर्विप्रं जग्राह नृपतिर्बलात्।  
@@ -296,6 +341,11 @@ Pursuing the retreating pair, the king forcibly seized the Brahmana. Then the Br
 <details><summary>Ganguli</summary>
 
 It behoveth thee not to commit sin, O thou irrepressible one, deprived though thou hast been of thy senses by (the Rishi's) curse. My season hath come, and wishful of my husband's company I was connected with him. I have not been gratified yet. Be propitious unto us, O thou best of kings!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदित्यवंशजनाद नीनु लोकपरिशृतनागिद्दीयॆ. नीनु अप्रमत्तनागिद्दु, धर्मनिरतनागिद्दु गुरुशुश्रूषणॆयल्ले निरतनागिद्दी.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -323,6 +373,11 @@ It behoveth thee not to commit sin, O thou irrepressible one, deprived though th
 Liberate my husband.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्धर्श शापवन्नु हॊंदिद्दीयॆ. पापकर्मवन्नु माडबेड. नन्न ऋतुकालवु बंदॊदगिद्दुदरिंद इंदु नन्न पतियन्नु सेरुत्तिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्रमत्तः स्थितो धर्मे गुरुशुश्रूषणे रतः।  
@@ -343,6 +398,11 @@ Liberate my husband.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नावु इन्नू अकृतार्थरागिद्देवॆ. ननगॆ मगुविन महा अवश्यकतॆयिदॆ. नृपतिश्रेष्ठ! करुणॆतोरु. नन्न पतियन्नु बिट्टुबिडु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -385,6 +445,19 @@ Liberate my husband.'
 <details><summary>Ganguli</summary>
 
 The monarch, however, without listening to her cries cruelly devoured her husband like a tiger devouring its desirable prey. Possessed with wrath at this sight, the tears that that woman shed blazed up like fire and consumed everything in that place. Afflicted with grief at the calamity that overtook her lord, the Brahmani in anger cursed the royal sage Kalmashapada, 'Vile wretch, since thou hast today cruelly devoured under my very nose my illustrious husband dear unto me, even before my desires have been gratified, therefore shall thou, O wicked one afflicted by my curse, meet with instant death when thou goest in for thy wife in season. And thy wife, O wretch, shall bring forth a son uniting herself with that Rishi Vasishtha whose children have been devoured by thee. And that child, O worst of kings, shall be the perpetuator of thy race.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति अवळु रोदिसुत्तिरलु अवळु नोडुत्तिद्दंतॆये राजनु व्याघ्रवु तनगिष्ट प्राणियन्नु तिन्नुवंतॆ अवळ गंडनन्नु भक्षिसिदनु.
+
+क्रोधाभिभूतळाद अवळिंद नॆलद मेलॆ बिद्द कण्णीरु बॆंकियागि उरिदु आ प्रदेशवन्नु सुडतॊडगितु.
+
+तन्न पतियन्नु कळॆदुकॊंडु दुःखितळाद शोकसंतप्त ब्राह्मणियु रोषदिंद राजर्षि कल्माषपादनिगॆ शापवन्नित्तळु.
+
+“इंदु अकृतार्थ महायशस्वि नन्न पति प्रभुवन्नु क्षुद्रनागि नन्न मुंदॆये भक्षिसिदुदक्कागि दुर्बुद्धिये! नीनू कूड नन्न शापदिंदागि निन्न पत्नियन्नु कूडिदाग निन्न जीववन्नु तॊरॆयुत्तीयॆ!
+
+यार नूरु पुत्ररन्नू नीनु नाशमाडिदॆयो आ वसिष्ठनु निन्न भार्यॆयन्नु सेरि तनयनन्नु हुट्टिसुत्तानॆ. नृपाधम! आ पुत्रने निन्न वंशकरनागुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -441,6 +514,11 @@ The monarch, however, without listening to her cries cruelly devoured her husban
 And cursing the monarch thus, that lady of Angira's house bearing every auspicious mark, entered the blazing fire in the very sight of the monarch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनन्नु ई रीति शपिसि आ शुभॆ आंगिरसियु हत्तिरदल्लिये उरियुत्तिद्द हुताशननन्नु प्रवेशिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं शप्त्वा तु राजानं सा तमाङ्गिरसी शुभा।  
@@ -466,6 +544,11 @@ And cursing the monarch thus, that lady of Angira's house bearing every auspicio
 And, O thou oppressor of all foes, the illustrious and exalted Vasishtha by his ascetic power and spiritual insight immediately knew all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परंतप! इवॆल्लवन्नू महाभाग वसिष्ठनु तन्न महा तपस्सिन ज्ञानयोगदिंद नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसिष्ठश्च महाभागः सर्वमेतदवैक्षत ।  
@@ -489,6 +572,11 @@ And, O thou oppressor of all foes, the illustrious and exalted Vasishtha by his 
 <details><summary>Ganguli</summary>
 
 And long after this, when the king became freed from his curse, he approached his wife Madayanati when her season came. But Madayanati softly sent him away.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बहळ समयद नंतर आ राजर्षियु शापदिंद विमुक्तनादाग ऋतुकालवन्नु पडॆद मदयंतिय बळि होदनु. शापमोहितनाद नृपतियु तनगिद्द शापवन्नु मरॆतुबिट्टिद्दनु. आग देविय वचनगळन्नु केळिद आ नृपसत्तमनु तनगिद्द शापवन्नु नॆनपिसिकॊंडु तुंबा दुःखक्कॊळगादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -547,6 +635,11 @@ Under the influence of passion the monarch had no recollection of that curse. He
 It was for this reason, O thou best of men, that the monarch infected with the Brahmani's curse, appointed Vasishtha to beget a son upon his queen.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! ई कारणदिंदले शापदोषसमन्वित राजनु वसिष्ठनु तन्न पत्नियॊडनॆ कूडुवंतॆ संयोजिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं शापमनुसंस्मृत्य पर्यतप्यद् भृशं तदा।  
@@ -557,6 +650,13 @@ It was for this reason, O thou best of men, that the monarch infected with the B
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उस शापको बार-बार याद करके उन्हें बड़ा संताप हुआ। नृपश्रेष्ठ! इसी कारण शापदोषसे युक्त राजा कल्माषपादने महर्षि वसिष्ठका अपनी पत्नीके साथ नियोग कराया॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि चैत्रपर्वदल्लि वसिष्ठोपाख्यानदल्लि नूराऎप्पत्त्मूरनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि चैत्रपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-0/18, उपपर्वगळु-11/100, अध्यायगळु-174/1995, श्लोकगळु-5788/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

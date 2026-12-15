@@ -14,6 +14,11 @@ title_full = "039 द्रोणाचार्यद्वारा अर्�
 
 द्रोणाचार्यद्वारा अर्जुनके अलौकिक पराक्रमकी प्रशंसा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नपुंसक वेषदल्लिरुववनु अर्जुनने इरबेकॆंदु मत्तु काणुव उत्पातगळु युद्धदल्लि तमगॆ सोलन्नु सूचिसुत्तवॆ ऎंदु द्रोणनु नुडिदुदु (1-12). अवनु अर्जुनने आगिद्दरॆ गुरुतु सिक्किद पांडवरु मत्तॆ हन्नॆरडु वर्ष काडिनल्लि अलॆय बेकागुत्तदॆ ऎंदु दुर्योधननु नुडिदुदु (13-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "039 द्रोणाचार्यद्वारा अर्�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Beholding that bull among men seated on the car in the habit of a person of the third sex, driving toward the Sami tree, having taken (the flying) Uttara up, all the great car-warriors of the Kurus with Bhishma and Drona at their head, became affrighted at heart, suspecting the comer to be Dhananjaya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “उत्तरनन्नु रथद मेलॆ कुळ्ळिरिसिकॊंडु बन्नि मरदत्त रथदल्लि होगुत्तिद्द आ नपुंसक वेषद नरश्रेष्ठनन्नु नोडि, भीष्म-द्रोणमुख्य कुरुगळ रथिक श्रेष्ठरॆल्ल धनंजयनिंदुंटाद भयदिंद तल्लणिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +87,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 And seeing them so dispirited and marking also the many wonderful portents, that foremost of all wielders of arms, the preceptor Drona, son of Bharadwaja, said, 'Violent and hot are the winds that below, showering gravels in profusion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ उत्साहहीनरन्नू अद्भुत उत्पातगळन्नू नोडि शस्त्रधररल्लि श्रेष्ठ गुरु द्रोणनु नुडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानवेक्ष्य हतोत्साहानुत्पातानपि चाद्भुतान् ।  
@@ -105,6 +120,11 @@ And seeing them so dispirited and marking also the many wonderful portents, that
 <details><summary>Ganguli</summary>
 
 The sky also is overcast with a gloom of ashy hue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“वेगवाद कठोर शब्धवुळ्ळ भयंकर गाळियु बीसुत्तिदॆ; बूदिय बण्णद प्रकाशद कत्तलु आगसवन्नु आवरिसिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -137,6 +157,11 @@ The sky also is overcast with a gloom of ashy hue.
 The clouds present the strange sight of being dry and waterless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रूक्षवर्णद मोडगळु अद्भुतवागि तोरुत्तिवॆ; नम्म विविध शस्त्रगळु तम्म कोशगळिंद हॊरबरुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रूक्षवर्णाश्च जलदा दृश्यन्तेऽद्भुतदर्शनाः ।  
@@ -156,6 +181,11 @@ The clouds present the strange sight of being dry and waterless.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदो! उरियुत्तिरुव दिक्कुगळल्लि नरिगळु दारुणवागि ऊळिडुत्तिवॆ; कुदुरॆगळु कण्णीरिडुत्तिवॆ; अल्लाडिसदिद्दरू बावुटगळु अल्लाडुत्तिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +210,11 @@ The clouds present the strange sight of being dry and waterless.
 <details><summary>Ganguli</summary>
 
 Our weapons also of various kinds are coming out of their cases.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लि ई अशुभ चिह्नॆगळु बहुवागि कंडुबरुत्तिरुवुदरिंद नीवु ऎच्चरिकॆयिंद निल्लि! प्रायः युद्धवु ऒदगिबंदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -218,6 +253,11 @@ Our weapons also of various kinds are coming out of their cases.
 The jackals are yelling hideously affrighted at the conflagrations on all sides. The horses too are shedding tears, and our banners are trembling though moved by none. Such being the inauspicious indications seen, a great danger is at hand. Stay ye with vigilance, Protect ye your own selves and array the troops in order of battle. Stand ye, expecting a terrible slaughter, and guard ye well the kine. This mighty bowman, this foremost of all wielders of weapons, this hero that hath come in the habit of a person of the third sex, is the son of Pritha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निम्मन्नु रक्षिसिकॊळ्ळि; सैन्यवन्नु व्यूहगॊळिसि. नडॆयलिरुव कग्गॊलॆयन्नु निरीक्षिसि. गोधनवन्नु रक्षिसिकॊळ्ळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्षध्वमपि चात्मानं व्यूहध्वं वाहिनीमपि।  
@@ -246,6 +286,11 @@ The jackals are yelling hideously affrighted at the conflagrations on all sides.
 <details><summary>Ganguli</summary>
 
 There is no doubt of this.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महा बिल्गारनू सर्वशस्त्रधररल्लि श्रेष्ठनू सपुंसकवेषदल्लि बंदिरुववनू आद ई वीरनु पार्थनॆंबुवुदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -318,6 +363,11 @@ Then addressing Bhishma, the preceptor continued, 'O offspring of the Ganges, ap
 Vanquishing us he will surely take away the kine today! This chastiser of foes is the valiant son of Pritha surnamed Savyasachin. He doth not desist from conflict even with the gods and demons combined. Put to great hardship in the forest he cometh in wrath. Taught by even Indra himself, he is like unto Indra in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुनाशकनू सव्यसाचियू आद ई वीर पार्थनु सकल देवता समूहदॊडनॆ कूड युद्ध माडदॆ हिम्मॆट्टुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एष पार्थो विक्रान्तः सव्यसाची परंतपः।  
@@ -344,6 +394,11 @@ Vanquishing us he will surely take away the kine today! This chastiser of foes i
 Therefore, ye Kauravas, I do not see any hero who can withstand him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वनदल्लि क्लेशपट्टवनू इंद्रनिंद शिक्षणपडॆदवनू आद ई शूरनु कोपवशनागि बंदिद्दानॆ; इवनु युद्धमाडुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्लेशितश्च वने शूरो वासवेनापि शिक्षितः।  
@@ -368,6 +423,11 @@ Therefore, ye Kauravas, I do not see any hero who can withstand him.
 <details><summary>Ganguli</summary>
 
 It is said that the lord Mahadeva himself, disguised in the attire of a hunter, was gratified by this son of Pritha in battle on the mountains of Himavat.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरवरॆ! अवनिगिल्लि ऎदुरागि कादुववरु यारू ननगॆ काणुत्तिल्ल. पार्थनु महादेवनन्नू युद्धदल्लि संतोषगॊळिसिदनॆंदु केळिद्देवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -398,6 +458,11 @@ It is said that the lord Mahadeva himself, disguised in the attire of a hunter, 
 <details><summary>Ganguli</summary>
 
 Hearing these words, Karna said, 'You always censure us by speaking on the virtues of Falguna, Arjuna, however, is not equal to even a full sixteenth part of myself or Duryodhana!' And Duryodhana said, 'If this be Partha, O Radheya, then my purpose hath already been fulfilled, for then, O king, if traced out, the Pandavas shall have to wander for twelve years again.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “नीवु यावागलू फल्गुणन गुणगळन्नु हॊगळुवुदर मूलक नम्मन्नु निंदिसुत्तीरि. आ अर्जुननु ननगागली दुर्योधननिगागली हदिनारनॆय ऒंदु पूर्णांशदष्टू समाननल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -437,6 +502,11 @@ _कर्णने कहा—_ आचार्य! आप सदा हमा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “कर्ण! इवनु पार्थनागिद्दरॆ नन्न कार्यवायितु! गुरुतु सिक्किद पांडवरु मत्तॆ हन्नॆरडु वर्ष काडिनल्लि अलॆय बेकागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्येष पार्थो राधेय कृतं कार्यं भवेन्मम।  
@@ -464,6 +534,11 @@ Or, if this one be any other person in a eunuch's garb, I will soon prostrate hi
 [^g4_4_39_1_n1]: Some texts read Diptasya for Diptayam.
 
 [^g4_4_39_1_n2]: This sloka does not occur in every text. This is a typical illustration of the round about way, frequently adopted by Sanskrit writers, of expressing a simple truth. The excuse in the present instance consists in Drona's unwillingness to identify the solitary hero with Arjuna, in the midst of all his hearers. Nadiji is an exclamation referring to Bhishma, the son of the river Ganga. Lankesa-vanari-ketu is simply 'ape-bannered,' or as rendered in the text, having the devastator of the gardens of Lanka's lord for the sign of his banner. Nagahvaya is 'named after tree' for Arjuna is the name of an Indian tree. Nagri-sunu is 'Indra's son',--Indra being the foe of mountain, for formerly it was he who cut off the wings of all mountains and compelled them to be stationary. He failed only in the case of Mainaka, the son of Himavat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवनु नपुंसक वेषद बेरॆ यावनो मनुष्यनागिद्दरॆ इवनन्नु हरितवाद बाणगळिंद नॆलक्कॆ कॆडहुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -496,6 +571,11 @@ Or, if this one be any other person in a eunuch's garb, I will soon prostrate hi
 "Vaisampayana continued, 'The son of Dhritarashtra, O chastiser of foes, having said this, Bhishma and Drona and Kripa and Drona's son all applauded his manliness!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “शत्रुनाशक दुर्योधननु आ मातन्नाडलु भीष्म-द्रोण-अश्वत्थामरु अवन आ पौरुषवन्नु हॊगळिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् ब्रुवति तद् वाक्यं धार्तराष्ट्रे परंतप।  
@@ -505,6 +585,11 @@ Or, if this one be any other person in a eunuch's garb, I will soon prostrate hi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ परंतप! धृतराष्ट्रपुत्र दुर्योधनके ऐसा कहनेपर भीष्म, द्रोण, कृप और अश्वत्थामाने उसके इस पराक्रमकी बड़ी प्रशंसा की॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि उत्तरगोग्रहदल्लि अर्जुनप्रशंसॆयल्लि मूवत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

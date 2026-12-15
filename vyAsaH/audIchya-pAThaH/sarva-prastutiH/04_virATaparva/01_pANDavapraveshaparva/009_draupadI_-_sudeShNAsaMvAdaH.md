@@ -22,6 +22,11 @@ title_full = "009 द्रौपदीका सैरन्ध्रीके 
 
 द्रौपदीका सैरन्ध्रीके वेशमें विराटके रनिवासमें जाकर रानी सुदेष्णासे वार्तालाप करना और वहाँ निवास पाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विराटन पत्नि सुदेष्णॆयु द्रौपदियन्नु नोडि विचारिसिदुदु (1-7). द्रौपदि-सुदेष्णॆयर संवाद (8-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -43,6 +48,11 @@ title_full = "009 द्रौपदीका सैरन्ध्रीके 
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Binding her black, soft, fine, long and faultless tresses with crisped ends into a knotted braid, Draupadi of black eyes and sweet smiles, throwing it upon her right shoulders, concealed it by her cloth. And she wore a single piece of a black and dirty though costly cloth. And dressing herself as a Sairindhri, she began to wander hither and thither in seeming affliction. And beholding her wandering, men and women came to her hastily and addressed her, saying, 'Who are you? And what do you seek?' And she replied, 'I am a king's Sairindhri. I desire to serve any one that will maintain me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर असितलोचनॆ कृष्णॆ द्रौपदियु तुदियल्लि गुंगुरागिद्द दोषरहित मृदु कूदलन्नु मेलॆत्ति बलगडॆ अडगिसिट्टुकॊंडु, तुंबा कॊळकाद ऒंदे ऒंदु कप्पु वस्त्रवन्नु धरिसि, सैरंध्रिय वेषवन्नु तळॆदु आर्तळंतॆ ओडाडुत्तिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -94,6 +104,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 But beholding her beauty and dress, and hearing also her speech that was so sweet, the people could not take her for a maid-servant in search of subsistence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अलॆदाडुत्तिद्द अवळन्नु कंड स्त्री पुरुषरु ओडि बंदु “यारु नीनु? एनु माडबयसुत्तीयॆ?” ऎंदु अवळन्नु केळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां नराः परिधावन्तीं स्त्रियश्च समुपाद्रवन् ॥ ३ ॥  
@@ -121,6 +136,13 @@ But beholding her beauty and dress, and hearing also her speech that was so swee
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अवळु अवरिगॆ नानु सैरंध्रि. नन्नन्नु साकुववरिगॆ कॆलसमाडुव इच्छॆयिंद बंदिद्देनॆ ऎंदु हेळिदळु.
+
+अवळ रूप, वेष मत्तु मधुर मातुगळिंदागि अवळु ऊटक्कोस्कर दासियागलु बंदिद्दाळॆ ऎंदु जनरु नंबलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -170,6 +192,11 @@ But beholding her beauty and dress, and hearing also her speech that was so swee
 And it came to pass that while looking this way and that from the terrace, Virata's beloved queen, daughter of the king of Kekaya, saw Draupadi. And beholding her forlorn and clad in a single piece of cloth, the queen addressed her saying, 'O beautiful one, who are you, and what do you seek?' Thereupon, Draupadi answered her, saying, 'O foremost of queen, I am Sairindhri.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उप्परिगॆयिंद नोडुत्तिद्द विराटन अच्चुमॆच्चिन पत्नियू, केकय राजपुत्रियू आद सुदेष्णॆयु द्रुपदन पुत्रियन्नु कंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विराटस्य तु कैकेयी भार्या परमसम्मता।  
@@ -200,6 +227,11 @@ And it came to pass that while looking this way and that from the terrace, Virat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवळु अंथह रूपवतियू, अनाथळू, ऒंदे वस्त्रवन्नु दरिसिदवळू आगिद्द अवळन्नु नोडि करॆयिसि केळिदळु: “भद्रे! नीनु यारु? मत्तु एनु माडबयसुत्तीयॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -232,6 +264,11 @@ And it came to pass that while looking this way and that from the terrace, Virat
 I will serve anybody that will maintain me.' Then Sudeshna said, 'What you say (regarding your profession) can never be compatible with so much beauty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अवळु अवळिगॆ हेळिदळु: “नानु सैरंध्रि. नन्नन्नु साकुववरिगॆ कॆलसमाडुव इच्छॆयिंद बंदिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तामुवाच राजेन्द्र सैरन्ध्र्यहमुपागता।  
@@ -260,6 +297,11 @@ I will serve anybody that will maintain me.' Then Sudeshna said, 'What you say (
 <details><summary>Ganguli</summary>
 
 (On the contrary) you might well be the mistress of servants both, male and female. Your heels are not prominent, and your thighs touch each other.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुदेष्णॆयु हेळिदळु: “भामिनि! निन्नंथॆ मातनाडुववरु हीगॆ रूपवतियरागिरुवुदिल्ल. बहुमंदि दास-दासियरिगॆ अप्पणॆमाडुववरु हीगिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -297,6 +339,11 @@ _सुदेष्णाने कहा—_ भामिनि! तुम ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न हिम्मडियु अडकवागिदॆ, तॊडॆगळु तागुत्तिवॆ, मूरु अंगगळु गंभीरवागिवॆ, आरु अंगगळु उन्नतवागिवॆ, ऐदु अंगगळु कॆंपागिवॆ, निन्न मातु हंसद स्वरदंतिदॆ, नीळ कूदलन्नु हॊंदिद्दीयॆ, ऒळ्ळॆय मॊलॆगळन्नु पडॆदिद्दीयॆ, श्यामवर्णदवळागिद्दीयॆ, उब्बिद नितंब मत्तु पयोधरॆयुळ्ळवळागिद्दीयॆ. काश्मीरद कुदुरॆयंतॆ बेकु बेकादल्लि सुंदरळागिद्दीयॆ. निन्न कण्णिन रॆप्पॆगळु गुंगुरागिवॆ, कॆळदुटि तॊंडॆय हण्णिनंतिदॆ, सॊंट सण्णदागिदॆ, कॊरळु शंखदंतिदॆ, रक्तनाळगळु ऎद्दु काणुत्तिल्ल मत्तु निन्न मुखवु पूर्ण चंद्रनंतिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -363,6 +410,11 @@ And your intelligence is great, and your navel deep, and your words solemn. And 
 And your waist is slender, and your neck bears lines that resemble those of the conch. And your veins are scarcely visible. Indeed, your countenance is like the full moon, and your eyes resemble the leaves of the autumnal lotus, and your body is fragrant as the lotus itself. Verily, in beauty you resemble Sri herself, whose seat is the autumnal lotus. Tell me, O beautiful damsel, who thou art. Thou canst never be a maidservant. Art thou a Yakshi, a Goddess, a Gandharvi, or an Apsara? Art thou the daughter of a celestial, or art thou a female Naga? Art thou the guardian goddess of some city, a Vidyadhari, or a Kinnari,--or art thou Rohini herself?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भद्रे! नीनु यारॆंदु हेळु! नीनु दासियंतू अल्ल! नीनु यक्षियागिरबहुदु अथवा देवियागिरबहुदु अथवा गंधर्वियागिरबहुदु अथवा अप्सरॆयागिरबहुदु. शुभे! नीनु यारु? अलंबुसॆयो, मिश्रकेशियो, पुंडरीकॆयो, अथवा मालिनियो? इंद्राणियो, वारुणियो, अथवा त्वष्ट, धातु अथवा प्रजापति ई विख्यात देवतॆगळ देवियरल्लि नीनु यारु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 का त्वं ब्रूहि यथा भद्रे नासि दासी कथंचन।  
@@ -422,6 +474,11 @@ Or art thou Alamvusha, or Misrakesi, Pundarika, or Malini, or the queen of Indra
 "Draupadi replied, 'O auspicious lady, I am neither a goddess nor a Gandharvi, nor a Yakshi, nor a Rakshasi. I am a maid-servant of the Sairindhri class. I tell thee this truly. I know to dress the hair to pound (fragrant substances) for preparing unguents, and also to make beautiful and variegated garlands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “नानु देवियल्ल, गंधर्वियल्ल, असुरियल्ल मत्तु राक्षसियू अल्ल. इन्नॊब्बरन्नु अवलंबिसिरुव सैरंध्रि नानु. निनगॆ सत्यवन्ने हेळुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्मि देवी न गन्धर्वी नासुरी न च राक्षसी।  
@@ -451,6 +508,11 @@ _द्रौपदी बोली—_ रानीजी! मैं न तो
 <details><summary>Ganguli</summary>
 
 O beauteous lady, of jasmines and lotuses and blue lilies and Champakas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+केशालंकारवन्नु बल्लॆ. ऒळ्ळॆय लेपनवन्नु अरॆदु तयारिसबल्लॆ. बण्णबण्णद परम सुंदरवाद मालॆगळन्नु कट्टबल्लॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -490,6 +552,11 @@ O beauteous lady, of jasmines and lotuses and blue lilies and Champakas.
 Formerly I served Krishna's favourite queen Satyabhama, and also Draupadi, the wife of the Pandavas and the foremost beauty of the Kuru race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णन प्रिय महिषि सत्यभामॆयन्नु मत्तु कुरुगळल्लिये एकैक सुंदरियाद पांडवर पत्नि कृष्णॆयन्नू नानु सिंगरिसुत्तिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आराधयं सत्यभामां कृष्णस्य महिषीं प्रियाम् ॥ १९ ॥  
@@ -523,6 +590,13 @@ Formerly I served Krishna's favourite queen Satyabhama, and also Draupadi, the w
 I wander about alone, earning good food and dress; and as long as I get these, I continue to live in the place where they are obtainable. Draupadi herself called me Malini (maker of garlands).'
 
 "Hearing this, Sudeshna said, 'I would keep thee upon my head itself, if the doubt did not cross my mind that the king himself would be attracted towards thee with his whole heart. Attracted by thy beauty, the females of the royal household and my maids are looking at thee. What male person then is there that can resist thy attraction? Surely, O thou of well-rounded hips, O damsel of exquisite charms, beholding thy form of superhuman beauty, king Virata is sure to forsake me, and will turn to thee with his whole heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अल्लल्लि तिरुगाडुत्ता उत्तम गळिकॆ माडुत्तेनॆ. ऎल्लियवरॆगॆ उळियुवुदक्कॆ दॊरकुवुदो अल्लियवरॆगॆ अल्लिये संतोषदिंद इरुत्तेनॆ.
+
+स्वयं आ देविये ननगॆ मालिनियॆंब हॆसरन्निट्टळु. देवि सुदेष्णॆ! अंथह नानु निन्न अरमनॆगॆ बंदिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -566,6 +640,11 @@ I wander about alone, earning good food and dress; and as long as I get these, I
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुदेष्णॆयु हेळिदळु: “राजनु संपूर्ण मनस्सिनिंद निन्नल्लिगे होगुत्तानॆ ऎंदु ननगॆ तिळियदे इद्दिद्दरॆ नानु निन्नन्नु ननगिंतलू ऎत्तरदल्लिरिसिकॊळ्ळुत्तिद्दॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मूर्ध्नि त्वां वासयेयं वै संशयो मे न विद्यते।  
@@ -596,6 +675,11 @@ _सुदेष्णाने कहा—_ सुन्दरी! यदि �
 O thou of faultless limbs, O thou that art endued with large eyes casting quick glances, he upon whom thou wilt look with desire is sure to be stricken.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजकुलद मत्तु नन्न मनॆय स्त्रीयरु निन्नन्ने आसक्तियिंद नोडुत्तिरुवुदन्नु नोडु! इन्नु याव पुरुषनु ताने मोहगॊळ्ळुवुदिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रियो राजकुले याश्च याश्चेमा मम वेश्मनि।  
@@ -620,6 +704,11 @@ O thou of faultless limbs, O thou that art endued with large eyes casting quick 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नोडु! नन्न मनॆयल्लिरुव मरगळू कूड निनगॆ नमस्करिसुत्तिवॆयो ऎन्नुवंतॆ कॆळगॆ बग्गिवॆ. इन्नु याव पुरुषनु ताने मोहगॊळ्ळुवुदिल्ल?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -652,6 +741,11 @@ O thou of faultless limbs, O thou that art endued with large eyes casting quick 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुश्रोणि! वरारोहॆ! निन्न ई अमानुष देहवन्नु कंडु राजा विराटनु नन्नन्नु तॊरॆदु संपूर्ण मनस्सिनिंद निन्न बळिगॆ बंदानु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा विराटः सुश्रोणि दृष्ट्‌वा वपुरमानुषम्।  
@@ -671,6 +765,11 @@ O thou of faultless limbs, O thou that art endued with large eyes casting quick 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनवद्यांगी! आयतलोचने! निन्नन्नु ऎडॆबिडदे नोडुव याव नरनू कामवशनागि बिडुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -696,6 +795,11 @@ O thou of faultless limbs, O thou that art endued with large eyes casting quick 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चारुहासिनी! ई रीति सर्वांगगळल्लियू कुंदिरद निन्नन्नु सततवागि यारु नोडुत्तानो अवनु अनंगवशनागिबिडुत्तानॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -747,6 +851,11 @@ O thou of sweet smiles, O thou that possessest a faultless form, he that will be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शुचिस्मिते! निनगॆ आश्रयवन्नु कॊडुवुदु हॆण्णु चेळुवु मृत्युवन्नु तन्न गर्भदल्लि इट्टुकॊंडिरुव हागॆ ऎंदु तिळियुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा च कर्कटी गर्भमाधत्ते मृत्युमात्मनः।  
@@ -780,6 +889,11 @@ O thou of sweet smiles, O thou that possessest a faultless form, he that will be
 <details><summary>Ganguli</summary>
 
 Even as a person that climbs up a tree for compassing his own destruction, even as the crab conceives for her own ruin, I may, O thou of sweet smiles, bring destruction upon myself by harbouring thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “भामिनी! विराटनिगॆ मत्तु इतररिगॆ नानु ऎंदू लभ्यळागुववळल्ल. महासत्वनाद गंधर्वराजनोर्वन पुत्रराद ऐवरु युव गंधर्वरु ननगॆ गंडंदिरु. अवरु नन्नन्नु नित्यवू रक्षिसुत्तारॆ. हागागि नानु दुःखवन्नु अनुभविसुव हागिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -839,6 +953,11 @@ _द्रौपदी बोली—_ भामिनि! मुझे रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यारु ननगॆ ऎंजलन्नु उणलिक्कॆ कॊडुवुदिल्लवो मत्तु कालुगळन्नु तॊळॆयिसिकॊळ्ळुवुदिल्लवो अंथवर मनॆयल्लि वासिसिदरॆ नन्न गंधर्व पतिगळु संतोषपडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो मे न दद्यादुच्छिष्टं न च पादौ प्रधावयेत्।  
@@ -862,6 +981,11 @@ _द्रौपदी बोली—_ भामिनि! मुझे रा�
 <details><summary>Ganguli</summary>
 
 None can do me a wrong.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्नन्नु ओर्व सामान्य स्त्रीयंतॆ कामिसुव पुरुषनु अल्लिये अदे रात्रि मरणहॊंदुवनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -895,6 +1019,11 @@ None can do me a wrong.
 It is the wish of my Gandharva husbands that I should serve only such persons as will not give me to touch food already partaken of by another, or tell me to wash their feet. Any man that attempts to have me like any common woman, meeteth with death that very night. No one can succeed in having me, for, O beautiful lady, O thou of sweet smiles, those beloved Gandharvas, possessed of great energy and mighty strength always protect me secretly.'
 
 "Sudeshna said, 'O thou that bringest delight to the heart, if it is as thou sayest, I will take thee into my household. Thou shalt not have to touch food that hath been partaken of by another, or to wash another's feet.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंगने! नन्नन्नु विचलितळन्नागिसलू यारिगू शक्यविल्ल. नन्न गंधर्वरु कष्टवन्नु ऎदुरिसबल्ल महा बलशालिगळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -933,6 +1062,11 @@ It is the wish of my Gandharva husbands that I should serve only such persons as
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुदेष्णॆयु हेळिदळु: “नंदिनी! नीनु हेगॆ बयसुत्तीयो हागॆ निन्नन्नु इट्टुकॊळ्ळुत्तेनॆ. याव समयदल्लियू नीनु इन्नॊब्बर कालुगळन्नागली ऎंजलन्नागली मुट्टबेकागिल्ल.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -977,6 +1111,11 @@ _सुदेष्णाने कहा—_ आनन्ददायिनी 
 "Vaisampayana continued, 'Thus addressed by Virata's wife, O Janamejaya, Krishna (Draupadi) ever devoted to her lords, began to live in that city. Nor could anyone ascertain who in reality she was!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “जनमेजय! ई रीति कृष्णॆयु विराटन मडदियिंद सांत्वनवन्नु पडॆदळु. अवळ निजस्वरूपवु एनॆंदु अल्लिरुव यारिगू तिळियलिल्ल. ”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं कृष्णा विराटस्य भार्यया परिसान्त्विता ॥ ३६ ॥  
@@ -987,6 +1126,11 @@ _सुदेष्णाने कहा—_ आनन्ददायिनी 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ विराटकी रानीने जब इस प्रकार आश्वासन दिया, तब पातिव्रत्य धर्मका पालन करनेवाली सती द्रौपदी उस नगरमें रहने लगी। जनमेजय! वहाँ दूसरा कोई मनुष्य उसका वास्तविक परिचय न पा सका॥३६-३७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद विराटपर्वदल्लि वैराटपर्वदल्लि पुरप्रवेशदल्लि द्रौपदीप्रवेशवॆन्नुव ऎंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "245 पाण्डवोंके द्वारा गन्ध
 
 पाण्डवोंके द्वारा गन्धर्वोंकी पराजय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीकर युद्धवु नडॆयुत्तिरुवाग होराडुत्तिद्द गंधर्वराजन अंतर्धानत्ववन्नु शब्धवेदि अस्त्रवन्नु बळसि अर्जुननु कॊनॆगॊळिसलु, होराडुववनु तन्न मित्र चित्ररथनॆंदु गुरुतिसि, युद्धवु निल्लुवुदु; पांडव-गंधर्वराजरु रथदल्लिद्दुकॊंडे परस्परर कुशलगळन्नु केळिकॊंडिदुदु (1-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "245 पाण्डवोंके द्वारा गन्ध
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Then those Gandharvas decked in golden garlands and accomplished in celestial weapons, showing their blazing shafts, encountered the Pandavas from every side. And as the sons of Pandu were only four in number and the Gandharvas counted by thousands, the battle that ensued appeared to be extraordinary.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग द्विव्यास्त्रसंपन्नरू हेममालिनिगळू आद गंधर्वरु अवरन्नु ऎल्ल कडॆगळिंदलू सुत्तुवरॆदु उरियुत्तिरुव बाणगळन्नु प्रयोगिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नाल्वरु वीर पांडवरु मत्तु सहस्रारु गंधर्वरु परस्परर मेलॆ ऎरगलु अद्भुतवॆनिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चत्वारः पाण्डवा वीरा गन्धर्वाश्च सहस्रशः।  
@@ -78,6 +93,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कर्ण मत्तु धार्तराष्ट्र इब्बर रथवन्नु हेगॆ नूरारु चूरुगळन्नागि माडिद्दरो हागॆ इवरद्दन्नू माडलु गंधर्वरु तॊडगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -110,6 +130,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! रणदल्लि नूरारु गंधर्वरु मेलॆ बीळलु नरव्याघ्ररु अनेक शरवर्षगळिंद तडॆहिडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् समापततो राजन् गन्धर्वाञ्छतशो रणे।  
@@ -129,6 +154,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लकडॆयिंदलू शरवर्षगळिगॆ सिलुकिद आकाशगामिगळु पांडुपुत्रर समीप बरलू अशक्यरादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -161,6 +191,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And as the cars of Karna and Duryodhana had formerly been broken into a hundred fragments by the Gandharvas, so were the cars of the four heroes attempted to be broken.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वरु सिट्टिगेळुत्तिद्दारॆ ऎंदु कंड अर्जुननु दिव्य महास्त्रगळन्नु प्रयोगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिक्रुद्धानभिक्रुद्धो गन्धर्वानर्जुनस्तदा ।  
@@ -186,6 +221,11 @@ And as the cars of Karna and Duryodhana had formerly been broken into a hundred 
 But those tigers among men began to encounter with their showers of arrows thousands upon thousands of Gandharvas rushing towards them. Those rangers of skies endued with great energy, thus checked on all sides by that arrowy down-pour, succeeded not in even coming near to the sons of Pandu. Then Arjuna whose ire had been provoked, aiming at the angry Gandharvas, prepared to hurl against them his celestial weapons. And in that encounter, the mighty Arjuna, by means of his Agneya weapon, sent ten hundreds of thousands of Gandharvas to the abode of Yama. And that mighty bowman, Bhima, also, that foremost of all warriors in battle, slew, by means of his sharp arrows, Gandharvas by hundreds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ युद्धदल्लि बलोत्कट अर्जुननु आग्नेयदिंद सहस्र सहस्र गंधर्वरन्नु यमसादनक्कॆ कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्राणां सहस्राणि प्राहिणोद् यमसादनम्।  
@@ -209,6 +249,11 @@ But those tigers among men began to encounter with their showers of arrows thous
 <details><summary>Ganguli</summary>
 
 And the mighty sons of Madri also, battling with vigour, encountered hundreds of Gandharvas, O king, and slaughtered them all.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग बलिगळल्लि श्रेष्ठ महेष्वास भीमनु निशित शरगळिंद नूरारु गंधर्वरन्नु संहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -237,6 +282,11 @@ And the mighty sons of Madri also, battling with vigour, encountered hundreds of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! युद्धमाडुत्तिद्द बलोत्कट माद्रीपुत्ररिब्बरू कूड नूरारु शत्रुगळन्नु कट्टि संहरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माद्रीपुत्रावपि तथा युध्यमानौ बलोत्कटौ।  
@@ -260,6 +310,11 @@ And the mighty sons of Madri also, battling with vigour, encountered hundreds of
 <details><summary>Ganguli</summary>
 
 And as Gandharvas were being thus slaughtered by the mighty warriors with their celestial weapons, they rose up to the skies, taking with them the sons of Dhritarashtra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महात्मर दिव्यास्त्रगळिंद गंधर्वरु वधॆगॊळ्ळुत्तिरलु अवरु धृतराष्ट्रन मक्कळॊंदिगॆ आकाशद कडॆ एरिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -293,6 +348,11 @@ And as Gandharvas were being thus slaughtered by the mighty warriors with their 
 But Dhananjaya, the son of Kunti, beholding them rise up to the skies, surrounded them on every side by a wide net of arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कुंतीपुत्र धनंजयनु महा शरजालदिंद ऎल्ल कडॆयिंदलू अवरन्नु मुच्चि तडॆहिडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तानुत्पतितान् दृष्ट्वा कुन्तीपुत्रो धनंजयः।  
@@ -316,6 +376,11 @@ But Dhananjaya, the son of Kunti, beholding them rise up to the skies, surrounde
 <details><summary>Ganguli</summary>
 
 And confined within that arrowy net like birds within a cage, they showered in wrath upon Arjuna maces and darts and broad-swords.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पक्षिगळंतॆ पंजरदल्लि बंधितराद अवरु क्रोधदिंद अर्जुनन मेलॆ गदॆ-शक्तिगळ मळॆयन्नु सुरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -349,6 +414,11 @@ And confined within that arrowy net like birds within a cage, they showered in w
 But Arjuna who was conversant with the most efficacious weapons, soon checked that shower of maces and darts and broad-swords, and in return began to mangle the limbs of the Gandharvas with his crescent-shaped arrows. And heads and legs and arms began to drop down from above resembling a shower of stones.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महास्त्रविदु धनंजयनु गदॆ-शक्ति-खड्गगळ मळॆयिंद अवरन्नु संहरिसि गंधर्वर शरीरगळन्नु भल्लॆगळिंद हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदाशक्त्यृष्टिवृष्टीस्ता निहत्य परमास्त्रवित् ।  
@@ -368,6 +438,11 @@ But Arjuna who was conversant with the most efficacious weapons, soon checked th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तलॆ-कालु-बाहुगळु बीळुत्तिरलु कल्लुगळ मळॆयो ऎंबंतॆ भयंकरवागि तोरितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -392,6 +467,11 @@ But Arjuna who was conversant with the most efficacious weapons, soon checked th
 <details><summary>Ganguli</summary>
 
 And at that sight, the foe was struck with panic.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म पांडवनिंद गंधर्वरु हीगॆ सायुत्तिरलु अवरु आकाशदल्लि निंतु भूमिय मेलिद्द अवन मेलॆ शरगळ मळॆयन्नु सुरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -419,6 +499,11 @@ And at that sight, the foe was struck with panic.
 And as the Gandharvas were being slaughtered by the illustrious son of Pandu, they began to shower from the skies a heavy downpour of shafts upon Arjuna, who was on the surface of the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अवर शरवर्षगळन्नु परंतप सव्यसाचियु अस्त्रगळिंद तडॆदनु. आ तेजस्वियु गंधर्वरन्नु तिरुगि हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तु शरवर्षाणि सव्यसाची परंतपः।  
@@ -442,6 +527,11 @@ And as the Gandharvas were being slaughtered by the illustrious son of Pandu, th
 <details><summary>Ganguli</summary>
 
 But that chastiser of foes, Arjuna, endued with mighty energy checked that shower of arrows by means of his own weapons and began, in return, to wound them. Then Arjuna of the Kuru race shot his well-known weapons called Sthunakarna, Indrajala, Saura, Agneya and Saumya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन अर्जुननु स्थूणकर्ण, इंद्रजाल, सौर मत्तु सौम्यास्त्रगळन्नु प्रयोगिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -469,6 +559,11 @@ But that chastiser of foes, Arjuna, endued with mighty energy checked that showe
 And the Gandharvas consumed by the fiery weapons of Kunti's son, began to suffer heavily, like the sons of Diti, while being scorched by Sakra's thunder-bolt.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंतीपुत्रन शरगळिंद सुडुत्तिद्द गंधर्वरु शक्रनिंद दैत्यरु हेगो हागॆ परम दुःखवन्नु अनुभविसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते दह्यमाना गन्धर्वाः कुन्तीपुत्रस्य सायकैः।  
@@ -488,6 +583,11 @@ And the Gandharvas consumed by the fiery weapons of Kunti's son, began to suffer
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मेलॆ हारलु प्रयत्निसिदाग शरजालवु अवरन्नु तडॆयुत्तित्तु; भूमिय मेलॆ हरिदु होगबेकॆंदरॆ सव्यसाचिय भल्लॆगळु तडॆयुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -516,6 +616,11 @@ And when they attacked Arjuna from above, they were checked by his net of arrows
 And beholding the Gandharvas put in fear by Kunti's son, Chitrasena rushed, O Bharata, at Dhananjaya, armed with a mace. And as the king of the Gandharvas was rushing at Arjuna from above with that mace in hand, the latter cut with his arrows that mace wholly made of iron into seven pieces. And beholding that mace of his cut into many pieces by Arjuna of great activity, with his arrows, Chitrasena, by means of his science, concealed himself from the view of the Pandava and began to fight with him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धीमंत कुंतीपुत्रनिंद गंधर्वरु काटक्कॊळगागिद्दुदन्नु नोडि चित्रसेननु गदॆयन्नु हिडिदु सव्यसाचिय कडॆ धाविसि बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धर्वांस्त्रासितान् दृष्ट्वा कुन्तीपुत्रेण भारत।  
@@ -541,6 +646,11 @@ And beholding the Gandharvas put in fear by Kunti's son, Chitrasena rushed, O Bh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन मेलॆरगलु पार्थनु आ बलवाद उक्किन गदॆयन्नु बाणगळिंद एळु भागगळन्नागि तुंडरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याभिपततस्तूर्णं गदाहस्तस्य संयुगे ।  
@@ -560,6 +670,11 @@ And beholding the Gandharvas put in fear by Kunti's son, Chitrasena rushed, O Bh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ तरस्विय बाणगळिंद गदॆयु तुंडादुदन्नु नोडि अवनु तन्न मायॆयिंद तन्नन्नु अदृष्यनन्नागिसिकॊंडु आकाशदल्लि निंतु दिव्यास्त्रगळॊंदिगॆ पांडवनॊडनॆ युद्ध माडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -617,6 +732,11 @@ And beholding the Gandharvas put in fear by Kunti's son, Chitrasena rushed, O Bh
 The heroic Arjuna, however, by means of his own celestial weapons checked all the celestial weapons that were aimed at him by the Gandharvas. And when the chief of the Gandharvas saw that he was checked by the illustrious Arjuna with those weapons of his he entirely disappeared from sight by help of his powers of illusion. And Arjuna, observing that the chief of the Gandharvas was striking at him concealed from sight, attacked his assailant with celestial weapon inspired with proper Mantras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग बलवान् गंधर्वराजनु मायॆयिंद अंतर्धाननादनु. अवनु अंतर्धाननादुदन्नु कंडु अर्जुननु आकाशगामि अस्त्रगळन्नु अभिमंत्रिसि प्रयोगिसि अवनन्नु हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वार्यमाणस्तैरस्त्रैरर्जुनेन महात्मना ।  
@@ -662,6 +782,11 @@ The heroic Arjuna, however, by means of his own celestial weapons checked all th
 And the multiform Dhananjaya filled with wrath, prevented the disappearance of his foe by means of his weapon known by the name of Sabda-veda.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कृद्धनाद बहुरूपि धनंजय अर्जुननु शब्धवेदियन्नु उपयोगिसि अवन अंतर्धानत्ववन्नु कॊनॆगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तर्धानवधं चास्य चक्रे क्रुद्धोऽर्जुनस्तदा।  
@@ -685,6 +810,11 @@ And the multiform Dhananjaya filled with wrath, prevented the disappearance of h
 <details><summary>Ganguli</summary>
 
 And assailed with those weapons by the illustrious Arjuna, his dear friend, the king of the Gandharvas, showed himself unto him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म अर्जुनन अस्त्रगळिंद हॊडॆयल्पट्ट अवनु प्रियसखनागि काणिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -715,6 +845,13 @@ And assailed with those weapons by the illustrious Arjuna, his dear friend, the 
 And Chitrasena said, 'Behold in me thy friend battling with thee!' And beholding his friend Chitrasena exhausted in the battle, that bull among the sons of Pandu withdrew the weapons he had shot.
 
 And the other sons of Pandu beholding Arjuna withdraw his weapons, checked their flying steeds and the impetus of their weapons and withdrew their bows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि दर्बलनागिद्द सख चित्रसेननन्नु नोडि पांडवर्षभनु तानु बिट्टिद्द अस्त्रगळन्नु हिंदॆ तॆगॆदुकॊंडनु.
+
+धनंजयनु अस्त्रगळन्नु हिंदॆ तॆगॆदुकॊंडिद्दुदन्नु नोडिद ऎल्ल पांडवरू हारुत्तिद्द कुदुरॆगळन्नु, वेगवागि होगुत्तिद्द बाणगळन्नू बिल्लुगळन्नू तडॆहिडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -753,6 +890,11 @@ And the other sons of Pandu beholding Arjuna withdraw his weapons, checked their
 And Chitrasena and Bhima and Arjuna and the twins enquiring about one another's welfare, sat awhile on their respective cars."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चित्रसेन, भीम, सव्यसाची, मत्तु यमळरु रथदल्लि इद्दुकॊंडे परस्प्वरर कुशलवन्नु केळिकॊंडरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चित्रसेनश्च भीमश्च सव्यसाची यमावपि।  
@@ -762,6 +904,11 @@ And Chitrasena and Bhima and Arjuna and the twins enquiring about one another's 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तत्पश्चात् गन्धर्वराज चित्रसेन, भीमसेन, अर्जुन और नकुल-सहदेव सब लोग परस्पर कुशल-समाचार पूछकर अपने रथोंमें ही बैठे रहे॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि घोषयात्रा पर्वदल्लि गंधर्वपराभवदल्लि इन्नूरामूवत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

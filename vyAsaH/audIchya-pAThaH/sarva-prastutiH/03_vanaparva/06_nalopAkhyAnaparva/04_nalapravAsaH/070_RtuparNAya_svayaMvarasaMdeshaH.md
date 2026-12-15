@@ -14,6 +14,11 @@ title_full = "070 पर्णादका दमयन्तीसे बाह
 
 पर्णादका दमयन्तीसे बाहुकरूपधारी नलका समाचार बताना और दमयन्तीका ऋतुपर्णके यहाँ सुदेव नामक ब्राह्मणको स्वयंवरका संदेश देकर भेजना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दीर्घकालद नंतर ब्राह्मणनोर्वनु बंदु राजा ऋतुपर्णनल्लिरुव, शीघ्रयानदल्लि सुकुशलनू अडुगॆयल्लि परिणितनू आद बाहुकनॆंबुववनु तन्न प्रश्नॆगळिगॆ प्रतिक्रियॆ नीडिदनॆंदु दमयंतियल्लि हेळुवुदु (1-16). दमयंतियु तन्न स्वयंवरवु मरुदिन सूर्योदयदल्लि नडॆयलिदॆ ऎन्नुव संदेशवन्नु ब्राह्मण सुदेवन मूलक ऋतुपर्णनिगॆ तलुपिसुवुदु (17-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "070 पर्णादका दमयन्तीसे बाह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “दीर्घ कालद नंतर पर्णाद ऎंब हॆसरिन द्विजनु नगरक्कॆ हिंदिरुगि भैमियल्लि ई वचनगळन्नु हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -57,6 +67,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 <details><summary>Ganguli</summary>
 
 "Vrihadaswa said, 'After a long time had passed away, a Brahmana named Parnada returned to the city (of the Vidarbhas), and said unto the daughter of Bhima, 'O Damayanti, seeking Nala, the king of Nishadhas, I came to the city of Ayodhya, and appeared before the son of Bhangasura.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“दमयंति! दिन-रात्रि नैषधनन्नु अरसुत्ता अयोध्या नगरिगॆ होगि भांगस्वरिय उपस्थितियल्लिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -91,6 +106,13 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 And, O best of women, I repeated those words of thine in the presence of the blessed Rituparna. But hearing them neither that ruler of men, nor his courtiers, answered anything, although I uttered them repeatedly. Then, after I had been dismissed by the monarch, I was accosted by a person in the service of Rituparna, named Vahuka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वरवर्णिनी! अल्लि नीनु इत्त वाक्यवन्नु यथोक्तवागि महाभाग ऋतुपर्ण मत्तु महाजनरल्लि हेळिदॆनु.
+
+अदन्नु केळिद नराधिप ऋतुपर्णनु एनन्नू हेळलिल्ल. परिषत्तिनल्लिद्द इन्नु यारू नानु हेळिदुदक्कॆ उत्तरिसलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रावितश्च मया वाक्यं त्वदीयं स महाजने।  
@@ -112,6 +134,11 @@ And, O best of women, I repeated those words of thine in the presence of the ble
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनिंद अनुमतियन्नु पडॆद नानु ऒब्बने इरुवाग ऋतुपर्णन पुरुषनोर्वनु-बाहुक ऎंब हॆसरु अवनदागित्तु-नन्नल्लि मातनाडिदनु. नरेंद्रन सूतनागिद्द अवनु गिड्ड कैकालुगळुळ्ळवनागि विरूपियागिद्दनु. अवनु शीघ्रयानदल्लि सुकुशलनू, अडुगॆयल्लि परिणितनू आगिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +180,11 @@ And, O best of women, I repeated those words of thine in the presence of the ble
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु बहळष्टु निट्टुसिरु बिडुत्तिद्द मत्तु पुनः पुनः रोदिसुत्तिद्द. नन्न कुशलवन्नु केळिद नंतरदल्लि अवनु ननगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विनिःश्वस्य बहुशो रुदित्वा च पुनः पुनः।  
@@ -172,6 +204,11 @@ And, O best of women, I repeated those words of thine in the presence of the ble
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“कुलस्त्रीयरु कष्टगळु बंदरू तम्मन्नु तावे रक्षिसिकॊळ्ळुत्तारॆ. निजवागियू अवरु जितस्वर्गिगळु ऎन्नुवुदरल्लि संशयवे इल्ल. पतियु इल्लदिद्दरू अवरु ऎंदू कृद्धरागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -228,6 +265,11 @@ And Vahuka is the charioteer of that king, of unsightly appearance and possessed
 And sighing frequently, and weeping again and again, he inquired about my welfare and afterwards said these words, 'Chaste women, although fallen into distress, yet protect themselves and thus certainly secure heaven. Although they may be deserted by their lords, they do not yet become angry on that account, for women that are chaste lead their lives, encased in the armour of virtuous behaviour. It behoveth her not to be angry, since he that deserted her was overwhelmed with calamity, and deprived of every bliss. A beauteous and virtuous woman should not be angry with one that was deprived by birds of his garment while striving to procure sustenance and who is being consumed with grief. Whether treated well or ill, such a wife should never indulge in ire, beholding her husband in that plight, despoiled of kingdom and destitute of prosperity, oppressed with hunger and overwhelmed with calamity.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुखदिंद प्ररिभ्रष्ठनागि विषम स्थितियल्लिद्द मूढनु अवळन्नु परित्यजिसिरबहुदु. आदरॆ अदक्कागि सिट्टिगेळुवुदु सरियल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विषमस्थेन मूढेन परिभ्रष्टसुखेन च।  
@@ -247,6 +289,11 @@ And sighing frequently, and weeping again and again, he inquired about my welfar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पक्षिगळिंद वस्त्रगळन्नु अपहरिसल्पट्टु अवन मनस्सु सुडुत्तिरुवाग अवनु बिट्टु होगिद्दुदक्कॆ आ सुंदरियु सिट्टागुवुदु सरियल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -271,6 +318,11 @@ And sighing frequently, and weeping again and again, he inquired about my welfar
 <details><summary>Ganguli</summary>
 
 Hearing these words of his, I have speedily come here.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्कृतनागिरलि अथवा असत्कृतनागिरलि, तन्न पतियु राज्यभ्रष्टनागि, संपत्तन्नु कळॆदुकॊंडुद्दुदक्कॆ आ सुंदरियु कोपिसुवुदु सरियल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -298,6 +350,11 @@ Hearing these words of his, I have speedily come here.
 Thou hast now heard all. Do what thou thinkest proper, and inform the king of it.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन आ मातुगळन्नु केळि तडमाडदे इल्लिगॆ बंदिद्देनॆ. इवुगळन्नु केळिद नीने राजनिगॆ निवेदिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा त्वरितोऽहमिहागतः।  
@@ -321,6 +378,11 @@ Thou hast now heard all. Do what thou thinkest proper, and inform the king of it
 <details><summary>Ganguli</summary>
 
 "O king, having heard these words of Parnada, Damayanti with tearful eyes came to her mother, and spake unto her in private, 'O mother, king Bhima should not, by any means, be made acquainted with my purpose.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! पर्णादन मातुगळन्नु केळि कण्णुगळल्लि कण्णीरन्नु तुंबिकॊंड दमयंतियु तायिय बळिहोगि एकांतदल्लि हेळिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -350,6 +412,13 @@ Thou hast now heard all. Do what thou thinkest proper, and inform the king of it
 In thy presence will I employ that best of Brahmanas, Sudeva! If thou desirest my welfare, act in such a way that king Bhima may not know my purpose.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अम्म! ई मातु राज भीमनिगॆ यावरीतियल्लू तिळियबारदु! निन्न सन्निधियल्लि द्विजसत्तम सुदेवनिगॆ सूचनॆगळन्नु कॊडुत्तेनॆ.
+
+नीनु ननगॆ प्रियवादुदन्नु माडलु इच्छिसिदरॆ, नन्न ई उद्देशवु नृपति भीमनिगॆ तिळियदंतॆ नोडिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयमर्थो न संवेद्यो भीमे मातः कदाचन।  
@@ -376,6 +445,11 @@ In thy presence will I employ that best of Brahmanas, Sudeva! If thou desirest m
 <details><summary>Ganguli</summary>
 
 Let Sudeva without delay go hence to the city of Ayodhya, for the purpose of bringing Nala, O mother, having performed the same auspicious rites by virtue of which he had speedily brought me into the midst of friends.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अम्म! हेगॆ सुदेवनु नन्नन्नु बंधुगळॊडनॆ कूडिसिदनो अदे मंगलकारक सुदेवनु ईगले अयोध्या नगरिगॆ होगि नलनॊंदिगॆ नन्न समागमवागुवंतॆ माडलि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -411,6 +485,11 @@ Let Sudeva without delay go hence to the city of Ayodhya, for the purpose of bri
 With these words, after Parnada had recovered from fatigue, the princess of Vidarbha worshipped him with profuse wealth and also said, 'When Nala will come here, O Brahmana, I will bestow on thee wealth in abundance again.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम पर्णादनु विश्रांतियन्नु पडॆद नंतर भामिनि वैदर्भियु अवनन्नु अतीव धनदिंद अर्चिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्रान्तं तु ततः पश्चात् पर्णादं द्विजसत्तमम् ॥ १८ ॥  
@@ -440,6 +519,11 @@ With these words, after Parnada had recovered from fatigue, the princess of Vida
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“विप्र! नलनु इल्लिगॆ बंदमेलॆ इन्नू हॆच्चिन संपत्तन्नु निनगॆ कॊडुत्तेनॆ. याकॆंदरॆ बेरॆ यारू माडलिक्कागदे इरुवुदन्नु नीनु ननगॆ माडिद्दीयॆ. द्विजोत्तम! शीघ्रदल्लिये नानु नन्न पतियन्नु सेरुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया हि मे बहु कृतं यदन्यो न करिष्यति।  
@@ -465,6 +549,11 @@ With these words, after Parnada had recovered from fatigue, the princess of Vida
 Thou hast done me the immense service which none else, indeed, can do me, for, (owing to that service of thine), O thou best of the regenerate ones, I shall speedily regain my (lost) lord.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति केळि कृतार्थनाद आ महामनस्कनु सुमंगल आशीर्वादगळिंद अवळन्नु अर्चिसि तन्न मनॆगॆ तॆरळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्तोऽथाश्वास्य आशीर्वादैः सुमङ्गलैः।  
@@ -488,6 +577,11 @@ Thou hast done me the immense service which none else, indeed, can do me, for, (
 <details><summary>Ganguli</summary>
 
 And thus addressed by Damayanti, that high-minded Brahmana comforted her, uttering benedictory words of auspicious import, and then went home, regarding his mission to have been successful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! नंतर दमयंतियु आ विप्रनन्नु (सुदेवनन्नु) पुनः करॆयिसि तायिय सन्निधियल्लि शोकसमन्वितळागि हेळिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -521,6 +615,11 @@ And thus addressed by Damayanti, that high-minded Brahmana comforted her, utteri
 And after he had gone away, Damayanti oppressed with grief and distress, calling Sudeva, addressed him, O Yudhishthira, in the presence of her mother, saying, 'O Sudeva, go thou to the city of Ayodhya, straight as a bird, and tell king Rituparna living there, these words: 'Bhima's daughter, Damayanti will hold another Swayamvara. All the kings and princes are going thither. Calculating the time, I find that the ceremony will take place tomorrow. O represser of foes, if it is possible for thee, go thither without delay. Tomorrow, after the sun hath risen, she will choose a second husband, as she doth not know whether the heroic Nala liveth or not. And addressed by her, O monarch thus, Sudeva set out.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“सुदेव! अयोध्यावासि नृप ऋतुपर्णनल्लि होगि हेळु: “भैमि दमयंतियु अन्य पतियन्नु बयसि पुनः इंदु स्वयंवरवन्नु इट्टुकॊंडिद्दाळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गत्वा सुदेव नगरीमयोध्यावासिनं नृपम्।  
@@ -540,6 +639,11 @@ And after he had gone away, Damayanti oppressed with grief and distress, calling
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल राजरू राजपुत्ररू अल्लिगॆ होगुत्तिद्दारॆ. काल गणितद प्रकार अदु नाळॆये नडॆयुत्तिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -592,6 +696,11 @@ And after he had gone away, Damayanti oppressed with grief and distress, calling
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! साध्यविद्दरॆ शीघ्रदल्लिये हॊरडु. सूर्योदयदल्लिये अवळु ऎरडनॆय पतियन्नु वरिसुत्ताळॆ. आ वीर नलनु जीवंतनिद्दानो मृतनागिद्दानो तिळियदु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूर्योदये द्वितीयं सा भर्तारं वरयिष्यति।  
@@ -623,6 +732,11 @@ And after he had gone away, Damayanti oppressed with grief and distress, calling
 And he said unto Rituparna, all that he had been directed to say.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज! नंतर ब्राह्मण सुदेवनु महाराज ऋतुपर्णनल्लिगॆ होगि अवळु हेळिकॊट्ट हागॆये हेळिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तया यथोक्तो वै गत्वा राजानमब्रवीत्।  
@@ -632,6 +746,11 @@ And he said unto Rituparna, all that he had been directed to say.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज! दमयन्तीके इस प्रकार बतानेपर सुदेव ब्राह्मणने राजा ऋतुपर्णके पास जाकर वही बात कही॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि नलोपाख्यानदल्लि दमयंती पुनःस्वयंवर कथन ऎन्नुव अरवत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -15,6 +15,11 @@ title_full = "037 नारदजीसे धृतराष्ट्र आद
 
 नारदजीसे धृतराष्ट्र आदिके दावानलमें दग्ध हो जानेका हाल जानकर युधिष्ठिर आदिका शोक करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+हस्तिनापुरक्क नारदन आगमन; युधिष्ठिरनु धृतराष्ट्रादिगळ कुरितु अवनल्लि प्रश्निसिदुदु (1-8). धृतराष्ट्र-गांधारी-कुंतियरु दावाग्नियल्लि सुट्टुहोदुदन्नु नारदनु तिळिसुवुदु (9-38). युधिष्ठिरादिगळ शोक (39-44).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -37,6 +42,11 @@ title_full = "037 नारदजीसे धृतराष्ट्र आद
 "Narada said, 'I have not seen thee for a long while.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पांडवरु हिंदिरुगि ऎरडु वर्षगळादनंतर देवर्षि नारदनु राज युधिष्ठिरनल्लिगॆ आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विवर्षोपनिवृत्तेषु पाण्डवेषु यदृच्छया ।  
@@ -57,6 +67,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहु कुरुराज युधिष्ठिरनु अवनन्नु अर्चिसिदनु. विश्रमिसिकॊंडु आसनदल्लि कुळितिद्द नारदनिगॆ वाग्मिश्रेष्ठ युधिष्ठिरनु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमभ्यर्च्य महाबाहुः कुरुराजो युधिष्ठिरः।  
@@ -76,6 +91,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“विप्र! बहुदिनगळ नंतर निम्म आगमनवन्नु नानु काणुत्तिद्देनॆ. नीवु कुशलरागिद्दीरि ताने? ऎल्लवू शुभवागिदॆयल्लवे? इल्लि बरुव मॊदलु याव प्रदेशगळन्नु नोडिद्दिरि? निमगॆ नानु याव कार्यवन्नु माडलि? द्विजमुख्य! अदन्नु हेळि. एकॆंदरॆ नीवु नमगॆ अत्यंत प्रियराद अतिथिगळु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +152,11 @@ Hence it is that I have come to thee from my ascetic retreat.
 I have seen many sacred waters, and the sacred stream Ganga also, O king.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “राजन्! निन्नन्नु नोडि बहळ समयवायितॆंदे तपोवनदिंद नानु बंदॆनु. नृप! बरुवाग तीर्थगळन्नू गंगॆयन्नू नोडिदॆनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिरदृष्टोऽसि मेत्येवमागतोऽहं तपोवनात् ।  
@@ -162,6 +187,11 @@ _नारदजीने कहा—_ नरेश्वर! बहुत द�
 "Yudhishthira said, 'People dwelling on the banks of Ganga report that the high-souled Dhritarashtra is practising the austerest of penances. Hast thou seen him there?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: "गंगातीर निवासि पुरुषरु महात्म धृतराष्ट्रनु अल्लि परम तपस्सिनल्लि निरतनागिरुवनॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वदन्ति पुरुषा मेऽद्य गङ्गातीरनिवासिनः।  
@@ -187,6 +217,11 @@ _युधिष्ठिर बोले—_ भगवान्! गङ्ग�
 Is that perpetuator of Kuru's race in peace? Are Gandhari and Pritha, and the Suta's son Sanjaya also, in peace? How, indeed, is it faring with that royal sire of mine?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीवेनादरू अल्लि आ कुरूद्वहनन्नु कंडिरे? धृतराष्ट्र, गांधारी, पृथॆ, मत्तु सूतपुत्र संजयरु कुशलरागिरुवरे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि दृष्टस्त्वया तत्र कुशली स कुरूद्वहः।  
@@ -206,6 +241,11 @@ Is that perpetuator of Kuru's race in peace? Are Gandhari and Pritha, and the Su
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन्! इंदु नन्न तंदॆ आ पार्थिवनु हेगिद्दानॆ? नीवु आ नृपनन्नु कंडिद्दरॆ अवन कुरितु केळलु बयसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -239,6 +279,11 @@ I desire to hear this, O holy one, if thou hast seen the king (and knowest of hi
 "Narada said, 'Listen, O king, with calmness to me as I tell thee what I have heard and seen in that ascetic retreat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: "महाराज! आ तपोवनदल्लि नानु नोडिदुदन्नु मत्तु केळिदुदन्नु ऎल्लवन्नू यथावत्तागि स्थिरचित्तनागि केळु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थिरीभूय महाराज शृणु वृत्तं यथातथम्।  
@@ -266,6 +311,11 @@ _नारदजीने कहा—_ महाराज! मैंने उ�
 After thy return from Kurukshetra, O delighter of the Kurus, thy sire, O king, proceeded towards Gangadwara. That intelligent monarch took with him his (sacred) fire, Gandhari and his daughter-in-law Kunti, as also Sanjaya of the Suta caste, and all the Yajakas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! नीवु वनवासदिंद हिंदिरुगिद नंतर निन्न तंदॆ धीमान् नृपनु गंधारी, तम्मन पत्नि कुंति, सूत संजय, याजकरु मत्तु अग्निहोत्रगळॊंदिगॆ कुरुक्षेत्रदिंद गंगाद्वारक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वनवासनिवृत्तेषु भवत्सु कुरुनन्दन ।  
@@ -287,6 +337,11 @@ After thy return from Kurukshetra, O delighter of the Kurus, thy sire, O king, p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि तपोधन मुनियाद निन्न तंदॆयु मरद चूरुगळन्नु बायियल्लिट्टुकॊंडु गाळियन्ने आहारवन्नागि सेविसुत्ता तीव्रवाद तपस्सन्नु आचरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -311,6 +366,11 @@ After thy return from Kurukshetra, O delighter of the Kurus, thy sire, O king, p
 <details><summary>Ganguli</summary>
 
 Possessed of wealth of penances, thy sire set himself to the practice of severe austerities. He held pebbles of stone in his mouth and had air alone for his subsistence, and abstained altogether from speech. Engaged in severe penances, he was worshipped by all the ascetics in the woods. In six months the king was reduced only to a skeleton.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चर्म मत्तु मूळॆगळु मात्र उळिदिद्द आ महातपस्वि नृपनु वनदल्लि सर्व मुनिगळिंदलू गौरविसल्पट्टिद्दनु. हागॆ आरु तिंगळुगळु कळॆदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -338,6 +398,11 @@ Possessed of wealth of penances, thy sire set himself to the practice of severe 
 Gandhari subsisted on water alone, while Kunti took a little every sixth day. The sacred fire, O monarch, (belonging to the Kuru king) was duly worshipped by the sacrificing assistants that were with him, with libations of clarified butter poured on it. They did this whether the king saw the rite or not. The king had no fixed habitation. He became a wanderer through those woods. The two queens, as also Sanjaya, followed him. Sanjaya acted as the guide on even and uneven land. The faultless Pritha, O king, became the eye of Gandhari.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! गांधारियु नीरन्नु मात्र सेविसुत्तिद्दळु. कुंतियु तिंगळिगॊम्मॆ आहारवन्नु तॆगॆदुकॊळ्ळुत्तिद्दळु. संजयनु आरुहॊत्तिगॊम्मॆ (प्रति ऎरडनॆय रात्रिगॊम्मॆ) आहार सेवनॆ माडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गान्धारी तु जलाहारी कुन्ती मासोपवासिनी।  
@@ -357,6 +422,11 @@ Gandhari subsisted on water alone, while Kunti took a little every sixth day. Th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! याजकरु अग्नियल्लि विधिवत्तागि होममाडुत्तिद्दरु. नृप धृतराष्ट्रनु आ वनदल्लि कॆलवॊम्मॆ काणिसिकॊळ्ळुत्तिद्दनु. इन्नु कॆलवॊम्मॆ अदृश्यनागिबिडुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -378,6 +448,11 @@ Gandhari subsisted on water alone, while Kunti took a little every sixth day. Th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नॆलॆयिल्लदे आ राजनु वनदल्लि सुत्ताडुत्तिद्दनु. आ देवियरिब्बरू संजयनॊंदिगॆ अवनन्ने अनुसरिसि होगुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिकेतोऽथ राजा स बभूव वनगोचरः।  
@@ -397,6 +472,11 @@ Gandhari subsisted on water alone, while Kunti took a little every sixth day. Th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हळ्ळतिट्टुगळल्लि संजयनु नृपतियन्नु कॊंडॊय्युत्तिद्दनु. राजन्! अनिंदितॆ पृथॆयु गांधारिय कण्णागिद्दळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -423,6 +503,11 @@ Gandhari subsisted on water alone, while Kunti took a little every sixth day. Th
 One day, that best of kings proceeded to a spot on the margin of Ganga. He then bathed in the sacred stream and finishing his ablutions turned his face towards his retreat. The wind rose high. A fierce forest-conflagration set in.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंगातीरदल्लिरुवाग ऒम्मॆ आ धीमान् नृपसत्तमनु गंगॆयल्लि मिंदु आश्रमद कडॆ होगुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कदाचिद् गङ्गायाः कच्छे स नृपसत्तमः।  
@@ -442,6 +527,11 @@ One day, that best of kings proceeded to a spot on the margin of Ganga. He then 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग भिरुगाळियु बीसि महा काड्गिच्चु हत्तिकॊंडितु. अदु वनदल्लिद्द ऎल्लवन्नू सुट्टु भस्ममाडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -466,6 +556,11 @@ One day, that best of kings proceeded to a spot on the margin of Ganga. He then 
 <details><summary>Ganguli</summary>
 
 It began to burn that forest all around.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ दावाग्नियु वनदल्लिद्द मृगसमूहगळन्नू, सर्पगळन्नू भस्ममाडितु. आनॆगळ हिंडुगळु नीरिनल्लि आश्रयवन्नु पडॆयुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -494,6 +589,11 @@ It began to burn that forest all around.
 When the herds of animals were being burnt all around, as also the snakes that inhabited that region, herds of wild boars began to take themselves to the nearest marshes and waters. When that forest was thus afflicted on all sides and such distress came upon all the living creatures residing there, the king, who had taken no food, was incapable of moving or exerting himself at all. Thy two mothers also, exceedingly emaciated, were unable to move.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वनवु हत्तिकॊंडु उरियुत्तिरुव आ महा संकटवादाग निराहारियागिद्द राजन प्राणशक्तियु कुंदिहोगिद्दु एनन्नू माडलिक्कागदे होदनु. तुंबा कृशरागिद्द निन्न इब्बरु तायंदिरु कूड आ दावाग्नियिंद तप्पिसिकॊंडु होगलु असमर्थरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समाविद्धे वने तस्मिन् प्राप्ते व्यसन उत्तमे।  
@@ -518,6 +618,11 @@ When the herds of animals were being burnt all around, as also the snakes that i
 <details><summary>Ganguli</summary>
 
 The king, seeing the conflagration approach him from all sides, addressed the Suta Sanjaya, that foremost of skilful charioteers, saying,--'Go, O Sanjaya, to such a place where the fire may not burn thee. As regards ourselves, we shall suffer our bodies to be destroyed by this fire and attain to the highest goal.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! बॆंकियु तन्न हत्तिर बरुत्तिरुवुदन्नु कंडु नृपतियु सूत संजयनिगॆ इंतॆंदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -545,6 +650,11 @@ The king, seeing the conflagration approach him from all sides, addressed the Su
 Unto him, Sanjaya, that foremost of speakers, said,--'O king, this death, brought on by a fire that is not sacred, will prove calamitous to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+"संजय! होगु! अग्नियु निन्नन्नु सुडदिरुवल्लिगॆ ऎल्लियादरू होगु! नावु इल्लि अग्नियल्लि सेरि परम गतियन्नु सेरुत्तेवॆ!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छ संजय यत्राग्निर्न त्वां दहति कर्हिचित् ॥ २३ ॥  
@@ -565,6 +675,11 @@ Unto him, Sanjaya, that foremost of speakers, said,--'O king, this death, brough
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अत्यंत उद्विग्ननागिद्द मातुगारररल्लि श्रेष्ठ संजयनु अवनिगॆ उत्तरिसिदनु: "राजन्! वृथा अग्नियल्लि सुट्टु मृत्युवन्नु पडॆयुवुदु निनगॆ अनिष्टवादुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -592,6 +707,13 @@ Unto him, Sanjaya, that foremost of speakers, said,--'O king, this death, brough
 I do not, however, see any means by which thou canst escape from this conflagration. That which should next be done should be indicated by thee.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अग्नियिंद तप्पिसिकॊळ्ळुव याव उपायवन्नू काणुत्तिल्ल. मुंदॆ एनन्नु माडबेकॆंदु नीनु हेळबेकु!"
+
+संजयनु हीगॆ हेळलु राजनु पुनः हेळिदनु: "स्व-इच्छॆयिंदले मनॆयिंद हॊरहॊरट नमगॆ ई मृत्युवु अनिष्टवॆनिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदत्रानन्तरं कार्यं तद् भवान् वक्तुमर्हति।  
@@ -616,6 +738,11 @@ I do not, however, see any means by which thou canst escape from this conflagrat
 <details><summary>Ganguli</summary>
 
 Thus addressed by Sanjaya the king once more said,--'This death cannot be calamitous to us, for we have left our home of our own accord. Water, fire, wind, and abstention from food, (as means of death), are laudable for ascetics.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जल-अग्नि-वायु अथवा उपवास इवु तापसिगळिगॆ प्रशस्तवादवुगळु. आदुदरिंद संजय नीनु हॊरटुहोगु! तडमाडबेड!"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -646,6 +773,11 @@ Do thou, therefore, leave us, O Sanjaya, without any delay. Having said these wo
 Facing the east, he sat down, with Gandhari and Kunti.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनिगॆ हीगॆ हेळि राजनु मनस्सन्नु एकाग्रगॊळिसि कुंति मत्तु गांधारियरॊडनॆ पूर्वाभिमुखवागि कुळितुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा संजयं राजा समाधाय मनस्तथा ॥ २८ ॥  
@@ -669,6 +801,11 @@ Facing the east, he sat down, with Gandhari and Kunti.
 <details><summary>Ganguli</summary>
 
 Beholding him in that attitude, Sanjaya walked round him. Endued with intelligence, Sanjaya said,--'Do thou concentrate thy soul, O puissant one.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदन्नु नोडि मेधावी संजयनु अवरिगॆ प्रदक्षिणॆ माडि "प्रभो! मनस्सन्नु आत्मनल्लि संयोजिसु!" ऎंदु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -696,6 +833,11 @@ Beholding him in that attitude, Sanjaya walked round him. Endued with intelligen
 The son of a Rishi, and himself possessed of great wisdom, the king acted as he was told. Restraining all the senses, he remained like a post of wood.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन मातिनंतॆ ऋषिपुत्र मनीषी राजा धृतराष्ट्रनु इंद्रियगळन्नु निरोधिसि मनस्सन्नु आत्मनल्लि लीनगॊळिसि कट्टिगॆयंतॆ निश्चेष्टनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिपुत्रो मनीषी स राजा चक्रेऽस्य तद् वचः ॥ ३० ॥  
@@ -720,6 +862,13 @@ The son of a Rishi, and himself possessed of great wisdom, the king acted as he 
 <details><summary>Ganguli</summary>
 
 The highly blessed Gandhari, and thy mother Pritha too, remained in the same attitude. Then thy royal sire was overtaken by the forest-conflagration. Sanjaya, his minister, succeeded in escaping from that conflagration.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाभागॆ गांधारि, निन्न जननि पृथॆ मत्तु निन्न तंदॆ राजनू कूड दावाग्नियल्लि ऒंदादरु.
+
+महामात्र संजयनादरो दावाग्नियिंद तप्पिसिकॊंडनु. तापसरिंद सुत्तुवरॆदु कुळितिद्द अवनन्नु नानु गंगाकूलदल्लि नोडिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -749,6 +898,11 @@ The highly blessed Gandhari, and thy mother Pritha too, remained in the same att
 I saw him on the banks of Ganga in the midst of ascetics. Endued with great energy and great intelligence, he bade them farewell and then started for the mountains of Himavat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तेजस्वि सूत संजयनु इवॆल्लवन्नू अवरिगॆ तिळिसि हेळि हिमवत्पर्वतक्कॆ हॊरटुहोदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गङ्गाकूले मया दृष्टस्तापसैः परिवारितः।  
@@ -773,6 +927,11 @@ I saw him on the banks of Ganga in the midst of ascetics. Endued with great ener
 <details><summary>Ganguli</summary>
 
 Even thus the high-souled Kuru king met with his death, and it was even thus that Gandhari and Kunti, thy two mothers, also met with death, O monarch.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! हीगॆ महामनस्वि कुरुराज, गांधारी मत्तु निन्न जननि पृथॆयरु निधनहॊंदिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -800,6 +959,11 @@ Even thus the high-souled Kuru king met with his death, and it was even thus tha
 In course of my wanderings at will, I saw the bodies of that king and those two queens, O Bharata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! नानु अरण्यदल्लि संचरिसुत्तिरुवाग आकस्मिकवागि राजन मत्तु आ इब्बरु देवियर कळेबरगळन्नु नोडिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदृच्छयानुव्रजता मया राज्ञः कलेवरम् ॥ ३५ ॥  
@@ -819,6 +983,11 @@ In course of my wanderings at will, I saw the bodies of that king and those two 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ तपोवनदल्लिद्द तपोधनरु अल्लिगॆ आगमिसिदरु. राजन कुरितु केळिद आ निष्ठावंतरु अवन मरणद कुरितु शोकिसलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -845,6 +1014,11 @@ In course of my wanderings at will, I saw the bodies of that king and those two 
 Many ascetics came to that retreat, having heard of the end of king Dhritarashtra. They did not at all grieve for that end of theirs. There, O best of men, I heard all the details of how the king and the two queens, O son of Pandu, had been burnt. O king of kings, thou shouldst not grieve for him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषसत्तम! पांडव! अल्लिये नानु राज मत्तु इब्बरु देवियर कुरितु ऎल्लवन्नू केळिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राश्रौषमहं सर्वमेतत् पुरुषसत्तम ॥ ३७ ॥  
@@ -868,6 +1042,11 @@ Many ascetics came to that retreat, having heard of the end of king Dhritarashtr
 <details><summary>Ganguli</summary>
 
 The monarch, of his own will, as also Gandhari and thy mother, obtained that contact with fire.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! आ राज, गांधारी मत्तु निन्न जननियरु स्वयं तावे अग्नियल्लि सेरिकॊंडिदुदरिंद अवर कुरितु नीनु शोकिसबारदु.""
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -900,6 +1079,11 @@ The monarch, of his own will, as also Gandhari and thy mother, obtained that con
 "Vaisampayana continued,--'Hearing of the exit of Dhritarashtra from this world, the high-souled Pandavas all gave way to great grief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: "धृतराष्ट्रन निर्याणद कुरितु केळि आ ऎल्ल महात्म पांडवरिगू महाशोकवुंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा च सर्वेषां पाण्डवानां महात्मनाम् ॥ ३९ ॥  
@@ -925,6 +1109,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Loud sounds or wailing were heard within the inner apartments of the palace. The citizens also, hearing of the end of the old king, uttered loud lamentations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! राजन मरणवार्तॆयन्नु केळि अंतःपुरदल्लि मत्तु पौरजनरल्लि महा आर्तनादवुंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तःपुराणां च तदा महानार्तस्वरोऽभवत् ॥ ४० ॥  
@@ -948,6 +1137,11 @@ Loud sounds or wailing were heard within the inner apartments of the palace. The
 <details><summary>Ganguli</summary>
 
 'O fie! cried king Yudhishthira in great agony, raising his arms aloft. Thinking of his mother, he wept like a child.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अत्यंत दुःखितनाद राजा युधिष्ठिरनु तन्न तायियन्नु स्मरिसिकॊंडु बाहुगळॆरडन्नू मेलक्कॆत्ति "अय्यो! ननगॆ धिक्कारविरलि!" ऎंदु कूगिकॊळ्ळुत्ता रोदिसिदनु. भीमसेनने मॊदलाद ऎल्ल सहोदररू रोदिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -976,6 +1170,11 @@ Loud sounds or wailing were heard within the inner apartments of the palace. The
 All his brothers too, headed by Bhimasena, did the same.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! पृथॆयु मरणहॊंदिदन्नु केळि अंतःपुरदल्लियू महा रोदनवु केळिबंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनपुरोगाश्च भ्रातरः सर्व एव ते ॥ ४२ ॥  
@@ -1002,6 +1201,11 @@ All his brothers too, headed by Bhimasena, did the same.
 Hearing that Pritha had met with such a fate, the ladies of the royal household tittered loud lamentations of grief. All the people grieved upon hearing that the old king, who had become childless, had been burnt to death and that the helpless Gandhari too had shared his fate. When those sounds of wailing ceased for a while, king Yudhishthira the just, stopping his tears by summoning all his patience, said these words."'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्ररन्नु कळॆदुकॊंड वृद्ध नराधिप मत्तु तपस्विनी गांधारिय कुरितु ऎल्लरू शोकिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं च वृद्धं तथा दग्धं हतपुत्रं नराधिपम्।  
@@ -1022,6 +1226,11 @@ Hearing that Pritha had met with such a fate, the ladies of the royal household 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! स्वल्प हॊत्तु कळॆदनंतर शोकशब्धवु कडिमॆयागलु धर्मराजनु धैर्यदिंद कण्णीरन्नु तडॆहिडिदु ई रीति हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्नुपरते शब्दे मुहूर्तादिव भारत।  
@@ -1031,6 +1240,11 @@ Hearing that Pritha had met with such a fate, the ladies of the royal household 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतनन्दन! दो घड़ी बाद जब रोने-धोनेकी आवाज बंद हुई, तब धर्मराज युधिष्ठिर धैर्यपूर्वक अपने आँसू पोंछकर नारदजीसे इस प्रकार कहने लगे॥४५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि आश्रमवासिकपर्वदल्लि नारदागमनपर्वदल्लि दावाग्निना धृतराष्ट्रादिदाह ऎन्नुव नल्वत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,16 @@ title_full = "135 कर्दमिलक्षेत्र आदि तीर
 
 कर्दमिलक्षेत्र आदि तीर्थोंकी महिमा, रैभ्य एवं भरद्वाजपुत्र यवक्रीत मुनिकी कथा तथा ऋषियोंका अनिष्ट करनेके कारण मेधावीकी मृत्यु
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सॊक्किनिंद विनाशहॊंदुत्तीयॆ ऎंदू रैभ्य मत्तु अवन मक्कळन्नु मीरिसलु प्रयत्नपडबेडवॆंदु भरद्वाजनु मगनिगॆ हेळुवुदु; यवक्रियु ऒप्पिकॊळ्ळुवुदु (1-18).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+रैभ्य मत्तु यवक्रीतन कथॆयन्नु लोमशनु प्रारंभिसिदुदु (1-11). भरद्वाज-रैभ्यर गॆळॆतन; अरावसु-परावसुवॆन्नुव इब्बरु रैभ्यन मक्कळु; भरद्वाजन मग यवक्रि (12-13). तन्न तंदॆयन्नु बिट्टु रैभ्य मत्तु अवन मक्कळन्नु जनरु गौरविसुवुदन्नु नोडि असूयॆगॊंड यवक्रियु वेदवन्नु नेरवागि तिळिदुकॊळ्ळलु घोर तपस्सन्नाचरिसुवुदु (14-16). इंद्रनु अवन तपस्सन्नु निल्लिसलु प्रयत्निसुवुदु (17-40). तंदॆ मत्तु मगनिगॆ वेदगळु प्रकटितवागुवंतॆ इंद्रनु यवक्रिगॆ वरवन्नु नीडुवुदु (41-42).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +42,11 @@ title_full = "135 कर्दमिलक्षेत्र आदि तीर
 <details><summary>Ganguli</summary>
 
 "Lomasa said, 'Here, O king, is visible the river Samanga, whose former name was Madhuvila, and yonder is the spot named Kardamila, the bathing place of Bharata.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “राजन्! इल्लि काणुत्तिरुवुदु मधुविल संगम. भारत! इदु कर्दमिल ऎंब हॆसरिन स्नानघट्ट.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +84,11 @@ _लोमशजी कहते हैं—_ राजन्! यह मधु
 The lord of Sachi, when fallen into misery in consequence of having slain Vritra, became freed from his sin, by performing his ablutions in this Samanga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृत्रनन्नु संहरिसिद शचीपतियु अलक्ष्मियन्नु पडॆदाग समंगदल्लि स्नानमाडि सर्व पापगळिंद बिडुगडॆ हॊंदिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलक्ष्म्या किल संयुक्तो वृत्रं हत्वा शचीपतिः।  
@@ -92,6 +112,11 @@ The lord of Sachi, when fallen into misery in consequence of having slain Vritra
 <details><summary>Ganguli</summary>
 
 Here, O bull among men, is the spot where the Mainaka mountain hath sunk into the interior of the earth; and it is hence called Vinasana. For obtaining sons, here Aditi in days of yore had cooked that celebrated food, (presided over by the Supreme Being).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरर्षभ! इल्लिये मैनाक पर्वतवु भूमिय कुक्षदल्लि मरॆयायितु मत्तु मक्कळन्नु पडॆयलु अदितियु हिंदॆ इल्लि अडुगॆ माडिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -126,6 +151,11 @@ Here, O bull among men, is the spot where the Mainaka mountain hath sunk into th
 O ye bulls among men, ascended this lofty mountain and put an end to your inglorious misery unworthy to be uttered.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! ई पर्वतराजनन्नु एरि कूडले अयशस्कर, अवाचनीय अलक्ष्मियन्नु दूरविडबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एनं पर्वतराजानमारुह्य भरतर्षभाः ।  
@@ -156,6 +186,11 @@ O ye bulls among men, ascended this lofty mountain and put an end to your inglor
 Here, O king, before thee is the Kanakhala range, the favourite resort of sages. 'And yonder is the mighty river Ganga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इवुगळु ऋषिगळिगॆ प्रियवाद कनखल पर्वतगळु. युधिष्ठिर! इल्लि महानदि गंगॆयु काणुत्ताळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते कनखला राजन्नृषीणां दयिता नगाः।  
@@ -179,6 +214,11 @@ Here, O king, before thee is the Kanakhala range, the favourite resort of sages.
 <details><summary>Ganguli</summary>
 
 Here, in ancient times, the holy sage Sanatkumara attained ascetic success. O scion of the Ajamidha race, by performing thy ablutions here in this river, thou wilt be freed from all thy sins.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लि भगवान् सनत्कुमारनु परम सिद्धियन्नु हॊंदिदनु. अजमीड! इल्लि स्नानमाडुवुदरिंद नीनु सर्वपापगळिंद मुक्तनागुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -206,6 +246,11 @@ Here, in ancient times, the holy sage Sanatkumara attained ascetic success. O sc
 O son of Kunti, do thou together with thy ministers, touch (the waters) of this lake called Punya, and this mountain Bhrigutunga and also (the water of) these two rivers, called Tushniganga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! पुण्या ऎन्नुव ई नीरिन सरोवर, भृगुतुंग पर्वत मत्तु गंगॆय नीरन्नु अमात्यरॊंदिगॆ मुट्टु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपां ह्रदं च पुण्याख्यं भृगुतुङ्गं च पर्वतम्।  
@@ -231,6 +276,11 @@ O son of Kunti, do thou together with thy ministers, touch (the waters) of this 
 Here, O Kunti's son, appeareth the hermitage of the sage Sthulasiras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! अल्लि काणिसुवुदु स्थूलशिरसुविन रमणीय आश्रम. इल्लि अहंकार मत्तु सिट्टन्नु बिट्टुबिडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्रमः स्थूलशिरसो रमणीयः प्रकाशते।  
@@ -250,6 +300,11 @@ Here, O Kunti's son, appeareth the hermitage of the sage Sthulasiras.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवेय! इल्लि काणिसुवुदु श्रीमान् रैभ्यन आश्रम. इल्लि भारद्वाज कवि यवक्रीतनु नाशहॊंदिदनु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -288,6 +343,11 @@ Resign here thy anger and sense of self-importance. There, O son of Pandu, is se
 "Yudhishthira said, 'How did the mighty sage, Yavakri, son of the ascetic Bharadwaja, acquire profundity in the Vedas? And how also did he perish?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “प्रतापवान् ऋषि भरद्वाजनु याव गुणगळन्नु हॊंदिद्दनु मत्तु ऋषिपुत्र यवक्रीतनु याव कारणक्कागि नाशहॊंदिदनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं युक्तोऽभवदृषिर्भरद्वाजः प्रतापवान् ।  
@@ -311,6 +371,11 @@ _युधिष्ठिरने पूछा—_ ब्रह्मन्! �
 <details><summary>Ganguli</summary>
 
 I am anxious to hear all this, just as it happened.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमश! इवॆल्लवन्नू नडॆदंतॆ केळ बयसुत्तेनॆ. देवतॆगळंतिरुववर कर्मगळ कीर्तनॆयन्नु केळलु ननगॆ संतोषवागुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -345,6 +410,11 @@ I take delight in listening to the narration of the deeds of god-like men.'"
 "Lomasa said, 'Bharadwaja and Raivya were two friends. And they dwelt here, ever taking the greatest pleasure in each other's company.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “भरद्वाज मत्तु रैभ्यरिब्बरू स्नेहितरागिद्दरु. परस्पररन्नु प्रीतिसि अवरु ई वनांतरदल्लि ऒट्टिगे वासिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भरद्वाजश्च रैभ्यश्च सखायौ सम्बभूवतुः।  
@@ -370,6 +440,11 @@ _लोमशजीने कहा—_ राजन्! भरद्वाज �
 Now, Raivya had two sons, named Arvavasu and Paravasu. And, Bharadwaja, O Bharata's son, had an only son, named Yavakri. Raivya and his two sons were versed in the Vedas, while Bharadwaja practised asceticism.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रैभ्यनिगॆ अरावसु मत्तु परावसु ऎंब इब्बरु मक्कळिद्दरु. भारत! भरद्वाजनिगॆ यवक्री ऎन्नुव मगनिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रैभ्यस्य तु सुतावास्तामर्वावसुपरावसू ।  
@@ -393,6 +468,11 @@ Now, Raivya had two sons, named Arvavasu and Paravasu. And, Bharadwaja, O Bharat
 <details><summary>Ganguli</summary>
 
 But, O son of Bharata, from their boyhood, the friendship subsisting between those two was unequalled.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रैभ्य मत्तु अवन मक्कळु विद्वांसरागिद्दरु मत्तु इन्नॊब्बनु तपस्वियागिद्दनु. भारत! आदरू बाल्यदिंदलू बॆळॆदिद्द अवर प्रीतियु अतुल्यवागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -423,6 +503,11 @@ But, O son of Bharata, from their boyhood, the friendship subsisting between tho
 <details><summary>Ganguli</summary>
 
 O sinless one, the highspirited Yavakri finding that his father, who practised asceticism, was slighted by the Brahmanas, while Raivya with his sons was greatly respected by them, was overwhelmed with sorrow, and became sore aggrieved.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! तपस्वियाद तन्न तंदॆयन्नु विप्ररु पुरस्करिसलिल्ल मत्तु रैभ्य मत्तु अवन मक्कळन्नु सत्करिसुत्तिद्दरु ऎन्नुवुदन्नु यवक्रियु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -456,6 +541,11 @@ O sinless one, the highspirited Yavakri finding that his father, who practised a
 Thereupon, O son of Pandu, he entered upon severe austerities, for (obtaining) a knowledge of the Vedas. And he exposed his body to a flaming fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! आ तेजस्वियु परितपिसिदनु मत्तु कोपक्कॆ सिलुकि वेदवन्नु तिळिदुकॊळ्ळलु घोरवाद तपस्सन्नु तपिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्यतप्यत तेजस्वी मन्युनाभिपरिप्लुतः ।  
@@ -479,6 +569,11 @@ Thereupon, O son of Pandu, he entered upon severe austerities, for (obtaining) a
 <details><summary>Ganguli</summary>
 
 By thus practising the most rigid austerities, he caused anxiety in the mind of Indra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चॆन्नागि समित्तुगळिरुव महा अग्नियल्लि तन्न शरीरवन्नु सुडुत्तिद्दनु. इंद्रनु आ महातपस्सिन कुरितु तिळिदु संतापगॊंडनु. युधिष्ठिर! आग इंद्रनु यवक्रीतन बळिबंदु “याव कारणक्कागि नीनु ई उत्तम तपस्सन्नु तपिसुत्तिद्दीयॆ?” ऎंदु केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -531,6 +626,11 @@ Then Indra, O Yudhishthira, went to him and addressed him saying, 'Wherefore, O 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यवक्रियु हेळिदनु: “सुरगणार्चित! द्विजरु कलितु पडॆयुव वेदगळु ननगॆ काणिसिकॊळ्ळलि ऎंदु नानु ई परम तपस्सन्नु तपिसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विजानामनधीता वै वेदाः सुरगणार्चित।  
@@ -554,6 +654,11 @@ _यवक्रीतने कहा—_ देववृन्दपूजि�
 <details><summary>Ganguli</summary>
 
 O conqueror of Paka, these endeavours of mine have been for Vedic lore. O Kausika, by the force of my asceticism. I purpose to obtain all sorts of knowledge.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पाकशासन! कौशिक! स्वाध्यायक्कागि नानु इदन्नु कैगॊंडिद्देनॆ. ई तपस्सिनिंद सर्व ज्ञानगळन्नु तिळिय बयसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -586,6 +691,11 @@ O conqueror of Paka, these endeavours of mine have been for Vedic lore. O Kausik
 O lord, a knowledge of the Vedas as learnt through teachers, is acquired in a long time. Therefore, (with the view of attaining in short time a proficiency in the Vedas), I have put forth these high endeavours.' Indra said, 'O Brahmana sage, the way that thou hast adopted is not the proper way.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! गुरुमुखदिंद वेदवन्नु पडॆयलु बहळष्टु समय बेकागुत्तदॆ. आदुदरिंद अदन्नु ईगले पडॆयलु ई परम यत्नदल्लि तॊडगिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालेन महता वेदाः शक्या गुरुमुखाद् विभो।  
@@ -614,6 +724,11 @@ O lord, a knowledge of the Vedas as learnt through teachers, is acquired in a lo
 <details><summary>Ganguli</summary>
 
 What for, O Brahamana, wilt thou destroy thyself? Go and learn from the lips of a preceptor.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “विप्रर्षे! नीनु होगलु इच्छिसुव मार्गवु सरियाद मार्गवल्ल! विप्र! ई विधानवु निन्न कार्यक्कॆ बरुवुदिल्ल. होगु! गुरुमुखदिंद तिळिदुकॊ!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -651,6 +766,11 @@ _इन्द्र बोले—_ विप्रर्षे! तुम ज�
 "Lomasa said, 'O son of Bharata, having said this, Sakra went away, and Yavakri of immeasurable energy, once more directed his attention to asceticism.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “भारत! हीगॆ हेळि इंद्रनु हॊरटुहोदनु. अमितविक्रमि यवक्रियादरो तन्न तपस्सिन प्रयत्नवन्नु मुंदुवरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा गतः शक्रो यवक्रीरपि भारत।  
@@ -676,6 +796,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! ऐ�
 O king, we have heard that carrying on severe austerities he again greatly agitated Indra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ महातपस्विय घोर तपस्सिन उरियिंद देवेंद्रनु तुंबा कष्टक्कॊळगादनु ऎंदु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घोरेण तपसा राजंस्तप्यमानो महत् तपः।  
@@ -697,6 +822,13 @@ O king, we have heard that carrying on severe austerities he again greatly agita
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुनः मत्तॊम्मॆ इंद्रनु तीव्रवाद तपस्सिनिंद सुडुत्तिरुव आ महामुनिय बळिबंदु अवनन्नु तडॆदनु.
+
+“नीनु गुरियन्नु तलुपलु अशक्य. निन्न मत्तु निन्न तंदॆगॆ वेदगळु तावागिये प्रकटवागबेकु ऎन्नुव निन्न योचनॆयू सरियल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -730,6 +862,11 @@ O king, we have heard that carrying on severe austerities he again greatly agita
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यवक्रियु हेळिदनु: “देवराज! ई रीतियल्लि नन्न आसॆयन्नु पूरैसिकॊळ्ळलागदिद्दरॆ महा नियमगळॊंदिगॆ इन्नू घोरतर तपस्सन्नु तपिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैतदेवं क्रियते देवराज ममेप्सितम्।  
@@ -751,6 +888,11 @@ _यवक्रीतने कहा—_ देवराज! यदि इस 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवराज! मघवत्! केळु! इंदु नानु बयसिदुदॆल्लवन्नू माडलु निनगॆ इष्टविदिद्दरॆ उरियुत्तिरुव अग्नियल्लि नन्न देहद ऒंदॊंदु अंगवन्नू आहुतियन्नागि नीडुत्तेनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -786,6 +928,13 @@ _यवक्रीतने कहा—_ देवराज! यदि इस 
 And the god Indra, slayer of Vala, again came unto that great sage, who was engaged in austere penances; and forbade him, saying, Thou art striving with the object that Vedic lore may be manifest unto thee as well as unto thy father; but thy exertions can never be successful, nor is this act of thine well-advised.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “महात्म मुनिय निर्धारवु अदॆंदु तिळिद आ बुद्धिवंतनु अवनन्नु तडॆयुव उपायद कुरितु मनस्सिनल्लिये चिंतिसिदनु.
+
+आग इंद्रनु अनेक नूरुवर्षगळ दुर्बलनू कृशनागियू आद तपस्वि ब्राह्मणन रूपवन्नु तळॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निश्चयं तमभिज्ञाय मुनेस्तस्य महात्मनः।  
@@ -815,6 +964,11 @@ Yavakri said, 'O lord of the celestials, if thou wilt not do for me what I want,
 "Lomasa said, 'Knowing the determination of that high-souled sage, the sagacious Indra reflected and hit upon some expedient to dissuade him. Then Indra assumed the guise of an ascetic Brahmana, hundreds of years old, and infirm, and suffering from consumption. And he fell to throwing up a dam with sands, at that spot of the Bhagirathi to which Yavakri used to descend for performing ablutions. Because Yavakri, chief of the Brahmanas, paid no heed to Indra's words, the latter began to fill the Ganga with sands. And without cessation, he threw handfuls of sand into the Bhagirathi, and began to construct the dam attracting the notice of the sage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यवक्रीतनु तन्न शौचकर्मगळिगॆ होगुत्तिद्द भागीरथिय तीर्थक्कॆ होगि अल्लि मरळिन राशियिंद सेतुवन्नु कट्ट तॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यवक्रीतस्य यत् तीर्थमुचितं शौचकर्मणि।  
@@ -834,6 +988,11 @@ Yavakri said, 'O lord of the celestials, if thou wilt not do for me what I want,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ द्विजोत्तमनु तानु हेळिद मातिनंतॆ नडॆदुकॊळ्ळदे इद्दाग यवक्रिगॆ पाठकलिसलु इंद्रनु ऒंदॊंदे मुष्टि मरळन्नु भागीरथियल्लि हाकुत्ता गंगॆयन्नु मरळिनिंद तुंबि सेतुवॆ कट्टलु प्रारंभिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -880,6 +1039,11 @@ And when that bull among the sages, Yavakri, saw Indra thus earnestly engaged in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सेतुवॆ कट्टलु प्रयत्निसुत्तिद्द अवनन्नु नोडिद आ पुनिपुंगव यवक्रियु दॊड्डदागि नक्कु ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं ददर्श यवक्रीतो यत्नवन्तं निबन्धने।  
@@ -903,6 +1067,11 @@ And when that bull among the sages, Yavakri, saw Indra thus earnestly engaged in
 <details><summary>Ganguli</summary>
 
 Why dost thou, for nothing, make this mighty endeavour?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ब्राह्मण! इदेनु नडॆयुत्तिदॆ? एनु माडलु प्रयत्निसुत्तिद्दीयॆ? नीनु माडुत्तिरुव ई महा प्रयत्नवु निरर्थक!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -935,6 +1104,11 @@ Why dost thou, for nothing, make this mighty endeavour?'
 Indra said, 'I am trying, O my son, to dam the Ganga so that there may be a commodious passage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “गंगॆगॆ सेतुवॆयन्नु कट्टिदरॆ दाटलु सुलभवागुत्तदॆ. तात! पुनः पुनः होगि बरुव जनरिगॆ कष्टवागुत्तिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बन्धिष्ये सेतुना गङ्गां सुखः पन्था भविष्यति।  
@@ -959,6 +1133,11 @@ _इन्द्र बोले—_ तात! मैं गंगाजीप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यवक्रियु हेळिदनु: “अतिप्रवाहदिंद हरियुत्तिरुव इदक्कॆ सेतुवॆयन्नु कट्टलु साध्यविल्ल. अशक्यवागिरुवुदन्नु माडुवुदन्नु बिट्टु शक्यवादुदन्नु प्रयत्निसु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -988,6 +1167,11 @@ _यवक्रीतने कहा—_ तपोधन! यहाँ अग�
 <details><summary>Ganguli</summary>
 
 People experience considerable difficulty in crossing and recrossing (the river) by boat.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “नीनु हेगॆ वेदगळिगागि अशक्यवाद तपस्सिनल्लि तॊडगिद्दीयो हागॆ नानू कूड ई अशक्यवादुदन्नु माडुव भारवन्नु हॊत्तिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1023,6 +1207,11 @@ _इन्द्र बोले—_ मुने! जैसे आपने ब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यवक्रियु हेळिदनु: “त्रिदशेश्वर! पाकशासन! सुरगणेश्वर! नन्न प्रयत्नवु निन्न ई प्रयत्नदंतॆ निरर्थकवॆंदु नीनु योचिसुवॆयादरॆ, शक्यवाद एनन्नु नानु माडबेकु?””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1062,6 +1251,11 @@ Yavakri said, 'O thou of ascetic wealth, thou canst not dam up this mighty curre
 "Having thus obtained the object of his desire, Yavakri came unto his father and said, The Vedas, O father, will be manifest unto thee as well as unto myself and I have obtained boons whereby we shall excel all men.' Thereat Bharadwaja said, 'O my son, as thou hast obtained the objects of thy desire, thou wilt be proud.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “इंद्रनु आ महातपस्विगॆ केळिद वरगळन्नु कॊट्टनु - “निनगू मत्तु निन्न तंदॆगू नीनु बयसिदंतॆ वेदगळु प्रकटितवागुत्तवॆ. मत्तु नीनु एनॆन्नॆल्ला बयसिद्दीयो अवुगळन्नू पडॆयुत्तीयॆ. यवक्रि! ईग होगु!” बयसिद्दुदन्नु पडॆद अवनु तन्न तंदॆगॆ होगि हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मै प्रादाद् वरानिन्द्र उक्तवान् यान् महातपाः।  
@@ -1088,6 +1282,11 @@ _लोमशजी कहते हैं—_ राजन्! तब इन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यवक्रियु हेळिदनु: “तंदे! नमगिब्बरिगू वेदगळु प्रकटगॊळ्ळुत्तवॆ, मत्तु इतररिगिंत मेलागबहुदु. ई रीतिय वरवन्नु नानु पडॆदिद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1126,6 +1325,11 @@ _यवक्रीतने कहा—_ पिताजी! आपको औ�
 And when thou art puffed up with pride and hast also become uncharitable, destruction will soon overtake thee. O my son, there is a current anecdote narrated by the gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरद्वाजनु हेळिदनु: “मगू! नीनु बयसिद वरगळन्नु पडॆदु निनगॆ हॆम्मॆयिनिसिरबहुदु. आ सॊक्कु तुंबि नीनु बेगने अति कॆट्टदागि विनाशवन्नु हॊंदुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दर्पस्ते भविता तात वराल्ँलब्ध्वा यथेप्सितान्।  
@@ -1158,6 +1362,11 @@ _भरद्वाज बोले—_ तात! इस तरह मनोव
 In ancient times, O son, there lived a sage named Valadhi, possessed of great energy. And in grief for the death of a child, he practised the severest penances to have a child that should be immortal. And he obtained a son even as he desired. But the gods, though very favourably disposed (towards him), did not yet make his son immortal like unto the gods. They said, 'On condition can a mortal being be made immortal. Thy son's life, however, shall depend on some instrumental cause.' Thereupon, Valadhi said, 'O chiefs of the celestials, these mountains have been existing eternally, and indestructible, let them be the instrumental cause of my son's life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदर मेलॆ हिंदॆ देवतॆगळु हेळिद गाथॆयन्नु हेळुत्तारॆ: मगने! हिंदॆ बालधि ऎंब हॆसरिन वीर्यवंत ऋषियिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीमा गाथा देवैरुदाहृताः ।  
@@ -1177,6 +1386,11 @@ In ancient times, O son, there lived a sage named Valadhi, possessed of great en
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु पुत्रशोकदिंद उद्विग्ननागि ननगॆ अमरनाद मगनागलि ऎंदु दुष्कर तपस्सन्नु तपिसिदनु मत्तु अंथवनु अवनिगॆ दॊरकिद कूड.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1203,6 +1417,11 @@ In ancient times, O son, there lived a sage named Valadhi, possessed of great en
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु अवनिगॆ वरवन्नित्तरू अवनन्नु अमररिगॆ समनागि माडलिल्ल. मनुष्यरु अमररागिरुवुदिल्ल. अवन आयस्सु निमित्तवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य प्रसादो वै देवैः कृतो न त्वमरैः समः।  
@@ -1227,6 +1446,11 @@ In ancient times, O son, there lived a sage named Valadhi, possessed of great en
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बालधियु हेळिदनु: “सुरसत्तमरे! ऎल्लियवरॆगॆ ई पर्वतगळु शाश्वतवागि निंतिरुत्तवॆयो अल्लियवरॆगॆ नन्न मगन आयस्सु अक्षयवागि इरलि ऎंदु निमित्तवागिसि.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1258,6 +1482,11 @@ _बालधि बोले—_ देववरो! जैसे ये पर
 Afterwards a son was born to the sage, named Medhavi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरद्वाजनु हेळिदनु: “अनंतर अवनिगॆ सदा कोपिष्टनागिद्द मेधावी मगनु हुट्टिदनु. अवनु तनगिद्द वरद कुरितु केळि सॊक्किनिंद ऋषिगळन्नु अपमानिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पुत्रस्तदा जज्ञे मेधावी क्रोधनस्तदा।  
@@ -1277,6 +1506,11 @@ _भरद्वाज कहते हैं—_ यवक्रीत! तद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मुनिगळन्नु बैयुत्ता अवनु भूमिय मेलॆ तिरुगाडिदनु. आग अवनु महावीर मनीषिणी धनुषाक्षनन्नु भेटियादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1301,6 +1535,11 @@ _भरद्वाज कहते हैं—_ यवक्रीत! तद�
 <details><summary>Ganguli</summary>
 
 And he was of a very irritable temper. And hearing of (the incident of his birth), he grew haughty, and began to insult the sages. And he ranged over the earth, doing mischief to the munis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मेधावियु अवनन्नु अपमानिसलु आ वीर्यवंतनु भस्मवागु ऎंदु अवनिगॆ शपिसिदनु. आदरू अवनु भस्मवागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1328,6 +1567,11 @@ And he was of a very irritable temper. And hearing of (the incident of his birth
 And one day, meeting with the learned sage Dhannushaksha endued with energy. Medhavi maltreated him. Thereupon, the former cursed him, saying, 'Be thou reduced to ashes.' Medhavi, however, was not reduced to ashes. Then Dhannushaksha caused the mountain which was the instrumental cause of Medhavi's life, to be shattered by buffaloes. And the boy perished, with the destruction of the instrumental cause of his life. And embracing his dead son, Medhavi's father began to bewail his fate. Now hear from me, O my son, what was chanted by the sages conversant with the Vedas, when they found the sage mourning. A mortal on no condition whatever can overcome what hath been ordained by Fate, Lo! Dhannushaksha succeeded in shattering even the mountain by buffaloes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शापक्कॊळगागदे इद्द आ मेधावियन्नु कंडु धनुषाक्षनु आ वीर्यवंत महर्षियु अवन निमित्त गिरिगळन्नु ऒडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनुषाक्षस्तु तं दृष्ट्वा मेधाविनमनामयम्।  
@@ -1352,6 +1596,11 @@ And one day, meeting with the learned sage Dhannushaksha endued with energy. Med
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न निमित्तवु नाशगॊळ्ळलु आ बालकनु तक्षणवे सत्तु बिद्दनु. आग आ मृत मगनन्नु हिडिदु तंदॆयु विलपिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1378,6 +1627,11 @@ And one day, meeting with the learned sage Dhannushaksha endued with energy. Med
 Thus young ascetics, puffed up with pride for having obtained boons, perish in a short time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जोरागि विलपिसुत्तिद्द अवनन्नु नोडि मुनिगळु पुनरावर्तिसिदरु. अदन्ने हिंदॆ वेदगळल्लि हेळिदॆ. अदन्नु नानु निनगॆ हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लालप्यमानं तं दृष्ट्वा मुनयः परमार्तवत्।  
@@ -1397,6 +1651,11 @@ Thus young ascetics, puffed up with pride for having obtained boons, perish in a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु ऎंदू विधियन्नु बदलिसुवष्टु ऒडॆयनागलार! महर्षि धनुषाक्षनु पर्वतगळन्ने तुंडरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1428,6 +1687,11 @@ Thus young ascetics, puffed up with pride for having obtained boons, perish in a
 Be thou not one of them. This Raivya, O my son, is possessed of great energy, and his two sons are like him. Therefore, be thou vigilant--so as never to approach him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ बालकरु वरगळन्नु पडॆदु सॊक्किनिंद तुंबि साहसिगळागुत्तारॆ मत्तु बेगने विनाशहॊंदुत्तारॆ. हीगॆ निनगू आगबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं लब्ध्वा वरान् बाला दर्पपूर्णास्तपस्विनः।  
@@ -1453,6 +1717,11 @@ Be thou not one of them. This Raivya, O my son, is possessed of great energy, an
 O my son, Raivya is a great ascetic of an irritable temper.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रैभ्यनू मत्तु हागॆ अवन मक्कळिब्बरू वीर्यवंतरु. मगने! अवनन्नु मीरिसलु प्रयत्नपडदे इरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष रैभ्यो महावीर्यः पुत्रौ चास्य तथाविधौ।  
@@ -1472,6 +1741,11 @@ O my son, Raivya is a great ascetic of an irritable temper.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मगने! याकॆंदरॆ आ महानृषियु कृद्धनू, रोषदिंद पीडिसलु समर्थनू, तिळिदवनू, तपस्वियू मत्तु क्रोधननू अगिद्दानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1509,6 +1783,11 @@ O my son, Raivya is a great ascetic of an irritable temper.
 When angry, he can do thee harm.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यवक्रियु हेळिदनु: “तंदे! हागॆये माडुत्तेनॆ. नन्न मेलॆ ऎंदू भिरुसागबेड. निन्नन्नु हेगॆ नानु मन्निसुत्तेनो हागॆ रैभ्यनन्नू कूड नन्न तंदॆयंतॆ गौरविसुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं करिष्ये मा तापं तात कार्षीः कथंचन।  
@@ -1539,6 +1818,11 @@ _यवक्रीत बोले—_ पिताजी! मैं ऐसा 
 Yavakri said, 'I shall do as thou biddest me. Of father, do thou not by any means entertain anxiety for that. Raivya deserveth my regard even as thou, my father.' Having replied unto his father in these sweet words, Yavakri, fearing nothing and nobody, began to delight in wantonly offending other munis."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “ई रीति यावुदक्कू भयपडद यवक्रियु तन्न तंदॆगॆ मॆच्चुगॆयागुव ई मातुगळन्नाडि, इतर ऋषिगळन्नु अवहेळनॆ माडुवुदरल्लि परम संतोषवन्नु पडॆदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्त्वा स पितरं श्लक्ष्णं यवक्रीरकुतोभयः।  
@@ -1548,6 +1832,16 @@ Yavakri said, 'I shall do as thou biddest me. Of father, do thou not by any mean
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _लोमशजी कहते हैं—_ युधिष्ठिर! पितासे यह मीठी बातें कहकर यवक्रीत निर्भय विचरने लगे। दूसरे ऋषियोंको सतानेमें उन्हें अधिक सुख मिलता था। वैसा करके वे बहुत संतुष्ट रहते थे॥६०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि यवक्रीतोपख्यानदल्लि नूरामूवत्तारनॆय अध्यायवु.
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि यवक्रीतोपख्यानदल्लि नूरामूवत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

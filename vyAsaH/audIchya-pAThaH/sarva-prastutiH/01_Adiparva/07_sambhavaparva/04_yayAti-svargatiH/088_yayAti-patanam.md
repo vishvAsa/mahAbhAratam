@@ -18,6 +18,11 @@ title_full = "088 ययातिका स्वर्गसे पतन औ�
 
 ययातिका स्वर्गसे पतन और अष्टकका उनसे प्रश्न करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तपस्सिनल्लि तन्न सरिसमानरादवरु यारू इल्लवॆंदु हेळिद ययातियन्नु देव-गंधर्व-ऋषिगळन्नु अवमानिसि, क्षीणपुण्यनादनॆंदु इंद्रनु अवनन्नु स्वर्गदिंद बीळिसुवाग सत्यवंतर मध्यॆ बीळिसबेकॆंदु ययातियु केळिकॊळ्ळुवुदु (1-6). बीळुत्तिरुव ययातियन्नु नोडिद अष्टकनु प्रश्निसुवुदु (6-13).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "088 ययातिका स्वर्गसे पतन औ�
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'Alter this Indra again asked Yayati, 'Thou didst retire into the woods, O king, after accomplishing all thy duties. O Yayati, son of Nahusha, I would ask thee to whom thou art equal in ascetic austerities.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “राजन्! सर्वकर्मगळन्नु पूरैसि मनॆयन्नु त्यजिसि वनक्कॆ होदॆ. नहुषपुत्र! ईग निन्नन्नु केळुत्तिद्देनॆ. तपस्सिनल्लि ययातिय समनादवरु यारिद्दारॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -79,6 +89,11 @@ _इन्द्रने कहा—_ राजन्! तुम सम्प�
 Yayati answered, 'O Vasava, I do not, in the matter of ascetic austerities, behold my equal among men, the celestials, the Gandharvas, and the great Rishis.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ययातियु हेळिदनु: “वासव! तपस्सिनल्लि नन्न सरिसमनादवरन्नु नानु देव-मनुष्यरल्लि, गंधर्व-महर्षिगळल्लि यारन्नू काणुत्तिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं देवमनुष्येषु गन्धर्वेषु महर्षिषु।  
@@ -114,6 +129,11 @@ _ययातिने कहा—_ इन्द्र! मैं देवत�
 <details><summary>Ganguli</summary>
 
 Indra then said, 'O monarch, because thou disregardest those that are thy superiors, thy equals, and even thy inferiors, without, in fact, knowing their real merits, thy virtues have suffered diminution and thou must fall from heaven.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “राजन्! निन्न सदृशरागिरुववरन्नु, निनगिंतलू हॆच्चिनवरन्नु मत्तु कीळादवरन्नु अवर प्रभावगळन्नु तिळिदुकॊळ्ळदे अपमानिसिदुदक्कागि ई लोकगळु निनगॆ कॊनॆगॊळ्ळुत्तवॆ. क्षीणपुण्यनागि इंदु बीळुत्तीयॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -155,6 +175,11 @@ _इन्द्र बोले—_ राजन्! तुमने अपन�
 Yayati then said, 'O Sakra, if, indeed, my virtues have really sustained diminution and I must on that account fall down from heaven, I desire, O chief of the celestials, that I may at least fall among the virtuous and the honest.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ययातियु हेळिदनु: “शक्र! देवराज! सुर-ऋषि-गंधर्वरन्नु अपमानिसिदुदक्कागि ननगॆ लोकगळु कॊनॆयागुववॆंदादरॆ सुरलोकदिंद विहीनागि सत्यवंतर मध्यॆ बीळलु बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुरर्षिगन्धर्वनरावमानात्  
@@ -187,6 +212,11 @@ _ययातिने कहा—_ देवराज इन्द्र! द�
 <details><summary>Ganguli</summary>
 
 Indra replied, 'O king, thou shall fall among those that are virtuous and wise, and thou shall acquire also much renown.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “राजन्! च्युतनागि सत्यवंतर समीपदल्लिये बीळुत्तीयॆ. अल्लि पुनः प्रतिष्ठॆयन्नु पडॆयुत्तीयॆ. युयाति! इदन्नु तिळिद नीनु पुनः निन्न सदृश श्रेयस्कररन्नु अवमासिसुवुदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -235,6 +265,11 @@ And after this experience of thine, O Yayati, never again disregard those that a
 "Vaisampayana continued, 'Upon this, Yayati fell from the region of the celestials. And as he was falling, he was beheld by that foremost of royal sages, viz., Ashtaka, the protector of his own religion. Ashtaka beholding him, enquired, 'Who art thou, O youth of a beauty equal to that of Indra, in splendour blazing as the fire, thus falling from on high?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अमरराजनु आळुव पुण्यलोकगळन्नु तॊरॆदु बीळुत्तिरुव ययातियन्नु नोडि राजर्षिश्रेष्ठ, सद्धर्मविधानगोप्त अष्टकनु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रहायामरराजजुष्टान्  
@@ -281,6 +316,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“रूपदल्लि वासवनंतिरुव युवकने! नीनु यारु? निन्नदे तेजस्सिनिंद अग्नियंतॆ बॆळगुत्तिद्दीयॆ! आकाशदल्लि मोडकविद कत्तलॆयिंद हॊरबरुव खेचरगळ प्रवर सूर्यनंतॆ हॊरबीळुत्तिद्दीयॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्त्वं युवा वासवतुल्यरूपः  
@@ -310,6 +350,11 @@ _अष्टकने पूछा—_ इन्द्रके समान �
 Art thou that foremost of sky-ranging bodies--the sun--emerging from, dark masses of clouds? Beholding thee falling from the solar course, possessed of immeasurable energy and the splendour of fire or the sun, every one is curious as to what it is that is so falling, and is, besides, deprived of consciousness!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अप्रमेयवाद अग्नि-सूर्यर प्रकाशदॊंदिगॆ सूर्यपथदिंद बीळुत्तिरुव निन्नन्नु नोडि हीगॆ बीळुत्तिरुववनु यारॆंदु नावॆल्लरू परिमोहितरागि तर्किसुत्तिद्देवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्‌वा च त्वां सूर्यपथात् पतन्तं  
@@ -337,6 +382,11 @@ Art thou that foremost of sky-ranging bodies--the sun--emerging from, dark masse
 <details><summary>Ganguli</summary>
 
 Beholding thee in the path of the celestials, possessed of energy like that of Sakra, or Surya, or Vishnu, we have approached thee to ascertain the truth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्र, अर्क, विष्णुगळ अप्रतिम प्रभावदॊंदिगॆ देवमार्गवन्नु बळसिद निन्नन्नु ऎदिरुगॊंडु निन्न पतनक्कॆ कारणवेनॆंदु केळलु नावॆल्लरू ऎद्दु निंतिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -373,6 +423,11 @@ Beholding thee in the path of the celestials, possessed of energy like that of S
 If thou hast first asked us who we were, we would never have been guilty of the incivility of asking thee first. We now ask thee who thou art and why thou approachest hither. Let thy fears be dispelled; let thy woes and afflictions cease. Thou art now in the presence of the virtuous and the wise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नम्म कुरितु नीने मॊदलु केळलिल्लवादुदरिंद नावु निन्नन्नु प्रश्निसुव साहसवन्नु माडिद्देवॆ. स्पृहणीयरूपी! निन्नन्नु केळुत्तिद्देवॆ - नीनु यारवनु? याव कारणदिंद नीनु इल्लिगॆ आगमिसिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चापि त्वां धृष्णुमः प्रष्टुमग्रे  
@@ -405,6 +460,11 @@ If thou hast first asked us who we were, we would never have been guilty of the 
 <details><summary>Ganguli</summary>
 
 Even Sakra himself--the slayer of Vala--cannot here do thee any injury.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवेंद्रसमान रूपिये! भय, विषाद, मोहगळन्नु नीनु तॊरॆयुबेकु. एकॆंदरॆ वर्तमानदल्लि नीनु सत्यवंतर बळि इद्दीयॆ. बलह शक्रनू इल्लि निन्नन्नु पीडिसलार.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -441,6 +501,11 @@ Even Sakra himself--the slayer of Vala--cannot here do thee any injury.
 O thou of the prowess of the chief of the celestials, the wise and the virtuous are the support of their brethren in grief. Here there are none but the wise and virtuous like thee assembled together. Therefore, stay thou here in peace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमरराजकल्प! सुखदिंद च्युतराद सत्यवंतरिगॆ सत्यवंतरे प्रतिष्ठॆ. निन्न जॊतॆयिरुववरु स्थावरजंगमगळिगॆ ऒडॆयरु. निन्न सदृशराद सत्यवंतरल्लि नीनु प्रतिष्ठॆयन्नु काणुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सन्तः प्रतिष्ठा हि सुखच्युतानां  
@@ -473,6 +538,11 @@ O thou of the prowess of the chief of the celestials, the wise and the virtuous 
 Fire alone hath power to give heat. The Earth alone hath power to infuse life into the seed. The sun alone hath power to illuminate everything. So the guest alone hath power to command the virtuous and the wise.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुडुवुदरल्लि अग्नियु प्रभुवु. बित्तुवुदरल्लि भूमियु प्रभुवु. प्रकाशिसुवुदरल्लि सूर्यनु प्रभुवु. सत्यवंतरल्लि अभ्यागतनु प्रभुवु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभुरग्निः प्रतपने भूमिरावपने प्रभुः।  
@@ -482,6 +552,11 @@ Fire alone hath power to give heat. The Earth alone hath power to infuse life in
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जैसे तपनेकी शक्ति अग्निमें है, बोये हुए बीजको धारण करनेकी शक्ति पृथ्वीमें है, प्रकाशित होनेकी शक्ति सूर्यमें है, इसी प्रकार संतोंपर शासन करनेकी शक्ति केवल अतिथिमें है॥१३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि ययाति-उपाख्यानदल्लि ऎंभत्तमूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

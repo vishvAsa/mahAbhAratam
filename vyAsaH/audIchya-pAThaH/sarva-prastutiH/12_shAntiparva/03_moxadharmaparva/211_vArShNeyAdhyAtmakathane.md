@@ -14,6 +14,11 @@ title_full = "211 संसारचक्र और जीवात्माक
 
 संसारचक्र और जीवात्माकी स्थितिका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+संसारचक्र मत्तु जीवात्मस्थितिगळ वर्णनॆ (1-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +38,15 @@ title_full = "211 संसारचक्र और जीवात्माक
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'All immobile and mobile beings, distributed into four classes, have been said to be of unmanifest birth and unmanifest death. Existing only in the unmanifest Soul, the Mind is said to possess the attributes of the unmanifest. As a vast tree is ensconced within a small unblown Aswattha flower and becomes observable only when it comes out, even so birth takes place from what is unmanifest. A piece of iron, which is inanimate, runs towards a piece of loadstone. Similarly, inclinations and propensities due to natural instincts, and all else, run towards the Soul in a new life. Indeed, even as those propensities and possessions born of Ignorance and Delusion, and inanimate in respect of their nature, are united with Soul when reborn, after the same manner, those other propensities and aspirations of the Soul that have their gaze directed towards Brahma become united with it, coming to it directly from Brahma itself. Neither earth, nor sky, nor heaven, nor things, nor the vital breaths, nor virtue and vice, nor anything else, existed before, save the Chit-Soul. Nor have they any necessary connection with even the Chit-Soul defiled by Ignorance. The Soul is eternal. It is indestructible. It occurs in every creature.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गुरुवु हेळिदनु: “जरायुज, अंडज, स्वेदज मत्तु उद्भुज्ज – ई नाल्कु प्रकारद स्थावर-जंगम जीविगळॆल्लवू अव्यक्तदिंद उत्पन्नवागुत्तवॆ ऎंदु हेळिद्दारॆ मत्तु अव्यक्तदल्लिये इवॆल्लवुगळ लयवागुत्तदॆ. यावुदर लक्षणगळु व्यक्तवागुवुदिल्लवो अवुगळन्नु अव्यक्त ऎंदु तिळियबेकु. अव्यक्तवादुदू त्रिगुणात्मकवागिरुत्तदॆ. हागॆ मनस्सू कूड अव्यक्त प्रकृतियंतॆ त्रिगुणात्मकवागिदॆ.[^bmr_12_204_204_2] [^bmr_12_204_204_1]
+
+[^bmr_12_204_204_2]: All mobile and immobile beings belong to four categories. They are not manifest, alive, manifest and dead. Know that the mind exists in the atman, wich is not manifest. It is not manifest and it is destroyed. (Bibek Debroy)
+
+[^bmr_12_204_204_1]: अव्यक्तलक्षणं (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +78,11 @@ _गुरुजी कहते हैं—_ वत्स! जरायुज,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सासिवॆ काळिनष्टु सण्णदागिरुव अश्वत्थद बीजदल्लि महावृक्षवे अडगिकॊंडिरुवंतॆ मत्तु बीजवु मॊळॆतु बॆळॆदनंतर महावृक्षवागि व्यक्तवागुवंतॆ अव्यक्तदिंद व्यक्तवाद जगत्तु हुट्टिकॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाश्वत्थकणीकायामन्तर्भूतो महाद्रुमः ।  
@@ -83,6 +102,13 @@ _गुरुजी कहते हैं—_ वत्स! जरायुज,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोहवु निश्चेतनवागिद्दरू आयस्कांतद कडॆगे ओडुव हागॆ शरीरवु हुट्टिदॊडनॆये प्राणिय स्वाभाविक संस्कार मत्तु अविद्या-काम-कर्मादि इतर गुणगळू आ शरीरद कडॆये सॆळॆयल्पडुत्तवॆ[^bmr_12_204_204_3].
+
+[^bmr_12_204_204_3]: A piece of iron has no consciousness, but advances towards a lodestone. Some reasons and attributes are natural. But others are not like that. (Bibek Debroy)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +133,13 @@ _गुरुजी कहते हैं—_ वत्स! जरायुज,
 <details><summary>Ganguli</summary>
 
 It is the cause of the Mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदे प्रकार आ अव्यक्तदिंद उत्पन्नवाद उपर्युक्त कारण-स्वरूप भावगळु अचेतनगळागिद्दरू चेतन कर्तनॊडनॆय संबंधदिंदागि चेतनात्मकगॊंडु क्रियॆगळिगॆ कारणगळागुत्तवॆ[^bmr_12_204_204_4].
+
+[^bmr_12_204_204_4]: अदे रीतियल्लि अव्यक्तदिंद हुट्टिदवुगळागि कारणगळू आगिरुव कर्तृविन अचेतनवाद भावगळु चैतन्यवन्नु तुंबुव सर्वकारणनाद परमात्मनिंदले ऒट्टागि सेरल्पडुत्तवॆ. (भारत दर्शन) Having become manifest, those attributes provide reasons and objectives to the doer. However, there also unconscious attributes that provide reasons for the consciousness to be collected. (Bibek Debroy)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -135,6 +168,11 @@ It is the cause of the Mind.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु पृथ्वि, आकाश, स्वर्ग, भूतगण, ऋषिगण मत्तु सुरासुर गणगळ्यावुवू इरलिल्ल. जीववॊंदन्नु बिट्टु बेरॆ याव वस्तुविन अस्तित्ववू इरलिल्ल. जड-जीवगळ संयोगवू इरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न भूर्न खं द्यौर्भूतानि नर्षयो न सुरासुराः।  
@@ -158,6 +196,13 @@ It is the cause of the Mind.
 <details><summary>Ganguli</summary>
 
 It is without attributes, This universe that we perceive hath been declared (in the Vedas) to be due to Ignorance or Delusion. The Soul's apprehensions of form, etc., are due to past desires.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ जीववु ऎल्लवन्नू तिळिदिरुत्तदॆ. ऎल्लदरल्लियू इरुत्तदॆ. अदे लक्षणसहितवाद मनस्सिगॆ कारण. कारण-लक्षणगळिंद कूडिरुव ई जगत्तु अज्ञानदिंद आदुदु ऎंदु हेळुत्तारॆ. [^bmr_12_204_204_5]
+
+[^bmr_12_204_204_5]: पूर्वं नित्यं (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -185,6 +230,11 @@ It is without attributes, This universe that we perceive hath been declared (in 
 The Soul, when it becomes endued with those causes (viz., desire), is led to the state of its being engaged in acts. In consequence of that condition (for those acts again produce desires to end in acts anew and so on),--this vast wheel to existence revolves, without beginning and without end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई कारणगळिंद युक्तवागि जीववु कर्मगळन्नु संग्रहिसुत्तिरुत्तदॆ. कर्मदिंद वासना मत्तु वासनगळिंद पुनः कर्म. हीगॆ ई महान् संसारचक्रवु प्रारंभविल्लदे मत्तु अंत्यवू इल्लदे नडॆयुत्तिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्कारणैर्हि संयुक्तं कार्यसंग्रहकारकम् ।  
@@ -208,6 +258,11 @@ The Soul, when it becomes endued with those causes (viz., desire), is led to the
 <details><summary>Ganguli</summary>
 
 The Unmanifest, viz., the Understanding (with the desires), is the nave of that wheel. The Manifest (i.e., the body with the senses) constitutes its assemblage of spokes, the perceptions and acts from its circumference. Propelled by the quality of Rajas (Passion), the Soul presides over it (witnessing its revolutions).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अव्यक्तवे आ चक्रद नाभि. व्यक्तवे आ चक्रद अरॆकालुगळु. सुख-दुःखादि विकारगळे अदर नेमि अथवा परिमंडलवु. आसक्तियु अदर अच्चु. निश्चितरूपदल्लि तिरुगुत्तिरुव ई चक्रदल्लि क्षेत्रज्ञ जीवात्मनु चालकनागि कुळितिरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -236,6 +291,11 @@ The Unmanifest, viz., the Understanding (with the desires), is the nave of that 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎण्णॆयन्नु तॆगॆयुव सलुवागि जिड्डिनिंद कूडिद ऎळ्ळन्नु गाणक्कॆ हाकि अरॆयुवंतॆ भोग-अज्ञानगळिंद पीडितवाद ई जगत्तु संसारचक्रदल्लि सिलुकि अरॆयल्पडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्निग्धत्वात्‌ तिलवत्‌ सर्वं चक्रेऽस्मिन् पीड्यते जगत्।  
@@ -259,6 +319,11 @@ The Unmanifest, viz., the Understanding (with the desires), is the nave of that 
 <details><summary>Ganguli</summary>
 
 Like oilmen pressing oilseeds in their machine, the consequences born of Ignorance, assailing the universe (of creatures) which is moistened by Rajas, press or grind it in that wheel. In that succession of existences, the living creature, seized by the idea of Self in consequence of desire, engages itself in acts. In the union of cause and effect, those acts again become (new causes). Effects do not enter into causes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जीववु अहंकारक्कॆ अधीनवागि तृष्णॆय कारणदिंद कार्यगळन्नु माडुत्तदॆ. अदे मुंदिन कार्य-कारणगळ योगक्कॆ कारणवागुत्तदॆ ऎंदु प्रतिपादितवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -286,6 +351,15 @@ Like oilmen pressing oilseeds in their machine, the consequences born of Ignoran
 Nor do causes enter into effects. In the production of effects, Time is the Cause. The primordial essences (eight in number as mentioned before), and their modifications six-(teen in number), fraught with causes, exists in a state of union, in consequence of their being always presided over by the Soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कार्यद हिंदॆ कारणवू इल्ल. कार्यवू कारणवन्नु अनुसरिसुवुदिल्ल. कार्य मत्तु परिणामगळॆरडन्नू कालवे माडुत्तदॆ[^bmr_12_204_204_7]. [^bmr_12_204_204_6]
+
+[^bmr_12_204_204_7]: कारणवु कार्यवन्नु प्रवेशिसुवुदिल्ल मत्तु कार्यवू कारणवन्नु प्रवेशिसुवुदिल्ल. कार्यमाडुव समयदल्लि कालवे अदर सिद्धि मत्तु अस्तिद्धिगळल्लि हेतुवागुत्तदॆ (गीता प्रॆस्).
+
+[^bmr_12_204_204_6]: नाभ्येति (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाभ्येति कारणं कार्यं न कार्यं कारणं तथा।  
@@ -311,6 +385,13 @@ Nor do causes enter into effects. In the production of effects, Time is the Caus
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हेतुयुक्तवाद ऎंटु मूलप्रकृतिगळू मत्तु अवुगळ हदिनारु विकारगळू पुरुषनल्लि अधिष्ठानवन्नु हॊंदि (आश्रयवन्नु पडॆदु) परस्पर सेरुत्तिरुत्तवॆ मत्तु सृष्टियन्नु विस्तरिसुत्तिरुत्तवॆ[^bmr_12_204_204_8].
+
+[^bmr_12_204_204_8]: But Prakriti is united with the reasons and the transformations work against each other. They transgress each other. However, Purusha is always established over them. (Bibek Debroy)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,6 +422,13 @@ Nor do causes enter into effects. In the production of effects, Time is the Caus
 <details><summary>Ganguli</summary>
 
 Like dust following the wind that moves it, the creature-Soul, divested of body, but endued still with inclinations born of Passion and Darkness and with principles of causes constituted by the acts of the life that is over, moves on, following the direction that the Supreme Soul gives it. The Soul, however, is never touched by those inclinations and propensities. Nor are these touched by the Soul that is superior to them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धूळु गाळियॊडनॆये होगुवंतॆ राजस-तामस भावगळु मत्तु बलान्वित हेतुगळु क्षेत्रज्ञनन्ने हिंबालिसि होगुत्तवॆ.[^bmr_12_204_204_9] आदरॆ आ भावगळु महात्म जीववन्नु स्पर्शिसुवुदिल्ल मत्तु जीववू अवुगळन्नु स्पर्शिसुवुदिल्ल.
+
+[^bmr_12_204_204_9]: स्थूलदेहवन्नु परित्यजिसिद नंतर सूक्ष्म शरीरवु राजस-तामस भावगळिंद कूडि वासनाबलदिंद युक्तवागि गायियिंद ऎब्बिसल्पट्ट धूळिनंतॆ क्षेत्रज्ञ (जीव) नन्ने अनुसरिसि होगुत्तदॆ. (हिंदिन जन्मद वासनॆगळॊडनॆ जीवनु सूक्ष्मशरीरवन्नु प्रवेशिसि अनंतर आ सूक्ष्मशरीरदॊडनॆ मत्तॊंदु स्थूलशरीरवन्नु प्रवेशिसुत्तानॆ.) (भारत दर्शन)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -399,6 +487,15 @@ The wind, which is naturally pure, is never stained by the dust it bears away. A
 No one should take it that the Soul, in consequence of its apparent union with the body and the senses and the other propensities and beliefs and unbeliefs, is really endued therewith as its necessary and absolute qualities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु धूळन्नु हॊत्तिकॊंडिरुव गाळियंतॆ. गाळियल्लिये धूळिरुवुदिल्ल[^bmr_12_204_204_10]. इवॆरडू (वासनॆगळु मत्तु जीव) बेरॆबेरॆयागिरुवुदरिंद विद्वांसनु क्षेत्र मत्तु क्षेत्रज्ञर नडुविन अंतरवन्नु तिळिदुकॊंडिरुत्तानॆ. इवॆरडर तदात्म्यकत्वद अभ्यासगुणदिंदागि जीवनिगॆ तन्न शुद्ध स्वरूपद ज्ञानवे इरुवुदिल्ल[^bmr_12_204_204_11].”
+
+[^bmr_12_204_204_10]: धूळिनिंद रहितवाद गाळियु कॆलवु समयगळल्लि धूळिनिंद कूडिरुवंतॆ काणुव हागॆ आत्मनु राजस-तामसादि भावगळिंद कूडिरुवंतॆ तोरुत्तानॆ. वायुवॆंदिगू धूळिनिंद कूडिरदंतॆ जीववॆंदिगू राजस-तामसादि गुणगळिंद कूडिदवनागिरुवुदिल्ल. (भारत दर्शन)
+
+[^bmr_12_204_204_11]: अभ्यासबलदिंदलू वासनाबलदिंदलू जीवनु देहात्मभाववन्नु हॊंदिबिट्टिरुवुदरिंद शुद्धस्वरूपद कडॆ होगलारनु. (भारत दर्शन) If one practises one does not have to go to Prakriti again. (Bibek Debroy)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैतदन्तरं विद्यात् सत्त्वक्षेत्रज्ञयोर्बुधः ।  
@@ -422,6 +519,11 @@ No one should take it that the Soul, in consequence of its apparent union with t
 <details><summary>Ganguli</summary>
 
 On the other hand, the Soul should be taken as existing in its own nature. Thus did the divine Rishi solve the doubt that had taken possession of his disciple's mind. Notwithstanding all this, people depend upon means consisting of acts and scriptural rites for casting off misery and winning happiness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ भगवान् ऋषियु शिष्यनल्लि उत्पन्नवागिद्द संदेहवन्नु तॊडॆदुहाकिदनु. आदुदरिंद याव उपायवु उद्देशसिद्धिगॆ सहायकवागुवुदो अदन्ने हुडुकबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -449,6 +551,11 @@ On the other hand, the Soul should be taken as existing in its own nature. Thus 
 Seeds that are scorched by fire do not put forth sprouts. After the same manner, if everything that contributes to misery be consumed by the fire of true knowledge, the Soul escapes the obligation of rebirth in the world.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बॆंकियल्लि हुरिद बीजगळु पुनः मॊळकॆगॊळ्ळदंतॆ ज्ञानाग्नियिंद अविद्यादि ऎल्ल क्लेशगळू दग्धवादाग जीवात्मनु पुनः ई संसारदल्लि जन्मताळबेकागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बीजान्यग्न्युपदग्धानि न रोहन्ति यथा पुनः।  
@@ -458,6 +565,11 @@ Seeds that are scorched by fire do not put forth sprouts. After the same manner,
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जैसे आगमें भूने हुए बीज नहीं उगते, उसी प्रकार ज्ञानरूपी अग्निसे अविद्यादि सब क्लेशोंके दग्ध हो जानेपर जीवात्माको फिर इस संसारमें जन्म नहीं लेना पड़ता॥१७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि वार्ष्णेयाध्यात्मकथन ऎन्नुव इन्नूरानाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

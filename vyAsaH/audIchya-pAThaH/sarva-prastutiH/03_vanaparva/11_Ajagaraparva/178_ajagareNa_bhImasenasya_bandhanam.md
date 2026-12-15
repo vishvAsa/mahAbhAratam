@@ -14,6 +14,11 @@ title_full = "178 महाबली भीमसेनका हिंसक �
 
 महाबली भीमसेनका हिंसक पशुओंको मारना और अजगरद्वारा पकड़ा जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+यमुनाद्रियल्लि वनवन्नु नोडलु भीमनु हॊरटाग अवनन्नु अजगरवॊंदु हिडिदुदु; भीमनु हाविन बलवन्नु मीरिसदे होदुदु (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "178 महाबली भीमसेनका हिंसक �
 <details><summary>Ganguli</summary>
 
 Janamejaya said, "How was it, O sage! that Bhima, of mighty prowess and possessing the strength of ten thousand elephants, was stricken with panic at (the sight of) that snake?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “मुने! आनॆय हिंडुगळष्टे महाबलशालियागिद्द भीमसेननु हेगॆ ताने आ हॆब्बाविनिंद अतीव भयवन्नु अनुभविसिदनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,13 @@ _जनमेजयने पूछा—_ मुने! भयानक पर�
 <details><summary>Ganguli</summary>
 
 Thou hast described him, that slayer of his enemies, as dismayed and appalled with fear, even him, who by fighting at the lotus lake (of Kuvera) became the destroyer of Yakshas and Rakshasas and who, in proud defiance, invited to a single combat, Pulastya's son, the dispenser of all riches.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बलदर्पितनाद अवनु सरोवरदल्लि कदनवाडि यक्ष-राक्षसरन्नू संहरिसि, पुलस्त्यन मग धनद कुबेरनन्नू युद्धक्कॆ अह्वानिसिद्दनु.
+
+आ अरिकर्षणनु आपत्तिगॊळगागि भयाविष्टनागिद्दनॆंदु हेळिदॆयल्ल, अदर कुरितु केळलु बयसुत्तेनॆ. ननगॆ कुतूहलवागिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -104,6 +121,11 @@ Thou hast described him, that slayer of his enemies, as dismayed and appalled wi
 <details><summary>Ganguli</summary>
 
 I desire to hear this (from you); great indeed is my curiosity."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! वृषपर्वणन आश्रमदिंद बंद आ उग्र धन्विगळु बहळ आश्चर्यद आ वनदल्लि वासिसुत्तिरलु वृकोदरनु धनुस्सन्नु हिडिदु खड्गवन्नु धरिसि रम्यवाद देवगंधर्व सेवित आ वनवन्नु नोडलु हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -162,6 +184,11 @@ Vaisampayana continued, "O king, having reached king Vrishaparva's hermitage, wh
 And then he beheld (some) lovely spots in the Himalayan mountains, frequented by Devarshis and Siddhas and inhabited by hosts of Apsaras, resounded here and there with (the warbling of) birds--the chakora, the chakrabaka, the jibajibaka and the cuckoo and the Bhringaraja, and abounding with shady trees, soft with the touch of snow and pleasing to the eye and mind, and bearing perennial fruits and flowers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु, ऋषिगळु, सिद्धरु संचरिसुव, अप्सरगणगळु सेविसुव हिमवत्पर्वतद शुभ प्रदेशगळन्नु अवनु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ददर्श शुभान् देशान् गिरेर्हिमवतस्तदा  
@@ -181,6 +208,11 @@ And then he beheld (some) lovely spots in the Himalayan mountains, frequented by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल कडॆयू पक्षिगळ - चक्रवाक, काडुकोळिगळु, कोगिलॆगळु मत्तु दुंबिगळ - कूगु जोरागि केळिबरुत्तित्तु. नित्यवू पुष्प-फलगळन्नु नीडुव वृक्षगळिंद तुंबित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -221,6 +253,11 @@ And then he beheld (some) lovely spots in the Himalayan mountains, frequented by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु गिरिगळिंद हरिदु बरुत्तिरुव, वैडूर्य मणियंतॆ हॊळॆयुत्तिरुव नदिगळन्नु, बातुकोळि मत्तु कारंडगळिंद कूडिद हिमक्कॆ तागिद सरोवरगळन्नु, मोडगळन्नु तडॆहिडियुववो ऎंदिद्द देवदारुगळ वनगळन्नु, कॆंपु मत्तु हळदिबण्णगळ मिश्रणदंतॆ तोरुत्तिद्द गिरिशिखरगळन्नु नोडिदनु. तप्पलु मत्तु मरुभूमि प्रदेशगळल्लि मृगगळन्नु बेटॆयाडुत्ता, जिंकॆगळन्नु विषगळिल्लद बाणगळिंद हॊडॆयुत्ता आ सुमहाबलनु तिरुगाडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -513,6 +550,11 @@ And then shouting and trampling on the tops of mountains, and causing the earth 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गिरिकणिवॆगॆ बंदु अवनु कंदरवन्निडी तन्न देहदिंद आवृतवागिद्द मैनविरेळिसुव, महाकाय हावन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भीमस्य शब्देन भीताः सर्पा गुहाशयाः ॥ २२ ॥  
@@ -555,6 +597,13 @@ And then shouting and trampling on the tops of mountains, and causing the earth 
 And he penetrated the vast forest, shouting strange whoopos, and terrifying all creatures, endowed with strength and prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदर सुत्तु पर्वतदष्टे ऎत्तरवागित्तु. अदर देहवु बण्णबण्णद सूर्य मत्तु चंद्राकारद चुक्कॆगळिंद तुंबित्तु मत्तु ऒट्टारॆ अरिशिण बण्णद्दागित्तु.
+
+अदु नाल्कु कोरॆदाडॆगळन्नुळ्ळ गुहाकारद बायिय सुत्त नॆक्कुत्तित्तु. अदर उरियुत्तिद्द कण्णुगळु ताम्रद दट्ट कॆंपुबण्णद्दागिद्दवु. कालांतक यमनंतिद्द अदु सर्वभूतगळल्लियू भयवन्नुंटुमाडुत्तित्तु. अदर तेवयुक्त उछ्वास निश्वासगळु ऎल्लरिगू भयंकरवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्वताभोगवर्ष्माणमतिकायं महाबलम्  
@@ -587,6 +636,11 @@ And he penetrated the vast forest, shouting strange whoopos, and terrifying all 
 <details><summary>Ganguli</summary>
 
 And then being terrified, the snakes hid (themselves) in caves, but he, overtaking them with promptitude, pursued them slowly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तंबा हसिदिद्द, आडुगळन्नु हिडिदु तिन्नुव आ हॆब्बावु तक्षणवे भीमन मेलॆ आक्रमण माडि अवन ऎरडू भुजगळन्नु बलवागि हिडियितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -624,6 +678,11 @@ And then being terrified, the snakes hid (themselves) in caves, but he, overtaki
 Then the mighty Bhimasena, like unto the Lord of the Celestials, saw a serpent of colossal proportions, living in one of the mountain fastnesses and covering the (entire) cave with its body and causing one's hair to stand on end (from fright).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदक्कॆ तगुलिदाक्षणवे भीमसेननु संज्ञॆगळन्नु कळॆदुकॊंडनु. अदक्किद्द वरदानवे हागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन संस्पृष्टगात्रस्य भीमसेनस्य वै तदा  
@@ -647,6 +706,11 @@ Then the mighty Bhimasena, like unto the Lord of the Celestials, saw a serpent o
 <details><summary>Ganguli</summary>
 
 It had its huge body stretched like a hillock, and it possessed gigantic strength, and its body was speckled with spots and it had a turmeric-like (yellow) colour and a deep copper-coloured mouth of the form of a cave supplied with four teeth; and with glaring eyes, it was constantly licking the corners of its mouth. And it was the terror of all animated beings and it looked like the very image of the Destroyer Yama; and with the hissing noise of its breath it lay as if rebuking (an in-comer). And seeing Bhima draw so near to him, the serpent, all on a sudden, became greatly enraged, and that goat-devouring snake violently seized Bhimasena in his grip. Then by virtue of the boon that had been received by the serpent, Bhimasena with his body in the serpent's grip, instantly lost all consciousness. Unrivalled by that of others, the might of Bhimasena's arms equalled the might of ten thousand elephants combined.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेनन बाहुगळिगॆ, बेरॆयारल्लियू इल्लद हत्तु साविर आनॆगळ बलविद्दिद्दरू तेजस्वि भीमनु आ हाविन हिडितक्कॆ सिक्कि निधानवागि अलुगाडलिक्कू समर्थनागदे विचेष्टितनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -701,6 +765,11 @@ He struggled furiously to extricate himself, but did not succeed in any wise baf
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आनॆगळ हिंडिन प्रमाणक्कॆ समनाद, सिंहस्कंध, महाभुजनु अदरिंद हिडियल्पट्टु अदर वरदानदंतॆ मोहितनागि सत्ववन्नु कळॆदुकॊंडनु. तन्नन्नु बिडिसिकॊळ्ळलु तुंबा प्रयत्निसिदरू आ वीरनु हाविन बलवन्नु मीरिसदे होदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नागायुतसमप्राणः सिंहस्कन्धो महाभुजः  
@@ -735,6 +804,11 @@ He struggled furiously to extricate himself, but did not succeed in any wise baf
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उन्होंने अपनेको छुड़ानेके लिये घोर प्रयत्न किया, किंतु वीरवर भीमसेन किसी प्रकार भी उस सर्पको पराजित करनेमें सफलता नहीं प्राप्त कर सके॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि अजगरपर्वदल्लि अजगरग्रहणदल्लि नूराऎप्पत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

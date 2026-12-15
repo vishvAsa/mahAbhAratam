@@ -14,6 +14,11 @@ title_full = "026 युधिष्ठिरका संजयको इन्
 
 युधिष्ठिरका संजयको इन्द्रप्रस्थ लौटानेसे ही शान्ति होना सम्भव बतलाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तानाडिद याव मातन्नु केळि तावु युद्धवन्नु बयसुत्तेवॆ ऎंदु तिळियलागिदॆ? बेरॆ दारिगळिरुवाग युद्धवन्नु यारुताने आरिसिकॊळ्ळुवरु? यारॊडनॆ अधर्मदिंद नडॆदुकॊंडिद्दारो अवरु धर्मदिंद नडॆदुकॊळ्ळलि ऎंदु अपेक्षिसुवुदु सरियल्ल. राज्यवन्नॆल्ला तानॊब्बने भोगिसबेकॆंदरॆ अवनिगॆ शांतिसिगुवुदिल्ल, बदलागि भीमार्जुनर कोपदिंद युद्धदल्लि नाशहॊंदुत्तारॆ ऎंदु हेळि युधिष्ठिरनु तानू कूड शांतियन्ने केळुत्तिद्देनॆ - सुयोधननु इंद्रप्रस्थ राज्यवन्नु कॊडलि – ऎन्नुवुदु (1-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "026 युधिष्ठिरका संजयको इन्
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'What words from me, O Sanjaya, hast thou heard, indicative of war, that thou apprehendest war? O sire, peace is preferable to war. Who, O charioteer, having got the other alternative would wish to fight? It is known to me, O Sanjaya, that if a man can have every wish of his heart without having to do anything, he would hardly like to do anything even though it might be of the least troublesome kind, far less would he engage in war. Why should a man ever go to war? Who is so cursed by the gods that he would select war? The sons of Pritha, no doubt, desire their own happiness but their conduct is ever marked by righteousness and conducive to the good of the world. They desire only that happiness which results from righteousness. He that fondly followeth the lead of his senses, and is desirous of obtaining happiness and avoiding misery, betaketh himself to action which in its essence is nothing but misery. He that hankers after pleasure causeth his body to suffer; one free from such hankering knoweth not what misery is. As an enkindled fire, if more fuel be put upon it, blazeth forth again with augmented force, so desire is never satiated with the acquisition of its object but gaineth force like unkindled fire when clarified butter is poured upon it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “संजय! नानाडिद याव मातन्नु केळि नावु युद्धवन्नु बयसुत्तेवॆ ऎंदु तिळिदु युद्धद भयवागिदॆ? तात! युद्धक्किंत अयुद्धवु दॊड्डदु. सूत! बेरॆ दारिगळिरुवाग युद्धवन्नु यारुताने आरिसिकॊळ्ळुवरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _युधिष्ठिर बोले—_ संजय! तुमने म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! मनस्सिनल्लि संकल्पिसिदुदु मत्तु बयसिदुदॆल्ला एनन्नू माडदे सिद्धिगळागुत्तवॆ ऎंदादरॆ पुरुषनु ऎष्टे लघुवागिरलि कर्मगळन्ने माडुवुदिल्ल. इन्नु युद्ध माडुवुदु दूरद मातु ऎंदु ननगॆ तिळिदिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -101,6 +116,11 @@ Compare all this abundant fund of enjoyment which king Dhritarashtra hath with w
 He that is unfortunate doth not enjoy garlands and scents! nor can one that is unfortunate enjoy cool and fragrant unguents! and finally he that is unfortunate weareth not fine clothes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु एकॆ ताने युद्धक्कॆ होगुत्तानॆ? देवतॆगळिंद शपिसल्पट्टवनु मात्र युद्धक्कॆ होगुत्तानॆये? सुखवन्नु बयसि पार्थरु, धर्मयुक्तवाद, लोकक्कॆ ऒळितागुव कर्मगळन्नु माडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुतो युद्धं जातु नरोऽवगच्छेत्  
@@ -129,6 +149,11 @@ He that is unfortunate doth not enjoy garlands and scents! nor can one that is u
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रशंसमान कर्मगळिंद दॊरकुव सुखवन्नु मात्र बयसुत्तारॆ. सुखवन्नरसि मत्तु दुःखवन्नु दूरविडलु इंद्रियगळ सुखवन्नु हिंबालिसि होगुववनु निजवागियू दुःखवल्लदॆ बेरॆ एनन्नू कॊडद कर्मदल्लि तॊडगुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +185,11 @@ He that is unfortunate doth not enjoy garlands and scents! nor can one that is u
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कामवन्नरसि होगुववनु स्वशरीरवन्नु दुःखिसुत्तानॆ. अदरंतॆ माडदवनु दुःखवेनॆंबुदन्ने अरियनु. उरियत्तिरुव बॆंकिय तेजस्सु समिद्धॆगळिंद हेगॆ बलगॊळ्ळुत्तदॆयो हागॆ अर्थलाभदिंद कामवु तुप्पवन्नु सुरिद बॆंकियंतॆ हॆच्चागुत्तदॆये हॊरतु तृप्तिगॊळ्ळुवुदिल्ल. राजा धृतराष्ट्रन महा भोगवस्तु संग्रहगळन्नु नम्मल्लिरुवुदक्कॆ होलिसि नोडु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -238,6 +268,15 @@ He that is unfortunate doth not enjoy garlands and scents! nor can one that is u
 If this were not so, we would never have been driven from the Kurus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अश्रेयसनु युद्धगळन्नु गॆल्लुवुदिल्ल. अश्रेयसनु गीतशब्धगळन्नु केळुवुदिल्ल. अश्रेयसनु मालॆ गंधगळन्नु सेविसुवुदिल्ल. अश्रेयसनु लेपनादिगळन्नू बळसुवुदिल्ल[^bmr_05_026_26_1].
+
+[^bmr_05_026_26_1]: अवनु कीळु जनर ईश्वरनल्ल! अवनु उत्तमवल्लद गीत शब्धगळन्नु केळुवुदिल्ल. उत्तमवल्लद मालॆ-गंधगळन्नु सेविसुवुदिल्ल. उत्तमवलद लेपनादिगळन्नू बळसुवुदिल्ल.
+
+अवनु उत्तमवल्लद वस्त्रगळन्नू उडुवुदिल्ल. हागिद्दरॆ अवनु नम्मन्नु एकॆ कुरुगळिंद हॊरगट्टिद? नम्मन्नु आगाग कष्टगळिगॊळपडिसिदरू अवन शरीरद हृदयवु कामदिंद सुडुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाश्रेयानीश्वरो विग्रहाणां  
@@ -276,6 +315,11 @@ If this were not so, we would never have been driven from the Kurus.
 <details><summary>Ganguli</summary>
 
 Although, however, all this is true, yet none cherished torments of the heart. The king being himself in trouble seeketh protection in the might of others. This is not wise. Let him, however, receive from others the same behaviour that he displays towards them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वयं विषमस्थनागिरुव राजनु इतररिंद सामस्थवन्नु इच्छिसुवुदु साधुवल्ल. अवरॊंदिगॆ तानु नडॆदुकॊळ्ळुवुदन्नु हेगॆ नोडुत्तानो हागॆये इतररिंदलू पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -322,6 +366,13 @@ Although, however, all this is true, yet none cherished torments of the heart. T
 The man who casteth a burning fire at midday in the season of spring in a forest of dense underwood, hath certainly, when that fire blazeth forth by aid of the wind, to grieve for his lot if he wisheth to escape. O Sanjaya, why doth king Dhritarashtra now bewail, although he hath all this prosperity? It is because he had followed at first the counsels of his wicked son of vicious soul, addicted to crooked ways and confirmed in folly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+छळिगालद कॊनॆयल्लि, बेसगॆय बिसिलिनल्लि हत्तिरद ऒणगिद मरगळ दट्टारण्यक्कॆ बॆंकियन्नु हच्चिसि, गाळियल्लि अदु जोरागि उरियलु अदरिंद तप्पिसिकॊळ्ळुवाग खंडितवागियू दुःखवन्नु अनुभविसुत्तानॆ.
+
+संजय! ऐश्वर्यवन्नु पडॆदिरुव राजा धृतराष्ट्रनु इंदु विलपिसुत्तिद्दानॆ - याव कारणक्कागि? मोसदल्लि निरतनागिरुव आ दुर्बुद्धि, मंद मगन मूढ सलहॆयन्नु तॆगॆदुकॊंडिद्दुदक्कॆ अल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसन्नमग्निं तु निदाघकाले  
@@ -362,6 +413,11 @@ The man who casteth a burning fire at midday in the season of spring in a forest
 Duryodhana disregarded the words of Vidura, the best of his well-wishers, as if the latter were hostile to him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुयोधननु आप्तरल्लिये अत्युत्तमनाद विदुरन मातन्नु अनाप्तवॆंदु स्वीकरिसलिल्ल. मगन प्रियैषियाद राजा धृतराष्ट्रनु, तिळिदू अधर्मद जॊतॆगे होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनाप्तवच्चाप्ततमस्य वाचः  
@@ -394,6 +450,11 @@ Duryodhana disregarded the words of Vidura, the best of his well-wishers, as if 
 <details><summary>Ganguli</summary>
 
 King Dhritarashtra, desirous solely of satisfying his sons, would knowingly enter upon an unrighteous course. Indeed, on account of his fondness for his son, he would not pay heed to Vidura, who, out of all the Kurus, is the wisest and best of all his well-wishers, possessing vast learning, clever in speech, and righteous in act.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूत! पुत्रकामदिंद राजा धृतराष्ट्रनु कुरुगळल्लिये मेधावियाद, कुरुगळ ऒळितन्ने बयसुव, बहुश्रुत, वाग्मि शीलवंत विदुरन मातन्नु नॆनपिसिकॊळ्ळलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -432,6 +493,11 @@ King Dhritarashtra, desirous solely of satisfying his sons, would knowingly ente
 <details><summary>Ganguli</summary>
 
 King Dhritarashtra is desirous of satisfying his son, who, while himself seeking honours from others, is envious and wrathful, who transgresses the rules for the acquisition of virtue and wealth, whose tongue is foul, who always follows the dictates of his wrath, whose soul is absorbed in sensual pleasures, and who, full of unfriendly feelings to many, obeys no law, and whose life is evil, heart implacable, and understanding vicious.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मानघ्न, आत्मकामि, हॊट्टॆकिच्चिन, दुगुडुस्वभावद, अर्थ-धर्मगळन्नु मीरि नडॆयुव, दुर्भाषिणी, सिट्टिगॆ वशनागुव, कामात्म, हृदयदल्लि कॆट्ट भावनॆयन्निट्टुकॊळ्ळुव, अनेय, अश्रेयस, दीर्घकालदवरॆगॆ सिट्टन्नु इट्टुकॊळ्ळुव, मित्रद्रोहि, पापबुद्धि मगन प्रियैषियाद राजा धृतराष्ट्रनु काणुत्तिद्दरू धर्मकामगळन्नु बिसाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -474,6 +540,11 @@ King Dhritarashtra is desirous of satisfying his son, who, while himself seeking
 For such a son as this, king Dhritarashtra knowingly abandoned virtue and pleasure. Even then, O Sanjaya, when I was engaged in that game of dice I thought that the destruction of the Kurus was at hand, for when speaking those wise and excellent words Vidura obtained no praise from Dhritarashtra. Then, O charioteer, did trouble overtake the Kurus when they disregarded the words of Vidura. So long as they had placed themselves under the lead of his wisdom, their kingdom was in a flourishing state.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! जूजन्नु आडुवागले नानु कुरुगळिगॆ बरबारद आपत्तु बरदिरलि ऎंदु बयसिद्दॆ. विदुरनु आ ऋषिगळ मातुगळन्नाडुवाग धृतराष्ट्रनिंद प्रशंसॆयन्नु पडॆयलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदैव मे संजय दीव्यतोऽभू-  
@@ -508,6 +579,11 @@ For such a son as this, king Dhritarashtra knowingly abandoned virtue and pleasu
 Hear from me, O charioteer, who are the counsellors now of the covetous Duryodhana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावाग क्षत्तन बुद्धियन्नु अनुसरिसलिल्लवो आग कष्टगळु कुरुगळन्नु मीरिसिदवु. यावाग अवन प्रज्ञॆयन्नु अनुसरिसुत्तिद्दरो आग राष्ट्रवु अभिवृद्धियन्नु हॊंदित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्तुर्यदा नान्ववर्तन्त बुद्धिं  
@@ -535,6 +611,11 @@ Hear from me, O charioteer, who are the counsellors now of the covetous Duryodha
 <details><summary>Ganguli</summary>
 
 They are Dussasana, and Sakuni the son of Suvala, and Karna the Suta's son! O son of Gavalgana, look at this folly of his!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूत! आ अर्थलुब्ध धार्तराष्ट्रन मंत्रिगळ्यारॆंदु नन्निंद केळु: दुःशासन, शकुनि, मत्तु सूतपुत्र. गावल्गणे! ई सम्मोहवन्नु नोडु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -570,6 +651,13 @@ They are Dussasana, and Sakuni the son of Suvala, and Karna the Suta's son! O so
 So I do not see, though I think about it, how there can be prosperity for the Kurus and the Srinjayas when Dhritarashtra hath taken the throne from others, and the far seeing Vidura hath been banished elsewhere. Dhritarashtra with his sons is now looking for an extensive and undisputed sovereignty over the whole world.
 
 Absolute peace is, therefore, unattainable. He regardeth what he hath already got to be his own.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नॊब्बर ऐश्वर्यवन्नु धृतराष्ट्रनु तन्नदागिसिकॊंडिरुवाग मत्तु दीर्घदृष्टि विदुरनन्नु दूरविट्टिरुवाग कुरु मत्तु सृंजयरिगॆ हेगॆ ऒळ्ळॆयदागुत्तदॆ ऎन्नुवुदु परीक्षिसिदरू ननगॆ काणुवुदिल्ल.
+
+मगनॊंदिगॆ धृतराष्ट्रनु भूमियल्लिये ऎदुराळिगळिल्लद महाराज्यवन्नु बयसुत्तिद्दानॆ. आदुदरिंद केवल शांतियु दॊरॆयुवुदिल्ल. अवनल्लिरुवुदॆल्लवू तन्नदे ऎंदु तिळिदुकॊंडिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -618,6 +706,11 @@ Absolute peace is, therefore, unattainable. He regardeth what he hath already go
 When Arjuna taketh up his weapon in fight, Karna believeth him capable of being withstood. Formerly there took place many great battles. Why could not Karna then be of any avail to them. It is known to Karna and Drona and the grandsire Bhishma, as also to many other Kurus, that there is no wielder of the bow, comparable to Arjuna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अयुधगळन्नु हिडिद अर्जुननन्नु युद्धदल्लि मीरिसबल्लॆ ऎंदु कर्णनु तिळिदुकॊंडिद्दरॆ, इदक्कू मॊदलु युद्धगळादाग अवरिगॆ कर्णनु हेगॆ प्रयोजनक्कॆ बरलिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् तत् कर्णो मन्यते पारणीयं  
@@ -652,6 +745,11 @@ When Arjuna taketh up his weapon in fight, Karna believeth him capable of being 
 It is known to all the assembled rulers of the earth, how the sovereignty was obtained by Duryodhana although that repressor of foes, Arjuna, was alive. Pertinanciously doth Dhritarashtra's son believe that it is possible to rob the sons of Pandu of what is their own, although he knoweth having himself gone to the place of fight, how Arjuna comforted himself when he had nothing but a bow four cubits long for his weapon of battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुनन सरिसाटियाद अन्य धनुर्धरनु यारू इल्ल ऎंदु कर्ण मत्तु सुयोधनरिगॆ गॊत्तु. द्रोण पितामहरिगॆ गॊत्तु. मत्तु अल्लिरुव इतर कुरुगळिगू गॊत्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णश्च जानाति सुयोधनश्च  
@@ -680,6 +778,11 @@ It is known to all the assembled rulers of the earth, how the sovereignty was ob
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम अर्जुननु इल्लदिद्दरॆ मात्र दुर्योधननु तन्न अपराधगळन्नु माडबल्ल ऎंदु कुरुगळॆल्लरिगू मत्तु सेरिरुव अन्य भूमिपालरिगू तिळिदिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -713,6 +816,11 @@ It is known to all the assembled rulers of the earth, how the sovereignty was ob
 <details><summary>Ganguli</summary>
 
 Dhritarashtra's sons are alive simply because they have not as yet heard that twang of the stretch Gandiva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्निंद पांडवरु कूडिट्ट संपत्तन्नु अपहरिसलु शक्यनॆंदु धार्तराष्ट्रन अभिप्राय. अवनन्नु तिळिद किरीटियु तन्न ऒंभत्तु मॊळद बिल्लन्नु हिडिदु युद्धक्कॆ अल्लिगॆ बरुत्तानॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -749,6 +857,11 @@ Dhritarashtra's sons are alive simply because they have not as yet heard that tw
 Duryodhana believeth his object already gained, as long as he beholdeth not the wrathful Bhima.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎळॆद गांडीवद ध्वनियन्नु केळद धार्तराष्ट्ररु इन्नू उळिदुकॊंडिद्दारॆ. क्रुद्धनाद भीमसेनन वेगवन्नु अरियद सुयोधननु तन्न कार्यवु सिद्धियायितॆंदु भाविसिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गाण्डीवविस्फारितशब्दमाजा-  
@@ -783,6 +896,11 @@ Duryodhana believeth his object already gained, as long as he beholdeth not the 
 O sire, even Indra would forbear to rob us of our sovereignty as long as Bhima and Arjuna and the heroic Nakula and the patient Sahadeva are alive!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तात! सूत! भीमसेन, धनंजय, नकुल मत्तु वीर सहदेवरु नन्नल्लि जीविसिरुवाग इंद्रनू कूड नन्निंद ऐश्वर्यवन्नु अपहरिसलु साध्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रोऽप्येतन्नोत्सहेत् तात हर्तु-  
@@ -810,6 +928,11 @@ O sire, even Indra would forbear to rob us of our sovereignty as long as Bhima a
 <details><summary>Ganguli</summary>
 
 O charioteer, the old king with his son still entertains the notion that his sons will not be perished, O Sanjaya, on the field of battle, consumed by the fiery wrath of Pandu's sons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! सूत! रणदल्लि पांडवर कोपदिंद धार्तराष्ट्ररु सुट्टु नाशवागुवुदिल्ल ऎंदु ईगलू आ वृद्ध राजनु पुत्ररॊंदिगॆ योचिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -846,6 +969,11 @@ O charioteer, the old king with his son still entertains the notion that his son
 Thou knowest, O Sanjaya, what misery we have suffered!
 
 For my respect to thee, I would forgive them all. Thou knowest what transpired between ourselves and those sons of Kuru. Thou knowest how we comforted ourselves towards Dhritarashtra's son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! नावु अनुभविसिद कष्टगळु निनगॆ तिळिदे इवॆ. निन्नन्नु गौरविसि अवरॆल्लरन्नू क्षमिसुत्तेनॆ. नावु हिंदॆ कौरवरिंद एनन्नु पडॆदुकॊंडॆवु मत्तु नंतर नावु धार्तराष्ट्ररल्लि हेगॆ नडॆदुकॊंडॆवु ऎन्नुवुदु निनगॆ तिळिदे इदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -888,6 +1016,11 @@ For my respect to thee, I would forgive them all. Thou knowest what transpired b
 Let the same state of things still continue, I shall seek peace, as thou counsellest me to do. Let me have Indraprastha for my kingdom, Let this be given to me by Duryodhana, the chief of Bharata's race.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु केळुत्तिरुवंतॆ नानू शांतियन्ने केळुत्तेनॆ. इंदू कूड नावु मॊदलिनंतॆये नडॆदुकॊळ्ळुत्तेवॆ. आदरॆ इंद्रप्रस्थदल्लि नन्नदे राज्यविरबेकु. भारताग्र्य सुयोधननु अदन्नु नीडलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्यापि तत् तत्र तथैव वर्ततां  
@@ -899,6 +1032,11 @@ Let the same state of things still continue, I shall seek peace, as thou counsel
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अब भी वह सब कुछ पहलेके ही समान हो सकता है। जैसा तुम कह रहे हो, उसके अनुसार मैं शान्ति धारण कर लूँगा। परंतु इन्द्रप्रस्थमें पूर्ववत् मेरा ही राज्य रहे और भरतवंशशिरोमणि सुयोधन मेरा वह राज्य मुझे लौटा दे॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि संजययान पर्वदल्लि युधिष्ठिरवाक्यदल्लि इप्पत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

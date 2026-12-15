@@ -14,6 +14,11 @@ title_full = "015 इन्द्रकी आज्ञासे इन्द्
 
 इन्द्रकी आज्ञासे इन्द्राणीके अनुरोधपर नहुषका ऋषियोंको अपना वाहन बनाना तथा बृहस्पति और अग्निका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वइंद्रन सूचनॆयंतॆ शचियु नहुषनिगॆ ऋषियानदल्लि बंदु नन्नन्नु सेरु ऎंदु केळिकॊळ्ळुवुदु, अदरंतॆ नहुषनु ऋषियानवन्नेरुवुदु (1-21). इंद्रनन्नु हुडुकलु बृहस्पतियु अग्नियन्नु नियोजिसिदुदु (22-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "015 इन्द्रकी आज्ञासे इन्द्
 <details><summary>Ganguli</summary>
 
 "Salya said, 'Thus addressed by Sachi, the illustrious god said to her again, 'This is not the time for putting forth valour. Nahusha is stronger than I am.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शल्यनु हेळिदनु: “शचियु हीगॆ हेळलु भगवाननु पुनः हेळिदनु: “विक्रमद कालविदल्ल. नहुषनु ननगिंत बलशालियु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _शल्य कहते हैं—_ युधिष्ठिर! शची�
 O beautiful lady, he hath been strengthened by the Rishis with the merits of offerings to the gods and the Pitris. I shall have recourse to policy now. Thou wilt have to carry it out, O goddess. O lady, thou must do it secretly and must not disclose it to any person.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भामिनी! ऋषिगळ हव्य-कव्यगळिंद अवनु वर्धिसिद्दानॆ. देवि! नानॊंदु उपायवन्नु हेळुत्तेनॆ. नीनु अदन्नु माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विवर्धितश्च ऋषिभिर्हव्यकव्यैश्च भाविनि ।  
@@ -96,6 +111,13 @@ O beautiful lady, he hath been strengthened by the Rishis with the merits of off
 <details><summary>Ganguli</summary>
 
 O lady of a beautiful waist, going to Nahusha in private, tell him, O lord of the Universe, thou must visit me mounted on a nice vehicle borne by Rishis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुभे! इदन्नु नीनु गुप्तवागि नॆरवेरिसबेकु. इदन्नु यारिगू हेळबारदु. तनुमध्यमे! एकांतदल्लि नहुषनल्लिगॆ होगि हेळु.
+
+जगत्पते! दिव्यवाद ऋषियानदल्लि नन्न बळि बा. ई रीतियल्लि नानु निन्नन्नु प्रीतिसि वशदल्लि बरुत्तेनॆ ऎंदु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -125,6 +147,11 @@ O lady of a beautiful waist, going to Nahusha in private, tell him, O lord of th
 In that case I shall be pleased and shall place myself at thy disposal. This shouldst thou tell him.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवराजनु हीगॆ हेळलु अवन पत्नि कमलेक्षणॆयु “हीगॆये आगुत्तदॆ” ऎंदु हेळि नहुषन बळि होदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्ता देवराजेन पत्नी सा कमलेक्षणा।  
@@ -151,6 +178,11 @@ In that case I shall be pleased and shall place myself at thy disposal. This sho
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग नहुषनु अवळन्नु कंडु विस्मितनागि हेळिदनु: “वरारोहे! निनगॆ स्वागत! शुचिस्मिते! निनगॆ एनु माडलि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नहुषस्तां ततो दृष्ट्वा सस्मितो वाक्यमब्रवीत्।  
@@ -176,6 +208,11 @@ In that case I shall be pleased and shall place myself at thy disposal. This sho
 And thus addressed by the king of the gods, his lotus-eyed consort expressed her consent and went to Nahusha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कल्याणी! भक्तनाद नन्नन्नु भजिसु. मनस्विनि! एनन्नु बयसुत्तीयॆ. कल्याणी! सुमध्यमे! माडुवुदेने इद्दरू अदन्नु माडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भक्तं मां भज कल्याणि किमिच्छसि मनस्विनि।  
@@ -195,6 +232,11 @@ And thus addressed by the king of the gods, his lotus-eyed consort expressed her
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुश्रोणी! नाचदिरु! नन्न मेलॆ विश्वासविडु देवी! सत्यदल्लि शपथ माडि माडुत्तेनॆ ऎंदु वचनवन्नु नीडुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -226,6 +268,11 @@ And thus addressed by the king of the gods, his lotus-eyed consort expressed her
 And Nahusha, having seen her, smilingly addressed her, saying, 'I welcome thee, O lady of lovely thighs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्राणियु हेळिदळु: “जगत्पते! बयसिदंतॆ ननगॆ समयवन्नु माडिकॊट्टिद्दीयॆ. सुराधिप! इदर नंतर नीने नन्न पतियागुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो मे कृतस्त्वया कालस्तमाकाङ्क्षे जगत्पते।  
@@ -246,6 +293,11 @@ _इन्द्राणी बोलीं—_ जगत्पते! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवराज! नन्न हृदयदल्लि ऒंदु बयकॆयिदॆ. राजन्! चित्तविट्टु केळु. नन्न प्रीतिय अदन्नु माडुवॆयादरॆ हेळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +334,11 @@ What is thy pleasure, O thou of sweet smiles. Accept me, O lady of propitious lo
 "Sachi said, 'O lord of Universe, I wanted the time that thou hast assigned to me. Thereafter, O lord of the gods, thou shalt be my husband. I have a wish. Attend and hear, O king of the gods. What it is I shall say, O king, so that thou mayst do what I like. This is an indulgence that I ask from thy love for me. If thou grantest it, I shall be at thy disposal. Indra had horses for carrying him, and elephants, and cars. I want thee to have, O king of the gods, a novel vehicle, such as never belonged to Vishnu, or Rudra, or the Asuras, or the Rakshasas, O lord. Let a number of highly dignified Rishis, united together, bear thee in a palanquin. This is what commends itself to me. Thou shouldst not liken thyself to the Asuras or the gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मातन्नु नडॆसिकॊट्टरॆ नानु निन्न वशदल्लि बरुत्तेनॆ. इंद्रनु वाहनवागि कुदुरॆगळन्नु, आनॆगळन्नु मत्तु रथगळन्नु हॊंदिद्दनु. सुराधिप! ई मॊदलु विष्णुविनल्लियागली, रुद्रनल्लियागली, असुररल्लियागली राक्षसरल्लियागली इल्लदे इरुव वाहनवु निन्नदागबेकॆंदु ननगॆ बयकॆयिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रस्य वाजिनो वाहा हस्तिनोऽथ रथास्तथा ॥ ११ ॥  
@@ -311,6 +368,11 @@ What is thy pleasure, O thou of sweet smiles. Accept me, O lady of propitious lo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! विभो! ऋषिगळु ऒट्टागि ऎल्लरू निन्नन्नु पल्लक्कियल्लि हॊरबेकु. राजन्! इदु ननगॆ इष्टवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वहन्तु त्वां महाभागा ऋषयः संगता विभो।  
@@ -335,6 +397,11 @@ What is thy pleasure, O thou of sweet smiles. Accept me, O lady of propitious lo
 <details><summary>Ganguli</summary>
 
 Thou absorbest the strength of all by thy own strength as soon as they look at thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+असुररल्लि मत्तु देवतॆगळल्लि निन्न सरिसमनादवरु यारू इरबारदु. निन्नन्नु नोडिदवरॆल्लर तेजस्सन्नु निन्नदे वीर्यदिंद आकर्शिसिकॊळ्ळुत्तीयॆ.  निन्नन्नु ऎदुरिसि निल्लुववनु यारू इल्ल.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -376,6 +443,11 @@ There is none so strong as to be able to stand before thee.'
 "Salya continued, 'Thus addressed, Nahusha was very much pleased. And the lord of the deities said to that lady of faultless features, 'O lady of the fairest complexion, thou hast spoken of a vehicle never heard of before. I like it exceedingly, O goddess. I am in thy power, O thou of lovely face. He cannot be a feeble person who employeth Rishis for bearing him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शल्यनु हेळिदनु: “हीगॆ हेळलु नहुषनु तुंबा हर्षितनादनु. आग सुरेंद्रनु आ अनिंदितॆगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु नहुषः प्राहृष्यत तदा किल।  
@@ -407,6 +479,11 @@ _शल्य कहते हैं—_ युधिष्ठिर! इन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“वरवर्णिनी! नीनु हेळिद ई वाहनवु अपूर्ववादुदु. वरानने! नानु निन्न वशदल्लिद्देनॆ ऎंदु तुंबा संतोषवागुत्तिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -440,6 +517,11 @@ _नहुषने कहा—_ सुन्दरि! तुमने तो 
 I have practised austerities, and am mighty. I am the lord of the past, the present, and the future. The Universe would be no more if I were in rage. The whole Universe is established in me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुनिगळन्नु वाहनवागि माडिकॊळ्ळवनु अल्पवीर्यनागिरुवुदिल्ल. नानु तपस्वि, बलवंत मत्तु आगिदुदर, आगुत्तिरुवुदर मत्तु आगुवुदर प्रभु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्यल्पवीर्यो भवति यो वाहान् कुरुते मुनीन्।  
@@ -465,6 +547,11 @@ I have practised austerities, and am mighty. I am the lord of the past, the pres
 <details><summary>Ganguli</summary>
 
 O thou of sweet smiles, the gods, the Asuras and Gandharvas, and snakes, and Rakshasas are together unable to cope with me when I am in rage. Whomsoever I gaze upon I divest him of his energy. Therefore, thy request I shall no doubt fulfil, O goddess.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु सिट्टादरॆ जगत्तु इरुवुदिल्ल. ऎल्लवू नन्नन्नु आधरिसिवॆ. शुचिस्मिते!  देव, दानव, गंधर्व, किन्नर, उरग राक्षसरु - सर्व लोकगळू क्रुद्धनाद नन्नन्नु ऎदुरिसलाररु. यार मेलॆ नन्न कण्णन्नु हायिसुत्तेनो अवर तेजस्सन्नु अपहरिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -495,6 +582,11 @@ O thou of sweet smiles, the gods, the Asuras and Gandharvas, and snakes, and Rak
 The seven Rishis, and also the regenerate Rishis, shall carry me. See our greatness and splendour, O lady of lovely complexion.'
 
 "Salya continued, 'Having thus addressed that goddess of lovely face, and having dismissed her thus, he harnessed to his heavenly car a number of saints devoted to the practice of austerities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद देवी! निन्न मातिनंतॆ माडुत्तेनॆ. संशयविल्ल. ब्रह्मर्षिगळाद सप्त ऋषिगळु नन्नन्नु हॊरुत्तारॆ. वरवर्णिनी! नम्म महात्मॆ मत्तु अभिवृद्धियन्नु नोडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -536,6 +628,13 @@ The seven Rishis, and also the regenerate Rishis, shall carry me. See our greatn
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि अवनु आ वराननॆ देवियन्नु कळुहिसि, नियमदल्लिरुव ऋषिगळन्नु विमानक्कॆ हूडिदनु.
+
+आ अब्राह्मण्य, बलोपेत, वरमददिंद मत्तनाद कामवृत्तनाद आ दुष्टात्मनु ऋषिगळन्नु एरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तु तां देवीं विसृज्य च वराननाम्।  
@@ -572,6 +671,11 @@ _शल्य कहते हैं—_ राजन्! सुन्दर म
 A disregarder of Brahmanas, endued with power and intoxicated with pride, capricious, and of vicious soul, he employed those saints to carry him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नहुषनिंद कळुहिसल्पट्ट अवळु बृहस्पतिगॆ हेळिदळु: “नहुषनु ननगिट्टिद्द समयवु स्वल्पवे उळिदिदॆ. शीघ्रदल्लिये शक्रनन्नु हुडुकि भक्तरिगॆ दयॆयन्नु माडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नहुषेण विसृष्टा च बृहस्पतिमथाब्रवीत्।  
@@ -597,6 +701,11 @@ A disregarder of Brahmanas, endued with power and intoxicated with pride, capric
 Meanwhile, dismissed by Nahusha, Sachi went to Vrihaspati and said, 'But little remaineth of the term assigned by Nahusha to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवान् बृहस्पतियु अवळिगॆ हेळिदनु: “ऒळ्ळॆयदायितु. देवि! दुष्टचेतस नहुषनिगॆ नीनु हॆदरबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्रं मृगय शीघ्रं त्वं भक्तायाः कुरु मे दयाम्।  
@@ -616,6 +725,11 @@ Meanwhile, dismissed by Nahusha, Sachi went to Vrihaspati and said, 'But little 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ नराधमनु बहळ काल तन्न स्थानवन्नु उळिसिकॊळ्ळुवुदिल्ल. शुभे! आ अधर्मज्ञनु महर्षिगळन्नु वाहनवन्नागि बळसुत्तिद्दानॆंदरॆ हतनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -641,6 +755,11 @@ Meanwhile, dismissed by Nahusha, Sachi went to Vrihaspati and said, 'But little 
 <details><summary>Ganguli</summary>
 
 But compassionate unto me who respect thee so, and quickly find out Indra.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई दुर्मतिय विनाशक्कागि इष्टियन्नु माडुत्तेनॆ. शक्रनन्नू हुडुकुत्तेनॆ. हॆदरबेड! निनगॆ मंगळवागलि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -678,6 +797,11 @@ But compassionate unto me who respect thee so, and quickly find out Indra.'
 "Agni said, 'I cannot enter the water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग महातेजस्वि बृहस्पतियु देवराजनन्नु पडॆयलु विधिवत्तागि अग्नियन्नु प्रज्वलिसि परम हविस्सन्नु यजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रज्वाल्य विधिवज्जुहाव परमं हविः ॥ २७ ॥  
@@ -712,6 +836,11 @@ But compassionate unto me who respect thee so, and quickly find out Indra.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग स्वयं देव भगवान् हुताशननु अद्भुतवाद स्त्रीवेषवन्नु माडिकॊंडु तक्षण अल्लिये अंतर्धाननादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माच्च भगवान् देवः स्वयमेव हुताशनः।  
@@ -736,6 +865,11 @@ But compassionate unto me who respect thee so, and quickly find out Indra.'
 <details><summary>Ganguli</summary>
 
 Therein it is extinction that awaits me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु दिक्कुगळन्नु पर्वतगळन्नु वनगळन्नु पृथ्वि अंतरिक्षगळन्नु मनोवेगगतियल्लि होगि हुडुकिदनु. कण्णुरॆप्पॆ बडियुवष्टरल्लि बृहस्पतियिद्दल्लिगॆ हिंदिरुगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -770,6 +904,11 @@ Therein it is extinction that awaits me.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नियु हेळिदनु: “बृहस्पते! नानु देवराजनन्नु ऎल्लियू काणलिल्ल. नीरिनल्लि हुडुकुवुदु मात्र उळिदिदॆ. नीरन्नु प्रवेशिसलु ननगॆ उत्साहविल्ल. ब्रह्मन्! अल्लिगॆ ननगॆ दारियिल्ल. निनगॆ इन्नेनु माडबेकु?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहस्पते न पश्यामि देवराजमिह क्वचित्।  
@@ -802,6 +941,11 @@ _अग्निदेव बोले—_ बृहस्पते! मैं �
 I place myself in thy hand, O thou of great effulgence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शल्यनु हेळिदनु: “अवनिगॆ देवगुरुवु हेळिदनु: “महाद्युते! नीरन्नु प्रवेशिसु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे तत्र गतिर्ब्रह्मन् किमन्यत् करवाणि ते।  
@@ -826,6 +970,11 @@ I place myself in thy hand, O thou of great effulgence.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अग्नियु हेळिदनु: “नीरन्नु प्रवेशिसलु ननगॆ शक्यविल्ल. अल्लि नानु नाशवागुत्तेनॆ. निन्न शरणु हॊगुत्तेनॆ. महाद्युते! निनगॆ मंगळवागलि!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -852,6 +1001,11 @@ _अग्निदेव बोले—_ मैं जलमें नही�
 Mayst thou fare well! Fire rose from water, the military caste rose from the priestly caste; and iron had its origin in stone. The power of these which can penetrate all other things, hath no operation upon the sources from which they spring.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीरिनिंद अग्नियु उद्भविसिदॆ; कल्लिनिंद लोहवु हुट्टितु. ऎल्लॆडॆयू होगबल्ल अवर तेजस्सु अवु ऎल्लिंद हुट्टिबंदवो अल्लि शमिसिहोगुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्भ्योऽग्निर्ब्रह्मतः क्षत्रमश्मनो लोहमुत्थितम् ।  
@@ -861,6 +1015,11 @@ Mayst thou fare well! Fire rose from water, the military caste rose from the pri
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जलसे अग्नि, ब्राह्मणसे क्षत्रिय तथा पत्थरसे लोहेकी उत्पत्ति हुई है। इनका तेज सर्वत्र काम करता है। परंतु अपने कारणभूत पदार्थोंमें आकर बुझ जाता है॥३४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि उद्योग पर्वदल्लि बृहस्पत्यग्निसंवाददल्लि हदिनैदनॆय अध्यायवु।
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

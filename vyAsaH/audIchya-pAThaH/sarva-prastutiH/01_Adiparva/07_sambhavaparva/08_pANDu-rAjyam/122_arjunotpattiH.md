@@ -20,6 +20,11 @@ title_full = "122 युधिष्ठिर, भीम और अर्जु�
 
 युधिष्ठिर, भीम और अर्जुनकी उत्पत्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गांधारियु ऒंदुवर्ष गर्भिणियागिरुवाग कुंतियु धर्मनिंद युधिष्ठिरनन्नु पडॆदुदु, अशरीरवाणि (1-7). दुर्योधननु हुट्टिद दिनदंदे कुंतियल्लि वायुविनिंद भीमसेनन जनन, अशरीरवाणि (8-14). पांडुवु इंद्रन कुरितु तपस्सन्नाचरिसि अवनिंद श्रेष्ठ मगनन्नु कॊडुत्तेनॆ ऎंब वरवन्नु पडॆयुवुदु (15-22). इंद्रनिंद कुंतियल्लि अर्जुनन जनन, अशरीरवाणि (23-37). अर्जुनन जननदिंदाद परम हर्ष (38-63). इन्नू अधिक मक्कळन्नु बयसिद पांडुविगॆ कुंतियु निराकरिसिद्दुदु (64-66).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "122 युधिष्ठिर, भीम और अर्जु�
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'O Janamejaya, when Gandhari's conception had been a full year old, it was then that Kunti summoned the eternal god of justice to obtain offspring from him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “जनमेजय! गांधारियु ऒंदु वर्षद गर्भिणियागिरुवाग कुंतियु गर्भक्कागि अच्युत धर्मनन्नु आह्वानिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And she offered without loss of time, sacrifices unto the god and began to duly repeat the formula that Durvasa had imparted to her some time before.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ देवियु कूडले बलिगळन्नित्तु धर्मनन्नु पूजिसि हिंदॆ दुर्वासनु कॊट्टिद्द जपवन्नु विधिवत्तागि जपिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -164,6 +179,11 @@ Then the god, overpowered by her incantations, arrived at the spot where Kunti w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+योगमूर्तिधर धर्मनन्नु सेरि आ वरारोहॆयु पुण्योभिपूजित शुक्लपक्ष अष्टमि तिथियल्लि आकाशदल्लि सूर्यनु मध्यगतिय अभिजित् मुहूर्तदल्लिरुवाग इंद्रन दिनदंदु उसिराडुव ऎल्ल जीविगळल्लियू श्रेष्ठ पुत्रनन्नु पडॆदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संयुक्ता सा हि धर्मेण योगमूर्तिधरेण ह।  
@@ -189,6 +209,11 @@ Then the god, overpowered by her incantations, arrived at the spot where Kunti w
 <details><summary>Ganguli</summary>
 
 And she brought his excellent child, who lived to acquire a great fame, at the eighth Muhurta called Abhijit, of the hour of noon of that very auspicious day of the seventh month (Kartika), viz., the fifth of the lighted fortnight, when the star Jyeshtha in conjunction with the moon was ascendant. And as soon as the child was born, an incorporeal voice (from the skies) said, 'This child shall be the best of men, the foremost of those that are virtuous. Endued with great prowess and truthful in speech, he shall certainly be the ruler of the earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुंतियु समृद्ध यशस्वि पुत्रनिगॆ जन्मवित्त वेळॆयल्लि मगनु हुट्टिदाक्षणवे अशरीर वाणियॊंदु हेळितु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -224,6 +249,13 @@ And she brought his excellent child, who lived to acquire a great fame, at the e
 <details><summary>Ganguli</summary>
 
 And this first child of Pandu shall be known by the name of Yudhishthira. Possessed of prowess and honesty of disposition, he shall be a famous king, known throughout the three worlds.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“इवनु धर्मभृतरल्लिये श्रेष्ठनागुत्तानॆ ऎन्नुवुदरल्लि संशयवे इल्ल. पांडुविन प्रथम सुतनु युधिष्ठिर ऎंदु विख्यातनागुत्तानॆ.
+
+मूरू लोकगळल्लि विश्रुत यशस्सु, तेजस्सु मत्तु उत्तम नडवळिकॆगळन्नु हॊंदिद राजनॆंदु प्रथितनागुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -266,6 +298,11 @@ And this first child of Pandu shall be known by the name of Yudhishthira. Posses
 "Pandu, having obtained that virtuous son, again addressed his wife and said.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धार्मिक सुतनन्नु पडॆद पांडुवु पुनः हेळिदनु: “क्षत्रियनिगॆ बलवे श्रेष्ठवॆंदु हेळुत्तारॆ. बलज्येष्ठ पुत्रनन्नु केळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धार्मिकं तं सुतं लब्ध्वा पाण्डुस्तां पुनरब्रवीत् ॥ १० ॥
@@ -299,6 +336,11 @@ And this first child of Pandu shall be known by the name of Yudhishthira. Posses
 <details><summary>Ganguli</summary>
 
 'The wise have declared that a Kshatriya must be endued with physical strength, otherwise he is no Kshatriya.' Therefore, ask thou for an offspring of superior strength.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पतिय मातुगळंतॆ अवळु वायुवन्नु आह्वानिसिदळु मत्तु अवनिंद भीम पराक्रमि, महाबाहु भीमनु जनिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -406,6 +448,13 @@ The god of wind thereupon begat upon her the child afterwards known as Bhima of 
 And upon the birth of that child endued with extraordinary strength, an incorporeal voice, O Bharata, as before, said, 'This child shall be the foremost of all endued with strength.' I must tell you, O Bharata, of another wonderful event that occurred alter the birth of Vrikodara (Bhima). While he fell from the lap of his mother upon the mountain breast, the violence of the fall broke into fragments the stone upon which he fell without his infant body being injured in the least. And he fell from his mother's lap because Kunti, frightened by a tiger, had risen up suddenly, unconscious of the child that lay asleep on her lap. And as she had risen, the infant, of body hard as the thunderbolt, falling down upon the mountain breast, broke into a hundred fragments the rocky mass upon which he fell.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आ अतिबलशालियु हुट्टिदाग अशरीरवाणियॊंदु “इवनु ऎल्ल बलशालिगळिगिंथ बलशालियागलु जनिसिद्दानॆ!” ऎंदु हेळितु.
+
+वृकोदरनु हुट्टिदाक्षणवे ऒंदु अद्भुतवु नडॆयितु. अवनु तायिय तॊडॆयिंद उरुळि बिद्दाग दॊड्ड गात्रद शिलॆये पुडिपुडियायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माज्जज्ञे महाबाहुर्भीमो भीमपराक्रमः ।  
@@ -453,6 +502,11 @@ And upon the birth of that child endued with extraordinary strength, an incorpor
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु हुलिय भयदिंद कुंतियु अवसरदल्लि तन्न तॊडॆय मेलॆ मलगिद्द वृकोदरनन्नु मरॆतु ऎद्दु निंतळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नान्वबुध्यत संसुप्तमुत्सङ्गे स्वे वृकोदरम्।  
@@ -481,6 +535,11 @@ And upon the birth of that child endued with extraordinary strength, an incorpor
 <details><summary>Ganguli</summary>
 
 And beholding this, Pandu wondered much.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ वज्रसंघात कुमारनु गिरिय मेलॆ बिद्दनु. अवनु बीळुवाग कॆळगिद्द शिलॆयु नूरारु चूरुगळागि ऒडॆयितु. ई रीति पुडियाद शिलॆयन्नु नोडिद पांडुवु विस्मितनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -517,6 +576,11 @@ And beholding this, Pandu wondered much.
 And it so happened that that very day on which Vrikodara was born, was also, O best of Bharatas, the birthday of Duryodhana who afterwards became the ruler of the whole earth.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! याव दिनदंदु भीमनु हुट्टिदनो अदे दिनदल्लि वसुधाधिप दुर्योधननू हुट्टिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (मघे चन्द्रमसा युक्ते सिंहे चाभ्युदिते गुरौ।  
@@ -551,6 +615,11 @@ And it so happened that that very day on which Vrikodara was born, was also, O b
 "After the birth of Vrikodara, Pandu again began to think, 'How am I to obtain a very superior son who shall achieve world-wide fame?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृकोदरनु हुट्टिद नंतरदल्लि पांडुवु “नानु हेगॆ उत्तम, लोकश्रेष्ठ पुत्रनन्नु पडॆयलि?” ऎंदु पुनः चिंतिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जाते वृकोदरे पाण्डुरिदं भूयोऽन्वचिन्तयत्।  
@@ -574,6 +643,11 @@ And it so happened that that very day on which Vrikodara was born, was also, O b
 <details><summary>Ganguli</summary>
 
 Every, thing in the world dependeth on destiny and exertion. But destiny can never be successful except by timely exertion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“याकॆंदरॆ ई लोकवु दैव मत्तु पुरुषकर्म इवॆरडर मेलू नडॆयुत्तदॆ. आ दैव ऎन्नुवुदु विधि मत्तु कालगळु सेरि बंदाग दॊरॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -603,6 +677,13 @@ Every, thing in the world dependeth on destiny and exertion. But destiny can nev
 <details><summary>Ganguli</summary>
 
 We have heard it said that Indra is the chief of the gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळिगळॆल्ल प्रधाननादवनु अप्रमेय बलोत्साहि, वीर्यवान, अमितद्युति राज इंद्रनॆंदु केळिल्लवे?
+
+अवनन्नु तपस्सिनिंद तृप्तिगॊळिसि महाबलशालि पुत्रनन्नु पडॆयुत्तेनॆ. ननगॆ अवनु कॊडुव पुत्रनु श्रेष्ठनागुत्तानॆ. आदुदरिंद नन्न कर्म, मनस्सु मत्तु मातुगळिंद महातपस्सन्नु तपिसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -639,6 +720,11 @@ We have heard it said that Indra is the chief of the gods.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर महातेजस्वि कौरव्य पांडुवु महर्षिगळॊंदिगॆ समालोचिसि, कुंतिगॆ ऒंदु वर्षपर्यंतद शुभ व्रतवन्ननुसरिसलु निर्देशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पाण्डुर्महाराजो मन्त्रयित्वा महर्षिभिः।  
@@ -665,6 +751,13 @@ We have heard it said that Indra is the chief of the gods.
 <details><summary>Ganguli</summary>
 
 Indeed, he is endued with immeasurable might and energy and prowess and glory. Gratifying him with my asceticism, I shall obtain from him a son of great strength. Indeed, the son he giveth me must be superior to all and capable of vanquishing in battle all men and creatures other than men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महाबाहुवु स्वतः ऒंदे कालमेलॆ निंतु हॆच्चिन एकाग्रतॆयिंद उग्र तपस्सन्नु कैगॊंडनु.
+
+भारत! आ धर्मात्मनु त्रिदशर ईश्वर देवनन्नु सूर्यनन्ने हिंबालिसि आराधिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -712,6 +805,11 @@ Indeed, he is endued with immeasurable might and energy and prowess and glory. G
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बहळ कालद नंतर वासवनु उत्तरिसिदनु: “मूरू लोकगळल्लि विश्रुत पुत्रनन्नु निनगॆ कॊडुत्तेनॆ. देवतॆगळ, ब्राह्मणर मत्तु सुहृदयर उद्देशगळन्नु साधिसुव, तन्न ऎल्ल शत्रुगळन्नू नाशपडिसुव श्रेष्ठ सुतनन्नु नीडुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -784,6 +882,11 @@ I shall, therefore, practise the severest austerities, with heart, deed and spee
 "It was after a long time that Indra (gratified with such devotion) approached Pandu and, addressing him, said, 'I shall give thee, O king, a son who will be celebrated all over the three worlds and who will promote the welfare of Brahmanas, kine and all honest men. The son I shall give thee will be the smiter of the wicked and the delight of friends and relatives. Foremost of all men, he will be an irresistible slayer of all foes.' Thus addressed by Vasava (the king of the celestials), the virtuous king of the Kuru race, well-recollecting those words, said unto Kunti, 'O fortunate one, thy vow hath become successful. The lord of the celestials hath been gratified, and is willing to give thee a son such as thou desirest, of superhuman achievements and great fame. He will be the oppressor of all enemies and possessed of great wisdom. Endued with a great soul, in splendour equal unto the Sun, invincible in battles, and of great achievements, he will also be extremely handsome. O thou of fair hips and sweet smiles, the lord of the celestials hath become gracious to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज कौरवनिगॆ महात्म वासवनु ई रीति हेळिद नंतर देवराजन मातन्नु स्मरिसुत्ता आ धर्मात्मनु कुंतिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः कौरवो राजा वासवेन महात्मना ॥ ३० ॥  
@@ -826,6 +929,11 @@ I shall, therefore, practise the severest austerities, with heart, deed and spee
 Invoking him, bring thou forth a child who will be the very home of all Kshatriya virtues.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नीतिमंतनू, महात्मनू, आदित्यसमतेजस्वियू, दुराधर्षनू, क्रियावंतनू, अतीव अद्भुत दर्शननू आद क्षत्रिय तेजस्विगळ धाम पुत्रनन्नु पडॆ सुश्रोणि! शुचिस्मिते! देवेंद्रन प्रसादवागिदॆ, अवनन्नु आह्वानिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रं जनय सुश्रोणि धाम क्षत्रियतेजसाम्।  
@@ -854,6 +962,11 @@ Invoking him, bring thou forth a child who will be the very home of all Kshatriy
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'The celebrated Kunti, thus addressed by her lord, invoked Sakra (the king of the gods) who thereupon came unto her and begat him that was afterwards called Arjuna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद आ यशस्विनियु शक्रनन्नु करॆदळु. आग देवेंद्रनु आगमिसि अर्जुननन्नु हुट्टिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -904,6 +1017,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ कुमारनु हुट्टुत्तिद्दंतॆये अशरीर वाणियॊंदु नभदल्लॆल्ला प्रतिध्वनिसिद महागंभीर स्वरदल्लि ई रीति घोषिसितु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातमात्रे कुमारे तु वागुवाचाशरीरिणी।  
@@ -938,6 +1056,13 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 And as soon as this child was born, an incorporeal voice, loud and deep as that of the clouds and filling the whole welkin, distinctly said, addressing Kunti in the hearing of every creature dwelling in that asylum, 'This child of thine, O Kunti, will be equal unto Kartavirya in energy and Siva in prowess. Invincible like Sakra himself he will spread thy fame far and wide. As Vishnu (the youngest of Aditi's sons) had enhanced Aditi's joy, so shall this child enhance thy joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कुंति! वीर्यदल्लि कार्तिवीर्यन सम, प्रराक्रमदल्लि शिबियन्नु होलुव, शक्रनंतॆ अजेयनागिरुव इवनु निन्न यशस्सन्नु पसरिसुत्तानॆ.
+
+विष्णुविनिंद अदितिय संतोषवु हेगॆ वृद्धियागित्तो हागॆ विष्णुसमनाद ई अर्जुननु निन्न संतोषवन्नू वर्धिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्तवीर्यसमः कुन्ति शिवतुल्यपराक्रमः ।  
@@ -963,6 +1088,11 @@ And as soon as this child was born, an incorporeal voice, loud and deep as that 
 <details><summary>Ganguli</summary>
 
 Subjugating the Madras, the Kurus along with the Somakas, and the people of Chedi, Kasi and Karusha, he will maintain the prosperity of the Kurus.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवनु मद्र, केकय, काशि, करूष, इवरॆल्लरन्नू गॆद्दु, कुरु राज्यक्कॆ सेरिसुत्तानॆ, मत्तु कुरुगळ संपत्तन्नु वृद्धिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -995,6 +1125,11 @@ Subjugating the Madras, the Kurus along with the Somakas, and the people of Ched
 <details><summary>Ganguli</summary>
 
 (Surfeited with libations at the sacrifice of king Swetaketu), Agni will derive great gratification from the fat of all creatures dwelling in the Khandava woods (to be burnt down) by the might of this one's arms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवनु तन्न भुजबलदिंद खांडव वनदल्लिरुव सर्वभूतगळ कॊब्बिनिंद हव्यवाहननिगॆ परम तृप्तियन्नु तरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1030,6 +1165,11 @@ Subjugating the Madras, the Kurus along with the Somakas, and the people of Ched
 This mighty hero, vanquishing all the effeminate monarchs of the earth, will, with his brothers perform three great sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई महाबलशालियु महीपालरन्नॆल्ल गॆद्दु भ्रातृगळ समेत मूरु यज्ञगळन्नु नॆरवेरिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ग्रामणीश्च महीपालानेष जित्वा महाबलः।  
@@ -1058,6 +1198,11 @@ This mighty hero, vanquishing all the effeminate monarchs of the earth, will, wi
 <details><summary>Ganguli</summary>
 
 In prowess, O Kunti, he will be even as Jamadagnya or Vishnu. The foremost of all men endued with prowess, he will achieve great fame.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुंति! जामदग्निय समनाद, पराक्रमदल्लि विष्णुवन्नु होलुव ई वीर्यवंत श्रेष्ठनु अपराजितनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1114,6 +1259,11 @@ He will gratify in battle (by his heroism) Sankara, the god of gods (Mahadeva), 
 He will also acquire all kinds of celestial weapons, and this bull among men will also retrieve the fortunes of his race.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ ऎल्ल दिव्यास्त्रगळु दॊरॆयुत्तवॆ मत्तु ई पुरुषर्षभनु कळॆदु होद संपत्तन्नु पुनः पडॆयुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा दिव्यानि चास्त्राणि निखिलेनाहरिष्यति।  
@@ -1139,6 +1289,13 @@ He will also acquire all kinds of celestial weapons, and this bull among men wil
 <details><summary>Ganguli</summary>
 
 'Kunti heard these extraordinary words, while lying in the room. And hearing those words uttered so loudly, the ascetics dwelling on the mountain of a hundred peaks, and the celestials with Indra sitting in their cars, became exceedingly glad. The sounds of the (invisible) drum filled the entire welkin. There were shouts of joy, and the whole region was covered with flowers showered down by invisible agents. The various tribes of celestials assembled together, began to offer their respectful adorations to the son of Pritha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुंतीपुत्रन जनन समयदल्लि ई अद्भुत मातुगळु आकाशदल्लि वायुविनिंद केळिबंदितु. कुंतियु ई मातुगळन्नु अवनिंदले केळिदळु.
+
+आ उच्छस्वरदल्लि हेळिद मातुगळन्नु शतशृंगदल्लि वासिसुत्तिद्द तपस्विगळॆल्लरू केळि परम हर्षितरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1176,6 +1333,11 @@ He will also acquire all kinds of celestial weapons, and this bull among men wil
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग आकाशदल्लि देवऋषिगळ, इंद्रर मत्तु दिवौकसर दुंदुभिगळ तुमुलवु केळिबंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आकाशे दुन्दुभीनां च बभूव तुमुलः स्वनः।  
@@ -1204,6 +1366,11 @@ He will also acquire all kinds of celestial weapons, and this bull among men wil
 <details><summary>Ganguli</summary>
 
 The sons of Kadru (Nagas), the son of Vinata, the Gandharvas, the lords of the creation, and the seven great Rishis, viz., Bharadwaja, Kasyapa, Gautama, Viswamitra, Jamadagni, Vasishtha, and the illustrious Atri who illumined the world of old when the Sun was lost, all came there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवगणगळु पार्थनन्नु गौरविसलु नॆरॆदाग पुष्पवृष्टिगळिंदॊडगूडिद महाघोषवु केळिबंदितु. कद्रुविन मक्कळु, विनतॆय मक्कळु, गंधर्वरु, अप्सरॆयरु, सर्व प्रजॆगळ नायकरु, मत्तु सप्त महर्षिगळु - भरद्वाज, कश्यप, गौतम, विश्वामित्र, जमदग्नि, वसिष्ठ, मत्तु भास्करन उदयदॊंदिगॆ काणिसिकॊळ्ळुव मत्तु अवन अस्तदॊंदिगॆ मरॆयागुव भगवान अत्रि -–ऎल्लरू बंदु सेरिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1259,6 +1426,11 @@ And Marichi, Angiras, Pulastya, Pulaha, Kratu, Daksha the lord of creation, the 
 <details><summary>Ganguli</summary>
 
 The various tribes of Apsaras, decked with celestial garlands and every ornament, and attired in fine robes, came there and danced in joy, chanting the praises of Vibhatsu (Arjuna). All around, the great Rishis began to utter propitiatory formulas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दिव्य मालांबरगळन्नु धरिसि सर्वालंकार भूषितॆ अप्सरॆयरु बीभत्सुवन्नु सुत्तुवरॆदु हाडुत्ता नृत्यमाडिदरु. गंधर्वरन्नॊडगॊंडु श्रीमान् तुंबुरुवु हाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1319,6 +1491,11 @@ And Tumvuru accompanied by the Gandharvas began to sing in charming notes.
 And Bhimasena and Ugrasena, Urnayus and Anagha. Gopati and Dhritarashtra and Suryavarchas the eighth, Yugapa and Trinapa, Karshni, Nandi, and Chitraratha, Salisirah the thirteenth, Parjanya the fourteenth, Kali the fifteenth, and Narada the sixteenth in this list, Vrihatta, Vrihaka, Karala of great soul, Brahmacharin, Vahuguna, Suvarna of great fame, Viswavasu, Bhumanyu, Suchandra, Sam and the celebrated tribes of Haha and Huhu gifted with wonderful melody of voice,--these celestial Gandharvas, O king, all went there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई ऎल्ल गंधर्वरु आ नरर्षभनन्नु हाडि हॊगळिदरु: भीमसेन, उग्रसेन, ऊर्णायु, अनघ, गोपति, धृतराष्ट्र, एळनॆय सूर्यवर्चाक्ष, युगप, तृणप, कार्ष्णि, नंदि, चित्ररथ, हदिमूरनॆयवनु शालिशिर, हदिनाल्कनॆयवनु पर्ज्यन्य, हदिनैदनॆय कलि, हदिनारनॆय नारद, महायशस्वि सद्दा, बृहदा, बृहक, कराल, ब्रह्मचारि, बहुगुण, विश्रुत सुपर्ण, विश्वावसु, भुमन्यु, हत्तनॆय सुचंद्र, मत्तु गीतमाधुर्य संपन्न विख्यात हह मत्तु आहुः.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनोग्रसेनौ च ऊर्णायुरनघस्तथा ।  
@@ -1357,6 +1534,11 @@ And Bhimasena and Ugrasena, Urnayus and Anagha. Gopati and Dhritarashtra and Sur
 Many illustrious Apsaras also of large eyes, decked with every ornament came there to dance and sing.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आयतलोचनॆ महाभागॆ अप्सरॆयरू कूड सहर्षदिंद सर्वालंकार भूषितॆयरागि हाडि कुणिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैवाप्सरसो हृष्टाः सर्वालंकारभूषिताः ।  
@@ -1388,6 +1570,11 @@ Many illustrious Apsaras also of large eyes, decked with every ornament came the
 <details><summary>Ganguli</summary>
 
 And Anuchana and Anavadya, Gunamukhya and Gunavara, Adrika and Soma, Misrakesi and Alambusha, Marichi and Suchika, Vidyutparna and Tilottama and Ambika, Lakshmana, Kshema Devi, Rambha, Manorama, Asita, Suvahu, Supriya, Suvapuh, Pundarika, Sugandha, Surasa, Pramathini, Kamya and Saradwati, all danced there together. And Menaka, Sahajanya, Karnika, Punjikasthala, Ritusthala, Ghritachi, Viswachi, Purvachiti, the celebrated Umlocha, Pramlocha the tenth and Urvasi the eleventh,--these large-eyed dancing girls of heaven,--came there and sang in chorus.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनुन, अनवद्य, प्रियमुख्य, गुणवर, अद्रिक, शचि, मिश्रकेशि, अलंबुष, मरीचि, शिचुक, विद्युत्पर्ण, तिलोत्तम, अग्निक, लक्षणा, क्षेम, देवि रंभा, मनोरमा, असिता, सुबाहु, सुप्रिय, सुवपु, पुंडरीका, सुगंधा, सुरथा, प्रमथिनी, काम्य, शरद्वती, इवरॆल्लरु अल्लि नृत्यगैदरु.  मेनका, सहजन्य, पर्णिका, पुंजिकस्थला, क्रतुस्थला, घृताची, विश्वाची, पूर्वचित्ता, उम्लोचा, हत्तनॆय प्रम्लोचा, हन्नॊंदनॆय ऊर्वशि, ई ऎल्ल आयतलोचनॆयरू हाडि कुणिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1431,6 +1618,11 @@ And Anuchana and Anavadya, Gunamukhya and Gunavara, Adrika and Soma, Misrakesi a
 And Dharti and Aryaman and Mitra and Varuna, Bhaga and Indra, Vivaswat, Pushan, Tvastri and Parjanya or Vishnu, these twelve Adityas came there to glorify Pandu's son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवन महिमॆयन्नु वर्धिसलोसुग अंबरदल्लि पावकनन्नू कूडि धातार, यम, मित्र, वरुण, अंश, भग, इंद्र, विवस्वान्, पूष, त्वष्ठा, सवित, पर्जन्य, विष्णु मॊदलाद आदित्यरु नॆरॆदिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उर्वश्येकादशी तासां जगुश्चायतलोचनाः ।  
@@ -1472,6 +1664,11 @@ And Dharti and Aryaman and Mitra and Varuna, Bhaga and Indra, Vivaswat, Pushan, 
 And, O king, Mrigavyadha, Sarpa, the celebrated Niriti, Ajaikapada, Ahivradhna, Pinakin, Dahana, Iswara, Kapalin, Sthanu and the illustrious Bhaga--these eleven Rudras,--also came there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अल्लि मृगव्याध, शर्व, निरृति, महायशस्वि अज, एकपाद, बुर्ध्न्य, परंतपि पिनाकी, दहन, ईश्वर, कपाली, स्थाणु, भगवन् भाव, मॊदलाद रुद्ररू नॆरॆदिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृगव्याधश्च सर्पश्च निर्ऋतिश्च महायशाः।  
@@ -1497,6 +1694,11 @@ And, O king, Mrigavyadha, Sarpa, the celebrated Niriti, Ajaikapada, Ahivradhna, 
 <details><summary>Ganguli</summary>
 
 And the twin Aswins, the eight Vasus, the mighty Maruts, the Viswedevas, and the Sadhyas, also came there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अश्विनि देवतॆगळु, अष्ट वसुगळु, महाबलशालि मरुतरु, विश्वेदेवरु, मत्तु साध्यरु अल्लि सुत्तुवरॆदिद्दरु. महाबलशालि, महाक्रोधि, तम्म तेजस्सिनिंद सुडुत्तिद्द कार्कोटक, शेष, भुजंगम वासुकि, कच्छप, अपकुंड, महोरग तक्षक मॊदलाद बहळष्टु नागगळु अल्लि सेरिद्दरु. अल्लि विनतॆय मक्कळाद तार्क्ष्य, अरिष्ठनेमि, गरुड, असितध्वज, अरुण मत्तु अरुणियरू सेरिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1600,6 +1802,11 @@ And only great Rishis crowned with ascetic success and not others saw those cele
 "The celebrated Pandu, tempted by the desire of having more children wished to speak again unto his wedded wife (for invoking some other god).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महदाश्वर्यवन्नु नोडि विस्मितराद मुनिसत्तमरु आ पांडवन कुरितु इन्नू अधिक गौरववन्नु तोरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् दृष्ट्वा महदाश्चर्यं विस्मिता मुनिसत्तमाः।  
@@ -1631,6 +1838,11 @@ And only great Rishis crowned with ascetic success and not others saw those cele
 But Kunti addressed him, saying, 'The wise do not sanction a fourth delivery even in a season of distress.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ महायशस्वि पुत्ररन्नु पडॆयुव आसॆयिंद पांडुवु पुनः दर्शनीय पत्नि कुंतियन्नु केळिदनु. आग अवळु अवनिगॆ हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डुस्तु पुनरेवैनां पुत्रलोभान्महायशाः ।  
@@ -1654,6 +1866,11 @@ But Kunti addressed him, saying, 'The wise do not sanction a fourth delivery eve
 <details><summary>Ganguli</summary>
 
 The woman having intercourse with four different men is called a Swairini (heanton), while she having intercourse with five becometh a harlot.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“आपत्तिनल्लियू नाल्कनॆय मगन कुरितु मातनाडुवुदिल्ल. मूरु मक्कळ नंतर अवळु चारिणि मत्तु नाल्कर नंतर बंधकी ऎंदु ऎन्निसिकॊळ्ळुत्ताळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1685,6 +1902,11 @@ The woman having intercourse with four different men is called a Swairini (heant
 <details><summary>Ganguli</summary>
 
 Therefore, O learned one, as thou art well-acquainted with the scripture on this subject, why dost thou, beguiled by desire of offspring, tell me so in seeming forgetfulness of the ordinance?'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई धर्मवन्नु तिळिदिरुव नीनु अदन्नु अतिक्रमिसि बुद्धिगम्यनागि ननगॆ इन्नू मक्कळन्नु पडॆयलु हेगॆ हेळुत्तीयॆ?””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1719,6 +1941,11 @@ Therefore, O learned one, as thou art well-acquainted with the scripture on this
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _पाण्डुने कहा—_ प्रिये! वास्तवमें धर्मशास्त्रका ऐसा ही मत है। तुम जो कुछ कहती हो, वह ठीक है।
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि पांडवोत्पत्ति ऎन्नुव नूराहदिनाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

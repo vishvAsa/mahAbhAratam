@@ -18,6 +18,11 @@ title_full = "073 शकुन्तला और दुष्यन्तका
 
 शकुन्तला और दुष्यन्तका गान्धर्व विवाह और महर्षि कण्वके द्वारा उसका अनुमोदन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुःषंतनु शकुंतलॆयन्नु विवाहवागलु केळिकॊळ्ळुवुदु (1-15). अवळ मगने तन्न वारसुदारनागुत्तानॆंदु भरवसॆयन्नु नीडि दुःषंतनु शकुंतलॆयन्नु कूडि हॊरटुहोदुदु (16-20). कण्वनु हिंदिरुगिदाग शकुंतलॆयन्नु संतविसि वरवन्नित्तिदुदु (21-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "073 शकुन्तला और दुष्यन्तका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुःषंतनु हेळिदनु: “राजपुत्री! कल्याणी! नीनु हेळिदुदॆल्लवू संयुक्तवागिदॆ. सुश्रोणि! नन्न भार्यॆयागु. निनगागि नानु एनु माडलि हेळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -67,6 +77,11 @@ _दुष्यन्त बोले—_ कल्याणि! तुम ज�
 "Vaisampayana continued, 'King Dushmanta, hearing all this, said, 'Well-spoken, O princess, this that thou hast said! Be my wife, O beautiful one! What shall I do for thee? Golden garlands, robes, ear-rings of gold, white and handsome pearls, from various countries, golden coins, finest carpets, I shall present thee this very day. Let the whole of my kingdom be thine today, O beautiful one!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शोभने! निनगोस्कर नानु इंदे सुवर्णमालॆ, वस्त्रगळु, कुंडलगळु, नाना रीतिय मुत्तु, वज्र, शुभ्र मणि रत्नगळु, इन्नू मुंताद वस्तुगळन्नु तरिसुत्तेनॆ. नन्न सर्व राज्यवन्नू निनगागि इडुत्तेनॆ. शोभने! नन्न भार्यॆयागु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुवर्णमालां वासांसि कुण्डले परिहाटके।  
@@ -92,6 +107,11 @@ _दुष्यन्त बोले—_ कल्याणि! तुम ज�
 <details><summary>Ganguli</summary>
 
 Come to me, O timid one, wedding me, O beautiful one, according to the Gandharva form. O thou of tapering thighs, of all forms of marriage, the Gandharva one is regarded as the first.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीरु! सुंदरि! रंभोरु! गांधर्व विवाह माडिकॊळ्ळोण. एकॆंदरॆ विवाहगळल्लॆल्ल गांधर्व विवाहवु श्रेष्ठवॆंदु हेळुत्तारॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -123,6 +143,11 @@ Come to me, O timid one, wedding me, O beautiful one, according to the Gandharva
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शकुंतलॆयु हेळिदळु: “राजन्! ईग नन्न पितनु फलाहारक्कॆंदु होगिद्दानॆ. स्वल्प समय प्रतीक्षिसु. अवने नन्नन्नु निनगॆ ऒप्पिसुत्तानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -249,6 +274,11 @@ _शकुन्तलाने कहा—_ राजन्! ब्राह�
 Therefore, according to the ordinance, thou canst certainly bestow thyself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुःषंतनु हेळिदनु: “वरारोहॆ! अनिंदितॆ! नीने नन्नन्नु स्वीकरिसबेकॆंबुदु नन्न इच्छॆ. नानु निनगागिये इद्देनॆ मत्तु नन्न मनस्सु निन्नल्लिये इदॆ ऎन्नुवुदन्नु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इच्छामि त्वां वरारोहे भजमानामनिन्दिते।  
@@ -273,6 +303,11 @@ _दुष्यन्त बोले—_ वरारोहे! तुम्�
 <details><summary>Ganguli</summary>
 
 There are, in all, eight kinds of marriages.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तनगॆ ताने बंधु मत्तु तन्नन्नु ताने अनुसरिसबेकु. आदुदरिंद धर्मद प्रकार तन्नन्नु ताने दानवागि कॊट्टुकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -312,6 +347,11 @@ There are, in all, eight kinds of marriages.
 <details><summary>Ganguli</summary>
 
 These are Brahma, Daiva, Arsha, Prajapatya, Asura, Gandharva, Rakshasa, and Paisacha, the eighth. Manu, the son of the self-create, hath spoken of the appropriateness of all these forms according to their order.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मस्मृतिगळु विवाहगळन्नु ऎंटु प्रकारगळल्लि विंगडिसिवॆ. ब्रह्म, दैव, आर्ष, प्रजापत्य, असुर, गंधर्व, राक्षस मत्तु पैशाच ऎंब ऎंटु बगॆयवॆंदु हेळुत्तारॆ. पूर्वदल्लि याव प्रकारवु यारिगॆ धर्मसम्मतवादद्दु ऎंदु स्वयंभुवु मनुविगॆ हेळिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -358,6 +398,11 @@ These are Brahma, Daiva, Arsha, Prajapatya, Asura, Gandharva, Rakshasa, and Pais
 Know, O faultless one, that the first four of these are fit for Brahmanas, and the first six for Kshatriyas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनिंदिते! मॊदलनॆय नाल्कु प्रकारगळु ब्राह्मणरिगॆ सरियादद्दु. मत्तु मॊदलनॆय आरु प्रकारगळु क्षत्रियरिगॆ धर्मयुतवादद्दु ऎंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रशस्तांश्चतुरः पूर्वान् ब्राह्मणस्योपधारय ।  
@@ -387,6 +432,11 @@ Know, O faultless one, that the first four of these are fit for Brahmanas, and t
 <details><summary>Ganguli</summary>
 
 As regards kings, even the Rakshasa form is permissible. The Asura form is permitted to Vaisyas and Sudras. Of the first five the three are proper, the other two being improper.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजरिगॆ राक्षस पद्धतिय विवाहवू कूड सरियॆनिसल्पट्टिदॆ. असुर पद्धतियु वैश्य मत्तु शूद्ररिगॆंदु हेळल्पट्टिदॆ. मॊदलनॆय ऐदु प्रकारगळल्लि, मूरु धर्मप्रकारवादद्दु मत्तु ऎरडु अधर्मवॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -425,6 +475,11 @@ As regards kings, even the Rakshasa form is permissible. The Asura form is permi
 The Paisacha and the Asura forms should never be practised. These are the institutes of religion, and one should act according to them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पैशाच मत्तु असुर प्रकारगळंतॆ ऎंदू विवाहवागबारदु. धर्मस्मृतिगळल्लि हेळिरुवंतह इवुगळॆल्लवू परिपालिसबेकादंथवुगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पैशाच आसुरश्चैव न कर्तव्यौ कदाचन।  
@@ -461,6 +516,11 @@ The Paisacha and the Asura forms should never be practised. These are the instit
 The Gandharva and the Rakshasa form are consistent with the practices of Kshatriyas. Thou needst not entertain the least fear. There is not the least doubt that either according to any one of these last-mentioned forms, or according to a union of both of them, our wedding may take place. O thou of the fairest complexion, full of desire I am, thou also in a similar mood mayst become my wife according to the Gandharva form.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गांधर्व मत्तु राक्षस विवाहगळु क्षत्रियरिगॆ धार्मिकवादवुगळु. नीनु शंकिसबेड. ई ऎरडरल्लि ऒंदु अथवा मिश्रणवु सरि ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गान्धर्वराक्षसौ क्षत्रे धर्म्यौ तौ मा विशङ्किथाः।  
@@ -485,6 +545,11 @@ The Gandharva and the Rakshasa form are consistent with the practices of Kshatri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वरवर्णिनी! नानु कामदिंद तुंबिद्देनॆ, नीनू कूड कामदिंदिद्दीयॆ. आद्दरिंद नीनु गांधर्व विवाहद प्रकार नन्न भार्यॆयागबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -517,6 +582,11 @@ The Gandharva and the Rakshasa form are consistent with the practices of Kshatri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शकुंतलॆयु हेळिदळु: “पौरवश्रेष्ठ! इवॆल्लवू धर्मपथदल्लिये इद्दुदादरॆ मत्तु नाने नन्न प्रभु, मत्तु नन्नन्नु नाने कॊडबल्लॆ ऎन्नुवुदादरॆ, नन्न ई नियमगळन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि धर्मपथस्त्वेष यदि चात्मा प्रभुर्मम।  
@@ -538,6 +608,11 @@ _शकुन्तलाने कहा—_ पौरवश्रेष्ठ!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! बेरॆ यारू इल्लद, नाविब्बरे इरुव ई एकांतदल्लि ननगॆ ऒंदु सत्य वचनवन्नु नीडु. नन्नल्लि हुट्टिद पुत्रनु निन्न नंतरदल्लि युवराजनागबेकु. नानु सत्यवन्नु हेळुत्तिद्देनॆ. दुःषंत! इदु हीगॆये आगुवुदादरॆ नन्न निन्न संगमवागलि.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -566,6 +641,11 @@ _शकुन्तलाने कहा—_ पौरवश्रेष्ठ!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजनु ऒंदु स्वल्पवू विचारिसदॆ “हागॆये आगलि” ऎंदनु. “शुचिस्मिते! निन्नन्नु नन्न नगरक्कॆ करॆदॊय्युत्तेनॆ. सुश्रोणि! सत्यवन्नु हेळबेकॆंदरॆ नीनु इवॆल्लवुगळिगू अर्हॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमस्त्विति तां राजा प्रत्युवाचाविचारयन्।  
@@ -589,6 +669,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि आ राजर्षियु अनिंदितगामिनियन्नु विधिवत्तागि पाणिग्रहण माडि, अवळन्नु कूडिदनु.
+
+“शुचिस्मिते! निनगोस्कर चतुरंग सेनॆयन्नु कळुहिसि निन्नन्नु नन्न निवासक्कॆ करॆयिसिकॊळ्ळुत्तेनॆ” ऎंदु पुनः पुनः आश्वासनॆगळन्नित्तु अवनु तन्न नगरिगॆ हिंदिरुगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -676,6 +763,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana continued, 'The monarch, without taking time to consider at once told her, 'Let it be so.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! ई रीति अवळिगॆ भरवसॆयन्नित्तु आ नृपनु हॊरटुहोदनु. होगुत्तिरुवाग आ पार्थिवनु मनस्सिनल्लिये काश्यपन कुरितु योचिसिदनु.
+
+“आ तपस्वि भगवाननु इदन्नॆल्ल केळि एनु माडुत्तानो” ऎंदु चिंतिसुत्ता अवनु तन्न पुरवन्नु सेरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति तस्याः प्रतिश्रुत्य स नृपो जनमेजय।  
@@ -705,6 +799,11 @@ I will even take thee, O thou of agreeable smiles, with me to my capital. I tell
 "Vaisampayana continued, 'O Janamejaya, having promised so unto her, the king went away. And as he retraced his way homewards, he began to think of Kasyapa. And he asked himself, 'What will the illustrious ascetic say, after he has known all?' Thinking of this, he entered his capital.
 
 "The moment the king had left, Kanwa arrived at his abode.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हॊरटुहोद स्वल्प समयदल्लिये कण्वनु आश्रमक्कॆ हिंदिरुगिदनु. आदरॆ शकुंतलॆयु नाचिकॊंडु अवनन्नु स्वागतिसलु हॊरबरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -846,6 +945,11 @@ _शकुन्तला बोली—_ तात! इलिलकुमा�
 That great ascetic, however, possessed of spiritual knowledge, knew all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महातपस्वि कण्वनादरू तन्न दिव्यज्ञानदिंद ऎल्लवन्नू तिळिदुकॊंडनु. तन्न दिव्य दृष्टियिंद ऎल्लवन्नू कंडुकॊंड भगवाननु संतोषगॊंडु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विज्ञायाथ च तां कण्वो दिव्यज्ञानो महातपाः।  
@@ -871,6 +975,11 @@ That great ascetic, however, possessed of spiritual knowledge, knew all.
 Indeed beholding everything with his spiritual eye, the illustrious one was pleased, and addressing her, said, 'Amiable one, what hath been done by thee today in secret, without, having waited for me--viz., intercourse with a man--hath not been destructive of thy virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“इंदु नीनु गौप्यवागि नानु बरुवुदन्नु कायदे राजनॊंदिगॆ समागम माडिद कार्यवु ऒळ्ळॆयदे आगिदॆ. इदरिंद नीनु धर्मघातकियागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वयाद्य भद्रे रहसि मामनादृत्य यः कृतः।  
@@ -894,6 +1003,11 @@ Indeed beholding everything with his spiritual eye, the illustrious one was plea
 <details><summary>Ganguli</summary>
 
 Indeed, union according to the Gandharva form, of a wishful woman with a man of sensual desire, without mantras of any kind, it is said, is the best for Kshatriyas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सकामिगळु सकामदिंद मंत्रगळिल्लदॆये रहस्यदल्लि गांधर्व विवाहवन्नु माडिकॊळ्ळुवुदु क्षत्रियरिगॆ श्रेष्ठवॆंदे हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -923,6 +1037,13 @@ Indeed, union according to the Gandharva form, of a wishful woman with a man of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शकुंतलॆ! निन्न पतियॆंदु स्वीकरिसिद आ पुरुषोत्तम दुःषंतनु धर्मात्मनू महात्मनू आगिद्दानॆ.
+
+निन्नल्लि जनिसुव पुत्रनु लोकदल्लि महात्मनू महाबलशालियू आगुत्तानॆ. अवनु सागरदिंद आवरिसल्पट्ट ई ऎल्ल मेदिनियन्नू भोगिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -959,6 +1080,11 @@ Indeed, union according to the Gandharva form, of a wishful woman with a man of 
 That best of men, Dushmanta, is also high-souled and virtuous.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महात्मनु तन्न वैरिगळ विरुद्ध हॊरटाग यारिगू अवनन्नु सोलिसलिक्कागुवुदिल्ल, मत्तु अवनु चक्रवर्तियॆंदु ऎनिसिकॊळ्ळुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परं चाभिप्रयातस्य चक्रं तस्य महात्मनः।  
@@ -984,6 +1110,11 @@ That best of men, Dushmanta, is also high-souled and virtuous.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवळु अवनु हॊत्तिद्द फल भारवन्नु कॆळगिळिसि अवुगळन्नु सरियाद जागदल्लि इरिसि, अवन पादगळन्नु तॊळॆदळु. मुनियु विश्रांति हॊंदिद नंतर हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रक्षाल्य पादौ सा विश्रान्तं मुनिमब्रवीत्।  
@@ -1008,6 +1139,11 @@ That best of men, Dushmanta, is also high-souled and virtuous.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नानु पतियन्नागि स्वीकरिसिद आ पुरुषोत्तम दुःषंतनिगॆ नीनु अनुग्रहिसबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1035,6 +1171,11 @@ _शकुन्तलाने कहा—_ भगवन्! मैंने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कण्वनु हेळिदनु: “वरवर्णिनि! निनगोस्कर अवनिगॆ नानु अनुग्रहिसुत्तेनॆ. नन्निंद बेकाद निनगिष्ट वरवॊंदन्नु केळु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1079,6 +1220,11 @@ Thou hast, O Sakuntala, accepted him for thy husband. The son that shall be born
 "Kanwa replied, 'O thou of the fairest complexion, for thy sake I am inclined to bless him. But receive from me, O blessed one, the boon that thou desirest.'
 
 "Vaisampayana continued, 'Sakuntala, thereupon, moved by desire of benefiting Dushmanta, asked the boon that the Paurava monarchs might ever be virtuous and never deprived of their thrones.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग दुःषंतनिगॆ हितवन्ने बयसुत्तिद्द शकुंतलॆयु “पौरवरु सदा धर्मिष्ठरागिरलि मत्तु अवरिगॆ ऎंदू राज्यच्युतियागदिरलि” ऎंदु केळिकॊंडळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1142,6 +1288,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _कण्व बोले—_ बेटी! आजसे तू महात्मा राजा दुष्यन्तकी महारानी है। अतः पतिव्रता स्त्रियोंका जो बर्ताव तथा सदाचार है, उसका निरन्तर पालन कर।
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि शकुंतलोपाख्यानदल्लि अरवत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

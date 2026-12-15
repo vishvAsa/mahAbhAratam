@@ -34,6 +34,11 @@ title_full = "064 विदुरका कौटुम्बिक कलहस
 "Vidura said, 'We have heard, O sire, from old men, that once on a time a fowler spread his net on the ground for catching feathery denizens of the air.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “हिंदॆ ओर्व हक्किहिडियुववनु हक्किगळन्नु हिडियलु नॆलद मेलॆ बलॆयन्नु बीसिद ऎंदु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शकुनीनामिहार्थाय पाशं भूमावयोजयत् ।  
@@ -64,6 +69,11 @@ _विदुरजी कहते हैं—_ तात! हमने पू
 And in that net were ensnared at the same time two birds that lived together. And taking the net up, the two winged creatures soared together into the air.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवुगळल्लि बुद्धिवंतरागिद्द, रॆक्कॆगळ बलदल्लि मत्तु पौरुषदल्लि समनागिद्द ऎरडु पक्षिगळु ऒंदु उपायवन्नु माडि आ बलॆयन्ने ऎत्तिकॊंडु आकाशवन्नेरिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् द्वौ शकुनौ बद्धौ युगपत् सहचारिणौ।  
@@ -89,6 +99,11 @@ And in that net were ensnared at the same time two birds that lived together. An
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ पक्षिगळु हारिहोदुदन्नु नोडि हक्किहिडियुववनु अनिर्विण्णनागदे अवु होदॆडॆयल्लिये हिंबालिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +135,11 @@ And in that net were ensnared at the same time two birds that lived together. An
 And seeing them soar into the sky, the fowler, without giving way to despair, began to follow them in the direction they flew, Just then, an ascetic living in a hermitage (close by), who had finished his morning prayers, saw the fowler running in that manner hoping still to secure the feathery creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पक्षियन्नु बेटॆयाडुववनु हागॆ ओडि होगुत्तिद्दुदन्नु अल्लिये आश्रमदल्लिद्द, आह्नीकवन्नु माडुत्तिद्द मुनियोर्वनु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तमनुधावन्तं मृगयुं शकुनार्थिनम्।  
@@ -145,6 +165,11 @@ And seeing them soar into the sky, the fowler, without giving way to despair, be
 And seeing that tenant of the earth quickly pursuing those tenants of the air, the ascetic, O Kaurava, addressed him in this Sloka,--O fowler, it appears very strange and wonderful to me that thou, that art a treader of the earth, pursuest yet a couple of creatures that are tenants of the air.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! अंतरिक्षदल्लि हारिहोगुत्तिद्द अवरन्नु शीघ्रवागि भूमियुमेलॆ ओडि होगि अनुसरिसुत्तिद्द अवनन्नु आ मुनियु ई श्लोकदल्लि प्रश्निसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावन्तरिक्षगौ शीघ्रमनुयान्तं महीचरम् ।  
@@ -164,6 +189,11 @@ And seeing that tenant of the earth quickly pursuing those tenants of the air, t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“मृगहन्! इदु आश्चर्यवागि तोरुत्तिदॆ. पक्षिगळु हारिकॊंडु होगत्तिवॆ. नीनु काल्नडुगॆयल्लि अनुसरिसुत्तिद्दीयॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +220,11 @@ And seeing that tenant of the earth quickly pursuing those tenants of the air, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हक्कि हिडियुववनु हेळिदनु: ‘इवरिब्बरू ऒट्टागि नन्न बलॆयन्नु अपहरिसिकॊंडु होगुत्तिद्दारॆ. आदरॆ अवरल्लि बिडुकु बंदाग अवु नन्न वशवागुत्तवॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाशमेकमुभावेतौ सहितौ हरतो मम।  
@@ -215,6 +250,11 @@ _व्याध बोला—_ मुने! ये दोनों पक्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “मृत्युवन्नु समीपिसिद्द आ ऎरडु पक्षिगळु विवादक्कॆ तॊडगिदवु. तुंबा दुर्बुद्धियागिद्द अवु हॊडॆदाडि भूमिय मेलॆ बिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ विवादमनुप्राप्तौ शकुनौ मृत्युसंधितौ।  
@@ -234,6 +274,11 @@ _विदुरजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हॊडॆदाटदल्लि मग्नरागिद्द आ मृत्युपाशगळिगॆ सिलुकिद अवरिगॆ तिळियदंतॆ बेटॆगारनु बंदु अवुगळन्नु हिडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +307,11 @@ The fowler said, 'These two, united together, are taking away my snare. There, h
 "Vidura continued, 'The two birds, doomed to death, soon after quarrelled. And when the foolish pair quarrelled, they both fell on the earth. And when, ensnared in the meshes of death, they began to contend angrily against each other, the fowler approached unperceived and sized them both. Even thus those kinsmen who fall out with one another for the sake of wealth fall into the hands of the enemy like the birds I have cited, in consequence of their quarrel. Eating together, talking together,--these are the duties of kinsmen, and not contention under any circumstances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ संपत्तिगॆ हॊडॆदाडुव दायादिगळु अवर जगळदिंद ई पक्षिगळंतॆ अवर शत्रुगळ वशरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ये ज्ञातयोऽर्थेषु मिथो गच्छन्ति विग्रहम्।  
@@ -287,6 +337,11 @@ The fowler said, 'These two, united together, are taking away my snare. There, h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒट्टिगे ऊटमाडुवुदु, ऒट्टिगे मातुकथॆगळन्नाडुवुदु, ऒट्टिगे कूडिकॊंडिरुवुदु दायादिगळु माडबेकाद कॆलसगळु. ऎंदिगू विरोधवुंटागबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्भोजनं संकथनं सम्प्रश्नोऽथ समागमः।  
@@ -310,6 +365,11 @@ The fowler said, 'These two, united together, are taking away my snare. There, h
 <details><summary>Ganguli</summary>
 
 Those kinsmen, that with loving hearts wait on the old, become unconquerable like a forest guarded by lions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लियवरॆगॆ अवरु ऎल्लरू सुमनस्करागि वृद्धरन्नु पूजिसुत्तारो अल्लियवरॆगॆ अवरु सिंहदिंद रक्षितवाद काडिनंतॆ अगम्यरागिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -337,6 +397,11 @@ Those kinsmen, that with loving hearts wait on the old, become unconquerable lik
 While those, O bull of the Bharata race, that having won enormous riches nevertheless, behave like mean-minded men, always contribute to the prosperity of their foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! यारु उत्तम ऐश्वर्यवन्नु पडॆदू दीनरंतॆ वर्तिसुत्तारो अवरु यावागलू तम्म वैरिगळ ऐश्वर्यवन्नु हॆच्चिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येऽर्थं संततमासाद्य दीना इव समासते।  
@@ -362,6 +427,11 @@ While those, O bull of the Bharata race, that having won enormous riches neverth
 Kinsmen, O Dhritarashtra, O bull of the Bharata race, are like charred brands, which blaze up when united but only smoke when disunited. I will now tell thee something else that I saw on a mountain-breast.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! धृतराष्ट्र! दायादिगळु कॆंडगळिद्दंतॆ. ऒट्टिगे इद्दरॆ उरियुत्तवॆ. बेरॆ बेरॆयादरॆ केवल हॊगॆयन्नु कॊडुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धूमायन्ते व्यपेतानि ज्वलन्ति सहितानि च।  
@@ -385,6 +455,11 @@ Kinsmen, O Dhritarashtra, O bull of the Bharata race, are like charred brands, w
 <details><summary>Ganguli</summary>
 
 Having listened to that also, do, O Kaurava, what is for thy best.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! गिरियल्लि नानु एनु कंडॆ ऎन्नुवुदन्नू हेळुत्तेनॆ. अदन्नू केळिकॊंडु हेगॆ श्रेयस्सागुत्तदॆयो हागॆ माडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -684,6 +759,11 @@ O Dhritarashtra, take king Yudhishthira on thy lap since both parties can, under
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज धृतराष्ट्र! आप राजा युधिष्ठिरको अपनी गोदमें बैठा लीजिये; क्योंकि जब दोनों पक्षोंमें युद्ध छिड़ जायगा, तब विजय किसकी होगी, यह निश्चितरूपसे नहीं कहा जा सकता॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि यानसंधि पर्वदल्लि विदुरवाक्यदल्लि अरवत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

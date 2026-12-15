@@ -20,6 +20,11 @@ title_full = "195 व्यासजीके सामने द्रौपद
 
 व्यासजीके सामने द्रौपदीका पाँच पुरुषोंसे विवाह होनेके विषयमें द्रुपद, धृष्टद्युम्न और युधिष्ठिरका अपने-अपने विचार व्यक्त करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ऒब्ब स्त्रीयु हलवारु पुरुषर पत्नियादरॆ धर्मसंकरवागुवुदिल्लवे ऎंदु केळलु व्यासनु ऎल्लर अभिप्रायगळन्नु केळुवुदु (1-19). सनातन धर्मवन्नु द्रुपदनिगॆ मात्र हेळुवुदागि व्यासनु द्रुपदनन्नु अंतःपुरद एकांतक्कॆ करॆदुकॊंडु होदुदु (20-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "195 व्यासजीके सामने द्रौपद
 (Vaivahika Parva continued)
 
 "Vaisampayana said, 'Then all the Pandavas and the illustrious king of the Panchalas and all others there present stood up and saluted with reverence the illustrious Rishi Krishna (Dwaipayana). The high-souled Rishi, saluting them in return and enquiring after their welfare, sat down on a carpet of gold. And commanded by Krishna (Dwaipayana) of immeasurable energy, those foremost of men all sat down on costly seats.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “माहात्म कृष्णनन्नु नोडिदाक्षणवे महायश पांडव मत्तु पांचाल सर्वरू मेलॆद्दु पूजिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 A little after, O monarch, the son of Prishata in sweet accents asked the illustrious Rishi about the wedding of his daughter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरिगू प्रतिवंदिसि कुशलवन्नु विचारिसिद महामननु शुभ्र कांचनद आसनदल्लि कुळितुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिनन्द्य स तां पूजां पृष्ट्‌वा कुशलमन्ततः।  
@@ -91,6 +106,11 @@ A little after, O monarch, the son of Prishata in sweet accents asked the illust
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अमिततेजस्वि महर्षि द्विपदरल्लि श्रेष्ठ कृष्णनिंद अनुज्ञॆयन्नु पडॆद ऎल्लरू तम्म तम्म आसनगळल्लि कुळितुकॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -117,6 +137,13 @@ A little after, O monarch, the son of Prishata in sweet accents asked the illust
 <details><summary>Ganguli</summary>
 
 And he said, 'How, O illustrious one, can one woman become the wife of many men without being defiled by sin? O, tell me truly all about this.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वल्पसमयद नंतर विशांपति पार्षतनु मधुर वाणियल्लि द्रौपदिय कुरितु महात्मनन्नु केळिदनु.
+
+“ऒब्ब स्त्रीयु हलवारु पुरुषर पत्नियादरू धर्मसंकरवागदे इरुवुदु हेगॆ साध्य? भगवन्! इवॆल्लवन्नू यथावत्तागि नमगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -149,6 +176,11 @@ And he said, 'How, O illustrious one, can one woman become the wife of many men 
 <details><summary>Ganguli</summary>
 
 Hearing these words Vyasa replied, 'This practice, O king, being opposed to usage and the Vedas, hath become obsolete. I desire, however, to hear what the opinion of each of you is upon this matter.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “धर्मक्कॆ विप्रलंभवॆनिसिकॊंड, लोकवेदगळिगॆ विरोधवॆनिसुव इदर कुरितु नीवु प्रतियॊब्बर स्वंत अभिप्रायगळन्नु तिळिय बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -186,6 +218,11 @@ _व्यासजीने कहा—_ अत्यन्त गहन ह�
 "Hearing these words of the Rishi, Drupada spoke first, saying, 'The practice is sinful in my opinion, being opposed to both usage and the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रुपदनु हेळिदनु: “लोकवेद विरुद्धवाद इदु अधर्मवॆंदु नन्न मत. द्विजसत्तम! बहुमंदिगळिगॆ पत्नियु ऒब्बळे इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मो‌ऽयं मम मतो विरुद्धो लोकवेदयोः।  
@@ -209,6 +246,11 @@ _द्रुपद बोले—_ द्विजश्रेष्ठ! म�
 <details><summary>Ganguli</summary>
 
 O best of Brahmanas, nowhere have I seen many men having one wife. The illustrious ones also of former ages never had such a usage amongst them. The wise should never commit a sin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆंदू महात्मरु यारू ई धर्मवन्नु आचरिसलिल्ल. ऒब्बनिगिंथ हॆच्चु पतियन्नु हॊंदुवुदु सनातन धर्मवल्ल मत्तु आचरिसुवंतिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -245,6 +287,11 @@ I, therefore, can never make up mind to act in this way. This practice always ap
 "Yudhishthira then spoke, saying, 'My tongue never uttereth an untruth and my heart never inclineth to what is sinful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नानु इदन्नु नडॆसिकॊडबेको बेडवो ऎंदु निर्धरिसलारॆ. ननगॆ इदॊंदु धर्मसंदेह संदिग्धवॆंदु तोरुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं न करोम्येनं व्यवसायं क्रियां प्रति।  
@@ -275,6 +322,11 @@ I, therefore, can never make up mind to act in this way. This practice always ap
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धृष्टध्युम्ननु हेळिदनु: “द्विजर्षभ! ब्रह्मन्! तपोधन! ज्येष्ठ भ्रातनु तन्न तम्मन भार्यॆयॊंदिगॆ कूडिकॊंडू धर्मवंतनागिरलु हेगॆ साध्य?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यवीयसः कथं भार्यां ज्येष्ठो भ्राता द्विजर्षभ।  
@@ -300,6 +352,11 @@ _धृष्टद्युम्न बोले—_ द्विजश्र�
 <details><summary>Ganguli</summary>
 
 When my heart approveth of it, it can never be sinful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूक्ष्म धर्मद गतियन्नु अर्थमाडिकॊळ्ळलु ऎंदू साध्यवागलारदु. ब्रह्मन्! इदु धर्मवो अधर्मवो ऎंदु निर्धरिसुवुदु नम्मंथवरिगॆ शक्यविल्ल. आदुदरिंद कृष्णॆयु ऐवर राणियागबहुदो अथवा इल्लवो ऎंदु निर्धरिसलु नमगॆ साध्यवागुत्तिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -342,6 +399,13 @@ When my heart approveth of it, it can never be sinful.
 <details><summary>Ganguli</summary>
 
 I have heard in the Purana that a lady of name Jatila, the foremost of all virtuous women belonging to the race of Gotama had married seven Rishis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “नन्न मातु सुळ्ळन्नाडुवुदिल्ल मत्तु नन्न मतियु अधर्मवन्नु योचिसुवुदिल्ल. नन्न मनस्सु इदन्नु प्रोत्साहिसुत्तिदॆ ऎंदरॆ इदु ऎंदू अधर्मवागिरलु साध्यविल्ल.
+
+धर्मभृतरल्लि श्रेष्ठ! पुराणगळल्लियू कूड जटिला ऎंब हॆसरिन गौतमियोर्वळु एळु ऋषिगळॊडनॆ कूडिद्दळु ऎंदु नावु केळिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -396,6 +460,11 @@ So also an ascetic's daughter, born of a tree, had in former times united hersel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मज्ञसत्तम! गुरुविन वचनवे धर्मवॆंदु हेळुत्तारॆ. गुरुगळल्लॆल्ला जननिये परम गुरुवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरोर्हि वचनं प्राहुर्धर्म्यं धर्मज्ञसत्तम।  
@@ -419,6 +488,11 @@ So also an ascetic's daughter, born of a tree, had in former times united hersel
 <details><summary>Ganguli</summary>
 
 O foremost of all that are acquainted with the rules of morality, it is said that obedience to superior is ever meritorious. Amongst all superiors, it is well-known that the mother is the foremost. Even she hath commanded us to enjoy Draupadi as we do anything obtained as alms. It is for this, O best of Brahmanas, that I regard the (proposed) act as virtuous.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजवरोत्तम! अवळे नमगॆ भिक्षॆयंतॆ हंचिकॊळ्ळि ऎंदु हेळिद्दाळॆ. आदुदरिंद नानु इदन्ने धर्मवॆंदु तिळियुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -449,6 +523,11 @@ O foremost of all that are acquainted with the rules of morality, it is said tha
 <details><summary>Ganguli</summary>
 
 "Kunti then said, 'The act is even so as the virtuous Yudhishthira hath said.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुंतियु हेळिदळु: “धर्मचारि युधिष्ठिरनु हेळिद हागॆये नडॆयितु. सुळ्ळिन कुरितु ननगॆ तीव्र भयविदॆ. ई सुळ्ळिनिंद नानु हेगॆ हॊरबरलि?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -488,6 +567,11 @@ _कुन्तीने कहा—_ धर्मका आचरण कर�
 I greatly fear, O Brahmana, lest my speech should become untrue. How shall I be saved from untruth?'
 
 "When they had all finished speaking, Vyasa said, 'O amiable one, how shall thou be saved from the consequence of untruth? Even this is eternal virtue! I will not, O king of the Panchalas, discourse on this before you all.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “भद्रे! सुळ्ळिनिंद बिडुगडॆयागुत्तदॆ. इदे सनातन धर्म. आदरॆ नानु इदन्नु निमगॆल्लरिगू हेळुवुदिल्ल. ई सनातन धर्मवु एनु मत्तु अदु हेगॆ बंदितु ऎन्नुवुदन्नु स्वयं पांचालनु मात्र नन्निंद केळुत्तानॆ. कौंतेयनु हेळिद्दुदे धर्म ऎन्नुवुदरल्लि संशयवे इल्ल.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -549,6 +633,11 @@ But thou alone shalt listen to me when I disclose how this practice hath been es
 "Vaisampayana continued, 'Then the illustrious Vyasa--the master Dwaipayana--rose, and taking hold of Drupada's hand led him to a private apartment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भगवान् प्रभु द्वैपायन व्यासनु राजन कैगळन्नु हिडिदु राजन अंतःपुरवन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत उत्थाय भगवान् व्यासो द्वैपायनः प्रभुः।  
@@ -579,6 +668,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 The Pandavas and Kunti and Dhrishtadyumna of Prishata's race sat there, waiting for the return of Vyasa and Drupada.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरु, कुंति, मत्तु पार्षत धृष्टध्युम्ननु विचेतसरागि अवरिब्बर प्रतीक्षॆयल्लि अल्लिये निंतुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवाश्चापि कुन्ती च धृष्टद्युम्नश्च पार्षतः।  
@@ -607,6 +701,11 @@ The Pandavas and Kunti and Dhrishtadyumna of Prishata's race sat there, waiting 
 <details><summary>Ganguli</summary>
 
 Meanwhile, Dwaipayana began his discourse with illustrious monarch for explaining how the practice of polyandry could not be regarded as sinful.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग द्वैपायननु महात्म नरेंद्रनिगॆ ऒब्बळिगे बहुमंदि पतिगळागुव धर्मवु हेगॆ बंदितॆंदु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -644,3 +743,12 @@ Meanwhile, Dwaipayana began his discourse with illustrious monarch for explainin
 </details>
 </details>
 
+
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि वैवाहिकपर्वदल्लि व्यासवाक्यदल्लि नूराऎंभत्तॆंटनॆय अध्यायवु.
+</details>
+</details>

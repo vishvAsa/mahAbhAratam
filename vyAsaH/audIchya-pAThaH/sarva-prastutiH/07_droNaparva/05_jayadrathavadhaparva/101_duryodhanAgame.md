@@ -14,6 +14,11 @@ title_full = "101 श्रीकृष्ण और अर्जुनको �
 
 श्रीकृष्ण और अर्जुनको आगे बढ़ा देख कौरव-सैनिकोंकी निराशा तथा दुर्योधनका युद्धके लिये आना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रोण-कृतवर्मर सेनॆगळन्नु दाटि कृष्णार्जुनरु मुंदुवरॆदु सैंधवन हत्तिर बंदुदु (1-35). द्रोणनिंद कवचवन्नु पडॆदिद्द दुर्योधननु कृष्णार्जुनरन्नु आक्रमणिसिदुदु (36-42).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "101 श्रीकृष्ण और अर्जुनको �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “नृप! वासुदेव-धनंजयरिब्बरू दाटि होदुदन्नु नोडि निन्नवरु भयदिंद ओडिहोदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,11 @@ _संजय कहते हैं—_ नरेश्वर! भगवान�
 "Sanjaya said, 'O monarch! I beholding Vasudeva and Dhananjaya penetrate into their host, having already pierced through many divisions, the kings of the army, fled away in fear. A little while after, however, those high-souled ones, filled with rage and shame, and urged on by their might, became cool and collected, and proceeded towards Dhananjaya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ सत्त्वचोदितराद महात्मरु गाबरिगॊळ्ळदे नाचिकॆगॊंडु मनस्सन्नु स्थिरगॊळिसिकॊंडु धनंजयन हिंदॆ होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे तु प्रतिसंरब्धा ह्रीमन्तः सत्त्वचोदिताः।  
@@ -82,6 +97,11 @@ _संजय कहते हैं—_ नरेश्वर! भगवान�
 <details><summary>Ganguli</summary>
 
 But those, O king, who filled with rage and vindictiveness, proceeded against the son of Pandu in battle, returned not, like rivers never returning from the ocean. Seeing this, many ignoble Kshatriyas incurred sin and hell by flying away from battle, like atheists turning away from the Vedas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ क्रोध मत्तु असहनॆगळॊंदॊडगूडि युद्धदल्लि पांडवन हिंदॆ होदवरु सागरदिंद नदिगळु हेगो हागॆ हिंदिरुगि बरले इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +129,11 @@ But those, O king, who filled with rage and vindictiveness, proceeded against th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ असंतरु नास्तिकरु वेददिंद हिंदॆसरियुवंतॆ रणदिंद हिंदॆ सरिदु नरकवन्नु आरिसिकॊंडरु मत्तु पापवन्नु कट्टिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असन्तस्तु न्यवर्तन्त वेदेभ्य इव नास्तिकाः।  
@@ -132,6 +157,11 @@ But those, O king, who filled with rage and vindictiveness, proceeded against th
 <details><summary>Ganguli</summary>
 
 Transgressing that throng of cars those two bulls among men, at last, issued out of it, and looked like the sun and the moon freed from the jaws of Rahu. Indeed, the two Krishnas, their fatigue dispelled, having pierced through that vast host, looked like two fishes that had passed through a strong net.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बरु पुरुषर्षभरू रथसेनॆयिंद विमुक्तरागि राहुविन बायियिंद हॊरबंद इब्बरु सूर्यरंतॆ प्रकाशिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -159,6 +189,11 @@ Transgressing that throng of cars those two bulls among men, at last, issued out
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णरिब्बरू आ सेनाजालदिंद तप्पिसिकॊंडु हॊरबंदाग महाजालदिंद तप्पिसिकॊंड मीनुगळंतॆ विगतज्वररागि तोरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्स्याविव महाजालं विदार्य विगतक्लमौ।  
@@ -182,6 +217,11 @@ Transgressing that throng of cars those two bulls among men, at last, issued out
 <details><summary>Ganguli</summary>
 
 Having forced through that impenetrable division of Drona, the way through which was obstructed by dense showers of weapons, those two high-souled heroes looked like Yuga-suns risen (on the welkin).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्भेद्यवागिद्द शस्त्रगळिंद दट्टवागिद्द द्रोणन सेनॆयिंद हॊरबंद आ महात्मरु उदिसुत्तिरुव कालसूर्यरंतॆ कंडुबंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -208,6 +248,11 @@ Having forced through that impenetrable division of Drona, the way through which
 <details><summary>Ganguli</summary>
 
 Piercing through those dense showers of weapons and freed from that imminent danger, those high-souled heroes, themselves obstructing the welkin with thick clouds of weapons, seemed like persons escaped from a raging conflagration, or like two fishes from the jaws of a makara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अस्त्रगळ बाधॆगळिंद निर्मुक्तराद, शस्त्रसंकटदिंद विमुक्तराद, स्वतः शत्रुगळन्नु बाधॆगॊळिसिद आ महात्मरिब्बरू मुट्टिदरॆ उरियुव मकरद दवडॆगळिंद तप्पिसिकॊंडु बंदवरंतॆ कंडरु. अवरिब्बरू सेनॆयॆंब समुद्रवन्नु मकरगळंतॆ क्षोभॆगॊळिसिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -243,6 +288,11 @@ Piercing through those dense showers of weapons and freed from that imminent dan
 And they agitated the (Kuru) host like a couple of makaras agitating the ocean.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बरू द्रोणन सेनॆय मध्यदल्लिद्दाग निन्नवरु मत्तु निन्न मक्कळु अवरु द्रोणनन्नु दाटि बरुवुदिल्लवॆंदु अंदुकॊंडिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षोभयेतां सेनां तौ समुद्रं मकराविव ॥ ९ ॥  
@@ -272,6 +322,11 @@ And they agitated the (Kuru) host like a couple of makaras agitating the ocean.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! अवरिब्बरु महाद्युति द्रोणन सेनॆयन्नु अतिक्रमिसिदुदन्नु नोडि अवरु सिंधुराजन जीवितद आसॆयन्ने तॊरॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ तु दृष्ट्‌वा व्यतिक्रान्तौ द्रोणानीकं महाद्युती।  
@@ -297,6 +352,11 @@ And they agitated the (Kuru) host like a couple of makaras agitating the ocean.
 Thy warriors and thy sons, while Partha and Krishna were in the midst of Drona's division, had thought that those two would never be able to issue out of it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! राजन्! आग द्रोण मत्तु हार्दिक्यरिंद आ कृष्णरिब्बरू बिडुगडॆहॊंदुवुदिल्लवॆंदु अवर बलवाद आशयवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आशा बलवती राजन् सिन्धुराजस्य जीविते।  
@@ -317,6 +377,11 @@ Thy warriors and thy sons, while Partha and Krishna were in the midst of Drona's
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवर आशयवन्नु विफलगॊळिसि आ इब्बरु परंतपरू दुस्तरवाद द्रोणन सेनॆयन्नू भोजन सेनॆयन्नू दाटि बंदिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामाशां विफलीकृत्य संतीर्णौ तौ परंतपौ।  
@@ -336,6 +401,11 @@ Thy warriors and thy sons, while Partha and Krishna were in the midst of Drona's
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रज्वलिसुत्तिरुव पावकरंतॆ अवरिब्बरू अतिक्रमिसि बंदुदन्नु नोडि निराशराद अवरु सिंधुराजन जीवितद कुरिताद आसॆयन्ने तॊरॆदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +432,11 @@ Thy warriors and thy sons, while Partha and Krishna were in the midst of Drona's
 Beholding, however, those two heroes of great splendour issue out of Drona's division, they no longer, O monarch, hoped for Jayadratha's life. Hitherto they had strong hopes of Jayadratha's life, for they had thought, O king, that the two Krishnas would never be able to escape from Drona and Hridika's son. Frustrating that hope, those two scorchers of foes had, O monarch, crossed the division of Drona, as also the almost uncrossable division of the Bhojas. Beholding them, therefore, ford through those divisions and look like two blazing fires, thy men became possessed with despair and no longer hoped for Jayadratha's life. Then those two fearless heroes, viz., Krishna and Dhananjaya, those enhancers of the fears of foes, began to converse between themselves about the slaughter of Jayadratha. And Arjuna said, 'This Jayadratha hath been placed in their midst by six of the foremost car-warriors among the Dhartarashtras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अभीतराद भयवर्धनराद कृष्ण-धनंजयरु आग जयद्रथन वधॆय कुरितु मातनाडिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मिथश्च समभाषेतामभीतौ भयवर्धनौ ।  
@@ -382,6 +457,11 @@ Beholding, however, those two heroes of great splendour issue out of Drona's div
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“आरु धार्तराष्ट्रर मध्यॆ सैंधवनिद्दानॆ. नन्न दृष्टिगॆ सिलुकिदरॆ अवनु जीवंत उळियलार!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असौ मध्ये कृतः षड्भिर्धार्तराष्ट्रैर्महारथैः।  
@@ -401,6 +481,11 @@ Beholding, however, those two heroes of great splendour issue out of Drona's div
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु समरदल्लि अवनन्नु देवगणगळ सहित शक्रने रक्षिसुत्तिद्दरू नावु अवनन्नु संहरिसुत्तेवॆ” ऎंदु कृष्णरु मातनाडिकॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -425,6 +510,11 @@ Beholding, however, those two heroes of great splendour issue out of Drona's div
 <details><summary>Ganguli</summary>
 
 The ruler of the Sindhus, however, shall not escape me if once he is seen by me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! हीगॆ कृष्णरिब्बरू सिंधुराजनन्नु हुडुकुत्ता मातनाडिकॊळ्ळलु निन्न पुत्ररु अदन्नु केळिसिकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -452,6 +542,11 @@ The ruler of the Sindhus, however, shall not escape me if once he is seen by me.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बायारिद गजगळॆरडु मरुभूमियन्नु दाटिबंदु नीरन्नु कुडिदु पुनः विश्वासहॊंदिदवरंतॆ आ इब्बरु अरिंदमरू कंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -489,6 +584,11 @@ The ruler of the Sindhus, however, shall not escape me if once he is seen by me.
 If Sakra himself, with all the celestials, become his protector in battle, yet shall we slay him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! मृत्यु-वृद्धाप्यगळन्नु दाटिद अवरु हुलि-सिंह-आनॆगळ गुंपुगळिरुव पर्वतगळन्नु दाटिबंदवरंतॆ तोरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्याघ्रसिंहगजाकीर्णानतिक्रम्य च पर्वतान् ।  
@@ -518,6 +618,13 @@ Thus did the two Krishnas talk. Even so, O mighty-armed one, did they converse a
 (Having heard what they said), thy sons set up a loud wail. Those two chastisers of foes then looked like a couple of thirsty elephants of great quickness of motion, refreshed by drinking water, after having passed through a desert. Beyond death and above decrepitude, they then looked like two merchants that have passed over a mountainous country abounding with tigers and lions and elephants. Indeed, beholding them freed (from Drona and Kritavarman), thy warriors regarded the colour of Partha's and Krishna's face to be dreadful; and thy men then, from all sides, set up a loud wail. Freed from Drona who resembled a snake of virulent poison or a blazing fire, as also from the other lords of the earth, Partha and Krishna looked like two blazing suns. Indeed, those two chastisers of foes, freed from Drona's division, which resembled the very ocean, seemed to be filled with joy like persons that have safely crossed the vasty deep.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुक्तराद अवर भयंकर मुखवर्णवन्नु नोडि निन्नवरॆल्लरू ऎल्लकडॆगळल्लि कूगिकॊंडरु.
+
+पावकनंतॆ मत्तु घोर सर्पद विषदंतॆ ज्वलिसुत्तिद्द द्रोणनिंद मत्तु इतर पार्थिवरिंद हॊरबंद अवरिब्बरु भास्कररंतॆ प्रकाशिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा हि मुखवर्णोऽयमनयोरिति मेनिरे।  
@@ -539,6 +646,11 @@ Thus did the two Krishnas talk. Even so, O mighty-armed one, did they converse a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सागरवॆंदु करॆयल्पट्ट द्रोणन सेनॆयिंद मुक्तरागि बंद अवरिब्बरु समुद्रवन्नु दाटिबंदवरंतॆ मुदितरागि कंडुबंदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -563,6 +675,11 @@ Thus did the two Krishnas talk. Even so, O mighty-armed one, did they converse a
 <details><summary>Ganguli</summary>
 
 Freed from those dense showers of weapons, from those divisions protected by Drona and Hridika's son, Kesava and Arjuna looked like Indra and Agni, or blazing effulgence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि द्रोण मत्तु हार्दिक्यरिंद रक्षितरादवरु बिट्ट महा शस्त्रौघगळिंद मुक्तराद अवरिब्बरु इंद्र-अग्नियरंतॆ तोरिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -590,6 +707,11 @@ Freed from those dense showers of weapons, from those divisions protected by Dro
 The two Krishnas, pierced with sharp shafts of Bharadwaja's son, and with bodies dripping with bloods, looked resplendent like two mountains decked with flowering Karnikaras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारद्वाजन निशित सायकगळिंद गायगॊंडु रक्तसोरुत्तिरुव अवरिब्बरु कृष्णरू कर्णिक वृक्षगळिरुव पर्वतगळंतॆ कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्भिन्नरुधिरौ कृष्णौ भारद्वाजस्य सायकैः।  
@@ -615,6 +737,11 @@ The two Krishnas, pierced with sharp shafts of Bharadwaja's son, and with bodies
 <details><summary>Ganguli</summary>
 
 Having forded that wide lake, of which Drona constituted the alligator, darts formed the fierce snakes, shafts, the Makaras, and Kshatriyas, the deep waters, and having issued out of that cloud, constituted by Drona's weapons, whose thunders were the twang of bows and the sound of palms, and whose lightning flashes were constituted by maces and swords, Partha and Krishna looked like the sun and moon freed from darkness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणने मॊसळॆयागिद्द, शक्तिगळे सर्पगळागिद्द, शरगळे मकरगळागिद्द, क्षत्रिय प्रवररे नीरागिद्द मडुवन्नु दाटि बंद; शिंजिनिय टेंकार मत्तु चप्पाळॆगळे गुडुगागिद्द, गदॆ-खड्गगळे मिंचुगळागिद्द द्रोणन अस्त्रगळॆंब मेघगळिंद हॊरबंद अवरिब्बरू कत्तलॆयिंद आचॆ बंद सूर्यु-चंद्ररंतॆ कंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -645,6 +772,11 @@ Having forded that wide lake, of which Drona constituted the alligator, darts fo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मळॆगालदल्लि तुंबि हरियुत्तिरुव मत्तु महा मॊसळॆगळ समाकुलदिंदिरुव सिंदुवे मॊदलाद ऐदु नदिगळु मत्तु आरनॆयदागि समुद्रवन्नु ऎरडू बाहुगळिंद ईजि बंदिरुववरंतॆ द्रोणन अस्त्रबलदिंद उळिदु बंदिरुव आ यशस्सिनल्लि लोकविश्रुतराद महेष्वास कृष्णरु ऎंदु ऎल्ल भूतगळू अंदुकॊंडवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -706,6 +838,11 @@ Having crossed the region obstructed by the weapons of Drona, all creatures rega
 Casting their eyes, from desire of slaughter, on Jayadratha who was not far off from them, the two heroes looked like two tigers waiting from desire of falling upon a Ruru deer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॊल्लुव आसॆयिंद समीपदल्लिद्द जयद्रथनन्नु नोडुत्ता निंतिद्द अवरिब्बरु रुरु जिंकॆयन्नु तिन्नलु बायि नॆक्कुत्तिरुव हुलिगळंतॆ कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जयद्रथं समीपस्थमवेक्षन्तौ जिघांसया ।  
@@ -731,6 +868,11 @@ Casting their eyes, from desire of slaughter, on Jayadratha who was not far off 
 Such was then the colour of their faces, that thy warriors, O monarch, regarded Jayadratha as one already slain. Possessed of red eyes, O mighty-armed one, and staying together, Krishna and the son of Pandu, at the sight of Jayadratha were filled with joy and roared repeatedly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! अवर मुखवर्णवे हागिरलु निन्न योधरु जयद्रथनु हतनादनॆंदे भाविसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा हि मुखवर्णोऽयमनयोरिति मेनिरे।  
@@ -750,6 +892,11 @@ Such was then the colour of their faces, that thy warriors, O monarch, regarded 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! लोहिताक्षराद आ कृष्ण-पांडवरिब्बरू सिंधुराजनन्नु कंडु हृष्टरागि मत्तॆ मत्तॆ गर्जिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -776,6 +923,11 @@ Such was then the colour of their faces, that thy warriors, O monarch, regarded 
 Indeed, O monarch, the splendour then of Sauri, standing with reins in hand, and of Partha armed with bow, was like that of the sun or fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कैयल्लि कडिवाणगळन्नु हिडिदिद्द शौरि मत्तु धनुस्सन्नु हिडिदिद्द पार्थ इब्बरू सूर्य-पावकरंतॆ प्रकाशिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शौरेरभीषुहस्तस्य पार्थस्य च धनुष्मतः।  
@@ -796,6 +948,11 @@ Indeed, O monarch, the splendour then of Sauri, standing with reins in hand, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणन सेनॆयिंद मुक्तरागि समीपदल्लिये सैंधवनन्नु नोडिद अवरिगॆ आमिषवन्नु कंड गिडुगगळिगागुवष्टे आनंदवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हर्ष एव तयोरासीद् द्रोणानीकप्रमुक्तयोः।  
@@ -815,6 +972,11 @@ Indeed, O monarch, the splendour then of Sauri, standing with reins in hand, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सद्य हत्तिरदल्लिये इद्द सैंधवनन्नु नोडि क्रुद्धराद अवरिब्बरू आमिषद मेलॆ गिडुगवु बीळुवंतॆ क्षिप्रवागि अवन मेलॆ बिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -839,6 +1001,11 @@ Indeed, O monarch, the splendour then of Sauri, standing with reins in hand, and
 <details><summary>Ganguli</summary>
 
 Freed from the division of Drona, their joy, at sight of the ruler of the Sindhus, was like that of a couple of hawks at the sight of a piece of flesh. Beholding the ruler of the Sindhus not far off, they rushed in wrath towards him like a couple of hawks swooping down towards a piece of meat. Seeing Hrishikesa and Dhananjaya transgress (the divisions of Drona), thy valiant son, king Duryodhana, whose armour had been bound on his person by Drona, and who was well-versed in grooming and guiding horses, rushed, on a single car, O lord, for the protection of the Sindhus. Leaving those mighty bowmen, viz., Krishna and Partha, behind, thy son, O king, turned back, facing Kesava of lotus-like eyes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! हृषीकेश-धनंजयरु अतिक्रमिसिदुदन्नु नोडि द्रोणनिंद कवचवन्नु कट्टिसिकॊंडिद्द, हयसंस्कारगळन्नु तिळिदिद्द पराक्रांतनागिद्द निन्न मग राजा दुर्योधननु ऒंदे रथदल्लि कुळितु सिंधुराजन रक्षणार्थवागि मुंदॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -881,6 +1048,11 @@ Freed from the division of Drona, their joy, at sight of the ruler of the Sindhu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! महेष्वास कृष्ण-पार्थरन्नु दाटि मुंदॆ होगि पुनः हिंदिरुगि निन्न मगनु पुंडरीकाक्षन मुंदॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णपार्थौ महेष्वासौ व्यतिक्रम्याथ ते सुतः।  
@@ -911,6 +1083,11 @@ Freed from the division of Drona, their joy, at sight of the ruler of the Sindhu
 When thy son thus outran Dhananjaya, diverse musical instruments were joyfully blown and beat among all thy troops.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ निन्न मगनु धनंजयनन्नु अतिक्रमिसि मुंदॆ बरलु ऎल्ल सेनॆगळल्लि संतोषदिंद वाद्यगळु मॊळगिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वेषु सैन्येषु वादित्राणि प्रहृष्टवत्।  
@@ -934,6 +1111,11 @@ When thy son thus outran Dhananjaya, diverse musical instruments were joyfully b
 <details><summary>Ganguli</summary>
 
 And leonine roars were uttered mingled with the blare of conchs, beholding Duryodhana staying in the face of the two Krishnas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि कृष्णर मुंदॆ निंतिरुव दुर्योधननन्नु नोडि शंखदुंदुभिगळॊंदिगॆ मिश्रितवाद सिंहनादगळू केळिबंदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -961,6 +1143,11 @@ And leonine roars were uttered mingled with the blare of conchs, beholding Duryo
 They also, O king, resembling blazing fires, that stood as the protectors of Jayadratha, were filled with joy upon beholding thy son in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! समरदल्लि निन्न मगनन्नु नोडि सिंधुराजन पावकोपम रक्षकरु हर्षितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये च ते सिन्धुराजस्य गोप्तारः पावकोपमाः।  
@@ -986,6 +1173,11 @@ They also, O king, resembling blazing fires, that stood as the protectors of Jay
 Seeing Duryodhana transgress them with his followers, Krishna, O monarch, said unto Arjuna these words suited to the occasion.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अनुयायिगळॊंदिगॆ तम्मन्नु अतिक्रमिसिद दुर्योधननन्नु कृष्णनु कालक्कॆ तक्कुदाद ई मातन्नु अर्जुननिगॆ नुडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा दुर्योधनं कृष्णो व्यतिक्रान्तं सहानुगम्।  
@@ -995,6 +1187,11 @@ Seeing Duryodhana transgress them with his followers, Krishna, O monarch, said u
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! सेवकोंसहित दुर्योधन सबको लाँघकर सामने आ गया—यह देखकर श्रीकृष्णने अर्जुनसे यह समयोचित बात कही॥४२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि जयद्रथवध पर्वदल्लि दुर्योधनागमन ऎन्नुव ऎप्पत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

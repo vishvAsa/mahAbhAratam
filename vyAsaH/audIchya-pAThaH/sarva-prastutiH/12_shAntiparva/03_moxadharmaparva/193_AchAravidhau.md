@@ -14,6 +14,11 @@ title_full = "193 शिष्टाचारका फलसहित वर्
 
 शिष्टाचारका फलसहित वर्णन, पापको छिपानेसे हानि और धर्मकी प्रशंसा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शिष्टाचारद वर्णनॆ, पापवन्नु मुच्चिडुवुदर हानि मत्तु धर्मद प्रशंसॆ (1-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "193 शिष्टाचारका फलसहित वर्
 "Yudhishthira said, 'I think, O grandsire, that thou art acquainted with everything, O thou that art conversant with duties. I desire to hear thee discourse to me, O sinless one, of the ordinances about conduct.'
 
 "Bhishma said, 'They that are of bad conduct, of bad acts, of wicked understanding, and excessive rashness, are called evil or wicked men. They, however, that are called good are distinguished by purity of conduct and practices. They are good men who never answer calls of nature on the high roads, in cow-pens, or in fields overgrown with paddy. Having finished the necessary acts one should perform his ablutions in river-water and gratify the deities with oblations of water. This is said to be the duty of all men. Surya should be always worshipped. One should not sleep after sunrise. Morning and evening the prayers (ordained in the scriptures) should be said, sitting with face turned towards the east and towards the west respectively. Washing the five limbs, one should eat silently with face turned towards the east. One should never disparage the food which one is to eat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “तात! अनघ! धर्मज्ञ! नीनु हेळिद आचारद विधियन्नु तिळियबयसुत्तेनॆ. नन्न प्रकार नीनु सर्वज्ञनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _युधिष्ठिरने पूछा—_ धर्मज्ञ पि
 One should eat food that is good to the taste.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “दुराचारिगळु, दुर्विचेष्टरु, दुष्प्रज्ञरु मत्तु साहसप्रियरु असंतरॆंदु विख्यातरागुत्तारॆ. सदाचारवे संतर लक्षण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुराचारा दुर्विचेष्टा दुष्प्रज्ञाः प्रियसाहसाः।  
@@ -96,6 +111,11 @@ _भीष्मजीने कहा—_ राजन्! जो दुरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मार्गदल्लि, गोवुगळ मध्यॆ मत्तु धान्यगळ मध्यदल्लि मल अथवा मूत्रगळन्नु विसर्जिसिदे इरुव मानवरु शुभमानवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरीषं यदि वा मूत्रं ये न कुर्वन्ति मानवाः।  
@@ -119,6 +139,11 @@ _भीष्मजीने कहा—_ राजन्! जो दुरा�
 <details><summary>Ganguli</summary>
 
 After eating one should wash one's hands and rise.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आवश्यक शौचवन्नु माडिकॊंडु, नदियल्लि स्नानमाडि देवतॆगळिगॆ तर्पणगळन्नु नीडुवुदन्नु मनुष्य धर्मवॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -152,6 +177,11 @@ After eating one should wash one's hands and rise.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सदा सूर्योपस्थानवन्नु माडबेकु. सूर्योदयद समयदल्लि मलगबारदु. सायंकाल मत्तु प्रातःकाल संध्यावंदनॆ जपादिगळन्नु माडि नंतरद कर्मगळन्नु माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूर्यं सदोपतिष्ठेत न च सूर्योदये स्वपेत्।  
@@ -180,6 +210,13 @@ After eating one should wash one's hands and rise.
 <details><summary>Ganguli</summary>
 
 One should never go to sleep at night with wet feet.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पंच अंगगळन्नु[^bmr_12_186_186_1] तॊळॆदु, पूर्वमुखनागि, मौनवन्नाश्रयिसि भोजनवन्नु माडबेकु. बडिसिद अन्न-भक्ष्यगळन्नु निंदिसबारदु. रुचियागिरलि रुचियागदे इरलि तिन्नबेकु.
+
+[^bmr_12_186_186_1]: ऊटक्कॆ मॊदलु ऎरडु कैगळु, ऎरडु कालुगळु मत्तु मुख ई ऐदु अंगगळन्नु तॊळॆदुकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -214,6 +251,11 @@ One should never go to sleep at night with wet feet.
 The celestial Rishi Narada said that these are indications of good conduct. One should every day circumambulate a sacred spot, a bull, a sacred image, a cow-pen, a place where four roads meet, a pious Brahmana, and sacred tree. One should not make distinctions between one's guests and attendants and kinsmen in matters of food. Equality (in this respect) with servants is applauded.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भोजनानंतर कैतॊळॆदु एळबेकु. रात्रि ऒद्दॆकालिनल्लि मलगबारदु. देवर्षि नारदनु इवुगळन्नु सदाचारलक्षणगळॆंदु हेळिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्द्रपाणिः समुत्तिष्ठेन्नार्द्रपादः स्वपेन्निशि ।  
@@ -246,6 +288,13 @@ The celestial Rishi Narada said that these are indications of good conduct. One 
 Eating (twice a day) in the morning and evening is an ordinance of the gods.
 
 It is not laid down that one should eat (once more) at any intermediate period. He who eats according to this rule acquires the merit of a fast. At the hours ordained for Homa one should pour libations on the sacred fire. Without seeking the companionship of other people's wives, the man of wisdom who seeks his own wife in her season acquires the merit of Brahmacharyya. The remnants of a Brahmana's dish are like ambrosia. They are like the lacteal sustenance that is yielded by the mother's breast.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यज्ञशालादि पवित्र स्थानगळु, ऎत्तु, देवालय, चौक, ब्राह्मण, धर्मात्मा मनुष्य मत्तु चैत्य – इवुगळन्नु सदा ऎडभागदल्लिट्टुकॊंडु नडॆयबेकु.
+
+मनॆयल्लि अतिथिगळिगॆ, ऎल्ल सेवकरिगॆ मत्तु स्वजनरिगॆ सामान्य भोजनवन्नु माडिसुव पुरुषनन्नु प्रशंसिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -290,6 +339,11 @@ It is not laid down that one should eat (once more) at any intermediate period. 
 People highly prize those remnants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यरिगॆ बॆळिग्गॆ मत्तु सायंकाल ऎरडे हॊत्तिन भोजनवु वेदनिर्मितवागिदॆ. मध्यदल्लि भोजनमाडुवुदु काणुवुदिल्ल. इदर पालनॆये उपवासवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सायं प्रातर्मनुष्याणामशनं वेदनिर्मितम् ।  
@@ -315,6 +369,11 @@ People highly prize those remnants.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+होमकालदल्लि होममाडुत्ता ऋतुकालदल्लि अनन्य स्त्रीयन्नु सेरुव प्राज्ञनु ब्रह्मचारियागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 होमकाले तथा जुह्वन्नृतुकाले तथा व्रजन्।  
@@ -334,6 +393,13 @@ People highly prize those remnants.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरु ऊटमाडि उळिद अन्नवु अमृतसमानवु. अदु जननिय स्तनपानदष्टु हितकरवु. अदन्नु उपासिसुव श्रेष्ठ पुरुषरु सत्यस्वरूप परब्रह्म परमात्मनन्नु उपासिसिदंतॆ. [^bmr_12_186_186_2]
+
+[^bmr_12_186_186_2]: समासते (गीता प्रॆस्/भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -401,6 +467,13 @@ The good, by eating them attain to Brahma.
 He who pounds turf to clay (for making sacrificial altars), or he who cuts grass (for making sacrificial fuel), or he who uses his nails only (and not weapons of any kind) for eating (sanctified meat), or he who always subsists on the remnants of Brahmana's dishes, or he who acts, induced by desire for reward, has not to live long in the world. One who has abstained from meat (under any vow) should not take meat even if it be sanctified with mantras from the Yajurveda.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मांसवन्नु तिन्नदे इरुववनु यजुर्वेद मंत्रगळिंद संस्कारगॊळिसिद मांसवन्नू तिन्नबारदु. व्यर्थ मांस मत्तु श्राद्धशेष मांसवन्नू अवनु त्यजिसबेकु. [^bmr_12_186_186_3]
+
+[^bmr_12_186_186_3]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: लोष्टमदा तृणच्छेता नखखादी तु यो नरः।   नित्योच्छिष्टः शंकुशुको नेहायुर्विंदते महत्।।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यजुषा संस्कृतं मांसं निवृत्तो मांसभक्षणात्।  
@@ -432,6 +505,11 @@ He who pounds turf to clay (for making sacrificial altars), or he who cuts grass
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्वदेशदल्लियागली अथवा परदेशदल्लियागली अतिथियन्नु उपवासविडबारदु. तानु पडॆद काम्यकर्मगळ फलवन्नु गुरुगळिगॆ अर्पिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वदेशे परदेशे वा अतिथिं नोपवासयेत्।  
@@ -462,6 +540,11 @@ He who pounds turf to clay (for making sacrificial altars), or he who cuts grass
 One should also avoid the flesh about the vertebral column (of any animal) and the flesh of animals not slain in sacrifices. Whether at one's own place or in a strange land, one should never cause one's guest to fast. Having obtained alms and other fruits of optional acts, one should offer them to one's seniors. One should offer seats to one's seniors and salute them with respect.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुगळिगॆ आसनवन्नु नीडबेकु. अवरन्नु नमस्करिसबेकु. गुरुगळन्नु पूजिसुवुदरिंद मनुष्यनु आयस्सु, यशस्सु मत्तु श्री संपन्ननागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरुभ्य आसनं देयं कर्तव्यं चाभिवादनम्।  
@@ -481,6 +564,11 @@ One should also avoid the flesh about the vertebral column (of any animal) and t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उदयवागुत्तिरुव सूर्यनन्नु नोडबारदु. नग्न परस्त्रीयन्नू नोडबारदु. धर्मानुसार ऋतुकालद समयदल्लि एकांतदल्लिये मैथुनवन्नु माडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -518,6 +606,11 @@ One should also avoid the flesh about the vertebral column (of any animal) and t
 By worshipping one's seniors, one obtains long life, fame, and prosperity. One should never behold the Sun at the moment of rising, nor should one turn one's gaze towards a naked woman that is another man's spouse. Congress with one's wife (in her season) is not sinful but it is an act that should always be done in privacy. The heart of all sacred spots and shrines is the Preceptor. The heart of all pure and cleansing things is Fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हृदयवु तीर्थगळल्लिये तीर्थवु मत्तु हृदयवु शुचियादवुगळल्लिये शुचियु. आर्यरु माडुव सर्ववू शौचवे. हसुविन बालवन्नु स्पर्शिसुवुदू शौचवे.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तीर्थानां हृदयं तीर्थं शुचीनां हृदयं शुचिः।  
@@ -549,6 +642,11 @@ By worshipping one's seniors, one obtains long life, fame, and prosperity. One s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू कंडागलॆल्ला कुशल प्रश्नॆयन्नु केळबेकु. सायंकाल मत्तु प्रातःकाल ब्राह्मणरन्नु नमस्करिसबेकु. इदु शास्त्रद आदेश.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दर्शने दर्शने नित्यं सुखप्रश्नमुदाहरेत्।  
@@ -579,6 +677,11 @@ By worshipping one's seniors, one obtains long life, fame, and prosperity. One s
 All acts done by a good and pious person are good and laudable, including even the touching of the hair of a cow's tail. Every time one meets with another, one should make polite enquiries. The saluting of Brahmanas every morning and evening is ordained. In temples of gods, amid cows, in performing the rites of religion laid down for Brahmanas, in reading the Vedas, and in eating, the right hand should be raised.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवमंदिरदल्लि, गोवुगळ मध्यॆ, ब्राह्मणर क्रियापथदल्लि, स्वाध्यायदल्लि मत्तु भोजनदल्लि बलगैयन्नु बळसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवागारे गवां मध्ये ब्राह्मणानां क्रियापथे।  
@@ -604,6 +707,15 @@ All acts done by a good and pious person are good and laudable, including even t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वर्तकरिगॆ व्यापारवे शोभनीयवु मत्तु कृषिकरिगॆ कृषिये फलवन्नीयुत्तदॆ. सस्यगळु अधिक बॆळॆयन्नु नीडुत्तवॆ मत्तु वाहनगळल्लि ऎत्तिन वाहनवु दॊरॆयुत्तदॆ[^bmr_12_186_186_5]. [^bmr_12_186_186_4]
+
+[^bmr_12_186_186_5]: ई श्लोकक्कॆ इतर अनुवादवू इदॆ: प्रातःकाल-सायंकालगळल्लि श्रोत्रीय ब्राह्मणरन्नु यथाविधियागि सत्करिसबेकु. अदरिंद प्रत्यक्षफलवु लभ्यवागुत्तदॆ. ब्राह्मणरन्नु सत्करिसिदवन वाणिज्य-व्यवहारगळु इतरर वाणिज्य-व्यवहारगळिगिंतलू शोभायमानवागुत्तदॆ. अवन हॊल-गद्दॆगळु इतरर हॊल-गद्दॆगळिगिंतलू हॆच्चु फलवत्तागुत्तवॆ. अवन सस्यसमृद्धियु इतरर सस्यसमृद्धिगिंत अधिकवागिरुत्तदॆ. वाहनगळल्लि श्रेष्ठवाद ऎत्तिन गाडियंतह श्रेष्ठ वाहनवु ब्राह्मणपूजकनिगॆ लभ्यवागुत्तदॆ. (भारत दर्शन)
+
+[^bmr_12_186_186_4]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: सायं प्रातश्च विप्राणां पूजनं च यथाविधि।   (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -644,6 +756,11 @@ The worship of Brahmanas, morning and evening, according to due rites, produces 
 When giving eatables to another (seated at his dish), one should say, 'Is it sufficient?' When presenting drink, one should ask, 'Will it gratify,' and when giving sweetened milk and rice, or sugared gruel of barley, or milk with sesame or pease, one should ask 'Has it fallen?' After shaving, after spitting, after bathing, and after eating, people should worship Brahmanas with reverence, Such worship is sure to bestow longevity on sickly men. One should not pass urine with face turned towards the sun, nor should one see one's own excreta.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू ब्राह्मणनु भोजन माडिद नंतर यजमाननु ब्राह्मणनन्नु “भोजनवु संपन्नवायिते?” ऎंदु प्रश्निसबेकु. अदक्कॆ उत्तरवागि ब्राह्मणनु “सुसंपन्नं” अर्थात् “पूर्णवायितु” ऎंदु हेळबेकु. अदेरीति नीरु कुडिद नंतर ब्राह्मणनिगॆ “तृप्तियायिते?” ऎंदु यजमाननु केळबेकु मत्तु ब्राह्मणनु “तृप्तियायितु” ऎंदु हेळबेकु. हागॆये ब्राह्मणनु पायसवन्नु कुडिदनंतर यजमाननु “पायसवु रुचिकरवागिदॆये? चॆन्नागि माडिद्दारॆये?” ऎंदु प्रश्निसबेकु. ब्राह्मणनु “अत्यंत रुचिकरवागिदॆ. बहळ श्रद्धॆयिंद माडिद्दारॆ” ऎंदु हेळबेकु. हीगॆये सज्जिगॆ-ऎळ्ळन्नगळन्नु तिंदनंतरवू यजमाननु ब्राह्मणनन्नु “रुचियागिदॆये?” ऎंदु केळबेकु मत्तु ब्राह्मणनु “बहळ रुचियागिदॆ” ऎंदु उत्तरिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्पन्नं भोजने नित्यं पानीये तर्पणं तथा ॥ २२ ॥  
@@ -676,6 +793,11 @@ When giving eatables to another (seated at his dish), one should say, 'Is it suf
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+चौरवन्नु माडिसिकॊंड नंतर, शीनिदाग मत्तु भोजनवादनंतर स्वस्ति, सुस्नातं, सुभुक्तं, लघुशरीरं – शुभवागलि, स्नानवु शुभवायिते? शुभवाद भोजनवायिते? देहवु लघुवागिदॆये? इत्यादि वचनगळिंद अभिनंदिसबेकु. इदरिंद अवर रोगवु परिहारवागुत्तदॆ. आयुस्सू हॆच्चागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्मश्रुकर्मणि सम्प्राप्ते क्षुते स्नानेऽथ भोजने।  
@@ -706,6 +828,11 @@ When giving eatables to another (seated at his dish), one should say, 'Is it suf
 One should not lie on the same bed with a woman, nor eat with her.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूर्यन अभिमुखवागि कुळितु मल-मूत्रादिगळन्नु विसर्जिसबारदु. तन्न मलवन्नु नोडबारदु. स्त्रीयॊडनॆ ऒंदे हासिगॆयल्लि मलगबारदु. स्त्रीय जॊतॆयल्लिये कुळितु ऊटमाडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्यादित्यं न मेहेत न पश्येदात्मनः शकृत्।  
@@ -730,6 +857,11 @@ One should not lie on the same bed with a woman, nor eat with her.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तनगिंतलू दॊड्डवर हॆसरन्नु कूगि करॆयुवुदागली अवरन्नु “नीनु” ऎंदु संबोधिसुवुदागली कूडदु. तनगॆ समानरादवरन्नू मत्तु तनगिंतलू चिक्कवरन्नु हॆसरु हिडिदु करॆदरॆ मत्तु “नीनु” ऎंदु संबोधिसिदरॆ दोषविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -761,6 +893,11 @@ One should not lie on the same bed with a woman, nor eat with her.
 In addressing seniors one should never apply the pronoun you to them or take their names. Thouing or the taking of names is not censurable in addressing inferiors or equals in age. The hearts of sinful men betray the sins committed by them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पापिगळ हृदय मत्तु अवर कण्णु-मुखगळे अवरु माडिद पापगळ कुरितु हेळुत्तवॆ. तिळिदू माडिद पापवन्नु महापुरुषरिंद मुच्चिडुववरु नाशहॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हृदयं पापवृत्तानां पापमाख्याति वैकृतम्।  
@@ -786,6 +923,11 @@ In addressing seniors one should never apply the pronoun you to them or take the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तिळिदू माडिद पापवन्नु मूर्खनु मात्र बच्चिडुत्तानॆ. अदु मनुष्यरिगॆ काणदिद्दरू देवतॆगळिगॆ काणिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानपूर्वकृतं पापं छादयत्यबहुश्रुतः ।  
@@ -810,6 +952,13 @@ In addressing seniors one should never apply the pronoun you to them or take the
 <details><summary>Ganguli</summary>
 
 Those sinful men that conceal their conscious sins from good men meet with destruction. Only ignorant fools seek to conceal the sins which they commit consciously. It is true that human beings do not see those sins but the gods see them. A sin concealed by another sin leads to fresh sins. An act of merit, again, if concealed by an act of merit, increases the merit. The acts of a virtuous man always follow in the wake of virtue. A man destitute of understanding never thinks of the sins committed by him. Those sins, however, overtake the doer that has fallen away from the scriptures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पापियु तन्न पापगळन्नु बच्चिट्टुकॊंदरॆ अवन पापवु इन्नू हॆच्चागुत्ता होगुत्तदॆ. अदु नंतरद पापगळिगॆ कारणवागुत्तदॆ. धार्मिकनु आचरिसिद धर्मवु धर्मवृद्धिगे कारणवागि धर्मवन्ने अनुसरिसुत्तदॆ. [^bmr_12_186_186_6]
+
+[^bmr_12_186_186_6]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: धर्मेणापिहितो धर्मो धर्ममेवानुवर्तते।   अर्थात् धर्मिष्ठनु तन्न धर्मवन्नु बहिरंगगॊळिसदे गुट्टागिरिसिकॊंडरॆ अदरिंद अवन धर्मवु वृद्धिसुत्तदॆ. अनंतरद धर्मकार्यगळिगॆ अदु कारणवागुत्तदॆ (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -845,6 +994,11 @@ Those sinful men that conceal their conscious sins from good men meet with destr
 As Rahu comes to Chandra (at his proper time), those sinful acts come to the foolish man.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूर्खनु तानु माडिद पापकर्मगळन्नु स्मरणॆयल्लिट्टुकॊंडिरुवुदिल्ल. आदरॆ कर्तृवु अदन्नु नॆनपिनल्लिट्टुकॊळ्ळदिद्दरू राहुवु चंद्रनन्नु अनुसरिसि होगुवंतॆ पापकर्मवु मूर्खनन्नु अनुसरिसि होगुत्तिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पापं कृतं न स्मरतीह मूढो  
@@ -877,6 +1031,13 @@ As Rahu comes to Chandra (at his proper time), those sinful acts come to the foo
 The objects that are stored with expectation are scarcely enjoyed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आशॆयिंद संग्रहिसिद द्रव्यवन्नु मरणद मॊदले बोगिसलिक्कागुवुदिल्ल. आदुदरिंद विद्वांसरु द्रव्यसंग्रहवन्नु प्रशंसिसुवुदिल्ल. एकॆंदरॆ आसॆयु पूर्णवागुव वरॆगॆ मरणवु कायुत्तिरुवुदिल्ल. [^bmr_12_186_186_7]
+
+[^bmr_12_186_186_7]: दुःखेनैवोपभुज्यते।   (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आशया संचितं द्रव्यं दुःखेनैवोपभुज्यते।  
@@ -907,6 +1068,11 @@ The objects that are stored with expectation are scarcely enjoyed.
 Such storing is never applauded by the wise, for death waits for no one (but snatches his prey whether the latter be ready or unready). The wise have said that the righteousness of all creatures is an attribute of the mind. For this reason, one should, in one's mind, do good to all. One should practise virtue singly. In the practice of virtue one has no need for the help of others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळिगू मनःपूर्वकवागि माडिद धर्मवे श्रेष्ठवॆंदु मनीषिणरु हेळुत्तारॆ. आदुदरिंद सर्वभूतगळ कल्याणवन्नू मनस्सिनल्लि आशिसुत्तिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मानसं सर्वभूतानां धर्ममाहुर्मनीषिणः ।  
@@ -935,6 +1101,11 @@ Such storing is never applauded by the wise, for death waits for no one (but sna
 <details><summary>Ganguli</summary>
 
 If one obtains only the ordinances of the scriptures, what can an associate do?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+एकाकियागिये धर्मवन्नु आचरिसबेकु. धर्मदल्लि यारॊब्बर सहायवू बेकागुवुदिल्ल. अदरल्लि इन्नॊब्बनु हेगॆ ताने सहायमाडबल्लनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -970,6 +1141,11 @@ If one obtains only the ordinances of the scriptures, what can an associate do?
 Righteousness is the origin of mankind. Righteousness is the ambrosia of the gods. After death, men enjoy, through Righteousness, eternal happiness.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मवे मनुष्यर योनि. अदे धर्मवे दिवियल्लिरुव देवतॆगळिगॆ अमृतवागिदॆ. धर्मात्मरु धर्मद बलदिंदले मरणानंतर सुखवन्नु अनुभविसुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मो योनिर्मनुष्याणां देवानाममृतं दिवि।  
@@ -979,6 +1155,11 @@ Righteousness is the origin of mankind. Righteousness is the ambrosia of the god
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 धर्म ही मनुष्योंकी योनि है। वही स्वर्गमें देवताओंका अमृत है। धर्मात्मा मनुष्य मरनेके पश्चात् धर्मके ही बलसे सदा सुख भोगते हैं॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि भीष्मयुधिष्ठिरसंवादे आचारविधि ऎन्नुव नूराऎंभत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

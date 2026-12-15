@@ -34,6 +34,11 @@ title_full = "062 महाभारतकी महत्ता"
 
 महाभारतकी महत्ता
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जनमेजयनु युद्धक्कॆ कारणवन्नु प्रश्निसुवुदु (1-10). महाभारतद प्रशंसॆ (11-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -48,6 +53,11 @@ title_full = "062 महाभारतकी महत्ता"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “द्विजोत्तम! कुरुगळ महा चरित्रॆ महाभारत आख्यानवन्नु संक्षिप्तरूपदल्लि नीनु हेळिद्दीयॆ. अनघ! चित्रार्थगळन्नुळ्ळ ई कथॆयन्नु निन्निंद विस्तारवागि केळुव अतीव कुतूहलवु नन्नल्लि उंटागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +104,11 @@ _जनमेजयने कहा—_ द्विजश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु पुनः इदन्नु विस्तारवागि हेळबेकु. ईग हेळिद महा चरित्रॆयन्नु केळि नानु तृप्ति हॊंदलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भवान् विस्तरेणेमां पुनराख्यातुमर्हति।  
@@ -119,6 +134,11 @@ _जनमेजयने कहा—_ द्विजश्रेष्ठ! �
 (Adivansavatarana Parva continued)
 
 "Janamejaya said, 'O excellent Brahmana, thou hast, indeed, told me, in brief, the history, called Mahabharata, of the great acts of the Kurus.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनर प्रशंसॆगॆ पात्ररागिरुव आ धर्मज्ञ पांडवरु वधॆगॆ अर्हरल्लद सर्वरन्नू संहरिसिदरॆंदरॆ अदर कारणवु अल्पवागिरलिक्किल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -156,6 +176,11 @@ _जनमेजयने कहा—_ द्विजश्रेष्ठ! �
 But, O thou of ascetic wealth, recite now that wonderful narration fully. I feel a great curiosity to hear it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संतरू, शक्तरू, तप्पिल्लदवरू आद आ नरव्याघ्ररु दुरात्मरिंद तमगॊदगिद संक्लेषगळन्नु एकॆ विरोधिसिदे सहिसिदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमर्थं ते नरव्याघ्राः शक्ताः सन्तो ह्यनागसः।  
@@ -179,6 +204,11 @@ But, O thou of ascetic wealth, recite now that wonderful narration fully. I feel
 <details><summary>Ganguli</summary>
 
 It behoveth thee to recite it, therefore, in full.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! आनॆगळ बलवुळ्ळ बाहुशालि वृकोदरनु परिक्लिष्टगळॊदगिदरू हेगॆ तन्न क्रोधवन्नु सहिसिकॊंडनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -211,6 +241,11 @@ It behoveth thee to recite it, therefore, in full.
 I am not satisfied with hearing in a nutshell the great history. That could never have been a trifling cause for which the virtuous ones could slay those whom they should not have slain, and for which they are yet applauded by men. Why also did those tigers among men, innocent and capable of avenging themselves upon their enemies, calmly suffer the persecution of the wicked Kurus? Why also, O best of Brahmanas, did Bhima of mighty arms and of the strength of ten thousand elephants, control his anger, though wronged? Why also did the chaste Krishna, the daughter of Drupada, wronged by those wretches and able to burn them, not burn the sons of Dhritarashtra with her wrathful eyes?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुरात्मरिंद कष्टक्कॊळगाद द्रौपदि कृष्णॆयु शक्तळागिद्दरू एकॆ तन्न घोर कण्णुगळिंद आ धार्तराष्ट्ररन्नु सुट्टु भस्ममाडलिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं सा द्रौपदी कृष्णा क्लिश्यमाना दुरात्मभिः।  
@@ -235,6 +270,11 @@ I am not satisfied with hearing in a nutshell the great history. That could neve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ईर्वरु पार्थरु मत्तु ईर्वरु माद्रीसुतरु द्यूतदल्लि दुरात्मरिंद वंचनॆगॊळगागुत्तिद्दागलू आ नरव्याघ्र युधिष्ठिरनन्नु हेगॆ अनुसरिसिदरु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +307,11 @@ I am not satisfied with hearing in a nutshell the great history. That could neve
 Why also did the two other sons of Pritha (Bhima and Arjuna) and the two sons of Madri (Nakula and Sahadeva), themselves injured by the wretched Kurus, follow Yudhishthira who was greatly addicted to the evil habit of gambling? Why also did Yudhishthira, that foremost of all virtuous men, the son of Dharma himself, fully acquainted with all duties, suffer that excess of affliction?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मसुत धर्मभृतरल्लि श्रेष्ठ धर्मवित् युधिष्ठिरनु एकॆ अनर्हनागिद्दरू आ परम क्लेषवन्नु अनुभविसिदनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं धर्मभृतां श्रेष्ठः सुतो धर्मस्य धर्मवित्।  
@@ -290,6 +335,11 @@ Why also did the two other sons of Pritha (Bhima and Arjuna) and the two sons of
 <details><summary>Ganguli</summary>
 
 Why also did the Pandava Dhananjaya, having Krishna for his charioteer, who by his arrows sent to the other world that dauntless host of fighting men (suffer such persecution)?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बहुसंख्यॆयल्लि सर्व सेनॆगळन्नू ऒब्बने पितृलोकक्कॆ कळुहिसबल्ल कृष्णसारथि पांडव धनंजयनु कूड हेगॆ सहिसिदनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -320,6 +370,11 @@ Why also did the Pandava Dhananjaya, having Krishna for his charioteer, who by h
 <details><summary>Ganguli</summary>
 
 O thou of ascetic wealth, speak to me of all these as they took place, and everything that those mighty charioteers achieved.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तपोधन! इवॆल्लवन्नू हेगॆ नडॆयितो हागॆ हेळु - प्रतियॊंदु क्षणदल्लू आ महारथिगळु निर्वहिसिद कार्यगळन्नु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -377,6 +432,13 @@ _वैशम्पायनजी बोले—_ महाराज! इस�
 I shall repeat the whole of the composition in full, of the illustrious and great Rishi Vyasa of immeasurable mental power, and worshipped in all the worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “सर्वलोकपूजित महात्म अमिततेजस महर्षि व्यासन कृतियन्नु संपूर्णवागि हेळुत्तेनॆ. [^bmr_01_056_56_1]
+
+[^bmr_01_056_56_1]: नीलकंठीयदल्लि इदक्कॆ मॊदलु ई श्लोकाधिकविदॆ: क्षणं कुरु महाराज विपुलोऽयमनुक्रमः। पुण्याख्यानस्य वक्तव्यः कृष्णद्वैपायनेरितः।। अर्थात्: इदक्कॆ स्वल्प समयवन्नु कॊडु. कृष्णद्वैपायननु ई पुण्य आख्यानवन्नु बहळ विस्तारवागि मत्तु अनुक्रमवागि हेळिद्दानॆ. इदन्नु हेळलु समयबेकागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महर्षेः सर्वलोकेषु पूजितस्य महात्मनः।  
@@ -400,6 +462,11 @@ I shall repeat the whole of the composition in full, of the illustrious and grea
 <details><summary>Ganguli</summary>
 
 This Bharata consists of a hundred thousand sacred slokas composed by the son of Satyavati, of immeasurable mental power.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमितौजस सत्यवतिय आत्मजनु आख्यायिसिद ई पुण्यकृतियु नूरुसाविर श्लोकगळन्नु हॊंदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -427,6 +494,11 @@ This Bharata consists of a hundred thousand sacred slokas composed by the son of
 He that reads it to others, and they that hear it read, attain to the world of Brahman and become equal to the very gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु ओदुव विद्वांस मत्तु केळुव नरनु देवमान ब्रह्मस्थानवन्नु पडॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य इदं श्रावयेद् विद्वान् ये चेदं शृणुयुर्नराः।  
@@ -450,6 +522,11 @@ He that reads it to others, and they that hear it read, attain to the world of B
 <details><summary>Ganguli</summary>
 
 This Bharata is equal unto the Vedas, is holy and excellent; is the worthiest of all to be listened to, and is a Purana worshipped by the Rishis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदगळष्टे पवित्र, ऋषिसंस्तुत ई पुराणवु केळबेकागिद्दुदरल्लॆल्ला उत्तमवादद्दु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -482,6 +559,13 @@ This Bharata is equal unto the Vedas, is holy and excellent; is the worthiest of
 <details><summary>Ganguli</summary>
 
 It contains much useful instruction on Artha and Kama (profit and pleasure). This sacred history maketh the heart desire for salvation. Learned persons by reciting this Veda of Krishna-Dwaipayana to those that are liberal, truthful and believing, earn much wealth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदरल्लि अर्थ-धर्मगळन्नु संपूर्णवागि उपदेशिसलागिदॆ मत्तु ई महापुण्यकर इतिहासवु मोक्षवन्नु बयसुव बुद्धियन्नु नीडुत्तदॆ.
+
+कृष्णन ई वेदवन्नु अक्षुद्ररिगॆ, दानशीलरिगॆ, सत्यशीलरिगॆ मत्तु आस्तिकरिगॆ ओदि हेळिद विद्वांसनु संपत्तन्नु पडॆयुवनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -531,6 +615,11 @@ It contains much useful instruction on Artha and Kama (profit and pleasure). Thi
 Sins, such as killing the embryo in the womb, are destroyed assuredly by this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई इतिहासवन्नु केळि पुरुषनु सुदारुण भ्रूणहत्या पापवन्नू निस्संशयवागि कळॆदुकॊळ्ळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रूणहत्याकृतं चापि पापं जह्यादसंशयम्।  
@@ -556,6 +645,11 @@ Sins, such as killing the embryo in the womb, are destroyed assuredly by this.
 <details><summary>Ganguli</summary>
 
 A person, however cruel and sinful, by hearing this history, escapes from all his sins like the Sun from Rahu (after the eclipse is over). This history is called Jaya. It should be heard by those desirous of victory. A king by hearing it may bring the whole world under subjection and conquer all his foes. This history in itself is a mighty act of propitiation, a mighty sacrifice productive of blessed fruit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विजयाकांक्षिगळु जय नामद ई इतिहासवन्नु केळबेकु; अंथवनु सर्व शत्रुगळन्नू पराजयगॊळिसि महियन्ने जयिसबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -593,6 +687,11 @@ A person, however cruel and sinful, by hearing this history, escapes from all hi
 It should always be heard by a young monarch with his queen, for then they beget a heroic son or a daughter to occupy a throne.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राणि युवराजरीर्वरू इदन्नु बहुबारि केळिदरॆ श्रेष्ठ संतानवन्नु पडॆदु महत्तर कल्याणवन्नु हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महिषीयुवराजाभ्यां श्रोतव्यं बहुशस्तथा ।  
@@ -628,6 +727,11 @@ It should always be heard by a young monarch with his queen, for then they beget
 This history is the high and sacred science of Dharma, Artha, and also of Moksha; it hath been so said by Vyasa himself of mind that is immeasurable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदु पुण्यकर अर्थशास्त्र मत्तु श्रेष्ठ धर्मशास्त्र. अमितबुद्धिशालि व्यासनु हेळिदहागॆ इदु मोक्षशास्त्रवू हौदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मशास्त्रमिदं पुण्यमर्थशास्त्रमिदं परम् ।  
@@ -651,6 +755,11 @@ This history is the high and sacred science of Dharma, Artha, and also of Moksha
 <details><summary>Ganguli</summary>
 
 This history is recited in the present age and will be recited in the future.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग इदन्नु हेळलागुत्तिदॆ मत्तु इदर नंतरवू कथिसलागुत्तदॆ. मातन्नु केळुव पुत्ररु जनिसुत्तारॆ मत्तु प्रियकार्यगळन्नु माडुव सेवकरु दॊरॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -678,6 +787,11 @@ This history is recited in the present age and will be recited in the future.
 They that hear it, read, have sons and servants always obedient to them and doing their behests. All sins that are committed by body, word, or mind, immediately leave them that hear this history.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु सदा केळुव नरनन्नु अवनु वाचा, मनसा अथवा शरीरदिंद माडिद पापगळॆल्लवू तक्षणवे त्यजिसिबिडुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरीरेण कृतं पापं वाचा च मनसैव च।  
@@ -701,6 +815,11 @@ They that hear it, read, have sons and servants always obedient to them and doin
 <details><summary>Ganguli</summary>
 
 They who hear, without the spirit of fault finding, the story of the birth of the Bharata princes, can have no fear of maladies, let alone the fear of the other world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दूषिसदे यारु भारतर महाजन्मद कुरितु केळुत्तारो अवरिगॆ यावुदे व्याधिभयवू इरुवुदिल्ल. परलोकद भयवु ऎल्लिंद?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -742,6 +861,17 @@ They who hear, without the spirit of fault finding, the story of the birth of th
 <details><summary>Ganguli</summary>
 
 "For extending the fame of the high-souled Pandavas and of other Kshatriyas versed in all branches of knowledge, high spirited, and already known in the world for their achievements, Krishna-Dwaipayana, guided also by the desire of doing good to the world, hath composed this work. It is excellent, productive of fame, grants length of life, is sacred and heavenly. He who, from desire of acquiring religious merit, causeth this history to be heard by sacred Brahmanas, acquireth great merit and virtue that is inexhaustible. He that reciteth the famous generation of the Kurus becometh immediately purified and acquireth a large family himself, and becometh respected in the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒळ्ळॆयदन्नु माडलोसुग कृष्णद्वैपायननु धन्यतॆ, यशस्सु, आयस्सु, स्वर्ग मत्तु पुण्यगळन्नु तरुवंथह इदन्नु रचिसि, भूरिद्रविणतेजस महात्म पांडवर मत्तु इन्नू इतर क्षत्रियर कीर्तियन्नु लोकगळल्लि प्रसरिसिदनु. [^bmr_01_056_56_2]
+
+[^bmr_01_056_56_2]: नीलकंठीयदल्लि इदक्कॆ मॊदलु ई श्लोकगळिवॆ: सर्वविद्यावदातानां लोके प्रथितकर्मणां। य इदं मानवो लोके पुण्यार्थे ब्राह्मणान् शुचीन्।। श्रावयेत महापुण्यं तस्य धर्मः सनातनः। कुरूणां प्रथितं वंशं कीर्तयन् सततं शुचिः।। वंशमाप्नोति विपुलं लोके पूज्यतमो भवेत्। योऽधीते बारतं पुण्यं ब्राह्मणो नियतव्रतः।। चतुरो वार्षिकान् मासान् सर्वपापैः प्रमुच्यते। विज्ञेयः स च वेदानां पारगो भारतं पठन्।। देवा राजर्षयो ह्यत्र पुण्या ब्रह्मर्षयस्तथा। कीर्त्यंते घूतपाप्मानः कीर्यते केशवस्तथा।। भगवांश्चापि देवेशो यत्र देवी च कीर्त्यते। अनेकजननो यत्र कार्तिकेयस्य संभवः।। ब्राह्मणानां गवां चैव माहात्म्यं यत्र कीर्त्यते। सर्वशृतिसमूहोऽयं श्रोतव्यो धर्मबुद्धिभिः।।
+
+भगवान् समुद्र मत्तु हिमवत्पर्वतगळु रत्ननिधिगळॆंदु हेगॆ ख्यातरागिद्दारो हागॆ भारतवू ख्यातिगॊंडिदॆ. [^bmr_01_056_56_3]
+
+[^bmr_01_056_56_3]: इदक्कॆ मॊदलु नीलकंठीयदल्लि ई श्लोकगळिवॆ: भारतानां यतश्चायमितिहासो महाद्भुतः। महतो ह्येनसो मर्त्यान् मोचयेदनुकीर्तितः।। त्रिभिर्वर्षैर्लब्धकामः कृष्णद्वैपायनो मुनिः। नित्योत्थितः शुचिः शक्तो महाभारतमादितः।। तपो नियममास्थाय कृतमेतन्महर्षिणा। तस्मान्नियमसंयुक्तैः श्रोतव्यं ब्राह्मणैरिदम्।। कृष्णप्रोक्तामिमां पुण्यां भारतीमुत्तमां कथाम्। श्रावयिष्यंति ये विप्रा ये च श्रोष्यंति मानवाः। सर्वथा वर्तमाना वै न ते शोच्याः कृताकृतैः।। नरेण धर्मकामेन सर्वं श्रोतव्य इत्यपि। निखिलेनेतिहासोऽयं ततः सिद्धिमवाप्नुयात्।। न तां स्वर्गगतिं प्राप्य तुष्टिं प्राप्नोति मानवः। यां श्रुतैव महापुण्यमितिहासमुपाश्नुते।। श्रुण्वन् श्राद्धः पुण्यशीलः श्रावयंश्चेदमद्भुतम्। नरः फलमवाप्नोति राजसूयाश्वमेधयोः।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -886,6 +1016,11 @@ That Brahmana who regularly studies this sacred Bharata for the four months of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लि इदन्नु हुण्णिमॆयल्लि ब्राह्मणरिगॆ हेळिद विद्वांसनु परलोकदल्लि स्वर्गवन्नु गॆद्दु ब्रह्मलोकवन्नु सेरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1037,6 +1172,13 @@ The sins that are committed daily by our senses or the mind, those that are comm
 He who knoweth this etymology of the name is cleansed of all his sins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्राद्धदल्लि इदर ऒंदु श्लोकवन्नादरू ब्राह्मणरिगॆ केळिसुवंतॆ हेळिदरॆ अवन श्राद्धवु अक्षयवागुत्तदॆ मत्तु पितृगळू कूड संतृप्तरागुत्तारॆ. [^bmr_01_056_56_4]
+
+[^bmr_01_056_56_4]: इदक्कॆ मॊदलु दक्षिणात्य पाठदल्लि ई श्लोकगळिवॆ: यस्तु राजा शृणोतीदमखिलामश्नुते महीम्। प्रसूती गर्भिणी पुत्रं कन्या चाशु प्रदीयते।। वणिजः सिद्धयात्राः स्युर्वीरा विजयमाश्नुयुः। आस्तिकान् श्रावयेन्नित्यं ब्राह्मणाननसूयकान्।। वेदविद्याव्रतस्नातान् क्षत्रियान् जयमाश्रितान्। स्वधर्मनित्यान् वैश्यांश्च श्रावयेत् क्षत्रसंश्रितान्।। एष धर्मः पुरा धृष्टः सर्वधर्मेषु भारत। ब्राह्मणान् श्रवणं राजन् विशेषेण विधीयते।। भूयो वा यः पठेन्नित्यं स गच्छेत् परमां गतिम्। श्लोकं वाप्यनु गृह्णीत तथार्धश्लोकमेव वा।। अपि पादं पठेन्नित्यं न च निर्भारतो भवेत्। इह नैकाश्रयं जन्म राजर्षीणां महात्मनाम्।। इह मंत्रपदं युक्तं धर्मं चानेकदर्शनम्। इह युद्धानि चित्राणि राज्ञां बुद्धिरिहैव च।। ऋषीणां च कथास्तात इह गंधर्वरक्षसां। इह तत्तत् समासाद्य विहितो वाक्यविस्तरः।। तीर्थानां नाम पुण्यानां देशानां चैव कीर्तितम्। वनानां पर्वतानां च नदीनां सागरस्य च।। देशानां चैव पुण्यानां पुराणं चैव कीर्तनम्। उपचारस्तथैवाग्र्यो धीर्यमप्यतिमानुषम्।। इह सत्कारयोगश्च भारते परमर्षिणा। रथाश्ववारणेंद्राणां कल्पना युद्धकौशलम्।। वाक्यजातिरनेका च सर्वमस्मिन् समर्पितम्।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रावयेद् ब्राह्मणाञ्छ्राद्धे यश्चेमं पादमन्ततः।  
@@ -1068,6 +1210,13 @@ He who knoweth this etymology of the name is cleansed of all his sins.
 <details><summary>Ganguli</summary>
 
 And as this history of the Bharata race is so wonderful, that, when recited, it assuredly purifieth mortals from all sins.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अज्ञानदिंद दिनदल्लि नरनु माडिद पापवु भारतद आख्यानवन्नु केळुत्तिद्दंतॆ नशिसिहोगुत्तदॆ. [^bmr_01_056_56_5]
+
+[^bmr_01_056_56_5]: इदक्कॆ बदलागि नीलकंठीयदल्लि ई श्लोकविदॆ: अह्ना यदेनः क्रियतं इंद्रियैर्मनसापि वा। ज्ञानादज्ञानतो वापि प्रकरोति नरश्च यत्।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1103,6 +1252,11 @@ And as this history of the Bharata race is so wonderful, that, when recited, it 
 <details><summary>Ganguli</summary>
 
 The sage Krishna-Dwaipayana completed his work in three years. Rising daily and purifying himself and performing his ascetic devotions, he composed this Mahabharata. Therefore, this should be heard by Brahmanas with the formality of a vow. He who reciteth this holy narration composed by Krishna (Vyasa) for the hearing of others, and they who hear it, in whatever state he or they may be, can never be affected by the fruit of deeds, good or bad. The man desirous of acquiring virtue should hear it all. This is equivalent to all histories, and he that heareth it always attaineth to purity of heart. The gratification that one deriveth from attaining to heaven is scarcely equal to that which one deriveth from hearing this holy history.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारतर महाजन्मवे महाभारतवॆंदु करॆयल्पट्टिदॆ. ई निरुक्तवन्नु तिळिदवनु सर्वपापगळिंद विमुक्तनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1363,6 +1517,13 @@ O son of Parikshit, this pleasant narration that giveth virtue and victory I am 
 The sage Krishna-Dwaipayana regularly rising for three years, composed this wonderful history called Mahabharata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूरुवर्षगळु प्रतिदिनवू ऎद्दु मुनि कृष्णद्वैपायननु ई अनुत्तम महाभारत आख्यानवन्नु रचिसिदनु. [^bmr_01_056_56_6]
+
+[^bmr_01_056_56_6]: इदक्कॆ मॊदलु नीलकंठीयदल्लि ई श्लोकगळिवॆ: इदं हि वेदैः समितं पवित्रमपि चोत्तमम्। श्रव्यं शृतिसुखं चैव पावनं शीलवर्धनम्।। य इदं भारतं राजन् वाचकाय प्रयच्छति। तेन सर्वा मही दत्ता भवेत् सागरमेखला।। पारिक्षित कथां दिव्यां पुण्याय विजयाय च। कथ्यमानां मया कृत्सां शृणु हर्षकरीमिमाम्।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिभिर्वर्षैः सदोत्थायी कृष्णद्वैपायनो मुनिः।  
@@ -1400,6 +1561,11 @@ The sage Krishna-Dwaipayana regularly rising for three years, composed this wond
 O bull amongst the Bharata monarchs, whatever is spoken about virtue, wealth, pleasure, and salvation may be seen elsewhere; but whatever is not contained in this is not to be found anywhere.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! धर्म, अर्थ, काम मत्तु मोक्षगळ कुरितु इदरल्लि एनिवॆयो अवु ऎल्लॆडॆयल्लियू इवॆ. आदरॆ इल्लि इल्लदिद्दद्दु ऎल्लियू इल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मे चार्थे च कामे च मोक्षे च भरतर्षभ।  
@@ -1409,6 +1575,11 @@ O bull amongst the Bharata monarchs, whatever is spoken about virtue, wealth, pl
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतश्रेष्ठ! धर्म, अर्थ, काम और मोक्षके सम्बन्धमें जो बात इस ग्रन्थमें है, वही अन्यत्र भी है। जो इसमें नहीं है, वह कहीं भी नहीं है॥५३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आदिवंशावतरण पर्वदल्लि महाभारत प्रशंसॆ ऎन्नुव ऐवत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

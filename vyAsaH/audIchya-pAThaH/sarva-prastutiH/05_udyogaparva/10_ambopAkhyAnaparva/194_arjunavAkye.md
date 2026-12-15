@@ -14,6 +14,11 @@ title_full = "194 अर्जुनके द्वारा अपनी, अ�
 
 अर्जुनके द्वारा अपनी, अपने सहायकोंकी तथा युधिष्ठिरकी भी शक्तिका परिचय देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+“ऎष्टु समयदल्लि नीनु युद्धदल्लि शत्रुगळन्नु इल्लवागिसुवॆ?” ऎंदु युधिष्ठिरनु केळलु अर्जुननु “वासुदेवन सहायदिंद नानु ऒंदे रथदल्लि निमिषदल्लिये अमररन्नू सेरिसि मूरु लोकगळन्नु, अदरल्लिरुव स्थावर जंगमगळॊंदिगॆ, हिंदॆ इद्द, ईग इरुव मत्तु मुंदॆ इरबहुदादवुगळन्नू संहरिसबल्लॆ ऎंदु ननगन्निसुत्तदॆ” ऎंदु हेळिदुदु (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "194 अर्जुनके द्वारा अपनी, अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भरतश्रेष्ठ! इदन्नु केळिद कौंतेयनु ऎल्ल तम्मंदिरन्नू करॆयिसि एकांतदल्लि ई मातन्नाडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -68,6 +78,13 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 "Yudhishthira said, 'The spies I had placed in the army of Dhritarashtra's son, brought me this news in the morning. Duryodhana. asked Ganga's son of great vows, saying, 'O lord, in what time cant thou annihilate the troops of Pandu's sons?' Indeed, the wicked Duryodhana was answered by him in these words, viz.,--In a month! Drona also declared that he could do the same feat in about the same time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“धार्तराष्ट्रन सेनॆयल्लिरुव नन्न चारकरु अवर प्रवृत्तिगळन्नु बॆळिग्गॆ बंदु हेळिदरु.
+
+दुर्योधननु आपगेय महाव्रतनिगॆ केळिदनंतॆ - “प्रभो! पांडवर सेनॆयन्नु नाशपडिसलु ऎष्टु समयवु बेकागुत्तदॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धार्तराष्ट्रस्य सैन्येषु ये चारपुरुषा मम।  
@@ -102,6 +119,13 @@ _युधिष्ठिर बोले—_ धृतराष्ट्रक�
 Gautama (Kripa) indicated twice that period, as hath been heard by us. Drona's son acquainted with weapons of high efficacy declared the period (in his case) to be ten nights.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुदुर्मति धार्तराष्ट्रनिगॆ अवनु ऒंदु तिंगळु ऎंदु हेळिदनंतॆ. द्रोणनू कूड अष्टे समय साकॆंदु हेळिदनॆंदु तिळिदिद्देवॆ.
+
+गौतमनु अदक्कू ऎरडु पट्टु समय बेकॆंदनंतॆ. महास्त्रविदु द्रौणियु हत्तु रात्रिगळल्लि ऎंदु प्रतिज्ञॆ माडिदनॆंदु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मासेनेति च तेनोक्तो धार्तराष्ट्रः सुदुर्मतिः।  
@@ -129,6 +153,11 @@ Gautama (Kripa) indicated twice that period, as hath been heard by us. Drona's s
 Karna also, acquainted with weapons of high efficacy, asked in the midst of the Kurus, declared that the could complete the slaughter in five days.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये दिव्यास्त्रविदु कर्णनु कुरुसंसदियल्लि ऐदे दिवसगळल्लि सैन्यवन्नु संहरिसुवुदागि प्रतिज्ञॆमाडिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा दिव्यास्त्रवित् कर्णः सम्पृष्टः कुरुसंसदि।  
@@ -152,6 +181,11 @@ Karna also, acquainted with weapons of high efficacy, asked in the midst of the 
 <details><summary>Ganguli</summary>
 
 Therefore, I also, O Arjuna, am desirous of hearing thy words, 'In what time canst thou, O Falguni, exterminate the foe?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नानू कूड अर्जुन! निन्न मातन्नु केळ बयसुत्तेनॆ. ऎष्टु समयदल्लि नीनु युद्धदल्लि शत्रुगळन्नु इल्लवागिसुवॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -179,6 +213,11 @@ Therefore, I also, O Arjuna, am desirous of hearing thy words, 'In what time can
 Thus addressed by the king, Dhananjaya of curly hair, casting a look upon Vasudeva, said these words, 'All these (Bhishma and others) are high-souled (warriors), accomplished in arms and acquainted with all modes of warfare.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिवनिंद इदन्नु केळिद गुडाकेश धनंजयनु वासुदेवनन्नु नोडि ई मातुगळल्लि उत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो गुडाकेशः पार्थिवेन धनंजयः।  
@@ -202,6 +241,11 @@ Thus addressed by the king, Dhananjaya of curly hair, casting a look upon Vasude
 <details><summary>Ganguli</summary>
 
 Without doubt, O king, they can exterminate (our forces) even thus! Let thy heart's anguish, however, be dispelled.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“इवरॆल्लरू महात्मरु, कृतास्त्ररु मत्तु चित्रयोधिगळु. महाराज! इवरु निन्न सेनॆयन्नु संहरिसुवरु ऎन्नुवुदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -231,6 +275,11 @@ Without doubt, O king, they can exterminate (our forces) even thus! Let thy hear
 I tell thee truly that with Vasudeva as my ally, I can, on a single car, exterminate the three worlds with even the immortals, indeed, all mobile creatures that were, are, will be, in the twinkling of the eye. This is what I think. That terrible and mighty weapon which the Lord of all creatures (Mahadeva) gave me on the occasion of my hand-to-hand encounter with him (in the guise of) a hunter, still existeth with me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न मनस्सिनल्लि ज्वरविल्लदिरलि. सत्यवन्ने हेळुत्तिद्देनॆ. वासुदेवन सहायदिंद नानु ऒंदे रथदल्लि निमिषदल्लिये अमररन्नू सेरिसि मूरु लोकगळन्नु, अदरल्लिरुव स्थावर जंगमगळॊंदिगॆ, हिंदॆ इद्द, ईग इरुव मत्तु मुंदॆ इरबहुदादवुगळन्नू संहरिसबल्लॆ ऎंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपैतु ते मनस्तापो यथा सत्यं ब्रवीम्यहम्।  
@@ -257,6 +306,11 @@ I tell thee truly that with Vasudeva as my ally, I can, on a single car, extermi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कैरातनॊंदिगॆ द्वंद्वयुद्धदल्लि पशुपतियु ननगॆ करुणिसिद्द आ घोर अस्त्रवु नन्नल्लिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -287,6 +341,11 @@ I tell thee truly that with Vasudeva as my ally, I can, on a single car, extermi
 <details><summary>Ganguli</summary>
 
 Indeed, O tiger among men, that weapon which the Lord of all creatures useth at the end of Yuga for destroying created things, existeth with me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! यावुदन्नु प्रयोगिसि युगांत्यदल्लि पशुपतियु सर्वभूतगळन्नु संहरिसुवनो अदु नन्नल्लिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -320,6 +379,11 @@ Indeed, O tiger among men, that weapon which the Lord of all creatures useth at 
 Ganga's son knoweth not that weapon; nor Drona nor Gautama (Kripa); nor Drona's son, O king! How, therefore, can the Suta's son know it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अदु गांगेयनिगॆ तिळिदिल्ल, द्रोणनिगू इल्ल, गौतमनिगू इल्ल, द्रोणसुतनिगू इल्ल. इन्नु सूतजनिगेनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तन्न जानाति गाङ्गेयो न द्रोणो न च गौतमः।  
@@ -343,6 +407,11 @@ Ganga's son knoweth not that weapon; nor Drona nor Gautama (Kripa); nor Drona's 
 <details><summary>Ganguli</summary>
 
 It is not, however, proper to slay ordinary men in battle by means of celestial weapons. We shall (on the other band) vanquish our foes in a fair fight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ रणदल्लि दिव्यास्त्रगळन्नु बळसि सामान्यजनरन्नु संहरिसुवुदु सरियल्ल. नावु शत्रुगळॊंदिगॆ आर्जवदिंदले युद्धमाडि विजयिगळागुत्तेवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -370,6 +439,11 @@ It is not, however, proper to slay ordinary men in battle by means of celestial 
 Then, these tigers among men, O king, are thy allies! All of them are well-versed in celestial weapons, and all of them are eager for battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई ऎल्ल पुरुषव्याघ्ररू निन्न सहायकरु पार्थिव! ऎल्लरू दिव्यास्त्रविदुषरु. ऎल्लरू युद्धवन्नु इष्टपडुववरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेमे पुरुषव्याघ्राः सहायास्तत्र पार्थिव।  
@@ -393,6 +467,11 @@ Then, these tigers among men, O king, are thy allies! All of them are well-verse
 <details><summary>Ganguli</summary>
 
 All of them after their initiation in the Vedas, have undergone the final bath in sacrifices. All of them are unvanquished. They are competent, O son of Pandu, to slay in battle the army of even the celestials.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवरॆल्लरू वेदांत अवभृतस्नानगळन्नु माडिदवरु. अपराजितरु. पांडव! समरदल्लि देवतॆगळ सेनॆयन्नू संहरिसबल्लरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -424,6 +503,11 @@ All of them after their initiation in the Vedas, have undergone the final bath i
 <details><summary>Ganguli</summary>
 
 Thou hast for thy allies Sikhandin, and Yuyudhana and Dhristadyumna of Prishata's race; and Bhimasena, and these twins, and Yudhamanyu, and Uttamaujas, and Virata and Drupada who are equal in battle unto Bhishma and Drona; and the mighty-armed Sankha, and Hidimva's son of great might; and this latter's son Anjanparvan endued with great strength and prowess; and Sini's descendant of mighty arms and well-versed in battle, and the mighty Abhimanyu and the five sons of Draupadi!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शिखंडी, युयुधान, पार्षत धृष्टद्युम्न, भीमसेन, यमळरु, युधामन्यु, उत्तमौज, युद्धदल्लि भीष्म-द्रोणर समनाद विराट-द्रुपदरु, नीनू कूड, त्रैलोक्यगळन्नु कित्तॊगॆयलु समर्थनागिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -513,6 +597,13 @@ Thou art thyself, again, competent to exterminate the three worlds!
 O thou that art endued with effulgence equal unto that of Sakra himself, I know it, O Kaurava, for it is manifest, that that man upon whom thou mayest cast thy eyes in anger is sure to be annihilated!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव! वासवसमद्युते! नीनु याव पुरुषनन्नु क्रोधदिंद नोडुत्तीयो अवन नाशवु क्षिप्रवागि आगुत्तदॆ[^bmr_05_195_195_1] ऎन्नुवुदन्नु नानु तिळिदुकॊंडिद्देनॆ.””
+
+[^bmr_05_195_195_1]: इदन्नु तोरिसुव प्रकरणवु इदूवरॆगू बंदिल्लवल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोधाद् यं पुरुषं पश्येस्तथा शक्रसमद्युते।  
@@ -522,6 +613,11 @@ O thou that art endued with effulgence equal unto that of Sakra himself, I know 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘इन्द्रके समान तेजस्वी कुरुनन्दन! आप क्रोधपूर्वक जिस पुरुषको देख लें वह शीघ्र ही नष्ट हो जायगा। आपके इस प्रभावको मैं जानता हूँ’॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि अंबोऽपाख्यान पर्वदल्लि अर्जुनवाक्यदल्लि नूरातॊंभत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

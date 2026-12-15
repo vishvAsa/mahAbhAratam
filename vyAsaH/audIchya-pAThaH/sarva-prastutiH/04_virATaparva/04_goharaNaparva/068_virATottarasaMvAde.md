@@ -14,6 +14,16 @@ title_full = "068 राजा विराटकी उत्तरके व�
 
 राजा विराटकी उत्तरके विषयमें चिन्ता, विजयी उत्तरका नगरमें प्रवेश, प्रजाओंद्वारा उनका स्वागत, विराटद्वारा युधिष्ठिरका तिरस्कार और क्षमा-प्रार्थना एवं उत्तरसे युद्धका समाचार पूछना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+आस्थानवन्नु प्रवेशिसिद उत्तरनु रक्तसुरिसुत्तिद्द युधिष्ठिरनन्नु नोडि तंदॆयु अवन क्षमॆकेळिकॊळ्ळुवंतॆ माडिदुदु (1-11). विराटनु बृहन्नडॆयू केळिसिकॊळ्ळुवंतॆ उत्तरनन्नु हॊगळुवुदु (12-18). ओर्व देवपुत्रन सहायदिंद कौरव सेनॆयन्नु गॆद्दॆनॆंदु उत्तरनु हेळुवुदु (19-32). तंदिद्द वस्त्रगळन्नु उत्तरॆगॆ कॊट्टु, उत्तरनॊंदिगॆ मुंदॆ माडबेकाद कार्यगळन्नु रहस्यदिंद अर्जुननु नॆरवेरिसिद्दुदु (33-37).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विजयशालियागि हिंदिरुगिद विराटनु तन्न मगनु बृहन्नडॆय सहायदॊंदिगॆ कौरवरॊंदिगॆ युद्धक्कॆ होगिद्दानॆंदु तिळिदु दुःखितनागि “नपुंसकनन्नु सारथियन्नागि माडिकॊंडिरुव अवनु बदुकिल्लवॆंदे नन्न भावनॆ” ऎंदु चतुरंगसेनॆयन्नु सिद्धगॊळिसलु आज्ञापिसिदुदु (1-14). आग उत्तरन विजयवार्तॆयन्नु केळि संतोषगॊंड विराटनु अवनन्नु ऎदिरुगॊळ्ळलु संभ्रमद सिद्धतॆगळन्नु माडिसि कंकनॊंदिगॆ पगडॆयाटवन्नु प्रारंभिसिदुदु (15-35). बृहन्नडॆय सहायविरुवाग उत्तरनु गॆद्दिरुवुदु आश्चर्यवेनू अल्ल ऎंदु पुनः पुनः हेळुत्तिद्द कंकनन्नु विराटनु कोपगॊंडु दाळगळिंद हॊडॆदुदु (36-44). पॆट्टाद मूगिनिंद रक्त सुरियलु सैरंध्रियु कंकन रक्तवु नॆलक्कॆ बीळदंतॆ हिडिदुदु (45-47). नॆत्तरुगूडिद तन्नन्नु नोडि कुपितनाद अर्जुननु विराटनन्नु नाशगॊळिसुत्तानॆंदु युधिष्ठिरनु द्वारपालकनिगॆ “उत्तरनॊब्बने ऒळबरलि. बृहन्नडॆयन्नु ऒळगॆ बिडबेड.” ऎंदु हेळुवुदु (48-54).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +38,11 @@ title_full = "068 राजा विराटकी उत्तरके व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “सैन्याधिपति विराटनु गोधनवन्नु गॆद्दु हर्षितनागि नाल्वरु पांडवरॊडनॆ नगरवन्नु प्रवेशिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -54,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ महाराजनु युद्धदल्लि त्रिगर्तरन्नु गॆद्दु गोवुगळन्नॆल्ल मरळिसि तंदु कांतियुतनागि पांडवरॊडनॆ शोभिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जित्वा त्रिगर्तान् संग्रामे गाश्चैवादाय सर्वशः।  
@@ -73,6 +93,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आसनदल्लि कुळित, स्नेहितर संतोषवन्नु हॆच्चिसुव आ वीरन बळि ऎल्ल प्रजॆगळू ब्राह्मणरॊडगूडि निंतरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +124,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवरिंद सन्मानगॊंड सैन्यसहित मत्स्यराजनु ब्राह्मणरन्नू अंतॆये प्रजॆगळन्नू प्रतियागि अभिनंदिसि कळुहिसिकॊट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +162,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'Then Bhuminjaya, the eldest son of the king, entered, and having worshipped the feet of his father approached Kanka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक मत्स्य सेनाधिपति विराटराजनु “उत्तरनॆल्लि होद?” ऎंदु उत्तरन विषयदल्लि प्रश्निसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विसर्जयामास तदा द्विजांश्च प्रकृतीस्तथा।  
@@ -154,6 +189,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अरमनॆय स्त्रीयरू, कन्यॆयरू, अंतःपुरद हॆंगसरू अवनिगॆ संतोषदिंद तिळिसिदरु: “कौरवरु नम्म गोधनवन्नु अपहरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -179,6 +219,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli (vv. 8–10)</summary>
 
 And he beheld Kanka covered with blood, and seated on the ground at one end of the court, and waited upon by the Sairindhri.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदरिंद कोपगॊंड उत्तरनु बंदिरुव अतिरथ द्रोण, भीष्म, कृप, कर्ण, दुर्योधन, अश्वत्थाम - ई षड्रथरन्नु गॆल्ललु बृहन्नडॆयन्नु सहायवन्नागिट्टुकॊंडु एकांगियागि अति साहसदिंद होगिद्दानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -208,6 +253,11 @@ And he beheld Kanka covered with blood, and seated on the ground at one end of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग युद्धवीर मगनु एकरथनागि बृहन्नडॆयन्नु सारथियन्नागि माडिकॊंडु होदनॆंबुदन्नु केळि अतियागि दुःखितनाद विराटराजनु मंत्रिमुख्यरिगॆल्ल नुडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा विराटोऽथ भृशाभितप्तः  
@@ -229,6 +279,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“त्रिगर्तरु सोतरॆंबुदन्नु केळिद नंतर आ कौरवरू इतर राजरू ऎंदिगू सुम्मनॆ इरलाररु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -261,6 +316,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And seeing this, Uttara asked his father in a hurry, saying, 'By whom, O king, hath this one been struck? By whom hath this sinful act been perpetrated?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद त्रिगर्तरिंद गायगॊळ्ळदिरुव नन्न सैनिकरु दॊड्ड सैन्यदिंद कूडि उत्तरन रक्षणॆगागि हॊरडलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् गच्छन्तु मे योधा बलेन महता वृताः।  
@@ -288,6 +348,11 @@ And seeing this, Uttara asked his father in a hurry, saying, 'By whom, O king, h
 "Virata said, 'This crooked Brahmana hath been struck by me. He deserveth even more than this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवनु कुदुरॆगळन्नू, आनॆगळन्नू, रथगळन्नू, विचित्र शस्त्र - आभरणगळन्नु धरिसिद वीर पदाति पडॆगळन्नू मगनिगागि बेग कळुहिसिकॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हयांश्च नागांश्च रथांश्च शीघ्रं  
@@ -311,6 +376,13 @@ And seeing this, Uttara asked his father in a hurry, saying, 'By whom, O king, h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अक्षौहिणी सेनॆगॆ ऒडॆय आ मत्स्यराज विराटनु हीगॆ आ चतुरंग सैन्यक्कॆ बेग आज्ञापिसिदनु.
+
+“कुमारनु बदुकिद्दानॆये अथवा इल्लवे ऎंबुदन्नु बेग तिळियिरि. नपुंसकनन्नु सारथियन्नागि माडिकॊंडिरुव अवनु बदुकिल्लवॆंदे नन्न भावनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +420,13 @@ And seeing this, Uttara asked his father in a hurry, saying, 'By whom, O king, h
 <details><summary>Ganguli (vv. 15–17)</summary>
 
 When I was praising thee, he praised that person of the third sex.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरवरिंद दुःखार्तनागिद्द आ विराटनिगॆ धर्मराजनु नक्कु हेळिदनु: “राजन्! बृहन्न्नडॆयु उत्तरन सारथियागिरुवाग शत्रुगळु इंदु निन्न हसुगळन्नु कॊंडॊय्यलाररु.
+
+आ सारथियिंद रक्षित निन्न मगनु कौरवरन्नू, ऎल्ल दॊरॆगळन्नू, अंतॆये देवतॆगळन्नू, असुर, यक्ष-नागरन्नू युद्धदल्लि गॆल्लबल्लनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -390,6 +469,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग उत्तरनु कळुहिसिद्द शीघ्रगामि दूतरु विराटनगरवन्नु सेरि जयवन्नु निवेदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोत्तरेण प्रहिता दूतास्ते शीघ्रगामिनः।  
@@ -424,6 +508,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 "Uttara said, 'Thou hast, O king, committed an improper act.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग मंत्रियु उत्तरन श्रेष्ठ विजयवन्नू, कौरवर सोलन्नू, अंतॆये उत्तरनु बरुत्तिरुवुदन्नू राजनिगॆ तिळिसिदनु.
+
+“शत्रुनाशक! ऎल्ल हसुगळन्नू गॆद्दुकॊंडिद्दायितु. कौरवरु पराजयगॊंडरु. सारथियॊडनॆ उत्तरनु क्षेमदिंदिद्दानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञस्तत् सर्वमाचख्यौ मन्त्री विजयमुत्तमम्।  
@@ -453,6 +544,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कंकनु हेळिदनु: “राजश्रेष्ठ! अदृष्ठवशात्, निन्न हसुगळन्नु गॆद्दुकॊंडद्दायितु. कौरवरन्नु सोलिसिद्दायितु? अदृष्ठवशात् निन्न मुगनु बदुकिद्दानॆंदु केळुत्तिद्देवॆ.
+
+निन्न मगनु कौरवरन्नु गॆद्दुदु अद्भुतवॆंदु नानु भाविसुवुदिल्ल. बृहन्नडॆयन्नु सारथियागि उळ्ळ यारिगादरू जयवु कट्टिट्टद्दु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +593,11 @@ _युधिष्ठिरने कहा—_ महाराज! सौभ�
 Do thou speedily propitiate him so that the virulent poison of a Brahmana's curse may not consume thee to thy roots!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपाननु हेळिदनु: “आग आ अमित बलशालि मगन गॆलुवन्नु केळिद विराटराजनु हर्षपुलकितनागि दूतरिगॆ उडुगॊरॆ कॊट्टु मंत्रिगळिगॆ आज्ञापिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विराटो नृपतिः सम्प्रहृष्टतनुरुहः ॥ २१ ॥  
@@ -532,6 +635,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“राजमार्गगळु बावुटगळिंद अलंकृतवागलि. ऎल्ल देवतॆगळू हू काणिकॆगळिंद अर्चितगॊळ्ळलि.
+
+राजकुमाररू, योध मुख्यरू, वेश्यॆयरू चॆन्नागि अलंकार माडिकॊंडु ऎल्ल वाद्यगळॊंदिगॆ नन्न मगनन्नु ऎदिरुगॊळ्ळलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजमार्गाः क्रियन्तां मे पताकाभिरलंकृताः।  
@@ -555,6 +665,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+घंटॆ बारिसुववनु बेग मदगजवन्नेरि नाल्कु दारिगळु सेरुवडॆगळल्लॆल्ल नन्न विजयवन्नु सारलि.
+
+उत्तरॆयू बहुमंदि कुमारियरॊडगूडि शृंगार वेषाभरणगळन्नु धरिसि बृहन्नडॆयन्नु ऎदुरुगॊळ्ळलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -601,6 +718,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana continued, 'Having heard the words of his son, Virata, that enhancer of the limits of his kingdom, began to soothe Kunti's son, who was like unto a fire hid in ashes, for obtaining his forgiveness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन आ मातुगळन्नु केळि मंगळद्रव्यगळन्नु कैयल्लि हिडिदुकॊंडु, भेरि तूर्य, शंखगळिंदॊडगूडिद ऎल्ल प्रजॆगळू, श्रेष्ठ वस्त्रगळन्नु धरिसिद शुभांगि प्रमदॆयरू, अंतॆये नंदीवाद्य पणव तूर्य वाद्यगळिंदॊडगूडिद सूत मागधरू, महाबलशालिगळू विराटन नगरदिंद हॊरटु अनंत पराक्रामशालि विराटपुत्रनन्नु ऎदिरुगॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा चेदं वचनं पार्थिवस्य  
@@ -643,6 +765,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सैन्यवन्नू, चॆन्नागि अलंकार माडिकॊंड कन्यॆयरु मत्तु वेश्यॆयरन्नु कळुहिसि महाप्राज्ञ मत्स्यराजनु संतोषदिंद हीगॆंदनु: “सैरंध्रि! पगडॆकायिगळन्नु तॆगॆदुकॊंडु बा. कंक! पगडॆयाटवु नडॆयलि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रस्थाप्य सेनां कन्याश्च गणिकाश्च स्वलङ्कृताः।  
@@ -670,6 +797,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ हेळिद अवनन्नु नोडि युधिष्ठिरनु मरुनुडिदनु. “हर्षितनागिरुव जूजुगारनॊंदिगॆ आटवाडबारदॆंदु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षानाहर सैरन्ध्रि कङ्क द्यूतं प्रवर्तताम्।  
@@ -690,6 +822,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ईग संतोषभरितनागिरुव निन्नॊडनॆ आटवाडलु ननगॆ मनस्सिल्ल. आदरू निनगॆ प्रियवन्नुंटुमाडलु बयसुत्तेनॆ. निनगॆ इष्टविद्दरॆ आट नडॆयलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -721,6 +858,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विराटनु हेळिदनु: “नानु आटवाडदिद्दरू नन्न स्त्रीयरु, गोवुगळु, चिन्न मत्तु इतर ऐश्वर्यगळन्नु एनन्नू नीनु रक्षिसलारॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -759,6 +901,11 @@ _विराटने कहा—_ स्त्रियाँ, गौएँ, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कंकनु हेळिदनु: “राजेंद्र! मानद! बहुदोषपूरित जूजिनिंद निनगेनु प्रयोजन? जूजाटदल्लि बहळ कॆडकुगळिवॆ. आद्दरिंद अदन्नु बिडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं ते द्यूतेन राजेन्द्र बहुदोषेण मानद।  
@@ -788,6 +935,11 @@ _कंक बोले—_ सबको मान देनेवाले म�
 <details><summary>Ganguli (vv. 34–54)</summary>
 
 And unto the king desirous of obtaining his pardon the Pandava replied, 'O king, I have long ago forgiven it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडुपुत्र युधिष्ठिरन विषयवन्नु नीनु केळिरबहुदु. अवनु समृद्ध राज्यवन्नू, देवतॆगळंथ सोदररन्नू, सर्वस्ववन्नू जूजिनल्लि कळॆदुकॊंडनु. आद्दरिंद जूजु निनगॆ हिडिसदु. आडलेबेकॆंदु नीनु इष्टपट्टरॆ आडोण.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -829,6 +981,11 @@ And unto the king desirous of obtaining his pardon the Pandava replied, 'O king,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “जूजाटवु नडॆयुत्तिरलु विराटनु युदिष्ठिरनिगॆ हेळिदनु: “नोडु! युद्धदल्लि नन्न मगनिगॆ अंतह कौरवरु सोतुहोदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रवर्तमाने द्यूते तु मत्स्यः पाण्डवमब्रवीत्।  
@@ -849,6 +1006,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग धर्मपुत्र युधिष्ठिरनु मत्स्यराजनिगॆ हेळिदनु: “बृहन्नडॆयन्नु सारथियन्नागि माडिकॊंड यावनु ताने गॆल्लदिरुवुदु साध्य?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीन्महात्मा स एनं राजा युधिष्ठिरः।  
@@ -868,6 +1030,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆन्नलु कुपितनाद मत्स्यराजनु युधिष्ठिरनिगॆ हेळिदनु: “ब्राह्मणाधम! नपुंसकनन्नु नन्न मगनिगॆ समानवागि हॊगळुत्तिरुवॆयल्ल?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -895,6 +1062,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदन्नु आडबेकु यावुदन्नु आडबारदु ऎंबुदे निनगॆ गॊत्तिल्ल. नीनु नन्नन्नु अवमानिसुत्तिद्दीयॆ. भीष्म-द्रोणगळादिगळन्नॆल्ल अवनेकॆ जयिसबारदु?
+
+ब्राह्मण! स्नेहदिंद निन्न ई अपराधवन्नु क्षमिसुत्तिद्देनॆ. निनगॆ बदुकुव आसॆयिद्दरॆ मत्तॆ हीगॆ नीनु मातनाडबारदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -929,6 +1103,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “राजेंद्र! द्रोण, बीष्म, अश्वत्थाम, कर्ण, कृप, दुर्योधन मत्तु इतर महारथिगळु इरुवल्लि अथवा देवतॆगळिंदॊडगूडिद स्वतः इंद्रने इरुवल्लि, बृहन्नडॆयु हॊरतु मत्त्यारु अवरॆल्लरॊडनॆ युद्धमाडबल्लरु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -981,6 +1160,11 @@ _युधिष्ठिर बोले—_ जहाँ द्रोणाच
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विराटनु हेळिदनु: “मत्तॆ मत्तॆ नानु निषेदिसिदरू नीनु मातन्नु हतोटियल्लिट्टुकॊळ्ळुत्तिल्ल. नियंत्रकनिल्लदिद्दरॆ यारू धर्मवन्नु आचरिसुवुदिल्ल.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुशः प्रतिषिद्धोऽसि न च वाचं नियच्छसि।  
@@ -1011,6 +1195,11 @@ _विराटने कहा—_ कंक! मैंने बहुत ब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “बळिक रोषगॊंड राजनु “मत्तॆ हीगागकूडदु!” ऎंदु गदरिसुत्ता कोपदिंद युधिष्ठिरन मुखक्कॆ बलवागि दाळगळिंद हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रकुपितो राजा तमक्षेणाहनद् भृशम्।  
@@ -1039,6 +1228,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बलवागि पॆट्टुतिंद अवन मूगिनिंद रक्त बंदितु. अदु नॆलक्कॆ बीळुव मुन्नवे युधिष्ठिरनु अदन्नु कैगळल्लि हिडिदुकॊंडनु.
+
+आ धर्मात्मनु पक्कदल्लि निंतिद्द द्रौपदियत्त नॊडिदनु. पतिय इष्टानुसार वर्तिसुव अवळु अवन अभिप्रायवन्नु अरितुकॊंडळु.
+
+आ दोषरहितॆयु युधिष्ठिरन मूगिनिंद सुरियुत्तिद्द रक्तवन्नु नीरु तुंबिद चिन्नद पानपात्रॆयल्लि हिडिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1081,6 +1279,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग जनरु मंगळकर गंधगळन्नू बगॆबगॆयु मालॆगळन्नू ऎरचुत्तिरलु उत्तरनु हर्षचित्तनागि सलीलवागि नगरक्कॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोत्तरः शुभैर्गन्धैर्माल्यैश्च विविधैस्तथा ।  
@@ -1101,6 +1304,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हॆंगसरिंदलू, पट्टणिगरिंदलू, हळ्ळिगरिंदलू हागॆ सन्मानितनाद अवनु अरमनॆय बागिलिगॆ बंदु तंदॆगॆ हेळि कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सभाज्यमानः पौरैश्च स्त्रीभिर्जानपदैस्तथा ।  
@@ -1120,6 +1328,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग द्वारपालकनु ऒळगॆ होगि विराटनिगॆ हीगॆंदनु: “निन्न मग उत्तरनु बृहन्नडॆयॊडगूडि बागिलल्लि निंतिद्दानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1147,6 +1360,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग हर्षित मत्स्यराजनु द्वारपालकनिगॆ हीगॆ हेळिदनु: “इब्बरन्नू बेग करॆदु ता. अवरन्नु नोडलु नानु कातरनागिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो हृष्टो मत्स्यराजः क्षत्तारमिदमब्रवीत्।  
@@ -1166,6 +1384,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग द्वारपालकन किवियल्लि कुरुराज युधिष्ठिरनु पिसुगुट्टिदनु: “उत्तरनॊब्बने ऒळबरलि. बृहन्नडॆयन्नु ऒळगॆ बिडबेड.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1204,6 +1427,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Anger I have none.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! बृहन्नडॆयु कैगॊंडिरुव प्रतिज्ञॆयिदु. युद्धवल्लदे बेरॆ संदर्भदल्लि नन्न शरीरदल्लि गायवन्नुंटुमाडुववनु अथवा रक्त बरिसुववनु खंडित बदुकलार.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्य हि महाबाहो व्रतमेतत् समाहितम्।  
@@ -1224,6 +1452,11 @@ Anger I have none.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नॆत्तरुगूडिद नन्नन्नु नोडिद मात्रक्कॆ ताळ्मॆगॆट्टु बहळ कोपगॊंडु विराटनन्नु अवन मंत्रिगळु सेनॆ हागू वाहनसमेत कॊंदुबिडुवनु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1259,6 +1492,11 @@ Anger I have none.
 <details><summary>Ganguli (vv. 57–58)</summary>
 
 Had this blood from my nostrils fallen on the ground, then, without doubt, thou, O monarch, wouldst have been destroyed with thy kingdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर राजन हिरिय मग उत्तरनु प्रवेशिसि तंदॆय पादगळिगॆ अबिवंदिसि, रक्तदिंद तॊय्द, उद्विग्नचित्त, दोषरहित, आस्थानद ऒंदु कॊनॆयल्लि सैरंध्रियॊडनॆ नॆलद मेलॆ कुळित दर्मराजनन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1311,6 +1549,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 I do not, however, blame thee, O king, for having struck an innocent person.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग उत्तरनु अवसरदिंद “राजन्! इवनन्नु हॊडॆदवरु यारु? ई पापवन्नारु माडिदरु?” ऎंदु तंदॆयन्नु केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पप्रच्छ पितरं त्वरमाण इवोत्तरः।  
@@ -1335,6 +1578,11 @@ I do not, however, blame thee, O king, for having struck an innocent person.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विराटनु हेळिदनु: “ई दुष्टनन्नु नाने हॊडॆदॆनु. इवनिगॆ इष्टे सालदु. शूरनाद निन्नन्नु नानु हॊगळुत्तिरुवाग इवनु नपुंसकनन्नु हॊगळुत्तानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1373,6 +1621,11 @@ _विराटने कहा—_ बेटा! मैंने ही इस
 For, O king, they that are powerful generally act with unreasoning severity.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तरनु हेळिदनु: “राजन्! नीनु अकार्यवन्नु माडिदॆ. बेग इवनु प्रसन्ननागुवंतॆ माडु. ब्राह्मणन घोर विष निन्नन्नु बुडसहित सुट्टु हाकदिरलि!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकार्यं ते कृतं राजन् क्षिप्रमेव प्रसाद्यताम्।  
@@ -1403,6 +1656,11 @@ _उत्तर बोले—_ राजन्! आपने इन्हे�
 "Vaisampayana continued, 'When the bleeding had stopped, Vrihannala entered (the council-room) and having saluted both Virata and Kanka, stood silent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राष्ट्रवर्धन विराटनु मगन मातन्नु केळि बूदि मुसुकिद बॆंकियंतिद्द युधिष्ठिरन क्षमॆयन्नु बेडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पुत्रस्य वचः श्रुत्वा विराटो राष्ट्रवर्धनः।  
@@ -1422,6 +1680,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+क्षमॆकेळुत्तिद्द राजनिगॆ युधिष्ठिरनु मरुनुडिदनु: “राजन्! ई मॊदले इदन्नु क्षमिसिबिट्टिद्देनॆ. ननगेनू कोपविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1443,6 +1706,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! नन्न मूगिनिंद सुरिद रक्तवु नॆलक्कॆ बिद्दिद्दरॆ नीनु देशसहित खंडित नाशवागुत्तिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि ह्येतत् पतेद् भूमौ रुधिरं मम नस्ततः।  
@@ -1462,6 +1730,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! दोषविल्लदवनन्नु हॊडॆदुदक्कागि निन्नन्नु नानु निंदिसुवुदिल्ल. बलशालिगळिगॆ बेग क्रौर्यवुंटागुत्तदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1493,6 +1766,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रक्त सुरियुवुदु निंताग बृहन्नडॆयु प्रवेशिसि विराटनिगू कंकनिगू नमस्करिसि निंतुकॊंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोणिते तु व्यतिक्रान्ते प्रविवेश बृहन्नला।  
@@ -1518,6 +1796,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 And the king, having appeased the chief of the Kurus, began to praise, in Savyasachin's hearing, Uttara who had returned from the battle. And the king said, 'O enhancer of the joys of Kekaya's princess, in thee have I truly a son! I never had nor shall have, a son that is equal to thee! How, indeed, couldst thou, O Child, encounter that Karna who leaveth not a single mark unhit amongst even a thousand that he may aim at all at once? How couldst thou, O child, encounter that Bhishma who hath no equal in the whole world of men? How also couldst thou, O child, encounter Drona, that foremost of all wielders of weapons, that preceptor of the Vrishnis and Kauravas, twice-born one who may be regarded as the preceptor of all the Kshatriyas? How couldst thou meet in battle the celebrated Aswatthaman?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु केळिसिकॊळ्ळवंतॆये युधिष्ठिरन क्षमॆ बेडिद मत्स्यराजनु युद्धरंगदिंद बंद उत्तरनन्नु हॊगळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षामयित्वा तु कौरव्यं रणादुत्तरमागतम्।  
@@ -1541,6 +1824,11 @@ And the king, having appeased the chief of the Kurus, began to praise, in Savyas
 <details><summary>Ganguli (vv. 68–70)</summary>
 
 How couldst thou, O child, encounter that Duryodhana, the prince who is capable of piercing even a mountain with his mighty arrows?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“सुदेष्णॆय आनंदवन्नु हॆच्चिसुववने! निन्निंद नानु उत्तराधिकारियुळ्ळवनादॆ. निन्नंतह मगनु ननगॆ हिंदॆ इरलिल्ल, मुंदॆ इरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1569,6 +1857,13 @@ How couldst thou, O child, encounter that Duryodhana, the prince who is capable 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! साविर हॆज्जॆ नडॆदरू ऒंदु हॆज्जॆयन्नू तप्पद आ कर्णनन्नु नीनु हेगॆ ऎदुरिसिदॆ?
+
+मगू! इडी मानवलोकदल्लि समानरिल्लद, समुद्रदंतॆ अचलनाद, कालाग्नियंतॆ सहिसलागद आ भीष्मनन्नु नीनु हेगॆ ऎदुरिसिदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1611,6 +1906,11 @@ How couldst thou, O child, encounter that Duryodhana, the prince who is capable 
 My foes have all been thrashed. A delicious breeze seems to blow around me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! वृष्णिवीरर, पांडवर मत्तु ऎल्ल क्षत्रियर आचार्यनू सर्वशस्त्रधारिगळल्लि श्रेष्ठनू आद आ ब्राह्मण द्रोणनन्नु नीनु हेगॆ ऎदुरिसिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचार्यो वृष्णिवीराणां कौरवाणां च यो द्विजः।  
@@ -1631,6 +1931,11 @@ My foes have all been thrashed. A delicious breeze seems to blow around me.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आचार्यपुत्रनू, सर्व शस्त्रधारिगळल्लि शूरनू, अश्वत्थामनॆंदु हॆसरांतवनू आद अवनन्नु हेगॆ ऎदुरिसिदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1657,6 +1962,11 @@ My foes have all been thrashed. A delicious breeze seems to blow around me.
 And since thou hast recovered in battle the whole of my wealth that had been seized by the Kurus, it seems that all those mighty warriors were struck with panic.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! युद्धदल्लि यारन्नु नोडिदरॆ ऎल्लरू तम्मदॆल्लवन्नू कळॆदुकॊंड वर्तकरंतॆ कुग्गिहोगुत्तारो आ कृपनन्नु हेगॆ ऎदुरिसिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रणे यं प्रेक्ष्य सीदन्ति हृतस्वा वणिजो यथा।  
@@ -1681,6 +1991,11 @@ And since thou hast recovered in battle the whole of my wealth that had been sei
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! तन्न महाबाणगळिंद पर्वतवन्नु भेदिसुव राजपुत्र आ दुर्योधननन्नु नीनु हेगॆ ऎदुरिसिदॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1749,6 +2064,11 @@ Without doubt, thou, O bull amongst men, has routed the foe and snatched away fr
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘नरश्रेष्ठ! तुमने उन समस्त शत्रुओंको युद्धमें जीतकर उन्हें भयमें डाल दिया है और उन समस्त बलशालियोंके हाथसे अपने सारे गोधनको इस प्रकार छीन लिया है, जैसे सिंह दूसरे जन्तुओंके हाथसे मांस छीन लेता है॥७६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि वैवाहिक पर्वदल्लि उत्तरागमनदल्लि अरवत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

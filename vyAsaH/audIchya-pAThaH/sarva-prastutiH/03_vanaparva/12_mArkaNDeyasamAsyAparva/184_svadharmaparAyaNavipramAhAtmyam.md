@@ -14,6 +14,11 @@ title_full = "184 तपस्वी तथा स्वधर्मपराय
 
 तपस्वी तथा स्वधर्मपरायण ब्राह्मणोंका माहात्म्य
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनु द्विजमुख्यर महात्मॆयन्नु केळलु मार्कंडेयनु तार्क्ष्य अरिष्टनेमिय चरितॆयन्नु हेळुवुदु (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "184 तपस्वी तथा स्वधर्मपराय
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued,--"The sons of Pandu said to the high-souled Markandeya, 'We long to hear of the greatness of the Brahmanas Do thou tell us of it!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर महात्म मार्कंडेयनिगॆ पांडुसुतनु हेळिदनु: “द्विजमुख्यर महात्मॆयन्नु नावु केळबयसुत्तेवॆ. हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Thus asked, the revered Markandeya, of austere virtue and high spiritual energy, and proficient in all departments of knowledge, replied, 'A strong-limbed, handsome young prince of the race of the Haihayas, a conqueror of hostile cities, (once) went out hunting. And (while) roaming in the wilderness of big trees and thickets of grass, he saw, at no great distance from him, a Muni with the skin of a black antelope for his upper garment, and killed him for a deer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मातुगळिगॆ आ महातपस्वि, महातेजस्वि, सर्वशास्त्रविशारद भगवान् मार्कंडेयनु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स भगवान् मार्कण्डेयो महातपाः।  
@@ -94,6 +109,11 @@ Thus asked, the revered Markandeya, of austere virtue and high spiritual energy,
 Pained at what he had done, and his senses paralysed with grief, he repaired to the presence of the more distinguished of the Haihaya chiefs. The louts-eyed prince related to them the particulars.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“हैहयर कुलकर परपुरंजय कुमार रूपसंपन्न राजनॊब्बनिद्दनु. ऒम्मॆ अवनु बेटॆगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हैहयानां कुलकरो राजा परपुरंजयः।  
@@ -122,6 +142,11 @@ _मार्कण्डेयजी बोले—_ हैहयवंशी 
 <details><summary>Ganguli</summary>
 
 On hearing the account, O my son, and beholding the body of the Muni who had subsisted on fruits and roots, they were sorely afflicted in mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎत्तरक्कॆ बॆळॆदिद्द हुल्लु मत्तु पॊदॆगळिंद कूडिद्द आ अरण्यदल्लि तिरुगुत्तिरुवाग हत्तिरदल्लि कृष्णाजिनवन्नु मेलुहॊदिगॆयागि हॊदॆदिद्द मुनियोर्वनन्नु नोडि, अवनु जिंकॆयॆंदु तिळिदु आ अरण्यदल्लिये अवनन्नु कॊंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -155,6 +180,11 @@ On hearing the account, O my son, and beholding the body of the Muni who had sub
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! आ कॆलसवन्नु माडि व्यथितनागि शोकदिंद चेतनवन्नु कळॆदुकॊंड अवनु प्रथितात्म हैहयर बळि होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेन निहतोऽरण्ये मन्यमानेन वै मृगम्।  
@@ -175,6 +205,11 @@ On hearing the account, O my son, and beholding the body of the Muni who had sub
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ राजीवनेत्र, कुमार राजनु अवरिगॆ नडॆद हागॆ ऎल्लवन्नू वरदिमाडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -202,6 +237,11 @@ On hearing the account, O my son, and beholding the body of the Muni who had sub
 And they all set out enquiring here and there as they proceeded, as to whose son the Muni might be.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! फलमूलगळन्नु सेविसुत्तिद्द आ मुनियु हिंसॆगॊळगागिद्दुदन्नु केळि मत्तु अल्लि नोडि दुःखपररादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं चापि हिंसितं तात मुनिं मूलफलाशिनम्।  
@@ -225,6 +265,11 @@ And they all set out enquiring here and there as they proceeded, as to whose son
 <details><summary>Ganguli</summary>
 
 And they soon after reached the hermitage of Arishtanemi, son of Kasyapa. And saluting that great Muni, so constant in austerity, they all remained standing, while the Muni, on his part, busied himself about their reception. And they said unto the illustrious Muni, 'By a freak of destiny, we have ceased to merit thy welcome: indeed, we have killed a Brahmana!' And the regenerate Rishi said to them, 'How hath a Brahmana come to be killed by you, and say where may be he? Do ye all witness the power of my ascetic practices!' And they, having related everything to him as it had happened went back, but found not the body of the dead Rishi on the spot (where they had left it). And having searched for him, they returned, ashamed and bereft of all perception, as in a dream. And then, O thou conqueror of hostile cities, the Muni Tarkshya, addressed them, saying, 'Ye princes, can this be the Brahmana of your killing? This Brahmana, endowed with occult gifts from spiritual exercises, is, indeed, my son!' Seeing that Rishi, O lord of the earth, they were struck with bewilderment.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवनु यार मगनॆंदु दारियल्लि ऎल्लरॊडनॆ विचारिसुत्ता अवरु तार्क्ष्य अरिष्टनेमिय आश्रमक्कॆ बंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -257,6 +302,11 @@ And they soon after reached the hermitage of Arishtanemi, son of Kasyapa. And sa
 And they said, 'What a marvel! How hath the dead come to life again?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु आ संशितव्रत मुनिगॆ नमस्करिसिदरु. आ मुनियु अवरिगॆ पूजॆयन्नु तिरुगि नीडुत्तिरलु अवरॆल्लरू अल्लिये निंतुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽभिवाद्य महात्मानं तं मुनिं नियतव्रतम्।  
@@ -277,6 +327,11 @@ And they said, 'What a marvel! How hath the dead come to life again?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवरु आ महात्म मुनिगॆ हेळिदरु: “मुने! निन्न ई सत्क्रियॆगॆ नावु अर्हरल्ल. कर्मदोषदिंद नावु ब्राह्मणनन्नु हिंसिसलिल्लवे?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तमूचुर्महात्मानं न वयं सत्क्रियां मुने।  
@@ -296,6 +351,11 @@ And they said, 'What a marvel! How hath the dead come to life again?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ विप्रर्षियु अवरिगॆ हेळिदनु: “नीवु हेगॆ ब्राह्मणनन्नु कॊंदिरि? नीवॆल्लरू हेळिरि अवनॆल्लि? नन्न तपोबलवन्नु नोडिरि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +382,11 @@ And they said, 'What a marvel! How hath the dead come to life again?
 Is it the power of his austere virtue by which he hath revived again?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु अवनिगॆ नडॆदुदॆल्लवन्नू हेळिदरु. आदरॆ अवरॆल्लरू ऒट्टॆगॆ अल्लिगॆ होदाग तीरिकॊंडिद्द ऋषियु, ऎष्टे हुडुकिदरू अवरिगॆ काणलिल्ल. इदरिंद अवरॆल्लरू तावु स्वप्नवन्नु काणुत्तिद्देवो ऎंदु नाचिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तु तत् सर्वमखिलमाख्यायास्मै यथातथम्।  
@@ -343,6 +408,11 @@ Is it the power of his austere virtue by which he hath revived again?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग परपुरंजय मुनि तार्क्ष्यनु अवरिगॆ हेळिदनु: “इवने नीवु कॊंदिरुव ब्राह्मणनिरबहुदे? नृपरे! इवनु नन्न मग. तपोबलसमन्वित.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +456,11 @@ Is it the power of his austere virtue by which he hath revived again?
 We long to hear this, O Brahmana, if, indeed, it can be divulged?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु आ ऋषियन्नु नोडि परम विस्मितरादरु. महीपते! “महा आश्चर्यविदु” ऎंदु हेळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते च दृष्ट्वैव तमृषिं विस्मयं परमं गताः।  
@@ -405,6 +480,11 @@ We long to hear this, O Brahmana, if, indeed, it can be divulged?'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“अवनु तीरिकॊंडिद्दुदन्नु नावु नोडिद्देवॆ. अवनु हेगॆ पुनः जीवंतनागि बंदिद्दानॆ? अवनु पुनः जीवितनागलु तपस्सिन वीर्यवु कारणवे? विप्रर्षे! निनगॆ इदन्नु तिळिसबेकॆंदिद्दरॆ नावु केळबयसुत्तेवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +509,11 @@ We long to hear this, O Brahmana, if, indeed, it can be divulged?'
 <details><summary>Ganguli</summary>
 
 To them, he replied, 'Death, O lords of men, hath no power over us! I shall tell ye the reason briefly and intelligibly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवनु हेळिदनु: “नृपरे! मृत्युवु नम्म मेलॆ प्रभावबीरुवुदिल्ल. इदर कुरितु संक्षिप्तवागि कारणवन्नु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -458,6 +543,11 @@ To them, he replied, 'Death, O lords of men, hath no power over us! I shall tell
 <details><summary>Ganguli</summary>
 
 We perform our own sacred duties; therefore, have we no fear of death; we speak well of Brahmanas but never think any ill of them; therefore hath death no terror for us. Entertaining our guests with food and drink, and our dependants with plenty of food, we ourselves (then) partake of what is left; therefore we are not afraid of death.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नावु सत्यवन्नु मात्र गुरुतिसुत्तेवॆ. नावु सुळ्ळन्नु मनस्सिनल्लियू योचिसुवुदिल्ल. नावु स्वधर्मदल्लिये निरतरागिद्देवॆ. आदुदरिंद नमगॆ मृत्युभयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -503,6 +593,11 @@ We perform our own sacred duties; therefore, have we no fear of death; we speak 
 We are peaceful and austere and charitable and forbearing and fond of visiting sacred shrines, and we live in sacred places; therefore we have no fear of death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदु ब्राह्मणरिगॆ कुशलवो अदन्ने नावु मातनाडुत्तेवॆ. अवर दुश्चरितगळ कुरितु मातनाडुवुदिल्ल. आदुदरिंद नमगॆ मृत्युभयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद् ब्राह्मणानां कुशलं तदेषां कथयामहे।  
@@ -532,6 +627,11 @@ We are peaceful and austere and charitable and forbearing and fond of visiting s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अन्नपानीयगळिंद अतिथिगळन्नु सत्करिसुत्तेवॆ. भृत्यरिगॆ अतियागि उणिसुत्तेवॆ. तेजस्विगळ देशदल्लि वासिसुत्तेवॆ. आदुदरिंद नमगॆ मृत्युभयविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -571,6 +671,11 @@ We are peaceful and austere and charitable and forbearing and fond of visiting s
 And we live in places inhabited by men who have great spiritual power; therefore hath death no terror for us. I have briefly told ye all! Return ye now all together, cured of all worldly vanity. Ye have no fear of sin!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु स्वल्पवागिये निमगॆ हेळिद्देनॆ. ईग मत्सरविल्लदे ऎल्लरू ऒट्टिगे हिंदिरुगि. पापद भयविल्लदिरलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् वै लेशमात्रं वः समाख्यातं विमत्सराः।  
@@ -607,6 +712,11 @@ And we live in places inhabited by men who have great spiritual power; therefore
 Saying amen, O foremost scion of Bharata's race, and saluting the great Muni, all those princes joyously returned to their country."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! “हागॆये आगलि” ऎंदु हेळि अवरु ऎल्ल राजरू आ महामुनियन्नु पूजिसि संतोषदिंद स्वराज्यक्कॆ मरळिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमस्त्विति ते सर्वे प्रतिपूज्य महामुनिम्।  
@@ -616,6 +726,11 @@ Saying amen, O foremost scion of Bharata's race, and saluting the great Muni, al
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतश्रेष्ठ! यह सुनकर उन हैहयवंशी क्षत्रियोंने ‘एवमस्तु’ कहकर महामुनि अरिष्टनेमिका सम्मान एवं पूजन किया और प्रसन्न होकर अपने स्थानको चले गये॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि मार्कंडेयसमस्यापर्वदल्लि ब्राह्मणमाहात्मकथनदल्लि नूराऎंभत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

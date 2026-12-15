@@ -14,6 +14,16 @@ title_full = "176 तापसोंके आश्रममें राजर
 
 तापसोंके आश्रममें राजर्षि होत्रवाहन और अकृतव्रणका आगमन तथा उनसे अम्बाकी बातचीत
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अदे समयदल्लि अल्लिगॆ बंद परशुरामन मित्र अकृतव्रणनिगॆ होत्रवाहननु अंबॆय कष्टगळन्नु तिळिसि भीष्मने ई कष्टगळिगॆ मूल कारणनॆंदु तिळिसलु परशुरामनु आ तपोवनक्कॆ बरुववनिद्दानॆ ऎंदु तिळियुवुदु (1-30).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तापसरु अंबॆगॆ तन्न तंदॆय मनॆगॆ हिंदिरुगलु हलवारु कारणगळन्नित्तु ऒत्तायिसिदरू अंबॆयु तानु तपस्सन्ने तपिसुत्तेनॆ ऎंदु हठहिडिदुदु (1-13). अल्लिगॆ आगमिसिद्द अंबॆय तायिय तंदॆ राजर्षि होत्रवाहननु अवळ परिस्थितियन्नु तिळिदुकॊंडु तंदॆयमनॆगॆ होगबेडवॆंदू, परशुरामनु अवळिगॆ सहायमाडुत्तानॆंदू हेळिदुदु (14-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +42,11 @@ title_full = "176 तापसोंके आश्रममें राजर
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Those virtuous ascetics then set themselves about their usual avocations, thinking all the while as to what they should do for that maiden.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आग आ ऎल्ल तापसरू आ कन्यॆगॆ धर्मवत्ताद याव कार्यवन्नु माडबेकॆंदु चिंतिसुत्ता कार्यवंतरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +79,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 And some amongst them said, 'Let her be taken to her father's abode.' And some amongst them set their hearts upon reproaching ourselves.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवु तापसरु अवळन्नु तंदॆय मनॆगॆ कळुहिसबेकॆंदु हेळिदरु. कॆलवु द्विजोत्तमरु नम्मन्ने दूरुव मनस्सुमाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केचिदाहुः पितुर्वेश्म नीयतामिति तापसाः।  
@@ -87,6 +107,11 @@ And some amongst them said, 'Let her be taken to her father's abode.' And some a
 <details><summary>Ganguli</summary>
 
 And some thought that repairing to the ruler of the Salwas, he should be solicited to accept the maiden. And some said, 'No, that should not be done, for she hath been rejected by him.' And after some time had passed thus, those ascetics of rigid vows once more said unto her, 'What, O blessed lady, can ascetics with senses under control do? Do not devote thyself to a life in the woods, renouncing the world! O blessed lady, listen to these words that are beneficial to thee!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु शाल्पपतिय बळि होगि अवनन्नु ऒप्पिसबेकॆंदु अभिप्रायपट्टरु. इन्नु कॆलवरु अवळन्नु अवनु त्यजिसिदुदरिंद बेड ऎंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +139,11 @@ And some thought that repairing to the ruler of the Salwas, he should be solicit
 Depart hence, blessed be thou, to thy father's mansion!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ कॆल समयवु कळॆयलु ऎल्ल संशितव्रत तापसरू अवळिगॆ पुनः हेळिदरु: “भद्रे! मनीषिगळु ई विषयदल्लि एनु ताने माडबल्लरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं गते तु किं शक्यं भद्रे कर्तुं मनीषिभिः।  
@@ -135,6 +165,13 @@ Depart hence, blessed be thou, to thy father's mansion!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भद्रे! ई रीति अलॆदाडुवुदन्नु बिडु. हितवचनवन्नु केळु. निन्न तंदॆय मनॆगॆ होगुवुदु निनगॆ ऒळ्ळॆयदु.
+
+निन्न तंदॆ राजनु अनंतर एनु माडबेको अदन्नु माडुत्तानॆ. कल्याणि! अल्लि नीनु सर्व गुणगळिंद सुत्तुवरॆयल्पट्टु सुखदिंद वासिसुवॆ. भद्रे! तंदॆयंतह गतियु नारिगॆ बेरॆ यारू इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -163,6 +200,11 @@ Depart hence, blessed be thou, to thy father's mansion!
 The king, thy father, will do what should next be done. O auspicious one, surrounded by every comfort, thou mayest live there in happiness. Thou art a woman! At present, therefore, O blessed one, thou hast no other protector save thy father. O thou of the fairest complexion, as regards a woman, she hath her father for her protector or her husband. Her husband is her protector when she is in comfortable circumstances, but when plunged in misery, she hath her father for her protector. A life in the woods is exceedingly painful, especially to one that is delicate. Thou art a princess by birth; over this, thou art, again, very delicate, O beautiful dame!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वरवर्णिनी! नारिगॆ पति अथव पितरे गतियु. सुखदल्लिरुवाग पतियु गतियादरॆ कष्टदल्लिरुवाग पितनु गति.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च तेऽन्या गतिर्न्याय्या भवेद् भद्रे यथा पिता।  
@@ -182,6 +224,11 @@ The king, thy father, will do what should next be done. O auspicious one, surrou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशेषवागि सुकुमारियागिरुव निनगॆ परिव्राजकत्ववु तुंबा दुःखकरवादुदु. भामिनि! राजपुत्रियागिरुव नीनु प्रकृतियल्लिये कुमारियागिरुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -207,6 +254,11 @@ The king, thy father, will do what should next be done. O auspicious one, surrou
 <details><summary>Ganguli</summary>
 
 O blessed lady, there are numerous discomforts and difficulties attaching to a life in a (woody) retreat, none of which, O thou of the fairest complexion, shalt thou have to bear in thy father's abode!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भद्रे! वरवर्णिनी! आश्रमवासदल्लि बहळ दोषगळिवॆयॆंदु तिळिदिद्देवॆ. इव्यावुदू निन्न तंदॆय मनॆयल्लि इरुवुदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -240,6 +292,11 @@ O blessed lady, there are numerous discomforts and difficulties attaching to a l
 <details><summary>Ganguli</summary>
 
 Other ascetics, beholding that helpless girl said to her, 'Seeing thee alone in deep and solitary woods, kings may court thee! Therefore, set not thy heart upon such a course!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ ब्राह्मणरु तपस्विनिगॆ ई मातन्नू हेळिदरु: “निर्जनवाद गहन वनदल्लि एकांगियारुव निन्नन्नु नोडि राजेंद्ररु निन्नन्नु बयसुत्तारॆ. आदुदरिंद आ मार्गदल्लि होगलु मनस्सु माडबेड!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -286,6 +343,11 @@ Other ascetics, beholding that helpless girl said to her, 'Seeing thee alone in 
 "Hearing these words, Amva said, 'I am incapable of going back to my father's abode in the city of Kasi, for without doubt I shalt then be disregarded by all my relatives.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंबॆयु हेळिदळु: “काशीनगरदल्लि तंदॆय मनॆगॆ पुनः होगलु शक्यविल्ल. बांधवरिगॆ नानु गॊत्तिल्लदवळागिबिट्टिद्देनॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न शक्यं काशिनगरं पुनर्गन्तुं पितुर्गृहान्।  
@@ -314,6 +376,11 @@ _अम्बा बोली—_ तापसो! अब मेरे लिय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तापसरे! एकॆंदरॆ नानु बाल्यदल्लि तंदॆय मनॆयल्लि वासिसिद्दुदु बेरॆयागित्तु. नन्न तंदॆयिरुवल्लिगॆ होगि अल्लि वासिसुवुदिल्ल. निमगॆ मंगळवागलि. तापसरिंद परिपालितळागि तपस्सन्नु तपिसलु बयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उषितास्मि तथा बाल्ये पितुर्वेश्मनि तापसाः।  
@@ -338,6 +405,11 @@ _अम्बा बोली—_ तापसो! अब मेरे लिय
 <details><summary>Ganguli</summary>
 
 Ye ascetics, I lived there, in my father's abode, during my childhood. I cannot, however, now go to thither where my father is. Protected by the ascetics, I desire to practise ascetic austerities, so that in even future life of mine such sore afflictions may not be mine! Ye best of ascetics, I desire, therefore, to practise ascetic austerities!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणश्रेष्ठरे! इदर नंतरद लोकदल्लि ननगॆ ई रीतिय दौर्भाग्यवागली आपत्तागली बरदिरलॆंदु नानु तपस्सन्नु तपिसुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -375,6 +447,11 @@ Ye ascetics, I lived there, in my father's abode, during my childhood. I cannot,
 "Bhishma continued, 'When those Brahmanas were thinking thus about her, there came into that forest that best of ascetics, the royal sage Hotravahana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हीगॆ आ विप्ररु अदु इदु ऎंदु योचिसुत्तिरुवाग आ वनक्कॆ राजर्षि तपस्वी होत्रवाहननु आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवं तेषु विप्रेषु चिन्तयत्सु यथातथम्।  
@@ -394,6 +471,11 @@ _भीष्मजी कहते हैं—_ इस प्रकार व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग तापसरॆल्लरू आ नृपनन्नु पूजिसिदरु. पूजॆ, आसन, उदकगळन्नित्तु स्वागतिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -418,6 +500,11 @@ _भीष्मजी कहते हैं—_ इस प्रकार व�
 <details><summary>Ganguli</summary>
 
 Then those ascetics reverenced the king with worship, enquiries of welcome and courtesy, a seat, and water. And after he was seated and had rested for a while, those denizens of the forest once more began to address that maiden in the hearing of that royal sage.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु कुळितुकॊंडु विश्रांतियन्नु पडॆदु परस्पररन्नु केळिद नंतर वनौकसरु मातुकथॆयन्नु पुनः कन्यॆय कडॆ नडॆसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -490,6 +577,11 @@ Hearing her speak in that strain, and beholding her (distressed), that royal sag
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! प्रभो! काशीराजन अंबॆय आ कथॆयन्नु केळि अवळ तायिय तंदॆयाद अवनु नडुगुत्ता मेलॆद्दु, कन्यॆयन्नु तॊडॆय मेलेरिसिकॊंडु समाधानगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वेपमान उत्थाय मातुस्तस्याः पिता तदा।  
@@ -513,6 +605,11 @@ Hearing her speak in that strain, and beholding her (distressed), that royal sag
 <details><summary>Ganguli</summary>
 
 Then, O lord, that maternal grandsire of her rose up with trembling frame and causing that maiden to sit on his lap, began to comfort her.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु अवळ व्यसनद मूलवन्नु संपूर्णवागि केळलु अवळू कूड अवनिगॆ नडॆदुदॆल्लवन्नू विस्तारदिंद निवेदिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -546,6 +643,11 @@ Then, O lord, that maternal grandsire of her rose up with trembling frame and ca
 He then acquired of her in details about that distress of hers from its beginning. And she, thereupon, represented to him minutely all that had happened.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ राजर्षियु तुंबा दुःखशोकसमन्वितनादनु. एनु माडबेकॆंदु आ सुमहातपस्वियु योचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स राजर्षिरभूद् दुःखशोकसमन्वितः।  
@@ -565,6 +667,11 @@ He then acquired of her in details about that distress of hers from its beginnin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कंपिसुत्ता अवनु आर्तळू सुदुःखितळू आगिद्द कन्यॆगॆ हेळिदनु: “भद्रे! तंदॆय मनॆगॆ होगबेड! निन्न तायिय तंदॆ नानु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -591,6 +698,11 @@ He then acquired of her in details about that distress of hers from its beginnin
 Hearing all she said, the royal sage was filled with pity and grief. And that great sage settled in mind what she would do. Trembling from agitation he addressed the afflicted maiden sunk in woe, saying, 'Do not go back to thy father's abode, O blessed lady! I am the father of thy mother. I will dispel thy grief. Rely on me, O daughter! Great, indeed, must thy affliction he when thou art so emaciated!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु निन्न दुःखवन्नु कळॆयुत्तेनॆ. मगळे! नन्नल्लि विश्वासविडु. निन्न मनस्सन्नु ऒणगिसुत्तिरुव बयकॆयन्नु नानु पूरैसिकॊडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःखं छिन्द्यामहं ते वै मयि वर्तस्व पुत्रिके।  
@@ -614,6 +726,11 @@ Hearing all she said, the royal sage was filled with pity and grief. And that gr
 <details><summary>Ganguli</summary>
 
 At my advice, go unto the ascetic Rama, the son of Jamadagni.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न मातिनंतॆ जामदग्नि तपस्वि रामनल्लिगॆ होगु. रामनु निन्न महा दुःख-शोकगळन्नु निवारिसुत्तानॆ. अवन मातिनंतॆ नडॆदुकॊळ्ळदे इद्दरॆ भीष्मनन्नु अवनु रणदल्लि कॊल्लुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -642,6 +759,11 @@ At my advice, go unto the ascetic Rama, the son of Jamadagni.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कालाग्निसमनाद तेजस्सुळ्ळ आ भार्गवश्रेष्ठनल्लिगॆ होगु. आ महातपस्वियु निन्नन्नु सम मार्गदल्लि नॆलॆसुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हनिष्यति रणे भीष्मं न करिष्यति चेद् वचः।  
@@ -667,6 +789,11 @@ At my advice, go unto the ascetic Rama, the son of Jamadagni.
 <details><summary>Ganguli</summary>
 
 Rama will dispel this great affliction and grief of thine. He will slay Bhishma in battle if the latter obeyeth not his behest. Go, therefore, unto that foremost one of Bhrigu's race who resembleth the Yuga-fire itself in energy! That great ascetic will place thee once more on the right track!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग ऒंदेसमनॆ कण्णीरु सुरिसुत्तिद्द अवळु तन्न तायिय तंदॆ होत्रवानननिगॆ पुनः पुनः हेळिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -695,6 +822,13 @@ Rama will dispel this great affliction and grief of thine. He will slay Bhishma 
 <details><summary>Ganguli</summary>
 
 Hearing this, that maiden, shedding tears all the while, saluted her maternal grandsire, Hotravahana, with a bend of her head and addressed him, saying, 'Go I will at thy command! But shall I succeed in obtaining a sight of that reverend sire celebrated over the world? How will he dispel this poignant grief of mine?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“तलॆबागि नमस्करिसि निन्न शासनदंतॆ होगुत्तेनॆ. आदरॆ लोकविश्रुतनाद आ अर्यनन्नु इंदु नानु काणबल्लॆने?
+
+भार्गवनु हेगॆ नन्न ई तीव्र दुःखवन्नु कॊनॆगॊळिसबल्लनु? इदन्नु केळलु बयसुत्तेनॆ. नंतर अल्लिगॆ होगुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -730,6 +864,11 @@ And how shall I go to that descendant of Bhrigu? I desire to know all this.'
 "Hotravahana said, 'O blessed maiden, thou wilt behold Jamadagni's son, Rama, who is devoted to truth and endued with great might and engaged in austere penances in the great forest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+होत्रवाहननु हेळिदनु: “वत्से! महावनदल्लि उग्रतपस्सिनल्लि निरतनागिरुव सत्यसंध महाबल जामदग्नियन्नु नीनु काणुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामं द्रक्ष्यसि भद्रे त्वं जामदग्न्यं महावने।  
@@ -753,6 +892,11 @@ _होत्रवाहन बोले—_ भद्रे! जमदग्�
 <details><summary>Ganguli</summary>
 
 Rama always dwelleth in that foremost of the mountains called Mahendra. Many Rishis, learned in the Vedas, and many Gandharvas and Apsaras also dwell there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गिरिश्रेष्ठवाद महेंद्रदल्लि ऋषिगळु, वेदविदुषरु, मत्तु गंधर्वाप्सरॆयरु नित्यवू रामनन्नु उपासिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -780,6 +924,11 @@ Rama always dwelleth in that foremost of the mountains called Mahendra. Many Ris
 Go, blessed be thou, and tell him these words of mine, having saluted with thy bent head that sage of rigid vows and great ascetic merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिगॆ होगु! निनगॆ मंगळवागलि. मॊदलु आ तपोवृद्ध दृढव्रतनिगॆ शिरसा वंदिसि नानु हेळिदुदन्नु अवनिगॆ हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र गच्छस्व भद्रं ते ब्रूयाश्चैनं वचो मम।  
@@ -805,6 +954,11 @@ Go, blessed be thou, and tell him these words of mine, having saluted with thy b
 Tell him also, O blessed girl, all that thou seekest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भद्रे! याव कार्यवागबेकॆंदु बयसुत्तीयो अदन्नू हेळु. नन्न हॆसरन्नु हेळु. रामनु ऎल्लवन्नू निनगॆ माडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रूयाश्चैनं पुनर्भद्रे यत् ते कार्यं मनीषितम्।  
@@ -828,6 +982,11 @@ Tell him also, O blessed girl, all that thou seekest.
 <details><summary>Ganguli</summary>
 
 If thou namest me, Rama will do everything for thee, for Rama, the heroic son of Jamadagni, that foremost of all bearers of arms, is a friend of mine highly pleased with me, and always wisheth me well!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वत्से! वीर, सर्वशस्त्रधारिगळल्लि श्रेष्ठ, जमदग्निसुत रामनु नन्न सख. प्रीतिय स्नेहित.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -861,6 +1020,11 @@ If thou namest me, Rama will do everything for thee, for Rama, the heroic son of
 And while king Hotravahana, was saying all this unto that maiden, thither appeared Akritavrana, a dear companion of Rama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव होत्रवाहननु कन्यॆगॆ हीगॆ हेळुत्तिरलु अल्लिगॆ रामन प्रिय अनुचर अकृतव्रणनु आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवति कन्यां तु पार्थिवे होत्रवाहने।  
@@ -886,6 +1050,11 @@ And while king Hotravahana, was saying all this unto that maiden, thither appear
 And on his advent those Munis by hundreds, and the Srinjaya king Hotravahana, old in years, all stood up.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग सहस्रारु संख्यॆगळल्लि आ मुनिगळॆल्लरू ऒट्टिगे मेलॆद्दरु. राजा वयोवृद्ध सृंजय होत्रवाहननू कूड हागॆये माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते मुनयः सर्वे समुत्तस्थुः सहस्रशः।  
@@ -905,6 +1074,11 @@ And on his advent those Munis by hundreds, and the Srinjaya king Hotravahana, ol
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! आग आ वनौकसरिब्बरू यथान्यायवागि अन्योन्यरन्नु प्रश्निसि, ऒट्टिगे सुत्तुवरॆयल्पट्टु कुळितु कॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -929,6 +1103,11 @@ And on his advent those Munis by hundreds, and the Srinjaya king Hotravahana, ol
 <details><summary>Ganguli</summary>
 
 And those denizens of the forest, uniting with one another, did him all the rites of hospitality. And they all took their seats surrounding him. And filled, O monarch, with gratification and joy, they then started various delightful, laudable, and charming subjects of discourse.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! आग अवरिब्बरू प्रीति, हर्ष, मुददिंद कूडिद मनोरम दिव्य कथॆगळन्नु हेळि मातनाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -956,6 +1135,11 @@ And those denizens of the forest, uniting with one another, did him all the rite
 And after their discourse was over, that royal sage, the high-souled Hotravahana enquired of Akritavrana about Rama that foremost of great sages, saying, 'O thou of mighty arms, where, O Akritavrana, may that foremost of persons acquainted with the Vedas, viz., Jamadagni's son of great prowess be seen?' Akritavrana answered him saying, 'O lord, Rama always speaketh of thee, O king, saying,--That royal sage of the Srinjayas is my dear friend,--I believe, Rama will be here tomorrow morning. Thou wilt see him even here when he cometh to behold thee. As regards this maiden, for what, O royal sage, hath she come to the wood? Whose is she, and what is she to thee? I desire to know all this.' Hotravahana. said, 'The favourite daughter of the ruler of Kasi, she is, O lord, my daughter's child!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग मातिन कॊनॆयल्लि राजर्षि महात्म होत्रवाहननु श्रेष्ठ रामन कुरितु महर्षि अकृतव्रणनल्लि केळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कथान्ते राजर्षिर्महात्मा होत्रवाहनः।  
@@ -975,6 +1159,11 @@ And after their discourse was over, that royal sage, the high-souled Hotravahana
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“महाबाहो! प्रतापवान् जामदग्नियु ईग ऎल्लि काणलु सिगुत्तानॆ? अकृतव्रण! वेदविदरल्लि श्रेष्ठनाद अवनन्नु नोडलु शक्यविदॆये?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1007,6 +1196,11 @@ And after their discourse was over, that royal sage, the high-souled Hotravahana
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अकृतव्रणनु हेळिदनु: “प्रभो! पार्थिव! रामनु राजर्षि सृंजयनु नन्न प्रिय सखनॆंदु सततवागि निन्न कुरिते हेळुत्तिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवन्तमेव सततं रामः कीर्तयति प्रभो।  
@@ -1027,6 +1221,11 @@ _अकृतव्रणने कहा—_ राजन्! परशुर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नाळॆ प्रभातदल्लि रामनु इल्लिरुत्तानॆंदु ननगन्निसुत्तदॆ. निन्नन्नु नोडलु बयसि इल्लिगे बरुव अवनन्नु नीनु काणुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इह रामः प्रभाते श्वो भवितेति मतिर्मम।  
@@ -1046,6 +1245,11 @@ _अकृतव्रणने कहा—_ राजन्! परशुर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजर्षे! ई कन्यॆयादरो एकॆ वनक्कॆ बंदिद्दाळॆ? इवळु यारवळु? मत्तु निनगेनागबेकु? इदन्नु तिळियलु बयसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1079,6 +1283,13 @@ _अकृतव्रणने कहा—_ राजन्! परशुर�
 The eldest daughter of the king of Kasi, she is known by the name of Amva. Along with her two younger sisters, O sinless one, she was in the midst of her Swayamvara ceremonies. The names of her two younger sisters are Amvika and Amvalika, O thou endued with wealth of asceticism! All the Kshatriya kings of the earth were assembled together at the city of Kasi. And, O regenerate Rishi, great festivities were going on there on account of (the self-choice of) these maidens.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+होत्रवाहननु हेळिदनु: “विभो! अनघ! इवळु नन्न मगळ मगळु. काशिराज सुतॆ. ई शुभॆ हिरियवळु स्वयंवरदल्लि तन्न इब्बरु तंगियरॊंदिगॆ निंतिद्दळु.
+
+इवळु अंबॆयॆंदु विख्यातळाद काशिपतिय जेष्ठ मगळु. तपोधन! अंबिका मत्तु अंबालिकॆयरु इवळ इतर किरियरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दौहित्रीयं मम विभो काशिराजसुता प्रिया।  
@@ -1100,6 +1311,11 @@ _होत्रवाहन बोले—_ प्रभो! यह मेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मर्षे! आग काशिपुरियल्लि क्षत्रिय पार्थिवरॆल्लरू कन्यनिमित्तवागि सेरिद्दरु. अल्लि महा उत्सववे नडॆदित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1124,6 +1340,11 @@ _होत्रवाहन बोले—_ प्रभो! यह मेर�
 <details><summary>Ganguli</summary>
 
 In the midst of these, Santanu's son, Bhishma, of mighty valour, disregarding all the kings, abducted the girls.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग महावीर्यशाली शांतनव भीष्मनु महातेजस्वि नृपरन्नु सदॆबडिदु मूवरु कन्यॆयरन्नू अपहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1152,6 +1373,11 @@ In the midst of these, Santanu's son, Bhishma, of mighty valour, disregarding al
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपालरन्नु गॆद्दु आ विशुध्धात्म भारत भीष्मनु कन्यॆयरॊडनॆ गजाह्वयक्कॆ हिंदिरुगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्जित्य पृथिवीपालानथ भीष्मो गजाह्वयम्।  
@@ -1177,6 +1403,11 @@ In the midst of these, Santanu's son, Bhishma, of mighty valour, disregarding al
 Vanquishing all the monarchs, the pure-souled prince Bhishma of Bharata's race then reached Hastinapura, and representing everything unto Satyavati, ordered his brother Vichitravirya's marriage to take place with the girls he had brought.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर सत्यवतिगॆ हेळि प्रभुवु तम्म विचित्रवीर्यन विवाहवन्नु आज्ञापिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यवत्यै निवेद्याथ विवाहं समनन्तरम्।  
@@ -1200,6 +1431,11 @@ Vanquishing all the monarchs, the pure-souled prince Bhishma of Bharata's race t
 <details><summary>Ganguli</summary>
 
 Beholding the arrangements for those nuptials complete, this maiden, O bull among Brahmanas, then addressed Ganga's son in the presence of his ministers and said,--I have, O hero, within my heart chosen the lord of the Salwas to be my husband.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजर्षभ! आग विवाहद सिद्धतॆगळन्नु नोडि ई कन्यॆयु मंत्रिगळ मध्यदल्लि गांगेयनिगॆ हेळिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1232,6 +1468,11 @@ Beholding the arrangements for those nuptials complete, this maiden, O bull amon
 Conversant as thou art with morality, it behoveth thee not to bestow me on thy brother, whose heart is given away to another!--Hearing these words of hers, Bhishma took counsel with his ministers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“वीर! शाल्वपतियन्नु नानु मनसारॆ पतियन्नागि आरिसिकॊंडिद्देनॆ. धर्मज्ञ! इन्नॊब्बन मेलॆ मनस्सिट्टिरुव नन्नन्नु कॊडुवुदु सरियल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया शाल्वपतिर्वीरो मनसाभिवृतः पतिः।  
@@ -1255,6 +1496,11 @@ Conversant as thou art with morality, it behoveth thee not to bestow me on thy b
 <details><summary>Ganguli</summary>
 
 Deliberating on the matter, he, at last, with Satyavati's consent, dismissed this maiden, Permitted thus by Bhishma, this girl gladly repaired to Salwa, the lord of Saubha, and approaching him said,--Dismissed I have been by Bhishma. See that I do not fall off from righteousness! In my heart, I have chosen thee for my lord, O bull among kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळ मातन्नु केळि भीष्मनु मंत्रिगळॊंदिगॆ समालोचनॆ माडि सत्यवतिय अभिप्रायदंतॆयू इवळन्नु विसर्जिसलु निश्चयिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1282,6 +1528,11 @@ Deliberating on the matter, he, at last, with Satyavati's consent, dismissed thi
 Salwa, however, rejected her, suspecting the purity of her conduct.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्र! भीष्मनिंद अनुज्ञातळागि संतोषगॊंडु ई कन्यॆयु सौभपतिगॆ हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुज्ञाता तु भीष्मेण शाल्वं सौभपतिं ततः।  
@@ -1301,6 +1552,11 @@ Salwa, however, rejected her, suspecting the purity of her conduct.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“पार्थिवर्षभ! भीष्मनु नन्नन्नु बिट्टिद्दानॆ. धर्मवन्नु प्रतिपादिसु. हिंदॆये नानु निन्नन्नु मनसा आरिसिकॊंडिद्दॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1325,6 +1581,11 @@ Salwa, however, rejected her, suspecting the purity of her conduct.
 <details><summary>Ganguli</summary>
 
 Even she hath come to these woods, sacred for asceticism, being ardently inclined to devote herself to ascetic penances!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवळ चारित्रवन्नु शंकिसि शाल्वनू कूड इवळन्नु त्यजिसिदनु. आ इवळु ई तपोवनवन्नु सेरि तुंबा तपस्सिनल्लि निरतळागिद्दाळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1352,6 +1613,11 @@ Even she hath come to these woods, sacred for asceticism, being ardently incline
 She was recognised by me from the account that she gave of her parentage.
 
 As regards her sorrow, Bhishma is considered by her to be its root!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळ वंशद विवरगळन्नु हेळिकॊंडाग नानु इवळन्नु गुरुतिसिदॆ. भीष्मने ई दुःखक्कॆ कारणनॆंदु इवळ अभिप्राय.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1389,6 +1655,11 @@ As regards her sorrow, Bhishma is considered by her to be its root!'
 After Hotravahana had ceased, Amva herself said, 'O holy one, it is even so as this lord of earth, this author of my mother's body, Hotravahana of the Srinjaya race hath said. I cannot venture to go back to my own city, O thou that art endued with wealth of asceticism, for shame and fear of disgrace, O great Muni!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंबॆयु हेळिदळु: “भगवन्! पृथिवीपतियु हेळिदंतॆये नडॆदिदॆ. सृंजय होत्रवाहननु नन्न तायिय शरीरकर्त.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन्नेवमेवेह यथाऽऽह पृथिवीपतिः ।  
@@ -1408,6 +1679,11 @@ _अम्बा बोली—_ भगवन्! जैसा कि मेर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तपोधन! नन्न नगरक्कॆ हिंदिरुगलु उत्साहविल्ल. महामुने! अवमान भयवू इदॆ. नाचिकॆयू आगुत्तिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1434,6 +1710,11 @@ _अम्बा बोली—_ भगवन्! जैसा कि मेर
 At present, O holy one, even this is what hath been my determination, viz., that that would be my highest duty which the holy Rama, O best of Brahmanas, might point out to me!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! भगवन्! भगवान् रामनु एनु हेळुत्तानो अदन्ने माडबेकॆंदु ननगन्निसुत्तिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् तु मां भगवान् रामो वक्ष्यति द्विजसत्तम।  
@@ -1443,6 +1724,16 @@ At present, O holy one, even this is what hath been my determination, viz., that
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भगवन्! द्विजश्रेष्ठ! अब भगवान् परशुराम मुझसे जो कुछ कहेंगे, वही मेरे लिये सर्वोत्तम कर्तव्य होगा, यही मैंने निश्चय किया है॥५९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि अंबोऽपाख्यान पर्वदल्लि अकृतव्रणांबासंवाददल्लि नूराऎप्पत्तैदनॆय अध्यायवु.
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि अंबोऽपाख्यान पर्वदल्लि होत्रवाहनांबासंवाददल्लि नूराऎप्पत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

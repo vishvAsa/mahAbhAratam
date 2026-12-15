@@ -14,6 +14,11 @@ title_full = "280 वृत्रासुरको सनत्कुमार�
 
 वृत्रासुरको सनत्कुमारका अध्यात्मविषयक उपदेश देना और उसकी परमगति तथा भीष्मद्वारा युधिष्ठिरकी शंकाका निवारण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वृत्रासुरनिगॆ सनत्कुमारनु आध्यात्मविषयदल्लि उपदेशवन्नु नीडिदुदु; वृत्रन परम गति (1-69).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "280 वृत्रासुरको सनत्कुमार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उशनसनु हेळिदनु: “अय्या! यार बाहुबलदिंद आकाशसहितवाद ई पृथ्वियु निंतिरुवुदो आ प्रभावशाली भगवंत देव विष्णुविगॆ नमस्करिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -61,6 +71,11 @@ _शुक्राचार्यने कहा—_ तात! आकाश�
 "Usanas said, 'I bow to that divine and illustrious and puissant Being who holds this earth with the firmament in his arms. I shall speak to thee of the pre-eminent greatness of that Vishnu whose head, O best of the Danavas, is that Infinite place (called Emancipation).'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दानवसत्तम! यार शिर मत्तु स्थानवु अनंतवादुदो आ विष्णुविन उत्तम महात्म्यॆयन्नु निनगॆ हेळुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मूर्धा यस्य त्वनन्तं च स्थानं दानवसत्तम।  
@@ -86,6 +101,11 @@ _शुक्राचार्यने कहा—_ तात! आकाश�
 "While they were thus conversing with each other there came unto them the great sage Sanatkumara of righteous soul for the purpose of dispelling their doubts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अवरिब्बरू ई रीति मातनाडिकॊळ्ळुत्तिरुवाग अवर संशयगळन्नु होगलाडिसलु धर्मात्मा महामुनि सनत्कुमारनु अल्लिगॆ आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोः संवदतोरेवमाजगाम महामुनिः ।  
@@ -105,6 +125,11 @@ _शुक्राचार्यने कहा—_ तात! आकाश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! असुरेंद्रनिंद मत्तु मुनि उशनसनिंद पूजितनाद आ मुनिपुंगवनु बहुमूल्य आसनदल्लि कुळितुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +154,11 @@ _शुक्राचार्यने कहा—_ तात! आकाश�
 <details><summary>Ganguli</summary>
 
 Worshipped by the prince of Asuras and by the sage Usanas, that foremost of sages sat down on a costly seat. After Kumara of great wisdom had been seated (at his ease), Usanas said unto him, 'Discourse to this chief of the Danavas on the pre-eminent greatness of Vishnu.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुळितिद्द आ महाप्राज्ञनिगॆ उशनसनु “ई दानवेंद्रनिगॆ विष्णुविन उत्तम महात्मॆयन्नु हेळु” ऎंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -156,6 +186,11 @@ Worshipped by the prince of Asuras and by the sage Usanas, that foremost of sage
 Hearing these words, Sanatkumara uttered the following, fraught with grave import, upon the pre-eminent greatness of Vishnu unto the intelligent chief of the Danavas, 'Listen, O Daitya, to everything about the greatness of Vishnu. Know, O scorcher of foes, that the entire universe rests on Vishnu. O thou of mighty arms, it is He who creates all creatures mobile and immobile.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु केळि सनत्कुमारनादरो धीमत दानवेंद्रनिगॆ विष्णुविन महात्मॆयन्नॊळगॊंड ई अर्थवत्ताद मातन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सनत्कुमारस्तु ततः श्रुत्वा प्राह वचोऽर्थवत्।  
@@ -175,6 +210,11 @@ Hearing these words, Sanatkumara uttered the following, fraught with grave impor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“दैत्य! परंतप! विष्णुविन ई उत्तम महात्मॆयॆल्लवन्नू केळु. विष्णुविनल्लिये ई जगत्तॆल्लवू स्थितवागिदॆयॆंदु तिळियबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -201,6 +241,11 @@ Hearing these words, Sanatkumara uttered the following, fraught with grave impor
 In course of Time it is He, again, who withdraws all things and in Time it is He who once more casts them forth from Himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! अवने चराचर ई भूतग्रामगळन्नु सृष्टिसुत्तानॆ. मुंदॆ कालवु सन्निहितवादाग अवने अदन्नु नाशगॊळिसुत्तानॆ. कालवु बंदाग पुनः अवने अदन्नु सृष्टिसुत्तानॆ. ऎल्लवू अवनल्लिये लयवागुत्तवॆ. मत्तु अवनिंदले हुट्टुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सृजत्येष महाबाहो भूतग्रामं चराचरम्।  
@@ -221,6 +266,13 @@ In course of Time it is He, again, who withdraws all things and in Time it is He
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दानदिंदागली, तपस्सिनिंदागली मत्तु यज्ञगळिंदागली अवनन्नु हॊंदलु साध्यविल्ल. केवल इंद्रियसंयमदिंद अवनन्नु पडॆदुकॊळ्ळबहुदु. [^bmr_12_271_271_1]
+
+[^bmr_12_271_271_1]: ज्ञानवता (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -248,6 +300,11 @@ In course of Time it is He, again, who withdraws all things and in Time it is He
 Into Hari all things merge at the universal destruction and from Him all things again come forth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बाह्यांतर शुभ कर्मगळिंद मनस्सन्नु स्थिरगॊळिसि बुद्धिय मूलक बाह्यांतर शुद्धियन्नु माडिकॊळ्ळुववनु अनंत मोक्षवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाह्ये चाभ्यन्तरे चैव कर्मणोर्मनसि स्थितः।  
@@ -269,6 +326,11 @@ Into Hari all things merge at the universal destruction and from Him all things 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अक्कसालिगनु बॆळ्ळियन्नु अनेक बारि बॆंकियल्लि हाकि प्रयत्नपट्टु शुद्धगॊळिसुवंतॆ जीवनु नारारु जन्मगळन्नु ताळि मनस्सन्नु शुद्धिगॊळिसुत्तानॆ. आदरॆ महा प्रयत्नदिंद ऒंदे जन्मदल्लि विशुद्धनागबल्लनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -297,6 +359,11 @@ Into Hari all things merge at the universal destruction and from Him all things 
 Men possessed of scriptural lore cannot obtain him by such lore.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शरीरद मेलिरुव धूळन्नु अल्प प्रयत्नदिंद हेगॆ ताने कॊडविकॊळ्ळबहुदो हागॆ बहु यत्नदिंद आंतरिक महादोषगळन्नु होगलाडिसिकॊळ्ळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लीलयाल्पं यथा गात्रात् प्रमृज्यादात्मनो रजः।  
@@ -320,6 +387,11 @@ Men possessed of scriptural lore cannot obtain him by such lore.
 <details><summary>Ganguli</summary>
 
 Nor can He be obtained by Penances, nor by Sacrifices. The only means by which He can be attained is by restraining the Senses. Nor that sacrifices are entirely useless towards such an end.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वल्पवे हूवुगळिंद वासितवाद ऎळ्ळॆण्णॆयु तन्न गंधवन्नु हेगॆ बिट्टुकॊडुवुदिल्लवो हागॆ पूर्वजन्मानुगतवागि बंदिरुव वासनॆगळु सुलभवागि बिट्टुहोगुवुदिल्ल. इदु सूक्ष्मदर्शनवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -351,6 +423,13 @@ For one, by relying upon both external and internal acts, and upon one's own min
 As a goldsmith purifies the dross of his metal by repeatedly casting it into the fire with very persistent efforts of his own, after the same manner Jiva succeeds in cleaning himself by his course through hundreds of births. Some one may be seen to purify himself in only one life by mighty efforts. As one should with care wipe stains from off one's person before they become thick, after the same manner one should, with vigorous efforts, wash off one's faults.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदे ऎळ्ळॆण्णॆगॆ हॆच्चु हूवुगळन्नु हाकि पुनः पुनः सुवासितगॊळिसिदरॆ आ ऎळ्ळॆण्णॆयु तन्न वासनॆयन्नु तॊरॆदु हूविन गंधवन्ने पडॆदुकॊळ्ळुत्तदॆ.
+
+हीगॆ नूरारु जन्मगळिंद त्रिगुणयुक्तनागि, संबंधगळन्नु हॊंदिद जीवियु अभ्यासजन्य प्रयत्नदिंदलू मत्तु बुद्धियिंदलू दोषगळन्नु निवारिसिकॊळ्ळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदेव बहुभिर्माल्यैर्वास्यमानं पुनः पुनः।  
@@ -378,6 +457,13 @@ As a goldsmith purifies the dross of his metal by repeatedly casting it into the
 By mixing only a few flowers with them, grains of sesame cannot be made to cast off their own odour (and become at once fragrant). After the same manner, one cannot, by cleansing one's heart only a little, succeed in beholding the Soul. When, however, those grains are perfumed repeatedly with the aid of a large quantity of flowers, it is then that they cast off their own odour and assume that of the flowers with which they are mixed. After this manner, faults, in the form of attachments to all our environments, are dispelled by the understanding in course of many lives, with the aid of a large dose of the attribute of the Sattwa, and by means of efforts born of practice. Listen, O Danava, by what means creatures attached to acts and those unattached to them attain the causes that lead to their respective states of mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दानव! याव कारणदिंद कर्मगळल्लि आसक्तरू-निरासक्तरू आगुत्तारॆ मत्तु अवुगळ फलगळेनॆन्नुवुदर कुरितु केळु. [^bmr_12_271_271_2]
+
+[^bmr_12_271_271_2]: स्वनुरक्तानि (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणा स्वनुरक्तानि विरक्तानि च दानव।  
@@ -397,6 +483,11 @@ By mixing only a few flowers with them, grains of sesame cannot be made to cast 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! प्राणिगळु हेगॆ कर्मगळल्लि प्रवृत्तवागुत्तवॆ? याव कारणदिंद अदे स्थितियल्लि अवु मुंदुवरियुत्तवॆ? मत्तु याव अवस्थॆयल्लि अवु कर्मगळिंद निवृत्तगॊळ्ळुत्तवॆ? इवॆल्लवन्नू अनुक्रमवागि हेळुत्तेनॆ. एकमनस्कनागि केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -418,6 +509,11 @@ By mixing only a few flowers with them, grains of sesame cannot be made to cast 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनादिनिधन श्रीमान् हरि नारायण प्रभुवु ई स्थावर-जंगम भूतगळन्नु सृष्टिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनादिनिधनः श्रीमान् हरिर्नारायणः प्रभुः।  
@@ -437,6 +533,13 @@ By mixing only a few flowers with them, grains of sesame cannot be made to cast 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवने सर्वभूतगळल्लियू इरुव क्षर मत्तु अक्षर. हन्नॊंदु विकारगळन्नु[^bmr_12_271_271_3] हॊंदि तन्न किरणगळिंद जगत्तन्नु व्यापिसिद्दानॆ.
+
+[^bmr_12_271_271_3]: ऐदु ज्ञानेंद्रियगळु, ऐदु कर्मेंद्रियगळु मत्तु मनस्सु (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -469,6 +572,13 @@ Listen to me with undivided attention. I shall, in their due order, discourse to
 The Supreme Lord creates all creatures mobile and immobile. He is without beginning and without end. Unendued with attributes of any kind, he assumes attributes (when he chooses to create). He is the universal Destroyer, the Refuge of all things, the Supreme Ordainer, and pure Chit. In all creatures it is He who dwells as the mutable and the immutable. It is He who, having eleven modifications for His essence, drinketh this universe with His rays. Know that the Earth is His feet. His head is constituted by Heaven. His arms, O Daitya, are the several points of the compass or the horizon. The intermediate space is His ears. The light of His eye is the Sun, and His mind is in the Moon. His understanding dwells always in Knowledge, and His tongue is in Water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमिये अवन पादगळॆंदु तिळि. स्वर्गवे अवन नॆत्ति. दैत्य! दिक्कुगळे अवन बाहुगळु मत्तु आकाशवे अवन किविगळु.
+
+तेजोमय सूर्यनु इवन कण्णुगळु. चंद्रनु अवन मनस्सिनल्लिद्दानॆ. इवन बुद्धियु नित्यवू ज्ञानदल्लिदॆ. रसवु नीरिनल्लि प्रतिष्ठितवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पादौ तस्य महीं विद्धि मूर्धानं दिवमित्युत।  
@@ -496,6 +606,11 @@ The Supreme Lord creates all creatures mobile and immobile. He is without beginn
 O best of Danavas, the Planets are in the midst of His brows. The starts and constellations are from the light of His eyes. The Earth is in His feet. O Danava!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दानवसत्तम! इवन हुब्बुगळ नडुवॆ ग्रहगळिवॆ. कण्णुगळिंद नक्षत्रमंडलवु प्रकटवागुत्तदॆ. दानव! भूमियु इवन ऎरडु पादगळल्लिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रुवोरनन्तरास्तस्य ग्रहा दानवसत्तम ।  
@@ -520,6 +635,13 @@ O best of Danavas, the Planets are in the midst of His brows. The starts and con
 <details><summary>Ganguli</summary>
 
 Know also that the attributes of Rajas, Tamas, and Sattwa are of Him. He is the fruit (or end) of all the modes of life, and He it is who should be known as the fruit (or reward) of all (pious) acts (such as Japa and Sacrifice, etc.). The Highest and Immutable, He is also the fruit of abstention from all work.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! रजस्तमोसत्वगुणगळु नारायणात्मकवॆंदु तिळि. अवने आश्रमगळ मुखनु मत्तु कर्मगळ फलवॆंदु तिळियबेकु. [^bmr_12_271_271_4]
+
+[^bmr_12_271_271_4]: फलं (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -554,6 +676,11 @@ Know also that the attributes of Rajas, Tamas, and Sattwa are of Him. He is the 
 The Chandas are the hair on His body, and Akshara (or Pranava) is His word. The diverse orders (of men) and the modes of life are His refuge. His mouths are many. Duty (or religion) is planted in his heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ परम अव्ययनु अकर्मद फलवू आगिद्दानॆ. वेदमंत्रगळे अवन रोमकोटिगळु मत्तु प्रणववे अवन वाणियु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकमर्णः फलं चैव स एव परमव्ययः।  
@@ -585,6 +712,11 @@ The Chandas are the hair on His body, and Akshara (or Pranava) is His word. The 
 He is Brahma; He is the highest Righteousness;
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनेक आश्रमगळ बहुमुखवाद धर्मवू इवने. हृदयदल्लि नॆलॆसिरुव परब्रह्मने अवनु. अवने धर्म, तपस्सु मत्तु कार्यकारणनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बह्वाश्रयो बहुमुखो धर्मो हृदि समाश्रितः।  
@@ -611,6 +743,11 @@ He is Brahma; He is the highest Righteousness;
 He is Sat and He is Asat; He is Sruti; He is the scriptures; He is the Sacrificial vessel; He is the six and ten Ritwijes; He is all the Sacrifices; He is the Grandsire (Brahman); He is Vishnu; He is the twin Aswins; and He is Purandara; He is Mitra; He is Varuna; He is Yama; He is Kuvera the lord of treasures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रुति, शास्त्र मत्तु सोमपात्रसहितराद हदिनारु ऋत्विजरन्नॊळगॊंड यज्ञवू अवने. पितामह, विष्णु, अश्विनी देवतॆगळु मत्तु पुरंदर – इवरू अवने.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतिशास्त्रग्रहोपेतः षोडशर्त्विक् क्रतुश्च सः।  
@@ -633,6 +770,11 @@ He is Sat and He is Asat; He is Sruti; He is the scriptures; He is the Sacrifici
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मित्र, वरुण, यम, मत्तु धनद इवरू अवने. इवरॆल्लरू अवन प्रत्येक रूपगळे आगिरुत्तारॆ. अवरॆल्लरू अवनॊब्बने ऎंदु ज्ञानिगळु तिळिदिद्दारॆ. ई सर्व जगत्तू आ ऒब्बने देवन वशदल्लियिदॆयॆंदु तिळि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -660,6 +802,11 @@ He is Sat and He is Asat; He is Sruti; He is the scriptures; He is the Sacrifici
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दैत्येंद्र! नानाभूतगळ एकत्ववु इवने ऎंदु वेदगळु हेळुत्तवॆ. जंतुवु ई ज्ञानदिंद नोडिदाग सत्त्ववु प्रकाशिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानाभूतस्य दैत्येन्द्र तस्यैकत्वं वदत्ययम्।  
@@ -685,6 +832,13 @@ He is Sat and He is Asat; He is Sruti; He is the scriptures; He is the Sacrifici
 <details><summary>Ganguli</summary>
 
 Although the Ritwijes seem to behold Him as separate, He is, however, known to them as one and the same. Know that this entire universe is under the control of One divine Being. The Veda that is in the soul, O prince of Daityas, regards the unity of various creatures. When a living creature realises this unity in consequence of true knowledge, he is then said to attain to Brahma. The period of time for which one creation exists or for which if ceases to exist is called a Kalpa. Living creatures exist for a thousand millions of such Kalpas. Immobile creatures also exist for an equal period. The period for which a particular creation exists is measured by many thousands of lakes (in the following way), O Daitya!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दैत्य! सृष्टि मत्तु प्रळयगळ मध्यद सहस्र कोटि वर्षगळ पर्यंत जीविगळिरुत्तवॆ. अष्टे समय प्रळय मत्तु सृष्टिय नडुवॆ इदॆ. प्रजासृष्टिय ई काल प्रमाणवन्नु अनेक साविर सरोवरगळन्नु उदाहरिसि ऎणिसुत्तारॆ[^bmr_12_271_271_5].
+
+[^bmr_12_271_271_5]: बेरॆ अर्थवन्नु कॊडुव अनुवादवू इदॆ: साविरकोटि संहार-सृष्टिगळल्लू कॆलवु जीविगळु (मुक्तात्मरु) विकारहॊंददे हागॆये इरुत्तारॆ. इदर असंख्य जीविगळु संसारक्कॆ वशरागि संचरिसुत्तारॆ (विक्षेपः=सृष्टिगॆ ऎरचल्पडुविकॆ). प्रजासृष्टिय प्रमाणवु अनेक साविर बाविगळ नीरन्नु उपयोगिसुवष्टु असंख्यातवागिरुत्तदॆ. (भारत दर्शन)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -720,6 +874,13 @@ Although the Ritwijes seem to behold Him as separate, He is, however, known to t
 Conceive a lake that is one Yojana in width, one Krosa in depth, and five hundred Yojanas in length. Imagine many thousands of such lakes. Seek then to dry up those lakes by taking from them, only once a day, as much water as may be taken up with the end of a single hair. The number of days would pass in drying them up completely by this process represents the period that is occupied by the life of one creation from its first start to the time of its destruction.
 
 The highest Evidence (for all things) says that creatures have six colours, viz., Dark, Tawny, Blue, Red, Yellow, and White. These colours proceed from mixtures in various proportions of the three attributes of Rajas, Tamas, and Sattwa. Where Tamas predominates, Sattwa falls below the mark, and Rajas keeps to the mark, the result is the colour called Dark. When Tamas predominates as before, but the relations between Sattwa and Rajas are reversed, the result is the colour called Tawny. When Rajas predominates, Sattwa falls below the mark, and Tamas keeps to the mark, the result is the colour called Blue. When Rajas predominates as before and the proportion is reversed between Sattwa and Tamas, the result is the intermediate colour called Red. That Colour is more agreeable (than the preceding one). When Sattwa predominates, Rajas falls below the mark and, Tamas keeps to the mark, the result is the colour called Yellow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रतियॊंदु सरोवरवू ऒंदु योजन अगल, ऒंदु क्रोश आळ मत्तु ऐनूरु योजन उद्द. ऒंदु सरोवरदिंद इन्नॊंदु सरोवरद दूर ऒंदु योजन.
+
+ऎरडल्लदे ऒंदे ऒंदु कूदलॆळॆयन्नु दिनकॊम्मॆ बारि मात्र सरोवरदल्लि अद्दि नीरन्नु तॆगॆदरॆ ऎल्ल सरोवरगळन्नू बत्तिसलु ऎष्टु समय बेकागुवुदो अष्टु समय प्रजासृष्टियिरुत्तदॆ. अष्टे समय प्रलयवू इरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -763,6 +924,11 @@ The highest Evidence (for all things) says that creatures have six colours, viz.
 It is productive of happiness. When Sattwa predominates and the proportion is reversed between Rajas and Tamas, the result is the colour called White. It is productive of great happiness. The White is the foremost colour. It is sinless in consequence of its being free from attachment and aversion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जीविगळु आरु बण्णदवुगळु ऎन्नुवुदक्कॆ परम प्रमाणविदॆ: कप्पु, हॊगॆबण्ण, मध्यदल्लि नीलि, नंतर सहिसबहुदाद कॆंपु, तुंबा सुखकरवाद हळदि मत्तु बिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षड् जीववर्णाः परमं प्रमाणं  
@@ -804,6 +970,11 @@ That success is the identical end which the divine Indra declared after having s
 If the quality of Sattwa, however, be not gained, Jiva then travels in a round of rebirths in the world of inert, having attained to the colour called Blue. Having attained to that end (viz., Humanity) and having been afflicted for the duration of one creation by the bonds born of his own acts, Jiva then attains to the colours called Yellow (or becomes a Deity). Existing in that condition for the space of a hundred creations, he then leaves it (for becoming a human being) to return to it once more. Having attained to the Yellow colour, Jiva exists for thousands of Kalpas, sporting as a Deva. Without, however, being emancipated (even then), he has to stay in hell, enjoying or enduring the fruits of his acts of past Kalpas and wandering through nine and ten thousand courses. Know that Jiva becomes freed from the hell (of acts) as represented by heaven or godship.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दानवेंद्र! बिळी वर्णवु परम श्रेष्ठवादुदु. अदु मलरहितवादुदु, शोकरहितवादुदु, आयास रहितवादुदु मत्तु मोक्षसाधकवु. दैत्य! सहस्रारु योनिगळल्लि जन्मताळिद नंतर जीववु ई शुक्लवर्णद सिद्धियन्नु पडॆदुकॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परं तु शुक्लं विमलं विशोकं  
@@ -827,6 +998,11 @@ If the quality of Sattwa, however, be not gained, Jiva then travels in a round o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+असुरेंद्र! देवतॆगळु जीविगळ ऎल्ल गतिगळन्नू नोडि मत्तु शुभ दर्शनगळु गतिगळ कुरितु एनन्नु हेळिवॆ ऎन्नुवुदन्नू विश्लेषिसि जीविय गतियन्नु अदर बण्णवु निर्धरिसुत्तदॆ मत्तु बण्णवन्नु कालवु निर्धरिसुत्तदॆ ऎंदु अरितुकॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -857,6 +1033,13 @@ If the quality of Sattwa, however, be not gained, Jiva then travels in a round o
 After the same manner, Jiva gets, off from the other births (corresponding with the other colours). Jiva sports for many long Kalpas in the world of Devas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दैत्य! ऒंदु जीववु हदिनाल्कु लक्ष हुट्टु-सावुगळन्नु अनुभविसबेकागुत्तदॆ मत्तु ई संख्यॆयु अनंतवादद्दल्ल[^bmr_12_271_271_6].  जीवद कर्मगळिगनुगुणवागि अदु तन्न गतियल्लि मेलेरबल्लदु, इद्द गतियल्लिये इरबहुदु अथवा इद्द गतिगिंत कॆळगिन गतिगॆ इळियबल्लदु ऎंदु तिळि.
+
+[^bmr_12_271_271_6]: ऐदु ज्ञानेंद्रियगळु, ऐदु कर्मेंद्रियगळु, मनस्सु, बुद्धि, चित्त मत्तु अहंकार इवुगळु हदिनाल्कु. ई प्रतियॊंदरल्लियू लक्षगट्टळॆ भेदगळिरुवुदरिंद हदिनाल्कु लक्ष गतिगळुंटागुत्तवॆ. (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतं सहस्राणि चतुर्दशेह  
@@ -880,6 +1063,11 @@ After the same manner, Jiva gets, off from the other births (corresponding with 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णवर्णद गतियु निकृष्टवादुदु. आ वर्णद जीववु नरकदल्लि मुळुगि बेयिसल्पडुत्तदॆ. अदे स्थानदल्लि अदु अनेक कल्पगळवरॆगॆ इरुत्तदॆ ऎंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -905,6 +1093,13 @@ After the same manner, Jiva gets, off from the other births (corresponding with 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नूरारु सहस्रारु वर्षगळु आ परिस्थितियल्लिये इद्दु नंतर अदु धूम्रवर्णवन्नु पडॆदुकॊळ्ळुत्तदॆ[^bmr_12_271_271_7]. ऒंदु युगवु अंत्यवागुव वरॆगॆ अदु अल्लिये अस्वतंत्रवागि, अदर आत्मवु तमोगुणदिंद आवृतवागि इरुत्तदॆ.
+
+[^bmr_12_271_271_7]: धूम्रवर्णद जीववु पशु-पक्षिगळे मॊदलाद तिर्यग्जंतुगळ योनिगळल्लि जन्मवन्नु पडॆयुत्तवॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतं सहस्राणि ततश्चरित्वा  
@@ -928,6 +1123,13 @@ After the same manner, Jiva gets, off from the other births (corresponding with 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यावाग आ जीववु सत्त्वगुणयुक्तवागुत्तदॆयो आग अदु स्वबुद्धियिंद तमस्सन्नु दूरीकरिसि नीलवर्णवन्नु ताळि मनुष्यलोकदल्लि संचरिसुत्ता क्रमेणवागि रक्तवर्णवन्नु ताळुत्तदॆ[^bmr_12_271_271_8].
+
+[^bmr_12_271_271_8]: कॆलवु अनुवादगळु मॊदलु रक्तवर्णवन्नु ताळि अनंतर नीलवर्णवन्नु ताळुत्तवॆ ऎन्नुवुदन्नू सूचिसुत्तवॆ. उदाहरणॆगॆ: It may then obtain a red complexion. However, if it is stuck with the blue, it circles around in the work of men. (Bibek Debroy)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -956,6 +1158,13 @@ After the same manner, Jiva gets, off from the other births (corresponding with 
 <details><summary>Ganguli</summary>
 
 Falling thence, he once more obtains the status of Humanity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यलोकदल्लि अदु तन्नदे कर्मफलगळिगॆ बंधिसल्पट्टु जनन-मरणगळ दुःखगळन्नु अनुभविसुत्तदॆ. अनंतर अदु हळदी बण्णवन्नु तळॆदु[^bmr_12_271_271_9] नूरारु कल्पगळन्नु कळॆयुत्तदॆ.
+
+[^bmr_12_271_271_9]: हळदी बण्णदिंद जीववु देवताभाववन्नु ताळुत्तदॆ (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -989,6 +1198,17 @@ Falling thence, he once more obtains the status of Humanity.
 <details><summary>Ganguli</summary>
 
 He then stays in that condition for the space of a hundred and eight Kalpas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दैत्य! हळदी बण्णदल्लि अदु सहस्रारु कल्पगळु तिरुगुत्तिरुत्तदॆ. आदरू अदु मोक्षवन्नु हॊंददे ऒंदु साविरद हत्तु वर्षगळु नरकवन्नु अनुभविसबेकागुत्तदॆ.
+
+हत्तॊंबत्तु साविर[^bmr_12_271_271_10] कर्मचक्रगळ गतिय कुरितू हेळुत्तारॆ. मोक्षदिंद मात्र नरक मत्तु ऎल्ल अन्य हुट्टुगळिंद तप्पिसिकॊळ्ळबहुदु ऎन्नुवुदन्नु तिळिदुको[^bmr_12_271_271_11].
+
+[^bmr_12_271_271_10]: दशेंद्रियगळु, पंचप्राणगळु, बुद्धि, मनस्सु, चित्त मत्तु अहंकार – ई हत्तॊंबत्तु भोगसाधनगळु. विषय मत्तु वृत्तिभेदगळिंद इवु हत्तॊंबत्तु साविरवागुत्तवॆ. (भारत दर्शन)
+
+[^bmr_12_271_271_11]: नरकवासदल्लिरुव जीववु हत्तॊंबत्तु साविर विभिन्न गतिगळन्नु हॊंदुत्तदॆ. अनंतर जीवक्कॆ नरकदिंद मुक्तियु सिगुत्तदॆ. मनुष्ययोनियन्नु बिट्टु उळिदॆल्लवू केवल सुख-दुःखगळ भोगयोग्यजन्मगळे आगिरुत्तवॆ. (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1026,6 +1246,13 @@ He then stays in that condition for the space of a hundred and eight Kalpas.
 He then attains once more to the status of a Deva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ जीववु देवलोकदल्लि विहरिसिदरू पुण्यगळु क्षीणिसिदाग अदु देवलोकदिंद च्युतिहॊंदि मनुष्यत्ववन्नु पडॆदुकॊळ्ळुत्तदॆ. मर्त्यलोकदल्लि आ जीववु नूराऎंटु[^bmr_12_271_271_12] कल्पगळ वरॆगू हुट्टु-सावुगळन्नु अनुभविसि अमृतत्त्ववन्नु पडॆदुकॊळ्ळुत्तदॆ.
+
+[^bmr_12_271_271_12]: ऎंटु नूरु ऎंब अनुवादवू इदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स देवलोके विहरत्यभीक्ष्णं  
@@ -1057,6 +1284,11 @@ If while in the status of humanity (for the second time) he falleth through (evi
 "I shall tell thee now, O foremost of Asuras, how Jiva succeeds in effecting his Emancipation. Desirous of Emancipation, Jiva, relying upon seven hundred kinds of acts every one of which is characterised by a predominance of the attribute of Sattwa, gradually courses through Red and Yellow and at last attains to White. Arrived here, Jiva travels through several regions that are most adorable and that have the Eight well-known regions of felicity beneath them, and all the while pursues that stainless and effulgent form of existence which is Emancipation's self. Know that the Eight (already referred to and) which are identical with the Sixty (subdivided into) hundreds, are, unto those that are highly effulgent, only creations of the mind (without having any real or independent existence).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+असुरप्रवीर! आदरॆ कालयोगदिंद अल्लि मोक्षमार्गदिंद भ्रष्टवादरॆ अदु कृष्णवर्णवन्नु पडॆदुकॊंडु सर्वकष्टगळन्नू अनुभविसुत्तदॆ. ईग नानु निनगॆ जीवलोकवु, इच्छिसिदरॆ, हेगॆ मोक्षसिद्धियन्नु हॊंदुत्तदॆ ऎन्नुवुदन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽस्मादथ भ्रश्यति कालयोगात्  
@@ -1086,6 +1318,11 @@ If while in the status of humanity (for the second time) he falleth through (evi
 The highest object of acquisition with one that is White of hue, is that condition (called Turiya) which transcends the three other states of consciousness, viz., Wakefulness and Dream and Dreamless slumber.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एळुनूरु बेरॆ बेरॆ कर्मगळिंद जीववु कॆंपुवर्णदिंद हळदि मत्तु शुक्लवर्णगळन्नु पडॆदुकॊळ्ळुत्तदॆ. शुक्लवर्णवन्नु आश्रयिसि जीववु ऎंटु अपर लोकगळल्लि संचरिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवानि स व्यूहशतानि सप्त  
@@ -1109,6 +1346,17 @@ The highest object of acquisition with one that is White of hue, is that conditi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎंटु[^bmr_12_271_271_13], अरवत्तु[^bmr_12_271_271_14] मत्तु नूरु[^bmr_12_271_271_15] – इवु महातेजस्विगळ मनस्सिगॆ अड्डियन्नुंटुमाडुत्तवॆ. महानुभाव! शुक्लवर्णद तुरीयावस्थॆयु जागृत्-स्वप्न-सुषुप्ति ई मूरु अवस्थॆगळन्नू निरोधिसुवुदरिंद प्राप्तवागुत्तदॆ.
+
+[^bmr_12_271_271_13]: प्रकृति, महत्तत्त्व, अहंकार मत्तु पंचतन्मात्रगळु – ऒट्टु ऎंटु. (भारत दर्शन)
+
+[^bmr_12_271_271_14]: ऐदु ज्ञानेंद्रियगळु मत्तु ऐदु कर्मेंद्रियगळु – ई हत्तु सात्त्विक-राजस-तामसभेदगळु मत्तु जाग्रत्-स्वप्न-सुषुप्तिगळ भेदगळिंद ऒंदॊंदु इंद्रियवू आरु विकारगळन्नु हॊंदुवुदरिंद ऒट्टु अरवत्तु भेदगळागि परिणमिसुत्तवॆ. (भारत दर्शन)
+
+[^bmr_12_271_271_15]: हिंदॆ हेळिद अरवन्नु भेदगळ नूरारु वृत्तिगळु (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1141,6 +1389,11 @@ The highest object of acquisition with one that is White of hue, is that conditi
 As regards that Yogin who is unable to abandon the felicities that Yoga-puissance brings about, he has to dwell (in one and the same body) for one century of Kalpas in auspiciousness and after that in four other regions (called Mahar, Jana, Tapas, and Satya).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पापरहित सिद्धनिगॆ आरनॆय शुक्लवर्णद परम गतियु सिद्धिसदे इद्दरू ऒंदु कल्पदवरॆगॆ अवनु महोलोक-जनोलोक-तपोलोक-सत्यलोकगळॆंब नाल्कु लोकगळल्लि वासिसि कल्पांतदल्लि मुक्तनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संहारविक्षेपमनिष्टमेकं  
@@ -1164,6 +1417,13 @@ As regards that Yogin who is unable to abandon the felicities that Yoga-puissanc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चॆन्नागि योगसाधनमाडलु असमर्थनागिरुव अथवा योगभ्रष्टनाद शुक्लवर्णदवनु नूरु कल्पगळ वरॆगॆ मेलिन एळु[^bmr_12_271_271_16] लोकगळल्लि वासिसुत्तिद्दु नंतर अवनु उळिद कर्मसंस्कारगळॊंदिगॆ अल्लिंद हिंदिरुगि पुनः मनुष्यलोकदल्लि महामनुष्यत्ववन्नु पडॆदुकॊळ्ळुत्तानॆ.
+
+[^bmr_12_271_271_16]: भूः, भुवः, स्वः, महः, जनः, तपः मत्तु सत्यः – इवु मेलिन एळु लोकगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1200,6 +1460,11 @@ As regards that Yogin who is unable to abandon the felicities that Yoga-puissanc
 Even that is the highest end of one belonging to the sixth colour, and who is Unsuccessful though crowned with success, and who has transcended all attachments and passions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रमेणवागि अवनु अल्लिंद मुंदु-मुंदिन योनिगळल्लि हुट्टुत्ता ऎल्ल प्राणिवर्गक्कू अग्रगण्यनागुत्तानॆ. हीगॆ मेलिन एळु लोकगळल्लि प्रभावशालियागि प्रतियॊंदु लोकदल्लियू ऒंदु कल्पदवरॆगॆ इरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादुपावृत्य ततः क्रमेण  
@@ -1229,6 +1494,11 @@ Even that is the highest end of one belonging to the sixth colour, and who is Un
 <details><summary>Ganguli</summary>
 
 That Yogin, again, who falls off from Yoga practices after having attained the measure of eminence described already resides in heaven for a century of Kalpas with the, unexhausted remnant of his past acts (to be exhausted by enjoyment or endurance as the case may be), and with the seven (viz., the five senses of knowledge and mind and understanding) purged of all stains in consequence of their predisposition or proneness towards the attribute of Sattwa. And the expiry of that period, such a person has to come to the world of men where he attains to great eminence. Turning back from the world of men, he departs for attaining to new forms of existence that run higher and higher in the upward scale. While engaged in this, he courseth through seven regions for seven times, his puissance being always increased in consequence of his Samadhi and the re-awakening from it. The Yogin who is desirous of final Emancipation suppresses by Yoga-knowledge the seven, and continues to dwell in the world of life, freed from attachments; and taking those seven for certain means of grief, he casts them off and attains afterwards to that state which is Indestructible and Infinite. Some say that that is the region of Mahadeva; some, of Vishnu; some, of Brahman; some, of Sesha; some, of Nara; some, of the effulgent Chit; and some, of the All-pervading.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ एळु कल्पगळल्लि एळु लोकगळल्लि नॆलॆसि नंतर साध्यवादरॆ अवनु सिद्धलोकक्कॆ होगुत्तानॆ. आ अव्यय अनंत स्थानवन्नु शिव, विष्णु, ब्रह्म, शेष, नर, परमात्म मत्तु परब्रह्मन स्थानवॆंदु करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1262,6 +1532,11 @@ That Yogin, again, who falls off from Yoga practices after having attained the m
 When universal destruction comes, those persons who have succeeded in completely consuming by Knowledge their gross and subtle and karana bodies, always enter into Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संहारकालदल्लि धग्धकायराद अवरु परब्रह्म परमात्मनन्नु सेरुत्तारॆ. इतर देवगणगळू ब्रह्मलोकदल्लि अमरत्ववन्नु पडॆयुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संहारकाले परिदग्धकाया  
@@ -1289,6 +1564,11 @@ When universal destruction comes, those persons who have succeeded in completely
 <details><summary>Ganguli</summary>
 
 All their Senses also which have action for their essence and which are not identical with Brahma, merge into the same. When the time of universal destruction comes, those Jivas who have attained to the position of Devas and who have an unexhausted remnant of the fruits of acts to enjoy or endure, revert to those stages of life in the subsequent Kalpa which had been theirs in the previous one. This is due to the similarity of every successive Kalpa to every previous one. Those again whose acts, at the time of universal destruction, have been exhausted by enjoyment or endurance in respect of their fruits, falling down from heaven, take birth among men, in the subsequent Kalpa, for without Knowledge one cannot destroy one's acts in even a hundred Kalpas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ प्रलयद नंतरद प्रजासृष्टिय कालदल्लि जीविगळु तम्म हिंदिन स्थानगळिगे होगुत्तवॆ. तम्म पुण्यफलगळु मुगिद नंतर अवर आ पदवु कॊनॆगॊंडु पुनः मनुष्यरंतॆये आगुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1322,6 +1602,11 @@ All superior Beings again, endued with similar powers and similar forms, revert 
 When his Chitta becomes cleansed by Yoga, and when he practises Samyama, this perceptible universe appears to him as only his own fivefold senses. Enquiring with a cleansed mind, Jiva attains to a high and stainless end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सिद्धलोकदिंद च्युतरादवर स्थानगळन्नु मर्त्यलोकदल्लि बल-तेजस्सुगळन्नु पडॆद इतर योगिगळु अनुक्रमवागि पडॆदुकॊळ्ळुत्तारॆ. फलानुभवद व्यत्यासदिंद जीवगळु तम्म तम्म अदृष्टस्थानगळन्नु पडॆदुकॊळ्ळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये तु च्युताः सिद्धलोकात् क्रमेण  
@@ -1351,6 +1636,17 @@ When his Chitta becomes cleansed by Yoga, and when he practises Samyama, this pe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशुद्धभावदिंद संपन्ननाद सिद्धनु ऎल्लियवरॆगॆ पंचेंद्रियरूपवाद करणसमुदायगळन्नु संयमगॊळिसि उळिदिरुव प्रारब्ध कर्मगळन्नु भोगिसुत्तिरुत्तानो अल्लिय वरॆगू अवनल्लि प्रजॆगळू[^bmr_12_271_271_18], मत्तु ऎरडु देवियरू[^bmr_12_271_271_19] वासिसुत्तिद्दु अवन वर्णवु शुक्लवागिये इरुत्तदॆ. [^bmr_12_271_271_17]
+
+[^bmr_12_271_271_18]: इंद्रियगळ अधिदेवतॆगळु (भारत दर्शन).
+
+[^bmr_12_271_271_19]: पराविद्यॆ मत्तु अपराविद्यॆ ऎंब ऎरडु देवियरु (भारत दर्शन)
+
+[^bmr_12_271_271_17]: तावत्तदंगेषु (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1385,6 +1681,11 @@ When his Chitta becomes cleansed by Yoga, and when he practises Samyama, this pe
 <details><summary>Ganguli</summary>
 
 Thence he attains to a spot which knows no deterioration, and thence attains to eternal Brahma that is so difficult of acquisition.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुद्धमनस्सिनिंद नित्यवू शुद्ध गतियन्नु अनुसंधानमाडुववनु परम गतियन्नु हॊंदुत्तानॆ. बळिक अवनु अविकारियू, दुर्लभवू, मत्तु शाश्वतवू आद ब्रह्मपदवन्नु हॊंदि अदरल्लिये नॆलॆसुत्तानॆ. महासत्त्व! हीगॆ नानु निनगॆ नारायणन बलद कुरितु हेळिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1450,6 +1751,11 @@ Eternal is that station, from which all kinds of creation spring. That Vishnu is
 "Bhishma continued, 'Having said these words, O son of Kunti, Vritra cast off his life-breaths, uniting his soul (in Yoga, with the supreme Soul), and attained to the highest station.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृत्रनु हेळिदनु: “अदीनसत्त्व! विषयवे हीगिरुवाग ननगॆ स्वल्पवू विषादविल्ल. निन्न मातुगळन्नु चॆन्नागि काणुत्तिद्देनॆ. निन्न मातुगळन्नु केळि कल्मषरहितनागिद्देनॆ. पापगळन्नु कळॆदुकॊंडिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं गते मे न विषादोऽस्ति कश्चित्  
@@ -1475,6 +1781,11 @@ _वृत्रासुर बोला—_ उदारचित्त मह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन्! महर्षे! अनंतवीर्य महाद्युति विष्णुविन ई सनातन चक्रवु हीगॆये तिरुगुत्तिरुत्तदॆ. यावुदरिंद ई ऎल्लवू हुट्टिवॆयो आ स्थानवे अवनु. ई जगत्तॆल्लवू आ महात्मा पुरुषोत्तमनल्लि प्रतिष्ठितगॊंडिदॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1504,6 +1815,11 @@ _वृत्रासुर बोला—_ उदारचित्त मह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “कौंतेय! हीगॆ हेळि वृत्रनु प्राणगळन्नु तॊरॆदनु. आत्मनन्नु परमात्मनल्लि नियोजिसि परम स्थानवन्नु पडॆदुकॊंडनु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1537,6 +1853,11 @@ _भीष्मजी कहते हैं—_ कुन्तीनन्द
 "Bhishma said, 'The Highest Deity, endued with the six attributes of (puissance, etc.) is at the Root.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! हिंदॆ सनत्कुमारनु वृत्रनिगॆ यार कुरितु हेळिद्दनो आ भगवंतनु ई जनार्दन कृष्णने अल्लवे?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं स भगवान् देवः पितामह जनार्दनः।  
@@ -1567,6 +1888,11 @@ _युधिष्ठिरने पूछा—_ पितामह! पू�
 Staying there, the Supreme Soul, with his own energy, creates all these diverse existent things.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “तन्न अनंत तेजस्सिनिंद भगवंतनु मूलस्थायियागिरुवनु. अल्लिंद आ महातपस्वियु नाना भावगळन्नु मत्तु नानारूपगळन्नु सृष्टिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मूलस्थायी महादेवो भगवान् स्वेन तेजसा।  
@@ -1590,6 +1916,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! मू�
 <details><summary>Ganguli</summary>
 
 Know that this Kesava who knows no deterioration is from His eighth portion. Endued with the highest Intelligence, it is this Kesava who creates the three worlds with an eighth portion (of His energy). Coming immediately after Him who lies at the Root, this Kesava who is eternal (compared with all other existent things), changes at the end of each Kalpa. He, however, who lies at the Root and who is endued with supreme might and puissance, lies in the waters when universal destruction comes (in the form of the potential Seed of all things). Kesava is that Creator of pure Soul who courseth through all the eternal worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई अच्युत केशवनु अवन नाल्कनॆय ऒंदु अंशवॆंदु तिळि. आ बुद्धिमाननु तन्न नाल्कनॆय ऒंदु भागदिंद मूरुलोकगळन्नू सृष्टिसिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1628,6 +1959,11 @@ Infinite and Eternal as He is, He fills all space (with emanations from Himself)
 [^g12_12_280_7_n2]: In the form of all things,--causes and effects-which constitute them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ स्थायीभूतनागिद्दवनु कल्पद अंत्यदल्लि मग्गुलागुत्तानॆ. आग आ भगवाननु नीरिनल्लि पवडिसुत्तानॆ. अतिबलनाद सृष्टिकर्त प्रभुवु प्रसन्नात्मनागि शाश्वतलोकगळल्लि संचरिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवाक् स्थितस्तु यः स्थायी कल्पान्ते परिवर्तते।  
@@ -1663,6 +1999,13 @@ Infinite and Eternal as He is, He fills all space (with emanations from Himself)
 "Yudhishthira said, 'O thou that art conversant with the highest object of knowledge, I think that Vritra saw beforehand the excellent end that awaited him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतनू सनातननू आद अवनु समस्त कारणगळिगू सत्ता-स्पूर्तिगळन्नित्तु पूर्णगॊळिसि लोकगळल्लि संचरिसुत्तानॆ. यार तडॆयू इल्लद आ महात्मनु जगत्तन्नु सृष्टिसुत्तानॆ. अद्भुतवागिरुव ई जगत्तॆल्लवू अवनल्लिये नॆलॆसिदॆ.” [^bmr_12_271_271_20]
+
+[^bmr_12_271_271_20]: सनातनः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वाण्यशून्यानि करोत्यनन्तः  
@@ -1695,6 +2038,11 @@ Infinite and Eternal as He is, He fills all space (with emanations from Himself)
 It is for this, O grandsire, that he was happy and did not yield to grief (in view of his coming Death).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “परमार्थज्ञ! पितामह! वृत्रनु तनगॆ शुभगतिये दॊरकुवुदॆंदु तिळिदिद्दनु. आ कारणदिंदले अवनु सुखियागिद्दु शोकिसलिल्ल ऎंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृत्रेण परमार्थज्ञ दृष्टा मन्येऽऽत्मनो गतिः।  
@@ -1720,6 +2068,11 @@ _युधिष्ठिरने कहा—_ परमार्थतत्�
 He who is White of hue, who has taken birth in a pure or stainless race, and who has attained to the rank of a Sadhya, doth not, O sinless one, come back (into the world for re-birth).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! पितामह! शुक्लवर्णद शुद्धकुलदल्लि हुट्टिद साधकनु हिंदिरुगि बरुवुदिल्ल. अंथवनु नरकदिंद मत्तु तिर्यग्योनिजन्मदिंद निर्मुक्तनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुक्लः शुक्लाभिजातीयः साध्यो नावर्ततेऽनघ।  
@@ -1739,6 +2092,11 @@ He who is White of hue, who has taken birth in a pure or stainless race, and who
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! हळदि अथवा कॆंपुबण्णदवरु तामसदिंद कूडिरुव कर्मगळन्नु माडुत्ता तिर्यग्योनिगळल्लिये कंडुबरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1763,6 +2121,11 @@ He who is White of hue, who has taken birth in a pure or stainless race, and who
 <details><summary>Ganguli</summary>
 
 Such a person, O grandsire, is freed from both hell and the status of all intermediate creatures. He, however, who has attained to either the Yellow or the Red hue, is seen sometimes to be overwhelmed by Tamas and fall among the order of Intermediate creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नावु तुंबा आपत्तिगॊळगागिद्देवॆ. कष्ट मत्तु असुखगळन्ने अनुभविसुत्तिद्देवॆ. नावु नीलवर्णद मनुष्ययोनियल्लि जन्मताळुत्तेवो अथवा कृष्णवर्णद अधम स्थावर योनिगळल्लि जन्मताळोत्तेवो तिळियदागिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1795,6 +2158,11 @@ Such a person, O grandsire, is freed from both hell and the status of all interm
 As regards ourselves, we are exceedingly afflicted and attached to objects that are productive of sorrow or indifference or joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “पांडवरे! शुद्धकुलदल्लि हुट्टिरुव मत्तु संशितव्रतरागिरुव नीवु देवलोकगळल्लि विहरिसि पुनः मनुष्यत्ववन्नु पडॆदुकॊळ्ळुत्तीरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुद्धाभिजनसम्पन्नाः पाण्डवाः संशितव्रताः ।  
@@ -1824,6 +2192,11 @@ Alas, what will the end be to which we shall attain? Will it be the Blue or the 
 "Bhishma continued, 'Ye are Pandavas. Ye have been born in a stainless race. Ye are of rigid vows. Having sported in joy in the regions of the gods, ye shall come back to the world of men. Living happily as long as the creation lasts, all of you at the next new creation will be admitted among the gods, and enjoying all kinds of felicities ye will at last be numbered among the Siddhas. Let no fear be yours. Be you cheerful.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजासृष्टियिरुवष्टु काल नीवु देवतॆगळन्नु सेरि सुखगळन्नु भोगिसुत्तीरि. सुखदल्लि नीवु सिद्धरॆंदु ऎणिसल्पडुत्तीरि. इदर कुरितु निमगॆ यावुदू भयविल्लदिरलि. नीवॆल्लरू विमलरे आगिद्दीरि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजाविसर्गं च सुखेन काले  
@@ -1835,6 +2208,11 @@ Alas, what will the end be to which we shall attain? Will it be the Blue or the 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तुम सब लोग यथासमय सुखसे संतानोत्पादन करके देवलोकोंमें जाकर सुख भोगोगे। तत्पश्चात् सुखपूर्वक सिद्धि प्राप्त करके सिद्धोंमें गिने जाओगे। तुम्हारे मनमें दुर्गतिका भय नहीं होना चाहिये; क्योंकि तुम सब लोग निर्मल एवं निष्पाप हो॥७०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि वृत्रगीता ऎन्नुव इन्नूराऎप्पत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

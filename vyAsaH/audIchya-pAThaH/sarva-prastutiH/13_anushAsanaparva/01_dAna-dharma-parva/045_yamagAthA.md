@@ -14,6 +14,11 @@ title_full = "045 कन्याके विवाहका तथा कन�
 
 कन्याके विवाहका तथा कन्या और दौहित्र आदिके उत्तराधिकारका विचार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरन प्रश्नॆगळिगॆ उत्तरिसुत्ता भीष्मनु कन्यॆय विवाहद हागू कन्यॆ मत्तु मगळ-मग मॊदलादवर उत्तराधिकारत्वद विचारगळन्नु तिळिसिदुदु (1-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "045 कन्याके विवाहका तथा कन�
 "Yudhishthira said, 'If a person, after having given dowry for a maiden, goes away, how should the maiden's father or other kinsmen who are competent to bestow her, act? Do tell me this, O grandsire!'
 
 "Bhishma said, 'Such a maiden, if she happens to be the daughter of a sonless and rich father, should be maintained by the father (in view of the return of him who has given the dowry).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! कन्याशुल्कवन्नु कॊट्टु पतियु ऎल्लियो हॊरटुहोदरॆ आग कन्यापितृवु एनु माडबेकु. अदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _युधिष्ठिरने पूछा—_ पितामह! जि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “पुत्रनिल्लदवनु कन्याशुल्कवन्नु कॊट्टिद्दरॆ अवनु बरुववरॆगू कन्यापितृवु कायबेकु. शुल्कवन्नु हिंदिरुगिसुव वरॆगॆ अवळन्नु शुल्कवन्नु इत्तवनिगॆ कॊट्टंतॆये आगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 या पुत्रकस्य ऋद्धस्य प्रतिपाल्या तदा भवेत्।  
@@ -96,6 +111,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! यद�
 Indeed, if the father does not return the dowry unto the kinsmen of the giver, the maiden should be regarded as belonging to the giver of the dowry. She may even raise offspring for the giver (during his absence) by any of those means that are laid down in the scriptures. No person, however, can be competent to wed her according to due rites. Commanded by her sire, the princess Savitri had in days of old chosen a husband and united herself with him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ शुल्कवन्नु कॊट्ट मक्कळिल्लदवनु बारदॆये इद्दरॆ कन्यॆयु विधिवत्तागि बेरॆयवरिंद संतानवन्नु पडॆदुकॊळ्ळबहुदु. बेरॆ यारू मंत्रवत्तागि अवळन्नु विवाहवागबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यार्थेऽपत्यमीहेत येन न्यायेन शक्नुयात्।  
@@ -124,6 +144,11 @@ Indeed, if the father does not return the dowry unto the kinsmen of the giver, t
 <details><summary>Ganguli</summary>
 
 This act of hers is applauded by some; but others conversant with the scriptures, condemn it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆय सूचनॆयंतॆ सावित्रियु स्वयं पतियन्नु आरिसिकॊंडळु. अदन्नु कॆलवु धर्मज्ञरु प्रशंसिसिदरॆ इन्नु कॆलवरु अदन्नु सम्मतिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -162,6 +187,11 @@ This act of hers is applauded by some; but others conversant with the scriptures
 Others that are righteous have not acted in this way.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु बेरॆ यारू माडिल्ल. सत्पुरुषरु हीगॆ माडुवुदिल्ल ऎंदु कॆलवरु हेळिदरॆ साधुगळ आचारगळु धर्मलक्षणवू मत्तु पुनः आचरिसलु श्रेष्ठवू आदुदॆंदु कॆलवरु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् तु नापरे चक्रुरपरे जातु साधवः।  
@@ -198,6 +228,11 @@ Others hold that the conduct of the righteous should ever be regarded as the for
 [^g13_13_45_2_n3]: Hence, no one should wed, led by desire alone. Nor should the maiden be permitted to choose for herself. She may be guided in her choice by improper considerations connected with only carnal pleasure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई प्रकरणद कुरितु विदेहराज महात्म जनकन मॊम्मग सुक्रतुवु हीगॆ हेळिद्दानॆ:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन्नेव प्रकरणे सुक्रतुर्वाक्यमब्रवीत् ।  
@@ -222,6 +257,11 @@ Others hold that the conduct of the righteous should ever be regarded as the for
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“असत्पुरुषरु आचरिसिद मार्गवन्नु हेगॆ ताने अनुमोदिसबहुदु? इदर कुरितु सत्पुरुषर समक्षमदल्लि प्रश्नॆ अथवा संशयक्कॆ अवकाशविदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -251,6 +291,11 @@ Others hold that the conduct of the righteous should ever be regarded as the for
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Upon what authority is the wealth of men inherited (by others when they happen to have daughters)?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सावित्रिय विषयदल्लि नडॆदुदु धर्मद प्रमादगॊळिसुव असत्पुरुषर अथवा असुरी आचार. पूर्वकालदल्लि हुट्टिदवरल्लि ई रीति नडॆदुदन्नु नावु केळिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -283,6 +328,11 @@ Others hold that the conduct of the righteous should ever be regarded as the for
 In respect of her sire the daughter should be regarded the same as the son.'
 
 "Bhishma said, 'The son is even as one's own self, and the daughter is like unto the son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पति-पत्नियर संबंधवु स्त्री-पुरुषर संबंधदंतॆ. इल्लि रतिसुखवु ऒंदु साधारण धर्म” ऎंदु आ पार्थिवनु हेळिद्दनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -320,6 +370,11 @@ In respect of her sire the daughter should be regarded the same as the son.'
 How, therefore, can another take the wealth when one lives in one's own self in the form of one's daughter?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “तंदॆगॆ पुत्रियु पुत्रन समानळे आगिरुत्ताळॆ. आदरू याव प्रमाणदिंद केवल पुरुषने धनक्कॆ अधिकारियागुत्तानॆ ऎंदु हेळुत्तारॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ केन प्रमाणेन पुंसामादीयते धनम्।  
@@ -355,6 +410,11 @@ _युधिष्ठिरने पूछा—_ पितामह! पि�
 Whatever wealth is termed the Yautuka property of the mother, forms the portion of the maiden daughter. If the maternal grandfather happens to die without leaving sons, the daughter's son should inherit it. The daughter's son offers pindas to his own father and the father of his mother. Hence, in accordance with considerations of justice, there is no difference between the son and the daughter's son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “मगने! पुत्रनु आत्मस्वरूप मत्तु मगळु पुत्रन सम. आदुदरिंद आत्मने इरुवाग अन्यनु हेगॆ धनवन्नु अपहरिसिकॊळ्ळबल्लनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैवात्मा तथा पुत्रः पुत्रेण दुहिता समा।  
@@ -383,6 +443,11 @@ _भीष्मजीने कहा—_ बेटा! पुत्र अप�
 <details><summary>Ganguli</summary>
 
 When a person has got only a daughter and she has been invested by him with the status of a son, if he then happens to have a son, such a son (instead of taking all the wealth of his sire) shares the inheritance with the daughter. When, again, a person has got a daughter and she has been invested by him with the status of a son, if he then happens to take a son by adoption or purchase then the daughter is held to be superior to such a son (for she takes three shares of her father's wealth, the son's share being limited to only the remaining two).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तायिगॆ विवाहसमयदल्लि सिक्किरुव धनक्कॆ पुत्रिये भागदारळागुत्ताळॆ. आदुदरिंद यारिगॆ पुत्रने इल्लवो अवर धनद अधिकारवु अवर मगळ मगनिगॆ मात्र इरुत्तदॆ. अवने आ धनवन्नु तॆगॆदुकॊळ्ळबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -415,6 +480,11 @@ When a person has got only a daughter and she has been invested by him with the 
 In the following case I do not see any reason why the status of a daughter's son should attach to the sons of one's daughter. The case is that of the daughter who has been sold by her sire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ मगळ मगनु तन्न तंदॆगॆ मत्तु तन्न तायिय तंदॆगू पिंडवन्नु नीडुत्तानॆ. धर्मद दृष्टियल्लि मग मत्तु मगळ मग इवरल्लि याव अंतरवू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददाति हि स पिण्डान् वै पितुर्मातामहस्य च।  
@@ -445,6 +515,11 @@ In the following case I do not see any reason why the status of a daughter's son
 The sons born of a daughter that has been sold by her sire for actual price, belong exclusively to their father (even if he do not beget them himself but obtain them according to the rules laid down in the scriptures for the raising of issue through the agency of others).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नॊंदॆडॆ पुत्रियन्नु पुत्रकनागिसिकॊंड नंतर पुत्रनु हुट्टिदरॆ अवनु धनक्कॆ पुत्रिय समान अधिकारियागुत्तानॆ. ऒंदुवेळॆ पुत्रियन्नु पुत्रकनागिसिकॊंड नंतर इन्नॊब्बनन्नु पुत्रनन्नागि दत्तु तॆगॆदुकॊंडरॆ पुत्रिगे धनद अधिकारवु हॆच्चागिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यत्र जामया सार्धं प्रजानां पुत्र ईहते।  
@@ -473,6 +548,11 @@ The sons born of a daughter that has been sold by her sire for actual price, bel
 <details><summary>Ganguli</summary>
 
 Such sons can never belong, even as daughter's sons, to their maternal grandfather in consequence of his having sold their mother for a price and lost all his rights in or to her by that act. Such sons, again, become full of malice, unrighteous in conduct, the misappropriators of other people's wealth, and endued with deceit and cunning.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुल्क पडॆदुकॊंडु कन्यॆयन्नु मारिरुव संदर्भदल्लि अवळ पुत्रनु केवल तन्न तंदॆय उत्तराधिकारियागुत्तानॆ. दौहित्रिक धर्मद अनुसारवागि अवनिगॆ तायिय तंदॆय धनद मेलॆ अधिकारविदॆ ऎन्नुवुदक्कॆ कारणवन्ने नानु काणुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -511,6 +591,11 @@ Such sons can never belong, even as daughter's sons, to their maternal grandfath
 Having sprung from that sinful form of marriage called Asura, the issue becomes wicked in conduct.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आसुरी विवाहदल्लि हुट्टिद संतानगळु असूयापररू, अधर्मिष्ठरू, परर स्वत्तन्नु अपहरिसुववरू, शठरू, धर्मक्कॆ विरुद्धवागि नडॆदुकॊळ्ळुववरू आगिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असूयवस्त्वधर्मिष्ठाः परस्वादायिनः शठाः ।  
@@ -539,6 +624,11 @@ Having sprung from that sinful form of marriage called Asura, the issue becomes 
 <details><summary>Ganguli</summary>
 
 Persons acquainted with the histories of olden times, conversant with duties, devoted to the scriptures and firm in maintaining the restraints therein laid down, recite in this connection some metrical lines sung in days of yore by Yama. Even this is what Yama had sung.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई विषयदल्लि हिंदिनदवुगळन्नु तिळिदिरुववरु मत्तु धर्मशास्त्रगळल्लि निबद्धरागिरुव धर्मज्ञ धर्मसेतुगळु यमन गीतॆयन्नु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -571,6 +661,11 @@ Persons acquainted with the histories of olden times, conversant with duties, de
 <details><summary>Ganguli</summary>
 
 That man who acquires wealth by selling his own son, or who bestows his daughter after accepting a dower for his own livelihood, has to sink in seven terrible hells one after another, known by the name of Kalasutra. There that wretch has to feed upon sweat and urine and stools during the whole time. In that form of marriage which is called Arsha, the person who weds has to give a bull and a cow and the father of the maiden accepts the gift.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“याव मनुष्यनु तन्न पुत्रनन्नु माराटमाडि धनवन्नु संपादिसुवनो अथवा यारु जीवनक्कागि शुल्कवन्नु पडॆदु कन्यॆयन्नु कॊडुत्तानो अवनु महाघोरनरकगळल्लि एळनॆयदाद कालसाह्वयदल्लि तन्नदे मल-मूत्र-बॆवरन्नु भक्षिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -608,6 +703,11 @@ That man who acquires wealth by selling his own son, or who bestows his daughter
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विवाहदल्लि गोवुगळ जोडियन्नु शुल्करूपदल्लि तॆगॆदुकॊंडरॆ अदु उत्तम विवाहवे आगुत्तदॆ ऎंदु कॆलवरु हेळुत्तारॆ. आदरॆ अदू मिथ्यवे. शुल्क अल्पवागिरलि अथवा अधिकवागिरलि अदरिंदले कन्यॆय विक्रयवागिहोगिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्षे गोमिथुनं शुल्कं केचिदाहुर्मृषैव तत्।  
@@ -631,6 +731,11 @@ That man who acquires wealth by selling his own son, or who bestows his daughter
 <details><summary>Ganguli</summary>
 
 Some characterise this gift as a dowry (or price), while some are of opinion that it should not be regarded in that light.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ हीगॆ नडॆदुहोगिद्दरू अदु ऎंदू धर्मवॆंदॆनिसिकॊळ्ळुवुदिल्ल. अदन्नु नोडिद अन्यरिगू लोभप्रवृत्तियु बंदिरबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -661,6 +766,11 @@ Some characterise this gift as a dowry (or price), while some are of opinion tha
 <details><summary>Ganguli</summary>
 
 The true opinion, however, is that a gift for such a purpose, be it of small value or large, should, O king, be regarded as dowry or price, and the bestowal of the daughter under such circumstances should be viewed as a sale.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारु कुमारियन्नु बलात्कारवागि तन्न वशमाडिकॊंडु अवळन्नु उपभोगिसुत्तानो आ पापकर्मियु अंधकारपूर्ण नरकदल्लि बीळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -699,6 +809,11 @@ Notwithstanding the fact of its having been practised by a few persons it can ne
 [^g13_13_45_4_n3]: Valatah vasyam implies only those whose consent is obtained by force. Hence, such cases as those of Krishna abducting Rukmini and Arjuna abducting Subhadra, are excluded from this denunciation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बेरॆ याव मनुष्यनन्नू मारटमाडबारदु. हागिरुवाग इन्नु अवन संतानवन्ने मारुवुदॆंदरॆ एनु? अधर्मद मूलक धनवन्नु पडॆदरॆ याव धर्मवू सफलवागुवुदिल्ल.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योऽप्यथ न विक्रेयो मनुष्यः किं पुनः प्रजाः।  
@@ -708,6 +823,11 @@ Notwithstanding the fact of its having been practised by a few persons it can ne
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 किसी दूसरे मनुष्यको भी नहीं बेचना चाहिये; फिर अपनी संतानको बेचनेकी तो बात ही क्या? अधर्ममूलक धनसे किया हुआ कोई भी धर्म सफल नहीं होता॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि विवाहधर्मे यमगाथा ऎन्नुव नल्वत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

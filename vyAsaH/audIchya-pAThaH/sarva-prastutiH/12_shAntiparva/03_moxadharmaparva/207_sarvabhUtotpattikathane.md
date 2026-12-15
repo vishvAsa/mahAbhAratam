@@ -14,6 +14,11 @@ title_full = "207 श्रीकृष्णसे सम्पूर्ण भ
 
 श्रीकृष्णसे सम्पूर्ण भूतोंकी उत्पत्तिका तथा उनकी महिमाका कथन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+केशवनिंदले आगिरुव संपूर्ण सृष्टिय वर्णनॆ मत्तु कृष्णन महिमॆ (1-46).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "207 श्रीकृष्णसे सम्पूर्ण भ
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'O grandsire, O thou of great wisdom, I desire to hear in detail, O chief of the Bharatas, of that lotus-eyed and indestructible one, who is the Creator of everything but who has been created by none, who is called Vishnu (in consequence of his pervading everything), who is the origin of all creatures and unto whom all creatures return, who is known by the names of Narayana and Hrishikesa and Govinda and Kesava, and who is incapable of being vanquished by any one.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! महाप्राज्ञ! कमलदंतॆ कण्णुगळुळ्ळ, तन्न स्थानदिंद यावागलू च्युतनागद, ऎल्लवन्नु माडियू एनू माडदंतॆ इरुव, सर्वत्र व्यापकनाद, इरुव ऎल्लवुगळ उत्पत्ति-लयगळिगॆ कारणनाद, नररिगॆ एकमात्र गतियागिरुव, ज्ञानेंद्रियगळिगॆ स्वामियाद, इंद्रनिंद गोविंदनॆंब हॆसरन्नु पडॆदिरुव, सोलॆन्नुवुदन्ने काणद, केशवन निजस्वरूपनन्नु यथार्थवागि केळबयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _युधिष्ठिरने कहा—_ भरतश्रेष्ठ!
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'I have heard of this subject from Jamadagni's son Rama, while he discoursed on it, from the celestial Rishi Narada, and from Krishna-Dwaipayana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “नानु ई विषयवन्नु जमदग्निय मग रामन बायिंदलू, देवर्षि नारदरिंदलू, कृष्णद्वैपायननिंदलू केळिद्देनॆ. असित, देवल, महातपस्वी वाल्मीकि, मार्कंडेयरू कूड गोविंदन ई अद्भुत महाकथॆयन्नु हेळिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -118,6 +133,11 @@ Asita-Devala, O son, Valmiki of austere penances, and Markandeya, speak of Govin
 Kesava, O chief of Bharata's race, is the divine and puissant Lord of all. He is called Purusha, and pervades everything, having made himself many.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! भगवान् केशवनु ईश्वरनु. प्रभुवु. सर्वव्यापकनाद अवने वेदप्रतिपाद्य पुरुषनु. अवने सर्वनु. पुरुष एवेदगुं सर्वं मुंताद अनेक वाक्यगळन्नु नावु वेदगळल्लि केळुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केशवो भरतश्रेष्ठ भगवानीश्वरः प्रभुः।  
@@ -143,6 +163,11 @@ Kesava, O chief of Bharata's race, is the divine and puissant Lord of all. He is
 <details><summary>Ganguli</summary>
 
 Listen now, O Yudhishthira of mighty arms, to those attributes which great Brahmanas say are to be met with in the high-souled wielder of Saranga.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! युधिष्ठिर! लोकदल्लि ब्राह्मणरु शार्ङ्गधन्विय याव माहात्म्यॆगळन्नु तिळिदिरुवरो अवुगळन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -176,6 +201,11 @@ Listen now, O Yudhishthira of mighty arms, to those attributes which great Brahm
 I shall also, O prince of men, recite to thee those acts which persons conversant with old histories ascribe to Govinda.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्येंद्र! पुराणगळन्नु तिळिदिरुव जनरु गोविंदन कुरितु एनन्नु हेळवरो अदन्नु संपूर्णवागि हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यानि चाहुर्मनुष्येन्द्र ये पुराणविदो जनाः।  
@@ -195,6 +225,11 @@ I shall also, O prince of men, recite to thee those acts which persons conversan
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भूतात्मा महात्मा पुरुषोत्तमनु वायु, ज्योति, आप, आकाश मत्तु भूमिगळॆंब महाभूतगळन्नु सृष्टिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +254,13 @@ I shall also, O prince of men, recite to thee those acts which persons conversan
 <details><summary>Ganguli</summary>
 
 He is said to be the Soul of all creatures, the high-souled one, and the foremost of all beings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अ सर्वभूतेश्वर प्रभु महात्मा पुरुषोत्तमनु पृथ्वियन्नु सृष्टिसि नीरन्ने हासिगॆयन्नागि माडिकॊंडनु. [^bmr_12_200_200_1]
+
+[^bmr_12_200_200_1]: 205 सृष्ट्वा (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -249,6 +291,11 @@ He created (by his will) the five-fold elements, viz., Wind, Light, Water, Space
 After that great Being, O mighty-armed one, viz., Consciousness, had sprung, an exceedingly beautiful lotus, possessed of effulgence like the Sun's, grew out of the navel of the Supreme Being (floating on the waters).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ शुभ शयनदल्लि मलगिद्द सर्वतेजोमयनु सर्वभूतगळ अग्रज, सर्वभूतगळ आश्रय संकर्षणनन्नु मनस्सिनल्लिये स्मरिसिदनु ऎंदु केळिद्देवॆ. आ भूतात्मनु भूत-भविष्यत्तुगळन्नू धरिसिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वतेजोमयस्तस्मिन् शयानः पुरुषोत्तमः ।  
@@ -276,6 +323,11 @@ After that great Being, O mighty-armed one, viz., Consciousness, had sprung, an 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! आ महात्म संकर्षणन प्रादुर्भाववागलु अवन नाभियिंद भास्करन प्रभॆयिद्द दिव्य पद्मवु हुट्टकॊंडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -311,6 +363,11 @@ After that great Being, O mighty-armed one, viz., Consciousness, had sprung, an 
 Then, O son, the illustrious and divine Brahman, the Grandsire of all creatures, sprang into existence from that lotus, irradiating all the points of the horizon with his effulgence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! आ कमलदल्लि सर्वभूतपितामह भगवान् देव ब्रह्मनु दिक्कुगळॆल्लवन्नू बॆळगिसुत्ता प्रादुर्भविसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तत्र भगवान् देवः पुष्करे भ्राजयन् दिशः।  
@@ -336,6 +393,11 @@ Then, O son, the illustrious and divine Brahman, the Grandsire of all creatures,
 After the high-souled Grandsire had, O mighty-armed one, thus sprung from the primeval lotus, a great Asura of the name of Madhu, having no beginning, started into birth, springing from the attribute or Darkness (Tamas).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! अदरल्लि आ महात्मन प्रादुर्भावागलु तमस्सिनिंद असुरर पूर्वज मधु ऎंब हॆसरिन महासुरनु हुट्टिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्नपि महाबाहौ प्रादुर्भूते महात्मनि।  
@@ -355,6 +417,11 @@ After the high-souled Grandsire had, O mighty-armed one, thus sprung from the pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ उग्रकर्मि उग्रबुद्धिय मधुवन्नु पुरुषोत्तमनु कॊंदु ब्रह्मनिगॆ हितवन्नुंटुमाडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -381,6 +448,11 @@ After the high-souled Grandsire had, O mighty-armed one, thus sprung from the pr
 The foremost of all Beings, (viz., the Supreme Divinity), for benefiting Brahman, slew that fierce Asura of fierce deeds, engaged even then in the fierce act (of slaying the Grand-sire). From this slaughter, O son, (of the Asura named Madhu), all the gods and the Danavas and men came to call that foremost of all righteous persons by the name of Madhusudana (slayer of Madhu).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! अवन वधॆयिंदागि सर्वसात्वतर वृषभनन्नु देव-दानव-मानवरॆल्लरू मधुसूदन ऎंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तात वधात् सर्वे देवदानवमानवाः।  
@@ -404,6 +476,11 @@ The foremost of all Beings, (viz., the Supreme Divinity), for benefiting Brahman
 <details><summary>Ganguli</summary>
 
 After this, Brahman created, by a flat of his will, seven sons with Daksha completing the tale. They were Marichi, Atri, Angiras, Pulastya, Pulaha, Kratu, (and the already mentioned Daksha).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनादरो दक्षने मॊदलाद एळु पुत्ररन्नु मनस्सिनिंदले सृष्टिसिदनु: मरीचि, अत्रि, अंगिरस, पुलस्त्य, पुलह मत्तु क्रतु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -437,6 +514,11 @@ After this, Brahman created, by a flat of his will, seven sons with Daksha compl
 The eldest born, viz., Marichi, begat, by a fiat of his will, a son named Kasyapa, full of energy and the foremost of all persons conversant with Brahma. From his toe, Brahman had, even before the birth of Marichi, created a son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! मरीचियु तन्न हिरिय पुत्र ब्रह्मसत्तम कश्यपनन्नु तेजस्सिनिंद संकल्पमात्रदिंदले हुट्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मरीचिः कश्यपं तात पुत्रमग्रजमग्रजः।  
@@ -460,6 +542,11 @@ The eldest born, viz., Marichi, begat, by a fiat of his will, a son named Kasyap
 <details><summary>Ganguli</summary>
 
 That son, O chief of Bharata's race, was Daksha, the progenitor of creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मरीचिगिंतलू मॊदलु ब्रह्मनु अवन अण्णनन्नु तन्न अंगुष्ठदिंद सृष्टिसिद्दनु. भरतश्रेष्ठ! अवनु दक्ष ऎंब हॆसरिन प्रजापतियादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -487,6 +574,11 @@ That son, O chief of Bharata's race, was Daksha, the progenitor of creatures.
 Unto Daksha were first born three and ten daughters, O Bharata, the eldest of whom was called Diti.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! प्रजापति दक्षनिगॆ मॊदलु हदिमूरु कन्यॆयरु जनिसिदरु. अवरल्लि दितिये हिरियवळागिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पूर्वमजायन्त दश तिस्रश्च भारत।  
@@ -510,6 +602,11 @@ Unto Daksha were first born three and ten daughters, O Bharata, the eldest of wh
 <details><summary>Ganguli</summary>
 
 Marichi's son Kasyapa, O sire, who was conversant with all duties and their distinctions, who was of righteous deeds and great fame, became the husband of those thirteen daughters.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! सर्वधर्मविशेषगळन्नु तिळिदिद्द, पुण्यकीर्ति, महायशस्वी, मरीचिय मग कश्यपनु अवरॆल्लरिगॆ पतियादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -537,6 +634,11 @@ Marichi's son Kasyapa, O sire, who was conversant with all duties and their dist
 The highly-blessed Daksha (besides the three and ten already spoken of) next begat ten other daughters. The progenitor of creatures, viz., the righteous Daksha, bestowed these upon Dharma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर महाभाग प्रजापति दक्षनु अवरिगिंतलू किरियराद हत्तु कन्यॆयरन्नु हुट्टिसि अवरन्नु धर्मज्ञ धर्मनिगॆ कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पाद्य तु महाभागस्तासामवरजा दश।  
@@ -560,6 +662,11 @@ The highly-blessed Daksha (besides the three and ten already spoken of) next beg
 <details><summary>Ganguli</summary>
 
 Dharma became father of the Vasus, the Rudras of immeasurable energy, the Viswedevas, the Sadhyas, and the Maruts, O Bharata. Daksha next begat seven and twenty other younger daughters. The highly-blessed Soma became the husband of them all.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! धर्मनिगॆ वसुगळु, अमिततेजस्वी रुद्ररु, विश्वेदेवरु, साध्यरु मत्तु मरुत्तरु पुत्ररादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -589,6 +696,13 @@ Dharma became father of the Vasus, the Rudras of immeasurable energy, the Viswed
 The other wives of Kasyapa gave birth to Gandharvas, horses, birds, kine, Kimpurushas, fishes, and trees and plants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरिगू किरियराद इप्पत्तेळु अन्य कन्यॆयरन्नु दक्षनु पडॆदुकॊंडनु. महाभाग सोमनु अवरॆल्लरिगू पतियादनु.
+
+कश्यपन पत्नियरु गंधर्वरु, तुरगरु, आनॆगळु, गोवुगळु, किंपुरुषरु, मीनुगळु मत्तु औषधि-वनस्पतिगळिगू जन्मवित्तरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपराश्च यवीयस्यस्ताभ्योऽन्याः सप्तविंशतिः ।  
@@ -616,6 +730,11 @@ The other wives of Kasyapa gave birth to Gandharvas, horses, birds, kine, Kimpur
 Aditi gave birth to the Adityas. the foremost ones among the gods, and possessed of great strength. Amongst them Vishnu took birth in the form of a dwarf. Otherwise called Govinda, he became the foremost of them all. Through his prowess, the prosperity of the gods increased.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदितियु देवश्रेष्ठ महाबल आदित्यरन्नु हुट्टिसिदळु. अवळल्लिये गोविंद प्रभु विष्णुवु वामननागि हुट्टिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदित्यानदितिर्जज्ञे देवश्रेष्ठान् महाबलान् ।  
@@ -639,6 +758,11 @@ Aditi gave birth to the Adityas. the foremost ones among the gods, and possessed
 <details><summary>Ganguli</summary>
 
 The Danavas were vanquished.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन विक्रमदिंदले देवतॆगळ श्रीयु वृद्धिसिदळु. दानवरु मत्तु दैत्य-असुर प्रजॆगळु सोतरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -666,6 +790,11 @@ The Danavas were vanquished.
 The offspring of Diti were the Asuras. Danu gave birth to the Danavas having Viprachitti for their foremost. Diti gave birth to all the Asuras of great strength.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कश्यपन पत्नि दनुवु विप्रचित्तिये मॊदलाद दानवरन्नु हुट्टसिदळु. कश्यपन पत्नि दितियु महासत्त्वयुक्तराद महासुररॆल्लरन्नू हुट्टिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विप्रचित्तिप्रधानांश्च दानवानसृजद् दनुः ।  
@@ -689,6 +818,11 @@ The offspring of Diti were the Asuras. Danu gave birth to the Danavas having Vip
 <details><summary>Ganguli</summary>
 
 "The slayer of Madhu also created the Day and the Night, and the Season in their order, and the Morn and the Even. After reflection, he also created the clouds, and all the (other) immobile and mobile objects.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मधुसूदननु हगलु-रात्रिगळन्नू, ऋतुकालगळन्नू, पूर्वाह्ण-अपराह्णगळॆल्लवन्नू सृष्टिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -716,6 +850,13 @@ The offspring of Diti were the Asuras. Danu gave birth to the Danavas having Vip
 Possessed of abundant energy, he also created the Viswas and the earth with all things upon her.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ भूरितेजसनु बुद्धियिंद नीरन्नु सृष्टिसिदनु. हागॆये मेघगळु मत्तु स्थावरजंगमगळन्नु सृष्टिसिदनु. भूमियॊंदिगॆ विश्ववन्नु सृष्टिसिदनु. [^bmr_12_200_200_2]
+
+[^bmr_12_200_200_2]: प्रध्याय (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रध्याय सोऽसृजन्मेघांस्तथा स्थावरजङ्गमान् ।  
@@ -739,6 +880,11 @@ Possessed of abundant energy, he also created the Viswas and the earth with all 
 <details><summary>Ganguli</summary>
 
 Then the highly blessed and puissant Krishna, O Yudhishthira, once again created from his mouth a century of foremost Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! अनंतर महाबाहु प्रभू कृष्णनु तन्न मुखदिंद नूरु श्रेष्ठ ब्राह्मणरन्नु सृष्टिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -766,6 +912,11 @@ Then the highly blessed and puissant Krishna, O Yudhishthira, once again created
 From his two arms, he created a century of Kshatriyas, and from his thighs a century of Vaisyas. Then, O bull of Bharata's race, Kesava created from his two feet a century of Sudras. Possessed of great ascetic merit, the slayer of Madhu, having thus created the four orders of men, made Dhatri (Brahman) the lord and ruler of all created beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! केशवनु तन्न बाहुगळिंद नूरु क्षत्रियरन्नू, तॊडॆयिंद नूरु वैश्यरन्नू, मत्तु पादगळिंद नूरु शूद्ररन्नू सृष्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाहुभ्यां क्षत्रियशतं वैश्यानामूरुतः शतम्।  
@@ -791,6 +942,11 @@ From his two arms, he created a century of Kshatriyas, and from his thighs a cen
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नाल्कु वर्णदवरन्नू उत्पत्तिमाडि महायशस्वी प्रभुवु धातारनन्नु सर्वभूतगळिगू अध्यक्षनन्नागि माडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -892,6 +1048,13 @@ He then created Varuna the lord of waters and governor of all aquatic animals. T
 In those times, men lived as long as they chose to live, and were without any fear of Yama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग मनुष्यरु ऎल्लिय वरॆगॆ देहधारणॆमाडिकॊंडिरलु बयसुत्तिद्दरो अल्लियवरॆगॆ जीविसुत्तिद्दरु. अवरिगॆ यमन भयवे इरलिल्ल. [^bmr_12_200_200_3]
+
+[^bmr_12_200_200_3]: इदक्कॆ मॊदलु ई अधिक श्लोकगळिवॆ: वेदविद्याविधातारं ब्रह्मणाममितद्युतिम्।   भूतमातृगणाध्यक्षं विरूपाक्षं च सोऽसृजत्।।   शासितारं च पापानां पितॄणां समवर्तिनम्।   असजत्सर्वभूतात्मा निधिपं च धनेश्वरम्।।   यादसामसृजन्नाथं वरुणं च जलेश्वरम्।   वासवं सर्वदेवानामध्यक्षमकरोत्प्रभुः।।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावद्यावदभूच्छ्रद्धा देहं धारयितुं नृणाम्।  
@@ -915,6 +1078,11 @@ In those times, men lived as long as they chose to live, and were without any fe
 <details><summary>Ganguli</summary>
 
 Sexual congress, O chief of the Bharatas, was then not necessary for perpetuating the species. In those days offspring were begotten by flat of the will.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आग मैथुन धर्मवे इरलिल्ल. संकल्पमात्रदिंदले अवरिगॆ संतानोत्पत्तियागुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -942,6 +1110,13 @@ Sexual congress, O chief of the Bharatas, was then not necessary for perpetuatin
 In the age that followed, viz., Treta, children were begotten by touch alone. The people of that age even, O monarch, were above the necessity of sexual congress.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर त्रेतायुगद कालदल्लि स्पर्शमात्रदिंद मक्कळु हुट्टुत्तिद्दरु. जनाधिप! आगिन कालदवरल्लियू मैथुन धर्मवु इरलिल्ल. [^bmr_12_200_200_4]
+
+[^bmr_12_200_200_4]: संस्पर्शाज्जायते (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्त्रेतायुगे काले संस्पर्शाज्जायते प्रजा।  
@@ -967,6 +1142,11 @@ In the age that followed, viz., Treta, children were begotten by touch alone. Th
 It was in the next age, viz., Dwapara, that the practice of sexual congress originated, O king, to prevail among men. In the Kali age, O monarch, men have come to marry and live in pairs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! द्वापरदल्लि मैथुनदिंद मक्कळु हुट्टिदरु. हागॆये कलियुगदल्लि जनरु संतानोत्पत्तिगॆ मैथुनवन्ने आश्रयिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वापरे मैथुनो धर्मः प्रजानामभवन्नृप।  
@@ -986,6 +1166,13 @@ It was in the next age, viz., Dwapara, that the practice of sexual congress orig
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! अय्या! ई कृष्णने भूतपतियॆंदू अध्यक्षनॆंदू हेळुत्तारॆ. ईग नानु निरध्यक्षर कुरितू हेळुत्तेनॆ. [^bmr_12_200_200_5]
+
+[^bmr_12_200_200_5]: निरपेक्षांश्च (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1016,6 +1203,17 @@ It was in the next age, viz., Dwapara, that the practice of sexual congress orig
 "I have now told thee of the supreme Lord of all creatures. He is also called the Ruler of all and everything. I shall now, O son of Kunti, speak to thee about the sinful creatures of the earth. Listen to me. Those men, O king, are born in the southern region and are called Andrakas, Guhas, Pulindas, Savaras, Chuchukas, Madrakas. Those that are born in the northern region, I shall also mention.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दक्षिणापथदल्लिरुव ऎल्ल तलवरु, आंध्रकरु, उत्सरु, पुलिंदरु, शबररु, चूचुपरु मत्तु मंडपरु निरध्यक्षरु. [^bmr_12_200_200_6] [^bmr_12_200_200_7] [^bmr_12_200_200_8]
+
+[^bmr_12_200_200_6]: नरवरांध्रकाः (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_12_200_200_7]: गुहाः (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_12_200_200_8]: शबराश्चूचुका मद्रकैः सह।।   (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दक्षिणापथजन्मानः सर्वे नरवरान्ध्रकाः ।  
@@ -1040,6 +1238,11 @@ It was in the next age, viz., Dwapara, that the practice of sexual congress orig
 <details><summary>Ganguli</summary>
 
 They are Yamas, Kamvojas, Gandharas, Kiratas and Barbaras. All of them, O sire, are sinful, and move on this Earth, characterised by practices similar to those of Chandalas and ravens and vultures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तरापथदल्लि हुट्टिद निरध्यक्षर कुरितु हेळुत्तेनॆ. यौनरु, कांबोजरु, गांधाररु, किरातरु मत्तु बर्बररु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1074,6 +1277,11 @@ They are Yamas, Kamvojas, Gandharas, Kiratas and Barbaras. All of them, O sire, 
 In the Krita age, O sire, they were nowhere on earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! नराधिप! ई पापकृतरु भूमियल्लि संचरिसुत्तारॆ. इवरु नायिय मांसवन्नु तिन्नुत्तारॆ. कागॆ-हद्दुगळ धर्मवन्नु आचरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वपाकबलगृध्राणां सधर्माणो नराधिप ॥ ४४ ॥  
@@ -1106,6 +1314,15 @@ In the Krita age, O sire, they were nowhere on earth.
 It is from the Treta that they have had their origin and began to multiply, O chief of Bharata's race. When the terrible period came, joining Treta and the Dwapara, the Kshatriyas, approaching one another, engaged themselves in battle. [^g12_12_207_4_n1]
 
 [^g12_12_207_4_n1]: Nirapekshan is explained by Nilakantha as nirayameva ikshante tan, i.e., those who have their gaze directed towards hell alone. The Burdwan translator takes it as indicative of houseless or nomadic habits, upon what authority, it is not plain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! भरतर्षभ! कृतयुगदल्लि इवरु भूमियल्लि संचरिसुत्तिरुवुदिल्ल. त्रेतायुगदिंद ई जनर वृद्धियागुत्तदॆ. [^bmr_12_200_200_9]
+
+[^bmr_12_200_200_9]: वर्धंते (गीता प्रॆस्).
+
+आ युगांतिक महाघोर संध्याकालदल्लि इतरेतररॊडनॆ युद्धमाडलु राजरु सज्जागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1551,6 +1768,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 That observer of all the worlds, viz., the celestial Rishi Narada, has said that Krishna is the Supreme God.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुश्रेष्ठ! हीगॆ ऎल्लवू महात्म केशवनिंद हुट्टिकॊंडितु. सर्वलोकगळन्नू नोडबल्ल देवर्षि नारदनु ई देवन कुरितु हेळिदनु. [^bmr_12_200_200_10]
+
+[^bmr_12_200_200_10]: इदक्कॆ मॊदलु ई अधिक श्लोकगळिवॆ: तपःस्वरूपो महादेवः कृष्णो देवकिनंदनः।   तस्य प्रसादाद्दुःखस्य नाशं प्राप्स्यसि मानद।।   एकः कर्ता स कृष्णश्च ज्ञानिनां परमा गतिः।   इदमाश्रित्य देवेंद्रो देवा रुद्रास्तथाश्विनौ।   स्वे स्वे पदे विविशिरे भुक्तिमुक्तिविदो जनाः।।   श्रूयतामस्य सद्भावः सम्यग्ज्ञानं यथा तव।   भूतानामंतरात्मासौ स नित्यपदसंवृतः।।   पुरा देवरृषिः श्रीमान्नारदः परमार्थवान्।   चचार पृथिवीं कृत्सां तीर्थान्यनुचरन् प्रभुः।।   हिमवत्पादमाश्रित्य विचार्य च पुनः पुनः।   स ददर्श हृदं तत्र पद्मोत्पलसमाकुलम्।।   ततः स्नात्वा महातेजा वाग्यतो नियतेंद्रियः।   तुष्टाव पुरुषव्याघ्रो जिज्ञासुश्च तदद्भुतम्।।   ततो वर्षशते पूर्णे भगवान्लोकभावनः।   प्रादुश्चकार विश्वात्मा ऋषेः परमसौहृदात्।।   तमागतं जगन्नाथं सर्वकारणकारणम्।   अखिलामरमौल्यंगरुक्मारुणपदद्वयम्।।   वैनतेयपदस्पर्शकिणशोभितजानुकम्।   पीतांबरलसत्कांचीदामबद्धकटितटम्।।   श्रीवत्सवक्षसं चारुमणिकौस्तुभकंधरम्।   मंदस्मितमुखांभोजं जलदायतलोचनम्।।   नम्रचापानुकरणनम्रभ्रूयुगशोभितम्।   नानारत्नमणिवज्रस्पुरन्मकरकुंडलम्।।   इंद्रनीलनिभाभं तं केयूरमुकुटोज्ज्वलम्।   देवैरिंद्रपुरोगैश्च ऋषिसंघैरभष्टुतम्।।   नारदो जयशब्देन ववंदे शिरसा हरिम्।   ततः स भगवान् श्रीमान्मेघगंभीरया गिरः।।   प्राहेशः सर्वभूतनां नारदं पतितं क्षितौ।   श्री भगवानुवाच।   भद्रमस्तु ऋषे तुभ्यं वरं वरय सुव्रत।   यत्ते मनसि सुव्यक्तमस्ति च प्रददम तत्।।   भीष्म उवाच।   स चेमं जयशब्देन प्रसीदेत्यातुरो मुनिः।   प्रोवाच हृदि संरूढं शंखचक्रगधाधरम्।।   विवक्षितं जगन्नाथ मया ज्ञातं त्वयाच्युत।   तत्प्रसीद हृषीकेश श्रोतुमिच्छामि तद्धरे।।   ततः स्मयन् महाविष्णुरभ्यभाषत नारदम्।   निर्द्वंद्वा निरहंकाराः शुचयः शुद्धलोचनाः।।   ते मां पश्यंति सततं तान् पृच्छ यदिहेच्छसि।   यो योगिनो महाप्राज्ञा मदंशा ये व्यवस्थिताः।   तेषां प्रसादं देवर्षे मत्प्रसादमवैहि तत्।।   इत्युक्त्वा स जगामाथ भगवान् भूतभावनः।   तस्माद् व्रज हृषीकेशं कृष्णं देवकिनंदनम्।।   एतमाराध्य गोविंदं गता मुक्तिं महर्षयः।   एष कर्ता विकर्ता च सर्वकारणकारणम्।।   मयाप्येतच्छृतं राजन् नारदात्तु निबोध तत्।   स्वयमेव समाचष्ट नारदो भगवान्मुनिः।।   समस्तसंसारविघातकारणम्।   भजंति ये विष्णुमन्यमानसाः।   ते यांति सायुज्यमतीव दुर्लभम् इतीव नित्यं हृदि वर्णयंति।।   (दक्षिणात्य पाठदल्लिरुवंतॆ, गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवं देवर्षिराचष्ट नारदः सर्वलोकदृक् ॥ ४७ ॥
@@ -1581,6 +1805,11 @@ That observer of all the worlds, viz., the celestial Rishi Narada, has said that
 Even Narada, O king, admits the supremacy of Krishna and his eternity, O mighty-armed chief of Bharata's race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! महाबाहो! भरतर्षभ! नारदनादरो कृष्णनन्नु परमात्मनॆंदू शाश्वतनॆंदू तिळिदिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदोऽप्यथ कृष्णस्य परं मेने नराधिप।  
@@ -1606,6 +1835,11 @@ Even Narada, O king, admits the supremacy of Krishna and his eternity, O mighty-
 Thus, O mighty-armed one, is Kesava of unvanquishable prowess. That lotus-eyed one, is not a mere man. He is inconceivable.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहु सत्यविक्रमि केशवनु हीगॆ अचिंत्य पुंडरीकाक्षनु. इवनु केवल मनुष्यनल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेष महाबाहुः केशवः सत्यविक्रमः।  
@@ -1615,6 +1849,11 @@ Thus, O mighty-armed one, is Kesava of unvanquishable prowess. That lotus-eyed o
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिर! इस प्रकार ये सत्यपराक्रमी कमलनयन महाबाहु केशव अचिन्त्य परमेश्वर हैं। इन्हें केवल मनुष्य नहीं मानना चाहिये॥४९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि सर्वभूतोत्पत्तिकथन ऎन्नुव इन्नूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

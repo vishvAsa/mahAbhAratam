@@ -14,6 +14,11 @@ title_full = "302 सूर्य-कर्ण-संवाद, सूर्य�
 
 सूर्य-कर्ण-संवाद, सूर्यकी आज्ञाके अनुसार कर्णका इन्द्रसे शक्ति लेकर ही उन्हें कुण्डल और कवच देनेका निश्चय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सूर्यनु तन्न आराद्य देवनॆंदू, ई विषयदल्लि तन्नन्नु तडॆयबारदॆंदू कर्णनु हेळिकॊळ्ळुवुदु (1-9). कुंडलगळिगॆ बदलागि अमोघ शक्तियन्नादरू इंद्रनिंद पडॆ ऎंदु सूर्यनु कर्णनिगॆ सलहॆ माडि अंतर्धाननादुदु; कर्णनु इंद्रन निरीक्षॆयल्लिद्दुदु (10-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "302 सूर्य-कर्ण-संवाद, सूर्य�
 <details><summary>Ganguli</summary>
 
 "Karna said, 'As thou, O lord of splendour, knowest me for thy worshipper, so also thou knowest that there is nothing which I cannot give away in charity, O thou of fiery rays!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “भगवान् गोपते! परमतिग्मांशो! निन्न मेलिद्दष्टु भक्तियु ननगॆ बेरॆ याव देवन मेलू इल्ल ऎन्नुवुदु निनगॆ चॆन्नागि तिळिदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _कर्णने कहा—_ सूर्यदेव! मैं आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गोपते! सदा निन्न मेलॆ इरुवष्टु भक्तियु ननगॆ बेरॆ यारल्लियू इल्ल – नन्न पत्निय मेलिल्ल, नन्न पुत्रन मेलिल्ल, नन्न मेलॆयू इल्ल मत्तु सुहृदयर मेलू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे दारा न मे पुत्रा न चात्मा सुहृदो न च।  
@@ -95,6 +110,11 @@ _कर्णने कहा—_ सूर्यदेव! मैं आपक�
 Neither my wives, nor my sons, nor my own self, nor my friends, are so dear to me as thou, on account of the veneration I feel for thee, O lord of splendour! Thou knowest, O maker of light, that high-souled persons bear a loving regard for their dear worshippers. Karna revereth me and is dear to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भास्कर! महात्मरु तम्म भक्तर इष्टगळन्नु पूरैसुत्तारॆ मत्तु भक्तिगॆ मॆच्चि माडुत्तारॆ ऎंदु निनगॆ तिळिदे इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इष्टानां च महात्मानो भक्तानां च न संशयः।  
@@ -118,6 +138,11 @@ Neither my wives, nor my sons, nor my own self, nor my friends, are so dear to m
 <details><summary>Ganguli</summary>
 
 He knoweth no other deity in heaven,--thinking this thou hast, O lord, said unto me what is for my benefit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन्! कर्णनु दिवियल्लि बेरॆ याव देवतॆयद्दू अल्लदे नन्न इष्टभक्त ऎंतु अरित नीनु नन्न हितदल्लिये मातनाडिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -145,6 +170,11 @@ He knoweth no other deity in heaven,--thinking this thou hast, O lord, said unto
 Yet, O thou of bright rays, again do I beseech thee with bended head, again do I place myself in thy hands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मत्तॊम्मॆ नानु निनगॆ शिरसावहिसि पुनः पुनः केळिकॊळ्ळुत्तेनॆ - नन्न उत्तरवु ऒंदे. तिंग्मांशु! नन्नन्नु नीनु क्षमिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयश्च शिरसा याचे प्रसाद्य च पुनः पुनः।  
@@ -169,6 +199,11 @@ Yet, O thou of bright rays, again do I beseech thee with bended head, again do I
 <details><summary>Ganguli</summary>
 
 I will repeat the answer I have already given. It behoveth thee to forgive me! Death itself is not fraught with such terrors for me as untruth! As regards especially the Brahmanas, again, I do not hesitate to yield up my life even for them!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु सुळ्ळिगॆ हॆदरुवष्टु मृत्युविगॆ हॆदरुवुदिल्ल. विशेषवागि द्विजरिगॆ, सर्वदा सत्यवंतरिगॆ ऎल्लवन्नू कॊडलु, जीववन्नू कूड कॊडलु, नानु सिद्धनागिद्देनॆ. अदरल्लि विचारमाडुवुदेनू इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -202,6 +237,11 @@ I will repeat the answer I have already given. It behoveth thee to forgive me! D
 <details><summary>Ganguli</summary>
 
 And, O divine one, respecting what thou hast said unto me of Phalguna, the son of Pandu, let thy grief born of thy anxiety of heart, O lord of splendour, be dispelled touching him and myself; for I shall surely conquer Arjuna in battle!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देव! भास्कर! इन्नु पांडव फल्गुनन कुरितु नीनु हेळिद विषय - इदर बग्गॆ नीनु दुःख संतापवन्नु पडॆयुवुदु बेड. अर्जुननन्नु नानु रणदल्लि गॆल्लुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -243,6 +283,11 @@ And, O divine one, respecting what thou hast said unto me of Phalguna, the son o
 Thou knowest, O deity, that I have great strength of weapons obtained from Jamadagnya and the high-souled Drona.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देव! नानु जामदग्नियिंद पडॆद मत्तु महात्म द्रोणनिंद पडॆद महा अस्त्रबलवन्नु हॊंदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तवापि विदितं देव ममाप्यस्त्रबलं महत्।  
@@ -268,6 +313,11 @@ Thou knowest, O deity, that I have great strength of weapons obtained from Jamad
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुरश्रेष्ठ! वज्रियु नन्न ई जीववन्नु बेडि बंदरू अवनिगॆ कॊडुत्तेनॆ ऎन्नुव नन्न ई व्रतक्कॆ अनुमतिय्न नीडु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -308,6 +358,11 @@ Permit me now, O foremost of celestials, to observe my vow, so that unto him of 
 "Surya said, 'If O son, thou givest away thy ear-rings to the wielder of the thunder-bolt, O thou of mighty strength, thou shouldst also, for the purpose of securing victory, speak unto him, saying,--O thou of a hundred sacrifices, I shall give thee ear-rings under a condition.--Furnished with the ear-rings, thou art certainly incapable of being slain by any being.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूर्यनु हेळिदनु: “मगू! महाबल! ऒंदु वेळॆ वज्रनिगॆ शुभ कुंडलगळन्नु कॊडलु बयसुवॆयादरॆ नीनु अवनिंद विजयवन्नु केळिको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि तात ददास्येते वज्रिणे कुण्डले शुभे।  
@@ -340,6 +395,13 @@ _सूर्य बोले—_ तात! यदि तुम इन्द्
 <details><summary>Ganguli</summary>
 
 Therefore, it is, O son, that desirous of beholding thee slain in battle by Arjuna, the destroyer of the Danavas desireth to deprive thee of thy ear-rings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ कुंडलगळन्नु नीनु शतक्रतुविगॆ व्रतद कारणदिंद नीडुत्तीयॆ. आदरॆ ई कुंडलगळिंद कूडिद्द नीनु भूतगळिंद अवध्यनागिद्दीयॆ.
+
+वत्स! युद्धदल्लि अर्जुननिंद निन्न विनाशवन्नु बयसिये दानवसूदननु निन्न कुंडलगळन्नु अपहरिसलु बयसुत्तिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -376,6 +438,11 @@ Therefore, it is, O son, that desirous of beholding thee slain in battle by Arju
 Repeatedly adoring with truthful words that lord of the celestials, viz., Purandara armed with weapons incapable of being frustrated, do thou also beseech him, saying, 'Give me an infallible dart capable of slaying all foes, and I will, O thousand-eyed deity, give the ear-rings with the excellent coat of mail!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु आ पुरंदरनन्नु प्रीतिय मातुगळिंद आराधिसि पुनः पुनः आ पुरंदर देवेश अमोघार्तनल्लि केळिकॊळ्ळबेकु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वमप्येनमाराध्य सूनृताभिः पुनः पुनः।  
@@ -395,6 +462,11 @@ Repeatedly adoring with truthful words that lord of the celestials, viz., Purand
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ननगॆ अमित्ररन्नु नाशपडिसुव अमोघ शक्तियन्नु कॊडु! आग सहस्राक्ष! निनगॆ नन्न उत्तम कुंडलगळन्नू कवचवन्नू कॊडुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -427,6 +499,11 @@ Repeatedly adoring with truthful words that lord of the celestials, viz., Purand
 On this condition shouldst thou give the ear-rings unto Sakra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे नियमदंतॆ नीनु शक्रनिगॆ कुंडलगळन्नु कॊडु. इदरिंद कर्ण! नीनु रण संग्रामदल्लि रिपुगळन्नु संहरिसबल्लॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येव नियमेन त्वं दद्याः शक्राय कुण्डले।  
@@ -453,6 +530,11 @@ On this condition shouldst thou give the ear-rings unto Sakra.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! देवराजन शक्तियु नूरारु सहस्रारु संख्यॆगळल्लि शत्रुगळन्नु कॊंदे निन्न कैसेरुवुदु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहत्वा हि महाबाहो शत्रूनेति करं पुनः।  
@@ -476,6 +558,11 @@ On this condition shouldst thou give the ear-rings unto Sakra.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई रीति हेळिद सहस्रांशवु तक्षणवे अंतर्धाननादनु. अनंतर जपद अंत्यदल्लि कर्णनु सूर्यनिगॆ स्वप्नवन्नु निवेदिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -541,6 +628,11 @@ Vaisampayana continued, "Having said this, the thousand-rayed deity suddenly van
 And Vrisha related unto him the vision he had seen, and all that had passed between them in the night.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रात्रियल्लि कंडंतॆ, तिळिदंतॆ मत्तु हेळिदंतॆ ऎल्लवन्नू संपूर्णवागि अवनिगॆ वृषसेननु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सूर्याय जप्यान्ते कर्णः स्वप्नं न्यवेदयत् ॥ १८ ॥  
@@ -586,6 +678,11 @@ And Vrisha related unto him the vision he had seen, and all that had passed betw
 Thereupon, having heard everything, that enemy of Swarbhanu, that lord, the resplendent and divine Surya, said unto him with a smile, 'It is even so!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु केळिद भगवान् देव भानु स्वर्भानुसूदन सूर्यनु नगुत्ता “हागॆये आगलि!” ऎंदु कर्णनिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा भगवान् देवो भानुः स्वर्भानुसूदनः।  
@@ -616,6 +713,11 @@ Thereupon, having heard everything, that enemy of Swarbhanu, that lord, the resp
 Then Radha's son, that slayer of hostile heroes, knowing all about the matter, and desirous of obtaining the dart, remained in expectation of Vasava."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अदु हागॆये आगुत्तदॆयॆंदु तिळिद राधेय परवीरहनु शक्तियन्ने बयसि वासवन बरवन्नु कायुत्तिद्दनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तत्त्वमिति ज्ञात्वा राधेयः परवीरहा।  
@@ -625,6 +727,11 @@ Then Radha's son, that slayer of hostile heroes, knowing all about the matter, a
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब शत्रुओंका संहार करनेवाला राधानन्दन कर्ण उस स्वप्नकी घटनाको यथार्थ जानकर शक्ति प्राप्त करनेकी ही अभिलाषा ले इन्द्रकी प्रतीक्षा करने लगा॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि कुंडलाहरण पर्वदल्लि सूर्यकर्णसंवाददल्लि इन्नूराऎंभत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

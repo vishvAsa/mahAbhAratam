@@ -14,6 +14,11 @@ title_full = "060 वर्ण-धर्मका वर्णन"
 
 वर्ण-धर्मका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वर्णाश्रमधर्मकथन (1-).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "060 वर्ण-धर्मका वर्णन"
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "After this, Yudhishthira, saluted his grandsire, viz. the son of Ganga, and with joined hands and concentrated attention, once more asked him, saying, 'What are the general duties of the four orders of men, and what the special duties of each order?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर युधिष्ठिरनु पितामह गांगेयनिगॆ कैमुगिदु तलॆबागि नमस्करिसि पुनः प्रश्निसिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 What mode of life should be adopted by which order? What duties are especially called the duties of kings? By what means does a kingdom grow, and what are those means by which the king himself grows?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“सर्ववर्णदवरिगू इरुव धर्मव्यावुदु? चातुर्वर्ण्यद प्रतियॊंदु वर्णदवरिगू इरुव धर्मव्यावुदु? ई नाल्कू वर्णदवरल्लि नाल्कु आश्रमगळ धर्मगळ्यावुवु? राजधर्मगळु यावुवु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 के धर्माः सर्ववर्णानां चातुर्वर्ण्यस्य के पृथक्।  
@@ -94,6 +109,11 @@ What mode of life should be adopted by which order? What duties are especially c
 How also, O bull of Bharata's race, do the citizens and the servants of the king grow? What sorts of treasuries, punishments, forts, allies, counsellors, priests, and preceptors, should a king avoid? Whom should the king trust in what kinds of distress and danger?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! यावुदरिंद राष्ट्रवु वृद्धियागुत्तदॆ? यावुदरिंद राजनु अभिवृद्धिगॊळ्ळुत्तानॆ? यावुदरिंद पौररू सेवकरू अभिवृद्धिहॊंदुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केन वै वर्धते राष्ट्रं राजा केन विवर्धते।  
@@ -113,6 +133,11 @@ How also, O bull of Bharata's race, do the citizens and the servants of the king
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनादवनु याव रीतिय कोशाधिकारिगळन्नू, दंडाधिकारिगळन्नू, रक्षणाधिकारिगळन्नू, सहायकरन्नू, मंत्रिगळन्नू, ऋत्विकरन्नू, पुरोहितरन्नू, आचार्यरन्नू वर्जिसबेकु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -141,6 +166,11 @@ From what evils should the king guard himself firmly? Tell me all this, O grands
 [^g12_12_60_1_n1]: The difference between a Ritwija and a Purohita is that the former is engaged on special occasions, while the services of the latter are permanent and constant.
 
 "Bhishma said, 'I bow down to Dharma who is great, and to Krishna who is Brahma. Having bowed down also unto the Brahmanas (assembled here), I shall discourse on duties that are eternal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+एनादरू आपत्तु बंदॊदगिदरॆ राजनादवनु यार मेलॆ विश्वासवन्निडबेकु? यारिंद तन्न दृढ रक्षणॆयन्नु माडिकॊळ्ळबेकु? अदन्नु ननगॆ हेळु पितामह!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -179,6 +209,11 @@ From what evils should the king guard himself firmly? Tell me all this, O grands
 The suppression of wrath, truthfulness of speech, justice, forgiveness, begetting children upon one's own wedded wives, purity of conduct, avoidance of quarrel, simplicity, and maintenance of dependants, these nine duties belong to all the four orders (equally). Those duties, however, which belong exclusively to Brahmanas, I shall now tell thee. Self-restraint, O king, has been declared to be the first duty of Brahmanas. Study of the Vedas, and patience in undergoing austerities, (are also their other duties). By practising these two, all their acts are accomplished. If while engaged in the observance of his own duties, without doing any improper act, wealth comes to a peaceful Brahmana possessed of knowledge, he should then marry and seek to beget children and should also practise charity and perform sacrifices. It has been declared by the wise that wealth thus obtained should be enjoyed by distributing it (among deserving persons and relatives). By his study of the Vedas all the pious acts (laid down for the Brahmana) are accomplished. Whether he does or does not achieve anything else, if he devotes himself to the study of the Vedas, he becomes (by that) known as a Brahmana or the friend of all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “महात्म धर्मनिगॆ नमस्कार! विश्वद सृष्टिगॆ कारणनाद कृष्णनिगॆ नमस्कार! ब्राह्मणरिगॆ नमस्करिसि शाश्वत धर्मगळ कुरितु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नमो धर्माय महते नमः कृष्णाय वेधसे।  
@@ -200,6 +235,11 @@ _भीष्मजीने कहा—_ महान् धर्मको �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+क्रोधितनागदिरुवुदु, सत्यवचन, ऎल्लवन्नू हंचिकॊळ्ळुवुदु, क्षमॆ, तन्नदे पत्नियल्लि मक्कळन्नु पडॆयुवुदु, शुचियागिरुवुदु, द्रोहवॆसगदिरुवुदु, सरळतॆ, तन्नन्ने अवलंबिसिरुववर पालन-पोषणॆ माडुवुदु – इवुगळे सर्ववर्णदवरिगू इरुव धर्म. इन्नु नानु केवल ब्राह्मण वर्णक्कॆ संबंधिसिद धर्मद कुरितु हेळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -227,6 +267,11 @@ _भीष्मजीने कहा—_ महान् धर्मको �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! इंद्रिय निग्रहवे ब्राह्मणर पुरातन धर्मवॆंदु हेळुत्तारॆ. स्वयं ताने अध्ययन माडुवुदु मत्तु इतररिगॆ अध्यापन माडुवुदु इवुगळिंद अवन कर्मगळॆल्ल पूरैसिदंतागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -261,6 +306,11 @@ _भीष्मजीने कहा—_ महान् धर्मको �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्व-वर्णोक्तवाद स्वाध्याय-अध्यापनगळल्लिये निरतनागिरुव, माडदिरुवंथह कर्मगळन्नु माडदे शांतनागि, प्रज्ञान मत्तु तृप्तियिंदिद्द ब्राह्मणनु ऒंदु वेळॆ संपत्तन्नेनादरू पडॆदुकॊंडरॆ अवनु मदुवॆमाडिकॊंडु संतानवन्नु पडॆयबेकु. दानमाडबेकु. यज्ञमाडबेकु. तानागिये बंद संपत्तन्नु बंधु-बांधवरल्लि हंचिकॊंडु भोगिसबेकु. इदु ब्राह्मणर धर्मवॆंदु सत्पुरुषरु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं चेद् द्विजमुपागच्छेद् वर्तमानं स्वकर्मणि।  
@@ -287,6 +337,11 @@ _भीष्मजीने कहा—_ महान् धर्मको �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु बेरॆ कर्मगळन्नु माडलि अथवा माडदिरलि – ब्राह्मणनु स्वाध्यायदिंदले कृतकृत्यतॆयन्नु हॊंदुत्तानॆ. ऎल्लरॊडनॆयू मैत्रियिंद इरुवुदरिंद ब्राह्मणनन्नु “मैत्र” ऎंदू करॆयुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -321,6 +376,11 @@ I shall also tell thee, O Bharata, what the duties are of a Kshatriya.
 A Kshatriya, O king, should give but not beg, should himself perform sacrifices but not officiate as a priest in the sacrifices of others. He should never teach (the Vedas) but study (them with a Brahmana preceptor). He should protect the people. Always exerting himself for the destruction of robbers and wicked people, he should put forth his prowess in battle. Those among Kshatriya rulers who perform great sacrifices, who are possessed of a knowledge of the Vedas, and who gain victories in battle, become foremost of those that acquire many blessed regions hereafter by their merit. Persons conversant with the old scriptures do not applaud that Kshatriya who returns unwounded from battle. This has been declared to be the conduct of a wretched Kshatriya. There is no higher duty for him than the suppression of robbers. Gifts, study, and sacrifices, bring prosperity to kings. Therefore, a king who desires to acquire religious merit should engage in battle. Establishing all his subjects in the observance of their respective duties, it king should cause all of them to do everything according to the dictates of righteousness. Whether he does or does not do any other act, if only he protects his subjects, he is regarded to accomplish all religious acts and is called a Kshatriya and the foremost of men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ईग निनगॆ क्षत्रियन धर्मवन्नु हेळुत्तेनॆ. राजनादवनु दाननीडबेके हॊरतु दानवन्नु केळबारदु. यागमाडबेके हॊरतु यागमाडिसबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियस्यापि यो धर्मस्तं ते वक्ष्यामि भारत।  
@@ -340,6 +400,11 @@ A Kshatriya, O king, should give but not beg, should himself perform sacrifices 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अध्ययन माडबेके हॊरतु इतररिगॆ हेळिकॊडबारदु. प्रजॆगळन्नु परिपालिसबेकु. प्रजॆगळन्नु पीडिसुववर वधॆयल्लिये नित्यवू निरतनागिरबेकु. रणदल्लि पराक्रमदिंद युद्धमाडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -366,6 +431,11 @@ A Kshatriya, O king, should give but not beg, should himself perform sacrifices 
 I shall now tell thee, O Yudhishthira, what the eternal duties of the Vaisya are. A Vaisya should make gifts, study the Vedas, perform sacrifices, and acquire wealth by fair means.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रतुगळन्नु माडिरुव, वेद-शास्त्रगळन्नु तिळिदुकॊंडिरुव भूमिपरन्नु युद्धदल्लि सोलिसुव क्षत्रियने पुण्यलोकगळन्नु जयिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये तु क्रतुभिरीजानाः श्रुतवन्तश्च भूमिपाः।  
@@ -389,6 +459,11 @@ I shall now tell thee, O Yudhishthira, what the eternal duties of the Vaisya are
 <details><summary>Ganguli</summary>
 
 With proper attention he should also protect and rear all (domestic) animals as a sire protecting his sons. Anything else that he will do will be regarded as improper for him. By protecting the (domestic) animals, he would obtain great happiness. The Creator, having created the (domestic) animals, bestowed their care upon the Vaisya. Upon the Brahmana and the Kshatriya he conferred (the care of) all creatures. I shall tell thee what the Vaisya's profession is and how he is to earn the means of his sustenance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शरीरदल्लि याव गायवू आगदे समरदिंद हिंदिरुगिद क्षत्रियन आ कर्मवन्नु विध्वांसरु प्रशंसिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -424,6 +499,13 @@ With proper attention he should also protect and rear all (domestic) animals as 
 If he keeps (for others) six kine, he may take the milk of one cow as his remuneration; and if he keeps (for others) a hundred kine, he may take a single pair as such fee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वधिसुवुदे क्षत्रबंधुगळ प्रधान धर्मवॆंदु हेळुत्तारॆ. दस्युगळन्नु नियंत्रिसुवुदक्किंत हॆच्चिन कर्तव्यवु अवरिगिल्ल.
+
+दान, अध्ययन, यज्ञ, योग इवु क्षत्रियरिगॆ ऒळ्ळॆयदॆंदु विधितवागिवॆ. आदरॆ धर्मदिंदिरुव राजनु विशेषवागि युद्धशीलनागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं हि क्षत्रबन्धूनां मार्गमाहुः प्रधानतः।  
@@ -454,6 +536,11 @@ If he keeps (for others) six kine, he may take the milk of one cow as his remune
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महीपतियु प्रजॆगळॆल्लरन्नू अवरवर धर्मदल्लि नॆलॆसिरुवंतॆ माडि शांतिगागि सर्वकृत्यगळन्नू धर्मानुसारवागिये माडुत्तिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वेषु धर्मेष्ववस्थाप्य प्रजाः सर्वा महीपतिः।  
@@ -473,6 +560,11 @@ If he keeps (for others) six kine, he may take the milk of one cow as his remune
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बेरॆ एनन्नु माडलि अथवा माडदिरलि, नृपतियु प्रजापालनॆयिंदले नृपतियु कृतकृत्यनागुत्तानॆ. इंद्रनंतॆ बलवे प्रधानवागिरुवुदरिंद राजनन्नु “ऐंद्र” ऎंदू करॆयुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -494,6 +586,11 @@ If he keeps (for others) six kine, he may take the milk of one cow as his remune
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ईग नानु निनगॆ वैश्यन धर्मवन्नु हेळुत्तेनॆ. दान, अध्ययन, यज्ञ, शौच मत्तु धनसंचय इवु वैश्यन धर्मगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैश्यस्यापि हि यो धर्मस्तं ते वक्ष्यामि शाश्वतम्।  
@@ -513,6 +610,11 @@ If he keeps (for others) six kine, he may take the milk of one cow as his remune
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैश्यनु तंदॆयंतॆ सर्वपशुगळन्नू पालिसबेकु. पशुपालनॆयन्नु बिट्टु बेरॆ याव कॆलसगळन्नु माडिदरू वैश्यनिगॆ अदु विकर्मवे आगुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -554,6 +656,11 @@ If he keeps (for others) six kine, he may take the milk of one cow as his remune
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजापतियु वैश्यनिगॆंदे पशुगळन्नु सृष्टिसिदनु. ब्राह्मणरिगॆ मत्तु राजरिगॆ ऎल्ल प्रजॆगळ पालनॆय जवाब्धारियन्नू कॊट्टिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणाय च राज्ञे च सर्वाः परिददे प्रजाः।  
@@ -577,6 +684,11 @@ If he keeps (for others) six kine, he may take the milk of one cow as his remune
 <details><summary>Ganguli</summary>
 
 If he trades with other's wealth, he may take a seventh part of the profits (as his share). A seventh also is his share in the profits arising from the trade in horns, but he should take a sixteenth if the trade be in hoofs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैश्यनागि उपजीवनमाडुववन वृत्तिय कुरितु हेळुत्तेनॆ. अवनु आरु हसुगळन्नु साकुत्तिद्दरॆ अवुगळल्लि ऒंदु हसुविन हालन्नु मात्र तानु सेविसबेकु. नूरु हसुगळन्नु साकुत्तिद्दरॆ, अवुगळल्लि ऒंदु जोडिय हालन्नु मात्र सेविसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -615,6 +727,11 @@ If he trades with other's wealth, he may take a seventh part of the profits (as 
 If he engages in cultivation with seeds supplied by others, he may take a seventh part of the yield. This should be his annual remuneration. A Vaisya should never desire that he should not tend cattle. If a Vaisya desires to tend cattle, no one else should be employed in that task.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तीरिकॊंड हसुगळ कॊंबुगळ माराटदिंद बरुव मौल्यद एळनॆय ऒंदु भागवन्नु मत्तु गॊरसुगळ माराटदिंद बरुव मौल्यद हदिनारने ऒंदु भागवन्नु तनगागि इट्टुकॊळ्ळबहुदु. वैश्यनु बॆळॆद आहारधान्यगळल्लि हदिनारने ऒंदु भागवन्नु मात्र तन्न वार्षिक भत्यवन्नागि इट्टुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सस्यानां सर्वबीजानामेषा सांवत्सरी भृतिः।  
@@ -645,6 +762,11 @@ If he engages in cultivation with seeds supplied by others, he may take a sevent
 I should tell thee, O Bharata, what the duties of a Sudra are.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पशुगळन्नु नानु रक्षिसुवुदिल्ल ऎंदु वैश्यनु ऎंदू आशिसबारदु. तानु रक्षिसलु साध्यवागुव वरॆगॆ इन्नॊब्बरिगॆ अवुगळ रक्षणॆय जवाब्धारियन्नु कॊडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैश्ये चेच्छति नान्येन रक्षितव्याः कथंचन।  
@@ -668,6 +790,11 @@ I should tell thee, O Bharata, what the duties of a Sudra are.
 <details><summary>Ganguli</summary>
 
 The Creator intended the Sudra to become the servant of the other three orders. For this, the service of the three other classes is the duty of Sudra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! ईग नानु निनगॆ शूद्रन धर्मवन्नु हेळुत्तेनॆ. प्रजापतियु शूद्रनन्नु इतर वर्णगळ दासनन्नागिये सृष्टिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -703,6 +830,11 @@ By such service of the other three, a Sudra may obtain great happiness.
 He should wait upon the three other classes according to their order of seniority. A Sudra should never amass wealth, lest, by his wealth, he makes the members of the three superior classes obedient to him. By this he would incur sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद शूद्रनिगॆ इतर वर्णदवर परिचर्यॆयन्ने विधिसलागिदॆ. अवर शुश्रूषॆयिंदले शूद्रनु महा सुखवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां शुश्रूषणाच्चैव महत् सुखमवाप्नुयात्।  
@@ -728,6 +860,13 @@ He should wait upon the three other classes according to their order of seniorit
 With the king's permission, however, a Sudra, for performing religious acts, may earn wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शूद्रनु ई मूरु वर्णदवरन्नु असूयॆ पडॆयदे परिचरिसबेकु. शूद्रनु ऎंदू धनसंचयवन्नु माडबारदु.
+
+धनवन्नु पडॆदु पापियागि अवनु तनगिंथलू श्रेष्ठरादवरन्नु तन्न अधीनदल्लिट्टुकॊळ्ळबहुदु. राजन अनुज्ञॆयन्नु पडॆदु शूद्रनु धनवन्नु संग्रहिसि धर्मकार्यगळन्नु माडबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संचयांश्च न कुर्वीत जातु शूद्रः कथंचन।  
@@ -751,6 +890,11 @@ With the king's permission, however, a Sudra, for performing religious acts, may
 <details><summary>Ganguli</summary>
 
 I shall now tell thee the profession he should follow and the means by which he may earn his livelihood.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शूद्रन वृत्ति मत्तु उपजीवनद कुरितु हेळुत्तेनॆ. उळिद मूरु वर्णदवरू शूद्रन भरण-पोषणॆयन्नु अवश्यवागि माडबेकॆंदु हेळल्पट्टिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -782,6 +926,11 @@ I shall now tell thee the profession he should follow and the means by which he 
 <details><summary>Ganguli</summary>
 
 It is said that Sudras should certainly be maintained by the (three) other orders. Worn-out umbrellas, turbans, beds and seats, shoes, and fans, should be given to the Sudra servants. Torn clothes which are no longer fit for wear, should be given away by the regenerate classes unto the Sudra. These are the latter's lawful acquisitions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परिचर्यॆयन्नु माडुव शूद्रनिगॆ उपयोगिसिद छत्रियन्नू, वेष्टियन्नू, शयनासनगळन्नू, पादरक्षॆगळन्नू, मत्तु बीसणिगॆगळन्नू कॊडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -821,6 +970,11 @@ It is said that Sudras should certainly be maintained by the (three) other order
 Men conversant with morality say that if the Sudra approaches any one belonging to the three regenerate orders from desire of doing menial service, the latter should assign him proper work. Unto the sonless Sudra his master should offer the funeral cake. The weak and the old amongst them should be maintained.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजातियरु धरिसद हळॆय बट्टॆगळन्नु शूद्रनिगे कॊडबेकु. एकॆंदरॆ इवु अवन धर्मधनवे आगिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधार्याणि विशीर्णानि वसनानि द्विजातिभिः ॥ ३३ ॥  
@@ -855,6 +1009,11 @@ Men conversant with morality say that if the Sudra approaches any one belonging 
 <details><summary>Ganguli</summary>
 
 The Sudra should never abandon his master, whatever the nature or degree of the distress into which the latter may fall. If the master loses his wealth, he should with excessive zeal be supported by the Sudra servant. A Sudra cannot have any wealth that is his own.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुश्रूषॆगॆंदु यावुदे शूद्रनु बंदरू द्विजातियवरु अवनिगॆ वृत्तियन्नु कल्पिसिकॊट्टु जीवन व्यवस्थॆयन्नु माडले बेकॆंदु धर्मविदरु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -892,6 +1051,11 @@ The Sudra should never abandon his master, whatever the nature or degree of the 
 <details><summary>Ganguli</summary>
 
 Whatever he possesses belongs lawfully to his master. Sacrifice has been laid down as a duty of the three other orders.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मक्कळिल्लद द्विजातियवनिगॆ शुश्रूषॆमाडुव शूद्रने पिंडप्रदान माडबेकु. वृद्धरू दुर्बलरू आद द्विजातियवरन्नु शूद्रने भरण-पोषणॆगळन्नु माडबेकु. आपत्तुगळल्लि द्विजातियवरन्नु शूद्रने नोडिकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -936,6 +1100,15 @@ Whatever he possesses belongs lawfully to his master. Sacrifice has been laid do
 It has been ordained for the Sudra also, O Bharata! A Sudra, however, is not competent to titter swaha and swadha or any other Vedic mantra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ यजमानन धनवु नष्टवागि निर्धननादरॆ शूद्रनु दूरीकरिसदे अवन भरण-पोषणॆयन्नु माडबेकु.
+
+भारत! मूरु वर्णदवरिगॆ हेळिरुव यज्ञगळू शूद्रनिगॆ हेळल्पट्टिवॆ. आदरॆ शूद्ररिगॆ स्वाहाकार मत्तु नमस्कारगळे मंत्रगळॆंदु विहितवागिवॆ. [^bmr_12_060_60_1]
+
+[^bmr_12_060_60_1]: स्वाहाकारवषट्कारौ मंत्रः शूद्रे न विद्यते।   अर्थात्, शूद्रनु माडु यज्ञदल्लि स्वाहाकर-वषट्कारगळू मत्तु वैदिक मंत्र प्रयोगगळू इरुवुदिल्ल ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि स्वमस्ति शूद्रस्य भर्तृहार्यधनो हि सः।  
@@ -977,6 +1150,13 @@ It has been ordained for the Sudra also, O Bharata! A Sudra, however, is not com
 For this reason, the Sudra, without observing the vows laid down in the Vedas, should worship the gods in minor sacrifices called Paka-yajnas. The gift called Purna-patra is declared to be the Dakshina of such sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शूद्रनु स्वयं व्रतनिष्टनागिद्दुकॊंडु स्वाहाकार-नमस्कारगळिंद पाकयज्ञद मूलक याजिसबेकु. पाकयज्ञद दक्षिणॆगॆ “पूर्णपात्रमयी[^bmr_12_060_60_2]” ऎंदु हेळुत्तारॆ.
+
+[^bmr_12_060_60_2]: गोभिलस्मृतियल्लि पूर्णपात्रदक्षिणॆय परिमाणवु ई रीतियल्लिदॆ: अष्टमुष्टिर्भवेत्कुंचः कुंचयोऽष्टौ च पुष्कलं।   पुष्कलानि च चत्वारि परिपूर्णं विधीयते।।   होमांते पूर्णपात्रं ब्रह्मणे दद्यात्: अर्थात्, ८ मुष्टिगळु ऒंदु कुंचक्कॆ समान, ८ कुंचगळु ऒंदु पुष्कलक्कॆ समान, मत्तु ४ पुष्कलगळु ऒंदु पूर्णपात्रॆगॆ समान. अर्थात्, २५६ मुष्टिगळिगॆ ऒंदु पूर्णपात्रवागुत्तदॆ. होमद कॊनॆयल्लि पूर्णपात्रॆयन्नु ब्रह्मनिगॆ कॊडबेकु. आपस्तंबगृह्यसूत्र प्रकार अष्टमुष्टिर्भवेत्किंचित्किंचिच्चत्वारि पुष्कलं।   पुष्कलानि च चत्वारि पूर्णपात्रं च प्रक्षते।।   अंदरॆ १२८ मुष्टिगळिगे ऒंद पूर्णपात्रॆयागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माच्छूद्रः पाकयज्ञैर्यजेताव्रतवान् स्वयम् ।  
@@ -1012,6 +1192,11 @@ For this reason, the Sudra, without observing the vows laid down in the Vedas, s
 It has been heard by us that in days of old a Sudra of the name of Paijavana gave a Dakshina (in one of his sacrifices) consisting of a hundred thousand Purnapatras, according to the ordinance called Aindragni. Sacrifice (as has been already said), is as much laid down for the Sudra as for the three other classes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पैजवन” ऎंब हॆसरिन शूद्रनु ऐंद्राग्निय विधानदिंद याजिसि, ऒंदु लक्ष पूर्णपात्रॆगळन्नु दक्षिणॆयन्नागित्तनु ऎंदु नावु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूद्रः पैजवनो नाम सहस्राणां शतं ददौ।  
@@ -1042,6 +1227,11 @@ It has been heard by us that in days of old a Sudra of the name of Paijavana gav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगिद्दरू सर्ववर्णदवरिगू श्रद्धायज्ञवे विहितवागिवॆ. देवतॆगळिगू महत्तरवाद श्रद्धॆये याजकनन्नु पवित्रगॊळिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1093,6 +1283,11 @@ Of all sacrifices, devotion has been laid down to be the foremost. Devotion is a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विप्ररु अन्योन्यवागि तम्मवरॊंदिगॆ कूडिकॊंडु अवरवर सनातन कामगळिंद सत्रगळ मूलक परम दैवतवन्नु यजिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयजन्निह सत्रैस्ते तैस्तैः कामैः समाहिताः।  
@@ -1121,6 +1316,11 @@ Of all sacrifices, devotion has been laid down to be the foremost. Devotion is a
 <details><summary>Ganguli</summary>
 
 The obligation is not one whose discharge is optional.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरिंदले उळिद मूरु वर्णगळु सृष्टिसल्पट्टिवॆ. देवतॆगळिगू देवरंतिरुव अवरु एनन्नु हेळुत्तारॆयो अदु ऎल्ल वर्णदवरिगू परम हितवादुदागिरुत्तदॆ. आदुदरिंद उळिद वर्णदवरु सर्वयज्ञगळन्नू ब्राह्मणर आदेशदंतॆये माडबेके हॊरतु स्व-इच्छॆयिंदल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1154,6 +1354,11 @@ The obligation is not one whose discharge is optional.
 The Brahmana, who is conversant with Richs, Yajuses, and Samans, should always be worshipped as a god. The Sudra, who is without Richs and Yajuses and Samans, has Prajapati for his god. Mental sacrifice.
 
 O sire, is laid down for all the orders, O Bharata! It is not true that the gods and other (Superior) persons do not manifest a desire to share the offerings in such sacrifices of even the Sudra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋग्वेद, यजुर्वेद मत्तु सामवेदगळन्नु अर्थमाडिकॊंडिरुव द्विजनु देवतॆगळंतॆ नित्यवू पूजनीयनु. ऋग्वेद-यजुर्वेद-सामवेदगळन्नु अरियद ब्राह्मणनु प्रजापतिय उपद्रवनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1194,6 +1399,11 @@ O sire, is laid down for all the orders, O Bharata! It is not true that the gods
 For, this reason, the sacrifice that consists in devotion is laid down for all the classes. The Brahmana is the foremost of gods. It is not true that they that belong to that order do not perform the sacrifices of the other orders.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! मगू! सर्ववर्णदवरल्लि मनस्सु-श्रद्धॆगळिंद माडुव यज्ञवन्नु देवतॆगळु मत्तु इतर जनरु अपेक्षिसुवुदिल्ल. आदुदरिंद सर्व वर्णदवरिगू शद्धायज्ञवन्नू विधिसलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्य यज्ञकृतो देवा ईहन्ते नेतरे जनाः।  
@@ -1224,6 +1434,11 @@ For, this reason, the sacrifice that consists in devotion is laid down for all t
 <details><summary>Ganguli</summary>
 
 The fire called Vitana, though procured from Vaisyas and inspired with mantras, is still inferior. The Brahmana is the performer or the sacrifices of the three other orders. For this reason all the four orders are holy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु तन्न कर्मगळिंद इतर मूरु वर्णदवरिगू तन्नन्नु नित्य देवतॆयंतॆ माडिकॊंडिद्दानॆ. अवनु इतर वर्णदवरिगागि यज्ञमाडुवुदिल्ल ऎन्नुवुदु इल्ल. इतर मूरु वर्णदवरिगागिये ब्राह्मणनु सृष्टिसल्पट्टिद्दानॆ ऎन्नुवुदन्नु काणुत्तेवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1260,6 +1475,11 @@ The fire called Vitana, though procured from Vaisyas and inspired with mantras, 
 All the orders bear towards one another to relation of consanguinity, through the intermediate classes. They have all sprung from Brahmanas. In ascertaining (the priority or subsequence of men in respect of their creation) it will appear that amongst all the orders the Brahmana was created first. Originally Saman was one; Yajus was one, and Rich was one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण वर्णदिंदले इतर जातिधर्मगळु सृष्टियागिरुवुदरिंद, उळिद मूरु वर्णगळू ब्राह्मणवर्णक्कॆ समानवर्णगळागिवॆ. ऋग्वेद-यजुर्वेद-सामवेदगळु हेगॆ ऒंदे आगिरुववो हागॆ विप्रनू उळिद मूरु वर्णगळिंद बेरॆयल्ल ऎंदु निश्चयिसलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् वर्णा ऋजवो ज्ञातिवर्णाः  
@@ -1292,6 +1512,11 @@ All the orders bear towards one another to relation of consanguinity, through th
 In this connection, persons conversant with ancient histories cite a verse, O king, sung in praise of sacrifice by the Vaikhanasa Munis on the occasion of performing a sacrifice of theirs. Before or after sunrise a person of subdued senses, with heart filled with devotion, poureth libations on the (sacrificial) fire according to the ordinance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! इदक्कॆ संबंधिसिदंतॆ पुराणगळन्नु तिळिदिरुववरु यज्ञमाडलु इच्छिसिद वैखानस मुनिगळ ई यज्ञगीतॆगळन्नु हाडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र गाथा यज्ञगीताः कीर्तयन्ति पुराविदः।  
@@ -1322,6 +1547,13 @@ In this connection, persons conversant with ancient histories cite a verse, O ki
 Devotion is a mighty agent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“सूर्योदयद मॊदलु अथवा नंतर श्रद्धॆयुळ्ळ जितेंद्रियनु धर्मपूर्वकगागि अग्नियल्लि आहुतियन्नु कॊडुत्तानॆ. अदक्कॆ श्रद्धॆये मुख्य कारणवागिरुत्तदॆ. [^bmr_12_060_60_3]
+
+[^bmr_12_060_60_3]: ऎरडु प्रकारद अग्निहोत्रगळिवॆ: सूर्योदयक्कॆ मॊदलु माडुव अग्निहोत्रक्कॆ अनुदित ऎंदू सूर्योदयक्कॆ नंतर माडुव अग्निहोत्रक्कॆ उदित ऎंदू हॆसरु. अनुदित अग्निहोत्रक्कॆ अग्नियु प्रधान देवतॆ. उदित अग्निहोत्रक्कॆ सूर्यनु प्रधान देवतॆ. अग्निगॆ मॊदलिगनॆंदू सूर्यनिगॆ ऎरडनॆयनु अथवा कडॆयवनु ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उदितेऽनुदिते वापि श्रद्दधानो जितेन्द्रियः।  
@@ -1345,6 +1577,13 @@ Devotion is a mighty agent.
 <details><summary>Ganguli</summary>
 
 With regard to homas again, that variety which is called skanna is the initial one, while that which is called askanna is the last (but foremost in point of merit).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवुगळल्लि स्कन्नवादवुगळु मॊदलिनवनिगू अस्कन्नवादवुगळु ऎरडनॆयवनिगू सेरुत्तवॆ[^bmr_12_060_60_4]. नानाकर्मफलगळन्नु कॊडुव यज्ञविधगळु अनेकवागिवॆ.
+
+[^bmr_12_060_60_4]: स्कन्न ऎंदरॆ कॆळगॆ चिल्लिरुव होम द्रव्य. अस्कन्न ऎंदरॆ कॆळगॆ चॆल्लदे इद्द होमद्रव्य. मॊदलिनवनु ऎंदरॆ अग्नियू, ऎरडनॆयवनु ऎंदरॆ सूर्यनू ऎंदु अर्थ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1377,6 +1616,11 @@ With regard to homas again, that variety which is called skanna is the initial o
 Sacrifices are multifarious. Their rites and fruits again are multifarious. The Brahmana possessed of devotion who, endued with scriptural learning, who is acquainted with them all, is competent to perform sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारु हलवु यज्ञरूपगळन्नु मत्तु अवुगळु कॊडुव फलगळन्नु तिळिदुकॊंडिरुवनो अवने यज्ञगळ कुरिताद निश्चयज्ञानियागिरुत्तानॆ. श्रद्धॆयुळ्ळ अंतह द्विज पुरुषने यागमाडलु अर्हनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानि यः सम्प्रजानाति ज्ञाननिश्चयनिश्चितः।  
@@ -1401,6 +1645,11 @@ Sacrifices are multifarious. Their rites and fruits again are multifarious. The 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कळ्ळने आगिरलि, पापिष्टने आगिरलि अथवा पापिष्टरल्लिये अतिपापिष्टनागिरलि, अवनु यज्ञमाडलु इच्छिसिदरॆ अंथवनन्नु साधु, सत्पुरुष ऎंदे हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1432,6 +1681,11 @@ Sacrifices are multifarious. Their rites and fruits again are multifarious. The 
 That person who desires to perform a sacrifice is regarded as righteous even if he happens to be a thief, a sinner, or the worst of sinners. The Rishis applaud such a man. Without doubt they are right. This then is the conclusion that all the orders should always and by every means in their power perform sacrifices. There is nothing in the three worlds equal to sacrifice. Therefore, it has been said that every one with heart free from malice, should perform sacrifices, aided by devotion which is sacred, to the best of his power and according as he pleases.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळू कूड अवनन्नु साधुवॆंदु प्रशंसिसुत्तारॆ. इदरल्लि संशयवे इल्ल. सर्वथा सर्ववर्णदवरू यज्ञमाडबेकु ऎन्नुवुदु इदर निश्चय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषयस्तं प्रशंसन्ति साधु चैतदसंशयम्।  
@@ -1458,6 +1712,11 @@ That person who desires to perform a sacrifice is regarded as righteous even if 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद पुरुषनु असूयारहितनागि पवित्र श्रद्धॆयन्नु आश्रयिसि यथाशक्ति यज्ञमाडबेकॆंदु तिळिदवरु हेळुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि यज्ञसमं किञ्चित् त्रिषु लोकेषु विद्यते।  
@@ -1468,6 +1727,11 @@ That person who desires to perform a sacrifice is regarded as righteous even if 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तीनों लोकोंमें यज्ञके समान कुछ भी नहीं है; इसलिये मनुष्यको दोषदृष्टिका परित्याग करके शास्त्रीय विधिका आश्रय ले अपनी शक्ति और इच्छाके अनुसार उत्तम श्रद्धापूर्वक यज्ञका अनुष्ठान करना चाहिये, ऐसा मनीषी पुरुषोंका कथन है॥५४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि वर्णाश्रमधर्मकथन ऎन्नुव अरवत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

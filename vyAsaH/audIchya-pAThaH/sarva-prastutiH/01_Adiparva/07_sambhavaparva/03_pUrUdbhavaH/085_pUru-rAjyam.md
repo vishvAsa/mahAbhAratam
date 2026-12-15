@@ -18,6 +18,11 @@ title_full = "085 राजा ययातिका विषय सेवन �
 
 राजा ययातिका विषय-सेवन और वैराग्य तथा पूरुका राज्याभिषेक करके वनमें जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+साविर वर्षगळ नंतर ययातियु यौवनवन्नु मग पूरुविगॆ हिंदिरुगिसि राज्यवन्नु कॊडलु निश्चयिसुवुदु (1-12). पौररु राजनन्नु प्रश्निसलु ययातिय उत्तर (12-23). पूरुविगॆ पट्टाभिषेक माडि ययातियु वनक्कॆ तॆरळिदुदु (24-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "085 राजा ययातिका विषय सेवन �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजेंद्र! नृपश्रेष्ठ नहुषात्मज ययातियु पौरवन यौवनद मूलक तनगॆ इष्टवादंतॆ, उत्साहविद्दष्टु, समयविद्दष्टू, सुखवॆनिसुवष्टु, धर्मक्कॆ विरुद्धवागद रीतियल्लि, अवनिगॆ तक्कुदाद रीतियल्लि, कामनिरतनागि विषय सुखवन्नु अनुभविसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -91,6 +101,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळन्नु यज्ञगळिंदलू, पितृगळन्नु श्राद्धगळिंदलू, दीनरन्नु अवरिगिष्टवादुदन्नु नीडुवुदरिंदलू, द्विजसत्तमरन्नु उडुगॊरॆगळिंदलू, अतिथिगळन्नु अन्न-पानीयगळिंदलू, प्रजॆगळन्नु परिपालनॆयिंदलू, शूद्ररन्नु अनुकंपदिंदलू, दस्युगळन्नु निग्रहदिंदलू तृप्तिपडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवानतर्पयद् यज्ञैः श्राद्धैस्तद्वत् पितॄनपि।  
@@ -126,6 +141,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'The excellent monarch Yayati, the son of Nahusha, having received Puru's youth, became exceedingly gratified. And with it he once more began to indulge in his favourite pursuits to the full extent of his desires and to the limit of his powers, according to seasons, so as to derive the greatest pleasure therefrom. And, O king, in nothing that he did, he acted against the precepts of his religion as behoved him well. He gratified the gods by his sacrifices; the pitris, by Sraddhas; the poor, by his charities; all excellent Brahmanas, by fulfilling their desires; all persons entitled to the rites of hospitality, with food and drink; the Vaisyas, by protection; and the Sudras, by kindness. And the king repressed all criminals by proper punishments. And Yayati, gratifying all sections of his subjects, protected them virtuously like another Indra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+साक्षात् इन्नॊब्ब इंद्रनो ऎंबंतॆ ययातियु सर्व प्रजॆगळन्नू धर्मदिंद अनुरंजिसुत्ता पालिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिथीनन्नपानैश्च विशश्च परिपालनैः ।  
@@ -154,6 +174,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ सिंहविक्रांत युवराजनु विषयगोचरनागिद्दु धर्मक्कॆ विरोधबारदंतॆ उत्तम सुखवन्नु हॊंदिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -189,6 +214,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And the monarch possessed of the prowess of a lion, with youth and every object of enjoyment under control, enjoyed unlimited happiness without transgressing the precepts of religion. And the king became very happy in thus being able to enjoy all the excellent objects of his desires. And he was only sorry when he thought that those thousand years would come to an end. And having obtained youth for a thousand years, the king acquainted with the mysteries of time, and watching proper Kalas and Kashthas sported with (the celestial damsel) Viswachi, sometimes in the beautiful garden of Indra, sometimes in Alaka (the city of Kuvera), and sometimes on the summit of the mountain Meru on the north. And when the virtuous monarch saw that the thousand years were full, he summoned his son, Puru, and addressed him thus, 'O oppressor of foes, with thy youth, O son, I have enjoyed the pleasures of life, each according to its season to the full extent of my desires, to the limit of my powers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल कामसुखगळन्नू हॊंदि तृप्तनाद पार्थिव मनुजाधिपनु ऒंदु साविर वर्षगळ अवधियु मुगिदिद्दुदन्नु नॆनपिसिकॊंडु खिन्ननादनु.
+
+दिनगळु मत्तु घंटॆगळन्नु लॆक्कहाकुत्ता बंदिद्द आ कालज्ञ वीरनु तन्न समयवु मुगियितॆंदु तिळिदु पुत्र पूरुवन्नु करॆदु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -237,6 +269,11 @@ And the monarch possessed of the prowess of a lion, with youth and every object 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“अरिंदम! निन्न ई यौवनदिंद नानु यथेच्छवागि, उत्साहविद्दष्टु, समय सिक्किदष्टु, विषय सुखवन्नु सेविसिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -374,6 +411,11 @@ And the monarch possessed of the prowess of a lion, with youth and every object 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पूरु! निनगॆ मंगळवागलि. नानु निन्निंद बहळ संतोषगॊंडिद्देनॆ. निन्न यौवनवन्नु हिंतॆगॆदुको. ननगॆ प्रियवादुदन्नॆसगिद मगनाद नीनु ई राज्यवन्नू तॆगॆदुको.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूरो प्रीतोऽस्मि भद्रं ते गृहाणेदं स्वयौवनम्।  
@@ -404,6 +446,11 @@ And the monarch possessed of the prowess of a lion, with youth and every object 
 Our desires, however, are never gratified by indulgence. On the other hand, with indulgence, they only flame up like fire with libations of sacrificial butter. If a single person were owner of everything on Earth--all her yields of paddy and barley, her silver, gold, and gems, her animals and women, he would not still be content. Thirst of enjoyment, therefore, should be given up. Indeed, true happiness belongeth to them that have cast off their thirst for worldly objects--a thirst which is difficult to be thrown off by the wicked and the sinful, which faileth not with the failing life, and which is truly the fatal disease of man. My heart hath for a full thousand years been fixed upon the objects of desires. My thirst for these, however, increaseth day by day without abating. Therefore, I shall cast it off, and fixing my mind on Brahma I shall pass the rest of my days with the innocent deer in the forest peacefully and with no heart for any worldly objects. And O Puru, I have been exceedingly gratified with thee! Prosperity be thine! Receive back this thy youth! Receive thou also my kingdom. Thou art, indeed, that son of mine who has done me the greatest services.'
 
 "Vaisampayana continued, 'Then Yayati, the son of Nahusha, received back his decrepitude. And his son Puru received back his own youth. And Yayati was desirous of installing Puru, his youngest son, on the throne.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नाहुष ययाति राजनु वृद्धाप्यवन्नु हिंतॆगॆदुकॊंडनु मत्तु पूरुवु तन्न यौवनवन्नु पुनः हिंतॆगॆदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -438,6 +485,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृपतियु तन्न किरिय मग पूरुविगॆ राज्याभिषेकवन्नु माडलु बयसिदनु. आदरॆ, ब्राह्मणर नायकत्वदल्लि नाल्कू वर्णदवरु बंदु ई मातुगळन्नु हेळिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिषेक्तुकामं नृपतिं पूरुं पुत्रं कनीयसम्।  
@@ -466,6 +518,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 But the four orders, with the Brahmanas at their head, then addressed the monarch thus, 'O king, how shall thou bestow thy kingdom on Puru, passing over thy eldest son Yadu born of Devayani, and, therefore, the grandson of the great Sukra?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“प्रभो! शुक्रन मॊम्मगनू देवयानिय मगनू निन्न ज्येष्ठ पुत्रनू आद यदुवन्नु बिट्टु पूरुविगॆ एकॆ राज्यवन्नु कॊडुत्तिरुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -498,6 +555,11 @@ But the four orders, with the Brahmanas at their head, then addressed the monarc
 Indeed, Yadu is thy eldest son; after him hath been born Turvasu; and of Sarmishtha's sons, the first is Drahyu, then Anu and then Puru.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यदुवु निन्न ज्येष्ठ पुत्र. नंतर हुट्टिदवनु तुर्वसु. शर्मिष्ठॆय मक्कळल्लि द्रुहु, नंतर अनु मत्तु कॊनॆयवनु पूरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदुर्ज्येष्ठस्तव सुतो जातस्तमनु तुर्वसुः।  
@@ -522,6 +584,11 @@ Indeed, Yadu is thy eldest son; after him hath been born Turvasu; and of Sarmish
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिरियवनन्नु अतिक्रमिसि किरियवनु हेगॆ राज्यक्कॆ हक्कुदारनागुत्तानॆ? इदन्नु नीनु संबोधिसबेकु. धर्मवन्नु अनुसरिसबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -548,6 +615,11 @@ Indeed, Yadu is thy eldest son; after him hath been born Turvasu; and of Sarmish
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ययातियु हेळिदनु: “ब्राह्मणरन्नु मुंदिट्टुकॊंडु बंद सर्व वर्णदवरे! नानु एकॆ ज्येष्ठ पुत्रनिगॆ राज्यवन्नु कॊडुवुदिल्ल ऎन्नुवुदक्कॆ नन्न मातुगळन्नु केळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणप्रमुखा वर्णाः सर्वे शृण्वन्तु मे वचः।  
@@ -567,6 +639,11 @@ _ययातिने कहा—_ ब्राह्मण आदि सब �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न ज्येष्ठ पुत्र यदुवु नन्न नियोगवन्नु परिपालिसलिल्ल. तंदॆय प्रतिकूलनादवनन्नु पुत्रनॆंदु संतरु परिगणिसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -592,6 +669,11 @@ _ययातिने कहा—_ ब्राह्मण आदि सब �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆ तायिगळ मातिनंतॆ यारु नडॆयुत्तानो अवने मगनॆनिसिकॊळ्ळुत्तानॆ. तंदॆ तायियर ऒळितु यार हृदयदल्लिरुत्तदॆयो अवने पुत्रनॆनिसिकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,6 +754,11 @@ How doth the youngest deserve the throne, passing all his elder brothers over? T
 I have been disregarded by Yadu and by Turvasu, too. Much I have been disregarded by Drahyu and by Anu also.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यदुवु नन्नन्नु कडॆगणिसिदनु. हागॆये तुर्वसु, द्रुह्यु, मत्तु अनु ऎल्लरू नन्न कुरितु अतीव तिरस्कारवन्नु तोरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदुनाहमवज्ञातस्तथा तुर्वसुनापि च ।  
@@ -701,6 +788,11 @@ I have been disregarded by Yadu and by Turvasu, too. Much I have been disregarde
 <details><summary>Ganguli</summary>
 
 By Puru alone hath my word been obeyed. By him have I been much regarded. Therefore, the youngest shall be my heir. He took my decrepitude.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न मातन्नु परिपालिसिद पूरुवु किरियवनागिद्दरू नन्न विशेषगौरववन्नु हॊंदिद्दानॆ. आ नन्न मग पूरुवु नन्न वृद्धाप्यवन्नु धरिसि निजवाद पुत्रनंतॆ नन्न आसॆयन्नु नॆरवेरिसिकॊट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -733,6 +825,11 @@ By Puru alone hath my word been obeyed. By him have I been much regarded. Theref
 <details><summary>Ganguli</summary>
 
 Indeed, Puru is my friend. He did what was so agreeable to me. It hath also been commanded by Sukra himself, the son of Kavi, that, that son of mine who should obey me will become king after me and bring the whole Earth under his sway. I, therefore, beseech thee, let Puru be installed on the throne.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदू अल्लदे स्वयं काव्य उसनस शुक्रने इत्त वरदंतॆ ननगॆ विधेयनाद मगनु राज पृथ्वीपतियागुत्तानॆ. आदुदरिंद पूरुविगॆ राज्याभिषेकवन्नु माडुत्तिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -772,6 +869,11 @@ Indeed, Puru is my friend. He did what was so agreeable to me. It hath also been
 "The people then said, 'True it is, O king, that, that son who is accomplished and who seeketh the good of his parents, deserveth prosperity even if he be the youngest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजॆगळु हेळिदरु: “प्रभो! याव मगनु गुणसंपन्ननागिद्दु तंदॆ तायिगळ हितवन्नु सदा योचिसुत्तिरुत्तानो अवनु किरियवनागिद्दरू ऒळ्ळॆयदॆल्लवुदक्कू अर्हनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः पुत्रो गुणसम्पन्नो मातापित्रोर्हितः सदा।  
@@ -797,6 +899,11 @@ _प्रजावर्गके लोग बोले—_ जो पुत�
 Therefore, doth Puru, who hath done the good, deserve the crown. And as Sukra himself hath commanded it, we have nothing to say to it.'
 
 "Vaisampayana continued., 'The son of Nahusha, thus addressed by the contented people, then installed his son, Puru, on the throne.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निनगॆ प्रियवादुदन्नु माडिद सुत पूरुवु ई राज्यक्कॆ अर्हनागिद्दानॆ. शुक्रनिंदलू ई रीतिय वरदानवागिदॆयॆंदरॆ इन्नु मुंदॆ हेळुवुदक्के साध्यविल्ल.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -829,6 +936,11 @@ Therefore, doth Puru, who hath done the good, deserve the crown. And as Sukra hi
 And having bestowed his kingdom on Puru, the monarch performed the initiatory ceremonies for retiring into the woods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पौरजन पदजनरु ई रीति हेळिद नंतर नाहुषनु तन्न सुत पूरुविगॆ स्वयं अभीषेकवन्नु माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौरजानपदैस्तुष्टैरित्युक्तो नाहुषस्तदा ।  
@@ -852,6 +964,11 @@ _वैशम्पायनजी कहते हैं—_ नगर और �
 <details><summary>Ganguli</summary>
 
 And soon after he left his capital, followed by Brahmanas and ascetics.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राज्यवन्नु पूरुविगित्तु, वनवास दीक्षॆयन्नु कैगॊंडु, ब्राह्मण- तापसरन्नॊडगूडि पुरदिंद हॊर हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -879,6 +996,11 @@ And soon after he left his capital, followed by Brahmanas and ascetics.
 "The sons of Yadu are known by the name of the Yadavas: while those of Turvasu have come to be called the Yavanas. And the sons of Drahyu are the Bhojas, while those of Anu, the Mlechchhas. The progeny of Puru, however, are the Pauravas, amongst whom, O monarch, thou art born, in order to rule for a thousand years with thy passions under complete control.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यदुविनिंद यादवरु हुट्टिदरु. तुर्वासुविन मक्कळु यवनरु. द्रुह्युविन मक्कळु भोजरु. मत्तु अनुविन मक्कळु म्लेच्छरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदोस्तु यादवा जातास्तुर्वसोर्यवनाः स्मृताः।  
@@ -899,6 +1021,11 @@ And soon after he left his capital, followed by Brahmanas and ascetics.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! पूरुविन वंशदल्लि हुट्टिद पौरवरु सहस्रारु वर्षगळु ई राज्यवन्नु आळिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूरोस्तु पौरवो वंशो यत्र जातोऽसि पार्थिव।  
@@ -908,6 +1035,11 @@ And soon after he left his capital, followed by Brahmanas and ascetics.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजा जनमेजय! पूरुसे पौरव वंश चला; जिसमें तुम उत्पन्न हुए हो। तुम्हें इन्द्रिय-संयमपूर्वक एक हजार वर्षोंतक यह राज्य करना है॥३५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि ययाति-उपाख्यानदल्लि ऎंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -22,6 +22,11 @@ title_full = "179 और्व और पितरोंकी बातची�
 
 और्व और पितरोंकी बातचीत तथा और्वका अपनी क्रोधाग्निको बडवानलरूपसे समुद्रमें त्यागना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तन्नल्लिद्द कोपवन्नु ऎल्लि हाकबेकॆंदु और्वनु केळलु पितृगळु अदन्नु वरुणालयदल्लि इरिसिदुदु (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "179 और्व और पितरोंकी बातची�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+और्वनु हेळिदनु: “पितृगळे! क्रोधदिंद सर्वलोकगळन्नू विनाश माडुत्तेनॆ ऎंदु हेळिद नन्न आ प्रतिज्ञॆय मातुगळु मिथ्यवागलारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -61,6 +71,11 @@ _और्वने कहा—_ पितरो! मैंने क्रो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वृथा रोष मत्तु प्रतिज्ञॆगळन्नु माडुववन जीवनवन्नु जीविसुवुदु ननगॆ इष्टविल्ल. अदन्नु नानु बेरॆकडॆ तिरुगिसदिद्दरॆ इट्टिगॆयन्नु सुडुव बॆंकियंतॆ अदु नन्नन्ने सुट्टुबिडुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +113,11 @@ _और्वने कहा—_ पितरो! मैंने क्रो�
 (Chaitraratha Parva continued)
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव कारणक्कागि क्रोधवु हुट्टिदॆयो अदु शांतवागबेकु. इल्लदिद्दरॆ आ मनुष्यनु त्रिवर्गगळन्नु सरियागि परिरक्षिसलु साद्यवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो हि कारणतः क्रोधं संजातं क्षन्तुमर्हति।  
@@ -130,6 +150,11 @@ _और्वने कहा—_ पितरो! मैंने क्रो�
 'Ye Pitris, the vow I have made from anger for the destruction of all the worlds, must not go in vain. I cannot consent to be one whose anger and vows are futile. Like fire consuming dry woods, this rage of mine will certainly consume me if I do not accomplish my vow. The man that represseth his wrath that hath been excited by (adequate) cause, becometh incapable of duly compassing the three ends of life (viz., religion, profit and pleasure). The wrath that kings desirous of subjugating the whole earth exhibit, is not without its uses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अशिष्टरन्नु शिक्षिसुवुदे शिष्टरन्नु परिरक्षिसिदंतॆ. स्वर्गवन्नु गॆल्ल बयसुव नृपरु तम्म रोषवन्नु सरियाद कडॆयल्ले प्रयोगिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशिष्टानां नियन्ता हि शिष्टानां परिरक्षिता।  
@@ -158,6 +183,11 @@ _और्वने कहा—_ पितरो! मैंने क्रो�
 <details><summary>Ganguli</summary>
 
 It serveth to restrain the wicked and to protect the honest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानिन्नू हुट्टदिद्दाग, तायिय तॊडॆयल्लि गर्भशय्यागतनागिद्दाग नानु क्षत्रियरिंद वधॆगैयल्पट्ट भृगुगण मत्तु मातृवर्गदवर कूगन्नु केळिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -196,6 +226,11 @@ It serveth to restrain the wicked and to protect the honest.
 While lying unborn within my mother's thigh, I heard the doleful cries of my mother and other women of the Bhrigu race who were then being exterminated by the Kshatriyas. Ye Pitris, when those wretches of Kshatriyas began to exterminate the Bhrigus together with unborn children of their race, it was then that wrath filled my soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियाधमरिंद गर्भदल्लिरुव भृगुगळ नाशवागुत्तिरुवुदन्नु लोकगळु मत्तु अवुगळल्लिरुव अमररु प्रतिभटिसदे सुम्मनॆ इद्दुदन्नु नोडि कोप बंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संहारो हि यदा लोके भृगूणां क्षत्रियाधमैः।  
@@ -224,6 +259,11 @@ While lying unborn within my mother's thigh, I heard the doleful cries of my mot
 <details><summary>Ganguli</summary>
 
 My mother and the other women of our race, each in an advanced state of pregnancy, and my father, while terribly alarmed, found not in all the worlds a single protector. Then when the Bhrigu women found not a single protector, my mother held me in one of her thighs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तुंबु गर्भिणियराद नन्न तायंदिरु मत्तु तंदॆयरु भयदिंदिद्दाग याव लोकद यारिंदलू रक्षणॆयु दॊरॆयलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -256,6 +296,11 @@ My mother and the other women of our race, each in an advanced state of pregnanc
 If there be a punisher of crimes in the worlds no one in all the worlds would dare commit a crime; if he findeth not a punisher, the number of sinners becometh large.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ भृगुगळ पत्नियरिगॆ ऎल्लिंदलू सहायवु दॊरॆयदिद्दुदरिंद नन्न शुभॆ तायियु नन्नन्नु तन्न तॊडॆयल्लि इट्टुकॊंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् भृगूणां यदा दारान् कश्चिन्नाभ्युपपद्यत।  
@@ -275,6 +320,11 @@ If there be a punisher of crimes in the worlds no one in all the worlds would da
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोकगळल्लि पापवन्नु तडॆगट्टुववरु यारादरू इद्दरॆ लोकगळल्लि पापवे नडॆयुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -306,6 +356,11 @@ If there be a punisher of crimes in the worlds no one in all the worlds would da
 The man who having the power to prevent or punish sin doth not do so knowing that a sin hath been committed, is himself defiled by that sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ पापियु तन्नन्नु ऎदुरिसि तडॆयुववनु यारू सिगदिद्दाग लोकदल्लि बहळष्टु जनरु पापकर्मदल्लि तॊडगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा तु प्रतिषेद्धारं पापों न लभते क्वचित्।  
@@ -335,6 +390,11 @@ The man who having the power to prevent or punish sin doth not do so knowing tha
 <details><summary>Ganguli</summary>
 
 When kings and others, capable of protecting my fathers, protect them not, postponing that duty preferring the pleasures of life, I have just cause to be enraged with them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदु पापवॆंदु तिळिदिद्दरू मत्तु तडॆगट्टुव शक्तियिद्दरू अदन्नु नियंत्रिसदे इद्दवनु ईश्वरनागिद्दरू अवनिगू आ कर्मद पापवु तगलुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -369,6 +429,11 @@ When kings and others, capable of protecting my fathers, protect them not, postp
 I am the lord of the creation, capable of punishing its iniquity. I am incapable of obeying your command. Capable of punishing this crime, if I abstain from so doing, men will once more have to undergo a similar persecution.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजरु मत्तु ईश्वररु समर्थरिद्दरू ऎल्लवू सरियागिये नडॆयुत्तिदॆ ऎंदु योचिसि नन्न तंदॆयरन्नु उळिसलिल्ल ऎंदाग नानु लोकगळ मत्तु अवुगळ ईश्वरर मेलॆ कृद्धनागिद्देनॆ. आदरू नानु निम्म मातुगळन्नु उल्लंघिसलारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजभिश्चेश्वरैश्चैव यदि वै पितरो मम।  
@@ -394,6 +459,11 @@ I am the lord of the creation, capable of punishing its iniquity. I am incapable
 <details><summary>Ganguli</summary>
 
 The fire of my wrath too that is ready to consume the worlds, if repressed, will certainly consume by its own energy my own self. Ye masters, I know that ye ever seek the good of the worlds: direct me, therefore, as to what may benefit both myself and the worlds.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु निम्म मातिनंतॆ नडॆदुकॊळ्ळदिद्दरॆ पुनः लोकगळ कष्टवन्नु तिळिदू समर्थनागिद्दरू उपेक्षॆमाडिदुदर पापवु ननगॆ बरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -426,6 +496,11 @@ The fire of my wrath too that is ready to consume the worlds, if repressed, will
 "Vasishtha continued, 'The Pitris replied saying, O, throw this fire that is born of thy wrath and that desireth to consume the worlds, into the waters. That will do thee good. The worlds, indeed, are all dependent on water (as their elementary cause). Every juicy substance containeth water, indeed the whole universe is made of water. Therefore, O thou best of Brahmanas, cast thou this fire of thy wrath into the waters. If, therefore, thou desirest it, O Brahmana, let this fire born of thy wrath abide in the great ocean, consuming the waters thereof, for it hath been said that the worlds are made of water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोकवन्ने सुडलु हॊरटिरुव नन्न सिट्टिनिंद हुट्टिद ई अग्नियन्नु नानु निग्रहिसिदॆनॆंदादरॆ नन्नन्ने तन्न तेजस्सिनिंद सुट्टुबिडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्चायं मन्युजो मेऽग्निर्लोकानादातुमिच्छति ।  
@@ -445,6 +520,11 @@ The fire of my wrath too that is ready to consume the worlds, if repressed, will
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीवॆल्लरू सर्वलोकहिताकांक्षिगळॆंदु तिळिदिद्देनॆ. आदुदरिंद ईश्वररे! ननगू लोकगळिगू ऒळ्ळॆयदागुवंथह उपायवन्नु हेळि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -471,6 +551,11 @@ The fire of my wrath too that is ready to consume the worlds, if repressed, will
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पितृगळु हेळिदरु: “लोकगळन्नु सुडलु इच्छिसुव निन्न सिट्टिनिंद हुट्टिद अग्नियन्नु नीरिनल्लि बिट्टु बिडु. लोकगळु नीरिन मेलॆये निंतिवॆ. निनगॆ मंगळवागलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य एष मन्युजस्तेऽग्निर्लोकानादातुमिच्छति ।  
@@ -495,6 +580,11 @@ _पितर बोले—_ और्व! तुम्हारे क्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्व रसगळू आपोमय मत्तु सर्व जगत्तू आपोमय. आदुदरिंद द्विजसत्तम! निन्न ई क्रोधाग्नियन्नु नीरिनल्लिये बिट्टुबिडु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -524,6 +614,11 @@ _पितर बोले—_ और्व! तुम्हारे क्र�
 <details><summary>Ganguli</summary>
 
 In this way, O thou sinless one, thy word will be rendered true, and the worlds with the gods will not be destroyed.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! ई रीति निन्न प्रतिज्ञॆयू सत्यवागुत्तदॆ मत्तु अमररिंद कूडिद लोकगळु पराभवहॊंदुवुदिल्ल.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -578,6 +673,13 @@ In this way, O thou sinless one, thy word will be rendered true, and the worlds 
 "Vasishtha continued, 'Then, O child, Aurva cast the fire of his wrath into the abode of Varuna. And that fire which consumeth the waters of the great ocean, became like unto a large horse's head which persons conversant with the Vedas call by the name of Vadavamukha. And emitting itself from that mouth it consumeth the waters of the mighty ocean. Blest be thou! It behoveth not thee, therefore, to destroy the worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठनु हेळिदनु: “मगू! नंतर और्वनु क्रोधदिंद जनिसिद आ अग्नियन्नु वरुणालयदल्लि विसर्जिसिदनु.
+
+अदु ऒंदु महा हयशिरवागि अदर बायियिंद अग्नियन्नु उगुळुत्ता महोदधिय नीरन्नु कुडियुत्तदॆ ऎंदु वेदविदरु तिळिदिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तं क्रोधजं तात और्वोऽग्निं वरुणालये।  
@@ -612,6 +714,11 @@ _वसिष्ठजी कहते हैं—_ पराशर! तब औ
 O thou Parasara, who art acquainted with the higher regions, thou foremost of wise men!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पराशर! ज्ञानवंतरल्लि श्रेष्ठ! आदुदरिंद परम धर्मवन्नु अरितिरुव नीनू कूड लोकवन्नु नाशपडिसुवुदु सरियल्ल. निनगॆ मंगळवागलि.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् त्वमपि भद्रं ते न लोकान् हन्तुमर्हसि।  
@@ -621,6 +728,11 @@ O thou Parasara, who art acquainted with the higher regions, thou foremost of wi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानियोंमें श्रेष्ठ पराशर! तुम्हारा कल्याण हो, तुम परलोकको भलीभाँति जानते हो; अतः तुम्हें भी समस्त लोकोंका विनाश नहीं करना चाहिये॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि चैत्रपर्वदल्लि और्वोपाख्यानदल्लि नूराऎप्पत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

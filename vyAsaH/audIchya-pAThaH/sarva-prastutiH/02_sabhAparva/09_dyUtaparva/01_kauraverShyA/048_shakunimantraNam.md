@@ -20,6 +20,11 @@ title_full = "048 पाण्डवोंपर विजय प्राप्
 
 पाण्डवोंपर विजय प्राप्त करनेके लिये शकुनि और दुर्योधनकी बातचीत
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुर्योधननु असूयॆपडुवुदु सरियल्लवॆंदु शकुनियु सलहॆ नीडुवुदु (1-11). पांडवरन्नु सोलिसलु उपायवेनॆंदु केळलु शकुनियु द्यूतवन्नु सूचिसुवुदु (12-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "048 पाण्डवोंपर विजय प्राप्
 <details><summary>Ganguli</summary>
 
 "Sakuni said.--'O Duryodhana, thou shouldst not be jealous of Yudhishthira. The sons of Pandu are enjoying what they deserve in consequence of their own good fortune. O slayer of foes, O great king, thou couldst not destroy them by repeatedly devising numberless plans, many of which thou hadst even put to practice. Those tigers among men out of sheer luck escaped all those machinations.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शकुनियु हेळिदनु: “दुर्योधन! युधिष्ठिरन कुरितु यावुदे रीतिय असूयॆ माडबेड. याकॆंदरॆ पांडवरु सदा भाग्यवंतरागिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _शकुनि बोला—_ दुर्योधन! तुम्हे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नीनु अवर मेलॆ अनेक उपाय प्रयत्नगळन्नु माडिद्दीयॆ. आदरॆ आ नरव्याघ्ररु भाग्यदिंदले विमुक्तरादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +113,11 @@ _शकुनि बोला—_ दुर्योधन! तुम्हे�
 <details><summary>Ganguli</summary>
 
 They have obtained Draupadi for wife and Drupada with his sons as also Vasudeva of great prowess as allies, capable of helping them in subjugating the whole world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथ्वियन्नु गॆल्लुवुदक्कॆ अवरु द्रौपदियन्नु पत्नियनागि, सुतर सहित द्रुपदनन्नु हागू वीर्यवान् वासुदेवनन्नु सहायकरन्नागि गॆद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -151,6 +171,11 @@ They have obtained Draupadi for wife and Drupada with his sons as also Vasudeva 
 And O king, having inherited the paternal share of the kingdom without being deprived of it they have grown in consequence of their own energy. What is there to make thee sorry for this?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु पृथ्वीपति तंदॆय भागवाद संपत्तन्नु पडॆदरु मत्तु अवरद्दे तेजस्सिनिंद अदन्नु वृद्धिसिदरु. अदरल्लि दुःखपडुवंथहुदु एनिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लब्धश्चानभिभूतार्थैः पित्र्योंऽशः पृथिवीपते ।  
@@ -176,6 +201,13 @@ And O king, having inherited the paternal share of the kingdom without being dep
 <details><summary>Ganguli</summary>
 
 Having gratified Hustasana, Dhananjaya hath obtained the bow Gandiva and the couple of inexhaustible quivers and many celestial weapons. With that unique bow and by the strength of his own arms also he hath brought all the kings of the world under his sway. What is there to make thee sorry for this?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महेषुधी धनंजयनु हुताशननन्नु तृप्तिगॊळिसि गांडीववन्नू, अक्षय बत्तळिकॆगळन्नू, दिव्यास्त्रगळन्नू पडॆदनु.
+
+आ उत्तम धनुस्सिनिंद मत्तु तन्नदे बाहुवीर्यदिंद अवनु महीपालरन्नु वशगॊळिसिदनु. अदरल्लि बेसरपडुवंथहुदु एनिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -205,6 +237,11 @@ Having gratified Hustasana, Dhananjaya hath obtained the bow Gandiva and the cou
 Having saved the Asura Maya from a conflagration, Arjuna, that slayer of foes, using both his hands with equal skill, caused him to build that assembly house.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ परंतप सव्यसाचियु दहिसुत्तिरुव अग्नियिंद दानव मयनन्नु उळिसि अवनिंद सभॆयन्नु कट्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निदाहान्मयं चापि मोक्षयित्वा स दानवम्।  
@@ -230,6 +267,13 @@ Having saved the Asura Maya from a conflagration, Arjuna, that slayer of foes, u
 <details><summary>Ganguli</summary>
 
 And it is for this also that commanded by Maya, those grim Rakshasas called Kinkaras supported that assembly house. What is there in this to make thee sorry? Thou hast said, O king, that thou art without allies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदे मयन हेळिकॆयंतॆ किंकररॆंब हॆसरिन भयंकर राक्षसरु आ सभॆयन्नु नडॆसुत्तिद्दारॆ. इदरल्लि दुःखिसुवुदादरू एनिदॆ?
+
+भारत! राजन्! निन्न सहायकरु यारू इल्ल ऎंदु हेळुत्तिद्दीयल्ल. अदु सुळ्ळु! निन्न महारथि सहोदररे निन्न सहायकरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -259,6 +303,13 @@ And it is for this also that commanded by Maya, those grim Rakshasas called Kink
 <details><summary>Ganguli</summary>
 
 This, O Bharata, is not true. These thy brothers are obedient to thee. Drona of great prowess and wielding the large bow along with his son, Radha's son Karna, the great warrior Gautama (Kripa), myself with my brothers and king Saumadatti--these are thy allies. Uniting thyself with these, conquer thou the whole of the earth.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये तन्न धीमंत पुत्र सहित महेष्वास द्रोण, सूतपुत्र राधेय, मत्तु महारथि गौतमि इवरू निन्नवरे.
+
+सोदररॊंदिगॆ नानू कूड, मत्तु वीर्यवंत सौमदत्ति, इवरॆल्लर जॊतॆगूडि नीनु इडी वसुंधरॆयन्ने जयिसबहुदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -303,6 +354,13 @@ This, O Bharata, is not true. These thy brothers are obedient to thee. Drona of 
 "Duryodhana said,--'O king, with thee, as also with these great warriors, I shall subjugate the Pandavas, if it pleases thee. If I can now subjugate them, the world will be mine and all the monarchs, and that assembly house so full of wealth.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “राजन्! नीनु ऒप्पुवुदादरॆ, निन्न मत्तु इतर महारथिगळॊडगूडि अवरन्नु सोलिसुत्तेनॆ.
+
+अवरन्नु सोलिसिदाग ई महि, सर्व पृथिवीपालरु, आ सभॆ, आ महा ऐश्वर्य ऎल्लवू नन्नदागुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया च सहितो राजन्नेतैश्चान्यैर्महारथैः।  
@@ -337,6 +395,11 @@ _दुर्योधनने कहा—_ राजन्! यदि तु�
 "Sakuni replied,--'Dhananjaya and Vasudeva, Bhimasena and Yudhishthira, Nakula and Sahadeva and Drupada with his sons,--these cannot be vanquished in battle by even the celestials, for they are all great warriors wielding the largest bows, accomplished in weapons, and delighting in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शकुनियु हेळिदनु: “आ महारथि, महेष्वास, कृतास्त्र मत्तु युद्धदुर्मद धनंजय, वासुदेव, भीमसेन, युधिष्ठिर, नकुल, सहदेव मत्तु पुत्रर सहित द्रुपद इवरन्नु बलदिंद युद्धदल्लि जयिसलु सुरगणरिगू शक्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनंजयो वासुदेवो भीमसेनो युधिष्ठिरः।  
@@ -362,6 +425,11 @@ _शकुनि बोला—_ राजन्! अर्जुन, श्र
 <details><summary>Ganguli</summary>
 
 But, O king, I know the means by which Yudhishthira himself may be vanquished.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आदरॆ युधिष्ठिरनन्नु हेगॆ सोलिसबहुदु ऎन्नुवुदन्नु नानु तिळिदिद्देनॆ. अदन्नु केळु मत्तु अदरंतॆ माडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -393,6 +461,11 @@ But, O king, I know the means by which Yudhishthira himself may be vanquished.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “माव! सुहृदयरिगॆ मत्तु इतर महात्मरिगॆ अप्रमादवागद रीतियल्लि अवरन्नु जयिसलु शक्यविद्दरॆ अदन्नु हेळु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +502,11 @@ _दुर्योधनने कहा—_ मामाजी! यदि म�
 Listen to me and adopt it.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शकुनियु हेळिदनु: “कौंतेयनु द्यूतप्रिय. आदरॆ जूजाडुवुदु अवनिगॆ गॊत्तिल्ल. आह्वानिसिदरॆ आ राजेंद्रनिगॆ निराकरिसलु कष्टवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्यूतप्रियश्च कौन्तेयो न स जानाति देवितुम्।  
@@ -448,6 +526,11 @@ _शकुनि बोला—_ राजन्! कुन्तीनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु जूजिनल्लि कुशल मत्तु इदरल्लि नन्न सरिसमनु मूरू लोकगळल्लियू, भूमियल्लियू यारू इल्ल. कौंतेयनन्नु द्यूतक्कॆ आह्वानिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -473,6 +556,11 @@ _शकुनि बोला—_ राजन्! कुन्तीनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! पुरुषर्षभ! जूजाटदल्लि नन्न ई कुशलतॆयिंद निश्चयवागियू अवन राज्य मत्तु संपत्तन्नु निन्नदागिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -514,6 +602,11 @@ _शकुनि बोला—_ राजन्! कुन्तीनन्�
 "Duryodhana said 'O son of Suvala, thou thyself represent properly all this to Dhritarashtra, the chief of the Kurus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधन! इवॆल्लवन्नु नीनु राजनिगॆ निवेदिसु. निन्न तंदॆयु अप्पणॆयित्तरॆ नानु अवनन्नु जयिसुत्तेनॆ. संशयवे इल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं तु सर्वं त्वं राज्ञे दुर्योधन निवेदय।  
@@ -544,6 +637,11 @@ _शकुनि बोला—_ राजन्! कुन्तीनन्�
 I shall not be able to do so.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “सौबल! नीने इदन्नु कुरुमुख्य धृतराष्ट्रनल्लि सरियाद रीतियल्लि हेळबेकु. ई विषयवन्नु प्रस्तापिसलु ननगॆ साध्यविल्ल.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमेव कुरुमुख्याय धृतराष्ट्राय सौबल।  
@@ -553,6 +651,11 @@ I shall not be able to do so.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _दुर्योधनने कहा—_ सुबलनन्दन! आप ही कुरुकुलके प्रधान महाराज धृतराष्ट्रसे इन सब बातोंको यथोचित रूपसे कहिये। मैं स्वयं कुछ नहीं कह सकूँगा॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि द्यूतपर्वदल्लि दुर्योधनसंताप ऎन्नुव नलवत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "038 नारदजीके सम्मुख युधिष्
 
 नारदजीके सम्मुख युधिष्ठिरका धृतराष्ट्र आदिके लौकिक अग्निमें दग्ध हो जानेका वर्णन करते हुए विलाप और अन्य पाण्डवोंका भी रोदन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरन शोक (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "038 नारदजीके सम्मुख युधिष्
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'When such a fate overtook that high-souled monarch who was engaged in austere penances, notwithstanding the fact of his having such kinsmen as ourselves all alive, it seems to me, O regenerate one, that the end of human beings is difficult to guess.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: "बंधुगळाद नावु इद्दरू उग्रतपस्सिनल्लि निरतनागिद्द आ महात्मन निधनवु अनाथन रीतियल्लि आगिहोयितु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _युधिष्ठिर बोले—_ भगवन्! हम-जैस�
 Alas, who would have thought that the son of Vichitraviryya would thus be burnt to death. He had a hundred sons each endued with mighty arms and possessed of great prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैचित्रवीर्यनु ई रीति काड्गिच्चिनल्लि सुट्टुहोदनॆंदरॆ मनुष्यन गतियन्नु तिळिदुकॊळ्ळुवुदु कष्टसाध्य ऎंदु नन्न मत.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्विज्ञेया गतिर्ब्रह्मन् पुरुषाणां मतिर्मम।  
@@ -78,6 +93,11 @@ Alas, who would have thought that the son of Vichitraviryya would thus be burnt 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नूरु मक्कळन्नु हॊंदिद्द, स्वयं ताने हत्तु साविर आनॆगळ बलवुळ्ळवनागिद्द आ श्रीमान् राजनु काड्गिच्चिनिंद सुट्टुहोदनु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -102,6 +122,11 @@ Alas, who would have thought that the son of Vichitraviryya would thus be burnt 
 <details><summary>Ganguli</summary>
 
 The king himself had the strength of ten thousand elephants. Alas, even he has been burnt to death in a forest-conflagration! Alas, he who had formerly been fanned with palm leaves by the fair hands of beautiful women was fanned by vultures with their wings after he had been burnt to death in a forest-conflagration!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ यारिगॆ सुंदर स्त्रीयरु ताळेगरिय बीसणिगॆगळिंद गाळियन्नु बीसुत्तिद्दरो अवनु ईग काड्गिच्चिगॆ सिलुकि रणहद्दुगळु रॆक्कॆगळिंद गाळियन्नु बीसुवंतॆ आगिहोयितु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -129,6 +154,11 @@ The king himself had the strength of ten thousand elephants. Alas, even he has b
 He who was formerly roused from sleep every morning by bands of Sutas and Magadhas had to sleep on the bare ground through the acts of my sinful self.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मलगिद्दाग याव प्रभुवन्नु सूत-मागध गुंपुगळु ऎब्बिसुत्तिद्दवो आ नृपतियु नन्न पापकर्मगळिंदागि नॆलदमेलॆ मलगिकॊळ्ळुवंतायितु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूतमागधसंघैश्च शयानो यः प्रबोध्यते।  
@@ -152,6 +182,11 @@ He who was formerly roused from sleep every morning by bands of Sutas and Magadh
 <details><summary>Ganguli</summary>
 
 I do not grieve for the famous Gandhari who had been deprived of all her children.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्ररन्नु कळॆदुकॊंड यशस्विनी गांधारियु कुरितु नानु शोकिसुत्तिल्ल. पतिव्रतॆयागिद्द अवळु पतिलोकवन्नु पडॆदुकॊंडिद्दाळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -179,6 +214,11 @@ I do not grieve for the famous Gandhari who had been deprived of all her childre
 Observing the same vows as her husband, she has attained to those very regions which have become his. I grieve, however, for Pritha who, abandoning the blazing prosperity of her sons, became desirous of residing in the woods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ समृद्धवाद मत्तु उज्वलवाद पुत्रैश्वरवन्नु त्यजिसि वनवासवन्नु बयसिद पृथॆय कुरितु दुःखिसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथामेव च शोचामि या पुत्रैश्वर्यमृद्धिमत्।  
@@ -202,6 +242,11 @@ Observing the same vows as her husband, she has attained to those very regions w
 <details><summary>Ganguli</summary>
 
 Fie on this sovereignty of ours, fie on our prowess, fie on the practices of Kshatriyas!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नम्म ई राज्यक्कॆ धिक्कार! ई बलक्कॆ धिक्कार! पराक्रमक्कॆ धिक्कार! क्षत्रधर्मक्कॆ धिक्कार! जीवितरागिरुव नावू मृतरादंतॆये!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -229,6 +274,11 @@ Fie on this sovereignty of ours, fie on our prowess, fie on the practices of Ksh
 Though alive, we are really dead!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजवरोत्तम! राज्यवन्नु तॊरॆदु वनवासवन्नु आकॆयु बयसिदळॆंदरॆ कालद गतियु अत्यंत सूक्ष्मवादुदष्टे!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुसूक्ष्मा किल कालस्य गतिर्द्विजवरोत्तम।  
@@ -254,6 +304,11 @@ Though alive, we are really dead!
 O foremost of superior Brahmanas, the course of Time is very subtle and difficult to understand, inasmuch as Kunti, abandoning sovereignty, became desirous of taking up her abode in the forest. How is it that she who was the mother of Yudhishthira, of Bhima, of Vijaya, was burnt to deathlike a helpless creature. Thinking of this I become stupefied. In vain was the deity of fire gratified at Khandava by Arjuna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरन, भीमन मत्तु विजयन जननियु अनाथॆयंतॆ हेगॆ सुट्टुहोदळु ऎंदु चिंतिसिये नानु मूर्छॆगॊळ्ळुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरस्य जननी भीमस्य विजयस्य च।  
@@ -277,6 +332,11 @@ O foremost of superior Brahmanas, the course of Time is very subtle and difficul
 <details><summary>Ganguli</summary>
 
 Ingrate that he is, forgetting that service he has burnt to death the mother of his benefactor! Alas, how could that deity burn the mother of Arjuna. Putting on the guise of a Brahmana, he had formerly come to Arjuna for soliciting a favour. Fie on the deity of fire!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+खांडवदल्लि सव्यसाचियु अग्नियन्नु तृप्तिगॊळिसिदुदु व्यर्थवागि होयितु. आ उपकारवन्नु स्मरिसदॆये इद्द अग्नियु कृतघ्ननॆंदु ननगन्निसुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -305,6 +365,11 @@ Ingrate that he is, forgetting that service he has burnt to death the mother of 
 Fie on the celebrated success of Partha's shafts!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणन वेषधरिसि भिक्षार्थियागि सव्यसाचिय बळिबंदिद्द आ भगवंतनु तायियन्नु सुट्टनॆंदरॆ आ अग्निगॆ धिक्कार! पार्थन विश्रुत सत्यसंधतॆगू धिक्कार!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्रादहत् स भगवान् मातरं सव्यसाचिनः।  
@@ -325,6 +390,11 @@ Fie on the celebrated success of Partha's shafts!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन्! पृथिवीपतियु वृथा अग्नियल्लि समावेशनादनॆंदरॆ इदक्किंतलू कष्टतरवादुदु बेरॆ एनू ननगॆ तोचुत्तिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -349,6 +419,11 @@ Fie on the celebrated success of Partha's shafts!
 <details><summary>Ganguli</summary>
 
 This is another incident, O holy one, that appears to me to be productive of greater misery, for that lord of Earth met with death by union with a fire that was not sacred. How could such a death overtake that royal sage of Kuru's race who, after having ruled the whole Earth, was engaged in the practice of penances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तपस्वियू राजर्षियू आगिद्दुकॊंडु ई भूमियन्ने आळिद आ कौरवनिगॆ ई विधद मृत्युवु हेगायितु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -376,6 +451,11 @@ This is another incident, O holy one, that appears to me to be productive of gre
 In that great forest there were fires that had been sanctified with mantras. Alas, my father has made his exit from this world, coming in contact with an unsanctified fire!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मंत्रपूतवाद अवन मूरु अग्निगळु जॊतॆयल्लिद्दिद्दरू नन्न तंदॆयु वृथा महावनद काड्गिच्चिगॆ सेरि निधन हॊंदिदनु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिष्ठत्सु मन्त्रपूतेषु तस्याग्निषु महावने ॥ १५ ॥  
@@ -395,6 +475,11 @@ In that great forest there were fires that had been sanctified with mantras. Ala
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृशळागि नरनाडिगळन्नु मात्रवे हॊंदिद्द पृथॆयु महाभयदिंद "हा मगू! हा धर्मराज!" ऎंदु कूगिकॊंडिरबहुदॆंदु ननगन्निसुत्तिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -419,6 +504,11 @@ In that great forest there were fires that had been sanctified with mantras. Ala
 <details><summary>Ganguli</summary>
 
 I suppose that Pritha, emaciated and reduced to a form in which all her nerves became visible, must have trembled in fear and cried aloud, saying,--O son Yudhishthira, and awaited the terrible approach of the conflagration. She must have also said,--O Bhima, rescue me from this danger--when she, my mother, was surrounded on all sides by that terrible conflagration.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+"भीम! कापाडु!" ऎंदु भयदिंद कूगिकॊळ्ळुत्ता अरण्यदल्लॆल्ला ऎद्दु-बिद्दु ऒद्दाडुत्तिद्द नन्न तायियन्नु दावाग्नियु सुट्टु भस्ममाडिरबहुदु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -446,6 +536,11 @@ I suppose that Pritha, emaciated and reduced to a form in which all her nerves b
 Among all her sons, Sahadeva, was her darling. Alas, that heroic son of Madravati did not rescue her.' Hearing these lamentations of the king, those persons that were present there began to weep, embracing each other. In fact, the five sons of Pandu were so stricken with grief that they resembled living creatures at the time of the dissolution of the universe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळिगॆ प्रियनागिद्द, पुत्ररल्लिये अधिकनागिद्द वीर माद्रवतीसुत सहदेवनू कूड अवळन्नु आ आपत्तिनिंद बिडिसलागलिल्ल!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवः प्रियस्तस्याः पुत्रेभ्योऽधिक एव तु ॥ १८ ॥  
@@ -471,6 +566,11 @@ Among all her sons, Sahadeva, was her darling. Alas, that heroic son of Madravat
 The sound of lamentations uttered by those weeping heroes, filling the spacious chambers of the palace, escaped therefrom and penetrated the very welkin."'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन आ मातुगळन्नु केळि पंच पांडवरॆल्लरू दुःखार्तरागि परस्पररन्नु आलंगिसिकॊंडु युगक्षयदल्लि पीडॆगॊळगागुव भूतगळंतॆ गोळाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा रुरुदुः सर्वे समालिङ्‌ग्य परस्परम् ॥ १९ ॥  
@@ -491,6 +591,11 @@ The sound of lamentations uttered by those weeping heroes, filling the spacious 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गट्टियागि रोदिसुत्तिद्द आ पुरुषेंद्रर अळुविन ध्वनियु प्रासादद आवरणवॆल्लवन्नू तुंबिकॊंडु हॊरहोगलारदे भूम्यंतरिक्षगळल्लि प्रतिध्वनिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तु पुरुषेन्द्राणां रुदतां रुदितस्वनः ॥ २० ॥  
@@ -500,6 +605,11 @@ The sound of lamentations uttered by those weeping heroes, filling the spacious 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वहाँ रोदन करते हुए उन पुरुषप्रवर पाण्डवोंके रोनेका शब्द महलके विस्तारसे अवरुद्ध हुए भूतल और आकाशमें गूँजने लगा॥२०-२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि आश्रमवासिकपर्वदल्लि नरदागमनपर्वदल्लि युधिष्ठिरविलाप ऎन्नुव नल्वत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

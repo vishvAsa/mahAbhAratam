@@ -20,6 +20,11 @@ title_full = "003 नकुल, सहदेव तथा द्रौपदी�
 
 नकुल, सहदेव तथा द्रौपदीद्वारा अपने-अपने भावी कर्तव्योंका दिग्दर्शन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विराटनृपनल्लि ग्रंथिकनॆंब हॆसरन्निट्टुकॊंडु अश्वबंधुवागुत्तेनॆंदु नकुलनु (1-4) मत्तु विराटनल्लि तंतिपालनॆंब गोसंख्यातनागुत्तेनॆंदु सहदेवनु (5-11) निर्धरिसुवुदु. केशकर्मदल्लि कुशलळाद सैरंध्रि ऎंदु हेळिकॊंडु नन्नन्नु अडगिसिकॊंडिरुत्तेनॆ ऎंदु द्रौपदियु हेळुवुदु (12-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -75,6 +80,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Yudhishthira said, "Tender, possessed of a graceful presence, and deserving of every luxury as thou art, what office wilt thou, O heroic Nakula, discharge while living in the dominions of that king? Tell me all about it!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “मगु नकुल! सुकुमारनू, सुंदरनू, सुखार्हनू, शूरनू आद नीनु अल्लि एनु माडुवॆ? ”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं त्वं नकुल कुर्वाणस्तत्र तात चरिष्यसि।  
@@ -100,6 +110,11 @@ _युधिष्ठिरने पूछा—_ नकुल! तुम र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नकुलनु हेळिदनु: “नानु विराटनृपनल्लि अश्वबंधुवागुत्तेनॆ. ग्रंथिकनॆंब हॆसरन्निट्टुकॊंडु ननगॆ प्रियवाद ई कॆलसवन्नु माडुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -130,6 +145,11 @@ _नकुल बोले—_ राजन्! मैं राजा विर
 <details><summary>Ganguli</summary>
 
 Nakula said, "Under the name of Granthika, I shall become the keeper of the horses of king Virata. I have a thorough knowledge (of this work) and am skilful in tending horses. Besides, the task is agreeable to me, and I possess great skill in training and treating horses; and horses are ever dear to me as they are to thee, O king of the Kurus. At my hands even colts and mares become docile; these never become vicious in bearing a rider or drawing a car.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुराज! अश्वशिक्षॆयल्लि हागू अश्व चिकित्सॆयल्लि कुशलनागिरुव ननगू कूड निन्नंतॆ अश्वगळु सततवू प्रिय.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -171,6 +191,11 @@ And those persons in the city of Virata that may enquire of me, I shall, O bull 
 [^g4_4_3_2_n2]: A difference reading is observable here. The sense, however, is the same.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विराटनगरद जनरु नन्नन्नु केळिदरॆ इदन्ने हेळिकॊंडु वासिसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये मामामन्त्रयिष्यन्ति विराटनगरे जनाः।  
@@ -210,6 +235,11 @@ Yudhishthira said, "How wilt thou, O Sahadeva, bear thyself before that king? An
 Sahadeva replied, "I will become a keeper of the kine of Virata's king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “मगु सहदेव! अवनल्लि नीनु हेगॆ वासिसुवॆ? नीनु हेगॆ वेष मरॆसिकॊंडिरुवॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेव कथं तस्य समीपे विहरिष्यसि।  
@@ -240,6 +270,11 @@ _युधिष्ठिरने सहदेवसे पूछा—_ भै
 I am skilled in milking kine and taking their history as well as in taming their fierceness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहदेवनु हेळिदनु: “महीपति विराटन गोसंख्यातनागुत्तेनॆ. गोवुगळन्नु पळगिसुवुदरल्लि, हालुकरॆयुवुदरल्लि मत्तु ऎणिसुवुदरल्लि नानु कुशल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोसंख्याता भविष्यामि विराटस्य महीपतेः।  
@@ -268,6 +303,11 @@ _सहदेवने कहा—_ महाराज! मैं राजा 
 <details><summary>Ganguli</summary>
 
 Passing under the name of Tantripal, I shall perform my duties deftly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तंतिपालनॆंब ख्यातनामदिंद निपुणनागि नडॆदुकॊळ्ळुत्तेनॆ. इदन्नु तिळिदु निन्न मानसिक कळवळ तॊलगलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -326,6 +366,11 @@ Passing under the name of Tantripal, I shall perform my duties deftly.
 Let thy heart's fever be dispelled.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! हिंदॆ नाने निन्न गोवुगळ कॆलसवन्नु सततवू निर्वहिसुत्तिद्दॆ. आ कॆलसदल्लि नन्न कौशल्यवन्नु नीनु तिळिदिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं हि सततं गोषु भवता प्रहितः पुरा।  
@@ -347,6 +392,13 @@ Let thy heart's fever be dispelled.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महीपते! गोवुगळ लक्षण, चरित मत्तु मंगल ऎल्लवन्नू नानु चॆन्नागि तिळिदुकॊंडिद्देनॆ.
+
+राजन्! यावुदर केवल मूत्रवन्नु मूसि गॊड्डु हसुगळू कूड ईयुत्तवॆयो अंथह पूजितलक्षणगळन्नुळ्ळ होरिगळन्नू तिळिदिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -381,6 +433,11 @@ Let thy heart's fever be dispelled.
 <details><summary>Ganguli</summary>
 
 Formerly I was frequently employed to look after thy kine, and, O Lord of earth, I have a particular knowledge of that work. And, O monarch, I am well-acquainted with the nature of kine, as also with their auspicious marks and other matters relating to them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सदा ननगॆ संतोषवन्नु नीडुव ई रीतियल्लिये अल्लि वासिसुवॆनु. इतररु नन्नन्नु तिळियलाररु. पार्थिव! निनगॆ इदु इष्टवागुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -423,6 +480,11 @@ Formerly I was frequently employed to look after thy kine, and, O Lord of earth,
 I can also discriminate bulls with auspicious marks, the scent of whose urine may make even the barren being forth child. Even thus will I live, and I always take delight in work of this kind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “मातॆयंतॆ परिपालन योग्यळाद, अक्कनंतॆ पूजनीयळाद, नम्म प्राणगळिगिंथलू दॊड्डवळाद नम्म प्रिय भार्यॆ, इतर स्त्रीयरंतॆ याव कॆलसवन्नू माडलरियद द्रौपदि कृष्णॆयु याव कार्यवन्नु माडुवळु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इयं हि नः प्रिया भार्या प्राणेभ्योऽपि गरीयसी।  
@@ -449,6 +511,11 @@ _युधिष्ठिर बोले—_ यह द्रुपदकुम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हुट्टिदागिनिंद मालॆ, सुगंध, अलंकार मत्तु विविधवस्त्रगळ हॊरतागि बेरॆ एनन्नू तिळियदिरुव ई भामिनी, सुकुमारि, बालकि, राजपुत्रि, यशस्विनी, पतिव्रतॆ, महाभागॆयु हेगॆ नडॆदुकॊळ्ळुवळु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -520,6 +587,13 @@ Yudhishthira said, "This is our beloved wife dearer to us than our lives. Verily
 Draupadi replied, "There is a class of persons called Sairindhris, who enter the services of other. Other females, however (that are respectable) do not do so. Of this class there are some. I shall give myself out as a Sairindhri, skilled in dressing hair. And, O Bharata, on being questioned by the king, I shall say that I served as a waiting woman of Draupadi in Yudhishthira's household. I shall thus pass my days in disguise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “भारत! लोकदल्लि रक्षणॆयिल्लद सैरंध्रियरॆंब दासियरिरुत्तारॆ. इतर स्त्रीयरु इवरंतॆ इरुवुदिल्लवॆन्नुवुदु लोकनिश्चय.
+
+नीनु नन्नन्नु केळिदुदक्कॆ नानु केशकर्मदल्लि कुशलळाद सैरंध्रि ऎंदु हेळिकॊंडु नन्नन्नु अडगिसिकॊंडिरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैरन्ध्र्यो रक्षिता लोके भुजिष्याः सन्ति भारत।  
@@ -568,6 +642,11 @@ _द्रौपदीने कहा—_ भारत! इस जगत्‌�
 And I shall serve the famous Sudeshna, the wife of the king. Surely, obtaining me she will cherish me (duly).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यशस्विनी राजभार्यॆ सुदेष्णॆय बळि इरुत्तेनॆ. नन्नन्नु पडॆद अवळु रक्षिसुत्ताळॆ. इदर कुरितु निनगॆ दुःख बेड.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मगुप्ता चरिष्यामि यन्मां त्वं परिपृच्छसि ॥ २० ॥  
@@ -609,6 +688,11 @@ Do not grieve so, O king." [^g4_4_3_6_n1]
 [^g4_4_3_6_n1]: An independent female artisan working in another person's house.--Wilson.
 
 "Yudhishthira said, "O Krishna, thou speakest well. But O fair girl, thou wert born in a respectable family.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “कृष्णे! कुलदल्लि हुट्टिदवरंतॆ मंगळकर ऒळ्ळॆय मातुगळन्ने आडिद्दीयॆ. साध्वीव्रतदल्लिरुव नीनु पापवन्नरितिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -654,6 +738,11 @@ Chaste as thou art, and always engaged in observing virtuous vows, thou knowest 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कल्याणि! वहाँ ऐसा बर्ताव करना, जिससे वे पापी शत्रु फिर सुखी होनेका अवसर न पा सकें; वे तुम्हें किसी तरह पहचान न सकें॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद विराटपर्वदल्लि वैराटपर्वदल्लि युधिष्ठिर मॊदलादवर समालोचनॆयल्लि मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

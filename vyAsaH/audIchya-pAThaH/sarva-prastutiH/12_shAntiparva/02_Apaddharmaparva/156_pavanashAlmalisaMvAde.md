@@ -14,6 +14,11 @@ title_full = "156 नारदजीकी बात सुनकर वाय�
 
 नारदजीकी बात सुनकर वायुका सेमलको धमकाना और सेमलका वायुको तिरस्कृत करके विचारमग्न होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नारदन मातुगळन्नु केळि वायुवु शाल्मलियन्नु बॆदरिसुवुदु मत्तु शाल्मलियु मनस्सिनल्लिये योचिसिदुदु (1-18).  शाल्मलियु सोलन्नु स्वीकरिसिदुदु मत्तु बलशालियॊंदिगॆ वैरवन्नु कट्टिकॊळ्ळबारदॆंब उपदेश (19-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "156 नारदजीकी बात सुनकर वाय�
 "Bhishma continued, 'Having said these words unto the Salmali. that foremost of all persons conversant with Brahma, viz., Narada, represented unto the god of the wind all that the Salmali had said about him.'
 
 "Narada said, 'There is a certain Salmali on the breast of Himavat, adorned with branches and leaves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजेंद्र! शाल्मलिगॆ हीगॆ हेळि ब्रह्मवित्तम नारदनु पवननिगॆ शाल्मलिय मातुगळॆल्लवन्नू हेळिदनु. [^bmr_12_151_151_1]
+
+[^bmr_12_151_151_1]: गीता प्रॆस् नल्लि ई अध्यायवू कूड ऎरडु अध्यायगळन्नागि कॊडलागिदॆ. श्लोक १-१८ ऒंदु अध्याय मत्तु १९-३४ इन्नॊंदु अध्याय.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +78,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“वायो! हिमालयद पृष्ठभागदल्लि अतिदॊड्ड परिवारयुक्तवाद ऒंदु शाल्मली वृक्षविदॆ. दॊड्ड बुडविरुव मत्तु विशाल शाखॆगळिरुव आ वृक्षवु निन्नन्नु अपमानिसुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिमवत्पृष्ठजः कश्चिच्छाल्मलिः परिवारवान् ।  
@@ -91,6 +108,11 @@ _नारदजीने कहा—_ वायुदेव! हिमाल�
 His roots extend deep into the earth and his branches spread wide around. That tree, O god of the wind disregards thee. He spoke many words fraught with abuse of thyself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! वायो! अवनु निन्न विषयदल्लि अनेक आक्षेपयुक्त मातुगळन्नाडिद्दानॆ. अवुगळन्नु निन्न ऎदिरु हेळुवुदु उचितवल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुव्याक्षेपयुक्तानि त्वामाह वचनानि सः।  
@@ -114,6 +136,11 @@ His roots extend deep into the earth and his branches spread wide around. That t
 <details><summary>Ganguli</summary>
 
 It is not proper, O Wind, that I should repeat them in thy hearing. I know, O Wind, that thou art the foremost of all created things. I know too that thou art a very superior and very mighty being, and that in wrath thou resemblest the Destroyer himself.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वायो! नानु निन्नन्नु अरितिद्देनॆ. नीनु समस्त प्राणभृतरल्लि श्रेष्ठनु. वरिष्ठनु मत्तु गरिष्ठनु. क्रोधदल्लि नीनु वैवस्वतन समनागिद्दीयॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -148,6 +175,11 @@ It is not proper, O Wind, that I should repeat them in thy hearing. I know, O Wi
 "The Wind-god said, 'O Salmali, thou hast spoken in derogation of me before Narada.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदन ई मातन्नु केळि समीरणनु क्रुद्धनागि शाल्मली वृक्षद बळिबंदु ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् तु वचनं श्रुत्वा नारदस्य समीरणः।  
@@ -173,6 +205,11 @@ _भीष्मजी कहते हैं—_ राजन्! नारद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“शाल्मले! नीनु नारदन ऎदिरु नन्न निंदनॆयन्नु माडिद्दीयॆ. नानु वायु. निनगॆ नन्न बल मत्तु प्रभावगळन्नु तोरिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शाल्मले नारदो गच्छंस्त्वयोक्तो मद्विगर्हणम्।  
@@ -196,6 +233,13 @@ _वायु बोले—_ सेमल! तुमने इधरसे ज
 <details><summary>Ganguli</summary>
 
 Know that I am the god of the wind. I shall certainly show thee my power and might. I know thee well. Thou art no stranger to me. The puissant Grandsire, while engaged in creating the world, had for a time rested under thee. It is in consequence of this incident that I have hitherto shown thee grace.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृक्षवे! नीनु ननगॆ गॊत्तिल्लवॆंदेनिल्ल. नानु निन्नन्नु चॆन्नागि तिळिदुकॊंडिद्देनॆ. पितामहनु प्रजॆगळन्नु सृष्टिसुवाग निन्न नॆरळिनल्लि विश्रांतियन्नु पडॆदिद्दनु. [^bmr_12_151_151_2]
+
+[^bmr_12_151_151_2]: अहं त्वामभिजानामि ऎंब पाठांतरविदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -224,6 +268,11 @@ Know that I am the god of the wind. I shall certainly show thee my power and mig
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्बुद्धे! वृक्षगळल्लि अधम! अवनु निन्न कॆळगॆ विश्रांतिहॊंदिदुरिंदले नानु निन्न मेलॆ कृपॆयन्नु तोरिसिद्दॆ मत्तु इदे निन्न रक्षॆयागित्तु. नीनु निन्न वीर्यदिंद रक्षिसल्पट्टिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य विश्रमणादेष प्रसादो मत्कृतस्तव।  
@@ -251,6 +300,13 @@ O worst of trees, it is for this that thou standest unharmed, and not in consequ
 "Bhishma continued, 'Thus addressed, the Salmali laughed in derision and replied, saying, 'O god of the wind, thou art angry with me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अन्य सामान्यरंतॆ नीनु नन्नन्नु अपमानिसिरुवॆयादुदरिंद नानु निनगॆ नन्न आ रूपवन्नु तोरिसुत्तेनॆ यावुदरिंद नीनु नन्नन्नु पुनः अपमानिसुवुदिल्ल.” [^bmr_12_151_151_3]
+
+[^bmr_12_151_151_3]: यथा मां नावमन्यसे।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यन्मां त्वमवजानीषे यथान्यं प्राकृतं तथा।  
@@ -276,6 +332,11 @@ O worst of trees, it is for this that thou standest unharmed, and not in consequ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पवनन आ मातन्नु केळि शाल्मलियु नगुत्ता हेळितु: “पवन! क्रुद्धनागि स्वयं नीनु निन्न ऎल्ल शक्तियन्नू तोरिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्ततः प्राह शाल्मलिः प्रहसन्निव।  
@@ -299,6 +360,13 @@ _भीष्मजी कहते हैं—_ राजन्! पवनद�
 <details><summary>Ganguli</summary>
 
 Do not forbear showing the extent of thy might. Do thou vomit all thy wrath upon me. By giving way to thy wrath, what wilt thou do to me? Even if thy might had, been thy own (instead of being derived), I would not still have been afraid of thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पवन! निन्न क्रोधवन्नु नन्न मेलॆ सुरिसु. नीनु क्रुद्धनागि ननगेनु माडबल्लॆ? नीनु ननगिंत हॆच्चु प्रभावशालियागिद्दरू नानु निनगॆ हॆदरुवुदिल्ल.” [^bmr_12_151_151_4]
+
+[^bmr_12_151_151_4]: गीता प्रॆस् नल्लि इदर नंतर ई अधिक श्लोकगळिवॆ: बलाधिकोऽहं त्वत्तश्च न भीः कार्या मया तव।   ये तु बुद्ध्या हि बलिनस्ते भवंति बलीयसः।   प्राणमात्रबला ये वै नैव ते बलिनो मताः।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -354,6 +422,11 @@ I am superior to thee in might. I should not be afraid of thee. They are really 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद पवननु हेळिदनु: “आयितु! नाळॆ नानु निनगॆ नन्न पराक्रमवन्नु तोरिसुत्तेनॆ.” अष्टरल्लिये रात्रियायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवमुक्तः पवनः श्व इत्येवाब्रवीद् वचः ॥ १३ ॥  
@@ -383,6 +456,11 @@ I am superior to thee in might. I should not be afraid of thee. They are really 
 <details><summary>Ganguli</summary>
 
 Thus addressed, the Wind-god said, 'Tomorrow I shall test thy strength.' After this, night came.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग शाल्मलियु वायुवु माडलिरुव कृत्यवन्नु तन्न मनस्सिनल्लिये योचिसि वायुविगॆ समनाद बलशालियु तानु अल्लवॆंदु तिळिदु योचिसिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -416,6 +494,11 @@ Thus addressed, the Wind-god said, 'Tomorrow I shall test thy strength.' After t
 The Salmali, concluding mentally what the extent is of the Wind's might and beholding his own self to be inferior to the god, began to say to himself, 'All that I said to Narada is false. I am certainly inferior in might to the Wind. Verity, he is strong in his strength.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नानु नारदन मुंदॆ एनॆल्ल हेळिद्दॆनो अवु सुळ्ळिन मातागिद्दवु. नानु वायुवन्नु ऎदुरिसलु असमर्थनागिद्देनॆ एकॆंदरॆ अवनु ननगिंतलू हॆच्चिन बलशालियु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदे यन्मया प्रोक्तं वचनं प्रति तन्मृषा ॥ १५ ॥  
@@ -446,6 +529,11 @@ The Salmali, concluding mentally what the extent is of the Wind's might and beho
 <details><summary>Ganguli</summary>
 
 The Wind, as Narada said, is always mighty. Without doubt, I am weaker than other trees. But in intelligence no tree is my equal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदंतॆ वायुवु नित्य बलशालियु. नानादरो इतर वृक्षगळिगिंतलू दुर्बलनु. इदरल्लि संशयविल्ल. आदरॆ बुद्धियल्लि बेरॆ याव वृक्षवू नन्न समनागिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -483,6 +571,11 @@ The Wind, as Narada said, is always mighty. Without doubt, I am weaker than othe
 Therefore, relying upon my intelligence I shall look at this fear that arises from the Wind. If the other trees in the forest all rely upon the same kind of intelligence, then, verily, no injury can result to them from the god of the Wind when he becomes angry.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु बुद्धियन्नु आश्रयिसि समीरणन भयदिंद मुक्तनागुत्तेनॆ. वनदल्लिरुव इतर वृक्षगळू कूड तम्म बुद्धियन्नु आश्रयिसिदरॆ निस्संदेहवागि कुपित वायुविनिंद अवरिगॆ याव अनिष्टवू आगलारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदहं बुद्धिमास्थाय भयं मोक्ष्ये समीरणात्।  
@@ -513,6 +606,11 @@ Therefore, relying upon my intelligence I shall look at this fear that arises fr
 <details><summary>Ganguli</summary>
 
 All of them. however, are destitute of understanding, and, therefore, they do not know, as I know, why or how the Wind succeeds in shaking and tearing them up.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अवरु मूर्खरु. वायुवु कुपितनागि हेगॆ अवरन्नु सदॆबडियुत्तानॆ ऎन्नुवुदन्नु तिळियलाररु. नानु इवॆल्लवन्नू चॆन्नागि तिळिदुकॊंडिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

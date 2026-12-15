@@ -14,6 +14,16 @@ title_full = "107 सगरके पुत्रोंकी उत्पत्
 
 सगरके पुत्रोंकी उत्पत्ति, साठ हजार सगरपुत्रोंका कपिलकी क्रोधाग्निसे भस्म होना, असमञ्जसका परित्याग, अंशुमान्‌के प्रयत्नसे सगरके यज्ञकी पूर्ति, अंशुमान्‌से दिलीपको और दिलीपसे भगीरथको राज्यकी प्राप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+संकृद्धनाद कपिलनिंद सगरन 60,000 पुत्ररु सुट्टु भस्मवागलु, विषयवन्नु नारदनु सगरनिगॆ तिळिसिदुदु (1-5). सगरनु तन्न मग असमंजसनन्नु त्यजिसिद्दुदु (6-17). सगरनु यज्ञाश्ववन्नु अरसलु असमंजसन मग अंशुमंतनन्नु कळुहिसिद्दुदु (18-20). कपिल महर्षियन्नु मॆच्चिसि अंशुमंतनु यज्ञाश्ववन्नु पडॆदुदु; चिक्कप्परन्नु पावनगॊळिसलु तन्न मॊम्मगनु गंगॆयन्नु भूमिगॆ तरुत्तानॆ ऎंदु कपिलनिंद तिळिदुकॊंडिदुदु (21-29). यज्ञ समाप्ति; सगरन मरण; अंशुमंतन राज्यभार; मग दिलीप; दिलीपन मग भगीरथन राज्यभार (30-40).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राजा सगरन अश्वमेधद कुदुरॆयु रक्षणॆयल्लिरुवागले अंतर्धानवादुदु (1-10). हुडुकलु होद सगर पुत्ररु भूमियन्नु अगॆदु पाताळक्कॆ होगि अल्लि कपिलाश्रमद बळि मेयुत्तिद्द यज्ञाश्ववन्नु नोडिदुदु (11-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +42,11 @@ title_full = "107 सगरके पुत्रोंकी उत्पत्
 <details><summary>Ganguli</summary>
 
 "Lomasa said, 'O most righteous of kings! When he heard these words (proceeding) from the sky, he had faith therein, and did all that he was directed to do, O chief of the men of Bharata's race!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “राजसत्तम! भरतर्षभ! ई आकाशवाणियन्नु केळि आ राजनु हेळिदंतॆये श्रद्धॆयिंद माडिदनु. पार्थिव! हीगॆ आ राजर्षिगॆ रुद्रन प्रसाददिंद अरवत्तु साविर अप्रतिम तेजस्वि मक्कळु जनिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -113,6 +128,11 @@ Then the ruler of men took separately each of the seeds and then placed these di
 And they were able to ascend and roam about in the sky; and being numerous themselves, despised everybody, including the gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु घोररू, क्रूरकर्मिगळू, आकाशदल्लि सर्पगळंतॆ हरिदाडुववरू आगिद्दरु. बहुसंख्यॆयल्लिद्द अवरु अमररन्नू सेरि सर्वलोकगळन्नू अणकिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते घोराः क्रूरकर्माण आकाशपरिसर्पिणः।  
@@ -144,6 +164,11 @@ And they were able to ascend and roam about in the sky; and being numerous thems
 And they would chase even the gods, the Gandharvas, and the Rakshasas and all the born beings, being themselves valiant and addicted to fighting.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ शूर समरशालिगळु देवतॆगळन्नू, गंधर्व-राक्षसरन्नू मत्तु सर्व जीविगळन्नू बाधिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिदशांश्चाप्यबाधन्त तथा गन्धर्वराक्षसान् ।  
@@ -164,6 +189,11 @@ And they would chase even the gods, the Gandharvas, and the Rakshasas and all th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई मंदबुद्दि सागररिंद लोकगळु ध्वंसगॊळिसल्पट्टाग देवतॆगळॊंदिगॆ ऎल्लरू ब्रह्मन शरणु हॊक्करु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वध्यमानास्ततो लोकाः सागरैर्मन्दबुद्धिभिः ।  
@@ -183,6 +213,11 @@ And they would chase even the gods, the Gandharvas, and the Rakshasas and all th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वलोकपितामह महाभागनु अवरिगॆ हेळिदनु: “देवतॆगळे! ऎल्लरू लोकगळॊंदिगॆ ऎल्लिंद बंदिद्दीरो अल्लिगॆ मरळि!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -207,6 +242,11 @@ And they would chase even the gods, the Gandharvas, and the Rakshasas and all th
 <details><summary>Ganguli</summary>
 
 Then all people, harassed by the dull-headed sons of Sagara, united with all the gods, went to Brahma as their refuge. And then addressed the blessed grandfather of all beings (Brahma), 'Go ye your way, ye gods, together with all these men. In a not very long space of time, there will come about, O gods! a great and exceedingly terrible destruction of Sagara's sons, caused by the deed perpetrated by them.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुररे! स्वल्पवे समयदल्लि महा सागरर महाघोर क्षयवु अवरे माडुव कर्मदिंद नडॆयुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -240,6 +280,11 @@ Then all people, harassed by the dull-headed sons of Sagara, united with all the
 Thus addressed, those same gods, and men, O lord of the sons of Manu! bade adieu to the grandfather, and went back to whence they had come.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुजेश्वर! इदन्नु केळि देवतॆगळू प्रजॆगळू पितामहन अप्पणॆपडॆदु ऎल्लिंद बंदिद्दरो अल्लिगॆ तॆरळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तास्तु ते देवा लोकाश्च मनुजेश्वर।  
@@ -263,6 +308,11 @@ Thus addressed, those same gods, and men, O lord of the sons of Manu! bade adieu
 <details><summary>Ganguli</summary>
 
 Then, O chief of Bharata's race! after the expiry of very many days, the mighty king Sagara accepted the consecration for performing the rites of a horse-sacrifice. And his horse began to roam over the world, protected by his sons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! बहळष्टु दिनगळु कळॆद नंतर वीर्यवान् राजा सगरनु अश्वमेधयागद दीक्षॆयन्नु तॆगॆदुकॊंडनु. आ अश्ववु पुत्रर रक्षणॆयल्लि भूमियन्नॆल्ला तिरुगाडितु. अदु नीरे इल्लदॆ भयंकरवागि काणुत्तिद्द समुद्रवन्नु प्रवेशिसितु. प्रयत्नदिंद रक्षणॆगॊळगॊंडिद्दरू अदु अल्लिये अंतर्धानवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -294,6 +344,11 @@ Then, O chief of Bharata's race! after the expiry of very many days, the mighty 
 <details><summary>Ganguli</summary>
 
 And when the horse reached the sea, waterless and frightful to behold--although the horse was guarded with very great care--it (suddenly) vanished at the very spot (it stood upon). Then, O respected sir! those same sons of Sagara imagined the same fine horse to have been stolen; and returning to their father, narrated how it had been stolen out of sight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! आग सागररु आ उत्तम कुदुरॆयन्नु यारो अपहरिसिद्दारॆंदु योचिसि तंदॆयल्लिगॆ बंदु कुदुरॆयु काणदंतॆ यारिंदलो अपहरिसल्पट्टिदॆ ऎंदु तिळिसिदरु. दीक्षॆयल्लिद्द अवनु ऎल्लरू सेरि ऎल्ल दिक्कुगळल्लियू कुदुरॆयन्नु हुडुकि ऎंदु आज्ञापिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -334,6 +389,13 @@ And when the horse reached the sea, waterless and frightful to behold--although 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! अनंतर तंदॆय आज्ञॆयंतॆ अवरु भूमिय मेलॆल्ला, ऎल्ल दिक्कुगळल्लियू आ कुदुरॆयन्नु हुडुकिदरु.
+
+अनंतर आ सागररॆल्लरू परस्पररन्नु सेरिदरु. आदरॆ अवरु कुदुरॆयन्नागली कुदुरॆयन्नु कद्दवरन्नागली हुडुकलिक्कागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते पितुराज्ञाय दिक्षु सर्वासु तं हयम्।  
@@ -371,6 +433,15 @@ And when the horse reached the sea, waterless and frightful to behold--although 
 And thereupon he addressed them, saying, 'Go ye and search for the horse in all the cardinal points.' Then, O great king! by this command of their father, they began to search for the horse in the cardinal points and throughout the whole surface of the earth. But all those sons of Sagara, all mutually united, could not find the horse, nor the person who had stolen it. And coming back then, they with joined palms (thus addressed) their father, (standing) before them, 'O Protector of men! O ruler of the earth! O king! by thy command, the whole of this world with its hills and its forest tracts, with its seas, and its woods, and its islands, with its rivulets and rivers and caves, hath been searched through by us. But we cannot find either the horse, or the thief who had stolen the same.' And hearing the words, the same king became senseless with wrath, and then told them all, carried away by Destiny, 'Go ye all, may ye never return! Search ye again for the horse. Without that sacrificial horse, ye must never return, my boys!'"
 
 "And those same sons of Sagara, accepted this command of their father, and once more began to search through the entire world. Now these heroes saw a rift on the surface of the earth. And having reached this pit, the sons of Sagara began to excavate it. And with spades and pickaxes they went on digging the sea, making the utmost efforts. And that same abode of Varuna (namely the ocean), being thus, excavated by the united sons of Sagara and rent and cut on all sides round, was placed in a condition of the utmost distress. And the demons and snakes and Rakshasas and various (other) animated beings began to utter distressful cries, while being killed by Sagara's sons. And hundreds and thousands of animated beings were beheld with severed heads and separated trunks and with their skins and bones and joints rent asunder and broken.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆय बळि मरळिबंदु कैजोडिसि हेळिदरु: “नृप! राजन्! पार्थिव! निन्न शासनदंतॆ नावु समुद्र, वन, द्वीपगळन्नू, नदीकंदरगळन्नू, पर्वत वनप्रदेशगळन्नू सेरि इडी भूमियन्नु हुडुकिदॆवु. आदरॆ कुदुरॆयागली कुदुरॆयन्नु अपहरिसिदवरागली दॊरॆयलिल्ल.”
+
+अवर आ मातुगळन्नु केळि क्रोधमूर्छितनाद राजनु दैववशनागि अवरॆल्लरिगॆ ई मातन्नाडिदनु:
+
+“बरबेडि! होगि! मक्कळे! इन्नॊम्मॆ कुदुरॆयन्नु हुडुकि! यज्ञद कुदुरॆयिल्लदे हिंदिरुगि बरबेडि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -419,6 +490,11 @@ And thereupon he addressed them, saying, 'Go ye and search for the horse in all 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ सगरात्मजरु अवन संदेशवन्नु स्वीकरिसि, पुनः इडी भूमियल्लि अलॆदाडि हुडुकिदरु. अल्लि ऒंदु बिलवन्नु कंडु सगरात्मजरु आ समुद्रद तळवन्नु हारॆ-गुद्दलिगळिंद अगॆयतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समासाद्य बिलं तच्चाप्यखनन् सगरात्मजाः।  
@@ -451,6 +527,13 @@ And thereupon he addressed them, saying, 'Go ye and search for the horse in all 
 Thus they went on digging the ocean, which was the abode of Varuna and an exceedingly long space of time expired in this work, but still the horse was not found. Then, O lord of earth! towards the north-eastern region of the sea, the incensed sons of Sagara dug down as far as the lower world, and there they beheld the horse, roaming about on the surface of the ground.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ सागररु ऒट्टिगे अगॆयुत्तिरलु समुद्रवु ऎल्ल कडॆयिंदलू नोवन्नु अनुभविसि परम दुःखवन्नु अनुभविसितु.
+
+असुररु, उरगगळु, राक्षसरु मत्तु इतर विविध जीविगळु सागररिंद वधिसल्पडुवाग आर्तनादगैदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स खन्यमानः सहितैः सागरैर्वरुणालयः।  
@@ -478,6 +561,11 @@ Thus they went on digging the ocean, which was the abode of Varuna and an exceed
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नूरारु सहस्रारु प्राणिगळु तलॆगळन्नु कडिदु, देहतुंडागि, ऎलुबु मत्तु बुरुडॆगळु पुडियागि बिद्दिरुवुदु कंडुबंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 छिन्नशीर्षा विदेहाश्च भिन्नत्वगस्थिसंधयः ।  
@@ -497,6 +585,11 @@ Thus they went on digging the ocean, which was the abode of Varuna and an exceed
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति अवरु मकरालयदवरॆगू समुद्रवन्नु अगॆदु तुंबा समयवु कळॆदरू कुदुरॆयु काणलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -524,6 +617,11 @@ Thus they went on digging the ocean, which was the abode of Varuna and an exceed
 <details><summary>Ganguli</summary>
 
 And they saw the magnanimous Kapila, who looked like a perfect mass of splendour. And having beheld him shining with his brightness, just as the fire shineth with its flames, they, O king! seeing the horse, were flushed with delight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महीपते! आग समुद्रद पूर्वोत्तर प्रदेशदल्लि सिट्टिगॆद्द सगरन मक्कळु पाताळदवरॆगू अगॆदरु. अल्लि नॆलदमेलॆ मेयुत्तिद्द कुदुरॆयन्नु कंडरु. अल्लिये तेजोराशिय महात्म अनुत्तम तपस्सिनिंद उरियुत्तिरुव अग्निय ज्वालॆयंतॆ बॆळगुत्तिरुव कपिलनन्नू नोडिदरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -561,6 +659,15 @@ And they saw the magnanimous Kapila, who looked like a perfect mass of splendour
 And they being incensed, sent forward by their fate, paid no heed to the presence of the magnanimous Kapila, and ran forward with a view to seizing the horse. Then, O great king!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “राजन्! आ कुदुरॆयन्नु कंड अवर देहवु संतोषदिंद पुळकितगॊंडितु. कालचोदितरागि, अल्लिद्द महात्म कपिलनन्नु अनादरिसि, संकृद्धरागि अश्ववन्नु हिडियलु बयसि ओडि बंदरु.
+
+महाराज! आग याव मुनिसत्तम कपिलनन्नु वासुदेवनॆंदु हेळुत्तारो[^bmr_03_106_106_1] आ मुनिसत्तम कपिलनु कृद्धनादनु.
+
+[^bmr_03_106_106_1]: श्रीमद्भावगवतदल्लि कपिलनन्नू विष्णुविन अवतारवॆंदु परिगणिसलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तं दृष्ट्वा हयं राजन् सम्प्रहृष्टतनूरुहाः।  
@@ -593,6 +700,11 @@ And they being incensed, sent forward by their fate, paid no heed to the presenc
 <details><summary>Ganguli</summary>
 
 Kapila, the most righteous of saints,--he whom the great sages name as Kapila Vasudeva--assumed a fiery look, and the mighty saint shot flames towards them, and thereby burnt down the dull-headed sons of Sagara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु कण्णन्नु तॆरॆदु तन्न तेजस्सन्नु अवर मेलॆ ऎसॆदनु. आ सुमहातेजस्वियु मंदबुद्धि सागररन्नु सुट्टुहाकिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -639,6 +751,19 @@ And Narada, whose practice of austerities was very great, when he beheld them re
 "Yudhishthira said, 'O saint, whose sole wealth consists in religious practices! Tell me for what reason, Sagara, the foremost of kings, abandoned his own begotten son, endued with valour--an act so difficult (for all other men)."
 
 "Lomasa said, 'A son was born to Sagara, known by the name of Asamanjas, he who was given birth to by the princess of Sivi. And he used to seize by throat the feeble children of the townsmen, and threw them while screaming into the river. And thereupon the townsmen, overwhelmed with terror and grief, met together, and all standing with joined palms, besought Sagara in the following way, 'O great king! Thou art our protector from the dreaded peril of attack from a hostile force. Therefore it is proper for thee to deliver us from the frightful danger, proceeding from Asamanjas.' And the most righteous of the rulers of men, having heard this frightful news from his subjects, for nearly an hour remained sad and then spake to his ministers, saying, 'This day from the city let my son Asamanjas be driven forth. If ye wish to do what will be acceptable to me, let this be quickly done. 'And, O protector of men! those same ministers, thus addressed by the king, performed in a hurry exactly what the king had commanded them to do. Thus have I narrated to thee how the magnanimous Sagara banished his son, with a view to the welfare of the residents of the town. I shall now fully narrate to thee what Ansuman of the powerful bow was told by Sagara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु भस्मीभूतरादुदन्नु नोडिद सुमहातप नारदनु सगरनल्लिगॆ बंदु अवनिगॆ अल्लि नडॆदुदन्नु निवेदिसिदनु.
+
+मुनिय बायिंद आ घोर वचनवन्नु केळिद राजनु ऒंदु मुहूर्तकाल मनस्सन्ने कळॆदुकॊंडु स्थाणुविन वाक्यवन्नु नॆनपिसिकॊंडनु. तनगॆ ताने आश्वासनॆयन्नित्तु, कुदुरॆय कुरितु चिंतिसिदनु.
+
+भरतशार्दूल! आग असमंजसन मग, तन्न मॊम्मग अंशुमंतनन्नु करॆदु हेळिदनु:
+
+“आ अरवत्तु साविर अमितौजस पुत्ररु ननगागि तेजस्वि कपिलन तेजस्सिगॆ सिलुकि निधनहॊंदिद्दारॆ.
+
+अनघ! मगू! निन्न तंदॆयन्नु नानु धर्मसंरक्षणॆ माडलोसुग पौरर हितवन्नु बयसि परित्यजिसिद्देनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -691,6 +816,13 @@ And Narada, whose practice of austerities was very great, when he beheld them re
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “आ राजशार्दूल सगरनु त्यजिसलु कष्टवाद[^bmr_03_106_106_2] तन्नदे मगनन्नु एकॆ परित्यजिसिदनु? अदन्नु ननगॆ हेळु तपोधन!”
+
+[^bmr_03_106_106_2]: तन्नदे मगनन्नु त्यजिसुवुदु कष्टवल्लवे? सूर्यवंशदल्लि हुट्टिद सगरनु तन्न मगनु अधर्मियॆंदु तिळिदु राज्यद हितकागि अवनन्नु राज्यदिंद हॊरहाकिदनु. आदरॆ दुर्योधननंतह अधर्मि मगनन्नु चंद्रवंशद राजरल्लॊब्बनाद कुरुड धृतराष्ट्रनु माडलिल्लवल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमर्थं राजशार्दूलः सगरः पुत्रमात्मजम्।  
@@ -720,6 +852,13 @@ _युधिष्ठिरने पूछा—_ तपोधन! नृप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “असमंजसनॆंदु ख्यात सगरन मगनिद्दनु. अवनु शैब्यॆयल्लि जनिसिद्दनु. अवनु दुर्बल पौरर मक्कळन्नु कालुगळल्लि हिडिदु नदियल्लि ऎसॆयत्तिद्दनु.
+
+आग भय-शोक पीडित पौररु ऒंदागि सगरनल्लिगॆ होगि ऎल्लरू कैजोडिसि निंतु बेडिकॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -758,6 +897,15 @@ _लोमशजीने कहा—_ राजन्! सगरका वह 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“महाराज! शत्रुगळ रथगळ चक्रगळ भयदिंद नम्मन्नु रक्षिसुव नीनु ई असमंजसन भयदिंद नम्मन्नु रक्षिसबेकु.”
+
+पौरर घोर वचनवन्नु केळिद नृपतिसत्तमनु ऒंदु मुहूर्त मनस्सन्नु कळॆदुकॊंडु सचिवरिगॆ हेळिदनु:
+
+“इंदे नन्न मग असमंजसनन्नु पुरदिंद हॊरगॆ कळुहिसि. ननगॆ प्रियवादुदन्नु माडबेकॆंदरॆ इदन्नु शीघ्रदल्लिये माडबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -801,6 +949,13 @@ Listen to me!
 "Sagara said, 'O my boy! sore am I at heart for having abandoned thy father, on account of the death of my sons, and also on being unsuccessful in getting back the horse. Therefore, O grandson! harassed with grief and confounded with the obstruction to my religious rites as I am, thou must bring back the horse and deliver me from hell.' Thus addressed by the magnanimous Sagara, Ansuman went with sorrow to that spot where the earth had been excavated.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! नरेंद्रनु हीगॆ हेळलु अवन सचिवरु तक्षणवे नृपनु हेळिदंतॆ, अवन आज्ञॆयन्नु नॆरवेरिसिदरु. महात्म सगरनु पौरर हितवन्नु बयसि तन्न पुत्रनन्नु हॊरगट्टिदनु ऎन्नुवुदॆल्लवन्नू हेळिद्देनॆ.
+
+ईग महेष्वास सगरनु अंशुमंतनिगॆ एनु हेळिदनॆन्नुवुदॆल्लवन्नू निनगॆ हेळुत्तेनॆ. नानु हेळुवुदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि वो मत्प्रियं कार्यमेतच्छीघ्रं विधीयताम्।  
@@ -831,6 +986,11 @@ Listen to me!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सगरनु हेळिदनु: “मगू! पुत्रक! निन्न तंदॆयन्नु त्यजिसिदुदरिंद, नन्न मक्कळ साविनिंद मत्तु कुदुरॆयु दॊरॆयदे इद्दुदरिंद परितपिसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितुश्च तेऽहं त्यागेन पुत्राणां निधनेन च।  
@@ -851,6 +1011,11 @@ _सगर बोले—_ बेटा! तुम्हारे पिता�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मॊम्मगने! आ दुःखदिंद परितपिसुत्तिरुव, यज्ञद विघ्नवागुवुदॆंदु मूर्छॆगॊंडिरुव नन्नन्नु आ कुदुरॆयन्नु तरुवुदर मूलक ई नरकदिंद मेलॆत्तु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् दुःखाभिसंतप्तं यज्ञविघ्नाच्च मोहितम्।  
@@ -870,6 +1035,11 @@ _सगर बोले—_ बेटा! तुम्हारे पिता�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “महात्म सगरन ई मातुगळंतॆ अंशुमंतनु दुःखदिंद भूमियन्नु अगॆद प्रदेशक्कॆ होदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -894,6 +1064,11 @@ _सगर बोले—_ बेटा! तुम्हारे पिता�
 <details><summary>Ganguli</summary>
 
 And by that very passage he entered into the sea, and beheld that illustrious Kapila and that same horse. And having beheld that ancient saint, most righteous of his order, looking like a mass of light, he bowed with his head to the ground, and informed him of the reason of his visit. Then, O great king, Kapila was pleased with Ansuman, and that saint of a virtuous soul told him to ask for a favour from him. And he in the first place prayed for the horse, for the purpose of using it in the sacrifice; in the second place he prayed for the purification of his fathers. Then the mighty chief of saints, Kapila spake to him, saying, 'I shall grant thee everything that thou desirest, O stainless (prince). May good luck be thine!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदे मार्गदल्लि समुद्रवन्नु प्रवेशिसि मुंदुवरॆदु महात्म कपिलनन्नू कुदुरॆयन्नू कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -921,6 +1096,11 @@ And by that very passage he entered into the sea, and beheld that illustrious Ka
 In thee are fixed (the virtues of) forbearance, and truth, and righteousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ तेजस्सिन राशि पुराण ऋषिसत्तमननिगॆ शिरबागि नमस्करिसि तानु बंद कार्यद कुरितु निवेदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स दृष्ट्वा तेजसो राशिं पुराणमृषिसत्तमम्।  
@@ -941,6 +1121,11 @@ In thee are fixed (the virtues of) forbearance, and truth, and righteousness.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आग महातेजस्वि धर्मात्मनु कपिलनु अंशुमतनिंद प्रीतनागि अवनिगॆ “वरवन्नु केळु!” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रीतो महाराज कपिलोंऽशुमतोऽभवत्।  
@@ -960,6 +1145,11 @@ In thee are fixed (the virtues of) forbearance, and truth, and righteousness.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु यज्ञकागि कुदुरॆयन्नु मॊदलनॆय वरवागि केळिदनु. पितृगळन्नु पावनगॊळिसलु इच्छिसि नीरन्नु ऎरडनॆय वरवागि केळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -986,6 +1176,13 @@ In thee are fixed (the virtues of) forbearance, and truth, and righteousness.
 <details><summary>Ganguli</summary>
 
 By thee hath Sagara had all his desires fulfilled. Thou are (really) a son to thy father. And by thy ability the sons of Sagara will go to heaven (i.e., will be delivered from the consequences of their unhallowed death).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महातेजस्वि मुनिपुंगव कपिलनु अवनिगॆ हेळिदनु: “निनगॆ मंगळवागलि! अनघ! निन्न मॊदलनॆय वरवन्नु कॊडुत्तेनॆ.
+
+निन्नल्लि क्षमॆ, धर्म मत्तु सत्यवू नॆलॆसिवॆ. निन्निंद सगरनु कृतार्थनागुत्तानॆ मत्तु निन्न तंदॆयु पुत्ररन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1016,6 +1213,13 @@ By thee hath Sagara had all his desires fulfilled. Thou are (really) a son to th
 <details><summary>Ganguli</summary>
 
 And the son of thy son, with a view to purifying the sons of Sagara, will obtain the favour of the great god Siva, (by means of practising great austerities), and will (thus) bring (to this world) the river that floweth in three (separate) streams, Ganga, O chief of men! May good luck be thine! Take thou with thee the sacrificial horse. Finish, my lad! the sacrificial rites of the magnanimous Sagara.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न प्रभावदिंदले सागररु स्वर्गवन्नु सेरुत्तारॆ. निन्न मॊम्मगनु, सागररन्नु पावनगॊळिसलु महेश्वरनन्नु तृप्तिपडिसि त्रिदिवदिंद त्रिपथगॆयन्नु बरिसुत्तानॆ.
+
+नरपुंगव! निनगॆ मंगळवागलि! ई यज्ञकुदुरॆयन्नु कॊंडॊय्यि! मगू! महात्म सगरन यज्ञवन्नु समाप्तिगॊळिसु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1060,6 +1264,15 @@ And the son of thy son, with a view to purifying the sons of Sagara, will obtain
 Thus addressed by the illustrious Kapila, Ansuman took the horse with him, and came back to the sacrificial yard of the mighty-minded Sagara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म कपिलन आ मातुगळन्नु केळि अंशुमंतनु कुदुरॆयन्नु हिडिदु महात्मन यज्ञशालॆगॆ बंदनु.
+
+आग अवनु महात्म सगरनिगॆ नमस्करिसिदनु. अवनु अवन नॆत्तियन्नु आघ्राणिसलु, ऎल्लवन्नू निवेदिसिदनु.
+
+सागरर नाशद कुरितु तानु कंडिद्दुदु केळिद्दुदन्नु मत्तु यज्ञशालॆगॆ कुदुरॆयु आगमिसिदुदन्नु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञः समाप्यतां तात सगरस्य महात्मनः।  
@@ -1098,6 +1311,15 @@ Thus addressed by the illustrious Kapila, Ansuman took the horse with him, and c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु केळिद राज सगरनु तन्न पुत्ररिंदाद दुःखवन्नु तॊरॆदु, अंशुमंतनन्नु सत्करिसि, यज्ञवन्नु पूरैसिदनु.
+
+यज्ञवन्नु समाप्तिगॊळिसि सगरनु ऎल्ल देवतॆगळॊंदिगॆ सहभोजन माडिदनु. वरुणालय समुद्रवन्नु तन्न पुत्रनागि माडिकॊंडनु[^bmr_03_106_106_3].
+
+[^bmr_03_106_106_3]: सगरनु समुद्रनन्नु मगनागि दत्तु तॆगॆदुकॊंडिदुदरिंदले समद्रक्कॆ सागरवॆंदू करॆयुवुदक्कॆ कारण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अंशुमन्तं च सम्पूज्य समापयत तं क्रतुम्।  
@@ -1125,6 +1347,13 @@ Thus addressed by the illustrious Kapila, Ansuman took the horse with him, and c
 <details><summary>Ganguli</summary>
 
 Then he fell prostrate at the feet of the high-souled Sagara, who smelt him on the head and narrated all the events to him, all that had been seen and heard by him, and likewise the destruction of Sagara's sons. He also announced that the horse had been brought back to the sacrificial yard. And when king Sagara heard of this, he no more grieved on account of his sons. And he praised and honoured Ansuman, and finished those same sacrificial rites. His sacrifice finished, Sagara was greeted honourably by all the gods; and he converted the sea, Varuna's dwelling place, into a son of himself. And the lotus-eyed (King Sagara) having ruled his kingdom for a period of exceeding length, placed his grandson on the throne, (full of) responsibilities and then ascended to heaven. And Ansuman likewise, O great king! virtuous in soul, ruled over the world as far as the edge of the sea, following the foot-prints of his father's father.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बहुकालद वरॆगॆ राज्यवन्नाळि आ राजीवलोचननु मॊम्मगनिगॆ पट्टवन्नु कट्टि स्वर्गवन्नु सेरिदनु.
+
+महाराज! धर्मात्म अंशुमतनादरो सागर मेखल भूमियन्नु तन्न पितामहनंतॆ राज्यवनाळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1158,6 +1387,15 @@ Then he fell prostrate at the feet of the high-souled Sagara, who smelt him on t
 His son was named Dilipa, versed in virtue. Upon him placing the duties of his sovereign post, Ansuman like-wise departed this life. And then when Dilipa heard what an awful fate had overtaken his forefathers, he was sorely grieved and thought of the means of raising them. And the ruler of men made every great effort towards the descent of Ganga (to the mortal world). But although trying to the utmost of his power, he could not bring about what he so much wished.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ दिलीप ऎंब हॆसरिन धर्मवंत मगनु जनिसिदनु. अवनिगॆ राज्यवन्नु कॊट्टु अंशुमंतनु निवृत्तनादनु.
+
+आग पितृगळ महानाशद कुरितु केळिद दिलीपनु अवर गतियन्नु चिंतिसि दुःखदिंद परितपिसिदनु.
+
+आ नृपनु गंगावतरणक्कॆ बहळष्टु प्रयत्नमाडिदनु. शक्तियिद्दष्टु प्रयत्निसिदरू अवनिगॆ अवळन्नु कॆळतरलु साध्यवागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मै राज्यं समाधाय अंशुमानपि संस्थितः।  
@@ -1186,6 +1424,11 @@ His son was named Dilipa, versed in virtue. Upon him placing the duties of his s
 <details><summary>Ganguli</summary>
 
 And a son was born to him, known by the name of Bhagiratha beauteous, and devoted to a virtuous life, and truthful, and free from feelings of malice. And Dilipa appointed him as king, and betook himself to the forest life. And, O best of all the scions of Bharata's race! that same king (Dilipa), devoted himself to a successful course of austerities, and at the end of (sufficient) period, from the forest departed to heaven."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन मग श्रीमान् धर्मपरायण, सत्यवादि, अनसूयकनु भगीरथनॆंदु ख्यातनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1219,6 +1462,11 @@ And a son was born to him, known by the name of Bhagiratha beauteous, and devote
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ राज्याभिषेकवन्नु माडि दिलीपनु वनवन्नु सेरिदनु. भरतर्षभ! भारत! तपस्सु मत्तु सिद्धिगळ समायोगदिंद आ राजनु स्वर्गद कालयोगदिंद वनक्कॆ होदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपःसिद्धिसमायोगात् स राजा भरतर्षभ।  
@@ -1228,6 +1476,16 @@ And a son was born to him, known by the name of Bhagiratha beauteous, and devote
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतश्रेष्ठ! राजा दिलीप तपस्याजनक सिद्धिसे संयुक्त हो अन्तकाल आनेपर वनसे स्वर्गलोकको चले गये॥७०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि सगरसंततिकथनदल्लि नूराआरनॆय अध्यायवु.
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि सगरसंततिय कथनदल्लि नूराऐदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

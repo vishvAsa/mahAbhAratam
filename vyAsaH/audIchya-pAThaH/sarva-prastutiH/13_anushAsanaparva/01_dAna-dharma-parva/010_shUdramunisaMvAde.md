@@ -14,6 +14,11 @@ title_full = "010 अनधिकारीको उपदेश देनेस
 
 अनधिकारीको उपदेश देनेसे हानिके विषयमें एक शूद्र और तपस्वी ब्राह्मणकी कथा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मित्रसौहार्दभावदिंद कीळुजातियवनिगॆ उपदेशवन्नु माडिदरॆ दोषवुंटागुत्तदॆये ऎंदु प्रश्निसिद युधिष्ठिरनिगॆ भीष्मनु हिंदॆ शूद्रमुनिगॆ ओर्व ऋषियु उपदेशनीडिदुदरिंद पडॆदुकॊंड कष्टगळ कथॆयन्नु हेळिदुदु (1-70).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "010 अनधिकारीको उपदेश देनेस
 <details><summary>Ganguli</summary>
 
 "Yudhisthira said, 'I wish to know, O royal sage, whether any fault is incurred by one who from interested or disinterested friendship imparts instructions unto a person belonging to a low order of birth! O grandsire, I desire to hear this, expounded to me in detail. The course of duty is exceedingly subtile.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “राजर्षे! मित्रसौहार्दभावदिंद कीळुजातियवनिगॆ उपदेशवन्नु माडिदरॆ दोषवुंटागुत्तदॆये अथवा इल्लवे?
+
+पितामह! नानु ई विषयदल्लि यथावत्तागि विषदवागि तिळिदुकॊळ्ळलु बयसुत्तेनॆ. धर्मद गतियु अतिसूक्ष्म. इंतह विषयगळल्लिये मनुष्यरु सुलभवागि मोहगॊळ्ळुत्तारॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -76,6 +88,11 @@ _युधिष्ठिरने पूछा—_ पितामह! यद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजन्! ई विषयदल्लि हिंदॆ ऋषिगळु हेळिद्दुदनन्नु केळिद्देनॆ. अदन्ने निनगॆ यथाक्रमवागि हेळुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ते वर्तयिष्यामि शृणु राजन् यथाक्रमम्।  
@@ -101,6 +118,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 Men are often seen to be stupefied in respect of that course.'
 
 "Bhishma said, 'In this connection, O king, I shall recite to thee, in due order, what I heard certain Rishis say in days of yore. Instruction should not be imparted unto one that belongs to a low or mean caste. It is said that the preceptor who imparts instruction to such a person incurs great fault.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जातिहीननु यारे आगिद्दरू अवनिगॆ उपदेशवन्नु माडबारदु. अंतह उपदेशदल्लि उपाध्यायन दोषवु हॆच्चिनदॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -131,6 +153,11 @@ Men are often seen to be stupefied in respect of that course.'
 <details><summary>Ganguli</summary>
 
 Listen to me, O chief of Bharata's race, as I recite to thee, O Yudhishthira, this instance that occurred in days of old, O monarch, of the evil consequences of the imparting of instruction unto a low-born person fallen into distress.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! भरतर्षभ! युधिष्ठिर! इदक्कॆ संबंदिसिद ऒंदु निदर्शनवन्नु केळु. दुःखदल्लिरुववनिगॆ उपदेशिसिद ई घटनॆयु शुभ हिमवत्पर्वद तप्पलिनल्लिद्द ब्रह्माश्रमपददल्लि नडॆयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -169,6 +196,11 @@ Listen to me, O chief of Bharata's race, as I recite to thee, O Yudhishthira, th
 The incident which I shall relate occurred in the asylum of certain regenerate sages that stood on the auspicious breast of Himavat. There, on the breast of that prince of mountains, was a sacred asylum adorned with trees of diverse kinds. Overgrown also with diverse species of creepers and plants, it was the resort of many animals and birds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानावृक्षगणगळिंद मत्तु बहुगुल्मलताकीर्णगळिंद कूडिद्द आ पुण्य आश्रमपददल्लि मृग-पक्षिगळु वासिसुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्माश्रमपदे वृत्तं पार्श्वे हिमवतः शुभे।  
@@ -192,6 +224,11 @@ The incident which I shall relate occurred in the asylum of certain regenerate s
 <details><summary>Ganguli</summary>
 
 Inhabited by Siddhas and Charanas also, it was exceedingly delightful in consequence of the woods that flowered these at every season. Many were the Brahmacharins that dwelt there, and many belonging to the forest mode of life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सिद्धचारणर गुंपुगळिद्द आ रम्य पुष्पित काननवु अनेक व्रतिगळु मत्तु तापसरिंद कूडि शोभिसुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -249,6 +286,11 @@ Many also were the Brahmanas that took up their residence there, that were highl
 Ascetics of diverse kinds, observant of various restraints and vows, as also others, O chief of the Bharatas, that had undergone Diksha and were frugal in fare and possessed of cleansed souls, took up their residence there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! आ आश्रमपदवु सूर्यज्वलन सन्निभराद महाभाग ब्राह्मणरिंद, व्रत-नियम संपन्नरिंद, तपस्विगळिंद, दीक्षितरिंद मत्तु यताहार कृतात्मरिंद तुंबित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नियमव्रतसम्पन्नैः समाकीर्णं तपस्विभिः ।  
@@ -272,6 +314,11 @@ Ascetics of diverse kinds, observant of various restraints and vows, as also oth
 <details><summary>Ganguli</summary>
 
 Large numbers of Valakhilyas and many that were observant of the vow of Sanyasa also, used to dwell there. The asylum, in consequence of all this, resounded with the chanting of the Vedas and the sacred Mantras uttered by its inhabitants.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! वेदाध्ययनघोषगळिंद निनादिसुत्तिद्द आ आश्रमपदवु वालखिल्यरिंद मत्तु अनेक यतिगळिंद कूडित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -302,6 +349,11 @@ Large numbers of Valakhilyas and many that were observant of the vow of Sanyasa 
 <details><summary>Ganguli</summary>
 
 Once upon a time a Sudra endued with compassion for all creatures, ventured to come into that asylum. Arrived at that retreat, he was duly honoured by all the ascetics.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यावनो ऒब्ब दयान्वित शूद्रनु आ आश्रमपदक्कॆ आगमिसलु, तपस्विगळु अवनन्नु उत्साहदिंद आदरिसि सत्करिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -340,6 +392,11 @@ Once upon a time a Sudra endued with compassion for all creatures, ventured to c
 Beholding those ascetics of diverse classes that were endued with great energy, that resembled the deities (in purity and power), and that were observing diverse kinds of Diksha, O Bharata, the Sudra became highly pleased at heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! मत्तु विविध दीक्षॆगळन्नु नडॆसुत्तिद्द आ देवकल्प महौजस मुनिगणगळन्नु नोडि अवनिगॆ अत्यंत संतोषवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्तु दृष्ट्वा मुनिगणान् देवकल्पान् महौजसः।  
@@ -374,6 +431,11 @@ Beholding everything, O chief of Bharata's race, the Sudra felt inclined to devo
 "The Kulapati said, 'It is impossible that a Sudra should live here adopting the marks specially intended for those practising lives of Renunciation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! भारत! आग अवनिगॆ तपस्सन्नाचरिसुव बुद्धियुंटायितु. कुलपतिय पादगळन्नु हिडिदु अवनु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथास्य बुद्धिरभवत् तपस्ये भरतर्षभ।  
@@ -398,6 +460,11 @@ Beholding everything, O chief of Bharata's race, the Sudra felt inclined to devo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“द्विजर्षभ! निन्न प्रसाददिंद नानु धर्मवन्नु आचरिसलु इच्छिसुत्तेनॆ. भगवन्! आदुदरिंद नीनु ननगॆ प्रव्राजनन्नागि माडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +491,11 @@ Beholding everything, O chief of Bharata's race, the Sudra felt inclined to devo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सत्तम! भगवन्! कडॆय वर्णद शूद्रनागि हुट्टिद्देनॆ. शुश्रूषॆ माडलु बयसुत्तेनॆ. शरणागतनागिरुव नन्न मेलॆ करुणॆ तोरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्णावरोऽहं भगवन् शूद्रो जात्यास्मि सत्तम।  
@@ -449,6 +521,11 @@ Beholding everything, O chief of Bharata's race, the Sudra felt inclined to devo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुलपतियु हेळिदनु: “शूद्रनादवनु प्रव्राजन चिह्नॆयन्नु धरिसि इरलु शक्यविल्ल. इल्लिरलु निन्न मनस्सादरॆ शुश्रूषनिरतनागि इरु!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -494,6 +571,11 @@ _कुलपतिने कहा—_ इस आश्रममें को�
 If it pleases thee, thou mayest stay here, engaged in waiting upon and serving us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “नृप! मुनियु हीगॆ हेळलु शूद्रनु योचिसिदनु: “धर्मद मेलिरुव नन्न परमश्रद्धॆयन्नु हेगॆ कार्यगतगॊळिसलि? तिळियितु! ननगॆ प्रियवादुदन्ने माडुत्तेनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु मुनिना स शूद्रोऽचिन्तयन्नृप।  
@@ -513,6 +595,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! मु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ आश्रमपददिंद दूर होगि अल्लॊंदु गुडिसलन्नु कट्टिकॊंडनु. अल्लि वेदियन्नू, वासस्थळवन्नू, देवालयवन्नू कल्पिसिकॊंडु नियमस्थनागि वासिसि सुखदिंद इरतॊडगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -564,6 +651,11 @@ Without doubt, by such service thou shalt attain to many regions of high felicit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नियमदिंद स्नानमाडि देवतास्थानदल्लि बलियन्नित्तु, होममाडि देवतॆगळन्नु पूजिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिषेकांश्च नियमान् देवतायतनेषु च।  
@@ -591,6 +683,11 @@ Without doubt, by such service thou shalt attain to many regions of high felicit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संकल्पनियमगळिंद कूडि फलाहारनू जितेंद्रियनू आगिद्द अवनु नित्यवू अल्लिगॆ आगमिसुत्तिद्द अतिथिगळन्नु हत्तिरदल्लिये दॊरकुत्तिद्द मूलिकॆगळु मत्तु हण्णुगळिंद सत्करिसुत्तिद्दनु. हीगॆ अवनु बहळ समयवन्नु कळॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संकल्पनियमोपेतः फलाहारो जितेन्द्रियः ।  
@@ -612,6 +709,11 @@ Without doubt, by such service thou shalt attain to many regions of high felicit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ सत्संगवन्नु बयसि अवन आश्रमक्कॆ ओर्व मुनियु आगमिसिदनु. अवनन्नु आ ऋषियन्नु विथिवत्तागि स्वागतिसि पूजिसि संतुष्टगॊळिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -638,6 +740,13 @@ Without doubt, by such service thou shalt attain to many regions of high felicit
 <details><summary>Ganguli</summary>
 
 "Bhishma continued, 'Thus addressed by the ascetic, the Sudra began to reflect in his mind, O king, saying, How should I now act? Great is my reverence for those religious duties that lead to merit. Let this, however, be settled, that I shall do what would be for my benefit.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनुकूलकर मातुगळन्नाडुत्ता आ परमतेजस्वी धर्मात्मा संयतेंद्रिय ऋषियु यथावत्तागि हॊरटुहोदनु.
+
+नरर्षभ! भरतर्षभ! हीगॆ अनेकबारि शूद्रनन्नु नोडलु आ ऋषियु अवन आश्रमक्कॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -667,6 +776,11 @@ Without doubt, by such service thou shalt attain to many regions of high felicit
 Proceeding to a spot that was distant from that asylum, he made a hut of the twigs and leaves of trees.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! ऒम्मॆ आ शूद्रनु तापसनिगॆ हेळिदनु: “पितृकार्यवन्नु माडुत्तेनॆ. अदक्कॆ ननगॆ अनुग्रहिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तं तापसं शूद्रः सोऽब्रवीद् भरतर्षभ।  
@@ -686,6 +800,11 @@ Proceeding to a spot that was distant from that asylum, he made a hut of the twi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! विप्रनु हागॆये आगलॆंदु हेळिदनु. शूद्रनादरो शुचियागि आ ऋषिगॆ पाद्यवन्नु तंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -718,6 +837,11 @@ Proceeding to a spot that was distant from that asylum, he made a hut of the twi
 Erecting also a sacrificial platform, and making a little space for his sleep, and some platforms for the use of the deities, he began, O chief of the Bharatas, to lead a life regulated by rigid observances and vows and to practise penances, abstaining entirely from speech all the while. He began to perform ablutions thrice a day, observe other vows (in respect of food and sleep), make sacrifices to the deities, pour libations on the sacrificial fire, and adore the worship and deities in this way. Restraining all carnal desires, living abstemiously upon fruits and roots, controlling all his senses, he daily welcomed and entertained all that came to his retreat as guests, offering them herbs and fruits that grew plentifully around. In this way he passed a very long time in that hermitage of his.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अनंतर अवनु दर्भॆगळन्नू, वन्य मूलिकगळन्नू, पवित्र आसनवन्नू, चापॆयन्नू तंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ दर्भांश्च वन्यांश्च ओषधीर्भरतर्षभ।  
@@ -741,6 +865,11 @@ Erecting also a sacrificial platform, and making a little space for his sleep, a
 <details><summary>Ganguli</summary>
 
 One day an ascetic came to that Sudra's retreat for the purpose of making his acquaintance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋषियु कुळितुकॊळ्ळलु चापॆयन्नु दक्षिणदिक्किगॆ अभिमुखवागि हाकि, आसन कूर्चवन्नु पश्चिमाग्रवागि हाकिदनु. अदन्नु नोडि ऋषियु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -773,6 +902,11 @@ One day an ascetic came to that Sudra's retreat for the purpose of making his ac
 The Sudra welcomed and worshipped the Rishi with due rites, and gratified him highly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ई आसन कूर्चवन्नु पूर्वाग्रवागि माडु. नीनु शुचियागि उत्तराभिमुखवागि कुळितुको!” ऋषियु हेळिदंतॆये शूद्रनु ऎल्लवन्नू माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरुष्वैतां पूर्वशीर्षां भवांश्चोदङ्‌मुखः शुचिः।  
@@ -792,6 +926,11 @@ The Sudra welcomed and worshipped the Rishi with due rites, and gratified him hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उपदेशिसल्पट्टंतॆ आ मेधावियु दर्भादिगळन्नु हेगॆ बळसबेको हागॆ बळसिदनु. आ तपस्वियु हेळिदंतॆये हव्यकव्यविधिगळॆल्लवन्नू माडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -824,6 +963,11 @@ The Sudra welcomed and worshipped the Rishi with due rites, and gratified him hi
 Endued with great energy, and possessed of a righteous soul, that Rishi of rigid vows conversed with his host on many agreeable subjects and informed him of the place whence he had come.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिय निर्देशनदंतॆये धर्मपथदल्लि निंतु अवनु पितृकार्यगळन्नु मुगिसिद नंतर, ऋषियु हॊरटुहोदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिणा पितृकार्ये च स च धर्मपथे स्थितः।  
@@ -844,6 +988,11 @@ Endued with great energy, and possessed of a righteous soul, that Rishi of rigid
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दीर्घकालदवरॆगॆ तपस्सन्नु तपिसि आ शूद्रतपस्वियु वनदल्लिये पंचत्ववन्नु हॊंदिदनु. महाराज! अवन कर्मफलगळिंदागि अवनु राजवंशदल्लि महाद्युतियागि जनिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -873,6 +1022,13 @@ Endued with great energy, and possessed of a righteous soul, that Rishi of rigid
 In this way, O chief of the Bharatas, that Rishi, O best of men, came into the asylum of the Sudra times out of a number for the object of seeing him. On one of these occasions, the Sudra, O king, addressing the Rishi said,--I desire to perform the rites that are ordained for the Pitris. Do thou instruct me kindly in this matter.--Very well,--the Brahmana said in reply unto him, O monarch. The Sudra then, purifying himself by a bath, brought water for the Rishi to wash his feet, and he also brought some Kusa grass, and wild herbs and fruits, and a sacred seat, and the seat called Vrishi. The Vrishi, however, was placed by the Sudra towards the south, with his head turned to the west. Beholding, this and knowing that it was against the ordinance, the Rishi addressed the Sudra, saying,--Place the Vrishi with its head turned towards the East, and having purified thyself, do thou sit with thy face turned towards the north--The Sudra did everything as the Rishi directed.
 
 Possessed of great intelligence, and observant of righteousness, the Sudra received every direction, about the Sraddha, as laid down in the ordinance, from that Rishi endued with penances regarding the manner of spreading the Kusa grass, and placing the Arghyas, and as regards the rites to be observed in the matter of the libations to be poured and the food to be offered. After the rites in honour of the Pitris had been accomplished, the Rishi, was dismissed by the Sudra, whereupon he returned to his own abode. After a long time, the whole of which he passed in the practice of such penances and vows, the Sudra ascetic met with his death in those woods. In consequence of the merit he acquired by those practices, the Sudra in the next life, took birth in the family of a great king, and in course of time became possessed of great splendour. The regenerate Rishi also, when the time came, paid his debt in Nature. In his next life, O chief of Bharata's race, he took birth in the family of a priest. It was in this way that those two, viz., that Sudra who had passed a life of penances and that regenerate Rishi who had in kindness given the former some instructions in the matter of the rites performed in honour of the Pitris, became reborn, the one as scion of a royal race and the other as the member of a priestly family. Both of them began to grow and both acquired great knowledge in the usual branches of study.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! मगू! हागॆये आ ऋषियू कालधर्मवन्नु हॊंदि पुरोहितकुलदल्लि विप्रनागि जनिसिदनु.
+
+हीगॆ शूद्रमुनि मत्तु ऋषि इब्बरू हागॆ हुट्टि क्रमेण बॆळॆदरु. इब्बरू विद्यॆगळल्लि कुशलरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -910,6 +1066,11 @@ Possessed of great intelligence, and observant of righteousness, the Sudra recei
 The Brahmana became well versed in the Vedas as also in the Atharvans.
 
 In the matter, again of all sacrifices ordained in the Sutras, of that Vedanga which deals with religious rites and observances, astrology and astronomy the reborn Rishi attained great excellence. In the Sankhya philosophy too he began to take great delight. Meanwhile, the reborn Sudra who had become a prince, when his father, the king died, performed his last rites; and after he had purified himself by accomplishing all the obsequial ceremonies, he was installed by the subjects of his father as their king on his paternal throne. But soon after his own installation as king, he installed the reborn Rishi as his priest. Indeed, having made the Brahmana his priest, the king began to pass his days in great happiness. He ruled his kingdom righteously and protected and cherished all his subjects.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरोहितकुलदल्लि हुट्टिद ऋषियु वेदगळल्लि, अदरल्लू विशेषवागि अथर्ववेददल्लि, पूर्ण पांडित्यवन्नु पडॆदिद्दनु. कल्प प्रयोग मत्तु ज्योतिःशास्त्रगळल्लि पारंगतनागिद्दनु. सांख्यशास्त्रदल्लियू अवनिगॆ विशेष आसक्तियिद्दितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -980,6 +1141,11 @@ Everyday, however, the king on the occasion of receiving benedictions from his p
 He pleased the king by agreeable discourse.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! तंदॆयु मरणहॊंदलु शौचगळु मुगिदनंतर आ राजपुत्रनु प्रजॆगळिंद पार्थिवनागि अभिषिक्तनादनु. अवनु अभिषिक्तनादागले ऋषियू अवन पुरोहितनागि अभिषिक्तनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिषिक्तेन स ऋषिरभिषिक्तः पुरोहितः ॥ ४० ॥
@@ -1012,6 +1178,11 @@ Taking advantage of that moment, O chief of Bharata's race, the priest addressed
 "The king said, 'O best of regenerate persons, I am ready to grant thee a hundred of boons, what dost thou say then of one only?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अवनन्नु पुरोहितनन्नागि पडॆदु राजनु सुखवागिद्दनु. धर्मदिंद राज्यवन्नाळिदनु मत्तु प्रजॆगळन्नु परिपालिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तं पुरोधाय सुखमवसद् भरतर्षभ।  
@@ -1031,6 +1202,11 @@ Taking advantage of that moment, O chief of Bharata's race, the priest addressed
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू पुण्याहवाचन मत्तु धर्मकार्यगळन्नु नडॆसुत्तिरुवाग राजनु पुरोहितनन्नु नोडि नसुनगुत्तिद्दनु मत्तु हलवु बारि जोरागि नगुत्तिद्दनु कूड. हीगॆ राजनु पुरोहितन अपहास्यमाडुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1056,6 +1232,11 @@ Taking advantage of that moment, O chief of Bharata's race, the priest addressed
 <details><summary>Ganguli</summary>
 
 From the affection I bear thee and the reverence in which I hold thee, there is nothing that I cannot give thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिपनु सततवू नसुनगुवुदन्नु नोडि पुरोहितनिगॆ कोपवुंटायितु. आदरॆ राजन मुंदॆ कोपवन्नु प्रकटगॊळिसलागुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1084,6 +1265,11 @@ From the affection I bear thee and the reverence in which I hold thee, there is 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ पुरोहितनु राजनन्नु एकांतदल्लि भेटियादनु. अनुकूलकर मातुगळिंद राजनन्नु संतुष्टगॊळिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1114,6 +1300,11 @@ From the affection I bear thee and the reverence in which I hold thee, there is 
 <details><summary>Ganguli</summary>
 
 "The priest said, 'I desire to have only one boon, O king, thou hast been pleased with me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आग पुरोहितनु नरेंद्रनिगॆ हेळिदनु: “महाद्युते! निन्निंद ऒंदु वरवन्नु पडॆदुकॊळ्ळलु बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1148,6 +1339,11 @@ From the affection I bear thee and the reverence in which I hold thee, there is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “द्विजोत्तम! ऒंदे वरवेकॆ? नूरु वरगळन्नादरू कॊडबल्लॆ. निन्न मेलिन स्नेहदिंदागि ननगॆ निनगॆ कॊडबारदॆन्नुव वस्तुवे इल्लवागिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वराणां ते शतं दद्यां किं बतैकं द्विजोत्तम।  
@@ -1176,6 +1372,11 @@ _राजाने कहा—_ द्विजश्रेष्ठ! मै�
 <details><summary>Ganguli</summary>
 
 Swear that thou wouldst tell me the truth instead of any untruth.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरोहितनु हेळिदनु: “पार्थिव! नीनु संतुष्टनागिद्दरॆ ऒंदे वरवन्नु बयसुत्तेनॆ. महाराज! अदन्नु कॊडुत्तेनॆ ऎन्नुव सत्यवन्नु नुडि. सुळ्ळन्नाडबेड!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1208,6 +1409,11 @@ _पुरोहितने कहा—_ पृथ्वीनाथ! यद�
 "Bhishma continued, 'Thus addressed by the priest, O Yudhishthira, the king said unto him--So be it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “युधिष्ठिर! हागॆये आगलि ऎंदु राजनु उत्तरिसिदनु. “ननगॆ तिळिदिद्दरॆ हेळुत्तेनॆ. तिळियदे इद्दरॆ हेळुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाढमित्येव तं राजा प्रत्युवाच युधिष्ठिर।  
@@ -1232,6 +1438,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरोहितनु हेळिदनु: “नित्यवू पुण्याहवाचन मत्तु शांतिहोम मॊदलाद धर्मकार्यगळन्नु माडिसुवाग, एकॆ नीनु सदा नन्नन्नु नोडि नगुत्तिरुत्तीयॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1258,6 +1469,11 @@ _पुरोहितजीने कहा—_ महाराज! प्र�
 If what thou wouldst ask me be known to me, I shall certainly tell thee truly. If on the other hand, the matter be unknown to me, I shall not say anything.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु नन्न कुरितु नगुवाग नन्न मनस्सिगॆ तुंबा नाचिकॆयागुत्तदॆ. राजन्! आणॆयिट्टु हेळुत्तिद्देनॆ. अन्यथा हेळबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सव्रीडं वै भवति हि मनो मे हसता त्वया।  
@@ -1277,6 +1493,11 @@ If what thou wouldst ask me be known to me, I shall certainly tell thee truly. I
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ यावुदो ऒंदु कारणविदॆ. अकारणवागि नीनु नन्नन्नु हास्यमाडुत्तिल्ल. इदर कुरितु ननगॆ तुंबा कुतूहलवागिदॆ. तत्त्वयुतवागि ननगॆ हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1308,6 +1529,11 @@ If what thou wouldst ask me be known to me, I shall certainly tell thee truly. I
 "The priest said, 'Every day, on occasions of obtaining my benedictions, when, again, I am engaged in the performance of religious rites on thy behalf, on occasions also of the Homa and other rites of propitiation, why is it that thou laughest upon beholding me? Seeing thee laugh at me on all occasions, my mind shrinks with shame. I have caused thee to swear, O king, that thou wouldst answer me truly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “विप्र! द्विज! नीनु इदन्नु केळिदुदरिंद हेळबारदागिद्दरू अवश्यवागि अदन्नु हेळले बेकागिदॆ. एकमनस्कनागि केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ते त्वया विप्र यदवाच्यं भवेदपि।  
@@ -1327,6 +1553,11 @@ _राजाने कहा—_ विप्रवर! आपके इस प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! पूर्वदेहदल्लि एनायितु ऎन्नुवुदन्नु केळु. ब्रह्मन्! पूर्वजन्मवु नन्न स्मरणॆयल्लिदॆ. एकाग्रचित्तनागि नन्नन्नु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1359,6 +1590,11 @@ _राजाने कहा—_ विप्रवर! आपके इस प
 It does not behove thee to say what is untrue. There must be some grave reason for thy behaviour. Thy laughter cannot be causeless. Great is my curiosity to know the reason. Do thou speak truly unto me.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! हिंदॆ नानु शूद्रनागिद्दॆ. महा तपस्सिनिंद कूडिद्दॆ. नीनु आग उग्रतपस्वि ऋषियागिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूद्रोऽहमभवं पूर्वं तापसो भृशसंयुतः।  
@@ -1384,6 +1620,11 @@ It does not behove thee to say what is untrue. There must be some grave reason f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! अनघ! मुनिसत्तम! आग प्रीतियिंद नन्न मेलिन अनुग्रह बुद्धियिंद नीनु हिंदॆ पितृकार्यदल्लि चापॆ, दर्भॆ मत्तु हव्य-कव्यगळ विषयगळल्लि ननगॆ उपदेशमाडिद्दॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1430,6 +1671,11 @@ It does not behove thee to say what is untrue. There must be some grave reason f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई कर्मदोषदिंद नीनु पुरोहितनागि हुट्टिदॆ. विप्रेंद्र! नानु राजनागि हुट्टिदॆ. कालद पर्ययवन्नु नोडु! ननगॆ उपदेशमाडिदुदरिंद निनगॆ ई फलवु प्राप्तवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं राजा च विप्रेन्द्र पश्य कालस्य पर्ययम्।  
@@ -1460,6 +1706,11 @@ It does not behove thee to say what is untrue. There must be some grave reason f
 I must tell thee the truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! द्विजोत्तम! ई कारणदिंदले नानु निन्नन्नु नोडि नगुत्तिद्दॆ. निन्नन्नु अपमानगॊळिसलु नानु नगुत्तिरलिल्ल. नीनु नन्न गुरुवागिरुवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मात्‌ कारणाद् ब्रह्मन् प्रहसे त्वां द्विजोत्तम।  
@@ -1483,6 +1734,11 @@ I must tell thee the truth.
 <details><summary>Ganguli</summary>
 
 Do thou listen to me with close attention, O regenerate one. Listen to me, O foremost of twice-born persons, as I disclose to thee what happened (to us) in our former births. I remember that birth. Do thou listen to me with concentrated mind. In my former life I was a Sudra employed in the practice of severe penances. Thou, O best of regenerate persons, wert a Rishi of austere penances. O sinless one, gratified with me, and impelled by the desire of doing me good, thou, O Brahmana, wert pleased to give me certain instructions in the rites I performed (on one occasion) in honour of my Pitris. The instructions thou gayest me were in respect of the manner of spreading the Vrishi and the Kusa blades and of offering libations and meat and other food to the manes, O foremost of ascetics. In consequence of this transgression of thine thou hast taken birth as a priest, and I have taken birth as a king, O foremost of Brahmanas. Behold the vicissitudes that Time brings about. Thou hast reaped this fruit in consequence of thy having instructed me (in my former birth). It is for this reason, O Brahmana, that I smile at sight of thee, O foremost of regenerate persons. I do not certainly laugh at thee from desire of disregarding thee. Thou art my preceptor. At this change of condition I am really very sorry. My heart burns at the thought. I remember our former births, hence do I laugh at sight of thee. Thy austere penances were all destroyed by the instructions thou gayest me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई वैपरीत्यदिंदागि नन्न मनस्सिगॆ खेदवुंटागिदॆ. परितापवुंटागुत्तिदॆ. नम्म हिंदिन जन्मवन्नु स्मरिसिकॊंडु निन्नन्नु नोडिदागलॆल्ला नगुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1515,6 +1771,11 @@ Do thou listen to me with close attention, O regenerate one. Listen to me, O for
 Relinquishing thy present office of priest, do thou endeavour to regain a superior birth. Do thou exert so that thou mayst not obtain in thy next life a birth meaner than thy present one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ उपदेशदिंद निन्न उग्र तपस्सु नाशवायितु. आदुदरिंद ई पुरोहितत्ववन्नु तॊरॆदु श्रेष्ठ जन्मवन्नु पडॆयलु पुनः प्रयत्निसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तवोग्रं हि तप उपदेशेन नाशितम्।  
@@ -1539,6 +1800,11 @@ Relinquishing thy present office of priest, do thou endeavour to regain a superi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विज! सत्तम! इन्नु मुंदादरू निनगॆ अन्य योनियु प्राप्तवागदिरलि. विप्र! बेकादष्टु धनवन्नु तॆगॆदुको! पूतात्मनागु!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1572,6 +1838,11 @@ Take as much wealth as thou wishest. O learned Brahmana, and cleanse thy soul, O
 [^g13_13_10_9_n1]: Or rather, superior. Guru is used to denote any senior as well as preceptor.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजनिंद कळुहिसल्पट्ट आ विप्रनु अनेक ब्राह्मणरिगॆ वित्त, भूमि, ग्राम मत्तु सर्ववन्नू दानगळन्नागित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विसृष्टो राज्ञा तु विप्रो दानान्यनेकशः।  
@@ -1591,6 +1862,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ द्विजोत्तमनु ब्राह्मणरिगॆ हेळिदंतह कृच्च्रादि व्रतगळन्नु माडि तीर्थगळिगॆ होगि विविध दानगळन्नित्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1615,6 +1891,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>Ganguli</summary>
 
 "Bhishma continued, 'Dismissed by the king (from the office of priest), the Brahmana made many gifts, unto persons of his own order, of wealth and land and villages. He observed many rigid and severe vows as laid down by the foremost of Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ द्विजनु गोवुगळन्नू विप्ररिगॆ नीडि पूतात्मनागि अदे आश्रमक्कॆ होगि विपुल तपस्सन्नु आचरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1648,6 +1929,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 He sojourned to many sacred waters and made many gifts unto Brahmanas in those places.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! अनंतर आ ब्राह्मणनु परम सिद्धियन्नु पडॆदनु. आ आश्रमदल्लि आश्रमवासिगळ माननीयनू आदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सिद्धिं परां प्राप्तो ब्राह्मणो राजसत्तम।  
@@ -1668,6 +1954,11 @@ He sojourned to many sacred waters and made many gifts unto Brahmanas in those p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृपसत्तम! हीगॆ आ ऋषियु महा कष्टवन्नु अनुभविसिदनु. आदुदरिंद ब्राह्मणनु कॆळवर्णद जनरिगॆ उपदेशिसबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं प्राप्तो महत्कृच्छ्रमृषिः सन्नृपसत्तम।  
@@ -1687,6 +1978,11 @@ He sojourned to many sacred waters and made many gifts unto Brahmanas in those p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! यावागलू उपदेशमाडुवुदन्नु ब्राह्मणनु वर्जिसबेकु. एकॆंदरॆ उपदेश माडुव द्विजनु कष्टगळन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1711,6 +2007,13 @@ He sojourned to many sacred waters and made many gifts unto Brahmanas in those p
 <details><summary>Ganguli</summary>
 
 Making gifts of kine unto persons of the regenerate order, his soul became cleansed and he succeeded in acquiring a knowledge of it. Repairing to that very asylum whither he had lived in his former birth, he practised very severe penances. As the consequence of all this, O foremost of kings, that Brahmana succeeded in attaining to the highest success. He became an object of veneration with all the ascetics that dwelt in that asylum. In this way, O best of monarchs, that regenerate Rishi fell into great distress. Unto Sudras, therefore, the Brahmanas should never give instructions. Hence, O king, the Brahmana should avoid imparting instructions (to such as are low-born), for it was by imparting instruction to a low-born person a Brahmana came to grief. O best of kings, the Brahmana should never desire to obtain instruction from, or impart instruction to, a person that belongs to the lowest order.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृपनु द्विजसत्तमन मातिन मूलक उपदेशवन्नु पडॆदुकॊळ्ळबहुदु. आदरॆ कॆळगिन जातिय जनरिगॆ अदन्नु हेळिकॊडबारदु. [^bmr_13_010_10_1]
+
+[^bmr_13_010_10_1]: नेषितव्यं सदा वाचा द्विजेन नृपसत्तम।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1738,6 +2041,11 @@ Making gifts of kine unto persons of the regenerate order, his soul became clean
 Brahmanas and Kshatriyas and Vaisyas, the three orders, are regarded as twice-born. By imparting instruction unto these, a Brahmana does not incur any fault.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ब्राह्मण, क्षत्रिय मत्तु वैश्य – ई मूरु वर्णदवरु द्विजातिगळु. इवरॊंदिगॆ मातनाडुवुदरिंद ब्राह्मणनु प्रदूषितनागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणाः क्षत्रिया वैश्यास्त्रयो वर्णा द्विजातयः।  
@@ -1761,6 +2069,11 @@ Brahmanas and Kshatriyas and Vaisyas, the three orders, are regarded as twice-bo
 <details><summary>Ganguli</summary>
 
 They, therefore, that are good, should never discourse on any subject, for imparting any instruction, before persons of the inferior order.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद साधुजनरु यारॊडनॆयादरू मातनाडलु मुंदागबारदु. धर्मद गतियु सूक्ष्म. अकृतात्मरिगॆ इदु सुलभवागि तिळियुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1788,6 +2101,11 @@ They, therefore, that are good, should never discourse on any subject, for impar
 The course of morality is exceedingly subtile and incapable of being comprehended by persons of uncleansed souls. It is for this reason that ascetics adopt the vow of silence, and being respected by all, pass through Diksha (initiation) without indulging in speech.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आदुदरिंद मुनिगळु मौनदिंद दीक्षॆगळन्नु नडॆसुत्तारॆ. अनुचित मातुगळु हॊरबीळबहुदॆंब भयदिंद अवरु यारॊडनॆयू मातन्नाडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मान्मौनेन मुनयो दीक्षां कुर्वन्ति चादृताः।  
@@ -1808,6 +2126,11 @@ The course of morality is exceedingly subtile and incapable of being comprehende
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धार्मिकरु, गुणसंपन्नरु, सत्य-सरळतॆगळन्नु परिपालिसुववरु अनुचित मातगळन्नाडुवुदरिंद पापवन्नु पडॆदुकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धार्मिका गुणसम्पन्नाः सत्यार्जवसमन्विताः ।  
@@ -1827,6 +2150,11 @@ The course of morality is exceedingly subtile and incapable of being comprehende
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु यावागलू यारिगू उपदेशवन्नु माडबारदु. उपदेशमाडुवुदरिंद शिष्यन पापवन्नु अवनु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1851,6 +2179,11 @@ The course of morality is exceedingly subtile and incapable of being comprehende
 <details><summary>Ganguli</summary>
 
 For fear of saying what is incorrect or what may offend, ascetics often forego speech itself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद धर्मवन्नु बयसुववनु प्रज्ञॆयिंद विमर्शिसि हेळबेकु. सत्य-अनृतगळन्नु कूडिसि माडिद उपदेशवु अवनन्ने नाशगॊळिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1889,6 +2222,11 @@ For fear of saying what is incorrect or what may offend, ascetics often forego s
 Even men that are righteous and possessed of every accomplishment, and endued with truth and simplicity of behaviour, have been known to incur great fault in consequence of words spoken improperly. Instruction should never be imparted on anything unto any person. If in consequence of the instructions imparted, the instructed commit any sin, that sin, attaches to the Brahmana who imparted the instruction. The man of wisdom, therefore, that desires to earn merit, should always act with wisdom. That instruction which is imparted in barter for money always pollutes the instructor. Solicited by others, one should say only what is correct after settling it with the aid of reflection. One should impart instruction in such a way that one may, by imparting it, earn merit. I have thus told thee everything respecting the subject of instructions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केळिदाग विपर्यासगळन्नु विमर्शिसि उपदेशिसबेकु. अदरिंद पुण्यवु लभिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वक्तव्यमिह पृष्टेन विनिश्चित्य विनिश्चयम्।  
@@ -1923,6 +2261,11 @@ Very often persons become plunged into great afflictions in consequence of impar
 [^g13_13_10_10_n2]: Satyanrite is equivalent to trade or barter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उपदेशद संबंधवागि नानु ऎल्लवन्नू निनगॆ हेळिद्देनॆ. उपदेशमाडुवुदरिंद महाक्लेशवुंटागुत्तदॆ. आदुदरिंद यारिगू उपदेशमाडबारदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते सर्वमाख्यातमुपदेशकृते मया।  
@@ -1932,6 +2275,11 @@ Very often persons become plunged into great afflictions in consequence of impar
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उपदेशके सम्बन्धमें मैंने ये सब बातें तुम्हें बतायी हैं। अनधिकारीको उपदेश देनेसे महान् क्लेश प्राप्त होता है। इसलिये यहाँ किसीको उपदेश न दे॥७५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि शूद्रमुनिसंवाद ऎन्नुव हत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "272 यज्ञमें हिंसाकी निन्दा
 
 यज्ञमें हिंसाकी निन्दा और अहिंसाकी प्रशंसा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+यज्ञदल्लि हिंसॆय निंदॆ मत्तु अहिंसॆय प्रशंसॆ (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "272 यज्ञमें हिंसाकी निन्दा
 "Yudhishthira said, 'Amongst the diverse kinds of sacrifices, all of which, of course, are regarded to have but one object (viz., the cleansing of the heart or the glory of God), tell me, O grandsire, what that sacrifice is which has been ordained for the sake only of virtue and not for the acquisition of either heaven or wealth!' [^g12_12_272_1_n1]
 
 [^g12_12_272_1_n1]: The verse is not difficult; the commentator, again, is very clear. The Burdwan translator, however, while citing the very words of the commentary, totally misunderstands them and makes utter nonsense of them. Ekarthanam is explained as Ekam chitiasuddhih Iswarapritirva tadarthanam madhya. The question asked is dharmartham yo yajnah samahitah (viniyuktah) tadeva vruhi and not that Yajna which sukhartham (bhavati).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! अनेक विधद यज्ञ मत्तु तपस्सुगळ उद्देशगळू ऒंदे आगिदॆ. सुखक्कागि अल्लदे धर्मक्कागि माडुव यज्ञगळु यावुवु मत्तु अवुगळन्नु हेगॆ माडबेकु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _युधिष्ठिरने पूछा—_ पितामह! यज�
 "Narada said, 'In one of the foremost of kingdoms that was distinguished again for virtue, there lived a Brahmana. Devoted to penances and living according to the unchha mode, that Brahmana was earnestly engaged in adoring Vishnu in sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हिंदॆ उंचवृत्तियिंद जीवन निर्वहिसुत्तिद्द ब्राह्मणनु माडिद यज्ञद कुरितागि नारदनु ननगॆ हेळिद्दुदन्नु निनगॆ हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ते वर्तयिष्यामि नारदेनानुकीर्तितम्।  
@@ -99,6 +114,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मप्रधानवागिद्द विदर्भ देशदल्लि उंचवृत्तियल्लि निरतनागिद्द ऋषियोर्वनु ऒंदु यज्ञमाडलु संकल्पिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +152,11 @@ _नारदजीने कहा—_ जहाँ धर्मकी ही �
 He had Syamaka for his food, as also Suryaparni and Suvarchala and other kinds of potherbs that were bitter and disagreeable to the taste.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु सामॆ अक्कि, सूर्यपर्णि (काडिन उद्दु) मत्तु सुवर्चलॆ (ब्राह्मीलतॆ) यन्ने ऊटक्कॆ उपयोगिसुत्तिद्दनु. कहियाद मत्तु रुचियिल्लद अवुगळु अवन तपस्सिनिंद स्वादुत्ववन्नु पडॆयुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्यामाकमशनं तत्र सूर्यपर्णी सुवर्चला।  
@@ -151,6 +176,11 @@ He had Syamaka for his food, as also Suryaparni and Suvarchala and other kinds o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! भूमियल्लिरुव सर्वभूतगळिगू अहिंसकनागिद्द मत्तु स्वर्गक्कॆ होग बयसिद्द अवनु वनक्कॆ होगि आ यज्ञदल्लि फलमूलगळन्ने अर्पिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -177,6 +207,11 @@ He had Syamaka for his food, as also Suryaparni and Suvarchala and other kinds o
 In consequence, however, of his penances, all these tasted sweet. Abstaining from injuring any creature, and leading the life of a forest recluse, he attained to ascetic success. With roots and fruits, O scorcher of foes, he used to adore Vishnu in sacrifices that were intended to confer heaven upon him. The Brahmana, whose name was Satya, had a wife named Pushkaradharini. She was pure-minded, and had emaciated herself by the observance of many austere vows. (Herself having been of a benevolent disposition, and her husband being thus addicted to sacrifices that were cruel), she did not approve of the conduct of her lord.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन भार्यॆ पुष्करचारिणियु व्रतदिंद शुचियू कृशळू आगिद्दळु. ऋषि सत्यनु अवळिगॆ यज्ञपत्नियागलु आदेशवन्नित्तनु. अनुसरिसुव स्वभावदवळागिद्द अवळादरो शापक्कॆ हॆदरि ऒप्पिकॊंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य भार्या व्रतकृशा शुचिः पुष्करधारिणी।  
@@ -200,6 +235,11 @@ In consequence, however, of his penances, all these tasted sweet. Abstaining fro
 <details><summary>Ganguli</summary>
 
 Summoned, however, to take her seat by his side as his spouse (for the performance of a sacrifice), she feared to incur his curse and, therefore, comforted herself with his conduct. The garments that invested her body consisted of the (cast off) plumes of peacocks. Although unwilling, she still performed that sacrifice at the command of her lord who had become its Hotri.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळु हळॆय नविलुगरिगळन्नु ऒट्टागि सेरिसि हॆणॆदिद्द वस्त्रवन्नु उट्टिद्दळु. इष्टविल्लदिद्दरू आ यज्ञदल्लि होतृविन आज्ञॆयंतॆ अवळु कार्यनिर्वहिसुत्तिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -247,6 +287,11 @@ In that forest, near to the Brahmana's asylum, lived a neighbour of his, viz., t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ वनदल्लि समीपदल्लिये शुक्रन वंशजनाद ओर्वनु मृगरूपदल्लि वासिसुत्तिद्दनु. अवनु असूयकनू अधर्मियू आगिद्दनु. अवनु सत्यनिगॆ ई मातन्नाडिदनु: “नीनु दुष्कृत कृत्यवन्नु माडलु हॊरटिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् वने समीपस्थो मृगोऽभूत् सहवासिकः।  
@@ -270,6 +315,11 @@ In that forest, near to the Brahmana's asylum, lived a neighbour of his, viz., t
 <details><summary>Ganguli</summary>
 
 He addressed that Brahmana, whose name was Satya, in articulate speech and said unto him these words, 'Thou wouldst be acting very improperly, if this sacrifice of thine were accomplished in such a manner as to be defective in mantras and other particulars of ritual. I, therefore, ask thee to slay and cut me in pieces for making libations therewith on thy sacrificial fire. Do this and becoming blameless ascend to heaven.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मंत्रांगहीनवाद ई यज्ञवु सरियागुवुदिल्ल. भो! आदुदरिंद नन्नन्नु हविस्सन्नागि अग्नियल्लि हाकु मत्तु अनायासनागि स्वर्गक्कॆ होगु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -303,6 +353,11 @@ He addressed that Brahmana, whose name was Satya, in articulate speech and said 
 Then the presiding goddess of the solar disc, viz., Savitri, came to that sacrifice in her own embodied form and insisted upon that Brahmana in doing what he desired by that deer to do. Unto that goddess, however, who thus insisted, the Brahmana replied, saying, 'I shall not slay this deer who lives with me in this same neighbourhood.' Thus addressed by the Brahmana, the goddess Savitri desisted and entered the sacrificial fire from desire of surveying the nether world, and wishing to avoid the sight of (other) defects in that sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग सावित्रिये आ यज्ञदल्लि साक्षात्तागि अवनिगॆ हागॆये माडलु सलहॆयन्नित्तळु. अवळु ऒत्तायिसिदरू मुनियु “नन्न सहवासियन्नु कॊल्लुवुदिल्ल” ऎंदु उत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु यज्ञे सावित्री साक्षात् तं संन्यमन्त्रयत्।  
@@ -322,6 +377,11 @@ Then the presiding goddess of the solar disc, viz., Savitri, came to that sacrif
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्यनु हीगॆ हेळलु सावित्रियु हिंदिरुगि यज्ञाग्नियन्नु प्रवेशिसिदळु. यज्ञदल्लि नडॆयुव दुश्चरितवन्नु नोडलु बंदिद्द अवळु रसातलवन्नु सेरिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -346,6 +406,11 @@ Then the presiding goddess of the solar disc, viz., Savitri, came to that sacrif
 <details><summary>Ganguli</summary>
 
 The deer, then, with joined hands, once more begged of Satya (to be cut in pieces and poured into the sacrificial fire).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जिंकॆयु पुनः कैमुगिदु सत्यनन्नु याचिसितु. आदरॆ सत्यनु अदन्नु बिगिदप्पि “नीनु हॊरटु होगु” ऎंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -375,6 +440,11 @@ Satya, however, embraced him in friendship and dismissed him, saying, 'Go!' At t
 Truly do I say, slain by thee I am sure to attain to a righteous end. I give thee (spiritual) vision.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग जिंकॆयु ऎंटु हॆज्जॆ हॊरटु पुनः हिंदिरुगि हेळितु: “सत्य! नन्नन्नु कॊल्लुवुदु साधुवादुदु. हतनाद नानु सद्गतियन्नु पडॆदुकॊळ्ळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स हरिणो गत्वा पदान्यष्टौ न्यवर्तत।  
@@ -398,6 +468,11 @@ Truly do I say, slain by thee I am sure to attain to a righteous end. I give the
 <details><summary>Ganguli</summary>
 
 Behold the celestial Apsaras and the beautiful vehicles of the high-souled Gandharvas.' Beholding (that sight) for a protracted space of time, with longing eyes, and seeing the deer (solicitous of sacrifice), and thinking that residence in heaven is attainable by only slaughter, he approved (of the counsels the deer had given).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु कॊट्टिरुव दिव्यदृष्टियिंद ई अप्सरॆयरन्नू, विचित्र विमानगळन्नू, महात्मा गंधर्वरन्नू नोडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -426,6 +501,11 @@ Behold the celestial Apsaras and the beautiful vehicles of the high-souled Gandh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग जिंकॆयु नीडिद्द कण्णुगळिंद अदन्नु बहळ हॊत्तु नोडि सत्यनु जिंकॆयन्नु अवलोकिसि हिंसॆयिंदलू स्वर्गवासवु समर्थवागुत्तदॆ ऎंदु योचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स सुचिरं दृष्ट्वा स्पृहालग्नेन चक्षुषा।  
@@ -449,6 +529,11 @@ Behold the celestial Apsaras and the beautiful vehicles of the high-souled Gandh
 <details><summary>Ganguli</summary>
 
 It was Dharma himself who had become a deer that lived in those woods for many years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मनु जिंकॆयागि अनेक वर्षगळु आ वनदल्लि वासिसिकॊंडिद्दनु. धर्मनु योचिसिदनु: “पशुवधॆयु यज्ञसंविधियल्ल. मुनियन्नु उद्धरिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -476,6 +561,11 @@ It was Dharma himself who had become a deer that lived in those woods for many y
 (Seeing the Brahmana tempted by the prospect he beheld), Dharma provided for his salvation and counselled him, saying, 'This (viz., slaughter of living creatures) is not conformable to the ordinances about Sacrifices. The penances, which had been of very large measure, of that Brahmana whose mind had entertained the desire of slaying the deer, diminished greatly in consequence of that thought itself. The injuring of living creatures, therefore, forms no part of sacrifice. Then the illustrious Dharma (having assumed his real form), himself assisted that Brahmana, by discharging the priestly office, to perform a sacrifice. The Brahmana, after this, in consequence of his (renewed) penances, attained to that state of mind which was his spouse's. Abstention from injury is that religion which is complete in respect of its rewards. The religion, however, of cruelty is only thus far beneficial that it leads to heaven (which has a termination).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवन ई मृगहिंसात्मक भावदिंद इवनु संचयिसिकॊंडिद्द महा तपस्सिन फलवु नष्टवागिहोगुत्तदॆ. आदुदरिंद यज्ञदल्लि हिंसॆयु सरियल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तेनानुभावेन मृगहिंसात्मनस्तदा ।  
@@ -495,6 +585,11 @@ It was Dharma himself who had become a deer that lived in those woods for many y
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर भगवान् धर्मनु स्वयं ताने अवनिगॆ आ यज्ञवन्नु नडॆसिकॊट्टनु. आ मुनियु तन्न भार्यॆयॊंदिगॆ परम तपस्सिन समाधानवन्नु हॊंदिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -521,6 +616,11 @@ It was Dharma himself who had become a deer that lived in those woods for many y
 I have spoken to thee of that religion of Truth which, indeed, is the religion of those that are utterers of Brahma.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अहिंसॆये सकल धर्मवु. यज्ञदल्लि हिंसॆयु इरुवुदिल्ल. निनगॆ सत्यवन्ने हेळुत्तिद्देनॆ. इदु सत्यवादिगळ धर्मवु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहिंसा सकलो धर्मो हिंसाधर्मस्तथाहितः।  
@@ -530,6 +630,11 @@ I have spoken to thee of that religion of Truth which, indeed, is the religion o
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अहिंसा ही सम्पूर्ण धर्म है। हिंसा अधर्म है और अधर्म अहितकारक होता है। अब मैं तुम्हें सत्यका महत्त्व बताऊँगा, जो सत्यवादी पुरुषोंका परम धर्म है॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि यज्ञनिंदा ऎन्नुव इन्नूराअरवत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

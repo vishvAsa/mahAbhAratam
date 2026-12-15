@@ -14,6 +14,11 @@ title_full = "116 पिताकी आज्ञासे परशुराम
 
 पिताकी आज्ञासे परशुरामजीका अपनी माताका मस्तक काटना और उन्हींके वरदानसे पुनः जिलाना, परशुरामजीद्वारा कार्तवीर्य-अर्जुनका वध और उसके पुत्रोंद्वारा जमदग्नि मुनिकी हत्या
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जमदग्नियु राज प्रसेनजितन मगळु रेणुकॆयन्नु मदुवॆयागि रामनन्नू सेरि ऐवरु कुमाररन्नु पडॆदुदु (1-4). रेणुकॆय च्युतळागिद्दाळॆंदु जमदग्नियु अवळन्नु कॊल्ललु तन्न मॊदल नाल्वरु मक्कळु - रुमण्वंत, सुषेण, वसु मत्तु विश्वावसु - मक्कळिगॆ आज्ञापिसुवुदु; अवरु हागॆ नडॆदुकॊळ्ळदे इरलु, अवरन्नु शपिसिदुदु (5-12). तंदॆय आज्ञॆयन्नु पालिसिद रामनिगॆ जमदग्नियु वरगळन्नित्तुदु (13-18). कार्तवीर्यनॊंदिगॆ रामन युद्ध; कार्तवीर्यन जनरु जमदग्नियन्नु संहरिसिदुदु; रामन पितृशोक (19-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "116 पिताकी आज्ञासे परशुराम
 <details><summary>Ganguli</summary>
 
 "Akritavrana said, 'Jamadagni devoted himself to the study of the Veda and the practice of sacred penances, and became famous for his great austerities. Then he pursued a methodical course of study and obtained a mastery over the entire Veda.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अकृतव्रणनु हेळिदनु: “आ महातपस्वि जमदग्नियु वेदाध्ययनदल्लि निरतनागि तपस्सन्नु तपिसि तन्न नियमदिंद देवतॆगळन्नू वशपडिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ _अकृतव्रण कहते हैं—_ राजन्! महा�
 And, O king, he paid a visit to Prasenajit and solicited the hand of Renuka in marriage. And this prayer was granted by the king. And the delight of Bhrigu's race having thus obtained Renuka for his wife, took his residence with her in a hermitage, and began to practice penances, being assisted by her. And four boys were born of her, with Rama for the fifth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवनु नराधिप प्रसेनजितनल्लिगॆ होगि रेणुकॆयन्नु वरिसिदनु. राजनु अवळन्नु अवनिगॆ कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स प्रसेनजितं राजन्नधिगम्य नराधिपम्।  
@@ -92,6 +107,11 @@ And, O king, he paid a visit to Prasenajit and solicited the hand of Renuka in m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रेणुकॆयन्नु पत्नियागि पडॆद भार्गवनंदननु आ अनुकूलॆयॊंदिगॆ तन्न आश्रमदल्लि इन्नू हॆच्चु तपस्सन्नु तपिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +144,11 @@ And, O king, he paid a visit to Prasenajit and solicited the hand of Renuka in m
 And although the youngest, Rama was superior to all in merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळल्लि नाल्कु कुमाररु जनिसिदरु. रामनु ऐदनॆयवनु. ऎल्लरिगिंत कडॆयवनागिद्दरू रामनु ऎल्लदरल्लियू ऎल्लरिगिंत मॊदलनॆयवनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याः कुमाराश्चत्वारो जज्ञिरे रामपञ्चमाः।  
@@ -147,6 +172,11 @@ And although the youngest, Rama was superior to all in merit.
 <details><summary>Ganguli</summary>
 
 Now once upon a time, when her sons had gone out for the purpose of gathering fruits, Renuka who had a pure and austere life, went out to bathe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ मक्कळॆल्लरू हण्णु हुडुकि तरलु होगिद्दाग नियतव्रतॆ रेणुकॆयु स्नानक्कॆंदु होदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -174,6 +204,11 @@ Now once upon a time, when her sons had gone out for the purpose of gathering fr
 <details><summary>Ganguli</summary>
 
 And, O king, while returning home, she happened to cast her glance towards the king of Martikavata, known by the name of Chitraratha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ रेणुकॆयादरो बरुत्तिरुवाग चित्ररथनॆंब हॆसरिन मार्त्तिकावतकद राजनन्नु नोडिदळु. सरोवरदल्लि भार्यॆयरॊंदिगॆ आडुत्तिद्द आ श्रीमंत पद्ममालिनियन्नु नोडि रेणुकॆयु अवन सामीप्यवन्नु बयसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -206,6 +241,11 @@ And, O king, while returning home, she happened to cast her glance towards the k
 <details><summary>Ganguli</summary>
 
 The king was in the water with his wives, and wearing on his breast a lotus wreath, was engaged in sport. And beholding his magnificent form, Renuka was inspired with desire. And this unlawful desire she could not control, but became polluted within the water, and came back to the hermitage frightened at heart. Her husband readily perceived what state she was in.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ व्यभिचारदिंद बुद्धिकळॆदुकॊंड अवळु नीरिनल्लि ऒद्दॆयागि नडुगुत्ता आश्रमवन्नु प्रवेशिसिदळु. अवळ गंडनु ऎल्लवन्नू तिळिदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -244,6 +284,11 @@ The king was in the water with his wives, and wearing on his breast a lotus wrea
 And mighty and powerful and of a wrathful turn of mind, when he beheld that she had been giddy and that the lustre of chastity had abandoned her, he reproached her by crying out 'Fie!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळु तन्न धैर्यदिंद च्युतळागिद्दाळॆ मत्तु तन्न ब्रह्मलक्ष्मियन्नु तॊरॆदिद्दाळॆ ऎंदु तिळिद आ वीर्यवंत महातेजस्वियु अवळन्नु धिक्करिसुव मातुगळिंद जरॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तां दृष्ट्‌वा च्युतां धैर्याद् ब्राह्म्या लक्ष्म्या विवर्जिताम्।  
@@ -275,6 +320,11 @@ And mighty and powerful and of a wrathful turn of mind, when he beheld that she 
 At that very moment came in the eldest of Jamadagni's sons, Rumanvan; and then, Sushena, and then, Vasu, and likewise, Viswavasu. And the mighty saint directed them all one by one to put an end to the life of their mother. They, however, were quite confounded and lost heart. And they could not utter a single word.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग रुमण्वंत ऎंब हॆसरिन जमदग्निय ज्येष्ठ पुत्रनू, हागॆये सुषेणनू, वसुवू मत्तु विश्वावसुवू बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो ज्येष्ठो जामदग्न्यो रुमण्वान् नाम नामतः।  
@@ -294,6 +344,11 @@ At that very moment came in the eldest of Jamadagni's sons, Rumanvan; and then, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ भगवाननु अवरल्लि अनुक्रमवागि ऒब्बब्बरल्लियू तायियन्नु वधिसलु अज्ञापिसिदनु. आदरॆ तायिय मेलिन मोहदिंद बुद्धिकळॆदुकॊंड अवरु यारू उत्तरिसलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -318,6 +373,11 @@ At that very moment came in the eldest of Jamadagni's sons, Rumanvan; and then, 
 <details><summary>Ganguli</summary>
 
 Then he in ire cursed them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग कोपदिंद अवरन्नु शपिसिदनु. अवरु शापदिंद तम्म चेतनगळन्नु कळॆदुकॊंडु तक्षणवे मृगपक्षिगळंतॆ मत्तु जडवस्तुगळंतॆ वर्तिसतॊडगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -347,6 +407,11 @@ And on being cursed they lost their sense and suddenly became like inanimate obj
 Do thou ask me.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर अल्लिगॆ परवीरह रामनु आश्रमक्कॆ बंदनु. महातपस्वि जमदग्नियु महाकोपदिंद अवनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रामोऽभ्ययात् पश्चादाश्रमं परवीरहा।  
@@ -372,6 +437,11 @@ Do thou ask me.'
 Thereupon Rama solicited that his mother might be restored to life, and that he might not be haunted by the remembrance of this cruel deed and that he might not be affected by any sin, and that his brothers might recover their former state, and that he might be unrivalled on the field of battle, and that he might obtain long life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“मगा! ई पापि तायियन्नु कॊल्लु. व्यथॆमाडबेड!” आग रामनु कॊडलियन्नु हिडिदु तायिय तलॆयन्नु कडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जहीमां मातरं पापां मा च पुत्र व्यथां कृथाः।  
@@ -391,6 +461,11 @@ Thereupon Rama solicited that his mother might be restored to life, and that he 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! आग महात्म जमदग्निय कोपवु तक्षणवे कडिमॆयायितु मत्तु प्रसन्ननागि अवनु हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -419,6 +494,15 @@ Thereupon Rama solicited that his mother might be restored to life, and that he 
 <details><summary>Ganguli</summary>
 
 And, O Bharata's son, Jamadagni, whose penances were the most rigid, granted all those desires of his son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“मगू! नन्न ई मातिनंतॆ नीनु ई दुष्कर कॆलसवन्नु माडिद्दीयॆ! धर्मज्ञ! निन्न हृदयदल्लि ऎष्टन्नु बयसुत्तीयो अष्टु वरगळन्नु केळु!”
+
+अवनु तायियु ऎद्देळलॆंदू, वधॆयन्नु मरॆयुवंतॆयू, पापवु तनगॆ तागदिरलॆंदू, मत्तु तन्न सहोदररु तम्म हिंदिन स्वभावक्कॆ हिंदिरुगलॆंदू केळिकॊंडनु.
+
+भारत! महातपस्वि जमदग्नियु द्वंद्वयुद्धदल्लि अजेयत्ववन्नू, दीर्घायुस्सन्नू मत्तु अवनु बयसिदुदॆल्लवन्नू नीडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -450,6 +534,11 @@ And, O Bharata's son, Jamadagni, whose penances were the most rigid, granted all
 Once, however, O lord, when his sons had gone out as before, the valourous son of Kartavirya, the lord of the country near the shore of the sea, came up to the hermitage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभू! अनंतर ऒंदु दिन अवन मक्कळॆल्लरू हॊरगॆ होगिद्दाग करावळिय राज कार्तवीर्यनु अल्लिगॆ आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कदाचित् तु तथैवास्य विनिष्क्रान्ताः सुताः प्रभो।  
@@ -471,6 +560,13 @@ Once, however, O lord, when his sons had gone out as before, the valourous son o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु आश्रमक्कॆ बंदाग ऋषिपत्नियु अवनन्नु अर्चिसिदळु. आदरॆ आ युद्धमदसम्मत्तनु अवळ आतिथ्यवन्नु स्वीकरिसलिल्ल.
+
+अवनु आश्रमवन्नु ध्वंसमाडि, कूगुत्तिरुव होमधेनुविन करुवन्नु बलात्कारवागि तॆगॆदुकॊंडु होगुत्ता महावृक्षगळन्नु कडिदुरुळिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -507,6 +603,11 @@ Once, however, O lord, when his sons had gone out as before, the valourous son o
 And when he arrived at that hermitage, the wife of the saint received him hospitably. He, however, intoxicated with a warrior's pride, was not at all pleased with the reception accorded to him, and by force and in defiance of all resistance, seized and carried off from that hermitage the chief of the cows whose milk supplied the sacred butter, not heeding the loud lowing of the cow. And he wantonly pulled down the large trees of the wood. When Rama came home, his father himself told him all that had happened. Then when Rama saw how the cow was lowing for its calf, resentment arose in his heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रामनु मरळि बंदाग स्वयं तंदॆयु ऎल्लवन्नू हेळिदनु मत्तु कूगुत्तिरुव गोवन्नु नोडि रामनु कोपदिंद आवेशगॊंडनु,
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आगताय च रामाय तदाचष्ट पिता स्वयम्।  
@@ -532,6 +633,13 @@ And when he arrived at that hermitage, the wife of the saint received him hospit
 <details><summary>Ganguli</summary>
 
 And he rushed towards Kartavirya's son, whose last moments had drawn nigh.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कोपाविष्टनाद परवीरह भार्गवनु कार्तवीर्यनन्नु आक्रमणमाडि अवनॊंदिगॆ युद्धदल्लि तॊडगिदनु.
+
+राजन्! तन्न उत्तम धनुस्सन्नु हिडिदु हरितवाद बाणगळिंद परिघगळंतिद्द अवन सहस्र बाहुगळन्नु कत्तरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -569,6 +677,11 @@ And he rushed towards Kartavirya's son, whose last moments had drawn nigh.
 Then the descendant of Bhrigu, the exterminator of hostile heroes, put forth his valour on the field of battle, and with sharpened arrows with flattened tips, which were shot from a beautiful bow, cut down Arjuna's arms, which numbered a thousand, and were massive like (wooden) bolts for barring the door. He, already touched by the hand of death, was overpowered by Rama, his foe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रामन मेलॆ कुपितरागि अर्जुनन दायादिगळु रामनिल्लदिद्दाग आश्रमदल्लिद्द जमदग्निय मेलॆ दाळिमाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिभूतः स रामेण संयुक्तः कालधर्मणा।  
@@ -597,6 +710,11 @@ Then the descendant of Bhrigu, the exterminator of hostile heroes, put forth his
 <details><summary>Ganguli</summary>
 
 Then the kinsmen of Arjuna, their wrath excited against Rama, rushed at Jamadagni in his hermitage, while Rama was away. And they slew him there; for although his strength was great, yet being at the time engaged in penances, he would not fight. And while thus attacked by his foes, he repeatedly shouted the name of Rama in a helpless and piteous way.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु युद्धमाडलु निराकरिसिद आ तपस्वियन्नु, “रामा रामा” ऎंदु कूगुत्तिरुवागले, यार रक्षणॆयल्लियू इल्लदिरुवाग संहरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -629,6 +747,15 @@ Then the kinsmen of Arjuna, their wrath excited against Rama, rushed at Jamadagn
 And, O Yudhishthira, the sons of Kartavirya shot Jamadagni, with their arrows, and having thus chastised their foe, went their way. And when they had gone away, and when Jamadagni had breathed his last, Rama, the delight of Bhrigu's race, returned to the hermitage, bearing in his arms, fuel for religious rites. And the hero beheld his father who had been put to death. And grieved exceedingly he began to bewail the unworthy fate that had laid his father low."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! कार्तवीर्यन आ अरिंदम पुत्ररु जमदग्नियन्नु बाणगळिंद कॊंदु अवरु ऎल्लिंद बंदिद्दरो अल्लिगॆ तॆरळिदरु.
+
+जमदग्नियन्नु हागॆये बिट्टु अवरु हॊरटुहोदनंतर समित्तुगळन्नु हिडिदु भृगुनंदननु आश्रमक्कॆ मरळिदनु.
+
+मृत्युवशनागिद्द तन्न तंदॆयन्नु नोडि आ वीरनु अनर्हनादवनिगॆ हीगागिद्दुदन्नु कंडु बहळ दुःखितनागि विलपिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असकृद् रामरामेति विक्रोशन्तमनाथवत् ।  
@@ -643,6 +770,11 @@ And, O Yudhishthira, the sons of Kartavirya shot Jamadagni, with their arrows, a
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिर! वे महर्षि अनाथकी भाँति ‘राम! राम!!’ की रट लगा रहे थे, उसी अवस्थामें कार्तवीर्य अर्जुनके पुत्रोंने उन्हें बाणोंसे घायल करके मार डाला। इस प्रकार मुनिकी हत्या करके वे शत्रुसंहारक क्षत्रिय जैसे आये थे, उसी प्रकार लौट गये। जमदग्निके इस तरह मारे जानेके बाद जब वे कार्तवीर्य-पुत्र भाग गये, तब भृगुनन्दन परशुरामजी हाथोंमें समिधा लिये आश्रममें आये। वहाँ अपने पिताको इस प्रकार दुर्दशापूर्वक मरा देख उन्हें बड़ा दुःख हुआ। उनके पिता इस प्रकार मारे जानेके योग्य कदापि नहीं थे, परशुरामजी उन्हें याद करके विलाप करने लगे॥२७—२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि कार्तवीर्योपाख्यानदल्लि नूराहदिनारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

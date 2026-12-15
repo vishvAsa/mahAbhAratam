@@ -14,6 +14,11 @@ title_full = "289 भृगुपुत्र उशनाका चरित्
 
 भृगुपुत्र उशनाका चरित्र और उन्हें शुक्र नामकी प्राप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भृगुविन मग उशनसन चरित्रॆ; उशनसनिगॆ शुक्रनॆंब हॆसरु प्राप्तवादुदु (1-38).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "289 भृगुपुत्र उशनाका चरित्
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'How, O grandsire, should a king like us behave in this world, keeping in view the great object of acquisition?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “अय्या! कुरुपितामह! सदा नन्न हृदयदल्लि ई कुतूहलवु इदॆ. अदर कुरितु निन्निंद केळबयसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -57,6 +67,11 @@ _युधिष्ठिरने पूछा—_ तात! कुरुक�
 <details><summary>Ganguli</summary>
 
 What attributes, again, should he always possess so that he may be freed from attachments?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवर्षि काव्य महामति उशनसनु हेगॆ सदा असुरर प्रियकरनू सुरर अप्रियरतनू आदनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -94,6 +109,11 @@ What attributes, again, should he always possess so that he may be freed from at
 "Bhishma continued, 'Thus addressed by Sagara, Arishtanemi of Tarkshya's race, conversant with all the scriptures, regarding the questioner to be every way deserving of his instructions, said these words, 'The felicity of Emancipation is true felicity in the world. The man of ignorance knows it not, attached as he is to children and animals and possessed of wealth and corn. An understanding that is attached to worldly objects and a mind suffering from thirst,--these two baffle all skilful treatment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुरसत्तमरॊडनॆ नित्यवू वैरवन्नु कट्टिकॊंडिद्द अमितौजस दानवर तेजस्सन्नु अवनु याव कारणदिंद वर्धिसुत्तिद्दनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्धयामास तेजश्च किमर्थममितौजसाम् ।  
@@ -117,6 +137,11 @@ What attributes, again, should he always possess so that he may be freed from at
 <details><summary>Ganguli</summary>
 
 The ignorant man who is bound in the chains of affection is incapable of acquiring Emancipation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमरद्युति उशननु शुक्रत्ववन्नु हेगॆ पडॆदुकॊंडनु? ऐश्वर्यवन्नू कूड अवनु हेगॆ पडॆदुकॊंडनु? इवॆल्लवन्नु ननगॆ हेळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -148,6 +173,11 @@ The ignorant man who is bound in the chains of affection is incapable of acquiri
 <details><summary>Ganguli</summary>
 
 I shall presently speak to thee of all the bonds that spring from the affections. Hear them with attention. Indeed, they are capable of being heard with profit by one that is possessed of knowledge.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितामह! तेजस्वियागिद्दरू अवनु आकाशद मध्यदिंद एकॆ सागुवुदिल्ल? इदर कुरितु संपूर्णवागि तिळिय बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -182,6 +212,11 @@ Having procreated children in due time and married them when they become young m
 Having indulged the senses with their objects, thou shouldst suppress the desire of further indulging them. Freeing thyself then from attachments, thou shouldst rove in felicity, contenting thyself with what is obtained without effort and previous calculation, and casting an equal eye upon all creatures and objects. Thus, O son, have I told thee in brief (of what the way is for freeing thyself from attachments). Hear me now, for I shall presently tell thee, in detail, the desirability of the acquisition of Emancipation. Those persons who live in this world freed from attachments and fear, succeed in obtaining happiness. Those persons, however, who are attached to worldly objects, without doubt, meet with destruction. Worms and ants (like men) are engaged in the acquisition of food and are seen to die in the search. They that are freed from attachments are happy, while they that are attached to worldly objects meet with destruction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजन्! अनघ! हेगिदॆयो हागॆ, ननगॆ तिळिदष्टु मट्टिगॆ, हिंदॆ नानु एनन्नु केळिद्दॆनो, अदन्नु नन्निंद एकाग्रचित्तनागि केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन्नवहितः सर्वमेतद् यथातथम्।  
@@ -201,6 +236,13 @@ _भीष्मजीने कहा—_ निष्पाप नरेश! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भृगुविन मग मुनि सत्य दृढव्रत उशनसनु ऒंदु करुणात्मक निमित्तदिंद[^bmr_12_278_278_1] असुरर प्रियकरनादनु.
+
+[^bmr_12_278_278_1]: हिंदॊम्मॆ असुररु देवतॆगळिगॆ किरुकुळवन्नु कॊट्टु भृगुपत्निय आश्रमक्कॆ बंदु, अवळ शरणु हॊक्करु. मक्कळु तायिय बळि हेगो हागॆ शरणु बंद असुररिगॆ भृगुपत्नियु अभयवन्नित्तु आश्रमदल्लि निर्भयरागि वासमाडिकॊंडिरलु अनुवुमाडिकॊट्टळु. अवळ प्रभावदिंदागि देवतॆगळु आ आश्रमवन्नु प्रवेशिसलु असमर्थरागि विष्णुविन शरणु होगलु, विष्णुवु तन्न चक्रदिंद असुररन्नू मत्तु अवरन्नु रक्षिसुत्तिद्द भृगुपत्नियन्नू संहरिसिदनु. आग अळिदुळिद असुररु भृगुविन मग उशनसनन्नु मॊरॆहॊक्करु. तायिय वधॆयिंद खिन्ननागिइद उशनसनु दैत्यरिगॆ अभयवन्नित्तु देवतॆगळ विरोधियादनु. (भारत दर्शन). ई कथॆयु याव पुराणदल्लि बरुत्तदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -229,6 +271,11 @@ _भीष्मजीने कहा—_ निष्पाप नरेश! �
 If thou desirest to attain to Emancipation thou shouldst never bestow thy thoughts on thy relatives, thinking,--How shall these exist without me?--A living creature takes birth by himself, and grows by himself, and obtains happiness and misery, and death by himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग इंद्रनु जगत्तिन राजनागिद्दनु. मत्तु यक्ष-राक्षसर अधिप धनद कुबेरनु अवन कोशाध्यक्षनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रोऽथ धनदो राजा यक्षरक्षोऽधिपः सदा।  
@@ -255,6 +302,11 @@ If thou desirest to attain to Emancipation thou shouldst never bestow thy though
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+योगसिद्ध महामुनि उशनसनु योगबलदिंद धनाधिप कुबेरन हृदयवन्नु प्रवेशिसि वशीकरिसिकॊंडु अवन धनवॆल्लवन्नू अपहरिसिबिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यात्मानमथाविश्य योगसिद्धो महामुनिः ।  
@@ -278,6 +330,11 @@ If thou desirest to attain to Emancipation thou shouldst never bestow thy though
 <details><summary>Ganguli</summary>
 
 In this world people enjoy and obtain food and raiment and other acquisitions earned by their parents or themselves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनवु अपहृतवागलु धनदनिगॆ सुखवॆन्नुवुदे इल्लवायितु. कुपितनू उद्विग्ननू आद अवनु सुरसत्तम अमिततेजस्वि शिवन बळि होगि, आ देवश्रेष्ठ सौम्य बहुरूपी रुद्रनिगॆ इदन्नु निवेदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -325,6 +382,11 @@ In this world people enjoy and obtain food and raiment and other acquisitions ea
 This is the result of the acts of past lives, for nothing can be had in this life which is not the result of the past.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुबेरनु हेळिदनु: “योगात्मक महातपस्वी उशनसनु योगदिंद नन्नन्नु तडॆदु नन्नल्लिद्द ऐश्वर्यवॆल्लवन्नू अपहरिसिबिट्टनु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योगात्मकेनोशनसा रुद्ध्वा मम हृतं वसु।  
@@ -344,6 +406,11 @@ This is the result of the acts of past lives, for nothing can be had in this lif
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजन्! इदन्नु केळिद महायोगी महेश्वरनु कोपदिंद कॆंगण्णनागि शूलवन्नु हिडिदु निंतनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +435,11 @@ This is the result of the acts of past lives, for nothing can be had in this lif
 <details><summary>Ganguli</summary>
 
 All creatures live on the Earth, protected by their own acts, and obtaining their food as the result of what is ordained by Him who assigns the fruits of acts. A man is but a lump of clay, and is always himself completely dependent on other forces. One, therefore, being oneself so, in firm, what rational consideration can one have for protecting and feeding one's relatives?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ परमायुधवन्नु हिडिदॆत्ति “अवनॆल्लि? अवनॆल्लि” ऎंदु कूगिदनु. अवन इंगितवन्नु अरित उशनसनु अवनिंद दूरहोदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -395,6 +467,11 @@ All creatures live on the Earth, protected by their own acts, and obtaining thei
 When thy relatives are carried away by Death in thy very sight and in spite of even thy utmost efforts to save them, that circumstance alone should awaken thee. In the every lifetime of thy relatives and before thy own duty is completed of feeding and protecting them, thyself mayst meet with death and abandon them. After thy relatives have been carried away from this world by death, thou canst not know what becomes of them there,--that is, whether they meet with happiness or misery. This circumstance ought to awaken thee. When in consequence of the fruits of their own acts thy relatives succeed in maintaining themselves in this world whether thou livest or diest, reflecting on this thou shouldst do what is for thy own good. When this is known to be the case, who in the world is to be regarded as whose?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महायोगियु बुद्धियिंद महात्मन रोषवन्नु अरितुकॊंडनु. गमन, आगमन मत्तु स्थानवन्नु तिळिदुकॊंडिद्द प्रभु उशनसनु आग रुद्रन हत्तिर होगलो अथवा दूर होगलो अथवा निंतल्लिये निंतुकॊळ्ळलो ऎंदु योचिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स महायोगिनो बुद्‌ध्वा तं रोषं वै महात्मनः।  
@@ -418,6 +495,11 @@ When thy relatives are carried away by Death in thy very sight and in spite of e
 <details><summary>Ganguli</summary>
 
 Do thou, therefore, set thy heart on the attainment of Emancipation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“महात्मा महेश्वरन शूलद अग्रभागदल्लिये निल्लुत्तेनॆ” ऎंदु चिंतिसिद आ योगसिद्धात्मा उशनसनु त्रिशूलद अग्रभागदल्लि काणिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -446,6 +528,11 @@ Do thou, therefore, set thy heart on the attainment of Emancipation.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तपःसिद्ध उशनसनन्नु आ रूपदल्लि गुरुतिसिद देवेशनु तन्न कैयिंद शूलवन्नु बिल्लिनंतॆ बग्गिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विज्ञातरूपः स तदा तपःसिद्धोऽथ धन्विना।  
@@ -465,6 +552,11 @@ Do thou, therefore, set thy heart on the attainment of Emancipation.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उग्रायुध प्रभुवु शूलवन्नु तन्न अमित तेजस्वी कैयिंद धनुस्सिन रूपदल्लि बग्गिसि अदन्नु पिनाक ऎंदु करॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -486,6 +578,11 @@ Do thou, therefore, set thy heart on the attainment of Emancipation.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न कैगॆ सिक्किद भार्गवनन्नु नोडि उमापतियु तन्न बायन्नु अगलवागि हिग्गिसि निधानवागि कैयन्नु मेलित्ति अवनन्नु बायॊळगॆ हाकिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाणिमध्यगतं दृष्ट्‌वा भार्गवं तमुमापतिः।  
@@ -505,6 +602,11 @@ Do thou, therefore, set thy heart on the attainment of Emancipation.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महेश्वरन हॊट्टॆयन्नु सेरिद महात्मा प्रभु भृगुनंदन उशनसनु अल्लियू संचरिसतॊडगिदनु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -534,6 +636,11 @@ Do thou, therefore, set thy heart on the attainment of Emancipation.
 <details><summary>Ganguli</summary>
 
 Listen now to what more I shall say unto thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “राजन्! महाद्युति धीमत उशनसनु देवदेवन जठरदल्लि एकॆ संचरिसुत्तिद्दनु? अल्लि अवनु एनु माडिदनु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -575,6 +682,11 @@ That man of firm Soul is certainly emancipated who has conquered hunger and thir
 That man is always emancipated who does not forget himself, through folly, by indulging in gambling and drinking and concubinage and the chase.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजन्! हिंदॆ महाव्रत शिवनु नीरिनल्लि मुळुगि स्थाणुवागि हत्तु साविर अर्बुद वर्षगळ वरॆगॆ तपस्सन्नाचरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा सोऽन्तर्जलगतः स्थाणुभूतो महाव्रतः।  
@@ -607,6 +719,11 @@ _भीष्मजीने कहा—_ नरेश्वर! प्रा�
 That man who is really touched by sorrow in consequence of the necessity there is of eating every day and every night for supporting life, is said to be cognisant of the faults of life. One who, as the result of careful reflection, regards his repeated births to be only due to sexual congress with women, is held to be freed from attachments. That man is certainly emancipated who knows truly the nature of the birth, the destruction, and the exertion (or acts) of living creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुश्चर तपस्सन्नु तपिसि महासरोवरदिंद मेलॆद्द अवनन्नु देवातिदेव ब्रह्मनु बळिसारिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उदतिष्ठत् तपस्तप्त्वा दुश्चरं च महाह्रदात्।  
@@ -632,6 +749,11 @@ That man who is really touched by sorrow in consequence of the necessity there i
 That man becomes certainly freed who regards (as worthy of his acceptance) only a handful of corn, for the support of life, from amidst millions upon millions of carts loaded with grain, and who disregards the difference between a shed of bamboo and reeds and a palatial mansion. That man becomes certainly freed who beholds the world to be afflicted by death and disease and famine. Indeed, one who beholds the world to be such succeeds in becoming contented; while one who fails to behold the world in such a light, meets with destruction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु अव्ययनन्नु तपोवृद्धिय कुरितागि मत्तु कुशलवन्नु केळिदनु. आग वृषभध्वजनु तपस्सु उत्तमवागि नडॆयितु ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपोवृद्धिमपृच्छच्च कुशलं चैवमव्ययः ।  
@@ -651,6 +773,11 @@ That man becomes certainly freed who regards (as worthy of his acceptance) only 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग महामति अचिंत्यात्मा सदा सत्यधर्मरत शंकरनु तन्न संयोगदिंद उशनसनू तपोवृद्धियन्नु हॊंदिदुदन्नु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -685,6 +812,11 @@ That man who is contented with only a little is regarded as freed. That man who 
 That man who regards a soft bed on a fine bedstead and the hard soil as equal, and who regards good sali rice and hard thick rice as equal, is emancipated. That man who regards linen and cloth made of grass as equal, and in whose estimation cloth of silk and barks of trees are the same, and who sees no difference between clean sheep-skin and unclean leather, is emancipated That man who looks upon this world as the result of the combination of the five primal essences, and who behaves himself in this world, keeping this notion foremost, is emancipated. That man who regards pleasure and pain as equal, and gain and loss as on a par, in whose estimation victory and defeat differ not, to whom like and dislike are the same, and who is unchanged under fear and anxiety, is wholly emancipated.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आ महायोगि वीर्यवान् उशनसनु तपस्सु मत्तु धनदिंद मूरु लोकदल्लियू आढ्यनागि विराजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेनाढ्यो महायोगी तपसा च धनेन च।  
@@ -708,6 +840,11 @@ That man who regards a soft bed on a fine bedstead and the hard soil as equal, a
 <details><summary>Ganguli</summary>
 
 That man who regards his body which has so many imperfections to be only a mass of blood, urine and excreta, as also of disorders and diseases, is emancipated.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग योगात्मा पिनाकियु ध्यानयोगवन्नु आश्रयिसिदनु. उशनसनादरो अदरिंद उद्विग्ननागि शंकरन जठरदल्लिये उडुगिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -736,6 +873,11 @@ That man who regards his body which has so many imperfections to be only a mass 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिंदले आ महायोगियु देवनन्नु स्तुतिसिदनु. हॊरबरलु अवनु मार्गवन्नु हुडुकुत्तिरलु शंकरनु तन्न तेजस्सिनिंद अवन मार्गवन्नु प्रतिरोधिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुष्टाव च महायोगी देवं तत्रस्थ एव च।  
@@ -763,6 +905,11 @@ That man becomes emancipated who always recollects that this body, when overtake
 That man who knows that thousands of kings possessed of even great offence and power have departed from this earth, succeeds in becoming emancipated.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! आग जठरस्थनागिद्द महामुनियु “नन्नन्नु अनुग्रहिसु!” ऎंदु पुनः पुनः केळिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उशना तु तथोवाच जठरस्थो महामुनिः।  
@@ -783,6 +930,11 @@ That man who knows that thousands of kings possessed of even great offence and p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+त्रिदशपुंगव महादेवनु “शिश्नदिंद हॊरबंदु हॊरटुहोगु!” ऎंदु हेळि उळिद ऎल्ल मार्गगळन्नू बंधिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच महादेवो गच्छ शिश्नेन मोक्षणम्।  
@@ -802,6 +954,11 @@ That man who knows that thousands of kings possessed of even great offence and p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल कडॆगळिंदलू द्वारगळु मुच्चल्पट्टिद्दरिंद मत्तु शंकरन तेजस्सिनिंद सुट्टु चडपडिसुत्तिद्द मुनियु शंकरन शरीरदल्लिये अल्लिंदिल्लिगॆ सुत्ताडुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -826,6 +983,11 @@ That man who knows that thousands of kings possessed of even great offence and p
 <details><summary>Ganguli</summary>
 
 That man who knows that in this world the acquisition of objects is always difficult, that pain is abundant, and that the maintenance of relatives is ever attended with pain, becomes emancipated. Beholding the abundant faults of children and of other men, who is there that would not adore Emancipation?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर अवनु शिवन शिश्नदिंद हॊरबंदु शुक्रत्ववन्नु हॊंदिदनु. ई कार्यदिंदले अवनु आकाशद मध्यभागक्कॆ होगलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -853,6 +1015,11 @@ That man who knows that in this world the acquisition of objects is always diffi
 That man who, awakened by the scriptures and the experience of the world, beholds every human concern in this world to be unsubstantial, becomes emancipated.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तेजस्सिनिंद प्रज्वलिसुत्ता हॊरबंद अवनन्नु नोडि भवनु रोषसमाविष्टनागि शूलवन्नु हिडिदॆत्ति निंतुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विनिष्क्रान्तं तु तं दृष्ट्‌वा ज्वलन्तमिव तेजसा।  
@@ -876,6 +1043,11 @@ That man who, awakened by the scriptures and the experience of the world, behold
 <details><summary>Ganguli</summary>
 
 Bearing in mind those words of mine, do thou conduct thyself like one that has become emancipated, whether it is a life of domesticity that thou wouldst lead or pursue emancipation without suffering thy understanding to be confounded.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग देवियु क्रुद्ध पति पशुपतियन्नु तडॆदळु. देवियु हागॆ शंकरनन्नु तडॆदुदरिंद शुक्रनु देविय पुत्रत्वभाववन्नु पडॆदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -903,6 +1075,11 @@ Bearing in mind those words of mine, do thou conduct thyself like one that has b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवियु हेळिदळु: “नन्न पुत्रत्ववन्नु पडॆदिरुव इवनन्नु नीनु संहरिसकूडदु. देवन उदरदिंद हॊरबंद यारू विनाशहॊंदबारदु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिंसनीयस्त्वया नैव मम पुत्रत्वमागतः।  
@@ -928,6 +1105,11 @@ _देवी पार्वतीने कहा—_ प्रभो! अब 
 Hearing these words of his with attention, Sagara, that lord of earth, acquired those virtues which are productive of Emancipation and continued, with their aid to rule his subjects.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजन्! आग देवियिंद प्रीतनाद शिवनु नगुत्ता “इवनु तनगॆ इष्टवादल्लिगॆ होगलि!” ऎंदु पुनः पुनः हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रीतो भवो देव्याः प्रहसंश्चेदमब्रवीत्।  
@@ -947,6 +1129,11 @@ Hearing these words of his with attention, Sagara, that lord of earth, acquired 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर वरद देव मत्तु देवियरन्नु नमस्करिसि महामुनि धीमान् उशनसनु इष्टगतियन्नु हॊंदिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -968,6 +1155,11 @@ Hearing these words of his with attention, Sagara, that lord of earth, acquired 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! भरतश्रेष्ठ! इदो नीनु केळिद महात्म भार्गवन चरित्रॆयन्नु हेळिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते कथितं तात भार्गवस्य महात्मनः।  
@@ -977,6 +1169,11 @@ Hearing these words of his with attention, Sagara, that lord of earth, acquired 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतश्रेष्ठ! तात युधिष्ठिर! तुमने जैसा मुझसे पूछा था, उसके अनुसार मैंने यह महात्मा भृगुपुत्र शुक्राचार्यका चरित्र तुमसे कह सुनाया॥३८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि भवभार्गवसमागम ऎन्नुव इन्नूराऎप्पत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

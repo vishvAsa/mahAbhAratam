@@ -14,6 +14,11 @@ title_full = "254 कामरूपी अद्\u200cभुत वृक्ष
 
 कामरूपी अद्‌भुत वृक्षका तथा उसे काटकर मुक्ति प्राप्त करनेके उपायका और शरीररूपी नगरका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कामरूपी अद्भुत वृक्षद वर्णनॆ; अदन्नु कत्तरिसि मुक्तियन्नु पडॆयुव उपाय; शरीररूपी नगरद वर्णनॆ (1-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "254 कामरूपी अद्\u200cभुत वृक्ष
 <details><summary>Ganguli</summary>
 
 "Vyasa said, 'There is a wonderful tree, called Desire, in the heart of a man. It is born of the seed called Error. Wrath and pride constitute its large trunk.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “हृदयदल्लि मोहद बीजदिंद हुट्टिद कामवॆंब हॆसरिन विचित्र वृक्षवॊंदिदॆ. क्रोध-अभिमानगळे अदर महा शाखॆगळु. संकल्पवे अदक्कॆ नीरॆरॆयुव पात्रॆ. अज्ञानवे अदर बुड. प्रमादवे अदक्कॆ हाकुव नीरु. असूयॆये अदर हसुरॆलॆगळु. हिंदॆ माडिद पापकर्मगळे अदर मुख्य सारवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -63,6 +73,11 @@ _व्यासजी कहते हैं—_ बेटा! मनुष्�
 The wish for action is the basin around its foot (for holding the water that is to nourish it).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संमोह-चिंतॆगळे अदर दॊड्ड रॆंबॆगळु. शोकवे अदर चिक्क रॆंबॆयु. भयवॆंबुदु अदर मॊळकॆ. अदन्नु संमोहजनकवाद तृष्णॆगळे लतॆगळागि सुत्तिकॊंडिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्मोहचिन्ताविटपः शोकशाखो भयाङ्कुरः ।  
@@ -88,6 +103,11 @@ The wish for action is the basin around its foot (for holding the water that is 
 Ignorance is the root of that tree, and heedlessness is the water that gives it sustenance. Envy constitutes its leaves. The evil acts of past lives supply it with vigour. Loss of judgment and anxiety are its twigs; grief forms its large branches; and fear is its sprout. Thirst (after diverse objects) that is (apparently) agreeable forms the creepers that twine round it on every side. Excessively greedy men, bound in chains of iron, sitting around that fruit-yielding tree, pay their adorations to it, in expectation of obtaining its fruit. He who, subduing those chains, cutteth down that tree and seeks to cast off both sorrow and joy, succeeds in attaining to the end of both.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदर फलवन्नु पडॆदुकॊळ्ळलु इच्छिसुव कडुलोभिगळु वासनारूपद कब्बिणद सरपळिगळिंद बंधितरागि फलदायक आ कामवृक्षवन्नु सुत्तुवरिदु उपासिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपासते महावृक्षं सुलुब्धास्तत्फलेप्सवः ।  
@@ -107,6 +127,11 @@ Ignorance is the root of that tree, and heedlessness is the water that gives it 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ पाशगळन्नु तुंडरिसिकॊंडु वैराग्यवॆंब शस्त्रदिंद आ कामवृक्षवन्नु कॆळक्कॆ कॆडगुववनु जरामरणगळिंद प्राप्तवागुव ऎरडू प्रकारद दुःखगळ कॊनॆयन्नु मुट्टुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +164,11 @@ Ignorance is the root of that tree, and heedlessness is the water that gives it 
 That foolish man who nourishes this tree by indulgence in the objects of the senses is destroyed by those very objects in which he indulges after the manner of a poisonous pill destroying the patient to whom it is administered.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अकृतप्रज्ञनु आ वृक्षवन्नेरि संतापवन्ने हॊंदुत्तानॆ. विषद गॆड्डॆयु रोगियन्नु हेगो हागॆ अदु अवनन्नु नाशगॊळिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संरोहत्यकृतप्रज्ञः सदा येन हि पादपम्।  
@@ -162,6 +192,11 @@ That foolish man who nourishes this tree by indulgence in the objects of the sen
 <details><summary>Ganguli</summary>
 
 A dexterous person, however, by the aid of Yoga, forcibly teareth up and cutteth with the sword of samadhi, the far-reaching root of this tree. One who knows that the end of all acts undertaken from only the desire of fruit is rebirth or chains that bind, succeeds in transcending all sorrow. The body is said to be a city.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ज्ञानियु बहळ आळदवरॆगू बेरुबिट्टिरुव आ वृक्षद मूलवन्नु त्याग-अप्रमादगळिंदुंटाद साम्यवॆंब परम खड्गदिंद बलपूर्वकवागि कत्तरिसि हाकुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -190,6 +225,11 @@ A dexterous person, however, by the aid of Yoga, forcibly teareth up and cutteth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ कामद निवर्तनोपायवन्नु तिळिदु कामशास्त्रवन्ने वधिसिरुववनु दुःखगळिंद पारागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं यो वेद कामस्य केवलस्य निवर्तनम्।  
@@ -213,6 +253,11 @@ A dexterous person, however, by the aid of Yoga, forcibly teareth up and cutteth
 <details><summary>Ganguli</summary>
 
 The understanding is said to be its mistress. The mind dwelling within the body is the minister of that mistress whose chief function is to decide. The senses are the citizen that are employed by the mind (upon the service of the mistress). For cherishing those citizens the mind displays a strong inclination for acts of diverse kinds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शरीरवन्नु ऒंदु पुरवॆंदु हेळुत्तारॆ. बुद्धियु अदर राणियु. शरीरस्थ मनस्सु बुद्धिय अर्थसिद्धिगागि समालोचिसुव मंत्रियु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -241,6 +286,11 @@ The understanding is said to be its mistress. The mind dwelling within the body 
 In the matter of those acts, two great faults are observable, viz., Tamas and Rajas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळु पौर जनरु. अवरिगागि मनस्सु दॊड्ड दॊड्ड कार्यगळन्ने माडुत्तिरुत्तदॆ. अल्लि तमस्सु मत्तु रजस्सुगळॆंब ऎरडु दोषगळिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणि मनःपौरास्तदर्थं तु पराकृतिः।  
@@ -265,6 +315,11 @@ In the matter of those acts, two great faults are observable, viz., Tamas and Ra
 <details><summary>Ganguli</summary>
 
 Upon the fruits of those acts rest those citizens along with the chiefs of the city (viz., Mind, Understanding, and Consciousness). The two faults (already spoken of) live upon the fruits of those acts that are accomplished by forbidden means. This being the case, the understanding, which of itself is unconquerable (by either Rajas or Tamas), descends to a state of equality with the mind (by becoming as much tainted as the mind that serves it). Then again the senses, agitated by the stained mind, lose their own stability. Those objects again for whose acquisition the understanding strives (regarding them to be beneficial) become productive of grief and ultimately Meet with destruction. Those objects, after destruction, are recollected by the mind, and accordingly they afflict the mind even after they are lost. The understanding is afflicted at the same time, for the mind is said to be different from the understanding only when the mind is considered in respect of its chief function of receiving impressions about whose certainty it is no judge.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्सु ऒदगिसिकॊट्ट दोषयुक्तवाद विषयसुखगळन्नु इंद्रियरूपद प्रजॆगळु पुरिय ईश्वररॊंदिगॆ उपभोगिसुत्तवॆ. रजस्सु-तमस्सुगळॆंब ऎरडु दोषगळु निषिद्ध मार्गदिंदले विषयसुखगळन्नु मनस्सिगॆ ऒदगिसिकॊडुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -292,6 +347,11 @@ Upon the fruits of those acts rest those citizens along with the chiefs of the c
 In reality, however, the mind is identical with the understanding.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि बुद्धियु दुर्धर्षवागिद्दरू मनस्सिनॊडनॆ इरुवुदरिंद सहधर्मियागिबिडुत्तदॆ. इंद्रियादि पौररू मनस्सॆंब मंत्रिगॆ भयपडुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौराश्चापि मनस्त्रस्तास्तेषामपि चला स्थितिः।  
@@ -311,6 +371,13 @@ In reality, however, the mind is identical with the understanding.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धियु एनन्नु योचिसुत्तदॆयो मनस्सु अदन्नु माडुवुदिल्ल. हीगॆ मनस्सु बुद्धियिंद प्रत्येकवादाग मनस्से पुरवन्नाळुत्तदॆ.
+
+बुद्धियिंद बेरॆयागि मनस्सु ऒंदे आगिरुवाग, शून्य आत्मनन्नु रजस्सु आवरिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -354,6 +421,11 @@ The Rajas (productive of only sorrow and evil of every kind) that is in the unde
 [^g12_12_254_1_n8]: The sense is that the understanding, being stained or afflicted, the Soul also becomes stained or afflicted. Enam is atmanam. Vidhritam is 'placed like an image upon a mirror.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग मनस्सु रजस्सिनॊंदिगॆ स्नेहबॆळॆसि अदरॊडनॆ सेरिकॊळ्ळुत्तदॆ. मनस्सु इंद्रिय रूपराद पौररन्नु हिडिदु रजस्सिगॆ ऒप्पिसिबिडुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रैनं विधृतं शून्यं रजः पर्यवतिष्ठते।  
@@ -364,6 +436,11 @@ The Rajas (productive of only sorrow and evil of every kind) that is in the unde
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उस समय रजोगुणजनित काम मनको आत्माके बलसे युक्त होनेपर भी विवेकसे रहित होनेके कारण सब ओरसे घेर लेता है। तब वह कामसे घिरा हुआ मन उस रजोगुणरूप कामके साथ मित्रता स्थापित कर लेता है। उसके बाद वह मन ही उस इन्द्रियरूप पुरवासीजनको रजोगुणजनित कामके हाथमें समर्पित कर देता है (जैसे राजाका विरोधी मन्त्री राज्य और प्रजाको शत्रुके हाथमें सौंप देता है)॥१४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि शुकानुप्रश्न ऎन्नुव इन्नूरानल्वत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

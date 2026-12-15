@@ -14,6 +14,11 @@ title_full = "003 कृतवर्मा आदि समस्त याद�
 
 कृतवर्मा आदि समस्त यादवोंका परस्पर संहार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बलराम कृष्णर आयुध-ध्वज-रथ-कुदुरॆगळु अदृश्यवादुदु (1-5). समुद्रतीरदल्लि यादवर सुरापान कूट (6-15). सात्यकियु कृतवर्मन शिरवन्नु कत्तरिसिदुदु (16-27). भोज-अंधकरिंद सात्यकि-प्रद्युम्नर वधॆ (28-34). ऎरकद हुल्लु मुसलवागि, अदरिंदले वृष्णि-अंधक-भोज-यादवरु परस्पररन्नु हॊडॆदु संहरिसिदुदु (35-46).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "003 कृतवर्मा आदि समस्त याद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “द्वारकॆयल्लि ओडाडिकॊंडिद्द कप्पु बण्णद बिळिय हल्लुगळ स्त्रीयॊब्बळु रात्रिवेळॆयल्लि नगुत्ता स्त्रीयर स्वप्नदल्लि अवर वस्तुगळन्नु कदियुत्तिद्दळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -85,6 +95,11 @@ Vaishampayana said: "While the Vrishnis and the Andhakas were thus endeavouring 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भयानक राक्षसरु अलंकारगळन्नू, चत्र-ध्वज-कवचगळन्नू अपहरिसिकॊंडु होगुवुदु काणुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलंकाराश्च छत्रं च ध्वजाश्च कवचानि च।  
@@ -108,6 +123,11 @@ Vaishampayana said: "While the Vrishnis and the Andhakas were thus endeavouring 
 <details><summary>Ganguli</summary>
 
 Sarikas chirped, sitting within the houses of the Vrishnis. The noise made by those birds ceased not for even a short while by day or by night.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णनिगॆ अग्नियु कॊट्टिद्द लोहद वज्रनाभ चक्रवु वृष्णिगळु नोडुत्तिद्दंतॆये आकाशक्कॆ हारिहोयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -135,6 +155,11 @@ Sarikas chirped, sitting within the houses of the Vrishnis. The noise made by th
 <details><summary>Ganguli</summary>
 
 The Sarashas were heard to imitate the hooting of the owl, and goats imitated the cries, O Bharata, of jackals. Many birds appeared, impelled by Death, that were pale of complexion but that had legs red of hue. Pigeons were seen to always disport in the houses of the Vrishnis. Asses were born of kine, and elephants of mules. Cats were born of bitches, and mouse of the mongoose. The Vrishnis, committing sinful acts, were not seen to feel any shame. They showed disregard for Brahmanas and the Pitris and the deities, They insulted and humiliated their preceptors and seniors.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दारुकनु नोडुत्तिद्दंतॆये सिद्धगॊळिसिद्द आदित्य वर्णद दिव्य रथवन्नु कुदुरॆगळु अपहरिसिकॊंडु होदवु. मनोवेगदल्लि होगबल्ल आ नाल्कु मुख्य कुदुरॆगळु सागरद मेलॆये ओडि हॊरटु होदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -166,6 +191,11 @@ The Sarashas were heard to imitate the hooting of the owl, and goats imitated th
 Only Rama and Janardana acted differently.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलराम मत्तु जनार्दनरु पूजिसुत्तिद्द आ ऎरडु महाध्वजगळन्नु – ताल मत्तु गरुड ध्वजगळन्नु – “नीवू तीर्थयात्रॆगॆ होगबेकु” ऎंदु हगलू रात्रियू जोरागि कूगिकॊळ्ळुत्तिद्द अप्सरॆयरु अपहरिसिकॊंडु होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तालः सुपर्णश्च महाध्वजौ तौ  
@@ -193,6 +223,11 @@ Only Rama and Janardana acted differently.
 Wives deceived their husbands, and husbands deceived their wives. Fires, when ignited, cast their flames towards the left. Sometimes they threw out flames whose splendour was blue and red. The Sun, whether when rising or setting over the city, seemed to be surrounded by headless trunks of human form.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग वृष्णि-अंधक महारथ नरर्षभरु मत्तु अवर स्त्रीयरु तीर्थयात्रॆगॆ होगलु निश्चयिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो जिगमिषन्तस्ते वृष्ण्यन्धकमहारथाः ।  
@@ -212,6 +247,11 @@ Wives deceived their husbands, and husbands deceived their wives. Fires, when ig
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर अंधक-वृष्णिगळु अनेक विधद भोजनगळन्नू, भक्ष्यगळन्नू, पानीयगळन्नू मत्तु अनेक मांस पदार्थगळन्नू तयारिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -244,6 +284,11 @@ Wives deceived their husbands, and husbands deceived their wives. Fires, when ig
 In cook rooms, upon food that was clean and well-boiled, were seen, when it was served out for eating, innumerable worms of diverse kinds. When Brahmanas, receiving gifts, blessed the day or the hour (fixed for this or that undertaking) or when high-souled men were engaged in silent recitations, the heavy tread was heard of innumerable men running about, but no one could be seen to whom the sound of such tread could be ascribed. The constellations were repeatedly seen to be struck by the planets.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अतियागि कुडियबल्ल आ तिग्मतेजस्विगळु श्रीमंतिकॆयिंद रथ-कुदुरॆ-आनॆगळ मेलॆ कुळितु नगरदिंद हॊर हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सैनिकवर्गाश्च निर्ययुर्नगराद् बहिः।  
@@ -269,6 +314,11 @@ In cook rooms, upon food that was clean and well-boiled, were seen, when it was 
 None amongst the Yadavas could, however, obtain a sight of the constellation of his birth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभास क्षेत्रक्कॆ बंदु अल्लि तमगागिये निर्मिसिकॊंडिद्द मनॆगळल्लि यादवरु तम्म भक्ष्य-पानीयगळु मत्तु पत्नियरॊंदिगॆ बीडुबिट्टरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रभासे न्यवसन् यथोद्दिष्टं यथागृहम्।  
@@ -292,6 +342,11 @@ None amongst the Yadavas could, however, obtain a sight of the constellation of 
 <details><summary>Ganguli</summary>
 
 When the Panchajanya was blown in their houses, asses of dissonant and awful voice brayed aloud from every direction.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु समुद्रतीरदल्लि बीडु बिट्टिद्दारॆंदु केळिद योगविदु अर्थविशारद उद्धवनु अवरन्नु बीळ्कॊडलु अल्लिगॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -325,6 +380,11 @@ When the Panchajanya was blown in their houses, asses of dissonant and awful voi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिंद कैमुगिदुकॊंडु हॊरट आ महात्मनन्नु अभिवंदिसिद हरियु वृष्णिगळ विनाशवागुत्तदॆयॆंदु तिळिदिद्दरू अदन्नु तडॆयलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रस्थितं महात्मानमभिवाद्य कृताञ्जलिम्।  
@@ -354,6 +414,11 @@ Vaishampayana said: "At that time the Vrishni ladies dreamed every night that a 
 "Hearing that they had taken up their abode on the sea-coast, Uddhava, the wisest of men, who was, besides, well-versed in Yoga, proceeded there and took his leave (for departing). Krishna, with joined hands, saluted Uddhava, and seeing him bent on departing (from the world) and knowing that the destructions of the Vrishnis was at hand, did not feel any disposition to prevent him. The mighty car-warriors among the Vrishnis and the Andhakas, whose hour had come, then saw Uddhava proceed on his great journey, filling the whole welkin with his splendour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालवु मुगिदुहोद वृष्णि-अंधक महारथरु भूम्याकाशगळन्नु तन्न तेजस्सिनिंद तुंबिकॊळ्ळुत्ता होगुत्तिद्द उद्धवनन्नु नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कालपरीतास्ते वृष्ण्यन्धकमहारथाः ।  
@@ -379,6 +444,11 @@ Vaishampayana said: "At that time the Vrishni ladies dreamed every night that a 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महात्मरु ब्राह्मणरिगागि सिद्धपडिसिद्द आहारवन्नु सुरॆयॊंदिगॆ कलसि अल्लिद्द मंगगळिगॆ तिन्निसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -410,6 +480,11 @@ Vaishampayana said: "At that time the Vrishni ladies dreamed every night that a 
 The Vrishnis, mixing with wine the food that had been cooked for high-souled Brahmanas, gave it away unto monkeys and apes. Those heroes of fierce energy then began their high revels, of which drinking formed the chief feature, at Prabhasa. The entire field echoed with the blare of hundreds of trumpets and abounded with actors and dancers plying their vocations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग प्रभासदल्लि आ महातेजस्विगळ अतिदॊड्ड सुरापान कूटवु प्रारंभवायितु. नूरारु तूर्यगळु मॊळगिदवु, नाटक-नर्तनगळु नडॆयुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तूर्यशताकीर्णं नटनर्तकसंकुलम् ।  
@@ -435,6 +510,11 @@ The Vrishnis, mixing with wine the food that had been cooked for high-souled Bra
 In the very sight of Krishna, Rama began to drink, with Kritavarma, Yuyudhana and Gada; and Vabhru also did the same. Then Yuyudhana, inebriated with wine, derisively laughing at and insulting Kritavarma in the midst of that assembly, said, ‘What Kshatriya is there who, armed with weapons, will slay men locked in the embraces of sleep and, therefore, already dead?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णन सन्निधियल्लि बलरामनु कुडिय तॊडगिदनु, मत्तु अवनॊडनॆ कृतवर्म, युयुधान सात्यकि, गद, बभ्रुगळू कुडिय तॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णस्य संनिधौ रामः सहितः कृतवर्मणा।  
@@ -454,6 +534,11 @@ In the very sight of Krishna, Rama began to drink, with Kritavarma, Yuyudhana an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ परिषत्तिनल्लि अमलेरिद्द युयुधाननु कृतवर्मनन्नु हीयाळिसि नगुत्ता हीगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -480,6 +565,11 @@ In the very sight of Krishna, Rama began to drink, with Kritavarma, Yuyudhana an
 Hence, O son of Hridika, the Yadavas will never tolerate what thou hast done.’
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“मृतरंतॆ मलगिद्दवरन्नु संहरिसिद यारु ताने तन्नन्नु क्षत्रियनॆंदु करॆदुकॊळ्ळुत्तानॆ? हार्दिक्य! निन्न आ कृत्यवन्नु यादवरु ऎंदू क्षमिसुवुदिल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कः क्षत्रियोऽहन्यमानः सुप्तान् हन्यान्मृतानिव।  
@@ -503,6 +593,11 @@ Hence, O son of Hridika, the Yadavas will never tolerate what thou hast done.’
 <details><summary>Ganguli</summary>
 
 When Yuyudhana had said these words, Pradyumna, that foremost of car-warriors, applauded them, expressing his disregard for the son of Hridika.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युयुधाननु हीगॆ हेळलु रथिगळल्लि श्रेष्ठ प्रद्युम्ननु अवन मातन्नु गौरविसिदनु मत्तु हार्दिक्यनन्नु अपमानिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -531,6 +626,11 @@ When Yuyudhana had said these words, Pradyumna, that foremost of car-warriors, a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग परम संक्रुद्धनाद कृतवर्मनु तन्न ऎडगैयन्नु चाचि तोरिसि हीयाळिसुत्ता हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः परमसंक्रुद्धः कृतवर्मा तमब्रवीत्।  
@@ -554,6 +654,11 @@ When Yuyudhana had said these words, Pradyumna, that foremost of car-warriors, a
 <details><summary>Ganguli</summary>
 
 "Highly incensed at this, Kritavarma, emphasising his disregard for Satyaki, by pointing to him with his left hand, said these words: ‘Professing thyself to be a hero, how couldst thou so cruelly slay the armless Bhurishrava who, on the field of battle, ( gave up all hostile intentions and) sat in praya?’
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“वीरनादवनु हेगॆ ताने युद्धदल्लि बाहुगळु कत्तरिसल्पट्टु प्रायोपवेशमाडिद्द भूरिश्रवनन्नु हिंसात्मकवागि कॊंदु कॆळगुरुळिसिदनु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -587,6 +692,11 @@ When Yuyudhana had said these words, Pradyumna, that foremost of car-warriors, a
 "Hearing these words of his, Keshava, that slayer of hostile heroes, giving way to wrath, cast an angry glance at Kritavarma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन ई मातन्नु केळि परवीरह केशवनु तीव्र रोषदिंद कोपदृष्टियल्लि अवनन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति तस्य वचः श्रुत्वा केशवः परवीरहा।  
@@ -612,6 +722,11 @@ When Yuyudhana had said these words, Pradyumna, that foremost of car-warriors, a
 Then Satyaki informed the slayer of Madhu as to how Kritavarma had behaved towards Satrajit for taking away from him the celebrated gem Syamantaka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग सात्यकियु मधुसूदननिगॆ सत्राजितन स्यमंतक मणिय प्रकरणदल्लि कृतवर्मनु नडॆदुकॊंड रीतिय कुरितु नडॆदुदन्नु नॆनपिसिकॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मणिः स्यमन्तकश्चैव यः स सत्राजितोऽभवत्।  
@@ -635,6 +750,11 @@ Then Satyaki informed the slayer of Madhu as to how Kritavarma had behaved towar
 <details><summary>Ganguli</summary>
 
 Hearing the narrative, Satyabhama, giving way to wrath and tears, approached Keshava and sitting on his lap enhanced his anger (for Kritavarma).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदन्नु केळि कुपितळाद सत्यभामॆयु रोदिसुत्त बंदु केशवन तॊडॆय मेलॆ कुळितुकॊंडु कृतवर्मन मेलॆ जनार्दनन कोपवन्नु इन्नू हॆच्चिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -668,6 +788,11 @@ Then rising up in a rage, Satyaki said, ‘I swear to thee by Truth that I shall
 "Having said these words, Satyaki rushed at Kritavarma and severed his head with a sword in the very sight of Keshava.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग सात्यकियु क्रोधदिंद मेलॆद्दु हीगॆ हेळिदनु: “आ रात्रि पापि द्रोणपुत्रन सहायदिंद मलगिद्दवरन्नु संहरिसिद ई दुरात्म कृतवर्मनन्नु आ ऐवरु द्रौपदेयर मत्तु धृष्टद्युम्न-शिखंडियर पदविगॆ कळुहिसुत्तेनॆंदु सत्य शपथमाडुत्तेनॆ! सुमध्यमे सत्यभामा! इंदु इवन यशस्सु मत्तु आयस्सु मुगिदुहोयितु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत उत्थाय सक्रोधः सात्यकिर्वाक्यमब्रवीत्।  
@@ -692,6 +817,11 @@ Then rising up in a rage, Satyaki said, ‘I swear to thee by Truth that I shall
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि क्रुद्ध सात्यकियु खड्गदिंद केशवन समीपदल्लिद्द कृतवर्मनन्नु आक्रमणिसि अवन शिरवन्नु कत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवमुक्त्वा खड्गेन केशवस्य समीपतः।  
@@ -715,6 +845,12 @@ Then rising up in a rage, Satyaki said, ‘I swear to thee by Truth that I shall
 <details><summary>Ganguli</summary>
 
 Yuyudhana, having achieved this feat, began to strike down others there present. Hrishikesa ran to prevent him from doing further mischief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये सुत्तलिद्द इतररन्नू संहरिसुत्तिद्द युयुधाननन्नु
+तडॆयलु हृषीकेशनु धाविसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -742,6 +878,11 @@ Yuyudhana, having achieved this feat, began to strike down others there present.
 At that time, however, O monarch, the Bhojas and Andhakas, impelled by the perverseness of the hour that had come upon them, all became as one man and surrounded the son of Sini.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आग कालपल्लटदिंद प्रचोदित भोज-अंधकरॆल्लरू ऒंदागि शैनेय सात्यकियन्नु सुत्तुवरॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकीभूतास्ततः सर्वे कालपर्यायचोदिताः ।  
@@ -765,6 +906,11 @@ At that time, however, O monarch, the Bhojas and Andhakas, impelled by the perve
 <details><summary>Ganguli</summary>
 
 Janardana of mighty energy, knowing the character of the hour, stood unmoved without giving way to anger at the sight of those heroes rushing in wrath at Satyaki from every side.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्रुद्धराद अवरु सात्यकिय मेलॆ बीळुत्तिरुवुदन्नु नोडियू महातेजस्वि जनार्दननु कालद बदलावणॆयन्नु तिळिदु क्रोधितनागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -798,6 +944,11 @@ Janardana of mighty energy, knowing the character of the hour, stood unmoved wit
 Urged by fate and inebriated with drink, they began to strike Yuyudhana with the pots from which they had been eating.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पानमददिंद आविष्टरागिद्द अवरु कोपदिंद प्रचोदितरागि युयुधाननन्नु ऎंजलु आहारगळिद्द पात्रॆगळिंदले हॊडॆयतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तु पानमदाविष्टाश्चोदिताः कालधर्मणा।  
@@ -821,6 +972,11 @@ Urged by fate and inebriated with drink, they began to strike Yuyudhana with the
 <details><summary>Ganguli</summary>
 
 When the son of Sini was being thus assaulted, Rukmini’s son became highly enraged.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शैनेयनन्नु हागॆ हॊडॆयुत्तिरलु क्रुद्धनाद रुक्मिणीनंदन प्रद्युम्ननु ओडि बंदु शैनिय मग सात्यकियन्नु बिडिसलु प्रयत्निसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -848,6 +1004,11 @@ When the son of Sini was being thus assaulted, Rukmini’s son became highly enr
 He rushed forward for rescuing Satyaki who was engaged with the Bhojas and the Andhakas. Endued with might of arms and wealth of energy, those two heroes exerted themselves with great courage. But as the odds were overwhelming, both of them were slain in the very sight of Krishna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सात्यकि-प्रद्युम्नरिब्बरू ऒंदागि भोज-अंधकरॊंदिगॆ सॆणॆसाडिदरु. आदरॆ अनेकरिद्द भोज-अंधकरु अवरिब्बरन्नू, कृष्णनु नोडुत्तिद्दंतॆये, संहरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भोजैः सह संयुक्तः सात्यकिश्चान्धकैः सह।  
@@ -872,6 +1033,11 @@ He rushed forward for rescuing Satyaki who was engaged with the Bhojas and the A
 <details><summary>Ganguli</summary>
 
 The delighter of the Yadus, beholding his own son, and the son of Sini too, slain, took up, in wrath, a handful of the Eraka grass that grew there. That handful of grass became a terrible bolt of iron endued with the energy of the thunderbolt.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शैनेयनू तन्न मगनू हतरादुदन्नु नोडिद यदुनंदन केशवनु कोपदिंद ऒंदु मुष्टि ऎरक हुल्लन्नु हिडिदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -901,6 +1067,11 @@ The delighter of the Yadus, beholding his own son, and the son of Sini too, slai
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदु लोहमयवाद वज्रदंथह घोर मुसलवायितु. अदरिंद कृष्णनु तन्न ऎदुरिद्द अन्यरॆल्लरन्नू संहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदभून्मुसलं घोरं वज्रकल्पमयोमयम् ॥ ३६ ॥  
@@ -926,6 +1097,11 @@ The delighter of the Yadus, beholding his own son, and the son of Sini too, slai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर अंधकरु, भोजरु, शैनेयरु, मत्तु वृष्णिगळु कालचोदितरागि मुसलगळिंद अन्योन्यरन्नु आक्रमणिसि संहरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -953,6 +1129,11 @@ The delighter of the Yadus, beholding his own son, and the son of Sini too, slai
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! विभो! राजन्! अवरल्लि रोषदिंद यारु आ ऎरकद हुल्लन्नु हिडिदरो अवर कैयल्लॆल्ला आ हुल्लु वज्रायुधदंतॆ काणुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तेषामेरकां कश्चिज्जग्राह कुपितो नृप ॥ ३८ ॥  
@@ -978,6 +1159,11 @@ The delighter of the Yadus, beholding his own son, and the son of Sini too, slai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! हुल्लू मुसलवादुदु कंडुबंदितॆंदरॆ अदॆल्लवू आ ऋषिगळ शापदिंद आयितॆंदु तिळिदुको.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1008,6 +1194,11 @@ The delighter of the Yadus, beholding his own son, and the son of Sini too, slai
 <details><summary>Ganguli</summary>
 
 With it Krishna slew all those that came before him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ हुल्लन्नु ऎसॆदागलॆल्ल अदु वज्रदंथह गट्टियाद मुसल रूपवन्नु ताळुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1047,6 +1238,11 @@ With it Krishna slew all those that came before him.
 Then the Andhakas and the Bhojas, the Saineyas and the Vrishnis, urged by Time, struck one another in that fearful mêlée. Indeed, O king, whoever amongst them took up in wrath a few blades of the Eraka grass, these, in his hands, became soon converted into a thunderbolt, O puissant one. Every blade of grass there was seen to be converted into a terrible iron bolt. All this, know, O king, was due to the curse denounced by Brahmanas. He who hurled a blade of grass saw that it pierced through even such things as were utterly impenetrable. In fact, every blade was seen to become a terrible bolt having the force of thunder. Son killed sire, and sire killed son, O Bharata. Inebriated with wine, they rushed and fell upon one another. The Kukuras and the Andhakas met with destruction like insects rushing at a blazing fire. As they were thus being slaughtered, no one among them thought of escaping by fight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! मगनु तंदॆयन्नू, तंदॆयु मगनन्नू मत्तरागि परस्पररन्नु हॊडॆदु उरुळिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवधीत् पितरं पुत्रः पिता पुत्रं च भारत ॥ ४१ ॥  
@@ -1080,6 +1276,13 @@ Then the Andhakas and the Bhojas, the Saineyas and the Vrishnis, urged by Time, 
 <details><summary>Ganguli</summary>
 
 Knowing that the hour of destruction had come, the mighty-armed Keshava stood there, eyeing everything. Indeed, the slayer of Madhu stood, raising a bolt of iron formed of a blade of grass.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बॆंकियल्लि बीळुव पतंगगळंतॆ कुकुर-अंधकरु कॆळगुरुळिदरु. अल्लि वधिसल्पडुत्तिद्द यारू पलायनद कुरितु योचिसलिल्ल.
+
+कालद तिरुवन्नु नोडि तिळिदुकॊंड महाबाहु मधुसूदननु मुसलवन्नु तिरुगिसुत्ता निंतनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1119,6 +1322,11 @@ Knowing that the hour of destruction had come, the mighty-armed Keshava stood th
 Beholding that Samva was slain, as also Charudeshna and Pradyumna and Aniruddha, Madhava became filled with rage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! सांब, चारुदेष्ण, प्रद्युम्न मत्तु अनिरुद्धरु हतरादुदन्नु नोडि माधवनु कुपितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साम्बं च निहतं दृष्ट्वा चारुदेष्णं च माधवः ॥ ४४ ॥  
@@ -1148,6 +1356,11 @@ Beholding that Samva was slain, as also Charudeshna and Pradyumna and Aniruddha,
 <details><summary>Ganguli</summary>
 
 Beholding Gada lying dead on the ground, his wrath became enhanced. The wielder of Sarnga and the discus and the mace then exterminated the Vrishnis and the Andhakas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गदनू मलगिद्दुदन्नु नोडि तुंबा कोपसमन्वितनाद शांङ्रचक्रगदाधरनु ऎल्लरन्नू निःशेषरन्नागि माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1181,6 +1394,11 @@ Beholding Gada lying dead on the ground, his wrath became enhanced. The wielder 
 Hear, O king, what that conquerer of hostile towns, Vabhru of mighty energy and Daruka then said to Krishna, ‘O holy one, a very large number of men has been slain by thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरन्नु संहरिसुत्तिद्द आ महातेजस्वि दाशार्हनन्नु परपुरंजय बभ्रु मत्तु दारुकरु नोडि हीगॆंदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तन्निघ्नन्तं महातेजा बभ्रुः परपुरञ्जयः ॥ ४६ ॥  
@@ -1212,6 +1430,11 @@ Hear, O king, what that conquerer of hostile towns, Vabhru of mighty energy and 
 Turn now to where Rama has gone. We wish to go there where he has proceeded.’"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! नीनु हॆच्चागि ऎल्लरन्नू संहरिसिद्दीयॆ! ईग बलरामनु हिडिद दारियल्लिये नडॆदु अवनिद्दल्लिगॆ होगोण!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् निहताः सर्वे त्वया भूयिष्ठशो नराः।  
@@ -1221,6 +1444,11 @@ Turn now to where Rama has gone. We wish to go there where he has proceeded.’"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘भगवन्! अब सबका विनाश हो गया। इनमेंसे अधिकांश तो आपके हाथों मारे गये हैं। अब बलरामजीका पता लगाइये। अब हम तीनों उधर ही चलें, जिधर बलरामजी गये हैं’॥४७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि मौसलपर्वणि कृतवर्मादीनां परस्परहनन ऎन्नुव नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

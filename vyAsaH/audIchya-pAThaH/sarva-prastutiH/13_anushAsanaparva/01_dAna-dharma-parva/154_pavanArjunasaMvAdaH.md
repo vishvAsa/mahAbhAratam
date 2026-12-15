@@ -14,6 +14,11 @@ title_full = "154 ब्राह्मणशिरोमणि उतथ्य�
 
 ब्राह्मणशिरोमणि उतथ्यके प्रभावका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कश्यपनु मूवत्तु साविर दिव्य वर्षगळु भूमियागिद्दुदु; भूमियु अवन मगळागि हुट्टि काश्यपि ऎंदॆनिसिकॊंडिदुदु (1-8). तन्न पत्नियन्नु वरुणनु अपहरिसलु उतथ्यनु जलवॆल्लवन्नू कुडिदुबिट्टिदुदु (9-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "154 ब्राह्मणशिरोमणि उतथ्य�
 <details><summary>Ganguli</summary>
 
 "The god of wind said, 'Once on a time, O king, a ruler of the name of Anga desired to give away the whole earth as sacrificial present unto the Brahmanas. At this, the earth became filled with anxiety.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वायुवु हेळिदनु: “राजन्! हिंदॆ अंगनॆंब हॆसरिन नृपनु ई भूमियन्नु ब्राह्मणरिगॆ दक्षिणॆयन्नागि कॊडलु बयसिदनु. आग भूमियु चिंताक्रांतळादळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वायुदेवता कहते हैं—_ राजन्! पह�
 'I am the daughter of Brahman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“सर्वभूतगळन्नू धरिसिरुव ब्रह्मन सुतॆयाद नन्नन्नु पडॆद ई श्रेष्ठ नृपनु हेगॆ ताने नन्नन्नु ब्राह्मणरिगॆ कॊडलु बयसुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धारिणीं सर्वभूतानामयं प्राप्य वरो नृपः।  
@@ -83,6 +98,11 @@ _वायुदेवता कहते हैं—_ राजन्! पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भूमित्ववन्नू इवनन्नू त्यजिसि नानु ब्रह्मपदक्कॆ हॊरटुहोगुत्तेनॆ. ई नृपतियू अवन राष्ट्रवू एळ्गॆहॊंदुवुदिल्ल” ऎंदु अवळु हॊरटे होदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -112,6 +132,11 @@ _वायुदेवता कहते हैं—_ राजन्! पह�
 <details><summary>Ganguli</summary>
 
 I hold all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग बिट्टु हॊरटुहोगुत्तिद्द पृथ्वियन्नु नोडि कश्यपनु कूडले योगयुक्तनागि शरीरवन्नु त्यजिसि भूमियन्नु प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -144,6 +169,11 @@ I hold all creatures.
 Having obtained me, alas, why does this foremost of kings wish to give me away unto the Brahmanas? Abandoning my character as the soil, I shall now repair to the presence of my sire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! आग भूमियु मॊदलिगिंतलू समृद्धशालियायितु. पैरुपच्चॆगळिंद तुंबिकॊंडितु. धर्मवु वृद्धियायितु. भूमियु भयरहितवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋद्धा सा सर्वतो जज्ञे तृणौषधिसमन्विता।  
@@ -172,6 +202,11 @@ Having obtained me, alas, why does this foremost of kings wish to give me away u
 <details><summary>Ganguli</summary>
 
 Let this king with all his kingdom meet with destruction?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! हीगॆ विपुलव्रत कश्यपनु आयासरहितनागि मूवत्तु साविर दिव्य वर्षगळु भूमियागिये इद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -204,6 +239,11 @@ Let this king with all his kingdom meet with destruction?
 Arrived at this conclusion, she departed for the region of Brahman The Rishi Kasyapa, beholding goddess Earth on the point of departing, himself immediately entered the visible embodiment of the goddess, casting off his own body, by the aid of Yoga. The earth thus penetrated by the spirit of Kasyapa, grew in prosperity and became full of all kinds of vegetable produce. Indeed, O king for the time that Kasyapa pervaded the earth, Righteousness became foremost everywhere and all fears ceased. In this way, O king, the earth remained penetrated by the spirit of Kasyapa for thirty thousand celestial years, fully alive to all those functions which it used to discharge while it was penetrated by the spirit of Brahman's daughter. Upon the expiry of this period, the goddess returned from the region of Brahman and arrived here bowed unto Kasyapa and from that time became the daughter of that Rishi, Kasyapa is a Brahmana. Even this was the feat, O king, that a Brahmana did.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आग कश्यपनिगॆ नमस्करिसि पृथ्वियु आ महात्मन मगळागि हुट्टि काश्यपी ऎंदादळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथागम्य महाराज नमस्कृत्य च कश्यपम्।  
@@ -227,6 +267,11 @@ Arrived at this conclusion, she departed for the region of Brahman The Rishi Kas
 <details><summary>Ganguli</summary>
 
 Tell me the name of the Kshatriya who can be held to be superior to Kasyapa! Hearing these words, king Arjuna remained silent.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ब्राह्मण कश्यपनु ई रीतियिद्दनु. कश्यपनिगू श्रेष्ठनाद अन्य क्षत्रियनु यारादरू इद्दरॆ नीनु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -262,6 +307,13 @@ Tell me the name of the Kshatriya who can be held to be superior to Kasyapa! Hea
 Unto him the god of wind once more said, 'Hear now, O king, the story of Utathya who was born in the race of Angiras. The daughter of Soma, named Bhadra, came to be regarded as unrivalled in beauty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपति अर्जुननु सुम्मनागिरलु पवननु पुनः हेळिदनु: “राजन्! आंगीरस कुलदल्लि हुट्टिद उतथ्यन कुरितु केळु.
+
+भद्र ऎंब सोमन मगळु रूपदल्लि अतिश्रेष्ठळॆंदु ख्यातळागिद्दळु. अवळिगॆ समनाद पतियु उतथ्यनॆंदु सोमनु तिळिदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तूष्णीं बभूव नृपतिः पवनस्त्वब्रवीत् पुनः।  
@@ -289,6 +341,13 @@ Unto him the god of wind once more said, 'Hear now, O king, the story of Utathya
 Her sire Soma regarded Utathya to be the fittest of husbands for her. The famous and highly blessed maiden of faultless limbs, observing diverse vows, underwent the severest austerities from the desire of obtaining Utathya for her lord. After a while, Soma's father Atri, inviting Utathya to his house, bestowed upon him the famous maiden. Utathya, who used to give away sacrificial presents in copious measure, duly received the girl for his wife.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाभागे यशस्विनी भद्रॆयादरो महाभाग उतथ्यने तनगॆ वरनागबेकॆंदु तीव्र तपस्सन्नु तपिसिदळु. [^bmr_13_139_139_1]
+
+[^bmr_13_139_139_1]: उतथ्यार्थे तु चार्वंगी परं नियममास्थिता।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा च तीव्रं तपस्तेपे महाभागा यशस्विनी।  
@@ -308,6 +367,13 @@ Her sire Soma regarded Utathya to be the fittest of husbands for her. The famous
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग सोमनु उतथ्यनन्नु आमंत्रिसि यशस्विनी भद्रॆयन्नु अवनिगॆ कॊट्टनु. उतथ्यनु अवळन्नु विधिवत्तागि भूरिदक्षिणॆगळॊंदिगॆ भार्यॆयन्नागि स्वीकरिसिदनु. [^bmr_13_139_139_2]
+
+[^bmr_13_139_139_2]: तत आहूय सोतथ्यं ददावत्रिर्यशस्विनीम्।   (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +405,11 @@ Her sire Soma regarded Utathya to be the fittest of husbands for her. The famous
 It so happened, however, that the handsome Varuna had, from a long time before, coveted the girl.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ श्रीमान् वरुणनु अवळन्नु मॊदले कामिसिद्दनु. अवनु वनदल्लिद्द मुनिय आश्रमक्कॆ बंदु यमुनॆयल्लि स्नानमाडुत्तिद्द भद्रॆयन्नु अपहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां त्वकामयत श्रीमान् वरुणः पूर्वमेव ह।  
@@ -358,6 +429,13 @@ It so happened, however, that the handsome Varuna had, from a long time before, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जलेश्वरनादरो अवळन्नु अपहरिसिकॊंडु आरु साविर मिंचुगळ प्रभॆयिंद हॊळॆयुत्तिद्द परमाद्भुतवाद तन्न पुरिगॆ बंदनु. [^bmr_13_139_139_3]
+
+[^bmr_13_139_139_3]: There are six hundred thousand lakes. (Bibek Debroy)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -380,6 +458,11 @@ It so happened, however, that the handsome Varuna had, from a long time before, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रासादगळिंदलू, अप्सरॆयरिंदलू, दिव्य कामगळिंदलू शोभितवाद आ उत्तम पुरिगिंतलू रम्यतरवाद बेरॆ याव पुरियू इरलिल्ल. राजन्! अल्लि देव जलेश्वरनु अवळॊंदिगॆ रमिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -436,6 +519,11 @@ Coming to the woods where Utathya dwelt, Varuna stole away the girl when she had
 It was adorned with six hundred thousand lakes. There is no mansion that can be regarded more beautiful than that palace of Varuna. It was adorned with many palaces and by the presence of diverse tribes of Apsaras and of diverse excellent articles of enjoyment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग पत्नियु भ्रष्टळाद विषयवन्नु नारदनु उतथ्यनिगॆ हेळिदनु. अदन्नु केळिद उतथ्यनु नारदनिगॆ हेळिदनु: “नीनु होगि वरुणनिगॆ ई कठोर मातन्नु हेळु. “अवळन्नु नीनु एकॆ अपहरिसिद्दीयॆ? नन्न ई मातिनंतॆ नन्न पत्नियन्नु बिडुगडॆगॊळिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा नारदात् सर्वमुतथ्यो नारदं तदा।  
@@ -458,6 +546,11 @@ It was adorned with six hundred thousand lakes. There is no mansion that can be 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु लोकगळ लोकपालकनागिद्दीयॆ. लोकद विलोपकनल्ल. सोमनु नीडिद नन्न भार्यॆयन्नु नीनु इंदु अपहरिसिद्दीयॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +588,13 @@ It was adorned with six hundred thousand lakes. There is no mansion that can be 
 There, within that palace, the Lord of waters; O king, sported with the damsel.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उतथ्यन मातन्नु नारदनु जलेश्वरनिगॆ तिळिसि “उतथ्यन भार्यॆयन्नु बिट्टुबिडु!” ऎंदु हेळिदनु. आग वरुणनु नारदनिगॆ हेळिदनु: “भद्रॆयु नन्न सुप्रिय भार्यॆयु. नानिवळन्नु बिट्टुबिडलु बयसुवुदिल्ल.” [^bmr_13_139_139_4]
+
+[^bmr_13_139_139_4]: मुंच भार्यामुतथ्यस्य कस्मात्त्वं हृतवानसि।   इति श्रुत्वा वचस्तस्य सोऽथ तं वरुणोऽब्रवीत्।।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति श्रुत्वा वचस्तस्य सोऽथ तं वरुणोऽब्रवीत् ॥ २० ॥  
@@ -524,6 +624,11 @@ There, within that palace, the Lord of waters; O king, sported with the damsel.
 <details><summary>Ganguli</summary>
 
 A little while after, the fact of the ravishment of his wife was reported to Utathya. Indeed, having heard all the facts from Narada, Utathya addressed' the celestial Rishi, saying, 'Go, O Narada, unto Varuna and speak with due severity unto him. Ask him as to why he has abducted my wife, and, indeed, tell him in my name that he should yield her up. Thou mayst say to him further, 'Thou are a protector of the worlds, O Varuna, and not a destroyer! Why then hast thou abducted Utathya's wife bestowed upon him by Soma?' Thus requested by Utathya, the celestial Rishi Narada repaired to where Varuna was and addressing him, said, 'Do thou set free the wife of Utathya. Indeed, why hast thou abducted her?' Hearing these words of Narada, Varuna replied unto him, saying, 'This timid girl is exceedingly dear to me. I dare not let her go!' Receiving this reply, Narada repaired to Utathya and cheerlessly said, 'O great ascetic, Varuna has driven me out from his house, seizing me by the throat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वरुणनु हीगॆ हेळलु नारदनु मुनिय बळिसारि खिन्नमनस्कनागि उतथ्यनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -558,6 +663,11 @@ A little while after, the fact of the ravishment of his wife was reported to Uta
 He is unwilling to restore to thee thy spouse. Do thou act as thou pleasest.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“महामुने! वरुणनु नन्नन्नु कत्तुहिडिदु हॊरगॆ नूकिबिट्टनु. अवनु निन्न भार्यॆयन्नु बिट्टुकॊडुवुदिल्ल. नीनु एनु माडबेको अदन्नु माडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गले गृहीत्वा क्षिप्तोऽस्मि वरुणेन महामुने।  
@@ -583,6 +693,11 @@ He is unwilling to restore to thee thy spouse. Do thou act as thou pleasest.'
 Hearing these words of Narada, Angiras became inflamed with wrath. Endued with wealth of penances, he solidified the waters and drank them off, aided by his energy. When all the waters were thus drunk off, the Lord of that element became very cheerless with all his friends and kinsfolk.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदन मातन्नु केळि कृद्धनागि भुगिलॆद्द महातपस्वि अंगिरनु तन्न तेजस्सिनिंद जलवन्नु स्तब्दगॊळिसि अदन्नु कुडियतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदस्य वचः श्रुत्वा क्रुद्धः प्राज्वलदङ्गिराः।  
@@ -602,6 +717,11 @@ Hearing these words of Narada, Angiras became inflamed with wrath. Endued with w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु सर्व जलवन्नू कुडियुत्तिरलु सुहृदरु ऒत्तायिसिदरू सलिलेश्वर वरुणनु भद्रॆयन्नु बिट्टुकॊडलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -628,6 +748,11 @@ Hearing these words of Narada, Angiras became inflamed with wrath. Endued with w
 For all that, he did not still give up Utathya's wife.
 
 Then Utathya, that foremost of regenerate persons, filled with wrath, commanded Earth, saying, 'O amiable one, do thou show land where there are at present the six hundred thousand lakes.' At these words of the Rishi, the Ocean receded from the spot indicated, and land appeared which was exceedingly sterile.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग क्रुद्धनाद ब्राह्मणोत्तम उतथ्यनु भूमिगॆ “भद्रे! आरुसाविर मिंचुगळंतॆ बॆळगुत्तिरुव आ स्थळवन्नु तोरिसिकॊडु!” ऎंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -661,6 +786,13 @@ Then Utathya, that foremost of regenerate persons, filled with wrath, commanded 
 <details><summary>Ganguli</summary>
 
 Unto the rivers that flowed through that region, Utathya said, 'O Saraswati, do thou become invisible here.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+समुद्रवु ऒणगि होगि आ प्रदेशवॆल्लवू ऊषरभुमियागि परिवर्तितवायितु. आ प्रदेशदिंद हरियुत्तिद्द नदिगॆ द्विजोत्तम उतथ्यनु हेळिदनु:
+
+“सरस्वति! भीरु! अदृश्यळागि मरुभूमिय कडॆ हॊरटु होगु. शुभे! नीनु त्यजिसिद ई भूमियु अपुण्यवागलि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -698,6 +830,11 @@ Unto the rivers that flowed through that region, Utathya said, 'O Saraswati, do 
 Indeed, O timid lady, leaving this region, go thou to the desert!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ तन्न प्रदेशवॆल्लवू ऒणगि होदाग वारिप वरुणनु उतथ्यन भार्यॆ भद्रॆयन्नु करॆतंदु अवन चरणगळल्लिरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् संशोषिते देशे भद्रामादाय वारिपः।  
@@ -717,6 +854,11 @@ Indeed, O timid lady, leaving this region, go thou to the desert!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हैहय! आ पत्नियन्नु स्वीकरिसि उतथ्यनु सुमनस्कनादनु मत्तु जगत्तन्नू वरुणनन्नू दुःखदिंद मुक्तगॊळिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -748,6 +890,11 @@ Indeed, O timid lady, leaving this region, go thou to the desert!
 O auspicious goddess, let this region, destitute of thee, cease to become sacred.' When that region (in which the lord of waters dwelt) became dry, he repaired to Angiras, taking with him Utathya's spouse, and made her over to him. Getting back his wife, Utathya became cheerful. Then, O chief of the Haihaya race, that great Brahmana rescued both the universe and the Lord of waters from the situation of distress into which he had brought them. Conversant with every duty, the Rishi Utathya of great energy, after getting back his spouse, O king, said so unto Varuna, 'I have recovered my wife, O Lord of waters, with the aid of my penances and after inflicting such distress on thee as made thee cry aloud in anguish!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! आ पत्नियन्नु पडॆदु धर्मविदु महातेजस्वी उतथ्यनु वरुणनिगॆ एनु हेळिदनॆंदु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स लब्ध्वा तां भार्यां वरुणं प्राह धर्मवित्।  
@@ -771,6 +918,11 @@ O auspicious goddess, let this region, destitute of thee, cease to become sacred
 <details><summary>Ganguli</summary>
 
 Having said this, he went home, with that wife of his.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“जलाधिप! नानिवळन्नु बिट्टुकॊडुवुदिल्ल ऎंदु नीनु कूगिकॊळ्ळुत्तिद्दरू नन्न ई तपस्सिनिंद इवळन्नु पडॆदुकॊंडॆनु.” हीगॆ हेळि अवळन्नु करॆदुकॊंडु अवनु तन्न आश्रमक्कॆ तॆरळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -798,6 +950,11 @@ Having said this, he went home, with that wife of his.
 Even such, O king, was Utathya, that foremost of Brahmanas. Shall I go on? Or, will you yet persist in thy opinion? What, is there a Kshatriya that is superior to Utathya?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ब्राह्मणर्षभ उतथ्यनु ऎंतह प्रभावशालियागिद्दनु ऎन्नुवुदन्नु नानु निनगॆ हेळिद्देनॆ. इवनिगिंतलू श्रेष्ठनाद क्षत्रियन्यारादरू इद्दरॆ हेळु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष राजन्नीदृशो वै उतथ्यो ब्राह्मणर्षभः।  
@@ -807,6 +964,11 @@ Even such, O king, was Utathya, that foremost of Brahmanas. Shall I go on? Or, w
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘राजन्! ये ब्राह्मणशिरोमणि उतथ्य ऐसे प्रभावशाली हैं। यह बात मैं कहता हूँ। यदि उतथ्यसे श्रेष्ठ कोई क्षत्रिय हो तो तुम उसे बताओ’॥३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि पवनार्जुनसंवाद ऎन्नुव नूरामूवत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

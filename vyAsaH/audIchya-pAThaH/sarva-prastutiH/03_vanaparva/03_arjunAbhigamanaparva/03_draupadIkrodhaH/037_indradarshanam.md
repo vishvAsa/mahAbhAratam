@@ -28,6 +28,11 @@ title_full = "037 अर्जुनका सब भाई आदिसे म�
 
 अर्जुनका सब भाई आदिसे मिलकर इन्द्रकील पर्वतपर जाना एवं इन्द्रका दर्शन करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनु अर्जुननिगॆ मंत्रविधियन्नु उपदेशिसि, दिव्यास्त्रगळन्नु पडॆदु बा ऎंदु कळुहिसुवुदु (1-14). अर्जुनन प्रयाण (15-30). ब्राह्मणवेषदल्लि बंद इंद्रनु अर्जुननिगॆ हरन कुरितु तपस्सन्नाचरिसलु हेळिदुदु (31-45).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -50,6 +55,13 @@ title_full = "037 अर्जुनका सब भाई आदिसे म�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "After some time, Yudhishthira the just, remembering the command of the Muni (Vyasa) and calling unto himself that bull among men--Arjuna--possessed of great wisdom, addressed him in private. Taking hold of Arjuna's hands, with a smiling face and in gentle accents, that chastiser of foes--the virtuous Yudhishthira--apparently after reflecting for a moment, spake these words in private unto Dhananjaya, 'O Bharata, the whole science of arms dwelleth in Bhishma, and Drona, and Kripa, and Karna, and Drona's son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “स्वल्प समयद नंतर धर्मराज युधिष्ठिरनु मुनिय संदेशवन्नु स्मरिसिकॊंडु एकांतदल्लि विदितप्रज्ञ भरतर्षभ अर्जुननिगॆ मुगुळ्नगुत्ता, कैयिंद अवन मै सवरुत्ता सांत्वपूर्वक ई मातुगळन्नाडिदनु.
+
+वनवासद कुरितु स्वल्प योचिसि आ अरिंदम धर्मराजनु धनंजयनिगॆ रहस्यदल्लि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -104,6 +116,11 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 They fully know all sorts of Brahma and celestial and human and Vayavya weapons, together with the modes of using and warding them off.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भारत! नाल्कू धनुर्वेद मत्तु अदर नाल्कु पादगळु ईग भीष्म, द्रोण, कृप, कर्ण मत्तु द्रोणपुत्र इवरल्लि मात्र इवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मे द्रोणे कृपे कर्णे द्रोणपुत्रे च भारत।  
@@ -132,6 +149,11 @@ _युधिष्ठिरने कहा—_ भारत! आजकल प�
 <details><summary>Ganguli</summary>
 
 All of them are conciliated and honoured and gratified by Dhritarashtra's son who behaveth unto them as one should behave unto his preceptor.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्म, देव मत्तु असुर ऎल्ल अस्त्रगळ सरियाद प्रयोग मत्तु उपशमनगळन्नु संपूर्णवागि इवरु तिळिदिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -170,6 +192,11 @@ All of them are conciliated and honoured and gratified by Dhritarashtra's son wh
 Towards all his warriors Dhritarashtra's son behaveth with great affection; and all the chiefs honoured and gratified by him, seek his good in return.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रन मगनु इवरॆल्लर हत्तिरविद्दु उडुगॊरॆगळन्नित्तु तृप्तिपडिसुत्ता गुरुगळंतॆ नडॆदुकॊळ्ळुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते सर्वे धृतराष्ट्रस्य पुत्रेण परिसान्त्विताः।  
@@ -203,6 +230,11 @@ Towards all his warriors Dhritarashtra's son behaveth with great affection; and 
 <details><summary>Ganguli</summary>
 
 Thus honoured by him, they will not fail to put forth their might.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु ई ऎल्ल योद्धरॊंदिगॆ ऒळ्ळॆयदागिये नडॆदुकॊळ्ळुत्तिद्दानॆ. प्रतिपूजितराद अवरु समयबंदाग तम्म शक्तियन्नु अवनिगॆ कॊडदे इरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -241,6 +273,11 @@ Thus honoured by him, they will not fail to put forth their might.
 <details><summary>Ganguli</summary>
 
 The whole earth, besides, is now under Duryodhana's sway, with all the villages and towns, O son of Pritha, and all the seas and woods and mines! Thou alone art our sole refuge. On thee resteth a great burden. I shall, therefore, O chastiser of all foes, tell thee what thou art to do now.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग इडी भूमिये दुर्योधनन वशदल्लिदॆ. नमगॆ नीने आश्रय मत्तु भारवॆल्लवू निन्न मेलॆये इदॆ. अरिंदम! इंथह सन्निवेशदल्लि नीनु माडबेकाद कार्यद समयवु बंदॊदगिदॆयॆंदु ननगन्निसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -282,6 +319,13 @@ The whole earth, besides, is now under Duryodhana's sway, with all the villages 
 I have obtained a science from Krishna Dwaipayana. Used by thee, that science will expose the whole universe to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! कृष्णद्वैपायननिंद नानु ई विद्यॆयन्नु पडॆदुकॊंडॆनु. इदन्नु नीनु बळसिदरॆ सर्व जगत्तू संपूर्णवागि काणिसिकॊळ्ळुत्तदॆ[^bmr_03_038_38_1].
+
+[^bmr_03_038_38_1]: ई विद्यॆयिंद निनगॆ त्रिजगत्तुगळल्लि नडॆयुत्तिरुव विषयगळॆल्लवू वेद्यवागुववु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र कृत्यं प्रपश्यामि प्राप्तकालमरिंदम।  
@@ -314,6 +358,13 @@ I have obtained a science from Krishna Dwaipayana. Used by thee, that science wi
 <details><summary>Ganguli</summary>
 
 O child, attentively receive thou that science from me, and in due time (by its aid) attain thou the grace of the celestials. And, O bull of the Bharata race, devote thyself to fierce asceticism. Armed with the bow and sword, and cased in mail, betake thyself to austerities and good vows, and go thou northwards, O child, without giving way to anybody.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! ई ब्रह्मज्ञानवन्नु पडॆदु नीनु यथाकालदल्लि देवतॆगळ अनुग्रहक्कॆ पात्रनागुवॆ.
+
+भरतर्षभ! सारसमन्वित मुनियंतॆ धनुस्सु, कवच मत्तु खड्गगळन्नु धरिसि निन्नन्नु उग्र तपस्सिनल्लि तॊडगिसिको. नंतर यारू निन्नन्नु दाटद रीतियल्लि उत्तर दिक्किन मार्गदल्लि होगु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -362,6 +413,11 @@ O child, attentively receive thou that science from me, and in due time (by its 
 O Dhananjaya, all celestial weapons are with Indra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनंजय! इंद्रनल्लि समस्त दिव्यास्त्रगळू इवॆ. वृत्रन भयदिंदागि हिंदॆ देवतॆगळु तम्म शक्तिगळन्नु इंद्रनिगॆ समर्पिसिद्दरु. ऒंदॆडॆयल्लि अवॆल्लरू इरुवुदन्नु नीनु नोडुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रे ह्यस्त्राणि दिव्यानि समस्तानि धनंजय।  
@@ -391,6 +447,11 @@ O Dhananjaya, all celestial weapons are with Indra.
 <details><summary>Ganguli</summary>
 
 The celestials, from fear of Vritra, imparted at the time all their might to Sakra. Gathered together in one place, thou wilt obtain all weapons. Go thou unto Sakra, he will give thee all his weapons. Taking the bow set thou out this very day in order to behold Purandara."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रनन्ने मॊरॆहोगु. अवने निनगॆ अस्त्रगळन्नु कॊडुत्तानॆ. इंदे दीक्षॆयन्नु पडॆदु देव पुरंदरनन्नु काणलु होगु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -436,6 +497,13 @@ The celestials, from fear of Vritra, imparted at the time all their might to Sak
 Vaisampayana continued, "Having said this, the exalted Yudhishthira the just, imparted that science unto Arjuna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि प्रभुवु अवनु मातु, देह मत्तु मनस्सन्नु शुद्धीकरिसि निग्रहिसलु विधिवत्तागि मंत्रगळन्नु उपदेशिसि दीक्षॆयन्नित्तनु. अनंतर आ हिरियण्णनु वीर तम्मनिगॆ अनुज्ञॆयन्नित्तनु[^bmr_03_038_38_2].
+
+[^bmr_03_038_38_2]: दीक्षाबद्धनागि तपश्चरणॆगॆ होगि बरलु आदेशवन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा धर्मराजस्तमध्यापयत प्रभुः ॥ १६ ॥  
@@ -477,6 +545,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मराजन निर्देशनदंतॆ देव पुरंदरनन्नु काणलु गांडीव धनुस्सु मत्तु अक्षय भत्तळिकॆगळॆरडन्नू तॆगॆदुकॊंडु, कवच. कै मत्तु अंगुलरक्षॆगळन्नु धरिसि, ब्राह्मणरु चिन्नद नाण्यगळॊंदिगॆ स्वस्तिवाचन माडुत्तिरलु अग्नियल्लि आहुतिगळन्नित्तु, धनुस्सन्नु हिडिदु मेलॆ नोडि निट्टुसिरु बिडुत्ता, धार्तराष्ट्रर वधॆगागि आ महाभुज महाबाहुवु हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निदेशाद् धर्मराजस्य द्रष्टुकामः पुरंदरम्।  
@@ -511,6 +584,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And the elder brother having communicated with due rites the knowledge unto his heroic brother, with speech and body and mind under perfect control, commanded him to depart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनुस्सन्नु हिडिदिद्द कौंतेयनन्नु नोडि अल्लिद्द ब्राह्मणरु, सिद्धरु मत्तु अदृश्य भूतगणगळु “कौंतेय! निन्न मनस्सिनल्लि एनन्नु बयसिद्दीयो अदन्नु शीघ्रदल्लिये पडॆयुत्तीयॆ!” ऎंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -571,6 +649,11 @@ And the elder brother having communicated with due rites the knowledge unto his 
 And at the command of Yudhishthira, the strong-armed Arjuna, taking up the Gandiva as also his inexhaustible quivers, and accoutred in mail and gauntlets and finger-protectors made of the skin of the guana, and having poured oblations into the fire and made the Brahmanas to utter benedictions after gifts, set out (from Kamyaka) with the objects of beholding Indra. And armed with the bow, the hero, at the time of setting out heaved a sigh and cast a look upwards for achieving the death of Dhritarashtra's sons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सिंहदंतॆ होगुत्तिरुव आ शालवृक्षदंथ तॊडॆगळ अर्जुननन्नु संपूर्णवागि मनसारॆ नोडि कृष्णॆयु हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तथा प्रस्थितं वीरं शालस्कन्धोरुमर्जुनम् ॥ २३ ॥  
@@ -605,6 +688,13 @@ And at the command of Yudhishthira, the strong-armed Arjuna, taking up the Gandi
 <details><summary>Ganguli</summary>
 
 And beholding Kunti's son thus armed and about to set out, the Brahmanas and Siddhas and invisible spirits addressed him, saying, 'O son of Kunti, obtain thou soon what thou wishest.' And the Brahmanas, also uttering benedictions said, 'Achieve thou the object thou hast in view. Let victory be truly thine.' And beholding the heroic Arjuna, of thighs stout as the trunks of the Sala, about to set out taking away with him the hearts of all, Krishna addressed him saying, 'O thou strong-armed one, let all that Kunti had desired at thy birth, and let all that thou desirest, be accomplished, O Dhananjaya!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“महाबाहु धनंजय! कौंतेय! नीनु हुट्टुवाग कुंतियु निनगॆ एनॆल्ल बयसिद्दळो मत्तु नीनु निनगागि एनन्नु बयसिद्दीयो अदु नॆरवेरलि![^bmr_03_038_38_3]
+
+[^bmr_03_038_38_3]: नीनु हुट्टिदाग कुंतियु निन्निंद एनागबेकॆंबुदन्नु बयसिद्दळो, मत्तु इंदु नीनु यावुदन्नु बयसि प्रयाणसिद्धनागिरुवॆयो - अवॆरडू फलितवागलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -642,6 +732,13 @@ _द्रौपदीने कहा—_ कुन्तीकुमार म
 <details><summary>Ganguli</summary>
 
 Let no one amongst us be ever again born in the order of Kshatriyas. I always bow down unto the Brahmanas whose mode of living is mendicancy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नावु मुंदॆ ऎंदू क्षत्रिय कुलदल्लि जन्मताळदे इरलि. युद्धवन्नवलंबिसि जीविसबेकागदे इरुव ब्राह्मणरिगॆ नन्न नमस्कारगळु![^bmr_03_038_38_4]
+
+[^bmr_03_038_38_4]: निश्चयवागियू इन्नु मुंदॆ नम्मल्लि यारिगू क्षत्रिय वंशदल्लि जन्म प्राप्तियागुवुदु बेड! याव विधद मनःक्लेश-कायक्लेशगळू इल्लदे केवल भिक्षाटनॆयिंद जीविसुव ब्राह्मणरिगॆ नन्न अनंतानंत धन्यवादगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -746,6 +843,15 @@ Besides this he told me in the midst of that assembly many other hard things. Bu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न सहोदररॆल्लरू अवर ऎच्चरद समयदल्लि निन्न कुरिते मातनाडुत्ता, पुनः पुनः निन्न वीरकृत्यगळ कुरितु मातनाडिकॊळ्ळुत्ता आनंदवन्नु पडॆयुवरु.
+
+पार्थ! आदरू नीनु तुंबा समय प्रयाण माडिदरॆ नम्म भोग, धन मत्तु जीवनदल्लिये तृप्ति दॊरॆयुवुदिल्ल.
+
+पार्थ! नम्मॆल्लर सुख, दुःख, जीव, मरण, राज्य, ऐश्वर्य ऎल्लवू निन्न मेलॆ अवलंबिसिवॆ. कौंतेय! निन्नन्नु नानु बीळ्कुडुत्तिद्देनॆ. पांडव! निनगॆ मंगळवागलि!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -860,6 +966,11 @@ And, O Dhananjaya, let Hri, Sree, Kirti, Dhriti, Pushti, Uma, Lakshmi, Saraswati
 And, O bull of the Bharata race, I bow to the Vasus, the Rudras and Adityas, the Manilas, the Viswadevas, and the Sadhyas, for procuring thy welfare. And, O Bharata, be thou safe from all spirits of mischief belonging to the sky, the earth, and the heaven, and from such other spirits generally.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धात्र-विधात्ररिगॆ नमस्कारगळु! निन्न मार्गवु मंगळकर मत्तु सुरक्षवागिरलि! भारत! अंतरिक्ष, भूमि मत्तु निन्न मार्गदल्लि बरुव ऎल्ल दिव्य भूतगळिंदलू निनगॆ रक्षणॆयिरलि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्येष्ठापचायी ज्येष्ठस्य भ्रातुर्वचनकारकः ।  
@@ -935,6 +1046,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ महाबाहु पांडवनु धौम्य मत्तु अण्णंदिरन्नु प्रदक्षिणॆ माडि सुंदर धनुस्सन्नु हिडिदु हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रदक्षिणं कृत्वा भ्रातॄन् धौम्यं च पाण्डवः।  
@@ -958,6 +1074,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, "Krishna, the daughter of Yajnasena, having uttered these benedictions, ceased.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रन योगदिंद अवनु नडॆद मार्गदल्लिद्द ऎल्ल जीविगळू - दॊड्ड मत्तु सण्ण जीविगळू - अवनिगॆ दारिबिट्टवु[^bmr_03_038_38_5]. योगयुक्तनागि वायुविनंतॆ मनोवेगवन्नु पडॆदिद्द आ महामनस्कनु ऒंदे हगलिनल्लि पुण्य पर्वत (हिमवत्पर्वत) वन्नु तलुपिदनु.
+
+[^bmr_03_038_38_5]: शकुन शास्त्रद प्रकार प्रयाण हॊरट कालदल्लि प्राणिगळु अड्डलागि होगुवुदु अथवा ऎदुरागि बरुवुदु अशुभसूचक.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1035,6 +1158,11 @@ The strong-armed son of Pandu then, having walked round his brothers and round D
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु दिनरात्रि आयासगॊळ्ळदे हिमवंत मत्तु गंधमादन पर्वतगळ कणिवॆगळन्नु दाटिदनु.  इंद्रकीलवन्नु तलुपिदॊडनॆये अंतरिक्षदिंद ‘निल्लु!’ ऎन्नुव मातन्नु केळि धनंजयनु निंतनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिमवन्तमतिक्रम्य गन्धमादनमेव च ।  
@@ -1085,6 +1213,11 @@ And all creatures began to leave the way that Arjuna of great energy and prowess
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ सव्यसाचियु मरद बुडदल्लि ब्रह्मज्ञान, मत्तु कळॆयिंद बॆळगुत्तिद्द हळदि बण्णद, जटाधारि, कृशनागिद्द तपस्वियन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा सर्वतो दृष्टिं चारयामास पाण्डवः।  
@@ -1108,6 +1241,11 @@ And all creatures began to leave the way that Arjuna of great energy and prowess
 <details><summary>Ganguli</summary>
 
 And Arjuna, capable of using his left hand with skill equal to that of his right hand, then beheld before him an ascetic under the shade of a tree, blazing with Brahma brilliancy, of a tawny colour, with matted locks, and thin. And the mighty ascetic, beholding Arjuna stop at t at place, addressed him, saying, 'Who art thou, O child, arrived hither with bow and arrows, and cased in mail and accoutred in scabbard and gauntlet, and (evidently) wedded to the customs of the Kshatriya? There is no need of weapons here. This is the abode of peaceful Brahmanas devoted to ascetic austerities without anger or joy. There is no use for the bow here, for there is no dispute in this place of any kind. Therefore throw away, O child, this bow of thine. Thou hast obtained a pure state of life by coming here. O hero, there is no man who is like thee in energy and prowess.' That Brahmana thus addressed Arjuna, with a smiling face, repeatedly. But he succeeded not in moving Arjuna, firmly devoted to his purpose. The regenerate one, glad at heart, smilingly addressed Arjuna once more, saying, 'O slayer of foes, blest be thou!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महातपस्वियु अर्जुननु निंतिद्दुदन्नु नोडि “धनुस्सु, कवच, खड्ग-बाणगळन्नु मत्तु कैरक्षॆगळन्नु धरिसि इल्लिगॆ बंदिरुव क्षत्रियधर्मवन्नु अनुसरिसुव मगू नीनु यारु?” ऎंदु केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1137,6 +1275,11 @@ And Arjuna, capable of using his left hand with skill equal to that of his right
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“सिट्टु-संतोषगळन्नु नियंत्रिसिद ब्राह्मण तपस्वियर शांततॆयिंद तुंबिरुव इल्लि शस्त्रगळ कॆलसवेनू इल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1170,6 +1313,11 @@ And Arjuna, capable of using his left hand with skill equal to that of his right
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लि धनुस्सिगॆ याव कॆलसवू इल्ल मत्तु संग्रामद अवश्यकतॆयू इल्ल. मगू! धनुस्सन्नु इल्लिये कॆळगॆ हाकु. उत्तम गतियन्नु हॊंदुत्तीयॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेहास्ति धनुषा कार्यं न संग्रामोऽत्र कर्हिचित्।  
@@ -1190,6 +1338,11 @@ And Arjuna, capable of using his left hand with skill equal to that of his right
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आ ब्राह्मणनु अनंततेजस्वि वीर अर्जुननु बेरॆ यारो इरबहुदॆंबंतॆ पुनः पुनः हेळिदनु. आदरू आ सुदृढनिश्चयिय निलुवन्नु बदलु माडलिक्कागलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1217,6 +1370,11 @@ And Arjuna, capable of using his left hand with skill equal to that of his right
 I am Sakra: ask thou the boon thou desirest.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर संतोषगॊंडु आ द्विजनु अवनिगॆ नगुत्ता हेळिदनु: “अरिसूदन! नानु शक्र! निनगॆ मंगळवागलि! वरवन्नु केळिको!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच ततः प्रीतः स द्विजः प्रहसन्निव।  
@@ -1240,6 +1398,11 @@ I am Sakra: ask thou the boon thou desirest.'
 <details><summary>Ganguli</summary>
 
 Thus addressed, that perpetuator of the Kuru race, the heroic Dhananjaya bending his head and joining his hands, replied unto him of a thousand eyes, saying, 'Even this is the object of my wishes; grant me this boon, O illustrious one. I desire to learn from thee all the weapons.' The chief of the celestials then, smiling, replied unto him cheerfully, saying, 'O Dhananjaya, when thou hast reached this region, what need is there of weapons?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळिद सहस्राक्षनिगॆ कुरुकुलोद्वह शूर धनंजयनु कैमुगिदु नमस्करिसि उत्तरसिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1271,6 +1434,11 @@ Thus addressed, that perpetuator of the Kuru race, the heroic Dhananjaya bending
 <details><summary>Ganguli</summary>
 
 Thou hast already obtained a pure state of life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! इंदु निन्नल्लिरुव अस्त्रगळन्नॆल्लवन्नू तिळिदुकॊळ्ळलु बयसुत्तेनॆ. इदन्ने नानु बयसुव आसॆ. इदे वरवन्नु ननगॆ करुणिसु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1308,6 +1476,15 @@ Thou hast already obtained a pure state of life.
 <details><summary>Ganguli</summary>
 
 Ask thou for the regions of bliss that thou desirest.' Thus addressed, Dhananjaya replied unto him o a thousand eyes, saying, 'I desire not regions of bliss, nor objects of enjoyment, nor the state of a celestial; what is this talk about happiness? O chief of the celestials, I do not desire the prosperity of all the gods. Having left my brothers behind me in the forest, and without avenging myself on the foe, shall I incur the opprobrium for all ages of all the world."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ महेंद्रनु संतोषदिंद नगुत्ता उत्तरिसिदनु: “धनंजय! अस्त्रगळन्नु पडॆयुवुदरिंद निनगेनु साधनॆयादंतागुत्तदॆ? काम लोकगळन्नु बेडु! परम गतियन्नु पडॆयुत्तीयॆ!”
+
+सहस्राक्षनु हीगॆ हेळलु धनंजयनु उत्तरिसिदनु: “लोकगळू बेड. कामगळू बेड. देवत्वदिंदलू सुखवॆल्लिदॆ?
+
+त्रिदशाधिप! सर्वैश्वर्यगळन्नू बयसुवुदिल्ल. वैरिगळॊंदिगॆ सेडन्नु तीरिसिकॊळ्ळदे सहोदररन्नु काडिनल्लिये त्यजिसिबंदरॆ ननगॆ सर्वलोकगळल्लियू शाश्वतवागि अकीर्तियु बरुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1357,6 +1534,11 @@ Ask thou for the regions of bliss that thou desirest.' Thus addressed, Dhananjay
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई मातनाडिद पांडुनंदननिगॆ सर्वलोक नमस्कृत वृत्रहनु मृदु मातुगळिंद संतविसुत्ता उत्तरिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः प्रत्युवाच वृत्रहा पाण्डुनन्दनम्।  
@@ -1388,6 +1570,11 @@ Ask thou for the regions of bliss that thou desirest.' Thus addressed, Dhananjay
 Thus addressed, the slayer of Vritra, worshipped of the worlds, consoling him with gentle words, spare unto the son of Pandu, saying, 'When thou art able to behold the three-eyed trident-bearing Siva, the lord of all creatures, it is then, O child, that I will give thee all the celestial weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“मगू! भूतेश, मुक्कण्ण, शूलधर, शिवनन्नु नीनु यावाग काणुत्तीयो आग निनगॆ सर्व दिव्यास्त्रगळन्नू इतर अस्त्रगळन्नू कॊडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा द्रक्ष्यसि भूतेशं त्र्यक्षं शूलधरं शिवम्।  
@@ -1411,6 +1598,11 @@ Thus addressed, the slayer of Vritra, worshipped of the worlds, consoling him wi
 <details><summary>Ganguli</summary>
 
 Therefore, strive thou to obtain the sight of the highest of the gods; for it is only after thou hast seen him. O son of Kunti, that thou will obtain all thy wishes.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परमेष्ठि देवनन्नु काणलु प्रयत्न माडबेकु. कौंतेय! अवन दर्शन पडॆद नंतर स्वर्गक्कॆ बरलु सिद्धनागुवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1438,6 +1630,11 @@ Therefore, strive thou to obtain the sight of the highest of the gods; for it is
 Having spoken thus unto Phalguna, Sakra disappeared then and there, and Arjuna, devoting himself to asceticism, remained at that spot."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+फल्गुननिगॆ हीगॆ हेळि शक्रनु अंतर्धाननादनु. आग अर्जुननु अल्लिये योगसमन्वितनागि निंतुकॊंडनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा फाल्गुनं शक्रो जगामादर्शनं पुनः।  
@@ -1447,6 +1644,11 @@ Having spoken thus unto Phalguna, Sakra disappeared then and there, and Arjuna, 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनसे ऐसा कहकर इन्द्र पुनः अदृश्य हो गये। तत्पश्चात् अर्जुन योगयुक्त हुए वहीं रहने लगे॥५९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि कैरातपर्वदल्लि इंद्रदर्शनदल्लि मूवत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "077 अर्जुनका सैन्धवोंके सा
 
 अर्जुनका सैन्धवोंके साथ युद्ध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सैंधव राजरॊडनॆ अर्जुनन युद्ध (1-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "077 अर्जुनका सैन्धवोंके सा
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'There occurred a great battle between the diadem-decked Arjuna and the hundreds of Saindhavas who still lived after the slaughter of their clan (on the field of Kurukshetra).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महाराज! बळिक किरीटि मत्तु युद्धदल्लि हतरागदे उळिदिद्द सैंधवरु मत्तु हतरागिद्द सैंधवर मक्कळ नडुवॆ युद्धवु नडॆयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -75,6 +85,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 Hearing that he of white steeds had entered their territories, those Kshatriyas came out against him, unable to bear that foremost one of Pandu's race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु तम्म राज्यद गडियल्लि बंदिद्दानॆंदु तिळिद आ राजरु असहनॆयिंद पांडवर्षभनॊडनॆ युद्धमाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽवतीर्णमुपश्रुत्य विषयं श्वेतवाहनम् ।  
@@ -98,6 +113,11 @@ Hearing that he of white steeds had entered their territories, those Kshatriyas 
 <details><summary>Ganguli</summary>
 
 Those warriors who were as terrible as virulent poison, finding the horse within their dominion, seized it without being inspired with any fear of Partha who was the younger brother of Bhimasena.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राज्यद गडिगॆ बंदिद्द अश्ववन्नु विषोपमराद अवरु भीमन तम्म पार्थनिगॆ हॆदरदे बंधिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -125,6 +145,11 @@ Those warriors who were as terrible as virulent poison, finding the horse within
 Advancing against Vibhatsu who waited on foot, armed with his bow, upon the sacrificial steed, they assailed him from a near point.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यज्ञकुदुरॆय स्वल्प दूरदल्लिये पदातियागि निंतिद्द धनुष्पाणी बीभत्सुवन्नु ऎदुरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽविदूराद् धनुष्पाणिं यज्ञियस्य हयस्य च।  
@@ -148,6 +173,11 @@ Advancing against Vibhatsu who waited on foot, armed with his bow, upon the sacr
 <details><summary>Ganguli</summary>
 
 Defeated in battle before, those Kshatriyas of mighty energy, impelled by the desire of victory, surrounded that foremost of men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ युद्धदल्लि अवनिंद सोतुहोगिद्द आ महावीर्य नरव्याघ्र राजरु ईग अवनन्नु गॆल्ललु बयसि सुत्तुवरॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -175,6 +205,11 @@ Defeated in battle before, those Kshatriyas of mighty energy, impelled by the de
 Proclaiming their names and families and their diverse feats, they showered their arrows on Partha. Pouring showers of arrows of such fierce energy as were capable of impeding the course of hostile elephants, those heroes surrounded the son of Kunti, desirous of vanquishing him in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु तम्म नाम-गोत्रगळन्नू विविध साधनॆगळन्नू हेळिकॊळ्ळुत्ता पार्थनन्नु शरवर्षगळिंद मुच्चिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते नामान्यपि गोत्राणि कर्माणि विविधानि च।  
@@ -194,6 +229,11 @@ Proclaiming their names and families and their diverse feats, they showered thei
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आनॆगळन्ने तडॆदु निल्लिसलु समर्थवाद तीक्ष्ण बाणगळन्नु ऎरचुत्ता रणदल्लि जयवन्नु बयसिद अवरु कौंतेयनन्नु सुत्तुवरॆदु मुत्तिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -218,6 +258,11 @@ Proclaiming their names and families and their diverse feats, they showered thei
 <details><summary>Ganguli</summary>
 
 Themselves seated on cars, they fought Arjuna of fierce feats who was, on foot.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि उग्रकर्मगळन्नॆसगिद्द आ वीरनु पदातियागिरुवुदन्नु नोडि आ ऎल्ल वीररू रथस्थरागिये युद्धदल्लि तॊडगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -245,6 +290,11 @@ Themselves seated on cars, they fought Arjuna of fierce feats who was, on foot.
 From every side they began to strike that hero, that slayer of the Nivatakavachas, that destroyer of the Samasaptakas, that killer of the king of the Sindhus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निवातकवचरिगॆ यमनागिद्द, संशप्तकरन्नु संहरिसिद्द, सैंधवनन्नु कॊंदिद्द आ वीरनन्नु अवरु प्रहरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तमाजघ्निरे वीरं निवातकवचान्तकम्।  
@@ -268,6 +318,11 @@ From every side they began to strike that hero, that slayer of the Nivatakavacha
 <details><summary>Ganguli</summary>
 
 Surrounding him on every side as within a cage by means of a thousand cars and ten thousand horses, those brave warriors expressed their exaltation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवरु साविर रथगळु मत्तु हत्तु साविर कुदुरॆगळिंद गुंपागि सुत्तुवरॆदु कौंतेयनॊडनॆ हर्षदिंद युद्धमाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -295,6 +350,11 @@ Surrounding him on every side as within a cage by means of a thousand cars and t
 Recollecting the slaughter by Dhananjaya of Jayadratha in battle, O thou of Kuru's race, they poured heavy showers of arrows on that hero like a mass of clouds showering a heavy downpour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! समरदल्लि सव्यसाचियु धीमत सिंधुराज जयद्रथनन्नु वधिसिदुदन्नु नॆनपिसिकॊळ्ळुत्ता आ वीररु युद्धमाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं स्मरन्तो वधं वीराः सिन्धुराजस्य चाहवे।  
@@ -320,6 +380,11 @@ Recollecting the slaughter by Dhananjaya of Jayadratha in battle, O thou of Kuru
 Over-whelmed with that arrowy shower, Arjuna looked like the sun covered by a cloud.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवरॆल्लरू मळॆयंतॆ शरवृष्टियन्नु अवन मेलॆ सुरिसिदरु. अवुगळिंद मुसुकल्पट्ट पार्थनु मेघगळ मध्यदल्लिद्द रवियंतॆ शोभिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पर्जन्यवत् सर्वे शरवृष्टीरवासृजन्।  
@@ -343,6 +408,11 @@ Over-whelmed with that arrowy shower, Arjuna looked like the sun covered by a cl
 <details><summary>Ganguli</summary>
 
 That foremost son of Pandu, in the midst of that cloud of arrows, resembled a bird in the midst of an iron cage, O Bharata. Seeing the son of Kunti thus afflicted with shafts, cries of Oh and Alas were uttered by the three worlds and the Sun himself became shorn of his splendour. Then, O king, a terrible wind began to blow, and Rahu swallowed up both the Sun and the Moon at the same time. Many meteors struck the solar disc and then shot in different directions. The prince of mountains, viz., Kailasa, began to tremble.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आ शरगळिंद मुच्चिहोगिद्द पांडवर्षभनु पिंजरदल्लि अलॆदाडुत्तिद्द पक्षियंतॆये कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -371,6 +441,11 @@ That foremost son of Pandu, in the midst of that cloud of arrows, resembled a bi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कौंतेयनु शरपीडितनागलु त्रैलोक्यगळल्लि ऎल्लकडॆयू हाहाकारवुंटायितु. रवियु धूळुमुक्कि कॆंपादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो हाहाकृतं सर्वं कौन्तेये शरपीडिते।  
@@ -396,6 +471,11 @@ That foremost son of Pandu, in the midst of that cloud of arrows, resembled a bi
 The seven (celestial) Rishis, as also the other Rishis of Heaven, penetrated with fear, and afflicted with grief and sorrow, breathed hot sighs. Piercing through the welkin, those meteors fell on the lunar disc as well. All the points of the compass became filled with smoke and assumed a strange aspect. Reddish clouds, with flashes of lightning playing in their midst and the bow of Indra measuring them from side to side, suddenly covered the welkin and poured flesh and bloods on the Earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आग रोमांचकारी चंडमारुतवु बीसतॊडगितु. राहुवु आदित्य-चंद्ररिब्बरन्नू ऒंदे कालदल्लि नुंगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो ववौ महाराज मारुतो लोमहर्षणः।  
@@ -415,6 +495,11 @@ The seven (celestial) Rishis, as also the other Rishis of Heaven, penetrated wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ऎल्लकडॆगळिंदलू बीळुत्तिद्द उल्कॆगळु सूर्यन मेलू बिद्दवु. महागिरि कैलासवू नडुगितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +526,11 @@ The seven (celestial) Rishis, as also the other Rishis of Heaven, penetrated wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दुःखशोकसमन्वितराद सप्तर्षिगळु बिसि निट्टुसिरन्नु बिडतॊडगिदरु. हागॆये देवर्षिगळिगू भयवुंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुमुचुः श्वासमत्युष्णं दुःखशोकसमन्विताः ।  
@@ -460,6 +550,11 @@ The seven (celestial) Rishis, as also the other Rishis of Heaven, penetrated wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! चंद्रमंडलवन्ने भेदिसिकॊंडु मॊलवु कॆळगुरुळितु. हागॆ विपरीत उत्पातगळु काणिसिकॊंडवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -489,6 +584,11 @@ The seven (celestial) Rishis, as also the other Rishis of Heaven, penetrated wit
 <details><summary>Ganguli</summary>
 
 Even such was the aspect which all nature assumed when that hero was overwhelmed with showers of shafts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कत्तॆय कॆंपुबण्णगळुळ्ळ मेघगळु कामनबिल्लु मत्तु मिंचुगळिंद कूडि गगनवन्नु आवरिसि मांस-रक्तगळ मळॆयन्ने सुरिसिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -521,6 +621,11 @@ Even such was the aspect which all nature assumed when that hero was overwhelmed
 Indeed, when Phalguna, that foremost one among the Bharatas, was thus afflicted, those marvels were seen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! शरवर्षगळिंद आ वीर अर्जुननु मुसुकिरलु लोकदल्लि ई अद्भुतगळु नडॆदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमासीत् तदा वीरे शरवर्षेण संवृते।  
@@ -540,6 +645,11 @@ Indeed, when Phalguna, that foremost one among the Bharatas, was thus afflicted,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुत्तलू शरजालगळिंद मुच्चल्पट्ट अर्जुननु मोहपरवशनागलु अवन कैयिंद गांडीववू, कैचीलगळू जारि बिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -571,6 +681,11 @@ Indeed, when Phalguna, that foremost one among the Bharatas, was thus afflicted,
 Overwhelmed by that dense cloud of arrows, Arjuna became stupefied.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ महारथ अर्जुननु मूर्छितनागिद्दरू सैंधवरु महत्तरवाद शरजालगळन्नु अवन मेलॆ सुरिसुत्तले इद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् मोहमनुप्राप्ते शरजालं महत् तदा।  
@@ -596,6 +711,11 @@ Overwhelmed by that dense cloud of arrows, Arjuna became stupefied.
 His bow, Gandiva, fell down from his relaxed grip and his leathern fence also slipped down. When Dhananjaya became stupefied, the Saindhava warriors once more shot at that senseless warrior, without loss of time, innumerable other shafts. Understanding that the son of Pritha was deprived of consciousness, the deities, with hearts penetrated by fear, began to seek his welfare by uttering diverse benedictions. Then the celestial Rishis, the seven Rishis, and the regenerate Rishis, became engaged in silent recitations from desire of giving victory to Pritha's son of great intelligence. When at last the energy of Partha blazed forth through those acts of the denizens of Heaven, that hero, who was conversant with celestial weapons of high efficacy, stood immovable like a hill.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थनु मूर्छितनागिरुवुदन्नु तिळिद दिवौकसरु ऎल्लरू भयगॊंडु अदन्नु निवारिसलु अनुवादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मोहसमापन्नं ज्ञात्वा पार्थं दिवौकसः।  
@@ -615,6 +735,11 @@ His bow, Gandiva, fell down from his relaxed grip and his leathern fence also sl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग देवर्षिगळु, सप्तर्षिगळु मत्तु ब्रह्मर्षिगळु ऎल्लरू पार्थनिगॆ विजयवागलॆंदु जपिसतॊडगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -639,6 +764,11 @@ His bow, Gandiva, fell down from his relaxed grip and his leathern fence also sl
 <details><summary>Ganguli</summary>
 
 The delighter of the Kurus then drew his celestial bow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! देवतॆगळिंदागि पार्थन तेजस्सु उद्दीपनगॊंडितु. परमास्त्रगळन्नु तिळिदिद्द आ धीमंतनु संग्रामदल्लि पर्वतदंतॆ स्थिरवागि निंतुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -666,6 +796,11 @@ The delighter of the Kurus then drew his celestial bow.
 And as he repeatedly stretched the bowstring, the twang that followed resembled the loud sound of some mighty machine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कौरवनंदननु दिव्य धनुस्सन्नु सॆळॆयलु अदरिंदागि पुनः पुनः यंत्रद शब्धदंतॆ महा शब्धवु केळिबंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विचकर्ष धनुर्दिव्यं ततः कौरवनन्दनः।  
@@ -689,6 +824,11 @@ And as he repeatedly stretched the bowstring, the twang that followed resembled 
 <details><summary>Ganguli</summary>
 
 Like Purandara pouring rain, the puissant Arjuna then, with that bow of his, poured incessant showers of shafts on his foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग प्रभु पार्थनु सुरेश्वरनंतॆ तन्न धनुस्सिनिंद शत्रुगळ मेलॆ शरवर्षगळन्नु सुरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -718,6 +858,11 @@ Pierced by those shafts the Saindhava warriors with their chiefs became invisibl
 In grief of heart they shed tears and uttered loud lamentations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पतंगगळु मुत्तिद अग्निगळंतॆ शरगळिंद मुच्चल्पट्ट आ सैंधव योधरु राजरॊंदिगॆ काणिसदे होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते सैन्धवा योधाः सर्व एव सराजकाः।  
@@ -737,6 +882,11 @@ In grief of heart they shed tears and uttered loud lamentations.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गांडीवद शब्धदिंद सैंधवरु भयार्तरागि नडुगिदरु मत्तु पलायनगैदरु. शोकार्तरागि अत्तरु मत्तु मूर्छितरादरु कूड.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -761,6 +911,11 @@ In grief of heart they shed tears and uttered loud lamentations.
 <details><summary>Ganguli</summary>
 
 The mighty warrior moved amidst that host of foes with the celerity of a fiery wheel, all the time piercing those warriors with his arrows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ बलशाली नरश्रेष्ठनु पंजिय चक्रदंतॆ ऎल्लकडॆ तिरुगुत्ता अवरॆल्लर मेलॆ शरजालगळन्नु सुरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -794,6 +949,11 @@ The mighty warrior moved amidst that host of foes with the celerity of a fiery w
 Like the great Indra, the wielder of the thunder-bolt, that slayer of foes, viz., Arjuna, shot from his bow in every direction that shower of arrows which resembled a sight produced by magic (instead of any human agency).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वज्रधारि महेंद्रनंतॆ इंद्रजालदंतिरुव बाणजालवन्नु अमित्रह अर्जुननु सर्व दिक्कुगळल्लियू प्रयोगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदिन्द्रजालप्रतिमं बाणजालममित्रहा ।  
@@ -819,6 +979,11 @@ Like the great Indra, the wielder of the thunder-bolt, that slayer of foes, viz.
 The Kaurava hero, piercing the hostile host with showers of arrows, looked resplendent like the autumnal Sun when he disperses the clouds with his powerful rays.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मेघजालगळंतिद्द आ सेनॆयन्नु सीळिद रविप्रभ कौरवश्रेष्ठनु शरद्कालद दिवाकरनंतॆये बॆळगिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मेघजालनिभं सैन्यं विदार्य शरवृष्टिभिः।  
@@ -828,6 +993,11 @@ The Kaurava hero, piercing the hostile host with showers of arrows, looked respl
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जैसे शरत्कालके सूर्य मेघोंकी घटाको छिन्न-भिन्न करके प्रकाशित होते हैं, उसी प्रकार कौरवश्रेष्ठ अर्जुन अपने बाणोंकी वृष्टिसे शत्रुसेनाको विदीर्ण करके अत्यन्त शोभा पाने लगे॥३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि सैंधवयुद्ध ऎन्नुव ऎप्पत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -19,6 +19,11 @@ title_full = "020 युधिष्ठिरके अनुमोदन कर
 
 युधिष्ठिरके अनुमोदन करनेपर श्रीकृष्ण, अर्जुन और भीमसेनकी मगध-यात्रा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जरासंधनन्नु कॊल्लुव उपायवन्नु मातनाडिकॊंडु कृष्णनु युधिष्ठिरनल्लि  भीमार्जुनरन्नु केळि पडॆदुदु (1-20). मूवरू मगधक्कॆ प्रयाणिसिदुदु (21-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -39,6 +44,15 @@ title_full = "020 युधिष्ठिरके अनुमोदन कर
 (Jarasandhta-badha Parva)
 
 "Krishna said,--both Hansa and Dimvaka have fallen; Kansa also with all his followers has been slain. The time hath, therefore come for the destruction of Jarasandha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “हंस-डिभकरु[^bmr_02_018_18_1] पतितरागिद्दारॆ; कंस मत्तु अवन अमात्यरु[^bmr_02_018_18_2] निपतितरागिद्दारॆ. ईग जरासंधन निधनद कालवु बंदॊदगिदॆ.
+
+[^bmr_02_018_18_1]: हंस मत्तु डिभकरु जरासंधन सहायकरु मत्तु अवरु यमुना नदियल्लि मुळुगि सावन्नप्पिदरु. इवर निजवाद हॆसरु कौशिक मत्तु चित्रसेन.
+
+[^bmr_02_018_18_2]: गोरखपुरद संपुटदल्लि पतितौ हंसडिंभकौ कंसश्च सगणो हतः ऎंदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -83,6 +97,13 @@ _श्रीकृष्ण कहते हैं—_ धर्मराज! �
 He is incapable of being vanquished in battle even by all the celestials and the Asuras (fighting together). We think, however, that he should be vanquished in a personal struggle with bare arms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु रणदल्लि गॆल्ललु सुरासुर सर्वरिंदलू शक्यविल्ल. आदरॆ, नमगॆ तिळिदिरुवंतॆ, प्राण-युद्ध[^bmr_02_018_18_3]दल्लि अवनन्नु गॆल्लबहुदु.
+
+[^bmr_02_018_18_3]: गोरखपुर परिपाठदल्लि “प्राणयुद्ध” द बदलागि “बाहुयुद्ध” ऎंदिदॆ. रणयुद्धवॆंदरॆ शस्त्रास्त्रगळिंद होराट. बाहुयुद्धवॆंदरॆ आयुधगळन्नेनन्नू बळसदे, बरिगैयल्लि, मुष्ठियुद्ध माडुवुदु ऎंदर्थ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न शक्योऽसौ रणे जेतुं सर्वैरपि सुरासुरैः।  
@@ -112,6 +133,13 @@ He is incapable of being vanquished in battle even by all the celestials and the
 <details><summary>Ganguli</summary>
 
 In me is policy, in Bhima is strength and in Arjuna is triumph; and therefore, as prelude to performing the Rajasuya, we will certainly achieve the destruction of the ruler of Magadha. When we three approach that monarch in secret, and he will, without doubt, be engaged in an encounter with one of us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्नल्लि नीतियिदॆ. भीमनल्लि बलविदॆ. मत्तु अर्जुननु नम्मीर्वरन्नु रक्षिसबल्लनु. राजन्! मूरु अग्निगळंतॆ नावु अवनन्नु साधिसुत्तेवॆ[^bmr_02_018_18_4].
+
+[^bmr_02_018_18_4]: गोरखपुरद संपुटदल्लि मागधं साधयिष्याम इष्टिं त्रय इवाग्नयः ऎंदिदॆ. अंदरॆ “मूरु अग्निगळु यज्ञवन्नु हेगॆ साधिसुत्तवॆयो हागॆ नावु मूवरु मागधनन्नु (मगध राज जरासंधनन्नु) साधिसुत्तेवॆ” ऎंदर्थ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -146,6 +174,15 @@ In me is policy, in Bhima is strength and in Arjuna is triumph; and therefore, a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+एकांतदल्लि आ नराधिपनन्नु नावु मूवरू ऎदुरिसिदाग नम्मल्लि ऒब्बनन्नु युद्धदल्लि तॊडगिसुत्तानॆ ऎन्नुवुदरल्लि संदेहविल्ल.
+
+लोकद अवमान मत्तु तन्न मेलिरुव अभिमानगळु[^bmr_02_018_18_5] निश्चितवागियू अवनन्नु भीमसेननॊडनॆ युद्धमाडलु प्रेरेपिसुत्तवॆ.
+
+[^bmr_02_018_18_5]: गोरखपुरद संपुटदल्लि अवमानाच्च लोभाच्च बाहुवीर्याच्च दर्पितः ऎंदिदॆ. अंदरॆ, अपमानद भयदिंद, भीमसेननंथह महा योद्धनॊडनॆ होराडुव आसॆयिंद, मत्तु तन्न बाहुबलदिंद दर्पितनागिरुवुदरिंद अवनु भीमसेननॊंदिगॆ होराडलु निश्चयिसुत्तानॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिभिरासादितोऽस्माभिर्विजने स नराधिपः ।  
@@ -178,6 +215,13 @@ In me is policy, in Bhima is strength and in Arjuna is triumph; and therefore, a
 From fear of disgrace, from covetousness, and from pride of strength he will certainly summon Bhima to the encounter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोक निधनक्कॆ हेगॆ अंतकनु साको हागॆ अवन निधनक्कॆ महाबाहु महाबल भीमसेननु साकु[^bmr_02_018_18_6].
+
+[^bmr_02_018_18_6]: इडी लोकवन्नु अंत्यगॊळिसलु अंतकनॊब्बने इरुव हागॆ जरासंदनन्नु अंत्यगॊळिसलु भीमसेननॊब्बने साकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलं तस्य महाबाहुर्भीमसेनो महाबलः।  
@@ -201,6 +245,13 @@ From fear of disgrace, from covetousness, and from pride of strength he will cer
 <details><summary>Ganguli</summary>
 
 Like death himself that slays a person however swollen with pride, the long-armed and mighty Bhimasena will effect the destruction of the king. If thou knowest my heart, if thou hast any faith in me, then make over to me, as a pledge, Bhima and Arjuna without loss of time!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न हृदयवु तिळिदिद्दरॆ[^bmr_02_018_18_7] मत्तु नन्नमेलॆ निनगॆ विश्वासविद्दरॆ शीघ्रदल्लिये भीमार्जुनरन्नु ननगॊप्पिसु.””
+
+[^bmr_02_018_18_7]: इडी लोकवन्नु अंत्यगॊळिसलु अंतकनॊब्बने इरुव हागॆ जरासंदनन्नु अंत्यगॊळिसलु भीमसेननॊब्बने साकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -240,6 +291,11 @@ Like death himself that slays a person however swollen with pride, the long-arme
 "Vaisampayana continued,--Thus addressed by the exalted one, Yudhishthira, beholding both Bhima and Arjuna standing with cheerful faces, replied, saying--'O Achyuta, O Achyuta, thou slayer of all enemies, say not so. Thou art the lord of the Pandavas!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भगवंतनु हीगॆ हेळलु युधिष्ठिरनु संप्रहृष्टमुखरागि निंतिद्द भीम-पार्थरॆडॆगॆ नोडुत्ता उत्तरिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो भगवता प्रत्युवाच युधिष्ठिरः।  
@@ -268,6 +324,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 We are dependent on thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“अच्युत[^bmr_02_018_18_8]! अच्युत! अमित्रकर्षण! नन्नॊंदिगॆ ई रीति व्यवहरिसबेड! पांडवर नाथनु नीनु. नावॆल्लरू निन्न आश्रयदल्लिद्देवॆ.
+
+[^bmr_02_018_18_8]: तन्न मर्यादॆयिंद च्युतनागदवनु अच्युत.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -302,6 +365,11 @@ _युधिष्ठिर बोले—_ अपनी मर्यादा
 What thou sayest, O Govinda, is consistent with wise counsels. Thou never leadest those upon whom Prosperity hath turned her back.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोविंद! नीनु हेळिदुदॆल्लवू सरिये. लक्ष्मियु परांङ्मुखियागिरुववर ऎदिरु नीनु बरुवुदे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा वदसि गोविन्द सर्वं तदुपपद्यते।  
@@ -333,6 +401,11 @@ What thou sayest, O Govinda, is consistent with wise counsels. Thou never leades
 I who stay under thy command regard that Jarasandha is already slain, that the monarchs confined by him have already been set free, that the Rajasuya hath already been accomplished by me. O lord of the universe, O thou best of persons, watchfully act thou so that this task may be accomplished.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न निर्देशनदंतॆ नडॆदरॆ जरासंधनु निहतनागुत्तानॆ, महीक्षितरु बिडुगडॆ हॊंदुत्तारॆ मत्तु राजसूयवु ननगॆ लब्धवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहतश्च जरासंधो मोक्षिताश्च महीक्षितः।  
@@ -360,6 +433,19 @@ I who stay under thy command regard that Jarasandha is already slain, that the m
 <details><summary>Ganguli</summary>
 
 Without ye then I dare not live, like a sorrowful man afflicted with disease, and bereft of the three attributes of morality, pleasure and wealth. Partha cannot live without Sauri (Krishna), nor can Sauri live without Partha. Nor is there anything in the world that is unconquerable by these two, viz., Krishna and Arjuna. This handsome Bhima also is the foremost of all persons endued with might. Of great renown, what can he not achieve when with ye two? Troops, when properly led, always do excellent service.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरोत्तम! क्षिप्रकारिन्! नन्न जगत्कार्य कार्यवु सरियागि नॆरवेरुवंतॆ माडु[^bmr_02_018_18_9].
+
+[^bmr_02_018_18_9]: गोरखपुर संपुटदल्लि अप्रमत्तो जगन्नाथ तथा कुरु नरोत्तम ऎंदिदॆ.
+
+नीवु मूवर विनः नानु जीविसलु शक्यनिल्ल. धर्मकामार्थरहित रोगियंतॆ बळलुत्तेनॆ[^bmr_02_018_18_10].
+
+[^bmr_02_018_18_10]: ोरखपुर संपुटदल्लि दुर्गतः ऎन्नुवुदर बदलु दुःखितः ऎंदिदॆ.
+
+शौरिय विनः पार्थनिल्ल, पांडवन विनः शौरियिल्ल. ई ईर्वरु कृष्णरिगॆ लोकदल्लि अजेयरु यारू इल्ल ऎन्नुवुदु नन्न अभिप्राय.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -396,6 +482,11 @@ Without ye then I dare not live, like a sorrowful man afflicted with disease, an
 A force without a leader hath been called inert by the wise. Forces, therefore, should always be led by experienced commanders. Into places that are low, the wise always conduct the water. Even fishermen cause the water (of tank) to run out through holes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई श्रीमान् वृकोदरनू कूड बलिगळल्लि श्रेष्ठनु. निम्मिब्बर सहाय दॊरॆतरॆ ई महायशस्वि वीरनु एनन्नु साधिसलार?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं च बलिनां श्रेष्ठः श्रीमानपि वृकोदरः।  
@@ -421,6 +512,11 @@ A force without a leader hath been called inert by the wise. Forces, therefore, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुप्रणीतन नायकत्ववन्नु हॊंदिरुव बलप्रवाहवु उत्तम कार्यवन्नु साधिसबल्लदु. प्रणीतन नायकत्वदल्लि बलविरबेकु. इल्लदिद्दरॆ अदु कुरुडु मत्तु जडवागिरुत्तदॆ ऎंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -455,6 +551,13 @@ A force without a leader hath been called inert by the wise. Forces, therefore, 
 <details><summary>Ganguli</summary>
 
 (Experienced leaders always lead their forces noting the loopholes and assailable points of the foe).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तग्गिरुवल्लिगे नीरु हेगॆ हरियुत्तदॆयो हागॆ अमितबुद्धियुळ्ळवरु[^bmr_02_018_18_11] छिद्रविरुवल्लिगॆ बलवन्नु ऒय्युत्तारॆ.
+
+[^bmr_02_018_18_11]: “धीधना” ऎंदरॆ बुद्धियन्ने संपत्तन्नागि हॊंदिदवरु ऎंदू अर्थवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -492,6 +595,13 @@ A force without a leader hath been called inert by the wise. Forces, therefore, 
 We shall, therefore, strive to accomplish our purpose following the leadership of Govinda conversant with the science of politics, that personage whose fame hath spread all over the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद विधानज्ञ[^bmr_02_018_18_12] लोकविश्रुत पुरुष गोविंदन आश्रयदल्लिरुव नावु कार्यसिद्धियन्नु हॊंदुत्तेवॆ.
+
+[^bmr_02_018_18_12]: एनु माडबेकॆंदु तिळिदिरुववनु
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मान्नयविधानज्ञं पुरुषं लोकविश्रुतम् ।  
@@ -520,6 +630,11 @@ We shall, therefore, strive to accomplish our purpose following the leadership o
 <details><summary>Ganguli</summary>
 
 For the successful accomplishment of one's purposes one should ever place Krishna in the van, that foremost of personages whose strength consists in wisdom and policy and who possesseth a knowledge of both method and means.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ कार्यार्थसिद्धिगागि ऎल्ल कार्यगळल्लि प्रज्ञॆ, नीति, बल मत्तु क्रियोपायसमन्वित कृष्णनन्ने मुंदिडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -557,6 +672,13 @@ For the successful accomplishment of one's purposes one should ever place Krishn
 <details><summary>Ganguli</summary>
 
 For the accomplishment of one's purpose let, therefore, Arjuna, the son of Pritha, follow Krishna the foremost of the Yadavas and let Bhima follow Arjuna. Policy and good fortune and might will (then) bring about success in a matter requiring valour.' Vaisampayana said,--'Thus addressed by Yudhishthira, the trio Krishna, Arjuna and Bhima, all possessed of great energy, set out for Magadha attired in the garb of Snataka Brahmanas of resplendent bodies, and blessed by the agreeable speeches of friends and relatives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति कार्यार्थसिद्धिगागि पार्थ अर्जुननु यदुश्रेष्ठ कृष्णनन्नु अनुसरिसलि[^bmr_02_018_18_13]. भीमनु दनंजयनन्नु अनुसरिसलि. नीति, जय मत्तु बलवु विक्रमवन्नु सिद्धिगॊळिसुत्तदॆ.”
+
+[^bmr_02_018_18_13]: गोरखपुरद संपुटदल्लि एवमेव यदुश्रेष्ठ यावत्कार्यार्थसिद्धये ऎंदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -602,6 +724,11 @@ For the accomplishment of one's purpose let, therefore, Arjuna, the son of Prith
 Possessed of superior energy and of bodies already like the Sun, the Moon, and the Fire, inflamed with wrath at the sad lot of their relative kings, those bodies of theirs became much more blazing.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु ई रीति हेळलु विपुलौजस सर्व भ्रातररू - वार्ष्णेय मत्तु पांडवरीर्वरु - मगधद कडॆ हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तास्ततः सर्वे भ्रातरो विपुलौजसः।  
@@ -621,6 +748,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वर्चस्वि स्नातक ब्राह्मणर उडुपन्नु हॊद्दु सुहृदयर मनोज्ञ मातुगळिंद अभिनंदितरागि हॊरटरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -667,6 +799,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And the people, beholding Krishna and Arjuna, both of whom had never before been vanquished in battle, with Bhima in the van, all ready to achieve the same task, regarded Jarasandha as already slain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुंदर वस्त्रगळन्नु धरिसिद्द मत्तु अभितप्त ज्ञातिगळिगोस्कर सिट्टिगॆद्दिद्द आ रविसोमाग्निवपुषर देहगळु भयंकरवागि तोरुत्तिद्दवु[^bmr_02_018_18_14].
+
+[^bmr_02_018_18_14]: गोरखपुरद संपुटदल्लि अमर्षदभितप्तानां ज्ञात्यर्थं मुख्यतेजसां। रविसोमागिवपुषां दीप्तमासीत् तदा वपुः।। ऎंदिदॆ. अंदरॆ: जरासंधन मेलिन सिट्टिनिंद प्रज्वलिसुत्तिद्द मत्तु ज्जाति क्षत्रियरन्नु बिडुडडॆमाडुव उद्देशदिंद मुखदल्लि तेजस्सन्नु प्रकटिसुत्तिद्द, रवि, सोम मत्तु अग्नि समान तेजस्वि शरीरवन्नु हॊंदिद्द आ मूवर स्वरूपगळु अत्यंत उद्भासितवागि तोरुत्तिद्दवु.
+
+भीमनन्नु मुंदिट्टुकॊंडु ऒंदे कार्यदल्लि तॊडगिरुव युद्धदल्लि अपराजित कृष्णरीर्वरन्नु नोडिद अवनु जरासंधनु हतनादनॆंदे भाविसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमर्षादभितप्तानां ज्ञात्यर्थं मुख्यतेजसाम् ।  
@@ -701,6 +842,13 @@ And the people, beholding Krishna and Arjuna, both of whom had never before been
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याकॆंदरॆ अवरीर्वरु महात्मरू सर्वकार्यगळन्नु प्रारंभिसुवुदरल्लि मत्तु धर्मार्थकामकार्यगळ निग्रहदल्लि ईशरु[^bmr_02_018_18_15].
+
+[^bmr_02_018_18_15]: गोरखपुरद संपुटदल्लि ईशौ हि तौ महात्मानौ सर्वकार्यप्रवर्तिनौ। धर्मकामार्थलोकानां कार्याणां च प्रवर्तकौ।। ऎंदिदॆ. इदरर्थ: याकॆंदरॆ इवरीर्वरु महात्र्मरू सर्वकार्यप्रवर्तिगळागिद्दु लोकगळ धर्म, काम, मत्तु अर्थक्कॆ संबंधिसिद सर्व कार्यगळ प्रवर्तकरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -744,6 +892,11 @@ And the people, beholding Krishna and Arjuna, both of whom had never before been
 For the illustrious pair (Krishna and Arjuna) were masters that directed every operation (in the universe), as also all acts relating to the morality, wealth, and pleasure of every being. Having set out from the country of the Kurus, they passed through Kuru-jangala and arrived at the charming lake of lotuses. Passing over the hills of Kalakuta, they then went on crossing the Gandaki, the Sadanira (Karatoya), and the Sarkaravarta and the other rivers taking their rise in the same mountains.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुदेशदिंद हॊरटु कुरुजंगलद मध्यदिंद हाय्दु रम्य पद्मसरोवरक्कॆ होगि कालकूटवन्नु दाटि, ऒंदे पर्वतदिंद उद्भविसुव गंडकी, शोण मत्तु सदानीर नदिगळन्नु ऒंदॊंदागि दाटि मुंदुवरॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरुभ्यः प्रस्थितास्ते तु मध्येन कुरुजाङ्गलम्।  
@@ -784,6 +937,15 @@ For the illustrious pair (Krishna and Arjuna) were masters that directed every o
 <details><summary>Ganguli</summary>
 
 They then crossed the delightful Sarayu and saw the country of Eastern Kosala. Passing over that country they went to Mithila and then crossing the Mala and Charamanwati, the three heroes crossed the Ganges and the Sone and went on towards the east. At last those heroes of unfaded glory arrived at Magadha in the heart of (the country of) Kushamva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रम्य सरयूवन्नु दाटि पूर्वदल्लि कोसलवन्नु नोडुत्ता मिथिलॆगॆ होगि माला मत्तु चर्मण्वती नदिगळन्नु दाटिदरु.
+
+आ मूवरु अच्युतरू पूर्वमुखवागि हॊरटु गंगा मत्तु शोण नदिगळन्नु दाटि कुरव वृक्षगळिंद सुत्तुवरॆयल्पट्ट मागध क्षेत्रवन्नु तलुपिदरु[^bmr_02_018_18_16].
+
+[^bmr_02_018_18_16]: गोरखपुरद संपुटदल्लि कुरवोरश्चदं ऎन्नुवुदर बदलिगॆ कुशचीरच्छदा ऎंदिदॆ. इदर अर्थ: कुश मत्तु चीरगळन्नु धरिसिद (आ मूवरू).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -834,6 +996,11 @@ They then crossed the delightful Sarayu and saw the country of Eastern Kosala. P
 Reaching then the hills of Goratha, they saw the city of Magadha that was always filled with kine and wealth and water and rendered handsome with the innumerable trees standing there.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोवुगळ गुंपिनिंद कूडिद, ऒळ्ळॆय नीरु मत्तु सुंदर वृक्षगळिंद कूडिद गोरथ गिरियन्नु तलुपि अल्लिंद अवरु मागध पुरवन्नु कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते शश्वद् गोधनाकीर्णमम्बुमन्तं शुभद्रुमम्।  
@@ -843,6 +1010,11 @@ Reaching then the hills of Goratha, they saw the city of Magadha that was always
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 फिर सदा गोधनसे भरे-पूरे, जलसे परिपूर्ण तथा सुन्दर वृक्षोंसे सुशोभित गोरथ पर्वतपर पहुँचकर उन्होंने मगधकी राजधानीको देखा॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि जरासंधवधपर्वदल्लि कृष्णपांडवर मागधयात्रॆ ऎन्नुव हदिनॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

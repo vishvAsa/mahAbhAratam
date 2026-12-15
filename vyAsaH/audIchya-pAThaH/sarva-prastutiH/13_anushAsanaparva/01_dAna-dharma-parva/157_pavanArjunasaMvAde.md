@@ -14,6 +14,11 @@ title_full = "157 कप नामक दानवोंके द्वार�
 
 कप नामक दानवोंके द्वारा स्वर्गलोकपर अधिकार जमा लेनेपर ब्राह्मणोंका कपोंको भस्म कर देना, वायुदेव और कार्तवीर्य अर्जुनके संवादका उपसंहार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्राह्मणरिंद कप दानवर नाश; कार्तवीर्यनु ब्राह्मणरिगॆ नमस्करिसिदुदु (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "157 कप नामक दानवोंके द्वार�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Hearing these words of the god of wind, Arjuna remained silent.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अर्जुननादरो सुम्मनागिरलु पवननु पुनः हेळिदनु: “जनाधिप! ब्राह्मणर मुख्य कर्मवन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 At this, the god of wind once more addressed him, saying, 'When the denizens of heaven, with Indra at their head, found themselves within the mouth of the Asura Mada, at that time Chyavana took away from them the earth. Deprived previously of heaven and now shorn of the earth also, the gods became very cheerless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनॊंदिगॆ दिवौकसरु मदन बायिगॆ बंदिद्दाग च्यवननु अवर वसुंधरॆयन्नु कसिदुकॊंडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मदस्यास्यमनुप्राप्ता यदा सेन्द्रा दिवौकसः।  
@@ -87,6 +102,11 @@ At this, the god of wind once more addressed him, saying, 'When the denizens of 
 <details><summary>Ganguli</summary>
 
 Indeed, those high-souled ones, afflicted with grief, then threw themselves unreservedly upon the Grandsire's protection.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎरडू लोकगळू तम्मिंद अपहरिसल्पट्टवु ऎंदु तिळिदु देवतॆगळु दुःखितरादरु. शोकार्तराद अवरु महात्म ब्रह्मन शरणु होदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -117,6 +137,11 @@ Indeed, those high-souled ones, afflicted with grief, then threw themselves unre
 <details><summary>Ganguli</summary>
 
 "The gods said, 'O thou that art adored by all creatures of the universe, the earth has been taken away from us by Chyavana, while we have been deprived of heaven by the Kapas, O puissant one!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु हेळिदरु: “लोकपूजित! प्रभो! मदन बायियल्लि नावु सिलुकिकॊंडिद्दाग च्यवननु भूमियन्नु मत्तु कपरु स्वर्गवन्नु अपहरिसिदरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -161,6 +186,11 @@ _देवता बोले—_ लोकपूजित प्रभो! ज�
 "Brahmana said, 'Ye denizens of heaven, do you, with Indra at your head, repair quickly and seek the protection of the Brahmanas. By gratifying them you will succeed in regaining both the regions as before.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “इंद्रनॊडनिरुव दिवौकसरे! कूडले विप्रर शरणु होगि. अवरन्नु प्रसन्नगॊळिसिदरॆ नीवु हिंदिनंतॆ ऎरडू लोकगळन्नु पडॆदुकॊळ्ळबल्लिरि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छध्वं शरणं विप्रानाशु सेन्द्रा दिवौकसः।  
@@ -184,6 +214,11 @@ _ब्रह्माजीने कहा—_ इन्द्रसहित 
 <details><summary>Ganguli</summary>
 
 Thus instructed by the Grandsire, the deities repaired to the Brahmanas and became suppliants for their protection.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु शरणु होगलु विप्ररु “यारन्नु जयिसबेकु?” ऎंदु केळिदरु. द्विजरु हीगॆ केळलु “कपरन्नु जयिसि!” ऎंदु देवतॆगळु हेळिदरु. पार्थिव! आग ब्राह्मणरु “नावु भूगतरादवरन्नु मात्र जयिसबल्लॆवु!” ऎंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -211,6 +246,11 @@ Thus instructed by the Grandsire, the deities repaired to the Brahmanas and beca
 The Brahmanas replied, enquiring, 'Whom shall we subjugate?' Thus asked, the deities said unto them, 'Do ye subjugate the Kapas.' The Brahmanas then said, 'Bringing them down on the earth first, we shall speedily subjugate them.' After this, the Brahmanas commenced a rite having for its object the destruction of the Kapas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग ब्राह्मणरु कपनाशन कर्मवन्नु प्रारंभिसिदरु. अदन्नु केळि कपरु धनी ऎंब दूतनन्नु ब्राह्मणर बळि कळुहिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूगतान् हि विजेतारो वयमित्यब्रुवन् द्विजाः।  
@@ -234,6 +274,11 @@ The Brahmanas replied, enquiring, 'Whom shall we subjugate?' Thus asked, the dei
 <details><summary>Ganguli</summary>
 
 As soon as this was heard of by the Kapas, they immediately despatched a messenger of theirs, named Dhanin, unto those Brahmanas. Dhanin, coming to them as they sat on the earth, thus delivered to them the message of the Kapas. The Kapas are even like you all! (They are not inferior to any of you). Hence, what will be the effect of these rites which you seem to be bent upon achieving?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनियु कपरु हेळिकळुहिसिद्द मातन्नु ब्राह्मणरिगॆ हेळिदनु: “सर्व कपरू निम्म सदृशरागिरुवाग नीवु एकॆ हीगॆ वर्तिसुत्तिद्दीरि?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -274,6 +319,11 @@ As soon as this was heard of by the Kapas, they immediately despatched a messeng
 All of them are well-conversant with the Vedas and possessed of wisdom. All of them are mindful of sacrifices. All of them have Truth for their vow, and for these reasons all of them are regarded as equal to great Rishis. The goddess of Prosperity sports among them, and they, in their turn, support her with reverence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू वेदविदरू, प्राज्ञरू आगिद्दारॆ. ऎल्लरू क्रतु-यज्ञगळन्नु माडिद्दारॆ. सर्वरू सत्यव्रतरु मत्तु सर्वरू महर्षिगळिगॆ समानरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवद्भिः सदृशाः सर्वे कपाः किमिह वर्तते।  
@@ -295,6 +345,11 @@ All of them are well-conversant with the Vedas and possessed of wisdom. All of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लक्ष्मियु अवरल्लि रमिसुत्ताळॆ मत्तु अवरु श्रीयन्नु धरिसिद्दारॆ. ऋतुसमयगळल्लदे वृथा अवरु पत्नियरन्नु कूडुवुदिल्ल मत्तु वृथा निष्कारणवागि मांसवन्नु तिन्नुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +377,11 @@ All of them are well-conversant with the Vedas and possessed of wisdom. All of t
 They never indulge in acts of fruitless congress with their wives, and they never eat the flesh of such animals as have not been killed in sacrifices. They pour libations on the blazing sacrificial fire (every day) and 'are obedient to the behests of their preceptors and seniors. All of them are of souls under perfect control, and never take any food without dividing it duly among their children.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रज्वलिसुव अग्नियल्लि अवरु होममाडुत्तारॆ. गुरुगळ वचनदंतॆ नडॆयुत्तारॆ. सर्वरू नियतात्मरागिद्दरॆ मत्तु बालकरिगॆ यथायोग्यवागि ऐश्वर्यद भागवन्नु नीडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे च नियतात्मानो बालानां संविभागिनः।  
@@ -342,6 +402,15 @@ They never indulge in acts of fruitless congress with their wives, and they neve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यार बळिगादरू होगबेकादरॆ बंडिगळल्लि होगुत्तारॆ. रजस्वलॆयरन्नु सेविसुवुदिल्ल. गर्भिणियरु मत्तु वृद्धर ऊटवागद मॊदलु ऊटमाडुवुदिल्ल. [^bmr_13_142_142_1] [^bmr_13_142_142_2]
+
+[^bmr_13_142_142_1]: उपेत्य शनकैर्यांति (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_13_142_142_2]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: स्वर्गतिं चैव गच्छंति तथैव शुभकर्मिणः।   (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -366,6 +435,13 @@ They never indulge in acts of fruitless congress with their wives, and they neve
 <details><summary>Ganguli</summary>
 
 They always proceed on cars and other vehicles together (without any of them riding his own vehicle while others journey on foot). They never indulge in acts of congress with their spouses when the latter are in midst of their functional period. They all act in such a way as to attain to regions of felicity hereafter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदु मत्तु इन्नू अन्य अनेक गुणगळिंद युक्तराद कपरन्नु नीवु एकॆ जयिसुविरि? हिंदिरुगि. हिंदिरुगुवुदरिंदले निमगॆ शुभवागुत्तदॆ.” [^bmr_13_142_142_3]
+
+[^bmr_13_142_142_3]: सुखं (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -400,6 +476,11 @@ Indeed, they are always righteous in their deeds. When women quick with child or
 "The Brahmanas said, 'Oh, we shall subjugate the Kapas! In this matter, we art one with the deities. Hence, the Kapas deserve slaughter at your hands. As regards Dhanin, he should return whence he came! After this, Dhanin, returning to the Kapas, said unto them, 'The Brahmanas are not disposed to do you any good!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरु हेळिदरु: “नावु कपरन्नु जयिसुत्तेवॆ. यारन्नु देवतॆगळॆंदु करॆयुत्तारो अवरु नावे आगिद्देवॆ. आदुदरिंद नमगॆ कपरु वध्यरु. धनि! हेगॆ बंदिद्दीयो हागॆ हॊरटुहोगु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कपान्वयं विजेष्यामो ये देवास्ते वयं स्मृताः।  
@@ -423,6 +504,11 @@ _तब ब्राह्मणोंने कहा—_ जो देवत�
 <details><summary>Ganguli</summary>
 
 'Hearing this, all the Kapas took up their weapons and proceeded towards the Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनियु होगि “ब्राह्मणरु निमगॆ प्रियवादुदन्नु माडुववरल्ल” ऎंदु कपरिगॆ हेळिदनु. कूडले कपरु ऎल्लरू अस्त्रगळन्नु हिडिदु ब्राह्मणरन्नु आकमिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -456,6 +542,11 @@ _तब ब्राह्मणोंने कहा—_ जो देवत�
 The Brahmanas, beholding the Kapas advancing against them with the standards of their cars upraised, forthwith created certain blazing fires for the destruction of the Kapas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ध्वजवन्नु मेलॆत्ति हिडिदिद्द कपरॆल्लरन्नू नोडि ब्राह्मणरु कपर प्राणनाशक प्रज्वलित अग्नियन्नु अवर मेलॆ विसर्जिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुदग्रध्वजान्‌ दृष्ट्‌वा कपान् सर्वे द्विजातयः।  
@@ -479,6 +570,13 @@ The Brahmanas, beholding the Kapas advancing against them with the standards of 
 <details><summary>Ganguli</summary>
 
 Those eternal fires, created with the aid of Vedic Mantras, having effected the destruction of the Kapas, began to shine in the firmament like so many (golden) clouds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! ब्राह्मणरु सृष्टिसिद आ सनातन हव्यभुजनु कपरन्नु भुंजिसि नभदल्लिरुव मोडगळंतॆ राराजिसिदनु. आग देवतॆगळु यशस्वी द्विज ब्राह्मणरन्नु प्रशंसिसिदरु. [^bmr_13_142_142_4]
+
+[^bmr_13_142_142_4]: इदक्कॆ मॊदलु ई ऎरडु अधिक श्लोकगळिवॆ: हत्वा वै दानवान् देवाः सर्वे संभूय संयुगे।   तेनाभ्यजानन् हि तदा ब्राह्मणैर्निहतान् कपान्।।   अथागम्य महातेजा नारदोऽकथयद्विभो।   यथा हता महाभागैस्तेजसा ब्राह्मणैः कपाः।   नारदस्य वचः श्रुत्वा प्रीताः सर्वे दिवौकसाः।।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -581,6 +679,11 @@ Hearing these words of Narada, the denizens of heaven became highly gratified.
 They also applauded those regenerate allies of theirs that were possessed of great fame. The energy and prowess of the deities then began to increase, and worshipped in all the worlds, they acquired also the boon of immortality!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर देवतॆगळ तेजस्सु मत्तु वीर्यवु वृद्धिसितु. मूरु लोकगळल्लियू पूजितरागि अमरत्ववन्नु पडॆदुकॊंडरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तेजस्तथा वीर्यं देवानां ववृधे ततः।  
@@ -606,6 +709,11 @@ They also applauded those regenerate allies of theirs that were possessed of gre
 After the god of wind had said these words, king Arjuna worshipped him duly and addressing him answered in these words, 'Hear, O mighty armed monarch, what Arjuna said.'
 
 "Arjuna said, O puissant god, always and by all means do I live for the Brahmanas!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! महाबाहो! वायुवु हीगॆ हेळलु अर्जुननु अवनन्नु प्रतिपूजिसि उत्तरिसिदनु. अदन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -638,6 +746,11 @@ After the god of wind had said these words, king Arjuna worshipped him duly and 
 Devoted to them, I worship them always!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“प्रभो! नानु सर्वथा सततवू ब्राह्मणरिगागिये जीविसुत्तेनॆ. ब्रह्म मत्तु ब्राह्मणरिगॆ नित्यवू नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जीवाम्यहं ब्राह्मणार्थं सर्वथा सततं प्रभो।  
@@ -663,6 +776,11 @@ _अर्जुन बोला—_ प्रभो! मैं सब प्र
 Through the grace of Dattatreya I have obtained this might of mine! Through his grace have I been able to accomplish great feats in the world and achieve high merit!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दत्तात्रेयन प्रसाददिंदले ननगॆ ई यशस्सु मत्तु लोकदल्लि परम कीर्तियु प्राप्तवागिदॆ. महान् धर्मदल्लिये नडॆयुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दत्तात्रेयप्रसादाच्च मया प्राप्तमिदं बलम्।  
@@ -686,6 +804,11 @@ Through the grace of Dattatreya I have obtained this might of mine! Through his 
 <details><summary>Ganguli</summary>
 
 Oh, I have, with attention, heard of the achievements, O god of the wind, of the Brahmanas with all their interesting details as recited by thee truly.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अहो! मारुत! नीनु हेळिद ब्राह्मणकर्मगळॆल्लवन्नु तत्त्वसहितवागि संपूर्णवागि एकाग्रचित्तनागि केळिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -718,6 +841,11 @@ Oh, I have, with attention, heard of the achievements, O god of the wind, of the
 "The god of wind said, 'Do thou protect and cherish the Brahmanas, in the exercise of those Kshatriya duties which are thine by birth. Do thou protect them even as thou protectest thy own senses! There is danger to thee from the race of Bhrigu! All that, however, will take place on a distant day.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वायुवु हेळिदनु: “क्षत्रधर्मदिंद ब्राह्मणरन्नु परिपालिसु मत्तु इंद्रियगळन्नु निग्रहिसु. मुंदॆ निनगॆ भृगुवंशीयरिंद घोर भयविदॆ. आदरॆ अदु दीर्घकालद नंतर उंटागुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणान् क्षात्रधर्मेण पालयस्वेन्द्रियाणि च।  
@@ -727,6 +855,11 @@ Oh, I have, with attention, heard of the achievements, O god of the wind, of the
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वायुने कहा—_ राजन्! तुम क्षत्रिय-धर्मके अनुसार ब्राह्मणोंकी रक्षा और इन्द्रियोंका संयम करो। तुम्हें भृगुवंशी ब्राह्मणोंसे घोर भय प्राप्त होनेवाला है; परंतु यह दीर्घकालके पश्चात् सम्भव होगा॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि पवनार्जुनसंवाद ऎन्नुव नूरानल्वत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

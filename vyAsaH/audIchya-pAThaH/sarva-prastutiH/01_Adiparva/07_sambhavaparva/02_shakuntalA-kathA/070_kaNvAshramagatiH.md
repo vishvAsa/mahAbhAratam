@@ -20,6 +20,11 @@ title_full = "070 तपोवन और कण्वके आश्रमक�
 
 तपोवन और कण्वके आश्रमका वर्णन तथा राजा दुष्यन्तका उस आश्रममें प्रवेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुःषंतनु कण्वाश्रमवन्नु कंडु प्रवेशिसिदुदु (1-25). आश्रम वर्णनॆ (26-42).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "070 तपोवन और कण्वके आश्रमक�
 <details><summary>Ganguli</summary>
 
 (Sambhava Parva continued)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “सहस्रारु मृगगळन्नु बेटॆयाडिद आ विपुलवाहन राजनु बेटॆयाडुत्ता इन्नॊंदु वनवन्नु प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Then the king with his followers, having killed thousands of animals, entered another forest with a view to hunting. And attended by a single follower and fatigued with hunger and thirst, he came upon a large desert on the frontiers of the forest. And having crossed this herbless plain, the king came upon another forest full of the retreats of ascetics, beautiful to look at, delightful to the heart and of cool agreeable breezes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हसिवु बायारिकॆगळिंद बळलिद आ उत्तम बलशालियु ऒब्बने वनद अंचिनल्लिद्द ऒंदु मैदान प्रदेशवन्नु सेरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -102,6 +117,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 And it was full of trees covered with blossoms, the soil overgrown with the softest and greenest grass, extending for many miles around, and echoing with the sweet notes of winged warblers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु दाटिद नृपतियु उत्तम आश्रमगळिंद कूडिद, अतीव सुंदरवागिद्दु मनस्सिगॆ संतोषवन्नुंटुमाडुव, तंगाळि बीसुत्तिद्द इन्नॊंदु महा वनवन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्चाप्यतीत्य नृपतिरुत्तमाश्रमसंयुतम् ।  
@@ -129,6 +149,11 @@ And it was full of trees covered with blossoms, the soil overgrown with the soft
 And it resounded with the notes of the male Kokila and of the shrill cicala. And it was full of magnificent trees with outstretched branches forming a shady canopy overhead. And the bees hovered over flowery creepers all around. And there were beautiful bowers in every place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हूतुंबिद मरगळु मत्तु विशाल समृद्ध हुल्लिन हासिगॆयन्नु हॊंदिद्द अल्लि पक्षिगळ मधुर कलरवगळु प्रतिध्वनिसुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विपुलं मधुरारावैर्नादितं विहगैस्तथा ।  
@@ -148,6 +173,11 @@ And it resounded with the notes of the male Kokila and of the shrill cicala. And
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि सुखछायॆयन्नु नीडुव विशाल रॆंबॆगळन्नु हॊंदि प्रवृद्धवागि बॆळॆदिद्द वृक्षगळिद्दवु. सुंदर पॊदॆगळु मत्तु हूविन बळ्ळिगळन्नु दुंबिगळु सुत्तुवरॆदिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +211,11 @@ And there was no tree without fruits, none that had prickles on it, none that ha
 "Such was the delicious and excellent forest that the great bowman entered. And trees with branches beautified with clusters began to wave gently at the soft breeze and rain their flowers over the monarch's head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ काननदल्लि हू-फलगळिल्लद मरवे इरलिल्ल, मुळ्ळुगळिंद कूडिद पॊदॆये इरलिल्ल, मत्तु दुंबिगळु मुत्तिकॊंडिरद याव गिडवू इरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नापुष्पः पादपः कश्चिन्नाफलो नापि कण्टकी।  
@@ -205,6 +240,11 @@ And there was no tree without fruits, none that had prickles on it, none that ha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पक्षिगळ नाददिंद तुंबिद्द, बहळष्टु पुष्पगळिंद अलंकृतवागिद्द, सर्वऋतुगळल्लि कंडुबरुव सुमवृक्षगळ सुख नॆरळिनिंद मनोरम आ उत्तम वनवन्नु महेष्वासनु प्रवेशिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +271,11 @@ And there was no tree without fruits, none that had prickles on it, none that ha
 <details><summary>Ganguli</summary>
 
 And the trees, clad in their flowery attires of all colours, with sweet-throated warblers perched on them, stood there in rows with heads touching the very heavens. And around their branches hanging down with the weight of flowers the bees tempted by the honey hummed in sweet chorus. And the king, endued with great energy, beholding innumerable spots covered with bowers of creepers decked with clusters of flowers, from excess of gladness, became very much charmed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गाळियिंद अलुगाडुत्तिद्द कुसुमद्रुमगळिंद पुनः पुनः पुष्पवृष्टियागुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -272,6 +317,13 @@ And the trees, clad in their flowery attires of all colours, with sweet-throated
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्वर्गवन्नु मुट्टुत्तिवॆयो ऎन्नुवष्टु ऎत्तर बॆळॆदिद्द पक्षिगळ मधुर स्वरगळिंद विराजिसुत्तिद्द अल्लिय मरगळ रॆंबॆगळु विचित्र कुसुमगळन्नु हॊत्तु आ पुष्पगळ भारदिंदलो ऎंबंतॆ कॆळगॆ चाचि सुत्तुवरॆद पक्षि-दुंबिगळ नादसमूहदल्लि मुदितवागिद्दवु.
+
+आ प्रदेशदल्लि हूविन गॊंचलुगळन्नु हॊंदिद्द हलवारु बळ्ळिगळिद्दवु. मनस्सिन संतोषवन्नु हॆच्चिसुव लतागृहगळिद्दवु. इदन्नॆल्ला नोडिद महातेजस्वियु आनंदितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विरेजुः पादपास्तत्र विचित्रकुसुमाम्बराः ।  
@@ -299,6 +351,11 @@ And the trees, clad in their flowery attires of all colours, with sweet-throated
 <details><summary>Ganguli</summary>
 
 And the forest was exceedingly beautiful in consequence of those trees ranged around with flowery branches twining with each other and looking like so many rainbows for gaudiness and variety of colour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तम्म तम्म कुसुमाच्छादित रॆंबॆगळिंद परस्पर अप्पिकॊंडंतिद्द वृक्षगळिंद कूडिद आ वनवु अनेक सुंदर कामनबिल्लुगळंतॆ शोभिसुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -362,6 +419,11 @@ And it was the resort of bands of Siddhas, of the Charanas, of tribes of Gandhar
 And the king saw that charming forest gifted with such beauties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हूवुगळ परागवन्नु हॊत्त सुगंधित सुखशीतल गाळियु अल्लिय मरगळॊंदिगॆ आटवाडुत्तिदॆयो ऎन्नुवंतॆ वनद सुत्तलू बीसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखः शीतः सुगन्धी च पुष्परेणुवहोऽनिलः।  
@@ -392,6 +454,11 @@ And the king saw that charming forest gifted with such beauties.
 And it was situated in a delta of the river, and the cluster of high trees standing together lent the place the look of a gaudy pole erected to Indra's honour.
 
 "And in that forest which was the resort of ever cheerful birds, the monarch saw a delightful and charming retreat of ascetics. And there were many trees around it. And the sacred fire was burning within it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति गुणसमायुक्त आ वनवु नदियॊंदर तीरदल्लि इंद्रन गौरवार्थ नॆट्टिद्द ध्वजदंतिदॆ ऎन्नुवुदन्नु नृपनु गमनिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -425,6 +492,11 @@ And it was situated in a delta of the river, and the cluster of high trees stand
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ वनदल्लि सदा संतसदिंद चिलिपिलिगुडुत्तिद्द पक्षिगळन्नु मत्तु मनोरम रम्य आश्रमसंकुलवन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रेक्षमाणो वनं तत् तु सुप्रहृष्टविहङ्गमम्।  
@@ -450,6 +522,11 @@ And it was situated in a delta of the river, and the cluster of high trees stand
 And the king worshipped that unrivalled retreat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु नाना वृक्षगळिंद सुत्तुवरॆदित्तु मत्तु मध्यदल्लि पुण्य पावकवु उरियुत्तित्तु. वालखिल्यधारि यति मत्तु मुनिगणगळिंद कूडित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानावृक्षसमाकीर्णं सम्प्रज्वलितपावकम् ।  
@@ -473,6 +550,11 @@ And the king worshipped that unrivalled retreat.
 <details><summary>Ganguli</summary>
 
 And he saw seated in it numerous Yotis, Valakhilyas and other Munis. And it was adorned with many chambers containing sacrificial fire. And the flowers dropping from the trees had formed a thick carpet spread over the ground. And the spot looked exceedingly beautiful with those tall trees of large trunks.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बहळ अग्न्यागारगळिद्दवु, नॆलद मेलॆ मरगळिंद कॆळगॆ बिद्द पुष्पगळ दरिये हासित्तु. महा रॆंबॆगळन्नु हॊंदिद्द सुंदर मरगळिंद अतीव सुंदरवागि काणुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -530,6 +612,11 @@ And by it flowed, O king, the sacred and transparent Malini with every species o
 "And the monarch, the course of whose chariot no foe could obstruct, then entered that asylum which was like unto the region of the celestials, being exceedingly beautiful all over.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! सुखोदकवन्नु हॊंदिद्द पुण्यकर मालिनी नदियु अल्लि हरियुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैकपक्षिगणाकीर्णां तपोवनमनोरमाम् ।  
@@ -549,6 +636,11 @@ And by it flowed, O king, the sacred and transparent Malini with every species o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆये आ श्रीमान् अतिरथनु सर्वतवू सुमनोहरवागिद्द देवलोकदंतिद्द अश्रमवन्नु प्रवेशिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -580,6 +672,11 @@ And by it flowed, O king, the sacred and transparent Malini with every species o
 And the king saw that it stood on the margin of the sacred stream which was like the mother of all the living creatures residing in its vicinage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिरुव सर्व प्राणिगळिगू जननियंतॆ हरियुत्तिरुव पुण्य नदिय दंडॆय मेलॆ निंतिद्द आ आश्रमवन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नदीं चाश्रमसंश्लिष्टां पुण्यतोयां ददर्श सः।  
@@ -603,6 +700,11 @@ And the king saw that it stood on the margin of the sacred stream which was like
 <details><summary>Ganguli</summary>
 
 And on its bank sported the Chakravaka, and waves of milkwhite foam. And there stood also the habitations of Kinnaras. And monkeys and bears too disported themselves in numbers. And there lived also holy ascetics engaged in studies and meditation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुष्प-नॊरॆगळॊडनॆ प्रवाहिसुत्तिद्द अदर दंडॆय मेलॆ चक्रवाकगळु आटवाडुत्तिद्दवु, तम्म गणगळॊंदिगॆ किन्नररु वासिसुत्तिद्दरु मत्तु वानर-करडिगळु अल्लिगॆ बरुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -634,6 +736,11 @@ And on its bank sported the Chakravaka, and waves of milkwhite foam. And there s
 <details><summary>Ganguli</summary>
 
 And there could be seen also elephants and tigers and snakes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वाध्याय निरत पुण्यपुरुषरु आ सुंदर दंडॆय मेलॆ वासिसुत्तिद्दरु. मदिसिद आनॆगळू, हुलिगळू, सर्पगळू अल्लिगॆ बरुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -686,6 +793,11 @@ And it was on the banks of that stream that the excellent asylum of the illustri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नदिय दंडॆगे हॊंदिकॊंडिद्द आश्रमपदवन्नु नोडिद नृपतियु अदन्नु प्रवेशिसुव मनस्सुमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नदीमाश्रमसम्बद्धां दृष्ट्वाऽऽश्रमपदं तथा ।  
@@ -709,6 +821,11 @@ And it was on the banks of that stream that the excellent asylum of the illustri
 <details><summary>Ganguli</summary>
 
 And beholding that river, and also the asylum washed by that river which was studded with many islands and which possessed banks of so much beauty,--an asylum like unto that of Nara and Narayana laved by the water of the Ganga--the king resolved to enter into that sacred abode.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मालिनी नदियु द्वीपगळिंद मत्तु रम्य तीरगळिंद अलंकृतवागिद्दु, गंगा तीरदल्लिद्द नरनारायणर आश्रमदंतॆ शोभिसुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -742,6 +859,15 @@ And that bull among men, desirous of beholding the great Rishi of ascetic wealth
 "And the king having entered that forest which was like unto Indra's garden, soon forgot his hunger and thirst. And he was pleased beyond measure. And the monarch, laying aside all signs of royalty, entered that excellent asylum with but his minister and his priest, desirous of beholding that Rishi who was an indestructible mass of ascetic merit. And the king saw that the asylum was like unto the region of Brahman. Here were bees sweetly humming and there were winged warblers of various species pouring forth their melodies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चैत्ररथन वनदंतिरुव, मत्तु नविलु संकुलगळिंद कूडिद आ महावनवन्नु नरेश्वरनु प्रवेशिसिदनु.
+
+अतीव गुणसंपन्न अनिर्देश्य वर्चस महर्षि तपोधन काश्यप कण्वनन्नु नोडलु बयसिदनु.
+
+रथिगळन्नु, अश्वसवारिगळन्नु मत्तु पदातिगणसंकुलगळ सेनॆयन्नु वनद दारियल्लिये निल्लिसि ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्तबर्हिणसंघुष्टं प्रविवेश महद् वनम्।  
@@ -766,6 +892,11 @@ And that bull among men, desirous of beholding the great Rishi of ascetic wealth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नानु मुनि विरजस तपोधन काश्यपनन्नु काणलु होगुत्तिद्देनॆ. नानु बरुववरॆगॆ इल्लिये निंतिरि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुनिं विरजसं द्रष्टुं गमिष्यामि तपोधनम्।  
@@ -786,6 +917,11 @@ And that bull among men, desirous of beholding the great Rishi of ascetic wealth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नंदनवनदंतिरुव आ वनवन्नु प्रवेशिसुत्तिद्दंतॆये मनुजेश्वर राजनु हसिवु बयारिकॆगळन्नु कळॆदुकॊंडु अत्यंत हर्षितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् वनं नन्दनप्रख्यमासाद्य मनुजेश्वरः।  
@@ -805,6 +941,11 @@ And that bull among men, desirous of beholding the great Rishi of ascetic wealth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजचिह्नॆगळन्नु कळचिट्टु अमात्यरु मत्तु पुरोहितरॊंदिगॆ आ नराधिपनु उत्तम ऋषि तपो राशि अव्ययनन्नु नोडलु हॊरटनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -827,6 +968,11 @@ And that bull among men, desirous of beholding the great Rishi of ascetic wealth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ ब्रह्मलोकप्रतीकाश आश्रमवन्नु नोडिदनु. अल्लि नाना द्विजगणगळ मंत्रोच्छारणॆयु दुंबिगळ झेंकारदंतॆ केळिबरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिदृक्षुस्तत्र तमृषिं तपोराशिमथाव्ययम् ।  
@@ -847,6 +993,11 @@ And that bull among men, desirous of beholding the great Rishi of ascetic wealth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आश्रमद ऒंदॆडॆयिंद सुस्वरवागि केळिबरुत्तिद्द ब्राह्मण प्रमुखर पदक्रम प्रकार ऋक्कुगळन्नु आ मनुजव्याघ्रनु आलिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -878,6 +1029,11 @@ And that bull among men, desirous of beholding the great Rishi of ascetic wealth
 <details><summary>Ganguli</summary>
 
 At particular places that tiger among men heard the chanting of Rik hymns by first-rate Brahmanas according to the just rules of intonation. Other places again were graced with Brahmanas acquainted with ordinances of sacrifice, of the Angas and of the hymns of the Yajurveda. Other places again were filled with the harmonious strains of Saman hymns sung by vow-observing Rishis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यज्ञविंद्यांगगळन्नु मत्तु क्रमगळन्नु तिळिदिद्द अमितात्मरिंदॊडगूडिद यज्ञमंटपगळु आ अश्रमदल्लि शोभिसुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -914,6 +1070,11 @@ At particular places that tiger among men heard the chanting of Rik hymns by fir
 At other places the asylum was decked with Brahmanas learned in the Atharvan Veda. At other places again Brahmanas learned in the Atharvan Veda and those capable of chanting the sacrificial hymns of the Saman were reciting the Samhitas according to the just rules of voice. And at other places again, other Brahmanas well-acquainted with the science of orthoepy were reciting mantras of other kinds. In fact, that sacred retreat resounding with these holy notes was like unto a second region of Brahman himself. And there were many Brahmanas skilled in the art of making sacrificial platforms and in the rules of Krama in sacrifices, conversant with logic and the mental sciences, and possessing a complete knowledge of the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पदक्रमगळन्ननुसरिसि अथर्ववेदप्रवररु संहितॆगळन्नु पठिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथर्ववेदप्रवराः पूगयज्ञियसामगाः ।  
@@ -933,6 +1094,11 @@ At other places the asylum was decked with Brahmanas learned in the Atharvan Ved
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नॊंदॆडॆ द्विजर शब्धसंस्कारगळिंदॊडगूडिद मंत्रनादवु केळिबरुत्तिद्दु आ श्रीमंत आश्रमवु ब्रह्मलोकदंतॆ तोरिबरुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -970,6 +1136,13 @@ At other places the asylum was decked with Brahmanas learned in the Atharvan Ved
 <details><summary>Ganguli</summary>
 
 There were those also who were fully acquainted with the meanings of all kinds of expressions; those that were conversant with all special rites, those also that were followers of Moksha-Dharma; those again that were well-skilled in establishing propositions; rejecting superfluous causes, and drawing right conclusions. There were those having a knowledge of the science of words (grammar), of prosody, of Nirukta; those again that were conversant with astrology and learned in the properties of matter and the fruits of sacrificial rites, possessing a knowledge of causes and effects, capable of understanding the cries of birds and monkeys, well-read in large treatises, and skilled in various sciences. And the king, as he proceeded, heard their voices. And the retreat resounded also with voice of men capable of charming human hearts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि यज्ञसंस्कारगळन्नु तिळिदवरू, क्रमशिक्षा विशारदरू, न्याय तत्वार्थ विज्नान संपन्नरू, वेद पारंगतरू इद्दरु.
+
+अल्लि नाना वाक्य समाहार समवाय विशारदरिद्दरु, विशेष कार्यविद्वत्तरिद्दरु, मत्तु मोक्षधर्म परायणरिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1032,6 +1205,11 @@ There were those also who were fully acquainted with the meanings of all kinds o
 And the slayer of hostile heroes also saw around him learned Brahmanas of rigid vows engaged in Japa (the repeated muttering of the names of gods) and Homa (burnt-offering). And the king wondered much on beholding the beautiful carpets which those Brahmanas offered to him respectfully. And that best of monarchs, at the sight of the rites with which those Brahmanas worshipped the gods and the great Rishis, thought within himself that he was in the region of Brahman. And the more the king saw that auspicious and sacred asylum of Kasyapa protected by that Rishi's ascetic virtues and possessing all the requisites of a holy retreat, the more he desired to see it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परवीरह विप्रेंद्रनु ऎल्लॆडॆयल्लियू जप होमादिगळल्लि निरत नियत संशितव्रत सिद्धरन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तत्र च विप्रेन्द्रान् नियतान् संशितव्रतान्।  
@@ -1057,6 +1235,11 @@ And the slayer of hostile heroes also saw around him learned Brahmanas of rigid 
 In fact, he was not satisfied with his short survey.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुष्पगळिंद तुंबा जागरूकतॆयिंद रचिसिद्द विचित्र आसनगळन्नु नोडिद महीपतियु विस्मितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसनानि विचित्राणि रुचिराणि महीपतिः।  
@@ -1076,6 +1259,11 @@ In fact, he was not satisfied with his short survey.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजरिंद नडॆयुत्तिद्द देवता पूजॆगळन्नु नोडिद आ नृपसत्तमनु तानु ब्रह्मलोकदल्लिद्देनो ऎंदु भाविसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1102,6 +1290,11 @@ In fact, he was not satisfied with his short survey.
 And the slayer of heroes at last, accompanied by his minister and his priest, entered that charming and sacred retreat of Kasyapa inhabited all around by Rishis of ascetic wealth and exalted vows.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+काश्यपन तपोबलदिंद रक्षिसल्पट्ट, तपोधन गणगळिंद कूडिद्द शुभ आश्रम संकुलवन्नु ऎष्टु नोडिदरु अवनिगॆ तृप्तियागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स काश्यपतपोगुप्तमाश्रमप्रवरं शुभम् ।  
@@ -1124,6 +1317,11 @@ And the slayer of heroes at last, accompanied by his minister and his priest, en
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ अरिमर्दननु तन्न अमात्य मत्तु पुरोहितन सहित मनोहर, मंगळकर, तपोधन ऋषि महाव्रतरिंद कूडिद्द काश्यपन आ तपो आश्रमवन्नु प्रवेशिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स काश्यपस्यायतनं महाव्रतै-  
@@ -1135,6 +1333,11 @@ And the slayer of heroes at last, accompanied by his minister and his priest, en
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महर्षि कण्वका वह आश्रम, जिसमें वे स्वयं रहते थे, सब ओरसे महान् व्रतका पालन करनेवाले तपस्वी महर्षियोंद्वारा घिरा हुआ था। वह अत्यन्त मनोहर, मंगलमय और एकान्त स्थान था। शत्रुनाशक राजा दुष्यन्तने मन्त्री और पुरोहितके साथ उसकी सीमामें प्रवेश किया॥५१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि शकुंतलोपाख्यानदल्लि अरवत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "262 जाजलि और तुलाधारका धर्�
 
 जाजलि और तुलाधारका धर्मके विषयमें संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जाजलि-तुलाधारर नडुवॆ धर्मद विषयदल्लि संभाषणॆ (1-52).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "262 जाजलि और तुलाधारका धर्�
 "Tuladhara said, 'O Jajali, I know morality, which is eternal, with all its mysteries. It is nothing else than that ancient morality which is known to all, and which consists of universal friendliness, and is fraught with beneficence to all creatures. That mode of living which is founded upon a total harmlessness towards all creatures or (in case of actual necessity) upon a minimum of such harm, is the highest morality. I live according to that mode, O Jajali! This my house hath been built with wood and grass cut by other people's hands. Lac dye, the roots of Nymphaea lotus, filaments of the lotus, diverse kinds of good scents and many kinds of liquids, O regenerate Rishi, with the exception of wines, I purchase from other people's hand and sell without cheating. He, O Jajali, is said to know what morality or righteousness is, who is always the friend of all creatures and who is always engaged in the good of all creatures, in thought, word, and deed. I never solicit any one. I never quarrel with any one, I never cherish aversion for any one. I never cherish desire for anything. I cast equal eyes upon all things and all creatures. Behold, O Jajali, this is my vow! My scales are perfectly even, O Jajali, with respect to all creatures. I neither praise nor blame the acts of others, viewing this variety in the world, O foremost of Brahmanas, to be like the variety observable in the sky. Know, O Jajali, that I cast equal eye upon all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “धीमंत तुलाधारनु हीगॆ हेळलु जपिगळल्लि श्रेष्ठ धीमान जाजलियु ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स तदा तेन तुलाधारेण धीमता।  
@@ -66,6 +76,11 @@ _भीष्मजी कहते हैं—_ राजन्! उस सम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“वाणिज! महामते! सर्व रसगळन्नू, गंधगळन्नू, वनस्पतिगळन्नू, औषधिगळन्नू, कंद-मूल-फलगळन्नू विक्रयिसुत्तिरुव निनगॆ धर्मदल्लिये निष्ठवागिरुव बुद्धियु ऎल्लिंद बंदितु? नीनु ई ज्ञानवन्नु हेगॆ पडॆदुकॊंडॆ? ई विषयदल्लि ऎल्लवन्नू संपूर्णवागि ननगॆ हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -112,6 +127,11 @@ _जाजलि बोले—_ वैश्यपुत्र! तुम त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! यशस्वी ब्राह्मणनु हीगॆ हेळलु धर्मार्थ तत्त्वगळन्नु तिळिदिद्द वैश्य ज्ञानतृप्त तुलाधारनु कष्ट तपस्सन्नु तपिसिद्द जाजलिगॆ धर्मसूक्ष्मगळन्नु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तुलाधारो ब्राह्मणेन यशस्विना ।  
@@ -137,6 +157,11 @@ _भीष्मजी कहते हैं—_ राजन्! यशस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“जाजले! सर्वभूतगळिगू हितकरवागिरुव मत्तु ऎल्लरॊडनॆयू मैत्रीभाववन्नुंटुमाडुव याव धर्मवन्नु जनरु पुरातनवॆंदु तिळिदिरुवरो अंतह सनातन धर्मवन्नु रहस्यगळॊंदिगॆ नानु तिळिदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदाहं जाजले धर्मं सरहस्यं सनातनम्।  
@@ -157,6 +182,11 @@ _तुलाधार बोले—_ जाजले! जो समस्त 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जाजले! याव रीतिय जीवन निर्वहणॆयिंद यावुदक्कू द्रोहवागुवुदिल्लवो अथवा अत्यल्प द्रोहवागुवुदो अंतह जीवनवृत्तियन्नु अनुसरिसुवुदे परम धर्मवु. अदे धर्मदिंद जीविसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्रोहेणैव भूतानामल्पद्रोहेण वा पुनः।  
@@ -176,6 +206,15 @@ _तुलाधार बोले—_ जाजले! जो समस्त 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विप्रर्षे! कट्टिगॆ मत्तु हुल्लिनिंद ई मनॆयन्नु कट्टिकॊंडिद्देनॆ. अरगु, पद्मक[^bmr_12_254_254_1], तुंग[^bmr_12_254_254_2], गंध मत्तु मद्यवन्नु बिट्टु विविध रस-गंधगळन्नु खरीदिसि मोस-वंचनॆगळिल्लदे मारि जीविसुत्तिद्देनॆ.
+
+[^bmr_12_254_254_1]: ऒंदु मूलिकॆ.
+
+[^bmr_12_254_254_2]: सुरहॊन्नेमरद तॊगटॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +262,15 @@ _तुलाधार बोले—_ जाजले! जो समस्त 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जाजले! यारु नित्यवू ऎल्लरॊडनॆयू कर्म, मनस्सु मत्तु मातुगळल्लि सुहृदयनागिरुवनो मत्तु सर्वर हितदल्लि निरतनागिरुवनो अवने धर्मवन्नु तिळिदिरुत्तानॆ.
+
+विप्रर्षे! आकाशदल्लि चित्रितवागिरुव लोकवन्नु हेगो हागॆ नानु परर कर्मगळन्नु प्रशंसिसुवुदू इल्ल अथवा निंदिसुवुदू इल्ल[^bmr_12_254_254_3].
+
+[^bmr_12_254_254_3]: आकाशदल्लिरुव विचित्रतरवाद ग्रह-नक्षत्रगळंतॆ लोकदल्लि नडॆयुव विचित्रतर संगतिगळन्नु नोडुत्ता इरुव नानु इतररु माडिद कार्यगळन्नु प्रशंसॆमाडुवुदू इल्ल. निंदिसुवुदू इल्ल. आकाशदंतॆ निर्लिप्तनागिरुत्तेनॆ (भारतदर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषां यः सुहृन्नित्यं सर्वेषां च हिते रतः।  
@@ -247,6 +295,13 @@ _तुलाधार बोले—_ जाजले! जो समस्त 
 <details><summary>Ganguli</summary>
 
 O foremost of intelligent men, I see no difference between a clod of earth a piece of stone, and a lump of gold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जाजले! यारन्नू नानु तृप्तिपडिसलु प्रयत्निसुवुदिल्ल अथवा अतृप्तिगॊळिसलू प्रयत्निसुवुदिल्ल. यारन्नु द्वेषिसुवुदू इल्ल. कामिसुवुदू इल्ल. सर्वभूतगळल्लि समनागिद्देनॆ. नन्न ई व्रतवन्नु नोडु.
+
+जाजले! इष्ट-अनिष्टगळिंद विमुक्तनागि, प्रीति-रागगळन्नु बहिष्करिसि नन्न तक्कडियु सर्वभूतगळ विषयदल्लियू समवागि निंतिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -301,6 +356,11 @@ O foremost of intelligent men, I see no difference between a clod of earth a pie
 As the blind, the deaf, and they that are destitute of reason, are perfectly consoled for the loss of their senses, after the same manner am I consoled, by their example (for the enjoyments I abstain from).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जाजले! मतिवंतरल्लि श्रेष्ठ! हीगॆ नीनु नन्नन्नु सर्वप्राणिगळल्लियू समभावविरुववनॆंदू मत्तु मण्णुहंटॆ मत्तु चिन्नगळन्नु समनागि भाविसिरुववनॆंदू तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति मां त्वं विजानीहि सर्वलोकस्य जाजले।  
@@ -320,6 +380,13 @@ As the blind, the deaf, and they that are destitute of reason, are perfectly con
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळिंद मुच्चल्पट्ट इंद्रियगळिंद कूडि हेगॆ कुरुड, किवुड अथवा हुच्चु मनुष्यरु सदा केवल उसिराटवुळ्ळवरागिरुत्तारो हागॆ लोकवन्नु नोडुव ननगू अदे उपमानवन्नु कॊडबहुदु[^bmr_12_254_254_4].
+
+[^bmr_12_254_254_4]: नानु नोडुत्तिरुववनंतॆ कंडरू हुट्टु कुरुडनंतॆ यारन्नू नोडुत्तिरुवुदिल्ल. इन्नॊब्बरु हेळुवुदन्नु केळुववनंतॆ कंडरू हुट्टु किवुडनंतॆ यार मातन्नू केळुत्तिरुवुदिल्ल. हुच्चनंतॆ यावागलू आध्यात्मदल्लिये आसक्तनागिरुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -346,6 +413,11 @@ As the blind, the deaf, and they that are destitute of reason, are perfectly con
 As they that are overtaken by decrepitude, they that are afflicted by disease, and they that are weakened and emaciated, have no relish for enjoyments of any kind, after the same manner have I ceased to feel any relish for wealth or pleasure or enjoyments. When a person fears nothing and himself is not feared, when he cherishes no desire and hath no aversion for anything, he is then said to attain to Brahma. When a person does not conduct himself sinfully towards any creature in thought, word, or deed, then is he said to attain to Brahma. There is no past, no future. There is no morality or righteousness. He who is not an object of fear with any creature succeeds in attaining to a state in which there is no fear. On the other hand, that person who for harshness of speech and severity of temper, is a source of trouble unto all creatures even as death itself, certainly attains to a state which abounds with fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृद्धरिगॆ, रोगिगळिगॆ मत्तु दुर्बलरिगॆ हेगॆ विषयभोगगळल्लि आसक्तिये इरुवुदिल्लवो हागॆ ननगू अर्थ-काम भोगगळल्लिन आसक्तिये हॊरटुहोगिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा वृद्धातुरकृशा निःस्पृहा विषयान् प्रति।  
@@ -365,6 +437,11 @@ As they that are overtaken by decrepitude, they that are afflicted by disease, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यावाग बेरॆयवरिगॆ भयपडुवुदिल्लवो, यावाग बेरॆयवरिगॆ भयवन्नुंटुमाडुवुदिल्लवो, मत्तु यावाग यावुदन्नू इच्छिसुवुदिल्लवो अथवा द्वेषिसुवुदिल्लवो आग द्विजनु सिद्धियन्नु हॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +463,11 @@ As they that are overtaken by decrepitude, they that are afflicted by disease, a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यावाग काया-वाचा-मनसा सर्वभूतगळल्लियू पापभावनॆयन्नु इट्टुकॊळ्ळुवुदिल्लवो आग मनुष्यनिगॆ ब्रह्मभाववु उंटागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा न कुरुते भावं सर्वभूतेषु पापकम्।  
@@ -405,6 +487,13 @@ As they that are overtaken by decrepitude, they that are afflicted by disease, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारिगॆ भूत, भविष्य मत्तु धर्मगळ्यावुवू इल्लवो[^bmr_12_254_254_5] मत्तु यारु सर्वभूतगळिगू अभयवन्नु नीडुत्तानो अवनु निर्भय पदवन्नु हॊंदुत्तानॆ.
+
+[^bmr_12_254_254_5]: यारु ज्ञानदिंद तन्न संचित, आगम मत्तु प्रारब्ध कर्मगळन्नु सुट्टुहाकिरुवनो अवनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -433,6 +522,11 @@ I follow the practices of high-souled and benevolent men of advanced years who w
 The eternal practices (laid down in the Vedas) are entirely given up by one who suffers himself to be stupefied by some errors that he may have noticed in the conduct of those that are admittedly good and wise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारन्नु नोडि सर्व लोकवू मृत्युविन मुखवन्नु नोडिदंतॆ भयपडुवुदो अंथह कठोरमातन्नाडुव मत्तु कठिण शिक्षॆगळन्नु विधिसुववनु महाभयवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मादुद्विजते लोकः सर्वो मृत्युमुखादिव।  
@@ -459,6 +553,11 @@ The eternal practices (laid down in the Vedas) are entirely given up by one who 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रपौत्ररन्नु पडॆदिरुव, यारिगू हिंसॆयागदंतॆ नडॆदुकॊळ्ळुव महात्म वृद्धरन्नु नावु अनुसरिसुत्तिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथावद् वर्तमानानां वृद्धानां पुत्रपौत्रिणाम्।  
@@ -484,6 +583,13 @@ The eternal practices (laid down in the Vedas) are entirely given up by one who 
 One, however, that is endued with learning, or one that has subdued one's senses, or one that is possessed of strength of mind, succeeds in attaining to Emancipation, guided by that very conduct.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मोहदिंद सदाचार युक्तवाद शाश्वत धर्मवु नाशवागुत्तिदॆ. अदरिंदागि विद्वांसरू, तपस्विगळू, बलशालिगळू विमोहितरागुत्तारॆ. [^bmr_12_254_254_6]
+
+[^bmr_12_254_254_6]: धर्मस्त्वनाचारेण ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रणष्टः शाश्वतो धर्मस्त्वनाचारेण मोहितः।  
@@ -507,6 +613,11 @@ One, however, that is endued with learning, or one that has subdued one's senses
 <details><summary>Ganguli</summary>
 
 That wise man who, having restrained his senses, practiseth, with a heart cleansed from all desire of injuring others, the conduct that is followed by those called good, is sure, O Jajali, to acquire the merit of righteousness (and Emancipation which is its fruits). In this world, as in a river, a piece of wood that is being borne away by the current as it pleases, is seen to come into contact (for some time) with another piece that is being similarly borne away.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जाजले! जितेंद्रियनागिद्दुकॊंडु तन्न मनस्सिनल्लियू इतररिगॆ द्रोहवन्नॆणिसदे साधुपुरुषर सदाचारगळन्ने अनुसरिसुव प्राज्ञनु बेगने धर्मवन्नु पडॆदुकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -544,6 +655,11 @@ There, on the current, other pieces of wood that had been joined together, are s
 This practice of universal harmlessness hath arisen even thus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नदियल्लि ताने तानागि तेलिबरुत्तिरुव कट्टिगॆयु ताने तानागि तेलिबरुत्तिरुव इन्नॊंदु कट्टिगॆयॊडनॆ हेगॆ सेरिकॊळ्ळुत्तदॆयो, मत्तु हागॆ आ ऎरडू कट्टिगॆगळु तेलिहोगुत्तिरुवाग अवुगळॊंदिगॆ नदियल्लि तेलिकॊंडु बरुत्तिरुव इन्नू हलवारु कट्टिगॆगळु हेगॆ सेरिकॊळ्ळुत्तवॆयो, मत्तु हागॆये अवुगळॊंदिगॆ हुल्लु, कट्टिगॆ, बॆरणिय चूरुगळु हेगॆ सेरिकॊळ्ळुत्तवॆयो हागॆ संसारदल्लि परस्पर संयोग-वियोगगळु याव पूर्वयोजित क्रमवू इल्लदे आगुत्तले इरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नद्यां चेह यथा काष्ठमुह्यमानं यदृच्छया।  
@@ -579,6 +695,11 @@ This practice of universal harmlessness hath arisen even thus.
 One may follow it by every means in one's power. He who has followers and he who has wealth may seek to adopt it. It is sure to lead also to prosperity and heaven. Inconsequence of their ability to dispel the fears of others, men possessed of wealth and followers are regarded as foremost by the learned. They that are for ordinary happiness practise this duty of universal harmlessness for the sake of fame; while they that are truly skilled, practise the same for the sake of attaining to Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुने! यार कारणदिंद याव प्राणियू ऎंदू भयपडुवुदिल्लवो अवनिगॆ सर्वभूतगळिंदलू अभयवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मान्नोद्विजते भूतं जातु किंचित् कथंचन।  
@@ -603,6 +724,11 @@ One may follow it by every means in one's power. He who has followers and he who
 <details><summary>Ganguli</summary>
 
 Whatever fruits one enjoys by penances, by sacrifices, by practising liberality, by speaking the truth, and by paying court to wisdom, may all be had by practising the duty of harmlessness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विद्वान्! नदिय तीरक्कॆ बंदु कूगिकॊळ्ळुव तोळक्कॆ नदियल्लिरुव जलचरप्राणिगळु हेगॆ भयपडुववो हागॆ कठोरस्वभावदवन कारणदिंद सर्वलोकवू उद्वेगगॊळ्ळुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -631,6 +757,11 @@ Whatever fruits one enjoys by penances, by sacrifices, by practising liberality,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई अभयाचरवन्नु पालिसुववनु सहायकरिंद कूडिदवनागुत्तानॆ. द्रव्यवंतनागुत्तानॆ. सौभाग्यशालियागुत्तानॆ मत्तु श्रेष्ठनॆनिसिकॊळ्ळुत्तानॆ. अवनन्ने विद्वांसरु शास्त्रगळल्लि श्रेष्ठनॆंदु करॆयुत्तारॆ. ज्ञानपटुगळु पूर्णरूपद परब्रह्मद प्राप्तिगागिये अभयदानव्रतवन्नु परिपालिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -682,6 +813,11 @@ That person who gives unto all creatures the assurance of harmlessness obtains t
 There is no duty superior to the duty of abstention from injuring other creatures. He of whom, O great ascetic, no creature is frightened in the least, obtains for himself fearlessness of all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपस्सु, यज्ञ, दान मत्तु ज्ञानोपदेशगळ मूलक मनुष्यनु इल्लि याव फलगळन्नु हॊंदुत्तानो आ ऎल्ल फलगळन्नू अभयदानदिंदले पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपोभिर्यज्ञदानैश्च वाक्यैः प्रज्ञाश्रितैस्तथा ।  
@@ -701,6 +837,11 @@ There is no duty superior to the duty of abstention from injuring other creature
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि यारु सर्वभूतगळिगू अभयवॆंब दक्षिणॆयन्नु नीडुत्तानो अवनु सर्वयज्ञगळन्नु माडिद पुण्यवन्नु पडॆदुकॊळ्ळुत्तानॆ मत्तु इतररिंद अभयदक्षिणॆयन्नु पडॆदुकॊळ्ळुत्तानॆ. प्राणिगळिगॆ हिंसॆयन्नु माडदे इरुवुदक्किंत हॆच्चिन धर्मवु बेरॆ यावुदू इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -726,6 +867,11 @@ There is no duty superior to the duty of abstention from injuring other creature
 <details><summary>Ganguli</summary>
 
 He of whom everybody is frightened as one is of a snake ensconced within one's (sleeping) chamber, never acquires any merit in this world or in the next.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महामुने! यारु यारिगू याव कालदल्लियू यावुदे रीतिय उद्वेगगळन्नु उंटुमाडुवुदिल्लवो अवनु सर्वभूतगळिंदलू अभयवन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -754,6 +900,11 @@ He of whom everybody is frightened as one is of a snake ensconced within one's (
 The very gods, in their search after it, become stupefied in the track of that person who transcends all states, the person, viz., who constitutes himself the soul of all creatures and who looketh upon all creatures as identical with his own self.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनॆगॆ हॊक्किरुव सर्पदिंद हेगो हागॆ यारिंद ई लोकवु उद्विग्नगॊळ्ळुवुदो अवनु ई लोकदल्लि मत्तु परलोकदल्लि कूड धर्मवन्नु हॊंदुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मादुद्विजते लोकः सर्पाद् वेश्मगतादिव।  
@@ -777,6 +928,11 @@ The very gods, in their search after it, become stupefied in the track of that p
 <details><summary>Ganguli</summary>
 
 Of all gifts, the assurance of harmlessness to all creatures is the highest (in point of merit).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लवक्कू आत्मनागिरुव, ऎल्लवन्नू चॆन्नागि नोडिकॊळ्ळुत्तिरुव परमात्मन पदवन्नु हॊंदुवाग आ पदवन्नु बयसुव देवतॆगळू मोहगॊळ्ळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -804,6 +960,11 @@ Of all gifts, the assurance of harmlessness to all creatures is the highest (in 
 I tell thee truly, believe me, O Jajali! One who betakes himself to acts at first wins prosperity, but then (upon the exhaustion of his merit) he once more encounters adversity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जाजले! प्राणिगळिगॆ अभयदानमाडुवुदु ऎल्ल दानक्किंतलू उत्तमवॆंदु हेळुत्तारॆ. ई सत्यवन्नु नानु निनगॆ हेळुत्तिद्देनॆ. इदरल्लि श्रद्धॆयन्निडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानं भूताभयस्याहुः सर्वदानेभ्य उत्तमम्।  
@@ -827,6 +988,11 @@ I tell thee truly, believe me, O Jajali! One who betakes himself to acts at firs
 <details><summary>Ganguli</summary>
 
 Beholding the destruction of (the merits of) acts, the wise do not applaud acts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरे सुभगरागि पुनः दुर्भगरागुवरु. आदुदरिंद कर्मफलगळु क्रमेण नष्टवागुवुदन्नु नोडि विद्वांसरु काम्य कर्मगळन्नु जुगुप्सॆयिंद नोडुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -854,6 +1020,11 @@ Beholding the destruction of (the merits of) acts, the wise do not applaud acts.
 There is no duty, O Jajali, that is not prompted by some motive (of happiness).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जाजले! धर्मवु सूक्ष्मवागिद्दरू अदु निष्प्रयोजकवादुदल्ल. इरुववुगळ मंगळक्कागिये धर्मद कुरितु हेळलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकारणो हि नैवास्ति धर्मः सूक्ष्मो हि जाजले।  
@@ -877,6 +1048,11 @@ There is no duty, O Jajali, that is not prompted by some motive (of happiness).
 <details><summary>Ganguli</summary>
 
 Duty, however, is very subtile.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूक्ष्मत्वदिंदागि अनेकरिगॆ धर्मवन्नु तिळिदुकॊळ्ळलु साध्यविल्ल. अनेक रीतियल्लि अदु अडगिकॊंडिरुत्तदॆ. अन्यर आचारदिंदले अदन्नु तिळिदुकॊळ्ळबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -906,6 +1082,11 @@ Duty, however, is very subtile.
 Duties have been laid down in the Vedas for the sake of both Brahma and heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु होरिगळ बीजगळन्नु ऒडॆयुत्तारॆ. मूगिन हॊळ्ळॆगळन्नु ऒडॆदु मूगुदारवन्नु हाकुत्तारॆ. गाडिगळिगॆ कट्टि अदर मेलॆ भारवन्नु हॊरिसुत्तारॆ. नेगिलिगॆ कट्टि हूळुत्तारॆ. हॊडॆदु नियंत्रिसुत्तारॆ. कॆलवरु प्राणिगळन्नु कॊंदु तिन्नुत्तारॆ. मनुष्यरु मनुष्यरन्ने गुलामरन्नागिरिसिकॊंडु भोगिसुत्तारॆ. अवरन्नु नीनु एकॆ निंदिसुवुदिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये च च्छिन्दन्ति वृषणान् ये च भिन्दन्ति नस्तकान्।  
@@ -931,6 +1112,11 @@ Duties have been laid down in the Vedas for the sake of both Brahma and heaven.
 <details><summary>Ganguli</summary>
 
 The subject of duties hath many secrets and mysteries.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंसॆ मत्तु बंधनगळिंद तमगागुव दुःखवन्नु तिळिदुकॊंडिद्दरू हगलु-रात्रि इतररन्नु हिंसॆगॊळिसि बंधनदल्लिट्टु दुडिमॆमाडिसिकॊळ्ळुववरन्नु नीनेकॆ निंदिसुत्तिल्ल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -959,6 +1145,11 @@ The subject of duties hath many secrets and mysteries.
 It is so subtile that it is not easy to understand it fully. Amongst diverse conflicting ordinances, some succeed in comprehending duty by observing the acts of the good. Why dost thou not consume them that emasculate bulls and bore their noses and cause them to bear heavy burthens and bind them and put them under diverse kinds of restraint, and that eat the flesh of living creatures after slaying them? Men are seen to own men as slaves, and by beating, by binding, and by otherwise subjecting them to restraints, cause them to labour day and night. These people are not ignorant of the pain that results from beating and fastening in chains.
 
 In every creature that is endued with the five senses live all the deities. Surya, Chandramas, the god of wind, Brahman, Prana, Kratu, and Yama (these dwell in living creatures), There are men that live by trafficking in living creatures! When they earn a living by such a sinful course, what scruples need they feel in selling dead carcases? The goat is Agni.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल प्राणिगळ पंचेंद्रियगळल्लि आदित्य, चंद्र, वायु, ब्रह्म, प्राण, यज्ञ मत्तु यमराज – ई देवतॆगळु वासिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -993,6 +1184,13 @@ In every creature that is endued with the five senses live all the deities. Sury
 The sheep is Varuna. The horse is Surya. Earth is the deity Virat. The cow and the calf are Soma. The man who sells these can never obtain success.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जीवितप्राणिगळन्नु मारि जीविसुववनिगॆ पापवुंटागुत्तदॆ इन्नु सत्त प्राणिगळन्नु मारि जीविसुववन कुरितु हेळुवुदेनिदॆ? ब्रह्मन्! ऎण्णॆ, तुप्प, जेनुतुप्प मत्तु औषधिगळन्नु विक्रयिसुवुदरिंद याव हानियिदॆ? [^bmr_12_254_254_7]
+
+[^bmr_12_254_254_7]: भारत दर्शनदल्लि इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: अजोऽग्निर्वरुणो मेषः सूर्योऽश्चः पृथिवी विराट्।   धेनुर्वत्सश्च सोमो वै विक्रीयैतन्न सिध्यति।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजोऽग्निर्वरुणो मेषः सूर्योऽश्वः पृथिवी विराट् ॥ ४१ ॥  
@@ -1025,6 +1223,11 @@ The sheep is Varuna. The horse is Surya. Earth is the deity Virat. The cow and t
 <details><summary>Ganguli</summary>
 
 But what fault can attach to the sale of oil, or of Ghrita, or honey, or drugs, O regenerate one?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सॊळ्ळॆ-काडुनॊणगळु इल्लदिरुव देशगळल्लि सुखदिंद बॆळॆद हसुविन करुगळन्नु  - अवुगळिगॆ तायियु प्रियळादवळॆंदु तिळिदू - क्रूरि जनरु आक्रमिसि ऎळॆदुकॊंडु सॊळ्ळॆ-काडुनॊणगळु इरुव प्रदेशगळिगॆ ऒय्युत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1065,6 +1268,11 @@ But what fault can attach to the sale of oil, or of Ghrita, or honey, or drugs, 
 There are many animals that grow up in ease and comfort in places free from gnats and biting insects. Knowing that they are loved dearly by their mothers, men persecute them in diverse ways, and lead them into miry spots abounding with biting insects. Many draft animals are oppressed with heavy burthens. Others, again, are made to languish in consequence of treatment not sanctioned by the scriptures. I think that such acts of injury done to animals are in no way distinguished from foeticide. People regard the profession of agriculture to be sinless. That profession, however, is certainly fraught with cruelty. The iron-faced plough wounds the soil and many creatures that live in the soil.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवुगळन्नु नीति-नियमगळल्लिद गाडिगळिगॆ अथवा नेगिलुगळिगॆ कट्टि बहळवागि पीडिसुत्तारॆ. हीगॆ अति भारवन्नु हॊरुव होरिगळु बहळ बेग विनाशहॊंदुत्तवॆ. इंथह कर्मक्किंत भ्रूणहत्यॆयू हॆच्चु पापद्दु ऎंदु ननगनिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मन्ये भ्रूणहत्यापि विशिष्टा तेन कर्मणा।  
@@ -1092,6 +1300,11 @@ Cast thy eyes, O Jajali, on those bullocks yoked to the plough. Kine are called 
 In days of yore, many Rishis with restrained senses addressed Nahusha, saying, 'Thou hast, O king, slain a cow which is declared in the scriptures to be like unto one's mother. Thou hast also slain a bull, which is declared to be like unto the Creator himself. Thou hast perpetrated an evil act, O Nahusha, and we have been exceedingly pained at it.' For cleansing Nahusha, however, they divided that sin into a hundred and one parts and converting the fragments into diseases cast them among all creatures. Thus, O Jajali, did those highly-blessed Rishis cast that sin on all living creatures, and addressing Nahusha who had been guilty of foeticide, said, 'We shall not be able to pour libations in thy sacrifice.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु कृषिमाडुवुदे ऒळ्ळॆयदु ऎंदु अभिप्रायपडुत्तारॆ. आदरॆ आ वृत्तियू दारुणवादद्दे. कब्बिणद मॊनचाद नेगिलु भूमियन्नु पीडिसुवुदल्लदे भूमियॊळगिरुव हुळु-हुप्पटॆगळन्नू कॊल्लुत्तदॆ. इन्नु अदक्कॆ कट्टिद ऎत्तुगळ पाडेनो!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूमिं भूमिशयांश्चैव हन्ति काष्ठमयोमुखम्।  
@@ -1115,6 +1328,11 @@ In days of yore, many Rishis with restrained senses addressed Nahusha, saying, '
 <details><summary>Ganguli</summary>
 
 Thus said those high-souled Rishis and Yatis conversant with the truths of all things, having ascertained by their ascetic power that king Nahusha had not been intentionally guilty of that sin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“अघ्न्या” अर्थात् कॊल्लल्पडतक्कवुगळल्ल ऎंब हॆसरू गोविगळिरुवाग इवुगळन्नु यारु ताने कॊल्लबहुदु? हसुवन्नागली ऎत्तन्नागली कॊल्लुववरु महा अशुभकर पापवन्ने माडिदवरागित्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1148,6 +1366,13 @@ These, O Jajali, are some of the wicked and dreadful practices that are current 
 The wise applauded such a course of conduct as consistent with duty or religion. Even this course of conduct, which is consistent with reasons, is followed by Yatis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु मत्तु यतिगळु नहुषनिगॆ इदन्नु हेळिद्दरु: “नीनु तायियाद गोवन्नू प्रजापतियाद ऎत्तन्नू कॊंदिरुवॆ. नहुष! इदरिंदागि नीनु माडबारद पापकार्यवन्नु माडिरुवॆ. कुत्सितवाद ई निन्न कर्मदिंद नावु भयपट्टिद्देवॆ.”
+
+जाजले! आ महाभाग ऋषिगळु नंतर अवन पापवन्नु नूराऒंदु रोगगळन्नागि परिवर्तिसि ऎल्ल प्राणिगळ मेलू हाकिबिट्टरु. नहुषनन्नु भ्रूणहतॆयन्नु माडिदवनॆंदु निंदिसि “नीनु माडुव यज्ञगळल्लि नावु हविस्सन्नु हाकुवुदिल्ल” ऎंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषयो यतयो ह्येतन्नहुषे प्रत्यवेदयन्।  
@@ -1171,6 +1396,11 @@ The wise applauded such a course of conduct as consistent with duty or religion.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि आ महात्म तत्त्वार्थदर्शि ऋषिगळू यतिगळू आ कृत्यवु अवनिंद अज्ञानद कारणदिंद नडॆदु होयितॆंदु तिळिदु शांतरादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1197,6 +1427,11 @@ The wise applauded such a course of conduct as consistent with duty or religion.
 The righteous always observe it with eyes possessed of improved vision.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जाजले! इंतह अमंगळकर घोर आचारगळु इल्लि नडॆयुत्तिद्दरू निन्न निपुण बुद्धियु इवुगळन्नु अर्थमाडिकॊळ्ळुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईदृशानशिवान् घोरानाचारानिह जाजले ।  
@@ -1218,6 +1453,11 @@ The righteous always observe it with eyes possessed of improved vision.'"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जाजले! सकारणवागि धर्मवन्नु तिळिदुकॊळ्ळबेकु. लोकवु आचरिसुत्तदॆ ऎंदु आचरिसलु होगबारदु. नन्न कुरितु केळु. नन्नन्नु हिंसिसुववनु मत्तु स्तुतिसुववनु इब्बरू ननगॆ समानरे सरि. अवरल्लि हिंसिसुववनु अप्रियनॆंदू मत्तु प्रशंसिसुववनु प्रियनॆंदू भाविसुवुदिल्ल. इंतह समदृष्टियन्ने विद्वांसरु धर्म ऎंदु प्रशंसिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1249,6 +1489,11 @@ The righteous always observe it with eyes possessed of improved vision.'"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विवेचना संपन्नवाद ई समत्वनैपुण्यदिंद कूडिद ई धर्मवु यतिगळिगू मत्तु धर्मशीलरिगू हिडिसुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपपत्त्या हि सम्पन्नो यतिभिश्चैव सेव्यते।  
@@ -1258,6 +1503,11 @@ The righteous always observe it with eyes possessed of improved vision.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यही युक्तिसंगत है, यति भी इसीका सेवन करते हैं तथा धर्मात्मा मनुष्य अच्छी तरह विचारकर सदा इसी धर्मका अनुष्ठान करते हैं॥५५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि तुलाभारजाजलिसंवाद ऎन्नुव इन्नूराऐवत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

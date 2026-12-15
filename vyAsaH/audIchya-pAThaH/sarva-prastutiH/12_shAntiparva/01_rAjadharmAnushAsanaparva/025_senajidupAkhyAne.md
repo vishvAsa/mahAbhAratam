@@ -14,6 +14,11 @@ title_full = "025 सेनजित्\u200cके उपदेशयुक्�
 
 सेनजित्‌के उपदेशयुक्त उद्गारोंका उल्लेख करके व्यासजीका युधिष्ठिरको समझाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सेनजितुविन उपदेशयुक्त उद्गारगळन्नु उल्लेखिसि व्यासनु युधिष्ठिरनिगॆ तिळिय हेळिदुदु (1-36).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ Vaisampayana said, "Hearing the words of the Island-born Rishi and seeing Dhanan
 Vaisampayana continued, "Thus addressed, the virtuous Vyasa that foremost of all persons conversant with Yoga, possessed of great wisdom and intimately acquainted with the Vedas, said unto Yudhisthira (the following words).
 
 "Vyasa said, 'No man can acquire anything by his own acts or by sacrifices and worship.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “धनंजयनु कुपितनागिरलु, द्वैपायनन मातन्नु केळि कौंतेय युधिष्ठिरनु व्यासनन्नु उद्देशिसि ई मातुगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“भूमिय ई राज्यवू नानाविधद भोगगळू इंदु नन्न मनस्सिगॆ संतोषवन्नुंटुमाडुत्तिल्ल. शोकवे नन्नन्नु हिंडुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न पार्थिवमिदं राज्यं न भोगाश्च पृथग्विधाः।  
@@ -98,6 +113,11 @@ _युधिष्ठिर बोले—_ मुने! यह भूतल�
 <details><summary>Ganguli</summary>
 
 No man can give anything to a fellow man.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मुने! वीरपतिगळिंदलू, पुत्ररिंदलू विहीनराद स्त्रीयर विलापगळिंद नन्न मनस्सिगॆ शांतिये दॊरॆयदंतागिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -130,6 +150,11 @@ No man can give anything to a fellow man.
 Man acquires everything through Time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु योगज्ञानिगळल्लि श्रेष्ठ धर्मज्ञ वेदपारग व्यासनु महाप्राज्ञ युधिष्ठिरनिगॆ इंतॆंदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः प्रत्युवाचेदं व्यासो योगविदां वरः।  
@@ -160,6 +185,11 @@ Man acquires everything through Time.
 <details><summary>Ganguli</summary>
 
 The Supreme Ordainer has made the course of Time the means of acquisition.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कर्ममाडुवुदरिंदागली चिंतिसुत्तिरुवुदरिंदागली बेकागिरुवुदु सिगुवुदिल्ल. मनुष्यनिगॆ बेकादुदन्नु कॊडुववरू यारू इल्ल. पर्याययोगदिंद विधात्रनु विहिसिदुदॆल्लवन्नू मनुष्यनु काल बंदाग पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -198,6 +228,11 @@ _व्यासजी बोले—_ राजन्! न तो कोई �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बुद्धियिंदागली, शास्त्राध्ययनदिंदागली मनुष्यनु योगविरद कालदल्लि विशेष फलवन्नु हॊंदलु साध्यविल्ल. कालवु ऒदगिबंदितॆंदरॆ मूर्खनू यथेच्छ ऐश्वर्यवन्नु पडॆदुकॊळ्ळुत्तानॆ. एकॆंदरॆ कार्यफलगळल्लि कालवे विशेषपात्रवन्नु वहिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न बुद्धिशास्त्राध्ययनेन शक्यं  
@@ -232,6 +267,11 @@ _व्यासजी बोले—_ राजन्! न तो कोई �
 By mere intelligence or study of the scriptures, men, if Time be unfavourable, cannot acquire any earthly possession. Sometimes an ignorant fool may succeed in winning wealth. Time is the efficacious means for the accomplishment of all acts. During times of adversity, neither science, nor incantations, nor drugs, yield any fruits.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+योगविल्लदिरुवाग शिल्पवागली, मंत्रगळागली, औषधिगळागली फलवन्नीयुवुदिल्ल. आदरॆ इवे उत्तम योगविरुवाग कालद प्रेरणॆयिंद सिद्धियुंटागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाभूतिकालेषु फलं ददन्ति  
@@ -261,6 +301,11 @@ By mere intelligence or study of the scriptures, men, if Time be unfavourable, c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कालक्कॆ सरियागिये भिरुगाळियु बीसुत्तदॆ. कालक्कॆ तक्कंतॆये मोडगळु मळॆयन्नु सुरिसुत्तवॆ. कालक्कॆ सरियागिये पद्मगळु अरळुत्तवॆ. कालक्कॆ तक्कंतॆये अरण्यद वृक्षगळु चिगुरि हुलुसागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालेन शीघ्राः प्रवहन्ति वाताः  
@@ -288,6 +333,11 @@ By mere intelligence or study of the scriptures, men, if Time be unfavourable, c
 <details><summary>Ganguli</summary>
 
 In times, however, of prosperity, those very things, properly applied, become efficacious and bear success.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कालानुगुणवागि रात्रिगळु कप्पागियू बॆळदिंगळागियू इरुत्तवॆ. कालक्कॆ तक्कंतॆये चंद्रनु परिपूर्णबिंबनागुत्तानॆ. अकालदल्लि वृक्षगळु पुष्प-फलगळन्नु पडॆयुवुदिल्ल. अकालदल्लि नदिगळु पूर्णवेगदल्लि हरियुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -319,6 +369,11 @@ In times, however, of prosperity, those very things, properly applied, become ef
 By Time the winds blow violently: by Time the clouds become rain-charged; by Time tanks become adorned with lotuses of different kinds; by Time trees in the forest become decked with flowers. By Time nights become dark or lighted. By Time the Moon becomes full. If the Time for it does not come, trees do not bear flowers and fruits. If the Time for it does not come, the currents of rivers do not become fierce.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पक्षिगळागली, सर्पगळागली, मृगगळागली, आनॆगळागली, पर्वतगळल्लि वासिसुव महामृगगळागली अवुगळ कालवु बारदे मदिसुवुदिल्ल. स्त्रीयरु तम्म कालवु बरदे गर्भवन्नु धरिसुवुदिल्ल. अकालदल्लि छळि, सॆखॆ मत्तु मळॆगळागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाकालमत्ताः खगपन्नगाश्च  
@@ -346,6 +401,11 @@ By Time the winds blow violently: by Time the clouds become rain-charged; by Tim
 <details><summary>Ganguli</summary>
 
 Birds and snakes and deer and elephants and other animals never become excited when the Time for it does not come. If the Time for it does not come, women do not conceive. It is with Time that winter, and summer, and the rainy season come.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+काल बारदे शिशुवु हुट्टुवुदिल्ल. काल बारदे अदु मातनाडुवुदू इल्ल. कालबारदे अदु यौवनवन्नु हॊंदुवुदिल्ल. हागॆये कालबारदे अदु सायुवुदू इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -377,6 +437,11 @@ Birds and snakes and deer and elephants and other animals never become excited w
 If the Time for it does not come, no one is born and no one dies. If the Time does not come, the infant does not acquire power of speech.
 
 If the Time does not come, one does not acquire youth. It is with Time that the seed sown puts forth its sprouts. If the Time does not come, the Sun does not appear above the horizon, nor, when the Time for it does not come, does he repair to the Asta hills. If the Time for it does not come, the Moon does not wax nor wane, nor the ocean, with its high billows, rise and ebb.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अकालदल्लि सूर्यनु उदयिसुवुदिल्ल मत्तु अकालदल्लि सूर्यनु अस्तंगतनू आगुवुदिल्ल. अकालदल्लि चंद्रनागली महा अलॆगळुळ्ळ समुद्रवागली वर्धिसुवुदिल्ल मत्तु क्षीणिसुवुदू इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -411,6 +476,11 @@ If the Time does not come, one does not acquire youth. It is with Time that the 
 In this connection is instanced the old story recited, O Yudhishthira, by king Senajit in grief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवागिरुव, दुःखार्तनागिद्द राजा सेनजितुवु हेळिद गीतॆयन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -435,6 +505,11 @@ In this connection is instanced the old story recited, O Yudhishthira, by king S
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“दुस्तरवागि तिरुगुत्तिरुव कालवु सर्वमनुष्यर मेलू प्रभावबीरुत्तदॆ. सर्वमानवरू कालवु परिपक्ववागि मरणहॊंदुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -464,6 +539,11 @@ In this connection is instanced the old story recited, O Yudhishthira, by king S
 <details><summary>Ganguli</summary>
 
 The irresistible course of Time affects all mortals. All earthly things, ripened by Time, suffer destruction. Some, O king, slay some men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! कॆलवु मनुष्यरु कॆलवरन्नु संहरिसुत्तारॆ. संहरिसिद अवरन्नू इन्नु कॆलवरु संहरिसुत्तारॆ. आदरॆ ऒब्बरु इन्नॊब्बरन्नु कॊंदरॆन्नुवुदु ऒंदु लौकिकवाद संज्ञॆयागिरुत्तदॆ. निजवागि नोडिदरॆ यारू कॊल्लुवुदिल्ल यारू कॊल्लल्पडुवुदू इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -502,6 +582,11 @@ The irresistible course of Time affects all mortals. All earthly things, ripened
 The slayers, again, are slain by others. This is the language of the world. Really, however, no one stays and no one is slain. Some one thinks men slay (their fellow-men). Another thinks men do not slay. The truth is that the birth and destruction of all creatures have been ordained to happen in consequence of their very nature.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॊल्लुत्तारॆ ऎंदु कॆलवरु अभिप्रायपट्टरॆ कॊल्लल्पडलिल्ल ऎंदु इतररु तिळिदुकॊळ्ळुत्तारॆ. स्वभावतः प्राणिगळ हुट्टु मत्तु मरण इवॆरडू विधिविहितवागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्तीति मन्यते कश्चिन्न हन्तीत्यपि चापरः।  
@@ -526,6 +611,11 @@ The slayers, again, are slain by others. This is the language of the world. Real
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धनवु नष्टवागली अथवा पत्नियागली, पुत्रनागली अथवा पितनागली मृतनागली “अय्यो कष्टवे!” ऎंदु योचिसि, शोकवन्नु कडिमॆमाडिकॊळ्ळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -561,6 +651,11 @@ The slayers, again, are slain by others. This is the language of the world. Real
 <details><summary>Ganguli</summary>
 
 Upon the loss of one's wealth or the death of one's wife or son or sire, one cries out, saying 'Alas, what grief!' and dwelling upon that sorrow always enhances it. Why do you, like a foolish person, indulge in grief? Why do you grieve for them that are subject to grief?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ नीनु एकॆ हीगॆ मूढनागि शोकवन्नु हॆच्चिसिकॊळ्ळुत्तिरुवॆ? दुःखपडुवुदरिंद दुःखवू मत्तु भयपडुवुदरिंद भयवू हॆच्चागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -599,6 +694,11 @@ Upon the loss of one's wealth or the death of one's wife or son or sire, one cri
 Behold, grief is increased by indulgence as fear is by yielding to. This body even is not mine. Nothing in this earth is mine. Or, the things of this earth belong as much to others as to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ननगॆ नानू मत्तु ई सर्व भूमियू हेगॆ नन्नदल्लवो हागॆ अन्यर देहगळू, राज्यगळू अवरद्दल्ल ऎंदु काणुववनु हीगॆ मोहपडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मापि चायं न मम सर्वापि पृथिवी मम।  
@@ -623,6 +723,11 @@ Behold, grief is increased by indulgence as fear is by yielding to. This body ev
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शोकपडुवुदक्कॆ सहस्रारु कारणगळू, हर्षिसुवुदक्कॆ नूरारु कारणगळू प्रतिदिन मूढनन्नु काडुत्तिरुत्तवॆ. आदरॆ पंडितनन्नल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -649,6 +754,11 @@ Behold, grief is increased by indulgence as fear is by yielding to. This body ev
 The wise, seeing, this, do not suffer themselves to be deluded.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ प्रिय-अप्रिय समयगळु मत्तु दुःख-सुखगळु जीविगॆ कालानुगुणवागि ऒंदर नंतर इन्नॊंदु तिरुगि तिरुगि बरुत्तले इरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतानि कालेन प्रियद्वेष्याणि भागशः।  
@@ -673,6 +783,11 @@ The wise, seeing, this, do not suffer themselves to be deluded.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जीविगळिगॆ दुःखविरुवुदे हॊरतु सुखवॆन्नुवुदु इल्ल. आदुदरिंदले अडिगडिगॆ दुःखवे आगुत्तिरुत्तदॆ. आसॆगळिंदले दुःखवु हुट्टुत्तदॆ. दुःखद विनाशवे सुख.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -704,6 +819,11 @@ The wise, seeing, this, do not suffer themselves to be deluded.
 There are thousands of causes for sorrow, and hundreds of causes for joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुखद नंतर दुःख मत्तु दुःखद नंतर सुख. दुःखवु यावागलू इरुवुदिल्ल मतु सुखवू यावागलू इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखस्यानन्तरं दुःखं दुःखस्यानन्तरं सुखम्।  
@@ -729,6 +849,11 @@ There are thousands of causes for sorrow, and hundreds of causes for joy.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ सुखद अंत्यवे दुःख मत्तु दुःखद अंत्यवे सुख. आदुदरिंद इवॆरडन्नू त्यजिसि इंदु शाश्वत सुखवन्नु बयसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -762,6 +887,11 @@ There are thousands of causes for sorrow, and hundreds of causes for joy.
 These every day affect the ignorant only, but not him that is wise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावकारणदिंद शोकवागली, तापवागली, दुःखवागली, आयासवागली उंटागुत्तदॆयो अदर मूलवन्ने, अदु शरीरद ऒंदु अंगवागिद्दरू, कित्तॊगॆयबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यन्निमित्तो भवेच्छोकस्तापो वा भृशदारुणः ॥ २५ ॥  
@@ -792,6 +922,11 @@ These every day affect the ignorant only, but not him that is wise.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुखवागली, दुःखवागली, प्रियवादद्दागली, अप्रियवादद्दागली अवुगळु बंदहागॆये, सोलन्नप्पिकॊळ्ळदे, संतोषदिंद अनुभविसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -825,6 +960,11 @@ These every day affect the ignorant only, but not him that is wise.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अंग! निन्न पत्नियरिगॆ अथवा मक्कळिगॆ स्वल्पवादरू अप्रियवादुदन्नु माडु. आग नीनु यारु, यारिगॆ सेरिदवनु, यारिंद इल्लिगॆ बंदिरुवॆ मत्तु हेगॆ बंदिरुवॆ ऎन्नुवुदन्नु तिळिदुकॊळ्ळुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईषदप्यङ्ग दाराणां पुत्राणां वा चराप्रियम्।  
@@ -856,6 +996,11 @@ These every day affect the ignorant only, but not him that is wise.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अत्यंत मूढरादवरु मत्तु अत्यंत बुद्धिशालिगळु मात्र ई लोकदल्लि परम सुखवन्नु हॊंदुत्तारॆ. मध्यवर्तिगळु क्लेशपडुत्तले इरुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये च मूढतमा लोके ये च बुद्धेः परं गताः।  
@@ -881,6 +1026,11 @@ These every day affect the ignorant only, but not him that is wise.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! भूत-भविष्यगळन्नू लोकगळ धर्मवन्नू, सुख-दुःखगळन्नू तिळिदिद्द महाप्राज्ञ सेनजितुवु हीगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्यब्रवीन्महाप्राज्ञो युधिष्ठिर स सेनजित्।  
@@ -900,6 +1050,11 @@ These every day affect the ignorant only, but not him that is wise.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इतरर दुःखवन्नु नोडि खुषिपडुववनिगॆ सुखवॆंबुदे इरुवुदिल्ल. दुःखगळिगॆ कॊनॆयॆंबुदे इल्ल. ऒंदर मेलॆ ऒंदु दुःखवु बरुत्तले इरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -927,6 +1082,11 @@ These every day affect the ignorant only, but not him that is wise.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुख-दुःखगळू, लाभ-नष्टगळू, जनन-मरणगळु, उत्पत्ति-विनाशगळू ऒंदाद मेलॆ इन्नॊंदरंतॆ पर्यायवागि जीविगळिगॆ तट्टुत्तले इरुत्तवॆ. आदुदरिंद धीरनादवनु इवुगळ कुरितु हर्षिसुवुदू इल्ल, कुपितनागुवुदू इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -957,6 +1117,11 @@ These every day affect the ignorant only, but not him that is wise.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धवे यज्ञ दीक्षॆयॆंदू, राष्ट्रवन्नु दंडनीतियिंद पालिसुवुदन्नु योगवॆंदू, यज्ञगळल्लि संपत्तन्नु दक्षिणॆयागि कॊडुवुदन्नु त्यागवन्नू राजरिगॆ पावनवादुवॆंदु हेळुत्तारॆ. अवुगळ संपूर्ण ज्ञानविरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीक्षां राज्ञः संयुगे युद्धमाहु-  
@@ -985,6 +1150,11 @@ These every day affect the ignorant only, but not him that is wise.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धिपूर्वकवागि सुनीतियिंद तन्नदॆन्नुवुदन्नु त्यजिसि राष्ट्रवन्नु रक्षिसुत्ता, यज्ञशीलनागि धर्मवन्नु रक्षिसलु सर्व लोकगळन्नू चरिसुव महात्मनु देहावसानद नंतर देवलोकदल्लि मोदिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1021,6 +1191,11 @@ These every day affect the ignorant only, but not him that is wise.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संग्रामगळन्नु गॆद्दु, राष्ट्रवन्नु पालिसुत्ता, सोमवन्नु कुडियुत्ता, प्रजॆगळन्नु अभिवृद्धिगॊळिसुत्ता, दंडयुक्तनागि प्रजॆगळन्नु पालिसुत्ता युद्धदल्लि मडिद राजनु देवलोकदल्लि मोदिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जित्वा संग्रामान् पालयित्वा च राष्ट्रं  
@@ -1056,6 +1231,11 @@ These every day affect the ignorant only, but not him that is wise.
 These, in course of Time. become objects of affection or aversion, and appearing as bliss or woe revolve (as if in a wheel) for affecting living creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संपूर्ण वेदगळन्नु पडॆदु, शास्त्रगळन्नु अध्ययन माडि, राज्यवन्नु चॆन्नागि पालिसुत्ता चातुर्वर्ण्यवन्नु स्थापिसि, स्वधर्मदल्लिये पूतात्मनागिरुव राजनु देवलोकदल्लि मोदिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्यग् वेदान् प्राप्य शास्त्राण्यधीत्य  
@@ -1087,6 +1267,11 @@ They however, that occupy an intermediate place suffer misery. This, O Yudhishth
 Having studied all the Vedas and the other scriptures duty, having protected the kingdom properly, and having caused all the four orders to adhere to their respective duties, a king becomes sanctified and finally sports in heaven. He is the best of kings whose conduct, even after his death, is applauded by the inhabitants of city and country and by his counsellors and friends."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वर्गस्थनादमेलू यार नडतॆगळन्नु मानवरु, पौरजानपदरु मत्तु अमात्यरु नमस्करिसुत्तारो आ राजने राजसत्तमनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य वृत्तं नमस्यन्ति स्वर्गस्थस्यापि मानवाः।  
@@ -1096,6 +1281,11 @@ Having studied all the Vedas and the other scriptures duty, having protected the
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 स्वर्गलोकमें रहनेपर भी जिसके चरित्रको नगर और जनपदके मनुष्य एवं मन्त्री मस्तक झुकाते हैं, वही राजा समस्त नरपतियोंमें सबसे श्रेष्ठ है॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि सेनजिदुपाख्यान ऎन्नुव इप्पत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "132 श्रीकृष्णके पूछनेपर कु
 
 श्रीकृष्णके पूछनेपर कुन्तीका उन्हें पाण्डवोंसे कहनेके लिये संदेश देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुरुसंसदियल्लि नडॆदुदन्नु संक्षिप्तवागि वरदिमाडि, पांडवरिगॆ अवळ संदेशवेनॆंदु कृष्णनु कुंतियन्नु केळलु अवळु युधिष्ठिरनिगॆ क्षत्रिय धर्मवन्नु पालिसबेकॆंदु हेळुवुदु (1-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "132 श्रीकृष्णके पूछनेपर कु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवळ मनॆयन्नु प्रवेशिसि चरणगळिगॆ वंदिसि कुरुसंसदियल्लि नडॆदुदन्नु संक्षिप्तवागि वरदिमाडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'Entering her abode and worshipping her feet, Kesava represented to her briefly all that had transpired in the assembly of the Kurus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “ऋषिगळु मत्तु नानु स्वीकरिसबेकागिद्दंतह बहुविधद मातुगळन्नु कारणगळन्नु कॊट्टु हेळिदॆवु. आदरॆ अवुगळन्नु स्वीकरिसलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तं बहुविधं वाक्यं ग्रहणीयं सहेतुकम्।  
@@ -89,6 +104,11 @@ _भगवान् श्रीकृष्ण बोले—_ बूआजी
 And Vasudeva said, 'Diverse words, worthy of being accepted and fraught with reasons, were said both by myself and the Rishis, but Duryodhana accepted them not. As regards Suyodhana and his followers, their hour is come.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधनन वशक्कॆ बंदिरुव मत्तु अवनन्नु अनुसरिसुव ऎल्लर कालवु पक्ववागिदॆ. ननगॆ पांडवर कडॆ शीघ्रवागि होगबेकागिदॆ. आदुदरिंद निन्नल्लि केळुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालपक्वमिदं सर्वं सुयोधनवशानुगम् ।  
@@ -108,6 +128,11 @@ And Vasudeva said, 'Diverse words, worthy of being accepted and fraught with rea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवरिगॆ हेळलु निन्न संदेशवेनॆंदु ननगॆ हेळु. महाप्राज्ञे! अदन्नु हेळु. निन्न मातन्नु केळुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +172,11 @@ With thy leave now, I shall speedily repair unto the Pandavas. What should I say
 "Kunti said, 'O Kesava, say unto king Yudhishthira of virtuous soul these words, 'Thy virtue, O son, is decreasing greatly. Do not act vainly. O king, like a reader of the Vedas incapable of catching their real meaning, and, therefore, truly unlearned.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंतियु हेळिदळु: “केशव! धर्मात्म राजा युधिष्ठिरनिगॆ हेळु – “निन्न धर्मवु क्षीणिसुत्तिदॆ. मगने! वृथा कॆलसमाडबेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रूयाः केशव राजानं धर्मात्मानं युधिष्ठिरम्।  
@@ -175,6 +205,11 @@ _कुन्ती बोली—_ केशव! तुम धर्मात�
 <details><summary>Ganguli</summary>
 
 Thy understanding, affected by only the words of the Vedas, vieweth virtue alone. Cast thy eyes on the duties of thy own order, as ordained by the Self-create.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! केवल केळि कलितवरंतॆ निन्न तिळुवळिकॆयु कडिमॆ. बरिय मातुगळन्नु अनुसरिसुव बुद्धियु ऒंदे धर्मवन्नु नोडुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -207,6 +242,11 @@ Thy understanding, affected by only the words of the Vedas, vieweth virtue alone
 For all ruthless deeds and for the protection of the people, from his (Brahmana's) arms was created the Kshatriya, who is to depend upon the prowess of his own arms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वयंभुवु सृष्टिसिद निन्नदे जातिय धर्मवन्नु नोडु. अवन बाहुगळिंद हॊरबंद क्षत्रियनु बाहवीर्यदिंद जीविसबेकु. नित्यवू क्रूरकर्मगळिंद प्रजॆगळन्नु परिपालिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अङ्गावेक्षस्व धर्मं त्वं यथा सृष्टः स्वयम्भुवा।  
@@ -230,6 +270,11 @@ For all ruthless deeds and for the protection of the people, from his (Brahmana'
 <details><summary>Ganguli</summary>
 
 Listen, an instance is cited in this connection, that hath been heard by me from the aged.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदर कुरितु नानु वृद्धरिंद केळिद्द उपमॆयॊंदु इदॆ. केळु. हिंदॆ राजर्षि मुचुकुंदनिगॆ ई भूमियन्नु वैश्रवणनु अवन मेलिन प्रीतियिंद कॊट्टिद्दनु. आदरॆ अवनु हीगॆ हेळि अदन्नु स्वीकरिसलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -283,6 +328,11 @@ In days of yore, Vaisravana, having been gratified, made a gift of this Earth to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“बाहुवीर्यदिंद गळिसिद राज्यवन्नु आळलु बयसुत्तेनॆ!” आग वैश्रवणनु विस्मितनागि प्रीतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाहुवीर्यार्जितं राज्यमश्नीयामिति कामये ।  
@@ -306,6 +356,11 @@ In days of yore, Vaisravana, having been gratified, made a gift of this Earth to
 <details><summary>Ganguli</summary>
 
 King Muchukunda then, fully observing the duties of the Kshatriya order ruled this earth, having conquered it by the prowess of his arms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग राज मुचुकुंदनु क्षत्रियधर्मवन्नु अनुसरिसि बाहुवीर्यदिंद इडी भूमियन्नु गॆद्दु चॆन्नागि आळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -333,6 +388,11 @@ King Muchukunda then, fully observing the duties of the Kshatriya order ruled th
 Then again, a sixth part of the virtue, practised by subjects well-protected by the king, is obtained, 'O Bharata, by the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! धर्मदिंद नडॆदुकॊळ्ळुव प्रजॆगळन्नु राजनु सुरक्षिसिदरॆ अवर धर्मद नाल्कनॆय ऒंदु भागवु राजनिगॆ तगलुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं हि धर्मं चरन्तीह प्रजा राज्ञा सुरक्षिताः।  
@@ -352,6 +412,11 @@ Then again, a sixth part of the virtue, practised by subjects well-protected by 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजने आचरिसुव धर्मवु अवनिगॆ देवत्ववन्नु कल्पिसुत्तदॆ. अवनु अधर्मवन्नु आचरिसिदरॆ नरकक्के होगुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -378,6 +443,11 @@ Then again, a sixth part of the virtue, practised by subjects well-protected by 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दंडनीतियु चातुर्वण्यगळु स्वधर्मगळल्लिरुवंतॆ नियंत्रिसुत्तदॆ. राजनु अदन्नु सरियागि बळसुवुदरिंद उत्तम धर्मवन्नु पडॆयुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -417,6 +487,11 @@ The virtue again that the king himself practiseth conferreth godhead on him, whi
 The penal code properly applied by the ruler, maketh the four orders adhere to their respective duties, and leadeth to an acquisition (by the ruler himself) of virtue (profit, and salvation). When the king properly abideth by the penal code, without making any portion of it a dead letter, then that best of periods called the Krita Yuga setteth in.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावाग राजनु दंडनीतियन्नु संपूर्णवागि जारिगॆ तरुत्तानो आग कृतयुगवॆंब हॆसरिन श्रेष्ठकालवु बरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दण्डनीत्यां यदा राजा सम्यक् कार्त्स्न्येन वर्तते।  
@@ -440,6 +515,11 @@ The penal code properly applied by the ruler, maketh the four orders adhere to t
 <details><summary>Ganguli</summary>
 
 Let not this doubt be thine, viz., whether the era is the cause of the king, or the king the cause of the era, for (know this to be certain that) the king is the cause of the era.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कालवु राजन कारणवो राजनु कालद कारणवो ऎन्नुव संशय बेड. राजने कालद कारणनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -472,6 +552,11 @@ Let not this doubt be thine, viz., whether the era is the cause of the king, or 
 It is the king that createth the Krita, the Treta, or the Dwapara age. Indeed, it is the king that is the cause of also the fourth Yuga (viz., the Kali). That king who causeth the Krita age to set in, enjoyeth heaven exceedingly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजने कृत, त्रेत, द्वापर युगगळन्नु सृष्टिसुत्तानॆ. नाल्कनॆय युगक्कू राजने कारणनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा कृतयुगस्रष्टा त्रेताया द्वापरस्य च।  
@@ -495,6 +580,11 @@ It is the king that createth the Krita, the Treta, or the Dwapara age. Indeed, i
 <details><summary>Ganguli</summary>
 
 That king who causeth the Treta age to set in, doth enjoy heaven but not exceedingly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृतद कारणदिंद राजनु अत्यंत स्वर्गवन्नु अनुभविसुत्तानॆ. त्रेतद कारणदिंद राजनु अत्यंत स्वर्गवन्नु अनुभविसुवुदिल्ल. द्वापर युगवन्नु तंदरॆ राजनु अवनिगॆ सिगबेकागिद्द भागवन्नु मात्र अनुभविसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -547,6 +637,11 @@ For thus causing the Dwapara age to set in, a king enjoyeth heaven according to 
 Indeed, the king's sins affect the world, and the world's sins affect him. Observe thou those kingly duties of thine that befit thy ancestry. That is not the conduct of a royal sage in which thou wishest to abide.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुष्कर्मगळन्नु माडिद राजनु शाश्वत वर्षगळ वरॆगॆ नरकदल्लि वासिसुत्तानॆ. एकॆंदरॆ राजन दोषगळु जगत्तिगॆ मत्तु जगत्तिन दोषगळु अवनिगॆ तगलुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वसति दुष्कर्मा नरके शाश्वतीः समाः।  
@@ -572,6 +667,11 @@ Indeed, the king's sins affect the world, and the world's sins affect him. Obser
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न पितृपितामहरिगॆ उचितवाद राजधर्मवन्नु अनुसरिसु. नीनु याव राजर्षि पदवियन्नु बयसुत्तीयो अदु इदल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजधर्मानवेक्षस्व पितृपैतामहोचितान् ।  
@@ -595,6 +695,11 @@ Indeed, the king's sins affect the world, and the world's sins affect him. Obser
 <details><summary>Ganguli</summary>
 
 Indeed, he that is stained by weakness of heart and adhereth to compassion, and is unsteady, never obtaineth the merit born of cherishing his subjects with love.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ दुर्बल हृदयियागि, करुणाजनकनागि प्रजापालनॆयन्नु माडुव नृपनिगॆ याव फलवू दॊरकुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -633,6 +738,11 @@ Indeed, he that is stained by weakness of heart and adhereth to compassion, and 
 That understanding according to which thou art now acting was never wished (to thee) by Pandu, or myself, or thy grandsire, while we uttered blessings on thee before; sacrifice, gift, merit, and bravery, subjects and children, greatness of soul, and might, and energy, these were always prayed by me for thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव विचारदिंद नीनु नडॆदुकॊळ्ळुत्तिरुवॆयो अदन्नु हिंदॆ नावु यारू - पांडु, नानु, निन्न पितामहरु आशिसिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्येतामाशिषं पाण्डुर्न चाहं न पितामहः।  
@@ -652,6 +762,11 @@ That understanding according to which thou art now acting was never wished (to t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु यावागलू यज्ञ, दान, तपस्सु, शौर्य, प्रजासंतान, महात्मॆ, बल मत्तु ओजस्सुगळन्नु आशिसिद्दॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -678,6 +793,11 @@ That understanding according to which thou art now acting was never wished (to t
 Well-wishing Brahmanas duly worshipped and gratified the gods and the Pitris for your long life, wealth, and children, by adding Swaha and Swadha. The mother and the father, as also the gods always desire for their children liberality and gift and study and sacrifice and sway over subjects. Whether all this be righteous or unrighteous, you are to practise it, in consequence of your very birth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सरियागि आराधिसल्पट्ट शुभ मानुष देवतॆगळाद ब्राह्मणरु नित्य स्वाहा मत्तु नित्य स्वधागळिंद दीर्घ आयुस्सन्नू, धनवन्नू पुत्ररन्नू नीडुवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यं स्वाहा स्वधा नित्यं दद्युर्मानुषदेवताः।  
@@ -702,6 +822,11 @@ Well-wishing Brahmanas duly worshipped and gratified the gods and the Pitris for
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पितृगळु मत्तु देवतॆगळु पुत्ररिंद नित्यवू दान, अध्ययन, यज्ञ मत्तु प्रजॆगळ परिपालनॆयन्नु आशिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -732,6 +857,11 @@ Well-wishing Brahmanas duly worshipped and gratified the gods and the Pitris for
 <details><summary>Ganguli</summary>
 
 (Behold, O Krishna, so far from doing all this), though born in a high race, they are yet destitute of the very means of support, and are afflicted with misery.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदु धर्म अथवा इदु अधर्म ऎन्नुवुदु जन्मदिंदले हुट्टिकॊळ्ळुत्तदॆ. मगू! ऒळ्ळॆय कुलदल्लि हुट्टि विद्यावंतनागि वृत्तियिल्लदे पीडितरागि भूमियन्नु तिरुगि बळलिदवरु दानपति शूरनन्नु सेरि तम्म इष्टार्थगळन्नु पूरैसिकॊंडरॆ अदक्किंत श्रेष्ठवाद धर्मवु यावुदिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -800,6 +930,11 @@ Hungry men, approaching a brave and bountiful monarch, are gratified, and live b
 A virtuous person, upon acquiring a kingdom, should in this world make all persons his own, attaching some by gift, some by force, and some by sweet words.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धार्मिकनादवनु दानदिंदागली, बलदिंदागली हागॆये साम्यदिंदागली ऎल्लकडॆगळिंद राज्यगळन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानेनान्यं बलेनान्यं तथा सूनृतया परम्।  
@@ -827,6 +962,11 @@ A Brahmana should adopt mendicancy; a Kshatriya should protect (subjects); a Vai
 O thou of mighty arms, recover thy paternal share of the kingdom which thou hast lost, by conciliation, or by working disunion among thy foes, or by gift of money or violence, or well-directed policy. What can be a matter of greater grief than that I, deprived of friends, should live upon food supplied by others, after having brought thee forth, thou enhancer of the joys of friends? Fight, according to the practices of kings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु संचरिसि भिक्षबेडबेकु. क्षत्रियनु प्रजापालनॆ माडबेकु. वैश्यनु धनार्जनॆ माडबेकु. मत्तु शूद्रनु अवरॆल्लर परिचारकनागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणः प्रचरेद् भैक्षं क्षत्रियः परिपालयेत्।  
@@ -846,6 +986,11 @@ O thou of mighty arms, recover thy paternal share of the kingdom which thou hast
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निनगॆ भिक्षाटनॆयु निषिद्ध. नीनु कृषि-वाणिज्यगळिंदलू जीविसुवंतिल्ल. क्षत्रियनागिरुवॆ. बाहुवीर्युदिंद पीडितरादवरन्नु कापाडि उपजीविसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -872,6 +1017,11 @@ O thou of mighty arms, recover thy paternal share of the kingdom which thou hast
 Do not sink thy ancestors (in infamy).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! वशपडिसिकॊंडिरुव पित्रार्जितवन्नु पुनः साम, दान, भेद, दंड अथवा नयदिंद पडॆदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पित्र्यमंशं महाबाहो निमग्नं पुनरुद्धर।  
@@ -891,6 +1041,11 @@ Do not sink thy ancestors (in infamy).
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अमित्रनंदन! नानु बांधवरिल्लदवळागिद्देनॆ ऎन्नुवुदक्किंत दुःखतरवादुदु इन्नेनिदॆ? निन्नन्नु हॆत्तु नानु परर कूळिन निरीक्षॆयल्लिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -923,6 +1078,11 @@ Do not sink thy ancestors (in infamy).
 With thy merit worn out, do not, with thy younger brothers, obtain a sinful end.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजधर्मदिंद युद्धमाडु! पितामहरन्नु मुळुगिसबेड! अनुजरॊंदिगॆ पापिगळ दारियल्लि होगबेड. पुण्यवन्नु कळॆदुकॊळ्ळबेड!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युद्ध्यस्व राजधर्मेण मा निमज्जीः पितामहान्।  
@@ -932,6 +1092,11 @@ With thy merit worn out, do not, with thy younger brothers, obtain a sinful end.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अतः तुम राजधर्मके अनुसार युद्ध करो। कायर बनकर अपने बाप-दादोंका नाम मत डुबाओ और भाइयोंसहित पुण्यसे वंचित होकर पापमयी गतिको न प्राप्त होओ॥३४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि कुंतीवाक्यदल्लि नूरामूवत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

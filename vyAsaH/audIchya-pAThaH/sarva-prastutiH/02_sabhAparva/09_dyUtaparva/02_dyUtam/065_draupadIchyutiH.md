@@ -26,6 +26,11 @@ title_full = "065 युधिष्ठिरका धन, राज्य, भ
 
 युधिष्ठिरका धन, राज्य, भाइयों तथा द्रौपदीसहित अपनेको भी हारना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मुंदिन नाल्कु पणगळन्नू युधिष्ठिरनु सोतुदु (1-10). मुंदिन नाल्कु पणगळागि तम्मंदिरन्नू युधिष्ठिरनु सोतुदु (11-25). युधिष्ठिरनु तन्नन्नू, द्रौपदियन्नू पणवागिट्टु सोतुदु (26-43).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "065 युधिष्ठिरका धन, राज्य, भ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शकुनियु हेळिदनु: “युधिष्ठिर! पांडवर बहळष्टु संपत्तन्नु सोतिद्दीयॆ. कौंतेय! इन्नू सोलदे इद्द संपत्तु इद्दरॆ हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -71,6 +81,11 @@ _शकुनि बोला—_ कुन्तीनन्दन युधि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “सौबल! नन्नल्लि असंख्य संपत्तिदॆ ऎंदु तिळि. शकुनि! नन्न संपत्तिन कुरितु नीनेकॆ केळुत्तिद्दीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम वित्तमसंख्येयं यदहं वेद सौबल।  
@@ -92,6 +107,11 @@ _युधिष्ठिर बोले—_ सुबलपुत्र! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पणविडलु लॆक्क माडलागदष्टु, तूकमाडलागदष्टु, कोटिगट्टलॆ, पद्मगट्टलॆ, अर्बुदगट्टलॆ, समुद्रद नीरिन हनिगळन्नु हेगॆ लॆख्कमाडलु असाध्यवो अष्टु धन नन्नल्लिदॆ. राजन्! ई नन्न धनवन्नु नानु निनगॆ कॊडुत्तिद्देनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -142,6 +162,11 @@ _युधिष्ठिर बोले—_ सुबलपुत्र! म�
 Vaisampayana said,--"Hearing this, Sakuni, ready with the dice, adopting unfair means, said unto Yudhishthira, 'Lo, I have won!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु केळि मॊदले निश्चयिसिदंतॆ मोसदिंद आटवाडिद शकुनियु “इदन्नू गॆद्दॆ!” ऎंदु युधिष्ठिरनिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा व्यवसितो निकृतिं समुपाश्रितः।  
@@ -178,6 +203,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 'Yudhishthira said,--'I have, O son of Suvala, immeasurable kine and horses and milch cows with calves and goats and sheep in the country extending from the Parnasa to the eastern bank of the Sindu. With this wealth, O king, I will play with thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “नन्नल्लि असंख्य हॆच्चु हालन्नीयुव गोवुगळु, कुदुरॆगळु इवॆ. सिंधुविन पूर्वक्कॆ नम्म बण्णद जनरल्लिरुव ऎल्लवू नन्नवे. राजन्! नन्न ई धनवन्ने निनगॆ नानु नीडुत्तिद्देनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -218,6 +248,11 @@ Vaisampayana said,--"Hearing this Sakuni, ready with the dice, adopting unfair m
 Yudhishthira said,--'I have my city, the country, land, the wealth of all dwelling therein except of the Brahmanas, and all those persons themselves except Brahmanas still remaining to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु केळि मॊदले निश्चयिसिदंतॆ मोसदिंद आटवाडिद शकुनियु “इदन्नू गॆद्दॆ!” ऎंदु युधिष्ठिरनिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा व्यवसितो निकृतिं समुपाश्रितः।  
@@ -254,6 +289,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 With this wealth, O king, I will play with thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “राजन्! इन्नु नन्नल्लि उळिदिरुव धनवॆंदरॆ नन्न नगर, जनपद, ब्राह्मणरद्दन्नु बिट्टु उळिद भूमि, ब्राह्मणरन्नु बिट्टु उळिद नागरीकरु. राजन्! नन्न इवॆल्लवन्नू निनगॆ नानु कॊडुत्तिद्देनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -295,6 +335,11 @@ _युधिष्ठिर बोले—_ राजन्! ब्राह�
 Vaisampayana said,--"Hearing this, Sakuni, ready with the dice, adopting foul means, said unto Yudhishthira, 'Lo! I have won.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु केळि मॊदले निश्चयिसिदंतॆ मोसदिंद आटवाडिद शकुनियु “इदन्नू गॆद्दॆ!” ऎंदु युधिष्ठिरनिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा व्यवसितो निकृतिं समुपाश्रितः।  
@@ -324,6 +369,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said,--These princes here, O king, who look resplendent in their ornaments and their ear-rings and Nishkas and all the royal ornaments on their persons are now my wealth. With this wealth, O king, I play with thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “राजन्! इगो राजपुत्ररु धरिसि शोभिसुत्तिरुव ऎल्ल कुंडलगळु, ऎदॆ कवचगळु, अंगविभूषणगळु. राजन्! ई नन्न धनवन्नु निनगॆ नानु कॊडुत्तिद्देनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -365,6 +415,11 @@ _युधिष्ठिर बोले—_ राजन्! ये राज�
 Vaisampayana said,--"Hearing this, Sakuni, ready with his dice, adopting foul means, said unto Yudhishthira, 'Lo!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु केळि मॊदले निश्चयिसिदंतॆ मोसदिंद आटवाडिद शकुनियु “इदन्नू गॆद्दॆ!” ऎंदु युधिष्ठिरनिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा व्यवसितो निकृतिं समुपाश्रितः।  
@@ -393,6 +448,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 I have won them.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “श्यामवर्णि लोहिताक्ष सिंहस्कंध महाभुज युवक नकुल मत्तु अवन ऒडॆतनदल्लिरुव ऎल्ल धनवू नन्न ई ऒंदु कैगॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -432,6 +492,11 @@ _युधिष्ठिर बोले—_ श्यामवर्ण, त�
 "Yudhishthira said,--'This Nakula here, of mighty arms and leonine neck, of red eyes and endued with youth, is now my one stake. Know that he is my wealth.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शकुनियु हेळिदनु: “राजन्! युधिष्ठिर! आदरॆ राजपुत्र नकुलनु निन्न प्रियकरनु. ई पणवन्नू नावु गॆद्दरॆ निन्नल्लि पणविडलु बेरॆ एनिदॆ?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रियस्ते नकुलो राजन् राजपुत्रो युधिष्ठिर।  
@@ -464,6 +529,11 @@ Sakuni said,--'O king Yudhishthira, prince Nakula is dear to thee. He is already
 Vaisampayana said,--"Saying this, Sakuni cast those dice, and said unto Yudhishthira, 'Lo! He hath been won by us.'
 
 Yudhishthira said,--"This Sahadeva administereth justice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु केळिद शकुनियु दाळगळॊंदिगॆ मातनाडिदनु. नंतर शकुनियु युधिष्ठिरनिगॆ “इदन्नू गॆद्दॆ!” ऎंदु कूगि हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -505,6 +575,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 He hath also acquired a reputation for learning in this world. However undeserving he may be to be staked in play, with him as stake I will play, with such a dear object as it, indeed, he were not so!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “ई सहदेवनु धर्मवन्नु हेळिकॊडुत्तानॆ. इवनु लोकदल्लि पंडितनॆंदु करॆयल्पट्टिद्दानॆ. इदक्कॆ अनर्हनाद ई प्रिय राजपुत्रनन्नु अप्रियन हागॆ नानु निनगॆ कॊडुत्तिद्देनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं धर्मान् सहदेवोऽनुशास्ति  
@@ -544,6 +619,11 @@ Vaisampayana said,--"Hearing this, Sakuni, ready with the dice, adopting foul me
 "Sakuni continued,--'O king, the sons of Madri, dear unto thee, have both been won by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु केळि मॊदले निश्चयिसिदंतॆ मोसदिंद आटवाडिद शकुनियु “इदन्नू गॆद्दॆ!” ऎंदु युधिष्ठिरनिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा व्यवसितो निकृतिं समुपाश्रितः।  
@@ -572,6 +652,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 It would seem, however, that Bhimasena and Dhananjaya are regarded very much by thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शकुनियु हेळिदनु: “राजन्! निनगॆ प्रियराद माद्रीपुत्ररीर्वरन्नू नानु गॆद्दॆ. आदरू भीमसेन मत्तु धनंजयरल्लि निनगॆ हॆच्चिन प्रीतियिदॆ ऎंदु ननगन्निसुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -604,6 +689,11 @@ _शकुनि बोला—_ राजन्! आपके ये दोन
 "Yudhishthira said,--'Wretch! thou actest sinfully in thus seeking to create disunion amongst us who are all of one heart, disregarding morality.'
 
 "Sakuni said,--'One that is intoxicated falleth into a pit (hell) and stayeth there deprived of the power of motion. Thou art, O king, senior to us in age, and possessed of the highest accomplishments.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “न्यायवादुदन्नु नोडदे अधर्मदल्लि नडॆदुकॊळ्ळुत्तिद्दीयॆ. मूढ! सुमनस्कराद नम्मल्लि भेदवन्नु उंटुमाडलु बयसुत्तिद्दीयॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -641,6 +731,11 @@ _युधिष्ठिर बोले—_ ओ मूढ़! तू निश
 O bull of the Bharata race, I (beg my pardon and) bow to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शकुनियु हेळिदनु: “मत्तनादवनु हळ्ळदल्लि बीळुत्तानॆ. प्रमत्तनादवनु मरक्के ऎडवुत्तानॆ. राजन्! नीनु ज्येष्ठ. हिरियवनु. भरतर्षभ! निनगॆ नन्न वंदनॆगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गर्ते मत्तः प्रपतते प्रमत्तः स्थाणुमृच्छति।  
@@ -671,6 +766,11 @@ _शकुनि बोला—_ राजन्! धनके लोभसे 
 Thou knowest, O Yudhishthira, that gamesters, while excited with play, utter such ravings that they never indulge in the like of them in their waking moments nor even in dream.'
 
 "Yudhishthira said,--He that taketh us like a boat to the other shore of the sea of battle, he that is ever victorious over foes, the prince who is endued with great activity, he who is the one hero in this world, (is here).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! जूजाडुववरु हुच्चरंतॆ मातनाडुत्तारॆ मत्तु कनसिनल्लियू ननसिनल्लियू कंडिरदंथह दृश्यगळन्नु काणुत्तारॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -708,6 +808,11 @@ Thou knowest, O Yudhishthira, that gamesters, while excited with play, utter suc
 <details><summary>Ganguli</summary>
 
 With that Falguna as stake, however, undeserving of being made so, I will now play with thee.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “शकुनि! युद्धदल्लि नम्मन्नु नावॆयंतॆ पारुमाडि रिपुगळन्नु जयिसिद तरस्वी लोकवीर मत्तु इदक्कॆ अनर्हनाद फल्गुननन्नु निनगॆ कॊडुत्तिद्देनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -749,6 +854,11 @@ Vaisampayana said,--"Hearing this, Sakuni, ready with the dice, adopting foul me
 "Sakuni continued,--'This foremost of all wielders of the bow, this son of Pandu capable of using both his hands with equal activity hath now been won by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु केळि मॊदले निश्चयिसिदंतॆ मोसदिंद आटवाडिद शकुनियु “इदन्नू गॆद्दॆ!” ऎंदु युधिष्ठिरनिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा व्यवसितो निकृतिं समुपाश्रितः।  
@@ -779,6 +889,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 O play now with the wealth that is still left unto thee, even with Bhima thy dear brother, as thy stake, O son of Pandu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शकुनियु हेळिदनु: “इगो! ई पांडव दनुर्धर, पांडव सव्यसाचियन्नु नानु पराजितगॊळिसिद्देनॆ. राजन्! इन्नु पणवन्निडलु निन्नल्लि उळिदिरुववनु निन्न प्रीतिय पांडव भीम.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -822,6 +937,11 @@ _शकुनि फिर बोला—_ राजन्! ये पाण्
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said,--'O king, however, undeserving he may be of being made a stake, I will now play with thee by staking Bhimasena, that prince who is our leader, who is the foremost in fight,--even like the wielder of the thunder-bolt--the one enemy of the Danavas,--the high-souled one with leonine neck and arched eye-brows and eyes looking askance, who is incapable of putting up with an insult, who hath no equal in might in the world, who is the foremost of all wielders of the mace, and who grindeth all foes,'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “वज्रि दानवशत्रुविनंतॆ ऒब्बने युद्धदल्लि नम्म नायकनागि नमगॆ मार्गदर्शन नीडिद, हुब्बुगळन्नु बिगिमाडि कॆळगे दिट्टिट्टु नोडुत्तिरुव, सदा सिट्टिनल्लिरुव आ सिंहस्कंध बलदल्लि यारू सरिसाटियन्नु हॊंददिद्द गदायोद्धरल्लिये श्रेष्ठ अरिमर्दन राजपुत्र भीमसेननन्नु, अवनु इदक्कॆ अनर्हनादरू, राजन्! नानु निनगॆ नीडुत्तिद्देनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -869,6 +989,11 @@ _युधिष्ठिरने कहा—_ राजन्! जो यु�
 "Vaisampayana said,--"Hearing this, Sakuni, ready with the dice adopting foul means, said unto Yudhishthira. 'Lo!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु केळि मॊदले निश्चयिसिदंतॆ मोसदिंद आटवाडिद शकुनियु “इदन्नू गॆद्दॆ!” ऎंदु युधिष्ठिरनिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा व्यवसितो निकृतिं समुपाश्रितः।  
@@ -893,6 +1018,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शकुनियु हेळिदनु: “कौंतेय! नीनु बहळ संपत्तन्नू, भ्रातृगळन्नू, आनॆ कुदुरॆगळन्नू सोतिद्दीयॆ. इन्नु सोतुकॊळ्ळलु बेरॆ एनादरू इद्दरॆ हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -922,6 +1052,11 @@ _शकुनि बोला—_ कुन्तीनन्दन! आप अ�
 <details><summary>Ganguli</summary>
 
 I have won.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “नन्न ऎल्ल भ्रातृगळिंद गाढवागि प्रीतिसल्पट्ट नाने उळिदिद्देनॆ. गॆद्दनंतर नावु नाशवागुववरॆगॆ निन्न सेवॆ दासरागिरुत्तेवॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -974,6 +1109,11 @@ Vaisampayana said,--"Hearing this Sakuni, ready with the dice, adopting foul mea
 Vaisampayana continued,--"Having said this, Sakuni, well-skilled at dice, spoke unto all the brave kings present there of his having won, one after another, all the Pandavas. The son of Suvala then, addressing Yudhishthira said,--'O king, there is still one stake dear to thee that is still unwon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु केळि मॊदले निश्चयिसिदंतॆ मोसदिंद आटवाडिद शकुनियु “इदन्नू गॆद्दॆ!” ऎंदु युधिष्ठिरनिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा व्यवसितो निकृतिं समुपाश्रितः।  
@@ -998,6 +1138,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शकुनियु हेळिदनु: “निन्नन्नु नीने सोलिसिकॊंडु नीनु ऒंदु पापिष्ट कार्यवन्ने ऎसॆगिद्दीयॆ. राजन्! इन्नू धनवु उळिदिरुवाग तन्नन्नु तानु सोलिसिकॊळ्ळुवुदु पाप.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1036,6 +1181,11 @@ _शकुनि फिर बोला—_ राजन्! आप अपने
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अल्लि कुळितिद्द सर्व लोकवीररन्नू ऒंदॊंदे ऎसॆतदल्लि गॆद्दिद्द आ अक्षज्ञानि, जूजिनल्लि चाकचक्यतॆयन्नु हॊंदिद्द शकुनियु ई रीति हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा मताक्षस्तान् ग्लहे सर्वानवस्थितान्।  
@@ -1072,6 +1222,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शकुनियु हेळिदनु: “इन्नू ऒंदु ऎसॆतवन्नु गॆल्ललु निन्न प्रिय देवियिद्दाळॆ. कृष्णा पांचालियन्नु पणवन्नागिट्टु निन्नन्नु पुनः गॆल्लु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1110,6 +1265,11 @@ Stake thou Krishna, the princess of Panchala. By her, win thyself back.'
 "Yudhishthira said,--'With Draupadi as stake, who is neither short nor tall, neither spare nor corpulent, and who is possessed of blue curly locks, I will now play with thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “गात्रदल्लि अति सण्णवळू अति दॊड्डवळू आगिल्लद, अति कप्पू अथवा अति कॆंपू अल्लद, प्रेमदिंद कण्णुगळु कॆंपागिरुव अवळन्नु नानु निनगॆ पणवन्नागि इडुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव ह्रस्वा न महती न कृष्णा नातिरोहिणी।  
@@ -1142,6 +1302,11 @@ _युधिष्ठिरने कहा—_ जो न नाटी है 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रूपदल्लि श्रीय समान अवळिगॆ शरत्काल कमलद ऎसळुगळंथह कण्णुगळिवॆ. अवळु शरत्काल कमलद सुगंधवन्नु सूसुत्ताळॆ, शरत्काल कमलगळन्नु सेविसुत्ताळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शारदोत्पलपत्राक्ष्या शारदोत्पलगन्धया ।  
@@ -1170,6 +1335,11 @@ _युधिष्ठिरने कहा—_ जो न नाटी है 
 <details><summary>Ganguli</summary>
 
 Possessed of eyes like the leaves of the autumn lotus, and fragrant also as the autumn lotus, equal in beauty unto her (Lakshmi) who delighteth in autumn lotuses, and unto Sree herself in symmetry and every grace she is such a woman as a man may desire for wife in respect of softness of heart, and wealth of beauty and of virtues.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्रूरत्ववॆन्नुवुदे इल्लद अवळु पुरुषरु इच्छिसुव स्त्रीयंतॆ रूपसंपदळु मत्तु शीलसंपदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1239,6 +1409,11 @@ Possessed of eyes like the leaves of the autumn lotus, and fragrant also as the 
 Possessed of every accomplishment and compassionate and sweet-speeched, she is such a woman as a man may desire for wife in respect of her fitness for the acquisition of virtue and pleasure and wealth. Retiring to bed last and waking up first, she looketh after all down to the cowherds and the shepherds. Her face too, when covered with sweat, looketh as the lotus or the jasmine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॊनॆयल्लि मलगि मॊदले एळुव अवळु गोपालकरु मत्तु आडु मेयिसुव यारिगॆ एनन्नु माडबेकु एनन्नु माडबारदु ऎन्नुवुदन्नु तिळिदिद्दाळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चरमं संविशति या प्रथमं प्रतिबुध्यते।  
@@ -1262,6 +1437,11 @@ Possessed of every accomplishment and compassionate and sweet-speeched, she is s
 <details><summary>Ganguli</summary>
 
 Of slender waist like that of the wasp, of long flowing locks, of red lips, and body without down, is the princess of Panchala.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बॆवरिद अवळ पद्मवक्त्रवु मल्लिकदंतॆ बॆळगुत्तदॆ, वेदियंथह नडुविरुव अवळु दीर्घकेशी मत्तु ताम्राक्षी. अवळ देहदमेलॆ स्वल्पवू रोमगळिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1294,6 +1474,11 @@ Of slender waist like that of the wasp, of long flowing locks, of red lips, and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! सौबल! ई ऎल्ल विविध गुणगळन्नु हॊंदिद सुमध्यमॆ चार्वांगि द्रौपदि पांचालियन्नु नानु पणवागि इडुत्तिद्देनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1331,6 +1516,11 @@ Of slender waist like that of the wasp, of long flowing locks, of red lips, and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! धर्मराजनु ई रीति मातन्नाडलु सभॆयल्लिरुव हिरियरॆल्लरू “धिक्कार! धिक्कार!” ऎंदु कूगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ते तु वचने धर्मराजेन धीमता।  
@@ -1356,6 +1546,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 O king, making the slender-waisted Draupadi, who is even such as my stake, I will play with thee, O son of Suvala.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ सभॆये कंपिसितु. राजरुगळु तम्म तम्मॊळगे मातनाडिकॊळ्ळतॊडगिदरु. भीष्म, द्रोण कृप मॊदलादवरु बॆवरिनल्लि मुळुगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चुक्षुभे सा सभा राजन् राज्ञां संजज्ञिरे शुचः।  
@@ -1379,6 +1574,11 @@ O king, making the slender-waisted Draupadi, who is even such as my stake, I wil
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued,--'When the intelligent king Yudhishthira the just has spoken thus,--'Fie!' 'Fie!' were the words that were uttered by all the aged persons that were in the assembly. And the whole conclave was agitated, and the kings who were present there all gave way to grief. And Bhishma and Drona and Kripa were covered with perspiration. And Vidura holding his head between his hands sat like one that had lost his reason.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विदुरनु शक्तियन्नु कळॆदुकॊंडवनंतॆ तलॆयन्नु हिडिदुकॊंडु, कॆळगॆ नोडुत्ता, सर्पदंतॆ निट्टिसुरु बिडुत्ता योचनॆयल्लि तॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1439,6 +1639,11 @@ He sat with face downwards giving way to his reflections and sighing like a snak
 But Dhritarashtra glad, at heart, asked repeatedly, 'Hath the stake been won?' 'Hath the stake been won?' and could not conceal his emotions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ संहृष्ट धृतराष्ट्रनु तन्न आकारवन्नु रक्षिसलु असमर्थनागि पुनः पुनः “अवनु गॆद्दना? अवनु गॆद्दना?” ऎंदु केळुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रस्तु तं हृष्टः पर्यपृच्छत् पुनः पुनः।  
@@ -1469,6 +1674,11 @@ But Dhritarashtra glad, at heart, asked repeatedly, 'Hath the stake been won?' '
 Karna with Dussassana and others laughed aloud, while tears began to flow from the eyes of all other present in the assembly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्ण, दुःशासन मॊदलादवरु अत्यंत हर्षितरादरु. आदरॆ सभॆयल्लिरुव इतरर कण्णुगळल्लि कण्णीरु धाराकारवागि हरियुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जहर्ष कर्णोऽतिभृशं सह दुःशासनादिभिः।  
@@ -1494,6 +1704,11 @@ Karna with Dussassana and others laughed aloud, while tears began to flow from t
 And the son of Suvala, proud of success and flurried with excitement and repeating. Thou hast one stake, dear to thee, etc. said,--'Lo! I have won' and took up the dice that had been cast."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ सौबलनु एनू विचारमाडदे गॆलुविन मदोत्कटनागि, “नानु गॆद्दॆ!” ऎंदु हेळुत्ता दाळगळन्नु उरुळिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौबलस्त्वभिधायैवं जितकाशी मदोत्कटः ।  
@@ -1503,6 +1718,11 @@ And the son of Suvala, proud of success and flurried with excitement and repeati
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सुबलपुत्र शकुनिने मैंने यह भी जीत लिया, ऐसा कहकर पासोंको पुनः उठा लिया। उस समय वह विजयोल्लाससे सुशोभित और मदोन्मत्त हो रहा था॥४५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि द्यूतपर्वदल्लि द्रौपदीपराजय ऎन्नुव ऐवत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

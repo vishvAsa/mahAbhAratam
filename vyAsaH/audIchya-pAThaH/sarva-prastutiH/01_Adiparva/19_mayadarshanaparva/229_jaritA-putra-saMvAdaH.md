@@ -20,6 +20,11 @@ title_full = "229 जरिताका अपने बच्चोंकी �
 
 जरिताका अपने बच्चोंकी रक्षाके लिये चिन्तित होकर विलाप करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विह्वलराद जरितॆ मत्तु मक्कळु रोदिसुवुदु (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "229 जरिताका अपने बच्चोंकी �
 (Khandava-daha Parva continued)
 
 "Vaisampayana said, 'When the fire blazed forth in the forest of Khandava, the infant birds became very much distressed and afflicted. Filled with anxiety, they saw not any means of escape.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अग्नियु प्रज्वलिसुत्तिरुवाग सुदुःखित सारंगगळु व्यथित-परमोद्विग्नरागि विमोचनॆय दारियन्ने काणदादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Their mother, the helpless Jarita, knowing that they were too young to escape, was filled with sorrow and wept aloud.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरेश्वर! बाल पुत्ररन्नु नोडि अवर मातॆ तपस्विनी जरितॆयु दुःखसंतप्तळागि विलपिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -107,6 +122,11 @@ Their mother, the helpless Jarita, knowing that they were too young to escape, w
 And she said, 'Oh, the terrible conflagration, illuminating the whole universe and burning the forest down, approacheth towards us, increasing my woe. These infants with immature understanding, without feathers and feet, and the sole refuge of our deceased ancestors, afflict me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ई भीषण अग्नियु हुल्लुगळन्नु सुडुत्ता, जगत्तने उरिसुत्ता भयंकरनागि इल्लिगे बरुत्तिद्दानॆ मत्तु नन्न दुःखवन्नु हॆच्चिसुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयमग्निर्दहन् कक्षमित आयाति भीषणः।  
@@ -142,6 +162,11 @@ _जरिता बोली—_ यह भयानक आग इस वनक
 Oh, this fire approacheth, spreading fear all around, and licking with its tongue the tallest trees.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कैकालुगळिल्लद आदरू नम्म पूर्वजर परायणराद ई मंदचेतस शिशुगळु नन्नन्नु ऎळॆयुत्तिवॆ. इगो! मरगळन्नु नॆक्कुत्ता ई भीषण अग्नियु बरुत्तिदॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमे च मां कर्षयन्ति शिशवो मन्दचेतसः।  
@@ -171,6 +196,11 @@ Oh, this fire approacheth, spreading fear all around, and licking with its tongu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अशक्तराद नन्न ई मक्कळु तप्पिसिकॊळ्ळलु शक्तरिल्ल. नाने ई मक्कळन्नु ऎत्तिकॊंडु होगोणवॆंदरॆ ननगू दारियिल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -202,6 +232,11 @@ Oh, this fire approacheth, spreading fear all around, and licking with its tongu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नानु इवरन्नु इल्लिये बिट्टुहोगलू साध्यविल्ल. नन्न हृदयवु ऎरडागिदॆ. नन्न मक्कळल्लि यारन्नु बिट्टु होगलि यारन्नु करॆदुकॊंडु होगलि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदाय च न शक्नोमि पुत्रांस्तरितुमात्मना।  
@@ -226,6 +261,11 @@ Oh, this fire approacheth, spreading fear all around, and licking with its tongu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु एनुतानॆ माडबल्लॆ? पुत्ररे! निम्म अभिप्रायगळेनु? निम्म विमोचनॆगॆ ऎष्टु चिंतिसिदरू ननगॆ दारिये तोचुत्तिल्ल. नन्न देहदिंद निम्मन्नु मुच्चि निम्मॊंदिगॆ नानू सायुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -284,6 +324,11 @@ But my unfledged children are incapable of effecting their escape. I myself am n
 Your cruel father left me some time before, saying, 'Upon this Jaritari, because he is the eldest of my sons, will my race depend. My second Sarisrikka will beget progeny for the expansion of my ancestors' race. My third, Stamvamitra, will be devoted to asceticism, and my youngest, Drona, will become the foremost of those acquainted with the Vedas.' But how hath this terrible calamity overtaken us! Whom shall I take with me? As I am deprived of judgment what should I do that is consistent with duty?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ज्येष्ठ जरितारिय मेलॆ ई कुलवु निंतिदॆ. सारिसृक्वनु पुत्ररन्नु पडॆदु पितृगळ कुलवन्नु वर्धिसुत्तानॆ. स्तंबमित्रनु तपस्वियागुत्तानॆ मत्तु द्रोणनु उत्तम ब्रह्मविद्वांसनागुत्तानॆ. हिंदॆ इदे मातुगळन्नु हेळि निम्म आ कठोर तंदॆयु हॊरटुहोदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरितारौ कुलं ह्येतज्ज्येष्ठत्वेन प्रतिष्ठितम्।  
@@ -316,6 +361,11 @@ Your cruel father left me some time before, saying, 'Upon this Jaritari, because
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारन्नु तॆगॆदुकॊंडु ओडि होगलि? यार मेलॆ ई अति दॊड्ड आपत्तु बरुत्तदॆ?” ई रीति यावुदन्नु माडुवुदु ऒळ्ळॆयदु ऎंदु विह्वलळागि अनलनिंद तन्न सुतरु हेगॆ बिडिसिकॊळ्ळबहुदु ऎन्नुवुदन्नु काणलारदे होदळु. ई रीति अवळु हेळुत्तिरलु आ सारंग पक्षिगळु तायिगॆ उत्तरिसिदवु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -357,6 +407,11 @@ Your cruel father left me some time before, saying, 'Upon this Jaritari, because
 <details><summary>Ganguli</summary>
 
 I do not see, by the exercise of my own judgment, the escape of my children from the fire!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“माता! नीनु स्नेहभाववन्नु तॊरॆदु हव्यवाहननु इल्लदे इरुव स्थळक्कॆ होगु. नावु विनष्टरादरू निनगॆ इन्नू मक्कळागुत्तवॆ. आदरॆ मातॆयाद नीने विनष्टळादरॆ कुलसंततियु इल्लदंतागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -409,6 +464,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+माता! ई ऎरडु परिणामगळ कुरितु योचिसि कुलद ऒळितिगॆ एनन्नु माडुवुदु सरियॆनिसुत्तदॆयो अदन्नु माडु. इदक्कॆ सरियाद कालवु बंदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्ववेक्ष्यैतदुभयं क्षेमं स्याद् यत् कुलस्य नः।  
@@ -434,6 +494,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Do not be influenced by affection for thy offspring, which promises to destroy both us and thee. If thou savest thyself, our father, who is even desirous of winning regions of felicity, may have his wishes gratified.'
 
 "Hearing what the infants said.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न सुतर मेलिन स्नेहदिंद निन्न कुलविनाशद कडॆ ऎळॆदॊय्यल्पडबेड. लोककामक्कागि माडिद ई कार्यवु ऎंदू निष्फलवागुवुदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -471,6 +536,11 @@ Do not be influenced by affection for thy offspring, which promises to destroy b
 Jarita replied, 'There is a hole here in the ground near to this tree, belonging to a mouse. Enter this hole without loss of time. You shall have then no fear of fire. After ye have entered it, I shall, ye children, cover its mouth with dust.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जरितॆयु हेळिदळु: “ई वृक्षद समीपदल्लि भूमियॊळगॆ ऒंदु इलिय बिलविदॆ. तक्षणवे अदन्नु प्रवेशिसि. अल्लि निमगॆ अग्निय भयविरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदमाखोर्बिलं भूमौ वृक्षस्यास्य समीपतः।  
@@ -490,6 +560,11 @@ _जरिता बोली—_ मेरे बच्चो! इस वृक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मक्कळे! आग नानु मण्णिनिंद बिलद बायियन्नु मुच्चुत्तेनॆ. हीगॆ ज्वलिसुत्तिरुव कृष्णवर्त्मननिंद तप्पिसिकॊळ्ळबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -522,6 +597,11 @@ _जरिता बोली—_ मेरे बच्चो! इस वृक
 This is the only means of escape that I see from the blazing fire. Then when the fire will be put out, I shall return hither to remove the dust. Follow my advice if you are to escape from the conflagration.'
 
 "The infant birds replied, 'Without feathers we are but so many balls of flesh. If we enter the hole, certain it is that the carnivorous mouse will destroy us all.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अग्नियु आरिहोद नंतर मण्णिन राशियन्नु तॆगॆयलु नानु हिंदिरुगि बरुत्तेनॆ. हुताशननिंद तप्पिसिकॊळ्ळलु ई उपायवन्नु नीवु ऒप्पिकॊळ्ळुत्तीरा?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -560,6 +640,11 @@ This is the only means of escape that I see from the blazing fire. Then when the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सारंगगळु हेळिदवु: “रॆक्कॆगळे इल्लद मांसद मुद्दॆगळु नावु. मांसाहारि इलियु नम्मन्नु विनाशगॊळिसुत्तदॆ. ई भयवन्नु कंडरॆ अल्लि नावु उळियलु साध्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अबर्हान्‌ मांसभूतान्‌ नः क्रव्यादाखुर्विनाशयेत्।  
@@ -597,6 +682,11 @@ _शाङ्‌र्गक बोले—_ अभी हम बिना प�
 Beholding this danger before us, we cannot enter this hole. Alas, we do not see any means by which we may escape from the fire or from the mouse. We do not see how our father's act of procreation may be prevented from becoming futile, and how also our mother may be saved. If we enter the hole, the mouse will destroy us; we remain where we are and the sky-ranging fire will destroy us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नियु नम्मन्नु हेगॆ सुडदे इरुत्तानॆ अथवा हेगॆ इलियु नम्मन्नु भक्षिसदे इरुत्तदॆ? तंदॆगॆ सोलल्लदे इन्नेनादरू आगुवुदु हेगॆ? तायियु उळियुवुदादरू हेगॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथमग्निर्न नो धक्ष्येत् कथमाखुर्न नाशयेत्।  
@@ -621,6 +711,11 @@ Beholding this danger before us, we cannot enter this hole. Alas, we do not see 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पक्षिगळु बॆंकियल्लि अथवा बिलदल्लि इलियिंद सावन्नु काणुत्तवॆ. इवॆरडन्नू नोडिदरॆ सुट्टुहोगुवुदु तिन्नल्पडुवुदक्किंत ऒळ्ळॆयदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -647,6 +742,11 @@ Beholding this danger before us, we cannot enter this hole. Alas, we do not see 
 Reflecting upon both the calamities, a death by fire is preferable to a death by being eaten up. If we are devoured by the mouse within the hole, that death is certainly ignoble, whereas the destruction of the body in fire is approved by the wise.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बिलदल्लि इलियिंद तिन्नल्पट्टु सत्तरॆ अदु हीन मरणवागुत्तदॆ. आदरॆ हुताशननल्लि शरीर परित्यागवन्नु शिष्टरु ऒळ्ळॆयदॆंदु हेळुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गर्हितं मरणं नः स्यादाखुना भक्षिते बिले।  
@@ -656,6 +756,11 @@ Reflecting upon both the calamities, a death by fire is preferable to a death by
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यदि हमलोगोंको बिलमें चूहेने खा लिया तो वह हमारी निन्दित मृत्यु होगी। आगसे जलकर शरीरका परित्याग करनेके लिये शिष्ट पुरुषोंकी आज्ञा है॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि खांडवदाहपर्वदल्लि शांङृकोपाख्यानदल्लि इन्नूरा इप्पत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

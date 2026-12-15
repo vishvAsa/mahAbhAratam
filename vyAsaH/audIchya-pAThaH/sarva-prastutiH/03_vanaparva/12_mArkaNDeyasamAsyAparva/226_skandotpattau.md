@@ -14,6 +14,11 @@ title_full = "226 विश्वामित्रका स्कन्दक�
 
 विश्वामित्रका स्कन्दके जातकर्मादि तेरह संस्कार करना और विश्वामित्रके समझानेपर भी ऋषियोंका अपनी पत्नियोंको स्वीकार न करना तथा अग्निदेव आदिके द्वारा बालक स्कन्दकी रक्षा करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कॆलवरु आरु ऋषिगळ पत्नियरु अग्नियन्नु कूडिदुदरिंद स्कंदनु जनिसिदनॆंदू, कॆलवरु गरुडियिंद जनिसिदनॆंदू तिळिदुकॊळ्ळुवुदु; अरुंधतियन्नु बिट्टु आरु ऋषिपत्नियरन्नु गंडंदिरु तॊरॆदुदु; स्वाहाळु स्कंदनु तन्न मगनॆंदु सप्तर्षिगळिगॆ हेळुवुदु (1-6). सत्यसंगतियन्नु तिळिदुकॊंडिद्द विश्वामित्रनु स्कंदनन्नु स्तुतिसिदुदु (7-12). स्कंदनन्नु संहरिसॆंदु देवतॆगळु इंद्रनिगॆ हेळलु, अवनन्नु गॆल्ललु इंद्रनु सप्तमातृकॆयरन्नु अवन बळि कळुहिसिदुदु; अग्नियु आडिन रूपवन्नु ताळि मगनन्नु रक्षिसिदुदु, रंजिसिदुदु (13-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -90,6 +95,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 "Markandeya continued, 'When that powerful, high-souled, and mighty being was born, various kinds of fearful phenomena occurred.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “महाघोरवाद उत्पातगळन्नु नोडिद लोकभावन ऋषिगळु उद्विग्न लोकगळ शांतिगागि कार्यकैगॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषयश्च महाघोरान् दृष्ट्वोत्पातान् समन्ततः।  
@@ -120,6 +130,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 <details><summary>Ganguli</summary>
 
 And the nature of males and females, of heat and cold, and of such other pairs of contraries, was reversed. And the planets, the cardinal points and the firmaments became radiant with light and the earth began to rumble very much. And the Rishis even, seeking the welfare of the world, while they observed all these terrific prodigies on all sides, began with anxious hearts to restore tranquillity in the universe. And those who used to live in that Chitraratha forest said, This very miserable condition of ours hath been brought about by Agni cohabiting with the six wives of the seven Rishis.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चैत्ररथ वनदल्लि वासिसुत्तिद्द जनरु हेळिकॊंडरु: “ई महान् अनर्थवु पावकनु सप्तर्षिगळ आरु पत्नियरॊंदिगॆ गुट्टागि कूडिद्दुदरिंद आगिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -153,6 +168,11 @@ And the nature of males and females, of heat and cold, and of such other pairs o
 <details><summary>Ganguli</summary>
 
 Others again who had seen the goddess assume the disguise of a bird said, 'This evil hath been brought about by a bird.' No one ever imagined that Swaha was the authoress of that mischief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ देवियु गरुडिय रूपवन्नु धरिसि होगुत्तिद्दुदन्नु नोडिद इतररु इदु स्वाहाळ कॆलस ऎंदु तिळियदे “ई अनर्थवन्नु पक्षियॊंदु तंदॊड्डिदॆ” ऎंदू हेळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -189,6 +209,11 @@ Others again who had seen the goddess assume the disguise of a bird said, 'This 
 But having heard that the (new born) male child was hers, she went to Skanda and gradually revealed to him the fact that she was his mother.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मातुगळन्नु केळिद सुपर्णियु इवनु नन्न मगनॆंदु निधानवागि स्कंदन बळिबंदु “नानु निन्न तायि” ऎंदु हेळिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुपर्णी तु वचः श्रुत्वा ममायं तनयस्त्विति।  
@@ -217,6 +242,11 @@ But having heard that the (new born) male child was hers, she went to Skanda and
 <details><summary>Ganguli</summary>
 
 And those seven Rishis, when they heard that a son of great power had been born (to them), divorced their six wives with the exception of the adorable Arundhati, because all the dwellers of that forest protested that those six persons had been instrumental in bringing forth the child.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग महौजस पुत्रनु हुट्टिद्दानॆंदु केळि सप्तर्षिगळु देवी अरुंधतियन्नु बिट्टु उळिद आरु पत्नियरन्नु त्यजिसिदरु. एकॆंदरॆ वनवासिगळु “ई आररिंदले अवनु हुट्टिद्दानॆ” ऎंदु हेळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -249,6 +279,11 @@ And those seven Rishis, when they heard that a son of great power had been born 
 <details><summary>Ganguli</summary>
 
 Swaha too, O king, said again and again to the seven Rishis, saying, 'Ye ascetics, this child is mine, your wives are not his mother.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वाहळू कूड “इवनु नन्न मग” ऎंदू, “निम्म पत्नियरु इवन तायियरल्ल” ऎंदू पुनः पुनः सप्तर्षिगळिगॆ हेळिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -289,6 +324,11 @@ Swaha too, O king, said again and again to the seven Rishis, saying, 'Ye ascetic
 The great Muni Viswamitra had, after the conclusion of the sacrifices of the seven Rishis, followed unseen the god of fire, while the latter was tortured with lust.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महामुनि विश्वामित्रनु सप्तर्षिगळ आ इष्टियन्नु पूरैसि कामसंतप्तनाद पावकनन्नु हिंबालिसि होगि नोडिद्दनु. आदुदरिंद अवनिगॆ नडॆदुदॆल्लवू सरियागि तिळिदित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वामित्रस्तु कृत्वेष्टिं सप्तर्षीणां महामुनिः ॥ १० ॥  
@@ -321,6 +361,11 @@ The great Muni Viswamitra had, after the conclusion of the sacrifices of the sev
 <details><summary>Ganguli</summary>
 
 He, therefore, knew everything as it happened and he was the first to seek the protection of Mahasena. And he offered divine prayers to Mahasena and all the thirteen auspicious rites appertaining to childhood, such as the natal and other ceremonies, were all performed by the great Muni in respect of that child.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रथमवागि विश्वामित्रनु कुमारनिगॆ शरणु होदनु. महासेननन्नु दिव्य स्तवदिंद स्तुतिसिदनु कूड. जातकर्मादि ऎल्ल हदिमूरु मंगल कार्यगळन्नु आ महामुनियु कुमारनिगॆ नॆरवेरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -376,6 +421,11 @@ He, therefore, knew everything as it happened and he was the first to seek the p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोकहितार्थवागि विश्वामित्रनु आ षड्वक्त्रन महात्मॆयन्नू, कुक्कुटद साधनॆयन्नू, देवि शक्तिय साधनॆयन्नू मत्तु अवनिगॆ सेवॆसल्लिसिद जनरन्नू स्तुतिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षड्वक्त्रस्य तु माहात्म्यं कुक्कुटस्य तु साधनम्।  
@@ -406,6 +456,11 @@ He, therefore, knew everything as it happened and he was the first to seek the p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद ऋषि विश्वामित्रनु कुमारन प्रियकरनादनु. आग आ महामुनियु स्वाहाळु यारिगू तिळियदे रूपवन्नु बदलायिसिकॊंडिद्दुदन्नु मुनिगळिगॆ हेळि अवर स्त्रीयरद्दु एनू अपराधविल्लवॆंदू हेळिदनु. अदन्नु केळियू अवरु अवर पत्नियरन्नु सर्वता त्यजिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -454,6 +509,13 @@ And for the good of the world he promulgated the virtues of the six-faced Skanda
 Markandeya continued, The celestials having heard of the prowess of Skanda, all said to Vasava, 'O Sakra, do thou kill Skanda without delay for his prowess is unbearable. And if thou dost not exterminate him, he will conquer the three worlds with ourselves, and overpowering thee, will himself become the mighty lord of the celestials.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्कंदन कुरितु केळिद देवतॆगळु ऒट्टिगे वासवनिगॆ हेळिदरु: “शक्र! ई बलशालियाद स्कंदनन्नु बेगने संहरिसु!
+
+शक्र! ऒंदुवेळॆ नीनु इवनन्नु कॊल्लदिद्दरॆ ई महाबलनु नम्मॊंदिगॆ मूरु लोकगळन्नू गॆद्दु इवने इंद्रनागुत्तानॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्कन्दं श्रुत्वा तदा देवा वासवं सहिताऽब्रुवन् ॥ १७ ॥  
@@ -496,6 +558,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 Perplexed in mind, Sakra replied unto them, 'This child is endowed with great prowess. He can himself destroy the Creator of the Universe, in battle putting forth his might.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु अवरिगॆ व्यथितनागि हेळिदनु: “ई बालकनु तुंबा बलशालियु. लोकगळ सृष्टारनन्नु कूड युद्धदल्लि विक्रमदिंद नाशपडिसबल्लनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तानुवाच व्यथितो बालोऽयं सुमहाबलः ॥ १९ ॥  
@@ -531,6 +598,11 @@ Perplexed in mind, Sakra replied unto them, 'This child is endowed with great pr
 I venture not, therefore, to do away with him.' To this the gods replied, 'Thou hast no manliness in thee, in that thou talkest in this manner. Let the great Mothers of the Universe repair to-day to Skanda.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोकमातॆयरु ऎल्लरू स्कंदनल्लिगॆ इंदु होगि अवन वीर्यवन्नु गॆल्ललि.” हागॆये आगलॆंदु अवरु होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽब्रुवन् नास्ति ते वीर्यं यत एवं प्रभाषसे।  
@@ -564,6 +636,11 @@ I venture not, therefore, to do away with him.' To this the gods replied, 'Thou 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ अप्रतिमबलशालियन्नु कंडु विषण्णवदनरागि अवरु इवनन्नु गॆल्ललु नावु अशक्यरु ऎंदु चिंतिसि अवनिगे शरणु हॊक्करु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमप्रतिबलं दृष्ट्वा विषण्णवदनास्तु ताः ॥ २२ ॥  
@@ -592,6 +669,11 @@ I venture not, therefore, to do away with him.' To this the gods replied, 'Thou 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ हेळिदरु: “नीनु नम्म मग. नावु जगत्तन्ने पालिसुववरु. स्नेहदिंद चिम्मुत्तिरुव नम्म मॊलॆहालन्नु उण्णु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -624,6 +706,11 @@ I venture not, therefore, to do away with him.' To this the gods replied, 'Thou 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरन्नु पूजिसि महासेननु अवर आसॆयन्नु ईडेरिसिदनु. इदन्नु नोडि बलिगळल्लि बलियाद तंदॆ अग्नियु अल्लिगॆ आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताः सम्पूज्य महासेनः कामांश्चासां प्रदाय सः।  
@@ -649,6 +736,11 @@ I venture not, therefore, to do away with him.' To this the gods replied, 'Thou 
 They can master at will any degree of energy. Let then kill this child.' 'It shall be so.'--the mothers replied. And then they went away. But on beholding that he was possessed of great might, they became dispirited, and considering that he was invincible, they sought his protection and said unto him, 'Do thou, O mighty being, become our (adopted) son. We are full of affection for thee and desirous of giving thee suck. Lo, the milk oozes from our breasts!' On hearing these words, the mighty Mahasena became desirous of sucking their breasts and he received them with due respect and acceded to their request. And that mightiest of mighty creatures then beheld his father Agni come towards him. And that god, who is the doer of all that is good, was duly honoured by his son, and in company with the Mothers, he stayed there by the side of Mahasena to tend him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातृगणगळॊंदिगॆ अवनिंदलू गौरविसल्पट्ट अवनु महासेननन्नु सुत्तुवरॆदु अवनन्नु रक्षिसलु स्थिरवागि निंतनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु सम्पूजितस्तेन सह मातृगणेन ह।  
@@ -668,6 +760,11 @@ They can master at will any degree of energy. Let then kill this child.' 'It sha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ ऎल्ल मातॆयरल्लि क्रोधदिंद हुट्टिद नारियु कैयल्लि शूलवन्नु हिडिदु तन्नदे मगनन्नु कायुवंतॆ अवनन्नु रक्षिसि कादळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -697,6 +794,11 @@ They can master at will any degree of energy. Let then kill this child.' 'It sha
 <details><summary>Ganguli</summary>
 
 And that lady amongst the Mothers who was born of Anger with a spike in hand kept watch over Skanda even like a mother guarding her own offspring, and that irascible red-coloured daughter of the Sea, who lived herself on blood, hugged Mahasena in her breast and nursed him like a mother.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆंपुबण्णद समुद्रद मगळु, रक्तवन्नु कुडियुव क्रूरळु महासेननन्नु पुत्रनंतॆ बिगिदप्पि रक्षिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -731,6 +833,11 @@ And Agni transforming himself into a trader with a goat's mouth and followed by 
 [^g3_3_225_3_n1]: Anger personified is a deity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नियु आडिन मुखवन्नु धरिसि, बहळ मक्कळॊंदिगॆ आ गिरिय मेलिद्द बालकनॊंदिगॆ आटवाडुत्ता रंजिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निर्भूत्वा नैगमेयश्छागवक्त्रो बहुप्रजः ।  
@@ -740,6 +847,11 @@ And Agni transforming himself into a trader with a goat's mouth and followed by 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वेदप्रतिपादित अग्नि बकरेका-सा मुख बनाकर अनेक संतानोंके साथ उपस्थित हो पर्वतशिखर पर निवास करनेवाले बालक स्कन्दका इस प्रकार मन बहलाने लगे, मानो उन्हें खिलौनोंसे खेला रहे हों॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि मार्कंडेयसमस्या पर्वदल्लि अंगीरसोपाख्यानदल्लि स्कंदोत्पत्तियल्लि इन्नूराहदिनैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

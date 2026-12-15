@@ -14,6 +14,11 @@ title_full = "064 दमयन्तीका विलाप और प्र�
 
 दमयन्तीका विलाप और प्रलाप, तपस्वियोंद्वारा दमयन्तीको आश्वासन तथा उसकी व्यापारियोंके दलसे भेंट
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दमयंतियु रोदिसुत्ता नलनन्नु अरसुत्ता मूरु हगलु मूरु रात्रिगळु प्रयाण माडि ऋषिगळ आश्रम पदवन्नु कंडिदुदु (1-57). आश्रमपदवन्नु प्रवेशिसि दमयंतियु तन्न कष्टगळन्नु हेळिकॊंडिदुदु (58-85). नीनु नलनन्नु काणुत्तीयॆ ऎंदु हेळि तापसरू आश्रमपदवू अदृश्यवादुदु (86-91). विस्मितळागि मुंदुवरॆदु दमयंतियु प्रयाणिसुत्तिरुव दंडॊंदन्नु सेरिकॊंडिदुदु (92-125).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "064 दमयन्तीका विलाप और प्र�
 <details><summary>Ganguli</summary>
 
 "Vrihadaswa continued, 'Having destroyed that hunter Damayanti of eyes like lotus leaves, went onwards through that fearful and solitary forest ringing with the chirp of crickets.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “मृगव्याधनन्नु कॊंद कमलाक्षियु झिल्लीक गणगळ निनाददॊंदॊडगूडिद शून्यवाद भयंकर वनवन्नु प्रवेशिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 And it abounded with lions, and leopards, and Rurus and tigers, and buffaloes, and bears and deer. And it swarmed with birds of various species, and was infested by thieves and mlechchha tribes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वनवु सिंह, व्याघ्र, वराह, रुरु मत्तु आनॆगळिंदॊडगूडित्तु. नाना पक्षिगणगळु तुंबिकॊंडिद्दवु मत्तु म्लेच्छ-डकायितरिंद ऒडगूडित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिंहद्वीपिरुरुव्याघ्रमहिषर्क्षगणैर्युतम् ।  
@@ -91,6 +106,11 @@ And it abounded with lions, and leopards, and Rurus and tigers, and buffaloes, a
 <details><summary>Ganguli</summary>
 
 And it contained Salas, and bamboos and Dhavas, and Aswatthas, and Tindukas and Ingudas, and Kinsukas, and Arjunas, and Nimvas, and Tinisas and Salmalas, and Jamvus, and mango trees, and Lodhras, and the catechu, and the cane, and Padmakas, and Amalahas, and Plakshas, and Kadamvas, and Udumvaras and Vadaris, and Vilwas, and banians, and Piyalas, and palms, and date-trees, and Haritakas and Vibhitakas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शाल, वेणु [बिदिरु], धव, अश्वत्थ, तिंडुक, इंगुद, किंशुक, अर्जुन, अरिष्ट, संचन्न [बेवु], चंदन, शाल्मल, जंबू [नेरळॆ], मावु, लोध्र, खदिर, साल, वेत्र, पद्मक, स्यंदन, अमलक, प्ल्लक्ष, कदंब, उदुंबर, बदरि, बिल्व, आल,??प्रियाल, ताल, खर्जूर, हरीतक मत्तु बिभीतक मॊदलाद वृक्षगळ संकुलवे इत्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -130,6 +150,11 @@ And it contained Salas, and bamboos and Dhavas, and Aswatthas, and Tindukas and 
 <details><summary>Ganguli</summary>
 
 And the princess of Vidarbha saw many mountains containing ores of various kinds, and groves resounding with the notes of winged choirs, and many glens of wondrous sight, and many rivers and lakes and tanks and various kinds of birds and beasts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि अनेकविधद धातुगळन्नू, लोहगळ अदिरन्नू, पक्षिगळु गुंपागि निनाद माडुत्तिरुवुदन्नू, अद्भुतवागि तोरुत्तिद्द कणिवॆगळन्नू, नदी, सरोवर, बाविगळन्नू, विविध मृगगळन्नू, बहळष्टु घोररूपि पिशाच, उरग मतु??राक्षसरन्नू, अनेक चिलुमॆगळन्नू, तटाकगळन्नू, बॆट्ट-शिखरगळन्नू, नदि-सागरगळु मत्तु अवुगळ अद्भुत प्रवाहगळन्नु, काडॆम्मॆ-हंदि-करडि-हावुगळु ऎल्लवन्नू विदर्भाधिपन मगळु नोडिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -194,6 +219,11 @@ And she saw numberless snakes and goblins and Rakshasas of grim visage, and pool
 And the princess of Vidarbha saw there herds of buffaloes. And boars, and bears as well as serpents of the wilderness. And safe in virtue and glory and good fortune and patience, Damayanti wandered through those woods alone, in search of Nala.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पतिय व्यसनदिंद सोतुहोगिद्द आ तेजस्विनि, यशस्विनि, श्री, परम सहनाशक्तियन्नु हॊंदिद्द, नलनन्नु हुडुकुव ऒंदे ऒंदु विचारवन्निट्टुकॊंडिद्द नृपसुतॆ भैमियु अंथ दारुण अडवियन्नु सेरियू यावुदर कुरितू भय पट्टुकॊळ्ळलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यूथशो ददृशे चात्र विदर्भाधिपनन्दिनी।  
@@ -249,6 +279,11 @@ And the princess of Vidarbha saw there herds of buffaloes. And boars, and bears 
 And the royal daughter of Bhima, distressed only at her separation from her lord, was not terrified at aught in that fearful forest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ऒंदु शिलॆयमेलॆ कुळितुकॊंडु भर्तृशोकदिंद पीडितळाद विदर्भतनयॆयु दुःखितळागि विलपिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदर्भतनया राजन् विललाप सुदुःखिता।  
@@ -279,6 +314,13 @@ And the royal daughter of Bhima, distressed only at her separation from her lord
 <details><summary>Ganguli</summary>
 
 And, O king, seating herself down upon a stone and filled with grief, and every limb of hers trembling with sorrow on account of her husband, she began to lament thus: 'O king of the Nishadhas, O thou of broad chest and mighty arms, whither hast thou gone, O king, leaving me in this lone forest? O hero, having performed the Aswamedha and other sacrifices, with gifts in profusion (unto the Brahmanas), why hast thou, O tiger among men, played false with me alone? O best of men, O thou of great splendour, it behoveth thee. O auspicious one, to remember what thou didst declare before me, O bull among kings! And, O monarch, it behoveth thee also to call to mind what the sky-ranging swans spake in thy presence and in mine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दमयंतियु हेळिदळु: “सिंहोरस्क! महाबाहो! निषध जनाधिप! राजन्! ई निर्जन वनदल्लि नन्नन्नु बिट्टु ऎल्लि होगिरुवॆ?
+
+वीर! श्रीमंत दक्षिणॆगळन्नित्तु अश्वमेध मुंताद क्रतुगळन्नु माडिद नरव्याघ्र! नीनु ननगॆ हेगॆ सुळ्ळागि वर्तिसिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -312,6 +354,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! महाद्युति! पार्थिवर्षभ! कल्याण! नन्न ऎदुरु नीनु हेळिदुदन्नु सत्यवन्नागिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् त्वयोक्तं नरश्रेष्ठ तत् समक्षं महाद्युते।  
@@ -338,6 +385,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भूमिप! निन्न मत्तु नन्नॊडनॆ हंसपक्षिगळु हेळिद्दुदन्नु नॆनपिसिको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्चोक्तं विहगैर्हंसैः समीपे तव भूमिप।  
@@ -361,6 +413,11 @@ _दमयन्ती बोली—_ चौड़ी छातीवाले
 <details><summary>Ganguli</summary>
 
 O tiger among men, the four Vedas in all their extent, with the Angas and the Upangas, well-studied, on one side, and one single truth on the other, (are equal).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नाल्कू वेदगळन्नू सांगोपांगवागि सविस्तारवागि तन्नदागिसिकॊंड मनुजव्याघ्रनु सत्यवंतनल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -388,6 +445,11 @@ O tiger among men, the four Vedas in all their extent, with the Angas and the Up
 Therefore, O slayer of foes, it behoveth thee, O lord of men, to make good what thou didst formerly declare before me. Alas, O hero! warrior!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुघ्न! नरेश्वर! वीर! हिंदॆ नीनु नन्न ऎदिरु आडिद मातन्नु सत्यवन्नागिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादर्हसि शत्रुघ्न सत्यं कर्तुं नरेश्वर।  
@@ -413,6 +475,11 @@ Therefore, O slayer of foes, it behoveth thee, O lord of men, to make good what 
 O Nala!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हा वीर! अनघ! निनगॆ नानु इन्नु इष्टवे इल्लदवळादॆने? ई घोर अडवियल्लि याकॆ नीनु उत्तरिसुत्तिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हा वीर नल नामाहं नष्टा किल तवानघ।  
@@ -432,6 +499,11 @@ O Nala!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रौद्र दारुणाकारद अरण्यराजनु नन्नन्नु तिन्नलु बायि तॆरॆदिद्दानॆयादरू नीनु बंदु नन्नन्नु एकॆ रक्षिसुवुदिल्ल?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -458,6 +530,11 @@ O Nala!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अंदु नीनु सुभगे! निनगिंत बेरॆ यारू प्रियरिल्ल ऎंदु हेळिद्दॆ. कल्याण! नृप! हिंदॆ हेळिद ई मातन्नु सत्यगॊळिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे त्वदन्या काचिद्धि प्रियास्तीत्यब्रवीः सदा।  
@@ -477,6 +554,11 @@ O Nala!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! नाथ! ई पत्नियन्नु नीनु प्रीतिसुवुदे आदरॆ उन्मत्तळागि विलपिसुत्तिरुव ननगॆ याकॆ उत्तरिसुत्तिल्ल?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -499,6 +581,11 @@ O Nala!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वसुधाधिप! नानु कृशळागिद्देनॆ, दीनळागिद्देनॆ, विवर्णळागिद्देनॆ. अर्धवस्त्रवन्नु सुत्तिकॊंडु, एकांगियागि, अनाथळंतॆ विलपिसुत्तिद्देनॆ. पृथुलोचन! गुंपिनिंद बेरॆयाद हरिणियंतागिद्देनॆ. अरिकर्शन! मानार्ह! रोदिसुत्तिरुव नन्नन्नु याकॆ गौरविसुत्तिल्ल? माहाराज! महारण्यदल्लि एकाकियागि मातनाडुत्तिरुव सतिगॆ नीनु एकॆ उत्तरिसुत्तिल्ल?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -541,6 +628,11 @@ O Nala!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुलशीलोपसंपन्न! चारुसर्वांगशोभन! नरोत्तम! निन्नन्नु इंदु ई गिरिय मेलॆ काणुत्तिल्ल. नराधिप! नरश्रेष्ठ! सिंहव्याघ्रगळिंदॊडगूडिद ई महाघोर वनदल्लि मलगिद्दीया, कुळितिद्दीया, निंतिद्दीया अथवा नन्न शोकवन्नु हॆच्चिसलु हॊरटुहोगुत्तिद्दीया?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -589,6 +681,11 @@ Thou wert wont to say always, 'Save thee there existeth not one dear unto me.' O
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न शोकदिंद सोतुहोद, दुःखार्तळाद नानु ई अरण्यदल्लि नृप नलनन्नु नोडिद्दीरा अथवा भॆट्टियागिद्दीरा ऎंदु यारन्नु केळलि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रस्थितं वा नरश्रेष्ठ मम शोकविवर्धन।  
@@ -612,6 +709,11 @@ Thou wert wont to say always, 'Save thee there existeth not one dear unto me.' O
 <details><summary>Ganguli</summary>
 
 And, O king, why dost thou not return an answer to thy beloved wife bewailing and bereft of sense, although thou lovest her, being loved in return?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कळॆदुहोद परव्यूहविनाशक, महात्म, अभिरूपि नलन कुरितु ननगॆ हेळुववरु इल्लि यारिद्दारॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -638,6 +740,11 @@ And, O king, why dost thou not return an answer to thy beloved wife bewailing an
 <details><summary>Ganguli</summary>
 
 O king of the earth, O respected one, O represser of foes, O thou of large eyes, why dost thou not regard me, emaciated, and distressed and pale, and discoloured, and clad in a half piece of cloth, and alone, and weeping, and lamenting like one forlorn, and like unto a solitary doe separated from the herd?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु अन्वेषिसुत्तिरुव पद्मनिभेक्षण राज नलनु इल्लि इद्दानॆ ऎन्नुव मधुर वाख्यवन्नु इंदु इल्लि हेळुववरु यारिद्दारॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -673,6 +780,11 @@ O king of the earth, O respected one, O represser of foes, O thou of large eyes,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदो अल्लि श्रीमान् अरण्यराज चतुर्दंष्ट्र महाहनु शार्दूलनु नन्नन्नु भॆट्टियागलु ऎदुरागुत्तिद्दानॆ. अशंकितळागि अवनन्ने केळुत्तेनॆ:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरण्यराडयं श्रीमांश्चतुर्दंष्ट्रो महाहनुः ॥ ३१ ॥  
@@ -707,6 +819,11 @@ O king of the earth, O respected one, O represser of foes, O thou of large eyes,
 O illustrious sovereign, it is, I, Damayanti, devoted to thee, who, alone in this great forest, address thee. Wherefore, then, dost thou not reply unto me? Oh, I do not behold thee today on this mountain, O chief of men, O thou of noble birth and character with every limb possesed of grace! In this terrible forest, haunted by lions and tigers, O king of the Nishadhas, O foremost of men, O enhancer of my sorrows, (Wishing to know) whether thou art lying down, or sitting, or standing, or gone, whom shall I ask, distressed and woe-stricken on thy account, saying, 'Hast thou seen in this woods the royal Nala?' Of whom shall I in this forest enquire alter the departed Nala, handsome and of high soul, and the destroyer of hostile arrays?
 
 From whom shall I today hear the sweet words, viz., 'That royal Nala, of eyes like lotus-leaves, whom thou seekest, is even here?' Yonder cometh the forest-king, that tiger of graceful mien, furnished with four teeth and prominent cheeks. Even him will I accost fearlessly: Thou art the lord of all animals, and of this forest the king. Know me for Damayanti, the daughter of the king of the Vidarbhas, and the wife of Nala, destroyer of foes, and the king of the Nishadhas. Distressed and woe-stricken, I am seeking my husband alone in these woods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भवान्! मृगगळ अधिपति! कानन प्रभु! नन्नन्नु विदर्भराजतनयॆ दमयंति, अमित्रघाति निषधाधिपति नलन भार्यॆयॆंदु तिळि. पतियन्नु अन्वेशिसुत्ता ऒब्बळे कृपणळागि शोकदिंद सोतुहोगिद्देनॆ. मृगेंद्र! नीनु नलनन्नु कंडिद्दीया? आश्वासनॆ कॊडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -754,6 +871,11 @@ Do thou, O king of beasts, comfort me (with news of Nala) if thou hast seen him.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अरण्यनृपते! मृगश्रेष्ठ! ऒंदुवेळॆ नलन कुरितु मातनाडुवुदिल्लवादरॆ दुःखितळाद नन्नन्नु तिंदु विशोकळन्नागि माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा त्वं वनपते नलं यदि न शंससि।  
@@ -773,6 +895,11 @@ Do thou, O king of beasts, comfort me (with news of Nala) if thou hast seen him.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मृगराजनु अरण्यदल्लि नन्न ई विलापवन्नु केळि तन्नष्टक्के सागरवन्नु सेरलु सलिलवागि हरियुत्तिरुव नदिय कडॆ होगुत्तिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -799,6 +926,11 @@ Do thou, O king of beasts, comfort me (with news of Nala) if thou hast seen him.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शिलॆगळिंद कूडिद, पुण्यकर, आकाशवन्नॆ मुट्टुत्तवॆयो ऎंदु तोरुत्तिरुव ऎत्तरवागिरुव बहळ शिखरगळिंद कूडिद, अदर तप्पलिनल्लि गैरिकादि धातुगळन्नु हॊंदिरुव, विविध पलगळिंद भूषित, सिंह-हुलि-आनॆ-हंदि-बल्लूक मॊदलाद प्राणिगळिंद कूडिद, बहुविध पक्षिसंकुलगळ निनाददिंदॊडगूडिद, किंशुक-अशोक-बकुल-पुन्नागगळिंद शोभित, जलपक्षि संकुलगळिंद कूडिद नदि मत्तु शिखरगळिंद परिशोभित ई गिरिराजनन्नु नृपतिय कुरितु केळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -928,6 +1060,11 @@ Let me, then, for tidings of the king, ask this king of mountains, this high and
 O refuge (of the distressed)! O highly auspicious one! I bow to thee, O pillar of the earth! Approaching, I bow to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवन्! अचलश्रेष्ठ! दिव्यदर्शन! विशृत! बहुकल्याण! शरण्य! महीधर! निनगॆ नन्न नमस्कारगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन्नचलश्रेष्ठ दिव्यदर्शन विश्रुत ।  
@@ -951,6 +1088,11 @@ O refuge (of the distressed)! O highly auspicious one! I bow to thee, O pillar o
 <details><summary>Ganguli</summary>
 
 Know me for a king's daughter, and a king's daughter-in-law, and king's consort, Damayanti by name that lord of earth who ruleth the Vidarbhas, that mighty warrior-king Bhima by name, who protecteth the four orders, is my sire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु निन्नल्लिगॆ बंदु नमिसुत्तिद्देनॆ. नन्नन्नु राजपुत्रि, राजन सॊसॆ, राजन पत्नि, विश्रुत दमयंतियॆंदु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -979,6 +1121,11 @@ Know me for a king's daughter, and a king's daughter-in-law, and king's consort,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विदर्भाधिपति राज महारथि, चातुर्वण्यवन्नू रक्षिसुव भीम ऎंब हॆसरिन क्षितिपतियु नन्न पित.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा विदर्भाधिपतिः पिता मम महारथः।  
@@ -1002,6 +1149,11 @@ Know me for a king's daughter, and a king's daughter-in-law, and king's consort,
 <details><summary>Ganguli</summary>
 
 That best of kings celebrated the Rajasuya and Aswamedha sacrifices, with profuse gifts to the Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दक्षिणॆगळन्नु कॊट्टु राजसूय, अश्वमेध मॊदलाद क्रतुगळन्नु माडिद, पार्थिवश्रेष्ठ, सुंदर विशाल कण्णुगळन्नुळ्ळ, ब्रह्मण्य, साधुवृत्ति, सत्यवान्, अनसूयक, शीलवंत, सुसमाचार, पृथुश्री, धर्मविंचुषि, अरिगणगळन्नु जयिसिद, विदर्भरन्नु चॆन्नागि परिपालिसुत्तिरुव प्रभु अवन मगळे नानु. निन्न बळि बंदिद्देनॆ ऎंदु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1081,6 +1233,11 @@ Know me, O holy one, for his daughter, thus come to thee.
 That best of men--the celebrated ruler of the Nishadha--known by the name of Virasena of high fame, was my father-in-law.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाशैल! वीरसेन ऎंब तक्कुदाद हॆसरिनिंद विख्यात निषधद महानृपनु नन्न माव.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निषधेषु महाराजः श्वशुरो मे नरोत्तमः।  
@@ -1106,6 +1263,11 @@ That best of men--the celebrated ruler of the Nishadha--known by the name of Vir
 The son of that king, heroic and handsome and possessed of energy incapable of being baffled, who ruleth well the kingdom which hath descended to him from his father, is named Nala.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ राजन सुत वीर, श्रीमान्, सत्यपराक्रमि, क्रमदंतॆ प्राप्तवाद पितन ई राज्यवन्नु शासनमाडुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य राज्ञः सुतो वीरः श्रीमान् सत्यपराक्रमः।  
@@ -1129,6 +1291,11 @@ The son of that king, heroic and handsome and possessed of energy incapable of b
 <details><summary>Ganguli</summary>
 
 Know, O mountain, that of that slayer of foes, called also Punyasloka, possessed of the complexion of gold, and devoted to the Brahmanas, and versed in the Vedas, and gifted with eloquence,--of that righteous and Soma-quaffing and fire-adoring king, who celebrateth sacrifices and is liberal and warlike and who adequately chastiseth (criminals), I am the innocent spouse--the chief of his queens--standing before thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ ब्रह्मण्य, वेदविद्, वाग्मी, पुण्यकृत, सोमपोग्निचित्त, अरिंदम पुण्यश्लोकनु नल ऎंब हॆसरिनिंद केळल्पट्टिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1158,6 +1325,11 @@ Know, O mountain, that of that slayer of foes, called also Punyasloka, possessed
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यागमाडुत्तानॆ. दान माडुत्तानॆ. युद्ध माडुत्तानॆ. मत्तु सरियागि प्रशासन माडुत्तानॆ. अचलश्रेष्ठ! संपत्तन्नु कळॆदुकॊंडु पतियन्नू कळॆदुकॊंडु अनाथळागि व्यसनगॊंडिरुव नानु आ पति नरोत्तमनन्नु अन्वेषिसुत्ता इल्लिगॆ बंदिरुव अवन भार्यॆयॆंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यष्टा दाता च योद्धा च सम्यक् चैव प्रशासिता।  
@@ -1183,6 +1355,11 @@ Know, O mountain, that of that slayer of foes, called also Punyasloka, possessed
 <details><summary>Ganguli</summary>
 
 Despoiled of prosperity and deprived of (the company of my) husband without a protector, and afflicted with calamity, hither have I come, O best of mountains, seeking my husband. Hast thou, O foremost of mountains, with thy hundreds of peaks towering (into the sky) seen king Nala in this frightful forest?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अचलश्रेष्ठ! राज! गगनवन्नु मुट्टुत्तिरुव निन्न ई शत शृंगगळिंद ऎल्लियादरू ई दारुण वनदल्लि नलनन्नु नोडिद्दीया?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1217,6 +1394,13 @@ Despoiled of prosperity and deprived of (the company of my) husband without a pr
 <details><summary>Ganguli</summary>
 
 Hast thou seen my husband, that ruler of the Nishadhas, the illustrious Nala, with the tread of a mighty elephant, endued with intelligence, long-armed, and of fiery energy, possessed of prowess and patience and courage and high fame? Seeing me bewailing alone, overwhelmed with sorrow, wherefore, O best of mountains, dost thou not today soothe me with thy voice, as thy own daughter in distress?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गजेंद्रविक्रमि, धीमान्, दीर्घबाहु, अमर्शण, विक्रांत, सत्यवाग्मि, धीर, महायश, निषाधाधिपति नन्न पति नलनन्नु नीनु ऎल्लियादरू नोडिद्दीया?
+
+पर्वतश्रेष्ठ! ई पर्वतदल्लि एकाकियागि दुःखितळागि विलपिसुत्तिरुव निन्न मगळंतिरुव नन्नन्नु इंदु याकॆ संतयिसुत्तिल्ल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1255,6 +1439,11 @@ Hast thou seen my husband, that ruler of the Nishadhas, the illustrious Nala, wi
 O hero, O warrior of prowess, O thou versed in every duty, O thou adhering to truth--O lord of the earth, if thou art in this forest, then, O king, reveal thyself unto me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! विक्रांत! धर्मज्ञ! सत्यसंध! महीपते! राजन्! ई वनदल्लि इद्दरॆ निन्नन्नु काणिसिको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वीर विक्रान्त धर्मज्ञ सत्यसंध महीपते ॥ ५६ ॥  
@@ -1286,6 +1475,11 @@ O hero, O warrior of prowess, O thou versed in every duty, O thou adhering to tr
 <details><summary>Ganguli</summary>
 
 Oh, when shall I again hear the voice of Nala, gentle and deep as that of the clouds, that voice, sweet as Amrita, of the illustrious king, calling me Vidharva's daughter, with accents distinct, and holy, and musical as the chanting of the Vedas and rich, and soothing all my sorrows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नैषधन स्निग्ध, गंभीर, जीमूतस्वरसन्निभ, अमृतसमान आ मातुगळन्नु यावाग केळुवॆनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1320,6 +1514,11 @@ Oh, when shall I again hear the voice of Nala, gentle and deep as that of the cl
 <details><summary>Ganguli</summary>
 
 O king, I am frightened. Do thou, O virtuous one, comfort me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म राजन, शुभवाद, नन्न शोकवन्नु हरणमाडुव वैदर्भी ऎंदु करॆयुव आ मातन्नु ऎंदु केळुत्तेनॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1357,6 +1556,11 @@ O king, I am frightened. Do thou, O virtuous one, comfort me.'
 "Having addressed that foremost of mountain thus, Damayanti then went in a northerly direction. And having proceeded three days and nights, that best of women came to an incomparable penance grove of ascetics, resembling in beauty a celestial grove. And the charming asylum she beheld was inhabited and adorned by ascetics like Vasishtha and Bhrigu and Atri, self-denying and strict in diet, with minds under control, endued with holiness, some living on water, some on air, and some on (fallen) leaves, with passions in check, eminently blessed, seeking the way to heaven, clad in barks of trees and deer-skins, and with senses subdued. And beholding that hermitage inhabited by ascetics, and abounding in herds of deer and monkeys, Damayanti was cheered. And that best of women, the innocent and blessed Damayanti, with graceful eye-brows, and long tresses, with lovely hips and deep bosom, and face graced with fine teeth and with fine black and large eyes, in her brightness and glory entered that asylum.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीतियल्लि आ पार्थिवनंदिनि दमयंतियु गिरिश्रेष्ठनन्नुद्देशिसि मातनाडिद नंतर उत्तर दिशॆयल्लि हॊरटळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति सा तं गिरिश्रेष्ठमुक्त्वा पार्थिवनन्दिनी।  
@@ -1376,6 +1580,11 @@ O king, I am frightened. Do thou, O virtuous one, comfort me.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूरु हगलु मत्तु रात्रि प्रयाण माडि आ परमांगनॆयु अतुल तापसिगळिरुव दिव्य कानन अरण्यवॊंदन्नु कंडळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1400,6 +1609,11 @@ O king, I am frightened. Do thou, O virtuous one, comfort me.'
 <details><summary>Ganguli</summary>
 
 And saluting those ascetics grown old in practising austerities, she stood in an attitude of humility.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदु वसिष्ठ, भृगु, अत्रि मॊदलाद, नियत, संयम, अल्पाहारि, शुचिसमन्वित, नीरु अथवा वायुवन्ने सेविसुत्तिरुव, पत्राहारि, स्वर्गमार्गवन्ने नोडुत्तिरुव, जितेंद्रिय महाभागरिंद उपशोभितवागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1465,6 +1679,11 @@ And is it well with the beasts and birds of this asylum?
 And they answered, 'O beauteous and illustrious lady, prosperity attendeth us in every respect.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वल्कल-जिनगळन्नु धरिसिद्द, आ इंद्रियसंयमि मुनि-तापसिगळ रम्य आश्रम मंडलवन्नु नोडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वल्कलाजिनसंवीतैर्मुनिभिः संयतेन्द्रियैः ।  
@@ -1508,6 +1727,11 @@ And they answered, 'O beauteous and illustrious lady, prosperity attendeth us in
 <details><summary>Ganguli</summary>
 
 But, O thou of faultless limbs, tell us who thou art, and what thou seekest. Beholding thy beauteous form and thy bright splendour, we have been amazed. Cheer up and mourn not. Tell us, O blameless and blessed one, art thou the presiding deity of this forest, or of this mountain, or of this river?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाभाग! वानर मत्तितर नाना मृगगळु वासिसुत्तिरुव, तापसिगळु समान्वितरिरुव  आ आश्रमपदवन्नु नोडि, सुंदर हुब्बिन, सुकेशी, सुश्रोणी, सुकुचा, सुद्विजाननॆ, वर्चस्विनी, सुप्रतिष्ठॆ, संचितोद्यतगामिनी, वीरसेन सुतन प्रियॆ, स्त्रीरत्न, मनस्विनी, दमयंतियु आ आश्रमपदवन्नु प्रवेशिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1565,6 +1789,11 @@ Damayanti replied unto those ascetics, saying, 'O Brahmanas, I am not the goddes
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विनयावनतळागि निंतु आ तपोवृद्धरन्नु अभिनंदिसिदळु. सर्व तपस्विगळू “स्वागत!” ऎंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साभिवाद्य तपोवृद्धान् विनयावनता स्थिता।  
@@ -1590,6 +1819,11 @@ Damayanti replied unto those ascetics, saying, 'O Brahmanas, I am not the goddes
 O Rishis of ascetic wealth, know that I am a human being.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि तपोधनरु अवळन्नु यथावत्तागि सत्करिसि, कुळितुकॊळ्ळलु हेळि, “नावु एनु माडबहुदु? हेळु!” ऎंदु केळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूजां चास्या यथान्यायं कृत्वा तत्र तपोधनाः।  
@@ -1611,6 +1845,11 @@ O Rishis of ascetic wealth, know that I am a human being.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वरारोहॆयु अवरिगॆ हेळिदळु: “महाभागरे! इल्लि निम्म तपस्सु, अग्नि, धर्म, मृगपक्षिगळु मत्तु अनघराद नीवु कुशलदिंदिद्दीरा? स्वधर्मदल्लि निरतरागिद्दीरा?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1649,6 +1888,15 @@ O Rishis of ascetic wealth, know that I am a human being.
 I will relate my history in detail.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु उत्तरिसिदरु: “भद्रे! यशस्विनी! इल्लि ऎल्लवू कुशलवागिदॆ. आदरॆ सर्वानवद्यांगियाद नीनु यारु मत्तु एनु माडलु इच्चिसिरुवॆ हेळु.
+
+निन्न ई परम रूप मत्तु कांतियन्नु नोडि नावॆल्ल बहुविस्मितरागिद्देवॆ. दुःखिसबेड, संतविसिको.
+
+कल्याणी! अनिंदिते! नीनु ई अरण्य, पर्वत अथवा नदिगळ महा देवियागिरबहुदे? सत्यवन्नु हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रूहि सर्वानवद्याङ्गि का त्वं किं च चिकीर्षसि।  
@@ -1676,6 +1924,11 @@ I will relate my history in detail.
 <details><summary>Ganguli</summary>
 
 Do ye listen to me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“अल्ल. विप्ररे! नानु ई अरण्यद, गिरिय अथवा नदिय देवतॆयल्ल!” ऎंदु अवळु ऋषिगळिगॆ हेळिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1713,6 +1966,11 @@ Do ye listen to me.
 There is a king--the mighty ruler of the Vidarbhas--Bhima by name. O foremost of regenerate ones, know me to be his daughter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“तपोधनराद नीवॆल्लरू नन्नन्नु मानुषियॆंदु तिळियिरि. नीवु केळुत्तीरि ऎंदादरॆ नानु सर्ववन्नू विस्तारवागि हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विस्तरेणाभिधास्यामि तन्मे शृणुत सर्वशः।  
@@ -1738,6 +1996,15 @@ There is a king--the mighty ruler of the Vidarbhas--Bhima by name. O foremost of
 <details><summary>Ganguli</summary>
 
 The wise ruler of the Nishadhas, Nala by name, of great celebrity, heroic, and ever victorious in battle, and learned, is my husband.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तमरे! नानु विदर्भद भीम ऎंब हॆसरिन महाद्युति महीपालन तनयॆ ऎंदु सर्वरू तिळियिरि.
+
+धीमान्, महायश, वीर, संग्रामगळल्लि विजयि, विद्वान्, विशांपति, नल ऎंब हॆसरिन निषधाधिपतियु नन्न पति.
+
+अवनु देवतॆगळ अर्चनपरनागिद्दनु. द्विजरे मॊदलाद जनर वत्सलनागिद्दनु मत्तु निषधवंशद महाभाग महाद्युति दॊरॆयागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1773,6 +2040,11 @@ Engaged in the worship of the gods, devoted to the twice-born ones, the guardian
 The celebrator of great sacrifices, versed in the Vedas and their branches, the destroyer of enemies in battle, and like unto the sun and the moon in splendour, is he.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यवाग्मि, धर्मविद, प्राज्ञ, सत्यसंध, अरिमर्दन, ब्रह्मण्य, दैवतपर, श्रीमान् मत्तु परपुरंजय, देवराज समद्युति, विशालाक्ष, पूर्णेंदुवदन नल ऎंब हॆसरिन नृपश्रेष्ठनु नन्न पति.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोप्ता निषधवंशस्य महातेजा महाबलः।  
@@ -1804,6 +2076,13 @@ The celebrator of great sacrifices, versed in the Vedas and their branches, the 
 That king devoted to truth and religion was summoned to dice by certain deceitful persons of mean mind and uncultured soul and of crooked ways, and skilful in gambling, and was deprived of wealth and kingdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदवेदांगपारंगतनागिद्द अवनु प्रधान क्रतुगळन्नु नॆरवेरिसिदनु. रवि-सोम समप्रभनाद अवनु युद्धदल्लि तन्न स्पर्धाळुगळन्नु संहरिसिदनु.
+
+कॆलवु निकृतिप्रज्ञ, अकल्याण, नराधमरु सत्यधर्म परायणनाद आ पृथिवीपालनन्नु जूजाडलु करॆदरु मत्तु जूजिनल्लि कुशलरागिद्द अवरु राज्य-संपत्तन्नु गॆद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सपत्नानां मृधे हन्ता रविसोमसमप्रभः।  
@@ -1831,6 +2110,13 @@ That king devoted to truth and religion was summoned to dice by certain deceitfu
 Know that I am the wife of that bull among kings, known to all by the name of Damayanti, anxious to find out my (missing) lord.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दमयंतियॆंदु विख्यातळाद नानु आ राजर्षभन पत्नि. पतियन्नु काणलु कातुरळागिद्देनॆ[^bmr_03_061_61_1].
+
+[^bmr_03_061_61_1]: नळनु तन्नन्नु बिट्टु होदद्दन्नु इल्लि दमयंतियु मुनिगळिगॆ हेळुवुदिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य मामवगच्छध्वं भार्यां राजर्षभस्य वै।  
@@ -1856,6 +2142,11 @@ Know that I am the wife of that bull among kings, known to all by the name of Da
 <details><summary>Ganguli</summary>
 
 In sadness of heart am I wandering among woods, and mountains, and lakes, and rivers, and tanks and forests, in search of that husband of mine--Nala, skilled in battle, high-souled, and well-versed in the use of weapons, O hath king Nala, the lord of the Nishadhas, come to this delightful asylum of your holy selves?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ रणविशारद, महात्म, कृतास्त्र पति नलनन्नु अन्वेषिसुत्ता ई वन-गिरि-सरोवर-नदिगळल्लि, रम्य हुल्लुगावलुगळल्लि, मत्तु सर्व अरण्यगळल्लि दुःखितळागि संचरिसुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1887,6 +2178,13 @@ In sadness of heart am I wandering among woods, and mountains, and lakes, and ri
 It is for him, O Brahmanas, that I have come to this dreary forest full of terrors and haunted by tigers and other beasts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नल ऎंब हॆसरिन निषाध जनाधिप नृपनु निम्म ई पुण्य तपोवनक्कॆ ऎंदादरू बंदिद्दने?
+
+विप्ररे! अवन सलुवागिये नानु ई भयंकर, घोर, शार्दूलमृगगळिंद कूडिद, दारुण वनवन्नु सेरिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिद् भगवतां रम्यं तपोवनमिदं नृपः।  
@@ -1912,6 +2210,11 @@ It is for him, O Brahmanas, that I have come to this dreary forest full of terro
 <details><summary>Ganguli</summary>
 
 If I do not see king Nala within a few days and nights, I shall seek my good by renouncing this body.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नु कॆलवे अहोरात्रिगळल्लि नृप नलनन्नु नोडदिद्दरॆ नन्न देहवन्नु त्यागमाडि श्रेय लोकक्कॆ होगुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1944,6 +2247,11 @@ If I do not see king Nala within a few days and nights, I shall seek my good by 
 Of what use is my life without that bull among men? How shall I live afflicted with grief on account of my husband?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पुरुषर्षभनन्नु बिट्टु नन्न जीवनदल्लि बेरॆ यावुदादरू अर्थविदॆये? भर्तृशोकपीडितळाद ननगॆ इन्नु याव भविष्यविदॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 को नु मे जीवितेनार्थस्तमृते पुरुषर्षभम्।  
@@ -1969,6 +2277,11 @@ Of what use is my life without that bull among men? How shall I live afflicted w
 Unto Bhima's daughter, Damayanti, lamenting forlorn in that forest, the truth-telling ascetics replied, saying, 'O blessed and beauteous one, we see by ascetic power that the future will bring happiness to thee, and that thou wilt soon behold Naishadha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति एकांगियागि अरण्यदल्लि विलपिसुत्तिरुव भीमनंदिनि दमयंतिगॆ सत्यवादि तापसरु उत्तरिसिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा विलपतीमेकामरण्ये भीमनन्दिनीम् ।  
@@ -1988,6 +2301,11 @@ Unto Bhima's daughter, Damayanti, lamenting forlorn in that forest, the truth-te
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“शुभे! कल्याणि! निनगॆ कल्याणवागुत्तदॆ. रिपुनिघाति, निषाधाधिपति नल नैषधनन्नु शीघ्रदल्लिये काणुत्तीयॆ ऎंदु नम्म तपस्सिन मूलक तिळिदिद्देवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2019,6 +2337,11 @@ Unto Bhima's daughter, Damayanti, lamenting forlorn in that forest, the truth-te
 O daughter of Bhima, thou wilt behold Nala, the lord of the Nishadhas, the slayer of foes, and the foremost of the virtuous freed from distress.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भैमि! आ श्रेष्ठ अरिंदम धर्मभूतनु पीडॆयिंद बिडुगडॆहॊंदि, सर्वपापगळिंद विमुक्तनागि, सर्वरत्नगळन्नु पडॆदु अदे श्रेष्ठ नगरदल्लि प्रशासनमाडुत्तिरुवुदन्नु नीनु काणुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निषधानामधिपतिं नलं रिपुनिपातिनम् ।  
@@ -2044,6 +2367,11 @@ O daughter of Bhima, thou wilt behold Nala, the lord of the Nishadhas, the slaye
 <details><summary>Ganguli</summary>
 
 And O blessed lady, thou wilt behold the king--thy lord--freed from all sins and decked with all kinds of gems, and ruling the selfsame city, and chasting his enemies, and striking terror into the hearts of foes, and gladdening the hearts of friends, and crowned with every blessing.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कल्याणी! द्वेषिगळिगॆ भयवन्नु कॊडुव, सुहृदयर शोकवन्नु नाशपडिसुव, अभिजनर कल्याणवन्नु माडुव, निन्न पति नृपनन्नु नोडुववळिद्दीयॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2086,6 +2414,13 @@ And O blessed lady, thou wilt behold the king--thy lord--freed from all sins and
 "'Having spoken unto that princess--the beloved queen of Nala--the ascetics with their sacred fires and asylum vanished from sight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नलन इष्ट महिषि, पार्थिवात्मजॆगॆ ई रीति हेळिद आ तापसिगळु अग्निहोत्र मत्तु आश्रमगळ सहित अंतर्धानरादरु[^bmr_03_061_61_2].
+
+[^bmr_03_061_61_2]: आश्रम संकुल, तापसिगळु इवॆल्लवू दमयंतिय भ्रमॆयू आगिरबहुदे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा नलस्येष्टां महिषीं पार्थिवात्मजाम्।  
@@ -2122,6 +2457,11 @@ And O blessed lady, thou wilt behold the king--thy lord--freed from all sins and
 And beholding that mighty wonder, the daughter-in-law of king Virasena, Damayanti of faultless limbs, was struck with amazement.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महदाश्चर्यवन्नु कंड वीरसेनन सॊसॆ अनवद्यांगि दमयंतियु विस्मितळादळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा दृष्ट्वा महदाश्चर्यं विस्मिता ह्यभवत् तदा।  
@@ -2141,6 +2481,11 @@ And beholding that mighty wonder, the daughter-in-law of king Virasena, Damayant
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नानु नोडिद्दुदु स्वप्नवे? इल्लि नडॆदद्दादरू एनु? आ ऎल्ल तापसरू ऎल्लिद्दारॆ? फलपुष्पशोभित, सुंदर गिरिगळु मत्तु नाना द्विजरिंद कूडिद, रम्य पुण्यजलद नदियिद्दिद्द आ आश्रम मंडलवु ऎल्लि होयितु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2192,6 +2537,11 @@ And she asked herself, 'Was it a dream that I saw? What an occurrence hath taken
 And after thinking so for some time, Bhima's daughter, Damayanti of sweet smiles melancholy and afflicted with grief on account of her lord, lost the colour of her face (again).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुचिस्मितॆ भीमसुतॆ दमयंतियु योचनॆयल्लि बिद्दु, भर्तृशोकपरळागि, दीनळागि, विवर्णवदनळादळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्यात्वा चिरं भीमसुता दमयन्ती शुचिस्मिता।  
@@ -2217,6 +2567,13 @@ And after thinking so for some time, Bhima's daughter, Damayanti of sweet smiles
 <details><summary>Ganguli</summary>
 
 And going to another part of the wood, she saw an Asoka tree.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळु बेरॊंदु स्थळक्कॆ होगि अल्लि ऒंदु अशोक वृक्षवन्नु नोडि बाष्पगळिंद संदिग्ध दनियल्लि, कण्णुगळल्लि अश्रुगळु तुंबि विलपिसिदळु.
+
+तन्न रॆंबॆगळ भारक्कॆ बग्गिद्द, पक्षिगळ निनाददिंद मनसॆळॆयुत्तिद्द, पुष्पित आ तरुश्रेष्ठ अशोकद बळि होदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2247,6 +2604,11 @@ And going to another part of the wood, she saw an Asoka tree.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ई वनमद्यदल्लि निंतिरुव ई श्रीमान् वृक्षवु बहु चिगुरुगळिंद शोभिसि द्रमिडदंतॆ सुंदरवागिरुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2282,6 +2644,13 @@ And approaching that first of trees in the forest, so charming with blossoms and
 Hast thou seen my beloved husband, the ruler of the Nishadhas, clad in half a piece of cloth, with delicate skin, that hero afflicted with woe and who hath come into this wilderness?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नोडलु सुंदरवाद अशोकवे! नन्न दुःखवन्नु दूरमाडु. शोक, भय, बाधॆगळ रहितनाद नृपनन्नु ऎल्लियादरू नोडिद्दीया?
+
+अरिदमन, दमयंतिय प्रिय पति निषाधर अधिपति नन्न प्रिय नल ऎन्नुववनन्नु नोडिद्दीया?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशोकां कुरु मां क्षिप्रमशोक प्रियदर्शन।  
@@ -2311,6 +2680,11 @@ Hast thou seen my beloved husband, the ruler of the Nishadhas, clad in half a pi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+एकवस्त्रार्धवन्नु सुत्तिकॊंडु ई अरण्यक्कॆ आगमिसिरुव सुकुमार तनु मत्तु त्वचॆयन्नु हॊंदिद, व्यसनदिंद आर्दितनाद, वीरनन्नु तोरिसु. अशोक ऎन्नुव निन्न हॆसरन्नु सत्यवन्नागि माडि नन्न शोकवन्नु नाशपडिसु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2372,6 +2746,11 @@ O Asoka tree, do thou free me from grief!
 O Asoka, vindicate thy name, for Asoka meaneth destroyer of grief. And going round that tree thrice, with an afflicted heart, that best of women, Bhima's daughter, entered a more terrible part of the forest. And wandering in quest of her lord, Bhima's daughter beheld many trees and streams and delightful mountains, and many beasts and birds, and caves, and precipices, and many rivers of wonderful appearance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति आर्तळाद वरांगनॆ भैमियु आ अशोक वृक्षवन्नु मूरुसारि सुत्तुवरॆदु, अदक्कू हॆच्चिन दारुण प्रदेशवॊंदक्कॆ होदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं साशोकवृक्षं तमार्ता वै परिगम्य ह।  
@@ -2397,6 +2776,11 @@ O Asoka, vindicate thy name, for Asoka meaneth destroyer of grief. And going rou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पतियन्नु अन्वेषिसुत्ता आ भीमसुतॆयु हलवारु वृक्षगळु, अनेक झरिगळु, अनेक पर्वतगळु, अनेक मृगपक्षिगळु, कंदर-कणिवॆगळु मत्तु अद्भुत नदिगळन्नु नोडिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2434,6 +2818,11 @@ O Asoka, vindicate thy name, for Asoka meaneth destroyer of grief. And going rou
 And as she proceeded she came upon a broad way where she saw with wonder a body of merchants, with their horses and elephants, landing on the banks of a river, full of clear and cool water, and lovely and charming to behold, and broad, and covered with bushes of canes, and echoing with the cries of cranes and ospreys and Chakravakas, and abounding in tortoises and alligators and fishes, and studded with innumerable islets.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ होगुत्तिरुवाग मार्गदल्लि शुचिस्मितॆ दमयंतियु आनॆ-कुदुरॆ-रथगळ संकुलगळॊंदिगॆ प्रसन्न सलिलदिंदॊडगूडिद शुभ मत्तु रम्य नदिय कडॆ होगुत्तिद्द ऒंदु दॊड्ड प्रयाणिकर गुंपन्नु कंडळु.  विस्तीर्णवाद आ आनंदकर नदियल्लि तंपाद नीरित्तु, कळॆगळिद्दवु. क्रौंच, कुरर मत्तु चक्रवाकगळ करॆगळ गद्दलदिंदॊडगूडित्तु. आमॆ, मॊसळॆगळिंदॊडगूडित्तु. मरळु मत्तु द्वीपगळन्नु हॊंदित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रोद्‌घुष्टां क्रौञ्चकुररैश्चक्रवाकोपकूजिताम् ।  
@@ -2465,6 +2854,11 @@ And as she proceeded she came upon a broad way where she saw with wonder a body 
 And as soon as as she saw that caravan, the beauteous and celebrated wife of Nala, wild like a maniac, oppressed with grief, clad in half a garment, lean and pale and smutted, and with hair covered with dust, drew near and entered into its midst.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महा दंडन्नु नोडिद वरारोहॆ यशस्विनी नलपत्नियु ओडि होगि आ दंडिन मध्यदल्लि सेरिकॊंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा दृष्ट्वैव महासार्थं नलपत्नी यशस्विनी।  
@@ -2489,6 +2883,11 @@ And as soon as as she saw that caravan, the beauteous and celebrated wife of Nal
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्धवे वस्त्रवन्नु धरिसिद्द, कृशळागिद्द, विवर्णळागिद्द, मलिनळागिद्द, धूळुतुंबिद तलॆगूदलिन आ शोकार्तॆयु हुच्चियंतॆ कंडळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2520,6 +2919,11 @@ And as soon as as she saw that caravan, the beauteous and celebrated wife of Nal
 And beholding her, some fled in fear, and some became extremely anxious, and some cried aloud, and some laughed at her, and some hated her.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळन्नु नोडिद कॆलवु जनरु भीतरागि ओडिदरु. कॆलवरु चिंतापररादरु. मत्तु इन्नु कॆलवरु मातनाडिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां दृष्ट्वा तत्र मनुजाः केचिद् भीताः प्रदुद्रुवुः।  
@@ -2543,6 +2947,11 @@ And beholding her, some fled in fear, and some became extremely anxious, and som
 <details><summary>Ganguli</summary>
 
 And some, O Bharata, felt pity for, and even addressed, her, saying, 'O blessed one, who art thou, and whose?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! कॆलवरु नक्करॆ इन्नु कॆलवरु असह्य पट्टुकॊंडरु. अदरॆ कॆलवरु अवळमेलॆ दयपट्टुकॊंडु केळिदरु: “कल्याणि! नीनु यारु? नीनु यारवळु? वनदल्लि एनन्नु अरसुत्तिद्दीयॆ? निन्नन्नु नोडि नीनु मनुष्यळे ऎंदु व्यथितरागिद्देवॆ. सत्यवन्नु हेळु. नीनु ई वन, पर्वत अथवा दिक्किन देवतॆये? कल्याणि! नावु निन्न शरणागुत्तेवॆ. वरांगनॆ! नीनु यक्षियो अथवा राक्षसियो? अनिंदिते! नीनु यारिद्दरू नमगॆ ऒळ्ळॆय अदृष्टवन्नित्तु रक्षिसु. कल्याणि! ई नम्म दंडु इल्लिंद शीघ्रवागि क्षेमदिंद हॊरडुवंतॆ माडु. निन्नन्नु शरणु होगुत्तेवॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2644,6 +3053,11 @@ Art thou a female Yaksha, or a female Rakshasa, or a celestial damsel?
 O thou of faultless features, do thou bless us wholly and protect us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दंडिनल्लि प्रयाणिसुत्तिद्दवर ई मातुगळिगॆ नृपात्मजॆ, भर्तृव्यसन दुःखितळाद साध्वि दमयंतियु दंडिन नायक मत्तु दंडिन इतर जनरिगॆ, वृद्धरिगॆ बालकरिगॆ मत्तु दंडिन मार्गदर्शिगळिगॆ उत्तरिसिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथोक्ता तेन सार्थेन दमयन्ती नृपात्मजा।  
@@ -2671,6 +3085,11 @@ O thou of faultless features, do thou bless us wholly and protect us.
 And, O blessed one, do thou so act that his caravan may soon go hence in prosperity and that the welfare of all of us may be secured.' Thus addressed by that caravan, the princess Damayanti, devoted to her husband and oppressed by the calamity that had befallen her, answered, saying, 'O leader of the caravan, ye merchants, ye youths, old men, and children, and ye that compose this caravan, know me for a human being. I am the daughter of a king, and the daughter in-law of a king, and the consort also of a king, eager for the sight of my lord.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नानॊब्ब मानुषि. मनुजधिपतिय सुतॆ, नृपन सॊसॆ, मत्तु पतियन्नु नोडलु कातरिसुत्तिरुव राजभार्यॆ ऎंदु तिळियिरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सार्थवाहं च सार्थं च जना ये चात्र केचन।  
@@ -2696,6 +3115,11 @@ And, O blessed one, do thou so act that his caravan may soon go hence in prosper
 <details><summary>Ganguli</summary>
 
 The ruler of the Vidarbhas is my father, and my husband is the lord of the Nishadhas, named Nala. Even now I am seeking that unvanquished and blessed one.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विदर्भराज नन्न पित मत्तु अपराजित महाभाग नल ऎंब हॆसरिन नैषध राजनु नन्न पति. अवनन्ने नानु अरसुत्तिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2734,6 +3158,11 @@ The ruler of the Vidarbhas is my father, and my husband is the lord of the Nisha
 If ye have chanced to see my beloved one, king Nala, that tiger among men, that destroyer of hostile hosts, O tell me quick.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न प्रिय, पार्थिवशार्दूल, अमित्रगणसूदन, नृपति नलनन्नु नोडिद्दरॆ बेग हेळि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि जानीत नृपतिं क्षिप्रं शंसत मे प्रियम्।  
@@ -2761,6 +3190,11 @@ Thereupon the leader of that great caravan, named Suchi, replied unto Damayanti 
 O thou of sweet smiles, I am a merchant and the leader of this caravan.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग शुचि ऎन्नुव आ दॊड्ड दंडिन प्रभु, दंडिन नायकनु अवळिगॆ हेळिदनु: “कल्याणि! नन्न मातन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामुवाचानवद्याङ्गीं सार्थस्य महतः प्रभुः।  
@@ -2784,6 +3218,11 @@ O thou of sweet smiles, I am a merchant and the leader of this caravan.
 <details><summary>Ganguli</summary>
 
 O illustrious lady, I have not seen any man of the name of Nala.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुचिस्मिते! नानु ई दंडिन नायक सार्थवाह. यशस्विनी! नल ऎन्नुव यारन्नू नानु नोडिल्ल. ई कष्ट वनदल्लि आनॆ, चिरतॆ, ऎम्मॆ, हुलि, करडि मत्तु जिंकॆगळन्नु नोडिद्देनॆ. मनुष्यरु यारू इल्लि वासिसुत्तिल्ल. यक्षराज मणिभद्रनु मंगळवन्नुंटु माडलि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2856,6 +3295,11 @@ Except thee, I have not met with any man or woman here, so help us now Manibhadr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवळु ऎल्ल वर्तकर दंडिन नायकनिगॆ केळिदळु: “ई दंडु ऎल्लिगॆ होगुत्तिदॆ? दयविट्टु हेळु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साब्रवीद् वणिजः सर्वान् सार्थवाहं च तं ततः।  
@@ -2886,6 +3330,11 @@ Except thee, I have not met with any man or woman here, so help us now Manibhadr
 The leader of the band said, 'O daughter of a great king, for the purpose of profit this caravan is bound direct for the city of Suvahu, the truth-telling ruler of the Chedis.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सार्थवाहनु हेळिदनु: “इदु सत्यवादि चेदिराज सुबाहुविन सार्थ. मनुजात्मजे! क्षिप्रवागि लाभवन्नु पडॆयलु आ राज्यक्कॆ होगुत्तिद्देवॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सार्थोऽयं चेदिराजस्य सुबाहोः सत्यदर्शिनः।  
@@ -2895,6 +3344,11 @@ The leader of the band said, 'O daughter of a great king, for the purpose of pro
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _सार्थवाहने कहा—_ राजकुमारी! हमारा यह दल शीघ्र ही सत्यदर्शी चेदिराज सुबाहुके जनपद (नगर)-में विशेष लाभके उद्देश्यसे जायगा॥१३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि नलोपाख्यानदल्लि दमयंती मत्तु सार्थवाहन भेटि ऎन्नुव अरवत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

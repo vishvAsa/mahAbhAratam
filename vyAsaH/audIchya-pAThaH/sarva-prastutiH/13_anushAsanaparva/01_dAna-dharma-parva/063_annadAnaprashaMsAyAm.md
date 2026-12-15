@@ -14,6 +14,11 @@ title_full = "063 अन्नदानका विशेष माहात्
 
 अन्नदानका विशेष माहात्म्य
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नारदन मातुगळल्लि अन्नदानद प्रशंसॆ (1-42). भीष्मनु अन्नदान माडिदवरिगॆ दॊरकुव भुवनगळन्नु वर्णिसिदुदु (43-51).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "063 अन्नदानका विशेष माहात्
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'When a king becomes desirous of making gifts in this world, what, indeed, are those gifts which he should make, O best of the Bharatas, unto such Brahmanas as are possessed of superior accomplishments? What gift is that by which the Brahmanas become immediately gratified?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भरतसत्तम! दानमाडबयसिद महीपतियु ई लोकदल्लि गुणाधिक विप्ररिगॆ याव दानगळन्नु नीडबेकु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +75,11 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदन्नु दानमाडुवुदरिंद ब्राह्मणनु तक्षणवे तृप्तनागुत्तानॆ? महाबाहो! अंथह महा पुण्यकर्मद फलवन्नु ननगॆ हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केन तुष्यन्ति ते सद्यः किं तुष्टाः प्रदिशन्ति च।  
@@ -88,6 +103,11 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 <details><summary>Ganguli</summary>
 
 What fruits do they bestow in return? O thou of mighty arms, tell me what is the high reward attainable through the merit arising from gifts. What gifts, O king, are productive of rewards both here and hereafter? I desire to hear all this from thee. Do thou discourse to me on all this in detail.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! यावुदन्नु कॊडुवुदरिंद इहदल्लि मत्तु परलोकदल्लि फलवन्नु नीडुत्तदॆ? अदन्नु केळ बयसुत्तेनॆ. विस्तारवागि अदर कुरितु नीनु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -128,6 +148,11 @@ What fruits do they bestow in return? O thou of mighty arms, tell me what is the
 "Narada said, 'The deities and all the Rishis applaud food. The course of the world and the intellectual faculties have all been established on food. There has never been, nor will be any gift that is equal to the gifts of food. Hence, men always desire particularly to make gifts of food. In this world, food is the cause of energy and strength. The life-breaths are established on food.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “इदे विषयवन्नु नानु हिंदॆ देवदर्शन नारदनिगॆ केळिद्दॆ. भारत! अवनु एनु हेळिद्दनो अदन्ने नानु निनगॆ हेळुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इममर्थं पुरा पृष्टो नारदो देवदर्शनः।  
@@ -156,6 +181,13 @@ _भीष्मजीने कहा—_ युधिष्ठिर! यह�
 <details><summary>Ganguli</summary>
 
 It is food that upholds the wide universe, O puissant one.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “देवतॆगळु मत्तु ऋषिगणगळु अन्नवन्ने प्रशंसिसुत्तारॆ. अन्नदिंदले लोकयात्रॆयु नडॆयुत्तदॆ. यज्ञ मत्तु ऎल्लवू अन्नदल्लिये प्रतिष्ठितगॊंडिवॆ. [^bmr_13_062_62_1]
+
+[^bmr_13_062_62_1]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: ब्राह्मणार्थे गवार्थे वा राष्ट्रघातेऽथ स्वामिनः।   कुलस्त्रीणां परिभवे मृतास्ते भूमिदैः समाः।।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -190,6 +222,11 @@ All classes of men, householders and mendicants and ascetics, exist, depending u
 A gift of food made unto even a Chandala or a dog is never lost. That man who makes a gift of clean food unto a person on the way who is toil-worn and unknown to the giver, is sure to acquire great merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अन्नद समान दानवु हिंदॆ इरलिल्ल मुंदॆ इरुवुदू इल्ल. आदुदरिंद मानवरु विशेषवागि अन्नवन्ने दानमाड बयसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्नेन सदृशं दानं न भूतं न भविष्यति।  
@@ -215,6 +252,11 @@ A gift of food made unto even a Chandala or a dog is never lost. That man who ma
 The man who gratifies with gifts of food the Pitris, the deities, the Rishis, the Brahmanas, and guests arrived at his abode, acquires merit whose measure is very large.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! अन्नवे लोकदल्लि शरीरद बलवन्नु हॆच्चिसुत्तदॆ. अन्नवन्नु अवलंबिसिये प्राणगळु निंतिवॆ. ई संपूर्ण विश्व जगत्तन्नु अन्नवे धारणॆमाडिकॊंडिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्नमूर्जस्करं लोके प्राणाश्चान्ने प्रतिष्ठिताः।  
@@ -235,6 +277,11 @@ The man who gratifies with gifts of food the Pitris, the deities, the Rishis, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लि गृहस्थ, वानप्रस्थ मत्तु भिक्षु इवरॆल्लरू अन्नदिंदले जीविसुत्तारॆ. अन्नदिंदले प्राणवु हुट्टुत्तदॆ. ई विषयवु प्रत्यक्षवागिदॆ. अदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्नाद्‌ गृहस्था लोकेऽस्मिन्‌ भिक्षवस्तापसास्तथा।  
@@ -254,6 +301,11 @@ The man who gratifies with gifts of food the Pitris, the deities, the Rishis, th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न कल्याणवन्नु बयसुववनु तन्न कुटुंबक्कॆ कष्टबंदरू महात्म ब्राह्मणनिगॆ अन्नवन्नु भिक्षवागि कॊडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -281,6 +333,11 @@ The man who gratifies with gifts of food the Pitris, the deities, the Rishis, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+याचिसुव सुपात्र ब्राह्मणनिगॆ अन्नवन्नु नीडुववनु परलोकदल्लि तनगागि ऒंदु श्रेष्ठ निधियन्नु सिद्धगॊळिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणायाभिरूपाय यो दद्यादन्नमर्थिने ।  
@@ -301,6 +358,11 @@ The man who gratifies with gifts of food the Pitris, the deities, the Rishis, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कल्याणवन्नु बयसुव गृहस्थनु प्रयाणदल्लि बळलि मनॆगॆ बंद अर्ह वृद्धनन्नु आदरणीय अतिथियंतॆ पूजिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रान्तमध्वनि वर्तन्तं वृद्धमर्हमुपस्थितम् ।  
@@ -320,6 +382,11 @@ The man who gratifies with gifts of food the Pitris, the deities, the Rishis, th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! उक्किबरुत्तिरुव कोपवन्नु तॊरॆदु सुशीलनागि मात्सर्यवन्नु कळॆदुकॊंडु अन्नवन्नु नीडुववनु इह मत्तु परलोकगळल्लि सुखवन्नु पडॆयुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +414,11 @@ The man who gratifies with gifts of food the Pitris, the deities, the Rishis, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनॆगॆ बंदवनन्नु ऎंदू अपमानिसबारदु मत्तु कुक्कबारदु. एकॆंदरॆ चंडाल अथवा नायिगू कॊट्ट अन्न दानवु नाशवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नावमन्येदभिगतं न प्रणुद्यात् कदाचन।  
@@ -372,6 +444,11 @@ The man who gratifies with gifts of food the Pitris, the deities, the Rishis, th
 That person who having committed even a heinous sin makes a gift of food unto one that solicits, or unto a Brahmana, is never stupefied by that heinous sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कष्टदल्लिरुव अपरिचित दारिहोकनिगॆ प्रसन्नतापूर्वक अन्नवन्नु नीडुववनिगॆ महा धर्मवु प्राप्तवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो दद्यादपरिक्लिष्टमन्नमध्वनि वर्तते ।  
@@ -391,6 +468,11 @@ That person who having committed even a heinous sin makes a gift of food unto on
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! पितृ, देवतॆगळु, ऋषिगळु, विप्ररु मत्तु अतिथिगळिगॆ याव नरनु अन्नवन्नित्तु संतुष्टगॊळिसुत्तानो अवन पुण्यवु दॊड्डदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -423,6 +505,11 @@ That person who having committed even a heinous sin makes a gift of food unto on
 A gift of food made unto a Brahmana becomes inexhaustible.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पापकर्मगळन्नु माडिद्दरू याचकनिगॆ, अदरल्लू विशेषवागि ब्राह्मणनिगॆ, अन्नवन्नु नीडिदवनु पापदिंद मुक्तनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वातिपातकं कर्म यो दद्यादन्नमर्थिने।  
@@ -446,6 +533,11 @@ A gift of food made unto a Brahmana becomes inexhaustible.
 <details><summary>Ganguli</summary>
 
 One made to a Sudra becomes productive of great merit. Even this is the difference between the merits that attach to gifts of food made unto Brahmanas and Sudras. Solicited by it Brahmana, one should not enquire about his race or conduct or Vedic lore. Asked for food, one should give food to him that asks.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनिगॆ अन्नदान माडिदुदर फलवु अक्षयवागुत्तदॆ. शूद्रनिगॆ माडिद अन्नदानद फलवू कूड महत्तरवागिरुत्तदॆ. एकॆंदरॆ ब्राह्मणनिगॆ अथवा शूद्रनिगॆ नीडुव अन्नदानगळल्लि विशेष अंतरविरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -474,6 +566,11 @@ One made to a Sudra becomes productive of great merit. Even this is the differen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु भिक्षॆगागि बंदरॆ अवन गोत्र, आचरण, स्वाध्याय अथवा देशादिगळ कुरितु प्रश्निसदे ऒडनॆये अवन सेवॆगॆ अन्नवन्नु तंदिडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न पृच्छेद् गोत्रचरणं स्वाध्यायं देशमेव च।  
@@ -499,6 +596,11 @@ One made to a Sudra becomes productive of great merit. Even this is the differen
 There is no doubt in tits, O king, that he who makes gifts of food obtains both here and hereafter many trees yielding food and every other object of desire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपते! अन्नदान माडुववनिगागि इहलोक मत्तु परलोकगळल्लि सर्वकामफलगळन्नु नीडुव अन्नद वृक्षवे दॊरॆयुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्नदस्यान्नवृक्षाश्च सर्वकामफलप्रदाः ।  
@@ -522,6 +624,11 @@ There is no doubt in tits, O king, that he who makes gifts of food obtains both 
 <details><summary>Ganguli</summary>
 
 Like tillers expecting auspicious showers of rain, the Pitris always expect that their sons and grandsons would make offerings unto them of food (in Sraddhas). The Brahmana is a great being.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृषिकरु उत्तम मळॆयन्नु हेगो हागॆ पितृगळू कूड तम्म पुत्र-पौत्ररु अन्नदानमाडुत्तारॆंदु आशिसुत्तिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -557,6 +664,11 @@ When he comes into one's anode and solicits, saying, 'Give me,' the owner of the
 The Brahmana is the guest of all creatures in the universe. He is entitled to the first portion of every food. That house Increases in prosperity to which the Brahmanas repair from desire of soliciting alms and from which they return honoured in consequence of their desires being fulfilled.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु ओर्व महा प्राणि. ऒंदुवेळॆ स्वयं अवने देहि ऎंदु याचिसिदाग निष्कामभावदिंद अथवा सकामभावदिंद अवनिगॆ अन्नवन्नित्तु पुण्यवन्नु पडॆदुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणो हि महद्‌भूतं स्वयं देहीति याचति।  
@@ -584,6 +696,11 @@ The Brahmana is the guest of all creatures in the universe. He is entitled to th
 The owner of such a house takes birth in his next life in a family, O Bharata, that can command all the comforts and luxuries of life. A man, by making gifts of food in this world, is sure to attain to an excellent place hereafter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ब्राह्मणनु सर्वभूतगळिगॆ अतिथि. अवनिगॆ ऎल्लरगिंतलू मॊदलु भोजनमाडुव अधिकारविदॆ. यार मनॆगॆ विप्रनु सदा भिक्षक्कॆंदु होगि अल्लि सत्कृतनागि हिंदिरुगुत्तानो आ मनॆयु अतीव अभिवृद्धियन्नु हॊंदुत्तदॆ. मरणानंतर आ मनॆय मालीकनु महा सौभाग्यशाली कुलदल्लि जन्मवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणः सर्वभूतानामतिथिः प्रसृताग्रभुक् ।  
@@ -605,6 +722,11 @@ The owner of such a house takes birth in his next life in a family, O Bharata, t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लि अन्न, उत्तम स्थान मत्तु मृष्टान्नगळन्नु नीडुववनु स्वर्गदल्लि सत्कृतनागि वासिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -633,6 +755,11 @@ The owner of such a house takes birth in his next life in a family, O Bharata, t
 He who makes gifts of sweetmeat and all food that is sweet, attains to a residence in heaven where he is honoured by all the deities and other denizens. Food constitutes the life-breath of men. Everything is established upon food.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! अन्नवे मनुष्यर प्राण. अन्नदल्लिये ऎल्लवू प्रतिष्ठितवागिवॆ. आदुदरिंद अन्नवन्नु दानमाडिदवनु पशु, पुत्र, धन, भोग, बल मत्तु रूपगळन्नु पडॆदुकॊळ्ळुत्तानॆ. लोकदल्लि अन्नवन्नु नीडुव पुरुषनन्नु प्राणदाता मत्तु सर्ववन्नू कॊडुववनु ऎंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्नं प्राणा नराणां हि सर्वमन्ने प्रतिष्ठितम्।  
@@ -658,6 +785,11 @@ He who makes gifts of sweetmeat and all food that is sweet, attains to a residen
 <details><summary>Ganguli</summary>
 
 He who makes gifts of food obtains many animals (as his wealth), many children, considerable wealth (in other shape), and a command in abundance of all articles of comfort and luxurious enjoyment. The giver of food is said to be the giver of life. Indeed, he is said to be the giver of everything. Hence, O king, such a man acquires both strength and beauty of form in this world. If food be given duly unto a Brahmana arrived at the giver's house as a guest, the giver attains to great happiness, and is adored by the very deities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण अतिथिगॆ यथाविधियागि अन्नदानमाडिदवनु सुखवन्नु पडॆदुकॊळ्ळुत्तानॆ मत्तु देवतॆगळू अवनन्नु पूजिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -693,6 +825,11 @@ The Brahmana, O Yudhishthira, is a great being. He is also a fertile field. What
 A gift of food is visibly and immediately productive of the happiness of both the giver and the receiver. All other gifts produce fruits that are unseen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु ऒंदु महा प्राणि मत्तु कालिनिंद नडॆयुव क्षेत्र. आ क्षेत्रदल्लि याव बीजवन्नु बित्तिदरू अदु महा पुण्यफलवन्नु नीडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणो हि महद्‌भूतं क्षेत्रभूतं युधिष्ठिर।  
@@ -716,6 +853,11 @@ A gift of food is visibly and immediately productive of the happiness of both th
 <details><summary>Ganguli</summary>
 
 Food is the origin of all creatures. From food, comes happiness and delight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अन्नदानवु दाता मत्तु भोक्ता इब्बरन्नू प्रत्यक्षरूपदल्लिये संतुष्टगॊळिसुत्तदॆ. अन्य ऎल्ल दानगळ फलगळू परोक्ष ऎंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -743,6 +885,11 @@ Food is the origin of all creatures. From food, comes happiness and delight.
 O Bharata, know that religion and wealth both flow from food. The cure of disease or health also flows from food.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अन्नदिंदले संतानवु प्राप्तवागुत्तदॆ. अन्नदिंदले रतिय सिद्धियागुत्तदॆ. अन्नदिंदले धर्म-अर्थगळु सिद्धिसुत्तवॆ ऎंदु तिळि. हागॆये अन्नदिंदले रोगगळु नाशवागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्नाद्धि प्रसवं यान्ति रतिरन्नाद्धि भारत।  
@@ -766,6 +913,11 @@ O Bharata, know that religion and wealth both flow from food. The cure of diseas
 <details><summary>Ganguli</summary>
 
 In a former Kalpa, the Lord of all creatures said that food is Amrita or the source of immortality. Food is Earth, food is Heaven, food is the Firmament. Everything is established on food. In the absence of food, the five elements that constitute the physical organism cease to exist in a state of union. From absence of food the strength of even the strongest man is seen to fail. Invitations and marriages and sacrifices all cease in the absence of food.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पूर्वकल्पगळल्लि प्रजापतियु अन्नवन्नु अमृतवॆंदु हेळिद्दानॆ. भूलोक, स्वर्गलोक, मत्तु आकाशगळू अन्नरूपवे. एकॆंदरॆ अन्नवे ऎल्लदर अधार.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -793,6 +945,11 @@ In a former Kalpa, the Lord of all creatures said that food is Amrita or the sou
 The very Vedas disappear when food there is none. Whatever mobile and immobile creatures exist in the universe are dependent on food. Religion and wealth, in the three worlds, are all dependent on food. Hence the wise should make gifts of food.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अन्नवु दॊरॆयदिद्दरॆ शरीरद पंच धातुगळू ऒडॆदु बेरॆ बेरॆयागुत्तवॆ. अन्नवु कडिमॆयादरॆ बलवंतर बलवू क्षीणिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्नप्रणाशे भिद्यन्ते शरीरे पञ्च धातवः।  
@@ -818,6 +975,11 @@ The very Vedas disappear when food there is none. Whatever mobile and immobile c
 The strength, energy, fame and achievements of the man who makes gifts of food, constantly increase in the three worlds, O king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निमंत्रण, विवाह मत्तु यज्ञगळू कूड अन्नविल्लदे निंतुहोगुत्तवॆ. नरश्रेष्ठ! अन्नविल्लदिद्दरॆ वेदज्ञानवू कूड लयवागि होगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आवाहाश्च विवाहाश्च यज्ञाश्चान्नमृते तथा।  
@@ -837,6 +999,11 @@ The strength, energy, fame and achievements of the man who makes gifts of food, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+एनॆल्ल स्थावर-जंगमगळिवॆयो अवॆल्लवू अन्नद आधारद मेलॆये निंतिवॆ. आदुदरिंद मूरू लोकगळल्लि तिळिदवरु धर्मक्कागि अन्नवन्नु कॊडबेकॆंदु तिळिदिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -863,6 +1030,11 @@ The strength, energy, fame and achievements of the man who makes gifts of food, 
 The lord of the life-breaths, viz., the deity of wind, places above the clouds (the water sucked up by the Sun).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! अन्नदान माडिद मनुष्यन बल, ओजस्सु, यशस्सु, सुख, कीर्तिगळु मूरु लोकगळल्लियू सदा वर्धिसुत्तले इरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्नदस्य मनुष्यस्य बलमोजो यशांसि च।  
@@ -886,6 +1058,11 @@ The lord of the life-breaths, viz., the deity of wind, places above the clouds (
 <details><summary>Ganguli</summary>
 
 The water thus borne to the clouds is caused by Sakra to be poured upon the earth, O Bharata.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! प्राणगळ स्वामी पवनस्वरूप शिवनु मेघगळ मेलॆ निंतिरुत्तानॆ मत्तु आ मेघगळल्लिरुव जलवन्नु शक्रनु मळॆयागि सुरिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -915,6 +1092,11 @@ The Sun, by means of his rays, sucks up the moisture of the earth.
 The deity of wind causes the moisture to fall down from the Sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूर्यनु तन्न किरणगळिंद भूमिय रसगळन्नु हीरिकॊळ्ळुत्तानॆ. वायुवु सूर्यनिंद आ रसगळन्नु तॆगॆदुकॊंडु पुनः भूमिय मेलॆ मळॆसुरिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदत्ते च रसान् भौमानादित्यः स्वगभस्तिभिः।  
@@ -938,6 +1120,11 @@ The deity of wind causes the moisture to fall down from the Sun.
 <details><summary>Ganguli</summary>
 
 When the water falls down from the clouds upon the Earth, the goddess Earth becomes moist, O Bharata. Then do people sow diverse kinds of crops upon whose outturn the universe of creatures depends.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! हीगॆ भूमिय मेलॆ मळॆबिद्दाग भूमियु स्निग्धळागुत्ताळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -965,6 +1152,11 @@ When the water falls down from the clouds upon the Earth, the goddess Earth beco
 It is in the food thus produced that the flesh, fat, bones and vital seed of all beings have their origin. From the vital seed thus originated, O king, spring diverse kinds of living creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒद्दॆयाद भूमियिंद सस्यगळु बॆळॆयुत्तवॆ. ई सस्यगळिंदले जगत्तु नडॆयुत्तदॆ. अन्नदिंदले देहदल्लि मांस, मेदस्सु, अस्ति मत्तु वीर्यद उत्पन्नवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सस्यानि रोहन्ति येन वर्तयते जगत्।  
@@ -988,6 +1180,11 @@ It is in the food thus produced that the flesh, fat, bones and vital seed of all
 <details><summary>Ganguli</summary>
 
 Agni and Soma, the two agents living within the body, create and maintain the vital seed. Thus from food, the Sun and the deity of wind and the vital seed spring and act. All these are said to constitute one element or quantity, and it is from these that all creatures spring.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! ई वीर्यदिंद प्राणिगळु उत्पन्नवागुत्तवॆ.  हीगॆ अग्नि मत्तु सोमरु आ वीर्यवन्नु सृष्टिसुत्तारॆ मत्तु पुष्टिगॊळिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1016,6 +1213,11 @@ Agni and Soma, the two agents living within the body, create and maintain the vi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अन्न, सूर्य, पवन, शुक्रगळु ऒंदे राशिगॆ सेरिदवु ऎंदु तिळियलागिदॆ. इवुगळिंदले प्राणिगळु हुट्टिकॊंडवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमन्नाद्धि सूर्यश्च पवनः शुक्रमेव च।  
@@ -1039,6 +1241,11 @@ Agni and Soma, the two agents living within the body, create and maintain the vi
 <details><summary>Ganguli</summary>
 
 That man who gives food into one who comes into his house and solicits it, is said, O chief of the Bharatas, to contribute both life and energy unto living creatures.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आर्तियागि मनॆगॆ बंदवनिगॆ कॊडुव अन्नवु ऎल्ल प्राणिगळिगू प्राण-तेजस्सुगळन्नु नीडुत्तदॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1071,6 +1278,11 @@ That man who gives food into one who comes into his house and solicits it, is sa
 'Bhishma continued, 'Thus addressed by Narada, O king, I have always made gifts of food.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “नृप! नारदनु हीगॆ हेळिदागिनिंद नानु नित्यवू अन्नवन्नु दानमाडुत्तिद्दॆ. आदुदरिंद नीनू कूड असूयॆ मत्तु तापगळन्नु तॊरॆदु अन्नदानवन्नु माडुत्तिरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदेनैवमुक्तोऽहमदामन्नं सदा नृप ।  
@@ -1094,6 +1306,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! जब 
 <details><summary>Ganguli</summary>
 
 Do thou also, therefore, freed from malice and with a cheerful heart, make gifts of food.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! राजन्! विधिवत्तागि सुयोग्य ब्राह्मणरिगॆ अन्नदान माडि अदर पुण्यदिंद नीनु स्वर्गलोकवन्नु पडॆदुकॊळ्ळुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1127,6 +1344,11 @@ Do thou also, therefore, freed from malice and with a cheerful heart, make gifts
 By making gifts of food, O king, unto deserving Brahmanas with due rites, thou mayst be sure, O puissant one, of attaining to Heaven. Hear me, O monarch, as I tell thee what the regions are that are reserved for those that make gifts of food. The mansions of those high-souled persons shine with resplendence in the regions of Heaven. Bright as the stars in the firmament, and supported upon many columns, white as the disc of the moon, and adorned with many tinkling bells, and rosy like the newly-risen sun, those palatial abodes are either fixed or movable. Those mansions are filled with hundreds upon hundreds of things and animals that live on land and as many things and animals living in water. Some of them are endued with the effulgence of lapis lazuli and some are possessed of the resplendence of the sun. Some of them are made of silver and some of gold. Within those mansions are many trees capable of crowning with fruition every desire of the inmates.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! अन्नदानमाडिदवरिगॆ याव लोकगळु प्राप्तवागुत्तवॆ ऎन्नुवुदन्नु हेळुत्तेनॆ. केळु. दिवियल्लि अंतह महात्मर भवनगळु प्रकाशिसुत्तिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्नदानां हि ये लोकास्तांस्त्वं शृणु जनाधिप।  
@@ -1146,6 +1368,11 @@ By making gifts of food, O king, unto deserving Brahmanas with due rites, thou m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ भवनगळु नाना रूपगळिंद मत्तु नाना कंभगळिंद सुशोभितवागिरुत्तवॆ. चंद्रमंडलदंतॆ शुभ्रवागिरुत्तवॆ. अवुगळल्लि किंकिणी गंटॆगळ मालॆगळिरुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1170,6 +1397,11 @@ By making gifts of food, O king, unto deserving Brahmanas with due rites, thou m
 <details><summary>Ganguli</summary>
 
 Many tanks and roads and halls and well and lakes occur all around. Thousands of conveyances with horses and other animals harnessed thereto and with wheels whose clatter is always loud, may be seen there. Mountains of food and all enjoyable articles and heaps of cloths and ornaments are also to be seen there. Numerous rivers that run milk, and hills of rice and other edibles, may also be seen there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बॆळगिन सूर्यन बण्णद आ भवनगळल्लि कॆलवु निंतुकॊंडे इरुत्तवॆ मत्तॆ कॆलवु चलिसुत्तिरुत्तवॆ. नूरारु महडिगळिरुत्तवॆ. नीरिनल्लि वासिसुव प्राणिगळॊंदिगॆ जलाशयगळिरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1197,6 +1429,11 @@ Many tanks and roads and halls and well and lakes occur all around. Thousands of
 Indeed, many palatial residences looking like white clouds, with many beds of golden splendour, occur in those regions, All these are obtained by those men that make gifts of food in this world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैडूर्यमणि मत्तु सूर्यन समान प्रकाशिसुत्तिरुत्तवॆ. बॆळ्ळि मत्तु चिन्नगळिंद माडल्पट्टिरुत्तवॆ. आ भवनगळल्लि सर्वकामफलगळन्नू नीडुव वृक्षगळिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैदूर्यार्कप्रकाशानि रौप्यरुक्ममयानि च ।  
@@ -1216,6 +1453,11 @@ Indeed, many palatial residences looking like white clouds, with many beds of go
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ भवनगळल्लि अनेक चौकगळू, रस्तॆगळू, सभॆगळू, बाविगळू, कॆरॆगळू मत्तु घोषिसुव अनेक सहस्र यानगळू इरुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1242,6 +1484,11 @@ Indeed, many palatial residences looking like white clouds, with many beds of go
 Do thou, therefore, become a giver of food.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि भक्ष्यभोज्यगळ पर्वत, वस्त्रगळु मत्तु आभरणगळिरुत्तवॆ. अन्नद पर्वतदंतॆ अल्लि हालु हरियुव नदियू इरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भक्ष्यभोज्यमयाः शैला वासांस्याभरणानि च।  
@@ -1261,6 +1508,11 @@ Do thou, therefore, become a giver of food.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ भवनगळल्लि बिळिय मोडगळंतिरुव प्रासादगळू, सुवर्णदंतॆ हॊळॆयुव शयनगळू इरुत्तवॆ. इंथह भवनगळु अन्नदातनिगॆ दॊरॆयुत्तवॆ. आदुदरिंद नीनू कूड अन्नदातनागु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1287,6 +1539,11 @@ Do thou, therefore, become a giver of food.
 Verily, these are the regions that are reserved for those high-souled and righteous persons that make gifts of food in this world. For these reasons, men should always make gifts of food in this world.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई पुण्यकृत लोकगळु अन्नदानवन्नु माडिद महात्मरद्दागुत्तदॆ. आदुदरिंद भुवियल्लि मानवरु विशेषवागि अन्नदानवन्नु माडबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते लोकाः पुण्यकृता अन्नदानां महात्मनाम्।  
@@ -1296,6 +1553,11 @@ Verily, these are the regions that are reserved for those high-souled and righte
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ये पुण्यजनित लोक अन्नदान करनेवाले महामनस्वी पुरुषोंको प्राप्त होते हैं। अतः इस पृथ्वीपर सभी मनुष्योंको प्रयत्नपूर्वक अन्नका दान करना चाहिये॥५२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि अन्नदानप्रशंसा ऎन्नुव अरवत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

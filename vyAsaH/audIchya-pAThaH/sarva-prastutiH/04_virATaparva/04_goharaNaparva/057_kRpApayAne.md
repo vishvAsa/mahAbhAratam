@@ -14,6 +14,11 @@ title_full = "057 कृपाचार्य और अर्जुनका �
 
 कृपाचार्य और अर्जुनका युद्ध तथा कौरवपक्षके सैनिकोंद्वारा कृपाचार्यको हटा ले जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननु कृपनन्नु तन्न स्थानदिंद उरुळिसिदुदु (1-9). विरथनाद कृपनु रणदिंद विमुखनादनु (10-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -338,6 +343,11 @@ And having reached the very heavens, that sound coming back was heard even like 
 Thereupon that heroic and intrepid and mighty car-warrior, Saradwat's son Kripa, endued with strength and prowess, waxing wroth at Arjuna, and unable to bear that sound and eager for fight, took up his own sea-begotten conch and blew it vehemently.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अष्टरल्लि महावीर्य पराक्रमि, महासत्वशालि, शस्त्रधारिगळल्लि श्रेष्ठ, महारथि कृपनु युद्दापेक्षियागि अर्जुननॊडनॆ होराडलु अल्लिगॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नन्तरे वीरो बलवीर्यसमन्वितः ।  
@@ -391,6 +401,11 @@ And filling the three worlds with that sound, that foremost of car-warriors took
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+व्यवस्थितरागि निंतु युद्धसन्नद्दरागिद्द आ सूर्यसमान रथिक महाबलरु शरत्कालद मोडगळंतॆ हॊळॆयुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ रथौ सूर्यसंकाशौ योत्स्यमानौ महाबलौ।  
@@ -441,6 +456,11 @@ And those mighty car-warriors, equal unto two suns, standing opposed to each oth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थनु लोकप्रसिद्द परमायुध गांडीववन्नॆळॆदु मर्मभेदक बहळ बाणगळन्नु बिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थोऽपि विश्रुतं लोके गाण्डीवं परमायुधम्।  
@@ -466,6 +486,11 @@ And those mighty car-warriors, equal unto two suns, standing opposed to each oth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थन आ रक्तकुडियुव बाणगळन्नु, अवु बरुवुदक्कॆ मॊदले कृपनु हरित बाणगळिंद नूरागि साविरवागि कडिदुहाकिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -499,6 +524,11 @@ And those mighty car-warriors, equal unto two suns, standing opposed to each oth
 And Pritha's son also, on his part, drawing that foremost of weapons, the Gandiva, celebrated over the world, shot innumerable iron-arrows, all capable of penetrating into the very core of the body. Thereupon Kripa, by means of whetted shafts, cut into hundreds and thousands of fragments, those blood-drinking arrows of Partha before they could come up.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक कोपगॊंड महारथि पार्थनु विचित्र तंत्रगळन्नु प्रदर्शिसुत्ता बाणगळिंद दिक्कुदिक्कुगळन्नू मुच्चिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पार्थस्तु संक्रुद्धश्चित्रान्‌ मार्गान् प्रदर्शयन्।  
@@ -523,6 +553,11 @@ And Pritha's son also, on his part, drawing that foremost of weapons, the Gandiv
 <details><summary>Ganguli</summary>
 
 Then that mighty car-warrior, Partha also, in wrath displaying various manoeuvres, covered all sides with a shower of arrows. And covering the entire welkin with his shafts, that mighty warrior of immeasurable soul, the son of Pritha, enveloped Kripa with hundred of shafts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ अमितात्म प्रभु पार्थनु आकाशवन्नॆल्ल कविदुकॊळ्ळुवंतॆ माडि कृपनन्नु नूरारु बाणगळिंद मुसुकिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -554,6 +589,11 @@ Then that mighty car-warrior, Partha also, in wrath displaying various manoeuvre
 <details><summary>Ganguli</summary>
 
 And sorely afflicted by those whetted arrows resembling flames of fire, Kripa waxed wroth and quickly afflicting the high-souled Partha of immeasurable prowess with ten thousand shafts, set up on the field of battle a loud roar.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अग्निज्वालॆगळंतह निशित बाणगळिंद पीडितनागि कोपगॊंड कृपनु युद्धदल्लि आ अप्रतिम तेजस्वि, महात्म अर्जुनन मेलॆ साविर बाणगळन्नु बेग बिट्टु गर्जिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -590,6 +630,13 @@ And sorely afflicted by those whetted arrows resembling flames of fire, Kripa wa
 Then the heroic Arjuna quickly pierced the four steeds of his adversary with four fatal arrows shot from the Gandiva, sharp and straight, and furnished with golden wings. And pierced by means of those whetted arrows resembling flames of fire those steeds suddenly reared themselves, and in consequence Kripa reeled off his place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आमेलॆ वीर अर्जुननु गांडीवदिंद बिडलाद चिन्नद गरि मत्तु नेर्पडिसिद गिण्णुगळिंद कूडिद तीक्ष्ण, श्रेष्ठ बाणगळिंद अवन नाल्कु कुदुरॆगळन्नू बेग भेदिसिदनु.
+
+सर्पगळंतॆ ज्वलिसुत्तिद्द हरित बाणगळिंद भेदिसल्पट्ट आ कुदुरॆगळॆल्ल इद्दक्किंदंतॆ चिम्मिदवु. आग कृपनु तन्न स्थानदिंद उरुळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कनकपर्वाग्रैर्वीरः संनतपर्वभिः ।  
@@ -623,6 +670,11 @@ Then the heroic Arjuna quickly pierced the four steeds of his adversary with fou
 And seeing Gautama thrown off his place, the slayer of hostile heroes, the descendant of the Kuru race, out of regard for his opponent's dignity, ceased to discharge his shafts at him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृपनु तन्न स्थानदिंद उरुळिदुदन्नु नोडि शत्रुवीररन्नु कॊल्लुव, कुरुनंदन अर्जुननु अवन गौरववन्नु कायुवुदक्कागि अवनन्नु बाणगळिंद भेदिसलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 च्युतं तु गौतमं स्थानात् समीक्ष्य कुरुनन्दनः।  
@@ -646,6 +698,11 @@ And seeing Gautama thrown off his place, the slayer of hostile heroes, the desce
 <details><summary>Ganguli</summary>
 
 Then regaining his proper place, Gautama quickly pierced Savyasachin with ten arrows furnished with feathers of the Kanka bird.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृपनादरो मत्तॆ स्वस्थानवन्नु सेरि, कंकपक्षिय गरिगळिंद कूडिद हत्तु बाणगळिंद अर्जुननन्नु बेग हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -673,6 +730,11 @@ Then regaining his proper place, Gautama quickly pierced Savyasachin with ten ar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक पार्थनु अवन बिल्लन्नु हरितवाद ऒंदे बाणदिंद कत्तरिसिदनु मत्तु अवन कैयिंद बिल्लन्नु तॊलगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पार्थो धनुस्तस्य भल्लेन निशितेन ह।  
@@ -696,6 +758,11 @@ Then regaining his proper place, Gautama quickly pierced Savyasachin with ten ar
 <details><summary>Ganguli</summary>
 
 Then with a crescent-shaped arrow of keen edge, Partha cut off Kripa's bow and leathern fences. And soon Partha cut off Kripa's coat of mail also by means of arrows capable of penetrating the very vitals, but he did not wound his person.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवन कवचवन्नु पार्थनु मर्मभेदक तीक्ष्ण बाणगळिंद कत्तरिसिदनु. आदरॆ अवन शरीरवन्नु नोयिसलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -723,6 +790,11 @@ Then with a crescent-shaped arrow of keen edge, Partha cut off Kripa's bow and l
 And divested of his coat of mail, his body resembled that of a serpent which hath in season cast off its slough.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कवचमुक्तवाद आ कृपन शरीर आ समयदल्लि पॊरॆबिट्ट हाविन शरीरदंतॆ शोभिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य निर्मुच्यमानस्य कवचात् काय आबभौ।  
@@ -746,6 +818,11 @@ And divested of his coat of mail, his body resembled that of a serpent which hat
 <details><summary>Ganguli</summary>
 
 And as soon as his bow had been cut off by Partha, Gautama took up another and stringed it in a trice. And strange to say, that bow of him was also cut off by Kunti's son, by means of straight shafts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थनिंद बिल्लु कडिदुहोगलु कृपनु मत्तॊंदु बिल्लन्नु तॆगॆदुकॊंडु अदक्कॆ हॆदॆयेरिसिदनु. अदु अद्भुतवागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -772,6 +849,11 @@ And as soon as his bow had been cut off by Partha, Gautama took up another and s
 <details><summary>Ganguli</summary>
 
 And in this way that slayer of hostile heroes, the son of Pandu, cut off other bows as soon as they were taken up, one after another, by Saradwat's son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन आ बिल्लन्नू कुंतीपुत्रनु नेरगिण्णिन बाणदिंद कत्तरिसि हाकिदनु. हागॆये कृपन इतर हलवु बिल्लुगळन्नू शत्रुनाशक आ पांडुपुत्रनु कै चळकदिंद कडिदु हाकिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -806,6 +888,11 @@ And in this way that slayer of hostile heroes, the son of Pandu, cut off other b
 And when all his bows were thus cut off, that mighty hero hurled, from his car, at Pandu's son, a javelin like unto the blazing thunderbolt.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर बिल्लुकत्तरिसिहोगलागि आ प्रतापशालि कृपनु सिडिलिनंतॆ उरियुव शक्त्यायुधवन्नु अर्जुनन मेलॆ प्रयोगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च्छिन्नधनुरादाय रथशक्तिं प्रतापवान्।  
@@ -836,6 +923,11 @@ And when all his bows were thus cut off, that mighty hero hurled, from his car, 
 <details><summary>Ganguli</summary>
 
 Thereupon, as the gold-decked javelin came whizzing through the air with the flash of a meteor, Arjuna cut it off by means of ten arrows. And beholding his dart thus cut off by the intelligent Arjuna, Kripa quickly took up another bow and almost simultaneously shot a number of crescent-shaped arrows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्नॆडॆगॆ बरुत्तिद्द चिन्नदिंद अलंकृत, आकाशगामि दॊड्ड उल्कॆयंतिद्द आ शक्त्यायुधवन्नु अर्जुननु हत्तु बाणगळिंद कत्तरिसिदनु. धीमंत पार्थनिंद कत्तरिसल्पट्ट आ शक्त्यायुधवु हत्तु तुंडुगळागि नॆलक्कॆ बिद्दितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -872,6 +964,11 @@ Thereupon, as the gold-decked javelin came whizzing through the air with the fla
 Partha, however, quickly cut them into fragments by means of ten keen-edged shafts, and endued with great energy, the son of Pritha then, inflamed with wrath on the field of battle, discharged three and ten arrows whetted on stone and resembling flames of fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आमेलॆ कृपनु क्षणार्धदल्लिये धनुर्धरनागि हरित भल्लगळॆंब हत्तु बाणगळिंद आ पार्थनन्नु बेग हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युगपच्चैव भल्लैस्तु ततः सज्यधनुः कृपः।  
@@ -892,6 +989,11 @@ Partha, however, quickly cut them into fragments by means of ten keen-edged shaf
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक महातेजस्वि पार्थनु कोपगॊंडु साणॆकल्लिनिंद हरितगॊळिसिद अग्नियंतॆ तेजस्सिनिंद कूडिद हदिमूरु बाणगळन्नु युद्धदल्लि प्रयोगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पार्थो महातेजा विशिखानग्नितेजसः।  
@@ -911,6 +1013,11 @@ Partha, however, quickly cut them into fragments by means of ten keen-edged shaf
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर ऒंदु बाणदिंद आ कृपन रथद नॊगवन्नू, नाल्कु बाणगळिंद नाल्कु कुदुरॆगळन्नू सीळि, आरनॆय बाणवन्नु बिट्टु रथद सारथिय तलॆयन्नु अवन देहदिंद बेर्पडिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -939,6 +1046,13 @@ Partha, however, quickly cut them into fragments by means of ten keen-edged shaf
 And with one of these he cut off the yoke of his adversary's car, and with four pierced his four steeds, and with the sixth he severed the head of his antagonist's car-driver from off his body. And with three that mighty car-warrior pierced, in that encounter, the triple bamboo-pole of Kripa's car and with two, its wheels. And with the twelfth arrow he cut off Kripa's flagstaff. And with the thirteenth Falguni, who was like Indra himself as if smiling in derision, pierced Kripa in the breast.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये आ महाबलशालियु मूरु बाणगळिंद रथद मूरु बिदिरिन दंडगळन्नू, ऎरडु बाणगळिंद रथद अच्चन्नू, हन्नॆरडनॆय बाणदिंद ध्वजवन्नू युद्धदल्लि सीळिहाकिदनु.
+
+अनंतर इंद्रसमान अर्जुननु नगुत्त, वज्रसमान हदिमूरनॆय बाणदिंद कृपन ऎदॆगॆ हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिभिस्त्रिवेणुं समरे द्वाभ्यामक्षं महारथः।  
@@ -960,6 +1074,11 @@ And with one of these he cut off the yoke of his adversary's car, and with four 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बिल्लु कत्तरिसि होगि, कुदुरॆगळू सारथियू सत्तु, विरथनाद कृपनु गदॆयन्नु हिडिदु बेग कॆळक्कॆ नॆगॆदु आ गदॆयन्नु अर्जुनन मेलॆ ऎसॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -992,6 +1111,11 @@ And with one of these he cut off the yoke of his adversary's car, and with four 
 Then with his bow cut off, his car broken, his steeds slain, his car-driver killed, Kripa leapt down and taking up a mace quickly hurled it at Arjuna. But that heavy and polished mace hurled by Kripa was sent back along its course, struck by means of Arjuna's arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृपनु ऎसॆद, चॆन्नागि माडिद आ भार गदॆयु, अर्जुनन बाणगळिंद तडॆगॊंडु बेरॆ मार्गदल्लि हिंदिरुगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा च मुक्ता गदा गुर्वी कृपेण सुपरिष्कृता।  
@@ -1022,6 +1146,11 @@ Then with his bow cut off, his car broken, his steeds slain, his car-driver kill
 And then the warriors (of Kripa's division), desirous of rescuing wrathful son of Saradwat encountered Partha from all sides and covered him with their arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक कोपगॊंड कृपनन्नु रक्षिसबयसिद योधरु युद्धदल्लि पार्थनन्नु सुत्तलू बाणगळ मळॆयिंद मुसुकिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तु योधाः परीप्सन्तः शारद्वतममर्षणम्।  
@@ -1041,6 +1170,11 @@ And then the warriors (of Kripa's division), desirous of rescuing wrathful son o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आमेलॆ उत्तरनु कुदुरॆगळन्नु ऎडक्कॆ तिरुगिसि यमकवॆंब मंडलवन्नु रचिसि आ योधरन्नु निवारिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1078,6 +1212,11 @@ And then the warriors (of Kripa's division), desirous of rescuing wrathful son o
 Then the son of Virata, turning the steed to the left began to perform circuitous evolution called Yamaka and thus withstood all those warriors. And those illustrious bulls among men, taking Kripa with them who had been deprived of his car, led him away from the vicinity of Dhananiaya, the son of Kunti.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आमेलॆ महावेगवुळ्ळ आ नरश्रेष्ठरु विरथनागिद्द कृपनन्नु ऎत्तिकॊंडु कुंतीपुत्र धनंजयन बळियिंद कॊंडॊय्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कृपमुपादाय विरथं ते नरर्षभाः।  
@@ -1087,6 +1226,11 @@ Then the son of Virata, turning the steed to the left began to perform circuitou
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इतनेमें ही वे नरश्रेष्ठ सैनिक कुन्तीपुत्र धनंजयसे डरकर रथहीन कृपाचार्यको बड़े वेगसे हटा ले गये॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि उत्तरगोग्रहदल्लि कृपापयानदल्लि ऐवत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "083 कुरुक्षेत्रकी सीमामें 
 
 कुरुक्षेत्रकी सीमामें स्थित अनेक तीर्थोंकी महत्ताका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुरुक्षेत्रद महिमॆ (1-7). विष्णुस्थानवे मॊदलाद तीर्थगळ महिमॆ (8-21). भार्गव रामन सरोवरगळ महिमॆ (22-33). वंशमूलादि तीर्थगळ महिमॆ (34-96). ऋषि मंकणनिद्द सप्तसारस्वत तीर्थद महिमॆ (97-115). औषसनादि तीर्थगळ महिमॆ (116-178).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "083 कुरुक्षेत्रकी सीमामें 
 <details><summary>Ganguli</summary>
 
 "Pulastya said, 'One should next proceed, O king, to the adored Kurukshetra at sight of which all creatures are freed from their sins. He is freed from all sins who constantly sayeth, 'I will live in Kurukshetra.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुलस्त्यनु हेळिदनु: “राजेंद्र! अल्लिंद तुंबा प्रशंसनॆगॊळगाद कुरुक्षेत्रक्कॆ होगबेकु. अल्लि होद सर्व जीविगळ पापविमोचनॆयागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _पुलस्त्यजी कहते हैं—_ राजेन्द
 <details><summary>Ganguli</summary>
 
 The very dust of Kurukshetra, conveyed by the wind, leadeth a sinful man to a blessed course (in after-life).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कुरुक्षेत्रक्कॆ होगुत्तेनॆ! कुरुक्षेत्रदल्लि वासिसुत्तेनॆ!” ऎंदु यारु सदा हेळुत्तिरुत्तारो अंथवरू पापगळिंद मुक्तरागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -142,6 +157,11 @@ They that dwell in Kurukshetra which lieth to the south of the Saraswati and the
 There, O lord of earth, the gods with Brahma at their head, the Rishis, the Siddhas, the Charanas, the Gandharvas, the Apsaras, the Yakshas and the Nagas, often repair, O Bharata, to the highly sacred Brahmakshetra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! वीर! महीपते! भारत! ऎल्लि ब्रह्मादि देवतॆगळू, ऋषि-सिद्ध-चारणरू, गंधर्व-अप्सरॆयरू, यक्ष-पन्नगरू महापुण्यवन्नु पडॆदरो आ सरस्वती तीरद ब्रह्मक्षेत्रदल्लि ऒंदु तिंगळु वासिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र मासं वसेद् धीरः सरस्वत्यां युधिष्ठिर।  
@@ -174,6 +194,11 @@ There, O lord of earth, the gods with Brahma at their head, the Rishis, the Sidd
 O foremost of warriors, the sins of one that desireth to repair to Kurukshetra even mentally are all destroyed, and he finally goeth into the region of Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! कुरुक्षेत्रक्कॆ मनसा होगलु बयसिदरू पापगळन्नु कळॆदुकॊंडु ब्रह्मलोकक्कॆ होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनसाप्यभिकामस्य कुरुक्षेत्रं युधिष्ठिर ।  
@@ -202,6 +227,11 @@ O foremost of warriors, the sins of one that desireth to repair to Kurukshetra e
 <details><summary>Ganguli</summary>
 
 O son of the Kuru race, by repairing to Kurukshetra in a pious frame of mind, one obtaineth the fruit of the Rajasuya and horse sacrifices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरूद्वह! श्रद्धायुक्तनागि कुरुक्षेत्रक्कॆ होगुवुदरिंद मानवनु राजसूय मत्तु अश्वमेध यागगळॆरडर फलवन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -240,6 +270,11 @@ O son of the Kuru race, by repairing to Kurukshetra in a pious frame of mind, on
 By saluting next the Yaksha called Mankanaka, that mighty gate-keeper (of Kuvera), cue obtaineth the fruit of giving away a thousand kine. O virtuous king, one should next repair to the excellent region of Vishnu, where Hari is always present.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अल्लिय द्वारपाल महाबलि यक्ष मचक्रुकनन्नु नमस्करिसुवुदरिंद सहस्र गोवुगळन्नु दानमाडिद फलवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मचक्रुकं नाम द्वारपालं महाबलम्।  
@@ -263,6 +298,11 @@ By saluting next the Yaksha called Mankanaka, that mighty gate-keeper (of Kuvera
 <details><summary>Ganguli</summary>
 
 Bathing there and bowing down unto Hari, the Creator of the three worlds, one obtaineth the fruit of the horse-sacrifice and repaireth to the abode of Vishnu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मज्ञ! राजेंद्र! अनंतर ऎल्लि सततवू हरिनाम मत्तु सान्निध्यवु इदॆयो आ अनुत्तम विष्णुस्थानक्कॆ होगबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -290,6 +330,13 @@ Bathing there and bowing down unto Hari, the Creator of the three worlds, one ob
 <details><summary>Ganguli</summary>
 
 One should next repair to Pariplava, that tirtha celebrated over the three worlds, and (bathing there), O Bharata, one obtaineth merit that is greater than that of the Agnishtoma and the Atiratra sacrifices. Repairing next to the tirtha called Prithivi, one obtaineth the fruit of the gift of a thousand kine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि स्नानमाडि त्रिलोक प्रभव हरियन्नु अर्चिसुवुदरिंद अश्वमेधयाग फलवन्नु पडॆदु विष्णुलोकक्कॆ होगुत्तारॆ.
+
+अल्लिंद मूरु लोकगळल्लियू विश्रुतवाद पारिप्लव तीर्थक्कॆ होगबेकु. अल्लि मानवनु अग्निष्टोम मत्तु अतिरात्रि यागगळ फलवन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -333,6 +380,17 @@ One should next repair to Pariplava, that tirtha celebrated over the three world
 <details><summary>Ganguli</summary>
 
 The pilgrim should next, O king, proceed to Shalukini and bathing there in the Dasaswamedha one obtaineth the merit of ten horse-sacrifices. Proceeding next to Sarpadevi, that excellent tirtha of the Nagas, one obtaineth the merit of the Agnishtoma sacrifice and attaineth to the region of the Nagas. O virtuous one, one should next proceed to Tarantuka, the gatekeeper, and residing there for one night one obtaineth the merit of giving away a thousand kine. Proceeding next with subdued senses and regulated diet to Panchananda and bathing in the tirtha there, called Koti, one obtaineth the fruit of the horse-sacrifice. Proceeding then to the tirtha of the twin Aswins one obtaineth personal beauty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथ्वि तीर्थक्कॆ होदरॆ सहस्रगोवुगळ दानद फलवु दॊरॆयुत्तदॆ. नराधिप! नंतर शालूकिनिगॆ होगि अल्लि स्नानमाडिद तीर्थयात्रियु दशाश्वमेधद फलवन्नु पडॆयुत्तानॆ.
+
+नागगळ उत्तम तीर्थ सर्पदर्विगॆ होदवनु अग्निष्टोमयाग फल मत्तु नागलोकवन्नु हॊंदुत्तानॆ.
+
+धर्मज्ञ! अल्लिंद द्वारपाल तरंतुकक्कॆ होगबेकु. अल्लि ऒंदु रात्रियन्नु कळॆदरू सहस्रगोवुगळन्नु दानवित्त फलवु दॊरॆयुत्तदॆ.
+
+अल्लिंद पंचनंदक्कॆ होगि नियमदिंदिद्दु अल्पाहारियागिद्दु कोटितीर्थदल्लि स्नानमाडिदरॆ हयमेधफलवु दॊरॆयुत्तदॆ. अश्विनी तीर्थक्कॆ होदरॆ रूपवंतनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -383,6 +441,11 @@ The pilgrim should next, O king, proceed to Shalukini and bathing there in the D
 O virtuous one, one should next proceed to the excellent tirtha called Varaha, where Vishnu formerly stood in the form of a boar. Bathing there one obtaineth, O foremost of men, the merit of the horse-sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मज्ञ! अल्लिंद उत्तम वराहतीर्थक्कॆ होगबेकु. अल्लि हिंदॆ विष्णुवु वराह रूपदल्लिद्दनु. नरव्याघ्र! अल्लि स्नानमाडिदरॆ अग्निष्टोम यागद फलवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गच्छेत धर्मज्ञ वाराहं तीर्थमुत्तमम्।  
@@ -413,6 +476,11 @@ O virtuous one, one should next proceed to the excellent tirtha called Varaha, w
 <details><summary>Ganguli</summary>
 
 One should next, O king, repair to the tirtha called Sama in Jayanti. Bathing there one obtaineth the merit of Rajasuya sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अनंतर जयंतदल्लिरुव सोमतीर्थवन्नु तलुपबेकु. अल्लि स्नानमाडिद मानवनु राजसूय यागद फलवन्नु पडॆयुत्तानॆ. एकहंसदल्लि स्नानमाडिदरॆ सहस्र गोवुगळन्नु दानवागित्त फलवु दॊरॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -449,6 +517,11 @@ By bathing in Ekahansa, a man obtaineth the merit of giving away a thousand kine
 O king, a pilgrim repairing to Kritasaucha obtaineth the lotus-eyed deity (Vishnu) and perfect purity of soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरूद्वह! कृतशौचवन्नु तलुपि अल्लि स्नानमाडिद तीर्थसेवि नरनु पुंडरीकवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकहंसे नरः स्नात्वा गोसहस्रफलं लभेत् ॥ २० ॥  
@@ -483,6 +556,11 @@ O king, a pilgrim repairing to Kritasaucha obtaineth the lotus-eyed deity (Vishn
 One should next proceed to Munjavata, that spot sacred to the illustrious Sthanu. Residing there without food for one night, one obtaineth the status called Ganapatya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर धीमंत महादेवन मुंजवट ऎन्नुवल्लि ऒंदु रात्रियन्नु कळॆदवनु गणपतिय स्थानवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मुञ्जवटं नाम स्थाणोः स्थानं महात्मनः।  
@@ -502,6 +580,11 @@ One should next proceed to Munjavata, that spot sacred to the illustrious Sthanu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! अल्लिये लोकविख्यात यक्षियिद्दाळॆ. राजेंद्र! अवळन्नु पूजिसुवुदरिंद पुण्यलोकगळु दॊरॆयुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -529,6 +612,11 @@ One should next proceed to Munjavata, that spot sacred to the illustrious Sthanu
 <details><summary>Ganguli</summary>
 
 There, O king, is the celebrated tirtha called Yakshini. O king, repairing to that tirtha and bathing there, one obtaineth fruition of all his desires. O bull of the Bharata race, that tirtha is regarded as the gate of Kurukshetra. The pilgrim should with concentrated soul, walk round it. Equal unto the Pushkaras, it was created by the high-souled Rama, the son of Jamadagni. Bathing there and worshipping the Pitris and the gods, one obtaineth, O king, the merit of the horse-sacrifice and becometh successful in everything.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! इदु कुरुक्षेत्र द्वारवॆंदु विश्रुतवागिदॆ. पुष्करदंतिरुव ई स्थळवन्नु प्रदक्षिणॆमाडि स्नानमाडिद तीर्थयात्रियु पितृगळन्नू देवतॆगळन्नू पूजिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -571,6 +659,11 @@ There, O king, is the celebrated tirtha called Yakshini. O king, repairing to th
 The pilgrim should next repair with concentrated soul to the Rama-hrada.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! जामदग्नि महात्म रामनिंद निर्मितवाद इदरल्लि कृतकृत्यनादवनु अश्वमेधयागद फलवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रामह्रदान् गच्छेत् तीर्थसेवी समाहितः ॥ २६ ॥
@@ -601,6 +694,11 @@ The pilgrim should next repair with concentrated soul to the Rama-hrada.
 There, O king, the heroic Rama of resplendent energy, exterminating the Kshatriyas by his might, dug five lakes and filled them, O tiger among men, with the blood of his victims, as heard by us. And having filled those lakes with Kshatriya blood, Rama offered oblations of blood to his sires and grandsires.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! अल्लिंद तीर्थसेवियु रामसरोवरगळिगॆ होगबेकु. राजेंद्र! नरव्याघ्र! अल्लि दीप्ततेजस्वि रामनु तन्न वीर्यदिंद क्षत्रियरन्नु संहरिसि, अवर रक्तवन्नु तुंबिसि ऐदु सरोवरगळन्नु निर्मिसिदनॆंदु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र रामेण राजेन्द्र तरसा दीप्ततेजसा।  
@@ -626,6 +724,11 @@ There, O king, the heroic Rama of resplendent energy, exterminating the Kshatriy
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महीपते! हीगॆ सर्व पित-पितामहरॆल्लरन्नु तृप्तिगॊळिसिदनु. आग आ पितृगळु प्रीतियिंद रामनिगॆ हेळिदरु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -684,6 +787,11 @@ What is that thou desirest, O thou of great splendour!'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“राम! राम! महाभाग! भार्गव! विभो! नावु निन्न ई पितृभक्ति मत्तु विक्रमदिंद संतोषगॊंडिद्देवॆ. विभो! महाद्युति! निनगॆ मंगळवागलि! नीनु एनन्नु बयसुत्तीयो आ वरवन्नु केळिको!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राम राम महाभाग प्रीताः स्म तव भार्गव ॥ २९ ॥  
@@ -719,6 +827,13 @@ _पितरोंने कहा—_ महाभाग राम! परश�
 <details><summary>Ganguli</summary>
 
 Thus addressed (by them), Rama, that foremost of smiters, said with joined hands these words unto the Pitris, stationed in the firmament, 'If ye have been gratified with me, if I have deserved your favour, I desire this favour of the Pitris, viz., that I may have pleasure again in ascetic austerities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! इदन्नु केळिद आ प्रहरिगळल्लि श्रेष्ठ रामनु अंजलीबद्धनागि गगनदल्लि निंतिद्द तन्न पितृगळिगॆ हेळिदनु:
+
+“नन्निंद संतोषगॊंडिद्दरॆ मत्तु नन्न मेलॆ निम्म अनुग्रहविदॆ ऎंदादरॆ पितृगळ प्रसाददिंद नन्न तपस्सिन फलवन्नु पुनः पडॆयलु बयसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -757,6 +872,11 @@ Thus addressed (by them), Rama, that foremost of smiters, said with joined hands
 Let me also, through your power, be freed from the sin I have committed by exterminating, from wrath, the Kshatriya race. Let also my lakes become tirthas celebrated over the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निम्म तेजस्सिनिंद नानु रोषक्कॊळगागि क्षत्रियरन्नु नाशपडिसिद पापदिंद ननगॆ मुक्ति दॊरकलि मत्तु नानु निर्मिसिद ई सरोवरगळु भूमियल्लि तीर्थगळागि प्रसिद्धिहॊंदलि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च रोषाभिभूतेन क्षत्रमुत्सादितं मया।  
@@ -788,6 +908,11 @@ Let me also, through your power, be freed from the sin I have committed by exter
 <details><summary>Ganguli</summary>
 
 The Pitris, hearing these blessed words of Rama, were highly gratified, and filled with joy they answered him saying, 'Let thy asceticism increase in consequence of thy regard for the Pitris.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रामन ई शुभ मातुगळन्नु केळिद अवन पितृगळु परमप्रीतरागि, हर्षसमन्वितरागि रामनिगॆ उत्तरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -824,6 +949,11 @@ The Pitris, hearing these blessed words of Rama, were highly gratified, and fill
 Thou hast exterminated the Kshatriyas from wrath.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“विशेषवाद पितृभक्तियन्नुळ्ळ निन्न तपस्सु वृद्धियागुत्तदॆ. रोषाभिभूतनागि निन्निंदाद क्षत्रियर नाशद पापदिंदलू नीनु मुक्तनागिरुवॆ. अवरदे कर्मदिंद अवरु नाशगॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च रोषाभिभूतेन क्षत्रमुत्सादितं त्वया।  
@@ -849,6 +979,11 @@ Thou hast exterminated the Kshatriyas from wrath.
 <details><summary>Ganguli</summary>
 
 Freed art thou already from that sin, for they have perished as a consequence of their own misdeeds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न सरोवरगळू तीर्थगळागुत्तवॆ ऎन्नुवुदरल्लि संशयविल्ल. यारु ई सरोवरगळल्लि स्नानमाडि पितृगळिगॆ तर्पण नीडुत्तानो अवन पितृगळु संतोषगॊंडु भूमियल्लि अदु ऎष्टे दुर्लभवागिद्दरू, अवन मनस्सिन बयकॆयन्नु, मत्तु शाश्वत स्वर्गलोकवन्नु नीडुत्तारॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -886,6 +1021,17 @@ Freed art thou already from that sin, for they have perished as a consequence of
 Without doubt, these lakes of thine will become tirthas. And if one, bathing in these lakes, offereth oblations of the water thereof to the Pitris, the latter gratified with him will grant him desire, difficult of fulfilment in the world as also eternal heaven.' O king, having granted him these boons, the Pitris joyfully saluted Rama of the Bhrigu race and disappeared there and then. It was thus that the lakes of the illustrious Rama of the Bhrigu race became sacred. Leading a Brahmacharya mode of life and observing sacred vows, one should bathe in the lakes of Rama.
 
 Bathing therein and worshipping Rama, one obtaineth, O king, the merit of gift of gold in abundance. Proceeding next, O son of the Kuru race, to Vansamulaka, a pilgrim by bathing there, raiseth, O king, his own race. O best of the Bharatas, arriving next at the tirtha called Kayasodhana, and bathing there, one purifieth, without doubt, his body, and proceeded with purified body to the blessed region of unrivalled excellence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! हीगॆ वरगळन्नित्तु रामन पितृगळु संतोषदिंद भार्गवनन्नु बीळ्कॊंडु अल्लिये अंतर्धानरादरु.
+
+ई रीति महात्म भार्गव रामन सरोवरगळु पुण्यकरवादवु. राजन्! मंगळव्रत ब्रह्मचारियु रामन सरोवरगळल्लि स्नानमाडि रामनन्नु अर्चिसुवुदरिंद बहळष्टु संपत्तन्नु पडॆयुत्तानॆ.
+
+कुरूद्धह! राजन्! वंशमूलवन्नु तलुपि तीर्थयात्रियु वंशमूलदल्लि स्नानमाडि तन्न वंशवन्ने उद्धरिसुत्तानॆ.
+
+भरतसत्तम! कायशोधन तीर्थक्कॆ होगि आ तीर्थदल्लि स्नानमाडुवुदरिंद शरीरशुद्धियन्नु हॊंदि, आ शुद्धदेहदिंद निस्संशयवागियू अनुत्तम शुभलोकगळन्नु सेरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -937,6 +1083,11 @@ Bathing therein and worshipping Rama, one obtaineth, O king, the merit of gift o
 One should next repair, O virtuous one, to that tirtha, celebrated over the three worlds, called Lokoddara, where formerly Vishnu of great prowess had created the worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अल्लिंद मूरुलोकगळल्लि विश्रुतवाद, हिंदॆ ऎल्लि प्रभुविष्णुवु लोकगळन्नु उद्धरिसिद्दनो आ विष्णु तीर्थक्कॆ होगबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गच्छेत धर्मज्ञ तीर्थं त्रैलोक्यविश्रुतम्।  
@@ -967,6 +1118,11 @@ One should next repair, O virtuous one, to that tirtha, celebrated over the thre
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! मूरुलोकगळल्लि विश्रुतवाद लोकोद्धार तीर्थवन्नु तलुपि आ श्रेष्ठ तीर्थदल्लि स्नानमाडि तन्न लोकगळन्नु उद्धरिसिकॊळ्ळबहुदु. मत्तु श्री तीर्थक्कॆ होदरॆ उत्तम संपत्तन्नु पडॆयबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रीतीर्थं च समासाद्य स्नात्वा नियतमानसः।  
@@ -991,6 +1147,11 @@ One should next repair, O virtuous one, to that tirtha, celebrated over the thre
 <details><summary>Ganguli</summary>
 
 Arriving at that tirtha which is adored by the three worlds one earneth, O king, by bathing there, numerous worlds for himself. Repairing next with subdued soul to the tirtha called Sree, one acquires, by bathing there and worshipping the Pitris and the gods, high prosperity. Leading a Brahmacharya mode of life and with concentrated soul, one should proceed next to the tirtha called Kapila. Bathing there and worshipping one's own Pitris and the gods, a man earneth the fruit of the gift of a thousand Kapila kine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कपिला तीर्थक्कॆ होगि अल्लि ब्रह्मचारियागिद्दु स्नानमाडि देवतॆगळन्नू पितृगळन्नु अर्चिसिद मानवनु सहस्र गोवुगळन्नु दानवन्नागित्त फलवन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1024,6 +1185,11 @@ Arriving at that tirtha which is adored by the three worlds one earneth, O king,
 <details><summary>Ganguli</summary>
 
 Repairing next to the tirtha called Surya and bathing there with subdued soul and worshipping the Pitris and the gods, fasting all the while, one obtaineth the fruit of the Agnishtoma sacrifice and goeth (finally) to the region of the Sun.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यतीर्थक्कॆ होगि अल्लि नियतमानसनागि, उपवासपरायणनागिद्दु पितृ-देवतॆगळन्नु अर्चिसिदरॆ अग्निष्टोमयागद फलवन्नु पडॆदु सूर्यलोकक्कॆ होगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1060,6 +1226,11 @@ Repairing next to the tirtha called Surya and bathing there with subdued soul an
 The pilgrim by proceeding next to Gobhavana and bathing there obtaineth the merit of the gift of a thousand kine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोभवनक्कॆ होगि यथाक्रमवागि अल्लि स्नानमाडुव तीर्थसेविगॆ सहस्र गोवुगळ दानद फलवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गवां भवनमासाद्य तीर्थसेवी यथाक्रमम्।  
@@ -1083,6 +1254,11 @@ The pilgrim by proceeding next to Gobhavana and bathing there obtaineth the meri
 <details><summary>Ganguli</summary>
 
 O son of the Kuru race, a pilgrim by repairing then to the tirtha called Shankhini and bathing in the Devi-tirtha that is there, obtaineth high prowess.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरूद्वह! तीर्थसेवि नरनु शंखिनियन्नु तलुपि अल्लि देविय तीर्थदल्लि स्नानमाडिदरॆ उत्तम रूपवन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1109,6 +1285,11 @@ O son of the Kuru race, a pilgrim by repairing then to the tirtha called Shankhi
 <details><summary>Ganguli</summary>
 
 O king, one should then proceed to the tirtha called Tarandaka situated in the Saraswati and belonging to the illustrious chief of the Yakshas who is one of the gate-keepers (of Kuvera). O king, bathing there one obtaineth the fruit of the Agnishtoma sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अल्लिंद द्वारपाल अरंतुकक्कॆ होगबेकु. राजन्! अल्लि सरस्वतियल्लि महात्म यक्षेंद्रन तीर्थदल्लि स्नानमाडिद नरनु अग्निष्टोम यागद फलवन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1143,6 +1324,11 @@ O king, one should then proceed to the tirtha called Tarandaka situated in the S
 O virtuous king, one should next repair to the tirtha called Brahmavarta. Bathing in Brahmavarta, one ascendeth to the abode of Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मज्ञ! नराधिप! अल्लिंद ब्रह्मावर्तक्कॆ होगबेकु. ब्रह्मावर्तदल्लि स्नानमाडि नरनु ब्रह्मलोकवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गच्छेत राजेन्द्र ब्रह्मावर्तं नरोत्तमः ॥ ५३ ॥  
@@ -1174,6 +1360,11 @@ O virtuous king, one should next repair to the tirtha called Brahmavarta. Bathin
 <details><summary>Ganguli</summary>
 
 O king, one should then repair to the excellent tirtha called Sutirtha. There the Pitris are ever present along with the gods. One should bathe there and worship the Pitris and the gods. By so doing, one obtaineth the merit of the horse-sacrifice and goeth (finally) into the region of the Pitris.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मज्ञ! अल्लिंद देवतॆगळॊंदिगॆ पितृगळु नित्यवू सन्निहितरागिरुव अनुत्तम सुतीर्थक्कॆ होगबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1210,6 +1401,11 @@ O king, one should then repair to the excellent tirtha called Sutirtha. There th
 It is for this, O virtuous one, that Sutirtha situate in Amvumati is regarded as so excellent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि स्नानमाडि पितृ-देवतॆगळ अर्चनॆयल्लि निरतनादवनु अश्वमेधयागद फलवन्नु पडॆदु पितृलोकवन्नु सेरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽम्बुमत्यां धर्मज्ञ सुतीर्थकमनुत्तमम् ॥ ५६ ॥
@@ -1238,6 +1434,11 @@ It is for this, O virtuous one, that Sutirtha situate in Amvumati is regarded as
 <details><summary>Ganguli</summary>
 
 And, O thou best of the Bharata race, having bathed in the tirtha of Kasiswara, one becometh freed from all diseases and is adored in the abode of Brahma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मज्ञ! भरतसत्तम! अल्लिंद अंबुवश्यवन्नु तलुपि यथाक्रमवागि कोशेश्वर (कुबेर) न तीर्थदल्लि स्नानमाडिदवनु सर्वव्याधिगळिंद विमुक्तनागि ब्रह्मलोकदल्लि मॆरॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1270,6 +1471,11 @@ And, O thou best of the Bharata race, having bathed in the tirtha of Kasiswara, 
 There, in that tirtha, is another called Matri.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! राजन्! अल्लिये मातृतीर्थदल्लि स्नानमाडिदवन वंशवु वृद्धियागुवुदु मत्तु कॊनॆयिल्लद अभिवृद्धियन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातृतीर्थं च तत्रैव यत्र स्नातस्य भारत।  
@@ -1293,6 +1499,11 @@ There, in that tirtha, is another called Matri.
 <details><summary>Ganguli</summary>
 
 One that bathes in Matri tirtha hath a large progeny and obtaineth, O king, great prosperity. One should next proceed with subdued sense and regulated diet to the tirtha called Shitavana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर नियतनागि, नियताहारियागि शीतवनक्कॆ होगबेकु. महाराज! नराधिप! बेरॆल्लियू दॊरॆयद महा पुण्यवु अल्लिय तीर्थद दर्शनदिंदले दॊरॆयुत्तदॆ. भारत! कूदलिगॆ प्रोक्षणॆ माडिकॊंडरू कूड आ तीर्थदिंद पुण्य दॊरॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1346,6 +1557,13 @@ And, O great king, it hath been seen that one merit of that tirtha which rarely 
 By casting off his hair in that tirtha one acquireth, O Bharata, great sanctity. There, in that tirtha, is another called Shwavillomapaha, where, O tiger among men, and chief of the Bharata race, learned Brahmanas that go to tirthas obtain great satisfaction by a dip into its waters. Good Brahmanas, O king, by casting off their hair in that tirtha acquire holiness by Pranayama and finally attain to a high state.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आ तीर्थदल्लि श्वानलोमापह ऎन्नुव स्थळविदॆ. नरव्याघ्र! अल्लि विद्वांस विप्रनु तीर्थतत्परनागिद्दानॆ.
+
+भरतसत्तम! श्वानलोमापन तीर्थदल्लि द्विजोत्तमरु प्राणायामद मूलक नायिय रोमवन्नु कीळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तीर्थं तत्र महाराज श्वाविल्लोमापहं स्मृतम्।  
@@ -1375,6 +1593,11 @@ By casting off his hair in that tirtha one acquireth, O Bharata, great sanctity.
 There, O king, in that tirtha is also another called Dasaswamedhika. Bathing there, O tiger among men, one attains to a high state.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! पुण्यवंतरु परम गतियन्नु पडॆयुत्तारॆ. महीपते! नरव्याघ्र! आ तीर्थदल्लि स्नानमाडिदवरु हत्तु अश्वमेधयागगळ फलवन्नु पडॆदु परमगतियनु पडॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशाश्वमेधिकं चैव तस्मिंस्तीर्थे महीपते।  
@@ -1401,6 +1624,13 @@ There, O king, in that tirtha is also another called Dasaswamedhika. Bathing the
 <details><summary>Ganguli</summary>
 
 One should next proceed, O king, to the celebrated tirtha called Manusha where, O king, a number of black antelopes afflicted by the hunter's arrows, plunging into its waters, were transformed into human beings. Bathing in that tirtha, leading a Brahmacharya mode of life and with concentrated soul, a man becomes freed from all his sins and is adored in heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अल्लिंद लोकविश्रुतवाद मानुषक्कॆ होगबेकु. राजन्! आ सरोवरदल्लि ओर्व बेटॆगारनिंद परिपीडितवाद कृष्णमृगवॊंदु हारि बीळलु अदु मनुष्यरूपवन्नु ताळितु.
+
+आ तीर्थदल्लि स्नानमाडिद ब्रह्मचारि जितेंद्रिय नरनु सर्वपापगळन्नू तॊळॆदु विशुद्धात्मनागि स्वर्गलोकदल्लि मॆरॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1442,6 +1672,11 @@ One should next proceed, O king, to the celebrated tirtha called Manusha where, 
 Distant by a krosa, O king, to the east of Manusha there is a river celebrated by the name of Apaga that is restored to by the Siddhas. The man that offereth there the syamaka grain in honour of the gods and the Pitris acquireth great religious merit. And if one Brahmana is fed there, it becomes equivalent to feeding ten millions of Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीपते! मानुषद पूर्वक्कॆ क्रोशमात्रदल्लि आपगा ऎंब हॆसरिन विख्यात नदियु सिद्धरिंद सेवितगॊंडिदॆ. अल्लि धान्यद भोजनवन्नु देवतॆगळिगॆ मत्तु पितृगळिगॆ नीडुव मानवनिगॆ महा धर्मफलवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मानुषस्य तु पूर्वेण क्रोशमात्रे महीपते ॥ ६७ ॥  
@@ -1480,6 +1715,11 @@ Distant by a krosa, O king, to the east of Manusha there is a river celebrated b
 Having bathed in that tirtha and worshipped the gods and the Pitris and resided there for one night, a man obtaineth the merit of the Agnishtoma sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ओर्वने विप्रनिगॆ भोजनवन्नित्तरू अदु कोटि विप्ररिगॆ भोजन नीडिदंतागुत्तदॆ. अल्लि स्नानमाडि देवतॆगळन्नू पितृगळन्नू अर्चिसि, ऒंदु रात्रियन्नु अल्लिये कळॆदवनिगॆ अग्निष्टोमयागद फलवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र स्नात्वार्चयित्वा च पितॄन् वै दैवतानि च।  
@@ -1503,6 +1743,11 @@ Having bathed in that tirtha and worshipped the gods and the Pitris and resided 
 <details><summary>Ganguli</summary>
 
 One should then repair, O king, to that excellent region of Brahma which, O Bharata, is known on earth by the name of Brahmodumvara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! भारत! अल्लिंद ब्रह्मोदुंबर ऎंदु भूमिय मेलॆ प्रसिद्धवाद ब्रह्मन उत्तम स्थानक्कॆ होगबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1532,6 +1777,13 @@ One should then repair, O king, to that excellent region of Brahma which, O Bhar
 <details><summary>Ganguli</summary>
 
 Bathing in the tank of the seven Rishis that is there, O bull among men, with pure mind and subdued soul, as also in the tirtha called Kedara of the high-souled Kapila, and beholding Brahma who is there, one's soul being purified from all sins, one goeth to the abode of Brahma. Proceeding next to the inaccessible tirtha called Kedara of Kapila, and burning one's sins there by ascetic penances, one acquireth the power of disappearance at will.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुपुंगव! राजेंद्र! अल्लि सप्तर्षिकुंडदल्लि मत्तु महात्म कपिष्ठलद केदारदल्लि स्नानमाडिदरॆ, शुचियागि प्रयतमानसनागि ब्रह्मनिंद आकर्शितनागि सर्वपापगळन्नू कळॆदुकॊंडु विशुद्धात्मनागि ब्रह्मलोकवन्नु सेरुत्तारॆ.
+
+नोडलु कष्टवाद कपिस्थलद केदारक्कॆ होदरॆ तपस्सिनिंद पापगळु सुट्टु भस्मवागि अंतर्धानफलवन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1569,6 +1821,11 @@ Bathing in the tank of the seven Rishis that is there, O bull among men, with pu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अल्लिंद लोकविश्रुतवाद सरकक्कॆ होगबेकु. अल्लि कृष्णपक्षद चतुर्दशियंदु वृषध्वजनन्नु पूजिसिदरॆ सर्वकामगळु पूरैसुत्तवॆ मत्तु स्वर्गलोकवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गच्छेत राजेन्द्र सरकं लोकविश्रुतम्।  
@@ -1598,6 +1855,11 @@ Bathing in the tank of the seven Rishis that is there, O bull among men, with pu
 <details><summary>Ganguli</summary>
 
 One should next proceed, O king, to the celebrated tirtha called Saraka, and beholding Mahadeva there on the fourteenth day of the dark fortnight, one obtaineth all his wishes and goeth also into heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! सरकदल्लि मूरु कोटि तीर्थगळिवॆ मत्तु महीपते! अल्लिय बावि-सरोवरगळल्लि कोटिरुद्ररिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1632,6 +1894,11 @@ One should next proceed, O king, to the celebrated tirtha called Saraka, and beh
 O son of the Kuru race, in Saraka and Rudrakoti as also in the well and the lakes that are there, thirty millions of tirthas are present. There in that tirtha, O chief of the Bharatas, is another called Ilaspada. Bathing there and worshipping the gods and the Pitris, one never sinketh into hell but obtaineth the fruit of the Vajapeya sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! अल्लिये इलास्पद तीर्थविदॆ. भारत! अल्लि स्नानमाडि पितृ-देवतॆगळन्नु पूजिसिदरॆ दुर्गतियन्नु हॊंददे वाजपेयद फलवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुद्रकोट्यां तथा कूपे ह्रदेषु च महीपते।  
@@ -1657,6 +1924,11 @@ O son of the Kuru race, in Saraka and Rudrakoti as also in the well and the lake
 <details><summary>Ganguli</summary>
 
 Repairing next to Kindana and Kinjapya, one acquireth, O Bharata, the merit of giving away in measureless abundance and the infinite recitation of prayers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महीपते! भारत ! किंदान मत्तु किंजप्यगळल्लि स्नानमाडिद नरनु अमित दान मत्तु जपगळ फलवन्नु हॊंदुत्तानॆ. श्रद्धदाननागि जितेंद्रियनागि कलशदल्लि स्नानमाडिद मानवनिगॆ अग्निष्टोमयागद फलवु दॊरॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1709,6 +1981,11 @@ Repairing next to the tirtha called Kalasi and bathing there devoutly and with t
 To the east of Saraka, O chief of the Kurus, there is an auspicious tirtha known by the name of Anajanma, of the high-souled Narada.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुवरश्रेष्ठ! सरकद पूर्वदल्लि अनाजन्म ऎंदु विश्रुतवाद महात्म नारदन तीर्थविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरकस्य तु पूर्वेण नारदस्य महात्मनः।  
@@ -1732,6 +2009,11 @@ To the east of Saraka, O chief of the Kurus, there is an auspicious tirtha known
 <details><summary>Ganguli</summary>
 
 He that bathes there, O Bharata, obtaineth, after death, at the command of Narada various unrivalled regions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आ तीर्थदल्लि स्नानमाडि प्राणत्यागमाडिदवनु नारदन अनुज्ञॆयंतॆ दुर्लभ लोकगळन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1760,6 +2042,11 @@ He that bathes there, O Bharata, obtaineth, after death, at the command of Narad
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शुक्लपक्षद दशमियंदु पुंडरीकवन्नु तलुपबेकु. राजन्! अल्लि स्नानमाडिद नरनिगॆ पुंडरीकद फलवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुक्लपक्षे दशम्यां च पुण्डरीकं समाविशेत्।  
@@ -1780,6 +2067,11 @@ He that bathes there, O Bharata, obtaineth, after death, at the command of Narad
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिंद मूरु लोकगळल्लि विश्रुतवाद त्रिविष्टपक्कॆ होगबेकु. अल्लि पापप्रमोचनी पुण्य नदि वैतरणियिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्त्रिविष्टपं गच्छेत् त्रिषु लोकेषु विश्रुतम्।  
@@ -1799,6 +2091,11 @@ He that bathes there, O Bharata, obtaineth, after death, at the command of Narad
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि स्नानमाडि शूलपाणि वृषध्वजनन्नु अर्चिसिदरॆ सर्वपापगळन्नू कळॆदुकॊंडु विशुद्धात्मनागि परम गतियन्नु हॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1833,6 +2130,17 @@ He that bathes there, O Bharata, obtaineth, after death, at the command of Narad
 One should next proceed, on the tenth day of the lighted fortnight, to the tirtha called Pundarika. Bathing there, O king, one obtaineth the merit of the Pundarika sacrifice. One should next proceed to the tirtha called Tripishtapa that is known over the three worlds. There in that tirtha is the sacred and sin-destroying river called Vaitarani. Bathing there and adoring the god known by the mark of the bull and holding the trident in his hand, one's soul being purified from every sin one attaineth to the highest state. One should next proceed, O king, to the excellent tirtha called Phalakivana. There in that tirtha the gods, O monarch, having been present, performed their ascetic austerities extending for many thousand years. One should then proceed to the Dhrishadwati. Bathing there and worshipping the gods, one obtaineth, O Bharata, merit that is superior to that of both the Agnishtoma and the Atiratra sacrifices. O chief of the Bharatas, bathing in that tirtha called Sarvadeva, a man obtaineth, O king, the merit of giving away a thousand kine.
 
 Bathing next in the tirtha called Panikhata and worshipping all the gods, a man obtaineth merit that is superior to that of both the Agnishtoma and the Atiratra sacrifices, besides acquiring that of the Rajasuya sacrifice and finally going into the region of the Rishis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अल्लिंद उत्तम फलकीवनक्कॆ होगबेकु. राजन्! आ फलकीवनदल्लि सदाकालवू देवतॆगळु समाश्रितरागि, बहळ सहस्रारु वर्षगळ विपुल तपस्सन्नु माडिद्दारॆ.
+
+भारत! दृषद्वतियल्लि स्नानमाडि देवतॆगळिगॆ तर्पणॆयन्नित्त नरनिगॆ अग्निष्टोम मत्तु अतिरात्रि ई ऎरडर फलवू दॊरॆयुत्तदॆ.
+
+भरतसत्तम! राजेंद्र! सर्वदेवतॆगळ तीर्थदल्लि स्नानमाडिद मानवनिगॆ सहस्र गोवुगळन्नु दानवागित्त फलवु दॊरॆयुत्तदॆ.
+
+पाणिखातदल्लि स्नानमाडि देवतॆगळिगॆ तर्पणॆयन्नित्त नरनिगॆ राजसूययागद फलवु दॊरकि अवनु ऋषिलोकक्कॆ होगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1884,6 +2192,11 @@ Bathing next in the tirtha called Panikhata and worshipping all the gods, a man 
 One should next proceed, O virtuous one, to that excellent tirtha called Misraka. There, O tiger among kings, it hath been heard by us that the high-souled Vyasa, for the sake of the Brahmanas, hath mixed all the tirthas. He, therefore, that bathes in Misraka really bathes in all the tirtha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अल्लिंद उत्तम तीर्थवाद मिश्रकक्कॆ होगबेकु. राजेंद्र! अल्लि ब्राह्मणरिगोस्कर महात्म व्यासनु तीर्थगळ मिश्रणवन्नु माडिद्दानॆ ऎंदु नावु केळिद्देवॆ. मिश्रकदल्लि स्नानमाडिद नरनु सर्वतीर्थगळल्लि स्नानमाडिद हागॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गच्छेत राजेन्द्र मिश्रकं तीर्थमुत्तमम्।  
@@ -1911,6 +2224,11 @@ One should next proceed, O virtuous one, to that excellent tirtha called Misraka
 One should next proceed with subdued senses and regulated diet, to the tirtha called Vyasavana. Bathing in the tirtha called Manojava that is there, one obtaineth the merit of the gift of a thousand kine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिंद नियतनू नियताशननू आगि व्यासवनक्कॆ होगबेकु. मनोजवदल्लि स्नानमाडिद नरनिगॆ सहस्र गोवुगळन्नु दानवागित्त फलवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो व्यासवनं गच्छेन्नियतो नियताशनः।  
@@ -1935,6 +2253,11 @@ One should next proceed with subdued senses and regulated diet, to the tirtha ca
 <details><summary>Ganguli</summary>
 
 Proceeding next to the Devi tirtha that is in Madhuvati, one that bathes there and worships the gods and the Pitris obtains at the command of the Goddess the merit of the gift of a thousand kine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मधुवटिगॆ होगि अल्लि देवी तीर्थदल्लि शुचियागि स्नानमाडि, पितृगळन्नू देवतॆगळन्नू पूजिसिद नरनिगॆ देविय अनुज्ञॆयंतॆ सहस्र गोवुगळन्नु दानवित्त फलवु दॊरॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1969,6 +2292,11 @@ Proceeding next to the Devi tirtha that is in Madhuvati, one that bathes there a
 Proceeding with regulated diet, he that bathes in the confluence of the Kausiki and the Drishadwati, becometh free from all his sins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! नियताहारनागि कौशिकी मत्तु दृषद्वती संगमदल्लि यारु स्नानमाडुत्तानो अवनु सर्वपापगळन्नु कळॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कौशिक्याः संगमे यस्तु दृषद्वत्याश्च भारत ॥ ९५ ॥  
@@ -2000,6 +2328,11 @@ Proceeding with regulated diet, he that bathes in the confluence of the Kausiki 
 <details><summary>Ganguli</summary>
 
 One should next proceed to Vyasasthali where Vyasa of great intelligence, burning with grief for his son had resolved to cast off his body but was cheered again by the gods. Proceeding to that spot of Vyasa, one obtaineth the merit of a thousand kine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर व्यासस्थली ऎंब हॆसरिन केत्रविदॆ. राजेंद्र! अल्लि दीमंत व्यासनु पुत्रशोकदिंद परितप्तनागि देहत्यागमाडलु निश्चयिसिदाग देवतॆगळु अवनन्नु पुनः मेलित्तिदरु. अवन ई स्थळक्कॆ बंदरॆ सहस्रगोवुगळन्नु दानवन्नागित्त फलवु दॊरॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2038,6 +2371,11 @@ One should next proceed to Vyasasthali where Vyasa of great intelligence, burnin
 O son of the Kuru race, proceeding next to the well called Kindatta, he that throweth into it a measure of sesame, is freed from all his debts and obtaineth his success. Bathing in the tirtha called Vedi, one obtaineth the merit of the gift of a thousand kine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरूद्वह! किंदत्त बाविगॆ होगि अल्लि ऒंदु मुष्टि तिलवन्नु नीडिदवनु परम सिद्धियन्नु हॊंदि ऋणगळिंद मुक्तनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किंदत्तं कूपमासाद्य तिलप्रस्थं प्रदाय च ॥ ९८ ॥  
@@ -2072,6 +2410,11 @@ O son of the Kuru race, proceeding next to the well called Kindatta, he that thr
 There are two other celebrated tirthas called Ahas and Sudina. Bathing there, O tiger among men, one goeth to the region of the Sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अह मत्तु सुदिन ई ऎरडु तीर्थगळु बहु दुर्लभवादवुगळु. नरव्याघ्र! अवुगळल्लि स्नानमाडिदवनु सूर्यलोकवन्नु तलुपुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहश्च सुदिनं चैव द्वे तीर्थे लोकविश्रुते।  
@@ -2095,6 +2438,11 @@ There are two other celebrated tirthas called Ahas and Sudina. Bathing there, O 
 <details><summary>Ganguli</summary>
 
 One should next proceed to the tirtha called Mrigadhuma that is celebrated throughout the three worlds. One should bathe there, O king, in Ganga.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर मूरु लोकगळल्लि विश्रुतवाद मृगधूमक्कॆ होगबेकु. अल्लि गंगा सरोवरदल्लि स्नानमाडि शूलपाणि महादेवनन्नु अर्चिसिद मानवनिगॆ अश्वमेधद फलवु दॊरॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2149,6 +2497,11 @@ Bathing there and worshipping Mahadeva, one obtaineth the merit of the horse-sac
 One should then proceed to Vamanaka celebrated over the three worlds. Bathing there in Vishnupada and worshipping Vamana one's soul being purified from every sin, one goeth to the abode of Vishnu. Bathing next in Kulampuna, one sanctifieth his own race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतीर्थदल्लि स्नानमाडिद नरनु सहस्रगोवुगळ दानद फलवन्नु पडॆयुत्तानॆ. अनंतर मूरुलोकगळल्लि विश्रुतवाद वामनकक्कॆ होगबेकु. अल्लि विष्णुपाददल्लि स्नानमाडि वामननन्नु अर्चिसिदरॆ सर्वपापगळन्नू कळॆदुकॊंडु विशुद्धात्मनागि विष्णुलोकवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वामनकं गच्छेत् त्रिषु लोकेषु विश्रुतम्।  
@@ -2176,6 +2529,11 @@ One should then proceed to Vamanaka celebrated over the three worlds. Bathing th
 Proceeding then to the Pavana-hrada, that excellent tirtha of the Marutas, and bathing there, O king and tiger among men, one becometh adored in the region of the Wind-god.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुलंपुनदल्लि स्नानमाडिद नरनु तन्न कुलवन्नु पुण्यगॊळिसुत्तानॆ. नरव्याघ्र! मरुत्तर उत्तम तीर्थवॆनिसिद पवन सरोवरक्कॆ होगि अल्लि स्नानमाडिद नरनु वायुलोकदल्लि मॆरॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पवनस्य ह्रदे स्नात्वा मरुतां तीर्थमुत्तमम्।  
@@ -2199,6 +2557,11 @@ Proceeding then to the Pavana-hrada, that excellent tirtha of the Marutas, and b
 <details><summary>Ganguli</summary>
 
 Bathing in the Amara-hrada and worshipping with devotion the chief of the celestials, one becometh adored in heaven and courseth, seated on an excellent car, in the company of the immortals.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! अमरर सरोवरदल्लि स्नानमाडि अमरर प्रभावदिंद अमरर मध्यदल्लि स्वर्गलोकदल्लि मॆरॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2226,6 +2589,11 @@ Bathing in the Amara-hrada and worshipping with devotion the chief of the celest
 O best of great men, bathing next with due rites in the tirtha called Sali surya, of Salihotra, one obtaineth the merit of the gift of a thousand kine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! नरवरश्रेष्ठ! शालिशूर्पदल्लि शालिहोत्रदल्लि यथाविधियल्लि स्नानमाडिदरॆ सहस्र गोवुगळ दानद फलवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शालिहोत्रस्य तीर्थे च शालिसूर्ये यथाविधि।  
@@ -2249,6 +2617,11 @@ O best of great men, bathing next with due rites in the tirtha called Sali surya
 <details><summary>Ganguli</summary>
 
 O best of the Bharatas, there is a tirtha called Sreekunja in the Saraswati. Bathing there, O best of men, one obtaineth the merit of the Agnishtoma sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! राजन्! सरस्वतियल्लि श्रीकुंज तीर्थदल्लि स्नानमाडिद नरनिगॆ अग्निष्टोमयागद फलवु दॊरॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2278,6 +2651,11 @@ O best of the Bharatas, there is a tirtha called Sreekunja in the Saraswati. Bat
 O son of the Kuru race, one should next repair to Naimishakunja. O king, the Rishis engaged in ascetic austerities in the woods of Naimisha had, in days of old, taking the vow of pilgrimage, gone to Kurukshetra. There, on the banks of the Saraswati, O chief of the Bharatas, a grove was made, which might serve for a resting spot for themselves, and which was highly gratifying to them. Bathing in the Saraswati there, one obtaineth the merit of the Agnishtoma sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरूद्वह! अनंतर नैमिषकुंजक्कॆ होगबेकु. राजेंद्र! हिंदॆ नैमिषारण्यद तपोधन ऋषिगळु तीर्थयात्रॆगॆ होदाग मॊदलु कुरुक्षेत्रक्कॆ होगिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो नैमिषकुञ्जं च समासाद्य कुरूद्वह।  
@@ -2299,6 +2677,11 @@ O son of the Kuru race, one should next repair to Naimishakunja. O king, the Ris
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! आग अवरु सरस्वतियल्लि ऋषिगळिगॆ तृप्तिगॊळिसुव विशाल जागवॆंदु कुंजवन्नु माडिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2323,6 +2706,11 @@ O son of the Kuru race, one should next repair to Naimishakunja. O king, the Ris
 <details><summary>Ganguli</summary>
 
 One should next proceed, O virtuous one, to the excellent tirtha called Kanya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ कुंजदल्लि स्नानमाडिद नरनु सहस्र गोवुगळ दानद फलवन्नु पडॆयुत्तानॆ. कन्यातीर्थदल्लि स्नानमाडि नरनु अग्निष्टोम यागद फलवन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2351,6 +2739,11 @@ One should next proceed, O virtuous one, to the excellent tirtha called Kanya.
 Bathing there one obtaineth the merit of the gift of a thousand kine. One should next proceed to the excellent tirtha of Brahma. Bathing there, a person, of the (three) inferior orders, obtaineth the status of a Brahmana, and if one be a Brahmana, his soul being purified from every sin, he attaineth to the highest state. One should then, O best of men, proceed to the excellent tirtha called Soma. Bathing there, O king, one obtaineth the region of Soma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! अल्लिंद उत्तमवाद ब्रह्मस्थानक्कॆ होगबेकु. अल्लि स्नानमाडिद कॆळवर्णद नरनु ब्राह्मण्यत्ववन्नु पडॆयुत्तानॆ. मत्तु ब्राह्मणनु विशुद्धात्मनागि परम गतियन्नु सेरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गच्छेत राजेन्द्र ब्रह्मणस्तीर्थमुत्तमम्।  
@@ -2377,6 +2770,11 @@ Bathing there one obtaineth the merit of the gift of a thousand kine. One should
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरश्रेष्ठ! राजन्! अल्लिंद अनुत्तम सोमतीर्थक्कॆ होगि अल्लि स्नानमाडिद नरनु सोमलोकवन्नु सेरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2412,6 +2810,15 @@ Bathing there one obtaineth the merit of the gift of a thousand kine. One should
 One should next proceed, O king, to the tirtha called Saptasaraswata, where the celebrated Rishi, Mankanaka, had obtained ascetic success. O king, it hath been heard by us that in days of old Mankanaka having cut his hand with the pointed blade of the Kusa grass, there flowed from his wound vegetable juice (instead of blood).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! अल्लिंद सप्तसारस्वत तीर्थक्कॆ होगबेकु. अल्लि लोकविश्रुत सिद्ध मंकणकनिद्दनु.
+
+राजन्! हिंदॆ मंकणकनु दर्बॆय तुदियिंद तन्न कैयन्नु कौय्दुकॊंडाग आ गायदिंद तरकारिय रसवु हरियितु ऎंदु केळिल्लवे?
+
+आ शाकरसवन्नु नोडि हर्षाविष्टनागि महातपस्वि विप्रर्षियु विस्मयदिंद कण्णु बिट्टु कुणिदाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्तसारस्वतं तीर्थं ततो गच्छेन्नराधिप ॥ ११५ ॥  
@@ -2445,6 +2852,11 @@ One should next proceed, O king, to the tirtha called Saptasaraswata, where the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! अवनु हागॆ कुणियुत्तिद्दाग स्थावर जंगमगळॆल्लवू अवन तेजस्सिनिंद मोहितरागि अवनॊंदिगॆ कुणियतॊडगिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्मिन् प्रनृत्ते तु स्थावरं जंगमं च यत्।  
@@ -2468,6 +2880,11 @@ One should next proceed, O king, to the tirtha called Saptasaraswata, where the 
 <details><summary>Ganguli</summary>
 
 And beholding vegetable juice flow from his wound, the Rishi began to dance with wonder-expanded eyes. And as the Rishi danced, all the mobile and immobile creatures also, overwhelmed with his prowess, began to dance with him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नराधिप! ब्रह्मादि सुररू, ऋषिगळू, तपोधनरू महादेवनल्लि आ ऋषिय कुरितागि प्रस्ताविसिदरु: “देव! इवनु कुणियदहागॆ नीनु माडबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2502,6 +2919,11 @@ And beholding vegetable juice flow from his wound, the Rishi began to dance with
 Then, O king, the gods with Brahma at their head and Rishis endued with the wealth of asceticism moved by the act of Mankanaka, represented the matter to Mahadeva, saying, 'It behoveth thee, O god, to act in such a way that this Rishi may not dance.' Thus addressed, Mahadeva, with heart filled with joy, approached the dancing Rishi, and moved by the desire of doing good to the gods, said, 'O great Rishi, O virtuous one, why dost thou dance?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुरर हितकामि देवनु हर्षाविष्ट चेतसनागि कुणियुत्तिद्द ऋषिय बळि बंदु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नायं नृत्येद् यथा देव तथा त्वं कर्तुमर्हसि।  
@@ -2522,6 +2944,11 @@ Then, O king, the gods with Brahma at their head and Rishis endued with the weal
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“अहो महर्षे! धर्मज्ञ! एकॆ कुणियुत्तिद्दीयॆ? मुनिपुंगव! नीनु इंदु इष्टु हर्षदिंदिरलु एनु कारण?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2554,6 +2981,11 @@ Then, O king, the gods with Brahma at their head and Rishis endued with the weal
 O bull among Munis, what can be the reason of this thy present joy?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषियु हेळिदनु: “देव! नन्न कैयिंद शाकरसवु स्रविसुत्तिरुवुदु निनगॆ काणुवुदिल्लवे? अदन्नु नोडिदाग महा हर्षदिंद कूडिदवनागि कुणियलु प्रारंभिसिदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपस्विनो धर्मपथे स्थितस्य द्विजसत्तम।  
@@ -2580,6 +3012,11 @@ _ऋषिने कहा—_ द्विजश्रेष्ठ! ब्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुलस्त्यनु हेळिदनु: “मुनिय राग मोहक्कॆ मुगुळ्नक्कु देवनु हेळिदनु: “विप्र! आदरॆ नानु इदरिंद विस्मितनागलिल्ल. नन्नन्नु नोडु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2611,6 +3048,11 @@ _ऋषिने कहा—_ द्विजश्रेष्ठ! ब्र�
 <details><summary>Ganguli</summary>
 
 The Rishi answered, 'O best of Brahmanas, I am an ascetic that tread the path of virtue. Dost thou not behold, O Brahmana, that vegetable juice floweth from the wound in my hand? Filled with great joy at sight of this, I am dancing.' Addressing the Rishi blinded by emotion, the god laughingly said, 'O Brahmana, I do not wonder at this. Behold me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरश्रेष्ठ! राजेंद्र! अनघ! हीगॆ हेळिद धीमंत महादेवनु तन्न उगुरिनिंद हॆब्बॆरळन्नु चुच्चलु आ गायदिंद हिमसन्निभ भस्मवु हॊरचिम्मितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2654,6 +3096,11 @@ The Rishi answered, 'O best of Brahmanas, I am an ascetic that tread the path of
 Having said this, O best of men, Mahadeva, O sinless king, pressed his thumb by the tip of his own finger. And, lo, from the wound thus inflicted, there came out ashes white as snow. And beholding this, O king, that Muni became ashamed and fell at the feet of the god. And believing that there was nothing better and greater than the god Rudra, he began to adore him in these words:
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अदन्नु नोडि नाचिद आ मुनियु अवन पादगळिगॆरगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद्‌ दृष्ट्वा व्रीडितो राजन् स मुनिः पादयोर्गतः।  
@@ -2679,6 +3126,13 @@ Having said this, O best of men, Mahadeva, O sinless king, pressed his thumb by 
 "O holder of the trident, thou art the refuge of the celestials and the Asuras, of, indeed, the universe. By thee have been created the three worlds with their mobile and immobile beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“रुद्र, महा परतर, सुरासुरर, जगत्तिन गतियाद शूलधारि निन्नन्नल्लदे बेरॆ याव देवनन्नू नानु मन्निसुवुदिल्ल!
+
+ई विश्व, त्रैलोक्य मत्तु सचराचरवू निन्निंदले सृष्टियादवुगळु. भगवन्! युगक्षयदल्लि ऎल्लवू निन्नल्लिये लीनवागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुरासुरस्य जगतो गतिस्त्वमसि शूलधृक्।  
@@ -2702,6 +3156,11 @@ Having said this, O best of men, Mahadeva, O sinless king, pressed his thumb by 
 <details><summary>Ganguli</summary>
 
 It is thou again that swallowest everything at the end of the Yuga.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळू कूड निन्नन्नु संपूर्ण तिळिदुकॊळ्ळलु आगदिरुवाग ननगॆ अदु हेगॆ साध्य? अनघ! ब्रह्मादि सुररॆल्लरू निन्नल्लिये काणुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2749,6 +3208,11 @@ It is thou again that swallowest everything at the end of the Yuga.
 Thou art incapable of being known by the gods themselves, far less by me. O sinless one, the gods with Brahma at their heads are all displayed in thee. Thou art all, the Creator himself and the Ordainer of the worlds. It is by thy grace that all the gods sport without anxiety or fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व लोकगळ कर्त मत्तु कारणनु नीने. निन्न प्रसाददिंद सर्व सुररू भयवन्नु कळॆदुकॊंडु संतोषदिंद इद्दारॆ.” हीगॆ महादेवनन्नु स्तुतिसि आ ऋषियु प्रणाम माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वत्प्रसादात् सुराः सर्वे मोदन्तीहाकुतोभयाः।  
@@ -2774,6 +3238,11 @@ Thou art incapable of being known by the gods themselves, far less by me. O sinl
 And adoring Mahadeva thus the Rishi also said, 'O god of gods, grant me thy grace, so that my asceticism may not diminish.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषियु हेळिदनु: “महादेव! निन्न प्रसाददिंद नन्न तपस्सु ऎंदू क्षणिसदिरलि!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वत्प्रसादान्महादेव तपो मे न क्षरेत वै।  
@@ -2793,6 +3262,11 @@ And adoring Mahadeva thus the Rishi also said, 'O god of gods, grant me thy grac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुलस्त्यनु हेळिदनु: “आग संतोषगॊंड देवनु ब्रह्मर्षिगॆ हेळिदनु: “विप्र! नन्न प्रसाददिंद निन्न तपस्सु सहस्रपट्टु वृद्धियागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2817,6 +3291,11 @@ And adoring Mahadeva thus the Rishi also said, 'O god of gods, grant me thy grac
 <details><summary>Ganguli</summary>
 
 Then that god of cheerful soul answered the regenerate Rishi,--saying, 'Let thy asceticism, O Brahmana, increase a thousandfold through my grace. And, O great Muni, I shall dwell with thee in this thy asylum. Bathing in Saptasaraswata, they that will worship me, shall be able to attain everything here and hereafter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महामुने! निन्नॊंदिगॆ नानु ई आश्रमदल्लि वासिसुत्तेनॆ. नरव्याघ्र! सप्तसरस्वतियल्लि स्नानमाडि नन्नन्नु अर्चिसुववरिगॆ ई लोकदल्लि यावुदू दुर्लभवॆसिसुवुदिल्ल मत्तु अवरु सारस्वत लोकक्कॆ होगुत्तारॆ ऎन्नुवुदरल्लि संशयुवे इल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2866,6 +3345,11 @@ And, without doubt, they shall all attain to the Saraswata region in the end.' H
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिंद मूरु लोकगळल्लू विश्रुत औशनसक्कॆ होगबेकु. अल्लि ब्रह्मादि देवतॆगळू, ऋषि-तपोधनरू इद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्त्वौशनसं गच्छेत् त्रिषु लोकेषु विश्रुतम्।  
@@ -2889,6 +3373,11 @@ And, without doubt, they shall all attain to the Saraswata region in the end.' H
 <details><summary>Ganguli</summary>
 
 There, O Bharata, the gods with Brahma at their head, and Rishis endued with wealth of asceticism, and the illustrious Kartikeya, were ever present during two twilights and the mid-day, impelled by the desire of doing good to Bhargava.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! भार्गवनन्नु संतोषगॊळिसलु कार्तिकेयनु अल्लि मूरू संध्यासमयगळल्लि सान्निध्यवन्नु माडुवुदिल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2916,6 +3405,11 @@ There, O Bharata, the gods with Brahma at their head, and Rishis endued with wea
 There in that tirtha is another called Kapalamochana, which cleanseth from every sin. O tiger among men, bathing there one is cleansed from every sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! अल्लि सर्वपापप्रमोचन कपालमोचन तीर्थदल्लि स्नानमाडि सर्वपापगळिंद विमोचितरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कपालमोचनं तीर्थं सर्वपापप्रमोचनम् ।  
@@ -2939,6 +3433,11 @@ There in that tirtha is another called Kapalamochana, which cleanseth from every
 <details><summary>Ganguli</summary>
 
 One should then proceed to the tirtha called Agni. Bathing there, O bull among men, one obtaineth the regions of agni and raiseth his own race (from lower regions).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरर्षभ! अल्लिंद अग्नितीर्थक्कॆ होगि अल्लि स्नानमाडिदरॆ अग्निलोकवु दॊरॆयुत्तदॆ मत्तु कुलवु उद्धारवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2972,6 +3471,11 @@ One should then proceed to the tirtha called Agni. Bathing there, O bull among m
 There in that tirtha is another, O chief of the Bharatas, that belongeth to Viswamitra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! अल्लिये विश्वामित्रन तीर्थविदॆ. महाराज! अल्लि स्नानमाडिदरॆ ब्राह्मणनागि हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वामित्रस्य तत्रैव तीर्थं भरतसत्तम।  
@@ -2996,6 +3500,11 @@ There in that tirtha is another, O chief of the Bharatas, that belongeth to Visw
 <details><summary>Ganguli</summary>
 
 Bathing there, O best of men, one obtaineth the status of a Brahmana. Proceeding next to Brahmayoni in purity of body and with subdued soul, one obtaineth, O tiger among men, by bathing there, the abode of Brahma, and sanctifieth, without doubt, his own race to the seventh generation up and down.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! शुचियागि, प्रयतमानसनागि ब्रह्मयोनिगॆ होगि अल्लि स्नानमाडि ब्रह्मलोकवन्नु पडॆयुत्तारॆ मत्तु एळु तलॆमारुगळवरॆगॆ कुलवन्नु पुनीतगॊळिसिकॊळ्ळुत्तारॆ ऎन्नुवुदरल्लि संशयवे इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3029,6 +3538,11 @@ Bathing there, O best of men, one obtaineth the status of a Brahmana. Proceeding
 <details><summary>Ganguli</summary>
 
 One should next proceed, O king, to the tirtha celebrated over the three worlds, which is called Prithudaka, belonging to Kartikeya. One should bathe there and occupy oneself in the worship of the Pitris and the gods. Whatever evil hath been committed, knowingly or unknowingly, by man or woman, impelled by human motives, is all destroyed, O Bharata, by a bath in that tirtha. Bathing there one obtaineth, too, the merit of the horse-sacrifice and heaven also.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अल्लिंद मूरुलोकगळल्लि विश्रुत पृथूदक ऎंदु ख्यातगॊंड कार्तिकेयन तीर्थक्कॆ होगबेकु. नृप! अल्लि स्नानमाडि पितृगळ मत्तु देवतॆगळ अर्चनॆयल्लि निरतनागबेकु. भारत! अल्लि स्नानमाडुवुदरिंद स्त्रीयागिरलि अथवा पुरुषनागिरलि, मानुष बुद्धियिंद, अरितू अथवा अरियदे माडिद एनादरू पापकर्मगळॆल्लवन्नू नाशगॊळिसि अश्वमेधयागद फलवन्नु पडॆदु स्वर्गलोकवन्नु सेरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3089,6 +3603,11 @@ One should next proceed, O king, to the tirtha celebrated over the three worlds,
 The learned have said that Kurukshetra is holy; that holier than Kurukshetra is the Saraswati; that holier than the Saraswati are all the tirthas together, and that holier than all the tirthas together is Prithudaka. He that engaged in the recitation of prayers casteth off his body at Prithudaka, which is the best of all tirthas, becometh an immortal.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुक्षेत्रवु पुण्य. कुरुक्षेत्रक्किंत सरस्वतियु पुण्य. सरस्वतिगिंत तिर्थगळु मत्तु तीर्थगळिगिंत पृथूदकवु पुण्यवॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्यमाहुः कुरुक्षेत्रं कुरुक्षेत्रात् सरस्वती।  
@@ -3108,6 +3627,11 @@ The learned have said that Kurukshetra is holy; that holier than Kurukshetra is 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वतीर्थगळल्लि उत्तम पृथूदकदल्लि जपनिरतनागि तन्न देहवन्नु तॊरॆदवनिगॆ मरणद भयवु ऎंदू काडुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3139,6 +3663,11 @@ The learned have said that Kurukshetra is holy; that holier than Kurukshetra is 
 It hath been sung by Sanatkumara and by the high-souled Vyasa, and it is in the Vedas also, that one should, O king, go to Prithudaka, with subdued soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! पृथूदकक्कॆ होगबेकॆंदु सनत्कुमार मत्तु महात्म व्यासरु हाडिद्दारॆ मत्तु वेदगळल्लि हेळलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गीतं सनत्कुमारेण व्यासेन च महात्मना।  
@@ -3164,6 +3693,11 @@ It hath been sung by Sanatkumara and by the high-souled Vyasa, and it is in the 
 O son of Kuru race, there is no tirtha which is superior to Prithudaka. Without doubt, that tirtha is purifying, holy and sin-destroying. O best of men, it hath been said by learned persons that men, however sinful, by bathing in Prithudaka, go to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरोत्तम! पृथूदकक्किंत पुण्यतर तीर्थविन्नॊंदिल्ल. इदु पवित्र मत्तु पावन ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथूदकात् तीर्थतमं नान्यत् तीर्थं कुरूद्वह।  
@@ -3183,6 +3717,11 @@ O son of Kuru race, there is no tirtha which is superior to Prithudaka. Without 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरश्रेष्ठ! पृथूदकदल्लि स्नानमाडि पापकृत जनरू स्वर्गक्कॆ होगुत्तारॆ ऎंदु तिळिदवरु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3209,6 +3748,11 @@ O son of Kuru race, there is no tirtha which is superior to Prithudaka. Without 
 O best of the Bharatas, there in that tirtha is another called Madhusrava. Bathing there, O king, one obtaineth the merit of giving away a thousand kine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! अल्लि मधुस्रव तीर्थविदॆ. राजन्! अल्लि स्नानमाडिद नरनु सहस्र गोवुगळन्नु दानमाडिद फलवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मधुस्रवं च तत्रैव तीर्थं भरतसत्तम।  
@@ -3232,6 +3776,11 @@ O best of the Bharatas, there in that tirtha is another called Madhusrava. Bathi
 <details><summary>Ganguli</summary>
 
 One should then proceed, O king, to that celebrated and sacred tirtha where the Saraswati uniteth with the Aruna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरश्रेष्ठ! अनंतर यथाक्रमवागि सरस्वती मत्तु अरुणगळ संगम लोकविश्रुत देवी तीर्थक्कॆ मुंदुवरॆयबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3264,6 +3813,11 @@ One should then proceed, O king, to that celebrated and sacred tirtha where the 
 <details><summary>Ganguli</summary>
 
 One that batheth there, having fasted for three nights, is cleansed of even the sin of slaying a Brahmana, and obtaineth also merit that is superior to that of either the Agnishtoma or Atiratra sacrifice, and rescueth his race to the seventh generation up and down.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! मूरुरात्रिगळु उपवासविद्दु अल्लि स्नानमाडिदवनु ब्रह्महत्या दोषदिंद विमुक्तनागुत्तानॆ. अग्निष्टोम मत्तु अतिरात्रि ई ऎरडु यज्ञगळ फलवन्नु हॊंदुत्तानॆ मत्तु अवन कुलद एळु तलॆमारुगळन्नु पुनीतगॊळिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3302,6 +3856,13 @@ One that batheth there, having fasted for three nights, is cleansed of even the 
 There in that tirtha is another, O perpetuator of the Kuru race, that is called Ardhakila. From compassion for the Brahmanas, that tirtha was made by Darbhi in days of old.
 
 Without doubt, by vows, by investiture of the sacred, by fasts, by rites and by Mantras, one becometh a Brahmana. O bull among men, it hath been seen, however, by learned persons of old that even one destitute of rites and Mantras, by only bathing in that tirtha becometh learned and endued with the merit of vows. Darbhi had also brought hither the four oceans.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुकुलोद्वह! अल्लिये विप्ररमेलिन अनुकंपदिंद दर्भियु हिंदॆ निर्मिसिद्द अवतीर्ण तीर्थविदॆ.
+
+व्रत, उपनयन, उपवास मत्तु क्रियामंत्र संयुक्त द्विजनु निजवागियू ब्राह्मण. आदरॆ नरर्षभ! क्रियमंत्रविहीननू कूड अल्लि स्नानमाडुवुदरिंद व्रतसिद्ध ब्राह्मणनागुत्तानॆ ऎंदु बहळ हिंदिनिंदलू कंडिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3345,6 +3906,11 @@ Without doubt, by vows, by investiture of the sacred, by fasts, by rites and by 
 O best of men, one that batheth here, never meeteth with distress hereafter and obtaineth also the merit of giving away four thousand kine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दर्भियु इल्लि नाल्कू समुद्रगळन्नू उट्टुगूडिसिद्दानॆ. नरव्याघ्र! इवुगळल्लि स्नानमाडिदवनु दुर्गतियन्नु हॊंदुवुदिल्ल मत्तु अवनु नाल्कु सहस्र गोवुगळन्नु दानवन्नागित्त फलवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुद्राश्चापि चत्वारः समानीताश्च दर्भिणा।  
@@ -3377,6 +3943,11 @@ O best of men, one that batheth here, never meeteth with distress hereafter and 
 <details><summary>Ganguli</summary>
 
 One should next repair, O virtuous one, to the tirtha called Satasahasraka. Near to this is another called Sahasraka. Both are celebrated, and one that batheth in them, obtaineth the merit of giving away a thousand kine. Fasts and gifts there multiply a thousandfold. One should next proceed, O king, to the excellent tirtha called Renuka. One should bathe there and worship the Pitris and the gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अनंतर शतसहस्रक मत्तु अल्लिये इरुव सहस्रक ई ऎरडु लोकविश्रुत तीर्थगळिगॆ होगबेकु. इवॆरडरल्लि स्नानमाडिद नरनु साविर गोवुगळन्नु दानवित्त फलवन्नु पडॆयुत्तानॆ मत्तु अवनु माडिद दान-उपवासगळु साविरपट्टु आगुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3415,6 +3986,11 @@ One should next repair, O virtuous one, to the tirtha called Satasahasraka. Near
 By this, cleansed from every sin, he obtaineth the merit of the Agnishtoma sacrifice. Bathing next in the tirtha called Vimochana with passions and senses under control, one is cleansed from all the sins generated by the acceptance of gifts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अनंतर अनुत्तम रेणुकातीर्थक्कॆ होगबेकु. अल्लि स्नानमाडि पितृ-देवतार्चनॆगळल्लि निरतनादवनु सर्वपापगळिंद विशुद्धात्मनागि अग्निष्टोमयागद फलवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गच्छेत राजेन्द्र रेणुकातीर्थमुत्तमम् ॥ १५९ ॥  
@@ -3444,6 +4020,11 @@ By this, cleansed from every sin, he obtaineth the merit of the Agnishtoma sacri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विमोचनदल्लि स्नानमाडि सिट्टन्नु गॆद्द जितेंद्रियनु गळिसुवुदरल्लि माडिद सर्व दोषगळिंद मुक्तनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमोचनमुपस्पृश्य जितमन्युर्जितेन्द्रियः ।  
@@ -3469,6 +4050,11 @@ By this, cleansed from every sin, he obtaineth the merit of the Agnishtoma sacri
 With senses under control and practising the Brahmacharya mode of life, one should next repair to the woods of Panchavati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर पंचवटिगॆ होगि जितेंद्रियनागिद्द ब्रह्मचारियु महा पुण्यदिंदॊडगूडि सत्यवंतर लोकदल्लि गौरविसल्पडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पञ्चवटीं गत्वा ब्रह्मचारी जितेन्द्रियः।  
@@ -3492,6 +4078,11 @@ With senses under control and practising the Brahmacharya mode of life, one shou
 <details><summary>Ganguli</summary>
 
 By a sojourn thither, one earneth much virtue and becometh adored in the regions of the virtuous.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि स्वयं योगेश्वर स्थाणु वृषध्वजनिद्दानॆ. अल्लिगॆ होगि आ देवेशनन्नु पूजिसिदवनु सिद्धियन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3529,6 +4120,11 @@ One should next go to the tirtha of Varuna called Taijasa, blazing in effulgence
 There in that tirtha is the lord of Yoga, Sthanu himself, having for his vehicle the bull. He that sojourneth there, obtaineth success by worshipping the god of gods. It was there that the gods with Brahma at their head and Rishis endued with wealth of asceticism, installed Guha as the generalissimo of the celestials. To the east of that tirtha is another, O perpetuator of Kuru race, that is called Kuru tirtha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वरुण तीर्थ औजसवु तन्नदे कांतियिंद बॆळगुत्तदॆ. अल्लि गुहनु ब्रह्मने मॊदलागि देवतॆगळु मत्तु तपोधन ऋषिगळिंद देवतॆगळ सेनापतियागि अभिषिक्तनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैजसं वारुणं तीर्थं दीप्यमानं स्वतेजसा।  
@@ -3564,6 +4160,13 @@ There in that tirtha is the lord of Yoga, Sthanu himself, having for his vehicle
 With senses under control and leading a Brahmacharya mode of life, he that bathes in Kuru-tirtha, becometh cleansed of all his sins and obtaineth the region of Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरूद्वह! औजसद पूर्वदल्लि कुरुतीर्थविदॆ. ब्रह्मचारियू जितेंद्रियनू आगिद्दु कुरुतीर्थदल्लि स्नानमाडिद नरनु सर्वपापगळिंद विशुद्धात्मनागि कुरुलोकवन्नु[^bmr_03_081_81_1] पडॆयुत्तानॆ.
+
+[^bmr_03_081_81_1]: कुरुलोक ऎंदरेनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरुतीर्थे नरः स्नात्वा ब्रह्मचारी जितेन्द्रियः।  
@@ -3587,6 +4190,11 @@ With senses under control and leading a Brahmacharya mode of life, he that bathe
 <details><summary>Ganguli</summary>
 
 With subdued senses and regulated diet one should next proceed to Svargadwara. Sojourning thither, one obtaineth the merit of the Agnishtoma sacrifice and goeth to the abode of Brahma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर नियतनागि नियताशननागि स्वर्गद्वारक्कॆ होदरॆ स्वर्गलोकवु दॊरॆयुत्तदॆ मत्तु ब्रह्मलोकक्कॆ होगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3616,6 +4224,13 @@ With subdued senses and regulated diet one should next proceed to Svargadwara. S
 The pilgrim should then, O king, proceed to the tirtha called Anaraka. Bathing there, O king, one never meeteth with distress hereafter. There, O king, Brahma himself with the other gods having Narayana at their head, is ever present, O tiger among men!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! अनंतर तीर्थयात्रियु अनरकक्कॆ होगबेकु. राजन्! अल्लि स्नानमाडिद नरनु दुर्गतियन्नु हॊंदुवुदिल्ल.
+
+महीपते! नरश्रेष्ठ! अल्लि स्वयं ब्रह्मनु देवतॆगळॊडगूडि नारायणनन्नु मुंदिट्टुकॊंडु अवनन्नु पूजिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गच्छेदनरकं तीर्थसेवी नराधिप।  
@@ -3641,6 +4256,11 @@ The pilgrim should then, O king, proceed to the tirtha called Anaraka. Bathing t
 <details><summary>Ganguli</summary>
 
 And, O royal son of the Kuru race, the wife also of Rudra is present there. Beholding the goddess, one never meeteth with distress hereafter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरूद्वह! राजेंद्र! अल्लिये रुद्रपत्निय सन्निधियू इदॆ. आ देविय बळिसारिदरॆ दुर्गतियन्नु हॊंदुवुदिल्ल,
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3674,6 +4294,11 @@ And, O royal son of the Kuru race, the wife also of Rudra is present there. Beho
 There in that tirtha O king, is also (an image of) Visweswara, the lord of Uma. Beholding the god of gods there, one is cleansed of all his sins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! अल्लिये उमापति विश्वेश्वर महादेवन बळिसारिदरॆ सर्व पापगळिंद बिडुगडॆ दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रैव च महाराज विश्वेश्वरमुमापतिम्।  
@@ -3701,6 +4326,13 @@ There in that tirtha O king, is also (an image of) Visweswara, the lord of Uma. 
 Beholding also (the image of) Narayana from whose navel had sprung the lotus, one blazeth forth, O royal represser of all foes, and goeth to the abode of Vishnu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! अरिंदम पद्मनाभ नारायणन बळिसारिदरॆ शोभायमान विष्णुलोकवन्नु पडॆयुत्तारॆ.
+
+पुरुषर्षभ! सर्वदेव तीर्थदल्लि स्नानमाडिदवनु सर्वदुःखगळिंद दूरनागि सदा चंद्रनंतॆ बॆळगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारायणं चाभिगम्य पद्मनाभमरिंदम ।  
@@ -3726,6 +4358,11 @@ Beholding also (the image of) Narayana from whose navel had sprung the lotus, on
 <details><summary>Ganguli</summary>
 
 O bull among men, he that batheth in the tirthas of all the gods, is exempted from every sorrow and blazeth forth like the Moon. The pilgrim should next proceed, O king, to Swastipura. By walking around that place, one obtaineth the merit of giving away a thousand kine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! अल्लिंद तीर्थयात्रियु स्वस्तिपुरक्कॆ होगबेकु. आ पावन तीर्थवन्नु सेरि पितृगळिगॆ मत्तु देवतॆगळिगॆ तर्पणवन्नित्त मानवनु अग्निष्टोम यागद फलवन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3778,6 +4415,11 @@ Arriving next at the tirtha called Pavana, one should offer oblations to the Pit
 Near to that is Ganga-hrada, and another, O Bharata, called Kupa. Thirty millions of tirthas, O king, are present in that Kupa. Bathing there, O king, a person obtaineth heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! महीपते! राजन्! अल्लिये गंगा सरोवर मत्तु बाविगळिवॆ. आ बावियल्लि मूरुकोटि तीर्थगळिवॆ. अल्लि स्नानमाडिद नरनु स्वर्गलोकवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गङ्गाह्रदश्च तत्रैव कूपश्च भरतर्षभ।  
@@ -3802,6 +4444,11 @@ Near to that is Ganga-hrada, and another, O Bharata, called Kupa. Thirty million
 <details><summary>Ganguli</summary>
 
 Bathing also in the Ganga-hrada and adoring Maheswara, one obtaineth the status of Ganapatya and rescueth his own race. One should next proceed to Sthanuvata, celebrated over the three worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आपग गंगॆयल्लि मिंदु महेश्वरनन्नु अर्चिसिद नरनु गाणपत्यवन्नु पडॆदु तन्न कुलवन्नु उद्धारमाडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3834,6 +4481,11 @@ Bathing also in the Ganga-hrada and adoring Maheswara, one obtaineth the status 
 <details><summary>Ganguli</summary>
 
 Bathing there, O king, one obtaineth heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर लोकविश्रुत स्थाणुवटक्कॆ होगबेकु. अल्लि स्नानमाडि ऒंदु रात्रि उळिदवनु रुद्रलोकवन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3871,6 +4523,17 @@ Bathing there, O king, one obtaineth heaven.
 One should then proceed to Vadaripachana, the asylum of Vasishtha. Having tasted there for three nights, one should eat jujubes. He that liveth on jujubes for twelve years, and he that fasteth at the tirtha for three nights, acquireth merit that is eternal. Arriving then at Indramarga, O king, and fasting there for a day and night the pilgrim becometh adored in the abode of Indra. Arriving next at the tirtha called Ekaratra, a person that stayeth there for one night, with regulated vows and refraining from untruth, becometh adored in the abode of Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर नरनु वसिष्ठन आश्रम बदरीपाचनक्कॆ होगबेकु मत्तु अल्लि बदरि हण्णुगळन्नु तिंदु मूरुरात्रिगळन्नु कळॆयबेकु.
+
+नराधिप! हन्नॆरडु वर्षगळु ऒंदेसमनॆ बदरि हण्णुगळन्नु[^bmr_03_081_81_2] तिन्नुवुदू मत्तु अल्लि मूरु रात्रिगळन्नु कळॆयुवुदू ऒंदे सम.
+
+[^bmr_03_081_81_2]: बदरि हण्णुगळॆंदरेनु? अवुगळन्नु तिन्नुवुदर विशेषतॆ एनु?
+
+नराधिप! तीर्थयात्रियु इंद्रमार्गवन्नु सेरि ऒंदु दिन मत्तु रात्रि उपवासविरुवुदरिंद शक्रलोकदल्लि मॆरॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बदरीपाचनं गच्छेद् वसिष्ठस्याश्रमं ततः ॥ १७९ ॥  
@@ -3905,6 +4568,11 @@ One should then proceed to Vadaripachana, the asylum of Vasishtha. Having tasted
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नियतनू सत्यवादियू आगिद्दु एकरात्रियन्नु तलुपि अल्लि ऒंदु रात्रि उळिद नरनु ब्रह्मलोकदल्लि मॆरॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकरात्रं समासाद्य एकरात्रोषितो नरः ॥ १८२ ॥  
@@ -3936,6 +4604,13 @@ One should then proceed to Vadaripachana, the asylum of Vasishtha. Having tasted
 <details><summary>Ganguli</summary>
 
 One should next go, O king, to the asylum of Aditya--that illustrious god who is a mass of effulgence. Bathing in that tirtha celebrated over three worlds, and worshipping the god of light, one goeth to the region of Aditya and rescueth his own race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मज्ञ! अल्लिंद मूरुलोकगळल्लि विश्रुत तेजोराशि महात्म आदित्यन आश्रमक्कॆ होगबेकु.
+
+आ तीर्थदल्लि स्नानमाडि विभावसुवन्नु पूजिसिद नरनु आदित्यलोकवन्नु सेरुत्तानॆ मत्तु तन्न कुलवन्नू उद्धरिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3973,6 +4648,11 @@ One should next go, O king, to the asylum of Aditya--that illustrious god who is
 The pilgrim then, O king, bathing in the tirtha of Soma, obtaineth, without doubt, the region of Soma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरूद्वह! सोमतीर्थदल्लि स्नानमाडिद नरनु सोमलोकवन्नु सेरुत्तानॆ ऎन्नुवुदल्लि संशयवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोमतीर्थे नरः स्नात्वा तीर्थसेवी नराधिप ॥ १८५ ॥  
@@ -4003,6 +4683,11 @@ The pilgrim then, O king, bathing in the tirtha of Soma, obtaineth, without doub
 <details><summary>Ganguli</summary>
 
 One should next proceed, O virtuous one, to the most sacred tirtha of the illustrious Dadhicha, that sanctifying tirtha which is celebrated over the whole world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मज्ञ! राजन्! अनंतर महात्म दधीचिय पुण्यतम लोकविश्रुत तीर्थक्कॆ होगबेकु. इल्लि सारस्वत अंगिरसन तपोनिधियिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4039,6 +4724,11 @@ One should next proceed, O virtuous one, to the most sacred tirtha of the illust
 It was here that Angiras, that ocean of ascetic austerities belonging to the Saraswata race, was born, Bathing in that tirtha, one obtaineth the merit of the horse-sacrifice, and without doubt, gaineth also residence in the legion of Saraswati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ तीर्थदल्लि स्नानमाडिद नरनिगॆ वाजपेयद फलवु दॊरॆयुत्तदॆ मत्तु अवनिगॆ सारस्वतिय गतियू दॊरॆयुत्तदॆ ऎन्नुवुदरल्लि संशयवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्तीर्थे नरः स्नात्वा वाजिमेधफलं लभेत्।  
@@ -4063,6 +4753,11 @@ It was here that Angiras, that ocean of ascetic austerities belonging to the Sar
 <details><summary>Ganguli</summary>
 
 With subdued senses and leading a Brahmacharya mode of life, one should next proceed to Kanyasrama. Residing there for three nights, O king, with subdued senses and regulated diet, one obtaineth a hundred celestial damsels and goeth also to the abode of Brahma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिंद नियतनागि ब्रह्मचारियागिद्दुकॊंडु कन्याश्रमक्कॆ होगबेकु. राजन्! अल्लि उपवास परायणनागि मूरु रात्रिगळन्नु कळॆदवनिगॆ नूरु दिव्य कन्यॆयरु दॊरॆयुत्तारॆ मत्तु अवनु ब्रह्मलोकक्कॆ होगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4123,6 +4818,11 @@ Whatever tirthas exist on earth or in the firmament, all the rivers, lakes, smal
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर धर्मज्ञ! सन्निहिती तीर्थक्कॆ होगबेकु. अल्लि ब्रह्मने मॊदलाद देवतॆगळु, तपोधन ऋषिगळु प्रति तिंगळू सेरुत्तारॆ मत्तु अल्लि महा पुण्यवन्नु नीडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र ब्रह्मादयो देवा ऋषयश्च तपोधनाः।  
@@ -4148,6 +4848,11 @@ Whatever tirthas exist on earth or in the firmament, all the rivers, lakes, smal
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दिवाकरनु राहुग्रस्तनागिद्दाग सन्निहितियल्लि मिंदवन नूरु अश्वमेधयागगळु शाश्वतवागुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4181,6 +4886,11 @@ Whatever tirthas exist on earth or in the firmament, all the rivers, lakes, smal
 <details><summary>Ganguli</summary>
 
 Listen now, O king, to the merit acquired by that mortal who performeth a Sraddha on the day of the new moon during a solar eclipse. The person that performeth a Sraddha there, after having bathed in that tirtha, obtaineth the merit that one earneth by properly celebrating a thousand horse-sacrifices. Whatever sins a man or woman committeth, are, without doubt, all destroyed as soon as one batheth in that tirtha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूमिय मेलिरुव मत्तु आकाशदल्लि हरियुव एनॆल्ल तीर्थगळु, नद-नदिगळु, कॆरॆ-चिलुमॆगळु, सरोवर-बाविगळु मत्तु पुण्यप्रदेशगळु प्रति तिंगळू सन्निहितियल्लि बंदु सेरुत्तारॆ ऎन्नुवुदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4223,6 +4933,11 @@ Listen now, O king, to the merit acquired by that mortal who performeth a Sraddh
 Bathing there one also ascendeth to the abode of Brahma on the lotus-coloured tar.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयागिरलि अथवा पुरुषनागिरलि एनॆल्ल कर्मगळन्नु माडिरुत्तारो अवॆल्लवू अल्लि स्नानमाडुवुदरिंद नाशहॊंदुत्तवॆ मत्तु अवरु पद्मवर्णद यानदल्लि ब्रह्मलोकक्कॆ होगुत्तारॆ ऎन्नुवुदरल्लि संशयविल्ल
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र स्नात्वा च पीत्वा च स्वर्गलोके महीयते।  
@@ -4254,6 +4969,11 @@ Bathing there one also ascendeth to the abode of Brahma on the lotus-coloured ta
 Bathing next in Koti-tirtha, after having worshipped the Yaksha doorkeeper, Machakruka, one obtaineth the merit of giving away gold in abundance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर द्वारपालक अरंतुकनन्नु अभिवंदिसि कोटिरूपदल्लि स्नानमाडिदवनिगॆ बहु सुवर्णवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवाद्य ततो यक्षं द्वारपालं मचक्रुकम्।  
@@ -4278,6 +4998,11 @@ Bathing next in Koti-tirtha, after having worshipped the Yaksha doorkeeper, Mach
 <details><summary>Ganguli</summary>
 
 Near to this, O best of the Bharatas, is a tirtha called Gangahrada. One should bathe there, O virtuous one, with subdued soul and leading a Brahmacharya mode of life. By this, one obtaineth merit that is greater than that of a Rajasuya and horse-sacrifices. The tirtha called Naimisha is productive of good on earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! अल्लिये गंगासरोवरवॊंदिदॆ. धर्मज्ञ! अल्लि ब्रह्मचारियागिद्दुकॊंडु स्नानमाडुवुदरिंद राजसूय मत्तु अश्वमेधयागगळ शाश्वत फलवु दॊरॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4316,6 +5041,15 @@ Near to this, O best of the Bharatas, is a tirtha called Gangahrada. One should 
 Pushkara is productive of good in the regions of the firmament;
 
 Kurukshetra, however, is productive of good in respect of all the three worlds. Even the dust of Kurukshetra, carried by the wind, leadeth sinful men to a highly blessed state. They that reside in Kurukshetra, which lieth to the north of the Drishadwati and the south of the Saraswati, really reside in heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूमिय मेलॆ नैमिषवु पुण्य मत्तु अंतरिक्षदल्लि पुष्करवु पुण्य. आदरॆ मूरू लोकगळल्लि कुरुक्षेत्रवु विशेषवागिद्दुदु.
+
+कुरुक्षेत्रदल्लि गाळियिंद तूरिबंद धूळू कूड कॆट्ट कर्मगळन्नु माडिदवरिगू सह परम गतियन्नु नीडुत्तदॆ.
+
+सरस्वती नदिय दक्षिणदल्लि मत्तु दृष्टद्वती नदिय उत्तरदल्लिरुव कुरुक्षेत्रदल्लि वासिसुवरु स्वर्गदल्लि वासिसुववरंतॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4359,6 +5093,11 @@ Kurukshetra, however, is productive of good in respect of all the three worlds. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुक्षेत्रक्कॆ होगुत्तेनॆ कुरुक्षेत्रदल्लि वासिसुत्तेनॆ ऎन्नुव वाक्यवन्नु उच्चरिसुववनू कूड सर्वपापगळिंद मुक्तिहॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरुक्षेत्रे गमिष्यामि कुरुक्षेत्रे वसाम्यहम् ॥ २०५ ॥  
@@ -4388,6 +5127,11 @@ Kurukshetra, however, is productive of good in respect of all the three worlds. 
 <details><summary>Ganguli</summary>
 
 'I will go to Kurukshetra,' 'I will dwell in Kurukshetra,' he that uttereth those words even once, becometh cleansed of all sins. The sacred Kurukshetra which is worshipped by Brahmarshis, is regarded as the sacrificial altar of the celestials. Those mortals that dwell there, have nothing to grieve for at any time.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मर्षि सेवित ब्रह्मन वेदिकॆयॆनिसिद पुण्य कुरुक्षेत्रदल्लि वासिसुववनु याव रीतियल्लियू दुःखिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4424,6 +5168,11 @@ Kurukshetra, however, is productive of good in respect of all the three worlds. 
 That which lieth between Tarantuka and Arantuka and the lakes of Rama and Machakruka is Kurukshetra. It is also called Samantapanchaka and is said to be the northern sacrificial altar of the Grandsire.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तरंतुक मत्तु अरंतुकद मध्य मत्तु परशुराम मत्तु मचक्रुकर सरोवरगळ मध्य इरुव प्रदेशवे समंतपंचक कुरुक्षेत्र. इदन्ने पितामह ब्रह्मन उत्तर वेदि ऎंदु करॆयुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तरन्तुकारन्तुकयोर्यदन्तरं  
@@ -4435,6 +5184,11 @@ That which lieth between Tarantuka and Arantuka and the lakes of Rama and Machak
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तरन्तुक और अरन्तुकके तथा रामह्रद और मचक्रुकके बीचका जो भूभाग है, यही कुरुक्षेत्र एवं समन्तपञ्चक है। इसे ब्रह्माजीकी उत्तरवेदी कहते हैं॥२०८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि पुलस्त्यतीर्थयात्रा ऎन्नुव ऎंभत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

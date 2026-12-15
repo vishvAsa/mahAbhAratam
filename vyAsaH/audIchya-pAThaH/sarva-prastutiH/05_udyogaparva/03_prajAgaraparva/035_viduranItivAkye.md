@@ -14,6 +14,11 @@ title_full = "035 विदुरके द्वारा केशिनीक
 
 विदुरके द्वारा केशिनीके लिये सुधन्वाके साथ विरोचनके विवादका वर्णन करते हुए धृतराष्ट्रको धर्मोपदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+लोकगळल्लि ऎल्लियवरॆगॆ मनुष्यन पुण्यगळन्नु हाडलागुत्तदॆयो अल्लिय वरॆगॆ आ पुरुषव्याघ्रनु स्वर्गलोकदल्लि बॆळगुत्तानॆ ऎन्नुवुदक्कॆ संबंधिसिद हिंदॆ केशिनिय कुरितागि सुधन्व-विरोचनर नडुवॆ नडॆद संवादवन्नु विदुरनु धृतराष्ट्रनिगॆ हेळुवुदु (1-31). “भूमिगागि सुळ्ळन्नु हेळबारदु. मगन मेलिन प्रीतियिंदागि सुळ्ळन्नु हेळि मक्कळु मंत्रिगळॊंदिगॆ नाशवागबेड” ऎंदु हेळुत्ता तन्न नीतिमातुगळन्नु विदुरनु मुंदुवरॆसिदुदु (32-67).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "035 विदुरके द्वारा केशिनीक
 "Dhritarashtra said, 'O thou of great intelligence, tell me again words such as these, consistent with religion and profit. My thirst for hearing them is not quenched. What thou sayst is charming!"
 
 "Vidura said, 'Ablution in all the holy places and kindness to all creatures,--these two are equal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “महाबुद्धे! धर्मार्थसहित वचनगळन्नु इन्नू हेळु. ऎष्टु केळिदरू तृप्तियागुत्तिल्ल. तुंबा चॆन्नागि मातनाडुत्तीयॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _धृतराष्ट्रने कहा—_ महाबुद्धे!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “सर्वतीर्थगळल्लि स्नानमाडुवुदु अथवा सर्व भूतगळ मेलॆ दयॆयिडुवुदु इवॆरडू ऒंदे. बहुषः दयॆये हॆच्चिनदागिरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वतीर्थेषु वा स्नानं सर्वभूतेषु चार्जवम्।  
@@ -96,6 +111,11 @@ _विदुरजी बोले—_ राजन्! सब तीर्थ�
 Perhaps, kindness to all creatures surpasseth the former. O master, show kindness unto all thy sons, for by that winning great fame in this world, thou wilt have heaven hereafter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! पुत्रर मेलॆ दयॆ तोरु. इदरिंद इल्लि परम कीर्तियन्नू मरणद नंतर स्वर्गवन्नू पडॆयुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्जवं प्रतिपद्यस्व पुत्रेषु सततं विभो।  
@@ -119,6 +139,11 @@ Perhaps, kindness to all creatures surpasseth the former. O master, show kindnes
 <details><summary>Ganguli</summary>
 
 As long as a man's good deeds are spoken of in this world, so long, O tiger among men, is he glorified in heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोकगळल्लि ऎल्लियवरॆगॆ मनुष्यन पुण्यगळन्नु हाडलागुत्तदॆयो अल्लिय वरॆगॆ आ पुरुषव्याघ्रनु स्वर्गलोकदल्लि बॆळगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -146,6 +171,13 @@ As long as a man's good deeds are spoken of in this world, so long, O tiger amon
 In this connection is cited an old story about the conversation between Virochana and Sudhanwan, both suitors for Kesini's hand. Once on a time, O king, there was a maiden of the name of Kesini, unrivalled for beauty; moved by the desire of obtaining a good husband, she resolved to choose her lord in Swayamvara. Then one of the sons of Diti, Virochana by name, went to that spot, desirous of obtaining the maiden. Beholding that chief of the Daityas, Kesini addressed him, saying, 'Are Brahmanas superior, O Virochana, or are the sons of Diti superior? And why also should not Sudhanwan sit on the sofa?' Virochana said, 'Sprung from Prajapati himself, we, O Kesini, are the best and at the top of all creatures, and this world is ours without doubt. Who are the gods, and who are the Brahmanas?' Kesini said, 'We will, O Virochana, stay here in this very pavilion. Sudhanwan will come here on the morrow, and let me see both of you sitting together.' Virochana said, 'O amiable and timid girl, I will do what thou sayst. Thou wilt behold Sudhanwan and myself met together in the morning.'
 
 "Vidura continued, 'When the night had passed away and the solar disc had risen, Sudhanwan, O best of kings, came to that place where, O master, Virochana was waiting with Kesini. And Sudhanwan saw there both Prahlada's son and Kesini. And beholding the Brahmana arrived, Kesini, O bull of the Bharata race, rising up from hers, offered him a seat, water to wash his feet, and Arghya. And asked by Virochana (to share his seat) Sudhanwan said, 'O son of Prahlada, I touch thy excellent golden seat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदक्कॆ संबंधिसिदंतॆ पुरातनवाद इतिहासवॊंदन्नु – केशिनिय कुरितागि सुधन्व-विरोचनर संवादवन्नु उदाहरिसुत्तारॆ[^bmr_05_035_35_1].
+
+[^bmr_05_035_35_1]: तुंबा सुंदरियाद केशिनि ऎन्नुव कन्यॆयु स्वयंवरदल्लि हिरण्यकशिपुविन मॊम्मग, प्रह्लादन मग विरोचननन्नु केळुत्ताळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -223,6 +255,11 @@ I cannot, however, suffer myself to be regarded as thy equal, and sit on it with
 Virochana said, 'A piece of wooden plank, an animal skin, or a mat of grass or straw,--these only, O Sudhanwan, are fit for thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशिनियु हेळिदळु: “विरोचन! ब्राह्मणरु श्रेयस्करो अथवा दितिय मक्कळु श्रेयस्करो? मत्तु सुधन्वनु एकॆ ई पर्यंकवन्नु एरबारदु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं ब्राह्मणाः स्विच्छ्रेयांसो दितिजाः स्विद् विरोचन।  
@@ -253,6 +290,11 @@ _केशिनी बोली—_ विरोचन! ब्राह्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विरोचननु हेळिदनु: “केशिनि! प्रजापतियिंदले हुट्टिद नावे सत्तमरु. ई ऎल्ल लोकगळू नम्मवल्लवे? इन्नु देवतॆगळु यारु? द्विजरु यारु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राजापत्यास्तु वै श्रेष्ठा वयं केशिनि सत्तमाः।  
@@ -281,6 +323,11 @@ _विरोचनने कहा—_ केशिनी! हम प्रज�
 <details><summary>Ganguli</summary>
 
 Thou deservest not, however, the same seat with me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+केशिनियु हेळिदळु: “विरोचन! इल्लिये कुळितुकॊंडु प्रतीक्षिसु. नाळॆ बॆळिग्गॆ सुधन्वनु बरुववनिद्दानॆ. निम्मिब्बरन्नू ऒट्टिगे नोडुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -316,6 +363,11 @@ _केशिनी बोली—_ विरोचन! इसी जगह ह
 <details><summary>Ganguli</summary>
 
 Sudhanwan said, 'Father and son. Brahmanas of the same age and equal learning, two Kshatriyas, two Vaisyas and two Sudras, can sit together on the same seat, Except these, no other can sit together. Your father used to pay his regards to me, taking a seat lower than that occupied by me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विरोचननु हेळिदनु: “भद्रे! भीरु! नीनु हेळिदंतॆये माडुत्तेनॆ. बॆळिग्गॆ सुधन्वनन्नू नन्नन्नू ऒट्टिगे नोडुवॆयंतॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -417,6 +469,11 @@ _विदुरजी कहते हैं—_ राजाओंमें �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुधन्वनु हेळिदनु: “प्राह्राद! निन्न ई हिरण्मय आसनवन्नु मुट्टबहुदु. आदरॆ अदर मेलॆ निन्नॊडनॆ कुळितुकॊळ्ळुवुदु सरियल्लवॆंदु ननगन्निसुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्वालभे हिरण्मयं प्राह्रादे ते वरासनम्।  
@@ -453,6 +510,11 @@ _सुधन्वा बोला—_ प्रह्लादनन्दन!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विरोचननु हेळिदनु: “सुधन्व! मणॆ, कूर्च अथवा प्राणिय चर्म इवुगळु मात्र निनगॆ सरियादवुगळु. नन्नॊडनॆ आसनदल्लि कुळितुकॊळ्ळुवुदु निनगॆ सरियल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -511,6 +573,11 @@ _सुधन्वाने कहा—_ विरोचन! पिता औ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुधन्वनु हेळिदनु: “निन्न तंदॆयु ननगिंतलू कॆळ स्थानद आसनदल्लि कुळितु नन्नन्नु गौरविसुत्तिद्दनु. नीनु बालक! मनॆयल्लि सुखदल्लि बॆळॆदवनु. निनगॆ एनू गॊत्तिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिता हि ते समासीनमुपासीतैव मामधः।  
@@ -540,6 +607,11 @@ _सुधन्वाने कहा—_ विरोचन! पिता औ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विरोचननु हेळिदनु: “सुधन्वन्! असुररल्लि इरुव चिन्न, गोवुगळु मत्तु एनॆल्ल संपत्तु इवॆयो अवॆल्लवन्नू पणवन्नागिट्टु तिळिदवरल्लि केळोण.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -571,6 +643,11 @@ _विरोचन बोला—_ सुधन्वन्! हम असु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुधन्वनु हेळिदनु: “विरोचन! चिन्न मत्तु गोवुगळु निन्नदादवु. प्राणवन्ने पणवन्नागिट्टु तिळिदवरल्लि प्रश्नॆयन्नु केळोण.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यं च गवाश्वं च तवैवास्तु विरोचन।  
@@ -595,6 +672,11 @@ _सुधन्वा बोला—_ विरोचन! सुवर्ण, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विरोचननु हेळिदनु: “प्राणवन्नु पणवन्नागिट्टुकॊंडु नावु ऎल्लिगॆ होगोण? नानु देवतॆगळ मुंदॆ निल्लुववनल्ल, मनुष्यर मुंदंतू ऎंदू इल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +709,11 @@ _विरोचनने कहा—_ अच्छा, प्राणों�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुधन्वनु हेळिदनु: “प्राणगळन्नु पणवन्नागिट्टुकॊंडु निन्न तंदॆयल्लिगॆ होगोण. प्रह्लादनु मगनिगू कूड सुळ्ळन्नु हेळुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -699,6 +786,11 @@ _विदुरजी कहते हैं—_ राजन्! इस तर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रह्लादनु हेळिदनु: “ऎंदू ऒट्टिगे नोडिरद इवरिब्बरू ऒंदे मार्गदल्लि ऒट्टिगे सिट्टिगॆद्द विषसर्पगळंतॆ इल्लिगॆ बरुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमौ तौ सम्प्रदृश्येते याभ्यां न चरितं सह।  
@@ -736,6 +828,11 @@ _प्रह्लादने (मन-ही-मन) कहा—_ जो क�
 Prahlada said, O Brahmana, this one is my only son. Thou also art present here in person. How can one like us answer a question about which ye two have quarrelled?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ ऎंदू ऒट्टिगे नडॆयदे इद्द नीवु एकॆ ऒट्टिगे बरुत्तिद्दीरि? विरोचननल्लि केळुत्तिद्देनॆ - सुधन्वनॊंदिगॆ निनगॆ याव तरहद सख्य?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं वै सहैवं चरथो न पुरा चरथः सह।  
@@ -770,6 +867,11 @@ Prahlada said, O Brahmana, this one is my only son. Thou also art present here i
 <details><summary>Ganguli</summary>
 
 Sudhanwan said, 'Give unto thy son thy kine and other precious wealth that thou mayst have, but, O wise one, thou shouldst declare the truth when we two are disputing about it.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विरोचननु हेळिदनु: “ननगॆ सुधन्वनॊंदिगॆ सख्यविल्ल. प्राणगळन्नु पणवागिट्टिद्देवॆ. प्रह्लाद! निनगॆ प्रश्नॆयन्नु केळुत्तेनॆ. सुळ्ळन्नु हेळबारदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -809,6 +911,11 @@ _विरोचन बोला—_ पिताजी! सुधन्वा�
 Prahlada said, 'How doth that misuser of his tongue suffer, O Sudhanwan, who answereth not truly but falsely, a question that is put to him? I ask thee this.' Sudhanwan said, 'The person that misuseth his tongue suffers like the deserted wife, who pineth, at night, beholding her husband sleeping in the arms of a co-wife; like a person who hath lost at dice, or who is weighed down with an unbearable load of anxieties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रह्लादनु हेळिदनु: “सुधन्वनिगॆ उदक मधुपर्कगळन्नु तॆगॆदुकॊंडु बन्नि. ब्रह्मन्! दष्टपुष्ट बिळिय गोवन्नित्तु निन्नन्नु अर्चिसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उदकं मधुपर्कं वाप्यानयन्तु सुधन्वने।  
@@ -846,6 +953,11 @@ _प्रह्लादने कहा—_ सेवको! सुधन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुधन्वनु हेळिदनु: “प्रह्लाद! उदक मधुपर्कगळन्नु ननगॆ अर्पिसियायितु. ईग नावु केळुव प्रश्नॆगॆ उत्तरवन्नु नीडु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -888,6 +1000,11 @@ _सुधन्वा बोला—_ प्रह्लाद! जल और 
 <details><summary>Ganguli</summary>
 
 Such a man hath also to stay, starving outside the citygates, into which his admission is barred.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रह्लादनु हेळिदनु: “ब्रह्मन्! ननगॆ बेरॆ पुत्ररिल्ल. नीनू कूड इल्लि साक्षात् निंतिरुवॆ. निम्मिब्बरु वादमाडिकॊळ्ळुत्तिरुव प्रश्नॆय कुरितु नानु हेगॆ हेळबल्लॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -952,6 +1069,11 @@ _सुधन्वा बोला—_ मतिमन्! तुम्हा�
 Indeed, he that giveth false evidence is destined to always find his foes. He that speaketh a lie on account of an animal, casteth down from heaven five of his sires of the ascending order.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुधन्वन्! सत्यवन्नु हेळदे सुळ्ळन्नु हेळुववनु याव दुरावस्थॆयल्लि वासिसुत्तानॆ ऎंदु केळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ यो नैव प्रब्रूयात् सत्यं वा यदि वानृतम्।  
@@ -994,6 +1116,11 @@ _प्रह्लादने कहा—_ सुधन्वन्! अब �
 He that speaketh a lie on account of a cow casteth down from heaven ten of his ancestors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुधन्वनु हेळिदनु: “सुळ्ळन्नु हेळुववनु परित्यजिसल्पट्ट स्त्रीयु तन्न पतियु सवतिय तोळ आलिंगनदल्लिरुवुदन्नु नोडिदरॆ हेगिरुत्ताळो अंथह मत्तु द्यूतदल्लि सोतवनिरुवंथह दुरावस्थॆयल्लिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यां रात्रिमधिविन्ना स्त्री यां चैवाक्षपराजितः।  
@@ -1018,6 +1145,11 @@ _सुधन्वा बोला—_ सौतवाली स्त्री
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नगरक्कॆ प्रवेशपडॆयदे द्वारद हॊरगे निल्लिसल्पट्टवनंतॆ सुळ्ळुहेळुववरु मत्तॆ मत्तॆ तम्म अमित्ररन्नु भेटियागुत्ता इरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1049,6 +1181,11 @@ _सुधन्वा बोला—_ सौतवाली स्त्री
 A lie on account of a horse causeth the downfall of a hundred; and a lie on account of a human being, the downfall of a thousand of one's sires of the ascending order. An untruth on account of gold ruineth the members of one's race both born and unborn, while an untruth for the sake of land ruineth everything.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पशुविगागि सुळ्ळुहेळुववनु ऐवरन्नु कॊंदंतॆ, गोविगागि सुळ्ळुहेळिदरॆ हत्तुजनरन्नु कॊंदंतॆ, कुदुरॆगागि सुळ्ळुहेळिदरॆ नूरु जनरन्नु कॊंदंतॆ मत्तु मनुष्यनिगागि सुळ्ळु हेळिदरॆ साविर जनरन्नु कॊंदंतॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्च पश्वनृते हन्ति दश हन्ति गवानृते।  
@@ -1077,6 +1214,11 @@ A lie on account of a horse causeth the downfall of a hundred; and a lie on acco
 <details><summary>Ganguli</summary>
 
 Therefore, never speak an untruth for the sake of land.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिरण्यक्कागि सुळ्ळुहेळिदरॆ हुट्टिद मत्तु हुट्टलिरुव ऎल्लरन्नू कॊंदंतॆ. भूमिगोस्कर सुळ्ळु हेळिदरॆ ऎल्लवन्नु कॊंद हागॆ. आदुदरिंद भूमिगागि ऎंदू सुळ्ळन्नु हेळबारदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1112,6 +1254,11 @@ Therefore, never speak an untruth for the sake of land.'
 <details><summary>Ganguli</summary>
 
 Prahlada said, 'Angiras is superior to myself, and Sudhanwan is superior to thee, O Virochana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रह्लादनु हेळिदनु: “विरोचन! ननगिंतलू अंगिरसनु मत्तु सुधन्वनु निनगिंत श्रेयनु. अवन तायियू निन्न तायिगिंत श्रेयळु. आदुदरिंद नीनु अवनॊडनॆ सोतॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1151,6 +1298,11 @@ _प्रह्लादने कहा—_ विरोचन! सुधन�
 Mother also of Sudhanwan is superior to thy mother; therefore, thou, O Virochana, hath been defeated by Sudhanwan. This Sudhanwan is now the master of thy life. But, O Sudhanwan, I wish that thou shouldst grant Virochana his life.' Sudhanwan said, 'Since, O Prahlada, thou hast preferred virtue and hast not, from temptation, said an untruth, I grant thy son his life that is dear to thee. So here is thy son Virochana, O Prahlada, restored by me to thee. He shall, however, have to wash my feet in the presence of the maiden Kesini.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विरोचन! ईग सुधन्वनु निन्न प्राणद ईश्वर. सुधन्वन्! आदरॆ विरोचननन्नु हिंदिरुगिसु ऎंदु निन्नल्लि केळिकॊळ्ळुत्तिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विरोचन सुधन्वायं प्राणानामीश्वरस्तव ।  
@@ -1179,6 +1331,11 @@ Mother also of Sudhanwan is superior to thy mother; therefore, thou, O Virochana
 <details><summary>Ganguli</summary>
 
 "Vidura continued, 'For these reasons, O king of kings, it behoveth thee not to say an untruth for the sake of land.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुधन्वनु हेळिदनु: “नीनु धर्मवन्नु आरिसिकॊंडिद्दीयॆ. कामदिंद सुळ्ळन्नु हेळलिल्ल. प्रह्लाद! आदुदरिंद निन्न दुर्लभ पुत्रनन्नु निनगॆ हिंदिरुगिसुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1211,6 +1368,11 @@ _सुधन्वा बोला—_ प्रह्लाद! तुमन�
 <details><summary>Ganguli</summary>
 
 Saying an untruth from affection for thy son, O king, hasten not to destruction, with all thy children and counsellors.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रह्लाद! इदो नानु निन्न पुत्र विरोचननन्नु कॊडुत्तिद्देनॆ. इवनु ई कुमारिय सन्निधियल्लि नन्न पादगळन्नु तॊळॆयबेकु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1249,6 +1411,11 @@ Saying an untruth from affection for thy son, O king, hasten not to destruction,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “आदुदरिंद राजेंद्र! भूमिगागि सुळ्ळन्नु हेळबारदु. मगन मेलिन प्रीतियिंदागि सुळ्ळन्नु हेळि मक्कळु-मंत्रिगळॊंदिगॆ नाशवागबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् राजेन्द्र भूम्यर्थे नानृतं वक्तुमर्हसि।  
@@ -1273,6 +1440,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु दंडवन्नु हिडिदु पशुपालकरंतॆ रक्षिसुवुदिल्ल. यारन्नु अवरु रक्षिसलु बयसुत्तारो अवरल्लि बुद्धियन्नु हुट्टिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1305,6 +1477,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हेगॆ हेगॆ पुरुषनु कल्याणक्कॆ मनस्सु माडुत्तानो हागॆ हागॆ अवन सर्वार्थगळू सिद्धिसुत्तवॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा यथा हि पुरुषः कल्याणे कुरुते मनः।  
@@ -1331,6 +1508,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मोसदिंद नडॆदुकॊळ्ळुव मोसगारनन्नु अंत्यकालदल्लि रॆक्कॆगळु बलित पक्षिगळु गूडन्नु बिट्टु होगुवंतॆ वेदगळु बिट्टु होगुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1364,6 +1546,11 @@ _विदुरजी कहते हैं—_ इसलिये राज�
 <details><summary>Ganguli</summary>
 
 The gods do not protect men, taking up clubs in their hands after the manner of herdsmen; unto those, however, they wish to protect, they grant intelligence. There is no doubt that one's objects meet with success in proportion to the attention he directs to righteousness and morality. The Vedas never rescue from sin a deceitful person living by falsehood. On the other hand, they forsake him while he is on his death-bed, like newly fledged birds forsaking their nests. Drinking, quarrels, enmity with large numbers of men, all connections with connubial disputes, and severance of relationship between husband and wife, internal dissensions, disloyalty to the king,--these and all paths that are sinful, should, it is said, be avoided. A palmist, a thief turned into a merchant, a fowler, a physician, an enemy, a friend, and a minstrel, these seven are incompetent as witness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मत्तेरुव वरॆगॆ कुडियुवुदु, कलह, बहुजनरॊंदिगॆ वैर, पति-पत्नियर नडुवॆ अंतरवन्नुंटुमाडुवुदु, दायादिगळॊंदिगॆ जगळ, राजनॊंदिगॆ द्वेष, स्त्री मत्तु पुरुषन विवाददल्लि तलॆहाकुवुदु इवन्नु मत्तु ऎल्ल दुष्ट मार्गगळन्नू वर्जिसबेकु ऎंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1401,6 +1588,11 @@ The gods do not protect men, taking up clubs in their hands after the manner of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सामुद्रिक, मॊदलु कळ्ळनागिद्द वर्तक, शलाकधूर्त, चिकित्सक, शत्रु, मित्र मत्तु कुशीलव इवरु एळु मंदि साक्षिगळागि ऒळ्ळॆयदन्नु माडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सामुद्रिकं वणिजं चोरपूर्वं  
@@ -1433,6 +1625,11 @@ The gods do not protect men, taking up clubs in their hands after the manner of 
 <details><summary>Ganguli</summary>
 
 An Agnihotra performed from motives of pride, abstention from speech, practised from similar motives, study and sacrifice from the same motives,--these four, of themselves innocent, become harmful when practised unduly. One that setteth fire to a dwelling house, an administerer of poison, a pander, a vendor of the Soma-juice, a maker of arrows, an astrologer, one that injureth friends, an adulterer, one that causeth abortion, a violater of his preceptor's bed, a Brahmana addicted to drink, one that is sharp-speeched, a raker of old sores, an atheist, a reviler of the Vedas, and taker of bribes, one whose investiture with the sacred thread has been delayed beyond the prescribed age, one that secretly slayeth cattle, and one that slayeth him who prayeth for protection,--these all are reckoned as equal in moral turpitude as the slayers of Brahmanas. Gold is tested by fire; a well-born person, by his deportment; an honest man, by his conduct. A brave man is tested during a season of panic; he that is self-controlled, in times of poverty; and friends and foes, in times of calamity and danger. Decrepitude destroyeth beauty; ambitious hopes, patience; death, life, envy, righteousness, anger, prosperity, companionship with the low, good behaviour; lust, modesty, and pride, everything. Prosperity taketh its birth in good deeds, groweth in consequence of activity, driveth its roots deep in consequence of skill, and acquireth stability owing to self-control. Wisdom, good lineage, self-control, acquaintance with the scriptures, prowess, absence of garrulity, gift to the extent of one's power, and grateful ness,--these eight qualities shed a lustre upon their possessor. But, O sire, there is one endowment which alone can cause all these attributes to come together; the fact is, when the king honoureth a particular person, the royal favour can cause all these attributes to shed their lustre (on the favourite). Those eight, O king, in the world of men, are indications of heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अभिमानदिंद माडुव अग्निहोत्र, अभिमानदिंद कैगॊळ्ळुव मौनव्रत, अभिमानदिंद माडुव अध्ययन मत्तु अभिमानदिंद माडुव यज्ञ इवु नाल्कु भयंकरवागिद्दु, माडुववनल्लि भयवन्नुंटु माडुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1471,6 +1668,11 @@ An Agnihotra performed from motives of pride, abstention from speech, practised 
 Of the eight (mentioned below) four are inseparably connected, with the good, and four others are always followed by the good. The first four which are inseparably connected with the good, are sacrifice, gift, study and asceticism, while the other four that are always followed by the good, are self-restraint, truth, simplicity, and abstention from injury to all.
 
 'Sacrifice, study, charity, asceticism, truth, forgiveness, mercy, and contentment constitute the eight different paths of righteousness. The first four of these may be practised from motives of pride, but the last four can exist only in those that are truly noble. That is no assembly where there are no old men, and they are not old who do not declare what morality is. That is not morality which is separated from truth, and that is not truth which is fraught with deceit. Truth, beauty, acquaintance with the scriptures, knowledge, high birth, good behaviour, strength, wealth, bravery, and capacity for varied talk,--these ten are of heavenly origin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनॆगॆ बॆंकियन्निडुववनु, विषवन्नु कॊडुववनु, दल्लाळ, सोमवन्नु मारुववनु, बाणगळन्नु तयारिसुववनु, ज्योतिष्यगार, मित्ररन्नु बाधिसुववनु, परर स्त्रीयरन्नु कूडुववनु, भ्रूणवन्नु कॊंदवनु, गुरुविन पत्नियॊंदिगॆ कूडिदवनु, मद्यद दासनागिरुव द्विज, अति तीक्ष्णवागि मातनाडुववनु, हळॆय द्वेषवन्नु बॆळॆसुववनु, नास्तिक, वेदनिंदक, लंचवन्नु तॆगॆदुकॊळ्ळुववनु, गोवुगळन्नु कॊल्लुववनु, रक्षणॆयन्नु केळिदवनन्नु कॊल्लुववनु - इवरॆल्लरू हिंसॆयल्लि ब्रह्महत्यॆय समानरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1515,6 +1717,11 @@ Of the eight (mentioned below) four are inseparably connected, with the good, an
 A sinful person, by committing sin, is overtaken by evil consequences.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चिन्नक्कॆ अग्निये परीक्षॆ. उत्तम कुलददल्लि हुट्टिदवनिगॆ अवन स्वभाववे परीक्षॆ. साधुविगॆ अवन नडतॆये परीक्षॆ. शूरनिगॆ भयवन्नु नीडुव संदर्भवे परीक्षॆ. धीरनिगॆ कष्टगळे परीक्षॆ. आपत्ते स्नेहितर परीक्षॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तृणोल्कया ज्ञायते जातरूपं  
@@ -1549,6 +1756,11 @@ A sinful person, by committing sin, is overtaken by evil consequences.
 A virtuous man, by practising virtue, reapeth great happiness. Therefore, a man, rigidly resolved, should abstain from sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुप्पु रूपवन्नु अपहरिसुत्तदॆ. आसॆयु धैर्यवन्नु, मृत्युवु प्राणवन्नु, असूयॆयु धर्मचर्यॆयन्नु, कामवु मानवन्नु, मत्तु अभिमानवु ऎल्लवन्नू अपहरिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरा रूपं हरति हि धैर्यमाशा  
@@ -1581,6 +1793,11 @@ A virtuous man, by practising virtue, reapeth great happiness. Therefore, a man,
 Sin, repeatedly perpetrated, destroyeth intelligence; and the man who hath lost intelligence, repeatedly committeth sin. Virtue, repeatedly practised, enhanceth intelligence; and the man whose intelligence hath increased, repeatedly practiseth virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संपत्तु मंगल कार्यगळल्लि हुट्टुत्तदॆ, कॆलसगारिकॆयिंद बॆळॆयुत्तदॆ, दक्षतॆयिंद बेरु बिडुत्तदॆ मत्तु संयमदिंद नॆलॆगॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रीर्मङ्गलात् प्रभवति प्रागल्भ्यात् सम्प्रवर्धते।  
@@ -1611,6 +1828,11 @@ Sin, repeatedly perpetrated, destroyeth intelligence; and the man who hath lost 
 <details><summary>Ganguli</summary>
 
 The virtuous man, by practising virtue, goeth to regions of blessedness. Therefore, a man should, firmly resolved, practise virtue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई अष्टगुणगळु पुरुषनन्नु बॆळगिसुत्तवॆ: प्रज्ञॆ, उत्तम कुलदल्लि जन्म, आत्म नियंत्रण, श्रुतिगळ परिचय, पराक्रम, बहुभाषिता, यथाशक्ति दान मत्तु कृतज्ञतॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1647,6 +1869,11 @@ The virtuous man, by practising virtue, goeth to regions of blessedness. Therefo
 He that is envious, he that injureth others deeply, he that is cruel, he that constantly quarreleth, he that is deceitful, soon meeteth with great misery for practising these sins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! ई ऎल्ल गुणगळन्नू हॊंदिद महानुभावनल्लि ऒंदे गुणवु - याव मनुष्यनन्नु राजनु सत्करिसुत्तानो अवन सर्व गुणगळन्नू बॆळगिसबल्लदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतान् गुणांस्तात महानुभावा-  
@@ -1675,6 +1902,11 @@ He that is envious, he that injureth others deeply, he that is cruel, he that co
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! ई ऎंटु मनुष्यलोकदल्लि स्वर्गलोकद निदर्शनगळु. ई कॆळगिनवुगळल्लि मॊदलनॆय नाल्कु साधुगळिगॆ जोडिकॊंडिद्दरॆ, कॊनॆय नाल्कु संतरन्नु अनुसरिसुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1708,6 +1940,11 @@ He that is envious, he that injureth others deeply, he that is cruel, he that co
 <details><summary>Ganguli</summary>
 
 He that is not envious and is possessed of wisdom, by always doing what is good, never meeteth with great misery; on the other hand, he shineth everywhere. He that draweth wisdom from them that are wise is really learned and wise.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यज्ञ, दान, अध्ययन, तपस्सु ई नाल्कु सादुगळल्लिरुत्तवॆ. दम, सत्य, दयॆ, मत्तु अहिंसॆ ई नाल्कु संतरन्नु अनुसरिसुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1785,6 +2022,11 @@ He that is not envious and is possessed of wisdom, by always doing what is good,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वृद्धरु इल्लद सभॆयु सभॆयल्ल मत्तु धर्मवेनॆंदु हेळद वृद्धरु वृद्धरल्ल. सत्यविल्लदुदरल्लि धर्मविरुवुदिल्ल मत्तु छल मत्तु मोसविरुवल्लि सत्यविरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न सा सभा यत्र न सन्ति वृद्धा  
@@ -1806,6 +2048,11 @@ He that is not envious and is possessed of wisdom, by always doing what is good,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्य, रूप, श्रुतिज्ञान, विद्यॆ, उत्तम कुलदल्लि जन्म, शील, बल, धन, शौर्य मत्तु उत्तम मातु ई हत्तु योनिगॆ संबंधिसिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1832,6 +2079,11 @@ He that is not envious and is possessed of wisdom, by always doing what is good,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पापकीर्तियु पापवन्नु माडि पाप फलवन्ने पडॆयुत्तानॆ. पुण्यकीर्तियु पुण्यवन्नु माडि पुण्यफलवन्ने पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पापं कुर्वन् पापकीर्तिः पापमेवाश्नुते फलम्।  
@@ -1857,6 +2109,11 @@ He that is not envious and is possessed of wisdom, by always doing what is good,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुनः पुनः माडिद पापगळु प्रज्ञॆयन्नु नाशपडिसुत्तवॆ. प्रज्ञॆयन्नु कळॆदुकॊंड नरनु नित्यवू पापदल्लिये निरतनागिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् पापं न कुर्वीत पुरुषः शंसितव्रतः।  
@@ -1876,6 +2133,11 @@ He that is not envious and is possessed of wisdom, by always doing what is good,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुनः पुनः पुण्य कर्मगळन्नु माडुवुदरिंद प्रज्ञॆयु वृद्धियागुत्तदॆ मत्तु प्रज्ञॆयु वृद्धियादाग नरनु नित्यवू पुण्यकर्मगळल्लि निरतनागिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1924,6 +2186,11 @@ And he that is wise, by attending to both virtue and profit, succeedeth in attai
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+असूयॆपडुववनु, इन्नॊब्बरिगॆ हिंसॆमाडुववनु, निष्टुरनागिरुववनु, मत्तु वैरवन्नु बॆळॆसिकॊंडु होगुववनु ई पापगळन्नु आचरिसि बेगने महा कष्टगळन्नु अनुभविसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असूयको दन्दशूको निष्ठुरो वैरकृच्छठः।  
@@ -1948,6 +2215,11 @@ And he that is wise, by attending to both virtue and profit, succeedeth in attai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+असूयॆपडदवनु, प्रज्ञॆयल्लिद्दु माडुववनु, सदा चॆन्नागि नडॆदुकॊळ्ळुववनु कष्टविल्लदे सुखवन्नु पडॆदु ऎल्लॆडॆयू विराजिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1980,6 +2252,11 @@ And he that is wise, by attending to both virtue and profit, succeedeth in attai
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्राज्ञरिंद प्रज्ञॆयन्नु पडॆयुववने पंडित. प्राज्ञनु धर्म अर्थगळॆरडन्नु हॊंदि अधिक सुखवन्नु हॊंदबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रज्ञामेवागमयति यः प्राज्ञेभ्यः स पण्डितः।  
@@ -2004,6 +2281,11 @@ And he that is wise, by attending to both virtue and profit, succeedeth in attai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रात्रियन्नु सुखवागि कळॆयबहुदागिरुवंथह कॆलसवन्ने हगलिनल्लि माडबेकु. मळॆगालदल्लि सुखवागिरुवुदक्कॆ सहायवागुव कॆलसवन्ने उळिद ऎंटु तिंगळुगळल्लि माडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2035,6 +2317,11 @@ And he that is wise, by attending to both virtue and profit, succeedeth in attai
 Do that during the day which may enable thee to pass the night in happiness; and do that during eight months of the year which may enable thee to pass the season of rains happily.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+किरिय वयस्सिनल्लि मुंदॆ वृद्धाप्यदल्लि सुखवागि जीविसलु एनु बेको अदन्नु माडिकॊळ्ळबेकु. जीवंतवागिरुवाग मरणद नंतर सुखवागिरलु एनु बेकागुत्तदॆयो अदन्नु माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वे वयसि तत् कुर्याद् येन वृद्धः सुखं वसेत्।  
@@ -2058,6 +2345,11 @@ Do that during the day which may enable thee to pass the night in happiness; and
 <details><summary>Ganguli</summary>
 
 Do that during youth which may ensure a happy old age; and do that during thy whole life here which may enable thee to live happily hereafter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चॆन्नागि जीर्णवाद आहार, यौवनवन्नु कळॆदुकॊंड भार्यॆ, संग्रामवन्नु मुगिसिद शूर मत्तु सिद्धियन्नु पडॆद तपस्विनि – इवरन्नु प्रशंसिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2096,6 +2388,11 @@ Do that during youth which may ensure a happy old age; and do that during thy wh
 The wise prize that food which is easily digested, that wife whose youth hath passed away, that hero who is victorious and that ascetic whose efforts have been crowned with success. The gap that is sought to be filled by wealth acquired wrongfully, remaineth uncovered, while new ones appear in other places.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अधर्मदिंद पडॆद धनदल्लि छिद्रगळु काणुत्तवॆ. अदन्नु मुच्चिडलु प्रयत्निसिदरू बेरॆ कडॆगळल्लि छिद्रवु काणिसिकॊळ्ळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनेनाधर्मलब्धेन यच्छिद्रमपिधीयते ।  
@@ -2124,6 +2421,11 @@ The wise prize that food which is easily digested, that wife whose youth hath pa
 <details><summary>Ganguli</summary>
 
 The preceptor controlleth them whose souls are under their own control; the king controlleth persons that are wicked; while they that sin secretly have their controller in Yama, the son of Vivaswat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आत्मवतरन्नु गुरुवु नियंत्रिसुत्तानॆ, राजनु दुरात्मरन्नु नियंत्रिसुत्तानॆ, वैवस्वत यमनु मुसुकिरुव पापिगळन्नु नियंत्रिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2156,6 +2458,11 @@ The preceptor controlleth them whose souls are under their own control; the king
 The greatness of Rishis, of rivers, of river-banks, of high-souled men, and the cause of woman's wickedness, cannot be ascertained.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळ, नदिगळ मत्तु कुलगळ महात्मॆयन्नु मत्तु स्त्रीयर दुश्चरितवन्नु तिळियलु साद्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषीणां च नदीनां च कुलानां च महात्मनाम्।  
@@ -2186,6 +2493,11 @@ The greatness of Rishis, of rivers, of river-banks, of high-souled men, and the 
 O king, he that is devoted to the worship of the Brahmanas, he that giveth away, he that behaveth righteously towards his relatives, and the Kshatriya that behaveth nobly, rule the earth for ever.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! द्विजातियवर पूजॆयल्लि निरतनागिरुव, दानियाद, बंधुगळॊडनॆ सरियागि नडॆदुकॊळ्ळुव क्षत्रियनु बहुकाल महियन्नु पालिसि स्वर्गदल्लि भागियागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विजातिपूजाभिरतो दाता ज्ञातिषु चार्जवी।  
@@ -2210,6 +2522,11 @@ O king, he that is devoted to the worship of the Brahmanas, he that giveth away,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई मूरु रीतिय पुरुषरु भूमियिंद सुवर्णपुष्पगळन्नु कॊय्युत्तारॆ - शूर, विद्यावंत मत्तु इन्नॊब्बर सेवॆ माडलु तिळिदवनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2239,6 +2556,11 @@ O king, he that is devoted to the worship of the Brahmanas, he that giveth away,
 <details><summary>Ganguli</summary>
 
 He that is possessed of bravery, he that is possessed of learning, and he that knows how to protect others,--these three are always able to gather flowers of gold from the earth. Of acts, those accomplished by intelligence are first; those accomplished by the arms, second; those by the thighs, and those by bearing weights upon the head, are the very worst.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! बुद्धियिंद माडुव कर्मगळु श्रेष्ठ, बाहुगळिंद माडुववु मध्यम, तॊडॆगळन्नु बळसि माडुव मत्तु भारवन्नु हॊरुवुदु कीळु कर्मगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2271,6 +2593,11 @@ He that is possessed of bravery, he that is possessed of learning, and he that k
 Reposing the care of thy kingdom on Duryodhana, on Sakuni, on foolish Dussasana, and on Karna, how canst thou hope for prosperity?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधन, शकुनि, मूढ दुःशासन मत्तु कर्णर मेलॆ ऐश्वर्यवन्नु इरिसि हेगॆ तानॆ नीनु शांतियन्नु बयसुत्तीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनेऽथ शकुनौ मूढे दुःशासने तथा।  
@@ -2301,6 +2628,11 @@ Reposing the care of thy kingdom on Duryodhana, on Sakuni, on foolish Dussasana,
 Possessed of every virtue, the Pandavas, O bull of the Bharata race, depend on thee as their father. O, repose thou on them as on thy sons!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! सर्वगुणगळिंद कूडिद पांडवरु निन्नल्लि तंदॆयंतॆ वर्तिसुत्तारॆ. नीनू कूड अवरॊडनॆ पुत्ररंतॆ वर्तिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वैर्गूणैरुपेतास्तु पाण्डवा भरतर्षभ ।  
@@ -2310,6 +2642,11 @@ Possessed of every virtue, the Pandavas, O bull of the Bharata race, depend on t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतश्रेष्ठ! पाण्डव तो सभी उत्तम गुणोंसे सम्पन्न हैं और आपमें पिताका-सा भाव रखकर बर्ताव करते हैं; आप भी उनपर पुत्रभाव रखकर उचित बर्ताव कीजिये॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि प्रजागर पर्वदल्लि विदुरनीतिवाक्यदल्लि मूवत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -24,6 +24,11 @@ title_full = "213 अर्जुनका गंगाद्वारमें 
 
 अर्जुनका गंगाद्वारमें ठहरना और वहाँ उनका उलूपीके साथ मिलन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नागकन्यॆ उलूपियु अर्जुननन्नु मोहिसि तन्न लोकक्कॆ ऎळॆदुकॊंडु होदुदु (1-13). अर्जुननु उलूपियॊंदिगॆ रात्रियन्नु कळॆदुदु (14-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "213 अर्जुनका गंगाद्वारमें 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! कौरवर यशस्कर महाबाहुवु हॊरडुवाग वेदपारंगत, महात्म ब्राह्मणरु, वेदवेदांग विद्वांसरु, आध्यात्म चिंतकरु, आक्षरु, भगद्भक्तरु, सूतरु, पौराणिकरु, कथकरु, श्रवणरु, वनौकसरु, मत्तु दिव्य आख्यानगळन्नु मधुरवागि ओदबल्ल द्विजरु मत्तु इतररु अनुसरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -110,6 +120,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इवरु मत्तु अनेक इतरर सहायदिंद, इंद्रनु मरुत्तरिंद सुत्तुवरॆयल्पट्टंतॆ सुत्तुवरॆयल्पट्टु, सुंदर कथॆगळन्नु केळुत्ता प्रयाणिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतैश्चान्यैश्च बहुभिः सहायैः पाण्डुनन्दनः।  
@@ -139,6 +154,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'When that spreader of the renown of Kuru's race, the strong-armed Arjuna, set out (for the forest), Brahmanas conversant with the Vedas walked behind that illustrious hero to a certain distance. Followed by Brahmanas conversant with the Vedas and their branches and devoted to the contemplation of the Supreme Spirit, by persons skilled in music, by ascetics devoted to the Deity, by reciters of Puranas, by narrators of sacred stories by devotees leading celibate lives, by Vanaprasthas, by Brahmanas sweetly reciting celestial histories, and by various other classes of persons of sweet speeches, Arjuna journeyed like Indra followed by the Maruts. And, O thou of Bharata's race, that bull among the Bharatas saw, as he journeyed, many delightful and picturesque forests, lakes, rivers, seas, provinces, and waters. At length, on arriving at the source of the Ganges the mighty hero thought of settling there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आ भरतर्षभनु रमणीय सुंदर वनगळन्नु, सरोवरगळन्नु, नदिगळन्नु, सागरगळन्नु, प्रदेशगळन्नु, मत्तु पुण्य तीर्थगळन्नु नोडिदनु. गंगाद्वारवन्नु सेरिद नंतर प्रभुवु अल्लिये वासिसलु प्रारंभिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रमणीयानि चित्राणि वनानि च सरांसि च।  
@@ -166,6 +186,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Listen now, O Janamejaya, to a wonderful feat which that foremost of the sons of Pandu, of high soul, did, while living there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! अल्लि आ कृतवंत, विशुद्धात्म, पांडवरल्लि प्रवर, रथिय अद्भुतकर्मद कुरितु नन्निंद केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तस्याद्भुतं कर्म शृणु त्वं जनमेजय।  
@@ -189,6 +214,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 When that son of Kunti, O Bharata, and the Brahmanas who had followed him, took up their residence in that region, the latter performed innumerable Agnihotras (sacrificial rites by igniting the sacred fire).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! कौंतेयनु अल्लि वासिसुत्तिरलु ब्राह्मण विप्ररु अनेक अग्निहोत्रगळन्नु नॆरवेरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -216,6 +246,11 @@ When that son of Kunti, O Bharata, and the Brahmanas who had followed him, took 
 <details><summary>Ganguli</summary>
 
 And, O king, in consequence of those learned vow-observing, and illustrious Brahmanas, who never deviated from the right path, daily establishing and igniting with mantras on the banks of that sacred stream, after the performance of their ablutions, fires for their sacrifices, and pouring libations of clarified butter into the same, and worshipping those fires with offerings of flowers, that region itself where the Ganges entered the plains became exceedingly beautiful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवुगळन्नु हॆच्चिसि, ज्वलिसि, आहुतिगळन्नु हाकुव, ऎरडू दडगळिंद पुष्पगळन्नु हाकुव, स्नानमाडि सत्पथ निरत आ महात्मरिंद गंगाद्वारवु अतीव शोभॆगॊंडित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -250,6 +285,11 @@ And, O king, in consequence of those learned vow-observing, and illustrious Brah
 One day that bull amongst the Pandavas, while residing in that region in the midst of those Brahmanas, descended (as usual) into the Ganges to perform his ablutions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवॆल्लवू आ निवेश स्थळदल्लि नडॆयुत्तिरलु पांडुनंदन कौंतेयनु स्नानक्कॆंदु गंगॆयल्लि इळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा पर्याकुले तस्मिन् निवेशे पाण्डवर्षभः।  
@@ -280,6 +320,13 @@ One day that bull amongst the Pandavas, while residing in that region in the mid
 <details><summary>Ganguli</summary>
 
 After his ablutions had been over, and after he had offered oblations of water unto his deceased ancestors, he was about to get up from the stream to perform his sacrificial rites before the fire, when the mighty-armed hero, O king, was dragged into the bottom of the water by Ulupi, the daughter of the king of the Nagas, urged by the god of desire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवनु स्नानमाडि, पितामहरिगॆ तर्पणॆयन्नित्तु अग्निकार्यवन्नु माडलु नीरिनिंद मेलक्कॆ बरबेकॆन्नुवाग आ महाबाहुवन्नु मनस्सिगॆ बंदंतॆ होगबल्ल अंतर्जल महाराजन[^bmr_01_206_206_1] कन्यॆ उलूपियु नीरिगॆ सॆळॆदळु.
+
+[^bmr_01_206_206_1]: नाग कौरव
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -314,6 +361,11 @@ After his ablutions had been over, and after he had offered oblations of water u
 And it so happened that the son of Pandu was carried into the beautiful mansion of Kauravya, the king of the Nagas. Arjuna saw there a sacrificial fire ignited for himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नाग कौरवन परमार्चित भवनदल्लि सुसमाहित अग्नियन्नु पांडवनु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददर्श पाण्डवस्तत्र पावकं सुसमाहितः।  
@@ -342,6 +394,13 @@ And it so happened that the son of Pandu was carried into the beautiful mansion 
 <details><summary>Ganguli</summary>
 
 Beholding that fire, Dhananjaya, the son of Kunti performed his sacrificial rites with devotion. And Agni was much gratified with Arjuna for the fearlessness with which that hero had poured libations into his manifest form. After he had thus performed his rites before the fire, the son of Kunti, beholding the daughter of the king of the Nagas, addressed her smilingly and said, 'O handsome girl, what an act of rashness hast thou done.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुंतीपुत्र धनंजयनु अल्लिये अशंखमाननागि[^bmr_01_206_206_2] अग्निकार्यवन्नु माडि, हुताशननन्नु तृप्तिपडिसिदनु.
+
+[^bmr_01_206_206_2]: तानु यारिंद सॆळॆयल्पट्ट? ऎल्लिद्दानॆ? ऎन्नुवु यावुदे रीतिय शंकॆयू इल्लदे तदेकचित्तनागि अर्जुननु यज्ञेश्वरनन्नु पूजिसिद कारण अग्निदेवनू सुप्रीतनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -375,6 +434,11 @@ Beholding that fire, Dhananjaya, the son of Kunti performed his sacrificial rite
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अग्निकार्यवन्नु पूरैसि कौंतेयनु मुगुळ्नगुत्ता नागराजसुतॆगॆ ई मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निकार्यं स कृत्वा तु नागराजसुतां तदा।  
@@ -398,6 +462,11 @@ Beholding that fire, Dhananjaya, the son of Kunti performed his sacrificial rite
 <details><summary>Ganguli</summary>
 
 O timid one! Whose is this beautiful region, who art thou and whose daughter?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भीरु! भामिनि! नीनु एकॆ ई साहसवन्नु माडिदॆ? ई सुंदर देशवु यावुदु? नीनु यारु? यार मगळु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -436,6 +505,11 @@ O timid one! Whose is this beautiful region, who art thou and whose daughter?'
 "Hearing these words of Arjuna, Ulupi answered, 'There is a Naga of the name of Kauravya, born in the line of Airavata. I am, O prince, the daughter of that Kauravya, and my name is Ulupi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उलूपियु हेळिदळु: “ऐरावत कुलदल्लि हुट्टिद कौरव्य ऎंब हॆसरिन पन्नगनिद्दानॆ. पार्थ! पन्नगियाद नानु अवन मगळु. हॆसरु उलूपि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऐरावतकुले जातः कौरव्यो नाम पन्नगः।  
@@ -455,6 +529,11 @@ _उलूपीने कहा—_ राजन्! ऐरावत नाग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु स्नानक्कॆंदु नदियल्लि इळियुवुदन्नु नोडिदॆ. कौंतेय! निन्नन्नु नोडिदॊडनॆये नानु काम मूर्छितळादॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -486,6 +565,11 @@ _उलूपीने कहा—_ राजन्! ऐरावत नाग�
 O tiger among men, beholding thee descend into the stream to perform thy ablutions, I was deprived of reason by the god of desire. O sinless one, I am still unmarried. Afflicted as I am by the god of desire on account of thee, O thou of Kuru's race, gratify me today by giving thyself up to me.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! निन्न कारणदिंद अनंगमथितळाद नन्नन्नु संतोषगॊळिसु. रहस्यवागि निन्नन्नित्तु अनन्यळाद नन्नन्नु प्रीतिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां मामनङ्गग्लपितां त्वत्कृते कुरुनन्दन।  
@@ -515,6 +599,11 @@ O tiger among men, beholding thee descend into the stream to perform thy ablutio
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “भद्रे! धर्मराजनु ननगॆ हन्नॆरडु वर्षगळ ब्रह्मचर्यवन्नु अदेशिसिद्दानॆ. नानु नन्न वशदल्लिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -550,6 +639,11 @@ _अर्जुन बोले—_ भद्रे! यह मेरे बा
 "Ulupi answered, 'I know, O son of Pandu, why thou wanderest over the earth, and why thou hast been commanded to lead the life of a Brahmacharin by the superior.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जलचारिणि! आदरू नानु निन्नन्नु प्रीतिसलु बयसुत्तेनॆ. इदक्कॆ मॊदलु नानु ऎंदू याव कारणक्कू अनृतवन्नु हेळिदवनल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव चापि प्रियं कर्तुमिच्छामि जलचारिणि।  
@@ -569,6 +663,11 @@ _अर्जुन बोले—_ भद्रे! यह मेरे बा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भुजंगमे! हेगॆ नानु नन्नन्नु सुळ्ळन्नागिसदे, धर्मवन्नु बिडदे निन्नन्नु प्रीतिसलि?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -594,6 +693,11 @@ _अर्जुन बोले—_ भद्रे! यह मेरे बा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उलूपियु हेळिदळु: “पांडव! नीनु मेदिनियल्लि अलॆयुत्तिरुवॆ मत्तु निन्न हिरियनु निनगॆ ब्रह्मचर्यद आदेशवन्नित्तिद्दानॆ ऎन्नुवुदन्नु नानु तिळिदिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -624,6 +728,11 @@ _उलूपीने कहा—_ पाण्डुनन्दन! आप �
 <details><summary>Ganguli</summary>
 
 Even this was the understanding to which all of you had been pledged, viz., that amongst you all owning Drupada's daughter as your common wife, he who would from ignorance enter the room where one of you would be sitting with her, should lead the life of a Brahmacharin in the woods for twelve years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रुपदन मगळॊडनॆ इरुवाग निम्मल्लि बेरॆ यारादरू अल्लिगॆ तिळियदे होदरॆ अवनु हन्नॆरडु वर्षगळ पर्यंत ब्रह्मचारियागि वनदल्लि तिरुगाडबेकु ऎंब ऒप्पंदवन्नु माडिकॊंडिरुविरि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -666,6 +775,17 @@ Even this was the understanding to which all of you had been pledged, viz., that
 The exile of any one amongst you, therefore, is only for the sake of Draupadi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अन्योन्यर ई वनवासवु द्रौपदिगॆ मात्र संबंधिसिद्दुदु. अवळ कुरितागि मात्र इदु धर्मद विषयवागुत्तदॆ. नन्न विषयदल्लि अदु अधर्मवागुवुदिल्ल[^bmr_01_206_206_3].
+
+[^bmr_01_206_206_3]: तमगॆ अनुकूलवाद हागॆ धर्मवन्नु विश्लेषिसि निश्चयिसबहुदे? “द्रौपदियॊडनिरुववनन्नु अन्य यारू नोडिदरॆ अवनु ब्रह्मचारियागि हन्नॆरडु वर्षगळु वनदल्लि वासिसबेकु!” ऎंदु ऒप्पंदवागिरुवाग इल्लि ब्रह्मचारि ऎन्नुवुदर अर्थवेनु? उलूपियु विश्लेषिसिद हागॆ द्रौपदियॊडनॆ मात्र ब्रह्मचर्यवॆंदे अथवा संपूर्ण ब्रह्मचर्यॆयॆंदे?...द्रौपदियॊडनॆ ब्रह्मचर्यवॆंदु!
+
+पृथुलोचन! आर्तर परित्राणवु निन्न कर्तव्य. नन्न परित्राणदिंद निन्न धर्मवु लोपवागुवुदिल्ल[^bmr_01_206_206_4].
+
+[^bmr_01_206_206_4]: इदे धर्मद विषयवु हिंदॆ ययाति-शर्मिष्ठॆयर संबंधदल्लि कूड बंदित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदिदं द्रौपदीहेतोरन्योन्यस्य प्रवासनम् ॥ २६ ॥  
@@ -702,6 +822,13 @@ The exile of any one amongst you, therefore, is only for the sake of Draupadi.
 Thou art but observing the duty arising from that vow. Thy virtue cannot sustain any diminution (by acceding to my solicitation). Then again, O thou of large eyes, it is a duty to relieve the distressed. Thy virtue suffereth no diminution by relieving me. Oh, if (by this act), O Arjuna, thy virtue doth suffer a small diminution, thou wilt acquire great merit by saving my life. Know me for thy worshipper, O Partha!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुन! ऒंदुवेळॆ अदरिंद सूक्ष्म प्रमाणदल्लि धर्मद अतिक्रमवादरू ननगॆ प्राण नीडुवुदू कूड निन्न धर्मवे[^bmr_01_206_206_5].
+
+[^bmr_01_206_206_5]: ऒंदु धर्मवन्नु पालनॆमाडुवुदरिंद इन्नॊंदु धर्मद उल्लंघनॆयादरॆ, याव धर्मवन्नु आरिसिकॊळ्ळबेकु? इल्लि याव धर्मद उल्लंघनॆयादंतॆयू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वा मम परित्राणं तव धर्मो न लुप्यते।  
@@ -732,6 +859,11 @@ Thou art but observing the duty arising from that vow. Thy virtue cannot sustain
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! निन्नन्नु प्रीतिसुव नन्नन्नु प्रीतिसु. प्रभो! अदे सात्विकर मत. नीनु इदन्नु माडदिद्दरॆ नन्न सावु निश्चय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न करिष्यसि चेदेवं मृतां मामुपधारय।  
@@ -755,6 +887,11 @@ Thou art but observing the duty arising from that vow. Thy virtue cannot sustain
 <details><summary>Ganguli</summary>
 
 Therefore, yield thyself up to me! Even this, O lord, is the opinion of the wise (viz., that one should accept a woman that wooeth). If thou do not act in this way, know that I will destroy myself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! प्राणदानवन्नित्तु अनुत्तम धर्मवन्नु परिपालिसु. पुरुषोत्तम! इंदु नानु निन्न शरणु बंदिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -781,6 +918,11 @@ Therefore, yield thyself up to me! Even this, O lord, is the opinion of the wise
 <details><summary>Ganguli</summary>
 
 O thou of mighty arms, earn great merit by saving my life. I seek thy shelter, O best of men! Thou protectest always, O son of Kunti, the afflicted and the masterless.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! नीनु नित्यवू दीनरन्नु अनाथरन्नु परिरक्षिसिद्दीयॆ. दुःखदिंद रोदिसुत्ता निन्न शरणु बंदिद्देनॆ. निन्न मेलिन प्रेमदिंद नानु शरणु बंदिद्देनॆ. आदुदरिंद ननगॆ प्रियवादुदन्नु माडु. आत्मप्रदानद मूलक नीनु नन्न कामवन्नु पूरैसबेकु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -821,6 +963,11 @@ O thou of mighty arms, earn great merit by saving my life. I seek thy shelter, O
 I seek thy protection, weeping in sorrow. I woo thee, being filled with desire. Therefore, do what is agreeable to me. It behoveth thee to gratify my wish by yielding thy self up to me.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पन्नगेश्वर कन्यॆयु हीगॆ हेळलु कौंतेयनु धर्मवन्ने तन्न गुरियनागिट्टुकॊंडु अवळु केळिदंतॆये ऎल्लवन्नू माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु कौन्तेयः पन्नगेश्वरकन्यया ।  
@@ -844,6 +991,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Thus addressed by the daughter of the king of the Nagas, the son of Kunti did everything she desired, making virtue his motive. The mighty Arjuna, spending the night in the mansion of the Naga rose with the sun in the morning.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ प्रतापवंतनु अवळॊडनॆ नागभवनदल्लि रात्रियन्नु कळॆदु सूर्योदयवागुत्तिद्दंतॆ कौरव्यन निवेशनदिंद मेलॆद्दनु[^bmr_01_206_206_6].”
+
+[^bmr_01_206_206_6]: उलूपियु अर्जुननन्नु गंगानदिय दंडॆयवरॆगू अनुसरिसि बंदु, अवनन्नु आलंगिसि बीळ्कॊडुवाग तन्न इच्छॆयन्नु पूर्णमाडिदुदक्कागि अर्जुननिगॆ “भूलोकदल्लि नीनु अप्रतिम साहसियागिरुवंतॆ नीरिनल्लियू अप्रतिम साहसियागुवॆ! जलचरप्राणिगळॆल्लवू निन्न अधीनवागुववु!” ऎंब वरवन्नु नीडुत्ताळॆ ऎन्नुव विषयवु कॆलवु संपुटगळल्लिदॆ. उलूपियिंद अर्जुननिगॆ नागार्जुननॆंब मगनु हुट्टिद विषयवू कूड कॆलवु प्रतिगळल्लि इदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -914,6 +1068,11 @@ And, O Bharata, she granted unto Arjuna a boon making him invincible in water, s
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भारत! जाते समय उसने अर्जुनको यह वर दिया ‘कि आप जलमें सर्वत्र अजेय होंगे और सभी जलचर आपके वशमें रहेंगे, इसमें संशय नहीं है।’ इस प्रकार अर्जुनने उलूपीके गर्भसे अत्यन्त मनोहर तथा महान् बल-पराक्रमसे सम्पन्न इरावान् नामक महा उत्पन्न किया॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतद आदिपर्वदल्लि अर्जुनवनवासपर्वदल्लि उलूपीसंगम ऎन्नुव इन्नूराआरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

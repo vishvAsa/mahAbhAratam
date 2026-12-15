@@ -24,6 +24,11 @@ title_full = "071 राजा दुष्यन्तका शकुन्त
 इन्द्रका चिन्तित होकर  
 मेनकाको मुनिका तपोभंग करनेके लिये भेजना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुःषंतनन्नु शकुंतलॆयु स्वागतिसि सत्करिसिदुदु (1-15). शकुंतलॆयु दुःषंतनिगॆ तन्न जन्मवृत्तांतवन्नु प्रारंभिसुवुदु (16-20). विश्वामित्रन तपस्सिगॆ हॆदरि इंद्रनु मेनकॆय सहाय कोरुवुदु (21-42).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "071 राजा दुष्यन्तका शकुन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आश्रमदल्लि संशितव्रत ऋषियन्नु काणदे आ महाबाहुवु तन्न अमात्यरन्नॆल्ल हिंदॆये बिट्टु ऒब्बने होदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ ऋषिय आश्रमदल्लि यारन्नू काणदे “इल्लि यारादरू इद्दीरा?” ऎंदु वनदल्लॆल्ला प्रतिध्वनिसुवंतॆ जोरागि कूगि केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽपश्यमानस्तमृषिं शून्यं दृष्ट्वा तथाऽऽश्रमम्।  
@@ -83,6 +98,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन आ मातुगळन्नु केळि रूपदल्लि श्रीयंतिरुव तपस्वि वस्त्रधारिणि कन्यॆयोर्वळु आ आश्रमदिंद हॊरबंदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +134,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'The monarch then, as he proceeded, left even his reduced retinue at the entrance of the hermitage. And entering quite alone he saw not the Rishi (Kanwa) of rigid vows. And not seeing the Rishi and finding that the abode was empty, he called loudly, saying, 'What ho, who is here?' And the sound of his voice was echoed back. And hearing the sound of his voice, there came out of the Rishi's abode a maiden beautiful as Sri herself but dressed as an ascetic's daughter. And the black-eyed fair one, as she saw king Dushmanta, bade him welcome and received him duly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न कप्पु कण्णुगळिंद राज दुःषंतनन्नु नोडिदाक्षणवे स्वागतवॆंदु हेळि अवनन्नु प्रतिपूजिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -152,6 +177,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 And, showing him due respect by the offer of a seat, water to wash his feet, and Arghya, she enquired about the monarch's health and peace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गौरवान्वित आसनवन्नित्तु, पादगळिगॆ अर्घ्यवन्नित्तु, आ अनामय नराधिप राजन कुशलवन्नु केळिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसनेनार्चयित्वा च पाद्येनार्घ्येण चैव हि।  
@@ -176,6 +206,11 @@ And, showing him due respect by the offer of a seat, water to wash his feet, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति यथावत्तागि अर्चिसि अवनु सुखासीननागिद्दुदन्नु नोडि “याव कार्यवन्नु ऎसगबेकु?” ऎंदु केळिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -221,6 +256,11 @@ And having worshipped the king and asked him about his health and peace, the mai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यथावत्तागि प्रतिपूजित राजनु आ सर्वानवद्यांगि मधुरभाषिणियन्नु नोडि हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -281,6 +321,11 @@ _दुष्यन्त इति मे नाम सत्यं पुष�
 The king, duly worshipped by her, said unto that maiden of faultless features and sweet speech, 'I have come to worship the highly-blessed Rishi Kanwa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“महाभाग कण्व ऋषिय उपासनॆगॆंदु नानु बंदिद्देनॆ. भद्रॆ! शोभनॆ! भगवानरु ऎल्लि होगिद्दारॆ ऎंदु हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आगतोऽहं महाभागमृषिं कण्वमुपासितुम् ।  
@@ -313,6 +358,11 @@ _दुष्यन्त बोले—_ कमललोचने! मैं �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शकुंतलॆयु हेळिदळु: “नन्न तंदॆ भगवाननु फलगळन्नु तरलु आश्रमदिंद होगिद्दानॆ. स्वल्प समय कायबेकु. अवनु हिंदिरुगिद कूडले अवनन्नु काणबहुदु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -351,6 +401,13 @@ _शकुन्तला बोली—_ अभ्यागत! मेरे �
 Tell me, O amiable and beautiful one, where has the illustrious Rishi gone?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ईग ऋषियन्नु नोडलिक्कागुवुदिल्लवॆंदु हेळिद आ चारुहासिनि, श्रीमति वरारोहॆयन्नु नृपनु नोडिदनु.
+
+रूप, तपस्सु मत्तु दमगळिंद विभ्राजिसुत्तिरुव, आ रूपयौवन संपन्नॆयन्नु उद्देशिसि महीपतियु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपश्यमानस्तमृषिं तथा चोक्तस्तया च सः।  
@@ -378,6 +435,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“सुश्रोणि! नीनु यारु मत्तु यार मगळु? ई वनक्कॆ याव कारणक्कागि आगमिसिरुवॆ? शोभनॆ! ई रीति रूप गुणयुक्तॆ नीनु ऎल्लिंद बंदिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 का त्वं कस्यासि सुश्रोणि किमर्थं चागता वनम्।  
@@ -401,6 +463,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Sakuntala then answered, 'My illustrious father hath gone away from the asylum to fetch fruit. Wait but a moment and thou wilt see him when he arrives.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुभे! मॊदलनॆय नोटदल्लिये नीनु नन्न मनवन्नु अपहरिसिरुवॆ. निन्नन्नु तिळियलु बयसुत्तेनॆ. शोभनॆ! ऎल्लवन्नू हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -471,6 +538,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ अश्रमदल्लि ई रीति राजनु केळलागि आ कन्यॆयु मुगुळ्नगुत्ता सुमधुराक्षरगळल्लि हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ता तु सा कन्या तेन राज्ञा तमाश्रमे।  
@@ -499,6 +571,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Even Dharma himself might fall off from his course but an ascetic of rigid vows can never fall off so.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“दुःषंत! नानु तपस्वि, धृतिमति, धर्मज्ञ यशस्वि भगवान् कण्वन मगळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -551,6 +628,11 @@ Even Dharma himself might fall off from his course but an ascetic of rigid vows 
 Therefore, O thou of the fairest complexion, how hast thou been born as his daughter?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुःषंतनु हेळिदनु: “लोकपूजित महाभाग भगवानरु ब्रह्मचारिगळु. ऒम्मॆ धर्मवे दारितप्पबहुदु. आदरॆ संशितव्रतरु ऎंदू तप्पुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊर्ध्वरेता महाभागे भगवाल्ँलोकपूजितः ।  
@@ -577,6 +659,11 @@ _दुष्यन्त बोले—_ महाभागे! विश्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वरवर्णिनी! नीनु हेगॆ अवर मगळागलिक्कॆ साध्य? नन्न मनस्सिनल्लिरुव ई संशयवन्नु नीनु दूरमाडबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -608,6 +695,11 @@ _दुष्यन्त बोले—_ महाभागे! विश्�
 <details><summary>Ganguli</summary>
 
 This great doubt of mine it behoveth thee to dispel.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शकुंतलॆयु हेळिदळु: “नानु मुनिय मगळु हेगॆ आदनॆंदु नडॆदुदॆल्लवन्नू नानु केळिरुव हागॆ हेळुत्तेनॆ. राजन्! सविस्तारवागि केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -664,6 +756,11 @@ _शकुन्तलाने कहा—_ राजन्! ये सब ब
 "Sakuntala then replied, 'Hear, O king, what I have learnt regarding all that befell me of old and how I became the daughter of the Muni.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! ऒम्मॆ ऋषियोर्वनु बंदु नन्न जन्मद कुरितु केळिद्दनु. आग नन्न कुरितु अवनिगॆ भगवान् ऋषियु हेळिद्दुदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिः कश्चिदिहागम्य मम जन्माभ्यचोदयत्।  
@@ -702,6 +799,11 @@ _शकुन्तलाने कहा—_ राजन्! ये सब ब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“हिंदॆ विश्वामित्रनु महातपस्सन्नु तपिसुत्तिद्दनु. इदु सुरगणेश्वर शक्रनन्नु सुट्टु काडतॊडगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तप्यमानः किल पुरा विश्वामित्रो महत् तपः।  
@@ -725,6 +827,11 @@ _कण्व बोले—_ पहलेकी बात है, महर्
 <details><summary>Ganguli</summary>
 
 Once on a time, a Rishi came here and asked about my birth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ई दीप्तवीरनु तन्न तपस्सिनिंद नन्नन्नु नन्न स्थानदिंद तॆगॆदुहाकुवनु!” ऎंदु भीतनाद पुरंदरनु मेनकॆयल्लि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -754,6 +861,13 @@ Once on a time, a Rishi came here and asked about my birth.
 All that the illustrious one (Kanwa) told him, hear now from me, O king!
 
 "My father Kanwa, in answer to that Rishi's enquiries, said, 'Viswamitra, of old, having been engaged in the austerest penances alarmed Indra, the chief of the celestials, who thought that the mighty ascetic of blazing energy would, by his penances, hurl him down from his high seat in heaven.' Indra, thus alarmed, summoned Menaka and told her, 'Thou, O Menaka, art the first of celestial Apsaras. Therefore, O amiable one, do me this service. Hear what I say. This great ascetic Viswamitra like unto the Sun in splendour, is engaged in the most severe of penances. My heart is trembling with fear. Indeed, O slender-waisted Menaka, this is thy business. Thou must see that Viswamitra of soul rapt in contemplation and engaged in the austerest penances, who might hurl me down from my seat. Go and tempt him and frustrating his continued austerities accomplish my good. Win him away from his penances, O beautiful one, by tempting him with thy beauty, youth, agreeableness, arts, smiles and speech.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“मेनके! गुण मत्तु देवत्वदल्लि ऎल्ल अप्सरॆयरॆयरल्लि नीनु विशेषवागिरुवॆ. कल्याणि! ननगॊंदु ऒळ्ळॆय कार्यवन्नु माडिकॊडु. नानु हेळुवुदन्नु केळु.
+
+आदित्यसंकाश महातपस्वि विश्वामित्रनु तपस्सन्नु माडुत्तिद्दानॆ. आ घोर तपस्सिनिंद नन्न मनस्सु तत्तरिसिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -789,6 +903,11 @@ All that the illustrious one (Kanwa) told him, hear now from me, O king!
 <details><summary>Ganguli</summary>
 
 Hearing all this, Menaka replied, 'The illustrious Viswamitra is endued with great energy and is a mighty ascetic.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुमद्यमे! मेनके! नन्न ई पददिंद नन्नन्नु तॆगॆदुहाकबल्ल उग्र तपस्सिनल्लि निरतनाद संशितात्म विश्वामित्रनल्लिगॆ होगि अवनन्नु आकर्षिसि अवन तपोविघ्नवन्नु माडुवुदु निन्न हॊणॆगारिकॆ. इदे ननगॆ उत्तम संतोषवन्नु कॊडुवंथहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -841,6 +960,11 @@ Hearing all this, Menaka replied, 'The illustrious Viswamitra is endued with gre
 He is very short-tempered too, as is known to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वरारोहे! रूप, यौवन, माधुर्यतॆ, चेष्टॆ, मुगुळ्नगॆ मत्तु मातुगळिंद अवनल्लि लोभवन्नु हुट्टिसि अवनन्नु तपस्सिनिंद वंचिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रूपयौवनमाधुर्यचेष्टितस्मितभाषणैः ।  
@@ -871,6 +995,11 @@ He is very short-tempered too, as is known to thee.
 The energy, penances, and wrath of the high-souled one have made even thee anxious.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मेनकॆयु हेळिदळु: “भगवन्! आ महातपस्वियु महातेजस्वि, सदा कुपितनागिरुत्तानॆ. इदन्नु नीनु कूड तिळिदिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महातेजाः स भगवांस्तथैव च महातपाः।  
@@ -894,6 +1023,11 @@ _मेनका बोली—_ देवराज! भगवान् वि�
 <details><summary>Ganguli</summary>
 
 Why should I not also be anxious?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महात्मन तेजस्सु, तपस्सु मत्तु कोपवु निन्नन्नू कूड उद्विग्ननन्नागि माडिदॆ. नानादरू हेगॆ अवनिगॆ भयपडदिरलि?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -929,6 +1063,13 @@ Why should I not also be anxious?
 He it was who made even the illustrious Vasishtha bear the pangs of witnessing the premature death of his children. He it was who, though at first born as Kshatriya, subsequently became a Brahmana by virtue of his ascetic penances. He it was who, for purposes of his ablutions, created a deep river that can with difficulty be forded, and which sacred stream is known by the name of the Kausiki.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाभाग वसिष्ठनू कूड इवनिंद तन्न पुत्ररन्नु अकालदल्लि कळॆदुकॊळ्ळबेकायितु. क्षत्रियनागि हुट्टिदरू तन्न बलदिंद ब्राह्मणनागिद्दानॆ.
+
+अवनु शौचार्थवागि तुंबा नीरिरुव मत्तु आळवाद ऒंदु नदियन्ने सृष्टिसिदनु. आ पुण्य नदियु ईगलू लोकदल्लि कौशिकियॆंदु करॆयल्पडुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाभागं वसिष्ठं यः पुत्रैरिष्टैर्व्ययोजयत्।  
@@ -950,6 +1091,11 @@ He it was who made even the illustrious Vasishtha bear the pangs of witnessing t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदिन कालदल्लि आ दुर्गदल्लि महात्म धर्मात्म राजर्षि मतंगनु तन्न पत्नियॊडनॆ व्याधनागि वासिसुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -975,6 +1121,11 @@ He it was who made even the illustrious Vasishtha bear the pangs of witnessing t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्भिक्षवु मुगिद नंतर पुनः आश्रमक्कॆ मरळि बंदु आ मुनि प्रभुवु आ नदिगॆ पार ऎंब हॆसरन्नित्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1007,6 +1158,11 @@ He it was who made even the illustrious Vasishtha bear the pangs of witnessing t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संतोषगॊंड अवनु मतंगन यज्ञवन्नु नॆरवेरिसिकॊट्टनु. सुरेश्वर! भयपट्ट नीनू कूड अल्लिगॆ होगि सोमवन्नु स्वीकरिसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मतङ्गं याजयाञ्चक्रे यत्र प्रीतमनाः स्वयम्।  
@@ -1027,6 +1183,11 @@ He it was who made even the illustrious Vasishtha bear the pangs of witnessing t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृद्धनाद इवनु श्रवण मॊदलाद नक्षत्रगळन्नु सृष्टिसि बेरॆये ऒंदु नक्षत्र वंश, नक्षत्रमंडलवन्नु रचिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1083,6 +1244,11 @@ It was Viswamitra whose wife, in a season of distress, was maintained by the roy
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इंथह कार्यगळन्नॆल्ल ऎसगिद अवन बळि होगलु ननगॆ भय, उद्विग्नतॆ उंटागिदॆ. अवन कोपदिंद सुट्टुहोगुवुदन्नु तडॆयबल्लंतह एनादरू उपायवन्नु हेळु प्रभु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतानि यस्य कर्माणि तस्याहं भृशमुद्विजे।  
@@ -1113,6 +1279,11 @@ It was Viswamitra whose wife, in a season of distress, was maintained by the roy
 I am frightened to approach him of such deeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु तन्न तेजस्सिनिंद लोकगळन्नु सुडबल्ल. तन्न पाददिंद धरणियन्नु नडुगिसबल्ल मत्तु महामेरुवन्नु कित्तु बहळष्टु दूरदवरॆगॆ ऎसॆयबल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेजसा निर्दहेल्लोकान् कम्पयेद् धरणीं पदा।  
@@ -1138,6 +1309,11 @@ I am frightened to approach him of such deeds.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इंथह तपस्सिनिंद पावकनंतॆ उरियुत्तिरुव आ जितेंद्रियनन्नु नन्नंथह बालकियु हेगॆ तानॆ मुट्टियाळु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तादृशं तपसा युक्तं प्रदीप्तमिव पावकम्।  
@@ -1161,6 +1337,11 @@ I am frightened to approach him of such deeds.
 <details><summary>Ganguli</summary>
 
 Tell me, O Indra, the means that should be adopted so that I may not be burnt by his wrath. He can burn the three worlds by his splendour, can, by a stamp (of his foot), cause the earth to quake. He can sever the great Meru from the earth and hurl it to any distance. He can go round the ten points of the earth in a moment. How can a woman like me even touch such a one full of ascetic virtues, like unto a blazing fire, and having his passions under complete control? His mouth is like unto a blazing fire; the pupils of his eyes are like the Sun and the Moon; his tongue is like unto Yama himself. How shall, O chief of the celestials, a woman like me even touch him?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन बायियु हुताशननंतॆ उरियुत्तदॆ, अवन कण्णुगळु सूर्य-चंद्ररंतॆ, मत्तु अवन नालगॆयु यमनंतिवॆ. सुरश्रेष्ठ! अंथवनन्नु नानु हेगॆ स्पर्षिसलि?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1193,6 +1374,11 @@ Tell me, O Indra, the means that should be adopted so that I may not be burnt by
 <details><summary>Ganguli</summary>
 
 At the thought of his prowess Yama, Soma, the great Rishis, the Saddhyas, the Viswas, Valakhilyas, are terrified! How can a woman like me gaze at him without alarm? Commanded, however, by thee, O king of the celestials, I shall somehow approach that Rishi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यमनू, सोमनू, महर्षिगळू, साध्यरू, विश्वेदेवतॆगळू, वालखिल्यरू सर्वरू अवन प्रभावद कुरितु जागरूकरागिरुत्तारॆ. नन्नंतह हॆण्णु हेगॆतानॆ अवनिगॆ हॆदरुवुदिल्ल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1232,6 +1418,11 @@ At the thought of his prowess Yama, Soma, the great Rishis, the Saddhyas, the Vi
 But, O chief of the gods, devise thou some plan whereby protected by thee, I may safely move about that Rishi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुरेंद्र! नीनु हेळिद बळिक अवन बळि हेगॆ नानु होगदे इरलि? आदरू नन्ननु रक्षिसुव कुरितु एनादरू योचिसु. देवराज! निनगोस्कर नानु हेगॆ सुरक्षितवागि अवन बळि होगलि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वयैवमुक्ता च कथं समीप-  
@@ -1259,6 +1450,11 @@ But, O chief of the gods, devise thou some plan whereby protected by thee, I may
 <details><summary>Ganguli</summary>
 
 I think that when I begin to play before the Rishi, Marut (the god of wind) had better go there and rob me of my dress, and Manmatha (the god of love) had also, at thy command, better help me then. Let also Marut on that occasion bear thither fragrance from the woods to tempt the Rishi.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देव! नानु आडुत्तिरुवाग मारुतनू अल्लि इद्दु नन्न वस्त्रवन्नु हारिसलि. मन्मथनू अल्लिद्दु नन्न ई कार्यदल्लि निन्न देवप्रसादवॆंदु सहायवन्नु नीडलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1303,6 +1499,11 @@ I think that when I begin to play before the Rishi, Marut (the god of wind) had 
 Saying this and seeing that all she had spoken about had been duly provided, Menaka went to the retreat of the great Kausika.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु ऋषियल्लि आसॆयन्नु हुट्टिसुवाग वायुवु वनदिंद सुरभि सुगंधवन्नु हॊत्तु तरलि.” इवॆल्लवुगळ एर्पाडायितॆंदु खचितपडिसिकॊंडु अवळु कौशिकन आश्रमक्कॆ बंदळु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वनाच्च वायुः सुरभिः प्रवायात्  
@@ -1314,6 +1515,11 @@ Saying this and seeing that all she had spoken about had been duly provided, Men
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जब मैं ऋषिको लुभाने लगूँ, उस समय वनसे सुगन्धभरी वायु चलनी चाहिये। ‘तथास्तु’ कहकर इन्द्रने जब इस प्रकारकी व्यवस्था कर दी, तब मेनका विश्वामित्र मुनिके आश्रमपर गयी॥४२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि शकुंतलोपाख्यानदल्लि अरवत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

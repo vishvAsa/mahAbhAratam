@@ -14,6 +14,11 @@ title_full = "165 नाना प्रकारके पापों और �
 
 नाना प्रकारके पापों और उनके प्रायश्चित्तोंका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नाना विधद पापगळु मत्तु अवुगळ प्रायश्चित्तगळ वर्णनॆ (1-72).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,19 @@ title_full = "165 नाना प्रकारके पापों और �
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'For enabling such pious and impoverished Brahmanas as have been robbed of their wealth (by thieves), as are engaged in the performance of sacrifices, as are well conversant with all the Vedas, and as are desirous of acquiring the merit of righteousness, to discharge their obligations to preceptors and the Pitris, and pass their days in reciting and studying the scriptures, wealth and knowledge, O Bharata, should be given.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “यज्ञमाडलु इच्छिसुव, सर्ववेदांगगळन्नू कलितिरुव कृतार्थ धर्मभिक्षु साधु ब्राह्मणरन्नु हुडुकि नम्मंथवरु आचार्य-पितृकर्मगळिगॆ, अथवा स्वाध्यायक्कॆ, विशेषवागि विद्यार्जनॆगॆ, दानमाडबेकु. [^bmr_12_159_159_1] [^bmr_12_159_159_2] [^bmr_12_159_159_3] [^bmr_12_159_159_4]
+
+[^bmr_12_159_159_1]: हृतार्थो (गीता प्रॆस्).
+
+[^bmr_12_159_159_2]: आचार्यपितृकार्यार्थं (गीता प्रॆस्).
+
+[^bmr_12_159_159_3]: निःस्वेभ्यो (गीता प्रॆस्).
+
+[^bmr_12_159_159_4]: विद्या च भारत (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +95,11 @@ _भीष्मजी कहते हैं—_ राजन्! सम्प�
 Unto those Brahmanas that are not poor, only the Dakshina, O best of the Bharatas, should be given. As regards those that have fallen away (in consequence of their sinful deeds) from the status of Brahman, uncooked food should be given to them outside the limits of the sacrificial altar.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! अन्य सन्निवेशगळल्लि ब्राह्मणरिगॆ केवल दक्षिणॆगळन्नु नीडबेकु. अन्यरिगू यज्ञवेदिय हॊरगॆ अक्कियन्नु नीडुव विधानविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यत्र दक्षिणादानं देयं भरतसत्तम।  
@@ -106,6 +129,15 @@ Unto those Brahmanas that are not poor, only the Dakshina, O best of the Bharata
 <details><summary>Ganguli</summary>
 
 The Brahmanas are the Vedas themselves and all the Sacrifices with large presents.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु यथार्हवागि सर्व रत्नगळन्नू दानमाडबेकु. एकॆंदरॆ ब्राह्मणरे दक्षिणायुक्त अन्नयुक्त यज्ञगळु. [^bmr_12_159_159_5] [^bmr_12_159_159_6]
+
+[^bmr_12_159_159_5]: यज्ञाश्च (गीता प्रॆस्).
+
+[^bmr_12_159_159_6]: अन्योन्यं विभवाचारा यजंते गुणतः सदा।   ऎंब अधिक श्लोकविदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -138,6 +170,11 @@ The Brahmanas are the Vedas themselves and all the Sacrifices with large present
 <details><summary>Ganguli</summary>
 
 Desirous of excelling one another, they always perform sacrifices, impelled by their virtuous inclinations. The king should, therefore, make presents of diverse kinds of valuable wealth unto them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याव ब्राह्मणनल्लि तन्न कुटुंबजनर भरण-पोषणॆगॆ मूरु वर्षगळिगॆ साकागुवष्टु अथवा अदक्किंतलू अधिक धनविरुवुदो अवनु सोमपानक्कॆ अधिकारियागुत्तानॆ. अवनु सोमयागवन्नु कैगॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -176,6 +213,11 @@ That Brahmana who hath a sufficiency of stores for feeding his family for three 
 If not withstanding the presence of a virtuous king on the throne, the sacrifice begun by anybody, especially by a Brahmana, cannot be completed for want of only a fourth part of the estimated expenses, then the king should, for the completion of that sacrifice, take away from his kinsmen the wealth of a Vaisya that is possessed of a large flock of cattle but that is averse from sacrifices and abstains from quaffing Soma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धार्मिक राजनिद्दरू यारादरू यज्ञकर्तन, विशेषवागि ब्राह्मणन यज्ञवु – अदु सोमयज्ञवागिल्लदिद्दरॆ - द्रव्यद अभावदिंद निंतुहोदरॆ राजनु तन्न देशदल्लिरुव अनेक पशुगळन्नु हॊंदिद वैभवयुक्त वैश्यन कुटुंबदिंद आ धनवन्नु ब्राह्मणनिगॆ कॊडिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञश्चेत् प्रतिरुद्धः स्यादंशेनैकेन यज्वनः।  
@@ -206,6 +248,11 @@ If not withstanding the presence of a virtuous king on the throne, the sacrifice
 <details><summary>Ganguli</summary>
 
 The Sudra has no competence for performing a sacrifice. The king should, therefore, take away (wealth for such a purpose) from a Sudra house of ours.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ राजनु तन्न इच्छॆयंतॆ शूद्रन मनॆयिंद स्वल्पवू धनवन्नु तॆगॆदुकॊळ्ळबारदु. एकॆंदरॆ यज्ञगळल्लि शूद्ररिगॆ स्वल्पवू अधिकारविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -239,6 +286,11 @@ The Sudra has no competence for performing a sacrifice. The king should, therefo
 The king should also, without any scruple, take away from the kinsmen the wealth of him who does not perform sacrifices though possessed of a hundred kine and also of him who abstains from sacrifices though possessed of a thousand kine. The king should always publicly take away the wealth of such a person as does not practise charity, by acting in this way the king earns great merit. Listen again to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु नूरु गोवुगळिद्दू अग्निहोत्र माडदे इरुव मत्तु साविर गोवुगळिद्दू यज्ञवन्नु माडदे इरुव वैश्यन कुटुंबदिंद राजनु विचारिसदॆये धनवन्नु तॆगॆदुकॊळ्ळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽनाहिताग्निः शतगुरयज्वा च सहस्रगुः।  
@@ -264,6 +316,13 @@ The king should also, without any scruple, take away from the kinsmen the wealth
 That Brahmana who has been forced by want to go without six meals, may take away without permission, according to the rule of a person that cares only for today without any thought of the morrow, only what is necessary for a single meal, from the husking tub or the field or the garden or any other place of even a man of low pursuits.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! धनविद्दरू दानमाडदिरुववरिंद अवर दोषवन्नु व्याख्यायिसि नृपतियु ऎंदू धनवन्नु धर्मकार्यक्कागि पडॆदुकॊळ्ळबहुदु. इदरिंद नृपतिगॆ संपूर्ण धर्मप्राप्तियागुत्तदॆ. [^bmr_12_159_159_7]
+
+[^bmr_12_159_159_7]: सदा (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदातृभ्यो हरेद् वित्तं विख्याप्य नृपतिः सदा।  
@@ -283,6 +342,11 @@ That Brahmana who has been forced by want to go without six meals, may take away
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अन्नद अभावद कारणदिंद आरु हॊत्तु ऊटमाडदे इद्द ब्राह्मणनु यारादरू हीन कर्मिगळिंद अवन एळने हॊत्तिन ऊटक्कागुवष्टन्नु अपहरिसबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -314,6 +378,11 @@ That Brahmana who has been forced by want to go without six meals, may take away
 He should, however, whether asked or unasked, inform the king of his act. If the king be conversant with duty he should not inflict any punishment upon such a Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कणदिंद, हॊलदिंद अथवा गुडाणदिंद ऎल्लि दॊरकॊत्तदो अल्लिंद अवनु ऊटक्कॆ साकागुवष्टु मात्रवन्ने अपहरिसिकॊंडु, राजनु केळलि अथवा केळदिरलि, अवन बळि ई विषयवन्नु हेळिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 खलात् क्षेत्रात् तथा रामाद् यतो वाप्युपपद्यते।  
@@ -337,6 +406,11 @@ He should, however, whether asked or unasked, inform the king of his act. If the
 <details><summary>Ganguli</summary>
 
 He should remember that a Brahmana becomes afflicted with hunger only through the fault of the Kshatriya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मद प्रकार धर्मविदु राजनु अवनन्नु दंडिसबारदु. एकॆंदरॆ क्षत्रियन मूर्खतनदिंदले ब्राह्मणनु हसिवॆय कष्टवन्नु अनुभविसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -369,6 +443,11 @@ He should remember that a Brahmana becomes afflicted with hunger only through th
 Having ascertained a Brahmana's learning and behaviour, the king should make a provision for him, and protect him as a father protects the son of his own loins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन विद्यॆ-शीलगळन्नु तिळिदुकॊंडु राजनु अवनिगॆ वृत्तियन्नु कल्पिसिकॊडबेकु. पितनु औरस पुत्रनन्नु हेगॆ पालिसुत्तानो हागॆ अवनन्नु रक्षिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतशीले समाज्ञाय वृत्तिमस्य प्रकल्पयेत्।  
@@ -392,6 +471,13 @@ Having ascertained a Brahmana's learning and behaviour, the king should make a p
 <details><summary>Ganguli</summary>
 
 On the expiry of every year, one should perform the Vaisvanara sacrifice (if he is unable to perform any animal or Soma sacrifice). They who are conversant with religion say that the practice of an act laid down in the alternative, is not destructive of virtue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रतिवर्ष माडबेकाद आग्रायण मॊदलाद यज्ञगळन्नु माडलिक्कागदे इद्दरॆ अदर बदलागि प्रतिदिन वैश्वानरी इष्टियन्नु माडबेकु. मुख्य कर्मद स्थानदल्लि माडुव गौण कर्मगळन्नु अनुकल्प ऎन्नुत्तारॆ. धर्मज्ञरु हेळिरुव अनुकल्पवू परम धर्मवॆनिसिकॊळ्ळुत्तदॆ. [^bmr_12_159_159_8]
+
+[^bmr_12_159_159_8]: अनुकल्पः परोधर्मो धर्मवादैस्तु केवलम्।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -430,6 +516,13 @@ On the expiry of every year, one should perform the Vaisvanara sacrifice (if he 
 The Viswedevas, the Sadhyas, the Brahmanas, and great Rishis, fearing death in seasons of distress, do not scruple to have recourse to such provisions in the scriptures as have been laid down in the alternative.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ विश्वेदेवरु, साध्यरु, ब्राह्मणरु मत्तु महर्षिगळु मरणभयदिंद आपत्कालदल्लि प्रत्येक विधिगळिगू प्रतिविधिगळन्नु माडिद्दारॆ. [^bmr_12_159_159_9]
+
+[^bmr_12_159_159_9]: मरणाद्भीतैर्विधिः प्रतिनिधीकृतः।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वैर्देवैश्च साध्यैश्च ब्राह्मणैश्च महर्षिभिः।  
@@ -458,6 +551,11 @@ The Viswedevas, the Sadhyas, the Brahmanas, and great Rishis, fearing death in s
 <details><summary>Ganguli</summary>
 
 That man, however, who while able to live according to the primary provision, betakes himself to the alternative, comes to be regarded as a wicked person and never succeeds in winning any felicity in heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मुख्यविधियन्नु माडुव सामर्थ्यविद्दरू गौणविधियन्नु नडॆसुव दुर्बुद्धियु पारलौकिक फलगळन्नु पडॆयुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -490,6 +588,15 @@ That man, however, who while able to live according to the primary provision, be
 A Brahmana conversant with the Vedas should never speak of his energy and knowledge to the king. (It is the duty of the king to ascertain it himself.) Comparing again the energy of a Brahmana with that of the king, the former will always be found to be superior to the latter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण मनुष्यनु ऎंदू तन्न कष्टगळन्नु राजनल्लि हेळिकॊळ्ळबारदु. एकॆंदरॆ राजन वीर्यक्किंत ब्राह्मणन स्ववीर्यवे बलवत्तरवादुदु. [^bmr_12_159_159_10] [^bmr_12_159_159_11]
+
+[^bmr_12_159_159_10]: वेदवित् (गीता प्रॆस्).
+
+[^bmr_12_159_159_11]: स्ववीर्याद्राजवीर्याच्च स्ववीर्यं बलवत्तरम्।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ब्राह्मणो निवेदेत किंचिद् राजनि वेदवित्।  
@@ -520,6 +627,13 @@ A Brahmana conversant with the Vedas should never speak of his energy and knowle
 For this reason the energy of the Brahmanas can scarcely be borne or resisted by a king. The Brahmana is said to be creator, ruler, ordainer, and god. No word of abuse, no dry speeches, should be addressed to a Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद ब्रह्मवादिगळ तेजस्सु राजरिगॆ सदा दुःस्सहवादुदु. ब्राह्मणनु ई जगत्तिन कर्ता, शासक, विधाता मत्तु देवनॆंदु हेळुत्तारॆ. [^bmr_12_159_159_12]
+
+[^bmr_12_159_159_12]: कर्ता (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् राज्ञः सदा तेजो दुःसहं ब्रह्मवादिनाम्।  
@@ -548,6 +662,13 @@ The Kshatriya should cross all his difficulties by the aid of the might of his a
 That Brahmana who, having married a Sudra girl, resides for twelve continuous years in a village has only a well for its water supply, becomes a Sudra in act. That Brahmana who summons to his bed an unmarried maiden, or suffers a Sudra, thinking him worthy of respect, to sit upon the same carpet with him, should sit on a bed of dry grass behind some Kshatriya or Vaisya and give him respect in that fashion. It is in this manner that he can be cleansed. Listen, O king, to my words on this subject. The sin that a Brahmana commits in a single night by respectfully serving a member of a lower order or by sporting with him in the same spot or on the same bed, is cleansed by observing the practice of sitting behind a Kshatriya or a Vaisya on a bed of dry grass for three continuous years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद अवनॊंदिगॆ अकुशल मातन्नाडबारदु. कठोरवाद मातन्नाडबारदु. क्षत्रियनु तन्न बाहुवीर्यदिंद, वैश्यर मत्तु शूद्रद धनदिंद मत्तु द्विजर मंत्र मत्तु होमगळिंद तनगॊदगिद विपत्तिनिंद पारागबल्लनु. [^bmr_12_159_159_13]
+
+[^bmr_12_159_159_13]: शुष्कामीरयेद्गिरम्।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्नाकुशलं ब्रूयान्न शुष्कामीरयेद् गिरम्।  
@@ -574,6 +695,11 @@ That Brahmana who, having married a Sudra girl, resides for twelve continuous ye
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कन्यॆ, युवति, मंत्रगळन्नु तिळियदवनु, मूर्ख मत्तु संस्कारहीननिगॆ अग्नियल्लि हवन माडुव अधिकारविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -638,6 +764,15 @@ A falsehood spoken in jest is not sinful; nor one that is spoken to a woman.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु हवन माडिदरॆ स्वयं नरकदल्लि बीळुत्तारल्लदे यारिगागि हवन माडिदरो अवरू कूड नरकदल्लि बीळुत्तारॆ. अग्निहोत्रवन्नु आरंभिसि प्रजापति देवतॆगॆ अवश्यरूप दक्षिणॆ-दानगळन्नु नीडदिद्दरॆ धर्मदर्शिगळु अवनन्नु अनाहिताग्नि[^bmr_12_159_159_15] ऎंदु करॆयुत्तारॆ. [^bmr_12_159_159_14]
+
+[^bmr_12_159_159_15]: दक्षिणॆगळन्नु कॊडदे अग्निस्थापनॆ माडिसिकॊळ्ळुवुदु व्यर्थ (गीता प्रॆस्).
+
+[^bmr_12_159_159_14]: इदर नंतर ई ऒंदु श्लोकार्धविदॆ: तस्माद्वैतानकुशलो होता स्याद्वेदपारगः।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राजापत्यमदत्त्वाश्वमग्न्याधेयस्य दक्षिणाम् ।  
@@ -665,6 +800,11 @@ A falsehood spoken in jest is not sinful; nor one that is spoken to a woman.
 O king, nor one that is spoken on an occasion of marriage; nor one spoken for benefiting one's preceptor; nor one spoken for saving one's own life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु यावुदे अन्य पुण्य कर्मगळन्ने माडलि अवुगळन्नु श्रद्धॆयिंद जितेंद्रियनागिद्दुकॊंडु माडबेकु. पर्याप्त दक्षिणॆगळन्नु कॊडदे यावुदे यज्ञवन्नु माडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्यानि यानि कुर्वीत श्रद्दधानो जितेन्द्रियः।  
@@ -684,6 +824,11 @@ O king, nor one that is spoken on an occasion of marriage; nor one spoken for be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दक्षिणॆगळिल्लद यज्ञवु प्रजॆ-पशुगळन्नु नाशगॊळिसुत्तदॆ मत्तु स्वर्गमार्गदल्लि विघ्नवन्नुंटुमाडुत्तदॆ. अष्टे अल्लदे अदु इंद्रियगळु, यशस्सु, कीर्ति, मत्तु आयुस्सन्नु क्षीणगॊळिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -710,6 +855,15 @@ O king, nor one that is spoken on an occasion of marriage; nor one spoken for be
 These five kinds of falsehood in speech, it has been said, are not sinful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रजस्वलॆयॊडनॆ संभोगमाडुव, मनॆयल्लि अग्नियन्नु स्थापिसिकॊंडिरद, मत्तु अवैदिक रीतियल्लि हवन माडुव ब्राह्मणरॆल्लरू शूद्रधर्मिगळे. [^bmr_12_159_159_16] [^bmr_12_159_159_17]
+
+[^bmr_12_159_159_16]: होमं (गीता प्रॆस्).
+
+[^bmr_12_159_159_17]: पापकर्मिणः।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उदक्यामासते ये च द्विजाः केचिदनग्नयः।  
@@ -734,6 +888,11 @@ These five kinds of falsehood in speech, it has been said, are not sinful.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदे बावियिरुव ग्रामदल्लि हन्नॆरडु वर्षगळु वासिसुव मत्तु शूद्र कन्यॆयन्नु विवाहवाद ब्राह्मणनु शूद्रकर्मिये आगुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -766,6 +925,17 @@ These five kinds of falsehood in speech, it has been said, are not sinful.
 One may acquire useful knowledge from even a person of low pursuits, with devotion and reverence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनार्यॆयॊडनॆ समागम माडिदवनु, बड्डियिंद जीवन नडिसुत्तिरुववनु मत्तु ब्राह्मणरन्नु अब्राह्मणरॆंदु तिळियुववनु हुल्लिन मेलॆ बिसिलिनल्लि सूर्यन कडॆगॆ बॆन्नुमाडिकॊंडु कुळितुकॊळ्ळबेकु. अदरिंद अवनु शुद्धनागुत्तानॆ. राजन्! नन्न मातन्नु केळु. [^bmr_12_159_159_18] [^bmr_12_159_159_19] [^bmr_12_159_159_20]
+
+[^bmr_12_159_159_18]: अभार्यां (गीता प्रॆस्).
+
+[^bmr_12_159_159_19]: कषायपः (भारत दर्शन).
+
+[^bmr_12_159_159_20]: अब्राह्मण इव वंदित्वा (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभार्यां शयने बिभ्रच्छूद्रं वृद्धं च वै द्विजः।  
@@ -793,6 +963,13 @@ One may acquire useful knowledge from even a person of low pursuits, with devoti
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु ऒंदु रात्रियादरू नीचवर्णदवर सेवॆयन्नु माडिदरॆ अथवा जॊतॆयल्लि ऒंदे आसनदल्लिये कुळितुकॊंडिद्दरॆ अवनु मूरु वर्षगळु व्रतस्थनागिद्दु देशपर्यटनॆ माडि तन्न पापवन्नु कळॆदुकॊळ्ळबेकु. [^bmr_12_159_159_21]
+
+[^bmr_12_159_159_21]: निकृष्टवर्णं ऎंब पाठांतरविदॆ. आदरॆ मूरु पादगळल्लियू हन्नॊंदु अक्षरगळिरुवुदरिंद ई ऎरडनॆय पाददल्लियू हन्नॊंदु अक्षरवे इरबेकु. आदुदरिंद कृष्णं वर्णं ऎन्नुवुदे शुद्धपाठवॆंदु तोरुत्तदॆ (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -828,6 +1005,11 @@ One may acquire useful knowledge from even a person of low pursuits, with devoti
 One may take up gold, without any scruple, from even an unclean place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हास्यदल्लि नुडिद सुळ्ळु पापवन्नुंटुमाडुवुदिल्ल. विनोददल्लि, स्त्रीयरॊडनॆय संभाषणॆयल्लि, विवाहकालदल्लि, आचार्यन सलुवागि मत्तु तन्न प्राणरक्षणॆगागि हेळुव ई ऐदु बगॆय सुळ्ळुगळु पापवन्नुंटुमाडुवुदिल्लवॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न नर्मयुक्तमनृतं हिनस्ति  
@@ -849,6 +1031,11 @@ One may take up gold, without any scruple, from even an unclean place.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीनवर्णदरू उत्तम विद्यॆयन्नु श्रद्धॆयिंदले कलियबेकु. चिन्नवु अपवित्र स्थळदल्लिये इद्दरू स्वल्पवू विचारमाडदे अदन्नु तॆगॆदुकॊळ्ळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -873,6 +1060,11 @@ One may take up gold, without any scruple, from even an unclean place.
 <details><summary>Ganguli</summary>
 
 A woman that is the ornament of her sex may be taken (for wife) from even a vile race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुष्कुलदल्लि हुट्टिद्दरू उत्तम स्त्रीयन्नु परिग्रहिसबेकु. रत्नवु ऎल्लिये यारल्लिये इद्दरू अदन्नु पडॆदुकॊळ्ळबहुदु. नीरु हीनस्थळदल्लिद्दरू अदन्नु कुडियबहुदु. एकॆंदरॆ स्त्रीयरु, रत्न मत्तु नीरु यावागलू धर्मतः दूषणीयगळल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -900,6 +1092,11 @@ A woman that is the ornament of her sex may be taken (for wife) from even a vile
 Amrita, if extracted from poison, may be quaffed;
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गो-ब्राह्मणर हितक्कागि, वर्णसंकरवन्नु तडॆयुवुदक्कॆ मत्तु आत्मरक्षणॆगॆ वैश्यनु शस्त्रगळन्नु हिडियबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोब्राह्मणहितार्थं च वर्णानां संकरेषु च।  
@@ -923,6 +1120,13 @@ Amrita, if extracted from poison, may be quaffed;
 <details><summary>Ganguli</summary>
 
 women, jewels and other valuables, and water, can never, according to the scriptures, be impure or unclean.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुरापान, ब्रह्महत्यॆ मत्तु गुरुपत्नीसमागम – इवुगळिगॆ यावुदे प्रायश्चित्तगळन्नु हेळिल्ल[^bmr_12_159_159_22]. प्राणांतवे इदक्कॆ प्रायश्चित्तवॆंदु तिळियुत्तारॆ.
+
+[^bmr_12_159_159_22]: अनिर्देश्यानि ऎन्नुवुदक्कॆ व्याख्यानकाररु बुद्धिपूर्वकानि कृतानि चेत् ऎंदु अर्थमाडिद्दारॆ. तिळियदे माडिदरॆ प्रायश्चित्तवदॆ बुद्धिपूर्वकवागि माडिदरॆ मरणांतवे प्रायश्चित्त (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -957,6 +1161,11 @@ women, jewels and other valuables, and water, can never, according to the script
 For the benefit of Brahmanas and kine, and on occasions of transfusion of castes, even a Vaisya may take up weapons for his own safety. Drinking alcoholic liquors, killing a Brahmana, and the violation of the preceptor's bed, are sins that, if committed consciously, have no expiation. The only expiation laid down for them is death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुवर्णहरण, अमूल्यवस्तुगळन्नु कदियुवुदु, ब्राह्मणर धनवन्नु अपहरिसुवुदु इवु महापातकगळु. महाराज! मद्यपान, अयोग्यळॊंदिगॆ संभोगमाडुवुदु, पतितरॊडनॆ संपर्क, ब्राह्मणेतरनागिद्दुकॊंडु ब्राह्मणस्त्रीयॊडनॆ कूडुवुदु – इंतह स्वेच्छाचारगळिंद मनुष्यनु बेगनॆ पतितनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुवर्णहरणं स्तैन्यं विप्रस्वं चेति पातकम्।  
@@ -989,6 +1198,11 @@ For the benefit of Brahmanas and kine, and on occasions of transfusion of castes
 The same may be said of stealing gold and the theft of a Brahmana's property.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वर्षगळ काल पतितनॊडनॆ ऒडनाट माडुवुदरिंद, अवनिंद यज्ञवन्नु माडिसुवुदरिंद अथवा अवनिगॆ वेदाध्ययन माडिसुवुदरिंद अथवा अवनॊंदिगॆ विवाहसंबंधवन्नु माडिकॊळ्ळुवुदरिंद तानू पतितनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संवत्सरेण पतति पतितेन सहाचरन्।  
@@ -1017,6 +1231,11 @@ The same may be said of stealing gold and the theft of a Brahmana's property.
 <details><summary>Ganguli</summary>
 
 By drinking alcoholic liquors, by having congress with one with whom congress is prohibited, by mingling with a fallen person, and (a person of any of the other three orders) by having congress with a Brahmani, one becomes inevitably fallen. By mixing with a fallen person for one whole year in such matters as officiation in sacrifices and teaching sexual congress, one becomes fallen. One, however, does not become so by mixing with a fallen person in such matters as riding on the same vehicle, sitting on the same seat, and eating in the same line. Excluding the five grave sins that have been mentioned above, all other sins have expiations, provided for them. Expiating those sins according to the ordinances laid down for them, one should not again indulge in them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई पापगळिगॆ प्रायश्चित्तगळे इल्लवॆंदु हेळिद्दारॆ. अन्य पापगळिगॆ हेळिद प्रायश्चित्तगळन्नु माडिकॊंडरॆ पापव्यसनदिंद मुक्तनागुत्तानॆ. पुनः आ पापगळन्नु माडदे इद्दरॆ शुद्धनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1049,6 +1268,13 @@ By drinking alcoholic liquors, by having congress with one with whom congress is
 In the case of those who have been guilty of the first three of these five sins, (viz., drinking alcoholic liquors, killing a Brahmana, and violation of the preceptor's bed), there is no restriction for their (surviving) kinsmen about taking food and wearing ornaments, even if their funeral rites remain unperformed when they die. The surviving kinsmen should make no scruple about such things on such occasions. A virtuous man should, in the observance of his duties, discard his very friends and reverend seniors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ हेळिद ई मूरु महापातकगळन्नु माडिदवन मरणानंतरद प्रेतकर्मगळन्नु माडदे अवन अन्न मत्तु धनगळन्नु, एनू विचारमाडदे, तॆगॆदुकॊळ्ळबेकु. [^bmr_12_159_159_23]
+
+[^bmr_12_159_159_23]: अन्नं वीर्यः ग्रहीतव्यं (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्नं वीर्यं ग्रहीतव्यं प्रेतकर्मण्यपातिते।  
@@ -1073,6 +1299,11 @@ In the case of those who have been guilty of the first three of these five sins,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धार्मिक राजनु तन्न अमात्यरागली पुरोहितरागली पतितरादरॆ अवरन्नू धार्मिकवागि त्यजिसबेकु. तावु माडिद पापक्कॆ प्रायश्चित्तवन्नु माडिकॊळ्ळुववरॆगू अवरॊंदिगॆ मातन्नू आडकूडदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1108,6 +1339,11 @@ In the case of those who have been guilty of the first three of these five sins,
 <details><summary>Ganguli</summary>
 
 In fact, until they perform expiation, they that are virtuous should not even talk with those sinners.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अधर्मकारियु धर्म मत्तु तपस्सुगळिंद तन्न पापवन्नु कळॆदुकॊळ्ळुत्तानॆ. कळ्ळनन्नु तोरिसि “इवनु कळ्ळ” ऎंदु हेळिदवनु कळ्ळन पापक्कॆ समनाद पापवन्ने हॊंदुत्तानॆ. कळ्ळनल्लदवनन्नु “कळ्ळ” ऎंदु हेळिदवनिगॆ कळ्ळन पापक्किंतलू इम्मडियाद पापवु तगलुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1146,6 +1382,11 @@ In fact, until they perform expiation, they that are virtuous should not even ta
 A man that has acted sinfully destroys his sin by acting virtuously afterwards and by penances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दूषितळाद कन्यॆयु ब्रह्महत्यॆय नाल्कने मूरु भागगळ पापवन्नु पडॆदुकॊळ्ळुत्ताळॆ. अवळन्नु दूषितगॊळिसिदवनु उळिद पापवन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्तेनं स्तेन इत्युक्त्वा द्विगुणं पापमाप्नुयात्।  
@@ -1170,6 +1411,11 @@ A man that has acted sinfully destroys his sin by acting virtuously afterwards a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लि ब्राह्मणनन्नु निंदिसुव मत्तु नूकि बीळिसुववनिगॆ अति दॊड्ड पापवु तगलुत्तदॆ. अंतह पापिगॆ नूरारु वर्षगळ पर्यंत नॆलॆये दॊरकुवुदिल्ल. सहस्रारु वर्षगळ पर्यंत नरकदल्लिये बिद्दिरबेकागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1222,6 +1468,11 @@ A man that has acted sinfully destroys his sin by acting virtuously afterwards a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आदुदरिंद ब्राह्मणरन्नु निंदिसबारदु मत्तु अवरन्नु दूडि कॆळक्कुरुळिसबारदु. ब्राह्मणन गायदिंद कॆळक्कॆ बिद्द रक्तवु ऎष्टु धूळिन कणगळन्नु नॆनॆसुत्तदॆयो अष्टु संख्यॆय वर्षगळु अवनन्नु गायगॊळिसिदवनु नरकदल्लि बिद्दिरबेकागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मान्नैवावगर्ह्येत नैव जातु निपातयेत्।  
@@ -1248,6 +1499,11 @@ A man that has acted sinfully destroys his sin by acting virtuously afterwards a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भ्रूणहत्यॆयन्नु माडिदवनु युद्धदल्लि शस्त्रप्रहारदिंद बिद्दाग शुद्धनागुत्तानॆ. अथवा प्रज्वलित अग्नियल्लि आत्मार्पणॆमाडिकॊळ्ळुवुदरिंदलू शुद्धनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1280,6 +1536,11 @@ A man that has acted sinfully destroys his sin by acting virtuously afterwards a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुरापानमाडिदवनु कुदियुत्तिरुव मद्यवन्नु कुडियुवुदरिंद पापमुक्तनागुत्तानॆ. कुदियुत्तिरुव मद्यदिंद शरीरवु सुट्टु मरणवन्नप्पुवुदरिंदलू अवनु शुद्धनागुत्तानॆ. इदरिंद आ विप्रनिगॆ उत्तम लोकगळु दॊरॆयुत्तवॆ. अन्यथा इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1317,6 +1578,11 @@ By calling a thief a thief, one incurs the sin of theft. By calling a person a t
 One guilty of foeticide becomes cleansed if he dies of wounds received in battle fought for the sake of kine and Brahmanas. He may also be cleansed by casting his person on a blazing fire. A drinker of alcoholic liquors becomes cleansed by drinking hot alcohol. His body being burnt with that hot drink, he is cleansed through death in the other world. A Brahmana stained by such a sin obtains regions of felicity by such a course and not by any other. For violating the bed of a preceptor, the wicked-souled and sinful wretch becomes cleansed by the death that results from embracing a heated female figure of iron. Or, cutting off his organ and testicles and bearing them in his hands, he should go on in a straight course towards the south-west and then cast off his life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुपत्नियॊडनॆ समागम माडिद पापचेतन दुरात्मनु काद लोहद स्त्रीप्रतिमॆयन्नु आलंगिसि मृत्युवन्नु हॊंदुवुदरिंद शुद्धनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरुतल्पमधिष्ठाय दुरात्मा पापचेतनः ।  
@@ -1348,6 +1614,11 @@ One guilty of foeticide becomes cleansed if he dies of wounds received in battle
 Or, by meeting with death for the sake of benefiting a Brahmana, he may wash off his sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा शिश्न-वृषणगळन्नु कत्तरिसि बॊगसॆयल्लिट्टुकॊंडु प्राण होगुववरॆगू नैऋत्यदिक्किनल्लि नडॆदुहोगुत्ता बीळबेकु. आग अवनु शुद्धनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा शिश्नवृषणावादायाञ्जलिना स्वयम् ॥ ५० ॥  
@@ -1372,6 +1643,11 @@ Or, by meeting with death for the sake of benefiting a Brahmana, he may wash off
 <details><summary>Ganguli</summary>
 
 Or, after performing a horse-sacrifice or a cow-sacrifice or an Agnishtoma, he may regain esteem both here and hereafter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा ब्राह्मणनिगागि प्राणवन्नु तॊरॆदरू गुरुतल्पगनु शुद्धनागुत्तानॆ. अश्वमेध अथवा गोमेध अथवा अग्निष्टोम यागवन्नु माडियू गुरुतल्पगनु पापदिंद मुक्तनागि इह मत्तु परलोकगळल्लि पूजितनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1400,6 +1676,11 @@ Or, after performing a horse-sacrifice or a cow-sacrifice or an Agnishtoma, he m
 The slayer of a Brahmana should practise the vow of Brahmacharya for twelve years and devoting himself to penances, wander, holding in his hands the skull of the slain all the time and proclaiming his sin unto all. He should even adopt such a course, devoted to penance and leading the life of an ascetic. Even such is the expiation provided for one who slays a woman quick with child, knowing her condition. The man who knowingly slays such a woman incurs double the sin that follows from Brahmanicide.
 
 A drinker of alcoholic liquor should live on frugal fare, practising Brahmacharya vows, and sleep on the bare ground, and perform, for more than three years the sacrifice next to the Agnishtoma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदे रीति ब्रह्महत्यॆयन्नु माडिदवनु अवन कपालवन्नु हिडिदु “नानु ब्रह्मघातक” ऎंदु हेळिकॊळ्ळुत्ता हन्नॆरडु वर्षगळु त्रिकाल स्नानमाडुत्ता ब्रह्मचारियागि  मुनिधर्मवन्नाचरिसुत्ता भैक्ष्यवृत्तियन्नु नडॆसिकॊंडु संचरिसुत्तिरबेकु. हीगॆ माडुवुदरिंद अथवा कठिण तपस्सन्नाचरिसुवुदरिंद ब्रह्मघातियु महापापदिंद मुक्तनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1432,6 +1713,13 @@ A drinker of alcoholic liquor should live on frugal fare, practising Brahmachary
 <details><summary>Ganguli</summary>
 
 He should then make a present of a thousand kine with one bull (unto a good Brahmana). Doing all this, he would regain his purity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तिळियदे गर्भिणी स्त्रीयन्नु कॊंदवनु ब्रह्महत्या पापद ऎरडु पट्टिन पापवन्नु आ गर्भिणी स्त्रीय निधनदिंद हॊंदुत्तानॆ. [^bmr_12_159_159_24]
+
+[^bmr_12_159_159_24]: एवं तु समभिज्ञातामात्रेयीं वा निपातयेत्।   (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1471,6 +1759,15 @@ He should then make a present of a thousand kine with one bull (unto a good Brah
 Having slain a Vaisya one should perform such a sacrifice for two years and make a present of a hundred kine with one bull.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुरापानमाडिदवनु नियताहारियागि ब्रह्मचारियागि मूरुवर्षगळु क्षमाचारियागिरबेकु. अनंतर अग्निष्टुद्यागवन्नु[^bmr_12_159_159_26] माडबेकु. यज्ञदक्षिणॆयागि ऒंदु साविर होरिगळन्नागली ऒंदु साविर हसुगळन्नागली दानमाडबेकु. [^bmr_12_159_159_25]
+
+[^bmr_12_159_159_26]: अग्निष्टोम (गीता प्रॆस्).
+
+[^bmr_12_159_159_25]: क्षितीशयः।   (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुरापो नियताहारो ब्रह्मचारी क्षितीशयः ॥ ५५ ॥  
@@ -1505,6 +1802,11 @@ Having slain a Vaisya one should perform such a sacrifice for two years and make
 Having slain a Sudra, one should perform such a sacrifice for one year and make a present of a hundred kine with one bull. Having slain a dog or bear or camel, one should perform the same penance that is laid down for the slaughter of a Sudra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैश्यनन्नु कॊंदवनु ऎरडु वर्ष ई रीति व्रतस्थनागिद्दु अग्निष्टुद्यागवन्नु माडि ऒंदु नूरु होरिगळन्नागली ऒंदु नूरु गोवुगळन्नागली दानमाडबेकु. शूद्रनन्नु कॊंदवनु इदे नियमदिंद ऒंदु वर्षपर्यंत ब्रह्मचर्यवन्नु पालिसि अनंतर अग्निष्टुद्यागवन्नु माडि ऒंदु होरियन्नू नूरु हसुगळन्नू दानमाडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैश्यं हत्वा तु वर्षे द्वे ऋषभैकशतं च गाः।  
@@ -1529,6 +1831,11 @@ Having slain a Sudra, one should perform such a sacrifice for one year and make 
 <details><summary>Ganguli</summary>
 
 For slaying a cat, a chasa, a frog, a crow, a reptile, or a rat, it has been said, one incurs the sin of animal slaughter, O king! I shall now tell thee of other kinds of expiations in their order. For all minor sins one should repent or practise some vow for one year.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नायि, हंदि कत्तॆगळन्नु कॊंदरू शूद्रवधॆय प्रायश्चित्तवन्ने माडिकॊळ्ळबेकु. राजन्! बॆक्कु, नविलु, कागॆ, हावु, इलि – इवुगळन्नु कॊंदरॆ इतर पशुवधॆगॆ समान पापवे प्राप्तवागुत्तदॆ ऎंदु हेळिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1565,6 +1872,17 @@ For slaying a cat, a chasa, a frog, a crow, a reptile, or a rat, it has been sai
 <details><summary>Ganguli</summary>
 
 For congress with the wife of a Brahmana conversant with the Vedas, one should for three years practise the vow of Brahmacharya, taking a little food at the fourth part of the day. For congress with any other woman (who is not one's wife), one should practise similar penance for two years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इतर प्रायश्चित्तगळन्नु अनुक्रमवागि हेळुत्तेनॆ. इरुवॆ-गॊद्द मॊदलादवुगळु कालिगॆ सिक्कि सत्तरॆ अंतह पापवु केवल पश्चात्तापदिंद परिहारवागुत्तदॆ. इतर प्राणिगळन्नु कॊंदरॆ हिंदॆ हेळिदंतॆ ऒंदु वर्षगळ प्रायश्चित्तवन्नु नडॆसबेकु. श्रोत्रीयन पत्नियॊडनॆ समागम माडिदरॆ मूरु वर्षगळु मत्तु परस्त्रीयॊंदिगॆ समागम माडिदरॆ ऎरडु वर्षगळु ब्रह्मचर्यव्रतदिंदिद्दु, दिनद नाल्कने यामदल्लि ऒम्मॆ मात्र ऊटमाडबेकु.[^bmr_12_159_159_28] तनगागि प्रत्येक स्थानासनगळन्नु कल्पिसिकॊंडु[^bmr_12_159_159_29] प्रपंचपर्यटनॆ माडुत्तिरबेकु. इदरिंदले अवनु आ पापगळन्नु निवारिसिकॊळ्ळबहुदु. अग्नियन्नु अपवित्रगॊळिसिदवनिगू इदे प्रायश्चित्तवन्नु हेळिद्दारॆ. [^bmr_12_159_159_27]
+
+[^bmr_12_159_159_28]: आपस्तंबधर्मसूत्रदल्लि काले चतुर्थे ऎन्नुवुदक्कॆ नाल्कनॆय भोजन कालदल्लि ऎंदरॆ इंदु मध्याह्न ऊटमाडिदरॆ इंदु नाळिन रात्रियल्लि ऊटमाडुवुदु (भारत दर्शन).
+
+[^bmr_12_159_159_29]: स्थानासनाभ्यां ऎन्नुवुदक्कॆ हगलिनल्लि निंतिरुवुदु मत्तु रात्रियल्लि कुळितिरुवुदु ऎंदू व्याख्यानमाडिद्दारॆ (भारत दर्शन).
+
+[^bmr_12_159_159_27]: अल्पे पाप्यथ शोचेत (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1616,6 +1934,13 @@ For taking delight in a woman's company by sitting with her on the same spot or 
 The same is laid down for one who befouls a blazing fire (by throwing impure things on it). He who without adequate cause, casts off his sire or mother or preceptor, surely becomes fallen, O thou of Kuru's race, as the conclusion is of the scriptures. Only food and clothes should be given, as the injunction is, unto a wife guilty of adultery or one confined in a prison. Indeed, the vows that are laid down for a male person guilty of adultery should be caused to be observed by also a woman who is guilty of the same. That woman who abandoning a husband of a superior caste, has congress with a vile person (of a lower order), should be caused by the king to be devoured by dogs in a public place in the midst of a large concourse of spectators. A wise king should cause the male person committing adultery under such circumstances to be placed upon a heated bed of iron and then, placing faggots underneath, burn the sinner thereon. The same punishment, O king, is provided for the woman that is guilty of adultery. The wicked sinner who does not perform expiation within a year of the commission of the sin incurs demerit that is double of what attaches to the original sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! अकारणवागि तंदॆ-तायियरन्नु त्यजिसिदवनु पतितनागुत्तानॆ ऎन्नुवुदु धर्मद निश्चयवु. पित्रार्जित आस्तियिंद अवनिगॆ ऊट-बट्टॆगॆ साकागुवष्टन्ने कॊडबेकॆंदु निदर्शनविदॆ. [^bmr_12_159_159_30]
+
+[^bmr_12_159_159_30]: गुरुम्।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्यजत्यकारणे यश्च पितरं मातरं गुरुम्।  
@@ -1654,6 +1979,11 @@ The same is laid down for one who befouls a blazing fire (by throwing impure thi
 One who associates with such a person for two years must wander over the earth, devoting himself to penances and living upon eleemosynary charity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पत्नियु व्यभिचारमाडि नंतर अदन्नु निल्लिसिद्दे आदरॆ परस्त्रीगमन माडिद पुरुषनिगॆ हेळिरुव प्रायश्चित्तवन्ने अवळू आचरिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भार्यायां व्यभिचारिण्यां निरुद्धायां विशेषतः।  
@@ -1685,6 +2015,11 @@ One who associates with such a person for two years must wander over the earth, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पतियन्नु परित्यजिसि बेरॆ पापियॊडनॆ शय्यासुखवन्नु अनुभविसिदवळन्नु राजनादवनु विशाल मैदानदल्लि निल्लिसि नायिगळिंद कच्चिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1718,6 +2053,11 @@ One who associates with such a person for two years must wander over the earth, 
 <details><summary>Ganguli</summary>
 
 One associating with a sinner for four years should adopt such a mode of life for five years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ व्यभिचार माडिद पुरुषरन्नु प्राज्ञ राजनु कायिसिद कब्बिणद मंचदल्लि मलगिसि मेलॆ कट्टिगॆयन्निट्टु बॆंकि हॊत्तिसि सुडबेकु. पतियन्नु तिरस्करिसि परपुरुषनन्नु सेरुव स्त्रीगू इदे शिक्षॆये विहितवागिदॆ. ऒंदु वर्षद वरॆगू ई प्रायश्चित्तगळन्नु माडिकॊळ्ळदे इद्दरॆ अवरु ऎरडुपट्टु प्रायश्चित्तवन्नु माडिकॊळ्ळबेकागुत्तदॆ. ऎरडु, मूरु, नाल्कु, अथवा ऐदु वर्षगळु पतितन सहवासदल्लिद्दरॆ अष्टे वर्षगळ पर्यंत मुनिव्रतनागि भूमियल्लि अलॆदाडुत्ता भिक्षाटनॆ माडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1766,6 +2106,11 @@ One associating with a sinner for four years should adopt such a mode of life fo
 If a younger brother weds before his elder brother, then the younger brother, the elder brother and the woman that is married, all three, in consequence of such wedding, become fallen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अण्णन मदुवॆयागुवुदक्कॆ मॊदले तम्मनु मदुवॆयादरॆ अण्णनन्नु परिवित्ति ऎंदू तम्मनन्नु परिवेत्ता ऎंदू करॆयुत्तारॆ. तम्मन पत्नियन्नु परिवेदनीया ऎंदू करॆयुत्तारॆ. धर्मतः इवरॆल्लरू पतितरे आगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिवित्तिः परिवेत्ता या चैव परिविद्यते।  
@@ -1791,6 +2136,11 @@ If a younger brother weds before his elder brother, then the younger brother, th
 All of them should observe the vows prescribed for a person who has neglected his sacrificial fire, or practise the vow of Chandrayana for a month, or some other painful vow, for cleansing themselves of their sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मूवरू यज्ञहीन ब्राह्मणनिगॆ हेळिद प्रायश्चित्तवन्नु माडिकॊळ्ळबेकु. अथवा ऒंदु तिंगळु चांद्रायण व्रतवन्नागली कृच्छ्रव्रतवन्नागली आचरिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चरेयुः सर्व एवैते वीरहा यद् व्रतं चरेत्।  
@@ -1811,6 +2161,11 @@ All of them should observe the vows prescribed for a person who has neglected hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परिवेत्त (तम्म) नु परिवेत्तिगॆ (अण्णनिगॆ) तानु पाणिग्रहण माडिकॊंडवळन्नु सॊसॆय रूपदल्लि अर्पिसबेकु. अण्णन अनुमतियन्नु पडॆदु नंतर अवळन्नु पत्नियन्नागि स्वीकरिसबेकु. हीगॆ माडिदरॆ मूवरू धर्मानुसारवागि पापमुक्तरागुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1843,6 +2198,11 @@ All of them should observe the vows prescribed for a person who has neglected hi
 The younger brother, wedding, should give his wife unto his unmarried elder brother. Afterwards, having obtained the permission of the elder brother, the younger brother may take back his wife. By such means may all three be cleansed of their sin. By slaying animals save a cow, the slayer is not stained. The learned know that man has dominion over all the lower animals. A sinner, holding in his hand a yak-tail and an earthen pot, should go about, proclaiming his sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्राणिजातियल्लि गोवॊंदन्नु बिट्टु उळिद प्राणिगळिगॆ हिंसॆमाडिदरॆ मनुष्यनु पापियागुवुदिल्ल. एकॆंदरॆ मनुष्यनु प्राणिगळिगॆ आश्रयदातनॆंदू अवुगळ भक्षकनॆंदू विद्वांसरु तिळिदिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमानुषीषु गोवर्ज्यमनावृष्टिर्न दुष्यति ।  
@@ -1869,6 +2229,11 @@ The younger brother, wedding, should give his wife unto his unmarried elder brot
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गोवधॆयन्नु माडिदवनु चमरीमृगद पुच्छवन्नु मेल्मुखवागि कट्टिकॊंडु मण्णिन मडिकॆयन्नु हिडिदु “नानु गोवधॆयन्नु माडिदवनु” ऎंदु हेळिकॊळ्ळुत्ता एळु मनॆगळिगॆ भिक्षॆगागि होगबेकु. आ एळु मनॆगळल्लि ऎष्टु भिक्षवु सिगुवुदो अष्टन्ने ऊटमाडबेकु. हीगॆ हन्नॆरडु दिवसगळवरॆगॆ माडिदरॆ गोवन्नु कॊंदवनु आ महापापदिंद विमुक्तनागुत्तानॆ. हॆच्चु गोवुगळन्नु वधिसिद्दरॆ ऒंदु वर्षगळ काल ई व्रतवन्नु आचरिसुवुदरिंद पापमुक्तनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1904,6 +2269,13 @@ The younger brother, wedding, should give his wife unto his unmarried elder brot
 He should every day beg of only seven families, and live upon what may be thus obtained. By doing this for twelve days he may be cleansed of his sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदु मनुष्यरल्लि अनुत्तमवाद प्रायश्चित्त विधियु. दाननीडलु शक्तरादवरिगॆ महादानगळ मूलक पापगळन्नु परिहरिसिकॊळ्ळुव विधियू इदॆ. आदरॆ ई ऎल्ल प्रायश्चित्तगळन्नू विचारिसि माडिकॊळ्ळबेकु. अनास्तिकरु ऒंदु गोदानदिंद गोवधॆय प्रायश्चित्तवन्नु माडिकॊंडंतागुत्तदॆ. [^bmr_12_159_159_31]
+
+[^bmr_12_159_159_31]: दानमेकं (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवेत्तु मानुषेष्वेवं प्रायश्चित्तमनुत्तमम् ।  
@@ -1928,6 +2300,11 @@ He should every day beg of only seven families, and live upon what may be thus o
 <details><summary>Ganguli</summary>
 
 He who becomes unable to bear in his hand the yak-tail while practising this vow, should observe the vow of mendicancy (as stated above) for one whole year. Amongst men such expiation is the best. For those that are able to practise charity, the practice of charity has been laid down in all such cases.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नायि, हंदि, मनुष्य, कोळि, कत्तॆ – इवुगळ मांस-मूत्र-मलगळन्नु सेविसिद ब्राह्मणनु पुनः उपनयन संस्कारवन्नु माडिकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1970,6 +2347,11 @@ Those who have faith and virtue may cleanse themselves by giving away only one c
 One who eats or drinks the flesh, ordure, or urine, of a dog, a boar, a man, a cock, or a camel must have his investiture of the sacred thread re-performed. If a Soma-drinking Brahmana inhales the scent of alcohol from the mouth of one that has drunk it, he should drink warm water for three days or warm milk for the same period. Or, drinking warm water for three days he should live for that period upon air alone. These are the eternal injunctions laid down for the expiation of sin, especially for a Brahmana who has committed these sins through ignorance and want of judgment.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सोमयागवन्नु माडि सोमवन्नु कुडिद ब्राह्मणनु मद्यद वासनॆयन्नु आघ्राणिसिदरू प्रायश्चित्त माडिकॊळ्ळबेकु. मूरु दिन बिसियाद नीरन्नु कुडिय बेकु. इन्नु मूरु दिन बिसियाद हालन्नु कुडियबेकु. नंतर मूरु दिन वायुभक्षनागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणस्तु सुरापस्य गन्धमादाय सोमपः ॥ ७६ ॥  
@@ -1999,6 +2381,13 @@ One who eats or drinks the flesh, ordure, or urine, of a dog, a boar, a man, a c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई ऎल्ल सनातन प्रायश्चित्तगळन्नू विशेषवागि तत्त्वज्ञानी ब्राह्मणनिगॆ धर्मशास्त्रगळल्लि हेळलागिदॆ.”” [^bmr_12_159_159_32]
+
+[^bmr_12_159_159_32]: यदज्ञानेन संभवेत्।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतत् समुद्दिष्टं प्रायश्चित्तं सनातनम्।  
@@ -2008,6 +2397,11 @@ One who eats or drinks the flesh, ordure, or urine, of a dog, a boar, a man, a c
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार यह सनातन प्रायश्चित्त सबके लिये बताया गया है। ब्राह्मणके लिये इसका विशेषरूपसे विधान है। अनजानमें जो पाप बन जाय, उसीके लिये प्रायश्चित्त है॥७८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि आपद्धर्म पर्वदल्लि प्रायश्चित्त ऎन्नुव नूराऐवत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

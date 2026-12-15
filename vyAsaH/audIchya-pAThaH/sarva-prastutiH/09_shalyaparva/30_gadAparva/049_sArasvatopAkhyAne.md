@@ -14,6 +14,11 @@ title_full = "049 इन्द्रतीर्थ, रामतीर्थ, �
 
 इन्द्रतीर्थ, रामतीर्थ, यमुनातीर्थ और आदित्यतीर्थकी महिमा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+इंद्रतीर्थ महात्मॆ (1-6). यमुना तीर्थ मत्तु आदित्य तीर्थगळ चरित्रॆ (7-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "049 इन्द्रतीर्थ, रामतीर्थ, �
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "The mighty chief of the Yadus, having proceeded to Indra's tirtha, bathed there according to due rites and gave away wealth and gems unto the Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “यदुश्रेष्ठ बलरामनु इंद्रतीर्थक्कॆ होगि अल्लि यथाविधियागि स्नानमाडि धनरत्नादिगळन्नु विप्ररिगॆ दानवन्नागित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 There the chief of the celestials had performed a hundred horse sacrifices and given away enormous wealth unto Brihaspati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिये अमरराजनु नूरु क्रतुगळन्नु नॆरवेरिसिद्दनु मत्तु देवेशनु बृहस्पतिगॆ विपुल धनवन्नु दानमाडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र ह्यमरराजोऽसावीजे क्रतुशतेन च।  
@@ -87,6 +102,11 @@ There the chief of the celestials had performed a hundred horse sacrifices and g
 <details><summary>Ganguli</summary>
 
 Indeed, through the assistance of Brahmanas conversant with the Vedas, Shakra performed all those sacrifices there, according to rites ordained (in the scriptures). Those sacrifices were such that everything in them was unstinted. Steeds of all kinds were brought there. The gifts to Brahmanas were profuse.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदपारंगतरु हेळिरुवंतॆ ऎल्लवन्नू सज्जुगॊळिसि विविध दक्षिणॆगळन्नित्तु अवनु निरर्गलवागि अल्लि क्रतुगळन्नु पूरैसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -119,6 +139,11 @@ Indeed, through the assistance of Brahmanas conversant with the Vedas, Shakra pe
 Having duly completed those hundred sacrifices, O chief of the Bharatas, Shakra of great splendour came to be called by the name of Satakratu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! नूरु क्रतुगळन्नु विधिवत्तागि पूरैसि आ महाद्युतियु शतक्रतुवॆंदु विख्यातनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् क्रतून् भरतश्रेष्ठ शतकृत्वो महाद्युतिः।  
@@ -142,6 +167,11 @@ Having duly completed those hundred sacrifices, O chief of the Bharatas, Shakra 
 <details><summary>Ganguli</summary>
 
 That auspicious and sacred tirtha, capable of cleansing from every sin, thereupon came to be called after his name as Indra-tirtha. Having duly bathed there, Baladeva worshipped the Brahmanas with presents of excellent food and robes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वपापगळन्नू तॊळॆयुव आ शुभ, पुण्य, सनातन तीर्थवु इंद्रतीर्थवॆंब हॆसरिनिंद ख्यातवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -168,6 +198,11 @@ That auspicious and sacred tirtha, capable of cleansing from every sin, thereupo
 <details><summary>Ganguli</summary>
 
 He then proceeded to that auspicious and foremost of tirthas called after the name of Rama.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि कूड विधिवत्तागि स्नानमाडि मुसलायुधनु पानीय-वस्त्र-भोजनगळिंद ब्राह्मणरन्नु पूजिसि, अल्लिंद तीर्थश्रेष्ठ शुभ रामतीर्थक्कॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -203,6 +238,11 @@ He then proceeded to that auspicious and foremost of tirthas called after the na
 <details><summary>Ganguli</summary>
 
 The highly blessed Rama of Bhrigu's race, endued with great ascetic merit, repeatedly subjugated the Earth and slew all the foremost of Kshatriyas. (After achieving such feats) Rama performed in that tirtha a Vajapeya sacrifice and a hundred horse sacrifices through the assistance of his preceptor Kasyapa, that best of Munis. There, as sacrificial fee, Rama gave unto his preceptor the whole earth with her oceans.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि महातपस्वि महाभाग भार्गव रामनु पृथ्विय सर्व क्षत्रिय पुंगवरन्नू संहरिसि मुनिसत्तम कश्यपनन्नु उपाध्यायनन्नागि गौरविसि वाजपेय मत्तु नूरु अश्वमेधगळन्नु नडॆसिद्दनु मत्तु सागरगळॊंदिगॆ ई पृथ्वियन्नु दक्षिणार्थवागि कॊट्टिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -275,6 +315,13 @@ The great Rama, having duly bathed there, made presents unto the Brahmanas, O Ja
 Having made diverse present consisting of diverse kinds of gems as also kine and elephants and female slaves and sheep and goats, he then retired into the woods. Having bathed in that sacred and foremost of tirthas that was the resort of gods and regenerate Rishis, Baladeva duly worshipped the ascetics there, and then proceeded to the tirtha called Yamuna. Endued with great effulgence, Varuna, the highly blessed son of Aditi, had in days of yore performed in that tirtha the Rajasuya sacrifice, O lord of Earth! Having in battle subjugated both men and celestials and Gandharvas and Rakshasas, Varuna, O king, that slayer of hostile heroes, performed his grand sacrifice in that tirtha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! आ पुण्य तीर्थ शुभ देशदल्लि यथान्यायवागि स्नानमाडि द्विजरन्नु पूजिसि, द्विजरिगॆ धन-संपत्तुगळन्नित्तु, मुनिगळिगॆ अभिवंदिसि शुभानन बलरामनु यमुना तीर्थक्कॆ आगमिसिदनु.
+
+महीपते! अल्लिये अदितिय पुत्र महाभाग सितप्रभ वरुणनु राजसूय यागवन्नु माडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्ये तीर्थवरे तत्र देवब्रह्मर्षिसेविते।  
@@ -302,6 +349,11 @@ Having made diverse present consisting of diverse kinds of gems as also kine and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संग्रामदल्लि मनुष्य-देवतॆगळन्नु जयिसि परवीरह वरुणनु आ श्रेष्ठक्रतुवन्नु कैगॊंडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र निर्जित्य संग्रामे मानुषान् देवतास्तथा।  
@@ -327,6 +379,11 @@ Having made diverse present consisting of diverse kinds of gems as also kine and
 Upon the commencement of that foremost of sacrifices, a battle ensued between the gods and the Danavas inspiring the three worlds with terror.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ श्रेष्ठ क्रतुवु नडॆयुत्तले मूरुलोकगळन्नु नाशपडिसुव देव-दानव संग्रामवु प्रारंभवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् क्रतुवरे वृत्ते संग्रामः समजायत।  
@@ -350,6 +407,13 @@ Upon the commencement of that foremost of sacrifices, a battle ensued between th
 <details><summary>Ganguli</summary>
 
 After the completion of that foremost of sacrifices, the Rajasuya (of Varuna), a terrible battle, O Janamejaya, ensued amongst the Kshatriyas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! श्रेष्ठ क्रतु राजसूयवु मुगिदनंतर क्षत्रियरल्लि महाघोर संग्रामवु हुट्टुत्तदॆ.
+
+आ श्रेष्ठ तीर्थदल्लि हलायुध माधव रामनु स्नानमाडि द्विजरिगॆ संपत्तन्नु दानमाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -402,6 +466,11 @@ The ever-liberal and puissant Baladeva having worshipped the Rishis there, made 
 Filled with joy and praised by the great Rishis, Baladeva, that hero ever decked with garlands of wild flowers and possessed of eyes like lotus leaves, then proceeded to the tirtha called Aditya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कमलेक्षण वनमालियु द्विजरिंद स्तुतिसल्पट्टु हृष्टनागि अल्लिंद आदित्यतीर्थक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वनमाली ततो हृष्टः स्तूयमानो महर्षिभिः।  
@@ -425,6 +494,11 @@ Filled with joy and praised by the great Rishis, Baladeva, that hero ever decked
 <details><summary>Ganguli</summary>
 
 There, O best of kings, the adorable Surya of great splendour, having performed a sacrifice, obtained the sovereignty of all luminous bodies (in the universe) and acquired also his great energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! अल्लिये भगवान् ज्योतिर्मय भास्करनु यज्ञमाडि नक्षत्रगळ अधिपत्यवन्नू प्रभाववन्नू पडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -453,6 +527,11 @@ There, O best of kings, the adorable Surya of great splendour, having performed 
 <details><summary>Ganguli</summary>
 
 There, in that tirtha situated on the bank of that river, all the gods with Vasava at their head, the Viswedevas, the Maruts, the Gandharvas, the Apsaras, the Island-born (Vyasa), Suka, Krishna the slayer of Madhu, the Yakshas, the Rakshasas, and the Pisachas, O king, and diverse others, numbering by thousands, all crowned with ascetic success, always reside.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! विशांपते! आ पुण्य शिवॆ सरस्वती नदिय तीरद तिर्थदल्लिये वासवनॊंदिगॆ सर्व देवतॆगळू, विश्वे देवरू, मरुत-गंधर्व-अप्सरॆयरू, द्वैपायन, शुक, मधुसूदन कृष्ण, यक्ष-राक्षस-पिशाचिगळू, इन्नू अनेक सहस्ररु योगसिद्धिगळन्नु पडॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -494,6 +573,13 @@ There, in that tirtha situated on the bank of that river, all the gods with Vasa
 Indeed in that auspicious and sacred tirtha of the Sarasvati, Vishnu himself, having in days of yore slain the Asuras, Madhu and Kaitabha, had, O chief of the Bharatas, performed his ablutions. The island-born (Vyasa) also, of virtuous soul, O Bharata, having bathed in that tirtha, obtained great Yoga powers and attained to high success.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! हिंदॆ विष्णुवु असुर मधु-कैटभरन्नु संहरिसि ई उत्तम तीर्थप्रवरल्लि स्नानमाडिद्दनु.
+
+भारत! धर्मात्म द्वैपायननू कूड अल्लिये स्नानमाडि परम योग-सिद्धिगळन्नू परम गतियन्नू पडॆदिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्तीर्थे सरस्वत्याः शिवे पुण्ये परंतप ॥ २१ ॥  
@@ -532,6 +618,11 @@ Indeed in that auspicious and sacred tirtha of the Sarasvati, Vishnu himself, ha
 Endued with great ascetic merit, the Rishi Asita-Devala also, having bathed in that very tirtha with soul rapt in high Yoga meditation, obtained great Yoga powers."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महातपस्वि असित देवलनु कूड अल्लिये परमयोगवन्नाश्रयिसि ऋषियोगवन्नु पडॆदिद्दनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असितो देवलश्चैव तस्मिन्नेव महातपाः।  
@@ -541,6 +632,11 @@ Endued with great ascetic merit, the Rishi Asita-Devala also, having bathed in t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महातपस्वी असित देवल ऋषिने उसी तीर्थमें परम योगका आश्रय ले योगसिद्धि पायी थी॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शल्यपर्वदल्लि सारस्वतपर्वदल्लि बलदेवतीर्थयात्रा ऎन्नुव नल्वत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

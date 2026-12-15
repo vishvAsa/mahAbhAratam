@@ -14,6 +14,11 @@ title_full = "008 अर्जुनका युधिष्ठिरके म
 
 अर्जुनका युधिष्ठिरके मतका निराकरण करते हुए उन्हें धनकी महत्ता बताना और राजधर्मके पालनके लिये जोर देते हुए यज्ञानुष्ठानके लिये प्रेरित करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धनदिंदले धर्मवु स्रविसुत्तदॆ मत्तु राजनादवनु यज्ञयागादिगळिंद पवित्रनागबल्लनु ऎंदु अर्जुननु युधिष्ठिरनिगॆ क्षत्रियधर्मवन्नु तॊरॆयदिरलु केळिकॊळ्ळुवुदु (1-37).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "008 अर्जुनका युधिष्ठिरके म
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Like a person unwilling to forgive an insult, Arjuna of keen speech and prowess, and possessed of energy, betraying great fierceness and licking the Corners of his mouth, said these words of grave import, smiling the while: 'Oh, how painful, how distressing! I grieve to see this great agitation of thy heart, since having achieved such a superhuman feat, thou art bent upon forsaking this great prosperity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग वाददल्लि दृढ पराक्रमियागिद्द महातेजस्वी ऐंद्रि अर्जुननु तन्न उग्र पराक्रमवन्नु तोरिसुत्ता अवडुगळन्नु कच्चुत्ता, गह-गहिसि नगुत्ता ई नीतितर वाक्यगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -82,6 +92,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Having slain thy foes, and having acquired the sovereignty of the earth which has been won through observance of the duties of thy own order, why shouldst thou abandon everything through fickleness of heart? Where on earth hath a eunuch or a person of procrastination ever acquired sovereignty?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अय्यो! अमानुष कर्मगळन्नु माडि पडॆदिरुव ई उत्तम राज्यलक्ष्मियन्नु त्यजिसबेकॆंदिरुव निन्न ई निर्धारवु अत्यंत दुःखकरवू, कष्टकरवू, मितिमीरिदुदू
+आगिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो दुःखमहो कृच्छ्रमहो वैक्लव्यमुत्तमम्।  
@@ -112,6 +128,11 @@ _अर्जुनने कहा—_ राजन्! यह तो बड़
 Why then didst thou, insensate with rage, slay all the kings of the earth? He that would live by mendicancy, cannot, by any act of his, enjoy the good things of the earth. Divested of prosperity and without resources, he can never win fame on earth or acquire sons and animals. If, O king, abandoning this swelling kingdom, thou livest in the observance of the wretched mode of life led by a mendicant, what will the world say of thee?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुगळन्नु संहरिसि स्वधर्मदिंद जयिसल्पट्टिरुव ई भूमियन्नु पडॆदुकॊंड नंतर ऎल्ल शत्रुगळन्नु कळॆदुकॊंड नीनु निन्न अल्पबुद्धियिंद अदन्नु हेगॆ ताने त्यजिसबल्लॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शत्रून् हत्वा महीं लब्ध्वा स्वधर्मेणोपपादिताम्।  
@@ -136,6 +157,11 @@ Why then didst thou, insensate with rage, slay all the kings of the earth? He th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हेडिगागली सोमारिगागलि राज्यवु हेगॆ लभिसीतु? निनगॆ राज्यवु बेडवागिद्दरॆ यावकारणक्कागि क्रोधमूर्छितनागि महीपालरन्नु वधिसिदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -170,6 +196,11 @@ Why dost thou say that abandoning all the good things of the earth, divested of 
 Having won by conquest the whole earth, wishest thou from folly to live in the woods after abandoning everything of virtue and profit?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल साधनगळॆल्लवू नष्टवागिरुववनु, दट्ट दरिद्रनु, प्रपंचदल्लि हेळहॆसरिल्लदवनु, पुत्र-पशुगळिल्लदवनु भिक्षॆय जीवनवन्नु नडॆसलु अपेक्षिसुवुदु योग्यवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो ह्याजिजीविषेद् भैक्ष्यं कर्मणा नैव कस्यचित्।  
@@ -195,6 +226,11 @@ Having won by conquest the whole earth, wishest thou from folly to live in the w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! समृद्ध राज्यवन्नु तॊरॆदु, कपालवन्नु हिडिदु, अत्यंत नीचवृत्तियिंद जीविसुव निन्नन्नु नोडि ई लोकवादरू एनॆंदीतु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -226,6 +262,11 @@ Having won by conquest the whole earth, wishest thou from folly to live in the w
 If thou retirest into the woods, in thy absence, dishonest men will destroy sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! ऎल्लवन्नू परित्यजिसि, मंगळकर कार्यगळॆल्लवुगळ विहीननागि, ओर्व सामान्य भिक्षुकनंतॆ एकॆ तिरुगलु बयसुत्तिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वारम्भान् समुत्सृज्य हतस्वस्तिरकिंचनः ।  
@@ -251,6 +292,11 @@ If thou retirest into the woods, in thy absence, dishonest men will destroy sacr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई राजकुलदल्लि हुट्टि, इडी वसुंधरॆयन्नु गॆद्दु, धर्मार्थगळॆल्लवन्नू तॊरॆदु मूढनागि वनक्कॆ तॆरळलु सिद्धनागिरुवॆयल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन् राजकुले जातो जित्वा कृत्स्नां वसुंधराम्।  
@@ -274,6 +320,11 @@ If thou retirest into the woods, in thy absence, dishonest men will destroy sacr
 <details><summary>Ganguli</summary>
 
 That sin will certainly pollute thee. King Nahusha, having done many wicked acts in a state of poverty, cried fie on that state and said that poverty is for recluses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ ई हविस्सु-यज्ञसामग्रिगळन्नु दुष्ट जनरु नाशगॊळिसिदरॆ निन्निंदले विप्ररु नाशरागि निनगे पापवु तगलुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -312,6 +363,11 @@ That sin will certainly pollute thee. King Nahusha, having done many wicked acts
 Making no provision for the morrow is a practice that suits Rishis. Thou knowest this well. That, however, which has been called the religion of royalty depends entirely on wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नहुषनु निर्धननागिद्दाग क्रूर कर्मगळन्नॆसगि “निर्धनत्वक्कॆ धिक्कार! सर्ववन्नू त्यागमाडि दारिद्र्यवन्नु अनुभविसुवुदु मुनिगळ धर्मवागिदॆ. अदु राजन धर्मवल्ल!” ऎंदु हेळिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आकिंचन्यं मुनीनां च इति वै नहुषोऽब्रवीत्।  
@@ -336,6 +392,11 @@ Making no provision for the morrow is a practice that suits Rishis. Thou knowest
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नाळॆगॆंदु संग्रहिसदे आ दिनक्कॆ मात्र भिक्षॆबेडुवुदु ऋषिगळ धर्मवॆंदु निनगॆ तिळिदे इदॆ. अदे रीतियल्लि यावुदन्नु क्षत्रिय धर्मवॆंदु करॆयुत्तारो अदु धनदिंदले संपन्नवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -365,6 +426,11 @@ Making no provision for the morrow is a practice that suits Rishis. Thou knowest
 <details><summary>Ganguli</summary>
 
 One who robs another of wealth, robs him of his religion as well. Who amongst us, therefore, O king, would forgive an act of spoliation that is practised on us?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यार धनवन्नु अपहरिसिदरू अवर धर्मवन्नु अपहरिसिदंतॆ. राजन्! धनवन्ने अपहरिसिदरॆ नावु याव धर्माचरणॆयन्नु माडलु समर्थरागिरुत्तेवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -403,6 +469,11 @@ One who robs another of wealth, robs him of his religion as well. Who amongst us
 It is seen that a poor man, even when he stands near, is accused falsely.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पक्कदल्लि निंतिरुव दरिद्रनन्नु नोडि जनरु “इवनॆल्लो शापग्रस्तनागि हुट्टिद्दानॆ!” ऎंदु भाविसुत्तारॆ. लोकदल्लि पातकवॆंदे तिळियल्पट्टिरुव दारिद्र्यवन्नु नीनु हेगॆ प्रशंसिसुत्तिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिशस्तं प्रपश्यन्ति दरिद्रं पार्श्वतः स्थितम्।  
@@ -427,6 +498,11 @@ It is seen that a poor man, even when he stands near, is accused falsely.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! पतितनु शोकदल्लिरुत्तानॆ. निर्धननू शोकिसुत्तिरुत्तानॆ. आदुदरिंद पतित मत्तु निर्धनिकनल्लि याव व्यत्यासवू इरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,6 +529,11 @@ It is seen that a poor man, even when he stands near, is accused falsely.
 Poverty is a state of sinfulness. It behoveth thee not to applaud poverty, therefore. The man that is fallen, O king, grieveth, as also he that is poor.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पर्वतगळिंद अनेक नदिगळु हुट्टि हरियुवंतॆ अल्लल्लिंद कप्प-काणिकॆगळ रूपदल्लि वृद्धिहॊंदुव ऐश्वर्यगळिंदले ऎल्ल शुभकर्मगळू प्रवृत्तवागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थेभ्यो हि विवृद्धेभ्यः सम्भृतेभ्यस्ततस्ततः।  
@@ -476,6 +557,11 @@ Poverty is a state of sinfulness. It behoveth thee not to applaud poverty, there
 <details><summary>Ganguli</summary>
 
 I do not see the difference between a fallen man and a poor man.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! अर्थदिंदले धर्म, काम मत्तु स्वर्गगळ साध्यतॆगळिवॆ. अर्थविल्लदे लोकद प्राणयात्रॆये नडॆयुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -510,6 +596,11 @@ All kinds of meritorious acts flow from the possession of great wealth like a mo
 He that has wealth is regarded as a true man in the world. He that has wealth is regarded as a learned man. If a person who hath no wealth desires to achieve a particular purpose, he meets with failure. Wealth brings about accessions of wealth, like elephants capturing (wild) elephants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ग्रीष्मऋतुविनल्लि चिक्क-पुट्ट नदिगळु ऒणगिहोगुवंतॆ अल्पबुद्धियुळ्ळ मत्तु धनविहीननाद पुरुषन कार्यगळॆल्लवू नामावशेषवागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थेन हि विहीनस्य पुरुषस्याल्पमेधसः।  
@@ -529,6 +620,11 @@ He that has wealth is regarded as a true man in the world. He that has wealth is
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धनविरुववनिगॆ मित्ररिरुत्तारॆ. धनविरुववनिगॆ बांधवरिरुत्तारॆ. धनविद्दरे लोकदल्लि पुरुषनॆनिसिकॊळ्ळुत्तानॆ. ऐश्वर्यगळुळ्ळवनन्ने पंडितनॆंदू करॆयुवरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -561,6 +657,11 @@ He that has wealth is regarded as a true man in the world. He that has wealth is
 Religious acts, pleasures, joy, courage, wrath, learning, and sense of dignity, all these proceed from wealth, O king! From wealth one acquires family honour. From wealth, one's religious merit increases. He that is without wealth hath neither this world, nor the next, O best of men! The man that hath no wealth succeeds not in performing religious acts, for these latter spring from wealth, like rivers from a mountain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दरिद्रनादवनु बयसिदरू अधिक धनवन्नु संपादिसलु शक्यनागुवुदिल्ल. आनॆगळिंद महागजगळु हुट्टुवंतॆ धनदिंदले अपार संपत्तन्नु गळिसबल्लॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधनेनार्थकामेन नार्थः शक्यो विधित्सितुम्।  
@@ -580,6 +681,11 @@ Religious acts, pleasures, joy, courage, wrath, learning, and sense of dignity, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! धर्म, काम, स्वर्ग, हर्ष, क्रोध, विद्यॆ, दम, इवॆल्लवू धनदिंदले हुट्टुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -604,6 +710,11 @@ Religious acts, pleasures, joy, courage, wrath, learning, and sense of dignity, 
 <details><summary>Ganguli</summary>
 
 He that is lean in respect of (his possession of) steeds and kine and servants and guests, is truly lean and not he whose limbs alone are so.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषोत्तम! धनदिंद कुलवु वृद्धिहॊंदुत्तदॆ मत्तु धनदिंद धर्मवु बॆळॆयुत्तदॆ. धनविल्लदवनिगॆ ई लोकदल्लि सुखविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -631,6 +742,11 @@ He that is lean in respect of (his possession of) steeds and kine and servants a
 Judge truly, O king, and look at the conduct of the gods and the Danavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निर्धननु धर्मकृत्यगळन्नु यथाशास्त्रवागि अनुष्ठान माडलु साध्यविल्ल. शैलदिंद गिरिनदियु स्रविसुवंतॆ धनदिंदले धर्मवु स्रविसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाधनो धर्मकृत्यानि यथावदनुतिष्ठति ।  
@@ -650,6 +766,11 @@ Judge truly, O king, and look at the conduct of the gods and the Danavas.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! केवल शरीरदल्लि कृशनागिरुववनिगॆ कृशनॆंदु करॆयुवुदिल्ल. अश्वधनविल्लदवनु, गोधनविल्लदवनु, सेवकरिल्लदवनु मत्तु अतिथिगळिल्लदवनन्नू कृशनॆंदे करॆयुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -687,6 +808,11 @@ Judge truly, O king, and look at the conduct of the gods and the Danavas.
 O king, do the gods ever wish for anything else than the slaughter of their kinsmen (the Asuras)?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! यथान्यायवागि देवासुररन्नु नोडु! देवतॆगळु वृद्धिगागि तम्म दायादिगळाद असुरर वधॆयन्नल्लदे बेरॆ एनन्नु बयसुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवेक्षस्व यथान्यायं पश्य देवासुरं यथा।  
@@ -713,6 +839,13 @@ O king, do the gods ever wish for anything else than the slaughter of their kins
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनादवनु इन्नॊब्बर धनवन्नु तॆगॆदुकॊळ्ळदे धर्मकार्यगळन्नु हेगॆ माडबहुदु? इदन्ने राजधर्मवॆंदु तिळिदवरु वेदगळल्लि निश्चयिसिद्दारॆ.
+
+राजनादवनु वेदाध्ययन माडुत्तिरबेकु. विद्वांसनागिरबेकु. सर्वप्रकारगळिंदलू धनवन्नु संग्रहिसबेकु मत्तु प्रयत्नपट्टु यज्ञगळन्नु माडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -756,6 +889,11 @@ O king, do the gods ever wish for anything else than the slaughter of their kins
 If the appropriation of wealth belonging to others be not regarded as righteous, how, O monarch, will kings practise virtue on this earth?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोहदिंदले देवतॆगळु दिवियल्लि ऎल्ल स्थानगळन्नू पडॆदिद्दारॆ. इदन्ने देवतॆगळु लोकव्यवस्थॆयन्नागि माडिरुत्तारॆ. शाश्वत वेदगळू इवन्ने हेळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोहाद् देवैरवाप्तानि दिवि स्थानानि सर्वशः।  
@@ -783,6 +921,11 @@ If the appropriation of wealth belonging to others be not regarded as righteous,
 Learned men have, in the Vedas, laid down this conclusion. The learned have laid it down that kings should live, reciting every day the three Vedas, seeking to acquire wealth, and carefully performing sacrifices with the wealth thus acquired. The gods, through internecine quarrels, have obtained footing in heaven.
 
 When, the very gods have won their prosperity through internecine quarrels, what fault can there be in such quarrels? The gods, thou seest, act in this way. The eternal precepts of the Vedas also sanction it. To learn, teach, sacrifice, and assist at other's sacrifices,--these are our principal duties. The wealth that kings take from others becomes the means of their prosperity. We never see wealth that has been earned without doing some injury to others. It is even thus that kings conquer this world. Having conquered, they call that wealth theirs, just as sons speak of the wealth of their sires as their own. The royal sages that have gone to heaven have declared this to be the duty of kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनदिंदले ब्राह्मणरु अध्ययनमाडुत्तारॆ. तपस्सन्नाचरिसुत्तारॆ. यज्ञमाडुत्तारॆ मत्तु माडिसुत्तारॆ. इवॆल्लवू मत्तु श्रेयस्सू धनदिंदले दॊरॆयुत्तदॆ. बेरॆयावुदरिंदलू अल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -825,6 +968,13 @@ When, the very gods have won their prosperity through internecine quarrels, what
 Like water flowing on every direction from a swollen ocean, that wealth runs on every direction from the treasuries of kings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नॊब्बनिंद अपहरिसदे संपादिसिरुव किंचित्तु धनवन्नू नावु काणुवुदिल्ल. इदे रीतियल्लि राजरु ई भूमियन्नु जयिसुत्तारॆ.
+
+मक्कळु तंदॆय आस्तियन्नु तम्मदॆंदे हेळिकॊळ्ळुवंतॆ शत्रुविनिंद गॆद्द भूमियन्नू राजरु तम्मदॆंदे हेळिकॊळ्ळुत्तारॆ. ई रीति धर्ममार्गदल्लि नडॆदु राजर्षिगळु स्वर्गगळन्नु गॆद्दिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेव हि राजानो जयन्ति पृथिवीमिमाम्।  
@@ -851,6 +1001,11 @@ Like water flowing on every direction from a swollen ocean, that wealth runs on 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मोडगळ मूलक समुद्रद नीरु हत्तु दिक्कुगळिगू पसरिसुवंतॆ राजकुलदिंद वित्तवु पृथ्वियल्लि पसरिसिकॊळ्ळुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -890,6 +1045,13 @@ Like water flowing on every direction from a swollen ocean, that wealth runs on 
 This earth formerly belonged to king Dilipa, Nahusha, Amvarisha, and Mandhatri. She now belongs to thee! A great sacrifice, therefore, with profuse presents of every kind and requiring a vast heap of the earth's produce, awaits thee. If thou dost not perform that sacrifice, O king, then the sins of this kingdom shall all be thine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई पृथ्वियु हिंदॆ दिलीपनदागित्तु. नृग, नहुष, अंबरीष मत्तु मांधातरद्दागित्तु. अदे भूमियु ईग निन्नन्नु अवलंबिसिदॆ.
+
+राजन्! सर्वदक्षिणॆगळिंद कूडिद द्रव्यमय यज्ञगळन्नु नीनु यजिसदे इद्दरॆ देवतॆगळिगॆसगुव पापवन्नु पडॆदुकॊळ्ळुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसीदियं दिलीपस्य नृगस्य नहुषस्य च ॥ ३३ ॥  
@@ -923,6 +1085,11 @@ This earth formerly belonged to king Dilipa, Nahusha, Amvarisha, and Mandhatri. 
 <details><summary>Ganguli</summary>
 
 Those subjects whose king performs a horse-sacrifice with profuse presents, become all cleansed and sanctified by beholding the ablutions at the end of the sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु दक्षिणॆगळिंद कूडिद अश्वमेधयज्ञवन्नु यजिसिदरॆ अदर अवभृथक्कॆ सेरिद ऎल्लरू पवित्ररागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -964,6 +1131,11 @@ Mahadeva himself, of universal form, in a great sacrifice requiring libations of
 Eternal is this auspicious path. Its fruits are never destroyed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विश्वरूपी महादेवनु सर्वमेधवॆंब महा यज्ञदल्लि सर्वभूतगळन्नू आहुतियन्नागित्तु अत्मार्पणॆयन्नू माडिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वरूपो महादेवः सर्वमेधे महामखे।  
@@ -1001,6 +1173,13 @@ Eternal is this auspicious path. Its fruits are never destroyed.
 This is the great path called Dasaratha. Abandoning it, O king, to what other path wouldst thou betake thyself?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इदॊंदु शाश्वत मार्गवागिरुवुदु. इदु कॊनॆगॊंडिदुदर कुरितु नावु केळे इल्ल. हत्तु रथगळुळ्ळ ई यज्ञगळ महा मार्गवन्नु  बिट्टु कॆट्टदारियल्लि होगबेड!” [^bmr_12_008_8_1]
+
+[^bmr_12_008_8_1]: दाशरथः पंथाः ऎन्नुवुदक्कॆ हत्तु रथगळिरुव यज्ञ ऎंदु व्याख्यानमाडिरुत्तारॆ. ई हत्तु रथगळु – पशु, पत्नि, यजमान, ऋग्यजुस्सामवॆंब मूरु वेदगळु, मत्तु नाल्वरु ऋत्विजरु. दशरथाश्च प्रचरंति यस्मिन् सः दशरथः स एव दाशरथः|| (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शाश्वतोऽयं भूतिपथो नास्यान्तमनुशुश्रुम ।  
@@ -1010,6 +1189,11 @@ This is the great path called Dasaratha. Abandoning it, O king, to what other pa
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यह क्षत्रियोंके लिये कल्याणका सनातन मार्ग है। इसका कभी अन्त नहीं सुना गया है। राजन्! यह वह महान् मार्ग है, जिसपर दस रथ चलते हैं, आप किसी कुत्सित मार्गका आश्रय न लें॥३७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि अर्जुन वाक्य ऎन्नुव ऎंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

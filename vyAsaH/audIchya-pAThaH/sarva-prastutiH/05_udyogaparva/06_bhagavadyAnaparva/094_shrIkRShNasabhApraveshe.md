@@ -14,6 +14,11 @@ title_full = "094 दुर्योधन एवं शकुनिके द�
 
 दुर्योधन एवं शकुनिके द्वारा बुलाये जानेपर भगवान् श्रीकृष्णका रथपर बैठकर प्रस्थान एवं कौरवसभामें प्रवेश और स्वागतके पश्चात् आसनग्रहण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मरुदिन बॆळिग्गॆ कृष्णनु प्रातःविधिगळन्नु पूरैसलु, कुरुसभॆयल्लि ऎल्लरू सेरिरलु, दुर्योधन-शकुनियरु विदुरन मनॆगॆ बंदु कृष्णनन्नु करॆदुकॊंडु होदुदु, सात्यकि-कृतवर्मरु अवनन्नु हिंबालिसिदिदु (1-17). राजबीदियल्लि मुंदुवरॆदु कृष्णनु कुरुसभॆयन्नु प्रवेशिसि अंतरिक्षदल्लि निंतिद्द ऋषिगळन्नु नोडि ऋषिगळिगॆ मॊदलु आसनगळन्नु कॊडुवंतॆ भीष्मनिगॆ सूचिसिदुदु (18-43). ऎल्लरू कुळितुकॊंड नंतर कृष्णनु कुळितुकॊंडिदुदु (44-53).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "094 दुर्योधन एवं शकुनिके द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ आ बुद्धिमतरिब्बर नडुवॆ मातुकथॆयु नडॆयलु मंगळ नक्षत्रसंपन्न रात्रियु कळॆयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -61,6 +71,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'In such conversation between those two distinguished persons, both of whom were endued with great intelligence, that night, lit with bright stars, passed away. Indeed, the night passed away against the wishes of the illustrious Vidura, who had been listening to the varied conversation of Krishna fraught with virtue, profit, and desire, and made up of delightful words and syllables of agreeable import; and also those of Krishna himself, of 'immeasurable prowess, listening to discourses equal in style and character.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मार्थकामयुक्तवाद, विचित्रार्थपदाक्षरगळिंद कूडिद विविध मातुगळन्नु केळुत्तिद्द महात्म विदुरनिगॆ मत्तु अदक्कॆ समनाद मातुगळन्नु केळुत्तिद्द अमित तेजस्वि कृष्णनिगॆ इष्टवागदे इद्दरू आ रात्रियु कळॆदु होयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मार्थकामयुक्ताश्च विचित्रार्थपदाक्षराः ।  
@@ -88,6 +103,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Then, at early dawn a band of choristers and bards gifted with melodious voices, awoke Kesava with sweet sounds of conchs and cymbals.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग स्वरसंपन्नराद बहुमंदि सूतमागधरु शंखदुंदुभिगळ निर्घोषगळिंद केशवनन्नु ऎच्चरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु स्वरसम्पन्ना बहवः सूतमागधाः।  
@@ -113,6 +133,11 @@ Then, at early dawn a band of choristers and bards gifted with melodious voices,
 And rising from bed, Janardana of Dasarha's race, that bull amongst all the Sattwatas, went through all the customary acts of the morning. And having cleansed himself by a bath, recited the sacred Mantras and poured libations of clarified butter on the sacrificial fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग दाशार्ह, सर्वसात्वतर ऋषभ, जनार्दननु ऎद्दु प्रातःकार्यदल्लि अवश्यकवादुदॆल्लवन्नू माडि मुगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत उत्थाय दाशार्ह ऋषभः सर्वसात्वताम्।  
@@ -136,6 +161,11 @@ And rising from bed, Janardana of Dasarha's race, that bull amongst all the Satt
 <details><summary>Ganguli</summary>
 
 Madhava decked his person and began to worship the rising sun.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु समलंकृतनागि उदककार्यगळन्नु पूरैसि, जपिसि, अग्नियल्लि आहुतियन्नित्तु आदित्यनन्नु उपासिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -170,6 +200,15 @@ Madhava decked his person and began to worship the rising sun.
 <details><summary>Ganguli</summary>
 
 And while the unvanquished Krishna of Dasarha's race was still engaged in his morning devotions, Duryodhana and Suvala's son Sakuni came to him and said, 'Dhritarashtra is seated in his court, with all the Kurus headed by Bhishma and with all the kings of the earth. They are all soliciting thy presence, O Govinda, like the celestials in heaven desiring the presence of Sakra himself,--thus addressed, Govinda greeted them both with sweet and courteous enquiries.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अपराजित दाशार्ह कृष्णनु संध्यावंदनॆयल्लि निरतनागिरलु दुर्योधन मत्तु सौबल शकुनियरु बंदु भेटिमाडिदरु.
+
+अवरु धृतराष्ट्र, भीष्मप्रमुख कुरुगळु मत्तु ऎल्ल पार्थिवरू राजरू सभॆगॆ बंदिरुवुदन्नु कृष्णनिगॆ वरदिमाडिदरु.
+
+“गोविंद! दिवियल्लि अमररु शक्रनन्नु हेगो हागॆ निन्न बरवन्नु कायुत्तिद्दारॆ” ऎन्नलु गोविंदनु अवरन्नु सामदिंद परम प्रीतियिंद अभिनंदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -216,6 +255,13 @@ And while the unvanquished Krishna of Dasarha's race was still engaged in his mo
 <details><summary>Ganguli</summary>
 
 And when the sun had risen a little higher, Janardana, that chastiser of foes, summoning a number of Brahmanas, made them presents of gold and robes and kine and steeds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदित्यनु स्वल्प मेलॆ बरलु परंतप जनार्दननु ब्राह्मणरिगॆ हिरण्य, वस्त्रगळु, मत्तु गोवुगळन्नु दानवन्नागित्तनु.
+
+रत्नगळन्नु हंचिद नंतर अपराजित दाशार्हनु निंतुकॊळ्ळलु सारथियु बळिबंदु वंदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -428,6 +474,13 @@ And after he had thus given away much wealth and taken his seat, his driver (Dar
 And understanding that his handsome car adorned with every ornament and producing a rattle, deep as the rumbling of the mighty masses of clouds, was ready, the high-souled Janardana, that delighter of all the Yadavas, walking round the sacred fire and a band of Brahmanas, and putting on the gem known by the name of Kaustubha, and blazing with beauty, surrounded by the Kurus, and well-protected by the Vrishnis, mounted on it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महामनस्वियु महामोडदंतॆ घोषिसुव, सर्वरत्नविभूषितवाद दिव्य रथवन्नु तरलु आज्ञापिसिदनु.
+
+अग्नि मत्तु ब्राह्मणरिगॆ प्रदक्षिणॆ माडि, परम श्रीयिंद बॆळगुत्तिद्द कौस्तुभ मणियन्नु धरिसि, कुरुगळिंद संवृतनागि, वृष्णिगळिंद रक्षितनागि जनार्दन, कृष्ण, शौरि, सर्वयादवनंदननु रथवन्नेरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुपस्थितमाज्ञाय रथं दिव्यं महामनाः।  
@@ -457,6 +510,11 @@ And understanding that his handsome car adorned with every ornament and producin
 And Vidura, conversant with all the precepts of religion, followed on his own car that scion of Dasarha's race, that foremost of all living creatures, that first of all persons gifted with intelligence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वधर्मविदु विदुरनु रथवन्नेरि सर्वप्राणभृतरल्लि श्रेष्ठनाद, सर्वधर्मभृतरल्लि श्रेष्ठनाद दाशार्हनन्नु हिंबालिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्वारुरोह दाशार्हं विदुरः सर्वधर्मवित्।  
@@ -480,6 +538,11 @@ And Vidura, conversant with all the precepts of religion, followed on his own ca
 <details><summary>Ganguli</summary>
 
 And Duryodhana and Suvala's son Sakuni also, on one car followed Krishna, that chastiser of foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग दुर्योधन मत्तु सौबल शकुनियरू कूड ऎरडनॆय रथदल्लि परंतपनन्नु हिंबालिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -509,6 +572,11 @@ And Satyaki and Kritavarman and the other mighty car-warriors of the Vrishni rac
 And Kesava, endued with great intelligence, and beaming with beauty, soon came upon a broad street that had previously been swept and watered, and that was fit to be used by the highest of kings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृष्णिगळ महारथराद सात्यकि-कृतवर्मरु रथ, कुदुरॆ आनॆगळॊंदिगॆ कृष्णन हिंदॆ हिंबालिसि होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सात्यकिः कृतवर्मा च वृष्णीनां चापरे रथाः।  
@@ -535,6 +603,11 @@ And Kesava, endued with great intelligence, and beaming with beauty, soon came u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तम कुदुरॆगळन्नु कट्टिद, बंगारदिंद माडल्पट्ट अवर रथगळु होगुत्तिरुवाग अवुगळिगॆ कट्टिद्द बण्णद सुंदर गंटॆगळु बडिदु घोषिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां हेमपरिष्कारैर्युक्ताः परमवाजिभिः ।  
@@ -559,6 +632,11 @@ And Kesava, endued with great intelligence, and beaming with beauty, soon came u
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वल्पवे समयदल्लि धीमान् कृष्णनु श्रीयिंद बॆळगुत्ता, गुडिसि, नीरुसिंपडिसि सिद्धपडिसिद, राजर्षिगळु नडॆद महापथद मेलॆ बंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -596,6 +674,11 @@ And Kesava, endued with great intelligence, and beaming with beauty, soon came u
 And when that scion of Dasarha's race set out, cymbals began to play, and conchs began to be blown, and other instruments also to pour forth their music. And great number of youthful heroes, foremost in the world for heroism, and possessed of lion-like prowess, proceeded, surrounding Sauri's car.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दाशार्हनु मुंदुवरॆयुत्तिरलु शंखगळन्नु ऊदिदरु, भेरिगळन्नु बडिदरु मत्तु अन्य वाद्यगळन्नु नुडिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रयाते दाशार्हे प्रावाद्यन्तैकपुष्कराः।  
@@ -621,6 +704,11 @@ And when that scion of Dasarha's race set out, cymbals began to play, and conchs
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+होगुत्तिरुव शौरिय रथवन्नु सर्वलोक प्रवीर, सिंहविक्रमि, परंतप युवकरु सुत्तुवरॆदिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रवीराः सर्वलोकस्य युवानः सिंहविक्रमाः।  
@@ -644,6 +732,11 @@ And when that scion of Dasarha's race set out, cymbals began to play, and conchs
 <details><summary>Ganguli</summary>
 
 And many thousands of soldiers, attired in a variegated dresses, bearing swords and lances and axes, marched in advance of Kesava.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विचित्र मत्तु अद्भुतवस्त्रगळन्नु धरिसिद, खड्ग-प्रास मॊदलाद आयुधगळन्नु हिडिद बहुसहस्र संख्यॆयल्लि इन्नू इतररु कृष्णन मुंदॆ नडॆदिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -671,6 +764,11 @@ And many thousands of soldiers, attired in a variegated dresses, bearing swords 
 And there were full five hundred elephants, and cars by thousands, that followed that unvanquished hero of Dasarha's race while he proceeded.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुंदुवरॆयुत्तिद्द आ अपराजित वीर दाशार्हनन्नु नूरक्कू अधिक आनॆगळु, सहस्रारु श्रेष्ठ कुदुरॆगळु हिंबालिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गजाः पञ्चशतास्तत्र रथाश्चासन् सहस्रशः।  
@@ -696,6 +794,11 @@ And there were full five hundred elephants, and cars by thousands, that followed
 And, O chastiser of foes, all the citizens of the capital, of all ages and both sexes, desirous of beholding Janardana came out into the streets.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनार्दननन्नु नोडलु, वृद्ध-बालक-स्त्रीयरॊंदिगॆ कुरुगळ पुरविडी दारियल्लि बंदु नॆरॆदित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरं कुरूणां संवृत्तं द्रष्टुकामं जनार्दनम्।  
@@ -715,6 +818,11 @@ And, O chastiser of foes, all the citizens of the capital, of all ages and both 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनॆय महडिगळु अनेक संख्यॆय जनरिगॆ आश्रयवन्नित्तु, अवर भारदिंद तूगुत्तिवॆयो ऎंदु तोरुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -739,6 +847,11 @@ And, O chastiser of foes, all the citizens of the capital, of all ages and both 
 <details><summary>Ganguli</summary>
 
 And the terraces and balconies of the houses were so thronged by ladies that the houses were on the point of falling down with the weight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुगळु गौरविसुत्तिरलु, विविध मातुगळन्नु केळुत्ता, यथार्हवागि प्रतिगौरविसुत्ता, ऎल्लॆडॆ नोडुत्ता, अवनु मॆल्लगॆ प्रयाणिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -768,6 +881,11 @@ And worshipped by the Kurus, and listening to various sweet speeches, and return
 And, thereupon, that whole assembly of kings, of immeasurable prowess, trembled with delight at the expectation of soon setting their eyes on Krishna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग सभॆयन्नु समीपिसलु केशवन अनुयायिगळु शंख-वेणुगळ निर्घोषदिंद ऎल्ल दिक्कुगळन्नू मॊळगिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सभां समासाद्य केशवस्यानुयायिनः।  
@@ -791,6 +909,11 @@ And, thereupon, that whole assembly of kings, of immeasurable prowess, trembled 
 <details><summary>Ganguli</summary>
 
 And hearing the rattle of his car, that rumbled like the deep roll of rain-charged clouds, the monarchs understood Krishna to be near, and the hair of their bodies stood erect with delight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णन आगमनवन्नु कायुत्तिद्द आ ऎल्ल अमिततेजस्वि राजर सभॆयु हर्षदिंद नडुगितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -820,6 +943,15 @@ And hearing the rattle of his car, that rumbled like the deep roll of rain-charg
 <details><summary>Ganguli</summary>
 
 And having reached the gate of the court, Sauri, that bull among the Satwatas, alighting from his car, that resembled the summit of Kailasa, entered the court which looked like a mass of newly-risen clouds, and blazed forth with beauty, and resembled the very abode of the great Indra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मोडदंतॆ मॊळगुत्तिद्द अवन रथनिर्घोषवन्नु केळि, कृष्णनु बंदनॆंदु, नराधिपरु परम हर्षितरादरु.
+
+सर्वसात्वतर वृषभ शौरियु कैलासशिखरोपम रथदिंदिळिदु सभाद्वारवन्नु तलुपिदनु.
+
+आग अवनु पर्वतदंतॆ अथवा बृहत् मोडदंतॆ तोरुत्तिद्द, तेजस्सिनिंद उरियुत्तिदॆयो ऎंदु तोरुत्तिद्द, इंद्रन सदनदंतिद्द आ सभॆयन्नु प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -861,6 +993,11 @@ And having reached the gate of the court, Sauri, that bull among the Satwatas, a
 And that illustrious hero entered the court, arm-in-arm with Vidura and Satyaki on either side, and overshadowing with his own the splendour of all the Kurus, like the sun overshadowing the radiance of lesser lights in the firmament.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! महायश विदुर-सात्यकियर कैहिडिदु अवनु सूर्यनु नक्षत्रगळन्नु मीरि मिरुगि अवर तेजस्सन्नु मुसुकुवंतॆ तन्न श्रीयिंद कुरुगळन्नु मुसुकिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाणौ गृहीत्वा विदुरं सात्यकिं च महायशाः।  
@@ -892,6 +1029,11 @@ And that illustrious hero entered the court, arm-in-arm with Vidura and Satyaki 
 And before Vasudeva sat Karna and Duryodhana, while behind him were seated the Vrishnis with Kritavarman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवन मुंदॆ कर्ण-दुर्योधनरिब्बरू, कृष्णन हिंदॆ कृतवर्म वृष्णिगळु इद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्रतो वासुदेवस्य कर्णदुर्योधनावुभौ ।  
@@ -915,6 +1057,11 @@ And before Vasudeva sat Karna and Duryodhana, while behind him were seated the V
 <details><summary>Ganguli</summary>
 
 And Bhishma and Drona, and others with Dhritarashtra were on the point of rising up from their seats for honouring Janardana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रने मॊदलागि भीष्म-द्रोणादिगळु ऎल्लरू आसनगळिंद मेलॆद्दु जनार्दननन्नु गौरविसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -942,6 +1089,11 @@ And Bhishma and Drona, and others with Dhritarashtra were on the point of rising
 Indeed, as soon as he, of Dasarha's race, came, the illustrious blind monarch, Drona and Bhishma, all rose up from their seats.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दाशार्हनु आगमिसुत्तले प्रज्ञाचक्षुवु महामनस्क, महायश भीष्म-द्रोणादिगळॊडनॆ थट्टने मेलॆद्दु निंतनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्यागच्छति दाशार्हे प्रज्ञाचक्षुर्नरेश्वरः ।  
@@ -967,6 +1119,11 @@ Indeed, as soon as he, of Dasarha's race, came, the illustrious blind monarch, D
 And when that mighty ruler of men, king Dhritarashtra, rose up from his seat, those kings by thousands around him all rose up also.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज जनेश्वर धृतराष्ट्रनु ऎद्दु निल्ललु अल्लि सेरिद्द सहस्रारु राजरुगळू मेलॆद्दु निंतरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तिष्ठति महाराजे धृतराष्ट्रे जनेश्वरे।  
@@ -986,6 +1143,11 @@ And when that mighty ruler of men, king Dhritarashtra, rose up from his seat, th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रन शासनदंतॆ कृष्णनिगागि अल्लि सर्वतोभद्रवाद, बंगारदिंद परिष्करिसल्पट्ट आसनवन्नु कल्पिसलागित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1010,6 +1172,11 @@ And when that mighty ruler of men, king Dhritarashtra, rose up from his seat, th
 <details><summary>Ganguli</summary>
 
 And at Dhritarashtra's command, a seat beautiful all over, and adorned with gold, had been kept there for Krishna, And after taking his seat, Madhava smilingly greeted the king, and Bhishma, and Drona, and all other rulers, each according to his age.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग धर्मात्म माधवनु मुगुळ्नक्कु राजनन्नु, भीष्म-द्रोणरन्नु, इतर राजरन्नू वयस्सिगॆ तक्कंतॆ मातनाडिसिदनु. सभॆगॆ बंदिद्द केशव जनार्दननन्नु ऎल्ल कुरुगळू, राज पार्थिवरू अर्चिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1065,6 +1232,13 @@ And all the kings of the earth, and all the Kurus also, beholding Kesava arrived
 And as that chastiser of foes, that vanquisher of hostile cities, that hero of Dasarha's race, was seated there, he beheld the Rishis whom he had seen while proceeding to Hastinapur, staying in the firmament. And beholding those Rishis with Narada at their head, he of Dasarha's race, slowly addressed Bhishma the son of Santanu, saying, 'O king, the Rishis have come to see this earthly conclave of ours. Invite them with offer of seats and abundant courtesy, for if they are not seated, no one here is capable of taking his seat. Let proper worship, therefore, be speedily offered unto these Rishis with souls under proper control. And beholding the Rishis then at the gate of the palace, Santanu's son quickly ordered the servants to bring seats for them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि राजर मध्यॆ निंतु परपुरंजय परंतप दाशार्हनु अंतरिक्षदल्लि निंतिद्द ऋषिगळन्नु नोडिदनु.
+
+नारदप्रमुख आ ऋषिगळन्नु नोडि दाशार्हनु शांतनव भीष्मनिगॆ मॆल्लने हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तिष्ठन् स दाशार्हो राजमध्ये परंतपः।  
@@ -1087,6 +1261,13 @@ And as that chastiser of foes, that vanquisher of hostile cities, that hero of D
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नृप! ई पार्थिवर सभॆयन्नु नोडलु ऋषिगळु आगमिसिद्दारॆ. अवरन्नु स्वागतिसि आसनगळनित्तु सत्करिसबेकु.
+
+अवरु कुळितुकॊळ्ळदे इल्लिरुव यारू कुळितुकॊळ्ळलाररु. आदुदरिंद ई भावितात्म मुनिगळ पूजॆयु शीघ्रवागि नडॆयलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1112,6 +1293,11 @@ And as that chastiser of foes, that vanquisher of hostile cities, that hero of D
 <details><summary>Ganguli</summary>
 
 And soon enough they brought large and beautiful seats embroidered with gold and set with gems.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सभाद्वारदल्लि निंतिद्द ऋषिगळन्नु नोडि शांतनवनु अवरिगॆ बेग आसनगळन्नु तरुवंतॆ सेवकरिगॆ आज्ञापिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1146,6 +1332,11 @@ And soon enough they brought large and beautiful seats embroidered with gold and
 And after the Rishis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कूडलॆ मणिकांचनगळिंद अलंकरिसल्पट्ट, हेरळवाद दॊड्ड दॊड्ड आसनगळन्नु तरलायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसनान्यथ मृष्टानि महान्ति विपुलानि च ॥ ४५ ॥  
@@ -1175,6 +1366,11 @@ And after the Rishis.
 <details><summary>Ganguli</summary>
 
 O Bharata, had taken their seats and accepted the Arghyas offered to them, Krishna took his seat, so also all the kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु अल्लि कुळितुकॊंडु अर्घ्यगळन्नु स्वीकरिसिद नंतर कृष्ण मत्तु राजरु आसनगळन्नु ग्रहिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1208,6 +1404,11 @@ O Bharata, had taken their seats and accepted the Arghyas offered to them, Krish
 And Dussasana gave an excellent seat to Satyaki, while Vivingsati gave another golden one to Kritavarman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुःशासननु सात्यकिगॆ उत्तम आसनवन्नु नीडिदनु. विविंशतियु कृतवर्मनिगॆ कांचन पीठवन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनः सात्यकये ददावासनमुत्तमम् ॥ ४७ ॥  
@@ -1237,6 +1438,11 @@ And Dussasana gave an excellent seat to Satyaki, while Vivingsati gave another g
 <details><summary>Ganguli</summary>
 
 And not far from where Krishna sat, that illustrious and wrathful pair, Karna and Duryodhana, sat together on the same seat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णन पक्कदल्लिये ऒंदे पीठदल्लि महात्म, दुष्ट कर्ण-दुर्योधनरिब्बरु ऒट्टिगे कुळितुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1270,6 +1476,11 @@ And not far from where Krishna sat, that illustrious and wrathful pair, Karna an
 And Sakuni, the king of Gandhara, surrounded by the chiefs of his country, sat there, O king, with his son beside him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! गांधारराज शकुनियु गांधाररिंद रक्षितनागि पुत्रनॊंदिगॆ अल्लि आसनदल्लि कुळितिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गान्धारराजः शकुनिर्गान्धारैरभिरक्षितः ॥ ४९ ॥  
@@ -1299,6 +1510,11 @@ And Sakuni, the king of Gandhara, surrounded by the chiefs of his country, sat t
 <details><summary>Ganguli</summary>
 
 And the high-souled Vidura sat on a begemmed seat covered with a white deer-skin that almost touched Krishna's seat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महामति विदुरनु बिळिय जिनवस्त्रवन्नु हॊदिसिद्द, शौरिय पीठक्कॆ तागिकॊंडिद्द मणिपीठदल्लि कुळितुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1332,6 +1548,11 @@ And the high-souled Vidura sat on a begemmed seat covered with a white deer-skin
 And all the kings in the assembly, although they gazed at Janardana of Dasarha's race for a long while, were not, however, gratified with their gaze, like drinkers of the Amrita, that are never satiated with quaffing measure after measure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिद्द सर्व राज पार्थिवरू तुंबा हॊत्तु दाशार्हनन्नु नोडुत्तिद्दरू अमृतवन्नु ऎष्टु कुडिदरू तृप्तरागदवरंतॆ जनार्दनन्नु नोडि तृप्तरागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिरस्य दृष्ट्वा दाशार्हं राजानः सर्व एव ते ॥ ५१ ॥  
@@ -1361,6 +1582,11 @@ And all the kings in the assembly, although they gazed at Janardana of Dasarha's
 <details><summary>Ganguli</summary>
 
 And Janardana attired in yellow robes having the complexion of the Atasi flower, sat in the midst of that assembly like a sapphire mounted on gold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अतसीपुष्पसंकाश, पीतांबरवन्नुट्टिद्द जनार्दननु बंगारदल्लि हुदुगिद्द मणियंतॆ आ सभामध्यदल्लि हॊळॆयुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1394,6 +1620,11 @@ And Janardana attired in yellow robes having the complexion of the Atasi flower,
 And after Govinda had taken his seat, a perfect silence ensued, for none present there spoke a single word.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोविंदनु कुळितुकॊंड नंतर ऎल्लरू सुम्मनादरु. अल्लिद्द याव पुरुषनू एनन्नू हेळलिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तूष्णीं सर्वमासीद् गोविन्दगतमानसम् ।  
@@ -1403,6 +1634,11 @@ And after Govinda had taken his seat, a perfect silence ensued, for none present
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उस समय वहाँ सबका मन भगवान् गोविन्दमें ही लगा हुआ था। अतः सभी चुपचाप बैठे थे। कोई मनुष्य कहीं कुछ भी बोल नहीं रहा था॥५४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि श्रीकृष्णसभाप्रवेश ऎन्नुव तॊंभत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

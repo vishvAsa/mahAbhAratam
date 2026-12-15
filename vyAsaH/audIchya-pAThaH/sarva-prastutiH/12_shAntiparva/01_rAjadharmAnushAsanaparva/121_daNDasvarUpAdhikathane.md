@@ -14,6 +14,11 @@ title_full = "121 दण्डके स्वरूप, नाम, लक्ष
 
 दण्डके स्वरूप, नाम, लक्षण, प्रभाव और प्रयोगका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राजदंडद स्वरूप, नाम, लक्षण, स्वभाव मत्तु प्रयोगगळ विवरणॆ (1-57).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "121 दण्डके स्वरूप, नाम, लक्ष
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'O grandsire, thou hast now finished thy discourse upon the duties of kings. From what thou hast said it seems that Chastisement occupies a high position and is the lord of everything for everything depends upon Chastisement.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! ई सनातन राजधर्मवन्नु नीनु हेळिद्दीयॆ. महादंडवे ईश्वर स्वरूपवागिदॆ. दंडदल्लिये ऎल्लवू प्रतिष्ठितवागिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _युधिष्ठिरने पूछा—_ पितामह! आप�
 <details><summary>Ganguli</summary>
 
 It seems, O puissant one, that Chastisement, which is possessed of great energy and which is present everywhere, is the foremost of all beings among either gods and Rishis and high-souled Pitris and Yakshas and Rakshasas and Pisachas and Sadhyas, or living beings in this world including beasts and birds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! देवतॆगळिगू, ऋषिगळिगू, पितृगळिगू, मनुष्यरिगू, यक्ष-राक्षसरिगू, पिशाचरिगू, साध्यरिगू, तिर्यग्योनिगळल्लि हुट्टिरुव समस्त पशु-पक्षिगळिगू सर्वव्यापियाद मत्तु महा तेजस्सिनिंद कूडिरुव दंडवे श्रेयस्सिगॆ साधनाभूतवागिरुवुदॆंदु नीनु हेळिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -89,6 +104,11 @@ It seems, O puissant one, that Chastisement, which is possessed of great energy 
 Thou hast said that the entire universe, mobile and immobile, including gods, Asuras, and men, may be seen to depend upon Chastisement. I now desire, O bull of Bharata's race, to know truly who Chastisement is. Of what kind is he?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुरासुरमनुष्यरिंद कूडिरुव ई लोकदल्लिरुव चराचरगळॆल्लवू दंडद मेलॆ प्रतिष्ठितवागिदॆ ऎंदु नीनु हेळिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवमुक्तं भवता दण्डे वै सचराचरम्।  
@@ -115,6 +135,11 @@ Thou hast said that the entire universe, mobile and immobile, including gods, As
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! दंड ऎंदरॆ एनु? अदु हेगिरुत्तदॆ? अदु हेगॆ काणुत्तदॆ मत्तु अदु यारन्नु आश्रयिसिदॆ? इदन्नु तत्त्वतः तिळिदुकॊळ्ळलु बयसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -148,6 +173,13 @@ Thou hast said that the entire universe, mobile and immobile, including gods, As
 What is his form?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदर मूलवु यावुदु? अदु हेगॆ हुट्टिकॊंडितु? अदर आकारवु हेगिरुत्तदॆ? प्रजॆगळ हितात्मकवाद आ दंडवु हेगॆ सदा जागरूकवागिरुत्तदॆ? [^bmr_12_121_121_1]
+
+[^bmr_12_121_121_1]: कथं मूर्तिः कथं प्रभो। (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जागर्ति च कथं दण्डः प्रजास्ववहितात्मकः।  
@@ -167,6 +199,13 @@ What is his form?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎच्चरदिंदिद्दु पूर्वापर जगत्तन्नू अदु हेगॆ परिपालिसुत्तदॆ? हिंदॆ इदु याव हॆसरिनिंद तिळियल्पट्टित्तु? बेरॆ यावुदन्नु दंड ऎंदु करॆयुत्तारॆ? दंडद आधारवु यावुदु? इदर गतियेनॆंदु हेळुत्तारॆ?” [^bmr_12_121_121_2]
+
+[^bmr_12_121_121_2]: को वरो दंड संज्ञितः। (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +237,11 @@ What is his form?
 What is his disposition?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “कौरव्य! दंडवॆंदरॆ एनु मत्तु दंडवु हेगॆ व्यवहरिसुत्तदॆ ऎन्नुवुदन्नु केळु. सर्ववू यावुदन्नु आश्रयिसिरुववो अदन्ने श्रेष्ठ दंड ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु कौरव्य यो दण्डो व्यवहारो यथा च सः।  
@@ -218,6 +262,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! दण�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! व्यवहार ऎन्नुवुदु धर्मद इन्नॊंदु हॆसरु. जागरूकनागिरुव मनुष्यन धर्मक्कॆ स्वल्पवू लोपवुंटागदे इरलु दंडद अवश्यकतॆयिदॆ. आदुदरिंद दंडवु धर्म व्यवहारद व्यवहारत्ववागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +308,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! दण�
 Of what is he made?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हिंदॆ मनुवु इदन्ने संपूर्णवागि हेळिद्दनु. “प्रियरन्नू अप्रियरन्नू समनागि काणुत्ता पक्षपातविल्लदे दंडनीतियन्नु चॆन्नागि प्रयोगिसुत्ता प्रजॆगळ रक्षणॆयन्नु माडुवुदे श्रेष्ठवाद राजधर्म”.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि चैतत् पुरा राजन् मनुना प्रोक्तमादितः ॥ १० ॥  
@@ -296,6 +350,13 @@ Of what is he made?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई मातन्नु ईगागले हिंदॆ मनुवु हेळिद्दनु. ई मातन्नु ब्रह्मनु वसिष्ठनु हुट्टिदागलू हेळिद्दनु.
+
+हिंदिन मातुगळन्नु तिळिदवरु इदन्नु प्राग्वचन ऎंदु हेळुत्तारॆ. धर्मद प्रतिपादनॆयागिरुवुदरिंद इदन्नु व्यवहार ऎंदे करॆयुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +400,11 @@ Of what is he made?
 Whence is his origin?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चॆन्नागि प्रयोगिसिद्दे आदरॆ दंडदिंद धर्म-अर्थ-कामगळॆंब त्रिवर्गगळू सततवागि सिद्धिसुत्तवॆ. एकॆंदरॆ दंडवु ऒंदु परम देवतॆ. अग्निय तेजस्सिगॆ समानवाद तेजोरूपदिंद दंडवु प्रकटवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दण्डे त्रिवर्गः सततं सुप्रणीते प्रवर्तते।  
@@ -367,6 +433,11 @@ Whence is his origin?
 <details><summary>Ganguli</summary>
 
 What are his features? What is his splendour? How does he remain wakeful among living creatures so heedfully?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दंडपुरुषनु नीलकमलदंतॆ श्यामलवर्णदवनु. अवनिगॆ नाल्कु कोरॆदाडॆगळू नाल्कु भुजगळू इवॆ. ऎंटु कालुगळू अनेक कण्णुगळू इवॆ. तीक्ष्णवाद किविगळिवॆ. शरीरद रोमगळु ऊर्ध्वमुखवागिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -408,6 +479,11 @@ What are his features? What is his splendour? How does he remain wakeful among l
 Who is he that remains eternally wakeful, protecting this universe?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जटॆयन्नु धरिसिरुव अवनिगॆ ऎरडु नालिगॆगळिवॆ. मुखवु कॆंपागिदॆ. मृगराज सिंहद चर्मवन्नु हॊदॆदुकॊंडिद्दानॆ. दुर्दर्ष दंडनु हीगॆ नित्यवू भयंकर उग्ररूपवन्ने धरिसिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जटी द्विजिह्वस्ताम्रास्यो मृगराजतनुच्छदः ।  
@@ -443,6 +519,11 @@ Who is he that remains eternally wakeful, protecting this universe?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+खड्ग, धनुस्सु, गदॆ, शक्ति, त्रिशूल, मुद्गर, शर, मुसल, परशु, चक्र, प्रास, दंड, ऋष्टि, तोमर - ई ऎल्ल प्रहारयुक्त अस्त्र-शस्त्रगळल्लि मूर्तिमत्तागि सर्वात्म दंडनु लोकदल्लि संचरिसुत्तिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असिर्धनुर्गदा शक्तिस्त्रिशूलं मुद्गरः शरः।  
@@ -468,6 +549,11 @@ Who is he that remains eternally wakeful, protecting this universe?
 <details><summary>Ganguli</summary>
 
 Who is he that is known to be the foremost of all things?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अपराधिगळन्नु भेदिसुत्ता, तुंडरिसुत्ता, पीडिसुत्ता, कत्तरिसुत्ता, सीळुत्ता, अप्पळिसुत्ता, संहरिसुत्ता, मत्तु ओडिसुत्ता दंडवु सर्वत्र संचरिसुत्तिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -503,6 +589,15 @@ Who, indeed, is that high personage called Chastisement? What is that upon which
 His face has the hue of copper, and he is clad in a lion's skin. That irresistible deity assumes such a fierce shape. Assuming again the form of the sword, the bow, the mace, the dart, the trident, the mallet, the arrow, the thick and short club, the battle-axe, the discus, the noose, the heavy bludgeon, the rapier, the lance, and in fact of every kind of weapon that exists on earth. Chastisement moves in the world. Indeed, Chastisement moves on earth, piercing and cutting and afflicting and lopping off and dividing and striking and slaying and rushing against its victims. These, O Yudhishthira, are some of the names which Chastisement bears, viz., Sword, Sabre, Righteousness, Fury, the Irresistible, the Parent of prosperity, Victory, Punisher, Checker, the Eternal, the Scriptures, Brahmana, Mantra, Avenger, the Foremost of first Legislators, Judge, the Undecaying, God, the individual whose course is irresistible, the Ever-agoing, the First. born, the individual without affections, the Soul of Rudra, the eldest Manu and the great Benefactor Chastisement is the holy Vishnu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! असि, विशसन, धर्म, तीक्ष्णवर्त्मा, दुरासद, श्रीगर्भ, विजय, शास्ता, व्यवहार, प्रजागर, शास्त्र, ब्राह्मण, मंत्र, शास्ता, प्राग्वचन, धर्मपाल, अक्षर, देव, सत्यग, नित्यग, ग्रह, असंग, रुद्रतनय, मनुज्येष्ठ, शिवंकर – ई नामगळिंद दंडनु कीर्तितनागिद्दानॆ. [^bmr_12_121_121_3] [^bmr_12_121_121_4]
+
+[^bmr_12_121_121_3]: तीक्ष्णवर्मा दुराधरः। (भारत दर्शन).
+
+[^bmr_12_121_121_4]: प्राग्वदतां वरः। (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असिर्विशसनो धर्मस्तीक्ष्णवर्मा दुराधरः ।  
@@ -530,6 +625,13 @@ His face has the hue of copper, and he is clad in a lion's skin. That irresistib
 <details><summary>Ganguli</summary>
 
 He is the puissant Narayana. And because he always assumes a terrible form, therefore he is called Mahapurusha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दंडवु भगवान् विष्णु, यज्ञ मत्तु प्रभु नारायण. अवनन्नु शाश्वतरूप, महातेजस्वी, महापुरुष ऎंदू करॆयुत्तारॆ. [^bmr_12_121_121_5]
+
+[^bmr_12_121_121_5]: भगवान्विष्णुर्दंडो नारायणः प्रभुः। (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -560,6 +662,11 @@ He is the puissant Narayana. And because he always assumes a terrible form, ther
 <details><summary>Ganguli</summary>
 
 His wife Morality is also known by the names of Brahmana's Daughter, Lakshmi, Vriti, Saraswati, and Mother of the universe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये दंडनीतियु ब्रह्मकन्यॆयॆंदू, लक्ष्मी, नीति, सरस्वति, जगद्धात्रियॆंदू करॆयुत्तारॆ. हीगॆ दंडक्कॆ अनेक रूपगळिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -602,6 +709,11 @@ His wife Morality is also known by the names of Brahmana's Daughter, Lakshmi, Vr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! अर्थ-अनर्थ, सुख-दुःख, धर्म-अधर्म, बल-अबल, दौर्भाग्य-सौभाग्य, पुण्य-पाप, गुण-अवगुण, काम-अकाम, ऋतु-मास, दिन-रात्रि, क्षण, प्रमाद-अप्रमाद, हर्ष-क्रोध, शम-दम, दैव-पुरुषकार, बंध-मोक्ष, भय-अभय, हिंसॆ-अहिंसॆ, तपस्सु-यज्ञ, संयम, विष-अविष, आदि-अंत-मध्य, कार्यविस्तार, मद, असावधानतॆ, दर्प, दंभ, धैर्य, नीति-अनीति, शक्ति-अशक्ति, मान, स्तब्धतॆ, व्यय-अव्यय, विनय, दान, काल-अकाल, सत्य-असत्य, ज्ञान, श्रद्धॆ-अश्रद्धॆ, अकर्मण्यतॆ-उद्योग, लाभ-हानि, जय-पराजय, तीक्ष्णतॆ-मृदुत्व, मृत्यु, आगम-अनागम, विरोध-अविरोध, कर्त्यव्य-अकर्तव्य, सबलतॆ-निर्बलतॆ, असूयॆ-अनसूयतॆ, धर्म-अधर्म, लज्जॆ-निर्लज्जॆ, संपत्ति-विपत्ति, स्थान, तेजस्सु, कर्म, पांडित्य, वाक्शक्ति मत्तुत त्त्वबोधॆ- ई  ऎल्लवू दंडद अनेक नामधेयगळू रूपगळू आगिवॆ. हीगॆ दंडक्कॆ विश्वदल्लि बहुरूपगळिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -666,6 +778,13 @@ His wife Morality is also known by the names of Brahmana's Daughter, Lakshmi, Vr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! ई दंडविल्लदिद्दिद्दरॆ परस्पर ध्वंसमाडुत्तिद्दरु. दंडद भयद कारणदिंद मात्र अन्योन्यरन्नु संहरिसुत्तिल्ल. [^bmr_12_121_121_6]
+
+[^bmr_12_121_121_6]: चैव (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न स्याद् यदीह दण्डो वै प्रमथेयुः परस्परम्।  
@@ -685,6 +804,11 @@ His wife Morality is also known by the names of Brahmana's Daughter, Lakshmi, Vr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! दंडदिंद रक्षिसल्पट्ट प्रजॆगळु नित्यवू राजनन्नु वर्धिसुत्तारॆ. आदुदरिंद दंडवे ऎल्लरिगू आश्रयभूतवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -713,6 +837,13 @@ Chastisement thus has many forms.
 Blessings and curse, pleasure and pain, righteousness and unrighteousness, strength and weakness, fortune and misfortune, merit and demerit, virtue and vice, desire and aversion, season and month, night and day, and hour, heedfulness and heedlessness, joy and anger, peace and self-restraint, destiny and exertion, salvation and condemnation, fear and fearlessness, injury and abstention from injury, penances and sacrifice and rigid abstinence, poison and healthy food, the beginning, the middle, and the end, the result of all murderous acts, insolence, insanity, arrogance, pride, patience, policy, impolicy, powerlessness and power, respect, disrespect, decay and stability, humility, charity, fitness of time and unfitness of time, falsehood, wisdom, truth, belief, disbelief, impotence, trade, profit, loss, success, defeat, fierceness, mildness, death, acquisition and non-acquisition, agreement and disagreement, that which should be done and that which should not be done, strength and weakness, malice and goodwill, righteousness and unrighteousness, shame and shamelessness, modesty, prosperity and adversity, energy, acts, learning, eloquence, keenness of Understanding,--all these, O Yudhishthira, are forms of Chastisement in this world. Hence, Chastisement is exceedingly multiform. If Chastisement had not existed, all creatures would have ground one another. Through fear of Chastisement. O Yudhisthira, living creatures do not slay one another.
 
 The subjects, O king, always protected by Chastisement, enhance the might of their ruler. It is for this that Chastisement is regarded as the foremost refuge of all. Chastisement, O king, quickly sets the world on the path of righteousness. Dependent upon truth, righteousness exists in the Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरेश्वर! दंडवे ई लोकवन्नु क्षिप्रवागि सत्यदल्लि[^bmr_12_121_121_7] प्रतिष्ठापिसुत्तदॆ. सत्यदल्लि धर्मवु सुव्यवस्थितवागिदॆ. अंथह धर्मवु ब्राह्मणरल्लि प्रतिष्ठितवागिदॆ.
+
+[^bmr_12_121_121_7]: सत्ययुगदल्लि ऎंदू आगबहुदु. एकॆंदरॆ सत्ययुगदल्लिये धर्मवु सुव्यवस्थितवागि अंदरॆ तन्न नाल्कू कालुगळ मेलॆ निल्लुत्तानॆ. बहुषः सत्ययुगवॆंदरॆ ऎल्ल लोकगळल्लियू (भूः, भुवः, सुवः, मॊदलाद 14 लोकगळल्लियू) दंड अंदरॆ शिक्षॆ (punishment) अंदरॆ न्याय (Justice or Rule of Law) संपूर्णवागि इरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -747,6 +878,11 @@ The subjects, O king, always protected by Chastisement, enhance the might of the
 <details><summary>Ganguli</summary>
 
 Endued with righteousness, foremost of Brahmanas became attached to the Vedas. From the Vedas the sacrifices flow. Sacrifices gratify the deities. The deities, being gratified, commend the denizens of the earth to Indra. For benefiting the denizens of the earth, Indra gives them food (in the form of rain without which crops and vegetation would fail). The life of all creatures depends upon food. From food creatures derive their support and growth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दंडद प्रभावदिंदले द्विजरु धर्मयुक्तरू श्रेष्ठ वेदयुक्तरू आगुत्तारॆ. वेदगळिंद यज्ञगळागुववु मत्तु यज्ञवु देवतॆगळन्नु प्रीतगॊळिसुत्तवॆ. प्रीतराद देवतॆगळु नित्यवू इंद्रनन्नु मळॆसुरिसु ऎंदु हेळुत्तिरुत्तारॆ. शक्रनु ई प्रजॆगळिगॆ अन्नवन्नित्तु अनुग्रहिसुत्तानॆ. सर्वभूतगळ प्राणगळू नित्यवू अन्नवन्ने अवलंबिसिवॆ. आदुदरिंद प्रजॆगळ रक्षणॆगागि सदा दंडवु ऎच्चॆत्तिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -789,6 +925,11 @@ Endued with righteousness, foremost of Brahmanas became attached to the Vedas. F
 Chastisement (in the form of the Kshatriya ruler) remains wakeful amongst them. For serving this object, Chastisement assumes the form of a Kshatriya among men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ प्रयोजनकारियाद दंडवु क्षत्रियत्ववन्नु पडॆदुकॊंडितु. अविनाशियागिरुव कारणदिंद अदु सर्वकालदल्लियू सावधानदिंदिरुत्तदॆ. ऎच्चरदिंदिद्दु प्रजॆगळन्नु रक्षिसुत्तिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवंप्रयोजनश्चैव दण्डः क्षत्रियतां गतः।  
@@ -809,6 +950,13 @@ Chastisement (in the form of the Kshatriya ruler) remains wakeful amongst them. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दंडवु ईश्वर, पुरुष, प्राण, सत्त्व, वित्त, प्रजापति, भूतात्मा, मत्तु जीव ऎंब ई ऎंटु हॆसरुगळिंदलू करॆयल्पडुत्तदॆ. [^bmr_12_121_121_8]
+
+[^bmr_12_121_121_8]: चित्तं (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईश्वरः पुरुषः प्राणः सत्त्वं चित्तं प्रजापतिः।  
@@ -828,6 +976,15 @@ Chastisement (in the form of the Kshatriya ruler) remains wakeful amongst them. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सदा बल, पंचविधात्मक[^bmr_12_121_121_9] न्याय मत्तु ऐश्वर्यवु निश्चितवागिरुववो अवनिगे[^bmr_12_121_121_10] दंडवन्नु कॊडलायितु.
+
+[^bmr_12_121_121_9]: धर्म, व्यवहार, दंड, ईश्वर मत्तु जीव (भारत दर्शन).
+
+[^bmr_12_121_121_10]: राजनिगे .
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -857,6 +1014,15 @@ Chastisement (in the form of the Kshatriya ruler) remains wakeful amongst them. 
 Protecting men, he remains awake, always heedful and never decaying.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! उत्तम कुल, बाहुबल, धन, अमात्यरु मत्तु प्रज्ञॆ इवुगळन्ने बलगळॆंदु[^bmr_12_121_121_12] हेळुत्तारॆ. आहार्य बलवु ऎंटु द्रव्यगळिंद कूडिरुत्तदॆ. [^bmr_12_121_121_11]
+
+[^bmr_12_121_121_12]: बलगळल्लि ऎरडु विध – प्राकृत मत्तु आहार्य. कुल, बल, धन, अमात्यरु मत्तु प्रज्ञॆ इवु प्राकृत बलगळु (भारत दर्शन).
+
+[^bmr_12_121_121_11]: कुलं बहुधनामात्याः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलं बहुधनामात्याः प्रज्ञा प्रोक्ता बलानि तु।  
@@ -880,6 +1046,13 @@ Protecting men, he remains awake, always heedful and never decaying.
 <details><summary>Ganguli</summary>
 
 Chastisement has again these other eight names, viz., God, Man, Life, Power, Heart, the Lord of all creatures, the Soul of all things, and the Living creature.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आनॆगळु, कुदुरॆगळु, रथगळु, कालाळु, नौकॆ, सश्रम शिक्षॆगॆ गुरियागि कॆलसमाडुववरु, देशद प्रजॆगळु, कुरिये मॊदलाद प्राणिगळु – इवु अष्टांग बलगळु[^bmr_12_121_121_13].
+
+[^bmr_12_121_121_13]: आहार्य बलगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -913,6 +1086,11 @@ God gave both affluence and the rod of chastisement to the king who is possessed
 Nobility of blood, ministers of great wealth, knowledge, the different kinds of forces (such as strength of body, energy of mind, etc.), with the eight objects mentioned below, and the other force (viz., that which depends upon a well-filled treasury), should be sought for the king, O Yudhishthira. Those eight objects are elephants, horses, cars, foot soldiers, boats, impressed labourers (for following the camp and doing other work), increase of population, and cattle (such as sheep, etc.). Of the army equipped in mail and with other accoutrements, car-warriors, elephant-warriors, cavalry, Infantry, officers, and surgeons constitute the limbs. Beggars, principal judges, astrologers, performers of propitiatory and Atharvan rites, treasury, allies, grain, and all other requisites, constitute the body, composed of seven attributes and eight limbs, of a kingdom. Chastisement is another powerful limb of a kingdom. Chastisement (in the form of an army) is the author of a kingdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रथिकरु, गजारोहिगळु, अश्वारोहिगळु, पदातिगळिंदॊडगूडिद सुसज्जित सैन्य, मंत्रिगळु, वैद्यरु, भिक्षुकरु, न्यायवादिगळु ज्योतिषिगळु, दैवज्ञरु, कोष, मित्ररु, धान्य, सकलविधद उपकरणगळु, स्वामी-अमात्य-सुहृत्-कोश-राष्ट्र-दुर्ग-सैन्य ई सप्त प्रकृतिगळु, मेलॆ हेळीद अष्टांगयुक्तवाद सेनॆ इवॆल्लवुगळन्नू सेरिसि राज्यद शरीर ऎन्नुत्तारॆ. इवॆल्लवक्कू प्रधान अंगवे दंड. एकॆंदरॆ इवॆल्लवुगळ कारणवू दंडवे आगिरुवुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवाङ्गस्य युक्तस्य रथिनो हस्तियायिनः।  
@@ -942,6 +1120,11 @@ Nobility of blood, ministers of great wealth, knowledge, the different kinds of 
 God himself has, with great care, sent Chastisement for the use of the Kshatriya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईश्वरनु प्रयत्नपूर्वकवागि धर्मरक्षणार्थवगि क्षत्रियन कैयल्लि अवनदे जातिय दंडवन्नु कॊट्टिद्दानॆ. आदुदरिंद दंडवु सनातनवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईश्वरेण प्रयत्नेन कारणात् क्षत्रियस्य च।  
@@ -961,6 +1144,11 @@ God himself has, with great care, sent Chastisement for the use of the Kshatriya
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोकरक्षणॆगागि मत्तु धर्मस्थापनॆगागि ब्रह्मनु तोरिसिकॊट्ट धर्मवे दंड. राजनादवनिगॆ इदक्किंतलू पूज्यवादुदु बेरॊंदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -987,6 +1175,13 @@ God himself has, with great care, sent Chastisement for the use of the Kshatriya
 This eternal universe is impartial Chastisement's self. There is nothing more worthy of respect by kings than Chastisement by which the ways of Righteousness are pointed out.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वामिय मेलिन विश्वासदिंद उत्पन्नवागुव धर्मवु वादि-प्रतिवादिगळ व्यवहारक्किंतलू भिन्नवादुदु. भ्रर्तृप्रत्ययलक्षणवॆंब ई व्यवहारवु संपूर्ण जगत्तिगू हितकरवादुदु[^bmr_12_121_121_14].
+
+[^bmr_12_121_121_14]: वादि-प्रतिवादिगळ नडुवॆ इरुव व्यवहारवु भर्त्युप्रत्ययव्यवहारवु. इदु ऒब्बनल्लिरुव नंबिकॆयिंद निर्णितवागुव व्यवहार. इदु हितकरवादुदु (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भर्तृप्रत्यय उत्पन्नो व्यवहारस्तथापरः ।  
@@ -1006,6 +1201,13 @@ This eternal universe is impartial Chastisement's self. There is nothing more wo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरशर्दूल! वेदवे आत्मवागुळ्ळ व्यवहारवु प्रत्ययव्यवहारवॆंदु हेळल्पट्टिदॆ. “मौल[^bmr_12_121_121_15]” ऎंब शास्त्रोक्तवाद इन्नॊंदु व्यवहारवू इरुवुदु.
+
+[^bmr_12_121_121_15]: कुलाचारक्कॆ संबंधिसिदुदु (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1030,6 +1232,11 @@ This eternal universe is impartial Chastisement's self. There is nothing more wo
 <details><summary>Ganguli</summary>
 
 Brahman himself, for the protection of the world and for establishing the duties of different individuals, sent down (or created) Chastisement.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ हेळिद भर्तृप्रत्ययलक्षणवॆंब दंडवु नम्मंतर नरेंद्ररल्लिये इरुत्तदॆ ऎन्नुवुदन्नु तिळिदुकॊळ्ळबेकु. एकॆंदरॆ दंड मत्तु विश्वास इवॆरडू राजनन्ने अवलंबिसिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1059,6 +1266,11 @@ There is another kind of Vyavahara arising out of the dispute of litigants which
 Principally characterised by a belief in either of the two parties, that Vyavahara is seen to be productive of good. There is another kind of Vyavahara which has the Veda for its soul. It is also said to have the Veda for its cause. There is, O tiger, among kings, a (third) kind of Vyavahara which is connected with family customs but which is consistent with the scriptures. That Vyavahara which has, as above, been said to be characterised by a belief in either of two litigant parties, should be known by us as inhering in the king. It should be also known by the name of Chastisement, as also by the name of Evidence. Although Chastisement is seen to be regulated by Evidence, yet it has been said to have its soul in Vyavahara. That which has been called Vyavahara is really based upon Vedic precepts. That Vyavahara which has been indicated to have the Vedas for its soul is Morality or duty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दंडप्रत्ययवन्नु व्यवहारात्मकवॆंदु हेळलागिदॆ. वेदविषयात्मकवागिरुवुदरिंद अदु व्यवहारवॆंदु हेळल्पट्टिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दण्डः प्रत्ययदृष्टोऽपि व्यवहारात्मकः स्मृतः।  
@@ -1078,6 +1290,13 @@ Principally characterised by a belief in either of the two parties, that Vyavaha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वेदद आत्मदिंद हुट्टिरुवुदे गुणदर्शक धर्मवु. कृतात्मर धर्मदिंदले धर्मप्रत्ययवु उत्पन्नवायितु. [^bmr_12_121_121_16]
+
+[^bmr_12_121_121_16]: उद्दिष्टो (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1104,6 +1323,11 @@ Principally characterised by a belief in either of the two parties, that Vyavaha
 It is also productive of good unto persons believing in duty and morality, men of cleansed souls have spoken of that Vyavahara as they have done of ordinary law. The third kind of Vyavahara is also a preceptor of men, and it has also its roots in the Veda, O Yudhishthira! It upholds the three worlds. It has Truth for its soul and it is productive of prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! ब्रह्मनु उपदेशिसिद प्रजारक्षणॆय व्यवहारवु मूरु लोकगळन्नू धरिसिदॆ. एकॆंदरु अदे सत्यात्मा मत्तु लोकगळन्नु अदु वर्धिसुत्तले इरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यवहारः प्रजागोप्ता ब्रह्मदिष्टो युधिष्ठिर।  
@@ -1127,6 +1351,13 @@ It is also productive of good unto persons believing in duty and morality, men o
 <details><summary>Ganguli</summary>
 
 That which is Chastisement has been seen by us to be eternal Vyavahara. That which has been said to be Vyavahara is verily the Veda.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न प्रकार दंडवॆन्नुवुदु ऒंदु सनातन व्यवहारवागिदॆ. व्यवहारदंतॆ काणुवुदु धर्मवे ऎंदु नानु केळिद्देनॆ. [^bmr_12_121_121_17]
+
+[^bmr_12_121_121_17]: व्यवहारश्च दृष्टो यः स वेद इति निश्चितम्। (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1156,6 +1387,11 @@ That which is the Veda is morality, duty. That which is morality and duty is the
 This last it was which in the beginning had been Grandsire Brahman, that Lord of all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदवे धर्म. धर्मवे सत्पथ, हिंदॆ पितामह प्रजापति ब्रह्मनोर्वने इद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्च वेदः स वै धर्मो यश्च धर्मः स सत्पथः।  
@@ -1179,6 +1415,11 @@ This last it was which in the beginning had been Grandsire Brahman, that Lord of
 <details><summary>Ganguli</summary>
 
 Brahman is the Creator of the entire universe with the gods and Asura and Rakshasas and human beings and snakes, and of every other thing.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवने सुरासुरराक्षरू मनुष्य-उरुगरू इरुव ई ऎल्ल लोकगळन्नू माडिदनु. अवने सर्वभूतगळ सृष्टिकर्त.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1206,6 +1447,11 @@ Brahman is the Creator of the entire universe with the gods and Asura and Raksha
 Hence that Vyavahara which is characterised by a belief in either of two litigant parties has also flowed from him. For this reason He has laid down the following in respect of Vyavahara: Neither mother, nor father, nor brother, nor wife, nor priest, is unpunishable with that king who rules agreeably to his duty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर बर्तृप्रत्ययलक्षणवॆंब नम्म ई व्यवहारवन्नु सृष्टिसि आ व्यवहारद निदर्शनार्थवागि इदन्नु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽन्यो व्यवहारोऽयं भर्तृप्रत्ययलक्षणः ।  
@@ -1231,6 +1477,11 @@ Hence that Vyavahara which is characterised by a belief in either of two litigan
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“राजनादवनु तन्न तंदॆ, तायि, सोदर, भार्यॆ, पुरोहित – इवरल्लि यारे आदरू स्वधर्मनिरतरागि इरदिद्दरॆ अवरन्नू कूड दंडिसबेकु. राजनिगॆ अदंड्यरु ऎन्नुववरु यारू इल्ल.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माता पिता च भ्राता च भार्या चैव पुरोहितः।  
@@ -1240,6 +1491,11 @@ Hence that Vyavahara which is characterised by a belief in either of two litigan
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘माता, पिता, भाई, स्त्री तथा पुरोहित कोई भी क्यों न हो, जो अपने धर्ममें स्थिर नहीं रहता, उसे राजा अवश्य दण्ड दे, राजाके लिये कोई भी अदण्डनीय नहीं है’॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि शांति पर्वदल्लि राजधर्म पर्वदल्लि दंडस्वरूपादिकथन ऎन्नुव नूराइप्पत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -22,6 +22,11 @@ title_full = "180 पुलस्त्य आदि महर्षियों
 
 पुलस्त्य आदि महर्षियोंके समझानेसे पराशरजीके द्वारा राक्षससत्रकी समाप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पराशरनु राक्षसरन्नु नाशपडिसुव राक्षससत्रवन्नु कैगॊंडिदुदु (1-8). ऋषि पुलस्त्यनु आ क्रतुविगॆ बंदु सत्रवन्नु निल्लिसिदुदु, अग्नियन्नु विसर्जिसिदुदु (9-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "180 पुलस्त्य आदि महर्षियों
 <details><summary>Ganguli</summary>
 
 (Chaitraratha Parva continued)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंधर्वनु हेळिदनु: “महात्म वसिष्ठनिंद इदन्नु केळिद आ विप्रर्षियु सर्वलोकवन्नू पराभवगॊळिसुव तन्न कोपवन्नु तडॆहिडिदिट्टुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ _गन्धर्व कहता है—_ अर्जुन! महात�
 "The Gandharva continued, 'The Brahmana sage (Parasara) thus addressed by the illustrious Vasishtha restrained his wrath from destroying the worlds. But the Rishi Parasara endued with great energy--the son of Saktri--the foremost of all persons acquainted with the Vedas--performed a grand Rakshasa sacrifice. And remembering the slaughter of (his father) Saktri, the great Muni began to consume the Rakshasas, young and old, in the sacrifice he performed. And Vasishtha did not restrain him from this slaughter of the Rakshasa, from the determination of not obstructing this second vow (of his grandson). And in that sacrifice the great Muni Parasara sat before three blazing fires, himself like unto a fourth fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महातेजस्वि, सर्ववेदविदरल्लि श्रेष्ठ शाक्तेय पराशर ऋषियु राक्षससत्रवन्नु नडॆसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईजे च स महातेजाः सर्ववेदविदां वरः।  
@@ -92,6 +107,11 @@ _गन्धर्व कहता है—_ अर्जुन! महात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शक्तिय वधॆय नॆनपिनल्लि महामुनियु आ यज्ञदल्लि वृद्ध, बालक राक्षसरन्नु सुट्टुहाकिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वृद्धांश्च बालांश्च राक्षसान् स महामुनिः।  
@@ -111,6 +131,11 @@ _गन्धर्व कहता है—_ अर्जुन! महात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन ऎरडनॆय प्रतिज्ञॆयन्नु भंगगॊळिसबारदॆंदु निश्चयिसि वसिष्ठनू कूड आ राक्षसर वधॆयन्नु निल्लिसलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -142,6 +167,11 @@ _गन्धर्व कहता है—_ अर्जुन! महात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ सत्रदल्लि मूरु पावकगळ जॊतॆ कुळितिद्द आ महामुनियु नाल्कनॆय पावकनो ऎन्नुवंतॆ बॆळगुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयाणां पावकानां च सत्रे तस्मिन् महामुनिः।  
@@ -165,6 +195,11 @@ _गन्धर्व कहता है—_ अर्जुन! महात�
 <details><summary>Ganguli</summary>
 
 And the son of Saktri, like the Sun just emerging from the clouds, illuminated the whole firmament by that stainless sacrifice of his into which large were the libations poured of clarified butter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ शुभ्र यज्ञदल्लि शास्त्रोक्तवागि हाकिद हविस्सुगळिंद बॆंकियु मळॆगालद अंत्यदल्लि आकाशदल्लि सूर्यनु हेगो हागॆ प्रज्वलिसुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -197,6 +232,11 @@ And the son of Saktri, like the Sun just emerging from the clouds, illuminated t
 Then Vasishtha and the other Rishis regarded that Muni blazing with his own energy as if he were the second Sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठरे मॊदलाद ऎल्ल मुनिगळू अवनु तेजस्सिनिंद दिवियल्लि देदीप्यमाननाद ऎरडनॆय भास्करनॆंदु अभिप्रायपट्टरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं वसिष्ठादयः सर्वे मुनयस्तत्र मेनिरे।  
@@ -220,6 +260,11 @@ Then Vasishtha and the other Rishis regarded that Muni blazing with his own ener
 <details><summary>Ganguli</summary>
 
 Then the great Rishi Atri of liberal soul desirous of ending that sacrifice, an achievement highly difficult for others,--came to that place.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अन्यरिंद परम दुर्लभ आ सत्रद बळिगॆ उदार मनस्क अत्रियु बंदु अदन्नु निल्लिसलु प्रयत्निसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -253,6 +298,11 @@ Then the great Rishi Atri of liberal soul desirous of ending that sacrifice, an 
 And there also came, O thou slayer of all foes, Pulastya and Pulaha, and Kratu the performer of many great sacrifices, all influenced by the desire of saving the Rakshasas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमित्रघ्न! अदे रीति राक्षसरु जीवंतविरबेकॆंदु बयसिद पुलस्त्य, पुलह मत्तु क्रतु आ महाक्रतुविगॆ बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा पुलस्त्यः पुलहः क्रतुश्चैव महाक्रतुः।  
@@ -280,6 +330,11 @@ And, O thou bull of the Bharata race, Pulastya then, seeing that many Rakshasas 
 'There is no obstruction, I hope, to this sacrifice of thine, O child!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! पार्थ! आ राक्षसर वधॆय कुरितु अरिंदम पराशरनल्लि पुलस्त्यनु ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुलस्त्यस्तु वधात् तेषां रक्षसां भरतर्षभ।  
@@ -303,6 +358,11 @@ And, O thou bull of the Bharata race, Pulastya then, seeing that many Rakshasas 
 <details><summary>Ganguli</summary>
 
 Takest thou any pleasure, O child, in this slaughter of even all those innocent Rakshasas that know nothing of thy father's death.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“पुत्रक! निन्नन्नु यावुदू तडॆहिडियुवुदिल्लवे? अजानत अदोषण सर्व राक्षसर वधॆगैयुवुदरल्लि निनगॆ यावरीतिय आनंदवु दॊरॆयुत्तदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -364,6 +424,11 @@ It behoveth thee not to destroy any creatures thus. This, O child, is not the oc
 <details><summary>Ganguli</summary>
 
 Therefore, O Parasara, establish thou peace. How hast thou, O Parasara, being so superior, engaged thyself in such a sinful practice?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पराशर! सोमपसत्तम! नन्न कुलद सर्वरन्नू कॊल्लुवुदरिंद नीनु अति दॊड्ड अधर्मवन्नु ऎसगुत्तिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -522,6 +587,11 @@ And, O Parasara, Viswamitra was only a blind instrument in that matter. Both Sak
 And, the other sons also of the great Rishi Vasishtha who were younger than Saktri, are even now enjoying themselves with the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज कल्माषपादनु स्वर्गवन्नु सेरुत्तानॆ. महामुनि वसिष्ठन पुत्ररु शक्ति मत्तु इतर सर्वरू संतोषदिंद सुरर सहित विनोददिंदिद्दारॆ. महामुनि! मगु! इदॆल्लवू मत्तु काडिसुव राक्षसर समुच्छेदवू वसिष्ठनिगॆ तिळिदिद्दुदे आगिदॆ. वसिष्ठ नंदन! नीनु ई क्रतुविन निमित्तनागिद्दीयॆ. ई सत्रवन्नु मुगिसु. निनगॆ मंगळवागलि. निन्निंदले इदु समाप्तियागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये च शक्त्यवराः पुत्रा वसिष्ठस्य महामुने।  
@@ -595,6 +665,11 @@ And, O child, O offspring of Vasishtha's son, thou hast also been, in this sacri
 "The Gandharva continued, 'Thus addressed by Pulastya, as also by the intelligent Vasishtha, that mighty Muni--the son of Saktri then brought that sacrifice to an end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुलस्त्य मत्तु वसिष्ठरिंद इदन्नु केळिद धीमंत शाक्ति पराशरनु आ सत्रवन्नु अल्लिये निल्लिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः पुलस्त्येन वसिष्ठेन च धीमता।  
@@ -620,6 +695,11 @@ _गन्धर्व कहता है—_ अर्जुन! पुलस�
 And the Rishi cast the fire that he had ignited for the purpose of the Rakshasas' sacrifice into the deep woods on the north of the Himavat. And that fire may be seen to this day consuming Rakshasas and trees and stones in all seasons.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व राक्षससत्रक्कागि संभृतगॊंड पावकनन्नु मुनियु हिमवत् पर्वतद उत्तर भागदल्लिरुव महावनदल्लि विसर्जिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वराक्षससत्राय सम्भृतं पावकं तदा।  
@@ -640,6 +720,11 @@ And the Rishi cast the fire that he had ignited for the purpose of the Rakshasas
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राक्षसरन्नु, वृक्षगळन्नु मत्तु शिलॆबंडॆगळन्नु भक्षिसुत्तिरुव आ वह्नियु ईगलू कूड पर्व पर्वगळल्लि काणिसिकॊळ्ळुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तत्राद्यापि रक्षांसि वृक्षानश्मन एव च।  
@@ -649,6 +734,11 @@ And the Rishi cast the fire that he had ignited for the purpose of the Rakshasas
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वह अग्नि आज भी वहाँ सदा प्रत्येक पर्वके अवसरपर राक्षसों, वृक्षों और पत्थरोंको जलाती हुई देखी जाती है॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि चैत्रपर्वदल्लि और्वोपाख्यानदल्लि नूराऎप्पत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

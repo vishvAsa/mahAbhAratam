@@ -14,6 +14,11 @@ title_full = "093 श्रीकृष्णका कौरव-पाण्ड
 
 श्रीकृष्णका कौरव-पाण्डवोंमें संधिस्थापनके प्रयत्नका औचित्य बताना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+आग कृष्णनु विदुरनिगॆ “बांधवरल्लि मिथ्य भेदगळुंटादाग याव मित्रनु अदन्नु हॆच्चिसदे सर्वयत्नदिंद मध्यस्तिकॆ माडुत्तानो अवने निजवाद मित्र ऎंदु तिळिदवरु हेळुत्तारॆ” ऎंदू “पांडवर ऒळितिगॆ कडिमॆमाडदे कुरुगळल्लि शांतियन्नु तंदॆनॆंदादरॆ ननगॆ कुरुगळन्नु मृत्युपाशदिंद बिडुगडॆमाडिद महा अर्थवू, सच्चारित्र्यवू, पुण्यवू नन्नदागुत्तदॆ” ऎंदु योचिसि बंदिद्देनॆ ऎन्नुवुदु (1-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "093 श्रीकृष्णका कौरव-पाण्ड
 <details><summary>Ganguli</summary>
 
 "The holy one said, 'That, indeed, which should be said by a person of great wisdom: that, indeed, which should be said by one possessed of great foresight; that indeed, which should be said by one like thee to a friend like me; that indeed, which is deserving of thee, being consistent with virtue and profit, and truth; that, O Vidura, hath been said by thee, father and mother-like, unto me. That which thou hast told me is certainly true, worthy of approbation and consistent with reason. Listen, however, with attention, O Vidura, to the reason of my coming.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवंतनु हेळिदनु: “महाप्राज्ञनु हेळुवंतिदॆ. दूरदृष्टियिरुववनु हेळिदंतिदॆ. निन्नंथह सुहृदयनु नन्नंथह सुहृदयनिगॆ हेळबेकादुदे इदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Well knowing the wickedness of Dhritarashtra's son and the hostility of the Kshatriyas that have sided with him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मार्थयुक्तवागिदॆ. निनगॆ तक्कुदागिदॆ. तंदॆतायिगळु आडुवंत मातुगळन्नु आडिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -107,6 +122,11 @@ _श्रीभगवान् बोले—_ विदुरजी! एक �
 I have still, O Vidura, come to the Kurus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु ननगॆ हेळिद्दुदु सत्यवादुदु. ईग नडॆयुत्तिरुवुदु. युक्तवादुदु मत्तु नन्न ऒळितिगागिये इरुवुदु. आदरू विदुर! नानु इल्लिगॆ बंदिरुवुदर कारणवन्नु गमनविट्टु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं प्राप्तं च युक्तं वाप्येवमेव यथाऽऽत्थ माम्।  
@@ -130,6 +150,11 @@ I have still, O Vidura, come to the Kurus.
 <details><summary>Ganguli</summary>
 
 Great will be the merit earned by him who will liberate from the meshes of death the whole earth, with her elephants, cars and steeds, overwhelmed with a dreadful calamity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षत्त! धार्तराष्ट्रन दौरात्म, क्षत्रियर वैरत्व इवॆल्लवन्नू तिळिदे नानु इंदु कौरवरल्लिगॆ बंदिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -157,6 +182,11 @@ Great will be the merit earned by him who will liberate from the meshes of death
 If a man striving to the best of his abilities to perform a virtuous act meets with failure, I have not the least doubt that the merit of that act becomes his, notwithstanding such failure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारु विनाशवागुव ई पृथ्वियन्नु, कुदुरॆ, रथ, आनॆगळु मत्तु इवरॆल्लरॊंदिगॆ मृत्युपाशदिंद बिडुगडॆ माडुत्तानो अवनु उत्तम धर्मवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्यस्तां पृथिवीं सर्वां साश्वां सरथकुञ्जराम्।  
@@ -181,6 +211,11 @@ If a man striving to the best of his abilities to perform a virtuous act meets w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मकार्यद यथा शक्ति प्रयत्नमाडुव मानवनिगॆ, कॊनॆयल्लि अदु साध्यवागदे होदरू अदर पुण्यवु दॊरॆयुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -218,6 +253,11 @@ If a man striving to the best of his abilities to perform a virtuous act meets w
 This also is known to those that are conversant with religion and scripture, that if a person having intended mentally to commit a sinful act does not actually commit it, the demerit of that act can never be his.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनस्सिनल्लि पापकर्मगळन्नु योचिसि अवुगळन्नु माडदे इद्दरॆ अदर फलवु अवनिगॆ तगलुवुदिल्ल ऎंदु धर्मविदरु तिळिदिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनसा चिन्तयन् पापं कर्मणा नातिरोचयन्।  
@@ -241,6 +281,11 @@ This also is known to those that are conversant with religion and scripture, tha
 <details><summary>Ganguli</summary>
 
 I will sincerely endeavour, O Vidura, to bring about peace between the Kurus and the Srinjayas who are about to be slaughtered in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षत्त! संग्रामदल्लि विनाशहॊंदुव कुरु मत्तु सृंजयर नडुवॆ शांतियन्नु तरलु प्रयत्निसुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -268,6 +313,11 @@ I will sincerely endeavour, O Vidura, to bring about peace between the Kurus and
 That terrible calamity (which hangs over them all) hath its origin in the conduct of the Kurus, for it is directly due to the action of Duryodhana and Karna, the other Kshatriyas only following the lead of these two. The learned regard him to be a wretch who doth not by his solicitation seek to save a friend who is about to sink in calamity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बंदॊदगिरुव ई महाघोर आपत्तु कुरुगळिंदले हुट्टिदॆ. इदु कर्ण-दुर्योधनरु माडिद्दुदु. उळिदवरॆल्लरू अवरन्नु अनुसरिसुत्तिद्दारॆ अष्टॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सेयमापन्महाघोरा कुरुष्वेव समुत्थिता ।  
@@ -287,6 +337,11 @@ That terrible calamity (which hangs over them all) hath its origin in the conduc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+व्यसनगळिगॆ सिलुकिद मित्रनन्नु उळिसलु प्रयत्निसद मित्रनन्नु तिळिदवरु कटुकनॆंदु करॆयुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -324,6 +379,11 @@ That terrible calamity (which hangs over them all) hath its origin in the conduc
 Striving to the best of his might, even to the extent of seizing him by the hair, one should seek to dissuade a friend from an improper act. In that case, he that acteth so, instead of incurring blame, reapeth praise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆट्ट कार्यवन्नु माडलु हॊरटिरुव मित्रनन्नु बलवन्नुपयोगिसि, बैयुवुदरिंदागली, तलॆकूदलन्नु हिडिदु ऎळॆदागली, एनादरू माडि तडॆयबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आकेशग्रहणान्मित्रमकार्यात् संनिवर्तयन् ।  
@@ -349,6 +409,11 @@ Striving to the best of his might, even to the extent of seizing him by the hair
 It behoveth Dhritarashtra's son, therefore, O Vidura, with his counsellors, to accept my good and beneficial counsels that are consistent with virtue and profit and competent to dispel the present calamity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विदुर! समर्थवाद, धर्मार्थसहितवाद, हितवाद शुभ मातुगळु अमात्यरॊंदिगॆ धार्तराष्ट्रनु स्वीकरिसलु अर्हवादवुगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् समर्थं शुभं वाक्यं धर्मार्थसहितं हितम्।  
@@ -372,6 +437,11 @@ It behoveth Dhritarashtra's son, therefore, O Vidura, with his counsellors, to a
 <details><summary>Ganguli</summary>
 
 I will, therefore, sincerely endeavour to bring about the good of Dhritarashtra's sons and of the Pandavas, as also of all the Kshatriyas on the face of the earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धार्तराष्ट्रर, पांडवर हागू भूमिय क्षत्रियर हितक्कागि प्रयत्निसले नानु इल्लिगॆ बंदिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -404,6 +474,11 @@ I will, therefore, sincerely endeavour to bring about the good of Dhritarashtra'
 If while endeavouring to bring about the good (of my friends), Duryodhana judgeth me wrongly, I shall have the satisfaction of my own conscience, and a true friend is one who assumeth the functions of an intercessor when dissensions break out between kinsmen. In order, again, that unrighteous, foolish, and inimical persons may not afterwards say that though competent, still Krishna did not make any attempt to restrain the angry Kurus and the Pandavas from slaughtering one another I have come here. Indeed, it is to serve both parties that I have come hither. Having striven to bring about peace, I will escape the censure of all the kings. If after listening to my auspicious words, fraught with virtue and profit, the foolish Duryodhana accept them not, he will only invite his fate.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हितक्कागि प्रयत्निसुत्तिरुव नन्नन्नु दुर्योधननु शंकिसिदरॆ, नानु अनृणनागिद्देनॆ ऎंब संतोषवु नन्न हृदयक्कागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिते प्रयतमानं मां शङ्केद् दुर्योधनो यदि।  
@@ -423,6 +498,11 @@ If while endeavouring to bring about the good (of my friends), Duryodhana judget
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बांधवरल्लि मिथ्य भेदगळुंटादाग याव मित्रनु अदन्नु हॆच्चिसदे सर्वयत्नदिंद मध्यस्तिकॆ माडुत्तानो अवने निजवाद मित्र ऎंदु तिळिदवरु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -455,6 +535,11 @@ If while endeavouring to bring about the good (of my friends), Duryodhana judget
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शक्तनागिद्दरू कृष्णनु दुडुकुत्तिरुव कुरु-पांडवरन्नु तडॆयलिल्लवल्ल ऎंदु अधर्मज्ञरु, मूढरु, असुहृदयरु मुंदॆ हेळबारदल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मां ब्रूयुरधर्मिष्ठा मूढा ह्यसुहृदस्तथा।  
@@ -481,6 +566,11 @@ If while endeavouring to bring about the good (of my friends), Duryodhana judget
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदरिंदले इब्बर नडुवॆ अर्थवन्नु साधिसलोसुग नानु इल्लिगॆ बंदिद्देनॆ. नन्न प्रयत्नवन्नु माडि होगुत्तेनॆ. इन्नॊब्बरु कॆट्टदागि मातनाडिकॊळ्ळबारदल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभयोः साधयन्नर्थमहमागत इत्युत ।  
@@ -500,6 +590,11 @@ If while endeavouring to bring about the good (of my friends), Duryodhana judget
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मार्थयुक्तवाद, अनामयवाद नन्न मातुगळन्नु केळि आ बालकनु नडॆदुकॊळ्ळदे इद्दरॆ अवनु दैवद वशवागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -526,6 +621,11 @@ If while endeavouring to bring about the good (of my friends), Duryodhana judget
 <details><summary>Ganguli</summary>
 
 If without sacrificing the interests of the Pandavas I can bring about peace among the Kurus, my conduct will be regarded as highly meritorious, O high-souled one, and the Kauravas themselves will be liberated from the meshes of death.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवर ऒळितिगॆ कडिमॆमाडदे कुरुगळल्लि शांतियन्नु तंदॆनॆंदादरॆ कुरुगळन्नु मृत्युपाशदिंद बिडुगडॆमाडिद महा अर्थवू, सच्चारित्र्यवू, पुण्यवू नन्नदागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -557,6 +657,11 @@ If without sacrificing the interests of the Pandavas I can bring about peace amo
 If the sons of Dhritarashtra reflect coolly on the words I shall utter--words fraught with wisdom, consistent with righteousness, and possessed of grave import,--then that peace which is my object will be brought about and the Kauravas will also worship me (as the agent thereof). If, on the other hand, they seek to injure me, I tell thee that all the kings of the earth; united together, are no match for me, like a herd of deer incapable of standing before an enraged lion.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु हेळुव काव्य, धर्म, अर्थवत्ताद, अहिंसॆय मातुगळन्नु धार्तराष्ट्ररु केळि आलोचिसलु समर्थरादरॆ, कुरुगळू कूड नन्नन्नु पूजिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि वाचं भाषमाणस्य काव्यां  
@@ -585,6 +690,11 @@ If the sons of Dhritarashtra reflect coolly on the words I shall utter--words fr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बदलागि अवरु नन्न मेलॆ आक्रमण माडिदरॆ अल्लि सेरिद पार्थिवरॆल्लरू कुपित सिंहद ऎदिरु निल्ललारद मृगगळंतॆ आगुत्तारॆ!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चापि मम पर्याप्ताः सहिताः सर्वपार्थिवाः।  
@@ -610,6 +720,11 @@ If the sons of Dhritarashtra reflect coolly on the words I shall utter--words fr
 "Vaisampayana continued, 'Having said these words, that bull of the Vrishni race and delighter of Yadavas, then laid himself down on his soft bed for sleep.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “वृष्णिगळ वृषभनु हीगॆ हेळि हासिगॆय सुखसंस्पर्षदल्लि सुखवाद निद्दॆयन्नु माडिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवमुक्त्वा वचनं वृष्णीनामृषभस्तदा ।  
@@ -619,6 +734,11 @@ If the sons of Dhritarashtra reflect coolly on the words I shall utter--words fr
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ राजन्! यदुकुलको सुख देनेवाले वृष्णिवंशविभूषण श्रीकृष्ण विदुरजीसे उपर्युक्त बात कहकर स्पर्शमात्रसे सुख देनेवाली शय्यापर सो गये॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि श्रीकृष्णवाक्य ऎन्नुव तॊंभत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

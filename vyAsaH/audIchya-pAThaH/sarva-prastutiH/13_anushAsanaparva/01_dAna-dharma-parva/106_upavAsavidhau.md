@@ -14,6 +14,11 @@ title_full = "106 मास, पक्ष एवं तिथिसम्बन�
 
 मास, पक्ष एवं तिथिसम्बन्धी विभिन्न व्रतोपवासके फलका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मास-पक्ष मत्तु तिथिगळिगॆ संबंधिसिद विविध उपवासव्रतगळ फलगळ वर्णनॆ (1-69).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "106 मास, पक्ष एवं तिथिसम्बन�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'The disposition is seen, O grandsire, in all the orders of men, including the very Mlechchhas, of observing fasts. The reason, however, of this is not known to us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! सर्ववर्णदवरू मत्तु म्लेच्छरू कूड उपवासदल्लि मनस्सन्निडुत्तारॆ. आदरॆ इदक्कॆ कारणवु ननगॆ तिळिदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _युधिष्ठिरने पूछा—_ पितामह! सभ�
 It has been heard by us that only Brahmanas and Kshatriyas should observe the vow of fasts. How, O grandsire, are the other orders to be taken as earning any merit by the observance of fasts? How have vows and fasts come to be observed by persons of all orders, O king? What is that end to which one devoted to the observance of fasts attains?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पितामह! ब्राह्मण-क्षत्रियरु नियमगळन्नु पालिसबेकॆंदु केळिद्देवॆ. आदरॆ उपवासवन्नु माडुवुदरिंद अवरिगॆ हेगॆ प्रयोजनवागुत्तदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मक्षत्रेण नियमाश्चर्तव्या इति नः श्रुतम्।  
@@ -83,6 +98,11 @@ It has been heard by us that only Brahmanas and Kshatriyas should observe the vo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! उपवासगळ नियमगळॆल्लवन्नू हेळु. उपवासपरायणरु याव गतियन्नु पडॆयुत्तारॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +127,11 @@ It has been heard by us that only Brahmanas and Kshatriyas should observe the vo
 <details><summary>Ganguli</summary>
 
 It has been said that fasts are highly meritorious and that fasts are a great refuge. O prince of men, what is the fruit that is earned in this world by the man that observe fasts? By what means is one cleansed of one's sins? By what means doth one acquire righteousness?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरश्रेष्ठ! उपवासवे परम पुण्यदायकवॆंदू उपवासवे परमाश्रयवॆंदू हेळुत्तारॆ. ई लोकदल्लि उपवासमाडिदवनु याव फलवन्नु हॊंदुत्तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -134,6 +159,11 @@ It has been said that fasts are highly meritorious and that fasts are a great re
 By what means, O best of the Bharatas, doth one succeed in acquiring heaven and merit? After having observed a fast, what should one give away, O king?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! यावुदरिंद पापमुक्तनागुत्तानॆ? यावुदरिंद धर्मप्राप्तियागुत्तदॆ? यावुदरिंद पुण्य मत्तु स्वर्गगळु लभिसुत्तवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मान्मुच्यते केन धर्ममाप्नोति वा कथम्।  
@@ -157,6 +187,11 @@ By what means, O best of the Bharatas, doth one succeed in acquiring heaven and 
 <details><summary>Ganguli</summary>
 
 O, tell me, what those duties are by which one may succeed in obtaining such objects as lead to happiness?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! उपवास माडि मनुष्यनु एनन्नु दानमाडबेकु? याव धर्मदिंद सुख मत्तु धनद प्राप्तियागुत्तदॆ? अदन्नु ननगॆ हेळु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -195,6 +230,11 @@ O, tell me, what those duties are by which one may succeed in obtaining such obj
 "Vaisampayana continued, 'Unto Kunti's son by the deity of Dharma, who was conversant with every duty and who said so unto him, Santanu's son, Bhishma, who was acquainted with every duty, answered in the following words.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ केळिद धर्मज्ञ कौंतेय धर्मपुत्रनिगॆ धर्मतत्त्वविदु शांतनव भीष्मनु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवाणं कौन्तेयं धर्मज्ञं धर्मतत्त्ववित्।  
@@ -226,6 +266,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“महाराज! भरतर्षभ! श्रेष्ठ उपवासविधि मत्तु अदर श्रेष्ठ गुणगळ कुरितु नानु पुरातनवाद इदन्नु केळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं खलु मया राजन् श्रुतमासीत् पुरातनम्।  
@@ -251,6 +296,13 @@ _भीष्मजीने कहा—_ राजन्! भरतश्र�
 "Bhishma, said, 'In former days, O king, I heard of these high merits, O chief of Bharata's race, as attaching to the observance of fasts according to the ordinance, I had, O Bharata, asked the Rishi Angiras of high ascetic merit, the very same questions which thou hast asked me today. Questioned by me thus, the illustrious Rishi, who sprang from the sacrificial fire, answered me even thus in respect of the observance of fasts according to the ordinance.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! नीनु केळिदुदन्ने नानु प्रजापति तपोधन अंगिरसनन्नु केळिद्दॆ. [^bmr_13_109_109_1]
+
+[^bmr_13_109_109_1]: ऋषिमंगिरसं पूर्वं (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिमंगिरसं पूर्वं पृष्टवानस्मि भारत।  
@@ -270,6 +322,13 @@ _भीष्मजीने कहा—_ राजन्! भरतश्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! इदे प्रश्नॆयन्नु नानु केळिदाग भगवान् अग्निसंभवनु[^bmr_13_109_109_2] ननगॆ उपवासविधिय पुण्यवन्नु हीगॆ हेळिद्दनु.
+
+[^bmr_13_109_109_2]: अंगिरसनु अग्निसंभवनादुदु हेगॆ ऎन्नुव कथॆयु इदे दानधर्मपर्वद अध्याय 85रल्लि बरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +358,11 @@ _भीष्मजीने कहा—_ राजन्! भरतश्र�
 <details><summary>Ganguli</summary>
 
 "Angiras said, 'As regards Brahmanas and Kshatriyas, fasts for three nights at a stretch are ordained for them, O delighter of the Kurus. Indeed, O chief of men, a fast for one night, for two nights, and for three nights, may be observed by them. (They should never go beyond three nights).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंगिरसनु हेळिदनु: “कुरुनंदन! पुरुषर्षभ! ब्राह्मण-क्षत्रियरिगॆ मूरु रात्रि उपवास माडुवुदर विधानविदॆ. कॆलवु कडॆ ऎरडु त्रिरात्रिगळु मत्तु ऒंदु दिन अंदरॆ ऒट्टु एळु दिन उपवासमाडुव संकेतवू दॊरॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -331,6 +395,11 @@ _अंगिरा बोले—_ कुरुनन्दन! ब्रा�
 As regards Vaisyas and Sudras, the duration of fasts prescribed for them is a single night. If, from folly, they observe fasts for two or three nights, such fasts never lead to their advancement. Indeed, for Vaisyas and Sudras, fasts for two nights have been ordained (on certain special occasions).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैश्य-शूद्ररु मोहवशरागि मूरुरात्रि अथवा ऎरडु रात्रि उपवासमाडिदरॆ अवरिगॆ याव पुष्टियू दॊरकुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैश्याः शूद्राश्च यन्मोहादुपवासं प्रचक्रिरे।  
@@ -359,6 +428,13 @@ As regards Vaisyas and Sudras, the duration of fasts prescribed for them is a si
 <details><summary>Ganguli</summary>
 
 Fasts for three nights, however, have not been laid down for them by persons conversant with and observant of duties.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैश्य-शूद्ररिगॆ नाल्कनॆय ऊटवन्नु बिडबेकॆंब शास्त्रविधियिदॆ[^bmr_13_109_109_3]. एकॆंदरॆ ब्रह्मवादि धर्मज्ञरु अवरिगॆ मूरु रात्रिगळ उपवासवन्नु विहिसिल्ल.
+
+[^bmr_13_109_109_3]: हगलु रात्रि मत्तु हगलु उटमाडि ऎरडनॆ दिनद रात्रियल्लि उपवासविरुवुदु. हीगॆये पुनः हगलु, रात्रि, हगलुगळल्लि मूरु ऊट माडि ऎरडनॆय रात्रि उपवासविरुवुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -393,6 +469,13 @@ Fasts for three nights, however, have not been laid down for them by persons con
 That man of wisdom who, with his senses and soul under control, O Bharata, fasts, by abstaining from one of the two meals, on the fifth and the sixth days of the moon as also on the day of the full moon, becomes endured with forgiveness and beauty of person and conversance with the scriptures. Such a person never becomes childless and poor. He who performs sacrifices for adoring the deities on the fifth and sixth days of the moon, transcends all the members of his family and succeeds in feeding a large number of Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! पंचमि, षष्ठि, हुण्णिमॆ मत्तु अमवास्यॆगळल्लि उपवासमाडुववनु क्षमावंतनू, रूपसंपन्ननू मत्तु विद्वांसनू आगुत्तानॆ. आ प्राज्ञनु ऎंदू संतानहीन अथवा दरिद्रनागुवुदिल्ल. [^bmr_13_109_109_4]
+
+[^bmr_13_109_109_4]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: उपोष्य एकभक्तेन नियतात्मा जितेंद्रियः।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चम्यां वापि षष्ठ्यां च पौर्णमास्यां च भारत।  
@@ -419,6 +502,13 @@ That man of wisdom who, with his senses and soul under control, O Bharata, fasts
 <details><summary>Ganguli</summary>
 
 He who observes fasts on the eighth and the fourteenth days of the dark fortnight, becomes freed from maladies of every kind and possessed of great energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! भगवंतनन्नु आराधिसुव इच्छॆयिंद पंचमी, षष्ठि, अष्टमी मत्तु शुक्लपक्षद चतुर्दशिगळल्लि तन्न मनॆयल्लि ब्राह्मणरिगॆ भोजन माडिसि तानु उपवासदिंदिरुववनु रोगरहितनू वीर्यवंतनू आगि हुट्टुत्तानॆ. [^bmr_13_109_109_5]
+
+[^bmr_13_109_109_5]: कृष्णपक्षे (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -458,6 +548,13 @@ He who observes fasts on the eighth and the fourteenth days of the dark fortnigh
 The man who abstains from one meal every day throughout the month called Margasirsha, should, with reverence and devotion, feed a number of Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्गशीर्षमासदल्लि ऒप्पत्तु ऊटमाडुत्ता भक्तियिंद द्विजरिगॆ भोजनवन्नु माडिसुववनु व्याधि-पापगळिंद मुक्तनागुत्तानॆ. [^bmr_13_109_109_6]
+
+[^bmr_13_109_109_6]: शक्त्या (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मार्गशीर्षं तु यो मासमेकभक्तेन संक्षिपेत् ॥ १७ ॥  
@@ -484,6 +581,13 @@ The man who abstains from one meal every day throughout the month called Margasi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु सर्वकल्याणसंपूर्णनागुत्तानॆ. सर्वौषधिगळन्नु हॊंदुत्तानॆ. कृषिभागियागुत्तानॆ. बहुधनिकनागुत्तानॆ. बहुपुत्ररन्नू पडॆदुकॊळ्ळुत्तानॆ. [^bmr_13_109_109_7]
+
+[^bmr_13_109_109_7]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: उपोष्य वाधिरहितो वीर्यवानभिजायते।   (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -519,6 +623,13 @@ The man who abstains from one meal every day throughout the month called Margasi
 By so doing he becomes freed from all his sins. Such a man becomes endued with prosperity, and all kinds of grain become his. He becomes endued with energy. In fact, such a person reaps an abundance of harvest from his fields, acquires great wealth and much corn.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! पुष्यमासदल्लि ऒप्पत्तु ऊटमाडुववनु जन्मांतरदल्लि महाभाग्यशालियागियू, सुंदरनागियू मत्तु यशोभागियागियू हुट्टुत्तानॆ. [^bmr_13_109_109_8]
+
+[^bmr_13_109_109_8]: क्षिपेत् (गीता प्रॆस्) क्षिपत् (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौषमासं तु कौन्तेय भक्तेनैकेन यः क्षिपेत्।  
@@ -544,6 +655,13 @@ By so doing he becomes freed from all his sins. Such a man becomes endued with p
 That man, O son of Kunti, who passes the whole month of Pausha, abstaining every day from one of two meals, becomes endued with good fortune and agreeable features and great fame. He who passes the whole month of Magha, abstaining every day from one of the two meals, takes birth in a high family and attains to a position of eminence among his kinsmen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पितृभक्तनागि माघमासदल्लि ऒप्पत्तु ऊटमाडुववनु जन्मांतरदल्लि श्रीमंतकुलदल्लि हुट्टि ज्ञातिगळ मध्यॆ महत्ववन्नु हॊंदुत्तानॆ. [^bmr_13_109_109_9]
+
+[^bmr_13_109_109_9]: माघं तु नियतो मासमेकभक्तेन यः क्षिपेत्।   (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माघं तु नियतो मासमेकभक्तेन यः क्षिपेत्।  
@@ -567,6 +685,13 @@ That man, O son of Kunti, who passes the whole month of Pausha, abstaining every
 <details><summary>Ganguli</summary>
 
 He who passes the whole month of Bhagadaivata, confining himself every day to only one meal becomes a favourite with women who, indeed, readily own his sway.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यदेवतात्मकवाद फाल्गुणमासवन्नु ऒप्पत्तुमाडुत्ता कळॆयुववनु स्त्रीयरिगॆ प्रियनागुत्तानॆ मत्तु स्त्रीयरु अवनिगॆ वशरागुत्तारॆ. [^bmr_13_109_109_10]
+
+[^bmr_13_109_109_10]: भगदैवतमासं तु एकभक्तेन यः क्षिपेत्।   (गीता प्रॆस्/भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -600,6 +725,11 @@ He who passes the whole month of Bhagadaivata, confining himself every day to on
 He who passes the whole of the month of Chaitra, confining himself every day to one meal, takes birth in a high family and becomes rich in gold, gems, and pearls.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चैत्रमासवन्नु नियतनागि ऒप्पत्तुमाडुत्ता कळॆयुववनु सुवर्णमणिमुत्तुगळिंद समृद्ध महा कुलदल्लि हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चैत्रं तु नियतो मासमेकभक्तेन यः क्षिपेत्।  
@@ -625,6 +755,11 @@ He who passes the whole of the month of Chaitra, confining himself every day to 
 The person, whether male or female, who passes the month of Vaisakha, confining himself or herself every day to one meal, and keeping his or her senses under control, succeeds in attaining to a position of eminence among kinsmen. The person who passes the month of Jyaishtha confining himself every day to one meal a day, succeeds in attaining to a position of eminence and great wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जितेंद्रियरागि वैशाख मासदल्लि दिनक्कॆ ऒंदु ऊटमाडुव नर अथवा नारियु ज्ञातिगळल्लि श्रेष्ठतॆयन्नु पडॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निस्तरेदेकभक्तेन वैशाखं यो जितेन्द्रियः।  
@@ -644,6 +779,11 @@ The person, whether male or female, who passes the month of Vaisakha, confining 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ज्येष्ठामूल मासवन्नु ऒप्पत्तु ऊटमाडुत्ता कळॆयुव पुरुष अथवा स्त्रीयु श्रेष्ठवाद अतुल ऐश्वर्यवन्नु हॊंदुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -670,6 +810,11 @@ The person, whether male or female, who passes the month of Vaisakha, confining 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आषाढमासदल्लि आलस्यवन्नु तॊरॆदु ऒप्पत्तु ऊटमाडुववनु बहुधान्ययुक्तनू बहुधनिकनू मत्तु बहुपुत्ररन्नु पडॆयुववनू आगि हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आषाढमेकभक्तेन स्थित्वा मासमतन्द्रितः ।  
@@ -693,6 +838,11 @@ The person, whether male or female, who passes the month of Vaisakha, confining 
 <details><summary>Ganguli</summary>
 
 If a woman, she reaps the same reward. He who passes the month of Ashadha confining himself to one meal a day and with senses steadily concentrated upon his duties, becomes possessed of much corn, great wealth, and a large progeny. He who passes the month of Sravana, confining himself to one meal a day, receives the honours of Abhisheka wherever he may happen to reside, and attains to a position of eminence among kinsmen whom he supports.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नियतनागि श्रावण मासवन्नु अल्लल्लिय तीर्थक्षेत्रगळल्लि स्नानमाडुत्ता ऒप्पत्तु ऊटमाडुत्ता कळॆयुववनु कुटुंबद जनर अभिवृद्धिगॆ कारणनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -720,6 +870,11 @@ If a woman, she reaps the same reward. He who passes the month of Ashadha confin
 That man who confines himself to only one meal a day for the whole month of Proshthapada, becomes endued with great wealth and attains, to swelling and durable affluence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिनक्कॆ ऒंदु हॊत्तु ऊटमाडुत्ता भाद्रपद मासवन्नु कळॆयुववनु गोधनसंपन्ननागुत्तानॆ. स्थिरवाद समृद्ध ऐश्वर्यवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रौष्ठपदं तु यो मासमेकाहारो भवेन्नरः।  
@@ -743,6 +898,11 @@ That man who confines himself to only one meal a day for the whole month of Pros
 <details><summary>Ganguli</summary>
 
 The man who passes the month of Aswin, confining himself to one meal a day, becomes pure in soul and body, possessed of animals and vehicles in abundance, and a large progeny.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये ऒप्पत्तु माडुत्ता आश्वयुज मासवन्नु कळॆयुववनु प्रजावाननू, वाहनाढ्यनू, बहुपुत्ररुळ्ळवनू आगि हुट्टुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -770,6 +930,11 @@ The man who passes the month of Aswin, confining himself to one meal a day, beco
 He who passes the month of Kartika, confining himself to one meal every day, becomes possessed of heroism, many spouses, and great fame. I have now told thee, O chief of men what the fruits are that are obtained by men by observing fasts for the two and ten months in detail. Listen now, O king, to me as I tell thee what the rules are in respect of each of the lunar days.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कार्तीकमासदल्लि एकभोजनवन्नु माडुव नरनु शूरनागियू, बहुभार्यॆयरिरुववनागियू मत्तु कीर्तिवंतनागियू जनिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्तिकं तु नरो मासं यः कुर्यादेकभोजनम्।  
@@ -789,6 +954,11 @@ He who passes the month of Kartika, confining himself to one meal every day, bec
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! हीगॆ नानु प्रति तिंगळिनल्लि ऒप्पत्तु माडुवुदर फलगळन्नु हेळिदॆ. पार्थिव! ईग नानु तिथिगळ नियमगळन्नु हेळुत्तेनॆ. अवुगळन्नू केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -821,6 +991,13 @@ He who passes the month of Kartika, confining himself to one meal every day, bec
 The man who, abstaining from it every day, takes rice at the expiration of every fortnight, becomes possessed of a great many kine, a large progeny, and a long life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! प्रतिपक्षदल्लियू ऒंदे हॊत्तु ऊटमाडुववनु जन्मांतरदल्लि गोसमृद्धियुळ्ळवनू, बहुपुत्रर तंदॆयू मत्तु दीर्घायुवू आगुत्तानॆ. [^bmr_13_109_109_11]
+
+[^bmr_13_109_109_11]: बहुभार्यः स (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पक्षे पक्षे गते यस्तु भक्तमश्नाति भारत।  
@@ -851,6 +1028,11 @@ The man who, abstaining from it every day, takes rice at the expiration of every
 He who observes a fast for three nights every month and conducts himself thus for two and ten years, attains to a position of supremacy among his kinsmen and associates, without a rival to contest his claim and without any anxiety caused by any one endeavouring to rise to the same height.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रतिमासदल्लियू मूरु मूरु रात्रिगळु उपवासविरुत्ता हन्नॆरडु वर्षगळु कळॆदरॆ निष्कंटकवाद मत्तु निर्मलवाद शिवन गणगळ अधिपत्यवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मासि मासि त्रिरात्राणि कृत्वा वर्षाणि द्वादश।  
@@ -874,6 +1056,11 @@ He who observes a fast for three nights every month and conducts himself thus fo
 <details><summary>Ganguli</summary>
 
 These rules that I speak of, O chief of Bharata's race, should be observed for two and ten years. Let the inclination be manifested towards it. That man who eats once in the forenoon and once after evening and abstains from drinking (or eating anything) in the interval, and who observes compassion, towards all creatures and pours libations of clarified butter on his sacred fire every day, attains to success, O king, in six years. There is no doubt in this.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! प्रवृत्तिमार्गवन्नु अनुसरिसुववनु ई ऎल्ल नियमगळन्नू हन्नॆरडु वर्षगळ वरॆगॆ पालिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -903,6 +1090,11 @@ These rules that I speak of, O chief of Bharata's race, should be observed for t
 Such a man earns the merit that attaches to the performance of the Agnishtoma sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बॆळिग्गॆ-सायंकालगळल्लि मात्र ऊटमाडुत्ता मध्यॆ एनन्नू कुडियदे/तिन्नदे अहिंसानिरतनागि अग्निहोत्रवन्नु माडुववनु आरु वर्षगळल्लिये निःस्संदेहवागि सिद्धियन्नु हॊंदुत्तानॆ मत्तु अग्निष्टोम यज्ञद फलवन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु प्रातस्तथा सायं भुञ्जानो नान्तरा पिबेत्।  
@@ -930,6 +1122,13 @@ Such a man earns the merit that attaches to the performance of the Agnishtoma sa
 Endued with merit and freed from every kind of stain, he attains to the region of the Apsaras that echo with the sound of songs and dance, and passes his days in the company of a thousand damsels of great beauty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु अप्सरॆयर नृत्यगीतविनाददॊंदिगॆ तप्तकांचन वर्णदिंद हॊळॆयुव विमानवन्नु एरुत्तानॆ. [^bmr_13_109_109_12]
+
+[^bmr_13_109_109_12]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: रमते स्त्रीसहस्राढ्ये सुकृती विरजो नरः।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधिवासे सोऽप्सरसां नृत्यगीतविनादिते ।  
@@ -954,6 +1153,11 @@ Endued with merit and freed from every kind of stain, he attains to the region o
 <details><summary>Ganguli</summary>
 
 He rides on a car of the complexion of melted gold and receives high honours in the region of Brahma. After the exhaustion of that merit such a person comes back to earth and attains to pre-eminence of position.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+साविरवर्षगळु पूर्णवागुववरॆगॆ ब्रह्मलोकदल्लि मॆरॆयुत्तानॆ. पुण्यवॆल्लवू क्षयवाद नंतर पुनः ई लोकक्कॆ बंदरू इल्लि महात्मनॆनिसिकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -988,6 +1192,11 @@ He rides on a car of the complexion of melted gold and receives high honours in 
 That man who passes one whole year, confining himself every day to only one meal, attains to the merit of the Atiratra sacrifice. He ascends to heaven after death and receives great honours there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु संवत्सर पूर्ति ऒप्पत्तु माडुव नरनु अतिरात्रि यज्ञद फलवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु संवत्सरं पूर्णमेकाहारो भवेन्नरः ॥ ३९ ॥  
@@ -1017,6 +1226,11 @@ That man who passes one whole year, confining himself every day to only one meal
 <details><summary>Ganguli</summary>
 
 Upon the exhaustion of that merit he returns to earth and attains to a position of eminence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हत्तु साविर वर्षगळु अवनु स्वर्गदल्लि मॆरॆयुत्तानॆ. पुण्यवॆल्लवू क्षयवादनंतर पुनः इल्लिगॆ बंदु महात्मनॆनिसिकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1050,6 +1264,13 @@ Upon the exhaustion of that merit he returns to earth and attains to a position 
 <details><summary>Ganguli</summary>
 
 He who passes one whole year observing fasts for three days in succession and taking food on every fourth day, and abstaining from injury from every kind adheres to truthfulness of speech and keeps his senses under control, attains to the merit of the Vajapeya sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु संवत्सर पर्यंत नाल्कनॆय ऊटवन्नु मात्र माडुव अहिंसानिरत नित्यवू सत्यवन्नाडुव नियतेंद्रियनु वाजपेय यज्ञद फलवन्नु पडॆयुत्तानॆ. अवनु मूवत्तु साविर वर्षगळु स्वर्गदल्लि मॆरॆयुत्तानॆ. [^bmr_13_109_109_13]
+
+[^bmr_13_109_109_13]: दशवर्षसहस्राणि (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1087,6 +1308,11 @@ He who passes one whole year observing fasts for three days in succession and ta
 Such a person ascends to heaven after death and receives high honours there. That man, O son of Kunti, who passes a whole year observing fasts for five days and taking food on only the sixth day, acquires the merit of the Horse-sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! आरनॆय ऊटवन्नु मात्र माडुत्ता ऒंदु संवत्सरवन्नु कळॆद मानवनु अश्वमेध यज्ञद फलवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्ठे काले तु कौन्तेय नरः संवत्सरं क्षिपन् ॥ ४३ ॥  
@@ -1116,6 +1342,11 @@ Such a person ascends to heaven after death and receives high honours there. Tha
 <details><summary>Ganguli</summary>
 
 The chariot he rides is drawn by Chakravakas. Such a man enjoys every kind of happiness in heaven for full forty thousand years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चक्रवाकगळु कॊंडॊय्युव विमानदल्लि अवनु होगुत्तानॆ मत्तु नलवत्तु साविर वर्षगळु स्वर्गदल्लि मोदिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1149,6 +1380,11 @@ The chariot he rides is drawn by Chakravakas. Such a man enjoys every kind of ha
 He who passes a whole year observing fasts for seven days and taking food on only every eighth day, acquires the merit of the Gavamaya sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! ऎंटनॆय ऊटवन्नु मात्र माडुत्ता ऒंदु संवत्सर जीविसुव मानवनु गवामय यज्ञद फलवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अष्टमेन तु भक्तेन जीवन् संवत्सरं नृप ॥ ४५ ॥  
@@ -1180,6 +1416,11 @@ He who passes a whole year observing fasts for seven days and taking food on onl
 The chariot he rides is drawn by swans and cranes. Such a person enjoys all kinds of happiness in Heaven for fifty thousand years. He who passes a whole year, O king, eating only at intervals of a fortnight, acquires the merit of a continuous fast for six months.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हंस-सारपक्षिगळु कॊंडॊय्युव विमानवन्नेरि होगुत्तानॆ मत्तु ऐवत्तु साविर वर्षगळु दिवियल्लि मोदिसुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हंससारसयुक्तेन विमानेन स गच्छति ॥ ४६ ॥  
@@ -1209,6 +1450,13 @@ The chariot he rides is drawn by swans and cranes. Such a person enjoys all kind
 <details><summary>Ganguli</summary>
 
 This has been said by the illustrious Angiras himself. Such a man dwells in heaven for sixty thousand years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+[^bmr_13_109_109_14]राजन्! हदिनैदु दिवसगळिगॊम्मॆ ऒप्पत्तु ऊटमाडुत्ता ऒंदु वर्षवन्नु कळॆयुववनिगॆ आरु तिंगळु निरसन माडिद फलवु लभिसुवुदॆंदु भगवान् अंगिरसनु हेळिदनु. अवनु अरवत्तु साविर वर्षगळु स्वर्गदल्लि वासिसुत्तानॆ.
+
+[^bmr_13_109_109_14]: भगवान् अंगिराब्रवीत् ऎंदु बंदिरुवुदरिंद ई श्लोकवन्नु हिंदिन श्लोकगळंतॆ अंगिरसनु हेळिदवुगळल्ल. भीष्मनु युधिष्ठिरनिगॆ हेळिदुदु ऎंदु तिळियुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1248,6 +1496,11 @@ This has been said by the illustrious Angiras himself. Such a man dwells in heav
 He is roused every morning from his bed by the sweet notes of Vinas and Vallakis and flutes, O king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अल्लि मलगिदाग अवनु वीणॆ-वल्लकी-वेणुगळ मधुर शब्दगळिंद मत्तु सुघोषगळिंद ऎच्चेळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्टिर्वर्षसहस्राणि दिवमावसते च सः ॥ ४८ ॥  
@@ -1282,6 +1535,11 @@ He is roused every morning from his bed by the sweet notes of Vinas and Vallakis
 He who passes a whole year, drinking only a little water at the expiration of every month, acquires, O monarch, the merit of the Viswajit sacrifice. Such a man rides a chariot drawn by lions and tigers. He dwells in heaven for seventy thousand years in the enjoyment of every kind of happiness. No fast for more than a month, O chief of men, has been ordained.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या नृप! तिंगळिगॊम्मॆ नीरुकुडियुत्ता ऒंदु वर्षगळन्नु कळॆयुव नरनु विश्वजित् यज्ञद फलवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संवत्सरमिहैकं तु मासि मासि पिबेदपः।  
@@ -1312,6 +1570,11 @@ He who passes a whole year, drinking only a little water at the expiration of ev
 Even this, O son of Pritha, is the ordinance in respect of fasts that has been declared by sages conversant with duties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सिंह-व्याघ्रगळु कॊंडॊय्युव विमानदल्लि होगुत्तानॆ मत्तु दिवियल्लि ऎप्पत्तु साविर वर्षगळु मोदिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिंहव्याघ्रप्रयुक्तेन विमानेन स गच्छति।  
@@ -1331,6 +1594,11 @@ Even this, O son of Pritha, is the ordinance in respect of fasts that has been d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! पार्थ! ऒंदु मासक्किंतलू हॆच्चु उपवासमाडुव विधियिल्ल. धर्मविद जनरु उपवासद विधियन्नु हीगॆ हेळिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1355,6 +1623,11 @@ Even this, O son of Pritha, is the ordinance in respect of fasts that has been d
 <details><summary>Ganguli</summary>
 
 That man who, unafflicted by disease and free from every malady, observes a fast, verily acquires, at every step the merits that attach to Sacrifices. Such a man ascends to Heaven on a car drawn by swans. Endued with puissance, he enjoys every kind of happiness in heaven for a hundred years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनार्तनागि व्याधिरहितनागि उपवासवन्नु माडुववनु पदे पदे यज्ञफलवन्नु पडॆयुत्तानॆ ऎन्नुवुदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1383,6 +1656,13 @@ That man who, unafflicted by disease and free from every malady, observes a fast
 A hundred Apsaras of the most beautiful features wait upon and sport with him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हंसगळु कॊंडॊय्युव विमानदल्लि होगुत्तानॆ. आ नरनु अल्लि नूरारु अप्सर कन्यॆयरॊडनॆ रमिसुत्तानॆ. [^bmr_13_109_109_15]
+
+[^bmr_13_109_109_15]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: शतं वर्ष सहस्राणां मोदते स दिवि प्रभो।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिवं हंसप्रयुक्तेन विमानेन स गच्छति।  
@@ -1409,6 +1689,11 @@ A hundred Apsaras of the most beautiful features wait upon and sport with him.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! आर्तनू व्याधितनू आगिद्दरू उपवासवन्नु माडुववनु ऒंदु लक्ष वर्षगळु दिवियल्लि मोदिसुत्तानॆ. मलगि ऒड्याण-नूपुरगळ शब्दक्कॆ ऎच्चेळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1443,6 +1728,13 @@ He is roused from his bed every morning by the sound of the Kanchis and the Nupu
 The person who is desirous of heaven does not like the accession of strength when he becomes weak, or the cure of wounds when he is wounded, or the administration of healing drugs when he is ill, or soothing by others when he is angry, or the mitigation, by the expenditure of wealth, of sorrows caused by poverty, Leaving this world where he suffers only privations of every kind, he proceeds to heaven and rides on cars adorned with gold, his person embellished with ornaments of every kind. There, in the midst of hundreds of beautiful damsels, he enjoys all kinds of pleasure and happiness, cleansed of every sin. Indeed, abstaining from food and enjoyments in this world, he takes leave of this body and ascends to heaven as the fruit of his penances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! सहस्रहंसगळु कॊंडॊय्युव सोमवर्चस्सिन विमानदल्लि होगि अवनु नूरारु स्त्रीयरिंद तुंबिद सौधदल्लि रमिसुत्तानॆ. [^bmr_13_109_109_16]
+
+[^bmr_13_109_109_16]: सहस्रहंसयुक्तेन विमानेन तु गच्छति।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काञ्चीनूपुरशब्देन सुप्तश्चैव प्रबोध्यते ॥ ५६ ॥  
@@ -1475,6 +1767,13 @@ The person who is desirous of heaven does not like the accession of strength whe
 <details><summary>Ganguli</summary>
 
 There, freed from all his sins, health and happiness become his and whatever wishes arise in his mind become crowned with fruition.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उपवासव्रतवन्नु माडि क्षीणरादवरु दष्टपुष्टरागुवुदन्नु काणबहुदु. गायगॊंडवनु गायविल्लदवनागिरुवुदन्नु काणबहुदु. रोगियादवन बळि औषधगळ समूहवे होगुवुदन्नु नोडबहुदु. कोपिष्टनु प्रसन्ननागुत्तानॆ.
+
+अर्थ मत्तु मानगळिंद दुःखितनागिरुववनिगॆ अर्थद लाभवागि मर्यादॆयन्नू पडॆदुकॊळ्ळुत्तानॆ. आदरॆ स्वर्गद सुखवन्नु बयसुववनिगॆ इव्यावुवू रुचिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1516,6 +1815,11 @@ There, freed from all his sins, health and happiness become his and whatever wis
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद अनशनव्रतवन्नु माडिद पुरुषनु कामसंयुक्तनागि हेमसन्निभ विमानदल्लि अलंकृतराद नूरारु शुभ स्त्रीयरिरुव सदनदल्लि रमिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतः स कामसंयुक्ते विमाने हेमसंनिभे।  
@@ -1551,6 +1855,13 @@ There, freed from all his sins, health and happiness become his and whatever wis
 Such a person rides on a celestial car of golden complexion, of the effulgence of the morning sun, set with pearls and lapis lazuli, resounding with the music of Vinas and Murajas, adorned with banners and lamps, and echoing with the tinkle of celestial bells, such a person enjoys all kinds of happiness in heaven for as many years as there are pores in his body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उपवासदिंदिद्दु देहवन्नु त्यजिसिद मानवनु स्वस्थनू संकल्पगळु फलिसिदवनू आगि पापगळन्नु कळॆदुकॊंडु सुखियागुत्तानॆ.
+
+अंथह नरनु उदयिसुत्तिरुव सूर्यनंतॆ प्रकाशिसुव, हेमवर्चस, वैडूर्य-मुक्तामणिगळिंद खचितवाद, वीणा-मृदंगादि वाद्यनादगळिंद कूडिद, पताकॆगळिंदलू दीपगळिंदलू व्याप्तवाद, दिव्य घंटारवगळिंद कूडिद, साविरारु स्त्रीयरिंद कूडिद विमानदल्लि परम सुखवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनश्नन् देहमुत्सृज्य फलं प्राप्नोति मानवः ॥ ६१ ॥  
@@ -1584,6 +1895,11 @@ Such a person rides on a celestial car of golden complexion, of the effulgence o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! अवन शरीरदल्लि ऎष्टु रोमकूपगळिवॆयो अष्टु सहस्र वर्षगळ पर्यंत अवनु दिवियल्लि मोदिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावन्ति रोमकूपाणि तस्य गात्रेषु पाण्डव।  
@@ -1609,6 +1925,11 @@ Such a person rides on a celestial car of golden complexion, of the effulgence o
 There is no Sastra superior to the Veda. There is no person more worthy of reverence than the mother. There is no acquisition superior to that of Righteousness, and no penance superior to fast.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदक्किंतलू मिगिलाद शास्त्रविल्ल. मातृसम गुरुविल्ल. धर्मक्किंतलू हॆच्चिन लाभविल्ल. मत्तु अनशनक्किंतलू मिगिलाद तपस्सिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्ति वेदात् परं शास्त्रं नास्ति मातृसमो गुरुः।  
@@ -1628,6 +1949,11 @@ There is no Sastra superior to the Veda. There is no person more worthy of rever
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लि मत्तु दिवियल्लि ब्राह्मणरिगिंत हॆच्चु पावनरादवरु इल्ल. हागॆये उपवासक्कॆ समनाद तपःकर्मवू इल्लवॆंदु तिळियुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1652,6 +1978,11 @@ There is no Sastra superior to the Veda. There is no person more worthy of rever
 <details><summary>Ganguli</summary>
 
 There is nothing, more sacred, in heaven or earth, than Brahmanas. After the same manner there is no penance that is superior to the observance of fasts. It was by fasts that the deities have succeeded in becoming denizens of heaven. It is by fasts that the Rishis have attained to high success.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विधिवत्तागि उपवासव्रतवन्नु माडि देवतॆगळु त्रिदिववन्नु पडॆदुकॊंडरु. ऋषिगळू कूड उपवासगळिंदले परम सिद्धियन्नु पडॆदुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1679,6 +2010,11 @@ There is nothing, more sacred, in heaven or earth, than Brahmanas. After the sam
 Viswamitra passed a thousand celestial years, confining himself every day to only one meal, and as the consequence thereof attained to the status of a Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धीमंत विश्वामित्रनु ऒंदु सहस्र दिव्यवर्षगळु ऒप्पत्तु ऊटमाडुत्ता कष्टवन्नु सहिसिकॊंडु तपस्सन्नु माडिये विप्रत्ववन्नु पडॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्यवर्षसहस्राणि विश्वामित्रेण धीमता ।  
@@ -1702,6 +2038,11 @@ Viswamitra passed a thousand celestial years, confining himself every day to onl
 <details><summary>Ganguli</summary>
 
 Chyavana and Jamadagni and Vasishtha and Gautama and Bhrigu--all these great Rishis endued with the virtue of forgiveness, have attained to heaven through observance of fasts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+च्यवन, जमदग्नि, वसिष्ठ, गौतम, भृगु – ई ऎल्ल महर्षिगळू उपवासव्रतदिंदले स्वर्गवन्नु पडॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1729,6 +2070,11 @@ Chyavana and Jamadagni and Vasishtha and Gautama and Bhrigu--all these great Ris
 In former days Angiras declared so unto the great Rishis. The man who teaches another the merit of fasts have never to suffer any kind of misery.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ अंगिरस महर्षियु इदन्नु ननगॆ प्रदर्शिसिद्दनु. इदन्नु नित्यवू पालिसुववनु दुःखवन्नु हॊंदुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदमङ्गिरसा पूर्वं महर्षिभ्यः प्रदर्शितम्।  
@@ -1754,6 +2100,11 @@ In former days Angiras declared so unto the great Rishis. The man who teaches an
 <details><summary>Ganguli</summary>
 
 The ordinances about fasts, in their due order, O son of Kunti, have flowed from the great Rishi Angiras. The man who daily reads these ordinances or hears them read, becomes freed from sins of every kind. Not only is such a person freed from every calamity, but his mind becomes incapable of being touched by any kind of fault.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! हीगॆ महर्षि अंगिरसनु उपवासद क्रम विधिगळन्नु यथावत्तागि हेळिदनु. नित्यवू इदन्नु ओदुव अथवा केळुव नरनिगॆ यावुदे पापगळु इरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1785,6 +2136,11 @@ The ordinances about fasts, in their due order, O son of Kunti, have flowed from
 Such a person succeeds in understanding the sounds of all creatures other than human, and acquiring eternal fame, become foremost of his species.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंतह नरोत्तमनु सर्वसंकरगळिंद मुक्तनागुत्तानॆ. अवन मनस्सिनल्लि दोषगळुंटागुवुदिल्ल. अन्ययोनिगळल्लि हुट्टिरुव प्राणिगळ मातन्नू अर्थमाडिकॊळ्ळुत्तानॆ. शाश्वत कीर्तियन्नू हॊंदुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमुच्यते चापि स सर्वसंकरै-  
@@ -1796,6 +2152,11 @@ Such a person succeeds in understanding the sounds of all creatures other than h
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वह सब प्रकारके संकीर्ण पापोंसे छुटकारा पा जाता है तथा उसका मन कभी दोषोंसे अभिभूत नहीं होता। इतना ही नहीं, वह श्रेष्ठ मानव दूसरी योनिमें उत्पन्न हुए प्राणियोंकी बोली समझने लगता है और अक्षय कीर्तिका भागी होता है॥७२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि उपवासविधि ऎन्नुव नूराऒंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

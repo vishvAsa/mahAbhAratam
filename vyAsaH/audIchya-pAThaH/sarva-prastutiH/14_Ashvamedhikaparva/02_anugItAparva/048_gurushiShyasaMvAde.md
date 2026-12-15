@@ -14,6 +14,11 @@ title_full = "048 आत्मा और परमात्माके स्�
 
 आत्मा और परमात्माके स्वरूपका विवेचन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ मोक्ष विषयक गुरु-शिष्यर संवादवन्नु मुंदुवरिसि हेळिदुदु (1-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +38,11 @@ title_full = "048 आत्मा और परमात्माके स्�
 <details><summary>Ganguli</summary>
 
 "Brahmana said, 'Some regard Brahman as a tree. Some regard Brahman as a great forest. Some regard Brahman as unmanifest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “कॆलवरु इदु ब्रह्ममय वृक्षवॆंदू, कॆलवरु इदु ब्रह्ममय महत्तॆंदू, कॆलवरु इदु अव्यक्त पुरुषनॆंदू, कॆलवरु इदु परम अनामयवॆंदू अभिप्रायपडुत्तारॆ. ऎल्लरू इदु अव्ययवाद अव्यक्तदिंद हुट्टिदुदॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _ब्रह्माजीने कहा—_ महर्षिगण! इ�
 <details><summary>Ganguli</summary>
 
 Some regard it as transcendant and freed from every distress. They think that all this is produced from and absorbed into the unmanifest. He who, even for the short space of time that is taken by a single breath, when his end comes, becomes equable, attaining to the self, fits himself for immortality.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मरणकालदल्लि उसिरन्नु मेलक्कॆ ऎळॆदुकॊळ्ळुव कालदल्लियादरू बुद्धियन्नु आत्मनल्लि लीनगॊळिसि समत्ववन्नु हॊंदिदरॆ अदरिंदले अवनु अमृतत्वक्कॆ भागियागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -102,6 +117,11 @@ Some regard it as transcendant and freed from every distress. They think that al
 Restraining the self in the self, even for the space of a wink, one goes, through the tranquillity of the self, to that which constitutes the inexhaustible acquisition of those that are endued with knowledge. Restraining the life-breaths again and again by controlling them according to the method called Pranayama, by the ten or the twelve, he attains to that which is beyond the four and twenty. Thus having first acquired a tranquil soul, one attains to the fruition of all one's wishes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कण्णुमुच्चितॆरॆयुवष्टु कालवादरू मनस्सन्नु आत्मनल्लि समावेशगॊळिसिद्दे आदरॆ अदरिंद लभिसुव मनस्सिन प्रसन्नतॆयिंद विदुषरु हॊंदुव अव्ययवन्नु पडॆयबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निमेषमात्रमपि चेत् संयम्यात्मानमात्मनि ।  
@@ -126,6 +146,11 @@ Restraining the self in the self, even for the space of a wink, one goes, throug
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हत्तु अथवा हन्नॆरडु प्राणायामगळ मूलक पुनः पुनः प्राणगळन्नु संयमदल्लिरिसुव साधकनू कूड इप्पत्नाल्कु तत्त्वगळ आचॆयिरुव इप्पत्तैदनॆयदाद आत्मनन्नु हॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -156,6 +181,11 @@ Restraining the self in the self, even for the space of a wink, one goes, throug
 <details><summary>Ganguli</summary>
 
 When the quality of Goodness predominates in that which arises from the Unmanifest, it becomes fit for immortality. They who are conversant with Goodness applaud it highly, saying that there is nothing higher than Goodness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ मॊदलु आत्मनन्नु प्रसन्नगॊळिसिदवनिगॆ बयसिदुदॆल्लवू दॊरॆयुत्तदॆ. अव्यक्तद आचॆयिरुव सत्त्वरूप आत्मनु अमृतत्त्वनु ऎंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -195,6 +225,11 @@ When the quality of Goodness predominates in that which arises from the Unmanife
 By inference we know that Purusha is dependent on Goodness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्त्वक्किंतलू मिगिलादुदु बेरॆ यावुदू इल्ल ऎंदु तिळिदवरु हेळुत्तारॆ. द्विजरे! पुरुषनु सत्त्ववन्नु आश्रयिसिद्दानॆ ऎंदु अनुमानदिंद तिळिदिरुत्तेवॆ. अन्यथा ई पुरुषनन्नु तलुपलु शक्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुमानाद् विजानीमः पुरुषं सत्त्वसंश्रयम्।  
@@ -227,6 +262,11 @@ By inference we know that Purusha is dependent on Goodness.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्षमॆ, धैर्य, अहिंसॆ, समतॆ, सत्य, सरळतॆ, ज्ञान, त्याग मत्तु संन्यास इवु सात्त्विक वृत्तिगळॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षमा धृतिरहिंसा च समता सत्यमार्जवम्।  
@@ -255,6 +295,11 @@ By inference we know that Purusha is dependent on Goodness.
 <details><summary>Ganguli</summary>
 
 Ye best of regenerate ones, it is impossible to attain to Purusha by any other means. Forgiveness, courage, abstention from harm, equability, truth, sincerity, knowledge, gift, and renunciation, are said to be the characteristics of that course of conduct which arises out of Goodness. It is by this inference that the wise believe in the identity of Purusha and Goodness, There is no doubt in this. Some learned men that are devoted to knowledge assert the unity of Kshetrajna and Nature. This, however, is not correct. It is said that Nature is different from Purusha: that also will imply a want to consideration. Truly, distinction and association should be known (as applying to Purusha and Nature).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदे अनुमानदिंद मनीषिणरु सत्त्व मत्तु पुरुष ऎरडन्नू ऒंदागिये काणुत्तारॆ. इदरल्लि विचारिसुवुदे इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -287,6 +332,11 @@ Ye best of regenerate ones, it is impossible to attain to Purusha by any other m
 Unity and diversity are likewise laid down. That is the doctrine of the learned.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुप्रतिष्ठित ज्ञानवुळ्ळ कॆलवु विद्वांसरु क्षेत्रज्ञ मत्तु सत्त्वगळ एकतॆयु सुळ्ळु ऎंदु अभिप्रायपडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहुरेके च विद्वांसो ये ज्ञानपरिनिष्ठिताः।  
@@ -315,6 +365,11 @@ Unity and diversity are likewise laid down. That is the doctrine of the learned.
 <details><summary>Ganguli</summary>
 
 In the Gnat and Udumbara both unity and diversity are seen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्त्ववु पुरुषनिगिंतलू प्रत्येकवागिदॆ ऎन्नुवुदर कुरितु विचारमाडबेकादुदे इल्ल. तत्त्वतः मत्तु सहजवागि इवु बेरॆ बेरॆयागिवॆ ऎंदु तिळियबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -353,6 +408,11 @@ As a fish in water is different from it, such is the relation of the two (viz., 
 [^g14_14_48_2_n1]: What is said in this Lesson seems to be this: the Unmanifest or Prakriti is that condition in which all the three qualities of Goodness, Passion, and Darkness exist in a state of combination. The unmanifest is the condition existing before creation. When one particular quality, viz., Goodness prevails over the others, there arises Purusha, viz., that from whom everything flows. The relation of Purusha and Nature is both unity and diversity. The three illustrations of the Gnat and the Udumbara the fish and water, and water drops and the lotus leaf, explain the relation between Purusha and Nature. He is in Nature, yet different from it. There is both association and dissociation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये एकत्वदल्लि नानात्ववन्नु विदुषरु कंडिद्दारॆ. अत्तिय हण्णिनल्लिरुव हुळुगळंतॆ एकत्वदल्लि प्रत्येकतॆयू काणुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैवैकत्वनानात्वमिष्यते विदुषां नयः ।  
@@ -377,6 +437,11 @@ As a fish in water is different from it, such is the relation of the two (viz., 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मीनु नीरिगिंत बेरॆयागिद्दरू अदरॊडनॆ कूडिकॊंडे इरुवंतॆ हागु कमलद ऎलॆय मेलिरुव नीरिन बिंदुविगू मत्तु ऎलॆगू इरुव संबंधदंतॆ सत्त्व-पुरुषर संबंधविदॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +472,11 @@ As a fish in water is different from it, such is the relation of the two (viz., 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गुरुवु हेळिदनु: “हीगॆ लोकपितामहनु विप्ररिगॆ हेळलु संशयस्थरागिद्द द्विजसत्तमरु पुनः अवनन्नु केळिदरु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

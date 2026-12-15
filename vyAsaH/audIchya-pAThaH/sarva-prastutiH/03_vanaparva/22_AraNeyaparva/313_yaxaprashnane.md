@@ -14,6 +14,11 @@ title_full = "313 यक्ष और युधिष्ठिरका प्�
 
 यक्ष और युधिष्ठिरका प्रश्नोत्तर तथा युधिष्ठिरके उत्तरसे संतुष्ट हुए यक्षका चारों भाइयोंके जीवित होनेका वरदान देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनु नीरुकुडियलु होदाग सरोवरदल्लिद्द यक्षनु प्रश्नॆगळिगॆ उत्तरिसि नंतर नीरन्नु कुडियलु हेळिदुदु (1-12). प्रश्नॆगळेनॆंदु युधिष्ठिरनु केळुवुदु (13-25). यक्षन प्रश्नॆगळिगॆ युधिष्ठिरनु उत्तरिसिदुदु (26-64). यक्षनु युधिष्ठिरन तम्मंदिरन्नु बदुकिसिदुदु (65-74).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "313 यक्ष और युधिष्ठिरका प्�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Yudhishthira saw his brothers, each possessed of the glory of Indra himself, lying dead like the Regents of the world dropped from their spheres at the end of the Yuga.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अल्लि अवनु शक्रनंतॆ गौरवदिंदिरुव, युगांतदल्लि कॆळगुरुळिबिद्द लोकपालकरंतॆ हतरागिद्द, तम्मंदिरन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +87,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And beholding Arjuna lying dead, with his bow and arrows dropped on the ground, and also Bhimasena and the twins motionless and deprived of life, the king breathed a hot and long sigh, and was bathed in tears of grief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनुर्बाणगळु चॆल्लि निहतनागिद्द अर्जुननन्नु, भीमसेन मत्तु यमळरिब्बरू आयुष्यवन्नु कळॆदुकॊंडु निर्विचेष्टरागिरुवुदन्नु नोडि अवनु दीर्घ बिसिउसिरन्नु बिट्टु, कण्णीरिनिंद तुंबिदवनागि शोकिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -491,6 +506,11 @@ And saying,--It is even so--that virtuous lord of men, immersed in an ocean of g
 'There are no strokes of weapons upon these, nor is any one's foot-print here. The being must be mighty I ween, by whom my brothers have been slain. Earnestly shall I ponder over this, or, let me first drink of the water, and then know all. It may be that the habitually crooked-minded Duryodhana hath caused this water to be secretly placed here by the king of the Gandharvas. What man of sense can trust wicked wight of evil passions with whom good and evil are alike? Or, perhaps, this may be an act of that wicked-souled one through secret messengers of his.' And it was thus that that highly intelligent one gave way to diverse reflections. He did not believe that water to have been tainted with poison, for though dead no corpse-like pallor was on them. 'The colour on the faces of these my brothers hath not faded!' And it was thus that Yudhishthira thought.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ई वीररु यारिंद कॆळगुरुळिसल्पट्टरु?” ऎंदु बुद्धियिंद चिंतिसतॊडगिदनु. “इल्लि एनू शस्त्रप्रहारवागिल्ल. यार हॆज्जॆयू इल्लि काणिसुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ संस्तभ्य धर्मात्मा तदाऽऽत्मानं तपोयुतः।  
@@ -532,6 +552,13 @@ And saying,--It is even so--that virtuous lord of men, immersed in an ocean of g
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न ई तम्मंदिरन्नु कॊंदिरुवुदु ऒंदु महाभूतवॆंदु ननगन्निसुत्तदॆ. ई नीरन्नु कुडिद नंतर एकाग्रचित्तदिंद योचिसुत्तेनॆ.
+
+अथवा इदु सततवू कॆट्टबुद्धिय गांधारराजनु दुर्योधनन आदेशदंतॆ नडॆसिद कॆलसविरबहुदे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकाग्रं चिन्तयिष्यामि पीत्वा वेत्स्यामि वा जलम्।  
@@ -569,6 +596,11 @@ And saying,--It is even so--that virtuous lord of men, immersed in an ocean of g
 And the king continued, 'Each of these foremost of men was like unto a mighty cataract.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कार्य अकार्यगळन्नु समवॆंदे तिळिदिरुव यार मेलॆ ताने दुर्मति अकृतात्म वीरनु विश्वासवन्निडुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गान्धारराजरचितं सततं जिह्मबुद्धिना ।  
@@ -601,6 +633,11 @@ And the king continued, 'Each of these foremost of men was like unto a mighty ca
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा इदु दुरात्म पुरुषर गूढ प्रयोगविरबहुदे?” हीगॆ आ महाबाहुवु बहुविधदल्लि चिंतिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवेदिति महाबुद्धिर्बहुधा तदचिन्तयत् ।  
@@ -631,6 +668,11 @@ And the king continued, 'Each of these foremost of men was like unto a mighty ca
 Who, therefore, save Yama himself who in due time bringeth about the end of all things, could have baffled them thus.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नन्न तम्मंदिर मुखवर्णवु प्रसन्नवागिये इद्दुदरिंद ई नीरु विषदिंद दूषितवागिरलिक्किल्ल” ऎंदू योचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृतानामपि चैतेषां विकृतं नैव जायते।  
@@ -655,6 +697,11 @@ Who, therefore, save Yama himself who in due time bringeth about the end of all 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“यमनल्लदे इन्न्यारु ई महाबलशालि पुरुषसत्तमरन्नु ऒब्बॊब्बरन्ने अलॆगळंतॆ हॊडॆदु उरुळिसिद्दारु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -697,6 +744,11 @@ Who, therefore, save Yama himself who in due time bringeth about the end of all 
 And having concluded this for certain, he began to perform his ablutions in that lake.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ निर्धरिसिद अवनु आ नीरिन बळिहोगि नीरन्नु तॆगॆदुकॊळ्ळलु, अंतरिक्षदिंद केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतेन व्यवसायेन तत् तोयं व्यवगाढवान्।  
@@ -728,6 +780,11 @@ And having concluded this for certain, he began to perform his ablutions in that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “शैवल मत्तु मीनुगळन्नु तिन्नुव बकनु नानु. निन्न तम्मंदिरु नन्निंदले प्रेतवशवन्नु पडॆदिद्दारॆ. राजपुत्र! नानु केळुव ई प्रश्नॆगळिगॆ उत्तरवन्नु कॊडदे इद्दरॆ नीनु ऐदनॆयवनागुत्तीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -770,6 +827,11 @@ And while he descended into it, he heard these words from the sky, uttered by th
 Do not, O child, act rashly! This lake hath already been in my possession. Having answered my questions first, do thou, O Kunti's son, drink and carry away (as much as thou requirest)!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! साहसवन्नु माडबेड. इदु नन्न पूर्वपरिग्रह. कौंतेय! प्रश्नॆगळिगॆ उत्तरिसि नीरन्नु हिडिदु कुडि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा तात साहसं कार्षीर्मम पूर्वपरिग्रहः।  
@@ -798,6 +860,11 @@ Do not, O child, act rashly! This lake hath already been in my possession. Havin
 <details><summary>Ganguli</summary>
 
 Hearing these words, Yudhishthira said, 'Art thou the foremost of the Rudras, or of the Vasus, or of the Marutas? I ask, what god art thou? This could not have been done by a bird!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “नानु केळुत्तिद्देनॆ - नीनु यारु? रुद्रर, वसुगळ अथवा मरुतर नायकनो? अथवा देवनो? इदु पक्षिय कृत्यवल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -835,6 +902,11 @@ _युधिष्ठिर बोले—_ मैं पूछता हू�
 Who is it that hath overthrown the four mighty mountains, viz., the Himavat, the Paripatra, the Vindhya, and the Malaya? Great is the feat done by thee, thou foremost of strong persons!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारु तन्न तेजस्सिनिंद नाल्कु पर्वतगळन्नु – हिमालय, पारियात्र, विंध्य मत्तु मलयगळन्नु – कॆळगुरुळिसिद्दानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिमवान् पारियात्रश्च विन्ध्यो मलय एव च।  
@@ -860,6 +932,11 @@ Who is it that hath overthrown the four mighty mountains, viz., the Himavat, the
 <details><summary>Ganguli</summary>
 
 Those whom neither gods, nor Gandharvas nor Asuras, nor Rakshasas could endure in mighty conflict, have been slain by thee!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बलवंतरल्लि श्रेष्ठने! नीनु अतीव महत्कार्यवन्नु माडिद्दीयॆ. देवतॆगळू, गंधर्वरू, असुररू, राक्षसरू माडलागद महाद्भुतवन्नु नीनु माडिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -891,6 +968,13 @@ Those whom neither gods, nor Gandharvas nor Asuras, nor Rakshasas could endure i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु निन्न कार्यवन्नु तिळिदिल्ल. निन्न इंगितवन्नु तिळिदिल्ल. महा कुतूहलवु नन्नल्लि हुट्टिदॆ मत्तु महा उद्वेगवु ननगागिदॆ.
+
+यारिंद ई रीति उद्विग्नहृदयनागिद्देनो मत्तु तलॆयल्लि ज्वरवु उंटागिदॆयो आ भगवाननल्लि केळुत्तिद्देनॆ. इल्लि निंतिरुववनु यारु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -927,6 +1011,11 @@ Those whom neither gods, nor Gandharvas nor Asuras, nor Rakshasas could endure i
 <details><summary>Ganguli</summary>
 
 Therefore, exceedingly wonderful is the deed done by thee! I do not know what thy business may be, nor do I know thy purpose. Therefore, great is the curiosity and fear also that have taken possession of me? My mind is greatly agitated, and as my head also is aching, I ask thee, therefore, O worshipful one, who art thou that stayest here?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “निनगॆ मंगळवागलि! नानु यक्ष. जलचर पक्षियल्ल. नन्निंदले निन्न ई महौजस तम्मंदिरॆल्लरू हतरागिद्दारॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -972,6 +1061,13 @@ Hearing these words the Yaksha said, 'I am, good betide thee, a Yaksha, and not 
 Vaisampayana continued, 'Hearing these accursed words couched in harsh syllabus, Yudhishthira, O king, approaching the Yaksha who had spoken then, stood there. And that bull among the Bharatas then beheld that Yaksha of unusual eyes and huge body tall like a palmyra-palm and looking like fire or the Sun, and irresistible and gigantic like a mountain, staying on a tree, and uttering a loud roar deep as that of the clouds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! यक्षनु हेळिद आ अमंगळ ऒरटु मातन्नु केळिद अवनु हत्तिर होदनु.
+
+आग आ भरतर्षभनु सेतुवॆय मेलॆ निंतिद्द विरूपाक्ष, ताळॆय वृक्षदंतॆ महाकाय, सुडुत्तिरुव सूर्यनंतिरुव, पर्वतोपमवागि निंतु अदृश्यनागि गुडुगिनंतॆ गंभीरध्वनियल्लि मातनाडि हॆदरिकॆयुन्नुंटुमाडुत्तिद्द महाबलनन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तामशिवां श्रुत्वा वाचं स परुषाक्षराम् ॥ ३७ ॥  
@@ -1014,6 +1110,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “राजन्! नानु ऎष्टु तडॆदरू निन्न ई तम्मंदिरु बलवंतवागि नीरन्नु तॆगॆदुकॊळ्ळलु प्रयत्निसिदरु. आदुदरिंद नानु अवरन्नु मुगिसिदॆ.
+
+राजन्! प्राणदिंद उळियलु बयसुव यारिगू ई नीरु कुडियलिक्किल्ल. पार्थ! नन्न हळॆय आस्तियाद इदर मेलॆ साहसमाडबेड. कौंतेय! नन्न प्रश्नॆगळिगॆ उत्तरिसिद नंतर ई नीरन्नु तॆगॆदु कुडियबहुदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1063,6 +1166,13 @@ And the Yaksha said, 'These thy brothers, O king, repeatedly forbidden by me, wo
 How can one have a second? And, O king, how can one acquire intelligence?' Yudhishthira answered, 'It is by the (study of the) Srutis that a person becometh learned; it is by ascetic austerities that one acquireth what is very great: it is by intelligence that a person acquireth a second and it is by serving the old that one becometh wise.' The Yaksha asked, 'What constituteth the divinity of the Brahmanas?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “यक्ष! नानु निन्न ई हळॆय आस्तियन्नु उल्लंघिसलु बयसुवुदिल्ल. याकॆंदरॆ संतनु इदन्नु ऒप्पुवुदिल्ल.
+
+प्रभो! पुरुषनु तन्न आत्मनिंद आत्मनिगॆ हेगॆ हेळिकॊळ्ळुत्तानो हागॆ निन्न प्रश्नॆगळिगॆ, ननगॆ तिळिदहागॆ, उत्तरिसुत्तेनॆ. नन्नन्नु केळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चाहं कामये यक्ष तव पूर्वपरिग्रहम्।  
@@ -1100,6 +1210,13 @@ _युधिष्ठिरने कहा—_ यक्ष! मैं तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “आदित्य[^bmr_03_297_297_1]नन्नु यावुदु उदयिसुत्तदॆ मत्तु अवनॊंदिगॆ संचरिसुववरु यारु? यावुदु अवनन्नु मुळुगिसुत्तदॆ मत्तु अवनु यावुदर आधारद मेलिद्दानॆ?”
+
+[^bmr_03_297_297_1]: इल्लि महाभारत व्याख्यानकार नीलकंठनु आदित्य ऎंब शब्धक्कॆ आत्म ऎंदु अर्थैसिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं स्विदादित्यमुन्नयति के च तस्याभितश्चराः।  
@@ -1129,6 +1246,15 @@ _यक्षने पूछा—_ सूर्यको कौन ऊपर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “ब्रह्म[^bmr_03_297_297_2]नु आदित्यनन्नु उदयिसुत्तानॆ. देवतॆगळु अवन अभिचररु. धर्मवु अवनन्नु अस्तगॊळिसुत्तदॆ मत्तु सत्यदल्लि अवनु प्रतिष्ठितनागिद्दानॆ[^bmr_03_297_297_3].”
+
+[^bmr_03_297_297_2]: इल्लि नीलकंठनु ब्रह्म ऎंब शब्धक्कॆ वेद ऎंदु अर्थैसिद्दानॆ.
+
+[^bmr_03_297_297_3]: नीलकंठन प्रकार ई ऎरडु श्लोकगळु (श्लोक 26 मत्तु 27) भौतिक वाद सूर्यन कुरितल्लदे आध्यात्मिकवाद आत्मन कुरितागिदॆ. यक्षन ई प्रश्नॆगळु मत्तु युधिष्ठिरन उत्तरगळु आत्मन कुरितागिवॆ. वेदवु अंदरॆ ज्ञानवु आत्मनन्नु उदयिसुत्तदॆ. शम-दम मॊदलादवुगळे आत्मन परिचररु. धर्म अंदरॆ कर्म-उपासनॆगळे आत्मवन्नु अस्तगॊळिसुत्तदॆ. सत्यदल्लिये आत्मन नॆलॆयिरुवुदु. यक्षन प्रतियॊंदु प्रश्नॆ मत्तु युधिष्ठिरन उत्तरद विश्लेषणॆयन्नु आंग्लभाषॆयल्लि कॆ. बालसुब्रमणिय ऐयर् माडिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1167,6 +1293,11 @@ _युधिष्ठिर बोले—_ ब्रह्म सूर्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “यावुदरिंद ओर्वनु श्रोत्रियागुत्तानॆ? यावुदर मूलक ओर्वनु महागतियन्नु पडॆयुत्तानॆ? राजन्! यावुदरिंद ऎरडनॆयदन्नु पडॆयुत्तानॆ मत्तु यावुदरिंद ओर्वनु बुद्धिवंतनागुत्तानॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केनस्विच्छ्रोत्रियो भवति केनस्विद्‌ विन्दते महत्।  
@@ -1199,6 +1330,11 @@ _यक्षने पूछा—_ राजन्! मनुष्य श्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “शृतियिंद श्रोत्रनागुत्तानॆ. तपस्सिनिंद महत्तन्नु पडॆयुत्तानॆ. धृतियिंद ऎरडनॆयवनागुत्तानॆ. वृद्धर सेवॆयिंद बुद्धिवंतनागुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतेन श्रोत्रियो भवति तपसा विन्दते महत्।  
@@ -1228,6 +1364,11 @@ _युधिष्ठिर बोले—_ वेदाध्ययनके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “ब्राह्मणर देवत्ववु यावुदु? संतरिगिरुवंतॆ अवर धर्म यावुदु? अवर मनुष्यत्ववेनु? असंतरिगिरुवंतॆ अवरल्लिरुवुदु यावुदु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1266,6 +1407,11 @@ _यक्षने पूछा—_ ब्राह्मणोंमें द
 What even is their practice that is like that of the pious?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “स्वाध्यायवु इवर देवत्ववु. तपस्सु इवर सत्व. मरणवु इवर मनुष्य भाव मत्तु परिवादवु इवर असत्व.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वाध्याय एषां देवत्वं तप एषां सतामिव।  
@@ -1301,6 +1447,11 @@ _युधिष्ठिर बोले—_ वेदोंका स्वा
 What also is the human attribute of the Brahmanas? And what practice of theirs is like that of the impious?' Yudhishthira answered, 'The study of the Vedas constitutes their divinity: their asceticism constitutes behaviour that is like that of the pious; their liability to death is their human attribute and slander is their impiety.' The Yaksha asked, 'What institutes the divinity of the Kshatriyas? What even is their practice that is like that of the pious? What is their human attribute?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “क्षत्रियर देवत्ववु यावुदु? संतरिगिरुवंतॆ अवर धर्मवु यावुदु? अवर मनुष्यत्ववेनु? असंतरिगिरुवंतॆ अवरल्लिरुवुदु यावुदु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं क्षत्रियाणां देवत्वं कश्च धर्मः सतामिव।  
@@ -1325,6 +1476,11 @@ _यक्षने पूछा—_ क्षत्रियोंमें द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “आयुधगळु इवर देवत्व. यज्ञवु इवर सत्व. भयवे इवर मनुष्य भाव मत्तु परित्यागवु इवर असत्व.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1367,6 +1523,11 @@ _युधिष्ठिर बोले—_ बाणविद्या क्
 And what practice of theirs is like that of the impious?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “यज्ञदल्लि ऒंदु सामवु यावुदु? यज्ञदल्लि ऒंदु यजुवु यावुदु? यज्ञवन्नु कडिमॆमाडुव ऒंदु यावुदु? यज्ञवु अतियागदंतॆ माडुव ऒंदु यावुदु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमेकं यज्ञियं साम किमेकं यज्ञियं यजुः।  
@@ -1397,6 +1558,11 @@ _यक्षने पूछा—_ कौन एक वस्तु यज्�
 Yudhishthira answered, 'Arrows and weapons are their divinity: celebration of sacrifices is that act which is like that of the pious: liability to fear is their human attribute; and refusal of protection is that act of theirs which is like that of the impious.' The Yaksha asked, 'What is that which constitutes the Sama of the sacrifice? What the Yajus of the sacrifice? What is that which is the refuge of a sacrifice?
 
 And what is that which sacrifice cannot do without?' Yudhishthira answered, 'Life is the Sama of the sacrifice; the mind is the Yajus of the sacrifice: the Rik is that which is the refuge of the sacrifice; and it is Rik alone which sacrifice cannot do without.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “प्राणवे यज्ञद ऒंदु साम. मनस्से यज्ञद यजु. माते यज्ञवन्नु कडिमॆमाडुवंतहुदु. यज्ञवे यज्ञवन्नु मीरबल्लदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1434,6 +1600,11 @@ _युधिष्ठिर बोले—_ प्राण ही यज्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “केळगॆ बीळुवुदरल्लि श्रेष्ठवु यावुदु? कॆळगॆ होगुववुगळल्लि श्रेष्ठवु यावुदु? निंतिरुववुगळल्लि श्रेष्ठवु यावुदु? मातनाडुववुगळल्लि श्रेष्ठवु यावुदु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किंस्विदावपतां श्रेष्ठं किंस्विन्निवपतां वरम्।  
@@ -1464,6 +1635,11 @@ _यक्षने पूछा—_ खेती करनेवालोंक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “कॆळगॆ बीळुववुगळल्लि मळॆये श्रेष्ठ. कॆळगॆ होगुववुगळल्लि बीजवे श्रेष्ठ. निंतिरुववुगळल्लि गोवुगळे श्रेष्ठ. मातनाडुववरल्लि पुत्रने श्रेष्ठ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्षमावपतां श्रेष्ठं बीजं निवपतां वरम्।  
@@ -1493,6 +1669,11 @@ _युधिष्ठिर बोले—_ खेती करनेवाल
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “यारु इंद्रियगळिंद विषयगळन्नु अनुभविसुत्तानॆ, बुद्धिवंतनागिद्दानॆ, लोकपूजितनागिद्दानॆ, सर्वभूतगळिंद गौरविसल्पडुत्तानॆ, उसिराडुत्तानॆ आदरू जीवंतनागिल्ल?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1536,6 +1717,11 @@ _यक्षने पूछा—_ ऐसा कौन पुरुष है,
 The Yaksha asked, 'What is of the foremost value to those that cultivate?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “यारु ऐवरिगॆ - देवतॆगळिगॆ, अतिथिगळिगॆ, भृत्यरिगॆ, पितृगळिगॆ मत्तु आत्मनिगॆ - कॊडुवुदिल्लवो अवनु उसिराडुत्तिद्दरू जीवितनागिरुववनल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवतातिथिभृत्यानां पितॄणामात्मनश्च यः ।  
@@ -1565,6 +1751,11 @@ _युधिष्ठिरने कहा—_ जो देवता, अत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “भूमिगिंतलू भारवादुदु यावुदु? आकाशक्किंतलू ऎत्तरवादुदु यावुदु? गाळिगिंतलू वेगवादुद्दु यावुदु? मनुष्यरिगिंतलू हॆच्चिन संख्यॆयल्लिरुवुदु यावुदु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1601,6 +1792,11 @@ _यक्षने पूछा—_ पृथ्वीसे भी भार�
 What is of the foremost value to those that sow?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु:” तायियु भूमिगिंतलू भार. तंदॆयु आकाशक्किंतलू ऎत्तर. मनस्सु गाळिगिंतलू शीघ्र. संख्यॆयल्लि चिंतॆगळु मनुष्यरिगिंतलू हॆच्चु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माता गुरुतरा भूमेः खात् पितोच्चतरस्तथा।  
@@ -1625,6 +1821,11 @@ _युधिष्ठिर बोले—_ माताका गौरव �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “यावुदु मलगिरुवागलू कण्णुमुच्चुवुदिल्ल? यावुदु हुट्टिदरू चलिसुवुदिल्ल? यावुदक्कॆ हृदयविल्ल? यावुदु वेगवागिरुवाग बॆळॆयुत्तदॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1661,6 +1862,11 @@ _यक्षने पूछा—_ कौन सोनेपर भी आँ�
 What is of the foremost value to those that wish for prosperity in this world?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “मीनु मलगिद्दरू कण्णन्नु मुच्चुवुदिल्ल. अंडवु हुट्टिदरू चलिसुवुदिल्ल. कल्लिगॆ हृदयविल्ल. नदियु वेगदल्लिरुवाग बॆळॆयुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्स्यः सुप्तो न निमिषत्यण्डं जातं न चोपति।  
@@ -1690,6 +1896,11 @@ _युधिष्ठिर बोले—_ मछली सोनेपर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “प्रयाणिकन मित्रनु यारु? मनॆयल्लि मित्रनु यारु? रोगिय मित्रनु यारु? मृत्युहॊंदिदवन मित्रनारु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1726,6 +1937,11 @@ _यक्षने पूछा—_ प्रवासी (परदेशक�
 <details><summary>Ganguli</summary>
 
 And what is of the foremost value to those that bring forth?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “जॊतॆगॆ प्रयाणिसुववनु प्रयाणिकन मित्र. मनॆयल्लि पत्नियु मित्रळु. रोगिगॆ वैद्यनु मित्र. मरणहॊंदिदवनिगॆ दानवु मित्र.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1818,6 +2034,11 @@ _युधिष्ठिर बोले—_ अग्नि समस्त �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “ऒंटियागि संचरिसुवुदु यावुदु? यावुदु हुट्टि पुनः हुट्टुत्तदॆ? हिमक्कॆ चिकित्सॆयु यावुदु? अति दॊड्ड जागवु यावुदु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किंस्विदेको विचरते जातः को जायते पुनः।  
@@ -1847,6 +2068,11 @@ _यक्षने पूछा—_ अकेला कौन विचरत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “सूर्यनु ऒंटियागि संचरिसुत्तानॆ. चंद्रनु पुनः हुट्टुत्तानॆ. अग्नियु हिमद चिकित्सॆ. भूमियु अति दॊड्ड जाग.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1885,6 +2111,11 @@ _युधिष्ठिर बोले—_ सूर्य अकेला �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “धर्मद ऒंदु पदवु यावुदु? यसस्सिन ऒंदु पदवु यावुदु? स्वर्गद ऒंदु पदवु यावुदु? सुखद ऒंदु पदवु यावुदु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किंस्विदेकपदं धर्म्यं किंस्विदेकपदं यशः।  
@@ -1920,6 +2151,11 @@ _यक्षने पूछा—_ धर्मका मुख्य स्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “दक्षतॆयु धर्मद ऒंदु पद. दानवु यशस्सिन ऒंदु पद. सत्यवु स्वर्गद ऒंदु पद, शीलवु सुखद ऒंदु पद.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दाक्ष्यमेकपदं धर्म्यं दानमेकपदं यशः।  
@@ -1949,6 +2185,11 @@ _युधिष्ठिर बोले—_ धर्मका मुख्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “मनुष्यन आत्मवु यावुदु? दैवकृत सखनु यारु? अवन उपजीवनवु यावुदु? अवन परायणवु यावुदु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1980,6 +2221,11 @@ _यक्षने पूछा—_ मनुष्यकी आत्मा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पुत्रनु मनुष्यन आत्म. भार्यॆयु देवकृत सखि. पर्जन्यवु अवन उपजीवन मत्तु दानवु अवन परायण.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्र आत्मा मनुष्यस्य भार्या दैवकृतः सखा।  
@@ -2005,6 +2251,11 @@ _युधिष्ठिर बोले—_ पुत्र मनुष्य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “धनिगळ उत्तमत्ववु यावुदु? संपत्तुगळल्लि यावुदु उत्तम संपत्तु? लाभगळल्लि अनुत्तमवादुदु यावुदु? सुखगळल्लि उत्तमवादुदु यावुदु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धन्यानामुत्तमं किंस्विद् धनानां स्यात्‌ किमुत्तमम्।  
@@ -2029,6 +2280,11 @@ _यक्षने पूछा—_ धन्यवादके योग्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “दक्षतॆयु धनिगळिगॆ उत्तम. धनवु उत्तमवॆंदु केळिद्देवॆ. आरोग्यवु लाभगळल्लि श्रेष्ठ. सुखगळल्लि तृप्तियु उत्तम.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2067,6 +2323,11 @@ _युधिष्ठिर बोले—_ धन्य पुरुषों
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “लोकदल्लि परम धर्मवु यावुदु? सदाफलवन्नु नीडुवु धर्मवु यावुदु? नियमदल्लिद्दु यावुदु शोकिसुवुदिल्ल? यावुदरिंद संबंधवु जीर्णवागुवुदिल्ल?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कश्च धर्मः परो लोके कश्च धर्मः सदाफलः।  
@@ -2104,6 +2365,11 @@ _यक्षने पूछा—_ लोकमें श्रेष्ठ �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “क्रूरनागिल्लदिरुवुदे परम धर्म. त्रयीधर्मवु सदा फलवन्नु नीडुत्तदॆ. निग्रहिसिद मनवु शोकिसुवुदिल्ल. सज्जनरॊंदिन संबंधवु जीर्णवागुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आनृशंस्यं परो धर्मस्त्रयीधर्मः सदाफलः।  
@@ -2135,6 +2401,11 @@ _युधिष्ठिर बोले—_ लोकमें दया श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “यावुदन्नु तॊरॆदु प्रीतिपात्रनागुत्तानॆ? यावुदन्नु तॊरॆदु शोकिसुवुदिल्ल? यावुदन्नु तॊरॆदु धनवंतनागुत्तानॆ? यावुदन्नु तॊरॆदु सुखियागुत्तानॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2169,6 +2440,11 @@ _यक्षने पूछा—_ किस वस्तुको त्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “अभिमानवन्नु तॊरॆदु प्रीतिपात्रनागुत्तानॆ. सिट्टन्नु तॊरॆदु शोकिसुवुदिल्ल. आसॆगळन्नु तॊरॆदु धनवंतनागुत्तानॆ. लोभवन्नु तॊरॆदु सुखियागुत्तानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2307,6 +2583,11 @@ _युधिष्ठिर बोले—_ जगत् अज्ञानस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “पुरुषनु हेगॆ सायुत्तानॆ? राष्ट्रवु हेगॆ सायुत्तदॆ? श्राद्धवु हेगॆ सायुत्तदॆ? यज्ञवु हेगॆ सायुत्तदॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृतः कथं स्यात् पुरुषः कथं राष्ट्रं मृतं भवेत्।  
@@ -2331,6 +2612,11 @@ _यक्षने पूछा—_ पुरुष किस प्रका�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “बडतनदल्लि पुरुषनु सायुत्तानॆ. राजनिल्लदे राष्ट्रवु सायुत्तदॆ. श्रोत्रियिल्लदे श्राद्धवु सायुत्तदॆ. दक्षिणॆयिल्लदे यज्ञवु सायुत्तदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2361,6 +2647,11 @@ _युधिष्ठिर बोले—_ दरिद्र पुरुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “पार्थ! सरियाद दिक्कु यावुदु? यावुदन्नु नीरॆंदु हेळुत्तारॆ? यावुदु अन्न? यावुदु विष? श्राद्धद कालवन्नु हेळि नंतर नीरन्नु तॆगॆदु कुडि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2398,6 +2689,11 @@ And what, of happiness?' Yudhishthira answered,--'Liberality is the highest refu
 What is that which, if renounced, maketh one wealthy? And what is that which if renounced, maketh one happy?' Yudhishthira answered,--'Pride, if renounced, maketh one agreeable; wrath, if renounced leadeth to no regret: desire, if renounced, maketh one wealthy: and avarice, if renounced, maketh one happy.' The Yaksha asked,--'For what doth one give away to Brahmanas? For what to mimes and dancers? For what to servants? And for what to king?' Yudhishthira answered,--'It is for religious merit that one giveth away to Brahmanas: it is for fame that one giveth away to mimes and dancers: it is for supporting them that one giveth away to servants: and it is for obtaining relief from fear that one giveth to kings.' The Yaksha asked,--'With what is the world enveloped? What is that owing to which a thing cannot discover itself? For what are friends forsaken? And for what doth one fail to go to heaven?' Yudhishthira answered,--'The world is enveloped with darkness. Darkness doth not permit a thing to show itself. It is from avarice that friends are forsaken. And it is connection with the world for which one faileth to go to heaven.' The Yaksha asked,--'For what may one be considered as dead? For what may a kingdom be considered as dead? For what may a Sraddha be considered as dead? And for what, a sacrifice?' Yudhishthira answered,--'For want of wealth may a man be regarded as dead. A kingdom for want of a king may be regarded as dead.
 
 A Sraddha that is performed with the aid of a priest that hath no learning may be regarded as dead. And a sacrifice in which there are no gifts to Brahmanas is dead.' The Yaksha asked,--'What constitutes the way? What, hath been spoken of as water? What, as food? And what, as poison? Tell us also what is the proper time of a Sraddha, and then drink and take away as much as thou likest!' Yudhishthira answered,--'They that are good constitute the way. Space hath been spoken of as water. The cow is food. A request is poison. And a Brahmana is regarded as the proper time of a Sraddha. I do not know what thou mayst think of all this, O Yaksha?' The Yaksha asked,--'What hath been said to be the sign of asceticism? And what is true restraint? What constitutes forgiveness. And what is shame?' Yudhishthira answered,--'Staying in one's own religion is asceticism: the restraint of the mind is of all restraints the true one: forgiveness consists in enduring enmity; and shame, in withdrawing from all unworthy acts.' The Yaksha asked,--'What, O king is said to be knowledge?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “संतरु दिक्कु, आकाशवु नीरु, गोवु अन्न, प्रार्थनॆयु विष, ब्राह्मणनु श्राद्धक्कॆ सरियाद काल अथव यक्ष! निन्न अभिप्राय बेरॆयागिदॆये?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3355,6 +3651,11 @@ What doth he gain that hath many friends?
 And what he, that is devoted to virtue?'--Yudhishthira answered,--'He that speaketh agreeable words becometh agreeable to all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “परंतप! नीनु नन्न प्रश्नॆगळिगॆ सरियागि उत्तरिसिद्दीयॆ. ईग हेळु. पुरुषनु यारु मत्तु याव नरनु सर्व संपत्तन्नू हॊंदिद्दानॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्याख्याता मे त्वया प्रश्ना याथातथ्यं परंतप।  
@@ -3380,6 +3681,11 @@ _यक्षने पूछा—_ परंतप! तुमने मेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “प्रसिद्ध पुण्य कर्मियु दिव मत्तु भूमिगळन्नु मुट्टुत्तानॆ. ऎल्लियवरॆगॆ अवनु प्रसिद्धनागिरुत्तानो अल्लियवरॆगॆ अवनन्नु पुरुषनॆंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिवं स्पृशति भूमिं च शब्दः पुण्येन कर्मणा।  
@@ -3403,6 +3709,11 @@ _युधिष्ठिर बोले—_ जिस व्यक्तिक
 <details><summary>Ganguli</summary>
 
 He that acteth with judgment obtaineth whatever he seeketh. He that hath many friends liveth happily. And he that is devoted to virtue obtaineth a happy state (in the next world).'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारिगॆ प्रिय-अप्रियगळु, सुख-दुःखगळु मत्तु हागॆये भूत-भविष्यगळु समनागिरुत्तवॆयो आ नरने सर्वधनिक.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3455,6 +3766,11 @@ He that acteth with judgment obtaineth whatever he seeketh. He that hath many fr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “राजन्! पुरुष मत्तु सर्वधनी नररन्नु सरियागि व्याख्यायिसिद्दीयॆ. आदुदरिंद निन्न तम्मंदिरल्लि नीनु बयसिद ऒब्बनु जीविसुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्याख्यातः पुरुषो राजन् यश्च सर्वधनी नरः।  
@@ -3489,6 +3805,11 @@ Answer these four questions of mine and let thy dead brothers revive.' Yudhishth
 As long as that report lasteth, so long is a person to whom the agreeable and the disagreeable, weal and woe, the past and the future, are the same, is said to possess every kind of wealth.' The Yaksha said,--'Thou hast, O king truly answered who is a man, and what man possesseth every kind of wealth. Therefore, let one only amongst thy brothers, whom thou mayst wish, get up with life!' Yudhishthira answered,--'Let this one that is of darkish hue, whose eyes are red, who is tall like a large Sala tree, whose chest is broad and arms long, let this Nakula, O Yaksha, get up with life!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “यक्ष! कॆंपुकण्णिन, कप्पुबण्णद, शालदंतॆ ऎत्तरवागि बॆळॆदिरुव, विशाल ऎदॆय, महाबाहु नकुलनु जीविसलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्यामो य एष रक्ताक्षो बृहच्छाल इवोत्थितः।  
@@ -3517,6 +3838,11 @@ _युधिष्ठिर बोले—_ यक्ष! यह जो श्
 <details><summary>Ganguli</summary>
 
 The Yaksha rejoined,-'This Bhimasena is dear unto thee, and this Arjuna also is one upon whom all of you depend! Why, then, O king dost thou, wish a step-brother to get up with his life!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “राजन्! निनगॆ प्रियनादवनु भीमसेन. अर्जुनन मेलॆ नीनु अवलंबिसिरुवॆ. हीगिरुवाग यावकारणक्कॆ अवर मलसहोदर नकुलनु जीवंतनागलु बयसुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3551,6 +3877,11 @@ _यक्षने कहा—_ राजन्! यह तुम्हार�
 How canst thou, forsaking Bhima whose strength is equal to that of ten thousand elephants, wish Nakula to live?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हत्तुसाविर आनॆगळ समान बलवुळ्ळ भीमनन्नु बिट्टु नकुलनु जीवंतनागलु एकॆ बयसुत्तीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य नागसहस्रेण दशसंख्येन वै बलम्।  
@@ -3580,6 +3911,11 @@ How canst thou, forsaking Bhima whose strength is equal to that of ten thousand 
 <details><summary>Ganguli</summary>
 
 People said that this Bhima was dear to thee. From what motive then dost thou wish a step-brother to revive?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेनने निनगॆ प्रियनादवनॆंदु जनरु हेळुत्तारॆ. हागिरुवाग याव भावनॆयिंद निन्न ई मलतायिय मगनु जीवंतनागलु बयसुत्तीयॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3612,6 +3948,11 @@ People said that this Bhima was dear to thee. From what motive then dost thou wi
 Forsaking Arjuna the might of whose arm is worshipped by all the sons of Pandu, why dost thou wish Nakula to revive?' Yudhishthira said,--'If virtue is sacrificed, he that sacrificeth it, is himself lost. So virtue also cherisheth the cherisher. Therefore taking care that virtue by being sacrificed may not sacrifice us, I never forsake virtue. Abstention from injury is the highest virtue, and is, I ween, even higher than the highest object of attainment. I endeavour to practise that virtue.
 
 Therefore, let Nakula, O Yaksha, revive! Let men know that the king is always virtuous! I will never depart from my duty. Let Nakula, therefore, revive!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यार बाहुबलवन्नु सर्व पांडवरू आश्रयिसिरुवरो आ अर्जुननन्नु बिट्टु एकॆ नकुलनु जीवंतवागिरलु बयसुत्तीयॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3659,6 +4000,11 @@ _युधिष्ठिर बोले—_ यदि धर्मका न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “क्रूरनागिरदे इरुवुदु परम धर्म. इदर परम अर्थवु ननगॆ तिळिदिदॆ. यक्ष! नानु क्रूरनागुवुदिल्ल. आदुदरिंद नकुलनु जीविसलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आनृशंस्यं परो धर्मः परमार्थाच्च मे मतम्।  
@@ -3683,6 +4029,11 @@ _युधिष्ठिर बोले—_ यदि धर्मका न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्नन्नु धर्मशीलराजनॆंदु सदा मानवरु तिळिदिद्दारॆ. स्वधर्मदिंद विचलितनागुवुदिल्ल. आदुदरिंद यक्ष! नकुलनु बदुकलि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3740,6 +4091,11 @@ My father had two wives, Kunti and Madri. Let both of them have children. This i
 As Kunti is to me, so also is Madri. There is no difference between them in my eye. I desire to act equally towards my mothers. Therefore, let Nakula live?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंतियु हेगो हागॆ माद्रियू कूड. अवरिब्बर मध्यॆ ननगॆ भेदविल्ल. इब्बरु तायंदिरू समवागिरबयसुत्तेनॆ. आदुदरिंद यक्ष! नकुलनु जीविसलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा कुन्ती तथा माद्री विशेषो नास्ति मे तयोः।  
@@ -3775,6 +4131,11 @@ As Kunti is to me, so also is Madri. There is no difference between them in my e
 The Yaksha said,--'Since abstention from injury is regarded by thee as higher than both profit and pleasure, therefore, let all thy brothers live, O bull of Bharata race!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “भरतर्षभ! अर्थ कामगळिगिंथ अक्रूरत्ववु परमवॆंदु नीनु तिळिदिद्दीयॆ. आदुदरिंद निन्न ऎल्ल तम्मंदिरू जीविसलि.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तेऽर्थाच्च कामाच्च आनृशंस्यं परं मतम्।  
@@ -3784,6 +4145,11 @@ The Yaksha said,--'Since abstention from injury is regarded by thee as higher th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _यक्षने कहा—_ भरतश्रेष्ठ! तुमने अर्थ और कामसे भी अधिक दया और समताका आदर किया है, इसलिये तुम्हारे सभी भाई जीवित हो जायँ॥१३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि आरणेयपर्वदल्लि यक्षप्रश्नॆयल्लि इन्नूरातॊंभत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

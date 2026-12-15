@@ -22,6 +22,11 @@ title_full = "043 अर्जुनद्वारा देवराज इन
 
 अर्जुनद्वारा देवराज इन्द्रका दर्शन तथा इन्द्रसभामें उनका स्वागत
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अमरामतियल्लि अर्जुनन आगमन, स्वागत (1-15). इंद्रनु अर्जुननन्नु प्रीतियिंद बरमाडिकॊंडु, अर्ध सिंहासनवन्नु कॊट्टिद्दुदु (16-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "043 अर्जुनद्वारा देवराज इन
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "And the city of Indra which Arjuna saw was delightful and was the resort of Siddhas and Charanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवनु सिद्धचारणरिंद सेवित, ऎल्लॆल्लू कुसुम, पुण्य वृक्षगळिंद शोभित, रम्य पुरियन्नु नोडिदनु. अल्लि पुण्यसुगंधित सौगंधिकगळ वृक्षगळिद्दवु मत्तु आ पुण्यगंधि वृक्षगळिंद बीसिद गाळियु अवनिगॆ चामरगळंतॆ बीसिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -102,6 +112,11 @@ And it was adorned with the flowers of every season, and with sacred trees of al
 And he beheld also celestial gardens called Nandana--the favourite resort of Apsaras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अप्सरगणगळिंद सेवित, दिव्य कुसुमगळिंद करॆयुत्तिवॆयो ऎन्नुव मरगळिंद कूडिद दिव्य नंदनवनवन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नन्दनं च वनं दिव्यमप्सरोगणसेवितम्।  
@@ -126,6 +141,11 @@ And he beheld also celestial gardens called Nandana--the favourite resort of Aps
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तपस्सन्नु तपिसदे इद्द मत्तु अग्नियन्नु पूजिसदे इद्दवरिगॆ, युद्धदल्लि पराङ्मुखरादवरिगॆ, यज्ञगळन्नु माडलु असमर्थरादवरिगॆ, वेद मत्तु शृतिगळन्नु त्यजिसिदवरिगॆ, सुळ्ळु हेळुववरिगॆ, तीर्थगळल्लि मुळुगि स्नानमाडदे इरुववरिगॆ मत्तु यज्ञ-दानगळन्नु दूरविट्टवरिगॆ आ पुण्यकर्तृगळ लोकवन्नु नोडलु शक्यवागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -182,6 +202,11 @@ And fanned by the fragrant breezes charged with the farina of sweet-scented flow
 And none were competent to see it who were disturbers of sacrifices, or who were low, or who drank intoxicating liquors, or who were violators of their preceptors' bed, or who were eaters of (unsanctified) meat, or who were wicked.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यज्ञगळन्नु कॆडिसुववरिगू, कुडिदु दुष्टकृत्यगळन्नु माडुववरिगू, तम्म गुरुगळ हासिगॆयन्नु उल्लंघिसुवरिगू, मांसवन्नु तिन्नुव दुरात्मरिगू ऎंदू नोडलिक्कागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नापि यज्ञहनैः क्षुद्रैर्द्रष्टुं शक्यः कथंचन।  
@@ -210,6 +235,11 @@ And none were competent to see it who were disturbers of sacrifices, or who were
 <details><summary>Ganguli</summary>
 
 And having beheld those celestial gardens resounding with celestial music, the strong-armed son of Pandu entered the favourite city of Indra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दिव्य गीतनिनाददिंद तुंबिद्द आ दिव्य वनवन्नु नोडुत्ता आ महाबाहुवु शक्रन प्रीतिय पुरवन्नु प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -245,6 +275,13 @@ And having beheld those celestial gardens resounding with celestial music, the s
 And he beheld there celestial cars by thousands, capable of going everywhere at will, stationed in proper places. And he saw tens of thousands of such cars moving in every direction.
 
 And fanned by pleasant breezes charged with the perfumes of flowers, the son of Pandu was praised by Apsaras and Gandharvas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि बेकादल्लि होगबल्ल सहस्रारु देव विमानगळु निंतिरुवुदन्नु मत्तु हाराडुत्तिरुवुवन्नु नोडिदनु.
+
+गंधर्वरू अप्सररू पांडवनन्नु संस्तुतिसुत्तिरलु वायुवु हूविन सुवासनॆयन्नु हॊत्तु पुण्यकर गाळियन्नु बीसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -287,6 +324,11 @@ And fanned by pleasant breezes charged with the perfumes of flowers, the son of 
 And the celestials then, accompanied by the Gandharvas and Siddhas and great Rishis, cheerfully reverenced Pritha's son of white deeds. Benedictions were poured upon him, accompanied by the sounds of celestial music. The strong-armed son of Pritha then heard around him the music of conchs and drums.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग गंधर्वरू, सिद्धरू, परमऋषिगळू सेरि देवतॆगळु संतोषदिंद अक्लिष्टकर्मिणि पार्थनन्नु स्वागतिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो देवाः सगन्धर्वाः सिद्धाश्च परमर्षयः।  
@@ -312,6 +354,11 @@ And the celestials then, accompanied by the Gandharvas and Siddhas and great Ris
 <details><summary>Ganguli</summary>
 
 And praised all around, the son of Pritha then went, at the command of Indra, to that large and extensive starry way called by the name of Suravithi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आशीर्वादगळिंद स्तुतिसल्पट्टु, दिव्यवाद्यगळ नाददॊंदिगॆ शंखदुंदुभिगळ नादगळॊंदिगॆ, महाबाहु पार्थनु सुरबीदियॆंदु विश्रुतवाद आ नक्षत्रमार्गदल्लि नडॆदु इंद्रन आज्ञॆयंतॆ ऎल्लरू सुत्तुवरॆदु स्तुतिसुत्तिरलु मुंदुवरॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -341,6 +388,11 @@ And praised all around, the son of Pritha then went, at the command of Indra, to
 <details><summary>Ganguli</summary>
 
 There he met with the Sadhyas, the Viswas, the Marutas, the twin Aswins, the Adityas, the Vasus, the Rudras, the Brahmarshis of the great splendour, and numerous royal sages with Dilipa at their head, and Tumvura and Narada, and that couple of Gandharvas known by the names of Haha and Huhu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि साध्यरू, विश्चेदेवरू, मरुतरू, अश्विनियरू, आदित्यरू, वसुगळू, रुद्ररू, अमल ब्रह्मर्षिगळू, दिलीपने मॊदलाद बहळष्टु मंदि राजर्षि नृपरू, तुंबुरु नारदरू, हहाहुहू मॊदलाद गंधर्वरू सेरिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -378,6 +430,11 @@ There he met with the Sadhyas, the Viswas, the Marutas, the twin Aswins, the Adi
 And the Kuru prince--that chastiser of foes--having met and duly saluted them, last of all beheld the chief of the celestials--the god of a hundred sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदननु अवरॆल्लरन्नू विधिवत्तागि भेटिमाडि, नंतर अरिंदम देवराज शतक्रतुवन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् स सर्वान् समागम्य विधिवत् कुरुनन्दनः।  
@@ -401,6 +458,11 @@ And the Kuru prince--that chastiser of foes--having met and duly saluted them, l
 <details><summary>Ganguli</summary>
 
 Then the strong-armed son of Pritha, alighting from the car approached the lord himself of the gods--his father--that chastiser of Paka.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग महाबाहु पार्थनु आ उत्तम रथदिंदिळिदु तन्न तंदॆ पाकशासनि साक्षात् देवेंद्रनन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -433,6 +495,11 @@ Then the strong-armed son of Pritha, alighting from the car approached the lord 
 And a beautiful white umbrella furnished with a golden staff was held over the chief of the celestials. And he was fanned with a Chamara perfumed with celestial scents.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बंगारद दंडद सुंदर श्वेतछत्रवन्नु अवन मेलॆ हिडियलागित्तु मत्तु दिव्यगंधगळिंद कूडिद चामरवु बीसि अवनिगॆ तंपन्नु नीडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डुरेणातपत्रेण हेमदण्डेन चारुणा ।  
@@ -456,6 +523,11 @@ And a beautiful white umbrella furnished with a golden staff was held over the c
 <details><summary>Ganguli</summary>
 
 And he was eulogised by many Gandharvas headed by Viswavasu and others, by bards and singers, and by foremost Brahmanas chanting Rik and Yajus hymns.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विश्वावसु मॊदलाद गंधर्वरु स्तुतिवंदनॆगळिंद हॊगळलु द्विजाग्ररु ऋग्वेद यजुर्वेद सामगळन्नु हाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -488,6 +560,11 @@ And he was eulogised by many Gandharvas headed by Viswavasu and others, by bards
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग बलशालि कौंतेयनु हत्तिर होगि शिरबागिसि नमस्करिसिदनु. नंतर शक्रनु तन्न कैगळिंद अवन भुजगळन्नु हिडिदु आलंगिसि, कैहिडिदु, तन्नॊंदिगॆ, देवराजर्षिगळिंद पूजित शक्रन आसनदल्लि कुळ्ळिरिसिकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -534,6 +611,11 @@ And he was eulogised by many Gandharvas headed by Viswavasu and others, by bards
 And the mighty son of Kunti, approaching Indra, saluted him by bending his head to the ground. And Indra thereupon embraced him with his round and plump arms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परवीरह देवेंद्रनु अवन नॆत्तिगॆ मुत्तन्नित्तु, ऎल्लरू विनयदिंद तलॆबागिसिकॊंडिरलु अवनन्नु तन्न तॊडॆय मेलॆ कुळ्ळिरिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मूर्ध्नि चैनमुपाघ्राय देवेन्द्रः परवीरहा।  
@@ -564,6 +646,11 @@ And the mighty son of Kunti, approaching Indra, saluted him by bending his head 
 And taking his hand, Sakra made him sit by him on a portion of his own seat, that sacred seat which was worshipped by gods and Rishis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहस्राक्षन नियोगदंतॆ अमेयात्म पार्थनु ऎरडनॆये इंद्रनो ऎन्नुवंतॆ शक्रन आसनदल्लि कुळितुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्राक्षनियोगात् स पार्थः शक्रासनं गतः।  
@@ -589,6 +676,11 @@ And taking his hand, Sakra made him sit by him on a portion of his own seat, tha
 And the lord of the celestials-that slayer of hostile heroes--smelt the head of Arjuna bending in humility, and even took him upon his lap. Seated on Sakra's seat at the command of that god of a thousand eyes, Pritha's son of immeasurable energy began to blaze in splendour like a second Indra. And moved by affection, the slayer of Vritra, consoling Arjuna, touched his beautiful face with his own perfumed hands. And the wielder of the thunderbolt, patting and rubbing gently again and again with his own hands which bore the marks of the thunderbolt the handsome and huge arms of Arjuna which resembled a couple of golden columns and which were hard in consequence of drawing the bowstring and son enhanced the beauty of the assembly, like the sun and moon god of a thousand eyes--eyeing his son of curly locks smilingly and with eyes expanded with delight, seemed scarcely to be gratified.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग वृत्रशत्रुवु अर्जुनन सुंदर मुखवन्नु प्रीतियिंद मुट्टि, तन्न पुण्यगंधद कैगळिंद सवरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रेम्णा वृत्रशत्रुरर्जुनस्य शुभं मुखम्।  
@@ -608,6 +700,11 @@ And the lord of the celestials-that slayer of hostile heroes--smelt the head of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बिल्लिन हग्गदिंद गडुसागिद्द, बंगारद स्तंभगळंतिद्द अवन सुंदर बाहुगळन्नु मृदुवागि सवरिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -638,6 +735,11 @@ And the lord of the celestials-that slayer of hostile heroes--smelt the head of 
 <details><summary>Ganguli</summary>
 
 The more he gazed, the more he liked to gaze on.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बलसूदन, वज्रपाणियु पुनः पुनः अवन तोळन्नु मॆल्लमॆल्लनॆ वज्रवन्नु हिडिदु कलॆयाद तन्न कैगळिंद ऒत्तुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -671,6 +773,11 @@ The more he gazed, the more he liked to gaze on.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सहस्राक्ष वृत्रहनु हर्षदिंद तॆरॆद कण्णुगळिंद मुगुळ्नगुत्ता गुडाकेशनन्नु ऎष्टु नोडिदरू तृप्तियागलिल्लवो ऎंबंतॆ नोडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्मयन्निव गुडाकेशं प्रेक्षमाणः सहस्रदृक्।  
@@ -702,6 +809,11 @@ The more he gazed, the more he liked to gaze on.
 And seated on one seat, the father and son enhanced the beauty of the assembly, like the sun and moon beautifying the firmament together on the fourteenth day of the dark fortnight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदे सिंहासनदल्लि कुळितुकॊंड अवरिब्बरु चतुर्दशियंदु ऒंदे समयदल्लि उदयिसुव सूर्यचंद्ररु आकाशवन्नु हेगो हागॆ सभॆयन्नु शोभिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकासनोपविष्टौ तौ शोभयांचक्रतुः सभाम्।  
@@ -730,6 +842,11 @@ And seated on one seat, the father and son enhanced the beauty of the assembly, 
 <details><summary>Ganguli</summary>
 
 And a band of Gandharvas headed by Tumvuru skilled in music sacred and profane, sang many verses in melodious notes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गीत मत्तु सामगळल्लि कुशलराद तुंबुरुवे मॊदलाद श्रेष्ठ गंधर्वरु अल्लि सुमधुर वाणियल्लि गायन-सामवन्नु हाडुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -773,6 +890,11 @@ And a band of Gandharvas headed by Tumvuru skilled in music sacred and profane, 
 And Ghritachi and Menaka and Rambha and Purvachitti and Swayamprabha and Urvasi and Misrakesi and Dandagauri and Varuthini and Gopali and Sahajanya and Kumbhayoni and Prajagara and Chitrasena and Chitralekha and Saha and Madhuraswana, these and others by thousands, possessed of eyes like lotus leaves, who were employed in enticing the hearts of persons practising rigid austerities, danced there. And possessing slim waists and fair large hips, they began to perform various evolutions, shaking their deep bosoms, and casting their glances around, and exhibiting other attractive attitude capable of stealing the hearts and resolutions and minds of the spectators."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+घृताची, मेनका, रंभा, पूर्वचित्ति, स्वयंप्रभा, उर्वशी, मिश्रकेशी, डुंडु, गौरी, वरूथिनी, गोपाली, सहजन्या, कुंभयोनि, प्रजागरा, चित्रसेना, चित्रलेखा, सहा, मधुरस्वरा, मत्तु इतर वरांगनॆ-पद्मलोचनॆयरु, महाकटि-तटश्रोणियरु सिद्धर मनस्सन्नु कडॆयुत्ता तम्म स्तनगळन्नु कंपिसुत्ता, कडॆगण्णिन मधुर नोटदल्लि चेतन बुद्धि, मनस्सन्नु अपहरिसुत्ता अल्लल्लि नृत्यमाडुत्तिद्दरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घृताची मेनका रम्भा पूर्वचित्तिः स्वयंप्रभा।  
@@ -788,6 +910,11 @@ And Ghritachi and Menaka and Rambha and Purvachitti and Swayamprabha and Urvasi 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 घृताची, मेनका, रम्भा, पूर्वचित्ति, स्वयंप्रभा, उर्वशी, मिश्रकेशी, दण्डगौरी, वरूथिनी, गोपाली, सहजन्या, कुम्भयोनि, प्रजागरा, चित्रसेना, चित्रलेखा, सहा और मधुरस्वरा—ये तथा और भी सहस्रों अप्सराएँ वहाँ इन्द्रसभामें भिन्न-भिन्न स्थानोंपर नृत्य करने लगीं। वे कमललोचना अप्सराएँ सिद्ध पुरुषोंके भी चित्तको प्रसन्न करनेमें संलग्न थीं। उनके कटि-प्रदेश और नितम्ब विशाल थे। नृत्य करते समय उनके उन्नत स्तन कम्पमान हो रहे थे। उनके कटाक्ष, हाव-भाव तथा माधुर्य आदि मन, बुद्धि एवं चित्तकी सम्पूर्ण वृत्तियोंका अपहरण कर लेते थे॥२९—३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि इंद्रसभादर्शनवॆंब नल्वत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

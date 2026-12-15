@@ -14,6 +14,11 @@ title_full = "248 बुद्धिकी श्रेष्ठता और �
 
 बुद्धिकी श्रेष्ठता और प्रकृति-पुरुष-विवेक
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बुद्धिय श्रेष्ठतॆ मत्तु प्रकृति-पुरुष विवेचनॆ (1-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "248 बुद्धिकी श्रेष्ठता और �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “मूरु विधद कर्मचोदनॆगळागुत्तवॆ: मनस्सु कर्ममाडुव संकल्प-भाववन्नु हुट्टिसुत्तदॆ, बुद्धियु आ संकल्पवन्नु माडबेकु अथवा माडबारदॆंदु निश्चयिसुत्तदॆ, मत्तु अंतःकरणवु कर्मदिंदागुव प्रिय-अप्रियगळन्नु अनुभविसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -54,6 +64,11 @@ _व्यासजी कहते हैं—_ पुत्र! कर्म 
 "Vyasa said, 'The mind creates (within itself) numerous ideas (of objects or existent things). The Understanding settles which is which. The heart discriminates which is agreeable and which is disagreeable. These are the three forces that impel to acts. The objects of the senses are superior to the senses. The mind is superior to those objects. The understanding is superior to mind. The Soul is regarded as superior to Understanding. (As regards the ordinary purposes of man) the Understanding is his Soul. When the understanding, of its own motion, forms ideas (of objects) within itself, it then comes to be called Mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळिगिंतलू इंद्रियविषयगळु श्रेष्ठवादवु. इंद्रियार्थगळिगिंतलू मनस्सु श्रेष्ठवादुदु, मनस्सिगिंतलू बुद्धियु श्रेष्ठवादुदु. बुद्धिगिंतलू आत्मनु श्रेष्ठनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियेभ्यः परा ह्यर्था अर्थेभ्यः परमं मनः।  
@@ -73,6 +88,11 @@ _व्यासजी कहते हैं—_ पुत्र! कर्म 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धिये मनुष्यन आत्मवु. विशुद्ध बुद्धियु आत्मनन्नु सेरि आत्मवे आगुत्तदॆ. अदे बुद्धियु आत्मन संबंधवन्नु बिट्टु तन्नल्लिये इंद्रियगळ विषयगळन्नु ग्रहिसलु आसक्तवागि विकृत भाववन्नु हॊंदिदाग मनस्सॆंदु करॆयल्पडुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -97,6 +117,13 @@ _व्यासजी कहते हैं—_ पुत्र! कर्म 
 <details><summary>Ganguli</summary>
 
 In consequence of the senses being different from one another (both in respect of their objects and the manner of their operation), the Understanding (which is one and the same) present different aspect in consequence of its different modifications. When it hears, it becomes the organ of hearing, and when it touches, it becomes the organ of touch.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळु प्रत्येकवागिरुवुदरिंद बुद्धियू अवुगळिगॆ तक्कंतॆ विकारवन्नु हॊंदुत्तदॆ. केळुवाग बुद्धियु श्रोत्ररूपवागिरुत्तदॆ. मुट्टिदाग अदु स्पर्शरूपवागुत्तदॆ. [^bmr_12_240_240_1]
+
+[^bmr_12_240_240_1]: इवु समुद्रद अलॆगळंतॆ नीरिनिंदले हुट्टि नीरिनल्लिये लीनवागुवंतॆ प्राणिगळ शरीररूपदल्लि हुट्टुत्तिरुत्तवॆ मत्तु विलीनवागुत्तिरुत्तवॆ. (भारत दर्शन)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -130,6 +157,11 @@ In consequence of the senses being different from one another (both in respect o
 Similarly, when it sees, it becomes the organ of vision, and when it tastes, it becomes the organ of taste, and when it smells, it becomes the organ of scent. It is the Understanding that appears under different guises (for different functions) by modification. It is the modifications of the Understanding that are called the senses. Over them is placed as their presiding chief (or overseer) the invisible Soul. Residing in the body, the Understanding exists in the three states (of Sattwa, Rajas, and, Tamas).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नोडुवाग अदु दृष्टियागुत्तदॆ. रुचिनोडुवाग अदु रुचियागुत्तदॆ. मूसुवाग अदु घ्राणवागुत्तदॆ. हीगॆ बुद्धियु प्रत्येक प्रत्येकवागि विकारगॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यती भवते दृष्टी रसती रसनं भवेत्।  
@@ -153,6 +185,11 @@ Similarly, when it sees, it becomes the organ of vision, and when it tastes, it 
 <details><summary>Ganguli</summary>
 
 Sometimes it obtains cheerfulness, sometimes it gives way to grief; and sometimes its condition becomes such that it is united with neither cheerfulness nor grief. The Understanding, however, whose chief function (as already said) is to create entities, transcends those three states even as the ocean, that lord of rivers, prevails against the mighty currents of the rivers that fall into it. When the Understanding desires for anything, it comes to be called by the name of Mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धिय ई विकारगळन्ने इंद्रियगळॆंदु हेळुत्तारॆ. पुरुषनु आ ऎल्ल इंद्रियगळल्लियू अधिष्ठितनागिद्दानॆ. बुद्धियु पुरुषनल्लि अधिष्ठितगॊंडिद्दु सत्त्व-रज-तमगळॆंब मूरु भावगळिंद कूडिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -180,6 +217,11 @@ Sometimes it obtains cheerfulness, sometimes it gives way to grief; and sometime
 The senses again, though (apparently different) should all be taken as included within the Understanding.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदरिंदागि बुद्धियु कॆलवॊम्मॆ प्रीतियुक्तवागिरुत्तदॆ. कॆलवॊम्मॆ शोकदल्लिरुत्तदॆ. कॆलवॊम्मॆ सुख-दुःखगळॆरडू इल्लदे मोहवशवागिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कदाचिल्लभते प्रीतिं कदाचिदपि शोचति।  
@@ -199,6 +241,11 @@ The senses again, though (apparently different) should all be taken as included 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महा अलॆगळन्नु हॊंदिरुव नदिगळ गंड सागरनु विशाल तीरप्रदेशगळन्नू उल्लंघिसुवंतॆ सत्त्व-रजस्तमोभावगळन्नु हॊंदिरुव बुद्धियु ई मूरन्नू अतिक्रमिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -226,6 +273,11 @@ The senses again, though (apparently different) should all be taken as included 
 The senses, which are engaged in bearing impressions of form, scent etc., should all be subdued.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळन्नु बयसिदाग बुद्धियु मनस्सागुत्तदॆ. इंद्रियगळ ऐदु प्रत्येक भावगळू बुद्धियल्लिये अडगिवॆयॆंदु तिळियबेकु. इंद्रियगळे मेधगळु. अवुगळन्नु संपूर्णवागि जयिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा प्रार्थयते किंचित् तदा भवति सा मनः।  
@@ -246,6 +298,11 @@ The senses, which are engaged in bearing impressions of form, scent etc., should
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अविभाज्यवाद बुद्धियु ऐदु इंद्रियगळन्नू अनुक्रमवागि अनुसरिसुत्ता होगुत्तिरुत्तदॆ. आग अदु मनस्सिनंतॆ वर्तिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -270,6 +327,11 @@ The senses, which are engaged in bearing impressions of form, scent etc., should
 <details><summary>Ganguli</summary>
 
 When a particular sense becomes subservient to the Understanding, the latter though in reality not different (from that sense), enters the Mind in the form of existent things. Even this is what happens with the senses one after another (separately and not simultaneously) with reference to the ideas that are said to be apprehended by them. All the three states that exist (viz., Sattwa, Rajas, and Tamas), inhere to these three (viz., Mind, Understanding, and Consciousness) and like the spokes of a car-wheel acting in consequence of their attachment to the circumference of the wheel, they follow the different objects (that exist in Mind, Understanding, and Consciousness). The mind must make a lamp of the senses for dispelling the darkness that shuts out the knowledge of the Supreme Soul.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सात्त्विकादि ऎल्ल भावगळू मनोबुद्ध्यहंकारादि मूररल्लि रथचक्रदल्लिरुव अरॆकालुगळंतॆ अन्वर्थनामगळिंद इरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -297,6 +359,13 @@ When a particular sense becomes subservient to the Understanding, the latter tho
 This knowledge that is acquired by Yogins with the aid of all especial agency of Yoga, is acquired without any especial efforts by men that abstain from worldly objects. The universe is of this nature (viz., it is only a creation of the understanding).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बुद्धिय अधीनदल्लिरुव उदासीनवाद मत्तु विषयगळ कडॆगॆ स्वेच्छॆयिंद संचरिसुव इंद्रियगळॊडनॆ मनुष्यन बुद्धियु दीपद कार्यवन्नु माडुत्तदॆ. [^bmr_12_240_240_2]
+
+[^bmr_12_240_240_2]: ऎल्ल प्राणिगळल्लियू ऐदे महाभूतगळ समावेशवागिरुवुदरिंद ऒंदु प्राणिगू मत्तॊंदु प्राणिगू याव व्यत्यासवू इरबारदागित्तु. आदरॆ पंचमहाभूतगळ सृष्टृवाद ब्रह्मनु प्राणिगळ कर्मानुसारवागि न्यूनाधिकरूपगळल्लि पंचमहाभूतगळन्नु प्राणिगळल्लि समावेशगॊळिसिद्दानॆ. पंचमहाभूतगळ प्रमाणदल्लि ऒंदु प्राणिगू मत्तॊंदु प्राणिगू व्यत्यासविरुत्तदॆ. आदुदरिंदले प्राणिगळल्लि ऒंदक्कॊंदक्कॆ ई व्यत्यासवन्नु ब्रह्मने कल्पिसिद्दानॆ. (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रदीपार्थं मनः कुर्यादिन्द्रियैर्बुद्धिसत्तमैः ।  
@@ -322,6 +391,11 @@ This knowledge that is acquired by Yogins with the aid of all especial agency of
 The man of knowledge, therefore, is never stupefied (by attachment to things of this world). Such a man never grieves, never rejoices, and is free from envy (at seeing another possessing a larger share of earthly objects). The Soul is incapable of being seen with the aid of the senses whose nature is to wander among all (earthly) objects of desire. Even righteous men, whose senses are pure, fail to behold the soul with their aid, what then should be said of the vicious whose senses are impure? When, however, a person, with the aid of his mind, tightly holds their reins, it is then that his Soul discovers itself like an object (unseen in darkness) appearing to the view in consequence of the light of a lamp.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे स्वभाववॆंदु तिळिदिरुव विद्वांसनु मोहगॊळ्ळुवुदिल्ल. नित्यवू मत्सरगळन्नु तॊरॆदु शोकिसुवुदू इल्ल. हर्ष पडुवुदू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स्वभावमेवेदमिति विद्वान् न मुह्यति।  
@@ -341,6 +415,11 @@ The man of knowledge, therefore, is never stupefied (by attachment to things of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अन्याय मत्तु पापकर्मगळल्लि तॊडगिरुव अकृतात्मरु कामगोचर इंद्रियगळ मूलक आत्मनन्नु नोडलु शक्यरागिरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -367,6 +446,11 @@ The man of knowledge, therefore, is never stupefied (by attachment to things of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्सिन कडिवाणगळिंद आ इंद्रियगळन्नु चॆन्नागि नियंत्रिसिकॊंडाग, कत्तलॆयु कळॆदाग ऎल्ल भूतगळू काणिसिकॊळ्ळुवंतॆ, आत्मनु घटदल्लि उरियुत्तिरुव दीपदंतॆ प्रकाशितगॊळ्ळुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -418,6 +502,11 @@ Indeed, as all things become visible when the darkness that envelopes them is di
 As an aquatic fowl, though moving on the water, is never drenched by that element, after the same manner the Yogin of freed soul is never soiled by the imperfections of the three attributes (of Sattwa, Rajas, and Tamas).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीरिन मेलॆ नडॆयुव हक्कियु नीरिन मेलॆ नडॆदरू नीरिनिंद हेगॆ तोयल्पडुवुदिल्लवो हागॆ कृतप्रज्ञनु ऎल्ल विषय दोषगळल्लि आसक्तनागि नडॆदुकॊंडरू अवुगळ दोषगळिंद याव रीतियल्लियू लिप्तनागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा वारिचरः पक्षी न लिप्यति जले चरन्।  
@@ -458,6 +547,11 @@ As an aquatic fowl, though moving on the water, is never drenched by that elemen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पूर्वकृतकर्मगळन्नु त्यजिसि सदा आत्मनल्लि निरतनागिरुव सर्वभूतात्मभूतनु गुणगळ मार्गदल्लि होगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्यक्त्वा पूर्वकृतं कर्म रतिर्यस्य सदाऽऽत्मनि।  
@@ -485,6 +579,13 @@ As an aquatic fowl, though moving on the water, is never drenched by that elemen
 After the same manner, the man of wisdom, by even enjoying all earthly objects without being attached to any of them, is never soiled by faults of any kind that arise in the case of others from such enjoyment. He who avoids acts after having done them duly, and takes delight in the one really existent entity, viz., the Soul, who has constituted himself the soul of all created beings, and who succeeds in keeping himself aloof from the three attributes, obtains an understanding and senses that are created by the Soul. The qualities are incapable of apprehending the Soul. The Soul, however, apprehends them always. The Soul is the witness that beholds the qualities and duly calls them up into being. Behold, this is the difference between the understanding and the Soul both of which are exceedingly subtile. One of them creates the qualities. The other never creates them. Though they are different from each other by nature, yet they are always united. The fish living in the water is different from the element in which it lives. But as the fish and the water forming its home are always united, after the same manner Sattwa and Kshetrajna exists in a state of union. The gnat born within a rotten fig is really not the fig but different from it. Nevertheless, as the gnat and the fig are seen to be united with each other, even so are Sattwa and Kshetrajna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आत्मनु ऎंदू सत्त्ववे मॊदलाद गुणगळन्नु हुट्टिसुवुदिल्ल. गुणगळु आत्मवन्नु तिळिदुकॊंडिरुवुदिल्ल. आदरॆ आत्मनु गुणगळन्नु सर्वदा तिळिदिरुत्तानॆ.
+
+अवनु गुणगळ मत्तु अवुगळ सृष्टार बुद्धिय परिद्रष्टनु. सूक्ष्मवागिरुव बुद्धि मत्तु आत्मगळ नडुविन ई अंतरवन्नु नीनु तिळिदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्त्वमात्मा प्रसरति गुणान् वापि कदाचन।  
@@ -506,6 +607,11 @@ After the same manner, the man of wisdom, by even enjoying all earthly objects w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवुगळल्लि ऒंदु अंदरॆ बुद्धियु गुणगळन्नु सृष्टिसुत्तदॆ. इन्नॊंदु अंदरॆ आत्मवु गुणगळन्नु सृष्टिसुवुदिल्ल. स्वाभाविकवागि अवॆरडू बेरॆ बेरॆयागिद्दरू सर्वदा अवु ऒंदुगूडिकॊंडे इरुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -532,6 +638,11 @@ After the same manner, the man of wisdom, by even enjoying all earthly objects w
 As the blade in a clump of grass, though distinct from the clump, nevertheless exists in a state of union with it, even so these two, though different from each other, each existing in its own self, are to be seen in a state of constant union.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीरिनल्लिरुव मीनु नीरिगिंत भिन्नवागिद्दरू यावागलू अदु नीरिनॊट्टिगे इरुत्तदॆ. अत्तिहण्णु मत्तु हुळुगळु बेरॆबेरॆयागिद्दरू अवु यावागलू ऒट्टागिये इरुत्तवॆ. हागॆ बुद्धि मत्तु आत्मगळु बेरॆयागिद्दरू ऒट्टागिये इरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा मत्स्योऽद्भिरन्यः स्यात् सम्प्रयुक्तौ तथैव तौ।  
@@ -552,6 +663,11 @@ As the blade in a clump of grass, though distinct from the clump, nevertheless e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मौंजिहुल्लिनल्लि इषीकवु प्रत्येकवागि आदरॆ ऒट्टिगे इरुत्तदॆ. हागॆये बुद्धि मत्तु आत्मगळु जॊतॆयल्लिये इद्दु अन्योन्यरन्नु आश्रयिसिरुत्तवॆ. आदरॆ स्वभावतः भिन्नवागिरुत्तवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इषीका वा यथा मुञ्जे पृथक् च सह चैव च।  
@@ -561,6 +677,11 @@ As the blade in a clump of grass, though distinct from the clump, nevertheless e
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जैसे मूँजमें जो सींक है, वह उससे पृथक् है तो भी वे दोनों साथ ही रहते हैं, उसी प्रकार बुद्धि और क्षेत्रज्ञ सर्वथा एक दूसरेसे पृथक् होते हुए भी दोनों साथ-साथ और एक दूसरेके आश्रित रहते हैं॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि शुकानुप्रश्न ऎन्नुव इन्नूरानल्वत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

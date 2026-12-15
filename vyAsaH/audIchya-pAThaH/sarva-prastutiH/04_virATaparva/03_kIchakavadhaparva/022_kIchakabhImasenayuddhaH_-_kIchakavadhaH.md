@@ -14,6 +14,11 @@ title_full = "022 कीचक और भीमसेनका युद्ध �
 
 कीचक और भीमसेनका युद्ध तथा कीचकवध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कीचकनन्नु अंदिन रात्रि नर्तनशालॆगॆ बरुवंतॆ माडु ऎंदु हेळि भीमनु द्रौपदियन्नु कळुहिसिदुदु (1-6). मरुदिन कीचकनु द्रौपदियन्नु मत्तॆ काडलु, रात्रि नर्तनशालॆयल्लि परस्परर मिलनक्कॆ ऒप्पिकॊळ्ळुवुदु (7-17). कीचकनु रात्रिय मिलनक्कॆ कातरदिंद सिद्धनागुत्तिरलु द्रौपदियु भीमनल्लिगॆ होगि रात्रिय व्यवस्थॆय कुरितु तिळिसुवुदु, भीमनु कीचकनन्नु कॊल्लुवॆनॆंदु भरवसॆयन्नित्तिद्दुदु (18-37). भीम-कीचकर मल्लयुद्ध, कीचकन मरण (38-67).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "022 कीचक और भीमसेनका युद्ध �
 <details><summary>Ganguli</summary>
 
 "Bhima said, 'I will, O timid one, do even as thou sayest. I will presently slay Kichaka with all his friends. O Yajnaseni of sweet smiles, tomorrow evening, renouncing sorrow and grief, manage to have a meeting with Kichaka.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेननु हेळिदनु: “भद्रे! भीरु! नीनु हेळिदंतॆये माडुत्तेनॆ. इंदु कीचकनन्नु अवन बांधवरॊडनॆ कॊल्लुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _भीमसेन बोले—_ भद्रे! तू जैसा कह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शुचिस्मिते! याज्ञसेनि! दुःख शोकगळन्नु कॊडवि इंदु सायंकाल अवनन्नु भेटियागु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -89,6 +104,11 @@ _भीमसेन बोले—_ भद्रे! तू जैसा कह
 The dancing-hall that the king of the Matsya hath caused to be erected is used by the girls for dancing during the day. They repair, however, to their homes at night.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मत्स्यराजनिंद निर्मितवाद नर्तनशालॆयल्लि कन्यॆयरु हगलु हॊत्तु नृत्यमाडि रात्रि हॊत्तु मनॆगॆ होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यैषा नर्तनशालेह मत्स्यराजेन कारिता।  
@@ -108,6 +128,11 @@ The dancing-hall that the king of the Matsya hath caused to be erected is used b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीरु! अल्लि सुस्थितियल्लिरुव गट्टिमुट्टाद मंचवॊंदिदॆ. अल्लिये अवनिगॆ अवन पूर्व पितामहर प्रेतगळन्नु तोरिसिकॊडुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +169,11 @@ The dancing-hall that the king of the Matsya hath caused to be erected is used b
 There in that hall, is an excellent and well-placed wooden bed-stead.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कल्याणि! अवनॊंदिगॆ नीनु ऒप्पंद माडिकॊळ्ळुवाग निन्नन्नु यारू काणदंतॆ नोडिकॊळ्ळबेकु. अवनु अल्लि हाजरिरुवंतॆ माडु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा च त्वां न पश्येयुः कुर्वाणां तेन संविदम्।  
@@ -176,6 +206,11 @@ Even there I will make him see the spirits of his deceased grandsires. But, O be
 "Vaisampayana continued, 'Having thus conversed with others, and shed tears in grief, they waited for the dawn of that night with painful impatience.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवरिब्बरू हागॆ मातनाडिकॊंडु, दुःखदिंद कंबनिगरॆदु हृदयवन्नु गट्टिमाडिकॊंडु अत्युग्रवाद आ इरुळिन उळिद भागवन्नु सहिसिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तौ कथयित्वा तु बाष्पमुत्सृज्य दुःखितौ।  
@@ -201,6 +236,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 And when the night had passed away, Kichaka, rising in the morning, went to the palace, and accosted Draupadi saying, 'Throwing thee down in the court I kicked thee in the presence of the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ रात्रियु कळॆयलु बॆळिग्गॆ ऎद्दु कीचकनु अरमनॆगॆ होगि द्रौपदिगॆ हीगॆंदु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां रात्र्यां व्यतीतायां प्रातरुत्थाय कीचकः।  
@@ -224,6 +264,11 @@ And when the night had passed away, Kichaka, rising in the morning, went to the 
 <details><summary>Ganguli</summary>
 
 Attacked by mighty self, thou couldst not obtain protection.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“सभॆयल्लि राजन कण्मुंदॆये निन्नन्नु बीळिसि कालिनिंद ऒद्दॆ. निन्न मेलॆ बिद्द बलिष्टनाद नन्निंद निनगॆ रक्षणॆये दॊरॆयलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -256,6 +301,11 @@ Attacked by mighty self, thou couldst not obtain protection.
 This Virata is in name only the king of the Matsyas. Commanding the forces of this realm it is I, who am the real lord of the Matsyas. Do thou, O timid one, accept me cheerfully. I shall become thy slave.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विराटनन्नु मत्स्यराजनॆंदु हॆसरिगॆ मात्र करॆयुत्तारॆ. सेनापतियागिरुव नाने मत्स्यराज.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रवादेनेह मत्स्यानां राजा नाम्नायमुच्यते।  
@@ -279,6 +329,11 @@ This Virata is in name only the king of the Matsyas. Commanding the forces of th
 <details><summary>Ganguli</summary>
 
 And, O thou of graceful hips, I will immediately give thee a hundred nishkas, and engage a hundred male and a hundred female servants (to tend thee), and will also bestow on thee cars yoked with she-mules.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीरु! सुश्रोणी! नीनु सुखवन्नु पडॆ. नानु निनगॆ दासनागुत्तेनॆ. दिनक्कॆ नूरु नाण्यगळन्नु निनगॆ कॊडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -309,6 +364,11 @@ And, O thou of graceful hips, I will immediately give thee a hundred nishkas, an
 <details><summary>Ganguli</summary>
 
 O timid lady, let our union take place.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नूरु दासियरन्नू मत्तु नूरु दासरन्नू, हेसरॆगत्तॆगळन्नु हूडिद रथवन्नू कॊडुत्तेनॆ. भीरु! नम्मिब्बर समागमवागलि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -346,6 +406,11 @@ O timid lady, let our union take place.'
 Draupadi replied, 'O Kichaka, know even this is my condition. Neither thy friends nor thy brothers should know thy union with me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “कीचक! इंदु नन्नदॊंदु निबंधनॆयुंटु. अदन्नु नीनु नडॆसिकॊडु. नन्नॊडनॆ निन्न ई समागमवु निन्न स्नेहितरिगागली सहोदररिगागली गॊत्तागकूडदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं मे समयं त्वद्य प्रतिपद्यस्व कीचक।  
@@ -376,6 +441,11 @@ _द्रौपदीने कहा—_ कीचक! यदि ऐसी ब
 I am a terror of detection by those illustrious Gandharvas. Promise me this, and I yield to thee.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ यशस्वि गंधर्वरिगॆ इदु तिळिदुबिडुत्तदॆयॆंदु नानु हॆदरुत्तिद्देनॆ. हीगॆ नीनु ननगॆ आणॆ कॊडु. अनंतर नानु निन्न वशळागुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुप्रवादाद् भीतास्मि गन्धर्वाणां यशस्विनाम्।  
@@ -404,6 +474,11 @@ I am a terror of detection by those illustrious Gandharvas. Promise me this, and
 <details><summary>Ganguli</summary>
 
 Hearing this Kichaka said, 'I will, O thou of graceful hips, do even as thou sayest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कीचकनु हेळिदनु: “सुश्रोणि! आगलि. नीनु हेळिदंतॆये माडुत्तेनॆ. भद्रे! रंभोरु! सूर्यवर्चस्विगळाद गंधर्वरु निन्नन्नु कंडुहिडियदंतॆ, निन्निंद मदनमोहितनाद नानु निन्नॊडनॆ समागमक्कागि यारू इल्लद निन्न आवासक्कॆ नानु ऒब्बने बरुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -461,6 +536,11 @@ Afflicted by the god of love, I will, O beauteous damsel, alone repair to thy ab
 Draupadi said, 'Do thou, when it is dark, go to the dancing-hall erected by the king of the Matsyas where the girls dance during the day, repairing to their respective homes at night.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “मत्य्सराजनिंद निर्मितवाद आ नृत्यमंदिरदल्लि कन्यॆयरु हगलु नर्तिसि रात्रि तम्म तम्म मनॆगळिगॆ होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदेतन्नर्तनागारं मत्स्यराजेन कारितम् ।  
@@ -484,6 +564,11 @@ _द्रौपदीने कहा—_ कीचक! मत्स्यर�
 <details><summary>Ganguli</summary>
 
 The Gandharvas do not know that place.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कत्तलल्लि नीनु अल्लिगॆ बा. गंधर्वरिगॆ अदु तिळियदु. अल्लि नम्म तप्पु यारिगू गॊत्तागुवुदिल्ल. इदरल्लि संशयविल्ल.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -563,6 +648,11 @@ _कीचक बोला—_ भद्रे! भीरु! तुम जै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नृप! ई अभिप्रायवन्नु कीचकनिगॆ तिळिसुवाग कृष्णॆगॆ अर्ध दिवसवु तिंगळिगॆ समानवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमर्थमपि जल्पन्त्याः कृष्णायाः कीचकेन ह।  
@@ -588,6 +678,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ मेलॆ तुंबुहर्षदल्लि मुळुगि मनॆगॆ होद मूढ कीचकनिगॆ सैरंध्री रूपद मृत्युविन अरिवागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीचकोऽथ गृहं गत्वा भृशं हर्षपरिप्लुतः।  
@@ -607,6 +702,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+काममोहितनाद अवनु गंध, आभरण मत्तु मालॆगळिंद तन्नन्नु तानु बेग विशेषवागि अलंकरिसिकॊळ्ळुवुदरल्लि मग्ननादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -639,6 +739,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 We shall then without doubt, escape all censure.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ विशालाक्षिय कुरितु चिंतिसुत्त कॆलसमाडुत्तिद्द अवनिगॆ तुंबा समयवु कळॆदंतायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तत् कुर्वतः कर्म कालो दीर्घ इवाभवत्।  
@@ -658,6 +763,11 @@ We shall then without doubt, escape all censure.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शोभॆयन्नु त्यजिसलिद्द अवन शोभॆयु आरुव कालदल्लि बत्तियन्नु सुडुव दीपदंतॆ अत्यधिकवागित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -682,6 +792,11 @@ We shall then without doubt, escape all censure.'
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Reflecting on the subject of her conversation with Kichaka, that half a day seemed to Krishna as long as a whole month. And the stupid Kichaka also, not knowing that it was Death that had assumed the form of a Sairindhri, returning home experienced the greatest delight. And deprived of sense by lust, Kichaka became speedily engaged in embellishing his person with unguents and garlands and ornaments. And while he was doing all this, thinking of that damsel of large eyes, the day seemed to him to be without an end. And the beauty of Kichaka, who was about to forsake his beauty for ever, seemed to heighten, like the wick of a burning lamp about to expire. And reposing the fullest confidence in Draupadi, Kichaka, deprived of his senses by lust and absorbed in the contemplation of expected meeting, did not even perceive that the day had departed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु मूडिसिद्द नंबिकॆयिंद समागमवन्नु चिंतिसुत्तिद्द काममोहित कीचकनिगॆ दिवस कळॆदु होदुदे तिळियलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -714,6 +829,11 @@ We shall then without doubt, escape all censure.'
 Meanwhile, the beautiful Draupadi approaching her husband Bhima of the Kuru race, stood before him in the kitchen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर कल्याणि द्रौपदियु अडुगॆ मनॆगॆ होगि पति कौरव्य भीमन समीपदल्लि निंतळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु द्रौपदी गत्वा तदा भीमं महानसे।  
@@ -737,6 +857,11 @@ Meanwhile, the beautiful Draupadi approaching her husband Bhima of the Kuru race
 <details><summary>Ganguli</summary>
 
 And that lady with tresses ending in beautiful curls then spake unto him, saying, 'O chastiser of foes, even as thou hadst directed, I have given Kichaka to understand that our meeting will take place in the dancing-hall. Alone will he come at night to the empty hall.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ सुकेशियु अवनिगॆ हेळिदळु: “परंतप! नीनु हेळिदंतॆ नर्तन गृहदल्लि कीचकनॊंदिगॆ नन्न समागमवु व्यवस्थितवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -764,6 +889,11 @@ And that lady with tresses ending in beautiful curls then spake unto him, saying
 Slay him there, O thou of mighty arms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ निर्जन नर्तनमंदिरक्कॆ कीचकनु कत्तलल्लि एकांगियागि बरुवनु. महाबाहु! आ कीचकनन्नु कॊल्लु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शून्यं स नर्तनागारमागमिष्यति कीचकः।  
@@ -787,6 +917,11 @@ Slay him there, O thou of mighty arms.
 <details><summary>Ganguli</summary>
 
 Do thou, O son of Kunti, repair to that dancing-hall, and take the life, O Pandava, of Kichaka, that son of a Suta intoxicated with vanity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! पांडव! नर्तनागारक्कॆ होगि आ मददर्पित सूतपुत्र कीचकनन्नु निर्जीवनन्नागि माडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -814,6 +949,11 @@ Do thou, O son of Kunti, repair to that dancing-hall, and take the life, O Panda
 From vanity alone, that son of a Suta slights the Gandharvas. O best of smiters, lift him up from the earth even as Krishna had lifted up the Naga (Kaliya) from the Yamuna. O Pandava, afflicted as I am with grief, wipe thou my tears, and blessed be thou, protect thy own honour and that of thy race.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ सूतपुत्रनु दर्पदिंद गंधर्वरन्नु अवमानिसुत्तानॆ. हॊडॆयुववरल्लि श्रेष्ठने! आनॆयु लाळद कड्डियन्नु कित्तॊगॆयुवंतॆ अवनन्नु कित्तॊगॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दर्पाच्च सूतपुत्रोऽसौ गन्धर्वानवमन्यते ।  
@@ -838,6 +978,11 @@ From vanity alone, that son of a Suta slights the Gandharvas. O best of smiters,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! दुःखाक्रांतॆयाद नन्न कंबनियन्नु ऒरॆसु. निनगू निन्न कुलक्कू गौरववन्नु ता. निनगॆ मंगळवागलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -869,6 +1014,11 @@ From vanity alone, that son of a Suta slights the Gandharvas. O best of smiters,
 "Bhima said, 'Welcome, O beauteous lady, Except the glad tidings thou bringest me, I need, O thou of exceeding beauty, no other aid whatever.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमसेननु हेळिदनु: “वरारोहे! निनगॆ स्वागत! वरवर्णिनि! ननगॆ प्रियवादुदन्नु हेळुत्तिरुवॆ. इन्नु ननगॆ यार सहायवू बेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वागतं ते वरारोहे यन्मां वेदयसे प्रियम्।  
@@ -892,6 +1042,11 @@ _भीमसेन बोले—_ वरारोहे! तुम्हा�
 <details><summary>Ganguli</summary>
 
 The delight that I feel, O thou of great beauty, on hearing from thee about my coming encounter with Kichaka, is equal to what I felt in slaying Hidimva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वरवर्णिनी! कीचकन समागमद कुरितु नीनु हेळिदुदन्नु कीळि ननगॆ हिडिंबनन्नु कॊंदाग उंटाद संतोषवे आयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -919,6 +1074,11 @@ The delight that I feel, O thou of great beauty, on hearing from thee about my c
 I swear unto thee by Truth, by my brothers, and by morality, that I will slay Kichaka even as the lord of the celestials slew Vritra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यधर्मगळ मेलॆ मत्तु सोदरर मेलॆ आणॆयिट्टु हेळुत्तेनॆ. देवेंद्रनु वृत्रनन्नु कॊंदंतॆ नानु कीचकनन्नु कॊल्लुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं भ्रातॄंश्च धर्मं च पुरस्कृत्य ब्रवीमि ते।  
@@ -942,6 +1102,11 @@ I swear unto thee by Truth, by my brothers, and by morality, that I will slay Ki
 <details><summary>Ganguli</summary>
 
 Whether secretly or openly, I will crush Kichaka, and if the Matsyas fight for him, then I will slay them too.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ कीचकनन्नु रहस्यदल्लागली बहिरंगदल्लागली जज्जि हाकुवॆनु. मत्स्यरिगॆ इदु तिळिदरॆ अवरन्नू खंडितवागि कॊल्लुवॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -969,6 +1134,11 @@ Whether secretly or openly, I will crush Kichaka, and if the Matsyas fight for h
 And slaying Duryodhana afterwards, I shall win back the earth. Let Yudhishthira, the son of Kunti, continue to pay homage unto the king of Matsya.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक दुर्योधननन्नु वधिसि भूमियन्नु मरळि पडॆयुवॆनु. कुंतीपुत्र युधिष्ठिरनु मत्य्सनन्नु मनबंदंतॆ ओलैसिकॊंडिरलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनं हत्वा प्रतिपत्स्ये वसुन्धराम्।  
@@ -993,6 +1163,11 @@ And slaying Duryodhana afterwards, I shall win back the earth. Let Yudhishthira,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “विभो! वीर! सत्यवु हॊरबारद रीतियल्लि ननगागि नीनु कीचकनन्नु रहस्यवागि उरुळिसु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1022,6 +1197,11 @@ _द्रौपदीने कहा—_ प्रभो! तुम वही 
 <details><summary>Ganguli</summary>
 
 Hearing these words of Bhima, Draupadi said, 'In order that, O lord, thou mayst not have to renounce the truth already pledged to me, do thou, O hero, slay Kichaka in secret.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेननु हेळिदनु: “भीरु! नीनु हेळिदंतॆये माडुत्तेनॆ. अनिंदिते! अलभ्यळाद निन्नन्नु बयसुव आ दुरात्म कीचकनन्नु अवनिगॆ काणिसिकॊळ्ळदंतॆ आक्रमिसि, आनॆयु बिल्ववन्नु जज्जिहाकुवंतॆ अवन तलॆयन्नु इंदु कत्तलल्लि जज्जिहाकुवॆनु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1086,6 +1266,11 @@ Bhima assuring her said, 'Even today I shall slay Kichaka together with his frie
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “बळिक आ भीमनु रात्रियल्लि वेष मरॆसिकॊंडु अल्लिगॆ मॊदले होगि कण्णिगॆ बीळदंतॆ, सिंहवु जिंकॆगागि कायुवंतॆ कादु कुळितुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमोऽथ प्रथमं गत्वा रात्रौ छन्न उपाविशत्।  
@@ -1113,6 +1298,11 @@ I shall, O faultless lady, crush, even as an elephant crusheth a vela fruit, the
 [^g4_4_22_4_n1]: Some texts read, Vilwam nagaviodhara--i.e., 'As an elephant lifts up a vela fruit.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कीचकनादरो यथेच्छवागि सिंगरिसिकॊंडु द्रौपदियन्नु कूडुव आसॆयिंद आ वेळॆगॆ नर्तन शालॆगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीचकश्चाप्यलंकृत्य यथाकाममुपागमत् ।  
@@ -1137,6 +1327,11 @@ I shall, O faultless lady, crush, even as an elephant crusheth a vela fruit, the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु संकेतवन्नु सूचिसुत्ता आ नर्तन शालॆयन्नु प्रवेशिसिदनु. गाढांधकारदिंद आवृतवागिद्द आ भवनवन्नु प्रवेसिसिद आ दुर्मतियु मॊदले अल्लिगॆ बंदु एकांतदल्लिद्द अप्रतिम पराक्रमि भीमनन्नु समीपिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1163,6 +1358,11 @@ I shall, O faultless lady, crush, even as an elephant crusheth a vela fruit, the
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Repairing first to the place of assignation at night, Bhima sat down, disguising himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णॆय अपमानदिंद हुट्टिद कोपदिंद उरियुत्त अल्लि हासिगॆय मेलॆ मलगिद्द मृत्युवन्नु आ सूतनु मुट्टिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1200,6 +1400,11 @@ I shall, O faultless lady, crush, even as an elephant crusheth a vela fruit, the
 And he waited there in expectation of Kichaka, like a lion lying in wait for a deer. And Kichaka, having embellished his person as he chose, came to the dancing-hall at the appointed time in the hope of meeting Panchali. And thinking of the assignation, he entered the chamber. And having entered that hall enveloped in deep gloom, that wretch of wicked soul came upon Bhima of incomparable prowess, who had come a little before and who was waiting in a corner. And as an insect approacheth towards a flaming fire, or a puny animal towards a lion, Kichaka approached Bhima, lying down in a bed and burning in anger at the thought of the insult offered to Krishna, as if he were the Suta's Death. And having approached Bhima, Kichaka possessed by lust, and his heart and soul filled with ecstacy smilingly said, 'O thou of pencilled eye-brows, to thee I have already given many and various kinds of wealth from the stores earned by me, as well as hundred maids and many fine robes, and also a mansion with an inner apartment adorned with beauteous and lovely and youthful maid servants and embellished by every kind of sports and amusements And having set all those apart for thee, I have speedily come hither. And all on a sudden, women have begun to praise me, saying, 'There is not in this world any other person like unto thee in beauty and dress!' Hearing this, Bhima said, 'It is well that thou art handsome, and it is well thou praisest thyself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+काममोहितनाद आ कीचकनु अवनन्नु समीपिसि हर्षदिंद मनस्सु मत्तु आत्मगळु कलकिदवनागि नसुनगुत्ता हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपसंगम्य चैवैनं कीचकः काममोहितः।  
@@ -1226,6 +1431,11 @@ And he waited there in expectation of Kichaka, like a lion lying in wait for a d
 <details><summary>Ganguli</summary>
 
 I think, however, that thou hadst never before this such pleasurable touch! Thou hast an acute touch, and knowest the ways of gallantry.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कॊनॆयिल्लद बहुविधद ऐश्वर्यवन्नु नानु निनगॆंदु तॆगॆदुकॊंडु आतुरदिंद बंदिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1263,6 +1473,11 @@ I think, however, that thou hadst never before this such pleasurable touch! Thou
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनॆयल्लिरुव हॆंगसरु सुवस्त्रशोभितनू सुंदरनू आद निन्नंतह पुरुषनु बेरॊब्बनिल्ल ऎंदु हॊगळुत्तिरुत्तारॆ. अदेनू आकस्मिकविल्ल ताने?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकस्मान्मां प्रशंसन्ति सदा गृहगताः स्त्रियः।  
@@ -1296,6 +1511,11 @@ I think, however, that thou hadst never before this such pleasurable touch! Thou
 <details><summary>Ganguli</summary>
 
 Skilled in the art of love-making, thou art a favourite with women.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेननु हेळिदनु: “अदृष्टवशात् नीनु सुंदरनागिरुवॆ. अदृष्टवशात् निन्नन्नु नीने हॊगळिकॊळ्ळुत्तिरुवॆ. इंतह स्पर्शवन्नु नीनु हिंदॆंदू अनुभविसिरलारॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1351,6 +1571,11 @@ _भीमसेन बोले—_ सौभाग्यकी बात ह�
 <details><summary>Ganguli</summary>
 
 There is none like thee in this world!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ हेळि आ महाबाहु भीमपराक्रमि कौंतेय भीमनु नक्कु मेलॆ नॆगॆदु आ नराधमन मालॆगळिंद कूडि सुगंधयुतवाद कूदलन्नु हिडिदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1437,6 +1662,11 @@ Thyself slain Sairindhri will live in peace, and we, her husbands, will also liv
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीमनु हीगॆ बलवागि कूदलन्नु हिडियलु बलिगळल्लि श्रेष्ठनाद कीचकनु रभसदिंद कूदलन्नु कित्तु बिडिसिकॊंडु पांडवन तोळुगळन्नु हिडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो जग्राह केशेषु माल्यवत्सु महाबलः।  
@@ -1478,6 +1708,11 @@ And having nails and teeth for their weapons, the encounter between them was fie
 And bearing for a moment only that onslaught incapable of being born on earth, the Suta, overpowered by Bhima's might, became enfeebled. And seeing him waning weak, Bhima endued with great strength forcibly drew Kichaka towards his breast, and began to press hard. And breathing hard again and again in wrath, that best of victors, Vrikodara, forcibly seized Kichaka by the hair. And having seized Kichaka, the mighty 'Bhima began to roar like a hungry tiger that hath killed a large animal. And finding him exceedingly exhausted, Vrikodara bound him fast with his arms, as one binds a beast with a cord. And then Bhima began for a long while, to whirl the senseless Kichaka, who began to roar frightfully like a broken trumpet. And in order to pacify Krishna's wrath Vrikodara grasped Kichaka's throat with his arms and began to squeeze it. And assailing with his knees the waist of that worst of the Kichakas, all the limbs of whose body had been broken into fragments and whose eye-lids were closed, Vrikodara slew him, as one would slay a beast. And beholding Kichaka entirely motionless, the son of Pandu began to roll him about on the ground.
 
 And Bhima then said, 'Slaying this wretch who intended to violate our wife,--this thorn in the side of Sairindhri, I am freed from the debt I owed to my brothers, and have attained perfect peace.' And having said this, that foremost of men, with eyes red in wrath, relinquished his hold of Kichaka, whose dress and ornaments had been thrown off his person, whose eyes were rolling, and whose body was yet trembling.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वसंत ऋतुविनल्लि हॆण्णानॆगागि ऎरडु बलवाद आनॆगळ नडुवॆ नडॆयुवंतॆ आ इब्बरु कृद्धराद नरश्रेष्ठर नडुवॆ बाहु युद्धवु नडॆयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1720,6 +1955,11 @@ And having; crushed all his limbs, and reduced him into a ball of flesh, the mig
 And endued with mighty energy that hero then addressed Draupadi, that foremost of all women, saying, 'Come princess of Panchala, and see what hath become of that lustful wretch!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलशालि कीचकनु तुसु तत्तरिसिदरू कोपदिंद हॆज्जॆ सडिलिसिद भीमनन्नु मंडियिंद गुद्दि नॆलक्कॆ अदुमिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईषदाकलितं चापि क्रोधाद् द्रुतपदं स्थितम्।  
@@ -1745,6 +1985,11 @@ And endued with mighty energy that hero then addressed Draupadi, that foremost o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बलशालि कीचकनिंद नॆलक्कॆ कॆडुहल्पट्ट भीमनादरू दॊण्णॆयिंद पॆट्टुतिंद हाविनंतॆ वेगवागि मेलॆ चिम्मिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पातितो भुवि भीमस्तु कीचकेन बलीयसा।  
@@ -1764,6 +2009,11 @@ And endued with mighty energy that hero then addressed Draupadi, that foremost o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बलशालिगळाद आ कीचक-भीमरिब्बरू स्पर्धॆयिंद बलोन्मत्तरागि आ निर्जन ताणदल्लि नट्टिरुळु होराडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1791,6 +2041,11 @@ And endued with mighty energy that hero then addressed Draupadi, that foremost o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ संकृद्धराद अवरिब्बरू परस्पर गर्जिसुत्तिरलु आ श्रेष्ठ भवनवु दृढवागिद्दरू कूड मत्तॆ मत्तॆ कंपिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तद् भवनं श्रेष्ठं प्राकम्पत मुहुर्मुहुः।  
@@ -1810,6 +2065,11 @@ And endued with mighty energy that hero then addressed Draupadi, that foremost o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीमनु अंगैयिंद ऎदॆगॆ गुद्दलु रोषसंतप्तनाद बलशालि कीचकनु ऒंदु हॆज्जॆयष्टू विचलितनागलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1834,6 +2094,11 @@ And endued with mighty energy that hero then addressed Draupadi, that foremost o
 <details><summary>Ganguli</summary>
 
 And saying this, Bhima of terrible prowess began to press with his feet the body of that wicked wight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमनिंद बलवागि गुद्दल्पट्ट कीचकनु लोकदल्लि दुःस्सहवाद आ रभसवन्नु मुहूर्तकाल सहिसिकॊंडु अनंतर बलगुंदिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1861,6 +2126,11 @@ And saying this, Bhima of terrible prowess began to press with his feet the body
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु दुर्बलनादुदन्नु कंडु महाबलि भीमसेननु वेगदिंद अवनन्नु तन्नॆडॆगॆ ऎळॆदुकॊंडु प्रज्ञॆतप्पुवंतॆ हिंडतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं हीयमानं विज्ञाय भीमसेनो महाबलः।  
@@ -1886,6 +2156,11 @@ And saying this, Bhima of terrible prowess began to press with his feet the body
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विजयिगळल्लि श्रेष्ठनू क्रोधाविष्टनू आद वृकोदरनु जोरागि उसिराडुत्ता पुनः अवन कूदलन्नु बलवागि हिडिदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोधाविष्टो विनिःश्वस्य पुनश्चैनं वृकोदरः।  
@@ -1909,6 +2184,11 @@ And saying this, Bhima of terrible prowess began to press with his feet the body
 <details><summary>Ganguli</summary>
 
 And lighting a torch then and showing Draupadi the body of Kichaka, that hero addressed her, saying, 'O thou of tresses ending in beautiful curls, those that solicit thee, endued as thou art with an excellent disposition and every virtue, will be slain by me even as this Kichaka hath been, O timid one.' And having accomplished that difficult task so highly agreeable to Krishna--having indeed slain Kichaka and thereby pacified his wrath, Bhima bade farewell to Krishna, the daughter of Drupada, and quickly went back to the kitchen. And Draupadi also, that best of women, having caused Kichaka to be slain had her grief removed and experienced the greatest delight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हुलियु मांसद बयकॆयिंद दॊड्ड जिंकॆयन्नु हिडिदु गर्जिसुवंतॆ महाबलि बीमनु कीचकनन्नु हिडिदुकॊंडु गर्जिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2155,6 +2435,11 @@ And then they addressed Virata, saying, 'It is for her sake that Kichaka hath lo
 And binding that damsel of slender-waist and placing her upon the bier, they set out with great energy towards the cemetary.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पिनाकपाणि ईश्वरनु पशुविगॆ माडिदंतॆ अवन कै कालु तलॆ मत्तु कत्तुगळन्नु संपूर्णवागि अवन देहदॊळक्कॆ तुरुकिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पादौ च पाणी च शिरो ग्रीवां च सर्वशः।  
@@ -2185,6 +2470,11 @@ And binding that damsel of slender-waist and placing her upon the bier, they set
 And, O king, while thus forcibly carried towards the cemetary by those sons of the Suta tribe, the blameless and chaste Krishna living under the protections of her lords, then wailed aloud for the help of her husbands, saying, 'Oh, let Jaya, and Jayanta, and Vijaya and Jayatsena, and Jayadvala listen to my words. The Sutas are taking me away. Let those illustrious Gandharvas endued with speed of hand, the clatter of whose cars is loud and the twang of whose bowstrings in the midst of the mighty conflict are heard like the roar of thunder, listen to my words,--the Sutas are taking me away!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल अंगगळु जज्जिहोगि मांसद मुद्दॆयंतागिद्द अवनन्नु महाबलि भीमनु कृष्णॆगॆ तोरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं सम्मथितसर्वाङ्गं मांसपिण्डोपमं कृतम्।  
@@ -2209,6 +2499,11 @@ And, O king, while thus forcibly carried towards the cemetary by those sons of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महातेजस्वि पांडुनंदननु द्रौपदिगॆ हीगॆ हेळिदनु: “पांचाली! इवनन्नु नोडु. ई कामुकनिगॆ एनागिदॆयॆंबुदन्नु नोडु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2313,6 +2608,13 @@ Thou hast, therefore, O timid lady, no more fear at the hands of the Sutas.
 "Vaisampayana continued, 'Having said this, the mighty-armed Bhima desirous of slaying the Kichakas, began to swell his body. And carefully changing his attire, he went out of the palace by a wrong egress. And climbing over a wall by the aid of a tree, he proceeded towards the cemetary whither the Kichakas had gone. And having leapt over the wall, and gone out of the excellent city, Bhima impetuously rushed to where the Sutas were. And, O monarch, proceeding towards the funeral pyre he beheld a large tree, tall as palmyra-palm, with gigantic shoulders and withered top. And that slayer of foes grasping with his arms that tree measuring ten Vyamas, uprooted it, even like an elephant, and placed it upon his shoulders. And taking up that tree with trunk and branches and measuring ten Vyamas, that mighty hero rushed towards the Sutas, like Yama himself, mace in hand. And by the impetus of his rush banians and peepals and Kinsukas falling down on the earth lay in clusters.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ कीचकनन्नु कॊंदु कोपवन्नु तणिसिकॊंड आ भीमनु द्रौपदि कृष्णॆयन्नु बीळ्कॊंडु बेग अडुगॆमनॆगॆ होदनु.
+
+स्त्रीयरल्लि श्रेष्ठळाद द्रौपदियादरो कीचकनन्नु कॊल्लिसि हर्षितळागि संतापवन्नु नीगि भवनरक्षकरिगॆ हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्‌ कृत्वा दुष्करं कर्म कृष्णायाः प्रियमुत्तमम्।  
@@ -2346,6 +2648,11 @@ Thou hast, therefore, O timid lady, no more fear at the hands of the Sutas.
 And beholding that Gandharva approach them like a lion in fury, all the Sutas trembling with fear and greatly distressed, became panic-struck. And they addressed each other, saying, 'Lo, the powerful Gandharva cometh hither, filled with rage, and with an upraised tree in hand. Let Sairindhri, therefore, from whom this danger of ours hath arisen, be set free.' And beholding the tree that had been uprooted by Bhimasena, they set Draupadi free and ran breathlessly towards the city And seeing them run away, Bhima, that mighty son of the Wind-god, despatched, O foremost of kings, by means of that tree, a hundred and five of them unto the abode of Yama, like the wielder of the thunderbolt slaying the Danavas. And setting Draupadi free from her bonds, he then, O king, comforted her.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“बंदु नोडि! परस्त्रीकामदिंद मत्तनाद ई कीचकनु नन्न पतिगळाद गंधर्वरिंद हतनागि मलगिद्दानॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीचकोऽयं हतः शेते गन्धर्वैः पतिभिर्मम।  
@@ -2373,6 +2680,11 @@ And that mighty-armed and irrepressible Vrikodara, the son of Pandu, then addres
 [^g4_4_22_3_2_n1]: Literature, force of his thighs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळ ई मातुगळन्नु केळिद नाट्यशालॆय रक्षकरु पंजुगळन्नु हिडिदु सहस्र संख्यॆगळल्लि आ कूडले बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा भाषितं तस्या नर्तनागाररक्षिणः।  
@@ -2396,6 +2708,11 @@ And that mighty-armed and irrepressible Vrikodara, the son of Pandu, then addres
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'It was thus, O Bharata, that a hundred and five of those Kichakas were slain. And their corpses lay on the ground, making the place look like a great forest overspread with uprooted trees after a hurricane. Thus fell those hundred and five Kichakas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ भवनक्कॆ होगि प्राणविल्लदे रक्तदिंद तॊय्दु नॆलद मेलॆ बिद्दिद्द कीचकनन्नु कंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2444,6 +2761,11 @@ And that mighty-armed and irrepressible Vrikodara, the son of Pandu, then addres
 And including Virata's general slain before, the slaughtered Sutas numbered one hundred and six. And beholding that exceedingly wonderful feat, men and women that assembled together, were filled with astonishment. And the power of speech, O Bharata, was suspended in every one.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वरिंद हतनाद अवनन्नु नोडि “इवन कॊरळॆल्लि? कालुगळॆल्लि? कैगळॆल्लि? तलॆयल्लि?” ऎंदु हुडुकाडिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमानुषं कृतं कर्म तं दृष्ट्वा विनिपातितम्।  
@@ -2454,6 +2776,11 @@ And including Virata's general slain before, the slaughtered Sutas numbered one 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कीचकको इस तरह मारा गया देख वे आपसमें बोले—‘यह कर्म तो किसी मनुष्यका किया हुआ नहीं हो सकता। देखो न, इसकी गर्दन, हाथ, पैर और सिर आदि अंग कहाँ चले गये?’ यों कहकर जब परीक्षा की, तो वे इसी निश्चयपर पहुँचे कि हो-न-हो, इसे गन्धर्वने ही मारा है॥९४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराटपर्वदल्लि कीचकवधपर्वदल्लि कीचकवधॆयुल्लि इप्पत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

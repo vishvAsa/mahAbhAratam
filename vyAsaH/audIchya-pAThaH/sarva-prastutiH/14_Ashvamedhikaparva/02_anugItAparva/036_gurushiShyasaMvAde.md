@@ -14,6 +14,11 @@ title_full = "036 ब्रह्माजीके द्वारा तमो
 
 ब्रह्माजीके द्वारा तमोगुणका, उसके कार्यका और फलका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ मोक्ष विषयक गुरु-शिष्यर संवादवन्नु मुंदुवरिसि हेळिदुदु (1-36).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "036 ब्रह्माजीके द्वारा तमो
 <details><summary>Ganguli</summary>
 
 "Brahma said, 'That which is unmanifest, which is indistinct, all-pervading, everlasting, immutable, should be known to become the city (or mansion) of nine portals, possessed of three qualities, and consisting of five ingredients. Encompassed by eleven including Mind which distinguishes (objects), and having Understanding for the ruler, this is an aggregate of eleven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “सत्त्व-रज-तमोगुणगळ समावस्थॆयल्लिरुवुदे अव्यक्त-प्रकृति. अदु सर्व व्यापि, निश्चितवादुदु मत्तु स्थिरवादुदु. त्रिगुणगळल्लि विषमतॆयुंटादाग पंचधातुगळ उत्पत्तियागि, नवद्वारगळुळ्ळ पुर (शरीर) वु निर्मितगॊळ्ळुत्तदॆ. आ पुरदल्लिरुव आत्मनन्नु विषयगळ कडॆ प्रेरेपिसुव मनस्सन्नू सेरि हन्नॊंदु इंद्रियगळिवॆ. बुद्धिये इवुगळिगॆ स्वामि. हन्नॊंदु इंद्रियगळल्लि मनस्से हॆच्चिनदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -79,6 +89,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! ज�
 The three ducts that are in it support it constantly. These are the three Nadis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मनस्सिनल्लि मूरु गुणात्मक चिलुमॆगळु पुनः पुनः तुंबि हरियुत्तिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रीणि स्रोतांसि यान्यस्मिन्नाप्यायन्ते पुनः पुनः।  
@@ -115,6 +130,13 @@ The three ducts that are in it support it constantly. These are the three Nadis.
 <details><summary>Ganguli</summary>
 
 They run continually, and have the three qualities for their essence: Darkness, Passion, and Goodness. These are called the (three) qualities. These are coupled with one another. They exist, depending on one another. They take refuge in one another, and follow one another. They are also joined with one another.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई गुणगळु तम, रजस् मत्तु सत्त्वगळॆंदु हेळुत्तारॆ. इवॆल्लवू अन्योन्यरन्नु सेरिकॊंडे इरुत्तवॆ मत्तु अन्योन्यरन्नु अवलंबिसिरुत्तवॆ.
+
+इवुगळु अन्योन्यरन्नु आश्रयिसिरुत्तवॆ. अन्योन्यरन्नु अनुसरिसुत्तिरुत्तवॆ. अन्योन्यरॊडनॆ सेरि होगुत्तवॆ. पंचधातुगळू त्रिगुणात्मकवागिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -159,6 +181,11 @@ They run continually, and have the three qualities for their essence: Darkness, 
 The five (principal) elements are characterised by (these) three qualities. Goodness is the match of Darkness. Of Goodness the match is Passion. Goodness is also the match of Passion, and of Goodness the match is Darkness. There where Darkness is restrained, Passion is seen to flow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तमस्सिगॆ सत्त्ववु जॊतॆयागिरुत्तदॆ. सत्त्वक्कॆ रजस्सु जॊतॆयागिरुत्तदॆ. रजस्सिगॆ सत्त्ववु जॊतॆयागिरुत्तदॆ. सत्त्वक्कॆ तमस्सु जॊतॆयागिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमसो मिथुनं सत्त्वं सत्त्वस्य मिथुनं रजः।  
@@ -183,6 +210,11 @@ The five (principal) elements are characterised by (these) three qualities. Good
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तमोगुणक्कॆ तडॆयुंटादरॆ अल्लि रजोगुणवु हुट्टिकॊळ्ळुत्तदॆ. रजोगुणक्कॆ तडॆयुंटादरॆ अल्लि सत्त्ववु हुट्टिकॊळ्ळुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +245,11 @@ The five (principal) elements are characterised by (these) three qualities. Good
 <details><summary>Ganguli</summary>
 
 There where Passion is restrained, Goodness is seen to flow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तमोगुणवु अंधकारस्वरूपवन्नु हॊंदिदॆ. त्रिगुणात्मिकवाद इदन्नु मोहवॆंदू करॆयुत्तारॆ. इदु अधर्मद लक्षण. पापकर्मिगळल्लि इदु अवश्यवागि इरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -248,6 +285,11 @@ There where Passion is restrained, Goodness is seen to flow.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रजोगुणवु प्रवृत्त्यात्मक ऎन्नुत्तारॆ. इदु परिवर्तनॆय कारक. सर्वभूतगळल्लियू इदु प्रवृत्तवागिदॆ. उत्पत्तिलक्षणवागि तोरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकृत्यात्मकमेवाहू रजः पर्यायकारकम् ।  
@@ -278,6 +320,11 @@ There where Passion is restrained, Goodness is seen to flow.
 Darkness should be known to have the night (or obscurity) for its essence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळल्लिरुव प्रकाशवे सात्विक. इदु निराडंबर (सरळतॆ) मत्तु श्रद्धायुक्तवादुदु. सात्त्विक रूपवाद निराडंबरवन्ने साधुगळु प्रशंसिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकाशं सर्वभूतेषु लाघवं श्रद्दधानता।  
@@ -302,6 +349,11 @@ Darkness should be known to have the night (or obscurity) for its essence.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु ईग ई गुणतत्त्वगळ कुरितु संक्षेपवागियू विस्तारवागियू हेळुत्तेनॆ केळि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -342,6 +394,11 @@ Darkness should be known to have the night (or obscurity) for its essence.
 It has three characteristics, and is (otherwise) called Delusion. It has unrighteousness (or sin) also for its indication, and it is always present in all sinful acts. This is the nature of Darkness and it appears also as confined with others. Passion is said to have activity for its essence.
 
 It is the cause of successive acts. When it prevails, its indication, among all beings, is production. Splendour, lightness, and faith,--these are the form, that is light, of Goodness among all creatures, as regarded by all good men. The true nature of their characteristics will now be declared by me, with reasons. These shall be stated in aggregation and separation. Do ye understand them. Complete delusion, ignorance; illiberality, indecision in respect of action, sleep, haughtiness, fear, cupidity, grief, censure of good acts, loss of memory,--unripeness of judgment, absence of faith, violation of all rules of conduct, want of discrimination, blindness, vileness of behaviour, boastful assertions of performance when there has been no performance, presumption of knowledge in ignorance, unfriendliness (or hostility), evilness of disposition, absence of faith, stupid reasoning, crookedness, incapacity for association, sinful action, senselessness, stolidity, lassitude, absence of self-control, degradation,--all these qualities are known as belonging to Darkness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संमोह, अज्ञान, अत्याग, कर्मगळ कुरितु सदा अनिश्चितनागिरुवुदु, स्वप्न, गर्व, भय, लोभ, शोक, उत्तम कार्यगळन्नु दूषिसुवुदु, स्मरणॆयिल्लदिरुवुदु, कार्यद परिणामगळ कुरितु योचिसदे इरुवुदु, नास्तिकतॆ, दुश्चारित्य्र, ऒळ्ळॆयदु-कॆट्टद्दन्नु गुरुतिसदे इरुवुदु, इंद्रियगळ शैथिल्य, कर्मवन्नु माडदिद्दरू ताने अदन्नु माडिदॆनॆंब दुरभिमानवन्नु हॊंदुवुदु, अज्ञानियागिद्दरू ज्ञानियॆंदु भाविसिकॊळ्ळुवदु, अमैत्रि, माडबेकाद कॆलसवन्नु माडलु मनस्सिल्लदिरुवुदु, माडुवुदन्नु अश्रद्धॆयिंद माडुवुदु, मूढभावनॆ, कुटिलतॆ, बुद्धिगॆट्टु नडॆदुकॊळ्ळुवुदु, पापकर्मगळन्ने माडुवुदु, मै-मनस्सुगळु भारवागिरुवुदु, सद्भावविल्लदिरुवुदु, इंद्रियगळन्नु वशदल्लिट्टुकॊळ्ळदे इरुवुदु, नीचकर्मगळल्लिये आसक्तनागिरुवुदु – इवॆल्लक्कू तमोगुणवु कारणवॆंदु हेळुत्तारॆ. इवल्लदे इन्नू याव याव भावगळु मोहकगळॆंदु गुरुतिसल्पडुत्तवॆयो अवॆल्लवू तामसिक गुणगळे.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -404,6 +461,13 @@ Whatever other states of mind, connected with delusion, exist in the world, all 
 Whatever undertakings exist that are unmeritorious (in consequence of their being vain or useless), what gifts there are that are unmeritorious (in consequence of the unworthiness of the donees, the unreasonableness of the time, the impropriety of the object, etc.), vain eating,--these also appertain to Darkness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू देव-ब्राह्मण-वेदगळन्नु निंदिसुवुदु मत्तु तडॆयुवुदु ऎल्लवू तामस गुणगळे.
+
+दानमाडदिरुवुदु, अभिमानियागिरुवुदु, मोह, कोप, असहनॆ, इतररॊडनॆ मत्सर इवु तामसिक वर्तनॆगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिवादकथा नित्यं देवब्राह्मणवैदिकी ॥ १७ ॥  
@@ -445,6 +509,11 @@ Whatever undertakings exist that are unmeritorious (in consequence of their bein
 Indulgence in calumny, unforgiveness, animosity, vanity, and absence of faith are also said to be characteristics of Darkness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृथा कार्यगळन्नु आरंभिसुवुदु, यावुदन्नादरू वृथा दानमाडुवुदु, सुम्मने तिन्नुवुदु, इवु तामस वृत्तिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृथारम्भा हि ये केचिद् वृथा दानानि यानि च।  
@@ -464,6 +533,11 @@ Indulgence in calumny, unforgiveness, animosity, vanity, and absence of faith ar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अतियागि मातनाडुवुदु, क्षमॆतोरदिरुवुदु, मात्सर्य, अतियागि अभिमानपडुवुदु, अश्रद्धॆ इवु तामस वृत्तिगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -488,6 +562,11 @@ Indulgence in calumny, unforgiveness, animosity, vanity, and absence of faith ar
 <details><summary>Ganguli</summary>
 
 Whatever men there are in this world who are characterised by these and other faults of a similar kind, and who break through the restraints (provided by the scriptures), are all regarded as belonging to the quality of Darkness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ई लोकदल्लि मर्यादॆयन्नु मीरिरुव पापकर्मि मनुष्यरॆल्लरू तामस जनरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -519,6 +598,11 @@ Whatever men there are in this world who are characterised by these and other fa
 <details><summary>Ganguli</summary>
 
 I shall now declare the wombs where these men, who are always of sinful deeds, have to take their birth. Ordained to go to hell, they sink in the order of being. Indeed, they sink into the hell of (birth in) the brute creation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंतह पापकर्मिगळु याव योनियल्लि हुट्टुत्तारॆ ऎंदु निगदितवागिरुवुदन्नु हेळुत्तेनॆ. इवरु अत्यंत नीच नरकदल्लि बीळुत्तारॆ मत्तु कॆलवरु तिर्यग्योनिगळल्लि हुट्टुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -556,6 +640,11 @@ I shall now declare the wombs where these men, who are always of sinful deeds, h
 They become immobile entities, or animals, or beasts of burden; or carnivorous creatures, or snakes, or worms, insects, and birds; or creatures, of the oviparous order, or quadrupeds of diverse species; or lunatics, or deaf or dumb human beings, or men that are afflicted by dreadful maladies and regarded as unclean. These men of evil conduct, always exhibiting the indications of their acts, sink in Darkness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृक्ष-पर्वतादि स्थावरगळु, पशुगळु, आनॆ-कुदुरॆ मॊदलाद वाहनगळु, मांसहारी जंतुगळु, सर्पगळु, क्रिमि-कीटगळु, पक्षिगळु, मॊट्टॆयल्लि जनिसुव जंतुगळु, मत्तु ऎल्ल नाल्कु कालिन प्राणिगळु, हुच्चरु, किवुडरु, मूकरु मत्तु अन्य पापरोगिगळु इवरॆल्लरू तमोगुणदल्लिये मुळुगिरुत्तारॆ. तम्म तम्म कर्मगळिगनुसारवागि दुर्लक्षणगळन्नु हॊंदिरुव इवरु तमस्सिनल्लिये मग्नरागिरुवुदरिंद इवरन्नु अवाक्स्रोतसरु ऎंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थावराणि च भूतानि पशवो वाहनानि च।  
@@ -584,6 +673,11 @@ They become immobile entities, or animals, or beasts of burden; or carnivorous c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नु मुंदॆ अंथवरु हेगॆ उत्कर्षवन्नु मत्तु समृद्धियन्नु हॊंदबल्लरु मत्तु अवरिगॆ हेगॆ पुण्यकर्मगळिंद सुकृतर लोकगळु दॊरॆयबल्लदु ऎन्नुवुदन्नु हेळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -625,6 +719,11 @@ Their course (of migrations) is always downwards. Appertaining to the quality of
 I shall, after this, declare what the means are of their improvement and ascent; indeed, by what means they succeed in attaining to the regions that exist for men of pious deeds. Those men who take birth in orders other than humanity, by growing up in view of the religious ceremonies of Brahmanas devoted to the duties of their own order and desirous of doing good to all creatures, succeed, through the aid of such purificatory rites, in ascending upwards. Indeed, struggling (to improve themselves), they at last attain to the same regions with these pious Brahmanas. Verily, they go to Heaven. Even this is the Vedic audition. Born in orders other than humanity and growing old in their respective acts, even thus they become human beings that are, of course, ordained to return. Coming to sinful births and becoming Chandalas or human beings that are deaf or that lisp indistinctly, they attain to higher and higher castes, one after another in proper turn, transcending the Sudra order, and other (consequences of) qualities that appertain to Darkness and that abide in it in course of migrations in this world. Attachment to objects of desire is regarded as great delusion. Here Rishis and Munis and deities become deluded, desirous of pleasure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तिर्यक्-स्थावर योनिगळन्नु पडॆद जीविगळु स्वकर्मनिरतराद ब्राह्मणर कर्मगळ सलुवागि बळसल्पट्टरॆ उत्तम संस्कारवन्नु पडॆदु ऊर्ध्वलोकगळिगॆ होगुत्तवॆ. अल्लि सतत प्रयत्निसुत्ता कडॆगॆ स्वर्गदल्लि देवतॆगळ साम्यवन्ने हॊंदुत्तवॆ ऎंदु वेदवाक्यविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यथा प्रतिपन्नास्तु विवृद्धा ये च कर्मणः।  
@@ -651,6 +750,11 @@ I shall, after this, declare what the means are of their improvement and ascent;
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर कर्मानुसारवागि तम्म तम्म कर्मगळ प्रज्ञॆयन्नु पडॆदु पुनरावृत्तिधर्मवुळ्ळ मनुष्यरागि पुनः ई लोकदल्लि हुट्टुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -682,6 +786,11 @@ I shall, after this, declare what the means are of their improvement and ascent;
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरवर कर्मानुसारवागि कॆलवरु चांडालरू, मूकरू, अथवा तॊदलरू आगि पापयोनिगळन्नु हॊंदुत्तारॆ. अंथवरू कूड पुनः अवर कर्मानुसारवागि उत्तरोत्तरदल्लि उच्च वर्णगळल्लि जनिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -719,6 +828,11 @@ I shall, after this, declare what the means are of their improvement and ascent;
 Darkness, delusion, the great delusion, the great obscurity called wrath, and death, that blinding obscurity, (these are the five great afflictions).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तामस गुणदवरु शूद्रयोनियन्नु अतिक्रमिसि अन्य वर्णगळल्लि हुट्टिदरू, अदर प्रवाहदल्लिये बिद्दु, तामसगुणदल्लिये व्यवहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूद्रयोनिमतिक्रम्य ये चान्ये तामसा गुणाः।  
@@ -743,6 +857,11 @@ Darkness, delusion, the great delusion, the great obscurity called wrath, and de
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कामोपभोगगळल्लिन आसक्तियु महामोहवॆनिसिकॊळ्ळुत्तदॆ. सुखवन्नु बयसुव ऋषि-मुनिगळू मत्तु देवतॆगळू ई मोहदल्लि सिलुकि मूढरागुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -772,6 +891,11 @@ Darkness, delusion, the great delusion, the great obscurity called wrath, and de
 <details><summary>Ganguli</summary>
 
 As regards wrath, that is the great obscurity (and not aversion or hatred as is sometimes included in the list).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तमस्सु (अविद्यॆ), मोह (अहंकार), महामोह (लैंगिक सुख) तामिस्र (क्रोध) मत्तु अंधतामिस्र (मरण) ई ऐदु तामसी प्रकृतिगळॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -804,6 +928,11 @@ As regards wrath, that is the great obscurity (and not aversion or hatred as is 
 With respect then to its colour (nature), its characteristics, and its source, I have, ye learned Brahmanas, declared to you, accurately and in due order, everything about (the quality of) Darkness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्ररे! तमोगुणद भाव, गुण, योनि मत्तु तत्त्व इवुगळॆल्लवन्नू यथाविधियागि वर्णिसिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्णतो गुणतश्चैव योनितश्चैव तत्त्वतः।  
@@ -832,6 +961,11 @@ With respect then to its colour (nature), its characteristics, and its source, I
 <details><summary>Ganguli</summary>
 
 Who is there that truly understands it? Who is there that truly sees it? That, indeed, is the characteristic of Darkness, viz., the beholding of reality in what is not real. The qualities of Darkness have been declared to you in various ways.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदु ऒळ्ळॆयदॆंदु यारु ताने तिळिदुकॊळ्ळुत्तारॆ? मत्तु इदरल्लि ऒळ्ळॆयदन्नु यारु ताने काणुत्तारॆ? अतत्त्वदल्लि तत्त्ववन्नु काणुवुदे तमोगुणद मुख्य लक्षणवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -866,6 +1000,11 @@ Who is there that truly understands it? Who is there that truly sees it? That, i
 Duly has Darkness, in its higher and lower forms, been described to you. That man who always bears in mind the qualities mentioned here, will surely succeed in becoming freed from all characteristics that appertain to Darkness.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तमोगुणद अनेक प्रकारगळन्नु हेळिद्देनॆ. अदरिंद प्राप्तवागुव योनिगळ कुरितू यथावत्तागि हेळिद्देनॆ. तमस्सिन ई गुणगळन्नु सदा तिळिदुकॊंडिरुव नरनु सकल विधवाद तामस गुणगळिंद बिडुगडॆहॊंदुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमोगुणा बहुविधाः प्रकीर्तिता  
@@ -877,6 +1016,11 @@ Duly has Darkness, in its higher and lower forms, been described to you. That ma
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार तमोगुणके स्वरूप और उसके कार्यभूत नाना प्रकारके गुणोंका यथावत् वर्णन किया गया तथा तमोगुणसे प्राप्त होनेवाली ऊँची-नीची योनियाँ भी बतला दी गयीं। जो मनुष्य इन गुणोंको ठीक-ठीक जानता है, वह सम्पूर्ण तामसिक गुणोंसे सदा मुक्त रहता है॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अनुगीतायां गुरुशिष्यसंवाद ऎन्नुव मूवत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

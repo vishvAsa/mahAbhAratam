@@ -14,6 +14,11 @@ title_full = "066 राजा नलके द्वारा दावान�
 
 राजा नलके द्वारा दावानलसे कर्कोटक नागकी रक्षा तथा नागद्वारा नलको आश्वासन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दमयंतियन्नु तॊरॆद राज नलनु गहन वनदल्लि उरियुत्तिरुव ऒंदु दॊड्ड काड्गिच्चन्नु कंडु अदरल्लि सिलुकिरुव नाग कार्कोटकनन्नु ऎत्ति हॊरतंदु उळिसिदुदु (1-9). इन्नू मुंदॆ तॆगॆदुकॊंडु होगॆंदु नागवु हेळुवुदु, नलनु हागॆये माडलु अवनन्नु कार्कोटकनु कच्चि कुरूपियन्नागिसिदुदु (10-12). अवन देहवन्नावरिसि काडुत्तिरुवनन्नु पीडिसलु कच्चिदॆनॆंदू, कुरूपियाद अवनन्नु यारू गुरुतिसलाररॆंदू, अयोध्यॆय राज ऋतुपर्णनिंद अक्ष विद्यॆयन्नु कलितनंतर अवन कष्टगळु कॊनॆगॊळ्ळुववॆंदू हेळि, पुनः स्वरूपवन्नु कॊडबल्ल वस्त्रगळन्नित्तु कार्कोटकनु अंतर्धाननादुदु (13-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "066 राजा नलके द्वारा दावान�
 <details><summary>Ganguli</summary>
 
 "Vrihadaswa said, 'O monarch, having deserted Damayanti, king Nala saw a mighty conflagration that was raging in that dense forest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “विशांपते! दमयंतियन्नु तॊरॆद राज नलनु गहन वनदल्लि उरियुत्तिरुव ऒंदु दॊड्ड काड्गिच्चन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,15 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 And in the midst of that conflagration, he heard the voice of some creature, repeatedly crying aloud, 'O righteous Nala, come hither.' And answering, 'Fear not,' he entered into the midst of the fire and beheld a mighty Naga lying in coils.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+किच्चिन मध्यदिंद “नल! इल्लिगॆ बा! पुण्यश्लोक! बा!” ऎंदु यावुदो जीवियु पुनः पुनः करॆयुव शब्धवन्नु केळिदनु.
+
+“भयपडबेड!” ऎंदु कूगि हेळुत्ता नलनु आ अग्नियन्नु प्रवेशिसि[^bmr_03_063_63_1], मध्यदल्लि सुरुळिसुत्ति मलगिद्द नागराजनन्नु कंडनु.
+
+[^bmr_03_063_63_1]: उरियुत्तिरुव अग्नियल्लि प्रवेशिसबल्लनॆंब अग्निय वरवित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र शुश्राव शब्दं वै मध्ये भूतस्य कस्यचित्।  
@@ -95,6 +114,13 @@ And in the midst of that conflagration, he heard the voice of some creature, rep
 <details><summary>Ganguli</summary>
 
 And the Naga with joined hands, and trembling, spake unto Nala, saying, 'O king, that I am a snake, Karkotaka by name. I had deceived the great Rishi Narada of high ascetic merit, and by him have I been cursed in wrath, O king of men, even in words such as these: 'Stay thou here like an immobile thing, until one Nala taketh thee hence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ नागवु तरतरिसुत्ता अंजलीबद्धनागि नलनन्नुद्देशिसि मातनाडितु: “नृप! नन्नन्नु नागराज कार्कोटकनॆंदु तिळि.
+
+मनुजाधिप! महातप मुग्ध ब्राह्मणनॊब्बनन्नु नानु हिडिदिद्दॆ. कोपवशनाद अवनिंद शपितनागिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -138,6 +164,11 @@ And the Naga with joined hands, and trembling, spake unto Nala, saying, 'O king,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन शापदिंदागि ई जागदिंद स्वल्प दूर चलिसलू अशक्यनागिद्देनॆ. नीनु नन्नन्नु उळिसिदरॆ, निनगॆ श्रेयस्सागुव उपदेशवन्नु नीडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य शापान्न शक्तोऽस्मि पदाद् विचलितुं पदम्।  
@@ -161,6 +192,11 @@ And the Naga with joined hands, and trembling, spake unto Nala, saying, 'O king,
 <details><summary>Ganguli</summary>
 
 And, indeed, on the spot to which he will carry thee, there shalt thou he freed from my curse.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न सखनागिरुवॆ. नन्नंतह पन्नगवु इन्नॊंदिल्ल. निनगागि नानु हगुरवागुत्तेनॆ. शीघ्रवागि नन्नन्नु ऎत्तिकॊंडु होगु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -193,6 +229,11 @@ And, indeed, on the spot to which he will carry thee, there shalt thou he freed 
 It is for that curse of his that I am unable to stir one step. I will instruct thee in respect of thy welfare. It behoveth thee to deliver me. I will be thy friend.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळिद आ नागेंद्रनु अंगुष्ठमात्रदंतादनु. नलनु अवनन्नु ऎत्ति बॆंकियु इल्लदे इरुव स्थळक्कॆ कॊंडॊय्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा स नागेन्द्रो बभूवाङ्‌गुष्ठमात्रकः।  
@@ -223,6 +264,11 @@ It is for that curse of his that I am unable to stir one step. I will instruct t
 There is no snake equal to me. I will be light in thy hands. Taking me up, do thou speedily go hence.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुट्ट करियिल्लदे इरुव जागक्कॆ बंदु आ नागनन्नु कॆळगिडुवष्टरल्लिये कार्कोटकनु पुनः हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आकाशदेशमासाद्य विमुक्तं कृष्णवर्त्मना ।  
@@ -242,6 +288,11 @@ There is no snake equal to me. I will be light in thy hands. Taking me up, do th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“निषाध! हॆज्जॆगळन्नु ऎणिसुत्ता इन्नू स्वल्प मुंदॆ होगु. महाराज! अल्लि निनगॆ परम श्रेयवादद्दन्नु कॊडुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -266,6 +317,11 @@ There is no snake equal to me. I will be light in thy hands. Taking me up, do th
 <details><summary>Ganguli</summary>
 
 Having said this, that prince of snakes became as small as the thumb.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎणिसुत्तिद्दंतॆये, हत्तने हॆज्जॆयल्लि नागनु नलनन्नु कच्चिबिट्टनु. कच्चिदाक्षण रूपवु क्षणदल्लि बदलागि होयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -298,6 +354,11 @@ Having said this, that prince of snakes became as small as the thumb.
 And taking him up, Nala went to a spot free from fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीपति नलनु तानु विकृतनागिरुवुदन्नु नोडि विस्मितनागि निंतनु मत्तु स्वरूपधारण माडिद नागनन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स दृष्ट्वा विस्मितस्तस्थावात्मानं विकृतं नलः।  
@@ -321,6 +382,11 @@ And taking him up, Nala went to a spot free from fire.
 <details><summary>Ganguli</summary>
 
 Having reached an open spot where there was no fire, Nala intended to drop the serpent, upon which Karkotaka again addressed him, saying, 'O king of the Nishadhas, proceed thou yet, counting a few steps of thine; meanwhile, O mighty-armed one, I will do thee great good.' And as Nala began to count his steps, the snake bit him at the tenth step. And, lo! As he was bit, his form speedily underwent a change. And beholding his change of form, Nala was amazed. And the king saw the snake also assume his own form. And the snake Karkotaka, comforting Nala, spake unto him, 'I have deprived thee of thy beauty, so that people may not recognise thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग नाग कार्कोटकनु नलनन्नु संतविसुत्ता हेळिदनु: “जनरु निन्नन्नु गुरुतिसबारदॆंदु नानु निन्न रूपवन्नु अपहरिसिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -348,6 +414,11 @@ Having reached an open spot where there was no fire, Nala intended to drop the s
 And, O Nala, he by whom thou hast been deceived and cast into distress, shall dwell in thee tortured by my venom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नल! यारिंद नीनु ई महा दुःखवन्नु अनुभविसुत्तिद्दीयो, यारु निन्न देहदल्लि वासिसुत्तिद्दनो अवनु नन्न ई विषदिंद दुःखवन्नु अनुभविसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्कृते चासि निकृतो दुःखेन महता नल।  
@@ -373,6 +444,11 @@ And, O Nala, he by whom thou hast been deceived and cast into distress, shall dw
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लियवरॆगॆ निन्नन्नु बिडुवुदिल्लवो अल्लिय वरॆगॆ अवनु निन्नल्लिद्दु देहवन्नॆल्ला आवरिसिरुव ई विषदिंद दुःखितनागिरुवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विषेण संवृतैर्गात्रैर्यावत् त्वां न विमोक्ष्यति।  
@@ -396,6 +472,11 @@ And, O Nala, he by whom thou hast been deceived and cast into distress, shall dw
 <details><summary>Ganguli</summary>
 
 And, O monarch, as long as he doth not leave thee, he will have to dwell in pain in thy body with thee every limb filled with my venom. And, O ruler of men I have saved from the hands of him who from anger and hate deceived thee, perfectly innocent though thou art and undeserving of wrong.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! क्रोध असूयॆगॊळगागि यारु मुग्धनू कष्टगळिगॆ अनर्हनू आद निनगॆ मोसमाडिदनो अवनिंद निन्नन्नु नानु रक्षिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -428,6 +509,11 @@ And, O monarch, as long as he doth not leave thee, he will have to dwell in pain
 And, O tiger among men, through my grace, thou shalt have (no longer) any fear from animals with fangs from enemies, and from Brahmanas also versed in the Vedas, O king! Nor shalt thou, O monarch, feel pain on account of my poison.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! नराधिप! नन्न वरदिंद नीनु याव मृगगळिंदलू, शतृगळिंदलू मत्तु ब्रह्मविदरिंदलू भयपडबेकागिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ते भयं नरव्याघ्र दंष्ट्रिभ्यः शत्रुतोऽपि वा।  
@@ -447,6 +533,11 @@ And, O tiger among men, through my grace, thou shalt have (no longer) any fear f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई विषदिंदागि निनगॆ यावुदे रीतिय पीडॆयू आगुवुदिल्ल. संग्रामगळल्लि नीनु यावत्तू जयवन्नु गळिसुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -471,6 +562,11 @@ And, O tiger among men, through my grace, thou shalt have (no longer) any fear f
 <details><summary>Ganguli</summary>
 
 And, O foremost of kings, thou shalt be ever victorious in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राज! नीनॊब्ब बाहुक ऎंब हॆसरिन सूत ऎंदु हेळिकॊंडु इल्लिंद अक्षविद्य निपुणनाद ऋतुपर्णनॆडॆगॆ होगु. निषधेश्वर! रम्य अयोध्या नगरिगॆ इंदे हॊरडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -498,6 +594,11 @@ And, O foremost of kings, thou shalt be ever victorious in battle.
 <details><summary>Ganguli</summary>
 
 This very day, O prince, O lord of Nishadhas, go to the delightful city of Ayodhya, and present thyself before Rituparna skilled in gambling, saying, 'I am a charioteer, Vahuka by name.' And that king will give thee his skill in dice for thy knowledge of horses. Sprung from the line of Ikswaku, and possessed of prosperity, he will be thy friend.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ राजनु निन्न अश्वनैपुण्यतॆगॆ बदलागि निनगॆ अक्ष नैपुण्यतॆयन्नु नीडुत्तानॆ. आ श्रीमान् इक्ष्वाकुकुलजनु निन्न मित्रनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -532,6 +633,11 @@ This very day, O prince, O lord of Nishadhas, go to the delightful city of Ayodh
 When thou wilt be an adept at dice, thou shalt then have prosperity. Thou wilt also meet with thy wife and thy children, and regain thy kingdom. I tell thee this truly. Therefore, let not thy mind be occupied by sorrow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावाग नीनु अक्ष विद्यॆयन्नु पडॆयुत्तीयो आ नंतर श्रेयस्सु, पत्नि, राज्य मत्तु मक्कळीर्वरन्नू पुनः पडॆयुत्तीयॆ. निन्न मनस्सिनिंद शोकवन्नु हॊरहाकु. नानु निनगॆ सत्यवन्ने हेळुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सममेष्यसि दारैस्त्वं मा स्म शोके मनः कृथाः।  
@@ -551,6 +657,11 @@ When thou wilt be an adept at dice, thou shalt then have prosperity. Thou wilt a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! यावाग निनगॆ निन्न स्वरूपवन्नु पडॆयलु मनस्सागुत्तदॆयो अवाग नन्नन्नु नॆनपिसिको मत्तु ई वस्त्रवन्नु धरिसु. ई वस्त्रवन्नु धरिसिद कूडले नीनु निन्न स्वरूपवन्नु पुनः हॊंदुत्तीयॆ!” हीगॆ हेळि ऒंदु जॊतॆ दिव्यवस्त्रगळन्नु अवनिगित्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -607,6 +718,11 @@ And, O lord of men, when thou shouldst desire to behold thy proper form, thou sh
 And saying this, that Naga then gave unto Nala two pieces of celestial cloth. And, O son of the Kuru race, having thus instructed Nala, and presented him with the attire, the king of snakes, O monarch, made himself invisible there and then!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव! ई रीति नलनिगॆ आदेश मत्तु वस्त्रगळन्नित्तु आ नागराजनु अल्लिये अंतर्धाननादनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं नलं च संदिश्य वासो दत्त्वा च कौरव।  
@@ -616,6 +732,11 @@ And saying this, that Naga then gave unto Nala two pieces of celestial cloth. An
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कुरुनन्दन युधिष्ठिर! इस प्रकार राजा नलको संदेश और वस्त्र देकर नागराज कर्कोटक वहीं अन्तर्धान हो गया॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि नलोपाख्यानदल्लि नलकर्कोटक संवाद ऎन्नुव अरवत्त्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "244 पाण्डवोंका गन्धर्वोंक�
 
 पाण्डवोंका गन्धर्वोंके साथ युद्ध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीमनन्नु मुंदिट्टुकॊंडु बंद नाल्वरु पांडवरू गंधर्वरॊंदिगॆ होराडिदुदु (1-10). अर्जुन मत्तु गंधर्वर नडुवॆ भीकर युद्ध (11-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "244 पाण्डवोंका गन्धर्वोंक�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Hearing the words of Yudhishthira, those bulls among men, headed by Bhimasena, rose up with faces beaming in joy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “युधिष्ठिरन मातन्नु केळि भीमसेननन्नु मुंदिट्टुकॊंड नरर्षभरॆल्लरू संतोषवदनरागि मेलॆद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आग आ ऎल्ल महारथरू बंगारदंतॆ हॊळॆयुत्तिद्द बण्णद अभेद्य कवचगळन्नु धरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभेद्यानि ततः सर्वे समनह्यन्त भारत।  
@@ -86,6 +101,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रथवन्नेरिद, ध्वजगळॊंदिगॆ बिल्लु बाणगळन्नु हिडिदिद्द आ पांडवरॆल्लरू अग्नियंतॆ प्रज्वलिसुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -119,6 +139,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुसज्जितवाद, वेगवागि होगबल्ल कुदुरॆगळन्नु कट्टिद्द रथगळल्लि निंतु आ रथशार्दूलरु शीघ्रदल्लिये अल्लिंद हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् रथान् साधुसम्पन्नान् संयुक्ताञ्जवनैर्हयैः ॥ ४ ॥  
@@ -151,6 +176,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And those mighty warriors, O Bharata, then began to case themselves in impenetrable mail that were besides variegated with pure gold, and armed themselves with celestial weapons of various kinds. And the Pandavas thus cased in mail, and mounted on those chariots furnished with flagstaffs and armed with bows and arrows, looked like blazing fires. And those tigers among warriors, riding upon those well furnished cars drawn by fleet horses, proceeded to that spot without losing a moment. And beholding those mighty warriors--the sons of Pandu--thus proceeding together (for the liberation of Duryodhana), the Kuru army sent forth a loud shout. And soon did those rangers of the sky flushed with victory, and those impetuous warriors, the sons of Pandu, fearlessly encounter each other in that forest. The Gandharvas were flushed with success, and beholding the four brave sons of Pandu coming to battle seated on their cars, they all turned back towards the advancing combatants.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महारथि पांडुपुत्ररु ऒट्टिगे हॊरटिद्दुदन्नु नोडि कौरव सेनॆयल्लि महा घोषवु उद्भविसितु.
+
+क्षणदल्लिये जयदिंद उब्बिद्द गंधर्वरू मत्तु वेगदिंद बरुत्तिद्द आ महारथिगळू निर्भीतरागि वनदल्लि परस्परर ऎदुरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -192,6 +224,13 @@ And those mighty warriors, O Bharata, then began to case themselves in impenetra
 And, the dwellers of the Gandhamadana, beholding the Pandavas looking like blazing guardians of the world provoked to ire, stood arrayed in order of battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विजयदिंद उब्बिद्द गंधर्वरॆल्लरू रथगळल्लि कुळितु रणक्कॆ बरुत्तिद्द वीर पांडव नाल्वरन्नु नोडि हिंदिरुगिदरु.
+
+लोकपालरंतॆ सिद्धरागि बॆळगुत्तिरुव अवरन्नु नोडि गंधमादनवासिगळु व्यूहवन्नु रचिसि निंतरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा रथागतान्‌ वीरान् पाण्डवांश्चतुरो रणे।  
@@ -224,6 +263,11 @@ And, the dwellers of the Gandhamadana, beholding the Pandavas looking like blazi
 And, O Bharata, in accordance with words of king Yudhishthira of great wisdom, the encounter that took place was a skirmish.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! धीमंत राज धर्मराजन मातिनंतॆ पांडवरु क्रमवागि मॊदलु मृदु युद्धदल्लि तॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञस्तु वचनं स्मृत्वा धर्मपुत्रस्य धीमतः ॥ ९ ॥  
@@ -249,6 +293,11 @@ And, O Bharata, in accordance with words of king Yudhishthira of great wisdom, t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ गंधर्वराजन मंदचेतस सैनिकरु मृदुत्वदिंद अवरिगॆ एनु श्रेयस्सागबहुदु ऎन्नुवुदन्नु तिळियलु अशक्यरादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +329,15 @@ And, O Bharata, in accordance with words of king Yudhishthira of great wisdom, t
 <details><summary>Ganguli</summary>
 
 But when Arjuna--that persecutor of foes--saw that the foolish soldiers of the king of Gandharvas could not be made to understand what was good for them by means of a light skirmish, he addressed those invincible rangers of the skies in a conciliatory tone and said, 'Leave ye my brother king Suyodhana.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग युद्धदल्लि दुर्धर्ष परंतप सव्यसाचियु सांत्वपूर्वकवाद ई मातन्नु रणदल्लिद्द आकाशगामिगळिगॆ हेळिदनु.
+
+“परदारॆयरन्नु काडिसुव मत्तु मनुष्यरॊंदिगॆ ऒडनाडुव ई जिगुप्सॆय कॆलसवु गंधर्वराजनिगॆ सरियादुदल्ल.
+
+धर्मराजन शासनदंतॆ ई महावीर धृतराष्ट्रसुतरन्नू अवर पत्नियरन्नू बिट्टुबिडि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -321,6 +379,11 @@ But when Arjuna--that persecutor of foes--saw that the foolish soldiers of the k
 Thus addressed by the illustrious son of Pandu, the Gandharvas, laughing aloud, replied unto him saying, 'O child, there is but one in the world whose behests we obey and living under whose rule we pass our days in happiness: O Bharata, we always act as that one only person commandeth us!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यशस्विनि पांडवनु हीगॆ हेळलु गंधर्वरु मुगुळ्नक्कु पार्थनिगॆ ई मातन्नाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त एवमुक्ता गन्धर्वाः पाण्डवेन यशस्विना।  
@@ -348,6 +411,13 @@ Thus addressed by the illustrious son of Pandu, the Gandharvas, laughing aloud, 
 Besides that celestial chief there is none that can command us!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अय्या! भूमियल्लि नावु ऒब्बनदे मातिनंतॆ नडॆदुकॊळ्ळुत्तेवॆ. अवन शासनवन्नु तिळिदुकॊंडु विगतज्वररागि विहरिसुत्तेवॆ.
+
+भारत! अवनॊब्बन इष्टदंतॆ मात्र नावु नडॆदुकॊळ्ळुत्तेवॆ. सुरेश्वरन हॊरतागि अन्यरु यारू नम्मन्नु आळुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकस्यैव वयं तात कुर्याम वचनं भुवि।  
@@ -373,6 +443,11 @@ Besides that celestial chief there is none that can command us!'
 <details><summary>Ganguli</summary>
 
 Thus addressed by the Gandharvas, Dhananjaya, the son of Kunti, replied unto them, saying, 'This contact with other people's wives and this hostile encounter with human beings are acts that are both censurable in the king of the Gandharvas and not proper for him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंधर्वरु हीगॆ हेळलु कुंतीपुत्र धनंजयनु गंधर्वरिगॆ पुनः ई मातुगळिंद उत्तरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -451,6 +526,11 @@ Therefore, leave ye these sons of Dhritarashtra all endued with mighty energy. A
 If, ye Gandharvas, ye do not set the sons of Dhritarashtra free peacefully, I shall certainly rescue Suyodhana (and his party) by exerting my prowess.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“गंधर्वरे! सामदिंद धृतराष्ट्रजनन्नु बिडदिद्दरॆ विक्रमदिंद नाने सुयोधननन्नु बिडुगडॆगॊळिसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा साम्ना न मुञ्चध्वं गन्धर्वा धृतराष्ट्रजान्।  
@@ -474,6 +554,11 @@ If, ye Gandharvas, ye do not set the sons of Dhritarashtra free peacefully, I sh
 <details><summary>Ganguli</summary>
 
 And speaking unto them thus, Pritha's son, Dhananjaya, capable of wielding the bow with his left hand also, then rained a shower of sharp pointed sky-ranging shafts upon those rangers of the firmament.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि सव्यसाची धनंजयनु आकाशदल्लि हारुव हरित बाणगळन्नु आकाशदल्लि संचरिसुव अवर मेलॆ प्रयोगिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -506,6 +591,11 @@ And speaking unto them thus, Pritha's son, Dhananjaya, capable of wielding the b
 Thus attacked, the mighty Gandharvas then encountered the sons of Pandu with a shower of arrows equally thick, and the Pandavas also replied by attacking those dwellers of heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये बलोत्कट गंधर्वरु पांडवर मेलॆ मत्तु पांडवरु दिवौकसर मेलॆ शरगळ मळॆयन्नु सुरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव शरवर्षेण गन्धर्वास्ते बलोत्कटाः।  
@@ -531,6 +621,11 @@ Thus attacked, the mighty Gandharvas then encountered the sons of Pandu with a s
 And the battle then, O Bharata, that ranged between the active and agile Gandharvas and the impetuous son of Pandu was fierce in the extreme."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आग तरस्वि गंधर्वर मत्तु भीमवेगि पांडवर नडुवॆ युद्धवु नडॆयितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुतुमुलं युद्धं गन्धर्वाणां तरस्विनाम्।  
@@ -540,6 +635,11 @@ And the battle then, O Bharata, that ranged between the active and agile Gandhar
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भारत! तदनन्तर बलशाली गन्धर्वों तथा भयानक वेगवाले पाण्डवोंमें अत्यन्त भयंकर युद्ध प्रारम्भ हो गया॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि घोषयात्रा पर्वदल्लि पांडवगंधर्वयुद्धदल्लि इन्नूरामूवत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

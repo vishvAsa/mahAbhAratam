@@ -14,6 +14,11 @@ title_full = "196 पाण्डव-सेनाका युद्धके �
 
 पाण्डवसेनाका युद्धके लिये प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडव सेनॆयु कुरुक्षेत्रक्कॆ प्रयाणिसिदुदु (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "196 पाण्डव-सेनाका युद्धके �
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Like Duryodhana, king Yudhishthira also, the son of Kunti and Dharma, ordered out, O Bharata, his heroic warriors headed by Dhrishtadyumna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! हागॆये राज कौंतेय धर्मपुत्र युधिष्ठिरनू धृष्टद्युम्नन नायकत्वदल्लिद्द वीररन्नु प्रचोदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चेदि, काशि मत्तु करूषणर नेतार दृढविक्रमि सेनापति अमित्रघ्न धृष्टकेतु, विराट, द्रुपद, युयुधान, शिखंडि, मत्तु महेष्वासराद पांचालरिब्बरु युधामन्यु-उत्तमौजसरु हॊरटरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -115,6 +130,11 @@ Indeed, he ordered that slayer of foes and commander of force, that leader, stea
 Indeed, those mighty bowmen looked resplendent like the planets in the firmament.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विचित्र कवचगळन्नु धरिसिद्द, बॆळगुत्तिरुव कुंडलगळन्नु धरिसिद, अरळिनिंद अवसिक्तरागिद्द आ शूर महेष्वासरु तुप्पवन्नु सुरिसि भुगिलॆद्द अग्निगळंतॆ मत्तु प्रज्वलिसुत्तिरुव ग्रहगळंतॆ शोभिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते शूराश्चित्रवर्माणस्तप्तकुण्डलधारिणः ।  
@@ -148,6 +168,11 @@ Indeed, those mighty bowmen looked resplendent like the planets in the firmament
 <details><summary>Ganguli</summary>
 
 Then that bull among men king Yudhishthira, having duly honoured all his combatants, ordered them to march. And king Yudhishthira ordered excellent provisions of food for those high-souled kings with their troops consisting of infantry, and elephants and horses, and with all their followers, as also for all those that subsisted on mechanical arts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महीपति नरर्षभनु सैन्यवन्नु यथायोगवागि पूजिसि आ सेनॆगळिगॆ प्रयाणिसलु आज्ञॆयन्नित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -188,6 +213,11 @@ Then that bull among men king Yudhishthira, having duly honoured all his combata
 And the son of Pandu first ordered Abhimanyu, and Vrihanta, and the five sons of Draupadi, to march with Dhrishtadyumna at their head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु पांडुनंदननु अभिमन्यु, बृहंत मत्तु द्रौपदेयरॆल्लरन्नू धृष्टद्युम्नन नायकत्वदल्लि कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिमन्युं बृहन्तं च द्रौपदेयांश्च सर्वशः।  
@@ -217,6 +247,11 @@ And the son of Pandu first ordered Abhimanyu, and Vrihanta, and the five sons of
 <details><summary>Ganguli</summary>
 
 And he then despatched Bhima, and Dhananjaya the son of Pandu, in the second division of his forces.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎरडनॆय सेनॆयागि युधिष्ठिरनु भीम, युयुधान, मत्तु पांडव धनंजयरन्नु कळुहिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -249,6 +284,11 @@ And he then despatched Bhima, and Dhananjaya the son of Pandu, in the second div
 And the din made by the men moving and running about for harnessing their steeds and elephants and loading the cars with implements of battle, and the shouts of the cheerful combatants, seemed to touch the very heavens.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संतोषदिंद ध्वजगळन्नु एरिसुव, अल्लल्लि ओडाडुत्तिरुव योधर शब्धवु आकाशवन्नु मुट्टितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भाण्डं समारोपयतां चरतां सम्प्रधावताम्।  
@@ -279,6 +319,11 @@ And the din made by the men moving and running about for harnessing their steeds
 And last of all, the king marched himself, accompanied by Virata and Drupada and the other monarchs (on his side).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वयं महीपतियु विराट द्रुपदरे मॊदलाद पृथिवीपालरॊंदिगॆ हिंदॆ नडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयमेव ततः पश्चाद् विराटद्रुपदान्वितः।  
@@ -304,6 +349,11 @@ And last of all, the king marched himself, accompanied by Virata and Drupada and
 And that army of fierce bowmen commanded by Dhrishtadyumna, hitherto stationed in one place, but now extended into columns for marching, looked like the (impetuous) current of Ganga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृष्टद्युम्ननु नडॆसुत्तिद्द आ भीमधन्विगळ सेनॆयु प्रवाहवागि मत्तु स्तिमितगॊंडु हरियुत्तिरुव गंगॆयंतॆ तोरितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमधन्वायनी सेना धृष्टद्युम्नेन पालिता।  
@@ -327,6 +377,11 @@ And that army of fierce bowmen commanded by Dhrishtadyumna, hitherto stationed i
 <details><summary>Ganguli</summary>
 
 The then intelligent Yudhishthira depending on his wisdom, disposed his divisions in a different order, confounding the sons of Dhritarashtra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग बुद्धिवंतनु धृतराष्ट्रन पुत्ररन्नु मोहगॊळिसलु बुद्धियन्नुपयोगिसि तन्न सेनॆगळन्नु विंगडिसिदनु. मॊदलनॆयदरल्लि महेष्वासराद द्रौपदेयरु, अभिमन्यु, पांडव नकुल सहदेवरु मत्तु सर्व प्रभद्रकरू इद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -355,6 +410,11 @@ The then intelligent Yudhishthira depending on his wisdom, disposed his division
 <details><summary>Ganguli</summary>
 
 And the son of Pandu ordered that those mighty bowmen, the (five) sons of Draupadi and Abhimanyu, and Nakula, and Sahadeva, and all the Prabhadrakas, and ten thousand horses, and two thousand elephants, and ten thousand foot-soldiers, and five hundred cars, constituting the first irresistible division of his army, should be placed under the command of Bhimasena.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरल्लि हत्तु साविर कुदुरॆगळु, ऎरडु साविर आनॆगळु, ऒंदु लक्ष पदातिगळु मत्तु ऐनूरु रथगळिद्दवु. दुर्धर्ष भीमसेननु ई मॊदलनॆय सेनॆयन्नु नोडिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -395,6 +455,11 @@ And the son of Pandu ordered that those mighty bowmen, the (five) sons of Draupa
 And he placed in the middle division of his army Virata and Jayatsena, and those two mighty car-warriors, viz., Yudhamanyu and Uttamauja, the two high-souled princes of Panchala, both endued with great prowess and both armed with mace and bow. And in this middle division marched Vasudeva and Dhananjaya. There were (placed) combatants highly accomplished in arms and burning with anger.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मध्यम सेनॆयल्लि विराट, मागध जयत्सेन, महारथि, वीर्यवंत, महात्म, गदॆ-धनुस्सुगळन्नु हिडिद पांचलरिब्बरु - युधामन्यु, उत्तमौज, मत्तु अवर मध्यॆ वासुदेव-धनंजयरिब्बरिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मध्यमे च विराटं च जयत्सेनं च पाण्डवः ॥ १६ ॥  
@@ -425,6 +490,11 @@ And he placed in the middle division of his army Virata and Jayatsena, and those
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ सेनॆयल्लि अति उत्साहिगळाद प्रहरगळल्लि कुशलराद इप्पत्तुसाविर ध्वजगळन्नु हिडिद शूर कवचधारी नररिद्दरु. ऐदु साविर आनॆगळिद्दवु. ऎल्लॆडॆयल्लियू रथगळिद्दवु. धनुस्सु, खड्ग मत्तु गदॆगळन्नु धरिसिद शूर पदातिगळिद्दरु. मुंदॆ होगुत्तिरुव सहस्रगळन्नु सहस्रगळु हिंबालिसिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -491,6 +561,11 @@ And he placed in the middle division of his army Virata and Jayatsena, and those
 Amongst them were steeds ridden by brave warriors, and five thousand elephants, and crowds of cars all around. And foot-soldiers in thousands, that were all brave and armed with bows, swords, and maces, marched behind them, as thousand marched before them. And in that part of that sea of troops, where Yudhishthira himself was, there were stationed numerous lords of earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वयं युधिष्ठिरनिद्द सेनॆयल्लि सेनासागरदल्लि इन्नुळिद पृथिवीपालकरु सेरिकॊंडिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरो यत्र सैन्ये स्वयमेव बलार्णवे।  
@@ -514,6 +589,11 @@ Amongst them were steeds ridden by brave warriors, and five thousand elephants, 
 <details><summary>Ganguli</summary>
 
 And there also were thousands of elephants, and steeds by ten thousands, and cars and foot-soldiers also by thousands.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अदरल्लि सहस्रारु आनॆगळु, लक्षगट्टलॆ कुदुरॆगळु. सहस्रारु रथगळु, हागॆये पदातिगळिद्दरु. अवरन्नु आश्रयिसि अवनु धार्तराष्ट्र सुयोधननॊडनॆ युद्धमाडलु हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -756,6 +836,11 @@ Besides these, O Bharata, the elephants that Yudhishthira had in his seven Aksha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदर हिंदिनिंद नूरारु सहस्रारु लक्षलक्ष जनरु साविरारु सेनॆगळल्लि जोरागि कूगुत्ता प्रयाणिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽन्ये शतशः पश्चात् सहस्रायुतशो नराः।  
@@ -789,6 +874,11 @@ Besides those already named, other men by hundreds and thousands and tens of tho
 The End of Udyoga Parva
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि संतोषगॊंड सहस्रारु लक्ष जनरु सहस्रारु भेरिगळन्नु लक्षगट्टलॆ शंखगळन्नु मॊळगिसिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र भेरीसहस्राणि शङ्खानामयुतानि च।  
@@ -798,6 +888,15 @@ The End of Udyoga Parva
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उस समय उस रणक्षेत्रमें लाखों मनुष्य हर्ष और उत्साहमें भरकर हजारों भेरियों तथा शंखोंकी ध्वनि कर रहे थे॥३५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि अंबोऽपाख्यान पर्वदल्लि पांडवसेनानिर्याणदल्लि नूरातॊंभत्तेळनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि अंबोऽपाख्यान पर्ववु.  
+इदु श्री महाभारतदल्लि उद्योग पर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-5/18, उपपर्वगळु-60/100, अध्यायगळु-860/1995, श्लोकगळु-27774/73784.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-5/18, उपपर्वगळु-60/100, अध्यायगळु-860/1995, श्लोकगळु-27774/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

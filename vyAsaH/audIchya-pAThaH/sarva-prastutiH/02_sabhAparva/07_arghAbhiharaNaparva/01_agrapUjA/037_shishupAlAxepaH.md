@@ -24,6 +24,11 @@ title_full = "037 शिशुपालके आक्षेपपूर्ण 
 
 शिशुपालके आक्षेपपूर्ण वचन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शिशुपालनु आक्षेपिसि, सभॆयन्नु त्यजिसि हॊरहोदुदु (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,13 @@ title_full = "037 शिशुपालके आक्षेपपूर्ण 
 <details><summary>Ganguli</summary>
 
 "Sisupala said--'O thou of the Kuru race, this one of the Vrishni race doth not deserve royal worship as if he were a king, in the midst of all these illustrious monarchs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शिशुपालनु हेळिदनु: “कौरव्य! महात्म महीपतिगळु इल्लिरवाग पार्थिवनिगॆ सल्लबेकाद राज गौरवक्कॆ राजनल्लद वार्ष्णेयनु[^bmr_02_034_34_1] अर्हनल्ल.
+
+[^bmr_02_034_34_1]: यदुकुलदल्लि हुट्टिद श्रीकृष्णनु राजनल्ल. ययातिय शापदिंद यादवरु राज्यभ्रष्टरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +86,11 @@ _शिशुपाल बोला—_ कौरव्य! यहाँ इन 
 <details><summary>Ganguli</summary>
 
 O son of Pandu, this conduct of thine in thus willingly worshipping him with eyes like lotus-petals is not worthy of the illustrious Pandavas. Ye sons of Pandu. Ye are children. Ye know not what morality is, for that is very subtle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! निमगिष्ट बंदहागॆ ई पुंडरीकाक्षनन्नु अर्चिसुवुदु महात्म पांडवरिगॆ तक्कुदल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -113,6 +130,11 @@ O son of Pandu, this conduct of thine in thus willingly worshipping him with eye
 Bhishma, this son also of Ganga is of little knowledge and hath transgressed the rules of morality (by giving ye such counsel). And, O Bhishma, if one like thee, possessed of virtue and morality acteth from motives of interest, he is deserving of censure among the honest and the wise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरे! सूक्ष्मवाद धर्मवु निम्मंथ बालकरिगॆ अर्थवागुवुदिल्ल! आदरॆ ई दूरदृष्टियिल्लद नदिय पुत्र भीष्मनु धर्मयुक्तनागिद्दरू धर्मवन्नु उल्लंघिसि तनगिष्टबंदहागॆ माडुत्तानॆंदादरॆ अवने ई लोकद संतरिंद हॆच्चु हीळायिसिकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वादृशो धर्मयुक्तो हि कुर्वाणः प्रियकाम्यया।  
@@ -150,6 +172,11 @@ Bhishma, this son also of Ganga is of little knowledge and hath transgressed the
 How doth he of the Dasarha race, who is not even a king, accept worship before these kings and how is it that he hath been worshipped by ye?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनल्लद दाशार्हनु सर्व महीक्षितर मध्यॆ हेगॆ नीवु अर्चिसिदंतॆ अग्रपूजॆगॆ अर्हनागुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं ह्यराजा दाशाहो मध्ये सर्वमहीक्षिताम्।  
@@ -179,6 +206,11 @@ How doth he of the Dasarha race, who is not even a king, accept worship before t
 <details><summary>Ganguli</summary>
 
 O bull of the Kuru race, if thou regardest Krishna as the oldest in age, here is Vasudeva, and how can his son be said so in his presence?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा कृष्णनु हिरियवनॆंदु नीवु परिगणिसिदरॆ, भरतर्षभ! वसुदेवने इल्लिरुवाग अवन मगनु हेगॆ हिरियवनागुत्तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -219,6 +251,13 @@ O bull of the Kuru race, if thou regardest Krishna as the oldest in age, here is
 Or, if thou regardest Vasudeva as your well-wisher and supporter, here is Drupada; how then can Madhava deserve the (first) worship? Or, O son of Kuru, regardest thou Krishna as preceptor? When Drona is here, how hast thou worshipped him of the Vrishni race?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा वासुदेवनु निम्म प्रियकर, बेकादुदन्नु माडिकॊडुत्तानॆ ऎंदिद्दरॆ द्रुपदने इल्लि इरुवाग माधवनु हेगॆ ई पूजॆगॆ अर्हनागुत्तानॆ?
+
+कुरुपुंगव! अथवा कृष्णनन्नु आचार्यनॆंदु मन्निसिदॆयादरॆ, द्रोणने इल्लिरुवाग वार्ष्णेयनु हेगॆ पूजॆगर्हनागुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ वा वासुदेवोऽपि प्रियकामोऽनुवृत्तवान्।  
@@ -249,6 +288,11 @@ Or, if thou regardest Vasudeva as your well-wisher and supporter, here is Drupad
 <details><summary>Ganguli</summary>
 
 Or, O son of Kuru, regardest thou Krishna as the Ritwija? When old Dwaipayana is here, how hath Krishna been worshipped by thee?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! अथवा कृष्णनन्नु ऋत्विजनॆंदु मन्निसिदॆयादरॆ विप्र द्वैपायनने इल्लिरुवाग कृष्णनु हेगॆ पूजॆगर्हनागुत्तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -380,6 +424,11 @@ Here also is Karna ever boasting of his strength amongst all kings, and (really)
 That thou hast notwithstanding all these worshipped him, O chief of the Kurus, could only have been from motives of gain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मधुसूदननु ऋत्विजनू अल्ल, आचार्यनू अल्ल, राजनू अल्ल. कुरुश्रेष्ठ! अंथवनन्नु नीनु पूजॆसिद्दीयॆंदरॆ इदु केवल निनगिष्टबंदहागॆ माडिदहागागलिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैवर्त्विग् नैव चाचार्यो न राजा मधुसूदनः।  
@@ -411,6 +460,11 @@ That thou hast notwithstanding all these worshipped him, O chief of the Kurus, c
 If, O Bharata, it was your wish to offer the first worship unto the slayer of Madhu, why were these monarchs brought here to be insulted thus?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! निनगॆ मधुसूदननन्ने पूजिसबेकॆंदिद्दिद्दरॆ  ई राजरॆन्नॆल्ला इल्लिगॆ करॆदिद्देकॆ? अवमान माडलिक्कॆंदे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ वाभ्यर्चनीयोऽयं युष्माकं मधुसूदनः।  
@@ -430,6 +484,11 @@ If, O Bharata, it was your wish to offer the first worship unto the slayer of Ma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नावॆल्ल महात्म कौंतेयनिगॆ करवन्नु कॊट्टिद्दुदु भयदिंदल्ल, लोभदिंदलू अल्ल अथवा निन्नन्नु मॆच्चिसबेकॆंदू अल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -461,6 +520,11 @@ If, O Bharata, it was your wish to offer the first worship unto the slayer of Ma
 We have not paid tributes to the illustrious son of Kunti from fear, from desire of gain, or from having been won over by conciliation. On the other hand, we have paid him tribute simply because he hath been desirous of the imperial dignity from motives of virtue. And yet he it is that thus insulteth us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई धर्मप्रवृत्तनु पार्थिवत्ववन्नु बयसिदनु. आदुदरिंद अवनिगॆ करवनित्तॆवु. आदरॆ ईग अवनु नम्मन्नु परिगणिसुवुदे इल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्य धर्मप्रवृत्तस्य पार्थिवत्वं चिकीर्षतः।  
@@ -484,6 +548,11 @@ We have not paid tributes to the illustrious son of Kunti from fear, from desire
 <details><summary>Ganguli</summary>
 
 O king, from what else, save motives of insult, could it have been that thou hast worshipped Krishna, who possesseth not the insignia of royalty, with the Arghya in the midst of the assembled monarchs?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई राज संसदियल्लि अदर चिह्नॆये इल्लद कृष्णनिगॆ अर्घ्यवन्नित्तु पूजिसिद्दीयॆंदरॆ इदु नम्मन्नु अवमानिसुव बुद्धियिंदल्लदे मत्त्याव कारणदिंद?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -520,6 +589,11 @@ O king, from what else, save motives of insult, could it have been that thou has
 <details><summary>Ganguli</summary>
 
 Indeed, the reputation for virtue that the son of Dharma hath acquired, hath been acquired by him without cause, for who would offer such undue worship unto one that hath fallen off from virtue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अकस्मात् धर्मपुत्रन धर्मात्मनॆन्नुव यशस्सु हॊरटुहोयितु! वृष्णिकुलदल्लि हुट्टि हिंदॆ राजनन्नु कॊंद धर्मच्युतनिगॆ यारुताने ई रीतिय गौरववन्नित्तु पूजिसुत्तारॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -577,6 +651,11 @@ This wretch born in the race of the Vrishnis unrighteously slew of old the illus
 Righteousness hath today been abandoned by Yudhishthira and meanness only hath been displayed by him in consequence of his having offered the Arghya to Krishna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णनिगॆ अर्घ्यवन्नु नीडुवुदरिंद इंदु युधिष्ठिरन धर्मात्मतॆयु हरिदु चिंदियागि होगि अवन कृपणत्ववु तोरिसिकॊंडितु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य धर्मात्मता चैव व्यपकृष्टा युधिष्ठिरात्।  
@@ -600,6 +679,11 @@ Righteousness hath today been abandoned by Yudhishthira and meanness only hath b
 <details><summary>Ganguli</summary>
 
 If the helpless sons of Kunti were affrighted and disposed to meanness, thou, O Madhava, ought to have enlightened them as to thy claims to the first worship?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ कौंतेयरु भीतरू, कृपणरू, बॆंदवरू आगिद्दारॆंदरॆ माधव! अवरिगॆ नीनादरू ऎंथवरु पूजॆगॆ अर्हरु ऎंदु तिळिसिकॊडबहुदिद्दल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -632,6 +716,11 @@ If the helpless sons of Kunti were affrighted and disposed to meanness, thou, O 
 Why also, O Janarddana, didst thou accept the worship of which thou art unworthy, although it was offered unto thee by those mean-minded princes?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा तम्म सण्णबुद्धियिंद अनर्हनाद निनगॆ पूजॆयन्नित्तरू जनार्दन! नीनु हेगॆ अदन्नु ऒप्पिकॊंडु स्वीकरिसिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ वा कृपणैरेतामुपनीतां जनार्दन।  
@@ -655,6 +744,11 @@ Why also, O Janarddana, didst thou accept the worship of which thou art unworthy
 <details><summary>Ganguli</summary>
 
 Thou thinkest much of the worship unworthily offered unto thee, like a dog that lappeth in solitude a quantity of clarified butter that it hath obtained.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्ल! चॆल्लिद हविस्सन्नु ऎत्तिकॊंडु होगि निर्जन प्रदेशदल्लि तिंदु संतोषपडुव नायिय हागॆ नीनु निनगर्हवागिरद पूजॆयन्नु उत्तम उडुगॊरॆयॆंदु संतोषपडुत्तिद्दीयॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -690,6 +784,11 @@ Thou thinkest much of the worship unworthily offered unto thee, like a dog that 
 <details><summary>Ganguli</summary>
 
 O Janarddana, this is really no insult offered unto the monarchs;
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! कौरवरु ई पार्थिवेंद्ररिगॆ अपमान माडिद्दुदल्लदे निन्नन्नु पूजिसि नीनू कूड ऎंथवनॆंदु प्रदर्शिसिद्दारॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -728,6 +827,11 @@ O Janarddana, this is really no insult offered unto the monarchs;
 on the other hand it is thou whom the Kurus have insulted. Indeed, O slayer of Madhu, as a wife is to one that is without virile power, as a fine show is to one that is blind, so is this royal worship to thee who art no king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! शिखंडिगॆ मदुवॆयु हेगो हागॆ, अंधनिगॆ रूपदर्शनवु हेगो हागॆ, राजनल्लद निनगॆ सल्लिसिद ई राजपूजॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्लीबे दारक्रिया यादृगन्धे वा रूपदर्शनम्।  
@@ -751,6 +855,11 @@ on the other hand it is thou whom the Kurus have insulted. Indeed, O slayer of M
 <details><summary>Ganguli</summary>
 
 What Yudhishthira is, hath been seen; what Bhishma is, hath been seen; and what this Vasudeva is hath been seen. Indeed, all these have been seen as they are!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राज युधिष्ठिरनु ऎंथवनु ऎंदु नोडिदॆवु, भीष्मनू ऎंथवनॆंदु नोडिदॆवु, मत्तु वासुदेवनन्नू इंदु नावॆल्लरू नोडियायितु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -778,6 +887,11 @@ What Yudhishthira is, hath been seen; what Bhishma is, hath been seen; and what 
 "Having spoken these words, Sisupala rose from his excellent seat, and accompanied by the kings, went out of that assembly."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि शिशुपालनु उन्नत आसनदिंद मेलॆद्दु कॆलवु राजरॊंदिगॆ सभॆयन्नु बिट्टु हॊरटनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा शिशुपालस्तानुत्थाय परमासनात् ।  
@@ -787,6 +901,11 @@ What Yudhishthira is, hath been seen; what Bhishma is, hath been seen; and what 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उनसे ऐसा कहकर शिशुपाल अपने उत्तम आसनसे उठकर कुछ राजाओंके साथ उस सभाभवनसे जानेको उद्यत हो गया॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि अर्घाभिहरणपर्वदल्लि शिशुपालक्रोध ऎन्नुव मूवत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

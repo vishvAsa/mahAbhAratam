@@ -18,6 +18,11 @@ title_full = "043 तक्षकका धन देकर काश्यप�
 
 तक्षकका धन देकर काश्यपको लौटा देना और छलसे राजा परीक्षित्‌के समीप पहुँचकर उन्हें डँसना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तक्षकनु काश्यपनन्नु हिंदॆ कळुहिसिदुदु (1-20). तक्षकनु परिक्षितनन्नु कच्चि कॊंदुदु (21-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "043 तक्षकका धन देकर काश्यप�
 (Astika Parva continued)
 
 "Sauti said, 'And Takshaka, after this, answered, 'If, indeed, thou art able to cure any creature bitten by me, then, O Kasyapa, revive thou this tree bit by me. O best of Brahmanas, I burn this banian in thy sight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तक्षकनु हेळिदनु: “काश्यप! नन्निंद कच्चल्पट्ट यारन्नू नीनु गुणपडिसबल्लॆयॆंदादरॆ नानु कच्चुव ई वृक्षवन्नु पुनर्जीवगॊळिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _तक्षक बोला—_ काश्यप! यदि इस जगत
 Try thy best and show me that skill in mantras of which thou hast spoken.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! निन्न कण्णमुंदॆये ई आलद मरवन्नु सुट्टु भस्ममाडुत्तेनॆ. आग निन्न विशेष मंत्रबलवन्नु तोरिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परं मन्त्रबलं यत् ते तद् दर्शय यतस्व च।  
@@ -94,6 +109,11 @@ Try thy best and show me that skill in mantras of which thou hast spoken.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+काश्यपनु हेळिदनु: “नागेंद्र! निनगॆ इष्टवादरॆ ई वृक्षवन्नु कच्चु. भुजंगम! नीनु नोडुत्तिद्द हागॆये अदन्नु नानु बदुकिसुत्तेनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -131,6 +151,11 @@ _काश्यपने कहा—_ नागराज! यदि तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “महात्म काश्यपनिंद हीगॆ हेळल्पट्ट नागेंद्र पन्नगोत्तमनु अल्लिद्द न्यग्रोध वृक्षवन्नु कच्चिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स नागेन्द्रः काश्यपेन महात्मना।  
@@ -150,6 +175,11 @@ _उग्रश्रवाजी कहते हैं—_ महात्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महाद्युतियिंद कच्चल्पट्ट वृक्षवु विषवन्नुंडु ऎल्ला कडॆयिंदलू सुट्टु उरियतॊडगितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -178,6 +208,11 @@ _उग्रश्रवाजी कहते हैं—_ महात्म
 "Sauti continued, 'That king of snakes, thus addressed by the illustrious Kasyapa, bit then that banian tree. And that tree, bit by the illustrious snake, and penetrated by the poison of the serpent, blazed up all around. And having burnt the banian so, the snake then spake again unto Kasyapa, saying, 'O first of Brahmanas, try thy best and revive this lord of the forest.'
 
 "Sauti continued, 'The tree was reduced to ashes by the poison of that king of snakes. But taking up those ashes, Kasyapa spoke these words. 'O king of snakes, behold the power of my knowledge as applied to this lord of the forest!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ मरवन्नु सुट्टुहाकिद नागनु काश्यपनिगॆ पुनः हेळिदनु: “द्विजश्रेष्ठ! ई वनस्पतियन्नु जीवगॊळिसलु निन्न प्रयत्न माडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -216,6 +251,11 @@ _उग्रश्रवाजी कहते हैं—_ महात्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पन्नगेंद्रन तेजस्सिनिंद भस्मीभूत आ वृक्षद ऎल्ल भस्मवन्नु तॆगॆदुकॊंडु काश्यपनु ई वाक्यगळन्नु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भस्मीभूतं ततो वृक्षं पन्नगेन्द्रस्य तेजसा।  
@@ -239,6 +279,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 <details><summary>Ganguli</summary>
 
 O snake, under thy very nose I shall revive it.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“पन्नगेंद्र! नोडु! नन्न विद्याबलदिंद ई वनस्पतियन्नु ईग सजीवगॊळिसुत्तेनॆ. नोडुत्तिरु भुजंगम!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -266,6 +311,11 @@ O snake, under thy very nose I shall revive it.'
 And then that best of Brahmanas, the illustrious and learned Kasyapa, revived, by his vidya, that tree which had been reduced to a heap of ashes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ भगवान् विद्वान् द्विजसत्तम काश्यपनु भस्मद राशियागिद्द वृक्षवन्नु तन्न विद्यॆयिंद सजीवगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स भगवान् विद्वान् काश्यपो द्विजसत्तमः।  
@@ -289,6 +339,11 @@ And then that best of Brahmanas, the illustrious and learned Kasyapa, revived, b
 <details><summary>Ganguli</summary>
 
 And first he created the sprout, then he furnished it with two leaves, and then he made the stem, and then the branches, and then the full-grown tree with leaves and all.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलु अवनु अंकुरवन्नु माडिदनु, अदक्कॆ ऎरडु ऎलॆगळन्नित्तनु, मत्तु पलाश रॆंबॆगळन्नित्तु पुनः अदन्नु मॊदलिन मरदंतॆये माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -316,6 +371,11 @@ And first he created the sprout, then he furnished it with two leaves, and then 
 And Takshaka, seeing the tree revived by the illustrious Kasyapa, said unto him, 'It is not wonderful in thee that thou shouldst destroy my poison or that of any one else like myself. O thou whose wealth is asceticism, desirous of what wealth, goest thou thither? The reward thou hopest to have from that best of monarchs, even I will give thee, however difficult it may be to obtain it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म काश्यपनिंद जीवितगॊंड आ वृक्षवन्नु नोडिद तक्षकनु हेळिदनु: “ब्राह्मण! निन्न ई कृतियु अत्यद्भुतवे सरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्वा जीवितं वृक्षं काश्यपेन महात्मना।  
@@ -341,6 +401,11 @@ And Takshaka, seeing the tree revived by the illustrious Kasyapa, said unto him,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विप्रेंद्र! नीनु नन्न ई विष अथवा बेरॆ याव विषवन्नू नाशपडिसबल्लॆ. तपोधन! नीनु होगुत्तिरुवल्लि ऎष्टु संपत्तन्नु अपेक्षिसुत्तिद्दीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विजेन्द्र यद् विषं हन्या मम वा मद्विधस्य वा।  
@@ -364,6 +429,11 @@ And Takshaka, seeing the tree revived by the illustrious Kasyapa, said unto him,
 <details><summary>Ganguli</summary>
 
 Decked with fame as thou art, thy success may be doubtful on that king affected by a Brahmana's curse and whose span of life itself hath been shortened.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृपोत्तमनिंद नीनु बयसुव परिहारवन्नु ऎष्टु कष्टवादरू नाने निनगॆ कॊडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -402,6 +472,11 @@ Decked with fame as thou art, thy success may be doubtful on that king affected 
 In that case, this blazing fame of thine that hath overspread the three worlds will disappear like the Sun when deprived of his splendour (on the occasion of the eclipse).'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्र! ब्राह्मणन शापक्कॊळगाद क्षीणायुषि आ नराधिपनन्नु उळिसुव निन्न प्रयत्न यशस्वियागुवुदु संशयवे.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विप्रशापाभिभूते च क्षीणायुषि नराधिपे।  
@@ -426,6 +501,11 @@ In that case, this blazing fame of thine that hath overspread the three worlds w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदरिंद मूरू लोकगळल्लि विशृत देदीप्यमान निन्न ई यशस्सु सूर्यनकिरणगळन्नु कित्तुकॊंडरॆ हेगो हागॆ नंदिहोगुत्तदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -457,6 +537,11 @@ In that case, this blazing fame of thine that hath overspread the three worlds w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+काश्यपनु हेळिदनु: “हणक्कोस्करवे नानु अल्लिगॆ होगुत्तिद्देनॆ. भुजंगम! उरगसत्तम! नीनु ननगॆ अदन्ने नीडुवॆयादरॆ निन्निंद अदन्नु स्वीकरिसि मनॆगॆ हिंदिरुगुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनार्थी याम्यहं तत्र तन्मे देहि भुजङ्गम।  
@@ -487,6 +572,11 @@ _काश्यपने कहा—_ नागराज तक्षक! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तक्षकनु हेळिदनु: “राजनिंद ऎष्टु धनवन्नु केळबयसुत्तीयो अदक्कू अधिक धनवन्नु नानु निनगॆ कॊडुत्तेनॆ. द्विजोत्तम! हिंदिरुगु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावद्धनं प्रार्थयसे तस्माद् राज्ञस्ततोऽधिकम्।  
@@ -511,6 +601,11 @@ _तक्षक बोला—_ द्विजश्रेष्ठ! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “तक्षकन मातुगळन्नु केळिद महातेजस्वि बुद्धिवंत तेजस्वि द्विजसत्तम काश्यपनु राजन कुरितु योचिसि तन्न दिव्यज्ञानदिंद पांडव कुलदल्लि जनिसिद आ नृपतियु क्षीणायुषियॆंदु तिळिदनु. आग आ मुनिवरनु तक्षकनिंद तनगिष्टवादष्टु वित्तवन्नु पडॆदु हिंदिरुगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -551,6 +646,13 @@ _उग्रश्रवाजी कहते हैं—_ तक्षकक
 "And upon the illustrious Kasyapa's retracing his steps, Takshaka at the proper time speedily entered the city of Hastinapura. And on his way he heard that the king was living very cautiously, protected by means of poison-neutralising mantras and medicines.'
 
 "Sauti continued, 'The snake thereupon reflected thus, 'The monarch must be deceived by me with power of illusion. But what must be the means?' Then Takshaka sent to the king some snakes in the guise of ascetics taking with them fruits, kusa grass, and water (as presents). And Takshaka, addressing them, said, 'Go ye all to the king, on the pretext of pressing business, without any sign of impatience, as if to make the monarch only accept the fruits and flowers and water (that ye shall carry as presents unto him).'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒप्पंददंतॆ आ महात्म काश्यपनु अल्लिंद मरळलु, तक्षकनु अवसरदल्लि नागसाह्वय नगरक्कॆ बंदनु.
+
+होगुत्तिरुवाग तक्षकनु आ जगत्पतियु विषहर मंत्रौषधिगळिंद बहु जागरूकनागि रक्षिसल्पट्टिद्दानॆ ऎंदु केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -605,6 +707,13 @@ _उग्रश्रवाजी कहते हैं—_ तक्षकक
 "Sauti continued, 'Those snakes, thus commanded by Takshaka, acted accordingly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवनु “राजनन्नु मायायोगदिंद वंचिसबेकु. अदर उपायवादरू एनु?” ऎंदु चिंतिसतॊडगिदनु.
+
+आग नाग तक्षकनु कॆलवु सर्पगळन्नु तापसर रूपदल्लि राजनिगॆ फल पत्र उदकगळन्नु कॊट्टु कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चिन्तयामास तदा मायायोगेन पार्थिवः ॥ २२ ॥  
@@ -651,6 +760,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 And they took to the king, Kusa grass and water, and fruits. And that foremost of kings, of great prowess, accepted those offerings. And after their business was finished, he said upto them, 'Retire.' Then after those snakes disguised as ascetics had gone away, the king addressed his ministers and friends, saying, 'Eat ye, with me, all these fruits of excellent taste brought by the ascetics.' Impelled by Fate and the words of the Rishi, the king, with his ministers, felt the desire of eating those fruits.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तक्षकनु हेळिदनु: “राजनल्लि ऒंदु मुख्य कार्यविदॆयॆंदु नीवॆल्लरू अवनल्लि होगि राजनु फलपत्रोदकगळन्नु स्वीकरिसुवंतॆ ऒत्तायिसि.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छध्वं यूयमव्यग्रा राजानं कार्यवत्तया ॥ २४ ॥  
@@ -687,6 +801,11 @@ _तक्षकने कहा—_ तुमलोग कार्यकी �
 The particular fruit, within which Takshaka had entered, was taken by the king himself for eating. And when he was eating it, there appeared, O Saunaka, an ugly insect out of it, of shape scarcely discernible, of eyes black, and of coppery colour. And that foremost of kings, taking that insect, addressed his councillors, saying, 'The sun is setting; today I have no more tear from poison. Therefore, let this insect become Takshaka and bite me, so that my sinful act may be expiated and the words of the ascetic rendered true.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “तक्षकन मातिनंतॆ आ सर्पगळु राजनिगॆ दर्भॆ, नीरु मत्तु फलगळन्नु हिडिदु हॊरटवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तक्षकसमादिष्टास्तथा चक्रुर्भुजङ्गमाः ॥ २५ ॥
@@ -712,6 +831,11 @@ _उग्रश्रवाजी कहते हैं—_ तक्षकक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वीर्यवान् राजेंद्रनु अवरु तंद सर्ववन्नू स्वीकरिसि अवर कॆलसवु मुगिद बळिक अवरिगॆ हिंदिरुगलु हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -751,6 +875,13 @@ _उग्रश्रवाजी कहते हैं—_ तक्षकक
 <details><summary>Ganguli</summary>
 
 And those councillors also, impelled by Fate, approved of that speech.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तापसर रूप तळॆदिद्द आ नागगळु होद बळिक तन्न अमात्यरु मत्तु सुहृदयरिगॆ हेळिदनु:
+
+“तापसरु तंदिरुव ई स्वाधिष्ट फलगळन्नु नीवॆल्लरू नन्न जॊतॆ सेरि सेविसिरि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -814,6 +945,11 @@ And those councillors also, impelled by Fate, approved of that speech.
 And then the monarch smiled, losing his senses, his hour having come.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शौनक! राजनु तन्न सचिवरॊंदिगॆ हण्णुगळन्नु तिन्नलु बयसिदाग, राजनु हिडिद फलदल्लि अणुविनष्टु चिक्क, कप्पु कण्णुगळ ताम्र वर्णद क्रिमियॊंदु काणिसिकॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भक्षयतस्तस्य फलात् कृमिरभूदणुः।  
@@ -838,6 +974,11 @@ And then the monarch smiled, losing his senses, his hour having come.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदन्नु हिडिद नृपश्रेष्ठनु तन्न सचिवरन्नुद्देशिसि हेळिदनु: “सूर्यास्तवागुत्तिदॆ. इन्नु ननगॆ विषद भयविल्ल. आ मुनिय मातन्नु सत्यवागिसलोसुग ई क्रिमियु तक्षकनागि नन्नन्नु कच्चलि. ई रीति सत्यवन्नु सुळ्ळागदंतॆ तडॆगट्टलि!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -904,6 +1045,13 @@ And he quickly placed that insect on his neck.
 And as the king was smiling, Takshaka, who had (in the form of that insect) come out of the fruit that had been offered to the king, coiled himself round the neck of the monarch. And quickly coiling round the king's neck and uttering a tremendous roar, Takshaka, that lord of snakes, bit that protector of the earth.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालचोदित मंत्रिगळु अवन ई मातन्नु प्रशंसिसिदरु. हीगॆ हेळिद राजेंद्रनु जोरागि नगुत्ता आ क्रिमियन्नु तन्न कुत्तिगॆय मेलॆ इट्टाक्षणवे तन्न चेतनवन्नु कळॆदुकॊंडु मूर्छितनादनु.
+
+राजनु नगुत्तिरुवाग आ फलदिंद हॊरबंद तक्षकनु अवनन्नु सुत्तिहाकिकॊंडिद्दनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते चैनमन्ववर्तन्त मन्त्रिणः कालचोदिताः।  
@@ -918,6 +1066,11 @@ And as the king was smiling, Takshaka, who had (in the form of that insect) come
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कालसे प्रेरित होकर मन्त्रियोंने भी उनकी हाँ-में-हाँ मिला दी। मन्त्रियोंसे पूर्वोक्त बात कहकर राजाधिराज परीक्षित् उस लघु कीटको कंधेपर रखकर जोर-जोरसे हँसने लगे। वे तत्काल ही मरनेवाले थे; अतः उनकी बुद्धि मारी गयी थी। राजा अभी हँस ही रहे थे कि उन्हें जो निवेदित किया गया था उस फलसे निकलकर तक्षक नागने अपने शरीरसे उनको जकड़ लिया। इस प्रकार वेगपूर्वक उनके शरीरमें लिपटकर नागराज तक्षकने बड़े जोरसे गर्जना की और भूपाल परीक्षित्‌को डँस लिया॥३४—३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि तक्षकदंश ऎन्नुव मूवत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

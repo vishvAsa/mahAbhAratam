@@ -14,6 +14,11 @@ title_full = "073 युधिष्ठिरके मुखसे अभिम
 
 युधिष्ठिरके मुखसे अभिमन्युवधका वृत्तान्त सुनकर अर्जुनकी जयद्रथको मारनेके लिये शपथपूर्ण प्रतिज्ञा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनु अभिमन्युवु हतनाद विषयवन्नु अनुक्रमवागि अर्जुननिगॆ तिळिसिदुदु (1-15). मरुदिन जयद्रथनन्नु कॊल्लुवॆनॆंदू, कॊल्लदिद्दरॆ तानु अग्निप्रवेशमाडुवॆनॆंदू अर्जुननु प्रतिज्ञॆमाडिदुदु (16-43).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "073 युधिष्ठिरके मुखसे अभिम
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said,--O mighty-armed one, after thou hadst gone towards the army of the Samsaptakas, the preceptor Drona made fierce endeavours for seizing me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “महाबाहो! संशप्तकर सेनॆय कडॆ नीनु होदनंतर नन्नन्नु हिडियलु आचार्यनु तीव्र प्रयत्नवन्नु माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _युधिष्ठिर बोले—_ महाबाहो! जब त�
 We succeeded, however, in resisting Drona at the head of the array at all points, having in that battle, disposed our vigorously contending car-divisions in counter-array.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ रणदल्लि प्रयत्निसुत्तिद्द द्रोणन आ रथसेनॆय व्यूहवन्नु नावु प्रतिव्यूहदॊंदिगॆ ऎल्लकडॆगळल्लियू तडॆदॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यूढानीका वयं द्रोणं वारयामः स्म सर्वशः।  
@@ -89,6 +104,11 @@ We succeeded, however, in resisting Drona at the head of the array at all points
 Held in check by a large number of warriors, and myself also having been well protected, Drona began to smite us with great activity, afflicting us with his whetted shafts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रथिकरु अवनन्नु तडॆयुत्तिद्दरु मत्तु नानु सुरक्षितवागिद्दॆ. आदरॆ अवनु नम्मन्नु निशित शरगळिंद पीडिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वार्यमाणो रथिभिर्मयि चापि सुरक्षिते।  
@@ -108,6 +128,11 @@ Held in check by a large number of warriors, and myself also having been well pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणनिंद पीडितराद नावु द्रोणन सेनॆय कडॆ नोडलू कूड असमर्थरादॆवु. हागिरुवाग अदन्नु भेदिसुवुदादरू हेगॆ साध्यवित्तु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +159,11 @@ Held in check by a large number of warriors, and myself also having been well pr
 Thus afflicted by him, we could not then even gaze at his army, far less face it in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! आग वीर्यगळॆल्लदरल्लि निनगॆ समनाद सौभद्रात्मजनिगॆ नावु “मगू! सेनॆयन्नु भेदिसु!” ऎंदु केळिकॊंडॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयं त्वप्रतिमं वीर्ये सर्वे सौभद्रमात्मजम्।  
@@ -153,6 +183,11 @@ Thus afflicted by him, we could not then even gaze at his army, far less face it
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆ नम्मिंद प्रेरितनाद आ वीर्यवाननु उत्तम थळिय कुदुरॆयंतॆ सहिसलु कष्टवादरू आ भारवन्नु हॊरलु मुंदादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +209,11 @@ Thus afflicted by him, we could not then even gaze at his army, far less face it
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न अस्त्रोपदेशदिंद मत्तु वीर्यदिंद समन्वितनाद आ बालकनु गरुडनु सागरवन्नु हेगो हागॆ आ सेनॆयन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तवास्त्रोपदेशेन वीर्येण च समन्वितः।  
@@ -193,6 +233,11 @@ Thus afflicted by him, we could not then even gaze at his army, far less face it
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु प्रवेशिसिद मार्गदिंदले व्यूहवन्नु प्रवेशिसलु इच्चिसि नावॆल्लरू आहवदल्लि सात्वतीपुत्र वीरनन्नु अनुसरिसि होदॆवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +270,11 @@ Thus afflicted by him, we could not then even gaze at his army, far less face it
 All of us then, addressing thy son by Subhadra, who was equal to thyself, O lord, in prowess said unto him, [O son, pierce this array of Drona!]--That valorous hero thus urged by us, then sought, like a good horse, to take that burden on himself, however unbearable it might have been for him. Endued as he was with thy energy, aided by that knowledge of weapons which he derived from thee, that child then penetrated unto that array, like Garuda penetrating into the ocean. As regards ourselves, we followed that hero, that son of Subhadra, desirous in that battle, of penetrating (into the Dhritarashtra army) by the same path by which Abhimanyu had entered it. Then, O sire, the wretched king of the Sindhus, viz., Jayadratha, in consequence of the boon granted to him by Rudra, checked all of us!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! आग क्षुद्र राज सैंधव जयद्रथनु रुद्रन वरदानदिंद नम्मॆल्लरन्नू तडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सैन्धवको राजा क्षुद्रस्तात जयद्रथः।  
@@ -248,6 +298,11 @@ All of us then, addressing thy son by Subhadra, who was equal to thyself, O lord
 <details><summary>Ganguli</summary>
 
 Then Drona, Kripa and Karna and Drona's son, and the king of the Kosalas, and Kritavarman, these six car-warriors surrounded the son of Subhadra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग द्रोण, कृप, कर्ण, द्रौणि, बृहद्बल मत्तु कृतवर्म ई षड्रथरु सौभद्रनन्नु सुत्तुवरॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -275,6 +330,11 @@ Then Drona, Kripa and Karna and Drona's son, and the king of the Kosalas, and Kr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्ल महारथरिंद युद्धदल्लि सुत्तुवरॆयल्पट्टु परम शक्तियिंद होराडुत्तिद्द आ बालकनन्नु अनेकरु विरथरन्नागि माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिवार्य तु तैः सर्वैर्युधि बालो महारथैः।  
@@ -298,6 +358,11 @@ Then Drona, Kripa and Karna and Drona's son, and the king of the Kosalas, and Kr
 <details><summary>Ganguli</summary>
 
 Having surrounded that child all those great car-warriors--too many for him although he was contending to the utmost of his power, deprived him of his car. After he had been deprived of his car, Dussasana's son, though he himself had a hair-breadth escape, succeeded, as chance would have it, in making Abhimanyu, meet with his end.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग परम संकटवन्नु अनुभविसिद दौःशासनियु आ विरथनादवनन्नु क्षिप्रवागि गदॆयिंद प्रहरिसि संहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -326,6 +391,11 @@ Having surrounded that child all those great car-warriors--too many for him alth
 <details><summary>Ganguli</summary>
 
 As regards Abhimanyu, he, having slain many thousands of men and steeds and elephants, and eight thousand cars, and once more nine hundred elephants, two thousand princes, and a large number of heroic warriors unknown to fame, and despatching in that battle king Vrihadvala also to heaven, at last, through ill luck, met with his own death. Thus hath occurred this event that so enhances our grief!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सहस्रारु आनॆ-कुदुरॆ-रथारूढरन्नु संहरिसि, अनेक नूरु अग्र वीर राजपुत्ररन्नु संहरिसि, राज बृहद्बलनन्नू स्वर्गक्कॆ कळुहिसि नंतर आ परम धर्मात्मनु मृत्युवशनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -390,6 +460,11 @@ As regards Abhimanyu, he, having slain many thousands of men and steeds and elep
 That tiger among men hath even thus ascended to heaven!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नम्म शोकवन्नु हॆच्चिसिद आ पुरुषव्याघ्रनु ई रीति नडॆदुकॊंडु स्वर्गलोकवन्नु पडॆदनु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावदेव निर्वृत्तमस्माकं शोकवर्धनम् ॥ १५ ॥  
@@ -419,6 +494,11 @@ That tiger among men hath even thus ascended to heaven!
 <details><summary>Ganguli</summary>
 
 Hearing these words uttered by king Yudhishthira, Arjuna, saying--Oh son!--and breathing a deep sigh, fell down on the earth in great pain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “धर्मराजनु आडिद मातन्नु केळि अर्जुननु “हा पुत्र!” ऎंदु निट्टुसिरु बिडुत्ता व्यथितनागि भूमिय मेलॆ बिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -452,6 +532,11 @@ Hearing these words uttered by king Yudhishthira, Arjuna, saying--Oh son!--and b
 Then all the warriors of the Pandavas, surrounding Dhananjaya with cheerless faces began, filled with grief, to look at one another with winkless eyes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरू विषण्णवदनरागि धनंजयन्नु हिडिदु, दीनरागि ऎवॆयिक्कदे परस्पररन्नु नोडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विषण्णवदनाः सर्वे परिवार्य धनंजयम् ॥ १७ ॥  
@@ -483,6 +568,11 @@ Then all the warriors of the Pandavas, surrounding Dhananjaya with cheerless fac
 <details><summary>Ganguli</summary>
 
 Recovering consciousness then, Vasava's son became furious with rage. He seemed to be in a feverish tremor, and sighed frequently. Squeezing his hands, drawing deep breaths, with eyes bathed in tears, and casting his glances like a mad man, he said these words.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग संज्ञॆगळन्नु पडॆद वासवियु क्रोधमूर्छितनागि, ज्वरदल्लिरुववनंतॆ कंपिसुत्ता, पुनः पुनः निट्टुसिरु बिडुत्ता, कैयिंद कैयन्नु उज्जुत्ता, कण्णुगळल्लि नीरु तुंबिसिकॊंडु उन्मत्तनादवनंतॆ यावुदो दिक्कन्नु दिट्टिसि नोडुत्ता ई मातन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -527,6 +617,11 @@ Recovering consciousness then, Vasava's son became furious with rage. He seemed 
 "Arjuna said,---'Truly do I swear that tomorrow I will slay Jayadratha! If from fear of death, he doth not forsake the Dhritarashtras, or implore our protection, or the protection of Krishna that foremost of men or of thine, O king, I shall assuredly slay him tomorrow!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“निम्मॆल्लर नडुवॆ ई सत्यप्रतिज्ञॆयन्नु माडुत्तेनॆ! नाळॆ नानु जयद्रथनन्नु संहरिसुत्तेनॆ! भयदिंद भीतनागि अवनु धार्तराष्ट्ररन्नु बिट्टु ओडि होगदिद्दरॆ, नन्न अथवा पुरुषोत्तम कृष्णन अथवा महाराज निन्न शरणु होगदिद्दरॆ नाळॆ नानु जयद्रथनन्नु कॊल्लुत्तेनॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं वः प्रतिजानामि श्वोऽस्मि हन्ता जयद्रथम्।  
@@ -564,6 +659,11 @@ _अर्जुनने कहा—_ मैं आपलोगोंके �
 Forgetting his friendship for me, engaged in doing what is agreeable to Dhritarashtra's son, that wretch is the cause of the child's slaughter! Tomorrow I will slay him! Whoever they may be that will encounter me in battle tomorrow for protecting him, be it Drona, or Kripa, O king, I will cover them all with my arrow!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धार्तराष्ट्ररिगॆ प्रियंकरनाद, सौहार्दतॆयन्नु मरॆतिरुव, बालवधॆगॆ कारणनाद आ पापि जयद्रथनन्नु नाळॆ नानु वधिसुत्तेनॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धार्तराष्ट्रप्रियकरं मयि विस्मृतसौहृदम् ।  
@@ -583,6 +683,11 @@ Forgetting his friendship for me, engaged in doing what is agreeable to Dhritara
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि अवनन्नु रक्षणॆमाडलु याव कॆलवरु नन्नॊडनॆ होराडुत्तारो अवरु वीर द्रोण-कृपरे आगिद्दरू, अवरन्नु शरगळिंद मुच्चिबिडुत्तेनॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -607,6 +712,11 @@ Forgetting his friendship for me, engaged in doing what is agreeable to Dhritara
 <details><summary>Ganguli</summary>
 
 Ye bulls among men, if I do not achieve even this in (tomorrow's) battle, let me not attain the region., reserved for the righteous, ye foremost of heroes!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभरे! ऒंदुवेळॆ संग्रामदल्लि इदन्नु नानु माडदे इद्दरॆ शूररिगॆ सम्मतवाद पुण्यकृतर लोकगळु ननगॆ दॊरॆयदिरलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -639,6 +749,11 @@ Ye bulls among men, if I do not achieve even this in (tomorrow's) battle, let me
 <details><summary>Ganguli</summary>
 
 Those regions that are for them that slay their mothers, or for them that slay their fathers, or them that violate their preceptor's beds, or them that are vile and wicked, or them that cherish envy against the righteous, or them that speak ill of others or them that appropriate the wealth confidingly deposited with them by others, or them that are betrayers of trusts, or them that speak ill of wives enjoyed by them before, or them that have slain Brahmanas, or them that have killed kine, or them that eat sugared milk and rice, or food prepared of barley, or pot-herbs, or dishes prepared of milk, sesamum, and rice, or thin cakes of powdered barley fried in clarified butter or other kinds of cakes, or meat, without having dedicated the same to the gods,--even those regions shall speedily be mine if I do not slay Jayadratha!--Those regions to which they go that offer insults to Brahmanas devoted to the study of the Vedas, or otherwise worthy of respect, or to those that are their preceptors, (those regions shall speedily be mine if I do not slay Jayadratha!)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मातापितृगळन्नु हत्यॆमाडिदवरिगॆ, गुरुपत्नियन्नु भोगिसिदवरिगॆ, चाडिकोररिगॆ, साधुगळन्नु निंदिसिदवरिगॆ, इतरर मेलॆ मिथ्यापवादवन्नु हॊरिसुववरिगॆ, विश्वासदिंद इट्ट निधियन्नु अपहरिसिदवरिगॆ, विश्वासघातिगळिगॆ, इन्नॊब्बरु भोगिसिद स्त्रीयन्नु कूडुववनिगॆ, यावागलू पापकर मातुगळन्ने आडुववरिगॆ, ब्रह्महत्यॆयन्नु माडिदवरिगॆ, गोहत्यॆयन्नु माडिदवरिगॆ, पायस-गोधिय अन्न-कायि-पल्यॆगळु-तिलान्न-होळिगॆ-मांस इवुगळन्नु निवेदिसदे भक्षिसुववनिगॆ याव नरक लोकगळु प्राप्तवागुववो अवुगळिगॆ नानु नाळॆ जयद्रथनन्नु कॊल्लदे इद्दरॆ होगुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -693,6 +808,11 @@ Those regions that are for them that slay their mothers, or for them that slay t
 That end which becomes theirs who touch Brahmanas or fire with the feet, that end which becomes theirs who throw phlegm and excreta and eject urine into water, even that miserable end shall be mine, if I do not slay Jayadratha!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदाध्यायियाद मत्तु अत्यंत कठोर निष्ठॆयल्लिरुव द्विजोत्तमनन्नु, वृद्धरन्नु, साधुगळन्नु, मत्तु गुरुगळन्नु अवमानिसुवनिगॆ; ब्राह्मणनन्नू, गोवन्नू, अग्नियन्नू कालिनिंद ऒदॆयुववनिगॆ; नीरिनल्लि कफ, मल अथवा मूत्रगळन्नु विसर्जिसुववनिगॆ याव घोर गतियु प्राप्तवागुवुदो अदु ननगू कूड जयद्रथनन्नु कॊल्लदे इद्दरॆ प्राप्तवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदाध्यायिनमत्यर्थं संशितं वा द्विजोत्तमम् ॥ २९ ॥  
@@ -733,6 +853,11 @@ That end which becomes theirs who touch Brahmanas or fire with the feet, that en
 <details><summary>Ganguli</summary>
 
 That end which is his who bathes (in water) in a state of nudity, or his who does not hospitably entertain a guest, that end which is theirs who receive bribes, speak falsehood, and deceive and cheat others, that end which is theirs who offend against their own souls, or who falsely utter praises (of others), or of those low wretches who eat sweetmeats in the sight of servants and sons and wives and dependents without sharing the same with those, that awful end shall be mine if I do not slay Jayadratha!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नग्नरागि स्नानमाडुववरिगॆ, अतिथियन्नु निंदिसि कळुहिसुववरिगॆ, लंचतिन्नुववरिगॆ, सुळ्ळुहेळुववरिगॆ, वंचनॆमाडुववरिगॆ, आत्महत्यॆ माडिकॊळ्ळुववरिगॆ, इतरर मेलॆ मिथ्यारोप माडुववरिगॆ, सेवकर आज्ञॆयंतॆ नडॆयुववरिगॆ, मक्कळु-हॆंडति-आश्रितरॊंदिगॆ हंचिकॊळ्ळदे मृष्टान्नवन्नु भुंजिसुववनिगॆ याव घोर गतिगळु प्राप्तवागुववो अवु ननगू कूड जयद्रथनन्नु नानु संहरिसदे इद्दरॆ प्राप्तवागुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -777,6 +902,11 @@ That end which is his who bathes (in water) in a state of nudity, or his who doe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आश्रयदल्लिरुववरन्नु त्यजिसि अवर पोषणॆयन्नु माडद क्रूरिगॆ, उपकारमाडिदवरन्नु निंदिसुववरिगॆ, योग्यनागिरुव पक्कद मनॆयवनन्नु श्राद्धक्कॆ करॆयदे इरुववनिगॆ, शूद्रळन्नु विवाहवाद अनर्ह ब्राह्मणनन्नु श्राद्धक्कॆ करॆयुववनिगॆ, मद्यपान माडुववनिगॆ, धर्ममर्यादॆयन्नु मीरिदवनिगॆ, कृतघ्ननिगॆ, भ्रातृनिंदकनिगॆ दॊरॆयुव गतियु ऒंदुवेळॆ नानु जयद्रथनन्नु कॊल्लदे इद्दरॆ क्षिप्रवागि ननगागलि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -910,6 +1040,11 @@ That end which overtakes the wretch of ruthless soul who without supporting a ri
 The end of all those sinful persons whom I have not mentioned, as also of those whom I have mentioned, shall soon be attained by me, if after this night passes away, I do not slay Jayadratha tomorrow:
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई हिंदॆ हेळिदवरन्नु बिट्टु इन्नू इतर पापकर्मिगळिगॆ प्राप्तवागुव गतियु ऒंदु वेळॆ ई रात्रियन्नु कळॆद नाळॆ नानु जयद्रथनन्नु संहरिसदिद्दरॆ ननगागलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मादपेता ये चान्ये मया नात्रानुकीर्तिताः।  
@@ -941,6 +1076,11 @@ The end of all those sinful persons whom I have not mentioned, as also of those 
 <details><summary>Ganguli</summary>
 
 "--Listen now to another oath of mine! If tomorrow's sun set without my slaying that wretch, then even here I shall enter the blazing fire!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई नन्न मत्तॊंदु प्रतिज्ञॆयन्नु केळिरि! ऒंदुवेळॆ आ पापियु हतनागदे सूर्यनु अस्तनादनॆंदादरॆ इल्लिये नानु उरियुत्तिरुव अग्नियन्नु प्रवेशिसुत्तेनॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -977,6 +1117,11 @@ The end of all those sinful persons whom I have not mentioned, as also of those 
 <details><summary>Ganguli</summary>
 
 Ye Asuras and gods and men. Ye birds and snakes, ye Pitris and all wanderers of the night, ye regenerate Rishis and celestial Rishis, ye mobile and immobile creatures, ye all that I have not mentioned, ye will not succeed in protecting my foe from me!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+असुररु, सुररु, मनुष्यरु, पक्षिगळु, उरुगगळु, पितृगणगळु, निशाचररु, ब्रह्मर्षिगळु, देवर्षिगळु, ई चराचर जगत्तु, इवुगळल्लदे इन्नू याव शक्तिगळिवॆयो अवुगळॆल्लवू सेरिदरू नन्न शत्रुवन्नु रक्षिसलाररु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1019,6 +1164,11 @@ Ye Asuras and gods and men. Ye birds and snakes, ye Pitris and all wanderers of 
 If he enters the abode of the nether region, or ascends the firmament, or repairs to the celestials, or the realms of the Daityas, I shall still, with a hundred arrows, assuredly cut off, on the expiration of this night, the head of Abhimanyu's foe!--'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु पाताळक्के होगलि, अल्लिंद मुंदक्कू होगलि, आकाशक्के होगलि, देवलोकक्कॆ होगलि, दैत्यर पट्टणक्कादरू होगलि – बॆळगादॊडनॆये नानु अल्लिये होगि नूरारु बाणगळिंद नन्न शत्रुविन शिरवन्नु हारिसुत्तेनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि विशति रसातलं तदग्र्यं  
@@ -1045,6 +1195,11 @@ If he enters the abode of the nether region, or ascends the firmament, or repair
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि अवनु गांडीववन्नु ऎरडू कैगळिंद टेंकरिसिदनु. आ धनुस्सिन घोषवु ऎल्लवन्नू अतिक्रमिसि दिक्कुगळन्नु मुट्टितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1082,6 +1237,11 @@ If he enters the abode of the nether region, or ascends the firmament, or repair
 "Sanjaya continued,--'Having uttered these words, Arjuna began to stretch Gandiva with both his arms. Transcending Arjuna's voice the sound of that bow rose and touched the very heavens. After Arjuna had taken that oath, Janarddana, filled with wrath, blew his conch, Panchajanya. And Phalguna blew Devadatta. The great conch Panchajanya, well filled with the wind from Krishna's mouth, produced a loud blare.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु प्रतिज्ञॆमाडलु जनार्दननु पांचजन्यवन्नू संक्रुद्ध धनंजयनु देवदत्तवन्नू ऊदिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनेन प्रतिज्ञाते पाञ्चजन्यं जनार्दनः।  
@@ -1109,6 +1269,11 @@ If he enters the abode of the nether region, or ascends the firmament, or repair
 And that blare made the regents of the cardinal and the subsidiary points, the nether regions, and the whole universe, to shake, as it happens at the end of the Yuga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अच्युतन बायिय वायुविनिंद पांचजन्यद उदरभागवु संपूर्णवागि तुंबि, अल्लिंद हॊरबंद शब्धवु पाताल, आकाश, दिक्कुगळु मत्तु दिक्पालकरिंद कूडिद संपूर्ण जगत्तु इवॆल्लवन्नू युगांतवो ऎंबंतॆ नडुगिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पाञ्चजन्योऽच्युतवक्त्रवायुना  
@@ -1130,6 +1295,11 @@ And that blare made the regents of the cardinal and the subsidiary points, the n
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महात्मनु प्रतिज्ञॆमाडलु ऎल्लकडॆ वाद्य घोषगळु मॊळगिदवु मत्तु पांडवरु सिंहनादगैदरु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1194,6 +1364,13 @@ _भीमसेनने कहा—_ अर्जुन! तुम्हा�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरश्रेष्ठ! तुम्हारा यह वचन महान् अर्थसे युक्त और मुझे अत्यन्त प्रिय है। यह अत्यन्त प्रभावशाली वाक्य तुम्हारे पुत्रशोकमय उस रोष-समूहका निवारण कर रहा है, जिसने तुम्हारे गलेके सुन्दर पुष्पहारको मसल डाला था।
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि अभिमन्युवध पर्वदल्लि अर्जुनप्रतिज्ञॆ ऎन्नुव ऐवत्तॊंदने अध्यायवु.  
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि अभिमन्युवध पर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-6/18, उपपर्वगळु-67/100, अध्यायगळु-1028/1995, श्लोकगळु-35164/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

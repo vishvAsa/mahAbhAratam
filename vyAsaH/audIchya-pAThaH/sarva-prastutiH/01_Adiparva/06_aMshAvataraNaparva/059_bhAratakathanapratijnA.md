@@ -41,6 +41,11 @@ title_full = "059 महाभारतका उपक्रम"
 "Saunaka said, 'O son, thou hast narrated to me this extensive and great history commencing from the progeny of Bhrigu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शौनकनु हेळिदनु: “मगु! सौति! नीनु पूर्तियागि हेळिद भृगुवंशदिंद प्रारंभगॊंड ई महत्तर कथॆयिंद नानु संतसगॊंडिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भृगुवंशात् प्रभृत्येव त्वया मे कीर्तितं महत्।  
@@ -69,6 +74,11 @@ _शौनकजी बोले—_ तात सूतनन्दन! आप�
 <details><summary>Ganguli</summary>
 
 O son of Suta, I have been much gratified with thee. I ask thee again, to recite to me, O son of a Suta, the history composed by Vyasa.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनंदन! निन्नल्लि इन्नॊम्मॆ केळिकॊळ्ळुत्तिद्देनॆ. आ सर्पसत्रदल्लि सेरिद्द सदस्यरिगॆ कर्मांतरगळल्लि विधिवत्तागि हेळिद महाकवि व्यासनिंद संपादितगॊंड कथॆगळन्नु पुनः केळलु बयसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -103,6 +113,11 @@ O son of Suta, I have been much gratified with thee. I ask thee again, to recite
 The varied and wonderful narrations that were recited amongst those illustrious Sadasyas assembled at the sacrifice, in the intervals of their duties of that long-extending ceremony, and the objects also of those narrations, I desire to hear from thee, O son of a Suta! Recite therefore, all those to me fully.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सौति! निन्निंद चित्रविचित्र कथॆगळन्नु अवुगळ अर्थ बदलावणॆयागद रीतियल्लि केळलु बयसुत्तेवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् परमदुष्पारे सर्पसत्रे महात्मनाम्।  
@@ -133,6 +148,11 @@ The varied and wonderful narrations that were recited amongst those illustrious 
 <details><summary>Ganguli</summary>
 
 'Sauti said, 'The Brahmanas, in the intervals of the duties, spoke of many things founded upon the Vedas. But Vyasa recited the wonderful and great history called the Bharata.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “कर्मांगगळिंद बिडुवु दॊरॆताग द्विजरु वेदगळन्नु आधारिसिद कथॆगळन्नु हेळुत्तिद्दरु. व्यासनु महाभारतद कथॆयन्नु नित्यवू हेळुत्तिद्दनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -172,6 +192,11 @@ _उग्रश्रवाजीने कहा—_ शौनक! यज्�
 "Saunaka said, 'That sacred history called the Mahabharata, spreading the fame of the Pandavas, which Krishna-Dwaipayana, asked by Janamejaya, caused to be duly recited after the completion of the sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शौनकनु हेळिदनु: “कर्मांगगळ मध्यदल्लि जनमेजयनु केळिदाग कृष्णद्वैपायननिंद विधिवत्तागि हेळल्पट्ट पांडवर यशस्सन्नु वर्णिसुव आ महाभारत कथॆयन्नु विधिवत्तागि केळबयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाभारतमाख्यानं पाण्डवानां यशस्करम् ।  
@@ -197,6 +222,11 @@ _शौनकजी बोले—_ सूतनन्दन! महाभा�
 <details><summary>Ganguli</summary>
 
 I desire to hear duly. That history hath been born of the ocean-like mind of the great Rishi of soul purified by yoga. Thou foremost of good men, recite it unto me, for, O son of a Suta, my thirst hath not been appeased by all thou hast said.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतज! नानु इन्नू तृप्तिगॊंडिल्ल. सत्यवंतरल्लि श्रेष्ठ, पुण्यकर्मि महर्षिय मनोसागरदल्लि उद्भववाद आ कथॆयन्नु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -234,6 +264,11 @@ I desire to hear duly. That history hath been born of the ocean-like mind of the
 'Sauti said, 'I shall recite to thee from the beginning of that great and excellent history called the Mahabharata composed by Vyasa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “ईग नानु कृष्णद्वैपायन विरचित उत्तम महदाख्यान महाभारतवन्नु प्रारंभदिंद हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्त ते कथयिष्यामि महदाख्यानमुत्तमम्।  
@@ -259,6 +294,11 @@ _उग्रश्रवाजीने कहा—_ शौनक! मैं �
 O Brahmana, listen to it in full, as I recite it. I myself feel a great pleasure in reciting it.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विज! नानु हेळुत्तिरुव ई उत्तम कथॆयन्नु स्वादिसु. अदन्नु हेळलु नन्न मनस्सू कूड हर्षगॊंडिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु सर्वमशेषेण कथ्यमानं मया द्विज।  
@@ -268,6 +308,13 @@ O Brahmana, listen to it in full, as I recite it. I myself feel a great pleasure
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 विप्रवर! मेरे द्वारा कही जानेवाली इस सम्पूर्ण महाभारत-कथाको आप पूर्णरूपसे सुनिये। यह कथा सुनाते समय मुझे भी महान् हर्ष प्राप्त होता है॥१०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि कथानुबंधदल्लि ऐवत्मूरनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-0/18, उपपर्वगळु-5/100, अध्यायगळु-53, श्लोकगळु-1823
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

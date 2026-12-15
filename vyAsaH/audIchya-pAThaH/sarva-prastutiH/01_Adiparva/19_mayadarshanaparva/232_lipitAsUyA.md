@@ -24,6 +24,11 @@ title_full = "232 मन्दपालका अपने बाल-बच्�
 
 मन्दपालका अपने बाल-बच्चोंसे मिलना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मंदपाल मत्तु अवन पत्नि लपितॆय संवाद (1-16). मंदपालनु मक्कळन्नु, मक्कळ तायियन्नू कूडिद्दुदु (17-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -44,6 +49,11 @@ title_full = "232 मन्दपालका अपने बाल-बच्�
 (Khandava-daha Parva continued)
 
 "Vaisampayana said, 'O thou of Kuru's race, the Rishi Mandapala became very anxious about his children, although he had spoken of them to the god of fierce rays. Indeed, his mind was not in peace.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कौरव्य! मंदपालनु तन्न मक्कळ कुरितु चिंतिसतॊडगिदनु. शीतांशुवॊंदिगॆ अवनु मातनाडिद्दरू अवनु उद्विग्ननागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -82,6 +92,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Distressed on account of his sons, he addressed Lapita (his second wife with whom he then was), saying, 'O Lapita, as my children are incapable of the power of moving, how are they?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन पुत्रर मेलिद्द चिंतॆयिंद अवनु लपितळल्लि हेळिदनु: “लपित! नन्न आ सण्ण मक्कळु तप्पिसिकॊंडु होगलु अशक्तरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तप्यमानः पुत्रार्थे लपितामिदमब्रवीत्।  
@@ -113,6 +128,11 @@ Distressed on account of his sons, he addressed Lapita (his second wife with who
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बॆंकियु हॆच्चागि उरियुत्तिद्दाग, मत्तु गाळियु जोरागि बीसुत्तिरुवाग नन्न मक्कळु अल्लिंद तप्पिसिकॊंडु होगलु असमर्थरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्धमाने हुतवहे वाते चाशु प्रवायति।  
@@ -138,6 +158,11 @@ Distressed on account of his sons, he addressed Lapita (his second wife with who
 When the fire will grow in strength and the wind begin to blow violently, my children will scarcely be able to save themselves. How will their mother be able to rescue them? That innocent woman will be afflicted with great sorrow when she will find herself unable to save her offspring.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर तपस्विनि तायियू कूड अवरन्नु उळिसलु अशक्तळागुत्ताळॆ. पुत्ररन्नु उळिसलु साध्यवागलिल्लवॆंदु अवळु तुंबा दुःखियागिरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं त्वशक्ता त्राणाय माता तेषां तपस्विनी।  
@@ -161,6 +186,11 @@ When the fire will grow in strength and the wind begin to blow violently, my chi
 <details><summary>Ganguli</summary>
 
 Oh, how will she compose herself, uttering various lamentations on account of my children who are all incapable of taking wing or rising up into the air.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न पुत्ररिगागि चडपडिसुत्ता, ओडलिक्कू आगदे, हारिहोगलिक्कू आगदे तपिसुत्ता अल्लिये किरुचुत्ता हाराडुत्ता इरबहुदु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -199,6 +229,11 @@ Oh, how will she compose herself, uttering various lamentations on account of my
 Oh, how is Jaritari, my son, and how is Sarisrikka, and how is Stamvamitra, and how is Drona, and how also is their helpless mother?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र जरितारियु हेगिरबहुदु? नन्न सारिसृक्वनु हेगिरबहुदु? स्तंबमित्रनु हेगिरबहुदु? मत्तु आ तपस्विनी द्रोणनु हेगिरबहुदु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरितारिः कथं पुत्रः सारिसृक्कः कथं च मे।  
@@ -224,6 +259,11 @@ Oh, how is Jaritari, my son, and how is Sarisrikka, and how is Stamvamitra, and 
 "Unto the Rishi Mandapala thus weeping in the forest, Lapita, O Bharata, thus replied, under the influence of jealousy, 'Thou need not worry for thy children who, as thou hast assured me, are all Rishis endued with energy and prowess!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ई रीति वनदल्लि ऋषि मंदपालनु विलपिसुत्तिरलु लपितॆयु असूयॆयिंद अवनिगॆ हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लालप्यमानं तमृषिं मन्दपालं तथा वने।  
@@ -243,6 +283,11 @@ Oh, how is Jaritari, my son, and how is Sarisrikka, and how is Stamvamitra, and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नीनु निन्न सुतर रक्षणॆमाडुत्तिल्ल! अवरु तेजस्वि, वीर्यवंत ऋषिगळॆंदू अवरिगॆ अग्निय भयविल्ल ऎंदु नीने हेळिद्दॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +312,11 @@ Oh, how is Jaritari, my son, and how is Sarisrikka, and how is Stamvamitra, and 
 <details><summary>Ganguli</summary>
 
 They can have no fear from fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये नन्न सन्निधियल्लिये नीनु अवरन्नु अग्निय रक्षणॆयल्लि इट्टिद्दॆ मत्तु आ महात्मनु भरवसॆयन्नु नीडिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -294,6 +344,11 @@ They can have no fear from fire.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोकपालकरु ऎंदू सुळ्ळन्नु हेळुवुदिल्ल. मत्तु अवरु समर्थ वाग्मिगळु. इल्ल. अवर मेलॆ निन्न मनस्सिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकपालो न तां वाचमुक्त्वा मिथ्या करिष्यति।  
@@ -319,6 +374,11 @@ They can have no fear from fire.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु नन्न सवतिय कुरितु चिंतिसि परितपिसुत्तिद्दीयॆ! हिंदॆ नीनु अवळन्नु ऎष्टु प्रीतिसुत्तिद्दॆयो अष्टु नन्नन्नु प्रीतिसुत्तिल्ल ऎन्नुवुदु सत्य.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामेव तु ममामित्रां चिन्तयन् परितप्यसे।  
@@ -342,6 +402,11 @@ They can have no fear from fire.
 <details><summary>Ganguli</summary>
 
 Didst thou not speak to Agni in my presence, in their behalf? Has not the illustrious deity promised to save them? One of the regents of the universe as Agni is, he will never falsify his speech. Thou hast no anxiety, nor is thy heart inclined towards benefiting friends.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुहृज्जनरल्लि निःस्नेहदिंद ऎंदू न्याय मत्तु पक्षपातवन्नु माडबारदु. चडपडिसुत्तिरुववनन्नु नोडलु ननगॆ ऎंदू शक्यविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -377,6 +442,11 @@ Didst thou not speak to Agni in my presence, in their behalf? Has not the illust
 <details><summary>Ganguli</summary>
 
 It is only by thinking of her--my rival (Jarita) that thou art so distracted! Certain it is that the love thou bearest to me is not equal to what thou hadst for her at first. He that hath two parties dividing his attention, can easily behold one of those suffer all sorts of pangs; but he should not disregard the party that is next to his heart. Then go thou to Jarita, for whom thy heart is sorrowing!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु यार कुरितु परितपिसुत्तिद्दीयो आ निन्न जरितॆय बळि होगु. नानु कापुरुषनॊंदिगिरुववळंतॆ एकांगियागि अलॆयुत्तिरुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -420,6 +490,11 @@ It is only by thinking of her--my rival (Jarita) that thou art so distracted! Ce
 As for myself, I shall henceforth wander alone, as a fit reward for my having attached myself to a wicked person.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मंदपालनु हेळिदनु: “नीनु कल्पिसिद कारणक्कागि नानु लोकदल्लि संचरिसुत्तिद्देनॆ ऎंदु तिळियबेड! नानु संतानक्कॆंदु ई लोकदल्लि संचरिसुत्तिद्देनॆ मत्तु ई समयदल्लि नन्न मक्कळु कष्टदल्लिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहमेवं चरे लोके यथा त्वमभिमन्यसे।  
@@ -448,6 +523,11 @@ _मन्दपालने कहा—_ अरी! तू जैसा सम
 <details><summary>Ganguli</summary>
 
 "Hearing these words, Mandapala replied, 'I do not wander over the earth with such intentions as thou conceivest. It is only for the sake of progeny that I am here. And even those that I have are in danger. He who casteth off what he hath for the sake of what he may acquire, is a wicked person. The world disregardeth and insulteth him. (Therefore, go I must). As for thyself thou art free to do what thou choosest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इरुवुदन्नु तॊरॆदु भविष्यदल्लि आगबहुदादुदन्नु अवलंबिसिरुववनु मूढ. अंथववन्नु लोकवु कीळागि काणुत्तदॆ. निनगॆ इष्टबंदहागॆ माडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -485,6 +565,11 @@ _मन्दपालने कहा—_ अरी! तू जैसा सम
 This blazing fire that licketh up the trees causeth sorrow in my anxious heart and raiseth therein evil presentiments.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई ज्वलिसुत्तिरुव महा वृक्षगळन्नु नॆक्कुत्ता कॆट्टदन्नु तरुव ई अग्नियु नन्न हृदयदल्लि अशुभ संतापवन्नु हुट्टिसुत्तिद्दानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष हि प्रज्वलन्नग्निर्लेलिहानो महीरुहान्।  
@@ -519,6 +604,11 @@ This blazing fire that licketh up the trees causeth sorrow in my anxious heart a
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Meanwhile, after the fire had left the spot where the Sarngakas dwelt, Jarita, much attached to her children, hastily came thither to see how they were. She found that all of them had escaped from the fire and were perfectly well. Beholding their mother, they began to weep, though safe and sound. She too shed tears upon beholding them alive.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अग्नियु तन्न पुत्ररिरुव आ स्थळवन्नु दाटि होदनंतर तक्षणवे पुत्रर मेलिन प्रीतियिंद जरितॆयु अल्लिगॆ बंदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -558,6 +648,11 @@ _वैशम्पायनजी कहते हैं—_ जब अग्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दुःखदिंद रोदिसुत्तिरुव अवळु आ वनदल्लि जातवेदस अग्नियिंद मुक्तरागि कुशलरागिद्द तन्न सुतरन्नु कंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तान् कुशलिनः सर्वान्‌ विमुक्ताञ्जातवेदसः।  
@@ -583,6 +678,11 @@ _वैशम्पायनजी कहते हैं—_ जब अग्�
 And she embraced, one by one, all her weeping children.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नोडलिक्कॆ अदॊंदु अद्भुत दृश्यवागित्तु. पुनः पुनः अवळु आ पुत्ररन्नु ऒब्बॊब्बरन्नागिये अप्पिकॊंडु रोदिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्रूणि मुमुचे तेषां दर्शनात् सा पुनः पुनः।  
@@ -606,6 +706,11 @@ And she embraced, one by one, all her weeping children.
 <details><summary>Ganguli</summary>
 
 Just at that time, O Bharata, the Rishi Mandapala arrived there. But none of his sons expressed joy, upon beholding him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आग तक्षणवे अल्लिगॆ मंदपालनू बंदनु. आदरॆ अवन मक्कळॆल्लरल्लि यारॊब्बनू अवनन्नु अभिनंदिसलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -642,6 +747,11 @@ The Rishi, however, began to speak to them one after another and unto Jarita als
 "Jarita then said, 'What hast thou to do with the eldest of these, and what with him that is next?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु पुनः पुनः ऒब्बॊब्बरल्लियू जरितॆयल्लियू मातन्नाडुत्तिरलु अवरु यारू आ ऋषियन्नु कुरितु ऒळ्ळॆय अथवा कॆट्ट मातुगळन्नु आडलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लालप्यमानमेकैकं जरितां च पुनः पुनः।  
@@ -672,6 +782,11 @@ The Rishi, however, began to speak to them one after another and unto Jarita als
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मंदपालनु हेळिदनु: “निम्मल्लि यारु नन्न ज्येष्ठ पुत्र? यारु अवन नंतरदवनु? निम्मल्लि यारु मध्यम पुत्र मत्तु कनिष्ठनु यारु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्येष्ठः सुतस्ते कतमः कतमस्तस्य चानुजः।  
@@ -695,6 +810,11 @@ _मन्दपालने पूछा—_ प्रिये! तुम्�
 <details><summary>Ganguli</summary>
 
 And what with the third and what with the youngest?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ दुःखार्तनागि मातनाडुत्तिरुव नन्नल्लि नीवु याकॆ प्रतियागि मातनाडुत्तिल्ल? हव्यवाहननिगॆ निम्मन्नु ऒप्पिसि होगिद्दरू ननगॆ शांतिये दॊरॆयलिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -727,6 +847,11 @@ And what with the third and what with the youngest?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जरिताळु हेळिदळु: “निन्न ज्येष्ठ सुत यारादरॆ निनगेनु? अनंतरदवनु यारादरॆ निनगेनु? निन्न मध्यमनल्लि निनगेनु कॆलस मत्तु तपस्विनि कनिष्ठनल्लि एनु कॆलस?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नु ज्येष्ठेन ते कार्यं किमनन्तरजेन ते।  
@@ -750,6 +875,11 @@ _जरिता बोली—_ तुम्हें ज्येष्ठ �
 <details><summary>Ganguli</summary>
 
 Go now unto that Lapita of sweet smiles and endued with youth, unto whom thou didst go of old, beholding me deficient in everything!' Mandapala replied, 'As regards females, there is nothing so destructive of their happiness whether in this or the other world as a co-wife and a clandestine lover.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नन्नन्नु संपूर्णवागि तॊरॆदु नीनु हॊरटुहोदॆ. निन्न आ तरुणि चारुहासिनि लपितॆय बळि होगु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -780,6 +910,11 @@ Go now unto that Lapita of sweet smiles and endued with youth, unto whom thou di
 <details><summary>Ganguli</summary>
 
 There is nothing like these two that, inflames the fire of hostility and causes such anxiety.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मंदपालनु हेळिदनु: “इन्नॊब्ब पुरुषनन्नु बिट्टु बेरॆ यावुदू ऒब्ब स्त्रीगॆ सवतिय जॊतॆगिरुव पैपोटियष्टु मारकवल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -822,6 +957,15 @@ _मन्दपालने कहा—_ परलोकमें स्त्
 Even the auspicious and well-behaved Arundhati, celebrated amongst all creatures, had been jealous of the illustrious Vasishtha of great purity of mind and always devoted to the good of his wife. Arundhati insulted even the wise Muni amongst the (celestial) seven. In consequence of such insulting thoughts of hers, she has become a little star, like fire mixed with smoke, sometimes visible and sometimes invisible, like an omen portending no good (amongst a constellation of seven bright stars representing the seven Rishis). I look to thee for the sake of children. I never wronged thee, like Vasishtha who never wronged his wife. Thou hast, therefore, by thy jealousy behaved towards me like Arundhati of old towards Vasishtha. Men should never trust women even if they be wives. Women, when they have become mothers, do not much mind serving their husbands.'
 
 "Vaisampayana continued, 'After this, all his children came forward to worship him. And he also began to speak kindly towards them all, giving them every assurance.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याकॆंदरॆ सुव्रत, कल्याणि, सर्वलोकपरिश्रुत अरुंधतियू कूड ऋषिसत्तम वसिष्ठनन्नु शंकिसिदळु.
+
+सप्तर्षिमध्यग अवनु सदा अत्यंत विशुद्धभावदिंद अवळ प्रियहितरतनागिद्दनु. आदरू अवळु आ मुनियन्नु हीयाळिसिदळु.
+
+ई रीति असड्डॆतन तोरिसिद्दुदक्कागि अवळु धूमदिंद आवृत अरुणन समप्रभॆयागि, अष्टॊंदु सुंदरवागि काणदे, ऒम्मॆ काणिसिकॊळ्ळुत्ता इन्नॊम्मॆ काणिसिकॊळ्ळदॆये, निमित्तदंतॆ तोरिसिकॊळ्ळुत्ताळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -872,6 +1016,11 @@ Even the auspicious and well-behaved Arundhati, celebrated amongst all creatures
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनू कूड संतानक्कॆंदे नन्ननु कूडिदॆ मत्तु निनगिष्टवादवनन्नु तॊरॆदॆ. ईग नीनु अवळंतॆये वर्तिसुत्तिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपत्यहेतोः सम्प्राप्तं तथा त्वमपि मामिह।  
@@ -901,6 +1050,11 @@ Even the auspicious and well-behaved Arundhati, celebrated amongst all creatures
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषनु ऎंदू तन्न भार्यॆयल्लि हॆंडतियॆंदु विश्वासवन्नु इडुव कॆलस माडबारदु. याकॆंदरॆ पुत्रवतियाद सतियु तन्न कॆलसवन्नु अनुसरिसुवुदिल्ल.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -937,6 +1091,11 @@ Even the auspicious and well-behaved Arundhati, celebrated amongst all creatures
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! अदर नंतर अवन पुत्ररॆल्लरू अवनन्नु सरियागि उपासिसिदरु मत्तु अवनू तन्न मक्कळिगॆ अश्वासनॆयन्नित्तु पालिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते सर्व एवैनं पुत्राः सम्यगुपासते।  
@@ -946,6 +1105,11 @@ Even the auspicious and well-behaved Arundhati, celebrated amongst all creatures
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ तदनन्तर वे सभी पुत्र यथोचितरूपसे अपने पिताके पास आ बैठे और वे मुनि भी उन सब पुत्रोंको आश्वासन देनेके लिये उद्यत हुए॥३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि खांडवदाहपर्वदल्लि शांङृकोपाख्यानदल्लि इन्नूरा इप्पत्त्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

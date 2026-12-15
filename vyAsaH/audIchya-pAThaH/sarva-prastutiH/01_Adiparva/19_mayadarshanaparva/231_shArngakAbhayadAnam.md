@@ -20,6 +20,11 @@ title_full = "231 शार्ङ्गकोंके स्तवनसे प
 
 शार्ङ्गकोंके स्तवनसे प्रसन्न होकर अग्निदेवका उन्हें अभय देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विह्वलराद जरितॆय मक्कळु अग्नियन्नु स्तुतिसिदुदु, अग्नियु अवरन्नु रक्षिसिदुदु (1-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "231 शार्ङ्गकोंके स्तवनसे प
 "Jaritari said, 'The person that is wise remaineth wakeful in view of death. Accordingly, when the hour of death approacheth, he feeleth no pangs. But the person of perplexed soul, who remaineth not awake, when the hour of death comes, feeleth the pangs of death and never attaineth salvation.'
 
 "The second brother Sarisrikka, said, 'Thou art patient and intelligent.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जरितारियु हेळिदनु: “कष्टकालवु बरुव मॊदले धीमंत पुरुषनु ऎच्चॆत्तिरुत्तानॆ. अवनु ऎंदू कष्टकाल बंदॊदगिदाग व्यथिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -79,6 +89,11 @@ _जरितारि बोला—_ बुद्धिमान् पुर
 The time is come when our lives are threatened.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कष्टकाल बंदाग ऎच्चॆत्तिरद दड्डनु कष्टकालवु बंदाग व्यथितनागुत्तानॆ मत्तु अवनिगॆ एनू तिळियुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु कृच्छ्रमनुप्राप्तं विचेता नावबुध्यते।  
@@ -114,6 +129,11 @@ The time is come when our lives are threatened.
 Without doubt, one only amongst many becometh wise and brave.'
 
 "The third brother, Stamvamitra, said, 'The eldest brother is called the protector. It is the eldest brother that rescueth (the younger ones) from danger. If the eldest himself faileth to rescue them, what can the younger ones do?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सारिसृक्वनु हेळिदनु: “नीनु धीरनू मेधावियू आगिरुवॆ. ईग नम्म प्राणवे कष्टदल्लिदॆ. बहुजनरल्लि ऒब्बने शूर मत्तु प्राज्ञ ऎन्नुवुदरल्लि संशयविल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -158,6 +178,11 @@ _सारिसृक्कने कहा—_ भैया! तुम धी�
 "The fourth and the youngest brother, Drona said, 'The cruel god of fire, with seven tongues and seven mouths quickly cometh towards our habitation, blazing forth in splendour and licking up everything in his path.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्तंबमित्रनु हेळिदनु: “हिरियवनु उळिसुववनागुत्तानॆ. हिरियवने कष्टदिंद बिडुगडॆ नीडुत्तानॆ. हिरियवनिगॆ एनुमाडबेकॆंदु तिळियदिद्दरॆ किरियवादरू एनु माडियारु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्येष्ठस्तातो भवति वै ज्येष्ठो मुञ्चति कृच्छ्रतः।  
@@ -199,6 +224,11 @@ _स्तम्बमित्र बोला—_ बड़ा भाई प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु हेळिदनु: “ज्वलिसुत्तिरुव हिरण्यरेतनु नम्म मनॆय हत्तिर बरुत्तिद्दानॆ. अनलनु तन्न एळु नालिगॆगळिंद नॆक्कुत्ता नम्मल्लिगॆ हरिदु बरुत्तिद्दानॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +272,11 @@ _द्रोणने कहा—_ यह जाज्वल्यमान �
 "Vaisampayana continued, 'Having addressed one another thus, the sons of Mandapala then each devotedly addressed an eulogistic hymn to Agni.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पार्थिव! भ्रातन ई मातुगळन्नु केळिद जरितारियु तन्न नॆत्तिय मेलॆ कैगळन्नु मुगिदु विभावसुवन्नु स्तुतिसिद्दुदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सम्भाष्य तेऽन्योन्यं मन्दपालस्य पुत्रकाः।  
@@ -266,6 +301,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जरितारियु हेळिदनु: “नीनु वायुविन आत्म! पवन! नीनु औषध मूलिकॆगळ शरीर. नीरु निन्न मूल. नीनु शुक्रन मूल. मत्तु नीनु नीरिन मूलवू हौदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -300,6 +340,11 @@ _जरितारिने कहा—_ अग्निदेव! आप व�
 <details><summary>Ganguli</summary>
 
 Listen now, O monarch, to those hymns as I recite them.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महावीर! सूर्यन रष्मिगळंतॆ निन्न ज्वालॆगळु मेलॆ, कॆळगॆ, पक्कदल्लि हरडुत्तवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -338,6 +383,11 @@ Listen now, O monarch, to those hymns as I recite them.'
 <details><summary>Ganguli</summary>
 
 "Jaritari said, 'Thou art, O fire, the soul of air!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सारिसृक्वनु हेळिदनु: “मातॆयु तॊरॆदिद्दाळॆ. तंदॆयन्नु तिळिदिल्ल. मोडगळंत हॊगॆयुळ्ळवने! नम्म रॆक्कॆगळु इन्नू बॆळॆदिल्ल. अग्नि! निन्नन्नु बिट्टु बेरॆ याव त्रातरन्नू नावु बल्लॆवु. आदुदरिंद एकैकवीर! नम्मन्नु परिरक्षिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -384,6 +434,11 @@ _सारिसृक्क बोला—_ धूममयी ध्वजा
 Thou art the body of the Earth's vegetation!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नि! निन्न शिवरूपदिंद मत्तु निन्न एळु ज्वालॆगळिंद निन्न शरणुबंदिरुव नम्मन्नु कष्टदिंद परिरक्षिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदग्ने ते शिवं रूपं ये च ते सप्त हेतयः।  
@@ -422,6 +477,11 @@ Thou art the body of the Earth's vegetation!
 O Sukra, water is thy parent as thou art the parent of water! O thou of great energy, thy flames, like the rays of the sun, extend themselves above, below, behind, and on each side.'
 
 "Sarisrikka said, 'O smoke-bannered god, our mother is not to be seen, and we know not our father! Our feathers have not grown as yet.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीने एकैक तपस्वि. जातवेद! देव! निन्नष्टु उरियुळ्ळवरु लोकदल्लिये बेरॆ इल्ल. बालक ऋषिगळाद नम्मन्नु पालिसु. हव्यवाह! नम्मन्नु दाटि होगु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -472,6 +532,11 @@ O Sukra, water is thy parent as thou art the parent of water! O thou of great en
 We have none to protect us save thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्तंबमित्रनु हेळिदनु: “अग्नि! सर्ववू नीने! ई सर्व जगत्तू निन्नल्लिये इदॆ. निन्न मेलॆ विश्ववे निंतिदॆ. नीनु इरुव ऎल्लवुगळन्नू पोषिसुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वमग्ने त्वमेवैकस्त्वयि सर्वमिदं जगत्।  
@@ -504,6 +569,11 @@ Therefore, O Agni, infants that we are protect us! O Agni, as we are distressed,
 "Stamvamitra said, 'Thou alone, O Agni, art everything! This whole universe is established in thee! Thou sustainest every creature, and thou supportest the universe! Thou art the carrier of the sacrificial butter, and thou art the excellent sacrificial butter itself! The wise know thee to be one (as cause) and many (as effects)!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नि! नीनु हव्यवाहन! नीने परम हविस्सु. मनुष्यरु निन्नल्लि यजिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमग्निर्हव्यवाहस्त्वं त्वमेव परमं हविः।  
@@ -534,6 +604,11 @@ Therefore, O Agni, infants that we are protect us! O Agni, as we are distressed,
 <details><summary>Ganguli</summary>
 
 Having created the three worlds, thou, O Havyavaha, again destroyest them when the time cometh, swelling thyself forth!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हव्यवाहन! ई मूरू लोकगळन्नु रचिसिदवनू नीने! काल बंदाग पुनः अवुगळन्नु समिद्धगळंतॆ सुडुत्तीयॆ. अग्नि! ई सर्व भुवनगळ प्रसूतियु नीने मत्तु पुनः अवु निन्नल्लिगे हिंदिरुगुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -575,6 +650,11 @@ Thou art the productive cause of the whole universe, and thou also art the essen
 "Drona said, 'O lord of the universe, growing in strength and remaining within their bodies, thou causest the food that living creatures eat to be digested. Everything therefore, is established in thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जगत्पते! नीनु प्राणिगळु तिंद आहारवन्नु जीर्णिसुत्तीयॆ. नित्यवू प्रबुद्धनाद निन्न मेलॆ सर्ववू प्रतिष्ठितवागिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमन्नं प्राणिभिर्भुक्तमन्तर्भूतो जगत्पते ।  
@@ -607,6 +687,11 @@ _द्रोण बोला—_ जगत्पते! आप ही शरी
 O Sukra, O thou from whose mouth the Vedas have sprung, it is thou who assumests the form of the sun, and sucking up the waters of the earth and every liquid juice that the earth yields, givest them back in time in the form of rain and causest everything to grow!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु हेळिदनु: “जातवेद! सूर्यनागि नीनु निन्न रश्मिगळ मूलक भूमिय नीरु मत्तु रसगळन्नु ऎळॆदुकॊळ्ळुत्तीयॆ. शुक्र! अवॆल्लवन्नू हीरिकॊंडु पुनः उत्सर्गकालदल्लि मळॆयन्नागि सृष्टिसि सुरिसुत्तीयॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूर्यो भूत्वा रश्मिभिर्जातवेदो  
@@ -637,6 +722,11 @@ O Sukra, O thou from whose mouth the Vedas have sprung, it is thou who assumests
 <details><summary>Ganguli</summary>
 
 From thee, O Sukra, are these plants and creepers with green foliage! From thee have sprung these tanks and pools, and the great ocean also that is ever blessed!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुक्र! निन्निंद पुनः औषध हसिरुगळु, पुष्करणिगळु मत्तु महोदधि समुद्रगळु जीवताळुत्तवॆ
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -680,6 +770,11 @@ From thee, O Sukra, are these plants and creepers with green foliage! From thee 
 O thou of fierce rays, this our (human) body dependeth on Varuna (the water-god)!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तिग्मांशु! निन्न ई पीठवु वरुणन परायण! नीनु शिवस्रात! आदुदरिंद नम्मन्नु इंदु विनाशमाडबेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं वै सद्म तिग्मांशो वरुणस्य परायणम्।  
@@ -708,6 +803,11 @@ O thou of fierce rays, this our (human) body dependeth on Varuna (the water-god)
 <details><summary>Ganguli</summary>
 
 We are unable to bear thy heat. Be thou, therefore, our auspicious protector! O, destroy us not!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पिंगाक्ष! लोहितग्रीव! कृष्णवर्त्मन्! हुताशन! नम्मन्नु दाटिहोगि सागरगृहवन्नु बिट्टुबिडुवंतॆ नम्मन्नु बिट्टुबिडु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -745,6 +845,11 @@ We are unable to bear thy heat. Be thou, therefore, our auspicious protector! O,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अक्लिष्टकर्मि द्रोणनु ई रीति जातवेदनन्नु स्तुतिसलागि प्रीतात्म अग्नियु मंदापालनिगॆ तानु माडिद्द प्रतिज्ञॆयंतॆ द्रोणनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो जातवेदा द्रोणेन ब्रह्मवादिना।  
@@ -780,6 +885,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 O thou of copper-hued eyes, O thou of red neck, O thou whose path is marked by a black colour, save us by going along any remote route, as indeed, the ocean saveth the house on its banks!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“द्रोण! नीनु ओर्व ऋषि. नीनु हेळिद्दुदे ब्रह्म. निन्न ईप्सितवन्नु पूरैसुत्तेनॆ, निन्नल्लि यावुदे भयवू इल्लदिरलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिर्द्रोणस्त्वमसि वै ब्रह्म तद् व्याहृतं त्वया।  
@@ -810,6 +920,11 @@ _अग्नि बोले—_ जान पड़ता है, तुम �
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Thus addressed by Drona--that utterer of Brahma--Agni, well-pleased at what he heard, and remembering also the promise he had made to Mandapala, replied unto him, saying, 'Thou art a Rishi, O Drona! For what thou hast said is Brahma (Vedic truth). I shall do your pleasure. Fear not! Indeed, Mandapala had spoken to me of you to the effect that I should spare his sons, while consuming the forest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदर हिंदॆये मंदपालनु निम्मॆल्लर कुरितु हेळिद्दनु. वनवन्नु दहिसुवाग नन्न पुत्रकरन्नु बिट्टुबिडु ऎंदु हेळिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -843,6 +958,11 @@ _अग्नि बोले—_ जान पड़ता है, तुम �
 The words he spoke and thy speech also are entitled to great weight to me. Say what I am to do. O best of Brahmanas, I have been greatly pleased with thy hymn. Blest be thou, O Brahmana!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन मातुगळु मत्तु नीनु ईगतानॆ हेळिद्दुदु इवॆरडू ननगॆ महत्वद्दु. आदुदरिंद हेळु. नानु निनगॆ एनु माडबेकु? ब्रह्मन्! विभो! निन्न ई स्तुतियिंद नानु अत्यंत प्रीतनागिद्देनॆ. निनगॆ मंगळवागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं द्रोण त्वया यच्चेह भाषितम्।  
@@ -872,6 +992,11 @@ The words he spoke and thy speech also are entitled to great weight to me. Say w
 <details><summary>Ganguli</summary>
 
 "Drona said, 'O Sukra, these cats trouble us every day. O Hutasana; consume them with their friends and relatives.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु हेळिदनु: “शुक्र! ई बॆक्कु नम्मन्नु नित्यवू काडिसुत्तिदॆ. हव्यवाह! बंधुगळॊंदिगॆ इदन्नु कबळिसु!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -909,6 +1034,11 @@ _द्रोणने कहा—_ शुक्लस्वरूप अग्
 "Vaisampayana continued, 'Then Agni did what the Sarngakas; asked him to do, telling them of his intentions. And, O Janamejaya, growing in strength, he began then to consume the forest of Khandava.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “जनमेजय! हागॆये माडिद वह्नियु सारंगगळन्नु कळुहिसिकॊट्टनु मत्तु खांडववन्नु समित्तदंतॆ सुट्टुहाकिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तत् कृतवानग्निरभ्यनुज्ञाय शाङ्‌र्गकान्।  
@@ -918,6 +1048,11 @@ _द्रोणने कहा—_ शुक्लस्वरूप अग्
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! शार्ङ्गकोंकी अनुमतिसे अग्निदेवने वैसा ही किया और प्रज्वलित होकर वे सम्पूर्ण खाण्डववनको जलाने लगे॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि खांडवदाहपर्वदल्लि शांङृकोपाख्यानदल्लि इन्नूरा इप्पत्त्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

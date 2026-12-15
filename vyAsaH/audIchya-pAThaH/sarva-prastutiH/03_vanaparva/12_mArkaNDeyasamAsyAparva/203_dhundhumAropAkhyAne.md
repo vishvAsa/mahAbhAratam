@@ -14,6 +14,11 @@ title_full = "203 ब्रह्माजीकी उत्पत्ति औ
 
 ब्रह्माजीकी उत्पत्ति और भगवान् विष्णुके द्वारा मधु-कैटभका वध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+आ कार्यवन्नु तन्न मग कुवलाश्वनु माडुत्तानॆंदु हेळि बृहदश्वनु तॆरळिदुदु (1-5). युधिष्ठिरनु धुंधुविन कुरितु केळलु मार्कंडेयनु मधु-कैटभरु विष्णुविनिंद वधिसल्पट्टिदुदन्नु वर्णिसिदुदु (6-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "203 ब्रह्माजीकी उत्पत्ति औ
 <details><summary>Ganguli</summary>
 
 "Markandeya said, 'Thus addressed by Utanka, that unvanquished royal sage, with joined hands, O thou foremost of the Kuru race, replied unto Utanka, saying, 'This visit of thine, O Brahmana, will not be in vain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “उत्तंकनु हीगॆ हेळलु आ अपराजित राजर्षियु अंजलीबद्धनागि उत्तंकनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +75,11 @@ _मार्कण्डेयजी कहते हैं—_ कौरवश
 This my son, O holy one, known by the name of Kuvalaswa is endued with steadiness and activity. In prowess also he is unequalled on earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ब्रह्मन्! निन्न आगमनवु व्यर्थवागुवुदिल्ल. भगवन्! नन्न पुत्र कुवलाश्वनॆंदु प्रसिद्ध.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तेऽभिगमनं ब्रह्मन् मोघमेतद् भविष्यति।  
@@ -96,6 +111,13 @@ This my son, O holy one, known by the name of Kuvalaswa is endued with steadines
 <details><summary>Ganguli</summary>
 
 Without doubt he will accomplish all this that is agreeable to thee, aided by all his brave sons endued with arms like unto iron maces. Give me leave to retire, O Brahmana, for I have now given up my weapons.' Thus addressed by the king, that Muni of immeasurable energy replied unto him, saying, 'So be it."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु धृतिवंत, क्षिप्रकारि मत्तु वीर्यदल्लि भूमियल्लिये अप्रतिम. इवनु निन्न सर्व प्रिय कार्यगळन्नु माडुत्तानॆ. संशयविल्ल.
+
+अवनु ऎल्ल शूर परिघबाहु मक्कळिंद सुत्तुवरॆदिद्दानॆ. नन्नन्नु बिट्टुबिडु ब्रह्मन्! नानु नन्न शस्त्रगळन्नु विसर्जिसिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -135,6 +157,11 @@ And the royal sage Vrihadaswa then, having commended his son to obey the behest 
 "Yudhishthira said, 'O holy one, O thou possessed of the wealth of asceticism, who was this Daitya of great energy?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆयॆ आगलॆंदु अमिततेजस्वि मुनियु हेळिदनु. आग तन्न तनयनन्नु महात्म उत्तंकनिगॆ ऒप्पिसि कार्यवन्नु नडॆसिकॊडु ऎंदु आदेशवन्नित्तु राजर्षियु उत्तम वनक्कॆ तॆरळिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथास्त्विति च तेनोक्तो मुनिनामिततेजसा।  
@@ -167,6 +194,11 @@ And the royal sage Vrihadaswa then, having commended his son to obey the behest 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युदिष्ठिरनु हेळिदनु: “भगवन्! तपोधन! ई महावीर्य दैत्यनु यारु? यार मगनिवनु? इदन्नु तिळियलु बयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क एष भगवन् दैत्यो महावीर्यस्तपोधन ॥ ६ ॥  
@@ -198,6 +230,11 @@ _युधिष्ठिरने पूछा—_ तपोधन! भगव�
 <details><summary>Ganguli</summary>
 
 Whose son and whose grandson was he? I desire to know all this; O thou possessed of the wealth of asceticism I never heard of this mighty Daitya before. I desire to know all this truly, O holy one, and with all particulars in detail, O thou of great wisdom and ascetic wealth!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तपोधन! महाप्राज्ञ! ई महाबलि दैत्यन कुरितु नानु केळिल्ल. भगवन्! इवन कुरितु यथावत्तागि ऎल्लवन्नू विस्तारदल्लि तिळियलु बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -237,6 +274,11 @@ Whose son and whose grandson was he? I desire to know all this; O thou possessed
 <details><summary>Ganguli</summary>
 
 "Markandeya said, 'O monarch, know everything as it happened, O ruler of men, as I narrate the particulars truly, O thou of great wisdom!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “राजन्! नराधिप! नडॆदंतॆ ऎल्लवन्नू केळु. भरतर्षभ! घोरवाद सागरवॊंदे इद्दाग, स्थावरजंगम सर्व भूतगळु नष्टवागिद्दाग, सर्वभूतगळ प्रभव, शाश्वत, पुरुष, अव्यय, भगवान् विष्णुवु ई नीरिन हासिगॆय मेलॆ एकांगियागि, अमित तेजस्वि नाग शेषन सुरळियल्लि मलगिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -323,6 +365,11 @@ He who is the Source and Creator of the Universe, viz., the Eternal and unfading
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोककर्त, महाभाग, भगवान, अच्युत हरियु नागन महासुरुळियल्लि ई महियन्नु सुत्तुवरॆदु मलगिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोककर्ता महाभाग भगवानच्युतो हरिः।  
@@ -357,6 +404,11 @@ He who is the Source and Creator of the Universe, viz., the Eternal and unfading
 <details><summary>Ganguli</summary>
 
 And from that lotus possessed of effulgence like unto the Sun's, sprang the Grandsire Brahma, that lord of the worlds who is the four Vedas, who hath four forms and four faces, who is invincible in consequence of his own energy and who is endued with mighty strength and great prowess and as the Lord Hari of wondrous frame, possessed of great lustre and decked with a crown and the Kaustubha gem and attired in purple silk, lay stretched for many a yojana on that excellent bed furnished by the hood of the snake itself extending far and wide, blazing, O king, in his beauty and the lustre of his own body like a thousand Suns concentrated in one mass.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवनु मलगिरलु अवन हॊक्कळिनिंद सूर्यसमप्रभॆय पद्मवु अरळितु. सूर्य-चंद्रर प्रभॆयुळ्ळ आ पद्मदल्लि साक्षात् लोकगुरु पितामह ब्रह्मनु - चतुर्वेद,  चतुर्मूर्ति, चतुर्मुख, स्वप्रभावदिंद दुराधर्ष महाबलपराक्रमियु - उत्पन्ननादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -417,6 +469,11 @@ He was beheld some time after by two Danavas of great prowess named Madhu and Ka
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदे कालदल्लि वीर्यवंतराद मधु-कैटभरु जनिसिदरु. मधु-कैटभरु बहुयोजन विस्तीर्णद बहु योजन अगलद दिव्यवाद नागभोगद शयनदल्लि मलगिद्द महाद्युति, किरीट-कौस्तुभगळन्नु धरिसिद्द, पीतकौशेयवन्नु उट्टिद्द, सहस्रसूर्यप्रतिमनाद, अद्भुतवागि तोरुत्तिद्द हरि प्रभुवन्नु नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शयानं शयने दिव्ये नागभोगे महाद्युतिम् ॥ १७ ॥  
@@ -475,6 +532,13 @@ I am gratified with you!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पद्मदल्लि पद्मनिभेक्षण पितामहनन्नु नोडि मधु-कैटभरिगॆ महा विस्मयवुंटायितु.
+
+अवरिब्बरू आग अमितौजस ब्रह्मनन्नु पीडिसतॊडगिदरु. आ महायशरिंद बहळष्टु पीडितनाद ब्रह्मनु पद्मद तॊट्टन्नु अलुगाडिसलु, अदरिंद केशवनु ऎच्चॆत्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विस्मयः सुमहानासीन्मधुकैटभयोस्तथा ।  
@@ -504,6 +568,11 @@ I am gratified with you!
 Therefore, I will grant you excellent boons!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग गोविंदनु वीर्यवत्तरराद ईर्वरु दानवरन्नु नोडिदनु. नोडि अवरिगॆ देवनु हेळिदनु: “नीविब्बरु महाबलरिगॆ स्वागत! श्रेष्ठवाद वरवन्नु नीडुत्तेनॆ. निम्ममेलॆ ननगॆ प्रीतियुंटागिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा तावब्रवीद् देवः स्वागतं वां महाबलौ।  
@@ -527,6 +596,11 @@ Therefore, I will grant you excellent boons!'
 <details><summary>Ganguli</summary>
 
 And thereupon both those proud and mighty Danavas, O king, laughingly replied unto Hrishikesa, saying, 'Ask boons of us, O Divine one!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! आ महावीर्य महासुररु हृषीकेशन मेले नगतॊडगिदरु. ऒट्टिगे मधुसूदननिगॆ उत्तरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -554,6 +628,11 @@ And thereupon both those proud and mighty Danavas, O king, laughingly replied un
 O thou that art the Supreme Deity, we are disposed to grant thee a boon. Indeed, we will grant thee a boon!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“देव! सुरोत्तम! नीने नम्मल्लि वरवन्नु केळु! नावे निनगॆ निजयागियू वरवन्नु नीडुत्तेवॆ. विचारिसदे केळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आवां वरय देव त्वं वरदौ स्वः सुरोत्तम।  
@@ -578,6 +657,11 @@ O thou that art the Supreme Deity, we are disposed to grant thee a boon. Indeed,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भगवंतनु हेळिदनु: “वीररे! निम्म वरवन्नु स्वीकरिसुत्तेनॆ. नानु बयसुव वरवॊंदिदॆ. नीविब्बरू वीर्य संपन्नरु. निम्म समनाद पुरुषनु इल्लवे इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -611,6 +695,11 @@ _श्रीभगवान् बोले—_ वीरो! मैं तु�
 Therefore, ask thou of us anything that cometh to thy mind.' Thus addressed by them the holy one spoke, 'Ye brave ones, I will accept a boon from you. There is a boon that I desire. Both of you are possessed of mighty energy. There is no male person like unto any of you. O ye of unbaffled prowess, submit ye to be slain by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यपराक्रमिगळाद नीविब्बरू नन्न कैगळिंद वधिसल्पडिरि. लोकक्कॆ हितवन्नुंटुमाडलु बयसि नानु इदन्नु इच्छिसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वध्यत्वमुपगच्छेतां मम सत्यपराक्रमौ ।  
@@ -639,6 +728,11 @@ Therefore, ask thou of us anything that cometh to thy mind.' Thus addressed by t
 <details><summary>Ganguli</summary>
 
 Even that is what I desire to accomplish for the good of the world.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मधु-कैटभरु हेळिदरु: “विनोदक्कागियादरू नावु इदूवरॆगॆ सुळ्ळन्नु हेळलिल्ल. अन्यथा एनु? पुरुषोत्तम! नाविब्बरू सत्य मत्तु धर्मगळल्लि निरतरागिद्देवॆंदु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -672,6 +766,11 @@ _मधु और कैटभने कहा—_ पुरुषोत्त�
 Hearing these words of the Deity, both Madhu and Kaitabha said, 'We have never before spoken an untruth; no, not even in jest; what shall we say of other occasions! O thou foremost of male Beings, know that we have ever been firm in truth and morality. In strength, in forms, in beauty, in virtue, in asceticism, in charity, in behaviour, in goodness, in self control, there is no one equal unto either of us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलदल्लि, रूपदल्लि, वीर्यदल्लि, शमदल्लि, धर्मदल्लि, तपस्सिनल्लि, शील, सत्व, दमगळल्लि नम्मीर्वर समरिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बले रूपे च शौर्ये च न शमे च समोऽस्ति नौ।  
@@ -703,6 +802,11 @@ Hearing these words of the Deity, both Madhu and Kaitabha said, 'We have never b
 A great danger, O Kesava, hath approached us. Accomplish thou, therefore, what thou hast said. No one can prevail over Time. But, O Lord, there is one thing that we desire to be done by thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशव! ऒंदु महा उपप्लववु नमगॆ बंदॊदगिदॆ. आदरॆ नीनु हेळिदंतॆ माडु. कालवन्नु अतिक्रमिसलु साध्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपप्लवो महानस्मानुपावर्तत केशव ।  
@@ -722,6 +826,11 @@ A great danger, O Kesava, hath approached us. Accomplish thou, therefore, what t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ देव! विभो! निन्निंद ऒंदु आगबेकॆंदु बयसुत्तेवॆ. सुरवरोत्तम! आकाशवु अनावृतवादल्लि नम्मन्नु वधिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -747,6 +856,11 @@ A great danger, O Kesava, hath approached us. Accomplish thou, therefore, what t
 <details><summary>Ganguli</summary>
 
 O thou best and foremost of all Deities, thou must slay us at a spot that is absolutely uncovered. And, O thou of excellent eyes, we also desire to become thy sons. This is the boon that we desire, know then, O chief of the gods! Let not that O Deity, be false which thou hadst at first promised to us.' The Holy One then replied unto them saying, 'Yes, I will do as ye desire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुलोचन! निन्न पुत्ररागलु बयसुत्तेवॆ. देव! सुरसत्तम! इदे नम्म वरवॆंदु तिळि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -785,6 +899,11 @@ O thou best and foremost of all Deities, thou must slay us at a spot that is abs
 Everything will be as ye wish!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवंतनु हेळिदनु: “अवश्यवागि नानु अदन्नु माडुत्तेनॆ. ऎल्लवू हागॆये आगुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाढमेवं करिष्यामि सर्वमेतद् भविष्यति ॥ ३३ ॥
@@ -819,6 +938,13 @@ _श्रीभगवान् बोले—_ बहुत अच्छा, �
 "Markandeya continued, 'Then Govinda began to reflect but uncovered space found he none and when he could not discover any spot that was uncovered on earth or in the sky, that foremost Deity then beheld his thighs to be absolutely uncovered. And there, O king, the illustrious Deity cut off the heads of Madhu and Kaitabha with his keenedged discus!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “आग मधुसूदन गोविंदनु अनावृतवाद अवकाशवन्नु भूमियल्लागली  दिवियल्लागले काणदे चिंतिसिदनु.
+
+राजन्! आग अनावृतवागिद्द तन्न तॊडॆगळन्ने नोडि, देववर मधुसूदननु महायश मधु-कैटभर शिरगळन्नु हरितवाद चक्रदिंद कत्तरिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विचिन्त्याथ गोविन्दो नापश्यद् यदनावृतम्।  
@@ -831,6 +957,11 @@ _श्रीभगवान् बोले—_ बहुत अच्छा, �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भगवान् विष्णुने बहुत सोचनेपर जब कहीं खुला आकाश न देखा और स्वर्ग अथवा पृथ्वीपर भी जब उन्हें कोई खुली जगह न दिखायी दी, तब महायशस्वी देवेश्वर मधुसूदनने अपनी दोनों जाँघोंको अनावृत (वस्त्ररहित) देखकर मधु और कैटभके मस्तकोंको उन्हींपर रखकर तीखी धारवाले चक्रसे काट डाला॥३४-३५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि मार्कंडेयसमस्यापर्वदल्लि धुंधुमारोपाख्यानदल्लि नूरातॊंभत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

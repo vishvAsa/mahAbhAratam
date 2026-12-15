@@ -14,6 +14,11 @@ title_full = "022 क्षत्रियधर्मकी प्रशंस�
 
 क्षत्रियधर्मकी प्रशंसा करते हुए अर्जुनका पुनः राजा युधिष्ठिरको समझाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननु क्षत्रिय धर्मवन्नु प्रशंसिसुत्ता पुनः युधिष्ठिरनिगॆ तिळिय हेळुवुदु (1-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "022 क्षत्रियधर्मकी प्रशंस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई मध्यदल्लि अर्जुननु खिन्नमनस्कनागिद हिरियण्ण राजनिगॆ पुनः ई मातन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -54,6 +64,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“धर्मज्ञ! नरश्रेष्ठ! क्षत्रधर्मदिंद ई अनुत्तम राज्यवन्नु पडॆदू मत्तु शत्रुगळन्नु गॆद्दू कूड नीनु एकॆ हीगॆ तुंबा परितपिसुत्तिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रधर्मेण धर्मज्ञ प्राप्य राज्यं सुदुर्लभम्।  
@@ -77,6 +92,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "After this, Arjuna once more addressed his eldest brother of unfading glory, viz., king Yudhishthira of cheerless heart, and said these words: 'O thou that art conversant with every kind of duty, having by the practice of Kshatriya duties obtained sovereignty that is so very difficult of acquisition, and having conquered all thy foes, why dost thou burn in grief? O king, as regards Kshatriyas, death in battle is regarded more meritorious for them than the performance of diverse sacrifices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! क्षत्रिय धर्मवेनु ऎन्नुवुदन्नु नॆनपिसिको! अनेक यज्ञगळन्नु माडुवुदक्किंतलू क्षत्रियरिगॆ संग्रामदल्लि निधनवे विशिष्ठवादुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -104,6 +124,11 @@ Vaisampayana said, "After this, Arjuna once more addressed his eldest brother of
 It is so declared in the ordinance that lays down the duties of Kshatriyas. Penances and Renunciation are the duties of Brahmanas. Even this is the ordinance (affecting the two orders) about the next world. Indeed, O puissant one, death in battle is laid down for Kshatriyas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरिगॆ तपस्सु मत्तु त्याग इवे मरणानंतर पुण्यलोकगळन्नु नीडुव धर्मविधियॆंदु हेळिद्दारॆ. प्रभो! क्षत्रियरिगॆ संग्रामदल्लि निधनवु विहितवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणानां तपस्त्यागः प्रेत्य धर्मविधिः स्मृतः।  
@@ -128,6 +153,11 @@ It is so declared in the ordinance that lays down the duties of Kshatriyas. Pena
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! नित्यवू शस्त्रधारणॆमाडबेकाद, युद्धदल्लि समयवॊदगिदाग शस्त्रगळिंद वधॆयन्नू माडबेकाद क्षत्रधर्मवन्नु महारौद्रवादुदु ऎंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -155,6 +185,11 @@ It is so declared in the ordinance that lays down the duties of Kshatriyas. Pena
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ब्राह्मणनिगॆ कूड क्षत्रधर्मानुसारवागि जीविसुवुदु प्रशस्तवादुदे. एकॆंदरॆ लोकदल्लि ब्राह्मणरिंदले क्षत्रियरु जनिसिद्दुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणस्यापि चेद् राजन् क्षत्रधर्मेण वर्ततः।  
@@ -178,6 +213,11 @@ It is so declared in the ordinance that lays down the duties of Kshatriyas. Pena
 <details><summary>Ganguli</summary>
 
 The duties of Kshatriyas are exceedingly fierce and are always connected with the use of weapons, and it has been laid down, O chief of the Bharatas, that they should, when the time comes, perish by weapons on the field of battle. The life of even a Brahmana, O king, that lives in the observance of Kshatriya duties, is not censurable, for Kshatriyas also have sprung from Brahmana. Neither Renunciation, nor Sacrifice, nor Penances, nor dependence on the wealth of others, O ruler of men, has been ordained for Kshatriyas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुजेश्वर! क्षत्रियनिगॆ त्याग, नंतर याचनॆ मत्तु तपस्सुगळु हागु इतरर स्वत्तिनिंद जीवन निर्वहणॆ इवु विहितवागिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -208,6 +248,11 @@ The duties of Kshatriyas are exceedingly fierce and are always connected with th
 <details><summary>Ganguli</summary>
 
 Thou art acquainted with all duties, and thou art of righteous soul, O bull of Bharata's race!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! राजा! सर्वात्मनागिरुव नीनु सर्वधर्मगळन्नू तिळिदिरुवॆ. लोकदल्लि नीनु श्रेष्ठवादवुगळन्नु मत्तु श्रेष्ठवल्लदवुगळन्नु चॆन्नागि तिळिदुकॊंडिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -241,6 +286,11 @@ Thou art acquainted with all duties, and thou art of righteous soul, O bull of B
 Thou art a wise king, skilled in all acts. Thou canst distinguish what is right in this world from what is wrong.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संतापदिंद हुट्टिरुव शोकवन्नु त्यजिसि माडबेकाद कर्मगळ कवचवन्नु तॊडु! क्षत्रियन हृदयवु विशेषवागि वज्रदंतॆ कठिणवादुदॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्यक्त्वा संतापजं शोकं दंशितो भव कर्मणि।  
@@ -271,6 +321,11 @@ Thou art a wise king, skilled in all acts. Thou canst distinguish what is right 
 Casting off this cheerlessness by repentance, address thyself with a strong will to action.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्येंद्र! क्षत्रधर्मदिंद शत्रुगळन्नु गॆद्दु, कंटकगळिल्लद राज्यवन्नु पडॆदु विजितात्मनागि यज्ञदानपरनागिरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जित्वारीन् क्षत्रधर्मेण प्राप्य राज्यमकण्टकम्।  
@@ -294,6 +349,11 @@ Casting off this cheerlessness by repentance, address thyself with a strong will
 <details><summary>Ganguli</summary>
 
 The heart of a Kshatriya especially is hard as thunder. Having by the exercise of Kshatriya duties vanquished thy foes and acquired empire without a thorn in its side, conquer thy soul, O ruler of men, and be engaged in the performance of sacrifices and the practice of charity. Indra himself, though a Brahmana, became a Kshatriya in his acts, and battled with his sinful kinsfolk for eight hundred and ten times.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण पुत्रनागिद्द इंद्रनु तन्न कर्मगळिंद क्षत्रियनादनु. पापवृत्तिगळल्लि तॊडगिद्द ऎंटुनूराहत्तु ज्ञातिबांधवरन्नु संहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -326,6 +386,11 @@ The heart of a Kshatriya especially is hard as thunder. Having by the exercise o
 Those acts of his, O monarch, are adorable and worthy of praise. Through them he obtained, as we have heard, the chiefship of the gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अवन आ कर्मवन्नु गौरविसुत्तारॆ मत्तु प्रशंसिसुत्तारॆ. अदरिंदले अवनिगॆ देवतॆगळ इंद्रत्ववु दॊरकितॆंदु नावु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्चास्य कर्म पूज्यं च प्रशस्यं च विशाम्पते।  
@@ -356,6 +421,11 @@ Those acts of his, O monarch, are adorable and worthy of praise. Through them he
 Do thou, therefore, O monarch, perform sacrifices with profuse presents even as Indra did, O ruler of men, and thereby free thyself from thy fever.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्येंद्र! महाराज! नीनू कूड इंद्रनंतॆ बहुदक्षिणॆगळिंद युक्तवाद यज्ञगळन्नु माडि बहुकाल निश्चिंतनागिरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वं यज्ञैर्महाराज यजस्व बहुदक्षिणैः।  
@@ -379,6 +449,11 @@ Do thou, therefore, O monarch, perform sacrifices with profuse presents even as 
 <details><summary>Ganguli</summary>
 
 Do not, O bull among Kshatriyas, grieve thus for what is past. They that have been slain have attained to the highest end, sanctified by weapons and agreeably to the ordinances of the Kshatriya religion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियर्षभ! हीगॆ हिंदॆयू नडॆदुहोगिद्दुदरिंद नीनु स्वल्ववू शोकिसबेकागिल्ल. क्षत्रधर्मानुसारवागि शस्त्रगळिंद पवित्रराद अवरु परम गतियन्नु हॊंदिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -406,6 +481,11 @@ Do not, O bull among Kshatriyas, grieve thus for what is past. They that have be
 That which has happened was ordained to happen. Destiny, O tiger among kings, is incapable of being resisted.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! ईग नडॆदुहोदुदु हागॆये आगबेकागित्तु. राजशार्दूल! दैवद नियमवन्नु उल्लंघिसि नडॆयलु यारिंदलू साध्यविल्ल!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवितव्यं तथा तच्च यद् वृत्तं भरतर्षभ।  
@@ -415,6 +495,11 @@ That which has happened was ordained to happen. Destiny, O tiger among kings, is
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘भरतश्रेष्ठ! जो कुछ हुआ है, वह उसी रूपमें होनेवाला था। राजसिंह! दैवके विधानका उल्लंघन नहीं किया जा सकता॥१५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि अर्जुनवाक्य ऎन्नुव इप्पत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "269 पाण्डवोंका आश्रमपर लौट
 
 पाण्डवोंका आश्रमपर लौटना और धात्रेयिकासे द्रौपदीहरणका वृत्तान्त जानकर जयद्रथका पीछा करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बेटॆयाडलु होगिद्द युधिष्ठिरनु अपशकुनगळन्नु कंडु तम्मंदिरॊडनॆ वेगवागि आश्रमक्कॆ मरळिदुदु (1-9). अळुत्तिरुव दात्रायिकॆ बालकियन्नु इंद्रसेननु प्रश्निसि विषयवन्नु तिळिदुकॊंडिदुदु (10-21). वेगदल्लि होगि जयद्रथन मेलॆ पांडवरु आक्रमण माडिद्दुदु (22-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -30,6 +35,11 @@ title_full = "269 पाण्डवोंका आश्रमपर लौट
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भूमियल्लिये श्रेष्ठतम धनुर्धर पार्थरु ऎल्ल दिक्कुगळल्लियू प्रत्येकवागि होगि, जिंकॆ, हंदि मत्तु काडॆम्मॆगळन्नु कॊंदु ऒट्टिगॆ सेरिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -65,6 +75,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Vaisampayana said, "Meanwhile those foremost of bowmen on the face of the earth, having wandered separately and ranged in all directions, and having slain plenty of deer and buffaloes, at length met together. And observing that great forest, which was crowded with hosts of deer and wild beasts, resounding with the shrill cries of birds, and hearing the shrieks and yells of the denizens of the wilderness. Yudhishthira said unto his brothers. 'These birds and wild beasts, flying towards that direction which is illuminated by the sun, are uttering dissonant cries and displaying an intense excitement.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग मृगव्यालगणगळिंद तुंबिद्द, पक्षिगळ नाददिंद गुंजिसुत्तिद्द आ महावनदल्लि संचरिसुत्तिद्द जिंकॆगळ कूगन्नु केळि युधिष्ठिरनु तम्मंदिरिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मृगव्यालगणानुकीर्णं  
@@ -93,6 +108,11 @@ Vaisampayana said, "Meanwhile those foremost of bowmen on the face of the earth,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“सूर्यनु बॆळगुत्तिरुव दिक्कन्नु ऎदुरिसि जिंकॆ मत्तु पक्षिगळु क्रूरवागि कूगुत्ता, उग्रवाद वेदनॆयल्लिरुवंतॆ, शत्रुगळ महा आक्रमणवन्नु सूचिसि ओडुत्तिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +152,11 @@ Vaisampayana said, "Meanwhile those foremost of bowmen on the face of the earth,
 <details><summary>Ganguli</summary>
 
 All this only shows that this mighty forest hath been invaded by hostile intruders. Without a moment's delay let us give up the chase. We have no more need of game. My heart aches and seems to burn! The soul in my body, over-powering the intellect, seems ready to fly out.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शीघ्रवागि हिंदिरुगोण! जिंकॆगळन्नु बिट्टुबिडोण. नन्न मनस्सु कूड उरियुत्तिरुव बॆंकियंतॆ सुडुत्तिदॆ. शरीरदल्लिरुव प्राणपतियु भुगिलॆद्दु नन्न बुद्धियन्नु अदरिंद सुडुत्तिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -174,6 +199,11 @@ All this only shows that this mighty forest hath been invaded by hostile intrude
 As a lake rid by Garuda of the mighty snake that dwells in it, as a pot drained of its contents by thirsty men, as a kingdom reft of king and prosperity, even so doth the forest of Kamyaka seem to me.' Thus addressed, those heroic warriors drove towards their abode, on great cars of handsome make and drawn by steeds of the Saindharva breed exceedingly fleet and possessed of the speed of the hurricane.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गरुडनिंद हावुगळन्नु अपहरिसल्पट्ट सरोवरदंतॆ, राजनन्नू लक्ष्मियन्नू कळॆदुकॊंड राष्ट्रदंतॆ, अथवा कुडुकरिंद खालियाद मद्यद कॊडदंतॆ, ननगॆ काम्यकवु तोरुत्तिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरः सुपर्णेन हृतोरगं यथा  
@@ -201,6 +231,11 @@ As a lake rid by Garuda of the mighty snake that dwells in it, as a pot drained 
 <details><summary>Ganguli</summary>
 
 And on their way back, they beheld a jackal yelling hideously on the wayside towards their left.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु सैंधवदेशद वेगयुक्त कुदुरॆगळन्नु कट्टिद रथगळन्नेरि गाळि अथवा प्रवाहद वेगदल्लि आ वीररु आश्रमक्कॆ मरळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -237,6 +272,11 @@ And on their way back, they beheld a jackal yelling hideously on the wayside tow
 And king Yudhishthira, regarding it attentively, said unto Bhima and Dhananjaya, 'This jackal that belongs to a very inferior species of animals, speaking to our left, speaketh a language which plainly indicates that the sinful Kurus, disregarding us, have commenced to oppress us by resorting to violence.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु बरुत्तिद्दंतॆ कीळु ध्वनियल्लि कूगुत्ता ऒंदु नरियु अवर ऎडगडॆयिंद हादु होयितु. राजनु अदर कूगन्नु गुरुतिसि भीम मत्तु धनंजयरिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तु गोमायुरनल्पघोषो  
@@ -266,6 +306,11 @@ And king Yudhishthira, regarding it attentively, said unto Bhima and Dhananjaya,
 After the sons of Pandu had given up the chase and said these words, they entered the grove which contained their hermitage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“इल्लि नम्म ऎडभागदल्लि काणिसिकॊंड ई कीळु योनिय प्राणिय कूगन्नु केळिदरॆ, पापि कुरुगळु नम्मन्नु अपमानिसि घोर आक्रमणवन्नु नडॆसिद्दारॆ ऎन्नुवुदु तुंबा तिळियागिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा वदत्येष विहीनयोनिः  
@@ -293,6 +338,11 @@ After the sons of Pandu had given up the chase and said these words, they entere
 <details><summary>Ganguli</summary>
 
 And there they found their beloved one's maid, the girl Dhatreyika, sobbing and weeping.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि बेटॆयाडत्तिद्द आ महावनवन्नु दाटि अवर वनवन्नु प्रवेशिसलु अल्लि अवर प्रियॆ कांतॆय धात्रोयिकॆ, बालकियु अळुत्तिरुवुदन्नु नोडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -329,6 +379,11 @@ And there they found their beloved one's maid, the girl Dhatreyika, sobbing and 
 And Indrasena then quickly alighting from the chariot and advancing with hasty steps towards her, questioned her, O king, in great distress of mind, saying, 'What makes thee weep thus, lying on the ground, and why is thy face so woe-begone and colourless?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरेंद्र! आग इंद्रसेननु अवसरदल्लि रथदिंद हारि अवळ बळि ओडिबंदु, हागॆ आर्तळागि रोदिसुत्तिरुव धात्रोयिकॆगॆ ई मातुगळन्नु आडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामिन्द्रसेनस्त्वरितोऽभिसृत्य  
@@ -363,6 +418,11 @@ And Indrasena then quickly alighting from the chariot and advancing with hasty s
 I hope no cruel wretches have done any harm to the princess Draupadi possessed of incomparable beauty and large eyes and who is the second self of every one of those bulls of the Kuru race? So anxious hath been Dharma's son that if the princess hath entered the bowels of the earth or hath soared to heaven or dived into the bottom of the ocean, he and his brothers will go thither in pursuit of her. Who could that fool be that would carry away that priceless jewel belonging to the mighty and ever-victorious sons of Pandu, those grinders of foes, and which is dear unto them as their own lives?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नॆलद मेलॆ बिद्दु एकॆ नीनु रोदिसुत्तिरुवॆ? निन्न मुखवु एकॆ हीगॆ बाडि विवर्णवागिदॆ? पापि, क्रूरकर्मिगळु अनिंद्यरूपिणि, सुविशाल नेत्रॆ, कुरुपुंगवर शरीरवन्नु होलुव राजपुत्रि द्रौपदिगॆ बलात्कार माडिल्ल ताने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं रोदिषि त्वं पतिता धरण्यां  
@@ -388,6 +448,11 @@ I hope no cruel wretches have done any harm to the princess Draupadi possessed o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ देवियु भूमियन्नु हॊक्किद्दरू, आकाशक्कॆ हारिद्दरू, समुद्रक्कॆ धुमुकिद्दरू पार्थरु अवळ सुळिवन्नु हिडिदु होगुत्तारॆ. धर्मराजनु अष्टु संतापपडुत्तिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +489,11 @@ I hope no cruel wretches have done any harm to the princess Draupadi possessed o
 <details><summary>Ganguli</summary>
 
 I don't know who the person could be that would think of carrying away that princess who hath such powerful protectors and who is even like a walking embodiment of the hearts of the sons of Pandu?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याव महामूढनु ई रीति अरिमर्दनर, क्लेशवन्नु सहिसुववर, अपराजितर, प्राणक्कू अधिकळागिरुव, अवर अनुत्तम रत्नदंतिरुववळन्नु अपहरिसलु बयसिद्दानॆ? अवळिगॆ नाथरिद्दारॆ ऎंदु अवनिगॆ तिळिदिल्लवे? अवळु हॊरगॆ नडॆयुत्तिरुव पांडवर हृदय!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -491,6 +561,11 @@ I don't know who the person could be that would think of carrying away that prin
 Piercing whose breasts will terrible shafts stick to the ground to-day?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु यार देहवु इवर हरित बाणगळिंद चुच्चल्पट्टु भूमिगॆ अंटुवुदिदॆ? भीरु! अवळ कुरितु शोकिसबेड. इंदे कृष्णॆयन्नु हिंदॆ तरलागुत्तदॆ. पार्थरु तम्म वैरिगळन्नु संपूर्णवागि कॊंदु याज्ञसेनियन्नु पडॆदु तरुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा त्वं शुचस्तां प्रति भीरु विद्धि  
@@ -526,6 +601,11 @@ Piercing whose breasts will terrible shafts stick to the ground to-day?
 <details><summary>Ganguli</summary>
 
 Do not weep for her, O timid girl, for know thou that Krishna will come back this very day, and the sons of Pritha, having slain their foes, will again be united with Yagnaseni!' Thus addressed by him, Dhatreyika, wiping her beautiful face, replied unto Indrasena the charioteer, saying, 'Disregarding the five Indra-like sons of Pandu, Jayadratha hath carried away Krishna by force.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग धात्रोयिकॆयु तन्न सुंदर मुखवन्नु ऒरॆसिकॊंडु सारथि इंद्रसेननिगॆ हेळिदळु: “जयद्रथनु ऐवरु इंद्ररंतिरुववरन्नु कडॆगाणिसि अवर कृष्णॆयन्नु अपहरिसिकॊंडु होद.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -565,6 +645,13 @@ Do not weep for her, O timid girl, for know thou that Krishna will come back thi
 <details><summary>Ganguli</summary>
 
 The track pursued by him hath not yet disappeared, for the broken branches of trees have not yet faded.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर मार्गद गुरुतु इन्नू हॊसदागिदॆ. मरगळु तुंडागिद्दुदु मासिहोगिल्ल. शीघ्रवागि तिरुगि होगि. राजपुत्रियु बहु दूर होगिरलिक्किल्ल.
+
+इंद्रकल्परागिरुव नीवॆल्लरू निम्म बॆलॆबाळुव भारी कवचगळॊंदिगॆ सन्नद्धरागिरि. निम्म अत्यंत बॆलॆबाळुव चापगळन्नु मत्तु बाणगळन्नु हिडियिरि. अति शीघ्रवे दारियन्नु हिडियिरि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -608,6 +695,13 @@ The track pursued by him hath not yet disappeared, for the broken branches of tr
 <details><summary>Ganguli</summary>
 
 Therefore, turn your cars and follow her quickly, for the princess cannot have gone far by this time!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कोलु मत्तु बॆदरिकॆयिंद अवळु हुच्चागि, कॆंपाद मुखदिंद बुद्धियन्नु कळॆदुकॊंडु, तुप्पदिंद तुंबिद आहुतिय हुट्टन्नु हेगो हागॆ आ अनर्हन देहवन्नु सुट्टु हाकुव मॊदले होगि!
+
+उरियुत्तिरुव बॆंकियल्लि हविस्सन्नु सुरियुवुदर मॊदले, श्मशानदल्लि मालॆयन्नु हरडुवुदर मॊदले, विप्रजनरु नोडि आश्चर्यपडुत्तिद्दंतॆये नायियु अध्वरद हवन कुंडदल्लिरुव सोमवन्नु नॆक्कुवुदर मॊदले, महारण्यदल्लि बेटॆगॆंदु होदाग नरियु तावरॆय कॊळवन्नु आक्रमणमाडुव मॊदले होगि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -664,6 +758,11 @@ Therefore, turn your cars and follow her quickly, for the princess cannot have g
 Ye warriors possessed of the prowess of Indra, putting on your costly bows of handsome make, and taking up your costly bows and quivers, speed ye in pursuit of her, lest overpowered by threats or violence and losing her sense and the colour of her cheeks, she yields herself up to an undeserving wight, even as one poureth forth, from the sacrificial ladle, the sanctified oblation on a heap of ashes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ निम्म प्रियॆय सुंदर मुख, सुंदर मूगु कण्णुगळु, ई मॊदलु प्रसन्नवागिद्द, चंद्रप्रभॆयन्नु बीरुत्तिद्द शुभ वदनवन्नु यावुदो कॆलसक्कॆ बारदवनु नैवेद्यक्कॆ इट्टिरुव भक्ष्यवन्नु नायियु हेगो हागॆ मुट्टुव मॊदलु ई मार्गद कुरुहुगळन्नु हिडिदु शीघ्रवागि, कालवु क्षिप्रवागि तप्पिहोगुवुदर मॊदलु, होगि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा वः प्रियायाः सुनसं सुलोचनं  
@@ -709,6 +808,11 @@ O, see that the clarified butter is not poured into an unigniting fire of paddy 
 O, take care that the Soma juice of a sacrifice is not licked up by a dog through the carelessness of the officiating priests! O, let not the lily be rudely torn by a jackal roaming for its prey in the impenetrable forest. O, let no inferior wight touch with his lips the bright and beautiful face of your wife, fair as the beams of the moon and adorned with the finest nose and the handsomest eyes, like a dog licking clarified butter kept in the sacrificial pot!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भद्रे! सुम्मनागु मत्तु नालिगॆयन्नु हिडितदल्लिट्टुको! नम्मॆदुरु क्रूरवागि आडबेड! अवरु राजरागिरलि राजपुत्ररागिरलि बलदिंद मत्तु वंचनॆयिंद पडॆयुत्तारॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भद्रे प्रतिक्राम नियच्छ वाचं  
@@ -742,6 +846,11 @@ _युधिष्ठिर बोले—_ भद्रे! हट जाओ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इष्टन्नु हेळि अवरु शीघ्रवागि अवर कुरुहुगळन्ने अनुसरिसि, बेटॆय हुलियंतॆ पुनः पुनः एदुसिरु बिडुत्ता, महाधनुस्सुगळ शिंजिनियन्नु ऎळॆयुत्ता होदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -779,6 +888,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Do ye speed in this track and let not time steal a march on you.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुदुरॆगळ खुरगळिंद मेलॆद्द सैन्यद धूळन्नु प्रवेशिसुत्तिद्दंतॆ पदातिगळ मध्यदल्लि होगुत्तिद्द धौम्यनु भीमसेननिगॆ “आक्रमणमाडु!” ऎंदु कूगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽपश्यंस्तस्य सैन्यस्य रेणु-  
@@ -810,6 +924,11 @@ Yudhishthira said, 'Retire, good woman, and control thy tongue. Speak not this w
 Vaisampayana continued, "With these words, they departed, following the track pointed out to them, and frequently breathing deep sighs like the hissing of snakes, and twanging the strings of their large bows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्ववन्नु कळॆदुकॊंडिद्द राजपुत्ररु “सुखवागिरु!” ऎंदु धौम्यनिगॆ संतविसि हेळि, हसी मांसवन्नु नोडिद गिडुगदंतॆ वेगदिंद आ सेनॆय मेलॆ ऎरगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते सान्त्व्य धौम्यं परिदीनसत्त्वाः  
@@ -837,6 +956,11 @@ Vaisampayana continued, "With these words, they departed, following the track po
 <details><summary>Ganguli</summary>
 
 And then they observed a cloud of dust raised by the hoofs of the steeds belonging to Jayadratha's army. And they also saw Dhaumya in the midst of the ravisher's infantry, exhorting Bhima to quicken his steps. Then those princes (the sons of Pandu) with hearts undepressed, bade him be of good cheer and said unto him, 'Do thou return cheerfully!'--And then they rushed towards that host with great fury, like hawks swooping down on their prey. And possessed of the prowess of Indra, they had been filled with fury at the insult offered to Draupadi. But at sight of Jayadratha and of their beloved wife seated on his car, their fury knew no bounds. And those mighty bowmen, Bhima and Dhananjaya and the twin brothers and the king, called out Jayadratha to stop, upon which the enemy was so bewildered as to lose their knowledge of directions."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महेंद्रन समनाद विक्रमवुळ्ळ अवरु याज्ञसेनिगॆ कॊट्ट अपायदिंद सिट्टागि, जयद्रथनन्नू मत्तु अवन रथदल्लि निंतिद्द प्रियॆयन्नु नोडि क्रोधदिंद उरिदॆद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -874,6 +998,11 @@ And then they observed a cloud of dust raised by the hoofs of the steeds belongi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वृकोदर, धनंजय, यमळरु, राजनू सेरि आ महाधनुर्धररु सिंधुराजनन्नु कूगि गर्जिसिदाग शत्रुगळॆल्लरू मूर्छितरादरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रचुक्रुशुश्चाप्यथ सिन्धुराजं  
@@ -885,6 +1014,11 @@ And then they observed a cloud of dust raised by the hoofs of the steeds belongi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 फिर तो भीमसेन, अर्जुन, नकुल, सहदेव तथा राजा युधिष्ठिर—ये सभी महाधनुर्धर वीर सिन्धुराज जयद्रथको ललकारने लगे। उस समय शत्रुओंके सैनिकोंको इतनी घबराहट हुई कि उन्हें दिशाओंतकका ज्ञान न रहा॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि द्रौपदीहरण पर्वदल्लि पार्थागमनदल्लि इन्नूराऐवत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -20,6 +20,11 @@ title_full = "160 कुन्ती और ब्राह्मणकी ब�
 
 कुन्ती और ब्राह्मणकी बातचीत
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुंतियु तन्न मगनु राक्षसनिगॆ भोजनवन्नु तॆगॆदुकॊंडु होगुत्तानॆ ऎंदु हेळलु, ब्राह्मणनु निराकरिसुवुदु (1-12). तन्न मगनु राक्षसनिंद सुरक्षितवागि हिंदिरुगि बरुत्तानॆ ऎंदु विश्वासदिंद कुंतियु हेळलु ब्राह्मणनु ऒप्पिकॊळ्ळुवुदु (13-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "160 कुन्ती और ब्राह्मणकी ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुंतियु हेळिदळु: “निन्न ई परिस्थितिय कुरितु स्वल्पवू विषादिसबेड. आ राक्षसनिंद बिडुगडॆ हॊंदलु ननगॆ ऒंदु उपायवु तोचुत्तिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,11 @@ _कुन्ती बोली—_ ब्रह्मन्! आपको अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निनगॆ ऒब्बने ऒब्ब मगनिद्दानॆ मत्तु अवनू बालकनिद्दानॆ. हागू ओर्व तपस्विनी कन्यॆयिद्दाळॆ. नीनागली अथवा निन्न पत्नियागली अल्लिगॆ होगुवुदु ननगॆ सरियॆनिसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -87,6 +102,11 @@ _कुन्ती बोली—_ ब्रह्मन्! आपको अ�
 "Kunti said, Grieve not at all, O Brahmana, on account of this danger. I see a way by which to rescue thee from that Rakshasa. Thou hast only one son, who, besides, is of very tender years, also only one daughter, young and helpless, so I do not like that any of these, or thy wife, or even thyself should go unto the Rakshasa. I have five sons, O Brahmana, let one of them go, carrying in thy behalf tribute of that Rakshasa.'
 
 "Hearing this, the Brahmana replied, 'To save my own life I shall never suffer this to be done. I shall never sacrifice, to save myself, the life of a Brahmana or of a guest. Indeed, even those that are of low origin and of sinful practices refuse to do (what thou askest me to do).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण! ननगॆ ऐवरु मक्कळिद्दारॆ. अवरल्लि ऒब्बनु होगुत्तानॆ मत्तु निन्न परवागि आ पापि राक्षसनिगॆ बलियन्नु तॆगॆदुकॊंडु होगुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -118,6 +138,11 @@ _कुन्ती बोली—_ ब्रह्मन्! आपको अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “नन्न जीवनवन्नु हिडिदुकॊंडु ब्राह्मण अतिथियॊब्बनु ननगागि तन्न प्राणवन्नु बिडुवंथह कार्यवन्नु ऎंदू माडुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -156,6 +181,11 @@ _ब्राह्मणने कहा—_ मैं अपने जीव�
 It is said that one should sacrifice one's self and one's offspring for the benefit of a Brahmana. I regard this advice excellent and I like to follow it too. When I have to choose between the death of a Brahmana and that of my own, I would prefer the latter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒब्ब ब्राह्मणनिगागि तन्नन्नागली अथवा तन्न मगनन्नागली त्यजिसुवुदु अधर्मिष्ठरल्लि अथवा अकुलीनरल्लियू नडॆयुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वेतदकुलीनासु नाधर्मिष्ठासु विद्यते।  
@@ -186,6 +216,13 @@ It is said that one should sacrifice one's self and one's offspring for the bene
 <details><summary>Ganguli</summary>
 
 The killing of a Brahmana is the highest sin, and there is no expiation for it. I think a reluctant sacrifice of one's own self is better than the reluctant sacrifice of a Brahmana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ननगॆ यावुदु श्रेयस्सन्नु तंदु कॊडुत्तदॆ ऎन्नुवुदन्नु नाने अर्थमाडिकॊळ्ळबेकु ऎंदु ननगन्निसुत्तदॆ. ब्राह्मणनन्नु कॊल्लुवुदु मत्तु ताने सायुवुदु इवॆरडरल्लि आत्मवधॆये श्रेयस्सु ऎंदु ननगन्निसुत्तिदॆ.
+
+ब्रह्मवधॆयु परम पाप मत्तु अदक्कॆ यावुदे रीतिय निष्कृतियू इल्ल. अबुद्धिपूर्वकवागि माडिदरू आत्मवधॆये ननगॆ श्रेयस्सु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -220,6 +257,11 @@ The killing of a Brahmana is the highest sin, and there is no expiation for it. 
 O blessed lady, in sacrificing myself I do not become guilty of self-destruction. No sin can attach to me when another will take my life. But if I deliberately consent to the death of a Brahmana, it would be a cruel and sinful act, from the consequence of which there is no escape. The learned have said that the abandonment of one who hath come to thy house or sought thy protection, as also the killing of one who seeketh death at thy hands, is both cruel and sinful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुभे! आदरू नानु आत्महत्यॆ माडिकॊळ्ळलु बयसुवुदिल्ल. आदरॆ इन्नॊब्बरु नन्नन्नु वधिसुवुदरिंद ननगॆ आ पाप स्वल्पवू बरुवुदिल्ल ऎंदु तिळिदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वहं वधमाकाङ्क्षे स्वयमेवात्मनः शुभे।  
@@ -245,6 +287,13 @@ O blessed lady, in sacrificing myself I do not become guilty of self-destruction
 <details><summary>Ganguli</summary>
 
 The illustrious among those conversant with practices allowable in seasons of distress, have before now said that one should never perform an act that is cruel and censurable.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ तिळिदू तिळिदू ब्राह्मणन वधॆयल्लि नानु भागवहिसिदरॆ आ हीन क्रूर कृत्यक्कॆ यावुदेरीतिय निष्कृतियू ननगॆ तोचुवुदिल्ल.
+
+मनॆगॆ बंदवनन्नु त्यागमाडुवुदु, अथवा शरणार्थियन्नु हागू बेडुववनन्नु वधिसुवुदु अत्यंत हीन कृत्य ऎंदु ननगन्निसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -275,6 +324,13 @@ The illustrious among those conversant with practices allowable in seasons of di
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎंदू निंदित हीन कृत्यवन्नु माडबारदु ऎंदु हिंदिन महात्मरु मत्तु आपद्धर्मवन्नु अरितवरु तिळिसिद्दारॆ.
+
+पत्निय सहित नाने सायुवुदु ननगॆ श्रेयस्सु. ऎंदू नानु ब्राह्मणन वधॆयन्नु ऒप्पुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +366,13 @@ The illustrious among those conversant with practices allowable in seasons of di
 It is well for me that I should today perish myself with my wife, but I would never sanction the death of a Brahmana.'
 
 "Kunti said, 'I too am firmly of opinion, O Brahmana, that Brahmanas should ever be protected. As regards myself, no son of mine would be less dear to me even if I had a hundred instead of the five I have. But this Rakshasa will not be able to kill my son, for that son of mine is endued with great prowess and energy, and skilled in mantras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुंतियु हेळिदळु: “ब्राह्मण! विप्रर रक्षणॆ माडबेकॆन्नुवुदु नन्न दृढ अभिप्राय. ननगॆ ऒंदु नूरु पुत्ररिद्दरू नानु यारॊब्बनन्नू कडिमॆ प्रीतिसुत्तिरलिल्ल.
+
+आदरॆ राक्षसनु नन्न ई पुत्रनन्नु कॊल्ललु शक्तनिल्ल. नन्न ई वीर तेजस्वि मगनु मंत्रसिद्धियन्नु हॊंदिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -348,6 +411,11 @@ _कुन्ती बोली—_ ब्रह्मन्! मेरा भ�
 He will faithfully deliver to the Rakshasa his food, but will, I know to a certainty, rescue himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न मगनु राक्षसनिगॆ आ भोजनवॆल्लवन्नू तॆगॆदुकॊंडु होगि ऒप्पिसि अवनिंद निश्चितवागियू तन्नन्नु तानु बिडुगडॆ माडिसिकॊळ्ळुत्तानॆ ऎंदु ननगॆ विश्वासविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राक्षसाय च तत् सर्वं प्रापयिष्यति भोजनम्।  
@@ -373,6 +441,11 @@ He will faithfully deliver to the Rakshasa his food, but will, I know to a certa
 I have seen before many mighty Rakshasas of huge bodies engaged in combat with my heroic son and killed too by him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदक्कू मॊदले हलवु बलशालि महाकाय राक्षसरु ई वीरनन्नु ऎदुरिसि अवनिंद वधिसल्पट्टिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समागताश्च वीरेण दृष्टपूर्वाश्च राक्षसाः।  
@@ -392,6 +465,11 @@ I have seen before many mighty Rakshasas of huge bodies engaged in combat with m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण! आदरॆ नीनु इदर कुरितु यारिगू याव कारणक्कू स्वल्पवू तिळिसबारदु. याकॆंदरॆ जनरु कुतूहलदिंद गुट्टन्नु तिळियलु कष्टकॊडबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +512,11 @@ I have seen before many mighty Rakshasas of huge bodies engaged in combat with m
 But, O Brahmana, do not disclose this fact to anybody, for if it be known, persons desirous of obtaining this power, will, from curiosity, always trouble my sons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न मगनु इदन्नु गुरुविन अनुज्ञॆयिल्लदे इन्नॊब्बरिगॆ तिळिसिदरॆ अदु कार्यवन्नु ऎसगदे इरबहुदु ऎंदु तिळिदवरु अभिप्राय पडुत्तारॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरुणा चाननुज्ञातो ग्राहयेद् यत् सुतो मम।  
@@ -464,6 +547,11 @@ But, O Brahmana, do not disclose this fact to anybody, for if it be known, perso
 The wise have said that if my son imparteth any knowledge, without the assent of his preceptor, unto any person, my son himself will no longer be able to profit by that knowledge.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पृथॆयु हीगॆ हेळलु पत्निसमेत आ विप्रनु संतोषगॊंडु आ अमृतोपम मातुगळन्नु आदरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु पृथया स विप्रो भार्यया सह।  
@@ -489,6 +577,11 @@ The wise have said that if my son imparteth any knowledge, without the assent of
 "Thus addressed by Pritha, the Brahmana with his wife became exceedingly glad and assented to Kunti's speech, which was unto them as nectar. Then Kunti, accompanied by the Brahmana, went unto the son of Vayu (Bhima) and asked him to accomplish (that difficult task). Bhima replied unto them, saying, 'So be it.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कुंति मत्तु विप्र इब्बरू सेरि अनिलात्मजनिगॆ एनेनु माडबेकॆंदु हेळिदरु. अवनु अवरिब्बरिगू “हागॆये आगलि!” ऎंदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कुन्ती च विप्रश्च सहितावनिलात्मजम्।  
@@ -498,6 +591,11 @@ The wise have said that if my son imparteth any knowledge, without the assent of
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर कुन्ती और ब्राह्मणने मिलकर वायु-नन्दन भीमसेनसे कहा—‘तुम यह काम कर दो।’ भीमसेनने उन दोनोंसे ‘तथास्तु’ कहा॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि बकवधपर्वदल्लि नूरानल्वत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

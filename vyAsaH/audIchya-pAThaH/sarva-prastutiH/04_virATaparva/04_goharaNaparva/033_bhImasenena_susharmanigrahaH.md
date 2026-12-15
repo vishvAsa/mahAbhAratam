@@ -14,6 +14,11 @@ title_full = "033 सुशर्माका विराटको पकड़
 
 सुशर्माका विराटको पकड़कर ले जाना, पाण्डवोंके प्रयत्नसे उनका छुटकारा, भीमद्वारा सुशर्माका निग्रह और युधिष्ठिरका अनुग्रह करके उसे छोड़ देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सुशर्मनिंद विराटन सॆरॆ (1-9). पांडवरु विराटनन्नु बिडिसिदुदु (10-33). विराटनु पांडवरन्नु, अवर्यारॆंदु इन्नू तिळियदे, गौरविसिदुदु (34-45). तन्न विजयवार्तॆयन्नु विराटनु पुरक्कॆ कळुहिसिदुदु (46-50).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "033 सुशर्माका विराटको पकड़
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Then, O Bharata, when the world was enveloped in dust and the gloom of night, the warriors of both sides, without breaking the order of battle, desisted for a while.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! लोकवु कत्तलॆयिंदलू धूळिनिंदलू तुंबि होगलु सैन्यव्यूहदल्लिद्द योधरु मुहूर्तकाल हागॆये निंतरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! उ�
 And then, dispelling the darkness the moon arose illumining the night and gladdening the hearts of the Kshatriya warriors. And when everything became visible, the battle once more began.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक चंद्रनु कत्तलॆयन्नु होगलाडिसि, रात्रियन्नु निर्मलगॊळिसि, रणदल्लि क्षत्रियरन्नु संतोषगॊळिसि उदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽन्धकारं प्रणुदन्नुदतिष्ठत चन्द्रमाः ।  
@@ -87,6 +102,11 @@ And then, dispelling the darkness the moon arose illumining the night and gladde
 <details><summary>Ganguli</summary>
 
 And it raged on so furiously that the combatants could not distinguish one another.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बॆळकु बरलु घोररूप युद्धवु मत्तॆ मुंदुवरॆयितु. आग अवरु ऒब्बरन्नॊब्बरु नोडलागुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +134,11 @@ And it raged on so furiously that the combatants could not distinguish one anoth
 And then Trigarta's lord, Susarman with his younger brother, and accompanied by all his cars, rushed towards the king of Matsya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक, त्रिगर्त सुशर्मनु तम्मनॊडनॆ ऎल्ल रथसमूहदॊडनॆ मत्स्यराजनत्त नुग्गिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुशर्मा त्रैगर्तः सह भ्रात्रा यवीयसा।  
@@ -137,6 +162,11 @@ And then Trigarta's lord, Susarman with his younger brother, and accompanied by 
 <details><summary>Ganguli</summary>
 
 And descending from their cars, those bulls among Kshatriyas, the (royal) brothers, mace in hand, rushed furiously towards the cars of the foe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ क्षत्रियश्रेष्ठ गदापाणि सोदररु रथगळिंद धुमुकि कोपाविशदिंद शत्रुविन कुदुरॆगळत्त नुग्गिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -195,6 +225,11 @@ And descending from their cars, those bulls among Kshatriyas, the (royal) brothe
 And the hostile hosts fiercely assailed each other with maces and swords and scimitars, battle-axes and bearded darts with keen edges and points of excellent temper.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंतॆयॆ अवर आ सैन्यगळू कूड क्रोधगॊंडु गदॆगळिंदलू, हदगॊळिसिद, चूपाद मॊनॆ मत्तु हरित अलगुगळन्नुळ्ळ खड्ग, गंडु गॊडलि, भर्जिगळिंदलू परस्परर आक्रमण माडिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव तेषां तु बलानि तानि  
@@ -229,6 +264,13 @@ And the hostile hosts fiercely assailed each other with maces and swords and sci
 <details><summary>Ganguli</summary>
 
 And king Susarman, the lord of the Trigartas having by his energy oppressed and defeated the whole army of the Matsyas, impetuously rushed towards Virata himself endued with great energy. And the two brothers having severally slain Virata's two steeds and his charioteer, as also those soldiers that protected his rear, took him captive alive, when deprived of his car. Then afflicting him sorely, like a lustful man afflicting a defenceless damsel, Susarman placed Virata on his own car, and speedily rushed out of the field. And when the powerful Virata, deprived of his car, was taken captive, the Matsyas, harrassed solely by the Trigartas, began to flee in fear in all directions. And beholding them panic-stricken, Kunti's son, Yudhishthira, addressed that subduer of foes, the mighty-armed Bhima, saying, 'The king of the Matsyas hath been taken by the Trigartas. Do thou, O mighty-armed one, rescue him, so that he may not fall under the power of the enemy. As we have lived happily in Virata's city, having every desire of ours gratified, it behoveth thee, O Bhimasena, to discharge that debt (by liberating the king).'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+त्रिगर्ताधिपधि राज सुशर्मनु तन्न सैन्यदिंद मत्स्यराजन समस्त सैन्यवन्नू अतियागि कलकि गॆद्दु, बलशालि मत्स्य विराटनत्त नुग्गिदनु.
+
+अवरिब्बरू ऎदुराळिय ऎरडु कुदुरॆगळन्नू, कुदुरॆगळ सारथिगळन्नू कॊंदु विरथनाद मत्स्यराजनन्नु जीवंतवागि सॆरॆहिडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -268,6 +310,11 @@ And king Susarman, the lord of the Trigartas having by his energy oppressed and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुशर्मनु अळुत्तिरुव युवतियन्नु ऎळॆदॊय्युवंतॆ अवनन्नु चॆन्नागि थळिसि तन्न रथद मेलेरिसिकॊंडु शीघ्रवागि हॊरटुहोदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुन्मथ्य सुशर्माथ युवतीमिव कामुकः।  
@@ -287,6 +334,11 @@ And king Susarman, the lord of the Trigartas having by his energy oppressed and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बलशालि विराटनु विरथनागि सॆरॆसिक्कलागि मत्स्यरु त्रिगर्तरिंद बहळ बाधितरागि भयगॊंडु चॆल्लापिल्लियादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -319,6 +371,11 @@ And king Susarman, the lord of the Trigartas having by his energy oppressed and 
 Thereat Bhimasena replied, 'I will liberate him, O king, at thy command.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु हागॆ भयग्रस्तरागलु कुंतीपुत्र युधिष्ठिरनु महाबाहु शत्रुनाशक भीमसेननिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषु संत्रस्यमानेषु कुन्तीपुत्रो युधिष्ठिरः।  
@@ -338,6 +395,11 @@ Thereat Bhimasena replied, 'I will liberate him, O king, at thy command.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“मत्स्यराजनु त्रिगर्त सुशर्मन हिडितक्कॆ सिक्किद्दानॆ. महाबाहु! अवनन्नु बिडिसु. अवनु शत्रुगळिगॆ वशनागबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +424,11 @@ Thereat Bhimasena replied, 'I will liberate him, O king, at thy command.
 <details><summary>Ganguli</summary>
 
 Mark the feat I achieve (today) in battling with the foe, relying solely on the might of my arms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विराटनगरदल्लि नावॆल्लरू ऎल्ल बयकॆगळन्नू तीरिसिकॊंडु वासिसिद्देवॆ. भीमसेन! आ नम्म वासद ऋणवन्नु तीरिसुवुदु निन्न कर्तव्य.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -392,6 +459,11 @@ Mark the feat I achieve (today) in battling with the foe, relying solely on the 
 <details><summary>Ganguli</summary>
 
 Do thou, O king, stay aside, along with our brothers and witness my prowess today.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेननु हेळिदनु: “राज! निन्न आज्ञॆयंतॆ अवनन्नु नानु रक्षिसुत्तेनॆ. स्वबाहुबलवन्नु नॆम्मि शत्रुगळॊडनॆ युद्धमाडुव नन्न साहसवन्नु नोडु. राज! सहोदररॊडनॆ ऒंदु कडॆ निंतु नन्न पराक्रमवन्निंदु नोडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -441,6 +513,11 @@ Uprooting this mighty tree of huge trunk looking like a mace, I will rout the en
 [^g4_4_33_1_n1]: The word in the original is Muhurta equal to 48 minutes. Nilakantha points out very ingeniously that the night being the seventh of the dark fortnight, the moon would not rise till after 14 Dandas from the hour of sunset, a Danda being equal to 24 minutes. A Muhurta, therefore implies not 48 minutes exactly, but some time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दॊड्ड कांडवन्नुळ्ळ ई महावृक्षवु गदॆयंतॆ निंतिदॆ. इदन्नु कित्तु प्रयोगिसि वैरिगळन्नु ओडिसिबिडुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुस्कन्धोऽयं महावृक्षो गदारूप इव स्थितः।  
@@ -476,6 +553,11 @@ Uprooting this mighty tree of huge trunk looking like a mace, I will rout the en
 "Vaisampayana continued, 'Beholding Bhima casting his eyes on that tree like a mad elephant, the heroic king Yudhishthira the just spake unto his brother, saying, 'Do not, O Bhima, commit such a rash act. Let the tree stand there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “मदगजदंतॆ मरवन्नु नोडुत्तिद्द आ वीर सोदरनिगॆ धर्मराज युधिष्ठिरनु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं मत्तमिव मातङ्गं वीक्षमाणं वनस्पतिम्।  
@@ -501,6 +583,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 Thou must not achieve such feats in a super-human manner by means of that tree, for if thou dost, the people, O Bharata, will recognise thee and say, This is Bhima. Take thou, therefore, some human weapon such as a bow (and arrows), or a dart, or a sword, or a battle-axe. And taking therefore, O Bhima, some weapon that is human, liberate thou the king without giving anybody the means of knowing thee truly. The twins endued with great strength will defend thy wheels.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भीम! ई साहसवन्नु माडबेड. आ मर अल्लिये इरलि. मरद मूलक अतिमानुष कार्यवन्नु नीनु माडकूडदु. एकॆंदरॆ भारत! इवनु भीमनॆंदु जन निन्नन्नु गुरुतु हिडिदु बिट्टारु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -541,6 +628,13 @@ Thou must not achieve such feats in a super-human manner by means of that tree, 
 Fighting together, O child, liberate the king of the Matsyas!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बेरॆ यावुदादरू मानुष आयुधवन्नु – बिल्लु अथवा शक्त्यायुध अथवा खड्ग, अथवा गंडुगॊडलियन्नु – तॆगॆदुको!
+
+भीम! मानुष आयुधवन्ने तॆगॆदुकॊंडु बेरॆयवरु गमनिसदंतॆ दॊरॆयन्नु बेग बिडिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चापं वा यदि वा शक्तिं निस्त्रिंशं वा परश्वधम्।  
@@ -577,6 +671,11 @@ Fighting together, O child, liberate the king of the Matsyas!'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! महाबल यमळरु निन्न पडॆगळन्नु रक्षिसुवरु. युद्धदल्लि नीवु ऒट्टुगूडि मत्स्यराजनन्नु बिडिसि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -754,6 +853,11 @@ And Bhima then rushed furiously towards Susarman of terrible deeds, and assuring
 And the hostile infantry also began to be slaughtered by the illustrious Bhima, mace in hand. And beholding that terrible onslaught, Susarman, irrepressible in fight, thought within himself, 'My brother seems to have already succumbed in the midst of his mighty host. Is my army going to be annihilated?' And drawing his bow-string to his ear Susarman then turned back and began to shoot keen-edged shafts incessantly. And seeing the Pandavas return to the charge on their car, the Matsya warriors of mighty host, urging on their steeds, shot excellent weapons for grinding the Trigarta soldiers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक अवरॆल्लरू कुदुरॆगळन्नु प्रचोदिसिदरु. कोपदिंद दिव्यास्त्रवन्नु त्रिगर्तर मेलॆ प्रयोगिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आकर्णपूर्णेन तदा धनुषा प्रत्यदृश्यत।  
@@ -788,6 +892,11 @@ And the hostile infantry also began to be slaughtered by the illustrious Bhima, 
 And Virata's son also, exceedingly exasperated began to perform prodigious fears of valour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रथवन्नु हॊरडिसिद पांडवरन्नु नोडि विराटन आ महासैन्यवु बहळ कोपदिंद अत्यद्भुतवागि युद्धमाडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान्‌ निवृत्तरथान्‌ दृष्ट्वा पाण्डवान् सा महाचमूः।  
@@ -811,6 +920,11 @@ And Virata's son also, exceedingly exasperated began to perform prodigious fears
 <details><summary>Ganguli</summary>
 
 And Kunti's son Yudhishthira slew a thousand (of the foe), and Bhima showed the abode of Yama unto seven thousand.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुंतीपुत्र युधिष्ठिरनु अल्लि साविर योधरन्नु कॊंदनु; भीमनु एळुनूरु मंदि योधरिगॆ परलोकवन्नु तोरिसिदनु; नकुलनू बाणगळिंद एळुनूरु मंदियन्नु परलोकक्कॆ कळुहिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -843,6 +957,11 @@ And Kunti's son Yudhishthira slew a thousand (of the foe), and Bhima showed the 
 <details><summary>Ganguli</summary>
 
 And Nakula sent seven hundred (to their last account) by means of his shafts. And powerful Sahadeva also, commanded by Yudhishthira, slew three hundred brave warriors.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरश्रेष्ठ! युधिष्ठिरनिंद आज्ञॆगॊंड पुरुषश्रेष्ठ, प्रतापशाली सहदेवनु तिगर्तर आ महासैन्यवन्नु भेदिसि मुन्नूरु मंदि शूररन्नु कॊंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -908,6 +1027,11 @@ And Nakula sent seven hundred (to their last account) by means of his shafts. An
 And having slain such numbers, that fierce and mighty warrior, Yudhishthira, with weapons upraised, rushed against Susarman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक महारथि राज युधिष्ठिरनु सुशर्मनत्त त्वरॆयिंद नुग्गि, बाणगळिंद अवनन्नु बहुवागि हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरो राजा त्वरमाणो महारथः ॥ ३६ ॥  
@@ -937,6 +1061,11 @@ And having slain such numbers, that fierce and mighty warrior, Yudhishthira, wit
 <details><summary>Ganguli</summary>
 
 And rushing impetuously at Susarman, that foremost of car-warriors, king Yudhishthira, assailed him with vollies of shafts. And Susarman also, in great rage, quickly pierced Yudhishthira with nine arrows, and each of his four steeds with four arrows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुशर्मनू कृद्धनागि त्वरॆयिंद युधिष्ठिरनन्नु ऒंभत्तु बाणगळिंदलू, अवन नाल्कु कुदुरॆगळन्नु नाल्कु बाणगळिंदलू हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -970,6 +1099,13 @@ And rushing impetuously at Susarman, that foremost of car-warriors, king Yudhish
 <details><summary>Ganguli</summary>
 
 Then, O king, Kunti's son Bhima of quick movements, approaching Susarman crushed his steeds. And having slain also those soldiers that protected his rear, he dragged from the car his antagonist's charioteer to the ground.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राज! आग शीघ्रकर्मि कुंतीपुत्र वृकोदरनु सुशर्मन बळिसारि अवन कुदुरॆगळन्नु जज्जि हाकिदनु.
+
+अल्लदे अवन बॆंगालिनवरन्नु महाबाणगळिंद कॊंदु, अनंतर कोपदिंद अवन सारथियन्नु रथद ऒळगिनिंद ऎळॆदु हाकिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1007,6 +1143,11 @@ Then, O king, Kunti's son Bhima of quick movements, approaching Susarman crushed
 And seeing the king of Trigarta's car without a driver, the defender of his car-wheels, the famous and brave Madiraksha speedily came to his aid.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग त्रिगर्तराजनु विरथनादुदन्नु कंडु शूरनू प्रसिद्धनू आद शोणाश्वनॆंब अवन चक्र रक्षकनु भयदिंद रणवन्नु बिट्टोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्ररक्षश्च शूरो वै मदिराक्षोऽतिविश्रुतः ॥ ४० ॥  
@@ -1037,6 +1178,11 @@ And seeing the king of Trigarta's car without a driver, the defender of his car-
 <details><summary>Ganguli</summary>
 
 And thereat, leaping down from Susarman's car, and securing the latter's mace the powerful Virata ran in pursuit of him. And though old, he moved on the field, mace in hand, even like a lusty youth. And beholding Susarman flee Bhima addressed him, saying, 'Desist, O Prince!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बळिक बलशालि विराटनु सुशर्मन रथदिंद धुमुकि, अवन गदॆयन्नु कित्तुकॊंडु अवनन्नु हॊडॆदनु. अवनु वृद्धनागिद्दरू तरुणनंतॆ गदापाणियागि रणरंगदल्लि संचरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1173,6 +1319,11 @@ Thus addressed by Pritha's son, the mighty Susarman, that lord of countless cars
 And desirous of seizing Trigarta's king advancing towards him, the mighty Bhimasena rushed impetuously towards him, even like a lion rushing at a small deer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भयंकरवागि मॆरॆयुत्तिद्द कुंडलधारि भीमनादरो तन्न रथदिंद धुमुकि, सिंहवु जिंकॆमरियन्नु हिडियुवंतॆ त्रिगर्तराजनन्नु हिडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं भीमसेनो धावन्तमभ्यधावत वीर्यवान्।  
@@ -1255,6 +1406,11 @@ And as he lay crying in agony, the mighty-armed Bhima kicked him at the head, an
 And sorely afflicted with that kicking, the king of Trigartas became senseless. And when the king of the Trigartas deprived of his car, had been seized thus, the whole Trigarta army stricken with panic, broke and fled in all directions, and the mighty sons of Pandu, endued with modesty and observant of vows and relying on the might of their own arms, after having vanquished Susarman, and rescued the kine as well as other kinds of wealth and having thus dispelled Virata's anxiety, stood together before that monarch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विरथनाद आ त्रिगर्तर महारथनु हागॆ हिडितक्कॆ सिगलु, भीमनु त्रिगर्तर आ भयग्रस्त सैन्यवन्नॆल्ल भग्नगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् गृहीते विरथे त्रिगर्तानां महारथे।  
@@ -1274,6 +1430,11 @@ And sorely afflicted with that kicking, the king of Trigartas became senseless. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर, महाबलरू, स्वबाहु बलसंपन्नरू, विनयशीलरू, व्रतनिरतरू आद पांडुपुत्ररॆल्लरू सुशर्मनन्नु सोलिसि, गोवुगळॆल्लवन्नू मरळिसि, अवर ऎल्ल धनवन्नू तॆगॆदुकॊंडु, मुख्य युद्ध भूमिय मध्यॆ अंदिनिरुळु सुखवागिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

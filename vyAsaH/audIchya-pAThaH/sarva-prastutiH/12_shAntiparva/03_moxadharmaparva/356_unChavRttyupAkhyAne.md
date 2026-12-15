@@ -14,6 +14,11 @@ title_full = "356 अतिथिके वचनोंसे संतुष्
 
 अतिथिके वचनोंसे संतुष्ट होकर ब्राह्मणका उसके कथनानुसार नागराजके घरकी ओर प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अतिथिय मातिनिंद संतुष्टनागि ब्राह्मणनु नागराजन मनॆगॆ प्रयाणिसिदुदु (1-10).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "356 अतिथिके वचनोंसे संतुष्
 <details><summary>Ganguli</summary>
 
 "The host replied, 'I have heard these words of thine, that are so consoling, with as much gratification as is felt by a person heavily loaded when that load is taken off his head or shoulders.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “इदु ननगॊंदु अतिभारवागित्तु. इंदु नीनु आ महा भारवन्नु हगुरगॊळिसिरुवॆ. नानु केळिद ई मातु इतररन्नू संतैसलु समर्थवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _ब्राह्मणने कहा—_ अतिथिदेव! मु�
 <details><summary>Ganguli</summary>
 
 The gratification that a traveller who has made a long journey on foot feels when he lies down on a bed, that which a person feels when he finds a seat after having stood for a long while for want of room, or that which is felt by a thirsty person when he finds a glass of cool water, or that which is felt by a hungry man when he finds savoury food set before him, or that which a guest feels when a dish of desirable food is placed before him at the proper time, or that which is felt by an old man when after long coveting he gets a son, or that which is experienced by one when meeting with a dear friend or relative about whom one had become exceedingly anxious, resembles that with which I have been filled in consequence of these words uttered by thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु हेळिद ई मातु प्रयाणिसि बळलिदवनिगॆ शयनवु हेगो, निंतु आयासगॊंडिरुववनिगॆ आसनवु हेगो, बायारिदवनिगॆ नीरु हेगो, हसिवॆयिंद बळलिदवनिगॆ भोजनवु हेगो, अतिथिगॆ बयसिद समयक्कॆ सरियागि भोजनवु हेगो, तानु बयसिदुदु कालक्कॆ सरियागि दॊरॆतरॆ हेगो, वृद्धाप्यदल्लि मगनु हेगो, मत्तु मनस्सिनल्लि योचिसुत्तिरुवागले प्रीतिय स्नेहितन दर्शनवु हेगो हागॆ नन्न मनस्सिगॆ आनंदवन्नुंटुमाडिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -115,6 +130,11 @@ The gratification that a traveller who has made a long journey on foot feels whe
 Like a person with upturned gaze I have heard what has fallen from thy lips and am reflecting upon their import.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई प्रज्ञानवचनदिंद ननगॆ नीनु एनु उपदेश माडिद्दीयो अदु कुरुडनादवनिगॆ ज्ञानदृष्टियन्नु कॊट्टंतागिदॆ. साधो! ऒळ्ळॆयदु! नीनु हेळिदंतॆये माडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दत्तचक्षुरिवाकाशे पश्यामि विमृशामि च।  
@@ -140,6 +160,11 @@ Like a person with upturned gaze I have heard what has fallen from thy lips and 
 <details><summary>Ganguli</summary>
 
 With these wise words of thine thou hast truly instructed me! Yes, I shall do what thou hast commanded me to do. Thou mayst go tomorrow at dawn, passing the night happily with me and dispelling thy fatigue by such rest. Behold, the rays of the divine Surya have been partially dimmed and the god of day is proceeding in his downward course!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इगो! भगवान् सूर्यनु पश्चिमाभिमुखनागि मंदरश्मियागिद्दानॆ. ई रात्रि नीनु नन्नॊडनॆये तंगिरु. सुखवागि विश्रांतियन्नु पडॆदु दणिवारिसिकॊंडु प्रभातवागुत्तले प्रयाणमाडु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -178,6 +203,11 @@ With these wise words of thine thou hast truly instructed me! Yes, I shall do wh
 "Bhishma continued, 'Hospitably waited upon by that Brahmana, the learned guest, O slayer of foes, passed that night in the company of his host.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “शत्रुसूदन! आग अवनु अवनिगॆ आतिथ्यवन्नु माडिदनु. अतिथियादरो आ रात्रि द्विजनॊडनॆये उळिदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तेन कृतातिथ्यः सोऽतिथिः शत्रुसूदन।  
@@ -203,6 +233,11 @@ _भीष्मजी कहते हैं—_ शत्रुसूदन! �
 Indeed, both of them passed the night happily, conversing cheerfully with each other on the subject of the duties of the fourth mode of life, viz., Sannyasa (Renunciation). So engrossing was the nature of their conversation that the night passed away as if it were day.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मसंयुक्त मातुगळन्नु आडुतिद्द अवरिब्बरिगू इडी रात्रियु हगलिनंतॆये सुखवागि कळॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्थधर्मसंयुक्तं तयोः कथयतोस्तदा ।  
@@ -226,6 +261,11 @@ Indeed, both of them passed the night happily, conversing cheerfully with each o
 <details><summary>Ganguli</summary>
 
 When morning came, the guest was worshipped with due rites by the Brahmana whose heart had been eagerly set upon the accomplishment of what (according to the discourse of the guest) was regarded by him to be beneficial for himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभातसमयदल्लि तन्न कार्यसाधनॆयन्ने बयसिद ब्राह्मणनु यथाशक्ति अतिथियन्नु पूजिसि कळुहिसिकॊट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -255,6 +295,11 @@ When morning came, the guest was worshipped with due rites by the Brahmana whose
 Having dismissed his guest, the righteous Brahmana, resolved to achieve his purpose, took leave of his kinsmen and relatives, and set out in due time for the abode of that foremost of Nagas, with heart steadily directed towards it.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ धर्मविदु विप्रनु धर्मनिश्चयवन्नु माडि स्वजनरिंद अनुज्ञॆयन्नु पडॆदु उपदेशिसल्पट्टंतॆ, शुभसंकल्पवन्नु सिद्धिमाडिकॊळ्ळबेकॆंब एकैक निश्चयदिंद, भुजगेंद्रनु इरुवल्लिगॆ होदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स विप्रः कृतकर्मनिश्चयः  
@@ -266,6 +311,11 @@ Having dismissed his guest, the righteous Brahmana, resolved to achieve his purp
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तत्पश्चात् वह धर्मात्मा ब्राह्मण अपने अभीष्ट कार्यको पूर्ण करनेका निश्चय करके स्वजनोंकी अनुमति ले अतिथिके बताये अनुसार यथासमय नागराजके घरकी ओर चल दिया। उसने अपने शुभ कार्यको सिद्ध करनेका एक दृढ़ निश्चय कर लिया था॥११॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि उंचवृत्युपाख्यान ऎन्नुव मुन्नूरानल्वत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

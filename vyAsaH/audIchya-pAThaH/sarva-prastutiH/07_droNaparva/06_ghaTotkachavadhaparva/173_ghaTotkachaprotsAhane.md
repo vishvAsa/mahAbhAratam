@@ -14,6 +14,11 @@ title_full = "173 कर्णद्वारा धृष्टद्युम�
 
 कर्णद्वारा धृष्टद्युम्न एवं पांचालोंकी पराजय, युधिष्ठिरकी घबराहट तथा श्रीकृष्ण और अर्जुनका घटोत्कचको प्रोत्साहन देकर कर्णके साथ युद्धके लिये भेजना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कर्ण-धृष्टद्युम्नर युद्ध (1-7). कर्णन पराक्रम; पांडव सेनॆय पलायन (8-19). युधिष्ठिरनु अर्जुनननिगॆ कर्णनन्नु ऎदुरिसलु हेळिदुदु (20-24). कृष्णार्जुनर संवाद (25-36). आग कृष्ण-अर्जुनरु कर्णनॊडनॆ युद्धमाडलु घटोत्कचनन्नु प्रोत्साहिसिदुदु (37-56). घटोत्कचनु ऒप्पिकॊंडु कर्णनन्नु ऎदुरिसिदुदु (57-62).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "173 कर्णद्वारा धृष्टद्युम�
 <details><summary>Ganguli (vv. 1–2)</summary>
 
 "Sanjaya said, 'Beholding his own army routed while being slaughtered by those illustrious heroes, thy son, well-acquainted with words, O monarch, quickly repairing unto Karna and Drona, that foremost of all victors in battle, wrathfully said these words, 'This battle has been set on foot by you two in rage, having seen the ruler of the Sindhus slain by Savyasachin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “आग परवीरह कर्णनु पार्षतनन्नु नोडि अवन ऎदॆगॆ हत्तु मर्मभेदिगळिंद हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मारिष! कूडलॆ धृष्टद्युम्ननु कूड अवनन्नु ऐदु सायकगळिंद हॊडॆदु “निल्लु! निल्लु!” ऎंदु कूगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिविव्याध तं तूर्णं धृष्टद्युम्नोऽपि मारिष।  
@@ -82,6 +97,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 <details><summary>Ganguli (vv. 3–9)</summary>
 
 You are beholding with indifference the slaughter of my army by the forces of the Pandavas, although you two are fully competent to vanquish those forces. If you two now abandon me, you should have, in the beginning, told me of it, 'We two shall vanquish the sons of Pandu in battle.' Even these were the words, ye givers of honours, that ye then said unto me. Hearing these words of yours, I sanctioned these proceedings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बरु महारथरू अन्योन्यरन्नु रणदल्लि शरगळिंद मुच्चि पूर्णवागि सॆळॆदु बिट्ट बाणगळिंद पुनः परस्पररन्नु गायगॊळिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -110,6 +130,11 @@ You are beholding with indifference the slaughter of my army by the forces of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग संयुगदल्लि कर्णनु पांचालमुख्य धृष्टद्युम्नन सारथियन्नू नाल्कु कुदुरॆगळन्नू सायकगळिंद हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पाञ्चालमुख्यस्य धृष्टद्युम्नस्य संयुगे।  
@@ -136,6 +161,11 @@ You are beholding with indifference the slaughter of my army by the forces of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन कार्मुकप्रवरवन्नु निशित शरगळिंद तुंडरिसिदनु मत्तु भल्लदिंद अवन सारथियन्नु आसनदिंद बीळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्मुकप्रवरं चापि प्रचिच्छेद शितैः शरैः।  
@@ -155,6 +185,11 @@ You are beholding with indifference the slaughter of my army by the forces of th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृष्टद्युम्ननादरो कुदुरॆगळु हतवागि सारथियु हतनागि विरथनादनु मत्तु घोर परिघवन्नु हिडिदु कर्णन कुदुरॆगळन्नु अरॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +216,11 @@ You are beholding with indifference the slaughter of my army by the forces of th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णन सर्पगळ विषदंतिद्द बाणगळिंद बहळ पीडितनाद धृष्टद्युम्ननु काल्नडुगॆयल्लिये युधिष्ठिरन सेनॆयन्नु सेरिकॊंडनु. मारिष! अल्लि अवनु सहदेवन रथवन्नेरिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -271,6 +311,11 @@ I would never have provoked these hostilities with the Parthas,--hostilities tha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णन रथक्कॆ कूड अवन सूतनु अन्य कुदुरॆगळन्नु – शंखवर्णद महावेगद सुशिक्षित सैंधव कुदुरॆगळन्नु कट्टिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णस्यापि रथे वाहानन्यान् सूतोऽभ्ययोजयत्।  
@@ -296,6 +341,11 @@ I would never have provoked these hostilities with the Parthas,--hostilities tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राधेयनु तन्न लक्ष्य महारथ पांचालरन्नु पडॆदु अवरन्नु मेघगळु पर्वतवन्नु हेगो हागॆ शरगळन्नु सुरिदु पीडिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -333,6 +383,11 @@ I would never have provoked these hostilities with the Parthas,--hostilities tha
 If I do not deserve to be abandoned by you two, ye bulls among men, then fight according to the true measure of your prowess, ye heroes endued with great prowess.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनिंद हागॆ पीडिसल्पट्ट पांचालर आ महासेनॆयु सिंहदिंद काडल्पट्ट जिंकॆयंतॆ भयदिंद तत्तरिसि ओडतॊडगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा पीड्यमाना कर्णेन पञ्चालानां महाचमूः।  
@@ -352,6 +407,11 @@ If I do not deserve to be abandoned by you two, ye bulls among men, then fight a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+क्षणदल्लिये रणभूमियल्लि अल्लल्लि बिद्दिद्द कुदुरॆगळू, आनॆगळू, रथगळू, मनुष्यरू कंडुबंदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -373,6 +433,11 @@ If I do not deserve to be abandoned by you two, ye bulls among men, then fight a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ महायुद्धदल्लि कर्णनु ओडिहोगुत्तिद्द योधर बाहुगळन्नू कुंडलगळॊंदिगिन शिरगळन्नू कत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धावमानस्य योधस्य क्षुरप्रैः स महामृधे।  
@@ -392,6 +457,11 @@ If I do not deserve to be abandoned by you two, ye bulls among men, then fight a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मारिष! विशांपते! अन्य गजारूढर अश्वारूढर मत्तु पदातिगळ तॊडॆगळन्नु कत्तरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -413,6 +483,11 @@ If I do not deserve to be abandoned by you two, ye bulls among men, then fight a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ओडिहोगुत्तिरुव बहळष्टु महाराथरिगॆ तम्म शरीरद अंगांगगळु कत्तरिसिहोदद्दु अथवा कुदुरॆगळु नाशहॊंदिद्दुदु तिळियुत्तले इरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाज्ञासिषुर्धावमाना बहवश्च महारथाः ।  
@@ -432,6 +507,11 @@ If I do not deserve to be abandoned by you two, ye bulls among men, then fight a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ समरदल्लि वधिसल्पडुत्तिद्द सृंजयरॊंदिगिन पांचालरु हुल्लुकड्डियु हंदाडिदरू सूतपुत्रने बंदनॆंदु तिळिदु भयपडुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -464,6 +544,11 @@ If I do not deserve to be abandoned by you two, ye bulls among men, then fight a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+समरदल्लि तम्म कडॆय योधरु ओडिबंदरू बुद्धिगॆट्टु भीतरागि कर्णने ओडिबरुत्तिद्दानॆंदु भाविसि ओडिहोगुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि स्वं समरे योधं धावमानं विचेतसम्।  
@@ -483,6 +568,11 @@ If I do not deserve to be abandoned by you two, ye bulls among men, then fight a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आ सेनॆगळु भग्नवागि ओडिहोगुत्तिरलु कर्णनु अवर हिंदॆये ओडि होगि शरगळन्नु सुरियुत्ता हॊडॆयुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -515,6 +605,11 @@ If I do not deserve to be abandoned by you two, ye bulls among men, then fight a
 Thus pierced by the goad of speech of thy son, those two heroes once more engaged in battle, like two snakes vexed with sticks.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महात्मनिंद नाशगॊळ्ळुत्तिद्द अवरु सम्मूढरागि चेतनवन्ने कळॆदुकॊंडु अन्योन्यरन्नु नोडुत्तिद्दरु. अवन ऎदिरु निल्ललु अशक्यरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवेक्षमाणास्त्वन्योन्यं सुसम्मूढा विचेतसः ।  
@@ -540,6 +635,11 @@ Thus pierced by the goad of speech of thy son, those two heroes once more engage
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! कर्णन मत्तु द्रोणन परम बाणगळिंद हतरागुत्तिद्द पांचालरु ऎल्ल दिक्कुगळन्नू नोडुत्ता पलायनगैदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -567,6 +667,11 @@ Thus pierced by the goad of speech of thy son, those two heroes once more engage
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजा युधिष्ठिरनु तन्न सेनॆयु ओडिहोगुत्तिरुवुदन्नु नोडि तानू पलायनमाडबेकॆंदु योचिसि फल्गुननिगॆ ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरो राजा स्वसैन्यं प्रेक्ष्य विद्रुतम्।  
@@ -592,6 +697,11 @@ Thus pierced by the goad of speech of thy son, those two heroes once more engage
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ई दारुण रात्रिवेळॆयल्लि भास्करनंतॆ सुडुत्तिरुव धनुष्पाणि महेष्वास कर्णनन्नु नोडु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -620,6 +730,11 @@ Then those two foremost of car-warriors, those two bowmen above all bowmen in th
 Similarly, the Parthas uniting together, and accompanied by all their troops, advanced against those two heroes, who were roaring repeatedly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णन सायकगळिंद गायगॊंड निन्न बंधुगळु अनाथरंतॆ गोळाडुवुदु ऒंदेसमनॆ हत्तिरदिंदले केळिबरुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णसायकनुन्नानां क्रोशतामेष निःस्वनः ।  
@@ -639,6 +754,11 @@ Similarly, the Parthas uniting together, and accompanied by all their troops, ad
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु बाणगळन्नु संधानमाडुवुदन्नु मत्तु बिडुवुदन्नु नोडिदरॆ इवनु नम्मन्नु नाशगॊळिसि जयवन्नु गळिसुत्तानॆ ऎन्नुवुदु निश्चयवॆनिसुत्तिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -660,6 +780,11 @@ Similarly, the Parthas uniting together, and accompanied by all their troops, ad
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धनंजय! इदर मध्यॆ कालक्कॆ तक्कंतॆ एनु माडबेकॆंदु निनगॆ तोरुत्तदॆयो कर्णन वधॆगॆ युक्तवाद कार्यवन्नु माडु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदत्रानन्तरं कार्यं प्राप्तकालं च पश्यसि।  
@@ -679,6 +804,11 @@ Similarly, the Parthas uniting together, and accompanied by all their troops, ad
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद महाबाहु पार्थनु कृष्णनिगॆ हेळिदनु: “राधेयन अतिविक्रमवन्नु नोडि राजा कुंतीसुतनु भीतनागिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -700,6 +830,11 @@ Similarly, the Parthas uniting together, and accompanied by all their troops, ad
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ईग  बंदिरुव समयक्कॆ सरियादुदेनॆंदु क्षिप्रवागि नीने हेळबेकु. कर्णनिंद पुनः पुनः नम्म सेनॆयु ओडिहोगुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवंगते प्राप्तकालं कर्णानीके पुनः पुनः।  
@@ -720,6 +855,11 @@ Similarly, the Parthas uniting together, and accompanied by all their troops, ad
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! द्रोणन सायकगळिंद गायगॊळ्ळुत्तिरुव मत्तु कर्णनिंद भयगॊंडिरुव नम्मवरिगॆ निल्लुव स्थानवे तिळियदंतागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणसायकनुन्नानां भग्नानां मधुसूदन ।  
@@ -739,6 +879,11 @@ Similarly, the Parthas uniting together, and accompanied by all their troops, ad
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+एनू भयविल्लदे कर्णनु रणांगणदल्लि निशित विशिखगळन्नु सुरिसुत्ता रथोदाररन्नु बॆन्नट्टि ओडाडुत्तिरुवुदन्नु नोडुत्तिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -763,6 +908,11 @@ Similarly, the Parthas uniting together, and accompanied by all their troops, ad
 <details><summary>Ganguli</summary>
 
 Then the great bowman, Drona, that foremost of all wielders of weapons, excited with rage, quickly pierced (Satyaki), that bull amongst the Sinis, with ten arrows. And Karna pierced him with ten arrows, and thy son with seven, and Vrishasena pierced him with ten, and Suvala's son with seven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृष्णिशार्दूल! उत्साहदिंद रणमूर्धनियल्लि संचरिसुत्तिरुव कर्णनन्नु प्रत्यक्ष नोडि कालिनिंद तुळियल्पट्ट सर्पदंतॆ नन्न सहनॆयु मीरिहोगुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -790,6 +940,11 @@ Then the great bowman, Drona, that foremost of all wielders of weapons, excited 
 In that impervious wall of Kauravas around the grandson of Sini, these also stationed themselves, encompassing him. Beholding Drona slaughtering the Pandava army in that battle, the Somakas quickly pierced him from every side with showers of arrows. Then Drona began to take the lives of Kshatriyas, O monarch, like the sun destroying darkness around him by his rays. We then heard, O monarch, a loud uproar amongst the Panchalas, who called upon one another, while they were being slaughtered by Drona. Some abandoning sons, some sires, some brothers, some uncles, some their sister's sons, some their relatives and kinsmen, fled away with speed, for saving their own lives. Some, again, deprived of their senses, ran against Drona himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! महारथ कर्णनिरुवल्लिगॆ होगु! अवनन्नु नानागली अथव नन्नन्नु अवनागली संहरिसुत्तेवॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भवांस्तत्र यात्वाशु यत्र कर्णो महारथः।  
@@ -815,6 +970,11 @@ In that impervious wall of Kauravas around the grandson of Sini, these also stat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “कौंतेय! देवराजनंतॆ ई रणांगणदल्लि संचरिसुत्तिरुव नरव्याघ्र अतिमानुष विक्रमि कर्णनन्नु नोडुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यामि कर्णं कौन्तेय देवराजमिवाहवे।  
@@ -834,6 +994,11 @@ _भगवान् श्रीकृष्णने कहा—_ कुन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धनंजय! पुरुषव्याघ्र! निन्नन्नु मत्तु राक्षस घटोत्कचनन्नु हॊरतागि इवनन्नु समरदल्लि ऎदुरिसुववरु बेरॆ यारू इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -855,6 +1020,11 @@ _भगवान् श्रीकृष्णने कहा—_ कुन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! महाबाहो! आदरॆ नीनु सूतपुत्रनन्नु ऎदुरिसुव कालवु बंदॊदगिदॆयॆंदु ननगन्निसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तु तावदहं मन्ये प्राप्तकालं तवानघ।  
@@ -875,6 +1045,11 @@ _भगवान् श्रीकृष्णने कहा—_ कुन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! निनगोस्करवागि इट्टुकॊंडिरुव महा उल्कॆयंतॆ बॆळगुत्तिरुव इंद्रनु कॊट्ट रौद्ररूपद शक्तियु अवनल्लिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -903,6 +1078,11 @@ _भगवान् श्रीकृष्णने कहा—_ कुन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बलिष्टनाद भीमनिगॆ हुट्टिद सुरपराक्रमि महाबल घटोत्कचनु राधेयनन्नु ऎदुरिसबल्लनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -940,6 +1120,11 @@ Indeed, many were the combatants of the Pandava army that were then despatched t
 Thus afflicted by that illustrious hero, the Pandava host, that night, O king, fled away, throwing down their blazing torches all around, in the very sight of Bhimasena and Arjuna and Krishna and the twins and Yudhishthira and Prishata's son. The world being enveloped in darkness, nothing could be seen. In consequence of the light that was amongst the Katirava troops, the flight of the foe could be ascertained.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनल्लि देव, राक्षस, असुरर अस्त्रगळिवॆ. घटोत्कचनु सततवू निम्म हितैषियागिद्दु अनुरक्तनागिद्दानॆ. रणदल्लि अवनु कर्णनन्नु जयिसुत्तानॆ ऎन्नुवुदरल्लि ननगॆ संशयविल्ल.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सततं चानुरक्तो वो हितैषी च घटोत्कचः।  
@@ -959,6 +1144,11 @@ Thus afflicted by that illustrious hero, the Pandava host, that night, O king, f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “पार्थनिगॆ हीगॆ हेळि पुष्करलोचननु राक्षसनिगॆ हेळि कळुहिसिदनु. अवनु अवर मुंदॆ बंदु निंतुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -981,6 +1171,11 @@ Thus afflicted by that illustrious hero, the Pandava host, that night, O king, f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! कवच, बाण, खड्ग मत्तु धनुस्सन्नु धरिसिद्द अवनु कृष्णनन्नू पांडव धनंजयनन्नू नमस्करिसि हृष्टमनस्कनागि “ननगॆ आज्ञापिसि!” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कवची सशरः खड्गी सधन्वा च विशाम्पते।  
@@ -1001,6 +1196,11 @@ Thus afflicted by that illustrious hero, the Pandava host, that night, O king, f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग नसुनगुत्ता धाशार्हनु आ मेघसंकाश, उरियुत्तिरुव मुखवुळ्ळ, उरियुत्तिरुव कुंडलगळुळ्ळ हैडिंबनिगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1027,6 +1227,11 @@ Thus afflicted by that illustrious hero, the Pandava host, that night, O king, f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“घटोत्कच! मगने! नानु हेळुवुदन्नु अर्थमाडिको! निन्न विक्रमवन्नु तोरिसुव कालवु बंदॊदगिदॆ. ई अवकाशवु बेरॆ यारिगू इन्नू बंदिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घटोत्कच विजानीहि यत् त्वां वक्ष्यामि पुत्रक।  
@@ -1046,6 +1251,11 @@ _भगवान् श्रीकृष्णने कहा—_ बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मुळुगुत्तिरुव बंधुगळिगॆ नीनु तॆप्पदंतागु! निन्नल्लि विविध अस्त्रगळिवॆ. राक्षसी मायॆयू इदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1067,6 +1277,11 @@ _भगवान् श्रीकृष्णने कहा—_ बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हैडिंब! गोपालकनु गोवुगळन्नु ऒट्टुहाकि हॊडॆयुवंतॆ रणमूर्धनियल्लि कर्णनु पांडवर सेनॆयन्नु सदॆबडियुत्तिरुवुदन्नु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य कर्णेन हैडिम्बे पाण्डवानामनीकिनी।  
@@ -1086,6 +1301,11 @@ _भगवान् श्रीकृष्णने कहा—_ बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई महेष्वास मतिवंत दृढविक्रमि कर्णनु पांडवर सेनॆयल्लिरुव क्षत्रियर्षभरन्नु संहरिसुत्तिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1107,6 +1327,11 @@ _भगवान् श्रीकृष्णने कहा—_ बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नम्मल्लिरुव दृडधन्विगळल्लि यारू कूड महा शरवर्षगळन्नु सुरिसि पीडिसुत्तिरुव अवनन्नु ऎदुरिसि निल्ललु शक्यरागिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किरन्तः शरवर्षाणि महान्ति दृढधन्विनः।  
@@ -1127,6 +1352,11 @@ _भगवान् श्रीकृष्णने कहा—_ बेटा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सूतपुत्रन शरवर्षगळिंद पीडितराद पांचालरु ई रात्रि सिंहद भयदिंद जिंकॆगळु ओडुवंतॆ ओडिहोगुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निशीथे सूतपुत्रेण शरवर्षेण पीडिताः।  
@@ -1146,6 +1376,11 @@ _भगवान् श्रीकृष्णने कहा—_ बेटा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति रणदल्लि वृद्धिसुत्तिरुव सूतपुत्रनन्नु ऎदुरिसुववनु भीमविक्रमनाद नीनल्लदे बेरॆ यारू इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1170,6 +1405,11 @@ _भगवान् श्रीकृष्णने कहा—_ बेटा
 <details><summary>Ganguli</summary>
 
 Those mighty car-warriors, viz., Drona and Karna, O king, pursued the flying host, scattering numerous shafts. Seeing the Panchalas slaughtered and routed, Janardana becoming cheerless, said these words unto Phalguna, 'Dhrishtadyumna and Satyaki, accompanied by the Panchalas, had proceeded against those great bowmen, viz., Drona and Karna, shooting many shafts. This large host of ours hath been broken and routed (by them) with showers of arrows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद महाबाहो! निनगू, निन्न तायिय कुलदवरिगू, तंदॆय कुलदवरिगू, निन्न तेजस्सिगू, अस्त्रबलक्कू युक्तवादुदन्नु माडु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1199,6 +1439,11 @@ Though their flight is sought to be checked, they are still incapable of being r
 Accompanied by all the forces and arraying then, in good order, both of us, with uplifted weapons, are even now proceeding against Drona and the Suta's son for withstanding them.' Then Janardana beholding Vrikodara advancing, once more addressed Arjuna, the son of Pandu, as if for gladdening him, in these words, 'Yonder Bhima, who taketh delight in battle, surrounded by the Somakas and the Pandavas, is coming against those mighty car-warriors, viz., Drona and Karna. Supported by him, as also by the many mighty car-warriors among the Pandavas, fight now, O son of Pandu, for assuring all your troops.' Then those two tigers among men, viz., the son of Pandu and he of Madhu's race, approaching Drona and Karna, took up their station at the head of battle.'
 
 "Sanjaya continued, 'Then that vast force of Yudhishthira once more returned to battle, proceeding to the place where Drona and Karna were grinding their foes in battle. At dead of night, a fierce encounter took place, resembling that of two oceans swelling at moon-rise. Then the warriors of thy army, throwing away from their hands the blazing lamps held by them, fought with the Pandavas fearlessly and madly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हैडिंब! इदक्कागिये मानवरु मक्कळन्नु बयसुत्तारॆ. तम्मन्नु दुःखदिंद हेगॆ अवरु पारुमाडुत्तारॆंदु योचिसुत्तिरुत्तारॆ. नीनु निन्न बांधवरन्नु पारुमाडु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1252,6 +1497,11 @@ Accompanied by all the forces and arraying then, in good order, both of us, with
 On that terrible night when the world was enveloped with gloom and dust, the combatants fought with one another, guided only by the names they uttered.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमनंदन! संग्रामदल्लि युद्धमाडुवाग निन्न अस्त्रबलवू निन्न दुस्तर मायॆयू सततवागि वृद्धियागुत्तले इरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव ह्यत्र बलं भीमं मायाश्च तव दुस्तराः।  
@@ -1271,6 +1521,11 @@ On that terrible night when the world was enveloped with gloom and dust, the com
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! कर्णन निशित सायकगळिंद मत्तु धार्तराष्ट्ररिंद मुळुगिहोगुत्तिरुव पांडवरिगॆ तीरदंतागु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1292,6 +1547,11 @@ On that terrible night when the world was enveloped with gloom and dust, the com
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रात्रिय वेळॆयल्लि राक्षसरु हॆच्चिन पराक्रमवुळ्ळवरू, बलवंतरू, हॆच्चिन दुर्धर्षरू, शूररू, विक्रांतचारिगळू आगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रात्रौ हि राक्षसा भूयो भवन्त्यमितविक्रमाः।  
@@ -1311,6 +1571,11 @@ On that terrible night when the world was enveloped with gloom and dust, the com
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रात्रिय रणदल्लि मायॆयिंद महेष्वास कर्णनन्नु वधिसु. धृष्टद्युम्ननन्नु मुंदिट्टुकॊंडु पार्थरु द्रोणनन्नु वधिसुत्तारॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1336,6 +1601,11 @@ On that terrible night when the world was enveloped with gloom and dust, the com
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! केशवन मातन्नु केळि बीभत्सुवू कूड अरिंदम राक्षस घटोत्कचनिगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1364,6 +1634,11 @@ _संजय कहते हैं—_ कुरुराज! भगवान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“घटोत्कच! नीनु, दीर्घबाहु सात्यकि मत्तु पांडव भीमसेनरु सर्वसैन्यगळल्लि वीरश्रेष्ठरॆंदु नन्न अभिप्राय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घटोत्कच भवांश्चैव दीर्घबाहुश्च सात्यकिः।  
@@ -1390,6 +1665,11 @@ _संजय कहते हैं—_ कुरुराज! भगवान�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रात्रि नीनु होगि कर्णनॊंदिगॆ द्वैरथदल्लि युद्धमाडु. महारथ सात्यकियु निन्न हिंदॆये इरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद्भवान् यातु कर्णेन द्वैरथं युध्यतां निशि।  
@@ -1409,6 +1689,11 @@ _संजय कहते हैं—_ कुरुराज! भगवान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ इंद्रनु स्कंदन सहायदिंद तारकनन्नु संहरिसिदंतॆ सात्वतन सहायवन्नु पडॆदवनागि रणदल्लि शूर कर्णनन्नु संहरिसु! “
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1440,6 +1725,11 @@ _संजय कहते हैं—_ कुरुराज! भगवान�
 <details><summary>Ganguli</summary>
 
 The names uttered by the kings contending in battle, were heard, O monarch, there, like what happens, O king, at a Swayamvara or self-choice. Suddenly, a silence overspread the field of battle, and lasted for a moment.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+घटोत्कचनु हेळिदनु: “सत्तम! कर्णनिगॆ, द्रोणनिगॆ मत्तु अन्य कृतास्त्र महात्म क्षत्रियरिगॆ नानॊब्बने साकु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1476,6 +1766,11 @@ _घटोत्कचने कहा—_ महाबाहो! प्रभ�
 Then, again, a loud uproar was heard made by the angry combatants, victors and vanquished. Thither where blazing lamps were seen, O bull of Kuru's race, thither rushed those heroes like insects (towards a blazing fire).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमियिरुववरॆगॆ जनरु इदर कुरितु मातनाडिकॊळ्ळुत्तिरुवंतॆ इंदिन रात्रि नानु सूतपुत्रनिगॆ संग्रामद आतिथ्यवन्नु बडिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य दास्यामि संग्रामं सूतपुत्राय तं निशि।  
@@ -1499,6 +1794,11 @@ Then, again, a loud uproar was heard made by the angry combatants, victors and v
 <details><summary>Ganguli (vv. 65–68)</summary>
 
 And as the Pandavas, O king, and the Kauravas, contended with each other in battle, the darkness of night thickened around them.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राक्षसधर्मवन्नु अनुसरिसि अल्लि यावशूररन्नू – भीतरागि कैमुगियुववरन्नू – बिडदे ऎल्लरन्नू वधिसुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1525,6 +1825,11 @@ And as the Pandavas, O king, and the Kauravas, contended with each other in batt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “हीगॆ हेळि महाबाहु परवीरह हैडिंबनु निन्न सेनॆयन्नु भीतगॊळिसुत्ता युद्धदल्लि कर्णनन्नु ऎदुरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1553,6 +1858,11 @@ _संजय कहते हैं—_ राजन्! श्रेष्ठ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संक्रुद्ध पन्नगदंतॆ उरियुत्तिरुव मुखवुळ्ळवनागि मेलॆ बीळुत्तिद्द अवनन्नु परमेष्वास सूतजनु स्वीकरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमापतन्तं संक्रुद्धं दीप्तास्यं दीप्तमूर्धजम्।  
@@ -1573,6 +1883,11 @@ _संजय कहते हैं—_ राजन्! श्रेष्ठ 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजशार्दूल! गर्जिसुत्तिरुव कर्ण-राक्षसर नडुवॆ आ रात्रि शक्र-प्रह्रादर नडुवॆ नडॆद युद्धदंतॆ युद्धवु प्रारंभवायितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोः समभवद् युद्धं कर्णराक्षसयोर्मृधे।  
@@ -1582,6 +1897,11 @@ _संजय कहते हैं—_ राजन्! श्रेष्ठ 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नृपश्रेष्ठ! संग्रामभूमिमें गर्जना करते हुए कर्ण और राक्षस दोनोंमें इन्द्र और प्रह्लादके समान युद्ध होने लगा॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि घटोत्कचवध पर्वदल्लि रात्रियुद्धे घटोत्कचप्रोत्साहन ऎन्नुव नूरानल्वत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

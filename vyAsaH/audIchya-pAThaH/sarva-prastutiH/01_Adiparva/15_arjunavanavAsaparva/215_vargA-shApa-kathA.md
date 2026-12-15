@@ -18,6 +18,11 @@ title_full = "215 अर्जुनके द्वारा वर्गा �
 
 अर्जुनके द्वारा वर्गा अप्सराका ग्राहयोनिसे उद्धार तथा वर्गाकी आत्मकथाका आरम्भ
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मॊसळॆगळिवॆयॆंदु वर्जितवाद सरोवरक्कॆ अर्जुननु धुमुकुवुदु (1-8). आक्रमण माडिद मॊसळॆयन्नु मॆट्टि मेलॆ तरलु दिव्यरूपी नारिय रूपवन्नु तळॆदुदु; तम्म शापक्कॆ कारणवन्नु हेळिदुदु (9-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "215 अर्जुनके द्वारा वर्गा �
 (Arjuna-vanavasa Parva continued)
 
 "Vaisampayana said, 'Then that bull of Bharata's race went to the sacred waters on the banks of the southern ocean, all adorned with the ascetics residing there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नंतर भरतर्षभनु दक्षिणदल्लि सुपुण्य तपस्विगळिंद कूडिद समुद्र तीर्थगळिगॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 <details><summary>Ganguli</summary>
 
 And there lay scattered five such regions where also dwelt many ascetics. But those five waters themselves were shunned by all of them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिय तपस्विगळु ऐदु तीर्थगळन्नु - हिंदॆ तपस्विगळु अवुगळन्नु पूजिसुत्तिद्दरू - तॊरॆदिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -108,6 +123,11 @@ And there lay scattered five such regions where also dwelt many ascetics. But th
 Those sacred waters were called Agastya, and Saubhadra and Pauloma of great holiness, and Karandhama of great propitiousness yielding the fruits of a horse-sacrifice unto those that bathed there, and Bharadwaja, that great washer of sins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवुगळु अगस्त्य तीर्थ, सौभद्र, सुपावन पौलोम, अश्वमेध फलवन्नु नीडुव प्रसन्न कारंधम, मत्तु महा पाप प्रमशन भरद्वाज तीर्थ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अगस्त्यतीर्थं सौभद्रं पौलोमं च सुपावनम्।  
@@ -137,6 +157,11 @@ Those sacred waters were called Agastya, and Saubhadra and Pauloma of great holi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तपस्विगळिंद तॊरॆयल्पट्टु निर्जनवागिद्द आ तीर्थगळन्नु नोडिद कुरुनंदन पांडवनु अंजली बद्धनागि अवरल्लि प्रश्निसिदनु: “ब्रह्मवादिगळु ई तीर्थगळन्नु एकॆ वर्जिसिद्दारॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +223,11 @@ That foremost one among the Kurus, beholding those five sacred waters, and findi
 It is for this, O son of Kuru's race, that these waters are shunned.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तापसिगळु हेळिदरु: “अल्लि ऐदु मॊसळॆगळु वासिसुत्तिवॆ मत्तु अवु तपोधनरन्नु हिडियुत्तवॆ. कुरुनंदन! आदुदरिंद ई तीर्थगळु वर्जितवागिवॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ग्राहाः पञ्च वसन्त्येषु हरन्ति च तपोधनान्।  
@@ -228,6 +258,11 @@ _तपस्वी बोले—_ कुरुनन्दन! उन ती�
 "Vaisampayana continued, 'Hearing these words of the ascetics, that foremost of men endued with mighty arms, though dissuaded by them went to behold those waters.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवरिंद इदन्नु केळिद महाबाहु पुरुषोत्तमनु तपोधनरु तडॆदरू आ तीर्थगळन्नु नोडलु होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां श्रुत्वा महाबाहुर्वार्यमाणस्तपोधनैः ।  
@@ -251,6 +286,11 @@ _वैशम्पायनजी कहते हैं—_ उनकी ब�
 <details><summary>Ganguli</summary>
 
 Arrived at the excellent sacred water called Saubhadra after a great Rishi, the brave scorcher of all foes suddenly plunged into it to have a bath. As soon as that tiger among men had plunged into the water a great crocodile (that was in it) seized him by the leg.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ शूर परंतपनु महर्षि सुभद्रन तीर्थक्कॆ बंदु स्नानक्कॆंदु अतिवेगदल्लि अदरल्लि धुमुकिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -278,6 +318,11 @@ Arrived at the excellent sacred water called Saubhadra after a great Rishi, the 
 But the strong-armed Dhananjaya the son of Kunti, that foremost of all men endued with might, seized that struggling ranger of the water and dragged it forcibly to the shore.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तक्षणवे नीरिनल्लि वासिसुत्तिद्द महा मॊसळॆयॊंदु कुंतीपुत्र धनंजयनन्नु हिडिदु नीरिगॆ ऎळॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तं पुरुषव्याघ्रमन्तर्जलचरो महान्।  
@@ -297,6 +342,11 @@ But the strong-armed Dhananjaya the son of Kunti, that foremost of all men endue
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बलिगळल्लिये श्रेष्ठ महाबाहु कौंतेयनु तन्न बलदिंद भुसुगुट्टुत्तिद्द आ जलचरवन्नु हिडिदु, मॆट्टि नीरिनिंद मेलॆ बंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -321,6 +371,11 @@ But the strong-armed Dhananjaya the son of Kunti, that foremost of all men endue
 <details><summary>Ganguli</summary>
 
 But dragged by the renowned Arjuna to the land, that crocodile became (transformed into) a beautiful damsel bedecked with ornament. O king, that charming damsel of celestial form seemed to shine for her beauty and complexion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! यशस्वि अर्जुननु ऎळॆदु मेलॆ तंदकूडले अदु सर्वाभरण भूषित कल्याणि, श्रीयंतॆ दीप्यमान दिव्यरूपि मनोरमॆ नारिय रूपवन्नु ताळितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -362,6 +417,11 @@ But dragged by the renowned Arjuna to the land, that crocodile became (transform
 Dhananjaya, the son of Kunti, beholding that strange sight, asked that damsel with a pleased heart, 'Who art thou, O beautiful one?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई महा अद्भुतवन्नु नोडिद कुंतीपुत्र धनंजयनु परमप्रीतनागि आ स्त्रीगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीप्यमाना श्रिया राजन् दिव्यरूपा मनोरमा।  
@@ -397,6 +457,11 @@ Dhananjaya, the son of Kunti, beholding that strange sight, asked that damsel wi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“कल्याणि! नीनु यारु? मत्तु हेगॆ मॊसळॆयादॆ? नीनु याव पुरातन कारणक्कागि ई महा पापवन्नु माडुत्तिरुवॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्सरास्मि महाबाहो देवारण्यविहारिणी ॥ १५ ॥
@@ -428,6 +493,11 @@ _वर्गा बोली—_ महाबाहो! मैं नन्द�
 Why hast thou been a ranger of the waters? Why also didst thou commit such a dreadful sin?' The damsel replied, saying, 'I am, O mighty-armed one, an Apsara that sported in the celestial woods. I am, O mighty one, Varga by name, and ever dear unto the celestial treasurer (Kuvera).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारियु हेळिदळु: “महाबाहु! नानु देवारण्यविचारिणि अप्सरॆ. नित्यवू महाबल धनपतिय इष्टदवळाद नन्न हॆसरु वर्गा.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इष्टा धनपतेर्नित्यं वर्गा नाम महाबल।  
@@ -453,6 +523,11 @@ Why hast thou been a ranger of the waters? Why also didst thou commit such a dre
 I have four other companions, all handsome and capable of going everywhere at will. Accompanied by them I was one day going to the abode of Kuvera. On the way we beheld a Brahmana of rigid vows, and exceedingly handsome, studying the Vedas in solitude.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न अन्य नाल्कु सखियरिद्दरु. ऎल्लरू कामगामिगळु मत्तु सुंदरियरु. नावॆल्ल ऒम्मॆ लोकपालक कुबेरन निवेशनक्कॆ होगुत्तिद्दॆवु. दारियल्लि नावॆल्लरू एकांतदल्लि ऒब्बने अभ्यासमाडुत्तिद्द संशितव्रत, रूपवंत ब्राह्मणनन्नु नोडिदॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताभिः सार्धं प्रयातास्मि लोकपालनिवेशनम्।  
@@ -472,6 +547,11 @@ I have four other companions, all handsome and capable of going everywhere at wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवन तपस्सिनिंद आ प्रदेशवु तेजस्सिनिंद आवृतवागित्तु. आदित्यनंतॆ अवनु इडी प्रदेशवन्नु बॆळगुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -505,6 +585,11 @@ I have four other companions, all handsome and capable of going everywhere at wi
 The whole forest (in which he was sitting) seemed to be covered with his ascetic splendour. He seemed to have illuminated the whole region like the Sun himself. Beholding his ascetic devotion of that nature and his wonderful beauty, we alighted in that region, in order to disturb his meditations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन उग्र तपस्सिन प्रभाव मत्तु अद्भुतवन्नु नोडि नावु अवन तपस्सिनल्लि विघ्नवन्नुंटुमाडलु आ प्रदेशक्कॆ बंदिळिदॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदित्य इव तं देशं कृत्स्नं सर्वं व्यकाशयत्।  
@@ -536,6 +621,11 @@ The whole forest (in which he was sitting) seemed to be covered with his ascetic
 <details><summary>Ganguli</summary>
 
 Myself and Saurabheyi and Samichi and Vudvuda and Lata, approached that Brahmana, O Bharata, at the same time. We began to sing and smile and otherwise tempt that Brahmana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! नानु, सौरभेयी, समीची, बुद्बुदा, लता ऎल्लरू ऒट्टिगे आ विप्रनल्लिगॆ होदॆवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -572,6 +662,11 @@ Myself and Saurabheyi and Samichi and Vudvuda and Lata, approached that Brahmana
 But, O hero, that Brahmana (youth) set not his heart even once upon us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नावु हाडिदॆवु, नक्कॆवु मत्तु आ द्विजनन्नु प्रचोदिसिदॆवु. वीर! आदरॆ अवनु नमगॆ यावुदे रीतिय गमनवन्नू कॊडलिल्ल. तपस्सिनल्लि निरतनागिद्द आ निर्मलनु अलुगाडलू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च नास्मासु कृतवान् मनो वीर कथंचन।  
@@ -597,6 +692,11 @@ But, O hero, that Brahmana (youth) set not his heart even once upon us.
 His mind fixed on pure meditation, that youth of great energy suffered not his heart to waver, O bull among Kshatriyas, the glance he cast upon us was one of wrath. And he said, staring at us, 'Becoming crocodiles, range ye the waters for a hundred years.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियर्षभ! आदरॆ कुपितनाद अवनु नमगॆ शापवन्नित्तनु: “नीवॆल्लरू नूरु वर्षगळु मॊसळॆगळागि जलदल्लि वासिसुत्तीरि!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽशपत् कुपितोऽस्मासु ब्राह्मणः क्षत्रियर्षभ।  
@@ -606,6 +706,11 @@ His mind fixed on pure meditation, that youth of great energy suffered not his h
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियशिरोमणे! हमारी उद्दण्डतासे कुपित होकर उन ब्राह्मणने हमें शाप दे दिया—‘तुमलोग सौ वर्षोंतक जलमें ग्राह बनकर रहोगी’॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतद आदिपर्वदल्लि अर्जुनवनवासपर्वदल्लि तीर्थग्राहविमोचन ऎन्नुव इन्नूराऎंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

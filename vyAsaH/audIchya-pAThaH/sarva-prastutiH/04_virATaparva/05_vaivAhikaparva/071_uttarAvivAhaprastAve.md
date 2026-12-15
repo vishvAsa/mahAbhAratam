@@ -14,6 +14,11 @@ title_full = "071 विराटको अन्य पाण्डवोंक
 
 विराटको अन्य पाण्डवोंका भी परिचय प्राप्त होना तथा विराटके द्वारा युधिष्ठिरको राज्य समर्पण करके अर्जुनके साथ उत्तराके विवाहका प्रस्ताव करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरन सहोदररॆल्लॆंदु विराटनु केळलु अर्जुननु इतररन्नू विराटनिगॆ परिचयिसुवुदु (1-10). उत्तरनु अर्जुनन पराक्रमवन्नु वर्णिसिदुदु (11-20). विराटनु पांडवरन्नु गौरविसि, मगळु उत्तरॆयन्नु अर्जुननु पत्नियन्नागि स्वीकरिसबेकॆंदु केळिकॊळ्ळलु अर्जुननु अवळन्नु तन्न सॊसॆयन्नागि स्वीकरिसुवॆनॆंदु हेळिदुदु (21-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "071 विराटको अन्य पाण्डवोंक
 <details><summary>Ganguli</summary>
 
 "Virata said, 'If this one, indeed, be the Kuru king Yudhisthira the son of Kunti, which amongst these is his brother Arjuna, and which, the mighty Bhima. Which of these is Nakula, and which Sahadeva and where is the celebrated Draupadi? After their defeat at dice, the sons of Pritha have not been heard of by any one.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विराटनु हेळिदनु: “इवनु कुरुवंशक्कॆ सेरिद कुंतीपुत्र युधिष्ठिर राजनागिद्दरॆ इवन सोदर अर्जुननॆल्लि? बलशालि भीमनॆल्लि?
+
+नकुल सहदेवरॆल्लि? यशस्विनि द्रौपदियॆल्लि? जूजिनल्लि सोतमेलॆ आ कुंतीपुत्रर विषयवन्नु यारू ऎल्लू अरियरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +85,11 @@ _विराटने पूछा—_ यदि ये कुरुकुल�
 "Arjuna said, 'Even this one, O king, who is called Vallava and is thy cook, is that Bhima of mighty arms and terrible prowess and furious impetus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “राजन्! निन्न अडुगॆयवनॆंदु हेळलागिरुव बल्लवनॆंबुववने महाबाहु, भयंकर वेग-पराक्रमगळन्नुळ्ळ भीम.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य एष बल्लवो ब्रूते सूदस्तव नराधिप।  
@@ -105,6 +122,13 @@ _अर्जुन बोले—_ महाराज! ये जो बल्
 <details><summary>Ganguli</summary>
 
 It was he who slew the furious Rakshasas on the mountains of Gandhamadana, and procured for Krishna celestial flowers of great fragrance. Even he is that Gandharva, who slew the Kichaka of wicked soul and it was he who killed tigers and bears and boars in the inner apartment of thy palace.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंधमादन पर्वतदल्लि कोपवशनागि राक्षसरन्नु कॊंदु द्रौपदिगागि दिव्य सौगंधिक पुष्पगळन्नु तंदवनु इवने.
+
+दुरात्म कीचकनन्नु कॊंद गंधर्वनु इवने. निन्न अंतःपुरदल्लि हुलि, करडि, हंदिगळन्नु कॊंदवनू इवने.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -156,6 +180,13 @@ It was he who slew the furious Rakshasas on the mountains of Gandhamadana, and p
 He who had been the keeper of thy horse is that slayer of foes called Nakula, and this one is Sahadeva, the keeper of thy kine. Both these sons of Madri are great car-warriors, possessed of great fame and beauty of person. These two bulls of the Bharata race, attired in handsome robes and decked in excellent ornaments, are a match for a thousand great car-warriors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न अश्वपालकनागिद्दवनु ई शत्रुनाशक नकुल. गोपालकनागिद्दवनु सहदेव. ई माद्रि पुत्ररु महाथरु.
+
+ई पुरुषश्रेष्ठरिब्बरू वस्त्राभरणगळिंद अलंकृतरु. रूपवंतरु. युशस्विगळु. साविरारु मंदि रथिकर समान शक्तियुळ्ळवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्चासीदश्वबन्धस्ते नकुलोऽयं परंतपः ।  
@@ -191,6 +222,11 @@ He who had been the keeper of thy horse is that slayer of foes called Nakula, an
 And even this lady of eyes like lotus-petals and slender-waist and sweet smiles is Drupada's daughter, thy wife's Sairindhri, for whose sake, O king, the Kichakas were slain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कमलद ऎसळुगळंतॆ कण्णुळ्ळवळू, सुंदर नडुवुळ्ळवळू, मधुर मुगुळ्नगॆयुळ्ळवळू आद ई सैरंध्रिये द्रौपदि. इवळिगागिये कीचकरु हतरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा पद्मपलाशाक्षी सुमध्या चारुहासिनी।  
@@ -211,6 +247,11 @@ And even this lady of eyes like lotus-petals and slender-waist and sweet smiles 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! नाने अर्जुन. नन्न विषय ईगागले निन्न किविगॆ बिद्दिदॆयष्टे? नानु भीमनिगॆ किरियनाद पार्थ. यमळरिगॆ हिरियनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनोऽहं महाराज व्यक्तं ते श्रोत्रमागतः।  
@@ -230,6 +271,11 @@ And even this lady of eyes like lotus-petals and slender-waist and sweet smiles 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! मक्कळु गर्भवासवन्नु कळॆयुवंतॆ नावु निन्न अरमनॆयल्लि सुखवागि अज्ञातवासवन्नु कळॆदॆवु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +313,11 @@ And even this lady of eyes like lotus-petals and slender-waist and sweet smiles 
 I am, O king, Arjuna who, it is evident, thou hast heard, is that son of Pritha, who is Bhima's junior and the senior of the twins! We have, O king, happily passed in thy abode the period of non-discovery, like infants in the womb!'
 
 "Vaisampayana continued, 'After Arjuna had pointed out those heroes--the five Pandavas, the son of Virata then spoke of Arjuna's prowess.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आ वीररु पंच पांडवरॆंदु अर्जुननु विवरिसिद नंतर विराटपुत्रनु अर्जुनन पराक्रमवन्नु वर्णिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -502,6 +553,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“इवनु जिंकॆगळ नडुवॆ सिंहदंतॆ अवरल्लि मुख्य मुख्यरादवरन्नॆल्ल कॊल्लुत्त वैरिगळ रथसमूहगळ नडुवॆ संचरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं स द्विषतां हन्ता मृगाणामिव केसरी।  
@@ -527,6 +583,11 @@ _उत्तरने कहा—_ पिताजी! ये ही वे �
 By him was slain a huge, infuriate elephant by means of a single arrow. Pierced by him, that huge beast having its flanks adorned with an armour of gold, fell down piercing the earth with his tusks.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवनु दॊड्ड आनॆयॊंदन्नु युद्धदल्लि ऒंदे बाणदिंद हॊडॆदु कॊंदनु. सुवर्णालंकृत गवसणिगॆगळिंद कूडिद आ अनॆयु दंतगळन्नूरि नॆलक्कॊरगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेन विद्धो मातङ्गो महानेकेषुणा हतः।  
@@ -550,6 +611,11 @@ By him was slain a huge, infuriate elephant by means of a single arrow. Pierced 
 <details><summary>Ganguli</summary>
 
 By him have the kine been recovered and the Kauravas vanquished in battle. My ears have been deafened by the blare of his conch.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवनु हसुगळन्नु गॆद्दनु. युद्धदल्लि कौरवरन्नु गॆद्दनु. इवन शंखध्वनियिंद नन्न किविगळु किवुडागिहोदवु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -588,6 +654,13 @@ It was by this hero of fierce deeds that Bhishma and Drona, along with Duryodhan
 "Uttara said, 'Worthy of our adorations and worship and respect, the time hath come for worshipping the illustrious sons of Pandu who deserve to be worshipped by us.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन आ मातन्नु केळि युधिष्ठिरन विषयदल्लि तप्पुमाडिद प्रतापशालि मत्स्यराजनु उत्तरनिगॆ मरुनुडिदनु.
+
+“पांडुपुत्रनन्नु प्रसन्ननागिसलु समय ऒदगिदॆयॆंदु भाविसुत्तेनॆ. निनगॆ ऒप्पिगॆयादरॆ पार्थनिगॆ उत्तरॆयन्नु कॊडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा मत्स्यराजः प्रतापवान्।  
@@ -620,6 +693,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तरनु हेळिदनु: “पांडवरु पूज्यरु. मान्यरु. अवरन्नु गौरविसुव काल ऒदगिबंदिदॆयॆंदु नन्न अभिप्राय. पूजायोग्यरू महाभाग्यशालिगळू आद पांडवरु सत्कारगॊळ्ळलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्याः पूज्याश्च मान्याश्च प्राप्तकालं च मे मतम्।  
@@ -650,6 +728,11 @@ _उत्तरने कहा—_ पिताजी! पाण्डवल�
 "Virata said, 'When brought under the foe's subjection in battle, it was Bhimasena that rescued me. My kine also have been recovered by Arjuna. It is through the might of their arms that we have obtained victory in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विराटनु हेळिदनु: “युद्धदल्लि शत्रुगळिगॆ वशनाद नन्नन्नु भीमसेननु बिडिसिदनु. अंतॆये हसुगळन्नु गॆद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं खल्वपि संग्रामे शत्रूणां वशमागतः।  
@@ -674,6 +757,11 @@ _विराट बोले—_ बेटा! मैं भी त्रिग
 <details><summary>Ganguli</summary>
 
 Such being the case, all of us, with our counsellors, shall propitiate Yudhishthira the son of Kunti.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवन बाहुबलदिंद नमगॆ युद्धदल्लि जयवुंटागिदॆ. नावॆल्लरू सचिवरॊडनॆ तम्मंदिरॊडगूडिद कुंतीपुत्र पांडवश्रेष्ठ युधिष्ठिरनन्नु प्रसन्नगॊळिसोण.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -707,6 +795,11 @@ Such being the case, all of us, with our counsellors, shall propitiate Yudhishth
 <details><summary>Ganguli</summary>
 
 Blessed be thou, with all thy brothers, O bull among the sons of Pandu. If, O king, we have ever said or done anything in ignorance to offend thee, it behoveth thee to forgive us. The son of Pandu is virtuous.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नावु तिळियदंतॆ एनन्नादरू आडिद्दरॆ ई राजनु अवॆल्लवन्नू क्षमिसबेकु. एकॆंदरॆ पांडुपुत्रनु धर्मात्मनु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -743,6 +836,13 @@ Blessed be thou, with all thy brothers, O bull among the sons of Pandu. If, O ki
 "Vaisampayana continued, 'Then the high-souled Virata, delighted greatly, approached king Yudhishthira and made an alliance with him, and offered him his whole kingdom together with the sceptre and treasury and metropolis. And addressing all the Pandavas, and especially Dhananjaya, the mighty king of the Matsyas repeatedly said, 'By good luck it is that I see you.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर विराटनु बहळ संतोषगॊंडु आ राजन बळि होगि ऒप्पंद माडिकॊंडनु. सेनॆ, कोश, पुरसहितवागि राज्यवन्नॆल्ल आ महात्मनु युधिष्ठिरनिगॆ बिट्टुकॊट्टनु.
+
+आग आ प्रतापशालि मत्स्यराजनु धनंजयनन्नु विशेषवागि पुरस्करिसुत्ता ऎल्ल पांडवरिगॆ “नन्न अदृष्ट! अदृष्ट!” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विराटः परमाभितुष्टः  
@@ -777,6 +877,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 And having again and again embraced Yudhishthira and Bhima and the sons of Madri, and smelt their heads, Virata, that owner of a large army, was not satiated with gazing at them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु युधिष्ठिर, भीम, मत्तु पांडव माद्रीपुत्रर नॆत्तियन्नु मूसि मत्तॆ मत्तॆ आलंगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुपाघ्राय मूर्धानं संश्लिष्य च पुनः पुनः।  
@@ -802,6 +907,11 @@ And having again and again embraced Yudhishthira and Bhima and the sons of Madri
 And being highly pleased, he said unto king Yudhishthira, 'By good luck it is that I see you safe from woods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सेनापति विराटनु अवर दर्शनदिंद तृप्तनागदे प्रीतियिंद राज युधिष्ठिरनिगॆ नुडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नातृप्यद् दर्शने तेषां विराटो वाहिनीपतिः।  
@@ -821,6 +931,11 @@ And being highly pleased, he said unto king Yudhishthira, 'By good luck it is th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नीवॆल्लरू दैववशात् काडिनिंद क्षेमवागि बंदिरि. आ दुरात्मरिगॆ गॊत्तागदंतॆ भाग्यवशात् कष्टकर अज्ञातवासवन्नु कळॆदिरि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -847,6 +962,11 @@ And being highly pleased, he said unto king Yudhishthira, 'By good luck it is th
 By good luck it is that ye have accomplished with difficulty the period of exile, undiscovered by those wicked wights. I make over my entire kingdom to the sons of Pritha, and what else I have. Let the sons of Pandu accept these without the slightest hesitation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरे! नन्न राज्य मत्तु इतर ऐश्वर्यवॆल्लवन्नू नीवु यावुदे शंकॆयिल्लदे स्वीकरिसि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं च राज्यं पार्थाय यच्चान्यदपि किञ्चन।  
@@ -870,6 +990,11 @@ By good luck it is that ye have accomplished with difficulty the period of exile
 <details><summary>Ganguli</summary>
 
 And let Dhananjaya, called also Savyasachin, accept the hand of Uttara: for that best of men is fit to be her lord.' Thus addressed, king Yudhishthira the just cast a look upon Dhananjaya, the son of Pritha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सव्यसाची धनंजयनु उत्तरॆयन्नु स्वीकरिसलि. आ पुरुषश्रेष्ठनु अवळिगॆ पतियागलु तक्कवनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -904,6 +1029,13 @@ And let Dhananjaya, called also Savyasachin, accept the hand of Uttara: for that
 And looked at by his brother, Arjuna said unto the Matsya king, 'O monarch, I accept thy daughter as my daughter-in-law. And alliance of this kind between the Matsya and the Bharatas is, indeed, desirable.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विराटनु हीगॆ हेळलु धर्मराजनु कुंतीपुत्र धनंजयनन्नु नोडिदनु. अण्णनु नोडिदाग अर्जुननु मत्स्यराजनिगॆ हेळिदनु:
+
+“राजन्! निन्न मगळन्नु सॊसॆयन्नागि नानु स्वीकरिसुत्तेनॆ. भारतवंशद श्रेष्ठराद नमगॆ मत्स्यवंशद ई संबंधवु उचितवे सरि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो धर्मराजः पार्थमैक्षद् धनंजयम्।  
@@ -915,6 +1047,11 @@ And looked at by his brother, Arjuna said unto the Matsya king, 'O monarch, I ac
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजा विराटके ऐसा कहनेपर धर्मराज युधिष्ठिरने कुन्तीनन्दन अर्जुनकी ओर देखा। भाईके देखनेपर अर्जुनने मत्स्यराजसे इस प्रकार कहा—‘राजन्! मैं आपकी पुत्रीको अपनी पुत्रवधूके रूपमें स्वीकार करता हूँ। मत्स्य और भरतवंशका यह सम्बन्ध सर्वथा उचित है’॥३५-३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि वैवाहिक पर्वदल्लि उत्तराविवाहप्रस्तानदल्लि अरवत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

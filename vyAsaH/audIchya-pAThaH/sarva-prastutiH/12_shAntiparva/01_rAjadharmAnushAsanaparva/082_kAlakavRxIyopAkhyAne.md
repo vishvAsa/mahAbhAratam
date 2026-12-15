@@ -14,6 +14,11 @@ title_full = "082 मन्त्रियोंकी परीक्षाक�
 
 मन्त्रियोंकी परीक्षाके विषयमें तथा राजा और राजकीय मनुष्योंसे सतर्क रहनेके विषयमें कालकवृक्षीय मुनिका उपाख्यान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मंत्रिगळ परीक्षाविषयदल्लि कालकवृक्षीयोऽपाख्यान (1-67).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "082 मन्त्रियोंकी परीक्षाक�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'This that I have told thee constitutes the first means. Listen now, O Bharata to the second means. That man who seeks to advance the interests of the king should always be protected by the king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भारत! इदु राजन प्रथम वृत्ति. अवन ऎरडनॆय वृत्तियन्नु केळु. राजन संपत्तन्नु वृद्धिगॊळिसुववनन्नु राजनु सदा रक्षिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! य�
 If a person, O Yudhishthira, that is paid or unpaid, comes to thee for telling thee of the damage done to thy treasury when its resources are being embezzled by a minister, thou shouldst grant him an audience in private and protect him also from the (impeached) minister. The ministers guilty of peculation seek, O Bharata, to slay such informants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! भारत! अमात्यने राजभंडारवन्नु कॊळ्ळॆहॊडॆयुव संदर्भदल्लि अदन्नु गमनिसिद राजसेवकनो अथवा सेवकनल्लदवनो राजकोशवु नष्टवागुत्तिरुवुदन्नु राजनिगॆ हेळिदरॆ अवनु अदन्नु रहस्यदल्लि केळि विषय तिळिसिदवनन्नु अमात्यनिंद रक्षिसबेकु. ई विषयवन्नु तिळिसिदवनन्नु अमात्यनु प्रायशः कॊंदे बिडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ह्रियमाणममात्येन भृत्यो वा यदि वा भृतः।  
@@ -94,6 +109,11 @@ If a person, O Yudhishthira, that is paid or unpaid, comes to thee for telling t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजकोशवन्नु कॊळ्ळॆहॊडॆयुववरु ऎल्लरू ऒट्टागि राजकोशद रक्षकनन्नु बाधिसुत्तिरुत्तारॆ. राजकोशद रक्षकनन्नु रक्षिसदे इद्दरॆ अवनु विनाशवन्ने हॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -118,6 +138,11 @@ If a person, O Yudhishthira, that is paid or unpaid, comes to thee for telling t
 <details><summary>Ganguli</summary>
 
 They who plunder the royal treasury combine together for opposing the person who seeks to protect it, and if the latter be left unprotected, he is sure to be ruined.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद मुनि कालवृक्षीय मत्तु कौसल्यर संवादवन्नु उदाहरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -145,6 +170,11 @@ They who plunder the royal treasury combine together for opposing the person who
 In this connection also an old story is cited of what the sage Kalakavrikshiya had said unto the king of Kosala. It hath been heard by us that once on a time the sage Kalakavrikshiya came to Kshemadarsin who had ascended the throne of the kingdom of Kosala.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षेमदर्शिनियु कोसलद अधिपत्यवन्नु पडॆदुकॊंडाग मुनि कालकवृक्षीयनु अल्लिगॆ बंदनॆंदु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कोसलानामाधिपत्यं सम्प्राप्तं क्षेमदर्शिनम् ।  
@@ -168,6 +198,11 @@ In this connection also an old story is cited of what the sage Kalakavrikshiya h
 <details><summary>Ganguli</summary>
 
 Desirous of examining the conduct of all the officers of Kshemadarsin, the sage, with a crow kept within a cage in his hand, repeatedly travelled through every part of that king's dominions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ मुनियु ऒंदु कागॆयन्नु पंजरदल्लि बंधिसि क्षेमदर्शिनिय देशद परिस्थितियन्नु तिळियलोसुग राज्यादंत अनेक बारि संचरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -200,6 +235,11 @@ Desirous of examining the conduct of all the officers of Kshemadarsin, the sage,
 And he spoke unto all the men and said, 'Study, ye the corvine science. The crows tell me the present, the past, and the future.' Proclaiming this in the kingdom, the sage, accompanied by a large number of men, began to observe the misdeeds of all the officers of the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“वायसीविद्यॆयन्नु कलियिरि. नन्न कागॆगळु हिंदिन, मुंदागुव मत्तु ईग आगुत्तिरुव विषय ऎल्लवन्नू ननगॆ यथावत्तागि हेळुत्तवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधीध्वं वायसीं विद्यां शंसन्ति मम वायसाः।  
@@ -219,6 +259,11 @@ And he spoke unto all the men and said, 'Study, ye the corvine science. The crow
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळुत्ता अवनु तिरुगाडि अनेक पुरुषर अभिप्रायगळन्नु संग्रहिसिदनु. हागॆये अवनु राजकार्यदल्लि नियुक्तरागिद्द समस्त कर्मचारिगळ दुष्कर्मगळन्नू प्रत्यक्ष नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -250,6 +295,11 @@ And he spoke unto all the men and said, 'Study, ye the corvine science. The crow
 <details><summary>Ganguli</summary>
 
 Having ascertained all the affairs in respect of that kingdom, and having learnt that all the officers appointed by the king were guilty of malversation, the sage, with his crow, came to see the king. Of rigid vows, he said unto the king, 'I know everything (about thy kingdom).' Arrived at the presence of the king, he said unto his minister adorned with the insignia of his office that he had been informed by his crow that the minister had done such a misdeed in such a place, and that such and such persons know that he had plundered the royal treasury.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ संशितव्रतनु आ राष्ट्रद ऎल्ल आगुहोगुगळन्नू तिळिदुकॊंडु मत्तु अल्लल्लि राजकार्ययुक्तर अपचारगळॆल्लवन्नू तिळिदुकॊंडु अवनु आ कागॆयन्नु हिडिदुकॊंडु राजनन्नु नोडलु नानु सर्वज्ञ ऎंदु हेळिकॊळ्ळुत्ता आगमिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -288,6 +338,11 @@ Having ascertained all the affairs in respect of that kingdom, and having learnt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु राजा कौसल्यन बळिबंदु समलंकृतनागिद्द अमात्यनिगॆ कागॆय मातो ऎन्नुवंतॆ ई मातुगळन्नाडिदनु: “इंतह स्थळदल्लि नीनु राजधनवन्नु अपहरिसिरुवॆ. नीनु अपहरिसिरुवुदन्नु इंतिंतह अधिकारिगळु तिळिदिरुत्तारॆ. नीनीग राजकोशद कळ्ळनागिद्दीयॆ ऎंदु नन्न ई कागॆयु हेळुत्तिदॆ. नीनु ईगले ई अपरादवन्नु ऒप्पिको.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +386,11 @@ Having ascertained all the affairs in respect of that kingdom, and having learnt
 'My crow tells me this. Admit or prove the falsehood of the accusation quickly.' The sage then proclaimed the names of other officers who had similarly been guilty of embezzlement, adding, 'My crow never says anything that is false.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु अन्य राजकोशापहारकर हॆसरुगळन्नू हेळिदनु. अवन मातु यावुदू सुळ्ळागिद्दुदु ऎल्लिंदलू केळिबंदिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथान्यानपि स प्राह राजकोशहरांस्तदा।  
@@ -354,6 +414,11 @@ Having ascertained all the affairs in respect of that kingdom, and having learnt
 <details><summary>Ganguli</summary>
 
 Thus accused and injured by the sage, all the officers of the king, O thou of Kuru's race, (united together and) pierced his crow, while the sage slept, at night.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरूद्वह! अवनिंद अपमानितराद ऎल्ल राजकर्मचारिगळू रात्रियल्लि अवनु मलगिद्दाग कालकवृक्षीयन अ कागॆयन्नु कॊंदुहाकिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -386,6 +451,11 @@ Thus accused and injured by the sage, all the officers of the king, O thou of Ku
 Beholding his crow pierced with a shaft within the cage, the regenerate Rishi, repairing to Kshemadarsin in the morning said unto him, 'O king, I seek thy protection.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बॆळिग्गॆ पंजरदल्लि बाणदिंद हॊडॆयल्पट्ट कागॆयन्नु नोडि ब्राह्मणनु क्षेमदर्शिगॆ ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वायसं तु विनिर्भिन्नं दृष्ट्वा बाणेन पञ्जरे।  
@@ -405,6 +475,11 @@ Beholding his crow pierced with a shaft within the cage, the regenerate Rishi, r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“राजन्! प्रभु प्राणधनेश्वरनाद निन्नल्लि अभयवन्नु याचिसुत्तिद्देनॆ. नीनु अनुज्ञॆयन्नु नीडिदरॆ निनगॆ हितकरवाद मातन्नु हेळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -430,6 +505,11 @@ Beholding his crow pierced with a shaft within the cage, the regenerate Rishi, r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मित्रार्थ सर्वभावदिंद बंदिरुव नानु राजकर्मचारिगळिंद संतप्तनागिद्देनॆ. इवरु निन्न धनवन्नु अपहरिसुत्तारॆ ऎंदु ऎच्चरिसलु बंदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मित्रार्थमभिसंतप्तो भक्त्या सर्वात्मनाऽऽगतः ।
@@ -451,6 +531,13 @@ Beholding his crow pierced with a shaft within the cage, the regenerate Rishi, r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सारथियादवनु उत्तम कुदुरॆयन्नु हुरिदुंबिसुवंतॆ प्रजॆगळ हितक्कागि मत्तु मित्रनिगागुत्तिद्द हानियन्नु सहिसलारदे ऎच्चरिसलु बंदिद्देनॆ.
+
+ऐश्वर्यवन्नु बयसुववनु नित्यवू तन्न ऒळितन्ने बयसुव पुरुषन मत्तु सुहृदयन विषयदल्लि क्षमॆयन्नु ताळबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -491,6 +578,11 @@ Beholding his crow pierced with a shaft within the cage, the regenerate Rishi, r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु अवनिगॆ उत्तरिसिदनु: “इदेनु नीनु नन्नल्लि हेळुत्तिरुवुदु? नन्न हितदल्लि निरतनादवनन्नु नानु हेगॆ ताने क्षमिसदिरलि? ब्राह्मण! हेळबेकॆंदिरुवुदन्नु भयविल्लदे हेळु. विप्र! नीनु ननगॆ एनन्नु हेळुत्तीयो अदन्नु माडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं राजा प्रत्युवाचेदं यत् किंचिन्मां भवान् वदेत्।  
@@ -525,6 +617,11 @@ Thou art all-powerful and thou art the master of the lives and wealth of all. If
 "The sage said, 'Ascertaining the merits and faults of thy servants, as also the: dangers thou incurrest at their hands, I have come to thee, impelled by my devotion, for representing everything to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुनियु हेळिदनु: “निन्न सेवकरु निनगॆ माडुत्तिरुव अन्यायगळन्नु मत्तु अवर कडॆयिंद निनगिरुव भयवन्नु तिळिदुकॊंडु भक्तियिंद अदर कुरितु हेळलु निन्न बळि बंदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञात्वा पापानपापांश्च भृत्यतस्ते भयानि च।  
@@ -556,6 +653,11 @@ _मुनि बोले—_ महाराज! आपके कर्मच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजसेवकर कार्यवु दोषयुक्तवादुदॆंदु मॊदले आचार्यरु हेळिरुत्तारॆ. राजनॊंदिगॆ जीविसुवुदु गतियिल्लदवरु गतिबेकॆंदु माडुव कॆलसवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -589,6 +691,13 @@ _मुनि बोले—_ महाराज! आपके कर्मच�
 The teachers (of mankind) have of old declared what the curses are, O king, of those that serve others. The lot of those that serve the king is very painful and wretched. He who has any connection with kings is to have connection with snakes of virulent poison. Kings have many friends as also many enemies. They that serve kings have to fear all of them. Every moment, again, they have fear from the king himself, O monarch. A person serving the king cannot (with impunity) be guilty of heedlessness in doing the king's work.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन संगवु सर्पगळॊडनॆ सरसवाडुवंतॆ मत्तु राजनिगॆ अनेक मित्ररू शत्रुगळू इरुत्तारॆंदू हेळुत्तारॆ.
+
+राजोपजीविगळिगॆ अवरॆल्लर भयवू इरुत्तदॆ ऎंदु हेळुत्तारॆ. अल्लदे राजनिंदलू क्षण-क्षणक्कू भयविद्दे इरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आशीविषैश्च तस्याहुः संगतं यस्य राजभिः।  
@@ -615,6 +724,11 @@ The teachers (of mankind) have of old declared what the curses are, O king, of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महीपतिय समीपदल्लिरुववनु यावागलू यावुदे प्रमादवन्नु माडबारदु. तनगॆ ऒळ्ळॆयदन्नु बयसुववरु प्रमादवादुदन्नु ऎंदू माडबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -647,6 +761,11 @@ The teachers (of mankind) have of old declared what the curses are, O king, of t
 Indeed, a servant who desires to win prosperity should never display heedlessness in the discharge of his duties. His heedlessness may move the king to wrath, and such wrath may bring down destruction (on the servant).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎच्चरतप्पि नडॆदुकॊंडरॆ राजनु स्खलितनागबहुदु. अवनु स्खलितनादरॆ जीवितवे इल्लवागबहुदु. राजन बळियिरुववनु धग-धगिसुव बॆंकिय समीपदल्लि हेगो हागॆ ऎच्चरदिंदिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रमादाद्धि स्खलेद् राजा स्खलिते नास्ति जीवितम्।  
@@ -677,6 +796,11 @@ Indeed, a servant who desires to win prosperity should never display heedlessnes
 Carefully learning how to behave himself, one should sit in the presence of the king as he should in the presence of a blazing fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्राण-धनेश्वर प्रभु राजनन्नु क्रुद्ध सर्पदंतॆये नित्यवू प्रयत्नपट्टु, इल्लदिद्दरॆ नाने इल्लवागुत्तेनॆंब भयदिंद, उपचार माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आशीविषमिव क्रुद्धं प्रभुं प्राणधनेश्वरम्।  
@@ -701,6 +825,11 @@ Carefully learning how to behave himself, one should sit in the presence of the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बायिंद कॆट्ट मातु बरबारदु. कॆट्ट कॆलसवन्नु माडबारदु. यावुदन्नु माडिदरॆ एनागुवुदो ऎंदु शंकॆयिंदले इरबेकु. राजन ऎदिरु बेकाद हागॆ निंतुकॊळ्ळबारदु. बेकाद हागॆ कुळितुकॊळ्ळबारदु. हेगादरू ओडाडिकॊंडिरबारदु. राजन ऎदिरु अंगचेष्टॆगळन्नू संकेतगळन्नू माडबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -735,6 +864,11 @@ Prepared to lay down life itself at every moment, one should serve the king atte
 He should always fear to indulge in evil speeches before the king, or to sit cheerlessly or in irreverent postures, or to wait in attitudes of disrespect or to walk disdainfully or display insolent gestures and disrespectful motions of the limbs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रसादित राजनु देवतॆयंतॆये ऎल्लवन्नू माडुत्तानॆ. इल्लवादरॆ वैश्वानरनंतॆ क्रुद्धनागि कुलसमेत सुट्टुबिडबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवतेव हि सर्वार्थान् कुर्याद् राजा प्रसादितः।  
@@ -754,6 +888,11 @@ He should always fear to indulge in evil speeches before the king, or to sit che
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! हीगॆ मयनु हेळिदनु. अवनु हेळिदुदु यथार्थवागिरुवुदरिंद नानू निनगॆ इदन्न् पुनः पुनः हेळुत्तिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -785,6 +924,11 @@ He should always fear to indulge in evil speeches before the king, or to sit che
 If the king becomes gratified, he can shower prosperity like god. If he becomes enraged, he can consume to the very roots like a blazing fire. This, O king, was said by Yama. Its truth is seen in the affairs of the world. I shall now (acting according to these precepts) do that which would enhance thy prosperity. Friends like ourselves can give unto friends like thee the aid of their intelligence in seasons of peril.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नन्नंतह अमात्यनु आपत्कालदल्लि राजनिगॆ बुद्धिसहाय माडुत्तारॆ. नन्न कागॆयू हागॆये इत्तु. आदरॆ ईग अदु सत्तुहोगिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददात्यस्मद्विधोऽमात्यो बुद्धिसाहाय्यमापदि ।  
@@ -809,6 +953,11 @@ If the king becomes gratified, he can shower prosperity like god. If he becomes 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई कागॆयु सत्तिदुदक्कॆ नानु निन्नन्नु निंदिसलारॆ. निनगॆ प्रियरादवरन्नू नानु निंदिसुवुदिल्ल. निनगॆ हितरु मत्तु अहितरु यारु ऎन्नुवुदन्नु नीनु प्रत्यक्षवागि तिळिदुकॊळ्ळबेकु. परोक्षमतियागबेड.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -841,6 +990,11 @@ If the king becomes gratified, he can shower prosperity like god. If he becomes 
 This crow of mine, O king, has been slain for doing thy business. I cannot, however, blame thee for this. Thou art not loved by those (that have slain this bird). Ascertain who are thy friends and who thy foes. Do everything thyself without surrendering thy intelligence to others. They who are on thy establishment are all peculators. They do not desire the good of thy subjects.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न धनवन्नु कदियुववरु निन्न भवनदल्लिये वासवागिद्दारॆ. अवरु प्रजॆगळ अभिवृद्धियन्नु बयसुत्तिल्ल. अंथवरॊंदिगॆ नन्न वैरवुंटागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये त्वादानपरा एव वसन्ति भवतो गृहे।  
@@ -865,6 +1019,11 @@ This crow of mine, O king, has been slain for doing thy business. I cannot, howe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! निन्न विनाशद नंतर राज्यवन्नु बयसुववरु ऒळगिनवर सहायदिंदले कार्यसिद्धियन्नु पडॆयुत्तारॆ. अन्यथा अल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -894,6 +1053,11 @@ This crow of mine, O king, has been slain for doing thy business. I cannot, howe
 <details><summary>Ganguli</summary>
 
 I have incurred their hostility.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! प्रभो! अंथह ऒळगिनवर भयदिंदले नानु अन्य आश्रमक्कॆ होगुत्तेनॆ. नन्न मेलॆ अवरु बिट्ट बाणवु ई कागॆय मेलॆ बिद्दुबिट्टितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -928,6 +1092,11 @@ Conspiring with those servants that have constant access to thee they covet the 
 I have no worldly desire, yet those persons of deceitful intentions have shot this shaft at my crow, and have, O lord, despatched the bird to Yama's abode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! मोसगाररु नन्न कागॆयन्नु यमसादनक्कॆ कळुहिसिदरु. नन्न तपोदीर्घ दृष्टियिंद नानु इदन्नु कंडॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 छद्मकामैरकामस्य गमितो यमसादनम् ।  
@@ -957,6 +1126,11 @@ I have no worldly desire, yet those persons of deceitful intentions have shot th
 <details><summary>Ganguli</summary>
 
 I have seen this, O king, with eyes whose vision has been improved by penances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बडपायि कागॆय सहायदिंद नानु मीनु, मॊसळॆ, तिमि, मत्तु तिमिंगिलगणगळिंद तुंबिरुव ई नदियन्नु दाटिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -989,6 +1163,11 @@ I have seen this, O king, with eyes whose vision has been improved by penances.
 With the assistance of this single crow I have crossed this kingdom of thine that is like a river abounding with alligators and sharks and crocodiles and whales.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मोटुमरगळिंदलू, कल्लु-मुळ्ळुगळिंदलू, व्याघ्र-सिंह-आनॆगळ गुंपुगळिंदलू हिमवत्पर्वतद गुहॆयंति ई निन्न राज्यवु दुरासदवू प्रवेशिसलु कष्टसाद्यवू आगिबिट्टिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थाण्वश्मकण्टकवतीं सिंहव्याघ्रसमाकुलाम् ।  
@@ -1017,6 +1196,11 @@ With the assistance of this single crow I have crossed this kingdom of thine tha
 <details><summary>Ganguli</summary>
 
 Indeed, with the assistance of that bird, I have passed through thy dominions like unto a Himalayan valley, impenetrable and inaccessible in consequence of trunks of (fallen) trees and scattered rocks and thorny shrubs and lions and tigers and other beasts of prey. The learned say that a region inaccessible in consequence of gloom can be passed through with the aid of a light, and a river that is unfordable can be crossed by means of a boat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पंजिन बॆळकिनिंद अंधकारमय दुर्गवन्नु प्रवेशिसबहुदु. दोणियिंद नीरन्नु दाटबहुदु. आदरॆ राजदुर्गवन्नु प्रवेशिसुव उपायवन्नु पंडितरु तिळिदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1055,6 +1239,11 @@ Indeed, with the assistance of that bird, I have passed through thy dominions li
 No means, however, exist for penetrating or passing through the labyrinth of kingly affairs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न ई राज्यवु अतिगहनवागिदॆ. अंधकारद कत्तलॆयिंद आवृतवागिदॆ. नीने विश्वासवन्निडलु शक्यनागदिरलु नन्न विषयदल्लि हेळुवुदेनिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गहनं भवतो राज्यमन्धकारं तमोऽन्वितम्।  
@@ -1091,6 +1280,11 @@ No means, however, exist for penetrating or passing through the labyrinth of kin
 Thy kingdom is like an inaccessible forest enveloped with gloom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद ई देशदल्लि वासमाडुवुदरिंद यारिगू कल्याणवुंटागुवुदिल्ल. एकॆंदरॆ इल्लि सुकृतरिगू दुष्कृतरिगू वधॆये दॊरॆयुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतो नायं शूभो वासस्तुल्ये सदसती इह।  
@@ -1124,6 +1318,11 @@ Thou (that art the lord of it) canst not trust it. How then can I? Good and evil
 A man of sense should leave this country soon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+न्यायवागि नोडिदरॆ दुष्कृतनिगॆ शिक्षॆयागबेकु. यावुदे कारणदिंदलू सुकृतनिगॆ वधॆयागबारदु. आदुदरिंद निन्न देशदल्लि बहळ काल इरुवुदु युक्तवल्ल. तिळिदवरु बेगने निन्न राज्यवन्नु बिट्टु होगबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न्यायतो दुष्कृते घातः सुकृते न कथंचन।  
@@ -1147,6 +1346,11 @@ A man of sense should leave this country soon.
 <details><summary>Ganguli</summary>
 
 There is a river, O king, of the name of Sita. Boats sink in it. This thy kingdom is like that river.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! सीता ऎंब हॆसरिन नदियल्लि दोणिगळे मुळुगिहोगुत्तवॆ. हागॆये इल्लियू कूड राजनन्नु आपत्तिनिंद पारुमाडबेकॆंदु बयसुववरु नाशहॊंदुत्तारॆ. निन्न ई राज्यवु ऎल्लरन्नू घातिगॊळिसुव ऒंदु दॊड्ड बलॆयंतिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1179,6 +1383,11 @@ There is a river, O king, of the name of Sita. Boats sink in it. This thy kingdo
 An all-destructive net seems to have been cast around it. Thou art like the fall that awaits collectors of honey, or like attractive food containing poison. Thy nature now resembles that of dishonest men and not that of the good. Thou art like a pit, O king, abounding with snakes of virulent poison.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु प्रपातदल्लि कट्टिरुव जेनुगूडिनंतिरुवॆ. विषसंयुत भोजनदंतिरुवॆ. निन्न भाववु दुर्जनरद्दंतिदॆ. सत्पुरुषरंतॆ नीनु वर्तिसुत्तिल्ल. पार्थिव! हावुगळिंद परिवृतवाद बावियंतिरुवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मधुप्रपातो हि भवान् भोजनं विषसंयुतम्।  
@@ -1208,6 +1417,11 @@ An all-destructive net seems to have been cast around it. Thou art like the fall
 <details><summary>Ganguli</summary>
 
 Thou resemblest, O king, a river full of sweet water but exceedingly difficult of access, With steep banks overgrown with Kariras and thorny canes. Thou art like a swan in the midst of dogs, vultures and jackals.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ऎत्तर तीरवुळ्ळ जल्लॆ-बॆत्तगळिंद मुच्चल्पट्ट, नीरन्नु कुडियलु कष्टसाध्यवाद मधुर पानीय नदियंतॆ नीनिद्दीयॆ. नायि, हद्दु मत्तु गुळ्ळेनरिगळिंद आवृतवागिरुव राजहंसदंतिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1252,6 +1466,13 @@ Thou resemblest, O king, a river full of sweet water but exceedingly difficult o
 Grassy parasites, deriving their sustenance from a mighty tree, swell into luxuriant growth, and at last covering the tree itself overshadow it completely. A forest conflagration sets in, and catching those grassy plants first, consumes the lordly tree with them. Thy ministers, O king, resemble those grassy parasites of which I speak.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महावृक्षद बळियल्लि हुट्टिद गिडवॊंदु अदन्ने अवलंबिसि बॆळॆदु आ मरवन्ने संपूर्णवागि आवरिसि बिडुत्तदॆ.
+
+अग्नियु ऒणगिद आ गिडक्कॆ हत्तिकॊंडु क्षणमात्रदल्लि अदक्कॆ आश्रयवन्नित्तिद्द महावृक्षवन्ने सुट्टुहाकुत्तदॆ. ई उपमॆयु निनग अन्वयिसुत्तदॆ. आदुदरिंद परिशोधिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वगृध्रगोमायुयुतो राजहंससमो ह्यसि ॥ ४८ ॥  
@@ -1288,6 +1509,11 @@ Grassy parasites, deriving their sustenance from a mighty tree, swell into luxur
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! निन्निंदले अधिकारिगळागि माडल्पट्ट मत्तु निन्निंदले परिपालितराद अवरु कपटतनदिंद निनगॆ प्रियवादवुगळन्नु नाशमाडुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया चैव कृता राजन् भवता परिपालिताः।  
@@ -1312,6 +1538,11 @@ Grassy parasites, deriving their sustenance from a mighty tree, swell into luxur
 <details><summary>Ganguli</summary>
 
 Do thou check and correct them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन सहजीविगळ शीलवन्नु परीक्षिसलु नानु यारिगू शंकॆयुंटागदंतॆ अप्रमत्तनागिद्दुकॊंडु – सर्पविरुव मनॆयल्लि अथवा वीरपत्निय मनॆयल्लि इरुवंतॆ – निन्न अरमनॆयल्लि उळिदुकॊंडॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1344,6 +1575,11 @@ Do thou check and correct them.
 <details><summary>Ganguli</summary>
 
 They have been nourished by thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! राजनु जितेंद्रियने? सेवकरु इवन अधीनरागिरुवरे? प्रजॆगळिगॆ राजन मेलॆ प्रीतियिदॆये? राजनादरो प्रजॆगळन्नु प्रीतिसुत्तिद्दानॆये? इदन्नु तिळिदुकॊळ्ळले नानु निन्न बळि बंदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1387,6 +1623,11 @@ They have been nourished by thee.
 But conspiring against thee, they are destroying thy prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हसिवॆयादवनिगॆ भोजनवु हेगो हागॆ नीनु ननगॆ अत्यंत प्रियनागिरुवॆ. आदरॆ निन्न अमात्यरु ननगॆ – बायारिकयिल्लदवनिगॆ नीरु हेगो हागॆ – रुचिसुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य मे रोचते राजन् क्षुधितस्येव भोजनम्।  
@@ -1412,6 +1653,11 @@ But conspiring against thee, they are destroying thy prosperity.
 Concealing (from thee) the faults of thy servants, I am living in thy abode in constant dread of danger, even like a person living in a room with a snake within it or like the lover of a hero's wife. My object is to ascertain the behaviour of the king who is my fellow-lodger.
 
 I wish to know whether the king has his passions under control, whether his servants are obedient to him, whether he is loved by them, and whether he loves his subjects. For the object of ascertaining all these points, O best of kings, I have come to thee. Like food to a hungry person, thou hast become dear to me. I dislike thy ministers, however, as a person whose thirst has been slaked dislikes drink. They have found fault with me because I seek thy good.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु निन्न हितचिंतकनागिरुवॆनॆंब कारणदिंदले निन्न अधिकारिगळु नन्नल्लि दोषवॆणिसिद्दारॆ. इदल्लदे बेरॆ याव कारणवू इल्लवॆन्नुवुदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1445,6 +1691,11 @@ I wish to know whether the king has his passions under control, whether his serv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिगॆ द्रोहवॆन्नसगदिद्दरू अवरिगॆ नन्न मेलॆ दोषदृष्टिये इदॆ. बालवन्नु कळॆदुकॊंडु कुपितवागिरुव सर्पक्कॆ भयपडुवंतॆ कॆट्ट शत्रुविन कुरितु भयपडबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1487,6 +1738,11 @@ I wish to know whether the king has his passions under control, whether his serv
 I have no doubt that there is no other cause for that hostility of theirs to me. I do not cherish any hostile intentions towards them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “ब्राह्मणश्रेष्ठ! निनगॆ विशेष रक्षणॆयन्नु कॊडुत्तेनॆ. विशेषवागि सत्करिसुत्तेनॆ. नन्निंद पूजितनागि नन्न अरमनॆयल्लि इन्नू हॆच्चु समय वासिसिरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयसा परिहारेण सत्कारेण च भूयसा।  
@@ -1506,6 +1762,11 @@ _राजाने कहा—_ विप्रवर! आपपर आने�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण! नीनु नन्न मनॆयल्लिरुवुदन्नु यारु इच्छसुवुदिल्लवो अवरु इन्नु मुंदॆ नन्न मनॆयल्लिये इरलाररु. अवरन्नु दमनमाडलु एनु माडबेकॆंदु नीने योचिसि हेळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1532,6 +1793,11 @@ _राजाने कहा—_ विप्रवर! आपपर आने�
 I am engaged in only marking their faults.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवन्! दुष्कृतरिगॆ हेगॆ दंडिसबेकु मत्तु सुकृतवन्नु हेगॆ माडबेकु ऎन्नुवुदन्नु नीने योचिसि नन्नन्नु तॊडगिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा स्यात् सुधृतो दण्डो यथा च सुकृतं कृतम्।  
@@ -1556,6 +1822,11 @@ I am engaged in only marking their faults.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मुनियु हेळिदनु: “ई दोषवन्नु बहिरंग पडिसबेड. ऒब्बॊब्बरन्नू दुर्बलरन्नागि माडु. अनंतर कारणवन्नु तिळिदु प्रतियॊब्ब पुरुषनन्नू शिक्षिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1585,6 +1856,11 @@ _मुनिने कहा—_ राजन्! पहले तो कौए
 <details><summary>Ganguli</summary>
 
 As one should fear a wounded snake, every one should fear a foe of wicked heart!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदे दोषदिंद कूडिद अनेकरु ऒंदागि मुळ्ळुगळ राशियन्ने पुडिमाडबल्लरु. राजन्! नम्म ई मंत्रालोचनॆयु बहिरंगवागिबिडबहुदॆंब भयदिंदले नानु निनगॆ ई मातन्नु हेळुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1625,6 +1901,11 @@ As one should fear a wounded snake, every one should fear a foe of wicked heart!
 "The sage said, 'Shutting thy eyes in the first instance to this offence of theirs (viz., the slaughter of the crow), do thou weaken them one by one. Prove their faults then and strike them one after another. When many persons become guilty of the same offence, they can, by acting together, soften the very points of thorns. Lest thy ministers (being suspected, act against thee and) disclose thy secret counsels, I advise thee to proceed with such caution. As regards ourselves, we are Brahmanas, naturally compassionate and unwilling to give pain to any one. We desire thy good as also the good of others, even as we wish the good of ourselves. I speak of myself, O king! I am thy friend.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नावादरो ब्राह्मणरु. मृदुदंडरु. कृपालुगळु. नमगॆ हेगो हागॆ निनगू मत्तु इतररिगू शुभवन्ने बयसुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयं तु ब्राह्मणा नाम मृदुदण्डाः कृपालवः।  
@@ -1648,6 +1929,11 @@ As one should fear a wounded snake, every one should fear a foe of wicked heart!
 <details><summary>Ganguli</summary>
 
 I am known as the sage Kalakavrikshiya. I always adhere to truth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नान्यारॆंदु हेळुत्तेनॆ. नानु निन्न संबंधियु. मुनि कालकवृक्षीयनॆंदु नन्न हॆसरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1675,6 +1961,13 @@ I am known as the sage Kalakavrikshiya. I always adhere to truth.
 <details><summary>Ganguli</summary>
 
 Thy sire regarded me lovingly as his friend.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न तंदॆय सम्मत सत्यसंगर सखनागिद्दॆनु. राजन्! निन्न तंदॆयु स्वर्गगतनाद नंतर निन्न राज्यक्कॆ दॊड्ड आपत्तु ऒदगि बंदितु.
+
+आग सर्वकामनॆगळन्नू परित्यजिसि तपस्सन्नु तपिसिदॆनु. निन्न मेलिन स्नेहदिंद पुनः निन्न बळि बंदिद्देनॆ. पुनः नीनु विपत्तिनल्लि सिलुकबारदॆंदु निनगॆ इदन्नु हेळुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1711,6 +2004,11 @@ Thy sire regarded me lovingly as his friend.
 When distress overtook this kingdom during the region of thy sire, O king, I performed many penances (for driving it off), abandoning every other business. From my affection for thee I say this unto thee so that thou mayst not again commit the fault (of reposing confidence on undeserving persons). Thou hast obtained a kingdom without trouble. Reflect upon everything connected with its weal and woe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुःख-सुखगळॆरडन्नू नीनु कंडिरुवॆ. दैवयोगदिंद राज्यवन्नू पडॆदुकॊंडिरुवॆ. राजन्! राज्यभारवन्नु अमात्यरिगॆ वहिसि नीनु इंतह प्रमादवन्नेकॆ माडुत्तिरुवॆ?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभे दृष्ट्वा दुःखसुखे राज्यं प्राप्य यदृच्छया।  
@@ -1739,6 +2037,11 @@ When distress overtook this kingdom during the region of thy sire, O king, I per
 <details><summary>Ganguli</summary>
 
 Thou hast ministers in thy kingdom. But why, O king, shouldst thou be guilty of heedlessness?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आ ब्राह्मणर्षभनन्नु पुरोहितनन्नागि माडिकॊंड नंतर आ राजकुलदल्लि पुनः अभिवृद्धिय नांदियायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1771,6 +2074,11 @@ Thou hast ministers in thy kingdom. But why, O king, shouldst thou be guilty of 
 After this, the king of Kosala took a minister from the Kshatriya order, and appointed that bull among Brahmanas (viz., the sage Kalakavrikshiya) as his Purohita. After these changes had been effected, the king of Kosala subjugated the whole earth and acquired great fame. The sage Kalakavrikshiya worshipped the gods in many grand sacrifices performed for the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुनि कालकवृक्षीयनु यशस्वी कौसल्यनन्नु भूमिय एकच्छत्र साम्राटनन्नागि माडि अवनिंद उत्तम क्रतुगळन्नु माडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकच्छत्रां महीं कृत्वा कौसल्याय यशस्विने।  
@@ -1801,6 +2109,11 @@ After this, the king of Kosala took a minister from the Kshatriya order, and app
 Having listened to his beneficial counsels, the king of Kosala conquered the whole earth and conducted himself in every respect as the sage directed.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अवन हितवचनवन्नु केळि कौसल्यनु भूमियन्ने जयिसिदनु. अवनु हेळिदंतॆये राजनु नडॆदुकॊंडनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हितं तद्‌वचनं श्रुत्वा कौसल्योऽप्यजयन्महीम्।  
@@ -1810,6 +2123,11 @@ Having listened to his beneficial counsels, the king of Kosala conquered the who
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भारत! कोसलराजने भी पुरोहितका हितकारी वचन सुना और उन्होंने जैसा कहा, वैसा ही किया। इससे उन्होंने समस्त भूमण्डलपर विजय प्राप्त कर ली॥७०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांति पर्वद राजधर्म पर्वदल्लि अमात्यपरीक्षायां कालकवृक्षीयोपाख्यान ऎन्नुव ऎंभत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

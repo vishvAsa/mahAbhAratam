@@ -14,6 +14,11 @@ title_full = "039 स्त्रियोंकी रक्षाके वि
 
 स्त्रियोंकी रक्षाके विषयमें युधिष्ठिरका प्रश्न
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दोषगळिंद कूडिरुव स्त्रीयरन्नु रक्षिसुवुदर कुरितु युधिष्ठिरनु भीष्मनन्नु प्रश्निसुवुदु (1-12).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "039 स्त्रियोंकी रक्षाके वि
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'All men, O king, in this world, are seen to attach themselves to women, overcome by the illusion that is created by the divine Being. Similarly, women too are seen to attach themselves to men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पार्थिव! ई लोकद मानवरु दैवनिर्मित मोहदिंद आविष्टरागि सदा स्त्रीयरल्लिये आसक्तियुळ्ळवरागिरुत्तारॆ. स्त्रीयरू कूड पुरुषरल्लि आसक्तियुळ्ळवरागिरुत्तारॆ. इदु प्रत्यक्षवागिये इदॆ. लोकवे इदक्कॆ साक्षियागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -79,6 +89,11 @@ All this is seen taking place everywhere in the world. On this subject a doubt e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई विषयदल्लि नन्न हृदयदल्लि तीव्र संशयवुंटागिदॆ. कुरुनंदन! इंथह स्त्रीयरॊंदिगॆ नररु हेगॆ कूडुत्तारॆ? स्त्रीयरु ऎंथह पुरुषरल्लि अनुरक्तरू अथवा पुनः विरक्तरू आगुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथमासां नराः सङ्गं कुर्वते कुरुनन्दन।  
@@ -104,6 +119,11 @@ All this is seen taking place everywhere in the world. On this subject a doubt e
 Like kine ever seeking pastures new women seek new men one after another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! यौवनदिंद उन्मत्तळागिरुव स्त्रीयन्नु पुरुषनु हेगॆ ताने रक्षिसबल्लनु? इदन्नु ननगॆ हेळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति ताः पुरुषव्याघ्र कथं शक्यास्तु रक्षितुम्।  
@@ -123,6 +143,11 @@ Like kine ever seeking pastures new women seek new men one after another.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गोवुगळु हॊस हुल्लुगळन्नु हेगो हागॆ स्त्रीयरु हॊस हॊस पुरुषरन्नु हुडुकुत्तले इरुत्तारॆ. स्वेच्छाचारी स्त्रीयरु हीगॆ पतियन्नु वंचिसुत्तले इरुत्तारॆ. अंथवर कैगॆ सिलुकिद पुरुषनिगॆ बिडुगडॆयॆन्नुवुदे इरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -148,6 +173,11 @@ Like kine ever seeking pastures new women seek new men one after another.
 <details><summary>Ganguli</summary>
 
 That illusion which the Asura Samvara possessed, that illusion which the Asura Namuchi possessed, that illusion which Vali or Kumbbinasi had, the sum total thereof is possessed by women. If man laughs, women laugh. If man weeps, they weep. If the opportunity requires, they receive the man that is disagreeable to them with agreeable words.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मायाविगळागिद्द शंबर, नमुचि, बलि, कुंभीनस इवरु तिळिदिद्द ऎल्ल मायॆगळन्नू स्त्रीयरु तिळिदुकॊंडिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -176,6 +206,11 @@ That illusion which the Asura Samvara possessed, that illusion which the Asura N
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नगुववनॊडनॆ नगुत्तारॆ. अळुववनॊडनॆ अळुत्तारॆ. समय बंदरॆ अप्रियनादवनन्नू प्रियमातुगळिंद सॆळॆदुकॊळ्ळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -208,6 +243,11 @@ That illusion which the Asura Samvara possessed, that illusion which the Asura N
 That science of policy which the preceptor of the Asuras knew, that science of policy which the preceptor of the celestials, Vrihaspati, knew, cannot be regarded to be deeper or more distinguished for subtility than what woman's intelligence naturally brings forth. Verily how can women, therefore, be restrained by men? They make a lie appear as truth, and a truth appear as a lie. They who can do this,--I ask, O hero,--how can they be ruled by persons of the opposite sex? It seems to me that Vrihaspati and other great thinkers, O slayer of foes, evolved the science of policy from observation of the understandings of women.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उशन शुक्रनु तिळिदिरुव मत्तु बृहस्पतियु तिळिदिरुव शास्त्रगळिगिंतलू स्त्रीबुद्धियु हॆच्चिनदु. अंतवरन्नु हेगॆ नररु रक्षिसबल्लरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उशना वेद यच्छास्त्रं यच्च वेद बृहस्पतिः ॥ ८ ॥  
@@ -237,6 +277,11 @@ That science of policy which the preceptor of the Asuras knew, that science of p
 <details><summary>Ganguli</summary>
 
 Whether treated by men with respect or with disdain, women are seen to turn the heads and agitate the hearts of men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वीर! सुळ्ळन्नु सत्यवॆन्नुत्तारॆ. सत्यवन्नु सुळ्ळॆन्नुत्तारॆ. हीगिरुववरन्नु पुरुषरु हेगॆ रक्षिसबल्लरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -275,6 +320,11 @@ Whether treated by men with respect or with disdain, women are seen to turn the 
 Living creatures, O thou of mighty arms, are virtuous. Even this is what has been heard by us. (How then, can this be consistent with fact)?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुहन्! स्त्रीयर बुद्धियु इंतहुदे ऎंदु निष्कर्षिसि बृहस्पति मॊदलाद सत्पुरुषरु अदक्कॆ तक्कुदाद नीतिशास्त्रगळन्नु रचिसिरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रीणां बुद्‌ध्यर्थनिष्कर्षादर्थशास्त्राणि शत्रुहन् ॥ १० ॥  
@@ -309,6 +359,11 @@ Living creatures, O thou of mighty arms, are virtuous. Even this is what has bee
 <details><summary>Ganguli</summary>
 
 For treated with affection and respect or otherwise, women (forming a fair portion of living creatures) are seen to deserve censure for their conduct towards men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! पुरुषरिंद संपूज्यरागिद्दरू  अथवा अवरिंद तिरस्कृतगॊंडरू स्त्रीयरु मनुष्यर मनस्सन्नु विकारगॊळिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -346,6 +401,11 @@ For treated with affection and respect or otherwise, women (forming a fair porti
 <details><summary>Ganguli</summary>
 
 This great doubt fills my mind, viz., when their behaviour is such, what man is there that can restrain them within the bounds of righteousness?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर रक्षणॆयन्नु भला यारु माडबल्लरु? इदे नन्नल्लिरुव महा संशयवु. महाबाहो! कुरुगळ वंशवर्धन! अदर कुरितु ननगॆ हेळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -394,6 +454,11 @@ Do thou explain this to me, O highly blessed scion of Kuru's race! It behoves th
 [^g13_13_39_1_n2]: All living creatures are virtuous, for they are capable of progressing towards godship by their own acts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुश्रेष्ठ! ऒंदु वेळॆ अवरन्नु रक्षिसबहुदादरू अदु हेगॆ ऎन्नुवुदन्नु हेळु. इदर मॊदलु यारादरू हागॆ माडिद्दरॆ अदन्नू ननगॆ हेळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा ब्रूहि महाभाग कुरूणां वंशवर्धन।  
@@ -404,6 +469,11 @@ Do thou explain this to me, O highly blessed scion of Kuru's race! It behoves th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाभाग! कुरुकुलवर्धन! कुरुश्रेष्ठ! यदि किसी प्रकार कभी भी उनकी रक्षा की जा सके तो वह बताइये। यदि किसीने पहले कभी किसी स्त्रीकी रक्षा की हो तो वह कथा भी मुझे विस्तारके साथ बताइये॥१४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि स्त्रीस्वभावकथन ऎन्नुव मूवत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -36,6 +36,13 @@ title_full = "047 लोमश मुनिका स्वर्गमें �
 Vaisampayana said, "One day, the great Rishi Lomasa in course of his wanderings, went to the abode of Indra, desirous of beholding the lord of the celestials. And the great Muni, having approached the chief of the gods, bowed to him respectfully. And he beheld the son of Pandu occupying half of the seat of Vasava.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ महर्षि लोमशनु तिरुगाडुत्ता पुरंदरनन्नु नोडलोसुग शक्रभवनक्कॆ बंदनु.
+
+आ महामुनियु देवराजनन्नु भेटियागि नमस्करिसलु अल्लि वासवनॊंदिगॆ आसनद अर्धभागदल्लि कुळितिद्द पांडवनन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कदाचिदटमानस्तु महर्षिरुत लोमशः ।  
@@ -68,6 +75,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And worshipped by the great Rishis, that foremost of Brahmanas sat on an excellent seat at the desire of Sakra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग शक्रन अनुज्ञॆयंतॆ पूजिसल्पट्ट आ द्विजश्रेष्ठ महाऋषियु दर्बासनयुक्त आसनद मेलॆ कुळितुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शक्राभ्यनुज्ञात आसने विष्टरोत्तरे।  
@@ -93,6 +105,11 @@ And worshipped by the great Rishis, that foremost of Brahmanas sat on an excelle
 And beholding Arjuna seated on Indra's seat, the Rishi began to think as to how Arjuna who was a Kshatriya had attained to the seat of Sakra himself. What acts of merit had been performed by him and what regions, had been conquered by him (by ascetic merit), that he had obtained a seat that was worshipped by the gods themselves? And as the Rishi was employed with these thoughts, Sakra, the slayer of Vritra, came to know of them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रासनदल्लि कुळितिद्द पार्थनन्नु नोडि अवन मनस्सिनल्लि ऒंदु विचारवु बंदितु: “क्षत्रिय पार्थनु हेगॆ इंद्रन आसनवन्नु पडॆदनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य दृष्ट्वाभवद् बुद्धिः पार्थमिन्द्रासने स्थितम्।  
@@ -112,6 +129,11 @@ And beholding Arjuna seated on Indra's seat, the Rishi began to think as to how 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन याव सुकृत कर्मदिंदागि ई लोकगळन्नु गॆद्दिरुवनु मत्तु ई देवनमस्कृत स्थानवन्नु पडॆदिद्दानॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -136,6 +158,11 @@ And beholding Arjuna seated on Indra's seat, the Rishi began to think as to how 
 <details><summary>Ganguli</summary>
 
 And having known them, the lord of Sachi addressed Lomasa with a smile and said, 'Listen, O Brahmarshi, about what is now passing in thy mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृत्रनिषूदन शचीपति शक्रनु अवन विचारवन्नु तिळिदु मुगुळ्नगुत्ता लोमशनिगॆ ई मातन्नाडिदनु: “ब्रह्मर्षे! निन्न मनस्सिनल्लिरुवुदक्कॆ उत्तरवन्नु केळु. इवनु क्षत्रियनिगॆ हुट्टिद केवल मनुष्यनल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -190,6 +217,13 @@ This one is no mortal though he hath taken his birth among men.
 O great Rishi, the mighty-armed hero is even my son born of Kunti. He hath come hither, in order to acquire weapons for some purpose. Alas! dost thou not recognise him as an ancient Rishi of the highest merit? Listen to me, O Brahamana, as I tell thee who is and why he hath come to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महर्षे! ई महाभुजनु नन्न पुत्रनागि कुंतियल्लि जनिसिदनु मत्तु कारणांतरदिंद अस्त्रगळन्नु पडॆयलु इल्लिगॆ बंदिद्दानॆ.
+
+ई पुराण ऋषिसत्तमननन्नु नीनु तिळिदिल्लवे? हागादरॆ ब्रह्मन्! इवनु यारु मत्तु इवन उद्देशवेनु ऎन्नुवुदन्नु नानु हेळुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महर्षे मम पुत्रोऽयं कुन्त्यां जातो महाभुजः।  
@@ -215,6 +249,11 @@ O great Rishi, the mighty-armed hero is even my son born of Kunti. He hath come 
 <details><summary>Ganguli</summary>
 
 Those ancient and excellent Rishis who were known by the names of Nara and Narayana are, know, O Brahmana, none else than Hrishikesa and Dhananjaya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुराण ऋषिसत्तमराद नर मत्तु नारायणरीर्वरु ईग धनंजय मत्तु हृषीकेशरागिद्दारॆ ऎंदु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -269,6 +308,11 @@ And those Rishis, celebrated throughout the three worlds, and known by the names
 That sacred asylum which even gods and illustrious Rishis are not competent to behold, and which is known throughout the world by the name of Vadari, and situate by the source of the Ganga, which is worshipped by the Siddhas and the Charanas, was the abode, O Brahmana, of Vishnu and Jishnu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्मरु मत्तु सुररिगू नोडलु दुर्लभवाद पुण्य बदरी ऎंब हॆसरिनिंद विश्रुत आ आश्रमपददल्लि विप्र विष्णु मत्तु जिष्णु इब्बरू वासिसुत्तिद्दरु. अल्लिंदले सिद्धचारणसेवित गंगॆयु हरियुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यन्न शक्यं सुरैर्द्रष्टुमृषिभिर्वा महात्मभिः।  
@@ -294,6 +338,11 @@ That sacred asylum which even gods and illustrious Rishis are not competent to b
 <details><summary>Ganguli</summary>
 
 Those Rishis of blazing splendour have, O Brahmarshi, at my desire, been born on earth, and endued with mighty energy, will lighten the burden thereof.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मर्षे! नन्न नियोगदिंद ई महाद्युति महावीररिब्बरू भूमिगॆ होगि भूमिय भारवन्नु कडिमॆमाडलिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -327,6 +376,11 @@ Those Rishis of blazing splendour have, O Brahmarshi, at my desire, been born on
 Besides this, there are certain Asuras known as Nivatakavachas, who, proud of the boon they have acquired, are employed in doing us injuries.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निवातकवचरॆन्नुव कॆलवु असुररु वरदानदिंद मोहितरागि नम्म विरुद्धवागि नडॆदुकॊळ्ळुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्‌वृत्ता ह्यसुराः केचिन्निवातकवचा इति।  
@@ -350,6 +404,11 @@ Besides this, there are certain Asuras known as Nivatakavachas, who, proud of th
 <details><summary>Ganguli</summary>
 
 Boastful of their strength, they are even now planning the destruction of the gods, for, having received a boon, they no longer regard the gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बलदर्पदिंद कूडिद अवरु सुररन्नु संहरिसलु योचिसुत्तिद्दारॆ. मत्तु कॊट्ट वरदिंदागि अवरु देवतॆगळन्नू गणनॆगॆ तॆगॆदुकॊळ्ळुत्तिल्ल. दनुविन पुत्रराद आ महाबलशालि रौद्ररु पातालदल्लि वासिसुत्तिद्दु देवतॆगळ ऎल्ल सेनॆयू अवरॊंदिगॆ होराडलु असमर्थवागिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -419,6 +478,11 @@ Those fierce and mighty Danavas live in the nether regions. Even all the celesti
 <details><summary>Ganguli</summary>
 
 The blessed Vishnu--the slayer of Madhu--he, indeed who is known on earth as Kapila, and whose glance alone, O exalted one, destroyed the illustrious sons of Sagara, when they approached him with loud sounds in the bowels of the earth,--that illustrious and invincible Hari is capable, O Brahmana of doing us a great service.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! भूमिगॆ होगिरुव, मधुनिषूदन, श्रीमान्, विष्णु, हिंदॆ रसातलवन्नु अगॆयुत्तिद्द सगरन मक्कळन्नु नोटमात्रदिंद भस्ममाडिद कपिलनामदिंद इद्द भगवान् देव अजित हरियु पार्थनॊंदिगॆ महायुद्धदल्लि नम्म ई महाकार्यवन्नु माडिकॊडुत्तानॆ ऎन्नुवुदरल्लि संशयवे इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -521,6 +585,11 @@ Verily as the illustrious Hari had slain the Nagas in the great lake, he, by sig
 But the slayer of Madhu should not be urged when the task is insignificant. A mighty mass of energy that he is. It swelleth to increasing proportions, it may consume the whole universe. This Arjuna also is competent to encounter them all, and the hero having slain them in battle, will go back to the world of men. Go thou at my request to earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरिगॆ सरिसमाननाद इवनु अवरॆल्लरन्नू संहरिसबल्ल, मत्तु रणदल्लि अवरन्नु संहरिसि ई शूरनु पुनः मनुष्यरल्लिगॆ होगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं तेषां समस्तानां शक्तः प्रतिसमासने।  
@@ -551,6 +620,11 @@ But the slayer of Madhu should not be urged when the task is insignificant. A mi
 Thou wilt behold the brave Yudhishthira living in the woods of Kamyaka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न नियोगदिंद नीनु महीतलक्कॆ होगि काम्यकवनदल्लि वासिसुत्तिरुव वीर युधिष्ठिरनन्नु काणबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवानस्मन्नियोगेन यातु तावन्महीतलम् ।  
@@ -576,6 +650,11 @@ Thou wilt behold the brave Yudhishthira living in the woods of Kamyaka.
 And for me tell thou the virtuous Yudhishthira of unbaffled prowess in battle, that he should not be anxious on account of Phalguna, for that hero will return to earth a thorough master of weapons, for without sanctified prowess of arms, and without skill in weapons, he would not be able to encounter Bhishma and Drona and others in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ सत्यसंगर धर्मात्मनिगॆ नन्न ई मातुगळन्नु तिळिसबेकु: “फाल्गुननिल्लवॆंदु बेसरिसबेड! अवनु अस्त्रगळन्नु पडॆदु तन्न कॆलसवन्नु पूरैसि शीघ्रदल्लिये हिंदिरुगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वाच्यो मम संदेशाद् धर्मात्मा सत्यसंगरः।  
@@ -595,6 +674,11 @@ And for me tell thou the virtuous Yudhishthira of unbaffled prowess in battle, t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न बाहुवीर्यवन्नु शुद्धपडिसिकॊळ्ळदे मत्तु अस्त्रगळ प्रवीणतॆयन्नु पडॆयदे अवनु रणदल्लि भीष्म द्रोणादिगळन्नु ऎदुरिसि युद्धमाडलु शक्यनिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -619,6 +703,11 @@ And for me tell thou the virtuous Yudhishthira of unbaffled prowess in battle, t
 <details><summary>Ganguli</summary>
 
 Thou wilt also represent unto Yudhishthira that the illustrious and mighty-armed Gudakesa, having obtained weapons, hath also mastered the science of celestial dancing and music both instrumental and vocal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहु महात्म गुडाकेशनु अस्त्रगळन्नु कलितुकॊंडिद्दानॆ मत्तु दिव्य नृत्य वाद्य गीतगळल्लियू परिणतियन्नु पडॆदुकॊळ्ळुत्तिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -648,6 +737,13 @@ Thou wilt also represent unto Yudhishthira that the illustrious and mighty-armed
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! मनुजेश्चर! नीनादरू निन्न भ्रातृगळॊंदिगॆ ऎल्ल विविध तीर्थगळन्नू भेटिमाडबेकु.
+
+तीर्थगळल्लि स्नानमाडि नीनु पुण्यगळन्नु पडॆदु निन्न चिंतॆयन्नू कळॆदुकॊळ्ळुवॆ. राजेंद्र! निन्न पापगळन्नु तॊळॆदुकॊंडु राज्यवन्नु सुखवागि भोगिसुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवानपि विविक्तानि तीर्थानि मनुजेश्वर।  
@@ -675,6 +771,11 @@ Thou wilt also represent unto Yudhishthira that the illustrious and mighty-armed
 And thou wilt also tell him, O king of men, O slayer of foes, thyself also, accompanied by all thy brothers, should see the various sacred shrines. For having bathed in different sacred waters, thou wilt be cleansed from thy sins, and the fever of thy heart will abate. And then thou wilt be able to enjoy thy kingdom, happy in the thought that thy sins have been washed off.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजश्रेष्ठ! विप्राग्र्य! नीनू कूड महीतलदल्लि तिरुगाडुत्तिरुवाग अवनन्नु निन्न तपोबलदिंद कायबेकागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवांश्चैनं द्विजश्रेष्ठ पर्यटन्तं महीतलम्।  
@@ -698,6 +799,11 @@ And thou wilt also tell him, O king of men, O slayer of foes, thyself also, acco
 <details><summary>Ganguli</summary>
 
 And, O foremost of Brahmanas, endued with ascetic power, it behoveth thee also to protect Yudhishthira during his wandering over the earth. Fierce Rakshasas ever live in mountain fastnesses and rugged steppes. Protect thou the king from those cannibals.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गिरिदुर्गगळल्लि मत्तु विषम प्रदेशगळल्लि सदा रौद्र राक्षसरु वासिसुत्तिरुत्तारॆ, नीनु सदा अवरन्नु अवरिंद रक्षिसबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -786,6 +892,11 @@ O best of men, let the king, O great Rishi, protected by thee, visit the various
 Vaisampayana continued, "The mighty ascetic Lomasa, having answered both saying, 'So be it,' set out for the earth, desirous of arriving at Kamvaka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये आगलॆंदु वचनवन्नित्तु सुमहातप लोमशनु महीतलवन्नु सेरि काम्यक वनक्कॆ बंदु अल्लि तापसरिंदलू भ्रातृगळिंदलू ऎल्लकडॆयिंदलू सुत्तुवरॆयल्पट्ट अरिंदम कौंतेय धर्मराजनन्नु कंडनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेति सम्प्रतिज्ञाय लोमशः सुमहातपाः।  
@@ -825,6 +936,11 @@ And having arrived at those woods, he beheld the slayer of foes and son of Kunti
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वहाँ पहुँचकर उन्होंने शत्रुदमन कुन्तीकुमार धर्मराज युधिष्ठिरको भाइयों तथा तपस्वी मुनियोंसे घिरा हुआ देखा॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि लोमशगमनवॆंब नल्वत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

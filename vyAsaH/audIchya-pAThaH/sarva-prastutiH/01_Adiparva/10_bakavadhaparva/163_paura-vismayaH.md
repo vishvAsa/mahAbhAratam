@@ -20,6 +20,11 @@ title_full = "163 बकासुरके वधसे राक्षसों
 
 बकासुरके वधसे राक्षसोंका भयभीत होकर पलायन और नगरनिवासियोंकी प्रसन्नता
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीमनु बकन शववन्नु नगरद बागिलिगॆ कट्टि यारिगू तिळियदंतॆ हॊरटु होदुदु (1-6). कंटकवु कळॆयितॆंदु पुरजनरु हर्षिसुवुदु (7-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +79,15 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 "Vaisampayana said 'Then Vaka, huge as a mountain, thus broken (on Bhima's knee), died, uttering frightful yells. Terrified by these sounds, the relatives of that Rakshasa came out, O king, with their attendants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! आ शब्धदिंद ऎच्चॆत्त राक्षस जनरॆल्लरू परिचारिगळ सहित मनॆयिंद हॊरबिद्दरु.
+
+मुष्ठियुद्धदल्लि श्रेष्ठ बलवान् भीमनु भीतरागि बुद्धिकळॆदुकॊंडिद्द अवरन्नु समाधानपडिसि ऒंदु ऒप्पंदक्कॆ ऒप्पिकॊळ्ळुवंतॆ माडिदनु.
+
+“इल्लिरुव याव मनुष्यरिगू ऎंदू नीव्यारू हिंसिसबारदु. हिंसिसुववरु इदेरीति शीघ्रवागि सायुत्तारॆ” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन शब्देन वित्रस्तो जनस्तस्याथ रक्षसः।  
@@ -97,6 +111,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अवन आ मातुगळन्नु केळिद आ राक्षसरु “हागॆये आगलि!”ऎंदु ऒप्पंदमाडिकॊंडु हॊरटुहोदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -123,6 +142,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Bhima, that foremost of smiters, seeing them so terrified and deprived of reason, comforted them and made them promise (to give up cannibalism), saying, 'Do not ever again kill human beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अंदिनिंद अल्लिरुव राक्षसरु नगर वासिगळन्नु नगरद सुत्तमुत्त नोडिदरू सौम्यरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रभृति रक्षांसि तत्र सौम्यानि भारत।  
@@ -142,6 +166,11 @@ Bhima, that foremost of smiters, seeing them so terrified and deprived of reason
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीमनु सत्तुहोगिद्द आ पुरुषादकनन्नु ऎळॆदु द्वारद कॆळगॆ बीळिसि, यारिगू काणद हागॆ अल्लिंद हॊरटुहोदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +223,11 @@ If ye kill men, ye will have to die even as Vaka.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु कॊंदु भीमनु ब्राह्मणन मनॆगॆ होगि राज युधिष्ठिरनिगॆ एनन्नू बिडदॆ ऎल्लवन्नू यथावत्तागि वरदिमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स भीमस्तं हत्वा गत्वा ब्राह्मणवेश्म तत्।  
@@ -224,6 +258,11 @@ If ye kill men, ye will have to die even as Vaka.'
 Those Rakshasas hearing this speech of Bhima, said, 'So be it,' and gave, O king, the desired promise. From that day, O Bharata, the Rakshasas (of the region) were seen by the inhabitants of that town to be very peaceful towards mankind. Then Bhima, dragging the lifeless cannibal, placed him at one of the gates of the town and went away unobserved by any one. The kinsmen of Vaka, beholding him slain by the might of Bhima, became frightened and fled in different directions.
 
 "Meanwhile Bhima, having slain the Rakshasa, returned to the Brahmana's abode and related to Yudhishthira all that had happened, in detail. The next morning the inhabitants of the town in coming out saw the Rakshasa lying dead on the ground, his body covered with blood. Beholding that terrible cannibal, huge as a mountain cliff, thus mangled and lying on the ground, the hair of the spectators stood erect.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मरुदिन बॆळिग्गॆ नगरदिंद हॊरबंद जनरु नॆलद मेलॆ रक्तदिंद ऒद्दॆयागिद्द, पर्वत शिखरदंतॆ पुडियागि भयावहवागि सत्तु बिद्दिद्द राक्षसनन्नु नोडि एकचक्रक्कॆ होगि ई वृत्तांतवन्नु बेरॆयवरिगॆल्ल हरडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -279,6 +318,13 @@ Those Rakshasas hearing this speech of Bhima, said, 'So be it,' and gave, O king
 Returning to Ekachakra, they soon gave the intelligence. Then, O king, the citizens by thousands accompanied by their wives, young and old, all began to come to the spot for beholding the Vaka and they were all amazed at seeing that superhuman feat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग नगरवासिगळु तम्म पत्नि मक्कळ सहित सहस्रारु संख्यॆगळल्लि बकनन्नु नोडलु अल्लिगॆ बंदरु.
+
+विशांपते! आ अतिमानुष कर्मवन्नु नोडि विस्मितराद ऎल्लरू ऎल्ल देवतॆगळिगू अर्चनॆयन्नु नीडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकचक्रां ततो गत्वा प्रवृत्तिं प्रददुः पुरे।  
@@ -307,6 +353,11 @@ Returning to Ekachakra, they soon gave the intelligence. Then, O king, the citiz
 Instantly, O monarch, they began to pray to their gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवरु राक्षसनिगॆ भोजनवन्नु नीडुव बारि यारिद्दिरबहुदु ऎंदु लॆख्क माडि, आ विप्रन बारियागित्तु ऎंदु तिळिदु ऎल्लरू अवनन्नु प्रश्निसतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रगणयामासुः कस्य वारोऽद्य भोजने।  
@@ -332,6 +383,11 @@ Instantly, O monarch, they began to pray to their gods.
 Then they began to calculate whose turn it had been the day before to carry food to the Rakshasa. And ascertaining this, they all came to that Brahmana and asked him (to satisfy their curiosity).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति बहळष्टु प्रश्नॆगळन्नु ऎदुरिसिद विप्रर्षभनु पांडवरन्नु रक्षिसुत्ता नागरीकरिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं पृष्टः स बहुशो रक्षमाणश्च पाण्डवान्।  
@@ -355,6 +411,11 @@ Then they began to calculate whose turn it had been the day before to carry food
 <details><summary>Ganguli</summary>
 
 Thus asked by them repeatedly, that bull among Brahmanas, desirous of concealing the Pandavas, said these words unto all the citizens, 'A certain high-souled Brahmana, skilled in mantras, beheld me weeping with my relatives after I had been ordered to supply the Rakshasa's food.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“आहारवन्नॊदगिसलु ननगॆ आज्ञापनॆ बंदाग बंधुगळ सहित रोदिसुत्तिरुव नम्मन्नु ओर्व मंत्रसिद्ध महाबलि ब्राह्मणनु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -385,6 +446,11 @@ Thus asked by them repeatedly, that bull among Brahmanas, desirous of concealing
 <details><summary>Ganguli</summary>
 
 Asking me the cause and ascertaining the distress of the town, that first of Brahmanas gave me every assurance and with smiles said, 'I shall carry the food for that wretched Rakshasa today.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु नन्नल्लि हिंदिनिंद इरुव पुरद परिक्लेशद कुरितु केळिदनु. मत्तु आ वीर ब्राह्मणश्रेष्ठनु नगुत्ता “आ दुरात्मनिगॆ आहारवन्नु नानु कॊंडॊय्युत्तेनॆ. नन्न कुरितु भयपडबेड!” ऎंदु आश्वासनॆयन्नित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -437,6 +503,11 @@ Do not fear for me.'
 Saying this he conveyed the food towards the forest of Vaka. This deed, so beneficial unto us all, hath very certainly been done by him.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु आहारवन्नु तॆगॆदुकॊंडु बकवनद कडॆ होदनु. ई लोकहित कार्यवु अवन कृत्यवे आगिरबेकु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तदन्नमुपादाय गतो बकवनं प्रति।  
@@ -460,6 +531,11 @@ Saying this he conveyed the food towards the forest of Vaka. This deed, so benef
 <details><summary>Ganguli</summary>
 
 Then those Brahmanas and Kshatriyas (of the city), hearing this, wondered much. And the Vaisyas and the Sudras also became exceedingly glad, and they all established a festival in which the worship of Brahmanas was the principal ceremony (in remembrance of this Brahmana who had relieved them from their fears of Vaka).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विस्मितराद, मुदित ब्राह्मणरु, क्षत्रियरु, वैश्यरु मत्तु शूद्ररु ऎल्लरू ब्राह्मणनिगॆ महा औतणवन्नित्तरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -487,6 +563,11 @@ Then those Brahmanas and Kshatriyas (of the city), hearing this, wondered much. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ महा अद्भुतवन्नु नोडलु जनपददिंद ऎल्लरू नगरक्कॆ बंदरु. पार्थरु तम्म वासवन्नु अल्लिये मुंदुवरिसिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो जानपदाः सर्वे आजग्मुर्नगरं प्रति।  
@@ -496,6 +577,13 @@ Then those Brahmanas and Kshatriyas (of the city), hearing this, wondered much. 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इसके बाद उस अद्भुत घटनाको देखनेके लिये जनपदमें रहनेवाले सब लोग नगरमें आये और पाण्डवलोग भी (पूर्ववत्) वहीं निवास करने लगे॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि बकवधपर्वदल्लि नूराऐवत्तॆरडनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि बकवधपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-0/18, उपपर्वगळु-10/100, अध्यायगळु-152/1995, श्लोकगळु-5222/76784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

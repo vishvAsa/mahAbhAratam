@@ -14,6 +14,11 @@ title_full = "067 भगवान् श्रीकृष्णकी महि
 
 भगवान् श्रीकृष्णकी महिमा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुर्योधनन प्रश्नॆगॆ भीष्मनु हिंदॆ मार्कंडेयनु हेळिद्द वासुदेवन आगम-प्रतिष्ठॆगळ कुरितु हेळिदुदु (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "067 भगवान् श्रीकृष्णकी महि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “वासुदेवनु महाभूतनॆंदु सर्वलोकगळल्लि मातनाडिकॊळ्ळुत्तिद्दारॆ. पितामह! अवन आगम मत्तु प्रतिष्ठॆगळन्नु तिळियलु बयसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -66,6 +76,11 @@ _दुर्योधनने पूछा—_ पितामह! वास�
 "Bhishma said, 'Vasudeva is the Supreme Being. He is the God of all Gods. None superior to him of eyes like lotus-petals is to be seen, O bull of Bharata's race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भरतर्षभ! वासुदेवनु देवतॆगळॊंदिगॆ अवतरिसिद महाभूत. पुंडरीकाक्षनिगिंतलू हॆच्चिनवनु यारू काणुवुदिल्ल. मार्कंडेयनू कूड गोविंदन कुरिताद महा अद्भुतवादुदन्नु हेळिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवो महद् भूतं सर्वदैवतदैवतम्।  
@@ -90,6 +105,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! व�
 <details><summary>Ganguli</summary>
 
 Markandeya speaketh of Govinda as the Most Wonderful and the Most high, as the All-being, as the All-soul, as the Highest soul, and as the Supreme male Being.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भूतात्म महात्म पुरुषोत्तमनु सर्वभूतगळन्नू, आप-वायु-तेजस्सुगळन्नू सृष्टिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -123,6 +143,11 @@ Markandeya speaketh of Govinda as the Most Wonderful and the Most high, as the A
 <details><summary>Ganguli</summary>
 
 Water, Air, and Fire,--these three were created by Him. That Divine Master and Lord of all the worlds created this Earth. That Supreme Being of illustrious soul laid himself down on the waters. And that Divine Being made up of all kinds of energy slept thereon in Yoga. From his mouth He created Fire, and from his breath, the Wind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ देव सर्वलोकेश्वर प्रभुवु पृथ्वियन्नु सृष्टिसि नीरिनल्लि पवडिसिदनु. आ महात्म पुरुषोत्तमनु सर्वतोमय देव योगदिंद अल्लिये निद्रितनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -159,6 +184,11 @@ Water, Air, and Fire,--these three were created by Him. That Divine Master and L
 Of unfading glory, He created from his mouth Speech and the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अच्युतनु मुखदिंद अग्नियन्नू, प्राणदिंद वायुवन्नू, मनस्सिनिंद सरस्वती मत्तु वेदगळन्नू सृष्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुखतः सोऽग्निमसृजत् प्राणाद् वायुमथापि च।  
@@ -178,6 +208,11 @@ Of unfading glory, He created from his mouth Speech and the Vedas.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभु अव्ययनु आदियल्लि देव-ऋषिगणगळॊंदिगॆ ई लोकगळन्नू, निधन, मृत्युगळन्नू, प्रजॆगळन्नू सृष्टिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +244,11 @@ Of unfading glory, He created from his mouth Speech and the Vedas.
 It was thus that he created first the Worlds and also the gods along with the diverse classes of Rishis. And he created decay and death also of all creatures, as well as birth and growth. He is Righteousness and of righteous soul. He is the giver of boons and the giver of all (our) wishes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवनु धर्म, धर्मज्ञ, वरद, सर्वकामद. इवनु कर्तनू कार्यनू हौदु. इवनु पूर्वदेव. स्वयं प्रभु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष धर्मश्च धर्मज्ञो वरदः सर्वकामदः।  
@@ -228,6 +268,11 @@ It was thus that he created first the Worlds and also the gods along with the di
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनार्दननु मॊदले भूत, भव्य मत्तु भविष्यगळन्नु, ऎरडू संध्यॆगळन्नु, दिक्कु, आकाश मत्तु नियमगळन्नु सृष्टिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +299,11 @@ It was thus that he created first the Worlds and also the gods along with the di
 He is the Actor and Action, and He is himself the Divine Master. He first made the Past, the Present, and the Future; He is the Creator of the Universe. He is of illustrious soul; He is the Master possessed of unfading glory.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जगत्तुगळ सृष्टार महात्मा प्रभु अव्यय गोविंदनु सप्तऋषिगळन्नू सृष्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषींश्चैव हि गोविन्दस्तपश्चैवाभ्यकल्पयत् ।  
@@ -277,6 +327,11 @@ He is the Actor and Action, and He is himself the Divine Master. He first made t
 <details><summary>Ganguli</summary>
 
 He created Sankarshana, the First-born of all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळिगू अग्रजनाद संकर्षणनन्नु सृष्टिसिदनु. शेष, देव अनंतनॆंदु तिळियल्पट्टवनन्नू सृष्टिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -324,6 +379,11 @@ He created Sankarshana, the First-born of all creatures.
 He created the divine Sesha who is known as Ananta and who upholdeth all creatures and the Earth with her mountains. Of Supreme Energy, He it is whom the regenerate ones know by Yoga meditation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महौजसनु ध्यानयोगदिंद पर्वतगळॊडनॆ ई धरॆयन्नू अदरल्लिरुववुगळन्नू हॊरुत्तानॆंदु विप्ररु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शेषं चाकल्पयद् देवमनन्तं विश्वरूपिणम्।  
@@ -349,6 +409,11 @@ He created the divine Sesha who is known as Ananta and who upholdeth all creatur
 <details><summary>Ganguli</summary>
 
 Sprung from the secretions of his ear, the great Asura known by the name of Madhu, fierce and of fierce deeds and entertaining a fierce intent and about to destroy Brahman, was slain by that Supreme Being.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन किविय मलदिंद मधु ऎंब हॆसरिन महासुरनु उद्भविसिदनु. उग्रकर्मियू उग्र बुद्धियुळ्ळवनू आगिद्द अवनन्नु उग्र पुरुषोत्तमनु ब्रह्मनन्नु संतैसि कॊंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -393,6 +458,11 @@ Sprung from the secretions of his ear, the great Asura known by the name of Madh
 And O sire, in consequence of Madhu's slaughter, the gods, the Danavas, and human beings, and Rishis, call Janardana the slayer of Madhu. He is the great Boar. He is the great Lion, and He is the Three-stepped Lord. He is the Mother and the Father of all living creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! अवन वधॆयिंदागि जनार्दननन्नु देव-दानव-मानवरू, ऋषिगळू मधुसूदननॆंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तात वधादेव देवदानवमानवाः।  
@@ -416,6 +486,11 @@ And O sire, in consequence of Madhu's slaughter, the gods, the Danavas, and huma
 <details><summary>Ganguli</summary>
 
 There never was, nor will be, any superior to Him of eyes like lotus-petals.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभुवु वराह, सिंह मत्तु त्रिविक्रम गति. ई हरियु सर्व प्राणिगळ माता पितनु. पुंडरीकाक्षनिगिंतलू हॆच्चिनदु हिंदिरलिल्ल. मुंदॆ इरुवुदू इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -442,6 +517,11 @@ There never was, nor will be, any superior to Him of eyes like lotus-petals.
 <details><summary>Ganguli</summary>
 
 From His mouth He created the Brahmanas: and from His two arms the Kshatriyas, and from His thighs, O king, He created the Vaisyas, and from His feet He created the Sudras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! मुखदिंद ब्राह्मणरन्नू, बाहुगळिंद क्षत्रियरन्नू, तॊडॆगळिंद वैश्यरन्नू, पादगळिंद शूद्ररन्नू सृष्टिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -475,6 +555,11 @@ From His mouth He created the Brahmanas: and from His two arms the Kshatriyas, a
 <details><summary>Ganguli</summary>
 
 One waiting dutifully on Him, observant of vows with ascetic austerities on days of the full-moon and the new-moon, is sure to obtain the Divine Kesava, that refuge of all embodied creatures that essence of Brahma and of Yoga.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तपस्सिनिंद नियतनागि अमवास्यॆ पौर्णिमॆगळल्लि सर्वदेहिगळ निधान, ब्रह्मभूत, योगभूत, केशवनन्नु परिचरिसि महत्तर फलवन्नु पडॆयबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -513,6 +598,11 @@ One waiting dutifully on Him, observant of vows with ascetic austerities on days
 Kesava is the higher Energy, the Grandsire of all the worlds. Him, O king, the sages call Hrishikesa (the lord of the senses).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! केशवनु परम तेजस्वि. सर्वलोकपितामह. मुनिगळु इवनन्नु हृषीकेश ऎंदू करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केशवः परमं तेजः सर्वलोकपितामहः।  
@@ -544,6 +634,11 @@ Kesava is the higher Energy, the Grandsire of all the worlds. Him, O king, the s
 Him also should all know as the Preceptor, the Father, and the Master. Inexhaustible regions (of blessedness) are won by him with whom Krishna is gratified.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवनन्ने आचार्य, गुरु, तंदॆयॆंदु भाविसु. कृष्णनु यारिगॆ प्रसन्ननागुत्तानो अवनु अक्षय लोकगळन्नु गॆल्लबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेनं विजानीहि आचार्यं पितरं गुरुम्।  
@@ -569,6 +664,11 @@ Him also should all know as the Preceptor, the Father, and the Master. Inexhaust
 He also who, in a place of fear, seeketh the protection of Kesava, and he who frequently readeth this description, becometh happy and endued with every prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भयस्थानदल्लिरुववरु केशवनल्लि शरणु हॊगबेकु. इदन्नु सदा पठिसुव नरनु स्वस्तिमाननू सुखियू आगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्चैवैनं भयस्थाने केशवं शरणं व्रजेत्।  
@@ -592,6 +692,11 @@ He also who, in a place of fear, seeketh the protection of Kesava, and he who fr
 <details><summary>Ganguli</summary>
 
 Those men who attain to Krishna are never beguiled, Janardana always saveth those that are sunk in great terrors.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारु कृष्णनिगॆ मॊरॆहोगुत्तारो आ मानवरु मोहगॊळ्ळुवुदिल्ल. महाभयदल्लि मुळुगिरुववरन्नू जनार्दननु नित्यवू उद्धरिसुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -624,6 +729,11 @@ Knowing this truly, O Bharata, Yudhishthira, with his whole soul, O king, hath s
 [^g6_6_67_2_n2]: The Three-stepped Lord, Vishnu became vamana or the dwarf for robbing the Asura Vali of his dominions. Disguised in that shape he asked of Vali three steps of land. Vali, smiling at the littleness of what was asked, gave it. But when the dwarf expanded his form and covered the heavens and the earth with only two steps of his, no space could be found for the third step. Vali was forthwith seized and bound as a promise-breaker, and sent to reside in the nether regions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! राजन्! युधिष्ठिरनु इदन्नु इद्दहागॆ तिळिदुकॊंडे सर्वात्मभावदिंद ई महात्म, केशव, जगदीश्वर, योगगळ ईश्वर प्रभु शरणनन्नु मॊरॆहॊक्किद्दानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तं युधिष्ठिरो ज्ञात्वा याथातथ्येन भारत।  
@@ -634,6 +744,11 @@ Knowing this truly, O Bharata, Yudhishthira, with his whole soul, O king, hath s
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतवंशी नरेश! इस बातको अच्छी तरह समझकर राजा युधिष्ठिरने सम्पूर्ण हृदयसे योगोंके स्वामी, सर्वसमर्थ, जगदीश्वर एवं महात्मा भगवान् केशवकी शरण ली है॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भीष्मवध पर्वदल्लि विश्वोपाख्यान ऎन्नुव अरवत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

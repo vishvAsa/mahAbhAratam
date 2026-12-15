@@ -14,6 +14,11 @@ title_full = "142 भगवान् श्रीकृष्णका कर्
 
 भगवान् श्रीकृष्णका कर्णसे पाण्डवपक्षकी निश्चित विजयका प्रतिपादन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कर्णन मातन्नु केळि जोरागि नक्कु कृष्णनु युद्धदल्लि पांडवरिगॆ जयवु निश्चयवॆंदू, अंदिनिंद एळनॆय दिनद अमवास्यॆयंदु संग्रामवन्नु प्रारंभिसबेकॆंदु हेळिदुदु (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "142 भगवान् श्रीकृष्णका कर्
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Hearing these words of Karna, Kesava, that slayer of hostile heroes, spoke unto him these words smilingly, 'Do not the means of winning an empire recommend themselves to thee. O Karna?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “कर्णन मातन्नु केळि परवीरह केशवनु मॊदलु मुगुळ्नक्कु, नंतर जोरागि नक्कु हीगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -63,6 +73,11 @@ _संजय कहते हैं—_ राजन्! विपक्षी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“कर्ण! राज्यलाभवु कूड निन्नन्नु बदलायिसुवुदिल्लवे? नानु कॊडुत्तिरुव ई पृथ्वियन्नु आळलु बयसुवुदिल्लवे?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -96,6 +111,11 @@ _श्रीभगवान् बोले—_ कर्ण! मैं जो 
 Wishest thou not to rule over the whole earth given by me to thee?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरिगे जयवॆन्नुवुदु निश्चित. अदरल्लि यावुदे रीतिय संशयविल्ल. उग्र वानरराजनिंद कूडिद ध्वजवुळ्ळ पांडवनिगॆ जयवे काणुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्रुवो जयः पाण्डवानामितीदं  
@@ -123,6 +143,11 @@ Wishest thou not to rule over the whole earth given by me to thee?
 <details><summary>Ganguli</summary>
 
 The victory of the Pandavas, therefore, is very certain. There seems to be no doubt in this. The triumphal banner of Pandu's son, with the fierce ape on it, seems to be already set up. The divine artificer, Bhaumana, hath applied such celestial illusion (in its construction) that it standeth high, displayed like Indra's banner. Various celestial creatures of terrific shape, indicating victory, are seen on that standard.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भौवननु आ दिव्य इंद्रकेतुविनंतॆ प्रकाशिसुव ध्वजदल्लि मायॆयन्नु अळवडिसिद्दानॆ. अदरल्लि भयवन्नु नीडुव भूतगळू भयानक दृश्यगळू इवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -159,6 +184,11 @@ The victory of the Pandavas, therefore, is very certain. There seems to be no do
 Extending for a yojana upwards and all around, that beautiful standard of Arjuna, resembling fire in radiance, is never, O Karna, when set up, obstructed by hills or trees.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उद्ददल्लि मत्तु ऎल्लकडॆ ऒंदु योजनॆ अळतॆयिरुव आ ध्वजवन्नु बिडिसिदाग गिरि-मरगळु अड्डवागि बरलारवु. कर्ण! धनंजयन श्रीमान् ध्वजवु रूपदल्लि गाळियंतॆ रचिसल्पट्टिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न सज्जते शैलवनस्पतिभ्य  
@@ -186,6 +216,11 @@ Extending for a yojana upwards and all around, that beautiful standard of Arjuna
 <details><summary>Ganguli</summary>
 
 When thou wilt behold in battle Arjuna, on his car drawn by white steeds and driven by Krishna, applying Aindra, Agneya and Maruta weapons, and when thou wilt hear the twang of Gandiva piercing the welkin like the very thunder, then all signs of the Krita, the Treta, and the Dwapara ages will disappear (but, instead, Kali embodied will be present).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णनु सारथियागिरुव श्वेताश्वनु संग्रामदल्लि ऐंद्र, अग्नि मत्तु मरुतास्त्रगळन्नु प्रयोगिसुवुदन्नु नोडिदाग मत्तु गांडीववन्नु ऎळॆदाग उंटागुव निर्घोषवन्नु केळिदाग त्रेतवू इरुवुदिल्ल, कृतवू इरुवुदिल्ल, द्वापरवू इरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -224,6 +259,11 @@ When thou wilt behold in battle Arjuna, on his car drawn by white steeds and dri
 When thou wilt behold in battle Kunti's son, invincible Yudhishthira, devoted to Yapa and Homa and resembling the very sun in brilliance, protecting his own mighty army and burning the army of his foes, then all signs of the Krita, the Treta, and the Dwapara ages will disappear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संग्रामदल्लि जपहोमसमायुक्तनागि महासेनॆयन्नु रक्षिसुत्तिरुव, दुर्धर्ष आदित्यनंतॆ शत्रुसेनॆयन्नु सुडुत्तिरुव कुंतीपुत्र युधिष्ठिरनन्नु यावाग नोडुत्तीयो आग अल्लि त्रेतवू इरुवुदिल्ल, कृतवू इरुवुदिल्ल, द्वापरवू इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा द्रक्ष्यसि संग्रामे कुन्तीपुत्रं युधिष्ठिरम्।  
@@ -251,6 +291,11 @@ When thou wilt behold in battle Kunti's son, invincible Yudhishthira, devoted to
 <details><summary>Ganguli</summary>
 
 When thou wilt behold in battle the mighty Bhimasena dancing, after having quaffed the blood of Dussasana, like a fierce elephant with rent temples after having killed a mighty antagonist, then all signs of the Krita, the Treta, and the Dwapara ages will disappear.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संग्रामदल्लि महाबल भीमसेननु प्रतिद्वंदि आनॆयन्नु कॊंदु सॊक्किद दुःशासनन रुधिरवन्नु कुडिदु रणदल्लि नृत्यवाडुवुदन्नु नीनु यावाग नोडुत्तीयो, आग अल्लि त्रेतवू इरुवुदिल्ल, कृतवू इरुवुदिल्ल, द्वापरवू इरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -282,6 +327,11 @@ When thou wilt behold in battle the mighty Bhimasena dancing, after having quaff
 When thou wilt behold in battle Arjuna checking Drona and Santanu's son and Kripa and king Suyodhana, and Jayadratha of Sindhu's race, all rushing fiercely to the encounter, then all signs of the Krita, the Treta and the Dwapara ages will disappear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संग्रामदल्लि यावाग महारथि माद्रीपुत्ररु आनॆगळंतॆ धार्तराष्ट्रन सेनॆयन्नु क्षोभॆगॊळिसुत्तिरुवुदन्नु, शस्त्रगळ गुंपुगळन्नु सीळि शत्रुगळ रथगळन्नु ध्वंसिसुत्तिरुवुदन्नु नोडुत्तीयो आग अल्लि त्रेतवू इरुवुदिल्ल, कृतवू इरुवुदिल्ल, द्वापरवू इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा द्रक्ष्यसि संग्रामे द्रोणं शान्तनवं कृपम्।  
@@ -309,6 +359,11 @@ When thou wilt behold in battle Arjuna checking Drona and Santanu's son and Krip
 <details><summary>Ganguli</summary>
 
 When thou wilt behold in battle the two mighty sons of Madri,--those heroic car-warriors, capable of breaking into pieces all hostile cars,--agitating, from the very moment when weapons will begin to clash, the army of Dhritarashtra's sons like a couple of infuriated elephants, then all signs of the Krita, the Treta and the Dwapara ages will disappear.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संग्रामदल्लि सव्यसाचियु द्रोण, शांतनव, कृप, सुयोधन, मत्तु सैंधव राज जयद्रथरन्नु युद्धदल्लि मुन्नुग्गिबरुवाग तडॆयुवुदन्नु यावाग नोडुत्तीयो आग अल्लि त्रेतवू इरुवुदिल्ल, कृतवू इरुवुदिल्ल, द्वापरवू इरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -343,6 +398,11 @@ When thou wilt behold in battle the two mighty sons of Madri,--those heroic car-
 Returning hence, O Karna, say unto Drona and Santanu's son and Kripa that the present month is a delightful one, and that food, drink, and fuel are abundant now.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्ण! इल्लिंद हिंदिरुगि द्रोण, शांतनव मत्तु कृपरिगॆ हेळु. ई तिंगळु बॆळॆ मत्तु इंधनगळिंद समृद्धवागिद्दु उत्तम समयवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रूयाः कर्ण इतो गत्वा द्रोणं शान्तनवं कृपम्।  
@@ -368,6 +428,11 @@ Returning hence, O Karna, say unto Drona and Santanu's son and Kripa that the pr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+औषधिगळु पक्ववागिवॆ, वनवु पुष्प-फल भरितवागिदॆ, अती कडिमॆ सॊळ्ळॆगळिवॆ. दारियु सुलभवागिदॆ. नीरु रसभरितवागिदॆ. अति सॆखॆयू छळियू इल्लदे सुखकरवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वौषधिवनस्फीतः फलवानल्पमक्षिकः ।  
@@ -391,6 +456,11 @@ Returning hence, O Karna, say unto Drona and Santanu's son and Kripa that the pr
 <details><summary>Ganguli</summary>
 
 All plants and herbs are vigorous now, all trees full of fruits, and flies there are none. The roads are free from mire, and the waters are of agreeable taste.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदिनिंद एळनॆय दिवस अमवास्यॆयिदॆ. अंदु संग्रामवन्नु प्रारंभिसबेकु. एकॆंदरॆ अदर देवतॆयु शक्रनॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -423,6 +493,11 @@ All plants and herbs are vigorous now, all trees full of fruits, and flies there
 The weather is neither very hot nor very cold and is, therefore, highly pleasant. Seven days after, will be the day of the new moon. Let the battle commence then, for that day, it hath been said, is presided over by Indra. Say also unto all the kings that have come for battling that I will fully accomplish the desire cherished by them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये युद्धक्कागि अल्लि बंदु सेरिरुव ऎल्ल राजरिगू हेळु: अवरु बयसिदुदॆल्लवन्नु नानु नॆरवेरिसिकॊडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा राज्ञो वदेः सर्वान् ये युद्धायाभ्युपागताः।  
@@ -448,6 +523,11 @@ The weather is neither very hot nor very cold and is, therefore, highly pleasant
 Indeed, all the kings and princes that are obedient to the orders of Duryodhana, obtaining death by weapons, will attain to an excellent state.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधनन वशदल्लिद्दु अवनन्नु अनुसरिसुव राजरु- राजपुत्ररु शस्त्रगळिंद सावन्नु पडॆदु उत्तम गतियन्नु हॊंदुत्तारॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजानो राजपुत्राश्च दुर्योधनवशानुगाः ।  
@@ -457,6 +537,11 @@ Indeed, all the kings and princes that are obedient to the orders of Duryodhana,
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनके वशमें रहनेवाले जितने राजा और राजकुमार हैं, वे शस्त्रोंद्वारा मृत्युको प्राप्त होकर उत्तम गति लाभ करेंगे॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि कर्णविवाद पर्वदल्लि भगवद्वाक्यदल्लि नूरानल्वत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

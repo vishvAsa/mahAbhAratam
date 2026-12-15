@@ -23,6 +23,11 @@ title_full = "011 भीमसेनके द्वारा किर्मी
 
 भीमसेनके द्वारा किर्मीरके वधकी कथा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धृतराष्ट्रनिगॆ विदुरनु भीमन अमानुष कृत्यद कुरितु हेळलु प्रारंभिसिदुदु (1-2). मूरु दिन-रात्रिगळु नडॆदु मध्यरात्रियल्लि काम्यकवन्नु प्रवेशिसुत्तिरुवाग पांडवरु मार्गदल्लि अड्डवागि निंतिद्द राक्षस किर्मीरनन्नु नोडिदुदु (3-15). आ घोररूपियन्नु नोडि द्रौपदियु मूर्छितळादुदु; धौम्यनु मंत्रशक्तियिंद राक्षसन मायॆयन्नु नाशपडिसिदुदु (16-19). अवर्यारॆंदु तिळिद बकन सहोदर, हिडिंबन गॆळॆय किर्मीरनु भीमनॊंदिगॆ सेडुतीरिसिकॊळ्ळलु मुंदॆ बरुवुदु (20-37). भीकरवागि होराडि किर्मीरनन्नु भीमनु वधिसिद्दुदु (38-75).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -45,6 +50,11 @@ title_full = "011 भीमसेनके द्वारा किर्मी
 "Dhritarashtra said, 'O Kshatta, I am desirous to hear of the destruction of Kirmira! Do thou tell me how the encounter took place between the Rakshasa and Bhimasena!'
 
 "Vidura said, 'Listen to the story of that feat of Bhimasena of super human achievements!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “क्षत्त! किर्मीरन वधॆय कुरितु केळलु बयसुत्तेनॆ. राक्षस मत्तु भीमसेनर नडुवॆ समागमवु हेगॆ आयितु ऎन्नुवुदन्नु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +87,11 @@ _धृतराष्ट्रने पूछा—_ विदुर! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “अवरु पुनः पुनः हेळुत्तिद्दुदन्नु इदक्कॆ मॊदले केळिद अमानुषकर्मि भीमन कृत्यवन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु भीमस्य कर्मेदमतिमानुषकर्मणः ।  
@@ -101,6 +116,11 @@ _विदुरजीने कहा—_ राजन्! मानवशक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! द्यूतदल्लि सोत पांडवरु इल्लिंद हॊरटु मूरु हगलु रात्रि नडॆदु काम्यकवॆंब हॆसरिन आ वनवन्नु सेरिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +149,11 @@ _विदुरजीने कहा—_ राजन्! मानवशक�
 I have often heard of it in course of my conversation with the Pandavas (while I was with them)
 
 'O foremost of kings, defeated at dice the Pandavas departed from hence and travelling for three days and nights they at length reached those woods that go by the name of Kamyaka. O king, just after the dreadful hour of midnight when all nature is asleep, when man-eating Rakshasas of terrible deeds begin to wander, the ascetics and the cowherds and other rangers of the forest used to shun the woods of Kamyaka and fly to a distance from fear of cannibals. And, O Bharata, as the Pandavas were at this hour entering those woods a fearful Rakshasa of flaming eyes appeared before them with a lighted brand, obstructing their path. And with outstretched arms and terrible face, he stood obstructing the way on which those perpetuators of the Kuru race were proceeding. With eight teeth standing out, with eyes of coppery hue, and with the hair of his head blazing and standing erect, the fiend looked like a mass of clouds reflecting the rays of the sun or mingled with lightning flashes and graced with flocks of cranes underneath on their wings. And uttering frightful yells and roaring like a mass of clouds charged with rain, the fiend began to spread the illusion proper to his species. Hearing that terrible roar, birds along with other creatures that live on land or in water, began to drop down in all directions, uttering cries of fear. And in consequence of the deer and the leopards and the buffaloes and the bears flying about in all directions, it seemed as if the forest itself was in motion. And swayed by the wind raised by the sighs of the Rakshasa, creepers growing at a great distance seemed to embrace the trees with their arms of coppery leaves. And at that moment, a violent wind began to blow, and the sky became darkened with the dust that covered it. And as grief is the greatest enemy of the object of the five senses, even so appeared before the Pandavas that unknown foe of theirs. And beholding the Pandavas from a distance clad in black deer-skins, the Rakshasa obstructed their passage through the forest even like the Mainaka mountain. And at the sight of him never seen before the lotus-eyed Krishna, agitated with fear, closed her eyes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! ढकायितरिगॆ सरियाद समयवॆनिसिद मध्यरात्रि कळॆद रात्रियल्लि, भीमकर्मिणि नरभक्षक राक्षसरु तिरुगुत्तिरुव समयदल्लि तापसरू मत्तु उळिद वनचारिणिगळू नित्यवू तिरुगाडुत्तिरुव नरभक्षकर भयदिंद आ वनदिंद दूरविरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -163,6 +188,11 @@ I have often heard of it in course of my conversation with the Pandavas (while I
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अंथह समयदल्लि अवरु अदन्नु प्रवेशिसुत्तिरुवाग उरियुत्तिरुव कण्णुगळ भीषण राक्षसनु दॊंदियन्नु हिडिदु अवरन्नु तडॆगट्टुत्तिरुवुदन्नु कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां प्रविशतां तत्र मार्गमावृत्य भारत।  
@@ -182,6 +212,11 @@ I have often heard of it in course of my conversation with the Pandavas (while I
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न महाबाहुगळन्नु विस्तरिसि, मुखवन्नु भयानकवागि माडिकॊंडु अवनु आ कुरूद्वहरु होगुत्तिद्द मार्गदल्लि अड्डवागि निंतनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -208,6 +243,11 @@ I have often heard of it in course of my conversation with the Pandavas (while I
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन ऎंटु कोरॆदाडॆगळू बायियिंद हॊरक्कॆ चाचिद्दवु. कण्णुगळु कॆंपागिद्दवु. अवन तलॆगूदलुगळु प्रकाशमानवागि नॆट्टगॆ निंतिद्दवु. आ समयदल्लि अवनु सूर्यन रश्मिगळिंद, मिंचु मत्तु बॆळ्ळक्किगळिंद कूडिद मोडदंतॆ कंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -239,6 +279,11 @@ I have often heard of it in course of my conversation with the Pandavas (while I
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मळॆसुरिसुव मोडगळु जोरागि गुडुगु सिडिलुगळिंद आर्भटिसुत्ता प्राणिगळिगॆ भयतरुवंतॆ अवनु राक्षसी मायॆगळन्नु बळसि महा निनादवन्नु हुट्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सृजन्तं राक्षसीं मायां महानादनिनादितम्।  
@@ -258,6 +303,11 @@ I have often heard of it in course of my conversation with the Pandavas (while I
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन कूगिनिंद संत्रस्तराद पक्षिगळु ऎल्ल दिक्कुगळल्लि चीरुत्ता अल्लिद्द प्राणिगळु मत्तु जलप्राणिगळॊंदिगॆ चिल्लापिल्लॆगळागि हारिहोदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -284,6 +334,11 @@ I have often heard of it in course of my conversation with the Pandavas (while I
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भूमिय मेलिद्द जिंकॆ, हुलि, काडु कोण, करडि मुंताद प्राणिगळु अवन आर्भटवन्नु केळि भयदिंद ओडलारंभिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रद्रुतमृगद्वीपिमहिषर्क्षसमाकुलम् ।  
@@ -303,6 +358,11 @@ I have often heard of it in course of my conversation with the Pandavas (while I
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन तॊडॆगळ वेगद हॊडॆतक्कॆ सिक्क ऎत्तरवागि बॆळॆद बळ्ळिगळु तम्म कॆंपु पुष्पगळन्नु हॊत्तु मरगळन्नु अप्पिकॊंडवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -324,6 +384,11 @@ I have often heard of it in course of my conversation with the Pandavas (while I
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदे क्षणदल्लि भयंकर भिरुगाळियु बीसि आकाशवन्नॆल्ल धूळिनिंद मुच्चि नक्षत्रगळे काणद हागॆ माडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् क्षणेऽथ प्रववौ मारुतो भृशदारुणः।  
@@ -343,6 +408,11 @@ I have often heard of it in course of my conversation with the Pandavas (while I
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पंचेंद्रियगळिगॆ तिळियदंतॆ आक्रमिसिद अतीव शोकदंतॆ आ महा शत्रुवु पंचपांडवर मेलॆ ऎरगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -375,6 +445,11 @@ I have often heard of it in course of my conversation with the Pandavas (while I
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दूरदिंदले कृष्णाजिनगळन्नु धरिसिद्द पांडवरन्नु कंड अवनु मैनाक पर्वतदंतॆ वनद्वारदल्लि तडॆगट्टि निंतनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स दृष्ट्वा पाण्डवान् दूरात्‌ कृष्णाजिनसमावृतान्।  
@@ -394,6 +469,11 @@ I have often heard of it in course of my conversation with the Pandavas (while I
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हत्तिरबरुत्तिद्दंतॆये कमललोचनॆ कृष्णॆयु भयभीतळागि नडुगुत्ता तन्न कण्णुगळन्नु मुच्चिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -420,6 +500,11 @@ I have often heard of it in course of my conversation with the Pandavas (while I
 And she whose braids had been dishevelled by the hand of Dussasana, stationed in the midst of the five Pandavas, looked like a stream chafing amid five hills.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुःशासनन कैगळिंद ऎळॆयल्पट्टु कॆदरिद कूदलिन अवळु ऐदु पर्वतगळ मध्यॆ प्रवाहवागि हरियुत्तिद्द नदियंतॆ कंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनकरोत्सृष्टविप्रकीर्णशिरोरुहा ।  
@@ -443,6 +528,11 @@ And she whose braids had been dishevelled by the hand of Dussasana, stationed in
 <details><summary>Ganguli</summary>
 
 And seeing her overwhelmed with fear the five Pandavas supported her as the five senses influenced by desire adhere to the pleasures relating to their objects.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळु मूर्छितळागि अल्लिये बीळलु पंच पांडवरु इंद्रियगळु, विषयगळिगॆ अंटिकॊंडु सुखवन्नु हेगो हागॆ अवळन्नु हिडिदुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -474,6 +564,13 @@ And seeing her overwhelmed with fear the five Pandavas supported her as the five
 And Dhaumya of great (ascetic) energy, in the presence of the sons of Pandu, destroyed the fearful illusion that had been spread by the Rakshasa, by applying various mantras, calculated to destroy the Rakshasa. And beholding his illusion dispelled, the mighty Rakshasa of crooked ways, capable of assuming any form at will, expanded his eyes in wrath and seemed like death himself. Then king Yudhishthira, endued with great wisdom, addressed him saying, 'Who art thou, and whose (son)? Tell us what we should do for thee.' The Rakshasa thus addressed, answered Yudhishthira the just, saying, 'I am the brother of Vaka, the celebrated Kirmira.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग वीर्यवान् धौम्यनु पांडुपुत्ररु नोडुत्तिद्दंतॆये राक्षसनु मायॆयिंद काणिसिद घोररूपी राक्षसरन्नु विविधमंत्रगळन्नु सरियागि बळसि नाशपडिसिदनु.
+
+तन्न मायॆयु नाशवागलु इष्टवाद रूपवन्नु धरिसबल्ल आ अतिबलनु क्रोधदिंद कण्णुगळन्नु तॆरॆदु क्षुद्रनागि कल्पांत्यदल्लिद्द कालनंतॆ अवरिगॆ काणिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तां राक्षसीं मायामुत्थितां घोरदर्शनाम्।  
@@ -497,6 +594,11 @@ And Dhaumya of great (ascetic) energy, in the presence of the sons of Pandu, des
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग दीर्घप्रज्ञ राजा युधिष्ठिरनु अवनिगॆ हेळिदनु: “नीनु यारु मत्तु यारवनु? निनगॆ एनु माडबेकु हेळु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,6 +625,13 @@ And Dhaumya of great (ascetic) energy, in the presence of the sons of Pandu, des
 I live at ease in these deserted woods of Kamyaka, daily procuring my food by vanquishing men in fight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ राक्षसनु धर्मराज युधिष्ठिरनिगॆ उत्तरिसिदनु: “नानु किर्मीर ऎंदु विश्रुतनाद बकन सहोदर.
+
+नानु ई शून्य काम्यक वनदल्लि नित्यवू युद्धदल्लि मनुष्यरन्नु सोलिसि तिन्नुत्ता निश्चिंतॆयागि वासिसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं बकस्य वै भ्राता किर्मीर इति विश्रुतः।  
@@ -547,6 +656,11 @@ I live at ease in these deserted woods of Kamyaka, daily procuring my food by va
 <details><summary>Ganguli</summary>
 
 Who are ye that have come near me in the shape of my food? Defeating ye all in fight, I will eat ye with pleasure.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न आहारवागि नन्नल्लिगॆ बंदिरुव नीवु यारु? निम्मॆल्लरन्नू युद्धदल्लि सोलिसि निश्चिंतॆयागि तिन्नुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -578,6 +692,11 @@ Who are ye that have come near me in the shape of my food? Defeating ye all in f
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'O Bharata, hearing these words of the wretch, Yudhishthira announced his own name and lineage, saying, 'I am king Yudhishthira the just, the son of Pandu, of whom thou mayst have heard.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आ दुरात्मन मातुगळन्नु केळि युधिष्ठिरनु अवनिगॆ ऎल्लर हॆसरु गोत्रगळन्नु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -612,6 +731,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! उ�
 Deprived of my kingdom, I have with my brothers Bhimasena and Arjuna and the others, in course of my wanderings, come into this terrible forest which is thy dominion, desirous of passing my period of exile here!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नीनु ईगागले केळिरबहुदु, नानु पांडव धर्मराज. भीमसेन, अर्जुन मॊदलाद नन्न सहोदररॊंदिगॆ राज्यवन्नु कळॆदुकॊंडु वनवासद मनस्सुमाडि निन्न हतोटियल्लिरुव ई घोर वनक्कॆ बंदिद्देवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवो धर्मराजोऽहं यदि ते श्रोत्रमागतः।  
@@ -639,6 +763,11 @@ _युधिष्ठिर बोले—_ मैं पाण्डुपु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+किर्मीरनु हेळिदनु: “ऒळ्ळॆयदायितु! तुंबासमयदिंद ननगिद्द आसॆयन्नु दैववु इंदु नडॆसिकॊट्टिदॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किर्मीरस्त्वब्रवीदेनं दिष्ट्या देवैरिदं मम।  
@@ -662,6 +791,11 @@ _विदुरजी कहते हैं—_ राजन्! तब कि
 <details><summary>Ganguli</summary>
 
 "Vidura continued, 'Kirmira said unto Yudhishthira, 'By good luck it is that fate hath accomplished today my long-accomplished desire! With weapons upraised have I been continually ranging the entire earth with the object of slaying Bhima. But Bhima I had found not. By good luck it is that slayer of my brother, whom I had been seeking so long, hath come before me!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेननन्नु कॊल्लबेकॆंदु नानु नित्यवू आयुधगळन्नु धरिसि इडी पृथ्वियन्ने तिरुगुत्तिद्दॆ. आदरू अवनु ननगॆ नोडलू सिक्किरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -689,6 +823,11 @@ _विदुरजी कहते हैं—_ राजन्! तब कि
 <details><summary>Ganguli</summary>
 
 It was he who in the disguise of a Brahmana slew my dear brother Vaka in the Vetrakiya forest by virtue of his science.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! तुंबा समयदिंद इद्द आसॆयंतॆ ईग अवने इल्लिगॆ बंदिद्दुदु ऒळ्ळॆयदे आयितु. इवने वेत्रकीयगृहदल्लि, अष्टॊंदु बलशालियागिल्लदिद्दरू ब्राह्मणनंतॆ सुळ्ळु वेषधरिसि, विद्याबलदिंद नन्न प्रिय भ्राता बकनन्नु कॊंदवनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -723,6 +862,11 @@ It was he who in the disguise of a Brahmana slew my dear brother Vaka in the Vet
 He hath truly no strength of arms!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नन्न प्रिय सख वनगोचर हिंडिंबनन्नू कूड ई दुरात्मने कॊंदु अवन तंगियन्नु अपहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिडिम्बश्च सखा मह्यं दयितो वनगोचरः।  
@@ -753,6 +897,11 @@ He hath truly no strength of arms!
 It is also this one of wicked soul who formerly slew my dear friend Hidimva, living in this forest and ravished his sister! And that fool hath now come into this deep forest of mine, when the night is half spent, even at the time when we wander about!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग आ मूर्खनु तानागिये नन्न ई दट्ट अरण्यक्कॆ नावु संचरिसुव समय आर्धरात्रियागिरुवाग बंदिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽयमभ्यागतो मूढो ममेदं गहनं वनम्।  
@@ -776,6 +925,11 @@ It is also this one of wicked soul who formerly slew my dear friend Hidimva, liv
 <details><summary>Ganguli</summary>
 
 Today I will wreak my long-cherished vengeance upon him, and I will today gratify (the manes of) Vaka with his blood in plenty!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु नानु तुंबा समयदिंद इट्टुकॊंडिरुव द्वेषदिंद अवनन्नु हॊडॆदु अवन बॊगसॆ रक्तदिंद बकनिगॆ तर्पणवन्नु नीडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -807,6 +961,11 @@ Today I will wreak my long-cherished vengeance upon him, and I will today gratif
 <details><summary>Ganguli</summary>
 
 By slaying this enemy of the Rakshasas, I shall today be freed from the debt I owe to my friend and my brother, and thereby attain supreme happiness!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु नन्न अण्ण मत्तु सखर ऋणवन्नु तीरिसुत्तेनॆ. ई राक्षसकंटकनन्नु कॊंदु परम शांतियन्नु हॊंदुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -845,6 +1004,11 @@ By slaying this enemy of the Rakshasas, I shall today be freed from the debt I o
 If Bhimasena was let free formerly by Vaka, today, I will devour him in thy sight, O Yudhishthira!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! हिंदॆ बकनु अवनन्नु बिट्टुबिट्टिद्दरू इंदु नानु नीनु नोडुत्तिद्दंतॆये भीमसेननन्नु कबळिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि तेन पुरा मुक्तो भीमसेनो बकेन वै।  
@@ -868,6 +1032,13 @@ If Bhimasena was let free formerly by Vaka, today, I will devour him in thy sigh
 <details><summary>Ganguli</summary>
 
 And even as Agastya ate up and digested the mighty Asura (Vatapi) I will eat up and digest this Bhima!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तुंबा प्राणवन्नु हॊंदिरुव ई वृकोदरनन्नु अगस्त्यनु महासुरनन्नु हेगो हागॆ[^bmr_03_030_12_1] कॊंदु, तिंदु, जीर्णिसिकॊळ्ळुत्तेनॆ.”
+
+[^bmr_03_030_12_1]: महर्षि अगस्त्यनु इल्वल ऎन्नुव राक्षसनन्नु तिंदु संपूर्णवागि जीर्णिसिकॊंडिद्दनु. ई वृत्तांतवु वनपर्वद मुंदिन अध्यायगळल्लि बरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -900,6 +1071,11 @@ And even as Agastya ate up and digested the mighty Asura (Vatapi) I will eat up 
 "Vidura continued, 'Thus addressed by the Rakshasa, the virtuous Yudhishthira, steadfast in his pledges, said, 'It can never be so,--and in anger rebuked the Rakshasa.' The mighty-armed Bhima then tore up in haste a tree of the length of ten Vyasas and stripped it of its leaves.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन ई मातुगळिगॆ धर्मात्म सत्यसंध युधिष्ठिरनु सिट्टिनिंद “हीगॆंदिगू आगुवुदिल्ल!” ऎंदु राक्षसनिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु धर्मात्मा सत्यसंधो युधिष्ठिरः।  
@@ -919,6 +1095,13 @@ And even as Agastya ate up and digested the mighty Asura (Vatapi) I will eat up 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग महाबाहु भीमनु तक्षणवे हत्तुव्याम[^bmr_03_030_12_2] ऎत्तरविरुव मरवॊंदन्नु कित्तु अदर ऎलॆगळन्नॆल्ला हरिदनु.
+
+[^bmr_03_030_12_2]: हत्तु भुज अथवा कैयिंद भुजदवरॆगिन अळतॆ
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -957,6 +1140,11 @@ And even as Agastya ate up and digested the mighty Asura (Vatapi) I will eat up 
 And in the space of a moment the ever-victorious Arjuna stringed his bow Gandiva possessing the force of the thunderbolt.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कण्णु मुच्चि तॆरॆयुवुदरॊळगॆ विजय अर्जुननू कूड वज्रदष्टे घातियन्नुंटुमाडबल्ल तन्न गांडीववन्नु अणिमाडि ठेंकरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चकार सज्यं गाण्डीवं वज्रनिष्पेषगौरवम्।  
@@ -982,6 +1170,11 @@ And in the space of a moment the ever-victorious Arjuna stringed his bow Gandiva
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अर्जुननन्नु तडॆदु भीमनु आ घोरदर्शन राक्षसनॆडॆगॆ नुग्गि “निल्लु! निल्लु!” ऎंदु घर्जिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवार्य भीमो जिष्णुं तं तद् रक्षो मेघनिःस्वनम्।  
@@ -1005,6 +1198,13 @@ And in the space of a moment the ever-victorious Arjuna stringed his bow Gandiva
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि सिट्टिगॆद्द बलशालि पांडवनु सॊंटवन्नु बिगिदु, कैगळन्नु मुष्ठिमाडि तिरुगिसुत्ता हल्लु बिगिदु तुटिकच्चिदनु.
+
+मरवन्ने आयुधवागि ऎत्तिकॊंडु भीमनु वेगदिंद अवन कडॆ मुन्नुग्गि यमदंडदंतॆ अवन नॆत्तियमेलॆ जोरागि हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1062,6 +1262,15 @@ And, O Bharata, making Jishnu desist, Bhima approached that Rakshasa still roari
 And the trees struck at the heads of the combatants, were broken into shivers, like lotus-stalks thrown on the temples of infuriate elephants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरू आ राक्षसनु हॊडॆतदिंद ऒंदु स्वल्पवू जरुगाडलिल्ल. आग अवनु मिंचिनंतॆ उरियुत्तिरुव तन्न दॊंदियन्नु ऎसॆयलु, प्रहारिगळल्लि श्रेष्ठ भीमनु तन्न ऎडगालिनिंद ऒदॆदु अदन्नु पुनः राक्षसन कडॆगॆ ऎसॆदनु.
+
+आग किर्मीरनु बेगनॆ ऒंदु मरवन्नु कित्तु समरदल्लि कृद्ध दंडपाणियंतॆ पांडवनॆडॆगॆ ऎसॆदनु. हीगॆ हिंदॆ राज्यवन्नु बयसिद सहोदरराद वालि-सुग्रीवर[^bmr_03_030_12_3] नडुवॆ नडॆद हागॆ ऎल्ल मरगळन्नू नाशपडॆसिद मरगळ महायुद्धवे प्रारंभवायितु.
+
+[^bmr_03_030_12_3]: रामायणदल्लि बरुव वालि-सुग्रीवरु. रामायणद घटनॆगळु महाभारतद मॊदले नडॆदु होगित्तु ऎन्नुवुदक्कॆ इदॊंदु उदाहरणॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिक्षेप चोल्मुकं दीप्तमशनिं ज्वलितामिव।  
@@ -1114,6 +1323,11 @@ And the trees struck at the heads of the combatants, were broken into shivers, l
 And in that great forest, innumerable trees, crushed like unto reeds, lay scattered as rags.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आनॆगळ तलॆय मेलॆ ऎसॆद कमलद हूविन ऎसळुगळंतॆ अवरिब्बर तलॆगळ मेलॆ बिद्द मरगळु ऒडॆदु चूरु चूरादवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शीर्षयोः पतिता वृक्षा बिभिदुर्नैकधा तयोः ॥ ४८ ॥  
@@ -1150,6 +1364,13 @@ And in that great forest, innumerable trees, crushed like unto reeds, lay scatte
 <details><summary>Ganguli</summary>
 
 That encounter with trees between that foremost of Rakshasas and that best of men, O thou bull of the Bharata race, lasted but for a moment.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महावनदल्लिद्द बहळष्टु मरगळु मुरिदु तुंडागि चिंदिमाडि बिसाडिद बट्टॆगळंतॆ कंडुबंदवु.
+
+विशांपते! राक्षस मुख्य मत्तु नरोत्तमन नडुवॆ आ मरगळ युद्धवु बहळष्टु समयद वरॆगॆ नडॆयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1195,6 +1416,11 @@ That encounter with trees between that foremost of Rakshasas and that best of me
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग कृद्ध राक्षसनु ऒंदु बंडॆगल्लन्नु ऎत्ति होराटदल्लि निंतिद्द भीमनॆडॆगॆ ऎसॆयलु भीमनु तत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शिलां समुत्क्षिप्य भीमस्य युधि तिष्ठतः।  
@@ -1220,6 +1446,11 @@ That encounter with trees between that foremost of Rakshasas and that best of me
 Then taking up a crag, the angry Rakshasa hurled it at Bhima standing before him, but the latter wavered not. Then like unto Rahu going to devour the sun dispersing his rays with extended arms, the Rakshasa with out-stretched arms darted towards Bhima, who had remained firm under the blow inflicted with the crag.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु शिलॆय हॊडॆतदिंद जडनागलु आ राक्षसनु स्वर्भानुवु तन्न हॊरबीळुव किरणगळिंद भास्करनन्नु मुत्तुव हागॆ तन्न बाहुगळन्नु बीसि ओडिबंदु आक्रमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं शिलाताडनजडं पर्यधावत राक्षसः।  
@@ -1239,6 +1470,11 @@ Then taking up a crag, the angry Rakshasa hurled it at Bhima standing before him
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु ऒब्बरन्नॊब्बरु हिडिदु, परस्पररन्नु ऎळॆयुत्ता इब्बरू प्रायक्कॆ बंद घूळिगळु हॊडॆदाडुवंतॆ कंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1269,6 +1505,11 @@ Then taking up a crag, the angry Rakshasa hurled it at Bhima standing before him
 <details><summary>Ganguli</summary>
 
 And tugging at and grappling with each other in diverse ways they appeared like two infuriate bulls struggling with each other. Or like unto two mighty tigers armed with teeth and claws, the encounter between them waxed fierce and hard.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उगुरु दाडॆगळिंद हॊडॆदाडुव ऎरडु हुलिगळंतॆ अवरिब्बर नडुवॆ बहळ हॊडॆतद आ सुदारुण युद्धवु नडॆयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1302,6 +1543,11 @@ And tugging at and grappling with each other in diverse ways they appeared like 
 And remembering their (late) disgrace at the hands of Duryodhana, and proud of the strength of his arms, and conscious also of Krishna looking at him, Vrikodara began to swell in vigour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधनन मेलिन रोषदिंद रॊच्चिगॆद्दिद्द वृकोदरन बाहुबलवु द्रौपदिय कण्णॆदुरिगॆ इन्नू हॆच्चायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधननिकाराच्च बाहुवीर्याच्च दर्पितः ।  
@@ -1332,6 +1578,11 @@ And remembering their (late) disgrace at the hands of Duryodhana, and proud of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मुखद करटॆयॊडॆदु सोरुत्तिद्द सॊक्कॆद्द आनॆयु इन्नॊंदु आनॆय मेलॆ ऎरगि बीळुवंतॆ अवन मेलॆ बिद्दु रोषदिंद तन्न बाहुगळिंद अवनन्नु बिगियागि हिडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिपद्य च बाहुभ्यां प्रत्यगृह्णादमर्षितः।  
@@ -1356,6 +1607,11 @@ And remembering their (late) disgrace at the hands of Duryodhana, and proud of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अष्टरल्ले आ वीर्यवान् राक्षसनु बलशालिगळल्लि श्रेष्ठ भीमसेननन्नु बलवन्नुपयोगिसि हिडिदु कॆळगुरुळिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1383,6 +1639,13 @@ And remembering their (late) disgrace at the hands of Duryodhana, and proud of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ इब्बरु बलशालिगळु भुजगळिंद हॊडॆदाडुत्तिरुवाग बिदिरु मॆळॆगळ घर्षणॆयिंद बरुवंतॆ घोर शब्धवु केळिबंदितु.
+
+आग वृकोदरनु अवन सॊंटवन्नु हिडिदु चंडमारुतवु मरवन्नु अलुगाडिसुव हागॆ जोरागि अलुगाडिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1414,6 +1677,11 @@ And remembering their (late) disgrace at the hands of Duryodhana, and proud of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीमन बिगियाद हिडितदल्लि सिक्किद्द अवनु रणदल्लि भुसुगुट्टुत्ता दुर्बलनादरू शक्तियिद्दष्टू पांडवनन्नु ऎळॆदाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भीमेन परामृष्टो दुर्बलो बलिना रणे।  
@@ -1438,6 +1706,11 @@ And remembering their (late) disgrace at the hands of Duryodhana, and proud of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु ई रीति आयासगॊंडिद्दुदन्नु नोडि वृकोदरनु अवनन्नु मूगुदाणवन्नु हाकि ऎत्तन्नु नियंत्रिसुवंतॆ तन्न बाहुगळिंद बिगिमाडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1469,6 +1742,11 @@ And remembering their (late) disgrace at the hands of Duryodhana, and proud of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भेरियु (नगारियु) ऒडॆदु होदंतॆ जोरागि कूगि अवनन्नु तुंबा हॊत्तु हॊरळाडि मूर्छॆयागुववरॆगॆ तिरुगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विनदन्तं महानादं भिन्नभेरीस्वनं बली।  
@@ -1494,6 +1772,11 @@ And remembering their (late) disgrace at the hands of Duryodhana, and proud of t
 And fried with anger, Bhima seized the Rakshasa with his arms, as one elephant in rut seizeth another. And the powerful Rakshasa also in his turn seized his adversary, but Bhimasena that foremost of all men endued with strength, threw the cannibal down with violence.
 
 The sounds that in consequence of those mighty combatants pressing each other's hands, were frightful and resembled the sounds of splintering bamboos. And hurling the Rakshasa down, seized him by the waist, and began to whirl him about, even as fierce hurricane shaketh a tree. And thus seized by the mighty Bhima, the fatigued Rakshasa, became faint, and trembling all over, he still pressed the (Pandava) with all his strength.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु कुसियुत्तिद्दानॆ ऎंदु तिळिद पांडुनंदननु आ राक्षसनन्नु हिडिदु तक्षणवे पशुवन्नु कॊल्लुव हागॆ अवन कुत्तिगॆयन्नु हिसुकि कॊंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1524,6 +1807,11 @@ The sounds that in consequence of those mighty combatants pressing each other's 
 <details><summary>Ganguli</summary>
 
 And finding him fatigued, Vrikodara, twined his own arms round the foe, even as one bindeth a beast with cord. And the monster thereupon began to roar frightfully, as a trumpet out of order. And the mighty Vrikodara for a long while whirled the Rakshasa till the latter appeared to be insensible, and began to move convulsively. And finding the Rakshasa exhausted, the son of Pandu without loss of time took him up in his arms, and slew him like a beast. And placing his knee on the waist of that wretch of Rakshasa, Vrikodara began to press the neck of the foe with his hands.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ अधम राक्षसन सॊंटवन्नु तन्न तॊडॆयिंद हिडिदिट्टु वृकोदरनु तन्न बाहुगळिंद अवन कुत्तिगॆयन्नु हिसुकिदनु. अवन ऎल्ल अंगगळू जडवागलु मत्तु तॆरॆद कण्णुगळु तेलिबरलु, अवनन्नु नॆलद मेलॆ बिसाडि ई मातुगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1578,6 +1866,11 @@ And finding him fatigued, Vrikodara, twined his own arms round the foe, even as 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“पापि! हिडिंब मत्तु बकर मेलॆ नीनु इन्नु कण्णीरिडुवुदिल्ल. नीनु ईग यमन सदनक्कॆ होगियायितु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिडिम्बबकयोः पाप न त्वमश्रुप्रमार्जनम्।  
@@ -1607,6 +1900,11 @@ Then Bhima, dragging along the earth the bruised body of the Rakshasa with the e
 And after that Rakshasa of hue like the clouds had been slain, the son of that best of kings (Pandu) praised Bhima for his many qualities, and placing Krishna in their front, set out for the Dwaita woods."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रोधदिंद कण्णुगळन्नरळिसि वस्त्र आभरणगळन्नु कळॆदुकॊंड, नरळाडुत्तिद्द बुद्धियन्ने कळॆदुकॊंड आ राक्षसनिगॆ हीगॆ हेळि आ पुरुषप्रवीरनु जीवविल्लद हॆणवन्नु बिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवमुक्त्वा पुरुषप्रवीर-  
@@ -1630,6 +1928,11 @@ And after that Rakshasa of hue like the clouds had been slain, the son of that b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कप्पु मोडदंतिद्द अवनु हतनागलु आ राजपुत्ररु कृष्णॆयन्नु मुंदिट्टुकॊंडु, भीमन अनेक गुणगळन्नु प्रशंसिसुत्ता संतोषदिंद द्वैतवनदॆडॆगॆ नडॆदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1663,6 +1966,11 @@ And after that Rakshasa of hue like the clouds had been slain, the son of that b
 Vidura said, 'It was thus, O lord of men, that Kirmira was slain in combat by Bhima, in obedience, O Kaurava, to the commands of Yudhishthira the just!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुजाधिप! हीगॆ कौरव धर्मराजन वचनदंतॆ आ किर्मीरनु हतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विनिहतः संख्ये किर्मीरो मनुजाधिप।  
@@ -1688,6 +1996,11 @@ _विदुरजी कहते हैं—_ नरेश्वर! इस 
 And having rid the forest of its pest, the victorious Yudhishthira the just, began to live in that dwelling of theirs, with Draupadi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वनवन्नु निष्कंटकवन्नागि माडि अपराजित धर्मज्ञनु द्रौपदियॊडनॆ अल्लि वसतियन्नु माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निष्कण्टकं कृत्वा वनं तदपराजितः।  
@@ -1711,6 +2024,11 @@ And having rid the forest of its pest, the victorious Yudhishthira the just, beg
 <details><summary>Ganguli</summary>
 
 And those bulls of the Bharata race comforting Draupadi began to cheerfully extol Bhima with glad hearts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ ऎल्ल भरतर्षभरू द्रौपदियन्नु समाधानपडिसि संतोष-प्रीतिगळिंद वृकोदरनन्नु प्रशंसिसिदरु. भीमन बाहुबलदिंद राक्षसनु कॆळगुरुळिसल्पट्टु नाशगॊंड नंतर आ वीररु कंटकविल्लदे क्षेमदिंद वनवन्नु प्रवेशिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1764,6 +2082,11 @@ And after the Rakshasa had been slain, borne down by the might of Bhima's arms, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदे मार्गदल्लि होगुत्तिरुवाग नानु भीमन बलदिंद हतनाद आ महा भयानक दुष्टात्मनन्नु हरडि बिद्दिरुवुदन्नु नोडिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मया गच्छता मार्गे विनिकीर्णो भयावहः।  
@@ -1792,6 +2115,11 @@ And after the Rakshasa had been slain, borne down by the might of Bhima's arms, 
 <details><summary>Ganguli</summary>
 
 And, O Bharata, there I heard of this achievement of Bhima from those Brahmanas who have assembled round the Pandavas.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अल्लि सेरिद्द ब्राह्मणरु हेळिदागले नानु भीमन ई कृत्यद कुरितु केळिदॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1824,6 +2152,11 @@ And, O Bharata, there I heard of this achievement of Bhima from those Brahmanas 
 Vaisampayana continued, 'Hearing the account of the slaughter in combat of Kirmira, that foremost of Rakshasas, the king sighed in sorrow and became absorbed in thought.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राक्षसोत्तम किर्मीरनु ई रीति हतनादुदन्नु केळिद राजनु निट्टुसिरु बिडुत्ता चिंतामग्ननादनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विनिहतं संख्ये किर्मीरं रक्षसां वरम्।  
@@ -1833,6 +2166,13 @@ Vaisampayana continued, 'Hearing the account of the slaughter in combat of Kirmi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! इस प्रकार राक्षसप्रवर किर्मीरका युद्धमें मारा जाना सुनकर राजा धृतराष्ट्र किसी भारी चिन्तामें डूब गये और शोकातुर मनुष्यकी भाँति लंबी साँस खींचने लगे॥७५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि किर्मीरवधपर्वदल्लि विदुरवाक्य ऎन्नुव हन्नॆरडनॆयु अध्यायवु.इति श्री महाभारते आरण्यकपर्वणि किर्मीरवधपर्वः।  
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि किर्मीरवधपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-2/18, उपपर्वगळु-30/100, अध्यायगळु-309/1995, श्लोकगळु-9983/73484.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

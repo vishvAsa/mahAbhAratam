@@ -14,6 +14,11 @@ title_full = "010 भीमसेनका राजाके लिये स�
 
 भीमसेनका राजाके लिये संन्यासका विरोध करते हुए अपने कर्तव्यके ही पालनपर जोर देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीमसेननु राजन संन्यासद निर्धारवन्नु विरोधिसि राजन कर्तव्यपालनॆय कुरितु ऒत्ति हेळुवुदु (1-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "010 भीमसेनका राजाके लिये स�
 <details><summary>Ganguli</summary>
 
 Bhimasena said, "Thy understanding, O king, has become blind to the truth, like that of a foolish and unintelligent reciter of the Veda in consequence of his repeated recitation of those scriptures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेननु हेळिदनु: “राजन्! श्रोत्रियंतॆये निन्न बुद्धियू मंदवागिहोगिदॆ! तत्त्वार्थगळन्नु तिळियदे केवल पठणमाडुववन बुद्धियंतागिदॆ निन्न बुद्धियू कूड!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _भीमसेन बोले—_ राजन्! जैसे मन्द 
 If censuring the duties of kings thou wouldst lead a life of idleness, then, O bull of Bharata's race, this destruction of the Dhartarashtras was perfectly uncalled for.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! राजधर्मवन्नु निंदिसि आलस्यद जीवनवन्नु नडॆसलु योचिसिरुव निनगॆ धार्तराष्ट्रर विनाशदिंद याव फलवुंटायितु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आलस्ये कृतचित्तस्य राजधर्मानसूयतः ।  
@@ -94,6 +109,11 @@ If censuring the duties of kings thou wouldst lead a life of idleness, then, O b
 Are forgiveness and compassion and pity and abstention from injury not to be found in anybody walking along the path of Kshatriya duties? If we Knew that this was thy intention, we would then have never taken up arms and slain a single creature.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रधर्मवन्नु आचरिसुववन मार्गदल्लि बंधुगळ कुरितु क्षमॆ, अनुकंप, कारुण्य, मत्तु मृदुत्वगळु इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षमानुकम्पा कारुण्यमानृशंस्यं न विद्यते।  
@@ -118,6 +138,11 @@ Are forgiveness and compassion and pity and abstention from injury not to be fou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न बुद्धियु ई रीतियिदॆयॆंदु मॊदले नमगॆ तिळिदिद्दरॆ नावु शस्त्रगळन्नु हिडियुत्तले इरलिल्ल मत्तु यारॊब्बरन्नू वधिसुत्तलू इरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +169,11 @@ Are forgiveness and compassion and pity and abstention from injury not to be fou
 We would then have lived by mendicancy till the destruction of this body. This terrible battle between the rulers of the earth would also have never taken place. The learned have said this all that we see is food for the strong.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई शरीरद विमोचनॆगागि भिक्षावृत्तियन्ने अनुसरिसुत्तिद्दॆवु. महीक्षितर ई दारुण युद्धवे नडॆयुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भैक्ष्यमेवाचरिष्याम शरीरस्याविमोक्षणात् ।  
@@ -167,6 +197,11 @@ We would then have lived by mendicancy till the destruction of this body. This t
 <details><summary>Ganguli</summary>
 
 Indeed, this mobile and immobile world is our object of enjoyment for the person that is strong.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवॆल्लवू बलिष्ठनादवन अन्नवॆंदु तिळिदवरु हेळुत्तारॆ. स्थावर-जंगमगळॆल्लवू बलिष्ठन भोजन!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -199,6 +234,11 @@ Indeed, this mobile and immobile world is our object of enjoyment for the person
 Wise men acquainted with Kshatriya duties have declared that they who stand in the way of the person taking the sovereignty of the earth, should be slain. Guilty of that fault, those that stood as enemies of our kingdom have all been slain by us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज्यवन्नु स्वीकरिसुवाग विरोधिसुववरन्नु संहरिसबेकॆंदु क्षत्रधर्मवन्नु तिळिद प्राज्ञरु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आददानस्य चेद् राज्यं ये केचित् परिपन्थिनः।  
@@ -222,6 +262,11 @@ Wise men acquainted with Kshatriya duties have declared that they who stand in t
 <details><summary>Ganguli</summary>
 
 Having slain them, O Yudhishthira, righteously govern this earth. This our act (in refusing the kingdom) is like that of a person who having dug a well stops in his work before obtaining water and comes up smutted with mire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राज्यवन्नु पडॆदुकॊळ्ळलु अड्डियन्नुंटुमाडिद वैरिगळन्नु नावु संहरिसिद्देवॆ. युधिष्ठिर! धर्मपूर्वकवागि अवरन्नु संहरिसि पडॆद ई भूमियन्नु भोगिसु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -254,6 +299,11 @@ Having slain them, O Yudhishthira, righteously govern this earth. This our act (
 Or, this our act is like that of a person who having climbed up a tall tree and taken honey there from meets with death before tasting it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बावियन्नु तोडि नीरन्नु पडॆयदे केवल कॆसरन्नु मैगॆ हच्चिकॊंडु मेलॆ बंदवनंतॆ नम्म ई कर्मवु आगबारदु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा हि पुरुषः खात्वा कूपमप्राप्य चोदकम्।  
@@ -279,6 +329,11 @@ Or, this our act is like that of a person who having climbed up a tall tree and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महावृक्षवन्नेरि जेनन्नु अपहरिसि अदन्नु सवियुव मॊदले निधनहॊंदिदवनंतॆ नम्म ई कर्मवु आगबारदु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाऽऽरुह्य महावृक्षमपहृत्य ततो मधु।  
@@ -302,6 +357,11 @@ Or, this our act is like that of a person who having climbed up a tall tree and 
 <details><summary>Ganguli</summary>
 
 Or, it is like that of a person who having set out on a long way comes back in despair without having reached his destination.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदो दॊड्ड निधियु सिगुव आशयदिंद बहुदूर होगि निराशनागि हिंदिरुगिदवनंतॆ नम्म ई कर्मवु आगदिरलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -340,6 +400,11 @@ Or, it is like that of a person who having set out on a long way comes back in d
 Or, it is like that of a person who having slain all his foes, O thou of Kuru's race, at last Falls by his own hand.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुसत्तम! शत्रुगळन्नु संहरिसि नंतर आत्महत्यॆयन्नु माडिकॊंडवनंतॆ नम्म ई कर्मवु आगदिरलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा शत्रून् घातयित्वा पुरुषः कुरुनन्दन।  
@@ -371,6 +436,11 @@ Or, it is like that of a person who having slain all his foes, O thou of Kuru's 
 Or, it is like that of a person afflicted with hunger, who having obtained food, refuses to take it, or of a person under the influence of desire, who having obtained a woman reciprocating his passion, refuses to meet with her.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हसिविनिंद बळलुत्तिद्दवनु अन्नवन्नु पडॆदु तिन्नलु अशक्यनादवनंतॆ, कामियु कामिनियन्नु पडॆदू अवळन्नु भोगिसलु अशक्यनादवनंतॆ नम्म ई कर्मवु आगदिरलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथान्नं क्षुधितो लब्ध्वा न भुञ्जीयाद् यदृच्छया।  
@@ -396,6 +466,11 @@ Or, it is like that of a person afflicted with hunger, who having obtained food,
 We have become objects of censure, O Bharata, because, O king, we follow thee that art of feeble understanding, in consequence of thyself being our eldest brother. We are possessed of mighty arms; we are accomplished in knowledge and endued with great energy. Yet we are obedient to the words of a eunuch as if we were entirely helpless. We are the refuge of all helpless persons. Yet, when people see us so, why would they not say that in respect of the acquisition of our objects we are entirely powerless? Reflect on this that I say.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! राजन्! हिरियवनॆंदु तिळिदु मंदचेतसनाद निन्नन्ने अनुसरिसि बरुत्तिरुव नावे निंदनीयरु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयमेवात्र गर्ह्या हि यद् वयं मन्दचेतसम्।  
@@ -415,6 +490,11 @@ We have become objects of censure, O Bharata, because, O king, we follow thee th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बाहुबलिगळाद, विद्यावंतराद, जितेंद्रियराद नावू कूड ओर्व असमर्थ नपुंसकन मातिनंतॆ नडॆदुकॊळ्ळुत्तिद्देवॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +532,11 @@ We have become objects of censure, O Bharata, because, O king, we follow thee th
 It has been laid down that (a life of) renunciation should be adopted, only in times of distress, by kings overcome with decrepitude or defeated by foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनाथरक्षकराद नावु अर्थहीनरागिरुवुदन्नु जनगळु हेगॆताने नोडदे इरुत्तारॆ? आदुदरिंद नानु हेळुवुदु युक्तवो अयुक्तवो ऎन्नुवुदन्नु ऎल्लरू योचिसिरि. समर्थरादवरु स्वार्थसिद्धिगागि प्रयत्निसले बेकॆंदु नन्न अभिप्राय!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अगतीकगतीनस्मान् नष्टार्थानर्थसिद्धये ।  
@@ -482,6 +567,11 @@ It has been laid down that (a life of) renunciation should be adopted, only in t
 Men of wisdom, therefore, do not applaud renunciation as the duty of a Kshatriya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आपत्कालदल्लि मात्र संन्यासवन्नु तॆगॆदुकॊळ्ळबेकॆंदु उपदेशविदॆ. मुप्पिनिंद गलित शरीरवुळ्ळवनू, शत्रुगळिंद वंचितनादवनू संन्यासवन्नु तॆगॆदुकॊळ्ळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आपत्काले हि संन्यासः कर्तव्य इति शिष्यते।  
@@ -510,6 +600,11 @@ Men of wisdom, therefore, do not applaud renunciation as the duty of a Kshatriya
 <details><summary>Ganguli</summary>
 
 On the other hand, they that are of clear sight think that the adoption of that course of life (by a Kshatriya) involves even the loss of virtue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद कृतप्रज्ञरु इदन्नु त्यागवॆंदु परिगणिसुवुदिल्ल. सूक्ष्मदर्शिगळु इदन्नु धर्मद अतिक्रमवॆंदे तिळियुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -545,6 +640,11 @@ On the other hand, they that are of clear sight think that the adoption of that 
 How can those that have sprung from that order, that are devoted to the practices of that order, and that have refuge in them, censure those duties?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदरल्लिये हुट्टि, अदरल्लिये निरतनागिद्दुकॊंडिरुव, मत्तु अदन्नु आश्रयिसिये जीविसुत्तिरुव यारु ताने क्षत्रिय धर्मवन्नु निंदिसबहुदु? अवनल्लि श्रद्धॆयिल्लवॆंदायितल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं तस्मात् समुत्पन्नास्तन्निष्ठास्तदुपाश्रयाः ।  
@@ -575,6 +675,11 @@ How can those that have sprung from that order, that are devoted to the practice
 Indeed, if those duties be censurable, then why should not the Supreme Ordainer be censured? It is only those persons that are reft of prosperity and wealth and that are infidels in faith, that have promulgated this precept of the Vedas (about the propriety of a Kshatriya's adoption of a life of renunciation) as the truth. In reality, however, it is never proper for a Kshatriya to do so. He who is competent to support life by prowess, he who can support himself by his own exertions, does not live, but really falls away from his duty, by the hypocritical externals of a life of renunciation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रीयिंद विहीनरादवरु, निर्धनरु मत्तु नास्तिकरिंद सुत्तुवरॆयल्पट्टवरु वेदवाक्यवाद विज्ञानवन्नु सत्यद अभासवॆंदू सुळ्ळॆंदू प्रचारमाडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रिया विहीनैरधनैर्नास्तिकैः सम्प्रवर्तितम् ।  
@@ -599,6 +704,11 @@ Indeed, if those duties be censurable, then why should not the Supreme Ordainer 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मुंडनागि धर्मद सोगन्नु हाकिकॊंडु तन्न हॊट्टॆयन्नु मात्र हॊरॆदुकॊळ्ळुत्ता इरबहुदु. आदरॆ इदरिंद कालकळॆयबहुदे हॊरतु जीवनद सार्थक्यवन्नु हॊंदलु साध्यवागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -628,6 +738,11 @@ Indeed, if those duties be censurable, then why should not the Supreme Ordainer 
 <details><summary>Ganguli</summary>
 
 That man only is capable of leading a solitary life of happiness in the woods who is unable to support sons and grandsons and the deities and Rishis and guests and Pitris. As the deer and boars and birds (though they lead a forest life) cannot attain to heaven, even so those Kshatriyas that are not bereft of prowess yet not given to doing good turns cannot attain to heaven by leading only a forest life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्र-पौत्ररन्नु साकलागदवनु मत्तु देवर्षि-अतिथि-पितृगळन्नु तृप्तिपडिसलागदवनु एकाकियागि अरण्यदल्लि सुखवागि जीविसबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -661,6 +776,11 @@ That man only is capable of leading a solitary life of happiness in the woods wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अरण्यदल्लि जीविसुवुदरिंद मात्रक्कॆ स्वर्गवु दॊरॆयुवुदिल्ल. हागिद्दरॆ अरण्यदल्लि वासिसुव जिंकॆ-हंदि-पक्षिगळु अदे प्रकारवागि पुण्यवंतरॆंदु जनरु हेळुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेमे मृगाः स्वर्गजितो न वराहा न पक्षिणः।  
@@ -693,6 +813,11 @@ They should acquire religious merit by other ways. If, O king, anybody were to o
 These latter are always seen to lead lives of renunciation. They do not injure any one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ऒंदु वेळॆ संन्यासदिंद सिद्धियु दॊरकुत्तदॆयॆंतादरॆ पर्वत-वृक्षगळु क्षिप्रवागि सिद्धियन्नु पडॆदुकॊंडु बिडुत्तिद्दवु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि संन्यासतः सिद्धिं राजा कश्चिदवाप्नुयात्।  
@@ -723,6 +848,11 @@ These latter are always seen to lead lives of renunciation. They do not injure a
 They are, again, always aloof from a life of worldliness and are all Brahmacharins. If it be the truth that a person's success depends upon his own lot in life and not upon that of other, then (as a person born in the Kshatriya order) thou shouldst betake thyself to action.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवुगळु नित्य संन्यासिगळंतॆये तोरुत्तवॆ. यारिगू उपद्रववन्नु कॊडुवुदिल्ल. यारिंद एनन्नू तॆगॆदुकॊळ्ळुवुदिल्ल. सततवू आत्मव्रतदल्लिये इरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते हि नित्यसंन्यासा दृश्यन्ते निरुपद्रवाः।  
@@ -742,6 +872,11 @@ They are, again, always aloof from a life of worldliness and are all Brahmachari
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नम्म भाग्यगळल्लि अन्यर सिद्धिगळु पाल्गॊळ्ळुवुदिल्ल. आदुदरिंद कर्म-कर्तव्यगळिंदले सिद्धियु नमगॆ दॊरॆयुत्तदॆ. कर्मगळन्नु त्यजिसुवुदरिंदल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -771,6 +906,11 @@ They are, again, always aloof from a life of worldliness and are all Brahmachari
 <details><summary>Ganguli</summary>
 
 He that is reft of action can never have success. If they that fill only their own stomachs could attain to success, then all aquatic creatures would obtain it, for these have none else to support save their own selves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अन्यर भरण-पोषण माडदे तन्नन्ने नोडिकॊळ्ळुवुदरिंद सिद्धियु दॊरॆयुत्तदॆ ऎंतादरॆ भूमिय मेलिरुव ऎल्ल जलचर प्राणिगळू सिद्धियन्नु पडॆयबेकागिद्दितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -803,6 +943,11 @@ He that is reft of action can never have success. If they that fill only their o
 Behold, the world moves on, with every creature on it employed in acts proper to its nature. Therefore, one should betake oneself to action. The man reft of action can never obtain success.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तम्म तम्म कर्मगळिंद ई अखंड विश्ववू बंधिसिकॊंडिरुवुदन्नु नोडु. आदुदरिंद कर्मवे कर्तव्य. कर्मगळन्नु माडदे इरुवुदरिंद सिद्धियु इल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवेक्षस्व यथा स्वैः स्वैः कर्मभिर्व्यापृतं जगत्।  
@@ -812,6 +957,11 @@ Behold, the world moves on, with every creature on it employed in acts proper to
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 देखिये और विचार कीजिये कि सारा संसार किस तरह अपने कर्मोंमें लगा हुआ है; अतः आपको भी क्षत्रियोचित कर्तव्यका ही पालन करना चाहिये। जो कर्मोंको छोड़ बैठता है, उसे कभी सिद्धि नहीं मिलती॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि भीमवाक्य ऎन्नुव हत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

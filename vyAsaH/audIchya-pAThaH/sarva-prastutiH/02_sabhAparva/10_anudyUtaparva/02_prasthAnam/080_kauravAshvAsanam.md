@@ -30,6 +30,11 @@ title_full = "080 वनगमनके समय पाण्डवोंकी
 
 वनगमनके समय पाण्डवोंकी चेष्टा और प्रजाजनोंकी शोकातुरताके विषयमें धृतराष्ट्र तथा विदुरका संवाद और शरणागत कौरवोंको द्रोणाचार्यका आश्वासन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्यूतदल्लि सोतु वनवासक्कॆ हॊरट पांडवरु याव प्रकारवागि हॊरटरु ऎंदु धृतराष्ट्रनु केळलु विदुरनु प्रतियॊब्ब पांडवनू, द्रौपदि-धौम्यरू हेगॆ हॊरटरु ऎंदु अवर अंगविचेष्टॆगळन्नु हेळिदुदु (1-7). अवर अंगविचेष्टॆगळ अर्थवेनॆंदु केळलु विदुरनु राजनिगॆ विवरिसुवुदु (8-23). पांडवरु वनवासक्कॆ होगुवाग नडॆद इतर दुःशकुन-उत्पातगळन्नु विदुरनु राजनिगॆ वर्णिसुवुदु (24-28). कुरुसभॆयल्लि देवर्षि नारदनु काणिसिकॊंडु मुंदॆ नडॆयलिरुव कुरुनाशद कुरितु ऎच्चरिसुवुदु (29-31). दुर्योधननु द्रोणनिगॆ राज्यवन्नु ऒप्पिसुवुदु (32). द्रोणनु दुर्योधननिगॆ आश्वासनॆयन्नु नीडुवुदु, दैवद विरुद्ध तन्न असहायकतॆयन्नु तोडिकॊळ्ळुवुदु, धार्मिक कार्यगळन्नु माडलु मत्तु पांडवरॊंदिगॆ संधिमाडिकॊळ्ळलु हेळुवुदु (33-45). द्रोणन मातुगळन्नु केळि धृतराष्ट्रनु विदुरनिगॆ पांडवरन्नु हिंदॆ करॆतरलु अथवा मरळि बरदे इद्दरॆ रथ, शस्त्र मत्तु सेवकरॊंदिगॆ अवरन्नु गौरविसि कळुहिसबेकॆंदु आज्ञापिसुवुदु (46-47).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -92,6 +97,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And how the twin sons of Madri?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “कौंतेय धर्मराज युधिष्ठिर, भीमसेन, सव्यसाचि मत्तु आ इब्बरु माद्रीपुत्ररु हेगॆ होदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं गच्छति कौन्तेयो धर्मपुत्रो युधिष्ठिरः।  
@@ -115,6 +125,11 @@ _धृतराष्ट्र बोले—_ विदुर! कुन्�
 <details><summary>Ganguli</summary>
 
 And how, O Kshatta, doth Dhaumya proceed along? And how the illustrious Draupadi? I desire to hear everything, O Kshatta; describe to me all their acts.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षत्त! धौम्य मत्तु तपस्विनी द्रौपदियु हेगॆ होदरु? अवर ऎल्ल अंगविचेष्टगळन्नु केळ बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -152,6 +167,11 @@ And how, O Kshatta, doth Dhaumya proceed along? And how the illustrious Draupadi
 Vidura replied,--'Yudhishthira, the son of Kunti, hath gone away covering his face with his cloth. And Bhima, O king, hath gone away looking at his own mighty arms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “कुंतीपुत्र युदिष्ठिरनु मुखवन्नु वस्त्रदिंद मुच्चिकॊंडिद्दनु मत्तु पांडव भीमसेननु तन्न ऎरडू बाहुगळन्नु हॊरचाचिकॊंडु होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वस्त्रेण संवृत्य मुखं कुन्तीपुत्रो युधिष्ठिरः।  
@@ -175,6 +195,11 @@ _विदुर बोले—_ कुन्तीनन्दन युधि
 <details><summary>Ganguli</summary>
 
 And Jishnu (Arjuna) hath gone away, following the king spreading sand-grains around.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सव्यसाचियु मरळन्नु चॆल्लुत्ता राजनन्नु हिंबालिसिदनु. माद्रीपुत्र सहदेवनु मुखक्कॆ बण्णवन्नु बळिदुकॊंडु होदनु. लोकदल्लिये अतीव सुंदर नकुलनु तन्न इडी देहक्कॆ धूळन्नु बळिदुकॊंडु चित्तविह्वलनागि राजनन्नु अनुसरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -222,6 +247,11 @@ And Sahadeva, the son of Madri, hath gone away besmearing his face, and Nakula, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुंदरि आयतलोचनॆ कृष्णॆयु तलॆगूदलिनिंद मुखवन्नु मुच्चिकॊंडु रोदिसुत्ता राजनन्नु हिंबालिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णा तु केशौः प्रच्छाद्य मुखमायतलोचना।  
@@ -251,6 +281,11 @@ And Sahadeva, the son of Madri, hath gone away besmearing his face, and Nakula, 
 <details><summary>Ganguli</summary>
 
 And the large-eyed and beautiful Krishna hath gone away, covering her face with her dishevelled hair following in the wake of the king, weeping and in tears. And O monarch, Dhaumya goeth along the road, with kusa grass in hand, and uttering the aweful mantras of Sama Veda that relate to Yama.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! धौम्यनु रौद्र यमसामवन्नु हेळुत्ता कैगळल्लि दर्बॆगळन्नु हिडिदु मार्गकूडि होदनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -296,6 +331,11 @@ Dhritarashtra asked,--"Tell me, O Vidura, why is it that the Pandavas are leavin
 "Vidura replied,--'Though persecuted by thy sons and robbed of his kingdom and wealth the mind of the wise king Yudhishthira the just hath not yet deviated from the path of virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “विविधरूपगळन्नु माडिकॊंडु पांडवरु होगुत्तिद्दारॆ. विदुर! ई रीति अवरु एकॆ होगुत्तिद्दारॆ ऎन्नुवुदन्नु हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विविधानीह रूपाणि कृत्वा गच्छन्ति पाण्डवाः।  
@@ -326,6 +366,11 @@ _धृतराष्ट्रने पूछा—_ विदुर! पा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “निन्न पुत्ररु वंचनॆयिंद अवर राज्य मत्तु धनवन्नु अपहरिसिदरू धीमंत धर्मराजन बुद्धियु धर्मदिंद विचलितवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निकृतस्यापि ते पुत्रैर्हृते राज्ये धनेषु च।  
@@ -354,6 +399,11 @@ _विदुर बोले—_ महाराज! यद्यपि आप�
 <details><summary>Ganguli</summary>
 
 King Yudhishthira is always kind, O Bharata, to thy children. Though deprived (of his kingdom and possessions) by foul means, filled with wrath as he is, he doth not open eyes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! नित्यवू धार्तराष्ट्रर मेलॆ करुणॆतोरुव ई राजनु मोसदिंद क्रोधसंतप्त तन्न कॆट्ट दृष्टियन्नु ऎल्लि हायिसलू निराकरिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -386,6 +436,11 @@ King Yudhishthira is always kind, O Bharata, to thy children. Though deprived (o
 'I should not burn the people by looking at them with angry eyes,'--thinking so, the royal son of Pandu goeth covering his face.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई कारणदिंदले राज पांडवनु “नानु नोडि जनरन्नु सुडबारदु!” ऎंदु तन्न घोर दृष्टियन्नु मुच्चिकॊंडु होगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं जनं निर्दहेयं दृष्ट्वा घोरेण चक्षुषा।  
@@ -409,6 +464,11 @@ King Yudhishthira is always kind, O Bharata, to thy children. Though deprived (o
 <details><summary>Ganguli</summary>
 
 Listen to me as I tell thee, O bull of the Bharata race, why Bhima goeth so.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! भीमनु एकॆ हागॆ होगुत्तिद्दानॆ ऎंदु हेळुत्तेनॆ केळु. “नन्न समनाद बाहुबलियु इल्ल!” ऎंदु तन्न दप्प बाहुगळिंद दर्पित भीमनु तन्न बाहुगळन्नु चाचि, तन्न बाहुबलद अनुरूप शत्रुगळ विरुद्ध बळसुव बाहुगळन्नु तोरिसुत्ता होगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -477,6 +537,13 @@ Listen to me as I tell thee, O bull of the Bharata race, why Bhima goeth so.
 And Arjuna the son of Kunti, capable of using both his arms (in wielding the Gandiva) followeth the footsteps of Yudhishthira, scattering sand-grains emblematical of the arrows he would shower in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंतीपुत्र अर्जुन सव्यसाचियु तन्न बाणगळिंद घातिगॊळ्ळुववर संख्यॆयन्नु सूचिसलु मरळन्नु चॆल्लुत्ता राजनन्नु अनुसरिसुत्तानॆ.
+
+भारत! बिडिबिडियाद मरळुगळष्टे बाणगळ मळॆयन्नु शत्रुगळ मेलॆ सुरिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रदिशञ्छरसम्पातान् कुन्तीपुत्रोऽर्जुनस्तदा ॥ १५ ॥  
@@ -523,6 +590,11 @@ And Arjuna the son of Kunti, capable of using both his arms (in wielding the Gan
 O Bharata, he indicateth that as the sand-grains are scattered by him with ease, so will he rain arrows with perfect ease on the foe (in time of battle). And Sahadeva goeth besmearing his lace, thinking 'None may recognise me in this day of trouble.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! इंदु यारू तन्न मुखवन्नु गुरुतिसबारदु ऎंदु सहदेवनु मुखक्कॆ बळिदुकॊंडु होगुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे कश्चिद् विजानीयान्मुखमद्येति भारत।  
@@ -546,6 +618,11 @@ O Bharata, he indicateth that as the sand-grains are scattered by him with ease,
 <details><summary>Ganguli</summary>
 
 And, O exalted one, Nakula goeth staining himself with dust thinking, 'Lest otherwise I steal the hearts of the ladies that may look at me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! मार्गदल्लि स्त्रीयर हृदयवन्नु अपहरिसबारदॆंदु नकुलनु तन्न सर्वांगगळन्नु धूळिनिंद बळिदुकॊंडु होगुत्तिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -574,6 +651,11 @@ And, O exalted one, Nakula goeth staining himself with dust thinking, 'Lest othe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+एकवस्त्रा, मुक्तकेशी, रजस्वलॆ, रक्तद कलॆयुळ्ळ वस्त्रवन्नु धरिसि रोदिसुत्तिरुव द्रौपदियु ई मातुगळन्नु हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकवस्त्रा प्ररुदती मुक्तकेशी रजस्वला।  
@@ -595,6 +677,13 @@ And, O exalted one, Nakula goeth staining himself with dust thinking, 'Lest othe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“इंदिनिंद हदिनाल्कनॆय वर्षदल्लि यार कारणदिंद नानु ई अवस्थॆयन्नु पडॆदॆनो अवर पत्नियरु तम्म पति, मक्कळु, बांधवरु मत्तु मित्ररन्नु कळॆदुकॊळ्ळुत्तारॆ.
+
+बंधुगळ रक्तदिंद लेपितरागि तलॆगूदलन्नु बिच्चिकॊंडु हीगॆये रजस्वलॆयरागि नारियरु तर्पणगळन्नु नीडुत्तिरुवुदु गजसाह्वयदल्लि कंडुबरुत्तदॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -643,6 +732,11 @@ And, O exalted one, Nakula goeth staining himself with dust thinking, 'Lest othe
 And Draupadi goeth, attired in one piece of stained cloth, her hair dishevelled, and weeping, signifying--'The wives of those for whom I have been reduced to such a plight, shall on the fourteenth year hence be deprived of husbands, sons and relatives and dear ones and smeared all over with blood, with hair dishevelled and all in their feminine seasons enter Hastinapore having offered oblations of water (unto the manes of those they will have lost).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अवर पुरोहित धीर धौम्यनु नैऋत दर्भॆगळन्नु नैरुत्यद कडॆ माडि हाकुत्ता यमसामवन्नु हाडुत्ता मुंदॆ होगुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वा तु नैर्ऋतान्‌ दर्भान् धीरो धौम्यः पुरोहितः।  
@@ -672,6 +766,11 @@ And Draupadi goeth, attired in one piece of stained cloth, her hair dishevelled,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“युद्धदल्लि भारतरु हतरागलु कुरु पुरोहितरु हीगॆ यमसामवन्नु हाडुत्तारॆ!” ऎंदु हेळि धौम्यनू होगुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -708,6 +807,11 @@ And Draupadi goeth, attired in one piece of stained cloth, her hair dishevelled,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“हा! हा! नम्म नाथरु होगुत्तिद्दारॆ! ई दृश्यवन्नु नोडि!” ऎंदु बहळ दुःखार्त पौररु सुत्तुवरॆदु आक्रंदिसुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हा हा गच्छन्ति नो नाथाः समवेक्षध्वमीदृशम्।  
@@ -742,6 +846,11 @@ And Draupadi goeth, attired in one piece of stained cloth, her hair dishevelled,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीतिय आकार चिह्नॆगळॊंदिगॆ तम्म निर्धार मनोगतवन्नु हेळुत्ता मनस्वि कौंतेयरु वनक्कॆ होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमाकारलिङ्गैस्ते व्यवसायं मनोगतम् ।  
@@ -769,6 +878,13 @@ And Draupadi goeth, attired in one piece of stained cloth, her hair dishevelled,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ई नराग्ररु गजसाह्वयदिंद होगुवाग मोडविल्लद आकाशदल्लि मिंचु कंडुबंदितु मत्तु भूमियु नडुगितु.
+
+विशांपते! ग्रहणद कालवल्लदिद्दरू राहुवु आदित्यनिगॆ ग्रहणवन्नुंटु माडिदनु. पुरवन्नु नडुगिसुवंथ उल्कापातवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तेषु नराग्र्येषु निर्यत्सु गजसाह्वयात्।  
@@ -795,6 +911,11 @@ And Draupadi goeth, attired in one piece of stained cloth, her hair dishevelled,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवालयगळ हत्तिर मत्तु अरमनॆय कावलु गोपुरगळ मेलॆ हद्दु, नरिगळु मत्तु कागॆगळु कूगिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -831,6 +952,11 @@ And Draupadi goeth, attired in one piece of stained cloth, her hair dishevelled,
 And O Bharata, the learned Dhaumya with passions under full control, holding the kusa grass in his hand and pointing the same towards the south-west, walketh before, singing the mantras of the Sama Veda that relate to Yama. And, O monarch, that learned Brahamana goeth, also signifying, 'When the Bharatas shall be slain in battle, the priests of the Kurus will thus sing the Soma mantras (for the benefit of the deceased).' And the citizens, afflicted with great grief, are repeatedly crying out, 'Alas, alas, behold our masters are going away! O fie on the Kuru elders that have acted like foolish children in thus banishing heirs of Pandu from covetousness alone. Alas, separated from the son of Pandu we all shall become masterless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! निन्न दुष्ट सलहॆयंतॆ पांडवरु वनक्कॆ तॆरळुवाग आद ई महोत्पातगळु भारतर अंत्यवन्नु सूचिसुत्तवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेते महोत्पाताः प्रादुरासन् दुरासदाः।  
@@ -863,6 +989,11 @@ And O Bharata, the learned Dhaumya with passions under full control, holding the
 What love can we bear to the wicked and avaricious Kurus?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग सभामध्यदल्लि कुरुगळ ऎदुरिगॆ महर्षिगळिंद सुत्तुवरॆद नारदनु बंदु निंतु ई रीतिय रौद्र मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं प्रवदतोरेव तयोस्तत्र विशाम्पते।  
@@ -884,6 +1015,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“इंदिनिंद हदिनाल्कनॆय वर्षदल्लि इल्लिरुव कौरवरु दुर्योधनन अपराधदिंद मत्तु भीमार्जुनर बलदिंद विनाशवन्नु हॊंदुत्तारॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -914,6 +1050,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Thus O king, have the sons of Kunti, endued with great energy of mind, gone away,--indicating, by manner and signs, the resolutions that are in their hearts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि तक्षणवे विपुल ब्रह्मकांतिय आ देवर्षिसत्तमनु आकाशवन्नेरि अंतर्धाननादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1259,6 +1400,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And appealing before them all, he uttered these terrible words, On the fourteenth year hence, the Kauravas, in consequence of Duryodhana's fault, will all be destroyed by the might of Bhima and Arjuna'. And having said this, that best of celestial Rishis, adorned with surpassing Vedic grace, passing through the skies, disappeared from the scene. Then Duryodhana and Karna and Sakuni, the son of Suvala regarding Drona as their sole refuge, offered the kingdom to him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग दुर्योधन, कर्ण मत्तु सौबल शकुनियू कूड “द्रोणने नम्मन्नु उळिसबल्ल!” ऎंदु तिळिदु राज्यवन्नु अवनिगॆ ऒप्पिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनः कर्णः शकुनिश्चापि सौबलः।  
@@ -1289,6 +1435,11 @@ And appealing before them all, he uttered these terrible words, On the fourteent
 Drona then, addressing the envious and wrathful Duryodhana and Dussasana and Karna and all the Bharata, said, 'The Brahamanas have said that the Pandavas being of celestial origin are incapable of being slain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदक्कॆ द्रोणनु अमर्षण दुर्योदन, दुःशासन, कर्ण मत्तु सर्व भारतरन्नू उद्देशिसि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाब्रवीत् ततो द्रोणो दुर्योधनममर्षणम्।  
@@ -1314,6 +1465,13 @@ Drona then, addressing the envious and wrathful Duryodhana and Dussasana and Kar
 <details><summary>Ganguli</summary>
 
 The sons of Dhritarashtra, however, having, with all the kings, heartily and with reverence sought my protection, I shall look after them to the best of my power. Destiny is supreme, I cannot abandon them. The sons of Pandu, defeated at dice, are going into exile in pursuance of their promise.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“देवपुत्र पांडवरु अवध्यरु ऎंदु द्विजरु हेळिद्दारॆ. आदरू नन्नल्लि शरणुबंदवरिगॆ यथाशक्ति माडुत्तेनॆ.
+
+तावागिये भक्तियिंद नन्न बळि शरणुबंदिरुव धार्तराष्ट्ररन्नू राजनन्नू दूरविडलु साध्यविल्ल. इन्नु उळिदद्दु दैवक्किरुवंतॆ नडॆयुत्तदॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1356,6 +1514,11 @@ The sons of Dhritarashtra, however, having, with all the kings, heartily and wit
 They will live in the woods for twelve years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सोत पांडुपुत्ररु धर्मक्कनुसार वनक्कॆ होगिद्दारॆ. आ कौरवरु हन्नॆरडु वर्षगळु वनदल्लि वासिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मतः पाण्डुपुत्रा वै वनं गच्छन्ति निर्जिताः।  
@@ -1379,6 +1542,11 @@ They will live in the woods for twelve years.
 <details><summary>Ganguli</summary>
 
 Practising the Brahmacharyya mode of life for this period, they will return in anger and to our great grief take the amplest vengeance on their foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मचर्यवन्नु अनुसरिसि, क्रोध मत्तु असहनॆगळिंदॊडगूडि पांडवरु नन्न दुःखक्कोस्कर वैरवन्नु तॆगॆदुकॊंडु बरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1406,6 +1574,11 @@ Practising the Brahmacharyya mode of life for this period, they will return in a
 I had formerly deprived Drupada of his kingdom in a friendly dispute. Robbed of his kingdom by me, O Bharata, the king performed a sacrifice for obtaining a son (that should slay me). Aided by the ascetic power of Yaja and Upayaja, Drupada obtained from the (sacrificial) fire a son named Dhrishtadyumna and a daughter, viz., the faultless Krishna, both risen from the sacrificial platform.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! सख्यवन्नु पुनः पडॆयुवुदक्कोस्कर नन्निंद राज्यवन्नु कळॆदुकॊंड द्रुपदनु क्रोधदिंद नन्न वधॆगॆंदु पुत्रनिगागि यज्ञ माडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया च भ्रंशितो राजन् द्रुपदः सखिविग्रहे।  
@@ -1429,6 +1602,11 @@ I had formerly deprived Drupada of his kingdom in a friendly dispute. Robbed of 
 <details><summary>Ganguli</summary>
 
 That Dhrishtadyumna is the brother-in-law of the sons of Pandu by marriage, and dear unto them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याज-उपयाजर तपस्सिनिंद अवनु वेदिमध्यदल्लि पावकनिंद पुत्र धृष्टध्युम्ननन्नु मत्तु सुमध्यमॆ द्रौपदियन्नू पडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1482,6 +1660,11 @@ That Dhrishtadyumna is the brother-in-law of the sons of Pandu by marriage, and 
 It is for him, therefore that I have much fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मर्त्यर धर्मक्कॊळगाद ननगॆ कवच-धनुर्बाणगळॊंदिगे हुट्टिद आ ज्वालवर्णि देवदत्तन भयवु आवरिसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्वालावर्णो देवदत्तो धनुष्मान् कवची शरी।  
@@ -1519,6 +1702,11 @@ It is for him, therefore that I have much fear.
 Of celestial origin and resplendent as the fire, he was born with bow, arrows, and encased in mail. I am a being that is mortal. Therefore it is for him that I have great fear. That slayer of all foes, the son of Parshatta, hath taken the side of the Pandavas. I shall have to lose my life, if he and I ever encounter each other in battle. What grief can be greater to me in this world than this, ye Kauravas that Dhrishtadyumna is the destined slayer of Drona--this belief is general. That he hath been born for slaying me hath been heard by me and is widely known also in the world. For thy sake, O Duryodhana, that terrible season of destruction is almost come. Do without loss of time, what may be beneficial unto thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई पुरुषर्षभ पार्षतनु अवर पक्षक्कॆ होगिद्दुदरिंद बदुकिनल्लि अत्यंत निरासॆयुळ्ळ नानु निम्म अरिगळ विरुद्ध युद्ध माडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गतो हि पक्षतां तेषां पार्षतः परवीरहा।  
@@ -1553,6 +1741,11 @@ Of celestial origin and resplendent as the fire, he was born with bow, arrows, a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई अतिविश्रुतनु नन्न वधॆगागिये इद्दानॆ ऎंदु लोकवे तिळिदिदॆ. नीवे कालवन्नु बदलायिसिद्दीरि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नो द्रोणमृत्युरिति विप्रथितं वचः।  
@@ -1576,6 +1769,11 @@ Of celestial origin and resplendent as the fire, he was born with bow, arrows, a
 <details><summary>Ganguli</summary>
 
 Think not that everything hath been accomplished by sending the Pandavas into exile.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद श्रेयवादुद्दन्नु बेग माडि. इदूवरॆगॆ माडिद्दुदु साकागलिल्ल. छळिगालदल्लि ताळॆयमरद नॆरळु हेगो हागॆ ई सुखवु स्वल्पवे समयविरुवंतहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1603,6 +1801,13 @@ Think not that everything hath been accomplished by sending the Pandavas into ex
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महा यज्ञगळन्नु याजिसि. भोगिसुवुदर जॊतॆगॆ दानवन्नू नीडि. इंदिनिंद हदिनाल्कनॆय वर्षदल्लि महा विनाशवन्नु हॊंदुत्तीरि!
+
+दुर्योधन! निनगिष्टवादुदन्नु केळिसिकॊंडिद्दीयॆ मत्तु अर्थमाडिकॊंडिद्दीयॆ. ऒंदुवेळॆ ऒप्पिकॊंडरॆ पांडवेयरन्नु सामदिंद संतोषगॊळिसु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1638,6 +1843,11 @@ Think not that everything hath been accomplished by sending the Pandavas into ex
 <details><summary>Ganguli</summary>
 
 This thy happiness will last for but a moment, even as in winter the shadow of the top of the palm tree resteth (for a short time) at its base.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “द्रोणन मातुगळन्नु केळिद धृतराष्ट्रनु हेळिदनु: “ई गुरुवु सरियागिये हेळिद्दानॆ. क्षत्त! पांडवरन्नु हिंदॆ करॆदुकॊंडु बा!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1678,6 +1888,11 @@ Perform various kinds of sacrifices, and enjoy, and give O Bharata, everything t
 Vaisampayana continued,--"Hearing these words of Drona, Dhritarashtra said,--'O Kshatta, the preceptor hath uttered what is true. Go thou and bring back the Pandavas. If they do not come back, let them go treated with respect and affection. Let those my sons go with weapons, and cars, and infantry, and enjoying every other good thing.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मरळि बरदिद्दरॆ, पांडवरु शस्त्र, रथ, सेवकरु, मत्तु मक्कळॊंदिगॆ सुखवागि सत्कृतरागि होगलि.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्यगाह गुरुः क्षत्तरुपावर्तय पाण्डवान्।  
@@ -1688,6 +1903,11 @@ Vaisampayana continued,--"Hearing these words of Drona, Dhritarashtra said,--'O 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘विदुर! गुरु द्रोणाचार्यने ठीक कहा है। तुम पाण्डवोंको लौटा लाओ। यदि वे न लौटें तो वे अस्त्र-शस्त्रोंसे युक्त रथियों और पैदल सेनाओंसे सुरक्षित और भोग-सामग्रीसे सम्पन्न हो सत्कारपूर्वक वनमें भ्रमणके लिये जायँ; क्योंकि वे भी मेरे पुत्र ही हैं’॥५२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि अनुद्यूतपर्वदल्लि विदुरधृतराष्ट्रद्रोणवाक्य ऎन्नुव ऎप्पत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

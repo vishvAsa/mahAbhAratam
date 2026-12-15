@@ -14,6 +14,11 @@ title_full = "009 धृतराष्ट्रका शोकातुर ह
 
 धृतराष्ट्रका शोकातुर हो जाना और विदुरजीका उन्हें पुनः शोकनिवारणके लिये उपदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+रोदिसुत्तिद्द स्त्रीयरु मत्तु पुरजनरॊंदिगॆ धृतराष्ट्रनु रणभूमिगॆ हॊरटिदुदु (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,13 @@ title_full = "009 धृतराष्ट्रका शोकातुर ह
 <details><summary>Ganguli</summary>
 
 Janamejaya said, "After the holy Vyasa had departed, what, O regenerate sage, did king Dhritarashtra, do? It behoveth thee to tell me this.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “विप्रर्षे! भगवान् व्यासनु हॊरटुहोगलु महीपति धृतराष्ट्रनु एनु माडिदनु. अदन्नु ननगॆ हेळबेकु.”
+
+वैशंपायननु हेळिदनु: “इदन्नु केळि आ नरश्रेष्ठनु बहुकाल ध्यानमग्ननू अचेतननू आगिद्दनु. अनंतर संजयनिगॆ रथवन्नु सिद्धपडिसलु हेळि विदुरनॊडनॆ इंतॆंदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

@@ -29,6 +29,11 @@ title_full = "042 अर्जुनका हिमालयसे विदा
 
 अर्जुनका हिमालयसे विदा होकर मातलिके साथ स्वर्गलोकको प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मातलियु देवरथवन्नु अर्जुननिगागि तंदुदु (1-15). अर्जुननु शैलवन्नु बीळ्कॊंडु रथवन्नेरिदुदु (16-26). देवलोकमार्गद वर्णनॆ (27-38).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -49,6 +54,11 @@ title_full = "042 अर्जुनका हिमालयसे विदा
 (Indralokagamana Parva)
 
 Vaisampayana said, "After the Lokapalas had gone away, Arjuna--that slayer of all foes--began to think, O monarch, of the car of Indra!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजेंद्र! लोकपालकरु हॊरटुहोद नंतर शत्रुनिबर्हण पार्थनु देवराजन रथवु बरुवुदर कुरितु चिंतिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -81,6 +91,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And as Gudakesa gifted with great intelligence was thinking of it, the car endued with great effulgence and guided by Matali, came dividing the clouds and illuminating the firmament and filling the entire welkin with its rattle deep as the roar of mighty masses of clouds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ धीमत गुडाकेशनु योचिसुत्तिरुवागले मातलियॊंदिगॆ महाप्रभॆयुळ्ळ रथवु आगमिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततश्चिन्तयमानस्य गुडाकेशस्य धीमतः ।  
@@ -100,6 +115,11 @@ And as Gudakesa gifted with great intelligence was thinking of it, the car endue
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आकाशदल्लि कत्तलॆयन्नु दूरमाडि, मोडगळन्नु कत्तरिसिबरुत्तिदॆयो ऎन्नुवंतॆ अदु मळॆगालद मोडगळ गुडुगिनंतॆ घर्जिसुत्ता दिशवन्नॆल्ला आवरिसि बंदितु. अदरल्लि खड्गगळु, भयंकर ईटिगळु, उग्ररूपि गदॆगळु, दिव्यप्रभावद प्रासगळु, महाप्रभॆयुळ्ळ मिंचुगळु मत्तु सिडिलुगळू, वायुविनल्लि स्फोटवागुव गुडुगिन शब्दवुळ्ळ चक्रयुक्त फिरंगिगळिद्दवु. अदरल्लि उरियुत्तिरुव महाकाय दारुण नागगळू, बिळिय मोडदंतॆ स्चच्छवाद मत्तु हॆच्चु बिळुपाद कल्लिन राशिगळू इद्दवु. आ रथक्कॆ चिन्नद बण्णद कांतिय हत्तु साविर कुदुरॆगळन्नु कट्टिद्दरु मत्तु अदु गाळिय वेगवन्नू मीरि संचरिसुव सामर्थ्यवुळ्ळद्दागित्तु. आ मायामय महारथद वेगवन्नु कण्णिनिंद नोडि अळॆयलु साध्यविरलिल्ल. आ रथद मेलिद्द बिदुरिनंतॆ नीळवाद, कांतियुक्त, वैडूर्य अथवा कन्नैदिलॆयंतॆ नीलिबण्णद, स्वर्णाभरणगळिंद अलंकृत वैजयंत ध्वजवन्नु आ रथद तुदियल्लि अर्जुननु कंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -251,6 +271,11 @@ And Arjuna saw on that car the flag-staff called Vaijayanta, of blazing effulgen
 And beholding a charioteer decked in gold seated on that car, the mighty-armed son of Pritha regarded it as belonging to the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ रथदल्लिद्द, कुदिसिद बंगारदिंद विभूषितनाद सूतनन्नु नोडि महाबाहु पार्थनु अवनू देवनिरबहुदु ऎंदु योचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् रथे स्थितं सूतं तप्तहेमविभूषितम्।  
@@ -274,6 +299,11 @@ And beholding a charioteer decked in gold seated on that car, the mighty-armed s
 <details><summary>Ganguli</summary>
 
 And while Arjuna was occupied with his thoughts regarding the car, the charioteer Matali, bending himself after descending from the car, addressed him, saying, 'O lucky son of Sakra!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति योचिसुत्तिरुवाग, मातलियु फल्गुनन बळिबंदु विनयावनतनागि तलॆबागि अर्जुननिगॆ ई मातुगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -304,6 +334,11 @@ And while Arjuna was occupied with his thoughts regarding the car, the chariotee
 <details><summary>Ganguli</summary>
 
 Sakra himself wisheth to see thee. Ascend thou without loss of time this car that hath been sent by Indra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भो भो शक्रात्मज! श्रीमान् शक्रनु निन्नन्नु नोडलु बयसिद्दानॆ. नीनु शीघ्रदल्लिये इंद्रन ई रथवन्नु एरुव कृपॆमाडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -340,6 +375,13 @@ _मातलि बोला—_ इन्द्रकुमार! श्र�
 The chief of the immortals, thy father--that god of a hundred sacrifices--hath commanded me, saying, 'Bring the son of Kunti hither. Let the gods behold him.' And Sankara himself, surrounded by the celestials and Rishis and Gandharvas and Apsaras, waiteth to behold thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अमरश्रेष्ठ, निन्न तंदॆ शतक्रतुवु “कुंतीपुत्रनन्नु इल्लिगॆ करॆदुकॊंडु बा! त्रिदशालयरु अवनन्नु नोडलि!” ऎंदु ननगॆ हेळिद्दानॆ.
+
+देवतॆगळिंदलू, ऋषिगणगळिंदलू, गंधर्व अप्सरॆयरिंदलू सुत्तुवरॆदिरुव शक्रनु निन्नन्नु नोडलु प्रतीक्षिसुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आह माममरश्रेष्ठः पिता तव शतक्रतुः।  
@@ -365,6 +407,11 @@ The chief of the immortals, thy father--that god of a hundred sacrifices--hath c
 <details><summary>Ganguli</summary>
 
 At the command of the chastiser of Paka, therefore, ascend thou with me from this to the region of the celestials. Thou wilt return after obtaining weapons.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पाकशासनिय शासनदंतॆ ई लोकदिंद देवलोकक्कॆ होगलु नन्नॊंदिगॆ ई रथवन्नेरु. अस्त्रगळन्नु पडॆदु पुनः बरुत्तीयॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -403,6 +450,11 @@ At the command of the chastiser of Paka, therefore, ascend thou with me from thi
 "Arjuna replied, 'O Matali, mount thou without loss of time this excellent car, a car that cannot be attained even by hundreds of Rajasuya and horse sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “मातलि! शीघ्रदल्लि नीनु नूरारु राजसूय अश्वमेधगळन्नु माडिदरू दुर्लभवाद आ उत्तम रथवन्नु एरि होगु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातले गच्छ शीघ्रं त्वमारोहस्व रथोत्तमम्।  
@@ -428,6 +480,11 @@ _अर्जुनने कहा—_ मातले! आप जल्दी 
 Even kings of great prosperity who have performed great sacrifices distinguished by large gifts (to Brahmanas), even gods and Danavas are not competent to ride this car. He that hath not ascetic merit is not competent to even see or touch this car, far less to ride on it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूरिदक्षिणॆगळिंद यागगळन्नु माडिद सुमहाभाग पार्थिवरू, देवतॆगळू, दानवरू ई उत्तम रथवन्नु एरलाररु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थिवैः सुमहाभागैर्यज्वभिर्भूरिदक्षिणैः ।  
@@ -447,6 +504,11 @@ Even kings of great prosperity who have performed great sacrifices distinguished
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तपस्सन्नु तपिसद यारू ई दिव्य महारथवन्नु नोडलु अथवा मुट्टलु शक्यरिल्ल. इन्नु अदन्नु हेगॆ एरियारु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -471,6 +533,11 @@ Even kings of great prosperity who have performed great sacrifices distinguished
 <details><summary>Ganguli</summary>
 
 O blessed one, after thou hast ascended, it, and after the horses have become still, I will ascend it, like a virtuous man stepping into the high-road of honesty.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+साधो! नीनु हत्ति निंतु कुदुरॆगळन्नु स्थिरपडिसि निल्लिसिद नंतर नानु सुकृतनु सत्पथदल्लि हेगो हागॆ ई महारथवन्नु एरुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -507,6 +574,11 @@ O blessed one, after thou hast ascended, it, and after the horses have become st
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, "Matali, the charioteer of Sakra, hearing these words of Arjuna, soon mounted the car and controlled the horses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवन ई मातुगळन्नु केळिद शक्रसारथि मातलियु शीघ्रदल्लिये रथवन्नु एरि कुदुरॆगळ गाळगळन्नु हिडिदनु. आग कुरुनंदन कौंतेय अर्जुननु हृष्टमनस्कनागि गंगॆयल्लि मिंदु शुचनागि विधिवत्तागि जपवन्नु जपिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -576,6 +648,11 @@ Arjuna then, with a cheerful heart, purified himself by a bath in the Ganges. An
 He then, duly and according to the ordinance, gratified the Pitris with oblations of water. And, lastly, he commenced to invoke the Mandara--that king of mountains--saying, 'O mountain, thou art ever the refuge of holy, heaven-seeking Munis of virtuous conduct and behaviour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर यथान्यायवागि पितृगळिगॆ तर्पणवन्नित्तु, यधाविधियागि शैलराज मंदरनन्नु बीळ्कॊडलु मुंदादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पितॄन् यथान्यायं तर्पयित्वा यथाविधि।  
@@ -595,6 +672,11 @@ He then, duly and according to the ordinance, gratified the Pitris with oblation
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“शैल! नीनु सदा साधुगळ, धर्मशीलर, पुण्यकर्मि मुनिगळिगॆ, मत्तु स्वर्गमार्गदल्लि होगलु बयसुववरिगॆ आश्रयनागिरुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -619,6 +701,11 @@ He then, duly and according to the ordinance, gratified the Pitris with oblation
 <details><summary>Ganguli</summary>
 
 It is through thy grace, O mountain, that Brahmanas and Kshatriyas and Vaisyas attain heaven, and their anxieties gone, sport with the celestials. O king of mountains, O mountain, thou art the asylum of Munis, and thou holdest on thy breast numerous sacred shrines. Happily have I dwelt on thy heights. I leave thee now, bidding thee farewell.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शैल! निन्न प्रसाददिंद सदा ब्राह्मणरु, क्षत्रियरु, मत्तु वैश्यरु स्वर्गवन्नु सेरि अल्लि देवतॆगळ संगड गतव्यथरागिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -646,6 +733,11 @@ It is through thy grace, O mountain, that Brahmanas and Kshatriyas and Vaisyas a
 Oft have I seen thy tablelands and bowers, thy springs and brooks, and the sacred shrines on thy breast.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अद्रिराज! महाशैल! मुनिगळिगॆ आश्रयदात! तीर्थगळन्नु हॊंदिरुववने! ननगॆ होगबेकु. निन्निंद बीळ्कॊळ्ळुत्तिद्देनॆ. निन्नमेलॆ सुखवागि समयवन्नु कळॆदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्रिराज महाशैल मुनिसंश्रय तीर्थवन्।  
@@ -671,6 +763,11 @@ Oft have I seen thy tablelands and bowers, thy springs and brooks, and the sacre
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु नोडिद निन्न अनेक शिखरगळु, कणिवॆगळु, नदिगळु, मत्तु चिलुमॆगळु पुण्यकर तीर्थगळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -792,6 +889,11 @@ O mountain, as a child sleepeth happily on the lap of his father, so have I, O k
 O mountain, every day have I lived happily on thy tablelands.' Thus having bidden farewell to the mountain, that slayer of hostile heroes--Arjuna--blazing like the Sun himself, ascended the celestial car.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परवीरह अर्जुननु हीगॆ हेळि शैलवन्नु बीळ्कॊंडु भास्करनंतॆ बॆळगुत्तिरुव आ दिव्य रथवन्नु एरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वार्जुनः शैलमामन्त्र्य परवीरहा ॥ २९ ॥  
@@ -822,6 +924,11 @@ O mountain, every day have I lived happily on thy tablelands.' Thus having bidde
 <details><summary>Ganguli</summary>
 
 And the Kuru prince gifted with great intelligence, with a glad heart, coursed through the firmament on that celestial car effulgent as the sun and of extra-ordinary achievements. And after he had become invisible to the mortals of the earth, he beheld thousands of cars of extra-ordinary beauty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धीमान् कुरुनंदननु संतोषगॊंडु आ आदित्यरूपि अद्भुतकर्मि, दिव्य रथद मेलेरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -858,6 +965,13 @@ And the Kuru prince gifted with great intelligence, with a glad heart, coursed t
 And in that region there was no sun or moon or fire to give light, but it blazed in light of its own, generated by virtue of ascetic merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमिय मेलॆ नडॆदाडुव मर्त्यरिगॆ काणदे इरुव दारियन्नु सागि अवनु अल्लि सहस्रारु संख्यॆगळल्लि अद्भुतवागि तोरुत्तिद्द विमानगळन्नु कंडनु.
+
+अल्लि यावुदू सूर्यन अथवा चंद्रन अथवा बॆंकिय बॆळकिनिंद बॆळगुत्तिरलिल्ल. आदरॆ पुण्यगळिंद संपादिसिद तम्मदे प्रभॆयिंद बॆळगुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददर्शाद्भुतरूपाणि विमानानि सहस्रशः ।  
@@ -891,6 +1005,13 @@ And in that region there was no sun or moon or fire to give light, but it blazed
 <details><summary>Ganguli</summary>
 
 And those brilliant regions that are seen from the earth in the form of stars, like lamps (in the sky)--so small in consequence of their distance, though very large--were beheld by the son of Pandu, stationed in their respective places, full of beauty and effulgence and blazing with splendour all their own. And there he beheld royal sages crowned with ascetic success, and heroes who had yielded up their lives in battle, and those that had acquired heaven by their ascetic austerities, by hundreds upon hundreds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तुंबा दूरगळल्लिरुवुदरिंद नक्षत्रगळु बॆळगुत्तिरुव चिक्क दीपगळंतॆ तोरुत्तवॆ. आदरॆ अवु तुंबा दॊड्डवु.
+
+पांडवनु तम्मदे अग्नियिंद, तम्मदे ऒलॆयल्लि बॆळगुत्तिरुव आ सुंदर प्रकाशवुळ्ळ नक्षत्रगळन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -931,6 +1052,15 @@ And those brilliant regions that are seen from the earth in the form of stars, l
 And there were also Gandharvas, of bodies blazing like the sun, by thousands upon thousands, as also Guhyakas and Rishis and numerous tribes of Apsaras. And beholding those self-effulgent regions, Phalguna became filled with wonder, and made enquiries of Matali.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि युद्धदल्लि निहतराद वीर सिद्ध राजर्षिगळु, मत्तु तपस्सिनिंद स्वर्गवन्नु जयिसिदवरु नूरारु गुंपुगळल्लि सेरिद्दरु.
+
+हागॆये सूर्यन ज्वलनदंतॆ तेजस्सुळ्ळ सहस्रारु गंधर्वरु, गुह्यकरु, ऋषिगळु मत्तु अप्सरॆयर गुंपुगळिद्दवु.
+
+तम्मदे प्रभॆयिंद बॆळगुत्तिरुव आ लोकगळन्नु नोडि विस्मितनाद फल्गुननु मातलियन्नु प्रीतियिंद प्रश्निसलु अवनु उत्तरिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसा च जितं स्वर्गं सम्पेतुः शतसङ्घशः।  
@@ -962,6 +1092,11 @@ And there were also Gandharvas, of bodies blazing like the sun, by thousands upo
 <details><summary>Ganguli</summary>
 
 And Matali also gladly replied unto him, saying, 'These, O son of Pritha, are virtuous persons stationed in their respective places. It is these whom thou hast seen, O exalted one, as stars, from the earth.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“पार्थ! विभो! नीनु नोडुत्तिरुव, भूतलदल्लि नक्षत्रगळंतॆ काणुव, तम्मदे कुंडगळल्लि उरियुत्तिरुव इवरु उत्तम कर्मगळन्नु माडिदवरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -997,6 +1132,13 @@ And Matali also gladly replied unto him, saying, 'These, O son of Pritha, are vi
 <details><summary>Ganguli</summary>
 
 Then Arjuna saw standing at the gates (Indra's region) the handsome and ever victorious elephant--Airavata--furnished with four tusks, and resembling the mountain of Kailasa with its summits. And coursing along that path of the Siddhas, that foremost of the Kurus and the son of Pandu, sat in beauty like Mandhata--that best of kings. Endued with eyes like lotus leaves, he passed through the region set apart for virtuous kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवनु द्वारदल्लि कैलासशिखरदंतॆ निंतिरुव नाल्कु दंतगळ बिळिय विजय गज ऐरावतवन्नु कंडनु.
+
+आ कुरुपांडवसत्तमनु सिद्धर मार्गवन्नु दाटि हिंदॆ पार्थिवोत्तम मांधातनंतॆ कांतियिंद बॆळगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1042,6 +1184,11 @@ Then Arjuna saw standing at the gates (Indra's region) the handsome and ever vic
 And the celebrated Arjuna having thus passed through successive regions of heaven at last beheld Amaravati, the city of Indra."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ राजीवलोचननु राजर लोकगळन्नु दाटि शक्रन पुर अमरावतियन्नु कंडनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स संक्रमंस्तत्र स्वर्गलोके महायशाः।  
@@ -1051,6 +1198,11 @@ And the celebrated Arjuna having thus passed through successive regions of heave
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार महायशस्वी पार्थने स्वर्गलोकमें विचरते हुए आगे जाकर इन्द्रपुरी अमरावतीका दर्शन किया॥४२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि नल्वत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

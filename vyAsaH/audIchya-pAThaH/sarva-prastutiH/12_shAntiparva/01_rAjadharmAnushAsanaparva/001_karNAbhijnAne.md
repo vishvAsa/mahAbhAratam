@@ -34,6 +34,11 @@ title_full = "001 युधिष्ठिरके पास नारद आ�
 
 युधिष्ठिरके पास नारद आदि महर्षियोंका आगमन और युधिष्ठिरका कर्णके साथ अपना सम्बन्ध बताते हुए कर्णको शाप मिलनेका वृत्तान्त पूछना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शुद्धिकार्यगळन्नाचरिसुत्ता गंगातीरदल्लि ऒंदु तिंगळु उळिदुकॊंडिद्द पांडवर बळि ब्रह्मर्षिसत्तमरु आगमिसिदुदु (1-8). युधिष्ठिरन मनःस्थितिय कुरितु नारदनु केळलु युधिष्ठिरनु ज्ञातिवधॆगॆ तानु कारणनादॆनॆंदु शोकिसुवुदु (9-17). युधिष्ठिरनु कर्णन कुरितु शोकिसुत्ता, रणरंगदल्लि कर्णन रथचक्रगळन्नु भूमियु एकॆ नुंगिबिट्टळु ऎंदु नारदनन्नु केळिदुदु (18-45).
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -79,6 +84,11 @@ OM! HAVING BOWED down to Narayana, and Nara, the foremost of male beings, and un
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Having offered oblations, of water unto all their friends and kinsmen, the sons of Pandu, and Vidura, and Dhritarashtra, and all the Bharata ladies, continued to dwell there (on the banks of the sacred stream).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पांडुनंदनरु, विदुर, धृतराष्ट्र मत्तु सर्व भरतस्त्रीयरु ऎल्ल सुहृदयरिगू उदक क्रियॆगळन्नु पूरैसिदरु. बळिक महात्म कुरुनंदनरु शुद्धिकार्यगळन्नाचरिसुत्ता ऒंदु तिंगळ काल पुरदिंद हॊरगॆ गंगातीरदल्लिये उळिदुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -147,6 +157,11 @@ The high-souled sons of Pandu desired to pass the period of mourning, which exte
 After king Yudhishthira the just had performed the water-rites, many high-souled sages crowned with ascetic success and many foremost of regenerate Rishis came there to see the monarch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उदक क्रियॆगळन्नु पूरैसिद राजा धर्मात्म युधिष्ठिरनल्लिगॆ महात्म सिद्ध ब्रह्मर्षिसत्तमरु आगमिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतोदकं तु राजानं धर्मपुत्रं युधिष्ठिरम्।  
@@ -170,6 +185,13 @@ After king Yudhishthira the just had performed the water-rites, many high-souled
 <details><summary>Ganguli</summary>
 
 Among them were the Island-born (Vyasa), and Narada, and the great Rishi Devala, and Devasthana, and Kanwa. They were all accompanied by best of their pupils.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्वैपायन, नारद, महान् ऋषि देवल, देवस्थान, कण्व मत्तु अवन सत्तम शिष्यरु, अन्य वेदविद्वांसरू, कृतप्रज्ञ द्विजातियरू, गृहस्थरू, स्नातकरू ऎल्लरू कुरुसत्तमनन्नु कंडरु. [^bmr_12_001_1_2]
+
+[^bmr_12_001_1_2]: संतो (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -228,6 +250,11 @@ Many other members of the regenerate order, possessed of wisdom and accomplished
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आगमिसिद महाऋषिगळु यथाविधियागि पूजिसल्पट्टु अमूल्य आसनगळल्लि कुळितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽभिगम्य महात्मानः पूजिताश्च यथाविधि।  
@@ -258,6 +285,11 @@ Many other members of the regenerate order, possessed of wisdom and accomplished
 <details><summary>Ganguli</summary>
 
 Those high-souled ones, as they came, were duly worshipped by Yudhishthira. The great Rishis then took their seats on costly carpets. Accepting the worship suited to that period (of mourning and impurity) that was offered them, they sat in due order around the king. Thousands of Brahmanas offered consolation and comfort to that king of kings residing on the sacred banks of the Bhagirathi with heart exceedingly agitated by grief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ शोकसमयक्कॆ तक्कुदाद पूजॆगळन्नु स्वीकरिसि नूरारु सहस्रारु विप्ररु आ पुण्य भागीरथी तीरदल्लि शोकव्याकुल चेतस राज युधिष्ठिरनन्नु यथान्यायवागि गौरविसि सुत्तुवरॆदु कुळितु समाधानपडिसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -294,6 +326,13 @@ Those high-souled ones, as they came, were duly worshipped by Yudhishthira. The 
 Then Narada, after having accosted the Rishis with the Island-born for their first, in due time, addressed Yudhishthira, the son of Dharma, saying, 'Through the might of thy arms and the grace of Madhava, the whole Earth, O Yudhishthira, hath been righteously won by thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ समयदल्लि इतर मुनिगळॊंदिगॆ विचारिसि नारदनु आ कालक्कॆ तक्कुदाद ई मातुगळन्नु धर्मात्म युधिष्ठिरनिगॆ हेळिदनु: [^bmr_12_001_1_3]
+
+[^bmr_12_001_1_3]: संभाष्य मुनिभिः सार्धं कृष्णद्वैपायनादिभिः|| (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदस्त्वब्रवीत् काले धर्मपुत्रं युधिष्ठिरम्।  
@@ -325,6 +364,12 @@ Then Narada, after having accosted the Rishis with the Island-born for their fir
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“युधिष्ठिर! निन्न बाहुवीर्यदिंद मत्तु माधवन प्रसाददिंद नीनु ई इडी भूमियन्नु धर्मपूर्वकवागि  
+गॆद्दिरुवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवता बाहुवीर्येण प्रसादान्माधवस्य च।  
@@ -353,6 +398,11 @@ Then Narada, after having accosted the Rishis with the Island-born for their fir
 <details><summary>Ganguli</summary>
 
 By good luck, thou hast escaped with life from this dreadful battle. Observant as thou art o f the duties of a Kshatriya, dost thou not rejoice, O son of Pandu? Having slain all thy foes, shalt thou not gratify thy friends, O king?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सौभाग्यवाशात् नीनु आ लोकभयंकर संग्रामदिंद मुक्तनागिरुवॆ. पांडव! क्षत्रधर्मरतनागिद्दुकॊंडु ईगलादरू संतोषदिंदिरुवॆयल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -393,6 +443,11 @@ Having obtained this prosperity, I hope, grief doth not afflict thee still.' [^g
 [^g12_12_1_3_n1]: 1 Literally, the period of impurity. The period of mourning is the period of impurity, according to the Hindu scriptures. By performing the Sraddha rite, one becomes pure again. Till then, one can perform no religious rites.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! अमित्ररन्नु संहरिसि मित्ररिगॆ प्रीतियन्नुंटुमाडिरुवॆ ताने? ई श्रीयन्नु पडॆद निन्नन्नु बेरॆ याव शोकवू बाधिसुत्तिल्ल ताने?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिच्च निहतामित्रः प्रीणासि सुहृदो नृप।  
@@ -423,6 +478,11 @@ Having obtained this prosperity, I hope, grief doth not afflict thee still.' [^g
 "Yudhishthira said, 'Indeed the whole Earth hath been subjugated by me through my reliance on the might of Krishna's arms, through the grace of the Brahmanas, and through the strength of Bhima and Arjuna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “कृष्णन बाहुबलवन्नाश्रयिसि, ब्राह्मणर प्रसाददिंद मत्तु भीमार्जुनर बलदिंद इडी भूमियन्ने गॆद्दायितु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विजितेयं मही कृत्स्ना कृष्णबाहुबलाश्रयात्।  
@@ -446,6 +506,11 @@ _युधिष्ठिर बोले—_ मुने! भगवान् �
 <details><summary>Ganguli</summary>
 
 This heavy grief, however, is always sitting in my heart, viz., that through covetousness I have caused this dreadful carnage of kinsmen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ लोभक्कागि ई महा ज्ञातिक्षयवन्नु माडिदॆनल्ला ऎंब महादुःखवु नित्यवू नन्न हृदयदल्लि नॆलॆगॊंडिदॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -473,6 +538,11 @@ This heavy grief, however, is always sitting in my heart, viz., that through cov
 Having caused the death of the dear son of Subhadra, and of the sons of Draupadi, this victory, O holy one, appears to me in the light of a defeat. What wilt Subhadra of Vrishni's race, that sister-in-law of mine, say unto me?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवन्! प्रिय सुतराद सौभद्र मत्तु द्रौपदेयरन्नु सायगॊळिसि ननगॆ ई जयवू सोलागि काणुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौभद्रं द्रौपदेयांश्च घातयित्वा सुतान् प्रियान्।  
@@ -496,6 +566,11 @@ Having caused the death of the dear son of Subhadra, and of the sons of Draupadi
 <details><summary>Ganguli</summary>
 
 What also will the people residing in Dwaraka say unto the slayer of Madhu when he goes thither from this place?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लिंद कृष्णनु हिंदिरुगिदाग नन्न सॊसॆ वार्ष्णेयी सुभद्रॆयु मधुसूदननिगॆ एनॆन्नुवळु? द्वारकावासिगळु हरियन्नु एनॆंदु प्रश्निसुवरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -528,6 +603,11 @@ What also will the people residing in Dwaraka say unto the slayer of Madhu when 
 This Draupadi, again, who is ever engaged in doing what is agreeable to us, bereaved of sons and kinsmen, is paining me exceedingly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्ररन्नू बांधवरन्नू कळॆदुकॊंड द्रौपदियु दीनळागिद्दाळॆ. नम्म प्रियहितदल्लिये निरतळागिद्द अवळु ईग नन्नन्नु पीडिसुत्तिरुवळो ऎन्नुवंतॆ ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपदी हतपुत्रेयं कृपणा हतबान्धवा।  
@@ -556,6 +636,11 @@ This Draupadi, again, who is ever engaged in doing what is agreeable to us, bere
 <details><summary>Ganguli</summary>
 
 This is another topic, O holy Narada, about which I will speak to thee. In consequence of Kunti having kept her counsels close in respect of a very important matter, great has been my grief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन्! नारद! जॊतॆगॆ इन्नॊंदु दुःखद कुरितु निनगॆ हेळुत्तेनॆ. कुंतियु रहस्यवागिट्टिद्दुदन्नु केळि अतीव दुःखितनागिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -590,6 +675,13 @@ This is another topic, O holy Narada, about which I will speak to thee. In conse
 <details><summary>Ganguli</summary>
 
 That hero who had the strength of ten thousand elephants, who in this world was an unrivalled car-warrior, who was possessed of leonine pride and gait, who was endued with great intelligence and compassion, whose liberality was very great, who practised many high vows, who was the refuge of the Dhartarashtras, who was sensitive about his honour, whose prowess was irresistible, who was ready to pay off all injuries and was always wrathful (in battle), who overthrew us in repeated encounters, who was quick in the use of weapons, conversant with every mode of warfare, possessed of great skill, and endued with wonderful valour (that Karna) was a son of Kunti, born secretly of her, and therefore, a uterine brother of ours.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हत्तुसाविर आनॆगळ बलविद्द, लोकदल्लिये अप्रतिम महारथ, रणदल्लि सिंहदंतॆ संचरिसुत्तिद्द धीमान्, दयाळु, अभिमानी, तीक्ष्ण पराक्रमि, धार्तराष्ट्रर आश्रय, असहनशील, नित्यकोपी, रणरणदल्लियू नम्मन्नु सोलिसुत्तिद्द आ शीघ्रास्त्र, चित्रयोधी, धनुर्वेद पंडित, अद्भुत विक्रमियु रहस्यदल्लि हुट्टिद कुंतिय मग मत्तु नम्म सहोदर अण्णनागिद्दनु! [^bmr_12_001_1_4]
+
+[^bmr_12_001_1_4]: दाता (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -628,6 +720,11 @@ That hero who had the strength of ten thousand elephants, who in this world was 
 Whilst we were offering oblations of water unto the dead, Kunti spoke of him as the son of Surya. Possessed of every virtue, that child had been cast into the water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उदकक्रियॆगळन्नु माडुत्तिद्दाग कुंतियु सूर्यनिंद हुट्टिद आ सर्वगुणोपेत पुत्रनन्नु हिंदॆ नीरिनल्लि तेलिसि बिट्टिदुदन्नु नमगॆ हेळिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तोयकर्मणि तं कुन्ती कथयामास सूर्यजम्।  
@@ -657,6 +754,13 @@ Whilst we were offering oblations of water unto the dead, Kunti spoke of him as 
 <details><summary>Ganguli</summary>
 
 Having placed him in a basket made of light materials, Kunti committed him to the current of Ganga. He who was regarded by the world as a Suta's child born of Radha, was really the eldest son of Kunti and, therefore, our uterine brother.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई लोकवु यारन्नु राधेय सूतपुत्रनॆंदु अपमानिसुत्तित्तो अवनु कुंतिय ज्येष्ठपुत्र मत्तु नम्म तायल्लि हुट्टिद नम्म अण्णनागिद्दनु. [^bmr_12_001_1_5]
+
+[^bmr_12_001_1_5]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: मंजूषायां समाधाय गंगास्रोतस्यमज्जयत्| (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -691,6 +795,11 @@ Having placed him in a basket made of light materials, Kunti committed him to th
 Covetous of kingdom, alas, I have unwittingly caused that brother of mine to be slain. It is this that is burning my limbs like a fire burning a heap of cotton. The white-steeded Arjuna knew him not for a brother. Neither I, nor Bhima, nor the twins, knew him for such.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु तिळियदे नानु राज्यलोभदिंद रणदल्लि अवनन्नु कॊल्लिसिदॆ. अग्नियु हत्तियराशियन्नु हेगो हागॆ अदु नन्न अंगांगळन्नु सुडुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजानता मया भ्रात्रा राज्यलुब्धेन घातितः ॥ २४ ॥  
@@ -721,6 +830,11 @@ Covetous of kingdom, alas, I have unwittingly caused that brother of mine to be 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु अण्णनॆंदु श्वेतवाहन पार्थनिगागली, ननगागली, भीमनिगागली, यमळरिगागली तिळिदिरलिल्ल. आदरॆ नावु अवन सहॊदररॆंदु आ सुव्रतनिगॆ तिळिदित्तु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -759,6 +873,13 @@ Covetous of kingdom, alas, I have unwittingly caused that brother of mine to be 
 He, however, of excellent bow, knew us (for his brothers).
 
 We have heard that on one occasion Pritha went to him for seeking our good and addressed him, saying, 'Thou art my son!' That illustrious hero, however, refused to obey Pritha's wishes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नम्मॊडनॆ शांतियन्नु बयसि पृथॆयु अवळ बळि होगि “नीनु नन्न मग” ऎंदु हेळिद्दळॆंदु नावु केळिद्देवॆ.
+
+आदरॆ आ महात्मनु पृथॆयु बयसिदंतॆ माडलिल्ल. अदू अल्लदॆ अवनु तायिगॆ इदन्नु हेळिदनॆंदु नावु केळिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -801,6 +922,11 @@ We have heard that on one occasion Pritha went to him for seeking our good and a
 Subsequently, we are informed, he said unto his mother these words, 'I am unable to desert Duryodhana in battle! If I do so, it would be a dishonourable, cruel, and ungrateful act.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“रणदल्लि नृप दुर्योधनन्नु त्यजिसलु नानु शक्तनिल्ल. नानु अनार्यनू, क्रूरियू, कृतघ्ननु आगुवुदु बेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि पश्चादिदं मातर्यवोचदिति नः श्रुतम्।  
@@ -838,6 +964,11 @@ Subsequently, we are informed, he said unto his mother these words, 'I am unable
 If, yielding to thy wishes, I make peace with Yudhishthira, people will say that I am afraid of the white-steeded Arjuna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न सलहॆयंतॆ नानेनादरू युधिष्ठिरनॊडनॆ संधिमाडिकॊंडरॆ रणदल्लि श्वेतवाहननिगॆ हॆदरि हीगॆ माडिदॆनॆंदु जनरु तिळिदुकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरेण संधिं हि यदि कुर्यां मते तव ॥ २९ ॥  
@@ -867,6 +998,11 @@ If, yielding to thy wishes, I make peace with Yudhishthira, people will say that
 <details><summary>Ganguli</summary>
 
 Having vanquished Arjuna with Kesava, therefore, in battle, I will subsequently make peace with Dharma's son.' Even these were his words as we have heard.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+समरदल्लि नानु केशवनॊडनॆ विजय अर्जुननन्नु सोलिसिद नंतर नानु धर्मपुत्रनॊंदिगॆ संधिमाडिकॊळ्ळुत्तेनॆ” ऎंदु अवनु हेळिदनंतॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -903,6 +1039,11 @@ Having vanquished Arjuna with Kesava, therefore, in battle, I will subsequently 
 <details><summary>Ganguli</summary>
 
 Thus answered, Pritha once more addressed her son of broad chest and said, 'Fight Phalguna then, but spare my four other sons.' The intelligent Karna, with joined hands, then replied unto his trembling mother, saying, 'If I get thy four other sons even under my power, I will not slay them. Without doubt, O goddess, thou shalt continue to have five sons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुनः पृथॆयु आ विशालवक्षस्थळनिगॆ “बेकादरॆ फल्गुननॊडनॆ युद्धमाडु, आदरॆ उळिद नाल्वरिगॆ अभयवन्नु नीडु” ऎंदु केळिकॊंडळंतॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -945,6 +1086,17 @@ If Karna be slain with Arjuna, thou shalt have five! If, on the other hand, Arju
 That hero and great bowman was therefore slain by Arjuna in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ धीमंतनु नडुगुत्ता अंजलीबद्धनागि तायिगॆ “निन्न आ नाल्वरु मक्कळू नन्निंदागि विषम स्थितियन्नु हॊंदिदरू नानु अवरन्नु संहरिसुवुदिल्ल.
+
+पार्थनु हतनादरॆ कर्ण मत्तु नानु हतनादरॆ अर्जुननू सेरि निनगॆ ऐवरु मक्कळु इरुत्तारॆ. माते! इदु सत्य!” [^bmr_12_001_1_6] [^bmr_12_001_1_7]
+
+[^bmr_12_001_1_6]: देवि (गीता प्रॆस्).
+
+[^bmr_12_001_1_7]: सार्जुना वा हते कर्णे सकर्णा वा हतेऽर्जुने| (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽब्रवीन्मातरं धीमान् वेपमानां कृताञ्जलिः ॥ ३२ ॥  
@@ -982,6 +1134,11 @@ That hero and great bowman was therefore slain by Arjuna in battle.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्रप्रियळाद आ मातॆयु तन्न मगनिगॆ पुनः “नीनु यारिगॆ मंगळवन्नुंटुमाडलु बयसुत्तीयो आ सहोदररिगॆ मंगळवन्नुंटुमाडु!” ऎंदु हेळिदळंतॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1024,6 +1181,13 @@ That hero and great bowman was therefore slain by Arjuna in battle.
 Subsequently I have come to know, O best of regenerate ones, that he was my uterine brother.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथॆयु हागॆ हेळलु अवरिब्बरू बीळ्कॊंडु तम्म तम्म मनॆगळिगॆ तॆरळिदरंतॆ. आ वीरने अर्जुननिंद हतनादनु. अण्णनन्नु तम्मनु संहरिसिदनु!
+
+मुने! ई रहस्यवन्नु पृथॆयागली कर्णनागली अंत्यदवरॆगू हॊरगॆडहले इल्ल! ईग आ शूर महेष्वासनु पार्थनिंद हतनागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽर्जुनेन हतो वीरो भ्रात्रा भ्राता सहोदरः।  
@@ -1049,6 +1213,11 @@ Subsequently I have come to know, O best of regenerate ones, that he was my uter
 <details><summary>Ganguli</summary>
 
 Indeed, at Pritha's words I have come to know that Karna was the eldest born! Having caused my brother to be slain, my heart is burning exceedingly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! प्रभो! अवन मरणानंतरवे नानु पृथॆय वचनदंतॆ कर्णनु नम्म सहोदरनॆंदू, नम्मॆल्लर मॊदलु हुट्टिद अण्णनॆंदू तिळिदुकॊंडॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1092,6 +1261,13 @@ Indeed, at Pritha's words I have come to know that Karna was the eldest born! Ha
 If I had both Karna and Arjuna for aiding me, I could have vanquished Vasudeva himself. Whilst I was tortured in the midst of the assembly by the wicked-souled sons of Dhritarashtra, my wrath, suddenly provoked, became cooled at sight of Karna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहोदरनन्नु कॊल्लिसिद नन्न ई हृदयवु अतीववागि दुःखिसुत्तिदॆ. कर्णार्जुनर सहायदिंद नानु वासवनन्नू जयिसबहुदागित्तु!
+
+सभॆयल्लि दुरात्म धार्तराष्ट्ररिंद कष्टक्कॊळगादाग ऒम्मॆले मेलेरुत्तिद्द नन्न क्रोधवु कर्णनन्नु नोडिदॊडनॆये तण्णगागुत्तित्तु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णार्जुनसहायोऽहं जयेयमपि वासवम् ।  
@@ -1125,6 +1301,11 @@ If I had both Karna and Arjuna for aiding me, I could have vanquished Vasudeva h
 Even while listening to the harsh and bitter words of Karna himself on that occasion of our match at dice, to the words, that Karna uttered from desire of doing what was agreeable to Duryodhana, my wrath became cooled at sight of Karna's feet. It seemed to me that Karna's feet resembled the feet of our mother Kunti. Desirous of finding out the reason of that resemblance between him and our mother, I reflected for a long time. With even my best exertions I failed to find the cause. Why, indeed, did the earth swallow up the wheels of his car at the time of battle? Why was my brother cursed? It behoveth thee to recite all this to me. I desire to hear everything from thee, O holy one!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सभॆयल्लि द्यूतवन्नाडुत्तिद्दाग दुर्योधनन हितैषि कर्णन कठोर चुच्चुमातुगळन्नु केळि उंटाद नन्न कोपवु अवन पादगळन्नु नोडिदॊडनॆये नाशवागुत्तित्तु. कर्णन आ ऎरडु पादगळु कुंतिय पादगळंतिद्दवु ऎंदु ननगॆ अन्निसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा ह्यस्य गिरो रूक्षाः शृणोमि कटुकोदयाः ॥ ४० ॥  
@@ -1154,6 +1335,11 @@ Even while listening to the harsh and bitter words of Karna himself on that occa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पृथॆय मत्तु अवन पादगळ सादृश्यतॆय कारणवेनॆंदु ऎष्टे चिंतिसिदरू ननगॆ आ कारणवु तिळिदिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1187,6 +1373,11 @@ Even while listening to the harsh and bitter words of Karna himself on that occa
 Thou art acquainted with everything in this world and thou knowest both the past and the future!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संग्रामदल्लि अवन रथचक्रगळन्नु भूमियु हेगॆ नुंगिबिट्टळु? नन्न सहोदरनु हेगॆ शपितनादनु? इदन्नु नीनु ननगॆ हेळबेकु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं नु तस्य संग्रामे पृथिवी चक्रमग्रसत् ॥ ४३ ॥  
@@ -1218,6 +1409,11 @@ Thou art acquainted with everything in this world and thou knowest both the past
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भगवन्! अवॆल्लवन्नू यथावत्तागि केळबयसुत्तेनॆ. नीनु लोकदल्लि नडॆदुहोद मत्तु नडॆयलिरुव ऎल्लवन्नू तिळिदिद्दीयॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रोतुमिच्छामि भगवंस्त्वत्तः सर्वं यथातथम्।  
@@ -1227,6 +1423,11 @@ Thou art acquainted with everything in this world and thou knowest both the past
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भगवन्! मैं आपसे यह सारा वृत्तान्त यथार्थरूपसे सुनना चाहता हूँ; क्योंकि आप सर्वज्ञ विद्वान् हैं और लोकमें जो भूत और भविष्य कालकी घटनाएँ हैं, उन सबको जानते हैं॥४४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि कर्णाभिज्ञानवॆन्नुव मॊदलने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

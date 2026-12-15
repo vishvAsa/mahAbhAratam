@@ -14,6 +14,11 @@ title_full = "114 गरुड और गालवका राजा यया�
 
 गरुड़ और गालवका राजा ययातिके यहाँ जाकर गुरुको देनेके लिये श्यामकर्ण घोड़ोंकी याचना करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गरुड गालवरिब्बरू राजा ययातियल्लिगॆ बंदु दानवन्नु बेडिदुदु (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +38,11 @@ title_full = "114 गरुड और गालवका राजा यया�
 <details><summary>Ganguli</summary>
 
 "Narada said, 'Garuda then, that foremost of winged beings, addressed the cheerless Galava and said, 'Because it is created by Agni, in the bowels of the earth and augmented by Vayu, and because also the earth itself is said to be Hiranmaya, therefore, is wealth called Hiranya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “दीननागिद्द गालवनिगॆ आग पक्षिगळल्लिये श्रेष्ठ सुपर्णनु हेळिदनु: “भूमिय ऒडलु अग्नियिंद निर्मितवागिदॆ, वायुविनिंद वृद्धिगॊंडिदॆ मत्तु ऎल्लवू हिरण्मयवादुदरिंद अदक्कॆ हिरण्य ऎंदू करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _नारदजी कहते हैं—_ तदनन्तर पक्�
 And because wealth supports the world and sustains life, therefore, is it called Dhana. It is for serving these ends that Dhana (wealth) exists from the beginning in the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पोषिसुवुदरिंद अदन्नु धनवॆंदु करॆयुत्तारॆ. धनक्कागिये ई मूरू लोकगळु शाश्वतवागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धत्ते धारयते चेदमेतस्मात् कारणाद् धनम्।  
@@ -97,6 +112,13 @@ And because wealth supports the world and sustains life, therefore, is it called
 <details><summary>Ganguli</summary>
 
 On that Friday, when either of the two constellations--the Purvabhadra or the Uttarabhadra--is ascendant, Agni, creating wealth by a fiat of his will, bestoweth it on mankind for the increase of Kuvera's stock. The wealth that is embowelled in the Earth is guarded by the deities called the Ajaikapats and the Ahivradnas, and also by Kuvera.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पूर्वाभाद्र अथवा उत्तराभाद्र नक्षत्रवु उदयिसुत्तिरुव आ शुक्रवारदंदु अग्नियु तन्न चित्तदिंद सृष्टिसिद धनवन्नु धनपतिगॆ नीडलु मनुष्यरिगॆ कॊट्टनु.
+
+द्विजर्षभ! भूमिय ऒडलल्लिरुव धनवन्नु अजैकपाद, अहिर्बुध्न मत्तु धनदरु रक्षिसुत्तारॆ. पडॆयलु अति कष्टकरवाद अदन्नु पडॆयलिक्कागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -138,6 +160,11 @@ On that Friday, when either of the two constellations--the Purvabhadra or the Ut
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धनविल्लदे नावु निन्न कुदुरॆगळन्नु पडॆयुव विधानविल्ल. आदुदरिंद नावु यारादरू राजर्षिय वंशदल्लि हुट्टिद राजनल्लि याचिसबेकु. आ राजनु तन्न पौररन्नु पीडिसदे याचिसुव नमगॆ एनादरू माडबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वं याचात्र राजानं कंचिद् राजर्षिवंशजम्।  
@@ -168,6 +195,11 @@ On that Friday, when either of the two constellations--the Purvabhadra or the Ut
 Exceedingly difficult of attainment, that wealth, therefore, O bull among Brahmanas, is rarely attained. Without wealth there is no chance of thy acquisition of the promised steeds. Beg thou, therefore, of some king born in the race of some royal sage, who may, without oppressing his subjects, crown our suit with success. There is a king born in the lunar race, that is my friend. We shall go to him, for he, amongst all on Earth, hath great wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चंद्रवंशदल्लि नन्न सखनाद नृपनॊब्बनु इद्दानॆ. भुवियल्लिये अत्यंत श्रीमंतनागिरुव अवनल्लिगॆ होगोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्ति सोमान्ववाये मे जातः कश्चिन्नृपः सखा।  
@@ -193,6 +225,11 @@ Exceedingly difficult of attainment, that wealth, therefore, O bull among Brahma
 That royal sage is known by the name of Yayati, and he is the son of Nahusha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन हॆसरु ययाति; राजर्षि नाहुष मत्तु सत्यविक्रमि. स्वयं नीनु केळिदरॆ, नानु अदन्नु अनुमोदिसिदरॆ अदन्नु अवनु कॊडदे इरलार.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ययातिर्नाम राजर्षिर्नाहुषः सत्यविक्रमः ।  
@@ -216,6 +253,11 @@ That royal sage is known by the name of Yayati, and he is the son of Nahusha.
 <details><summary>Ganguli</summary>
 
 His prowess is incapable of being baffled. Solicited by thee in person, and urged by me, he will give what we seek, for he hath immense wealth, equal unto what belongeth to Kuvera, the lord of treasures. Even thus, by accepting a gift, O learned one, pay off thy debt to thy preceptor.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनपतियंतॆ अवनु अतिदॊड्ड श्रीमंत. हीगॆ धनवन्नु पडॆदु निन्न गुरुविगॆ अदन्नु कॊट्टु ऋणवन्नु तीरिसिको.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -248,6 +290,11 @@ His prowess is incapable of being baffled. Solicited by thee in person, and urge
 Talking thus, and thinking upon what was best to be done, Garuda and Galava together went to king Yayati, who was then in his capital called Pratisthana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीतियागि अवरिब्बरू मातनाडिकॊळ्ळुत्ता, ऒळ्ळॆयदन्नु माडलु योचिसुत्ता प्रतिष्ठानदल्लि नरपति ययातिय उपस्थितियल्लि बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तौ कथयन्तौ च चिन्तयन्तौ च यत् क्षमम्।  
@@ -271,6 +318,11 @@ Talking thus, and thinking upon what was best to be done, Garuda and Galava toge
 <details><summary>Ganguli</summary>
 
 The king received them hospitably and gave them excellent Arghya and water to wash their feet.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्घ्यवे मॊदलाद सत्कारगळन्नू, श्रेष्ठ भोजनवन्नू स्वीकरिसि, बंद कारणवन्नु केळलु, विनतासुतनु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -299,6 +351,11 @@ The king received them hospitably and gave them excellent Arghya and water to wa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नाहुष! नृप! ई तपस्सिन निधि गालवनु नन्न सख. इवनु सहस्रवर्षगळु विश्वामित्रन शिष्यनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं मे नाहुष सखा गालवस्तपसो निधिः।  
@@ -322,6 +379,11 @@ The king received them hospitably and gave them excellent Arghya and water to wa
 <details><summary>Ganguli</summary>
 
 And the king then asked them the cause of their advent.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिंद होगलु अनुज्ञातनाद ई द्विजनु उपकार माडलु बयसि अवनिगॆ केळिदनु – “भगवन्! निनगॆ गुरुदक्षिणॆयन्नागि एनु कॊडलि?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -359,6 +421,15 @@ And the king then asked them the cause of their advent.
 And thereupon Garuda answered, saying, 'O son of Nahusha, this ocean of asceticism, called Galava, is my friend. He had been, O monarch, a disciple of Viswamitra for many thousand years. This holy Brahmana, when commanded by Viswamitra to go away whithersoever he chose, addressed his preceptor at that time, saying,--I desire to give something as preceptor's fee. Knowing this one's resources to be poor, Viswamitra did not ask for anything. But when he was repeatedly addressed by this Brahmana on the subject of the tutorial fee, the preceptor, under a slight accession of wrath, said, 'Give me eight hundred white steeds of good pedigree and of lunar radiance, and each having one ear black in hue. If, O Galava, thou desirest to give anything to thy preceptor, let this then be given!' It was thus that Viswamitra endued with wealth of asceticism said unto him in anger. And this bull among Brahmanas is on that account smarting with great grief. Unable to fulfil that command (of his preceptor), he hath now come to take thy shelter. O tiger among men, accepting this as alms from thee, and filled once more with cheerfulness, he will, after paying his preceptor's debt, devote himself again to serve ascetic penances. A royal Rishi as thou art, and, therefore, endued with wealth of asceticism of thy own, this Brahmana, by giving thee a portion of his wealth of asceticism, will make thee richer in wealth of that kind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवन संपत्तु कडिमॆयिदॆ ऎन्नुवुदन्न्नु तिळिदिद्द अवनु ऎनन्नू केळलिल्ल. आदरॆ पुनः पुनः इवनिंद केळल्पट्ट अवनु स्वल्प सिट्टिगॆद्दु केळिदनु:
+
+“ऒंदे किवियु कप्पागिरुव, चंद्रवर्चस, शुभ्र बण्णद, शुद्ध जन्मद ऎंटुनूरु कुदुरॆगळन्नु ननगॆ कॊडु.
+
+गालव! गुरुविगॆ कॊडबेकॆंदु बयसिदरॆ इदन्नु कॊडबेकु!” ऎंदु क्रोधनाद तपोधन विश्वामित्रनु इवनिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असकृत् तेन चोक्तेन किंचिदागतमन्युना।  
@@ -383,6 +454,11 @@ And thereupon Garuda answered, saying, 'O son of Nahusha, this ocean of ascetici
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु माडलु अशक्तनागि, महा शोकदिंद परितपिसुत्तिरुव ई द्विजर्षभनु निन्न शरणु बंदिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽयं शोकेन महता तप्यमानो द्विजर्षभः।  
@@ -402,6 +478,11 @@ And thereupon Garuda answered, saying, 'O son of Nahusha, this ocean of ascetici
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! निन्निंद भिक्षवन्नु पडॆदु गतव्यथनागि गुरुविन ऋणवन्नु तीरिसि इवनु महातपस्सन्नु आचरिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -428,6 +509,11 @@ And thereupon Garuda answered, saying, 'O son of Nahusha, this ocean of ascetici
 As many hairs, O lord of men, as there are on a horse's body, so many regions of bliss, O ruler of Earth, are attained by him that giveth away a horse in gift.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ तपस्सिन ऒळ्ळॆय भागवन्नु निनगॆ कूड कॊडुत्तानॆ. अदरिंद निन्न स्वंत राजर्षि तपस्सू पूर्णगॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसः संविभागेन भवन्तमपि योक्ष्यते।  
@@ -447,6 +533,11 @@ As many hairs, O lord of men, as there are on a horse's body, so many regions of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरेश्वर! महीपते! कुदुरॆयल्लि ऎष्टु रोमगळिवॆयो अष्टु पुण्यलोकगळु कुदुरॆयन्नु दानमाडिदवनिगॆ दॊरॆयुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -473,6 +564,11 @@ As many hairs, O lord of men, as there are on a horse's body, so many regions of
 This one is as fit to accept a gift as thou art to make a gift. Let therefore, thy gift in this instance be like milk deposited in a conch-shell.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु दानवन्नु नीडलु ऎष्टु पात्रनो दानवन्नु स्वीकरिसलू कूड इवनु पात्रनु. आदुदरिंद शंखदल्लि हालन्नु हाकिदंतॆ ई दानवु नडॆयलि.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पात्रं प्रतिग्रहस्यायं दातुं पात्रं तथा भवान्।  
@@ -482,6 +578,11 @@ This one is as fit to accept a gift as thou art to make a gift. Let therefore, t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘ये गालव दान लेनेके सुयोग्य पात्र हैं और आप दान करनेके श्रेष्ठ अधिकारी हैं। जैसे शंखमें दूध रखा गया हो, उसी प्रकार इनके हाथमें दिए हुए आपके इस दानकी शोभा होगी’॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि गालवचरितॆयल्लि नूराहन्नॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

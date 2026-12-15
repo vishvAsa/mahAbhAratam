@@ -14,6 +14,11 @@ title_full = "080 भीष्मद्वारा दुर्योधनक�
 
 भीष्मद्वारा दुर्योधनको आश्वासन तथा सातवें दिनके युद्धके लिये कौरव-सेनाका प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुर्योधन-भीष्मर संवाद (1-12). कुरुसेनॆयु पुनः युद्धक्कॆ हॊरटिदुदु (13-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "080 भीष्मद्वारा दुर्योधनक�
 <details><summary>Ganguli</summary>
 
 Sanjaya said, "Then those heroes, O king, who cherished feelings of hostility towards one another, retired to their tents, their persons covered with blood. Having rested for a while agreeably to rule, and praising one another (for the feats of the day), they were again seen clad in mail, desirous of battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “महाराज! परस्परर अपराधिगळागि शूररु रक्तदिंद तोय्दु तम्म तम्म शिबिरगळिगॆ तॆरळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _संजय कहते हैं—_ महाराज! आपसमें 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यथान्यायवागि विश्रमिसि परस्पररन्नु गौरविसि पुनः युद्धमाडलु बयसि सन्नद्धरागुत्तिरुवुदु कंडुबंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्रम्य च यथान्यायं पूजयित्वा परस्परम्।  
@@ -82,6 +97,11 @@ _संजय कहते हैं—_ महाराज! आपसमें 
 <details><summary>Ganguli</summary>
 
 Then thy son, O king, overwhelmed with anxiety and covered with blood trickling down (from his wounds), asked the grandsire, saying. 'Our troops are fierce and terrible and carry innumerable standards. They are, again, arrayed properly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग अंगगळिंद रक्तवु सुरियुत्तिरलु निन्न मगनु चिंतॆयल्लि मुळुगि पितामहनन्नु प्रश्निसिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +129,11 @@ Then thy son, O king, overwhelmed with anxiety and covered with blood trickling 
 <details><summary>Ganguli</summary>
 
 Yet the brave and mighty car-warriors of the Pandavas, having penetrated (into our array) and afflicted and slaughtered (our troops), escaped unhurt. Confounding us all, they have won great fame in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“अनेक ध्वजगळिरुव, चॆन्नागि व्यूहदल्लि रचितवागिरुव रौद्र भयानिक सेनॆयन्नू कूड पांडवरु बेगने भेदिसि, पीडिसि, रथगळल्लि हॊरटुहोगुत्तिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -140,6 +165,11 @@ Yet the brave and mighty car-warriors of the Pandavas, having penetrated (into o
 Bhima again, having penetrated into our Makara array which was strong as the thunder-bolt, afflicted me with his terrible shafts each resembling the rod of Death. Beholding him excited with wrath, O king, I was deprived of my senses. Even now I cannot regain my peace of mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वज्रदंतिरुव मकरव्यूहवन्नु कूड ऎल्लवन्नू सम्मोहगॊळिसि युद्धदल्लि कीर्तिमंतरागिद्दारॆ. व्यूहवन्नु प्रवेशिसिद भीमन मृत्युदंडदंतॆ हॊळॆयुत्तिद्द घोर शरगळिंद गायगॊंडिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्मोह्य सर्वान् युधि कीर्तिमन्तो  
@@ -167,6 +197,11 @@ Bhima again, having penetrated into our Makara array which was strong as the thu
 <details><summary>Ganguli</summary>
 
 Through thy grace, O thou that art firm in truth, I desire to obtain victory and slay the sons of Pandu.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! क्रुद्धनाद अवनन्नु नोडिये भयदिंद नानु मूर्छितनागुत्तेनॆ. सत्यसंध! इंदु ननगॆ शांतिये इल्लदागिदॆ. केवल निन्न प्रसाददिंद पांडवेयरन्नु कॊंदु जयवन्नु गळिसलु शक्यनागिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -204,6 +239,11 @@ Through thy grace, O thou that art firm in truth, I desire to obtain victory and
 Thus addressed by him, the high-souled son of Ganga, that foremost of all wielders of weapons, endued with great mental energy, understanding that Duryodhana was possessed by grief replied unto him, laughing the while though cheerless, saying, 'Penetrating into (their) army with the utmost exertions and with my whole soul, O prince, I wish to give thee victory and joy. For thy sake I do not at all dissemble. They that have become the allies of the Pandavas in this battle are fierce and numerous. Mighty car-warriors of great renown, they are exceedingly brave and accomplished in arms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हीगॆ हेळलु महात्मा मनस्वी शस्त्रभृतरल्लि वरिष्ठ गंगासुतनु विनयनागि केळिकॊंडरू अवनु कुपितनागिद्दानॆंदु तिळिदु दुर्योधननिगॆ नगुत्ता हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनैवमुक्तः प्रहसन् महात्मा  
@@ -227,6 +267,11 @@ Thus addressed by him, the high-souled son of Ganga, that foremost of all wielde
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“राजपुत्र! सेनॆयन्नु हॊक्कु सर्वात्मदिंद निनगॆ विजयवन्नू सुखवन्नू कॊडलु बयसि परम प्रयत्नवन्नु माडुत्तिद्देनॆ. अदरिंदागि नन्न रक्षणॆय कुरितू नानु योचिसुत्तिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,6 +300,11 @@ Thus addressed by him, the high-souled son of Ganga, that foremost of all wielde
 <details><summary>Ganguli</summary>
 
 Incapable of being fatigued, they vomit forth their wrath. Cherishing feelings of animosity towards thee, and swelling with prowess, they are not capable of being defeated easily.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+समरदल्लि पांडवर सहायक्कॆंदु बंद अनेक महारथरु रौद्ररु, यशस्विगळु, शूरतमरु, कृतास्त्ररु, आयासवन्नु गॆद्दवरु मत्तु क्रोधविषवन्नु कारुववरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -286,6 +336,11 @@ Incapable of being fatigued, they vomit forth their wrath. Cherishing feelings o
 I will, however, O king, contend against those heroes with my whole soul and throwing away my very life. For thy sake, in battle, O thou of great glory, my life itself shall today be recklessly exposed. For thy sake I would consume all the worlds with the celestials and the Daityas, let alone thy foes here.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! वीर! निन्नॊंदिगॆ वैरवन्निट्टुकॊंडिरुव, वीर्यदिंद उन्मत्तरागिरुव अवरन्नु शीघ्रवागि सोलिसलु शक्यविल्ल. नानादरो मनःपूर्वकवागि जीववन्ने तॊरॆदु इवरॊंदिगॆ युद्ध माडुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते नैव शक्याः सहसा विजेतुं  
@@ -313,6 +368,11 @@ I will, however, O king, contend against those heroes with my whole soul and thr
 <details><summary>Ganguli</summary>
 
 I will, O king, fight with those Pandavas, and do all that is agreeable to thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महानुभाव! निनगोस्करवागि नानु नन्न जीववन्नु रक्षिसिकॊळ्ळुव आसॆयन्निट्टुकॊंडिल्ल. निनगोस्करवागि देव-दैत्यरॊंदिगॆ सर्वलोकगळन्नू नानु दहिसबल्लॆ. इन्नु निन्न ई शत्रुगळु याव लॆक्कक्कॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -344,6 +404,11 @@ I will, O king, fight with those Pandavas, and do all that is agreeable to thee.
 Hearing these words, Duryodhana became inspired with great confidence and his heart was filled with delight. And cheerfully he ordered all the troops, and all the kings, (in his army) saying, Advance. And at that command, O king, his army consisting of cars, steeds, foot-soldiers, and elephants, began to advance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ पांडवरॊडनॆयू युद्ध माडुत्तेनॆ. निनगॆ प्रियवादुदॆल्लवन्नू नानु माडुत्तेनॆ.” अवन आ मातुगळन्नु केळि दुर्योधननु परम प्रतीतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् पाण्डवान् योधयिष्यामि राजन्  
@@ -373,6 +438,11 @@ Hearing these words, Duryodhana became inspired with great confidence and his he
 And that large force. O king, armed with diverse kinds of weapons, was exceedingly cheerful. And that army of thine, O monarch, consisting of elephants, steeds, and foot-soldiers, on the field of battle, looked exceedingly beautiful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग प्रहृष्टनागि ऎल्ल सैन्यगळिगू ऎल्ल राजरिगू “हॊरडि!” ऎंदु हेळिदनु. अवन आज्ञानुसारवागि हत्तत्तु साविर रथ-अश्व-पदाति-गजगळिंद कूडिद महासेनॆयु हॊरटितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वाणि सैन्यानि ततः प्रहृष्टो  
@@ -400,6 +470,11 @@ And that large force. O king, armed with diverse kinds of weapons, was exceeding
 <details><summary>Ganguli</summary>
 
 And huge tuskers, stationed in large bodies, and skilfully urged, looked resplendent on the field all around.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नानाविधद शस्त्रगळन्नु हॊंदिद्द, नागाश्वपदातिगळिंद तुंबिद्द निन्न सेनॆगळु हर्षितवागिद्दवु मत्तु बहळवागि राराजिसुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -433,6 +508,13 @@ And huge tuskers, stationed in large bodies, and skilfully urged, looked resplen
 <details><summary>Ganguli</summary>
 
 And many royal combatants accomplished in diverse weapons were seen in the midst of thy troops. And the dust, red as the morning sun, raised by those cars and foot-soldiers and elephants and steeds in large bodies as they were duly moved over the field, looked beautiful, shrouding the rays of the sun.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरदेव! निन्न सैन्यगणगळु शस्त्रास्त्रगळन्नु तिळिदिरुव योधरिंद नियंत्रिसल्पट्टिद्दवु.
+
+विधिवत्तागि अनुशासितरागि रणरंगक्कॆ प्रयाणमाडुत्तिद्द रथ-पदाति-गज-अश्व समूहगळिंद मेलॆद्द धूळु सूर्यन किरणगळन्नु मुसुकि बालसूर्यन रश्मिगळंतॆ तोरुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -476,6 +558,11 @@ And many royal combatants accomplished in diverse weapons were seen in the midst
 And the many-coloured banners stationed on cars and elephants, waving in the air and moving along the welkin, looked beautiful like flashes of lightning amid the clouds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! रथ मत्तु आनॆगळ मेलॆ कट्टिद्द नाना बण्णद पताकॆगळु गाळियिंद बीसुत्ता ऎल्ल कडॆगळिंदलू समरदल्लि आकाशदल्लि मेघगळिगॆ तागिद मिंचुगळंतॆ प्रकाशिसुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानारङ्गाः समरे तत्र राजन्  
@@ -517,6 +604,11 @@ And loud and fierce was the uproar made by the twang of the bows stretched by th
 [^g6_6_81_1_n3]: Vimana the nominative singular of Vamanas refers to Gangasutas. The Burdwan Pundits wrongly translate it "with mind unmoved." I am not aware of any other reading.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+टेंकरिसुत्तिद्द नृपर धनुस्सुगळिंद अतिघोर तुमुल शब्धवुंटागुत्तित्तु. अदु आदियुगदल्लि देवतॆगळू महासुररू सागरवन्नु मथिसुवाग उंटाद शब्धदंतित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनूंषि विस्फारयतां नृपाणां  
@@ -547,6 +639,11 @@ And loud and fierce was the uproar made by the twang of the bows stretched by th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ उग्रनाददॊंदिगॆ, बहुबण्णद रूपवुळ्ळ निन्न मक्कळ आ सेनॆयु रिपुसैन्यगळन्नु नाशपडिसुव युगांतद घन कप्पु मोडगळंतॆ कंडितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदुग्रनागं बहुरूपवर्णं  
@@ -558,6 +655,11 @@ And loud and fierce was the uproar made by the twang of the bows stretched by th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज! आपके पुत्रोंकी वह सेना भयंकर गजराजोंसे भरी थी। वह अनेक रूप-रंगोंकी दिखायी देती थी। उसका वेग बढ़ता ही जा रहा था। वह उस समय प्रलयकालके मेघसमुदायकी भाँति शत्रु-सेनाका संहार करनेमें समर्थ प्रतीत होती थी॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भीष्मवध पर्वदल्लि भीष्मदुर्योधनसंवाद ऎन्नुव ऎप्पत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

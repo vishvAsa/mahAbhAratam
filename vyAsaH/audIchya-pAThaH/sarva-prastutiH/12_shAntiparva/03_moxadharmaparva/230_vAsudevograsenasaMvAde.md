@@ -14,6 +14,11 @@ title_full = "230 श्रीकृष्ण और उग्रसेनका
 
 श्रीकृष्ण और उग्रसेनका संवाद—नारदजीकी लोकप्रियताके हेतुभूत गुणोंका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नारदन लोकप्रियतॆगॆ कारणवाद अवन गुणगळन्नु कृष्णनु उग्रसेननिगॆ निरूपिसिदुदु (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "230 श्रीकृष्ण और उग्रसेनका
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'What man is there who is dear to all, who gladdens all persons, and who is endued with every merit and every accomplishment?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “लोकद ऎल्लरिगू प्रियनाद, सर्वसत्त्वगळिंदलू आनंददायकनाद, सर्वसद्गुणसंपन्ननाद मानवनु ई भुवियल्लि यारिद्दानॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,13 @@ _युधिष्ठिरने पूछा—_ पितामह! इस �
 "Ugrasena said, 'All persons seem to be very solicitous of speaking of the merits of Narada. I think that celestial Rishi, must really be possessed of every kind of merit. I ask thee, tell me this, O Kesava!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भरतर्षभ! निन्न प्रश्नॆगॆ उत्तरवागि नारदर विषयदल्लि केशवनिगू उग्रसेन[^bmr_12_223_223_1]निगू नडॆद संवादवन्नु हेळुत्तेनॆ.
+
+[^bmr_12_223_223_1]: उग्रसेननु कंस मत्तु देवकियर तंदॆ, कृष्णन अज्ज. कंसनन्नु कॊंद नंतर कृष्णनु उग्रसेननन्ने मथुरॆय राजनन्नागि अभिषेकिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ते वर्तयिष्यामि पृच्छतो भरतर्षभ।  
@@ -90,6 +107,13 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उग्रसेननु हेळिदनु: “नोडु! लोकवे नारदन गुणगानमाडलु बयसुत्तदॆ. अवनु गुणसंपन्ननॆंदु ननगू अनिसुत्तदॆ. नानु केळिदुदक्कॆ अवन गुणगळन्नु हेळु.” [^bmr_12_223_223_2]
+
+[^bmr_12_223_223_2]: यस्य (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -121,6 +145,11 @@ _उग्रसेन बोले—_ जनार्दन! सब लोग 
 "Vasudeva said, 'O chief of the Kukkuras, listen to me as I mention in brief those good qualities of Narada with which I am acquainted, O king! Narada is as learned in the scriptures as he is good and pious in his conduct. And yet, on account of his conduct, he never cherishes pride that makes one's blood so hot. It is for this reason that he is worshipped everywhere. Discontent, wrath, levity, and fear, these do not exist in Narada.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “कुकुराधिप! नराधिप! नानु नारदनल्लि कंड साधुगुणगळन्नु संक्षेपवागि केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुकुराधिप यान् मन्ये शृणु तान् मे विवक्षतः।  
@@ -144,6 +173,15 @@ _श्रीकृष्णने कहा—_ कुकुरकुलके 
 <details><summary>Ganguli</summary>
 
 He is free from procrastination, and possessed of courage. For this he is worshipped everywhere.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न सदाचारद कारणदिंद अवनिगॆ शरीरवन्नु संतप्तगॊळिसुव अहंकारविल्ल. अवनल्लि याव शास्त्रज्ञानविदॆयो अवन चारित्र्यवू अदरंतॆये इदॆ. आदुदरिंद अवनु सर्वत्र पूजितनागिद्दानॆ[^bmr_12_223_223_4]. [^bmr_12_223_223_3]
+
+[^bmr_12_223_223_4]: नारदरल्लि शास्त्रज्ञान-सदाचारगळु ऒट्टागि नॆलॆसिवॆ. अवुगळिंद भिन्नरागि नारदरिरुवुदिल्ल. आदरॆ शास्त्रज्ञान-सदाचारगळॆरडू अवरल्लि मनॆमाडिकॊंडिद्दरू अवरिगॆ शरीरवन्नु परितापगॊळिसुव अहंकारविल्ल. ई कारणदिंदले अवरु सवत्र पूज्यरागिद्दारॆ. (भारत दर्शन)
+
+[^bmr_12_223_223_3]: देहतापनः (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -197,6 +235,15 @@ Narada deserves the respectful worship of all.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निश्चितवागियू नारदनु तपस्वियु. कामदिंदागली अथवा लोभदिंदागली अवन मातु बदलागुवुदिल्ल. आदुदरिंद अवनु सर्वत्र पूजितनागिद्दानॆ. [^bmr_12_223_223_5] [^bmr_12_223_223_6]
+
+[^bmr_12_223_223_5]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: अरतिः क्रोधचापल्ये भयं नैतानि नारदे।   अदीर्घसूत्रः शूरश्च तस्मात्सर्वत्र पूजितः।।   (भारत दर्शन)
+
+[^bmr_12_223_223_6]: उपास्यो (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपास्यो नारदो बाढं वाचि नास्य व्यतिक्रमः।  
@@ -224,6 +271,11 @@ He never falls back from his words through desire or cupidity. For this he is wo
 For this he is everywhere worshipped with respect. He always seeks to conquer all earthly desires by listening to Vedic recitations and attending to the Puranas. He is a great renouncer and he never disregards any one. For this he is everywhere worshipped with respect. He casts an equal eye on all; and, therefore, he has no one whom he loves and none whom he hates. He always speaks what is agreeable to the hearer. For this he is everywhere worshipped with respect. He is possessed of great learning in the scriptures. His conversation is varied and delightful. His knowledge and wisdom are great. He is free from cupidity. He is free also from deception. He is large-hearted. He has, conquered wrath and cupidity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु आध्यात्मविधिगळन्नु तत्त्वतः तिळिदुकॊंडिद्दानॆ. क्षमाशीलनू, शक्तनू, जितेंद्रियनू, सरळस्वभावदवनू, सत्यवादियू आगिद्दानॆ. आदुदरिंद अवनु सर्वत्र पूजितनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अध्यात्मविधितत्त्वज्ञः क्षान्तः शक्तो जितेन्द्रियः।  
@@ -243,6 +295,11 @@ For this he is everywhere worshipped with respect. He always seeks to conquer al
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु तेजस्सु, यशस्सु, बुद्धि, नय-विनयगळु, जन्म मत्तु तपस्सिनल्लि वृद्धनु. आदुदरिंद अवनु सर्वत्र पूजितनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +326,13 @@ For this he is everywhere worshipped with respect. He always seeks to conquer al
 For this he is everywhere worshipped with respect.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु सुखशीलनु. सुखवागि भोगिसुत्तानॆ. पवित्रवादुदन्नु तिन्नुत्तानॆ. पवित्रहृदयवुळ्ळवनु. ऒळ्ळॆय मातन्नाडुत्तानॆ. ईर्ष्यारहितनु. आदुदरिंद अवनु सर्वत्र पूजितनागुत्तानॆ. [^bmr_12_223_223_7]
+
+[^bmr_12_223_223_7]: सुशीलः सुखसंवेशः सुभोजः स्वादरः शुचिः।   (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुशीलः सुखसंवेशः सुभोजः स्वादरः शुचिः।  
@@ -288,6 +352,11 @@ For this he is everywhere worshipped with respect.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु ऎल्लरिगू यावागलू ऒळ्ळॆयदन्ने माडुत्तानॆ. अवनल्लि पापवॆन्नुवुदे इल्ल. इतररिगुंटाद अनर्थगळिंद अवनु हर्षितनागुवुदिल्ल. आदुदरिंद अवनु सर्वत्र पूजितनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -312,6 +381,11 @@ For this he is everywhere worshipped with respect.
 <details><summary>Ganguli</summary>
 
 He has never quarrelled with any one for any subject connected with profit or pleasure. All faults have been torn away by him. For this he is everywhere worshipped with respect. His devotion (to Brahma) is firm. His soul is blameless. He is well-versed in the Srutis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु वेद, श्रुति मत्तु आख्यानगळ मूलक ऎल्लवन्नू तिळिसलु बयसुत्तानॆ. अवनु सहनशीलनु मत्तु यारन्नू अपमानिसुवुदिल्ल. आदुदरिंद अवनु सर्वत्र पूजितनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -340,6 +414,13 @@ He has never quarrelled with any one for any subject connected with profit or pl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+समत्वदिंदागि अवनिगॆ यारू प्रियरल्ल. यारू अप्रियरू अल्ल. ऎल्लर मनस्सिगू हितवागुवंतॆ मातनाडुत्तानॆ[^bmr_12_223_223_8]. आदुदरिंद अवनु सर्वत्र पूजितनागुत्तानॆ.
+
+[^bmr_12_223_223_8]: अवनु मनस्सिगॆ अनुकूलवागुव मातुगळन्नाडुत्तानॆ. (दामोदर् सत्वालेकर्, स्वाध्याय मंडल)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समत्वाच्च प्रियो नास्ति नाप्रियश्च कथंचन।  
@@ -365,6 +446,13 @@ He has never quarrelled with any one for any subject connected with profit or pl
 He is free from cruelty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु सकलशास्त्रगळल्लियू पांडित्यवुळ्ळवनु. विचित्र कथॆगळन्नु हेळुत्तानॆ[^bmr_12_223_223_9]. अवनु पंडितनु. निरालसियु. शठत्वविल्लदवनु. दैन्य-क्रोध-लोभगळिल्लदवनु. आदुदरिंद अवनु सर्वत्र पूजितनागुत्तानॆ.
+
+[^bmr_12_223_223_9]: अवनु कथॆगळन्नु विचित्ररीतियल्लि हेळुत्तानॆ. (दामोदर् सत्वालेकर्, स्वाध्याय मंडल)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुश्रुतश्चित्रकथः पण्डितोऽलालसोऽशठः ।  
@@ -384,6 +472,11 @@ He is free from cruelty.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदादरू वस्तुविन विषयदल्लागली, धनक्कागली अथवा कामक्कागली अवनु हिंदॆ यारॊडनॆयू जगळवाडिद्दिल्ल. अवन सर्वदोषगळू नष्टवागि होगिवॆ. आदुदरिंद अवनु सर्वत्र पूजितनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -410,6 +503,11 @@ He is free from cruelty.
 He is beyond the influence of delusion or faults.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु दृढभक्तियन्निट्टुकॊंडिद्दानॆ. शुद्धात्मनु. विद्वांसनु. दयाळुवु. सम्मोहादि दोषगळिंद वर्जितनादवनु. आदुदरिंद अवनु सर्वत्र पूजितनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृढभक्तिरनिन्द्यात्मा श्रुतवाननृशंसवान् ।  
@@ -429,6 +527,13 @@ He is beyond the influence of delusion or faults.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वसंबंधगळल्लि अनासक्तनागिद्दरू अवनु आसक्तनागिरुवंतॆये तोरुत्तानॆ. वाग्मियाद अवनल्लि संशयगळु हॆच्चुकाल इरुवुदिल्ल. आदुदरिंद अवनु सर्वत्र पूजितनागुत्तानॆ. [^bmr_12_223_223_10]
+
+[^bmr_12_223_223_10]: सर्वभूतेषु (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -461,6 +566,15 @@ He is beyond the influence of delusion or faults.
 For this he is worshipped everywhere with respect.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु मान-सम्मानगळल्लि मुळुगिरुवुदिल्ल. ऎंदू आत्मस्तुतियन्नु माडिकॊळ्ळुवुदिल्ल. ईर्ष्यॆयिल्लदे दृढवागि मातनाडुत्तानॆ. आदुदरिंद अवनु सर्वत्र पूजितनागुत्तानॆ. [^bmr_12_223_223_11] [^bmr_12_223_223_12]
+
+[^bmr_12_223_223_11]: कामार्थे (भारत दर्शन).
+
+[^bmr_12_223_223_12]: मृदु (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समाधिर्नास्य कामार्थे नात्मानं स्तौति कर्हिचित्।  
@@ -480,6 +594,15 @@ For this he is worshipped everywhere with respect.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोकद विविध वृत्तिगळन्नु नोडुत्तानॆ. आदरू यावुदन्नू निंदिसुवुदिल्ल. संसर्गविद्यॆ[^bmr_12_223_223_14]यल्लि अवनु कुशलनु. आदुदरिंद अवनु सर्वत्र पूजितनागुत्तानॆ. [^bmr_12_223_223_13]
+
+[^bmr_12_223_223_14]: सहवासद गुण-दोषगळ तिळुवळिकॆ (भारत दर्शन).
+
+[^bmr_12_223_223_13]: चित्तं (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -508,6 +631,13 @@ He is unattached to all such things as are objects of attachment (for others). F
 He is free from malice. He is mild in speech. For this he is everywhere worshipped with respect. He observes the hearts, different from one another, of all men, without blaming any of them. He is well-versed in all matters connected with the origin of things. He never disregards or shows hatred for any kind of science. He lives according to his own standard of morality. He never suffers his time to pass away fruitlessly. His soul is under his control For this he is everywhere worshipped with respect. He has toiled in subjects that deserve the application of toil. He has earned knowledge and wisdom. He is never satiated with yoga. He is always attentive and ready for exertion. He is ever heedful. For this he is everywhere worshipped with respect.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु आगमगळल्लि दोषवन्नु हुडुकुवुदिल्ल. तन्न तपस्सिनिंदले जीवन नडॆसुत्तानॆ. समयवन्नु कळॆयुवुदिल्ल. चित्तवन्नु वशदल्लिट्टुकॊंडिरुत्तानॆ. आदुदरिंद अवनु सर्वत्र पूजितनागुत्तानॆ. [^bmr_12_223_223_15]
+
+[^bmr_12_223_223_15]: कंचित्स्वनयेनोपजीवति (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नासूयत्यागमं कंचित् स्वनयेनोपजीवति ।  
@@ -533,6 +663,11 @@ He is free from malice. He is mild in speech. For this he is everywhere worshipp
 He has never to feel shame for any deficiency of his. He is very attentive. He is always engaged by others in accomplishing what is for their good. He never divulges the secrets of others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु आध्यात्मविद्यॆगागि बहळ श्रमिसिद्दानॆ. कृतप्रज्ञनागिद्दानॆ. समाधियल्लि अवनिगॆ तृप्तियॆन्नुवुदे इल्ल. नियमस्थनु मत्तु अप्रमत्तनु. आदुदरिंद अवनु सर्वत्र पूजितनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतश्रमः कृतप्रज्ञो न च तृप्तः समाधितः।  
@@ -556,6 +691,13 @@ He has never to feel shame for any deficiency of his. He is very attentive. He i
 <details><summary>Ganguli</summary>
 
 For this he is everywhere worshipped with respect. He never yields to transports of joy on occasions of making even valuable acquisitions. He is never pained at losses. His understanding is firm and stable.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु द्वेषरहितनु. योगयुक्तनु. इतरर श्रेयस्सिनल्लिये तॊडगिरुववनु. नीतिमाननु मत्तु इन्नॊब्बर गुप्त वचनवन्नु बहिरंगपडिसुवुदिल्ल. आदुदरिंद अवनु सर्वत्र पूजितनु. [^bmr_12_223_223_16]
+
+[^bmr_12_223_223_16]: नापत्रपश्च (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -585,6 +727,11 @@ His soul is unattached to all things. For this he is everywhere worshipped with 
 Who, indeed, is there that will not love him who is thus possessed of every merit and accomplishment, who is clever in all things, who is pure in body and mind, who is entirely auspicious, who is well-versed with the course of time and its opportuneness for particular acts, and who is well-acquainted with all agreeable things?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनलाभवादरॆ हर्षिसुवुदिल्ल. नष्टवादाग व्यथिसुवुदिल्ल. अनासक्तनागिद्दानॆ. स्थिरबुद्धियुळ्ळवनागिद्दानॆ. आदुदरिंद अवनु सर्वत्र पूजितनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हृष्यत्यर्थलाभेषु नालाभे तु व्यथत्यपि।  
@@ -605,6 +752,11 @@ Who, indeed, is there that will not love him who is thus possessed of every meri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इंतह सर्वगुणसंपन्ननू, दक्षनू, शुचियू, निर्भयनू, कालज्ञनू, नयज्ञनू आद अवनन्नु यारुताने प्रीतिसुवुदिल्ल?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं सर्वगुणसम्पन्नं दक्षं शुचिमनामयम्।  
@@ -614,6 +766,11 @@ Who, indeed, is there that will not love him who is thus possessed of every meri
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वे सम्पूर्ण गुणोंसे सुशोभित, कार्यकुशल, पवित्र, नीरोग, समयका मूल्य समझनेवाले और परम प्रिय आत्मतत्त्वके ज्ञाता हैं; फिर कौन उन्हें अपना प्रिय नहीं बनायेगा?॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि वासुदेवोग्रसेनसंवाद ऎन्नुव इन्नूराइप्पत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

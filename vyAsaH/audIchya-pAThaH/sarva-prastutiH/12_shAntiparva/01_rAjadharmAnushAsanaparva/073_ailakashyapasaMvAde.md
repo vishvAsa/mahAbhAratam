@@ -14,6 +14,11 @@ title_full = "073 विद्वान् सदाचारी पुरोह
 
 विद्वान् सदाचारी पुरोहितकी आवश्यकता तथा ब्राह्मण और क्षत्रियमें मेल रहनेसे लाभविषयक राजा पुरूरवाका उपाख्यान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्राह्मण-क्षत्रियर संबंधद कुरितु ऐल-कश्यप संवाद (1-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "073 विद्वान् सदाचारी पुरोह
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'The king, with an eye to both religious merit and profit whose considerations are often very intricate, should, without delay, appoint a priest possessed of learning and intimate acquaintance with the Vedas and the (other) scriptures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “धर्म-अर्थ इवॆरडर गतियू अत्यंत गहनवादुदॆंदु तिळिदु राजनादवनु बहुश्रुत विद्वांसनन्नु राजपुरोहितनन्नागि माडिकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _भीष्मजी बोले—_ राजन्। राजाको �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! राजपुरोहितनु धर्मात्मनू, धर्मविदनू आगिरुव मत्तु राजनू अदे गुणगळन्नु हॊंदिरुव राष्ट्रदल्लि ऎल्लरू कुशलवागिये इरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -233,6 +248,11 @@ In consequence of such friendship between Brahmana and Kshatriya, the subjects b
 If they do not regard each other, destruction would overtake the people.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज मत्तु पुरोहित इब्बरू धर्मनिष्ठरागिद्दुकॊंडु योग-क्षेमगळल्लि श्रद्धावंतरागिद्दरॆ मत्तु समान मनस्करागिद्दरॆ इब्बरू सेरि राष्ट्रवन्नू प्रजॆगळन्नू अभिवृद्धिगॊळिसुत्तारॆ. देवतॆगळन्नू पितृगळन्नू तृप्तिगॊळिसुत्तारॆ. अंतह ब्राह्मण मत्त क्षत्रयरन्नु सम्मानिसिद प्रजॆगळु सुखवन्नु हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभौ प्रजा वर्धयतो देवान् सर्वान् सुतान् पितॄन्।  
@@ -258,6 +278,11 @@ If they do not regard each other, destruction would overtake the people.
 <details><summary>Ganguli</summary>
 
 The Brahmana and the Kshatriya are said to be the progenitors of all men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बरन्नू सम्मानिसदे इद्दरॆ प्रजॆगळु नाशवागुत्तारॆ. ब्राह्मण-क्षत्रियरे सर्वधर्मगळ मूलवॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -287,6 +312,11 @@ In this connection is cited the old story about the discourse between Aila's son
 [^g12_12_73_1_n1]: Children is a euphemism for subjects, suggested by the word pitris to which it is antithetical.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवागिरुव ऐल मत्तु कश्यपर संवादवन्नु उदाहरिसुत्तारॆ. अदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -313,6 +343,11 @@ In this connection is cited the old story about the discourse between Aila's son
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऐलनु हेळिदनु: “ऒंदुवेळॆ ब्राह्मणरु क्षत्रियरन्नु परित्यजिसिदरॆ अथवा ऒंदु वेळॆ क्षत्रियरु ब्राह्मणरन्नु परित्यजिसिदरॆ उळिद वर्णदवरु यार आश्रयवन्नु पडॆदुकॊळ्ळबेकु? ब्राह्मण-क्षत्रिय ई इब्बरल्लि ऎल्लरिगू अश्रयवन्नु कॊडुववरु यारु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -355,6 +390,11 @@ _पुरूरवाने पूछा—_ महर्षे! ब्रा�
 "Kasyapa said, 'Ruin overtakes the kingdom of the Kshatriya when the Brahmana and Kshatriya contend with each other. Robbers infest that kingdom in which confusion prevails, and all good men regard the ruler to be a Mlechcha. Their oxen do not thrive, nor their children. Their pots (of milk) are not churned, and no sacrifices are performed there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कश्यपनु हेळिदनु: “ब्राह्मण-क्षत्रियर मध्यॆ विरोधवुंटाद राष्ट्रवु ऒडॆदुहोगुत्तदॆ. दस्युगळ सेनॆगळु बंदु ऎल्लवन्नू ऎल्ल वर्णदवरन्नू स्वाधीनपडॆदुकॊळ्ळुत्तवॆ ऎंदु संतरु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्धं राष्ट्रं क्षत्रियस्य भवति  
@@ -382,6 +422,11 @@ _कश्यपने कहा—_ राजन्! श्रेष्ठ प�
 <details><summary>Ganguli</summary>
 
 The children do not study the Vedas in kingdoms where Brahmanas abandon Kshatriyas. In their houses wealth does not increase. Their children do not become good and do not study the scriptures and perform sacrifices. Those Kshatriyas that abandon Brahmanas become impure in blood and assume the nature of robbers. The Brahmana and the Kshatriya are connected with each other naturally, and each protects the other.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियरु ब्राह्मणरन्नु त्यजिसिदरॆ अवर पुत्ररु वेदगळन्नु कलितुकॊळ्ळलाररु. मॊसरिन पात्रॆयल्लि कडॆगोलु कडॆयुवुदिल्ल मत्तु यज्ञगळु नडॆयुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -424,6 +469,13 @@ The children do not study the Vedas in kingdoms where Brahmanas abandon Kshatriy
 The Kshatriya is the cause of the Brahmana's growth and the Brahmana is the cause of the Kshatriya's growth. When each helps the other, both attain to great prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरु क्षत्रियरन्नु त्यजिसिदरॆ अवर मक्कळु वेदाध्ययन माडुवुदिल्ल. अवरु दस्युगळंतॆये आगिहोगुत्तारॆ. अवर मनॆयल्लि धनद वृद्धियागुवुदिल्ल. [^bmr_12_074_74_1]
+
+[^bmr_12_074_74_1]: यो ब्राह्मणान् क्षत्रियाः संत्यजति।। ऎंब पाठांतरविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैषामर्थो वर्धते जातु गेहे  
@@ -445,6 +497,11 @@ The Kshatriya is the cause of the Brahmana's growth and the Brahmana is the caus
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नित्यवू ब्राह्मण-क्षत्रियरु सम्मिळितरागिये इरबेकु. हागिद्दागले अवरु परस्पररन्नु रक्षिसलु साध्यवागुत्तदॆ. क्षत्रियन अभिवृद्धिगॆ ब्राह्मणनु कारणनु मत्तु ब्राह्मणन अभिवृद्धिगॆ क्षत्रियनु कारणनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -471,6 +528,11 @@ The Kshatriya is the cause of the Brahmana's growth and the Brahmana is the caus
 <details><summary>Ganguli</summary>
 
 If their friendship, existing from days of old, breaks, a confusion sets over everything.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई ऎरडु वर्णदवरू यावागलू ऒब्बरु मत्तॊब्बरु आश्रयभूतरागिद्दरॆ आग ब्रह्म-क्षत्ररिब्बरू सुप्रतिष्ठरागिरुत्तारॆ. प्राचीनकालदिंद बंदिरुव ब्रह्म-क्षत्रर मैत्रियु ऒडॆदुहोदरॆ इब्बरू विनाशहॊंदुवुदु मात्रवल्ल प्रपंचवे मोहवशवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -507,6 +569,11 @@ If their friendship, existing from days of old, breaks, a confusion sets over ev
 No person desirous of crossing the ocean of life succeeds in his task even as a small boat floating on the bosom of the sea. The four orders of men become confounded and destruction overtakes all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महासागरद मध्यॆ हडगु मुरिदुहोदाग पारागुववनिगॆ बेरॆ दोणियु दॊरॆयदंतॆ नाल्कु वर्णदवरू सम्मूढरागि प्रजॆगळ नाशवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नात्र पारं लभते पारगामी  
@@ -540,6 +607,11 @@ No person desirous of crossing the ocean of life succeeds in his task even as a 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मवृक्षवन्नु रक्षिसिदरॆ जेनु मत्तु चिन्नगळ मळॆयागुत्तदॆ. अदन्नु रक्षिसदे इद्दरॆ सततवू कण्णीरु मत्तु पापगळ मळॆयागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मवृक्षो रक्ष्यमाणो मधु हेम च वर्षति।  
@@ -570,6 +642,11 @@ No person desirous of crossing the ocean of life succeeds in his task even as a 
 <details><summary>Ganguli</summary>
 
 If the Brahmana. who is like a tree is protected, gold and honey are showered.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण ब्रह्मचारियु दस्युगळिंद तडॆयल्पट्टु ब्राह्मणरु ब्रह्मनन्नु मॊरॆहॊगबेकाद सन्निवेशवु बंदाग अल्लि देवनु मळॆसुरिसुत्तानादरॆ अदु आश्चर्यवे सरि. अल्लि सहिसलसाध्य दुर्भिक्षवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -612,6 +689,11 @@ If the Brahmana. who is like a tree is protected, gold and honey are showered.
 If, on the other hand, he is not protected, it then tears and sins are showered, When Brahmanas fall away from the Vedas and (in the absence of a Kshatriya ruler) seek protection from the scriptures, then Indra does not pour rain seasonably and diverse kinds of calamities ceaselessly afflict the kingdom. When a sinful wretch having slain a woman or a Brahmana does not incur obloquy in assemblies of fellowmen and has not to stand in fear of the king, then danger threatens the Kshatriya ruler.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयन्नु मत्तु ब्राह्मणनन्नु कॊंद पापियु सभॆगळल्लि प्रशंसिसल्पडुव मत्तु राजन बळियल्लिये इद्दरू अंथवनिगॆ भयविल्लदरुव कालवु बंदाग क्षत्रियनिगॆ महा आपत्तु कादिरुवुदॆंदु हेळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रियं हत्वा ब्राह्मणं वापि पापः  
@@ -652,6 +734,11 @@ If, on the other hand, he is not protected, it then tears and sins are showered,
 In consequence of the sins perpetrated by sinful men, the god Rudra appears in the kingdom. Indeed, the sinful by their sins bring upon them that god of vengeance. He then destroys all, the honest and the wicked alike (without making any distinction).'
 
 "Aila said, 'Whence does Rudra spring? What also is his form? Creatures are seen to be destroyed by creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पापिगळिंद पापकार्यगळु अव्याहतवागि नडॆयुत्तिरुवाग अवरिंदले रुद्रदेवनु हुट्टुत्तानॆ. पापिगळु तम्म पापगळिंदले रुद्रनन्नु हुट्टिसुत्तारॆ. आग साधु-असाधु ऎल्लवू नाशवागुत्तवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -703,6 +790,11 @@ Tell me all this, O Kasyapa! Whence does the god Rudra spring?'
 "Kasyapa said, 'By avoiding all connection with the sinful, one becomes pure and stainless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऐलनु हेळिदनु: “कश्यप! रुद्रनु ऎल्लिंद बरुत्तानॆ? अवनु ऎंथवनु? अल्लि सत्त्वगळन्नु सत्त्वगळे वधिसुवुदु कंडुबरुत्तदॆ. ई रुद्रदेवनु ऎल्लिंद हुट्टिदनु? ई नन्न प्रश्नॆगळिगॆ उत्तरिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुतो रुद्रः कीदृशो वापि रुद्रः  
@@ -742,6 +834,11 @@ _पुरूरवाने पूछा—_ कश्यपजी! ये र�
 <details><summary>Ganguli</summary>
 
 In consequence, however, of their being mixed with the sinful, the sinless are overtaken by chastisement. Wood that is wet, if mixed with wood that is dry, is consumed by fire in consequence of such co-existence. The sinless, therefore, should never mingle with the sinful.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कश्यपनु हेळिदनु: “मानवर हृदयदल्लिरुव आत्मने रुद्रनु. तन्न देहवन्नु ताने मत्तु परदेहगळन्नू ताने कॊल्लुत्तानॆ. रुद्रनु चंडमारुत मत्तु उत्पातगळिगॆ समनॆंदु हेळुत्तारॆ. अवनिगॆ मेघगळ रूपविदॆयॆंदू हेळुत्तारॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -785,6 +882,11 @@ _कश्यपने कहा—_ राजन्! ये रुद्रद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऐलनु हेळिदनु: “गाळियु यारन्नू सुत्तगट्टुवुदिल्ल. मेघदेवतॆगळु मळॆसुरिसुवुदिल्ल. हागॆये काम-द्वेषगळु मानवनन्नु बंधिसुत्तवॆ मत्तु बिडुगडॆमाडिसुत्तवॆ कूड ऎंदायितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वै वातः परिवृणोति कश्चि-  
@@ -824,6 +926,11 @@ _पुरूरवाने कहा—_ कोई भी हवा किस�
 "Aila said, 'The earth holds the honest and the wicked.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कश्यपनु हेळिदनु: “ऒंदे मनॆयल्लि हुट्टिद अग्नियु उरिदु बेगने इडी ग्रामवन्ने हेगॆ सुट्टुबिडबल्लदो हागॆ ई देवनु विमोहगॊळिसि ऎल्लवन्नू पाप-पुण्यगळिंद स्पर्शिसुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैकगेहे जातवेदाः प्रदीप्तः  
@@ -861,6 +968,11 @@ _कश्यपने कहा—_ जैसे एक घरमें लग�
 <details><summary>Ganguli</summary>
 
 The sun warms the honest and the wicked.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऐलनु हेळिदनु: “पापिगळे विशेषवागि पापगळन्ने माडिद्दरू पुण्यमाडिदवनन्नू दंडवु स्पर्शिसुत्तदॆ ऎंदायितु. हागिद्दरॆ याव कारणक्कागि सुकृत ऎन्नुवुदन्नु माडबेकु अथवा याव कारणक्कागि दुष्कृत ऎन्नुवुदन्नु माडबारदु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -904,6 +1016,11 @@ _पुरूरवाने पूछा—_ यदि पापियोंद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कश्यपनु हेळिदनु: “कट्टिगॆयु हसियागिद्दरू अदक्कॆ ऒणगिद कट्टिगॆय मिश्रभावविरुवुदरिंद सुट्टु होगुत्तदॆ. हागॆये दंडवु पापिगळ संसर्गवन्नु बिडदे इरुवुदरिंद पापरहित धर्मात्मरन्नू अवर मिश्रभावदिंदागि स्पर्शिसुत्तदॆ. आदुदरिंद संतरु पापिगळॊडनॆ सेरिकॊळ्ळबारदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंत्यागात् पापकृतामपापां-  
@@ -943,6 +1060,11 @@ _कश्यपने कहा—_ पापाचारियोंके स
 The wind blows equally for them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऐलनु हेळिदनु: “ई भूमियु साधु-असाधु इब्बरन्नू हॊत्तॊकॊंडिदॆ. सूर्यनु साधु-असाधु इब्बरन्नू ऒंदे तॆरनागि सुडुत्तानॆ. वायुवु साधु-असाधु इब्बरिगू ऒंदे तॆरनागि बीसुत्तानॆ. हागॆये नीरू कूड साधु-असाधु इब्बरन्नू तोयिसुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साध्वसाधून् धारयतीह भूमिः  
@@ -980,6 +1102,11 @@ _पुरूरवा बोले—_ इस जगत्‌में पृ�
 <details><summary>Ganguli</summary>
 
 Water cleanses them equally.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कश्यपनु हेळिदनु: “राजपुत्र! हीगॆ नडॆयुवुदु ई लोकदल्लि मात्र. परलोकदल्लि हीगॆ नडॆयुवुदिल्ल. पुण्य मत्तु पापगळन्नु माडिदवरु ई लोकदल्लि समान फलगळन्नु अनुभविसिदरू अवरिब्बरू मृत्युविन नंतर परलोकक्क होदनंतर अल्लि अवर नडुवॆ अपार अंतरविरुत्तदॆ. परलोकदल्लि अवर फलगळु ऒंदे तॆरनागि इरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1023,6 +1150,11 @@ _कश्यपने कहा—_ राजकुमार! इस लोक�
 "Kasyapa said, 'Such, indeed, is the course of this world, O prince! It is not so, however, hereafter. In the other world, there is great difference of condition between the person that acts righteously and him that acts sinfully.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुण्यमाडिदवन लोकवु मधुरतम सुखगळिंद तुंबिरुत्तदॆ. अल्लि ब्रह्मानंदरूपद तुप्पद दीपवु बॆळगुत्तिरुत्तदॆ. सुवर्णप्रभॆगॆ समान ब्रह्मज्ञानद प्रभॆयु आ दीपदिंद हॊरसूसुत्तिरुत्तदॆ. आ लोकवु अमृतक्कॆ केंद्रवागिरुत्तदॆ. ब्रह्मनिष्ठ ब्रह्मचारियु आ लोकदल्लि आनंदिसुत्तानॆ. अल्लि मृत्युवागली, मुप्पागली, दुःखवागली इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्यस्य लोको मधुमान् घृतार्चि-  
@@ -1055,6 +1187,11 @@ _कश्यपने कहा—_ राजकुमार! इस लोक�
 <details><summary>Ganguli</summary>
 
 The regions that meritorious men acquire are full of honey and possessed of the splendour of gold or of a fire upon which clarified butter has been poured.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पापिय लोकवु नरक. यावागलू अंधकारवु कविदिरुत्तदॆ. नित्य दुःखविरुत्तदॆ. शोकदिंदले तुंबिहोगिरुत्तदॆ. अल्लि पापकर्मियु अनेक वर्षगळ पर्यंत आ नरकदल्लि बिद्दु निंतल्लि निल्लदे तन्न आत्मनन्नु दुःखक्कीडुमाडिकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1092,6 +1229,11 @@ The regions that meritorious men acquire are full of honey and possessed of the 
 Those regions also are likened to the navel of ambrosia. The meritorious person enjoys great felicity there. Death, decrepitude, and sorrow, are not there. The region for the sinful is hell. Darkness and ceaseless pain are there, and it is full of sorrow. Sinking in infamy, the man of sinful deeds wrung with remorse there for many years. In consequence of a disunion between Brahmanas and Kshatriyas, unbearable griefs afflict the people. Knowing this, a king should appoint a (Brahmana) priest possessed of experience and wide knowledge. A king should first install the priest in his office, and then cause his own coronation. This has been laid down in the ordinance. The ordinances declare that the Brahmana is the foremost of all creatures. Men acquainted with the Vedas say that the Brahmana was created first. In consequence of the precedence of his birth, all things that are good in this world are vested in him. The rightful owner of all the best things that have flowed from the Creator, the Brahmana is also, for such precedence, worthy of the respect and the worship of all creatures. A king, however powerful, should, according to the dictates of the scriptures, bestow upon the Brahmana whatever is best and distinguished above others. The Brahmana contributes to the aggrandisement of the Kshatriya, and the Kshatriya to the aggrandisement of the Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण-क्षत्रियरल्लि परस्पर भेदवुंटागुवुदरिंद प्रजॆगळु दुःस्सह दुःखक्कॆ ईडागुत्तारॆ. इवॆल्लवन्नू अर्थमाडिकॊंडु राजनादवनु सर्वकालक्कू बहुश्रुत ब्राह्मणनन्नु पुरोहितनन्नागि माडिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मिथोभेदाद् ब्राह्मणक्षत्रियाणां  
@@ -1124,6 +1266,11 @@ Those regions also are likened to the navel of ambrosia. The meritorious person 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु मॊदलु पुरोहितनन्नु माडिकॊळ्ळबेकु. बळिक अवनिंद तानु पट्टाभिषिक्तनागबेकु. धर्मद विधिये हीगिदॆ. धर्मानुसारवागि ब्राह्मणने ऎल्लरिगिंत हिरियवनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1161,6 +1308,11 @@ Those regions also are likened to the navel of ambrosia. The meritorious person 
 Brahmanas should, therefore, be especially and always worshipped by kings.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणर सृष्टियु मॊदलायितॆंदु धर्मविदुगळु तिळिदुकॊंडिद्दारॆ. ज्येष्ठनादुदरिंद मत्तु ब्रह्मन मुखदिंद हुट्टिदुदरिंद ब्राह्मणनिगॆ ऎल्लवुगळ मेलू मॊदल अधिकारविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वं हि ब्रह्मणः सृष्टिरिति ब्रह्मविदो विदुः।  
@@ -1187,6 +1339,11 @@ Brahmanas should, therefore, be especially and always worshipped by kings.'"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद ब्राह्मणरु ऎल्लरिगिंत मॊदलु ऊटमाडबहुदॆंदू पूज्यरॆंदू सन्मान्यरॆंदू तिळियुत्तारॆ. धर्मतः ऎल्ल श्रेष्ठ वरिष्ठ वस्तुगळन्नु ब्राह्मणनिगे ऒप्पिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1216,6 +1373,11 @@ Brahmanas should, therefore, be especially and always worshipped by kings.'"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु बलशालियागिद्दरू इदन्नु मात्र अवश्य माडले बेकु. ब्रह्मवु क्षत्रवन्नु वर्धिसुत्तदॆ. क्षात्रत्वदिंद ब्रह्मवु वृद्धियागुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्म वर्धयति क्षत्रं क्षत्रतो ब्रह्म वर्धते।  
@@ -1226,6 +1388,11 @@ Brahmanas should, therefore, be especially and always worshipped by kings.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मण क्षत्रियको बढ़ाता है और क्षत्रियसे ब्राह्मणकी उन्नति होती है। अतः राजाको विशेषरूपसे सदा ही ब्राह्मणोंकी पूजा करनी चाहिये; क्योंकि राजपुरोहित राजाका तथा अन्य सब लोगोंका भी स्वामी है॥३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांति पर्वद राजधर्म पर्वदल्लि ऐलकश्यपसंवाद ऎन्नुव ऎप्पत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "015 वेदव्यासजीकी आज्ञासे अ
 
 वेदव्यासजीकी आज्ञासे अर्जुनके द्वारा अपने अस्त्रका उपसंहार तथा अश्वत्थामाका अपनी मणि देकर पाण्डवोंके गर्भोंपर दिव्यास्त्र छोड़ना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+महर्षिगळीर्वरन्नु कंड अर्जुननु कूडले तानु प्रयोगिसिद ब्रह्मास्त्रवन्नु हिंतॆगॆदुकॊंडिदुदु (1-10). अश्वत्थाम-व्यासर संवाद (11-32). अश्वत्थामनु अस्त्रवन्नु पांडवर गर्भद मेलॆ अभिमंत्रिसिदुदु (33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +38,11 @@ title_full = "015 वेदव्यासजीकी आज्ञासे अ
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "At the very sight, O tiger among men, of those two rishis possessed of splendour like that of fire, Dhananjaya quickly resolved to withdraw his celestial shaft.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अग्निसमतेजस्सिन अवरीर्वरन्नु नोडिदॊडनॆये त्वरॆमाडि नरशार्दूल धनंजयनु तन्न दिव्य शरवन्नु उपसंहारगॊळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -75,6 +85,13 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 Joining his hands, he addressed those rishis, saying, ‘I used this weapon, saying, "Let it neutralise the (enemy's) weapon!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातनाडुववरल्लि श्रेष्ठनाद अवनु कैमुगिदु आ ऋषिगळिगॆ हेळिदनु: “अस्त्रदिंद अस्त्रवु प्रशमनगॊळ्ळलि ऎंदे नानु इदन्नु प्रयोगिसिद्दॆ.
+
+ई परमास्त्रवन्नु हिंदॆ तॆगॆदुकॊंडिद्दे आदरॆ पापकर्मि द्रौणियु अस्त्रद तेजस्सिनिंद नम्मॆल्लरन्नू अशेषवागि भस्ममाडिबिडुत्तानॆ ऎन्नुवुदु निश्चय!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवाच भरतश्रेष्ठ तावृषी प्राञ्जलिस्तदा।  
@@ -100,6 +117,11 @@ Joining his hands, he addressed those rishis, saying, ‘I used this weapon, say
 <details><summary>Ganguli</summary>
 
 If I withdraw this high weapon, Drona's son of sinful deeds will then, without doubt, consume us all with the energy of his weapon. Ye two are like gods!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई संदर्भदलि नम्म मत्तु लोकगळ सर्वथा हितवन्नु गमनदल्लिट्टुकॊंडु देवसंकाशराद नीविब्बरू इदन्नु बगॆहरिसबेकागिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -129,6 +151,13 @@ If I withdraw this high weapon, Drona's son of sinful deeds will then, without d
 It behoveth you to devise some means by which our welfare as also that of the three worlds may be secured!'
 
 Having said these words Dhananjaya withdrew his weapon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि धनंजयनु युद्धदल्लि देवतॆगळिगू हिंदॆ तॆगॆदुकॊळ्ळलु कष्टकरवाद आ अस्त्रवन्नु पुनः हिंदॆ तॆगॆदुकॊंडनु.
+
+रणदल्लि प्रयोगिसिद आ परमास्त्रवन्नु हिंदॆ तॆगॆदुकॊळ्ळलु पांडव अर्जुननल्लदे साक्षात् शतक्रतुविगू साध्यवागुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -161,6 +190,11 @@ Having said these words Dhananjaya withdrew his weapon.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मतेजस्सिनिंद हुट्टिद्द अदन्नु अकृतात्मनु प्रयोगिसिदरॆ ब्रह्मचर्यव्रतदल्लिद्दवन हॊरतागि बेरॆयारिगू अदन्नु हिंदॆ तॆगॆदुकॊळ्ळलु साध्यवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मतेजोद्भवं तद्धि विसृष्टमकृतात्मना ।  
@@ -180,6 +214,11 @@ Having said these words Dhananjaya withdrew his weapon.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मचर्यव्रतनिष्ठनागिरदवनु अदन्नु प्रयोगिसि पुनः हिंदॆतॆगॆदुकॊळ्ळलु प्रयत्निसिदरॆ अनुयायिगळॊंदिगॆ अवन शिरवन्नु अदु कत्तरिसिबिडुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +250,11 @@ Having said these words Dhananjaya withdrew his weapon.
 The withdrawal of that weapon by the gods themselves in battle is exceedingly difficult.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु ब्रह्मचारियागिद्दनु. व्रतनिरतनागिद्दनु. महाकष्टगळन्नु पडॆदिद्दागलू परम व्यसनगळु बंदिद्दादरू आ अस्त्रवन्नु इदूवरॆगॆ प्रयोगिसदे इद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मचारी व्रती चापि दुरवापमवाप्य तत्।  
@@ -236,6 +280,11 @@ The withdrawal of that weapon by the gods themselves in battle is exceedingly di
 Not excepting the great Indra himself, there was nobody save the son of Pandu, who was capable of withdrawing that high weapon after it had once been let off. That weapon was born of Brahma energy. No person of uncleansed soul can bring it back after it is once let off. Only one that leads the life of a brahmacari can do it. If one who has not practised the vow of brahmacarya seeks to bring it back after having shot it, it strikes off his own head and destroys him with all his equipments. Arjuna was a brahmacari and an observer of vows. Having obtained that almost unobtainable weapon, he had never used it even when plunged into situations of the greatest danger. Observant of the vow of truth, possessed of great heroism, leading the life of a brahmacari, the son of Pandu was submissive and obedient to all his superiors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंतह सत्यव्रतधर शूर ब्रह्मचारि मत्तु गुरुवन्नु अनुसरिसुत्तिद्द पांडव अर्जुननु आ अस्त्रवन्नु पुनः हिंदॆतॆगॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यव्रतधरः शूरो ब्रह्मचारी च पाण्डवः।  
@@ -255,6 +304,11 @@ Not excepting the great Indra himself, there was nobody save the son of Pandu, w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौणिगादरो तन्न ऎदुरु निंतिद्द आ इब्बरु ऋषिगळन्नु नोडि युद्धदल्लि प्रयोगिसिद्द आ घोर अस्त्रवन्नु पुनः हिंदॆ तॆगॆदुकॊळ्ळलु शक्यनागलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -283,6 +337,11 @@ It was for this that he succeeded in withdrawing his weapon.
 Drona's son, beholding those two rishis standing before him, could not by his energy withdraw his own terrible weapon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! संयुगदल्लि आ परमास्त्रवन्नु प्रतिसंहारमाडलु अशक्तनाद द्रौणियु दीनमनस्कनागि द्वैपायननिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशक्तः प्रतिसंहारे परमास्त्रस्य संयुगे।  
@@ -308,6 +367,11 @@ Drona's son, beholding those two rishis standing before him, could not by his en
 Unable to withdraw the high weapon in battle, Drona's son, O king, with a cheerless heart, said unto the island-born rishi these words, ‘Threatened by a great danger, and desirous of protecting my life, I let off this weapon, through fear of Bhimasena, O sage! This Bhimasena of false behaviour, acted sinfully, O holy one, while slaying the son of Dhritarashtra in battle!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“मुने! भीमसेननन भयद उत्तम व्यसनदिंद आर्तनागि प्राणत्राणवन्नुळिसिकॊळ्ळुवुदक्कागि ई अस्त्रवन्नु नानु प्रयोगिसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तमव्यसनार्तेन प्राणत्राणमभीप्सुना ।  
@@ -327,6 +391,11 @@ Unable to withdraw the high weapon in battle, Drona's son, O king, with a cheerl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन्! भीमसेननु संयुगदल्लि अधर्मदिंद मत्तु मिथ्याचार मोसदिंद धार्तराष्ट्रनन्नु संहरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +428,11 @@ Unable to withdraw the high weapon in battle, Drona's son, O king, with a cheerl
 It is for this, O regenerate one, that of uncleansed soul as I am I let off this weapon. I dare not, however, withdraw it now. Having inspired this irresistible and celestial weapon with the energy of fire, I let it off for the destruction of the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! आदुदरिंद अकृतात्मनाद नानु ई अस्त्रवन्नु प्रकटिसिदॆनु. आदरॆ ईग ई अस्त्रवन्नु उपसंहार माडलु नानु शक्यनिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतः सृष्टमिदं ब्रह्मन् मयास्त्रमकृतात्मना।  
@@ -384,6 +458,11 @@ It is for this, O regenerate one, that of uncleansed soul as I am I let off this
 Contrived for the destruction of the Pandavas, that weapon, therefore, will take away the lives of all the sons of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुने! पांडवरिल्लदंतागलि ऎंदु हेळि अग्नितेजस्सन्नु अनुमंत्रिसि ई दुरासद दिव्य अस्त्रवन्नु नानु प्रकटिसिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विसृष्टं हि मया दिव्यमेतदस्त्रं दुरासदम्।  
@@ -403,6 +482,11 @@ Contrived for the destruction of the Pandavas, that weapon, therefore, will take
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवेयर अंत्यवागलॆंदु अभिमंत्रिसिद्द इदु इंदु पांडुसुतरॆल्लरन्नू जीवहीनरन्नागि माडुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -432,6 +516,11 @@ Contrived for the destruction of the Pandavas, that weapon, therefore, will take
 <details><summary>Ganguli</summary>
 
 O regenerate one, I have, in wrath, done this sinful deed. I invoked this weapon in battle for the destruction of the Pandavas.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! रोषाविष्ट चेतनदिंद रणदल्लि पार्थरन्नु वधॆमाडलु निश्चयिसि ई अस्त्रवन्नु सृष्टिसिद नानु पापवन्नॆसगिद्देनॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -464,6 +553,11 @@ O regenerate one, I have, in wrath, done this sinful deed. I invoked this weapon
 Vyasa said, "Pritha's son Dhananjaya, O child, was acquainted with the weapon called brahmashira. Neither from wrath, nor for thy destruction in battle, did he shoot this weapon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “मगू! पार्थ धनंजयनू कूड ब्रह्मशिर अस्त्रवन्नु तिळिदिद्दानॆ. आदरॆ रोषदिंद युद्धदल्लि निन्न वधॆगॆंदु इदन्नु अवनु प्रयोगिसलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्रं ब्रह्मशिरस्तात विद्वान् पार्थो धनंजयः।  
@@ -487,6 +581,11 @@ _व्यासजीने कहा—_ तात! कुन्तीपु�
 <details><summary>Ganguli</summary>
 
 Arjuna, on the other hand, used it for baffling thy weapon. He has again withdrawn it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि निन्न अस्त्रवन्नु अस्त्रदिंद प्रतिशमनगॊळिसुव सलुवागि अर्जुननु इदन्नु प्रयोगिसि पुनः प्रतिसंहारगॊळिसिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -514,6 +613,11 @@ Arjuna, on the other hand, used it for baffling thy weapon. He has again withdra
 Having obtained even the brahmastra through thy sire's instructions, the mighty-armed Dhananjaya did not fall off from a kshatriya's duties. Arjuna is possessed of such patience, and such honesty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न तंदॆय उपदेशदिंद ब्रह्मास्त्रवन्नु पडॆदुकॊंडिद्दरू महाबाहु धनंजयनु क्षत्रधर्मदिंद विचलितनागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मास्त्रमप्यवाप्यैतदुपदेशात् पितुस्तव ।  
@@ -537,6 +641,11 @@ Having obtained even the brahmastra through thy sire's instructions, the mighty-
 <details><summary>Ganguli</summary>
 
 He is, besides, conversant with every weapon, Why dost thou seek to compass the destruction of such a person with all his brothers? That region where the weapon called brahmashira is baffled by another high weapon suffers a drought for twelve years, for the clouds do not pour a drop of water there for this period. For this reason, the mighty-armed son of Pandu, although he had the power, would not, from desire of doing good to living creatures, baffle thy weapon with his. The Pandavas should be protected; thy own self should be protected; the kingdom also should be protected. Therefore, O thou of mighty arms, withdraw this celestial weapon of thine. Dispel this wrath from thy heart and let the Pandavas be safe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंतह धृतिमतनाद, साधुवाद, सर्वास्त्रविदुवाद, सत्पुरुषनाद अर्जुननन्नु भ्रातृ-बंधुगळॊंदिगॆ वधिसलु नीनु एकॆ बयसुत्तिरुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -564,6 +673,11 @@ He is, besides, conversant with every weapon, Why dost thou seek to compass the 
 The royal sage Yudhishthira never desires to win victory by perpetrating any sinful act. Give unto these that gem which is on thy head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावदेशदल्लि ब्रह्मशिरवु इन्नॊंदु परमास्त्रदिंद नाशगॊळ्ळुत्तदॆयो आ राष्ट्रदल्लि हन्नॆरडु वर्षगळ पर्यंत मळॆयु सुरियुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्रं ब्रह्मशिरो यत्र परमास्त्रेण वध्यते।  
@@ -587,6 +701,11 @@ The royal sage Yudhishthira never desires to win victory by perpetrating any sin
 <details><summary>Ganguli</summary>
 
 Taking that, the Pandavas will in return grant thee thy life!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदे कारणदिंद महाबाहु पांडवनु शक्तिवंतनागिद्दरू प्रजाहितवन्नु बयसि निन्न ई अस्त्रवन्नु विनाशगॊळिसलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -615,6 +734,11 @@ Taking that, the Pandavas will in return grant thee thy life!"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाभुज! पांडवरन्नु, राष्ट्रवन्नु मत्तु निन्नन्नु कूड सदा संरक्षिसलोसुग ई दिव्यास्त्रवन्नु उपसंहरिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवास्त्वं च राष्ट्रं च सदा संरक्ष्यमेव हि।  
@@ -640,6 +764,11 @@ Taking that, the Pandavas will in return grant thee thy life!"
 Drona's son said, "This my gem is more valuable than all the wealth that has ever been earned by the Pandavas and the Kauravas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न रोषवु तणियलि. पार्थरु निरामयरागलि. राजर्षि पांडवनु अधर्मदिंद यारन्नू जयिसलु इच्छिसुववनल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरोषस्तव चैवास्तु पार्थाः सन्तु निरामयाः।  
@@ -659,6 +788,11 @@ Drona's son said, "This my gem is more valuable than all the wealth that has eve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न शिरस्सिनल्लि इरुव मणियन्नु इवरिगॆ कॊट्टुबिडु. इदन्नु तॆगॆदुकॊंडु प्रतियागि पांडवरु निन्न प्राणवन्नु नीडुत्तारॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -690,6 +824,11 @@ Drona's son said, "This my gem is more valuable than all the wealth that has eve
 If this gem is worn, the wearer ceases to have any fear from weapons or disease or hunger!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौणियु हेळिदनु: “इदूवरॆगॆ पांडवरु संग्रहिसिट्टिकॊंडिरुव रत्नगळिगिंत मत्तु कौरव्यन संपत्तिगिंत नन्न ई मणियु हॆच्चिन मौल्यद्दागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवैर्यानि रत्नानि यच्चान्यत् कौरवैर्धनम्।  
@@ -713,6 +852,11 @@ _अश्वत्थामा बोला—_ पाण्डवोंने 
 <details><summary>Ganguli</summary>
 
 He ceases to have any fear of gods and danavas and nagas!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई मणियन्नु धरिसिदवनिगॆ शस्त्र-व्याधि-हसिवॆ मत्तु आश्रयगळ भयविरुवुदिल्ल. देवतॆगळ, दानवर, नागगळ अथवा यार भयवू इरुवुदिल्ल. राक्षसर भयविरुवुदिल्ल मत्तु तस्करभयविरुवुदिल्ल. इंतह वीर्यवुळ्ळ मणियन्नु नानु ऎंदू बिट्टुकॊडुवुदिल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -765,6 +909,11 @@ His apprehensions from rakshasas as also from robbers will cease. Even these are
 <details><summary>Ganguli</summary>
 
 Here is myself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगिद्दरू भगवाननाद नीनु हेळिद कार्यवन्नु माडबेकागिदॆ. नानु मत्तु नन्न मणियु इल्लिवॆ. आदरॆ ई जॊंडुहुल्लु मात्र पांडवेयर गर्भगळ मेलॆ बीळुत्तदॆ. इदन्नु अमोघगॊळिसलु ननगॆ साध्यविल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -826,6 +975,11 @@ Vyasa said, "Do then this.
 Do not, however, entertain any other purpose, O sinless one! Throwing this weapon into the wombs of the Pandava women, stop thyself."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “हागॆये माडु! ऎंदू निन्न बुद्धियन्नु बेरॆ कार्यगळल्लि तॊडगिसबेड. पांडवेयर गर्भगळल्लि इदन्नु विसर्जिसि शांतनागु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं कुरु न चान्या तु बुद्धिः कार्या त्वयानघ।  
@@ -856,6 +1010,11 @@ _व्यासजीने कहा—_ अनघ! अच्छा, ऐसा
 Vaishampayana continued, "The son of Drona, having heard these words of the island-born, threw that uplifted weapon into the wombs of the Pandava women."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “द्वैपायनन मातन्नु केळि तुंबा आतुरदल्लिद्द अश्वत्थामनु आ परमास्त्रवन्नु पांडवर गर्भगळ मेलॆ प्रयोगिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः परममस्त्रं तु द्रौणिरुद्यतमाहवे।  
@@ -865,6 +1024,11 @@ Vaishampayana continued, "The son of Drona, having heard these words of the isla
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ राजन्! व्यासजीका यह वचन सुनकर द्रोणकुमारने युद्धमें उठे हुए उस दिव्यास्त्रको पाण्डवोंके गर्भोंपर ही छोड़ दिया॥३५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि सौप्तिकपर्वदल्लि ऐषीकपर्वदल्लि ब्रह्मशिरोऽस्त्रस्य पांडवेयगर्भप्रवेशन ऎन्नुव हदिनैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -20,6 +20,11 @@ title_full = "016 शाल्वकी विशाल सेनाके आ�
 
 शाल्वकी विशाल सेनाके आक्रमणका यादवसेनाद्वारा प्रतिरोध, साम्बद्वारा क्षेमवृद्धिकी पराजय, वेगवान्‌का वध तथा चारुदेष्णद्वारा विविन्ध्य दैत्यका वध एवं प्रद्युम्नद्वारा सेनाको आश्वासन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सांबनु शाल्वसेनॆय वेगवतनॊडनॆ होराडिद्दुदु (1-21). चारुदेष्ण मत्तु असुर विविंध्यर युद्ध (22-26). शाल्वनॊंदिगॆ प्रद्युम्नन युद्धारंभ (27-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "016 शाल्वकी विशाल सेनाके आ�
 <details><summary>Ganguli</summary>
 
 "Vasudeva continued, 'O king of kings, Salwa, the lord of Saubha, came towards our city with an immense force consisting of infantry, cavalry and elephants!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “राजेंद्र! आदरॆ सौभपति शाल्वनु सैनिकरु मत्तु आनॆगळिंद तुंबिद सेनॆयॊंदिगॆ नगरवन्नु आक्रमणिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 And the army headed by king Salwa, consisting of four kings of forces, occupied a level ground commanding a copious water-supply. And forsaking cemeteries and temples dedicated to the gods, and sacred trees, and grounds covered by ant-hills, that host occupied every other place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शाल्वराजनिंद पालित आ चतुरंगबलवु नीरिन सौलभ्यवु चॆन्नागिरुव समप्रदेशदल्लि तंगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समे निविष्टा सा सेना प्रभूतसलिलाशये।  
@@ -100,6 +115,11 @@ And the army headed by king Salwa, consisting of four kings of forces, occupied 
 And the roads (leading to the city) were blocked up by the divisions of the army, and the secret entrances also were all blocked up by the enemy's camp.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्मशानगळन्नू, देवालयगळन्नू हुत्तगळन्नू बिट्टु उळिद ऎल्ल कडॆ अवन सेनॆयु बीळुबिट्टित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्जयित्वा श्मशानानि देवताऽऽयतनानि च।  
@@ -119,6 +139,11 @@ And the roads (leading to the city) were blocked up by the divisions of the army
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! शाल्वन सेनाशिबिरगळु अनेक भागगळागि विभजनॆगॊंडु आरु मार्गगळल्लियू, ऒंभत्तु इळिजारुगळल्लियू हरडिकॊंडित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +185,11 @@ And the roads (leading to the city) were blocked up by the divisions of the army
 And, O Kauravya, like unto the lord of birds (Garuda), the ruler of Saubha rushed towards Dwaraka, bringing with him, O bull among men, his host equipped with all kinds of arms, skilled in all weapons, consisting of a dense display of cars and elephants and cavalry abounding in banners, and well-paid and well-fed foot-soldiers possessed of great strength and bearing every mark of heroism and furnished with wonderful chariots and bows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! नरर्षभ! सर्वायुधगळिंद कूडिद, सर्वशस्त्रविशारदरन्नू, रथ, आनॆ, कुदुरॆगळिंद कूडिद, पदाति-ध्वजसंकुलगळन्नु, वीरलक्षणगळिंद लक्षित तुष्टपुष्ट जनरन्नू, विचित्रध्वजसन्नाहगळन्नू, विचित्रवागि रचितगॊंड रथगळन्नू, द्वारगळल्लि निल्लिसि, पतगेंद्रनंतॆ वेगदिंद मुत्तिगॆहाकिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वायुधसमोपेतं सर्वशस्त्रविशारदम् ।  
@@ -196,6 +226,11 @@ And, O Kauravya, like unto the lord of birds (Garuda), the ruler of Saubha rushe
 And beholding the army of Salwa, the youthful princess of the Vrishni race resolved to encounter it sallying out of the city.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शाल्वपतिय सेनॆय आक्रमणवन्नु नोडिद वृष्णिनंदन कुमाररु युद्धक्कॆ सज्जरागि हॊरटरु. कौरव! शाल्वराजनन्नु ऎदुरिसि होराडलु चारुदेष्ण, सांब, मत्तु महारथि प्रद्युम्नरु हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदापतन्तं संदृश्य बलं शाल्वपतेस्तदा।  
@@ -226,6 +261,11 @@ And beholding the army of Salwa, the youthful princess of the Vrishni race resol
 <details><summary>Ganguli</summary>
 
 And, O king, Charudeshna, Samva, and the mighty warrior Pradyumna, O descendant of the Kuru race, sailed out, ascending on their chariots, and clad in mail, and decked with ornaments, with colours flying, resolved to encounter the mighty and countless host of Salwa!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर विचित्र आभरण-ध्वजगळिंद अलंकृत रथगळल्लि सर्वरू शाल्वराजन बहुसंख्यॆयल्लिद्द योधपुंगवरॊंदिगॆ युद्ध निरतरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -260,6 +300,11 @@ And, O king, Charudeshna, Samva, and the mighty warrior Pradyumna, O descendant 
 And Samva taking up his bows eagerly attacked on the field of battle Kshemavriddhi, the commander of Salwa's forces and his chief counsellor also!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनुस्सन्नु हिडिदु संतोषदिंद सांबनु शाल्वन सचिव, चमूपति, क्षेमवृद्धियॊंदिगॆ रणदल्लि होराडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहीत्वा कार्मुकं साम्बः शाल्वस्य सचिवं रणे।  
@@ -287,6 +332,13 @@ And Samva taking up his bows eagerly attacked on the field of battle Kshemavridd
 And, O thou foremost of Bharatas, the son of Jambavati then began to shower arrows in a continuous stream even as Indra showereth down rain! And, O mighty king, then Kshemavriddhi, the commander of Salwa's forces, bore that shower of arrows, immovable as the Himavat!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! जांबवतिय मगनु सहस्राक्षनु मळॆयन्नु सुरिसुवंतॆ अवन मेलॆ बाणगळ मळॆयन्ने सुरिसिदनु.
+
+महाराज! आ चमूपति क्षेमवृद्धियादरू अवन बाणगळ मळॆय तुमुलवन्नु सहिसिकॊंडु हिमवत्पर्वतदंतॆ निश्चलवागि निंतनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य बाणमयं वर्षं जाम्बवत्याः सुतो महत्।  
@@ -308,6 +360,11 @@ And, O thou foremost of Bharatas, the son of Jambavati then began to shower arro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! आग क्षेमवृद्धियू सह सांबन मेलॆ मयाविहित महत्तर शरजालवन्नु बिट्टनु. नंतर आ मायाजालवन्नु तन्नदे मायॆयिंद तुंडुमाडि, सांबनु अवन रथद मेलॆ सहस्र शरगळ मळॆयन्ने सुरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -354,6 +411,11 @@ And, O thou foremost of Bharatas, the son of Jambavati then began to shower arro
 And, O foremost of kings, Kshemavriddhi on his part, discharged at Samva mightier volley of shafts, aided by his powers of illusion! And dispersing by counter illusion that discharge inspired by illusion, Samva showered on his (adversary's) car a thousand arrows! Then pierced by the shafts on Samva and overwhelmed there with Kshemavriddhi, the commander of the hostile host, left the field by the help of his fleet-steed!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सांबनिंद हॊडॆततिंद आ चमूपति क्षेमवृद्धियु सांबन बाणगळिंद पीडितनागि वेगवागि अश्वगळन्नु हिंदॆ सरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स विद्धः साम्बेन क्षेमवृद्धिश्चमूपतिः।  
@@ -384,6 +446,11 @@ And, O foremost of kings, Kshemavriddhi on his part, discharged at Samva mightie
 And when the wicked general of Salwa had left the field, a mighty Daitya called Vegavat rushed at my son!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शाल्वन आ क्रूर चमूपतियु पलायन माडलु वेगवान् ऎंब हॆसरिन बलशालि दैत्यनु नन्न मगन मेलॆ आक्रमण माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् विप्रद्रुते क्रूरे शाल्वस्याथ चमूपतौ।  
@@ -407,6 +474,11 @@ And when the wicked general of Salwa had left the field, a mighty Daitya called 
 <details><summary>Ganguli</summary>
 
 And, O best of monarchs, thus attacked, the heroic Samva, the perpetuator of the Vrishni race, bore that onset of Vegavat, keeping his ground.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! राजेंद्र! आक्रमणक्कॊळगाद वृष्णिकुलोद्दह वीर सांबनु वेगदिंद बरुत्तिद्द वेगवतनन्नु ऎदुरिसि निंतनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -437,6 +509,11 @@ And, O best of monarchs, thus attacked, the heroic Samva, the perpetuator of the
 <details><summary>Ganguli</summary>
 
 And, O son of Kunti, the heroic Samva, of prowess incapable of being baffled, whirling a quickly-going mace, hurled it speedily at Vegavat! And, O king, struck with that mace, Vegavat fell down on the ground, like a weather-beaten and faded lord of the forest of decayed roots!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! वीर सत्यविक्रम सांबनु वेगवतन मेलॆ वेगदिंद तन्न गदॆयन्नु बीसि ऎसॆदु तक्षणवे अवनन्नु घातिगॊळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -470,6 +547,11 @@ And, O son of Kunti, the heroic Samva, of prowess incapable of being baffled, wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवनिंद हॊडॆततिंद वेगवाननु, बेरुगळु जीर्णवागिद्द वनस्पतियु भिरुगाळिगॆ सिलुकि बीळुवंतॆ नॆलद मेलॆ वेगदिंद उरुळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तया त्वभिहतो राजन् वेगवान् न्यपतद् भुवि।  
@@ -500,6 +582,11 @@ And, O son of Kunti, the heroic Samva, of prowess incapable of being baffled, wh
 And on that heroic Asura of mighty energy, being slain with the mace, my son entered within that mighty host and began to fight with all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गदाप्रहारक्कॆ सिलुकिद आ वीर महा असुरनु कॆळगॆ बीळलु नन्न मगनु महा सेनॆयॊंदिगॆ युद्धक्कॆ प्रवेशमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् विनिहते वीरे गदानुन्ने महासुरे।  
@@ -523,6 +610,11 @@ And on that heroic Asura of mighty energy, being slain with the mace, my son ent
 <details><summary>Ganguli</summary>
 
 And, O great king, a well-known Danava named Vivindhya, a mighty warrior wielding a large and powerful bow, encountered Charudeshna!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! महारथि मत्तु महाधन्वियॆंदु तिळियल्पट्ट विविंध्य ऎन्नुव हॆसरिन दानवनु चारुदेष्णनॊंदिगॆ युद्धदल्लि तॊडगिदनु. राजन्! आग हिंदॆ वृत्र मत्तु वासवर मध्यॆ हेगॆ नडॆयितो हागॆ चारुदेष्ण मत्तु विविंध्यर नडुवॆ तुमुल युद्धवु नडॆयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -570,6 +662,11 @@ And, O monarch, the encounter between Charudeshna and Vivindhya was as fierce as
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु अन्योन्यरल्लि कोपगॊंडु अन्योन्यरन्नु शरगळिंद गायगॊळिसिदरु मत्तु महाराज! अवरीर्वरु महाबलरू सिंहगळंतॆ घर्जिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यस्याभिसंक्रुद्धावन्योन्यं जघ्नतुः शरैः ।  
@@ -595,6 +692,11 @@ And, O monarch, the encounter between Charudeshna and Vivindhya was as fierce as
 And the Danava struck with that weapon, fell down on the ground a lifeless corpse!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रुक्मिणिय मगनु अग्नि मत्तु अर्कन वर्चस्सिगॆ समनाद बाणवन्नु अभिमंत्रिसि, शत्रुगळन्नु नाशपडिसबल्ल महास्त्रवन्नु धनुस्सिगॆ संधिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रौक्मिणेयस्ततो बाणमग्न्यर्कोपमवर्चसम् ।  
@@ -614,6 +716,11 @@ And the Danava struck with that weapon, fell down on the ground a lifeless corps
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! विविंध्यन मेलॆ संकृद्धनाद नन्न मग महारथियु अदन्नु अ असुरन मेलॆ ऎसॆयलु अवनु असुनीगि बिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -638,6 +745,11 @@ And the Danava struck with that weapon, fell down on the ground a lifeless corps
 <details><summary>Ganguli</summary>
 
 And beholding Vivindhya slain, and the whole host waver, Salwa advanced again on his beautiful car capable of going everywhere.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विविंध्यनु मरणहॊंदिदन्नु मत्तु सैन्यवु चदुरि होगुत्तिरुवुदन्नु नोडिद शाल्वनु बेकादल्लि होगबल्ल सौभवन्नु एरि हिंदिरुगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -670,6 +782,11 @@ And beholding Vivindhya slain, and the whole host waver, Salwa advanced again on
 And, O king of mighty arms, beholding Salwa on that beautiful car of his, the combatants of Dwaraka wavered with fear!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्वारकावासि आ सेनॆयल्लि ऎल्लरू सौभवन्नेरि भूमिय कडॆ बरुत्तिद्द महाबाहु शाल्वनन्नु नोडि व्याकुलगॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो व्याकुलितं सर्वं द्वारकावासि तद् बलम्।  
@@ -693,6 +810,11 @@ And, O king of mighty arms, beholding Salwa on that beautiful car of his, the co
 <details><summary>Ganguli</summary>
 
 But, O thou of the Kuru race, Pradyumna sailed out, and, O great king, bidding the Anarttas be of good cheer, said, 'Waver ye not, and staying behold me fight I Even I shall, by force, repell that car with Salwa on it!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! महाराज! आग आनर्तर आ बलवन्नु व्यवस्थॆयल्लि तरलु हॊरट प्रद्युम्ननु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -726,6 +848,11 @@ But, O thou of the Kuru race, Pradyumna sailed out, and, O great king, bidding t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नीवॆल्लरू निम्म निम्म स्थानगळल्लि निंतु नानु संग्रामदल्लि बलदिंद युद्धमाडि राजनॊंदिगॆ सौभवन्नु तडॆहिडियुवुदन्नु नोडि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे भवन्तस्तिष्ठन्तु सर्वे पश्यन्तु मां युधि।  
@@ -749,6 +876,11 @@ But, O thou of the Kuru race, Pradyumna sailed out, and, O great king, bidding t
 <details><summary>Ganguli</summary>
 
 Ye Yadavas, this day, I shall, with my weapons like unto serpents discharged from my bow with my hand, destroy this host of the lord of Saubha!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यादवरे! इंदु नानु सौभपतिय ई सेनॆयन्नु नन्न धनुस्सिन भुजदिंद बिडल्पट्ट सर्पगळंतिरुव कब्बिणद बाणगळिंद नाशपडिसुत्तेनॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -781,6 +913,11 @@ Ye Yadavas, this day, I shall, with my weapons like unto serpents discharged fro
 Be of good cheer, ye all! Fear not! The lord of Saubha will be slain today! Attached by me, the wretch will meet with destruction together with his car!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उसिराडि! भयपडबेडि! इंदु सौभराजनु नाशहॊंदुत्तानॆ. नन्निंद हॊडॆततिंदु आ दुष्टात्मनु सौभदॊंदिगॆ विनाशहॊंदुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्वसध्वं न भीः कार्या सौभराडद्य नश्यति।  
@@ -811,6 +948,11 @@ Be of good cheer, ye all! Fear not! The lord of Saubha will be slain today! Atta
 O son of Pandu, upon Pradyumna speaking thus with cheerful heart, the Yadava host, O hero, remained on the field, and began to fight cheerfully!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! पांडुनंदन! हीगॆ संहृष्टनागि प्रद्युम्ननु कूगि हेळलु अवन सेनॆयु तन्न स्थानदल्लिये निंतु उत्तम होराटवन्नु नीडितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवति संहृष्टे प्रद्युम्ने पाण्डुनन्दन।  
@@ -820,6 +962,11 @@ O son of Pandu, upon Pradyumna speaking thus with cheerful heart, the Yadava hos
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वीर पाण्डुनन्दन! हर्षमें भरे हुए प्रद्युम्नके ऐसा कहने पर वह सारी सेना स्थिर हो पूर्ववत् प्रसन्नता और उत्साहके साथ युद्ध करने लगी॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि कैरातपर्वदल्लि सौभवधोपाख्यानदल्लि हदिनेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

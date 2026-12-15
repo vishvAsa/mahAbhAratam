@@ -14,6 +14,11 @@ title_full = "163 धौम्यका युधिष्ठिरको मे
 
 धौम्यका युधिष्ठिरको मेरु पर्वत तथा उसके शिखरोंपर स्थित ब्रह्मा, विष्णु आदिके स्थानोंका लक्ष्य कराना और सूर्य-चन्द्रमाकी गति एवं प्रभावका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धौम्यनु युधिष्ठिरनिगॆ मंदर, मेरु पर्वतगळन्नु तोरिसि विवरिसुवुदु (1-37).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "163 धौम्यका युधिष्ठिरको मे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अरिंदम! अनंतर सूर्योदयदल्लि आह्नीकवन्नु पूरैसि धौम्यनु आर्ष्टिषेणनॊंदिगॆ पांडवरल्लिगॆ बंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -54,6 +64,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु आर्ष्टिषेणन मत्तु धौम्यन पादगळिगॆ वंदिसि, कैजोडिसि अल्लिद्द ब्राह्मणरॆल्लरिगू नमस्करिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽभिवाद्यार्ष्टिषेणस्य पादौ धौम्यस्य चैव ह।  
@@ -77,6 +92,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, "Then, O represser of foes, at sunrise, having finished his daily devotions, Dhaumya came unto the Pandavas, with Arshtishena.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग महर्षि धौम्यनु युधिष्ठिरन बलगैयन्नु हिडिदु पूर्वदिक्कन्नु नोडुत्ता हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -104,6 +124,11 @@ Vaisampayana continued, "Then, O represser of foes, at sunrise, having finished 
 And having bowed down unto the feet of Arshtishena and Dhaumya, they with joined hands paid homage unto all the Brahmanas. Then Dhaumya taking Yudhishthira's right hand, said these words, looking at the east, 'O mighty monarch, this king of mountains, Mandara lieth vast, covering the earth up to the ocean.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“महाराज! अदु सागरपर्यंतद भूमियन्नु आवरिसि विराजिसि निंतिरुव शैलराज मंदर!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असौ सागरपर्यन्तां भूमिमावृत्य तिष्ठति।  
@@ -127,6 +152,11 @@ And having bowed down unto the feet of Arshtishena and Dhaumya, they with joined
 <details><summary>Ganguli</summary>
 
 O Pandava, Indra and Vaisravana preside over this point graced with woods and forests and mountains. And, O child, the intelligent sages versed in every duty, say, that this (region) is the abode of Indra and king Vaisravana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! इंद्र मत्तु वैश्रवणरु पर्वत, वन काननगळिंद शोभित ई दिक्कन्नु रक्षिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -156,6 +186,13 @@ O Pandava, Indra and Vaisravana preside over this point graced with woods and fo
 And the twice-born ones, and the sages versed in the duties, and the Sidhas, and the Sadhyas, and the celestials pay their adorations unto the Sun as he riseth from this point.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! इदु महेंद्र मत्तु राज वैश्रवणन पीठवॆंदु सर्वधर्मगळन्नु तिळिद बुद्धिवंत ऋषिगळु हेळिद्दारॆ.
+
+इल्लिंद उदयिसुव आदित्यनन्नु प्रजॆगळु, ऋषिगळु, धर्मज्ञरु, सिद्धरु, साध्यरु मत्तु देवतॆगळू कूड पूजिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदाहुर्महेन्द्रस्य राज्ञो वैश्रवणस्य च।  
@@ -177,6 +214,11 @@ And the twice-born ones, and the sages versed in the duties, and the Sidhas, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल जीविगळ प्रभु, धर्मात्म यमराजनु प्रेतसत्वगळ दारियाद ई दक्षिण दिक्कन्नु पालिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +248,11 @@ And the twice-born ones, and the sages versed in the duties, and the Sidhas, and
 <details><summary>Ganguli</summary>
 
 And that lord of all living beings, king Yama, conversant with duty, presideth over yonder southern region whither come the spirits of the departed. And this is Sanyamana, the abode of the lord of departed spirits, sacred, and wonderful to behold, and crowned with prime prosperity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदु पुण्य, अतीव अद्भुतवागि काणुव, परम ऐश्वर्यदिंद कूडिद प्रेतराजन भवन संयमन.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -238,6 +285,13 @@ And that lord of all living beings, king Yama, conversant with duty, presideth o
 <details><summary>Ganguli</summary>
 
 And the intelligent ones call that monarch of mountains (by the name of) Asta. Having, O king, arrived at this, the Sun ever abideth by the truth. And king Varuna protects all creatures, abiding in this king of mountains, and also in the vast deep.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! सूर्यनु तलुपि सत्यदल्लि नॆलॆगॊळ्ळुव इदन्नु अस्तपर्वतराजनॆंदु तिळिदवरु हेळुत्तारॆ.
+
+ई पर्वतराज मत्तु महोदधि समुद्रदल्लियू नॆलॆगॊंडु राज वरुणनु इरुववन्नु रक्षिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -275,6 +329,11 @@ And the intelligent ones call that monarch of mountains (by the name of) Asta. H
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाभाग! उत्तर दिक्किनल्लि ब्रह्मविदर दारियाद प्रसिद्ध मंगळकर महामेरुवु बॆळगुत्त निंतिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उदीचीं दीपयन्नेष दिशं तिष्ठति वीर्यवान्।  
@@ -298,6 +357,11 @@ And the intelligent ones call that monarch of mountains (by the name of) Asta. H
 <details><summary>Ganguli</summary>
 
 And, O highly fortunate one, there illumining the northern regions, lieth the puissant Mahameru, auspicious and the refuge of those knowing Brahma, where is the court of Brahma, and remaining where that soul of all creatures, Prajapati, hath created all that is mobile and immobile.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदर मेलॆ प्रजापति ब्रह्मन सदनवु निंतिदॆ. अल्लि प्रजापति, भूतात्मनु चलिसुव मत्तु निंतिरुव ऎल्लवन्नू सृष्टिसुत्ता इरुवनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -330,6 +394,11 @@ And, O highly fortunate one, there illumining the northern regions, lieth the pu
 And the Mahameru is the auspicious and healthy abode even of the seven mind-born sons of Brahma, of whom Daksha was the seventh.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिये ब्रह्मन मानसपुत्ररल्लि एळनॆयवनाद दक्षन यान, मंगळवू अनामयवू आद महामेरुविन स्थानविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यानाहुर्ब्रह्मणः पुत्रान् मानसात् दक्षसप्तमान्।  
@@ -359,6 +428,11 @@ And the Mahameru is the auspicious and healthy abode even of the seven mind-born
 <details><summary>Ganguli</summary>
 
 And, O child, here it is that the seven celestial rishis with Vasishtha at their head rise and set.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! अल्लिये अत्रिये मॊदलाद सप्तदेवर्षिगळू, मसिष्ठ प्रमुखरू सदा प्रतिष्ठितरागिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -397,6 +471,11 @@ And, O child, here it is that the seven celestial rishis with Vasishtha at their
 Behold that excellent and bright summit of the Meru, where sitteth the great sire (Brahma) with the celestials happy in self-knowledge.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आत्मतृप्तराद देवतॆगळॊंदिगॆ पितामहनिरुव, विराजिसुत्तिरुव उत्तम मेरु शिखरवन्नु नोडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देशं विरजसं पश्य मेरोः शिखरमुत्तमम्।  
@@ -424,6 +503,13 @@ Behold that excellent and bright summit of the Meru, where sitteth the great sir
 <details><summary>Ganguli</summary>
 
 And next to the abode of Brahma is visible the region of him who is said to be the really primal Cause or the origin of all creatures, even that prime lord, god Narayana, having neither beginning nor end. And, O king, that auspicious place composed of all energies even the celestials, cannot behold. And the region of the high-souled Vishnu, by its native splendour, exceeding in effulgence the sun or fire, cannot be beheld by the gods, or the Danavas. And the region of Narayana lieth resplendent to the east of the Meru, where, O child, that lord of all creatures, the self-create primal Cause of the universe, having manifested all beings, looketh splendid of his excellent grace. O child, not to speak of the Maharshis--even Brahmarshis have no access to that place.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन सदनद नंतर प्रकाशिसुव स्थानवु प्रकृतिय सर्वभूतगळ अंतिम कारणनाद अनादिनिधन, देव, प्रभू नारायणन परम स्थान. आ तेजोमयवाद मंगळकर दिव्य स्थानवन्नु नोडलु देवतॆगळू प्रयत्नपडबेकागुत्तदॆ.
+
+राजन्! सूर्य मत्तु अग्निगळिगिंतलू हॆच्चागि बॆळगुव आ महात्म विष्णुविन स्थानवन्नु अदर प्रभॆय कारणदिंदले देवदानवरिगू नोडलु कष्टवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -476,6 +562,11 @@ And next to the abode of Brahma is visible the region of him who is said to be t
 And, O best of the Kurus, it is the Yatis only who have access to it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिगॆ तलुपिदाग प्रभायुक्त देवतॆगळॆल्लरू हॊळॆयुवुदिल्ल. एकॆंदरॆ ऎल्लरिगिंत हॆच्चागि अवने हॊळॆदु विराजिसुत्तिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राच्यां नारायणस्थानं मेरावतिविराजते ।  
@@ -520,6 +611,11 @@ And, O best of the Kurus, it is the Yatis only who have access to it.
 And, O Pandu's son, (at that place) luminaries cannot shine by him; there that lord of inconceivable soul alone shineth transcendental. There by reverence, and severe austerities, Yatis inspired by virtue of pious practices, attain Narayana Hari.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यतिगळु परम तपस्सिन फलगळॊंदिगॆ मत्तु शुभ कर्मगळ भावगळॊंदिगॆ भक्तियिंद हरि नारायणनल्लिगॆ होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयं प्रभुरचिन्त्यात्मा तत्र ह्यतिविराजते।  
@@ -547,6 +643,11 @@ And, O Pandu's son, (at that place) luminaries cannot shine by him; there that l
 And, O Bharata, repairing thither, and attaining that universal Soul--the self-create and eternal God of gods, high-souled ones, of Yoga success, and free from ignorance and pride have not to return to this world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! योगसिद्धरु तमोमोहविवर्जित महात्मरु अल्लिगॆ होगि पुनः ई लोकक्कॆ हिंदिरुगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परेण तपसा युक्ता भाविताः कर्मभिः शुभैः।  
@@ -572,6 +673,11 @@ And, O Bharata, repairing thither, and attaining that universal Soul--the self-c
 <details><summary>Ganguli</summary>
 
 O highly fortunate Yudhishthira, this region is without beginning, or deterioration, or end for it is the very essence of that God.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाभाग युधिष्ठिर! ईश्वरन ई स्थळवु अक्षयवू अव्यववू आदुदु. आदुदरिंद इदक्कॆ सदा प्रणाममाडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -646,6 +752,11 @@ And, O son of the Kurus, the Sun and the Moon every day go round this Meru, cour
 Then having set, and passed the evening, that Maker of day, the Sun, taketh a northerly course.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कत्तलॆयन्नु दूरमाडुव भगवान् आदित्यनू कूड ऎल्ल राशिगळॊडगूडि इदर प्रदक्षिणॆ माडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतं ज्योतींषि सर्वाणि प्रकर्षन् भगवानपि।  
@@ -672,6 +783,13 @@ Then having set, and passed the evening, that Maker of day, the Sun, taketh a no
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विभावसु दिवाकरनु अस्तवन्नु तलुपि संध्यॆयन्नु दाटि उत्तर दिशॆयल्लि प्रयाणिसुत्तानॆ.
+
+पांडव! सर्व भूतहित रतनाद आ सविता देवनु मेरुवन्नु सुत्तुवरॆदु पुनः पूर्वमुखनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -715,6 +833,11 @@ Then having set, and passed the evening, that Maker of day, the Sun, taketh a no
 Then again nearing the Meru, the divine Sun (ever) intent on the good of all beings, again courseth, facing the east.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे रीति भगवान् सोमनू कूड नक्षत्रगळॊडनॆ कालवन्नु मासवागियू, मासवन्नु पर्वगळागियू विंगडिसुत्ता होगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मासान् विभजन् काले बहुधा पर्वसंधिषु।  
@@ -749,6 +872,13 @@ And in this way, the divine Moon also together with the stars goeth round this m
 In the same way, that destroyer of darkness--the divine Sun--also moveth on this unobstructed path, animating the universe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ महामेरुवन्नु सुत्तुवरॆदु सूर्यनु सर्वभूतगळिगॆ ऒळितन्नु माडलु मंदरक्कॆ पुनः होगुत्तानॆ.
+
+हीगॆ तन्न किरणगळिंद जगत्तिन कत्तलॆयन्नु कळॆदु ऒळितन्नु माडुव देव आदित्यनु बेरॆ यारू प्रयाणिसद अदे दारियल्लि सुत्तुवरॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतं त्वतिक्रम्य महामेरुमतन्द्रितः ।  
@@ -780,6 +910,17 @@ In the same way, that destroyer of darkness--the divine Sun--also moveth on this
 <details><summary>Ganguli</summary>
 
 When, desirous of causing dew, he repaireth to the south, then there ensueth winter to all creatures. Then the Sun, turning back from the south, by his rays draweth up the energy from all creatures both mobile and immobile. Thereupon, men become subject to perspiration, fatigue, drowsiness and lassitude; and living beings always feel disposed to slumber.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+छळिगालवन्नुंटुमाडलु अवनु दक्षिणपथवन्नु हिडियुत्तानॆ. आ कालवन्नु ऎल्लरू शिशिरवॆंदु करॆयुत्तारॆ.
+
+हिंदुरिगिदाग आ विभावसुवु तन्न तेजस्सन्नु पुनः पडॆदुकॊंडु ऎल्ल स्थावर जंगमगळन्नु सुडुत्तानॆ.
+
+आग नररु मत्तु इतर प्राणिगळु बॆवरु, बळलिकॆ, सोमारितन मत्तु सुस्तन्नु अनुभविसि सततवू निद्दॆयन्नु बयसुत्तारॆ.
+
+हीगॆ भगवान् सूर्यनु वर्णिसलसाध्यवाद दारियन्नु प्रयाणिसि, पुनः मळॆयन्नु सुरिसि, ऎल्ल प्रजॆगळिगू ऒळितुमाडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -822,6 +963,11 @@ When, desirous of causing dew, he repaireth to the south, then there ensueth win
 Thence, returning through unknown regions, that divine effulgent one causeth shower, and thereby reviveth beings. And having, by the comfort caused by the shower, wind, and warmth, cherished the mobile and the immobile, the powerful Sun resumeth his former course.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मळॆ-गाळिगळन्नु सुरिसि स्थावर जंगमगळ सुखवन्नु हॆच्चिसि आ सुमहातेजस्वियु पुनः तिरुगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृष्टिमारुतसंतापैः सुखैः स्थावरजङ्गमान् ।  
@@ -852,6 +998,11 @@ Thence, returning through unknown regions, that divine effulgent one causeth sho
 O Partha, ranging thus, the Sun unerringly turneth on the wheel of Time, influencing created things. His course is unceasing; he never resteth, O Pandava. Withdrawing the energy of all beings, he again rendereth it back.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! पांडव! हीगॆ स्वल्पवू आयासगॊळ्ळदे ई कालचक्रद दारियन्नु हिडिदु सर्वभूतगळन्नू तन्नॊंदिगॆ ऎळॆदुकॊंडु सूर्यनु संचरिसुत्तानॆ. इवनु ऒम्मॆयू स्थिरवागि निल्लदे ऎल्लरिगू तेजस्सन्नु नीडुत्ता पुनः हिंदॆ तॆगॆदुकॊळ्ळुत्ता सततवागि संचरिसुत्तिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेष चरन् पार्थ कालचक्रमतन्द्रितः।  
@@ -879,6 +1030,11 @@ O Partha, ranging thus, the Sun unerringly turneth on the wheel of Time, influen
 O Bharata, dividing time into day and night, and Kala, and Kashtha, that lord, the Sun, dealeth life and motion to all created things.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! सर्वभूतगळ आयस्सु मत्तु कर्मगळन्नु अळॆयुत्ता सूर्यदेवनु सदा हगलु-रात्रिगळन्नु ऋतुगळन्नू सृष्टिसुत्तिरुत्तानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संतता गतिरेतस्य नैष तिष्ठति पाण्डव।  
@@ -890,6 +1046,11 @@ O Bharata, dividing time into day and night, and Kala, and Kashtha, that lord, t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘युधिष्ठिर! यह सूर्यदेवकी निरन्तर चलनेवाली गति है। सूर्य कभी एक क्षणके लिये भी रुकते नहीं हैं। वे सम्पूर्ण भूतोंके रसमय तेजको ग्रहण करके पुनः उसे वर्षाकालमें बरसा देते हैं। भारत! ये भगवान् सविता सम्पूर्ण भूतोंकी आयु और कर्मका विभाग करते हुए दिन-रात, कला-काष्ठा आदि समयकी निरन्तर सृष्टि करते रहते हैं’॥४१-४२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि यक्षयुद्धपर्वदल्लि मेरुदर्शनदल्लि नूराअरवत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

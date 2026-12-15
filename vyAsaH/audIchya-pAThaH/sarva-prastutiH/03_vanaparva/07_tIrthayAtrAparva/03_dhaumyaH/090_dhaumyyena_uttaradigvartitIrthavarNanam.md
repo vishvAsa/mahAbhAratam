@@ -14,6 +14,11 @@ title_full = "090 धौम्यद्वारा उत्तर दिशा
 
 धौम्यद्वारा उत्तर दिशाके तीर्थोंका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धौम्यनु युधिष्ठिरनिगॆ उत्तरदिक्किनल्लिरुव तीर्थक्षेत्रगळ कुरितु हेळिदुदु (1-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "090 धौम्यद्वारा उत्तर दिशा
 <details><summary>Ganguli</summary>
 
 "Dhaumya continued, 'O tiger among kings, I shall now describe those tirthas and sacred spots that lie to the north. Do thou, O exalted one, listen to me attentively. By hearing this narration, O hero, one acquireth a reverential frame of mind, which conduceth to much good.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धौम्यनु हेळिदनु: “राजशार्दूल! ईग नानु उत्तरदिक्किनल्लिरुव  पुण्य तीर्थगळ मत्तु प्रदेशगळ कुरितु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _धौम्यजी कहते हैं—_ नृपश्रेष्ठ
 In that region is the highly sacred Saraswati abounding in tirthas and with banks easy of descent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! दंडॆगळल्लि सरोवर मत्तु वनगळन्नु हॊंदिद पुण्यवाहिनि सरस्वतियिदॆ. अल्लिये महावेगदिंद समुद्रद कडॆ हरियुत्तिरुव यमुनानदियू इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरस्वती महापुण्या ह्रदिनी तीर्थमालिनी।  
@@ -93,6 +108,11 @@ In that region is the highly sacred Saraswati abounding in tirthas and with bank
 <details><summary>Ganguli</summary>
 
 There also, O son of Pandu, is the ocean-going and impetuous Yamuna, and the tirtha called Plakshavatarana, productive of high merit and prosperity. It was there that the regenerate ones having performed the Saraswata sacrifice, bathed on the completion there of.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! भारत! अल्लिय पुण्यतम मंगळकर सारस्वती तीर्थदल्लि द्विजरु होगि स्नानमाडुत्तारॆ. अल्लिये पुण्यवू मंगळकरवू आद अग्निशिर ऎन्नुव तीर्थविदॆ - अल्लि सहदेवनु यागद बट्टलन्नु ऎसॆदु अळॆद जागदल्लि यज्ञवन्नु माडिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -155,6 +175,11 @@ O sinless one, is the well-known celestial tirtha called Agnisiras, which is pro
 It is for this reason, O Yudhishthira, that Indra sang the praises of Sahadeva in verse.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! अदे संदर्भदल्लि मॊदलु इंद्रनिंद हाडल्पट्ट मत्तु ई लोकदल्लि द्विजरु हाडुव ई इंद्रगीतॆ रचिसल्पट्टितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नेव चार्थेऽसाविन्द्रगीता युधिष्ठिर ।  
@@ -184,6 +209,11 @@ It is for this reason, O Yudhishthira, that Indra sang the praises of Sahadeva i
 <details><summary>Ganguli</summary>
 
 Those verses are still current in this world, being recited by the regenerate ones, e. g., on the Yamuna Sahadeva worshipped the sacrificial fire, with gifts in a hundred thousands to Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यमुनानदिय तीरदल्लि सहदेवनु ऒंदु कोटि अग्निगळन्नु, ऒंदु लक्ष दक्षिणॆगळन्नित्तु रचिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -219,6 +249,11 @@ Those verses are still current in this world, being recited by the regenerate on
 There the illustrious king, the imperial Bharata, performed five and thirty horse-sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजा भारत! अल्लिये महायशस्वि चक्रवर्तियु मूवत्तैदु अश्वमेधयागगळन्नु नॆरवेरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रैव भरतो राजा चक्रवर्ती महायशाः।  
@@ -249,6 +284,11 @@ There the illustrious king, the imperial Bharata, performed five and thirty hors
 O child, we have heard that Sarabhanga of yore used to fully gratify the desires of the regenerate ones. There in this region is his celebrated asylum productive of great merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तात! द्विजर बयकॆगळन्नु पूरैसिद अत्यंत पुण्यकरवॆंदु नानु हिंदॆये केळिद्द सरकस्तन आश्रमविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामकृद् यो द्विजातीनां श्रुतस्तात यथा पुरा।  
@@ -272,6 +312,11 @@ O child, we have heard that Sarabhanga of yore used to fully gratify the desires
 <details><summary>Ganguli</summary>
 
 In that region also, O son of Pritha, is the river Saraswati, which is ever worshipped by the god, where, in days of yore, the Valikhilyas, O great king, performed sacrifices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! सरस्वती नदियु सज्जनरिंद यावागलू पूजिसल्पट्टिदॆ. महाराज! ऋषि वालखिल्यरु हिंदॆ इल्लिये यागमाडिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -373,6 +418,11 @@ Here also, O lord of men, the illustrious Etavarna and Avavarana versed in the V
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! मनुजाधिप! भरतसत्तम! अल्लिये पुण्यतम विख्यात धृषद्वती नदियिदॆ. अल्लि वेदज्ञ, वेदविदित, वेदविद्यॆगळन्नु तिळिदिरुव, सुपुण्य वैवर्ण्य मत्तु वर्णरु नित्यवू पुण्यकर यागगळन्नु माडुत्तिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदज्ञौ वेदविद्वांसौ वेदविद्याविदावुभौ ।  
@@ -396,6 +446,11 @@ Here also, O lord of men, the illustrious Etavarna and Avavarana versed in the V
 <details><summary>Ganguli</summary>
 
 There also is Visakhayupa to which, in days of yore, came the gods with Varuna and Indra, and practised ascetic austerities. And therefore is that spot so eminently sacred.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ इंद्र मत्तु वरुणरन्नॊडगूडि बहुसंख्यॆयल्लि देवतॆगळु विशाखयूपदल्लि तपस्सुमाडिद्दरु. आदुदरिंद अदु पुण्यतम.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -429,6 +484,11 @@ There also is Visakhayupa to which, in days of yore, came the gods with Varuna a
 Here also is Palasaka, where the great and illustrious and highly blessed Rishi Jamadagni performed sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महानृषि महाभाग महायशस्वि जमदग्नियु पुण्यवू रम्यवू आद पकाशकेषदल्लि प्रमुख यज्ञमाडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिर्महान् महाभागो जमदग्निर्महायशाः ।  
@@ -448,6 +508,11 @@ Here also is Palasaka, where the great and illustrious and highly blessed Rishi 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि सर्व नदिगळू साक्षात्तागि, प्रतियॊब्बरू तम्म तम्म नीरन्नु हॊत्तु. आ ऋषिसत्तमनन्नु सुत्तुवरॆदु निंतिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -475,6 +540,11 @@ Here also is Palasaka, where the great and illustrious and highly blessed Rishi 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! अल्लियू कूड स्वयं विश्वावसुवु आ महात्म वीरन वीर्यवन्नु नोडि ई श्लोकवन्नु हाडिद्दनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि चात्र महाराज स्वयं विश्वावसुर्जगौ।  
@@ -494,6 +564,11 @@ Here also is Palasaka, where the great and illustrious and highly blessed Rishi 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“महात्म जमदग्नियु यागदिंद देवतॆगळन्नु पूजिसुत्तिरुवाग ऎल्ला नदिगळू आगमिसि अवनिगॆ मधुवन्नु समर्पिसिदवु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -524,6 +599,11 @@ There all the principal rivers in their embodied forms taking their respective w
 And there also, O monarch, Vibhavasu (fire) himself, beholding that high-souled one's initiation, sang the following sloka: 'The river coming to the illustrious Jamadagni while sacrificing unto the gods gratified the Brahmanas with offerings of honey.' O Yudhishthira, the spot where Ganga rusheth past, cleaving the foremost of mountains which is frequented by Gandharvas and Yakshas and Rakshasas and Apsaras, and inhabited by hunters, and Kinnaras, is called Gangadwara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! राजन्! गंधर्व-यक्ष-राक्षस-अप्सरॆयररिंद शोभित, किरात किन्नररु वासिसुव, शैलगळ शिखरगळल्लिये श्रेष्ठ, ब्रह्मर्षिगणसेवित, गंगॆयु उद्भविसुव गंगाद्वारवु पुण्यकरवॆंदु विख्यातवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धर्वयक्षरक्षोभिरप्सरोभिश्च सेवितम् ।  
@@ -551,6 +631,11 @@ And there also, O monarch, Vibhavasu (fire) himself, beholding that high-souled 
 O king, Sanatkumara regardeth that spot visited by Brahmarshis, as also the tirtha Kanakhala (that is near to it), as sacred. There also is the mountain named Puru which is resorted to by great Rishis and where Pururavas was born, and Bhrigu practised ascetic austerities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! इल्लिये सनत्कुमार, पुण्यकर कनखल मत्तु पुरूरवनु हुट्टिद पुरु ऎन्नुव हॆसरिन पर्वतवू इवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सनत्कुमारः कौरव्य पुण्यं कनखलं तथा।  
@@ -574,6 +659,11 @@ O king, Sanatkumara regardeth that spot visited by Brahmarshis, as also the tirt
 <details><summary>Ganguli</summary>
 
 For this it is, O king, that asylum hath become known as the great peak of Bhrigutunga.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! इल्लिये महर्षिगणसेवित, भृगुवु तपस्सन्नु माडिद, भृगुतुंग आश्रम ऎंदु ख्यातवाद महागिरियिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -601,6 +691,13 @@ For this it is, O king, that asylum hath become known as the great peak of Bhrig
 <details><summary>Ganguli</summary>
 
 Near that peak is the sacred and extensive Vadari, that highly meritorious asylum, famed over the three worlds, of him, O bull of the Bharata race, who is the Present, the Past and the Future, who is called Narayana and the lord Vishnu, who is eternal and the best of male beings, and who is pre-eminently illustrious.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! हिंदॆ आगिहोद, मुंदॆ आगलिरुव मत्तु ईग आगुत्तिरुव ऎल्लवू प्रभु, विष्णु, शाश्वत, पुरुषोत्तम नारायणनल्लिवॆ.
+
+आ अतियशस्विय पुण्यकर विशाल, मूरु लोकगळल्लियू विश्रुत बदरी आश्रमवु अल्लिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -635,6 +732,11 @@ Near that peak is the sacred and extensive Vadari, that highly meritorious asylu
 Near Vadari, the cool current of Ganga was formerly warm, and the banks there were overspread with golden sands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! विशाल बदरिकाश्रमदल्लि बिसिनीरन्नु हरिसुव गंगॆयु तण्णिरन्नु हरिसुत्ता, बंगारद बण्णद मरळन्नु चॆल्लि हरियुत्ताळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उष्णतोयवहा गङ्गा शीततोयवहा पुरा।  
@@ -662,6 +764,13 @@ Near Vadari, the cool current of Ganga was formerly warm, and the banks there we
 There the gods and Rishis of high fortune and exceeding effulgence, approaching the divine lord Narayana, always worship him.
 
 The entire universe with all its tirthas and holy spots is there where dwelleth the divine and eternal Narayana, the Supreme soul, for he is Merit, he is the Supreme Brahma, he is tirtha, he is the ascetic retreat, he is the First, he is the foremost of gods, and he is the great Lord of all creatures. He is eternal, he is the great Creator, and he is the highest state of blessedness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाभाग! अल्लि ऋषिगळू, देवतॆगळू, महौजसरू बंदु नित्यवू देव विभु नारायणनन्नु नमस्करिसुत्तारॆ.
+
+पार्थ! ऎल्लि देव परमात्म सनातन नारायणनिद्दानॆयो अल्लि जगत्तिन ऎल्ल तीर्थगळू पुण्यक्षेत्रगळु इवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -697,6 +806,11 @@ The entire universe with all its tirthas and holy spots is there where dwelleth 
 <details><summary>Ganguli</summary>
 
 Learned persons versed in the scriptures attain to great happiness by knowing him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु पुण्य. अवनु परब्रह्म. अवने तीर्थ. अवने तपोवन. अल्लिये ऎल्ल देवर्षि-सिद्ध-तपोधनरू इद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -763,6 +877,17 @@ In that spot are the celestial Rishis, the Siddhas, and, indeed, all the Rishis,
 These, O lord of earth, are the tirthas and sacred spots on earth, that I have recited, O best of men! These all are visited by the Vasus, the Sadhyas, the Adityas, the Marutas, the Aswins and the illustrious Rishis resembling the celestials themselves. By journeying, O son of Kunti, to those places, with the Brahmanas and ascetics that are with thee and with thy blessed brothers, thou wilt be freed from anxiety!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदिदेव महायोगि मधुसूदननु ऎल्लिद्दानो अदु पुण्यगळिगिंतलू पुण्यकर ऎन्नुवुदरल्लि एनू संशवन्निट्टुकॊळ्ळबेड.
+
+राजन्! पृथिवीपते! नरश्रेष्ठ! इवॆल्लवू पृथ्वियल्लिरुव पुण्य तीर्थगळु मत्तु क्षेत्रगळ वर्णनॆ.
+
+इवुगळन्नु वसु-साध्य-आदित्य-मरुत्तु-अश्विनियरु, ऋषिगळु, ब्रह्मकल्प महात्मरु ऎल्लरू सेविसुत्तारॆ.
+
+कौंतेय! ब्राह्मणरु, ऋषिगळु, मत्तु महाभाग तम्मंदिरॊंदिगॆ ई क्षेत्रगळिगॆ होदरॆ निन्न दुगुडवन्नु तॊरॆयुत्तीयॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदिदेवो महायोगी यत्रास्ते मधुसूदनः ॥ ३१ ॥  
@@ -778,6 +903,11 @@ These, O lord of earth, are the tirthas and sacred spots on earth, that I have r
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जहाँ महायोगी आदिदेव भगवान् मधुसूदन विराजमान हैं वह स्थान पुण्योंका भी पुण्य है। इस विषयमें तुम्हें संशय नहीं होना चाहिये। राजन्! पृथ्वीपते! नरश्रेष्ठ! ये भूमण्डलके पुण्यतीर्थ और आश्रम आदि कहे गये वसु, साध्य, आदित्य, मरुद्गण, अश्विनीकुमार तथा देवोपम महात्मा मुनि इन सब तीर्थोंका सेवन करते हैं। कुन्तीनन्दन! तुम श्रेष्ठ ब्राह्मणों और महान् सौभाग्यशाली भाइयोंके साथ इन तीर्थोंमें विचरते रहोगे तो अर्जुनके लिये तुम्हारी मिलनेकी उत्कट इच्छा अर्थात् विरहव्याकुलता शान्त हो जायगी॥३१—३४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि धौम्यतीर्थयात्रा ऎन्नुव ऎंभत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

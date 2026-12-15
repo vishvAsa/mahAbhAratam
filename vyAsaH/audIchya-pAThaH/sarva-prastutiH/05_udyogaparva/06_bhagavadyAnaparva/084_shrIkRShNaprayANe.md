@@ -14,6 +14,11 @@ title_full = "084 मार्गके शुभाशुभ शकुनों
 
 मार्गके शुभाशुभ शकुनोंका वर्णन तथा मार्गमें लोगोंद्वारा सत्कार पाते हुए श्रीकृष्णका वृकस्थल पहुँचकर वहाँ विश्राम करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु प्रयाणिसुवाग तोरिद निमित्तगळु (1-12). अवनु वृकस्थलदल्लि रात्रियन्नु कळॆदुदु (13-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "084 मार्गके शुभाशुभ शकुनों
 "Janamejaya said, 'How did the illustrious slayer of Madhu, of Dasarha's race, proceed on his journey? And what omens were seen when that hero set out?'
 
 "Vaisampayana continued, 'Listen to me as I narrate all those natural and unnatural omens that were noticed at the time when the illustrious Krishna departed (for Hastinapura).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “परंतप! राजन्! प्रयाणिसुत्तिद्द देवकीपुत्रनन्नु हत्तु परवीरह महारथि महाबाहुगळु शस्त्रगळन्नु हिडिदु, सहस्र पदातिगळु मत्तु वाहकरु, इन्नू नूरारु सेवकरु विपुल भोज्यवस्तुगळन्नु तॆगॆदुकॊंडु अनुसरिसिदरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “दाशार्ह, महात्म मधुसूदननु हेगॆ प्रयाणिसिदनु? महौजसनु हॊरटाग बेरॆ याव निमित्तगळु काणिसिकॊंडवु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं प्रयातो दाशार्हो महात्मा मधुसूदनः।  
@@ -102,6 +117,11 @@ _जनमेजयने पूछा—_ दशार्हकुलतिल�
 Though there were no clouds in the sky, yet the roll of thunder accompanied by flashes of lightning was heard.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आ महात्मनु प्रयाणिसुवाग नडॆद अद्भुत, दिव्य, दैववन्नु सूचिसुव उत्पातगळ कुरितु नन्निंद केळु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य प्रयाणे यान्यासन् निमित्तानि महात्मनः।  
@@ -130,6 +150,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मह�
 <details><summary>Ganguli</summary>
 
 And fleecy clouds in a clear sky rained incessantly in the rear!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मोडविल्लद आकाशदल्लि गुडुगु सिडिलुगळु हुट्टिदवु. मोडविल्लदे पर्जन्यनु अवन हिंदॆ भारी मळॆयन्नु सुरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -163,6 +188,11 @@ And fleecy clouds in a clear sky rained incessantly in the rear!
 The seven large rivers including the Sindhu (Indus) though flowing eastwards then flowed in opposite directions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पूर्वाभिमुखवागि हरियुत्तिद्द महानदिगळु, सिंधु सत्तमगळु तम्म दिक्कन्नु बदलायिसि हरियतॊडगिदवु. ऎल्ल दिक्कुगळू विपरीतवागि, यावकडॆ याव दिक्कु ऎन्नुवुदे तिळियदंतायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्यगूहुर्महानद्यः प्राङ्‌मुखाः सिन्धुसप्तमाः ।  
@@ -187,6 +217,11 @@ The seven large rivers including the Sindhu (Indus) though flowing eastwards the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अग्नियु उरिदनु, भूमियु कंपिसितु, नूरारु बावि कॊडगळिंद नीरु उक्कि हरियितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +249,11 @@ The seven large rivers including the Sindhu (Indus) though flowing eastwards the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग ई जगत्तन्नॆल्लवन्नू कत्तलॆयु आवरिसितु. धूळिनिंदागि दिक्कुगळ्यावुदु ऎंदु तिळियदंतायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमःसंवृतमप्यासीत् सर्वं जगदिदं तथा।  
@@ -233,6 +273,11 @@ The seven large rivers including the Sindhu (Indus) though flowing eastwards the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आकाशदल्लि महा शब्धवु केळिबंदितु, आदरॆ शरीरवु ऎल्लियू काणिसलिल्ल. राजन्! ऎल्ल देशगळल्लि आ अद्भुतवु नडॆयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -270,6 +315,11 @@ The seven large rivers including the Sindhu (Indus) though flowing eastwards the
 The very directions seemed to be reversed and nothing could be distinguished. Fires blazed up everywhere, O monarch, and the earth trembled repeatedly. The contents of wells and water-vessels by hundreds swelled up and ran out. The whole universe was enveloped in darkness. The atmosphere being filled with dust, neither the cardinal nor the subsidiary points of the horizon could, O king, be distinguished. Loud roars were heard in the sky without any being being visible from whom these could emanate. This wonderful phenomenon, O king, was noticed all over the country. A south-westerly wind, with the harsh rattle of the thunder, uprooting trees by the thousands, crushed the city of Hastinapura.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जोरागि भयंकर शब्धमाडुत्तिद्द भिरुगाळियु दक्षिण- पश्चिमद कडॆयिंद हस्तिनापुरद मेलॆ, हलवारु वृक्षवन्नु कॆडवुत्ता, बीसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रामथ्नाद्धास्तिनपुरं वातो दक्षिणपश्चिमः ।  
@@ -300,6 +350,11 @@ The very directions seemed to be reversed and nothing could be distinguished. Fi
 In those places, however, O Bharata, through which he of Vrishni's race passed, delicious breezes blew and everything became auspicious.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ऎल्लॆल्लि वार्ष्णेयनु होदनो अल्लल्लि सुखवाद गाळियु बीसितु, ऎल्लवु सरियागिद्दितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र यत्र च वार्ष्णेयो वर्तते पथि भारत।  
@@ -325,6 +380,11 @@ In those places, however, O Bharata, through which he of Vrishni's race passed, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुष्पवृष्टियायितु. बहळष्टु कमलगळिद्दवु. दारियु तानागिये कल्लु मुळ्ळुगळिल्लदे एरुतग्गुगळिल्लदे समनागुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ववर्ष पुष्पवर्षं च कमलानि च भूरिशः।  
@@ -344,6 +404,11 @@ In those places, however, O Bharata, through which he of Vrishni's race passed, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ महाभुजनु होदल्लॆल्ल ब्राह्मणरु अवनन्नु सुमनस्सिनिंद मधुपर्कवन्नित्तु अर्चिसिदरु मत्तु अवनु अवरिगॆ संपत्तन्नु करुणिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -372,6 +437,11 @@ Showers of lotuses and fragrant flowers fell there. The very road became delight
 At those places where he stayed, Brahmanas by thousands glorified that giver of wealth with (laudation) and worshipped him with dishes of curds, ghee, honey, and presents of wealth. The very women, coming out on the road, strewed wild flowers of great fragrance on the person of that illustrious hero, devoted to the welfare of all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ सर्वभूतहितरत महात्मन मेलॆ दारियल्लि स्त्रीयरु गुंपुगूडि सुगंधित वन पुष्पगळन्नु सुरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं किरन्ति महात्मानं वन्यैः पुष्पैः सुगन्धिभिः।  
@@ -395,6 +465,11 @@ At those places where he stayed, Brahmanas by thousands glorified that giver of 
 <details><summary>Ganguli</summary>
 
 He then came upon a delightful spot called Salibhavana which was filled with every kind of crops, a spot that was delicious and sacred, after having, O bull of the Bharata race, seen various villages abounding in bees, and picturesque to the eye, and delightful to the heart, and after having passed through diverse cities and kingdoms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अवनु रम्यवाद, सर्वसस्यगळिंद तुंबिद सुखदिंदिरुव, परम धर्मिष्ठवाद शालिभवनक्कॆ बंदनु. अवनु बहळष्टु प्राणिगळन्नू, ग्रामगळन्नू, रम्यवाद हृदयवन्नु संतोषगॊळिसुव पुरगळन्नु विविधराष्ट्रगळन्नु दाटिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -447,6 +522,11 @@ He then came upon a delightful spot called Salibhavana which was filled with eve
 <details><summary>Ganguli</summary>
 
 Always cheerful and of good hearts, well-protected by the Bharatas and therefore free from all anxieties on account of the designs of invaders, and unacquainted with calamities of any kind, many of the citizens of Upaplavya, coming out of their town, stood together on the way, desirous of beholding Krishna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू संतोषदल्लिद्द, सुमनस्करागिद्द, भारतरिंद रक्षितरागिद्द, शत्रुगळ भयदिंद उद्विग्नरागिरद, अनामयराद, सुशिक्षितराद, पुरनिवासि जनरु उपप्लवदिंद बरुत्तिद्द विश्वक्सेननन्नु नोडलु दारियल्लि गुंपागि सेरि निंतिद्दरु. अवरॆल्लरू तम्म देशक्कॆ अतिथियागि बंदिद्द, पूजॆगॆ अर्हनाद अग्नियंतॆ बॆळगुत्तिद्द प्रभुवन्नु अर्चिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -516,6 +596,13 @@ And beholding that illustrious one resembling a blazing fire arrived at the spot
 When at last that slayer of hostile heroes, Kesava, came to Vrikasthala, the sun seemed to redden the sky by his straggling rays of light. Alighting from his car, he duly went through the usual purificatory rites, and ordering the steeds to be unharnessed, he set himself to say his evening prayers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वच्छवाद सूर्यनु कॆंपु किरणगळन्नु पसरिसुव समयक्कॆ परवीरह केशवनु वृकस्थलवन्नु सेरिदनु.
+
+रथदिंद इळिदु, यथाविधियागि शौचवन्नु माडि, रथवन्नु कळचलु आदेशवन्नित्तु संध्यावंदनॆयल्लि तॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृकस्थलं समासाद्य केशवः परवीरहा।  
@@ -543,6 +630,11 @@ When at last that slayer of hostile heroes, Kesava, came to Vrikasthala, the sun
 And Daruka also, setting the steeds free, tended them according to the rules of equine science, and taking off the yokes and traces, let them loose.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दारुकनादरो कुदुरॆगळन्नु बिच्चि शास्त्रोक्तवागि परिचर्यवन्नु माडि, अवर कवचगळॆल्लवन्नू तॆगॆदु विश्रांतिगॆंदु बिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दारुकोऽपि हयान् मुक्त्वा परिचर्य च शास्त्रतः।  
@@ -568,6 +660,11 @@ And Daruka also, setting the steeds free, tended them according to the rules of 
 After this was done, the slayer of Madhu said, 'Here must we pass the night for the sake of Yudhishthira's mission.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवॆल्लवन्नु मुगिसिद नंतर अवनिगॆ मधुसूदननु हेळिदनु: “युधिष्ठिरन कार्यक्कॆ हॊरटिरुव नावु ई रात्रियन्नु इल्लिये कळॆयोण!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्यतीत्य तु तत् सर्वमुवाच मधुसूदनः।  
@@ -588,6 +685,11 @@ After this was done, the slayer of Madhu said, 'Here must we pass the night for 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन अभिप्रायवन्नु तिळिद जनरु बेगनॆ चॆन्नाद अन्न पानीयगळन्नु सिद्धपडिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तन्मतमाज्ञाय चक्रुरावसथं नराः।  
@@ -607,6 +709,11 @@ After this was done, the slayer of Madhu said, 'Here must we pass the night for 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ ग्रामदल्लिद्द आर्य, कुलीन, विनयशील, ब्राह्मणवृत्तियन्नु अनुसरिसुत्तिद्द प्रधान ब्राह्मणरु बंदु महात्म, अरिंदम, केशवनन्नु यथान्यायवागि पूजिसि अशीर्वचन, मंगळगळन्नु नीडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -658,6 +765,11 @@ Ascertaining that to be his intention, the attendants soon set a temporary abode
 And having honoured him of Dasarha's race that deserveth honour from every one, they placed at the disposal of that illustrious person their houses, abounding in wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वलोकदल्लि पूजितनाद दाशार्हनन्नु पूजिसि आ महात्मनिगॆ तम्म रत्नवंती मनॆगळन्नु उळियलु ऒप्पिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते पूजयित्वा दाशार्हं सर्वलोकेषु पूजितम्।  
@@ -681,6 +793,11 @@ And having honoured him of Dasarha's race that deserveth honour from every one, 
 <details><summary>Ganguli</summary>
 
 Saying unto them--'Enough'--the illustrious Krishna paid them proper homage, each according to his rank, and wending with them to their house, he returned in their company to his own (tent).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आयितॆंदु अवरिगॆ हेळि प्रभुवु अवरन्नु यथार्हवागि सत्करिसि अवर मनॆगळिगॆ होगि अवरॊंदिगॆ हिंदिरुगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -708,6 +825,11 @@ Saying unto them--'Enough'--the illustrious Krishna paid them proper homage, eac
 And feeding all the Brahmanas with sweet-meats and himself taking his meals with them, Kesava passed the night happily there.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि ब्राह्मणरिगॆ समृष्ट भोजनवन्नित्तु, अवरॊंदिगॆ तानू उंडु, रात्रियन्नु सुखवागि कळॆदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुमृष्टं भोजयित्वा च ब्राह्मणांस्तत्र केशवः।  
@@ -717,6 +839,11 @@ And feeding all the Brahmanas with sweet-meats and himself taking his meals with
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तत्पश्चात् केशवने वहीं उन ब्राह्मणोंको सुस्वादु अन्न भोजन कराया, फिर स्वयं भी भोजन करके उन सबके साथ उस रातमें वहाँ सुखपूर्वक निवास किया॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि श्रीकृष्णप्रयाण ऎन्नुव ऎंभत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

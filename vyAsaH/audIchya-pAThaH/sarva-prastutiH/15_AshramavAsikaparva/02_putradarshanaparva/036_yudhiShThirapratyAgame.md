@@ -14,6 +14,11 @@ title_full = "036 व्यासजीकी आज्ञासे धृतर
 
 व्यासजीकी आज्ञासे धृतराष्ट्र आदिका पाण्डवोंको विदा करना और पाण्डवोंका सदलबल हस्तिनापुरमें आना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनन्नु कळुहिसि कॊडबेकॆंदु व्यासनु धृतराष्ट्रनिगॆ हेळिदुदु (1-12). धृतराष्ट्रनु युधिष्ठिरनिगॆ हिंदिरुगलु हेळिदुदु (13-22). धृतराष्ट्र, गांधारी-कुंतियरन्नु बीळ्कॊंडु युधिष्ठिरनु हस्तिनापुरक्कॆ हिंदिरुगिदुदु (23-52).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "036 व्यासजीकी आज्ञासे धृतर
 <details><summary>Ganguli</summary>
 
 "Janamejaya said, 'Having seen his sons and grandsons with all their friends and followers, what, indeed, did that ruler of men, viz., Dhritarashtra, and king Yudhishthira also, do?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: "तन्न पुत्ररन्नू, पौत्ररन्नू, संबंधिगळन्नू नोडिद जनाधिप धृतराष्ट्र मत्तु राजा युधिष्ठिररु एनु माडिदरु?"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: "आ महदाश्चर्यकरवाद पुत्रर पुनः दर्शनवन्नु कंड राजर्षि धृतराष्ट्रनु शोकवन्नु कळॆदुकॊंडु पुनः आश्रमक्कॆ आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् दृष्ट्वा महदाश्चर्यं पुत्राणां दर्शनं नृप।  
@@ -82,6 +97,11 @@ _वैशम्पायनजीने कहा—_ नरेश्वर! �
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Beholding that exceedingly wonderful sight, viz., the re-appearance of his children, the royal sage, Dhritarashtra, became divested of his grief and returned (from the banks of the Bhagirathi) to his retreat. The common people and all the great Rishis, dismissed by Dhritarashtra, returned to the places they respectively wished.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इतर जनरू, परमऋषिगळॆल्लरू, धृतराष्ट्रन अप्पणॆयन्नु पडॆदु इष्टबंदल्लिगॆ हॊरटुहोदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +129,11 @@ _वैशम्पायनजीने कहा—_ नरेश्वर! �
 The high-souled Pandavas, accompanied by their wives, and with a small retinue, went to the retreat of the high-souled monarch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म पांडवरु पत्नियरॊंदिगॆ मत्तु उळिदिद्द अल्प सैनिकरॊंदिगॆ महीपति धृतराष्ट्रनन्नु अनुसरिसि होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवास्तु महात्मानो लघुभूयिष्ठसैनिकाः ।  
@@ -132,6 +157,11 @@ The high-souled Pandavas, accompanied by their wives, and with a small retinue, 
 <details><summary>Ganguli</summary>
 
 Then Satyavati's son, who was honoured by regenerate Rishis and all other persons, arrived at the retreat, addressed Dhritarashtra, saying,--'O mighty-armed Dhritarashtra. O son of Kuru's race, listen to what I say.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आश्रमक्कॆ बंद धीमान् ब्रह्मर्षि लोकपूजित मुनि सत्यवतीपुत्रनु धृतराष्ट्रनिगॆ इंतॆंदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -160,6 +190,13 @@ Then Satyavati's son, who was honoured by regenerate Rishis and all other person
 <details><summary>Ganguli</summary>
 
 Thou hast heard diverse discourses from Rishis of great knowledge and sacred deeds, of wealth of penances and excellence of blood, of conversance with the Vedas and their branches, of piety and years, and of great eloquence. Do not set thy mind again on sorrow. He that is possessed of wisdom is never agitated at ill luck.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+"महाबाहो! कौरवनंदन! धृतराष्ट्र! केळु. पुण्यकर्मिगळू ज्ञानवृद्धरू आद ऋषिगळिंद नीनु केळिरुवॆ.
+
+श्रद्धावंत कुलवृद्धरिंदलू वेद-वेदांगगळन्नु तिळिदवरिंदलू, विविध कथॆगळन्नु हेळुव धर्मज्ञरिंदलू अनेक विषयगळन्नु तिळिदुकॊंडिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -191,6 +228,13 @@ Thou hast heard diverse discourses from Rishis of great knowledge and sacred dee
 Thou hast also heard the mysteries of the deities from Narada of celestial form. Thy children have all attained, through observance of Kshatriya practices, to that auspicious goal which is sanctified by weapons. Thou hast seen how they move about at will in great happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नादरू नीनु मनस्सन्नु शोकदल्लिरिसिकॊळ्ळबेड. दैविकवाद आगुहोगुगळ विषयक्कागि विद्वांसनु दुःखिसुवुदिल्ल. देवदर्शन नारदनिंद नीनु देवरहस्यवन्नु केळिरुवॆ.
+
+इवरॆल्लरू क्षत्रधर्मदिंद शस्त्रपूतरागि शुभगतिगळन्नु हॊंदिरुत्तारॆ. नीनु नोडिदंतॆ निन्न पुत्ररु स्वर्गदल्लि स्वेच्छाविहारिगळागिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतं देवरहस्यं ते नारदाद् देवदर्शनात् ॥ ८ ॥  
@@ -215,6 +259,11 @@ Thou hast also heard the mysteries of the deities from Narada of celestial form.
 <details><summary>Ganguli</summary>
 
 This Yudhishthira of great intelligence is awaiting thy permission, with all his brothers and wives and kinsmen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई धीमान् युधिष्ठिरनादरो ऎल्ल सहोदरू, पत्नियरू मत्तु सुहृदयरॊंदिगॆ निन्नन्ने सेविसुत्तिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -242,6 +291,11 @@ This Yudhishthira of great intelligence is awaiting thy permission, with all his
 Do thou dismiss him. Let him go back to his kingdom and rule it. They have passed more than a month in thus residing in the woods. The station of sovereignty should always be well guarded.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु ई वनदल्लि वासिसुत्ता ऒंदु तिंगळिगू हॆच्चागिहोयितु. स्वराज्यवन्नु आळलु अवनन्नु कळुहिसिकॊडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विसर्जयैनं यात्वेष स्वराज्यमनुशासताम् ।  
@@ -267,6 +321,11 @@ Do thou dismiss him. Let him go back to his kingdom and rule it. They have passe
 O king, O thou of Kuru's race, thy kingdom has many foes.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परंतप! नराधिप! राज्यवु यावागलू बहुशत्रुगळिंद कूडिरुवुदु, आदुदरिंद अदन्नु यावागलू प्रयत्नपूर्वकवागि रक्षिसबेकु!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद्धि नित्यं यत्नेन पदं रक्ष्यं नराधिप।  
@@ -286,6 +345,11 @@ O king, O thou of Kuru's race, thy kingdom has many foes.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अमितबुद्धि व्यासनु हीगॆ हेळलु राजा वाग्मी कौरवनु युधिष्ठिरनन्नु करॆयिसि, ई मातुगळन्नाडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -312,6 +376,11 @@ O king, O thou of Kuru's race, thy kingdom has many foes.'
 Thus addressed by Vyasa of incomparable energy, the Kuru king, well-versed in words, summoned Yudhishthira and said unto him,--'O Ajatasatru, blessings on thee!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+"अजातशत्रो! निनगॆ मंगळवागलि! सहोदररॊंदिगॆ नन्न ई मातन्नु केळु. महीपाल! निन्न अनुग्रहदिंद ईग शोकवु नम्मन्नु बाधिसुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजातशत्रो भद्रं ते शृणु मे भ्रातृभिः सह।  
@@ -334,6 +403,13 @@ Thus addressed by Vyasa of incomparable energy, the Kuru king, well-versed in wo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र! हिंदॆ नावु हस्तिनापुरदल्लि निन्नॊडनॆ हेगॆ रमिसुत्तिद्दॆवो हागॆये इल्लियू कूड संतोषदिंद इद्देवॆ. नन्नॊडनॆ प्रीतियिंद इद्दुकॊंडु नन्न रक्षकनागिद्दीयॆ.
+
+पुत्ररिंद पडॆयबेकाद फलवन्नु नानु संपूर्णवागि निन्निंद पडॆदिरुत्तेनॆ. ई विषयदल्लि ननगॆ अत्यंत प्रीतियुंटागिदॆ. महाबाहो! निन्नल्लि ननगॆ स्वल्पवू कोपविल्ल. पुत्र! आदुदरिंद नीनु तडमाडदे हस्तिनापुरक्कॆ प्रयाणमाडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रमे चाहं त्वया पुत्र पुरेव गजसाह्वये।  
@@ -355,6 +431,11 @@ Thus addressed by Vyasa of incomparable energy, the Kuru king, well-versed in wo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नन्नु नोडिकॊंडे इद्दरॆ नन्न तपस्सु हाळागिबिडुत्तदॆ. तपोयुक्तवाद ई शरीरवु निन्नन्नु नोडि पुनः नन्न गमनवन्नु तन्नत्त सॆळॆदिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +460,11 @@ Thus addressed by Vyasa of incomparable energy, the Kuru king, well-versed in wo
 <details><summary>Ganguli</summary>
 
 Do thou listen to me, with all thy brothers. Through thy grace, O king, grief no longer stands in my way. I am living as happily, O son, with thee here as if I were in the city called after the elephant. With thee as my protector, O learned one, I am enjoying all agreeable objects. I have obtained from thee all those services which a son renders to his sire. I am highly gratified with thee. I have not the least dissatisfaction with thee, O mighty-armed one. Go now, O son, without tarrying here any longer. Meeting with thee, my penances are being slackened. This my body, endued with penances, I have been able to sustain only in consequence of my meeting with thee. These two mothers of thine, subsisting now upon fallen leaves of trees, and observing vows similar to mine, will not live long.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न तायियराद गांधारि-कुंतियरू कूड नन्नंतॆये व्रतानुष्ठानगळल्लि तॊडगि ऒणगिद तरगॆलॆगळन्नु तिन्नुत्ता जीवन्नु धारणॆमाडिकॊंडिद्दरु. अवरु इन्नु बहुकाल बदुकिरलाररु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -408,6 +494,13 @@ Do thou listen to me, with all thy brothers. Through thy grace, O king, grief no
 Duryodhana and others, who have become denizens of the other world, have been seen by us, through the puissance of Vyasa's penances and through (the merit of) this my meeting with thee. O sinless one, the purpose of my life has been attained. I now wish to set myself to the practice of the austerest of penances. It behoveth thee to grant me permission.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न समागमदिंद मत्तु व्यासन तपोवीर्यदिंद बेरॆ लोकगळिगॆ होगिरुव दुर्योधनादिगळन्नु नोडियायितु.
+
+अनघ! इदरिंद नन्न जीवनवु सार्थकवायितु. ईग नानु उग्र तपस्सिनल्लि तॊडगुत्तेनॆ. इदक्कॆ नीनु अनुमतियन्नु नीडबेकु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनप्रभृतयो दृष्टा लोकान्तरं गताः।  
@@ -433,6 +526,11 @@ Duryodhana and others, who have become denizens of the other world, have been se
 <details><summary>Ganguli</summary>
 
 On thee now the obsequial cake, the fame and achievements, and the race of our ancestors, rest. O mighty-armed one, do thou then depart either tomorrow or this very day. Do not tarry, O son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! इंदु पितृगळिगॆ पिंडप्रदानवू कुलद कीर्तियू निन्नल्लिये नॆलॆसिवॆ. इंदु अथवा नाळॆ नीनु हस्तिनापुरक्कॆ प्रयाणबॆळॆसु. तडमाडबेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -464,6 +562,11 @@ O chief of Bharata's race, thou hast repeatedly heard what the duties are of kin
 "Vaisampayana continued, 'Unto the (old) monarch who said so, king Yudhishthira replied,--'O thou that art conversant with every rule of righteousness, it behoveth thee, not to cast me off in this way.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! विभो! नीनु अनेक प्रकारवाद राजनीतिगळन्नु केळि तिळिदुकॊंडिरुवॆ. निनगॆ उपदेशमाडलु ननगेनू काणुत्तिल्ल. नीनु ननगॆ बहळ उपकारवन्नॆसगिरुवॆ!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजनीतिः सुबहुशः श्रुता ते भरतर्षभ।  
@@ -489,6 +592,11 @@ O chief of Bharata's race, thou hast repeatedly heard what the duties are of kin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! हीगॆ हेळिद राजनिगॆ नृप युधिष्ठिरनु हेळिदनु: "धर्मज्ञ! निरपराधियाद नन्नन्नु परित्यजिसुवुदु सरियल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तवचनं तं तु नृपो राजानमब्रवीत्।  
@@ -512,6 +620,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 I am guilty of no fault. Let all my brothers and followers depart as they like. With steadfast vows I shall wait upon thee and upon these two mothers of mine.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बेकादरॆ नन्न ऎल्ल सहोदररू अनुचररॊंदिगॆ हस्तिनापुरक्कॆ हॊरटुहोगलि. नानु मात्र व्रतनिष्ठनागिद्दु निन्न मत्तु तायंदिर सेवॆयन्नु माडिकॊंडिरुत्तेनॆ."
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -543,6 +656,13 @@ Unto him Gandhari then said,--'O son, let it not be so. Listen, the race of Kuru
 "Vaisampayana continued,--'Thus addressed by Gandhari, King Yudhishthira, rubbing his eyes which were bathed in tears of affection, said these words of lament.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गांधारियु अवनिगॆ हेळिदळु: "पुत्र! नीनु हीगॆ हेळबारदु. नन्न मातन्नु केळु. कुरुकुल मत्तु नन्न मावन पिंडप्रदान इवॆल्लवुगळ जवाब्धारियू ईग निन्नदागिदॆ.
+
+पुत्र! इल्लियवरॆगॆ नम्मन्नु पूजिसिद्दु पर्याप्तवायितु. ईग हॊरडु. राजनु हेळिद कार्यवन्नु माडु. पुत्र! तंदॆय वचनवन्नु नीनु पालिसबेकु!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाचाथ गान्धारी मैवं पुत्र शृणुष्व च।  
@@ -570,6 +690,11 @@ Unto him Gandhari then said,--'O son, let it not be so. Listen, the race of Kuru
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गांधारियु हीगॆ हेळलु स्नेहभावदिंद कण्णीरन्नु सुरिसुत्ता रोदिसुव ध्वनियल्लि युधिष्ठिरनु कुंतिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स तु गान्धार्या कुन्तीमिदमभाषत।  
@@ -593,6 +718,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 'The king casts me off, as also Gandhari of great fame. My heart, however, is bound to thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+"राजनू यशस्विनी गांधारियू नन्नन्नु दूरमाडिद्दारॆ. नन्न चित्तवु निन्नल्लिये बद्धवागिदॆ. दुःखितनागि नानु हेगॆ होगलि?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -620,6 +750,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 How shall I, filled as I am with grief, leave thee?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मचारिणी! निन्न तपस्सिनल्लि विघ्नवन्नु तरलु बयसुवुदिल्ल. एकॆंदरॆ तपस्से हॆच्चिनदु. तपस्सिगिंत दॊड्डदु बेरॆ यावुदू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चोत्सहे तपोविघ्नं कर्तुं ते धर्मचारिणि।  
@@ -643,6 +778,11 @@ How shall I, filled as I am with grief, leave thee?
 <details><summary>Ganguli</summary>
 
 I do not, however, at the same time, venture to obstruct thy penances, O righteous lady. There is nothing higher than penances. It is by penances that one attains to the Supreme. O queen, my heart no longer turns as of old towards kingdom. My mind is wholly set upon penances now. The whole Earth is empty now. O auspicious lady, she does not please me any longer. Our kinsmen have been reduced in number. Our strength is no longer what it was before.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राणि! हिंदिनंतॆ ननगॆ राज्यदल्लियू मनस्सिल्लवागिदॆ. नन्न मनस्सु सर्वथा तपस्सिनल्लिये अनुरक्तवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -670,6 +810,11 @@ I do not, however, at the same time, venture to obstruct thy penances, O righteo
 The Panchalas have been wholly exterminated. They exist in name only. O auspicious lady, I do not behold any one that may assist as their re-establishment and growth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुभे! ई भूमियल्लवू ननगॆ शून्यवागिये तोरुत्तिदॆ. ननगॆ यावुदे रीतिय संतोषवन्नू नीडुत्तिल्ल. बांधवरॆल्लरू नाशहॊंदिदरु. हिंदिनंतॆ नावु बलशालिगळू आगि उळिदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शून्येयं च मही कृत्स्ना न मे प्रीतिकरी शुभे।  
@@ -693,6 +838,11 @@ The Panchalas have been wholly exterminated. They exist in name only. O auspicio
 <details><summary>Ganguli</summary>
 
 All of them have been consumed to ashes by Drona on the field of battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुभे! पांचालरु संपूर्णवागि नाशहॊंदिद्दारॆ. अवर कन्यॆयरु मात्र उळिदुकॊंडिद्दारॆ. अवर कुलवन्नु उद्धरिसुव ऒब्बनन्नू नानु काणुत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -720,6 +870,11 @@ All of them have been consumed to ashes by Drona on the field of battle.
 Those that remained were slain by Drona's son at night.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू युद्धदल्लि द्रोणनॊब्बनिंदले भस्मीभूतरादरु. अळिदुळिदवरन्नु द्रोणपुत्रनु रात्रियल्लि संहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे हि भस्मसान्नीतास्ते द्रोणेन रणाजिरे।  
@@ -745,6 +900,11 @@ Those that remained were slain by Drona's son at night.
 The Chedis and the Matsyas, who were our friends, no longer exist. Only the tribes of the Vrishnis are all that remain, Vasudeva having upheld them. Beholding only the Vrishnis I wish to live. My desire of life, however, is due to my wish of acquiring merit and not wealth or enjoyment. Do thou cast auspicious looks upon us all. To obtain thy sight will be difficult for us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नम्म संबंधिगळाद चेदिदेशदवरू मत्स्यदेशदवरू हिंदिनंतॆ ईग इल्ल. वासुदेवन परिग्रहदिंद केवल वृष्णिवंशवु सुरक्षितवागिदॆ. अवरन्नु नोडि धर्म-अर्थगळन्नु स्थापिसलु बयसुत्तेनॆ. बेरॆ याव कारणदिंदलू अल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चेदयश्चैव मत्स्याश्च दृष्टपूर्वास्तथैव नः।  
@@ -765,6 +925,11 @@ The Chedis and the Matsyas, who were our friends, no longer exist. Only the trib
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अम्म! नीनु नम्मन्नु मंगळदृष्टियिंद काणु. मुंदॆ निन्न दर्शनवु दुर्लभवे सरि. एकॆंदरॆ राजनु ईग तीव्र तपस्सन्नु आरंभिसुत्तिद्दानॆ."
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -792,6 +957,11 @@ The Chedis and the Matsyas, who were our friends, no longer exist. Only the trib
 The king will commence to practise the most austere and unbearable of penances.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद योधर नायक महाबाहु सहदेवनु व्याकुलदिंद कण्णीरु सुरिसुत्ता युधिष्ठिरनिगॆ ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा महाबाहुः सहदेवो युधां पतिः ॥ ३६ ॥  
@@ -817,6 +987,13 @@ The king will commence to practise the most austere and unbearable of penances.'
 <details><summary>Ganguli</summary>
 
 Hearing these words, that lord of battle, the mighty-armed Sahadeva, with eyes bathed in tears, addressed Yudhishthira, saying,--'O chief of Bharata's race, I dare not leave my mother. Do thou return to the capital soon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+"पार्थिवर्षभ! तायियन्नु बिट्टुहोगलु ननगॆ उत्साहविल्ल. नीनु बेगनॆ हॊरटुहोगु. नानु वनदल्लि तपस्सन्नु तपिसुत्तेनॆ.
+
+नानु इल्लिये तपस्सन्नाचरिसिकॊंडु राज मत्तु तायंदिरिब्बर पादशुश्रूषणॆयल्लि निरतनागि नन्न शरीरवन्नु शोषिसुत्तेनॆ!"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -847,6 +1024,13 @@ Hearing these words, that lord of battle, the mighty-armed Sahadeva, with eyes b
 I shall practise penances, O puissant one. Even here I shall emaciate my body by penances, engaged in serving the feet of the king and of these my mothers.' Unto that mighty-armed hero, Kunti, after an embrace, said--'Depart, O son. Do not say so. Do my bidding. Do all of you go hence. Let peace be yours. Ye sons, let happiness be yours. By your stay here, our penances will be obstructed. Bound by the ties of my affection for thee, I shall fall off from my high penances. Therefore, O son, leave us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कुंतियु आ महाभुजनन्नु आलंगिसि हेळिदळु: "पुत्र! नीनु होगबेकु. हागॆ हेळबेड! नन्न मातिनंतॆ माडु!
+
+पुत्ररे! निम्म प्रयाणवु मंगळमयवागलि. नीवु स्वस्थरागिरि! नीवॆल्लरू इल्लि इद्दरॆ नम्म तपस्सिगॆ भंगवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच ततः कुन्ती परिष्वज्य महाभुजम् ॥ ३९ ॥  
@@ -872,6 +1056,11 @@ I shall practise penances, O puissant one. Even here I shall emaciate my body by
 <details><summary>Ganguli</summary>
 
 Short is the period that we have of life, O thou of great puissance.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न स्नेहपाशद बंधनक्कॆ सिलुकि नानु श्रेष्ठ तपस्सिनिंद वंचितळादेनु. आदुदरिंद पुत्रक! प्रभो! नीनू हॊरटुहोगु. व्यर्थ कालकळॆयबेड!"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -900,6 +1089,11 @@ Short is the period that we have of life, O thou of great puissance.'
 By these and diverse other speeches of Kunti, the minds of Sahadeva and king Yudhishthira were composed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! हीगॆ कुंतियु अनेक प्रकारवागि समाधानवन्नु हेळि सहदेवन, अदरल्लियू विशेषवागि युधिष्ठिरन मनस्सन्नु, हस्तिनावतिगॆ तॆरळुवंतॆ माडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं संस्तम्भितं वाक्यैः कुन्त्या बहुविधैर्मनः ॥ ४२ ॥  
@@ -923,6 +1117,11 @@ By these and diverse other speeches of Kunti, the minds of Sahadeva and king Yud
 <details><summary>Ganguli</summary>
 
 Those foremost ones of Kuru's race, having received the permission of their mother as also of the (old) monarch, saluted the latter and began to take his leave.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तायियिंद अनुज्ञातराद कुरुपुंगवरु राजा कुरुश्रेष्ठनन्नु अभिवंदिसि अवनिंद बीळ्कॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -950,6 +1149,11 @@ Those foremost ones of Kuru's race, having received the permission of their moth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+"राजन्! निन्न शुभ आशीर्वादगळिंद आनंदितरागि नावु होगुत्तिद्देवॆ. राजन्! निन्न अप्पणॆयादरॆ बेसरविल्लदे नावु होगुत्तेवॆ."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्यं प्रतिगमिष्यामः शिवेन प्रतिनन्दिताः ॥ ४४ ॥  
@@ -975,6 +1179,11 @@ _युधिष्ठिर बोले—_ महाराज! आपके �
 "Yudhishthira said, 'Gladdened by auspicious blessings, we shall return to the capital. Indeed, O king, having received thy permission, we shall leave this retreat, freed from every sin.' Thus addressed by the high-souled king Yudhishthira the just, that royal sage, viz., Dhritarashtra, blessed Yudhishthira and gave him permission. The king comforted Bhima, that foremost of all persons endued with great strength.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म धर्मराजनु हीगॆ हेळलु राजर्षि धृतराष्ट्रनु युधिष्ठिरनिगॆ जय-आशीर्वचनगळन्नित्तु हॊरडलु अनुमतियन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स राजर्षिर्धर्मराज्ञा महात्मना ॥ ४५ ॥  
@@ -998,6 +1207,11 @@ _युधिष्ठिर बोले—_ महाराज! आपके �
 <details><summary>Ganguli</summary>
 
 Endued with great energy and great intelligence, Bhima showed his submissiveness to the king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव धृतराष्ट्रनु बलिगळल्लि श्रेष्ठ भीमनन्नु संतविसिदनु. उत्तम मेधावियू वीर्यवाननू आद भीमनू कूड अवन सांत्वनवन्नु स्वीकरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1027,6 +1241,15 @@ Endued with great energy and great intelligence, Bhima showed his submissiveness
 <details><summary>Ganguli</summary>
 
 Embracing Arjuna and clasping those foremost of men, viz., the twins also, and blessing them repeatedly, the Kuru king gave them permission to depart. They worshipped the feet of Gandhari and received her blessings also. Their mother Kunti then smelt their heads, and dismissed them. They then circumambulated the king like calves, when prevented from sucking their dams. Indeed, they repeatedly walked round him, looking steadfastly at him. Then all the ladies of the Kaurava household, headed by Draupadi, worshipped their father-in-law according to the rites laid down in the scriptures, and took his leave. Gandhari and Kunti embraced each of them, and blessing them bade them go.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य धृतराष्ट्रनु अर्जुन मत्तु पुरुषर्षभ यमळरन्नू बिगिदप्पि अभिनंदिसि हॊरडलु अनुमतियन्नित्तनु.
+
+गांधारिय पादगळिगॆ वंदिसि अवरु अवळ अनुज्ञॆयन्नू पडॆदुकॊंडरु. कुंतियु नृप युधिष्ठिरनन्नु आलंगिसि आघ्राणिसिदळु.
+
+हालुकुडियुव करुवन्नु हिंदक्कॆ सॆळॆदंतॆल्ला अदु पुनः पुनः तायिय कडॆ नोडुवंतॆ पांडवरॆल्लरू पुनः पुनः अवरन्ने नोडुत्ता धृतराष्ट्र, गांधारी मत्तु कुंतियरिगॆ प्रदक्षिण नमस्कारगळन्नु माडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1060,6 +1283,11 @@ Embracing Arjuna and clasping those foremost of men, viz., the twins also, and b
 Their mothers-in-law instructed them as to how they should conduct themselves. Obtaining leave, they then departed, with their husbands. Then loud sounds were heard, uttered by the charioteers that said,--'Yoke, yoke,'--as also of camels that grunted aloud and of steeds that neighed briskly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये साध्वी द्रौपदी मत्तु कौरव नारियरॆल्लरू न्यायवत्तागि मावनिगॆ नमस्करिसिदरु. आ अनिंदितॆयरु अत्तॆयरिब्बरन्नू आलंगिसि अभिनंदिसि, माडबेकाद कर्तव्यगळन्नु केळि तिळिदुकॊंडु अवर अनुमतियन्नु पडॆदु, गंडंदिरॊडनॆ हस्तिनापुरक्कॆ हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपदीप्रमुखाश्चैव सर्वाः कौरवयोषितः ॥ ५० ॥  
@@ -1091,6 +1319,13 @@ King Yudhishthira, with his wives and troops and all his kinsmen, set out for Ha
 [^g15_15_36_5_n1]: Nripam pradakshinam chakru is the construction. Nivarana has snanapanat understood after it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कुदुरॆगळन्नु रथगळिगॆ कट्टि ऎन्नुव सूतर निनादवू, ऒंटॆगळ कूगू, कुदुरॆगळ हेषारववू केळिबंदितु.
+
+अनंतर राजा युधिष्टिरनु पत्नियरॊंदिगॆ, सैनिकरॊडनॆ मत्तु बांधवरन्नॊडगूडि पुनः हस्तिनापुर नगरक्कॆ आगमिसिदनु."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रजज्ञे निनदः सूतानां युज्यतामिति ॥ ५२ ॥  
@@ -1102,6 +1337,13 @@ King Yudhishthira, with his wives and troops and all his kinsmen, set out for Ha
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर सारथियोंने ‘रथ जोतो, रथ जोतो’ की पुकार मचायी। फिर ऊँटोंके चिग्घाड़ने और घोड़ोंके हिनहिनानेकी आवाज हुई। इसके बाद अपने घरकी स्त्रियों, भाइयों और सैनिकोंके साथ राजा युधिष्ठिर पुनः हस्तिनापुर नगरको लौट आये॥५२-५३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि आश्रमवासिकपर्वदल्लि पुत्रदर्शनपर्वदल्लि युधिष्ठिरप्रत्यागम ऎन्नुव नल्वत्नाल्कने अध्यायवु.  
+इदु श्री महाभारतदल्लि आश्रमवासिकपर्वदल्लि पुत्रदर्शनपर्ववु।  
+इदूवरॆगिन ऒट्टु महापर्वगळु – 14/18, उपपर्वगळु-91/100, अध्यायगळु-1975/1995, श्लोकगळु-73120/73784
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

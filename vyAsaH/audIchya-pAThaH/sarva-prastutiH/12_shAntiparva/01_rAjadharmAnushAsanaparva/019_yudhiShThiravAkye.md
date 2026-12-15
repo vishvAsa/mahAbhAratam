@@ -14,6 +14,11 @@ title_full = "019 युधिष्ठिरद्वारा अपने म
 
 युधिष्ठिरद्वारा अपने मतकी यथार्थताका प्रतिपादन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनु तन्न मतवन्नु यतार्थवागि प्रतिपादिसिदुदु (1-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "019 युधिष्ठिरद्वारा अपने म
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'I am conversant with both the Vedas and the scriptures that lead to the attainment of Brahma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “अय्या! नानु अपर मत्तु पर शास्त्रगळॆरडन्नू तिळिदुकॊंडिद्देनॆ. कर्मवन्नु माडु मत्तु त्यजिसु इवॆरडू वेदवचनगळे!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _युधिष्ठिर बोले—_ तात! मैं धर्म 
 In the Vedas there are precepts of both kinds, viz., those that inculcate action and those that inculcate renouncement of action. The scriptures are confounding and their conclusions are based upon reasons. The truth, however, that is in the Mantras, is duly known to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विरोधाभासवादंतॆ चित्रितवागिरुव ई शास्त्रवाक्यगळन्नु अवुगळ कारण-निश्चयगळॊंदिगॆ यथाविधियागि नानु तिळिदुकॊंडिरुवॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आकुलानि च शास्त्राणि हेतुभिश्चिन्तितानि च।  
@@ -92,6 +107,11 @@ In the Vedas there are precepts of both kinds, viz., those that inculcate action
 <details><summary>Ganguli</summary>
 
 Thou art conversant only with weapons and observant of the practices of heroes. Thou art unable to understand truly the sense of the scriptures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनादरो केवल अस्त्रगळन्नु तिळिदवनु. वीरव्रतानुष्ठानदल्लिरुववनु. शास्त्रार्थवन्नु तत्त्वतः तिळिदुकॊळ्ळलु नीनु ऎंदिगू समर्थनल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -124,6 +144,11 @@ Thou art conversant only with weapons and observant of the practices of heroes. 
 If thou wert really acquainted with duty, then thou couldst have understood that words such as these ought not to have been addressed to me by even one possessed of the clearest insight into the meaning of the scriptures and acquainted with the truths of religion. That, however, which thou hast said unto me, induced by fraternal affection, has been fit and proper, O son of Kunti!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु शास्त्रगळ सूक्ष्मार्थगळन्नु कंडुकॊंडिद्दरॆ मत्तु धर्मनिश्चयगळ कोविदनागिद्दरॆ, धर्मवन्नु कंडुकॊंडिद्दरॆ नीनू कूड ननगॆ ई मातुगळन्नाडुत्तिरलिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शास्त्रार्थसूक्ष्मदर्शी यो धर्मनिश्चयकोविदः ।  
@@ -147,6 +172,11 @@ If thou wert really acquainted with duty, then thou couldst have understood that
 <details><summary>Ganguli</summary>
 
 I am, for that, pleased with thee, O Arjuna!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुन! कौंतेय! अण्णन सुहृदयवन्नु ताळि नीनु हेळिद न्यायवू युक्तवू आद मातिनिंद संतोषगॊंडिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -174,6 +204,11 @@ I am, for that, pleased with thee, O Arjuna!
 There is no one equal to thee in the three worlds in all duties connected with battle and in skill in respect of diverse kinds of acts. Thou mayst, therefore, speak of the subtleties connected with those subjects,--subtleties, that is, that are impenetrable by others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धधर्मद सर्व क्रियॆगळल्लि मत्तु नैपुण्यतॆयल्लि निन्न समनागिरुववरु मूरु लोकगळल्ले यारू इल्लवॆंदु तिळियुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युद्धधर्मेषु सर्वेषु क्रियाणां नैपुणेषु च।  
@@ -197,6 +232,11 @@ There is no one equal to thee in the three worlds in all duties connected with b
 <details><summary>Ganguli</summary>
 
 It behoveth thee not, however, O Dhananjaya, to doubt my intelligence. Thou art conversant with the science of battle, but thou hast never waited upon the aged. Thou knowest not the conclusions arrived at by those that have studied the subject in brief and detail.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनंजय! आदरॆ नीनु ईग हेळिरुव धर्मसूक्ष्मद मातुगळु नन्न बुद्धिगॆ तिळियलिल्ल ऎंदु शंकिसबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -224,6 +264,11 @@ It behoveth thee not, however, O Dhananjaya, to doubt my intelligence. Thou art 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु युद्धशास्त्रवन्नु मात्रवे तिळिदिरुवॆ. नीनॆंदू वृद्धर सेवॆयन्नु माडिदवनल्ल. आदुदरिंद संक्षिप्तवागियू विस्तारवागियू इरुव धर्म निश्चयवु निनगॆ तिळियलारदु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युद्धशास्त्रविदेव त्वं न वृद्धाः सेवितास्त्वया।  
@@ -247,6 +292,11 @@ It behoveth thee not, however, O Dhananjaya, to doubt my intelligence. Thou art 
 <details><summary>Ganguli</summary>
 
 Even this is the conclusion of intelligent men whose understanding are bent on achieving salvation, viz., that amongst ascetic penances, renunciation, and knowledge of Brahma, the second is superior to the first, and the third is superior to the second. This, however, that thou thinkest, viz., that there is nothing superior to wealth, is an error.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! तपस्सु-त्याग मत्तु ब्रह्मज्ञान इवु श्रेयस्करवॆंदु तिळिदवर निश्चय. ई मूररल्लि मॊदलनॆयदक्किंतलू ऎरडनॆयदु श्रेष्ठवु मत्तु ऎरडनॆयदक्किंतलू मूरनॆयदु श्रेष्ठवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -280,6 +330,11 @@ Even this is the conclusion of intelligent men whose understanding are bent on a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! धनक्किंतलू मिगिलादुदु इल्लवॆंदु निन्न अभिप्रायवागिदॆ. आदरॆ, अदु प्रधानवादुदल्लवॆन्नुवुदन्नु नानु निनगॆ हेळुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्त्वेतन्मन्यसे पार्थ न ज्यायोऽस्ति धनादिति।  
@@ -303,6 +358,11 @@ Even this is the conclusion of intelligent men whose understanding are bent on a
 <details><summary>Ganguli</summary>
 
 I will convince thee of it, so that wealth may not again appear to thee in that light.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तपस्सु मत्तु स्वाध्यायगळल्लि निरतराद धार्मिक जनरु काणसिगुत्तारॆ. तपस्सिनिंद युक्तराद ऋषिगळिगॆ सनातन लोकगळु दॊरॆयुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -333,6 +393,13 @@ I will convince thee of it, so that wealth may not again appear to thee in that 
 <details><summary>Ganguli</summary>
 
 All men that are righteous are seen to be devoted to ascetic penances and the study of the Vedas. The Rishis also, that have many eternal regions for them, have the merit of penances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुगळे इल्लद अन्य धीर वनवासिगळु बहळ काल धनविल्लदे स्वाध्यायदल्लि निरतरागिद्दुकॊंडु स्वर्गक्कॆ होगुत्तारॆ. [^bmr_12_019_19_1]
+
+[^bmr_12_019_19_1]: भारतदर्शनदल्लि अजातशत्रवो ऎंदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -371,6 +438,13 @@ All men that are righteous are seen to be devoted to ascetic penances and the st
 Others possessed of tranquillity of soul, having no enemies, and dwelling in the woods, have, through penances and study of the Vedas, proceeded to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनेक आर्यरु विषयनिग्रहद मूलक मौढ्यद कत्तलॆयन्नु त्यजिसि उत्तर[^bmr_12_019_19_2] मार्गवागि उत्तम लोकगळिगॆ होगिद्दारॆ.
+
+[^bmr_12_019_19_2]: देवयानद मूलक
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तरेण तु पन्थानमार्या विषयनिग्रहात्।  
@@ -401,6 +475,13 @@ Others possessed of tranquillity of soul, having no enemies, and dwelling in the
 Pious men, by restraining desire for worldly possessions, and casting off that darkness which is born of folly, proceed northward (i.e., by luminous paths) to the regions reserved for practisers of renunciation. The path that lies to the south and that leads to regions of light (i.e., lunar regions), are reserved for men devoted to action. These are attained by persons subject to birth and death. That end, however, which persons desirous of salvation have before their eyes, is indescribable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दक्षिण[^bmr_12_019_19_3] मार्गदल्लि तोरुव प्रकाशमान लोकगळु सदा श्मशान यात्रॆगळन्नु माडुत्तिरुव क्रियावंतरिगिरुववु.
+
+[^bmr_12_019_19_3]: पितृमार्ग .
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दक्षिणेन तु पंथानं यं भास्वन्तं प्रचक्षते।  
@@ -429,6 +510,13 @@ Pious men, by restraining desire for worldly possessions, and casting off that d
 <details><summary>Ganguli</summary>
 
 Yoga is the best means for attaining to it. It is not easy to explain it (to thee). Those that are learned live, reflecting on the scriptures from desire of finding what is unreal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मोक्षिणिगळु याव मार्गदल्लि होदरॆन्नुवुदन्नु निर्धिष्ठवागि हेळुवुदु कष्ट. आदुदरिंद त्यागवु प्रधानवादुदु. आदरॆ अदन्नु तिळिदुकॊळ्ळुवुदु कष्ट. [^bmr_12_019_19_4]
+
+[^bmr_12_019_19_4]: भारत दर्शनदल्लि तस्माद्योगः ऎंदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -464,6 +552,11 @@ Yoga is the best means for attaining to it. It is not easy to explain it (to the
 They are, however, often led away to this and to that in the belief that the object of their search exists in this and that.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विद्वांसरु ऒंदॆडॆ सेरि शास्त्रगळ सारासारगळन्नु परिशीलिसि इवुगळल्लि यावुदरिंद ब्रह्मसाक्षात्कारवु साध्य ऎन्नुवुदन्नु अवलोकिसिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुस्मृत्य तु शास्त्राणि कवयः समवस्थिताः।  
@@ -492,6 +585,11 @@ They are, however, often led away to this and to that in the belief that the obj
 <details><summary>Ganguli</summary>
 
 Having mastered, however, the Vedas, the Aranyakas, and the other scriptures, they miss the real, like men failing to find solid timber in an uprooted banana plant. Some there are who., disbelieving in its unity, regard the Soul, that dwells in this physical frame consisting of the five elements, to be possessed of the attributes of desire and aversion (and others). Incapable of being seen by the eye, exceedingly subtle, and inexpressible by words, it revolves in a round (of re-births) among the creatures of the earth, keeping before it that which is the root of action.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कडिदुरुळिसिद बाळॆय दिंडिनल्लि सारवन्नु काणदंतॆ वेदवादगळन्नू दाटि मुंदॆ होगि शास्त्र-अरण्यकगळन्नु परिशीलिसिदरू अवुगळल्लि अवरु सारवन्नु काणलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -524,6 +622,11 @@ Having mastered, however, the Vedas, the Aranyakas, and the other scriptures, th
 Having made the Soul advance towards itself which is the spring of every kind of blessedness, having restrained all desires of the mind, and having cast off all kinds of action, one may become perfectly independent and happy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु पंचभौतिकवाद ई शरीरदल्लिरुव आत्मनु स्वभावतः इच्छॆ-द्वेषगळिंद कूडिदवनु ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैकान्तव्युदासेन शरीरे पाञ्चभौतिके ।  
@@ -549,6 +652,11 @@ Having made the Soul advance towards itself which is the spring of every kind of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ ई आत्मवु कण्णिगॆ काणिसुवुदिल्ल. मातिन मूलक वर्णिसलागुवुदिल्ल. अदर ऎदुरिरुव कर्मकारणगळु जीविगळल्लि परिवर्तनॆ हॊंदुत्तिरुत्तवॆये हॊरतु आत्मवु परिवर्तितवागदक्कुदल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्राह्यं चक्षुषा सूक्ष्ममनिर्देश्यं च तद्‌गिरा।  
@@ -573,6 +681,11 @@ Having made the Soul advance towards itself which is the spring of every kind of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्सन्नु कल्याणमार्गदल्लि तॊडगिसि, मनस्सिन बायारिकॆयन्नु निग्रहिसिकॊंडु कर्मगळ परंपरॆयन्नु त्यजिसि निरालंबनागिरुववने परम सुखियु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -602,6 +715,11 @@ Having made the Soul advance towards itself which is the spring of every kind of
 <details><summary>Ganguli</summary>
 
 When there is such a path that is trod by the righteous and that is attainable by Knowledge, why, O Arjuna, dost thou applaud wealth which is full of every kind of calamity?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुन! साधुगळु बळसुव ई सूक्ष्मगम्य मार्गविरुवाग अनर्थवागिरुव अर्थवन्नेकॆ नीनु प्रशंसिसुत्तिरुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -634,6 +752,11 @@ When there is such a path that is trod by the righteous and that is attainable b
 Men of olden times that were conversant with the scriptures, O Bharata,--men that were always engaged in gifts and sacrifice and action, were of this opinion. O Bharata! There are some fools who, accomplished in the science of argumentation, deny the existence of the Soul, in consequence of the strength of their convictions of a previous life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! नित्यवू यज्ञ-दान कर्मगळल्लि निरतरागिद्द हिंदिन शास्त्रविद्वांस जनरू ई विषयदल्लि इदे अभिप्रायवन्नु ताळिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वशास्त्रविदोऽप्येवं जनाः पश्यन्ति भारत।  
@@ -658,6 +781,11 @@ Men of olden times that were conversant with the scriptures, O Bharata,--men tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ कारणगळन्नु तिळिदुकॊंडिरुव पंडितरू कूड तम्म हिंदिन दृढसंस्कारदिंद प्रभावितरागि दुरावर्त मूढरागि इदु हागल्ल ऎंदु वादिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -687,6 +815,11 @@ Men of olden times that were conversant with the scriptures, O Bharata,--men tha
 <details><summary>Ganguli</summary>
 
 It is very difficult to make them accept this truth about final emancipation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आत्मन अमृतत्ववन्नु ऒप्पिकॊळ्ळदे बहुविद्वांसरू जनसंसदिगळल्लि अनृतवादिगळागि इडी भूमियन्नु संचरिसुत्तिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -720,6 +853,11 @@ It is very difficult to make them accept this truth about final emancipation.
 Those wicked men, though possessed of great learning, travel all over the earth, making speeches in assemblies, and deprecating the true doctrine about emancipation. O Partha, who else will succeed in understanding that which we do not understand?' Indeed, (as those men cannot understand the true meaning of the scriptures), similarly they cannot succeed in knowing those wise and pious persons that are truly great and that have deep acquaintance with the scriptures. O son of Kunti, men acquainted with truth obtain Brahma by asceticism and intelligence, and great happiness by renunciation.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंथवरन्नु नावे तिळियलारॆवु ऎंदादमेलॆ साधारण मनुष्यरु ताने हेगॆ तिळिदुकॊळ्ळुत्तारॆ? महा प्राज्ञराद साधु शास्त्रपंडितरू इद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थ यान्न विजानीमः कस्तान् ज्ञातुमिहार्हति।  
@@ -751,6 +889,11 @@ Those wicked men, though possessed of great learning, travel all over the earth,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! बुद्धियिंद महत्तन्नु तिळिदुकॊंडवनु महा तपस्सिन फलवन्नु पडॆयुत्तानॆ. तत्त्वविदनु सदा त्यागदिंद सुखवन्नु हॊंदुत्तानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसा महदाप्नोति बुद्ध्या वै विन्दते महत्।  
@@ -760,6 +903,11 @@ Those wicked men, though possessed of great learning, travel all over the earth,
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कुन्तीनन्दन! तत्त्ववेत्ता पुरुष तपस्याद्वारा महान् पदको प्राप्त कर लेता है, ज्ञानयोगसे उस परमतत्त्वको उपलब्ध कर लेता है और स्वार्थत्यागके द्वारा सदा नित्य सुखका अनुभव करता रहता है॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि युधिष्ठिरवाक्य ऎन्नुव हत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

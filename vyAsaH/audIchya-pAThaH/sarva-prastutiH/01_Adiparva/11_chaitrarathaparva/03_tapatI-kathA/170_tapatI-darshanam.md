@@ -18,6 +18,11 @@ title_full = "170 सूर्यकन्या तपतीको देखक
 
 सूर्यकन्या तपतीको देखकर राजा संवरणका मोहित होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तन्नन्नु तापत्य ऎंदु करॆदुदर कारणवन्नु अर्जुननु केळलु गंधर्वनु पुरुवंशज संवरणनु सूर्यपुत्रि तपतियन्नु मोहिसिदुदर कुरितु हेळिदुदु (1-41).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "170 सूर्यकन्या तपतीको देखक
 (Chaitraratha Parva continued)
 
 "Arjuna said, 'Thou hast addressed me (more than once) as Tapatya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “नीनु ननगॆ तापत्य ऎन्नुव मातिनिंद संबोधिसिद्दीयल्ल. आ तापत्यद अर्थवन्नु तिळियलु बयसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _अर्जुनने कहा—_ गन्धर्व! तुमने �
 <details><summary>Ganguli</summary>
 
 I therefore wish to know what the precise significance of this word is, O virtuous Gandharva, being sons of Kunti, we are, indeed, Kaunteyas. But who is Tapati that we should be called Tapatyas?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नावु हेगॆ कौंतेयरॆंदु करॆदुकॊळ्ळल्पट्टिद्देवो हागॆ तापत्य ऎंदु करॆदॆयल्ल आ तपतियु यारु मत्तु अवर मक्कळु यारु ऎंदु तिळियलु बयसुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -102,6 +117,11 @@ I therefore wish to know what the precise significance of this word is, O virtuo
 "The Gandharva said, 'O son of Pritha, O foremost of all intelligent men, I will duly recite to you in full this charming narrative.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कुंतीपुत्र धनंजयन ई मातुगळन्नु केळिद गंधर्वनु त्रिलोकविश्रुत कथॆयन्नु हेळलु तॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स गन्धर्वः कुन्तीपुत्रं धनंजयम्।  
@@ -134,6 +154,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वनु हेळिदनु: “धर्मभृतरल्लि श्रेष्ठ पार्थ! अखिल धर्मगळिंदॊडगूडिद आ मनोरम कथॆयन्नु नडॆदंतॆ हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्त ते कथयिष्यामि कथामेतां मनोरमाम्।  
@@ -157,6 +182,11 @@ _गन्धर्व बोला—_ समस्त बुद्धिमा
 <details><summary>Ganguli</summary>
 
 O, listen with attention to what I say in explanation of why I have addressed thee as Tapatya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नन्नु एकॆ तापत्य ऎंदु करॆदॆ ऎन्नुवुदन्नु हेळुत्तेनॆ. एकाग्रचित्तनागि नन्नन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -184,6 +214,13 @@ O, listen with attention to what I say in explanation of why I have addressed th
 <details><summary>Ganguli</summary>
 
 That one in heaven who pervadeth by his light the whole firmament had a daughter named Tapati equal unto himself. Tapati, the daughter of the god Vivaswat, was the younger sister of Savitri, and she was celebrated throughout the three worlds and devoted to ascetic penances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दिवियल्लिद्दुकॊंडु नाकदवरॆगू तन्न तेजस्सिनिंद बॆळगिसुववनिगॆ तपती ऎंब हॆसरिन असदृशि मगळिद्दळु.
+
+कौंतेय! सावित्रियिंद विवस्वतनल्लि हुट्टिद ई तपतियु मूरू लोकगळल्लि तपस्सिनिंद युक्तळागि विश्रुतळागिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -218,6 +255,11 @@ That one in heaven who pervadeth by his light the whole firmament had a daughter
 There was no woman amongst the celestials, the Asuras, the Yakshas, the Rakshasas, the Apsaras, and the Gandharvas, who was equal to her in beauty. Of perfect, symmetrical and faultless features, of black and large eyes, and in beautiful attire, the girl was chaste and of perfect conduct.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारे देवियागली, असुरियागली, यक्षियागली, राक्षसियागली, अप्सरॆयागली, गंधर्वियागली अवळष्टु रूपवंतळागिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न देवी नासुरी चैव न यक्षी न च राक्षसी।  
@@ -243,6 +285,13 @@ There was no woman amongst the celestials, the Asuras, the Yakshas, the Rakshasa
 <details><summary>Ganguli</summary>
 
 And, O Bharata, seeing her Savitri (the sun) thought that there was none in the three worlds who, for his beauty, accomplishments, behaviour, and learning, deserved to be her husband.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ भामिनियु सुविभक्तळागिद्दळु (अवळ देहवु अळतॆयल्लि ऒळ्ळॆयदागिद्दित्तु), अनवद्यांगियागिद्दळु, कप्पाद अगल कण्णुगळुळ्ळवळागिद्दळु, ऒळ्ळॆय नडतॆयुळ्ळवळागिद्दळु, साध्वियागिद्दळु मत्तु सुंदर वेष भूषणगळन्नु धरिसुत्तिद्दळु.
+
+भारत! सवितुवु रूप, शील, कुल मत्तु कलिकॆ यावुदरल्लियू अवळ सदृशरादवनु ई मूरू लोकगळल्लि यारू इल्ल ऎंब अभिप्रायक्कॆ बंदिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -280,6 +329,11 @@ And, O Bharata, seeing her Savitri (the sun) thought that there was none in the 
 Beholding her attain the age of puberty and, therefore, worthy of being bestowed on a husband, her father knew no peace of mind, always thinking of the person he should select.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळु यौवनवन्नु हॊंदलु मगळन्नु कॊडबेकु ऎन्नुवुदन्नु नोडिद अवनु अवळ मदुवॆय कुरितु योचिसुत्ता चिंतॆगॊळगादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्राप्तयौवनां पश्यन् देयां दुहितरं तु ताम्।  
@@ -303,6 +357,11 @@ Beholding her attain the age of puberty and, therefore, worthy of being bestowed
 <details><summary>Ganguli</summary>
 
 At that time, O son of Kunti, Riksha's son, that bull amongst the Kurus, the mighty king Samvarana, was duly worshipping Surya with offerings of Arghya and flower-garlands and scents, and with vows and fasts and ascetic penances of various kinds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! आग अर्क्षपुत्र कुरुऋषभ बलशालि राज संवरणनु सदा अर्घ्य मालॆ उपहारगळिंद, उपवास व्रतगळिंद मत्तु विविध तपस्सुगळिंद नियमबद्धनागि सूर्याराधनॆयल्लि तॊडगिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -332,6 +391,11 @@ At that time, O son of Kunti, Riksha's son, that bull amongst the Kurus, the mig
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ पौरवनंदननु विनयदिंद, अहंकारविल्लदॆ शुचिर्भूतनागि भक्तियिंद आ अंशुमंतनन्नु पूजिसुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +432,11 @@ At that time, O son of Kunti, Riksha's son, that bull amongst the Kurus, the mig
 Indeed, Samvarana was worshipping Surya constantly in all his glory, with devotion and humility and piety. And beholding Samvarana conversant with all rules of virtue and unequalled on earth for beauty, Surya regarded him as the fit husband for his daughter, Tapati. And, O thou of Kuru's race, Vivaswat then resolved to bestow his daughter on that best of kings, viz., Samvarana, the scion of a race of world-wide fame. As Surya himself in the heavens filleth the firmament with his splendour, so did king Samvarana on earth fill every region with the splendour of his good achievements.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कृतज्ञनू, धर्मज्ञनू, भुमियल्लिये रूपदल्लि असदृशनू आद संवरणनु तपतिगॆ सदृश पतियॆंदु सूर्यनु अभिप्रायपट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कृतज्ञं धर्मज्ञं रूपेणासदृशं भुवि।  
@@ -388,6 +457,11 @@ Indeed, Samvarana was worshipping Surya constantly in all his glory, with devoti
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! आग अवनु तन्न कन्यॆयन्नु विश्रुत अभिजन नृपोत्तम संवरणनिगॆ कॊडलु इच्छिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दातुमैच्छत् ततः कन्यां तस्मै संवरणाय ताम्।  
@@ -407,6 +481,11 @@ Indeed, Samvarana was worshipping Surya constantly in all his glory, with devoti
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दिवियल्लि दीप्तांशुवु तन्न तेजस्सिनिंद हेगॆ बॆळगुत्तानो हागॆ भुवियल्लि महीपाल संवरणनु बॆळगुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -439,6 +518,11 @@ Indeed, Samvarana was worshipping Surya constantly in all his glory, with devoti
 And all men, O Partha, except Brahmanas, worshipped Samvarana. Blest with good luck, king Samvarana excelled Soma in soothing the hearts of friends and Surya in scorching the hearts of foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मवादिगळु हेगॆ उदयिसुत्तिरुव आदित्यनन्नु अर्चिसुत्तारो हागॆ पार्थ! ब्राह्मणरे मॊदलाद प्रजॆगळु संवरणनन्नु पूजिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथार्चयन्ति चादित्यमुद्यन्तं ब्रह्मवादिनः ।  
@@ -458,6 +542,11 @@ And all men, O Partha, except Brahmanas, worshipped Samvarana. Blest with good l
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ श्रीमान् नृपतियु तन्न सुहृदयरिगॆ कांतियल्लि सोमनंतिद्दनु मत्तु दुहृदयरिगॆ तेजस्सिनल्लि आदित्यनंतिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -502,6 +591,11 @@ And all men, O Partha, except Brahmanas, worshipped Samvarana. Blest with good l
 And, O Kaurava, Tapana (Surya) himself was resolved upon bestowing his daughter Tapati upon king Samvarana, who was possessed of such virtues and accomplishments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव! ई रीतिय गुण चारित्र्यवुळ्ळ नृपतिगॆ स्वयं तपनने तपतियन्नु कॊडलु निश्चयिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवंगुणस्य नृपतेस्तथावृत्तस्य कौरव ।  
@@ -525,6 +619,11 @@ And, O Kaurava, Tapana (Surya) himself was resolved upon bestowing his daughter 
 <details><summary>Ganguli</summary>
 
 "Once on a time, O Partha, king Samvarana, endued with beauty (of person) and immeasurable prowess, went on a hunting expedition to the under-woods on the mountain-breast.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! हीगिरलु भूवियल्लिये अत्यंत प्रसिद्ध आ श्रीमान् राजनु ऒम्मॆ बेटॆयाडलु पर्वतद उपवनवॊंदक्कॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -554,6 +653,13 @@ And, O Kaurava, Tapana (Surya) himself was resolved upon bestowing his daughter 
 While wandering in quest of deer, the excellent steed the king rode, overcome, O Partha, with hunger, thirst and fatigue, died on the mountains.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! बेटॆयाडुत्तिरुवाग आ राजन अप्रतिम कुदुरॆयु हसिवु, बायारिकॆ मत्तु आयासगळिंद बळलि अल्लिये बिद्दु सत्तुहोयितु.
+
+पार्थ! कुदुरॆयु सायलु नृपनु नडॆदुकॊंडे आ गिरियमेलॆ होदनु. अल्लि अवनु लोकदल्लिये असदृषि आयतलोचनॆ कन्यॆयोर्वळन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चरतो मृगयां तस्य क्षुत्पिपासासमन्वितः।  
@@ -575,6 +681,11 @@ While wandering in quest of deer, the excellent steed the king rode, overcome, O
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवनु ऒब्बने इद्दनु. अवळू ऒब्बळे इद्दळु. आ अरिमर्दन नृपतिशार्दूलनु कन्यॆयन्नु अविचलेक्षणनागि नोडतॊडगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -599,6 +710,11 @@ While wandering in quest of deer, the excellent steed the king rode, overcome, O
 <details><summary>Ganguli</summary>
 
 Abandoning the steed, the king, O Arjuna, began to wander about upon the mountain-breast on foot and in course of his wandering the monarch saw a maiden of large eyes and unrivalled beauty, That grinder of hostile host--that tiger among kings--himself without a companion, beholding there that maiden without a companion, stood motionless gazing at her steadfastly. For her beauty, the monarch for some moment believed her to be (the goddess) Sri herself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळ रूपदिंद अवळु श्रीयिरबहुदॆंदु नृपतियु तर्किसिदनु. पुनः अवळु भूमिय मेलॆ बिद्दिरुव रविय प्रभॆये इरबहुदु ऎंदु योचिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -645,6 +761,11 @@ Next he regarded her to be the embodiment of the rays emanating from Surya.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ असितलोचनॆयु निंतिद्द आ गिरिप्रदेशवु, अल्लिरुव वृक्ष क्षुप लतॆगळ जॊतॆगॆ हिरण्मयदंतॆ तोरुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -706,6 +827,11 @@ In splendour of her person she resembled a flame of fire, though in benignity an
 And standing on the mountain-breast, the black-eyed maiden appeared like a bright statue of gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळन्नु नोडिद अवनु सर्व प्राणिगळ सौंदर्यवन्नु अवहेळन माडिदनु मत्तु आ राजनु तन्न कण्णुगळु तम्म उद्देशगळ फलवन्नु हॊंदिदवु ऎंदु तिळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवमेने च तां दृष्ट्वा सर्वलोकेषु योषितः।  
@@ -725,6 +851,11 @@ And standing on the mountain-breast, the black-eyed maiden appeared like a brigh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जन्मप्रभृतियागि एनॆल्ल नोडिद्दनो रूपदल्लि अवळ सदृशवाद बेरॆ एनन्नू नोडलिल्ल ऎंदु आ महीपतियु तर्किसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -757,6 +888,11 @@ And standing on the mountain-breast, the black-eyed maiden appeared like a brigh
 The mountain itself with its creepers and plants, because of the beauty and attire of that damsel, seemed to be converted into gold. The sight of that maiden inspired the monarch with a contempt for all women that he had seen before. By beholding her, the king regarded his eye-sight truly blessed. Nothing the king had seen from the day of his birth could equal, he thought, the beauty of that girl. The king's heart and eyes were captivated by that damsel, as if they were bound with a cord and he remained rooted to that spot, deprived of his senses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळ गुणपाशगळिंद अवन बुद्धि, मनस्सु मत्तु कण्णुगळु बंधितवागि अवनु आ स्थळदिंद चंचलिसलिल्ल मत्तु अल्लिरुव यावुदर परिज्ञानवू अवनिगिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तया बद्धमनश्चक्षुः पाशैर्गुणमयैस्तदा ।  
@@ -782,6 +918,11 @@ The mountain itself with its creepers and plants, because of the beauty and atti
 The monarch thought that the artificer of so much beauty had created it only after churning the whole world of gods Asuras and human beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“देवासुरमानुषर लोकवन्नॆल्ला मथिसि धात्रियु ई विशालाक्षिय रूपवन्नु आविष्कृतगॊळिसिरबेकु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्या नूनं विशालाक्ष्याः सदेवासुरमानुषम्।  
@@ -801,6 +942,11 @@ The monarch thought that the artificer of so much beauty had created it only aft
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति रूपद्रविणसंपन्नॆ लोकदल्लिये असदृशि कन्यॆय कुरितु नृप संवरणनु योचिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -822,6 +968,11 @@ The monarch thought that the artificer of so much beauty had created it only aft
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कल्याणाभिजन नृपनु आ कल्याणियन्नु नोडुत्तले मनस्सु काममार्गपीडितवागि अवनु चिंतॆगॊळगादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां च दृष्ट्‌वैव कल्याणीं कल्याणाभिजनो नृपः।  
@@ -842,6 +993,11 @@ The monarch thought that the artificer of so much beauty had created it only aft
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मन्मथाग्नियिंद तीव्रवागि दहिसुत्तिद्द आ नृपतियु अप्रगल्भरल्लि प्रगल्भळाद यशस्विनियन्नु कुरितु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दह्यमानः स तीव्रेण नृपतिर्मन्मथाग्निना।  
@@ -861,6 +1017,11 @@ The monarch thought that the artificer of so much beauty had created it only aft
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नीनु यारु? नीनु यारवळु? रंभोरु! इल्लि याव कारणक्कागि निंतिरुवॆ? शुचिस्मिते! निर्जन अरण्यदल्लि ऒब्बंटियागि एकॆ तिरुगुत्तिरुवॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -889,6 +1050,11 @@ Entertaining these various thoughts, king Samvarana regarded that maiden as unri
 "And the monarch of pure descent, beholding the beautiful maiden, was pierced with Kama's (Cupid's) shafts and lost his peace of mind. Burnt with the strong flame of desire the king asked that charming maiden, still innocent, though in her full youth, saying, 'Who art thou and whose? Why also dost thou stay here? O thou of sweet smiles, why dost thou wander alone in these solitary woods? Of every feature perfectly faultless, and decked with every ornament, thou seemest to be the coveted ornament of these ornaments themselves!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वानवद्यांगि! सर्वाभरण भूषितॆयाद निन्न विभूषणगळॆल्लवू निन्नन्ने भूषणवन्नागि बयसुत्तिरुवंतिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं हि सर्वानवद्याङ्गी सर्वाभरणभूषिता।  
@@ -912,6 +1078,11 @@ Entertaining these various thoughts, king Samvarana regarded that maiden as unri
 <details><summary>Ganguli</summary>
 
 Thou seemest not to be of celestial or Asura or Yaksha or Rakshasa or Naga or Gandharva or human origin. O excellent lady, the best of women that I have ever seen or heard of would not compare with thee in beauty! O thou of handsome face, at sight of thee lovelier than the moon and graced with eyes like lotus-petals, the god of desire is grinding me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु देवि अथवा असुरि अथवा यक्षी अथवा राक्षसी अथवा भोगवती अथवा गंधर्वि अथवा मानुषियॆंदु ननगॆ अन्निसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -948,6 +1119,11 @@ Thou seemest not to be of celestial or Asura or Yaksha or Rakshasa or Naga or Ga
 <details><summary>Ganguli</summary>
 
 "King Samvarana thus addressed that damsel in the forest, who however, spoke not a word unto the monarch burning with desire. Instead, like lightning in the clouds, that large-eyed maiden quickly disappeared in the very sight of the monarch. The king then wandered through the whole forest, like one out of his senses, in search of that girl of eyes like lotus-petals.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मत्तकाशिनी! इदूवरॆगॆ नानु याव वरांगनॆयरन्नु नोडिद्दॆनो अथवा अवर कुरितु केळिद्दॆनो अवरल्लि यारू निन्न सदृशरॆंदु नानु तिळियुवुदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1006,6 +1182,11 @@ Failing to find her, that best of monarchs indulged in copious lamentations and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति आ महीपालनु अवळल्लि मातनाडिदनु. आदरॆ आ निर्जन अरण्यदल्लि अवळु कामार्तनिगॆ एनन्नू प्रत्युत्तरिसलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तां स महीपालो बभाषे न तु सा तदा।  
@@ -1032,6 +1213,11 @@ Failing to find her, that best of monarchs indulged in copious lamentations and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ पार्थिवनु ई रीति लालपिसुत्तिरलु आ आयतेक्षणॆयु मोडगळल्लि मिंचिनंतॆ अल्लिये अंतर्धानळादळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो लालप्यमानस्य पार्थिवस्यायतेक्षणा ।  
@@ -1051,6 +1237,11 @@ Failing to find her, that best of monarchs indulged in copious lamentations and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भ्रमॆगॊळगादवनंतॆ आ नृपतियु आ वनजपत्राक्षियन्नु वनदल्लॆल्ला हुडुकाडतॊडगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1077,6 +1268,11 @@ Failing to find her, that best of monarchs indulged in copious lamentations and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवळन्नु अल्लि काणदिरलु आ कौरवश्रेष्ठनु विलपिसुत्ता स्वल्प हॊत्तु अल्लिये निंतुबिट्टनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपश्यमानः स तु तां बहु तत्र विलप्य च।  
@@ -1086,6 +1282,11 @@ Failing to find her, that best of monarchs indulged in copious lamentations and 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जब कहीं भी उसे देख न सके, तब वे नृपश्रेष्ठ वहाँ बहुत विलाप करते-करते मूर्च्छित हो दो घड़ीतक निश्चेष्ट पड़े रहे॥४४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि चैत्रपर्वदल्लि तपत्युपाख्यानदल्लि नूराअरवत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

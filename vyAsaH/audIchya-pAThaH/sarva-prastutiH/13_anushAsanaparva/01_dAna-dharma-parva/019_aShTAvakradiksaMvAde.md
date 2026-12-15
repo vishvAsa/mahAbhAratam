@@ -14,6 +14,16 @@ title_full = "019 अष्टावक्र मुनिका वदान्
 
 अष्टावक्र मुनिका वदान्य ऋषिके कहनेसे उत्तर दिशाकी ओर प्रस्थान, मार्गमें कुबेरके द्वारा उनका स्वागत तथा स्त्रीरूपधारिणी उत्तरदिशाके साथ उनका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अष्टावक्रनु उत्तर दिशॆयल्लि प्रयाणिसुत्ता कुबेरन भवनवन्नु तलुपिदुदु (1-7). कुबेरन आतिथ्यवन्नु स्वीकरिसिदुदु (8-27). अल्लिंद हॊरटु ऒंदु मनोरम आश्रमपदवन्नु तलुपिदुदु (28-39). अल्लि वृद्ध स्त्रीयॊडनॆ रात्रियन्नु कळॆदुदु (40-76).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनु दांपत्यदल्लिन सहधर्मद कुरितु केळलु, भीष्मनु अष्टावक्र मत्तु दिक्कुगळ संवादवन्नु उदाहरिसिदुदु (1-10). अष्टावक्रनु वदान्यन मगळन्नु बयसि केळलु, वदान्यनु अवनिगॆ उत्तर दिक्किनल्लि रुद्रन स्थानवन्नु दाटि वनप्रदेशदल्लिरुव वृद्ध तपस्विनियन्नु पूजिसि बंदरॆ तन्न मगळु अष्टावक्रनिगॆ विवाहदल्लि दॊरॆयुत्ताळॆ ऎंदुदु (11-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +42,13 @@ title_full = "019 अष्टावक्र मुनिका वदान्
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'I ask, O chief of Bharata's race, what is the origin of the saying, about discharging all duties jointly at the time of a person's taking the hand of his spouse in marriage?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भरतर्षभ! पाणिग्रहण कालदल्लि स्त्रीयर विषयदल्लि “सहधर्म[^bmr_13_019_19_1]” ऎंदु हेळुत्तारॆ. इदु हेगॆ बंदितु?
+
+[^bmr_13_019_19_1]: “सहोभौ चरतां धर्मं” ऎंब मंत्रवन्नु विवाहकालदल्लि हेळुत्तारॆ (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +81,17 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 Is that saying in respect of discharging all duties together, due only to what is laid down by the great Rishis in days of yore, or does it refer to the duty of begetting offspring from religious motives, or has it reference to only the carnal pleasure that is expected from such union? I he doubt that fills my mind in this respect is very great. What is spoken of as joint duties by the sages is in my consideration incorrect. That which is called in this world the union for practising all duties together ceases with death and is not to be seen to subsist hereafter. This union for practising all duties together leads to heaven. But heaven, O grandsire, is attained to by persons that are dead. Of a married couple it is seen that only one dies at a time. Where does the other then remain? Do tell me this. Men attain to diverse kinds of fruits by practising diverse kinds of duties. The occupations again, to which men betake themselves are of diverse kinds. Diverse, again, are the hells to which they go in consequence of such diversity of duties and acts. Women, in particular, the Rishis have said, are false in behaviour. When human beings are such, and when women in particular have been declared in the ordinances to be false, how, O sire, can there be a union between the sexes for purposes of practising all duties together? In the very Vedas one may read that women are false. The word 'Duty', as used in the Vedas, seems to have been coined in the first instance for general application (so that it is applied to practices that have no merit in them).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ महर्षिगळु ई रीति “सहधर्म” ऎंदु हेळिरुवुदु आर्ष धर्म[^bmr_13_019_19_2]वागिरबहुदु अथवा संतानोत्पत्ति[^bmr_13_019_19_3]गागिरबहुदु अथवा असुरधर्म[^bmr_13_019_19_4]वागिरबहुदु.
+
+[^bmr_13_019_19_2]: ऋषिगळु ई पदवन्नु वेदमंत्रगळ रूपवागि हेळिरबहुदु (भारत दर्शन).
+
+[^bmr_13_019_19_3]: सहधर्मवु – नापुत्रस्य लोकोऽस्ति – ऎंब स्मृतियन्नु अवलंबिसि प्रजोत्पत्तिगागिये हेळिद्दिरबहुदु (भारत दर्शन).
+
+[^bmr_13_019_19_4]: असुषु रमते तेऽसुराः तेषामयं असुरः – ऎंब व्युत्पत्तियंतॆ असुर शब्धक्कॆ इंद्रियगळॆंब अर्थविदॆ . सहधर्मवॆंब ई पदवु केवल इंद्रिय तृप्तिगागि हेळल्पट्टिरबहुदु (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्ष एष भवेद् धर्मः प्राजापत्योऽथवाऽऽसुरः।  
@@ -88,6 +116,11 @@ Is that saying in respect of discharging all duties together, due only to what i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदर कुरितु नन्नल्लि महा संदेहवे उंटागिदॆ. “सहधर्म” ऎन्नुवुदु विरुद्धवादुदु ऎंदु ननगन्निसुत्तदॆ. इल्लिरुव सहधर्मवु मरणद नंतर ऎल्लिरुत्तदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +147,11 @@ Is that saying in respect of discharging all duties together, due only to what i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पितामह! सहधर्मदल्लिद्दुकॊंडिरुववरिगॆ मृतराद नंतर स्वर्गवु प्राप्तियागुत्तदॆ ऎंदु हेळुत्तारॆ. पति-पत्नियरल्लि मॊदलु ऒब्बरु तीरिकॊंडरॆ इल्लि एकांगियागि उळिदिरुव इन्नॊब्बरिगॆ सहधर्मवॆन्नुवुदु हेगॆ अन्वयिसुत्तदॆ? ई विषयद कुरितु हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वर्गो मृतानां भवति सहधर्मः पितामह।  
@@ -138,6 +176,11 @@ Is that saying in respect of discharging all duties together, due only to what i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यरु नाना कर्मफलगळन्नु पडॆयुत्तिरुवाग, नाना कर्मगळल्लि तॊडगिरुवाग मत्तु नाना अवस्थॆगळन्नु हॊंदुवाग स्त्री-पुरुषरल्लि सहधर्मद निर्वाहवु हेगॆ साध्यवागुत्तदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +207,13 @@ Is that saying in respect of discharging all duties together, due only to what i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयरु सुळ्ळुहेळुववरु ऎंदु सूत्रकाररु निश्चयिसिद्दारॆ[^bmr_13_019_19_5]. अय्या! स्त्रीयरु अनृतरॆंदादरॆ अवरॊडनॆ सहधर्मवु हेगॆ साध्य?
+
+[^bmr_13_019_19_5]: स्त्रीयर स्वभावधर्मवन्नु वर्णिसुवाग सूत्रकाररु – अनृतं साहसं माया मूर्खत्वमतिलोभिता – ऎंदु हेळिद्दारॆ (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -195,6 +245,11 @@ Is that saying in respect of discharging all duties together, due only to what i
 Hence the application of that word to the rites of marriage is, instead of being correct, only a form of speech forcibly applied where application it has none.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयरु असत्यरु ऎंदु वेदगळू हेळुत्तवॆ. ई सहधर्म ऎन्नुवुदु औपचारिकवागि दांपत्यक्कॆ कॊट्टिरुव संज्ञॆये हॊरतु अदरल्लि धर्मद अंशव्यावुदू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनृताः स्त्रिय इत्येवं वेदेष्वपि हि पठ्‌यते।  
@@ -223,6 +278,11 @@ Hence the application of that word to the rites of marriage is, instead of being
 <details><summary>Ganguli</summary>
 
 The subject seems to me to be inexplicable although I reflect upon it incessantly. O grandsire, O thou of great wisdom, it behoveth thee to expound this to me in detail, clearly and according to what has been laid down in the Sruti.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितामह! यावागलू चिंतिसुत्तिरुव ई विषयवु इन्नू गहनवागुत्ता होगुवुदे हॊरतु समस्यॆगॆ परिहार दॊरकुत्तिल्ल. आदुदरिंद ई विषयदल्लि श्रुतिय अभिमतवु हेगिदॆयो हागॆ ऎल्लवन्नू हेळि नन्न ई संदेहवन्नु दूरगॊळिसु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -259,6 +319,11 @@ In fact, do thou explain to me what its characteristics are, and the way in whic
 [^g13_13_19_1_n2]: The subject propounded by Yudhishthira is this: marriage is always spoken of as a union of the sexes for practising all religious duties together. The king asks, how can this be. Marriage, as seems to him, is a union sought for pleasure. If it be said that the two individuals married together are married for practising religious duties jointly, such practice is suspended by death. Persons act differently and attain to different ends. There is, therefore, no prospect of a reunion after death. When, again, one of them dies, the joint practice of duties can no longer take place. The other objections, urged by Yudhishthira, to the theory of marriage being a union of the sexes for only practising religious duties jointly, are plain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञ! ई सहधर्मवॆन्नुवुदु ऎंदिनिंद प्रचलितवागिदॆ? यावरीतियल्लि आचारक्कॆ बंदितु? इवुगळन्नु संपूर्णवागि ननगॆ हेळबेकु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदैतद् यादृशं चैतद् यथा चैतत् प्रवर्तितम्।  
@@ -287,6 +352,11 @@ In fact, do thou explain to me what its characteristics are, and the way in whic
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'In this connection is cited the old narrative of the discourse between Ashtavakra and the lady known by the name of Disa.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भारत! इदर संबंधवागि दिक्कुगळॊडनॆ अष्टावक्रन संवादद ई पुरातन इतिहासवन्नु उदाहरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -319,6 +389,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! इस व�
 In days of yore Ashtavakra of severe penances, desirous of marriage, begged the high-souled Rishi Vadanya of his daughter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ विवाहवागलु बयसि महातपस्वि महात्म अष्टावक्रनु ऋषि वदान्यन कन्यॆयन्नु केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्वेष्टुकामस्तु पुरा अष्टावक्रो महातपाः।  
@@ -349,6 +424,11 @@ In days of yore Ashtavakra of severe penances, desirous of marriage, begged the 
 The name by which the damsel was known was Suprabha. In beauty she was unrivalled on Earth. In virtues, dignity, conduct, and manners, she was superior to all the girls.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुप्रभा ऎंब हॆसरिद्द अवळु रूपदल्लि भूमियल्लिये अप्रतिमळागिद्दळु. अवळु गुण-प्रभाव-शील मत्तु चारित्र्यगळिंद सुशोभितळागिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुप्रभां नाम वै नाम्ना रूपेणाप्रतिमां भुवि।  
@@ -368,6 +448,11 @@ The name by which the damsel was known was Suprabha. In beauty she was unrivalle
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वसंतदल्लि बण्ण बण्णद कुसुमगळिंद तुंबिद वनराजियु चित्तवन्नु हेगो हागॆ नोडिदॊडनॆये आ शुभलोचनॆयु अवन मनस्सन्नु कद्दळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -396,6 +481,11 @@ The name by which the damsel was known was Suprabha. In beauty she was unrivalle
 <details><summary>Ganguli</summary>
 
 By a glance alone that girl of beautiful eyes had robbed him of his heart even as a delightful grove in spring, adorned with flowers, robs the spectator of his heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ ऋषियु अवनिगॆ हेळिदनु: “निनगॆ नानु नन्न मगळन्नु कॊडुत्तेनॆ. आदरॆ नन्न मातन्नु केळु. पुण्य उत्तर दिशॆयल्लि होगु! अल्लि निनगॆ अवळु दॊरॆयुत्ताळॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -447,6 +537,11 @@ The Rishi addressed Ashtavakra and said,--Yes, I shall bestow my daughter on the
 "Ashtavakra said, 'It behoveth thee to tell me what I shall see in that region. Indeed, I am ready to execute whatever command may be laid upon me by thee.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु हेळिदनु: “अल्लि नानु यारन्नु नोडबेकु ऎंदु ननगॆ हेळु! नानु ई कार्यवन्नु हेगॆ माडबेकु ऎन्नुवुदन्नु हेळु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं द्रष्टव्यं मया तत्र वक्तुमर्हति मे भवान्।  
@@ -477,6 +572,11 @@ _अष्टावक्रने पूछा—_ महर्षे! उत�
 "Vadanya said, 'Passing over the dominions of the lord of Treasures thou will cross the Himavat mountains. Thou wilt then behold the plateau on which Rudra resides.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वदान्यनु हेळिदनु: “धनद कुबेरन प्रदेशवन्नू हिमत्पर्वतवन्नू दाटिद नंतर सिद्धचारणरिंद सेवितवागिरुव रुद्रन स्थानवु काणुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनदं समतिक्रम्य हिमवन्तं च पर्वतम्।  
@@ -496,6 +596,11 @@ _वदान्यने कहा—_ वत्स! तुम कुबेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि नाना तरहद मुखवुळ्ळ, दिव्य अंगांगळुळ्ळ पिशाचि-भूत-बेताळादि शिवन पार्षदरु संहृष्टरागि उल्लासदिंद नर्तन माडुत्ता, चप्पाळॆ-कंचिनताळ-विद्युत्तिनंतॆ थळथळिसुव ताळगळिगॆ तक्कंतॆ नृत्यमाडुत्ता शर्वन सेवॆगैयुत्तिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -542,6 +647,11 @@ _वदान्यने कहा—_ वत्स! तुम कुबेर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गिरिय आ दिव्य स्थानवु शिवनिगॆ इष्टवादुदॆंदु केळिद्देवल्लवे? अल्लि नित्यवू देवनु शुभ पारिषदरॊंदिगॆ सन्निहितनागिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इष्टं किल गिरौ स्थानं तद्दिव्यमिति शुश्रुम।  
@@ -565,6 +675,11 @@ _वदान्यने कहा—_ वत्स! तुम कुबेर�
 <details><summary>Ganguli</summary>
 
 It is inhabited by Siddhas and Charanas. It abounds with the associates of Mahadeva, frolicsome and fond of dance and possessed of diverse forms. It is peopled with also many Pisachas, O master, of diverse forms and all daubed with fragrant powders of diverse hues, and dancing with joyous hearts in accompaniment with instruments of different kinds made of brass. Surrounded by these who move with electric rapidity in the mazes of the dance or refrain at times altogether from forward or backward or transverse motion of every kind, Mahadeva dwells there. That delightful spot on the mountains, we have heard, is the favourite abode of the great Deity. It is said that that great god as also his associates are always present there. It was there that the goddess Uma practised the severest austerities for the sake of (obtaining for her lord) the three-eyed Deity. Hence, it is said, that spot is much liked by both Mahadeva and Uma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिये शंकरन सलुवागि देवियु सुदुश्चर तपस्सन्नु तपिसिदळु. आदुदरिंद अदु उमा मत्तु देवनिगॆ इष्टवादुदॆंदु केळिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -600,6 +715,11 @@ In days of yore there, on the heights of the Mahaparswa, which are situate to th
 "Bhishma continued, "The illustrious Ashtavakra set out on his journey.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदर पूर्वभागदल्लिरुव महापार्श्ववॆंब पर्वतदल्लियू मत्तु अदर उत्तर भागदल्लियू ऋतुगळु, कालरात्रि, मत्तु मनुष्य-देव भावगळु ऎल्लवू मूर्तिमत्तागि देवनन्नु पूजिसुत्तवॆयल्लवे? आ भवनवन्नू दाटि नीनु मुंदॆ होगबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वे तत्र महापार्श्वे देवस्योत्तरतस्तथा।  
@@ -629,6 +749,11 @@ In days of yore there, on the heights of the Mahaparswa, which are situate to th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक नीनु मेघसदृशवाद नीलवर्णद रमणीय मनोहर वनप्रदेशवन्नु काणुवॆ. अल्लि महाभागॆ दीक्षापरायणि वृद्ध तपस्विनि स्त्रीयन्नु नोडुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो नीलं वनोद्देशं द्रक्ष्यसे मेघसंनिभम्।  
@@ -650,6 +775,11 @@ In days of yore there, on the heights of the Mahaparswa, which are situate to th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवळन्नु नोडि नीनु अल्लि पयत्नपूर्वकवागि अवळन्नु पूजिसबेकु. अवळन्नु संदर्शिसि हिंदिरुगिद नंतर नीनु नन्न मगळन्नु पाणिग्रहण माडिकॊळ्ळबहुदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -675,6 +805,11 @@ In days of yore there, on the heights of the Mahaparswa, which are situate to th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु हेळिदनु: “हागॆये आगलि! ई कार्यवन्नु साधिसुत्तेनॆ. नीनु ऎल्लिगॆंदु हेळिद्दीयो अल्लिगॆ नानु निस्संशयवागियू होगुत्तेनॆ. आदरॆ नीनु मात्र सत्यवचननागिरबेकु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -706,6 +841,13 @@ _अष्टावक्र बोले—_ ऐसा ही होगा, म
 <details><summary>Ganguli</summary>
 
 He proceeded more and more towards the north and at last reached the Himavat mountains peopled by Siddhas and Charanas. Arrived at the Himavat mountains, that foremost of Brahamanas then came upon the sacred river Vahuda whose waters produce great merit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “बळिक भगवान् अष्टावक्रनु उत्तर दिशॆयल्लि प्रयाणमाडुत्ता सिद्धचारणरु सेविसुव गिरिश्रेष्ठ हिमवत्पर्वतवन्नु तलुपिदनु.
+
+महागिरि हिमालयक्कॆ होगि आ द्विजशार्दूलनु धर्मदायिनी पुण्य नदि बाहुदक्कॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -740,6 +882,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 He bathed in one of the delightful Tirthas of that river, which was free from mud, and gratified the deities with oblations of water. His ablutions being over, he spread a quantity of Kusa grass and laid himself down upon it for resting awhile at his ease. Passing the night in this way, the Brahmana rose with the day. He once more performed his ablutions in the sacred waters of the Vahuda and then ignited his homa fire and worshipped it with the aid of many foremost of Vedic mantras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बाहुदद विमल अशोक तीर्थदल्लि स्नानमाडि देवतॆगळिगॆ तर्पणगळन्नित्तु दर्बॆय हासिगॆय मेलॆ सुखवागि मलगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशोके विमले तीर्थे स्नात्वा वै तर्प्य देवताः।  
@@ -765,6 +912,11 @@ He bathed in one of the delightful Tirthas of that river, which was free from mu
 <details><summary>Ganguli</summary>
 
 He then worshipped with due rites both Rudra and his spouse Uma, and rested for some more time by the side of that lake in the course of the Vahuda whose shores he had reached. Refreshed by such rest, he set out from that region and then proceeded towards Kailasa. He then beheld a gate of gold that seemed to blaze with beauty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रात्रियन्नु कळॆद नंतर बॆळिग्गॆ ऎद्दु आ द्विजनु अशोक तीर्थदल्लिये स्नानमाडि, विधानतः अग्नियल्लि आहुतिगळन्नित्तु, रुद्राणीकूपक्कॆ होगि आ सरोवरद दडद मेलॆ विश्रांतिपडॆदनु. विश्रांतनागि मेलॆद्दु कैलासद कडॆ हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -799,6 +951,11 @@ He then worshipped with due rites both Rudra and his spouse Uma, and rested for 
 He saw also the Mandakini and the Nalini of the high-souled Kuvera, the Lord of Treasures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवनु महात्म धनद कुबेरन कांतियिंद बॆळगुत्तिद्द कांचन द्वारवन्नू, कमलगळिंद तुंबिद्द मंदाकिनियन्नू नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽपश्यत् काञ्चनद्वारं दीप्यमानमिव श्रिया।  
@@ -826,6 +983,11 @@ Beholding the Rishi arrived there, all the Rakshasas having Manibhadra for their
 The Rishi worshipped in return those Rakshasas of terrible prowess and asked them to report, without delay, his arrival unto the Lord of Treasures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग मणिभद्रन नायकत्वदल्लि आ कमलगळ सरोवरवन्नु रक्षिसुत्तिद्द राक्षसरॆल्लरू मेलॆद्दु भगवान् अष्टावक्रनन्नु वंदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ ते राक्षसाः सर्वे येऽभिरक्षन्ति पद्मिनीम्।  
@@ -845,6 +1007,11 @@ The Rishi worshipped in return those Rakshasas of terrible prowess and asked the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु आ भीमविक्रम राक्षसरन्नु प्रतियागि अभिनंदिसि “बेगने धनद कुबेरनिगॆ बरलु निवेदिसि!” ऎंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -875,6 +1042,11 @@ The Rishi worshipped in return those Rakshasas of terrible prowess and asked the
 <details><summary>Ganguli</summary>
 
 Requested by him to do this, those Rakshasas, O king, said unto him,--King Vaisravana, without waiting for the news from us, is coming of his own accord to thy presence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग आ राक्षसरु भगवान् अष्टावक्रनिगॆ “नीनु आगमिसिरुव कार्यद कुरितु अवनिगॆ तिळिदिदॆ. तेजस्सिनिंद प्रज्वलिसुत्तिरुव महाभाग निन्नन्नु नोडलु स्वयं राज वैश्रवणनु निन्न बळिये बरुत्तिद्दानॆ!” ऎंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -927,6 +1099,11 @@ The illustrious Lord of Treasures is well acquainted with the object of this thy
 Then king Vaisravana, approaching the faultless Ashtavakra, duly enquired about his welfare.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग वैश्रवण कुबेरनु अनिंदित अष्टावक्रन बळिसारि विधिवत्तागि कुशलवन्नु प्रश्निसि आ ब्रह्मर्षिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वैश्रवणोऽभ्येत्य अष्टावक्रमनिन्दितम् ।  
@@ -946,6 +1123,11 @@ Then king Vaisravana, approaching the faultless Ashtavakra, duly enquired about 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“द्विज! नीनु सुखदिंदले इल्लिगॆ आगमिसिदॆयल्लवे? नन्निंद एनागबेकॆंदु बयसुत्तीयॆ? नानु एनु माडलि हेळु. ऎल्लवन्नू नानु माडुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -970,6 +1152,11 @@ Then king Vaisravana, approaching the faultless Ashtavakra, duly enquired about 
 <details><summary>Ganguli</summary>
 
 The usual enquiries of politeness being over, the Lord of Treasures then addressed the regenerate Rishi, saying,--Welcome art thou here. Do tell me what it is thou seekest at my hands. Inform me of it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! इच्छानुसार नीनु नन्न भवनवन्नु प्रवेशिसु. इल्लिय सत्कारगळन्नु स्वीकरिसि कृतकृत्यनागि इल्लिंद मुंदॆ निर्विघ्नवागि प्रयाणिसबहुदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -997,6 +1184,11 @@ The usual enquiries of politeness being over, the Lord of Treasures then address
 I shall, O regenerate one, accomplish whatever thou mayst bid me to accomplish. Do thou enter my abode as pleases thee, O foremost of Brahamanas. Duly entertained by me, and after thy business is accomplished, thou mayst go without any obstacles being placed in thy way.--Having said these words, Kuvera took the hand of that foremost of Brahmanas and led him into his palace. He offered him his own seat as also water to wash his feet and the Arghya made of the usual ingredients.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि कुबेरनु आ द्विजोत्तमनन्नु करॆदुकॊंडु तन्न भवनवन्नु प्रवेशिसिदनु. अवनिगॆ पाद्य-अर्घ्यगळन्नित्तु तन्न आसनवन्नू नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राविशद् भवनं स्वं वै गृहीत्वा तं द्विजोत्तमम्।  
@@ -1020,6 +1212,11 @@ I shall, O regenerate one, accomplish whatever thou mayst bid me to accomplish. 
 <details><summary>Ganguli</summary>
 
 After the two had taken their seats, the Yakshas of Kuvera headed by Manibhadra, and many Gandharvas and Kinnaras, also sat down before them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु अल्लि कुळितुकॊळ्ळलु, मणिभद्रने मॊदलाद कुबेरन सेवक यक्ष-गंधर्व-राक्षस गणगळु कॆळगॆ कुळितुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1047,6 +1244,11 @@ After the two had taken their seats, the Yakshas of Kuvera headed by Manibhadra,
 <details><summary>Ganguli</summary>
 
 After all of them had taken their seats, the Lord of Treasures said these words,--Understanding what thy pleasure is, the diverse tribes of Apsaras will commence their dance. It is meet that I should entertain thee with hospitality and that thou shouldst be served with proper ministrations. Thus addressed, the ascetic Ashtavakra said, in a sweet voice, Let the dance proceed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु कुळितुकॊळ्ळलु धनदनु ई मातन्नाडिदनु: “निन्न अभिप्रायवन्नु तिळिदु अप्सरगणगळु नर्तिसुत्तारॆ. निन्न आतिथ्य मत्तु शुश्रूषॆयु नमगॆ परम कार्यवागिदॆ.” आग मुनियु मधुर स्वरदल्लि “नडॆयलि!” ऎंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1083,6 +1285,11 @@ After all of them had taken their seats, the Lord of Treasures said these words,
 <details><summary>Ganguli</summary>
 
 Then Urvara and Misrakesi, and Rambha and Urvasi, and Alumvusha and Ghritachi, and Chitra and Chitrangada and Ruchi, and Manohara and Sukesi and Sumukhi and Hasini and Prabha, and Vidyuta, and Prasami and Danta and Vidyota and Rati,--these and many other beautiful Apsaras began to dance. The Gandharvas played on diverse kinds of musical instruments.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कूडले उर्वरा, मिश्रकेशी, रंभा, ऊर्वशी, अलंबुसा, घृताची, चित्रा, चित्रांगदा, रुचि, मनोहरा, सुकेशी, सुमुखी, हासिनी, प्रभा, विद्युता, प्रशमा, दांता, विद्योता, रति मत्तु इन्नू अन्य अनेक शुभ अप्सरॆयरु नृत्यवन्नु प्रारंभिसिदरु. गंधर्वरु विविध वाद्यगळन्नु बारिसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1124,6 +1331,11 @@ Then Urvara and Misrakesi, and Rambha and Urvasi, and Alumvusha and Ghritachi, a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दिव्य नृत्यगीतॆगळु नडॆयुत्तिरलु ऋषियु अल्लिये कुळितुकॊंडनु. अल्लि आ महातपस्वियु रमिसुत्तिरलु ऒंदु दिव्य संवत्सरवे कळॆदुहोयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ प्रवृत्ते गान्धर्वे दिव्ये ऋषिरुपाविशत्।  
@@ -1149,6 +1361,11 @@ Then Urvara and Misrakesi, and Rambha and Urvasi, and Alumvusha and Ghritachi, a
 After such excellent music and dance had commenced, the Rishi Ashtavakra of severe penances unconsciously passed a full celestial year there in the abode of king Vaisravana. Then king Vaisravana said unto the Rishi,--O learned Brahmana, behold, a little more than a year has passed away since thy arrival here.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजा वैश्रवणनु भगवान् अष्टावक्रनिगॆ हेळिदनु: “नीनु इदन्नु नोडुत्तिरुवागले ऒंदु वर्षक्किंतलू हॆच्चागि होयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वैश्रवणो राजा भगवन्तमुवाच ह।  
@@ -1172,6 +1389,11 @@ After such excellent music and dance had commenced, the Rishi Ashtavakra of seve
 <details><summary>Ganguli</summary>
 
 This music and dance, especially known by the name of Gandharva, is a stealer of the heart (and of time).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! गंधर्व ऎंब हॆसरिन इदर विषयवे हागॆ. निनगॆ इष्टवादरॆ इदन्नु मुंदुवरिसोण. नीनु हेगॆ हेळुत्तीयो हागॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1204,6 +1426,11 @@ This music and dance, especially known by the name of Gandharva, is a stealer of
 Do thou act as thou wishes or let this go on if that be thy pleasure. Thou art my guest and, therefore, worthy of adoration. This is my house. Givest thou thy commands. We are all bound to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु नम्म अतिथि मत्तु पूजनीयनागिरुवॆ. इदु निन्नदे मनॆ. नावॆल्लरू निन्न वशवर्तिगळागिद्देवॆ. बेगने आज्ञापिसु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिथिः पूजनीयस्त्वमिदं च भवतो गृहम्।  
@@ -1229,6 +1456,11 @@ Do thou act as thou wishes or let this go on if that be thy pleasure. Thou art m
 The illustrious Ashtavakra, thus addressed by king Vaisravana, replied unto him, with a pleased heart, saying,--I have been duly honoured by thee.
 
 I desire now, O Lord of Treasures, to go hence. Indeed, I am highly pleased. All this befits thee, O Lord of Treasures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग प्रीतनाद भगवान् अष्टावक्रनु वैश्रवणनिगॆ हेळिदनु: “धनेश्वर! यथान्यायवागि पूजिसल्पट्टिद्देनॆ. नानिन्नु हॊरडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1263,6 +1495,11 @@ I desire now, O Lord of Treasures, to go hence. Indeed, I am highly pleased. All
 Through thy grace, O illustrious one, and agreeably to the command of the high-souled Rishi Vadanya, I shall now proceed to my journey's end. Let growth and prosperity be thine.--Having said these words, the illustrious Rishi set out of Kuvera's abode and proceeded northwards.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनाधिप! प्रीतनागिद्देनॆ. ऎल्लवू निन्न घनतॆगॆ सरियागिये इवॆ. भगवन्! निन्न अनुग्रहवन्नु पडॆदु महात्म महर्षिय नियोगदंतॆ इंदु हॊरडुत्तेनॆ. वृद्धिमाननागु! वृद्धिमाननागु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीतोऽस्मि सदृशं चैव तव सर्वं धनाधिप।  
@@ -1294,6 +1531,11 @@ Through thy grace, O illustrious one, and agreeably to the command of the high-s
 He crossed the Kailasa and the Mandara as also the golden mountains.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिंद हॊरटु भगवान् अष्टावक्रनु उत्तराभिमुखवागि प्रयाणिसिदनु. कैलास, मंदर मत्तु हिमवत्पर्वतगळन्नु दाटिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कैलासं मन्दरं हैमं सर्वाननुचचार ह।
@@ -1313,6 +1555,11 @@ He crossed the Kailasa and the Mandara as also the golden mountains.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महाशैलगळन्नु दाटि अवनु किरातरूपी शिवन उत्तम स्थानक्कॆ आगमिसिदनु. प्रदक्षिणॆ माडि शिरसा वंदिसि धरणिगिळिद अवनु पूतात्मनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1355,6 +1602,11 @@ He crossed the Kailasa and the Mandara as also the golden mountains.
 Beyond those high and great mountains is situated that excellent region where Mahadeva, dressed as an humble ascetic, has taken up his residence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ शैलक्कॆ मूरु प्रदक्षिणॆगळन्नु हाकि उत्तराभिमुखनागि हॊरटु प्रीतिपुरस्कृतनागि समभूमि प्रदेशक्कॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तं प्रदक्षिणं कृत्वा त्रिः शैलं चोत्तरामुखः।  
@@ -1379,6 +1631,11 @@ Beyond those high and great mountains is situated that excellent region where Ma
 <details><summary>Ganguli</summary>
 
 He circumambulated the spot, with concentrated mind, bending his head in reverence the while. Descending then on the Earth, he considered himself sanctified for having obtained a sight of that holy spot which is the abode of Mahadeva. Having circumambulated that mountain thrice, the Rishi, with face turned towards the north, proceeded with a joyous heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर अल्लि इन्नॊंदु रमणीय वनप्रदेशवन्नु कंडनु. अदु सर्वऋतुगळ फल-मूलगळिंद मत्तु पक्षिगळिंद तुंबित्तु. अल्लल्लि विभूषितवागि रमणीय वनोद्देशगळन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1408,6 +1665,11 @@ He circumambulated the spot, with concentrated mind, bending his head in reveren
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि आ भगवाननु विविधाकारद कांचन-रत्नभूषित शैलगळन्नू, मणिमय भूमियन्नू, दिव्य सरोवरगळ मध्यॆ इद्द ऒंदु दिव्य आश्रमपदवन्नू कंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1443,6 +1705,11 @@ He circumambulated the spot, with concentrated mind, bending his head in reveren
 He then beheld another forest that was very delightful in aspect.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अन्य अनेक सुरम्य दृश्यगळन्नु कंड आ भावितात्म महर्षिय मनस्सु अत्यंत आह्लादगॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यान्यपि सुरम्याणि पश्यतः सुबहून्यथ।  
@@ -1470,6 +1737,11 @@ It was adorned with the fruits and roots of every season, and it resounded with 
 Beholding these things, the mind of that Rishi of cleansed soul became filled with joy. He then saw a beautiful mansion made of gold and adorned with gems of many kinds. Of wonderful structure, that mansion surpassed the place of Kuvera himself in every respect. Around it there were many hills and mounts of jewels and gems.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवनु सर्वरत्नमय दिव्य कांचन गृहवन्नु नोडिदनु. अदु धनदन भवनक्किंतलू अद्भुतवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तत्र काञ्चनं दिव्यं सर्वरत्नमयं गृहम्।  
@@ -1493,6 +1765,11 @@ Beholding these things, the mind of that Rishi of cleansed soul became filled wi
 <details><summary>Ganguli</summary>
 
 Many beautiful cars and many heaps of diverse kinds of jewels also were visible in that place.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि पर्वतोपम विविध प्रासादगळिद्दवु. विमानगळू, विविध रम्य रत्नगळू इद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1522,6 +1799,11 @@ The Rishi beheld there the river Mandakini whose waters were strewn with many Ma
 Every one of those maidens upon whom the Rishi cast his eyes, stole his heart. The sage could not, with even his best efforts, control his mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि हरियुत्तिद्द मंदाकिनी नदियु मंदारपुष्पगळिंद तुंबित्तु मत्तु भूमियु स्वयं प्रभॆय मणि-वज्रगळिंद भूषितवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्दारपुष्पैः संकीर्णां तथा मन्दाकिनीं नदीम्।  
@@ -1549,6 +1831,11 @@ Every one of those maidens upon whom the Rishi cast his eyes, stole his heart. T
 Indeed, at the sight of those maidens of very superior beauty, his heart lost all its tranquillity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ आश्रम पदद ऎल्लॆडॆयल्लियू मनोदृष्टिगळन्नु अपहरिसुव नानाविधद रम्य शुभ भवनगळिद्दवु. आ भवनगळिगॆ विचित्र मणि तोरणगळिद्दवु. मुत्तिन गुच्चुगळिंद हागू मणि-रत्नगळिंद अलंकरिस्पट्टिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानाविधैश्च भवनैर्विचित्रमणितोरणैः ।  
@@ -1571,6 +1858,13 @@ Indeed, at the sight of those maidens of very superior beauty, his heart lost al
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुत्तलू अल्लल्लि मनोरम दृश्यगळन्नु नोडिद ऋषिगॆ “नानु इल्लि वासिसबहुदे?” ऎंब योचनॆयु उंटायितु.
+
+कूडले अवनु द्वारद बळिहोगि निंतु गट्टियागि “अतिथियोर्वनु बंदिरुवनॆंदु इल्लिरुववरिगॆ तिळियलि!” ऎंदु कूगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्याभवच्चिन्ता कुत्र वासो भवेदिति।  
@@ -1592,6 +1886,13 @@ Indeed, at the sight of those maidens of very superior beauty, his heart lost al
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! कूडले आ भवनदिंद हॊरबंद एळु नाना रूपद एळु, सर्वरू मनोहर कन्यॆयरु, अवनन्नु सुत्तुवरॆदरु.
+
+अवनु याव कन्यॆयन्नु नोडुत्तिद्दनो अवळु अवन मनस्सन्नु अपहरिसुत्तिद्दळु. अवर कडॆ होगुत्तिद्द तन्न मनस्सन्नु हिडितदल्लिट्टुकॊळ्ळलु अवनिगॆ साध्यवागलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1620,6 +1921,11 @@ Indeed, at the sight of those maidens of very superior beauty, his heart lost al
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ धीमत विप्रनिगॆ धैर्यवुंटायितु. कूडले आ प्रमदॆयरु अवनिगॆ “भगवान्! भवनवन्नु प्रवेशिसु!” ऎंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च शक्तो वारयितुं मनोऽस्याथावसीदति।  
@@ -1644,6 +1950,11 @@ Indeed, at the sight of those maidens of very superior beauty, his heart lost al
 <details><summary>Ganguli</summary>
 
 Seeing himself yielding to such influences, the Rishi made a vigorous effort and possessed as he was of great wisdom he at last succeeded in controlling himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ सुरूपिगळ कुरितू मत्तु आ भवनद कुरितू अत्यंत कुतूहलनागिद्द द्विजनु भवनवन्नु प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1672,6 +1983,11 @@ Seeing himself yielding to such influences, the Rishi made a vigorous effort and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि पर्यंकद मेलॆ कुळितिद्द, शुभ्रवस्त्रवन्नुट्टिद्द, सर्वाभरण भूषितळागिद्द मुप्पिनिंद जीर्णळागि होगिद्द वृद्ध स्त्रीयन्नु अवनु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1707,6 +2023,11 @@ Seeing himself yielding to such influences, the Rishi made a vigorous effort and
 <details><summary>Ganguli</summary>
 
 Those damsels then addressed the Rishi, saying,--Let the illustrious one enter. Filled with curiosity in respect of those exceedingly beautiful damsels as also of that palatial mansion, the regenerate Rishi entered as he was bidden. Entering the mansion he beheld an old lady, with indications of decrepitude, attired in white robes and adorned with every kind of ornament. The Rishi blessed her, saying,--Good be to you.--The old lady returned his good wishes in proper form.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“मंगळवागलि!” ऎंदु अवनु अवळिगॆ हेळलु आ स्त्रीयु मेलॆद्दु “बरबेकु!” ऎंदु विप्रनिगॆ हेळिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1745,6 +2066,11 @@ Those damsels then addressed the Rishi, saying,--Let the illustrious one enter. 
 Rising up, she offered a seat to the Rishi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु हेळिदनु: “इवरॆल्लरू तम्म तम्म मनॆगळिगॆ तॆरळलि. सुप्रज्ञळाद सुप्रशांतळाद ऒब्बळे नन्न बळियल्लिरलि. उळिदवरु अवरिगिष्टवादल्लिगॆ होगलि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वाः स्वानालयान् यान्तु एका मामुपतिष्ठतु ॥ ७३ ॥  
@@ -1775,6 +2101,11 @@ _अष्टावक्रने कहा—_ ‘सारी स्त्र
 <details><summary>Ganguli</summary>
 
 Having taken his seat, Ashtavakra said,--Let all the damsels go to their respective quarters. Only let one stay here. Let that one remain here who is possessed of wisdom and who has tranquillity of heart. Indeed, let all the others go away at their will.--Thus addressed, all those damsels circumambulated the Rishi and then left the chamber. Only that aged lady remained there. The day quickly passed and night came. The Rishi seated on a splendid bed, addressed the old lady, saying,--O blessed lady, the night is deepening.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ कन्यॆयरु ऋषिगॆ प्रदक्षिणॆ नमस्कार माडि तम्म तम्म मनॆगळिगॆ तॆरळिदरु. वृद्धॆयु मात्र अल्लि उळिदुकॊंडळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1815,6 +2146,11 @@ Do thou address thyself to sleep.
 Their conversation being thus put a stop to by the Rishi, the old lady laid herself down on an excellent bed of great splendour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हॊळॆयुत्तिरुव शयनदल्लि मलगिकॊंड अवनु अवळिगॆ “भद्रे! रात्रियु कळॆयुत्तिदॆ. नीनू कूड निद्रिसु!” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तां संविशन् प्राह शयने भास्वरे तदा ॥ ७५ ॥  
@@ -1844,6 +2180,11 @@ Their conversation being thus put a stop to by the Rishi, the old lady laid hers
 <details><summary>Ganguli</summary>
 
 Soon after, she rose from her bed and pretending to tremble with cold, she left it for going to the bed of the Rishi. The illustrious Ashtavakra welcomed her with courtesy. The lady however, stretching her arms, tenderly embraced the Rishi, O foremost of men. Beholding the Rishi quite unmoved and as inanimate as a piece of wood, she became very sorry and began to converse with him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सल्लापगळु नडॆयुत्तिद्दाग विप्रनु हीगॆ हेळलु अवळु महाप्रभॆय इन्नॊंदु दिव्य शयनदल्लि मलगिकॊंडळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1876,6 +2217,11 @@ Soon after, she rose from her bed and pretending to tremble with cold, she left 
 <details><summary>Ganguli</summary>
 
 There is no pleasure, save that which waits upon Kama (desire), which women can derive from a person of the other sex.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवळु छळिय निमित्तवन्नु माडिकॊंडु मैनडुगिसुत्ता आ महर्षिय शयनवन्नु एरिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1917,6 +2263,13 @@ There is no pleasure, save that which waits upon Kama (desire), which women can 
 I am now under the influence of desire. I seek thee for that reason. Do thou seek me in return. Be cheerful, O learned Rishi, and unite thyself with me. Do thou embrace me, O learned one, for I desire thee greatly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरर्षभ! “स्वागत! स्वागत!” ऎंदु भगवान् अष्टावक्रनु अवळिगॆ हेळलु अवळु प्रीतियिंद तन्नॆरडू भुजगळिंद अवनन्नु बिगिदप्पि मलगिकॊंडळु.
+
+मरद तुंडिनंतॆ अथवा गोडॆयंतॆ आ ऋषियु निर्विकारनागिरुवुदन्नु नोडि दुःखितळागि अवळु ऋषियॊडनॆ सरस-सल्लापगळन्नु प्रारंभिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोपागूहद् भुजाभ्यां तु ऋषिं प्रीत्या नरर्षभ।  
@@ -1947,6 +2300,11 @@ I am now under the influence of desire. I seek thee for that reason. Do thou see
 <details><summary>Ganguli</summary>
 
 O thou of righteous soul, even this union with me is the excellent and desirable reward of those severe penances which thou hast undergone.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ब्रह्मन्! कामकार्यद हॊरतागि बेरॆ यावुदरल्लियू स्त्रीयरिगॆ पुरुषरिगिंतलू हॆच्चिन धैर्यविरुवुदिल्ल. काममोहितळाद नानु निन्नन्नु बयसुत्तेनॆ. नीनू नन्नन्नु बयसु. विप्रर्षे! नन्नॊडनॆ कूडि प्रहृष्टनागु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1991,6 +2349,11 @@ O thou of righteous soul, even this union with me is the excellent and desirable
 At the first sight I have become disposed to seek thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्नन्नु आलंगिसु. विप्र! नानु निन्नल्लि अत्यंत कामार्तळागिद्देनॆ. धर्मात्मन्! इदे निन्न तपस्सिन पूज्य फलवॆंदु तिळि. निन्नन्नु नोडिदॊडनॆये नानु निन्नल्लि अनुरक्तळागिद्देनॆ. ई सेवकियन्नु परिग्रहिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपगूह च मां विप्र कामार्ताहं भृशं त्वयि।  
@@ -2017,6 +2380,11 @@ At the first sight I have become disposed to seek thee.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु, नन्न ई भवन, वन मत्तु एनॆल्ल नीनु नोडुत्तीयो ऎल्लवक्कू नीनु प्रभु ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2045,6 +2413,13 @@ At the first sight I have become disposed to seek thee.
 Do thou also seek me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्र! सर्वकामगळन्नू पूरैसुत्तेनॆ. सर्वकामफलगळन्नू नीडुव ई रमणीय वनदल्लि नन्नॊडनॆ रमिसु.
+
+नानु निन्न वशळागुत्तेनॆ. मत्तु नन्नॊडनॆ नीनु रमिसुत्तीयॆ. दिव्य मत्तु मानुष ऎल्ल कामगळन्नू पडॆदुकॊळ्ळुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रमणीये वने विप्र सर्वकामफलप्रदे।  
@@ -2065,6 +2440,11 @@ Do thou also seek me.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयरिगॆ पुरुषसंसर्गदिंद दॊरॆयुव परम फलक्किंत हॆच्चु प्रियवादुदु बेरॆ यावुदू इल्ल. अदे नमगॆ सर्वोत्तम फलवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2098,6 +2478,11 @@ Do thou also seek me.
 All this wealth, and everything else of value that thou seest here are mine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मन्मथनिंद प्रेरित नारियरु स्वच्छंदरागि वर्तिसुत्तारॆ. आग अवरु काद धूळिनल्लि नडॆदुकॊंडु होदरू अदु अवरन्नु सुडुवुदिल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मच्छन्देन वर्तन्ते नार्यो मन्मथचोदिताः ॥ ८७ ॥  
@@ -2128,6 +2513,11 @@ All this wealth, and everything else of value that thou seest here are mine.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु हेळिदनु: “भद्रे! नानु ऎंदू परपत्नियरन्नु कूडुवुदिल्ल. परदारॆयर समागमवन्नु धर्मशास्त्रगळु दूषिसुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2161,6 +2551,13 @@ _अष्टावक्र बोले—_ भद्रे! मैं पर�
 <details><summary>Ganguli</summary>
 
 Do thou verily become the lord of all this along with my person and heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भद्रे! सत्यद मेलॆ आणॆयन्निट्टु हेळुत्तिद्देनॆ. नानु कामक्कागि एनन्नू माडुववनल्लवॆंदु तिळि. विषय सुखगळन्नु नानु अरियॆ. केवल धर्मार्थक्कागि संततियन्नु बयसुत्तेनल्लवे?
+
+हीगॆ पडॆद पुत्ररिंदले नानु उत्तम लोकगळिगॆ होगुत्तेनॆ. भद्रे! धर्मवन्नु तिळिदुको. तिळिदु ई रीति माडुवुदन्नु निल्लिसु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2214,6 +2611,13 @@ All objects of desire that are human or that appertain to heaven shall be enjoye
 "Ashtavakra said, 'O blessed lady, I never approach one that is another's spouse. One's congress with another man's wife is condemned by persons conversant with the scriptures on morality.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयु हेळिदळु: “द्विज! स्त्रीयरिगॆ वायु, अग्नि, वरुण मत्तु अन्य देवतॆगळू कामदेवनष्टु प्रियरल्ल. नारियरु स्वभावतः रतिप्रियरु.
+
+सहस्र स्त्रीयरल्लि ऒब्बळु रतिसुखदल्लि अनासक्तळागिरबहुदु. हागॆये नूरु साविर स्त्रीयरल्लि ऒब्बळु पतिव्रतॆयू आगिरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानिलोऽग्निर्न वरुणो न चान्ये त्रिदशा द्विज ॥ ९१ ॥  
@@ -2255,6 +2659,13 @@ _स्त्री बोली—_ ब्रह्मन्! वायु, अ
 <details><summary>Ganguli</summary>
 
 I am an utter stranger to enjoyments of every kind. O blessed lady, know that I have become desirous of wedlock for obtaining offspring. I swear by truth itself. Through the aid of offspring righteously obtained, I shall proceed to those regions of felicity which cannot be attained without such aid. O good lady, know what is consistent with morality, and knowing it, desist from thy efforts.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कामुक स्त्रीयरु तंदॆयन्नू लॆक्किसुवुदिल्ल. तायियन्नू लॆक्किसुवुदिल्ल. कुलवन्नू लॆक्किसुवुदिल्ल. सहोदररन्नागली, पतियन्नागली, मक्कळन्नागली, बाव-मैदुनरन्नागली लॆक्किसुवुदिल्ल.
+
+प्रवाहदल्लिरुव नदिगळु दडवन्नु कॊच्चिकॊंडु होगुवंतॆ स्वेच्छाचारी नारियरु कुलगळन्ने हाळुमाडिबिडुत्तारॆ. स्त्रीयर ई दोषगळन्नु तिळिदे ब्रह्मनु ई मातुगळन्नु हेळिद्दानॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2307,6 +2718,11 @@ I am an utter stranger to enjoyments of every kind. O blessed lady, know that I 
 "Bhishma continued, 'The Rishi, bent upon finding out the faults of women, then addressed that lady, saying,--Cease to speak to me in this strain. Yearning springs from liking.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अनंतर ऋषियु एकाग्रचित्तनागि स्त्रीगॆ उत्तरिसिदनु: “सुम्मनागु! कामदिंद नीनु मातनाडुत्तिरुवॆ! ईग नानेनु माडबेकॆंदु हेळु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स ऋषिरेकाग्रस्तां स्त्रियं प्रत्यभाषत।  
@@ -2335,6 +2751,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब ऋष
 <details><summary>Ganguli</summary>
 
 Tell me what (else) I am to do. --That lady then said in return,--O illustrious one, thou shalt see according to time and place (as do whether I have anything agreeable in me). Do thou only live here (for some time).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ स्त्रीयु उत्तरिसिदळु: “भगवन्! देशकालगळिगनुसारवागि नीने ऎल्लवन्नू काणुत्तीयॆ. महाप्राज्ञ! अल्लियवरॆगॆ नीनु इल्लिये इरु. कृतकृत्यनागुवॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2367,6 +2788,11 @@ Tell me what (else) I am to do. --That lady then said in return,--O illustrious 
 O highly blessed one, and I shall regard myself amply rewarded.--Thus addressed by her, the regenerate Rishi, O Yudhishthira, expressed his resolution to comply with her request, saying,--Verily, I shall dwell with thee in this place as long as I can venture to do so.--The Rishi then, beholding that lady afflicted with decrepitude, began to reflect earnestly on the matter. He seemed to be even tortured by his thoughts. The eyes of that foremost of Brahmanas failed to derive any delight from those parts of that lady's person whereupon they were cast. On the other hand, his glances seemed to be dispelled by the ugliness of those particular limbs.--This lady is certainly the goddess of this palace. Has she been made ugly through some curse. It is not proper that I should hastily ascertain the cause of this.--Reflecting upon this in the secrecy of his heart, and curious to know the reason, the Rishi passed the rest of that day in an anxious state.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! आ ब्रह्मर्षियु अवळिगॆ “हागॆये आगलि! निनगॆ उत्साहविरुवल्लियवरॆगॆ नानु इल्लिये वासिसुत्तेनॆ. अदरल्लि संशयविरदिरलि!” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मर्षिस्तामथोवाच स तथेति युधिष्ठिर।  
@@ -2392,6 +2818,11 @@ O highly blessed one, and I shall regard myself amply rewarded.--Thus addressed 
 The lady then addressed him, saying,--O illustrious one, behold the aspect of the Sun reddened by the evening clouds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग मुप्पु आवरिसिद्द आ स्त्रीयन्नु नोडि ऋषियल्लि परम चिंतॆयु हुट्टिकॊंडितु मत्तु अवनु संतप्तनादनु कूड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथर्षिरभिसम्प्रेक्ष्य स्त्रियं तां जरयार्दिताम्।  
@@ -2411,6 +2842,11 @@ The lady then addressed him, saying,--O illustrious one, behold the aspect of th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवळ याव अंगवन्नु आ विप्रर्षियु नोडिदनो आ अंगद विषयदल्लि अवनिगॆ जिगुप्सॆयुंटागुत्तिद्दिते हॊरतु अनुकंपवागुत्तिरलिल्ल. आ अंगवन्नु पुनः नोड कूडदॆंदु विरागवुंटागुत्तिद्दिते हॊरतु मत्तॊम्मॆ नोडबेकॆंब अनुरागवुंटागुत्तिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2442,6 +2878,11 @@ The lady then addressed him, saying,--O illustrious one, behold the aspect of th
 What service shall I do unto thee.--The Rishi addressed her, saying,--.'Fetch water for my ablutions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“इवळु ई गृहद देवतॆ! यावुदो शापदिंद इवळु विरूपियागिरबहुदु. कूडले इदर कारणवन्नु केळुवुदु सरियल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवतेयं गृहस्यास्य शापात् किं नु विरूपिता।  
@@ -2461,6 +2902,11 @@ What service shall I do unto thee.--The Rishi addressed her, saying,--.'Fetch wa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ योचिसि अदर अर्थवन्नु तिळिदुकॊळ्ळलु बयसिद अवन मनस्सु व्याकुलगॊंडिरलु उळिद हगलॆल्लवू कळॆदुहोयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2489,6 +2935,11 @@ Having bathed, I shall say my evening prayers, restraining my tongue and the sen
 [^g13_13_19_9_n1]: Both the vernacular translators have totally misunderstood the second line. Asyatam is explained by the commentator as tushnim sthiyatam. Ruchitahchcchandah means chcchandah or yearning arises from ruchi or like. What the Rishi says is Asyet I do not yearn after thy company, for I do not like thee. Of course, if, after staying with thee for some time, I begin to like thee, I may then feel a yearning for thee!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ स्त्रीयु अवनिगॆ हेळिदळु: “भगवन्! रक्तमयवागि काणुत्तिरुव संध्याकालद सूर्यन रूपवन्नु नोडु! ईग संध्याकालद विधिगागि याव याव वस्तुगळन्नु तंदुकॊडलि?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ सा स्त्री तथोवाच भगवन् पश्य वै रवेः।  
@@ -2509,6 +2960,11 @@ Having bathed, I shall say my evening prayers, restraining my tongue and the sen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवनु आ स्त्रीगॆ “स्नानक्कॆ नीरन्नु तंदुकॊडु. स्नानमाडि मौनियागि जितेंद्रियनागि संध्योपासनॆयन्नु माडुत्तेनॆ.” ऎंदु हेळिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स उवाच ततस्तां स्त्रीं स्नानोदकमिहानय।  
@@ -2518,6 +2974,16 @@ Having bathed, I shall say my evening prayers, restraining my tongue and the sen
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब ऋषिने उस स्त्रीसे कहा—‘मेरे नहानेके लिये यहाँ जल ले आओ। स्नानके पश्चात् मैं मौन होकर इन्द्रियसंयमपूर्वक संध्योपासना करूँगा’॥१०३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि अष्टावक्रादिक्संवाद ऎन्नुव इप्पत्तने अध्यायवु.
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि अष्टावक्रादिक्संवाद ऎन्नुव हत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

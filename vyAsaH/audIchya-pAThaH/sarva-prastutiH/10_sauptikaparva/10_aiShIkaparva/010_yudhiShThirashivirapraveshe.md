@@ -15,6 +15,11 @@ title_full = "010 धृष्टद्युम्नके सारथिक�
 
 धृष्टद्युम्नके सारथिके मुखसे पुत्रों और पांचालोंके वधका वृत्तान्त सुनकर युधिष्ठिरका विलाप, द्रौपदीको बुलानेके लिये नकुलको भेजना, सुहृदोंके साथ शिविरमें जाना तथा मारे हुए पुत्रादिको देखकर भाईसहित शोकातुर होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शिबिरदिंद तप्पिसिकॊंडिद्द धृष्टद्युम्नन सारथियिंद रात्रियुद्धद कुरितु केळिद युधिष्ठिरनु विलपिसि द्रौपदियन्नु करॆतरलु नकुलनन्नु कळुहिसिद्दुदु (1-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +38,11 @@ title_full = "010 धृष्टद्युम्नके सारथिक�
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "After that night had gone away, the driver of Dhrishtadyumna's car gave intelligence to king Yudhishthira of the great slaughter that had been caused during the hour of sleep.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आ रात्रियु कळॆयलु मलगिरुवाग नडॆद कदनद कुरितु धृष्टद्युम्नन सारथियु धर्मराजनिगॆ वरदिमाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 The driver said, "The sons of Draupadi, O king, have been slain, with all the children of Drupada himself, while they were heedless and trustfully asleep in their own camp!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“महाराज! रात्रि द्रौपदेयरु द्रुपदन मक्कळॊंदिगॆ मैमरॆतु निश्चिंतॆयिंद तम्म तम्म शिबिरगळल्लि मलगिद्दरु. रात्रिवेळॆ शिबिरक्कॆ धाळियिट्ट कृतवर्म, गौतम कृप मत्तु अश्वत्थामर क्रूर पापदिंद नावुगळु हतरादॆवु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -115,6 +130,11 @@ During the night, O king, thy camp has been exterminated by the cruel Kritavarma
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु प्रास-शक्ति-परशुगळिंद सहस्रारु नर-गज-अश्वगळन्नु कत्तरिसि निन्न सेनॆयन्नु निःशेषगॊळिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतैर्नरगजाश्वानां प्रासशक्तिपरश्वधैः ।  
@@ -138,6 +158,11 @@ During the night, O king, thy camp has been exterminated by the cruel Kritavarma
 <details><summary>Ganguli</summary>
 
 I am the sole survivor, O monarch, of that vast force.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! महावनवन्नु परशुगळिंद तुंडरिसुवाग हेगो हागॆ निन्न सेनॆयल्लि महाशब्धवु केळिबरुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -165,6 +190,11 @@ I am the sole survivor, O monarch, of that vast force.
 I have, O thou of virtuous soul, escaped with difficulty from Kritavarma at a time when he was heedless!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मात्मन्! महीपते! कृतवर्मनु बेरॆ कडॆ गमनहरिसिद्दाग आ सेनॆयल्लि नानॊब्बने हेगो माडिकॊंडु उळिदुकॊंडॆनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमेकोऽवशिष्टस्तु तस्मात् सैन्यान्महामते ।  
@@ -190,6 +220,11 @@ I have, O thou of virtuous soul, escaped with difficulty from Kritavarma at a ti
 Hearing these evil tidings, Kunti's son Yudhishthira, however, capable of bearing up (against foes), fell down on the earth, afflicted with grief at the loss of his sons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अमंगळकर वाक्यवन्नु केळि दुर्धर्ष कुंतीपुत्र युधिष्ठिरनु पुत्रशोकसमन्वितनागि नॆलदमेलॆ बिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा वाक्यमशिवं कुन्तीपुत्रो युधिष्ठिरः।  
@@ -213,6 +248,11 @@ Hearing these evil tidings, Kunti's son Yudhishthira, however, capable of bearin
 <details><summary>Ganguli</summary>
 
 Advancing forward, Satyaki held the king in his embrace. Bhimasena and Arjuna and the two sons of Madri also stretched forth their arms. Having recovered his senses, the son of Kunti lamented in great affliction, uttering these words rendered indistinct by sorrow: "Alas, having vanquished the foe, we have ourselves been vanquished in the end! The course of events is difficult to be ascertained even by persons endued with spiritual sight. The foes, who were vanquished have become victorious! Ourselves, again, while victorious, are vanquished! Having slain brothers and friends and sires and sons and well-wishers, and kinsmen, and counsellors, and having vanquished them all, we ourselves are vanquished at last!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆळगॆ बीळुवुदरॊळगॆ अवनन्नु सात्यकि, भीमार्जुनरु मत्तु माद्रीपुत्र पांडवरिब्बरू हिडिदु तडॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -245,6 +285,11 @@ Advancing forward, Satyaki held the king in his embrace. Bhimasena and Arjuna an
 Misery looks like prosperity and prosperity looks like misery! This our victory has assumed the shape of defeat. Our victory, therefore, has ended in defeat! Having won the victory, I am obliged to grieve as an afflicted wretch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चेतरिसिकॊंड कौंतेयनु आतुरदिंद शोकविह्वल स्वरदल्लि “शत्रुगळन्नु जयिसि नंतर अवरिंदले सोतॆवु!” ऎंदु परिवेदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लब्धचेतास्तु कौन्तेयः शोकविह्वलया गिरा।  
@@ -264,6 +309,11 @@ Misery looks like prosperity and prosperity looks like misery! This our victory 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“दिव्यदृष्टियिरुववरिगू परिणामगळ गतियन्नु तिळियुवुदु कष्ट. सोत अवरु गॆद्दुबिट्टरु. विजयिगळागिद्द नावु सोतुहोदॆवु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +345,11 @@ Misery looks like prosperity and prosperity looks like misery! This our victory 
 How, then, can I regard it as a victory?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भ्रातृगळन्नु, स्नेहितरन्नु, पितृगळन्नु, पुत्ररन्नु, सुहृदयर तंडगळन्नु, बंधुगळन्नु, अमात्यरन्नु मत्तु मॊम्मक्कळन्नु संहरिसि नम्मॆल्लरन्नू अवरु पराजितगॊळिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हत्वा भ्रातॄन्‌ वयस्यांश्च पितॄन्‌ पुत्रान् सुहृद्‌गणान्।  
@@ -314,6 +369,11 @@ How, then, can I regard it as a victory?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनर्थगळू अर्थसदृशवागिरुत्तवॆ. हागॆये अर्थगळू अनर्थगळागि काणुत्तवॆ. ई जयवु पराजयकरवागिदॆ. आदुदरिंद ई जयवु पराजयवे सरि!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -340,6 +400,11 @@ How, then, can I regard it as a victory?
 In reality, I have been doubly defeated by the foe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव दुर्मतियु विजयियागियू पश्चात्तापपडुत्तानो अवनु हेगॆ ताने विजयियादॆनॆंदु ऒप्पिकॊळ्ळबहुदु? नानु शत्रुगळिंद जयिसल्पट्टिद्देनॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्जित्वा तप्यते पश्चादापन्न इव दुर्मतिः।  
@@ -359,6 +424,11 @@ In reality, I have been doubly defeated by the foe.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुहृदयर वधॆय पापवन्नॆसगि नावु गळिसिद जयक्कॆ धिक्कार! विजयगळिसिदवरन्नु ऎच्चरिकॆयिंदिद्द जिताकांक्षि शत्रुगळु सोलिसिबिट्टरु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -391,6 +461,11 @@ Alas, through heedlessness have they been slain that had escaped from even Karna
 There is, in this world, no more powerful cause of death, as regards men, than heedlessness! Prosperity abandons a heedless man from every side, and every kind of misery overtakes him. The tall standard with excellent top that stood on his car was the wreath of smoke that infallibly indicated the Bhishma-fire. Shafts constituted its flames, and wrath was the wind that fanned it! The twang of his formidable bow and the sound of his palms constituted the roar of that fire. Armour and diverse kinds of weapons were the homa libations that were poured into it. The vast hostile army was the heap of dry forest-grass that was assailed by that fire. Alas, even they that had endured that fierce fire whose terrible energy was represented by the mighty weapons in Bhishma's hand have at last fallen through heedlessness.
 
 A heedless person can never acquire knowledge, asceticism, prosperity, or great renown. Behold, Indra has obtained great happiness after slaying all his foes heedfully. Behold the survivors among our foes have, through our heedlessness, slain so many sons and grandsons of kings, each of whom was really like Indra himself. Alas, they have perished like merchants with rich freight perishing through carelessness in a shallow stream after having crossed the great ocean.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि कर्णि-नालीकगळे हल्लागिद्द, खड्गवे नालिगॆयंतिद्द, धनुस्से बायियंतिद्द, रौद्र टेंकारवे गर्जनॆयंतिद्द, क्रुद्ध नरसिंह कर्णनॊडनॆ होराडुवागलू पलायन माडदिद्द नम्मवरु मैमरॆतु मलगिरुवाग हतरादरल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -434,6 +509,11 @@ A heedless person can never acquire knowledge, asceticism, prosperity, or great 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यार रथवु सागरदंतित्तो, यार शरवर्षगळु अलॆगळिंतिद्दवो, अलंकारगळे सागरद रत्नगळंतिद्दवो, वाहनगळे समुद्रदिंदॆद्द कुदुरॆगळंतिद्दवो, यार शक्ति-ऋष्टिगळु सागरद मीनुगळंतिद्दवो, यार ध्वजगळे हावु-मॊसळॆगळंतिद्दवो, यार धनुस्से सुळियंतित्तो, यार महा बाणगळु समुद्रद नॊरॆगळंतिद्दवो, यार संग्रामवु चंद्रोदयदल्लि उक्किबरुव अलॆयंतिद्दितो, यार टेंकार मत्तु रथचक्रगळ शब्धगळु समुद्रद गर्जनॆयंतिद्दवो आ द्रोणनॆंब समुद्रवन्ने नम्मकडॆय योधरु बगॆ बगॆय शस्त्रगळन्ने नौकॆगळन्नागिसिकॊंडु दाटिदरु. आ राजपुत्ररे इंदु प्रमाददिंद हतरागिद्दारॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथह्रदं शरवर्षोर्मिमन्तं  
@@ -467,6 +547,11 @@ A heedless person can never acquire knowledge, asceticism, prosperity, or great 
 They whose bodies are now lying on the bare ground, slain by those vindictive wretches, have without doubt ascended to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई जीवलोकदल्लि नररिगॆ प्रमादक्किंतलू हॆच्चिन मृत्युवु बेरॆ यावुदू इरलिक्किल्ल! प्रमत्तनाद नरनन्नु अर्थगळु ऎल्लकडॆगळिंदलू त्यजिसि अवनन्नु अनर्थगळे मुत्तिकॊळ्ळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि प्रमादात् परमस्ति कश्चिद्  
@@ -498,6 +583,11 @@ They whose bodies are now lying on the bare ground, slain by those vindictive wr
 <details><summary>Ganguli</summary>
 
 I grieve, however, for the princess Krishna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎत्तरदल्लि हाराडुत्तिद्द यार उत्तम ध्वजगळे हॊगॆयंतिद्दवो, यार शरवृष्टिगळे ज्वालॆगळंतिद्दवो, यार कोपवे चंडमारुतदंतॆ बॆंकियन्नु उरिसुत्तित्तो, यार टेंकार-चप्पाळॆ मत्तु रथचक्रगळ शब्धगळू उरियुत्तिरुव बॆंकिय चट चटा शब्धदंतिद्दवो, यार नानाविधद शस्त्रगळु होमद आहुतिगळंतिद्दवो, महारणदल्लि काड्गिच्चिनंतिद्द भीष्मन कोटिगट्टले शस्त्रवेगगळन्नु सहिसिद्द नम्म राजपुत्ररु इंदु प्रमाददिंद हतरादरु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -535,6 +625,11 @@ I grieve, however, for the princess Krishna.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रमत्तनागिरुव नरनिगॆ विद्यॆ, तपस्सु, संपत्तु अथवा विपुल यशस्सु दॊरॆयलारदु! जागरूकतॆयिंद सर्व शत्रुगळन्नू संहरिसि सुखपडुत्तिरुव महेंद्रनन्नादरू नोडिरि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि प्रमत्तेन नरेण शक्यं  
@@ -558,6 +653,11 @@ I grieve, however, for the princess Krishna.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+समृद्ध वर्तकरु महासमुद्रवन्नु दाटि हळ्ळवन्नु कंडु तात्सारभावदिंद अजागरूकरागिद्दु आ पुट्ट हळ्ळदल्लिये मुळुगिहोगुवंतॆ याव विशेषकारणवू इल्लदे केवल अजागरूकतॆयिंदागि इंद्रोपम राजपुत्र-पौत्ररु हतरादुदन्नु नोडु! मलगिरुवाग कुपित शत्रुगळिंद हतराद अवरु निस्संशयवागि स्वर्गक्के होगि प्रपन्नरागिरबेकु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -623,6 +723,11 @@ Alas, she will be plunged today in an ocean of grief.
 Hearing of the slaughter of her brothers and sons and her venerable sire, the king of the Pancalas, without doubt she will fall down senseless on the earth. Her body emaciated by grief, she will not rise again.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+साध्वी कृष्णॆयु शोकार्णवदल्लि मुळुगि हेगॆ नाशगॊळ्ळुवुदिल्ल ऎंदु ईग नानु शोकिसुत्तिद्देनॆ. सहोदररु, पुत्ररु हागू वृद्ध तंदॆ पांचालराजनू नाशगॊंडरॆन्नुवुदन्नु केळि अवळु निश्चयवागियू भूमिय मेलॆ मूर्छितळागि बीळुत्ताळॆ! शोकदिंदागि अवळु ऒणगिद कड्डियंतागिबिट्टिद्दाळॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भातॄंश्च पुत्रांश्च हतान् निशम्य  
@@ -652,6 +757,11 @@ Hearing of the slaughter of her brothers and sons and her venerable sire, the ki
 Unable to bear the grief resulting from such affliction, and worthy as she is of happiness, alas, what will be her plight? Cut to the quick by the slaughter of her sons and brothers, she will be like one scorched by fire.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुखगळिगॆ अर्हळागिरुव अवळु मुंदेनागुवळॆंदु नानु ऊहिसलू असमर्थनागिद्देनॆ. पुत्रक्षय मत्तु भ्रातृवधॆगळ कुरितु केळि शोकाग्नियल्लि बॆंदुहोगुत्ताळॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छोकजं दुःखमपारयन्ती  
@@ -679,6 +789,11 @@ Unable to bear the grief resulting from such affliction, and worthy as she is of
 <details><summary>Ganguli</summary>
 
 Having in deep affliction indulged in these lamentations, that king of Kuru's race then addressed Nakula, saying, ‘Go and bring the unfortunate princess Draupadi here along with all her maternal relations.' Obediently accepting that command of the king who equalled Yama himself in righteousness, Nakula speedily proceeded on his car to the quarters of Draupadi where that princess resided with all the wives of the Pancala king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आर्तनागि परिवेदिसुत्ता आ कुरुगळ राजनु नकुलनिगॆ हेळिदनु: “होगु! मंदभाग्यळाद आ राजपुत्रियन्नु तायिय कडॆय स्त्रीयर समेतवागि इल्लिगॆ करॆदुकॊंडु बा!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -716,6 +831,11 @@ Having in deep affliction indulged in these lamentations, that king of Kuru's ra
 Having despatched the son of Madri, Yudhishthira, crushed by grief, proceeded with tears in his eyes accompanied by those friends of his, to the field on which his sons had battled and which still teemed with diverse kinds of creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मदल्लि धर्मनिगॆ समनागिद्द राजन आ मातन्नु स्वीकरिसि माद्रीसुतनु रथदल्लि कुळितु पांचालराजन देवियरु मत्तु पत्नियरिरुवल्लिगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माद्रीसुतस्तत् परिगृह्य वाक्यं  
@@ -746,6 +866,11 @@ Having despatched the son of Madri, Yudhishthira, crushed by grief, proceeded wi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+माद्रीसुतनन्नु कळुहिसिकॊट्टु आजमीढनु शोकार्दित सुहृदयर सहित रोदिसुत्तले भूतगणगळिंद तुंबिहोगिद्द सुतरु असुनीगिद्द स्थळक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रस्थाप्य माद्रीसुतमाजमीढः  
@@ -773,6 +898,11 @@ Having despatched the son of Madri, Yudhishthira, crushed by grief, proceeded wi
 <details><summary>Ganguli</summary>
 
 Having entered that cursed field abounding with fierce sights, the king saw his sons, well-wishers, and friends, all lying on the ground, covered with blood, their bodies mangled, and heads separated from their trunks.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु अल्लिगॆ प्रवेशिसि रक्तदल्लि तोय्दु होगिद्द मत्तु नॆलदमेलॆ मलगिद्द, शिरगळन्नु कळॆदुकॊंडु उग्रवागि काणुत्तिद्द, पुत्रर, सुहृदयर मत्तु सखर तुंडु तुंडागिद्द मृत शरीरगळन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -804,6 +934,11 @@ Having entered that cursed field abounding with fierce sights, the king saw his 
 Beholding them in that plight, Yudhishthira, that foremost of righteous men, became deeply afflicted. That chief of the Kurus then began to weep aloud and fell down on the earth, deprived of his senses, along with all his followers."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरन्नु नोडि धर्मभृतरल्लि श्रेष्ठ कौरवाग्र्य युधिष्ठिरनु तुंबा आर्तरूपनागि जोरागि कूगिकॊंडु मूर्छितनागि अनुयायिगळॊडनॆ नॆलद मेलॆ बिद्दुबिट्टनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तांस्तु दृष्ट्वा भृशमार्तरूपो  
@@ -815,6 +950,11 @@ Beholding them in that plight, Yudhishthira, that foremost of righteous men, bec
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उन्हें देखकर कुरुकुलशिरोमणि तथा धर्मात्माओंमें श्रेष्ठ राजा युधिष्ठिर अत्यन्त दुःखी हो गये और उच्चस्वरसे फूट-फूटकर रोने लगे। धीरे-धीरे उनकी संज्ञा लुप्त हो गयी और वे अपने साथियोंसहित पृथ्वीपर गिर पड़े॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि सौप्तिकपर्वदल्लि ऐषीकपर्वदल्लि युधिष्ठिरशिबिरप्रवेश ऎन्नुव हत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

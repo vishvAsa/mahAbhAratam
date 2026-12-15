@@ -14,6 +14,11 @@ title_full = "278 हारीत मुनिके द्वारा प्�
 
 हारीत मुनिके द्वारा प्रतिपादित संन्यासीके स्वभाव, आचरण और धर्मोंका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+हारीतमुनियु प्रतिपादिसिद संन्यासधर्म (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "278 हारीत मुनिके द्वारा प्�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Of what behaviour must a man be, of what acts, of what kind of knowledge, and to what must he be devoted, for attaining to Brahma's place which transcends Prakriti and which is unchangeable?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “याव शीलविरुव, याव आचारविरुव, याव विद्यॆयिरुव मत्तु यावुदरल्लि परायणनागिरुववनु प्रकृतिगिंतलू आचॆयिरुव नाशरहित परब्रह्मस्थानवन्नु पडॆदुकॊळ्ळबहुदु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _युधिष्ठिरने पूछा—_ पितामह! प्�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'One that is devoted to the religion of Emancipation, frugal in fare, and the master of one's senses, attains to that high place which transcends Prakriti and is unchangeable.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “मोक्षधर्मदल्लि निरतनाद लघु आहारी जितेंद्रियनु पकृतिगिंतलू अतीतवागिरुव नाशरहित परम स्थानवन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +129,11 @@ Retiring from one's home, regarding gain and loss in the same light, restraining
 Neither with eye, nor with word, nor in thought, should one disparage another. Nor should one speak evil of any person either in or out of his hearing. One should abstain from injuring any creature, and conduct oneself observing the course of the Sun. Having come into this life, one should not behave with unfriendliness towards any creature.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुनियादवनु लाभ-नष्टगळन्नु समानवॆंदु भाविसि कामोपभोगगळु सन्निहितवागिद्दरू अवुगळल्लि निरपेक्षनागि मनॆयिंद हॊरटुहोगबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वगृहादभिनिस्सृत्य लाभेऽलाभे समो मुनिः।  
@@ -145,6 +165,11 @@ Neither with eye, nor with word, nor in thought, should one disparage another. N
 One should disregard opprobrious speeches, and never in arrogance deem oneself as superior to another. When sought to be angered by another, one should still utter agreeable speeches. Even when calumniated, one should not calumniate in return.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कण्णिनिंदागली, मनस्सिनिंदागली, मातिनिंदागली यावुदन्नू दूषिसबारदु. प्रत्यक्षवागली, परोक्षवागली यावुदरॊंदिगू दूषितवागि व्यवहरिसबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चक्षुषा न मनसा न वाचा दूषयेदपि।  
@@ -164,6 +189,11 @@ One should disregard opprobrious speeches, and never in arrogance deem oneself a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळन्नू हिंसिसबारदु. मैत्रिभावदिंदले वर्तिसबेकु. ई जीवितवन्नु पडॆदु यारॊडनॆयू वैरवन्नु कट्टिकॊळ्ळबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +220,11 @@ One should disregard opprobrious speeches, and never in arrogance deem oneself a
 One should not behave in a friendly or an unfriendly way in the midst of human beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अतियाद मातुगळन्नु सहिसिकॊळ्ळबेकु. यारॊंदिगू अहंकार पडबारदु. कोपगॊंडवरॊंदिगू प्रियवागिये मातनाडबेकु. निंदिसुववनॊंदिगू कुशलवागिये मातनाडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिवादांस्तितिक्षेत नाभिमन्येत कंचन ।  
@@ -209,6 +244,11 @@ One should not behave in a friendly or an unfriendly way in the midst of human b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ग्रामदल्लि संचरिसुत्तिरुवाग अवनु यारिगू अतियाद सौहार्दतॆयन्नागली द्वेषवन्नागली तोरिसबारदु. भिक्षॆगागि अवनु हिंदॆ होगिद्द मनॆगळिगॆ होगबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -233,6 +273,13 @@ One should not behave in a friendly or an unfriendly way in the midst of human b
 <details><summary>Ganguli</summary>
 
 One should not go about visiting many houses in one's round of mendicancy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निंदनॆयल्लियू तन्नन्नु तानु रक्षिसिकॊळ्ळबेकु. तिरुगि अप्रिय मातुगळन्नाडबारदु. मृदुवागिरबेकु. तिरुगि क्रौर्यवन्नु तोरिसबारदु. भय-कोपगळन्नु नियंत्रणदल्लिरिसिकॊंडिरबेकु. [^bmr_12_269_269_2]
+
+[^bmr_12_269_269_2]: स्यादकत्थनः (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -262,6 +309,13 @@ Nor should one go to any house having received a previous invitation (to dinner)
 One should be fearless; one should refrain from self-laudation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अडुगॆमनॆयिंद हॊगॆयाडुवुदु निंतिरुवाग, ऒनकॆय शब्दवु निंतिरुवाग, ऒलॆयल्लि बॆंकियु आरिहोदाग, मनॆयवरॆल्लरू ऊटमाडिरुवाग, पात्रॆगळन्नु सेरिसि इट्टिरुवाग मात्र मुनियु भिक्षॆ बेडलु होगबेकु[^bmr_12_269_269_3].
+
+[^bmr_12_269_269_3]: यार मनॆयल्लियादरू मनॆयवरॆल्लरू उंडु उळिद आहारविद्दरॆ मात्र मुनियु अदन्नु बेडि पडॆयबेकु. मुनिय ई नियमगळु महाभारतद हलवु कडॆ बरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विधूमे न्यस्तमुसले व्यङ्गारे भुक्तवज्जने।  
@@ -285,6 +339,13 @@ One should be fearless; one should refrain from self-laudation.
 <details><summary>Ganguli</summary>
 
 The man of restrained senses should seek his dole of charity in a householder's abode when the smoke has ceased to rise from it, when the sound of the husking rod is hushed, when the hearth-fire is extinguished, when all the inmates have finished their meals, or when the hour is over for setting the dishes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्राणधारणॆगॆ ऎष्टु बेको अष्टु मात्र तॆगॆदुकॊळ्ळबेकु. अदक्किंतलू हॆच्चु तॆगॆदुकॊळ्ळबारदु. एनू दॊरॆयदे इद्दरू दुःखियागबारदु. सिक्किदरू संतोषपडबारदु. [^bmr_12_269_269_4]
+
+[^bmr_12_269_269_4]: प्राणयात्रिकमात्रः स्यान्मात्रालाभेष्वनादृतः।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -312,6 +373,11 @@ The man of restrained senses should seek his dole of charity in a householder's 
 He should content himself with only as much as is barely necessary for keeping body and soul together.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+साधारण मनुष्यरु बयसुवुदन्नु बयसबारदु. सत्कारदिंद करॆदवर मनॆयल्लि ऊटमाडबारदु. हागॆये गौरविसि कॊट्ट यावुदन्नू स्वीकरिसबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लाभं साधारणं नेच्छेन्न भुञ्जीताभिपूजितः।  
@@ -332,6 +398,13 @@ He should content himself with only as much as is barely necessary for keeping b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तनगित्त अन्नदल्लि दोषविद्दरॆ निंदिसबारदु. हागॆये चॆन्नागिद्दरॆ हॊगळलू बारदु. नित्यवू यारॊडनॆयू मलगबारदु मत्तु कुळितुकॊळ्ळबारदु[^bmr_12_269_269_5].
+
+[^bmr_12_269_269_5]: ऒंटियागि मलगबेकु. ऒंटियागि कुळितुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चान्नदोषान् निन्देत न गुणानभिपूजयेत्।  
@@ -351,6 +424,11 @@ He should content himself with only as much as is barely necessary for keeping b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+खालि मनॆयल्लि, मरद बुडदल्लि, अरण्यदल्लि अथवा गुहॆयल्लि बेरॆयवरिगॆ तिळियदंतॆ वासिसबेकु. अल्लि यारादरू बंदरॆ आ स्थळवन्नु बिट्टु बेरॆल्लियादरू होगबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -377,6 +455,11 @@ He should content himself with only as much as is barely necessary for keeping b
 Even that much of food which produces gratification should not be coveted by him. When he fails to obtain what he wants, he should not suffer himself to cherish discontent. Success, again, in obtaining what he wants, should not make him glad. He should never wish for such things as are coveted by ordinary men. He should never eat at anybody's house when respectfully invited thereto. One like him should reprobate such gains as are obtained with honour. He should never find fault (on account of staleness, etc.) with the food placed before him, nor should he applaud its merits. He should covet a bed and a seat that are removed from the haunts of men. The places he should seek are such as a deserted house, the foot of a tree, a forest, or a cave. Without allowing his practices to be known by others, or concealing their real nature by appearing to adopt others (that are hateful or repulsive), he should enter his own Self.
 
 By association with Yoga and dissociation from company, he should be perfectly equable, steadily fixed, and uniform. He should not earn either merit or demerit by means of acts. He should be always gratified, well-contented, of cheerful face and cheerful senses, fearless, always engaged in mental recitation of sacred mantras, silent, and wedded to a life of Renunciation. Beholding the repeated formation and dissolution of his own body with the senses that result from and resolve into the elemental essences, and seeing also the advent and departure of (other) creatures, he should become free from desire and learn to cast equal eyes upon all, subsisting upon both cooked and uncooked food. Frugal in respect of his fare, and subjugating his senses, he achieves tranquillity of Self by Self. One should control the (rising) impulses of words, of the mind, of wrath, of envy, of hunger, and of lust. Devoted to penances for cleansing his heart, he should never allow the censures (of others) to afflict his heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनुरोध-विरोधगळन्नु समनागि काणबेकु. अचलनू स्थिरचित्तनू आगिरबेकु. सुकृत-दुष्कृतगळॆरडरल्लि यावुदन्नू माडबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -453,6 +536,15 @@ One should live, having assumed a status of neutrality with respect to all creat
 This, indeed, is the holiest and the highest path of the Sannyasa mode of life. Possessed of high soul, the Sannyasin should restrain his senses from all things and keep himself aloof from all attachments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपस्वियादवनु मातिन वेग, मनस्सु मत्तु क्रोधद वेगवन्नु नियंत्रिसिकॊळ्ळबेकु. तिळिदुकॊळ्ळबेकॆंब आसॆ, हॊट्टॆ मत्तु उपस्थगळ वेगवन्नु नियंत्रिसिकॊळ्ळबेकु. याव निंदनॆगू हृदयदल्लि नोयबारदु. [^bmr_12_269_269_6] [^bmr_12_269_269_7]
+
+[^bmr_12_269_269_6]: इदक्कॆ मॊदलु भारत दर्शनदल्लि ई ऎरडु अधिक श्लोकगळिवॆ: नित्यतृप्तः सुसंतुष्टः प्रसन्नवदनेंद्रियः।   विभीर्जप्यपरो मौनी वैराग्यं समुपाश्रितः।।   अभ्यस्तं भौतिकं पश्यन्भूतानामागतिं गतिम्।   निःस्पृहः समदर्शी च पक्वापक्वेन वर्तयन्।   आत्मना यः प्रशांतात्मा लघ्वाहारो जितेंद्रियः।।   (भारत दर्शन).
+
+[^bmr_12_269_269_7]: हिंसावेग (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाचो वेगं मनसः क्रोधवेगं  
@@ -474,6 +566,11 @@ This, indeed, is the holiest and the highest path of the Sannyasa mode of life. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रशंसॆ-निंदनॆगळिगॆ समनागि मध्यस्थभावदिंद इरबेकु. संन्यासाश्रमदल्लि इदु परम पवित्रवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -502,6 +599,13 @@ He should never repair to the places visited by him and the men known to him whi
 Agreeable to all creatures, and without a fixed home, he should be devoted to the contemplation of Self. He should never mingle with house-holders and forest-recluses. He should eat such food as he may obtain without effort (and without having thought of it beforehand). He should never suffer joy to possess his heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंथह संन्यासियु महात्मनु. सुव्रतनु. इंद्रिय निग्रहियु. यावुदन्नू हच्चिकॊंडिरदवनु. हिंदॆ होदल्लि होगदिरुववनु. सौम्यनु. वासिसलु निर्दिष्ट स्थळविल्लदवनु. मत्तु समाहितनु. [^bmr_12_269_269_8]
+
+[^bmr_12_269_269_8]: सर्वतो (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महात्मा सर्वतो दान्तः सर्वत्रैवानपाश्रितः।  
@@ -525,6 +629,11 @@ Agreeable to all creatures, and without a fixed home, he should be devoted to th
 <details><summary>Ganguli</summary>
 
 To those that are wise such a life of Renunciation is the means for the attainment of Emancipation. To those, however, that are fools the practice of these duties is exceedingly burthensome.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु ऎंदू वानप्रस्थ मत्तु गृहस्थाश्रमिगळॊंदिगॆ बॆरॆयुवुदिल्ल. तिळियदॆये यावुदक्कू आसॆपडबारदु. हर्षदल्लियू आवेशगॊळ्ळबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -552,6 +661,11 @@ To those that are wise such a life of Renunciation is the means for the attainme
 The sage Harita declared all this to be the path by which Emancipation is to be achieved.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तिळिदवरिगॆ तिळिदिरुव इदु मोक्षद आश्रमवॆंदु तिळि. इदु विदुष हारितनु हेळिद मोक्षयानद कुरिताद संपूर्ण विषयवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विजानतां मोक्ष एष श्रमः स्यादविजानताम्।  
@@ -577,6 +691,11 @@ The sage Harita declared all this to be the path by which Emancipation is to be 
 He who sets forth from his home, having assured all creatures of his perfect harmlessness, attains to many bright regions of felicity which prove unending or eternal.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळिगू अभयवन्नित्तु मनॆयन्नु बिट्टु होगुववनु कल्पवु मुगियुववरॆगॆ तेजोमय लोकगळन्नु पडॆयुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभयं सर्वभूतेभ्यो दत्त्वा यः प्रव्रजेद् गृहात्।  
@@ -586,6 +705,11 @@ He who sets forth from his home, having assured all creatures of his perfect har
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो पुरुष सबको अभय-दान देकर घरसे निकल जाता है, उसे तेजोमय लोकोंकी प्राप्ति होती है तथा वह अनन्त परमात्मपदको प्राप्त करनेमें समर्थ होता है॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि हारीतगीता ऎन्नुव इन्नूराअरवत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "098 इन्द्र और अम्बरीषके सं�
 
 इन्द्र और अम्बरीषके संवादमें नदी और यज्ञके रूपकोंका वर्णन तथा समरभूमिमें जूझते हुए मारे जानेवाले शूरवीरोंको उत्तम लोकोंकी प्राप्तिका कथन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+समरदल्लि निधनहॊंदुव शूररिगॆ दॊरॆयुव लोकगळ वर्णनॆ (1-50).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "098 इन्द्र और अम्बरीषके सं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! युद्धमाडि रणदिंद पलायन माडदे निधनवन्नु हॊंदुव शूररिगॆ याव लोकगळु दॊरॆयुत्तवॆ ऎन्नुवुदन्नु हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -73,6 +83,11 @@ _युधिष्ठिरने पूछा—_ पितामह! जो �
 "Bhishma, said, 'In this connection, O Yudhishthira, is cited the old story of the discourse between Amvarisha and Indra. Amvarisha, the son of Nabhaga, having repaired to heaven that is so difficult of acquisition, beheld his own generalissimo in those celestial regions in the company of Indra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “युधिष्ठिर! इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद अंबरीष-इंद्रर संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -96,6 +111,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 <details><summary>Ganguli</summary>
 
 The king saw his puissant general blazing with every kind of energy, endued with celestial form, seated on a very beautiful car, and journeying (in that vehicle) up and up towards still higher regions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नाभाग अंबरीषनु सुदुर्लभवाद स्वर्गक्कॆ होगि अल्लि शक्रनॊंदिगॆ सुरलोकस्थनागिद्द तन्न सचिवनन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -130,6 +150,11 @@ The king saw his puissant general blazing with every kind of energy, endued with
 Beholding the prosperity of his general Sudeva, and observing how he traversed regions that were still higher, the high-souled Amvarisha, filled with surprise, addressed Vasava, in the following words.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वतेजोमयवाद दिव्य विमानदल्लि कुळितिद्द मत्तु मेलॆ मेलॆ होगुत्तिद्द, तनगिंतलू मेलॆ होगुत्तिद्द तन्न प्रभु सेनापति सुदेवन वृद्धियन्नु नोडि विस्मितनाद उदारधी अंबरीषनु इंद्रनिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वतेजोमयं दिव्यं विमानवरमास्थितम् ।  
@@ -156,6 +181,11 @@ Beholding the prosperity of his general Sudeva, and observing how he traversed r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“वासव! नानु सागरांतॆ महियन्नु संपूर्णवागि यथाविधियागि आळि यथाशास्त्रवागि धर्मद कामनॆयिंद नाल्कु वर्णदवरन्नू परिपालिसुवुदरल्लि तत्परनागिद्दॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +214,11 @@ _अम्बरीषने पूछा—_ देवराज! मैं स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+घोर ब्रह्मचर्यदिंद आचार्यकुलद सेवॆगैदु धर्मपूर्वकवागिये वेदगळु मत्तु विशेषवागि राजशास्त्रवन्नु पडॆदुकॊंडिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मचर्येण घोरेण गुर्वाचारेण सेवया।  
@@ -203,6 +238,11 @@ _अम्बरीषने पूछा—_ देवराज! मैं स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अतिथिगळन्नु अन्नपानगळिंदलू, पितृगळन्नु स्वधॆय मूलकवू, स्वाध्यायदीक्षॆगळिंद ऋषिगळन्नू, मत्तु अनुत्तम यज्ञगळिंद देवतॆगळन्नु तृप्तिपडिसिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -227,6 +267,11 @@ _अम्बरीषने पूछा—_ देवराज! मैं स�
 <details><summary>Ganguli</summary>
 
 "Amvarisha said, 'Having duly governed the whole earth bounded by the seas, having from desire of earning religious merit practised all those duties that are common to the four orders as declared by the scriptures, having practised with rigid austerity all the duties of the Brahmacharya mode, having waited with dutiful obedience upon my preceptors and other reverend seniors, having studied with due observances the Vedas and the scriptures on kingly duties, having gratified guests with food and drink, the Pitris with offerings in Sraddhas, the Rishis with attentive study of the scriptures and with initiation (under proper forms into the mysteries of religion), and the gods with many excellent and high sacrifices, having duly observed Kshatriya duties according to the injunctions of the scriptures, having cast my eyes fearlessly upon hostile troops, I won many victories in battle, O Vasava!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासव! यथाशास्त्रवागि मत्तु यथाविधियागि क्षत्रधर्मदल्लिये स्थितनागिद्दुकॊंडु चतुरंग सेनॆगळन्नू निल्लिसि युद्धदल्लि शत्रुगळन्नु जयिसिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -254,6 +299,11 @@ _अम्बरीषने पूछा—_ देवराज! मैं स�
 This Sudeva, O chief of the deities, was formerly the generalissimo of my forces.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवराज! ई सुदेवनु हिंदॆ नन्न सेनापतियागिद्दनु. योधनू प्रशांतात्मनू आगिद्दनु. अवनु हेगॆ नन्नन्नु मीरिसिद्दानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवराज सुदेवोऽयं मम सेनापतिः पुरा।  
@@ -274,6 +324,11 @@ This Sudeva, O chief of the deities, was formerly the generalissimo of my forces
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनादरो मुख्य यज्ञगळिंद देवतॆगळन्नु आराधिसिरुवुदिल्ल. बहुदक्षिणॆगळिंद ब्राह्मणरन्नू विधिवत्तागि तृप्तिपडिसिरुवुदिल्ल. अंथवनु ननगिंतलू मुंदॆ मुंदॆ पुण्यलोकगळिगॆ होगुत्तिद्दानॆ. इदक्कॆ कारणवेनु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -740,6 +795,15 @@ _इन्द्र कहते हैं—_ राजन्! तत्पश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “अय्या! ई सुदेवनु अत्यंत विस्तारवाद रणयज्ञवन्नु माडि मुगिसिद्दानॆ. बेरॆ याव मनुष्यनु युद्धमाडिदरू अदु महासंग्रामयुद्धवे आगुत्तदॆ[^bmr_12_099_99_2]. [^bmr_12_099_99_1]
+
+[^bmr_12_099_99_2]: दक्षिणात्य पाठदल्लि इदक्कॆ मॊदलु ई 23 अधिक श्लोकगळिवॆ: ऐश्वर्यमीदृशं प्राप्तः सर्वदेवैः सुदर्लभम्। शक्र उवाच। यदनेन कृतं कर्म प्रत्यक्षं ते महीपते। पुरा पालयतः सम्यक् पृथिवीं धर्मतो नृप।। शत्रवो निर्जिताः सर्वे ये तवाहितकारिणः। संयमो वियमश्चैव सुयमश्च महाबलः।। राक्षसा दुर्जया लोके त्रयस्ते युद्धदुर्मदाः। पुत्रास्ते शतशृंगस्य राक्षसस्य महीपते।। अथ तस्मिन् शुभे काले तव यज्ञं वितन्वतः। अश्वमेधं महायागं देवानां हितकाम्यया।। तस्य ते खलु विघ्नार्थं आगता राक्षसास्त्रयः। कोटीशतपरीवारां राक्षसानां महाचमूम्।। परिगृह्य ततः सर्वाः प्रजा बंदीक्रूतास्तव। विह्वलाश्च प्रजाः सर्वाः च तव सैनिकाः। निराकृतस्त्वया चासीत्सुदेवः सैन्यनायकः।   तत्रामात्यवचः श्रुत्वा निरस्तः सर्वकर्मसु।। श्रुत्वा तेषां वचो भूयः सोपधं वसुधाधिप। सर्वसैन्यसमायुक्तः सुदेवः प्रेरितस्त्वया।।   राक्षसानां वधार्थाय दुर्जयानां नराधिप। नाजित्वा राक्षसीं सेनां पुनरागमनं तव।। बंदीमोक्षमकृत्वा च न चागमनमिष्यते।   सुदेवस्तद्वचः श्रुत्वा प्रस्थानमकरोन्नृप।। संप्राप्तश्च स तं देशं यत्र बंदीकृताः प्रजाः। पश्यति स्म महाघोरं राक्षसानां महाचमूम्।। दृष्ट्वा संचिंतयामास सुदेवो वाहिनीपतिः। नेयं शक्या चमूर्जेतुमपि सेंद्रैः सुरासुरैः।। नांबरीषः कलामेकामेषां क्षपयितुं क्षमः। दिव्यास्त्रबलभूयिष्ठः किमहं पुनरीदृशः।। ततः सेनां पुनः सर्वां प्रेषयामास पार्थिव। यत्र त्वं सहितः सर्वैर्मंत्रिभिः सोपधैर्नृप।।   ततो रुद्रं महादेवं प्रपन्नो जगतः पतिम्। श्मशाननिलयं देवं तुष्टाव वृषभध्वजम्।। स्तुत्वा शस्त्रं समादाय स्वशिरश्छेत्तुमुद्यतः। कारुण्याद्देवदेवेन गृहीतस्तस्य दक्षिणः।। सपाणिः सह शस्त्रेण दृष्ट्वा चेदमुवाच ह। रुद्र उवाच। किमिदं साहसं पुत्र कर्तुकामो वदस्व मे। इंद्र उवाच। स उवाच महादेवं शिरसा त्ववनीं गतः।। भगवन्वाहिनीमेनां राक्षसानां सुरेश्वर। अशक्तोऽहं रणे जेतुं तस्मात् त्यक्ष्यामि जीवितम्।। गतिर्भव महादेव ममार्तस्य जगत्पते। नागंतव्यमजित्वा च मामाह जगतीपतिः।। अंबरीषो महादेव क्षरितः सचिवैः सह। तमुवाच महादेवः सुदेवं पतितं क्षितौ। अधोमुखं महात्मानं सत्त्वानां हितकाम्यया।। धनुर्वेदं समाहूय सगुणं सहविग्रहम्। रथनागाश्वकलिलं दिव्यास्त्रसमलंकृतम्।। रथं च सुमहाभागं येत तत्त्रिपुरं हतम्। धनुः पिनाकं खड्गं च रौद्रमस्त्रं च शंकरः।। निजघानासुरान्सर्वान्येन देवस्त्रयंबकः। उवाच च महादेवः सुदेवं वाहिनीपतिम्।। रुद्र उवाच।   रथादस्मात्सुदेव त्वं दुर्जयस्तु सुरासुरैः। मायया महितो भूमौ न पदं कर्तुमर्हसि।। अत्रस्थर्स्त्रिदशान्सर्वान् ज्येष्यसे सर्वदानवान्। राक्षसाश्च पिशाचाश्च न शक्ताद्रष्टुमीदृशम्।। रथं सूर्यसहस्राभं किमु योद्धुं त्वया सह। इंद्र उवाच। स जित्वा राक्षसान्सर्वान् कृत्वाबंदीविमोक्षणम्। घातयित्वा च तान्सर्वान् बाहुयुद्धेत्वयं हतः। वियमं प्राप्य भूपाल वियमश्च निपातितः।। (गीता प्रॆस्).
+
+[^bmr_12_099_99_1]: इदर नंतर ई ऒंदु अधिक श्लोकविदॆ: यत्र यत्र हतः शूरः शत्रुभिः परिवारितः। अक्षयान्लभते लोकान्यदि दैन्यं न सेवते।। (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्य विततस्तात सुदेवस्य बभूव ह।  
@@ -764,6 +828,11 @@ _इन्द्र बोले—_ तात! इस सुदेवने ब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कवचवन्नु धरिसि यज्ञद दीक्षॆयन्नु कैगॊंडु शत्रुसेनॆय अग्रभागदल्लि निल्लुव योधनू संग्रामयज्ञक्कॆ अधिकारियागुवनॆंबुदु नन्न अभिप्रायवागिदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -793,6 +862,11 @@ _इन्द्र बोले—_ तात! इस सुदेवने ब
 <details><summary>Ganguli</summary>
 
 Who, again, are regarded its Ritwijas? Tell me all this, O performer of a hundred sacrifices.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंबरीषनु हेळिदनु: “शतक्रतो! ई यज्ञद हविस्सुगळ्यावुवु? आज्यवु यावुदु? दक्षिणॆयु यावुदु? इदर ऋत्विजरु यारु? अदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -825,6 +899,11 @@ _अम्बरीषने पूछा—_ शतक्रतो! इस र�
 "Indra said, 'Elephants constitute the Ritwijas of that sacrifice, and steeds are its Audharyus. The flesh of foes constitutes ifs libations, and blood is its liquid offering.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “संग्राम यज्ञदल्लि आनॆगळे ऋत्विजरु. कुदुरॆगळु अध्वर्युगळु. शत्रुगळ मांसवे हविस्सु. रुधिरवे इदर आज्य.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋत्विजः कुञ्जरास्तत्र वाजिनोऽध्वर्यवस्तथा ।  
@@ -848,6 +927,13 @@ _इन्द्रने कहा—_ राजन्! इस युद्ध�
 <details><summary>Ganguli</summary>
 
 Jackals and vultures and ravens, as also winged shafts, constitute its Sadasyas. These drink the remnants left of the liquid offering in this sacrifice and eat the remnants of its libations.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गुळ्ळेनरि, रणहद्दु, कागॆ मत्तु इतर मांसाशी पक्षिगळे ई अध्वरदल्लि सदस्यरु. रक्तरूपवाद आज्यशेषवन्नु इवु कुडियुत्तवॆ. मांसरूपी हविस्सन्नु तिन्नुत्तवॆ. [^bmr_12_099_99_3]
+
+[^bmr_12_099_99_3]: राजनिगॆ मात्रवे संग्रामयज्ञ माडलु अधिकाविदॆ ऎंबुदेनू इल्ल. राजन सैन्यदल्लिरुव ऒब्ब पदातियू संग्रामयज्ञवन्नु माडबहुदु. धर्मानुसारवागि युद्धमाडुत्ता शत्रुविगॆ बॆन्नुतोरिसदे कडॆयवरॆगू युद्धमाडुत्तिद्दु असुनीगुवुदे संग्रामयज्ञ. इदन्नु वीररादवरॆल्लरू आचरिसबहुदु (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -881,6 +967,11 @@ Jackals and vultures and ravens, as also winged shafts, constitute its Sadasyas.
 Heaps of lances and spears, of swords and darts and axes, blazing, sharp, and well-tempered, constitute the ladles of the sacrificer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मेलिंद मेलॆ बीळुव प्रज्वलिसुवष्टु हरितवाद पीतवर्णद प्रास-तोमरगळु, खड्ग-शक्ति-परशु आयुधगळु यज्ञदीक्षितन स्रक्कुगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रासतोमरसंघाताः खड्‌गशक्तिपरश्वधाः ।  
@@ -911,6 +1002,11 @@ Heaps of lances and spears, of swords and darts and axes, blazing, sharp, and we
 Straight, sharp, and well-tempered arrows, with keen points and capable of piercing the bodies of foes, impelled from well-stretched bows, constitute its large double-mouthed ladles. Sheathed in scabbards made of tiger-skin and equipped with handles made of ivory, and capable of cutting off the elephant's trunk, the swords form the Sphises of this sacrifice. The strokes inflicted with blazing and keen lances and darts and swords and axes, all made of hard iron, constitute its profuse wealth procured from the respectable people by agreement in respect of the amount and period. The blood that runs over the field in consequence of the fury of the attack, constitutes the final libation, fraught with great merit and capable of granting every wish, in the Homa of this sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चापदिंद सरियागि गुरियिट्टु वेगवागि प्रयोगिसल्पट्ट परकायवन्नु छेदिसुव तीक्ष्ण निशित पीतवर्णद सायकगळे इदर महान् स्रुवगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चापवेगायतस्तीक्ष्णः परकायावभेदनः ।  
@@ -930,6 +1026,13 @@ Straight, sharp, and well-tempered arrows, with keen points and capable of pierc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+व्याघ्रचर्मद कोशदिंद बंधिसिद, आनॆय दंतद हिडिय, आनॆय सॊंडिलन्नू कत्तरिसबल्ल खड्गवे संयुग यज्ञदल्लि स्फ्यु[^bmr_12_099_99_4].
+
+[^bmr_12_099_99_4]: शृगाल (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -961,6 +1064,11 @@ Straight, sharp, and well-tempered arrows, with keen points and capable of pierc
 <details><summary>Ganguli</summary>
 
 Cut, Pierce, and such other sounds, that are heard in the front ranks of the array, constitute the Samans sung by its Vedic chanters in the abode of Yama.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदे समनॆ बीळुव प्रज्वलित निशित पीत तीक्ष्ण प्रास शक्ति परशायुधगळे द्रव्यगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -995,6 +1103,11 @@ Cut, Pierce, and such other sounds, that are heard in the front ranks of the arr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संग्राम भूमिय मेलॆ आवेगदिंद बीळुव रक्तवे होतृविन सर्वकामगळन्नू नीडबल्ल ई यज्ञद समृद्ध पूर्णाहुतियु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आवेगाद् यच्च रुधिरं संग्रामे स्रवते भुवि ॥ २१ ॥  
@@ -1025,6 +1138,11 @@ Cut, Pierce, and such other sounds, that are heard in the front ranks of the arr
 <details><summary>Ganguli</summary>
 
 The front ranks of the enemy's array constitute the vessel for the keep of its libations.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वाहिनीमुखदल्लि केळिबरुव कत्तरिसु! ऒडॆदुहाकु! ऎंब कूगुगळे यमसादनदल्लि सामगरु हाडुव सामगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1066,6 +1184,11 @@ The front ranks of the enemy's array constitute the vessel for the keep of its l
 The crowd of elephants and steeds and men equipped with shields are regarded to constitute the Syenachit fire of that sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुसेनॆय मुंभागवे हविस्सन्नु नीडुव स्थळ हविर्धान ऎंदु हेळुत्तारॆ. आनॆगळु, कुदुरॆगळु मत्तु कवचधारिगळ समुदायवे आ यज्ञदल्लि श्येनचित ऎंब हॆसरिन अग्नि ऎंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुञ्जराणां हयानां च वर्मिणां च समुच्चयः।  
@@ -1089,6 +1212,11 @@ The crowd of elephants and steeds and men equipped with shields are regarded to 
 <details><summary>Ganguli</summary>
 
 The headless trunks that rise up after thousands have been slaughtered constitute the octagonal stake, made of Khadira wood, for the hero who performs that sacrifice. The shrieks that elephants utter when urged on with hooks, constitute its Ida mantras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सहस्रारु मंदि हतरागुत्तिरलु ऎद्दु निलुव कबंधवे आ शूरन ऎंटु कोणगळुळ्ळ कग्गली मरद यूपगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1123,6 +1251,11 @@ The headless trunks that rise up after thousands have been slaughtered constitut
 The kettle-drums, with the slaps of palms forming the Vashats, O king, are its Trisaman Udgatri. When the property or a Brahmana is being taken away, he who casts off his body that is so dear for protecting that property, does, by that act of self-devotion, acquire the merit or a sacrifice with infinite presents.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंकुशगळिंद चुच्चल्पट्ट आनॆगळ आक्रोशवे इडोह्वान. चप्पाळॆगळ शब्दवे वषट्कार. पार्थिव! संग्रामदल्लि मॊळगुव दुंदुभिये त्रिसामगळ उद्गातवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इडोपहूताः क्रोशन्ति कुञ्जरास्त्वंकुशेरिताः ।  
@@ -1153,6 +1286,11 @@ The kettle-drums, with the slaps of palms forming the Vashats, O king, are its T
 <details><summary>Ganguli</summary>
 
 That hero who, for the sake of his master, displays prowess at the van of the array and shows not his back through fear, earns those regions of felicity that are mine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणन स्वत्तन्नु अपहरिसिकॊंडु होगुत्तिरुवाग युद्धदल्लि प्रिय तनुवन्नु त्यजिसिदवनु देहस्वरूपवाद यूपवन्नु उत्सर्जनॆ माडुव यज्ञद अनंत दक्षिणॆयन्नु इत्तवनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1186,6 +1324,11 @@ That hero who, for the sake of his master, displays prowess at the van of the ar
 He who strews the altar of the sacrifice constituted by battle, with swords cased in blue scabbards and severed arms resembling heavy bludgeons, succeeds in winning regions of felicity like mine. That warrior who, resolved upon obtaining victory, penetrates into the midst of the enemy's ranks without waiting for any assistance, succeeds in winning regions of felicity like mine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वामिय सलुवागि वाहिनीमुखदल्लि विक्रमदिंद होराडुव मत्तु भयदिंद पलायन माडदिद्द शूरनिगॆ ननगॆ दॊरॆत लोकगळे दॊरॆयुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भर्तुरर्थे च यः शूरो विक्रमेद् वाहिनीमुखे ॥ २८ ॥  
@@ -1212,6 +1355,13 @@ He who strews the altar of the sacrifice constituted by battle, with swords case
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीलचंद्राकारद खड्गगळु मत्तु परिघोपम बाहुगळिंद यार युद्धवेदियु तुंबिकॊंडिरुवुदो अवनिगॆ ननगॆ दॊरॆत लोकगळे दॊरॆयुत्तवॆ. [^bmr_12_099_99_5]
+
+[^bmr_12_099_99_5]: यज्ञदल्लि उपयोगिसुव कत्तिय रूपद आयुध (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नीलचर्मावृतैः खड्‌गैर्बाहुभिः परिघोपमैः ॥ २९ ॥  
@@ -1237,6 +1387,11 @@ He who strews the altar of the sacrifice constituted by battle, with swords case
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यार सहायवन्नू अपेक्षिसदे शत्रुसेनॆय मध्यॆ हॊक्कु विजयक्कागि होराडुववनिगॆ ननगॆ दॊरॆत लोकगळे दॊरॆयुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1275,6 +1430,13 @@ He who strews the altar of the sacrifice constituted by battle, with swords case
 <details><summary>Ganguli</summary>
 
 That warrior who in battle, causes a river of blood to flow, terrible and difficult to cross, having kettle-drums for its frogs and tortoises, the bones of heroes for its sands, blood and flesh for its mire, swords and shields for its rafts, the hair of slain warriors for its floating weeds and moss, the crowds of steeds and elephants and cars for its bridges, standards and banners for its bushes of cane, the bodies or slain elephants for its boats and huge alligators, swords and scimitars for its larger vessels, vultures and Kankas and ravens for the rafts that float upon it, that warrior who causes such a river, difficult of being crossed by even those that are possessed of courage and power and which inspires all timid men with dread, is said to complete the sacrifice by performing the final ablutions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+योधन युद्धरूपद यज्ञदल्लि प्रवहिसुव रक्तद नदिये अवभृतस्नानक्कॆ समानवागिद्दु पुण्यदायकवागुत्तदॆ. तोमरगळे अदर दडगळु. भेरिगळे कप्पॆगळु मत्तु आमॆगळु. वीरर अस्तिपंजरगळे आ नदिय बंडॆगळु. मांस-रक्तगळ कॆसरिनिंद आ नदियु अत्यंत दुर्गमवागिरुत्तदॆ. कत्ति -गुराणिगळु आ घोर रक्तनदिय नौकॆगळु. वीरर केशगळे हसिरु पाचिगळु. कत्तरिसल्पट्ट सर्वत्र व्याप्तवाद आनॆ-कुदुरॆ-रथगळु आ घोर नदियन्नु दाटुव सेतुवॆगळु. पताका-ध्वजगळु नदियल्लि बॆळॆयुव जॊंडुगिडगळु. आ नदियल्लि सत्तुहोद आनॆगळु तेलुत्तवॆ. रक्तवे नीरागि तुंबि हरियुत्तिरुव आ नदियन्नु दाटिहोगलु इच्छिसुव हेडि मनुष्यरिगॆ  अदु दुस्तरवागिरुत्तदॆ. परलोकक्कॆ कॊंडॊय्युव आ मंगळ नदियल्लि मृत महा आनॆगळे मॊसळॆगळु. ऋष्टि-खड्गगळे महा नौकॆगळु. हद्दु-कागॆगळु दोणिगळु. नरभक्षक राक्षसरु आ नदिय बळि सुत्ताडुत्तिरुत्तारॆ. हेडिगळ बुद्धिभ्रमॆयन्नु होगलाडिसुव संग्रामदल्लि हरियुव आ नदिये रणयज्ञद अवभृत स्नान ऎंदु हेळुत्तारॆ. [^bmr_12_099_99_6]
+
+[^bmr_12_099_99_6]: नीलचर्मावृतैः (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1324,6 +1486,11 @@ That warrior who in battle, causes a river of blood to flow, terrible and diffic
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यार वेदियल्लि शत्रुगळ तलॆगळु, कुदुरॆगळ स्कंधगळु मत्तु आनॆगळ कुंभस्थळगळु हरडिरुववो अवनिगॆ ननगॆ दॊरकिद लोकगळंथहवे दॊरकुवुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदिर्यस्य त्वमित्राणां शिरोभ्यश्च प्रकीर्यते ॥ ३६ ॥  
@@ -1353,6 +1520,11 @@ That warrior who in battle, causes a river of blood to flow, terrible and diffic
 <details><summary>Ganguli</summary>
 
 That hero whose altar (in such a sacrifice) is strewn over with the (severed) heads of foes, of steeds, and of elephants, obtains regions of felicity like mine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुगळ सेनामुखवन्ने पत्नीशालॆयन्नागि माडिकॊळ्ळुववन मत्तु तन्न सैन्यद मुख्यभागवन्नु हविर्धानवन्नागि माडिकॊळ्ळुववनिगॆ नन्नदे लोकगळु प्राप्तवागुववॆंदु विद्वांसरु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1386,6 +1558,13 @@ That hero whose altar (in such a sacrifice) is strewn over with the (severed) he
 The sages have said that that warrior who regards the van of the hostile army as the chambers of his wives, who looks upon the van of his own army as the vessel for the keep of sacrificial offering, who takes the combatants standing to his south for his Sadasyas and those to his north as his Agnidhras, and who looks upon the hostile forces as his wedded wife, succeeds in winning all regions of felicity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दक्षिण दिक्किनल्लिरुव योधरु यार रणयज्ञदल्लि सदस्यरागिरुवरो मत्तु उत्तर दिक्किनवरु ऋत्विजरागिरुवरो मत्तु शत्रुसेनॆये यार पत्निस्थानदल्लिरुवुदो अवनिगॆ समस्तलोकगळू हत्तिरदल्लिये इरुत्तवॆ. [^bmr_12_099_99_7]
+
+[^bmr_12_099_99_7]: शोणितसंघाता (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदस्या दक्षिणा योधा आग्नीध्रश्चोत्तरां दिशम् ॥ ३८ ॥  
@@ -1417,6 +1596,11 @@ The sages have said that that warrior who regards the van of the hostile army as
 The open space lying between two hosts drawn up for fight constitutes the altar of such a sacrificer, and the three Vedas are his three sacrificial fires. Upon that altar, aided by the recollection of the Vedas, he performs his sacrifice. The inglorious warrior who, turning away from the fight in fear, is slain by foes, sinks into hell. There is no doubt in this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎरडु सेनाव्यूहगळ मध्यॆ इरुव आकाशवे आ यज्ञद वेदियागुत्तदॆ मत्तु अल्लि नित्यवू वेदगळू मूरु अग्निगळू इरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा तूभयतो व्यूहे भवत्याकाशमग्रतः ॥ ३९ ॥  
@@ -1442,6 +1626,11 @@ The open space lying between two hosts drawn up for fight constitutes the altar 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भयभीतनागि शत्रुगळिगॆ बॆन्नुतोरिसि पलायन माडुव मत्तु अदे समयदल्लि शत्रुगळिंद कॊल्लल्पडुववनु मत्तॆल्लियू निल्लदे नेरवागि नरकदल्लिये बीळुत्तानॆ. इदरल्लि संशयवे इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1472,6 +1661,11 @@ The open space lying between two hosts drawn up for fight constitutes the altar 
 <details><summary>Ganguli</summary>
 
 That warrior, on the other hand, whose blood drenches the sacrificial altar already strewn with hair and flesh and bones, certainly succeeds in attaining a high end.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यार रक्तनदिय वेगदिंद वेदियु मुळुगुवुदो मत्तु यार केश-मांस-अस्थिगळिंद वेदियु तुंबिहोगुवुदो अवनु परम गतियन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1505,6 +1699,13 @@ That warrior, on the other hand, whose blood drenches the sacrificial altar alre
 That powerful warrior who, having slain the commander of the hostile army, mounts the vehicle of his fallen antagonist, comes to be regarded as possessed of the prowess of Vishnu himself and the intelligence of Vrihaspati, the preceptor of the celestials. That warrior who call seize alive the commander of the hostile army or his son or some other respected leader, succeeds in winning regions of felicity like mine. One should never grieve for a hero slain in battle. A slain hero, if nobody grieves for him, goes to heaven and earns the respect of its denizens. Men do not desire to dedicate (for his salvation) food and drink.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुसेनापतियन्नु संहरिसि अवन रथवन्नेरुववन नडुगॆयन्नु विष्णुविक्रमियॆंदू, क्रतुवन्नु बृहस्पतिय समानवॆंदू हेळुत्तारॆ. [^bmr_12_099_99_8]
+
+[^bmr_12_099_99_8]: सदस्या दक्षिणा योधा (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु सेनापतिं हत्वा तद्यानमधिरोहति ॥ ४२ ॥  
@@ -1536,6 +1737,13 @@ That powerful warrior who, having slain the commander of the hostile army, mount
 Nor do they bathe (after receiving the intelligence), nor go into mourning for him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुपक्षद नायकनन्नागली, अथवा अवन मगनन्नो अथवा अवरल्लिये सम्मानितनादॊब्बनन्नु जीवंत बंधिसुववनिगॆ नन्न लोकगळिगॆ समान लोकगळु दॊरॆयुत्तवॆ. [^bmr_12_099_99_9]
+
+[^bmr_12_099_99_9]: प्रभुः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नायकं तत्कुमारं वा यो वा स्याद् यत्र पूजितः॥४३॥  
@@ -1561,6 +1769,11 @@ Nor do they bathe (after receiving the intelligence), nor go into mourning for h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि हतनाद शूरन कुरितु ऎंदू शोकिसबारदु. अशोच्यनाद आ हतशूरनु सर्गलोकदल्लि मॆरॆयुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1591,6 +1804,11 @@ Nor do they bathe (after receiving the intelligence), nor go into mourning for h
 <details><summary>Ganguli</summary>
 
 Listen to me as I enumerate the felicity that is in store for such a person.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि मडिदरवरिगॆ श्राद्धतर्पणगळन्नु माडबेकागिल्ल. अवर बंधुगळिगॆ स्नानादिगळन्नु माडबेकागुवुदिल्ल एकॆंदरॆ अवरु अशौचिगळागुवुदिल्ल. युद्धदल्लि हतनादवनिगॆ ऎंतह लोकगळु लभिसुत्तवॆ ऎन्नुवुदन्नु हेळुत्तेनॆ. केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1626,6 +1844,11 @@ Foremost of Apsaras, numbering by thousands, go out with great speed (for receiv
 That Kshatriya who duly observes his duty in battle, acquires by that act the merit of penances and of righteousness. Indeed, such conduct on his part conforms with the eternal path of duty. Such a man obtains the merits of all the four modes of life. The aged and the children should not be slain; nor one that is a woman; not one that is flying, away; nor one that holds a straw in his lips; nor one that says.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि हतनाद शूरनन्नु सहस्रारु सुंदर अप्सरॆयरु इवनु नन्न पतियागलि ऎंदु त्वरॆमाडि ओडिबंदु सुत्तुवरॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वराप्सरःसहस्राणि शूरमायोधने हतम् ॥ ४६ ॥  
@@ -1651,6 +1874,13 @@ That Kshatriya who duly observes his duty in battle, acquires by that act the me
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि प्राणबिडुवुदे ऒंदु तपस्सु. पुण्यकार्य. इदु सनातन धर्मवू कूड. युद्धदिंद पलायन माडदिरुववनिगॆ नाल्कू आश्रमगळन्नु पालिसिद पुण्यवु लभ्यवागुत्तदॆ. [^bmr_12_099_99_10]
+
+[^bmr_12_099_99_10]: नायकं तत्कुमारं वा यो वा स्याद्यत्र पूजितः। (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1681,6 +1911,13 @@ That Kshatriya who duly observes his duty in battle, acquires by that act the me
 <details><summary>Ganguli</summary>
 
 'I am thine.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृद्धरन्नू, बालकरन्नू मत्तु हागॆये स्त्रीयरन्नू द्विजरन्नू कॊल्लबारदु. बायियल्लि हुल्लुकड्डियन्नु कच्चिकॊंडु नानु निन्नवनु ऎंदु हेळुववनन्नू कॊल्लबारदु. [^bmr_12_099_99_11]
+
+[^bmr_12_099_99_11]: यो युद्धमनुपालयेत्। (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1714,6 +1951,13 @@ That Kshatriya who duly observes his duty in battle, acquires by that act the me
 <details><summary>Ganguli</summary>
 
 Having slain in battle Jambha, Vritra, Vala, Paka, Satamaya, Virochana, the irresistible Namuchi, Samvara of innumerable illusions, Viprachitti,--all these sons of Diti and Danu, as also Prahlada, I myself have become the chief of the celestials.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृत्र, बल, पाक, नूरारु मायॆगळिद्द विरोचन, तडॆयलसाध्यनाद नमुचि, मायाविशारद शंबर, दैत्य विप्रचित्ति, दनुविन पुत्रराद ऎल्ल दानवरन्नू, प्रह्रादनन्नू युद्धदल्लि संहरिसिये नानु देवाधिपनागिद्देनॆ.”” [^bmr_12_099_99_12]
+
+[^bmr_12_099_99_12]: वृद्धबालौ न हंतव्यौ न च स्त्री नैव पृष्ठतः। (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1757,6 +2001,11 @@ Having slain in battle Jambha, Vritra, Vala, Paka, Satamaya, Virochana, the irre
 'Bhishma continued, 'Hearing these words of Sakra and approving of them, king Amvarisha comprehended how warriors succeed, (by battle as their means) in compassing success for themselves (in respect of winning regions of beatitude in heaven).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अंबरीषनु हीगॆ हेळिद शक्रन मातन्नु केळि स्वीकरिसि वीरयोधरिगॆ स्वतःसिद्धियु प्राप्तवागुवुदॆन्नुवुदन्नु मनगंडनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येतच्छक्रवचनं निशम्य प्रतिगृह्य च।  
@@ -1766,6 +2015,11 @@ Having slain in battle Jambha, Vritra, Vala, Paka, Satamaya, Virochana, the irre
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _भीष्मजी कहते हैं—_ युधिष्ठिर! इन्द्रका यह वचन सुनकर राजा अम्बरीषने मन-ही-मन इसे स्वीकार किया और वे यह मान गये कि योद्धाओंको स्वतः सिद्धि प्राप्त होती है॥५१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि शांति पर्वदल्लि राजधर्म पर्वदल्लि इंद्रांबरीषसंवाद ऎन्नुव तॊंभत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "210 गुरु-शिष्यके संवादका उ�
 
 गुरु-शिष्यके संवादका उल्लेख करते हुए श्रीकृष्ण-सम्बन्धी अध्यात्मतत्त्वका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गुरुशिष्यर संवादवन्नु उदाहरिसुत्ता श्रीकृष्ण संबंधी आध्यात्मतत्त्वद वर्णनॆ (1-43).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "210 गुरु-शिष्यके संवादका उ�
 "Yudhishthira said, 'Tell me, O sire, of that high yoga by which, O Bharata, I may obtain Emancipation, O foremost of speakers, I desire to know everything about that yoga truly.'
 
 "Bhishma said, 'In this connection is cited the old narrative of the discourse between a preceptor and his disciple on the subject of Emancipation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भारत! मातनाडुववरल्लि श्रेष्ठ! अय्या! मोक्षद परम योगद कुरितु हेळु. अदन्नु तत्त्वतः तिळियबयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _युधिष्ठिरने कहा—_ वक्ताओंमें 
 There was a regenerate preceptor who was the foremost of Rishis. He looked like a mass of splendour. Possessed of a high soul, he was firm in truth and a complete master of his senses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ई विषयदल्लि पुरातन इतिहासवाद गुरुविनॊंदिगॆ शिष्यन मोक्षसंयुक्त संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -87,6 +102,11 @@ _भीष्मजी बोले—_ राजन्! इस विषयम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ओर्व ब्राह्मणनु कुळितिद्दनु. आ आचार्य ऋषिसत्तमनन्नु श्रेयार्थियाद परममेधावी शिष्यनोर्वनु समाहितनागि चरणगळन्नु हिडिदु निंतु अंजलीबद्धनागि हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +136,11 @@ _भीष्मजी बोले—_ राजन्! इस विषयम�
 Once on a time, a disciple of great intelligence and close attention, desirous of obtaining what was for his highest good, touched the preceptor's feet, and standing with joined hands before him, said, If, O illustrious one, thou hast been gratified with the worship I have offered thee, it behoveth thee to solve a great doubt of mine. Whence am I and whence art thou? Tell me this fully. Tell me also what is the final cause.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! नन्न उपासनॆयिंद नीनु प्रसन्ननागिद्दरॆ नन्नल्लिरुव ई महा संशयद कुरितु हेळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपासनात् प्रसन्नोऽसि यदि वै भगवन् मम।  
@@ -136,6 +161,13 @@ Once on a time, a disciple of great intelligence and close attention, desirous o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! नानु ऎल्लिंद? नीनु ऎल्लिंद? इदर कुरितु मत्तु परमतत्त्ववु यावुदु ऎन्नुवुदन्नू चॆन्नागि तिळिसि हेळु. सर्वभूतगळल्लि समनागिद्दरू ऎल्लवू हेगॆ क्षय-उदयगळॆंब विपरीत विकारगळागि पुनः पुनः हिंदिरुगुत्तिरुत्तवॆ[^bmr_12_203_203_1]?
+
+[^bmr_12_203_203_1]: पृथ्विये मॊदलाद पंच महाभूतगळु सर्वत्र समनागिवॆ. ऎल्ल प्राणिगळ शरीरगळू ई पंच महाभूतगळिंद निर्मिसल्पट्टिवॆ. हीगिद्दरू शरीरगळल्लि क्षय मत्तु वृद्धिगळॆंब विपरित विकारगळु हेगुंटागुत्तवॆ? (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,6 +204,11 @@ Why also, O best of regenerate ones, when the material cause in all beings is th
 "The preceptor said, 'Listen, O disciple, O thou of great wisdom! This that thou hast asked me is undisclosed in the very Vedas and is the highest subject for thought or discourse.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विद्वन्! वेदगळल्लिरुव लौकिक मत्तु व्यापक वाक्यगळॆल्लवक्कू व्याख्यानमाडबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदेषु चापि यद् वाक्यं लौकिकं व्यापकं च यत्।  
@@ -202,6 +239,11 @@ Why also, O best of regenerate ones, when the material cause in all beings is th
 It is called Adhyatma and is the most valuable of all branches of learning and of all sacred institutes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुवु हेळिदनु: “महाप्राज्ञ शिष्य! परम ब्रह्मगुह्यवाद मत्तु सर्वभूतगळिगू मत्तु शास्त्रगळिगू ऐश्वर्यदंतिरुव ई आध्यात्मवन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु शिष्य महाप्राज्ञ ब्रह्मगुह्यमिदं परम्।  
@@ -227,6 +269,15 @@ _गुरुने कहा—_ वत्स! सुनो। महामत�
 Vasudeva is the Supreme (cause) of the universe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विश्वद मुखनाद ब्रह्म[^bmr_12_203_203_3], सत्य, दान, यज्ञ, सहनॆ, इंद्रियसंयम मत्तु सरळतॆ इवॆल्लवू वासुदेवने. [^bmr_12_203_203_2]
+
+[^bmr_12_203_203_3]: संपूर्ण वेदगळिगू मुखप्रायवागिरुव ॐकार अथवा प्रणव (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_12_203_203_2]: परमिदं (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवः परमिदं विश्वस्य ब्रह्मणो मुखम्।  
@@ -250,6 +301,11 @@ Vasudeva is the Supreme (cause) of the universe.
 <details><summary>Ganguli</summary>
 
 He is the origin of the Vedas (viz., Om). He is Truth, Knowledge, Sacrifice, Renunciation, Self-restraint, and Righteousness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदविदुगळु सनातन पुरुष विष्णुवन्नु सृष्टि-स्थिति-लयकर्तारनॆंदू अव्यक्तवू शाश्वतवू आद ब्रह्मवस्तुवॆंदू तिळिदिद्दारॆ. अदे ब्रह्मवस्तुवे वृष्णिकुलदल्लि अवतरिसिदॆ. इदर इतिहासवन्नु नन्निंद केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -279,6 +335,13 @@ He is the origin of the Vedas (viz., Om). He is Truth, Knowledge, Sacrifice, Ren
 Persons conversant with the Vedas know Him as All-pervading, Eternal, Omnipresent, the Creator and the Destroyer, the Unmanifest, Brahma, Immutable. Hear now the story of Him who took his birth in Vrishni's race. A Brahmana should hear of the greatness of that God of gods, viz., Him called Vishnu of immeasurable energy, from the lips of Brahmanas. A person of the royal order should hear it from persons of that order. One who is a Vaisya should hear it from Vaisyas, and a high-souled Sudra should hear it from Sudras. Thou deservest to hear it. Listen now to the auspicious account of Krishna, that narrative which is the foremost of all narratives. Vasudeva is the wheel of Time, without beginning and without end. Existence and Non-existence are the attributes by which His real nature is known.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु ब्राह्मणरिंदलू, क्षत्रियनु क्षत्रियरिंदलू अमिततेजस्वी देवदेव विष्णुविन माहात्म्यवन्नु केळबेकु. कल्याण! नीनादरो वार्ष्णेयन महात्मॆयन्नु केळलु अर्हनागिरुवॆ. [^bmr_12_203_203_4]
+
+[^bmr_12_203_203_4]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: वैश्यो वैशैस्तथा श्राव्यः शूद्रः शूद्रैर्महामनाः।   (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदिदं ब्रह्म वार्ष्णेयमितिहासं शृणुष्व मे।  
@@ -305,6 +368,11 @@ Persons conversant with the Vedas know Him as All-pervading, Eternal, Omnipresen
 <details><summary>Ganguli</summary>
 
 The universe revolves like a wheel depending upon that Lord of all beings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सृष्टि-स्थिति-लय लक्षणगळिंद कूडिरुव, आद्यंतरहितवाद कालचक्रवु मूरूलोकगळल्लि सर्वभूतगळल्लि चक्रदंतॆ तिरुगुत्तिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -339,6 +407,11 @@ The universe revolves like a wheel depending upon that Lord of all beings.
 O best of men, Kesava, that foremost of all beings, is said to be that which is Indestructible, that which is Unmanifest, that which is Immortal, Brahma, and Immutable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अक्षरवू अव्यक्तवू अमृतवू आगिरुव शाश्वत ब्रह्मवस्तुवन्ने पुरुषर्षभ, पुरुषव्याघ्र केशवनॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्तदक्षरमव्यक्तममृतं ब्रह्म शाश्वतम् ।  
@@ -369,6 +442,11 @@ O best of men, Kesava, that foremost of all beings, is said to be that which is 
 <details><summary>Ganguli</summary>
 
 The highest of the high, and without change or deterioration himself, he created the Pitris, the gods, the Rishis, the Yakshas, the Rakshasas, the Nagas, the Asuras, and human beings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ परम अव्ययने पितृगळन्नू, ऋषिगळन्नू, यक्ष-दानवरन्नू, नाग-असुर-मनुष्यरन्नू सृष्टिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -402,6 +480,11 @@ The highest of the high, and without change or deterioration himself, he created
 It is He who also created the Vedas and the eternal duties and customs of men. Having reduced everything into non-existence, he once more, in the beginning of a (new) yuga, creates Prakriti (primordial matter).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये प्रलयदल्लि प्रकृतियल्लि लयवाद शाश्वत वेदशास्त्रगळन्नू, लोकधर्मगळन्नू युगादियल्लि प्रभुवु सृष्टिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव वेदशास्त्राणि लोकधर्मांश्च शाश्वतान्।  
@@ -425,6 +508,13 @@ It is He who also created the Vedas and the eternal duties and customs of men. H
 <details><summary>Ganguli</summary>
 
 As the diverse phenomena of the several seasons appear one after another according to the season that comes, after the like manner creatures start forth into existence at the beginning of every (celestial) yuga. Corresponding with those creatures that start into life is the knowledge of rules and duties that have for their object the regulation of the world's course.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋतुगळु बदलागुत्तिद्दंतॆ हेगॆ हिंदिन वर्षदल्लिद्दंतॆये बेरॆ बेरॆ ऋतुलक्षण-रूपगळु मूडिबरुत्तवॆयो हागॆये ब्रह्मन हगलु-रात्रिगळु हिंदिन दिनद हगलु-रात्रिगळंतॆये अभिव्यक्तवागुत्तवॆ. [^bmr_12_203_203_5]
+
+[^bmr_12_203_203_5]: तथा भावा युगादिषु।   (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -453,6 +543,11 @@ As the diverse phenomena of the several seasons appear one after another accordi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कालक्रमदंतॆ आया युगगळ आदियल्लि याव याव वस्तुगळु अभिव्यक्तवागुत्तवॆयो लोकव्यवहारवन्नु अनुसरिसि आया वस्तुगळ ज्ञानवू उंटागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ यद्यद् यदा भाति कालयोगाद् युगादिषु।  
@@ -478,6 +573,11 @@ As the diverse phenomena of the several seasons appear one after another accordi
 At the end of every (celestial) yuga (when universal destruction sets in) the Vedas and all other scriptures disappear (like the rest).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युगांतदल्लि अंतर्हितवागिद्द वेद-इतिहासगळन्नु हिंदॆ महर्षिगळु स्वयंभुविन अनुमतियंतॆ तपस्सिनिंद पुनः पडॆदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युगान्तेऽन्तर्हितान् वेदान् सेतिहासान् महर्षयः।  
@@ -501,6 +601,11 @@ At the end of every (celestial) yuga (when universal destruction sets in) the Ve
 <details><summary>Ganguli</summary>
 
 In consequence of the grace of the Self-born, the great Rishis, through their penances, first re-acquire the lost Vedas and the scriptures. The Self-born (Brahman) first acquired the Vedas. Their branches called the Angas were first acquired by (the celestial preceptor) Vrihaspati. Bhrigu's son (Sukra) first acquired the science of morality that is so beneficial for the universe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग जगत्तिन हितक्कागि स्वयं भगवान् ब्रह्मनु वेदगळन्नू, बृहस्पति-भार्गवरु नीतिशास्त्रवन्नू महर्षिगळिगॆ उपदेशिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -530,6 +635,11 @@ The science of music was acquired by Narada;
 that of arms by Bharadwaja; the history of the celestial Rishis by Gargya: that of medicine by the dark-complexioned son of Atri.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्ववेदवन्नु नारदनू, धनुर्वेदवन्नु भरद्वाजनू, गार्ग्यनु देवर्षिचरित्रॆयन्नू मत्तु कृष्णात्रेयनु चिकित्सशास्त्रवन्नू तिळिदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गान्धर्वं नारदो वेद भरद्वाजो धनुर्ग्रहम्।  
@@ -553,6 +663,11 @@ that of arms by Bharadwaja; the history of the celestial Rishis by Gargya: that 
 <details><summary>Ganguli</summary>
 
 Diverse other Rishis, whose names are connected therewith, promulgated diverse other sciences such as Nyaya, Vaiseshika, Sankhya, Patanjala, etc. Let that Brahma which those Rishis have indicated by arguments drawn from reason, by means of the Vedas, and by inferences drawn from the direct evidence of the senses, be adored., Neither the gods nor the Rishis were (at first) able to apprehend Brahma which is without beginning and which is the highest of the high.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तार्किकरु हेळिद्द अनेक न्यायतंत्रगळन्नू तिळिदुकॊंडरु. वेद-शास्त्रगळु हेळिरुव हेतु मत्तु सदाचारगळिंद युक्तवाद आ ब्रह्मवस्तुवन्नु उपासिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -580,6 +695,11 @@ Diverse other Rishis, whose names are connected therewith, promulgated diverse o
 Only the divine creator of all things, viz., the puissant Narayana, had knowledge of Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अनादि परब्रह्मनन्नु देव-ऋषिगळू अरियरु. धाता प्रभु नारायणनॊब्बने अदन्नु तिळिदुकॊंडिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनाद्यं तत्परं ब्रह्म न देवा नर्षयो विदुः।  
@@ -605,6 +725,11 @@ Only the divine creator of all things, viz., the puissant Narayana, had knowledg
 From Narayana, the Rishis, the foremost ones among the deities and the Asuras, and the royal sages of old, derived the knowledge of that highest remedy of the cure of sorrow. When primordial matter produces existences through the action of the primal energy, the universe with all its potencies begins to flow from it. From one lighted lamp thousands of other lamps are capable of being lighted.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारायणनिंदले दुःखक्कॆ परमौषधियाद ब्रह्मज्ञानवन्नु ऋषिगणगळु, मुख्य सुरासुररु, मत्तु प्राचीन राजर्षिगळु पडॆदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारायणादृषिगणास्तथा मुख्याः सुरासुराः ।  
@@ -624,6 +749,11 @@ From Narayana, the Rishis, the foremost ones among the deities and the Asuras, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषनल्लि काणिसिकॊळ्ळुव ऎल्ल भावगळन्नू प्रकृतिये हुट्टिसुत्तदॆ. आ प्रकृतियिंदले हेतुयुक्तवाद सर्व जगत्तू हुट्टिकॊळ्ळुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -650,6 +780,11 @@ From Narayana, the Rishis, the foremost ones among the deities and the Asuras, a
 After the same manner, primordial matter produces thousands of existent things.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु दीपदिंद सहस्रारु अन्य दीपगळु हॊत्तिकॊळ्ळुवंतॆ मत्तु साविर दीपगळन्नु हॊत्तिसिदरू मॊदलिद्द दीपवु तन्न पूर्णस्वरूपवन्नु कळॆदुकॊळ्ळदे इरुवंतॆ, ऒंदे प्रकृतियु असंख्यात पदार्थगळन्नु सृष्टिसुत्ता होगुत्तदॆ. आदरू अदु तन्न पूर्णस्वरूपदल्लि न्यूनतॆयन्नु हॊंदुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीपादन्ये यथा दीपाः प्रवर्तन्ते सहस्रशः।  
@@ -673,6 +808,11 @@ After the same manner, primordial matter produces thousands of existent things.
 <details><summary>Ganguli</summary>
 
 In consequence, again, of its infinity primordial matter is never exhausted. From the Unmanifest flows the Understanding determined by acts. The Understanding produces Consciousness. From Consciousness proceeds Space. From Space proceeds Wind. From the Wind proceeds Heat. From Heat proceeds Water, and from Water is produced the Earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अव्यक्त प्रकृतिय कर्मदिंद हुट्टिद बुद्धियु अहंकारवन्नु हुट्टिसुत्तदॆ. आकाशवु अहंकारदिंद हुट्टुत्तदॆ. वायुवु आकाशदिंद हुट्टुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -706,6 +846,11 @@ In consequence, again, of its infinity primordial matter is never exhausted. Fro
 These eight constitute primordial Prakriti. The universe rests on them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वायुविनिंद तेजस्सू, अदरिंद आपवू मत्तु आपदिंद वसुधॆयू हुट्टिकॊळ्ळुत्तदॆ. यावुदरल्लि जगत्तॆल्लवू व्यवस्थितवागिरुवुदो ई ऎंटन्नु मूलप्रकृतिगळु ऎन्नुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वायोस्तेजस्ततश्चाप अद्‌भ्योऽथ वसुधोद्‌गता ।  
@@ -725,6 +870,11 @@ These eight constitute primordial Prakriti. The universe rests on them.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऐदु ज्ञानेंद्रियगळु, ऐदु कर्मेंद्रियगळु. ऐदु विषयगळु मत्तु हदिनारनॆय मनस्सु – ई हदिनारन्नु मूलप्रकृतिगळ विकारगळॆंदु हेळुत्तारॆ. ई हदिनाररल्लि मनस्सु अहंकारद विकारवु. उळिद हदिनैदु अवुगळ उत्पत्तिगॆ कारणवाद पंचमहाभूतगळ विकारगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -749,6 +899,11 @@ These eight constitute primordial Prakriti. The universe rests on them.
 <details><summary>Ganguli</summary>
 
 From those Eight have originated the five organs of knowledge, the five organs of action, the five objects of the (first five) organs, and the one, viz., the Mind, forming the sixteenth, which is the result of their modification.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+किवि, चर्म, कण्णु, नालिगॆ, मूगु – ई ऐदु ज्ञानेंद्रियगळु. पादगळु, गुद, जननेंद्रिय, कैगळु मत्तु मातु – ई ऐदु कर्मेंद्रियगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -777,6 +932,11 @@ From those Eight have originated the five organs of knowledge, the five organs o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शब्द, स्पर्श, रूप, रस मत्तु गंध इवु इंद्रियार्थ विषयगळु. ई हदिनैदरल्लियू चित्तवु व्यापिसिदॆ ऎंदु तिळियबेकु. मनस्सु अवॆल्लवुगळन्नू प्रवेशिसुवंथहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शब्दः स्पर्शश्च रूपं च रसो गन्धस्तथैव च।  
@@ -802,6 +962,15 @@ From those Eight have originated the five organs of knowledge, the five organs o
 The ear, the skin, the two eyes, the tongue, and the nose are the five organs of knowledge.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विविध इंद्रियगळिंद कूडिद मनस्सु ऎल्लवुगळल्लियू व्यस्तवागिरुत्तदॆ. रसवन्नु तिळियुवाग नालिगॆयु ज्ञानेंद्रियवागुत्तदॆ. अदे नालिगॆयन्नु मातनाडलु बळसिदाग वागेंद्रियवागुत्तदॆ[^bmr_12_203_203_7]. [^bmr_12_203_203_6]
+
+[^bmr_12_203_203_7]: मनस्सु इंद्रियगळन्नु प्रवेशिसदे इंद्रियगळु स्वतंत्रवागि यावुदन्नू माडलारवु (भारत दर्शन).
+
+[^bmr_12_203_203_6]: व्यक्तं (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रसज्ञाने तु जिह्वेयं व्याहृते वाक् तथोच्यते।  
@@ -821,6 +990,11 @@ The ear, the skin, the two eyes, the tongue, and the nose are the five organs of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळ रूपदल्लिरुव हत्तु इंद्रियगळु, ऐदु महाभूतगळु मत्तु मनस्सु – ई हदिनारु तत्त्वगळु देहगळल्लि नॆलॆसिरुव ज्ञानकर्तारनन्नु उपासिसुत्तिरुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -846,6 +1020,11 @@ The ear, the skin, the two eyes, the tongue, and the nose are the five organs of
 <details><summary>Ganguli</summary>
 
 The two feet, the lower duct, the organ of generation, the two arms, and speech, are the five organs of action.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वदा सर्वभूतगळल्लि नालिगॆयु सोमगुणवॆंदू, गंधवु पृथ्वीगुणवॆंदू, श्रोत्रवु शब्दगुणवॆंदू, चक्षुवु अग्निगुणवॆंदू मत्तु स्पर्शवु वायुगुणवॆंदू तिळियबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -881,6 +1060,11 @@ The two feet, the lower duct, the organ of generation, the two arms, and speech,
 Sound, touch, form, taste, and smell are the five objects of the senses, covering all the things. The Mind dwells upon all the senses and their objects. In the perception of taste, it is the Mind that becomes the tongue, and in speech it is the Mind that becomes words. Endued with the different senses, it is the Mind that becomes all the objects that exist in its apprehension. These sixteen, existing in their respective forms, should be known as deities. These worship Him who creates all knowledge and dwells within the body. Taste is the attribute of water; scent is the attribute of earth; hearing is the attribute of space; vision is the attribute of fire or light; and touch should be known as the attribute of the wind. This is the case with all creatures at all times. The Mind, it has been said, is the attribute of existence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनस्सु सत्त्वगुणवॆंदु हेळुत्तारॆ. सत्त्ववु अव्यक्तदिंद हुट्टिदुदु. इदरिंदागि बुद्धिमान परमात्मनु सर्वभूतगळल्लियू आत्मरूपनागिरुवनॆंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनः सत्त्वगुणं प्राहुः सत्त्वमव्यक्तजं तथा।  
@@ -908,6 +1092,11 @@ Existence springs from the Unmanifest (of Prakriti) which, every intelligent per
 These existences, resting upon the supreme Divinity that is above Prakriti and that is without any inclination for action, uphold the entire universe of mobiles and immobiles. This sacred edifice of nine doors is endued with all these existences.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति सत्त्वादि भावगळु जगत्तिन ऎल्ल सचराचरगळल्लियू हरियुत्तिरुत्तवॆ. अवु परम पदवॆंदु हेळुव विरजस देवनन्नु आश्रयिसिकॊंडिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते भावा जगत् सर्वं वहन्ति सचराचरम्।  
@@ -933,6 +1122,13 @@ These existences, resting upon the supreme Divinity that is above Prakriti and t
 That which is high above them, viz., the Soul, dwells within it, pervading it all over. For this reason, it is called Purusha. The Soul is without decay and not subject to death. It has knowledge of what is manifest and what is unmanifest. It is again all-pervading, possessed of attributes, subtile, and the refuge of all existences and attributes. As a lamp discovers all objects great or small (irrespective of its own size), after the same manner the Soul dwells in all creatures as the principle of knowledge (regardless of the attributes or accidents of those creatures).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई हदिनारु तत्त्वगळिंद संपन्नवागिरुव मत्तु ऒंबत्तु बागिलुगळुळ्ळ ई पुण्य पुरियन्ने व्यापिसिकॊंडु आ महान् आत्मवु पवडिसिकॊंडिरुत्तदॆ. आदुदरिंद अदक्कॆ पुरुष ऎंदु हेळुत्तारॆ[^bmr_12_203_203_8].
+
+[^bmr_12_203_203_8]: पुरु शेते इति पुरुषः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नवद्वारं पुरं पुण्यमेतैर्भावैः समन्वितम्।  
@@ -952,6 +1148,11 @@ That which is high above them, viz., the Soul, dwells within it, pervading it al
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ पुरुषनु अजरनु. अमरनु, व्यक्ताव्यक्तप्रेरकनु. व्यापकनु, सगुणनु. सूक्ष्मनु. मत्तु सर्वभूतगळिगू गुणगळिगू आश्रयनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -978,6 +1179,11 @@ That which is high above them, viz., the Soul, dwells within it, pervading it al
 Urging the ear to hear what it hears, it is the Soul that hears. Similarly, employing the eye, it is the Soul that sees. This body furnishes the means by which the Soul derives knowledge. The bodily organs are not the doers, but it is the Soul that is the doer of all acts. There is fire in wood, but it can never be seen by cutting open a piece of wood.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दीपवु सण्णदे आगिरलि अथवा दॊड्डदे आगिरलि प्रकाशस्वरूपवे आगिरुवंतॆ सर्वप्राणिगळल्लियू इरुव पुरुषनु ज्ञानस्वरूपनॆंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा दीपः प्रकाशात्मा ह्रस्वो वा यदि वा महान्।  
@@ -997,6 +1203,13 @@ Urging the ear to hear what it hears, it is the Soul that hears. Similarly, empl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु अल्लि तिळियबेकादुदन्नु तिळिदुकॊळ्ळुत्तानॆ. केळुत्तानॆ. नोडुत्तानॆ. ई देहवु अवनिगॆ करणगळागिद्दरॆ अवने सर्वकर्मगळ कर्तृवागिद्दानॆ. [^bmr_12_203_203_9]
+
+[^bmr_12_203_203_9]: श्रोत्रं (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1023,6 +1236,11 @@ Urging the ear to hear what it hears, it is the Soul that hears. Similarly, empl
 <details><summary>Ganguli</summary>
 
 After the same manner, the Soul dwells within the body, but it can never be seen by dissecting the body. The fire that dwells in wood may be seen by employing proper means, viz., rubbing the wood with another piece of wood.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कट्टिगॆयन्नु सीळिदरॆ कट्टिगॆयल्लिरुव अग्नियु हेगॆ काणुवुदिल्लवो हागॆ शरीरस्थनागिरुव आत्मनन्नु अदरल्लि नोडलिक्कागुवुदिल्ल. योगदिंद मात्र अवनन्नु नोडबल्लॆवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1055,6 +1273,15 @@ After the same manner, the Soul dwells within the body, but it can never be seen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नदिगळु हेगॆ नीरिनिंद कूडिवॆयो मत्तु सूर्यनु हेगॆ किरणगळिंद कूडिरुवनो मत्तु हेगॆ अवु ऒट्टिगे होगुत्तिरुववो हागॆ देहगळु जीवात्मनन्नु कूडिद्दु जॊतॆयल्लिये नडॆयुत्तिरुत्तवॆ. [^bmr_12_203_203_10] [^bmr_12_203_203_11]
+
+[^bmr_12_203_203_10]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: अग्निर्यथा ह्युपायेन मथित्या दारु दृश्यते।   तथैवात्मा शरीरस्थो योगेनैवात्र दृश्यते।।   (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_12_203_203_11]: संततत्वाद्यथा (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नदीष्वापो यथा युक्ता यथा सूर्ये मरीचयः।  
@@ -1078,6 +1305,11 @@ After the same manner, the Soul dwells within the body, but it can never be seen
 <details><summary>Ganguli</summary>
 
 After the same manner, the Soul which dwells within the body may be seen by employing proper means, viz., yoga.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वप्नद समयदल्लि पंचेंद्रिययुक्त जीवात्मनु हेगॆ देहवन्नु बिट्टु बेरॆ कडॆ होगिरुत्तानो हागॆ मरणानंतरवू ई शरीरवन्नु बिट्टु बेरॆ शरीरवन्नु आश्रयिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1105,6 +1337,13 @@ After the same manner, the Soul which dwells within the body may be seen by empl
 Water must exist in rivers. Rays of light are always attached to the sun. After the same manner, the Soul has a body. This connection does not cease because of the constant succession of bodies that the Soul has to enter. In a dream, the Soul, endued with the fivefold senses, leaves the body and roves over wide areas. After the same manner, when death ensues, the Soul (with the senses in their subtile forms) passes out of one body for entering another. The Soul is bound by its own former acts. Bound by its own acts done in one state of existence, it attains to another state. Indeed, it is led from one into another body by its own acts which are very powerful in respect of their consequences. How the owner of a human body, leaving off his body, enters another, and then again into another, how, indeed, the entire range of beings is the result of their respective acts (of past and present lives), I will presently tell you.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्मगळे हिंदिन शरीरगळन्नु व्यापिसिकॊंडिरुत्तवॆ. कर्मगळिंदले इन्नॊंदु शरीरवन्नु पडॆदुकॊळ्ळुत्तदॆ. तानु माडिद कर्मगळ बलदिंदले अवनु अन्य शरीरवन्नु पडॆदुकॊळ्ळुत्तानॆ. [^bmr_12_203_203_12]
+
+[^bmr_12_203_203_12]: कर्मणा बाध्यते रूपं कर्मणा चोपलभ्यते।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणा बाध्यते रूपं कर्मणा चोपलभ्यते।  
@@ -1125,6 +1364,11 @@ Water must exist in rivers. Rays of light are always attached to the sun. After 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जीवात्मनु हेगॆ ऒंदु शरीरवन्नु बिट्टु इन्नॊंदु शरीरवन्नु पडॆदुकॊळ्ळुत्तानो हागॆ तन्न कर्मदिंद स्थावर-जंगम रूपगळन्नु हेगॆ पडॆयुत्तानॆ ऎन्नुवुदन्नु निनगॆ विषदवागि हेळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु देहाद् यथा देहं त्यक्त्वान्यं प्रतिपद्यते।  
@@ -1134,6 +1378,11 @@ Water must exist in rivers. Rays of light are always attached to the sun. After 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वह जीवात्मा जिस प्रकार एक शरीर छोड़कर दूसरा शरीर ग्रहण करता है तथा अपने कर्मोंसे उत्पन्न हुआ प्राणिसमुदाय जिस प्रकार अन्य देह धारण करता है, वह सब मैं तुम्हें बतलाता हूँ॥४६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि वार्ष्णेयाध्यात्मकथन ऎन्नुव इन्नूरामूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

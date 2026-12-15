@@ -20,6 +20,11 @@ title_full = "042 शिशुपालकी बातोंपर भीमस
 
 शिशुपालकी बातोंपर भीमसेनका क्रोध और भीष्मजीका उन्हें शान्त करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शिशुपालनु कृष्णनन्नु हीयाळिसुवुदु (1-8). भीमसेननु कृद्धनादुदु, भीष्मनु अवनन्नु तडॆदद्दु (9-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "042 शिशुपालकी बातोंपर भीमस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शिशुपालनु हेळिदनु: “नीनु दासनिगिंत हॆच्चिनवनल्ल! ऎंदु हेळि इवनॊंदिगॆ युद्धमाडलु निराकरिसिद महाबलि जरासंधनन्नु नानु तुंबा गौरविसुत्तिद्दॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -63,6 +73,11 @@ _शिशुपाल बोला—_ महाबली राजा जर�
 <details><summary>Ganguli</summary>
 
 "Sisupala said,--"That mighty king Jarasandha who desired not to fight with Krishna, saying 'He is a slave,' was worthy of my greatest esteem. Who will regard as praiseworthy the act which was done by Kesava, as also by Bhima and Arjuna, in the matter of Jarasandha's death?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+केशवनिंद, मत्तु भीमसेन अर्जुनरिंद आद जरासंधवधॆयन्नु यारुतानॆ ऒळ्ळॆयदायितॆंदु स्वीकरिसुत्तारॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -95,6 +110,11 @@ _शिशुपाल बोला—_ महाबली राजा जर�
 Entering by an improper gate, disguised as a Brahmana, thus Krishna observed the strength of king Jarasandha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धीमंत जरासंधनु ब्रह्मवादिय वेषदल्लिद्द कृष्णनन्नु याव द्वारदिंद प्रवेशिसिदुदन्नू नोडलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्वारेण प्रविष्टेन छद्मना ब्रह्मवादिना।  
@@ -123,6 +143,11 @@ Entering by an improper gate, disguised as a Brahmana, thus Krishna observed the
 <details><summary>Ganguli</summary>
 
 And when that monarch offered at first unto this wretch water to wash his feet, it was then that he denied his Brahmanahood from seeming motives of virtue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ धर्मात्मनु इवरु ब्राह्मणरॆंदु तिळिदु ई दुरात्म कृष्ण, भीम, धनंजयरिगॆ मॊदलु पाद्यवन्नु नीडि, नंतर भोजन माडि ऎंदु हेळिदनु. कौरव्य! कृष्णनु जरासंधनिगॆ मोसमाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -191,6 +216,11 @@ And when Jarasandha, O thou of the Kuru race, asked Krishna and Bhima and Dhanan
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मूर्खनाद नीनु तिळिदंतॆ ऒंदुवेळॆ इवनेनादरू जगत्तिन कर्तुवागिद्दरॆ, अवनु अल्लिगॆ तन्नन्नु ब्राह्मणनन्नागिसिकॊंडु एकॆ होदनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्ययं जगतः कर्ता यथैनं मूर्ख मन्यसे।  
@@ -219,6 +249,11 @@ And when Jarasandha, O thou of the Kuru race, asked Krishna and Bhima and Dhanan
 <details><summary>Ganguli</summary>
 
 If this one is the lord of the universe, as this fool representeth him to be, why doth he not regard himself as a Brahmana? This, however, surpriseth me greatly that though thou leadest the Pandavas away from the path of the wise, they yet regard thee as honest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्निंद सत्यवंतर मार्गवन्नु कळॆदुकॊंड पांडवरु ईगलू निन्नन्नु साधुवॆंदु तिळियुत्तिद्दारल्ल. अदे ननगॆ बहळ आश्चर्यवॆनिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -257,6 +292,11 @@ If this one is the lord of the universe, as this fool representeth him to be, wh
 Or, perhaps, this is scarcely a matter of surprise in respect of those that have thee, O Bharata, womanish in disposition and bent down with age, for their counsellor in everything."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा अवरिगॆ स्त्रीयंतॆ नडॆदुकॊळ्ळुत्तिरुव वृद्ध भारत नीनु सर्वविषयगळ मार्गदर्शक ऎन्नुवुदु बहुषः अष्टॊंदु आश्चर्यकरवादद्दु इल्लदिरबहुदु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ वा नैतदाश्चर्यं येषां त्वमसि भारत।  
@@ -292,6 +332,11 @@ Or, perhaps, this is scarcely a matter of surprise in respect of those that have
 "Vaisampayana continued,--Hearing these words of Sisupala, harsh both in import and sound, that foremost of mighty men, Bhimasena endued with energy became angry.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कटुशब्धगळिंद कूडिद अवन ई सुदीर्घ कटु मातुगळन्नु केळिद बलशालिगळल्लि श्रेष्ठ प्रतापि भीमसेननु सिट्टिगॆद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा रूक्षं रूक्षाक्षरं बहु।  
@@ -322,6 +367,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And his eyes, naturally large and expanding and like unto lotus leaves became still more extended and red as copper under the influence of that rage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पद्मदंतॆ स्वभावतः शांतवागिद्द कण्णुगळु क्रोधदिंद कॆंपादवु मत्तु कण्णंचु ताम्रद बण्णवन्नु ताळितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा पद्मप्रतीकाशे स्वभावायतविस्तृते ।  
@@ -345,6 +395,11 @@ And his eyes, naturally large and expanding and like unto lotus leaves became st
 <details><summary>Ganguli</summary>
 
 And the assembled monarchs beheld on his forehead three lines of wrinkles like the Ganga of treble currents on the treble-peaked mountain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन हणॆय हुब्बुगळु त्रिकूटदिंद मूरु भागगळागि हरियुव गंगॆयंतॆ मूरु पदरगळल्लि बिगियादुदन्नु सर्व पार्थिवरू नोडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -378,6 +433,11 @@ And the assembled monarchs beheld on his forehead three lines of wrinkles like t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु युगांतदल्लि सर्वभूतगळन्नू सुट्टुबिडुव कालनंतॆ कोपदिंद हल्लु कडॆयुत्तिद्दुदनु नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दन्तान् संदशतस्तस्य कोपाद् ददृशुराननम्।  
@@ -401,6 +461,11 @@ And the assembled monarchs beheld on his forehead three lines of wrinkles like t
 <details><summary>Ganguli</summary>
 
 When Bhimasena began to grind his teeth in rage, the monarchs beheld his face resembling that of Death himself, at the end of the Yuga, prepared to swallow every creature. And as the hero endued with great energy of mind was about to leap up impetuously, the mighty-armed Bhishma caught him like Mahadeva seizing Mahasena (the celestial generalissimo).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ वेगदिंद मेलॆद्दु मुंदॆबरुत्तिद्द महाबाहु भीमसेननन्नु ईश्वर भीष्मनु तडॆहिडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -444,6 +509,11 @@ When Bhimasena began to grind his teeth in rage, the monarchs beheld his face re
 And, O Bharata, Bhima's wrath was soon appeased by Bhishma, the grand-sire of the Kurus, with various kinds of counsel.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! भीष्मनु भीमनन्नु तडॆयलु, गुरुविन विविध वाक्यगळिंद अवन क्रोधवु प्रशमनवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य भीमस्य भीष्मेण वार्यमाणस्य भारत।  
@@ -463,6 +533,11 @@ And, O Bharata, Bhima's wrath was soon appeased by Bhishma, the grand-sire of th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मळॆगालदल्लि महोदधियु ऎष्टे भरत हॊंदिदरू प्रवाहरेखॆयन्नु हेगॆ दाटुवुदिल्लवो हागॆ आ अरिंदमनु भीष्मन वाक्यवन्नु अतिक्रमिसलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -496,6 +571,11 @@ And, O Bharata, Bhima's wrath was soon appeased by Bhishma, the grand-sire of th
 And Bhima, that chastiser of foes, could not disobey Bhishma's words, like the ocean that never transgresseth (even when swollen with the waters of the rainy season) its continents. But, O king, even though Bhima was angry, the brave Sisupala depending on his own manhood, did not tremble in fear. And though Bhima was leaping up impetuously every moment, Sisupala bestowed not a single thought on him, like a lion that recks not a little animal in rage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! संकृद्ध भीमसेननिगॆ शिशुपालनु हॆदरलिल्ल मत्तु आ वीरनु तन्न पौरुषदल्लिये व्यवस्थितनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिशुपालस्तु संक्रुद्धे भीमसेने जनाधिप।  
@@ -523,6 +603,11 @@ And Bhima, that chastiser of foes, could not disobey Bhishma's words, like the o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ अरिंदमनु पुनः पुनः वेगदिंद ऎद्देळुत्तिद्दरू ऒंदु सिंहवु क्षुद्रमृगवन्नु हेगो हागॆ अवन कुरितु स्वल्पवू चिंतिसलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पतन्तं तु वेगेन पुनः पुनररिंदमः।  
@@ -548,6 +633,11 @@ And Bhima, that chastiser of foes, could not disobey Bhishma's words, like the o
 The powerful king of Chedi, beholding Bhima of terrible prowess in such rage, laughingly said,--'Release him, O Bhishma!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमपराक्रमि अतिकृद्ध भीमसेननन्नु नोडि प्रतापि चेदिराजनु जोरागि नगुत्ता हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रहसंश्चाब्रवीद् वाक्यं चेदिराजः प्रतापवान्।  
@@ -571,6 +661,11 @@ The powerful king of Chedi, beholding Bhima of terrible prowess in such rage, la
 <details><summary>Ganguli</summary>
 
 Let all the monarchs behold him scorched by my prowess like an insect in fire.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भीष्म! अवनन्नु बरलु बिडु. अग्नियल्लि पतंगदंतॆ नन्न प्रतापाग्नियल्लि इवनु सुट्टुहोगुवुदन्नु नराधिपरॆल्ल नोडलि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -604,6 +699,11 @@ Let all the monarchs behold him scorched by my prowess like an insect in fire.'
 Hearing these words of the ruler of the Chedis, Bhishma, that foremost of the Kurus and chief of all intelligent men, spoke unto Bhima these words."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग चेदिपतिय ई मातुगळन्नु केळिद मतिवंतरल्लि श्रेष्ठ कुरुसत्तम भीष्मनु बीमसेननिगॆ ई मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततश्चेदिपतेर्वाक्यं श्रुत्वा तत् कुरुसत्तमः।  
@@ -613,6 +713,11 @@ Hearing these words of the ruler of the Chedis, Bhishma, that foremost of the Ku
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब चेदिराजकी वह बात सुनकर बुद्धिमानोंमें श्रेष्ठ कुरुकुलतिलक भीष्मने भीमसे यह कहा॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि शिशुपालवधपर्वदल्लि भीमक्रोध ऎन्नुव मूवत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

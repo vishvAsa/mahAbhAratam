@@ -18,6 +18,11 @@ title_full = "021 समुद्रका विस्तारसे वर्
 
 समुद्रका विस्तारसे वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कद्रु मत्तु विनतॆयरु समुद्रवन्नु वीक्षिसुवुदु (1-2). समुद्रद वर्णनॆ (3-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "021 समुद्रका विस्तारसे वर्
 (Astika Parva continued)
 
 "Sauti said. 'Then when the night had passed away and the sun had risen in the morning, O thou whose wealth is asceticism, the two sisters Kadru and Vinata, having laid a wager about slavery, went with haste and impatience to view the steed Uchchaishravas from a near point.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “तपोधन! रात्रि कळॆदु प्रभातदल्लि रविय उदयवागुत्तिद्दंतॆ दास्यत्वद पणवन्निट्टु आतंकगॊंड अक्क-तंगि कद्रु मत्तु विनतॆयरु कुदुरॆ उच्छैश्रववन्नु नोडलु हॊरटरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _उग्रश्रवाजी कहते हैं—_ तपोधन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अल्लि अवरु तिमिंगिलु मकरगळ कूगिनिंद तुंबिद नीरिन निधि समुद्रवन्नु कंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -122,6 +137,11 @@ _उग्रश्रवाजी कहते हैं—_ तपोधन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदु नाना रूपद सहस्रारु जीविगळु, उग्र जंतुगळु, मत्तु कूर्मसंकुलगळिंद तुंबित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीषणैर्विकृतैरन्यैर्घोरैर्जलचरैस्तथा ।  
@@ -147,6 +167,11 @@ _उग्रश्रवाजी कहते हैं—_ तपोधन! �
 On their way they saw the Ocean, that receptacle of waters, vast and deep, rolling and tremendously roaring, full of fishes large enough to swallow the whale, and abounding with huge makaras and creatures of various forms by thousands, and rendered inaccessible by the presence of other terrible, monster-shaped, dark, and fierce aquatic animals, abounding with tortoises and crocodiles, the mine of all kinds of gems, the home of Varuna (the water-God), the excellent and beautiful residence of the Nagas, the lord of all rivers, the abode of the subterranean fire, the friend (or asylum) of the Asuras, the terror of all creatures, the grand reservoir of water, and ever immutable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व रत्नगळ आगर, वरुणन आलय, मत्तु सर्पगळ आलयवागिद्द रम्य उत्तम सरिता पतियन्नु नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आकरं सर्वरत्नानामालयं वरुणस्य च।  
@@ -166,6 +191,11 @@ On their way they saw the Ocean, that receptacle of waters, vast and deep, rolli
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदरॊळगॆ सात्विकरिगॆ भयंकरराद असुरर बंधनस्थानवागिद्द प्रज्वलिप पाताळ मत्तु अंत्यविल्लद आळदवरॆगू नीरिन निधि इदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -197,6 +227,11 @@ On their way they saw the Ocean, that receptacle of waters, vast and deep, rolli
 It is holy, beneficial to the gods, and is the great source of nectar; without limits, inconceivable, sacred, and highly wonderful. It is dark, terrible with the sound of aquatic creatures, tremendously roaring, and full of deep whirl-pools.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु शुभवू, अमर्त्यरिगॆ परमामृतद आकरवू, अप्रमेयवू, अचिंत्यवू, सुपुण्यवू अद्भुतवू आद जलाशयवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुभं दिव्यममर्त्यानाममृतस्याकरं परम् ।  
@@ -216,6 +251,11 @@ It is holy, beneficial to the gods, and is the great source of nectar; without l
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+घोर जलचरगळ रौद्र घर्जनॆगळिंद मत्तु गंभीर सुळिगळिंद कूडिद अदु सर्वरिगू भयंकरवागिद्दितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +280,11 @@ It is holy, beneficial to the gods, and is the great source of nectar; without l
 <details><summary>Ganguli</summary>
 
 It is an object of terror to all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कैगळन्नु मेलॆत्ति नर्तिसिरुवंतॆ ऎल्लॆडॆयल्लियू भिरुगाळियिंद अल्लोल कल्लोलगॊंडु क्षोभोद्वेगदॊंदिगॆ बरुत्तिरुव अलॆगळु कुणियुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -273,6 +318,13 @@ It is an object of terror to all creatures.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+चंद्रन वृद्धि क्षयदॊंदिगॆ एरिळियुत्तिरुव आ अनुत्तम रत्नाकरनल्लिये पांचजन्य[^bmr_01_019_19_1]द जननवागित्तु.
+
+[^bmr_01_019_19_1]: विष्णुविन आयुधगळल्लॊंदु पांचजन्यवॆंब शंख. हरिवंशद प्रकार पांचजन अथवा शंखासुरनु प्रभास समुद्रद आळदल्लि ऒंदु दॊड्ड शंखदल्लि वासिसुत्तिद्दनु. अवनु कृष्णन गुरु सांदीपनिय मगनन्नु कद्दुकॊंडु आ शंखदल्लि बंधियागिरिसिद्दनु. गुरुदक्षिणॆयन्नु कॊडलु कृष्ण-बलरामरु पांचजननन्नु कॊंदु सांदीपनिय मगनन्नु हिंदॆ तंदॊप्पिसिदरु. कृष्णनु शंखवन्नु तनगागिट्टुकॊंडनु मत्तु अदक्कॆ पांचजन्यवॆंब हॆसरन्नित्तनु. युद्धदल्लि पांचजन्यवन्नु ऊदिदाग शत्रुगळल्लि भयवुंटागुवुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चन्द्रवृद्धिक्षयवशादुद्‌वृत्तोर्मिसमाकुलम् ।  
@@ -296,6 +348,13 @@ It is an object of terror to all creatures.
 <details><summary>Ganguli</summary>
 
 Moved by the winds blowing from its shores and heaving high, agitated and disturbed, it seems to dance everywhere with uplifted hands represented by its surges. Full of swelling billows caused by the waxing and waning of the moon the parent of Vasudeva's great conch called Panchajanya, the great mine of gems, its waters were formerly disturbed in consequence of the agitation caused within them by the Lord Govinda of immeasurable prowess when he had assumed the form of a wild boar for raising the (submerged) Earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमिततेजस गोविंदनु वराह[^bmr_01_019_19_2] रूपधरिसि, जलवन्नु अल्लोलकल्लोलगॊळिसि अदरिंद भूमियन्नु मेलॆत्तिद्दनु.
+
+[^bmr_01_019_19_2]: विष्णुविन दशावतारगळल्लि मूरनॆयदु वराहावतार. हिरण्याक्षनु भूदेवियन्नु कद्दु समुद्रद आळदल्लि अडगिसिट्टिद्दाग विष्णुवु वराहरूपवन्नु ताळि, हिरण्याक्षनन्नु संहरिसि, भूमियन्नु मेलॆत्ति मॊदलिन स्थानदल्लि इरिसिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -333,6 +392,13 @@ Moved by the winds blowing from its shores and heaving high, agitated and distur
 Its bottom, lower than the nether regions, the vow observing regenerate Rishi Atri could not fathom after (toiling for) a hundred years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नूरु वर्षगळ तपस्सन्नु गैदरू ब्रह्मर्षि अत्रि[^bmr_01_019_19_3]यु पताळक्किंतलू अडियल्लिरुव इदर आळवन्नु अळॆयलु समर्थनागलिल्ल.
+
+[^bmr_01_019_19_3]: महर्षि अत्रियु सप्तर्षिगळल्लि ऒब्बनु. ऋग्वेदद ऐदनॆय मंडलक्कॆ अत्रिमंडलवॆंदु हॆसरु. इदरल्लि अत्रियु अग्नि, इंद्र मत्तु इतर देवतॆगळिगॆ मंत्रगळन्नु रचिसिदनु. अत्रियु पत्नि अनुसूयादेवियल्लि दत्तात्रेय, दुर्वास मत्तु सोमरन्नु पुत्ररन्नागि पडॆदनु. रामायणदल्लि, राम, सीता लक्ष्मणरु चित्रकूट (ईगिन उत्तर प्रदेशद ऒंदु जिल्लॆ) दल्लिरुव अत्ति-अनसूयर आश्रमक्कॆ होगिद्दरॆंदिदॆ. अवनु समुद्रद आळवन्नु अळॆयलु प्रयत्निसुव  प्रसंगवु याव पुराणदल्लिदॆयॆंदु तिळिदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मर्षिणा व्रतवता वर्षाणां शतमत्रिणा।  
@@ -366,6 +432,11 @@ Its bottom, lower than the nether regions, the vow observing regenerate Rishi At
 <details><summary>Ganguli</summary>
 
 It becomes the bed of the lotus-naveled Vishnu when at the termination of every Yuga that deity of immeasurable power enjoys yoga-nidra, the deep sleep under the spell of spiritual meditation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमित तेजस पद्मनाभ विष्णुवु युगादिकालदल्लि अध्यात्मयोगनिद्रॆयल्लिरुवाग इदु अवनिगॆ हासिगॆयागि सेवॆ सल्लिसित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -428,6 +499,15 @@ It is the refuge of Mainaka fearful of falling thunder, and the retreat of the A
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वडवन बायियिंद हॊरहॊम्मि प्रज्वलिसुत्तिरुव अग्निगॆ[^bmr_01_019_19_5] अगाध, अपार, मत्तु अप्रमेय विस्तीर्णवन्नु हॊंदिद आ शुभ सरित्पतियु हविस्सागिद्दनु. [^bmr_01_019_19_4]
+
+[^bmr_01_019_19_5]: वडवमुखाग्नि अथवा वडवाग्नियु और्व ऎंब भार्गववंशज ऋषिय कोपदिंद हुट्टिद अग्नि. कुदुरॆय मुखद रूपवन्नु तळॆदिरुव ई अग्नियन्नु समुद्रदल्लि इरिसलायितु. इदे वडवाग्नियु युगांतदल्लि लोकगळन्नु सुडुत्तदॆ. और्वन चरित्रॆयन्नु महाभारतद चैत्ररथ पर्वदल्लि हेळलागिदॆ.
+
+[^bmr_01_019_19_4]: इदक्कॆ मॊदलु नीलकंठीयदल्लि ई श्लोकविदॆ: वज्रपातनसंत्रस्तमैनाकस्याभयप्रदं। डिंबाहवार्दितानां च असुराणां परायणं।। अर्थात्: वज्रायुधघातद भीतियिंद संत्रस्तनागिद्द मैनाक पर्वतक्कॆ अभयप्रदनाद, देवतॆगळ पॆट्टन्नु ताळलारदे हाहाकार माडि ओडि बंद राक्षसरिगू आश्रयस्थाननाद समुद्रराजनन्नु कद्रू-विनतॆयरु नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वडवामुखदीप्ताग्नेस्तोयहव्यप्रदं शिवम् ।  
@@ -465,6 +545,11 @@ It is the refuge of Mainaka fearful of falling thunder, and the retreat of the A
 "And they saw that unto it rushed mighty rivers by thousands with proud gait, like amorous competitors, each eager for meeting it, forestalling the others. And they saw that it was always full, and always dancing in its waves.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहस्रारु महानदिगळु मत्तु तॊरॆगळु प्रियनन्नु सेरलु स्पर्धिसुत्तिरुव अभिसारिकॆयरंतॆ महासागरवन्नु सेरलु बरुत्तिरुवुदन्नु कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महानदीभिर्बह्वीभिः स्पर्धयेव सहस्रशः ।  
@@ -498,6 +583,11 @@ It is the refuge of Mainaka fearful of falling thunder, and the retreat of the A
 And they saw that it was deep and abounding with fierce whales and makaras. And it resounded constantly with the terrible sounds of aquatic creatures. And they saw that it was vast, and wide as the expanse of space, unfathomable, and limitless, and the grand reservoir of water.'"
 
 And so ends the twenty-first section in the Astika Parva of the Adi Parva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तिमिंगिल मत्तु मकरगळ उग्र संकुलगळ घर्जनॆ, इतर जलचरगळ रौद्रनादगळिंद प्रतिध्वनिसुत्तिरुव, गंभीर, गगनद प्रकाशवन्नु विस्तीर्णवागि प्रतिबिंबिसुत्तिरुव, अगाध मत्तु अनंत नीरिन निधियन्नु कंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

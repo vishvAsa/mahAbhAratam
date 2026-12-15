@@ -14,6 +14,11 @@ title_full = "177 मंकिगीता—धनकी तृष्णास�
 
 मङ्किगीता—धनकी तृष्णासे दुःख और उसकी कामनाके त्यागसे परम सुखकी प्राप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धनादिगळ तृष्णॆये दुःख मत्तु तृष्णत्यागवे सुख ऎंदु प्रतिपादिसुव मंकिगीता (1-54). जनकन उक्ति मत्तु राजा नहुषन प्रश्नॆगळिगॆ उत्तर रूपी बोध्यगीता (55-61).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "177 मंकिगीता—धनकी तृष्णास�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'If any person, desiring to accomplish acts (of charity and sacrifices), fails to find (the necessary) wealth, and thirst of wealth overwhelms him, what is that which he must do for obtaining happiness?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “धनदाहियु विविध उद्योगगळिंदलू बयसिदष्टु धनवन्नु पडॆयलागदिद्दरॆ एनु माडुवुदरिंद अवनिगॆ सुखवुंटागुत्तदॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _युधिष्ठिरने पूछा—_ दादाजी! यद�
 "Bhishma said, 'He that regards everything (viz., joy and sorrow, honour and insult, etc.,) with an equal eye, that never exerts himself (for gratifying his desire for earthly possessions), that practises truthfulness of speech, that is freed from all kinds of attachment, and that has no desire for action, is, O Bharata, a happy man.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भारत! सर्वरल्लियू समभाव, अनायास, सत्यवाक्य, वैराग्य मत्तु काम्यकर्मगळल्लि निरासक्ति – इवुगळिरुव नरने सुखियु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वसाम्यमनायासं सत्यवाक्यं च भारत।  
@@ -93,6 +108,13 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वृद्धरु ई ऐदन्ने शांतिसाधनक्कॆ हॆज्जॆगळॆंदु हेळिद्दारॆ. इदे स्वर्ग, इदे धर्म मत्तु इदे सत्पुरुषर उत्तम सुखवॆंदु हेळिद्दारॆ. [^bmr_12_171_171_1]
+
+[^bmr_12_171_171_1]: मतम्।   (गीता प्रॆस्, भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +146,11 @@ _भीष्मजीने कहा—_ भारत! सबमें सम�
 These five, the ancients say, are the means for the acquisition of perfect tranquillity or emancipation. These are called Heaven. These are Religion. These constitute the highest happiness. In this connection is cited the old narrative of what Manki had sung, when freed from attachments, Listen to it, O Yudhishthira!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! ई विषयदल्लि पुरातन इतिहासवाद भोगमुक्त मुनि मंकिय गीतॆयन्नु उदाहरिसुत्तारॆ. अदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -151,6 +178,11 @@ Desirous of wealth, Manki found that he was repeatedly doomed to disappointments
 Beholding his two bulls thus borne away by that strong camel, and seeing that they were at the point of death, Manki began to say, 'If wealth be not ordained by destiny, it can never be acquired by even a clever man exerting himself with attention and confidence and accomplishing with skill all that is necessary towards that end. I had, before this, endeavoured by diverse means and devotion to earn wealth. Behold this misfortune brought about by destiny to the property I had! My bulls are borne away, rising and falling, as the camel is running in an uneven course. This occurrence seems to be an accident.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनक्कागि मंकिय अनेक प्रयत्नगळु पुनः पुनः व्यर्थवागुत्तिद्दवु. उळिदिद्द स्वल्पवे धनदिंद अवनु ऎरडु हसुविन करुगळन्नु कॊंडुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईहमानो धनं मङ्किर्भग्नेहश्च पुनः पुनः।  
@@ -175,6 +207,11 @@ Beholding his two bulls thus borne away by that strong camel, and seeing that th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ अवनु आ ऎरडु करुगळन्नू जोडियागि कट्टि नेगिलु नडॆसुवुदन्नु कलिसलु करॆदुकॊंडु होदनु. नडुदारियल्लि कुळितिद्द ऒंदु ऒंटॆयन्नु मध्यदल्लि बिट्टुकॊंडु ऎरडु होरिगळू बहळ बेग मुंदॆ होदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +241,11 @@ Beholding his two bulls thus borne away by that strong camel, and seeing that th
 <details><summary>Ganguli</summary>
 
 Alas, those dear bulls of mine are dangling on the camel's neck like a couple of gems!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ ऎरडु होरिगळू ऒंटॆय हॆगलन्नु समीपिसुत्तले कोपदिंद ऒंटॆयु मेलॆद्दितु. तन्न कुत्तिगॆय मेलॆ बंदु कुळितिद्द आ नॊगवन्नु होरिगळ सहित मेलक्कॆत्ति ऒंटॆयु वेगदिंद ओड तॊडगितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -242,6 +284,11 @@ Alas, those dear bulls of mine are dangling on the camel's neck like a couple of
 This is only the result of Destiny.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलिष्ठ ऒंटॆयु तन्न ऎरडू होरिगळन्नु ऎळॆदुकॊंडु होगुत्तिरुवुदन्नु नोडि स्वल्पवे समयदल्लि तन्न होरिगळु सायुववु ऎंदु निश्चयिसि मंकियु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ह्रियमाणौ तु तौ दम्यौ तेनोष्ट्रेण प्रमाथिना।  
@@ -265,6 +312,11 @@ This is only the result of Destiny.
 <details><summary>Ganguli</summary>
 
 Exertion is futile in what is due to Chance. Or, if the existence of anything like Exertion (as an agent in the production of results) be admitted, a deeper search would discover Destiny to be at the bottom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“मनुष्यनु ऎष्टे दक्षनागिद्दरू मत्तु ऎष्टे श्रद्धॆयिंद धनसंपादनॆगॆ प्रयत्निसिदरू दैववु नीडद धनवन्नु अवनु संपादिसलारनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -291,6 +343,11 @@ Exertion is futile in what is due to Chance. Or, if the existence of anything li
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नानु अर्थसंपादनॆगागि माडिद प्रयत्नगळॆल्लवू अनर्थदल्लिये कॊनॆगॊंडवु. आदरू निराशनागदे प्रयत्नवन्नु मुंदुवरिसि धनसंपादनॆगॆंदु तंद ई होरिगळ सहवासदिंद ननगाद दैवद उपद्रववन्नादरू नोडि!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +379,13 @@ Exertion is futile in what is due to Chance. Or, if the existence of anything li
 <details><summary>Ganguli</summary>
 
 Hence, the person that desires happiness should renounce all attachment.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उद्यमॆगॆ उपयोगिसबेकाद होरिगळन्नु ऒंटॆयु मेलॆत्तिकॊंडु हळ्ळ-तिट्टुगळिरुव मार्गदल्लि होगुत्तिदॆ. काकताळीय न्याय[^bmr_12_171_171_2]दंतॆ हादियल्लिद्द ऒंटॆय मेलॆये नन्न होरिगळु होदवु मत्तु ऒडनॆये ऒंटॆयु मेलॆद्दु नॊगदॊडनॆ ऎरडु होरिगळन्नू ऎत्तिकॊंडु मनबंदंतॆ ओडुत्तिदॆ. नन्न प्रिय होरिगळु ऒंटॆय ऎरडु किविगळल्लिरुव मणिगळंतॆ नेताडुत्तिवॆ. निश्चयवागियू इदु दैवलीलॆयु. आदुदरिंद हठदिंद माडुव पुरुषप्रयत्नदल्लि याव प्रयोजनवू इल्ल.
+
+[^bmr_12_171_171_2]: ताळॆय मरद कॆळगॆ कुळितिरुवाग ऎल्लिंदलो बंद कागॆयॊंदु मरद मेलॆ कुळितुकॊंडाग, मत्तु आगले मागिद ताळेहण्णु कॆळक्कॆ बिद्दाग कॆळगॆ कुळितिद्दवनु कागॆयु बंदिरुवुदरिंदले ताळे हण्णु बिद्दितु ऎंदु तिळियुवुदे काकताळीय न्याय. ऎरडु घटनॆगळिगू संबंधविल्लदे अकस्मात्तागि नडॆयुव कार्यफल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -360,6 +424,11 @@ Hence, the person that desires happiness should renounce all attachment.
 The man without attachments, no longer cherishing any desire for earning wealth, can sleep happily.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावागलादरॊम्मॆ पुरुषप्रयत्नवु सफलवायितॆंदु कंडुबंदरू फलितांशद कारणवन्नु संपूर्णवागि विवेचिदरॆ अल्लियू दैवद सहयोगविदॆयॆंदु नमगॆ स्पष्टवागि काणुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि वाप्युपपद्येत पौरुषं नाम कर्हिचित्।  
@@ -390,6 +459,11 @@ The man without attachments, no longer cherishing any desire for earning wealth,
 Ho, it was well said by Suka while going to the great forest from his father's abode, renouncing everything! --Amongst these two, viz., one who obtains the fruition of all his wishes, and one who casts off every wish, the latter, who renounces all, is superior to the former who obtains the fruition of all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद सुखवन्नु बयसुववनु धनादिगळिंद विरक्तियन्नु हॊंदबेकु. अर्थसाधनॆय आसॆगळिल्लदे निर्विण्णनादवनु सुखवागि निद्रिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मान्निर्वेद एवेह गन्तव्यः सुखमिच्छता।  
@@ -415,6 +489,13 @@ Ho, it was well said by Suka while going to the great forest from his father's a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अहो! शुकमुनियु जनकन निवेशनदिंद[^bmr_12_171_171_3] महारण्यक्कॆ हॊरडुवाग सर्वप्रकारदल्लियू बंधनमुक्तनागि ऎंथह उत्तम मातन्नाडिद्दनु!
+
+[^bmr_12_171_171_3]: जनकस्य निवेशनात् ऎन्नुवुदक्कॆ तंदॆ व्यासन आश्रम ऎंदू अनुवादिसिद्दारॆ (भारत दर्शन). आदरॆ इल्लि राजा जनकन भवनवॆन्नुवुदे (गीता प्रॆस्) सरियॆंदु तोरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो सम्यक् शुकेनोक्तं सर्वतः परिमुच्यता।  
@@ -438,6 +519,11 @@ Ho, it was well said by Suka while going to the great forest from his father's a
 <details><summary>Ganguli</summary>
 
 No one could ever attain to the end of desire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“सर्वकामनॆगळन्नू पूरैसिकॊळ्ळुवुदु मत्तु ऎल्लवन्नू केवल त्यागमाडुवुदु – इवॆरडरल्लि सर्वकामनॆगळन्नु पडॆदुकॊळ्ळुवुदक्किंत अवुगळन्नु त्यजिसुवुदे श्रेष्ठवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -465,6 +551,11 @@ No one could ever attain to the end of desire.
 Only he that is destitute of knowledge and judgments feels an avidity for protecting his body and life.--Forbear from every desire for action. O my Soul that art possessed by cupidity, adopt tranquillity by freeing thyself from all attachments! Repeatedly hast thou been deceived (by desire and hope). How is it that thou dost not still free thyself from attachments? If I am not one that deserves destruction at thy hands, if I am one with whom thou shouldst sport in delight, then, O my wealth-coveting Soul, do not induce me towards cupidity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सकलविधद कामनॆगळन्नू पूरैसिकॊळ्ळुवुदर अंत्यवन्नु तलुपिदवर्यारू इल्ल. शरीर मत्तु जीवनदल्लि मूर्खन तृष्णॆयु हॆच्चागुत्तले इरुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नान्तं सर्वविधित्सानां गतपूर्वोऽस्ति कश्चन।  
@@ -489,6 +580,13 @@ Only he that is destitute of knowledge and judgments feels an avidity for protec
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मामक! सकल कामनॆगळिंदलू विमुक्तनागु. वैराग्यदिंद शांतियन्नु पडॆदुको. धनसंग्रहक्कॆ प्रयत्नपट्टु हलवु बारि वंचितनागिरुवॆ. हीगिद्दरू निनगॆ वैराग्यवुंटागिल्ल. धनसंग्रहद प्रयत्नवन्नु मुंदुवरॆसुत्तले इद्दीयॆ! [^bmr_12_171_171_4]
+
+[^bmr_12_171_171_4]: कामुक (गीता प्रॆस्/भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -520,6 +618,11 @@ Only he that is destitute of knowledge and judgments feels an avidity for protec
 Thou hast repeatedly lost thy hoarded wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वित्तकामुक मनस्से! नन्नन्नु नाशपडिसुव अभिलाषॆयु इल्लदिद्दरॆ मत्तु नन्नॊडनॆ आनंददिंदिरलु इच्छिसिदरॆ नन्नन्नु वृथा लोभदल्लि तॊडगिसबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि नाहं विनाश्यस्ते यद्येवं रमसे मया।  
@@ -543,6 +646,11 @@ Thou hast repeatedly lost thy hoarded wealth.
 <details><summary>Ganguli</summary>
 
 O my wealth-coveting and foolish Soul, when wilt thou succeed in emancipating thyself from the desire of wealth? Shame on my foolishness! I have become a toy of thine! It is thus that one becomes a slave of others. No one born on earth did ever attain to the end of desire, and to one that will take birth will succeed in attaining to it. Casting off all acts, I have at last been roused from sleep.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनकामुकने! धनवन्नु संचयिसुत्तले इरुवॆ. संचयिसिदंतॆ धनवु पुनः पुनः नष्टवागुत्तले इदॆ. ओ मूढ मनस्से! यावाग नीनु ई धनद आसॆयिंद मुक्तनागुत्तीयॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -577,6 +685,11 @@ I am now awake. Without doubt, O Desire, thy heart is as hard as adamant, since 
 If acquired, great is the anxiety that the acquirer feels. If lost after acquisition, that is felt as death. Lastly, respecting acquisition itself, it is very uncertain. Wealth cannot be got by even the surrender of one's person. What can be more painful than this? When acquired, one is never gratified with its measure, but one continues to seek it. Like the sweet water of the Ganges, wealth only increases one's hankering. It is my destruction. I am now awakened.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्यो! नन्नदु ऎंथह मूर्खतन! मनस्से! नीनु नन्नन्नु आटद बॊंबॆयन्नागि माडिकॊंडु तक-तकनॆ कुणिसुत्तिरुवॆ. इल्लवादरॆ विवेकि पुरुषनु यावागलादरू इतररिगॆ दासनागुत्तानॆये?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो नु मम बालिश्यं योऽहं क्रीडनकस्तव।  
@@ -608,6 +721,11 @@ If acquired, great is the anxiety that the acquirer feels. If lost after acquisi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदागली ईगागली यारू यावागलू कामनॆगळ कॊनॆयॆंबुदन्नु कंडिद्दे इल्ल. इदूवरॆगू यारू कामनॆगळिंद संपूर्ण तृप्तियन्नु हॊंदिल्ल. कामनॆगळन्नु उपभोगिसिदरॆ इन्नू उपभोगिसबेकु ऎंब आसॆयु हॆच्चुत्तले इरुत्तदॆ. आदुदरिंद नानु सर्व व्यवहारगळन्नू परित्यजिसि ऎच्चरगॊंडिद्देनॆ. पुनः आसॆयु तलॆदोरदंतॆ जागरूकनागिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न पूर्वे नापरे जातु कामानामन्तमाप्नुवन्।  
@@ -632,6 +750,11 @@ If acquired, great is the anxiety that the acquirer feels. If lost after acquisi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कामवे! निन्न हृदयवु वज्रसारमयवागि दृढवागिदॆयल्लवे? अदक्कागिये नूरारु अनर्थगळन्नु ऎदुरिसियू ई निन्न हृदयवु ऒडॆदुहोगुत्तिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -658,6 +781,13 @@ If acquired, great is the anxiety that the acquirer feels. If lost after acquisi
 Do thou, O Desire, leave me!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कामवे! नानु निन्नन्नु त्यजिसुत्तेनॆ. निनगॆ प्रियवादुदन्नू त्यजिसुत्तेनॆ. यावागलू निनगॆ प्रियवन्नुंटुमाडलु प्रयत्निसुत्तिद्दॆ. आदरॆ ननगॆ मात्र ऎंदू सुखानुभववे आगिल्ल. [^bmr_12_171_171_5]
+
+[^bmr_12_171_171_5]: जानामि (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानामि काम त्वां चैव यच्च किंचित् प्रियं तव।  
@@ -682,6 +812,11 @@ Do thou, O Desire, leave me!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कामवे! नानु निन्नन्नु अरितुकॊंडिद्देनॆ. नीनु संकल्पदिंद हुट्टुत्तीयल्लवे? नानिन्नु निन्न विषयदल्लि संकल्पवन्ने माडुवुदिल्ल. अदरिंद नीनु समूलवागि नाशहॊंदुत्तीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -711,6 +846,11 @@ Do thou, O Desire, leave me!
 <details><summary>Ganguli</summary>
 
 Let that Desire which has taken refuge in this my body,--this compound of (five) elements,--go whithersoever it chooses and live happily whithersoever it likes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनवन्नु बयसुवुदु अथवा संग्रहिसुवुदु सुखकरवल्ल. धनवन्नू पडॆदरू मत्तॆ चिंतॆयागुत्तिरुत्तदॆ. संग्रहिसिद धनवु नाशवादरॆ मृत्युवन्नु हॊंदिदष्टे संकटवागुत्तदॆ. प्रयत्निसिदरू धनवु दॊरकबहुदु अथवा दॊरकदॆयू इरबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -744,6 +884,13 @@ Let that Desire which has taken refuge in this my body,--this compound of (five)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शरीरवन्नु त्यजिसिदरू धनवु लभिसलारदॆंदरॆ अदक्किंतलू दुःखतरवादुदु यावुदिदॆ? दॊरकिदुदष्टरल्ले मनस्सु तृप्तियागुवुदिल्ल. अदन्नु इन्नू हॆच्चिसुव मार्गवन्नु हुडुकुत्तले इरुत्तदॆ. [^bmr_12_171_171_6]
+
+[^bmr_12_171_171_6]: परित्यागे न लभ्यते (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परित्यागे न लभते ततो दुःखतरं नु किम्।  
@@ -772,6 +919,11 @@ Let that Desire which has taken refuge in this my body,--this compound of (five)
 <details><summary>Ganguli</summary>
 
 Ye all that are not of the Soul, I have no joy in you, for ye follow the lead of Msire and Cupidity! Abandoning all of you I shall take refuge in the quality of Goodness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रुचियाद गंगाजलदंतॆ धनवु धनद तृष्णॆयन्नु निजवागियू हॆच्चिसुत्तदॆ. अदु नन्न विनाशक्के कारण ऎन्नुवुदन्नु नानु तिळिदुकॊंडिद्देनॆ. आदुदरिंद नन्नन्नु त्यजिसि हॊरटुहोगु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -812,6 +964,11 @@ Beholding all creatures in my own body and my own mind, and devoting my reason t
 Kinsmen and friends disregard him that has lost his wealth. With various kinds of humiliation that number by thousands, there are many faults in property that are more painful still. On the other hand, the very small happiness that resides in wealth is mingled with pain and sorrow. Robbers slay, in the sight of all, the person that is possessed of wealth, or afflict him with various kinds of severity, or always fill him with fear. At last, after a long time, I have understood that the desire for wealth is fraught with sorrow. Whatever the object, O Desire, upon which thou settest thy heart, thou forcest me to pursue it! Thou art without judgment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न देहदल्लिरुव ई भूतग्रामगळु बयसिदरॆ हॊरटुहोगलि अथवा इल्लिये इरलि. ननगंतू अवुगळल्लि आसॆ-आसक्तिगळिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य इमं मामकं देहं भूतग्रामः समाश्रितः।  
@@ -836,6 +993,13 @@ Kinsmen and friends disregard him that has lost his wealth. With various kinds o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+काम-लोभगळन्ने अनुसरिसि होगुव निम्म मेलू ननगॆ प्रीतियिल्ल. आदुदरिंद निम्मॆल्लरन्नू त्यजिसि नानु सत्यवन्ने आश्रयिसुत्तेनॆ. [^bmr_12_171_171_7]
+
+[^bmr_12_171_171_7]: सत्त्वमेवाश्रयाम्यहम्।।   (गीता प्रॆस्/भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -863,6 +1027,11 @@ Kinsmen and friends disregard him that has lost his wealth. With various kinds o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु नन्न देहदल्लि मनस्सिनॊळगे संपूर्ण भूतगळन्नु काणुत्ता बुद्धियन्नु योगदल्लि, एकाग्रचित्तवन्नु श्रवण-मनन मॊदलाद साधनगळल्लि मत्तु मनस्सन्नु परमात्मनल्लि इरिसि रोग-शोकरहितनागि सुखियागि संपूर्ण लोकगळल्लि अनासक्त भावदिंद संचरिसुत्तेनॆ. हीगॆ माडुवुदरिंद नीनु नन्नन्नु ई रीतियल्लि पुनः दुःखगळल्लि मुळुगिसलारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -898,6 +1067,11 @@ Kinsmen and friends disregard him that has lost his wealth. With various kinds o
 Thou art a fool.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कामवे! तृष्णॆ, शोक मत्तु परिश्रमगळिगॆ नीनु उत्पत्ति स्थानवागिरुवॆ. ऎल्लियवरॆगॆ नीनु नन्नन्नु प्रेरेपिसि अल्लल्लि ऎळॆदुकॊंडु होगुत्तिरुत्तीयो अल्लियवरॆगॆ ननगॆ बेरॆ याव गतियू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया हि मे प्रणुन्नस्य गतिरन्या न विद्यते।  
@@ -928,6 +1102,13 @@ Thou art a fool.
 Thou art difficult of being contented.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धननाशदिंदागुव दुःखवु ऎल्लक्किंतलू हॆच्चिनदॆंदु नानु तिळियुत्तेनॆ. एकॆंदरॆ धनदिंद च्युतनादवनन्नु ज्ञातिबांधवरु मत्तु मित्ररु अपमानिसुत्तारॆ. [^bmr_12_171_171_8]
+
+[^bmr_12_171_171_8]: धनाच्च्युतम्।   (गीता प्रॆस्/भारद दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धननाशेऽधिकं दुःखं मन्ये सर्वमहत्तरम्।  
@@ -947,6 +1128,11 @@ Thou art difficult of being contented.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दरिद्रनिगॆ सहस्रारु तिरस्कारगळन्नु सहिसिकॊळ्ळबेकागुत्तदॆ. आदुदरिंद निर्धननागिरुवुदु बहळ कष्टकर दोषवु. धनदिंद याव सुखद लेशवु दॊरॆयुत्तदॆयो अदू कूड दुःखदिंदले दॊरॆयुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -973,6 +1159,11 @@ Thou art difficult of being contented.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धनविरुवुदॆंदु मॊदले तिळिदुकॊंडु दस्युगळु पुरुषनन्नु कॊल्लुत्तारॆ. विविध दंडगळिंद पीडिसि अवनन्नु नित्यवू उद्वेगगॊळिसुत्तिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनमस्येति पुरुषं पुरो निघ्नन्ति दस्यवः।  
@@ -998,6 +1189,13 @@ Thou art difficult of being contented.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मूर्ख धनदासॆयु दुःखक्कॆ कारणवु ऎंदु ननगॆ तडवागि तिळियितु. नीनु यावुदन्नु आश्रयिसिरुवॆयो अवुगळन्ने अनुसरिसुत्तीयॆ मत्तु अवुगळन्नु पडॆदुकॊळ्ळलु नन्नन्नु प्रेरेपिसुत्तीयॆ. [^bmr_12_171_171_9]
+
+[^bmr_12_171_171_9]: अर्थलोलुपता (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थलोलुपता दुःखमिति बुद्धं चिरान्मया।  
@@ -1017,6 +1215,11 @@ Thou art difficult of being contented.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कामवे! नीनु तत्त्वज्ञनल्ल. बालबुद्धियागिरुवॆ. निन्नन्नु तृप्तिगॊळिसुवुदु दुष्करवादुदु. अग्नियंतॆ निन्न हॊट्टॆयन्नु तुंबिसलु साध्यविल्ल. यावुदन्नु पडॆदुकॊळ्ळुवुदु सुलभ मत्तु यावुदु कष्ट ऎन्नुवुदु निनगॆ तिळिदिल्ल. सुलभवादवुगळन्नू बयसुत्तीयॆ मत्तु दुर्लभवादुदन्नू बयसुत्तीयॆ. दॊरॆयद वस्तुवादरू महाकष्टवन्नु पट्टादरू तंदॊप्पिसुवंतॆ प्रेरेपिसुत्तीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1043,6 +1246,11 @@ Thou art difficult of being contented.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तुंबलारद पाताळदंतॆ निन्न आसॆगळन्नु पूरैसुवुदु दुस्साध्यवु. पुनः पुनः नन्नन्नु दुःखभागियन्नागि माडुत्तीयॆ. कामवे! इंदु नन्नन्नु पुनः सेरिकॊळ्ळलु निनगॆ साध्यवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाताल इव दुष्पूरो मां दुःखैर्योक्तुमिच्छसि।  
@@ -1063,6 +1271,11 @@ Thou art difficult of being contented.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दैवेच्छॆयंतॆ अकस्मात्तागि द्रव्यरूपद होरिगळ नाशवादुदरिंद ननगॆ वैराग्यवुंटागि परम सुखवु प्राप्तवागिदॆ. इन्नु नानु कामगळ कुरितु चिंतिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्वेदमहमासाद्य द्रव्यनाशाद् यदृच्छया ।  
@@ -1082,6 +1295,11 @@ Thou art difficult of being contented.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नानु निनगागि बहळ क्लेशगळन्नु सहिसिकॊळ्ळुत्तिद्दॆनु. मूर्खनाद नानु ई कष्टगळन्नु निन्निंदागि अनुभविसुत्तिद्दॆ ऎन्नुवुदन्नु ई मॊदलु तिळिदुकॊळ्ळले इल्ल. ई धननाशदिंद वंचितनागि नानु सर्वांगगळ तापवन्नू कळॆदुकॊंडु सुखवागि निद्रिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1108,6 +1326,11 @@ Thou art difficult of being contented.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कामवे! नन्न सर्व मनोगतिगळन्नू बिट्टु निन्नन्नु परित्यजिसुत्तेनॆ. इन्नुमुंदॆ नीनु नन्नॊडनिरलारॆ मत्तु नन्नॊडनॆ रमिसलारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परित्यजामि काम त्वां हित्वा सर्वमनोगतीः।  
@@ -1132,6 +1355,13 @@ Thou art difficult of being contented.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+क्षमिसदे इल्लदवरन्नू क्षमिसुत्तेनॆ. हिंसॆमाडुववरन्नू हिंसिसुवुदिल्ल. द्वेषदिंद मातनाडुववनॊंदिगू अवन आ मातुगळन्नु अलक्षिसि प्रीतियिंदले मातनाडुत्तेनॆ. [^bmr_12_171_171_10]
+
+[^bmr_12_171_171_10]: क्षमिष्ये क्षिपमाणानां (गीता प्रॆस्/भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1158,6 +1388,11 @@ Thou art difficult of being contented.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तृप्तनागि, इंद्रियगळन्नु शांतगॊळिसि, नित्यवू यावुदु दॊरॆयुत्तदॆयो अदरिंदले जीविसुत्तेनॆ. नन्न शत्रुवागिरुव निन्नन्नु नानु सकामनन्नागिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तृप्तः स्वस्थेन्द्रियो नित्यं यथालब्धेन वर्तयन्।  
@@ -1182,6 +1417,13 @@ Thou art difficult of being contented.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानीग वैराग्य, सुख, तृप्ति, शांति, सत्य, दम, क्षमॆ, सर्वभूतदयॆगळिगॆ शरणागतनागिद्देनॆ ऎन्नुवुदन्नु तिळिदुको. [^bmr_12_171_171_11]
+
+[^bmr_12_171_171_11]: समुपागतम्।।   (गीता प्रॆस्/भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1215,6 +1457,11 @@ Thou canst not be gratified. Thou burnest like fire. Thou dost not enquire (in p
 Thou shalt not again dwell with me or sport with me. I shall forgive them that will slander or speak ill of me. I shall not injure even when injured. If anybody from aversion speaks disagreeable words of me, disregarding those words I shall address him in agreeable speeches. In contentment of heart and with all my senses at case, I shall always live upon what may be got by me. I shall not contribute to the gratification of the wishes entertained by thee that art my foe. Freedom from attachment, emancipation from desire, contentment, tranquillity, truth, self-restraint, forgiveness, and universal compassion are the qualities that have now I come to me. Therefore, let Desire, cupidity, thirst, miserliness avoid me. I have now adopted the path of Goodness. Having cast off Desire and Cupidity, great is my happiness now.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद काम, लोभ, तृष्णॆ मत्तु कार्पण्यगळु मोक्षमार्गवन्नु हिडिदिरुव नन्नन्नु बिट्टु हॊरटु होगलि. नानीग सत्त्वदल्लिये स्थिरचित्तनागिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् कामश्च लोभश्च तृष्णा कार्पण्यमेव च।  
@@ -1239,6 +1486,13 @@ Thou shalt not again dwell with me or sport with me. I shall forgive them that w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु नानु काम, लोभ, क्रोध मत्तु पौरुषगळन्नु परित्यजिसि पुनः लोभवशनागि दुःखक्कॆ भागियागुवुदिल्ल. [^bmr_12_171_171_12]
+
+[^bmr_12_171_171_12]: सुखं प्राप्तोऽस्मि सांप्रतम्।   (गीता प्रॆस्/भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1265,6 +1519,11 @@ Thou shalt not again dwell with me or sport with me. I shall forgive them that w
 I shall no longer yield to the influence of Cupidity and no longer suffer misery like a person of uncleansed soul. One is sure to obtain happiness according to the measure of the desires he may be able to cast off. Truly, he who yields himself up to Desire always suffers misery.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु याव याव कामनॆगळन्नु त्यजिसुत्तानो निरस्तवाद आ कामनॆगळु अवनिगॆ सुखवागिये परिणमिसुत्तवॆ. कामक्कॆ वशनादवनु सदा दुःखवन्ने अनुभविसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद् यत् त्यजति कामानां तत् सुखस्याभिपूर्यते।  
@@ -1288,6 +1547,15 @@ I shall no longer yield to the influence of Cupidity and no longer suffer misery
 <details><summary>Ganguli</summary>
 
 Whatever passions connected with Desire are cast off by a person, all appertain to the quality of Passion. Sorrow and shamelessness and discontent all arise from Desire and Wealth. Like a person plunging in the hot season into a cool lake, I have now entered into Brahma, I have abstained from work. I have freed myself from grief. Pure happiness has now come to me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कामक्कॆ बंधिसुव स्वल्पवादरू रजोगुणविद्दरॆ मनुष्यनु अदन्नु दूरीकरिसबेकु. दुःख, निर्लज्जॆ मत्तु असंतोष इवु काम-क्रोधगळिंदले हुट्टिकॊळ्ळुववु[^bmr_12_171_171_14]. [^bmr_12_171_171_13]
+
+[^bmr_12_171_171_14]: रजस्सु प्रवृत्तिगॆ कारणवाद गुण. इदु कामनासंबंधवन्नु हॊंदिरुत्तदॆ. काम-क्रोधगळे दुःखक्कॆ कारण. आदुदरिंद पुरुषनु नाचिकॆयन्नू संसारदल्लि आसक्तियन्नू बिट्टु सर्वानर्थमूलवाद रजोगुणवु स्वल्पवू इल्लदंतॆ अदन्नु दूरमाडबेकु. (भारत दर्शन).
+
+[^bmr_12_171_171_13]: कामानुबंधं नुदते (गीता प्रॆस्/भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1326,6 +1594,11 @@ Whatever passions connected with Desire are cast off by a person, all appertain 
 The felicity that results from the gratification of Desire, or that other purer felicity which one enjoys in heaven, does not come to even a sixteenth part of that which arises upon the abandonment of all kinds of thirst!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ग्रीष्मऋतुविन उरिबिसिलिनल्लि शीतल सरोवरवन्नु प्रवेशिसि आनंद पडुवंतॆ नानु संसारद बेगॆयिंद तप्पिसिकॊंडु परब्रह्मदल्लि प्रतिष्ठितनागिद्देनॆ. कर्मगळल्लि आसक्तिरहितनागिद्देनॆ. शांतनागिद्देनॆ. दुःखरहितनागिद्देनॆ. ईग केवल सुखवन्ने पडॆदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष ब्रह्मप्रतिष्ठोऽहं ग्रीष्मे शीतमिव ह्रदम्।  
@@ -1350,6 +1623,13 @@ The felicity that results from the gratification of Desire, or that other purer 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि याव कामसुख मत्तु दिव्य महासुखगळियो अवुगळु तृष्णॆयन्नु क्षयमाडिकॊंड सुखद हदिनारनॆय ऒंदु अंशक्कू समनागिरुवुदिल्ल. [^bmr_12_171_171_15]
+
+[^bmr_12_171_171_15]: इदे श्लोकवु मुंदॆ हरिवंशदल्लि ३०ने अध्यायदल्लि ययातियु हाडिद गीतॆयल्लि बरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1376,6 +1656,13 @@ The felicity that results from the gratification of Desire, or that other purer 
 Killing the principle of desire, which with the body makes an aggregate of seven, and which is a bitter foe, I have entered the immortal city of Brahma and shall pass my days there in happiness like a king!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आत्मनिंद एळनॆयवनाद[^bmr_12_171_171_16] मत्तु उत्तम शत्रुवाद कामनन्नु संहरिसि अविनाशियाद ब्रह्मपुरवन्नु सेरि राजनंतॆ सुखियागिरुत्तेनॆ.”
+
+[^bmr_12_171_171_16]: आत्मना सप्तमं ऎन्नुवुदक्कॆ व्याख्यानकाररु हीगॆ हेळिद्दारॆ: आत्मना – स्थूलदेहेन सह गणनायां – स्थूलदेहवन्नु सेरिसि गणनॆ माडिदरॆ, सप्तमः कामः – एळनॆयवनु कामनागुत्तानॆ. हेगॆंदरॆ: अन्नमय प्राणमय मनोमय विज्ञानमयाश्चत्वारः कोशाः प्रवृत्तिमत्त्वद्रजः प्रधानाः – अन्नमय, प्राणमय, मनोमय, विज्ञानमयगळॆंब नाल्कु कोशगळु प्रवृत्ति मार्गवन्नु उत्तेजिसुवुदरिंद रजोगुण प्रधानवादवुगळु. आनंदमयः आवरणरूपत्त्वात्तमः प्रधानः पंचमः – आनंदमय कोशवु आवरणरूपवागिरुवुदरिंद तपः प्रधानवादुदु. इदु ऐदनॆयदु. ततः शुद्ध सत्त्वप्रधान्यात् सजीवसमधिः आनंदाख्यः षष्ठः – शुद्ध सत्त्वप्रधानवागिरुव आनंद ऎंब हॆसरिन सजीव समाधियु आरनॆयदु. तस्यापि मूलमस्मीति प्रत्ययमात्रशरीरो महत्तत्त्वाख्यः सर्वानर्थबीजभूतः चरमः कामः सप्तमः – आनंदाख्यवाद सजीव समाधिगू मूलवॆंदु हेळिकॊळ्ळुव अस्मि ऎंब प्रत्ययमात्र शरीरवन्नु हॊंदिरुव, महत्तत्त्ववॆंदु हॆसरु पडॆदिरुव, सकल विधद अनर्थगळिगू बीजभूतवाद कडॆयदाद कामवे एळनॆयदु. सामान्यवागि हेळुव काम-क्रोधादि अरिषड्वर्गगळ सरणियल्लि कामवे मॊदलनॆयदागुत्तदॆ. इल्लि आत्मनिंद अंदरॆ देहदिंद कामनु सप्तमनु ऎंदु व्याख्यानकाररु विवरिसिद्दारॆ. आदरॆ इदु क्लिष्ट कल्पनॆ. कामवु समाधिय आनंदक्कू मूलवादुदु ऎंदु हेळुवुदु सरियागि काणुवुदिल्ल. गीतॆय ई श्लोकदल्लि इदक्कॆ सरळवू साधुवू आद उत्तरविदॆ: विषया विनिवर्तंते नीराहारस्य देहिनः।   रसवर्जं सरोऽप्यस्य परं दृष्ट्वा निवर्तते।।   (भीष्मपर्व, अध्याय २४, श्लोक ५९). विषयगळु ऐदु. आरनॆयदु रस ऎंदु करॆयल्पट्टिरुव राग. आत्मना सप्तमं कामं ऎंबंतॆ आत्मवन्नू सेरिसिकॊंडरॆ कामवु एळनॆयदागुत्तदॆ. ऐदु इंद्रियगळु, आरनॆय मनस्सु, मत्तु एळनॆयदु इवक्कॆ मूलवाद काम अथवा रस. आत्म शब्धवन्नु अवरोहण क्रमदिंद व्याख्यानिसि “परमात्म” ऎंब अभिप्रायदिंद हेळिदरू कामवु एळनॆयदागुत्तदॆ: परमात्म, जीव, प्रकृति, महत्तु, अहंकार, मनस्सु मत्तु अदरल्लि जनिसिद काम (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मना सप्तमं कामं हत्वा शत्रुमिवोत्तमम्।  
@@ -1400,6 +1687,11 @@ Killing the principle of desire, which with the body makes an aggregate of seven
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई बुद्धियन्ने आश्रयिसि मंकियु सर्व कामनॆगळन्नू परित्यजिसि वैराग्यवन्नु ताळि ब्रह्मसाक्षात्कारवन्नु हॊंदि परम सुखियादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1429,6 +1721,11 @@ Killing the principle of desire, which with the body makes an aggregate of seven
 <details><summary>Ganguli</summary>
 
 Relying upon such intelligence, Manki freed himself from attachments, casting off all desires and attaining to Brahma that abode of the highest felicity. Indeed, in consequence of the loss of his two bulls Manki attained to immortality. Indeed, because he cut the very roots of desire, he attained, through that means, to high felicity.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न प्रीतिय होरिगळु नाशवादुदरिंद मंकियु अमृतत्त्ववन्ने पडॆदुकॊंडनु. अवनु कामद मूलवन्ने कत्तरिसि हाकि महासुखवन्नु पडॆदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

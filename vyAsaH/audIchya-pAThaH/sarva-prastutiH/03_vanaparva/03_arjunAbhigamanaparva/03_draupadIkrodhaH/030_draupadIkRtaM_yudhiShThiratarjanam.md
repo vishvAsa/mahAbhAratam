@@ -24,6 +24,11 @@ title_full = "030 दुःखसे मोहित द्रौपदीका
 
 दुःखसे मोहित द्रौपदीका युधिष्ठिरकी बुद्धि, धर्म एवं ईश्वरके न्यायपर आक्षेप
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनु तन्न पितृपितामहर क्षत्रिय धर्मवन्नु पालिसुत्तिल्लवॆंदू, धर्मवु अवनन्नु रक्षिसुवुदिल्लवॆंदू द्रौपदियु हेळुवुदु (1-19). लोकवु व्यक्तियल्ल ईश्वरन वशदल्लिदॆ ऎंदु निदर्शनगळन्नित्तु प्रतिपादिसुवुदु (20-40). “कर्मवु अदन्नु ऎसगिद कर्तारनल्लदे बेरॆ यारन्नू काडिसुवुदिल्ल ऎंदाग अंथह कर्मगळ पापवु ईश्वरनिगॆ तागबेकु ताने?” ऎंदु प्रश्निसुवुदु (41-42).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "030 दुःखसे मोहित द्रौपदीका
 <details><summary>Ganguli</summary>
 
 "Draupadi said, 'I bow down unto Dhatri and Vidhatri who have thus clouded thy sense! Regarding the burden (thou art to bear) thou thinkest differently from the ways of thy fathers and grand-fathers!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “निन्न तंदॆ पितामहरंतॆ नडॆदुकॊळ्ळबेकागिरुव नीनु बेरॆये रीतियल्लि योचिसुत्तिरुवॆ. निन्नल्लि ई गॊंदलवन्नुंटुमाडिरुव धात्र विधात्ररिगॆ वंदनॆगळु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -81,6 +91,11 @@ _द्रौपदीने कहा—_ राजन्! उस धाता 
 <details><summary>Ganguli</summary>
 
 Influenced by acts men are placed in different situations of life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्म, मृदुत्व, क्षमॆ, दिट्टतन, मत्तु कोमलतॆगळिंद याव पुरुषनू श्रेयस्सन्नु हॊंदुवुदिल्ल. भारत! इंदु निनगॆ बंदॊदगिरुव कष्टक्कॆ नीनू अर्हनल्ल मत्तु निन्न ई महौजस तम्मंदिरू अर्हरल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -155,6 +170,11 @@ Acts, therefore, produce consequences that are inevitable; emancipation is desir
 If this were not so, O Bharata, this insufferable calamity would never have overtaken thee who art so undeserving of it, and these thy brothers of great energy! Neither in those days of prosperity nor in these days of thy adversity, thou, O Bharata, hath ever known anything so dear to thee as virtue, which thou hast even regarded as dearer to thee than life?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! इंदु अवरिगॆ तिळिदिदॆ - निनगॆ धर्मक्किंतलू हॆच्चिगॆ प्रियवादद्दु एनू इल्ल - जीववू अष्टॊंदु प्रियवल्ल! निन्न राज्यवू धर्मक्कागिये, जीवितवू धर्मक्कागिये ऎन्नुवुदन्नु ब्राह्मणरू, हिरियरू, देवतॆगळू तिळिदिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि तेऽध्यगमञ्जातु तदानीं नाद्य भारत।  
@@ -216,6 +236,11 @@ That thy kingdom is for virtue alone, that thy life also is for virtue alone, is
 I think thou canst abandon Bhimasena and Arjuna and these twin sons of Madri along with myself but thou canst not abandon virtue!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मवन्नु परित्यजिसुव मॊदलु नीनु भीमार्जुनरन्नू, माद्रेयरन्नू मत्तु नन्नन्नू सह तॊरॆयुत्तीयॆ ऎंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनार्जुनौ चोभौ माद्रेयौ च मया सह।  
@@ -235,6 +260,11 @@ I think thou canst abandon Bhimasena and Arjuna and these twin sons of Madri alo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मवन्नु परिपालिसि रक्षिसुव राजरन्नु धर्मवे रक्षिसुत्तदॆ ऎंदु आर्यरिंद केळिद्देनॆ. आदरॆ अदु निन्ननु रक्षिसुवुदिल्ल ऎंदु नन्न अभिप्राय.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +289,11 @@ I think thou canst abandon Bhimasena and Arjuna and these twin sons of Madri alo
 <details><summary>Ganguli</summary>
 
 I have heard that the king protecteth virtue; and virtue, protected by him, protecteth him (in return)! I see, however, that virtue protecteth thee not! Like the shadow pursuing a man, thy heart, O tiger among men, with singleness of purpose, ever seeketh virtue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! नॆरळु हेगॆ पुरुषनन्नु सततवू अनुसरिसुत्तिरुत्तदॆयो हागॆ निन्न बुद्धियू कूड नित्यवू आचॆ ईचॆ होगदॆ धर्मवन्ने अनुसरिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -286,6 +321,11 @@ I have heard that the king protecteth virtue; and virtue, protected by him, prot
 Thou hast never disregarded thy equals, and inferiors and superiors.
 
 Obtaining even the entire world, thy pride never increased!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न सरिसमरन्नु अथवा निनगिंथ कीळुमट्टदल्लिरुववरन्नु, मत्तु निनगिंथ ऒळ्ळॆयरागिरुववरन्नु नीनु ऎंदू हीयाळिसिल्ल. इडी पृथ्वियन्नु पडॆद मेलू निन्न तलॆयु बॆळॆयलिल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -329,6 +369,11 @@ Obtaining even the entire world, thy pride never increased!
 O son of Pritha, thou ever worshippest Brahmanas, and gods, and the Pitris, with Swadhas, and other forms of worship! O son of Pritha, thou hast ever gratified the Brahmanas by fulfilling every wish of theirs!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! स्वाहाकार मत्तु स्वधर्मदिंद नीनु द्विजरन्नू, देवतॆगळन्नू, मत्तु पितृगळन्नू सततवू पूजिसुत्तीयॆ मत्तु सेविसुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वाहाकारैः स्वधाभिश्च पूजाभिरपि च द्विजान्।  
@@ -355,6 +400,13 @@ O son of Pritha, thou ever worshippest Brahmanas, and gods, and the Pitris, with
 <details><summary>Ganguli</summary>
 
 Yatis and Sannyasins and mendicants of domestic lives have always been fed in thy house from off plates of gold where I have distributed (food) amongst them. Unto the Vanaprasthas thou always givest gold and food. There is nothing in thy house thou mayest not give unto the Brahmanas!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! पार्थ! नीनु सततवू ब्राह्मणर, यतिगळ, मोक्षिणिगळ मत्तु गृहस्थर ऎल्ल आसॆगळन्नू पूरैसुत्तीयॆ.
+
+आरण्यकरिगॆ नीनु लोहद पात्रॆगळन्नु कॊडुत्तीयॆ. ब्राह्मणरिगॆ कॊडलागदे इरुवंथहुदु एनू निन्न मनॆयल्लि इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -392,6 +444,11 @@ Yatis and Sannyasins and mendicants of domestic lives have always been fed in th
 In the Viswadeva sacrifice, that is, for thy peace, performed in thy house, the things consecrated are first offered unto guests and all creatures while thou livest thyself with what remaineth (after distribution)!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! प्रति मुंजानॆ मत्तु सायंकाल वैश्वदेववन्नु पूरैसिद नंतर मॊदलु अतिथिगळिगॆ मत्तु अवलंबितरिगॆ ऊटवन्नित्तु उळिदुदन्नु नीनु सेविसुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदिदं वैश्वदेवं ते शान्तये क्रियते गृहे।  
@@ -423,6 +480,11 @@ In the Viswadeva sacrifice, that is, for thy peace, performed in thy house, the 
 Ishtis Pashubandhas, sacrifices for obtaining fruition of desire, the religions rites of (ordinary) domesticity, Paka sacrifices, and sacrifices of other kinds, are ever performed in thy house.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इष्टिगळु, पशुबंधगळु, काम्यनिमित्तगळु, पाकयज्ञगळु मत्तु यज्ञकर्मगळु नित्यवू नडॆयुत्तले बंदिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इष्टयः पशुबन्धाश्च काम्यनैमित्तिकाश्च ये।  
@@ -451,6 +513,11 @@ Ishtis Pashubandhas, sacrifices for obtaining fruition of desire, the religions 
 <details><summary>Ganguli</summary>
 
 Even in this great forest, so solitary and haunted by robbers, living in exile, divested of thy kingdom, thy virtue hath sustained no diminution!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राष्ट्रदिंद हॊरहाकल्पट्टु वासिसुत्तिरुव ई विजन, दस्युगळिंद कूडिरुव महारण्यदल्लियू कूड निन्न धर्मवु तप्पदे नडॆयुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -484,6 +551,15 @@ Even in this great forest, so solitary and haunted by robbers, living in exile, 
 The Aswamedha, the Rajasuya, the Pundarika, and Gosava, these grand sacrifices requiring large gifts have all been performed by thee!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु अश्वमेध[^bmr_03_031_31_1], राजसूय, पुंडरीक मत्तु गोसव[^bmr_03_031_31_2] इवॆल्ल महायज्ञगळन्नू इष्टिगळन्नू भूरिदक्षिणॆगळन्नित्तु नॆरवेरिसिद्दीयॆ.
+
+[^bmr_03_031_31_1]: धर्मराजनु वनवासक्कॆ मॊदलु अश्वमेध यागवन्नु माडिद्दने?
+
+[^bmr_03_031_31_2]: पुंडरीक मत्तु गोसव यज्ञगळु ऎंदरेनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वमेधो राजसूयः पुण्डरीकोऽथ गोसवः।  
@@ -503,6 +579,11 @@ The Aswamedha, the Rajasuya, the Pundarika, and Gosava, these grand sacrifices r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! जूजिनल्लि विषम सोलिनिंद परितपिसिद बुद्धियिंद नीनु राज्य, संपत्तु, आयुधगळु, तम्मंदिरन्नु मत्तु नन्नन्नू कूड सोतॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -539,6 +620,11 @@ The Aswamedha, the Rajasuya, the Pundarika, and Gosava, these grand sacrifices r
 O monarch, impelled by a perverse sense during that dire hour of a losing match at dice, thou didst yet stake and loss thy kingdom, thy wealth, thy weapons, thy brothers, and myself!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग नीनु धिट्टनागिद्दॆ. मृदुवागिद्दॆ, कॊडुववनागिद्दॆ, विनीतनागिद्दॆ, मत्तु सत्यवादियागिद्दॆ. आदरू जूजिन व्यसनदिंद निन्न बुद्धियु हेगॆ ताने कॆळगुरुळितु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋजोर्मृदोर्वदान्यस्य ह्रीमतः सत्यवादिनः ।  
@@ -563,6 +649,11 @@ O monarch, impelled by a perverse sense during that dire hour of a losing match 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न ई दुःखवन्नु मत्तु इंथह आपत्तन्नु नोडि नन्न बुद्दियु तुंबा गॊंदलदल्लिदॆ मत्तु मनस्सु दुःखदिंद सुडुत्तिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -592,6 +683,11 @@ O monarch, impelled by a perverse sense during that dire hour of a losing match 
 <details><summary>Ganguli</summary>
 
 Simple, gentle, liberal, modest, truthful, how, O king could thy mind be attracted to the vice of gambling?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोकवु ईश्वरन वशदल्लिदॆ व्यक्तियिंद अल्ल ऎन्नुवुदर कुरितागि ई पुरातन इतिहासवॊंदन्नु उदाहरिसि हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -629,6 +725,13 @@ Simple, gentle, liberal, modest, truthful, how, O king could thy mind be attract
 I am almost deprived of my sense, O king, and my heart is overwhelmed with grief, beholding this thy distress, and this thy calamity!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर्यस्खलनवागुव मॊदले मानवन सुखदुःखगळन्नू, प्रिय अप्रियवादवुगळन्नू सर्वर ऒडॆय धातने कॊडुत्तानॆ[^bmr_03_031_31_3].
+
+[^bmr_03_031_31_3]: ऒंदु सण्ण बीजदल्लि वृक्ष-फलगळन्नु निक्षेपिसिरुवंतॆ मानवनु जीवितकालदल्लि अनुभविसबेकाद कष्ट-सुखगळु, प्रियवाद मत्तु अप्रियवाद घटनॆगळु ऎल्लवन्नू हुट्टुव मॊदले परमात्मनु सिद्धमाडिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धातैव खलु भूतानां सुखदुःखे प्रियाप्रिये।  
@@ -659,6 +762,13 @@ I am almost deprived of my sense, O king, and my heart is overwhelmed with grief
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरवीर! जीविगळु बेरॆ यारो आडिसुत्तिरुव मरद गॊंबॆगळंतॆ! आ बेरॆयवने जीविगळ देह मत्तु कैकालुगळन्नु चलिसुवंतॆ माडुत्तानॆ[^bmr_03_031_31_4].
+
+[^bmr_03_031_31_4]: सूत्रधारनु मरद गॊंबॆय कैकालुगळन्नु तन्न कैचळकदिंद हेगॆ आडिसुवनो अदेरीति परमात्मनु सकल जीवकोटिय जीवसूत्रगळन्नू तन्न कैयल्लि हिडिदु तनगिच्छॆबंदंतॆ आडिसुत्तिरुत्तानॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -695,6 +805,13 @@ I am almost deprived of my sense, O king, and my heart is overwhelmed with grief
 An old history is cited as an illustration for the truth that men are subjects to the will of God and never to their own wishes!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ईश्वरनु आकाशदंतॆ सर्वभूतगळल्लियू व्याप्तनागि, अवुगळिगॆ कल्याणकर मत्तु पापकारकगळन्नु कॊडुत्तानॆ[^bmr_03_031_31_5].
+
+[^bmr_03_031_31_5]: आकाशवु हेगॆ सर्वव्याप्तियागिरुवुदो हागॆ परमात्मनू सर्वव्यापियागिद्दुकॊंडु जीविगळ सुखदुःखगळ निर्देशन माडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आकाश इव भूतानि व्याप्य सर्वाणि भारत।  
@@ -719,6 +836,13 @@ An old history is cited as an illustration for the truth that men are subjects t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दारक्कॆ कट्टल्पट्ट पक्षियंतॆ मनुष्यनु तन्न स्वामियल्ल. ईश्वरन अधीनदल्लिरुव अवनु स्वतः तन्न अथवा बेरॆ यार स्वामियागिरलू साध्यविल्ल[^bmr_03_031_31_6]!
+
+[^bmr_03_031_31_6]: दारदिंद कट्टिद पक्षियंतॆ जीवकोटियु ईश्वरन अदीनवागिदॆ. ईश्वरनिगिंतलू बेरॆ प्रभुविल्ल. जीवनु तनगू प्रभुवल्ल, बेरॆयवरिगू प्रभुवल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -757,6 +881,13 @@ An old history is cited as an illustration for the truth that men are subjects t
 The Supreme Lord and Ordainer of all ordaineth everything in respect of the weal and woe, the happiness and misery, of all creatures, even prior to their births guided by the acts of each, which are even like a seed (destined to sprout forth into the tree of life). O hero amongst men, as a wooden doll is made to move its limbs by the wire-puller, so are creatures made to work by the Lord of all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दारक्कॆ पोणिसिद मणियंतॆ, मूगुदाणदिंद हिडियल्पट्ट ऎत्तिनंतॆ मनुष्यनु धातुविनल्लिये तन्मयनागि, अवनिगॆ तन्नन्नु समर्पिसिकॊंडु अवन आदेशवन्ने अनुसरिसुत्तानॆ.
+
+प्रवाहद मध्यदल्लि बिद्दु सिक्कुहाकिकॊंड वृक्षदंतॆ प्रतियॊब्ब मनुष्यनू तन्न अधीनदल्लिरदे कालद अधीनदल्लिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मणिः सूत्र इव प्रोतो नस्योत इव गोवृषः।  
@@ -791,6 +922,11 @@ The Supreme Lord and Ordainer of all ordaineth everything in respect of the weal
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनिगॆ एनू तिळिदिरुवुदिल्ल. अवनिगॆ अवन सुखदुःखगळ मेलॆ नियंत्रणविरुवुदिल्ल. ईश्वरनिंद प्रेरितनागि अवनु स्वर्गक्कू होगबहुदु अथवा नरकक्कू होगबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अज्ञो जन्तुरनीशोऽयमात्मनः सुखदुःखयोः ।  
@@ -818,6 +954,11 @@ O Bharata, like space that covereth every object, God, pervading every creature,
 Like light straws dependent on strong winds, all creatures, O Bharatas, are dependent on God! And God himself, pervading all creatures and engaged in acts right and wrong, moveth in the universe, though none can say This is God! This body with its physical attributes is only the means by which God--the Supreme Lord of all maketh (every creature) to reap fruits that are good or bad. Behold the power of illusion that hath been spread by God, who confounding with his illusion, maketh creatures slay their fellows!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! भिरुगाळिय हॊडॆतक्कॆ सिक्किद सण्ण हुल्लुकड्डियु गाळियु चलिसिदत्त चलिसुवंतॆ, सर्वभूतगळू बलिष्ठवाद दैवप्रेरणॆय प्रभावक्कॆ सिलुकिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा वायोस्तृणाग्राणि वशं यान्ति बलीयसः।  
@@ -841,6 +982,13 @@ Like light straws dependent on strong winds, all creatures, O Bharatas, are depe
 <details><summary>Ganguli</summary>
 
 Truth-knowing Munis behold those differently.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईश्वरनु पाप अथवा पुण्यकर्मगळन्नु कट्टिकॊंडु भूतगळल्लि व्याप्तनागि तिरुगुत्तिरुत्तानादरू गमनक्कॆ बरुवुदिल्ल[^bmr_03_031_31_7].
+
+[^bmr_03_031_31_7]: परमात्मने तन्न पाप मत्तु पुण्यकर्मगळिगॆ बद्धनागि ताने सर्वजीविगळल्लियू व्याप्तनागि संचरिसिरुत्तानॆ. आदरॆ जीवियु माडुत्तिरुवुदॆल्लवू अवने माडुत्तिरुव कॆलसगळु ऎन्नुवुदु मात्र गमनक्के बरुवुदिल्ल. जीवियु तिळिदुकॊळ्ळुवुदु ऎल्लवन्नू नाने माडुत्तिद्देनॆ ऎंदु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -873,6 +1021,11 @@ Truth-knowing Munis behold those differently.
 They appear to them in a different light, even like the rays of the Sun (which to ordinary eyes are only a pencil of light, while to eyes more penetrating seem fraught with the germs of food and drink).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदर मूलक विभुवु शुभाशुभ कर्मगळन्नु माडिसुत्तानो आ क्षेत्रवॆंदु करॆयल्पडुव शरीरवु धातु विभुविन उपकरण मात्र.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हेतुमात्रमिदं धातुः शरीरं क्षेत्रसंज्ञितम्।  
@@ -903,6 +1056,11 @@ They appear to them in a different light, even like the rays of the Sun (which t
 Ordinary men behold the things of the earth otherwise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईश्वरनिंद माडल्पट्ट ई मायॆय प्रभाववन्नु नोडु. तन्न मायॆयिंद मोहिसि भूतगळन्नु भूतगळे कॊल्लुवंतॆ माडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य मायाप्रभावोऽयमीश्वरेण यथा कृतः।  
@@ -927,6 +1085,11 @@ Ordinary men behold the things of the earth otherwise.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वेददर्शि मुनिगळु इदन्नु कंडु बेरॆये दारियन्नु हिडियुत्तारॆ. आकाशदल्लिरुववु बेग बेगनॆ परिवर्तनगॊळ्ळुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -962,6 +1125,11 @@ Ordinary men behold the things of the earth otherwise.
 <details><summary>Ganguli</summary>
 
 It is God who maketh them all, adopting different processes in their creation and destruction.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! पुरुषरिगॆ ऒंदु रीति कंडरॆ प्रभुवु अदन्नु बदलायिसुत्तानॆ. कट्टिगॆयन्नु कट्टिगॆयिंद हेगो हागॆ, कल्लन्नु कल्लिनिंद हेगो हागॆ, जडवस्तुवन्नु जडवस्तुविनिंद हेगो हागॆ स्वयंभू, प्रपितामह भगवान् देवनु भूतगळिंदले भूतगळन्नु मरॆसि कॊल्लिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1035,6 +1203,11 @@ And, O Yudhishthira, the Self-create Grandsire, Almighty God, spreading illusion
 And the Supreme Lord, according to his pleasure, sporteth with His creatures, creating and destroying them, like a child with his toy (of soft earth).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उट्टु सेरिसि, बिट्टुहोगुवंतॆ माडि, आ कुशल कार्यकर्मि भगवान् प्रभुवु मक्कळु गॊंबॆगळॊंदिगॆ आडुवंतॆ भूतगळॊंदिगॆ आडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रयोज्य वियोज्यायं कामकारकरः प्रभुः।  
@@ -1076,6 +1249,11 @@ And the Supreme Lord, according to his pleasure, sporteth with His creatures, cr
 O king, it doth seem to me that God behaveth towards his creatures like a father or mother unto them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! धातनु भूतगळॊडनॆ तंदॆ अथवा तायियंतॆ वर्तिसुवुदिल्ल. इतर जनरु हेगॆ वर्तिसुत्तारो हागॆ इवनू कूड रोषदिंदलो ऎन्नुवंतॆ वर्तिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मातृपितृवद् राजन् धाता भूतेषु वर्तते।  
@@ -1111,6 +1289,11 @@ O king, it doth seem to me that God behaveth towards his creatures like a father
 Like a vicious person, He seemeth to bear himself towards them in anger!
 
 Beholding superior and well-behaved and modest persons persecuted, while the sinful are happy, I am sorely troubled.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आर्यरु, शीलवंतरु, विनीतरु तम्म तम्म प्रवृत्तिगळल्लि बळलिरुवुदन्नु मत्तु अनार्यरु सुखदिंदिरुवुदन्नु नोडि नन्न मनस्सु चिंतॆयिंद विह्वलवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1149,6 +1332,11 @@ Beholding superior and well-behaved and modest persons persecuted, while the sin
 Beholding this thy distress and the prosperity of Suyodhana, I do not speak highly of the Great Ordainer who suffereth such inequality!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! निन्न कष्टगळु मत्तु सुयोधनन समृद्धि ई विषमतॆयन्नु नोडि इदक्कॆ ऎडॆमाडिकॊट्ट धातारनन्नु धिक्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तवेमामापदं दृष्ट्वा समृद्धिं च सुयोधने।  
@@ -1172,6 +1360,11 @@ Beholding this thy distress and the prosperity of Suyodhana, I do not speak high
 <details><summary>Ganguli</summary>
 
 O sir, what fruits doth the Great Ordainer reap by granting prosperity to Dhritarashtra's son who transgresseth the ordinances, who is crooked and covetous, and who injureth virtue and religion!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आर्यशास्त्रगळन्नु उल्लंघिसि, क्रूर, लुब्ध, अधर्मचारि धार्तराष्ट्ररिगॆ संपत्तन्नु कॊट्टु धातनिगॆ एनु फलदॊरॆयुत्तदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1206,6 +1399,11 @@ O sir, what fruits doth the Great Ordainer reap by granting prosperity to Dhrita
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कर्मवु अदन्नु ऎसगिद कर्तारनल्लदे बेरॆ यारन्नू काडिसुवुदिल्ल ऎंदाग अंथह कर्मगळ पापवु ईश्वरनिगॆ तागबेकु ताने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्म चेत् कृतमन्वेति कर्तारं नान्यमृच्छति।  
@@ -1236,6 +1434,11 @@ O sir, what fruits doth the Great Ordainer reap by granting prosperity to Dhrita
 If the act done pursueth the doer and none else, then certainly it is God himself who is stained with the sin of every act. If however, the sin of an act done doth not attach to the doer, then (individual) might (and not God) is the true cause of acts, and I grieve for those that have no might!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्तारनिगॆ अंथह कर्मद पापवु तगलुवुदिल्लवॆंदादरॆ बलवे ऎल्लवक्कू कारणवॆंदादरॆ दुर्बल जनर कुरितु नानु शोकिसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ कर्म कृतं पापं न चेत् कर्तारमृच्छति।  
@@ -1245,6 +1448,11 @@ If the act done pursueth the doer and none else, then certainly it is God himsel
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इसके विपरीत, यदि किया हुआ पाप-कर्म कर्ताको नहीं प्राप्त होता तो इसका कारण यहाँ बल ही है (ईश्वर शक्तिशाली हैं, इसीलिये उन्हें पापकर्मका फल नहीं मिलता होगा)। उस दशामें मुझे दुर्बल मनुष्योंके लिये शोक हो रहा है॥४३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि कैरातपर्वदल्लि द्रौपदीपरितापवाक्यदल्लि मूवत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

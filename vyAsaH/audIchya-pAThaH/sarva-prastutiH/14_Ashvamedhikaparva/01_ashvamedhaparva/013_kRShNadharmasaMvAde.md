@@ -14,6 +14,11 @@ title_full = "013 श्रीकृष्णद्वारा ममताक�
 
 श्रीकृष्णद्वारा ममताके त्यागका महत्त्व, काम-गीताका उल्लेख और युधिष्ठिरको यज्ञके लिये प्रेरणा करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु युधिष्ठिरनिगॆ कामगीतॆयन्नु हेळि, यज्ञगळन्नु माडॆंदु हेळिदुदु (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,13 @@ title_full = "013 श्रीकृष्णद्वारा ममताक�
 <details><summary>Ganguli</summary>
 
 "Vasudeva said, "O scion of Bharata's race, salvation is not attained by foregoing the external things (like kingdom, etc), it is only attained by giving up things which pander to the flesh (body).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “भारत! बाह्य संपत्तन्नु तॊरॆदरॆ सिद्धियु दॊरकुवुदिल्ल. शारीरिक द्रव्यवन्नु[^bmr_14_013_13_1] तॊरॆदरॆ सिद्धियु दॊरकबहुदु अथवा दॊरकदॆयू इरबहुदु.
+
+[^bmr_14_013_13_1]: शब्ध-स्पर्ष-रूप-रस-गंधादिगळु .
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +76,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 The virtue and happiness which are attainable by the person who has renounced only the external objects, but who is at the same time engrossed by passions and weakness of the flesh, let these be the portion of our enemies. The word with two letters is Mrit-yu (death of the soul or perdition), and the word with three letters is Sas-wa-ta (Brahman) or the eternal spirit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बाह्यधर्मवन्नु त्यजिसि शारीरिक द्रव्यगळिगॆ अंटिकॊंडिरुववन धर्म मत्तु सुखगळु निन्न शत्रुगळल्लि मात्र इरलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाह्यद्रव्यविमुक्तस्य शारीरेषु च गृद्ध्यतः।  
@@ -92,6 +109,11 @@ The virtue and happiness which are attainable by the person who has renounced on
 <details><summary>Ganguli</summary>
 
 The consciousness that this or that thing is mine, or the state of being addicted to worldly objects is Mrityu and the absence of that feeling is Saswatam.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎरडु अक्षरगळिंद मृत्युवागुत्तदॆ मत्तु मूरु अक्षरगळिंद शाश्वत ब्रह्मनागुत्तदॆ. “मम” ऎन्नुव ऎरडक्षरगळु मृत्यु मत्तु “न मम” ऎन्नुव मूरु अक्षरगळु शाश्वत.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -124,6 +146,11 @@ _‘मम’_  (मेरा) ये दो अक्षर ही मृत्
 And these two, Brahman and Mrityu, O king, have their seats in the souls of all creatures, and remaining unseen, they, without doubt, wage war with each other.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ब्रह्म-मृत्युगळॆरडू आत्मनल्लिये नॆलॆसिरुत्तवॆ. निश्चयवागियू अवु भूतगळिगॆ अदृश्यवागिद्दुकॊंडु परस्पररॊडनॆ युद्धमाडुत्तिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्ममृत्यू ततो राजन्नात्मन्येव व्यवस्थितौ।  
@@ -154,6 +181,13 @@ And these two, Brahman and Mrityu, O king, have their seats in the souls of all 
 And if, O Bharata, it be true that no creature is ever destroyed, then one doth not make oneself guilty of the death of a creature by piercing (destroying) its body. What matters the world to a man, if having acquired the sovereignty of the whole earth with its mobile and immobile creation, he does not become attached to it, or engrossed in its enjoyment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! यारु तम्मन्नु तावे नियंत्रिसिकॊंडु अविनाशत्ववन्नु आत्मनल्लि कंडिरुत्तारो अवरु भूतगळ शरीरगळन्नु भेदिसिदरू हिंसॆमाडिद पापवन्नु पडॆयुवुदिल्ल[^bmr_14_013_13_2].
+
+[^bmr_14_013_13_2]: ममकारवन्नु तॊरॆदु आत्मनल्लि शाश्वत ब्रह्मनन्नु कंडवनु जीविगळन्नु कॊंदरू अहिंसकनागिये इरुत्तानॆ. अवनिगॆ कॊंद पापवु तगलुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविनाशोऽस्य सत्त्वस्य नियतो यदि भारत।  
@@ -178,6 +212,13 @@ And if, O Bharata, it be true that no creature is ever destroyed, then one doth 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्थावर-जंगमगळॊंदिगॆ पृथ्वियॆल्लवन्नु पडॆदुकॊंडरू यारल्लि ममत्ववॆन्नुवुदु इल्लवो अवनिगॆ अदरिंद एनागुत्तदॆ?[^bmr_14_013_13_3]
+
+[^bmr_14_013_13_3]: यावुदू नन्नदल्ल ऎंदुकॊंडवनिगॆ भूमि-ऐश्वर्यगळु सिक्किदरॆ अथवा सिगदिद्दरॆ सुख-दुःखगळेनू आगुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -215,6 +256,11 @@ And if, O Bharata, it be true that no creature is ever destroyed, then one doth 
 But the man who having renounced the world, has taken to the life of the recluse in the forest, living on wild roots and edibles, if such a man, O son of Pritha, has a craving for the good things of the world, and is addicted to them, he may be said to bear Mrityu (death) in his mouth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! अथवा वनदल्लिद्दु वन्यजीवनवन्नु नडॆसुववनिगॆ द्रव्यगळल्लि ममतॆयिद्दरॆ अवनु मृत्युविन बायियल्लिरुवनॆंदे आगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा वसतः पार्थ वने वन्येन जीवतः।  
@@ -238,6 +284,11 @@ But the man who having renounced the world, has taken to the life of the recluse
 <details><summary>Ganguli</summary>
 
 Do thou, O Bharata, watch and observe the character of thy external and internal enemies, (by means of thy spiritual vision), And the man who is able to perceive the nature of the eternal reality is able to overreach the influence of the great fear (perdition).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! हॊरगिन मत्तु ऒळगिन शत्रुगळ स्वभाववन्नु नोडु. इदन्नु कंडुकॊंडवनु महाभयदिंद मुक्तनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -276,6 +327,11 @@ Do thou, O Bharata, watch and observe the character of thy external and internal
 <details><summary>Ganguli</summary>
 
 Men do not look with approbation upon the conduct of those who are engrossed in worldly desires and there is no act without having a desire (at its root) and all (Kama) desires are, as it were, the limbs (offshoots) of the mind. Therefore, wise men knowing this subjugate their desires.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कामात्मनन्नु लोकवु प्रशंसिसुवुदिल्ल. आदरॆ अकामनॆयिंद यावुदे प्रवृत्तियु इरुवुदिल्ल. इदन्नु तिळिदवनु दान, वेदाध्ययन, तपस्सु, मत्तु वैदिक काम कर्मगळु, व्रत, यज्ञ, नियमानुष्टानगळु, द्यानयोगगळु इवन्नु कामनापूर्वकवागि अनुष्टान माडुवुदिल्ल. इवुगळिंद कामनॆगळन्नु अपेक्षिसुवुदु धर्मवल्ल. कामनॆगळन्नु नियंत्रिसिकॊळ्ळुवुदे धर्मद मूलवागिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -363,6 +419,11 @@ The Yogi who holds communion with the Supreme Spirit, knows Yoga to be the perfe
 By way of illustration of this truth, the sages versed in ancient lore, recite these Gathas called by the name of Kamagita, do thou O Yudhishthira, listen to the recital of them in detail.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! ई विषयदल्लि हिंदॆ तिळिदवरु कामगीतॆयन्नु कीर्तनॆमाडुत्तारॆ. आ संकीर्तनॆयन्नु संपूर्णवागि केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र गाथाः कामगीताः कीर्तयन्ति पुराविदः।  
@@ -394,6 +455,11 @@ By way of illustration of this truth, the sages versed in ancient lore, recite t
 (Kama says) No creature is able to destroy me without resorting to the proper methods (viz., subjugating of all desires and practice of Yoga etc.) If a man knowing my power, strive to destroy me by muttering prayers etc., I prevail over him by deluding him with the belief that I am the subjective ego within him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“उपायगळिल्लदे याव जीवियू नन्नन्नु कॊल्ललु शक्यविल्ल. हॊडॆयुवुदरल्लि तन्न बलविदॆयॆंदु तिळिदुकॊंडवनु नन्नन्नु हॊडॆयलु प्रयत्निसिदरॆ आ हॊडॆतदल्लि कूड नानु पुनः हुट्टिकॊळ्ळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो मां प्रयतते हन्तुं ज्ञात्वा प्रहरणे बलम्।  
@@ -418,6 +484,11 @@ By way of illustration of this truth, the sages versed in ancient lore, recite t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विविध दक्षिणायुक्त यज्ञगळिंद नन्नन्नु संहरिसलु प्रयत्निसिदरॆ अवनल्लियू नानु जंगमगळल्लि कर्मात्मनु हुट्टुवंतॆ पुनः हुट्टिकॊळ्ळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -449,6 +520,11 @@ By way of illustration of this truth, the sages versed in ancient lore, recite t
 If he wish to destroy me by means of sacrifices with many presents, I deceive him by appearing in his mind as a most virtuous creature amongst the mobile creation, and if he wish to annihilate me by mastering the Vedas and Vedangas, I over reach him by seeming to his mind to be the soul of virtue amongst the immobile creation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेद-वेदांत साधनॆगळिंद नन्नन्नु संहरिसलु प्रयत्निसिदरॆ अवरल्लियू नानु स्थावरगळल्लि शांतात्मनु प्रकटवागुवंतॆ पुनः हुट्टिकॊळ्ळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो मां प्रयतते नित्यं वेदैर्वेदान्तसाधनैः।  
@@ -473,6 +549,11 @@ If he wish to destroy me by means of sacrifices with many presents, I deceive hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारु धृति मतु सत्यपराक्रमगळिंद नन्नन्नु संहरिसलु प्रयत्निसुत्तानो अवनल्लि कूड नानु भावनॆगळागि सेरिकॊळ्ळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -504,6 +585,11 @@ If he wish to destroy me by means of sacrifices with many presents, I deceive hi
 And if the man whose strength lies in truth, desire to overcome me by patience, I appear to him as his mind, and thus he does not perceive my existence, and if the man of austere religious practices, desire to destroy me by means of asceticism, I appear in the guise of asceticism in his mind, and thus he is prevented from knowing me, and the man of learning, who with the object of attaining salvation desires to destroy me, I frolic and laugh in the face of such a man intent on salvation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव संशितव्रतनु तपस्सिनिंद नन्नन्नु संहरिसलु प्रयत्निसुत्तानो अवन तपस्सिनल्लिये पुनः नानु हुट्टिकॊळ्ळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो मां प्रयतते हन्तुं तपसा संशितव्रतः।  
@@ -529,6 +615,11 @@ And if the man whose strength lies in truth, desire to overcome me by patience, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव पंडितनु मोक्षवन्नु अवलंबिसि नन्नन्नु संहरिसलु प्रयत्निसुत्तानो अवन मोक्षद उद्देशदल्लिये निंतु नगुत्तेनॆ मत्तु नर्तिसुत्तेनॆ. सर्वजीविगळिंदलू अवध्यनाद नानु सनातन.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -561,6 +652,11 @@ And if the man whose strength lies in truth, desire to overcome me by patience, 
 I am the everlasting one without a compeer, whom no creature can kill or destroy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आदुदरिंद विविधदक्षिणगळिंद कूडिद यज्ञगळिंद धर्मवन्नु माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात्त्वमपि तं कामं यज्ञैर्विविधदक्षिणैः।  
@@ -591,6 +687,13 @@ I am the everlasting one without a compeer, whom no creature can kill or destroy
 <details><summary>Ganguli</summary>
 
 For this reason thou too, O prince, divert thy desires (Kama) to Virtue, so that, by this means, thou mayst attain what is well for thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विविध दक्षिणॆगळिंद कूडिद अश्वमेधवन्नु याजिसु. समृद्ध आप्तदक्षिणॆगळिंद कूडिद अन्य विविध यज्ञगळन्नू माडु.
+
+हतराद बंधुगळन्नु नोडि पुनः पुनः व्यथॆपडबेड. रणरंगदल्लि हतराद अवरन्नु पुनः नोडलु निनगॆ शक्यविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -628,6 +731,11 @@ For this reason thou too, O prince, divert thy desires (Kama) to Virtue, so that
 Do thou therefore make preparations for the due performance of the horse sacrifice with presents, and various other sacrifices of great splendour, and accompanied with presents. Let not therefore grief overpower thee again, on beholding thy friends lying slain on the battlefield. Thou canst not see the men slain in this battle alive again. Therefore shouldst thou perform magnificent sacrifices with presents, so that thou mayst attain fame in this world, and reach the perfect way (hereafter)."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समृद्ध आप्तदक्षिणॆगळिंद महायज्ञगळन्नु माडि लोकदल्लि परम कीर्तियन्नु गळिसि उत्तम गतियन्नु पडॆयुत्तीयॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वमिष्ट्वा महायज्ञैः समृद्धैराप्तदक्षिणैः।  
@@ -637,6 +745,11 @@ Do thou therefore make preparations for the due performance of the horse sacrifi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इसलिये आप पर्याप्त दक्षिणावाले समृद्धिशाली महायज्ञोंका अनुष्ठान करके इस लोकमें उत्तम कीर्ति और परलोकमें श्रेष्ठ गति प्राप्त करेंगे॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि कृष्णधर्मसंवाद ऎन्नुव हदिमूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

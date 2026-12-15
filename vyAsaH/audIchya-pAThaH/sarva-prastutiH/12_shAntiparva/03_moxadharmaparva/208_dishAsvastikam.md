@@ -14,6 +14,11 @@ title_full = "208 ब्रह्माके पुत्र मरीचि �
 
 ब्रह्माके पुत्र मरीचि आदि प्रजापतियोंके वंशका तथा प्रत्येक दिशामें निवास करनेवाले महर्षियोंका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्रह्मपुत्र मरीचि मॊदलाद प्रजापतिगळ वंशवर्णनॆ; प्रत्येक दिक्कुगळल्लि वासिसुव ऋषिगळ कीर्तनॆ (1-35).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "208 ब्रह्माके पुत्र मरीचि �
 <details><summary>Ganguli</summary>
 
 "Yudhishthira asked, 'Who were the first Prajapatis, O bull of Bharata's race? What highly-blessed Rishis are there in existence and on which points of the compass do each of them dwell?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भरतर्षभ! हिंदॆ यारु प्रजापतिगळागिद्दरु? प्रत्येक दिक्कुगळल्लि याव महाभाग ऋषिगळु वासिसुत्तारॆंदिदॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 "Bhishma said., 'Hear me, O chief of the Bharatas, about what thou askest me. I shall tell thee who the Prajapatis were and what Rishis are mentioned as dwelling on which point of the horizon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भरतश्रेष्ठ! नीनु केळिद प्रजापतिगळ मत्तु प्रत्येक दिक्कुगळ कुरितु नन्नन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रूयतां भरतश्रेष्ठ यन्मां त्वं परिपृच्छसि।  
@@ -87,6 +102,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! इ�
 <details><summary>Ganguli</summary>
 
 There was at first one Eternal, Divine, and Self-born Brahman. The Self-born Brahman begat seven illustrious sons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनादि सनातन भगवान् ब्रह्मनॊब्बने स्वयंभुवु. स्वयंभुविगॆ एळु महात्म पुत्ररादरु: मरीचि, अत्रि, अंगिरस, पुलस्त्य, पुलह, क्रतु, मत्तु वसिष्ठ. ई महाभागरु स्वयंभुविन सदृशरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -145,6 +165,11 @@ They were Marichi, Atri, Angiras, Pulastya, Pulaha, Kratu, and the highly-blesse
 These seven sons have been mentioned in the Puranas as seven Brahmanas. I shall now mention all the Prajapatis who came after these.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवरु सप्तब्राह्मणरु ऎंदु पुराणगळल्लि निश्चितरागिद्दारॆ. इन्नु मुंदॆ सर्व प्रजापतिगळ कुरितु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्तब्रह्माण इत्येते पुराणे निश्चयं गताः।  
@@ -176,6 +201,11 @@ These seven sons have been mentioned in the Puranas as seven Brahmanas. I shall 
 In Atri's race was born the eternal and divine Varhi the ancient, who had penances for his origin. From Varhi the ancient sprang the ten Prachetasas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवान् प्राचीनबर्हियु अत्रिवंशसमुत्पन्ननु. ब्रह्मयोनियु मत्तु सनातननु. अवनिंद हत्तु प्राचेतसरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रिवंशसमुत्पन्नो ब्रह्मयोनिः सनातनः ।  
@@ -199,6 +229,11 @@ In Atri's race was born the eternal and divine Varhi the ancient, who had penanc
 <details><summary>Ganguli</summary>
 
 The ten Prachetasas had one son between them, viz., the Prajapati called by the name of Daksha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ हत्तु प्राचेतसर ओर्व मगनु दक्ष ऎंब हॆसरिन प्रजापतियु. लोकदल्लि अवनिगॆ दक्ष मत्तु क ऎंब ऎरडु हॆसरुगळिवॆयॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -226,6 +261,11 @@ The ten Prachetasas had one son between them, viz., the Prajapati called by the 
 This last has two names in the world, viz., Daksha and Kasyapa. Marichi had one son called Kasyapa. This last also has two names. Some call him Arishtanemi, and some Kasyapa. Atri had another son born of his lions, viz., the handsome and princely Soma of great energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मरीचिय पुत्र कश्यपनिगू ऎरडु हॆसरुगळिवॆयॆंदु केळिद्देवॆ: अरिष्टनेमि ऎंबुदु ऒंदु मत्तु कश्यप ऎन्नुवुदु इन्नॊंदु हॆसरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मरीचेः कश्यपः पुत्रस्तस्य द्वे नामनी स्मृते।  
@@ -251,6 +291,13 @@ This last has two names in the world, viz., Daksha and Kasyapa. Marichi had one 
 He performed penances for a thousand celestial Yugas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंगिरसन औरस पुत्रनु श्रीमान् वीर्यवान् राज भौमनु. अवनु सहस्र दिव्ययुगपर्यंत भगवंतनन्नु उपासिसिदनु. [^bmr_12_201_201_1]
+
+[^bmr_12_201_201_1]: अत्रैश्चैवौरसः श्रीमान्राजा सोमश्च वीर्यवान्।   (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रेश्चैवौरसः श्रीमान् राजा सोमश्च वीर्यवान्।  
@@ -274,6 +321,11 @@ He performed penances for a thousand celestial Yugas.
 <details><summary>Ganguli</summary>
 
 The divine Aryaman and they who were born unto him as his sons, O monarch, have been described as setters of commands, and creators of all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! भगवान् आर्यमनु मत्तु अवन मक्कळु शासकरॆंदू भुवनगळ सृष्टिकर्तरॆंदू इदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -303,6 +355,11 @@ The divine Aryaman and they who were born unto him as his sons, O monarch, have 
 Sasavindu had ten thousand wives. Upon each of them their lord begat a thousand sons, and so the tale reached ten hundred thousands. Those sons refused to call anybody else save themselves as Prajapatis.
 
 The ancient Brahmanas bestowed an appellation on the creatures of the world, derived from Sasavindu. That extensive race of the Prajapati Sasavindu became in time the progenitor of the Vrishni race. These that I have mentioned are noted as the illustrious Prajapatis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अच्युत! भगवान् आर्यमन पुत्ररल्लॊब्बनाद शशबिंदुविगॆ हत्तुसाविर भार्यॆयरिद्दरु. ऒब्बॊब्बळु भार्यॆयरल्लिय शशबिंदुवु साविर साविर मक्कळन्नु पडॆदुकॊंडनु. हीगॆ महात्मा शशबिंदु ऒब्बनिगे मक्कळु हुट्टिदरु. आदुदरिंद अवरु बेरॆ प्रजापतियन्नू अपेक्षिसलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -335,6 +392,11 @@ The ancient Brahmanas bestowed an appellation on the creatures of the world, der
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विप्ररु पुराणपुरुष शशबिंदुवे प्रजापतियॆंदु नोडुत्तारॆ. आ प्रजापतिय महावंशदल्लिये वृष्णिवंशवू प्रारंभवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजामाचक्षते विप्राः पुराणाः शाशबिन्दवीम्।  
@@ -358,6 +420,11 @@ The ancient Brahmanas bestowed an appellation on the creatures of the world, der
 <details><summary>Ganguli</summary>
 
 After this, I shall mention the deities that are the lords of the three worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई प्रजापतिगळु यशोवंतरॆंदु हेळुत्तारॆ. इन्नु मुंदॆ त्रिभुवनेश्वर देवतॆगळ कुरितु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -387,6 +454,11 @@ After this, I shall mention the deities that are the lords of the three worlds.
 Bhaga, Ansa, Aryyaman, Mitra, Varna, Savitri, Dhatri, Vivaswat of great might, Tvashtri, Pushan, Indra, and Vishnu known as the twelfth,--these are the twelve Adityas, all sprung from Kasyapa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भग, अंश, आर्यम, मित्र, वरुण, सविता, धाता, महाबल विवस्वान्, पूषा, त्वष्टा, मत्तु इंद्र हागू हन्नॆरडनॆयवनु विष्णु ऎन्नुत्तारॆ. ई द्वादशादित्यरु कश्यपन आत्मसंभवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगोंऽशश्चार्यमा चैव मित्रोऽथ वरुणस्तथा।  
@@ -414,6 +486,11 @@ Bhaga, Ansa, Aryyaman, Mitra, Varna, Savitri, Dhatri, Vivaswat of great might, T
 Nasatya and Dasra are mentioned as the two Aswins. These two are the sons of the illustrious Martanda, the eighth in the above tale. These were called first the gods and the two classes of Pitris.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नासत्य मत्तु दर्स ऎंब इब्बरु अश्विनियरॆंबुववरु अष्टम प्रजापति मार्तांडन मक्कळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नासत्यश्चैव दस्रश्च स्मृतौ द्वावश्विनावपि।  
@@ -437,6 +514,15 @@ Nasatya and Dasra are mentioned as the two Aswins. These two are the sons of the
 <details><summary>Ganguli</summary>
 
 Tvashtri had many sons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महायशस्वी श्रीमान् विश्वरूपनु त्वष्टुविन मगनु. अजैकपाद, अहिर्बुध्न, विरूपाक्ष, रैवत, हर, बहुरूप, त्र्यंबक, सुरेश्वर, सावित्र, जयंत, मत्तु अपराजित पिनाकी इवरु एकादश रुद्ररु. इवरल्लदे अष्टवसुगळ[^bmr_12_201_201_3] कुरितू हेळिद्दारॆ. [^bmr_12_201_201_2]
+
+[^bmr_12_201_201_3]: धरो ध्रुवश्च सोमश्च अहश्चैवानिलोऽनलः।   प्रत्यूषश्च प्रभासश्च वसवोष्टाइतिस्मृताः।।   (भारत दर्शन).
+
+[^bmr_12_201_201_2]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: ते च पूर्वं सुराश्चेति द्विविधाः पितरः स्मृताः।   (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -499,6 +585,11 @@ Amongst them were the handsome and famous Viswarupa, Ajaikapat, Ahi, Bradhna, Vi
 These were reckoned as gods at the time of the Prajapati Manu. These were at first called the gods and the Pitris.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ देवतॆगळॆल्लरू प्रजापतिय मानसपुत्ररु. वसु-रुद्र-आदित्यरु देवतॆगळॆंदू पितृरूपरॆंदू करॆयल्पडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एत एवंविधा देवा मनोरेव प्रजापतेः।  
@@ -522,6 +613,13 @@ These were reckoned as gods at the time of the Prajapati Manu. These were at fir
 <details><summary>Ganguli</summary>
 
 Amongst the Siddhas and the Sadhyas there were two classes in consequence of conduct and youth. The deities were formerly considered to be of two classes, viz., the Ribhus and the Maruts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवरल्लि अन्यरु शीलरूपरतरु. अन्यरु सिद्धसाध्यरु. ऋभुगळू मरुतरू देवगणगळॆंदु हेळिद्दारॆ. [^bmr_12_201_201_4]
+
+[^bmr_12_201_201_4]: शीलयौवनतस्त्वन्यस्तथान्यः (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -551,6 +649,11 @@ Thus have the Viswas, the gods and the Aswins, been enumerated.
 Amongst them, the Adityas are Kshatriyas, and the Maruts are Vaisyas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये विश्वेदेवरु मत्तु अश्विनियरु देवगणक्कॆ सेरिद्दारॆ. देवगणगळल्लि आदित्यरु क्षत्रियरु मत्तु मरुत्तरु वैश्यरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेते समाम्नाता विश्वेदेवास्तथाश्विनौ ।  
@@ -576,6 +679,11 @@ Amongst them, the Adityas are Kshatriyas, and the Maruts are Vaisyas.
 The two Aswins, engaged in severe penances, have been said to be Sudras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उग्रतपस्सिनल्लि निरतराद अश्विनियरु शूद्ररॆंब मतविदॆ. अंगिरसन गोत्रद देवतॆगळॆल्लरू ब्राह्मणरॆंब निश्चयविदॆ. हीगॆ ऎल्ल देवतॆगळिगू कूड चातुर्वण्यवन्नु हेळिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्विनौ तु स्मृतौ शूद्रौ तपस्युग्रे समास्थितौ।  
@@ -596,6 +704,11 @@ The two Aswins, engaged in severe penances, have been said to be Sudras.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बॆळिग्गॆ ऎद्दु ई देवतॆगळ कीर्तनॆमाडुववनु तानु माडिद मत्तु इतरर संसर्गदिंदुंटाद पापगळॆल्लवन्नू तॊळॆदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -629,6 +742,11 @@ The two Aswins, engaged in severe penances, have been said to be Sudras.
 The deities sprung from Angirasa's line have been said to be Brahmanas. This is certain. Thus have I told thee about the fourfold order among the gods. The person who, after rising from his bed at morn, recites the names of these deities, becomes cleansed of all his sins whether committed by himself intentionally or Unintentionally, or whether born of his intercourse with others. Yavakriti, Raivya, Arvavasu, Paravasu, Ausija, Kashivat, and Vala have been said to be the sons of Angiras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यवक्रीत, रैभ्य, अर्वावसु, परावसु, औषिज मत्तु कक्षीवानरु अंगिरसन पुत्ररु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यवक्रीतोऽथ रैभ्यश्च अर्वावसुपरावसू ॥ २६ ॥  
@@ -658,6 +776,11 @@ The deities sprung from Angirasa's line have been said to be Brahmanas. This is 
 <details><summary>Ganguli</summary>
 
 These, and Kanwa son of Rishi Medhatithi, and Varhishada, and the well-known seven Rishis who are the progenitors of the three worlds, all reside in the East.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! ऋषि मेधातिथिय पुत्ररु कण्व, बर्हिष मत्तु मूरुलोकगळन्नू सृष्टिसबल्ल पूर्वदिक्किनल्लिरुव सप्तर्षिगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -691,6 +814,11 @@ These, and Kanwa son of Rishi Medhatithi, and Varhishada, and the well-known sev
 <details><summary>Ganguli</summary>
 
 Unmucha, Vimucha, Svastyatreya of great energy, Pramucha, Idhmavaha, and the divine Dridhavrata, and Mitravaruna's son Agastya of great energy, these regenerate Rishis all reside in the south.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उन्मुच, विमुच, वीर्यवान् स्वस्त्यात्रेय, प्रमुच, इध्मवाह, दृढव्रत प्रतापवान् मित्रावरुणर पुत्र भगवान् अगस्त्य – ई ब्रह्मर्षिगळु नित्यवू दक्षिण दिक्कन्नु आश्रयिसिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -728,6 +856,15 @@ Unmucha, Vimucha, Svastyatreya of great energy, Pramucha, Idhmavaha, and the div
 <details><summary>Ganguli</summary>
 
 Upangu, Karusha, Dhaumya, Parivyadha of great energy, and those great Rishis called Ekata, Dwita, and Trita, and Atri's son, viz., the illustrious and puissant Saraswata, these high-souled ones reside in the west.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रुषद्गु, कवष, धौम्य, वीर्यवान् परिव्याध, एकत, द्वित, त्रित महर्षिगळु, अत्रिय पुत्र मत्तु भगवान् प्रभु सारस्वत ई ऒंभत्तु महात्मरु पश्चिम दिक्कन्नु आश्रयिसिरुत्तारॆ. [^bmr_12_201_201_5] [^bmr_12_201_201_6]
+
+[^bmr_12_201_201_5]: उषंगुः (गीता प्रॆस्).
+
+[^bmr_12_201_201_6]: चैव (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -769,6 +906,11 @@ Atreya, and Vasishtha, and the great Rishi Kasyapa, and Gautama, Bharadwaja, and
 Thus have I told thee about the great Rishis of fiery energy that live in the different points of the compass. Those high-souled ones are the witnesses of the universe, and are the creators of all the worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अत्रेय, वसिष्ठ, महानृषि कश्यप, गौतम, भरद्वाज, विश्वामित्र कौशिक, हागू भगवन् ऋचीकन पुत्र महात्म जमदग्नि ई एळु ऋषिगळु उत्तर दिक्कन्नु आश्रयिसिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्रेयश्च वसिष्ठश्च कश्यपश्च महानृषिः ॥ ३२ ॥  
@@ -799,6 +941,11 @@ Thus have I told thee about the great Rishis of fiery energy that live in the di
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रतिदिक्किनल्लिरुव इवरॆल्लरू तिग्मतेजसरॆंदु हेळिद्दारॆ. भुवनगळन्नु सृष्टिसबल्ल ई महात्मरु ऎल्लवक्कू साक्षीभूतरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -835,6 +982,13 @@ Thus have I told thee about the great Rishis of fiery energy that live in the di
 Even thus do they dwell in their respective quarters. By reciting their names one is cleansed of all one's sins. A person by repairing to those points becomes cleansed of all his sins and succeeds in returning home in safety'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रत्येक दिक्कुगळल्लिरुव ई महात्मर कीर्तनॆयन्नु माडिदरॆ सर्वपापगळिंदलू मुक्तनागुत्तानॆ.
+
+यावुदे दिक्किनल्लि प्रयाणिसुवाग आ दिक्किनल्लिरुव ऋषिगळिगॆ शरणु होदरॆ अवनु सर्वपापगळिंदलू मुक्तनागि कुशलनागिये मनॆगॆ हिंदिरुगुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतेषां कीर्तनं कृत्वा सर्वपापात् प्रमुच्यते।  
@@ -845,6 +999,11 @@ Even thus do they dwell in their respective quarters. By reciting their names on
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इन सबका गुणगान करनेसे मनुष्य सम्पूर्ण पापोंसे मुक्त हो जाता है। जिस-जिस दिशामें ये महर्षि रहते हैं, उस-उस दिशामें जानेपर जो मनुष्य इनकी शरण लेता है, वह सब पापोंसे मुक्त हो जाता है और कुशलपूर्वक अपने घरको पहुँच जाता है॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि दिशास्वस्तिक ऎन्नुव इन्नूराऒंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

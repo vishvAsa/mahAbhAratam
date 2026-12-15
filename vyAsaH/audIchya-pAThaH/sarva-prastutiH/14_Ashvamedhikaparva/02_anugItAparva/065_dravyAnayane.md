@@ -14,6 +14,11 @@ title_full = "065 ब्राह्मणोंकी आज्ञासे भ
 
 ब्राह्मणोंकी आज्ञासे भगवान् शिव और उनके पार्षद आदिकी पूजा करके युधिष्ठिरका उस धनराशिको खुदवाकर अपने साथ ले जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गिरीशनिगॆ बलिगळन्नित्तु युधिष्ठिरनु निदिगागि अगॆयतॊडगिदुदु (1-11). अपार धनवन्नु पडॆदु युधिष्ठिरनु हस्तिनापुरक्कॆ प्रयाणिसिदुदु (12-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "065 ब्राह्मणोंकी आज्ञासे भ
 <details><summary>Ganguli</summary>
 
 "'The Brahmanas said, 'Let offerings be made unto the high-souled Mahadeva of three eyes. Having duly dedicated those offerings, O king, we shall then strive to gain our object.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरु हेळिदरु: “नृपते! इंदु मॊदलु महात्म त्र्यंबकनिगॆ बलियन्नु समर्पिसु. इदर नंतर नम्म कार्यसिद्धिगागि प्रयत्निसोण.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _ब्राह्मण बोले—_ नरेश्वर! अब आप 
 Hearing these words of those Brahmanas, Yudhishthira caused offerings to be duly made unto that deity who loved to lie down on mountain-breasts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ब्राह्मणर आ मातन्नु केळि युधिष्ठिरनु यथान्यायवागि गिरीशनिगॆ पूजॆ-बलिगळन्नु अर्पिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा तु वचनं तेषां ब्राह्मणानां युधिष्ठिरः।  
@@ -94,6 +109,11 @@ Hearing these words of those Brahmanas, Yudhishthira caused offerings to be duly
 <details><summary>Ganguli</summary>
 
 Gratifying the (sacrificial) fire with (libations of) sanctified butter according to the ordinance, the priest (Dhaumya) cooked Charu with the aid of Mantras and performed the necessary rites. He took up many flowers and sanctified them with Mantras, O king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरोहितरु विधिपूर्वकवागि संस्करिसिद अग्नियन्नु तुप्पदिंद तृप्तिगॊळिसि, मंत्रपूर्वकवागि चरुवन्नु सिद्धगॊळिसि तंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -120,6 +140,11 @@ Gratifying the (sacrificial) fire with (libations of) sanctified butter accordin
 <details><summary>Ganguli</summary>
 
 With Modakas and frumenty and meat, he made offerings to the deity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! वेदपारंगत द्विजरु मंत्रपूत पुष्पगळन्नु हिडिदु मोदक-पायस-मांसगळिंद, उच्चध्वनिय मंत्रगळिंद, शिवनिगॆ प्रियवाद ऎल्ल विचित्र पुष्प-अरळुगळिंद बलियन्नु समर्पिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -184,6 +209,11 @@ With diverse kinds of flowers and with fried paddy, of very superior kind, Dhaum
 <details><summary>Ganguli</summary>
 
 And offerings were next made to Kuvera, the chief of the Yakshas, and unto Manibhadra also. Unto the other Yakshas also and unto them that were the foremost ones among the ghostly companions of Mahadeva, the priest offered due worship, having filled many jugs with food, with Krisaras and meat and Nivapas mixed with sesame seeds. The king gave away unto the Brahmanas thousands of kine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर शिवन किंकररिगॆ उत्तम बलियन्नित्तरु. यक्षेंद्र कुबेरनिगॆ, मणिभद्रनिगॆ मत्तु हागॆये इतर यक्ष-भूताधिपतिगळिगॆ ऎळ्ळन्नदिंदलू, मांसदिंदलू, ऎळ्ळिनिंद कूडिद नीरिनिंदलू बलियन्नु अर्पिसिदरु. पार्थिव! देवदेवन आ स्थानवु अतीववागि शोभिसुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -279,6 +309,11 @@ He then directed the presentation, according to due rites, of offerings unto tho
 Having performed the worship of Rudra and of all the Ganas, the king, placing Vyasa ahead, proceeded towards the place where the treasure was buried.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रुद्रन मत्तु अवन गणगळॆल्लर पूजॆयन्नु माडि नृप युधिष्ठिरनु व्यासनन्नु मुंदिरिसिकॊंडु रत्ननिधिय कडॆ नडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वा पूजां तु रुद्रस्य गणानां चैव सर्वशः ॥ १० ॥  
@@ -312,6 +347,11 @@ Having performed the worship of Rudra and of all the Ganas, the king, placing Vy
 <details><summary>Ganguli</summary>
 
 Once more worshipping the Lord of treasures, and bowing unto him with reverence and saluting him properly, with diverse kinds of flowers and cakes and Krisara, having worshipped those foremost of gems, viz., Sankha and Nidhi, and those Yakshas who are the lords of gems, and having worshipped many foremost of Brahmanas and caused them to utter blessings, the king endued with great puissance, strengthened by the energy and the auspicious benedictions of those Brahmanas, caused that spot to be excavated.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विचित्र पुष्पगळिंद, अपूपगळिंद मत्तु ऎळ्ळन्नदिंद धनाध्यक्षनन्नू, शंखगळे मॊदलाद निधिगळन्नू, सर्व निधिपालकरन्नू नमस्करिसि पूजिसि, द्विजाग्ररन्नू अर्चिसि, अवर स्वस्तिवाचन-पुण्याहघोषगळॊंदिगॆ, तेजोन्वितनागि वीर्यवान् कुरुश्रेष्ठ युधिष्ठिरनु प्रीतमनस्कनागि आ निधियन्नु अगॆयतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -352,6 +392,11 @@ Once more worshipping the Lord of treasures, and bowing unto him with reverence 
 <details><summary>Ganguli</summary>
 
 Then numerous vessels of diverse and delightful forms, and Bhringaras and Katahas and Kalasas and Bardhamanakas, and innumerable Bhajanas of beautiful forms, were dug out by king Yudhishthira the just.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग धर्मराज युधिष्ठिरनु सहस्रारु बहु आकारगळ मनोहर दॊड्ड मत्तु सण्ण पात्रॆगळन्नू, तंबिगॆगळन्नू, सुवर्णमय कडायि-कलश-शरावॆगळन्नू मेलॆत्तिदनु,
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -395,6 +440,11 @@ Then numerous vessels of diverse and delightful forms, and Bhringaras and Kataha
 The wealth thus dug out was placed in large 'Karaputas' for protection. A portion of the wealth was caused to be borne upon the shoulders of men in stout balances of wood with baskets slung like scales at both ends. Indeed, O king, there were other methods of conveyance there for bearing away that wealth of the son of Pandu. There were sixty thousands of camels and a hundred and twenty thousand horses, and of elephants, O monarch, there were one hundred thousand. Of cars there were as many, and of carts, too as many, and of she-elephants as many. Of mules and men the number was untold. That wealth which Yudhishthira caused to be dugout was even so much.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रक्षणॆगागि अवुगळन्नु महा संदूकगळल्लि इट्टरु. राजन्! नृप! अंथह कॆलवु संदूकगळन्नु मरद दॊण्णॆय ऎरडू तुदिगळिगॆ कट्टि ऎत्ति तॆगॆयुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्धारयामास तदा धर्मराजो युधिष्ठिरः।  
@@ -414,6 +464,11 @@ The wealth thus dug out was placed in large 'Karaputas' for protection. A portio
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अवुगळन्नु कॊंडॊय्यलु पांडुपुत्रन अरवत्तु लक्ष ऒंटॆगळू, ऒंदु कोटि ऎप्पत्तु लक्ष कुदुरॆगळू अल्लि सिद्धवागिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,6 +508,13 @@ The wealth thus dug out was placed in large 'Karaputas' for protection. A portio
 Sixteen thousand coins were placed on the back of each camel; eight thousand on each car; four and twenty thousand on each elephant; (while proportionate loads were placed on horses and mules and on the backs, shoulder and heads of men).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! ऒंदु लक्ष आनॆगळू, ऒंदु लक्ष बंडिगळू, ऒंदु लक्ष रथगळू, ऒंदु लक्ष हॆण्णानॆगळू, मत्तु लॆक्कविल्लदष्टु कत्तॆगळू, मनुष्यरू अल्लिद्दरु[^bmr_14_064_64_1].
+
+[^bmr_14_064_64_1]: भार लक्षणगळन्नु तिळिदवर प्रकार ऒंदु ऒंटॆयु 16000 सुवर्णवन्नु हॊरुत्तदॆ. ई प्रमाणवु कुदुरॆगॆ 8000, आनॆ-गाडिगळिगॆ 24000.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्टिरुष्ट्रसहस्राणि शतानि द्विगुणा हयाः।  
@@ -481,6 +543,15 @@ Sixteen thousand coins were placed on the back of each camel; eight thousand on 
 <details><summary>Ganguli</summary>
 
 Having loaded these vehicles with that wealth and once more worshipping the great deity Siva, the son of Pandu set out for the city called after the elephant, with the permission of the Island-born Rishi, and placing his priest Dhaumya in the van.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग युधिष्ठिरनिगॆ दॊरकिद आ वित्तद प्रमाणवु १६ कोटि ८ लक्ष २४ साविर भार[^bmr_14_064_64_2] अळतॆयागित्तु.
+
+[^bmr_14_064_64_2]: चिन्नद भारद अळतॆयु ई प्रकारवागिदॆ: ५ गुलगुंजिगळ तूक=१ आर्यमापक. 16 आर्यमापक=1 पल. 100 पलगळु=1 तुला. 20 तुलगळु=1 भार.
+
+ई द्रव्यगळन्नु पडॆदुकॊंडु पांडवनु पुनः महादेवनन्नु अर्चिसि, मरळि नागाह्वय पुरद कडॆ प्रयाणिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -529,6 +600,15 @@ That foremost of men, viz., the royal son of Pandu, made short marches everyday,
 [^g14_14_65_1_n2]: The first line of 17 is exceedingly terse. Literally rendered, it runs,--'Each vessel was united with another, and became half the (total) weight slung on balance.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्वैपायनन अनुमतियन्नु पडॆदु पुरोहितनन्नु मुंदिरिसिकॊंडु आ पुरुषर्षभनु प्रति गावुद[^bmr_14_064_64_3] दूरदल्लियू विश्रांतिगागि बीडु बिडुत्तिद्दनु.
+
+[^bmr_14_064_64_3]: ऒंदु गावुद=4 मैलुगळु
+
+राजन्! द्रव्यधनद भारदिंद पीडितरागिद्दरू आ महा सेनॆयु कुरूद्वहरन्नु हर्षगॊळिसुत्ता पुराभिमुखवागि प्रयाणबॆळॆसितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोयुते गोयुते चैव न्यवसत् पुरुषर्षभः ॥ २२ ॥  
@@ -539,6 +619,11 @@ That foremost of men, viz., the royal son of Pandu, made short marches everyday,
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! वे वाहनोंपर बोझ अधिक होनेके कारण दो-दो कोसपर मुकाम देते जाते थे। द्रव्यके भारसे कष्ट पाती हुई वह विशाल सेना उन कुरुश्रेष्ठ वीरोंका हर्ष बढ़ाती हुई बड़ी कठिनाईसे नगरकी ओर उस धनको ले जा रही थी॥२२-२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि द्रव्यानयन ऎन्नुव अरवत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

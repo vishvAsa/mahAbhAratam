@@ -14,6 +14,11 @@ title_full = "076 भीमसेनका उत्तर"
 
 भीमसेनका उत्तर
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णन मातिनिंद उत्तेजनगॊंड भीमनु “सर्व लोकगळे सिट्टादरू भयवॆन्नुवुदु ननगॆ तिळिदिल्ल!” ऎंदु तन्न पराक्रमवन्नु हेळिकॊळ्ळुत्ता “केवल सौहार्दतॆयिंद मात्र भरतरु नाशवागबारदॆंदु नानु ऎल्ल संक्लेशगळन्नु सहिसिकॊंडिद्देनॆ” ऎंदु हेळिदुदु (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "076 भीमसेनका उत्तर"
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Thus addressed by Vasudeva, the ever-wrathful Bhima, incapable of bearing insults, was immediately awakened like a steed of high metal, and replied, without losing a moment, saying, 'O Achyuta, I wish to act in a particular way; thou, however, takest me in quite a different light.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “वासुदेवनु हीगॆ हेळिद नंतर नित्यवू कोपदल्लिद्द, अमर्षणनाद अवनु कुदुरॆयंतॆ ओडाडुत्ता हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“अच्युत! नानु एनु माडबेकॆंदिद्देनॆ ऎन्नुवुदन्नु नीनु संपूर्णवागि तप्पु तिळिदुकॊंडिद्दीयॆ. नानु युद्धदल्लियू अत्यंत सत्यपराक्रमि मत्तु कुशल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +113,11 @@ _भीमसेनने कहा—_ अच्युत! मैं करन�
 That I take great delight in war and that my prowess is incapable of being baffled, must, O Krishna. be well-known to thee in consequence of our having lived together for a long time. Or it may be, thou knowest me not, like one swimming in a lake ignorant of its depth. It is for this that thou chidest me in such unbecoming words.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दाशार्ह! नन्न सत्ववन्नु अर्थमाडिकॊळ्ळुवष्टु दीर्घ काल नीनु नन्नॊडनॆ वासिसिद्दीयॆ! अथवा सरोवरदल्लि तेलुववनंतॆ नीनु नन्नन्नु अरिते इल्ल. आदुदरिंद नीनु गुरिगॆ बहुदूरवागिरुव मातुगळिंद नन्नन्नु आक्रमण माडुत्तिद्दीयॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत वा मां न जानासि प्लवन् ह्रद इवाप्लवे॥३॥  
@@ -129,6 +149,11 @@ That I take great delight in war and that my prowess is incapable of being baffl
 Who else, O Madhava, knowing me to be Bhimasena, could address me with such unbecoming words as thou dost?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माधव! हेगॆ ताने भीमसेन नन्नन्नु तिळिद यारू नीनु संतोषदिंद हेळिदंत आ दॊड्ड मातुगळन्नु आडबल्लरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं हि भीमसेनं मां जानन् कश्चन माधव ॥ ४ ॥  
@@ -154,6 +179,11 @@ Who else, O Madhava, knowing me to be Bhimasena, could address me with such unbe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद वृष्णिनंदन! नन्न पौरुषद कुरितु मत्तु बेरॆ यारल्लियू समनागिरद बलद कुरितु इदन्नु हेळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -186,6 +216,11 @@ Who else, O Madhava, knowing me to be Bhimasena, could address me with such unbe
 Therefore, I shall tell thee, O delighter of the Vrishnis, about my own prowess and unrivalled might. Although to speak of one's own prowess is always an ignoble act, yet, pierced as I am by thy unfriendly strictures, I will speak of my own might. Behold, O Krishna, these--the firmament and the earth--which are immovable, immense, and infinite, and which are the refuge of, and in which are born these countless creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्नन्नु ताने हॊगळिकॊळ्ळुवुदु अर्यर नडतॆयल्ल. आदरू नीनु अवहेळन माडिदुदरिंद नन्न बलद कुरितु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वथानार्यकर्मैतत् प्रशंसा स्वयमात्मनः ॥ ६ ॥  
@@ -211,6 +246,11 @@ Therefore, I shall tell thee, O delighter of the Vrishnis, about my own prowess 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! ऒंदु वेळॆ जीविगळॆल्लवू इरुव, अचलवागिरुव, अनंतवागिरुव, ऎल्लवुगळ तायंदिरॆनिसिकॊंडिरुव इल्लि काणुव आकाश मत्तु भूमिगळॆरडू ऒम्मिंदॊम्मॆगे कोपगॊंडु शिलाबंडॆगळंतॆ ऒंदक्कॊंदु अप्पळिसिदरॆ कूड नन्न ई ऎरडु बाहुगळिंद सचराचरगळॊंदिगॆ अवॆरडन्नू बेरॆबेरॆ माडि हिडियबल्लॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -279,6 +319,11 @@ If through anger these suddenly collide like two hills, just I, with my arms, ca
 I find not the person who can extricate himself having once come within their grasp.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महा परिघगळिंतिरुव ई ऎरडु बाहुगळ मध्यॆ नोडु. इवुगळ मध्यॆ सिलुकि बिडुगडॆयागबल्ल याव पुरुषनन्नू नानु नोडॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यैतदन्तरं बाह्वोर्महापरिघयोरिव ॥ ९ ॥  
@@ -308,6 +353,11 @@ I find not the person who can extricate himself having once come within their gr
 <details><summary>Ganguli</summary>
 
 The Himavat, the ocean, the mighty wielder of the thunderbolt himself, viz., the slayer of Vala,--even these three cannot, with all their power extricate the person attacked by me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिमवंत, समुद्र मत्तु वज्रिगळु मूवरू ऒट्टिगे तम्म बलदिंद नानु बलवन्नुपयोगिसि हिडियुववनन्नु बिडिसलाररु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -341,6 +391,11 @@ The Himavat, the ocean, the mighty wielder of the thunderbolt himself, viz., the
 I will easily trample on the ground under my feet all the Kshatriyas, who will come to battle against the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवर आततायि क्षत्रियरन्नु ऎल्लरन्नू युद्धदल्लि पादद अडियल्लि तुळिदु भूमिय ऒळगॆ कळुहिसियेनु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युद्धार्हान् क्षत्रियान् सर्वान् पाण्डवेष्वाततायिनः ॥ ११ ॥  
@@ -372,6 +427,11 @@ I will easily trample on the ground under my feet all the Kshatriyas, who will c
 It is not known to thee, O Achyuta, with what prowess I vanquished the kings of the earth and brought them under subjection.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अच्युत! इल्ल. नीनु नन्न विक्रमवन्नु – हेगॆ नानु राजरन्नु सदॆबडिदु वशमाडिकॊंडॆ ऎन्नुवुदन्नु - तिळिदिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि त्वं नाभिजानासि मम विक्रममच्युत ॥ १२ ॥  
@@ -401,6 +461,11 @@ It is not known to thee, O Achyuta, with what prowess I vanquished the kings of 
 <details><summary>Ganguli</summary>
 
 If, indeed, thou really knowest not my prowess which is like the fierce energy of the midday sun thou wilt then know it, O Janardana, in the fierce melee of battle. Thou woundest me with thy cruel words, paining me with the pain of opening a foetid tumour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा उदयिसुत्तिरुव सूर्यन प्रभॆयंतॆ नन्नन्नु नीनु तिळियदे इद्दरॆ जनार्दन! नानु युद्धद कुणियल्लि धुमुकिदाग नीनु नन्नन्नु तिळियुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -463,6 +528,13 @@ If, indeed, thou really knowest not my prowess which is like the fierce energy o
 But know me to be mightier than what I have said of myself of my own accord.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! गायवन्नु सुच्चुवंतॆ कटुमातुगळिंद एकॆ नन्नन्नु अपमानगॊळिसुत्तिरुवॆ? ननगॆ तिळिदुदन्नु नानु निनगॆ हेळिद्देनॆ. नानु अदक्किंतलू अधिक.
+
+युद्धवु मुंदुवरॆयुवाग, रक्तवु प्रवहिसुव दिनदंदु, नीनु नन्निंद प्राणवन्नु कळॆदुकॊळ्ळुव आनॆगळन्नू रथद सारथिगळन्नू नोडुवियंतॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथामति ब्रवीम्येतद् विद्धि मामधिकं ततः।  
@@ -492,6 +564,11 @@ But know me to be mightier than what I have said of myself of my own accord.
 <details><summary>Ganguli</summary>
 
 On that day, when the fierce and destructive havoc of battle will begin, thou will then see me felling elephants and car-warriors combatants on steeds and those on elephants, and slaying in rage the foremost of Kshatriya warriors. Thou, as well as others, wilt see me doing all this and grinding down the foremost of combatants. The marrow of my bones hath not yet decayed, nor doth my heart tremble. If the whole world rusheth against me in wrath, I do not yet feel the influence of fear. It is only for the sake of compassion, O slayer of Madhu, that I am for displaying goodwill to the foe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृद्धनाद नानु नर श्रेष्ठरल्लिये श्रेष्ठराद क्षत्रियर्षभरन्नु ऎळॆदॆळॆदु कॊल्लुवुदन्नु नीनु मत्तु लोकवु नोडुविरंतॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -528,6 +605,13 @@ On that day, when the fierce and destructive havoc of battle will begin, thou wi
 I am far quietly bearing all our injuries, lest the Bharata race be extirpated.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इल्ल! नन्न मज्जॆगळु कुसिदिल्ल! मनस्सु कंपिसुत्तिल्ल! सर्व लोकगळे सिट्टादरू भयवॆन्नुवुदु ननगॆ तिळिदिल्ल!
+
+मधुसूदन! केवल सौहार्दतॆयिंद मात्र भरतरु नाशवागबारदॆंदु नानु ऎल्ल संक्लेशगळन्नु सहिसिकॊंडिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे सीदन्ति मज्जानो न ममोद्वेपते मनः ॥ १७ ॥  
@@ -539,6 +623,11 @@ I am far quietly bearing all our injuries, lest the Bharata race be extirpated.'
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मेरी मज्जा शिथिल नहीं हो रही है और न मेरा हृदय ही काँप रहा है। मधुसूदन! यदि समस्त संसार अत्यन्त कुपित होकर मुझपर आक्रमण करे, तो भी उससे मुझे भय नहीं है; किंतु मैंने जो शान्तिका प्रस्ताव किया है, यह तो केवल मेरा सौहार्द ही है। मैं दयावश सारे क्लेश सह लेनेको तैयार हूँ और चाहता हूँ कि हमारे कारण भरतवंशियोंका नाश न हो॥१७-१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि भीमवाक्य ऎन्नुव ऎप्पत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "026 दुर्योधनका सभासदोंसे प
 
 दुर्योधनका सभासदोंसे पाण्डवोंका पता लगानेके लिये परामर्श तथा इस विषयमें कर्ण और दुःशासनकी सम्मति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवरन्नु बेग हुडुकबेकॆंदु दुर्योधननु हेळलु (1-7) कर्ण (8-12) मत्तु दुःशासनरु (13-17) अदन्नु अनुमोदिसिदुदु.
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "026 दुर्योधनका सभासदोंसे प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर राज दुर्योधननु अवर मातन्नु केळि बहळ हॊत्तु मनस्सिनल्लिये आलोचिसि सभासदरिगॆ हीगॆंदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -53,6 +63,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“कार्यगतिगळन्नु निश्चितवागि तिळियुवुदु कष्टवे सरि. आद्दरिंद पांडवरु ऎल्लि इरबहुदु ऎंबुदन्नु ऎल्लरू कंडु हिडियिरि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -80,6 +95,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु अज्ञातवासदल्लि इरबेकाद ई हदिमूरनॆय वर्षदल्लि कडॆगू बहुभाग कळॆदुहोगिदॆ. इन्नु स्वल्प कालवे उळिदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अल्पावशिष्टं कालस्य गतभूयिष्ठमन्ततः ।  
@@ -101,6 +121,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई वर्षद उळिद अवधियन्नु पांडवरु कळॆदुबिट्टरॆ आ सत्यव्रत परायणरु तम्म प्रतिज्ञॆयन्नु मुगिसुत्तारॆ.
+
+मदोदकवन्नु सुरिसुव गजेंद्ररंतॆ अथवा विषपूरित सर्पगळंतॆ अवरु आवेशगॊंडु कौरवरिगॆ दुःखवन्नुंटुमाडुवुदु खचित.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +166,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कालक्कॆ मॊदले गुरुतिसिबिट्टरॆ अवरु दुःखकर वेषवन्नु धरिसि क्रोधवन्नु हत्तिक्किकॊंडु पुनः काडिगॆ होगुवरु.
+
+आद्दरिंद नम्म राज्य सदा अक्षयवू कलह रहितवू शांतवू शत्रुरहितवू आगिरबेकॆंदादरॆ अवरन्नु बेग हुडुकि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे कालस्य वेत्तारः कृच्छ्ररूपधराः स्थिताः।  
@@ -168,6 +202,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग कर्णनु नुडिदनु: “भारत! धूर्ततररू दक्षरू गुप्तरू चॆन्नागि कार्यसाधनॆ माडुववरू आद बेरॆयवरु बेग होगलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाब्रवीत् ततः कर्णः क्षिप्रं गच्छन्तु भारत।  
@@ -189,6 +228,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु वेष मरॆसिकॊंडु जनभरितवाद जनपदगळन्नुळ्ळ विशाल देशगळल्लियू इतर गोष्ठिगळल्लियू बळिक सिद्धाश्रमगळल्लू, मार्गगळल्लू, तीर्थक्षेत्रगळल्लू, विविध गणिगळल्लू संचरिसलि. जन अवरन्नु सुशिक्षित तर्कदिंद पत्तॆमाडबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -228,6 +272,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'Having listened to these words of his spies, king Duryodhana reflected inwardly for some time and then addressed his courtiers, saying, 'It is difficult to ascertain the course of events definitely. Discern ye all, therefore, whither the sons of Pandu have gone, of this thirteenth year which they are to pass undiscovered by us all, the greater part hath already expired. What remains is by much the smaller.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेषमरॆसिकॊंडु वासिसुत्तिरुव पांडवरन्नु तत्पररू, संपूर्णतज्ञरादवरू, निपुणतॆयिंद वेष मरॆसिकॊंडवरू आद विविध गूढचररु नदी कुंजगळल्लियू, तीर्थगळू, ग्राम नगरगळल्लियू, आश्रमगळल्लियू, रम्य पर्वतगळल्लियू, गुहॆगळल्लू ऎच्चरिकॆयिंद हुडुकबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विविधैस्तत्परैः सम्यक् तज्ज्ञैर्निपुणसंवृतैः ।  
@@ -261,6 +310,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 If, indeed, the sons of Pandu can pass undiscovered what remains of this year, devoted to the vow of truth as they are, they will then have fulfilled their pledge. They will then return like mighty elephants with temporal juice trickling down, or like snakes of virulent poison. Filled with wrath, they will, without doubt, be inflicters of terrible chastisement on the Kurus. It behoveth ye, therefore, to make such efforts without loss of time as may induce the sons of Pandu, acquainted as they are with the proprieties of time, and staying as they now are in painful disguise, to re-enter the woods suppressing their rage. Indeed, adopt ye such means as may remove all causes of quarrel and anxiety from the kingdom, making it tranquil and foeless and incapable of sustaining a diminution of territory.' Hearing these words of Duryodhana, Kama said, 'Let other spies, abler and more cunning, and capable of accomplishing their object, quickly go hence, O Bharata. Let them, well-disguised, wander through swelling kingdoms and populous provinces, prying into assemblies of the learned and delightful retreats of provinces. In the inner apartments of palaces, in shrines and holy spots, in mines and diverse other regions, the sons of Pandu should be searched after with well-directed eagerness. Let the sons of Pandu who are living in disguise be searched after by well-skilled spies in large numbers, devoted to their work, themselves well-disguised, and all well-acquainted with the objects of their search. Let the search be made on the banks of rivers, in holy regions, in villages and towns, in retreats of ascetics, in delightful mountains and mountain-caves.' When Karna ceased, Duryodhana's second brother Dussasana, wedded to a sinful disposition, then addressed his eldest brother and said, 'O monarch, O lord of men, let those spies only in whom we have confidence, receiving their rewards in advance, once more go after the search.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ विषयदल्लि तम्मनाद दुःशासननु पापभावदल्लि आसक्तनाद हिरिय अण्णनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -319,6 +373,11 @@ If, indeed, the sons of Pandu can pass undiscovered what remains of this year, d
 This and what else hath been said by Karna have our fullest approval. Let all the spies engage themselves in the search according to the directions already given. Let these and others engage in the search from province to province according to approved rules.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कर्णनु हेळिदुदॆल्लवू ननगू सरिकाणुत्तदॆ. निर्देशिसिद रीतियल्लि चररॆल्लरू अल्लल्लि हुडुकलि. अवरू इन्नू इतररू क्रमवरितु देशदिंद देशक्कॆ होगि हुडुकलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्च कर्णो यत् प्राह सर्वमीहामहे तथा।  
@@ -344,6 +403,11 @@ This and what else hath been said by Karna have our fullest approval. Let all th
 It is my belief, however, that the track the Pandavas have followed or their present abode or occupation will not be discovered.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर गतियागली वासस्थानवागली उद्योगवागली तिळियबरुत्तिल्ल. अवरु अत्यंत गुप्तवागि अडगिकॊंडिद्दारॆ. इल्लवॆ समुद्रदाचॆगॆ होगिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते चान्ये च भूयांसो देशाद् देशं यथाविधि।  
@@ -367,6 +431,11 @@ It is my belief, however, that the track the Pandavas have followed or their pre
 <details><summary>Ganguli</summary>
 
 Perhaps, they are closely concealed; perhaps, they have gone to the other side of the ocean. Or, perhaps, proud as they are of their strength and Courage, they have been devoured by wild beasts; or perhaps, having been overtaken by some unusual danger, they have perished for eternity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शूररॆंदु तिळिदिरुव अवरु महारण्यदल्लि दुष्टमृगगळिंद भक्षितरागिद्दारॆ इल्लवे विषम परिस्थितिगॆ सिक्कि शाश्वत नाशक्कीडागिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -400,6 +469,11 @@ Perhaps, they are closely concealed; perhaps, they have gone to the other side o
 Therefore, O prince of the Kuru race, dispelling all anxieties from thy heart, achieve what thou wilt, always acting according to thy energy.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद कुरुनंदन! राज! मनस्सन्नु समाधानगॊळिसिकॊंडु आलोचिसिद कार्यवन्नु यथाशक्तियागि माडु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा विषमं प्राप्य विनष्टाः शाश्वतीः समाः।  
@@ -410,6 +484,11 @@ Therefore, O prince of the Kuru race, dispelling all anxieties from thy heart, a
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘अथवा वे किसी विषम परिस्थितिमें पड़कर सदाके लिये नष्ट हो गये हों। अतः कुरुनन्दन! मनुजेश्वर! आप अपने चित्तको स्वस्थ करके जो ठीक समझमें आवे, वह कार्य पूर्ण उत्साहके साथ करें’॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि कर्णदुःशासनवाक्यदल्लि इप्पत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

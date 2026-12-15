@@ -21,6 +21,11 @@ title_full = "025 अर्जुन आदि चारों भाइयो�
 
 अर्जुन आदि चारों भाइयोंकी दिग्विजयके लिये यात्रा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननु उत्तर देशगळन्नु गॆद्दुदु (1-16). भगदत्तनॊडनॆ अर्जुनन ऎंटु दिनगळ युद्ध (17-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -35,6 +40,11 @@ title_full = "025 अर्जुन आदि चारों भाइयो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “श्रेष्ठ धनुस्सु, ऎरडु अक्षय बत्तळिकॆगळु, रथ, मत्तु ध्वजगळन्नु पडॆद महेषुधि पार्थनु सभॆयल्लि युधिष्ठिरनिगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -66,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! बयसिदरू पडॆयलु दुष्करवाद धनस्सु, अस्त्र, बाण, वीर्य, बॆंबलिगरु, भूमि, यशस्सु, बलगळन्नु नानु गळिसिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनुरस्त्रं शरा वीर्यं पक्षो भूमिर्यशो बलम्।  
@@ -91,6 +106,11 @@ _अर्जुनने कहा—_ राजन्! मुझे धनु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृपोत्तम! ईग नम्म कोशवन्नु वृद्धिगॊळिसुव कृत्यवन्नु माडबेकॆंदु नन्न अभिप्राय. ऎल्ल राजरुगळिंद कर-कप्पगळन्नु तरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र कृत्यमहं मन्ये कोशस्य परिवर्धनम्।  
@@ -114,6 +134,11 @@ _अर्जुनने कहा—_ राजन्! मुझे धनु�
 <details><summary>Ganguli</summary>
 
 (Digvijaya Parva)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुभ तिथि, मुहूर्त मत्तु नक्षत्रदल्लि विजयक्कागि धनराजनिंद रक्षित दिक्किगॆ हॊरडुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -347,6 +372,11 @@ _पाण्डव बोले—_ मुनिश्रेष्ठ! आप �
 And Bhimasena also, and those bull among men, the twins, dismissed with affection by Yudhishthira the just set out, each at the head of a large army.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनंजयन मातुगळन्नु केळिद धर्मराज युधिष्ठिरनु प्रीति मत्तु गंभीरध्वनियल्लि ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनंजयवचः श्रुत्वा धर्मराजो युधिष्ठिरः।  
@@ -372,6 +402,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And Arjuna, the son of the chastiser of Paka then brought under subjugation that direction (the North) which was presided over by the Lord of treasures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भरतर्षभ! शत्रुगळिगॆ दुःखवन्नु तरलु मत्तु सुहृदयरिगॆ संतोषवन्नु तरलु अर्ह विप्रर स्वस्तिवाचनगळॊंदिगॆ हॊरडु. पार्थ! निनगॆ विजयवु निश्चयवादद्दु. निन्न प्रियकामगळॆल्लवन्नू पडॆयुत्तीयॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वस्तिवाच्यार्हतो विप्रान् प्रयाहि भरतर्षभ।  
@@ -390,6 +425,11 @@ And Arjuna, the son of the chastiser of Paka then brought under subjugation that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि पार्थनु महा सेनॆयॊंदिगॆ अग्निदत्त अद्भुतकर्मि दिव्य रथदल्लि हॊरटनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -417,6 +457,11 @@ And Arjuna, the son of the chastiser of Paka then brought under subjugation that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये भीमसेन मत्तु यमळ पुरुषर्षभरीर्वरॆल्लरू सैन्यगळॊंदिगॆ धर्मराजन आशीर्वाददॊंदिगॆ हॊरटरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -450,6 +495,11 @@ And Arjuna, the son of the chastiser of Paka then brought under subjugation that
 <details><summary>Ganguli</summary>
 
 And Bhimasena overcome by force the East and Sahadeva the South, and Nakula, O king, acquainted with all the weapons, conquered the West.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! धनपतिय इष्टदिशवन्नु पाकशासनियु जयिसिदनु, हागॆये भीमसेननु पूर्व, सहदेवनु दक्षिण मत्तु अस्त्रविदुशि नकुलनु पश्चिम दिक्कुगळन्नु जयिसिदरु. धर्मराज युधिष्ठिरनु मध्यदल्लिद्द खांडवप्रस्थदल्लिये उळिदुकॊंडनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

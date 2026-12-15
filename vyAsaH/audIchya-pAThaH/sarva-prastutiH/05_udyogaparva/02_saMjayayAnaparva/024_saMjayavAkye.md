@@ -14,6 +14,11 @@ title_full = "024 संजयका युधिष्ठिरको उनक
 
 संजयका युधिष्ठिरको उनके प्रश्नोंका उत्तर देते हुए उन्हें राजा धृतराष्ट्रका संदेश सुनानेकी प्रतिज्ञा करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कौरवरॆल्लरू कुशलदिंदिद्दारॆंदू, अवरु पांडवर पराक्रमगळन्नु स्मरिसिकॊळ्ळुत्तिद्दारॆंदू, आदरॆ पांडवरु कामक्कागि धर्मवन्नु ऎंदू त्यजिसुवुदिल्लवॆंदू, युधिष्ठिरनु शांतियन्नुंटुमाडुत्तानॆंदु धृतराष्ट्रनु नंबिद्दानॆंदू संजयनु पांडवरिगॆ तिळिसुवुदु (1-10).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "024 संजयका युधिष्ठिरको उनक
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'It is even so as thou hast said, O son of Pandu! Dost thou enquire about the welfare of the Kurus and of the foremost ones among them? Free from illness of every kind and in the possession of excellent spirit are those foremost ones among the Kurus about whom, O son of Pritha, thou enquirest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “पांडव! नीनु हेळिदंतॆये इदॆ. तात! मनस्वी! कुरुगळ मत्तु कुरुश्रेष्ठ जनर कुशलवन्नु केळुत्तिद्दीयल्ल. पार्थ! याव कुरुश्रेष्ठर कुरितु नीनु केळुत्तिद्दीयो अवरु अनामयरागिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _संजय बोला—_ कुरुश्रेष्ठ पाण्ड
 Know, O son of Pandu, that there are certainly righteous and aged men, as also men that are sinful and wicked about Dhritarashtra's son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! धार्तराष्ट्रन बळि संतरू, वृद्धरू मत्तु पापिगळू इद्दारॆंदु तिळि. धार्तराष्ट्रनु रिपुगळिगू कॊडुत्तानॆ. हागिरुवाग ब्राह्मणरिगॆ कॊट्टिद्दुदन्नु हेगॆ ताने कसिदुकॊळ्ळुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सन्त्येव वृद्धाः साधवो धार्तराष्ट्रे  
@@ -103,6 +118,11 @@ Know, O son of Pandu, that there are certainly righteous and aged men, as also m
 <details><summary>Ganguli</summary>
 
 Dhritarashtra's son would make gifts even to his enemies; it is not likely, therefore, that he should withdraw the donations made to the Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निम्म ई नडवळिकॆयु धर्मयुतवादुदल्ल. निमगॆ कॆट्टद्दन्नु बयसदे इरुववर मेलू हगॆतनवन्नु साधिसुवुदु ऒळ्ळॆयदल्ल. पुत्ररॊंदिगॆ धृतराष्ट्रनु साधुनडतॆयुळ्ळ निम्मॊंदिगॆ द्वेषिगळंतॆ नडॆदुकॊळ्ळुवुदु साधुवल्ल. इदु मित्ररॊडनॆ हगॆसाधिसिदंतॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -145,6 +165,11 @@ Dhritarashtra's son would make gifts even to his enemies; it is not likely, ther
 It is customary with you, Kshatriyas, to follow a rule fit for butchers, that leads you to do harm to those that bear no ill-will to you; but the practice is not good. Dhritarashtra with his sons would be guilty of the sin of intestine dissension, where he, like a bad man, to bear ill-will towards you who are righteous. He does not approve of this injury (done to you); he is exceedingly sorry for it; he grieves at his heart-the old man--O Yudhishthira,--for, having communicated with the Brahmanas, he hath learnt that provoking intestine dissensions is the greatest of all sins. O king of men, they remember thy prowess on the field, and that of Arjuna, who taketh the lead in the field of battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अजातशत्रो! अवनु ई रीति काडिसुवुदन्नु ऒप्पिकॊळ्ळुवुदिल्ल. आगिद्दुदक्कॆ अत्यंत दुःखितनागिद्दानॆ. मित्रद्रोहवु ऎल्ल पापगळिगिंतलू हॆच्चिनदु ऎंदु ब्राह्मणरु सेरि अवनिगॆ हेळिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चानुजानाति भृशं च तप्यते  
@@ -185,6 +210,11 @@ It is customary with you, Kshatriyas, to follow a rule fit for butchers, that le
 They remember Bhima wielding his mace when the sound of the conch-shell and the drum rises to the highest pitch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरदेव! युद्धक्कॆ सेरिदाग निन्नन्नु मत्तु योधर नायकनाद जिष्णुवन्नु नॆनपिसिकॊळ्ळुत्तारॆ. शंख मत्तु दुंधुभिगळ शब्दवु केळिदागलॆल्ल गदापाणि भीमसेननन्नु स्मरिसिकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्मरन्ति तुभ्यं नरदेव संयुगे  
@@ -217,6 +247,11 @@ They remember Bhima wielding his mace when the sound of the conch-shell and the 
 <details><summary>Ganguli</summary>
 
 They remember those mighty car-warriors, the two sons of Madri, who on the field of battle career in all directions, shooting incessant showers of shafts on hostile hosts, and who know not what it is to tremble in fight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रणद मध्यदल्लि ऎल्ल दिक्कुगळल्लियू होगबल्ल, शत्रुसेनॆय मेलॆ ऒंदेसमनॆ शरगळ मळॆयन्नु सुरिसुव, समरदल्लि इतररन्नु नडुगिसबल्ल, महारथि माद्री सुतरिब्बरन्नू ऎल्लरू स्मरिसिकॊळ्ळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -253,6 +288,11 @@ They remember those mighty car-warriors, the two sons of Madri, who on the field
 <details><summary>Ganguli</summary>
 
 I believe, O king, that which Futurity hath in store for a particular person cannot be known, since thou, O son of Pandu, who art endowed with all the virtues, hast had to suffer trouble of such unendurable kind. All this, no doubt, O Yudhishthira, thou wilt again make up by help of your intelligence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! पुरुषनिगॆ भविष्यदल्लि एनु बरुत्तदॆयो ऎंदु तिळियवुदु कष्ट. पांडव! सर्वधर्मोपन्ननाद नीनू कूड सहिसलाध्यवाद कष्टगळन्नु पडॆदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -300,6 +340,13 @@ I believe, O king, that which Futurity hath in store for a particular person can
 The sons of Pandu, all equal to Indra would never abandon virtue for the sake of pleasure. Thou, O Yudhishthira, wilt so make up thy intelligence that they all, viz., the sons of Dhritarashtra and Pandu and the Srinjayas, and all the kings who have been assembled here, will attain peace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अजातशत्रो! प्रज्ञॆयिंद नीने आद इवॆल्लवन्नू सरिपडॆसिकॊळुत्तीयॆ ऎन्नुवुदु खंडित. इंद्रसमराद पांडुविन मक्कळु कामक्कागि धर्मवन्नु ऎंदू त्यजिसुवुदिल्ल.
+
+अजातशत्रो! प्रज्ञॆयिंदले नीनु धार्तराष्ट्ररु, पांडवरु, सृंजयरु मत्तु इल्लि सेरिरुव इतर राजरू कूड शांतियन्नु हॊंदुवंतॆ माडुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कामार्थं संत्यजेयुर्हि धर्मं  
@@ -337,6 +384,11 @@ The sons of Pandu, all equal to Indra would never abandon virtue for the sake of
 O Yudhishthira, bear what thy sire Dhritarashtra having consulted with his ministers and sons, hath spoken to me. Be attentive to the same.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अजातशत्रो! राजन्! निन्न तंदॆ धृतराष्ट्रन मातन्नु नानु हेळिद्देनॆ. अवनु अमात्यरॊडनॆ मत्तु मक्कळॊंदिगॆ विचारिसि ननगॆ ई मातुगळन्नु तिळिसिद्दानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यन्माब्रवीद् धृतराष्ट्रो निशाया-  
@@ -348,6 +400,11 @@ O Yudhishthira, bear what thy sire Dhritarashtra having consulted with his minis
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज युधिष्ठिर! आपके ताऊ धृतराष्ट्रने रातके समय मुझसे आपलोगोंके लिये जो संदेश कहा था, उसे आप मन्त्रियों और पुत्रोंसहित मेरे इन शब्दोंमें सुनिये॥९-१०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि संजययान पर्वदल्लि संजयवाक्यदल्लि इप्पत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

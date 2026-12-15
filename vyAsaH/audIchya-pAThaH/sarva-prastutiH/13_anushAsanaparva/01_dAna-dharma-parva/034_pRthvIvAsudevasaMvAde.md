@@ -14,6 +14,11 @@ title_full = "034 श्रेष्ठ ब्राह्मणोंकी प
 
 श्रेष्ठ ब्राह्मणोंकी प्रशंसा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्राह्मणर प्रशंसॆयन्नु मुंदुवरिसि (1-18) भीष्मनु वासुदेव-पृथ्वियर संवादवन्नु उदाहरिसिदुदु (19-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "034 श्रेष्ठ ब्राह्मणोंकी प
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'One should always offer the most reverent worship unto the Brahmanas. They have Soma for their king, and they it is who confer happiness and misery upon others. They, O king, should always be cherished and protected as one cherishes and protects one's own sires and grandsires, and should be adored with bows and gifts of food and ornaments and other articles of enjoyment, as also with such things as they may desire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ब्राह्मणरन्नु सततवू चॆन्नागि पूजिसबेकु. सोमने इवर राजनु. इवरु सुखदुःखगळ ईश्वररु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -63,6 +73,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>Ganguli</summary>
 
 The peace and happiness of the kingdom flow from such respect shown to the Brahmanas even as the peace and happiness of all living creatures flow from Vasava, the chief of the celestials. Let Brahmanas of pure behaviour and Brahma-effulgence be born in a kingdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजरु अवरन्नु सदा भोग-अलंकारगळिंद मत्तु अन्य इष्टपदार्थगळिंद पूजिसबेकु मत्तु नमस्करिसबेकु. तंदॆ-तायियरंतॆ रक्षिसबेकु. आगले वासवनिंद भूतगळु हेगो हागॆ राष्ट्रवु शांतियुतवागिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -102,6 +117,11 @@ The peace and happiness of the kingdom flow from such respect shown to the Brahm
 Kshatriyas also that are splendid car-warriors and that are capable of scorching all foes, should be desired (amongst those that settle in a kingdom).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राष्ट्रदल्लि ब्रह्मवर्चस्वी शुची ब्राह्मणनु मत्तु महारथ शत्रुतापन राजनु हुट्टलि ऎंदु इष्टपडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जायतां ब्रह्मवर्चस्वी राष्ट्रे वै ब्राह्मणः शुचिः ॥ ३ ॥  
@@ -133,6 +153,11 @@ Kshatriyas also that are splendid car-warriors and that are capable of scorching
 This was said unto me by Narada. There is nothing higher, O king, than this, viz., the act of causing a Brahmana possessed of good birth, having a knowledge of morality and righteousness, and steadfast in the observance of excellent vows, to take up his residence in one's mansion. Such an act is productive of every kind of blessing.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! जातिसंपन्न, धर्मज्ञ, संशितव्रत ब्राह्मणनन्नु मनॆयल्लि इट्टुकॊळ्ळबेकु. अदक्किंतलू श्रेष्ठवादुदु इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणं जातिसम्पन्नं धर्मज्ञं संशितव्रतम् ॥ ४ ॥  
@@ -158,6 +183,11 @@ This was said unto me by Narada. There is nothing higher, O king, than this, viz
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरिगॆ नीडिद हविस्सन्नु देवतॆगळु स्वीकरिसुत्तारॆ. इवरु सर्वभूतगळिगॆ पितृसमानरु. इवरिगिंत श्रेष्ठरादवरु बेरॆ यारू इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +220,11 @@ This was said unto me by Narada. There is nothing higher, O king, than this, viz
 The sacrificial offerings given unto Brahmanas reach the very deities who accept them. Brahmanas are the sires of all creatures. There is nothing higher than a Brahmana. Aditya, Chandramas, Wind, Water, Earth, Sky and the points of the compass, all enter the body of the Brahmana and take what the Brahmana eats. In that house where Brahmanas do not eat, the Pitris refuse to eat. The deities also never eat in the house of the wretch who hates the Brahmanas. When the Brahmanas are gratified, the Pitris also are gratified. There is no doubt in this. They that give away the sacrificial butter unto the Brahmanas become themselves gratified (in this and the other world).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदित्य, चंद्रम, वायु, भूमि, आप, अंबर, दिश ऎल्लरू सदा ब्राह्मणनन्नु आवेशिसि अन्नवन्नु उपभंजिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदित्यश्चन्द्रमा वायुरापो भूरम्बरं दिशः ॥ ६ ॥  
@@ -215,6 +250,11 @@ The sacrificial offerings given unto Brahmanas reach the very deities who accept
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरु यार अन्नवन्नु सेविसुवुदिल्लवो अवर अन्नवन्नु पितृगळू सेविसुवुदिल्ल. ब्राह्मणद्वेषी पापिय अन्नवन्नु देवतॆगळू सेविसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -245,6 +285,11 @@ The sacrificial offerings given unto Brahmanas reach the very deities who accept
 <details><summary>Ganguli</summary>
 
 Such men never meet with destruction. Verily, they succeed in attaining to high ends. Those particular offerings in sacrifices with which one gratifies the Brahmanas go to gratify both the Pitris and the deities. The Brahmana is the cause of that sacrifice whence all created things have sprung.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ब्राह्मणरु तुष्टरादरॆ पितृगळु सदा संतोषपडुत्तारॆ. हागॆये देवतॆगळू कूड. अदरल्लि विचारणॆ माडबेकागिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -278,6 +323,11 @@ Such men never meet with destruction. Verily, they succeed in attaining to high 
 The Brahmana is acquainted with that from which this universe has sprung and unto which, when apparently destroyed, it returns.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदरिंदागि आ हविस्सन्नु नीडिदवरू प्रीतरागुत्तारॆ. मरणानंतर अवरु विनाशवागुवुदिल्ल. परम गतियन्नु पडॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव तेऽपि प्रीयन्ते येषां भवति तद्धविः ॥ ९ ॥  
@@ -308,6 +358,11 @@ The Brahmana is acquainted with that from which this universe has sprung and unt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव याव हविस्सिनिंद नरनु ब्राह्मणरन्नु तृप्तिगॊळिसुत्तानो आया हविस्सिनिंदले पितृगळू देवतॆगळू तृप्तरागुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,6 +396,11 @@ The Brahmana is acquainted with that from which this universe has sprung and unt
 <details><summary>Ganguli</summary>
 
 Indeed the Brahmana knows the path that leads to Heaven and the other path that leads to the opposite place. The Brahmana is conversant with what has happened and what will happen. The Brahmana is the foremost of all two-legged beings. The Brahmana, O chief of the Bharatas, is fully conversant with the duties that have been laid down for his order.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनिंदले प्रजॆगळु हुट्टुत्तारॆ. जीवनु ऎल्लिंद हुट्टुत्तानॆ? अवसानानंतर ऎल्लिगॆ होगुत्तानॆ? स्वर्ग मत्तु नरकगळ मार्गगळु यावुवु? हिंदॆ आदुदु, मुंदॆ आगुवुदु ऎरडू द्विपदरल्लि श्रेष्ठ ब्राह्मणनिगॆ तिळिदिरुत्तवॆ. भरतश्रेष्ठ! ब्राह्मणनिगॆ स्वधर्मवू तिळिदिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -381,6 +441,11 @@ Indeed the Brahmana knows the path that leads to Heaven and the other path that 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरन्नु अनुसरिसुववरु पराभववन्नु हॊंदुवुदिल्ल. मरणानंतरवू विनाश हॊंदुवुदिल्ल. पराभव हॊंदुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये चैनमनुवर्तन्ते ते न यान्ति पराभवम्।  
@@ -404,6 +469,11 @@ Indeed the Brahmana knows the path that leads to Heaven and the other path that 
 <details><summary>Ganguli</summary>
 
 Those persons that follow the Brahmanas are never vanquished. Departing from this world, they never meet with destruction. Indeed victory is always theirs. Those high-souled persons,--indeed, those persons that have subdued their souls,--who accept the words that fall from the lips of the Brahmanas, are never vanquished. Victory always becomes theirs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणन मुखदिंद हॊरट वचनवन्नु प्रतिग्रहिसुव कृतात्म महात्मरु पराभववन्नु हॊंदुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -436,6 +506,11 @@ Those persons that follow the Brahmanas are never vanquished. Departing from thi
 The energy and might of those Kshatriyas who scorch everything with their energy and might become neutralised when they encounter the Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियर उज्वल तेजस्सु मत्तु बलगळु ब्राह्मणर तेजस्सु मत्तु बलगळिंदले शांतगॊळ्ळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियाणां प्रतपतां तेजसा च बलेन च।  
@@ -461,6 +536,11 @@ The energy and might of those Kshatriyas who scorch everything with their energy
 The Bhrigus conquered the Talajanghas. The son of Angiras conquered the Nipas. Bharadwaja conquered the Vitahavyas as also the Ailas. O chief of Bharata's race. Although all these Kshatriyas were capable of using diverse kinds of arms, yet the Brahmanas named, owning only black deer skins for their emblems, succeeded in conquering them effectually.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! भृगुवु तालजंघरन्नु जयिसिदनु. अंगिरसनु नीपरन्नु जयिसिदनु. भरद्वाजनु वीतहव्यन मक्कळन्नू, इलन मक्कळन्नू जयिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भृगवस्तालजंघांश्च नीपानाङ्गिरसोऽजयन् ।  
@@ -480,6 +560,11 @@ The Bhrigus conquered the Talajanghas. The son of Angiras conquered the Nipas. B
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चित्रायुधगळन्नु हिडिदवरन्नू कृष्णाजिनध्वजरु सोलिसिदरु. ब्राह्मणरिगॆ जलकुंभगळन्नु दानमाडिये परलौकिक कर्मगळन्नु प्रारंभिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -509,6 +594,11 @@ The Bhrigus conquered the Talajanghas. The son of Angiras conquered the Nipas. B
 <details><summary>Ganguli</summary>
 
 Bestowing the Earth upon the Brahmanas and illuminating both the worlds by the splendour of such a deed, one should accomplish acts through which one may succeed in attaining to the end of all things. Like fire concealed within wood, everything that is said or heard or read in this world, lies ensconced in the Brahmana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि यावुदॆल्ल हेळल्पडुत्तदॆयो, केळल्पडुत्तदॆयो अथवा नोडल्पडुत्तदॆयो अवॆल्लवू कट्टिगॆयल्लि अडगिरुव अग्नियंतॆ ब्राह्मणरल्लि अडगिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -555,6 +645,11 @@ In this connection is cited the old history of the conversation between Vasudeva
 "Vasudeva said, 'O mother of all creatures, O auspicious goddess, I desire to ask thee for a solution of this doubt of mine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! इदर कुरितागि पुरातन इतिहासवागिरुव वासुदेव मत्तु पृथ्वियर संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -587,6 +682,12 @@ By what act does a man leading the domestic mode of life succeed in cleansing al
 "The Earth said, 'One should serve the Brahmanas. This conduct is cleansing and excellent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “शुभे! सर्वभूतगळ मातॆयाद
+निन्नल्लि ऒंदु संशयवन्नु केळुत्तेनॆ. गृहस्थ नरनु याव कर्मगळिंद तन्न पापगळन्नु कळॆदुकॊळ्ळुत्तानॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातरं सर्वभूतानां पृच्छे त्वां संशयं शुभे।  
@@ -616,6 +717,13 @@ _श्रीकृष्णने पूछा—_ शुभे! तुम स�
 <details><summary>Ganguli</summary>
 
 All the impurities destroyed of that man who serves the Brahmanas with reverence. From this (conduct) arises prosperity. From this arises fame. From this springs forth intelligence or knowledge of the soul.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथ्वियु हेळिदळु: “ब्राह्मणर सेवॆगैयबेकु. इदे पवित्र मत्तु उत्तमवादुदु. ब्राह्मणर सेवॆ माडुवुदरिंद सर्व पापगळू कळॆदुहोगुत्तवॆ.
+
+अदरिंद ऐश्वर्य-कीर्तिगळु लभिसुत्तवॆ. बुद्धियू बॆळॆयुत्तदॆ. हिरियरिगू यारु हिरियरॆंदु ऎनिसिकॊंडिरुवरो आ हिरियरिगू हिरियरु ब्राह्मणरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -671,6 +779,11 @@ A Kshatriya by this conduct, becomes a mighty car-warrior and a scorcher of foes
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरन्नु प्रशंसिसुव पुरुषनु वर्धिसुत्तानॆ. ब्राह्मणन कोपक्कॊळगादवनु तक्षणवे पराभववन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणं जातिसम्पन्नं धर्मज्ञं संशितं शुचिम्।  
@@ -703,6 +816,11 @@ A Kshatriya by this conduct, becomes a mighty car-warrior and a scorcher of foes
 <details><summary>Ganguli</summary>
 
 That man who speaks ill of the Brahmanas soon meets with discomfiture, even as a clod of unbaked earth meets with destruction when cast into the sea. After the same manner, all acts that are hurtful to the Brahmanas are sure to bring about discomfiture and ruin. Behold the dark spots on the Moon and the salt waters of the ocean.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+समुद्रक्कॆ हाकिद मण्णुहॆंटॆयु नाशवागुवंतॆ ब्राह्मणरिगॆ माडुव दुश्चरित कर्मगळु सर्वनाशक्कॆ कारणवागुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -747,6 +865,11 @@ The great Indra had at one time been marked all over with a thousand sex-marks. 
 "Bhishma continued, 'Hearing these words of the goddess Earth, the slayer of Madhu, O thou of Kuru's race, exclaimed,--Excellent, Excellent--and honoured the goddess in due form. Having heard this discourse between the goddess Earth and Madhava, do thou, O son of Pritha, always, with rapt soul, worship all superior Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माधव! अवर प्रभाववन्नु नोडु! ब्राह्मणनिंदले चंद्रनिगॆ लक्ष्मरोगवुंटायितु. समुद्रवु लवणोदकवायितु. हागॆये महेंद्रनु सहस्र भगगळिंद चिह्नितनादनु. अवर प्रभावदिंदले शतक्रतुवु सहस्रनयननादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य चन्द्रे कृतं लक्ष्म समुद्रो लवणोदकः।  
@@ -768,6 +891,11 @@ The great Indra had at one time been marked all over with a thousand sex-marks. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! इहदल्लि ऐश्वर्य-कीर्तिगळन्नु मत्तु परदल्लि उत्तम लोकगळन्नु अपेक्षिसुव शुचियाद आत्मवंत पुरुषनु ब्राह्मणर आज्ञॆगॆ ऒळपट्टिरबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -804,6 +932,11 @@ The great Indra had at one time been marked all over with a thousand sex-marks. 
 Doing this, thou shalt verily obtain what is highly beneficial for thee!"'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मेदिनिय ई मातुगळन्नु केळि मधुसूदननु “साधु! साधु!” ऎंदु हेळि मेदिनियन्नु पूजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येतद् वचनं श्रुत्वा मेदिन्या मधुसूदनः।  
@@ -830,6 +963,11 @@ _भीष्मजी कहते हैं—_ कुरुनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई उपमॆयन्नु केळि नीनू कूड प्रयत्नपट्टु ब्राह्मणर्षभरन्नु सततवू पूजिसु. इदरिंद श्रेयस्सन्नु पडॆदुकॊळ्ळुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतां श्रुत्वोपमां पार्थ प्रयतो ब्राह्मणर्षभान्।  
@@ -839,6 +977,11 @@ _भीष्मजी कहते हैं—_ कुरुनन्दन! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कुन्तीनन्दन! इस दृष्टान्त एवं ब्राह्मण-माहात्म्यको सुनकर तुम सदा पवित्रभावसे श्रेष्ठ ब्राह्मणोंका पूजन करते रहो। इससे तुम कल्याणके भागी होओगे॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि पृथ्वीवासुदेवसंवाद ऎन्नुव मूवत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

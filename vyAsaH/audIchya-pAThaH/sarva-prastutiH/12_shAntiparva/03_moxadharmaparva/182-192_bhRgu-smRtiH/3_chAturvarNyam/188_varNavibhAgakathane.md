@@ -14,6 +14,11 @@ title_full = "188 वर्णविभागपूर्वक मनुष्�
 
 वर्णविभागपूर्वक मनुष्योंकी और समस्त प्राणियोंकी उत्पत्तिका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वर्णविभागपूर्वकवागि मनुष्यर मत्तु समस्त प्राणिगळ सृष्टिवर्णनॆ (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "188 वर्णविभागपूर्वक मनुष्�
 <details><summary>Ganguli</summary>
 
 "Bhrigu said, 'Brahman first created a few Brahmanas who came to be called Prajapatis (lords of creation). Possessed of splendour equal to that of the fire or the Sun, they were created out of the energy of that First-born Being.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भृगुवु हेळिदनु: “सृष्टिय प्रारंभदल्लि ब्रह्मनु तन्न तेजस्सिनिंद सूर्याग्निसमान प्रभॆय ब्राह्मण प्रजापतिगळन्नु सृष्टिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _भृगुजी कहते हैं—_ मुने! ब्रह्म�
 The puissant Lord then created Truth, Duty, Penance, the eternal Vedas, all kinds of pious acts, and Purity, for enabling creatures to attain to heaven (by practising them).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर प्रभुवु स्वर्गप्राप्तिय साधकगळाद सत्य, धर्म, तपस्सु, सनातन वेद, आचार मत्तु शौचगळ नियमगळन्नु सृष्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सत्यं च धर्मं च तपो ब्रह्म च शाश्वतम्।  
@@ -94,6 +109,11 @@ The puissant Lord then created Truth, Duty, Penance, the eternal Vedas, all kind
 After this, the Deities and the Danavas, the Gandharvas, the Daityas, the Asuras, the great snakes, the Yakshas, the Rakshasas, the Serpents, the Pisachas, and human beings with their four divisions, viz., Brahmanas, Kshatriyas, Vaisyas, and Sudras, O best of regenerate ones, and all the other orders of creatures that exist, were created.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर देवतॆगळु, दानवरु, गंधर्वरु, दैत्यरु, असुररु, महोरगरु, यक्षरु, राक्षसरु, नागरु, पिशाचिगळु मत्तु मनुष्यरन्नु सृष्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवदानवगन्धर्वा दैत्यासुरमहोरगाः ।  
@@ -117,6 +137,11 @@ After this, the Deities and the Danavas, the Gandharvas, the Daityas, the Asuras
 <details><summary>Ganguli</summary>
 
 The complexion the Brahmanas obtained was white; that which the Kshatriyas obtained was red; that which the Vaisyas got was yellow; and that which was given to the Sudras was black.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! अनंतर अवनु ब्राह्मण, क्षत्रिय, वैश्य मत्तु शूद्ररन्नू मत्तु अन्य पंगडद प्राणिसमूहगळन्नू निर्मिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -155,6 +180,11 @@ The complexion the Brahmanas obtained was white; that which the Kshatriyas obtai
 "Bharadwaja said, 'If the distinction between the four orders (of human beings) be made by means only of colour (attribute), then it seems that all the four orders have been mingled together. Lust, wrath, fear, cupidity, grief, anxiety, hunger, toil, possess and prevail over all men. How can men be distinguished by the possession of attributes?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणर वर्णवु श्वेत, क्षत्रियर वर्णवु कॆंपु, वैश्यर वर्णवु हळदि मत्तु शूद्रर वर्णवु कप्पु ऎंदायितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणानां सितो वर्णः क्षत्रियाणां तु लोहितः।  
@@ -185,6 +215,11 @@ The complexion the Brahmanas obtained was white; that which the Kshatriyas obtai
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भरद्वाजनु हेळिदनु: “नाल्कु वर्णगळल्लि ऒंदॊंदक्कू वर्णभेदविदॆयॆंदादरॆ ऎल्ल वर्णगळल्लियू विभिन्न बण्णद मनुष्यरिरुवुदरिंद वर्णसंकरवे काणुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चातुर्वर्ण्यस्य वर्णेन यदि वर्णो विभिद्यते।  
@@ -213,6 +248,11 @@ _भरद्वाजने पूछा—_ प्रभो! यदि चा�
 <details><summary>Ganguli</summary>
 
 The bodies of all men emit sweat, urine, faeces, phlegm, bile, and blood. How then can men be distributed into classes?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+काम, क्रोध, भय, लोभ, शोक, चिंतॆ, हसिवु मत्तु बळलिकॆ ऎल्लवू नम्मॆल्लरिगू समानवागिरुवाग वर्णभेदक्कॆ कारणवेनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -249,6 +289,11 @@ Of mobile objects the number is infinite; the species also of immobile objects a
 "Bhrigu said, 'There is really no distinction between the different orders. The whole world at first consisted of Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लर शरीरगळिंदलू बॆवरु, मल-मूत्रगळु, कफ, पित्त, मत्तु रक्तगळु हरियुत्तवॆ. हीगिरुवाग वर्णगळन्नागि विभागिसिरुवुदर कारणवेनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वेदमूत्रपुरीषाणि श्लेष्मा पित्तं सशोणितम्।  
@@ -268,6 +313,11 @@ Of mobile objects the number is infinite; the species also of immobile objects a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पशु-पक्षि-मनुष्यादि जंगमप्राणिगळल्लियू वृक्षवे मॊदलाद स्थावर प्राणिगळल्लियू असंख्यात जातिगळिवॆ. ऎल्लवू नाना बण्णगळिंद कूडिवॆ. अवुगळल्लि ब्राह्मणादि वर्णगळन्नु निश्चयिसुवुदु हेगॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -302,6 +352,11 @@ Of mobile objects the number is infinite; the species also of immobile objects a
 <details><summary>Ganguli</summary>
 
 Created (equal) by Brahman, men have, in consequence of their acts, become distributed into different orders.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भृगुवु हेळिदनु: “मॊदलु वर्णगळल्लि याव अंतरवू इरलिल्ल. ब्रह्मनिंद हुट्टिद कारण ई ऎल्ल जगत्तू ब्राह्मणवे आगित्तु. नंतर विभिन्न कर्मगळ कारणदिंद अवुगळल्लि वर्णभेदवुंटायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -341,6 +396,11 @@ _भृगुजीने कहा—_ मुने! पहले वर्ण�
 They that became fond of indulging in desire and enjoying pleasures, possessed of the attributes of severity and wrath, endued with courage, and unmindful of the duties of piety and worship,--these Brahmanas possessing the attribute of Passion,--became Kshatriyas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वधर्मवन्नु त्यजिसि कामभोगगळ प्रेमी, तीक्ष्णस्वभावद, क्रोधी मत्तु साहसकर्मगळन्नु इष्टपडुववर शरीरगळु ई कारणगळिंद कॆंपुबण्णवन्नु ताळितु मत्तु अंथह ब्राह्मणरु क्षत्रियभाववन्नु पडॆदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामभोगप्रियास्तीक्ष्णाः क्रोधनाः प्रियसाहसाः ।  
@@ -369,6 +429,11 @@ They that became fond of indulging in desire and enjoying pleasures, possessed o
 <details><summary>Ganguli</summary>
 
 Those Brahmanas again who, without attending to the duties laid down for them, became possessed of both the attributes of Goodness and Passion, and took to the professions of cattle-rearing and agriculture, became Vaisyas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वधर्मगळन्नु अनुष्ठानमाडदे गोपालनॆ मत्तु कृषिगळिंद उपजीवनवन्नु नडॆसुववर शरीरवु हळदी बण्णवन्नु तळॆयितु मत्तु अंतह ब्राह्मणरु वैश्यत्ववन्नु पडॆदुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -401,6 +466,11 @@ Those Brahmanas again who, without attending to the duties laid down for them, b
 Those Brahmanas again that became fond of untruth and injuring other creatures, possessed of cupidity,--engaged in all kinds of acts for a living, and fallen away from purity of behaviour, and thus wedded to the attribute of Darkness, became Sudras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव ब्राह्मणरु शौच मत्तु सदाचारभ्रष्टरागि हिंसॆ मत्तु सुळ्ळिनल्लि आसक्तरागि लोभवशरागि ऎल्लकर्मगळिंदलू जीवनवन्नु नडॆसिदरो अवर शरीरवु कप्पु बण्णवन्नु ताळितु मत्तु अवरु शूद्रत्ववन्नु पडॆदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिंसानृतप्रिया लुब्धाः सर्वकर्मोपजीविनः ।  
@@ -429,6 +499,11 @@ Those Brahmanas again that became fond of untruth and injuring other creatures, 
 <details><summary>Ganguli</summary>
 
 Separated by these occupations, Brahmanas, falling away from their own order, became members of the other three orders. All the four orders, therefore, have always the right to the performance of all pious duties and of sacrifices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंतह कर्मगळिंदले ब्राह्मणरु वर्णांतरवन्नु हॊंदिदरु. आदरॆ अवरिगॆ नित्यधर्मानुष्ठान मत्तु यज्ञक्रियॆगळन्नु निषेधिसिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -461,6 +536,11 @@ Separated by these occupations, Brahmanas, falling away from their own order, be
 Even thus were the four orders at first created equal by Brahman who ordained for all of them (the observances disclosed in) the words of Brahma (in the Vedas). Through cupidity alone, many fell away, and became possessed by ignorance. The Brahmanas are always devoted to the scriptures on Brahma; and mindful of vows and restraints, are capable of grasping the conception of Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नाल्कु वर्णगळुंटादाग अवरिगागि ब्रह्मनु मॊदलु ब्राह्मी सरस्वति वेदवाणियन्नु प्रकटिसिदनु. आदरॆ लोभविशेषद कारण अज्ञानभाववन्नु हॊंदिदवरु वेदाध्ययनद अनधिकारिगळागिबिट्टरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येते चतुरो वर्णा येषां ब्राह्मी सरस्वती।  
@@ -485,6 +565,11 @@ Even thus were the four orders at first created equal by Brahman who ordained fo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वेदद आज्ञानुसार ऎल्ल कार्यगळन्नू माडुव, वेदमंत्रगळन्नु स्मरिसिकॊंडिरुव, मत्तु सदा व्रतादि नियमगळन्नु पालिसुव ब्राह्मणर तपस्सु ऎंदू नष्टवागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -514,6 +599,11 @@ Even thus were the four orders at first created equal by Brahman who ordained fo
 <details><summary>Ganguli</summary>
 
 Their penances therefore, never go for nothing. They amongst them are not Brahmanas that are incapable of understanding that every created thing is Supreme Brahma. These, falling away, became members of diverse (inferior) orders.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई संपूर्ण सृष्टियन्नू परब्रह्म परमात्मन रूपवॆंदु तिळियदे इरुववरिगॆ ब्राह्मणरॆंदु करॆयल्पडलु अधिकारविल्ल. इंथवरु बहुविधद अन्य योनिगळल्लि जन्मताळबेकागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -546,6 +636,11 @@ Their penances therefore, never go for nothing. They amongst them are not Brahma
 Losing the light of knowledge, and betaking themselves to an unrestrained course of conduct, they take birth as Pisachas and Rakshasas and Pretas and as individuals of diverse Mleccha species. The great Rishis who at the beginning sprang into life (through Brahman's Will) subsequently created, by means of their penances, men devoted to the duties ordained for them and attached to the rites laid down in the Eternal Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ज्ञानविज्ञानविहीनराद स्वेच्छाचारिगळु पिशाचि, राक्षस, प्रेत मत्तु नानाविधद म्लेच्छजातिगळवरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिशाचा राक्षसाः प्रेता विविधा म्लेच्छजातयः।  
@@ -576,6 +671,11 @@ Losing the light of knowledge, and betaking themselves to an unrestrained course
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदिन ऋषिगळु तम्म तपस्सिन बलदिंद ब्राह्मणसंस्कार संपन्न, स्वधर्मदंतॆ माडबेकॆंब निश्चयवुळ्ळ संतानगळन्ने सृष्टिसिदरु. बेरॆयवरु इतररिंद सृष्टिसल्पट्टरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -615,6 +715,11 @@ That other Creation, however, which is eternal and undecaying, which is based up
 [^g12_12_188_3_n1]: The distinction here laid down seems to be this: the eternal creation is due to the yoga or mental action of the Primeval Deity. That creation which we behold is the result of the penances of those sages who were first created. Perhaps, what is intended to be said is that the principle of life, of life proceeding from life, and primal matter with space, etc., are all due to the fiat of God; while all visible and tangible objects, resulting from the action of those principles and from primal matter and space, are attributable to the ancient sages.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्ममूलवू, अक्षरवू, अविकारियू मत्तु धर्मतंत्रवन्ने आश्रयिसिरुव ई सृष्टियु आदिदेव ब्रह्मन मनस्सिनिंद उत्पन्नवागिरुवुदरिंद  इदन्नु मानसी सृष्टि ऎंदु हेळुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदिदेवसमुद्भूता ब्रह्ममूलाक्षयाव्यया ।  
@@ -624,6 +729,11 @@ That other Creation, however, which is eternal and undecaying, which is based up
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 किंतु जो सृष्टि आदिदेव ब्रह्माके मनसे उत्पन्न हुई है, जिसके जड़-मूल केवल ब्रह्माजी ही हैं तथा जो अक्षय, अविकारी एवं धर्ममें तत्पर रहनेवाली है, वह सृष्टि मानसी कहलाती है॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि भृगुभरद्वाजसंवादे वर्णविभागकथन ऎन्नुव नूराऎंभत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

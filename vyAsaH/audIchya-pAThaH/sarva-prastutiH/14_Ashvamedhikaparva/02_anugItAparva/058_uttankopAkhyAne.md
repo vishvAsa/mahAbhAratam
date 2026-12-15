@@ -14,6 +14,11 @@ title_full = "058 कुण्डल लेकर उत्तंकका ल�
 
 कुण्डल लेकर उत्तंकका लौटना, मार्गमें उन कुण्डलोंका अपहरण होना तथा इन्द्र और अग्निदेवकी कृपासे फिर उन्हें पाकर गुरुपत्नीको देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सौदासनिंद कुरुहिन मातन्नु मदवंतिगॆ हेळि अवळिंद उत्तंकनु कुंडलगळन्नु पडॆदुदु (1-3). तन्नल्लि सौहार्दतॆयिंद मातनाडिद उत्तंकनिगॆ पुनः नीनु नन्नल्लिगॆ बरुवुदु निनगॆ क्षेमकरवल्ल ऎंदु कळुहिसिदुदु (4-16). उत्तंकनु कुंडलगळन्नु तॆगॆदुकॊंडु प्रयाणिसुत्तिरुवाग नागनिंद अवुगळ अपहरण (17-23). भूमियन्नु अगॆयलु प्रयत्निसुत्तिद्द उत्तंकनिगॆ इंद्रन सहाय (24-33). पाताळलोकक्कॆ होद उत्तंकनिगॆ अग्निय सहायदिंद कुंडलगळु पुनः दॊरकिदुदु (34-53). अवनु कुंडलगळन्नु गुरुपत्निगॆ नीडिदुदु (54-56).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "058 कुण्डल लेकर उत्तंकका ल�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Utanka, coming back to king Saudasa who was always well-disposed towards all his friends, solicited him for some sign (to convince Madayanti of the fact of his being really commissioned by the king). That foremost one of Ikshwaku's race then gave him a sign.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “उत्तंकनु मित्रसह सौदासन बळिहोगि गुरुतन्नु केळिदनु. आ इक्ष्वाकुकुवरनु अवनिगॆ गुरुतॊंदन्नु कॊट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Saudasa said, 'This my present condition is intolerable. I do not behold any refuge. Knowing this to be my wish, do thou give away the jewelled ear-rings.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सौदासनु हेळिदनु: “नन्न ई गतियु क्षेमकरवादुदेनू अल्ल. आदरू बेरॆ याव गतियन्नू काणॆ. ई नन्न अभिप्रायवन्नु तिळिदुकॊंडु मणिकुंडलगळन्नु कॊडु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैवैषा गतिः क्षेम्या न चान्या विद्यते गतिः।  
@@ -101,6 +116,11 @@ Thus addressed by the king, Utanka went back to the queen and reported to her th
 [^g14_14_58_2_n1]: These words of the king are intended to be reported to his queen who would understand the allusion. The sense is this: cursed by Vasishtha, I have become a cannibal. My condition is intolerable. By this gift of the ear-rings to a deserving Brahmana, much merit may arise. That merit may relieve me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु केळि उत्तंकनु पतिय वाक्यवन्नु मदयंतिगॆ हेळिदनु. अदन्नु केळुत्तले अवळु अवनिगॆ मणिकुंडलगळन्नु कॊट्टळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तस्तामुत्तङ्कस्तु भर्तुर्वाक्यमथाब्रवीत् ।  
@@ -120,6 +140,11 @@ Thus addressed by the king, Utanka went back to the queen and reported to her th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ कुंडलगळन्नु पडॆदुकॊंडु उत्तंकनु राज सौदासनल्लिगॆ होगि पुनः अवनिगॆ केळिदनु: “पार्थिव! निन्न आ गूढवचनद अर्थवेनॆंदु केळ बयसुत्तेनॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +176,11 @@ Thus addressed by the king, Utanka went back to the queen and reported to her th
 "Saudasa said, 'Kshatriyas are seen to honour the Brahmanas from the very beginning of the creation. Towards the Brahmanas, however, many offences arise (on the part of Kshatriyas). As regards myself, I am always bent in humility before them. I am overtaken by a calamity through a Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सौदासनु हेळिदनु: “सृष्टिय प्रारंभदिंदलू क्षत्रियरु विप्ररन्नु पूजिसुत्ता बंदिद्दारॆ. आदरू विप्ररु नम्मल्लि अनेक दोषगळन्नु हुट्टिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजानिसर्गाद् विप्रान् वै क्षत्रियाः पूजयन्ति ह।  
@@ -174,6 +204,11 @@ _सौदास बोले—_ ब्रह्मन्! क्षत्र�
 <details><summary>Ganguli</summary>
 
 Possessed of Madayanti, I do not see any other refuge.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानू कूड द्विजरन्नु पूजिसुत्तिद्दॆनु. आदरॆ विप्रनिंदले ई दोषवन्नु पडॆदुकॊंडिद्देनॆ. मदयंतियन्नु बिट्टु बेरॆ याव सहायकरन्नू नानु काणुत्तिल्ल. द्विजोत्तम! ई परिस्थितियल्लि स्वर्गद्वारक्कॆ होगलु दानवॊंदे मार्गवल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -223,6 +258,11 @@ Indeed, O foremost of all persons having of a high goal, I do not behold any oth
 [^g14_14_58_3_n1]: This also is an allusion to the dreadful curse of Vasishtha. The king refers to Madayanti as his only refuge. She may save him by doing an act or special merit, viz., giving away her costly ear-rings to a truly deserving Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजातियवरिगॆ विरुद्धवागिद्दवनु, अदरल्लू विशेषवागि राजनु, ई नरलोकदल्लियू अथवा मरणद नंतरवू सुखदिंदिरलु शक्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि राज्ञा विशेषेण विरुद्धेन द्विजातिभिः।  
@@ -246,6 +286,11 @@ Indeed, O foremost of all persons having of a high goal, I do not behold any oth
 <details><summary>Ganguli</summary>
 
 "Utanka said, 'O king, I shall certainly act according to my promise.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निनगिष्टवागिरुव ई मणिकुंडलगळन्नु कॊट्टिद्देनॆ. इंदु नीनु माडबेकादुदन्नु माडि ऒप्पंदवन्नु सफलगॊळिसु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -278,6 +323,11 @@ Indeed, O foremost of all persons having of a high goal, I do not behold any oth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तंकनु हेळिदनु: “राजन्! हागॆये माडुत्तेनॆ. पुनः निन्न वशदल्लि बरुत्तेनॆ. परंतप! निन्नल्लि यावुदो ऒंदु प्रश्नॆयन्नु केळुवुदू बाकियिदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -320,6 +370,11 @@ I shall truly come back and place myself under thy power. There is, however, a q
 "Utanka said, 'Those who are skilled in the rules of duty say that Brahmanas are of restrained speech.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सौदासनु हेळिदनु: “विप्र! निन्न अपेक्षॆयंतॆ केळु. अदक्कॆ उत्तरिसुत्तेनॆ. निन्न संशयवन्नु निवारिसुत्तेनॆ. अदर कुरितु विचारिसबेकागिल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रूहि विप्र यथाकामं प्रतिवक्तास्मि ते वचः।  
@@ -352,6 +407,11 @@ _सौदासने कहा—_ विप्रवर! आप इच्छ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तंकनु हेळिदनु: “धर्मनैपुण्यवन्नु कंडवरु मातिनल्लि संयमविरुववनन्नु मित्रनॆंदू मित्रनिगॆ प्रतिकूलवागि नडॆदुकॊळ्ळुववनन्नु कळ्ळनॆंदू हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राहुर्वाक्‌संयतं विप्रं धर्मनैपुणदर्शिनः ।  
@@ -377,6 +437,11 @@ _उत्तंकने कहा—_ राजन्! धर्मनिप�
 One who behaves wrongly towards friends is regarded as vile as a thief.' Thou, again, O king, hast become my friend today. Do thou then, O foremost of men, give me such counsel as is approved by the wise. As regards myself, I have now obtained the fruition of my wishes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! इंदु नीनु नन्नॊडनॆ मित्रत्ववन्नु हॊंदिरुवॆ. बुद्धिवंतरल्लि श्रेष्ठने! आदुदरिंद नीनु ननगॆ उत्तम बुद्धियन्नु नीडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भवान् मित्रतामद्य सम्प्राप्तो मम पार्थिव।  
@@ -396,6 +461,11 @@ One who behaves wrongly towards friends is regarded as vile as a thief.' Thou, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न ऒंदु उद्देशदिंद इंदु नानु निन्न बळि बंदिद्देनॆ. नरभक्षकनागिरुव निन्न बळि पुनः बरुवुदु ननगॆ क्षेमकरवादुदे अथवा अल्लवे ऎन्नुवुदन्नु हेळु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -431,6 +501,11 @@ Thou, again, art a cannibal. Is it proper for me to come back to thee or not?' [
 "Saudasa said, 'If it is proper (for me), O foremost of superior Brahmanas, to say what thou askest, I should then, O best of regenerate ones, tell thee that thou shouldst never come back to me. O perpetuator of Bhrigu's race, by acting even thus, thou wilt attain to what is beneficial to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सौदासनु हेळिदनु: “द्विजवरोत्तम! द्विजश्रेष्ठ! ई विषयदल्लि उचितवादुदन्ने हेळबेकॆंदादरॆ याव कारणक्कू नीनु पुनः नन्न बळि बरबारदु ऎंदे हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षमं चेदिह वक्तव्यं तव द्विजवरोत्तम।  
@@ -450,6 +525,11 @@ _सौदासने कहा—_ द्विजश्रेष्ठ! य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भृगुकुलोद्वह! हीगॆ माडुवुदरल्लिये निन्न श्रेयस्सन्नु काणुत्तेनॆ. विप्र! पुनः नीनु इल्लिगॆ बंदरॆ सायुत्तीयॆ ऎन्नुवुदरल्लि संशयविल्ल.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -481,6 +561,11 @@ _सौदासने कहा—_ द्विजश्रेष्ठ! य�
 If thou comest back, O learned Brahmana, thou wilt surely meet with death.'
 
 "Vaisampayana continued, 'Thus addressed by the intelligent king in respect of what was beneficial for him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजनिंद हीगॆ हितकरवाद बुद्धिमातन्नु केळि राजनिंद अनुज्ञॆयन्नु पडॆदु उत्तंकनु अहल्यॆय बळि हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -515,6 +600,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Utanka took leave of the monarch and set out for the presence of Ahalya. Desirous of doing what was agreeable to the wife of his preceptor, he took the ear-rings with him and set out with great speed for reaching the retreat of Gautama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुपत्निगॆ प्रियकरवागिद्द आ दिव्य कुंडलगळन्नु हिडिदुकॊंडु अवनु महा वेगदिंद गौतमन आश्रमद कडॆ प्रयाणिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहीत्वा कुण्डले दिव्ये गुरुपत्न्याः प्रियंकरः।  
@@ -546,6 +636,11 @@ Utanka took leave of the monarch and set out for the presence of Ahalya. Desirou
 Protecting them even in the manner directed by Madayanti, that is, binding them within the folds of his black deer-skin, he proceeded on his way.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवुगळ रक्षणॆयन्नु हेगॆ माडबेकॆंदु मदयंतियु हेळिद्दळो हागॆये कुंडलगळन्नु कृष्णाजिनदल्लि कट्टि कॊंडॊय्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा तयो रक्षणं च मदयन्त्याभिभाषितम्।  
@@ -573,6 +668,11 @@ Protecting them even in the manner directed by Madayanti, that is, binding them 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हसिविनिंद बळलिद अवनु हण्णुगळ भारगळिंद कूडिद्द यावुदो ऒंदु बिल्ववृक्षवन्नु कंडनु. हसिदिद्द अवनु आ मरवन्नु हत्तिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -639,6 +739,11 @@ After he had proceeded for some distance, he became afflicted by hunger.
 He there beheld a Vilwa tree bent down with the weight of (ripe) fruits. He climbed that tree. Causing his deer-skin, O chastiser of foes, to hang on a branch, that foremost of regenerate persons then began to pluck some fruits. While he was employed in plucking those fruits with eyes directed towards them, some of them fell, O king, on that deerskin in which those ear-rings had been carefully tied by that foremost of Brahmanas. With the strokes of the fruits, the knot became untied. Suddenly that deer-skin, with the ear-rings in it, fell down. When the knot being unfastened, the deer-skin fell down on the ground, a snake who was there beheld those jewelled ear-rings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! आ मरद रॆंबॆगे द्विजवरनु कुंडलगळन्नु कट्टिद्द कृष्णाजिनवन्नू कट्टिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बिल्वप्रहारैस्तस्याथ व्यशीर्यद् बन्धनं ततः ॥ २३ ॥  
@@ -672,6 +777,13 @@ He there beheld a Vilwa tree bent down with the weight of (ripe) fruits. He clim
 That snake belonged to the race of Airavata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सडिलागि कट्टिद्द आ कृष्णाजिनवु नॆलद मेलॆ बिद्दितु. आग आ मणिकुंडलगळन्नु सर्पवॊंदु नोडितु.
+
+ऐरावतकुलोत्पन्न आ सर्पवु शीघ्रदल्लिये आ कुंडलगळन्नु तन्न हल्लुगळिंद कच्चिकॊंडु हुत्तद बिलवन्नु हॊक्कितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशीर्णबन्धने तस्मिन् गते कृष्णाजिने महीम् ॥ २४ ॥  
@@ -702,6 +814,11 @@ That snake belonged to the race of Airavata.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ सर्पवु कुंडलगळन्नु अपहरिसिकॊंडु होगुत्तिरुवुदन्नु कंडु परम कुपितनाद उत्तंकनु दुःख-उद्वेगगळॊंदिगॆ आ मरदिंद कॆळक्कॆ हारिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -737,6 +854,11 @@ That snake belonged to the race of Airavata.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्रोध-रोषगळिंद अंगगळु उरियुत्तिद्द आ द्विजपुंगवनु ऒंदु  मरद कोलन्नु तॆगॆदुकॊंडु हुत्तवन्नु अगॆय तॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहानि त्रिंशदव्यग्रः पञ्च चान्यानि भारत।  
@@ -760,6 +882,11 @@ That snake belonged to the race of Airavata.
 <details><summary>Ganguli</summary>
 
 With great promptness he took up the ear-rings in his mouth and then entered an anthill. Beholding the ear-rings taken away by that snake, Utanka, filled with wrath and in great anxiety of mind, came down from the tree. Taking his staff he began to pierce that anthill.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सहिसलसाध्यवाद अवन वेगवन्नु सहिसलारदे वसुंधरॆयु मरद कोलिनिंद गायगॊंडु अत्यंत आतुरळागि नडुगिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -787,6 +914,11 @@ With great promptness he took up the ear-rings in his mouth and then entered an 
 <details><summary>Ganguli</summary>
 
 That best of Brahmanas, burning with wrath and the desire for revenge, ceaselessly employed himself for five and thirty days in that task.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आ विप्रर्षियु नागलोकक्कॆ दारियन्नु माडुव निश्चयदिंद भूमियन्नु अगॆयुत्तिरुवाग कुदुरॆगळन्नु कट्टिद रथदल्लि महातेजस्वि वज्रपाणि इंद्रनु आ प्रदेशक्कॆ बंदु द्विजोत्तमनन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -831,6 +963,13 @@ The goddess Earth, unable to bear the force of Utanka's walking staff and with b
 "Vaisampayana said, 'When the thunder-armed Indra failed to divert Utanka from his purpose, he united the latter's walking staff with the force of thunder. Then, O Janamejaya, the Earth, opening with those strokes having the force of thunder, yielded a way to the (nether) regions inhabited by the Nagas. By that path Utanka entered the world of Nagas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन दुःखदिंद दुःखितनाद ब्राह्मणन वेषवन्नु धरिसि अवनु उत्तंकनिगॆ हेळिदनु: “मगू! निनगॆ इदन्नु माडिमुगिसलु शक्यविल्ल!
+
+इल्लिंद नागलोकवु सहस्रारु योजन दूरदल्लिदॆ. ई मरद कोलिनिंद आ कॆलसवन्नु माडबल्लॆ ऎंदु ननगन्निसुवुदिल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु तं ब्राह्मणो भूत्वा तस्य दुःखेन दुःखितः।  
@@ -867,6 +1006,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तंकनु हेळिदनु: “ब्रह्मन्! द्विजोत्तम! नागलोकदिंद कुंडलगळन्नु पडॆयलु ननगॆ साध्यवागदिद्दरॆ नीनु नोडुत्तिद्दंतॆये नन्न प्राणगळन्नु तॊरॆयुत्तेनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नागलोके यदि ब्रह्मन् न शक्ये कुण्डले मया।  
@@ -892,6 +1036,11 @@ _उत्तंकने कहा—_ ब्रह्मन्! द्वि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन निश्चयवन्नु बदलायिसलु साध्यवागदिद्दाग वज्रपाणियु आ कोलिगॆ वज्रास्त्रवन्नु सेरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा स नाशकत् तस्य निश्चयं कर्तुमन्यथा।  
@@ -911,6 +1060,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! वज्रप्रहारदिंद भूमियन्नु अगॆदु अवनु नागलोकक्कॆ दारियन्नु माडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -937,6 +1091,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 He saw that that region lay extended thousands of Yojanas on all sides.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु आ मार्गदिंद नागलोकवन्नु प्रवेशिसिदनु. सहस्रारु योजनगळ नागलोकवन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेन मार्गेण तदा नागलोकं विवेश ह।  
@@ -956,6 +1115,11 @@ He saw that that region lay extended thousands of Yojanas on all sides.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाभाग! अल्लि दिव्य मणि-मुत्तुगळिंद अलंकृतवाद चिन्नद प्राकारगळन्नू, स्पटिक सोपानगळ बाविगळन्नू, शुद्धनीरिन नदिगळन्नू, अनेक पक्षिसंकुलगळिंद कूडिद्द वृक्षगळन्नू नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1007,6 +1171,11 @@ Indeed, O blessed one, it was equipt with many walls made of pure gold and decke
 There were many fine tanks of water furnished with flights of stair-cases made of pure crystal, and many rivers of clear and transparent water. He saw also many trees with diverse species of birds perching on them. That perpetuator of Bhrigu's race behold the gate of that region which was full five Yojanas high and a hundred Yojanas in width.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ भृगूद्वहनु ऐदु योजन विस्तारद मत्तु नूरु योजन उद्दवागियू इद्द नागलोकद द्वारवन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य लोकस्य च द्वारं स ददर्श भृगूद्वहः।  
@@ -1034,6 +1203,11 @@ Beholding the region of the Nagas, Utanka became very cheerless. Indeed, he, des
 "Utanka said, 'How did I know thee in the retreat of my preceptor?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! आ नागलोकवन्नु नोडि उत्तंकनु दीननादनु. कुंडलगळन्नु पुनः पडॆयुवुदर कुरितु निराशनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नागलोकमुत्तङ्कस्तु प्रेक्ष्य दीनोऽभवत् तदा।  
@@ -1053,6 +1227,11 @@ Beholding the region of the Nagas, Utanka became very cheerless. Indeed, he, des
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि ऒंदु कप्पु-बिळि कूदलुगळिद्द बालद, कॆंपाद मुख-कण्णुगळ, तेजस्सिनिंद प्रज्चलिसुत्तिद्द कुदुरॆयु अवनिगॆ हेळितु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1074,6 +1253,11 @@ Beholding the region of the Nagas, Utanka became very cheerless. Indeed, he, des
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“विप्र! नन्न अपानस्थानवन्नु गट्टियागि ऊदु. अग नीनु ऐरावतसुतनु तॆगॆदुकॊंडु होद कुंडलगळन्नु पडॆयुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धमस्वापानमेतन्मे ततस्त्वं विप्र लप्स्यसे।  
@@ -1093,6 +1277,11 @@ Beholding the region of the Nagas, Utanka became very cheerless. Indeed, he, des
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्र! इदन्नु माडुवुदरल्लि यावुदे रीतिय जिगुप्सॆयन्नू ताळबेड. गौतमन आश्रमदल्लिद्दाग नीनु हीगॆ माडिद्दॆ ऎन्नुवुदन्नु नॆनपिसिको!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1122,6 +1311,11 @@ Beholding the region of the Nagas, Utanka became very cheerless. Indeed, he, des
 <details><summary>Ganguli</summary>
 
 Indeed, I wish to hear how I did in those days what thou biddest me do now.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तंकनु हेळिदनु: “उपाध्यायन आश्रमदल्लिद्दाग हिंदॆ नानु हीगॆ ऊदिद्दॆनु ऎन्नुवुदु निनगॆ हेगॆ तिळियितु? अदन्नु केळलु बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1156,6 +1350,13 @@ _उत्तंकने पूछा—_ गुरुदेवके आश्
 "The steed said, 'Know, O learned Brahmana, that I am the preceptor of thy preceptor, for I am the blazing Jatavedas (deity of fire). By thee I was often worshipped for the sake of thy preceptor, O child of Bhrigu's race, duly and with a pure heart and body. For that reason I shall accomplish what is for thy good. Do my bidding without delay.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुदुरॆयु हेळितु: “वत्स! निन्न गुरुविगू गुरुवाद प्रज्वलिसुव जातवेदसनॆंदु नन्नन्नु तिळि. सदा नीनु नन्नन्नु गुरुविन सलुवागि पूजिसुत्तिद्दॆ.
+
+विप्र! भृगुनंदन! शुचियागिद्दु सततवू नन्नन्नु पूजिसुत्तिद्द निनगॆ श्रेयस्सन्नुंटुमाडुत्तेनॆ. तडमाडदे नानु हेळिद हागॆ माडु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरोर्गुरुं मां जानीहि ज्वलनं जातवेदसम्।  
@@ -1181,6 +1382,11 @@ _घोड़ेने कहा—_ ब्रह्मन्! मैं तु�
 <details><summary>Ganguli</summary>
 
 Thus addressed by the deity of fire, Utanka did as he was directed. The deity then, gratified with him, blazed up for consuming everything.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु उत्तंकनु चित्रभानुवु बयसिदंतॆये माडिदनु. आग प्रीतनाद घृतार्चियु नागलोकवन्नु सुडलु उरिदु प्रज्चलिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1214,6 +1420,11 @@ Thus addressed by the deity of fire, Utanka did as he was directed. The deity th
 From the pores of his body, O Bharata, in consequence of his very nature, a thick smoke issued threatening terrors to the world of Nagas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अवनु ऊदुत्तिद्दंतॆये कुदुरॆय रोमकूपगळिंद दट्टवाद हॊगॆयु हॊरहॊम्मि, नागलोकक्के भयवन्नुंटुमाडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽस्य रोमकूपेभ्यो धम्यतस्तत्र भारत।  
@@ -1242,6 +1453,11 @@ From the pores of his body, O Bharata, in consequence of his very nature, a thic
 <details><summary>Ganguli</summary>
 
 With that mighty and wide-spreading smoke, O Bharata, everything became enveloped in gloom, so that nothing, O king, could any longer be seen in the world of the Nagas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! महाराज! क्षण-क्षणक्कू हॆच्चागुत्तिद्द आ हॊगॆयिंद नागलोकदल्लि एनू काणदंतायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1277,6 +1493,13 @@ With that mighty and wide-spreading smoke, O Bharata, everything became envelope
 Cries of woe were heard throughout the mansions of the Airavatas, uttered by the Nagas headed by Vasuki, O Janamejaya. Enveloped by that smoke, the palaces could no longer be seen, O Bharata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! ऐरावतन अरमनॆयल्लिद्द वासुकिये मॊदलाद नागगळॆल्लरल्लि हाहाकारवुंटायितु.
+
+भारत! हॊगॆयिंद आवृतवाद अरमनॆगळु मंजिनिंद मुच्चल्पट्ट वन-गिरिगळंतॆ कळाहीनवादवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हाहाकृतमभूत् सर्वमैरावतनिवेशनम् ।  
@@ -1307,6 +1530,11 @@ Cries of woe were heard throughout the mansions of the Airavatas, uttered by the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हॊगॆतुंबि कॆंपागिद्द कण्णुगळ मत्तु बॆंकिय बिसियिंद परितपिसुत्तिद्द अवरु अतितेजस्वि भार्गवन निश्चयवेनॆंदु तिळियलु अवन बळि बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते धूमरक्तनयना वह्नितेजोऽभितापिताः ।  
@@ -1332,6 +1560,11 @@ Cries of woe were heard throughout the mansions of the Airavatas, uttered by the
 These resembled woods and hill overwhelmed by a thick forest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ उग्र तेजस्वी महर्षिय निश्चयवन्नु केळि संभ्रांतमनस्कराद अवरॆल्लरू अवनन्नु यथाविधियागि पूजिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा च निश्चयं तस्य महर्षेरतितेजसः।  
@@ -1355,6 +1588,11 @@ These resembled woods and hill overwhelmed by a thick forest.
 <details><summary>Ganguli</summary>
 
 With eyes that were red in consequence of that smoke, and afflicted by the energy of the deity of fire, the Nagas came out of their mansions to the high-souled son of Bhrigu's race for ascertaining what was the matter. Having heard what the matter was from that ascetic of immeasurable energy, all the Nagas, with fear depicted on their eyes, offered him their worship according to due forms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! करुणिसु!” ऎंदु वृद्ध-बालरिंद हिडिदु ऎल्ल नागगळू कैमुगिदु तलॆबागि केळिकॊंडवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1388,6 +1626,11 @@ With eyes that were red in consequence of that smoke, and afflicted by the energ
 Indeed, all the Nagas placing the old and the young one's before them, bowed unto him with their heads and joining their hands addressed him, saying, 'Be gratified with us, O holy one!' Having gratified that Brahmana and offered him water to wash his feet and the ingredients of the Arghya (for honouring him), the Nagas gave him those celestial and highly-adored ear-rings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पाद्य-अर्घ्य-नैवेद्यगळिंद ब्राह्मणनन्नु तृप्तिगॊळिसि पन्नगगळु आ परमार्चित दिव्य कुंडलगळन्नु अवनिगॆ ऒप्पिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसाद्य ब्राह्मणं ते तु पाद्यमर्घ्यं निवेद्य च।  
@@ -1411,6 +1654,11 @@ Indeed, all the Nagas placing the old and the young one's before them, bowed unt
 <details><summary>Ganguli</summary>
 
 Thus honoured by them, Utanka of great prowess, circumambulating the deity of fire, started for the retreat of his preceptor.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नागगळिंद पूजितनाद प्रतापवान् उत्तंकनु अग्निगॆ प्रदक्षिणॆ माडि गुरुगृहक्कॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1442,6 +1690,11 @@ Thus honoured by them, Utanka of great prowess, circumambulating the deity of fi
 <details><summary>Ganguli</summary>
 
 Indeed, repairing quickly to Gautama's asylum, O king, he presented those ear-rings unto the wife of his preceptor, O sinless one.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अनघ! त्वरॆमाडि गौतमन आश्रमक्कॆ होगि अवनु आ दिव्य कुंडलगळन्नु गुरुपत्निगॆ नीडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1500,6 +1753,11 @@ That best of Brahmanas also told his preceptor everything about Vasuki and the o
 It was even thus, O Janamejaya, that the high-souled Utanka, having wandered through the three worlds, fetched those jewelled ear-rings (for his preceptor's wife).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! हीगॆ आ महात्मनु मूरुलोकगळन्नू संचरिसि दिव्य मणिकुंडलगळन्नु तंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं महात्मना तेन त्रील्लोँकान् जनमेजय।  
@@ -1531,6 +1789,11 @@ It was even thus, O Janamejaya, that the high-souled Utanka, having wandered thr
 Of such prowess, O chief of Bharata's race, was the ascetic Utanka. So austere were the penances with which he was endued. I have thus told thee what thou hadst asked me.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! नीनु केळिद आ परम तपस्सिनिंद युक्तनागिद्द उत्तंकनु इष्टु प्रभावशालियागिद्दनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवंप्रभावः स मुनिरुत्तङ्को भरतर्षभ।  
@@ -1540,6 +1803,11 @@ Of such prowess, O chief of Bharata's race, was the ascetic Utanka. So austere w
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतश्रेष्ठ! उत्तंक मुनि, जिनके विषयमें तुम मुझसे पूछ रहे थे, ऐसे ही प्रभावशाली और महान् तपस्वी थे॥६१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि उत्तंकोपाख्यान ऎन्नुव ऐवत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

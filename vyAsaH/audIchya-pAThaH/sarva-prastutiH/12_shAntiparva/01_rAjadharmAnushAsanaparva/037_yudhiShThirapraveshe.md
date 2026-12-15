@@ -14,6 +14,11 @@ title_full = "037 व्यासजी तथा भगवान् श्र�
 
 व्यासजी तथा भगवान् श्रीकृष्णकी आज्ञासे महाराज युधिष्ठिरका नगरमें प्रवेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरन हस्तिनापुर प्रवेश (1-49).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "037 व्यासजी तथा भगवान् श्र�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Tell me, O grandfather, what food is clean and what unclean, what gift is praiseworthy, and who should be considered deserving and who undeserving (of gifts).'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भगवन्! महामुने! द्विजश्रेष्ठ! राजधर्मगळन्नू चातुर्वर्णगळ धर्मगळन्नू संपूर्णवागि विस्तारवागि केळ बयसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _युधिष्ठिर बोले—_ भगवन्! महामु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महीक्षितनागि नानु आपत्कालगळल्लि याव नीतिगळन्नु बळसबेकु? धर्मद मार्गवन्ने अनुसरिसि नानु हेगॆ ई भूमियन्नु जयिसबल्लॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आपत्सु च यथा नीतिः प्रणेतव्या द्विजोत्तम।  
@@ -78,6 +93,11 @@ _युधिष्ठिर बोले—_ भगवन्! महामु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भक्ष्य-अभक्ष्यगळिंद कूडिद प्रायश्चित्त प्रकरणवु नन्नल्लि कुतूहलवन्नुंटुमाडिदॆ. अदन्नु केळि ननगॆ हर्षवू आगुत्तिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -103,6 +123,11 @@ _युधिष्ठिर बोले—_ भगवन्! महामु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्माचरणॆ मत्तु राज्याडळित इवॆरडू नित्यवू ऒंदक्कॊंदु विरोधवागिये इरुत्तवॆ. इदन्ने सदा चिंतिसुत्तिरुव नानु ऒम्मॊम्मॆ मोहितनागुत्तेनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +159,11 @@ _युधिष्ठिर बोले—_ भगवन्! महामु�
 "Vyasa said, 'In this connection is cited the old account of a discourse between the ascetics and that lord of creation, viz., Manu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग महातेजस्वि वेदविदरल्लि श्रेष्ठ व्यासनु सर्वज्ञ पुरातन नारदनन्नु नोडि युधिष्ठिरनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच महाराज व्यासो वेदविदां वरः।  
@@ -157,6 +187,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 <details><summary>Ganguli</summary>
 
 In the Krita age, an assembly of Rishis, of rigid vows, having approached the great and puissant lord of creation, Manu, while seated at his ease, solicited him to discourse on duties, saying, 'What food should be taken, who is to be regarded a deserving person (for gifts), what gifts should be made, how should a person study, and what penances should one perform and how, and what acts should be done and what acts should not be done, O lord of creation, tell us everything about all this.' Thus addressed by them, the divine and self-born Manu said unto them, 'Listen to me as I expound the duties in brief and in detail. In regions which have not been interdicted, silent recitation (of sacred mantras, homa), fasts, knowledge of self, sacred rivers, regions inhabited by men devoted to this pious acts,--these have been laid down as acts and objects that are cleansing.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! महाबाहो! अखिल धर्मगळन्नू नीनु तिळियबयसिदुद्दादरॆ वृद्ध कुरुपितामह भीष्मन बळि होगु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -184,6 +219,11 @@ In the Krita age, an assembly of Rishis, of rigid vows, having approached the gr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ भागीरथीपुत्र सर्वज्ञ सर्वधर्मगळन्नू तिळिदुकॊंडिरुव भीष्मनु निन्न मनदल्लि नॆलॆसिरुव सर्व संशयगळन्नु निवारिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ते धर्मरहस्येषु संशयान् मनसि स्थितान्।  
@@ -205,6 +245,11 @@ In the Krita age, an assembly of Rishis, of rigid vows, having approached the gr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यार जननियु देवी दिव्य त्रिपथगा गंगानदियो, यारु इंद्रने मॊदलाद सर्व देवतॆगळन्नु साक्षात् कंडिरुवनो, आ कुरुसत्तम प्रभुवु बृहस्पतिये मॊदलाद देवर्षिगळन्नु उपचारगळिंद तृप्तिपडिसि राजनीतियन्नू, देवासुरर गुरुवाद द्विज शुक्रनिंद सर्व शास्त्रगळन्नू व्याख्यान सहितवागि तिळिदुकॊंडिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -268,6 +313,11 @@ Refusal to appropriate what is not given, gift, study (of scriptures), penance, 
 When an act is undertaken from the expectation, however doubtful, that it will produce mischief (to some one) in the future, or when an act is done whose consequence is visibly mischievous, expiation has been laid down. When an act is done from wrath or clouded judgment, then expiation should be performed by giving pain to the body, guided by precedent, by scriptures, and by reason.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महाबुद्धियु भार्गव च्यवननिंद मत्तु यतव्रत वसिष्ठनिंद वेदगळन्नु अवुगळ अंगगळॊंदिगॆ पडॆदिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भार्गवाच्च्यवनाच्चापि वेदानङ्गोपबृंहितान् ।  
@@ -287,6 +337,11 @@ When an act is undertaken from the expectation, however doubtful, that it will p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु पितामहब्रह्मन ज्येष्ठ पुत्र दीप्ततेजस्वि अध्यात्मगतिय तत्त्वगळन्नु तिळिदुकॊंडिरुव सनत्कुमारनिंद हिंदॆ शिक्षणवन्नु पडॆदिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -313,6 +368,11 @@ When an act is undertaken from the expectation, however doubtful, that it will p
 When anything, again, is done for pleasing or displeasing the mind, the sin arising therefrom may be cleansed by sanctified food and recitation of mantras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अवनु मार्कंडेय मुखेन यतिधर्मवन्नु संपूर्णवागि तिळिदुकॊंडिरुवनु. परशुरामनिंद मत्तु इंद्रनिंद अस्त्रगळन्नु पडॆदुकॊंडिरुवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मार्कण्डेयमुखात् कृत्स्नं यतिधर्ममवाप्तवान् ।  
@@ -332,6 +392,11 @@ When anything, again, is done for pleasing or displeasing the mind, the sin aris
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनागि हुट्टिद्दरू मृत्युवु अवन इच्छॆयंतॆये बरुत्तदॆ. मक्कळिल्लदवनागिद्दरू अवनिगॆ दिविय पुण्यलोकगळु दॊरॆयुत्तवॆ ऎंदु केळिद्देवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +427,11 @@ When anything, again, is done for pleasing or displeasing the mind, the sin aris
 <details><summary>Ganguli</summary>
 
 The king who lays aside (in a particular case) the rod of chastisement, should fast for one night.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुण्य ब्रह्मर्षिगळु नित्यवू यार सभासदरागि उपस्थितरागिरुत्तिद्दरो, तिळिदुकॊंडिरबेकाद ज्ञानगळल्लि यारिगॆ यावुदू तिळियदे इल्लवो, आ धर्मज्ञ धर्मद सूक्ष्म अर्थगळन्नु यथावत्तागि तिळिदुकॊंडिरुव धर्मविदुवु प्राणगळन्नु तॊरॆयुव मॊदलु नीनु अवन बळिगॆ होगु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -414,6 +484,11 @@ The king who lays aside (in a particular case) the rod of chastisement, should f
 The priest who (in a particular case) abstains from advising the king to inflict punishment, should fast for three nights as an expiation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद दीर्घप्रज्ञ महाद्युति कौंतेयनु सत्यवती सुत मातनाडुववरल्लि श्रेष्ठ व्यासनिगॆ इंतॆंदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु कौन्तेयो दीर्घप्रज्ञो महामतिः।  
@@ -444,6 +519,11 @@ The priest who (in a particular case) abstains from advising the king to inflict
 <details><summary>Ganguli</summary>
 
 The person who, from grief, attempts to commit suicide by means of weapons, should fast for three nights. There is no expiation for them that cast off the duties and practices of their order and class, country, and family, and that abandon their very creed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“रोमांचनगॊळ्ळुवंथह ई महा बंधुवधॆयन्नु नडॆसि नानु सर्वलोकक्के पृथ्वीनाशकारकवाद अपराधवन्नॆसगिद्देनॆ. ऋजुमार्गदल्लिये होराडुत्तिद्द आ भीष्मनन्नु वंचनॆयिंद घातिगॊळिसि ईग नानु याव मुखवन्निट्टुकॊंडु धर्मद विषयवागि अवनन्नु प्रश्निसलु होगलि? अदन्नु केळुव योग्यतॆयादरू ननगॆल्लिदॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -480,6 +560,11 @@ _युधिष्ठिर बोले—_ मुने! मैं अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग चातुर्वर्णदवर हितवन्ने बयसुव महाबाहु महाद्युति यदुश्रेष्ठ कृष्णनु आ नृपतिश्रेष्ठनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तं नृपतिश्रेष्ठं चातुर्वर्ण्यहितेप्सया ।  
@@ -510,6 +595,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 When an occasion for doubt respecting what should be done arises, that should be regarded as the injunction of the scriptures which ten persons versed in Vedic scriptures or three of those that frequently recite them may declare. The bull, earth, little ants, worms generated in dirt, and poison, should not be eaten by Brahmanas. They should not also eat fishes that have no scales, and four-footed aquatic animals like frogs and others, except the tortoise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नृपोत्तम! निर्बंधपूर्वकवागि ई रीति शोकपडुवुदु निनगॆ सरियल्ल. भगवान् व्यासनु हेळिदंतॆये माडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेदानीमतिनिर्बन्धं शोके त्वं कर्तुमर्हसि।  
@@ -533,6 +623,11 @@ _भगवान् श्रीकृष्ण बोले—_ नृपश्
 <details><summary>Ganguli</summary>
 
 Water-fowls called Bhasas, ducks, Suparnas, Chakravakas, diving ducks, cranes, crows, shags, vultures, hawks, owls, as also all four-footed animals that are carnivorous and that have sharp and long teeth, and birds, and animals having two teeth and those having four teeth, as also the milk of the sheep, the she-ass, the she-camel, the newly-calved cow, woman and deer, should not be taken by a Brahmana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! बेसगॆय कॊनॆयल्लि जनरु मळॆगागि पर्जन्यनन्नु हेगो हागॆ ई ब्राह्मणरु मत्तु महातेजस्वी सहोदररु निन्नन्ने उपासिसुत्तिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -565,6 +660,11 @@ Water-fowls called Bhasas, ducks, Suparnas, Chakravakas, diving ducks, cranes, c
 Besides this, the food that has been offered to the man, that which has been cooked by a woman who has recently brought forth a child, and food cooked by an unknown person, should not be eaten. The milk also of a cow that has recently calved should not be taken.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! अळिदुळिद राजरॆल्लरू मत्तु निन्न राष्ट्र कुरुजांगलद नाल्कू वर्णदवरू इल्लिगॆ बंदु सेरिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतशिष्टाश्च राजानः कृत्स्नं चैव समागतम्।  
@@ -590,6 +690,11 @@ Besides this, the food that has been offered to the man, that which has been coo
 <details><summary>Ganguli</summary>
 
 If a Brahmana takes food that has been cooked by a Kshatriya, it diminishes his energy; if he takes the food provided by a Sudra, it dims his Brahmanic lustre; and if he takes the food provided by a goldsmith or a woman who has neither husband nor children it lessens the period of his life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! अमित्रघ्न! ई महात्म ब्राह्मणर संतोषक्कागि, अमित तेजस्वि गुरु व्यासन नियोगदंतॆ, द्रौपदिये मॊदलाद नम्म सुहृदयरिगॆ संतोषवागुवंतॆ माडु. लोकक्कॆ हितवन्नुंटुमाडु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -624,6 +729,12 @@ If a Brahmana takes food that has been cooked by a Kshatriya, it diminishes his 
 The food provided by a usurer is equivalent to dirt, while that provided by a woman living by prostitution is equivalent to semen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णनु हीगॆ हेळलु राजीवलोचन राजा महातपस्वि
+युधिष्ठिरनु सर्वलोकगळ हितक्कागि कुळितल्लिंद मेलॆद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स कृष्णेन राजा राजीवलोचनः।  
@@ -653,6 +764,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ स्वयं कृष्णनिंदलू, द्वैपायननिंदलू, देवस्थाननिंदलू, अर्जुननिंदलू मत्तु इतर अनेकरिंद समाधानगॊळिसल्पट्ट नरव्याघ्र युधिष्ठिरनु मानसिक दुःख-संतापगळन्नु परित्यजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽनुनीतो नरव्याघ्र विष्टरश्रवसा स्वयम्।  
@@ -681,6 +797,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्रुतिगळ वाक्यवन्नु केळि, श्रुतिगळ कुरितु केळुवुदरल्लि विशारदनाद आ श्रुतनिधि पांडुनंदननु मनस्सन्नु हिडितदल्लिट्टुकॊंडु शांतियुतनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -714,6 +835,11 @@ The food also provided by persons that tolerate the unchastity of their wives, a
 The food provided by a person selected (for receiving gifts) at a certain stage of a sacrifice, by one who does not enjoy his wealth or make any gifts, that provided by one who sells Soma, or one who is a shoe-maker, by an unchaste woman, by a washerman, by a physician, by persons serving as watchmen, by a multitude of persons, by one who is pointed at by a whole village, by one deriving his support from keep of dancing girls, by persons wedding before their elder brothers are wedded, by professional panegyrists and bards, and by those that are gamblers, the food also which is brought with the left hand or which is stale, the food which is mixed with alcohol, the food a portion of which has been already tasted, and the food that forms the remnant of a feast, should not be taken (by a Brahmana).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर नक्षत्रगळिंद सुत्तुवरॆयल्पट्ट चंद्रमनंतॆ आ राजनु धृतराष्ट्रनन्नु मुंदॆमाडिकॊंडु तन्न पुरवन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तैः परिवृतो राजा नक्षत्रैरिव चन्द्रमाः।  
@@ -743,6 +869,13 @@ The food provided by a person selected (for receiving gifts) at a certain stage 
 Cakes, sugarcanes, potherbs, and rice boiled in sugared milk, if they have lost their relish, should not be taken. The powder of fried barley and of other kinds of fried grain, mixed with curds, if become stale with age, should not be taken. Rice boiled in sugared milk, food mixed with the tila seed, meat, and cakes, that have not been dedicated to the gods, should not be taken by Brahmanas leading a domestic mode of life, Having first gratified the gods, Rishis, guests, Pitris, and the household deities, a Brahmana leading a domestic mode of life should then take his food.
 
 A householder by living thus in his own house becomes like a person of the Bhikshu order that has renounced the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुर प्रवेशमाडुवाग धर्मज्ञ कुंतीपुत्र युधिष्ठिरनु देवतॆगळन्नू, सहस्रारु ब्राह्मणरन्नू अर्चिसिदनु.
+
+अनंतर देव सोमनु अमृतमय रथवन्नु एरुवंतॆ अवनु हॊसताद, शुभ्रवाद, कंबळि-जिनगळन्नु हॊदॆसिद्द, शुभलक्षणगळुळ्ळ बिळियाद हदिनारु ऎत्तुगळन्नु कट्टिद्द, मंत्रगळिंद अर्चितगॊंडिद्द, पुण्य महर्षिगळिंद स्तुतिसल्पडुत्तिद्द रथवन्नु एरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -779,6 +912,11 @@ A householder by living thus in his own house becomes like a person of the Bhiks
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय भीमपराक्रमि भीमनु कडिवाणगळन्नु हिडिदनु. अर्जुननु भानुवंतॆ बिळुपाद चत्रवन्नु हिडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जग्राह रश्मीन् कौन्तेयो भीमो भीमपराक्रमः।  
@@ -802,6 +940,11 @@ A householder by living thus in his own house becomes like a person of the Bhiks
 <details><summary>Ganguli</summary>
 
 A man of such behaviour, living with his wives in domesticity, earns great religious merit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन नॆत्तिय मेलॆ हिडिदिद्द आ बिळुपाद कॊडॆयु आकाशदल्लि नक्षत्रगळिंद समाकुलवाद बिळिय मोडदंतॆ प्रकाशिसुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -829,6 +972,11 @@ A man of such behaviour, living with his wives in domesticity, earns great relig
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वीरराद माद्रीपुत्ररिब्बरू चंद्रन किरणगळ प्रभॆयुळ्ळ अलंकृतवाद चामर-बीसणिगॆगळन्नु हिडिदिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चामरव्यजने त्वस्य वीरौ जगृहतुस्तदा।  
@@ -852,6 +1000,11 @@ A man of such behaviour, living with his wives in domesticity, earns great relig
 <details><summary>Ganguli</summary>
 
 No one should make a gift for the sake of acquiring fame, or from fear (of censure and the like) or unto a benefactor.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! हागॆ समलंकृतरागि रथदल्लिद्द आ ऐवरु सहोदररु पंचमहाभूतगळंतॆये काणुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -878,6 +1031,11 @@ No one should make a gift for the sake of acquiring fame, or from fear (of censu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! युयुत्सुवु महावेगद कुदुरॆगळन्नु कट्टिद्द शुभ्र रथदल्लि कुळितु पांडवाग्रजनन्नु हिंबालिसि होदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -907,6 +1065,11 @@ No one should make a gift for the sake of acquiring fame, or from fear (of censu
 <details><summary>Ganguli</summary>
 
 A virtuous man would not make gifts unto persons living by singing and dancing or unto those that are professional jesters, or unto a person that is intoxicated, or unto one that is insane, or unto a thief, or unto a slanderer, or unto an idiot, or unto one that is pale of hue, or unto one that is defective of a limb, or unto a dwarf, or unto a wicked person, or unto one born in a low and wicked family, or unto one that has not been sanctified by the observance of vows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सैन्य-सुग्रीवरन्नु कट्टिद्द हेममय रथदल्लि सात्यकियॊंदिगॆ कुळितिद्द कृष्णनु कुरुगळन्नु हिंबालिसि होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -940,6 +1103,11 @@ A virtuous man would not make gifts unto persons living by singing and dancing o
 No gift should be made to a Brahmana destitute of knowledge of the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! पार्थन ज्येष्ठ पित धृतराष्ट्रनु गांधारिय सहित मनुष्यरु हॊत्तिद्द पल्लक्कियल्लि कुळितु धर्मराजन रथद मुंभागदल्लि होगुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरयानेन तु ज्येष्ठः पिता पार्थस्य भारत।  
@@ -970,6 +1138,11 @@ No gift should be made to a Brahmana destitute of knowledge of the Vedas.
 Gifts should be made unto him only that is a Srotriya. An improper gift and an improper acceptance produce evil consequences unto both the giver and the acceptor. As a person who seeks to cross the ocean with the aid of a rock or a mass of catechu sinks along with his support, even so the giver and the acceptor (in such a case) both sink together.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंति, कृष्णॆ द्रौपदि मत्तु ऎल्ल कुरुस्त्रीयरु विदुरननन्नु मुंदिट्टुकॊंडु तमतमगॆ योग्यवाद पल्लक्किगळल्लि कुळितु होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरुस्त्रियश्च ताः सर्वाः कुन्ती कृष्णा तथैव च।  
@@ -989,6 +1162,11 @@ Gifts should be made unto him only that is a Srotriya. An improper gift and an i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवर हिंदॆ अनेक समलंकृत रथगळू, आनॆगळू, पदातिगळू मत्तु कुदुरॆगळू सागुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1017,6 +1195,11 @@ As a fire that is covered with wet fuel does not blaze forth, even so the accept
 As water in a (human skull) and milk in a bag made of dog-skin become unclean in consequence of the uncleanliness of the vessels in which they are kept even so the Vedas become fruitless in a person who is not of good behaviour. One may give from compassion unto a low Brahmana who is without mantras and vows, who is ignorant of the scriptures and who harbours envy. One may, from compassion, give unto a person that is poor or afflicted or ill. But he should not give unto such a person in the belief that he would derive any (spiritual) benefit from it or that he would earn any religious merit by it. There is no doubt that a gift made to Brahmana bereft of the Vedas becomes perfectly fruitless in consequence of the fault of the recipient. As an elephant made of wood or an antelope made of leather, even so is a Brahmana that has not studied the Vedas. All the three have nothing but names. As a eunuch is unproductive with women, as a cow is unproductive with a cow, as a bird lives in vain that is featherless, even so is a Brahmana that is without mantras. As grain without kernel, as a well without water, as libations poured on ashes, even so is a gift to a Brahmana void of learning. An unlearned Brahmana is an enemy (to all) and is the destroyer of the food that is presented to the gods and Pitris. A gift made to such a person goes for nothing. He is, therefore, like unto a robber (of other people's wealth).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग वैतालिकरु मत्तु सूत-मागधरु सुंदर वाणियल्लि स्तुतिसुत्तिरुवाग राजनु हस्तिनापुर नगरक्कॆ प्रयाणिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वैतालिकैः सूतैर्मागधैश्च सुभाषितैः।  
@@ -1036,6 +1219,11 @@ As water in a (human skull) and milk in a bag made of dog-skin become unclean in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हृष्ट-पुष्ट जनरिंदलू जयघोषमाडुत्तिद्द जनरिंदलू समाकुलवागिद्द आ महाबाहुविन प्रयाणवु भुवियल्लिये अप्रतिमवागित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1067,6 +1255,11 @@ As water in a (human skull) and milk in a bag made of dog-skin become unclean in
 He can never succeed in acquiring regions of bliss hereafter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थनु प्रयाणिसुत्तिरुवाग नगरवासिगळु नगरवन्नू राजमार्गवन्नू यथावत्तागि अलंकरिसिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभियाने तु पार्थस्य नरैर्नगरवासिभिः।  
@@ -1086,6 +1279,11 @@ He can never succeed in acquiring regions of bliss hereafter.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बिळिय हूमालॆगळिंदलू, पताकॆगळिंदलू अलंकृत राजमार्गवु धूपगळिंद सुगंधमयवागित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1117,6 +1315,11 @@ He can never succeed in acquiring regions of bliss hereafter.
 I have now told thee in brief, O Yudhishthira, all that was said (by Manu on that occasion).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चूर्णगळिंदलू, गंधगळिंदलू, नाना पुष्पगळ गुच्चगळिंदलू, मालॆगळिंदलू राजन अरमनॆयु अलंकरिसल्पट्टित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ चूर्णैश्च गन्धानां नानापुष्पप्रियङ्‌गुभिः।  
@@ -1140,6 +1343,11 @@ I have now told thee in brief, O Yudhishthira, all that was said (by Manu on tha
 <details><summary>Ganguli</summary>
 
 This high discourse should be listened to by all, O bull of Bharata's race.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नगरद्वारदल्लि नीरिनिंद तुंबिद्द गट्टियाद हॊस कुंभगळन्निट्टिद्दरु मत्तु सुमनसराद कन्यॆयरू अल्लल्लि निंतिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1167,6 +1375,11 @@ This high discourse should be listened to by all, O bull of Bharata's race.'"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ स्वलंकृतवाद नगरद्वारवन्नु सुहृदयरॊंदिगॆ पांडुनंदननु शुभवाक्यगळिंद स्तुतिसल्पडुत्ता प्रवेशिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा स्वलंकृतद्वारं नगरं पाण्डुनन्दनः।  
@@ -1176,6 +1389,11 @@ This high discourse should be listened to by all, O bull of Bharata's race.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अपने सुहृदोंसे घिरे हुए पाण्डुनन्दन युधिष्ठिरने इस प्रकार सजे सजाये द्वारवाले नगर—हस्तिनापुरमें प्रवेश किया। उस समय सुन्दर वचनोंद्वारा उनकी स्तुति की जा रही थी॥४९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि युधिष्ठिरप्रवेश ऎन्नुव मूवत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

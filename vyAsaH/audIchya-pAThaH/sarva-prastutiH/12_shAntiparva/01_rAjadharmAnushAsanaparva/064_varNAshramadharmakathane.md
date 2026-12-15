@@ -14,6 +14,11 @@ title_full = "064 राजधर्मकी श्रेष्ठताका 
 
 राजधर्मकी श्रेष्ठताका वर्णन और इस विषयमें इन्द्ररूपधारी विष्णु और मान्धाताका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+इंद्र-मांधात संवाद (1-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "064 राजधर्मकी श्रेष्ठताका 
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'The duties in respect of all the four modes of life, those of yatis, O son of Pandu, and the customs relating to the conduct of men in general, are all included in kingly duties.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “पांडव! नाल्कु आश्रमधर्मगळू, जातिधर्मगळू, लोकपालधर्मगळू क्षात्रधर्मदल्लिये प्रतिष्ठितगॊंडिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,13 @@ _भीष्मजी कहते हैं—_ पाण्डुनन्द
 All these acts, O chief of the Bharatas, occur in Kshatriya duties. If the functions of royalty are disturbed, all creatures are overtaken by evil. The duties of men are not obvious. They have, again, many outlets. Led by many (false) systems, their eternal nature is sometimes offended against.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! ई ऎल्ल धर्मगळू क्षात्रधर्मवन्नवलंबिसिवॆ. क्षात्रधर्मवु अव्यवस्थितवादरॆ जीवलोकगळु निराशॆगॊळ्ळुत्तवॆ. [^bmr_12_064_64_1]
+
+[^bmr_12_064_64_1]: निराशिषो जीवलोकाः क्षत्रधर्मेऽव्यवस्थिते।   ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वाण्येतानि कर्माणि क्षात्रे भरतसत्तम।  
@@ -83,6 +100,11 @@ All these acts, O chief of the Bharatas, occur in Kshatriya duties. If the funct
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आश्रमवासिगळ धर्मगळु अप्रत्यक्षवागिवॆ मत्तु अवुगळिगॆ बहुद्वारगळिवॆ. आगमगळे अवुगळ शाश्वत भावगळन्नु रूपिसुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +142,11 @@ All these acts, O chief of the Bharatas, occur in Kshatriya duties. If the funct
 Others who pin their faith to the conclusions arrived at by men, without really knowing anything about the truths of duties (as declared in the scriptures), find themselves at last landed and confounded on faiths whose ultimate ends are unknown.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु लोकनिश्चयवन्नु पुण्यवेदवचनगळ मूलक हेळुत्तार. इतररु निश्चयगळन्नु तॆगॆदुकॊळ्ळलारदे धर्मगळन्नु कंडुकॊळ्ळुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपरे वचनैः पुण्यैर्वादिनो लोकनिश्चयम्।  
@@ -150,6 +177,11 @@ Others who pin their faith to the conclusions arrived at by men, without really 
 The duties imposed upon Kshatriyas are plain, productive of great happiness, evident in respect of their results, free from deceit, and beneficial to the whole world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रत्यक्षवू, अधिक सुखमयवू, आत्मसाक्षिकवू, कपटरहितवू मत्तु सर्वलोकहितवू आगिरुव धर्मवु क्षत्रियरल्लि प्रतिष्ठितगॊंडिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्यक्षं सुखभूयिष्ठमात्मसाक्षिकमच्छलम् ।  
@@ -173,6 +205,11 @@ The duties imposed upon Kshatriyas are plain, productive of great happiness, evi
 <details><summary>Ganguli</summary>
 
 As the duties of the three orders, as also of Brahmanas and of those that have retired from the world, O Yudhishthira, have before this been said to be all included within those of that sacred mode of life (called Garhasthya), even so, the whole world, with all good actions, are subject to kingly duties. I have told thee, O monarch, how many brave kings had, in days of old, repaired to that lord of all creatures, viz., the divine and puissant Vishnu of great prowess, for resolving their doubts about the science of chastisement.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! आश्रमधर्मगळन्नु आचरिसुत्तिरुव ब्राह्मणर प्रकार, हिंदॆ हेळिदंतॆ मूरु वर्णगळु हेगॆ राजधर्मदल्लि लीनवागुत्तवॆयो हागॆ लोकदल्लिरुव सुचरित्रगळॆल्लवू राजधर्मदल्लिये इरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -213,6 +250,11 @@ As the duties of the three orders, as also of Brahmanas and of those that have r
 Those kings, mindful of the declarations of the scriptures enforced by examples, waited in days of old upon Narayana, after having weighed each of their acts against the duties of each of the modes of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! इदर कुरितु ऒंदु उदाहरणॆयिदॆ. हिंदॆ दंडनीतिगागि अनेक शूर राजरु सर्वभूतेश्वर देव प्रभु नारायणनल्लिगॆ होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजधर्मेष्वनुमता लोकाः सुचरितैः सह।  
@@ -239,6 +281,11 @@ Those kings, mindful of the declarations of the scriptures enforced by examples,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदक्कॆ मॊदलु राजरु वर्णाश्रम धर्मक्कनुगुणवागि तावु माडिद ऒंदॊंदु कर्मवन्नू दंडनीतियॊडनॆ तुलनॆ माडिद्दरु. आदरॆ अवर संशयवु परिहारवागिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +319,11 @@ Those kings, mindful of the declarations of the scriptures enforced by examples,
 Those deities, viz., the Sadhyas, the Vasus, the Aswins, the Rudras, the Viswas, the Maruts, and the Siddhas, created in days of old by the first of gods, are all observant of Kshatriya duties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ आदिदेव विष्णुविनिंद सृष्टिसल्पट्ट साध्यरु, देवतॆगळु, वसुगळु, अश्विनरु, रुद्ररु, विश्वेदेवरु, सिद्धरु मत्तु मरुद्गणगळु क्षात्रधर्मदंतॆये नडॆदुकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साध्या देवा वसवश्चाश्विनौ च  
@@ -297,6 +349,11 @@ Those deities, viz., the Sadhyas, the Vasus, the Aswins, the Rudras, the Viswas,
 <details><summary>Ganguli</summary>
 
 I shall now recite to thee a history fraught with the conclusions of both morality and profit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अदर कुरिताद धर्मनिश्चयवन्नु निनगॆ हेळुत्तेनॆ. कृतयुगदल्लि ई अखंड विश्ववु दानवर वशवागि मर्यादॆगळिल्लदे नडॆयुत्तिरलु मांधात ऎंब वीर्यवान् राजनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -340,6 +397,11 @@ In days of old when the Danavas had multiplied and swept away all barriers and d
 "Indra said, 'What is your object, O foremost of virtuous persons, in thus seeking to behold that Ancient and First of gods, viz., Narayana, of inconceivable energy, and infinite illusions?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ आ वसुमतीपालकनु अनादिमध्यनिधन देव नारायणनन्नु काणलोसुग ऒंदु यज्ञवन्नु नडॆसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बभूव राजा राजेन्द्र मान्धाता नाम वीर्यवान्।  
@@ -367,6 +429,13 @@ In days of old when the Danavas had multiplied and swept away all barriers and d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजशार्दूल! आ यज्ञदल्लि राजा मांधातनु परमेष्ठि महात्म विष्णुविन पादगळल्लि तन्न शिरस्सन्निट्टनु.
+
+आग विष्णुवु वासव इंद्रन रूपवन्नु धरिसि आ राजनिगॆ काणिसिकॊंडनु. राजनादरो प्रभुवन्नु उत्तमवागि अर्चिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -408,6 +477,11 @@ In days of old when the Danavas had multiplied and swept away all barriers and d
 Neither myself, nor Brahman himself, can obtain a sight of that god of universal form.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाद्युते! आग आ पार्थिवश्रेष्ठ मांधातनिगू महात्म इंद्रनिगू विष्णुविन कुरिताद ई संवादवु नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पार्थिवैर्वृतः सद्भिरर्चयामास तं प्रभुम्।  
@@ -441,6 +515,11 @@ Neither myself, nor Brahman himself, can obtain a sight of that god of universal
 I shall grant thee what other objects may be in thy heart, for thou art the foremost of mortals.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “धर्मभृतरल्लि वरिष्ठ! आदिदेवनू, पुराणनू, अमित सत्त्ववीर्यनू, अनंतमायॆगळुळ्ळवनू, अप्रमेयनू आद नारायणनन्नु काणलु एकॆ बयसुत्तिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमिष्यते धर्मभृतां वरिष्ठ  
@@ -470,6 +549,11 @@ _इन्द्र बोले—_ धर्मात्माओंमें 
 Thy soul abides in peace; thou art devoted to righteousness; thou hast thy senses under control; and thou art possessed of heroism. Thou seekest unflinchingly to do what is agreeable to the gods. For the sake also of thy intelligence, devotion, and high faith, I shall grant thee whatsoever boons may be desired by thee.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ देव विश्वरूपनन्नु नानागली साक्षात् ब्रह्मने आगलि नोडलु शक्यरिल्ल. राजन्! मनुष्यरल्लि राजनागिरुव निनगॆ अन्य कामनॆगळु हृदयस्थवागिद्दरॆ अवुगळन्नु नाने दयपालिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नासौ देवो विश्वरूपो मयापि  
@@ -497,6 +581,11 @@ Thy soul abides in peace; thou art devoted to righteousness; thou hast thy sense
 <details><summary>Ganguli</summary>
 
 "Mandhatri said, I bend my head for gratifying thee. Without doubt, however, I desire to see the first of gods. O divine Lord!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्यनिष्ठनागिरुव, धर्मपरनू जितेंद्रियनू आगिरुव, शूरनू दृढनू, सुरर प्रीतिरतनू आगिरुव, उत्तम बुद्धि-भक्ति-श्रद्धॆगळिरुव निनगॆ इष्टवाद वरवन्नु नाने नीडुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -539,6 +628,11 @@ Thy soul abides in peace; thou art devoted to righteousness; thou hast thy sense
 Casting off all (earthly) desires, I wish to earn religious merit, and to lead the foremost mode of life, that path of the good, highly regarded by all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मांधातनु हेळिदनु: “भगवन्! निन्न अडिदावरॆगळल्लिये शिरस्सन्निट्टु प्रसन्नगॊळिसि नानु आदिदेवनन्नु काणुत्तेनॆ. इदरल्लि संदेहविल्ल. भोगगळन्नु त्यजिसि धर्मकामनागि नानु लोकद सत्पुरुषर अंतिम मार्गवाद अरण्यवन्नु सेरलु बयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंशयं भगवन्नादिदेवं  
@@ -571,6 +665,11 @@ _मान्धाताने कहा—_ भगवन्! मैं आप�
 <details><summary>Ganguli</summary>
 
 By exercising the high duties of a Kshatriya, I have earned many regions of inexhaustible merit in the other world, and I have also, through those duties, spread my fame.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षात्रधर्मदिंद विपुल अप्रमेय लोकगळन्नु पडॆदुकॊंडिद्देनॆ मत्तु नन्न यशस्सन्नू लोकगळल्लि स्थापिसिद्देनॆ. आदरॆ आ लोकज्येष्ठ आदिदेवनिंद प्रवृत्तवाद मोक्षधर्मवन्नु नडॆसलु ननगॆ तिळिदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -612,6 +711,13 @@ By exercising the high duties of a Kshatriya, I have earned many regions of inex
 I do not, however, know how to discharge those duties, the foremost in the world, that have flowed from the first of gods.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “क्षात्रधर्मवु आदिदेवनिंदले प्रवृत्तगॊंडितु. अदर नंतरवे उळिद अन्य धर्मगळु हुट्टिकॊंडवु. [^bmr_12_064_64_2]
+
+[^bmr_12_064_64_2]: असैनिका धर्मपराश्च धर्मे परां गतिं न नयंते ह्ययुक्तम्।   अर्थात् सैन्यगळिल्लद वानप्रस्थाश्रम धर्मवन्नु अनुसरिसुव क्षत्रियनु परम गतियन्नु हॊंदुवुदिल्ल ऎन्नुवुदु युक्तवल्ल ऎंब पाठांतरविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असैनिका धर्मपराश्च धर्मे  
@@ -646,6 +752,11 @@ _इन्द्र बोले—_ राजन्! आदिदेव भग�
 "Indra said, 'They that are not kings, however observant they may be of their duties, cannot easily attain the highest rewards of duty. Kingly duties first flowed from the original god. Other duties flowed afterwards from his body. Infinite were the other duties, with those of the Vanaprastha mode of life, that were created afterwards. The fruits of all those are exhaustible. Kingly duties, however, are distinguished above them. In them are included all other duties. For this reason Kshatriya duties are said to be the foremost of all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर हुट्टिद शेषधर्मगळु कालानुगुणवागि क्षयिसुत्तवॆ. उत्तम संप्रदायगळिरुव क्षत्रधर्मवे विशिष्ठवादुदु. ई धर्मदल्लि सर्वधर्मगळू सेरिकॊंडिवॆ. आदुदरिंद इदन्नु श्रेष्ठधर्मवॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शेषाः सृष्टा ह्यन्तवन्तो ह्यनन्ताः  
@@ -678,6 +789,11 @@ _इन्द्र बोले—_ राजन्! आदिदेव भग�
 In days of old, Vishnu, by acting according to Kshatriya duties, forcibly suppressed and destroyed his foes and thereby afforded relief to the gods and the Rishis of immeasurable energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ अमितौजस विष्णुवु क्षत्रधर्मवन्ननुसरिसिये अरिगळन्नु सदॆबडिदु सर्व देवतॆगळन्नू ऋषिगळन्नू संरक्षिसुव कार्यवन्नॆसगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणा वै पुरा देवा ऋषयश्चामितौजसः।  
@@ -708,6 +824,11 @@ In days of old, Vishnu, by acting according to Kshatriya duties, forcibly suppre
 <details><summary>Ganguli</summary>
 
 If the divine Vishnu of inconceivable energy had not slain all his foes among the Asuras, then the Brahmanas, and (Brahman) the Creator of the worlds and Kshatriya duties, and the duties that first flowed from the Supreme deity, would all have been destroyed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ आ वसुमान अप्रमेय भगवंतनु रिपुगळॆल्लरन्नू संहरिसदे इद्दिद्दरॆ लोकद आदिकर्त ब्रह्मनागली, ब्राह्मणरागली, सद्धर्मवागली आदिधर्मवागली इरुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -744,6 +865,11 @@ If the divine Vishnu of inconceivable energy had not slain all his foes among th
 If that first and foremost of gods had not, by putting forth his prowess, subjugated the earth with all her Asuras, then all the duties, of the four orders and all the duties in respect of the four modes of life would all have been destroyed in consequence of the destruction of Brahmanas. The eternal duties (of men) had all suffered destruction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवश्रेष्ठनु हिंदॆ तन्न विक्रमदिंद ई उर्वियन्नु गॆल्लदे इद्दिद्दरॆ ब्राह्मणर विनाशदिंदागि चातुर्वर्ण धर्मगळागली चतुराश्रम धर्मगळागली यावुदू इरुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमामुर्वीं नाजयद् विक्रमेण  
@@ -771,6 +897,13 @@ If that first and foremost of gods had not, by putting forth his prowess, subjug
 <details><summary>Ganguli</summary>
 
 It was by the exercise of Kshatriya duties that they were revived. In every Yuga, the duties of Brahmanas in respect of attaining to Brahma first set in. These, however, are all protected by kingly duties. The latter, on this account, are regarded as the foremost.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नूरारु चूरुगळागि होगिद्द धर्मगळु शाश्वत क्षात्रधर्मदिंद पुनः प्रवृत्तगॊंडिरुवुदन्नु नोडिद्देवॆ. युगयुगगळल्लियू ई आदिधर्म क्षत्रियधर्मवु हुट्टुत्तदॆ. आदुदरिंद लोकदल्लि क्षत्रधर्मवे ज्येष्ठवॆंदु हेळुत्तारॆ. [^bmr_12_064_64_3]
+
+[^bmr_12_064_64_3]: नष्टा धर्माः शतधा शाश्वतास्ते क्षात्रेण धर्मेण पुनः प्रवृद्धाः।   अर्थात् धर्मगळु नूरारु बारि विनष्टवागिवॆ. आदरॆ क्षात्रधर्मदिंद अवुगळ पुनरुद्धारवू आगिदॆ ऎंब पाठांतरविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -802,6 +935,11 @@ It was by the exercise of Kshatriya duties that they were revived. In every Yuga
 Casting away life in battle, compassion for all creatures, knowledge of the affairs of the world, protection of men, rescuing them from danger, relieving the distressed and the oppressed, all these occur among Kshatriya duties practised by Kings. Persons that do not regard wholesome restraints and that are governed by lust and wrath, do not commit overt acts of sin from fear of kings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आत्मत्याग, सर्वभूतगळ मेलिन अनुकंप, लोकज्ञान, पीडितरन्नु पीडॆयिंद बिडुगडॆगॊळिसुवुदु, इवु पार्थिवर क्षात्रधर्मवॆंदु तिळियल्पट्टिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मत्यागः सर्वभूतानुकम्पा  
@@ -831,6 +969,11 @@ Casting away life in battle, compassion for all creatures, knowledge of the affa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मर्यादॆयिल्लदिरुववरु मत्तु काम-कोप प्रवृत्तरादवरु राजन भीतियिंद पापवन्नॆसगुवुदिल्ल. अन्य शिष्टाचारिगळु सर्वधर्म संपन्नरागि उत्तम आचार, साधुधर्मगळन्नु नडॆसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्मर्यादाः काममन्युप्रवृत्ता  
@@ -856,6 +999,13 @@ Casting away life in battle, compassion for all creatures, knowledge of the affa
 <details><summary>Ganguli</summary>
 
 Others that are docile and of righteous behaviour succeed, in consequence of the same influence, in performing all their duties.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिवरु अवर लिंगधर्मदिंद प्रजॆगळन्नु पुत्ररंतॆ पालिसुत्तारॆ. आदुदरिंदले लोकदल्लि प्राणिगळॆल्लवू निर्भयदिंद संचरिसुत्तवॆ ऎन्नुवुदरल्लि संशयवे इल्ल. [^bmr_12_064_64_4]
+
+[^bmr_12_064_64_4]: राजधर्मेण ऎंब पाठांतरविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -885,6 +1035,11 @@ For this reason Kshatriya duties are regarded to be righteous. Without doubt, al
 [^g12_12_64_4_n1]: The Bengal reading satwatah seems to be an error. The Bombay text has saswatah.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वधर्मगळिगू श्रेष्ठवादुदु क्षत्रियधर्म. इदु लोकदल्लिये हिरियदु. सनातनवु. इदु नित्य, अविनाशि, मोक्षदायक मत्तु सर्वतोमुख धर्म.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वधर्मपरं क्षात्रं लोकश्रेष्ठं सनातनम्।  
@@ -894,6 +1049,11 @@ For this reason Kshatriya duties are regarded to be righteous. Without doubt, al
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार संसारमें क्षात्रधर्म ही सब धर्मोंसे श्रेष्ठ, सनातन, नित्य, अविनाशी, मोक्षतक पहुँचानेवाला सर्वतोमुखी है॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि वर्णाश्रमधर्मकथन ऎन्नुव अरवत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

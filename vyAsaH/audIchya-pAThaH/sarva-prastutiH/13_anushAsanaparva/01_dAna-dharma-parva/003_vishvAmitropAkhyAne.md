@@ -14,6 +14,11 @@ title_full = "003 विश्वामित्रको ब्राह्म�
 
 विश्वामित्रको ब्राह्मणत्वकी प्राप्ति कैसे हुई—इस विषयमें युधिष्ठिरका प्रश्न
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बेरॆ देहवन्नु धरिसदॆये विश्वामित्रनिगॆ हेगॆ ब्राह्मणत्ववु प्राप्तवायितु ऎंदु युधिष्ठिरनु भीष्मनन्नु प्रश्निसुवुदु (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "003 विश्वामित्रको ब्राह्म�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'If, O prince, Brahmanahood be so difficult of attainment by the three classes (Kshatriyas, Vaisyas and Sudras), how then did the high souled Viswamitra, O king, though a Kshatriya (by birth), attain to the status of a Brahmana?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “नराधिप! महाराज! ऒंदुवेळॆ क्षत्रिय-वैश्य-शूद्र ई मूरु वर्णदवरिगॆ ब्राह्मण्यवन्नु पडॆयुवुदु असाध्यवादरॆ महात्म क्षत्रिय विश्वामित्रनु हेगॆ ब्राह्मणत्ववन्नु पडॆदुकॊंडनु? धर्मात्मन्! नरर्षभ! पितामह! अदन्नु यथार्थवागि केळबयसुत्तेनॆ. अदन्नु ननगॆ हेळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -76,6 +86,11 @@ _युधिष्ठिरने पूछा—_ महाराज! नर�
 I desire to know this, O sire. Therefore, do thou truly relate this matter to me. That powerful man, O sire, by virtue of his austerities, destroyed in a moment the hundred sons of the high-souled Vasishtha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन अमित वीर्यदिंद नम्म प्रपितामह महात्म तपोनिरत वसिष्ठन नूरु पुत्ररु हतरादरु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन ह्यमितवीर्येण वसिष्ठस्य महात्मनः।  
@@ -99,6 +114,11 @@ I desire to know this, O sire. Therefore, do thou truly relate this matter to me
 <details><summary>Ganguli</summary>
 
 While under the influence of anger, he created numerous evil spirits and Rakshasas of mighty vigour and resembling the great destroyer Kala himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कोपदिंद आविष्टनाद आ तिग्मतेजस्वियु कालांतकरंतिरुव अनेक यातुधान राक्षसरन्नु सृष्टिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -126,6 +146,11 @@ While under the influence of anger, he created numerous evil spirits and Rakshas
 The great and learned race of Kusika, numbering hundreds of regenerate sages and belauded by the Brahmanas, was founded in this world of men by him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु विद्वान् ब्राह्मणरु स्तुतिसुव नूरारु ब्रह्मर्षिगळाद महान् कुशिकवंशवन्नु नरलोकदल्लि स्थापिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महान् कुशिकवंशश्च ब्रह्मर्षिशतसंकुलः ।  
@@ -149,6 +174,13 @@ The great and learned race of Kusika, numbering hundreds of regenerate sages and
 <details><summary>Ganguli</summary>
 
 Sunasepha of austere penances, the son of Richika, having been sought to be slain as an animal in the great sacrifice of Amvarisha, obtained his deliverance through Viswamitra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महातपस्वियु महासत्रवॊंदरल्लि यज्ञपशुवागि तंदिद्द ऋचीक[^bmr_13_003_3_1]न मग शुनःशेपनन्नु विमोचनगॊळिसिदनु.
+
+[^bmr_13_003_3_1]: अजीगर्त .
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -181,6 +213,11 @@ Sunasepha of austere penances, the son of Richika, having been sought to be slai
 Harishchandra, having pleased the gods at a sacrifice, became a son of the wise Viswamitra. For not having honoured their eldest brother Devarat, whom Viswamitra got as a son from the gods, the other fifty brothers of his were cursed, and all of them became Chandalas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हरिश्चंद्रन क्रतुविनल्लि तन्न आत्मतेजस्सिनिंद देवतॆगळन्नु तृप्तिपडिसि धीमत विश्वामित्रनु शुनःशेपनन्नु तन्न पुत्रनन्नागि माडिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हरिश्चन्द्रक्रतौ देवांस्तोषयित्वाऽऽत्मतेजसा ।  
@@ -205,6 +242,11 @@ Harishchandra, having pleased the gods at a sacrifice, became a son of the wise 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! देवरातनॆंदु ख्यातनाद शुनःशेपनन्नु विश्वामित्रन ज्येष्ठपुत्रनॆंदु अवन ऐवत्तु पुत्ररु नमस्करिसदे इरलु विश्वामित्रन शापदिंद अवरु चांडालत्ववन्नु पडॆदुकॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -234,6 +276,11 @@ Harishchandra, having pleased the gods at a sacrifice, became a son of the wise 
 <details><summary>Ganguli</summary>
 
 Trisanku, the son of Ikshwaku, through the curse of Vasistha became a Chandala, and when abandoned by his friends, and remaining suspended with his head downwards in the lower regions, was translated to heaven at the pleasure of Viswamitra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बंधुगळिंद त्यक्तनागि दक्षिणदिक्किनल्लि तलॆकॆळगागि बीळुत्तिद्द इक्ष्वाकु वंशज त्रिजंकुविगॆ विश्वामित्रने स्वर्गवन्नु नीडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -266,6 +313,11 @@ Trisanku, the son of Ikshwaku, through the curse of Vasistha became a Chandala, 
 Viswamitra had a large river, by name Kausika, that was frequented by celestial Rishis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजर्षिगळिंद मत्तु ब्रह्मर्षिगणगळिंद सेवित मंगळॆ पुण्यॆ कौशिकी ऎंब विपुल नदियु विश्वामित्रन प्रभावदिंदले प्रकटवादळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वामित्रस्य विपुला नदी देवर्षिसेविता।  
@@ -285,6 +337,11 @@ Viswamitra had a large river, by name Kausika, that was frequented by celestial 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पंचचूडा ऎंदू करॆयल्पडुव रंभा नामद अप्सरॆयु तपस्सन्नु विघ्नमाडलु होदाग इवन शापदिंद कल्लादळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -318,6 +375,13 @@ Viswamitra had a large river, by name Kausika, that was frequented by celestial 
 This sacred and auspicious stream was frequented by the gods and regenerate Rishis. For disturbing his devotions, the famous celestial nymph Rambha of fine bracelets, was cursed and metamorphosed into a rock. Through fear of Viswamitra the glorious Vasishtha, in olden times, binding himself with creepers, threw himself down into a river and again rose released from his bonds. In consequence of this, that large and sacred river become thenceforth celebrated by the name of Vipasa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ वसिष्टनु तन्नन्नु ताने बंधिसिकॊंडु नीरिनल्लि मुळुगिदाद विश्वामित्रन भयदिंदले नदियु अवन बंधनगळन्नु कळचि मेलॆ तेलिसित्तु.
+
+महात्म वसिष्ठन आ कर्मदिंदागि अंदिनिंद आ महानदियु विपाशा ऎंब हॆसरिन पुण्य नदियायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैवास्य भयाद् बद्ध्वा वसिष्ठः सलिले पुरा।  
@@ -347,6 +411,13 @@ This sacred and auspicious stream was frequented by the gods and regenerate Rish
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवन वाणिगळिंद स्तुतनागि प्रीतनाद देवासेनाग्रग प्रभु भगवान् इंद्रनु इवनन्नु शापगळिंद विमोचनगॊळिसिदनु[^bmr_13_003_3_2].
+
+[^bmr_13_003_3_2]: ऒम्मॆ विश्वामित्रनु शापदिंद श्वपचत्ववन्नु हॊंदिद्द त्रिशंकुविनिंद यज्ञवन्नु माडिसुत्तिद्दनु. अदन्नु नोडि वसिष्ठन मक्कळु श्वपचनिगॆ यज्ञमाडिसुत्तिरुववनू श्वपचनागलि ऎंदु शापवन्नित्तरु. ई शापद परिणामवागि विश्वामित्रनु आपत्कालदल्लि नायिय मांसवन्नु बेयिसुत्तिद्दनु. आग इंद्रनु गिडुगन रूपवन्नु धरिसि मांसवन्नु अपहरिसिदनॆंदू मत्तु अदरिंद विश्वामित्रन शापविमोचनॆयायितॆंब कथॆयिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -378,6 +449,13 @@ This sacred and auspicious stream was frequented by the gods and regenerate Rish
 <details><summary>Ganguli</summary>
 
 He prayed to the glorious and puissant Indra who was pleased with him and absolved him from a curse. Remaining on the northern side of the firmament, he sheds his lustre from a position in the midst of the seven regenerate Rishis, and Dhruva the son of Uttanpada. These are his achievements as well as many others. O descendant of Kuru, as they were performed by a Kshatriya, my curiosity has been roused in this matter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू इवनु उत्तर दिशॆयल्लि उत्तानपादन मग ध्रुव मत्तु सप्त ब्रह्मर्षिगळ मध्यॆ तारारूपदल्लि प्रज्वलिसुत्तानॆ.
+
+कौरव! क्षत्रियकुलदल्लि हुट्टिद्दरू विश्वामित्रनु इवॆल्ल मत्तु हागॆये इतर कर्मगळन्नू माडिद्दानॆ ऎंदरॆ नन्नल्लि कुतूहलवुंटागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -418,6 +496,11 @@ He prayed to the glorious and puissant Indra who was pleased with him and absolv
 <details><summary>Ganguli</summary>
 
 Therefore, O foremost one of Bharata's race, do thou relate this matter to me truly. How without casting off his corporeal frame and taking another tenement of flesh could he become a Brahmana?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! इदु एनु? तत्त्ववागि हेळु. देहांतरगॊळ्ळदे अवनु हेगॆ ब्राह्मणनादनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -461,6 +544,11 @@ Do thou, O sire, truly relate this matter to me as thou hast related to me the s
 [^g13_13_3_1_n5]: Matanga was begotten upon a Brahmana woman by a Sudra father.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इदन्नु यथार्थरूपदल्लि हेळबेकु. मतंगन विषयदल्लि एनायितो अदु विश्वामित्रन विषयदल्लि नडॆयलिल्ल. अदर कुरितु हेळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् तत्त्वेन मे तात सर्वमाख्यातुमर्हसि।  
@@ -492,6 +580,11 @@ Do thou, O sire, truly relate this matter to me as thou hast related to me the s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! चंडालयोनियल्लि जनिसिद्द मतंगनिगॆ ब्राह्मण्यवु दॊरॆयलिल्ल. आदरॆ विश्वामित्रनिगॆ हेगॆ ब्राह्मण्यवु दॊरॆयितु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थाने मतङ्गो ब्राह्मण्यं नालभद् भरतर्षभ।  
@@ -501,6 +594,11 @@ Do thou, O sire, truly relate this matter to me as thou hast related to me the s
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतश्रेष्ठ! मतङ्गको जो ब्राह्मणत्व नहीं प्राप्त हुआ, वह उचित ही था; क्योंकि उसका जन्म चाण्डालकी योनिमें हुआ था; परंतु विश्वामित्रने कैसे ब्राह्मणत्व प्राप्त कर लिया?॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि विश्वामित्रोपाख्यान ऎन्नुव मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

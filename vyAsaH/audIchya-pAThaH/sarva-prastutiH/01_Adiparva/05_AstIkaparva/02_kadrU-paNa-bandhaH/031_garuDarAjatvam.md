@@ -18,6 +18,11 @@ title_full = "031 इन्द्रके द्वारा वालखिल
 
 इन्द्रके द्वारा वालखिल्योंका अपमान और उनकी तपस्याके प्रभावसे अरुण एवं गरुडकी उत्पत्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+इंद्रनिंद अपमानिसल्पट्ट वालखिल्यरु गरुडोत्पत्तिगॆ युज्ञ माडुवुदु (1-10). यज्ञ-फलवागि विनतॆयल्लि अरुण-गरुडर जनन (11-35).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "031 इन्द्रके द्वारा वालखिल
 (Astika Parva continued)
 
 "Saunaka said, 'O son of Suta, what was Indra's fault, what his act of carelessness? How was Garuda born in consequence of the ascetic penances of the Valakhilyas?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शौनकनु हेळिदनु: “सूतज! महेंद्रन अपराध मत्तु प्रमादवादरू एनित्तु? वालखिल्यर तपस्सिनिंद गरुडन जन्मवु हेगायितु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _शौनकजीने पूछा—_ सूतनन्दन! इन्�
 Why also Kasyapa--a Brahman--had the king of birds for a son? Why, too, was he invincible of all creatures and unslayable of all? Why also was that ranger of the skies capable of going into every place at will and of mustering at will any measure of energy?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण कश्यपनिगॆ मगनागि पक्षियॊंदु हेगॆ जनिसिदनु? अवनु हेगॆ सर्वभूतरल्लि अवध्यनू अधृष्यनू आदनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कश्यपस्य द्विजातेश्च कथं वै पक्षिराट् सुतः।  
@@ -93,6 +108,11 @@ Why also Kasyapa--a Brahman--had the king of birds for a son? Why, too, was he i
 <details><summary>Ganguli</summary>
 
 If these are described in the Purana, I should like to hear them.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ खेचरनु हेगॆ कामचारि मत्तु कामवीर्यनादनु? इदॆल्लवन्नू पुराणगळल्लि हेळिरुवंतॆ केळलु बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -123,6 +143,11 @@ If these are described in the Purana, I should like to hear them.'
 <details><summary>Ganguli</summary>
 
 "Sauti said, 'What thou askest me is, indeed, the subject of the Purana. O twice-born one, listen as I briefly recite it all.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “द्विज! नीनु केळिरुव विषयगळन्नॆल्लवन्नू पुराणगळल्लि विवरिसलागिदॆ. अवॆल्लवन्नू संक्षिप्तवागि हेळुत्तेनॆ. केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -157,6 +182,11 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 "Once upon a time, when the lord of creation, Kasyapa, was engaged in a sacrifice from desire of offspring, the Rishis, the gods, and the Gandharvas, all gave him help.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजापति कश्यपनु संतानक्कोस्कर यज्ञवन्नु कैगॊंडाग ऋषि, देवतॆगळु मत्तु गंधर्वरॆल्लरू बहळष्टु सहाय माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यजतः पुत्रकामस्य कश्यपस्य प्रजापतेः।  
@@ -185,6 +215,11 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 <details><summary>Ganguli</summary>
 
 And Indra was appointed by Kasyapa to bring the sacrificial fuel; and with him those ascetics the Valakhilyas, and all the other deities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कश्यपनु इंद्र, वालखिल्य मुनिवर्यरु मत्तु इतर देवगणगळिगॆ समित्तुगळन्नु तरुव कार्यवन्नु वहिसिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -217,6 +252,11 @@ And Indra was appointed by Kasyapa to bring the sacrificial fuel; and with him t
 And the lord Indra, taking up according to his own strength, a weight that was mountain-like, brought it without any fatigue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रनु स्वल्पवू आयासविल्लदे तन्न शक्तिगनुगुणवाद ऒंदु पर्वतदष्टु समित्तुगळन्नु हॊत्तु तंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्रस्तु वीर्यसदृशमिध्यभारं गिरिप्रभम् ।  
@@ -240,6 +280,11 @@ And the lord Indra, taking up according to his own strength, a weight that was m
 <details><summary>Ganguli</summary>
 
 And he saw on the way some Rishis, of bodies of the measure of the thumb, all together carrying one single stalk of a Palasa (Butea frondosa) leaf. And those Rishis were, from want of food, very lean and almost merged in their own bodies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दारियल्लि अवनु गात्रदल्लि अंगुष्ठदष्टु सण्णवरागिद्द ऋषिगळॆल्लरू सेरि ऒंदे ऒंदु पलाशद कड्डियन्नु हॊत्तु तरुत्तिरुवुदन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -272,6 +317,11 @@ And he saw on the way some Rishis, of bodies of the measure of the thumb, all to
 And they were so weak that they were much afflicted when sunk in the water that collected in an indentation on the road produced by the hoof of a cow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निराहारदिंद बडकलागिद्द आ तपोधनरु मार्गदल्लि गोविन हॆज्जॆयिंद उंटागिद्द कुणियॊंदरल्लि नोडदे बिद्दु साकष्टु हिंसॆगॊळगादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रलीनान् स्वेष्विवाङ्गेषु निराहारांस्तपोधनान् ।  
@@ -302,6 +352,11 @@ And they were so weak that they were much afflicted when sunk in the water that 
 And Purandara, proud of his strength, beheld them with surprise, and laughing at them in derision soon left them behind insulting them, besides, by passing over their heads.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदॆल्लवन्नू नोडि वीर्यमत्त पुरंदरनु अवरन्नु अपहास्यमाडि नगुत्ता वेगदिंद अवरन्नु दाटि अपमानगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् सर्वान् विस्मयाविष्टो वीर्योन्मत्तः पुरन्दरः।  
@@ -327,6 +382,11 @@ And Purandara, proud of his strength, beheld them with surprise, and laughing at
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदरिंद अवरिगॆ अति कोपवुंटायितु. दुःख मत्तु रोषसमाविष्ठराद अवरु शक्रनिगॆ ऒंदु भयंकर महा यज्ञवन्नु आरंभिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -364,6 +424,11 @@ And Purandara, proud of his strength, beheld them with surprise, and laughing at
 And those Rishis being thus insulted were filled with rage and sorrow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ सुतपस्विगळु विधिवत्तागि यज्ञेश्वरनल्लि मंत्रोच्छारणॆगळॊंदिगॆ हविस्सन्नु हाकिदरु. इदर उद्देशवन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जुहुवुस्ते सुतपसो विधिवज्जातवेदसम् ।  
@@ -383,6 +448,11 @@ And those Rishis being thus insulted were filled with rage and sorrow.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“देवराजनिगॆ भयप्रद कामवीर्य मत्तु कामगामियाद बेरॊब्ब सर्व देवतॆगळ इंद्रनु बरलि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -412,6 +482,11 @@ And those Rishis being thus insulted were filled with rage and sorrow.
 <details><summary>Ganguli</summary>
 
 And they made preparations for a great sacrifice at which Indra was terrified. Hear, O Saunaka, of the wish for accomplishment of which those vow-observing wise, and excellent ascetics poured clarified butter of the sacrificial fire with loudly uttered mantras, 'There shall be another Indra of all gods, capable of going everywhere at will, and of mustering at will any measure of energy, and striking tear into the (present) king of the gods. By the fruit of our ascetic penance, let one arise, fleet as the mind, and fierce withal.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नम्म ई तपस्सिनिंद इंद्रनिगिंतलू नूरुपट्टु वीर्य-शौर्यगळिरुव मनोवेगी दारुणनोर्वन उत्पत्तियागलि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -450,6 +525,11 @@ And they made preparations for a great sacrifice at which Indra was terrified. H
 And the lord of the celestials of a hundred sacrifices, having come to know of this, became very much alarmed and sought the protection of the vow-observing Kasyapa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु तिळिदु भयसंतप्तनाद शतक्रतु देवराजनु संशितव्रत कश्यपन शरणु हॊक्कनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् बुद्ध्वा भृशसंतप्तो देवराजः शतक्रतुः।  
@@ -473,6 +553,11 @@ And the lord of the celestials of a hundred sacrifices, having come to know of t
 <details><summary>Ganguli</summary>
 
 And the Prajapati Kasyapa, hearing everything from Indra, went to the Valakhilyas and asked them if their sacrifice had been successful. And those truth-speaking Rishis replied to him, saying, 'Let it be as thou sayest!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवराजन मातुगळन्नु केळिद प्रजापति कश्यपनु वालखिल्यर बळिबंदु अवर कर्मसिद्धिय कुरितु विचारिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -505,6 +590,11 @@ And the Prajapati Kasyapa, hearing everything from Indra, went to the Valakhilya
 And the Prajapati Kasyapa pacifying them, spake unto them as follows, 'By the word of Brahman, this one (Indra) hath been made the Lord of the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ केळलु आ सत्यवादिगळु “इदु हागॆये आगुत्तदॆ” ऎंदरु. अवरन्नु सांत्वन गॊळिसलु प्रजापति कश्यपनु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमस्त्विति तं चापि प्रत्यूचुः सत्यवादिनः।  
@@ -535,6 +625,11 @@ And the Prajapati Kasyapa pacifying them, spake unto them as follows, 'By the wo
 Ye ascetics, ye also are striving to create another Indra! Ye excellent ones, it behoveth you not to falsify the word of Brahman. Let not also this purpose, for (accomplishing) which ye are striving, be rendered futile. Let there spring an Indra (Lord) of winged creatures, endued with excess of strength! Be gracious unto Indra who is a suppliant before you.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ई इंद्रनु मूरु लोकगळ इंद्रनॆंदु ब्रह्मनिंदले नियुक्तगॊंडिद्दानॆ. तपोधनराद नीवु इन्नॊब्ब इंद्रनिगागि प्रयत्निसुत्तिद्दीरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयमिन्द्रस्त्रिभुवने नियोगाद् ब्रह्मणः कृतः।  
@@ -555,6 +650,11 @@ Ye ascetics, ye also are striving to create another Indra! Ye excellent ones, it
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सत्तमरे! ब्रह्मवाक्यवन्नु सुळ्ळुमाडुवुदु सरियल्ल. निम्म संकल्पवन्नु सुळ्ळन्नागि माडुवुदू ननगॆ इष्टविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मिथ्या ब्रह्मणो वाक्यं कर्तुमर्हथ सत्तमाः।  
@@ -574,6 +674,11 @@ Ye ascetics, ye also are striving to create another Indra! Ye excellent ones, it
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अतिबलनू सत्ववंतनू आद पक्षिगळ इंद्रनॊब्बनागलि. याचिसुत्तिरुव देवेंद्रन मेलॆ प्रसन्नरागिरि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -607,6 +712,11 @@ And the Valakhilyas, thus addressed by Kasyapa, after offering reverence to that
 "The Valakhilyas said, 'O Prajapati, this sacrifice of us all is for an Indra! Indeed this hath also been meant for a son being born unto thee! Let this task be now left to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कश्यपनु ई रीति हेळलु तपोधन वालखिल्यरु आ प्रजापति मुनिश्रेष्ठनन्नु नमस्करिसि उत्तरिसिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ताः कश्यपेन वालखिल्यास्तपोधनाः ।  
@@ -637,6 +747,13 @@ And the Valakhilyas, thus addressed by Kasyapa, after offering reverence to that
 <details><summary>Ganguli</summary>
 
 And in this matter do whatsoever thou seest to be good and proper.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“प्रजापते! नम्म ई कार्युगळॆल्लवू इंद्रनन्नु सृष्टिसुवुदक्कागि. निनगिष्टवाद मगनु निनगॆ हुट्टलॆंदे ई कार्य नडॆयुत्तिदॆ.
+
+आदुदरिंद ई सफल कर्मवन्नु नीनु प्रतिग्रहिसबेकु. नीनु हेगॆ श्रेयस्सन्नु काणुत्तीयो हागॆ नडॆसिकॊडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -673,6 +790,11 @@ _वालखिल्योंने कहा—_ प्रजापते! �
 "Sauti continued, 'Meanwhile, moved by the desire of offspring, the good daughter of Daksha, the vow-observing, amiable, and fortunate Vinata, her ascetic penances over, having purified herself with a bath in that season when connubial companionship might prove fruitful, approached her lord. And Kasyapa spake unto her, 'Respected one, the sacrifice commenced by me hath borne fruit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदे समयदल्लि देवि, शुभॆ, कल्याणी, यशस्विनि, तपस्विनि, व्रतपर विनतॆयॆंब हॆसरिन दाक्षायणियु पुत्रकामियागि पुंसवन स्नानमाडि शुचियागि पतिय बळि बंदाग कश्यपनु अवळिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नेव काले तु देवी दाक्षायणी शुभा।  
@@ -705,6 +827,11 @@ _उग्रश्रवाजी कहते हैं—_ इसी सम�
 What hath been desired by thee shall come to pass. Two heroic sons, shall be born unto thee, who shall be the lords of the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“आरंभिसिद यज्ञवु सफलवायितु मत्तु देवी! निन्न इच्छॆयुंतॆ निनगॆ ईर्वरु वीर, मूरू लोकगळ ईश्वररागबल्ल मक्कळु जनिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरम्भः सफलो देवि भविता यस्त्वयेप्सितः।  
@@ -728,6 +855,11 @@ What hath been desired by thee shall come to pass. Two heroic sons, shall be bor
 <details><summary>Ganguli</summary>
 
 By the penances of the Valakhilyas and by virtue of the desire with which I commenced my sacrifice, those sons shall be of exceedingly good fortune and worshipped in the three worlds!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वालखिल्यर तपस्सिनिंद मत्तु नन्न संकल्पदिंद जनिसुव ई पुत्ररु महाभागरू लोकपूजितरू आगुत्तारॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -755,6 +887,11 @@ By the penances of the Valakhilyas and by virtue of the desire with which I comm
 And the illustrious Kasyapa spake unto her again, 'Bear thou these auspicious seeds with great care. These two will be the lords of all winged creatures. These heroic rangers of the skies will be respected in all the worlds, and capable of assuming any form at will.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवान् मारीचनु पुनः पुनः अवळिगॆ “ई सुमहोदय गर्भगळन्नु जाग्रतॆयल्लि धरिसिट्टुको!” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवाच चैनां भगवान् कश्यपः पुनरेव ह।  
@@ -778,6 +915,11 @@ And the illustrious Kasyapa spake unto her again, 'Bear thou these auspicious se
 <details><summary>Ganguli</summary>
 
 "And the Prajapati, gratified with all that took place, then addressed Indra of a hundred sacrifices, saying, 'Thou shalt have two brothers of great energy and prowess, who shall be to thee even as the helpmates. From them no injury shall result unto thee. Let thy sorrow cease; thou shalt continue as the lord of all. Let not, however, the utterers of the name of Brahma be ever again slighted by thee. Nor let the very wrathful ones, whose words are even the thunderbolt, be ever again insulted by thee. Indra, thus addressed, went to heaven, his fears dispelled.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ऒब्बनु सर्व पक्षिगळ इंद्रनागुत्तानॆ. वीरनू कामवीर्यनू आद आ पक्षियु लोकदल्लि ऎल्लर गौरवान्वितनागुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -813,6 +955,13 @@ And the illustrious Kasyapa spake unto her again, 'Bear thou these auspicious se
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजापतियु शतक्रतुविगॆ प्रीतियिंद हेळिदनु: “ई ईर्वरु पक्षि सहोदररु निन्न सहायकरागुत्तारॆ.
+
+पुरंदर! अवरिंद निनगॆ यावुदे रीतिय बाधॆयू बरुवुदिल्ल. शक्र! इंदु निन्न संतापवु कळॆयितु. नीने इंद्रनागिरुत्तीयॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतक्रतुमथोवाच प्रीयमाणः प्रजापतिः ।  
@@ -834,6 +983,11 @@ And the illustrious Kasyapa spake unto her again, 'Bear thou these auspicious se
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ इन्नु मुंदॆ नीनु याव ब्रह्मवादियन्नू कीळागि काणबेड. कोपवे पॆट्टु मत्तु माते विषवागबल्ल अवरन्नु दर्पदिंद ऎंदू अवमानिसबेड!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -865,6 +1019,11 @@ And the illustrious Kasyapa spake unto her again, 'Bear thou these auspicious se
 And Vinata also, her purpose fulfilled, was exceedingly glad.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मातुगळन्नु केळिद इंद्रनु निर्विशंकनागि तन्न स्वर्गक्कॆ तॆरळिदनु. विनतॆयू कूड तन्न बयकॆयु सिद्धियायितॆंदु संतोषगॊंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो जगामेन्द्रो निर्विशङ्कस्त्रिविष्टपम् ।  
@@ -888,6 +1047,11 @@ And Vinata also, her purpose fulfilled, was exceedingly glad.
 <details><summary>Ganguli</summary>
 
 And she gave birth to two sons, Aruna and Garuda. And Aruna, of undeveloped body, became the fore-runner of the Sun. And Garuda was vested with the lordship over the birds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळु अरुण मत्तु गरुडरॆंब ईर्वरु पुत्ररिगॆ जन्मवित्तळु. देहदल्लि विकलनागिद्द अरुणनु सूर्यन मुंदॆ कुळितु सारथियादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -923,6 +1087,11 @@ O thou of Bhrigu's race, hearken now to the mighty achievement of Garuda.'"
 "So ends the thirty-first section in the Astika Parva of the Adi Parva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गरुडनादरो पक्षिगळ इंद्रनॆंदु अभिषिक्तनादनु. भृगुनंदन! अवनदे सुमहत्तर कार्यगळन्नु नानु ईग वर्णिसुत्तिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतत्त्रीणां च गरुडमिन्द्रत्वेनाभ्यषिञ्चत ।  
@@ -932,6 +1101,11 @@ O thou of Bhrigu's race, hearken now to the mighty achievement of Garuda.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भृगुनन्दन! दूसरे पुत्र गरुडका पक्षियोंके इन्द्र-पदपर अभिषेक किया गया। अब तुम गरुडका यह महान् पराक्रम सुनो॥३५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि सौपर्णदल्लि इप्पत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

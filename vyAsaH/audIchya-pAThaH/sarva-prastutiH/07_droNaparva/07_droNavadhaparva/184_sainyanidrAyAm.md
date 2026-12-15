@@ -15,6 +15,11 @@ title_full = "184 निद्रासे व्याकुल हुए उ�
 
 निद्रासे व्याकुल हुए उभयपक्षके सैनिकोंका अर्जुनके कहनेसे सो जाना और चन्द्रोदयके बाद पुनः उठकर युद्धमें लग जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरन निर्देशनदंतॆ धृष्टद्युम्नादिगळु द्रोणनन्नु आक्रमणिसिदुदु (1-11). आयासगॊंडिद्द सैनिकरु रणांगणदल्लिये तूकडिसुत्ता युद्धमाडुत्तिद्दुदु (12-21). अर्जुनन सलहॆयंतॆ कौरव-पांडव सेनॆगळु वाहनगळॊंदिगॆ रणांगणदल्लिये निद्रॆहोदुदु (22-41). चंद्रोदयवागलु पुनः युद्धवु प्रारंभवादुदु (42-50).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -67,6 +72,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! व्�
 In consequence, however of the slaughter of Ghatotkacha by the Suta's son that night, the king became filled with grief and anger. Beholding thy vast host held in check by Bhima, Yudhishthira, addressing Dhrishtadyumna, said, 'Resist the Pot-born!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “आ रात्रि सूतपुत्रनिंद घटोत्कचनु हतनागलु धर्मपुत्र युधिष्ठिरनु दुःख-रोषगळ वशनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घटोत्कचे तु निहते सूतपुत्रेण तां निशाम्।  
@@ -86,6 +96,11 @@ In consequence, however of the slaughter of Ghatotkacha by the Suta's son that n
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीमनिंद निन्न महासेनॆयु तडॆहिडियल्पट्टिरुवुदन्नु नोडि कुंभयोनि द्रोणनन्नु तडॆयुवंतॆ धृष्टद्युम्ननिगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -112,6 +127,11 @@ In consequence, however of the slaughter of Ghatotkacha by the Suta's son that n
 O scorcher of foes, thou hadst, clad in mail, and armed with bow and arrows and scimitar, sprung from fire, for the destruction of Drona! Cheerfully rush thou to battle, thou needst have no fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“शत्रुतापन! द्रोणन विनाशक्कागिये नीनु अग्नियिंद शर, कवच, खड्ग मत्तु धनुस्सुगळॊडनॆ समुत्पन्ननागिद्दीयॆ. आदुदरिंद नीनु स्वल्पवू भयपडदे संतोषदिंद रणदल्लि अवनन्नु आक्रमणिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं हि द्रोणविनाशाय समुत्पन्नो हुताशनात्।  
@@ -136,6 +156,11 @@ O scorcher of foes, thou hadst, clad in mail, and armed with bow and arrows and 
 <details><summary>Ganguli</summary>
 
 Let also Janamejaya and Sikhandin and Durmukha's son and Yasodhara, rush in wrath against the Pot-born on every side.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजय, शिखंडि, दौर्मुखि मत्तु यशोधनरु संहृष्टरागि कुंभयोनियन्नु ऎल्लकडॆगळिंद आक्रमणिसलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -172,6 +197,11 @@ Let also Janamejaya and Sikhandin and Durmukha's son and Yasodhara, rush in wrat
 Let Nakula and Sahadeva and the sons of Draupadi and the Prabhadrakas, and Drupada and Virata with their sons and brothers, and Satyaki and the Kaikeyas and the Pandavas and Dhananjaya, rush with speed against Bharadwaja's son, from desire of slaying him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नकुल-सहदेवरु, द्रौपदेयरु, प्रभद्रकरु, पुत्र-भ्रातृगळॊडनॆ द्रुपद-विराटरु, सात्यकि, केकयरु, मत्तु पांडव धनंजय इवरु भारद्वाजन वधॆयन्नु गुरियागिट्टुकॊंडु वेगदिंद आक्रमणिसलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलः सहदेवश्च द्रौपदेयाः प्रभद्रकाः ॥ ६ ॥  
@@ -202,6 +232,11 @@ Let Nakula and Sahadeva and the sons of Draupadi and the Prabhadrakas, and Drupa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये सर्व रथिगळू, आनॆ-कुदुरॆ सवाररू, इतर पादातिगळू रणदल्लि महारथ द्रोणनन्नु उरुळिसलु प्रयत्निसलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव रथिनः सर्वे हस्त्यश्वं यच्च किञ्चन ॥ ८ ॥  
@@ -231,6 +266,11 @@ Let Nakula and Sahadeva and the sons of Draupadi and the Prabhadrakas, and Drupa
 <details><summary>Ganguli</summary>
 
 Let also all our car-warriors and all the elephants and horses we have, and all our foot-soldiers, overthrow the mighty car-warrior Drona in battle.' Thus ordered by the illustrious son of Pandu, all of them rushed impetuously against the Pot-born from desire of slaughtering him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆ पांडव महात्मनिंद आज्ञापितराद अवरॆल्लरू वेगदिंद मत्तु युद्धोत्साहदिंद कुंभयोनियन्नु आक्रमणिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -264,6 +304,11 @@ Let also all our car-warriors and all the elephants and horses we have, and all 
 Drona, however, that foremost of all wielders of arms, received in battle all those Pandava warriors thus rushing towards him suddenly with great force and perseverance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समरदल्लि सर्व प्रयत्नदिंद ऒम्मॆले तन्न मेलॆ बीळुत्तिद्द आ पांडव सर्वरन्नू शस्त्रभृतरल्लि श्रेष्ठनाद द्रोणनु ऎदुरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आगच्छतस्तान् सहसा सर्वोद्योगेन पाण्डवान् ॥ १० ॥  
@@ -293,6 +338,11 @@ Drona, however, that foremost of all wielders of arms, received in battle all th
 <details><summary>Ganguli</summary>
 
 The king Duryodhana, desiring to protect Drona's life, rushed, filled with wrath, against the Pandavas, with great force and perseverance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग राजा दुर्योधननु बहळ क्रोधितनागि द्रोणनन्नु जीवंतवागिडलु इच्छिसि सर्व प्रयत्नदिंद पांडवरन्नु आक्रमणिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -326,6 +376,11 @@ The king Duryodhana, desiring to protect Drona's life, rushed, filled with wrath
 Then commenced the battle between the Kurus and the Pandavas who roared at each other. The animals of both hosts as also the warriors were all tired.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग बळलिद्द पांडवर मत्तु कुरुगळ वाहन-सैनिकर नडुवॆ, परस्परर मेलॆ गर्जिसुत्ता, युद्धवु प्रारंभवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रववृते युद्धं श्रान्तवाहनसैनिकम् ॥ १२ ॥  
@@ -357,6 +412,11 @@ Then commenced the battle between the Kurus and the Pandavas who roared at each 
 The great car-warriors also, O king, with eyes closing in sleep and worn out with exertion in battle, knew not what to do. That night of nine hours, so terrible and awful and so destructive of creatures, appeared to them to be everything.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! युद्धदल्लि बळलिद्द मत्तु निद्रॆयल्लि अंधरंतागिद्द आ महारथरु यावुदे रीतियल्लि रणदल्लि प्रहारमाडलु साध्यवागुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निद्रान्धास्ते महाराज परिश्रान्ताश्च संयुगे ॥ १३ ॥  
@@ -382,6 +442,11 @@ The great car-warriors also, O king, with eyes closing in sleep and worn out wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूरुयामगळ आ घोररूपी भयानक रात्रियु प्राणहारिणियाद – विशेषवागि वधिसल्पडुत्तिरुववरिगॆ मत्तु गायगॊंडिरुववरिगॆ – सहस्रयामगळंतॆ तोरितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -445,6 +510,11 @@ While they were being thus slain and mangled by one another, and while sleep sat
 All the Kshatriyas became cheerless. Thy troops, as also those of the toe, had no more weapons and arrows. Passing the time thus (most of), the warriors (of both armies) endued with modesty and energy and observant of the duties of their order, din not abandon their divisions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हगलु रात्रि ऎच्चॆत्तिद्द अवरु विशेषवागि निद्रॆयिंद कण्णु काणदंतागिद्दरु. ऎल्ल क्षत्रियरू निरुत्साहरागि, दीनचेतसरागिद्दरु. निन्नवर मत्तु शत्रुगळ कैगळिंद अस्त्र मत्तु बाणगळु जारिबीळुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे ह्यासन् निरुत्साहाः क्षत्रिया दीनचेतसः ॥ १६ ॥  
@@ -474,6 +544,11 @@ All the Kshatriyas became cheerless. Thy troops, as also those of the toe, had n
 <details><summary>Ganguli</summary>
 
 Others, blind with sleep, abandoning their weapons, laid themselves down.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆ निद्दॆ बरुत्तिद्दरू विशेषवागि नाचिगॊळ्ळुत्तिद्द अवरु स्वधर्मवन्नु नोडुत्ता तम्म सेनॆगळन्नु बिट्टू होगुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -507,6 +582,11 @@ Others, blind with sleep, abandoning their weapons, laid themselves down.
 Some laid themselves down on the backs of elephants, some on cars, and some on horseback, O Bharata!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! कॆलवु जनरु निद्रॆयिंद कुरुडरागि अन्य शस्त्रगळन्नु विसर्जिसि – कॆलवरु आनॆगळ मेलॆ, कॆलवरु रथदल्लि मत्तु कॆलवरु कुदुरॆगळ मेलॆ निद्दॆमाडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्राण्यन्ये समुत्सृज्य निद्रान्धाः शेरते जनाः ॥ १८ ॥  
@@ -532,6 +612,11 @@ Some laid themselves down on the backs of elephants, some on cars, and some on h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निद्रांधराद नराधिपरिगॆ ऎल्लि एनु नडॆयुत्तिदॆ ऎन्नुवुदे तिळियुत्तिरलिल्ल. समरदल्लि आ योधरु अन्योन्यरन्नु यमक्षयक्कॆ कळुहिसुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -565,6 +650,11 @@ Some laid themselves down on the backs of elephants, some on cars, and some on h
 Blind with sleep, they became perfectly motionless, O king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वप्नदल्लि कॆलवरु तम्मवरु मत्तु शत्रुगळु ऎंदु तिळियदे समरदल्लि शत्रुगळन्नू संहरिसुत्तिद्दरु. तावू सायुत्तिद्दरु. तम्म कडॆयवरन्नू संहरिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वप्नायमानांस्त्वपरे परानतिविचेतसः ॥ २० ॥  
@@ -594,6 +684,11 @@ Blind with sleep, they became perfectly motionless, O king.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महारणदल्लि निद्रॆयिंद विवेचनरहितराद कॆलवरु बायिगॆ बंदंतॆ मातनाडिकॊळ्ळुत्तिद्दरु. निद्दॆयिंद कण्णुगळु कॆंपागिद्दरू निद्रॆयिंद कुरुडराद नम्मवरु युद्धमाडबेकॆंदु निष्ठॆयिंद निंतिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्माकं च महाराज परेभ्यो बहवो जनाः।  
@@ -614,6 +709,11 @@ Blind with sleep, they became perfectly motionless, O king.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ दारुण कत्तलॆयल्लि कूड निद्रांधरागिद्दरू कॆलवरु रणदल्लि परस्पररन्नु सदॆबडियुत्ता शूररन्नु संहरिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संसर्पन्तो रणे केचिन्निद्रान्धास्ते तथा परान्।  
@@ -633,6 +733,11 @@ Blind with sleep, they became perfectly motionless, O king.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बहळ निद्रॆयिंद तूकडिसुत्तिद्द अनेकरु ऎदुराळिगळु तम्मन्नु संहरिसिदरू अवरिगॆ अदु तिळियुत्तले इरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -659,6 +764,11 @@ Blind with sleep, they became perfectly motionless, O king.
 Other warriors (that were yet awake) in that battle, despatched these to Yama's abode. Others, deprived of their senses, and dreaming in sleep, slew themselves, that is, their own comrades, as also foes. Indeed, these fought in that dreadful battle, uttering various exclamations.
 
 Many warriors, O monarch, of our army, desirous of continuing the fight with the foe, stood with eyes drowsy with sleep. Some brave warriors, during that terrible hour of darkness, though blind with sleep, yet gliding along the field, slew one another in that battle. Many amongst the foe, entirely stupefied by slumber, were slain without their being conscious (of the strokes that launched them into eternity). Beholding this condition of the soldiers, O bull among men, Vibhatsu in a very loud voice, said these words: all of you, with your animals, are worn out with exertion and blind with sleep. Ye warriors, ye are enveloped in darkness and with dust. Therefore, if ye like, ye may rest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सैनिकर आ विधद दुरवस्थॆयन्नु कंडु पुरुषर्षभ बीभत्सुवु नाल्कु दिक्कुगळल्लियू प्रतिध्वनिसुवंतॆ उच्छध्वनियल्लि ई मातन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -688,6 +798,13 @@ Many warriors, O monarch, of our army, desirous of continuing the fight with the
 Indeed, here, on the field of battle close your eyes for a while.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“वाहनसहितरागि नीवॆल्लरू निद्रॆयिंद कुरुडागिद्दीरि! ई सैन्यवू कूड गाढांधकारदिंद मत्तु बहळ धूळिनिंद आवृतवागिबिट्टिदॆ.
+
+सैनिकरे! निमगॆल्लरिगू सरियॆन्निसिदरॆ स्वल्प काल युद्ध माडबेडि! ई रणभूमियल्लिये मुहूर्तकाल कण्णुमुच्चि निद्रिसिरि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रान्ता भवन्तो निद्रान्धाः सर्व एव सवाहनाः।  
@@ -715,6 +832,11 @@ Indeed, here, on the field of battle close your eyes for a while.
 Then when the moon will rise, ye Kurus and Pandavas, ye may again, having slept and taken rest, encounter each other for the sake of heaven.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुपांडवरे! विश्रांतियन्नु पडॆदु निद्रॆयिंद ऎच्चरगॊंड नीवु चंद्रनु उदयवागलु पुनः हिंदिनंतॆये अन्योन्यरन्नु स्वर्गक्कॆ कळुहिसुविरंतॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विनिद्रा विश्रान्ताश्चन्द्रमस्युदिते पुनः।  
@@ -734,6 +856,11 @@ Then when the moon will rise, ye Kurus and Pandavas, ye may again, having slept 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्व धर्मज्ञ धार्मिक आ सैनिकरु अवन आ मातन्नु केळि सरियॆंदुकॊंडु अन्योन्यरिगॆ: “कर्ण! कर्ण! राजन् दुर्योधन! युद्धवन्नु कूडले निल्लिसि. पांडवर सेनॆयू कूड युद्धदिंद विरतवागिदॆ!” ऎंदु कूगि हेळिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -785,6 +912,11 @@ Hearing these words of the virtuous Arjuna, the virtuous warriors (of the Kuru a
 Then at those words of Phalguna, uttered loudly by him, the Pandava army as also thine, O Bharata, abstained from battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! हागॆये फल्गुननु अल्लल्लि कूगि हेळुत्तिरलु स्वल्पसमयदल्लिये पांडवर सेनॆ मत्तु निन्नवरु युद्धवन्नु निल्लिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा विक्रोशमानस्य फाल्गुनस्य ततस्ततः।  
@@ -808,6 +940,11 @@ Then at those words of Phalguna, uttered loudly by him, the Pandava army as also
 <details><summary>Ganguli</summary>
 
 Indeed, these noble words of Partha were highly applauded by the gods, the high-souled Rishis, and all the gladdened soldiers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म अर्जुनन आ सलहॆयन्नु देवतॆगळू, ऋषिगळू, ऎल्ल सैनिकरू परम हर्षितरागि श्लाघिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -835,6 +972,11 @@ Indeed, these noble words of Partha were highly applauded by the gods, the high-
 Applauding those kind words, O Bharata, all the troops, O king, worn out with exertion, laid -themselves down for sleep, O bull of Bharata's race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! राजन्! भरतर्षभ! दयाभरित आ मातन्नु गौरविसि सर्वसेनॆगळू मुहूर्तकाल रणदल्लिये मलगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् सम्पूज्य वचोऽक्रूरं सर्वसैन्यानि भारत।  
@@ -858,6 +1000,11 @@ Applauding those kind words, O Bharata, all the troops, O king, worn out with ex
 <details><summary>Ganguli</summary>
 
 Then that army of thine, O Bharata, happy at the prospect of rest and sleep, sincerely blessed Arjuna saying, 'In thee are the Vedas as also all weapons! In thee are intelligence and prowess!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! निन्न ध्वजवुळ्ळवरु कूड विश्रांतियन्नु पडॆदु सुखवन्नु नीडिद वीर अर्जुननन्नु प्रशंसिसुत्ता हेळिदरु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -885,6 +1032,11 @@ Then that army of thine, O Bharata, happy at the prospect of rest and sleep, sin
 In thee, O mighty armed one, are righteousness and compassion for all creatures, O sinless one!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अनघ! महाबाहो! निन्नल्लि वेदगळु, अस्त्रगळु मत्तु बुद्धि-पराक्रमगळु हागू धर्म मत्तु भूतगळ मेलॆ दयॆयु मूर्तिमत्तागि नॆलॆसिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वयि वेदास्तथास्त्राणि त्वयि बुद्धिपराक्रमौ।  
@@ -910,6 +1062,11 @@ In thee, O mighty armed one, are righteousness and compassion for all creatures,
 And since we have been comforted by thee, we wish thy good, O Partha! Let prosperity be to thee! Soon do thou get, O hero, those objects that are dear to thy heart!' Blessing him thus, O tiger among men, those great car-warriors, overcome with sleep, became silent, O monarch! Some laid themselves down on horseback, some on the car-boxes, some on the necks of elephants, and some on the bare ground. Many men, with their weapons and maces and swords and battle axes and lances and with their armours on, laid themselves down for sleep, apart from one another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! वीर! बळलिद्द नमगॆ नीनु आश्वासनॆयित्तु निद्रॆय परमसुखवन्नु अनुभविसुवंतॆ माडिदॆ. बेगनॆ निन्न मनस्सिगॆ प्रियवादुदन्नु पडॆदुकॊळ्ळुवॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्चाश्वस्तास्तवेच्छामः शर्म पार्थ तदस्तु ते।  
@@ -929,6 +1086,11 @@ And since we have been comforted by thee, we wish thy good, O Partha! Let prospe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! ई रीति महारथरु आ नरव्याघ्रनन्नु प्रशंसिसुत्ता स्वल्प हॊत्तिनल्लिये निद्रापरवशरागि सुम्मनादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -957,6 +1119,13 @@ And since we have been comforted by thee, we wish thy good, O Partha! Let prospe
 Elephants, heavy with sleep, made the earth cool with the breath of their nostrils, that passed through their snake-like trunks spotted with dust.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु कुदुरॆगळ मेलॆये मलगिदरु. इन्नु कॆलवरु रथद आसनगळ मेलॆ, अन्यरु आनॆगळ हॆगलिनमेलू मत्तु इन्नु कॆलवरु भूमियमेलू मलगिदरु.
+
+मनुष्यरु आयुधगळॊंदिगॆ, गदॆगळन्नु हिडिदुकॊंडु, खड्ग-परशुगळन्नु हिडिदु, कॆलवरु प्रास-कवचगळॊंदिगॆ प्रत्येक प्रत्येकवागि मलगिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वपृष्ठेषु चाप्यन्ये रथनीडेषु चापरे।  
@@ -978,6 +1147,11 @@ Elephants, heavy with sleep, made the earth cool with the breath of their nostri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निद्रॆयिंद कुरुडागिद्द आनॆगळु सर्पक्कॆ समानवागिद्द मत्तु भूमिय धूळिनिंद अवलिप्तवागिद्द सॊंडिलुगळिंद सुदीर्घ श्वासोच्छ्वासगळन्नु बिडुत्ता रणांगणवन्ने शीतलगॊळिसिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1010,6 +1184,11 @@ Elephants, heavy with sleep, made the earth cool with the breath of their nostri
 Indeed, the elephants, as they breathed on the ground, looked beautiful like hills scattered (on the field of battle) over whose breasts hissed gigantic snakes. Steeds, in trappings of gold and with manes mingling with their yokes, stamping their hoofs made even grounds uneven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुदीर्घवागि निट्टुसिरुबिडुत्ता मलगिद्द आनॆगळु आ रणांगणदल्लि भुसुगुट्टुव सर्पगळिंद कूडिद कडिदु बिद्दिरुव पर्वतगळंतॆ काणुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुप्ताः शुशुभिरे तत्र निःश्वसन्तो महीतले।  
@@ -1033,6 +1212,11 @@ Indeed, the elephants, as they breathed on the ground, looked beautiful like hil
 <details><summary>Ganguli</summary>
 
 Thus every one, O king, slept there with the animal he rode.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कांचनद कडिवाणगळुळ्ळ कुदुरॆगळु कत्तिन कूदलुगळमेलॆ कट्टल्पट्टिद्द नॊगगळिंदलू गॊरसुगळ तुदियिंदलू भूमियन्नु कॆरॆयुत्ता समवागिद्द रणभूमियन्नु हळ्ळ-तिट्टुगळागुवंतॆ माडिदवु. राजेंद्र! अल्लि ऎल्लकडॆ कुदुरॆगळु रथगळिगॆ कट्टिकॊंडे निद्दॆमाडुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1094,6 +1278,11 @@ Thus steeds and elephants and warriors, O bull of Bharata's race, very much worn
 That slumbering host, deprived of sense and sunk in sleep, then looked like a wonderful picture drawn on canvas by skilful artists.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ तम्म वाहनगळॊडनॆ सुम्मने चलिसदे गाढनिद्रॆयल्लि मलगिरुवुदन्नु नोडिदरॆ कुशल चित्रकारनु चित्रपटद मेलॆ अद्भुत चित्रवन्नु बरॆदिरुवनो ऎंबंतॆ तोरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् तथा निद्रया भग्नमबोधं प्रास्वपद् भृशम्।  
@@ -1127,6 +1316,11 @@ That slumbering host, deprived of sense and sunk in sleep, then looked like a wo
 Those Kshatriyas, decked in ear-rings and endued with youth, with limbs mangled by shafts, and immersed in sleep, having laid themselves down on the coronal globes of elephants, looked as if they were lying on the deep bosom of beautiful ladies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परस्परर सायकगळिंद अंगांगगळल्लि गायगॊंडु आनॆगळ कुंभस्थळगळ मेलॆ मुखवन्निट्टु मलगिरुव कुंडलगळन्नु धरिसिद्द आ युवकरु कामिनियर कुचगळ नडुवॆ मुखवन्नु हुदुगिसिकॊंडु मलगिरुव कामुकरंतॆ काणुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते क्षत्रियाः कुण्डलिनो युवानः  
@@ -1152,6 +1346,11 @@ Those Kshatriyas, decked in ear-rings and endued with youth, with limbs mangled 
 <details><summary>Ganguli</summary>
 
 Then the moon, that delighter of eye and lord of lilies, of hue white as the checks of a. beautiful lady, rose, adorning the direction presided over by Indra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग कामिनियर कपोलगळंतॆ बिळुपागिद्द नयनानंदकर कुमुदनाथ चंद्रनु महेंद्रन पूर्व दिक्कन्नु अलंकरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1232,6 +1431,11 @@ That lover of all assemblage of lilies (in the world), bright as the body of Mah
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग मुहूर्तकालदल्लि मॊलद चिह्नॆयुळ्ळ भगवान् प्रभु चंद्रनु नक्षत्रगळ बॆळकन्नु ताने हीरिकॊळ्ळुत्ता मॊदलु अरुणनन्नु तोरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मुहूर्ताद् भगवान् पुरस्ताच्छशलक्षणः।  
@@ -1265,6 +1469,11 @@ Soon, however, that divine lord having the hare for his mark showed himself shed
 Then the rays of that luminary, dispelling the darkness by their splendour, slowly spread themselves over all the quarters, the welkin, and the earth. Soon, therefore, the world became illuminated.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरुणन उदयवन्नु अनुसरिसि चंद्रनु सुवर्णप्रभॆगॆ समान प्रभॆय दॊड्ड किरणगळ समूहगळन्नु मंद मंदवागि हॊरहॊम्मिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरुणस्य तु तस्यानु जातरूपसमप्रभम्।  
@@ -1288,6 +1497,11 @@ Then the rays of that luminary, dispelling the darkness by their splendour, slow
 <details><summary>Ganguli</summary>
 
 The unspeakable darkness that had hidden everything quickly fled away.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चंद्रन आ रश्मिगळु प्रभॆयिंद कत्तलॆयन्नु ओडिसुत्ता, मॆल्ल मॆल्लगॆ ऎल्ल दिक्कुगळन्नू अंतरिक्ष-भूमिगळन्नु व्यापिसिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1316,6 +1530,11 @@ The unspeakable darkness that had hidden everything quickly fled away.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग मुहूर्तकालदल्लि विश्ववे ज्योतिर्मयवागि बॆळगितु. हेळहॆसरिल्लदंतॆ कत्तलॆयु ऎल्लिगो ओडिहोयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मुहूर्ताद् भुवनं ज्योतिर्भूतमिवाभवत्।  
@@ -1341,6 +1560,11 @@ The unspeakable darkness that had hidden everything quickly fled away.
 When the world was thus illuminated into almost daylight by the moon, amongst the creatures that wander at night, some continued to roam about and some abstained. That host, O king, awakened by the rays of the sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! निशाकरनु पूर्णप्रकाशदिंद बॆळगुत्तिरलागि हगलिनंतॆये लोकवु चंद्रन बॆळकिनिंद बॆळगतॊडगलु कॆलवु नक्तंचर प्राणिगळु अल्लल्लि संचरिसतॊडगिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिप्रकाशिते लोके दिवाभूते निशाकरे।  
@@ -1360,6 +1584,11 @@ When the world was thus illuminated into almost daylight by the moon, amongst th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! सूर्यन रश्मिगळिंद कमलपुष्पगळ वनवु विकसितवागुवंतॆ चंद्रकिरणगळ स्पर्शदिंद सैन्यवु ऎच्चरगॊंडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1384,6 +1613,11 @@ When the world was thus illuminated into almost daylight by the moon, amongst th
 <details><summary>Ganguli</summary>
 
 Indeed, that sea of troops was awakened by the rays of the moon bloomed (into life) like an assemblage of lotuses expanded by the rays of the sun. Indeed, that sea of troops was awakened by the risen moon like the ocean swelling up in agitated surges at the rise of that luminary. Then, O king, the battle once more commenced on earth, for the destruction of the earth's population, between men that desired to attain to heaven.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चंद्रोदयद प्रभावदिंद समुद्रवु अल्लोल-कल्लोलवागुवंतॆ चंद्रोदयदिंद ऎच्चॆत्त सेनासागरवू क्षोभॆगॊंडितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1412,6 +1646,11 @@ Indeed, that sea of troops was awakened by the rays of the moon bloomed (into li
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अनंतर परम लोकगळन्नु बयसिद्द अवर नडुवॆ लोकविनाशकारि आ युद्धवु पुनः प्रारंभवायितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रववृते युद्धं पुनरेव विशाम्पते।  
@@ -1421,6 +1660,11 @@ Indeed, that sea of troops was awakened by the rays of the moon bloomed (into li
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 प्रजानाथ! तदनन्तर इस जगत्‌में महान् जनसंहारके लिये परलोककी इच्छा रखनेवाले योद्धाओंका वह युद्ध पुनः आरम्भ हो गया॥५६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि द्रोणवध पर्वदल्लि रात्रियुद्धे सैन्यनिद्रा ऎन्नुव नूराऐवत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

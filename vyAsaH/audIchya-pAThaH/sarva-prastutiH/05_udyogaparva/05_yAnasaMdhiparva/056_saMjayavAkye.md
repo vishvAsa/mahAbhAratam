@@ -14,6 +14,11 @@ title_full = "056 संजयद्वारा अर्जुनके ध्
 
 संजयद्वारा अर्जुनके ध्वज एवं अश्वोंका तथा युधिष्ठिर आदिके घोड़ोंका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+“एळु अक्षौहिणिगळन्नु पडॆदु कौंतेय युधिष्ठिरनु राजरॊंदिगॆ युद्धक्कागि एनु माडुत्तिद्दानॆ?” ऎंदु दुर्योधननु केळलु संजयनु पांडवर रथगळन्नु वर्णिसिदुदु (1-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "056 संजयद्वारा अर्जुनके ध्
 "Duryodhana said, 'Having obtained, O Sanjaya, an army numbering seven Akshauhinis, what is Yudhishthira, the son of Kunti, with the other kings in his company, doing in view of the war?'
 
 "Sanjaya said, 'Yudhishthira, O king, is very cheerful in view of the battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “संजय! एळु अक्षौहिणिगळन्नु पडॆदु कौंतेय युधिष्ठिरनु राजरॊंदिगॆ युद्धक्कागि एनु माडुत्तिद्दानॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _दुर्योधनने पूछा—_ संजय! यह तो ब
 And so also are Bhimasena and Arjuna. The twins also are perfectly fearless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! युद्धद कुरितु युधिष्ठिरनु अतीव हर्षितनागिद्दानॆ. भीमसेन-अर्जुनरू, इब्बरु यमळरू कूड भयपडुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतीव मुदितो राजन् युद्धप्रेप्सुर्युधिष्ठिरः।  
@@ -94,6 +109,11 @@ _संजयने कहा—_ राजन्! युधिष्ठिर �
 <details><summary>Ganguli</summary>
 
 Desirous of making an experiment of the mantras (obtained by him). Vibhatsu, the son of Kunti, yoked his celestial car illuminating all the directions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मंत्रगळन्नु परीक्षिसलु कौंतेय बीभत्सुवु ऎल्ल दिक्कुगळन्नू बॆळगिसुव दिव्य रथवन्नु सिद्धपडिसिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -132,6 +152,11 @@ Desirous of making an experiment of the mantras (obtained by him). Vibhatsu, the
 Accoutred in mail, he looked like a mass of clouds charged with lightning.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कवचगळन्नु धरिसिद अवनु मिंचिनिंद कूडिद कप्पु मोडदंतॆ काणिसुत्तानॆ. स्वल्प योचिसि अवनु हर्षदिंद ननगॆ ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमपश्याम संनद्धं मेघं विद्युद्युतं यथा।  
@@ -157,6 +182,11 @@ Accoutred in mail, he looked like a mass of clouds charged with lightning.
 After reflecting for a while, he cheerfully addressed me, saying,--Behold, O Sanjaya, these preliminary signs. We will certainly conquer.' Indeed, what Vibhatsu said unto me appeared to me to be true.'
 
 "Duryodhana said, 'Thou rejoicest to applaud those sons of Pritha defeated at dice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“संजय! मॊदल ई रूपवन्नु नोडु. नावु गॆल्लुत्तेवॆ!” बीभत्सुवु ननगॆ हेळिदुदु सत्यवागि तोरितु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -196,6 +226,11 @@ Tell us now what sort of steeds are yoked unto Arjuna's car and what sort of ban
 "Sanjaya said, 'O great king, the celestial artificer called Tashtri or Bhaumana, aided by Sakra and Dhatri, created forms of diverse kinds and great beauty for Arjuna's car.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “अक्षदल्लि सोत आ पार्थरन्नु प्रशंसिसुवुदरल्लि नीनु खुषिपडुवंतिदॆ! हेळु! अर्जुनन रथवु हेगिदॆ? अश्वगळु, ध्वजवु हेगिवॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रशंसस्यभिनन्दंस्तान् पार्थानक्षपराजितान् ।  
@@ -220,6 +255,11 @@ _दुर्योधन बोला—_ संजय! तुम तो जू
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “विभो! विशांपते! शक्रनॊंदिगॆ भौवननु धात्रा त्वष्टन सहायदिंद अवर रथदल्लिरुव बहुचित्र रूपगळन्नु कल्पिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -249,6 +289,11 @@ _संजयने कहा—_ प्रजानाथ! विश्वक�
 <details><summary>Ganguli</summary>
 
 And displaying divine illusion they placed on his flagstaff those celestial forms, large and small, of great value.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन ध्वजदल्लि देवमायॆयन्नु तोरिसुव, दॊड्ड मत्तु सण्ण दिव्य आकारगळन्नु नीडिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -308,6 +353,11 @@ And at Bhimasena's request, Hanumat, the son of the Wind-god, will also place hi
 And Bhaumana has, in its creation, had recourse to such illusion that that banner covers, both perpendicularly and laterally, an area of one yojana, and even if trees stand in its way, its course cannot be impeded.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भौवननु मायॆयिंद ध्वजवु ऎल्ल दिक्कुगळल्लियू, मेलॆ मत्तु कॆळगॆ ऒंदु योजन दूरदवरॆगॆ पसरिसुवंतॆ माडिद्दानॆ. गिडमरगळू अदर दारियन्नु तडॆयलारवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वा दिशो योजनमात्रमन्तरं  
@@ -348,6 +398,11 @@ And Bhaumana has, in its creation, had recourse to such illusion that that banne
 Indeed, even as Sakra's bow of diverse colours is exhibited in the firmament, and nobody knows of what it is made, so hath that banner been contrived by Bhaumana, for its form is varied and ever varying. And as column of smoke mixed with fire riseth up, covering the sky and displaying many bright hues and elegant shapes, so doth that banner contrived by Bhaumana rear its head. Indeed, it hath no weight, nor is it capable of being obstructed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आकाशदल्लि कामनबिल्लु प्रकाशिसुवंतॆ ऒंदे बण्णवन्नु तोरिसुवुदिल्ल. अदु यावुदरिंद माडल्पट्टिदॆयॆंदु यारिगू तिळियदु. हागॆ भौवननु अदन्नु निर्मिसिद्दानॆ. अदर आकार-रूपगळु बहळ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाऽऽकाशे शक्रधनुः प्रकाशते  
@@ -371,6 +426,11 @@ Indeed, even as Sakra's bow of diverse colours is exhibited in the firmament, an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बॆंकि-हॊगॆगळु ऒंदागि मेलेरुवंतॆ अदर शरीरदिंद तेजस्सिन बण्णगळु हॊरसूसुत्तवॆ. आ रीतियल्लि भौवननु ध्वजवन्नु निर्मिसिद्दानॆ. अदक्कॆ भारवे इल्ल. अदन्नु तडॆयुवुदू असाध्य.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +466,11 @@ Indeed, even as Sakra's bow of diverse colours is exhibited in the firmament, an
 <details><summary>Ganguli</summary>
 
 And unto that car are a century of excellent celestial steeds of white hue and endued with the speed of the mind, all presented by Chitrasena (the king of the Gandharvas). And neither on earth, O king, nor in the sky, nor in heaven, their course can be impeded. And formerly a boon hath been granted to the effect that their number would always remain full how often so ever they might be slain. And unto Yudhishthira's car are yoked large steeds of equal energy and white in colour like ivory.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदक्कॆ चित्ररथनु कॊट्ट वायुवेगवुळ्ळ दिव्यवाद बिळिय नूरु कुदुरॆगळन्नु कट्टलागिवॆ. कॊल्लल्पट्ट हागॆ अवुगळ संख्यॆयु यावागलू पूर्णवागिरुववॆंदु हिंदॆ वरवित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -444,6 +509,11 @@ And unto that car are a century of excellent celestial steeds of white hue and e
 And unto Bhimasena's car are yoked courses endued with the speed of the wind and the splendour of the seven Rishis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये राज (युधिष्ठिरन) रथक्कॆ दंतवर्णद गात्रदल्लि दॊड्ड, वीर्यदल्लि समनाद हॊळॆयुत्तिरुव कुदुरॆगळन्नु कट्टलागिदॆ. हागॆये रणदल्लि भीमसेनन वाहनक्कॆ सप्तर्षिगळंतॆ तोरुव वायुवेगविरुव कुदुरॆगळिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा राज्ञो दन्तवर्णा बृहन्तो  
@@ -478,6 +548,11 @@ And unto Bhimasena's car are yoked courses endued with the speed of the wind and
 And steeds of sable bodies and backs variegated like the wings of the Tittri bird, all presented by his gratified brother Falguna, and superior to those of the heroic Falguna himself, cheerfully carry Sahadeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहदेवनु देहद मेलॆ चुक्कॆगळिरुव, बॆन्निन मेलॆ गिळिय बण्णवन्नु तळॆदिरुव, अण्ण फल्गुननु प्रीतियिंद कॊट्टिरुव, वीर सहोदरन कुदुरॆगळिगिंतलू विशिष्टवाद कुदुरॆगळन्नु ओडिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कल्माषाङ्गास्तित्तिरिचित्रपृष्ठा  
@@ -505,6 +580,11 @@ And steeds of sable bodies and backs variegated like the wings of the Tittri bir
 <details><summary>Ganguli</summary>
 
 And Nakula of Ajamida's race, the son of Madri, is borne, like Indra the slayer of Vritra, by excellent steeds, presented by the great Indra himself, all mighty as the wind and endued with great speed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+माद्रिय मग अजमीड नकुलनन्नु महेंद्रनु नीडिद उत्तम कुदुरॆगळु कॊंडॊय्युत्तवॆ. वेगदल्लि अवु वायुविगॆ समनादवु. आ तरस्विगळु वृत्रशत्रु इंद्रनन्नु हेगो हागॆ आ वीरनन्नु हॊरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -536,6 +616,11 @@ And Nakula of Ajamida's race, the son of Madri, is borne, like Indra the slayer 
 And excellent steed of large size, equal unto those of the Pandavas themselves in years and strength, endued with great swiftness and of handsome make, and all presented by the celestials, carry those youthful princes, the sons of Subhadra and Draupadi.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वयस्सिनल्लि मत्तु विक्रमदल्लि इवुगळन्नु होलुव, वेगदल्लि सरिसाटियिरद, देवतॆगळु कॊट्टिरुव उत्तम दॊड्ड कुदुरॆगळु सौभद्रिये मॊदलाद द्रौपदेय कुमाररन्नु हॊरुत्तवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुल्याश्चैभिर्वयसा विक्रमेण  
@@ -547,6 +632,11 @@ And excellent steed of large size, equal unto those of the Pandavas themselves i
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अवस्था और बल-पराक्रममें पूर्वोक्त अश्वोंके ही समान महान् वेगशाली, विचित्र रूप-रंगवाले उत्तम जातिके अश्व सुभद्रानन्दन अभिमन्युसहित द्रौपदीके पुत्रोंका भार वहन करते हैं। वे विशाल अश्व भी देवताओंके दिये हुए हैं॥१७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि यानसंधि पर्वदल्लि संजयवाक्यदल्लि ऐवत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

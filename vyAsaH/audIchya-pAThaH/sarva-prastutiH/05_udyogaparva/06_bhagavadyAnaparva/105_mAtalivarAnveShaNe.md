@@ -14,6 +14,11 @@ title_full = "105 भगवान् विष्णुके द्वारा
 
 भगवान् विष्णुके द्वारा गरुड़का गर्वभंजन तथा दुर्योधनद्वारा कण्व मुनिके उपदेशकी अवहेलना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+इंद्रनु नागनिगॆ आयुस्सन्नु कॊट्टिद्दुदन्नु केळि कुपितनाद गरुडनु रभसदिंद इंद्रनल्लिगॆ बंदु अवनन्नु हीयाळिसि तन्न पराक्रमवन्नु हेळिकॊळ्ळुत्ता बलशालियु यारु ऎंदु निश्चितवागलि ऎंदु पंथक्कॆ आह्वानिसिदुदु (1-17). आग विष्णुवु तन्न बलतोळन्नु गरुडन मेलॆ इडलु, अदन्नू हॊरलारदे गरुडनु कुसिदु बिद्दुदु मत्तु विष्णुविनल्लि क्षमॆ केळिदुदु (18-30). “नीनू कूड ऎल्लियवरॆगॆ आ वीर पांडुसुतरन्नु रणदल्लि ऎदुरिसुवुदिल्लवो अल्लियवरॆगॆ जीविसिरुत्तीयॆ.” ऎंदु कण्वनु दुर्योधननिगॆ उपदेशिसलु दुर्योधननु तन्न तॊडॆयन्नु चप्परिसि “ईश्वरनिंद हेगॆ सृष्टिसल्पट्टिद्देनो, नन्न भविष्य मत्तु दारियु हेगॆ नडॆसुत्तदॆयो हागॆये नानु माडुत्तेनॆ” ऎंदु उत्तरिसुवुदु (31-38).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "105 भगवान् विष्णुके द्वारा
 <details><summary>Ganguli</summary>
 
 "Kanwa said, 'Meanwhile, O Bharata, the mighty Garuda heard what had happened, viz., the bestowal by Sakra of length of days on the Naga Sumukha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कण्वनु हेळिदनु: “भारत! नडॆदुदन्नु – शक्रनु नागनिगॆ आयुस्सन्नु कॊट्टिद्दुदन्नु - महाबल गरुडनु केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _कण्व मुनि कहते हैं—_ भारत! महाब
 And inflamed with great anger, that ranger of the firmament, Suparna, smiting the three worlds by the hurricane caused by the flappings of his wings, quickly came to Vasava. And Garuda said, 'O illustrious one, disregarding me why hast thou interfered with my sustenance. Having granted me a boon of thy own will, why dost thou now withdraw it?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परमकृद्धनागि खग सुपर्णनु तन्न रॆक्कॆगळिंद महा धूळन्नॆब्बिसि त्रिभुवनद वासवन बळि धाविसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पक्षवातेन महता रुद्‌ध्वा त्रिभुवनं खगः।  
@@ -89,6 +104,11 @@ And inflamed with great anger, that ranger of the firmament, Suparna, smiting th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गरुडनु हेळिदनु: “भगवन्! नन्नन्नु अल्लगळॆदु नीनु एकॆ नन्न हसिवॆगॆ भंग तरुत्तिद्दीयॆ. नीने बयसि कॊट्ट वरवन्नु पुनः हिंदॆ तॆगॆदुकॊळ्ळुत्तिद्दियॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् किमवज्ञानाद् वृत्तिः प्रतिहता मम।  
@@ -112,6 +132,11 @@ _गरुड बोले—_ भगवन्! आपने अवहेलन�
 <details><summary>Ganguli</summary>
 
 The Supreme Lord of all creatures hath, from the beginning, ordained what my food is to be.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निसर्गद सर्वभूतगळ सर्वभूतेश्वर धात्रनु नन्न आहारवन्नु निश्चयिसिद्दानॆ. नीनु एकॆ अदन्नु तडॆयुत्तिद्दीयॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -139,6 +164,11 @@ The Supreme Lord of all creatures hath, from the beginning, ordained what my foo
 Why dost thou then stand in the way of that divine decree?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु ई महानागनन्नु मत्तु समयवन्नु निर्दिष्टगॊळिसिद्दॆ. देव! इदरिंद नानु नन्न महा संख्यॆय संततिगॆ उणिसुववनिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृतश्चैष महानागः स्थापितः समयश्च मे।  
@@ -162,6 +192,11 @@ Why dost thou then stand in the way of that divine decree?
 <details><summary>Ganguli</summary>
 
 I had selected this great Naga and had fixed time, for O god, I had intended to offer the meat of his body, as sustenance to my numerous progeny. When he, therefore, hath obtained a boon from thee and hath become indestructible by me, how can I henceforth dare kill another of his species?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदरिंद नानु बेरॆ यारन्नू अन्यथा हिंसिसलु बयसुवुदिल्ल. देवराज! निनगिष्टबंदंतॆ बेकंतॆले नानु मत्तु हागॆये नन्न परिवारदवरु, नन्न मनॆयल्लि नेमिसिरुव सेवकरु प्राणवन्नु तॊरॆयबेकु ऎंदु नीनु ई आटवन्नु आडुत्तिद्दीयॆ! वासव! अदरिंद नीनु संतोषगॊळ्ळुत्तीयॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -220,6 +255,11 @@ Dost thou sport thus, O Vasava, as thou listest? I, however, shall have to die, 
 Indeed, O slayer of Vala and Vritra, I deserve all this, nay more, since being the lord of the three worlds in might. I yet consented to become the servant of another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलवृत्रहन्! इदक्कॆ मत्तु इदक्किंतलू हॆच्चिनदक्कॆ नानु अर्ह. त्रैलोक्येश्वरनादरू नानु इतरर सेवकमात्र आगिबिट्टिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्चैवाहमर्हामि भूयश्च बलवृत्रहन् ।  
@@ -243,6 +283,11 @@ Indeed, O slayer of Vala and Vritra, I deserve all this, nay more, since being t
 <details><summary>Ganguli</summary>
 
 O monarch of the three worlds, Vishnu, however, is not the only cause of my inferiority, for though, O Vasava, I am quite thy equal, yet the sovereignty of the three worlds resteth on thee, O chief of the celestials.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवेश! त्रैलोक्यराज! वासव! नानु निन्न समनागिद्दरू विष्णुविन कारणदिंद राज्यवु निन्नल्लिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -270,6 +315,11 @@ O monarch of the three worlds, Vishnu, however, is not the only cause of my infe
 Like thee, I also have a daughter of Daksha for my mother and Kasyapa for my father. Like thee, I also can, without any fatigue, bear the weight of the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ननगॆ कूड दक्षन मगळु जननि मत्तु कश्यपनु तंदॆ. निन्नंतॆये नानू कूड समस्त लोकगळन्नु आयासगॊळ्ळदे ऎत्ति हिडियबल्लॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममापि दक्षस्य सुता जननी कश्यपः पिता।  
@@ -293,6 +343,11 @@ Like thee, I also have a daughter of Daksha for my mother and Kasyapa for my fat
 <details><summary>Ganguli</summary>
 
 I have strength that is immeasurable and incapable of being resisted by any creature. In the war with the Daityas I also achieved grand feats.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ननगॆ कूड सर्वभूतगळु सहिसलागद विपुल बलविदॆ. दैत्यरॊंदिगॆ युद्धदल्लि नानू कूड महा कर्मगळन्नु माडिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -320,6 +375,11 @@ I have strength that is immeasurable and incapable of being resisted by any crea
 Srutasri and Srutasena and Vivaswat, and Rochanamukha, and Prasrura, and Kalakaksha amongst the sons of Diti were slain by me. Perching yet on the flag-staff of thy younger brother's car I carefully protect it in battle, and sometimes also I bear that brother of thine on my back.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानू कूड दितिय मक्कळाद श्रुतश्री, श्रुतसेन, विवस्वान्, रोचनामुख, प्रसभ, कालकाक्षरन्नु संहरिसिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतश्रीः श्रुतसेनश्च विवस्वान् रोचनामुखः।  
@@ -339,6 +399,11 @@ Srutasri and Srutasena and Vivaswat, and Rochanamukha, and Prasrura, and Kalakak
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॊम्मॆ निन्न तम्मन ध्वजस्थानक्कॆ होगि नानु अवनन्नु रक्षिसलु प्रयत्निसुत्तेनॆ मत्तु अवनन्नु नानु नन्न बॆन्न मेलॆ एरिसिकॊंडु कॊंडॊय्युत्तेनॆ. बहुषः ई कारणदिंदले नीनु नन्नन्नु कीळागि काणत्तिद्दीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -363,6 +428,11 @@ Srutasri and Srutasena and Vivaswat, and Rochanamukha, and Prasrura, and Kalakak
 <details><summary>Ganguli</summary>
 
 It is, perhaps, for this that thou disregardest me. Who else in the universe is there that is capable of bearing such heavy burthens? Who is there that is stronger than myself? Superior though I am, I yet bear on my back this younger brother of thine with all his friends.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंथह भारवन्नु हॊरबल्लवरु बेरॆ यारिद्दारॆ? ननगिंतलू बलशालिगळु बेरॆ यारिद्दारॆ? नानु इष्टु विशिष्टनागिद्दरू कूड अवनन्नु बांधवरॊंदिगॆ हॊरुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -390,6 +460,11 @@ It is, perhaps, for this that thou disregardest me. Who else in the universe is 
 When, however, disregarding me thou hast interfered with my foods, thou hast, O Vasava, inflicted disgrace on me, like this younger brother of thine that had hitherto been disgracing me by making me bear him on my back.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासव! नन्नन्न्नु कडॆगणिसि नन्न भोजनक्कॆ अड्डियागि नीनू कूड निन्न तम्मनंतॆ नन्न गौरववन्नु कळॆयुत्तिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवज्ञाय तु यत् तेऽहं भोजनाद् व्यपरोपितः।  
@@ -415,6 +490,11 @@ When, however, disregarding me thou hast interfered with my foods, thou hast, O 
 As regards thyself, O Vishnu, amongst all those endued with prowess and strength that have been born of Aditi's womb, thou art superior in strength.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदितियल्लि हुट्टिदवरॆल्ल बलविक्रमशालिगळु. आदरॆ अवरल्लॆल्ला नीने विशेषवागिरुव बलशालि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदित्यां य इमे जाता बलविक्रमशालिनः।  
@@ -438,6 +518,11 @@ As regards thyself, O Vishnu, amongst all those endued with prowess and strength
 <details><summary>Ganguli</summary>
 
 Yet thee I bear without any fatigue, with only one of my feathers. Think coolly then, O brother, who amongst us is stronger?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरू नानु निन्नन्नु नन्न ऒंदे ऒंदु रॆक्कॆय मेलॆ एनू आयासविल्लदे हॊरुत्तेनॆ. अय्या! हीगिरुवाग इल्लि यारु बलशालि ऎन्नुवुदन्नु नीने विमर्शिसि हेळु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -472,6 +557,13 @@ Yet thee I bear without any fatigue, with only one of my feathers. Think coolly 
 "Kanwa continued, 'Hearing the proud words of that bird foreshadowing danger the bearer of the discus, provoking Tarkshya still more, said unto him, 'Though so very weak, why dost thou, O Garuda, yet regard thyself strong, O oviparous creature, it ill behoveth thee to vaunt thus in our presence. The three worlds united together cannot bear the weight of my body. I myself bear my own weight and thine also. Come now, bear thou the weight of this one right arm of mine. If thou canst bear even this, thy boast would be regarded as reasonable. Saying this, the holy one placed his arms on Garuda's shoulders. Thereupon the latter fell down, afflicted with its weight, confounded, and deprived of his senses. And Garuda, felt that the weight of that one arm of Vishnu was as great as that of the entire Earth with her mountains.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कण्वनु हेळिदनु: “आ खगद जंबद मातुगळन्नु केळि तॊंदरॆगळन्नु कॊडबहुदॆंदु तिळिदु रथचक्रभृतु विष्णुवु तार्क्षनिगॆ हेळिदनु.
+
+“गुरुत्मन्! तुंबा दुर्बलनागिद्दरू निन्नन्नु नीने बलवंतनॆंदु एकॆ परिगणिसुत्तिरुवॆ? अंडज! नम्म ऎदिरु ई रीति आत्म स्तुति माडिकॊळ्ळुवुदु निनगॆ सरियल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तस्य वचनं श्रुत्वा खगस्योदर्कदारुणम्।  
@@ -494,6 +586,11 @@ _कण्व मुनि कहते हैं—_ राजन्! गरु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न देहवन्नु ई मूरुलोकगळु ऒंदादरू हॊरलु अशक्त. नानु नन्न मत्तु निन्न भारवन्नू सेरि हॊत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रैलोक्यमपि मे कृत्स्नमशक्तं देहधारणे।  
@@ -514,6 +611,11 @@ _कण्व मुनि कहते हैं—_ राजन्! गरु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बा! नन्न ई ऒंदु बल तोळन्नु नीनु हॊरु. नीनु ई ऒंदन्नु हॊत्तॆयॆंदादरॆ नीनु हेळिद्दुदु सफलवादंतॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमं तावन्ममैकं त्वं बाहुं सव्येतरं वह।  
@@ -533,6 +635,11 @@ _कण्व मुनि कहते हैं—_ राजन्! गरु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ भगवाननु तन्न्न तोळन्नु अवन भुजद मेलिरिसिदनु. अवनु भारदिंद बळलि विह्वलनागि मूर्छितनागि बिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -557,6 +664,11 @@ _कण्व मुनि कहते हैं—_ राजन्! गरु
 <details><summary>Ganguli</summary>
 
 Endued with might infinitely greater, Vishnu, however, did not afflict him much.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पर्वतगळिंद कूडिद इडी भूमिय भारवु अवन देहद ऒंदु शाखॆयल्लिदॆ ऎंदु गरुडनु अरितनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -584,6 +696,11 @@ Endued with might infinitely greater, Vishnu, however, did not afflict him much.
 Indeed, Achyuta did not take his life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अच्युतनु अवनन्नु तन्न बलदिंद इन्नू हॆच्चागि पीडिसलिल्ल. अवन जीववन्नू तॆगॆदुकॊळ्ळलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वेनं पीडयामास बलेन बलवत्तरः।  
@@ -607,6 +724,11 @@ Indeed, Achyuta did not take his life.
 <details><summary>Ganguli</summary>
 
 That ranger of the sky, afflicted then by that immense weight, gasped for breath, and began to cast off his feathers. With every limb weakened, and utterly confounded, Garuda was almost deprived of his senses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ खगनु अतिभारदिंद पीडितनागि विह्वलनागि देहवु आयासगॊंडु, विचेतननागि तन्न रॆक्कॆगळन्नु उदुरिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -634,6 +756,11 @@ That ranger of the sky, afflicted then by that immense weight, gasped for breath
 The winged offspring of Vinata then, thus confounded and almost deprived of his senses, and rendered utterly helpless, bowing unto Vishnu with bent bead, feebly addressed him, saying, 'O illustrious Lord, the essence of that strength which sustains the universe dwelleth in this body of thine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पक्षि विनतासुतनु चेतनवन्नु कळॆदुकॊंडु विह्वलनागि दीननागि विष्णुवन्नु शिरसा नमस्करिसि इदेनन्नो हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विष्णुं शिरसा पक्षी प्रणम्य विनतासुतः।  
@@ -653,6 +780,11 @@ The winged offspring of Vinata then, thus confounded and almost deprived of his 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! लोकसारद सदृशवागिरुव, सुंदरवाद ई भुजदिंद मुक्तवागि हॊरचाचि नीनु नन्नन्नु महीतलक्कॆ अमुकिद्दीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -685,6 +817,11 @@ The winged offspring of Vinata then, thus confounded and almost deprived of his 
 What wonder, therefore, that I should be crushed down to the earth by a single arm of thine, stretched out at thy pleasure. It behoveth thee, O divine Lord, to forgive this winged creature that perches on thy flag-staff--this fool intoxicated with pride of strength, but now rendered utterly helpless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देव! विह्वलनागिरुव, बलद अग्नियल्लि सुट्टुहोगिरुव, निन्न ध्वजवासियाद ई अल्पचेतस पक्षि नन्नन्नु क्षमिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षन्तुमर्हसि मे देव विह्वलस्याल्पचेतसः।  
@@ -708,6 +845,11 @@ What wonder, therefore, that I should be crushed down to the earth by a single a
 <details><summary>Ganguli</summary>
 
 Thy great strength, O divine Lord, was never known to me before.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देव! परमविभो! निन्न बलवन्नु नानु तिळियलिल्ल. आदुदरिंद नन्नष्टु मत्तु ननगिंतलू हॆच्चिन वीरनु बेरॆ यारू इल्ल ऎंदु तिळिदुकॊंडिद्दॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -739,6 +881,11 @@ Thy great strength, O divine Lord, was never known to me before.
 <details><summary>Ganguli</summary>
 
 It was for this that I regarded my own might to be unequalled.' Thus addressed, the illustrious Vishnu became gratified, and addressing Garuda with affection, said, 'Let not thy behaviour be such again.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ भगवाननु गुरुत्मतन मेलॆ करुणॆतोरिदनु. मत्तु स्नेहदिंद “मत्तॆ ई रीति माडबेड!” ऎंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -827,6 +974,11 @@ It was thus, O king, that mighty and illustrious Garuda, the son of Vinata, affl
 "Kanwa continued, 'In the same way, O son of Gandhari, thou livest, O son, as long as thou approachest not the heroic sons of Pandu in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गांधारे! पुत्रक! नीनू कूड ऎल्लियवरॆगॆ आ वीर पांडुसुतरन्नु रणदल्लि ऎदुरिसुवुदिल्लवो अल्लियवरॆगॆ जीविसिरुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा त्वमपि गान्धारे यावत् पाण्डुसुतान् रणे।  
@@ -850,6 +1002,11 @@ _कण्व मुनि कहते हैं—_ गान्धारी�
 <details><summary>Ganguli</summary>
 
 Who is there whom Bhima, that foremost of smiters, that mighty son of Vayu and Dhananjaya, the son of Indra, cannot slay in battle?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रहरिगळल्लि श्रेष्ठ वायुपुत्र महाबलि भीम मत्तु इंद्रसुत धनंजयरु रणदल्लि यारन्नु ताने संहरिसलाररु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -877,6 +1034,11 @@ Who is there whom Bhima, that foremost of smiters, that mighty son of Vayu and D
 Vishnu himself, and Vayu and Dharma, and the Aswins,--these gods are thy enemies. Let alone an encounter with them, thou art not competent even to look at them on the field.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळाद विष्णु, वायु, शक्र, धर्म, अश्वियरन्नु नीनु याव कारणदिंद गॆल्ललु बयसुत्तीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विष्णुर्वायुश्च शक्रश्च धर्मस्तौ चाश्विनावुभौ।  
@@ -902,6 +1064,11 @@ Vishnu himself, and Vayu and Dharma, and the Aswins,--these gods are thy enemies
 Therefore, O prince, do not set thy heart upon war; let peace be made through the agency of Vasudeva. It behoveth thee to save thy race thus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपात्मज! आदुदरिंद विरोधिसुवुदन्नु बिट्टु शांतियत्त नडॆ. वासुदेवन तीर्थदिंद कुलवन्नु रक्षिसिको!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदलं ते विरोधेन शमं गच्छ नृपात्मज।  
@@ -925,6 +1092,11 @@ Therefore, O prince, do not set thy heart upon war; let peace be made through th
 <details><summary>Ganguli</summary>
 
 This great ascetic Narada witnessed with his own eyes the incident (I have related to thee) which shows the greatness of Vishnu, and know that this Krishna is that bearer of the discus and the mace!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई महातपस्वि नारदनु चक्रगदाधर ई विष्णुविन महात्मॆगळॆल्लवन्नू प्रत्यक्षवागि नोडिद्दानॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -957,6 +1129,11 @@ This great ascetic Narada witnessed with his own eyes the incident (I have relat
 "Vaisampayana continued, 'Hearing these words of the Rishi, Duryodhana contracted his eye-brows and began to breathe heavily. And casting his eyes then on Radha's son, he burst out into a loud laughter. And setting at naught those words of the Rishi, that wicked wretch began to slap his thigh that resembled the trunk of an elephant.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अदन्नु केळि दुर्योधननु निट्टुसिरु बिडुत्त, मुख गंटुमाडिकॊंडु, राधेयनन्नु नोडि जोरागि नक्कनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनस्तु तच्छ्रुत्वा निःश्वसन् भृकुटीमुखः।  
@@ -976,6 +1153,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऋषि कण्वन आ मातुगळन्नु अल्लगळॆदु दुर्मतियु आनॆय सॊंडिलिनंतिद्द तन्न तॊडॆयन्नु चप्परिसि हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1002,6 +1184,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And addressing the Rishi, he said, 'I am, O great Rishi, precisely what the Creator hath made me. What is to be, must be. What also hath been ordained in my case must happen, I cannot act otherwise. What can these senseless declamations, therefore, avail?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“महर्षे! ईश्वरनिंद हेगॆ सृष्टिसल्पट्टिद्देनो, नन्न भविष्य मत्तु दारियु हेगॆ नडॆसुत्तदॆयो हागॆये नानु माडुत्तेनॆ. ई प्रलापवु एकॆ?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैवेश्वरसृष्टोऽस्मि यद् भावि या च मे गतिः।  
@@ -1011,6 +1198,11 @@ And addressing the Rishi, he said, 'I am, O great Rishi, precisely what the Crea
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘महर्षे! मुझे ईश्वरने जैसा बनाया है, जो होनहार और जैसी मेरी अवस्था है, उसीके अनुसार मैं बर्ताव करता हूँ। आपलोगोंका यह प्रलाप क्या करेगा?’॥४०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि मातलिवरान्वेषणॆयल्लि नूरामूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

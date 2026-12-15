@@ -14,6 +14,11 @@ title_full = "052 वृद्ध कन्याका चरित्र, श�
 
 वृद्ध कन्याका चरित्र, शृंगवान्‌के साथ उसका विवाह और स्वर्गगमन तथा उस तीर्थका माहात्म्य
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वृद्धकन्यॆय चरित्रॆ (1-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "052 वृद्ध कन्याका चरित्र, श�
 <details><summary>Ganguli</summary>
 
 Janamejaya said, "Why, O regenerate one, did that maiden betake herself to ascetic penances, in days of old? For what reason did she practise penances, and what was her vow? Unrivalled and fraught with mystery is the discourse that I have already heard from thee!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “भगवन्! हिंदॆ कुमारियादवळु एकॆ तपस्सन्नाचरिसुत्तिद्दळु? याव उद्देशदिंद अवळु तपस्सन्नाचरिसुत्तिद्दळु मत्तु अवळ नियमगळेनिद्दवु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _जनमेजयने पूछा—_ भगवन्! पूर्वक�
 Tell me (now) all the particulars in detail regarding how that maid engaged herself in penances."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! सुदुष्करवाद मत्तु अनुत्तमवाद इदर कुरितु नानु निन्नल्लि केळिद्देनॆ. अवळु हेगॆ तपस्सिनल्लि निरतळागिद्दळु ऎन्नुवुदर संपूर्ण तत्त्ववन्नु हेळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुदुष्करमिदं ब्रह्मंस्त्वत्तः श्रुतमनुत्तमम् ।  
@@ -93,6 +108,11 @@ Tell me (now) all the particulars in detail regarding how that maid engaged hers
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "There was a rishi of abundant energy and great fame, named Kuni-Garga. That foremost of ascetics, having practised the austerest of penances, O king, created a fair-browed daughter by a fiat of his will.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायनु हेळिदनु: “राजन्! महावीर्यनाद महायशस्वियाद कुणिर्गाग्य ऎंब ऋषियिद्दनु. तपस्विगळल्लि श्रेष्ठनाद आ विभुवु विपुल तपस्सन्नु तपिसि सुंदर हुब्बिन मगळोर्वळन्नु मनस्सिनिंदले सृष्टिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -128,6 +148,11 @@ _वैशम्पायनजीने कहा—_ राजन्! प्�
 Beholding her, the celebrated ascetic Kuni-Garga became filled with joy. He abandoned his body, O king, and then went to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळन्नु नोडि महायशस्वि कुणिर्गाग्यनु परम प्रीतनादनु. देहवन्नु त्यजिसि अवनु स्वर्गक्कॆ तॆरळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां च दृष्ट्वा मुनिः प्रीतः कुणिर्गर्गो महायशाः ॥ ४ ॥  
@@ -158,6 +183,11 @@ Beholding her, the celebrated ascetic Kuni-Garga became filled with joy. He aban
 <details><summary>Ganguli</summary>
 
 That faultless and amiable and fair-browed maiden, meanwhile, of eyes like lotus petals continued to practise severe and very rigid penances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुंदर हुब्बिन, कमलद ऎसळुगळंतह कण्णुगळिद्द आ कल्याणी अनिंदितॆयु ऒंदु आश्रमवन्नु माडिकॊंडु उग्र तपस्सिनल्लि तॊडगिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -197,6 +227,13 @@ She worshipped the pitris and the gods with fasts. In the practice of such sever
 Continuing to emaciate her body with austere penances, she devoted herself to the worship of the pitris and the gods in that solitary forest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु अवळु उपवासादिगळिंद पितृगळन्नू देवतॆगळन्नू पूजिसिदळु. नृप! अवळ उग्र तपस्सु दीर्घ कालदवरॆगॆ नडॆयितु.
+
+अवळ तंदॆयु कॊडलु बयसिद्दरू आ अनिंदितॆयु यारन्नू गंडनन्नागि इच्छिसिरलिल्ल. तन्न सदृश पतियन्नु अवळु कंडिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यास्तु तपसोग्रेण महान् कालोऽत्यगान्नृप।  
@@ -223,6 +260,11 @@ Continuing to emaciate her body with austere penances, she devoted herself to th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ निर्जन वनदल्लि पितृ-देवतॆगळ अर्चनॆयल्लि निरतळागि आ उग्र तपस्सिनिंद तन्न देहवन्नु पीडिसिकॊंडिरुत्तिद्दळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,6 +297,11 @@ Continuing to emaciate her body with austere penances, she devoted herself to th
 Although engaged in such toil, O monarch, and although she emaciated herself by age and austerities, yet she regarded herself happy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! तन्नन्नु कृतकृत्यळॆंदु भाविसिद्दरू श्रमान्वितळाद अवळु तपस्सिनिंद मत्तु वृद्धाप्यदिंद कृशळादळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साऽऽत्मानं मन्यमानापि कृतकृत्यं श्रमान्विता ॥ ९ ॥  
@@ -280,6 +327,11 @@ Although engaged in such toil, O monarch, and although she emaciated herself by 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवळिगॆ तानागिये हॆज्जॆ-हॆज्जॆ मुंदॆहोगलू साध्यवागुत्तिरलिल्ल. आग अवळु परलोकक्कॆ होगलु मनस्सुमाडिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -312,6 +364,13 @@ Although engaged in such toil, O monarch, and although she emaciated herself by 
 <details><summary>Ganguli</summary>
 
 At last when she (became very old so that she) could no longer move even a single step without being aided by somebody, she set her heart upon departing for the other world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देहत्यागमाडलु बयसिद अवळन्नु नोडि नारदनु हेळिदनु: “अनघे! असंस्कृतॆयाद27 कन्यॆयु हेगॆ ताने पुण्यलोकगळन्नु पडॆयुवळु?
+
+महाव्रते! नीनु परम तपस्सन्नु साधिसिद्दीयॆ ऎंदु नावु देवलोकदल्लि केळिद्देवॆ. आदरॆ निनगॆ पुण्यलोकगळु दॊरॆयलारवु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -351,6 +410,11 @@ Beholding her about to cast off her body, Narada said unto her, 'O sinless one, 
 Hearing these words of Narada, the old lady went to a concourse of rishis and said, 'I shall give him half my penances who will accept my hand in marriage!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदन आ मातन्नु केळि अवळु ऋषिसंसदियल्लि “सत्तमरे! नन्न पाणिग्रहणमाडिकॊळ्ळुववनिगॆ तपस्सिन अर्धभागवन्नु कॊडुत्तेनॆ” ऎंदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तन्नारदवचः श्रुत्वा साब्रवीदृषिसंसदि ॥ १३ ॥  
@@ -386,6 +450,13 @@ After she had said those words, Galava's son, a rishi, known by the name of Srin
 Indeed, Galava's son, according to the ordinances laid down and having duly poured libations on the fire, accepted her hand and married her. On that night, she became a young lady of the fairest complexion, robed in celestial attire and decked in celestial ornaments and garlands and smeared with celestial unguents and perfumes. Beholding her blazing with beauty, Galava's son became very happy and passed one night in her company.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळु हीगॆ हेळलु गालवनल्लि हुट्टिद्द शृंगवान् ऎंब हॆसरिन ऋषियु अवळ पाणिग्रहण माडि करारागि ई मातन्नाडिदनु:
+
+“शोभने! ऒंदु ऒप्पंदद मेरॆगॆ नानु निन्न पाणिग्रहण माडिकॊळ्ळुत्तेनॆ. नीनु नन्नॊडनॆ ऒंदे ऒंदु रात्रियन्नु कळॆयबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्ते चास्या जग्राह पाणिं गालवसम्भवः ॥ १४ ॥  
@@ -416,6 +487,11 @@ Indeed, Galava's son, according to the ordinances laid down and having duly pour
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये आगलॆंदु हेळलु अवळु अवनिगॆ तन्न कैयन्नित्तळु. गालवियू कूड अवळ कैयन्नु हिडिदुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -451,6 +527,11 @@ Indeed, Galava's son, according to the ordinances laid down and having duly pour
 At morn she said unto him, 'The compact, O brahmana, I had made with thee, hath been fulfilled, O foremost of ascetics!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! रात्रियल्लि अवळु दिव्याभरण वस्त्रगळन्नु धरिसि, दिव्य गंधगळन्नु लेपिसिकॊंडु तरुणियू, देववर्णिनियू आदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा रात्रावभवद् राजंस्तरुणी वरवर्णिनी।  
@@ -470,6 +551,11 @@ At morn she said unto him, 'The compact, O brahmana, I had made with thee, hath 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्नन्ने बॆळगिसुवंतिद्द अवळन्नु नोडि गालवियु प्रीतनागि अवळॊंदिगॆ एकांत वासवन्नु माडिदनु. बॆळगागुत्तले अवळु अवनिगॆ हेळिदळु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -494,6 +580,11 @@ At morn she said unto him, 'The compact, O brahmana, I had made with thee, hath 
 <details><summary>Ganguli</summary>
 
 Blessed be thou, I shall now leave thee!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“विप्र! तपस्विगळल्लि श्रेष्ठ! नीने माडिकॊंड ऒप्पंददंतॆ नानु निन्नॊडनॆ वासिसिद्देनॆ. निनगॆ मंगळवागलि. नानिन्नु हॊरडुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -521,6 +612,11 @@ Blessed be thou, I shall now leave thee!'
 <details><summary>Ganguli</summary>
 
 After obtaining his permission, she once more said, 'He that will, with rapt attention, pass one night in this tirtha after having gratified the denizens of heaven with oblations of water, shall obtain that merit which is his who observes the vow of brahmacarya for eight and fifty years!' Having said these words, that chaste lady departed for heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बीळ्कॊंड अवळु पुनः हेळिदळु: “ई तीर्थदल्लि समाहितरागि दिवौकसरिगॆ तर्पणगळन्नित्तु ऒंदु रात्रि वासिसुववरिगॆ ऐवत्तॆंटु वर्षगळवरॆगॆ ब्रह्मचर्यवन्नु पालिसिद फलवु दॊरॆयुत्तदॆ.” हीगॆ हेळि आ साध्वियु देहवन्नु त्यजिसि स्वर्गक्कॆ होदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -563,6 +659,11 @@ After obtaining his permission, she once more said, 'He that will, with rapt att
 The Rishi, her lord, became very cheerless, by dwelling upon the memory of her beauty. In consequence of the compact he had made, he accepted with difficulty half her penances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषियादरो अवळ रूपवन्ने स्मरिसिकॊळ्ळुत्ता दीननादनु. ऒप्पंददंतॆ बहळ कष्टदिंद अवळ तपस्सिन अर्धफलवन्नु स्वीकरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा ततः साध्वी देहं त्यक्त्वा दिवं गता।  
@@ -589,6 +690,11 @@ The Rishi, her lord, became very cheerless, by dwelling upon the memory of her b
 Casting off his body he soon followed her, moved by sorrow, O chief of Bharata's race, and forced to it by her beauty.
 
 Even this is the glorious history of the old maid that I have told thee!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! अवळ रूपबल मत्तु आकर्षणॆय दुःखदिंद अवनु तन्नन्नु कूड साधनॆगॆ तॊडगिसिकॊंडु अवळ दारियल्लिये होदनु. आ वृद्धकन्यॆय ई महाचरित्रॆयन्नु नानु हेळिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -657,6 +763,13 @@ Even this is the account of her brahmacarya and her auspicious departure for hea
 While there Baladeva heard of the slaughter of Shalya. Having made presents unto the brahmanas there, he gave way to grief, O scorcher of his foes, for Shalya who had been slain by the Pandavas in battle. Then he of Madhu's race, having come out of the environs of Samantapanchaka, enquired of the rishis about the results of the battle at Kurukshetra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिरुवागले हलायुधनु शल्यनु हतनादुदन्नु केळिद्दनु. अल्लि कूड परंतपनु द्विजातिगळिगॆ दानगळन्नित्तनु. पांडवरिंद संग्रामदल्लि हतनाद शल्यन कुरितु शोकिसिदनु.
+
+अनंतर समंतपंचक द्वारदिंद हॊरटु माधव रामनु कुरुक्षेत्रद फलगळ कुरितु ऋषिगणगळन्नु प्रश्निसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रस्थश्चापि शुश्राव हतं शल्यं हलायुधः ॥ २६ ॥  
@@ -695,6 +808,11 @@ While there Baladeva heard of the slaughter of Shalya. Having made presents unto
 Asked by that lion of Yadu's race about the results of the battle at Kurukshetra, those high-souled ones told him everything as it had happened."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! यदुसिंहनु कुरुक्षेत्रफलद कुरितु केळलु आ महात्मरु अवनिगॆ यथावत्तागि ऎल्लवन्नू तिळिसिहेळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते पृष्टा यदुसिंहेन कुरुक्षेत्रफलं विभो।  
@@ -704,6 +822,11 @@ Asked by that lion of Yadu's race about the results of the battle at Kurukshetra
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 प्रभो! उस यदुसिंहके द्वारा कुरुक्षेत्रके फलके विषयमें पूछे जानेपर वहाँ रहनेवाले महात्माओंने उन्हें सब कुछ यथावत् रूपसे बताया॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शल्यपर्वदल्लि सारस्वतपर्वदल्लि बलदेवतीर्थयात्रा ऎन्नुव ऐवत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

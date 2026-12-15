@@ -14,6 +14,16 @@ title_full = "014 भीष्मजीकी आज्ञासे भगवा
 
 भीष्मजीकी आज्ञासे भगवान् श्रीकृष्णका युधिष्ठिरसे महादेवजीके माहात्म्यकी कथामें उपमन्युद्वारा महादेवजीकी स्तुति-प्रार्थना, उनके दर्शन और वरदान पानेका तथा अपनेको दर्शन प्राप्त होनेका कथन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+उपमन्युविनिंद दीक्षॆयन्नु पडॆदु कृष्णनु शिवन कुरितु तपस्सन्नु तपिसिदुदु (1-5). कृष्णनिगॆ शिवन दर्शन (6-29). कृष्णनिंद शिवस्तुति (30-45) शिवनु कृष्णनिगॆ वरवन्नित्तिदुदु (46-51).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शंभुविन नामगळन्नु हेळबेकॆंदु युधिष्ठिरनु भीष्मनल्लि केळिकॊळ्ळलु, भीष्मनु कृष्णनिगॆ “युधिष्ठिरन प्रश्नॆगॆ उत्तरिसलु नीने समर्थनागिरुवॆ!” ऎंदुदु (1-5). वासुदेवनु शिवन नामगळन्नु हेळलु प्रारंभिसिदुदु (6-10). जांबवतियु कृष्णनल्लि संतानवन्नु केळिदुदु (11-18). जांबवतिगॆ मगनागुवंतॆ शिवन कुरितु तपस्सन्नु गैयलु कृष्णनु हिमालयवन्नु सेरिदुदु (19-26). हिमालयदल्लि कृष्णनु कंड उपमन्युविन आश्रमद वर्णनॆ (27-424). उपमन्युवु कृष्णनिगॆ शिवन महिमॆगळन्नु वर्णिसिदुदु (3-71). हालिगागि बालक उपमन्युवु शिवन कुरितु तपस्सन्नाचरिसिदुदु (72-87). शिवनु शक्रन रूपदल्लि प्रत्यक्षनागलु उपमन्युवु शक्रनिंद वरवन्नु तिरस्करिसिदुदु (88-106). उपमन्युविगॆ स्वरूपदल्लि काणिसिकॊंडु शिवन, अवन प्रमुख आयुधगळ मत्तु गणगळ वर्णनॆ (107-149). उपमन्युविनिंद शिवस्तुति (150-166). शिवनिंद उपमन्युविगॆ वरदान (167-199).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -30,6 +40,11 @@ title_full = "014 भीष्मजीकी आज्ञासे भगवा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “विभो! पितामहनिगू ईशनागिरुव बभ्रु विश्वमाय महाभाग्य शंभुविन नामगळन्नु हेळु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -455,6 +470,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Bhishma said, 'Thou art the Master of all the deities and the Asuras. Thou art illustrious. Thou art Vishnu in consequence of thy pervading the whole universe. It behoveth thee to discourse on those subjects connected with Siva of universal form about which Yudhishthira has asked me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “सुरासुरगुरो! देव! विष्णु! विश्वरूप शिवन कुरिताद युधिष्ठिरन ई प्रश्नॆगॆ नीने उत्तरिसलु अर्हनागिरुवॆ! [^bmr_13_014_14_1]
+
+[^bmr_13_014_14_1]: इदक्कॆ मॊदलु ई कॆळगिन श्लोकगळिवॆ: भीष्म उवाच।   अशक्तोऽहं गुणान्वक्तुं महादेवस्य धीमतः।   यो हि सर्वगतो देवो न च सर्वत्र दृश्यते।।   ब्रह्मविष्णुसुरेशनां स्रष्टा च प्रभुरेव च।   ब्रह्मादयः पिशाचांता यं हि देवा उपासते।।   प्रकृतीनां परत्वेन पुरषस्य च यः परः।   चिंत्यते यो योगविद्भिऋषिभिस्तत्वदर्शभिः।   अक्षरं परमं ब्रह्म असच्च सदसच्च यः।।   प्रकृतिं पुरुषं चैव क्षोभयित्वा स्वतेजसा।   ब्रह्माणमसृजत्तस्माद्देवदेवः प्रजापतिः।।   को हि शक्तो गुणान्वक्तुं देवदेवस्य धीमतः।   गर्भजन्मजरायुक्तो मर्त्यो मृत्युसमन्वितः।।   को हि शक्तोभवं ज्ञातुं बद्विधः परमेश्वरम्।   ऋते नारायणात् पुत्र शंकचक्रगदाधरात्।।   एष विद्वान् गुणश्रेष्ठो विष्णुः परमदुर्जयः।   दिव्यचक्षुर्महातेजा वीक्षते योगचक्षुषा।।   रुद्रभक्त्या तु कृष्णेन जगद्व्याप्तं महात्मना।   तं प्रसाद्य तदा देवं बदर्यां किल भारत।।   अर्थात् प्रियतरत्वं च सर्वलोकेषु वै तदा।   प्राप्तवानेव राजेंद्र सुवर्णाक्षन्महेश्वरात्।।   पूर्णं वर्षसहस्रं तु तप्तवानेष माधवः।   प्रसाद्य वरदं देवं चराचरगुरुं शिवम्।।   युगे युगे तु कृष्णेन तोषितो वै महेश्वरः।   भक्त्या परमया चैव प्रीतश्चैव महात्मनः।।   ऐश्वर्यं यादृशं तस्य जगद्योनेर्महात्मनः।   तदयं दृष्टवान् साक्षात् पुत्रार्थे हरिरच्युतः।।   यस्मात् परतरं चैव नान्यं पश्यामि भारत।   व्याख्यातुं देवदेवस्य शक्तो नामान्यशेषतः।।   एष शक्तो महाबाहुर्वक्तुं बगवतो गुणान्।   विभूतिं चैव कार्त्स्येन सत्यां माहेश्वरीं नृप।।   वैशंपायन उवाच।   एवमुक्त्वा तदा भीष्मो वासुदेवं महायशाः।   भवमाहात्म्यसंयुक्तमिदमाह पितामहः।।   (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुरासुरगुरो देव विष्णो त्वं वक्तुमर्हसि।  
@@ -493,6 +515,11 @@ _भीष्मजी बोले—_ देवासुरगुरो! व�
 In days of yore, the Rishi Tandin, sprung from Brahma, recited in Brahma's region and before Brahma himself the thousand names of Mahadeva. Do thou recite those names before this conclave so that these Rishis endued with wealth of asceticism, observant of high vows, possessed of self-restraint, and numbering the Island-born Krishna among them, may hear thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ ब्रह्मलोकदल्लि ब्रह्मनु ब्रह्मपुत्र तंडिगॆ हेळिद शिवन सहस्रनामगळन्नु इल्लिरुव द्वैपायनने मॊदलाद तपोधन जितेंद्रिय ऋषिगळु निन्न ध्वनियल्लि केळुवंतागलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाम्नां सहस्रं देवस्य तण्डिना ब्रह्मयोनिना।  
@@ -525,6 +552,21 @@ In days of yore, the Rishi Tandin, sprung from Brahma, recited in Brahma's regio
 Do thou discourse on the high blessedness of Him who is immutable, who is always cheerful and happy, who is Hotri, who is the universal Protector, who is Creator, of the universe, and who is called Mundin and Kaparddin.' [^g13_13_14_4_n1]
 
 [^g13_13_14_4_n1]: It is not necessary to explain these names here. They have been fully explained in previous portions and will be explained later on in this very chapter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! ध्रुव[^bmr_13_014_14_2], नंदि[^bmr_13_014_14_3], होत्र, गोप्त्र[^bmr_13_014_14_4], विश्वसृज, अग्नि, मुंडिन[^bmr_13_014_14_5], मत्तु कपर्दिन[^bmr_13_014_14_6]न महाभाग्यद कुरितु हेळु!”
+
+[^bmr_13_014_14_2]: शाश्वत .
+
+[^bmr_13_014_14_3]: आनंदमयि .
+
+[^bmr_13_014_14_4]: रक्षक .
+
+[^bmr_13_014_14_5]: चूडारहित, बोळु मंडॆय
+
+[^bmr_13_014_14_6]: जटाजूटधारि .
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -564,6 +606,13 @@ Do thou discourse on the high blessedness of Him who is immutable, who is always
 "Vasudeva said, 'The very deities with Indra, and the Grandsire Brahma numbering among them, and the great Rishis also, are incompetent to understand the course of Mahadeva's acts truly and in all their details. Even He is the end which all righteous people attain. The very Adityas who are endued with subtile sight, are unable to behold his abode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “ईशन कर्मगळ गतियन्नु तत्त्वतः तिळिदुकॊळ्ळलु साद्यवे इल्ल.
+
+सूक्ष्मदर्शिगळाद हिरण्यगर्भ प्रमुख इंद्रादि देवतॆगळिगू, महर्षिगळिगू यार आदि-निधनगळु तिळिदिल्लवो आ इरुववन गतियन्नु नरमात्रनिगॆ तिळियलु हेगॆ साध्य?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न गतिः कर्मणां शक्या वेलुमीशस्य तत्त्वतः।  
@@ -598,6 +647,11 @@ _भगवान् श्रीकृष्णने कहा—_ भगवा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद आ असुरघ्न, व्रतेश, भगवंतन कॆलवे गुणगळन्नु यथातथवागि निमगॆ हेळुत्तेनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -638,6 +692,11 @@ How then can one that is merely a man succeed in comprehending Him? I shall, the
 "Vaisampayana continued, 'Having said these words, the illustrious Vasudeva began his discourse on the attributes of the high-souled Mahadeva endued with the highest intelligence, after having purified himself by touching water."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ हेळि भगवंत धीमतनु आचमन माडि शुचियागि आ महात्मन गुणगळन्नु हेळलु तॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तु भगवान् गुणांस्तस्य महात्मनः।  
@@ -671,6 +730,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Vasudeva said, 'Hear, ye foremost of Brahmana's and thou Yudhishthira also, O sire, and hear thou too, O Ganga's son, the names that are applied unto Kaparddin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “ब्राह्मणेंद्ररे! अय्या युधिष्ठिर! आपगेय! हिंदॆ नानु सांबनिगोस्कर दुष्करवाद जगत्पतिय नामगळन्नु  हेगॆ पडॆदॆनॆन्नुवुदन्नू, हिंदॆ समाधिय मूलक भगवंतनन्नु हेगॆ कंडॆनॆन्नुवुदन्नू केळिरि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -735,6 +799,13 @@ Hear ye, how in former days, I obtained a sight, so difficult to obtain, (of tha
 After twelve years had expired from the time when Pradyumna, the son of Rukmini, who is endued with great intelligence, slew the Asura Samvara in days of yore, my spouse Jamvavati addressed me. Indeed, beholding Pradyumna and Charudeshna and other sons born of Rukmini, Jamvavati, desirous of a son, said these words unto me, O Yudhishthira,--Grant me, O thou of unfading glory, a son endued with heroism, the foremost of mighty men, possessed of the most agreeable features, sinless in conduct, and like unto thyself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ धीमत रौक्मिणेय प्रद्युम्ननु शंबरनन्नु संहरिसि हन्नॆरडु वर्षगळु कळॆयलु जांबवतियु ननगॆ हेळिदळु.
+
+युधिष्ठिर! प्रद्युम्न, चारुदेष्ण मॊदलाद रुक्मिणिय पुत्ररन्नु नोडि पुत्रार्थिनियाद अवळु ननगॆ ई मातन्नाडिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शम्बरे निहते पूर्वं रौक्मिणेयेन धीमता।  
@@ -775,6 +846,11 @@ After twelve years had expired from the time when Pradyumna, the son of Rukmini,
 And O, let there be no delay on thy part in granting this prayer of mine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अच्युत! निनगॆ समाननाद शूर, बलवंतरल्लि श्रेष्ठ, मनोहर रूपद, अकल्मषनाद मगनन्नु ननगॆ बेगने दयपालिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूरं बलवतां श्रेष्ठं कान्तरूपमकल्मषम्।  
@@ -800,6 +876,11 @@ And O, let there be no delay on thy part in granting this prayer of mine.
 There is nothing in the three worlds that is unattainable by thee, O perpetuator of Yadu's race, thou canst create other worlds if only thou wishest it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यदुकुलोद्वह! ई मूरु लोकगळल्लि निनगॆ दॊरकदे इरुवुदु यावुदू इल्ल. नीनु इच्छिसिदरॆ बेरॆ लोकगळन्ने सृष्टिसबल्लॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि तेऽप्राप्यमस्तीह त्रिषु लोकेषु किंचन।  
@@ -819,6 +900,11 @@ There is nothing in the three worlds that is unattainable by thee, O perpetuator
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हन्नॆरडु वर्षगळ पर्यंत वायुविनिंद शरीरवन्नु शोषिसि पशुभर्तारनन्नु आराधिसि रुक्मिणियल्लि सुतरन्नु हुट्टिसिदॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -845,6 +931,11 @@ There is nothing in the three worlds that is unattainable by thee, O perpetuator
 <details><summary>Ganguli</summary>
 
 Observing a vow for twelve years and purifying thyself, thou hadst adored the Lord of all creatures (viz., Mahadeva) and then begot upon Rukmini the sons that she has obtained from thee, viz., Charudeshna and Sucharu and Charuvesa and Yasodhana and Charusravas and Charuyasas and Pradyumna and Sambhu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शंभुविन अनुग्रहदिंद निनगॆ रुक्मिणियल्लि सुंदररू विक्रमिगळू आद चारुदेष्ण, सुचारु, चारुवेश, यशोधर, चारुश्रव, चारुयश मत्तु प्रद्युम्नरॆंब मक्कळु हुट्टिदंतॆ ननगू कूड बलशाली तनयनन्नु दयपालिसु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -877,6 +968,11 @@ Observing a vow for twelve years and purifying thyself, thou hadst adored the Lo
 <details><summary>Ganguli</summary>
 
 O slayer of Madhu, do thou grant to me a son like unto those of great powers whom thou hast begotten upon Rukmini?--Thus addressed by the princess, I replied unto her of slender waist,--Let me have thy permission (to leave thee for some time), O queen. I shall certainly obey thy behest. She answered me, saying,--Go, and may success and prosperity always attend thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवियिंद ई रीति प्रचोदितनाद नानु आ सुमध्यमॆगॆ “राणी! निन्न वचनवन्नु नडॆसिकॊडुत्तेनॆ. अनुमतियन्नु नीडु” ऎंदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -915,6 +1011,11 @@ O slayer of Madhu, do thou grant to me a son like unto those of great powers who
 <details><summary>Ganguli</summary>
 
 Let Brahma and Siva and Kasyapa, the Rivers, those deities that preside over the mind, the soil, all deciduous herbs, those Chhandas (Rhymes) that are regarded as bearers of the libations poured in sacrifices, the Rishis, Earth, the Oceans, the sacrificial presents, those syllables that are uttered for completing the cadences of Samans, the Rikshas, the Pitris, the Planets, the spouses of the deities, the celestial maidens, the celestial mothers, the great cycles, kine, Chandramas, Savitri, Agni, Savitri, the knowledge of the Vedas, the seasons, the year, small and big divisions of time, e.g., the Kshanas, the Labas, the Muhurtas, the Nimeshas, and the Yugas in succession, protect thee, O Yadava, and keep thee in happiness, wherever thou mayst stay. Let no danger overtake thee on thy way, and let no heedlessness be thine, O sinless one.--Thus blessed by her, I took her leave, bidding farewell unto the daughter of the prince of apes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळादरो ननगॆ इंतॆंदळु: “अनघ! मंगळ मत्तु विजयवन्नु हॊंदलु होगु! यादव! नन्न सुखक्कागि ऎल्लकडॆ होगुव निन्नन्नु ब्रह्म, शिव, काश्यप, नदिगळु, मनोनुकूल देवतॆगळु, क्षेत्रगळु, औषधिगळु, मंत्रगळु, चंधस्सुगळु, ऋषिगणगळु, भूमि, समुद्र, दक्षिणॆगळु, सामगानगळु, नक्षत्रगळु, पितृगळु, ग्रहगळु, देवपत्नियरु, देवकन्यॆयरु, देवमातॆयरु, मन्वंतरगळु, गोवुगळु, चंद्रम, सूर्य, हरि, सावित्री, ब्रह्मविद्यॆ, ऋतुगळु, संवत्सरगळु, क्षणगळु, लवगळु, मुहूर्तगळु, निमिषगळु मत्तु युगगळु संरक्षिसलि! निन्न मार्गदल्लि यावुदे विघ्नगळु इल्लदिरलि! होगु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -969,6 +1070,13 @@ Let Brahma and Siva and Kasyapa, the Rivers, those deities that preside over the
 Repairing then into the presence of that foremost of men, viz., my father, of my mother, of the king, and of Ahuka, I informed them of what the daughter of the prince of the Vidyadharas, in great affliction, had said unto me. Bidding them farewell with a sorrowful heart, I then repaired to Gada and to Rama of great might. These two cheerfully addressed me saying,--Let thy penances increase without any obstruction.--Having obtained the permission of all of them, I thought of Garuda. He immediately came to me and bore me to Himavat (at my bidding). Arrived at Himavat, I dismissed him. There on that foremost of mountains, I beheld many wonderful sights.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अवळु ननगॆ स्वस्तियन्नु हेळलु आ करडिराजपुत्रिय अनुमतियन्नु पडॆदु नन्न तंदॆ नरसत्तम वसुदेव, तायि देवकि, मत्तु राजा आहुक उग्रसेनर बळि होदॆनु.
+
+अत्यंत आर्तळाद विद्याधरेंद्रन मगळु ननगॆ हेळिदुदन्नु अवरिगॆ तिळिसि, अति दुःखदिंद गद मत्तु अतिबल रामर अनुज्ञॆयन्नु पडॆदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं कृतस्वस्त्ययनस्तयाहं  
@@ -1016,6 +1124,11 @@ Repairing then into the presence of that foremost of men, viz., my father, of my
 I saw an excellent, wonderful, and agreeable retreat for the practice of penances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुजनर अनुमतियन्नु पडॆदु गरुडनन्नु स्मरिसिदॆनु. अवनन्नु एरि हिमवत्पर्वतवन्नु सेरि अवनिंद बीळ्कॊंडॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्यानुज्ञां गुरुजनादहं तार्क्ष्यमचिन्तयम् ।  
@@ -1035,6 +1148,11 @@ I saw an excellent, wonderful, and agreeable retreat for the practice of penance
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ उत्तम गिरियल्लि नानु अद्भुत भावगळन्नु कंडॆनु. श्रेष्ठ तपस्विगळ उत्तम आश्रम क्षेत्रगळन्नू नोडिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1066,6 +1184,11 @@ I saw an excellent, wonderful, and agreeable retreat for the practice of penance
 <details><summary>Ganguli</summary>
 
 That delightful retreat was owned by the high-souled Upamanyu who was a descendant of Vyaghrapada. That retreat is applauded and reverenced by the deities and the Gandharvas, and seemed to be covered with Vedic beauty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिये व्याघ्रपदन मग महात्म उपमन्युविन दिव्य आश्रमवन्नू नोडिदॆनु. देवगंधर्वरिंद पूजितवागिद्द आ आश्रमवु ब्राह्मी लक्षणगळिंद शोभिसुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1109,6 +1232,11 @@ Truly, that asylum was adorned with diverse other kinds of trees and with divers
 Some of those ascetics subsisted upon air and some upon water, some were devoted to Japa or the silent recitation of sacred Mantras, and some were engaged in cleansing their souls by practising the virtues of compassion while some amongst them were Yogins devoted to the abstraction of Yoga-meditation. Some amongst them subsisted upon smoke only, and some subsisted upon fire, and some upon milk. Thus was that retreat adorned with many foremost of regenerate persons. And some there were amongst them that had taken the vow of eating and drinking like kine,--that is, by giving up the use of the hands at once. And some used only two pieces of stone for husking their grain, and some used their teeth only for that purpose. And some subsisted by drinking only the rays of the moon, and some by drinking only froth. And some had betaken themselves to vow of living like deer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धव, ककुभ, कदंब, तॆंगु, कुरवक, केदगॆ, नेरळॆ, पाटल, आल, वरुणक, वत्सनाभ, बिल्व, सरल, बेल, प्रियाल, साल, ताल, नॆल्लि, कुंद, पुन्नाग, अशोक, मावु, अतिमुक्त, मधूक, कोविदार, संपिगॆ, हलसु – इवे मॊदलाद फल-पुष्पगळन्नीयुव बहुविधद वन्य वृक्षगळिंदलू, हूगॊंचिन पॊदॆ-बळ्ळिगळिंदलू, बाळॆय गिडगळिंदलू आ अश्रमवु शोभिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धवककुभकदम्बनारिकेलैः  
@@ -1145,6 +1273,11 @@ Some of those ascetics subsisted upon air and some upon water, some were devoted
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नाना पक्षिगळिगॆ तिन्नलु योग्य फल-वृक्षगळिंद अलंकृतवागित्तु. यथास्थानदल्लि बॆळॆद वनराजिगळिंद भूषितवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानाशकुनिसम्भोज्यैः फलैर्वृक्षैरलंकृतम् ।  
@@ -1170,6 +1303,11 @@ Some of those ascetics subsisted upon air and some upon water, some were devoted
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रुरु, आनॆ, हुलि, सिंह, जिंकॆगळिंद तुंबित्तु. नविलु, बॆक्कु, हावुगळिंद तुंबित्तु. करडि-काडॆम्मॆये मॊदलाद मृगजातिगळिंद कूडित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1216,6 +1354,11 @@ Some of those ascetics subsisted upon air and some upon water, some were devoted
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नाना पुष्पगळ कुसुमगळिंद मत्तु आनॆगळ मदोदकगळ सुवासनॆयन्नु हॊत्त मत्तु दिव्यस्त्रीगीतगळ ध्वनिगळन्नु हॊत्त सुख मारुतवु बीसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानापुष्परजोमिश्रो गजदानाधिवासितः ।  
@@ -1238,6 +1381,11 @@ Some of those ascetics subsisted upon air and some upon water, some were devoted
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! हरियुव नीरिन निनाद, पक्षिगळ शुभ इंचर, आनॆगळ घींकार, हागॆये उदार किन्नरर गीतॆगळु, शुभ सामगान स्वरगळिंद आ आश्रमवु तुंबित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धारानिनादैर्विहगप्रणादैः  
@@ -1259,6 +1407,11 @@ Some of those ascetics subsisted upon air and some upon water, some were devoted
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अन्यर मनस्सिगू अचिंत्यवाद सरोवरगळिंद समलंकृतगॊंडित्तु. कुशगळु हरडिद्द विशाल अग्न्यागारगळिंद कूडित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1290,6 +1443,11 @@ Some of those ascetics subsisted upon air and some upon water, some were devoted
 <details><summary>Ganguli</summary>
 
 And some there were that lived upon the fruits of the Ficus religiosa, and some that used to live upon water.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! सदा हरियुत्तिद्द जह्नुकन्यॆ गंगॆय पुण्य पवित्र नीरिनिंद अदु विभूषितवागित्तु. अग्निकल्पराद महात्म धर्मभृतरल्लि वरिष्ठ महर्षिगळिंद विभूषितवागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1326,6 +1484,11 @@ And some there were that lived upon the fruits of the Ficus religiosa, and some 
 And some dressed themselves in rags and some in animal skins and some in barks of trees.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ आश्रमवु वायुवन्ने आहारवागि सेविसुत्तिद्दवरिंदलू, नीरन्नु मात्रवे आहारवागि सेविसुत्तिद्दवरिंदलू, नित्यवू जपिसुत्तिद्दवरिंदलू, नित्यवू ध्यानरतराद यतिगळिंदलू, होमधूमगळन्ने आहारवन्नागि सेविसुत्तिद्दवरिंदलू, सूर्यन किरणगळन्ने कुडिदु जीविसुत्तिद्द, हालन्ने कुडिदु जीविसुत्तिद्द ब्राह्मणरिंद विभूषितवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाय्वाहारैरम्बुपैर्जप्यनित्यैः  
@@ -1352,6 +1515,11 @@ And some dressed themselves in rags and some in animal skins and some in barks o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि गोसेवॆयल्लि निरतरागिद्दवरू, कल्लिनिंद धान्यवन्नु कुट्टि तिन्नुववरू, हल्लिनिंदले धान्यवन्नु ऒडॆदु तिन्नुववरु, सूर्यन किरणगळन्ने कुडिदु जीविसुववरु, हालिन नॊरॆयन्ने तिंदु जीविसुववरु, मत्तु मृगगळ जॊतॆयल्लिये वासिसुवरु इद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1408,6 +1576,11 @@ Indeed, I beheld diverse ascetics of the foremost order observing these and othe
 I desired then to enter that asylum.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अत्यंत दुःखतर नियमगळन्नु पालिसुत्तिद्द हलवारु तपोन्वितरन्नु तॆरॆद कण्णुगळिंद नोडुत्ता आ आश्रमवन्नु प्रवेशिसतॊडगिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुदुःखान् नियमांस्तांस्तान्‌ वहतः सुतपोधनान्।  
@@ -1440,6 +1613,11 @@ I desired then to enter that asylum.
 Verily, that asylum was honoured and adored by the deities and all high-souled beings, by Siva and others, O Bharata, and by all creatures of righteous acts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! राजन्! महात्मरिंद पूजिसल्पट्ट देवगणगळिंदलू, शिवने मॊदलाद पुण्यकर्मिगळिंदलू आ आश्रममंडलवु दिवियल्लिरुव रविमंडलदंतॆ सदा राराजिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुपूजितं देवगणैर्महात्मभिः  
@@ -1467,6 +1645,11 @@ Verily, that asylum was honoured and adored by the deities and all high-souled b
 Thus addressed, it stood in all its beauty on the breast of Himavat, like the lunar disc in the firmament.
 
 The mongoose sported there with the snake, and the tiger with the deer, like friends, forgetting their natural enmity, in consequence of the energy of those ascetics of blazing penances and for their proximity to these high-souled ones.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गुणान्वित दीप्ततपस्विगळ सान्निद्यदिंद प्रभावितरागि सर्पगळु मुंगुसिगळॊंदिगू, जिंकॆगळॊंदिगॆ हुलिगळू मित्रररंतॆ आटवाडुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1509,6 +1692,11 @@ The mongoose sported there with the snake, and the tiger with the deer, like fri
 In that foremost of asylums, which was delightful to all creatures, inhabited by many foremost of Brahmanas fully conversant with the Vedas and their branches, and by many high-souled Rishis celebrated for the difficult vows they observed, I saw, as soon as I entered, a puissant Rishi with matted locks on head and dressed in rags, who seemed to blaze forth like fire with his penances and energy. Waited upon by his disciples and possessed of tranquil soul, that foremost of Brahmanas was young in aspect.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळिगू मनोरमवागिद्द, वेदवेदांग पारंगत द्विजशार्दूलरिंद, मत्तु नाना नियम विख्यात महात्म ऋषिगळिंद तुंबिद्द आ श्रेष्ठ आश्रमपदवन्नु प्रवेशिसुत्तिद्दंतॆये अल्लि जटाचीरगळन्नु धरिसिद्द, तपस्सिन तेजस्सिनिंद अग्नियंतॆ बॆळगुत्तिद्द, शिष्यर मध्यदल्लिद्द, शांत, युवक, प्रभु ब्राह्मणर्षभनन्नु कंडॆनु. शिरसा वंदिसुत्तिद्द ननगॆ उपमन्युवु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राश्रमपदे श्रेष्ठे सर्वभूतमनोरमे ।  
@@ -1548,6 +1736,11 @@ In that foremost of asylums, which was delightful to all creatures, inhabited by
 His name was Upamanyu. Unto me who bowed unto him with a nod of the head, he said,--Welcome art thou, O thou of eyes like lotus petals. Today, by this visit of thine, we see that our penances have borne fruit. Thou art worthy of our adoration, but thou adorest us still. Thou art worthy of being seen, but thou desirest to see me.--Joining my hands I addressed him the usual enquiries respecting the well-being of the animals and birds that resided in his asylum, of the progress of his righteousness, and of his disciples. The illustrious Upamanyu then addressed me in words that were exceedingly sweet and delightful,--Thou shalt, O Krishna, obtain without doubt a son like unto thyself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पुंडरीकाक्ष! स्वागत! पूजॆ मत्तु दर्शनगळिगॆ योग्यनाद नीने नन्नन्नु काणलु बंदिद्दीयॆ मत्तु पूजिसुत्तीयॆ ऎंदरॆ नन्न तपस्सुगळु फलिसिदंतॆये!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिरसा वन्दमानं मामुपमन्युरभाषत ॥ ६५ ॥  
@@ -1574,6 +1767,11 @@ His name was Upamanyu. Unto me who bowed unto him with a nod of the head, he sai
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग अंजली बद्धनागि नानु मृगपक्षिगळ, अग्निहोत्र, धर्माचरणॆ मत्तु शिष्यवर्गगळ कुशलवन्नु विचारिसिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमहं प्राञ्जलिर्भूत्वा मृगपक्षिष्वथाग्निषु ।  
@@ -1597,6 +1795,11 @@ His name was Upamanyu. Unto me who bowed unto him with a nod of the head, he sai
 <details><summary>Ganguli</summary>
 
 Betaking thyself to severe penances, do thou gratify Isana, the Lord of all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ भगवाननु सांत्वन पूर्वकवाद ई सुमधुर मातन्नाडिदनु: “कृष्ण! निनगॆ समनाद पुत्रनन्नु पडॆयुत्तीयॆ! इदरल्लि संशयविल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1624,6 +1827,11 @@ Betaking thyself to severe penances, do thou gratify Isana, the Lord of all crea
 That divine Master, O Adhokshaja, sporteth here with his spouse by his side.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अधोक्षज! महा तपस्सन्नाचरिसि ईशान ईश्वरनन्नु तृप्तिगॊळिसु! सपत्नीकनागि इल्लि आ देवनु क्रीडिसुत्तिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपः सुमहदास्थाय तोषयेशानमीश्वरम् ।  
@@ -1648,6 +1856,11 @@ That divine Master, O Adhokshaja, sporteth here with his spouse by his side.
 <details><summary>Ganguli</summary>
 
 O Janarddana, it was here that the deities with all the Rishis, in days of yore, gratified that foremost of deities by their penances and Brahmacharyya and truth and self-restraint, and succeeded in obtaining the fruition of many high desires. That illustrious god is verily the vast receptacle of all energies and penances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! इल्लिये हिंदॆ ऋषिगणगळॊंदिगॆ देवतॆगळु तपस्सु, ब्रह्मचर्य, सत्य मत्तु दमगळिंद शिवनन्नु तृप्तिगॊळिसि शुभकामनॆगळन्नु पडॆदिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1677,6 +1890,11 @@ O Janarddana, it was here that the deities with all the Rishis, in days of yore,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुहन्! यारन्नु नीनु प्रार्थिसुत्तीयो आ अचिंत्य भगवंतनु तेजस्सु मत्तु तपस्सुगळ निधियु. इल्लि अवनु शुभाशुभ भावगळन्नु सृष्टिसुत्ता मत्तु नाशगॊळिसुत्ता देविय सहित इद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1719,6 +1937,11 @@ O Janarddana, it was here that the deities with all the Rishis, in days of yore,
 Projecting into existence and withdrawing once more unto himself all things fraught with good and evil, that inconceivable Deity whom thou seekest, O destroyer of foes, lives here with his spouse. He who took his birth as the Danava named Hiranyakashipu, whose strength was so great that he could shake the very mountains of Meru, succeeded in obtaining from Mahadeva the puissance belonging to all the deities and enjoyed it for ten millions of years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मेरुवन्ने अल्लाडिसबल्ल हिरण्यकशिपुवॆंब याव दानवनिद्दनो अवनु शर्वनिंदले हत्तु कोटि वर्षगळ पर्यंत अमरर सर्व ऐश्वर्यगळन्नू पडॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यकशिपुर्योऽभूद् दानवो मेरुकम्पनः ।  
@@ -1755,6 +1978,11 @@ Projecting into existence and withdrawing once more unto himself all things frau
 He who was the foremost of all his sons and who was celebrated by the name of Mandara, succeeded, through the boon he had obtained from Mahadeva, in fighting Sakra for a million of years. The terrible discus of Vishnu and the thunderbolt of Indra were both unable to make the slightest impression, O Kesava, in days of yore, upon the body of that great cause of universal affliction. The discus which thou bearest, O sinless one, was given unto thee by Mahadeva after he had slain a Daitya that was proud of his strength and used to live within the waters.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मंदारनॆंदु विश्रुतनागिद्द अवन श्रेष्ठ पुत्रनु महादेवन वरदिंद हत्तु कोटि वर्षगळ काल शक्रनॊडनॆ युद्धमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यैव पुत्रप्रवरो मन्दारो नाम विश्रुतः।  
@@ -1774,6 +2002,11 @@ He who was the foremost of all his sons and who was celebrated by the name of Ma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या केशव! हिंदॆ विष्णुविन चक्रवू मत्तु घोर वज्रायुधवू आ ग्रह मंदारराक्षसन शरीरद मेलॆ बिद्दु चूरुचूरादवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1908,6 +2141,11 @@ Hundreds of Chakras like thine and thunderbolts like that of Sakra, could not in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाबलशालियागिद्द ग्रहदिंद अत्यंत पीडितरागिद्द देवतॆगळु शिवनु कॊट्ट वरदिंदले आ असुरेंद्ररन्नु संहरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्द्यमानाश्च विबुधा ग्रहेण सुबलीयसा।  
@@ -1944,6 +2182,11 @@ Hundreds of Chakras like thine and thunderbolts like that of Sakra, could not in
 Afflicted by the mighty Mandara, the deities fought hard against him and his associates, all of whom had obtained boons from Mahadeva. Gratified with another Danava named Vidyutprabha, Mahadeva granted to him the sovereignty of the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विद्युत्प्रभनिंद संतृप्तनागि अवनिगू त्रिलोकेश्वरत्ववन्नु दयपालिसिदनु. नूरु साविर वर्षगळ वरॆगॆ अवनु सर्वलोकगळ ईश्वरनागिद्दनु. “नित्यवू नन्न अनुचरनागिरु!” ऎंदु अवनिगॆ हेळिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुष्टो विद्युत्प्रभस्यापि त्रिलोकेश्वरतां ददौ।  
@@ -1963,6 +2206,11 @@ Afflicted by the mighty Mandara, the deities fought hard against him and his ass
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये प्रभु अज भगवंतनु अवनिगॆ ऒंदु कोटि पुत्ररन्नित्तु राज्यवागि कुशद्वीपवन्नित्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1990,6 +2238,11 @@ Afflicted by the mighty Mandara, the deities fought hard against him and his ass
 That Danava remained the sovereign of the three worlds for a hundred thousand years. And Mahadeva said unto him,--Thou shalt become one of my attendants.--Indeed, the puissant Lord further bestowed upon him the boon of a hundred millions of children. The Master without birth, of all creatures further gave the Danava the region known by the name of Kusadwipa for his kingdom.
 
 Another great Asura, of the name of Satamukha, was created by Brahma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये धात्रनु शतमुख ऎंब हॆसरिन महासुरनन्नु सृष्टिसिदनु. अवनु नूरु वर्षगळ पर्यंत तन्न मांसगळिंदले अग्नियल्लि आहुतियन्नागित्तनु. तुष्टनाद भगवान् शंकरनु अवनिगॆ “एनु माडलि?” ऎंदु केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2028,6 +2281,11 @@ Another great Asura, of the name of Satamukha, was created by Brahma.
 <details><summary>Ganguli</summary>
 
 For a hundred years he poured on' the sacrificial fire (as offerings unto Mahadeva) the flesh of his own body. Gratified with such penances, Sankara said unto him,--What can I do for thee?--Satamukha replied unto him, saying,--O thou that art most wonderful, let me have the power of creating new creatures and animals. Give also unto me, O foremost of all deities, eternal power.--The puissant lord, thus addressed by him, said unto him,--So be it.--The Self-born Brahma, concentrating his mind in Yoga, in days of yore, made a sacrifice for three hundred years, with the object of obtaining children. Mahadeva granted him a thousand sons possessed of qualifications commensurate with the merits of the sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ शतमुखनु “ननगॆ अद्भुत योगवुंटागलि. देवतश्रेष्ठ! शाश्वत बलवन्नू ननगॆ दयपालिसु!” ऎंदु केळिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2071,6 +2329,11 @@ For a hundred years he poured on' the sacrificial fire (as offerings unto Mahade
 Without doubt, thou knowest, O Krishna, the lord of Yoga, him that is, who is sung by the deities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ स्वयंभुविन मग क्रतुवू कूड पुत्रनिगागि योगदिंद आत्मवन्नु प्रवेशिसि नूरुनूरु वर्षगळु तपस्सन्नाचरिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेति भगवानाह तस्य तद् वचनं प्रभुः।  
@@ -2102,6 +2365,11 @@ Without doubt, thou knowest, O Krishna, the lord of Yoga, him that is, who is su
 <details><summary>Ganguli</summary>
 
 The Rishi known by the name of Yajnavalkya is exceedingly virtuous. By adoring Mahadeva he has acquired great fame.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवनु अवनिगॆ क्रतुविनंतॆये इद्द सहस्र पुत्ररन्नु नीडिदनु. कृष्ण! देवगीत योगेश्वरनन्नु नीनु तिळिदुकॊंडिरुवॆ ऎन्नुवुदरल्लि संशयवे इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2172,6 +2440,11 @@ The great ascetic who is Parasara's son, viz., Vyasa, of soul set on Yoga, has o
 The Valikhilyas were on a former occasion disregarded by Maghavat. Filled with wrath at this, they gratified the illustrious Rudra. That lord of the universe, that foremost one of all the deities, thus gratified by the Valikhilyas, said unto them,--Ye shall succeed by your penances in creating a bird that will rob Indra of the Amrita.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ वालखिल्यरु मघवतनिंद अपमानितरागिद्दरल्लवे? अदरिंद क्रुद्धराद अवरु भगवान् रुद्रनन्नु तपस्सिनिंद तृप्तिपडिसिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बालखिल्या मघवता ह्यवज्ञाताः पुरा किल ॥ ९१ ॥  
@@ -2197,6 +2470,11 @@ The Valikhilyas were on a former occasion disregarded by Maghavat. Filled with w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रीतनाद दैवतश्रेष्ठ जगत्पतियु अवरिगू “अमृतवन्नु अपहरिसुव सुपर्णनन्नु तपस्सिनिंद उत्पादिसिरि!” ऎंदु हेळिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2233,6 +2511,11 @@ The Valikhilyas were on a former occasion disregarded by Maghavat. Filled with w
 <details><summary>Ganguli</summary>
 
 Through the wrath of Mahadeva on a former occasion, all the waters disappeared. The deities gratified him by performing a sacrifice called Saptakapala, and caused, through his grace, other waters to flow into the worlds. Verily, when the three-eyed deity became gratified, water once more appeared in the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महादेवन रोषदिंद हिंदॆ नीरु नाशवागित्तु. आग देवतॆगळु सप्तकपालगळिंद अन्य नीरन्नु सृष्टिसिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2277,6 +2560,11 @@ Through the wrath of Mahadeva on a former occasion, all the waters disappeared. 
 The wife of Atri, who was conversant with the Vedas, abandoned her husband in a huff and said,--I shall no longer live in subjection to that ascetic.--Having said these words, she sought the protection of Mahadeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अत्रिय भार्यॆ ब्रह्मवादिनियू कूड पतियन्नु त्यजिसि “नानु पुनः आ मुनिय वशळागुवुदिल्ल” ऎंदु हेळि महादेवन शरणुहॊंदिद्दळल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रेर्भार्यापि भर्तारं संत्यज्य ब्रह्मवादिनी।  
@@ -2312,6 +2600,11 @@ The wife of Atri, who was conversant with the Vedas, abandoned her husband in a 
 <details><summary>Ganguli</summary>
 
 Through fear of her lord, Atri, passed three hundred years, abstaining from all food. And all this time she slept on wooden clubs for the purpose of gratifying Bhava. The great deity then appeared unto her and then smilingly addressed her, saying--Thou shalt obtain a son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अत्रिय भयदिंद अवळु भवन प्रसादार्थवागि निराहारियागि मूरुनूरु वर्ष ऒनकॆय मेलॆ मलगुत्तिद्दळु. देवनु नसुनक्कु अवळिगॆ “निनगॆ सुतनागुत्तानॆ! निन्न मत्तु वंशद हॆसरन्नु ख्यातिगॊळिसि अवनु तन्न इष्टगळन्नु पडॆदुकॊळ्ळुत्तानॆ!” ऎंदु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2417,6 +2710,11 @@ The illustrious Vikarna also, O slayer of Madhu, full of devotion to Mahadeva, g
 Sakalya, too, of restrained soul, adored Bhava in a mental sacrifice that he performed for nine hundred years, O Kesava.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशव! संशितात्म शाकल्यनु ऒंबत्तु नूरु वर्षगळु मनोयज्ञदिंद भवनन्नु आराधिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शाकल्यः संशितात्मा वै नववर्षशतान्यपि।  
@@ -2442,6 +2740,11 @@ Sakalya, too, of restrained soul, adored Bhava in a mental sacrifice that he per
 Gratified with him the illustrious deity said unto him,--Thou shalt become a great author. O son, inexhaustible shall thy fame be in the three worlds.
 
 Thy race also shall never come to an end and shall be adorned by many great Rishis that shall take birth in it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तुष्टनाद भगवंतनु अवनिगॆ “वत्स! ग्रंथकारनागुत्तीयॆ! त्रैलोक्यगळल्लि निन्न कीर्तियु अक्षयवागुत्तदॆ. महर्षि! निन्न कुलवू अक्षयकालदवरॆगॆ अलंकृतवागिरुत्तदॆ!” ऎंदु हेळिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2494,6 +2797,11 @@ Thy son will become the foremost of Brahmanas and will make the Sutras of thy wo
 There was a celebrated Rishi of the name of Savarni in the Krita age. Here, in this asylum, he underwent severe penances for six thousand years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृतयुगदल्लि सावर्णियॆंब विख्यात ऋषियिद्दनु. अवनु इल्लि आरु साविर वर्षगळु अवन कुरितागि तपस्सन्नु तपिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सावर्णिश्चापि विख्यात ऋषिरासीत्‌ कृते युगे।  
@@ -2517,6 +2825,11 @@ There was a celebrated Rishi of the name of Savarni in the Krita age. Here, in t
 <details><summary>Ganguli</summary>
 
 The illustrious Rudra said,--I am gratified with thee, O sinless one!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ भगवान् रुद्रनु साक्षात्तागि “अनघ! निन्निंद तृप्तनागिद्देनॆ! अजरामरनागि लोकदल्लि ग्रंथकर्तृवागुत्तीयॆ!” ऎंदु हेळिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2609,6 +2922,11 @@ Having adored Mahadeva thus, he obtained the sovereignty of the celestials. Nara
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! माधव! हिंदॆ नानु कूड देवदेव विभु पशुपतियन्नु साक्षात्तागि हेगॆ नोडिदॆ ऎन्नुवुदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयापि च यथा दृष्टो देवदेवः पुरा विभो ॥ १०८ ॥  
@@ -2638,6 +2956,11 @@ Having adored Mahadeva thus, he obtained the sovereignty of the celestials. Nara
 <details><summary>Ganguli</summary>
 
 Thou shalt always attend upon me with thy songs and instrumental music.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याव कारणक्कागि हिंदॆ नानु प्रयत्नपट्टु महादेव महातेजनन्नु आराधिसिदॆ ऎन्नुवुदन्नू विस्तारवागि केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2671,6 +2994,11 @@ Thou shalt always attend upon me with thy songs and instrumental music.
 Hear also, O Madhava, how in former times I succeeded in obtaining a sight of that god of gods, that Master of all creatures, O Lord. Hear also in detail for what object, O thou of great puissance. I invoked with restrained senses and mind that illustrious deity endued with supreme energy. I shall, O sinless one, tell thee with full details all that I succeeded in obtaining from that god of gods, viz., Maheswara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! हिंदॆ देवदेव महेश्वरनिंद एनन्नु पडॆदुकॊंडॆ ऎन्नुव सर्ववन्नू संपूर्णवागि निनगॆ हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदवाप्तं च मे पूर्वं देवदेवान्महेश्वरात् ॥ ११० ॥  
@@ -2700,6 +3028,11 @@ Hear also, O Madhava, how in former times I succeeded in obtaining a sight of th
 <details><summary>Ganguli</summary>
 
 In ancient times, viz., Krita age, O son, there was a Rishi of great fame, named Vyaghrapada. He was celebrated for his knowledge and mastery over the Vedas and their branches. I was born as the son of that Rishi and Dhaumya took birth as my younger brother.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! हिंदॆ कृतयुगदल्लि व्याघ्रपाद ऎंदु ख्यातनाद वेदवेदांगपारंगत महायशस्वि ऋषियिद्दनु. अवनिगॆ नानु पुत्रनागि जनिसिदॆनु. धौम्यनू कूड नन्न अनुज.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2734,6 +3067,11 @@ In ancient times, viz., Krita age, O son, there was a Rishi of great fame, named
 On a certain occasion, Madhava, accompanied by Dhaumya, I came upon the asylum of certain Rishis of cleansed souls. There I beheld a cow that was being milked. I saw the milk and it appeared to me to resemble Amrita itself in taste. I then came home, and impelled by childishness, I addressed my mother and said,--Give me some food prepared with milk.--There was no milk in the house, and accordingly my mother was much grieved at my asking for it. My mother took a piece of (rice) cake and boiled it in water, Madhava. The water became whitened and my mother placed it before us saying that it was milk and bade us drink it. I had before that drunk milk on one occasion, for my father had, at the time of a sacrifice, taken me to the residence of some of our great kinsmen. A celestial cow, who delights the deities, was being milked on that occasion. Drinking her milk that resembled Amrita in taste, I knew what the virtues are of milk.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माधव! कॆलवु कालद नंतर नानु धौम्यनॊंदिगॆ आटवाडुत्ता भावितात्म मुनिगळ आश्रमक्कॆ बंदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याहमभवं पुत्रो धौम्यश्चापि ममानुजः ॥ ११२ ॥  
@@ -2766,6 +3104,11 @@ On a certain occasion, Madhava, accompanied by Dhaumya, I came upon the asylum o
 <details><summary>Ganguli</summary>
 
 I therefore, at once understood the origin of the substance that my mother offered me, telling me that it was milk.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि नानु हालुसुरिसुत्तिद्द हसुवन्नु नोडिदॆनु. अमृतोपम रुचियिद्द हालन्नू नानु नोडिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2819,6 +3162,11 @@ Verily, the taste of that cake, O son, did not afford me any pleasure whatever.
 Impelled by childishness I then addressed mother, saying,--This O mother, that thou hast given me is not any preparation of milk.--Filled with grief and sorrow at this, and embracing me from parental affection and smelling my head, O Madhava, she said unto me,--Whence, O child, can ascetics of cleansed souls obtain food prepared with milk?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माधव! अनंतर हिट्टन्नु नीरिनल्लि कलॆसि अदे हालॆंदु कुडियलु नमगॆ नीडलायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभावाच्चैव दुग्धस्य दुःखिता जननी तदा।  
@@ -2846,6 +3194,11 @@ Impelled by childishness I then addressed mother, saying,--This O mother, that t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! अदक्कू मॊदलु यावागलो ऒम्मॆ हसुविन हालन्नु नानु कुडिदिद्दॆनु. अय्या! हिट्टिन आ रसवु ननगॆ संतोषवन्नु नीडलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2896,6 +3249,11 @@ Impelled by childishness I then addressed mother, saying,--This O mother, that t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग नानु बाल्यतनदिंद नन्न तायिगॆ “हालन्नु सेरिसि माडिद भोजनवन्नु ननगॆ नीडु!” ऎंदु केळिकॊंडॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च पिष्टरसस्तात न मे प्रीतिमुपावहत्।  
@@ -2922,6 +3280,11 @@ Impelled by childishness I then addressed mother, saying,--This O mother, that t
 <details><summary>Ganguli</summary>
 
 Such men always reside in the forest and subsist upon bulbs and roots and fruits.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+माधव! आग दुःखशोकसमन्वितळाद मातॆयु पुत्रस्नेहदिंद नन्नन्नु बिगिदप्पि नॆत्तियन्नु मूसुत्ता हेळिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2958,6 +3321,11 @@ Such men always reside in the forest and subsist upon bulbs and roots and fruits
 <details><summary>Ganguli</summary>
 
 Whence shall we who live by the banks of rivers that are the resort of the Valikhilyas, we who have mountains and forest, for our home,--whence, indeed, O child, shall we obtain milk?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“मगू! वनदल्लि नित्यवू कंदमूल फलगळन्नु तिन्नुत्ता वासिसुत्तिरुव भावितात्म मुनिगळिगॆ हालॆल्लि सिगुत्तदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3057,6 +3425,11 @@ There cannot be any milk, O child, in the wilderness where there are no offsprin
 Without gratifying the boon-giving Sthanu of unfading glory,--him, that is, who has three eyes,--whence, O child, can one obtain food prepared with milk and good robes and other objects of enjoyment in the world?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वत्स! विरूपाक्ष वरद स्थाणु अव्ययनन्नु प्रसन्नगॊळिसदे क्षीरान्न, सुखगळु मत्तु वस्त्रगळु ऎल्लिंद दॊरॆयुत्तवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्रसाद्य विरूपाक्षं वरदं स्थाणुमव्ययम्।  
@@ -3080,6 +3453,11 @@ Without gratifying the boon-giving Sthanu of unfading glory,--him, that is, who 
 <details><summary>Ganguli</summary>
 
 Do thou devote thyself, O dear son, to Sankara with thy whole soul. Through his grace, O child, thou art sure to obtain all such objects as administer to the indulgence of all thy wishes,--Hearing these words of my mother, O slayer of foes, that day, I joined my hands in reverence and bowing unto her, said,--O mother, who this Mahadeva? In what manner can one gratify him? Where does that god reside? How may he be seen? With what does he become pleased? What also is the form of Sarva?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वत्स! पुत्रक! सर्वभावदिंद सदा शंकरनन्नु स्तुतिसु. अवन प्रसाददिंद बयसिद फलवन्नु पडॆयुत्तीयॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4060,6 +4438,11 @@ He plays on diverse musical instruments. He is a vocalist.
 He has a hundred thousand eyes, he has one mouth, he has two mouths, he has three mouths, and he has many mouths. Devoting thyself to him, setting thy heart upon him, depending upon him, and accepting him as thy one refuse, do thou, O son, adore Mahadeva and then mayst thou obtain the fruition of all thy wishes. Hearing those words of my mother, O slayer of foes, from that day my devotion was directed to Mahadeva, having nothing else for its object. I then applied myself to the practice of the austerest penances for gratifying Sankara. For one thousand years I stood on my left toe. After that I passed one thousand years, subsisting only upon fruits. The next one thousand years I passed, subsisting upon the fallen leaves of trees. The next thousand years I passed, subsisting upon water only. After that I passed seven hundred years, subsisting on air alone.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुहन्! जननिय आ मातन्नु केळिदागलिंद नन्नल्लि महादेवन मेलॆ अनन्य भक्तियुंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जनन्यास्तद् वचः श्रुत्वा तदाप्रभृति शत्रुहन्।  
@@ -4080,6 +4463,11 @@ He has a hundred thousand eyes, he has one mouth, he has two mouths, he has thre
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग नानु तपस्सन्नारिसि शंकरनन्नु तृप्तिगॊळिसतॊडगिदॆनु. ऒंदु साविर देववर्षगळ पर्यंत कालिन अंगुष्ठद मेलॆ निंतुकॊंडॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं तप आस्थाय तोषयामास शङ्करम्।  
@@ -4099,6 +4487,11 @@ He has a hundred thousand eyes, he has one mouth, he has two mouths, he has thre
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलनॆय नूरु वर्षगळन्नु फलाहारदल्लिये कळॆदॆनु. ऎरडनॆय नूरु वर्षगळल्लि ऒणगिद ऎलॆयन्नु तिन्नुत्तिद्दॆनु. मूरनॆय नूरु वर्षगळल्लि केवल नीरन्नु कुडियुत्तिद्दॆनु. एळु नूरु वर्षगळु नानु केवल वायुभक्षकनागिद्दॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4170,6 +4563,11 @@ In this way, I adored Mahadeva for a full thousand years of the celestials. Afte
 Desirous of ascertaining whether I was solely devoted to him and him alone, he appeared before me in the form of Sakra surrounded by all the deities. As the celebrated Sakra, he had a thousand eyes on his person and was armed with the thunderbolt.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर सर्वलोकेश्वर प्रभु महादेवनु सहस्राक्ष वज्रपाणि महायशस्वि शक्रन रूपवन्नु माडिकॊंडु सर्व देवगणगळिंद आवृतनागि बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्ररूपं स कृत्वा तु सर्वैर्देवगणैर्वृतः।  
@@ -4205,6 +4603,11 @@ And he rode on an elephant whose complexion was of the purest white, with eyes r
 Indeed, riding on such an elephant, the illustrious chief of the deities seemed to blaze forth with his energy. With a beautiful crown on his head and adorned with garlands round his neck and bracelets round his arms, he approached the spot where I was. A white umbrella was held over his head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सॊंडिलन्नु सुत्तिकॊंडिद्द, कॆंपु कण्णुगळ, सॆटॆदु निंत किविगळ, मदोदकवन्नु सुरिसुत्तिद्द, रौद्र नाल्कु हल्लुगळिद्द बिळिय महागजवन्नेरि, स्वतेजस्सिनिंद बॆळगुत्ता, किरीट-हार-केयूरगळिंद भूषितनागि भगवंतनु नन्न बळि आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुधावदातं रक्ताक्षं स्तब्धकर्णं मदोत्कटम्।  
@@ -4230,6 +4633,11 @@ Indeed, riding on such an elephant, the illustrious chief of the deities seemed 
 <details><summary>Ganguli</summary>
 
 And he was waited upon by many Apsaras, and many Gandharvas sang his praise. Addressing me, he said,--O foremost of regenerate persons, I have been gratified with thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन नॆत्तिय मेलॆ श्वेतछत्रवु बॆळगुत्तित्तु. हाडुत्तिद्द दिव्य गंधर्वरिंदलू अप्सरॆयरिंदलू सेविसल्पट्ट आ देवेंद्रनु ननगॆ “द्विजोत्तम! निन्न मेलॆ नानु प्रीतनागिद्देनॆ. निन्न मनस्सिनल्लिरुव वरवन्नु केळु!” ऎंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4259,6 +4667,11 @@ And he was waited upon by many Apsaras, and many Gandharvas sang his praise. Add
 Beg of me whatever boon thou desirest,--Hearing these words of Sakra I did not become glad. Verily, O Krishna, I answered the chief of the celestials in these words.--I do not desire any boon at thy hands, or from the hands of any other deity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रन मातन्नु केळि नानु प्रीतमनस्कनागलिल्ल. कृष्ण! आग देवराजनिगॆ ई मातन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मामाह देवेन्द्रस्तुष्टस्तेऽहं द्विजोत्तम।  
@@ -4284,6 +4697,11 @@ Beg of me whatever boon thou desirest,--Hearing these words of Sakra I did not b
 <details><summary>Ganguli</summary>
 
 O amiable deity, I tell thee truly, that it is Mahadeva only from whom I have boons to ask.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“सौम्य! महादेवनल्लदे बेरॆ याव देवतॆयिंदलू नानु वरवन्नु बयसुत्तिल्ल! निनगॆ नानु ई सत्यवन्नु हेळुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4336,6 +4754,11 @@ True, true it is, O Sakra, true are these words that I say unto thee. No other w
 <details><summary>Ganguli</summary>
 
 At the command of Pashupati, that Lord of all creatures, I am ready to become a worm or a tree with many branches. If not obtained through the grace represented by Mahadeva's boons, the very sovereignty of the three worlds would not be acceptable to me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पशुपतियु हेळिदरॆ कूडले नानु क्रिमियागुत्तेनॆ अथवा अनेक शाखॆगळुळ्ळ वृक्षवागुत्तेनॆ. पशुपतिय वरप्रसादविल्लदे दॊरकिद त्रिभुवन राज्य ऐश्वर्यवू ननगॆ अनिष्टवादुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4516,6 +4939,11 @@ One that has not obtained the grace of Mahadeva can never succeed to devote ones
 At the command of Mahadeva I shall cheerfully become a worm or an insect, but I have no relish for even the sovereignty of the three worlds, if bestowed by thee, O Sakra. At the word of Hara I would become even a dog. In fact, that would accord with my highest wish. If not given by Maheswara, I would not have the sovereignty of the very deities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शंकरनु आज्ञॆयित्तरॆ कीटवागली पतंगवागली आगबल्लॆनु. शक्र! आदरॆ नीनु कॊट्ट त्रैलोक्यवन्नू नानु बयसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि कीटः पतङ्गो वा भवेयं शङ्कराज्ञया।  
@@ -4579,6 +5007,11 @@ At the command of Mahadeva I shall cheerfully become a worm or an insect, but I 
 I do not wish to have this dominion of the Heavens. I do not wish to have the sovereignty of the celestials. I do not wish to have the region of Brahma. Indeed, I do not wish to have that cessation of individual existence which is called Emancipation and which involves a complete identification with Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लियवरॆगॆ निर्मलवू उज्वलवू आद अर्धचंद्रमय किरीटवन्नु धरिसिरुव नन्न ईश पशुपतियु नन्न मेलॆ प्रीतनागुवुदिल्लवो अल्लिय वरॆगॆ ई देहविहितवागिरुव मुप्पु-मरण-जन्मगळॆंब नूरारु घाति-दुःखगळन्नु सहिसिकॊंडिरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावच्छशाङ्कधवलामलबद्धमौलि-  
@@ -4606,6 +5039,11 @@ I do not wish to have this dominion of the Heavens. I do not wish to have the so
 <details><summary>Ganguli</summary>
 
 But I want to become the slave of Hara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्य-चंद्र-अग्निगळंतॆ बॆळगुत्तिरुव, त्रिभुवनगळ सारवागिरुव, अपारनू, आद्यनू, एकनू, अजरामरनू आद रुद्रनन्नु प्रसन्नगॊळिसदे ई जगत्तिनल्लि याव पुरुषनु ताने शांतियन्नु पडॆदानु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4663,6 +5101,11 @@ As long as that Lord of all creatures, the illustrious Mahesa, with crown on his
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “कारणक्कू कारणनागिरुव ईशनल्लदे बेरॆ याव देवनिंदलू प्रसादवन्नु नीनु बयसदे इरुवुदक्कॆ कारणवेनु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5733,6 +6176,11 @@ That person who says that there is, in the three worlds with their mobile and im
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उपमन्युवु हेळिदनु: “ईशनु कारणगळिगू कारणनॆन्नुवुदक्कॆ बेरॆ याव कारणगळन्नु कॊडुव अवश्यकतॆयिदॆ? सुररु इदूवरॆगॆ बेरॆ यार लिंगवन्नू पूजिसिरुवरॆन्नुवुदन्नु नावु केळिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हेतुभिर्वा किमन्यैस्तैरीशः कारणकारणम् ।  
@@ -5763,6 +6211,11 @@ That person who says that there is, in the three worlds with their mobile and im
 This universe of mobile and immobile creatures is provided by two kinds of forms (viz., male and female).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महेश्वरन लिंगवन्नु बिट्टु बेरॆ यारद्दादरू लिंगवन्नु सर्व सुररू हिंदॆ अथवा ईग पूजिसुत्तिद्दुदन्नु नीनु केळिद्दरॆ अदन्नु ननगॆ हेळु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्यान्यस्य सुरैः सर्वैर्लिङ्गं मुक्त्वा महेश्वरम्।  
@@ -5786,6 +6239,11 @@ This universe of mobile and immobile creatures is provided by two kinds of forms
 <details><summary>Ganguli</summary>
 
 It is from Mahadeva that I wish to obtain boons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यार लिंगवन्नु सदा ब्रह्म, विष्णु, मत्तु देवतॆगळॊंदिगॆ नीनू कूड अर्चिसिकॊंडु बंदिद्दीयो अवने श्रेष्ठतमनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -5934,6 +6392,11 @@ It is from Mahadeva that I wish to obtain boons.
 Failing in this, O Kausika, I would rather prefer dissolution itself. Go or remain, O Sakra, as thou, O slayer of Vala, desirest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौशिक! शक्र! बलसूदन! आदुदरिंद नानु अवनिंदले वरवन्नागली निधनवन्नागली बयसिद्देनॆ. यथेष्टवागि नीनु इल्लिये निल्लु अथवा हॊरटुहोगु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् वरमहं काङ्क्षे निधनं वापि कौशिक।  
@@ -5959,6 +6422,11 @@ Failing in this, O Kausika, I would rather prefer dissolution itself. Go or rema
 I wish to have boons or curses from Mahadeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महेश्वरनिंद वरवागली शापवन्नागली बयसुत्तेनॆ. बेरॆ याव देवतॆयिंदलू सर्वकामगळ फलवन्नू बयसुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काममेष वरो मेऽस्तु शापो वाथ महेश्वरात्।  
@@ -5982,6 +6450,11 @@ I wish to have boons or curses from Mahadeva.
 <details><summary>Ganguli</summary>
 
 No other deity shall I ever acknowledge, nor would I have from any other deity the fruition of all my wishes.--Having said these words unto the chief of the celestials, I became overwhelmed with grief at the thought of Mahadeva not having been gratified with me not withstanding my severe austerities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवेंद्रनिगॆ हीगॆ हेळि “रुद्रनु एकॆ नन्न मेलॆ प्रसन्ननागलिल्ल?” ऎंदु चिंतिसुत्ता दुःखदिंद व्याकुलेंद्रियनागिरलु क्षणदल्लिये नानु आ ऐरावतवु पुनः हंस मत्तु कोलुमल्लिगॆय हूविनंतॆ बिळियागियू, चंद्रन प्रभॆयुळ्ळद्दू साक्षात् क्षीरसागरदंतॆयू इद्द वृषभन रूपवन्नु धरिसिद्दुदन्नु नोडिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -6065,6 +6538,11 @@ With their very sharp ends, whose hue was a mild red, the bull seemed to tear th
 Its flanks were possessed of great beauty and its neck was very thick.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वृषभद बालवु कप्पागित्तु. देहवु दॊड्डदागित्तु. जेनुतुप्पद बण्णद कण्णुगळिद्दवु. सुत्तलू बंगारद सरपळियिंद अलंकृतगॊंडित्तु. कॆंपु कण्णिन आ वृषभद मूगु सुंदरवागित्तु. किविगळु सुंदरवागिद्दवु. कटिप्रदेशवु सुंदरवागित्तु. पक्कॆगळु सुंदरवागिद्दवु. हॆगलु विशालवागित्तु. नोडलु अत्यंत सुंदरवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जाम्बूनदेन दाम्ना च सर्वतः समलंकृतम्।  
@@ -6088,6 +6566,11 @@ Its flanks were possessed of great beauty and its neck was very thick.
 <details><summary>Ganguli</summary>
 
 Its whole form was exceedingly agreeable and beautiful to look at. Its hump shone with great beauty and seemed to occupy the whole of its shoulder-joint. And it looked like the summit of a mountain of snow or like a cliff of white clouds in the sky.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदर हिळिलु हॆगलन्नु पूर्तियागि आवरिसि मेलॆद्दु काणुत्तित्तु. हिमवत्पर्वतद शिखरदंतॆ प्रकाशिसुत्तिद्द मत्तु बिळिय मोडद शिखरदंतिद्द आ वृषभवन्नु एरिद्द उमासहितनाद भगवान् देवदेव महादेवनु पूर्णिमॆय चंद्रनंतॆ शोभिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -6148,6 +6631,11 @@ Upon the back of that animal I beheld seated the illustrious Mahadeva with his s
 The fire born of his energy resembled in effulgence the lightening that flashes amid clouds. Verily, it seemed as if a thousand suns rose there, filling every side with a dazzling splendour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन तेजस्सिनिंद हुट्टिद अग्नियु गुडुगुव मेघगळ मध्यदल्लिरुव सहस्रारु सूर्यरंतॆ काणुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तेजोभवो वह्निः समेघः स्तनयित्नुमान् ॥ २४५ ॥  
@@ -6182,6 +6670,11 @@ The fire born of his energy resembled in effulgence the lightening that flashes 
 <details><summary>Ganguli</summary>
 
 The energy of the Supreme Lord looked like the Samvartaka fire which destroys all creatures at the end of the Yuga.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महातेजस्वी ईश्वरनु युगांतदल्लि सर्वभूतगळन्नू भस्ममाडुव संवर्तकाग्नियंतॆये प्रज्वलिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -6220,6 +6713,11 @@ The energy of the Supreme Lord looked like the Samvartaka fire which destroys al
 Overspread with that energy, the horizon became such that I could see nothing on any side. Filled with anxiety I once more thought what it could mean.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वत्र व्यापिसिरुव अवन तेजस्सिनिंदागि अवनन्नु नोडलू साध्यवागुत्तिरलिल्ल. इदेनिरबहुदु ऎंदु पुनः नन्न हृदयवु उद्विग्नगॊंडु चिंतितनादॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेजसा तु तदा व्याप्तं दुर्निरीक्ष्यं समन्ततः ॥ २४७ ॥  
@@ -6249,6 +6747,11 @@ Overspread with that energy, the horizon became such that I could see nothing on
 <details><summary>Ganguli</summary>
 
 That energy, however, did not pervade every side for any length of time, for soon, through the illusion of that god of gods, the horizon became clear.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मुहूर्तकाल सर्व दश दिक्कुगळन्नू व्यापिसि आ तेजस्सु देवदेवन मायॆयिंद क्षणदल्लिये प्रशांतवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -6283,6 +6786,13 @@ That energy, however, did not pervade every side for any length of time, for soo
 I then behold the illustrious Sthanu or Maheswara seated on the back of his bull, of blessed and agreeable appearance and looking like a smokeless fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग नानु सर्वांगसुंदरि पार्वतियॊडनॆ नंदियन्नेरिद्द धूमरहित पावकनंतॆ निंतिरुव स्थाणु भगवंत महेश्वर सौम्य परमेश्वरनन्नु नोडिदॆनु.
+
+सर्वाभरणभूषितनाद आ नीलकंठ, महात्म, असक्त, तेजस्सिन निधि स्थाणुविगॆ हदिनॆंटु भुजगळिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथापश्यं स्थितं स्थाणुं भगवन्तं महेश्वरम् ॥ २४९ ॥  
@@ -6311,6 +6821,11 @@ I then behold the illustrious Sthanu or Maheswara seated on the back of his bull
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बिळिय वस्त्रवन्नु धरिसिद्द आ देवनु बिळिय मालॆ-लेपनगळन्नु धरिसिद्दनु. आ अनधृष्यन ध्वजवु बिळियदागित्तु. बिळिय यज्ञोपवीतवन्नु धरिसिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6342,6 +6857,11 @@ I then behold the illustrious Sthanu or Maheswara seated on the back of his bull
 And the great god was accompanied by Parvati of faultless features.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हाडुत्ता नृत्यमाडुत्तिद्द, अल्लिंदिल्लिगॆ हारि कुणियुत्तिद्द तन्नष्टे पराक्रमविद्द दिव्य पारिषदरिंद अवनु आवृतनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गायद्भिर्नृत्यमानैश्च वादयद्भिश्च सर्वशः ।  
@@ -6365,6 +6885,11 @@ And the great god was accompanied by Parvati of faultless features.
 <details><summary>Ganguli</summary>
 
 Indeed, I beheld the blue-throated and high-souled Sthanu, unattached to everything, that receptacle of all kinds of force, endued with eight and ten arms and adorned with all kinds of ornaments.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु बालचंद्रनन्ने मुकुटवागि धरिसिद्दनु. शरत्कालदल्लि उदयिसुव चंद्रनंतॆ बिळियागिद्दनु. उदयिसुत्तिरुव मूरु सूर्यरंतॆ आवन मूरु कण्णुगळु प्रकाशिसुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -6417,6 +6942,11 @@ Clad in white vestments, he wore white garlands, and had white unguents smeared 
 The colour of his banner, irresistible in the universe, was white. The sacred thread round his person was also white. He was surrounded with associates, all possessed with prowess equal to his own, who were singing or dancing or playing on diverse kinds of musical instruments. A crescent moon, of pale hue, formed his crown, and placed on his forehead it looked like the moon that rises in the autumnal firmament. He seemed to dazzle with splendour, in consequence of his three eyes that looked like three suns. The garland of the purest white, that was on his body, shone like a wreath of lotuses, of the purest white, adorned with jewels and gems.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवन पांडुरप्रभॆय शरीरदल्लि सुवर्णमय कमलगळिंद मत्तु रत्नगळिंद विभूषित मालॆयु शोभिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशोभतास्य देवस्य माला गात्रे सितप्रभे।  
@@ -6440,6 +6970,11 @@ The colour of his banner, irresistible in the universe, was white. The sacred th
 <details><summary>Ganguli</summary>
 
 I also beheld, O Govinda, the weapons in their embodied forms and fraught with every kind of energy, that belong to Bhava of immeasurable prowess. The high-souled deity held a bow whose hues resembled those of the rainbow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गोविंद! अमित तेजस्वि भवन ऎल्ल तेजोमय अस्त्रगळू मूर्तिमत्तागि निंतिरुवुदन्नु नानु नोडिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -6470,6 +7005,11 @@ I also beheld, O Govinda, the weapons in their embodied forms and fraught with e
 <details><summary>Ganguli</summary>
 
 That bow is celebrated under the name of the Pinaka and is in reality a mighty snake.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सहस्र वज्रगळंतॆ हॊळॆयुत्तिद्द पिनाकवॆंदु विख्यातवाद आ महात्मन महा धनुस्सु सर्परूपदल्लिरुवुदन्नु नोडिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -6503,6 +7043,11 @@ That bow is celebrated under the name of the Pinaka and is in reality a mighty s
 Indeed, that snake of seven heads and vast body, of sharp fangs and virulent poison, of large neck and the masculine sex, was twined round with the cord that served as its bowstring. And there was a shaft whose splendour looked like that of the sun or of the fire that appears at the end of the Yuga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निंतिद्द आ एळु तलॆय, महाकाय, तीक्ष्णदंष्ट्र, विषोल्बण, पुरुषविग्रहद महाग्रीवक्कॆ शिंजनियु बिगिदित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्तशीर्षो महाकायस्तीक्ष्णदंष्ट्रो विषोल्बणः ।  
@@ -6528,6 +7073,11 @@ Indeed, that snake of seven heads and vast body, of sharp fangs and virulent poi
 Verily, that shaft was the excellent Pasupata that mighty and terrible weapon, which is without a second, indescribable for its power, and capable of striking every creature with fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूर्यनंतिद्द, कालानलन प्रकाशवन्नु हॊंदिद्द अवन दिव्य अस्त्र महा पाशुपत शरवु महाघोरवागिद्दितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरश्च सूर्यसंकाशः कालानलसमद्युतिः ।  
@@ -6547,6 +7097,11 @@ Verily, that shaft was the excellent Pasupata that mighty and terrible weapon, w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अद्वितीयवू अनिर्देश्यवू आद आ पाशुपतवु सर्वभूतगळिगू भयवन्नुंटुमाडुत्तित्तु. अति दॊड्डगात्रद पाशुपतदिंद अग्निय किडिगळु हॊरहॊम्मुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6573,6 +7128,11 @@ Verily, that shaft was the excellent Pasupata that mighty and terrible weapon, w
 Of vast proportions, it seemed to constantly vomit sparks of fire. Possessed of one foot, of large teeth, and a thousand heads and thousand Stomachs, it has a thousand arms, a thousand tongues, and a thousand eyes. Indeed, it seemed to continually vomit fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहस्र शिर-उदरगळिद्द, सहस्र भुज-नालिगॆ-कण्णुगळिद्द आ महादंष्ट्र ऒंदे कालिन अस्त्रवु अग्नियन्नु सुरिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकपादं महादंष्ट्रं सहस्रशिरसोदरम् ।  
@@ -6596,6 +7156,11 @@ Of vast proportions, it seemed to constantly vomit sparks of fire. Possessed of 
 <details><summary>Ganguli</summary>
 
 O thou of mighty arms, that weapon is superior to the Brahma, the Narayana, the Aindra, the Agneya, and the Varuna weapons. Verily, it is capable of neutralising every other weapon in the universe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! सर्वशस्त्रगळन्नू नाशगॊळिसुव आ पाशुपतवु ब्रह्म, नारायण, इंद्र, अग्नि मत्तु वरुणर अस्त्रगळन्नू मीरिसुवंतित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -6631,6 +7196,11 @@ It was with that weapon that the illustrious Mahadeva had in days of yore, burnt
 O sire, I saw that excellent, wonderful and incomparable weapon in the hand of Mahadeva. There is another mysterious and very powerful weapon which is equal or perhaps, superior to the Pasupata weapon. I beheld that also. It is celebrated in all the worlds as the Sum of the Sula-armed Mahadeva. Hurled by the illustrious deity, that weapon is competent to rive the entire Earth or dry up the waters of the ocean or annihilate the entire universe. In days of yore, Yuvanaswa's son, king Mandhatri, that conqueror of the three worlds, possessed of imperial sway and endued with abundant energy, was, with all his troops, destroyed by means of that weapon. Endued with great might and great energy and resembling Sakra himself in prowess, the king, O Govinda, was slain by the Rakshasa Lavana with the aid of this Sula which he had got from Siva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोविंद! हिंदॆ महादेवनु लीलाजालवागि ऒंदे शरदिंद क्षणदल्लिये त्रिपुरवन्नु सुट्टुहाकिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन तत् त्रिपुरं दग्ध्वा क्षणाद् भस्मीकृतं पुरा।  
@@ -6650,6 +7220,11 @@ O sire, I saw that excellent, wonderful and incomparable weapon in the hand of M
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महेश्वरन भुजदिंद प्रयोगिसल्पट्ट अदु संपूर्ण जगत्तन्नू, चराचरगळॊंदिगॆ त्रैलोक्यवन्नू निमिषार्धदल्लि सुट्टुबिडुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6671,6 +7246,11 @@ O sire, I saw that excellent, wonderful and incomparable weapon in the hand of M
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! याव महास्त्रक्कॆ ई लोकदल्लि अवध्यरादवरु यारू – ब्रह्म, विष्णु, सुररू कूड – इल्लवो आ अद्भुत उत्तम अस्त्रवन्नु आश्चर्यदिंद नानु नोडिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6705,6 +7285,13 @@ O sire, I saw that excellent, wonderful and incomparable weapon in the hand of M
 The Sula has a very keen point. Exceedingly terrible, it is capable of causing everybody's hair stand on its end. I saw it in the hand of Mahadeva, as if roaring with rage, having contracted its forehead into three wrinkles. It resembled, O Krishna, a smokeless fire or the sun that rises at the end of the Yuga. The handle of that Sula, was made of a mighty snake.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पाशुपतक्कू गुह्यवाद, अदक्कॆ समनाद अथवा अदक्किंतलू अधिकवाद, मत्तु यावुदरिंद अवनु शूलिन ऎंदु सर्वलोकगळल्लि विख्यातनागिरुवनो आ शूलवन्नू नानु नोडिदॆनु.
+
+शूलपाणियिंद प्रयोगिसल्पट्ट आ शूलवु ई संपूर्ण भूमियन्नु सीळबल्लदु. सागरवन्नु बत्तिसबल्लदु. मत्तु इडी जगत्तन्ने संहरिसबल्लदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्‌ तच्छूलमिति ख्यातं सर्वलोकेषु शूलिनः ॥ २६५ ॥  
@@ -6736,6 +7323,11 @@ The Sula has a very keen point. Exceedingly terrible, it is capable of causing e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गोविंद! हिंदॆ राक्षस लवणन कैयल्लिद्द आ शूलदिंदले चक्रवर्ती, महातेजस्वी, त्रिलोकविजयी, महाबलशाली, महावीर्यवंत, पराक्रमदल्लि शक्रन समनागिद्द नृप युवनाश्वन मग मांधातनु सेनॆयॊंदिगॆ हतनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यौवनाश्वो हतो येन मान्धाता सबलः पुरा।  
@@ -6763,6 +7355,11 @@ The Sula has a very keen point. Exceedingly terrible, it is capable of causing e
 It is really indescribable. It looked like the universal Destroyer himself armed with his noose.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अति तीक्ष्ण मॊनॆयिद्द, भयंकरवागिद्द, रोमांचकवागिद्द आ शूलवु तन्न मूरु तुदिगळन्ने गंटिक्किकॊंडु भयपडिसुत्तिरुवंतॆ निंतित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छूलमतितीक्ष्णाग्रं सुभीमं लोमहर्षणम् ।  
@@ -6787,6 +7384,11 @@ It is really indescribable. It looked like the universal Destroyer himself armed
 <details><summary>Ganguli</summary>
 
 I saw this weapon, O Govinda, in the hand of Mahadeva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गोविंद! धूमरहित ज्वालॆगळिद्द, कप्पु बण्णद, प्रळयकालदल्लि उदयिसुत्तिरुव सूर्यनंतिद्द, अनिर्देश्यवागिद्द, पाशवन्नु हिडिद यमनंतॆ कैयल्लि सर्पवन्नु हिडिदिद्द आ अस्त्रवन्नु नानु रुद्रन सन्निधियल्लि नोडिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -6820,6 +7422,11 @@ I saw this weapon, O Govinda, in the hand of Mahadeva.
 <details><summary>Ganguli</summary>
 
 I beheld also another weapon, viz., that sharp-edged battle-axe which, in days of yore, was given unto Rama by the gratified Mahadeva for enabling him to exterminate the Kshatriyas. It was with this weapon that Rama (of Bhrigu's race) slew in dreadful battle the great Karttaviryya who was the ruler of all the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ महादेवनु तुष्टनागि क्षत्रियर क्षयंकर रामनिगॆ कॊट्टिद्द तीक्ष्णअलगिन परशुवन्नु शूलपाणिय पक्कदल्लिरुवुदन्नु नोडिदॆनु. गोविंद! अक्लिष्टकर्मि जामदग्नियु आ परशुविनिंद महायुद्धदल्लि चक्रवर्ति कार्तवीर्यनन्नु संहरिसिद्दनु मत्तु इप्पत्तॊंदु बारि  भूमियन्नु निःक्षत्रियरन्नागि माडिद्दनु. अदर अलगुगळु थळथळिसुत्तिद्दवु. अतिरौद्रवागिद्द अदर कंठदल्लि सर्पवु सुत्तिकॊंडित्तु. उरियुत्तिरुव बॆंकिय राशियंतॆ काणुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -6896,6 +7503,11 @@ It was with that weapon that Jamadagni's son, O Govinda, was able to exterminate
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! आ धीमतन बळि असंख्य दिव्यास्त्रगळिद्दवु. अवुगळल्लि प्रधानवादवुगळन्नु मात्र निनगॆ वर्णिसिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंख्येयानि चास्त्राणि तस्य दिव्यानि धीमतः।  
@@ -6921,6 +7533,13 @@ It was with that weapon that Jamadagni's son, O Govinda, was able to exterminate
 <details><summary>Ganguli</summary>
 
 Of blazing edge and exceedingly terrible, that axe was hanging on the shoulder, adorned with a snake, of Mahadeva. Indeed, it shone on Mahadeva's person like the flame of a blazing fire. I beheld innumerable other celestial weapons with Mahadeva of great intelligence. I have, however named only a few, O sinless one, in consequence of their principal character. On the left side of the great god stood the Grandsire Brahma seated on an excellent car unto which were attached swans endued with the speed of the mind. On the same side could be seen Narayana also, seated on the son of Vinata, and bearing the conch, the discus, and the mace.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवन बलभागदल्लि लोकपितामह ब्रह्मनु मनोवेगद हंसगळन्नु कट्टिद्द दिव्य विमानदल्लि कुळितिद्दनु.
+
+हागॆये अवन बलभागदल्लि वैनतेयनन्नेरि शंख-चक्र-गदाधर नारायणनु निंतिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -6950,6 +7569,11 @@ Of blazing edge and exceedingly terrible, that axe was hanging on the shoulder, 
 Close to the goddess Uma was Skanda seated on his peacock, bearing his fatal dart and bells, and looking like another Agni.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देविय समीपदल्लि स्कंदनु शक्तियन्नु कंठदल्लि धरिसि मयूरवन्नेरि ऎरडनॆय अग्नियो ऎंबंतॆ निंतिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्कन्दो मयूरमास्थाय स्थितो देव्याः समीपतः।  
@@ -6973,6 +7597,11 @@ Close to the goddess Uma was Skanda seated on his peacock, bearing his fatal dar
 <details><summary>Ganguli</summary>
 
 In the front of Mahadeva I beheld Nandi standing armed with his Sula and looking like a second Sankara (for prowess and energy).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवन ऎदुरिगॆ ऎरडनॆय शंकरनो ऎन्नुवंतॆ शूलवन्नु मेलॆत्तिद्द नंदियु निंतिरुवुदन्नु नोडिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -7000,6 +7629,11 @@ In the front of Mahadeva I beheld Nandi standing armed with his Sula and looking
 The Munis headed by the Self-born Manu and Rishis having Bhrigu for their first, and the deities with Sakra at their head, all came there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वायंभु मॊदलाद मनुगळू, भृगुवे मॊदलाद ऋषिगळू, शक्रने मॊदलाद देवतॆगळु ऎल्लरू अल्लिगॆ बंदु सेरिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वायम्भुवाद्या मनवो भृग्वाद्या ऋषयस्तथा।  
@@ -7024,6 +7658,11 @@ The Munis headed by the Self-born Manu and Rishis having Bhrigu for their first,
 <details><summary>Ganguli</summary>
 
 All the tribes of spirits and ghosts, and the celestial Mothers, stood surrounding Mahadeva and saluting him with reverence. The deities were engaged in singing the praises of Mahadeva by uttering diverse hymns.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म शिवनन्नु सुत्तुवरॆदु अवनिगॆ नमस्करिसि सुररु महादेवनन्नु विविध स्तोत्रगळिंद स्तुतिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -7056,6 +7695,11 @@ All the tribes of spirits and ghosts, and the celestial Mothers, stood surroundi
 <details><summary>Ganguli</summary>
 
 The Grandsire Brahma uttering a Rathantara, praised Mahadeva. Narayana also, uttering the Jyestha Saman, sang the praises of Bhava.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु रथंतरसामदिंद भवनन्नु स्तुतिसिदनु. नारायणनु ज्येष्ठसामदिंद देवेशनन्नु स्तुतिसिदनु. शक्रनु शतरुद्रीयदिंद आ परब्रह्मनन्नु स्तुतिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -7096,6 +7740,11 @@ The Grandsire Brahma uttering a Rathantara, praised Mahadeva. Narayana also, utt
 Sakra also did the same with the aid of those foremost of Vedic Mantras, viz., the Sata-Rudriam. Verily, Brahma and Narayana and Sakra,--those three high-souled deities,--shone there like three sacrificial fires.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग ब्रह्म, नारायण मत्तु देवराज कौशिक – ई मूवरु महात्मरु मूरु अग्निगळंतॆ शोभिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृणन् ब्रह्म परं शक्रः शतरुद्रियमुत्तमम्।  
@@ -7126,6 +7775,11 @@ Sakra also did the same with the aid of those foremost of Vedic Mantras, viz., t
 <details><summary>Ganguli</summary>
 
 In their midst shone the illustrious God like the sun in the midst of his corona, emerged from autumnal clouds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर मध्यदल्लिद्द भगवान् शिवनु मळॆगालद मोडगळिंद विमुक्तनाद सूर्यनंतॆ राराजिसिदनु. आग नानु सुव्रत देवनन्नु ई स्तवदिंद स्तुतिसिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -7201,6 +7855,11 @@ I then praised the illustrious Lord of everything, the supreme Master of the uni
 "Upamanyu continued, 'I said, Salutations to thee, O illustrious one, O thou that constitutest the refuge of all things, O thou that art called Mahadeva! Salutations to thee that assumest the form of Sakra, that art Sakra, and that disguisest thyself in the form and vestments of Sakra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“देवाधिदेवनिगॆ नमस्कार! महादेवनिगॆ नमस्कार! शक्ररूपद शक्रवेषवन्नु धरिसिद शक्रनिगॆ नमस्कार!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नमो देवाधिदेवाय महादेवाय ते नमः ॥ २८७ ॥  
@@ -7238,6 +7897,11 @@ _उपमन्यु बोले—_ प्रभो! आप देवता�
 Salutations to thee that art armed with the thunder, to thee that art tawny, and thee that art always armed with the Pinaka. Salutations to thee that always bearest the conch and the Sula.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पिंगल मत्तु अरुणवर्णद वज्रहस्त, पिनाकपाणी, नित्य, खड्गशूलधर – निनगॆ नमस्कार!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिनाकपाणये नित्यं शङ्खशूलधराय च।  
@@ -7264,6 +7928,11 @@ Salutations to thee that art armed with the thunder, to thee that art tawny, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कप्पु वस्त्रवन्नु धरिसिरुव, कप्पु गुंगुरु कूदलुळ्ळ, कृष्णाजिनवन्ने उत्तरीयवन्नागि हॊद्दिरुव, कृष्णाष्टमी व्रतरतनागिरुव निनगॆ नमस्कार!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णाजिनोत्तरीयाय कृष्णाष्टमिरताय च ।  
@@ -7287,6 +7956,11 @@ Salutations to thee that art armed with the thunder, to thee that art tawny, and
 <details><summary>Ganguli</summary>
 
 Salutations to thee that art clad in black, to thee that art of dark and curly hair, to thee that hast a dark deer-skin for thy upper garment, to thee that presidest over the eighth lunation of the dark fortnight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुक्लवर्णने, शुक्लने, शुक्लांबरधरने, शुक्लभस्मवन्नु लेपिसिकॊंडिरुववने, शुद्धकर्मरतने निनगॆ नमस्कार!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -7984,6 +8658,13 @@ Salutations to thee that art Isana, to thee that art the destroyer of Bhaga, to 
 Thou art the Brahma of all the deities, thou art the Nilardhita Red and Blue of the Rudras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु सर्वदेवतॆगळ मत्तु रुद्रर ब्रह्म. नीललोहितनाद नीनु सर्वभूतगळ आत्म. सांख्यदल्लि निन्नन्नु पुरुषनॆंदु करॆयुत्तारॆ. [^bmr_13_014_14_7]
+
+[^bmr_13_014_14_7]: इदक्कॆ मॊदलु ई कॆळगिन स्तोत्रश्लोकगळिवॆ: नमोऽस्तु रक्तवर्णाय रक्तांबरधराय च।   रक्तध्वजपताकाय रक्तस्रगनुलेपिने।।   नमोऽस्तु पीतवर्णाय पीतांबरधराय च।   नमोऽस्तूच्छित्रच्छत्राय किरीटवरधारिने।।   अर्धहारार्धकेयूर अर्धकुंडलकर्णिने।   नमः पवनवेगाय नमो देवाय वै नमः।।   सुरेंद्राय मुनींद्राय महेंद्राय नमोऽस्तु ते।   नमः पद्मार्धमालाय उत्पलैर्मिश्रिताय च।।   अर्धचंदन लिप्ताय अर्धस्रगनुलेपिने।   नम आदित्यवक्त्राय आदित्यनयनाय च।   नम आदित्यवर्णाय आदित्यप्रतिमाय च।।   नमः सोमाय सौम्याय सौम्यवक्त्रधराय च।   सौम्यरूपाय मुख्याय सौम्यदंष्ट्रविभूषणे।।   नमः श्यामाय गौराय अर्धपीतार्धपांडवे।   नारीनरशरीराय स्त्रीपुंसाय नमोऽस्तु ते।।   नमो वृषभवाहाय गजेंद्रगमनाय च।   दुर्गमाय नमस्तुभ्यमगम्यगमनाय च।।   नमोऽस्तु गणगीताय गणवृंदरताय च।   गणानुयातमार्गाय गणनित्यव्रताय च।।   नमः श्वेताभ्रवर्णाय संध्यारागप्रभाय च।   अनुद्दिष्टाभिधानाय स्वरूपय नमोऽस्तु ते।।   नमो रक्ताग्रवासाय रक्तसूत्रधराय च।   रक्तमालाविचित्राय रक्तांबरधराय च।।   मणिभूषितमूर्धाय नमश्चंद्रार्धभूषिणे।   विचित्रमणिमूर्धाय कुसुमाष्टधराय च।।   नमोऽग्निमुखनेत्राय सहस्रशशिलोचने।   अग्निरूपाय कांताय नमोऽस्तु गहनाय च।।   खचराय नमस्तुभ्यं गोचराभिरताय च।   भूचराय भुवनायानंताय शिवाय च।।   नमो दिग्वाससे नित्यमधिवाससुवाससे।   नमोजगन्निवासाय प्रतिपत्तिसुखाय च।।   नित्यमुद्बद्धमुकुटे महाकेयूरधारिणे।   सर्पकंठोपहाराय विचित्राभरणाय च।।   नमस्त्रिनेत्रनेत्राय सहस्रशतलोचने।   स्त्रीपुंसाय नपुंसाय नमः सांख्याय योगिने।।   शंयोरभिस्रवंताय अथर्वाय नमो नमः।   नमः सर्वार्तिनाशाय नमः शोकहराय च।।   नमो मेघनिनादाय बहुमायाधराय च।   बीजक्षेत्राभिपालाय स्रष्टाराय नमो नमः।।   नमः सुरासुरेशाय विश्वेशाय नमो नमः।   नमः पवनवेगाय नमः पवनरूपिणे।।   नमः कांचनमालाय गिरिमालाय वै नमः।   नमः सुरारिमालाय चंडवेगाय वै नमः।।   ब्रह्मशिरोपहर्ताय महिषघ्नाय वै नमः।   नमः स्त्रीरूपधाराय यज्ञ विध्वंसनाय च।।   नमस्त्रिपुरहर्ताय यज्ञविध्वंसनाय च।   नमः कामांगनाशाय कालदंडधराय च।।   नमः स्यंदविशाखाय ब्रह्मदंडाय वै नमः।   नमो भवाय शर्वाय विश्वरूपाय वै नमः।।   ईशानाय भवघ्नाय नमोऽस्त्वंधकघातिने।   नमो विश्वाय मायाय चिंत्याचिंत्याय वै नमः।   त्वं नो गतिश्च श्रेष्ठश्च त्वमेव हृदयं तथा।।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं नो गतिश्च श्रेष्ठश्च त्वमेव हृदयं तथा।  
@@ -8039,6 +8720,11 @@ Thou art the Soul of the creatures, thou art He who is called Purusha in the San
 Thou art Kuvera among all the Yakshas, and thou art Vishnu amongst all the sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषभनु नीनु, पवित्र योगिगळल्लि निष्कलनाद शिवनु नीनु. गृहस्थाश्रमिगळ ईश्वरर महेश्वरनु नीनु. सर्वयक्षरल्लि कुबेरनु नीनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहस्थस्त्वमाश्रमिणामीश्वराणां महेश्वरः ।  
@@ -8064,6 +8750,11 @@ Thou art Kuvera among all the Yakshas, and thou art Vishnu amongst all the sacri
 Thou art Meru amongst mountains, thou art the Moon among all luminaries of the firmament, thou art Vasishtha amongst Rishis, thou art Surya among the planets.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रतुगळल्लि निन्नन्नु विष्णुवॆन्नुत्तारॆ. पर्वतगळल्लि महामेरुवू मत्तु नक्षत्रगळल्लि चंद्रमनू नीने. ऋषिगळल्लि नीनु वसिष्ठनॆंदू ग्रहगळल्लि सूर्यनॆंदू करॆयल्पडुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्वतानां भवान् मेरुर्नक्षत्राणां च चन्द्रमाः।  
@@ -8087,6 +8778,11 @@ Thou art Meru amongst mountains, thou art the Moon among all luminaries of the f
 <details><summary>Ganguli</summary>
 
 Thou art the lion among all wild animals, and among all domestic animals, thou art the bull that is worshipped by all people.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परमेश्वर! अरण्यद पशुगळल्लि सिंहवु नीनु. भगवन्! ग्राम्यपशुगळल्लि नीनु लोकपूजितनाद वृषभनागिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -8120,6 +8816,11 @@ Thou art the lion among all wild animals, and among all domestic animals, thou a
 Among the Adityas thou art Vishnu (Upendra), among the Vasu thou art Pavaka, among birds thou art the son of Vinata (Garuda), and among snakes thou art Ananta (Sesha).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदित्यरल्लि नीनु विष्णुवू, वसुगळल्लि पावकनू, पक्षिगळल्लि वैनतेयनू, सर्पगळल्लि अनंतनू आगिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदित्यानां भवान् विष्णुर्वसूनां चैव पावकः।  
@@ -8143,6 +8844,11 @@ Among the Adityas thou art Vishnu (Upendra), among the Vasu thou art Pavaka, amo
 <details><summary>Ganguli</summary>
 
 Among the Vedas thou art the Samans, among the Yajushes thou art the Sata-Rudriyam, among Yogins thou art Sanatkumara, and among Sankhyas thou art Kapila.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदगळल्लि सामवेदवू, यजस्सुगळल्लि शतरुद्रीयवू, योगिगळल्लि सनत्कुमारनू, सांख्यरल्लि कपिलनू आगिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -8170,6 +8876,11 @@ Among the Vedas thou art the Samans, among the Yajushes thou art the Sata-Rudriy
 Among the Maruts thou art Sakra, among the Pitris thou art Devarat, among all the regions (for the residence of created beings) thou art the region of Brahman, and amongst all the ends that creatures attain to, thou art Moksha or Emancipation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देव! मरुत्तरल्लि शक्रनू मत्तु पितृगळल्लि धर्मराजनू आगिरुवॆ. लोकगळल्लि ब्रह्मलोकवॆंदू, गतिगळल्लि मोक्षवॆंदू करॆयल्पट्टिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्रोऽसि मरुतां देव पितॄणां हव्यवाडसि।  
@@ -8189,6 +8900,11 @@ Among the Maruts thou art Sakra, among the Pitris thou art Devarat, among all th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सागरगळल्लि क्षीरसागरनू, शैलगळल्लि हिमवान् गिरियू, वर्णगळल्लि ब्राह्मणनू, विप्ररल्लि दीक्षित द्विजनू, मत्तु लोकगळ आदि, संहर्त मत्तु कालनू नीने अगिरुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -8214,6 +8930,11 @@ Among the Maruts thou art Sakra, among the Pitris thou art Devarat, among all th
 <details><summary>Ganguli</summary>
 
 Thou art the Ocean of milk among all oceans, among all rocky eminences thou art Himavat, among all the orders thou art the Brahmana, and among all learned Brahmanas thou art he that has undergone and is observant of the Diksha. Thou art the Sun among all things in the world, thou art the destroyer called Kala. Thou art whatever else possessed of superior energy of eminence that exists in the universe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवान्! लोकगळल्लि बेरॆ यावुदादरू अधिक सत्त्व तेजगळिंद कूडिरुवुदिद्दरॆ अवॆल्लवू नीने ऎंदु ननगन्निसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -8242,6 +8963,11 @@ Thou art the Ocean of milk among all oceans, among all rocky eminences thou art 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन्! देव! निनगॆ नमस्कार! भक्तवत्सल! निनगॆ नमस्कार! योगेश्वर! निनगॆ नमस्कार! विश्वसंभव! निनगॆ नमस्कार!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -8272,6 +8998,11 @@ Thou art the Ocean of milk among all oceans, among all rocky eminences thou art 
 <details><summary>Ganguli</summary>
 
 Thou art possessed of supreme puissance. Even this is what represents my certain conclusion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दीननू कृपणनू आद ई भक्तन मेलॆ कृपॆदोरु! अन्य ऐश्वर्यगळिंद युक्तनागिरुव सनातन! नीने नन्न गतियागु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -8305,6 +9036,11 @@ Thou art possessed of supreme puissance. Even this is what represents my certain
 Salutations to thee, O puissant and illustrious one, O thou that art kind to all thy worshippers. Salutations to thee, O lord of Yogins. I bow to thee, O original cause of the universe. Be thou gratified with me that am thy worshipper, that am very miserable and helpless, O Eternal Lord, do thou become the refuge of this adorer of thine that is very weak and miserable. O Supreme Lord, it behoveth thee to pardon all those transgressions of which I have been guilty, taking compassion upon me on the ground of my being thy devoted worshipper. I was stupefied by thee, O Lord of all the deities, in consequence of the disguise in which thou showest thyself to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परमेश्वर! देवेश! अज्ञानदिंद माडिद अपराधगळन्नु नन्न भक्त ऎंदु अवॆल्लवन्नू क्षमिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्चापराधं कृतवानज्ञात्वा परमेश्वर ॥ ३२९ ॥  
@@ -8334,6 +9070,11 @@ Salutations to thee, O puissant and illustrious one, O thou that art kind to all
 <details><summary>Ganguli</summary>
 
 O Maheswara, I did not give thee the Arghya or water to wash thy feet.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवेश! सुरेश्वर! निन्न रूप-विपर्यासगळिंद मोहितनागि नानु निनगॆ अर्घ्य-पाद्यगळन्नु नीडलिल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -8367,6 +9108,11 @@ O Maheswara, I did not give thee the Arghya or water to wash thy feet.
 Having hymned the praises of Isana in this way, I offered him, with great devotion, water to wash his feet and the ingredients of the Arghya, and then, with joined hands, I resigned myself to him, being prepared to do whatever he would bid.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आ ईशाननन्नु स्तुतिसि नानु भक्तिपूर्वकवागि अवनिगॆ पाद्य-अर्घ्यगळन्नित्तु, कैमुगिदु, ऎल्लवन्नू अवनिगॆ निवेदिसिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स्तुत्वाहमीशानं पाद्यमर्घ्यं च भक्तितः ॥ ३३१ ॥  
@@ -8394,6 +9140,13 @@ Having hymned the praises of Isana in this way, I offered him, with great devoti
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! आग शीतल नीरिनिंद कूडिद, दिव्यगंधगळिंद समन्वितवाद शुभ पुष्पवृष्टियु नन्न नॆत्तिय मेलॆ सुरियितु.
+
+आग देवकिंकररु दिव्य दुंदुभिगळन्नु मॊळगिसिदरु. सुखवन्नीयुव पुण्य शुचिगंध मारुतवू बीसतॊडगितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -8431,6 +9184,11 @@ Having hymned the praises of Isana in this way, I offered him, with great devoti
 Then, O sire, an auspicious shower of flowers fell upon my head, possessed of celestial fragrance and bedewed with cold water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग प्रीतनाद सपत्नीकनाद महादेव वृषध्वजनु ननगॆ हर्षवन्नीयुत्ता अल्लिद्द त्रिदशरिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रीतो महादेवः सपत्नीको वृषध्वजः।  
@@ -8454,6 +9212,11 @@ Then, O sire, an auspicious shower of flowers fell upon my head, possessed of ce
 <details><summary>Ganguli</summary>
 
 The celestial musicians began to play on their kettle-drums.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“सर्व त्रिदशरे! नन्नमेलिन दिव्य अप्रतिम भक्तियिंद एकभावदिंद निंतिरुव महात्म उपमन्युवन्नु नोडिरि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -8481,6 +9244,11 @@ The celestial musicians began to play on their kettle-drums.
 A delicious breeze, fragrant and agreeable, began to blow and fill me with pleasure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! शूलपाणियु हीगॆ हेळलु सर्व सुररू वृषध्वजनन्नु कैमुगिदु नमस्करिसि हेळिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तास्तदा कृष्ण सुरास्ते शूलपाणिना।  
@@ -8504,6 +9272,11 @@ A delicious breeze, fragrant and agreeable, began to blow and fill me with pleas
 <details><summary>Ganguli</summary>
 
 Then Mahadeva accompanied by his spouse, and having the bull for his sign, having been gratified with me, addressed the celestials assembled there in these words, filling me with great joy,--Behold, ye deities, the devotion of the high-souled Upamanyu. Verily, steady and great is that devotion, and entirely immutable, for it exists unalterably.--Thus addressed by the great God armed with the Sula, the deities, O Krishna, having bowed down unto him and joined their hands in reverence, said these words,--O illustrious one, O God of the gods, O master of the universe, O Lord of all, let this best of regenerate persons obtain from thee the fruition of all his desires.--Thus addressed by all the deities, with the Grandsire Brahma among them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! देवदेवेश! लोकनाथ! जगत्पते! निन्निंद ई द्विजोत्तमनु तन्न सर्वकामनॆगळ फलवन्नू पडॆदुकॊळ्ळलि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -8538,6 +9311,11 @@ Sarva, otherwise called Isa and Sankara, said these words as if smiling unto me.
 "The illustrious Sankara said, 'O dear Upamanyu, I am gratified with thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुर-ब्रह्मादिगळु हीगॆ हेळलु शर्व ईश भगवान् शंकरनु नसुनगुत्ता ननगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्ततः शर्वः सुरैर्ब्रह्मादिभिस्तथा ।  
@@ -8562,6 +9340,11 @@ Sarva, otherwise called Isa and Sankara, said these words as if smiling unto me.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“वत्स! उपमन्यु! मुनिपुंगव! विप्रर्षे! प्रीतनागिद्देनॆ. नन्नन्नु नोडु! नन्निंद परीक्षिसल्पट्ट नीनु नन्न दृढभक्तनागिरुवॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -8592,6 +9375,11 @@ _भगवान् शिवजी बोले—_ वत्स उपमन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न ई अनन्य अत्यर्थ भक्तियिंद नानु प्रीतनागिद्देनॆ. आदुदरिंद नीनु बयसिद सर्वकामनॆगळन्नू इंदु नानु नीडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनया चैव भक्त्या ते अत्यर्थं प्रीतिमानहम्।  
@@ -8614,6 +9402,11 @@ _भगवान् शिवजी बोले—_ वत्स उपमन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! महादेवनु हीगॆ हेळलु हर्षदिंद नन्न कण्णुगळल्लि नीरु तुंबितु. रोमांचनवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्य चैवाथ महादेवेन धीमता।  
@@ -8635,6 +9428,11 @@ _भगवान् शिवजी बोले—_ वत्स उपमन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग नॆलद मेलॆ मंडियूरि पुनः पुनः नमस्करिसुत्ता हर्षगद्गद ध्वनियल्लि आ देवनिगॆ हेळिदॆनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -8661,6 +9459,11 @@ _भगवान् शिवजी बोले—_ वत्स उपमन�
 <details><summary>Ganguli</summary>
 
 Behold me, O foremost of Munis, O learned Rishi, thou art firmly devoted to me and well hast thou been tested by me. I have been very highly pleased with thee in consequence of this thy devotion to Siva. I shall, therefore, give thee today the fruition of whatever desires thou mayst have in thy heart. Thus addressed by Mahadeva of great wisdom, tears of joy came into my eyes and my hair stood on its end (through emotion). Kneeling down unto him and bowing unto him repeatedly, I then, with a voice that was choked with delight, said unto him,--O illustrious god, it seems to me that I was hitherto dead and that it is only today that I have taken my birth, and that my birth bath today borne fruit, since I am staying now in the presence of Him who is the Master of both the deities and the Asuras! Who else is more praiseworthy than I, since I am beholding with these eyes of mine, Him of immeasurable prowess whom the very deities are unable to behold without first paying hearty worship?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“देव! साक्षात् महादेवने प्रसन्ननागि नन्न मुंदॆ निंतिरुवनॆंदरॆ इंदे नन्न जन्मवायितु! इंदु नन्न तपस्सु फलिसितु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -8691,6 +9494,11 @@ Behold me, O foremost of Munis, O learned Rishi, thou art firmly devoted to me a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देव! आराध्यदेव अमितविक्रमनाद निन्नन्नु नानु नोडुत्तिद्देनॆंदरॆ ननगिंतलू अधिक धन्यनु बेरॆ यारिद्दारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं न पश्यन्ति चैवाद्धा देवा ह्यमितविक्रमम्।  
@@ -8712,6 +9520,11 @@ Behold me, O foremost of Munis, O learned Rishi, thou art firmly devoted to me a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परात्परनू, अक्षरनू, षड्विंशकनॆंदु ख्यातनू, सनातननू आद ई परम तत्त्ववन्ने विद्वांसरु ध्यानिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -8745,6 +9558,11 @@ Behold me, O foremost of Munis, O learned Rishi, thou art firmly devoted to me a
 That which they that are possessed of learning and wisdom say is the highest of all topics, which is Eternal, which is distinguished from all else, which is unborn, which is Knowledge, which is indestructible, is identical with thee, O puissant and illustrious one, thee that art the beginning of all the topics, thee that art indestructible and changeless, thee that art conversant with the ordinances which govern all the topics, thee that art the foremost of Purushas, thee that art the highest of the high.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवने भगवान् देव! सर्वतत्त्व. आदि मत्तु अव्यय. सर्वतत्त्वविधानगळन्नू तिळिदवनु! प्रधान पुरुष मत्तु ईश्वर!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एष भगवान् देवः सर्वसत्त्वादिरव्ययः।  
@@ -8772,6 +9590,11 @@ That which they that are possessed of learning and wisdom say is the highest of 
 Thou art he that hadst created from thy right side the Grandsire Brahma, the Creator of all things. Thou art he that hadst created from thy left side Vishnu for protecting the Creation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न शरीरद बलभागदिंद लोकसंभव ब्रह्मनन्नू ऎडभागदिंद लोकरक्षणॆगागि विष्णुवन्नू सृजिसिद ईश्वर! प्रभुवे! युगांतदल्लि निन्न अंगदिंदले नीनु रुद्रनन्नु सृष्टिसुत्तीयॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽसृजद् दक्षिणादङ्गाद् ब्रह्माणं लोकसम्भवम्।  
@@ -8797,6 +9620,11 @@ Thou art he that hadst created from thy right side the Grandsire Brahma, the Cre
 <details><summary>Ganguli</summary>
 
 Thou art that puissant Lord who didst create Rudra when the end of the Yuga came and when the Creation was once more to be dissolved.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ रुद्रने संवर्तक ऎन्नुव महातेजस्वि अग्नियागि स्थावरजंगम समेतवाद ई जगत्तन्नु संपूर्णवागि संहरिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -8853,6 +9681,11 @@ That Rudra, who sprang from thee destroyed the Creation with all its mobile and 
 Thou art that Mahadeva, who is the original Creator of the universe with all its mobile and immobile entities. Thou art he, who, at the end of the Kalpa, stands, withdrawing all things into thyself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे देव महादेवनु चराचर जगत्तन्नु सृष्टिसि कल्पांतदल्लि ऎल्लवन्नू नॆनपन्नागिसिकॊंडु निंतिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष देवो महादेवो जगत् सृष्ट्वा चराचरम्।  
@@ -8878,6 +9711,11 @@ Thou art that Mahadeva, who is the original Creator of the universe with all its
 <details><summary>Ganguli</summary>
 
 Thou art he that pervadest all things, that art the Soul of all things, thou art the Creator of the Creator of all entities. Incapable of being seen by even any of the deities, thou art he that exists, pervading all entities. If, O lord, thou hast been gratified with me and if thou wouldst grant me boons, let this be the boon, O Lord of all the deities, that my devotion to thee may remain unchanged. O best of the deities, let me, through thy grace, have knowledge of the Present, the Past, and the Future. I shall also, with all my kinsmen and friends, always eat food mixed with milk.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लदरल्लि हरियुव, सर्वभूतगळल्लि आत्मस्वरूपनागिरुव, सर्वभूतगळ हुट्टु-वृद्धिगळिगॆ कारणनाद नीनु सर्वगतनागि नित्यवू सर्वदेवतॆगळल्लि अदृश्यनागिरुवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -8909,6 +9747,11 @@ And let thy illustrious self be for ever present at our retreat.--Thus addressed
 "The illustrious Deity said, 'Be thou free from every misery and pain, and be thou above decrepitude and death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभु! शंकर! नीनु नन्न मेलॆ तुष्टनागिद्दरॆ मत्तु ननगॆ वरवन्नु कॊडुवुदादरॆ ननगॆ निन्न मेलॆ नित्यवू शाश्वत भक्तियु इरलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि देयो वरो मह्यं यदि तुष्टोऽसि मे प्रभो।  
@@ -8936,6 +9779,11 @@ And let thy illustrious self be for ever present at our retreat.--Thus addressed
 Be thou possessed of fame, be thou endued with great energy, and let spiritual knowledge be thine. Thou shalt, through my grace, be always sought for by the Rishis. Be thy behaviour good and righteous, be every desirable attribute thine, be thou possessed of universal knowledge, and be thou of agreeable appearance. Let undecaying youth be thine, and let thy energy be like that of fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! सुरोत्तम! निन्न प्रसाददिंद आगिहोगिरुव, मुंदॆ आगलिरुव मत्तु वर्तमानगळन्नु नन्न बुद्धियिंद तिळियबयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतीतानागतं चैव वर्तमानं च यद् विभो।  
@@ -8957,6 +9805,11 @@ Be thou possessed of fame, be thou endued with great energy, and let spiritual k
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बांधवरॊंदिगॆ नानु अक्षयवाद क्षीरान्नवन्नु भुंजिसुवंतागलि! नन्न आश्रमदल्लि सदा निन्न परम सान्निध्यवु दॊरॆयुवंतागलि!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -8983,6 +9836,11 @@ Be thou possessed of fame, be thou endued with great energy, and let spiritual k
 <details><summary>Ganguli</summary>
 
 Wherever, again, thou mayst desire the presence of the ocean of milk that is so agreeable to thee, there shall that ocean appear before thee (ready for being utilised by thee and thy friends for purposes of thy food).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆ हेळिद ननगॆ भगवान् लोकपूजित प्रभु चराचरगुरु महातेजस्वी महेश्वरनु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -9045,6 +9903,11 @@ _भगवान् शिवने कहा—_ ब्रह्मन्! त�
 Do thou, with thy friends, always obtain food prepared with milk, with the celestial nectar besides being mixed with it. After the expiration of a Kalpa thou shalt then obtain my companionship. Thy family and race and kinsmen shall be exhaustless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अजरामरनागि नीनु दुःखवन्नु कळॆदुकॊंडु शीलवंतनू, गुणसंपन्ननू, सर्वज्ञनू, सुंदरनू आगुवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषीणामभिगम्यश्च मत्प्रसादाद् भविष्यसि ।  
@@ -9072,6 +9935,11 @@ Do thou, with thy friends, always obtain food prepared with milk, with the celes
 <details><summary>Ganguli</summary>
 
 O foremost of regenerate ones, thy devotion to me shalt be eternal. And. O best of Brahmanas, I shall always accord my presence to thy asylum. Live, O son, whithersoever thou likest, and let no anxiety be thine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न यौवनवु अक्षयवागलि. निन्न तेजस्सु अग्निय तेजस्सिनंतागलि. मुने! नीनु बयसिदल्लॆल्ला क्षीरसागरवे निनगॆ दॊरकलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -9108,6 +9976,11 @@ O foremost of regenerate ones, thy devotion to me shalt be eternal. And. O best 
 <details><summary>Ganguli</summary>
 
 Thought of by thee, I shall, O learned Brahmana, grant thee a sight of myself again.--Having said these words, and granted me these boons, the illustrious Isana, endued with the effulgence of millions of Suns, disappeared there and then. It was even thus, O Krishna, that I beheld, with the aid of austere penances, that God of gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षीरसागरद सान्निध्यदल्लि निन्न बयकॆयंतॆ अमृतसमान क्षीरान्नवन्नु निन्न बंधुगळॊडनॆ भुंजिसु! कल्पवु मुगियलु नीनु नन्न बळि बरुत्तीयॆ. द्विजोत्तम! निन्न आश्रमदल्लि नित्यवू नन्न सान्निध्यवन्नु माडिकॊडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -9163,6 +10036,11 @@ Thought of by thee, I shall, O learned Brahmana, grant thee a sight of myself ag
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वत्स! ऎद्देळु! बयसिदंतॆ इरु. उद्वेगपडबेकागिल्ल. विप्र! सदा नीनु स्मरिसिदागलॆल्ला निनगॆ दर्शनवन्नीयुत्तेनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिष्ठ वत्स यथाकामं नोत्कण्ठां च करिष्यसि।  
@@ -9184,6 +10062,11 @@ Thought of by thee, I shall, O learned Brahmana, grant thee a sight of myself ag
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि कोटिसूर्यगळ समनाद प्रभॆयिद्द आ ईशान भगवंतनु ननगॆ वरवन्नित्तु अल्लिये अंतर्धाननादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -9218,6 +10101,11 @@ Thought of by thee, I shall, O learned Brahmana, grant thee a sight of myself ag
 I also obtained all that was said by the great Deity endued with supreme intelligence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! हीगॆ नानु समाधियिंद आ देवदेवनन्नु नोडिदॆनु. आ धीमंतनु निनगॆ नानु हेळिदंतॆ ऎल्लवन्नू ननगॆ दयपालिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं दृष्टो मया कृष्ण देवदेवः समाधिना।  
@@ -9245,6 +10133,11 @@ I also obtained all that was said by the great Deity endued with supreme intelli
 Behold, O Krishna, before thy eyes, these Siddhas residing here and these Rishis and Vidyadharas and Yakshas and Gandharvas and Apsaras. Behold these trees and creepers and plants yielding all sorts of flowers and fruits. Behold them bearing the flowers of every season, with beautiful leaves, and shedding a sweet fragrance all around.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! व्यवस्थितरागिरुव सिद्धरन्नू, ऋषिगळन्नू, विद्याधररन्नू, यक्षरन्नू, गंधर्व-अप्सरॆयरन्नू प्रत्यक्षवागि नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्यक्षं चैव ते कृष्ण पश्य सिद्धान् व्यवस्थितान्।  
@@ -9266,6 +10159,11 @@ Behold, O Krishna, before thy eyes, these Siddhas residing here and these Rishis
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! सदा पुष्प-फलगळिंद कूडिरुव, सुंदर शाखॆगळल्लॆल्ला ऎळॆय ऎलॆगळु मत्तु कुसुमगळिंद मनोरम वृक्षगळन्नु नोडु. इल्लि सर्ववू दिव्यभावगळिंद कूडिवॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -9540,6 +10438,11 @@ Thou, O foremost of the Yadus, wilt obtain from Maheswara and his spouse, four a
 The great Hara has favoured these Rishis numbering by thousands and others as numerous.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उपमन्युवु हेळिदनु: “माधव! इल्लिरुव सहस्र मुनिगळन्नू भगवान् हरनु चॆन्नागि परिशीलिसि अनुग्रहिसिरुवनु. निन्न मेलॆ हेगॆ अवनु प्रसन्ननागुवुदिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतान् सहस्रशश्चान्यान् समनुध्यातवान् हरः।  
@@ -9574,6 +10477,11 @@ The great Hara has favoured these Rishis numbering by thousands and others as nu
 Why will not the puissant Deity show favour to thee, O Mahadeva? The meeting of the gods is always commendable with one like thee, with one that is devoted to the Brahmanas, with one that is full of compassion and that is full of faith. I shall give thee certain Mantras. Recite them continuously. By this thou art certain to behold Sankara.'
 
 "The blessed Vishnu continued, 'I then said unto him, O regenerate one, through thy grace, O great ascetic.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मण्यनू, कोमलस्वभावदवनू, श्रद्दधाननू आगिरुव निन्नॊडनॆय समागमवु देवतॆगळिगू श्लाघनीयवे सरि! निनगॆ ई मंत्रवन्नु नीडुत्तेनॆ. इदन्नु जपिसि नीनु शंकरनन्नु काणुत्तीयॆ!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -9615,6 +10523,11 @@ Why will not the puissant Deity show favour to thee, O Mahadeva? The meeting of 
 I shall behold the lord of the deities, that grinder of multitudes of Diti's sons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णनु हेळिदनु: “आग नानु आ ब्राह्मणनिगॆ हेळिदॆनु: “महामुने! निन्न अनुग्रहदिंदले नानु आ दितिजसंघगळन्नु मर्दिसिद त्रिदशेश्वरनन्नु नोडबल्लॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अब्रुवं तमहं ब्रह्मंस्त्वत्प्रसादान्महामुने ॥ ३७७ ॥  
@@ -9651,6 +10564,11 @@ _श्रीकृष्ण कहते हैं—_ तब मैंने �
 Eight days, O Bharata, passed there like an hour, all of us being thus occupied with talk on Mahadeva. On the eighth day, I underwent the Diksha (initiation) according to due rites, at the hands of that Brahmana and received the staff from his hands. I underwent the prescribed shave. I took up a quantity of Kusa blades in my hand. I wore rags for my vestments. I rubbed my person with ghee. I encircled a cord of Munja grass round my loins. For one month I lived on fruits. The second month I subsisted upon water. The third, the fourth and the fifth months I passed, living upon air alone. I stood all the while, supporting myself upon one foot and with my arms also raised upwards, and foregoing sleep all the while. I then beheld, O Bharata, in the firmament an effulgence that seemed to be as dazzling as that of a thousand Suns combined together. Towards the centre of that effulgence, O son of Pandu, I saw a cloud looking like a mass of blue hills, adorned with rows of cranes, embellished with many a grand rainbow, with flashes of lightning and the thunder-fire looking like eyes set on it. Within that cloud was the puissant Mahadeva. himself of dazzling splendour, accompanied by his spouse Uma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎंटने दिनदंदु नानु विप्रनिंद यथाविधियागि मुंडन माडिकॊंडु, दंडवन्नु हिडिदु, शरीरक्कॆ तुप्पवन्नु लेपिसिकॊंडु, नारुमडियन्नुट्टु, मौंजियन्नु धारणॆमाडि दीक्षितनादॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं कथयतस्तस्य महादेवाश्रितां कथाम् ॥ ३७८ ॥  
@@ -9682,6 +10600,11 @@ Eight days, O Bharata, passed there like an hour, all of us being thus occupied 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलनॆय तिंगळु फलाहारियागिद्दॆ. ऎरडनॆय तिंगळु केवल नीरन्नु कुडियुत्तिद्दॆ. मूरु, नाल्कु मत्तु ऐदनॆय तिंगळुगळल्लि केवल गाळियन्ने सेविसुत्तिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दण्डी मुण्डी कुशी चीरी घृताक्तो मेखली कृतः।  
@@ -9709,6 +10632,11 @@ Eight days, O Bharata, passed there like an hour, all of us being thus occupied 
 Verily, the great Deity seemed to shine with his penances, energy, beauty, effulgence, and his dear spouse by his side.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ऒंदे कालिनमेलॆ निंतु बाहुगळन्नु मेलक्कॆत्ति आलसिकॆयिल्लदे तपस्सन्नाचरिसुत्तिरलु दिवियल्लि सहस्र सूर्यर तेजस्सन्नु कंडॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तृतीयं च चतुर्थं च पञ्चमं चानिलाशनः।  
@@ -9734,6 +10662,11 @@ Verily, the great Deity seemed to shine with his penances, energy, beauty, efful
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडुनंदन! अदर मध्यदल्लिद्द तेजस्सिन समस्त अंगगळू कामन बिल्लिनिंद सुत्तुवरॆयल्पट्टिद्दवु. विद्युत्तिन मालॆयु अदर गवाक्षियागित्तु. अदु नीलशैलदंतॆ प्रकाशिसुत्तित्तु. बॆळ्ळक्किगळिंद तुंबिद घन आकाशदंतॆ काणुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -9772,6 +10705,11 @@ Verily, the great Deity seemed to shine with his penances, energy, beauty, efful
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि देविय सहित भगवान् महाद्युतियु निंतिद्दनु. भार्यॆयॊंदिगॆ अवनु तपस्सिन तेजस्सु कांतिगळिंद बॆळगुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र स्थितश्च भगवान् देव्या सह महाद्युतिः।  
@@ -9804,6 +10742,11 @@ Verily, the great Deity seemed to shine with his penances, energy, beauty, efful
 The puissant Maheswara, with his spouse by his side, shone in the midst of that cloud.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि देविय सहित भगवान् महेश्वरनु मेघवन्नेरिद सूर्यनु चंद्रनॊंदिगॆ हेगो हागॆ राराजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रराज भगवांस्तत्र देव्या सह महेश्वरः।  
@@ -9831,6 +10774,11 @@ The puissant Maheswara, with his spouse by his side, shone in the midst of that 
 The appearance seemed to be like that of the Sun in the midst of racking clouds with the Moon by his side. The hair on my body, O son of Kunti, stood on its end, and my eyes expanded with wonder upon beholding Hara, the refuge of all the deities and the dispeller of all their griefs. Mahadeva was adorned with a diadem on his head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! रोमसंहृष्टनागि विस्मयदिंद कण्णुगळन्नु अगलिसि नानु देवसंघगळ गति, आर्तिहर हरनन्नु कंडॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संहृष्टरोमा कौन्तेय विस्मयोत्फुल्ललोचनः ।  
@@ -9856,6 +10804,11 @@ The appearance seemed to be like that of the Sun in the midst of racking clouds 
 <details><summary>Ganguli</summary>
 
 He was armed with his Sula. He was clad in a tiger-skin, had matted locks on his head, and bore the staff (of the Sanyasin) in one of his hands. He was armed, besides with his Pinaka and the thunderbolt. His teeth was sharp-pointed. He was decked with an excellent bracelet for the upper arm. His sacred thread was constituted by a snake. He wore an excellent garland of diversified colours on his bosom, that hung down to his toes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+किरीटवन्नु धरिसिद्द, गदॆ-शूलगळन्नु हिडिदिद्द, व्याघ्रचर्मवन्नु धरिसिद्द, जटाजूटधर, कैयल्लि दंडवन्नु हिडिदिद्द, सर्पवन्ने यज्ञोपवीतवन्नागि धरिसिद्द, कालुगळ वरॆगू इळिबिद्दिद्द अनेकवर्णगळ दिव्य मालॆयन्नु धरिसिद्द, मळॆगालद अंत्यदल्लि संध्यॆयिंद परिवृतनाद चंद्रनंतॆये काणुत्तिद्द आ पिनाकि, वज्रि, तीक्ष्णदंष्ट्र, शुभांगदनन्नु नानु नोडिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -9922,6 +10875,11 @@ He was armed with his Sula. He was clad in a tiger-skin, had matted locks on his
 Verily, I beheld him like the exceedingly bright moon of an autumnal evening. Surrounded by diverse clans of spirits and ghosts, he looked like the autumnal Sun difficult of being gazed at for its dazzling brightness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल कडॆ प्रमथ गणगळिंद परिवृतनागिद्द, शरद्कालद दिवाकरनंतॆ नोडलु दुःसाध्यनागिद्द आ परिविष्टनन्नु नोडिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रमथानां गणैश्चैव समन्तात् परिवारितम्।  
@@ -9949,6 +10907,11 @@ Verily, I beheld him like the exceedingly bright moon of an autumnal evening. Su
 Eleven hundred Rudras stood around that Deity of restrained soul and white deeds, then seated upon his bull. All of them were employed in hymning his praises.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ एकादश रुद्ररन्नू, वृषभवाहननन्नू मत्तु शुभकर्मिणियन्नू नियतात्मरु कर्मगळिंद स्तुतिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकादशशतान्येवं रुद्राणां वृषवाहनम् ।  
@@ -9974,6 +10937,11 @@ Eleven hundred Rudras stood around that Deity of restrained soul and white deeds
 <details><summary>Ganguli</summary>
 
 The Adityas, the Vasus, the Sadhyas, the Viswedevas, and the twin Aswins praised that Lord of the universe by uttering the hymns occurring in the scriptures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदित्यरु, वसुगळु, साध्यरु, विश्वेदेवरु, अश्विनरु, मत्तु विश्ववे आ देव विश्वदेवनन्नु स्तुतिगळिंद नमस्करिसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -10012,6 +10980,11 @@ The Adityas, the Vasus, the Sadhyas, the Viswedevas, and the twin Aswins praised
 <details><summary>Ganguli</summary>
 
 The puissant Indra and his brother Upendra, the two sons of Aditi, and the Grandsire Brahma, all uttered, in the presence of Bhava, the Rathantara Saman.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदितिनंदनराद शतक्रतुवू, भगवान् विष्णुवू मत्तु ब्रह्मनू भवन बळि रथंतर सामवन्नु हाडुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -10095,6 +11068,11 @@ The puissant Indra and his brother Upendra, the two sons of Aditi, and the Grand
 Innumerable masters of Yoga, all the regenerate Rishis with their children, all the celestial Rishis, the goddess Earth, the Sky (between Earth and Heaven), the Constellations, the Planets, the Months, the Fortnights, the Seasons, Night, the Years, the Kshanas, the Muhurtas, the Nimeshas, the Yugas one after another, all the celestial Sciences and branches of knowledge, and all beings conversant with Truth, were seen bowing down unto that Supreme Preceptor, that great Father, that giver (or origin) of Yoga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अनेक योगीश्वररू, सुतरॊंदिगॆ ब्रह्मर्षिगळू, देवर्षिगळु, पृथ्वी, अंतरिक्ष, नक्षत्रगळु, ग्रहगळु, मास, पक्ष, ऋतु, रात्रि, संवत्सर, क्षण, मुहूर्त, निमिषगळू, हागॆये युगपर्ययगळू, दिव्य विद्यॆगळू आ योगपितृ गुरुवन्नु ऎल्ल दिक्कुगळल्लियू नमस्करिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथिवी चान्तरिक्षं च नक्षत्राणि ग्रहास्तथा।  
@@ -10137,6 +11115,13 @@ Sanatkumara, the Vedas, the Histories, Marichi, Angiras, Atri, Pulastya, Pulaha,
 All the guardians of the worlds, all the Rivers, all the snakes, the mountains, the celestial Mothers, all the spouses and daughters of the celestials, thousands upon thousands and millions of ascetics, were seen to bow down to that puissant Lord who is the soul of tranquillity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! सनत्कुमाररु, वेदगळु, इतिहासगळु, मरीचि, अंगीरस, अत्रि, पुलस्त्य, पुलह, क्रतु, मनुगळु, सप्तसोमरु, अथर्व, बृहस्पति, भृगु, दक्ष, कश्यप, वसिष्ठ, काश्य, चंधगळु, दीक्षॆ, यज्ञगळु, दक्षिणॆगळु, पावक, हविस्सु, यज्ञोप द्रव्यगळु अल्लि मूर्तिमत्तरागिद्दरु.
+
+प्रजापतिगळॆल्लरू, नदिगळु, पन्नगगळु, आनॆगळु, देवमातररॆल्लरू, कन्यॆयरॊंदिगॆ देवपत्नियरु, सहस्रारु साविर अर्बुद मुनिगळु, पर्वतगळु, सागरगळु, दिक्कुगळु आ प्रभु शांतनन्नु नमस्करिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सनत्कुमारो देवाश्च इतिहासास्तथैव च।  
@@ -10170,6 +11155,11 @@ All the guardians of the worlds, all the Rivers, all the snakes, the mountains, 
 The Mountains, the Oceans, and the Points of the compass also did the same, the Gandharvas and the Apsaras highly skilled in music, in celestial strains, sang and hymned the praises of Bhava who is full of wonder.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गीतवादित्र कोविदराद गंधर्वरु, अप्सरॆयरु, विद्याधररु, दानवरु, गुह्यकरु, राक्षसरु दिव्यतानदिंद हाडुत्ता आ अद्भुत भवनन्नु स्तुतिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धर्वाप्सरसश्चैव गीतवादित्रकोविदाः ।  
@@ -10194,6 +11184,11 @@ The Mountains, the Oceans, and the Points of the compass also did the same, the 
 <details><summary>Ganguli</summary>
 
 The Vidyadharas, the Danavas, the Guhyakas, the Rakshasas, and all created beings, mobile and immobile, adorned, in thought, word and deed, that puissant Lord. Before me, that Lord of all the gods viz., Sarva, appeared seated in all his glory.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! स्थावर-चर सर्व भूतगळू वाक्-मनस्सु मत्तु कर्मगळिंद विभुवन्नु नमस्करिसुत्तवॆ. त्रिदशेश्वर शर्वनु नन्न ऎदुरिगे निंतिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -10226,6 +11221,11 @@ Seeing that Isana had showed himself to me by being seated in glory before my ey
 "The blessed Vishnu said, 'I saluted Mahadeva, saying,--Salutations to thee, O thou that art the eternal origin of all things.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! नन्न ऎदुरिगिद्द ईशाननन्नु नोडि प्रजापतियिंद मॊदल्गॊंड शक्रनवरॆगॆ ऎल्लरू नन्नन्ने नोडतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरस्ताद् धिष्ठितः शर्वो ममासीत् त्रिदशेश्वरः।  
@@ -10249,6 +11249,11 @@ Seeing that Isana had showed himself to me by being seated in glory before my ey
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महादेवनन्नु वीक्षिसलु नन्नल्लि शक्तिये इल्लवागित्तु. आग देवनु “कृष्ण! नन्नन्नु नोडु मत्तु मातनाडु!” ऎंदु ननगॆ हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -10277,6 +11282,11 @@ Seeing that Isana had showed himself to me by being seated in glory before my ey
 <details><summary>Ganguli</summary>
 
 The Rishis say that thou art the Lord of the Vedas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवनिगॆ नानु शिरसा वंदिसलु देवी उमॆयु प्रीतळादळु. ब्रह्मादि सुररिंद स्तुतिसल्पडुत्तिद्द स्थाणुवन्नु नानू स्तुतिसिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -10310,6 +11320,11 @@ The Rishis say that thou art the Lord of the Vedas.
 <details><summary>Ganguli</summary>
 
 The righteous say that thou art Penance, thou art Sattwa, thou art Rajas, thou art Tamas, and thou art Truth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“शाश्वत! सर्वयोने! निनगॆ नमस्कार! ऋषिगळु निन्नन्नु ब्रह्माधिपनॆंदु करॆयुत्तारॆ. संतरु नीने तपस्सु, सत्त्व, रज, तमस्सु मत्तु सत्य ऎंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -10353,6 +11368,11 @@ _श्रीकृष्ण कहते हैं—_ सबके कार�
 Thou art Brahman, thou art Rudra, thou art Varuna, thou art Agni, thou art Manu, thou art Bhava, thou art Dhatri, thou art Tashtri, thou art Vidhatri, thou art the puissant Master of all things, and thou art everywhere. All beings, mobile and immobile, have sprung from thee. This triple world with all its mobile and immobile entities, has been created by thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीने ब्रह्म, रुद्र, वरुण, अग्नि, मनु, भव, धाता, त्वष्टा, विधाता. मत्तु नीने सर्वतोमुख प्रभु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं वै ब्रह्मा च रुद्रश्च वरुणोऽग्निर्मनुर्भवः।  
@@ -10379,6 +11399,11 @@ Thou art Brahman, thou art Rudra, thou art Varuna, thou art Agni, thou art Manu,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्थावर-चर भूतगळु निन्निंदले हुट्टुत्तवॆ. नीने सर्वभूतगळ आदि. अवुगळ संहारकनू नीने.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -10410,6 +11435,11 @@ Thou art Brahman, thou art Rudra, thou art Varuna, thou art Agni, thou art Manu,
 <details><summary>Ganguli</summary>
 
 The Rishis say that thou art superior to the senses, the mind, the vital breaths, the seven sacrificial fires, all others that have their refuge in the all-pervading Soul, and all the deities that are adored and worthy of adoration.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इरुव इंद्रियगळु, अर्थगळु, मनस्सु ऎल्लवू, हागॆये सप्तवायुगळु, सप्ताग्निगळु, दिवियल्लिरुव देवता पुरुषरिगू मीरिदवनु नीनु ऎंदु ऋषिगळु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -10452,6 +11482,11 @@ The Rishis say that thou art superior to the senses, the mind, the vital breaths
 Thou, O illustrious one, art the Vedas, the Sacrifices, Soma, Dakshina, Pavaka, Havi, and all other requisites of sacrifice. The merit obtained by sacrifices, gifts made to others, the study of the Vedas, vows, regulations in respect of restraint, Modesty, Fame, Prosperity, Splendour, Contentment, and Success, all exist for leading to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदगळु, यज्ञगळु, सोम, दक्षिणॆगळु, पावक, हविस्सु, यज्ञक्कॆ संबंधिसिद यावुदॆल्ल इवॆयो अवॆल्लवू नीने ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदाश्च यज्ञाः सोमश्च दक्षिणा पावको हविः।  
@@ -10482,6 +11517,11 @@ Thou, O illustrious one, art the Vedas, the Sacrifices, Soma, Dakshina, Pavaka, 
 Desire, Wrath, Fear, Cupidity, Pride, Stupefaction, and Malice, Pains and Diseases, are, O illustrious one, thy children.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इष्टि, दान, अध्ययन, व्रत, नियमगळु, लज्जॆ, कीर्ति, श्री, द्युति, तुष्टि मत्तु सिद्धिगळु कूड निन्न अर्पणॆगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इष्टं दत्तमधीतं च व्रतानि नियमाश्च ये।  
@@ -10507,6 +11547,11 @@ Desire, Wrath, Fear, Cupidity, Pride, Stupefaction, and Malice, Pains and Diseas
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+काम, क्रोध, भय, लोभ, मद, स्तंभ, मत्सर, आधि मत्तु व्याधिगळु निन्न शरीरगळे आगिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामः क्रोधो भयं लोभो मदः स्तम्भोऽथ मत्सरः।  
@@ -10530,6 +11575,11 @@ Desire, Wrath, Fear, Cupidity, Pride, Stupefaction, and Malice, Pains and Diseas
 <details><summary>Ganguli</summary>
 
 Thou art all acts that creatures do, thou art the joy and sorrow that flow from those acts, thou art the absence of joy and sorrow, thou art that Ignorance which is the indestructible seed of Desire, thou art the high origin of Mind, thou art Puissance, and thou art Eternity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु कृति. विकार. प्रलय. प्रधान. अव्यय बीज. मनस्सिन परम योनियु नीनु. शाश्वतवे निन्न स्वभाव.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -10560,6 +11610,11 @@ Thou art all acts that creatures do, thou art the joy and sorrow that flow from 
 <details><summary>Ganguli</summary>
 
 Thou art the Unmanifest, thou art Pavana, thou art inconceivable, thou art the thousand-rayed Sun, thou art the effulgent Chit, thou art the first of all the topics, and thou art the refuge of life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल गुणगळ आदियू नीने. जीवनाश्रयनू नीने. नीने महात्मर मति, ब्रह्म, विश्व, शंभु मत्तु स्वयंभु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -10600,6 +11655,11 @@ Thou art the Unmanifest, thou art Pavana, thou art inconceivable, thou art the t
 The use of words like Mahat, Soul, Understanding, Brahman, Universe, Sambhu, and Self-born and other words occurring in succession (in the Vedas), show that thy nature has been judged (by persons conversant with the Vedas) as identical with Mahat and Soul. Verily, regarding thee as all this, the learned Brahmanas win over that ignorance which lies at the root of the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बुद्धि, प्रज्ञॆ, उपलब्धि, संवित्, ख्याति, धृति, स्मृति – ई पर्याय वाचक शब्धगळिंद महान् आत्मनाद नीनु तिळियल्पडुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महानात्मा मतिर्ब्रह्मा विश्वः शम्भुः स्वयम्भुवः।  
@@ -10632,6 +11692,11 @@ The use of words like Mahat, Soul, Understanding, Brahman, Universe, Sambhu, and
 Thou residest in the heart of all creatures, and thou art adored by the Rishis as Kshetrajna. Thy arms and feet extend to every place, and thy eyes, head, and face are everywhere. Thou hearest everywhere in the universe, and thou stayest, pervading all things. Of all acts that are performed in the Nimeshas and other divisions of time that spring in consequence of the puissance of the Sun, thou art the fruit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्नन्नु तिळिदुकॊंडु विद्वान् ब्राह्मणरु प्रमोहगॊळ्ळदे मुंदुवरॆयुत्तारॆ. ऋषिगळिंद स्तुतनाद नीनु सर्वभूतगळ हृदय. क्षेत्रज्ञ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हृदयं सर्वभूतानां क्षेत्रज्ञस्त्वमृषिस्तुतः ।  
@@ -10660,6 +11725,11 @@ Thou residest in the heart of all creatures, and thou art adored by the Rishis a
 <details><summary>Ganguli</summary>
 
 Thou art the original effulgence (of the supreme Chit).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निनगॆ ऎल्ल कडॆगळल्लि कैगळु, कालुगळु, शिरस्सुगळु मत्तु मुखगळिवॆ. लोकदल्लि ऎल्लवन्नू केळुत्ता सर्ववन्नू आवरिसि निंतिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -10700,6 +11770,11 @@ Thou art Purusha, and thou residest in the hearts of all things.
 Thou art the various Yogic attributes of success, viz., Subtility and Grossness and Fruition and Supremacy and Effulgence and Immutability. Understanding and intelligence and all the worlds rest upon thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तिग्मांशुवे! कण्णु मुच्चि-तॆरॆयुव ऎल्ल कर्मगळिगू नीनु फलवन्नु नीडुत्तीयॆ. नीनु सर्वर हृदयदल्लिरुव प्रभॆयन्नु सूसुव पुरुषनु. अणिमा-लघिमागळ प्राप्तियू ईशाननू अव्यय ज्योतियू नीने.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं वै प्रभार्चिः पुरुषः सर्वस्य हृदि संश्रितः।  
@@ -10728,6 +11803,11 @@ Thou art the various Yogic attributes of success, viz., Subtility and Grossness 
 <details><summary>Ganguli</summary>
 
 They that are devoted to meditation, that are always engaged in Yoga, that are devoted to or firm in Truth and that have subjugated their passions, seek thee and rest on thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नल्लि बुद्धि, मति मत्तु लोकगळु प्रपन्नगॊंडु आश्रयिसिवॆ. निन्नल्लिये ध्यानिगळू, नित्ययोगिगळू, सत्यसंध जितेंद्रियरू आश्रितरागिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -10762,6 +11842,11 @@ They that are devoted to meditation, that are always engaged in Yoga, that are d
 They that know thee for one that is Immutable, or one that resides in all hearts, or one that is endued with supreme puissance, or one that is the ancient Purusha, or one that is pure Knowledge, or one that is the effulgent Chit, or one that is the highest refuge of all persons endued with intelligence, are certainly persons of great intelligence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारु निन्नन्नु गुहाशयनागिरुव ध्रुव, प्रभु, पुराण, पुरुष, विश्वरूप, हिरण्मय, मत्तु बुद्धिवंतर परमगतियॆंदु तिळिदुकॊळ्ळुत्तानो आ बुद्धिवंतनु बुद्धियन्नु दाटि निल्लुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्त्वां ध्रुवं वेदयते गुहाशयं  
@@ -10792,6 +11877,15 @@ They that know thee for one that is Immutable, or one that resides in all hearts
 <details><summary>Ganguli</summary>
 
 Verily, such persons stay, transcending intelligence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न सप्तसूक्ष्मगळन्नू[^bmr_13_015_15_1], षडंगगळन्नू[^bmr_13_015_15_2] तिळिद बुधनु प्रधानविधियोगस्थनागि मूर्तितः निन्नन्ने प्रवेशिसुत्तानॆ.”
+
+[^bmr_13_015_15_1]: महत्तत्व, अहंकार मत्तु पंचतन्मात्रगळे महेश्वरन एळु सूक्ष्मगळु.
+
+[^bmr_13_015_15_2]: सर्वज्ञतॆ, तृप्ति, अनादिबोध, स्वतंत्रतॆ, अलुप्तशक्ति, मत्तु अनंतशक्ति इवु महेश्वरन षडंगगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -10832,6 +11926,11 @@ Verily, such persons stay, transcending intelligence.
 By understanding the seven subtile entities (viz., Mahat, Ego, and five subtile primal elements called Tanmatras), by comprehending thy six attributes (of Omniscience, Contentment of Fullness, Knowledge without beginning, Independence, Puissance that is not at fault at any time and that is infinite), and being conversant with Yoga that is freed from every false notion, the man of knowledge succeeds in entering into thy great self.--After I had said these words, O Partha, unto Bhava, that dispeller of grief and pain, the universe, both mobile and immobile, sent up a leonine shout (expressive of their approval of the correctness of my words).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! आर्तिविनाशन भवनिगॆ नानु हीगॆ हेळलु चराचरजगत्सर्ववू सिंहनादगैयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ते मया पार्थ भवे चार्तिविनाशने।  
@@ -10857,6 +11956,11 @@ By understanding the seven subtile entities (viz., Mahat, Ego, and five subtile 
 <details><summary>Ganguli</summary>
 
 The innumerable Brahmanas there present, the deities and the Asuras, the Nagas, the Pisachas, the Pitris, the birds, diverse Rakshasas, diverse classes of ghosts and spirits, and all the great Rishis, then bowed down unto that great Deity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विप्रसंघगळू, सुरासुररू, नागगळू, पिशाचरू, पितृगळू, पक्षिगळू, राक्षसगणगळू, भूतगणगळू, सर्व महर्षिगळू ईश्वरनन्नु नमस्करिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -10886,6 +11990,11 @@ The innumerable Brahmanas there present, the deities and the Asuras, the Nagas, 
 There then fell upon my head showers of celestial flowers possessed of great fragrance, and delicious winds blew on the spot.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुगंधयुक्त दिव्य कुसुमगळ राशिगळु नन्न नॆत्तिय मेलॆ सुरिदवु. सुखावह गाळियु बीसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम मूर्ध्नि च दिव्यानां कुसुमानां सुगन्धिनाम्।  
@@ -10911,6 +12020,11 @@ There then fell upon my head showers of celestial flowers possessed of great fra
 The puissant Sankara then, devoted to the good of the universe, looked at the goddess Uma and the lord of the celestials and myself also, and thus spoke unto me,--We know, O Krishna, that thou, O slayer of foes, art filled with the greatest devotion towards us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवान् जगद्धित शंकरनु देवी उमॆयन्नू, नन्नन्नू, शतक्रतुवन्नू वीक्षिसि स्वयं ननगॆ इंतॆंदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निरीक्ष्य भगवान् देवीं ह्युमां मां च जगद्धितः।  
@@ -10934,6 +12048,11 @@ The puissant Sankara then, devoted to the good of the universe, looked at the go
 <details><summary>Ganguli</summary>
 
 Do what is for thy good. My love and affection for thee is very great. Do thou ask for eight boons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कृष्ण! शत्रुहन्! निनगॆ नम्म मेलिरुव परम भक्तियन्नु तिळिदिद्देवॆ. निनगॆ श्रेयवादुदन्नु माडिसिको! निन्नमेलॆ परम प्रीतियिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -10969,6 +12088,11 @@ Do what is for thy good. My love and affection for thee is very great. Do thou a
 I shall verily give them unto thee, O Krishna, O best of all persons, tell me what they are, O chief of the Yadavas. Name what thou wishest. However difficult of attainment they be, thou shalt have them still.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! सत्तम! ऎंटु वरगळन्नु केळिको! निनगॆ नीडुत्तेनॆ. यादवशार्दूल! सुदुर्लभवाद एनन्नु बयसुत्तीयो अदन्नु हेळु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृणीष्वाष्टौ वरान् कृष्ण दातास्मि तव सत्तम।  
@@ -10978,6 +12102,16 @@ I shall verily give them unto thee, O Krishna, O best of all persons, tell me wh
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘सत्पुरुषोंमें श्रेष्ठ! यदुकुलसिंह श्रीकृष्ण! मैं तुम्हें आठ वर देता हूँ। तुम जिन परम दुर्लभ वरोंको पाना चाहते हो, उन्हें बताओ’॥४२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि मेघवाहनपर्वाख्यान ऎन्नुव हदिनैदने अध्यायवु.
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि मेघवाहनपर्वाख्यान ऎन्नुव हदिनाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

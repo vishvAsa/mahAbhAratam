@@ -14,6 +14,11 @@ title_full = "014 उपश्रुति देवीकी सहायता
 
 उपश्रुति देवीकी सहायतासे इन्द्राणीकी इन्द्रसे भेंट
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+उपश्रुतिय सहायदिंद शचियु सरोवरवॊंदर पद्मद नालद तंतुविनल्लि सूक्ष्मनागि अडगिकॊंडिद्द इंद्रनन्नु नोडि स्तुतिसिदुदु (1-11). नहुषनन्नु गॆल्ललु इंद्रनन्नु प्रचोदिसिदुदु (12-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "014 उपश्रुति देवीकी सहायता
 <details><summary>Ganguli</summary>
 
 "Salya said, 'Then the goddess of Divination stood near that chaste and beautiful lady.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शल्यनु हेळिदनु: “आग देवी उपश्रुतियु साध्वी रूपिणि वयोरूपसंपन्नॆयन्नु नोडि अवळ उपस्थितियल्लि बंदळु. संतोषगॊंड इंद्राणियु अवळन्नु पूजिसि हेळिदळु: “वरानने! नीनु यारॆंदु तिळियलु इच्छिसुत्तेनॆ. हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _शल्य कहते हैं—_ युधिष्ठिर! तदन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उपश्रुतियु हेळिदळु: “देवि! निन्न बळि बंदिरुव नानु उपश्रुति. सत्यनिरतळाद निनगॆ दर्शनवन्नित्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपश्रुतिरहं देवि तवान्तिकमुपागता ।  
@@ -87,6 +102,11 @@ _उपश्रुति बोलीं—_ देवि! मैं उपश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यम-नियमगळिंद युक्तळागि पतिव्रतॆयागिद्दीयॆ. निनगॆ वृत्रनिषूदन देव शक्रनन्नु तोरिसुत्तेनॆ. निनगॆ मंगळवागलि! बेगनॆ नन्नन्नु हिंबालिसि बा. सुरसत्तमनन्नु नोडुवियंतॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -111,6 +131,11 @@ _उपश्रुति बोलीं—_ देवि! मैं उपश�
 <details><summary>Ganguli</summary>
 
 And having beheld that goddess, youthful and lovely, standing before her, Indra's queen, glad at heart, paid respects to them and said, 'I desire to know who thou art, O thou of lovely face.' And Divination said, 'I am Divination, O goddess, come near thee. Since thou art truthful, therefore, O high-minded lady, do I appear in thy sight. Since thou art devoted to thy lord, employed in controlling thyself, and engaged in the practice of religious rites, I shall show thee the god Indra, the slayer of Vritra. Quickly come after me, so may good betide thee! Thou shalt see that best of gods.' Then Divination proceeded and the divine queen of Indra went after her. And she crossed the heavenly groves, and many mountains; and then having crossed the Himavat mountains, she came to its northern side.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शल्यनु हेळिदनु: “आग अवळु हॊरडलु, देवी इंद्राणियु अवळन्नु अनुसरिसिदळु. अवळु देवारण्यवन्नू बहळष्टु पर्वतगळन्नू दाटि हिमवंतवन्नु अतिक्रमिसि उत्तरद कडॆ बंदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -151,6 +176,11 @@ And having beheld that goddess, youthful and lovely, standing before her, Indra'
 And having reached the sea, extending over many yojanas, she came upon a large island covered with various trees and plants. And there she saw a beautiful lake, of heavenly appearance, covered with birds, eight hundred miles in length, and as many in breadth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समुद्रवन्नू तलुपि अल्लि बहुयोजन विस्तारवाद नाना द्रुमलतॆगळिंद तुंबिद्द महाद्वीपवन्नु तलुपिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवारण्यान्यतिक्रम्य पर्वतांश्च बहूंस्ततः ।  
@@ -172,6 +202,11 @@ And having reached the sea, extending over many yojanas, she came upon a large i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि नाना पक्षिगळिंद तुंबिद्द शतयोजन विस्तीर्णद अष्टे अगलवागिद्द दिव्य शुभ सरोवरवन्नु कंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +231,11 @@ And having reached the sea, extending over many yojanas, she came upon a large i
 <details><summary>Ganguli</summary>
 
 And upon it, O descendant of Bharata, were full-blown lotuses of heavenly appearance, of five colours, hummed round by bees, and counting by thousands.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अल्लि ऐदु बण्णगळ, अरळिद, साविरारु दिव्य पद्मगळु, दुंबिगळ गीतॆगळॊंदिगॆ इद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -238,6 +278,11 @@ And upon it, O descendant of Bharata, were full-blown lotuses of heavenly appear
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पद्मद नालवन्नु सीळि अवळॊंदिगॆ प्रवेशिसिदळु मत्तु अल्लि तंतुविनल्लि अडगिद्द शतक्रतुवन्नु नोडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पद्मस्य भित्त्वा नालं च विवेश सहिता तया।  
@@ -261,6 +306,11 @@ And upon it, O descendant of Bharata, were full-blown lotuses of heavenly appear
 <details><summary>Ganguli</summary>
 
 And in the middle of that lake, there was a large and beautiful assemblage of lotuses having in its midst a large white lotus standing on a lofty stalk.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अति सूक्ष्म रूपावस्थॆयल्लिद्द प्रभुवन्नु नोडि देवि मत्तु उपश्रुतियरु सूक्ष्मरूपगळन्नु धरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -288,6 +338,11 @@ And in the middle of that lake, there was a large and beautiful assemblage of lo
 And penetrating into the lotus-stalk, along with Sachi, she saw Indra there who had entered into its fibres. And seeing her lord lying there in a minute form, Sachi also assumed a minute form, so did the goddess of divination too. And Indra's queen began to glorify him by reciting his celebrated deeds of yore. And thus glorified, the divine Purandara spoke to Sachi, 'For what purpose hast thou come?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग इंद्राणियु अवन विशृत पूर्वकर्मगळिंद अवनन्नु स्तुतिसिदळु. ई रीति स्तुतिसल्पडलु देव पुरंदरनु शचिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रं तुष्टाव चेन्द्राणी विश्रुतैः पूर्वकर्मभिः।  
@@ -311,6 +366,11 @@ And penetrating into the lotus-stalk, along with Sachi, she saw Indra there who 
 <details><summary>Ganguli</summary>
 
 How also have I been found out?' Then the goddess spoke of the acts of Nahusha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“इल्लिगॆ एकॆ बंदिरुवॆ? नन्नन्नु हेगॆ हुडुकिदॆ?” आग अवळु नहुषनु माडिदुदर कुरितु हेळिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -338,6 +398,11 @@ How also have I been found out?' Then the goddess spoke of the acts of Nahusha.
 <details><summary>Ganguli</summary>
 
 And she said, 'O performer of a hundred sacrifices, having obtained the sovereignty of the three worlds, powerful and haughty and of a vicious soul, he hath commanded me to visit him, and the cruel wretch hath even assigned me a definite time. If thou wilt not protect me, O lord, he will bring me under his power. For this reason, O Indra, have I come to thee in alarm.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“शतक्रतो! मूरु लोकगळ इंद्रत्ववन्नु पडॆदु वीर्यमदान्वितनू दर्पभरितनू आगि आ दुष्टात्मनु नन्नन्नु कूडु ऎंदु क्रूरवागि आडिदनु मत्तु ननगॆ समयवन्नू निर्दिष्टपडिसिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -372,6 +437,11 @@ And she said, 'O performer of a hundred sacrifices, having obtained the sovereig
 O thou of powerful arms, slay the terrible Nahusha of vicious soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! नन्नन्नु रक्षिसदे इद्दरॆ अवनु नन्नन्नु वशपडिसिकॊळ्ळुत्तानॆ. शक्र! ई कारणदिंदले नानु निन्न बळि बंदिद्देनॆ. महाबाहो! रौद्रनाद पापनिश्चय नहुषनन्नु गॆल्लु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतेन चाहं सम्प्राप्ता द्रुतं शक्र तवान्तिकम्।  
@@ -397,6 +467,11 @@ O thou of powerful arms, slay the terrible Nahusha of vicious soul.
 Discover thyself, O slayer of Daityas and Danavas. O lord, assume thy own strength and rule the celestial kingdom.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दैत्यदानवसूदन! निन्नन्नु तोरिसिको! विभो! तेजस्सन्नु तळॆदु देवराज्यवन्नाळु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकाशयात्मनाऽऽत्मानं दैत्यदानवसूदन ।  
@@ -406,6 +481,11 @@ Discover thyself, O slayer of Daityas and Danavas. O lord, assume thy own streng
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘दैत्यदानवसूदन प्रभो! अब आप अपने आपको प्रकाशमें लाइये, तेज प्राप्त कीजिये और देवताओंके राज्यका शासन अपने हाथमें लीजिये’॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि उद्योग पर्वदल्लि इंद्राणींद्रस्तवदल्लि हदिनाल्कनॆय अध्यायवु।
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

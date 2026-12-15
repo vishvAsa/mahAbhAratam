@@ -14,6 +14,11 @@ title_full = "297 पराशरगीता—नाना प्रकार�
 
 पराशरगीता—नाना प्रकारके धर्म और कर्तव्योंका उपदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धर्म मत्तु कर्तव्यगळ उपदेश (1-41).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "297 पराशरगीता—नाना प्रकार�
 <details><summary>Ganguli</summary>
 
 "Janaka said, 'Whence, O great Rishi, does this difference of colour arise among men belonging to the different orders? I desire to know this. Tell me this, O foremost of speakers!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पराशरनु हेळिदनु: “राजन्! संसारदल्लि निर्गुणनादवनिगॆ तंदॆ, सख, गुरुगळु मत्तु स्त्रीयरु – इवर्यारू अवनवरागुवुदिल्ल. आदरॆ अवरु ईश्वरन अनन्य भक्त, प्रियवादि, हितैषि मत्तु इंद्रियविजयियवनागुत्तारॆ अर्थात् अंथवनन्नु बिट्टुहोगुवुदिल्ल[^bmr_12_286_286_1].
+
+[^bmr_12_286_286_1]: निर्गुणरादवरिगॆ तंदॆयागली स्नेहितरागली, गुरुगळागली, भार्यॆयरागली हितरू आगुवुदिल्ल, अधीनरू आगुवुदिल्ल. आदरॆ यारु तंदॆ-तायिगळल्लि अनन्यभक्तियुळ्ळवरागिरुवरो, प्रियवाद मातुगळन्नाडुवरो, अंथवरिगॆ तंदॆ-तायिगळु हितरू आगुत्तारॆ. स्नेहितरु मत्तु भार्यॆयरु अधीनरू आगुत्तारॆ (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +84,11 @@ title_full = "297 पराशरगीता—नाना प्रकार�
 The Srutis say that the offspring one begets are one's own self. Originally sprung from Brahmana, all the inhabitants of the earth should have been Brahmanas. Sprung from Brahmanas, why have men betaken themselves to practices distinguished from those of Brahmanas.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यरिगॆ तंदॆयु परम देवतॆयु. तायिगिंतलू तंदॆये श्रेष्ठनॆंदू हेळुत्तारॆ. ज्ञानवे परम लाभवॆंदु हेळुत्तारॆ. इंद्रियगळन्नू इंद्रियार्थगळन्नू जयिसिदवरु परमपदवन्नु पडॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिता परं दैवतं मानवानां  
@@ -101,6 +118,11 @@ The Srutis say that the offspring one begets are one's own self. Originally spru
 "Parasara said, 'It is as thou sayst, O king! The offspring procreated are none else than the procreator himself. In consequence, however, of falling away from penance, this distribution into classes of different colours has taken place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रणांगणदल्लि गायगॊंडु शराग्नियल्लि दग्धनागुव नृपात्मजनु अमररिगू दुर्लभवाद लोकगळिगॆ होगुत्तानॆ मत्तु अल्लि आनंदपूर्वकवागि स्वर्गसुखवन्नु भोगिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रणाजिरे यत्र शराग्निसंस्तरे  
@@ -124,6 +146,11 @@ The Srutis say that the offspring one begets are one's own self. Originally spru
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! बळलिरुववनन्नु, भीतनागिरुववनन्नु, शस्त्रवन्नु कळॆदुकॊंडिरुववनन्नु, रोदिसुत्तिरुवनन्नु, युद्धदिंद पराङ्मुखनादवनन्नु, युद्धपरिकरगळन्नु कळॆदुकॊंडिरुववनन्नु, युद्धमाडुवुदन्ने बिट्टिरुववनन्नु, रोगियन्नु, बेडुत्तिरुववनन्नु, बालक-वृद्धरन्नु हिंसिसबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -152,6 +179,11 @@ The Srutis say that the offspring one begets are one's own self. Originally spru
 When the soil becomes good and the seed also is good, the offspring produced become meritorious. If, however, the soil and seed become otherwise or inferior, the offspring that will be born will be inferior. They that are conversant with the scriptures know that when the Lord of all creatures set himself to create the worlds, some creatures sprang from his mouth, some from his arms, some from his thighs, and some from his feet. They that thus sprang from his mouth, O child, came to be called Brahmanas. They that sprang from his arms were named Kshatriyas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धसामाग्रिगळिंद कूडिद, युद्धमाडलु उत्सुकनागिरुव मत्तु तन्न समनागिरुव क्षत्रियकुमारनन्नु राजनु संग्रामदल्लि अवश्यवागि गॆल्ललु प्रयत्निसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पारिबर्हैः सुसंयुक्तमुद्यतं तुल्यतां गतम्।  
@@ -177,6 +209,11 @@ When the soil becomes good and the seed also is good, the offspring produced bec
 They, O king, that sprang from his thighs were the wealthy class called the Vaisyas. And, lastly, they that were born of his feet were the serving class, viz., the Sudras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न समनागिरुव अथवा तनगिंतलू विशिष्टनागिरुववनिंद सायुवुदु शेयस्करवॆंदु निश्चयविदॆ. हीनरु मत्तु कापुरुषरिंद नृपर वधॆयागुवुदु निंदनीयवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुल्यादिह वधः श्रेयान् विशिष्टाच्चेति निश्चयः।  
@@ -200,6 +237,11 @@ They, O king, that sprang from his thighs were the wealthy class called the Vais
 <details><summary>Ganguli</summary>
 
 Only these four orders of men, O monarch, were thus created. They that belong to classes over and other than these are said to have sprung from an intermixture of these.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! पापि, पापचारी मत्तु हीन पुरुषरिंदागुव वधॆयन्नु पापरूपवॆंदे हेळिद्दारॆ. अंथह सावु नरकक्कॆ कॊंडॊय्युत्तदॆ ऎंदु निश्चयविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -235,6 +277,11 @@ The Kshatriyas called Atirathas, Amvashthas, Ugras, Vaidehas, Swapakas, Pukkasas
 "Janaka said, 'When all have sprung from Brahmana alone, how came human beings to have diversity in respect of race? O best of ascetics, an infinite diversity of races is seen in this world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! मृत्युविन वशदल्लिरुव प्राणियन्नु यारू उळिसलाररु मत्तु यार आयस्सु इन्नू उळिदिदॆयो अवरन्नु यारू कॊल्ललाररु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कश्चित् त्राति वै राजन् दिष्टान्तवशमागतम्।  
@@ -254,6 +301,11 @@ The Kshatriyas called Atirathas, Amvashthas, Ugras, Vaidehas, Swapakas, Pukkasas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न प्रियजनरु तनगागि यावुदादरू हिंसात्मक कर्मगळन्नु माडुत्तिद्दरॆ अवनु अवरन्नु तडॆयबेकु. इन्नॊब्बर आयस्सिनिंद तन्न आयस्सन्नु हॆच्चिसिकॊळ्ळलु अर्थात् इन्नॊब्बर प्राणवन्नु तॆगॆदु तन्न प्राणवन्नु उळिसिकॊळ्ळुव प्रयत्नवन्नु माडबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -275,6 +327,11 @@ The Kshatriyas called Atirathas, Amvashthas, Ugras, Vaidehas, Swapakas, Pukkasas
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! मरणवन्नु इच्छिसुव सर्व गृहस्थरिगू नदीतीरगळल्लि पुण्यकर्मगळन्नु माडुत्तिरुवाग निधनहॊंदुवुदु शोभनीयवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहस्थानां तु सर्वेषां विनाशमभिकाङ्‌क्षताम्।  
@@ -295,6 +352,11 @@ The Kshatriyas called Atirathas, Amvashthas, Ugras, Vaidehas, Swapakas, Pukkasas
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आयस्सु कळॆदाग देहधारी जीववु पंचत्ववन्नु पडॆदुकॊळ्ळुत्तदॆ. इदु यावुदे कारणविल्लदॆयू आगबहुदु अथवा यावुदादरू कारणदिंदलादरू आगबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आयुषि क्षयमापन्ने पञ्चत्वमुपगच्छति ।  
@@ -314,6 +376,11 @@ The Kshatriyas called Atirathas, Amvashthas, Ugras, Vaidehas, Swapakas, Pukkasas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हठदिंद देहवन्नु त्यजिसुववरु हिंदिनंतहुदे यातनामय देहवन्नु पडॆदुकॊळ्ळुत्तारॆ. अंथवरु ऒंदु मनॆयिंद इन्नॊंदु मनॆगॆ होगुववरंतॆ ऒंदु शरीरदिंद इन्नॊंदु शरीरवन्नु प्रवेशिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,6 +408,11 @@ The Kshatriyas called Atirathas, Amvashthas, Ugras, Vaidehas, Swapakas, Pukkasas
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ ऎरडने कारणव्यावुदू इल्ल. आयुस्सिन शेषद वासनॆगळिंद कूडिद आ देहवु पंचभूतमयवे आगिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वितीयं कारणं तत्र नान्यत् किंचन विद्यते।  
@@ -366,6 +438,11 @@ The Kshatriyas called Atirathas, Amvashthas, Ugras, Vaidehas, Swapakas, Pukkasas
 How could men devoted to penances attain, to the status of Brahmanas, though of indiscriminate origin?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई शरीरवु नर-नाडि-मूळॆगळ जोडणॆयागिदॆ. जुगुप्सित मल-मूत्रगळिंद तुंबिदॆ. पंचमहाभूतगळु, इंद्रियगळु मत्तु त्रिगुणगळ समागमवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिरास्नाय्वस्थिसंघातं बीभत्सामेध्यसंकुलम् ।  
@@ -385,6 +462,11 @@ How could men devoted to penances attain, to the status of Brahmanas, though of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आध्यात्म चिंतक विद्वांसरु चर्मवे ई शरीरद कॊनॆयॆंदु हेळुत्तारॆ. अदु गुणहीनवादुदु मत्तु मरणहॊंदुवंथहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -409,6 +491,11 @@ How could men devoted to penances attain, to the status of Brahmanas, though of 
 <details><summary>Ganguli</summary>
 
 Indeed, those born of pure wombs and those of impure, all became Brahmanas.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जीवात्मनु ई शरीरवन्नु परित्यजिसिदाग अदु निश्चेष्टवू चेतानाशून्यवू आगुत्तदॆ. हीगॆ अदरल्लिरुव पंच भूतगळू तम्म तम्म प्रकृतियॊंदिगॆ सेरिकॊंडु ई भूमियल्लि करगिहोगुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -443,6 +530,13 @@ Indeed, those born of pure wombs and those of impure, all became Brahmanas.'
 "Parasara said, 'O king, the status of high-souled persons that succeeded in cleansing their souls by penances could not be regarded as affected by their low births. Great Rishis, O monarch, by begetting children in indiscriminate wombs, conferred upon them the status of Rishis by means of their power of asceticism.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैदेह! शरीरवु ऎल्लॆल्लियो सायुत्तदॆ मत्तु पुनः प्रारब्धकर्मद योगदिंद बेरॆ ऎल्लियो हुट्टिकॊळ्ळुत्तदॆ. ई स्वभावसिद्ध पुनर्जन्मवु कर्मगळ फलस्वरूपवॆंदु कंडुकॊंडिद्दारॆ[^bmr_12_286_286_2].
+
+[^bmr_12_286_286_2]: कर्मफलयोगदिंद युक्तवाद ई शरीरवु ऎल्लॆल्लियो हुट्टुत्तदॆ. ऎल्लॆल्लियो सायुत्तदॆ. (हुट्टुवुदे ऒंदु कडॆ; सायुवुदे ऒंदु कडॆ.) कर्मगळ फलस्वरूपवाद ई स्वभावसिद्धवाद इंतह पुनर्जन्मवन्नु नावु प्राणिगळल्लि काणबहुदागिदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भावितं कर्मयोगेन जायते तत्र तत्र ह।  
@@ -463,6 +557,11 @@ Indeed, those born of pure wombs and those of impure, all became Brahmanas.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृपते! विशाल मोडवु हेगॆ आकाशदल्लि ऎल्लकडॆ सुत्ताडुत्तिरुत्तदॆयो हागॆ जीवात्मनु ऒंदु शरीरवन्नु त्यजिसिद नंतर स्वल्प समय सुत्तुत्तिरुत्तदॆ. ऒडनॆये अदु पुनर्जन्मवन्नु पडॆयुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -489,6 +588,15 @@ Indeed, those born of pure wombs and those of impure, all became Brahmanas.'
 My grandfather Vasishtha, Rishyasringa, Kasyapa, Veda, Tandya, Kripa, Kakshivat, Kamatha, and others, and Yavakrita, O king, and Drona, that foremost of speakers, and Ayu, and Matanga, and Datta, and Drupada, and Matsya, all these, O ruler of the Videhas, obtained their respective positions through penance as the means. Originally only four Gotras (races) arose, O monarch, viz., Angiras, Kasyapa, Vasishtha, and Bhrigu. In consequence of acts and behaviour, O ruler of men, many other Gotras came into existence in time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नृप! यावुदादरू आधारवन्नु पडॆदुकॊंडु पुनः अदु जन्मताळुत्तदॆ. मनक्किंतलू आत्मवु श्रेष्ठवादुदु मत्तु इंद्रियगळिगिंतलू मनस्सु श्रेष्ठवादुदु[^bmr_12_286_286_4]. [^bmr_12_286_286_3]
+
+[^bmr_12_286_286_4]: जीववु आत्मद अधिष्ठानवन्नु हॊंदिद नंतर पुनः हुट्टुवुदिल्ल. इंद्रियगळिगू अतीतवादुदु मनस्सु. मनस्सिगू अतीतवादुदु आत्म. अदे अधिष्ठान (भारत दर्शन).
+
+[^bmr_12_286_286_3]: न (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पुनर्जायते राजन् प्राप्येहायतनं नृप।  
@@ -512,6 +620,13 @@ My grandfather Vasishtha, Rishyasringa, Kasyapa, Veda, Tandya, Kripa, Kakshivat,
 <details><summary>Ganguli</summary>
 
 The names of those Gotras have been due to the penances of those that have founded them. Good people use them.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! स्थावर जंगमगळॆंब ऎरडु विधद भूतगळल्लि जंगम भूतगळे श्रेष्टवादवु. जंगमगळल्लियू मनुष्यरु श्रेष्ठरु ऎंब मतविदॆ. मनुष्यरल्लियू द्विजरु श्रेष्ठरु ऎंदु हेळिद्दारॆ. [^bmr_12_286_286_5]
+
+[^bmr_12_286_286_5]: विविधानां (गीता प्रॆस्/भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -544,6 +659,11 @@ The names of those Gotras have been due to the penances of those that have found
 <details><summary>Ganguli</summary>
 
 "Janaka said, 'Tell me, O holy one, the especial duties of the several orders. Tell me also what their common duties are.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! द्विजरल्लियू कूड प्रज्ञावंतनु श्रेष्ठनॆंब मतविदॆ. प्राज्ञरल्लि आत्मज्ञानियु श्रेष्ठनॆंदू अवरल्लियू अहंकाररहितनु श्रेष्ठनॆंब मतविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -581,6 +701,11 @@ Thou art conversant with everything.'
 "Parasara said, 'Acceptance of gifts, officiation at the sacrifices of others, and the teaching of pupils, O king, are the especial duties of the Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हुट्टिनिंदले मरणवु मनुष्यरन्नु अनुसरिसुत्तिरुत्तदॆ ऎन्नुवुदु निश्चयवु. गुणगळ प्रेरणॆयिंद हुट्टिदवु नाशहॊंदुव कर्मगळन्नु माडुत्तिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातमन्वेति मरणं नृणामिति विनिश्चयः।  
@@ -604,6 +729,11 @@ Thou art conversant with everything.'
 <details><summary>Ganguli</summary>
 
 The protection of the other orders is proper for the Kshatriya. Agriculture, cattle-rearing, and trade are the occupations of the Vaisyas. While service of the (three) regenerate classes is the occupation, O king, of the Sudras. I have now told thee what the especial duties are of the four orders, O monarch. Listen now to me, O child, as I tell thee what the common duties are of all the four orders. Compassion, abstention from injury, heedfulness, giving to others what is due to them, Sraddhas in honour of deceased ancestors, hospitality to guests, truthfulness, subjugation of wrath, contentedness with one's own wedded wives, purity (both internal and external), freedom from malice, knowledge of Self, and Renunciation,--these duties, O king, are common to all the orders. Brahmanas, Kshatriyas, and Vaisyas,--these are the three regenerate orders.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! सूर्यनु उत्तरायणदल्लिद्दाग उत्तम नक्षत्र मत्तु पवित्र मुहूर्तदल्लि मृत्युवन्नु हॊंदिदवनु पुण्यात्मनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -632,6 +762,13 @@ The protection of the other orders is proper for the Kshatriya. Agriculture, cat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यारिगू कष्टवन्नु कॊडदे, प्रायश्चित्तगळिंद तन्न पापगळन्नु कळॆदुकॊंडु तन्न शक्त्यानुसार शुभकर्मगळन्नु माडि अवनु स्वेच्छॆयिंद मृत्युवन्नु अंगीकरिसुत्तानॆ[^bmr_12_286_286_6].
+
+[^bmr_12_286_286_6]: यारिगू कष्टवन्नु कॊडदे, प्रायश्चित्तगळ मूलक पापगळन्नु कळॆदुकॊंडु, शक्तिगॆ अनुसारवागि शुभकर्मगळन्नु माडुववनु कालानुगुणवागि बरुव मृत्युविगॆ भयपडुवुदिल्ल (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयोजयित्वा क्लेशेन जनं प्लाव्य च दुष्कृतम्।  
@@ -655,6 +792,11 @@ The protection of the other orders is proper for the Kshatriya. Agriculture, cat
 <details><summary>Ganguli</summary>
 
 All of them have an equal right to the performance of these duties, O foremost of men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विषवन्नु कुडिदु प्राणबिडुवुदु, नेणुहाकिकॊंडु प्राणबिडुवुदु, बॆंकियल्लि बिद्दु सायुवुदु, दरोडॆकोररिंद सायुवुदु, कोरेहल्लुगळिरुव प्राणिगळिंद सायुवुदु – इवु अधमश्रेणिय मृत्युवॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -688,6 +830,11 @@ All of them have an equal right to the performance of these duties, O foremost o
 These three orders, betaking themselves to duties other than those laid down for them, come to grief, O monarch (and fall down from their own status), even as they go up and acquire great merit by taking for their model some righteous individual of their respective classes who is duly observant of his own duties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुण्यकर्मिगळु ई रीतियल्लि प्राणगळन्नु बिडुवुदिल्ल मत्तु इंथा इतर अधम विधानगळिंदलू मृत्युवन्नु बयसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैभिः पुण्यकर्माणो युज्यन्ते चाभिसंधिजैः।  
@@ -707,6 +854,11 @@ These three orders, betaking themselves to duties other than those laid down for
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! पुण्यात्मर प्राणवु ब्रह्मरंध्रवन्नु भेदिसिकॊंडु होगुत्तदॆ. मध्यम श्रेणिय पुण्यात्मर प्राणवु मध्यदिंद (कण्णु, मुख, मूगु, किविगळ मूलक) होगुत्तदॆ. दुष्कृतकर्मिगळ प्राणवु अधोभागदिंद (शिश्न अथवा गुदगळ मूलक) होगुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -735,6 +887,11 @@ These three orders, betaking themselves to duties other than those laid down for
 The Sudra never falls down (by doing forbidden acts); nor is he worthy of any of the rites of regeneration.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! मनुष्यनिगॆ अज्ञानवॆंब ऒंदे ऒंदु शत्रुविदॆ. अदक्कॆ समनाद ऎरडने शत्रुविल्ल. अज्ञानदिंद आवृतनागि मत्तु अदरिंद प्रेरितनागि मनुष्यनु सुदारुण घोर कर्मगळन्नु माडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकः शत्रुर्न द्वितीयोऽस्ति शत्रु-  
@@ -758,6 +915,13 @@ The Sudra never falls down (by doing forbidden acts); nor is he worthy of any of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजपुत्र! अर्थवन्नु अरितुकॊंड, शृतिधर्मयुक्तनाद मत्तु वृद्धर सेवॆयन्नु माडिदवनिगे प्रयत्नपट्टु प्रज्ञॆयॆंब शरदिंद अज्ञानवॆंब आ शत्रुवन्नु पराजितगॊळिसलु साध्यविदॆ. [^bmr_12_286_286_7]
+
+[^bmr_12_286_286_7]: प्रबाधनार्थं (गीता प्रॆस्/भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -798,6 +962,13 @@ The course of duties flowing from the Vedas is not his. He is not interdicted, h
 "Janaka said, 'O great ascetic, is man stained by his acts or is he stained by the order or class in which he is born?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मचारियागिद्दुकॊंडु तपस्सिन मूलक वेदाध्ययन माडि, [^bmr_12_286_286_8]यथाशक्ति पंच महायज्ञगळन्नु माडुत्ता, धर्मवन्नु बयसुव पुरुषनु तन्न वंशद श्रेयस्सन्नु स्थापिसि वनक्कॆ तॆरळबेकु.
+
+[^bmr_12_286_286_8]: गृहस्थाश्रमदल्लि .
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधीत्य वेदं तपसा ब्रह्मचारी  
@@ -820,6 +991,11 @@ The course of duties flowing from the Vedas is not his. He is not interdicted, h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उपभोगगळ साधनगळिंद वंचितनादरू मनुष्यनु तन्नन्नु ताने हीननॆंदु तिळिदुकॊळ्ळबारदु. चंडालत्वदल्लि हुट्टिदरू कूड मनुष्य जन्मवु सर्वथा दुर्लभवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपभोगैरपि त्यक्तं नात्मानं सादयेन्नरः।  
@@ -839,6 +1015,11 @@ The course of duties flowing from the Vedas is not his. He is not interdicted, h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जगतीपते! ई मनुष्ययोनिये अद्वितीयवादुदु; इदन्नु पडॆदुकॊंडु शुभकर्मगळ मूलक आत्मोद्धारवन्नु माडिकॊळ्ळबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -865,6 +1046,11 @@ The course of duties flowing from the Vedas is not his. He is not interdicted, h
 A doubt has arisen in my mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! “मनुष्ययोनियिंद कॆळगॆ बीळदंतागलि!” ऎंदु योचिसि, श्रुतिप्रमाणगळन्नु नोडि मनुष्यरु धर्मकर्मगळन्ने माडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं न विप्रणश्येम योनितोऽस्या इति प्रभो।  
@@ -884,6 +1070,11 @@ A doubt has arisen in my mind.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अत्यंत दुर्लभवाद ई मनुष्य शरीरवन्नु पडॆदुकॊंडू इतररन्नु द्वेषिसुववनु मत्तु धर्मवन्नु अनादरिसुव कामात्मनु मनुष्यजन्मदिंद दॊरॆयबहुदाद महालाभदिंद वंचितनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -910,6 +1101,11 @@ A doubt has arisen in my mind.
 It behoveth thee to expound this to me.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! समस्त भूतगळन्नू दीपगळंतॆ स्नेहपूर्वकवागि बॆळगिसलु योग्यवादवुगळॆंदु तिळिदु अवुगळन्नु प्रीतिपूर्वक दृष्टियिंद काणुववनु मत्तु इंद्रिय विषयगळ मेलॆ दृष्टियन्नु बीरदिरुववनु परलोकदल्लि सम्मानितनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु प्रीतिपुरोगेन चक्षुषा तात पश्यति।  
@@ -929,6 +1125,13 @@ It behoveth thee to expound this to me.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सांत्वनवन्नीयुव, दानगळन्नीयुव, मत्तु प्रियमातुगळन्नाडुववनु सुखदुःखगळल्लि समानवागिद्दुकॊंडु परलोकगळल्लि मॆरॆयुत्तानॆ. [^bmr_12_286_286_9]
+
+[^bmr_12_286_286_9]: सांत्वेनान्नप्रदानेन (गीता प्रॆस्/भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -951,6 +1154,11 @@ It behoveth thee to expound this to me.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सरस्वती नदी, नैमिषारण्य क्षेत्र, पुष्करक्षेत्र, मत्तु भूमियल्लिरुव इन्नू इतर पुण्यप्रदेशगळिगॆ होगि अल्लि दानवन्नित्तु, भोगगळन्नु त्यजिसि, शांतभावदिंदिद्दु तपस्सु-तीर्थजलगळिंद तनु-मनगळन्नु पवित्रगॊळिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -989,6 +1197,11 @@ It behoveth thee to expound this to me.'
 viz., those acts free from injury which always rescue man. Those who, keeping aside their domestic fires, have dissociated themselves from all worldly attachments, become freed from all anxieties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनॆगळल्लि प्राणहोगुवंतिरुववरन्नु शीघ्रवागि मनॆयिंद हॊरगॆ इडुवुदु प्रशस्तवु. मृत्युविन नंतर यानदल्लि अवरन्नु श्मशानक्कॆ करॆदुकॊंडु होगि परिशुद्ध हृदयदिंद मत्तु शास्त्रविधिगळिंद अवर दहनसंस्कारमाडुवुदु उत्तम कर्तव्यवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहेषु येषामसवः पतन्ति  
@@ -1024,6 +1237,11 @@ viz., those acts free from injury which always rescue man. Those who, keeping as
 Gradually ascending step by step, in the path of Yoga, they at last behold the stage of highest felicity (viz., Emancipation).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु यथाशक्ति माडुव इष्टि, पुष्टि, यजन, याजन, दान मत्तु पुण्य कर्मगळ प्रयोगगळन्नु, पितृकार्यगळन्नु मत्तु प्रशस्तवाद एनॆल्ल कर्मगळन्नु माडुत्तानो अवुगळन्नु तनगागिये माडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इष्टिः पुष्टिर्यजनं याजनं च  
@@ -1049,6 +1267,11 @@ Gradually ascending step by step, in the path of Yoga, they at last behold the s
 <details><summary>Ganguli</summary>
 
 Endued with faith and humility, always practising self-restraint, possessed of keen intelligence, and abstaining from all acts, they attain to eternal felicity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! धर्मशास्त्रगळु, वेदगळु मत्तु आरु वेदांगगळु पुण्यकर्मि नरर श्रेयस्सिगागिये विहितवागिवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1083,6 +1306,11 @@ All classes of men, O king, by properly accomplishing acts that are righteous, b
 [^g12_12_297_11_n1]: Yathakarman means 'from one stage to another.' Karmapatham is yogam. The stages here referred to are vichara, vitarka, Ananda, and Asmita. What is stated in this verse is that one ho casts off all attachments, and who devotes himself to Yoga, succeeds in attaining to the felicity of Emancipation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “नराधिप! हिंदॆ महात्म मुनि पराशरनु विदेहराजन श्रेयस्सिगागि ई ऎल्लवन्नू उपदेशिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् वै सर्वमाख्यातं मुनिना सुमहात्मना।  
@@ -1092,6 +1320,11 @@ All classes of men, O king, by properly accomplishing acts that are righteous, b
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _भीष्मजी कहते हैं—_ युधिष्ठिर! प्राचीनकालमें महात्मा पराशर मुनिने विदेहराज जनकके कल्याणके लिये यह सब उपदेश दिया था॥४१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि पराशरगीता ऎन्नुव इन्नूराऎंभत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

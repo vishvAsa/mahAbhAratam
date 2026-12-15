@@ -14,6 +14,11 @@ title_full = "157 युधिष्ठिरके द्वारा अपन
 
 युधिष्ठिरके द्वारा अपने सेनापतियोंका अभिषेक, यदुवंशियोंसहित बलरामजीका आगमन तथा पाण्डवोंसे विदा लेकर उनका तीर्थयात्राके लिये प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनु द्रुपद, विराट, सात्यकि, धृष्टद्युम्न, धृष्टकेतु, शिखंडि, मागध सहदेवरन्नु तन्न एळु सेनॆगळ नायकरन्नागि,  धृष्टद्युम्ननन्नु सर्वसेनापतियन्नागि मत्तु अर्जुनन्नु समस्त सेनापतियन्नागि नियोजिसिदुदु (1-16). बलरामनु पांडवरल्लिगॆ बंदु कौरवरु-पांडवरु इब्बरू तनगॆ समनादुदरिंद तानु इतर वृष्णि युवकरॊंदिगॆ सरस्वती तीरदल्लि नॆलॆसुत्तेनॆ ऎंदु बीळ्कॊंडु होदुदु (17-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -44,6 +49,11 @@ title_full = "157 युधिष्ठिरके द्वारा अपन
 "Vaisampayana said, 'When news was received of this, Yudhishthira endued with great intelligence and well-acquainted with what should be done in view of dangers and calamities summoned all his brothers and also the eternal Vasudeva (to his presence). And that foremost of speakers then said in a mild voice, 'Make your rounds among the soldiers, and remain carefully, casing yourselves in mail. Our first encounter will be with our grandsire. Look ye for (seven) leaders for the seven Akshauhinis of my troops.'
 
 "Krishna said, 'Those words of grave import, which, O bull of the Bharata race, it behoveth thee to utter on an occasion like this, have, indeed, been uttered by thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “शस्त्रभृरल्लि श्रेष्ठनागिद्द, महात्म, आपगेय भीष्मनु, भारतर पितामहनु, सर्व महीक्षितर द्वजदंतिद्द, बुद्धियल्लि बृहस्पतिय समनागिद्द, क्षमॆयल्लि पृथ्विय समनागिद्द, गांभीर्यदल्लि समुद्रदंतिद्द, हिमवंतनंतॆ स्थिरनागिद्द, औदार्यदल्लि प्रजापतियंतिद्द, तेजस्सिनल्लि भास्करनंतिद्द, महेंद्रनंतॆ शरवृष्टिगळिंद शत्रुगळन्नु ध्वंसगॊळिसबल्लवनागिद्द अवनु रणयज्ञदल्लि बहुकालदवरॆगॆ सेनापतियागि दीक्षितनागिद्दानॆंदु केळि सर्वधर्मविशारद महाबाहु युधिष्ठिरनु एनु हेळिदनु? भीमसेन अर्जुनरु, कृष्णनू कूड एनु हेळिदरु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -100,6 +110,11 @@ _जनमेजयने पूछा—_ भगवन्! भरतवंश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आपद्धर्मार्थकुशलनाद, मातनाडुववरल्लि श्रेष्ठनाद महाबुद्धि युधिष्ठिरनु ऎल्ल सहोदररन्नू, सात्वत वासुदेवननू कूडिसि सांत्वपूर्वक ई मातन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आपद्धर्मार्थकुशलो महाबुद्धिर्युधिष्ठिरः ।  
@@ -132,6 +147,11 @@ _वैशम्पायनजीने कहा—_ राजन्! आप�
 <details><summary>Ganguli</summary>
 
 Even this, O mighty armed one, is what I also like.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“सेनॆगळल्लि सुत्ताडि. यावागलू अवु रक्षणॆयल्लिरलि. मॊदलनॆय युद्धवु पितामहनॊंदिगॆ नडॆयलिदॆ. आदुदरिंद एळु सेनॆगळ प्रणेताररन्नु ननगॆ तोरिसि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -168,6 +188,11 @@ Even this, O mighty armed one, is what I also like.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “बंदिरुव कालक्कॆ तक्कुदागि नीनु हेळिद्दीयॆ. भरतर्षभ! नीनु हेळिदुदु हागॆये अर्थवत्तागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथार्हति भवान् वक्तुमस्मिन् काले ह्युपस्थिते।  
@@ -191,6 +216,11 @@ _भगवान् श्रीकृष्ण बोले—_ भरतकु
 <details><summary>Ganguli</summary>
 
 Let therefore, that be done which should be done next. Let, indeed, seven leaders be selected for thy army.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! अनंतर निन्न एळु सेनॆगळ नायकरन्नु नीनु अभिषेकिसबेकॆंदु ननगन्निसुत्तदॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -226,6 +256,13 @@ Let therefore, that be done which should be done next. Let, indeed, seven leader
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Summoning then those warriors eager for battle, viz., Drupada and Virata, and that bull of Sini's race, and Dhrishtadyumna the prince of Panchala, and king Dhrishtaketu, and prince Shikhandi of Panchala, and Sahadeva, the ruler of the Magadhas, Yudhishthira duly appointed them in the command of his seven divisions. And above them all was placed in command of all the troops that Dhrishtadyumna who had sprung from the blazing (sacrificial) fire for the destruction of Drona.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग द्रुपद, विराट, सात्यकि, पांचाल्य धृष्टद्युम्न, पार्थिव धृष्टकेतु, पांचाल्य शिखंडि, मागध सहदेव ई एळु महेष्वास वीररन्नु करॆयिसि युद्धाभिनंदिन युधिष्ठिरनु तन्न सेनाप्रणेताररन्नागि विधिवत्तागि अभिषेकिसिदनु.
+
+द्रोणनन्नु कॊल्ललु अग्नियिंद उत्पन्ननाद आ धृष्टद्युम्ननन्नु सर्वसेनापतियन्नागि नियोजिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -269,6 +306,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And Dhananjaya, of curly hair, was made the leader of all those high-souled leaders.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुडाकेश धनंजयनन्नु अवरॆल्ल समस्त महात्मरिगॆ सेनापतियन्नागि माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषामेव तेषां तु समस्तानां महात्मनाम् ॥ १४ ॥  
@@ -303,6 +345,11 @@ And Dhananjaya, of curly hair, was made the leader of all those high-souled lead
 <details><summary>Ganguli</summary>
 
 And handsome Janardana endued with great intelligence, he who was the younger brother of Sankarshana, was chosen as the guide of Arjuna and the driver of his steeds.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संकर्षणन अनुज, श्रीमान्, महाबुद्धि जनार्दननन्नु अर्जुननिगॆ नेतारनागि, कुदुरॆगळन्नु नियंत्रिसुववनन्नागि नियोजिसलायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -340,6 +387,13 @@ And handsome Janardana endued with great intelligence, he who was the younger br
 <details><summary>Ganguli</summary>
 
 "And beholding that a very destructive battle was about to take place, there came, O king, into the Pandava encampment, Halayudha, accompanied by Akrura, and Gada and Samva, and Uddhava, and Rukmini's son (Pradyumna), and Ahuka's sons, and Charudeshna, and others. And surrounded and guarded by those foremost warriors of the Vrishni race, resembling a herd of mighty tigers, like Vasava in the midst of the Maruts, the mighty-armed and handsome Rama, attired in garments of blue silk and resembling the peak of the Kailasa mountain, and endued with the sportive gait of the lion and possessed of eyes having their ends reddened with drink, came there (at such a time).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग महा क्षयवन्नु तरुव युद्धवु बरुत्तिदॆ ऎन्नुवुदन्नु कंड हलायुधनु अक्रूर, गद, सांब, उलुकादिगळॊडनॆ, रुक्मिणिय मग, आहुकसुत, चारुदेष्णरन्नु मुंदिट्टुकॊंडु राजा पांडवन भवनवन्नु प्रवेशिसिदनु.
+
+व्याघ्ररंतॆ बलोत्कटरागिरुव वृष्णिमुख्यरिंदॊडगूडि मरुत्तुगळ मध्यॆ वासवनंतॆ आ महाबाहु नीलकौशेयवसन, कैलासशिखरोपम, सिंहद नडुगॆयन्नुळ्ळ, मदिरदिंद कण्णुगळु कॆंपागिद्द आ श्रीमाननु अल्लिगॆ आगमिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -391,6 +445,11 @@ And handsome Janardana endued with great intelligence, he who was the younger br
 And beholding him, king Yudhishthira the Just, and Kesava of great effulgence, and Pritha's son Vrikodara of terrible deeds, and (Arjuna) the wielder of Gandiva, and all the other kings that were, rose from their seats.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु नोडि धर्मराजनू, महाद्युति केशवनू, पार्थ, भीमकर्मि वृकोदरनू ऎद्दु निंतरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्वा धर्मराजश्च केशवश्च महाद्युतिः ॥ २० ॥  
@@ -425,6 +484,11 @@ And beholding him, king Yudhishthira the Just, and Kesava of great effulgence, a
 And they all offered worship unto Halayudha as he came to that place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गांडीवधन्वियू मत्तु अल्लिद्द इन्नू इतर राजरु ऎल्लरू हलायुधनन्नु पूजिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूजयांचक्रिरे ते वै समायान्तं हलायुधम्।  
@@ -449,6 +513,11 @@ And they all offered worship unto Halayudha as he came to that place.
 <details><summary>Ganguli</summary>
 
 And the Pandava king touched Rama's hands with his own. And that chastiser of foes, Halayudha, in return, accosting them all with Vasudeva at their head, and saluting (respectfully) both Virata and Drupada who were senior in years, sat down on the same seat with Yudhishthira.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग राजा पांडवनु अवनन्नु कैगळिंद मुट्टलु अरिंदम हलायुधनु वासुदेवन नायकत्वदल्लिद्द ऎल्लरिगू अभिवादिसि, वृद्धराद विराट-द्रुपदरन्नु नमस्करिसि युधिष्ठिरनॊडनॆ कुळितुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -481,6 +550,11 @@ And the Pandava king touched Rama's hands with his own. And that chastiser of fo
 <details><summary>Ganguli</summary>
 
 And after all the kings had taken their seats, Rohini's son, casting his eyes on Vasudeva, began to speak.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अल्लि सेरिद्द पार्थिवरु कुळितुकॊळ्ळलु वासुदेवनन्नु नोडि रौहिणेयनु मातनाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -520,6 +594,11 @@ And after all the kings had taken their seats, Rohini's son, casting his eyes on
 And he said, 'This fierce and terrible slaughter is inevitable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“महारौद्रवाद दारुण पुरुषक्षयवु नडॆयुवुदिदॆ. इदु खंडितवागि दैववु निर्धरिसिदुदु. इदन्नु निल्लिसलु साध्यविल्लवॆंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवितायं महारौद्रो दारुणः पुरुषक्षयः।  
@@ -545,6 +624,11 @@ And he said, 'This fierce and terrible slaughter is inevitable.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई युद्धदल्लि नीवु मत्तु निम्म सुहृज्जनरु अरोगद, अक्षयवाद देहगळिंद उत्तीर्णरागुवुदन्नु काणुत्तेनॆंदु नानु बयसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -577,6 +661,11 @@ And he said, 'This fierce and terrible slaughter is inevitable.
 It is, without doubt, a decree of fate, and I think that it cannot be averted. Let me hope, however, to behold all of you, with your friends, come safely out of this strife, with sound bodies and perfectly hale. Without doubt, all the Kshatriyas of the world that are assembled together have their hour come. A fierce melee covering with a mire of flesh and blood is sure to take place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सेरिरुव पार्थिव क्षत्रियरॆल्लर कालवु पक्ववादुदु निश्चय. मांस-रक्तगळ महा कॆसरु आगलिक्किदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समेतं पार्थिवं क्षत्रं कालपक्वमसंशयम्।  
@@ -602,6 +691,13 @@ It is, without doubt, a decree of fate, and I think that it cannot be averted. L
 <details><summary>Ganguli</summary>
 
 I said unto Vasudeva repeatedly in private, 'O slayer of Madhu, unto those that bear equal relationship to us, observe thou an equal behaviour. As are the Pandavas to us, even so is king Duryodhana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु वासुदेवनिगॆ “मधुसूदन! संबंधिगळल्लि समवृत्तियन्निट्टुकॊंडु वर्तिसु” ऎंदु एकांतदल्लि पुनः पुनः हेळिद्देनॆ.
+
+पांडवरु नमगॆ हेगो हागॆ नृप दुर्योधननू कूड. अवनिगू बेकादुदन्नु माडबेकु. अवनु पुनः पुनः केळुत्तिरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -636,6 +732,11 @@ I said unto Vasudeva repeatedly in private, 'O slayer of Madhu, unto those that 
 Therefore, give him also the same aid. Indeed, he repeatedly soliciteth it. For thy sake, however, the slayer of Madhu regarded not my words. Looking at Dhananjaya, he hath with his whole heart, been devoted to your cause.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ निनगोस्करवागि मधुसूदननु नन्न मातिनंतॆ नडॆदुकॊळ्ळुत्तिल्ल. धनंजयनन्नु नोडि सर्वभावदिंद निनगॆ निष्ठनागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्च मे नाकरोद् वाक्यं त्वदर्थे मधुसूदनः।  
@@ -661,6 +762,11 @@ Therefore, give him also the same aid. Indeed, he repeatedly soliciteth it. For 
 Even this is what I certainly think, viz., that the victory of the Pandavas is sure, for Vasudeva's wish, O Bharata, is even so. As regards myself, I dare not cast my eyes on the world without Krishna (on my side). It is for this that I follow whatever Krishna seeketh to achieve. Both of these heroes, well-skilled in encounter with the mace, are my disciples.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु एने योचिसिदरू पांडवर जयवे खंडित ऎंदु निश्चयिसियागिदॆ. भारत! एकॆंदरॆ इदू कूड वासुदेवनु बयसुवुदे.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्रुवो जयः पाण्डवानामिति मे निश्चिता मतिः।  
@@ -680,6 +786,11 @@ Even this is what I certainly think, viz., that the victory of the Pandavas is s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णनिल्लदे ननगॆ लोकवन्नु नोडुव उत्साहविल्ल. आदुदरिंद केशवनु बयसिदुदन्नु अनुसरिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -704,6 +815,11 @@ Even this is what I certainly think, viz., that the victory of the Pandavas is s
 <details><summary>Ganguli</summary>
 
 My affection, therefore, for Bhima is equal to that for king Duryodhana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीम मत्तु नृप दुर्योधनरिब्बरू वीररु, नन्न शिष्यरु, गदायुद्ध विशारदरु. अवरिब्बर मेलिन स्नेहवु समनादुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -731,6 +847,11 @@ My affection, therefore, for Bhima is equal to that for king Duryodhana.
 For these reasons, I shall now repair to the tirtha of the Saraswati for ablutions, for I shall not be able to behold with indifference the destruction of the Kauravas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नानु सरस्वतिय तीर्थगळल्लि नॆलॆसुत्तेनॆ. कौरवर नाशवन्नु, ऒळगॊळ्ळदे, नोडलारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् यास्यामि तीर्थानि सरस्वत्या निषेवितुम्।  
@@ -756,6 +877,11 @@ For these reasons, I shall now repair to the tirtha of the Saraswati for ablutio
 "Having said this, the mighty-armed Rama, obtaining the leave of the Pandavas, and making the slayer of Madhu desist (from following him farther), set out on his journey for the sacred waters.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि महाबाहु रामनु पांडवरिंद बीळ्कॊंडु, मधुसूदननु तडॆदरू तीर्थयात्रॆगॆ होदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा महाबाहुरनुज्ञातश्च पाण्डवैः ।  
@@ -765,6 +891,11 @@ For these reasons, I shall now repair to the tirtha of the Saraswati for ablutio
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ऐसा कहकर महाबाहु बलरामजी पाण्डवोंसे विदा ले मधुसूदन श्रीकृष्णको संतुष्ट करके तीर्थयात्राके लिये चले गये॥३५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भीष्माभिषेचन पर्वदल्लि बलरामतीर्थयात्रागमनदल्लि नूराऐवत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

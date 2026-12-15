@@ -22,6 +22,11 @@ title_full = "207 पाण्डवोंके यहाँ नारदजी
 
 पाण्डवोंके यहाँ नारदजीका आगमन और उनमें फूट न हो, इसके लिये कुछ नियम बनानेके लिये प्रेरणा करके सुन्द और उपसुन्दकी कथाको प्रस्तावित करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+इंद्रप्रस्थक्कॆ नारदन आगमन, सत्कार (1-15). “पांचालियिंदागि निम्मल्लि भेदवुंटागबारदॆंदु नियमवन्नु माडिकॊळ्ळबेकु” ऎंदु हेळि नारदनु सुंदोपसुंदर चरित्रॆयन्नु हेळलु प्रारंभिसिदुदु (16-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "207 पाण्डवोंके यहाँ नारदजी
 (Rajya-labha Parva)
 
 "Janamejaya said, 'O thou possessed of ascetic wealth, what did those high-souled ones, my grandsires, the illustrious Pandavas, do, after obtaining the kingdom of Indraprastha?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “तपोधन! ई रीति इंद्रप्रस्थदल्लि राज्यवन्नु पडॆद नंतर महात्म पांडवरु एनु माडिदरु? आ नन्न पितामह महात्मरॆल्लर धर्मपत्नि द्रौपदियु हेगॆ नडॆदुकॊळ्ळुत्तिद्दळु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -107,6 +117,11 @@ How did their wife Draupadi obey them all? How is it also that no dissensions ar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा आ नराधिपरु हेगॆ महाभागॆ कृष्णॆयॊब्बळिगे नडॆदुकॊळ्ळुत्तिद्दु परस्पररल्लि भेदभाववु उंटागलिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं च पञ्च कृष्णायामेकस्यां ते नराधिपाः।  
@@ -130,6 +145,11 @@ How did their wife Draupadi obey them all? How is it also that no dissensions ar
 <details><summary>Ganguli</summary>
 
 O thou of the wealth of asceticism, I wish to hear everything in detail regarding the behaviour towards one another of those rulers of men after their union with Krishna.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तपोधन! कृष्णॆयॊडनॆ ऒट्टिगे मदुवॆयाद अवरु परस्पररल्लि नडॆदुकॊंडिद्दर कुरितु सर्ववन्नू विस्तारवागि केळ बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -160,6 +180,11 @@ O thou of the wealth of asceticism, I wish to hear everything in detail regardin
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Those scorchers of foes, the Pandavas, having obtained their kingdom, at the command of Dhritarashtra, passed their days in joy and happiness at Khandavaprastha with Krishna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “धृतराष्ट्रन अनुज्ञॆयंतॆ राज्यवन्नु हॊंदिद आ पुरुषव्याघ्र, परंतप पांडवरु कृष्णॆयॊडनॆ रमिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -194,6 +219,11 @@ _वैशम्पायनजीने कहा—_ राजन्! धृ�
 And Yudhishthira. endued with great energy and ever adhering to truth, having obtained the sovereignty, virtuously ruled the land, assisted by his brothers. And the sons of Pandu, endued with great wisdom and devoted to truth and virtue, having vanquished all their foes, continued to live there in great happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज्यवन्नु पडॆद महातेजस्वि सत्यसंध युधिष्ठिरनु भ्रातृगळॊडनॆ पृथ्वियन्नु धर्मदिंद पालिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्य राज्यं महातेजाः सत्यसंधो युधिष्ठिरः।  
@@ -213,6 +243,11 @@ And Yudhishthira. endued with great energy and ever adhering to truth, having ob
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अरिगळन्नु गॆद्दु महाप्राज्ञ सत्यधर्मपरायण पांडुनंदननु परम संतसवन्नु हॊंदि बाळुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +277,11 @@ And Yudhishthira. endued with great energy and ever adhering to truth, having ob
 <details><summary>Ganguli</summary>
 
 And those bulls among men, seated on royal seats of great value, used to discharge all the duties of government.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभरु बॆलॆबाळुव राजासनगळल्लि4 कुळितु सर्व पौरकार्यगळन्नू माडुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -278,6 +318,11 @@ And those bulls among men, seated on royal seats of great value, used to dischar
 <details><summary>Ganguli</summary>
 
 And one day, while all those illustrious heroes were so seated, there came unto them the celestial Rishi Narada, in course of his wanderings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ सर्व महात्मरू कुळितिरुवाग अल्लिगॆ देवर्षि नारदनु बंदनु5. युधिष्ठिरनु अवनिगॆ तन्नदे सुंदर आसनवन्नु नीडिदनु मत्तु युधिष्ठिरनु देवर्षियन्नु स्वयं कुळ्ळिरिसि यथाविधि अर्घ्यवन्नित्तनु. नंतर धीमान् युधिष्ठिरनु राज्यवन्ने अवनिगॆ निवेदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -531,6 +576,11 @@ And one day, while all those illustrious heroes were so seated, there came unto 
 Beholding the Rishi, Yudhishthira offered him his own handsome seat. And after the celestial Rishi had been seated, the wise Yudhishthira duly offered him the Arghya with his own hands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन पूजॆयन्नु स्वीकरिसिद ऋषियु संतोषगॊंडु अवनिगॆ आशीर्वादगळन्नित्तु कुळितुकॊळ्ळलु हेळिदनु. राज युधिष्ठिरनु कुळितुकॊळ्ळलु भगवाननु बंदिद्दानॆंदु कृष्णॆगॆ बरलु हेळि कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमागतमृषिं दृष्ट््वा प्रत्युद्‌गम्याभिवाद्य च।  
@@ -575,6 +625,17 @@ Beholding the Rishi, Yudhishthira offered him his own handsome seat. And after t
 <details><summary>Ganguli</summary>
 
 And the king also informed the Rishi of the state of his kingdom. The Rishi accepting the worship, became well-pleased, and eulogising him with benedictions, commanded the king to take his seat. Commanded by the Rishi, the king took his seat. Then the king sent word unto Krishna (in the inner apartments) of the arrival of the illustrious one. Hearing of the Rishi's arrival Draupadi, purifying herself properly, came with a respectful attitude to where Narada was with the Pandavas. The virtuous princess of Panchala, worshipping the celestial Rishi's feet, stood with joined hands before him, properly veiled, The illustrious Narada, pronouncing various benedictions on her, commanded the princess to retire. After Krishna had retired, the illustrious Rishi, addressing in private all the Pandavas with Yudhishthira at their head, said, 'The renowned princess of Panchala is the wedded wife of you all.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+केळिदॊडनॆये द्रौपदियु शुचिर्भूतळागि पांडवरॊडनॆ नारदनु इरुवल्लिगॆ होदळु.
+
+देवर्षिय चरणगळॆरडक्कू नमस्करिसिद धर्मचारिणि द्रुपदात्मजॆयु अंजलीबद्धळागि, सुसंवीतळागि निंतुकॊंडळु.
+
+सत्यवाग्मि ऋषिसत्तम धर्मात्म भगवान् नारदनु अनिंदितॆ राजपुत्रिगॆ विविध आशीर्वादगळन्नित्तु होगबहुदॆंदु हेळिदनु6.
+
+कृष्णॆयु होदनंतर युधिष्ठिरने मॊदलाद पांडवरु मात्र एकांतदल्लिरलु, सर्वरन्नू उद्देशिसि भगवान् ऋषियु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -627,6 +688,11 @@ And the king also informed the Rishi of the state of his kingdom. The Rishi acce
 Establish a rule amongst yourselves so that disunion may not arise amongst you.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“यशस्विनी पांचालियु निम्मॆल्लरिगू ऒब्बळे धर्मपत्नियागिद्दाळॆ. अवळिंदागि निम्म निम्मल्लि भेदवुंटागदंतॆ निम्मल्लिये ऒंदु नीतियन्नु पालिसबेकागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाञ्चाली भवतामेका धर्मपत्नी यशस्विनी।  
@@ -650,6 +716,11 @@ _नारदजी बोले—_ पाण्डवो! यशस्वि�
 <details><summary>Ganguli</summary>
 
 There were, in former days, celebrated throughout the three worlds, two brothers named Sunda and Upasunda living together and incapable of being slain by anybody unless each slew the other. They ruled the same kingdom, lived in the same house, slept on the same bed, sat on the same seat, and ate from the same dish.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ मूरू लोकगळल्लियू विश्रुत, ऒब्बरन्नॊब्बरु बिट्टिरदे इद्द सुंद मत्तु उपसुंदरॆंब ईर्वरु असुर सहोदररिद्दरु. अवरु बेरॆ यारिंदलू अवध्यरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -677,6 +748,11 @@ There were, in former days, celebrated throughout the three worlds, two brothers
 And yet they killed each for the sake of Tilottama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदे राज्य, ऒंदे अरमनॆ, ऒंदे हासिगॆ, आसन, आहारवन्नु बळसुत्तिद्द अवरु तिलोत्तमॆय सलुवागि परस्पररन्नु संहरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकराज्यावेकगृहावेकशय्यासनाशनौ ।  
@@ -700,6 +776,11 @@ And yet they killed each for the sake of Tilottama.
 <details><summary>Ganguli</summary>
 
 Therefore, O Yudhishthira, preserve your friendship for one another and do that which may not produce disunion amongst you.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! आदुदरिंद निम्म अन्योन्यरल्लि इरुव सौहार्दतॆयन्नु रक्षिसिको मत्तु निम्मल्ले भेदवुंटागद हागॆ नडॆदुको!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -737,6 +818,11 @@ Therefore, O Yudhishthira, preserve your friendship for one another and do that 
 "On hearing this, Yudhishthira asked, 'O great Muni, whose sons were Asuras called Sunda and Upasunda? Whence arose that dissension amongst them, and why did they slay each other?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “महामुने! सुंद मत्तु उपसुंदरु यार मक्कळु मत्तु अवरल्लि हेगॆ भेदवुंटायितु मत्तु अवरु हेगॆ अन्योन्यरन्नु संहरिसिदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुन्दोपसुन्दावसुरौ कस्य पुत्रौ महामुने।  
@@ -765,6 +851,11 @@ _युधिष्ठिरने पूछा—_ महामुने! स�
 <details><summary>Ganguli</summary>
 
 Whose daughter also was this Tilottama for whose love the maddened brothers killed each other? Was she an Apsara (water nymph) or the daughter of any celestial?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मत्तु कामदिंद आ सम्मत्तरु परस्पररन्नु संहरिसिद आ तिलोत्तमॆयु यारु? अप्सरॆये? देवकन्यॆये? मत्तु अवळु यारवळु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -803,6 +894,11 @@ Whose daughter also was this Tilottama for whose love the maddened brothers kill
 O thou whose wealth is asceticism, we desire, O Brahmana, to hear in detail everything as it happened. Indeed, our curiosity hath become great.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपोधन! इवॆल्लवन्नू यथावत्तागि केळलु बयसुत्तेनॆ. विप्र! इदर कुरितु ननगॆ परम कुतूहलवुंटागिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् सर्वं यथावृत्तं विस्तरेण तपोधन।  
@@ -812,6 +908,11 @@ O thou whose wealth is asceticism, we desire, O Brahmana, to hear in detail ever
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तपोधन! यह सब वृत्तान्त जिस प्रकार घटित हुआ था, वह सब हम विस्तारपूर्वक सुनना चाहते हैं। ब्रह्मन्! उसे सुननेके लिये हमारे मनमें बड़ी उत्कण्ठा है॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतद आदिपर्वदल्लि अर्जुनवनवासपर्वदल्लि युधिष्ठिरनारदसंवाद ऎन्नुव इन्नूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "132 अष्टावक्रके जन्मका वृत
 
 अष्टावक्रके जन्मका वृत्तान्त और उनका राजा जनकके दरबारमें जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+लोमशनु अष्टावक्र चरित्रॆयन्नु हेळलु प्रारंभिसिदुदु (1-5). तायि सुजातळ हॊट्टियल्लिरुवागले उद्दालकन अळिय कहोडन मगनु तंदॆय अवहेळन माडिदुदरिंद ऎंटु कडॆ वक्रनागि हुट्टु ऎंदु तंदॆयिंद शपिसल्पट्टु अष्टावक्रनॆनिसिकॊंडिद्दुदु (6-10). पत्निय बेडिकॆयंतॆ वित्तवन्नरसि होद कहोडनु जनकन आस्थानदल्लिद्द वादविदु बंदियिंद सोतु समुद्रदल्लि मुळुगिसल्पट्टिदुदु (11-13). ई विषयवन्नु अष्टावक्रनिंद मुच्चिट्टिदुदु; अष्टावक्रनु अज्ज उद्दालकनन्ने तन्न तंदॆयॆंदू, तन्न वयस्सिन सोदरमाव श्वेतकेतुवन्नु सहोदरनॆंदू तिळिदुकॊंडु नडॆदुकॊंडिदुदु (14-15). हन्नॆरडनॆय वर्षदल्लि सत्य संगतियन्नु तिळिद अष्टावक्रनु बंदियन्नु सोलिसलु श्वेतकेतुविनॊडनॆ जनकन आस्थानक्कॆ होदुदु (16-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "132 अष्टावक्रके जन्मका वृत
 <details><summary>Ganguli</summary>
 
 "Lomasa said, 'See here, O lord of men, the sacred hermitage of Swetaketu, son of Uddalaka, whose fame as an expert in the sacred mantras is so widely spread on earth. This hermitage is graced with cocoanut trees.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “नरेंद्र! मंत्रविदु बुद्धिवंत औद्दालकि श्वेतकेतु ऎंदु हेळुत्तारल्ल अवन पुण्य आश्रमवन्नु नोडु. भूमियल्लि बॆळॆद वृक्षगळु सदा हण्णुगळिंद तुंबिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! उ�
 Here Swetaketu beheld the goddess Saraswati in her human shape, and spake unto her, saying, 'May I be endowed with the gift of speech!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लि श्वेतकेतुवु मनुष्यदेहरूपिणि साक्षात् सरस्वतियन्नु नोडिदनु. इल्लिद्द सरस्वतियल्लि श्वेतकेतुवु वाणियु ननगॆ तिळियुवंतागलि ऎंदु केळिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साक्षादत्र श्वेतकेतुर्ददर्श  
@@ -97,6 +112,11 @@ Here Swetaketu beheld the goddess Saraswati in her human shape, and spake unto h
 <details><summary>Ganguli</summary>
 
 In that yuga, Swetaketu, the son of Uddalaka, and Ashtavakra, the son of Kahoda, who stood to each other in the relation of uncle and nephew, were the best of those conversant with the sacred lore.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ कालदल्लि इवरिब्बरु ब्रह्मविदरल्लि वरिष्ठरागिद्दरु - माव अळियराद कहोडन मग अष्टावक्र मत्तु उद्दालकन मग श्वेतकेतु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -128,6 +148,11 @@ In that yuga, Swetaketu, the son of Uddalaka, and Ashtavakra, the son of Kahoda,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बरु माव-अळियराद विप्ररु महीपति विदेहराजन यज्ञशालॆयन्नु प्रवेशिसि अप्रमेयनाद बंदियन्नु विवाददल्लि सोलिसिदरु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -201,6 +226,11 @@ Those two Brahmanas, of matchless energy, who bore unto each other the relations
 "Yudhishthira said, Tell me, O Lomasa, all about the power of this man, who had in that way defeated Vandin. Why was he born as Ashtavakra (crooked in eight parts in his body)?"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “लोमश! बंदियन्नु सोलिसिद आ विप्रन प्रभाववेनित्तु? गुणगळेनिद्दवु? अवनिगॆ अष्टावक्रनॆंब हॆसरु एकॆ बंदितु? अवॆल्लवन्नु ननगॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथंप्रभावः स बभूव विप्र-  
@@ -233,6 +263,11 @@ _युधिष्ठिरने पूछा—_ लोमशजी! उन �
 <details><summary>Ganguli</summary>
 
 "Lomasa said, The sage Uddalaka had a disciple named Kahoda of subdued passions, and entirely devoted to the service of his preceptor and who had continued his studies long.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “राजन्! उद्दालकनिगॆ कहोड ऎन्नुव ओर्व नियतनाद शिष्यनिद्दनु. वशानुवर्तियाद अवनु दीर्घकालदवरॆगॆ आचार्यन शुश्रूषॆयन्नु माडि अध्ययन निरतनागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -271,6 +306,11 @@ _लोमशजीने कहा—_ राजन्! महर्षि उ�
 The Brahmana had served his tutor long, and his preceptor, recognising his service, gave him his own daughter, Sujata, in marriage, as well as a mastery over the Shastras. And she became with child, radiant as fire. And the embryo addressed his father while employed in reading, 'O father, thou hast been reading the whole night, but (of all that) thy reading doth not seem to me correct.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन सुत्तलू इन्नू अनेक विप्ररिद्दरू गुरुवु इवनल्लि विप्रन चिह्नॆयन्नु गुरुतिसि, अवनिगॆ आगले तानु तिळिदुदॆल्लवन्नू मत्तु तन्न मगळु सुजातळन्नु पत्नियन्नागियू नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं वै विप्रः पर्यचरत् सशिष्य-  
@@ -297,6 +337,11 @@ The Brahmana had served his tutor long, and his preceptor, recognising his servi
 <details><summary>Ganguli</summary>
 
 Even in my fetal state I have, by thy favour, become versed in the Shastras and the Vedas with their several branches.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळिगॆ अग्निसमानवाद गर्भवायितु. अदु अध्ययन माडुत्तिरुव तन्न तंदॆगॆ हेळितु: “तंदे! रात्रियिडी अध्ययनवन्नु माडुत्तिरुत्तीयॆ. आदरू निनगॆ सरियागि बरुत्तिल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -340,6 +385,11 @@ _नेदं पितः सम्यगिवोपवर्तते ॥ १
 I say, O father, that what proceeds from thy mouth, is not correct.' Thus insulted in the presence of his disciples, the great sage in anger cursed his child in the womb, saying, 'Because thou speakest thus even while in the womb, therefore thou shalt be crooked in eight parts of the body.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिष्यर मध्यदल्लि अपमानितगॊंड आ महर्षियु कोपदिंद हॊट्टॆयल्लिद्दवनिगॆ शापवन्नित्तनु - “हॊट्टॆयल्लिरुवागले मातनाडलु तॊडगिद नीनु ऎंटु कडॆगळल्लि वक्रनागुत्तीयॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपालब्धः शिष्यमध्ये महर्षिः  
@@ -374,6 +424,11 @@ I say, O father, that what proceeds from thy mouth, is not correct.' Thus insult
 The child was accordingly born crooked, and the great sage was ever after known by the name of Ashtavakra. Now, he had an uncle named Swetaketu who was the same age with himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हागॆये वक्रनागि हुट्टिदनु. आ महर्षियु अष्टावक्रनॆंदु प्रथितनादनु. अवन सोदर मावनु श्वेतकेतु. अवरिब्बरू ऒंदे वयस्सिनवरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वै तथा वक्र एवाभ्यजाय-  
@@ -403,6 +458,11 @@ The child was accordingly born crooked, and the great sage was ever after known 
 Afflicted by the growth of the child in the womb, Sujata, desirous of riches, conciliating her husband who had no wealth told him in private: 'How shall I manage, O great sage, the tenth month of my pregnancy having come?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हॊट्टॆयल्लि मगनु बॆळॆयुत्तिरुवाग सुजातळु तुंबा दुःखितळागिद्दळु. संपत्तन्नु बयसिद अवळु बडवनाद तन्न पतिगॆ नोवागदंतॆ हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्पीड्यमाना तु तदा सुजाता  
@@ -430,6 +490,11 @@ Afflicted by the growth of the child in the womb, Sujata, desirous of riches, co
 <details><summary>Ganguli</summary>
 
 Thou hast no substance whereby I may extricate myself from the exigencies, after I have been delivered."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“महर्षे! नावु संपत्तिल्लदे हेगॆ बदुकोण? इदु नन्न गर्भद हत्तनॆय तिंगळु. मगुवु हुट्टिद नंतर बरुव आपत्तन्नु निवारिसिकॊळ्ळलु निन्नल्लि एनू हणविल्लवल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -464,6 +529,11 @@ Thou hast no substance whereby I may extricate myself from the exigencies, after
 <details><summary>Ganguli</summary>
 
 Thus addressed by his wife, Kahoda went unto king Janaka for riches. He was there defeated in a controversy by Vandin, well versed in the science of arguments, and (in consequence) was immersed into water.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हॆंडतियु हीगॆ हेळलु कहोडनु वित्तवन्नरसि जनकनल्लिगॆ होदनु. आदरॆ अल्लि वादविदु बंदियु आ विप्रनन्नु सोलिसि समुद्रदल्लि मुळुगिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -501,6 +571,11 @@ Thus addressed by his wife, Kahoda went unto king Janaka for riches. He was ther
 And hearing that his son-in-law had been defeated in a controversy by Vandin and caused to be drowned by him, Uddalaka spake unto his daughter Sujata, saying, 'Thou shall keep it a secret from Ashtavakra.' She accordingly kept her counsel--so that Ashtavakra, when born, had heard nothing about the matter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कहोडनु सूतनिंद सोलिसल्पट्टु समुद्रदल्लि मुळुगिसल्पट्ट ऎंब वार्तॆयन्नु उद्दालकनु पडॆदनु. आग अवनु अल्लिये सुजातळिगॆ हेळिदनु: “ई संगतियन्नु अष्टावक्रनिंद मुच्चिडबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्दालकस्तं तु तदा निशम्य  
@@ -528,6 +603,11 @@ And hearing that his son-in-law had been defeated in a controversy by Vandin and
 <details><summary>Ganguli</summary>
 
 And he regarded Uddalaka as his father and Swetaketu as his brother.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळादरू ई विषयवन्नु गौप्यवागिये रक्षिसिदळु. हुट्टिद नंतरवू आ विप्रनु एनन्नू केळलिल्ल. अष्टावक्रनु उद्दालकनन्ने तंदॆयॆंदु मत्तु श्वेतकेतुवन्नु सहोदरनॆंदु तिळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -559,6 +639,11 @@ And he regarded Uddalaka as his father and Swetaketu as his brother.
 And when Ashtavakra was in his twelfth year, Swetaketu one day saw the former seated on his father's lap. And thereat he pulled him by the hand, and on Ashtavakra's beginning to cry, he told him, 'It is not the lap of thy father.' This cruel communication went direct into Ashtavakra's heart and it pained him sorely.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हन्नॆरडु वर्षगळादाग अष्टावक्रनु तंदॆय तॊडॆयमेलॆ कुळितुकॊंडिद्दाग श्वेतकेतुवु अवन कैगळन्नु हिडिदॆळॆदु अळुत्तिरुववनिगॆ “इदु निन्न तंदॆय तॊडॆयल्ल!” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वर्षे द्वादशे श्वेतकेतु-  
@@ -586,6 +671,11 @@ And when Ashtavakra was in his twelfth year, Swetaketu one day saw the former se
 <details><summary>Ganguli</summary>
 
 And he went home and asked his mother saying, 'Where is my father?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆट्टदागि हेळल्पट्ट आ मातु अवन हृदयदल्लि नॆलॆमाडितु मत्तु अवनु बहळ दुःखितनादनु. मनॆगॆ होगि अळुत्ता तायियल्लि केळिदनु: “नन्न तंदॆ यारु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -621,6 +711,11 @@ And he went home and asked his mother saying, 'Where is my father?'
 Thereupon Sujata who was greatly afflicted (by his question), and apprehending a curse told him all that had happened. And having heard all, the Brahmana at night said unto his uncle Swetaketu, 'Let us go unto the sacrifice of king Janaka, wherein many wonderful things are to be seen. There we shall listen to the controversy between the Brahmanas and shall partake of excellent food.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग सुजातळु परम दुःखितळागि अवन शापक्कॆ हॆदरि ऎल्लवन्नू अवनिगॆ हेळिदळु. अवन तायियिंद सत्यवॆल्लवन्नू तिळिदनंतर आ ब्राह्मणनु श्वेतकेतुविगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुजाता परमार्तरूपा  
@@ -652,6 +747,11 @@ Thereupon Sujata who was greatly afflicted (by his question), and apprehending a
 Our knowledge also will increase. The recitation of the sacred Vedas is sweet to hear and is fraught with blessings.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नाविब्बरू राज जनकन यज्ञक्कॆ होगोण. अवन यज्ञवु बहुदाश्चर्यवॆंदु केळिद्देवॆ. अल्लि ब्राह्मणर विवादवन्नु केळोण. अल्लि उत्तम ऊटवन्नु माडोण. ब्रह्मघोषवु मंगळकर मत्तु सौम्य. इदरिंद नम्म तिळुवळिकॆयू वृद्धियागुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विचक्षणत्वं च भविष्यते नौ  
@@ -679,6 +779,11 @@ Our knowledge also will increase. The recitation of the sacred Vedas is sweet to
 Then they both--uncle and nephew--went unto the splendid sacrifice of king Janaka. And on being driven from the entrance, Ashtavakra met the king and addressed him in the following words."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ इब्बरु माव-अळियंदिरु राज जनकन समृद्ध यज्ञक्कॆ होदरु. दारियल्लि अवरन्नु तडॆगट्टलु, राजनन्नु भेटिमाडि अष्टावक्रनु ई मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ जग्मतुर्मातुलभागिनेयौ  
@@ -690,6 +795,11 @@ Then they both--uncle and nephew--went unto the splendid sacrifice of king Janak
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ऐसा निश्चय करके वे दोनों मामा-भानजे राजा जनकके समृद्धिशाली यज्ञमें गये। अष्टावक्रकी यज्ञ-मण्डपके मार्गमें ही राजासे भेंट हो गयी। उस समय राजसेवक उन्हें रास्तेसे दूर हटाने लगे, तब वे इस प्रकार बोले॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि अष्टावक्रदल्लि नूरामूवत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

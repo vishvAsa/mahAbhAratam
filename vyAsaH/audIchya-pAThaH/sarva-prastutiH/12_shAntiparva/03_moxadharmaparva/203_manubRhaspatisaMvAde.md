@@ -14,6 +14,11 @@ title_full = "203 शरीर, इन्द्रिय और मन-बुद
 
 शरीर, इन्द्रिय और मन-बुद्धिसे अतिरिक्त आत्माकी नित्य सत्ताका प्रतिपादन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शरीरेंद्रिय-मनोबुद्धिगळिगिंतलू अतिरिक्तनाद आत्मन नित्यत्वद प्रतिपादनॆ (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "203 शरीर, इन्द्रिय और मन-बुद
 <details><summary>Ganguli</summary>
 
 "Manu said, 'The mind united with the senses, recollects after a long time the impressions of the objects received in the past.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुवु हेळिदनु: “बुद्धिरूपनाद परमश्रेष्ठनाद जीवनु हिंदिन शरीरदिंद नूतन शरीरक्कॆ बरुवाग आ शरीरदल्लिद्द पंचेंद्रियगळन्नु कळॆदुकॊंडरू अवुगळ विषयगळन्नु संस्काररूपदल्लि तन्नल्लिये इट्टुकॊंडिरुत्तानॆ. हिंदिन जन्मदल्लि इंद्रियगळ मूलक अनुभविसिद विषयगळन्नु बहळ कालद वरॆगॆ स्मरिसुत्तले इरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ _मनुजी कहते हैं—_ बृहस्पते! बुद�
 When the senses are all suspended (in respect of their functions), the Supreme (the Soul), in the form of the Understanding, exists in its own true nature.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जीवात्मनु ऎल्ल कालगळल्लियू ऎल्ल जन्मगळल्लियू अनुभविसिद ऎल्ल इंद्रिय विषयगळन्नू तानॊब्बने एककालदल्लि नोडुत्तानॆ. जागृत्-स्वप्न-सुषुप्तिगळॆंब बेरॆ बेरॆ अवस्थॆगळल्लि संचरिसुत्तानॆ. आ काल-अवस्थॆ-इंद्रियविषयगळु बेरॆबेरॆयागिद्दरू अवॆल्लक्कू साक्षियागि निश्चलनागिरुवुदरिंद ई जीवात्मने परम विद्वांसनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथेन्द्रियार्थान् युगपत् समस्ता-  
@@ -107,6 +122,11 @@ When the senses are all suspended (in respect of their functions), the Supreme (
 When the Soul (at such a time) does not in the least regard all those objects of the senses in respect of their simultaneity or the reverse in point of time but mustering them from all directions holds them before it together, it necessarily happens that he wanders among all things that are incongruous. He is, therefore, the (silent) Witness. Hence the Soul encased in body is something having a distinct and independent existence. There is Rajas, there is Tamas, and there is Sattwa, the third. There are again three states of the understanding, viz., waking, dreaming, and sound sleep.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जीववु रज, तम मत्तु मूरनॆयदाद सत्त्वगळॆंब विरूप ज्ञानगुणगळन्नु हॊंदिरुत्तानॆ. आदरॆ अवनु अवुगळिगिंत अतिरिक्तनागिरुत्तानॆ. वायुवु कट्टिगॆयल्लिरुव अग्नियन्नु प्रवेशिसुवंतॆ जीववु शरीरस्थ इंद्रियगळन्नु प्रवेशिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रजस्तमः सत्त्वमथो तृतीयं  
@@ -130,6 +150,13 @@ When the Soul (at such a time) does not in the least regard all those objects of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आत्मद रूपवन्नु कण्णुगळिंद नोडलिक्कागुवुदिल्ल. स्पर्शेंद्रियदिंदलू ई इंद्रियवन्नु नोडलिक्कागुवुदिल्ल. आत्मद रूपवन्नु श्रवणेंद्रियदिंदलू तिळियलु साध्यविल्ल. यावाग आत्मन दर्शनवागुत्तदॆयो आग इंद्रियगळॆल्लवू नाशहॊंदुत्तवॆ. [^bmr_12_196_196_1]
+
+[^bmr_12_196_196_1]: तथा कृतं (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -156,6 +183,13 @@ When the Soul (at such a time) does not in the least regard all those objects of
 <details><summary>Ganguli</summary>
 
 The Soul has knowledge of the pleasures and pains, which are all contradictory, of those states, and which partake of the nature of the threefold attributes first mentioned.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+श्रोत्रादि इंद्रियगळु स्वयं तम्मन्नु तावे तिळिदुकॊळ्ळलारवु[^bmr_12_196_196_2]. हागिरुवाग अवु सवर्ज्ञनू सर्वदर्शियू आद क्षेत्रज्ञनन्नु हेगॆ ताने अरियबल्लवु?
+
+[^bmr_12_196_196_2]: तनगॆ रॆप्पॆगळिवॆये? कप्पागिरुवुदे? बॆक्किन कण्णिनंतॆ बिळिय छायायुक्तवागिरुवुदे? ऎंब अरिवु स्वतः कण्णिगे इरुवुदिल्ल. (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -185,6 +219,13 @@ The Soul has knowledge of the pleasures and pains, which are all contradictory, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिमालयद इन्नॊंदु पार्श्ववन्नु मत्तु चंद्रन हिंभागवन्नु मनुष्यनु ऎंदू नोडिरदे इद्दरू अवु इल्लवॆंदु हेळलिक्कागुवुदिल्ल.
+
+हागॆये सकल प्राणिगळ हृदयांतराळदल्लि ज्ञानस्वरूपी सूक्ष्मातिसूक्ष्म आत्मनु इद्दे इद्दानॆ. कण्णुगळिंद अवनन्नु नोडलिक्कागुवुदिल्ल ऎंद मात्रक्कॆ अवनु इल्ल ऎंदु हेळलिक्कागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +264,11 @@ The Soul enters the senses like the wind entering the fire in a piece of wood. O
 As regards the senses, that particular sense which apprehends it loses upon such apprehension its existence as a sense. The senses cannot themselves apprehend their respective forms by themselves.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनरु चंद्रनल्लिरुव कलॆगळन्नु नोडदे इद्दरू अदु इद्दे इरुत्तदॆ. अदक्कॆ कारणगळन्नु अरियदिद्दरू अदक्कॆ कारणगळु इद्दे इरुत्तवॆ. हागॆये नमगॆ काणदिद्दरू मूलवाद आत्मवु इद्दे इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यन्नपि यथा लक्ष्म जगत् सोमे न विन्दति।  
@@ -244,6 +290,13 @@ As regards the senses, that particular sense which apprehends it loses upon such
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विद्वांसरु उदयकालदल्लि काणिसुकॊळ्ळुव मत्तु संध्याकालदल्लि अस्तनागुव सूर्यनन्नु बुद्धिय मूलक सूर्यनु अस्तंगतनागिद्देनॆ ऎंदु तिळिदुकॊळ्ळुत्तारॆ.
+
+हागॆये सुज्ञानिगळु दूरदल्लिरुवुदन्नु हागू तम्म हत्तिरदल्लि हृदयांतराळदल्लिये इरुव ज्ञेय, ज्ञानशब्ददिंद सूचितनाद परब्रह्म परमात्मनन्नु बुद्धियॆंब प्रकाशद मूलक तिळिदुकॊळ्ळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +325,11 @@ As regards the senses, that particular sense which apprehends it loses upon such
 <details><summary>Ganguli</summary>
 
 The Soul is omniscient (inasmuch as it apprehends both the knower and the known). It beholds all things. Being omniscient, it is the Soul that beholds the senses (without, as already said, the senses being able to apprehend it). Nobody has seen the other side of the Himavat mountains, nor the reverse of the moon's disc. Yet it cannot be said that these do not exist. Similarly, though never apprehended by the senses, yet nobody can say that the Soul, which dwells in all creatures, which is subtile, and which has knowledge for its essence, does not exist. People see the world reflected on the moon's disc in the form of spots. Though seeing, they do not know that it is the world that is so reflected there. Even such is the knowledge of the Soul. That knowledge must come of itself. The Soul depends upon the Soul itself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उपायविल्लदे यावुदू सिद्धिसुवुदिल्ल. जलजीवि बॆस्तरु बलॆगळन्नु बळसि मीनन्नु हिडियुत्तारॆ. बेडरु मृगगळन्नु बळसि मृगगळन्नू, पक्षिगळन्नु बळसि पक्षिगळन्नू, आनॆगळन्नु बळसि आनॆगळन्नू हिडियुत्तारॆ. अदे रीति ज्ञानदिंदले ज्ञेयनन्नु ग्रहिसिकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -311,6 +369,11 @@ Men of wisdom, reflecting on the formlessness of visible objects before birth an
 Similarly, those who are endued with wisdom and learning behold the Soul by the aid of the lamp of intelligence, though it is at a great distance from them, and seek to merge the fivefold elements, which are near, into Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हावु मात्र अदर हॆज्जॆगळन्नु तिळिदुकॊळ्ळबहुदु ऎंब निदर्शनविदॆ. अदे रीति ज्ञानियु शरीरगळल्लि शरीरस्थनागिरुव ज्ञेयनन्नु ज्ञानद मूलकवे तिळियुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहिरेव ह्यहेः पादान् पश्यतीति हि नः श्रुतम्।  
@@ -330,6 +393,11 @@ Similarly, those who are endued with wisdom and learning behold the Soul by the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळु इंद्रियगळ मूलक आत्मनन्नु हेगॆ तिळिदुकॊळ्ळलारवो हागॆ इंद्रियगळन्ने आश्रयिसिरुव बुद्धियू कूड परमबोध्यवाद ब्रह्मतत्त्ववन्नु नोडलारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -356,6 +424,11 @@ Similarly, those who are endued with wisdom and learning behold the Soul by the 
 Verily, an object cannot be accomplished without the application of means. Fishermen catch fish by means of nets made of strings. Animals are captured by employing animals as are the means. Birds are caught by employing birds as the means. Elephants are taken by employing elephants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमवास्यॆयंदु चंद्रनु अवन लक्षणगळिंद काणिसिकॊळ्ळदे इद्दरू हेगॆ नाशवागिरदे इरुत्तानो हागॆ शरीरदल्लिरुव आत्मवु काणदे इद्दरू नाशवागि होयितॆंदु तिळियबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा चन्द्रो ह्यमावास्यामलिङ्गत्वान्न दृश्यते।  
@@ -379,6 +452,11 @@ Verily, an object cannot be accomplished without the application of means. Fishe
 <details><summary>Ganguli</summary>
 
 In this way, the Soul may be apprehended by the principle of knowledge. We have heard that only a snake can see a snake's legs. After the same manner one beholds, through Knowledge, the Soul encased in subtile form and dwelling within the gross body. People cannot, through their senses, know the senses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमवास्यॆयल्लि चंद्रमनु क्षीणकोशनागिरुवुदरिंद काणुवुदिल्ल. हागॆये शरीरदिंद विमुक्तनाद शरीरियु नोडलिक्कॆ सिगुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -408,6 +486,13 @@ Similarly, mere Intelligence at its highest cannot behold the Soul which is supr
 The birth, growth and disappearance of the moon can all be directly apprehended by the eye.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बेरॆ कोशवन्नु पडॆदुकॊंडु पुनः चंद्रनु बॆळगुवंतॆ इन्नॊंदु देहवन्नु पडॆदुकॊंडु आत्मवु पुनः बॆळगुत्तदॆ. [^bmr_12_196_196_3]
+
+[^bmr_12_196_196_3]: यथाकाशांतरं (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाऽऽकाशान्तरं प्राप्य चन्द्रमा भ्राजते पुनः।  
@@ -427,6 +512,11 @@ The birth, growth and disappearance of the moon can all be directly apprehended 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव जन्म, वृद्धि मत्तु क्षयगळु चंद्रनल्लि प्रत्यक्षवागि काणिसुत्तवॆयो अवु वस्तुतः चंद्रन वृत्तियागिरुवुदिल्ल. चंद्रमंडलक्कॆ संबंधिसिद वृत्तिगळागिरुत्तवॆ. अदे रीति जन्म-वृद्धि-क्षयगळु देहक्कॆ संबंधिसिदवुगळागिवॆये हॊरतु देहिगॆ संबंधिसिदवुगळल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,6 +543,11 @@ The birth, growth and disappearance of the moon can all be directly apprehended 
 These phenomena, however, appertain to the gross form of that luminary. The like are not the attributes of the Soul. The moon, when it shows itself after its disappearance on the fifteenth day of the dark fortnight, is regarded as the same luminary that had become invisible.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्पत्ति-वृद्धि-व्ययगळन्नु हॊंदिद्दरू चंद्रनु अवने ऎंदु हेगॆ हेळुत्तेवॆयो हागॆ बेरॆ बेरॆ अवस्थॆगळ देहदल्लिरुववनू ऒंदे ऎंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पत्तिवृद्धिवयसा यथा स इति गृह्यते।  
@@ -472,6 +567,11 @@ These phenomena, however, appertain to the gross form of that luminary. The like
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अंधकाररूपनाद राहुवु चंद्रनन्नु नुंगुवुदागली विसर्जिसुवुदागली हेगॆ काणुवुदिल्लवो हागॆ आत्मवु शरीरवन्नु प्रवेशिसुवुदु मत्तु बिट्टु होगुवुदु काणुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -496,6 +596,11 @@ These phenomena, however, appertain to the gross form of that luminary. The like
 <details><summary>Ganguli</summary>
 
 After the same manner, notwithstanding the changes represented by birth, growth and age, a person is regarded as the same individual without any doubt of his identity. It cannot be distinctly seen how Rahu approaches and leaves the moon. After the same manner, the Soul cannot be seen how it leaves one body and enters another.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ग्रहणकालदल्लि हेगॆ सूर्य-चंद्ररॊडनॆ सेरिरुव तमस्सिन आविर्भाववागुत्तदॆयो हागॆ शरीरदॊडनॆ सेरिकॊंडाग आत्मनु शरीरियागिये प्रतीतनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -523,6 +628,11 @@ After the same manner, notwithstanding the changes represented by birth, growth 
 Rahu becomes visible only when it exists with the sun or the moon. Similarly, the Soul becomes an object of apprehension only when it exists with the body. When liberated from the sun or the moon, Rahu can no longer be seen. Similarly, the Soul, liberated from the body, can no longer be seen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ग्रहणानंतर चंद्र-सूर्यरन्नु बिट्टुहोद राहुवु हेगॆ कण्णिगॆ काणुवुदिल्लवो हागॆ शरीरदिंद विमुक्तनाद आत्मनू यारिगू काणुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा चन्द्रार्कनिर्मुक्तः स राहुर्नोपलभ्यते।  
@@ -548,6 +658,11 @@ Rahu becomes visible only when it exists with the sun or the moon. Similarly, th
 Then again, as the moon, even when it disappears on the fifteenth day of the dark fortnight, is not deserted by the constellations and the stars, the Soul also, even though separated from the body, is not deserted by the fruits of the acts it has achieved in that body.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमवास्यॆय नंतर चंद्रनु हेगॆ पुनः दृश्यनागि नक्षत्रगळॊंदिगॆ सेरिरुत्तानो अदे रीति ऒंदु शरीरवन्नु बिट्टुहोद आत्मनु तानु माडिद कर्मफलगळॊडनॆ देहांतरवन्नु प्रवेशिसुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा चन्द्रो ह्यमावास्यां नक्षत्रैर्युज्यते गतः।  
@@ -557,6 +672,11 @@ Then again, as the moon, even when it disappears on the fifteenth day of the dar
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जैसे अमावास्याका अतिक्रमण करनेपर चन्द्रमा नक्षत्रोंसे संयुक्त होता है, उसी प्रकार जीवात्मा एक शरीरका त्याग करनेपर कर्मोंके फलस्वरूप दूसरे शरीरसे युक्त होता है॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि मनुबृहस्पतिसंवाद ऎन्नुव नूरातॊंभत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

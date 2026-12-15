@@ -14,6 +14,11 @@ title_full = "187 जीवकी सत्ता तथा नित्यत�
 
 जीवकी सत्ता तथा नित्यताको युक्तियोंसे सिद्ध करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भृगुवु जीवद अस्तित्व मत्तु नित्यतॆयन्नु युक्तिगळिंद सिद्धपडिसिदुदु (1-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "187 जीवकी सत्ता तथा नित्यत�
 <details><summary>Ganguli</summary>
 
 "Bhrigu said, 'There is no destruction of the living creature, or of what is given, or of our other acts. The creature that dies only goes into another form. The body along dissolves away. The living creature, though depending upon the body, does not meet with destruction when the body is destroyed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भृगुवु हेळिदनु: “देह नाशवादरू जीववु नाशहॊंदुवुदिल्ल. कॊट्ट दानवागली माडिद कर्मफलवागली ऎंदिगू नाशवागुवुदिल्ल. शरीर मात्र नष्टवागुत्तदॆ मत्तु प्राणियु देहांतरवन्नु हॊंदुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _भृगुजीने कहा—_ ब्रह्मन्! जीवक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+समित्तु सुट्टुहोदरू हेगॆ अग्नियु नाशवागुवुदिल्लवो हागॆ शरीरवु नाशवादरॆ शरीराश्रित जीववु नष्टवागुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +109,11 @@ _भृगुजीने कहा—_ ब्रह्मन्! जीवक�
 It is not seen after the destruction of the physical frame just as fire is not seen after the consumption of the fuel with which it was ignited.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरद्वाजनु हेळिदनु: “ऒंदु वेळॆ अग्नियंतॆ जीवद नाशवू आगुवुदिल्लवॆंदादरॆ इंधनवु सुट्टुहोद नंतर अग्नियु आरिहोगुत्तदॆ मत्तु अदरल्लि आग अग्नियु उपलब्धवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्नेर्यथा तथा तस्य यदि नाशो न विद्यते।  
@@ -126,6 +146,11 @@ _भरद्वाजने पूछा—_ भगवन्! यदि अग�
 "Bhrigu said, 'It is true that upon the consumption of fuel fire is no longer seen. It mingles with space because there is no longer any visible object in which to inhere, and hence it becomes incapable of perception by us. Similarly, upon leaving the body, the creature lives in space, and cannot be seen in consequence of its extreme subtility as is doubtless the case with fire. It is fire or heat that sustains the breaths called Prana and the others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद इंधनरहित आरिहोगिरुव अग्नियन्नु नष्टवादुदॆंदे तिळियुत्तेनॆ. एकॆंदरॆ यावुदर गति, प्रमाण अथवा स्थितियिल्लवो अदन्नु नाशवादुदॆंदे तिळियबेकागुत्तदॆ. जीवद्दू इदे परिस्थितियागिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नश्यतीत्येव जानामि शान्तमग्निमनिन्धनम् ।  
@@ -155,6 +180,13 @@ _भरद्वाजने पूछा—_ भगवन्! यदि अग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भृगुवु हेळिदनु: “समित्तुगळन्नु उपयोगिसिद नंतर अग्नियु काणुवुदिल्ल अष्टे. अदु आकाशदल्लि अव्यक्तरूपदल्लि स्थितवागिबिडुत्तदॆ. आदुदरिंद अदु उपलब्धवागुवुदिल्ल. एकॆंदरॆ आश्रयरहित अग्नियन्नु ग्रहिसुवुदु अत्यंत कठिण. [^bmr_12_180_180_1]
+
+[^bmr_12_180_180_1]: यथाग्निर्नोपलभ्यते।   (गीता प्रॆस्/भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -186,6 +218,11 @@ _भृगुजीने कहा—_ मुने! समिधाओंक�
 Know that that heat (thus existing) is called life or the living agent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये शरीरसंत्यागदल्लि जीववु आकाशवन्नु सेरिरुत्तदॆ. अदु अत्यंत सूक्ष्मवागिरुवुदर कारण आरिहोद अग्नियंतॆ अनुभवक्कॆ सिगुवुदिल्ल. आदरॆ अवश्यवागियू अदु इरुत्तदॆ. अदरल्लि संशयवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा शरीरसंत्यागे जीवो ह्याकाशवत् स्थितः।  
@@ -210,6 +247,11 @@ Know that that heat (thus existing) is called life or the living agent.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अग्नियु प्राणगळन्नु धरिसुत्तदॆ. अदन्ने जीववॆंदु तिळि. आ अग्नियन्नु वायुवु देहदॊळगॆ धरिसिरुत्तदॆ. श्वासवु निंताग वायुविनॊंदिगॆ अग्नियू नष्टवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +284,11 @@ Know that that heat (thus existing) is called life or the living agent.
 <details><summary>Ganguli</summary>
 
 That heat which is the sustainer of the breaths, becomes extinguished in consequence of the suppression of breath. Upon that heat in the physical frame being extinguished, the frame itself loses animation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शरीरदल्लिरुव अग्नियु नष्टवादाग अचेतन शरीरवु भूमिय मेलॆ बिद्दु भूमित्ववन्नु हॊंदुत्तदॆ. अचेतन वस्तुविगॆ भूमिये आश्रयस्थानवु. सर्व स्थावर-जंगमगळ प्राणवायुवू आकाशवन्नु सेरुत्तदॆ. अग्नियू वायुवन्नु अनुसरिसि होगुत्तदॆ. हीगॆ आकाश, वायु मत्तु अग्निगळु ऒंदॆडॆ सेरिद नंतर जलतत्त्व मत्तु भूमितत्त्वगळु शवरूपदल्लि भूमिय मेलिरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -279,6 +326,13 @@ That heat which is the sustainer of the breaths, becomes extinguished in consequ
 Falling down, it is transformed into earth, for that is its ultimate destination. The breath that is in all mobile and immobile objects mingles with space, and the heat that is in them follows that breath.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि आकाशविरुवुदो अल्लि वायुविरुत्तदॆ मत्तु ऎल्लि वायुविदॆयो अल्लि अग्नियू इरुत्तदॆ. ई मूरू तत्त्वगळु निराकारवॆंदु तिळियबेकु. जल मत्तु पृथ्वि तत्त्वगळिगॆ आकारगळिवॆ.” [^bmr_12_180_180_2]
+
+[^bmr_12_180_180_2]: मूर्तिमंतः शरीरिणाम्।।   (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र खं तत्र पवनस्तत्राग्निर्यत्र मारुतः।  
@@ -308,6 +362,11 @@ Falling down, it is transformed into earth, for that is its ultimate destination
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरद्वाजनु हेळिदनु: “अनघ! ऒंदु वेळॆ देहधारिगळ शरीरदल्लि केवल अग्नि, वायु, भूमि, आकाश मत्तु जलतत्त्वगळे इरुवुदादरॆ आ शरीरगळल्लिरुव जीवद लक्षणगळेनु? अदन्नु ननगॆ हेळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -346,6 +405,11 @@ _भरद्वाजने पूछा—_ निष्पाप मुनि
 These three (viz., space, air, and tire), mingle together.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पंचभूतगळिंदाद, पंचविषयगळल्लि आसक्तियन्नु हॊंदिरुव, पंच ज्ञानेंद्रियगळन्नु हॊंदिरुव प्राणिगळ शरीरदल्लि वासिसुव जीववु ऎंथहुदु ऎन्नुवुदन्नु तिळिय बयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चात्मके पञ्चरतौ पञ्चविज्ञानचेतने ।  
@@ -370,6 +434,11 @@ These three (viz., space, air, and tire), mingle together.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रक्त-मांसगळ समूहदिंद कूडिरुव, मेधस्सु-करुळु मत्तु मूळॆगळ संचयदिंद रूपगॊंडिरुव ई शरीरवन्नु कत्तरिसिदरॆ जीववु सिगुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +476,11 @@ These three (viz., space, air, and tire), mingle together.
 The other two (viz., water and earth), exist together in the form of earth. There is wind where space is, and there is fire where wind is.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पंचभूतात्मिक शरीरदल्लि जीव ऎंब प्रत्येक वस्तु इल्ल ऎंदु तिळिदरॆ शारीरिक मत्तु मानसिक दुःखवन्नु अनुभविसुववरु यारु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यजीवं शरीरं तु पञ्चभूतसमन्वितम्।  
@@ -438,6 +512,11 @@ The other two (viz., water and earth), exist together in the form of earth. Ther
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महर्षे! जीवनु बेरॆयवरु हेळुव मातुगळन्नु किविगळिंद केळुत्तले इरुत्तानॆ. आदरॆ मनस्सु व्यग्रवायितॆंदरॆ मुंदिन मातुगळु किविगॆ केळिसुवुदे इल्ल. आदुदरिंद मनस्सिगिंतलू अतिरिक्तवाद जीवद अस्तित्ववु निरर्थकवॆंदु भाविसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणोति कथितं जीवः कर्णाभ्यां न शृणोति तत्।  
@@ -468,6 +547,11 @@ The other two (viz., water and earth), exist together in the form of earth. Ther
 They are formless, it should be known, and become endued with form only in respect of embodied creatures.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनस्सिनिंद युक्तवाद कण्णुगळिंद ऎल्लवन्नू नोडुत्तानॆ. मनस्सु व्यग्रवायितॆंदरॆ मुंदॆ काणुव दृश्यवन्नु कण्णुगळु नोडुत्तिद्दरू मनस्सु ग्रहिसुवुदे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वं पश्यति यद् दृश्यं मनोयुक्तेन चक्षुषा।  
@@ -487,6 +571,11 @@ They are formless, it should be known, and become endued with form only in respe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुनः निद्रावशनादवनु नोडुवुदिल्ल, मातनाडुवुदिल्ल, केळुवुदिल्ल, मूसुवुदिल्ल. अवनु स्पर्श-रसगळन्नू तिळियुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -511,6 +600,11 @@ They are formless, it should be known, and become endued with form only in respe
 <details><summary>Ganguli</summary>
 
 "Bharadwaja said, 'If in the physical frames of all living creatures there are heat, wind, earth, space and water, what, then, are the indications of living agent? Tell me these, O sinless one! I desire to know the nature of the life that is in the bodies of living beings,--bodies made up of the five primal elements, engaged in the five acts, endued with the five senses and possessed of animation. Upon the dissolution of the body which is a union of flesh and blood, and a mass of fat, sinews and bones, that which is the living agent cannot be seen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद ई जिज्ञासॆयुंतागुत्तदॆ – ई शरीरदल्लिरुव यारु हर्षपडुत्तारॆ मत्तु यारु क्रोधक्कॊळगागुत्तारॆ? यारिगॆ शोक मत्तु उद्वेगगळुंटागुत्तवॆ? इच्छॆ, ध्यान, द्वेष मत्तु मातुकतॆगळन्नु यारु माडुत्तारॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -551,6 +645,11 @@ They are formless, it should be known, and become endued with form only in respe
 If this body, composed of the five elements, be destitute of what is called life, who or what then is that which feels misery upon the appearance of either bodily or mental pain?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुवु हेळिदनु: “शब्द-स्पर्श-रूप-रस-गंधगळ संबंधवु मनस्सिगू इरुवुदरिंद मनस्सू पंचभूतात्मकवे आगिदॆ. मनस्सु ई तत्त्वगळिगिंतलू भिन्नवाद तत्त्ववल्ल. आदरॆ मनस्सु शरीरनिर्वाहकवल्ल. अंतरात्मनॊब्बने ई शरीरवन्नु धरिसिद्दानॆ. अवने शब्द-स्पर्श-रूप-रस-गंधगळन्नू इतर गुणगळन्नू अनुभविसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न पञ्चसाधारणमत्र किंचि-  
@@ -586,6 +685,13 @@ _भृगुजीने कहा—_ मुने! मन भी पांच
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पंचेंद्रियगळ गुणगळन्नु धरिसुव मनस्सन्नु नोडुववनु आ अंतरात्मने मत्तु अवने ई पंचभूतात्मक शरीरद संपूर्ण अवयवगळल्लि व्याप्तनागि सुख-दुःखगळन्नु अनुभविसुत्तिरुत्तानॆ. यावाग शरीरदॊडनॆ अवन संबंधवु मुरिदुहोगुत्तदॆयो आग आ शरीरक्कॆ सुख-दुःखगळ अनुभववागुवुदिल्ल[^bmr_12_180_180_3].
+
+[^bmr_12_180_180_3]: इदरिंद मनस्सिगू अतिरिक्तवागि अदर साक्षी आत्मद अस्तित्ववु स्वतः सिद्धवागुत्तदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +733,11 @@ The living agent hears what is said, with the aid of the ears. It, however, happ
 "Bhrigu said, 'The mind also is made of the five elements in common with the body. For this reason it is of no consequence with respect to the acts mentioned by thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावाग पंचभूतात्मिक शरीरदल्लि रूप, स्पर्श मत्तु उष्णद भावगळिल्लदिरुवुदो आग शरीरस्थ अग्नियु आरिहोगिरुत्तदॆ. आग जीवात्मनु शरीरवन्नु त्यजिसिदरू नाशहॊंदुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा न रूपं न स्पर्शो नोष्मभावश्च पञ्चके।  
@@ -661,6 +772,15 @@ The living agent hears what is said, with the aid of the ears. It, however, happ
 <details><summary>Ganguli</summary>
 
 Only the one internal Soul sustaineth the body.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्ववू जलमयवु. प्राणिगळ शरीरगळू जलमयवु. ई जलमय शरीरदल्लि इरुव आत्मनु मनस्सिनल्लि अभिव्यक्तनागुत्तानॆ. अवने सर्वभूतगळ मत्तु सर्वलोकगळ कर्ता ब्रह्म[^bmr_12_180_180_5]. [^bmr_12_180_180_4]
+
+[^bmr_12_180_180_5]: इल्लि मनुष्यन शरीरवे नीरु, अदरल्लि मलगिरुव शेषशायी नारायण मत्तु अवन नाभिकमलदल्लिरुव ब्रह्म  - ई कल्पनॆयु बरुत्तदॆ.
+
+[^bmr_12_180_180_4]: आपोमयमिदं सर्वमापो (गीता प्रॆस्/भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -723,6 +843,13 @@ It is he that perceives smell, taste, sound, touch and form and other properties
 Know that Soul. He is inspired with universal benevolence. He resides in the body like a drop of water in a lotus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आत्मनु सर्वलोकहितात्मकनॆंदु तिळि. अवनु प्राणिगळ शरीरदल्लि  - कमलपत्रद मेलिरुव नीरिन बिंदुवु कमलपत्रक्कॆ अंटियू अंटिकॊंडिरदंतॆ  - इरुत्तानॆ. [^bmr_12_180_180_6]
+
+[^bmr_12_180_180_6]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: आत्मा क्षेत्रज्ञ इत्युक्तः संयुक्तः प्राकृतैर्गुणैः।   तैरेव तु विनिर्मुक्तः परमात्मेत्युदाहृतः।।   अर्थात्: आत्मनु यावाग प्राकृतगुणगळिंद युक्तनागिरुत्तानो अवनु क्षेत्रज्ञ अथवा जीव ऎंदॆनिसिकॊळ्ळुत्तानॆ. प्राकृत गुणगळिंद आत्मनु मुक्तनादाग अवनु परमात्मा ऎंदु करॆयल्पडुत्तानॆ (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मानं तं विजानीहि सर्वलोकहितात्मकम्।  
@@ -753,6 +880,11 @@ Know that Soul. He is inspired with universal benevolence. He resides in the bod
 Know well that which is called Kshetrajna and which has universal benevolence. Darkness, Passion, and Goodness are the attributes of the living agent. The learned say that the Soul has Consciousness and exists with the attributes of life. The soul exerts and causes everything to exert. Persons that have a knowledge of the Soul say that the Soul is different from life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ क्षेत्रज्ञनु नित्यवू लोकहितात्मकनॆन्नुवुदॆंदु तिळि. तमो, रज मत्तु सत्त्वगळु जीवद गुणगळॆंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षेत्रज्ञं तं विजानीहि नित्यं लोकहितात्मकम्।  
@@ -779,6 +911,11 @@ Know well that which is called Kshetrajna and which has universal benevolence. D
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जीवगुणवु चेतनायुक्तवादुदु ऎंदु हेळुत्तारॆ. अदु स्वयं चलिसुत्तदॆ मत्तु शरीरद ऎल्लकडॆ चलनॆयन्नुंटुमाडुत्तदॆ. शरीरतत्त्ववन्नु तिळिदवरु क्षेत्रज्ञनाद जीवक्किंत एळु भुवनगळन्नु सृष्टिसिद परमात्मने श्रेष्ठ ऎंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -816,6 +953,11 @@ Know well that which is called Kshetrajna and which has universal benevolence. D
 It is the Supreme Soul that has created the seven worlds and sets them agoing.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देहवु नाशवादरू जीववु नाशवागुवुदिल्ल. अज्ञानिगळु मात्र जीववु मृतनादनॆंदु हेळुत्तारॆ. जीववादरो मृतदेहवन्नु त्यजिसि बेरॊंदु देहवन्नु सेरुत्तदॆ. शरीरदल्लिरुव पंचभूतगळु प्रत्येकगॊळ्ळुवुदे शरीरद नाश.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न जीवनाशोऽस्ति हि देहभेदे  
@@ -849,6 +991,11 @@ It is the Supreme Soul that has created the seven worlds and sets them agoing.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ सर्वभूतगळल्लियू आत्मनु निगूढनागि अज्ञानदिंद आवृतनागिरुत्तानॆ. तत्त्वदर्शिगळ तीक्ष्ण मत्तु सूक्ष्म बुद्धिगळिंद मात्र अवनन्नु नोडबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सर्वेषु भूतेषु गूढश्चरति संवृतः।  
@@ -879,6 +1026,11 @@ It is the Supreme Soul that has created the seven worlds and sets them agoing.
 There is no destruction of the living agent when the dissolution of the body takes place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लघुवाद आहारवन्नु सेविसुत्ता रात्रिय मॊदल मत्तु चरम प्रहरगळल्लि ध्यानयोगवन्नु अभ्यासमाडुत्ता अंतःकरणवन्नु शुद्धिमाडिकॊंड विद्वांसनु आ आत्मवन्नु साक्षात्कारमाडिकॊळ्ळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं पूर्वापररात्रेषु युञ्जानः सततं बुधः।  
@@ -902,6 +1054,11 @@ There is no destruction of the living agent when the dissolution of the body tak
 <details><summary>Ganguli</summary>
 
 Men destitute of intelligence say that it dies. That is certainly untrue. All that the living agent does is to go from one unto another body. That which is called death is only the dissolution of the body. It is thus that the Soul, wrapped in diverse forms, migrates from form to form, unseen and unnoticed by others. Persons possessed of true Knowledge behold the Soul by their keen and subtile intelligence. The man of wisdom, living on frugal fare, and with heart cleansed of all sins, devoting himself to yoga meditation, succeeds every night, before sleep and after sleep, in beholding his Soul by the aid of his Soul. In consequence of a contented heart, and by abandoning all acts good and bad, one can obtain infinite happiness by depending upon one's own Soul. The king, of fiery effulgence, residing within the mind is called the living agent.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चित्तशुद्धियाद नंतर अवनु शुभाशुभ कर्मगळिंद तन्न संबंधवन्नु कत्तरिसिकॊंडु प्रसन्नचित्तनागि आत्मस्वरूपदल्लि स्थितनागुत्तानॆ मत्तु अनंत आनंदवन्नु अनुभविसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -936,6 +1093,11 @@ It is from that Lord of everything that this creation has sprung. Even this is t
 [^g12_12_187_5_n1]: It is often said that in an advanced stage of yoga, one is enabled to behold one's Soul, or, a sort of double existence is realised in consequence of which the Soul becomes an object of internal survey to the Soul itself. Very probably, writers on yoga employ this language in a figurative sense.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समस्त शरीरगळॊळगिरुव अग्निप्रकाशस्वरूप चैतन्यवेनिदॆयो अदन्ने समष्टि जीवस्वरूप प्रजापति ऎंदु करॆयुत्तारॆ. अदे प्रजापतियिंद  ई सृष्टियुंटायितु. आध्यात्मतत्त्ववन्नु निश्चयिसिये इदन्नु हेळिद्दारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मानसोऽग्निः शरीरेषु जीव इत्यभिधीयते।  
@@ -945,6 +1107,11 @@ It is from that Lord of everything that this creation has sprung. Even this is t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 समस्त शरीरोंमें मनके भीतर रहनेवाला जो अग्निके समान प्रकाशस्वरूप चैतन्य है, उसीको समष्टि जीवस्वरूप प्रजापति कहते हैं। उसी प्रजापतिसे यह सृष्टि उत्पन्न हुई है। यह बात अध्यात्मतत्त्वका निश्चय करके कही गयी है॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि जीवस्वरूपनिरूपण ऎन्नुव नूराऎंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

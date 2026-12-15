@@ -22,6 +22,11 @@ title_full = "187 अर्जुनका लक्ष्यवेध करक
 
 अर्जुनका लक्ष्यवेध करके द्रौपदीको प्राप्त करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्राह्मणरु अर्जुननन्नु नोडि बहुविधवागि मातनाडिकॊळ्ळुवुदु (1-14). अर्जुननु मत्स्यवन्नु भेदिसलु हर्षोद्गार, युधिष्ठिरनु अवळिगळ जॊतॆ अवासदॆडॆगॆ हॊरटु होदुदु, द्रौपदियु वरमालॆयन्नु हाकि अर्जुननन्नु हिंबालिसिदुदु (15-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "187 अर्जुनका लक्ष्यवेध करक
 (Swayamvara Parva continued)
 
 "Vaisampayana continued, 'When all the monarchs had desisted from stringing that bow, the high-souled Jishnu arose from among the crowd of Brahmanas seated in that assembly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजरॆल्लरू धनुस्सन्नु सज्जिसुव कार्यदिंद हिंदॆ सरिदुकॊंड नंतर ब्राह्मणर मध्यदिंद उदारमनस्सिन जिष्णुवु ऎद्दु निंतनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +84,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And beholding Partha possessing the complexion of Indra's banner, advancing towards the bow, the principal Brahmanas shaking their deer-skins raised a loud clamour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रधनुस्सिन कांतियुक्त पार्थनु ऎद्दुदन्नु नोडि विप्रप्रमुखरॆल्लरू तम्म जिनवस्त्रगळन्नु हारिसि उद्गरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उदक्रोशन् विप्रमुख्या विधुन्वन्तोऽजिनानि च।  
@@ -97,6 +112,11 @@ And beholding Partha possessing the complexion of Indra's banner, advancing towa
 <details><summary>Ganguli</summary>
 
 And while some were displeased, there were others that were well-pleased.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु विमनसगॊंडिद्दरॆ मत्तॆ कॆलवरु मुदितरागिद्दरु; मत्तॆ कॆलवु निपुण बुद्धिजीविगळु परस्पररल्लि मातनाडिकॊंडरु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -128,6 +148,11 @@ And some there were, possessed of intelligence and foresight, who addressing one
 Some remarked, 'This handsome youth is even like the trunk of a mighty elephant, whose shoulders and arms and thighs are so well-built, who in patience looks like the Himavat, whose gait is even like that of the lion, and whose prowess seems to be like that of an elephant in rut, and who is so resolute, that it is probable that he will accomplish this feat. He has strength and resolution.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कर्ण मत्तु शल्यरंतह लोकविश्रुत, बलशालि, धनुर्वेदपरायण पार्थिवरिंदले ई धनस्सन्नु बग्गिसलु असाध्यवादाग, अस्त्र-शस्त्रगळल्लि परिणतियिल्लद, दुर्बलनागि काणुत्तिरुव ई वटुमात्रनिंद धनस्सन्नु सज्जिसलु हेगॆ शक्य, ब्राह्मणरे!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् कर्णशल्यप्रमुखैः क्षत्रियैर्लोकविश्रुतैः ।  
@@ -155,6 +180,11 @@ Some remarked, 'This handsome youth is even like the trunk of a mighty elephant,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+चपलतॆयिंद, सरियागि आलोचनॆ माडदे तॆगॆदुकॊंड ई कार्यदल्लि अवनु यशस्वियागदिद्दरॆ, ई ऎल्ल राजर मुंदॆ नावु ब्राह्मणरु अपहास्यगॊळगागलिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवहास्या भविष्यन्ति ब्राह्मणाः सर्वराजसु।  
@@ -174,6 +204,11 @@ Some remarked, 'This handsome youth is even like the trunk of a mighty elephant,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ अवनु दर्प अथवा उत्साह अथवा ब्राह्मणरमेलिरुव कीळरिमॆयिंद आ धनुस्सन्नु कट्टलु होगुत्तिद्दानॆंदादरॆ, नावु अपहास्यक्कॆ ऒळगागदिरलु, हगुरवॆनिसिकॊळ्ळदिरलु मत्तु लोकद ऎल्ल महीपतिगळ द्वेषक्कॊळगागदे इरलु अवनन्नु तडॆहिडियुवुदु ऒळ्ळॆयदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -230,6 +265,11 @@ _ब्राह्मण बोले—_ (भाइयो!) हमारी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इतररु हेळिदरु: “युवकनु उत्तमनागिद्दानॆ. गजराजन सॊंडिलिनंतॆ तोरुत्तिद्दानॆ. अवन बाहु, तॊडॆ मत्तु तोळुगळु मांसखंडगळिंद तुंबिकॊंडु गट्टियागि काणिसुत्तिवॆ मत्तु हिमालयदंतॆ अवन निलुविनल्लि धैर्यविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केचिदाहुर्युवा श्रीमान् नागराजकरोपमः ।  
@@ -253,6 +293,11 @@ _ब्राह्मण बोले—_ (भाइयो!) हमारी �
 <details><summary>Ganguli</summary>
 
 Besides, there is nothing in the three worlds that Brahmanas of all mortal men cannot accomplish. Abstaining from all food or living upon air or eating of fruits, persevering in their vows, and emaciated and weak, Brahmanas are ever strong in their own energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु कार्यदल्लि गॆल्लुत्तानॆ ऎन्नुवुदन्नु अवनल्लिरुव उत्साहवे तोरिसुत्तिदॆ. अवन शक्तियल्लि उत्साहविदॆ. इंतह समर्थ व्यक्तियु तानागिये बिट्टुहोगुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -288,6 +333,15 @@ Besides, there is nothing in the three worlds that Brahmanas of all mortal men c
 <details><summary>Ganguli</summary>
 
 One should never disregard a Brahmana whether his acts be right or wrong, by supposing him incapable of achieving any task that is great or little, or that is fraught with bliss or woe. Rama the son of Jamadagni defeated in battle, all the Kshatriyas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदल्लदे, मूरु संस्थानचारिगळल्लि ब्राह्मणरिगॆ असाध्यवाद याव कार्यवू यावुदे लोकदल्लियू कंडुबरुवुदिल्ल.
+
+केवल नीरु, वायु अथवा फलाहार सेवनॆयिंद दृढव्रत विप्ररु दुर्बलरॆनिसिदरू, अवर ब्रह्मतेजस्सिनिंद बहळ बलशालिगळागिरुत्तारॆ.
+
+अवनु ऒळ्ळॆयदन्नु अथवा कॆट्टद्दन्नु माडलि, अवनु तॊडगिरुव कार्यवु सुखकरवागिरलि दुःखकरवागिरलि अथवा दॊड्डकार्यवे आगिरलि अथवा सण्णकार्यवे आगिरलि, ब्राह्मणनन्नु अवहेळनॆ माडबारदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -383,6 +437,11 @@ Agastya by his Brahma energy drank off the fathomless ocean. Therefore, say ye, 
 Then Arjuna approached the bow and stood there like a mountain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति तम्म तम्म अभिप्रायगळन्नु हेळिकॊळ्ळुत्तिरुवाग, अर्जुननु धनुस्सिन बळि होगि अचल पर्वतदंतॆ निंतनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तेषां विलपतां विप्राणां विविधा गिरः ॥ १६ ॥  
@@ -417,6 +476,11 @@ Then Arjuna approached the bow and stood there like a mountain.
 And walking round that bow, and bending his head unto that giver of boons--the lord Isana--and remembering Krishna also, he took it up.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ परंतपनु धनुस्सन्नु सुत्तुवरिदु प्रदक्षिणॆ माडि, तलॆ बग्गिसि प्रणाममाडिदनु मत्तु संतोषदिंद अदन्नु कैयल्लि तॆगॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रणम्य शिरसा देवमीशानं वरदं प्रभुम्।  
@@ -446,6 +510,11 @@ And walking round that bow, and bending his head unto that giver of boons--the l
 <details><summary>Ganguli</summary>
 
 And that bow which Rukma, Sunitha, Vakra, Radha's son, Duryodhana, Salya, and many other kings accomplished in the science and practice of arms, could not even with great exertion, string, Arjuna, the son of Indra, that foremost of all persons endued with energy and like unto the younger brother of Indra (Vishnu) in might, strung in the twinkling of an eye.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कण्णु मुच्चि बिडुवुदरल्लि अवनु धनुस्सन्नु कट्टि, ऐदु बाणगळन्नु तॆगॆदुकॊंडु, रंध्रद मूलक लक्ष्यवन्नु भेदिसि कॆळगॆ भूमियमेलॆ रभसदिंद बीळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -521,6 +590,11 @@ And taking up the five arrows he shot the mark and caused it to fall down on the
 And the gods showered celestial flowers on the head of Partha the slayer of foes. And thousands of Brahmanas began to wave their upper garments in joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंतरिक्षदल्लि हर्षोद्गारवायितु, जनर गुंपिनल्लि महानिनादवु केळिबंदितु. शत्रुनाशिनि पार्थन नॆत्तियमेलॆ देवतॆगळु दिव्य पुष्पगळ मळॆ सुरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुष्पाणि दिव्यानि ववर्ष देवः  
@@ -547,6 +621,13 @@ And the gods showered celestial flowers on the head of Partha the slayer of foes
 <details><summary>Ganguli</summary>
 
 And all around, the monarchs who had been unsuccessful, uttered exclamations of grief and despair. And flowers were rained from the skies all over the amphitheatre. And the musicians struck up in concert. Bards and heralds began to chant in sweet tones the praises (of the hero who accomplished the feat).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तरीयगळन्नु पटदंतॆ हारिसुत्ता नॆरॆदिद्द ऎल्ल प्रेक्षकरू हाहाकारगैदरु मत्तु नभदिंद पुष्पवृष्टियायितु.
+
+वाद्यगाररु नूरारु वाद्य तूर्यगळन्नु मॊळगिसिदरु मत्तु सूत मागधरु ऎत्तर स्वरगळल्लि प्रशंसनॆगळन्नु हाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -584,6 +665,11 @@ And all around, the monarchs who had been unsuccessful, uttered exclamations of 
 And beholding Arjuna, Drupada--that slayer of foes,--was filled with joy. And the monarch desired to assist with his forces the hero if the occasion arose.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरिनिषूदन द्रुपदनु अवनन्नु नोडि संतोषगॊंडु, पार्थन रक्षणॆगॆंदु सैन्यसमेत निंतनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्‌वा द्रुपदः प्रीतो बभूव रिपुसूदनः।  
@@ -614,6 +700,11 @@ And beholding Arjuna, Drupada--that slayer of foes,--was filled with joy. And th
 <details><summary>Ganguli</summary>
 
 And when the uproar was at its height, Yudhishthira, the foremost of all virtuous men, accompanied by those first of men the twins, hastily left the amphitheatre for returning to his temporary home.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई गलाटॆयु हॆच्चागुत्तिद्दंतॆ, धर्मभृतरल्लि वरिष्ठ युधिष्ठिरनु, पुरुषोत्तम अवळिगळ जॊतॆगूडि शीघ्रवागि अवासदॆडॆगॆ हॊरटुहोदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -657,6 +748,11 @@ And when the uproar was at its height, Yudhishthira, the foremost of all virtuou
 <details><summary>Ganguli</summary>
 
 And Krishna beholding the mark shot and beholding Partha also like unto Indra himself, who had shot the mark, was filled with joy, and approached the son of Kunti with a white robe and a garland of flowers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लक्ष्यवन्नु हॊडॆदिद्दन्नु नोडि, शक्रप्रतिम पार्थनन्नु नोडि, कृष्णॆयु बिळि वरमालॆयन्नु हिडिदु, मुगुळ्नगुत्ता कुंतीसुतनॆडॆगॆ बंदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -713,6 +809,11 @@ And Krishna beholding the mark shot and beholding Partha also like unto Indra hi
 And Arjuna the accomplisher of inconceivable feats, having won Draupadi by his success in the amphitheatre, was saluted with reverence by all the Brahmanas. And he soon after left the lists followed close by her who thus became his wife.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्पर्धॆयल्लि जयवन्नु गळिसि ब्राह्मणरिंद अभिपूज्यमान, अचिंत्यकर्मनु तन्न पत्नियु अनुसरिसुत्तिद्द हागॆ रंगदिंद हॊरबंदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तामुपादाय विजित्य रङ्गे  
@@ -724,6 +825,11 @@ And Arjuna the accomplisher of inconceivable feats, having won Draupadi by his s
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अद्भुत कर्म करनेवाले अर्जुन इस प्रकार उस स्वयंवरसभामें (स्त्रीरत्न द्रौपदीको जीतकर) उसे अपने साथ ले रंगभूमिसे बाहर निकले। पत्नी द्रौपदी उनके पीछे-पीछे चल रही थी। उस समय उपस्थित ब्राह्मणोंने उनका बड़ा सत्कार किया॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि स्वयंवरपर्वदल्लि लक्ष्यछेदनदल्लि नूराऎप्पत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

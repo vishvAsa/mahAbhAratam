@@ -14,6 +14,11 @@ title_full = "226 इन्द्र और नमुचिका संवा�
 
 इन्द्र और नमुचिका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+श्रीयिंद विहीननागिद्द नमुचियॊंदिगॆ शक्रन संभाषणॆ (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "226 इन्द्र और नमुचिका संवा�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'In this connection is also cited the old narrative of the discourse between him of a hundred sacrifices and the Asura Namuchi, O Yudhishthira.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “युधिष्ठिर! ई विषयदल्लि पुरातन इतिहासवाद शतक्रतु मत्तु नमुचियर संवादवन्नु उदाहरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 When the Asura Namuchi, who was conversant with the birth and the death of all creatures, was sitting, divested of prosperity but untroubled at heart like the vast ocean in perfect stillness, Purandara addressed him these: words, 'Fallen off from thy place, bound with cords, brought under the sway of thy foes, and divested of prosperity, dost thou, O Namuchi, indulge in grief or passest thou thy days cheerfully?'
 
 "Namuchi answered, 'By indulging in such sorrow as cannot be warded off one only wastes one's body and gladdens one's foes. Then, again, no one can lighten another's sorrow by taking any portion of it upon oneself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+श्रीयिंद विहीननागिद्दरू सागरदंतॆ क्षोभॆगॊळ्ळदे गंभीरनागिद्द, मत्तु भूतगळ अभ्युदय-पराभवगळन्नु तिळिदिद्द नमुचियन्नु पुरंदरनु केळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -92,6 +107,11 @@ When the Asura Namuchi, who was conversant with the birth and the death of all c
 For these reasons, O Sakra, I do not indulge in sorrow. All this that thou seest hath one end. Indulgence in sorrow destroys personal comeliness, prosperity, life, and virtue itself, O chief of the deities!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नमुचे! श्रीयिंद विहीननागि, पाशगळिंद बंधितनागि, उच्छस्थानदिंद कॆळगुरुळि शत्रुगळ वशनागिरुव नीनु शोकिसुत्तिरुवॆयो अथवा शोकिसुत्तिल्लवो?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बद्धः पाशैशच्युतः स्थानाद् द्विषतां वशमागतः।  
@@ -122,6 +142,13 @@ For these reasons, O Sakra, I do not indulge in sorrow. All this that thou seest
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नमुचियु हेळिदनु: “शोकवन्नु तडॆयदे इद्दरॆ शरीरवु तपिसुत्तदॆ मत्तु शत्रुगळु हर्षितरागुत्तारॆ. विपत्तु बंदॊदगिदाग शोकवु याव सहायक्कू बरुवुदिल्ल. [^bmr_12_219_219_1]
+
+[^bmr_12_219_219_1]: अनिवार्येण शोकेन (गीता प्रॆस्/भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -158,6 +185,15 @@ Without doubt, suppressing that sorrow which comes upon oneself and which is bor
 One has repeatedly to reside in such wombs in which one is placed by the Ordainer. One has no choice in the matter. That person is never stupefied, who when placed in any particular condition, accepts it as that which he was ordained to be placed in. Men are affected by pleasure and pain that come by turns in course of Time. There is no personal agency (in the matter of pleasure or pain to any one). In this lies sorrow, viz., that he that dislikes sorrow regards himself as the actor. Amongst Rishis, gods, great Asuras, persons fully conversant with the three Vedas, and ascetics in the forest, who is there whom calamities do not approach?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्र! सुरेश्वर! आदुदरिंद नानु शोकिसुत्तिल्ल. एकॆंदरॆ सर्ववू अंत्यवुळ्ळवुगळु. संतापदिंद रूप मत्तु धर्मवू नाशवागुत्तदॆ. [^bmr_12_219_219_2] [^bmr_12_219_219_3]
+
+[^bmr_12_219_219_2]: संतापाद् भ्रश्यते श्रियः।   (गीता प्रॆस्/भारत दर्शन).
+
+[^bmr_12_219_219_3]: इदर नंतर ई ऒंदु अधिक श्लोकार्धविदॆ: संतापाद् भ्रश्यते चारुर्धर्मश्चैव सुरेश्वर।   (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माच्छक्र न शोचामि सर्वं ह्येवेदमन्तवत्।  
@@ -185,6 +221,11 @@ One has repeatedly to reside in such wombs in which one is placed by the Ordaine
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु तिळिदिरुववनु वैमनस्यद कारणदिंद प्राप्तवाद दुःखवन्नु दूरीकरिसि हृदयस्थनागिरुव कल्याणमय परमात्मनन्नु मनस्सिनल्लिये ध्यानिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विनीय खलु तद् दुःखमागतं वैमनस्यजम् ॥ ६ ॥  
@@ -210,6 +251,15 @@ One has repeatedly to reside in such wombs in which one is placed by the Ordaine
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषनु हेगॆ हेगॆ मनस्सिनल्लि कल्याणस्वरूप परमात्मन चिंतनॆयन्नु माडुत्तानो हागॆये अवन सर्व मनोरथगळू प्रसीदगॊळ्ळुत्तवॆ ऎन्नुवुदरल्लि संशयविल्ल. [^bmr_12_219_219_4] [^bmr_12_219_219_5]
+
+[^bmr_12_219_219_4]: यदा यदा (गीता प्रॆस्/भारत दर्शन).
+
+[^bmr_12_219_219_5]: तदा तस्य प्रसिध्यंति (गीता प्रॆस्/भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -239,6 +289,11 @@ One has repeatedly to reside in such wombs in which one is placed by the Ordaine
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शासकनु ऒब्बने इद्दानॆ. इन्नॊब्बनिल्ल. आ शासकने गर्भदल्लि मलगिरुव पुरुषनिगू शासकनु. नीरु हेगॆ इळिजारु प्रदेशद कडॆगे हरिदु होगुत्तदॆयो हागॆ शासकनु नियुक्तिगॊळिसिद हागॆये नानु नडॆयुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -270,6 +325,15 @@ One has repeatedly to reside in such wombs in which one is placed by the Ordaine
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्राणिगळ अभ्युदय-पराभवगळन्नु मत्तु गरीयसवादुदन्नु तिळिदुकॊंडिद्देनॆ. श्रेयस्सादुदु यावुदु ऎंदू तिळिदिद्देनॆ. आदरू अदरंतॆ नानु माडुत्तिल्ल. आशयगळु, धर्म मत्तु सुहृदयरल्लि मुळुगि नानु पुण्य-पापकर्मगळन्नॆसगुत्तेनॆ. नियुक्तगॊंडंतॆ नडॆयुत्तेनॆ. [^bmr_12_219_219_6] [^bmr_12_219_219_7]
+
+[^bmr_12_219_219_6]: ज्ञानाच्छ्रेयो (गीता प्रॆस्/भारत दर्शन).
+
+[^bmr_12_219_219_7]: आशासु धर्म्यासु परासु कुर्वन् (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवाभवौ त्वभिजानन् गरीयो  
@@ -292,6 +356,11 @@ One has repeatedly to reside in such wombs in which one is placed by the Ordaine
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदु यावरीतियल्लि प्राप्तवागबेको अदु आया रीतियल्लिये प्राप्तवागुत्तदॆ. हेगॆ नडॆयबेको अदु हागॆये नडॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा यथास्य प्राप्तव्यं प्राप्नोत्येव तथा तथा।  
@@ -312,6 +381,13 @@ One has repeatedly to reside in such wombs in which one is placed by the Ordaine
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विधातनु याव याव गर्भदल्लि पुनः पुनः जोडिसुत्तानो जीवनु आयाया गर्भगळल्लिये वासिसुत्तानॆ. अदरल्लि स्व-इच्छॆयॆन्नुवुदु इल्ल. [^bmr_12_219_219_8]
+
+[^bmr_12_219_219_8]: धात्रा (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र यत्रैव संयुक्तो धात्रा गर्भे पुनः पुनः।  
@@ -331,6 +407,11 @@ One has repeatedly to reside in such wombs in which one is placed by the Ordaine
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ननगेनु अवस्थॆयु बंदॊदगिदॆयो अदु आगबेकागिद्दुदे” ऎंदु सदा भाविसुववनु ऎंदू मोहगॊळ्ळुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -355,6 +436,13 @@ One has repeatedly to reside in such wombs in which one is placed by the Ordaine
 <details><summary>Ganguli</summary>
 
 Those, however, that are conversant with the Soul and that which is not-Soul never fear calamities. The person of wisdom, naturally standing immovable like Himavat, never gives way to wrath; never suffers himself to be attached to the objects of the senses; never languishes in sorrow or rejoices in happiness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मान-अपमानगळु ऒंदाद मेलॆ ऒंदरंतॆ बरुत्तिरुत्तवॆ. इवॆरडक्कू ताने कर्तनॆंदु भाविसुववनिगॆ दुःखवुंटागुत्तदॆ[^bmr_12_219_219_9].
+
+[^bmr_12_219_219_9]: पर्यायवागि बरुव कष्टगळिंद पीडितरादवरल्लि आ कष्टगळु बरदंतॆ यारू प्रतिभटिसलाररु. स्वभावतः सुखद अनंतर कष्टवू, कष्टद नंतर सुखवू पर्यायवागि बरुत्तले इरुत्तवॆ. दुःखवन्नु यारु द्वेषिसुवनो अवनु कष्टवु ऒदगिदाग आ कष्टक्कॆ ताने कर्तृवॆंदु भाविसुत्तानॆ. कर्तृत्वाभिमानवे दुःखक्कॆ कारणवागुत्तदॆ. (भारत दर्शन). कालक्रममागि प्राप्तवागुव सुख-दुःखगळ आहतक्कॊळगागुव जनर दुःखक्कॆ बेरॆ यारू दोषी अथवा अपराधियल्ल. पुरुषनु वर्तमान दुःखवन्नु द्वेषिसि तन्नन्ने अदर कर्तृवॆंदु भाविसुवुदे दुःखक्कॆ कारणवु (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -390,6 +478,11 @@ Those, however, that are conversant with the Soul and that which is not-Soul nev
 When overwhelmed with even great afflictions, such a person never gives way to grief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु, देवतॆगळु, महासुररु, मूरु वेदगळन्नु तिळिदिरुव वृद्धरु, वनदल्लिरुव मुनींद्ररु – लोकद इवरल्लि यारन्नु ताने आपत्तु आक्रमणिसुवुदिल्ल? आदरॆ परावरज्ञरु आपत्तुगळिंद भ्रांतरागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषींश्च देवांश्च महासुरांश्च  
@@ -417,6 +510,13 @@ When overwhelmed with even great afflictions, such a person never gives way to g
 <details><summary>Ganguli</summary>
 
 That person is a very superior one whom even great success cannot gladden and even dire calamities cannot afflict, and who bears pleasure and pain, and that which is between them both, with an unmoved heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पंडितनु कृद्धनागुवुदिल्ल. सज्जागुवुदू इल्ल. कुग्गुवुदिल्ल मत्तु हिग्गुवुदिल्ल. आर्थिक कष्टगळल्लियू व्यसनगळलियू शोकिसुवुदिल्ल. हिमालयदंतॆ स्थिरस्वभावदवनागिरुत्तानॆ. [^bmr_12_219_219_10]
+
+[^bmr_12_219_219_10]: नाभिपद्यते (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -456,6 +556,13 @@ Into whatever condition a person may fall, he should summon cheerfulness without
 Indeed, even thus should one drive off from one's self one's swelling grief that is born in one's mind and that is (if not dispelled) sure to give pain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परम अर्थसिद्धियन्नु हॊंदिदाग हर्षिसद, हागॆये व्यसनद कालदल्लि मोहगॊळ्ळद, सुख-दुःख मत्तु अवुगळ मध्यद अवस्थॆगळन्नु समानभावदिंद अनुभविसुव नरनु धुरंधरनु. [^bmr_12_219_219_11]
+
+[^bmr_12_219_219_11]: मोहयेत् (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमर्थसिद्धिः परमा न मोहयेत्  
@@ -479,6 +586,13 @@ Indeed, even thus should one drive off from one's self one's swelling grief that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषनु याव याव अवस्थॆगळन्नु पडॆयुत्तानो आया अवस्थॆगळल्लि परितपिसदे, संतापवन्नुंटुमाडुव मनस्सिनल्लिये वृद्धिसुव आयासकर कामनॆगळन्नु शरीरदिंद हॊरहाकबेकु. [^bmr_12_219_219_12]
+
+[^bmr_12_219_219_12]: संतापनीयं सकलं शरीरात् (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -515,6 +629,11 @@ Indeed, even thus should one drive off from one's self one's swelling grief that
 That assembly of learned persons engaged in the discussion of duties based upon both the Srutis and the Smritis is not a good assembly,--indeed, that does not deserve to be called by the name of assembly,--entering which a wicked man does not become penetrated with fear (born of his wicked deeds). That man is the foremost of his species who having dived into and enquired after righteousness succeeds in acting according to the conclusions to which he arrives. The acts of a wise man are not easily comprehensible. He that is wise, is never Stupefied when afflictions come upon him. Even if he falls away from his position like Gautama in his old age, in consequence of the direct calamity, he does not suffer himself to be stupefied.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव सभॆयल्लि मनुष्यनु भयपट्टुकॊळ्ळुवुदिल्लवो अदु सदस्सल्ल. ऒळ्ळॆय परिषत्तल्ल. सभॆयू अल्ल. सभॆयु तीर्मानिसिद धर्मतत्त्वदल्लि मुळुगि अदन्नु अनुसरिसुव पुरुषने धुरंधरनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तत्सदःसत्परिषत् सभा च सा  
@@ -538,6 +657,11 @@ That assembly of learned persons engaged in the discussion of duties based upon 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्राज्ञन कर्मगळन्नु अनुसरिसुवुदु कष्ट. एकॆंदरॆ प्राज्ञनु मोहकालदल्लि मोहितनागुवुदिल्ल. वृद्ध गौतमनु तन्न स्थानदिंद च्युतनागि अत्यंत कष्टकर आपत्तुगळन्नु पडॆद मोहितनागलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -573,6 +697,13 @@ That assembly of learned persons engaged in the discussion of duties based upon 
 By any of these, viz., mantras, strength, energy, wisdom, prowess, behaviour, conduct, or the affluence of wealth, can a person acquire that which has not been ordained to be acquired by him? What sorrow then is there for the non-acquisition of that upon which one has set one's heart?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनिगॆ दॊरॆयबारदॆंदिरुवंथहुदन्नु मंत्रदिंदागली, बल-वीर्यगळिंदागली, प्रज्ञॆ-पौरुषगळिंदागली पडॆयलिक्कागुवुदिल्ल. अदरल्लि शोकपडबेकादुदु एनिदॆ? [^bmr_12_219_219_13]
+
+[^bmr_12_219_219_13]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: न शीलेन न वृत्तेन तथा नैवार्थसंपदा।   (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मन्त्रबलवीर्येण प्रज्ञया पौरुषेण च।  
@@ -593,6 +724,11 @@ By any of these, viz., mantras, strength, energy, wisdom, prowess, behaviour, co
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कर्मानुगुणवागि हुट्टिरुव नानु हिंदॆ धातारनु विहिसिदुदन्ने अनुभविसुत्तिद्देनॆ. अदरल्लि मृत्युवु एनु माडीतु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -617,6 +753,11 @@ By any of these, viz., mantras, strength, energy, wisdom, prowess, behaviour, co
 <details><summary>Ganguli</summary>
 
 Before I was born, they that have the matter in their hands had ordained what I am to do and suffer. I am fulfilling what was thus ordained for me. What then can death do to me? One obtains only that which has been ordained to be obtained. One goes thither whither it was ordained that one is to go.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु यावुदन्नु पडॆदुकॊळ्ळबेको अदन्ने पडॆदुकॊळ्ळुत्तानॆ. ऎल्लिगॆ होगबेको अल्लिगे होगुत्तानॆ. दुःखवन्नु पडॆयबेकॆंदिद्दरॆ दुःखवन्ने पडॆयुत्तानॆ. सुखवन्नु पडॆयबेकॆंदिद्दरॆ सुखवन्ने पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -644,6 +785,11 @@ Before I was born, they that have the matter in their hands had ordained what I 
 Those sorrows and joys are obtained that are ordained to be obtained. That man who knowing this fully, does not suffer himself to be stupefied, and who is contented under both happiness and sorrow, is regarded as the foremost of his species.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु संपूर्णवागि तिळिदु सुख-दुःखगळल्लि कुशलनागि मोहगॊळ्ळद मानवनु सर्वधनेश्वरनागुत्तानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् विदित्वा कार्त्स्न्येन यो न मुह्यति मानवः।  
@@ -653,6 +799,11 @@ Those sorrows and joys are obtained that are ordained to be obtained. That man w
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यह पूर्णरूपसे जानकर जो मनुष्य कभी मोहित नहीं होता है, वह सब प्रकारके दुःखोंमें सकुशल रहता है और वही हर तरहसे धनवान् है॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि शक्रनमुचिसंवाद ऎन्नुव इन्नूराहत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

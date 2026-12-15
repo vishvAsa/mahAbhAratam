@@ -14,6 +14,11 @@ title_full = "078 युधिष्ठिरका धृतराष्ट्�
 
 युधिष्ठिरका धृतराष्ट्र आदिसे विदा लेना, विदुरका कुन्तीको अपने यहाँ रखनेका प्रस्ताव और पाण्डवोंको धर्मपूर्वक रहनेका उपदेश देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनु सभॆयल्लिद्द ऎल्लरिंद बीळ्कॊळ्ळुवुदु (1-4). विदुरनु युधिष्ठिरनिगॆ मंगळवन्नु कोरि, उपदेशगळॊंदिगॆ बीळ्कॊडुवुदु (5-20), युधिष्ठिरनु मुंदुवरॆयुवुदु (21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,13 @@ Yudhishthira said,--'I bid farewell unto all the Bharatas, unto my old grand-sir
 Vaisampayana continued,--"Overcome with shame none of those that were present there, could tell Yudhishthira anything. Within their hearts, however, they prayed for the welfare of that intelligent prince.
 
 Vidura then said,--The reverend Pritha is a princess by birth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भारतरे! वृद्ध पितामहने! राज सोमदत्त! महाराज बाह्लीक! निम्मिंद बीळ्कॊळ्ळुत्तिद्देनॆ.
+
+द्रोण, कृप, अन्य नृपरु, अश्वत्थाम, विदुर, धृतराष्ट्र, सर्व धार्तराष्ट्ररु, युयुत्सु, संजय, मत्तु सर्व सभासदरिंद बीळ्कॊंडु होगुत्तिद्देनॆ. पुनः निम्मन्नु काणुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -78,6 +90,11 @@ _युधिष्ठिर बोले—_ मैं भरतवंशके
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नाचिकॆयिंद आ संतरु युधिष्ठिरनिगॆ एनन्नू हेळलिल्ल. मनस्सिनल्लिये अवरु आ धीमंतनिगॆ कल्याणवन्नु बयसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च किंचिदथोचुस्तं ह्रिया सन्ना युधिष्ठिरम्।  
@@ -113,6 +130,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 It behoveth her not to go into the woods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “आर्यॆ राजपुत्रि सुकुमारि, वृद्धॆ, नित्यवू सुखवन्ने हॊंदिद्द पृथॆयु अरण्यक्कॆ होगबारदु.
+
+अवळु इल्लि नन्न मनॆयल्लि सत्कृतळागि वासिसुत्ताळॆ. पार्थरे! इदन्नु तिळिदु ऎल्ल रीतियल्लियू सुरक्षितरागिरि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -209,6 +233,11 @@ And, O high-souled one, order thou whatever else there is that remaineth to be d
 "Vidura replied,--'O Yudhishthira, O bull of the Bharata race, know this to be my opinion, that one that is vanquished by sinful means need not be pained by such defeat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ युधिष्ठिर! नन्निंद इदन्नु तिळिदुको. अधर्मदिंद गॆल्लल्पट्टवरु ऎंदू सोलिनिंद व्यथितरागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिर विजानीहि ममेदं भरतर्षभ।  
@@ -237,6 +266,11 @@ _विदुर बोले—_ भरतकुलभूषण युधिष
 <details><summary>Ganguli</summary>
 
 Thou knowest every rule of morality; Dhananjaya is ever victorious in battle; Bhimasena is the slayer of foes; Nakula is the gatherer of wealth; Sahadeva hath administrative talents, Dhaumya is the foremost of all conversant with the vedas; and the well-behaved Draupadi is conversant with virtue and economy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु धर्मवन्नु तिळिदिद्दीयॆ. धनंजयनु योद्धरल्लि तिळिदवनु. अरिगळन्नु कॊल्लुवुदरल्लि भीमसेननिद्दानॆ. नकुलनु संपत्तन्नु कूडिसुववनु. सहदेवनु सदॆबडियुववनु. धौम्यनु ब्रह्मविदरल्लि उत्तमनु. द्रौपदियु धर्म-अर्थगळल्लि कुशलळू धर्मचारिणियू आगिद्दाळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -279,6 +313,11 @@ Thou knowest every rule of morality; Dhananjaya is ever victorious in battle; Bh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीवु ऎल्लरू अन्योन्यरन्नु प्रीतिसुत्तीरि मत्तु अन्योन्यरल्लि प्रीतियिंद मातनाडुत्तीरि. संतुष्टराद निम्मन्नु इतररु बेरॆ माडलु साध्यविल्ल. निम्मन्नु यारु ताने द्वेषिसुवुदिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यस्य प्रियाः सर्वे तथैव प्रियदर्शनाः।  
@@ -302,6 +341,11 @@ Thou knowest every rule of morality; Dhananjaya is ever victorious in battle; Bh
 <details><summary>Ganguli</summary>
 
 Ye are attached to one another and feel delight at one another's sight and enemies can not separate you from one another, and ye are contented. Therefore, who is there that will not envy ye? O Bharata, this patient abstraction from the possession of the world will be of great benefit to thee. No foe, even if he were equal to sakra himself, will be able to stand it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अच्युत! ई ऎल्ल ऒळ्ळॆयवू निन्नल्लि ऒंदागिवॆ. याव शत्रुवू, शक्रन समनागिद्दरू अदन्नु कॊल्ललु साध्यविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -334,6 +378,11 @@ Ye are attached to one another and feel delight at one another's sight and enemi
 <details><summary>Ganguli</summary>
 
 Formerly thou wert instructed on the mountains of Himavat by Meru Savarni; in the town of Varanavata by Krishna Dwaipayana; on the cliff of Bhrigu by Rama; and on the banks of the Dhrishadwati by Sambhu himself. Thou hast also listened to the instruction of the great Rishi Asita on the hills of Anjana; and thou becamest a disciple of Bhrigu on the banks of the Kalmashi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ हिमालयदल्लिरुवाग मेरु पर्वतद सावर्णियिंद, वारणावत नगरियल्लि द्वैपायन कृष्णनिंद, भृगुतुंगदल्लि रामनिंद, दृषद्वती तीरदल्लि शंभुविनिंद उपदेशवन्नु पडॆदिद्दीयॆ. अंजनद बळि महर्षि असितनन्नू केळिद्दीयॆ. निन्न ई पुरोहित धौम्यनु ऋषिपूजित बुद्धियन्नु नीनु कळॆदुकॊळ्ळबारदॆंदु सदा नारदनन्नु काणुत्तिरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -396,6 +445,11 @@ Narada and this thy priest Dhaumya will now become thy instructors. In the matte
 O son of Pandu. thou surpassest in intelligence even Pururavas, the son of Ila; in strength, all other monarchs, and in virtue, even the Rishis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! बुद्धियल्लि नीनु पुरूरव ऐलनन्नू गॆल्लुत्तीयॆ! शक्तियल्लि अन्य राजरन्नु मत्तु धर्मद उपसेवॆयल्लि ऋषिगळन्नू गॆल्लुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा हासीः साम्पराये त्वं बुद्धिं तामृषिपूजिताम्।  
@@ -420,6 +474,11 @@ O son of Pandu. thou surpassest in intelligence even Pururavas, the son of Ila; 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जयदल्लि इंद्रनंतॆ, कोपवन्नु तडॆहिडिदुकॊळ्ळुवुदरल्लि यमनंतॆ, उदारतॆयल्लि कुबेरनंतॆ, संयमदल्लि वरुणनंतॆ मनस्सन्निडु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -449,6 +508,11 @@ O son of Pandu. thou surpassest in intelligence even Pururavas, the son of Ila; 
 <details><summary>Ganguli</summary>
 
 Therefore, resolve thou earnestly to win victory, which belongeth to Indra; to control thy wrath, which belongeth to Yama; to give in charity, which belongeth to Kuvera; and to control all passions, which belongeth to Varuna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चंद्रनिंद आत्मवन्नु, नीरिनिंद उपजीवनवन्नु, भूमियिंद क्षमॆयन्नु, समग्र तेजस्सन्नू सूर्यमंडलदिंद पडॆदुको.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -482,6 +546,11 @@ Therefore, resolve thou earnestly to win victory, which belongeth to Indra; to c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न बलवु वायुविनिंद मत्तु आत्मवु भूतगळिंद हुट्टिदॆ ऎंदु तिळि. आरोग्यवागिरु मत्तु निनगॆ मंगळवागलि. हिंदिरुगिदाग पुनः नोडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूमेः क्षमा च तेजश्च समग्रं सूर्यमण्डलात्।  
@@ -507,6 +576,11 @@ Therefore, resolve thou earnestly to win victory, which belongeth to Indra; to c
 <details><summary>Ganguli</summary>
 
 And, O Bharata, obtain thou the power of gladdening from the moon, the power of sustaining all from water; forbearance from the earth; energy from the entire solar disc; strength from the winds, and affluence from the other elements. Welfare and immunity from ailment be thine; I hope to see thee return. And, O Yudhishthira, act properly and duly in all seasons,--in those of distress--in those of difficulty,--indeed, in respect of everything, O son of Kunti, with our leave go hence. O Bharata, blessing be thine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! आपत्तिनल्लि धर्मवन्नु, अपायदल्लि अर्थवन्नु अनुसरिसि काल कालदल्लि सर्व कार्यदल्लि यथावत्तागि नडॆदुको. कौंतेय! भारत! बीळ्कॊडुत्तिद्देनॆ. सुखवन्नु हॊंदु. नीनु कृतार्थनागि सुखदिंद हिंदिरुगुवुदन्नु कायुत्तिरुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -572,6 +646,11 @@ No one can say that ye have done anything sinful before. We hope to see thee, th
 Vaisampayana continued,--"Thus addressed by Vidura, Yudhishthira the son of Pandu, of prowess incapable of being baffled, saying, 'So be it,' bowing low unto Bhishma and Drona, went away."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु केळि हागॆये आगलॆंदु हेळि सत्यविक्रम पांडव युधिष्ठिरनु भीष्म-द्रोणरन्नु नमस्करिसि मुंदुवरॆदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तथेत्युक्त्वा पाण्डवः सत्यविक्रमः ।  
@@ -581,6 +660,11 @@ Vaisampayana continued,--"Thus addressed by Vidura, Yudhishthira the son of Pand
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! विदुरके ऐसा कहनेपर सत्यपराक्रमी पाण्डुनन्दन युधिष्ठिर भीष्म और द्रोणको नमस्कार करके वहाँसे प्रस्थित हुए॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि अनुद्यूतपर्वदल्लि युधिष्ठिरवनप्रस्थान ऎन्नुव अरवत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "030 संजयकी विदाई तथा युधिष�
 
 संजयकी विदाई तथा युधिष्ठिरका संदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+संजयनु बीळ्कॊळ्ळलु युधिष्ठिरनु कौरवर कुशलवन्नु केळिदनॆंदु हेळि “कुरुगळन्नु संपूर्णवागि नाने आळुत्तेनॆ ऎंदु निन्न शरीरदल्लि हृदयवन्नु सुडुत्तिरुव ई आसॆगॆ यावुदे अर्थवू विवेकवू इल्ल. निनगॆ अप्रियवादुदन्नु माडुवंथवरु नावल्ल. शक्रपुरवन्नु नमगॆ हिंदिरुगिसु अथवा युद्धमाडु.” ऎंब संदेशवन्नु दुर्योधननिगॆ कळुहिसुवुदु (1-47).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "030 संजयकी विदाई तथा युधिष�
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'I did thee farewell, O divine ruler of men. I will now depart, O son of Pandu. Let prosperity be thine. I hope, I have not carried away by the feelings of my heart, given utterance to anything offensive.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “नरदेवदेव! पांडव! निन्निंद बीळ्कॊळ्ळुत्तेनॆ. नानु होगुत्तेनॆ. निनगॆ मंगळवागलि! नन्न ई पक्षपाती हृदयवु निन्नन्नु नोयिसुव हागॆ एनन्नू नन्निंद मातनाडिसलिल्ल ऎंदु अंदुकॊळ्ळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _संजयने कहा—_ नरदेवदेव पाण्डुन
 I would also bid farewell to Janardana, to Bhima and Arjuna, to the son of Madri, to Satyaki, and to Chekitana, and take my departure. Let peace and happiness be yours. Let all the kings look at me with eyes of affection.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनार्दननन्नू, भीमसेन-अर्जुनरन्नू, माद्रीसुतरन्नू, सात्यकियन्नू, चेकिताननन्नू बीळ्कॊंडु होगुत्तेनॆ. मंगळवू सुखवू निम्मदागलि. ऎल्ल नृपरू नन्नन्नु सौम्य दृष्टियिंद काणलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जनार्दनं भीमसेनार्जुनौ च  
@@ -104,6 +119,11 @@ I would also bid farewell to Janardana, to Bhima and Arjuna, to the son of Madri
 "Yudhishthira said, 'Permitted by us, O Sanjaya, take your leave.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “संजय! अप्पणॆयिदॆ. हॊरडु. निनगॆ मंगळवागलि. नीनु ऎंदू नम्म कुरितु कॆट्टद्दन्नु योचिसिदवनल्ल. सभासदरल्लि नीने शुद्धात्मनॆंदु अवरिगॆ मत्तु नमगॆल्लरिगू गॊत्तु,
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुज्ञातः संजय स्वस्ति गच्छ  
@@ -133,6 +153,11 @@ _युधिष्ठिर बोले—_ संजय! मैं तुम�
 Peace to thee!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! आप्त दूतनू, सुप्रियनू, कल्याणमातुळ्ळवनू, शीलवंतनू, दृष्टिवंतनू आगिद्दीयॆ. सूत संजय! नीनु मोहितनागिल्ल. विषयवन्नु इद्दहागॆ हेळिदरू नीनु सिट्टागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आप्तो दूतः संजय सुप्रियोऽसि  
@@ -160,6 +185,11 @@ Peace to thee!
 <details><summary>Ganguli</summary>
 
 O learned man, thou never thinkest ill of us. Both they and we know thee to be a person of pure heart in the midst of all in the court (of the Kurus). Besides, being an ambassador now, O Sanjaya, thou art faithful, beloved by us, of agreeable speech and excellent conduct, and well-affected towards us. Thy mind is never clouded, and even if addressed harshly thou art never moved to wrath. O Suta, thou never utterest harsh and cutting words, or those that are false or bitter. We know that thy words, free from malice, are always fraught with morality and grave import. Amongst envoys thou art the most dear to us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूत नीनु कठोरवाद मातुगळन्नाडि हृदयवन्नु चुच्चुवुदिल्ल. कटुकवागि अथवा हुळियागि संबोधिसुवुदिल्ल. सूत! निन्न मातु धर्मयुक्तवू, अर्थवत्तागियू, अहिंसायुक्तवू आगिदॆ ऎंदु ननगॆ तिळिदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -196,6 +226,11 @@ O learned man, thou never thinkest ill of us. Both they and we know thee to be a
 Beside thee, there is another, who may come here, and that is Vidura. Formerly, we always used to see thee. Thou art, indeed, a friend to us as dear as Dhananjaya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नमगॆ नीनु प्रियतमनाद दूत. निन्नन्नु बिट्टरॆ इल्लिगॆ विदुरनु बरबेकित्तु. निन्नन्नु नावु ई हिंदॆयू नोडलिल्लवे? नीनु धनंजयन समनागिरुवॆ मत्तु सखनागिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमेव नः प्रियतमोऽसि दूत  
@@ -223,6 +258,11 @@ Beside thee, there is another, who may come here, and that is Vidura. Formerly, 
 <details><summary>Ganguli</summary>
 
 Proceeding hence, O Sanjaya, with all speed, thou shouldst wait upon those Brahmanas of pure energy and devoted to study according to the Brahmacharya mode,--those, namely, that are devoted to the study of the Vedas while leading lives of mendicancy, those ascetics that habitually dwell in the woods, as also the aged ones of other classes, should all be addressed by thee in my name, O Sanjaya, and then their welfare should be enquired into by thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! इल्लिंद क्षिप्रवागि होगि विशुद्ध वीर्यरू, शरणोपपन्नरू, उत्तम कुलदल्लि जनिसिदवरू, सर्वधर्मोपपन्नरू आद अर्ह ब्राह्मणरन्नु नमस्करिसु. स्वाध्यायिगळन्नू, ब्राह्मणरन्नू, भिक्षुगळन्नू, नित्यवू वनदल्लिरुव तपस्विगळन्नू अभिवंदिसि नन्न मातिनंतॆ वृद्धर मत्तु इतरर कुशलवन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -295,6 +335,11 @@ Proceeding hence, O Sanjaya, with all speed, thou shouldst wait upon those Brahm
 O Suta, repairing unto the priest of king Dhritarashtra as also unto his preceptors and Ritwijas, thou shouldst address them and enquire after their welfare.
 
 Even amongst them that are, though not well-born at least aged, endued with energy, and possessed of good behaviour and strength, who remembering speak of us and practise according to their might even the least virtue, should first be informed of my peace, O Sanjaya, and then shouldst thou enquire after their welfare. Thou shouldst also enquire after the welfare of those that live in the kingdom carrying on trade, and those that live there filling important offices of state.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! सूत! नीनु राजा धृतराष्ट्रन पुरोहितनन्नु, अवन आचार्यनन्नू, ऋत्विजनन्नू, अवर जॊतॆगिरुववरन्नू यथार्हवागि भेटिमाडि अवर कुशलवन्नू केळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -420,6 +465,11 @@ Even amongst them that are, though not well-born at least aged, endued with ener
 Our beloved preceptor Drona, who is fully versed in morality, who is our counsellor, who had practised the Brahmacharya vow for mastering the Vedas, who once again hath made the science of weapons full and complete, and who is always graciously inclined towards us, should be greeted by thee in our name.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर नम्म प्रिय आचार्य, विधेय, अनपग, वेदवन्नु बयसि ब्रह्मचर्यवन्नु नडॆसिरुव, अस्त्रगळन्नु अवुगळ नाल्कू कालुगळन्नू पुनः प्रतिष्ठापिसिद प्रसन्न द्रोणनिगॆ यथार्हवागि अभिवादिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचार्य इष्टो नयगो विधेयो  
@@ -452,6 +502,11 @@ Our beloved preceptor Drona, who is fully versed in morality, who is our counsel
 <details><summary>Ganguli</summary>
 
 Thou shouldst also enquire into the welfare of Aswatthaman, endued with great learning, devoted to the study of the Vedas, leading the Brahmacharya mode of life, possessed of great activity, and like unto a youth of the Gandharva race, and who, besides, hath once again made the science of weapons full and complete.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर नीनु अध्ययनदल्लि निरतनागिरुव, शरणोपपन्ननाद, अस्त्रवन्नु पुनः प्रतिष्ठापिसिद, गंधर्वपुत्रनंतिरुव, तरस्वि, अश्वत्थामन कुशलवन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -488,6 +543,11 @@ Thou shouldst also enquire into the welfare of Aswatthaman, endued with great le
 Thou must also, O Sanjaya, repair to the abode of Kripa, the son of Saradwat, that mighty car-warrior and foremost of all persons having a knowledge of self, and repeatedly saluting him in my name touch his feet with thy hand.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! शारद्वतन मनॆगॆ होगि, नन्न हॆसरन्नु पुनः पुनः हेळुत्ता आ महारथिय, अस्त्रविदरल्लि श्रेष्ठ कृपन पादगळन्नु कैगळिंद मुट्टि नमस्करिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शारद्वतस्यावसथं स्म गत्वा  
@@ -515,6 +575,11 @@ Thou must also, O Sanjaya, repair to the abode of Kripa, the son of Saradwat, th
 <details><summary>Ganguli</summary>
 
 Thou shouldst also, touching his feet, represent me as hale unto that foremost of the Kurus, Bhishma, in whom are combined bravery, and abstention from injury, and asceticism, and wisdom and good behaviour, and Vedic learning, and great excellence, and firmness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारल्लि शौर्य, अक्रूरतॆ, तपस्सु, प्रज्ञाशीलतॆ, श्रुतिसत्व, धृतिगळिवॆयो आ कुरुसत्तम भीष्मन पादगळन्नु हिडिदु नन्न निवेदनॆयन्नु हेळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -546,6 +611,11 @@ Thou shouldst also, touching his feet, represent me as hale unto that foremost o
 Saluting unto also the wise, venerable, and blind king (Dhritarashtra), who possessed of great learning and reverential to the old, is the leader of the Kurus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! प्रज्ञाचक्षु, कुरुगळ प्रणीत, बहुश्रुत, वृद्धसेवी, मनीषी आ राजनिगॆ वंदिसि नन्न आरोग्यद कुरितु हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रज्ञाचक्षुर्यः प्रणेता कुरूणां  
@@ -573,6 +643,11 @@ Saluting unto also the wise, venerable, and blind king (Dhritarashtra), who poss
 <details><summary>Ganguli</summary>
 
 Thou shouldst also, O Sanjaya, enquire, O sire, about the welfare of the eldest of Dhritarashtra's sons, Suyodhana, who is wicked and ignorant and deceitful and vicious, and who now governs the entire world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! संजय! धृतराष्ट्रन ज्येष्ठ पुत्र मंदबुद्धि, मूर्ख, हठवादि, पापशील, ई ऎल्ल पृथ्वियन्नू आळुत्तिरुव सुयोधनन कुशलवन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -610,6 +685,15 @@ Thou shouldst also, O Sanjaya, enquire, O sire, about the welfare of the eldest 
 Thou shouldst also enquire about the welfare of even the wicked Dussasana, that mighty bowman and hero among the Kurus, who is the younger of Duryodhana and who possesses a character like that of his elder brother.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या संजय! अवन किरिय तम्म मंदबुद्धिय, यावागलू अवनंतॆये नडॆदुकॊळ्ळुव, महेष्वास, कुरुगळल्लिये अत्यंत शूरनाद दुःशासनन कुशलवन्नु केळु.
+
+अय्या! श्रेष्ठ कवि, ऎल्ल विषयगळल्लियू विवेकियाद, महाप्राज्ञ, सर्वधर्मोपपन्न, यारॊंदिगू ऎंदू युद्धवन्नु बयसद वैश्यापुत्र युयुत्सुविन कुशलवन्नु केळु.
+
+अय्या! कत्तरिसुवुदरल्लि मत्तु जूजिनल्लि अद्वितीयनाद, कुशल मोसगार, दाळ मत्तु पगडॆयाटगळल्लि पळगिद, जूजिन स्पर्धॆयल्लि गॆल्ललसाध्यनाद आ चित्रसेनन कुशलवन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्राता कनीयानपि तस्य मन्द-  
@@ -637,6 +721,11 @@ Thou shouldst also enquire about the welfare of even the wicked Dussasana, that 
 <details><summary>Ganguli</summary>
 
 Thou shouldst, O Sanjaya, also salute the wise chief of the Vahlikas, who always cherishes no other wish save that there should be peace among the Bharatas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू भारतर नडुवॆ शांतिय हॊरतु बेरॆ एनन्नू बयसद, बाह्लीकर हिरिय वृषभ, मनस्विगॆ मॊदलिनंतॆ प्रसन्नन्नागि नन्न नमस्कारगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -674,6 +763,11 @@ Thou shouldst, O Sanjaya, also salute the wise chief of the Vahlikas, who always
 I think, thou shouldst also worship that Somadatta who is endued with numerous excellent qualities, who is wise and possesses a merciful heart, and who from his affection for the Kurus always controls his anger towards them. The son of Somadatta is worthy of the greatest reverence among the Kurus. He is my friend and is a brother to us. A mighty bowman and the foremost of car-warriors, he is worthy in all respects.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न मतदंतॆ अनेक उत्तम गणगळिंद युक्तनागिरुव, तिळिदवनादरू निष्ठुरवागिरद, स्नेहभावदिंद सिट्टन्नु सदा सहिसिकॊळ्ळुत्तिरुव आ सोमदत्तनू पूजनीय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणैरनेकैः प्रवरैश्च युक्तो  
@@ -703,6 +797,11 @@ I think, thou shouldst also worship that Somadatta who is endued with numerous e
 Thou shouldst, O Sanjaya, enquire after his welfare along with that of his friends and counsellors. Others there are of youthful age and of consideration amongst the Kurus, who bear a relationship to us like that of sons, grandsons, and brothers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुगळल्लि सौमदत्ति भूरिश्रवनु अत्यंत अर्हनु. संजय! अवनु नन्न भ्राता मत्तु सखनू कूड. महेष्वास, रथिगळल्लि उत्तमनाद अवन, मंत्रिगळॊडनॆ, कुशलवन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्हत्तमः कुरुषु सौमदत्तिः  
@@ -730,6 +829,11 @@ Thou shouldst, O Sanjaya, enquire after his welfare along with that of his frien
 <details><summary>Ganguli</summary>
 
 Unto each of these thou must speak words which thou mayst consider suitable, enquiring, O Suta, after his welfare.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि इन्नू इतर कुरुमुख्य युवकरु, नन्न मक्कळु, मॊम्मक्कळु मत्तु सहोदररु इद्दारॆ. यावुदे रीतियल्लि अवरन्नु भेटियादरॆ नन्न कडॆयिंद अवर आरोग्यवन्नु केळुत्तीया?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -763,6 +867,11 @@ Unto each of these thou must speak words which thou mayst consider suitable, enq
 <details><summary>Ganguli</summary>
 
 Thou must also enquire about the welfare of those kings that have been assembled by Dhritarashtra's son for fighting with the Pandavas, viz., the Kekayas, the Vasatis, the Salwakas, the Amvashthas, and the leading Trigartas, and of those endued with great bravery that have come from the east, the north, the south, and the west, and of those that have come from hilly countries, in fact, of all amongst them that are not cruel and that lead good lives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! पांडवर विरुद्ध होराडलु धृतराष्ट्रनु ऒट्टुगूडिसिरुव राजर - वसातिगळु, शाल्वकरु, केकयरु, अंबष्ठरु, त्रिगर्त मुख्यरु, पूर्व-उत्तरगळ प्रमुखरु, दक्षिणद शूररु, मत्तु हागॆये पश्चिमद पार्वतेयरु, ऎल्लरू केडन्नु बयसदवरु, शील-नडतॆयुळ्ळवरु, अवरॆल्लर कुशलवन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -811,6 +920,11 @@ Thou must also enquire about the welfare of those kings that have been assembled
 Thou shouldst also represent unto all those persons who ride on elephants, and horses and cars, and who fight on foot,--that mighty host composed of honourable men,--that I am well, and then thou must enquire about their own welfare.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मावुतरिगॆ, अश्वारोहिगळिगॆ, रथिगळिगॆ, सादिनरिगॆ, पदाळुगळिगॆ, अल्लिसेरिद आर्यर महागुंपिन अवरिगॆ नानु कुशलनागिद्देनॆंदु हेळु. अवरॆल्लर कुशलवन्नू केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हस्त्यारोहा रथिनः सादिनश्च  
@@ -838,6 +952,11 @@ Thou shouldst also represent unto all those persons who ride on elephants, and h
 <details><summary>Ganguli</summary>
 
 Thou must also enquire about the welfare of those that serve the king in the matter of his revenue or as his door-keepers, or as the leaders of his troops, or as the accountants of his income and outlay, or as officers constantly occupied in looking after other important concerns.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये राजनिंद नियुक्तरागिरुव अमात्यरु, कंदायद अधिकारिगळु, सेनॆगळन्नु नडॆसुववरु, खर्चु-वॆच्चगळन्नु लॆख्कमाडुववरु, मत्तु अवन कार्यगळ कुरितु विशेषवागि चिंतिसुववरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -937,6 +1056,11 @@ Thou shouldst also ask about the welfare of Chitrasena who is unrivalled in the 
 Thou must also, O sire, enquire about the welfare of Sakuni, the king of the Gandharas, that native of the hilly country, who is unrivalled in deceitful games at dice, who enhances the pride of Dhritarashtra's son, and whose understanding naturally leads to falsehood. Thou must also enquire about the welfare of Karna, the son of Vikartana, that hero who is ready to vanquish, alone and unassisted, mounted on his car, the Pandavas whom no one dares assail in battle, that Karna who is unparalleled in deluding those that are already deluded.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! गांधारराज, शकुनि, पार्वतेय, कडियुवुदरल्लि मत्तु जूजाटदल्लि अद्वितीयनाद धार्तराष्ट्रन मानवन्नु हॆच्चिसुव आ अप्रमाणिकन कुशलवन्नू केळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गान्धारराजः शकुनिः पर्वतीयो  
@@ -966,6 +1090,11 @@ Thou must also, O sire, enquire about the welfare of Sakuni, the king of the Gan
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! सोलिसलसाध्यराद पांडवरन्नु ऒंदे रथदिंद गॆल्ललु उत्सुकनागिरुव, मोहितरन्नु मोहगॊळिसुवरल्लि अद्वितीयनाद आ वैकर्तनन कुशलवन्नु केळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1007,6 +1136,11 @@ Thou must also, O sire, enquire about the welfare of Sakuni, the king of the Gan
 Thou must also enquire about the welfare of Vidura, O sire, who alone is devoted to us, who is our instructor, who reared us, who is our father and mother and friend, whose understanding finds obstruction in nought, whose ken reaches far, and who is our counsellor.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! नम्म भक्तनागिरुव, गुरुवू, भृत्यनू, तंदॆ-तायंदिरू, स्नेहितनू आगिरुव अगाधबुद्धिय, दीर्घदर्शी मंत्रि विदुरन कुशलवन्नू केळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एव भक्तः स गुरुः स भर्ता  
@@ -1030,6 +1164,11 @@ Thou must also enquire about the welfare of Vidura, O sire, who alone is devoted
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! नमगॆ तायंदिरॆंदु तिळियल्पट्टिरुव, गुणोपपन्न वृद्धस्त्रीयरु; अवरॆल्लरन्नू ऒट्टिगे भेटिमाडि आ वृद्धस्त्रीयरिगॆ अभिवंदनॆगळन्नु ई रीति हेळु: “यार मक्कळु जीवतरागिद्दारो अवरु निम्मन्नु चॆन्नागि नोडिकॊळ्ळुत्तिद्दारॆये?” इदर नंतर अजातशत्रुवु पुत्ररॊंदिगॆ कुशलनागिद्दानॆ ऎंदु हेळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1099,6 +1238,13 @@ Thou must also salute all the aged dames and those who are known to be possessed
 Thou must tell them, O Sanjaya, these words at first,--Ye mothers of living sons, I hope, your sons comfort themselves towards you in a kindly, considerate, and worthy way.--Thou must then tell them that Yudhishthira is doing well with his sons. Those ladies, O Sanjaya, who are in the rank of our wives, thou must ask as to their welfare also addressing them in these words,--I hope, you are well-protected. I hope, your fair fame hath suffered no injury. I hope, you are dwelling within your abodes blamelessly and carefully. I hope, you are comforting yourselves towards your fathers-in-law in a kindly, praise-worthy and considerate way. You must steadily adopt such a conduct for yourselves as will help you to win your husband's favour!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! अय्या! नम्म भार्यॆयरंतिरुववरन्नु तिळिदु अवरॆल्लर कुशलवन्नू केळबेकु - “नीवॆल्लरू चॆन्नागि रक्षिसल्पट्टिरुविरे? निम्म गौरवक्कॆ एनू गायगळागलिल्ल ताने? तम्म तम्म मनॆगळल्लि अप्रमत्तरागि वासिसुत्तिद्दारॆये?
+
+निम्म अत्तॆमावंदिरॊडनॆ चॆन्नागि, नोवागदंतॆ, नडॆदुकॊळ्ळुत्तिरुविरा? पतियंदिरिगॆ अनुकूलवागुवंतह नडतॆयन्नु निम्मल्लि नॆलॆमाडिसिकॊंडिद्दीरा?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 या नो भार्याः संजय वेत्थ तत्र  
@@ -1137,6 +1283,11 @@ Thou must tell them, O Sanjaya, these words at first,--Ye mothers of living sons
 Those young ladies, O Sanjaya, who bear a relationship to us like that of your daughters-in-law, who have been brought from high families, who are possessed of merit and who are mothers of children,--thou must meet them all and tell them that Yudhishthira send his kindly greetings to them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि नम्म सॊसॆयंदिरंतिरुव गुणोपपन्न, कुलीन मक्कळ तायंदिराद युवतियरन्नु भेटियादाग युधिष्ठिरनु अवरिगॆ प्रसन्न संदेशगळन्नु कळुहिसिद्दानॆंदु हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 या नः स्नुषाः संजय वेत्थ तत्र  
@@ -1164,6 +1315,11 @@ Those young ladies, O Sanjaya, who bear a relationship to us like that of your d
 <details><summary>Ganguli</summary>
 
 Thou must, O Sanjaya, embrace the daughters of your house, and must ask them about their welfare on my behalf.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! नम्म मनॆय हॆण्णुमक्कळन्नु आलंगिसि नन्न वतियिंद अवर आरोग्यद कुरितु केळबेकु. अवरिगॆ नीनु हेळबेकु - “निम्म पतियंदिरु निम्मॊडनॆ चॆन्नागिरलि. नीवु कूड निम्म पतियंदिरिगॆ अनुकूलरागिरि. अलंकृतरागि, उत्तम वस्त्रगळन्नुट्टु, सुगंधगळन्नु तॊट्टु, शुचियागिद्दुकॊंडु सुखवन्नु भोगिसि. निम्म नोटवु चॆन्नागिरलि मातु सुखकरवागिरलि.” अय्या! नीनु मनॆय स्त्रीयर कुशलवन्नु केळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1224,6 +1380,11 @@ Thou must, O Sanjaya, embrace the daughters of your house, and must ask them abo
 Thou must tell them,--May your husbands be kindly and agreeable; may you be agreeable to your husbands; may you have ornaments and clothes and perfumery and cleanliness;
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुगळ आश्रयदल्लिरुव दासीपुत्ररिगू, दासरिगू, कुब्जरिगू, कुळ्ळरिगू नानु कुशलनागिद्देनॆंदु हेळु. अनंतर अवर आरोग्यद कुरितू केळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दास्यः स्युर्या ये च दासाः कुरूणां  
@@ -1247,6 +1408,11 @@ Thou must tell them,--May your husbands be kindly and agreeable; may you be agre
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु हिंदॆ माडुत्तिद्द वृत्तिगळल्लिये तॊडगिद्दारॆये मत्तु धार्तराष्ट्ररु अवरिगॆ मॊदलिनंतॆये कॊडुत्तिद्दारॆये? धृतराष्ट्रनु पॊरॆयुव अंगहीनरिगू, कृपणरिगू, गिड्डरिगू, वृद्धरिगू, कुरुडरिगू, मत्तु कालुगळन्नु कळॆदुकॊंडु केवल कैगळिंद कॆलसमाडबल्ल ऎल्लरिगू नन्न कुशलतॆय कुरितु हेळि नंतर अवर आरोग्यद कुरितु केळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1312,6 +1478,11 @@ may you be happy and have at your command the joys of life; may your looks be pr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“निम्म कॆट्ट जीवन दुःखदिंद भयपडबेडि. परलोकगळल्लि पापगळन्नु माडिरबहुदु. शत्रुगळन्नु निग्रहिसि सुहृदरन्नु अनुग्रहिसि नानु निमगॆ ऊट वस्त्रगळन्नित्तु तृप्तिगॊळिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा भैष्ट दुःखेन कुजीवितेन  
@@ -1341,6 +1512,11 @@ may you be happy and have at your command the joys of life; may your looks be pr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरिंद ननगॆ इन्नू उत्तम फलगळु बरुवुदिदॆ. भविष्यदल्लि ननगॆ अवु दॊरॆयुत्तवॆ ऎन्नुवुदरल्लि संशयविल्ल. नीवॆल्लरू पुनः युक्तरूपरागुत्तीरि. अदु सिद्धियादाग नृपनिगॆ तिळिसि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सन्त्येव मे ब्राह्मणेभ्यः कृतानि  
@@ -1369,6 +1545,11 @@ may you be happy and have at your command the joys of life; may your looks be pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! अनाथरागिरुव, दुर्बलरागिरुव, सर्वकालदल्लियू तम्म कुरिते चिंतिसुत्तिरुव, मूढ कृपणरॆल्लरन्नु कूड नम्म परवागि कुशलवन्नु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1412,6 +1593,11 @@ Thou must tell them,--I hope, Dhritarashtra's son still vouchsafes the same kind
 O charioteer, meeting those others, that coming from different quarters, have sought the protection of the Dhritarashtras, and in fact, all who deserve our greetings, thou shouldst also enquire about their welfare and peace. Thou shouldst also enquire about the welfare of those who have come to the Kurus of their own accord or who have been invited, as also of all the ambassadors arrived from all sides and then represent unto them that I am well. As regards the warriors that have been obtained by Dhritarashtra's son, there are none equal to them on earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतपुत्र! नाना दिक्कुगळिंद बंदु धार्तराष्ट्ररॊडनॆ सेरिद इतररिगू, नीनु नोडलु साध्यवाद ऎल्लरिगू कुशल मत्तु आरोग्यद कुरितु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये चाप्यन्ये संश्रिता धार्तराष्ट्रान्  
@@ -1435,6 +1621,11 @@ O charioteer, meeting those others, that coming from different quarters, have so
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूत! हीगॆ ऎल्ल दिक्कुगळिंदलू बंदवर, इन्नू बरुत्तिरुव राजरिगू दूतरिगू ऎल्लरिगू अवर कुशलवन्नु केळि नंतर अवरिगॆ नानु कुशलनागिद्देनॆ ऎंदु हेळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1463,6 +1654,11 @@ O charioteer, meeting those others, that coming from different quarters, have so
 <details><summary>Ganguli</summary>
 
 Virtue, however, is eternal, and virtue is my power for the destruction of my enemies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धार्तराष्ट्ररिगॆ दॊरकिरुव योधकरंथवरु बेरॆ यारू भूमियल्लिल्ल. आदरॆ धर्मवु नित्य मत्तु धर्मवे शत्रुगळन्नु नाशपडिसलु नन्नल्लिरुव महाबल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1503,6 +1699,11 @@ Virtue, however, is eternal, and virtue is my power for the destruction of my en
 Thou shouldst, O Sanjaya, also represent unto Suyodhana, the son of Dhritarashtra, the following,--That desire of thine which torments thy heart, viz., the desire of ruling the Kurus without a rival, is very unreasonable. It had no justification. As for ourselves, we will never act in such a way as to do anything that may be disagreeable to thee! O foremost of heroes anwng the Bharatas, either give me lack my own Indraprastha or fight with me!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! नन्न ई मातन्नु धार्तराष्ट्र सुयोधननिगॆ पुनः पुनः केळिसबेकु: “कुरुगळन्नु संपूर्णवागि नाने आळुत्तेनॆ ऎंदु निन्न शरीरदल्लि हृदयवन्नु सुडुत्तिरुव ई आसॆगॆ यावुदे अर्थवू विवेकवू इल्ल. निनगॆ अप्रियवादुदन्नु माडुवंथवरु नावल्ल. वीर! भारत मुख्य! शक्रपुरवन्नु नमगॆ हिंदिरुगिसु अथवा युद्धमाडु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं पुनर्वचनं धार्तराष्ट्रं  
@@ -1518,6 +1719,11 @@ Thou shouldst, O Sanjaya, also represent unto Suyodhana, the son of Dhritarashtr
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 संजय! दुर्योधनको तुम मेरी यह बात पुनः सुना देना—‘तुम्हारे शरीरके भीतर मनमें जो यह अभिलाषा उत्पन्न हुई है कि मैं कौरवोंका निष्कण्टक राज्य करूँ, वह तुम्हारे हृदयको पीड़ा-मात्र दे रही है। उसकी सिद्धिका कोई उपाय नहीं है। हम ऐसे पौरुषहीन नहीं हैं कि तुम्हारा यह प्रिय कार्य होने दें। भरतवंशके प्रमुख वीर! तुम इन्द्रप्रस्थपुरी फिर मुझे ही लौटा दो अथवा युद्ध करो’॥४८-४९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि संजययान पर्वदल्लि युधिष्ठिरसंदेशदल्लि मूवत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

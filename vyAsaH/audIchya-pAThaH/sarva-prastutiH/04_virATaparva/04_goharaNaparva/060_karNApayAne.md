@@ -14,6 +14,11 @@ title_full = "060 अर्जुन और कर्णका संवाद �
 
 अर्जुन और कर्णका संवाद तथा कर्णका अर्जुनसे हारकर भागना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+रणरंगदल्लि ऎदुराद कर्णार्जुनर संवाद (1-14). अर्जुनन बाणद हॊडॆतद वेदनॆयन्नु तडॆयलारदे कर्णनु रणदिंद ओडि होदुदु (15-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "060 अर्जुन और कर्णका संवाद �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “कर्ण! युद्धदल्लि ननगॆ सरिसमानरिल्ल ऎंदु नीनु सभॆय नडुवॆ बहळ मातुगळिंद जंब कॊच्चिदॆयल्ल! आ कालवु इदो बंदिदॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -85,6 +95,11 @@ _अर्जुन बोले—_ कर्ण! पहले कौरवो�
 "Arjuna said, 'The time, O Karna, hath now come for making good thy loquacious boast in the midst of the assembly, viz., that there is none equal to thee in fight. Today, O Karna, contending with me in terrible conflict, thou shalt know thy own strength, and shalt no longer disregard others. Abandoning good breeding, thou hadst uttered many harsh words, but this that thou endeavourest to do, is, I think, exceedingly difficult.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु धर्मवन्नु संपूर्णवागि तॊरॆदु कठिण मातुगळन्नाडिदॆ. नीनु माडबयसुत्तिरुव ई कार्यवु निनगॆ दुष्करवॆंदु भाविसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवोचः परुषा वाचो धर्ममुत्सृज्य केवलम्।  
@@ -116,6 +131,11 @@ _अर्जुन बोले—_ कर्ण! पहले कौरवो�
 Do thou now, O Radha's son, contending with me in the sight of the Kurus, make good what thou hadst said before in disregard of myself. Thou who hadst witnessed Panchala's princess outraged by villains in the midst of the court, do thou now reap the fruit of that act of thine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्ण! नन्नन्नु ऎदुरिसुव मुन्नवे कौरवर नडुवॆ नीनु एनो आडिद्दॆयल्ल. अदन्नीग नन्नॊडनॆ माडि तोरिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् त्वया कथितं पूर्वं मामनासाद्य किंचन।  
@@ -135,6 +155,11 @@ Do thou now, O Radha's son, contending with me in the sight of the Kurus, make g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सभॆयल्लि द्रौपदियु दुरात्मरिंद क्लेशगॊंडिदुदन्नु नीनु नोडिदॆ. अदर फलवन्नीग संपूर्णवागि अनुभविसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +184,11 @@ Do thou now, O Radha's son, contending with me in the sight of the Kurus, make g
 <details><summary>Ganguli</summary>
 
 Fettered by the bonds of morality before, I desisted from vengeance then. Behold now, O son of Radha, the fruit of that wrath in conflict at hand. O wicked wight, we have suffered much misery in that forest for full twelve; years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्ण! हिंदॆ नानु धर्मपाशक्कॆ कट्टुबिद्दु सहिसिकॊंड कोपद गॆलुवन्नु ईग युद्धदल्लि नोडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -206,6 +236,11 @@ Fettered by the bonds of morality before, I desisted from vengeance then. Behold
 Reap thou today the fruits of our concentrated vengeance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बा कर्ण! नन्नॊडनॆ युद्धमाडलु ऒप्पिको! कौरवरॆल्लरू सैनिकर सहित प्रेक्षकरागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एहि कर्ण मया सार्धं प्रतियुध्यस्व सङ्गरे।  
@@ -238,6 +273,11 @@ Come, O Karna, cope with me in battle. Let these thy Kaurava warriors witness th
 "Vaisampayana continued, 'Having said these words unto Karna, the invincible Vibhatsu rushed at him and charged a volley, of shafts capable of penetrating through a coat of mail. But that mighty car-warrior, Karna, received with great alacrity that discharge with an arrowy shower of his own, heavy as the downpour of the clouds. And that fierce volley of arrows covered all sides and severally pierced the steeds and arms and leathern fences of the combatants. And incapable of putting up with that assault, Arjuna cut off the strings of Karna's quiver by means of a straight and sharp arrow. Thereupon, taking out from his quiver another arrow, Karna pierced the Pandava in the hand at which the latter's hold of the bow was loosened. And then the mighty-armed Partha cut off Karna's bow into fragments. And Karna replied by hurling a dart at his adversary, but Arjuna cut it off by means of his arrows. And then the warriors that followed the son of Radha rushed in crowds at Arjuna, but Partha sent them all to the abode of Yama by means of arrows shot from the Gandiva. And Vibhatsu slew the steeds of Karna by means of sharp and tough arrows shot from the bow-string drawn to the ear, and deprived of life they dropped down on the ground. And taking another sharp and blazing arrow endued with great energy, the mighty son of Kunti pierced the breast of Kama. And that arrow, cleaving through his mail, penetrated into his body. And at this, Karna's vision was obscured and his senses left him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “पार्थ! मातिनल्लि आडिदुदन्नु कार्यदल्लि माडितोरु. कार्यवु मातिगिंत मिगिलागिदुदॆंदु लोकप्रसिद्धवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रवीषि वाचा यत् पार्थ कर्मणा तत् समाचर।  
@@ -262,6 +302,11 @@ _कर्णने कहा—_ कुन्तीपुत्र! तू म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! निन्न हेडितनवन्नु नोडि हिंदॆ नीनु कोपवन्नु सहिसिकॊंडिद्दुदु अशक्तियिंद ऎंदु ननगन्निसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -288,6 +333,11 @@ _कर्णने कहा—_ कुन्तीपुत्र! तू म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मपाशक्कॆ बद्धनागि हिंदॆ नीनु कोपवन्नु सहिसिकॊंडिद्दॆयादरॆ ईगलू नीनु अदेरीति बद्धनागिद्दीयॆ. आदरॆ नीनु स्वतंत्रनॆंदु भाविसिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मपाशनिबद्धेन यत् त्वया मर्षितं पुरा।  
@@ -307,6 +357,11 @@ _कर्णने कहा—_ कुन्तीपुत्र! तू म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु हेळिदंतॆ वनदल्लि वासमाडिद्द पक्षदल्लि, धर्मार्थविद क्लेशपीडित नीनु हेगॆतानॆ प्रतिज्ञॆयन्नु मुरियबयसुवॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -328,6 +383,11 @@ _कर्णने कहा—_ कुन्तीपुत्र! तू म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! स्वयं देवेंद्रने निनगागि युद्धमाडिदरू गॆल्ललिरुव ननगॆ स्वल्पवू व्यथॆयिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि शक्रः स्वयं पार्थ युध्यते तव कारणात्।  
@@ -347,6 +407,11 @@ _कर्णने कहा—_ कुन्तीपुत्र! तू म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुन! निन्न ई बयकॆ शीघ्रदल्लि ईडेरलि. नीनीग नन्नॊडनॆ होराडुत्तीयॆ मत्तु नन्न बलवन्नु नोडुत्तीयॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -373,6 +438,11 @@ _कर्णने कहा—_ कुन्तीपुत्र! तू म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “राधेय! ईगताने नीनु नन्नॊडनॆ होराडुत्तिद्दु युद्धदिंद ओडिहोगिद्दॆ. आद्दरिंदले नीनु इन्नू बदुकिद्दीयॆ. निन्न तम्मनादरो हतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदानीमेव तावत् त्वमपयातो रणान्मम।  
@@ -392,6 +462,11 @@ _अर्जुन बोले—_ राधापुत्र! अभी क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनल्लदॆ मत्त्यारु ताने तन्न तम्मनन्नु कॊल्लिसि रणरंगवन्नु बिट्टु ओडिहोगि नंतर सत्पुरुषर नडुवॆ निंतु हीगॆ मातनाडियानु?””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -418,6 +493,11 @@ _अर्जुन बोले—_ राधापुत्र! अभी क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “सोलिल्लद अर्जुननु कर्णनिगॆ हीगॆ नुडियुत्तले, कवचवन्नु भेदिसुवंत बाणगळन्नु बिडुत्ता मुन्नुग्गिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति कर्णं ब्रुवन्नेव बीभत्सुरपराजितः।  
@@ -437,6 +517,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अग्निज्वालॆगळंतह आ बाणगळन्नु कर्णनु मळॆगरॆयुव मोडगळंतिद्द दॊड्ड शरवर्षदिंद ऎदुरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -459,6 +544,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+घोररूपि बाणसमूहगळु ऎल्लॆडॆयल्लियू बिद्दु, कुदुरॆगळन्नू, तोळुगळन्नू, कैगवसुगळन्नू बेरॆबेरॆयागि भेदिसिदवु.
+
+सहिसलारद अर्जुननु हरित तुदियुळ्ळ मत्तु नेर्पडिसिद गिण्णुगळ बाणदिंद कर्णन बत्तळिकॆय दारवन्नु कत्तरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -487,6 +579,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग कर्णनु बत्तळिकॆयिंद बेरॆ बाणगळन्नु तॆगॆदुकॊंडु अर्जुनन कैगॆ हॊडॆदनु. अर्जुनन मुष्टि सडिलवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपासङ्गादुपादाय कर्णो बाणानथापरान् ।  
@@ -512,6 +609,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक महाबाहु पार्थनु कर्णन बिल्लन्नु तुंडरिसिदनु. अवनु शक्त्यायुधवन्नु प्रयोगिसलु, पार्थनु अदन्नु बाणगळिंद कत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पार्थो महाबाहुः कर्णस्य धनुरच्छिनत्।  
@@ -532,6 +634,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर कर्णन बहुमंदि अनुचररु अवन मेलेरि बंदरु. अवनु अवरन्नु गांडीवदिंद बिट्ट बाणगळिंद यमसदनक्कॆ अट्टिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽनुपेतुर्बहवो राधेयस्य पदानुगाः ।  
@@ -551,6 +658,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अर्जुननु तीक्ष्ण परिणामकारि बाणगळन्नु किवियवरॆगू ऎळॆदु बिट्टु कर्णन कुदुरॆगळिगॆ हॊडॆयलु, अवु हतवागि नॆलदमेलॆ बिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -578,6 +690,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग वीर्यशालि महाभुज अर्जुननु ज्वलिसुव मत्तॊंदु तीक्ष्ण बाणदिंद कर्णन ऎदॆगॆ हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथापरेण बाणेन ज्वलितेन महौजसा।  
@@ -601,6 +718,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And regaining consciousness, he felt a great pain, and leaving the combat fled in a northernly direction.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ बाणवु अवन कवचवन्नु भेदिसि शरीरवन्नु हॊक्कितु. आग कत्तलॆ कविद अवनिगॆ एनॊंदू तिळियदायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -628,6 +750,11 @@ And regaining consciousness, he felt a great pain, and leaving the combat fled i
 And at this, the mighty car-warrior Arjuna and Uttara, both began to address him contumely.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गाढवेदनॆयिंद अवनु युद्धवन्नु त्यजिसि उत्तरक्कॆ ओडिहोदनु. आग महारथ अर्जुननू उत्तरनू धिक्कारहाकिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गाढवेदनो हित्वा रणं प्रायादुदङ्‌मुखः।  
@@ -637,6 +764,11 @@ And at this, the mighty car-warrior Arjuna and Uttara, both began to address him
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कर्णको उस चोटसे बड़ी भारी वेदना हुई और वह युद्धभूमिको छोड़कर उत्तर दिशाकी ओर भागा। यह देख अर्जुन और उत्तर दोनों महारथी जोर-जोरसे सिंहनाद करने लगे॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि उत्तरगोग्रहदल्लि कर्णापयानदल्लि ऐवत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

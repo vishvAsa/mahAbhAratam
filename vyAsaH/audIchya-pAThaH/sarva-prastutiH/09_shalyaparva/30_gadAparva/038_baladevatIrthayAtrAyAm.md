@@ -14,6 +14,11 @@ title_full = "038 सप्तसारस्वततीर्थकी उत�
 
 सप्तसारस्वततीर्थकी उत्पत्ति, महिमा और मंकणक मुनिका चरित्र
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सप्तसारस्वत वर्णनॆ (1-28). मंकणकन कथॆ (29-50).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "038 सप्तसारस्वततीर्थकी उत�
 <details><summary>Ganguli</summary>
 
 Janamejaya said, "Why was that tirtha called Sapta-Saraswat? Who was the ascetic Mankanaka? How did that adorable one become crowned with success? What were his vows and observances?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “भगवान्! सप्तसारस्वतवु याव कारणदिंदायितु? मंकणक मुनियु यारु? अवनु हेगॆ सिद्धनादनु? अवनु याव नियमगळन्नु अनुसरिसुत्तिद्दनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _जनमेजयने पूछा—_ विप्रवर! सप्त�
 In whose race was he born? What books did that best of regenerate ones study? I desire to hear all this, O foremost of regenerate ones!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! अवनु याव वंशदल्लि हुट्टिद्दनु? अवनु एनन्नु तिळिदुकॊंडिद्दनु? द्विजसत्तम! इदर कुरितु विधिवत्तागि केळलु बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्य वंशे समुत्पन्नः किं चाधीतं द्विजोत्तम।  
@@ -94,6 +109,11 @@ In whose race was he born? What books did that best of regenerate ones study? I 
 Vaishampayana said, "O king, the seven Sarasvatis cover this universe! Whithersoever the Sarasvati was summoned by persons of great energy, thither she made her appearance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! इडी जगत्ते सप्त सरस्वतियरिंद व्याप्तवागिदॆ. एकॆंदरॆ तपोबलरु करॆदल्लियॆल्ल सरस्वतियु होगुत्तिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजन् सप्त सरस्वत्यो याभिर्व्याप्तमिदं जगत्।  
@@ -117,6 +137,11 @@ _वैशम्पायनजीने कहा—_ राजन्! सर�
 <details><summary>Ganguli</summary>
 
 These are the seven forms of the Sarasvati: Suprava, Kanchanakshi, Visala, Manorama, Oghavati, Surenu, and Vimalodaka. The Supreme Grandsire had at one time performed a great sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆ होगुवाग सरस्वतियु ई एळु नामधेयगळन्नु पडॆदळु: सुप्रभा, कांचनाक्षी, विशाला, मनोह्रद, ओघवती, सुवेणु मत्तु विमलोदक.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -152,6 +177,13 @@ These are the seven forms of the Sarasvati: Suprava, Kanchanakshi, Visala, Manor
 While that sacrifice was in course of performance on the ground selected, many regenerate ones crowned with ascetic success came there. The spot resounded with the recitation of sacred hymns and the chanting of the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीतलदल्लि पितामह ब्रह्मन महा यज्ञवु नडॆयुत्तित्तु. आ विशाल यज्ञवाटियल्लि द्विजातियवरु सेरिकॊंडिद्दरु.
+
+पुण्याह घोषगळिंद, विमल वेद निनादगळिंद मत्तु देवतॆगळु यज्ञविधिगळल्लि तोरिसिद उत्साहगळिंद आ यज्ञवाटियु तुंबिहोगित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहस्य महतो वर्तमाने महामखे।  
@@ -179,6 +211,11 @@ While that sacrifice was in course of performance on the ground selected, many r
 In the matter of those sacrificial rites, the very gods lost their coolness (so grand were the preparations).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! प्रपितामहनु यजमाननागि दीक्षितनागिद्द आ सत्रदल्लि सर्वकामनॆगळू पूर्णगॊळ्ळुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र चैव महाराज दीक्षिते प्रपितामहे।  
@@ -202,6 +239,11 @@ In the matter of those sacrificial rites, the very gods lost their coolness (so 
 <details><summary>Ganguli</summary>
 
 There, O monarch, while the Grandsire was installed in the sacrifice and was performing the grand ceremony capable of bestowing prosperity and every wish, many notable ones conversant with righteousness and profit were present. As soon as they thought of the articles of which they stood in need, these, O monarch, immediately appeared before the regenerate ones (among the guests) that came there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! मनस्सिनल्लि चिंतिसिद धर्मार्थ कुशलगळॆल्लवू द्विजातियवर बळि बंदु ऎद्दु निल्लुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -229,6 +271,11 @@ There, O monarch, while the Grandsire was installed in the sacrifice and was per
 The Gandharvas sang and the diverse tribes of Apsaras danced.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि गंधर्वरु हाडुत्तिद्दरु. अप्सरगणगळु नर्तिसुत्तिद्दवु. दिव्य वाद्यगळन्नु हितकरवागि बारिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जगुश्च तत्र गन्धर्वा ननृतुश्चाप्सरोगणाः।  
@@ -252,6 +299,11 @@ The Gandharvas sang and the diverse tribes of Apsaras danced.
 <details><summary>Ganguli</summary>
 
 And they played upon many celestial instruments all the time. The wealth of provisions procured in that sacrifice satisfied the very gods. What shall I say then of human beings? The very celestials became filled with wonder!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ यज्ञद वैभवदिंद तृप्तरागि देवतॆगळू कूड परम विस्मितरादरु. इन्नु मनुष्य योनियल्लि हुट्टिदवर विषयदल्लि एनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -286,6 +338,11 @@ And they played upon many celestial instruments all the time. The wealth of prov
 During the continuance of that sacrifice at Pushkara and in the presence of the Grandsire, the Rishis, O king, said, 'This sacrifice cannot be said to possess high attributes, since that foremost of rivers, Sarasvati, is not to be seen here!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! पुष्करदल्लि पितामहन आ महायज्ञवु नडॆयुत्तिरुवाग ऋषिगळु “नदिश्रेष्ठे सरस्वतियु इल्ल काणिसुवुदिल्लवादुदरिंद ई यज्ञद महाफलवु उंटागिल्ल!” ऎंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्तमाने तथा यज्ञे पुष्करस्थे पितामहे।  
@@ -318,6 +375,11 @@ During the continuance of that sacrifice at Pushkara and in the presence of the 
 Hearing these words, the divine Brahman cheerfully thought of Sarasvati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु केळि प्रीतनाद भगवाननु सरस्वतियन्नु स्मरिसिदनु. राजेंद्र! पुष्करदल्लि पितामहन यागदल्लि करॆयल्पट्ट सरस्वतियु सुप्रभा ऎंब हॆसरिनवळादळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा भगवान् प्रीतः सस्माराथ सरस्वतीम् ॥ १२ ॥  
@@ -348,6 +410,11 @@ Hearing these words, the divine Brahman cheerfully thought of Sarasvati.
 <details><summary>Ganguli</summary>
 
 Summoned at Pushkara by the Grandsire engaged in the performance of a sacrifice, Sarasvati, O king, appeared there, under the name of Suprava.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेगयुक्तळाद सरस्वतियन्नु नोडि मुनिगळु तुष्टरागि पितामहन आ क्रतुवु बहळ मान्यतॆयुळ्ळद्दु ऎंदु गौरविसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -384,6 +451,11 @@ Summoned at Pushkara by the Grandsire engaged in the performance of a sacrifice,
 Beholding Sarasvati quickly pay that regard to the Grandsire, the Munis esteemed that sacrifice highly. Even thus that foremost of rivers, the Sarasvati, made her appearance at Pushkara for the sake of the Grandsire and for gratifying the Munis. (At another time), O king, many Munis, mustering together at Naimisha, took up their residence there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ सरितश्रेष्ठॆ सरस्वतियु पितामहनिगागि मत्तु ऋषिगळ संतृप्तिगागि पुष्करदल्लि काणिसिकॊंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेषा सरिच्छ्रेष्ठा पुष्करेषु सरस्वती।  
@@ -409,6 +481,11 @@ Beholding Sarasvati quickly pay that regard to the Grandsire, the Munis esteemed
 Delightful disquisition occurred among them, O king, about the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! जनेश्वर! नैमिषदल्लि समागमिसिद्द मुनिगळ मध्यॆ वेदद कुरितु विचित्र चर्चॆगळु नडॆदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैमिषे मुनयो राजन् समागम्य समासते।  
@@ -432,6 +509,11 @@ Delightful disquisition occurred among them, O king, about the Vedas.
 <details><summary>Ganguli</summary>
 
 There where those Munis, conversant with diverse scriptures, took up their abode, there they thought of the Sarasvati.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिद्द नाना स्वाध्यायगळन्नु तिळिदुकॊंडिद्द मुनिगळु ऒंदागि सरस्वतियन्नु स्मरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -463,6 +545,11 @@ There where those Munis, conversant with diverse scriptures, took up their abode
 <details><summary>Ganguli</summary>
 
 Thus thought of, O monarch, by those Rishis performing a sacrifice, the highly blessed and sacred Sarasvati, for rendering assistance, O king, to those high-souled Munis assembled together, made her appearance at Naimisha and came to be called Kanchanakshi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! राजेंद्र! सेरि सत्रदल्लि तॊडगिद्द महात्मरु ध्यानिसलु अवर सहायार्थवागि पुण्यॆ महाभागॆ सरस्वतियु अल्लिगॆ बंदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -497,6 +584,11 @@ Thus thought of, O monarch, by those Rishis performing a sacrifice, the highly b
 That foremost of rivers, worshipped by all, thus came there, O Bharata!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! नैमिषदल्लि सत्रयाजि मुनिगळ बळि आगमिसिद सरितश्रेष्ठॆयु कांचनाक्षी ऎंदु पूजितळादळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैमिषे काञ्चनाक्षी तु मुनीनां सत्रयाजिनाम् ॥ १९ ॥  
@@ -529,6 +621,11 @@ That foremost of rivers, worshipped by all, thus came there, O Bharata!
 While (king) Gaya was engaged in the performance of a great sacrifice at Gaya, the foremost of rivers, Sarasvati, summoned at Gaya's sacrifice (made her appearance there).
 
 The Rishis of rigid vows that were there, named this form of hers at Gaya as Visala.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गयद राज गयनू कूड महाक्रतु गययज्ञदल्लि सरितश्रेष्ठॆ सरस्वतियन्नु आह्वानिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -570,6 +667,13 @@ The Rishis of rigid vows that were there, named this form of hers at Gaya as Vis
 That river of swift current flows from the sides of the Himavat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिमवत्पर्वतद तप्पलिनल्लि हुट्टिद आ शीघ्रगामिनी नदिगॆ गयॆयल्लि संशितव्रत ऋषिगळु विशाला ऎंदु करॆदरु.
+
+भारत! औद्धालकनु यज्ञवन्नु याजिसुत्तिद्दाग अल्लिगॆ ऎल्लकडॆगळिंद आगमिसिद मुनिगळ मंडलवु सेरित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरित् सा हिमवत्पार्श्वात् प्रस्रुता शीघ्रगामिनी।  
@@ -595,6 +699,11 @@ That river of swift current flows from the sides of the Himavat.
 <details><summary>Ganguli</summary>
 
 Auddalaka had also, O Bharata, performed a sacrifice. A large concourse of Munis had been gathered there. It was on that sacred region, the northern part of Kosala, O king, that the sacrifice of high-souled Auddalaka was performed. Before Auddalaka began his sacrifice, he had thought of the Sarasvati. That foremost of rivers came to that region for the sake of those Rishis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! कोसलद पुण्य उत्तर भागदल्लि महात्म औद्दालकनु यज्ञद मॊदलु सरस्वतियन्नु ध्यानिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -632,6 +741,11 @@ Auddalaka had also, O Bharata, performed a sacrifice. A large concourse of Munis
 Worshipped by all those Munis clad in barks and deer-skins she became known by the name of Manorama, as those Rishis mentally called her.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळ कारणदिंद अल्लिगैतंद सरिश्रेष्ठॆयु वल्कल-जिनधारी मुनिगणगळिंद पूजिसल्पट्टु अवर मनस्सन्नु अपहरिसिदुदक्कागि मनोह्रदा ऎंदु विख्यातळादळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूज्यमाना मुनिगणैर्वल्कलाजिनसंवृतैः ।  
@@ -662,6 +776,11 @@ Worshipped by all those Munis clad in barks and deer-skins she became known by t
 <details><summary>Ganguli</summary>
 
 While, again, the high-souled Kuru was engaged in a sacrifice at Kurukshetra, that foremost of rivers, the highly blessed Sarasvati, made her appearance there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजर्षिसेवित पुण्य ऋषभद्वीपदल्लि अवळु सुवेणुवॆनिसिदळु. महात्म कुरुवु यजमाननागिद्द कुरुक्षेत्रक्कॆ सरितश्रेष्ठॆ महाभागॆ सरस्वतियु हरिदुबंदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -703,6 +822,11 @@ While, again, the high-souled Kuru was engaged in a sacrifice at Kurukshetra, th
 Summoned, O monarch, by the high-souled Vasishtha (who assisted Kuru in his sacrifice), the Sarasvati, full of celestial water appeared at Kurukshetra under the name of Oghavati. Daksha at one time performed a sacrifice at the source of Ganga. The Sarasvati appeared there under the name of the fast-flowing Surenu. Once again, while Brahman was engaged in a sacrifice on the sacred forest of the Himavat mountains, the adorable Sarasvati, summoned (by him), appeared there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! कुरुक्षेत्रदल्लि आ दिव्यनदी सरस्वतियन्नु महात्म वसिष्ठनु ओघवति ऎंदु करॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ओघवत्यपि राजेन्द्र वसिष्ठेन महात्मना ॥ २७ ॥  
@@ -733,6 +857,11 @@ Summoned, O monarch, by the high-souled Vasishtha (who assisted Kuru in his sacr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गंगाद्वारदल्लि दक्षनु यज्ञमाडुत्तिरुवाग यजमाननागिद्द दक्षब्रह्मनु करॆयलु भगवतियु पुण्य हैमवत गिरिगळिंद विमलोदॆयागि अल्लिगॆ हरिदुबंदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमलोदा भगवती ब्रह्मणा यजता पुनः ॥ २९ ॥  
@@ -762,6 +891,11 @@ Summoned, O monarch, by the high-souled Vasishtha (who assisted Kuru in his sacr
 <details><summary>Ganguli</summary>
 
 All these seven forms then came and joined together in that tirtha where Baladeva came.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ तीर्थदल्लि ऒंदागि सेरि, अल्लिंद मुंदॆ अदु सप्तसारस्वत तीर्थवॆंदु भुवियल्लि प्रसिद्धवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -795,6 +929,11 @@ All these seven forms then came and joined together in that tirtha where Baladev
 And because the seven mingled together at that spot, therefore is that tirtha known on Earth by the name of Sapta Sarasvati. Thus have I told thee of the seven Sarasvatis, according to their names. I have also told thee of the sacred tirtha called Sapta Saraswat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सरस्वतिय एळु नामगळन्नू सप्तसारस्वतवॆंदु प्रख्यातवाद पुण्य तीर्थद कुरितू हेळिद्दायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति सप्तसरस्वत्यो नामतः परिकीर्तिताः ॥ ३१ ॥  
@@ -824,6 +963,11 @@ And because the seven mingled together at that spot, therefore is that tirtha kn
 <details><summary>Ganguli</summary>
 
 Listen now to a great feat of Mankanaka, who had from his youth led the life of a brahmacari.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ईग कौमार ब्रह्मचारि मंकणन महा क्रीडॆय कुरितु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -856,6 +1000,11 @@ Listen now to a great feat of Mankanaka, who had from his youth led the life of 
 <details><summary>Ganguli</summary>
 
 While employed in performing his ablutions in the river, he beheld (one day), O Bharata, a woman of faultless limbs and fair brows, bathing in the river at will, her person uncovered. At this sight, O monarch, the vital seed of the Rishi fell unto the Sarasvati. The great ascetic took it up and placed it within his earthen pot.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! महाराज! ऒम्मॆ सुंदर कडॆगण्णिन दिक्कुगळन्ने बट्टॆगळागि धरिसिद्द अनिंदितॆ स्त्रीयॊब्बळु सरस्वती नदिय नीरिनल्लि स्वेच्छॆयिंद स्नानमाडुत्तिरुवुदन्नु नोडि मंकणकन वीर्यस्खलनवागि नीरिनल्लि बिद्दितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -897,6 +1046,11 @@ While employed in performing his ablutions in the river, he beheld (one day), O 
 Kept within that vessel, the fluid became divided into seven parts. From those seven portions were born seven Rishis from whom sprang the (nine and forty) Maruts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महातपस्वियु आ रेतस्सन्नु कलशदल्लि संग्रहिसि, कलशदल्लिद्दुदन्नु एळु भागगळन्नागिसि होदनु. अल्लिंद सप्त ऋषि मरुद्गणगळु हुट्टिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् रेतः स तु जग्राह कलशे वै महातपाः।  
@@ -922,6 +1076,11 @@ Kept within that vessel, the fluid became divided into seven parts. From those s
 <details><summary>Ganguli</summary>
 
 The seven Rishis were named Vayuvega, Vayuhan, Vayumandala, Vayujata, Vayuretas, and Vayuchakra of great energy. Thus were born these progenitors of the diverse Maruts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिंद वायुवेग, वायुबल, वायुहा, वायुमंडल, वायुज्वाल, वायुरेत मत्तु वायुचक्ररॆंब वीर्यवान् मरुत्तरु जनिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -966,6 +1125,11 @@ The seven Rishis were named Vayuvega, Vayuhan, Vayumandala, Vayujata, Vayuretas,
 Hear now a more wonderful thing, O king, a fact exceedingly marvellous on Earth, about the conduct of the great Rishi, which is well known in the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! मूरु लोकगळल्लियू विश्रुतवाद भुवियल्ले अति आश्चर्यकरवाद महर्षिय चरित्रॆयन्नु हेळुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदमत्यद्भुतं राजन् शृण्वाश्चर्यतरं भुवि।  
@@ -996,6 +1160,11 @@ Hear now a more wonderful thing, O king, a fact exceedingly marvellous on Earth,
 In days of yore, after Mankanaka had become crowned with success, O king, his hand, on one occasion, became pierced with a Kusa blade.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हिंदॆ सिद्ध मंकणकनु दर्भॆय अग्रभागवु कैगॆ चुच्चि गायगॊंडाग अल्लिंद शाकरसवु सुरियितु ऎंदु केळिद्देवॆ. आ शाकरसवन्नु नोडिद मंकणकनु हर्षाविष्टनागि कुणिदाडतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा मङ्कणकः सिद्धः कुशाग्रेणेति नः श्रुतम्।  
@@ -1022,6 +1191,11 @@ In days of yore, after Mankanaka had become crowned with success, O king, his ha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वीर! अवनु कुणियुत्तिद्दाग अवन तेजस्सिनिंद मोहगॊंड स्थावर-जंगमगळॆरडू कुणियतॊडगिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1050,6 +1224,11 @@ In days of yore, after Mankanaka had become crowned with success, O king, his ha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नराधिप! ब्रह्मने मॊदल्गॊंडु सुररु, ऋषिगळु मत्तु तपोधनरु आ ऋषिय कुरितु महादेवनल्लि “देव! इवनु कुणियदंतॆ एनादरू माडबेकु!” ऎंदु विज्ञापिसिकॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1085,6 +1264,11 @@ In days of yore, after Mankanaka had become crowned with success, O king, his ha
 Thereupon, a vegetable juice came out of the wound (and not red blood).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुरर हितवन्नु बयसिद देव महादेवनु अतीव हर्षाविष्टनागिद्द मुनियन्नु नोडि केळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो देवो मुनिं दृष्ट्वा हर्षाविष्टमतीव ह।  
@@ -1105,6 +1289,11 @@ Thereupon, a vegetable juice came out of the wound (and not red blood).
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“भो! भो! ब्राह्मण! धर्मज्ञ! नीनेकॆ हीगॆ कुणियुत्तिरुवॆ? मुनिसत्तम! इष्टॊंदु हर्षितनागलु कारणवेनॆंदु हेळु! द्विजसत्तम! तपस्वियाद नीनु धर्मपथदल्लिये इद्दीयॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1138,6 +1327,11 @@ Thereupon, a vegetable juice came out of the wound (and not red blood).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषियु हेळिदनु: “ब्रह्मन्! कैयिंद शाकरसवु सुरियुत्तिरुवुदु निनगॆ काणुत्तिल्लवे? विभो! इदन्नु नोडि नानु महा हर्षदिंद कुणियुत्तिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं न पश्यसि मे ब्रह्मन् कराच्छाकरसं स्रुतम् ॥ ४५ ॥  
@@ -1165,6 +1359,11 @@ _ऋषिने कहा—_ ब्रह्मन्! क्या आप न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रागदिंद मोहितनागिद्द आ मुनिगॆ देवनु नगुत्ता “विप्र! नानु स्वल्पवू विस्मितनागिल्ल. नन्नन्नु नोडु!” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रहस्याब्रवीद् देवो मुनिं रागेण मोहितम् ॥ ४६ ॥  
@@ -1191,6 +1390,11 @@ _ऋषिने कहा—_ ब्रह्मन्! क्या आप न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! मुनिश्रेष्ठनिगॆ हीगॆ हेळि धीमंत महादेवनु बॆरळिन तुदियिंद तन्न ऎडगै हॆब्बॆरळन्नु ऒत्तिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1230,6 +1434,11 @@ Seeing him dance, all mobile and immobile creatures, O hero, stupefied by his en
 "The Rishi said, 'Why, seest thou not, O Brahmana, that a vegetable juice is flowing from this wound of mine? Seeing this, O lord, I am dancing in great joy!' Laughing at the Rishi who was stupefied by passion, the god said, 'I do not, O Brahmana, at all wonder at this! Behold me!' Having said this unto that foremost of Rishis, Mahadeva of great intelligence struck his thumb with the end of one of his fingers. Thereupon, O king, ashes, white as snow, came out of that wound. Seeing this, the Rishi became ashamed, O monarch, and fell at the feet of the god. He understood the god to be none else than Mahadeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! गायगॊंड आ हॆब्बॆरळिनिंद हिमसदृश भस्मवु हॊरहॊम्मितु. अदन्नु नोडि मुनियु नाचि महादेवन पादगळिगॆरगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् दृष्ट्वा व्रीडितो राजन् स मुनिः पादयोर्गतः।  
@@ -1255,6 +1464,11 @@ Seeing him dance, all mobile and immobile creatures, O hero, stupefied by his en
 Filled with wonder, he said, 'I do not think that thou art any one else than Rudra, that great and Supreme being! O wielder of the trident, thou art the refuge of this universe consisting of gods and Asuras!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषियु हेळिदनु: “रुद्रनिगिंतलू अधिकनाद बेरॆ याव देवनन्नू नानु मन्निसुवुदिल्ल. शूलपाणे! नीने सुरासुर जगत्तिन गति!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नान्यं देवादहं मन्ये रुद्रात् परतरं महत्।  
@@ -1278,6 +1492,11 @@ Filled with wonder, he said, 'I do not think that thou art any one else than Rud
 <details><summary>Ganguli</summary>
 
 The wise say that this universe hath been created by thee!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्निंदले ई विश्ववु सृष्टिसल्पट्टिदॆयॆंदु मनीषिगळु हेळुत्तारॆ. पुनः युगक्षयदल्लि नीने ऎल्लवन्नू निन्नॊळगॆ सेरिसिकॊळ्ळुत्तीयॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1311,6 +1530,11 @@ The wise say that this universe hath been created by thee!
 At the universal destruction, everything once more enters thee! Thou art incapable of being known by the gods, how then canst thou be known by me? All forms of being that are in the universe are seen in thee! The gods with Brahman at their head worship thy boon giving self, O sinless one! Thou art everything!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! देवतॆगळिगू निन्नन्नु अरितुकॊळ्ळलु साध्यवागदिरुवाग नानु हेगॆ निन्नन्नु अरियबल्लॆ? ब्रह्मादि सुररॆल्लरू निन्नल्लिये काणुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवैरपि न शक्यस्त्वं परिज्ञातुं कुतो मया।  
@@ -1331,6 +1555,11 @@ At the universal destruction, everything once more enters thee! Thou art incapab
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळ कर्त मत्तु ऎल्लवन्नू माडिसुववनु नीने आगिरुवॆ. निन्न प्रसाददिंदले सुररॆल्लरू भयवे इल्लदवरागि आनंदिसुत्तारॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1482,6 +1711,11 @@ Having praised Mahadeva in this manner, the Rishi bowed to him, 'Let not this ab
 The god, with a cheerful heart, once more said unto him 'Let thy asceticism increase a thousandfold, O Brahmana, through my grace! I shall also always dwell with thee in this asylum!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महादेवनन्नु हीगॆ स्तुतिसि नमस्करिसि आ ऋषियु “भगवन्! निन्न प्रसाददिंद नन्न तपस्सु क्षयवागदिरलि!” ऎंदु केळिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स्तुत्वा महादेवं स ऋषिः प्रणतोऽभवत् ॥ ५४ ॥  
@@ -1525,6 +1759,13 @@ The god, with a cheerful heart, once more said unto him 'Let thy asceticism incr
 For the man that will worship me in the tirtha Sapta-Saraswat there will be nothing unattainable here or hereafter. Without doubt, such a one shall go to the region called Saraswat (in heaven) after death!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग प्रीतमनस्कनाद देवनु पुनः ऋषिगॆ हेळिदनु: “विप्र! नन्न प्रसाददिंद निन्न तपस्सु साविरपट्टु वर्धिसलि. मत्तु निन्नॊडनॆ नानू कूड ई आश्रमदल्लि इद्दुबिडुत्तेनॆ!
+
+ई सप्तसारस्वतदल्लि नन्नन्नु अर्चिसुव नरनिगॆ इल्लि अथवा नंतरदल्लि यावुदू दुर्लभवागलारदु. अवनु सारस्वत लोकक्कॆ होगुत्तानॆ ऎन्नुवुदरल्लि संशयविल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो देवः प्रीतमनास्तमृषिं पुनरब्रवीत्।  
@@ -1564,6 +1805,11 @@ For the man that will worship me in the tirtha Sapta-Saraswat there will be noth
 Even this is the history of Mankanaka of abundant energy. He was a son begotten by the god of wind upon (the lady) Sukanya."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदु भूरितेजस मंकणकन चरित्रॆ. अवने वायुविगॆ सुजन्यॆयल्लि हुट्टिद मग.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतन्मङ्कणकस्यापि चरितं भूरितेजसः ।  
@@ -1573,6 +1819,11 @@ Even this is the history of Mankanaka of abundant energy. He was a son begotten 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यह महातेजस्वी मंकणक मुनिका चरित्र बताया गया है। वे वायुके औरस पुत्र थे। वायुदेवताने सुकन्याके गर्भसे उन्हें उत्पन्न किया था॥५९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शल्यपर्वदल्लि सारस्वतपर्वदल्लि बलदेवतीर्थयात्रायां सारस्वतोपाख्यान ऎन्नुव मूवत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "076 गोदानकी विधि, गौओंसे प्�
 
 गोदानकी विधि, गौओंसे प्रार्थना, गौओंके निष्क्रय और गोदान करनेवाले नरेशोंके नाम
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गोदानद विधि, गोवुगळ प्रार्थनॆ मत्तु गोदान माडिद राजर विवरणॆ (1-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "076 गोदानकी विधि, गौओंसे प्�
 "Yudhishthira said, 'I desire, O king, to hear thee discourse in detail upon those high ordinances which regulate gifts of kine, for it is by making gifts (of kine) according to those ordinances that one attains to innumerable regions of eternal felicity.'
 
 "Bhishma said, 'There is no gift, O lord of Earth, that is higher in point of merit than the gift of kine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “यावुदरिंद शाश्वतलोकगळन्नू मत्तु इल्लि अखिलवन्नू पडॆयबहुदो आ गोदानद परम विधियन्नु तत्त्वतः केळलु इच्छिसुत्तेनॆ.” [^bmr_13_075_75_1]
+
+[^bmr_13_075_75_1]: आश्वताल्लोकानर्थिनां प्राप्नुयादिह।   (भारत दर्शन/गीताप्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +89,11 @@ _युधिष्ठिरने कहा—_ नरेश्वर! अब �
 A cow, lawfully acquired, if given away, immediately rescues the whole race of the giver.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “वसुधाधिप! गोदानक्किंत श्रेष्ठवादुदु यावुदू इल्ल. न्यायगतवाद गोविन दानवु कूडले कुलवन्नु उद्धरिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न गोदानात् परं किंचिद् विद्यते वसुधाधिप।  
@@ -102,6 +119,13 @@ _भीष्मजीने कहा—_ पृथ्वीनाथ! गो�
 <details><summary>Ganguli</summary>
 
 That ritual which sprang for the benefit of the righteous, was subsequently declared for the sake of all creatures. That ritual has come down from primeval time. It existed even before it was declared. Verily, O king, listen to me as I recite to thee that ritual which affects the gift of kine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्पुरुषर सलुवागि ऋषिगळु गोदानद ई विधियन्नु रचिसि प्रजॆगळिगॆ अनुग्रहिसिद्दारॆ. राजन्! हिंदॆ आदिकालदिंदलू प्रवृत्तवागिरुव ई गोदानद विधियन्नु केळु. [^bmr_13_075_75_2]
+
+[^bmr_13_075_75_2]: सम्यगाभ्यः (भारत दर्शन/ गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -136,6 +160,11 @@ That ritual which sprang for the benefit of the righteous, was subsequently decl
 In days of yore when a number of kine (intended to be given away) was brought (before him), king Mandhatri, filled with doubt in respect of the ritual he should observe (in actually giving them away), properly questioned Vrihaspati (the preceptor of the celestials) for an explanation of that doubt. Vrihaspati said, 'Duly observing restraints the while, the giver of kine should, on the previous day, properly honour the Brahmanas and appoint the (actual) time of gift. As regards the kine to be given away, they should be of the class called Rohini.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ तन्न बळि बंदिद्द गोवुगळन्नु नोडि संदिग्धनाद मांधातन प्रकृतप्रश्नॆगॆ बृहस्पतियु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा गोषूपनीतासु गोषु संदिग्धदर्शिना।  
@@ -163,6 +192,11 @@ In days of yore when a number of kine (intended to be given away) was brought (b
 The kine also should be addressed with the words--Samange and Vahule--Entering the fold where the kine are kept, the following Srutis should be uttered,--The cow is my mother. The bull is my sire. (Give me) heaven and earthly prosperity! The cow is my refuge!--Entering the fold and acting in this way, the giver should pass the night there.' He should again utter the formula when actually giving away the kine.
 
 The giver, thus residing with the kine in the fold without doing anything to restrain their freedom, and lying down on the bare earth (without driving away the gnats and other insects that would annoy him as they annoy the kine), becomes immediately cleansed of all his sins in consequence of his reducing himself to a state of perfect similitude with the kine. When the sun rises in the morning, thou shouldst give away the cow, accompanied by her calf and a bull. As the reward of such an act, heaven will certainly become attainable to thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ब्राह्मणनन्नु आह्वानिसि सत्करिसि नाळिन गोदानद कालवन्नु अवनिगॆ तिळिसबेकु. नियतव्रतनागि दानक्किरुव कॆंपुबण्णद हसुवन्नु तंदु मुट्टि “समंगे बहुले” ऎंदु हेळबेकु. अनंतर गोवुगळ मध्यदल्लि निंतु ई मंत्रवन्नु हेळबेकु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -201,6 +235,11 @@ The giver, thus residing with the kine in the fold without doing anything to res
 The blessings also that are indicated by the Mantras will also be thine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“गोवु नन्न माता. वृषभनु नन्न तंदॆ. गो-वृषभगळॆरडू ननगॆ स्वर्गवन्नू ऐहिक सुखवन्नू दयपालिसलि. हसुवे नन्न जीविकॆगॆ आधारभूतवागिदॆ.” हीगॆ हेळिकॊंडु गोवन्नु शरणुहॊंदि आ गोवुगळ मध्यदल्लिये मौनियागि रात्रियन्नु कळॆदु गोदान कालदल्लियू अदे मंत्रवन्नु हेळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गौर्मे माता वृषभः पिता मे  
@@ -227,6 +266,11 @@ The blessings also that are indicated by the Mantras will also be thine.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ऒंदु रात्रि गोवुगळॊडनिद्दु समसख्यनागि समव्रतनागि नडॆदुकॊंडु एकात्मतॆयन्नु हॊंदिदरॆ कूडले अवनु पापगळिंद विमुक्तनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -258,6 +302,13 @@ The blessings also that are indicated by the Mantras will also be thine.
 The Mantras contain these references to kine: Kine are endued with the elements of strength and energetic exertion. Kine have in them the elements of wisdom. They are the source of that immortality which sacrifice achieves. They are the refuge of all energy. They are the steps by which earthly prosperity is won. They constitute the eternal course of the universe. They lead to the extension of one's race. Let the kine (I give away) destroy my sins. They have that in them which partakes in the nature of both Surya, and Soma. Let them be aids to my attainment of heaven. Let them betake themselves to me as a mother takes to her offspring.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूर्योदयदल्लि गंडुकरुविनॊडनॆ गोवन्नु दानमाडबेकु. इदरिंद अथर्वमंत्रदल्लिरुव आशीर्वादगळु गोदानिगॆ सफलवागुववु. [^bmr_13_075_75_3]
+
+[^bmr_13_075_75_3]: ्रिदिवं ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्सृष्टवृषवत्सा हि प्रदेया सूर्यदर्शने।  
@@ -284,6 +335,13 @@ The Mantras contain these references to kine: Kine are endued with the elements 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“गोवुगळु उत्साहसंपन्नवादवुगळु. बल-बुद्धि संपन्नवादवुगळु. यज्ञांगवाद अमृतस्वरूपद हविस्सन्नु गर्भदल्लि धरिसिरुववु. जगत्तिगे आश्रयवागिरुववु. भूमियल्लि बॆळॆयुव ऎल्लवुगळ शाश्वत मूलवु. गोवुगळु प्रजापतिय मक्कळु.” इदे गोविन विषयदल्लिरुव अर्थवादवु. [^bmr_13_075_75_4]
+
+[^bmr_13_075_75_4]: क्षिते रोहः प्रवहः शश्वदेव।   (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -317,6 +375,13 @@ The Mantras contain these references to kine: Kine are endued with the elements 
 <details><summary>Ganguli</summary>
 
 Let all other blessings also be mine that have not been named in the Mantras I have uttered!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्य-चंद्रर अंशदिंद प्रकटवाद गोवुगळु नम्म पापगळन्नु नाशगॊळिसलि. नमगॆ स्वर्गादि उत्तम लोकगळन्नु पडॆयलु सहाय माडलि. मातॆयंतॆ नमगॆ आश्रयवन्नु नीडलि. ई मंत्रगळल्लि हेळिरुव मत्तु हेळदे इरुव ऎल्ल कामनॆगळू गोमातॆय कृपॆयिंद पूर्णगॊळ्ळलि. [^bmr_13_075_75_5]
+
+[^bmr_13_075_75_5]: आत्मानं मे मातृवच्चाश्रयंतु (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -359,6 +424,11 @@ Let all other blessings also be mine that have not been named in the Mantras I h
 In the alleviation or cure of phthisis and other wasting diseases, and in the matter of achieving freedom from the body, if a person takes the help of the five products of the cow, kine become inclined to confer blessings upon the person like the river Saraswati--Ye kine, ye are always conveyers of all kinds of merit!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोमाते! सेवॆगैदु निन्नन्नु आराधिसुववरिगॆ अवर कर्मगळिंद प्रसन्नळागि अवरिगॆ क्षय मॊदलाद रोगगळिंद मुक्तरन्नागिसु मत्तु ज्ञानवन्नु नीडि अवरन्नु देहबंधनदिंद मुक्तगॊळिसु. निन्न सेवॆयल्लि निरतरागिरुववर कल्याणक्कागि नीनु नदी सरस्वतियंतॆ सदा प्रयत्निसुत्तीयॆ. नम्म मेलॆ सदा प्रसन्नळागिरु मत्तु समस्त पुण्यगळ मूलक दॊरॆयुव अभीष्टगतिगळन्नु नीडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोषोत्सर्गे कर्मभिर्देहमोक्षे  
@@ -396,6 +466,11 @@ In the alleviation or cure of phthisis and other wasting diseases, and in the ma
 <details><summary>Ganguli</summary>
 
 Gratified with me, do ye appoint a desirable end for me!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर गोवन्नु नीडुववनु विधिवत्तागि ई कॆळगिन अर्धश्लोकवन्नु हेळबेकु: “या वै यूयं सोऽहमध्यैकभावो युष्मान्दत्त्वा चाहमात्मप्रदाता।   अर्थात् गोमाता! निन्न स्वरूपवु नन्न स्वरूपवू हौदु. नीनु मत्तु नन्नल्लि याव भेदवू इल्ल. आदुदरिंद इंदु निन्नन्नु दानवन्नागित्तु नानु नन्नन्ने दानवन्नागि कॊट्टिद्देनॆ.” दानमाडुववनु हीगॆ हेळिद नंतर दान ग्रहणमाडुव गोप्रदान विधिज्ञ ब्राह्मणनु उळिद अर्धश्लोकवन्नु हेळबेकु: “मनश्च्युता मनएवोपपन्नाः संधुक्षध्वं सौम्यरूपोग्ररूपा।।   अर्थात् गोमात! नीनु सौम्य मत्तु उग्ररूपगळन्नु धरिसबल्लॆ. इन्नु निन्नन्नु कॊडुववनिगॆ निन्न मेलिन अधिकारविल्ल. ईग नीनु नन्न अधिकारदल्लि बंदिद्दीयॆ. आदुदरिंद अभीष्ट भोगवन्नु नीडि नीनु नन्नन्नु मत्तु दातनन्नू प्रसन्नगॊळिसु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -447,6 +522,13 @@ I have today become what ye are! By giving you away, I really give myself away. 
 Do thou accept her!--The man who gives away cloths (as the substitute of a cow) should utter the words,--Bhavitavya--(meaning that the gift should be regarded as representing a cow). The man who gives away gold (as the substitute of a cow) should utter the word,--Vaishnavi (meaning, this gold that I give away is of the form and nature of a cow).--Even these are the words that should be uttered in the order of the kind of gift mentioned above.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोविन निष्क्रय रूपदल्लि यारु अदर मौल्य, वस्त्र अथवा सुवर्णवन्नु दानमाडुत्तारो अवरन्नू गोदातरॆंदे करॆयबेकु. मौल्य, वस्त्र मत्तु सुवर्णरूपदल्लि दानमाडुव गोवुगळ हॆसरुगळु क्रमशः ऊधस्या, भरितव्या मत्तु वैष्णवी ऎंदु. संकल्पद समयदल्लि इदे हॆसरुगळिंद उच्चरिसबेकु; अर्थात्, “इमां ऊधस्यां”, “इमां भरितव्यां”, “इमां वैष्णवीं तुभ्यमहं संप्रददे त्वं गृहाण” ऎंदु हेळि ब्राह्मणनिगॆ अदन्नु दानग्रहण माडलु प्रेरेपिसबेकु. [^bmr_13_075_75_6]
+
+[^bmr_13_075_75_6]: ऊर्ध्वस्या  भवितव्या ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोप्रदानीति वक्तव्यमर्घ्यवस्त्रवसुप्रदः ।  
@@ -483,6 +565,13 @@ Do thou accept her!--The man who gives away cloths (as the substitute of a cow) 
 <details><summary>Ganguli</summary>
 
 The reward that is reaped by making such vicarious gifts of kine is residence in Heaven for six and thirty thousand years, eight thousand years, and twenty thousand years respectively. Even these are the merits, respectively, of gifts of things as substitute of kine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवुगळ दानद फलवु क्रमशः ई प्रकारदल्लिदॆ: गोविन मौल्यवन्नु कॊडुववनु मूवत्तॆरडु साविर वर्षगळ वरॆगॆ, गोविन बदलागि वस्त्रवन्नु दानमाडुववनु ऎंटु साविर वर्षगळ वरॆगॆ मत्तु गोविन बदलागि सुवर्णवन्नु दानमाडुववनु इप्पत्तु साविर वर्षगळ वरॆगॆ परलोकदल्लि सुखवन्नु अनुभविसुत्तानॆ. हीगॆ गोविन निष्क्रय दानद फलगळन्नु हेळिद्दारॆ. इदन्नु चॆन्नागि तिळिदुकॊळ्ळबेकु. साक्षात् गोविन दानवन्नु स्वीकरिसि ब्राह्मणनु तन्न मनॆय कडॆगॆ हॊरटाग अवनु ऎंटु हॆज्जॆ होगुत्तले गोदानमाडिदवनिगॆ तन्न दानद फलवु दॊरॆयुत्तदॆ. [^bmr_13_075_75_7]
+
+[^bmr_13_075_75_7]: षट्त्रिंशदष्टौ ऎंब पाठांतरविदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -528,6 +617,11 @@ While as regards him who gives an actual cow all the merits that attach to vicar
 Commencing again from that lunation, numbering the eight, which is known by the name of Kamya, he should pass three nights, supporting himself entirely on milk and urine and dung of the cow. By giving away a bull, one attains to the merit that attaches to the divine vow (Brahmacharya).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+साक्षात् गोवन्नु दानमाडुववनु शीलवंतनू, अदर मौल्यवन्नु दानमाडुववनु निर्भयनू आगुत्तानॆ. गोविन बदलागि इच्छानुसार सुवर्णदानवन्नु माडुववनु ऎंदू दुःखदल्लि बीळुवुदिल्ल. प्रातःकाल ऎद्दु नित्य नियमगळन्नु अनुष्ठानमाडुव, महाभारतद विद्वांस, हागू विख्यात वैष्णव इवरॆल्लरू चंद्रलोकक्कॆ होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोदः शीली निर्भयश्चार्थदाता  
@@ -568,6 +662,11 @@ Commencing again from that lunation, numbering the eight, which is known by the 
 By giving away a couple of kine, one acquires the mastery of the Vedas. That man who performs a sacrifice and makes gifts of kine agreeably to the ritual laid down, attains to many regions of a superior character. These, however, are not attainable by the person who is unacquainted with that ritual (and who, therefore, gives away kine without observing the scriptural declarations).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोदानवन्नु माडिदवनु मूरु रात्रिगळ गोव्रतवन्नु पालिसबेकु मत्तु ऒंदु रात्रि गोवुगळॊडनॆये इरबेकु. कामाष्टमियिंद मूरु रात्रिगळ वरॆगॆ सगणि, गोविन हालु अथवा गोरसद आहारवन्नु मात्र सेविसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गा वै दत्त्वा गोव्रती स्यात् त्रिरात्रं  
@@ -601,6 +700,13 @@ By giving away a couple of kine, one acquires the mastery of the Vedas. That man
 <details><summary>Ganguli</summary>
 
 That man who gives away even a single cow that yields a copious measure of milk, acquires the merit of giving away all desirable things on Earth collected together.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+होरियन्नु दानमाडुववनु देवव्रति[^bmr_13_075_75_8]यागुत्तानॆ. गोवु मत्तु होरियन्नु दानमाडुववनिगॆ वेदप्राप्तियागुत्तदॆ. विधिपूर्वकवागि गोदान यज्ञवन्नु माडुववनिगॆ उत्तम लोकवु दॊरॆयुत्तदॆ. आदरॆ विधियन्नु तिळियदवनिगॆ उत्तम फलद प्राप्तियागुवुदिल्ल.
+
+[^bmr_13_075_75_8]: सूर्यमंडलवन्नु भेदिसि होगुव ब्रह्मचारी (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -637,6 +743,11 @@ That man who gives away even a single cow that yields a copious measure of milk,
 What need, therefore, be said of the gift of many such kine as yield Havya and Kavya in consequence of their full udders? The merit that attaches to the gift of superior oxen is greater than that which attaches to the gift of kine. One should not, by imparting a knowledge of this ritual, benefit a person that is not one's disciple or that is not observant of vows or that is bereft of faith or that is possessed of a crooked understanding.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हालुकॊडुव धेनुवन्नु इच्छानुसार दानमाडुववनु समस्त पार्थिव भोगगळन्नु ऒट्टारॆ दानमाडिद हागॆ ऎंदु तिळिदुको. ऒंदे गोविन दानद महात्मॆयु इष्टिरुवाग हव्यकव्यद राशियिंद सुशोभित अनेक गोवुगळन्नु विधिपूर्वकवागि दानमाडिदरॆ ऎष्टॊंदु अधिक फलवु दॊरकबहुदु! युव होरिगळन्नु दानमाडुवुदरिंद इदक्किंतलू अधिक पुण्यवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामान् सर्वान् पार्थिवानेकसंस्थान्  
@@ -665,6 +776,11 @@ What need, therefore, be said of the gift of many such kine as yield Havya and K
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न शिष्यनल्लद, व्रतपालनॆयन्नु माडद, श्रद्धॆयिल्लद, कुटिलबुद्धिय पुरुषरिगॆ ई गोदानविधियन्नु उपदेशिसबारदु. एकॆंदरॆ इदु ऎल्लक्किंतलू गोपनीय धर्मवु. आदुदरिंद इदन्नु अल्लि इल्लि सर्वत्र प्रचार माडबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -702,6 +818,13 @@ Verily, this religion is a mystery, unknown to most people. One that knows it sh
 There are among men many persons that are mean and that resemble Rakshasas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि अनेक श्रद्धॆयिल्लदिरुव मनुष्यरिद्दारॆ. मनुष्यरल्लियू क्षुद्र राक्षसरिद्दारॆ. ऎष्टो मंदि नास्तिक्यवन्नु आश्रयिसि अपुण्यरागिरुत्तारॆ. अंथवरिगॆ ई दानद उपदेशवन्नु नीडुवुदु अनिष्टकारकवागुत्तदॆ. [^bmr_13_075_75_9]
+
+[^bmr_13_075_75_9]: लोकेऽश्रद्धधाना (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सन्ति लोकेऽश्रद्दधाना मनुष्याः  
@@ -729,6 +852,11 @@ There are among men many persons that are mean and that resemble Rakshasas.
 <details><summary>Ganguli</summary>
 
 This religion, if imparted unto them, would lead to evil.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृहस्पतिय ई उपदेशवन्नु केळि याव पुण्यशील सुशील राजरु गोदानवन्नु माडि पुण्य लोकगळन्नु पडॆदरो आ राजर हॆसरुगळन्नु हेळुत्तेनॆ केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -772,6 +900,11 @@ This religion, if imparted unto them, would lead to evil.
 <details><summary>Ganguli</summary>
 
 It would be productive of equal evil if imparted to such sinful men as have taken shelter in atheism.--Listen to me, O king, as I recite to thee the names of those righteous monarchs that have attained to regions of great felicity as the reward of those gifts of kine which they made agreeable to the instructions of Vrihaspati, Usinara, Viswagaswa, Nriga, Bhagiratha, the celebrated Mandhatri the son of Yuvanaswa, king Muchukunda, Bhagiratha, Naishadha. Somaka, Pururavas, Bharata of imperial sway to whose race belongs all the Bharatas, the heroic Rama the son of Dasaratha, and many other celebrated kings of great achievement, and also king Dilipa of widely known deeds, all, in consequence of their gifts of kine agreeable to the ritual, attained to Heaven. King Mandhatri was always observant of sacrifices, gifts, penances, kingly duties, and gifts of kine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उशीनर, विष्वगश्व, नृग, भगीरथ, विश्रुत यौवनाश्व, मांधाता, राजा मुचुकुंद, भूरिद्युम्न, नैषध नल, सोमक, पुरूरव, यार वंशदल्लादवरॆल्लरन्नू भारतरॆंदु करॆयुत्तारो आ भरत चक्रवर्ती, वीर दाशरथि राम, मत्तु अन्य कीर्तिमंत राजा पृथुकर्मा दिलीप – ई ऎल्ल विधिज्ञ नरेशरू गोदानवन्नु माडि स्वर्गलोकवन्नु पडॆदुकॊंडरु. राजा मांधातनादरो यज्ञ, दान, तपस्सु, राजधर्म मत्तु गोदानादि ऎल्ल श्रेष्ठ गुणगळिंद संपन्ननागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -821,6 +954,11 @@ It would be productive of equal evil if imparted to such sinful men as have take
 Therefore, O son of Pritha, do thou also bear in mind those instructions of Vrihaspati which I have recited unto thee (in respect of gifts of kine). Having obtained the kingdom of the Kurus, do thou, with a cheerful heart, make gifts of good kine unto foremost of Brahmanas!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद पार्थ! नीनू कूड नानु हेळिद बृहस्पतिय ई उपदेशवन्नु धारणॆ माडिकॊंडु कौरव राज्यद अधिकारवन्नु पडॆदु उत्तम ब्राह्मणरिगॆ प्रसन्नतापूर्वक पवित्र गोवुगळन्नु दानमाडु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् पार्थ त्वमपीमां मयोक्तां  
@@ -855,6 +993,11 @@ Therefore, O son of Pritha, do thou also bear in mind those instructions of Vrih
 "Vaisampayana continued, 'Thus addressed by Bhishma on the subject of properly making gifts of kine, king Yudhishthira did all that Bhishma wished. Verily, king Yudhishthira bore in mind the whole of that religion which the preceptor of the deities imparted unto the royal Mandhatri.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भीष्मनु हीगॆ विधिवत्तागि गोदान माडलु आज्ञॆयन्नु नीडलु धर्मराज युधिष्ठिरनु हागॆये माडिदनु मत्तु देवतॆगळिगू देवनाद बृहस्पतियु मांधातनिगॆ नीडिद उत्तम कर्मगळ उपदेशवन्नु चॆन्नागि स्मरिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा सर्वं कृतवान् धर्मराजो  
@@ -884,6 +1027,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! राजरल्लिये श्रेष्ठ युधिष्ठिरनु सदा गोदाननिरतनागिद्दनु. गोमय-गोमूत्रगळॊंदिगॆ गोधिय काळुगळन्नु सेविसुत्ता नॆलद मेलॆ मलगुत्ता जलाहारियागि इंद्रियगळन्नु संयमिसि, शिरदल्लि जटॆयन्नु धरिसि, साक्षात् धर्ममूर्तियंतॆये काणुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -920,6 +1068,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Yudhishthira from that time began to make always gifts of kine and to support himself on grains of barley and on cowdung as both his food and drink. The king also began to sleep from that day on the bare earth, and possessed of restrained soul and resembling a bull in conduct, he became the foremost of monarchs. The Kuru king from that day became very attentive to kine and always worshipped them, hymning their praises. From that day, the king gave up the practice of yoking kine unto his vehicles. Wheresoever he had occasion to go, he proceeded on cars drawn by horses of good mettle.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपति युधिष्ठिरनु सदा गोवुगळिगॆ विनीतनागि अवुगळन्नु स्तुतिसुत्तिद्दनु. अदर नंतर अवनु ऎंदू होरिगळन्नु तन्न वाहनवन्नागि बळसलिल्ल. अवनु श्रेष्ठ कुदुरॆगळ मेलॆये अल्लल्लि संचरिसुत्तिद्दनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरपतिरभवत् सदैवताभ्यः  
@@ -931,6 +1084,11 @@ Yudhishthira from that time began to make always gifts of kine and to support hi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरेन्द्र! राजा युधिष्ठिर सदा ही गौओंके प्रति विनीत-चित्त होकर उनकी स्तुति करते रहते थे। उन्होंने फिर कभी बैलका अपनी सवारीमें उपयोग नहीं किया। वे अच्छे-अच्छे घोड़ोंद्वारा ही इधर-उधरकी यात्रा करते थे॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि गोदानकथन ऎन्नुव ऎप्पत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

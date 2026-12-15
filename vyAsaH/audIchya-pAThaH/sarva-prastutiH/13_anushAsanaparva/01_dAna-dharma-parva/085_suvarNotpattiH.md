@@ -14,6 +14,18 @@ title_full = "085 ब्रह्माजीका देवताओंको 
 
 ब्रह्माजीका देवताओंको आश्वासन, अग्निकी खोज, अग्निके द्वारा स्थापित किये हुए शिवके तेजसे संतप्त हो गंगाका उसे मेरुपर्वतपर छोड़ना, कार्तिकेय और सुवर्णकी उत्पत्ति, वरुणरूपधारी महादेवजीके यज्ञमें अग्निसे ही प्रजापतियों और सुवर्णका प्रादुर्भाव, कार्तिकेयद्वारा तारकासुरका वध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्रह्मदर्शन वृत्तांत; भृगु, अंगिरस मत्तु कवि, मरीचि, अत्रि मत्तु वालखिल्यमुनिगळॊंदिगॆ सुवर्णद उत्पत्ति (1-57). सुवर्णदानद महात्म्यॆ (58-70).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्रह्मनु देवतॆगळिगॆ आश्वासनॆयन्नु नीडिदुदु (1-18), अग्निय अन्वेषणॆ (19-44), तन्नल्लि अग्नियु स्थापिसिद गर्भदल्लिद्द शिवन तेजस्सिनिंद संतप्तळाद गंगॆयु अदन्नु मेरुपर्वतद मेलॆ विसर्जिसुवुदु (45-74),  कार्तिकेय मत्तु सुवर्णद उत्पत्ति [^bmr_13_084_84_s_1] (75-81).
+
+[^bmr_13_084_84_s_1]: ई अध्यायदल्लि बरुव कार्तीकेयन जन्मद कथॆयु हिंदॆ अरण्यकपर्वदल्लि मार्कंडेय समस्यापर्वद अध्याय 213-220 रल्लि बरुव स्कंदोत्पत्तिय कथॆगिंत भिन्नवागिदॆ.
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +44,11 @@ title_full = "085 ब्रह्माजीका देवताओंको 
 <details><summary>Ganguli</summary>
 
 'The Deities said, 'The Asura named Taraka who has received boons from thee, O puissant one, is afflicting the deities and the Rishis. Let his death be ordained by thee. O Grandsire, great has been our fear from him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु हेळिदरु: “प्रभो! निन्निंद वरवन्नु पडॆदिरुव तारक ऎंब असुरनु सुररन्नू ऋषिगळन्नू काडुत्तिद्दानॆ. अवन वधॆय कुरितु योचिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +83,11 @@ O illustrious one, do thou rescue us. We have no other refuge than thee.'
 "Brahman said, 'I am equal in my behaviour towards all creatures. I cannot, however, approve of unrighteousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पितामह! अवनिंद नमगॆ भयवुंटागिदॆ. देव! नम्मन्नु कापाडु. नीनल्लदे नमगॆ अन्य गतियिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् भयं समुत्पन्नमस्माकं वै पितामह।  
@@ -96,6 +118,11 @@ O illustrious one, do thou rescue us. We have no other refuge than thee.'
 Let Taraka, that opponent of the deities and Rishis, be quickly destroyed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “सर्व भूतगळल्लि ननगॆ समभावविद्दरू अधर्मिगळु ननगॆ इष्टवागुवुदिल्ल. आदुदरिंद सुरर्षिगणगळन्नु बाधिसुव तारकनन्नु नीवु शीघ्रवे संहरिसि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समोऽहं सर्वभूतानामधर्मं नेह रोचये।  
@@ -119,6 +146,13 @@ _ब्रह्माजीने कहा—_ मेरा तो समस�
 <details><summary>Ganguli</summary>
 
 The Vedas and the eternal duties shall not be exterminated, ye foremost of celestials! I have ordained what is proper in this matter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुरसत्तमरे! वेद-धर्मगळ उच्छेदवागदिरलि. निम्म मानसिक चिंतॆयु दूरवागुव उपायवन्नु नानु मॊदले माडिट्टिद्देनॆ.” [^bmr_13_084_84_2]
+
+[^bmr_13_084_84_2]: नोच्छेदं (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -151,6 +185,11 @@ The Vedas and the eternal duties shall not be exterminated, ye foremost of celes
 Let the fever of your hearts be dispelled.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु हेळिदरु: “भगवन्! निन्नदे वरदानदिंद बलगर्वितनाद आ दैत्यनन्नु देवतॆगळु संहरिसलु शक्यरिल्ल. हीगिरुवाग अवनन्नु हेगॆ शांतगॊळिसबल्लॆवु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरदानाद् भगवतो दैतेयो बलगर्वितः।  
@@ -174,6 +213,11 @@ _देवता बोले—_ भगवन्! आपके ही वरद
 <details><summary>Ganguli</summary>
 
 "The Deities said, 'In consequence of thy having granted him boons, that son of Diti has been proud of his might. He is incapable of being slain, by the deities. How then will his death be brought about? The boon which, O Grandsire, he has obtained from thee is that he should not be slayable by deities or Asuras or Rakshasas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितामह! तनगॆ देवतॆगळु, असुररु मत्तु राक्षसरिंद वधॆयागबारदॆंदु अवनु निन्निंद वरवन्नु पडॆदिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -201,6 +245,11 @@ _देवता बोले—_ भगवन्! आपके ही वरद
 The deities have also been cursed by the spouse of Rudra in consequence of their endeavour in former days to stop propagation. The curse denounced by her has been, O lord of the universe, even this, viz., that they are not to have any offspring.'
 
 "Brahman said, 'Ye foremost of deities, Agni was not there at the time the curse was denounced by the goddess.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जगत्पते! हिंदॆ नावु रुद्राणिय संततियन्नु उच्छेदगॊळिसिदाग अवळु ऎल्ल देवतॆगळिगू “निमगॆ संतानवागुवुदिल्ल” ऎंदु शपिसिद्दळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -233,6 +282,11 @@ The deities have also been cursed by the spouse of Rudra in consequence of their
 Even he will beget a son for the destruction of the enemies of the gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “सुरोत्तमरे! आ शापद कालदल्लि अल्लि अग्नियु इरलिल्ल. त्रिदषर द्वेषिगळ वधॆगॆ अवने संतानवन्नु हुट्टिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हुताशनो न तत्रासीच्छापकाले सुरोत्तमाः।  
@@ -258,6 +312,11 @@ _ब्रह्माजी बोले—_ सुरश्रेष्ठग�
 <details><summary>Ganguli</summary>
 
 Transcending all the deities and Danavas and Rakshasas and human beings and Gandharvas and Nagas and feathery creatures, the offspring of Agni with his dart, which in his hands will be a weapon incapable of being baffled if once hurled at the foe, will destroy Taraka from whom your fear hath arisen. Verily, all other enemies of yours will also be slain by him. Will is eternal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवने देव-दानव-राक्षसरन्नु, मनुष्यरन्नु, गंधर्वरन्नु, नाग-पक्षि ऎल्लरन्नू अतिक्रमिसि तन्न अमोघ अस्त्र शक्तियिंद हॊडॆदु निमगॆ भयवन्नुंटुमाडिरुव अवनन्नु संहरिसुत्तानॆ. अन्य सुरशत्रुगळन्नू अवनु संहरिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -301,6 +360,11 @@ They that are endued with penances are competent to destroy even the boon-giving
 About this time, a frog, living in water, appeared on the surface thereof from the nethermost regions, with cheerless heart in consequence of having been scorched by the energy of Agni. The little creature addressed the deities who had become penetrated with fear and who were all very eager to obtain a sight of the deity of fire, saying, 'Ye gods, Agni is now residing in the nethermost regions. Scorched by the energy of that deity, and unable to bear it longer, I have come hither. The illustrious bearer of sacrificial libations, ye gods, is now under the waters. He has created a mass of waters within which he is staying. All of us have been scorched by his energy. If, ye gods, ye desire to obtain a sight of him,--verily, if ye have any business with him,--do ye go to him thither. Do, indeed, repair thither. As regards ourselves, we shall fly from this place, ye deities, from fear of Agni.' Having said this much, the frog dived into the water'. The eater of sacrificial libations learnt of the treachery of the frog.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सनातन संकल्पवन्ने कामवॆन्नुत्तारॆ. अदे कामदिंद स्खलितवाद रुद्रन तेजस्सु अग्नियल्लि बिद्दित्तु. ऎरडने अग्नियंतिद्द आ महा तेजस्सिनिंद गंगॆयल्लि अग्नियु देवशत्रुगळन्नु वधिसुववनन्नु हुट्टिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सनातनो हि संकल्पः काम इत्यभिधीयते।  
@@ -328,6 +392,11 @@ About this time, a frog, living in water, appeared on the surface thereof from t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ समयदल्लि अग्नियु अडगिद्दनु. आदुदरिंद आ शापवु अवनिगॆ तागलिल्ल. देवतॆगळे! अग्नियिंद हुट्टुव पुत्रनु निम्म सर्व भयगळन्नू कित्तुहाकुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु नावाप तं शापं नष्टः स हुतभुक् तदा।  
@@ -353,6 +422,11 @@ About this time, a frog, living in water, appeared on the surface thereof from t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीवु अग्नियन्नु हुडुकि इंदे अवनन्नु ई कार्यक्कॆ नियोजिसि. अनघरे! तारकन वधॆय उपायवन्नु नानु निमगॆ हेळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्विष्यतां वै ज्वलनस्तथा चाद्य नियुज्यताम्।  
@@ -376,6 +450,11 @@ About this time, a frog, living in water, appeared on the surface thereof from t
 <details><summary>Ganguli</summary>
 
 Coming to that animal, he cursed the whole batrachian race, saying, 'Ye shall henceforth be deprived of the organ of taste.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तेजस्विगळ शापवु तेजस्विगळ मेलॆ प्रभावबीरुवुदिल्ल. बलशालियु तनगिंतलू हॆच्चिन बलशालियन्नु ऎदुरिसि दुर्बलने आगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -409,6 +488,11 @@ Coming to that animal, he cursed the whole batrachian race, saying, 'Ye shall he
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तपस्विय कामवे संकल्प मत्तु अभिरुचियागुत्तदॆ. आ सनातनतम अग्नियु वरवन्नु पडॆदुकॊंडवनन्नू वधिसबल्लनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्यादवध्यान् वरदानपि चैव तपस्विनः।  
@@ -434,6 +518,11 @@ Coming to that animal, he cursed the whole batrachian race, saying, 'Ye shall he
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ प्रभु अग्नियु जगत्पतियु. अनिर्देश्यनु. सर्वग मत्तु सर्वभावननु. सर्वभूतगळ हृदयदल्लि वासिसुव अवनु रुद्रनिगिंतलू हिरियनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जगत्पतिरनिर्देश्यः सर्वगः सर्वभावनः ।  
@@ -453,6 +542,11 @@ Coming to that animal, he cursed the whole batrachian race, saying, 'Ye shall he
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ तेजोराशि हुताशननन्नु नीवु बेगनॆ हुडुकि. आ देवने निम्म मनोगत कामनॆगळन्नु पूर्णगॊळिसुत्तानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -480,6 +574,11 @@ Coming to that animal, he cursed the whole batrachian race, saying, 'Ye shall he
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म ब्रह्मन आ मातन्नु केळि देवतॆगळु संसिद्धसंकल्परागि विभावसुवन्नु हुडुकलु तॆरळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् वाक्यमुपश्रुत्य ततो देवा महात्मनः।  
@@ -505,6 +604,11 @@ Coming to that animal, he cursed the whole batrachian race, saying, 'Ye shall he
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग ऋषिगळु सुररॊंदिगॆ मूरु लोकगळल्लियू अग्नियन्नु हुडुकिदरु. अवरॆल्लर मनस्सुगळू अग्निय मेलॆये इत्तु मत्तु ऎल्लरू अवनन्ने काणलु बयसिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -537,6 +641,11 @@ Coming to that animal, he cursed the whole batrachian race, saying, 'Ye shall he
 Having denounced this curse on the frog, he left the spot speedily for taking up his abode elsewhere.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगूद्वह! उत्तम तपस्सिनिंद कूडिद्द तेजस्वी मत्तु लोकविख्यात ऎल्ल सिद्ध-देवगणगळू ऎल्ल लोकगळल्लि अग्नियन्नु हुडुकतॊडगिदरु. तन्नल्लि ताने लीननागिद्द अग्निय बळि अवरिगॆ होगलिक्कागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परेण तपसा युक्ताः श्रीमन्तो लोकविश्रुताः।  
@@ -562,6 +671,11 @@ Having denounced this curse on the frog, he left the spot speedily for taking up
 <details><summary>Ganguli</summary>
 
 Verily, the puissant deity did not show himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अग्नियदर्शनवन्ने बयसिद्द मत्तु भयभीतरागिद्द देवतॆगळु रसातलदिंद मेलॆ बंदिद्द उरियुत्तिरुव अग्नियतेजस्सिनिंद क्लांतचित्तगॊंडिद्द ऒंदु जलेचर कप्पॆयन्नु नोडिदरु. अदु देवतॆगळिगॆ हेळितु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -606,6 +720,11 @@ Seeing the plight to which the frogs were reduced for having done them a service
 I shall tell thee everything regarding it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“देवतॆगळे! अग्नियु रसातलदल्लि वासिसुत्तिद्दानॆ. नानु आ प्रभु अग्नियिंद हुट्टिद संतापदिंद गाभरिगॊंडु इल्लिगॆ बंदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रसातलतले देवा वसत्यग्निरिति प्रभो।  
@@ -631,6 +750,11 @@ I shall tell thee everything regarding it.
 Do thou listen to me, O mighty-armed hero.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवान् हव्यवाहननु तन्न तेजस्सिनल्लि जलवन्नु संयोजिसि जलदल्लिये मलगिद्दानॆ. अवन तेजस्सिनिंदले नावु संतप्तरागिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स संसुप्तो जले देवा भगवान् हव्यवाहनः।  
@@ -650,6 +774,11 @@ Do thou listen to me, O mighty-armed hero.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळे! नीवु अग्नियन्नु नोडबयसिदरॆ मत्तु निमगॆ अवनल्लि एनादरू कॆलसविद्दरॆ अल्लिगॆ होगि अवनन्नु भेटिमाडि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -676,6 +805,11 @@ Do thou listen to me, O mighty-armed hero.'
 "The Deities said, 'Though deprived of tongues through the curse of Agni and, therefore, reft of the sensation of taste, ye shall yet be able to utter diverse kinds of speech.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुररे! होगि. नावू कूड अग्निय भयदिंद बेरॆ कडॆ हॊरटु होगुत्तेवॆ.” हीगॆ हेळि आ कप्पॆयु बेगने जलवन्नु प्रवेशिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गम्यतां साधयिष्यामो वयं ह्यग्निभयात् सुराः।  
@@ -695,6 +829,11 @@ Do thou listen to me, O mighty-armed hero.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मंडूकवु चाडिहेळिदुदु अग्निगॆ तिळियितु. अग अवनु मंडूकक्कॆ “निनगॆ रसद अनुभववागदिरलि!” ऎंदु शपिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -720,6 +859,11 @@ Do thou listen to me, O mighty-armed hero.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मंडूकक्कॆ शापवन्नित्तु अग्नियु वासिसलु इन्नॊंदु कडॆ होदनु. आ विभुवु देवतॆगळिगॆ काणिसिकॊळ्ळलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -752,6 +896,11 @@ Do thou listen to me, O mighty-armed hero.'
 Living within holes, deprived of food, reft of consciousness, wasted and dried up, and more dead than alive, all of you will be held by the Earth nevertheless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगूद्वह! आग देवतॆगळु मंडूकगळिगॆ माडिद अनुग्रहवन्नु हेळुत्तेनॆ. महाबाहो! ऎल्लवन्नू केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवास्त्वनुग्रहं चक्रुर्मण्डूकानां भृगूत्तम ।  
@@ -776,6 +925,11 @@ Living within holes, deprived of food, reft of consciousness, wasted and dried u
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु हेळिदरु: “अग्निशापदिंद निमगॆ नालिगॆयिल्लदे रसद ज्ञानवागदे इद्दरू नीवु नम्म कृपॆयिंद बहुविधद वाणियन्नु उच्छरिसबल्लिरि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -802,6 +956,11 @@ _देवता बोले—_ मेढको! अग्निदेवक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बिलदल्लि वासिसुवाग आहारसिगदे नीवु प्राणरहितरागि ऒणगि होदरू भूमियु निम्मन्नु धारणॆमाडिकॊंडिरुत्तदॆ. मळॆय नीरु दॊरॆयलु पुनः नीवु जीवदिंद मेलेळुत्तीरि. घन अंधकारदिंद तुंबिरुव रात्रियल्लियू नीवु विचरिसबल्लिरि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -830,6 +989,11 @@ _देवता बोले—_ मेढको! अग्निदेवक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कप्पॆगळिगॆ हीगॆ हेळिद देवतॆगळु पुनः महियल्लि हुताशननन्नु हुडुकतॊडगिदरु. आदरॆ अवरिगॆ अग्नियु ऎल्लियू दॊरकलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा तांस्ततो देवाः पुनरेव महीमिमाम् ॥ ३३ ॥  
@@ -855,6 +1019,11 @@ _देवता बोले—_ मेढको! अग्निदेवक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भृगूद्वह! आग इंद्रन ऐरावतन समनाद विशालकाय गजराजनु “अश्वत्थवु अग्निरूपवु” ऎंदु देवतॆगळिगॆ हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -885,6 +1054,11 @@ _देवता बोले—_ मेढको! अग्निदेवक�
 <details><summary>Ganguli</summary>
 
 Ye shall also be able to wander about at night-time when everything is enveloped in thick darkness.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग क्रोधमूर्छितनाद अग्नियु ऎल्ल आनॆगळन्नू शपिसुत्ता “निम्म नालिगॆयु हिंदुमुंदागलि!” ऎंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -918,6 +1092,11 @@ Ye shall also be able to wander about at night-time when everything is enveloped
 Having said this unto the frogs, the deities once more went over every part of the earth for finding out the deity of blazing flames.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न इरुविकॆयन्नु सूचिसिद आनॆगळिगॆ हीगॆ हेळि अग्नियु अश्वत्थदिंद हॊरबंदु मलगलु बयसि शमीवृक्षदॊळगॆ प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा निःसृतोऽश्वत्थादग्निर्वारणसूचितः ।  
@@ -944,6 +1123,11 @@ Having said this unto the frogs, the deities once more went over every part of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! भृगुकुलश्रेष्ठ! आग प्रीतराद सत्यपराक्रमि देवतॆगळु आनॆगळिगॆ याव अनुग्रह माडिदरु ऎन्नुवुदन्नु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -975,6 +1159,11 @@ Having said this unto the frogs, the deities once more went over every part of t
 In spite of all their efforts, however, they failed to get at him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु हेळिदरु: “निम्म नालिगॆयु हिंदुमुंदादरू नीवु ऎल्ल विधद आहारवन्नू सेविसबल्लिरि. मत्तु उच्छस्वरदल्लि वाणियन्नु उच्छरिसबल्लिरि. आदरॆ अदरिंद यावुदे अक्षरद अभिव्यक्तियागुवुदिल्ल.” हीगॆ हेळि देवतॆगळु पुनः अग्नियन्नु अनुसरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतीपया जिह्वयापि सर्वाहारं करिष्यथ।  
@@ -1002,6 +1191,11 @@ Then, O perpetuator of Bhrigu's race, an elephant, as large and mighty as the el
 "The Deities said, 'With the aid of even your tongues bent inwards ye shall be able to eat all things, and with even those tongues ye shall be able to utter cries that will only be indistinct. Having blessed the elephants in this way, the denizens of Heaven once more resumed their search after Agni. Indeed, having issued out of the Aswattha tree, the deity of fire had entered the heart of Sami. This new abode of Agni was divulged by a parrot. The gods thereupon proceeded to the spot. Enraged with the conduct of the parrot, the deity of blazing flames cursed the whole parrot race, saying, 'Ye shall from this day be deprived of the power of speech.' Indeed, the eater of sacrificial libations turned up the tongues of all the parrots.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टरल्लि अग्नियु अश्वत्थदिंद हॊरबंदु शमीगर्भवन्नु प्रवेशिसिदनु. विप्र! गिळिगळु अग्निय कुरुहन्नु देवतॆगळिगॆ हेळलु अवरु शमीवृक्षदॆडॆगॆ ओडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा पुनरेवाग्निमनुसस्रुर्दिवौकसः ।  
@@ -1027,6 +1221,11 @@ Then, O perpetuator of Bhrigu's race, an elephant, as large and mighty as the el
 Beholding Agni at the place pointed out by the parrot, and witnessing the curse denounced upon him, the gods, feeling a compassion for the poor creature, blessed him, saying, 'In consequence of thy being a parrot, thou shalt not be wholly deprived of the power of speech. Though thy tongue has been turned backwards, yet speech thou shalt have, confined to the letter K. Like that of a child or an old man, thy speech shall be sweet and indistinct and wonderful.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नियादरो गिळिगळिगॆ “मातिल्लदवरागुत्तीरि!” ऎंदु शपिसिदनु. अग्नियु अवर नालिगॆयन्नु हिंदुमुंदॆ माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुकेन ख्यापितो विप्र तं देवाः समुपाद्रवन्।  
@@ -1048,6 +1247,13 @@ Beholding Agni at the place pointed out by the parrot, and witnessing the curse 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अग्नियन्नु नोडि देवतॆगळु गिळिगळ मेलॆ दयान्वितरागि “पक्षिगळे! निम्म वाणियु संपूर्णवागि नष्टवागदिरलि. [^bmr_13_084_84_3]
+
+[^bmr_13_084_84_3]: शुकत्वे (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1075,6 +1281,11 @@ Beholding Agni at the place pointed out by the parrot, and witnessing the curse 
 Having said these words unto the parrot, and beholding the deity of fire within the heart of the Sami, the gods made Sami wood a sacred fuel fit for producing fire in all religious rites. It was from that time that fire is seen to reside in the heart of the Sami. Men came to regard the Sami as proper means for producing fire (in sacrifice). The waters that occur in the nethermost regions had come into contact with the deity of blazing flames. Those heated waters, O thou of Bhrigu's race, are vomited forth by the mountain springs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नालिगॆयु हिंदुमुंदादरू निम्म वाणियु मधुरवागुवुदु. प्रवृद्धरिगॆ बालकर वाणियु हेगॆ मधुरवॆनिसुवुदो हागॆ निम्म वाणियू कूड अद्भुतवॆनिसुवुदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बालस्येव प्रवृद्धस्य कलमव्यक्तमद्‌भुतम् ।
@@ -1098,6 +1309,13 @@ Having said these words unto the parrot, and beholding the deity of fire within 
 <details><summary>Ganguli</summary>
 
 In consequence, indeed, of Agni having resided in them for some time, they became hot through his energy. Meanwhile, Agni, beholding the gods, became grieved.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि शमीगर्भदल्लि अग्नियन्नु नोडि देवतॆगळु सर्वक्रियॆगळिगू शमीवृक्षवे अग्निय पवित्रस्थानवॆंदु नियमिसिदरु.
+
+अंदिनिंद अग्नियु शमीगर्भदल्लि दृष्टिगोचरनाग तॊडगिदनु. मानवरु अग्नियन्नु प्रकटगॊळिसलु शमिय मंथनद उपायवन्नु कंडुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1136,6 +1354,11 @@ In consequence, indeed, of Agni having resided in them for some time, they becam
 Addressing the deities, he asked them, 'What is the reason of your presence here?' Unto him the deities and the great Rishi said, 'We wish to set thee to a particular task. It behoveth thee to accomplish it. When accomplished, it will redound greatly to thy credit.' [^g13_13_85_6_n1]
 
 [^g13_13_85_6_n1]: This refers to the practice of making the sacrificial fire by rubbing two sticks of Sami. It is a very inflammable wood and is used hence in all sacred rites.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भार्गव! रसातलदल्लि अग्नियु स्पर्शिसिद्द मत्तु मलगिद्द नीरु अवन तेजस्सिनिंद संतप्तगॊंडु पर्वतद बिसि चिलुमॆगळ रूपदल्लि हॊरबंदितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1178,6 +1401,11 @@ Addressing the deities, he asked them, 'What is the reason of your presence here
 "Agni said, 'Tell me what your business is. I shall, ye gods, accomplish it. I am always willing to be set by you to any task you wish.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळन्नु नोडि अग्नियु व्यथितनागि केळिदनु: “याव उद्देशदिंद इल्लिगॆ निम्म शुभागमनवायितु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाग्निर्देवता दृष्ट्वा बभूव व्यथितस्तदा।  
@@ -1198,6 +1426,11 @@ Addressing the deities, he asked them, 'What is the reason of your presence here
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग सर्व देवतॆगळू मत्तु महर्षिगळू अवनिगॆ हेळिदरु: “नावु निन्नन्नु ऒंदु कार्यदल्लि नियोजिसुत्तेवॆ. अदन्नु नीनु माडबेकु. आ कार्यवन्नु संपन्नगॊळिसिदरॆ निनगू कूड अति दॊड्ड लाभवागुवुदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1230,6 +1463,11 @@ Addressing the deities, he asked them, 'What is the reason of your presence here
 Do not scruple, therefore, to command me.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नियु हेळिदनु: “सुररे! निम्म कार्यवेनिदॆयो हेळिरि. अवॆल्लवन्नू नानु माडुत्तेनॆ. नानु निम्म आज्ञापालकनु. ई विषयदल्लि नीवु अन्यथा विचारिसबेकादुदेनू इल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रूत यद् भवतां कार्यं कर्तास्मि तदहं सुराः।  
@@ -1260,6 +1498,11 @@ _अग्निने कहा—_ देवताओ! आपलोगों�
 "The Deities said, 'There is an Asura of the name of Taraka who has been filled with pride in consequence of the boon he has obtained from Brahman. Through his energy he is able to oppose and discomfit us. Do thou ordain his destruction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु हेळिदरु: “तारकनॆंब असुरनु ब्रह्मन वरवन्नु पडॆदु दर्पितनागि तन्न वीर्यदिंद नम्मन्नु बाधिसुत्तिद्दानॆ. अवन वधॆगॆ यावुदादरू उपायवन्नु माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असुरस्तारको नाम ब्रह्मणो वरदर्पितः।  
@@ -1283,6 +1526,11 @@ _देवता बोले—_ अग्निदेव! एक तारक�
 <details><summary>Ganguli</summary>
 
 O sire, do thou rescue these deities, these Prajapatis, and these Rishis, O highly blessed Pavaka!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! पावक! ई महाभाग देवगणगळन्नु, प्रजापतिगणगळन्नु मत्तु ऋषिगळन्नू परिपालिसु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1310,6 +1558,11 @@ O sire, do thou rescue these deities, these Prajapatis, and these Rishis, O high
 O puissant one, do thou beget a heroic son possessed of thy energy, who will dispel, O bearer of sacrificial libations, our fears from that Asura.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! हव्यवाहन! तेजस्वी मत्तु महावीर पुत्रनन्नु हुट्टिसु. अवनु असुरनिंदागुव नम्म भयवन्नु नाशमाडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपत्यं तेजसा युक्तं प्रवीरं जनय प्रभो।  
@@ -1333,6 +1586,11 @@ O puissant one, do thou beget a heroic son possessed of thy energy, who will dis
 <details><summary>Ganguli</summary>
 
 We have been cursed by the great goddess Uma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महादेविय शापक्कॊळगाद नमगॆ निन्न बलवीर्यवल्लदे बेरॆ याव आश्रयवू इल्ल. नम्मन्नु रक्षिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1361,6 +1619,11 @@ We have been cursed by the great goddess Uma.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि हागॆये आगलॆंदु हेळि भगवान् दुराधर्ष अग्नियु भागीरथी गंगातीरक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स तथेत्युक्त्वा भगवान् हव्यवाहनः।  
@@ -1384,6 +1647,11 @@ We have been cursed by the great goddess Uma.
 <details><summary>Ganguli</summary>
 
 There is nothing else then thy energy which can be our refuge now.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंगॆयु रुद्रन आ तेजस्सन्नु गर्भरूपदल्लि धरिसिदळु. आग अदु ऒण कट्टिगॆय मध्यॆ बॆळॆयुव अग्नियंतॆ वर्धिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1411,6 +1679,11 @@ There is nothing else then thy energy which can be our refuge now.
 Do thou, therefore, O puissant deity, rescue us all.' Thus addressed, the illustrious and irresistible bearer of sacrificial libations answered, saying, 'Be it so', and he than proceeded towards Ganga otherwise called Bhagirathi. He united himself in (spiritual) congress with her and caused her to conceive.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ गर्भद तेजस्सिनिंद विह्वलळाद गंगॆयु तीव्र संतापपट्टळु मत्तु अदन्नु सहिसिकॊळ्ळलु अवळिगागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेजसा तस्य देवस्य गंगा विह्वलचेतना।  
@@ -1434,6 +1707,11 @@ Do thou, therefore, O puissant deity, rescue us all.' Thus addressed, the illust
 <details><summary>Ganguli</summary>
 
 Verily, in the womb of Ganga the seed of Agni began to grow even as Agni himself grows (when supplied with fuel and aided by the wind). With the energy of that god, Ganga became exceedingly agitated at heart. Indeed, she suffered great distress and became unable to bear it. When the deity of blazing flames cast his seed endued with great energy into the womb of Ganga, a certain Asura (bent on purposes of his own) uttered a frightful roar. In consequence of that frightful roar uttered by the Asura for purposes of his own (and not for terrifying her), Ganga became very much terrified and her eyes rolled in fear and betrayed her agitation. Deprived of consciousness, she became unable to bear her body and the seed within her womb. The daughter of Jahnu, inseminated with the energy of the illustrious deity, began to tremble. Overwhelmed with the energy of the seed she held in her womb, O learned Brahmana, she then addressed the deity of blazing fire, saying, 'I am no longer capable, O illustrious one, of bearing thy seed in my womb. Verily, I am overcome with weakness by this seed of thine. The health I had in days before is no longer mine. I have been exceedingly agitated, O illustrious one, and my heart is dead within me, O sinless one.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अग्नियिंद गंगॆयल्लि स्थापितगॊंड आ तेजस्वी गर्भवु बॆळॆयुत्तिरुवाग ओर्व असुरनु बंदु भैरव कूगन्नु कूगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1462,6 +1740,11 @@ Verily, in the womb of Ganga the seed of Agni began to grow even as Agni himself
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ आकस्मिक महा सिंहनाददिंद भयभीतळाद गंगॆय कण्णुगळु तिरुगतॊडगिदवु मत्तु अवळ कण्णुगळिंद कण्णीरु सुरियतॊडगितु. मूर्छितळाद अवळिगॆ आ गर्भवन्नु मत्तु तन्नन्नु ताने सहिसिकॊळ्ळलु साध्यवागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अबुद्धिपतितेनाथ नादेन विपुलेन सा।  
@@ -1488,6 +1771,11 @@ Verily, in the womb of Ganga the seed of Agni began to grow even as Agni himself
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विप्र! आ तेजस्सिनिंद अंगांगळल्लि संतप्तळाद जाह्नवियु नडुगुत्ता गर्भद बलदिंद कर्शितळागि हेळिदळु: “भगवन्! निन्न ई तेजस्सन्नु सहिसिकॊळ्ळलारॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1524,6 +1812,11 @@ Verily, in the womb of Ganga the seed of Agni began to grow even as Agni himself
 O foremost of all persons endued with penances, I am in capable of bearing thy seed any longer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! भगवन्! इदरिंद नानु विमूढळागिबिट्टिद्देनॆ. मॊदलिनंतॆ स्वस्थळागिल्ल. नानु विह्वलळागिद्देनॆ. नन्न तेजस्सु नष्टवागुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमूढास्मि कृतानेन न मे स्वास्थ्यं यथा पुरा।  
@@ -1554,6 +1847,11 @@ O foremost of all persons endued with penances, I am in capable of bearing thy s
 I shall cast it off, compelled by the distress that has overtaken me, and not by caprice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपनरल्लि श्रेष्ठ! इन्नु ननगॆ ई गर्भवन्नु धरिसिकॊंडिरुव शक्तियिल्लवागिदॆ. ई असह्य दुःखदिंदागि नानु इदन्नु त्यजिसलु बयसुत्तेनॆ. नन्नदे इष्टदिंदल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धारणे नास्य शक्ताहं गर्भस्य तपतां वर।  
@@ -1577,6 +1875,13 @@ I shall cast it off, compelled by the distress that has overtaken me, and not by
 <details><summary>Ganguli</summary>
 
 There has been no actual contact of my person with thy seed, O illustrious deity of blazing flames! Our union, having for its cause the distress that has overtaken the deities, has been suitable and not of the flesh, O thou of great splendour. Whatever merit or otherwise there may be in this act (intended to be done by me), O eater of sacrificial libations, must belong to thee. Verily, I think, the righteousness or unrighteousness of this deed must be thine.' Unto her the deity of fire said, 'Do thou bear the seed. Do, indeed, bear the foetus endued with my energy. It will lead to great results. Thou art, verily, capable of bearing the entire earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विभावसो! महाद्युते! देव! ई चेतस्सिनॊंदिगॆ नन्न संपर्कवेनू इल्ल. ई समयदल्लि उंटागिरुव अति सूक्ष्म संबंधवू कूड देवतॆगळिगॆ बंदिरुव विपत्तन्नु दूरमाडबेकॆंब उद्देशदिंदले आगिदॆ. [^bmr_13_084_84_4]
+
+[^bmr_13_084_84_4]: तेजसोऽस्ति (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1605,6 +1910,11 @@ There has been no actual contact of my person with thy seed, O illustrious deity
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हुताशन! ई कार्यदल्लि यावुदादरू गुण अथवा दोषविद्दरॆ अथवा धर्म-अधर्मगळिद्दरॆ अवॆल्लवुगळ उत्तरदायित्ववु निन्न मेलॆये इदॆ. इदु नन्न मत.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदत्र गुणसम्पन्नमितरद् वा हुताशन।  
@@ -1630,6 +1940,11 @@ There has been no actual contact of my person with thy seed, O illustrious deity
 Thou wilt gain nothing by not holding this energy.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग वह्नियु अवळिगॆ “ई गर्भवु नन्न तेजस्सिनिंद युक्तवागिदॆ. इदरिंद महा गुणयुक्त फलवुंटागुवुदु. इदन्नु धरिसिकॊंडिरु. धारणॆमाडिकॊंडिरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामुवाच ततो वह्निर्धार्यतां धार्यतामिति।  
@@ -1653,6 +1968,11 @@ Thou wilt gain nothing by not holding this energy.'
 <details><summary>Ganguli</summary>
 
 That foremost of streams, though thus passed by the deity of fire as also by all the other deities, cast off the seed on the breast of Meru, that foremost of all mountains.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु इडी पृथ्वियन्ने धरिसलु समर्थळागिरुवॆ. इन्नु ई गर्भधारणॆ माडिकॊळ्ळलु निनगॆ स्वल्पवू असाध्यवल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1681,6 +2001,11 @@ That foremost of streams, though thus passed by the deity of fire as also by all
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नि मत्तु देवतॆगळु तडॆदरू आ सरिद्वरॆयु आ गर्भवन्नु गिरिश्रेष्ठ मेरुपर्वतद मेलॆ विसर्जिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा वह्निना वार्यमाणा देवैरपि सरिद्वरा।  
@@ -1704,6 +2029,11 @@ That foremost of streams, though thus passed by the deity of fire as also by all
 <details><summary>Ganguli</summary>
 
 Capable (somehow) of bearing that seed, yet oppressed by the energy of Rudra (for Agni is identical with Rudra), she failed to hold that seed longer in consequence of its burning energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गर्भवन्नु धरिसलु समर्थळागिद्दरू रुद्रन तेजस्सिनिंद प्रधर्षितगॊंडिद्द आ गर्भवन्नु अवळिगॆ धरिसलागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1739,6 +2069,11 @@ Capable (somehow) of bearing that seed, yet oppressed by the energy of Rudra (fo
 After she had cast it off, through sheer distress, that blazing seed having the splendour of fire, O perpetuator of Bhrigu's race, Agni saw her, and asked that foremost of streams, 'Is it all right with the foetus thou hast cast off? Of what complexion has it been, O goddess? Of what form does it look? With what energy does it seem to be endued? Do thou tell me all about it.'
 
 "Ganga said, 'The foetus is endued with the complexion of gold. In energy it is even like thee, O sinless one! Of an excellent complexion, perfectly stainless, and blazing with splendour, it has illuminated the entire mountain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भृगूद्वह! गंगॆयु वैश्वानरन प्रभॆयिंद बॆळगुत्तिद्द आ गर्भवन्नु दुःखदिंदले त्यजिसिद नंतर अदन्नु अवळु अग्निगॆ तोरिसिदळु. आग अवनु सरित्तुगळल्लि श्रेष्ठॆ गंगॆयन्नु प्रश्निसिदनु: “देवी! निन्न गर्भवु सुखदिंद बॆळॆयुत्तिदॆ ताने? अदर कांतियु हेगिदॆ अथवा अदर रूपवु हेगॆ काणुत्तिदॆ? अवनु ऎष्टु तेजोयुक्तनागिद्दानॆ? इवॆल्लवन्नू ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1783,6 +2118,11 @@ After she had cast it off, through sheer distress, that blazing seed having the 
 O foremost of all persons endued with penances, the fragrance emitted by it resembles the cool perfume that its scattered by lakes adorned with lotuses and Nyphoea stellata, mixed with that of the Nauclea Cadamba.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंगॆयु हेळिदळु: “अनल! आ गर्भवादरो चिन्नवु. तेजस्सिनल्लि अवनु निन्नंतॆये इद्दानॆ. सुवर्णदंतॆ विमलनू, प्रकाशितनू आगिद्दानॆ. इडी पर्वतवन्ने बॆळगिसुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातरूपः स गर्भो वै तेजसा त्वमिवानघ।  
@@ -1806,6 +2146,11 @@ _गंगा बोलीं—_ देव! वह गर्भ क्या �
 <details><summary>Ganguli</summary>
 
 With the splendour of that foetus everything around it seemed to be transformed into gold even as all things on mountain and low land seem to be transformed into gold by the rays of the Sun. Indeed, the splendour of that foetus, spreading far, falls upon mountains and rivers and springs. Indeed, it seems that the three worlds, with all their mobile and immobile creatures, are being illuminated by it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तापनरल्लि श्रेष्ठ! कमल मत्तु उत्पलगळिंद कूडिद सरोवरदंतॆ अवन अंगगळु शीतलवागिवॆ मत्तु कदंब पुष्पगळंतॆ अवनिंद मधुर सुगंधवु सूसुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1833,6 +2178,11 @@ With the splendour of that foetus everything around it seemed to be transformed 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भास्करन किरणगळंतिरुव आ गर्भद तेजस्सु याव द्रव्यद मेलॆ बीळुत्तिदॆयो – भूमियल्लागली अथवा पर्वतगळल्लियागली – ऎल्लवू कांचनरूपवन्नु तळॆदंतॆ ऎल्लकडॆ काणुत्तिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1866,6 +2216,11 @@ With the splendour of that foetus everything around it seemed to be transformed 
 Even of this kind is thy child, O illustrious bearer of sacrificial libations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ बालकनु तन्न तेजस्सिनिंद चराचर प्राणिगळन्नु प्रकाशितगॊळिसुत्ता पर्वतगळु, नदिगळु मत्तु चिलुमॆगळ कडॆ ओडुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्यधावत शैलांश्च नदीः प्रस्रवणानि च ॥ ७५ ॥  
@@ -1895,6 +2250,11 @@ Even of this kind is thy child, O illustrious bearer of sacrificial libations.
 <details><summary>Ganguli</summary>
 
 Like unto Surya or thy blazing self, in beauty it is even like a second Soma.' Having said these words, the goddess disappeared there and then.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हव्यवाहन! भगवन्! निन्न पुत्रनु इंथहदे रूपवंतनु. अवनु सूर्य मत्तु निन्न समान कांतियिंद इन्नॊंदु सोमनो ऎंबंतॆ तोरुत्तिद्दानॆ.” हीगॆ हेळि आ देवियु अल्लिये अंतर्धानळादळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1930,6 +2290,11 @@ Like unto Surya or thy blazing self, in beauty it is even like a second Soma.' H
 Pavaka also, of great energy, having accomplished the business of the deities proceeded to the place he liked, O delighter of the Bhrigus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भार्गवनंदन! तेजस्वी पावकनू कूड दिवौकसर कार्यवन्नु माडि तनगिष्टवाद प्रदेशक्कॆ हॊरटुहोदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तु सा देवी तत्रैवान्तरधीयत।  
@@ -1961,6 +2326,11 @@ Pavaka also, of great energy, having accomplished the business of the deities pr
 <details><summary>Ganguli</summary>
 
 It was in consequence of the result of this act that the Rishis and the deities bestowed the name of Hiranyaretas upon the deity of fire. And because the Earth held that seed (after the goddess Ganga had cast it upon her), she also came to be called by the name of Vasumati.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई कर्म मत्तु गुणगळिंद ऋषिगळु मत्तु देवतॆगळु अग्नियन्नु हिरण्यरेता ऎंब हॆसरिनिंदलू करॆयुत्तारॆ. हागॆये देवी पृथ्वियु वसुमति ऎंदादळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1997,6 +2367,11 @@ It was in consequence of the result of this act that the Rishis and the deities 
 Meanwhile; that foetus, which had sprung from Pavaka and been held for a time by Ganga, having fallen on a forest of reeds, began to grow and at last assumed a wonderful form.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पावकोद्भव गांगेय आ महातेजस्वी गर्भवु दिव्य शरवणवन्नु सेरि अल्लि बॆळॆदु अद्भुतनागि कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु गर्भो महातेजा गांगेयः पावकोद्भवः।  
@@ -2020,6 +2395,11 @@ Meanwhile; that foetus, which had sprung from Pavaka and been held for a time by
 <details><summary>Ganguli</summary>
 
 The presiding goddess of the constellation Krittika beheld that form resembling the rising sun. She thenceforth began to rear that child as her son with the sustenance of her breast.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बालार्कसदृशनागि बॆळगुत्तिद्द आ बालकनन्नु कृत्तिकॆयरु नोडिदरु मत्तु अवनन्नु तम्म पुत्रनॆंदे तिळिदु तम्म स्तनपानदिंद अवनन्नु पोषिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2053,6 +2433,11 @@ The presiding goddess of the constellation Krittika beheld that form resembling 
 For this reason, that child of pre-eminent splendour came to be called Kartikeya after her name. And because he grew from seed that fell out of Rudra's body, he came to be called Skanda. The incident also of his birth having taken place in the solitude of a forest of reeds, concealed from everybody's view, led to his being called by the name of Guha. It was in this way that gold came into existence as the offspring of the deity of blazing flames.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ परमद्युतियु कार्तिकेयत्ववन्नु पडॆदुकॊंडनु. शिवन स्खलित वीर्यदिंद उत्पन्ननादुदरिंद अवन हॆसरु स्कंद ऎंदू आयितु मत्तु पर्वत गुहॆगळल्लि निवासमाडुत्तिद्दुदरिंद अवनु गुह ऎंदू आदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स कार्तिकेयत्वमवाप परमद्युतिः।  
@@ -2078,6 +2463,11 @@ For this reason, that child of pre-eminent splendour came to be called Kartikeya
 Hence it is that gold came to be looked upon as the foremost of all things and the ornament of the very gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ जातवेदसन संतानरूपदल्लि सुवर्णद उत्पत्तियायितु. अदरल्लियू जांबूनद ऎंब सुवर्णवु अत्यंत श्रेष्ठवु मत्तु अदु देवतॆगळ भूषणवू हौदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सुवर्णमुत्पन्नमपत्यं जातवेदसः ।  
@@ -2101,6 +2491,11 @@ Hence it is that gold came to be looked upon as the foremost of all things and t
 <details><summary>Ganguli</summary>
 
 It was from this circumstance that gold came to be called by the name of Jatarupam. It is the foremost of all costly things, and among ornaments also it is the foremost. The cleanser among all cleansing things, it is the most auspicious of all auspicious objects.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंदिनिंद सुवर्णद हॆसरु जातरूप ऎंदायितु. सुवर्णवु भगवान् अग्नियु. अदु ईश्वर मत्तु प्रजापतियु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2161,6 +2556,13 @@ Verily, gold is said to have for its essence Agni and Soma.' [^g13_13_85_9_n1] [
 [^g13_13_85_9_n4]: Jatarupa refers to the incident of its having assumed an excellent form after its birth from Agni.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! कनकवु पवित्रवादवुगळल्लिये पवित्रवादुदु. जातरूपवन्नु अग्नि-सोम स्वरूपवॆंदु हेळिद्दारॆ.
+
+सुवर्णवु रत्नगळल्लिये उत्तम रत्नवु. भूषणगळल्लिये उत्तमवु. पवित्रवादवुगळल्लि पवित्रवु मत्तु मंगळवादवुगळल्लि मंगळवु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पवित्राणां पवित्रं हि कनकं द्विजसत्तमाः।  
@@ -2191,6 +2593,11 @@ Verily, gold is said to have for its essence Agni and Soma.' [^g13_13_85_9_n1] [
 "Vasishtha continued, 'This history also, O Rama, called Brahmadarsana, was heard by me in days of yore, respecting the achievement of the Grandsire Brahman who is identifiable with the Supreme Soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठनु हेळिदनु: “परमात्म पितामह ब्रह्मन ब्रह्मदर्शनवॆंब वृत्तांतवन्नु नानु हिंदॆ हेगॆ केळिद्दॆनो अदन्नु हेळुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि चेदं पुरा राम श्रुतं मे ब्रह्मदर्शनम्।  
@@ -2218,6 +2625,11 @@ _वसिष्ठजी कहते हैं—_ परशुराम! प�
 <details><summary>Ganguli</summary>
 
 To a sacrifice performed in days of yore by that foremost of gods, viz., Lord Rudra, O thou of great might, who on that occasion had assumed the form of Varuna, there came the Munis and all the deities with Agni at their head. To that sacrifice also came all the sacrificial limbs (in their embodied forms), and the Mantra called Vashat in his embodied form. All the Samans also and all the Yajushes, numbering by thousands and in their embodied forms, came there. The Rig-Veda also came there, adorned with the rules of orthoepy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! प्रभो! राम! ऒम्मॆ देव रुद्रनु वरुणन रूपवन्नु धरिसि वरुणन राज्यदल्लि प्रतिष्ठितनागिद्दनु. आ समयदल्लि अवन यज्ञदल्लि अग्निये मॊदलाद संपूर्ण देवतॆगळु मत्तु ऋषिगळु आगमिसिदरु. मूर्तिमानरागि संपूर्ण यज्ञांग, वषट्कार, साकार साम, सहस्रारु यजुर्मंत्रगळु मत्तु पद-क्रम विभूषित ऋग्वेदवू अल्लि उपस्थितवादवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2264,6 +2676,11 @@ To a sacrifice performed in days of yore by that foremost of gods, viz., Lord Ru
 The Lakshanas, the Suras, the Niruktas, the Notes arranged in rows, and the syllable Om, as also Nigraha and Pragraha, all came there and took their residence in the eye of Mahadeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदगळ लक्षण, उदात्तादि स्वरगळु, स्तोत्र, निरुक्त, सुरपंक्ति, ॐकार मत्तु यज्ञद नेत्रस्वरूप प्रग्रह मत्तु निग्रहगळू अल्लि उपस्थितरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लक्षणानि स्वराः स्तोभा निरुक्तं सुरपङ्‌क्तयः।  
@@ -2293,6 +2710,11 @@ The Lakshanas, the Suras, the Niruktas, the Notes arranged in rows, and the syll
 <details><summary>Ganguli</summary>
 
 The Vedas with the Upanishads, Vidya and Savitri, as also, the Past, the Present, and the Future, all came there and were held by the illustrious Siva. The puissant Lord of all then poured libations himself into his own self.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदगळु, उपनिषत्तुगळु, विद्यॆ, सावित्रियरू अल्लिद्दरु. भगवान् शिवनु भूत-वर्तमान-भविष्यगळन्नु धरिसि स्वयं ताने तन्नन्नु आहुतियन्नागित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2403,6 +2825,13 @@ Even He is Brahman and Siva and Rudra and Varuna and Agni and Prajapati. He is t
 Sacrifice (in his embodied form), and Penance, and all the union rites, and the goddess Diksha blazing with rigid observances, the several points of the compass with the deities that respectively preside over them, the spouses of all the deities, their daughters, and the celestial mothers, all came together in a body to Pasupati, O perpetuator of Bhrigu's race. Verily, beholding that sacrifice of the high-souled Mahadeva who had assumed the form of Varuna, all of them became highly pleased.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुकुलोद्वह! आग अल्लिगॆ देवपत्नियरु, देवकन्यॆयरु मत्तु देवतॆगळ मातररु ऒट्टिगे बंदिद्दरु. [^bmr_13_085_85_2]
+
+[^bmr_13_085_85_2]: इदक्कॆ मॊदलु ई अधिक श्लोकगळिवॆ: यज्ञं च शोभयामास बहुरूपं पिनाकधृत्।   धौर्नभः पृथिवी खं च तथा चैवैष भूपतिः।   सर्वविद्येश्वरः श्रीमानेष चापि विभावसुः।।   एष ब्रह्मा शिवो रुद्रो वरुणोऽग्निः प्रजापतिः।   कीर्यते भगवान् देवः सर्वभूतपतिः शिवः।।   तस्य यज्ञः पशुपतेस्तपः क्रतव एव च।   दीक्षा दीप्तव्रता देवी दिशाश्च सदिगीश्वराः।।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य यज्ञः पशुपतेस्तपः क्रतव एव च।  
@@ -2438,6 +2867,11 @@ Sacrifice (in his embodied form), and Penance, and all the union rites, and the 
 Seeing the celestial damsels of great beauty, the seed of Brahman came out and fell upon the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म वरुण पशुपतिय आ यज्ञदिंद देवांगनॆयरु प्रीतरागलु अवरन्नु नोडिद स्वयंभु ब्रह्मन वीर्यवु स्खलितगॊंडु भूमिय मेलॆ बिद्दितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञं पशुपतेः प्रीता वरुणस्य महात्मनः।  
@@ -2461,6 +2895,11 @@ Seeing the celestial damsels of great beauty, the seed of Brahman came out and f
 <details><summary>Ganguli</summary>
 
 In consequence of the seed having fallen on the dust, Pushan (Surya) took up that dust mixed with the particles of seed from the earth with his hands and cast it into the sacrificial fire. Meanwhile, the sacrifice with the sacred fire of blazing flames was commenced and it went on.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग भूमिय मेलॆ ब्रह्मन वीर्यदिंद नॆनॆदिद्द मण्णिन कणगळन्नु ऎरडु कैगळिंद ऎत्ति पूषनु अदे अग्नियल्लि हाकिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2493,6 +2932,11 @@ In consequence of the seed having fallen on the dust, Pushan (Surya) took up tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर प्रज्वलित अग्निय आ यज्ञवु नडॆयुत्तिरलु ब्रह्मन वीर्यवु पुनः स्खलनवायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2530,6 +2974,11 @@ In consequence of the seed having fallen on the dust, Pushan (Surya) took up tha
 Brahman (as the Hotri) was pouring libations on the fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुनंदन! स्खलितवागुत्तिद्दंतॆये आ वीर्यवन्नु ब्रह्मनु ताने हुट्टिनल्लि हिडिदु स्वयं मंत्रोच्छारणॆगळॊंदिगॆ तुप्पदंतॆ अदन्नु होमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्कन्नमात्रं च तच्छुक्रं स्रुवेण परिगृह्य सः।  
@@ -2553,6 +3002,11 @@ Brahman (as the Hotri) was pouring libations on the fire.
 <details><summary>Ganguli</summary>
 
 While thus employed, the grandsire became excited with desire (and his seed came out). As soon as that seed came out, he took it up with the sacrificial ladle and poured it as a libation of ghee, O delighter of the Bhrigus, with the necessary Mantras, on the blazing fire. From that seed, Brahman of great energy caused the four orders of creatures to spring into existence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वीर्यवान् ब्रह्मनु आ त्रिगुणात्मिक तेजस्सिनिंद चतुर्विध प्राणिसमुदायक्कॆ जन्मवित्तनु. अवर वीर्यद रजोगुणदिंद जगत्तिनल्लि तैजस प्रवृत्तिप्रधान जंगम प्राणिगळ उत्पत्तियायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2585,6 +3039,11 @@ While thus employed, the grandsire became excited with desire (and his seed came
 That seed of the Grandsire was endued with the three attributes of Sattwa, Rajas, and Tamas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तमोगुणद अंशदिंद तामस पदार्थगळाद स्थावर वृक्ष मॊदलादवुगळु प्रकटगॊंडवु. वीर्यदल्लिद्द सत्त्व गुणद अंशवु राजस मत्तु तामसगळल्लि सेरिकॊंडितु. आकाशवे मॊदलाद संपूर्ण विश्ववे आ नित्य प्रकाश बुद्धि सत्त्वद स्वरूपवे आगिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमसस्तामसा भावा व्यापि सत्त्वं तथोभयम्।  
@@ -2614,6 +3073,11 @@ That seed of the Grandsire was endued with the three attributes of Sattwa, Rajas
 <details><summary>Ganguli</summary>
 
 From that element in it which represented the principle of Rajas, sprang all mobile creatures endued with the principle of Pravritti or action. From the element of Tamas in it, sprang all immobile creatures. The principle of Sattwa, however, which dwelt in that seed, entered both kinds of existences. That attribute of Sattwa is of the nature of Tejas or Light (being identical with Buddhi or the Understanding). It is eternal and of it is unending Space. In all creatures the attribute of Sattwa is present and is identical with that light which shows what is right and what is wrong. When the seed of Brahman was thus poured as a libation on that sacrificial fire, there sprang from it, O mighty one, three beings into existence. They were three male persons, endued with bodies that partook of the characters of the circumstances from which they respectively sprang.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ सर्वभूतगळल्लिरुव सत्त्वगुण मत्तु उत्तम तेजस्सु  प्रजापतिय वीर्यदिंदले प्रकटवागिवॆ. प्रभो! ब्रह्मनु तन्न वीर्यवन्नु अग्नियल्लि आहुतियन्नित्ताग मूरु शरीरधारी पुरुषरु उत्पन्नरादरु. अवरु तम्म तम्म कारणजनित गुणगळिंद संपन्नरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2652,6 +3116,11 @@ From that element in it which represented the principle of Rajas, sprang all mob
 <details><summary>Ganguli</summary>
 
 One arose first from the flames of the fire (called Bhrig) and hence he came to be called by the name of Bhrigu. A second came from the burning charcoals (called Angara) and hence he came to be called by the name of Angiras. The third sprang from a heap of extinguished charcoals and he came to be called by the name of Kavi. It has been already said that the first came out with flames emanating from his body and hence he was called Bhrigu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भृग् अर्थात् अग्निय ज्वालॆयिंद भृगु, अंगार अर्थात् किडिगळिंद अंगिर, मत्तु अंगारगळल्लिरुव स्वल्पमात्र ज्वालॆयिंद कवि इवरु उद्भविसिदरु. ज्वालॆगळॊंदिगॆ उत्पन्ननादुदरिंद भृगुवु भृगु ऎंदादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2697,6 +3166,11 @@ From the rays of the sacrificial fire sprang another called Marichi.
 From Marichi (afterwards) sprang Kasyapa. It has been already said that from the (burning) charcoals sprang Angiras. The (diminutive) Rishis called Valakhilyas sprang from the blades of Kusa grass spread out in that sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदे अग्निय मरीचिगळिंद मरीचियु उत्पन्ननादनु. अवन पुत्र मारीचनु कश्यपनॆंदु विख्यातनादनु. अय्या! अंगारगळिंद अंगिरा मत्तु दर्भॆगळ गुच्चदिंद वालखिल्य ऋषिगळु प्रकटरादरु. अदे दर्भॆगळिंद इन्नॊब्ब ब्रह्मर्षियु उत्पन्ननादनु – अवनन्ने अत्रि ऎंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मरीचिभ्यो मरीचिस्तु मारीचः कश्यपो ह्यभूत्।  
@@ -2728,6 +3202,11 @@ From Marichi (afterwards) sprang Kasyapa. It has been already said that from the
 <details><summary>Ganguli</summary>
 
 From the same blades of Kula grass, O thou of great puissance, sprang Atri. From the ashes of the fire sprang all those that are numbered among the regenerate Rishis, viz., the Vaikhanasas, endued with penances and devoted to Vedic lore and all excellent accomplishments. From the eyes of Agni sprang the twin Aswins endued with great beauty of person.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भस्मराशियिंद ब्रह्मर्षिगळु सम्मानिसुव तपस्सु, शास्त्रज्ञान मत्तु सद्गुणगळ अभिलाषिगळाद विखानसर उत्पत्तियायितु. अग्निय अश्रुगळिंद रूपसम्मतराद अश्विनीकुमाररु प्रकटगॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2764,6 +3243,13 @@ From the same blades of Kula grass, O thou of great puissance, sprang Atri. From
 At last, from his ears, sprang all the Prajapatis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उळिद प्रजापतिगळु अवन श्रवण मॊदलाद इंद्रियगळिंद उत्पन्नरादरु. अवन रोमकूपगळिंद ऋषिगळु, बॆवरिनिंद छंद मत्तु वीर्यद मलदिंद मनस्सु उत्पन्नवादवु. [^bmr_13_085_85_3]
+
+[^bmr_13_085_85_3]: बलात्मनः।    अर्थात् वीर्यदिंद मनस्सु (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शेषाः प्रजानां पतयः स्रोतोभ्यस्तस्य जज्ञिरे।  
@@ -2794,6 +3280,11 @@ At last, from his ears, sprang all the Prajapatis.
 The Rishis sprang from the pores of Agni's body. From his sweat sprang Chhandas, and from his strength sprang Mind. For this reason, Agni has been said to be all the deities in his individual self, by Rishis endued with Vedic lore, guided by the authority of the Vedas. The pieces of wood that keep alive the flames of Agni are regarded as the Months. The Juices that the fuel yields constitute the Fortnights. The liver of Agni is called the Day and Night, and his fierce light is called the Muhurtas. The blood of Agni is regarded as the source of the Rudras. From his blood sprang also the gold-complexioned deities called the Maitradevatas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई कारणदिंदले श्रुतसंपन्न ऋषिगळु वेदप्रमाणगळन्नु नोडि अग्नियु सर्वदेवमयनॆंदु हेळिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मात् कारणादाहुरग्निः सर्वास्तु देवताः।  
@@ -2818,6 +3309,13 @@ The Rishis sprang from the pores of Agni's body. From his sweat sprang Chhandas,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ यज्ञदल्लि बळसलाद सम्मित्तुगळु मत्तु अवुगळ रसगळु मास, पक्ष, दिन, रात्रि मत्तु मुहूर्तरूपगळादवु मत्तु अग्निय पित्तवु उग्रतेजस्सागि प्रकटवायितु. [^bmr_13_085_85_4]
+
+[^bmr_13_085_85_4]: दारुणम्।   (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2844,6 +3342,11 @@ The Rishis sprang from the pores of Agni's body. From his sweat sprang Chhandas,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अग्निय तेजस्सन्नु लोहित ऎंदु हेळुत्तारॆ. आ लोहितदिंद कनकवु उत्पन्नवायितॆंदु हेळुत्तारॆ. अदन्नु मैत्र ऎंदु तिळियबेकु मत्तु  आ अग्निय हॊगॆयिंद वसुगळु हुट्टिदरॆंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2876,6 +3379,11 @@ The Rishis sprang from the pores of Agni's body. From his sweat sprang Chhandas,
 From his smoke sprang the Vasus. From his flames sprang the Rudras as also the (twelve) Adityas of great effulgence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अग्निय किडिगळे एकादश रुद्ररु मत्तु महाप्रभॆय द्वादश आदित्यरु. आ यज्ञदल्लिद्द इतर अंगारगळु आकाशदल्लिरुव नक्षत्रमंडलदल्लि ज्योतिपुंजद रूपगळल्लिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्चिषो याश्च ते रुद्रास्तथाऽऽदित्या महाप्रभाः।  
@@ -2906,6 +3414,15 @@ From his smoke sprang the Vasus. From his flames sprang the Rudras as also the (
 The Planets and Constellations and other stars that have been set in their respective orbits in the firmament, are regarded as the (burning) charcoals of Agni. The first Creator of the universe declared Agni to be Supreme Brahma and Eternal, and the giver of all wishes. This is verily a mystery.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नियु लोकद आदिनाथनु. परब्रह्मस्वरूपनु. अवनु अविनाशियु मत्तु सर्वकामगळन्नू नीडुववनु ऎंदु हेळुत्तारॆ. ई विषयदल्लि अग्नियन्नु उदाहरिसुत्तारॆ. [^bmr_13_085_85_5] [^bmr_13_085_85_6]
+
+[^bmr_13_085_85_5]: आदिकर्ता च (गीता प्रॆस्).
+
+[^bmr_13_085_85_6]: सर्वकामदमित्याहुस्तद्रहस्यमुवाच ह।।  (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदिकर्ता च लोकस्य तत्परं ब्रह्म तद् ध्रुवम्।  
@@ -2931,6 +3448,11 @@ The Planets and Constellations and other stars that have been set in their respe
 "After all these births had taken place, Mahadeva who had assumed the form of Varuna (for his sacrifice) and who had Pavana for his soul, said, 'This excellent Sacrifice is mine. I am the Grahapati in it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग वरुणरूपी महादेवनु हेळिदनु: “इदु नन्न दिव्य यज्ञवु. नाने ई यज्ञद गृहपतियु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीन्महादेवो वरुणः पवनात्मकः ।  
@@ -2950,6 +3472,11 @@ The Planets and Constellations and other stars that have been set in their respe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आकाशचारी देवगणवे! मॊदलु हुट्टिद मूवरु – भृगु, अंगिरा मत्तु कवि – नन्न पुत्ररु. इदरल्लि संशयविल्ल. ई यज्ञफलदल्लि नन्नदे अधिकारविदॆ ऎन्नुवुदन्नु नीवु तिळियिरि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2988,6 +3515,11 @@ The there beings that first sprang from the sacrificial fire are mine. Without d
 "Agni said, 'These offspring have sprung from my limbs. They have all depended upon me as the cause of their starting into life. They should, therefore, be regarded, as my children. Mahadeva in the form of Varuna is in error in respect of this matter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नियु हेळिदनु: “आ मूवरू नन्न अंगगळिंदले उत्पन्नरादरु मत्तु नन्नदे आश्रयदल्लि विधातनु अवरन्नु सृष्टिसिद्दानॆ. आदुदरिंद आ मूवरु नन्न पुत्ररे! वरुणरूपधारी महादेवनिगॆ इवर मेलॆ अधिकारविल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मदङ्गेभ्यः प्रसूतानि मदाश्रयकृतानि च।  
@@ -3018,6 +3550,11 @@ _अग्नि बोले—_ ये तीनों संतानें �
 After this, the master of all the worlds, the Grandsire of all creatures, viz., Brahman, then said, 'These children are mine. The seed was mine which I poured upon the sacrificial fire. I am the accomplisher of this Sacrifice. It was I who poured on the sacrificial fire the seed that came out of myself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग लोकगुरु लोकपितामह ब्रह्मनु हेळिदनु: “नन्न वीर्यवन्नु होममाडिदुदरिंद हुट्टिद अवरु नन्न मक्कळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाब्रवील्लोकगुरुर्ब्रह्मा लोकपितामहः ।  
@@ -3041,6 +3578,13 @@ After this, the master of all the worlds, the Grandsire of all creatures, viz., 
 <details><summary>Ganguli</summary>
 
 The fruit is always his who has planted the seed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नाने मंत्रद वक्तार मत्तु वीर्यवन्नु होमिसिदवनू नाने. बीजवु यारद्दो फलवू अवरद्दे. इवर जन्मदल्लि वीर्यवु कारणवागिद्दरॆ अवरु नन्न पुत्ररु ऎंदु नन्न मत.” [^bmr_13_085_85_7]
+
+[^bmr_13_085_85_7]: अहं कर्ता हि सर्वस्य (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3068,6 +3612,11 @@ The fruit is always his who has planted the seed.
 The principal cause of these births is the seed owned by me.' The deities then repaired to the presence of the Grandsire and having bowed their heads unto him joined their hands in reverence and they said unto him, "All of us, O illustrious one, and the entire universe of mobile and immobile creatures, are thy offspring.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग देवगणगळॆल्लवू पितामहन बळिसारि अंजलीबद्धरागि शिरबागि नमस्करिसि हेळिदवु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रुवन् देवगणाः पितामहमुपेत्य वै।  
@@ -3092,6 +3641,11 @@ The principal cause of these births is the seed owned by me.' The deities then r
 <details><summary>Ganguli</summary>
 
 O sire, let Agni of blazing flames, and the illustrious and puissant Mahadeva who has, for this sacrifice, assumed the form of Varuna, have their wish (in the matter of the offspring).'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! नावु मत्तु चराचर जगत्तॆल्लवू निन्नदे मक्कळु. आदुदरिंद ई विभावसु अग्नि मत्तु वरुणरूपी ईश्वर महादेव इवरु बयसिदुदन्नु पडॆदुकॊळ्ळलि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3121,6 +3675,11 @@ O sire, let Agni of blazing flames, and the illustrious and puissant Mahadeva wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग ब्रह्मन हेळिकॆयंतॆ जलजंतुगळ स्वामी वरुणरूपी भगवान् शिवनु सूर्यवर्चस्वी भृगुवन्नु पुत्ररूपदल्लि स्वीकरिसिदनु. अनंतर अवनु अंगिरनन्नु अग्निय पुत्रनॆंदु निर्णयिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3160,6 +3719,13 @@ At these words, although born of Brahman, the puissant Mahadeva in the form of V
 Conversant with the truth in respect of everything, the Grandsire then took Kavi as his own son. Engaged in procreating creatures for peopling the earth, Bhrigu who is regarded as a Prajapati thence came to be called as Varuna's offspring. Endued with every prosperity, Angiras came to be called the offspring of Agni, and the celebrated Kavi came to be known as the child of Brahman himself. Bhrigu and Angiras who had sprung from the flame and the charcoals of Agni respectively, became the procreators of extensive races and tribes in the world. Verily, these three, viz., Bhrigu and Angiras and Kavi, regarded as Prajapati, are the progenitors of many races and tribes. All are the children of these three.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तत्त्वविदु पितामहननादरू कवियन्नु तन्न मगनॆंदु स्वीकरिसिदनु. आग प्रसवकर्मगळन्नु माडुव भृगुवु वारुणनॆंदु ख्यातनादनु. श्रीमान् आंगिरनु आग्नेयनॆंदू महायशस्वी कवियु ब्राह्म ऎंदू विख्यातरादरु. भृगु मत्तु अंगिरा – इवरु लोकदल्लि सृष्टियन्नु विस्तरिसिदवरॆंदु करॆयल्पट्टरु. [^bmr_13_085_85_8]
+
+[^bmr_13_085_85_8]: प्रसवकर्मवित्।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहस्त्वपत्यं वै कविं जग्राह तत्त्ववित्।  
@@ -3195,6 +3761,13 @@ Conversant with the truth in respect of everything, the Grandsire then took Kavi
 Know this, O puissant hero. Bhrigu begot seven sorts all of whom became equal to him in merits and accomplishments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ई मूवरु विप्रवररॆल्लरू प्रजापतिगळादरु. ई ऎल्ल जगत्तू इवरद्दे संतानवागिदॆ. ई विषयवन्नु नीनु चॆन्नागि मनदट्टुमाडिको. [^bmr_13_085_85_9]
+
+[^bmr_13_085_85_9]: एते हि प्रस्रवाः (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते हि प्रस्रवाः सर्वे प्रजानां पतयस्त्रयः।  
@@ -3228,6 +3801,11 @@ Know this, O puissant hero. Bhrigu begot seven sorts all of whom became equal to
 Their names are Chyavana, Vajrasirsha, Suchi, Urva, Sukra, that giver of boons, Vibhu, and Savana. These are the seven. They are children of Bhrigu and are hence Bhargavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुविगॆ भृगुविनद्दे गुणगळिद्द एळु पुत्ररादरु: च्यवन, वज्रशीर्ष, शुचि, और्व, शुक्र, वरेण्य, मत्तु सवन. ऎल्ल भृगुवंशीयरन्नू सामान्यवागि वारुणरॆंदु हेळुत्तारॆ. नीनू कूड अदे वंशदल्लि हुट्टिदवनागिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भृगोस्तु पुत्राः सप्तासन्‌ सर्वे तुल्या भृगोर्गुणैः।  
@@ -3259,6 +3837,13 @@ They are also called Varunas in consequence of their ancestor Bhrigu having been
 The sons of Kavi who was appropriated by Brahman himself are also known as Varunas. Numbering eight, all of them became progenitors of races and tribes. Auspicious by nature, they are all conversant with Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आंगिरसनिगॆ ऎंटु पुत्ररादरु. अवरन्नू वारुणरॆंदु हेळुत्तारॆ. अवरु – बृहस्पति, उतथ्य, वयस्य, शांति, घोर, विरूप, संवर्त मत्तु ऎंटनॆयवनु सुधन्वा. ई ऎंटु जनरू अग्निजरु. सर्वरू निरामयरु मत्तु ज्ञाननिष्ठरु. [^bmr_13_085_85_10]
+
+[^bmr_13_085_85_10]: पयस्यः (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अष्टौ चांगिरसः पुत्रा वारुणास्तेऽप्युदाहृताः।  
@@ -3280,6 +3865,11 @@ The sons of Kavi who was appropriated by Brahman himself are also known as Varun
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन पुत्रनाद कविय पुत्ररन्नू वारुणरॆंदु करॆयुत्तारॆ. संतानयुक्तराद मत्तु ब्रह्मज्ञानिगळू शुभरू आद अवरु ऎंटु मंदि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3309,6 +3899,15 @@ The sons of Kavi who was appropriated by Brahman himself are also known as Varun
 <details><summary>Ganguli</summary>
 
 The names of the eight sons of Kavi are Kavi, Kavya, Dhrishnu, Usanas endued with great intelligence, Bhrigu, Viraja, Kasi, and Ugra conversant with every duty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु – कवि, काव्य, विष्णु, बुद्धिमान् उशन[^bmr_13_085_85_12], भृगु, विरजा, काशी मत्तु धर्मविदु उग्र. [^bmr_13_085_85_11]
+
+[^bmr_13_085_85_12]: अथवा शुक्राचार्य (गीता प्रॆस्).
+
+[^bmr_13_085_85_11]: धृष्णुश्च (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3342,6 +3941,11 @@ The names of the eight sons of Kavi are Kavi, Kavya, Dhrishnu, Usanas endued wit
 These are the eight sons of Kavi. By them the whole world has been peopled. They are all Prajapatis, and by them have been procreated many offspring.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई ऎंटु मंदि कविय पुत्ररु. इवरॆल्लरिंद ई संपूर्ण जगत्तु व्याप्तवागिदॆ. इवरु प्रजापतिगळु मत्तु प्रजॆगळ गुणगळन्नु पडॆदिरुवुदरिंद इवरन्नु प्रजॆगळु ऎंदू करॆदिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अष्टौ कविसुता ह्येते सर्वमेभिर्जगत् ततम्।  
@@ -3373,6 +3977,11 @@ These are the eight sons of Kavi. By them the whole world has been peopled. They
 Thus, O chief of Bhrigu's race, hath the whole world been peopled with the progeny of Angiras, and Kavi and Bhrigu. The puissant and supreme Lord Mahadeva in the form of Varuna which he had assumed for his sacrifice had first, O learned Brahmana, adopted both Kavi and Angiras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुशार्दूल! हीगॆ अंगिरा, कवि मत्तु भृगुविन वंशजरिंद ई संपूर्ण जगत्तु व्याप्तवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमङ्गिरसश्चैव कवेश्च प्रसवान्वयैः ।  
@@ -3396,6 +4005,11 @@ Thus, O chief of Bhrigu's race, hath the whole world been peopled with the proge
 <details><summary>Ganguli</summary>
 
 Hence, these two are regarded as of Varuna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विप्र! तात! प्रभु ईश्वरनु वरुणन रूपदल्लि मॊदलु कवि मत्तु भृगुगळन्नु पुत्ररूपदल्लि स्वीकरिसिदुदरिंद अवरन्नु वारुणरॆंदु करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3423,6 +4037,11 @@ Hence, these two are regarded as of Varuna.
 After that the eater of sacrificial libations, viz., the deity of blazing flames, adopted Angiras. Hence, all the progeny of Angiras are known as belonging to the race of Agni. The Grandsire Brahman was, in olden days, gratified by all the deities who said unto him, 'Let these lords of the universe (referring to Bhrigu and Angiras and Kavi and their descendants) rescue us all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिखी देव हुताशननु आंगिरसनन्नु स्वीकरिसिदनु. आदुदरिंद अवन कुलदवरॆल्लरू अंगिरसरॆंदादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जग्राहांगिरसं देवः शिखी तस्माद्धुताशनः।  
@@ -3444,6 +4063,11 @@ After that the eater of sacrificial libations, viz., the deity of blazing flames
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆये देवतॆगळु पितामह ब्रह्मनन्नु प्रसन्नगॊळिसि हेळिद्दरु: “निन्न अनुग्रहदिंद जगदीश्वरराद भृग्वंगिरसकविगळु तम्म संतान परंपरॆगळ मूलक नम्मन्नु संकटदिंद उद्धरिसुत्तारॆ. इवरॆल्लरू प्रजापतिगळागुवरु. ऎल्लरू अति तपस्विगळागुवरु. निन्न प्रसाददिंद इवरु ई शाश्वत लोकवन्नु उद्धरिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3471,6 +4095,11 @@ After that the eater of sacrificial libations, viz., the deity of blazing flames
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये इवरॆल्लरू निन्न वंशप्रवर्तकरागुवरु. निन्न तेजस्सन्नु वृद्धिसुवरु. वेदविदुषरागुवरु मत्तु ऎल्लरू वाक्पतिगळागुवरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3502,6 +4131,11 @@ After that the eater of sacrificial libations, viz., the deity of blazing flames
 Let all of them become progenitors of offspring (for peopling the earth).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवपक्षवन्नु सेरुव ई सौम्य प्रजापति महर्षिगळु तपस्सु मत्तु परम ब्रह्मचर्यवन्नु पालिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवपक्षचराः सौम्याः प्राजापत्या महर्षयः।  
@@ -3529,6 +4163,11 @@ Let all of them become endued with penances. Through thy grace, let all these re
 Let them become procreators and extenders of races and tribes and let them increase thy energy. Let all of them become thorough masters of the Vedas and let them be achievers of great deeds. Let all of them be friends to the cause of the deities. Indeed, let all of them become endued with auspiciousness. Let them become founders of extensive races and tribes and let them be great Rishis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! इवॆल्लवू मत्तु नावू कूड निन्नदे मक्कळु. पितामह! नीने देवतॆगळ मत्तु ब्राह्मणर कर्तारनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे हि वयमेते च तवैव प्रसवः प्रभो।  
@@ -3552,6 +4191,11 @@ Let them become procreators and extenders of races and tribes and let them incre
 <details><summary>Ganguli</summary>
 
 Let all of them be endued with high penances and let all of them be devoted to high Brahmacharya, All of us, as also all these are thy progeny, O thou of great puissance. Thou, O Grandsire, art the Creator of both, deities and the Brahmanas. Marichi is thy first son. All these also that are called Bhargavas are thy progeny.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितामह! मरीचियिंद मॊदल्गुंडु भार्गवरॆल्लरू निन्न मक्कळॆंदे तिळिदु नम्मन्नु क्षमिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3578,6 +4222,11 @@ Let all of them be endued with high penances and let all of them be devoted to h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदे रूपदिंदले इवरु प्रजॆगळन्नु सृष्टिसुत्तारॆ. युगांत्यद वरॆगॆ तम्मन्नु स्थापिसिकॊळ्ळुत्तारॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3634,6 +4283,11 @@ Let all of them be endued with high penances and let all of them be devoted to h
 Even this is what happened in days of old in that sacrifice of the high-souled Mahadeva, that foremost one of all the deities, in the beginning of creation, when he for the purposes of his sacrifice had assumed the form of Varuna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हिंदॆ लोकद आदिकालदल्लि वरुणन रूपवन्नु धरिसिद्द महात्म देवश्रेष्ठन यज्ञद समयदल्लि ई वृत्तांतवु नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतत् पुरा वृत्तं तस्य यज्ञे महात्मनः।  
@@ -3664,6 +4318,11 @@ Even this is what happened in days of old in that sacrifice of the high-souled M
 Agni is Brahman. He is Pasupati. He is Sarva. He is Rudra. He is Prajapati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्निये ब्रह्मनु. पशुपतियु, शर्वनु, रुद्रनु मत्तु प्रजापतियु. सुवर्णवू अग्निय संतानवे आगिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निर्ब्रह्मा पशुपतिः शर्वो रुद्रः प्रजापतिः।  
@@ -3688,6 +4347,11 @@ Agni is Brahman. He is Pasupati. He is Sarva. He is Rudra. He is Prajapati.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जामदग्न्य! वेदश्रुतिनिदर्शनगळ प्रमाणगळन्नु तिळिदिरुववनु अग्निय अभावदल्लि अग्निय स्थानदल्लि सुवर्णवन्ने इडुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3727,6 +4391,13 @@ Agni is Brahman. He is Pasupati. He is Sarva. He is Rudra. He is Prajapati.
 It is well-known that gold is the offspring of Agni. When fire is not obtainable (for the purposes of a sacrifice), gold is used as substitute. Guided by the indications afforded by the auditions of the Veda, one that is conversant with authorities and that knows the identity of gold with fire, acts in this way. Placing a piece of gold on some blades of Kusa grass spread out on the ground, the sacrificer pours libations upon it. Upon also the pores of an ant-hill, upon the right ear of a goat, upon a piece of level earth, upon the waters of a Tirtha, or on the hand of a Brahmana, if libations are poured, the illustrious deity of fire becomes gratified and regards It as a source of his own aggrandisement as also that of the deities through his.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दर्भॆय कुडियल्लि सुवर्णवन्निट्टरॆ भगवाननु प्रीतिकरवाद आहुतिसमृद्धियु लभिसितॆंदु तिळियुत्तानॆ. [^bmr_13_085_85_13]
+
+[^bmr_13_085_85_13]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: वल्मीकस्य वपायां च कर्णे वाजस्य दक्षिणे।   शकटोर्व्यां परस्याप्सु ब्राह्मणस्य करे तथा।।   (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुशस्तम्बे जुहोत्यग्निं सुवर्णे तत्र च स्थिते।  
@@ -3761,6 +4432,11 @@ It is well-known that gold is the offspring of Agni. When fire is not obtainable
 Hence, it is that we have heard that all the deities regard Agni as their refuse and are devoted to him. Agni sprang from Brahman, and from Agni sprang gold. Hence, it has been heard by us, that those persons observant of righteousness that make gifts of gold are regarded as giving away all the deities. The man who makes gifts of gold attains to a very high end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद सर्व देवतॆगळू अग्निय नंतर आदवरॆंदु केळिद्देवॆ. अग्नियु ब्रह्मनिंदले हुट्टिदनु मत्तु अग्नियिंद कांचनवु हुट्टितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादग्निपराः सर्वे देवता इति शुश्रुम।  
@@ -3784,6 +4460,11 @@ Hence, it is that we have heard that all the deities regard Agni as their refuse
 <details><summary>Ganguli</summary>
 
 Regions of blazing effulgence are his.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद सुवर्णवन्नु नीडुव धर्मदर्शिगळु समस्त देवतॆगळन्नु नीडिदंतॆ ऎंदु नावु केळिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3817,6 +4498,11 @@ Regions of blazing effulgence are his.
 Verily, O Bhargava, he becomes installed as the king of kings in heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भार्गव! सुवर्णदानिय लोकगळु अंधकाररहितवागि ज्योतिर्मयवागिरुत्तवॆ. स्वर्गलोकदल्लि अवनन्नु राजराज कुबेरन स्थानदल्लि कुळ्ळिरिसि अभिषेकिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य चातमसो लोका गच्छतः परमां गतिम्।  
@@ -3847,6 +4533,11 @@ Verily, O Bhargava, he becomes installed as the king of kings in heaven.
 That person who, at sunrise, makes a gift of gold according to the ordinance and with proper Mantras, succeeds in warding off the evil consequences foreshadowed by ominous dreams.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूर्योदयकालदल्लि विधिमंत्रपुरस्सरवागि कांचनवन्नु दानमाडुववनु दुःस्वप्नवन्नु विनाशगॊळिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदित्योदयसम्प्राप्ते विधिमन्त्रपुरस्कृतम् ।  
@@ -3866,6 +4557,11 @@ That person who, at sunrise, makes a gift of gold according to the ordinance and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यनु हुट्टिदॊडनॆये सुवर्णदानवन्नु माडिदवन पापगळॆल्लवू नाशवागुत्तवॆ. मध्याह्नदल्लि चिन्नवन्नु दानमाडुववन मुंदागुव पापगळू विनाशहॊंदुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3890,6 +4586,11 @@ That person who, at sunrise, makes a gift of gold according to the ordinance and
 <details><summary>Ganguli</summary>
 
 The man who, as soon as the sun has risen, makes a gift of gold becomes cleansed of all his sins. He who makes a gift of gold at midday destroys all his future sins.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पश्चिम संध्यासमयदल्लि सुवर्णवन्नु दानमाडुव धृतव्रतनु ब्रह्म, वायु, अग्नि मत्तु सोमर लोकगळन्नु पडॆदुकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3917,6 +4618,11 @@ The man who, as soon as the sun has risen, makes a gift of gold becomes cleansed
 He who with restrained soul, makes a gift of gold at the second twilight succeeds in attaining to a residence with Brahman and the deity of wind and Agni and Soma in their respective regions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रलोकवे मॊदलाद लोकगळल्लि अवनु शुभ प्रतिष्ठॆयन्नु पडॆयुत्तानॆ. ई लोकदल्लि कूड यशस्सन्नु पडॆदु पापरहितनागि आनंदिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सेन्द्रेषु चैव लोकेषु प्रतिष्ठां विन्दते शुभाम्।  
@@ -3936,6 +4642,11 @@ He who with restrained soul, makes a gift of gold at the second twilight succeed
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्तनंतरद अन्य लोकगळल्लि अवनु सदा अप्रतिम ख्यातियन्नु पडॆयुत्तानॆ. याव अडचणॆगळू इल्लदे अवनु कामचारियागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3960,6 +4671,13 @@ He who with restrained soul, makes a gift of gold at the second twilight succeed
 <details><summary>Ganguli</summary>
 
 Such a man attains to auspicious fame in regions of great felicity that belong to Indra himself. Attaining to great fame in this world also, and cleansed of all his sins, he sports in joy and happiness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अक्षय सुवर्णवन्नु दानमाडि पुष्कल लोकगळन्नु पडॆयुत्तानॆ मत्तु अवुगळिंद यावागलू जारुवुदे इल्ल. शाश्वतवाद महासुखवन्नु हॊंदुत्तानॆ. [^bmr_13_085_85_14]
+
+[^bmr_13_085_85_14]: यशश्चैवाप्नुते (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3992,6 +4710,11 @@ Such a man attains to auspicious fame in regions of great felicity that belong t
 Verily, such a man attains to many other regions of happiness and becomes unequalled for glory and fame. His course perfectly unobstructed, he succeeds in going everywhere at will. He has never to fall down from the regions to which he attains and the glory he acquires becomes great.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूर्योदयद समयदल्लि अग्नियन्नु प्रतिष्ठापिसि यावुदादरू व्रतवन्नु उद्देशिसि सुवर्णदानवन्नु माडुववनु सर्वकामनॆगळन्नू पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु संजनयित्वाग्निमादित्योदयनं प्रति ।  
@@ -4020,6 +4743,11 @@ Verily, such a man attains to many other regions of happiness and becomes unequa
 <details><summary>Ganguli</summary>
 
 Indeed, by making gifts of gold one attains to innumerable regions of felicity all of which he enjoys for eternity. That man who, having ignited a fire at sunrise, makes gifts of gold in view of the observance of a particular vow, succeeds in attaining to the fruition of all his wishes. It has been said that gold is identical with Agni. The gift of gold, therefore, is productive of great felicity. The gift of gold leads to the possession of those merits and accomplishments that are desired, and cleanses the heart. I have thus told thee, O sinless one, the origin of gold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुवर्णवु अग्नियॆंदे हेळुत्तारॆ. आदुदरिंद अदर दानवु सुखवन्नु तरुत्तदॆ. यथेष्ट गुणगळन्नु नीडुत्तदॆ मत्तु दानमाडुव इच्छॆयन्नु हुट्टिसुत्तदॆ ऎंदु हेळिद्दारॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4163,6 +4891,11 @@ I have also, O thou of great might, discoursed to thee on the merits of making g
 "Bhishma continued, 'Thus addressed by Vasishtha, Jamadagni's son of great prowess then made gifts of gold unto the Brahmanas and became cleansed of his sins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “वसिष्ठनु हीगॆ हेळलु प्रतापवान् जामदग्नियु विप्ररिगॆ सुवर्णवन्नित्तु दोषगळिंद विमुक्तनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स वसिष्ठेन जामदग्न्यः प्रतापवान्।  
@@ -4194,6 +4927,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 I have thus told thee, O king, everything about the merits of the gifts of gold and about its origin also, O Yudhishthira. Do thou also, therefore, make abundant gifts of gold unto the Brahmanas. Verily, O king, by making such gifts of gold, thou wilt surely be cleansed of all thy sins!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीपते! हीगॆ सुवर्णद कुरितु ऎल्लवन्नू हेळिद्देनॆ. अदर दानद फल मत्तु अग्नियिंद अदर अनुत्तम जन्मद कुरितू हेळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते सर्वमाख्यातं सुवर्णस्य महीपते।  
@@ -4214,6 +4952,11 @@ I have thus told thee, O king, everything about the merits of the gifts of gold 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृपते! नीनू कूड विप्ररिगॆ अधिक कनकवन्नु दानमाडु. सुवर्णवन्नु दानमाडि दोषगळिंद मुक्तनागुवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् त्वमपि विप्रेभ्यः प्रयच्छ कनकं बहु।  
@@ -4223,6 +4966,16 @@ I have thus told thee, O king, everything about the merits of the gifts of gold 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अतः नरेश्वर! अब तुम भी ब्राह्मणोंको बहुत-सा सुवर्ण दान करो। सुवर्ण दान करके तुम पापसे मुक्त हो जाओगे॥१६८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि सुवर्णोत्पत्ति ऎन्नुव ऎंभत्तैदने अध्यायवु.
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि कार्तिकेयोत्पत्ति ऎन्नुव ऎंभत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

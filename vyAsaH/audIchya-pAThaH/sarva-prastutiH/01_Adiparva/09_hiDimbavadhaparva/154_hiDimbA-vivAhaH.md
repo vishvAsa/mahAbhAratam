@@ -28,6 +28,11 @@ title_full = "154 युधिष्ठिरका भीमसेनको ह
 
 युधिष्ठिरका भीमसेनको हिडिम्बाके वधसे रोकना, हिडिम्बाकी भीमसेनके लिये प्रार्थना, भीमसेन और हिडिम्बाका मिलन तथा घटोत्कचकी उत्पत्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+हिडिंबॆगॆ भीमनन्नु वरिसलु युधिष्ठिरनु अनुमतियन्नु नीडिद्दुदु (1-18). भीम-हिडिंबॆयरिगॆ घतोत्कचन जनन (19-38).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -120,6 +125,11 @@ _हिडिम्बाने कहा—_ (आर्यपुत्र!) आ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीमनु हेळिदनु: “राक्षसरु वैरत्ववन्नु नॆनपिनल्लिट्टुकॊंडु मोहनीय मायॆगळन्नु बळसुत्तारॆ. हिडिंबे! निन्न अण्णनु बॆळगिद दारियल्लि नीनू होगु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्मरन्ति वैरं रक्षांसि मायामाश्रित्य मोहिनीम्।  
@@ -155,6 +165,11 @@ _भीमसेन बोले—_ हिडिम्बे! राक्ष�
 O Pandava, the observance of virtue is a higher duty than the protection of life. Hidimva, who had come with the object of slaying us, thou hast already slain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पुरुषव्याघ्र भीम! कोपदल्लियू कूड ऒंदु स्त्रीयन्नु कॊल्लबेड. पांडव! शरीरक्किंतलू अधिक धर्मवन्नु कापाडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रुद्धोऽपि पुरुषव्याघ्र भीम मा स्म स्त्रियं वधीः।  
@@ -187,6 +202,11 @@ _यह सुनकर युधिष्ठिरने कहा—_ पु�
 This woman is the sister of that Rakshasa, what can she do to us even if she were angry?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नम्मन्नु कॊल्लुव उद्देशवन्निट्टुकॊंडु बंदिद्द महाबलशालि राक्षसनन्नु नीनु कॊंदुहाकिद्दीयॆ. आदरॆ अवन तंगियाद इवळु कोपगॊंडिद्दरू नमगॆ एनु माडबल्लळु?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वधाभिप्रायमायान्तमवधीस्त्वं महाबलम् ।  
@@ -215,6 +235,11 @@ This woman is the sister of that Rakshasa, what can she do to us even if she wer
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Then Hidimva reverentially saluting Kunti and her son Yudhishthira also, said, with joined palms, 'O revered lady, thou knowest the pangs that women are made to feel at the hands of the deity of love.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग हिडिंबॆयु अंजली बद्धळागि कुंति मत्तु कौंतेय युधिष्ठिरनिगॆ अभिवंदिसि ई मातुगळन्नु हेळिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -247,6 +272,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Blessed dame, these pangs, of which Bhimasena hath been the cause, are torturing me. I had hitherto borne these insufferable pangs, waiting for the time (when thy son could assuage them). That time is now come, when I expected I would be made happy. Casting off my friends and relations and the usage of my race, I have, O blessed lady, chosen this son of thine, this tiger among men, as my husband. I tell thee truly, O illustrious lady, that if I am cast off by that hero or by thee either, I will no longer bear this life of mine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“आर्यॆ! अनंगजनिंद स्त्रीयरु हेगॆ दुःखवन्नु अनुभविसुत्तारॆ ऎन्नुवुदु निनगॆ तिळिदिदॆ. शुभे! भीमसेननिंदागि ननगॆ आ दुःखवु प्राप्तवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्ये जानासि यद् दुःखमिह स्त्रीणामनङ्गजम्।  
@@ -266,6 +296,11 @@ Blessed dame, these pangs, of which Bhimasena hath been the cause, are torturing
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न समयवन्नु प्रतीक्षिसुत्ता आ परम दुःखवन्नु नानु सहिसिकॊंडिद्देनॆ. ननगॆ सुखवन्नु नीडुव आ समयवु ईग बंदॊदगिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +325,11 @@ Blessed dame, these pangs, of which Bhimasena hath been the cause, are torturing
 <details><summary>Ganguli</summary>
 
 Therefore, O thou of the fairest complexion, it behoveth thee to show me mercy, thinking me either as very silly or thy obedient slave.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुभे! नन्न सुहृदयरन्नु, स्वधर्मवन्नु, मत्तु स्वजनरन्नु तॊरॆदु निन्न पुरुषव्याघ्र पुत्रनन्नु पतियन्नागि वरिसिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -317,6 +357,11 @@ Therefore, O thou of the fairest complexion, it behoveth thee to show me mercy, 
 O illustrious dame, unite me with this thy son, my husband.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु वरिसिद अवनु मत्तु यशस्विनि नीनु नानु मातनाडिद हागे नडॆदुकॊळ्ळुत्तेनॆ ऎंदु नन्नन्नु तिरस्करिसुत्तिद्दीरा?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वीरेणाहं तथानेन त्वया चापि यशस्विनि।  
@@ -336,6 +381,11 @@ O illustrious dame, unite me with this thy son, my husband.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्नन्नु नीनु मूढळॆंदु तिळियबहुदु अथवा निन्नन्ने अनुसरिसुव भक्तॆ ऎंदु तिळियबहुदु. महाभागे! निन्न सुतनन्नु पतियन्नागिसि सेरलु अनुमति नीडु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,6 +419,11 @@ O illustrious dame, unite me with this thy son, my husband.
 Endued as he is with the form of a celestial, let me go taking him with me wherever I like. Trust me, O blessed lady, I will again bring him back unto you all. When you think of me I will come to you immediately and convey you whithersoever ye may command.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ देवरूपियन्नु बेकादल्लि करॆदुकॊंडु होगुत्तेनॆ. पुनः नानु इल्लिगे बरुत्तेनॆ. नन्नल्लि विश्वासवन्निडु शुभे!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भर्त्रानेन महाभागे संयोजय सुतेन ह।  
@@ -400,6 +455,11 @@ Endued as he is with the form of a celestial, let me go taking him with me where
 <details><summary>Ganguli</summary>
 
 I will rescue you from all dangers and carry you across inaccessible and uneven regions. I will carry you on my back whenever ye desire to proceed with swiftness. O, be gracious unto me and make Bhima accept me. It hath been said that in a season of distress one should protect one's life by any means. He, that seeketh to discharge that duty should not scruple about the means. He, that in a season of distress keepeth his virtue, is the foremost of virtuous men. Indeed, distress is the greatest danger to virtue and virtuous men. It is virtue that protecteth life; therefore is virtue called the giver of life. Hence the means by which virtue or the observance of a duty is secured can never be censurable.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु नन्न कुरितु योचिसिदागलॆल्ला नानु बंदु निम्मॆल्लरन्नू करॆदॊय्युत्तेनॆ. नानु ई नरर्षभरिगॆ दुर्गगळन्नु दाटलु सहाय माडुत्तेनॆ. अथवा नानु नन्न बॆन्नमेलॆ कूरिसिकॊंडु नीवु ऎल्लि होगबेकॆंदु बयसुविरो अल्लिगॆ शीघ्रवागि करॆदॊय्युत्तेनॆ. नीवॆल्लरू नन्न मेलॆ करुणॆ तोरि! भीमसेननु नन्नन्नु प्रीतिसुवंतॆ माडि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -451,6 +511,11 @@ I will rescue you from all dangers and carry you across inaccessible and uneven 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आपत्तिनिंद पारागलु यावरीतियल्लादरू प्राणवन्नुळिसि कॊंडिरबेकु. आग ऎल्लवन्नू तन्न कर्तव्य मत्तु धर्मवॆंदु अनुसरिसबहुदु. आदरॆ आपत्तिनल्लि तन्न धर्मवन्नु यारु पालिसुत्तानो अवने धर्मविदुत्तम. याकॆंदरॆ दर्मिणिगॆ आपत्तु धर्मद व्यसनवॆंदे तोरुत्तदॆ. पुण्यवु प्राणवन्नु कॊडुत्तदॆ, पुण्यवु प्राणवन्नु उळिसुत्तदॆ. अवनु यावरीतियल्लि तन्न धर्मवन्नु पालिसिदरू तप्पॆनिसिकॊळ्ळुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -645,6 +710,11 @@ _कुन्ती बोली—_ धर्मात्माओंमें 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “हिडिंबॆ! नीनु हेळिद हागॆये आगुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल. सुमध्यमॆ! नीनु हेळिद हागॆ धर्मदल्लिये निरतळागिरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतद् यथाऽऽत्थ त्वं हिडिम्बे नात्र संशयः।  
@@ -665,6 +735,11 @@ _युधिष्ठिर बोले—_ हिडिम्बे! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भद्रे! स्नान मत्तु आह्नीकवन्नु पूरैसि कौतुक मंगलवन्नु माडिदवनागि भीमसेननु सूर्य मुळुगुवुदरॊळगॆ निन्नन्नु प्रीतिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्नातं कृताह्निकं भद्रे कृतकौतुकमङ्गलम्।  
@@ -684,6 +759,11 @@ _युधिष्ठिर बोले—_ हिडिम्बे! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनोजवे! हगलिनल्लि नीनु अवनॊडनॆ निनगिष्ट बंदहागॆ विहरिसबहुदु. आदरॆ प्रति रात्रियू भीमसेननन्नु नीनु पुनः इल्लिगॆ तलुपिसबेकु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -890,6 +970,11 @@ Of terrible eyes and large mouth and straight arrowy ears, the child was terribl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हागॆये आगलॆंदु प्रतिज्ञॆ माडि राक्षसि हिडिंबॆयु बीमसेननन्नु ऎत्तिकॊंडु मेलेरिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेति तत् प्रतिज्ञाय हिडिम्बा राक्षसी तदा।  
@@ -929,6 +1014,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Of lips brown as copper and sharp teeth and loud roar, of mighty arms and great strength and excessive prowess, this child became a mighty bowman.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वाभरणभूषितळागि अत्यंत सुंदर रूपवन्नु पडॆदु सुमधुर प्रणयमातुगळिंद पांडवनन्नु पर्वतगळ तुदिगळल्लि, रम्य देव स्थळगळल्लि, मृगपक्षिगळ ध्वनिगळु सदा केळि बरुत्तिरुव स्थळगळल्लि रमिसिदळु.
+
+हागॆये पुष्पभरित मरगळन्नु हॊंदिद वनदुर्गगळल्लि, अरळुत्तिरुव कमल मत्तु हूबाळॆगळिंद कूडिद रमणीय सरोवरगळल्लि, वैढूर्यद मरळन्नु हॊंदिद नदि द्वीपप्रदेशगळल्लि, ऒळ्ळॆय तीर्थवॆनिसिकॊंड वनगळल्लि हरियुव नदिगळल्लि, पर्वतगळिंद हरिदु बरुव नदिगळल्लि, मणिरत्नगळ राशियन्ने हॊंदिरुव सागर प्रदेशगळल्लि, रम्य पट्टणगळल्लि मत्तु शाल वृक्षगळ महा वनगळल्लि, पुण्यकर देवारण्यगळल्लि मत्तु पर्वत कणिवॆगळल्लि, गुह्यकर निवास स्थळगळल्लि मत्तु तापसियर आश्रमगळल्लि, सर्वऋतुगळ फलपुष्पगळिंद भरित मानस सरोवरदल्लि अवळु परम रूपदिंद शोभितॆयागि पांडवनन्नु रमिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -994,6 +1086,11 @@ Of lips brown as copper and sharp teeth and loud roar, of mighty arms and great 
 Of long nose, broad chest, frightfully swelling calves, celerity of motion and excessive strength, he had nothing human in his countenance, though born of man.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमनॊंदिगॆ ऎल्लॆल्लियू रमिसिद आ मनोजवॆ राक्षसियु महाबलि भीमसेनन पुत्रनिगॆ जन्मवित्तळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजज्ञे राक्षसी पुत्रं भीमसेनान्महाबलम्।  
@@ -1020,6 +1117,11 @@ Of long nose, broad chest, frightfully swelling calves, celerity of motion and e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विरोपाक्षनाद अवनिगॆ अगलवाद मुखवित्तु. शंखुविनंथ विभीषण किविगळन्नु हॊंदिद्दनु. आ भीमरूपिणि महाबलिय तुटिगळु कॆंपागिद्दवु मत्तु हल्लुगळु हरितवागिद्दवु. अवनु महेष्वासनू, महावीर्यनू, महासत्वनू, महाभुजनू, महाजवनू, महाकायनू, महामायियू मत्तु अरिंदमनू आगिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1061,6 +1163,11 @@ Of long nose, broad chest, frightfully swelling calves, celerity of motion and e
 And he excelled (in strength and prowess) all Pisachas and kindred tribes as well as all Rakshasas. And, O monarch, though a little child, he grew up a youth the very hour he was born. The mighty hero soon acquired high proficiency in the use of all weapons. The Rakshasa women bring forth the very day they conceive, and capable of assuming any forms at will, they always change their forms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनिगॆ हुट्टिद आ अमानुषनु भीम वेगवन्नु हॊंदिद्दनु. महा बलशालियागिद्दनु. मनुष्य-पिशाचिगळन्नु मत्तु इतर राक्षसरन्नु मीरिसुवंतिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमानुषं मानुषजं भीमवेगं महाबलम्।  
@@ -1080,6 +1187,11 @@ And he excelled (in strength and prowess) all Pisachas and kindred tribes as wel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अवनु बालकनागिद्दरू मनुष्यरल्लि युवकनंतॆ तोरुत्तिद्दनु. आ वीर बलियु सर्व अस्त्रगळल्लि परम परिणतियन्नु पडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1112,6 +1224,11 @@ And he excelled (in strength and prowess) all Pisachas and kindred tribes as wel
 And the bald-headed child, that mighty bowman, soon after his birth, bowing down to his mother, touched her feet and the feet also of his father.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राक्षसियरु गर्भधरिसिद दिनवे मगुविगॆ जन्म नीडुत्तारॆ, मत्तु आ मक्कळु बेकाद रूपवन्नु, बेरॆ बेरॆ रूपगळन्नु धरिसबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सद्यो हि गर्भान् राक्षस्यो लभन्ते प्रसवन्ति च।  
@@ -1135,6 +1252,11 @@ And the bald-headed child, that mighty bowman, soon after his birth, bowing down
 <details><summary>Ganguli</summary>
 
 His parents then bestowed upon him a name.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बोळुमंडॆय अवनु तन्न तंदॆ तायिगळ पादस्पर्षमाडि नमस्करिसिदनु मत्तु अवरु आ परमेष्वासनिगॆ नामकरण माडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1165,6 +1287,11 @@ His parents then bestowed upon him a name.
 <details><summary>Ganguli</summary>
 
 His mother having remarked that his head was (bald) like unto a Ghata (water-pot), both his parents thereupon called him Ghatotkacha (the pot-headed).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु घटदंतॆये हॊळॆयुत्तिद्दानॆ ऎंदु अवनु तायिगॆ हेळिदनु, मत्तु हागॆये अवन हॆसरु घटोत्कच ऎंदायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1205,6 +1332,11 @@ His mother having remarked that his head was (bald) like unto a Ghata (water-pot
 And Ghatotkacha who was exceedingly devoted to the Pandavas, became a great favourite with them, indeed almost one of them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+घटोत्कचनु पांडवरल्लिये अनुरक्तनादनु मत्तु पांडवरू सह अवनन्नु तुंबा प्रीतिसुत्तिद्दरु; अवनु अवर आत्मदंतिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुरक्तश्च तानासीत् पाण्डवान् स घटोत्कचः।  
@@ -1229,6 +1361,11 @@ And Ghatotkacha who was exceedingly devoted to the Pandavas, became a great favo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग हिडिंबॆयु अवनिगॆ नम्म ऒट्टु बाळ्वॆय समयवु मुगियितु ऎंदु हेळि ऒंदु ऒप्पंदवन्नु माडिकॊंडु तन्न दारियल्लि हॊरटुहोदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1344,6 +1481,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And Ghatotkacha also--that foremost of Rakshasas--promising unto his father that he would come when wanted on business, saluted them and went away northward. Indeed, it was the illustrious Indra who created (by lending a portion of himself) the mighty car-warrior Ghatotkacha as a fit antagonist of Karna of unrivalled energy, in consequence of the dart he had given unto Karna (and which was sure to kill the person against whom it would be hurled).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+घटोत्कचनु तन्न तंदॆगॆ “करॆदागलॆल्ला बरुत्तेनॆ!”ऎंदु वचनवन्नित्तु उत्तर दिक्किन कडॆगॆ हॊरटुहोदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्यकाल उपस्थास्ये पितॄनिति घटोत्कचः।  
@@ -1374,6 +1516,11 @@ And Ghatotkacha also--that foremost of Rakshasas--promising unto his father that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न शक्त्यास्त्रद सलुवागि महात्म मघवतनु अप्रतिम वीर महात्म कर्णन विनाशक्कागि अवनन्नु सृष्टिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि सृष्टो मघवता शक्तिहेतोर्महात्मना।  
@@ -1383,6 +1530,11 @@ And Ghatotkacha also--that foremost of Rakshasas--promising unto his father that
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महामना इन्द्रने अनुपम पराक्रमी कर्णकी शक्तिका आघात सहन करनेके लिये घटोत्कचकी सृष्टि की थी। वह कर्णके सम्मुख युद्ध करनेमें समर्थ महारथी वीर था॥४६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि हिडिंबवधपर्वदल्लि घटोत्कचोत्पत्ति ऎन्नुव नूरानल्वत्त्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

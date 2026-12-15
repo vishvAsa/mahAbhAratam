@@ -14,6 +14,11 @@ title_full = "149 बहेलियेको स्वर्गलोककी 
 
 बहेलियेको स्वर्गलोककी प्राप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+व्याधनिगॆ स्वर्गलोकप्राप्ति (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "149 बहेलियेको स्वर्गलोककी 
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'The fowler, O king, happened to see that pair while seated on their celestial car. Beholding the couple he became filled with sorrow (at the thought of his own misfortune) and began to reflect upon the means of obtaining the same end. And he said to himself, 'I must, by austerities like those of the pigeon, attain to such a high end!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजन्! अवरिब्बरू विमानस्थरागिद्दुदन्नु व्याधनु नोडिदनु. आ दंपतिगळन्नु नोडि दुःखदिंद अवनु सद्गतिय कुरितु चिंतिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -61,6 +71,13 @@ _भीष्मजी कहते हैं—_ राजन्! व्या�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नानू कूड इंतह तपस्सन्नाचरिसि परमगतियन्नु पडॆदुकॊळ्ळुत्तेनॆ ऎंदु बुद्धियिंद निश्चयिसि पक्षिगळन्नु हिडिदु जीवन नडॆसुत्तिद्द आ व्याधनु महाप्रस्थानवन्नाश्रयिसि हॊरटनु. अवनु निश्चेष्टनादनु. केवल गाळियन्ने सेविसिदनु. स्वर्गद आकांक्षॆयिंद ममकारवन्नु तॊरॆदनु. [^bmr_12_145_145_1]
+
+[^bmr_12_145_145_1]: ईदृशेनैव ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईदृशेनैव तपसा गच्छेयं परमां गतिम्।  
@@ -86,6 +103,11 @@ _भीष्मजी कहते हैं—_ राजन्! व्या�
 <details><summary>Ganguli</summary>
 
 Having formed this resolution, the fowler, who had lived by the slaughter of birds, set out on an unreturning journey.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर अवनु कमलगळिंद विभूषितवागिद्द ऒंदु विस्तारवाद मनोहर सरोवरवन्नु कंडनु. नाना प्रकारद जलपक्षिगळु अल्लि कलरववन्नुंटुमाडुत्तिद्दवु. आ सरोवरदल्लि शुभ शीतजलवित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -115,6 +137,11 @@ Having formed this resolution, the fowler, who had lived by the slaughter of bir
 <details><summary>Ganguli</summary>
 
 Without any endeavour (for obtaining food) and living upon air alone, he cast off all affections from desire of acquiring heaven. After he had proceeded for some distance, he saw an extensive and delightful lake full of cool and pure water, and adorned with lotuses and teeming with diverse kinds of water-fowl. Without doubt, the very sight of such a lake is capable of slaking the desire for drink of a thirsty person.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! आ सरोवरवु बायारिकॆयिंद ऎष्टे पीडितनादवनिगू नोडिद मात्रक्के तृप्तनागुवंतित्तु. आ व्याधनादरो उपवासदिंद अत्यंत दुर्बलनागिबिट्टिद्दनु. आदरू अवनु सरोवरद कडॆ दृष्टियन्नू हायिसदे अत्यंत हर्षदॊंदिगॆ क्रूर प्राणिगळिंद तुंबिद्द वनवन्नु प्रवेशिसिदनु. महा अंत्यद निश्चयवन्नु माडि व्याधनु आ वनवन्नु प्रवेशिसिदनु. प्रवेशिसुत्तले मुळ्ळिन पॊदॆगळल्लि सिलुकिहाकिकॊंडनु. मुळ्ळुगळिंद अवन शरीरवॆल्ला गायगॊंडु रक्तसुरियलु प्रारंभिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -154,6 +181,11 @@ Without any endeavour (for obtaining food) and living upon air alone, he cast of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नानामृग संकुलगळिंद तुंबिद्द आ निर्जन वनदल्लि अवनु अलिंदिल्लिगॆ सुत्ताडतॊडगिदनु. अष्टरल्लिये प्रचंड गाळियु बीसि वनदल्लिद्द दॊड्ड दॊड्ड मरगळु ऒंदक्कॊंदु तागि अति दॊड्ड काडाग्नियु हुट्टिकॊंडितु. बॆंकिय दॊड्ड दॊड्ड ज्वालॆगळु मेलेळतॊडगिदवु. प्रलयकालद संवर्तक अग्नियंतॆ प्रज्वलिसुत्तिद्द आ कुपित अग्निदेवनु लतॆगळु, पॊदॆगळु मत्तु वृक्षगळिंद व्याप्तवागिद्द आ वनवन्नु सुडलु तॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बभ्राम तस्मिन् विजने नानामृगसमाकुले।  
@@ -190,6 +222,11 @@ Without any endeavour (for obtaining food) and living upon air alone, he cast of
 Emaciated with fasts, the fowler, however, O king, without casting his eyes upon it, gladly penetrated a forest inhabited by beasts of prey, having ascertained previously its wide extent. After he had entered the forest he became much afflicted by sharp pointed thorns. Lacerated and torn by prickles, and covered all over with blood, he began to wander in that forest destitute of men but abounding with animals of diverse species.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गाळियिंद मेलॆद्द किडिगळिंद मत्तु ज्वालॆगळिंद समन्वितनाद अग्नियु घोर मृगपक्षिगळिंद कूडिद्द आ वनवन्नु सुट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ज्वालैः पवनोद्‌भूतैर्विस्फुलिङ्गैः समन्ततः ॥ १० ॥  
@@ -215,6 +252,11 @@ Emaciated with fasts, the fowler, however, O king, without casting his eyes upon
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग देहमोक्षक्कागि प्रहृष्ट चेतननाद व्याधनु जोरागि उरियुत्तिद्द बॆंकिय कडॆ ओडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -245,6 +287,11 @@ Emaciated with fasts, the fowler, however, O king, without casting his eyes upon
 <details><summary>Ganguli</summary>
 
 Sometime after, inconsequence of the friction of some mighty trees caused by a powerful wind, a widespread bush fire arose. The raging element, displaying a splendour like to what it assumes at the end of the Yuga, began to consume that large forest teeming with tall trees and thick bushes and creepers. Indeed, with flames fanned by the wind and myriads of sparks flying about in all directions, the all-consuming deity began to burn that dense forest abounding with birds and beasts. The fowler, desirous of casting off his body, ran with a delighted heart towards that spreading conflagration. Consumed by that fire the fowler became cleansed of all his sins and attained, O best of the Bharatas, to high success.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! आ अग्नियिंद सुट्ट व्याधनु पापगळन्नु कळॆदुकॊंडु परम सिद्धियन्नु पडॆदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -279,6 +326,11 @@ Sometime after, inconsequence of the friction of some mighty trees caused by a p
 The fever of his heart dispelled, he at last beheld himself in heaven, shining in splendour like Indra in the midst of Yakshas and Gandharvas and persons crowned with ascetic success.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर तानु विगतज्वरनागि स्वर्गस्थनागि यक्षगंधर्वसिद्धर मध्यॆ इंद्रनंतॆ हॊळॆयुत्तिरुवुदन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स्वर्गस्थमात्मानमपश्यद् विगतज्वरः ।  
@@ -298,6 +350,11 @@ The fever of his heart dispelled, he at last beheld himself in heaven, shining i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आ धर्मात्म पारिवाळ, अवन पतिव्रता पत्नि, मत्तु व्याध ई मूवरू ऒट्टिगे तम्म पुण्यकर्मगळ बलदिंद स्वर्गलोकवन्नु सेरिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -319,6 +376,11 @@ The fever of his heart dispelled, he at last beheld himself in heaven, shining i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति तन्न पतियन्नु अनुसरिसुव स्त्रीयु आ कपोतियंतॆ शीघ्रदल्लिये स्वर्गलोकदल्लि तन्न तेजस्सिनिंद प्रकाशिसुत्ताळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यापि चैवंविधा नारी भर्तारमनुवर्तते।  
@@ -338,6 +400,11 @@ The fever of his heart dispelled, he at last beheld himself in heaven, shining i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ इदु हीगॆये नडॆयितु. महात्म व्याध मत्तु धर्मिष्ठ पारिवाळगळु पुण्य कर्मगळिंद उत्तम गतियन्नु पडॆदुकॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -364,6 +431,11 @@ The fever of his heart dispelled, he at last beheld himself in heaven, shining i
 Thus, indeed, the pigeon and his devoted spouse, with the fowler, ascended to heaven for their meritorious acts, The woman who thus follows her lord speedily ascends to heaven and shines in splendour there like the she-pigeon of whom I have spoken. Even this is the old history of the high-souled fowler and the pigeon. Even thus did they earn a highly meritorious end by their righteous acts. No evil befalls the persons who listens every day to this story or who recites it every day, even if error invades his mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू इदन्नु यारु केळुत्तारो मत्तु इदन्नु वर्णिसुत्तारो अवरिब्बरु मनस्सिनल्लि हुट्टिद प्रमादगळिंदलू अशुभवन्नु हॊंदुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्चेदं शृणुयान्नित्यं यश्चेदं परिकीर्तयेत्।  
@@ -387,6 +459,13 @@ Thus, indeed, the pigeon and his devoted spouse, with the fowler, ascended to he
 <details><summary>Ganguli</summary>
 
 O Yudhisthira, O foremost of all righteous persons, the protection of a suppliant is truly a high act of merit. Even the slayer of a cow, by practising this duty, maybe cleansed of sin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! धर्मभृतरल्लि श्रेष्ठ! ई शरणागत पालनॆयु महा धर्मवु. इदरिंद गोवधॆयन्नु माडिद पुरुषनिगू पापद प्रायश्चित्तवागुत्तदॆ. शरणागतनन्नु वधिसुववनु ऎंदू पापदिंद मुक्तनागुवुदिल्ल.” [^bmr_12_145_145_2]
+
+[^bmr_12_145_145_2]: इदर नंतर गीता प्रॆस् नल्लि ई ऒंदु अधिक श्लोकविदॆ: इतिहासमिमं श्रुत्वा पुण्यं पापप्रणाशनम्।   न दुर्गतिमवाप्नोति स्वर्गलोकं च गच्छति।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -433,6 +512,11 @@ That man, however, will never be cleansed who slays a suppliant. By listening to
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो शरणागतका वध करता है, उसको कभी इस पापसे छुटकारा नहीं मिलता। इस पापनाशक पुण्यमय इतिहासको सुन लेनेपर मनुष्य कभी दुर्गतिमें नहीं पड़ता। उसे स्वर्गलोककी प्रप्ति होती है॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि आपद्धर्म पर्वदल्लि लुब्धकस्वर्गगमन ऎन्नुव नूरानल्वत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

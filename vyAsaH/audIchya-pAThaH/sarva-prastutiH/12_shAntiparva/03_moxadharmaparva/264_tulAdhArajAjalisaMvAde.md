@@ -14,6 +14,11 @@ title_full = "264 जाजलिको पक्षियोंका उपद
 
 जाजलिको पक्षियोंका उपदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जाजलिगॆ पक्षिगळ उपदेश (1-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "264 जाजलिको पक्षियोंका उपद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तुलाधारनु हेळिदनु: “नानु निरूपिसिद धर्म मार्गवन्नु सत्पुरुषरु आचरिसुवरे अथवा असत्पुरुषरु आचरिसुवरे ऎन्नुवुदन्नु चॆन्नागि समालोचिसि नोडु. नंतर निनगॆ इदर यथार्थज्ञानवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -56,6 +66,11 @@ _तुलाधारने कहा—_ ब्रह्मन्! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि नोडु. आकाशदल्लि गिडगवे मॊदलाद अनेक जातिय पक्षिगळु सुत्तलू हाराडुत्तिवॆ. अवुगळल्लि निन्न तलॆय मेलॆ हुट्टि बॆळॆद पक्षिगळू इवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते शकुन्ता बहवः समन्ताद् विचरन्ति ह।  
@@ -82,6 +97,11 @@ _तुलाधारने कहा—_ ब्रह्मन्! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाब्रह्मन्! अल्लल्लि होगि सेरिकॊळ्ळुव पक्षिगळन्नु नीनु आह्वानिसु. कालुगळल्लि देहगळल्लि अडगिसिकॊंडु हाराडुत्तिरुव अवुगळन्नु नोडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहूयैनान् महाब्रह्मन् विशमानांस्ततस्ततः ।  
@@ -101,6 +121,11 @@ _तुलाधारने कहा—_ ब्रह्मन्! मैं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जाजले! निन्निंद पालिसल्पट्ट आ पक्षिगळु निन्नन्नु तंदॆयॆंदे भाविसिवॆ. नीनु अवुगळ तंदॆयॆन्नुवुदरल्लि संशयवे इल्ल. निन्न पुत्ररन्नु करॆ!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +159,11 @@ _तुलाधारने कहा—_ ब्रह्मन्! मैं�
 "Bhishma continued, 'Then those birds, summoned by Jajali, made answer agreeably to the dictates of that religion which is not fraught with injury to any creature. All acts that are done without injuring any creature become serviceable (to the doer) both here and hereafter. Those acts, however, that involve injury to others, destroy faith, and faith being destroyed, involves the destroyer in ruin. The sacrifices of those that regard acquisition and non-acquisition in the same light, that are endued with faith that are self-restrained, that have tranquil minds, and that perform sacrifices from a sense of duty (and not from desire of fruit), become productive of fruit. Faith with respect to Brahma is the daughter of Surya, O regenerate one. She is the protectress and she is the giver of good birth. Faith is superior to the merit born of (Vedic) recitations and meditation. An act vitiated by defect of speech is saved by Faith. An act vitiated by defect of mind is saved by Faith. But neither speech nor mind can save an act that is vitiated by want of Faith. Men conversant with the occurrences of the past recite in this connection the following verse sung by Brahman. The offerings in sacrifices of a person that is pure (in body and acts) but wanting in Faith, and of another that is impure (in respect of their worthiness of acceptance). The food, again, of a person conversant with the Vedas but miserly in behaviour, and that of a usurer that is liberal in conduct, the deities after careful consideration, had held to be equal (in respect of their worthiness of acceptance). The' Supreme Lord of all creatures (viz., Brahman) then told them that they had committed an error. The food of a liberal person is sanctified by Faith. The food, however, of the person that is void of Faith is lost in consequence of such want of Faith. The food of a liberal usurer is acceptable but not the food of a miser. Only one person in the world, viz., he that is bereft of Faith, is unfit to make offerings to the deities. The food of only such a man is unfit to be eaten.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: ”आग जाजलियु आ पक्षिगळन्नु करॆदनु. अवन धर्मयुक्त मातुगळन्नु केळि आ पक्षिगळू अल्लिगॆ बंदु दिव्य मातुगळन्नु हेळिदवु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो जाजलिना तेन समाहूताः पतत्त्रिणः।  
@@ -164,6 +194,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 <details><summary>Ganguli</summary>
 
 This is the opinion of men conversant with duties. Want of Faith is a high sin. Faith is a cleanser of sins.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“अहिंसॆ, दयॆ इत्यादि गुणगळिंद प्रेरितवागि माडिद कर्मवु इह-पर लोकगळॆरडरल्लियू उत्तम फलवन्नु कॊडुत्तदॆ. मनस्सिनल्लि हिंसॆय भावनॆयेनादरू इद्दरॆ अदु श्रद्धॆयन्ने नाशगॊळिसुत्तदॆ. श्रद्धॆयिल्लद कर्मवु कर्तृवाद मनुष्यनन्नू नाशगॊळिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -226,6 +261,11 @@ This is the opinion of men conversant with duties. Want of Faith is a high sin. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मंत्रगळन्नु स्वरसहितवागि हेळिदरू, मनस्सन्नु संयमदल्लिट्टुकॊंडिद्दरू, श्रद्धॆयिल्लदे माडिद यज्ञवु कर्तृवन्नु रक्षिसुवुदिल्ल. ई विषयदल्लि हिंदिन चरित्रॆयन्नु तिळिदवरु ब्रह्मन गीतॆगळिंद कूडिद हाडुगळन्नु कीर्तनॆ माडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाग्वृद्धं त्रायते श्रद्धा मनोवृद्धं च भारत।  
@@ -248,6 +288,13 @@ This is the opinion of men conversant with duties. Want of Faith is a high sin. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यज्ञकर्मगळल्लि श्रद्धॆयिल्लदवनु शुचियाद द्रव्यगळन्नु बळसिदरू मत्तु श्रद्धॆयिद्दवनु अशुचियाद द्रव्यगळन्नु बळसिदरू अवॆरडन्नू देवतॆगळु ऒंदे समवॆंदु भाविसुवरु.
+
+अदेरीतियल्लि कृपणनाद श्रोत्रीयन अन्नवन्नू मत्तु उदारियाद बड्डिय हणदिंद जीविसुववन अन्नवन्नू देवतॆगळु चॆन्नागि पर्यायलोचिसि समानवॆंदु निश्चयिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +332,11 @@ This is the opinion of men conversant with duties. Want of Faith is a high sin. 
 Like a snake casting off its slough, the man of Faith succeeds in casting off all his sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजापतियु अवरिगॆ हेळिदनु: “नीवु कल्पिसिरुव समानतॆयु सरियल्ल. उदारियादवनु अशुचियागिद्दरू श्रद्धापूर्वकवागि कॊडुव अन्नवे पवित्रवादुदु. उदारियादवनु शुचियागिद्दरू श्रद्धापूर्वकवागि कॊडदिद्दरॆ अदु अपवित्रवागुत्तदॆ, मत्तु अंतह दानवु नष्टप्रायवे आगुत्तदॆ. कृपणनाद श्रोत्रियन अन्नवन्नु तिन्नबारदु. उदारियाद बड्डीहणदिंद जीविसुववन अन्नवन्नु तिन्नबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजापतिस्तानुवाच विषमं कृतमित्युत ॥ १२ ॥  
@@ -313,6 +365,11 @@ Like a snake casting off its slough, the man of Faith succeeds in casting off al
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्रद्धॆयिल्लदिरुव यारॊब्बनू देवतॆगळिगॆ हविस्सन्नु अर्पिसलु अर्हनल्ल. अश्रद्धॆयिंद कूडिरुववन अन्नवन्नु तिन्नलेबारदॆंदु धर्मवन्नु तिळिदवरु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +405,11 @@ Like a snake casting off its slough, the man of Faith succeeds in casting off al
 The religion of abstention with Faith is superior to all things considered sacred. Abstaining from all faults of behaviour, he who betakes himself to Faith, becomes sanctified. What need hath such a person of penances, or of conduct, or of endurance? Every man has Faith. Faith, however, is of three kinds, viz., as affected by Sattwa, by Rajas and by Tamas, and according to the kind of Faith that one has, one is named.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अश्रद्धॆयु परम पापवु. श्रद्धॆयु पापवन्नु कळॆयुवंथहुदु. सर्पवु पॊरॆ बिडुवंतॆ श्रद्धावाननु पापवन्नु तॊरॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्रद्धा परमं पापं श्रद्धा पापप्रमोचिनी।  
@@ -367,6 +429,11 @@ The religion of abstention with Faith is superior to all things considered sacre
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्रद्धॆयॊंदिगॆ निवृत्ति (कामक्रोधादिगळिंद निवृत्ति)यू पवित्रकार्यगळल्लि हिरिदादुदु. शीलक्कॆ दोषवन्नुंटुमाडुव काम-क्रोधगळिंद निवृत्तिहॊंदिद श्रद्धावाननु परम पवित्रने सरि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -393,6 +460,13 @@ The religion of abstention with Faith is superior to all things considered sacre
 Persons endued with goodness and possessed of insight into the true import of morality have thus laid down the subject of duties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रद्धावंतनिगॆ तपस्सिनिंद आगबेकादुदेनिदॆ? आचार-व्यवहारगळिंदागली, आत्मचिंतनॆयिंदागली आगबेकादुदेनिदॆ? अंतह पुरुषनु यावुदर मेलॆ श्रद्धॆयिडुवनो अवनु अदे आगिबिडुत्तानॆ[^bmr_12_256_256_1].
+
+[^bmr_12_256_256_1]: श्रद्धामयोऽयं पुरुषः यो यच्छ्रद्धः स एव सः।   (भीष्मपर्व, भगवद्गीतापर्व, अध्याय 39, श्लोक 3).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं तस्य तपसा कार्यं किं वृत्तेन किमात्मना।  
@@ -416,6 +490,11 @@ Persons endued with goodness and possessed of insight into the true import of mo
 <details><summary>Ganguli</summary>
 
 We have, as the result of our enquiries, got all this from the sage Dharmadarsana. O thou of great wisdom, betake thyself to Faith, for thou shalt then obtain that which is superior. He who has Faith (in the declarations of the Srutis), and who acts according to their import (in the belief that they are good for him), is certainly of righteous soul.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मार्थदर्शिगळु धर्मवन्नु हीगॆये व्याख्यानिसिद्दारॆ. नावू ई धर्मद विषयदल्लि जिज्ञासॆमाडुत्तिद्दाग श्रद्धॆय संबंधवाद ई धर्मवु धर्मदर्शननिंद नमगॆ तिळियितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -454,6 +533,13 @@ O Jajali, he who adheres to his own path (under the influence of Faith) is certa
 [^g12_12_264_2_n5]: Kadarya is explained by the commentator as 'miserly.' I think it may be taken also in a more extended sense. Then again vardhushi is a usurer and not necessarily a dealer in corn.
 
 [^g12_12_264_2_n6]: The commentator is entirely silent upon this verse. The two Bengali versions have proceeded in two different ways. The four classes of persons indicated in the previous verses are (1) he that is destitute of faith but is (outwardly) pure, (2) he that has faith but is not (outwardly) pure, (3) a miserly person possessed of learning, and (4) a usurer endued with liberality. The answer of Brahman, without touching other points, refers particularly to faith. The liberal man's food is sanctified by faith. The food of him that has no faith is lost. For this reason, the liberal man's food, even if he happens to be a usurer, is worthy of acceptance, and not so the food of the miser even though he may be possessed of Vedic lore.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञ! स्पर्धॆयन्नु तॊरॆ. अनंतर परम पदवन्नु हॊंदुवॆ. जाजले! ई श्रद्धावंत श्रद्धाळु वाणिजनु धर्मद स्वरूपने आगिरुत्तानॆ. श्रद्धॆयिंद स्वधर्मदल्लि निरतनागिरुववनु ऎल्लरिगिंतलू श्रेष्ठनॆनिसिकॊळ्ळुत्तानॆ.” [^bmr_12_256_256_2]
+
+[^bmr_12_256_256_2]: धर्मश्चैव हि जाजले।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -522,6 +608,23 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 That eminent person understood this religion (of abstention from injury) completely. These eternal duties were accordingly proclaimed by him. The regenerate Jajali, O son of Kunti, having heard these words of celebrated energy, betook himself to tranquillity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ तुलाधारनु बहुमतार्थगळुळ्ळ, उत्तम प्रयोजनवुळ्ळ मातुगळिंद सनातन धर्मवन्नु हेळिदनु.
+
+कौंतेय! विख्यातवाद मत्तु प्रभावशालियाद तुलाधारन मातुगळन्नु केळि द्विजनु शांतनादनु.
+
+नंतर स्वल्पवे समयदल्लि महाप्राज्ञराद तुलाधार मत्तु अवनु, तम्म तम्म कर्मफलगळिंद जयिसल्पट्ट  दिवक्कॆ होगि यथासुखवागि विहरिसिदरु.
+
+लाभालाभगळु समनागिरुव, श्रद्धावंत, जितेंद्रिय, शुद्धचित्तरु कर्त्यव्यवॆंदु माडुव यज्ञवु ऎंदू निष्फलवागुवुदिल्ल.
+
+नृप! देवी श्रद्धॆयु सात्त्विकी. सूर्यन पुत्रियु. अवळु सावित्री, प्रसवित्री मत्तु हागॆये जीवविश्वासिनि कूड. [^bmr_12_256_256_3] [^bmr_12_256_256_4]
+
+[^bmr_12_256_256_3]: वैवस्वती सेयं (भारत दर्शन).
+
+[^bmr_12_256_256_4]: बहिर्वाङ्मनसी ततः।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं बहुविधार्थं च तुलाधारेण भाषितम् ॥ २१ ॥  
@@ -559,6 +662,11 @@ In this way, many truths of grave import were uttered by Tuladhara, illustrated 
 [^g12_12_264_3_n1]: The commentator takes the word divam as implying hardakasam. They sported (not in the ordinary felicity of heaven but) in the puissance of Yoga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! मंत्रगळन्नु हेळुवाग वर्णगळ उच्छारणॆयल्लि अथवा स्वरदल्लि व्यत्यासवादरू अथवा मनस्सिनल्लि अस्थिरतॆयिद्दरू श्रद्धॆयु स्खालित्यदोषवन्नु निवारिसुत्तदॆ. ई उपदेशवन्नु उपमॆयागि हेळिद्देनॆ. इन्नू एनन्नु केळलु बयसुत्तीयॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुलाधारस्य कौन्तेय शान्तिमेवान्वपद्यत ।  
@@ -569,6 +677,11 @@ In this way, many truths of grave import were uttered by Tuladhara, illustrated 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कुन्तीनन्दन! तुलाधारने जो उपदेश दिया था, वह बहुजनसम्मत अर्थसे युक्त था। उसे सुनकर जाजलिको परम शान्ति प्राप्त हुई। उसे यथावत् दृष्टान्तपूर्वक समझाया गया है। अब तुम और क्या सुनना चाहते हो?॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि तुलाभारजाजलिसंवाद ऎन्नुव इन्नूराऐवत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

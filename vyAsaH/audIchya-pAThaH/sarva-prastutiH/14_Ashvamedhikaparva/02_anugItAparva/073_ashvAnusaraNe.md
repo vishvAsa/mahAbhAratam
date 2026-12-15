@@ -14,6 +14,11 @@ title_full = "073 सेनासहित अर्जुनके द्वा
 
 सेनासहित अर्जुनके द्वारा अश्वका अनुसरण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननु यागाश्ववन्नु अनुसरिसि होदुदु (1-18). अश्ववु पृथ्वियल्लि संचरिसिदुदु (19-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "073 सेनासहित अर्जुनके द्वा
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'When the hour for initiation came, all those great Ritwijas duly initiated the king in view of the horse-sacrifice. Having finished the rites of binding the sacrificial animals, the son of Pandu, viz., king Yudhishthira the just endued with great energy, the initiation being over, shone with great splendour along with those Ritwijas. The horse that was brought for the horse-sacrifice was let loose, agreeably to the injunctions of the scriptures, that utterer of Brahma, viz., Vyasa himself of immeasurable energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “दीक्षाकालवु बंदॊदगिदाग आ महा ऋत्विजरु पार्थिवनिगॆ विधिवत्तागि अश्वमेधद दीक्षॆयन्नु नीडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पशुबंधगळन्नू माडि दीक्षित पांडुनंदन महातेजस्वि धर्मराजनु ऋत्विगरॊंदिगॆ शोभिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वा स पशुबन्धांश्च दीक्षितः पाण्डुनन्दनः।  
@@ -84,6 +99,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अश्वमेधद कुदुरॆयन्नु स्वयं ब्रह्मवादी अमिततेजस्वी व्यासने शास्त्रविधिगळंतॆ बिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हयश्च हयमेधार्थं स्वयं स ब्रह्मवादिना।  
@@ -107,6 +127,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 The king Yudhishthira the just, O monarch, after his initiation, adorned with a garland of gold around his neck, shone in beauty like a blazing fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग दीक्षितनागिद्द राजा धर्मराजनु चिन्नद हारगळन्नु धरिसि, सुवर्णकंठनागि प्रज्वलिसुत्तिरुव अग्नियंतॆये काणुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -134,6 +159,11 @@ The king Yudhishthira the just, O monarch, after his initiation, adorned with a 
 Having a black deer skin for his upper garment, bearing a staff in hand, and wearing a cloth of red silk, the son of Dharma, possessed of great splendour, shone like a second Prajapati seated on the sacrificial altar.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रेष्मॆय वस्त्रवन्नुट्टु कृष्णाजिनवन्नु धरिसि दंडपाणियागिद्द द्युतिमान् धर्मजनु आग अध्वरदल्लिद्द प्रजापतियंतॆये शोभिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णाजिनी दण्डपाणिः क्षौमवासाः स धर्मजः।  
@@ -157,6 +187,11 @@ Having a black deer skin for his upper garment, bearing a staff in hand, and wea
 <details><summary>Ganguli</summary>
 
 All his Ritwijas also, O king, were clad in similar robes. Arjuna also shone like a blazing fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अदे वेषधारणॆ माडिद्द ऋत्विजरॆल्लरू मत्तु अर्जुननू कूड प्रज्वलिसुत्तिरुव अग्नियंतॆ शोभिसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -184,6 +219,11 @@ All his Ritwijas also, O king, were clad in similar robes. Arjuna also shone lik
 Dhananjaya, unto whose car were yoked white steeds, then duly prepared, O king, to follow that horse of the complexion of a black deer, at the command of Yudhishthira. Repeatedly drawing his bow, named Gandiva, O king, and casing his hand in a fence made of iguana skin, Arjuna, O monarch, prepared to follow that horse, O ruler of men, with a cheerful heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथ्विपाल! धर्मराजन शासनदंतॆ श्वेताश्व धनंजयनु कृष्णवर्णद आ यज्ञाश्ववन्नु विधिवत्तागि अनुसरिसि होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वेताश्वः कृष्णसारं तं ससाराश्वं धनंजयः।  
@@ -203,6 +243,11 @@ Dhananjaya, unto whose car were yoked white steeds, then duly prepared, O king, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! गोधांगुलिगळन्नु कट्टिकॊंडु अवनु गांडीववन्नु टेंकरिसुत्ता संतोषदिंद आ अश्ववन्नु हिंबालिसि होदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,6 +280,11 @@ Dhananjaya, unto whose car were yoked white steeds, then duly prepared, O king, 
 All Hastinapore, O king, with very children, came out at that spot from desire of beholding Dhananjaya, that foremost of the Kurus on the eve of his journey.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! विभो! कुमाररिंद हिडिदु ऎल्लरू प्रयाणक्कॆ हॊरटिद्द आ कुरुश्रेष्ठ धनंजयनन्नु नोडलु पुरक्कॆ आगमिसिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आकुमारं तदा राजन्नागमत् तत्पुरं विभो।  
@@ -258,6 +308,11 @@ All Hastinapore, O king, with very children, came out at that spot from desire o
 <details><summary>Ganguli</summary>
 
 So thick was the crowd of spectators that came to behold the horse and the prince who was to follow it, that in consequence of the pressure of bodies, it seemed a fire was created.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरॆयन्नू मत्तु कुदुरॆयन्नु अनुसरिसिहोगुत्तिद्दवरन्नू नोडलु बंद अवर अन्योन्य नुग्गाटदिंद ऎल्लर मुखगळल्लियू बॆवरु सुरिदु सॆखॆयुंटायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -285,6 +340,11 @@ So thick was the crowd of spectators that came to behold the horse and the princ
 Loud was the noise that arose from that crowd of men who assembled together for beholding Dhananjaya the son of Kunti, and it seemed to fill all the points of the compass and the entire welkin. And they said,--'There goes the son of Kunti, and there that horse of blazing beauty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आग कुंतीपुत्र धनंजयनन्नु नोडलु बंदिद्द जनर कूगु हत्तु दिक्कुगळन्नू तुंबितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शब्दो महाराज दिशः खं प्रति पूरयन्।  
@@ -310,6 +370,11 @@ Loud was the noise that arose from that crowd of men who assembled together for 
 Indeed, the mighty-armed hero follows the horse, having armed himself with his excellent bow.'--Even these were the words which Jishnu of noble intelligence heard. The citizens also blessed him, saying,--'Let blessings he thine!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“इगो! दीप्तिमान् महाबाहु कौंतेयनु उत्तम धनुस्सन्नु सॆळॆयुत्ता तुरगवन्नु हिंबालिसि होगुत्तिद्दानॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष गच्छति कौन्तेय तुरगश्चैव दीप्तिमान्।  
@@ -333,6 +398,11 @@ Indeed, the mighty-armed hero follows the horse, having armed himself with his e
 <details><summary>Ganguli</summary>
 
 Go thou safely and come back, O Bharata.' Others, O chief of men uttered these words--'So great is the press that we do not see Arjuna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उदारबुद्धि जिष्णुविगॆ “भारत! निनगॆ मंगळवागलि! निन्न प्रयाणवु सुखकरवागलि! क्षेमदिंद हिंदिरुगि बा!” ऎंदु कूगि हेळुत्तिद्दुदु केळिबरुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -361,6 +431,11 @@ Go thou safely and come back, O Bharata.' Others, O chief of men uttered these w
 <details><summary>Ganguli</summary>
 
 His bow, however, is visible to us. Even that is celebrated bow Gandiva of terrible twang. Blessed be thou. Let all dangers fly from thy path. Let fear nowhere inspire thee. When he returns we shall behold him, for it is certain that he will come back.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्येंद्र! इन्नु इतर जनरु “ई जनजंगुळियल्लि अर्जुननागली अवन धनुस्सागली काणुत्तिल्ल! भयंकर शब्धमाडुव विशृत गांडीव धनुस्से इदु! अवनिगॆ मंगळवागलि! अवन प्रयाणवु निर्भयवागिरलि! क्षेमदिंद इवनु हिंदिरुगुवुदु निश्चय! आग अवनन्नु पुनः नोडुत्तेवॆ!” ऎंदु अंदुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -399,6 +474,11 @@ His bow, however, is visible to us. Even that is celebrated bow Gandiva of terri
 The high-souled Arjuna repeatedly heard these and similar other sweet words of men and women, O chief of the Bharatas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! ई रीतिय पुरुष-स्त्रीयर मधुर मातुगळन्नु पुनः पुनः अर्जुननु केळिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमाद्या मनुष्याणां स्त्रीणां च भरतर्षभ ॥ १६ ॥  
@@ -428,6 +508,11 @@ The high-souled Arjuna repeatedly heard these and similar other sweet words of m
 <details><summary>Ganguli</summary>
 
 A disciple of Yajnavalkya, who was well-versed in all sacrificial rites and who was a complete master of the Vedas, proceeded with Partha for performing auspicious rites in favour of the hero.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यज्ञकर्मगळल्लि कुशलनाद याज्ञवल्क्यन वेदपारग शिष्यनोर्वनु शांतिगागि पार्थन जॊतॆ हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -462,6 +547,11 @@ A disciple of Yajnavalkya, who was well-versed in all sacrificial rites and who 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महीपाल! अनेक वेदपारग ब्राह्मणरू क्षत्रियरू मत्तु वैश्यरू आ महात्मनन्नु हिंबालिसि होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणाश्च महीपाल बहवो वेदपारगाः ॥ १८ ॥  
@@ -491,6 +581,11 @@ A disciple of Yajnavalkya, who was well-versed in all sacrificial rites and who 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! सत्तम! अस्त्रतेजस्वी पांडवरु जयिसिद्द देशगळिगॆ होगुत्ता आ कुदुरॆयु पृथ्वियल्लि संचरिसतॊडगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवैः पृथिवीमश्वो निर्जितामस्त्रतेजसा ।  
@@ -510,6 +605,11 @@ A disciple of Yajnavalkya, who was well-versed in all sacrificial rites and who 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वीर! अल्लि पांडवनु यारॊडनॆ युद्धमाडबेकायितु मत्तु आ विचित्र युद्धगळ महत्वगळेनु ऎन्नुवुदन्नु निनगॆ हेळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -532,6 +632,11 @@ A disciple of Yajnavalkya, who was well-versed in all sacrificial rites and who 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अरिंदम! महीपते! आ कुदुरॆयु प्रदक्षिणाकारवागि भूमियन्नु संचरिसितु. मॊदलु अदु उत्तरद कडॆ होयितु. आ उत्तम हयवु अनेक पार्थिवर राष्ट्रगळल्लि पदविन्यास माडि मॆल्लनॆ पूर्वक्कॆ तिरुगितु. महारथ श्वेताश्वनु अदन्नु हिंबालिसिये होगुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -560,6 +665,11 @@ A disciple of Yajnavalkya, who was well-versed in all sacrificial rites and who 
 Many Brahmanas also, O king, all well-conversant with the Vedas, and many Kshatriyas too, followed the high-souled hero, at the command, O monarch, of Yudhishthira the just. The horse then roamed, O foremost of men, wherever he liked over the Earth already conquered by Pandavas with the energy of their weapons. In course of the horse's wanderings, O king, many great and wonderful battles were fought between Arjuna and many kings. These I shall describe to thee. The horse, O king, roamed over the whole Earth. Know, O monarch, that from the north it turned towards the East. Grinding the kingdoms of many monarchs that excellent horse wandered.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! अल्लि बांधवरन्नु कळॆदुकॊंडिद्द साविरारु क्षत्रिय राजरु युद्धमाडिदरु. अवर लॆक्कवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र संगणना नास्ति राज्ञामयुतशस्तदा।  
@@ -580,6 +690,11 @@ Many Brahmanas also, O king, all well-conversant with the Vedas, and many Kshatr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हिंदॆ पांडवरिंद रणदल्लि पराजितगॊंडिद्द खड्ग-धनुर्धरराद अनेक किरातरु, यवनरु मत्तु बहुविधद अन्य म्लेच्चरु युद्धमाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किराता यवना राजन् बहवोऽसिधनुर्धराः।  
@@ -599,6 +714,11 @@ Many Brahmanas also, O king, all well-conversant with the Vedas, and many Kshatr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सैनिक-वाहनगळिंद हृष्ट-पुष्टरागिद्द अनेक युद्धदुर्मद आर्य पृथिवीपालरु कूड पांडुपुत्रनन्नु ऎदुरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +747,11 @@ And it was followed slowly by the great car-warrior Arjuna of white steeds. Coun
 Thus occurred innumerable battles in diverse countries, O monarch, between Arjuna and the rulers of diverse realms who came to encounter him. I shall, O sinless king, narrate to thee those battles only which raged with great fury and which were the principal ones among all he fought.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीपते! हीगॆ अल्लल्लि नाना देशनिवासी महीपालरु मत्तु अर्जुनर नडुवॆ युद्धगळु नडॆदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं वृत्तानि युद्धानि तत्र तत्र महीपते।  
@@ -653,6 +778,11 @@ Thus occurred innumerable battles in diverse countries, O monarch, between Arjun
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अनघ! याव युद्धगळु ऎरडू पक्षगळिगॆ कष्टकरवागिद्दवो मत्तु महत्वद्दागिद्दवो अवुगळ कुरितु नानु निनगॆ हेळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यानि तूभयतो राजन् प्रतप्तानि महान्ति च।  
@@ -662,6 +792,11 @@ Thus occurred innumerable battles in diverse countries, O monarch, between Arjun
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 निष्पाप नरेश! जो युद्ध दोनों पक्षके योद्धाओंके लिये अधिक कष्टदायक और महान् थे, अर्जुनके उन्हीं युद्धोंका मैं यहाँ तुमसे वर्णन करूँगा॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अश्वानुसरण ऎन्नुव ऎप्पत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

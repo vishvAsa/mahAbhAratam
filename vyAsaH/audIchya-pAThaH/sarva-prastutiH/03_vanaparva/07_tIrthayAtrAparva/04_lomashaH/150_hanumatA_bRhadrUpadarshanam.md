@@ -14,6 +14,11 @@ title_full = "150 श्रीहनुमान्\u200cजीके द्व�
 
 श्रीहनुमान्‌जीके द्वारा भीमसेनको अपने विशाल रूपका प्रदर्शन और चारों वर्णोंके धर्मोंका प्रतिपादन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+हनुमंतनु भीमनिगॆ तन्न हिंदिन रूपवन्नु तोरिसिदुदु (1-10). भीमन प्रश्नॆगॆ उत्तरिसुत्ता हनुमंतनु रावणनन्नु ताने कॊंदिद्दरॆ रामन कीर्तिगॆ कॊरतॆयागुत्तित्तु ऎंदु हेळुवुदु (11-19). भीमनिगॆ हनुमंतनित्त धर्मोपदेश (20-52).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "150 श्रीहनुमान्\u200cजीके द्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीमनु हेळिदनु: “निन्न हिंदिन रूपवन्नु नोडदे नानु होगुवुदिल्ल. नन्न मेलॆ निनगॆ अनुग्रहविदॆ ऎंदादरॆ निन्न आत्म स्वरूपवन्नु ननगॆ तोरिसु!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,11 @@ _भीमसेनने कहा—_ कपिप्रवर! मैं आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भीमनु हीगॆ हेळलु आ कपियु मुगुळ्नक्कु सागरलंघनद समयद रूपवन्नु तोरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु भीमेन स्मितं कृत्वा प्लवंगमः।  
@@ -80,6 +95,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तम्मनन्नु संतोषगॊळिसलोसुग अवनु अति महा देहवन्नु ताळिदनु मत्तु अवन देहवु ऎत्तर मत्तु विस्तारदल्लि अतीववागि बॆळॆयितु.
+
+आ अमितद्युति वानरन रूपवु बाळॆय वनवन्नू मीरि ऒंदु पर्वतवे अल्लि बंदु निंतुकॊंडंतॆ तोरितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +138,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎरडनॆय पर्वतवो ऎन्नुवंतॆ ऎत्तरक्कॆ बॆळॆद आ महाकाय कपियु तन्न ताम्रद कॆंपिन कण्णुगळिंद, तीक्ष्णवाद हल्लुगळिंद, गंटुकट्टिद कण्णुगळिंद, उद्दवाद बालदिंद दिक्कुगळन्ने व्यापिसि निंतुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुच्छ्रितमहाकायो द्वितीय इव पर्वतः।  
@@ -147,6 +174,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Vaisampayana continued, "Being thus addressed by Bhima, the monkey with a smile showed him that form of his in which he had bounded over the main. And wishing to gratify his brother, Hanuman assumed a gigantic body which (both) in length and breadth increased exceedingly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अण्णन आ महा रूपवन्नु नोडिद कौरवनंदन भीमनु विस्मितनादनु मत्तु पुनः पुनः पुळकितगॊंडनु.
+
+तेजस्सिनल्लि सूर्यनंतिरुव, बंगारद पर्वतदंतिरुव, आकाशवे बॆळगुत्तिदॆयो ऎंदिरुव अवनन्नु नोडि भीमनु कण्णु मुच्चिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीर्घलाङ्गूलमाविध्य दिशो व्याप्य स्थितः कपिः।  
@@ -171,6 +205,13 @@ Vaisampayana continued, "Being thus addressed by Bhima, the monkey with a smile 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मॆल्लनॆ मुगुळ्नक्कु हनुमंतनु भीमसेननिगॆ हेळिदनु: “अनघ! नन्न इष्टे देह रूपवन्नु नोडलु नीनु शक्यनागिद्दीयॆ.
+
+भीम! नानु इदक्किंतलू दॊड्डवनागि, ऎष्टु बेकादष्टु दॊड्डदागि बॆळॆयबल्लॆ. शत्रुविनॊंदिगॆ होराडुवाग नन्न देहवू तेजस्सू तुंबा बॆळॆयुत्तवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +246,13 @@ Vaisampayana continued, "Being thus addressed by Bhima, the monkey with a smile 
 And that monkey of immeasurable effulgence stood there, covering the plantain grove furnished with trees, and elevating himself to the height reached by the Vindhya. And the monkey, having attained his lofty and gigantic body like unto a mountain, furnished with coppery eyes, and sharp teeth, and a face marked by frown, lay covering all sides and lashing his long tail. And that son of the Kurus, Bhima, beholding that gigantic form of his brother, wondered, and the hairs of his body repeatedly stood on end. And beholding him like unto the sun in splendour, and unto a golden mountain, and also unto the blazing firmament, Bhima closed his eyes. Thereupon Hanuman addressed Bhima with a smile, saying, 'O sinless one, thou art capable of beholding my size up to this extent. I can, however, go on swelling my size as long as I wish. And, O Bhima, amidst foes, my size increaseth exceedingly by its own energy.'
 
 Vaisampayana said, "Witnessing that dreadful and wonderful body of Hanuman, like unto the Vindhya mountain, the son of the wind-god became bewildered. Then with his down standing erect, the noble-minded Bhima, joining his hands, replied unto Hanuman saying (there), 'O lord, by me have been beheld the vast dimensions of thy body.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ अद्भुतवाद महा रौद्रवाद विंध्य मत्तु मंदर पर्वतगळंतॆ तोरुत्तिद्द हनुमंतन आ रूपवन्नु नोडि पवनात्मजनु संभ्रांतनादनु.
+
+संतोषदिंद मैनडुगिद भीमनु दीनात्मनागि, अंजलीबद्धनागि हागॆये निंतिरुव हनुमंतनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -243,6 +291,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Do thou (now), O highly powerful one, decrease thyself by thy own power.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“विभो! निन्न विपुल प्रमाणद शरीरवन्नु नोडिदॆ. महावीर! ईग नीने निन्न ई रूपवन्नु हिंतॆगॆदुको!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्टं प्रमाणं विपुलं शरीरस्यास्य ते विभो।  
@@ -266,6 +319,11 @@ Do thou (now), O highly powerful one, decrease thyself by thy own power.
 <details><summary>Ganguli</summary>
 
 Surely I cannot look at thee, like unto the sun risen, and of immeasurable (power), and irrepressible, and resembling the mountain Mainaka.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उदयिसुव सूर्यनंतिरुव निन्नन्नु नोडलु नानु शक्यनागिल्ल. मैनाक पर्वतदंतिरुव नीनु अप्रमेय मत्तु अनाधृष्य.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -293,6 +351,11 @@ Surely I cannot look at thee, like unto the sun risen, and of immeasurable (powe
 O hero, to-day this wonder of my heart is very great, that thou remaining by his side, Rama should have encountered Ravana personally.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! पक्कदल्लि निन्नंथवनिरुवागलू स्वयं रामने रावणनन्नु ऎदुरिसिदनु ऎंदु इंदु नन्न मनस्सु बहळष्टु विस्मयगॊंडिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विस्मयश्चैव मे वीर सुमहान् मनसोऽद्य वै।  
@@ -316,6 +379,11 @@ O hero, to-day this wonder of my heart is very great, that thou remaining by his
 <details><summary>Ganguli</summary>
 
 Depending on the strength of thy arms, thou wert capable of instantly destroying Lanka, with its warriors, and horses, elephants and chariots.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनॊब्बने निन्न बाहुगळन्नु मत्तु तेजस्सन्नु आश्रयिसि योद्धरॊंदिगॆ मत्तु वाहनगळॊंदिगॆ लंकॆयन्नु विनाशगॊळिसलु साध्यवागुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -351,6 +419,11 @@ Surely, O son of the wind-god, there is nothing that is incapable of being achie
 Vaisampayana continued, "Thus addressed by Bhima, Hanuman, the chief of monkeys, answered in affectionate words uttered in solemn accents.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मारुतात्मज! निनगॆ असाद्यवॆन्नुवुदु एनू इरलिक्किल्ल! युद्धदल्लि तन्न सेनॆय सहित रावणनु निनगॊब्बनिगू सरिसमनागिरलिक्किरलिल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि ते किंचिदप्राप्यं मारुतात्मज विद्यते।  
@@ -380,6 +453,11 @@ Vaisampayana continued, "Thus addressed by Bhima, Hanuman, the chief of monkeys,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीमनु हीगॆ हेळलु प्लवगर्षभ हनुमंतनु करुणॆतुंबिद गंभीर ध्वनियल्लि उत्तरवन्नित्तनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +489,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "O mighty-armed one, O Bharata, it is even as thou sayest. O Bhimasena, that worst of Rakshasas was no match for me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भारत! महाबाहो! नीनु हेळिदुदु सरि. भीमसेन! आ राक्षसाधमनु ननगॆ सरिसमनागिरलिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतन्महाबाहो यथा वदसि भारत।  
@@ -434,6 +517,13 @@ _हनुमान्‌जी बोले—_ भारत! महाबा�
 <details><summary>Ganguli</summary>
 
 But if I had slain Ravana--that thorn of the worlds--the glory of Raghu's son would have been obscured;--and for this it is that I left him alone.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोककंटक रावणनन्नु नानु संहरिसिद्दरॆ राघवन कीर्तिगॆ कॊरतॆयागुत्तित्तु. आदुदरिंद नानु हागॆ माडलिल्ल[^bmr_03_149_149_1]!
+
+[^bmr_03_149_149_1]: इदु हनुमंतन विनयवन्नु तोरिसुवुदिल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -461,6 +551,11 @@ But if I had slain Ravana--that thorn of the worlds--the glory of Raghu's son wo
 By slaying that lord of the Rakshasas together with his followers, and bringing back Sita unto his own city, that hero hath established his fame among men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वीरनु सेनॆगळॊंदिगॆ आ राक्षसाधिपनन्नु संहरिसि सीतॆयन्नु तन्न नगरक्कॆ कॊंडॊय्दु लोकदल्लि कीर्तिवंतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन वीरेण तं हत्वा सगणं राक्षसाधमम्।  
@@ -484,6 +579,11 @@ By slaying that lord of the Rakshasas together with his followers, and bringing 
 <details><summary>Ganguli</summary>
 
 Now, O highly wise one, being intent on the welfare of thy brothers, and protected by the wind-god, do thou go along a fortunate and auspicious way.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न प्रज्ञावंत तम्मने! ननगॆ प्रियवादुदन्नु माडुववने! ईग नीनु वायुविनिंद रक्षणॆयन्नु पडॆदु क्षेम-सुरक्षितवागिरुव दारियल्लि हॊरटु होगु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -516,6 +616,11 @@ Now, O highly wise one, being intent on the welfare of thy brothers, and protect
 O foremost of the Kurus, this way will lead thee to the Saugandhika wood. (Proceeding in this direction), thou wilt behold the gardens of Kuvera, guarded by Yakshas and Rakshasas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुश्रेष्ठ! ई दारियु निन्नन्नु सौगंधिका वनक्कॆ कॊंडॊय्युत्तदॆ. अल्लि यक्ष-राक्षसर कावलिनल्लिरुव धनद कुबेरन उद्यानवनविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष पन्थाः कुरुश्रेष्ठ सौगन्धिकवनाय ते।  
@@ -535,6 +640,11 @@ O foremost of the Kurus, this way will lead thee to the Saugandhika wood. (Proce
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ नीनु ऒंदे समनॆ हूवन्नु कीळलु प्रारंभिसबारदु. विशेषवागि पुरुषरु स्वयं देवतॆगळन्नु मन्निसबेकागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -566,6 +676,11 @@ O foremost of the Kurus, this way will lead thee to the Saugandhika wood. (Proce
 Do thou not pluck the flowers (there) personally by thy own force; for the gods deserve regard specially from mortals. O best of the Bharata race, the gods confer their favour (upon men), (being propitiated) by offerings, and homas, and reverential salutations, and recitation of mantras, and veneration, O Bharata. Do thou not, therefore, act with rashness, O child; and do thou not deviate from the duties of thy order.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! भारत! भक्तियिंद बलि, होम, नमस्कार मत्तु मंत्रगळ मूलक देवतॆगळु प्रसीदरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलिहोमनमस्कारैर्मन्त्रैश्च भरतर्षभ ।  
@@ -589,6 +704,11 @@ Do thou not pluck the flowers (there) personally by thy own force; for the gods 
 <details><summary>Ganguli</summary>
 
 Sticking to the duties of thy order, do thou understand and follow the highest morality.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! साहसक्कॆ तॊडगबेड! निन्न धर्मवन्नु अनुसरिसु. स्वधर्मदल्लिद्दुकॊंडे परम धर्मवु एनॆंदु आगमगळिंद तिळियबहुदु. वृद्धर सेवॆयन्नु माडदे धर्मवन्नु तिळियलु आगदु. धर्मवन्नु बृहस्पति, अमररिगू कूड तिळिदुकॊळ्ळुवुदु कष्ट.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -652,6 +772,11 @@ Without knowing duties and serving the old, even persons like unto Vrihaspati ca
 One should ascertain with discrimination those cases in which vice goeth under the name of virtue, and virtue goeth under the name of vice,--(cases) in which people destitute of intelligence become perplexed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि अधर्मवन्नु धर्मवॆंदु हेळलागुत्तदॆयो धर्मवन्नु अधर्मवॆंदु तिळिदुकॊळ्ळुत्तारो अल्लि तिळिदवरू तिळियदे इद्दवरु ऎल्लरू गॊंदलक्कॊळगागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मो यत्र धर्माख्यो धर्मश्चाधर्मसंज्ञितः।  
@@ -682,6 +807,11 @@ One should ascertain with discrimination those cases in which vice goeth under t
 From religious observances proceedeth merit; and in merit are established the Vedas; and from the Vedas sacrifices come into existence; and by sacrifices are established the gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आचारदिंदले धर्मवु हुट्टुत्तदॆ मत्तु धर्मदिंद वेदगळु हुट्टुत्तवॆ. वेददिंद यज्ञवु हुट्टुत्तदॆ मत्तु यज्ञगळल्लि देवतॆगळु नॆलॆसिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचारसम्भवो धर्मो धर्मे वेदाः प्रतिष्ठिताः।  
@@ -710,6 +840,11 @@ From religious observances proceedeth merit; and in merit are established the Ve
 <details><summary>Ganguli</summary>
 
 The gods are maintained by the (celebration of) sacrifices prescribed by the Vedas and the religious ordinances; while men maintain themselves by (following) the ordinances of Vrihaspati and Usanas and also by these avocations, by which the world is maintained,--serving for wages, (receiving) taxes, merchandise, agriculture and tending kine and sheep. The world subsisteth by profession. The (study of the) three Vedas and agriculture and trade and government constitutes, it is ordained by the wise, the professions of the twice born ones; and each order maintaineth itself by following the profession prescribed for it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदगळल्लि हेळिरुवंतॆ नडॆदुकॊळ्ळुवुदरिंद मत्तु यज्ञगळिंद देवतॆगळु वृद्धिसुत्तारॆ. मानवरु बृहस्पति मत्तु उशानरु हेळिद व्यापार, वाणिज्य, कृषि, मत्तु पशुसाकणिकॆगळिंद, धर्मदल्लिरुवुदरिंद मत्तु ब्राह्मणरिंद वर्धिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -779,6 +914,11 @@ The gods are maintained by the (celebration of) sacrifices prescribed by the Ved
 And when these callings are properly pursued, the world is maintained with ease.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तिळिदवरिगॆ मूरु ज्ञानक्षेत्रगळिवॆ - विद्यॆ, उद्योग मत्तु शासन. ई मूरन्नू सरियागि बळसिदाग लोकगळिगॆ ऒळ्ळॆयदागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयी वार्ता दण्डनीतिस्तिस्रो विद्या विजानताम्।  
@@ -817,6 +957,11 @@ If, however, people do not righteously lead their lives, the world becometh lawl
 And if people do not resort to (their) prescribed vocations, they perish, but by regularly following the three professions, they bring about religion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मक्रियॆगळु नडॆयदे इद्दरॆ, शासनविल्लदिद्दरॆ ई भूमिगॆ मर्यादॆ ऎन्नुवुदे इरुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा चेद् धर्मकृता न स्यात् त्रयीधर्ममृते भुवि।  
@@ -842,6 +987,11 @@ And if people do not resort to (their) prescribed vocations, they perish, but by
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+व्यापार मत्तु धर्मगळु इल्लदे इद्दिद्दरॆ प्रजॆगळु विनाश हॊंदुत्तिद्दरु. ई मूरू धर्मगळन्नु पालिसुवुदरिंदले प्रजॆगळु अभिवृद्धि हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वार्ताधर्मे ह्यवर्तिन्यो विनश्येयुरिमाः प्रजाः।  
@@ -865,6 +1015,11 @@ And if people do not resort to (their) prescribed vocations, they perish, but by
 <details><summary>Ganguli</summary>
 
 The religion of the Brahmanas consisteth in the knowledge of the soul and the hue of that order alone is universally the same. The celebration of sacrifices, and study and bestowal of gifts are well-known to be the three duties common (to all these orders). Officiating at sacrifices, teaching and the acceptance of gifts are the duties of a Brahmana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+एकवर्णि द्विजर अमृत धर्मवु ऒंदे: यज्ञ, अध्ययन, ध्यान ई मूरु साधारण धर्मवॆंदु हेळल्पट्टिदॆ. यज्ञमाडिसुवुदु मत्तु अध्यापन इवॆरडू ब्राह्मणर धर्म. क्षत्रियर धर्मवु पालनॆ मत्तु वैश्यर धर्मवु पोषणॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -928,6 +1083,11 @@ To rule (the subjects) is the duty of the Kshatriya; and to tend (cattle), that 
 The Sudras cannot beg alms, or perform homas, or observe vows; and they must dwell in the habitation of their masters.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुकुलदल्लि वासिसुवरिगिरुवंतॆ द्विजर शुश्रूषॆये शूद्रर परम धर्मवॆंदु हेळलागिदॆ. आदरू अवरिगॆ भिक्षॆ, होम मत्तु व्रतगळु वर्जित.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुश्रूषा च द्विजातीनां शूद्राणां धर्म उच्यते।  
@@ -956,6 +1116,11 @@ The Sudras cannot beg alms, or perform homas, or observe vows; and they must dwe
 <details><summary>Ganguli</summary>
 
 Thy vocation, O son of Kunti, is that of the Kshatriya, which is to protect (the subjects). Do thou carry out thy own duties, in an humble spirit, restraining thy senses. That king alone can govern, who taketh counsel of experienced men, and is helped by honest, intelligent and learned ministers; but a king who is addicted to vices, meeteth with defeat. Then only is the order of the world secured, when the king duly punisheth and conferreth favours.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! निन्नदु क्षत्रिय धर्म. इन्नॊब्बरिगॆ रक्षणॆयन्नु कॊडुवुदे निन्न धर्म. विनीतनागि, नियतेंद्रियनागि स्वधर्मवन्नु परिपालिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -994,6 +1159,11 @@ Thy vocation, O son of Kunti, is that of the Kshatriya, which is to protect (the
 Therefore, it is necessary to ascertain through spies the nature of the hostile country, its fortified places and the allied force of the enemy and their prosperity and decay and the way in which they retain the adhesion of the powers they have drawn to their side.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृद्धरॊंदिगॆ समालोचिसि ऒळ्ळॆयवरु मत्तु बुद्धिवंतरन्नु केळि नडॆयुववरु सुस्थितवागि इरुत्तारॆ. दंडद व्यसनियु नाशहॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृद्धैः सम्मन्त्र्य सद्भिश्च बुद्धिमद्भिः श्रुतान्वितैः।  
@@ -1024,6 +1194,11 @@ Therefore, it is necessary to ascertain through spies the nature of the hostile 
 Spies are among the important auxiliaries of the king; and tact, diplomacy, prowess, chastisement, favour and cleverness lead to success. And success is to be attained through these, either in separation, or combined--namely, conciliation, gift, sowing dissensions, chastisement, and sight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु निग्रह अनुग्रहगळल्लि सरियागि नडॆदुकॊळ्ळुत्तिद्दरॆ लोकद मर्यादॆयु सुव्यवस्थितवागिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निग्रहानुग्रहैः सम्यग् यदा राजा प्रवर्तते।  
@@ -1043,6 +1218,11 @@ Spies are among the important auxiliaries of the king; and tact, diplomacy, prow
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ उद्देशदिंदले नित्यवू गूढचाररिंद राज्यदल्लिरुव कोटॆगळु, शत्रुगळु, मित्ररु, सेनॆ मत्तु वृद्धि क्षयगळ कुरितु तिळिदुकॊंडिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1069,6 +1249,11 @@ Spies are among the important auxiliaries of the king; and tact, diplomacy, prow
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजनिगॆ नाल्कु रीतिय उपायगळिवॆ: बुद्धिवंतरॊडनॆ समालोचनॆ, पराक्रम, निग्रहानुग्र मत्तु कार्यवन्नु साधिसुव दक्षतॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञामुपायश्चारश्च बुद्धिमन्त्रपराक्रमाः ।  
@@ -1088,6 +1273,11 @@ Spies are among the important auxiliaries of the king; and tact, diplomacy, prow
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+साम, दान, भेद, दंड मत्तु उपेक्षण इवु ऒंदॊंदागि अथवा ऒट्टागि कार्यगळल्लि साधनगळन्नागि बळसिकॊळ्ळबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1119,6 +1309,11 @@ Spies are among the important auxiliaries of the king; and tact, diplomacy, prow
 And, O chief of the Bharatas, polity hath for its root diplomacy; and diplomacy also is the main qualification of spies. And polity, if well judged conferreth success.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! ऎल्ल धोरणॆगळू समालोचनॆयिंद मत्तु गूढचारर मूलक हुट्टबेकु. सरियाद समालोचनॆगळिंद हुट्टिद नीतिगळु सिद्धियागुत्तवॆ. मत्तु तिळिदिरुववरल्लि समालोचनॆ माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्त्रमूला नयाः सर्वे चाराश्च भरतर्षभ।  
@@ -1144,6 +1339,11 @@ And, O chief of the Bharatas, polity hath for its root diplomacy; and diplomacy 
 Therefore, in matters of polity the counsels of Brahmanas should be resorted to.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गौप्यवागिरुव विषयगळन्नु स्त्रीयल्लि, मूढनल्लि, आसॆबुरुकनल्लि, बालकरल्लि, हगुरदवरल्लि, मत्तु हुच्चिन लक्षणगळिरुववरल्लि समालोचिसकूडदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रिया मूढेन बालेन लुब्धेन लघुनापि वा।  
@@ -1167,6 +1367,11 @@ Therefore, in matters of polity the counsels of Brahmanas should be resorted to.
 <details><summary>Ganguli</summary>
 
 And in secret affairs, these should not be consulted,--namely, a woman, a sot, a boy, a covetous person a mean-minded individual, and he that betrayeth signs of insanity. Wise men only should be consulted, and affairs are to be despatched through officers that are able. And polity must be executed through persons that are friendly; but dunces should in all affairs be excluded.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तिळिदवरॊंदिगॆ समालोचनॆमाडबेकु. समर्थरिंद कॆलसगळन्नु माडिसिकॊळ्ळबेकु. मत्तु नीतिगळन्नु विश्वासविरुववरिंद रूपिसिकॊळ्ळबेकु. मूर्खरन्नु यावागलू दूरविडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1199,6 +1404,11 @@ And in secret affairs, these should not be consulted,--namely, a woman, a sot, a
 In matters religious, pious men; and in matters of gain, wise men; and in guarding families, eunuchs; and in all crooked affairs, crooked men, must be employed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धार्मिकरन्नु धर्मकार्यगळल्लि, पंडितरन्नु हणकासिन विषयगळल्लि, नपुंसकरन्नु स्त्रीयर विषयगळल्लि मत्तु क्रूररन्नु क्रूरकार्यगळल्लि तॊडगिसिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धार्मिकान् धर्मकार्येषु अर्थकार्येषु पण्डितान्।  
@@ -1222,6 +1432,11 @@ In matters religious, pious men; and in matters of gain, wise men; and in guardi
 <details><summary>Ganguli</summary>
 
 And the propriety or impropriety of the resolution of the enemy, as also their strength or weakness, must be ascertained through one's own as well as hostile spies. Favour should be shown to honest persons that have prudently sought protection; but lawless and disobedient individuals should be punished.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न मत्तु इतरर कार्यदिंद मत्तु अकार्यदिंद उंटादवुगळन्नु हागू शत्रुगळ बलाबलगळन्नू बुद्धि मत्तु कार्यगळ मूलक तिळिदुकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1254,6 +1469,11 @@ And the propriety or impropriety of the resolution of the enemy, as also their s
 And when the king justly punisheth and showeth favour, the dignity of the law is well maintained, O son of Pritha, thus have I expounded, unto thee the hard duties of kings difficult to comprehend. Do thou with equanimity observe these as prescribed for thy order. The Brahmanas attain heaven through merit, mortification of the senses, and sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बुद्धियिंद तम्मन्नु तावु अरितुकॊंडवरन्नु मात्र ऒळ्ळॆयवरॆंदु परिग्रहिसबेकु. विद्यावंतरागिल्लदवरन्नु मत्तु मर्यादॆयिल्लदॆ इरुववरन्नु निग्रहिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बुद्ध‌्या स्वप्रतिपन्नेषु कुर्यात् साधुष्वनुग्रहम्।  
@@ -1284,6 +1504,11 @@ And when the king justly punisheth and showeth favour, the dignity of the law is
 The Vaisyas attain excellent state through gifts, hospitality, and religious acts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु सरियाद रीतियल्लि निग्रह प्रग्रहदल्लि तॊडगिद्दरॆ लोकद मर्यादॆयु सुव्यवस्थितवागिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निग्रहे प्रग्रहे सम्यग् यदा राजा प्रवर्तते।  
@@ -1303,6 +1528,11 @@ The Vaisyas attain excellent state through gifts, hospitality, and religious act
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! इदे निनगॆ विहितवागिरुव घोरवागिरुव मत्तु कष्टकरवागिरुव धर्म. इदन्नु नीनु स्वधर्मविभागद मूलक विनयनागि अनुसरिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1337,6 +1567,11 @@ The Vaisyas attain excellent state through gifts, hospitality, and religious act
 The Kshatriyas attain the celestial regions by protecting and chastising the subjects, uninfluenced by lust, malice, avarice and anger. If kings justly punish (their subjects), they go to the place whither repair meritorious persons.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हेगॆ ब्राह्मणरु तपस्सु, धर्म, स्वनियंत्रण मत्तु आहुतिगळन्नु नीडुवुदर मूलक स्वर्गक्कॆ होगुत्तारो, मत्तु वैश्यरु हेगॆ दान, आतिथ्य मत्तु क्रियाधर्मगळिंद सद्गतियन्नु पडॆयुत्तारो हागॆ क्षत्रियरु निग्रह मत्तु पालनॆगळ मूलक स्वर्गक्कॆ होगुत्तारॆ. काम द्वेषगळन्नु तॊरॆदु एनू आसॆगळन्नु इट्टुकॊळ्ळदे, यावुदे रीतियल्लि कुपितनागिरदे सरियाद दंडवन्नु (शिक्षॆयन्नु) नीडुववरु सत्य लोकवन्नु पडॆयुत्तारॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपोधर्मदमेज्याभिर्विप्रा यान्ति यथा दिवम्।  
@@ -1349,6 +1584,11 @@ The Kshatriyas attain the celestial regions by protecting and chastising the sub
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जैसे तपस्या, धर्म, इन्द्रिय-संयम और यज्ञानुष्ठानके द्वारा ब्राह्मण उत्तम लोकमें जाते हैं तथा जिस प्रकार वैश्य दान और आतिथ्यरूप धर्मोंसे उत्तम गति प्राप्त कर लेते हैं, उसी प्रकार इस लोकमें निग्रह और अनुग्रहके यथोचित प्रयोगसे क्षत्रिय स्वर्गलोकमें जाता है। जिनके द्वारा दण्डनीतिका उचित रीतिसे प्रयोग किया जाता है, जो राग-द्वेषसे रहित, लोभशून्य तथा क्रोधहीन हैं; वे क्षत्रिय सत्पुरुषोंको प्राप्त होनेवाले लोकोंमें जाते हैं॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि हनुमद्भीमसंवादवॆंब नूरानल्वत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "140 भगवान् श्रीकृष्णका कर्
 
 भगवान् श्रीकृष्णका कर्णको पाण्डवपक्षमें आ जानेके लिये समझाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु कर्णनिगॆ एनु हेळिदनॆंदु धृतराष्ट्रनु केळलु संजयनु अवनिगॆ कृष्ण-कर्णर संभाषणॆयन्नु तिळिसिदुदु (1-5). कृष्णनु कर्णनिगॆ अवनु कुंतिय मगनॆंदू, पांडवरॊंदिगॆ सेरि राज्यवाळॆंदू हेळुवुदु (6-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "140 भगवान् श्रीकृष्णका कर्
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, 'O Sanjaya, in the midst of all the princes and the servants, the slayer of Madhu took Karna upon his car and went out (of our city). What did that slayer of hostile heroes, that one of immeasurable soul, say unto Radha's son? What conciliatory words did Govinda speak unto the Suta's son?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! राजपुत्ररिंद मत्तु अमात्यरिंद परिवृतनागि रथदल्लि कर्णनन्नु एरिसिकॊंडु हॊरट मधुसूदननु रथदल्लि कुळितिद्द परवीरह राधेयनिगॆ एनु हेळिदनु? गोविंदनु सूतपुत्रनिगॆ सांत्वनद याव मातुगळन्नाडिदनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ Tell me, O Sanjaya, what those words were, mild or fierce, that Krishna, possess
 "Sanjaya said, 'Listen to me, O Bharata, as I repeat in due order those words, both intimidating and mild, agreeable and consistent with virtue, true and beneficial, and pleasing to the heart, which the slayer of Madhu, of immeasurable soul, said unto Radha's son.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! दॊड्ड अलॆयंतॆ अथवा कप्पु मोडदंतॆ ध्वनियुळ्ळ कृष्णनु कर्णनिगॆ, मृदुवागिरलि अथवा कठोरवागिरलि, एनु हेळिद ऎन्नुवुदन्नु ननगॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्यन्मेघस्वनः काले कृष्णः कर्णमथाब्रवीत्।  
@@ -96,6 +111,13 @@ Tell me, O Sanjaya, what those words were, mild or fierce, that Krishna, possess
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “भारत! आ संभाषणॆयल्लि अमेयात्म मधुसूदननु राधेयनिगॆ हेळिद नयवाद, दयॆयिंद कूडिद, प्रियवाद, धर्मयुक्तवाद, सत्यवू हितवू आद, हृदयदल्लि हिडिदिट्टुकॊळ्ळबेकादंतह मातुगळन्नु नन्निंद केळु[^bmr_05_138_138_1].
+
+[^bmr_05_138_138_1]: कृष्ण-कर्णर संभाषणॆयु संजयनिगॆ हेगॆ तिळियितु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +151,11 @@ _संजय बोले—_ भारत! अप्रमेयस्वर�
 "Vasudeva said, 'O son of Radha, thou hast worshipped many Brahmanas fully conversant with the Vedas. With concentrated attention and mind free from envy thou hast also (on many an occasion) enquired of them after truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “राधेय! वेदपारंगत ब्राह्मणरन्नु नीनु उपासिसिद्दीयॆ. विनयदिंद, अनसूयनागि अवुगळ अर्थवन्नु केळि तिळिदुकॊंडिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपासितास्ते राधेय ब्राह्मणा वेदपारगाः।  
@@ -152,6 +179,11 @@ _श्रीकृष्णने कहा—_ राधानन्दन! �
 <details><summary>Ganguli</summary>
 
 Thou knowest, therefore, O Karna, what the eternal saying of the Vedas are. Thou art also well-versed in all the subtle conclusions of the scriptures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्ण! सनातनवाद वेदगळन्नू नीनु अरितिद्दीयॆ. नीनु धर्मशास्त्रगळ सूक्ष्मतॆगळल्लियू पळगिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -179,6 +211,11 @@ Thou knowest, therefore, O Karna, what the eternal saying of the Vedas are. Thou
 It is said by those conversant with the scriptures that the two kinds of sons called Kanina and Sahoda that are born of a maiden, have him for their father who weddeth the maid.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मदुवॆय मॊदलु कन्यॆगॆ हुट्टिदवनु मदुवॆयाद अवळ गंडनिगॆ हुट्टिद मक्कळिगॆ समनॆंदु शास्त्रवन्नु तिळिद जनरु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कानीनश्च सहोढश्च कन्यायां यश्च जायते।  
@@ -204,6 +241,11 @@ It is said by those conversant with the scriptures that the two kinds of sons ca
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कर्ण! हागॆ हुट्टिद नीनू कूड धर्मतः पांडुविन मगनागिद्दीयॆ. धर्मशास्त्रगळ कट्टुपाडुगळंतॆ बा! राजनागुवॆयंतॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽसि कर्ण तथा जातः पाण्डोः पुत्रोऽसि धर्मतः।  
@@ -223,6 +265,11 @@ It is said by those conversant with the scriptures that the two kinds of sons ca
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆय कडॆयिंद पार्थरु मत्तु तायिय कडॆयिंद वृष्णिगळु. पुरुषर्षभ! इवरिब्बरू निन्नवरे ऎन्नुवुदन्नु तिळिदुको!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -250,6 +297,11 @@ It is said by those conversant with the scriptures that the two kinds of sons ca
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! नन्न जॊतॆ इंदु बा! युधिष्ठिरन हिरिय कौंतेयनॆंदु पांडवरु निन्नन्नु गुरुतिसलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया सार्धमितो यातमद्य त्वां तात पाण्डवाः।  
@@ -269,6 +321,11 @@ It is said by those conversant with the scriptures that the two kinds of sons ca
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऐवरु पांडव सहोदररु, ऐवरु द्रौपदिय मक्कळु मत्तु अपराजित सौभद्रियु निन्न पादगळन्नु हिडियुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +347,11 @@ It is said by those conversant with the scriptures that the two kinds of sons ca
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरिगागि सेरिरुव ऎल्ल अंधक-वृष्णियरु, राजरु, राजपुत्ररु निन्न पादगळन्नु हिडियुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजानो राजपुत्राश्च पाण्डवार्थे समागताः।  
@@ -310,6 +372,11 @@ It is said by those conversant with the scriptures that the two kinds of sons ca
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिवरु, राजरु, राजकन्यॆयरु बंगारद मत्तु रजत कलशगळल्लि औषधि, सर्वबीजगळु, सर्वरत्नगळन्नु, गिडमूलिकॆगळन्नु तंदु निन्नन्नु अभिषेकिसुत्तारॆ. समय बंदाग द्रौपदियू कूड आरनॆयवनागि निन्नन्नु सेरुत्ताळॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +411,11 @@ It is said by those conversant with the scriptures that the two kinds of sons ca
 <details><summary>Ganguli</summary>
 
 Thou, O Karna, hast been born in this way. Thou art, therefore, morally the son of Pandu. Come, be a king, according to the injunction of the scriptures. On the side of thy father, thou hast the sons of Pritha, on the side of thy mother, thou hast the Vrishnis, (for thy kinsmen). O bull among men, know that thou hast these two for thy own.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु चातुर्वेदगळन्नु तिळिदिरुव ब्राह्मणवर्ग मत्तु पांडवर पुरोहितनु निन्नन्नु व्याघ्रचर्मद मेलॆ कुळ्ळिरिसि अभिषेकिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -382,6 +454,15 @@ Thou, O Karna, hast been born in this way. Thou art, therefore, morally the son 
 <details><summary>Ganguli</summary>
 
 Proceeding this very day with me hence, O sire, let the Pandavas know thee as a son of Kunti born before Yudhishthira. The brothers, the five Pandavas, the son of Draupadi, and the invincible son of Subhadra, will all embrace thy feet. All the kings and princes, again, that have been assembled for the Pandava-cause, and all the Andhakas and Vrishnis, will also embrace thy feet. Let queens and princesses bring golden and silver and earthen jars (full of water) and delicious herbs and all kinds of seeds and gems, and creepers, for thy installation. During the sixth period, Draupadi also will come to thee (as a wife). Let that best of Brahmanas, Dhaumya, of restrained soul, pour libations of clarified butter on the (sacred) fire, and let those Brahmanas regarding all the four Vedas as authoritative (and who are acting as priests unto the Pandavas), perform the ceremony of thy installation. Let the family priest of the Pandavas who is devoted to Vedic rites, and those bulls among men-those brothers, the five sons of Pandu,--and the five sons of Draupadi, and the Panchalas, and the Chedis, and myself also, install thee as the lord of the whole earth. Let Dharma's son Yudhishthira, of righteous soul and rigid vows, be thy heir presumptive, ruling the kingdom under thee. Holding the white chamara in his hand (for fanning thee), let Yudhishthira, the son of Kunti, ride on the same car behind thee. After thy installation is over, let that other son of Kunti, the mighty Bhimasena, hold the white umbrella over thy head.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये आ पुरुषर्षभ सहोदर पंच पांडवरु, ऐवरु द्रौपदेयरु, पांचाल-चेदियरु मत्तु नानू कूड निन्नन्नु पृथिवीपति राजनागि अभिषेकिसुत्तेवॆ. राजनाद निनगॆ कुंतीपुत्र युधिष्ठिरनु युवराजनागुत्तानॆ.
+
+धर्मात्म संशितव्रत कुंतीपुत्र युधिष्ठिरनु निन्न मेलॆ श्वेतव्याजिनवन्नु हिडिदु निन्न रथदल्लि निल्लुत्तानॆ.
+
+अभिषिक्तनाद कौंतेय निनगॆ कौंतेय महाबलि भीमसेननु दॊड्ड श्वेतचत्रवन्नु हिडियुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -428,6 +509,11 @@ Proceeding this very day with me hence, O sire, let the Pandavas know thee as a 
 Indeed, Arjuna then will drive thy car furnished with a hundred tinkling bells, its sides covered with tiger-skins, and with white steeds harnessed to it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नूरारु गंटॆगळ ध्वनिगळिंद कूडिद, वैयाघ्रचर्मवन्नु हॊदॆसिद, बिळिय कुदुरॆगळन्नु कट्टिरुव रथदल्लि निन्नन्नु अर्जुननु करॆदॊय्युत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किङ्किणीशतनिर्घोषं वैयाघ्रपरिवारणम् ॥ २१ ॥  
@@ -462,6 +548,11 @@ Indeed, Arjuna then will drive thy car furnished with a hundred tinkling bells, 
 Then Nakula and Sahadeva, and the five sons of Draupadi, and the Panchalas with that mighty car-warrior Sikhandin, will all proceed behind thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अभिमन्यु, नकुल, सहदेव, ऐवरु द्रौपदेयरु नित्यवू निन्न सेवॆमाडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलः सहदेवश्च द्रौपदेयाश्च पञ्च ये।  
@@ -485,6 +576,11 @@ Then Nakula and Sahadeva, and the five sons of Draupadi, and the Panchalas with 
 <details><summary>Ganguli</summary>
 
 I myself, with all the Andhakas and the Vrishnis, will walk behind thee. Indeed, all the Dasarhas and the Dasarnas, will, O king, be numbered with thy relatives. Enjoy the sovereignty of the earth, O thou of mighty arms, with thy brothers the Pandavas, with yapas and homas and auspicious rites of diverse kinds performed in thy honour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! पांचालरु, महारथि शिखंडि, मत्तु नानू कूड निन्नन्नु अनुसरिसुत्तेवॆ. ऎल्ल अंधक वृष्णियरु, दाशार्हरु, दाशार्णरु निन्नन्नु सुत्तुवरॆदिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -513,6 +609,11 @@ I myself, with all the Andhakas and the Vrishnis, will walk behind thee. Indeed,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! पांडव सहोदररॊंदिगॆ, जप-होमगळिंद संयुक्तनागि, मंगल विधगळिंद राज्यवन्नु भोगिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भुङ्क्ष्व राज्यं महाबाहो भ्रातृभिः सह पाण्डवैः।  
@@ -536,6 +637,11 @@ I myself, with all the Andhakas and the Vrishnis, will walk behind thee. Indeed,
 <details><summary>Ganguli</summary>
 
 Let the Dravidas, with the Kuntalas, the Andhras, and the Talacharas, and the Shuchupas, and the Venupas, all walk before thee. Let chanters and panegyrists praise thee with innumerable laudatory hymns.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रविडरु, कुंतलरु, आंध्ररु, तालचररु, चूचुपरु, मत्तु वेणुपरु निन्न पुरोगमरागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -569,6 +675,11 @@ Let the Dravidas, with the Kuntalas, the Andhras, and the Talacharas, and the Sh
 Let the Pandavas proclaim,--Victory to Vasusena.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु अनेक सूत-मागधरु स्तुतिगळिंद निन्नन्नु स्तुतिसुत्तारॆ. पांडवरु वसुषेणन विजयवन्नु घोषिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्तुवन्तु त्वां च बहुभिः स्तुतिभिः सूतमागधाः।  
@@ -592,6 +703,11 @@ Let the Pandavas proclaim,--Victory to Vasusena.
 <details><summary>Ganguli</summary>
 
 Surrounded by the Pandavas, like the moon by the stars, rule thou the kingdom, O son of Kunti, and gladden Kunti herself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! नक्षत्रगळिंद चंद्रमनु हेगो हागॆ नीनु पार्थरिंद परिवृतनागि राज्यवन्नु आळि कुंतिगू आनंदवन्नु नीडुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -619,6 +735,13 @@ Surrounded by the Pandavas, like the moon by the stars, rule thou the kingdom, O
 Let thy friends rejoice, and thy enemies grieve. Let there be, this day, a brotherly union between thee and thy brothers, the sons of Pandu."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहोदर पांडवरॊंदिगिरुव निन्न सौभ्रातृत्वदिंद निन्न मित्ररु हर्षपडुत्तारॆ. शत्रुगळु दुःखिसुत्तारॆ[^bmr_05_138_138_2].”
+
+[^bmr_05_138_138_2]: कर्णनु कुंतिय मगनॆंदु तिळिद धृतराष्ट्रनु एनू हेळलिल्लवे? एनन्नू माडलिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मित्राणि ते प्रहृष्यन्तु व्यथन्तु रिपवस्तथा।  
@@ -628,6 +751,11 @@ Let thy friends rejoice, and thy enemies grieve. Let there be, this day, a broth
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तुम्हारे मित्र प्रसन्न हों और शत्रुओंके मनमें व्यथा हो। कर्ण! आजसे अपने भाई पाण्डवोंके साथ तुम्हारा एक अच्छे बन्धुकी भाँति स्नेहपूर्ण बर्ताव हो॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि कर्णविवाद पर्वदल्लि श्रीकृष्णवाक्यदल्लि नूरामूवत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

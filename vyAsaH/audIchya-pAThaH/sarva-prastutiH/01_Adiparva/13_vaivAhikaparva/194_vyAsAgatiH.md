@@ -22,6 +22,11 @@ title_full = "194 द्रुपद और युधिष्ठिरकी �
 
 द्रुपद और युधिष्ठिरकी बातचीत तथा व्यासजीका आगमन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रुपदनु युधिष्ठिरनन्नुद्देशिसि अवरन्नु यारॆंदु संबोधिसबेकॆंदु केळलु युधिष्ठिरनु तम्म परिचयवन्नु माडिकॊळ्ळुवुदु (1-11). हर्षितनाद द्रुपदनु, विषयवन्नु तिळिदु, धृतराष्ट्रनन्नु निंदिसि अवरिगॆ राज्यवन्नु दॊरकिसुवुदागि प्रतिज्ञॆ माडिदुदु (12-16). अर्जुननु कृष्णॆय पाणिग्रहण माडलु मुहूर्तवन्नु निश्चयिसबेकॆंदु केळलु युधिष्ठिरनु कृष्णॆयु ऐवर बार्यॆयागुत्ताळॆंदु हेळलु अदर कुरितु दृपद-युधिष्ठिरर नडुवॆ चर्चॆयागुवाग व्यासन आगमन (17-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -46,6 +51,13 @@ title_full = "194 द्रुपद और युधिष्ठिरकी �
 (Vaivahika Parva continued)
 
 "Vaisampayana said, 'Then the illustrious king of Panchala, addressing prince Yudhishthira in the form applicable to Brahmanas, cheerfully enquired of that illustrious son of Kunti, saying, 'Are we to know you as Kshatriyas, or Brahamanas, or are we to know you as celestials who disguising themselves as Brahmanas are ranging the earth and come hither for the hand of Krishna?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग आ महाद्युति पांचाल्यनु राजपुत्र युधिष्ठिरनन्नु करॆदु ब्राह्मणरन्नु संबोधिसुवंतॆ मातनाडिदनु.
+
+आ दीनात्मनु सुवर्चस कुंतीपुत्रनल्लि केळिदनु: “नावु निम्मन्नु यारॆंदु तिळियबेकु? क्षत्रियरॆंदो अथवा ब्राह्मणरॆंदो?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -88,6 +100,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा गुणसंपन्नानुत वैश्यरॆंदो अथवा शूद्रयोनियल्लि जनिसिदवरॆंदो? अथवा कृष्णॆय संदर्शनार्थिगळागि स्वर्गदिंद तम्म मायॆयिंद बंदिळिद सर्वतोदिश संचरिसुव सिद्धरॆंदो? इदर कुरितु महा संदेहवन्नु हॊंदिद नमगॆ सत्यवन्नु तिळिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णाहेतोरनुप्राप्ता देवाः संदर्शनार्थिनः ।  
@@ -113,6 +130,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 O tell us truly, for we have great doubts! Shall we not be glad when our doubts have been removed?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नम्म ई संशयवु दूरवाद कूडले नम्म मनस्सिगॆ संतसवागुत्तदॆ. परंतप! नम्म भागधेयवु शुभवॆंदु तोरुवुदिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि नः संशयस्यान्ते मनः संतुष्टिमावहेत्।  
@@ -136,6 +158,11 @@ O tell us truly, for we have great doubts! Shall we not be glad when our doubts 
 <details><summary>Ganguli</summary>
 
 O chastiser of enemies, have the fates been propitious unto us? Tell us the truth willingly! Truth becometh monarchs better than sacrifices and dedications of tanks. Therefore, tell us not what is untrue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु निन्न बयकॆयंतॆ सत्यवन्ने हेळु. राजरल्लि यज्ञ दानगळिगिंतलू सत्यवे शोभिसुत्तदॆ. आदुदरिंद अनृतवन्नु हेळबेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -170,6 +197,11 @@ O chastiser of enemies, have the fates been propitious unto us? Tell us the trut
 O thou of the beauty of a celestial, O chastiser of foes, hearing thy reply I shall make arrangements for my daughter's wedding according to the order to which ye belong.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमरसंकाश! अरिंदम! निन्न मातुगळन्नु केळिद नंतरवे विवाहकर्म विधानगळन्नु निश्चयिसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा ह्यमरसंकाश तव वाक्यमरिंदम।  
@@ -200,6 +232,11 @@ O thou of the beauty of a celestial, O chastiser of foes, hearing thy reply I sh
 "Hearing these words of Drupada, Yudhishthira answered, saying 'Be not cheerless, O king; let joy fill thy heart! The desire cherished by thee hath certainly been accomplished.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “राजन्! विमनस्कनागबेड. संतोषगॊळ्ळु पांचाल्य! निन्न आसॆयु निस्संशयवागियू निश्चितवागियू सिद्धियागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा राजन् विमना भूस्त्वं पाञ्चाल्य प्रीतिरस्तु ते।  
@@ -223,6 +260,11 @@ _युधिष्ठिर बोले—_ पांचालराज! आ�
 <details><summary>Ganguli</summary>
 
 We are Kshatriyas, O king, and sons of the illustrious Pandu. Know me to be the eldest of the sons of Kunti and these to be Bhima and Arjuna. By these, O king, was thy daughter won amid the concourse of monarchs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नावु क्षत्रियरे! महात्म पांडुविन पुत्ररु. नानु ज्येष्ठ कौंतेयनॆंदु तिळि. राजन्! इवरीर्वरु राजसन्निधियल्लि निन्न सुतॆयन्नु गॆद्द अर्जुन-भीमसेनरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -281,6 +323,11 @@ The twins (Nakula and Sahadeva) and Kunti wait where Krishna is.
 O bull amongst men, let grief be driven from thy heart, for we are Kshatriyas. Thy daughter, O monarch, hath like a lotus been transferred only from one lake into another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अवळिगळु कृष्णॆयु निंतिरुवल्लि इद्दारॆ. नरर्षभ! नावु क्षत्रियरु. आदुदरिंद निन्न मनस्सिन दुःखवन्नु दूरमाडु. निन्न ई सुतॆयु पद्मदंतॆ ऒंदु कॊळदिंद इन्नॊंदु कॊळक्कॆ होगिद्दाळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्येतु ते मानसं दुःखं क्षत्रियाः स्मो नरर्षभ।  
@@ -300,6 +347,11 @@ O bull amongst men, let grief be driven from thy heart, for we are Kshatriyas. T
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! नानु हेळिद इवॆल्लवू सत्य. नीने नम्म परम परायण गुरु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +383,11 @@ O bull amongst men, let grief be driven from thy heart, for we are Kshatriyas. T
 O king, thou art our revered superior and chief refuge.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग राज द्रुपदनु हर्षव्याकुललोचननागि मॊदलिगॆ युधिष्ठिरनिगॆ एनु हेळलू शक्यनागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स द्रुपदो राजा हर्षव्याकुललोचनः।  
@@ -358,6 +415,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राज परंतपनु तन्न आ संतसवन्नु निग्रहिसलु प्रयत्निसुत्ता युधिष्ठिरनिगॆ अनुरूप प्रत्युत्तरवन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्नेन तु स तं हर्षं संनिगृह्य परंतपः।  
@@ -381,6 +443,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 I have told thee the whole truth.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु हिंदिन घटनॆयिंद हेगॆ तप्पिसिकॊंडरॆंदु धर्मात्मनु केळलु, पांडवनु अवनिगॆ मॊदलिनिंद ऎल्लवन्नू हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -412,6 +479,13 @@ I have told thee the whole truth.'
 "Then Kunti and Krishna and Bhima and Arjuna and the twins, commanded by the king, to reside there, treated by Yajnasena with due respect. Then king Drupada with his sons, assured by all that had happened, approaching Yudhishthira, said, 'O thou of mighty arms, let the Kuru prince Arjuna take with due rites, the hand of my daughter on this auspicious day, and let him, therefore, perform the usual initiatory rites of marriage.'
 
 "Vaisampayana continued, 'Hearing these words of Drupada, the virtuous king Yudhishthira replied, saying, 'O great king, I also shall have to marry.' Hearing him, Drupada said, 'If it pleaseth thee, take thou the hand of my daughter thyself with due rites. Or, give Krishna in marriage unto whomsoever of thy brothers thou likest.' Yudhishthira said, 'Thy daughter, O king, shall be the common wife of us all!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुंतीपुत्रन मातुगळन्नु केळिद राज द्रुपदनु जनेश्वर धृतराष्ट्रनन्नु निंदिसिदनु.
+
+श्रेष्ठ मातुगार द्रुपदनु राज्यवन्नु दॊरकिसुत्तेनॆंदु प्रतिज्ञॆयन्नु माडि कुंतीपुत्र युधिष्ठिरनिगॆ आश्वासनॆयन्नित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -446,6 +520,11 @@ I have told thee the whole truth.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नंतर राजनु कुंति, कृष्णॆ, भीमसेन, अर्जुन मत्तु यमळरन्नु महा भुवनक्कॆ करॆसिकॊंडनु. यज्ञसेनन सत्कारदल्लि अवरु अल्लिये उळिदुकॊंडरु. विश्वासवन्नु पडॆदुकॊंड अवरल्लि राजनु तन्न पुत्रसमेतनागि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कुन्ती च कृष्णा च भीमसेनार्जुनावपि।  
@@ -471,6 +550,11 @@ I have told thee the whole truth.'
 <details><summary>Ganguli</summary>
 
 Even thus it hath been ordered, O monarch, by our mother. I am unmarried still, and Bhima also is so amongst the sons of Pandu. This thy jewel of a daughter hath been won by Arjuna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“इंदिन ई पुण्यदिनदल्लि कुरुनंदन महाबाहु अर्जुननु विधिवत्तागि पाणिग्रहणगॊंडु मुहूर्तवन्नु माडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -503,6 +587,11 @@ Even thus it hath been ordered, O monarch, by our mother. I am unmarried still, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदक्कॆ राज धर्मपुत्र युधिष्ठिरनु हेळिदनु: “विशांपते! हागिद्दरॆ नानू कूड दारसंबंधकार्यवन्नु नॆरवेरिसिकॊळ्ळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीत् ततो राजा धर्मात्मा च युधिष्ठिरः।  
@@ -533,6 +622,11 @@ _वैशम्पायनजी कहते हैं—_ तब धर्�
 This, O king, is the rule with us; to ever enjoy equally a jewel that we may obtain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रुपदनु हेळिदनु: “अथवा विधिवत्तागि नीनु नन्न मगळ पाणिग्रहण माडिको. अथवा वीर! निनगिष्टविद्दवनिगॆ कृष्णॆयन्नु नीडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवान् वा विधिवत् पाणिं गृह्णातु दुहितुर्मम।  
@@ -557,6 +651,11 @@ _द्रुपद बोले—_ वीर! तब आप ही विध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “राजन्! द्रौपदियु नम्मॆल्लर राणियागुत्ताळॆ. विशांपते! हिंदॆ नन्न तायियु हीगॆये अप्पणॆयित्तिद्दळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -583,6 +682,11 @@ _युधिष्ठिरने कहा—_ राजन्! द्रौ�
 O best of monarchs, that rule of conduct we cannot now abandon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानिन्नू मदुवॆयागिल्ल. हागॆये पांडव भीमसेननू विवाहवागिल्ल. पार्थनिंद जयिसल्पट्ट निन्न ई मगळु निधिसमानळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं चाप्यनिविष्टो वै भीमसेनश्च पाण्डवः।  
@@ -607,6 +711,11 @@ O best of monarchs, that rule of conduct we cannot now abandon.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! यावुदे निधियन्नु नावॆल्लरू जॊतॆयल्लिये अनुभविसुत्तेवॆ ऎंदु नम्म मध्यॆ ऒप्पंदवागिदॆ. राजसत्तम! नावु ई ऒप्पंदवन्नु मुरियलु बयसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -636,6 +745,11 @@ O best of monarchs, that rule of conduct we cannot now abandon.
 <details><summary>Ganguli</summary>
 
 Krishna, therefore, shall become the wedded wife of us all. Let her take our hands, one after another before the fire.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णॆयु धर्मवत्तागि नम्मॆल्लर राणियागुत्ताळॆ. अवळु अग्नि सम्मुखदल्लि ऒब्बॊब्बरागि नम्मॆल्लर कै हिडियुत्ताळॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -673,6 +787,11 @@ Krishna, therefore, shall become the wedded wife of us all. Let her take our han
 'Drupada answered, 'O scion of Kuru's race, it hath been directed that one man may have many wives. But it hath never been heard that one woman may have many husbands!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रुपदनु हेळिदनु: “कुरुनंदन! ऒब्बनिगॆ हलवारु राणियरिरबहुदु ऎंदु हेळिद्दारॆ. आदरॆ ऒब्बळिगॆ हलवारु पतियरिरुवरॆंदु ऎंदू ऎल्लियू हेळिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकस्य बह्व्यो विहिता महिष्यः कुरुनन्दन।  
@@ -705,6 +824,11 @@ _द्रुपद बोले—_ ‘कुरुनन्दन! एक र�
 O son of Kunti, as thou art pure and acquainted with the rules of morality, it behoveth thee not to commit an act that is sinful and opposed both to usage and the Vedas. Why, O prince, hath thy understanding become so?' Yudhishthira said in reply, 'O monarch, morality is subtle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! धार्मिकनू शुचियू आद नीनु लोकवेदविरुद्ध अधर्मवन्नु ऎसॆगबारदु. ई रीतिय योचनॆयादरू निनगॆ ऎल्लिंद बंदितु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकवेदविरुद्धं त्वं नाधर्मं धर्मविच्छुचिः।  
@@ -735,6 +859,11 @@ O son of Kunti, as thou art pure and acquainted with the rules of morality, it b
 We do not know its course. Let us follow the way trodden by the illustrious ones of former ages. My tongue never uttered an untruth. My heart also never turneth to what is sinful. My mother commandeth so; and my heart also approveth of it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “महाराज! धर्मवु सूक्ष्म मत्तु अदर गतियु नमगॆ तिळिदिद्दुदल्ल. हिंदिनवरु नडॆदुकॊंडु बंद दारियन्ने नावु हिंबालिसिकॊंडु होगुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूक्ष्मो धर्मो महाराज नास्य विद्मो वयं गतिम्।  
@@ -760,6 +889,11 @@ _युधिष्ठिरने कहा—_ महाराज! धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न नालिगॆयु सुळ्ळन्नाडुवुदिल्ल मत्तु नन्न बुद्धियु अधर्मवन्नु योचिसुवुदिल्ल. नन्न तायियु इदन्ने हेळिद्दळु मत्तु अदरंतॆ नडॆयुवुदे नन्न मनोगत.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे वागनृतं प्राह नाधर्मे धीयते मतिः।  
@@ -783,6 +917,11 @@ _युधिष्ठिरने कहा—_ महाराज! धर्�
 <details><summary>Ganguli</summary>
 
 Therefore, O king, that is quite conformable to virtue. Act according to it, without any scruples. Entertain no fear, O king, about this matter.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! निश्चयवागियू इदु धर्म. एनन्नू योचिसिदे परिपालिसु. पार्थिव! इदरल्लि यावुदे रीतिय शंकॆयु इल्लदिरलि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -813,6 +952,11 @@ Therefore, O king, that is quite conformable to virtue. Act according to it, wit
 <details><summary>Ganguli</summary>
 
 "Drupada said, 'O son of Kunti thy mother, and my son Dhrishtadyumna and thyself, settle amongst yourselves as to what should be done. Tell me the result of your deliberations and tomorrow I will do what is proper.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रुपदनु हेळिदनु: “कौंतेय! नीनु, कुंति मत्तु नन्न सुत धृष्टद्युम्न ऎल्लरू एनु माडबेकॆंदु समालोचनॆ माडि. नाळॆ नावु अदन्ने कार्यगतगॊळिसोण.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -852,6 +996,11 @@ _द्रुपद बोले—_ कुन्तीनन्दन! तु�
 "Vaisampayana continued, 'After this, O Bharata, Yudhishthira, Kunti and Dhrishtadyumna discoursed upon this matter. Just at that time, however, the island-born (Vyasa), O monarch, came there in course of his wanderings.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! भारत!  ई रीति अवरॆल्लरू अल्लि सेरि चर्चॆमाडुत्तिरलु अदे समयदल्लि अल्लिगॆ द्वैपायननु बंदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते समेत्य ततः सर्वे कथयन्ति स्म भारत।  
@@ -861,6 +1010,11 @@ _द्रुपद बोले—_ कुन्तीनन्दन! तु�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ भारत! तदनन्तर वे सब लोग मिलकर इस विषयमें सलाह करने लगे। राजन्! इसी समय भगवान् वेदव्यास वहाँ अकस्मात् आ पहुँचे॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि वैवाहिकपर्वदल्लि द्वैपायनागमनदल्लि नूराऎंभत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

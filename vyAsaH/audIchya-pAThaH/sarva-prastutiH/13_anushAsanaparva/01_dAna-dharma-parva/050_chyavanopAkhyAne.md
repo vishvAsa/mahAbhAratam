@@ -14,6 +14,11 @@ title_full = "050 गौओंकी महिमाके प्रसंगम
 
 गौओंकी महिमाके प्रसंगमें च्यवन मुनिके उपाख्यानका आरम्भ, मुनिका मत्स्योंके साथ जालमें फँसकर जलसे बाहर आना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नोडुवुदरिंद मत्तु सहवासदिंद स्नेहवु हेगॆ उंटागुत्तदॆ? मत्तु गोवुगळ महाभाग्यवु एनु? ऎंब युधिष्ठिरन प्रश्नॆगॆ भीष्मनु नहुष मत्तु च्यवनर संवादवन्नु उदाहरिसलु प्रारंभिसिदुदु; च्यवननु नीरिनल्लि तपस्सन्नाचरिसिदुदु (1-11). मीनन्नु हिडियलु बॆस्तरु बलॆगळन्नु बीसलु, मीनिनॊंदिगॆ च्यवननन्नू हिडिदु नीरिनिंद मेलक्कॆत्तिदुदु (12-22). मुनियन्नु नोडि बॆदरिद बॆस्तरु नहुषनिगॆ विषयवन्नु तिळिसिदुदु (23-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "050 गौओंकी महिमाके प्रसंगम
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'What is the nature of the compassion or pity that is felt at the sight of another's woe? What is the nature of that compassion or sympathy that one feels for another in consequence of one's living in the companionship of that other? What is the nature (and degree) of the high blessedness that attaches to kine? It behoveth thee, O grandsire, to expound all this to me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! नोडुवुदरिंद मत्तु सहवासदिंद स्नेहवु हेगॆ उंटागुत्तदॆ? हागॆये गोवुगळ महाभाग्यवु एनु? पितामह! अदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _युधिष्ठिरने पूछा—_ पितामह! कि�
 "Bhishma said, 'I shall, in this connection, O thou of great effulgence, recite to thee an ancient narrative of a conversation between Nahusha and the Rishi Chyavana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “महाद्युते! निल्लु! हिंदॆ नडॆद नहुष मत्तु महर्षि च्यवनर संवादवन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्त ते कथयिष्यामि पुरावृत्तं महाद्युते।  
@@ -99,6 +114,11 @@ _भीष्मजीने कहा—_ महातेजस्वी नर
 In days of yore O Chief of Bharata's race, the great Rishi Chyavana of Bhrigu's race, always observant of high vows, became desirous of leading for some time the mode of life called Udavasa and set himself to commence it. Casting off pride and wrath and joy and grief, the ascetic, pledging himself to observe that vow, set himself to live for twelve years according to the rules of Udavasa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! हिंदॆ सुमहाव्रत महर्षि भार्गव च्यवननु नीरिनल्लि वासिसलु प्रारंभिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा महर्षिश्च्यवनो भार्गवो भरतर्षभ।  
@@ -124,6 +144,11 @@ In days of yore O Chief of Bharata's race, the great Rishi Chyavana of Bhrigu's 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ धृतव्रत मुनियु हन्नॆरडु वर्षगळु मान, क्रोध, हर्ष मत्तु शोकगळन्नु परित्यजिसि नीरिनल्लि वासिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -156,6 +181,11 @@ In days of yore O Chief of Bharata's race, the great Rishi Chyavana of Bhrigu's 
 The Rishi inspired all creatures with a happy trust.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शीतरश्मि चंद्रनंतॆ आ प्रभुवु जलदल्लि संचरिसुत्तिद्द सर्वभूतगळॊडनॆ मत्तु सत्त्वगळॊडनॆ तन्न परम शुभ संपूर्ण विश्वासवन्नु पडॆदुकॊंडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदधत् सर्वभूतेषु विश्रम्भं परमं शुभम्।  
@@ -181,6 +211,11 @@ The Rishi inspired all creatures with a happy trust.
 And he inspired similar confidence in all creatures living in water. The puissant ascetic resembled the Moon himself in his behaviour to all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुचिर्भूतनागि देवतॆगळिगॆ वंदिसि अवनु गंगा-यमुनॆयर मध्यद नीरन्नु प्रवेशिसि स्थाणुविनंतॆ निश्चलनागि निंतुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थाणुभूतः शुचिर्भूत्वा दैवतेभ्यः प्रणम्य च।  
@@ -204,6 +239,11 @@ And he inspired similar confidence in all creatures living in water. The puissan
 <details><summary>Ganguli</summary>
 
 Bowing unto all the deities and having cleansed himself of all sins, he entered the water at the confluence of the Ganga and the Yamuna, and stood there like an inanimate post of wood. Placing his head against it, he bore the fierce and roaring current of the two streams united together,--the current whose speed resembled that of the wind itself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भयंकरवागि भोर्गरॆयुत्तिद्द अत्यंत भयंकरवाद मत्तु वेगदल्लि वायुविन वेगक्कॆ समनागिद्द गंगा-यमुनॆयर वेगवन्नु अवनु तन्न शिरस्सिनिंद तडॆदुकॊंडिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -237,6 +277,11 @@ Bowing unto all the deities and having cleansed himself of all sins, he entered 
 The Ganga and the Yamuna, however, and the other streams and lakes, whose waters unite together at the confluence at Prayaga, instead of afflicting the Rishi, went past him (to show him respect). Assuming the attitude of a wooden post, the great Muni sometimes laid himself down in the water and slept at ease.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ गंगॆ, यमुनॆ मत्तु अवरन्नु सेरिद इतर नदिगळु आ ऋषियन्नु प्रदक्षिणॆ माडि होगुत्तिद्दवे हॊरतु अवनन्नु पीडिसुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गंगा च यमुना चैव सरितश्च सरांसि च।  
@@ -260,6 +305,11 @@ The Ganga and the Yamuna, however, and the other streams and lakes, whose waters
 <details><summary>Ganguli</summary>
 
 And sometimes, O chief of Bharata's race, the intelligent sage stood in an erect posture. He became quite agreeable unto all creatures living in water. Without the least fear, all these used to smell the Rishi's lips.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आ धीमंत महामुनियु ऒम्मॆ काष्ठदंतॆ नीरिन ऒळगॆ मलगुत्तिद्दनु मत्तु इन्नॊम्मॆ नीरिन मेलॆ निल्लुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -298,6 +348,11 @@ And sometimes, O chief of Bharata's race, the intelligent sage stood in an erect
 In this way, the Rishi passed a long time at that grand confluence of waters.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु जलवासी सत्त्वगळ प्रियदर्शननादनु. मीनुगळु हृष्टमानसरागि अवन तुटिगळन्नु आघ्राणिसुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जलौकसां स सत्त्वानां बभूव प्रियदर्शनः।  
@@ -323,6 +378,11 @@ In this way, the Rishi passed a long time at that grand confluence of waters.
 <details><summary>Ganguli</summary>
 
 One day some fishermen came there. With nets in their hands, O thou of great effulgence, those men came to that spot where the Rishi was. They were many in number and all of them were bent upon catching fish.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अवनु इरुत्ता बहळ समयवु कळॆयितु. महाद्युते! अनंतर ऒम्मॆ मत्स्यगळन्नु हिडिदु जीवनमाडुव कॆलवु बॆस्तरु बलॆगळन्नु हिडिदुकॊंडु आ प्रदेशक्कॆ बंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -352,6 +412,11 @@ One day some fishermen came there. With nets in their hands, O thou of great eff
 Well-formed and broad-chested, endued with great strength and courage and never returning in fear from water, those men who lived upon the earnings by their nets, came to that spot, resolved to catch fish.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मीनुगळन्नु हिडियलु निश्चयिसि अल्लिगॆ अनेक बॆस्तरु आगमिसिदरु. अवरु बलिष्ठरू, शूररू आगिद्दरु मत्तु मीनुगळन्नु हिडियदे नदियिंद हिंदिरुगदवरागिद्दरु. बलॆगळन्नु बीसलु आ प्रदेशक्कॆ आगमिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यायता बलिनः शूराः सलिलेष्वनिवर्तिनः।  
@@ -375,6 +440,11 @@ Well-formed and broad-chested, endued with great strength and courage and never 
 <details><summary>Ganguli</summary>
 
 Arrived at the water which contained many fish, those fishermen, O chief of the Bharatas, tied all their nets together.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! भरतसत्तम! मीनुगळिद्द आ नदियन्नु समीपिसि अवरु विशेषवाद बलॆयन्नु बीसतॊडगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -408,6 +478,11 @@ Arrived at the water which contained many fish, those fishermen, O chief of the 
 Desirous of fish, those Kaivartas, many in number united together and surrounded a portion of the waters of the Ganga and the Yamuna with their nets. Indeed, they then cast into water their net which was made of new strings, capable of covering a large space, and endued with sufficient length and breadth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मीनन्नु हिडियलु बयसिद्द अवरु अनेक रीतिय उपायगळिंद गंगा-यमुनॆयर आ नीरिनल्लि बलॆयन्नु बीसि हरडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते बहुभिर्योगैः कैवर्ता मत्स्यकाङ्क्षिणः।  
@@ -435,6 +510,15 @@ Desirous of fish, those Kaivartas, many in number united together and surrounded
 <details><summary>Ganguli</summary>
 
 All of them, getting into the water, then began to drag with great force that net of theirs which was very large and had been well-spread over a large space. All of them were free from fear, cheerful, and fully resolved to do one another's bidding. They had succeeded in enmeshing a large number of fish and other aquatic animals.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु बीसिद बलॆगळु हॊस दारगळिंद माडल्पट्टिद्दु, विस्तारवागियू, अगलवागियू, नीरन्नु हिडियलु गट्टियागियू इद्दवु.
+
+अनंतर ऎल्लरू सेरि उत्तमवागि नेयल्पट्टिद्द गट्टियाद मत्तु विस्तारवागिद्द आ बलॆयन्नु ऎल्लकडॆगळिंद हिडिदु ऎळॆदु मेलक्कॆत्तिदरु.
+
+हागॆ संहृष्टरागिद्द अन्योन्य वशवर्तिगळु निर्भीतरागि अदरॊळगॆ मीनुगळु मत्तु अन्य जलचारिणिगळन्नु बंधिसिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -466,6 +550,11 @@ All of them, getting into the water, then began to drag with great force that ne
 And as they dragged their net, O king, they easily dragged up Chyavana the son of Bhrigu along with a large number of fish.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! हागॆये मीनुगळिंद परिवृतनागिद्द भृगुनंदन च्यवननन्नू नीरिनिंद मेलक्कॆत्तिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा मत्स्यैः परिवृतं च्यवनं भृगुनन्दनम्।  
@@ -494,6 +583,11 @@ And as they dragged their net, O king, they easily dragged up Chyavana the son o
 <details><summary>Ganguli</summary>
 
 His body was overgrown with the river moss. His beard and matted locks had become green. And all over his person could be seen conchs and other molluscs attached with their heads.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नदिय पाचिगळिंद अंगांगळु लेपितवागिद्द, गड्ड-जटॆगळू हसिरु बण्णक्कॆ तिरुगिद्द, शंखगळु शरीरद तुंबा चुच्चिकॊंडु मुळ्ळुहंदियंतॆ विचित्रनागि काणुत्तिद्द आ वेदपारंगतनु नीरिनिंद हॊरबंदुदन्नु नोडि बॆस्तरॆल्लरू कैगळन्नु मुगिदु तलॆबागि भुविय मेलॆ बिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -552,6 +646,13 @@ Beholding that Rishi who was well-conversant with the Vedas dragged up by them f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीरिनिंद सॆळॆयल्पट्टु परिखेद परित्रासगॊंड मीनुगळु भूमियमेलॆ बीळुत्तले विलविलनॆ ऒद्दाडिदवु.
+
+मीनुगळु आ रीति ऒद्दाडुवुदन्नु नोडिद मुनियु कृपयाविष्टनागि पुनः पुनः निट्टुसिरु बिडतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिखेदपरित्रासाज्जालस्याकर्षणेन च ।  
@@ -587,6 +688,11 @@ Beholding that Rishi who was well-conversant with the Vedas dragged up by them f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निषादरु हेळिदरु: “महामुने! अज्ञानदल्लि ई पापकार्यवन्नु माडिबिट्टॆवु. नम्ममेलॆ प्रसन्ननागु. निनगॆ प्रियवादुदन्नु एनु माडबेकु हेळु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अज्ञानाद् यत् कृतं पापं प्रसादं तत्र नः कुरु।  
@@ -612,6 +718,11 @@ _यह देख निषाद बोले—_ महामुने! हम
 I do not wish to abandon them at such a time.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “इदन्नु केळि मीनुगळ मध्यॆ इद्द च्यवननु हेळिदनु: “इंदु नन्न परम अपेक्षॆ एनु ऎन्नुवुदन्नु एकाग्रचित्तरागि केळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तो मत्स्यमध्यस्थश्च्यवनोवाक्यमब्रवीत् ।  
@@ -631,6 +742,11 @@ I do not wish to abandon them at such a time.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मीनुगळ जॊतॆयल्लिये बदुकुत्तेनॆ अथवा सायुत्तेनॆ. बहळ कालदिंद नीरिनल्लि इवुगळ जॊतॆये वासिसुत्तिद्दॆनादुदरिंद इवुगळन्नु त्यजिसलु बयसुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -657,6 +773,11 @@ I do not wish to abandon them at such a time.'
 When he said these words unto them, the fishermen became exceedingly terrified. With pale faces they repaired to king Nahusha and informed him of all that had taken place.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद बॆस्तरु अत्यंत भयकंपितरादरु. ऎल्लर मुखगळू कुंदिदवु. अवरु नहुषनिगॆ ऎल्लवन्नू निवेदिसिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तास्ते निषादास्तु सुभृशं भयकम्पिताः।  
@@ -666,6 +787,11 @@ When he said these words unto them, the fishermen became exceedingly terrified. 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मुनिकी यह बात सुनकर निषादोंको बड़ा भय हुआ। वे थर-थर काँपने लगे। उन सबके मुखका रंग फीका पड़ गया और उसी अवस्थामें राजा नहुषके पास जाकर उन्होंने यह सारा समाचार निवेदन किया॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि च्यवनोपाख्यान ऎन्नुव ऐवत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "044 कुमार कार्तिकेयका प्रा
 
 कुमार कार्तिकेयका प्राकट्‌य और उनके अभिषेककी तैयारी
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुमार संभव (1-52).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "044 कुमार कार्तिकेयका प्रा
 <details><summary>Ganguli</summary>
 
 Janamejaya said, "Thou hast described the merits of the Sarasvati, O best of Brahmanas! It behoveth thee, O regenerate one, to describe to me the investiture of Kumara (by the gods).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “द्विजसत्तम! सरस्वतिय प्रभावद कुरितु हेळिद्दायितु. ब्रह्मन्! इन्नु कुमारन अभिषेकद कुरितु हेळबेकु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _जनमेजयने कहा—_ द्विजश्रेष्ठ! �
 Great is the curiosity I feel.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वाग्मिगळल्लि श्रेष्ठने! याव काल-देशगळल्लि हेगॆ यारु भगवंत प्रभुवन्नु अभिषेकिसिदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मिन् देशे च काले च यथा च वदतां वर।  
@@ -87,6 +102,11 @@ Great is the curiosity I feel.
 <details><summary>Ganguli</summary>
 
 Tell me everything, therefore, about the time when and the place where and the manner in which the adorable and puissant lord Skanda was invested (with the command of the celestial forces). Tell me also, O foremost of speakers, who they were that invested him and who performed the actual rites, and how the celestial generalissimo made a great carnage of the Daityas!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्कंदनु हेगॆ दैत्यरॊडनॆ महा कदनवन्नु नडॆसिदनु? अवॆल्लवन्नू ननगॆ हेळु. ननगॆ कुतूहलवागुत्तिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -125,6 +145,11 @@ Tell me everything, therefore, about the time when and the place where and the m
 Vaishampayana said, "This curiosity that thou feelest is worthy of thy birth in Kuru's race. The words that I shall speak, will, O Janamejaya, be conducive to thy pleasure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “जनमेजय! निन्न कुतूहलवु कुरुवंशक्कॆ तक्कुदागिये आगिदॆ. निन्न ई मातु नन्नल्लियू हर्षवन्नुंटुमाडुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरुवंशस्य सदृशं कौतूहलमिदं तव।  
@@ -150,6 +175,11 @@ _वैशम्पायनजी बोले—_ जनमेजय! तु�
 I shall narrate to thee the story of the investiture of Kumara and the prowess of that high-souled one, since, O ruler of men thou wishest to hear it!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! महात्म कुमारन प्रभाववन्नू अभिषेकवन्नू निनगॆ हेळुत्तेनॆ. अदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्त ते कथयिष्यामि शृण्वानस्य नराधिप।  
@@ -173,6 +203,11 @@ I shall narrate to thee the story of the investiture of Kumara and the prowess o
 <details><summary>Ganguli</summary>
 
 In days of yore the vital seed of Maheshvara coming out, fell into a blazing fire. The consumer of everything, the adorable Agni, could not burn that indestructible seed. On the other hand, the bearer of sacrificial libations, in consequence of that seed, became possessed of great energy and splendour. He could not bear within himself that, seed of mighty energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ महेश्वरन वीर्यवु स्खलनवागि अग्नियल्लि बिद्दितु. सर्वभक्षकनागिद्दरू भगवान् अग्नियु आ अक्षय तेजस्सन्नु दहिसलु समर्थनागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -202,6 +237,13 @@ In days of yore the vital seed of Maheshvara coming out, fell into a blazing fir
 At the command of Brahman, the lord Agni, approaching (the river) Ganga, threw into her that divine seed possessed of the effulgence of the Sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदरिंदागि हव्यवाहननु तेजस्वियू दीप्तमाननू आदनु. आदरॆ अवनिगॆ आ तेजोमय गर्भवन्नु धरिसलागलिल्ल.
+
+प्रभु ब्रह्मन नियोगदंतॆ आ दिव्य भास्करतेजस्सुळ्ळ गर्भवन्नु गंगानदिगॆ होगि अल्लि हाकिबिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनासीदतितेजस्वी दीप्तिमान् हव्यवाहनः ।  
@@ -227,6 +269,11 @@ At the command of Brahman, the lord Agni, approaching (the river) Ganga, threw i
 <details><summary>Ganguli</summary>
 
 Ganga also, unable to hold it, cast it on the beautiful breast of Himavat that is worshipped by the celestials. Thereupon Agni's son began to grow there, overwhelming all the worlds by his energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंगॆयू कूड आ गर्भवन्नु धरिसिकॊंडिरलु साध्यवागलिल्ल. अवळु अदन्नु अमररु पूजिसुव रम्य हिमवत् गिरिगळल्लि विसर्जिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -262,6 +309,13 @@ Ganga also, unable to hold it, cast it on the beautiful breast of Himavat that i
 Meanwhile (the six) Krittikas beheld that child of fiery splendour. Seeing that puissant lord, that high-souled son of Agni, lying on a clump of heath, all the six Krittikas, who were desirous of a son, cried aloud, saying, "This child is mine, this child is mine!" Understanding the state of mind of those six mothers, the adorable lord Skanda sucked the breasts of all having assumed six mouths.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अग्निपुत्रनु लोकगळन्नॆल्ला आवरिसि बॆळॆयतॊडगिदनु. ज्वलनाकारद आ गर्भवन्नु कृत्तिकॆयरु नोडिदरु.
+
+आ पुत्रार्थिगळॆल्लरू जॊंडुहुल्लिन मध्यदल्लिद्द अनलात्मज ईश्वर महात्मनन्नु नन्नवनु नन्नवनु ऎंदु कूगिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तत्र ववृधे लोकानावृत्य ज्वलनात्मजः।  
@@ -283,6 +337,11 @@ Meanwhile (the six) Krittikas beheld that child of fiery splendour. Seeing that 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवर मातृभाववन्नु अरितुकॊंड प्रभु भगवाननु अवर स्तनगळिंद स्रविसुत्तिद्द हालन्नु तन्न आरु मुखगळिंदलू कुडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +368,11 @@ Meanwhile (the six) Krittikas beheld that child of fiery splendour. Seeing that 
 Beholding that puissance of the child, the Krittikas, those goddesses of beautiful forms, became filled with wonder.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिव्यरूपवन्नु धरिसिद्द कृत्तिका देवियरु आ बालकन प्रभाववन्नु नोडि परम विस्मितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रभावं समालक्ष्य तस्य बालस्य कृत्तिकाः।  
@@ -332,6 +396,11 @@ Beholding that puissance of the child, the Krittikas, those goddesses of beautif
 <details><summary>Ganguli</summary>
 
 And since the adorable child had been cast by the river Ganga upon the summit of Himavat, that mountain looked beautiful, having, O delighter of the Kurus, been transformed into gold!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुसत्तम! गंगॆयु याव गिरिशिखरद मेलॆ आ भगवाननन्नु बिट्टिद्दळो आ शैलवॆल्लवू कांचनमयवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -365,6 +434,11 @@ And since the adorable child had been cast by the river Ganga upon the summit of
 With that growing child the whole Earth became beautiful, and it was for this reason that mountains (from that time) came to be producers of gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वर्धिसुत्तिरुव आ गर्भदिंद पृथ्वियू रंजितळादळु. सुत्तलिन ऎल्ल गिरिगळू कांचनमयवादवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्धता चैव गर्भेण पृथिवी तेन रञ्जिता।  
@@ -388,6 +462,11 @@ With that growing child the whole Earth became beautiful, and it was for this re
 <details><summary>Ganguli</summary>
 
 Possessed of great energy, the child came to be called by the name of Kartikeya. At first he had been called by the name of Gangeya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महावीर्य कुमारनु कार्तिकेयनॆंदु विशृतनादनु. महायोगबलान्वितनु मॊदलु गांगेयनॆनिसिकॊंडिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -415,6 +494,11 @@ Possessed of great energy, the child came to be called by the name of Kartikeya.
 He became possessed of high ascetic powers. Endued with self-restraint and asceticism and great energy, the child grew up, O monarch, into a person of highly agreeable features like Soma himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अतीव तपस्सु-वीर्यगळिंद समन्वितनागिद्द आ देवनु प्रियदर्शन चंद्रनंतॆ बॆळॆयतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शमेन तपसा चैव वीर्येण च समन्वितः।  
@@ -438,6 +522,11 @@ He became possessed of high ascetic powers. Endued with self-restraint and ascet
 <details><summary>Ganguli</summary>
 
 Possessed of great beauty, the child lay on that excellent and golden clump of heath, adored and praised by Gandharvas and ascetics.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु आ दिव्य कांचन जॊंडुहुल्लिन मध्यॆ श्रीयिंद समावृतनागि गंधर्व-मुनिगळिंद स्तुतिसल्पडुत्ता मलगिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -471,6 +560,11 @@ Possessed of great beauty, the child lay on that excellent and golden clump of h
 Celestial girls, by thousands, conversant with celestial music and dance, and of very beautiful features, praised him and danced before him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिव्य वाद्य-नृत्यगळल्लि परिणित साविरारु सुंदर देवकन्यॆयरु अवनन्नु स्तुतिसि समीपदल्लि नर्तिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैतमन्वनृत्यन्त देवकन्याः सहस्रशः ।  
@@ -502,6 +596,11 @@ Celestial girls, by thousands, conversant with celestial music and dance, and of
 The foremost of all rivers, Ganga, waited upon that god. The Earth also, assuming great beauty, held the child (on her lap).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सरितॆयरल्लि श्रेष्ठॆ नदी गंगॆयु अवन हत्तिर कुळितुकॊंडिद्दळु. पृथ्वियु उत्तम रूपवन्नु ताळि बॆळगुत्ता अवनन्नु ऎत्तिकॊंडिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्वास्ते च नदी देवं गङ्गा वै सरितां वरा।  
@@ -529,6 +628,11 @@ The celestial priest Brihaspati performed the usual rites after birth, in respec
 One day, the child, of great energy, saw that god of gods, the lord of Uma, seated with the daughter of Himavat, amid a swarm of ghostly creatures. Those ghostly creatures, of emaciated bodies, were of wonderful features. They were ugly and of ugly features, and wore awkward ornaments and marks.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बृहस्पतियु अवन जातकर्मादि क्रियॆगळन्नु नडॆसिदनु. चतुर्मूर्ति वेदवू कूड कैमुगिदु अवन बळि कुळितु पूजिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातकर्मादिकास्तत्र क्रियाश्चक्रे बृहस्पतिः ।  
@@ -549,6 +653,11 @@ One day, the child, of great energy, saw that god of gods, the lord of Uma, seat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नाल्कु पादगळ धनुर्वेद, शस्त्रग्राम संग्रहवू, साक्षाद् वाणियू अल्लि सेरि अवनन्नु उपासिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनुर्वेदश्चतुष्पादः शस्त्रग्रामः ससंग्रहः ।  
@@ -568,6 +677,11 @@ One day, the child, of great energy, saw that god of gods, the lord of Uma, seat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु भूत समूहगळिंद समावृतनागि शैलपुत्रिय सहित कुळितिद्द महावीर्य देवदेव उमापतियन्नु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -592,6 +706,11 @@ One day, the child, of great energy, saw that god of gods, the lord of Uma, seat
 <details><summary>Ganguli</summary>
 
 Their faces were like those of tigers and lions and bears and cats and makaras. Others were of faces like those of scorpions; others of faces like those of elephants and camels and owls. And some had faces like those of vultures and jackals. And some there were that had faces like those of cranes and pigeons and Kurus.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ भूतसंघगळ शरीरगळु परमाद्भुतवागि तोरुत्तिद्दवु. विकृतरु मत्तु विकृताकारदवरु विकृत आभरण-ध्वजगळन्नु धरिसिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -619,6 +738,13 @@ Their faces were like those of tigers and lions and bears and cats and makaras. 
 <details><summary>Ganguli</summary>
 
 And many amongst them had bodies like those of dogs and porcupines and iguanas and goats and sheep and cows. And some resembled mountains and some oceans, and some stood with uplifted discs and maces for their weapons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हुलि-सिंह-करडिय मुखगळिद्दवु. बॆक्कु-मॊसळॆगळ मुखवन्नु हॊंदिद्दरु. अन्यरिगॆ चेळिन मुखविद्दरॆ अन्यरिगॆ आनॆ-ऒंटॆगळ मुखगळिद्दवु.
+
+कॆलवर मुखगळु गूबॆगळंतिद्दरॆ इन्नु इतरर मुखगळु रणहद्दु-गुळ्ळेनरिगळंतॆ तोरुत्तिद्दवु. क्रौंच-पारिवाळ-जिंकॆ इवे मॊदलादवुगळ मुखगळन्नू हॊंदिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -656,6 +782,11 @@ And many amongst them had bodies like those of dogs and porcupines and iguanas a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नायि-मुळ्ळुहंदि-नीरुड-आडु-कुरि-हसु मॊदलाद प्राणिगळ मुखगळन्नू अल्लिद्द भूतगणगळु धरिसिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वाविच्छल्यकगोधानामजैडकगवां तथा ।  
@@ -687,6 +818,11 @@ And many amongst them had bodies like those of dogs and porcupines and iguanas a
 And some looked like masses of antimony and some like white mountains.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु मेघ-पर्वतगळंतॆ काणुत्तिद्दरु. कॆलवरु चक्र-गदॆ मॊदलाद आयुधगळन्नु हिडिदिद्दरु. कॆलवरु अंजनद राशियंतॆ कप्पागिद्दरु. कॆलवरु श्वेतपर्वत प्रभॆयिंद कूडिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केचिच्छैलाम्बुदप्रख्याश्चक्रोद्यतगदायुधाः ।  
@@ -713,6 +849,11 @@ And some looked like masses of antimony and some like white mountains.
 <details><summary>Ganguli</summary>
 
 The seven Matris also were present there, O monarch, and the Sadhyas, the Viswedevas, the Maruts, the Vasus, the Rudras, the Adityas, the Siddhas, the Danavas, the birds, the self-born and adorable Brahman with his sons, and Vishnu, and Shakra, all went thither for beholding that child of unfading glory.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! सप्तमातृगणगळु, साध्यरु, मरुतरु, वसवरु मत्तु पितृगळु अल्लिगॆ बंदु सेरिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -755,6 +896,11 @@ The seven Matris also were present there, O monarch, and the Sadhyas, the Viswed
 And many of the foremost of celestials and Gandharvas, headed by Narada and many celestial Rishis and Siddhas headed by Brihaspati, and the fathers of the universe, those foremost ones, they that are regarded as gods of the gods, and the Yamas and the Dharmas, all went there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुमारवर, अच्युतनन्नु नोडलु रुद्ररु, आदित्यरु, सिद्ध-नाग-दानव-पक्षिगळु, विष्णु मत्तु मक्कळॊंदिगॆ भगवान् स्वयंभू ब्रह्म, शक्र, नारद प्रमुखरु, देव-गंधर्वसत्तमरु, देवर्षिगळु, बृहस्पतिप्रमुख सिद्धरु, यामरु, धामरु मत्तु ऎल्लरू अल्लिगॆ बंदु सेरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदप्रमुखाश्चापि देवगन्धर्वसत्तमाः ॥ ३१ ॥  
@@ -790,6 +936,11 @@ And many of the foremost of celestials and Gandharvas, headed by Narada and many
 Endued with great strength, the child possessed of great ascetic power, proceeded to the presence of that Lord of the gods, (Mahadeva), armed with trident and Pinaka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महायोगबलान्वित भगवान् बालकनादरो देवेश शूलहस्त पिनाकिनिय कडॆ हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु बालोऽपि बलवान् महायोगबलान्वितः ॥ ३३ ॥  
@@ -821,6 +972,11 @@ Endued with great strength, the child possessed of great ascetic power, proceede
 <details><summary>Ganguli</summary>
 
 Seeing the child coming, the thought entered the mind of Siva, as it did that of Himavat's daughter and that of Ganga and of Agni, as to whom amongst the four the child would first approach for honouring him or her. Each of them thought, 'He will come to me!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु बरुवुदन्नु नोडि शिव, शैलपुत्रि, गंगॆ मत्तु पावकरु एककालदल्लि “ई बालकनु जन्मकॊट्टिदुदक्कागि गौरविसलु यारबळिगॆ मॊदलु बरुत्तानॆ?” ऎंदु अलोचिसिदरु. “मॊदलु नन्न बळिगॆ बरुत्तानॆ!” ऎंबुदु अवरॆल्लर मनोगतवागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -858,6 +1014,11 @@ Seeing the child coming, the thought entered the mind of Siva, as it did that of
 Understanding that this was the expectation cherished by each of those four, he had recourse to his Yoga powers and assumed at the same time four different forms. Indeed the adorable and puissant lord assumed those four forms in an instant.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ नाल्वर अभिप्रायगळन्नु तिळिद कुमारनु योगबलदिंद ऒंदे बारिगॆ विविध शरीरगळन्नु सृष्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामेतमभिप्रायं चतुर्णामुपलक्ष्य सः ॥ ३६ ॥  
@@ -887,6 +1048,11 @@ Understanding that this was the expectation cherished by each of those four, he 
 <details><summary>Ganguli</summary>
 
 The three forms that stood behind were Sakha and Visakha and Naigameya. The adorable and puissant one, having divided his self into four forms, (proceeded towards the four that sat expecting him).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षणदल्लिये आ प्रभु भगवाननु चतुर्मूर्तियादनु – शाख, विशाख, नैगमेष, स्कंदरु ऎदिरु काणिसिकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -919,6 +1085,11 @@ The three forms that stood behind were Sakha and Visakha and Naigameya. The ador
 <details><summary>Ganguli</summary>
 
 The form called Skanda of wonderful appearance proceeded to the spot where Rudra was sitting. Visakha went to the spot where the divine daughter of Himavat was.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ प्रभु भगवाननु तन्नन्नु ताने नाल्कु मूर्तिगळन्नागि विभागिसिकॊंडनु. अदॊंदु अद्भुतवागित्तु. स्कंदनु रुद्रनिरुवल्लिगॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -960,6 +1131,11 @@ The form called Skanda of wonderful appearance proceeded to the spot where Rudra
 The adorable Sakha, which is Kartikeya's Vayu form proceeded towards Agni. Naigameya, that child of fiery splendour, proceeded to the presence of Ganga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशाखनु देवी गिरिवरात्मजॆयिरुवल्लिगॆ होदनु. भगवान् शाखनु वायुमूर्ति विभावसुविरुवल्लिगॆ होदनु. पावकप्रभ कुमार नैगमेषनु गंगॆय बळि होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शाखो ययौ स भगवान् वायुमूर्तिर्विभावसुम्।  
@@ -979,6 +1155,11 @@ The adorable Sakha, which is Kartikeya's Vayu form proceeded towards Agni. Naiga
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ ऎल्ल नाल्कु देहगळू समरूपियागि हॊळॆयुत्तिद्दवु मत्तु एककालदल्लि आ नाल्वर बळि होदवु. अदॊंदु अद्भुतवागित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1005,6 +1186,11 @@ The adorable Sakha, which is Kartikeya's Vayu form proceeded towards Agni. Naiga
 All those forms, of similar appearance, were endued with great effulgence. The four forms proceeded calmly to the four gods and goddesses (already mentioned). All this seemed exceedingly wonderful.
 
 The gods, the Danavas, and the Rakshasas, made a loud noise at sight of that exceedingly wonderful incident making the very hair to stand on end.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महदाश्चर्यवू रोमहर्षणवू आद आ अद्भुतवन्नु नोडि देव-दानव-राक्षसरल्लि महा हाहाकारवुंटायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1043,6 +1229,11 @@ The gods, the Danavas, and the Rakshasas, made a loud noise at sight of that exc
 Then Rudra and the goddess Uma and Agni, and Ganga, all bowed unto the Grandsire, that Lord of the Universe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग गंगॆय सहित रुद्र, देवी मत्तु पावकरु ऎल्लरू जगत्पति पितामहनिगॆ नमस्करिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रुद्रश्च देवी च पावकश्च पितामहम्।  
@@ -1074,6 +1265,11 @@ Then Rudra and the goddess Uma and Agni, and Ganga, all bowed unto the Grandsire
 Having duly bowed unto him, O bull among kings, they said these words, O monarch, from desire of doing good unto Kartikeya. 'It behoveth thee, O Lord of the gods, to grant to this youth, for the sake of our happiness, some kind of sovereignty that may be suitable to him and that he may desire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजपुंगव! राजन्! विधिवत्तागि अवनिगॆ नमस्करिसि अवरु कार्तिकेयनिगॆ प्रीतियन्नुंटुमाडलु बयसि हेळिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रणिपत्य ततस्ते तु विधिवद् राजपुङ्गव।  
@@ -1093,6 +1289,11 @@ Having duly bowed unto him, O bull among kings, they said these words, O monarch
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“देवेश! भगवन्! नम्म प्रीत्यर्थ्यवागि निनगिष्टवाद यावुदादरू अधिकारवन्नु ई बालकनिगॆ कॊडबेकु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1125,6 +1326,11 @@ Having duly bowed unto him, O bull among kings, they said these words, O monarch
 At this, the adorable Grandsire of all the worlds, possessed of great intelligence, began to think within his mind as to what he should bestow upon that youth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ भगवान् धीमान सर्वलोकपितामहनु इवनिगॆ एनन्नु कॊडलि ऎंदु मनस्सिनल्लिये चिंतिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स भगवान् धीमान् सर्वलोकपितामहः।  
@@ -1150,6 +1356,11 @@ At this, the adorable Grandsire of all the worlds, possessed of great intelligen
 <details><summary>Ganguli</summary>
 
 He had formerly given away unto the formless ones (gods) all kinds of wealth over which the high-souled celestials, the Gandharvas, the Rakshasas, ghosts, Yakshas, birds, and snakes have dominion. Brahma, therefore, regarded that youth to be fully entitled to that dominion (which had been bestowed upon the gods).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई मॊदले सर्व ऐश्वर्यगळिगॆ देव-गंधर्व-राक्षस-भूत-यक्ष-पक्षि-पन्नगरॆल्लर महात्मरन्नू अधिपतियरन्नागि अधिकार कॊट्टागिदॆ. इवनादरो आ ऎल्ल ऐश्वर्यगळ अधिपतियागलु समर्थ ऎंदु आ महामतियु अभिप्रायपट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1179,6 +1390,11 @@ He had formerly given away unto the formless ones (gods) all kinds of wealth ove
 Having reflected for a moment, the Grandsire, ever mindful of the welfare of the gods, bestowed upon him the status of a generalissimo among all creatures, O Bharata!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! मुहूर्तकाल योचिसि देवतॆगळ श्रेयस्सन्ने बयसुत्तिद्द अवनु कुमारनिगॆ सर्वभूतगळ सेनापत्यवन्नु कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मुहूर्तं स ध्यात्वा देवानां श्रेयसि स्थितः।  
@@ -1202,6 +1418,11 @@ Having reflected for a moment, the Grandsire, ever mindful of the welfare of the
 <details><summary>Ganguli</summary>
 
 And the Grandsire further ordered all those gods that were regarded as the chief of the celestials and other formless beings to wait upon him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वदेवतॆगळ समूहदल्लि यारॆल्ल राजरॆंदु प्रसिद्धरागिद्दरो अवरॆल्लरन्नु सर्वभूतपितामहनु कुमारन वशक्कॊप्पिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1233,6 +1454,11 @@ Then the gods headed by Brahman, taking that youth with them, together came to H
 The spot they selected was the bank of the sacred and divine Sarasvati, that foremost of rivers, taking her rise from Himavat, that Sarasvati which, at Samanta-panchaka, is celebrated over the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग ब्रह्मनन्नु मुंदिरिसिकॊंडु देवतॆगळु अभिषेकक्कागि कुमारनन्नु करॆदुकॊंडु हिमवत्पर्वतक्कॆ तॆरळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कुमारमादाय देवा ब्रह्मपुरोगमाः।  
@@ -1260,6 +1486,11 @@ The spot they selected was the bank of the sacred and divine Sarasvati, that for
 There, on the sacred bank, possessing every merit, of the Sarasvati, the gods and the Gandharvas took their seats with hearts well-pleased in consequence of the gratification of all their desires."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि समंतपंचकदल्लि मूरुलोकगळल्लि विश्रुतळागिद्द हैमवति देवी सरितश्रेष्ठॆ सरस्वतियु हरियुत्तिद्दळु. आ सर्वगुणान्वितॆ पुण्ये सरस्वतिय तीरदल्लि सर्व देव-गंधर्वरु संपूर्णमानसरागि तंगिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तीरे सरस्वत्याः पुण्ये सर्वगुणान्विते।  
@@ -1269,6 +1500,11 @@ There, on the sacred bank, possessing every merit, of the Sarasvati, the gods an
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वहाँ वे सभी देवता और गन्धर्व पूर्ण मनोरथ हो सरस्वतीके सर्वगुणसम्पन्न पावन तटपर विराजमान हुए॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शल्यपर्वदल्लि सारस्वतपर्वदल्लि बलदेवतीर्थयात्रायां कुमाराभिषेकक्रम ऎन्नुव नल्वत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

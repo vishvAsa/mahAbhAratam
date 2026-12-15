@@ -14,6 +14,11 @@ title_full = "228 स्कन्दके पार्षदोंका वर
 
 स्कन्दके पार्षदोंका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वज्रप्रहारदिंद जनिसिद कुमार कुमारियर वर्णनॆ (1-14).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "228 स्कन्दके पार्षदोंका वर
 <details><summary>Ganguli</summary>
 
 "Markandeya continued, 'Now hear of those terrible and curious-looking followers of Skanda. A number of male children came into being when Skanda was struck with the thunder-bolt,--those terrific creatures that steal (spirit away) little children, whether born, or in the womb and a number of female children too of great strength were born to him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “ईग घोररू अद्भुतदर्शनरू आद स्कंदन अनुयायिगळ कुरितु केळु. स्कंदन वज्रप्रहारदिंदागि हुट्टिद मत्तु गर्भदल्लियू इरुव शिशुगळन्नु अपहरिसुव दारुण कुमारकरु हुट्टिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वज्रप्रहारदिंद महाबलशालिगळाद कन्यॆयरू हुट्टिदरु. कुमाररु विशाखनन्नु तम्म तंदॆयॆंदु तिळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये हरन्ति शिशूञ्जातान् गर्भस्थांश्चैव दारुणाः।  
@@ -84,6 +99,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 <details><summary>Ganguli</summary>
 
 Those children adopted Visakha as their father. That adorable and dexterous Bhadrasakha, having a face like that of a goat was at the time (of the battle), surrounded by all his sons and daughters whom he guarded carefully in the presence of the great mothers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ भगवाननु रणदल्लि आडिन मुखवन्नु धरिसि, ताने हॊरतंद पुत्ररु मत्तु कन्यागणगळॆल्लरिंद आवृतनागि मातृगळ समक्षमदल्लि कौशलदिंद भद्रशाखनागि निंतनु. आदुदरिंद स्कंदनन्नु भुवियल्लि कुमारपितनॆंदु जनरु करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -122,6 +142,11 @@ Those children adopted Visakha as their father. That adorable and dexterous Bhad
 And for this reason the inhabitants of this earth call Skanda the father of Kumaras (little children). Those persons who desire to have sons born to them, worship in their places the powerful Rudra in the form of the Fire-god, and Uma in the form of Swaha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्ररन्नु मत्तु पुत्रियरन्नु बयसुव जनरु सदा अवर प्रदेशदल्लि रुद्रनन्नु महाबल अग्नियन्नागियू उमॆयन्नु स्वाहा ऎंदू याजिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कुमारपितरं स्कन्दमाहुर्जना भुवि।  
@@ -148,6 +173,11 @@ And for this reason the inhabitants of this earth call Skanda the father of Kuma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तप ऎंब हॆसरिन अग्नियिंद जनिसिद कन्यॆयरु स्कंदन बळिसारलु अवरिगॆ “एनु माडलि?” ऎंदु स्कंदनु केळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +215,11 @@ And for this reason the inhabitants of this earth call Skanda the father of Kuma
 And by that means they are blessed with sons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातररु हेळिदरु: “निन्न प्रसाददंतॆ नावु सर्वलोकद पूज्य उत्तम मातररॆंदागलि. नमगॆ ई प्रियवादुदन्नु माडु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवेम सर्वलोकस्य मातरो वयमुत्तमाः ॥ ७ ॥  
@@ -216,6 +251,11 @@ _कुमारियाँ बोलीं—_ हम सब लोग सम�
 <details><summary>Ganguli</summary>
 
 The daughters begotten by the Fire-god, Tapa, went over to Skanda, who said to them, 'What can I do for you?' Those girls replied, 'Do us this favour; by thy blessing, may we become the good and respected mothers of all the world!' He replied, 'Be it so.' And that liberal-minded being repeated again and again, 'Ye shall be divided into Siva and Asiva.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: ““हागॆये आगलि! नीवु अशिव शिवरॆंदु ऎरडु भागगळागुत्तीरि!” ऎंदु आ उदारधियु पुनः पुनः हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -252,6 +292,11 @@ The daughters begotten by the Fire-god, Tapa, went over to Skanda, who said to t
 And the mothers then departed, having first established Skanda's sonship, Kaki, Halima, Malini, Vrinhila, Arya, Palala and Vaimitra, these were the seven mothers of Sisu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग स्कंदन पुत्रत्ववन्नु पडॆदु मातृगणवु हॊरटितु. काकी, हलिमा, रुद्रा, बृहली, आर्या, पलाला, मत्तु मित्रा इवरु आ एळु शिशुमातररु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काकी च हलिमा चैव मालिनी बृंहता तथा।  
@@ -280,6 +325,11 @@ And the mothers then departed, having first established Skanda's sonship, Kaki, 
 <details><summary>Ganguli</summary>
 
 They had a powerful, red-eyed, terrific, and very turbulent son named Sisu born by the blessing of Skanda.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु वीर्यसंपन्ननाद अतिदारुणनाद लोहिताक्ष भयंकरनाद स्कंदन प्रसाददिंद हुट्टिद शिशु ऎंब हॆसरिन मगनन्नु पडॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -313,6 +363,11 @@ They had a powerful, red-eyed, terrific, and very turbulent son named Sisu born 
 He was reputed as the eighth hero, born of the mothers of Skanda. But he is also known as the ninth, when that being with the face of a goat, is included.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई वीरनु स्कंद-मातृगणक्कॆ जनिसिद ऎंटनॆय पुत्रनॆंदु हेळुत्तारॆ. आदरॆ आ आडिन मुखदवनन्नु सेरिसि, इवनन्नु ऒंभत्तनॆयवनॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष वीराष्टकः प्रोक्तः स्कन्दमातृगणोद्भवः।  
@@ -336,6 +391,11 @@ He was reputed as the eighth hero, born of the mothers of Skanda. But he is also
 <details><summary>Ganguli</summary>
 
 Know that the sixth face of Skanda was like that of a goat. That face, O king, is situated in the middle of the six, and is regarded constantly by the mother.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! स्कंदन आरनॆय मुखवु आडिनदॆंदु तिळि. मध्यदल्लिरुव ई आरनॆय मुखवन्नु मातृगणवु सदा पूजिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -372,6 +432,11 @@ That head by which Bhadrasakha created the divine energy, is reputed to be the b
 [^g3_3_227_1_n1]: i.e., good and evil spirits.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आरनॆय आ शीर्षवु अत्यंत प्रमुखवादुदॆंदु केळिबरुत्तदॆ. एकॆंदरॆ इदरिंदले भद्रशाखनु शक्तियन्नु सृष्टिसिदनॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षण्णां तु प्रवरं तस्य शीर्षाणामिह शब्द्यते।  
@@ -392,6 +457,11 @@ That head by which Bhadrasakha created the divine energy, is reputed to be the b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! ई विविध घटनॆगळु शुक्लपक्षद पंचमियॆंदु नडॆदवु. षष्ठियंदु अल्लि महाघोर युद्धवु नडॆयितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येतद् विविधाकारं वृत्तं शुक्लस्य पञ्चमीम्।  
@@ -401,6 +471,11 @@ That head by which Bhadrasakha created the divine energy, is reputed to be the b
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरेश्वर! इस प्रकार शुक्लपक्षकी पंचमी तिथिको विविध आकारवाले पार्षदोंकी सृष्टि हुई और षष्ठीको वहाँ अत्यन्त भयंकर युद्ध हुआ॥१५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि मार्कंडेयसमस्या पर्वदल्लि अंगीरसोपाख्यानदल्लि स्कंदोत्पत्तियल्लि इन्नूराहदिनेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -22,6 +22,11 @@ title_full = "130 द्रोणका द्रुपदसे तिरस्
 
 द्रोणका द्रुपदसे तिरस्कृत हो हस्तिनापुरमें आना, राजकुमारोंसे उनकी भेंट, उनकी बीटा* और अँगूठीको कुएँमेंसे निकालना एवं भीष्मका उन्हें अपने यहाँ सम्मानपूर्वक रखना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रोणनु सख दृपदनल्लिगॆ होदाग अपमानितनादुदु (1-9). द्रोणनु पांचालर विरुद्ध निश्चयिसि हस्तिनापुरक्कॆ होगि राजकुमाररिगॆ कुशलतॆयन्नु तोरिसि, तन्न कुरितु भीष्मनिगॆ वरदिमाडलु हेळि कळुहिसुवुदु (10-20). भीष्मनु द्रोणनन्नु करॆयिसि केळलु अवनु द्रुपदनिंदाद अवमानद कुरितु हेळिकॊळ्ळुवुदु (21-38). भीष्म मत्तु पांडुपुत्ररू सेरि अवनन्नु गुरुवॆंदु स्वीकरिसिदुदु, द्रोणनु गुरुदक्षिणॆय कुरितु हेळि, कॊडुत्तेवॆंदु भरवसॆयन्नु शिष्यरिंद पडॆदुदु (39-44). द्रोणनु कौरव-पांडवरिगल्लदे इतर राजपुत्ररिगू गुरुवादुदु (45-47).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "130 द्रोणका द्रुपदसे तिरस्
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'Desirous of giving his grandsons a superior education, Bhishma was on the look-out for a teacher endued with energy and well-skilled in the science of arms. Deciding, O chief of the Bharatas, that none who was not possessed of great intelligence, none who was not illustrious or a perfect master of the science of arms, none who was not of godlike might, should be the instructor of the Kuru (princes), the son of Ganga, O tiger among men, placed the Pandavas and the Kauravas under the tuition of Bharadwaja's son, the intelligent Drona skilled in all the Vedas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! प्रतापवान् भारद्वाजनु द्रुपदनल्लिगॆ बंदु “नन्नन्नु निन्न सखनॆंदु तिळि!” ऎंदु पार्षतनिगॆ हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -125,6 +135,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्रुपदनु हेळिदनु: “नानु निन्न सख ऎंदु ननगॆ तक्षणवे हेळुत्तिद्दीयल्ल! द्विज! ब्राह्मण! निन्न प्रज्ञॆयु सरियिल्ल अथवा निनगॆ साकष्टु तिळुवळिकॆयिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकृतेयं तव प्रज्ञा ब्रह्मन् नातिसमञ्जसा।  
@@ -162,6 +177,11 @@ _द्रुपदने कहा—_ ब्रह्मन्! तुम्�
 Pleased with the reception given him by the great Bhishma, that foremost of all men skilled in arms, viz., illustrious Drona of world-wide fame, accepted the princes as his pupils.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उदीर्णनागिरुव याव राजनू निन्नंतह मंदात्म, अश्रिय मत्तु धनरहितनॊंदिगॆ सख्यवन्नु माडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि राज्ञामुदीर्णानामेवम्भूतैर्नरैः क्वचित्।  
@@ -181,6 +201,11 @@ Pleased with the reception given him by the great Bhishma, that foremost of all 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कालवु हेगॆ मनुष्यनन्नु मुप्पागिसुत्तदॆयो हागॆये सौहार्दतॆयन्नू कुंठितगॊळिसुत्तदॆ. हिंदॆ निन्नॊडनॆ ननगॆ सौहार्दतॆयित्तु. आदरॆ अदु सामर्थ्य बंधनवागित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -210,6 +235,11 @@ Pleased with the reception given him by the great Bhishma, that foremost of all 
 <details><summary>Ganguli</summary>
 
 And Drona taught them the science of arms in all its branches.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि अजरवल्लद याव सख्यवू नोडलु दॊरॆयुवुदिल्ल. कामवु इदन्नु दूरमाडुत्तदॆ मत्तु क्रोधवु कुंठितगॊळिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -243,6 +273,11 @@ And Drona taught them the science of arms in all its branches.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जीर्णवाद ई सख्यवन्नु उपासनॆमाडबेड. हॊस सख्यवन्नु माडु. द्विजश्रेष्ठ! ननगॆ निन्नल्लि सख्यवित्तु. याकॆंदरॆ अदु नन्न उद्देशगळ साधकवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मैवं जीर्णमुपास्स्व त्वं सख्यं भवत्वपाकृधि।  
@@ -275,6 +310,11 @@ And, O monarch, both the Kauravas and the Pandavas endued with immeasurable stre
 "Janamejaya asked, 'O Brahmana, how was Drona born?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दरिद्रनु वसुमतिय, अविद्यावंतनु विदुषिय अथवा हेडियु शूरन सखनागलार. हळॆय सख्यवु यारिगॆ बेकु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न दरिद्रो वसुमतो नाविद्वान् विदुषः सखा।  
@@ -305,6 +345,11 @@ And, O monarch, both the Kauravas and the Pandavas endued with immeasurable stre
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सरिसम संपत्तन्नु हॊंदिद मत्तु सरिसम कुलदवराद इब्बर नडुवॆ सख्य मत्तु विवाहगळु नडॆयुत्तवॆ. श्रीमंत मत्तु बडवन मध्यॆयल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ययोरेव समं वित्तं ययोरेव समं श्रुतम्।  
@@ -333,6 +378,11 @@ And, O monarch, both the Kauravas and the Pandavas endued with immeasurable stre
 <details><summary>Ganguli</summary>
 
 How and whence did he acquire his arms?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अश्रोत्रियु श्रोत्रियॊडनॆ सख्यवन्नु माडुवुदिल्ल. हागॆये रथियु अरथियॊडनॆ अथवा राजनु अराजनॊंदिगॆ सख्यवन्नु माडुवुदिल्ल. हळॆय सख्यवु यारिगॆ बेकु?””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -369,6 +419,13 @@ How and why came he unto the Kurus? Whose son also was he endued with such energ
 "Vaisampayana said, 'There dwelt at the source of the Ganga, a great sage named Bharadwaja, ceaselessly observing the most rigid vows. One day, of old, intending to celebrate the Agnihotra sacrifice he went along with many great Rishis to the Ganga to perform his ablutions. Arrived at the bank of the stream, he saw Ghritachi herself, that Apsara endued with youth and beauty, who had gone there a little before. With an expression of pride in her countenance, mixed with a voluptuous languor of attitude, the damsel rose from the water after her ablutions were over. And as she was gently treading on the bank, her attire which was loose became disordered. Seeing her attire disordered, the sage was smitten with burning desire. The next moment his vital fluid came out, in consequence of the violence of his emotion. The Rishi immediately held it in a vessel called a drona. Then, O king, Drona sprang from the fluid thus preserved in that vessel by the wise Bharadwaja. And the child thus born studied all the Vedas and their branches. Before now Bharadwaja of great prowess and the foremost of those possessing a knowledge of arms, had communicated to the illustrious Agnivesa, a knowledge of the weapon called Agneya. O foremost one of Bharata's race, the Rishi (Agnivesa) sprung from fire now communicated the knowledge of that great weapon to Drona the son of his preceptor.
 
 "There was a king named Prishata who was a great friend of Bharadwaja. About this time Prishata had a son born unto him, named Drupada. And that bull among Kshatriyas, viz., Drupada, the son of Prishata, used every day to come to the hermitage of Bharadwaja to play with Drona and study in his company. O monarch, when Prishata was dead, this Drupada of mighty arms became the king of the northern Panchalas. About this time the illustrious Bharadwaja also ascended to heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “द्रुपदन ई मातुगळिंद प्रतापवान् भारद्वाजनिगॆ सिट्टु उक्कि बंदु ऒंदु क्षण योचनॆगॊळगादनु.
+
+आ बुद्धिवंतनु पांचालर विरुद्ध मनस्सिनल्लिये निश्चयवन्नु माडि कुरुमुख्यर नगरि नागसाह्वयक्कॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -459,6 +516,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदे समयदल्लि वीर कुमाररु ऎल्लरू कूडि गजसाह्वयद हॊरगॆ संतोषदिंद अलॆदाडुत्ता वीटॆयॊंदिगॆ आडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स तत्र गूढात्मा कंचित् कालमुवास ह।  
@@ -498,6 +560,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु आडुत्तिरुवाग वीटॆयु ऒंदु बावियल्लि बिद्दितु. आ वीटॆयन्नु हेगॆ तॆगॆयबेकॆंदु अवरिगॆ तोचदायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -597,6 +664,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वीर्यवान् द्रोणनु कुमाररन्नु मत्तु अवर कष्टवन्नु नोडि नक्कु अवरॊंदिगॆ मॆल्लनॆ मृदुवागि मातनाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ द्रोणः कुमारांस्तान्‌ दृष्ट्वा कृत्यवतस्तदा।  
@@ -627,6 +699,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“इदेनायितु? भरत कुलदल्लि जनिसिद निमगॆ ई वीटॆयन्नु तॆगॆयलिक्कागुवुदिल्लवॆंदरॆ क्षत्रियबलक्के धिक्कार. अवरिगॆ अस्त्रगळ कुरितिद्द ज्ञानक्कॆ धिक्कार.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -760,6 +837,11 @@ _युधिष्ठिर बोले—_ ब्रह्मन्! आप �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई ऒंदु मुष्ठि हुल्लुगळन्नु नानु अस्त्रगळन्नागि अभिमंत्रिसुत्तेनॆ. सरिसाटियिल्लद अदर शक्तियन्नु निरीक्षिसि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा मुष्टिरिषीकाणां मयास्त्रेणाभिमन्त्रिता ॥ २७ ॥
@@ -811,6 +893,11 @@ _द्रोण बोले—_ ये मुट्ठीभर सींक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नानु वीटॆयन्नु ऒंदु हुल्लुकड्डियिंद हॊडॆयुत्तेनॆ, मत्तु आ कड्डियन्नु इन्नॊंदु कड्डियिंद हॊडॆयुत्तेनॆ, अदक्कॆ मत्तॊंदन्नु सेरिसुत्तेनॆ. ई रीति ऒंदक्कॆ इन्नॊंदन्नु सेरिसि वीटॆयन्नु मेलॆत्तुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामन्यया समायोगे वीटाया ग्रहणं मम।
@@ -859,6 +946,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विस्मित कुमाररु तॆरॆद कण्णुगळिंद अवनु वीटॆयन्नु हॊर तॆगॆदुदन्नु नोडि, वीटॆयन्नु हॊरॆतॆगॆदवनिगॆ हेळिदरु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -956,6 +1048,11 @@ _वैशम्पायनजी कहते हैं—_ तब महा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“ब्राह्मण! नावु निनगॆ नमस्करिसुत्तेवॆ. बेरॆ यारिगू इदु तिळियदु. नीनु यारु? निन्नन्नु नावु यारॆंदु तिळियबेकु? मत्तु नावु निनगॆ एनु माडबहुदु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवादयामहे ब्रह्मन् नैतदन्येषु विद्यते।  
@@ -1011,6 +1108,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु हेळिदनु: “हागिद्दरॆ नन्न रूप-गुणगळन्नु भीष्मनिगॆ हेळि. आ महाबुद्धिवंतनिगॆ एनु माडबेकॆंदु तिळियुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचक्षध्वं च भीष्माय रूपेण च गुणैश्च माम् ॥ ३५ ॥  
@@ -1044,6 +1146,13 @@ _द्रोण बोले—_ तुम सब लोग भीष्मज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हागॆये आगलि ऎंदु अवरॆल्लरू पितामह भीष्मनिगॆ ब्राह्मणन कर्मविशेषतॆयन्नु यथावत्तागि वरदि माडिदरु.
+
+कुमाररन्नु केळिद भीष्मनु अवनु द्रोणनॆंदु गुरुतिसिदनु. अवनु गुरुविगॆ युक्तरूप ऎंदु योचिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1082,6 +1191,11 @@ _वैशम्पायनजी कहते हैं—_ ‘बहुत �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्वयं ताने अवनन्नु बरमाडिसिकॊंडु सत्करिसि शस्त्रभृतरल्लि श्रेष्ठ निपुण भीष्मनु विवरवागि प्रश्निसिदनु. द्रोणनु अवनु इल्लिगॆ बरुवुदर कारण सर्ववन्नू निवेदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युक्तरूपः स हि गुरुरित्येवमनुचिन्त्य च।  
@@ -1108,6 +1222,11 @@ _वैशम्पायनजी कहते हैं—_ ‘बहुत �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“हिंदॆ नानु अस्त्रार्थ आगम मत्तु धनुर्वेदवन्नु कलियलु महर्षि अग्निवेश्यनल्लिगॆ होगुत्तिद्दॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1141,6 +1260,11 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धनुर्वेदवन्नु नन्नदागिसिकॊळ्ळलु नानु अल्लि ब्रह्मचारियागि विनीतात्मनागि जटॆधरिसि बहळ वर्षगळु वासिसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मचारी विनीतात्मा जटिलो बहुलाः समाः।  
@@ -1160,6 +1284,11 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांचालराजपुत्र महाबलि यज्ञसेननू नन्न जॊतॆयल्लिये अदे गुरुवडियल्लि बहळ श्रमपट्टु विद्यॆयन्नु कलियुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1186,6 +1315,11 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवनु नन्न सखनागिद्दनु. नन्न उपकारि मत्तु प्रियनागिद्दनु. नानु अवन सांगत्यवन्नु बयसुत्तिद्दॆ. कौरव्य! बाल्यदिंद बहळष्टु काल नावु ऒट्टिगे अध्ययन माडिदॆवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1231,6 +1365,11 @@ _द्रोणाचार्यने कहा—_ अपनी प्रत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु नन्न बळि बंदु ननगॆ प्रियवादुदन्नु माडुत्तिद्दनु मत्तु ननगॆ प्रियवादुदन्नु हेळुत्तिद्दनु. भीष्म! ननगॆ अवनल्लि प्रीतियन्नु बॆळॆसुवंतह ई मातुगळन्नु आडुत्तिद्दनु: “द्रोण! नानु नन्न महात्म तंदॆय प्रीतिय मग. यावाग पांचालनु नन्नन्नु राज्यद राजनन्नागि माडुत्तानो आग नन्न राज्यवु अनुभविसलु निन्नदागुत्तदॆ. सख! नानु सत्यवन्नु हेळुत्तिद्देनॆ. नन्न भोग-सुख मत्तु संपत्तु ऎल्लवू निन्न अधीनवागुत्तवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1503,6 +1642,11 @@ This earth also, to the verge of the sea, decked with towns and cities, as with 
 "Saying, 'So be it,' the son of Bhrigu gave all his weapons unto Drona,--indeed, the whole science of arms with its rules and mysteries.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवनु ननगॆ ई रीति हेळिद्दनु. कृतास्त्रनाद बळिक धनवन्नु अरसुत्ता नानु हॊरटॆ. अवनु अभिषिक्तनागिद्दानॆ ऎंदु केळि कृतार्थनादॆ ऎंदु योचिसिदॆ. नम्म ऒग्गट्टु मत्तु अवन मातुगळन्नु नॆनपिसिकॊळ्ळुत्ता सुप्रीतनागि प्रिय सखन राज्यक्कॆ होदॆ. प्रभु! नन्न हळॆय सख द्रुपदनल्लिगॆ होगि हेळिदॆ: “पुरुषव्याघ्र! नन्नन्नु निन्न सखनॆंदु तिळि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिषिक्तं तु श्रुत्वैव कृतार्थोऽस्मीति चिन्तयन्।  
@@ -1574,6 +1718,11 @@ Accepting them all, and thinking himself amply rewarded that best of Brahmanas t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति नानु सखनॆंदु हेळि अवन ऎदिरु होदाग द्रुपदनु नन्नन्नु निराकरिसुवंतॆ नगुत्ता हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मां निराकारमिव प्रहसन्निदमब्रवीत्।  
@@ -1607,6 +1756,11 @@ Accepting them all, and thinking himself amply rewarded that best of Brahmanas t
 <details><summary>Ganguli</summary>
 
 Thus addressed by his friend, the son of Bharadwaja, with a joyous heart, the lord of the Panchalas was ill-able to bear that speech.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“तक्षणवे नानु निन्न सख ऎंदु ननगॆ हेळुत्तिद्दीयल्ल! द्विज! ब्राह्मण! निन्न प्रज्ञॆयु सरियिल्ल अथवा निनगॆ तिळुवळिकॆयु अष्टिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1722,6 +1876,13 @@ In this world, friendship never endureth for ever in any heart. Time weareth it 
 The friendship I had with thee, O first of Brahmanas, was for a particular purpose.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव उदीर्ण राजनू निन्नंतह मंदात्म, अश्रिय मत्तु धनरहितनॊडनॆ सख्य माडुवुदिल्ल.
+
+अश्रोत्रियु श्रोत्रियॊडनॆ सख्यवन्नु माडुवुदिल्ल. हागॆये रथियु अरथियॊडनॆ अथवा राजनु अराजनॊंदिगॆ सख्यवन्नु माडुवुदिल्ल. हळॆय सख्यवु यारिगॆ बेकु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसीत् सख्यं द्विजश्रेष्ठ त्वया मेऽर्थनिबन्धनम्।  
@@ -1784,6 +1945,11 @@ The friendship I had with thee, O first of Brahmanas, was for a particular purpo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्रुपदन ई मातुगळिंद ननगॆ सिट्टु उक्कि बंदितु. भीष्म! गुणान्वित शिष्यरन्नु हुडुकिकॊंडु नानु कुरुगळल्लिगॆ बंदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

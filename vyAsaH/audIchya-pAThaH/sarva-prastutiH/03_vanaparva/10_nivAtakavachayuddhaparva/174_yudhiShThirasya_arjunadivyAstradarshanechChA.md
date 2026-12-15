@@ -14,6 +14,11 @@ title_full = "174 अर्जुनके मुखसे यात्राक
 
 अर्जुनके मुखसे यात्राका वृत्तान्त सुनकर युधिष्ठिरद्वारा उनका अभिनन्दन और दिव्यास्त्रदर्शनकी इच्छा प्रकट करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनु दिव्यास्त्रगळन्नु तोरिसॆंदु केळलु अर्जुननु नाळॆ तोरिसुत्तेनॆंदु हेळुवुदु (1-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "174 अर्जुनके मुखसे यात्राक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “नानु बाणद गायगळु मासि विश्रांतिहॊंदिरुव समयदल्लि देवराजनु अनुग्रहिसुव ई मातुगळन्नाडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -66,6 +76,11 @@ _अर्जुन कहते हैं—_ राजन्! तदनन्�
 "Arjuna continued, 'Then firmly confident, the sovereign of the celestials considering as his own, pertinently said these words unto me wounded by cleaving shafts, 'All the celestial weapons, O Bharata, are with thee, so no man on earth will by any means be able to over-power thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भारत! ऎल्ल दिव्यास्त्रगळू निन्नल्लि निंतिवॆ. भूमियल्लिन याव ऒब्ब मनुष्यनू निन्नन्नु मीरिसलार.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्यान्यस्त्राणि सर्वाणि त्वयि तिष्ठन्ति भारत  
@@ -96,6 +111,11 @@ _अर्जुन कहते हैं—_ राजन्! तदनन्�
 And, O son, when thou art in the field, Bhishma and Drona and Kripa and Karna and Sakuni together with other Kshatriyas shall not amount unto one-sixteenth part of thee.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र! संग्रामस्थनाद निन्नन्नु भीष्म, द्रोण, कृप, कर्ण, शकुनि मत्तु राजरुगळॆल्ल सेरिदरू संग्रामस्थनाद निन्न मौल्यद ऒंदंशदष्टू अल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मो द्रोणः कृपः कर्णः शकुनिः सह राजभिः  
@@ -115,6 +135,11 @@ And, O son, when thou art in the field, Bhishma and Drona and Kripa and Karna an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभु मघवतनु ननगॆ ई अभेद्यवाद, दिव्य कवचवन्नू, हिरण्मयी हारवन्नू कॊट्टनु. देवनु महारव देवदत्त शंखवन्नू कॊट्टनु. स्वयं इंद्रने दिव्यवाद ई किरीटवन्नु नन्न तलॆगॆ तॊडिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -161,6 +186,11 @@ And the lord Maghavan granted me this golden garland and this shell, Devadatta, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रनु ननगॆ ई ऎल्ल सुंदरवाद दिव्य वस्त्रगळन्नू, दिव्य आभरणगळन्नू हेरळवागि नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दिव्यानि वस्त्राणि दिव्यान्याभरणानि च  
@@ -189,6 +219,11 @@ And the lord Maghavan granted me this golden garland and this shell, Devadatta, 
 <details><summary>Ganguli</summary>
 
 And Indra himself set on my (head) this diadem. And Sakra presented me with these unearthly apparels and unearthly ornaments, elegant and rare. In this manner, O king, (duly) honoured, I delightfully dwelt in Indra's sacred abode with the children of the Gandharvas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! ई रीति अल्लि गौरविसल्पट्ट नानु इंद्रन पुण्य भवनदल्लि गंधर्व मक्कळॊडनॆ संतोषदिंद वासिसिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -222,6 +257,11 @@ And Indra himself set on my (head) this diadem. And Sakra presented me with thes
 Then, well-pleased, Sakra, together with the celestials, addressed me, saying, 'O Arjuna, the time hath come for thy departure; thy brothers have thought of thee.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अमररॊंदिगॆ शक्रनु प्रीतियिंद ननगॆ हेळिदनु: “अर्जुन! निनगॆ निन्न सहोदररल्लिगॆ होगुव समयवु बंदिदॆ. अवरु निन्नन्नु नॆनपिसिकॊळ्ळुत्तिद्दारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मामब्रवीच्छक्रः प्रीतिमानमरैः सह  
@@ -245,6 +285,11 @@ Then, well-pleased, Sakra, together with the celestials, addressed me, saying, '
 <details><summary>Ganguli</summary>
 
 Thus, O Bharata, remembering the dissensions arising from that gambling, did I, O king, pass those five years in the abode of Indra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! भारत! ई रीति इंद्रन भवनदल्लि ऐदु वर्षगळु द्यूतदिंद हुट्टिद कष्टगळन्नु नॆनपिसिकॊळ्ळुत्ता उळिदॆ. आग गंधमादन पर्वतवन्नु सेरि पर्वतद शिखरदल्लि सहोदररिंद परिवृतनागिरुव निन्नन्नु नोडिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -310,6 +355,13 @@ Then have I come and seen thee surrounded by our brothers on the summit of this 
 "Yudhishthira said, 'O Dhananjaya, by fortune it is that the weapons have been obtained by thee; by fortune it is that the master of the immortals hath been adored by thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भारत! धनंजय! ऒळ्ळॆयदायितु नीनु दिव्यास्त्रगळन्नु पडॆदिद्दीयॆ. ऒळ्ळॆयदायितु नीनु राज, प्रभु, देवतॆगळ ऒडॆयनन्नु आराधिसिदॆ.
+
+परंतप! अनघ! ऒळ्ळॆयदायितु नीनु भगवान् स्थाणुवन्नु देविय सहित साक्षात् कंडॆ मत्तु उत्तम युद्धदिंद अवनन्नु तृप्तिपडिसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या धनंजयास्त्राणि त्वया प्राप्तानि भारत  
@@ -342,6 +394,11 @@ _युधिष्ठिर बोले—_ धनंजय! बड़े स�
 O repressor of foes, by fortune it is that the divine Sthanu together with the goddess had become manifest unto thee and been gratified by thee in battle, O sinless one; by fortune it is that thou hadst met with the Lokapalas, O best of the Bharatas. O Partha, by fortune it is that we have prospered; and by fortune it is that thou hast come back.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! ऒळ्ळॆयदायितु नीनु लोकपालकरन्नु भेटि माडिदॆ. अदृष्टदिंद नावॆल्लरू वर्धिसिद्देवॆ. अदृष्टदिंद नीनु मरळि बंदिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या च लोकपालैस्त्वं समेतो भरतर्षभ  
@@ -367,6 +424,11 @@ O repressor of foes, by fortune it is that the divine Sthanu together with the g
 To-day I consider as if the entire earth engarlanded with cities hath already been conquered, and as if the sons of Dhritarashtra have already been subdued.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु नावु ई इडी पुरमालिनि भूमिदेवियन्नु गॆद्दिद्देवॆ मत्तु धृतराष्ट्रन मक्कळन्नू वशीकरिसिद्देवॆ ऎंदु ननगन्निसुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य कृत्स्नां महीं देवीं विजितां पुरमालिनीम्  
@@ -390,6 +452,11 @@ To-day I consider as if the entire earth engarlanded with cities hath already be
 <details><summary>Ganguli</summary>
 
 Now, O Bharata, I am curious to behold those celestial weapons wherewith thou hadst slain the powerful Nivata-Kavachas.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आदरॆ नानु वीर्यवंत निवातकवचरन्नु संहरिसलु बळसिद निन्न आ दिव्यास्त्रगळन्नु नोडलु बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -433,6 +500,11 @@ Now, O Bharata, I am curious to behold those celestial weapons wherewith thou ha
 "Thereat Arjuna said, 'Tomorrow in the morning thou wilt see all the celestial weapons with which I slew the fierce Nivata-Kavachas.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “नाळॆ बॆळिग्गॆ निमगॆ यावुदरिंद घोर निवातकवचरु कॆळगुरुळिदरो आ ऎल्ल दिव्यास्त्रगळन्नू तोरिसुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वः प्रभाते भवान् द्रष्टा दिव्यान्यस्त्राणि सर्वशः  
@@ -463,6 +535,11 @@ _अर्जुन बोले—_ महाराज! कल सबेरे 
 Vaisampayana said, "Thus having related (the facts touching) the arrival, Dhananjaya passed that night there, together with all his brothers."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ धनंजयनु तन्न आगमनद कुरितु हेळि, ऎल्ल सहोदरर सहित रात्रियन्नु कळॆदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमागमनं तत्र कथयित्वा धनंजयः  
@@ -472,6 +549,11 @@ Vaisampayana said, "Thus having related (the facts touching) the arrival, Dhanan
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ राजन्! इस प्रकार अपने आगमनका वृत्तान्त सुनाकर सब भाइयोंसहित अर्जुनने वहाँ वह रात व्यतीत की॥१७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि यक्षयुद्धपर्वदल्लि निवातकवचयुद्धदल्लि अस्त्रदर्शनसंकेतदल्लि नूराऎप्पत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

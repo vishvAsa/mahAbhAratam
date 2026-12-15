@@ -14,6 +14,11 @@ title_full = "012 भगवान् श्रीकृष्णका युध
 
 भगवान् श्रीकृष्णका युधिष्ठिरको मनपर विजय करनेके लिये आदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तन्नॊळगिरुव मानसिक युद्धवन्नु गॆल्लबेकॆंदु युधिष्ठिरनिगॆ कृष्णनु हेळिदुदु (1-14).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "012 भगवान् श्रीकृष्णका युध
 <details><summary>Ganguli</summary>
 
 "Vasudeva said, "There are two kinds of ailments, physical and mental. They are produced by the mutual action of the body and mind on each other, and they never arise without the interaction of the two. The ailment that is produced in the body, is called the physical ailment, and that which has its seat in the mind, is known as the mental ailment.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “शारीरिक मत्तु मानसिक ऎंदु ऎरडु रीतिय व्याधिगळिवॆ. शरीर मत्तु मनस्सु इवुगळ परस्पर सहयोगविल्लदे व्याधियु हुट्टुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _भगवान् श्रीकृष्णने कहा—_ कुन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शरीरदिंद हुट्टुव व्याधियु शारीरिकव्याधियॆन्नुवुदरल्लि संशयविल्ल. मनस्सिनिंद हुट्टुव व्याधियु मानसिक ऎन्नुवुदु निश्चित.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरीरे जायते व्याधिः शारीरः स निगद्यते।  
@@ -82,6 +97,11 @@ _भगवान् श्रीकृष्णने कहा—_ कुन्
 <details><summary>Ganguli</summary>
 
 The cold, the warm (phlegm and bile) as well as the windy humours, O king, are the essential transformations generated in the physical body, and when these humours are evenly distributed, and are present in due proportions, they are said to be symptomatic of good health. The warm humour is acted upon (allayed) by the cold, and the cold by the warm.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! शीत, उष्ण मत्तु वायुगळु शरीरद गुणगळु. आ गुणगळ साम्यवु आरोग्यद लक्षणगळॆंदु हेळुत्तारॆ. उष्णदिंद शीतवन्नु होगलाडिसबहुदु मत्तु शीतदिंद उष्णवन्नु होगलाडिसबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -112,6 +132,11 @@ The cold, the warm (phlegm and bile) as well as the windy humours, O king, are t
 <details><summary>Ganguli</summary>
 
 And Sattwa, Rajas and Tamas are the attributes of the soul, and it is said by the learned that their presence in due proportions indicates health (of the mind).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्व, रज, मत्तु तमगळॆंब मूरु आत्मद गुणगळॆंदु हेळुत्तारॆ. आ गुणगळ साम्यतॆयु आरोग्यद लक्षणवॆंदु हेळुत्तारॆ. इवुगळल्लि यावुदॊंदु गुणवू अधिकवागिद्दरॆ अदन्नु इन्नॊंदु गुणदॊंदिगॆ सेरिसिकॊळ्ळबेकॆंब विधानवन्नु उपदेशिसिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -170,6 +195,11 @@ But if any of the three preponderates, some remedy is enjoined (to restore the e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हर्षदिंद शोकवु दूरवागुत्तदॆ मत्तु शोकदिंद हर्षवु दूरवागुत्तदॆ. ऒंदु वेळॆ वर्तमानदल्लि दुःखवु आगुत्तिद्दरॆ सुखद वेळॆयन्नु स्मरिसिकॊळ्ळबेकु. ऒंदु वेळॆ वर्तमानदल्लि सुखवु आगुत्तिद्दरॆ दुःखद वेळॆयन्नु स्मरिसिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हर्षेण बाध्यते शोको हर्षः शोकेन बाध्यते।  
@@ -195,6 +225,11 @@ But if any of the three preponderates, some remedy is enjoined (to restore the e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ नीनु दुःखियागिद्दुकॊंडु दुःखद निवारणॆगागि सुखवन्नु स्मरिसिकॊळ्ळुत्तिल्ल. सुखियागिद्दुकॊंडु आ सुखवन्नु समन्वयगॊळिसुवुदक्कागि नीनु दुःखवन्नू नॆनपिसिकॊळ्ळुत्तिल्ल. कौंतेय! दैववे बलवत्तरवॆन्नुवुदन्नु स्मरिसिकॊळ्ळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -222,6 +257,11 @@ But if any of the three preponderates, some remedy is enjoined (to restore the e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा पार्थ! दुःखिसुत्तिरुवुदे निन्न स्वभाववू आगिरबहुदु. पांडवरु नोडुत्तिद्दंतॆये एकवस्त्रदल्लिद्द रजस्वलॆ कृष्णॆयन्नु सभॆगॆ ऎळॆदुतंद दृश्यवन्नु ईग नीनु स्मरिसिकॊळ्ळुत्तिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा ते स्वभावोऽयं येन पार्थावकृष्यसे।  
@@ -248,6 +288,11 @@ But if any of the three preponderates, some remedy is enjoined (to restore the e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जिनगळन्नुट्टु नगरदिंद हॊरबंदिद्दुदन्नु, मत्तु महारण्यदल्लि वासिसुदन्नु नीनु ईग नॆनपिसिकॊळ्ळुत्तिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रव्राजनं च नगरादजिनैश्च विवासनम्।  
@@ -271,6 +316,11 @@ But if any of the three preponderates, some remedy is enjoined (to restore the e
 <details><summary>Ganguli</summary>
 
 Thou dost not desire to recall to thy mind the painful sight of Krishna standing in the hall of assembly with only one piece of cloth to cover her body, and while she was in her menses and in the presence of all the Pandavas. And it is not meet that thou shouldst brood over thy departure from the city, and thy exile with the hide of the antelope for thy robe, and thy wanderings in the great forest, nor shouldst thou recall to thy mind the affliction from Jatasura, the fight with Chitrasena, and thy troubles from the Saindhavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जटासुरनिंदुंटाद कष्टवन्नु, चित्रसेननॊडनॆ नडॆद युद्धवन्नु, मत्तु सैंधवनिंदुंटाद कष्टवन्नु नीनु नॆनपिसिकॊळ्ळलु बयसुत्तिल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -298,6 +348,11 @@ Thou dost not desire to recall to thy mind the painful sight of Krishna standing
 Nor it is proper, O son of Pritha, and conqueror of thy foes, that thou shouldst recall the incident of Kichaka's kicking Draupadi, during the period of thy exile passed in absolute concealment, nor the incidents of the fight which took place between thyself and Drona and Bhishma. The time has now arrived, when thou must fight the battle which each must fight single-handed with his mind. Therefore, O chief of Bharata's race, thou must now prepare to carry the struggle against thy mind, and by dint of abstraction and the merit of thine own Karma, thou must reach the other side of (overcome) the mysterious and unintelligible (mind).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! पुनः अज्ञातवासदल्लि परिचारिकॆगळन्नु माडिदुदु, याज्ञसेनियन्नु कीचकनु कालिनिंद ऒदॆदुदु इदन्नु नीनु नॆनपिसिकॊळ्ळलु बयसुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनरज्ञातचर्यायां कीचकेन पदा वधः।  
@@ -321,6 +376,11 @@ Nor it is proper, O son of Pritha, and conqueror of thy foes, that thou shouldst
 <details><summary>Ganguli</summary>
 
 In this war there will be no need for any missiles, nor for friends, nor attendants.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! नीनु द्रोण-भीष्मरॊंदिगॆ माडिद युद्धवन्नु मात्र नॆनपिसिकॊळ्ळुत्तिद्दीयॆ. निन्न मनस्सिनल्लिरुव ई युद्धवन्ने नीनु होराडबेकु. भरतर्षभ! आ युद्धदिंद गॆद्दु नीनु मेलॆ बरबेकु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -373,6 +433,11 @@ In this war there will be no need for any missiles, nor for friends, nor attenda
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्वकर्मगळिंद मनस्सन्नु गॆद्दु परम अव्यक्तरूपनन्नु पडॆयबेकु. अल्लि शरगळद्दागली, सेवकरद्दागली मत्तु बंधुगळद्दागली याव कार्यवू इल्ल. अल्लिरुव युद्धवन्नु आत्मनॊब्बने होराडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र नैव शरैः कार्यं न भृत्यैर्न च बन्धुभिः।  
@@ -401,6 +466,11 @@ In this war there will be no need for any missiles, nor for friends, nor attenda
 <details><summary>Ganguli</summary>
 
 The battle which is to be fought alone and single-handed has now arrived for thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! अंथह युद्धवन्नु गॆल्लदे इद्दरॆ नीनु ऎंतह अवस्थॆयन्नु हॊंदुवॆ ऎन्नुवुदन्नु तिळिदुकॊंडरू नीनु कृतकृत्यनागुवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -433,6 +503,11 @@ The battle which is to be fought alone and single-handed has now arrived for the
 And if vanquished in this struggle, thou shalt find thyself in the most wretched plight, and O son of Kunti, knowing this, and acting accordingly, shalt thou attain success. And knowing this wisdom and the destiny of all creatures, and following the conduct of thy ancestors, do thou duly administer thy kingdom."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूतगळ आगु होगुगळ कुरितु हीगॆ बुद्धियल्लि निश्चयिसि निन्न पितृ-पितामहर वृत्तियन्ननुसरिसि यथोचितवागि राज्यवन्नाळु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतां बुद्धिं विनिश्चित्य भूतानामागतिं गतिम्।  
@@ -442,6 +517,11 @@ And if vanquished in this struggle, thou shalt find thyself in the most wretched
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 समस्त प्राणियोंका यों ही आवागमन होता रहता है। बुद्धिसे ऐसा निश्चय करके आप अपने बाप-दादोंके बर्तावका पालन करते हुए उचित रीतिसे राज्यका शासन कीजिये॥१६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि कृष्णधर्मसंवाद ऎन्नुव हन्नॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

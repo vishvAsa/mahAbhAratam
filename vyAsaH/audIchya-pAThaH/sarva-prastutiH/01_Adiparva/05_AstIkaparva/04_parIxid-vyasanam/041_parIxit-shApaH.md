@@ -20,6 +20,11 @@ title_full = "041 शृंगी ऋषिका राजा परीक्�
 
 शृंगी ऋषिका राजा परीक्षित्‌को शाप देना और शमीकका अपने पुत्रको शान्त करते हुए शापको अनुचित बताना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ऋषिपुत्रनिंद परिक्षितनिगॆ शाप (1-10). ऋषियु मगनिगॆ शापवन्नु हिंतॆगॆदुकॊळ्ळलु हेळिदुदु (11-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "041 शृंगी ऋषिका राजा परीक्�
 (Astika Parva continued)
 
 "Sauti said, 'Being thus addressed, and hearing that his sire was bearing a dead snake, the powerful Sringin burned with wrath.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “आ तेजस्वि शृंगियु तन्न गुरुवु ऒंदु मृतशरीरवन्नु धरिसिद्दानॆ ऎंदु केळि कोपसमन्वितनागि सिट्टिनिंद उरिदॆद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 <details><summary>Ganguli</summary>
 
 And looking at Krisa, and speaking softly, he asked him, 'Pray, why doth my father bear today a dead snake?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवनु ऎल्ल मृदु मातुगळन्नु बदिगॊत्ति कृशनल्लि “नन्न तंदॆयु इंदु याव कारणक्कागि मृतशरीरवन्नु हॊत्तिद्दानॆ?” ऎंदु केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -110,6 +125,11 @@ And Krisa replied, 'Even as king Parikshit was roving, for purpose of hunting, O
 "And Sringin asked, 'What wrong was done to that wicked monarch by my father?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृशनु हेळिदनु: “बेटॆयाडुत्ता बंद राजा परिक्षितनु सत्त ऒंदु सर्पवन्नु निन्न तंदॆय भुजद मेलेरिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञा परिक्षिता तात मृगयां परिधावता।  
@@ -138,6 +158,11 @@ _कृशने कहा—_ तात! आज राजा परीक्ष
 <details><summary>Ganguli</summary>
 
 O Krisa, tell me this, and witness the power of my asceticism.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शृंगियु हेळिदनु: “आ दुरात्म राजनिगॆ नन्न तंदॆयु याव अनिष्ट कार्यवन्नु माडिदनु? कृश! अदन्नु ननगॆ हेळु मत्तु नंतर नन्न तपोबलवन्नु नोडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -172,6 +197,13 @@ _शृंगी बोला—_ कृश! ठीक-ठीक बताओ, �
 "And Krisa answered, 'King Parikshit, the son of Abhimanyu, while hunting, had wounded a fleet stag with an arrow and chased it alone. And the king lost sight of the animal in that extensive wilderness. Seeing then thy sire, he immediately accosted him. Thy sire was then observing the vow of silence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृशनु हेळिदनु: “अभिमन्युविन मग राजा परिक्षितनु तन्न बाणद हॊडॆत तिंदु पलायनगैद जिंकॆयॊंदन्नु एकाकियागि अरसुत्ता बंदनु.
+
+ई महावनदल्लि आ जिंकॆयन्नु काणदे अदन्नु हुडुकुत्ता बरुत्तिरुवाग निन्न तंदॆयन्नु कंडु अवनल्लि केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजा मृगयां यातः परिक्षिदभिमन्युजः।  
@@ -204,6 +236,13 @@ _कृशने कहा—_ अभिमन्युपुत्र राज
 <details><summary>Ganguli</summary>
 
 Oppressed by hunger, thirst and labour, the prince again and again asked thy sire sitting motionless, about the missing deer. The sage, being under the vow of silence, returned no reply. The king thereupon placed the snake on thy sire's shoulder with the end of his bow. O Sringin, thy sire engaged in devotion is in the same posture still. And the king also hath gone to his capital which is named after the elephant!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हसिवु, बायरिकॆ मत्तु आयासगळिंद बळलिद अवनु तन्न स्थानदल्लिये निंतिद्द निन्न तंदॆयन्नु कळॆदुहोद जिंकॆय कुरितु मेलिंद मेलॆ केळिदनु.
+
+आदरॆ मौनव्रत पालिसुत्तिद्द अवनु उत्तरवन्नु कॊडदे इद्दाग राजनु तन्न धनुस्सिन तुदियिंद सर्पवॊंदन्नु अवन भुजद मेलेरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -241,6 +280,11 @@ Oppressed by hunger, thirst and labour, the prince again and again asked thy sir
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शृंगि! व्रतनिरत निन्न तंदॆयु ईगलू अदे अवस्थॆयल्लि इद्दानॆ. राजनु तन्न नगर हस्तिनापुरक्कॆ तॆरळिद्दानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृङ्गिंस्तव पिता सोऽपि तथैवास्ते यतव्रतः।  
@@ -276,6 +320,11 @@ Oppressed by hunger, thirst and labour, the prince again and again asked thy sir
 "Sauti continued, 'Having heard of a dead snake placed upon his (father's) shoulders, the son of the Rishi, his eyes reddened with anger, blazed up with rage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “इदन्नु केळिद ऋषिपुत्रनु आकाशद कंबदंतॆ स्तब्धनागि निंतनु. कोपदिंद अवन कण्णुगळु कॆंपादवु मत्तु सिट्टिनिंद भुगिलॆंदु उरिदॆद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वैवमृषिपुत्रस्तु शवं कन्धे प्रतिष्ठितम्।  
@@ -302,6 +351,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कोपाविष्टनागि क्रोधद वेग बलगळिंद चोदितनागि आ तेजस्वियु नीरन्नु मुट्टि आ नृपतिगॆ शापवन्नित्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -336,6 +390,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शृंगियु हेळिदनु: “वृद्धनू, कृशनू आद नन्न तंदॆय भुजगळ मेलॆ मृत सर्पवन्नु हाकि द्विजनन्नु अपमानिसि कुरुगळ यशस्सन्नु हाळुमाडिद आ राजकिल्बिषि, पाप मतियु इंदिनिंद एळु रात्रियॊळगॆ नन्न वाक्बलदिंद प्रेरित अतिविषसमान्वित तिग्मतेजस्वि पन्नगोत्तम तक्षकनिंद यमसदनक्कॆ ऒय्यल्पडुत्तानॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -391,6 +450,11 @@ _शृंगी बोला—_ जिस पापात्मा नरे�
 And possessed by anger, the puissant Rishi then cursed the king, touching water and overcome with wrath.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “सिट्टिनल्लि ई रीति राजनन्नु शपिसिद शृंगियु हिंदिरुगि बंदु सर्पशववन्नु हॊत्तु गोशालॆयल्लि कुळितिद्द तन्न तंदॆयन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति शप्त्वातिसंक्रुद्धः शृंगी पितरमभ्यगात्।  
@@ -410,6 +474,11 @@ _उग्रश्रवाजी कहते हैं—_ इस प्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆय भुजगळ मेलॆ इन्नू सर्पद शववु इरुवुदन्नु नोडि पुनः अवनु क्रोधदिंद उरिदॆद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -449,6 +518,15 @@ _उग्रश्रवाजी कहते हैं—_ इस प्र�
 "Sauti continued, 'And having thus cursed (the king) from anger, Sringin went to his father, and saw the sage sitting in the cow-pen, bearing the dead snake. And seeing his parent in that plight, he was again inflamed with ire. And he shed tears of grief, and addressed his sire, saying, 'Father, having been informed of this thy disgrace at the hands of that wicked wretch, king Parikshit, I have from anger even cursed him; and that worst of Kurus hath richly deserved my potent curse. Seven days hence, Takshaka, the lord of snakes, shall take the sinful king to the horrible abode of Death.' And the father said to the enraged son, 'Child, I am not pleased with thee. Ascetics should not act thus. We live in the domains of that great king. We are protected by him righteously. In all he does, the reigning king should by the like of us forgiven. If thou destroy Dharma, verily Dharma will destroy thee. If the king do not properly protect us, we fare very ill; we cannot perform our religious rites according to our desire. But protected by righteous sovereigns, we attain immense merit, and they are entitled to a share thereof. Therefore, reigning royalty is by all means to be forgiven. And Parikshit like unto his great-grandsire, protecteth us as a king should protect his subjects. That penance-practising monarch was fatigued and oppressed with hunger. Ignorant of my vow (of silence) he did this. A kingless country always suffereth from evils. The king punisheth offenders, and fear of punishments conducteth to peace; and people do their duties and perform their rites undisturbed. The king establisheth religion--establisheth the kingdom of heaven. The king protecteth sacrifices from disturbance, and sacrifices to please the gods. The gods cause rain, and rain produceth grains and herbs, which are always useful to man. Manu sayeth, a ruler of the destinies of men is equal (in dignity) to ten Veda-studying priests. Fatigued and oppressed with hunger, that penance-practising prince hath done this through ignorance of my vow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुःखदिंद कण्णीरिडुत्ता तंदॆगॆ हेळिदनु: “तंदे! आ दुरात्मनिंद निनगाद अपमानवन्नु केळिद नानु कोपगॊंडु आ राज परिक्षितनिगॆ शापवन्नु कॊट्टिद्देनॆ. आ कुरुकुलाधम नृपनु नन्न ई उग्र शापक्कॆ अर्हनागिद्दानॆ.
+
+इंदिनिंद एळु दिनगळल्लि पन्नगोत्तम तक्षकनु आ पापियन्नु वैवस्वतन परमदारुण भवनक्कॆ करॆदॊय्युत्तानॆ.”
+
+आग आ कोपसमन्वित ब्राह्मणनिगॆ अवन तंदॆयु हेळिदनु: “नन्न मगने! नीनु माडिद कॆलस ननगॆ इष्टवागलिल्ल. धर्मतपस्विगळिगॆ इदु तक्कुदल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःखाच्चाश्रूणि मुमुचे पितरं चेदमब्रवीत्।  
@@ -482,6 +560,13 @@ _उग्रश्रवाजी कहते हैं—_ इस प्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नावु आ नरेंद्रन गडियॊळगे वासिसुत्तिद्देवॆ. अवनु न्यायदिंद नम्मन्नु रक्षिसुत्तिद्दानॆ, नावु अवनिगॆ कॆट्टद्दन्नु योचिसबारदागित्तु.
+
+वर्तमानदल्लिरुव राजनन्नु नम्मंथवरु सर्वथा क्षमिसबेकु. पुत्र! धर्मवन्नु नाशपडिसिदरॆ धर्मवे नम्मन्नु नाशपडिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -534,6 +619,13 @@ _शमीक बोले—_ वत्स! तुमने शाप देक
 Why then hast thou rashly done this unrighteous action through childishness?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ राजनु नम्मन्नु रक्षिसुवुदिल्लवादरॆ नावु हलवारु महत्तर पीडॆगळन्नु अनुभविसबेकागुत्तदॆ. पुत्र! इष्टॊंदु सुखदिंद नावु धर्मदल्लि नडॆयलु शक्यवागुत्तिरलिल्ल.
+
+मगने! राजनिंद रक्षणॆयन्नु पडॆद नावु शास्त्रदृष्टियल्लि जीविसि विपुल धर्मवन्नु गळिसुत्तेवॆ मत्तु अदरल्लिन ऒंदु अंशवु अवनिगू सेरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न शक्नुयाम चरितुं धर्मं पुत्र यथासुखम्।  
@@ -559,6 +651,11 @@ Why then hast thou rashly done this unrighteous action through childishness?
 <details><summary>Ganguli</summary>
 
 O son, in no way doth the king deserve a curse from us.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशेषवागि परिक्षितनु तन्न प्रपितामहनंतॆ, राजनादवनु तन्न प्रजॆगळन्नु हेगॆ रक्षिसबेको हागॆ, नम्मन्नू रक्षिसुत्तिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -713,6 +810,11 @@ O son, in no way doth the king deserve a curse from us.'"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बायारिकॆ आयासगळिंद बळलिद आ तपस्वि राजनिगॆ नानु ई व्रतवन्नु माडुत्तिद्देनॆ ऎंदु गॊत्तागलिल्ल ऎन्नुवुदु असंशयवे सरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनेह क्षुधितेनाद्य श्रान्तेन च तपस्विना।  
@@ -733,6 +835,11 @@ O son, in no way doth the king deserve a curse from us.'"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद बालकनाद नीनु आतुरदल्लि माडिद ई कॆलसवु दुष्कृतवादद्दु. पुत्र! आ नृपनु नम्मिंद सर्वथा ई शापवन्नु पडॆयलु अर्हनल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्मादिदं त्वया बाल्यात् सहसा दुष्कृतं कृतम्।  
@@ -742,6 +849,11 @@ O son, in no way doth the king deserve a curse from us.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तुमने मूर्खतावश बिना विचारे क्यों यह दुष्कर्म कर डाला? बेटा! राजा हमलोगोंसे शाप पानेके योग्य नहीं हैं॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि परिक्षित् शाप ऎन्नुव मूवत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

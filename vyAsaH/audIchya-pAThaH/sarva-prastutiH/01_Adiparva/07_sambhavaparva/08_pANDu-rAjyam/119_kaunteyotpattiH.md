@@ -22,6 +22,11 @@ title_full = "119 पाण्डुका कुन्तीको पुत्
 
 पाण्डुका कुन्तीको पुत्र-प्राप्तिके लिये प्रयत्न करनेका आदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडुविन तपस्सु (1-10). मक्कळिल्लदे परितपिसुत्तिद्द पांडुविगॆ ऋषिगळु अवनु देवोपम मक्कळन्नु पडॆयुत्तानॆ ऎंदु तम्म दिव्यदृष्टियिंद कंडु हेळुवुदु (11-20). पांडुवु अत्युत्तम ब्राह्मणनिंद मक्कळन्नु पडॆयुवंतॆ कुंतिगॆ हेळुवुदु (21-36).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "119 पाण्डुका कुन्तीको पुत्
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'Pandu, possessed of great energy, then devoted himself to asceticism. Within a short time he became the favourite of the whole body of the Siddhas and Charanas residing there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अल्लियू कूड श्रेष्ठ तपोनिरत आ वीरनु अल्लिरुव सिद्ध चारणगणगळ प्रियदर्शननादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And, O Bharata, devoted to the service of his spiritual masters, free from vanity, with mind under complete control and the passions fully subdued, the prince, becoming competent to enter heaven by his own energy, attained to great (ascetic) prowess.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विधेय, अहंवादियल्लद, संयतात्म, जितेंद्रिय भारतनु तन्नदे वीर्यदिंद स्वर्गद दारियन्नु गळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -110,6 +125,11 @@ And, O Bharata, devoted to the service of his spiritual masters, free from vanit
 Some of the Rishis would call him brother, some friend, while others cherished him as their son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरिगॆ सहोदरनागिद्दनु; इन्नु कॆलवरिगॆ सखनागिद्दनु. इन्नु कॆलवु ऋषिगळु अवनन्नु पुत्रनंतॆ परिपालिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केषांचिदभवद् भ्राता केषांचिदभवत् सखा।  
@@ -140,6 +160,11 @@ Some of the Rishis would call him brother, some friend, while others cherished h
 And, O bull of Bharata's race, having acquired after a long time great ascetic merit coupled with complete singleness, Pandu became even like a Brahmarshi (though he was a Kshatriya by birth).
 
 "On a certain day of the new moon, the great Rishis of rigid vows assembled together, and desirous of beholding Brahman were on the point of starting on their expedition. Seeing them about to start, Pandu asked those ascetics, saying, 'Ye first of eloquent men, where shall we go?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ भरतर्षभ पांडुवु बहळ कालद नंतर तन्न निष्कल्मश तपस्सिनिंद ब्रह्मर्षि सदृश्यतॆयन्नु हॊंदिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -269,6 +294,11 @@ _ऋषि बोले—_ राजन्! आज ब्रह्मलोक�
 Desirous of beholding the Self-create we shall go there today.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वर्गद तीरवन्नु सेरलिच्छिसिद अवनु पत्नियरन्नॊडगॊंडु शतशृंगवन्नु मेलेरि उत्तराभिमुखनागि हॊरटनु. आग अल्लिद्द तापसिगळु अवनिगॆ हेळिदरु: “ई पर्वत राजन मेलॆ हत्ति होगुत्तिद्दंतॆ नावु देवतॆगळु, गंधर्वरु मत्तु अप्सरॆयरु क्रीडिसुव असाद्य गिरि-तप्पलुगळन्नू, एरु पेरुगळ कुबेरन उद्यानगळन्नु, धुमुकुत्तिरुव महानदिगळु, दुर्ग-गिरिगळु मत्तु गुहॆगळन्नु नोडिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डुरुत्थाय सहसा गन्तुकामो महर्षिभिः।  
@@ -334,6 +364,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि मर, मृग-पक्षिगळ्यावुवू वासिसदंथह नित्यवू हिमदिंद कूडिद प्रदेशगळिवॆ. मत्तु अल्लि कष्टकर मार्गगळन्नु हॊंदिद विशाल प्रदेशगळू इवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महानदीनितम्बांश्च गहनान् गिरिगह्वरान् ।  
@@ -392,6 +427,11 @@ In some places the downpour of rain is so heavy that they are perfectly inaccess
 "Pandu replied, 'Ye fortunate ones, it is said that for the sonless there is no admittance into heaven. I am sonless! I In affliction I speak' unto you!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पक्षिगळु कूड अदन्नु दाटि हारलु शक्यविल्ल, इन्नु प्राणिगळादरू हेगॆ? वायु मात्र होगबल्ल अल्लिगॆ सिद्धरु मत्तु परम ऋषिगळु होगबल्लरु. हागिरुवाग, ई ईर्वरु राजपुत्रियरु हेगॆ तानॆ ई पर्वतवन्नु पारु माडियारु? अवरु ई कष्टगळिगॆ अर्हरल्ल. होगबेड, भरतर्षभ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वायुरेको हि यात्यत्र सिद्धाश्च परमर्षयः।  
@@ -433,6 +473,11 @@ In some places the downpour of rain is so heavy that they are perfectly inaccess
 <details><summary>Ganguli</summary>
 
 I am afflicted because I have not been able to discharge the debt I owe to my ancestors. It is certain that with the dissolution of this my body my ancestors perish! Men are born on this earth with four debts, viz. those due unto the (deceased) ancestors, the gods, the Rishis, and other men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडुवु हेळिदनु: “महाभागरे! मक्कळिल्लदवनिगॆ स्वर्गद बागिलु तॆरॆयुवुदिल्लवॆंदु हेळुत्तारॆ. आदुदरिंद मक्कळिल्लद नानु तुंबा चिंतॆगॊळगागिद्देनॆ. निमगॆ हेळुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -484,6 +529,11 @@ _पाण्डुने कहा—_ महाभाग महर्षिग
 In justice these must be discharged. The wise have declared that no regions of bliss exist for them that neglect to pay these debts in due time. The gods are paid (gratified) by sacrifices, the Rishis, by study, meditation, and asceticism, the (deceased) ancestors, by begetting children and offering the funeral cake, and, lastly other men, by leading a humane and inoffensive life. I have justly discharged my obligations to the Rishis, the gods, and other men. But those others than these three are sure to perish with the dissolution of my body! Ye ascetics, I am not yet freed from the debt I owe to my (deceased) ancestors. The best of men are born in this world to beget children for discharging that debt.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमियल्लि पितृ, देव, ऋषि मत्तु मनुष्य ई नाल्वर नूरारु सहस्रारु ऋणगळन्नु तीरिसलु मनुष्यनिगॆ मक्कळु हुट्टुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देहनाशे ध्रुवो नाशः पितॄणामेष निश्चयः।  
@@ -516,6 +566,11 @@ In justice these must be discharged. The wise have declared that no regions of b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवुगळन्नु यथाकालदल्लि यारु नडॆसिकॊळ्ळुवुदिल्लवो अवनिगॆ लोकगळु दॊरॆयुवुदिल्ल ऎंदु धर्मवन्नु तिळिदवरु निरूपिसिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -552,6 +607,13 @@ In justice these must be discharged. The wise have declared that no regions of b
 <details><summary>Ganguli</summary>
 
 I would ask you, should children be begotten in my soil (upon my wives) as I myself was begotten in the soil of my father by the eminent Rishi?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यज्ञगळिंद देवतॆगळु, स्वाध्याय मत्तु तपस्सुगळिंद मुनिगळु, पुत्ररु मत्तु श्राद्धगळिंद पितृगळु, मत्तु अनुकंपदिंद मानवरु संतुष्टगॊळ्ळुत्तारॆ.
+
+धर्मद प्रकार नानु ऋषि, देव मत्तु मनुष्यर ऋणगळिंद परिमुक्तनागिद्देनॆ. तपोधनरे! नानिन्नू पितृगळ ऋणदिंद मुक्तनागिल्ल ऎंदु बेयुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -597,6 +659,13 @@ I would ask you, should children be begotten in my soil (upon my wives) as I mys
 "The Rishis said, 'O king of virtuous soul, there is progeny in store for thee, that is sinless and blest with good fortune and like unto the gods. We behold it all with our prophetic eyes. Therefore, O tiger among men, accomplish by your own acts that which destiny pointeth at. Men of intelligence, acting with deliberation, always obtain good fruits; it behoveth thee, therefore, O king, to exert thyself. The fruits thou wouldst obtain are distinctly visible. Thou wouldst really obtain accomplished and agreeable progeny.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न देहनाशदिंद पितृगळू कूड नाशहॊंदुत्तारॆ ऎंदु निश्चय. मक्कळन्नु पडॆयलोसुगवे नरोत्तमरु जन्मताळुत्तारॆ.
+
+नन्न तंदॆय क्षेत्रदल्लि नानु हेगॆ महात्मनिंद हुट्टिदॆनो अदे रीति नन्न क्षेत्रदल्लियू मक्कळन्नु हेगॆ पडॆयबहुदु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इह तस्मात् प्रजाहेतोः प्रजायन्ते नरोत्तमाः।  
@@ -635,6 +704,11 @@ I would ask you, should children be begotten in my soil (upon my wives) as I mys
 "Vaisampayana continued, 'Hearing these words of the ascetics, Pandu, remembering the loss of his procreative powers owing to the curse of the deer, began to reflect deeply.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तापसरु हेळिदरु: “धर्मात्म! अनघ! निनगॆ देवोपम सुंदर मक्कळागुत्तारॆंदु नम्म दिव्य दृष्टियिंद तिळिदिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्ति वै तव धर्मात्मन् विद्मो देवोपमं शुभम् ॥ २३ ॥  
@@ -671,6 +745,13 @@ _ऋषि बोले—_ धर्मात्मा नरेश! तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! तन्न कर्मगळिंद तंदुकॊंड दैवादिष्ट कष्टदल्लियू बुद्धिवंत मनुष्यनु उत्तम फलवन्नु हुडुकुत्तानॆ.
+
+मगू! काणुत्तिरुव आ फलक्कागि नीनु प्रयत्न माडले बेकु. गुणसंपन्न मक्कळन्नु पडॆदु नीनु संतोषवन्नु हॊंदुत्तीयॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्लिष्टं फलमव्यग्रो विन्दते बुद्धिमान् नरः।  
@@ -706,6 +787,11 @@ _ऋषि बोले—_ धर्मात्मा नरेश! तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “तपस्विगळ आ मातुगळन्नु केळि, जिंकॆय शापदिंद तानु आ कॆलसवन्नु माडलिक्कागुवुदिल्ल ऎंदु तिळिदिद्द पांडुवु चिंतापरनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -744,6 +830,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And calling his wedded wife the excellent Kunti, unto him, he told her in private, 'Strive thou to raise offspring at this time of distress. The wise expounders of the eternal religion declare that a son, O Kunti, is the cause of virtuous fame in the three worlds. It is said that sacrifices, charitable gifts, ascetic penances, and vows observed most carefully, do not confer religious merit on a sonless man. O thou of sweet smiles, knowing all this, I am certain that as I am sonless, I shall not obtain regions of true felicity. O timid one, wretch that I was and addicted to cruel deeds, as a consequence of the polluted life I led, my power of procreation hath been destroyed by the curse of the deer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु एकांतदल्लि तन्न धर्मपत्नि, यशस्विनी कुंतियल्लि हेळिदनु: “मक्कळन्नु पडॆयुव हलवारु रीतिगळन्नु हेळलागिदॆ. अपत्य ऎंब हॆसरे धर्मसंहितगळल्लि लोकगळल्लि नडॆदुकॊंडु बरुत्तिदॆ. कुंति! हीगॆ मॊदलिनिंदरू शाश्वत धर्मवन्नु तिळिद धीररु तिळिदिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मनो मृगशापेन जानन्नुपहतां क्रियाम्।  
@@ -771,6 +862,11 @@ And calling his wedded wife the excellent Kunti, unto him, he told her in privat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तानागिये दानवागि कॊट्टिद्दुदु, तपिसिद तपस्सु, तानागिये अनुष्ठानगॊळिसिकॊंड नियमगळु, इवॆल्लवू मक्कळिल्लदवनन्नु पावनगॊळिसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -815,6 +911,11 @@ And calling his wedded wife the excellent Kunti, unto him, he told her in privat
 The religious institutes mention six kinds of sons that are heirs and kinsmen, and six other kinds that are not heirs but kinsmen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवॆल्लवन्नू तिळिद नानु मुंदिनदन्नु योचिसुत्तिद्देनॆ. शुचिस्मिते! मक्कळिल्लदवनु शुभ लोकगळन्नु हॊंदुवुदिल्ल ऎंदु चिंतिसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहमेवं विदित्वैतत् प्रपश्यामि शुचिस्मिते।  
@@ -840,6 +941,11 @@ The religious institutes mention six kinds of sons that are heirs and kinsmen, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नाने माडिद कर्मदिंद जिंकॆय शापक्कॊळगागि मक्कळन्नु पडॆयुव शक्तियन्नु कळॆदुकॊंडिद्देनॆ. भीरु! ई रीति क्रूर कर्मदिंद नानु हतनागिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -869,6 +975,11 @@ The religious institutes mention six kinds of sons that are heirs and kinsmen, a
 <details><summary>Ganguli</summary>
 
 I shall speak of them presently.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मदर्शनद प्रकार ऒट्टु आरु प्रकारद पुत्ररु बंधु-दायादिगळु आगबल्लरु मत्तु इन्नु आरु प्रकारद पुत्ररु बंधु दयादिगळु ऎन्निसिकॊळ्ळलाररु. पृथे! अवुगळ कुरितु हेळुत्तेनॆ केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -909,6 +1020,11 @@ I shall speak of them presently.
 O Pritha, listen to me. They are: 1st, the son begotten by one's own self upon his wedded wife; 2nd, the son begotten upon one's wife by an accomplished person from motives of kindness; 3rd, the son begotten upon one's wife by a person for pecuniary consideration; 4th, the son begotten upon the wife after the husband's death; 5th, the maiden-born son; 6th, the son born of an unchaste wife; 7th, the son given; 8th, the son bought for a consideration; 9th, the son self-given; 10th, the son received with a pregnant bride; 11th, the brother's son; and 12th, the son begotten upon a wife of lower caste. On failure of offspring of a prior class, the mother should desire to have offspring of the next class. In times of distress, men solicit offspring from accomplished younger brothers. The self-born Manu hath said that men failing to have legitimate offspring of their own may have offspring begotten upon their wives by others, for sons confer the highest religious merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तनगे हुट्टिद, बेरॆयवरु कॊट्ट, क्रयक्कॆ खरीदिसिद, तन्न विधवॆयल्लि हुट्टिद, विवाहक्कॆ मॊदले पत्नियल्लि हुट्टिद मत्तु वेश्यॆयल्लि हुट्टिद मगनु बंधु दायादियागबल्लनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयंजातः प्रणीतश्च तत्समः पुत्रिकासुतः।  
@@ -939,6 +1055,11 @@ O Pritha, listen to me. They are: 1st, the son begotten by one's own self upon h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बेरॆयवरिगॆ कॊट्ट, मारिद, कृत्रिमवागि हुट्टिद, तानागिये हुट्टिद, गॊत्तिल्लदवनिगॆ हुट्टिद, हीनयोनियल्लि हुट्टिद मगनु बंधु दायादि ऎन्निसिकॊळ्ळलार.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दत्तः क्रीतः कृत्रिमश्च उपगच्छेत् स्वयं च यः।  
@@ -967,6 +1088,11 @@ O Pritha, listen to me. They are: 1st, the son begotten by one's own self upon h
 <details><summary>Ganguli</summary>
 
 Therefore, O Kunti, being destitute myself of the power of procreation, I command thee to raise good offspring through some person who is either equal or superior to me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलिनिंद प्रारंभिसि कॊनॆयवरॆगॆ मक्कळन्नु पडॆयलु प्रयत्निसबेकु. पुत्ररन्नु पडॆयलु बयसिदवरु उत्तम मत्तु श्रेष्ठरिंद पुत्ररन्नु पडॆयबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1005,6 +1131,11 @@ Therefore, O Kunti, being destitute myself of the power of procreation, I comman
 O Kunti, listen to the history of the daughter of Saradandayana who was appointed by her lord to raise offspring. That warrior-dame, when her monthly season arrived, bathed duly and in the night went out and waited on a spot where four roads met. She did not wait long when a Brahmana crowned with ascetic success came there. The daughter of Saradandayana solicited him for offspring.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथा! स्वायंभु मनुवु हेळिदंतॆ साधुगळु तम्म वीर्यदिंद हुट्टदिद्दरू मक्कळन्नु धर्मफलदायकरॆंदू श्रेष्ठरॆंदू तिळियुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपत्यं धर्मफलदं श्रेष्ठं विन्दन्ति मानवाः।  
@@ -1041,6 +1172,11 @@ O Kunti, listen to the history of the daughter of Saradandayana who was appointe
 After pouring libations of clarified butter on the fire (in the performance of the sacrifice known by the name of Punsavana) she brought forth three sons that were mighty car-warriors and of whom Durjaya was the eldest, begotten upon her by that Brahmana. O thou of good fortune, do thou follow that warrior-dame's example at my command, and speedily raise offspring out of the seed of some Brahmana of high ascetic merit.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद स्वयं मक्कळन्नु पडॆयलु अशक्यनाद नानु नन्न यशस्विनि पत्नियाद निन्नन्नु इंदु कळुहिसुत्तिद्देनॆ. नन्न सरिसमनाद अथवा ननगिंथलू श्रेष्ठनाद यारिंदलादरू ननगॆ ऒंदु मगुवन्नु पडॆदुकॊंडु बा.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् प्रहेष्याम्यद्य त्वां हीनः प्रजननात् स्वयम्।  
@@ -1072,6 +1208,11 @@ After pouring libations of clarified butter on the fire (in the performance of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कुंति! हिरियरिंद मक्कळन्नु पडॆयलु नियुक्तगॊंड आ वीरपत्नि शारदंडायनिय कथॆयन्नु केळु.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 श्रुणु कुन्ति कथामेतां शारदण्डायिनीं प्रति।  
@@ -1091,6 +1232,11 @@ After pouring libations of clarified butter on the fire (in the performance of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुंति! अवळु स्नातळागि रात्रियल्लि नाल्कु रस्तॆगळु कूडुवल्लि ऒंदु हूवन्नित्तु ओर्व सिद्ध द्विजनन्नु वरिसिदळु. मगनिगागि अग्नियल्लि आहुति कर्मगळन्नु पूरैसि अवळु अवन जॊतॆ वासिसिदळु. अवनु अवळल्लि दुर्जयने मॊदलाद मूरु महारथिगळन्नु पडॆदनु.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -1127,6 +1273,11 @@ After pouring libations of clarified butter on the fire (in the performance of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कल्याणि! नीनू कूड हागॆ नन्न अप्पणॆयंतॆ तपस्सिनल्लि अत्युत्तम ब्राह्मणनिंद इंदु बेगने मगनन्नु पडॆयबेकु.””
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 तथा त्वमपि कल्याणि ब्रह्मणात्तपसाधिकात्।  
@@ -1140,6 +1291,11 @@ After pouring libations of clarified butter on the fire (in the performance of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि पांडुपृथासंवाद ऎन्नुव नूराहन्नॊंदनॆय अध्यायवु.
+</details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>
 

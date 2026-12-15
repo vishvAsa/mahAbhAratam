@@ -18,6 +18,11 @@ title_full = "007 शापसे कुपित हुए अग्निद�
 
 शापसे कुपित हुए अग्निदेवका अदृश्य होना और ब्रह्माजीका उनके शापको संकुचित करके उन्हें प्रसन्न करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कोपगॊंड अग्नियु ऎल्ल कर्मगळिंद तन्नन्नु हिंतॆगॆदुकॊंडिदुदु (1-14). देवतॆगळ ऒत्तायद मेरॆगॆ ब्रह्मनु अग्निगॆ शापवन्नु स्वीकरिसलु हेळुवुदु (15-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "007 शापसे कुपित हुए अग्निद�
 (Pauloma Parva continued)
 
 "Sauti said, 'the god of fire enraged at the curse of Bhrigu, thus addressed the Rishi, 'What meaneth this rashness, O Brahmana, that thou hast displayed towards me? What transgression can be imputed to me who was labouring to do justice and speak the truth impartially?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “भृगुविनिंद शपितनाद वह्नियु कोपदिंद हेळिदनु: “ब्राह्मण! नन्न विरुद्ध एकॆ ई साहस कार्यवन्नॆसगिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _उग्रश्रवाजी कहते हैं—_ महर्षि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्यवन्नु हेळु ऎंदु केळिकॊंडाग धर्मदल्लि नडॆदु सत्यवन्नु नुडिद नानु याव व्यभिचार्यवन्नु माडिद्देनॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -101,6 +116,11 @@ _उग्रश्रवाजी कहते हैं—_ महर्षि
 Being asked I gave the true answer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎदिरु साक्षियागिद्दवनु साक्षियन्नु केळिदाग तिळिदिद्दुदन्नु बिट्टु अन्यथा हेळिदरॆ अवनु तन्न पूर्वजरन्नु मत्तु तन्न मुंदिन कुलवन्नु - ऎरडन्नू एळु पीळिगॆगळवरॆगॆ - नाशमाडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृष्टो हि साक्षी यः साक्ष्यं जानानोऽप्यन्यथा वदेत्।  
@@ -120,6 +140,11 @@ Being asked I gave the true answer.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+केळिदाग तिळिदुद्ददन्नु हेळदे इद्द तत्वज्ञनू कूड  इदे रीतिय पापवन्नु हॊंदुत्तानॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -146,6 +171,11 @@ Being asked I gave the true answer.
 A witness who when interrogated about a fact of which he hath knowledge, representeth otherwise than it is, ruineth his ancestors and descendants both to the seventh generation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानू कूड निन्नन्नु शपिसबहुदु. आदरॆ नानु ब्राह्मणरन्नु आदरिसुत्तेनॆ. इवॆल्लवू निनगॆ मॊदले तिळिदिद्दरू निनगॆ व्यक्तपडिसलु हेळुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्तोऽहमपि शप्तुं त्वां मान्यास्तु ब्राह्मणा मम।  
@@ -169,6 +199,11 @@ A witness who when interrogated about a fact of which he hath knowledge, represe
 <details><summary>Ganguli</summary>
 
 He, too, who, being fully cognisant of all the particulars of an affair, doth not disclose what he knoweth, when asked, is undoubtedly stained with guilt. I can also curse thee, but Brahmanas are held by me in high respect.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+योगदिंद नन्नन्नु नाने बहुदात्मनन्नागि माडिकॊंडु अग्निहोत्र, सत्र, क्रिय मत्तु मखगळागिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -199,6 +234,11 @@ He, too, who, being fully cognisant of all the particulars of an affair, doth no
 <details><summary>Ganguli</summary>
 
 Although these are known to thee, O Brahmana, I will yet speak of them, so please attend! Having, by ascetic power, multiplied myself, I am present in various forms, in places of the daily homa, at sacrifices extending for years, in places where holy rites are performed (such as marriage, etc.), and at other sacrifices. With the butter that is poured upon my flame according to the injunctions prescribed in the Vedas, the Devas and the Pitris are appeased. The Devas are the waters; the Pitris are also the waters.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदोक्त विधानगळिंद नन्नल्लि हविस्सन्नु सुरिदाग देवतॆगळु मत्तु पितृगळु तृप्तरागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -232,6 +272,11 @@ Although these are known to thee, O Brahmana, I will yet speak of them, so pleas
 The Devas have with the Pitris an equal right to the sacrifices called Darshas and Purnamasas. The Devas therefore are the Pitris and the Pitris, the Devas. They are identical beings, worshipped together and also separately at the changes of the moon. The Devas and the Pitris eat what is poured upon me. I am therefore called the mouth of the Devas and the Pitris.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व देवगणगळु नीरु मत्तु पितृगणगळू कूड नीरु. देव मत्तु पितृगळु क्रमवागि पूर्णिम मत्तु अमवास्यॆगळल्लि काणिसिकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आपो देवगणाः सर्वे आपः पितृगणास्तथा।  
@@ -260,6 +305,11 @@ The Devas have with the Pitris an equal right to the sacrifices called Darshas a
 <details><summary>Ganguli</summary>
 
 At the new moon the Pitris, and at the full moon the Devas, are fed through my mouth, eating of the clarified butter that is poured on me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळे पितृगळु मत्तु पितृगळे देवतॆगळु. ऒंदाद अवरीर्वरन्नू चंद्रमान मासद पर्वगळॆरडल्लि पूजिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -293,6 +343,11 @@ At the new moon the Pitris, and at the full moon the Devas, are fed through my m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆ-पितृगळीर्वरू नन्न मूलकवे तिन्नुत्तारॆ. आदुदरिंद मूरू लोकगळल्लि नन्नन्नु देव-पितृगळ बायियॆंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवताः पितरश्चैव भुञ्जते मयि यद् हुतम्।  
@@ -323,6 +378,11 @@ At the new moon the Pitris, and at the full moon the Devas, are fed through my m
 <details><summary>Ganguli</summary>
 
 Being, as I am, their mouth, how am I to be an eater of all things (clean and unclean)?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न बायियल्लि हविस्सन्नु हाकुवुदर मूलक अमवास्यॆगळल्लि पितृगळु मत्तु पूर्णिमॆगळल्लि देवतॆगळु ऊट माडुत्तारॆ. केवल अवर बायियागिरुव नानु हेगॆ सर्वभक्षकनागलि?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -370,6 +430,13 @@ Being, as I am, their mouth, how am I to be an eater of all things (clean and un
 "Then Agni, alter reflecting for a while, withdrew himself from all places; from places of the daily homa of the Brahmanas, from all long-extending sacrifices, from places of holy rites, and from other ceremonies. Without their Oms and Vashats, and deprived of their Swadhas and Swahas (sacrificial mantras during offerings), the whole body of creatures became much distressed at the loss of their (sacrificial) fire. The Rishis in great anxiety went to the gods and addressed them thus, 'Ye immaculate beings! The three regions of the universe are confounded at the cessation of their sacrifices and ceremonies in consequence of the loss of fire! Ordain what is to be done in tins matter, so that there may be no loss of time.' Then the Rishis and the gods went together to the presence of Brahma. And they represented to him all about the curse on Agni and the consequent interruption of all ceremonies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वल्प समय योचिसि, वह्नियु द्विजर अग्निहोत्र, यज्ञ, सत्र मत्तु क्रियॆगळॆल्लवुगळिंद तन्नन्नु हिंतॆगॆदुकॊंडनु.
+
+ॐकार, वषट्कार, स्वधा, स्वाहगळिल्लदे कार्यगळॆल्लवू निंतु होगि सर्व प्रजॆगळू दुःखितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिन्तयित्वा ततो वह्निश्चक्रे संहारमात्मनः ॥ १२ ॥  
@@ -414,6 +481,11 @@ _उग्रश्रवाजी कहते हैं—_ महर्षि
 And they said, 'O thou greatly fortunate! Once Agni hath been cursed by Bhrigu for some reason. Indeed, being the mouth of the gods and also the first who eateth of what is offered in sacrifices, the eater also of the sacrificial butter, how will Agni be reduced to the condition of one who eateth of all things promiscuously?' And the creator of the universe hearing these words of theirs summoned Agni to his presence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग उद्विग्नराद ऎल्ल ऋषिगळु देवतॆगळ बळि होगि हेळिदरु: “अनघरे! अग्निनाशदिंद क्रियाभ्रंशवागि मूरू लोकगळू भ्रांतवागिवॆ. आदुदरिंद तडॆमाडदे उचित कार्यवन्नु कैगॊळ्ळि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निनाशात् क्रियाभ्रंशाद् भ्रान्ता लोकास्त्रयोऽनघाः।  
@@ -445,6 +517,11 @@ And they said, 'O thou greatly fortunate! Once Agni hath been cursed by Bhrigu f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग ऋषिगळु मत्तु देवतॆगळु ब्रह्मनल्लिगॆ होगि अग्निगॆ बंद शाप मत्तु अवनु तन्न क्रियॆगळन्नु निल्लिसिद्दुदन्नु निवेदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथर्षयश्च देवाश्च ब्रह्माणमुपगम्य तु।  
@@ -471,6 +548,11 @@ And they said, 'O thou greatly fortunate! Once Agni hath been cursed by Bhrigu f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“महाभाग! कारणांतरदिंद भृगुवु अग्नियन्नु शपिसिदनु. देवमुखनाद, यज्ञगळल्लि अग्रभुक्तनाद अग्नियु हेगॆ सर्वलोकदल्लि सर्वभक्षकनागलु साध्य?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -507,6 +589,15 @@ And they said, 'O thou greatly fortunate! Once Agni hath been cursed by Bhrigu f
 <details><summary>Ganguli</summary>
 
 And Brahma addressed Agni, the creator of all and eternal as himself, in these gentle words, 'Thou art the creator of the worlds and thou art their destroyer!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर आ मातुगळन्नु केळिद लोककृतनु अग्नियन्नु करॆयिसि आ भूतभावन अव्ययनिगॆ ई मृदु मातुगळन्नु हेळिदनु:
+
+“ई सर्व लोकगळ कर्तनू नीनु. अंतनू नीनु. नीनु मूरू लोकगळन्नू, क्रियॆगळन्नू नडॆसुत्तीयॆ.
+
+सर्वेश्वर हुताशन! नीनु हेगॆ ई रीति मूढनागलु साध्य? लोकद सर्वभूतगळल्लि नॆलसिरुव नीनु पवित्र.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -551,6 +642,11 @@ And Brahma addressed Agni, the creator of all and eternal as himself, in these g
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न सर्व शरीरवु सर्वभक्षकवागुवुदिल्ल. निन्न अधोमुख ज्वालॆगळु मात्र सर्ववन्नू भक्षिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वं सर्वशरीरेण सर्वभक्षत्वमेष्यसि।  
@@ -583,6 +679,15 @@ And Brahma addressed Agni, the creator of all and eternal as himself, in these g
 <details><summary>Ganguli</summary>
 
 Thou preserves! the three worlds and thou art the promoter of all sacrifices and ceremonies! Therefore behave thyself so that ceremonies be not interrupted. And, O thou eater of the sacrificial butter, why dost thou act so foolishly, being, as thou art, the Lord of all? Thou alone art always pure in the universe and thou art its stay! Thou shall not, with all thy body, be reduced to the state of one who eateth of all things promiscuously. O thou of flames, the flame that is in thy viler parts shall alone eat of all things alike. The body of thine which eateth of flesh (being in the stomach of all carnivorous animals) shall also eat of all things promiscuously. And as every thing touched by the sun's rays becometh pure, so shall everything be pure that shall be burnt by thy flames. Thou art, O fire, the supreme energy born of thy own power. Then, O Lord, by that power of thine make the Rishi's curse come true.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यन किरणगळ संपर्कदल्लि बंद सर्ववू हेगॆ शुचियागुत्तवॆयो हागॆ निन्नल्लि दग्धवाद ऎल्लवू शुचियागुत्तवॆ. [^bmr_01_007_7_1]
+
+[^bmr_01_007_7_1]: इदर मॊदलु नीलकंठीयदल्लि ई श्लोकार्धविदॆ: क्रव्यादा च तनुर्या ते सा सर्वं भक्षयिष्यति।   अर्थात्: क्रव्यादा (चिताग्नि) ऎन्नुव निन्न रूपवेनिदॆयो अदु सर्ववन्नु भक्षिसुवंतागुत्तदॆ.
+
+अग्नि! नीनु निन्नदे प्रभावदिंद हुट्टिद महातेजस्सुळ्ळवनु. निन्न ई तेजस्सिनिंद ई शापवु सत्यवागुवहागॆ माडु. निन्न मुखदिंद निन्न मत्तु देवतॆगळ आहुतिगळन्नु स्वीकरिसु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -631,6 +736,11 @@ Thou preserves! the three worlds and thou art the promoter of all sacrifices and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“हीगॆये आगलि” ऎंदु पितामहनिगॆ उत्तरिसि वह्नियु देव परमेष्ठिय आज्ञॆयन्नु परिपालिसलु मुंदादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमस्त्विति तं वह्निः प्रत्युवाच पितामहम्।  
@@ -654,6 +764,11 @@ _उग्रश्रवाजी कहते हैं—_ यह सुन�
 <details><summary>Ganguli</summary>
 
 Continue to 'receive thy own portion and that of the gods, offered at thy mouth.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देव ऋषिगळु कूड मुदितरागि हिंदिरुगिदरु. ऋषिगळु मत्तु सर्वरू हिंदिनंतॆ क्रियॆगळल्लि मग्नरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -681,6 +796,11 @@ Continue to 'receive thy own portion and that of the gods, offered at thy mouth.
 'Sauti continued, 'Then Agni replied to the Grandfather, 'So be it.' And he then went away to obey the command of the supreme Lord. The gods and the Rishis also returned in delight to the place whence they had come. And the Rishis began to perform as before their ceremonies and sacrifices. And the gods in heaven and all creatures of the world rejoiced exceedingly. And Agni too rejoiced in that he was free from the prospect of sin.
 
 "Thus, O possessor of the six attributes, had Agni been cursed in the days of yore by Bhrigu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वर्गदल्लि देवतॆगळु मत्तु भूमियल्लि सर्व भूतगळु हर्षितरादरु मत्तु अग्नियू हतकल्मशनागि परम संतसवन्नु हॊंदिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -716,6 +836,11 @@ And such is the ancient history connected with the destruction of the Rakshasa, 
 Thus endeth the seventh section of the Pauloma Parva of the Adi Parva of the blessed Mahabharata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्निगॆ शाप बंदिदुदर, पुलोमन विनाशद मत्तु च्यवनन जन्मद कुरिताद हिंदॆ नडॆद इतिहासविदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स भगवाञ्छापं लेभेऽग्निर्भृगुतः पुरा।  
@@ -726,6 +851,11 @@ Thus endeth the seventh section of the Pauloma Parva of the Adi Parva of the ble
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार पूर्वकालमें भगवान् अग्निदेवको महर्षि भृगुसे शाप प्राप्त हुआ था। यही अग्निशापसम्बन्धी प्राचीन इतिहास है। पुलोमा राक्षसके विनाश और च्यवन मुनिके जन्मका वृत्तान्त भी यही है॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि पौलोमपर्वदल्लि अग्निशापमोचनवॆंब एळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

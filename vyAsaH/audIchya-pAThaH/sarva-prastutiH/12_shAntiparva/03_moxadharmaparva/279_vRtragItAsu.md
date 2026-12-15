@@ -14,6 +14,11 @@ title_full = "279 ब्रह्मकी प्राप्तिका उप
 
 ब्रह्मकी प्राप्तिका उपाय तथा उस विषयमें वृत्र-शुक्र-संवादक आरम्भ
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्रह्मप्राप्तिगॆ उपाय; वृत्र-शुक्रर संवाद (1-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "279 ब्रह्मकी प्राप्तिका उप
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'All men speak of ourselves as highly fortunate.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “ऎल्ल जनरू नम्मन्नु “धन्यरु! धन्यरु!” ऎंदु हेळुत्तारॆ. आदरॆ नमगिंतलू हॆच्चु दुःखितरादवरु ई प्रपंचदल्लि बेरॆ यारू इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -63,6 +73,11 @@ In truth, however, there is no person more wretched than ourselves. Though honou
 "Bhishma said, 'Everything, O great monarch, hath an end. Everything hath bounds assigned to it. Even rebirth, it is well-known, hath an end. In this world there is nothing that is, immutable. Thou thinkest, O king, that this (viz., the affluence with which thou art invested is a fault). That it is not so is not true, in regard to our present topic of disquisition. Ye, however, are conversant with virtue, and have readiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुसत्तम! पितामह! देवतॆगळिंद मनुष्य जातियन्नु पडॆदुकॊंडरू लोक सन्मानितराद नावु दुःखगळन्नु अनुभविसुत्तिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकसम्भावितैर्दुःखं यत् प्राप्तं कुरुसत्तम।  
@@ -82,6 +97,11 @@ In truth, however, there is no person more wretched than ourselves. Though honou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुसत्तम! दुःखसंज्ञकवागिरुव संन्यासवन्नु नावु ऎंदु कैगॊळ्ळुत्तेवॆ? ई शरीरधारणॆये दुःखकरवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -108,6 +128,19 @@ In truth, however, there is no person more wretched than ourselves. Though honou
 <details><summary>Ganguli</summary>
 
 It is certain, therefore, that ye shall attain to the end of your sorrow, (viz., Emancipation) in time. Jiva equipped with body, O king, is not the author of his merits and demerits (or their fruits as represented by happiness and misery). On the other hand, he becomes enveloped by the Darkness (of Ignorance having attachment and aversion for its essence) that is born of his merits and demerits. As the wind impregnated with dust of antimony once again seizes the efflorescence of realgar and (though itself destitute of colour) assumes the hues of the substances which it has seized and tinges the different points of the compass (which represent its own hueless progenitor, viz., space), after the same manner, Jiva, though himself colourless, assumes a hue in consequence of being enveloped by Darkness and variegated by the fruits of action, and travels from body to body (making his own stainless and immutable progenitor appear as stained and changeful). When Jiva succeeds in dispelling by means of Knowledge, the Darkness that invests him in consequence of Ignorance, then Immutable Brahma becomes displayed (in all His glory). The Sages say that reversion to Immutable Brahma is incapable of being achieved by Acts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रपितामह! हदिनेळु तत्त्वगळिंदलू[^bmr_12_270_270_1], संसारक्कॆ हेतुगळाद ऐदरिंदलू[^bmr_12_270_270_2], इंद्रियार्थगळिंदलू[^bmr_12_270_270_3] मत्तु ऎंटु तत्त्वगळिंदलू[^bmr_12_270_270_4] विमुक्तराद संशितव्रत मुनिगळु पुनः जन्मवन्नु हॊंदुवुदिल्ल. परंतप! यावाग नावु राज्यवन्नु तॊरॆयबल्लॆवु?”
+
+[^bmr_12_270_270_1]: ऐदु ज्ञानेंद्रियगळु, ऐदु कर्मेंद्रियगळु, ऐदु प्राणगळु, मनस्सु मत्तु बुद्धि इवु हदिनेळु हेतुगळु (भारत दर्शन).
+
+[^bmr_12_270_270_2]: काम, क्रोध, लोभ, भय मत्तु स्वप्न (भारत दर्शन).
+
+[^bmr_12_270_270_3]: शब्द, स्पर्श, रूप, रस मत्तु गंध (भारत दर्शन).
+
+[^bmr_12_270_270_4]: पंचमहाभूतगळु, अविद्यॆ, अहंभाव मत्तु कर्मगळॆंब ऎंटु तत्त्वगळु (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -137,6 +170,11 @@ It is certain, therefore, that ye shall attain to the end of your sorrow, (viz.,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “महाराज! दुःखवु अनंतवल्ल. अंत्यवुळ्ळद्दु. प्रपंचदल्लिरुव ऎल्लवू संख्यॆय मितियल्लिये इवॆ. असंख्यातवॆन्नुवुदु यावुदू इल्ल. पुनर्जन्मवू नश्वरवॆंदु प्रसिद्धवागिदॆ. आदुदरिंद प्रपंचदल्लि यावुदू अचलवागिल्ल; स्थिरवागिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्त्यनन्तं महाराज सर्वं संख्यानगोचरः।  
@@ -160,6 +198,11 @@ _भीष्मजीने कहा—_ महाराज! दुःख अ�
 <details><summary>Ganguli</summary>
 
 Thyself, others in the world, and the deities too, should reverence them that have achieved Emancipation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नीनु पडॆदुकॊंडिरुव ई राज्य-ऐश्वर्यगळु दोषयुक्तवादुदु मत्तु मोक्षक्कॆ प्रतिबंधकवादुदु ऎंदु भाविसुवुदु उचितवल्ल. धर्मज्ञ! निम्म प्रयत्न मत्तु कालगतियिंदागि नीवु मोक्षपदवन्नु हॊंदुत्तीरि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -193,6 +236,13 @@ Thyself, others in the world, and the deities too, should reverence them that ha
 All the great Rishis never desist from culture of Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपते! ई देहदल्लि आत्मने सततवू पुण्यपापगळ ईशनु. आदरॆ हॆच्चागुव तमस्सु अदर दृष्टियन्नु मंजुमाडुत्तदॆ. [^bmr_12_270_270_5]
+
+[^bmr_12_270_270_5]: नेशेऽयं (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेशेऽयं सततं देही नृपते पुण्यपापयोः।  
@@ -220,6 +270,11 @@ All the great Rishis never desist from culture of Brahma.
 In this connection is cited that discourse which was sung (by the preceptor of the Daityas) in days of old. Listen, O monarch, with undivided attention to the course of conduct that was followed by the Daitya Vritra after he became divested of all his prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हॊगॆयिंद आवृतवागि काडिगॆय समूहदंतॆ काणुव गाळियु मणिशिलॆय धूळिनॊडनॆ बॆरतु कॆंपागि ऎल्लदिक्कुगळन्नू कॆंपागिसुवंतॆ, स्वभावतः वर्णविहीननाद जीवात्मनु कर्मफलगळिंद रंजितनागि अज्ञानदिंद आवृतनागि बेरॆ बेरॆ वर्णगळन्नु तळॆदु देहगळल्लि संचरिसुत्तिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाञ्जनमयो वायुः पुनर्मानःशिलं रजः।  
@@ -242,6 +297,11 @@ In this connection is cited that discourse which was sung (by the preceptor of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जंतुवु ज्ञानद मूलक अज्ञानजनितवाद तमस्सन्नु यावाग कळॆदुकॊळ्ळुत्तदॆयो आग अदरल्लि सनातन ब्रह्मवु प्रकाशिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानेन हि यदा जन्तुरज्ञानप्रभवं तमः।  
@@ -263,6 +323,13 @@ In this connection is cited that discourse which was sung (by the preceptor of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कर्मगळिंद इदु साध्यविल्लवॆंदु मुनिगळु हेळुत्तारॆ. अदक्कागि देवतॆगळू मुक्तरादवरन्नु उपासिसुत्तारॆ. नीनू हागॆये माडबेकु. महर्षिसंघगळू आ शांतियन्नु पडॆदिरुवुदिल्ल. [^bmr_12_270_270_6]
+
+[^bmr_12_270_270_6]: तस्मान्नमस्यामि (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +366,11 @@ In this connection is cited that discourse which was sung (by the preceptor of t
 Depending only upon his intelligence, he did not indulge in sorrow, in the midst of his enemies, although he was deprived of sovereignty, O Bharata!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! ई विषयदल्लि दैत्य वृत्रनु ऐश्वर्यभ्रष्टनागि हेळिद पुरातन गीतॆयन्नु एकमनस्कनागि केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन्नर्थे पुरा गीतं शृणुष्वैकमना नृप।  
@@ -332,6 +404,11 @@ Unto Vritra, when in days of old he was reft of sovereignty, (his preceptor) Usa
 [^g12_12_279_2_n3]: The wind has space for its progenitor. Jiva has the stainless and immutable Chit for his progenitor. Like the wind, which is hueless, catching hues from surrounding objects and making its own hueless progenitor look as if it has hues, Jiva also, though in reality stainless, catches stains from Ignorance and Acts and makes his own progenitor, the stainless and immutable Chit, display stains of every kind. This is how the commentator puts the simile, supplying the points that have been omitted in the text.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! हिंदॆ युद्धदल्लि सोतु राज्यवन्नु कळॆदुकॊंडु असहायकनागि ऐश्वर्यभ्रष्टनागिद्द वृत्रनु केवल बुद्धियन्नु उपयोगिसि शत्रुमध्यदल्लि शोकिसलिल्ल. आग उशनसनु अवनन्नु प्रश्निसिदनु: “दानव! इंदु पराजितनागिद्दरू निनगॆ एकॆ व्यथॆयागुत्तिल्ल?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रष्टैश्वर्यं पुरा वृत्रमुशना वाक्यमब्रवीत्।  
@@ -356,6 +433,11 @@ Unto Vritra, when in days of old he was reft of sovereignty, (his preceptor) Usa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वृत्रनु हेळिदनु: “सत्य मत्तु तपस्सिनिंद नानु संक्षयद कुरितु तिळिदिद्देनॆ. भूतगळ आगु-होगुगळ कुरितु नानु हर्षिसुवुदू इल्ल, शोकिसुवुदू इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -384,6 +466,13 @@ _वृत्रासुरने कहा—_ ब्रह्मन्! म�
 [^g12_12_279_2_n4]: These aphorisms are very abstruse. What is meant by saying that the attainment of Brahma does not depend upon Acts is this: Acts are terminable. Their consequences also are terminable. Acts, therefore, can never be the means by which Brahma can be attained, for Brahma is interminable and eternal, not like the felicity of heaven which is changeful. The only means by which Jiva may revert to Brahma is by dispelling Ignorance through Knowledge; or, as the Upanishads declare, one attains to it as one gets one's forgotten necklace of gold, which all the while is on the neck though sought for with assiduity everywhere. K.P. Singha misunderstands it completely. What is meant by the direction about reverencing persons who have attained to Brahma is this: the existence of Brahma and the possibility of Jiva's reverting to that Immutable status are matters that depend upon the conception of such men. Brahma, again, is so difficult to keep, that the great sages never desist for a moment from the culture that is necessary for its retention.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालसंचोदित जीवगळु नरकदल्लि अस्वतंत्ररागि मुळुगिरुत्तवॆ. मनीषिणरु ऎल्लरू स्वर्गक्कॆ होगुत्तारॆ ऎंदु कॆलवरु हेळुत्तारॆ. [^bmr_12_270_270_7]
+
+[^bmr_12_270_270_7]: परितुष्टानि (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालसंचोदिता जीवा मज्जन्ति नरकेऽवशाः।  
@@ -403,6 +492,11 @@ _वृत्रासुरने कहा—_ ब्रह्मन्! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ कालचोदित जीवगळु लॆक्कमाडि निर्दिष्टकालगळ वरॆगॆ अल्लिद्दु आ कालावधियु मुगिद नंतर पुनः पुनः हुट्टुत्तिरुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +523,13 @@ _वृत्रासुरने कहा—_ ब्रह्मन्! म�
 "Vritra said, 'Without doubt, having understood, by the aid of truth and penances, the advent and departure of all living creatures, I have ceased to indulge in either grief or joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालबंधनदिंद बंधितराद अस्वतंत्र जीवगळु सहस्रारु तिर्यग्योनिगळल्लि हुट्टि मत्तु नरकक्कू होगि अवधियु मुगिद नंतर अल्लिंद हॊरबरुत्तवॆ. [^bmr_12_270_270_8]
+
+[^bmr_12_270_270_8]: कामबंधनबंधनाः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिर्यग्योनिसहस्राणि गत्वा नरकमेव च।  
@@ -448,6 +549,11 @@ _वृत्रासुरने कहा—_ ब्रह्मन्! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ जीविगळु संसारचक्रदल्लि बिद्दिरुवुदन्नु नानु नोडिद्देनॆ. कर्मवु हेगो हागॆ लाभ ऎंदु शास्त्रनिदर्शनविदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -474,6 +580,11 @@ _वृत्रासुरने कहा—_ ब्रह्मन्! म�
 Urged by Time creatures sink helplessly in hell. Some again, the sages say, go to heaven. All these pass their time in contentment. Passing their allotted periods in heaven and hell, and with some portion of their merits and demerits unexhausted (by enjoyment and suffering), they repeatedly take birth, impelled by Time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुख-दुःख मत्तु प्रिय-द्वेशगळल्लि अवर पूर्वनडतॆगळिगनुगुणवागि जीवगळु तिर्यग्योनि, नरक, मनुष्यत्व मत्तु देवत्वगळन्नु पडॆदुकॊळ्ळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिर्यग् गच्छन्ति नरकं मानुष्यं दैवमेव च।  
@@ -497,6 +608,11 @@ Urged by Time creatures sink helplessly in hell. Some again, the sages say, go t
 <details><summary>Ganguli</summary>
 
 Chained by the bonds of Desire, creatures pass through myriads of intermediate life and fall helplessly into hell. I have seen that creatures come and go even thus. The lesson inculcated in the Scriptures is that one's acquisitions correspond with one's acts. Creatures take birth as men or as intermediate animals or as gods and go to hell.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृतांत यमन कट्टळॆयंतॆ ऎल्ल लोकगळु नडॆयुत्तवॆ. सर्वभूतगळू सर्वदा ऎल्लरू होद मार्गगळल्लिये होगुत्तवॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -529,6 +645,13 @@ Having acted in lives, that are past in such a way as to deserve them, all creat
 [^g12_12_279_3_n2]: i.e., if righteous, one attains to happiness; if otherwise, to the reverse.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “कालसंख्यॆगळन्नु ऎणिसुत्तिद्द, सृष्टिस्थितिपरायणनागि मातनाडुत्तिद्द अवनिगॆ भगवान् उशनसनु हेळिदनु: “अय्या! एकॆ ई भयंकर दुष्ट प्रलापवन्नु माडुत्तिद्दीयॆ?” [^bmr_12_270_270_9]
+
+[^bmr_12_270_270_9]: धीमान्दुष्टप्रलापांस्त्वं (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालसंख्यानसंख्यातं सृष्टिस्थितिपरायणम् ।  
@@ -554,6 +677,11 @@ Having acted in lives, that are past in such a way as to deserve them, all creat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वृत्रनु हेळिदनु: “हिंदॆ नानु लुब्धनागि यज्ञगळन्नु माडिद्दुदन्नु मत्तु महा तपस्सन्नु तपिसिद्दुदन्नु नीवु मत्तु अन्य मनीषिणरु प्रत्यक्षवागि नोडिद्दीरि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -582,6 +710,11 @@ _वृत्रासुरने कहा—_ ब्रह्मन्! आ�
 [^g12_12_279_3_n3]: Verse 21 and the first line of 22 are grammatically connected.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न तेजस्सिनिंद मूरु लोकगळन्नू आक्रमिसि भूतगळल्लिद्द गंधगळन्नू विविध रसगळन्नू हीरि वर्धिसिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धानादाय भूतानां रसांश्च विविधानपि।  
@@ -605,6 +738,11 @@ _वृत्रासुरने कहा—_ ब्रह्मन्! आ�
 <details><summary>Ganguli</summary>
 
 "Vritra said, 'The severe penances which I underwent from greed of victory are well-known to thee as also to other sages.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ज्वालामालॆगळन्नॆसॆयुत्ता नन्न सहचररॊंदिगॆ तिरुगाडिदॆनु. सर्वभूतगळिगू अजेयनागिद्द ननगॆ नित्यवू यारिंदलू भयविरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -632,6 +770,11 @@ _वृत्रासुरने कहा—_ ब्रह्मन्! आ�
 Appropriating diverse scents and diverse kinds of tastes that other creatures had for enjoying, I swelled up with my own energy, afflicting the three worlds. Decked with myriads of effulgent rays I used to rove through the skies (on my celestial car), incapable of being defeated by any creature and fearing none. I achieved great prosperity through my penances and lost it again through my own acts. Relying on my fortitude, however, I do not grieve for this change.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवन्! तपस्सिनिंद ऐश्वर्यवन्नु पडॆदु नन्नदे कर्मगळिंद अदन्नु कळॆदुकॊंड नानु धृतियन्नु आश्रयिसि शोकिसुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऐश्वर्यं तपसा प्राप्तं भ्रष्टं तच्च स्वकर्मभिः।  
@@ -655,6 +798,11 @@ Appropriating diverse scents and diverse kinds of tastes that other creatures ha
 <details><summary>Ganguli</summary>
 
 Desirous (in days of yore) of fighting the great Indra, the high-souled ruler of the heavens, I beheld in that battle the illustrious Hari, the puissant Narayana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ महात्म महेंद्रनॊडनॆ युद्धमाडुत्तिद्दाग नानु प्रभु भगवान् हरि नारायणनन्नु नोडिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -682,6 +830,11 @@ Desirous (in days of yore) of fighting the great Indra, the high-souled ruler of
 He who is called Vaikuntha, Purusha, Ananta, Sukla, Vishnu, Sanatana, Munjakesa, Harismasru, and the Grandsire of all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु वैकुंठ. पुरुष. विष्णु. शुक्ल. अनंत. सनातन. मुंजकेश. कंदुबण्णद गड्ड-मीसॆगळुळ्ळवनु. अवनु सर्वभूतगळ पितामहनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैकुण्ठः पुरुषोऽनन्तः शुक्लो विष्णुः सनातनः।  
@@ -707,6 +860,11 @@ He who is called Vaikuntha, Purusha, Ananta, Sukla, Vishnu, Sanatana, Munjakesa,
 Without doubt, there is still a remnant (to be enjoyed by me) of the rewards attaching to that penance represented by a sight of the great Hari.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ नन्न तपस्सिन फलदल्लि स्वल्पवे उळिदुकॊंडिदॆ. आदुदरिंद नानु निम्मिंद कर्मफलगळ कुरितु केळबयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नूनं तु तस्य तपसः सावशेषमिहास्ति वै।  
@@ -726,6 +884,11 @@ Without doubt, there is still a remnant (to be enjoyed by me) of the rewards att
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! याव वर्णदल्लि महदैश्वर्यवु प्रतिष्ठितवागिदॆ? पुनः आ महदैश्वर्यवु हेगॆ कळॆदुहोगुत्तदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -750,6 +913,11 @@ Without doubt, there is still a remnant (to be enjoyed by me) of the rewards att
 <details><summary>Ganguli</summary>
 
 It is in consequence of that unexhausted remnant that I have become desirous of asking thee, O illustrious one, about the fruits of action! Upon which order (of men) hath been established high Brahma prosperity? In what mariner, again, doth high prosperity fall off? From whom do creatures spring and live? Through whom again do they act?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदरिंद भूतगळु जीविसुत्तवॆ मत्तु पुनः पुनः कर्मगळन्नु माडुत्तिरुत्तवॆ? याव परम फलवन्नु पडॆदु जीववु शाश्वतदल्लि नॆलॆसुत्तदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -783,6 +951,11 @@ What is that high Fruit by attaining to which a creature succeeds in living eter
 [^g12_12_279_4_n3]: Penances are meritorious. The very sight of Hari that I obtain was as efficacious as a course of the austerest penances. Of course, in consequence of that and my other penances great have been the rewards that I have enjoyed. It seems, however, that the full measure of rewards has not been reaped; the remnant is to be enjoyed by me now, for I am about to ask thee about the fruits of acts. Sacred and highly auspicious is my enquiry. To make it is, in itself, a reward.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मर्षे! अथवा याव कर्मदिंद अथवा याव ज्ञानदिंद आ फलवन्नु पडॆदुकॊळ्ळबहुदु ऎन्नुवुदन्नु ननगॆ हेळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केन वा कर्मणा शक्यमथ ज्ञानेन केन वा।  
@@ -810,6 +983,11 @@ What is that high Fruit by attaining to which a creature succeeds in living eter
 "Recapitulated by me, O lion among kings, listen with undivided attention, O bull of men, with all thy brothers, to what the sage Usanas then said after he had been thus addressed by that prince of Danavas.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजसिंह! पुरुषर्षभ! अवनु हीगॆ हेळलु मुनियु इदन्नु हेळिदनु. नानु हेळुवुदन्नु सहोदररॊंदिगॆ नीनु अनन्यचित्तनागि केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतीदमुक्तः स मुनिस्तदानीं  
@@ -821,6 +999,11 @@ What is that high Fruit by attaining to which a creature succeeds in living eter
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजसिंह! पुरुषप्रवर युधिष्ठिर! उसके ऐसा प्रश्न करनेपर मुनिवर शुक्राचार्यने उस समय उसे जो उत्तर दिया, उसे मैं बता रहा हूँ, तुम अपने भाइयोंके साथ एकाग्रचित्त होकर सुनो॥३४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि वृत्रगीता ऎन्नुव इन्नूराऎप्पत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

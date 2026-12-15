@@ -14,6 +14,11 @@ title_full = "192 इक्ष्वाकुवंशी परीक्षि�
 
 इक्ष्वाकुवंशी परीक्षित्‌का मण्डूकराजकी कन्यासे विवाह, शल और दलके चरित्र तथा वामदेव मुनिकी महत्ता
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्राह्मणर महाभाग्यद कुरितु हेळबेकॆंदु युधिष्ठिरनु केळिकॊळ्ळलु मार्कंडेयनु वामदेवन चरित्रॆयन्नु प्रारंभिसिदुदु (1-2). इक्ष्वाकु कुलद राज परिक्षितनु बेटॆयाडलु होदाग ओर्व परम रूपवति नारियन्नु कंडु, तनगॆ ऎंदू नीरन्नु तोरिसबारदु ऎंब अवळ नियमक्कॆ ऒप्पिकॊंडु अवळन्नु विवाहवागि अरमनॆगॆ करॆतंदु, नीरिल्लद उद्यानवनदल्लिरिसि रमिसिदुदु (3-24). ऒम्मॆ बायारि नीरिगागि हुडुकाडुवाग हॊंडवॊंदन्नु कंडु अदरॊळगॆ पत्नियॊंदिगॆ इळियलु पत्नियु मेलॆ बरलिल्ल; नीरन्नु बरिदु माडिदरॆ कप्पॆयॊंदु कंडिदुदु; कप्पॆय मेलिन क्रोधदिंद राजनु कप्पॆगळन्नु कॊंदु तंदवरिगॆ बहुमानगळन्नु घोषिसुवुदु (25-30). घोर मंडूकवधॆयु ऎल्लॆल्लियू प्रारंभवादुदु; मंडूकराजनु परिक्षितनल्लि बेडिकॊंडिदुदु; मायवादवळु तन्न मगळु सुशोभनॆये ऎंदु हेळि अवळन्नु राजनिगॆ हिंदिरुगिसिदुदु; राजरन्नु मोसमाडिदुदरिंद अवळल्लि हुट्टुव मक्कळु अब्राह्मणरागुत्तारॆ ऎंदु शपिसुवुदु (31-42). परिक्षितन मग शलनु तन्न सूतनिंद वाम्य कुदुरॆगळ कुरितु केळि, अवुगळन्नु इट्टुकॊंडिद्द वामदेवनिंद, कार्यवाद तक्षणवे तंदु कॊडलु ऒप्पिकॊंडु, तप्पिसिकॊंड जिंकॆयन्नु हिडियलु तॆगॆदुकॊंडु होगुवुदु; आदरॆ ताने इट्टुकॊळ्ळुवुदु (43-54). कुदुरॆगळन्नु हिंदॆपडॆयलु होद वामदेवनिगॆ कॊडदिरलु सिट्टिनिंद वामदेवनु राज शलनन्नु राक्षसर मूलक संहरिसिद्दुदु; इक्ष्वाकुगळु शलन तम्म दलनन्नु अभिषेकिसिद्दुदु (55-69). वामदेवनु दलनिगॆ गरहॊडिसि, अवन मगनन्नु सायिसलु, राजपत्नियु क्षमॆ केळिद्दुदु; वाम्यगळन्नु पडॆदु वामदेवनु हिंदिरुगिदुदु (70-82).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -31,6 +36,11 @@ title_full = "192 इक्ष्वाकुवंशी परीक्षि�
 <details><summary>Ganguli</summary>
 
 Janamejaya said, "It behoveth thee to narrate to me in full the greatness of the Brahmanas even as the mighty ascetic Markandeya had expounded it to the sons of Pandu."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “मत्तॊम्मॆ पांडवनु मार्कंडेयनिगॆ हेळिदनु: “दयविट्टु ब्राह्मणर महा भाग्यद कुरितु हेळबेकु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -67,6 +77,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'The eldest son of Pandu had asked Markandeya saying, 'It behoveth thee to expound to me the greatness of Brahmanas.' Markandeya answered him saying, 'Hear, O king, about the behaviour of Brahmanas in days of old.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग मार्कंडेयुनु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाचष्ट मार्कण्डेयोऽपूर्वमिदं श्रूयतां ब्राह्मणानां चरितम् ॥ २ ॥
@@ -92,6 +107,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 'Thou wilt never make me cast my eyes on water', and the king saying, 'So be it,' married her, and king Parikshit having married her sported (with her) in great joy, and sat with her in silence, and while the king was staying there, his troops reached the spot, and those troops beholding the monarch stood surrounding him, and cheered by the presence of troops, the king entered a handsome vehicle accompanied by his (newly) wedded wife.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अयोध्यॆय इक्ष्वाकुकुलोत्पन्ननाद परिक्षित ऎंब हॆसरिन राजनु बेटॆगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ‘अयोध्यायामिक्ष्वाकुकुलोद्वहः पार्थिवः परिक्षिन्नाम मृगयामगमत् ॥ ३ ॥
@@ -109,6 +129,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु ऒंदु कुदुरॆय मेलॆ कुळितु जिंकॆयॊंदन्नु अरसलु जिंकॆयु अवनन्नु बहुदूर कॊंडॊय्यितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +158,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And having arrived at his capital he began to live with her in privacy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग दारियल्लि अवनु तुंबा आयासगॊंडु हसिवु बायारिकॆगळिंद बळलि मरगळिद्द यावुदो ऒंदु दट्ट प्रदेशवन्नु कंडनु. अदन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अध्वनि जातश्रमः क्षुत्तृष्णाभिभूतश्चैकस्मिन् देशे नीलं गहनं वनखण्डमपश्यत् ॥ ५ ॥
@@ -150,6 +180,11 @@ And having arrived at his capital he began to live with her in privacy.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ वनकूटद मध्यॆ अतीव रमणीयवाद सरोवरवन्नु नोडि अवनु मत्तु कुदुरॆगळु अदरल्लि मुळुगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,6 +207,11 @@ And having arrived at his capital he began to live with her in privacy.
 <details><summary>Ganguli</summary>
 
 And persons that were even near enough to the king could not obtain any interview with him and the minister-in-chief enquired of those females that waited upon the king, asking, 'What do ye do here?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आयास कळॆदु राजनु कमलद दंटुगळन्नु कुदुरॆय मुंदिरिसि आ पुष्करिणी तीरदल्लि सुत्ताडतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -198,6 +238,11 @@ And persons that were even near enough to the king could not obtain any intervie
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवनु मलगिकॊंडनु मत्तु गीतशब्धवन्नु केळिदनु. अदन्नु केळि योचिसिदनु: “इल्लि मनुष्यर कुरुहन्नु काणुत्तिल्ल. आदरॆ ई गीतशब्धवु ऎल्लिंद?” ऎंदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स श्रुत्वाचिन्तयन्नेह मनुष्यगतिं पश्यामि कस्य खल्वयं गीतशब्द इति॥८॥
@@ -219,6 +264,13 @@ And persons that were even near enough to the king could not obtain any intervie
 <details><summary>Ganguli</summary>
 
 And those women replied, 'We behold here a female of unrivalled beauty. And the king sporteth with her, having married her with a pledge that he would never show her water.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवनु नोडलु परम रूपवतियाद, पुष्पगळन्नु कीळुत्ता हाडुत्तिरुववळन्नु कंडनु.
+
+आग अवळु राजन समीपक्कॆ मुंदुवरॆदु बंदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -250,6 +302,15 @@ And those women replied, 'We behold here a female of unrivalled beauty. And the 
 And hearing those words, the minister-in-chief caused an artificial forest to be created, consisting of many trees with abundant flowers and fruits, and he caused to be excavated within that forest and towards one of its sides a large tank, placed in a secluded spot and full of water that was sweet as Amrita. The tank was well covered with a net of pearls.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु अवळिगॆ “सुभगे! नीनु यारवळु?” ऎंदु केळिदनु.
+
+“नानु कन्यॆ” ऎंदु अवळु उत्तरिसिदळु.
+
+अवळिगॆ राजनु “निन्नन्नु बयसुत्तेनॆ” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामब्रवीद् राजा कस्यासि भद्रे का वा त्वमिति। सा प्रत्युवाच कन्याऽस्मीति तां राजोवाचार्थी त्वयाहमिति॥१०॥
@@ -273,6 +334,13 @@ _‘तब राजाने उससे पूछा—_ ‘कल्या�
 Approaching the king one day in private, he addressed the king saying, 'This is a fine forest without water.
 
 Sport thou here joyfully!' And the king at those words of his minister entered that forest with that adorable wife of his, and the king sported with her in that delightful forest, and afflicted with hunger and thirst and fatigued and spent, the king beheld a bower of Madhavi creepers and entering that bower with his dear one, the king beheld a tank full of water that was transparent and bright as nectar, and beholding that tank, the king sat on its bank with her and the king told his adorable wife, 'Cheerfully do thou plunge into this water!' And she, hearing those words plunged into the tank. But having plunged into the water she appeared not above the surface, and as the king searched, he failed to discover any trace of her. And the king ordered the waters of the tank to be baled out, and thereupon he beheld a frog sitting at the mouth of a hole, and the king was enraged at this and promulgated an order saying, 'Let frogs be slaughtered everywhere in my dominions! Whoever wishes to have an interview with me must come before me with a tribute of dead frogs.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग कन्यॆयु “ऒंदु शरत्तिनंतॆ मात्र नीनु नन्नन्नु पडॆयबल्लॆ. अन्यथा अल्ल” ऎंदु हेळिदळु.
+
+शरत्तेनॆंदु राजनु केळलु कन्यॆयु “ननगॆ ऎंदू नीरन्नु तोरिसबारदु!” ऎंदु हेळिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -300,6 +368,11 @@ And accordingly when frogs began to be terribly slaughtered, the affrighted frog
 (They are these):--'O thou of unfading glory, slay not the frogs! Pacify thy wrath! The prosperity and ascetic merits of those that have their souls steeped in ignorance suffer diminution! Pledge thyself not to be angry with the frogs! What need hast thou to commit such sin! What purpose will be served by slaying the frogs!' Then king Parikshit whose soul was filled with woe on account of the death of her that was dear to him, answered the chief of the frogs who had spoken to him thus, 'I will not forgive the frogs. On the other hand, I will slay them. By these wicked wretches hath my dear one been swallowed up. The frogs, therefore, always deserve to be killed by me. It behoveth thee not, O learned one, to intercede on their behalf.' And hearing these words of Parikshit, the king of the frogs with his senses and mind much pained said, 'Be inclined to grace, O king!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ऎंदू इल्ल” ऎंदु हेळि राजनु अवळन्नु सेरि बळियल्लि कुळितुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजा तां बाढमित्युक्त्वा तामुपयेमे कृतोद्वाहश्च राजा परीक्षित् क्रीडमानो मुदा परमया युक्तस्तूष्णीं सङ्गम्य तया सहास्ते॥१२॥
@@ -317,6 +390,11 @@ And accordingly when frogs began to be terribly slaughtered, the affrighted frog
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु कुळितल्लिगॆ, अवन हॆज्जॆय गुरुतुगळन्ने नोडिकॊळ्ळुत्ता अवन सेनॆयु अल्लिगॆ बंदु अवनन्नु सुत्तुवरॆदु निंतितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +417,11 @@ And accordingly when frogs began to be terribly slaughtered, the affrighted frog
 <details><summary>Ganguli</summary>
 
 I am the king of the frogs by name Ayu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वल्प विश्रमिसि राजनु अवळन्नु ऒंदु शिबिकॆयल्लिरिसिकॊंडु हॊरटनु. तन्न नगरवन्नु तलुपि अवळॊंदिगॆ रहस्यदल्लि, बेरॆ एनन्नू नोडदे रमिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -369,6 +452,11 @@ I am the king of the frogs by name Ayu.
 She who was thy wife is my daughter of the name of Susobhana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग प्रधान मंत्रियु राजन परिचारक स्त्रीयरॊडनॆ प्रश्निसिदनु - इदर प्रयोजनवेनु? – ऎंदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राभ्याशस्थोऽपि कश्चिन्नापश्यदथ प्रधानामा-त्योऽभ्याशचरास्तस्य स्त्रियोऽपृच्छत् ॥ १५ ॥
@@ -397,6 +485,11 @@ She who was thy wife is my daughter of the name of Susobhana.
 This, indeed, is an instance of her bad conduct.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग स्त्रीयरु हेळिदरु: “नावु ऒंदु विशेषवन्नु नोडिदॆवु. इल्लिगॆ नीरन्नु मात्र तरुवंतिल्ल!” ऎंदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमत्र प्रयोजनं वर्तते इत्यथाब्रुवंस्ताः स्त्रियः ॥ १६ ॥
@@ -419,6 +512,11 @@ This, indeed, is an instance of her bad conduct.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बहुमूलपुष्पफलं रहस्युपगम्य राजानमब्रवीत्।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,6 +551,11 @@ This, indeed, is an instance of her bad conduct.
 Before this, many kings were deceived by her.' The king thereupon said to him, 'I desire to have her.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदरंतॆ अमात्यनु नीरिल्लद, बेकादष्टु मरगळुळ्ळ, बहळष्टु गॆड्डॆ, पुष्प, फलगळन्नुळ्ळ ऒंदु वनवन्नु माडिसि, रहस्यदल्लि राजनल्लिगॆ बंदु हेळिदनु: “ई उदार वनवु नीरिल्लदुदु. इल्लि नीनु चॆन्नागि रमिसबहुदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वनमिदमुदारकं साध्वत्र रम्यतामिति ॥ १८ ॥
@@ -479,6 +582,12 @@ Before this, many kings were deceived by her.' The king thereupon said to him, '
 <details><summary>Ganguli</summary>
 
 Let her be granted to me by thee!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+श्रांतोऽतिमात्रमतिमुक्तागारमपश्यत्।  
+अवन वचनदंतॆ अवनु देविय सहित आ वनवन्नु प्रवेशिसिदनु. ऒंदु दिन अवनु अवळॊडनॆ आ वनदल्लि विहरिसुत्तिद्दनु. आग अवनु हसिवु बायारिकॆगळिंद बळलिरलु ऒंदु अतिमुक्तगळ वनवन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -510,6 +619,11 @@ Let her be granted to me by thee!'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु प्रियॆयॊंदिगॆ अदन्नु प्रवेशिसि, शुद्धवाद नीरिनिंद तुंबिद आदरॆ सुधातलदिंद मुच्चल्पट्ट हॊंडवॊंदन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् प्रविश्य राजा सह प्रियया सुधाकृतां विमलां सलिलपूर्णां वापीमपश्यत्॥२०॥
@@ -527,6 +641,11 @@ Let her be granted to me by thee!'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदन्नु नोडिदॊडनॆये तन्न देवियॊडने आ हॊंडवन्नु प्रवेशिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -556,6 +675,13 @@ _अथ तां देवीं स राजाब्रवीत् सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु देविगॆ “बा! नीरिरुव ई हॊंडदल्लि इळि” ऎंदु करॆदनु.
+
+अवळु आ मातन्नु केळि नीरिगिळिदळु. आदरॆ पुनः मेलॆ बरलिल्ल.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 अथ तां देवीं स राजाऽब्रवीत् साध्ववतर वापीसलिलामति।  
@@ -570,6 +696,13 @@ _अथ तां देवीं स राजाब्रवीत् सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु हुडुकाडिदनु; आदरॆ अवळन्नु काणलिल्ल.
+
+अवनु आ हॊंडवन्नु बरिदुमाडिसिदनु मत्तु नीरिन चिलुमॆय बायियल्लि ऒंदु कप्पॆयन्नु कंडनु. अवनु क्रुद्धनागि आज्ञापिसिदनु: “ऎल्ल कप्पॆगळन्नू कॊल्लि! नन्निंद एनन्नादरू बयसुववरु सत्त कप्पॆगळन्नु ननगॆ काणिकॆयागि तरबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -596,6 +729,11 @@ _अथ तां देवीं स राजाब्रवीत् सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग घोरवाद मंडूकवध क्रियॆयु दिक्कुगळल्लि नडॆयलु ऎल्ल मंडूकगळिगू भयवु आवरिसितु. अवुगळु मंडूकराजनल्लिगॆ होगि नडॆदुदन्नु निवेदिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ मण्डूकवधे घोरे क्रियमाणे दिक्षु सर्वासु मण्डूकान् भयमाविवेश। ते भीता मण्डूकराज्ञे यथावृत्तं न्यवेदयन्॥२५॥
@@ -613,6 +751,11 @@ _अथ तां देवीं स राजाब्रवीत् सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग मंडूकगळ राजनु तापसन वेषवन्नु धरिसि राजनल्लिगॆ आगमिसिदनु. बळिबंदु हेळिदनु: “राजन्! क्रोधवशनागबेड. करुणॆ नीडु. अनपराधिगळाद मंडूकगळन्नु कॊल्लुव कॆलसवु सल्लदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -658,6 +801,11 @@ _अथ तां देवीं स राजाब्रवीत् सा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदर कुरितु ऎरडु श्लोकगळिवॆ: अच्युत! मंडूकगळन्नु कॊल्लबेड! कोपवन्नु सहिसिको! अज्ञानिगळागिये इरुव जनर धनवु क्षीणवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा मण्डूकान् जिघांस त्वं  
@@ -686,6 +834,11 @@ _अथ तां देवीं स राजाब्रवीत् सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरन्नु नोडिदागलॆल्ल नीनु अवरमेलिन निन्न क्रोधवन्नु तॊरॆयुत्तीयॆ ऎंदु भरवसॆयन्नु नीडु. शुरुमाडिद अधर्मवन्नु निल्लिसु! सत्त मंडूकगळिंद निनगेनु प्रयोजन?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -723,6 +876,11 @@ _अथ तां देवीं स राजाब्रवीत् सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न प्रियॆय कुरितु शोकपरीतात्मनागिद्द राजनु अवनिगॆ हेळिदनु: “नानु इदन्नु क्षमिसलारॆ! अवरन्नु कॊल्लुत्तेनॆ. ई दुरात्मरे नन्न प्रियॆयन्नु तिंदिद्दारॆ. मंडूकगळु सर्वथा नन्निंद वधिसल्पडुत्तवॆ. विद्वन्! इदर कुरितु नन्नन्नु तडॆयुवुदु सरियल्ल.”
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -783,6 +941,11 @@ The king of the frogs thereupon bestowed his daughter upon Parikshit, and addres
 And having spoken these words to his daughter, he also addressed her in wrath saying, 'Since thou hast deceived many Kings for this untruthful behaviour of thine, thy offspring will prove disrespectful to Brahmanas!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वाक्यगळन्नु केळिद अवनु व्यथितेंद्रियनागि उत्तरिसिदनु: “करुणॆ तोरु राजन्! नानु आयु ऎंब हॆसरिन मंडूकराज. नन्न मगळु सुशोभन ऎंब हॆसरिनवळे अवळु. अवळिगॆ ई दुष्ट नडवळिकॆयिदॆ. ई हिंदॆयू कूड बहळ राजरन्नु ई रीति मोसमाडिद्दाळॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तद्‌ वाक्यमुपलभ्य व्यथितेन्द्रियमनाः प्रोवाच प्रसीद राजन्नहमायुर्नाम मण्डूकराजो मम सा दुहिता सुशोभना नाम। तस्या हि दौःशील्यमेतद् बहवस्तया राजानो विप्रलब्धाः पूर्वा इति॥३२॥
@@ -812,6 +975,11 @@ And having spoken these words to his daughter, he also addressed her in wrath sa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजनु हेळिदनु: “ननगॆ अवळु बेकु. अवळन्नु ननगॆ कॊडु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीद् राजा तया समर्थी सा मे दीयतामिति ॥ ३३ ॥
@@ -838,6 +1006,11 @@ And having spoken these words to his daughter, he also addressed her in wrath sa
 <details><summary>Ganguli</summary>
 
 But having obtained her, the king became deeply enamoured of her in consequence of her companionable virtues, and feeling that he had, as it were, obtained the sovereignty of the three worlds, he bowed down to the king of the frogs and reverenced him in due form and then with utterance choked in joy and tears said, 'I have been favoured indeed!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग तंदॆयु अवळन्नु राजनिगॆ कॊट्टु “ई राजन शुश्रूषॆमाडु” ऎंदु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -876,6 +1049,12 @@ _स एवमुक्त्वा दुहितरं क्रुद्ध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तवापत्यानि भविष्यंत्यनृतकत्वात्तवेति।  
+अवनु तन्न मगळिगॆ हेळिदनु: “नीनु राजरन्नु मोसगॊळिसिरुवुदरिंद, निन्न ई दुष्कृतदिंद निन्नल्लि हुट्टुव मक्कळु अब्राह्मणरागुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 स एवमुक्त्वा दुहितरं क्रुद्धः शशाप यस्मात् त्वया राजानो विप्रलब्धा बहवस्तस्मादब्रह्मण्यानि तवापत्यानि भविष्यन्त्यानृतिकत्वात् तवेति॥३५॥
@@ -894,6 +1073,11 @@ _स एवमुक्त्वा दुहितरं क्रुद्ध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ राजनु अवळन्नु पडॆदु अवळॊडनॆ सुरतगुणनिबद्ध हृदयनागि, लोकत्रयगळ ऐश्वर्यवन्ने पडॆदष्टु हर्षितनागि, गद्गद कंठनागि, कैमुगिदु, पूजिसि, मंडूकराजनिगॆ “अनुगृहीतनागिद्देनॆ” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च राजा तामुपलभ्य तस्यां सुरतगुण-निबद्धहृदयो लोकत्रयैश्वर्यमिवोपलभ्य हर्षेण बाष्प-कलया वाचा प्रणिपत्याभिपूज्य मण्डूकराजमब्रवीद-नुगृहीतोऽस्मीति॥३६॥
@@ -911,6 +1095,11 @@ _स एवमुक्त्वा दुहितरं क्रुद्ध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मंडूकराजनु तन्न अळियनन्नु बीळ्कॊंडु ऎल्लिंद बंदिद्दनो अल्लिगॆ तॆरळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -937,6 +1126,11 @@ And the king of the frogs obtaining the leave of his daughter, returned to the p
 If indeed Vami horses had been yoked to thy car, then couldst thou have taken it.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कॆलवु कालदल्लि अवळल्लि राजनिगॆ मूवरु कुमाररु जनिसिदरु - शल, दल मत्तु बलरॆंदु. अवरल्लि हिरियवनाद शलनिगॆ समयदल्लि राज्याबिषेकवन्नु माडि तंदॆयु धृतात्मनागि वनक्कॆ तॆरळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ कस्यचित् कालस्य तस्यां कुमारास्त्रय-स्तस्य राज्ञः सम्बभूवुः शलो दलो बलश्चेति। तत-स्तेषां ज्येष्ठं शलं समये पिता राज्येऽभिषिच्य तपसि धृतात्मा वनं जगाम॥३८॥
@@ -960,6 +1154,19 @@ If indeed Vami horses had been yoked to thy car, then couldst thou have taken it
 <details><summary>Ganguli</summary>
 
 Thereupon the king addressed his charioteer, saying, 'Tell me all about Vami horses, otherwise I will slay thee,' Thus addressed the charioteer became dreadfully alarmed and he was afraid of the king and also of Vamadeva's curse and told not the king anything and the king then lifting up his scimitar said to him, 'Tell me soon, else I will slay thee.' At last afraid of the king, the charioteer said, 'The Vami horses are those belonging to Vamadeva; they are fleet as the mind.' And unto his charioteer who had said so, the king said, 'Repair thou to the asylum of Vamadeva.' And reaching the asylum of Vamadeva the king said unto that Rishi, 'O holy one, a deer struck by me is flying away. It behoveth thee to make it capable of being seized by me by granting me thy pair of Vami horses.' The Rishi then answered him saying, 'I give thee my pair of Vami horses. But after accomplishing thy object, my Vami pair you should soon return.' The king then taking those steeds and obtaining the leave of the Rishi pursued the deer, having yoked the Vami pair unto his car, and after he had left the asylum he spoke unto his charioteer saying, 'These jewels of steeds the Brahmanas do not deserve to possess. These should not be returned to Vamadeva.' Having said this and seized the deer he returned to his capital and placed those steeds within the inner apartments of the palace.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई शालनु ऒम्मॆ बेटॆगॆंदु होदनु. जिंकॆयॊंदन्नु कंडु अदन्नु रथद मेलॆ कुळितु बॆन्नत्तिदनु.
+
+अवनु सूतनिगॆ शीघ्रवागि नन्नन्नु तॆगॆदुकॊंडु होगु ऎंदु हेळिदनु.
+
+हीगॆ हेळलु सूतनु राजनिगॆ हेळिदनु: “ऒत्तायवन्नु माडबेड! निन्न रथक्कॆ वाम्य कुदुरॆगळन्नु कट्टिद्दरू ई जिंकॆयन्नु हिडियलु निन्निंद आगुवुदिल्ल.”
+
+आग राजनु सूतनिगॆ हेळिदनु: “ननगॆ वाम्यगळ कुरितु हेळु. इल्लवादरॆ नानु निन्नन्नु कॊल्लुत्तेनॆ!”
+
+हीगॆ हेळलु राजभयदिंद मत्तु वामदेवन शापद भयदिंदलू अवनु राजनिगॆ “वामदेवन कुदुरॆगळु मनोवेगद वाम्यगळु” ऎंदु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1003,6 +1210,11 @@ Thereupon the king addressed his charioteer, saying, 'Tell me all about Vami hor
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजनु अवनिगॆ हेळिदनु: “वामदेवन आश्रमक्कॆ करॆदॊय्यि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैनमेवं ब्रुवाणमब्रवीद् राजा वामदेवाश्रमं प्रयाहीति स गत्वा वामदेवाश्रमं तमृषिमब्रवीत्॥४२॥
@@ -1026,6 +1238,15 @@ Thereupon the king addressed his charioteer, saying, 'Tell me all about Vami hor
 "Meanwhile the Rishi reflected, 'The prince is young. Having obtained an excellent pair of animals, he is sporting with it in joy without returning it to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वामदेवन आश्रमक्कॆ होगि अवनु ऋषिगॆ हेळिदनु: “भगवन्! नानु हॊडॆद जिंकॆयॊंदु ओडिहोयितु. नानु अदन्नु पडॆयबेकु. दयविट्टु ननगॆ वाम्यगळन्नु कॊडबेकु.”
+
+अवनिगॆ ऋषियु हेळिदनु: “निनगॆ वाम्यगळन्नु कॊडुत्तेनॆ. निन्न कार्यवाद तक्षणवे ननगॆ अवुगळन्नु हिंदिरुगिसु.”
+
+अवनु ऎरडू कुदुरॆगळन्नू तॆगॆदुकॊंडु, ऋषियन्नु बीळ्कॊंडु, व्याम्यगळन्नु कट्टिद तन्न रथद मेलॆ मृगवन्नु हिंबालिसि होदनु. होगुत्तिरुवाग तन्न सारथिगॆ हेळिदनु: “ई कुदुरॆगळु रत्नगळु! इवु ब्राह्मणनिगॆ अयोग्यवु. नानु इवुगळन्नु वामदेवनिगॆ हिंदिरुगिसुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् मृगो मे विद्धः पलायते सम्भावयितुमर्हसि वाम्यौ दातुमिति। तमब्रवीदृषिर्ददानि ते वाम्यौ कृतकार्येण भवता ममैव वाम्यौ निर्यात्यौ क्षिप्रमिति। स च तावश्वौ प्रतिगृह्यानुज्ञाप्य ऋषिं प्रायाद् वामीप्रयुक्तेन रथेन मृगं प्रतिगच्छंश्चाब्रवीत्‌ सूतमश्वरत्नाविमावयोग्यौ ब्राह्मणानां नैतौ प्रतिदेयौ वामदेवायेत्युक्त्वा मृगमवाप्य स्वनगरमेत्याश्वावन्तःपुरेऽस्थापयत्॥४३॥
@@ -1047,6 +1268,11 @@ Thereupon the king addressed his charioteer, saying, 'Tell me all about Vami hor
 <details><summary>Ganguli</summary>
 
 Alas, what a pity it is!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि, जिंकॆयन्नु हिडिदु, स्वनगरक्कॆ तॆरळि अश्वगळन्नु अंतःपुरदल्लि इरिसिदनु. ईग आ महर्षियु चिंतिसिदनु: “ई तरुण राजपुत्रनु ई सुंदर कुदुरॆगळन्नु पडॆदु खुषिपडुत्तिद्दानॆ. ननगॆ अवनु अवुगळन्नु हिंदिरुगिसुवुदिल्ल. इदॊंदु कष्टवायितल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1078,6 +1304,15 @@ Alas, what a pity it is!'
 And reflecting in this strain, the Rishi said unto a disciple of his, after the expiration of a month, 'Go, O Atreya, and say to the king that if he has done with the Vami steeds, he should return them unto thy preceptor.' And the disciple Atreya, thereupon, repairing to the king, spoke unto him as instructed, and the king replied saying, 'This pair of steeds deserves to be owned by kings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनस्सिनल्लि निश्चयिसि तिंगळु पूर्णवादाग शिष्यनिगॆ हेळिदनु: “अत्रेय! होगु! राजनिगॆ हेळु. कार्य मुगिदिदॆयादरॆ वाम्यगळन्नु उपाध्यायनिगॆ हिंदिरुगिसु.”
+
+अवनु अल्लिगॆ होगि इदन्नु राजनिगॆ हेळिदनु.
+
+अवनिगॆ राजनु उत्तरिसिदनु. “इदु राजन वाहन. ई रत्नवन्नु इट्टुकॊळ्ळलु ब्राह्मणरु अनर्हरु. नीनु हिंदिरुगिदरॆ ऒळ्ळॆयदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मनसा विचिन्त्य मासि पूर्णे शिष्यमब्रवीत् ॥ ४५ ॥  
@@ -1103,6 +1338,13 @@ And reflecting in this strain, the Rishi said unto a disciple of his, after the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु होगि उपाध्यायनिगॆ ऎल्लवन्नू हेळिदनु.
+
+आ अप्रिय मातन्नु केळि वामदेवनु क्रोधितनागि अश्वगळिगोस्कर स्वयं ताने राजनल्लिगॆ होगि केळिदनु. राजनु निराकरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1138,6 +1380,11 @@ And reflecting in this strain, the Rishi said unto a disciple of his, after the 
 <details><summary>Ganguli</summary>
 
 The Brahmanas do not deserve to possess jewels of such value. What business have Brahmanas with horses? Return thou contentedly!' And Atreya, thus addressed by the king, returned and told his preceptor all that had happened, and hearing this sad intelligence, Vamadeva's heart was filled with wrath, and repairing in person to the king he asked him for his steeds, and the king refused to give the Rishi what the latter asked, and Vamadeva said, 'O lord of earth, give me thou my Vami horses. By them hast thou accomplished a task which was almost incapable of being accomplished by thee. By transgressing the practices of Brahmanas and Kshatriyas, subject not thyself, O king, to death by means of the terrible noose of Varuna.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वामदेवनु हेळिदनु: “पार्थिव! ननगॆ वाम्यगळन्नु कॊडु. अन्यरु माडदंथहुदन्नु नीनु माडिद्दीयॆ.  वरुणनु घोर पाशगळिंद निन्नन्नु वधिसदिरलि. ब्राह्मण मत्तु क्षत्रियरन्नु ऒडॆयुत्तिद्दीयॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1182,6 +1429,11 @@ _तब वामदेवने कहा—_ राजन्! मेरे व
 <details><summary>Ganguli</summary>
 
 And hearing this, the king answered, 'O Vamadeva, this couple of excellent well-trained, and docile bulls are fit animals for Brahmanas. O great Rishi, (take them and) go with them wherever thou likest. Indeed, the very Vedas carry persons like thee.' Then Vamadeva said, 'O king, the Vedas do, indeed, carry persons like us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “वामदेव! विप्ररिगॆ वाहनवागि ई ऎरडु तरबेतिहॊंदिद साधु ऎत्तुगळे लेसु. महर्षे! इवॆरडरिंद निनगॆल्लिबेको अल्लि होगु. नन्नंतवराद बेरॆ यारल्लि बेकादरू इवु कॊंडॊय्युत्तवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1230,6 +1482,11 @@ _राजा बोले—_ वामदेवजी! ये दो अच्
 But that is in the world hereafter. In this world, however, O king, animals like these carry me and persons like me as also all others.' At this the king answered, 'Let four assess carry thee, or four mules of the best kind, or even four steeds endued with the speed of the wind. Go thou with these.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वामदेवनु हेळिदनु: “नन्नंथवरन्नु वेदगळु कॊंडॊय्युत्तवॆ. आदरॆ पार्थिव! अवु ई लोकदिंद कॊंडॊय्युत्तवॆ. ई लोकदल्लि इवे नन्न वाहनगळु. राजन्! नन्नंथ अन्यरद्दु कूड इवे वाहनगळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 छन्दांसि वै मादृशं संवहन्ति  
@@ -1262,6 +1519,11 @@ _वामदेवने कहा—_ राजन्! इसमें सं�
 <details><summary>Ganguli</summary>
 
 This pair of Vami horses, however, deserves to be owned by Kshatriyas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “निन्नन्नु नाल्कु कत्तॆगळु, अथवा श्रेष्ठ कुदुरॆगळु अथवा हरि तुरंगगळु कॊंडॊय्यलि. अवुगळन्नु हॊडॆदुकॊंडु होगु. आदरॆ ई वाम्यगळु क्षत्रियनवु. नोडु. नन्नंतॆ अवुगळु निन्नदागलारवु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1305,6 +1567,11 @@ _राजाने कहा—_ ब्रह्मन्! तब चार ग
 Know thou, therefore, that these are not thine.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वामदेवनु हेळिदनु: “ब्राह्मणन व्रतवु घोरवॆंदु हेळुत्तारॆ. राजन्! नानु इल्लि ई व्रतदल्लि जीविसिरुवॆनादरॆ, ईगले घोररूपरू महाकायरू आदवरु निन्न मेलॆ नाल्कू कडॆगळिंद हरित शूलगळन्नु प्रहारमाडुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घोरं व्रतं ब्राह्मणस्यैतदाहु-  
@@ -1344,6 +1611,11 @@ _वामदेव बोले—_ राजन्! तुम ब्राह�
 <details><summary>Ganguli</summary>
 
 At this, Vamadeva said, 'O king, terrible vows have been ordained for the Brahmanas. If I have lived in their observance, let four fierce and mighty Rakshasas of terrible mien and iron bodies, commanded by me, pursue thee with desire of slaying, and carry thee on their sharp lances, having cut up thy body into four parts.' Hearing this, the king said, 'Let those, O Vamadeva, that know thee as a Brahmana that in thought, word, and deed, is desirous of taking life, at my command, armed with bright lances and swords prostrate thee with thy disciples before me.' Then Vamadeva answered, 'O king, having obtained these my Vami steeds, thou hadst said, 'I will return them.' Therefore, give me back my Vami steeds, so thou mayst be able to protect thy life.' Hearing this, the king said, 'Pursuit of deer hath not been ordained for the Brahmanas. I do punish thee, however, for thy untruthfulness. From this day, too, obeying all thy commands I will, O Brahmana, attain to regions of bliss.' Vamadeva then said, 'A Brahmana cannot be punished in thought, word or deed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “ब्राह्मण वामदेव! नीनु मातिनिंद, मनस्सिनिंद, अथवा कार्यदिंद कॊल्लुवॆयॆंदादरॆ, नन्न आज्ञॆयंतॆ अवरु निन्नन्नू निन्न शिष्यरन्नू हरित शूलगळिंद इरियलि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1457,6 +1729,11 @@ _राजा बोले—_ ब्रह्मन्! (ये घोड़े
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वामदेवनु हेळिदनु: “राजन्! मातिनिंद, मनस्सिनिंद अथवा कार्यदिंद ब्राह्मणरन्नु प्रश्निसबारदु. तपस्सिनिंद ब्रह्मनन्नु तलुपिद ब्राह्मणनु ऎष्टे श्रेष्ठनागिरलि अवन सॊक्कन्नु मुरियबल्ल.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानुयोगा ब्राह्मणानां भवन्ति  
@@ -1503,6 +1780,11 @@ That learned person who by ascetic austerities succeedeth in knowing a Brahmana 
 "Markandeya continued, 'After Vamadeva had said this, there arose, O king, (four) Rakshasas of terrible mien, and as they, with lances in their hands, approached the king for slaying him, the latter cried aloud, saying, 'If, O Brahmana, all the descendants of Ikshvaku's race, if (my brother) Dala, if all these Vaisyas acknowledge my sway, then I will not yield up the Vami steeds to Vamadeva, for these men can never be virtuous.' And while he was uttering those words, those Rakshasas slew him, and the lord of earth was soon prostrated on the ground.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “राजन्! वामदेवनु हीगॆ हेळलु घोररूपि राक्षसरु उद्भविसिदरु. अवरु शूलदिंद राजनन्नु हॊडॆयलु अवनु उच्छस्वरदल्लि इदन्नु कूगि हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ते वामदेवेन राजन्  
@@ -1532,6 +1814,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 And the Ikshvakus, learning that their king had been slain, installed Dala on the throne, and the Brahmana Vamadeva thereupon going to the kingdom (of the Ikshvakus), addressed the new monarch, saying, 'O king, it hath been declared in all the sacred books that persons should give away unto Brahmanas. If thou fearest sin, O king, give me now the Vami steeds without delay.' And hearing these words of Vamadeva, the king in anger spoke unto his charioteer, saying, 'Bring me an arrow from those I have kept, which is handsome to behold and tempered with poison, so that pierced by it Vamadeva may lie prostrate in pain, torn by the dogs.' Hearing this, Vamadeva answered, 'I know, O king, that thou hast a son of ten years of age, called Senajita, begotten upon thy queen. Urged by my word, slay thou that dear boy of thine without delay by means of thy frightful arrows!'
 
 "Markandeya continued, 'At these words of Vamadeva, O king, that arrow of fierce energy, shot by the monarch, slew the prince in the inner apartments, and hearing this, Dala said there and then, 'Ye people of Ikshvaku's race, I will do ye good.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ब्रह्मन्! इक्ष्वाकुगळु अथवा दल अथवा अन्य जनरु ननगॆ विधेयरागिद्दारॆंदरॆ, नानु वामदेवन वाम्यगळन्नु बिट्टु कॊडुवुदिल्ल. अवरु हीगॆ धर्मशीलरागुवुदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1579,6 +1866,11 @@ And the Ikshvakus, learning that their king had been slain, installed Dala on th
 I shall slay this Brahmana today, grinding him with force. Bring me another arrow of fierce energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळुत्तिरुवागले क्षितीशनन्नु आ राक्षसरु हॊडॆदु भूमिय मेलॆ बीळिसिदरु. आग राजनु कॆळगुरुळिद्दुदन्नु तिळिदु इक्ष्वाकुगळु दलनन्नु अभिषेकिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवन्नेव स यातुधानै-  
@@ -1613,6 +1905,11 @@ I shall slay this Brahmana today, grinding him with force. Bring me another arro
 Ye lords of earth, behold my prowess now.' And at these words of Dala, Vamadeva said, 'This arrow of terrible mien and tempered with poison, that thou aimest at me, thou shall not, O ruler of men, be able to aim nor even to shoot.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राज्यक्कॆ होगि आ विप्र वामदेवनु राज दलनिगॆ ई मातुगळन्नाडिदनु: “राजन्! ब्राह्मणरिगॆ कॊडबेकॆंदु सर्व धर्मगळल्लि तोरिसिकॊट्टिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ये तदा तत्र गत्वा स विप्रः  
@@ -1637,6 +1934,11 @@ Ye lords of earth, behold my prowess now.' And at these words of Dala, Vamadeva 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नरेंद्र! अधर्मक्कॆ नीनु हॆदरुववनादरॆ शीघ्रवागि इंदे ननगॆ वाम्यगळन्नु कॊडु!” वामदेवन ई मातन्नु केळि आ पार्थिवनु रोषदिंद सूतनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बिभेषि चेत् त्वमधर्मान्नरेन्द्र  
@@ -1660,6 +1962,11 @@ Ye lords of earth, behold my prowess now.' And at these words of Dala, Vamadeva 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“होगि इट्टिरुव नन्न चित्ररूपद बाणगळल्लि ऒंदन्नु विषदल्लि मुळुगिसि तॆगॆदुकॊंडु बा! अदरिंद चुच्चल्पट्टु वामदेवनु मलगि आर्तरूपनागि नायिगळिंद हरियल्पडलि!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1689,6 +1996,11 @@ Ye lords of earth, behold my prowess now.' And at these words of Dala, Vamadeva 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वामदेवनु हेळिदनु: “नरेंद्र! निनगॆ राणियल्लि जनिसिद हत्तुवर्ष वयस्सिन श्येनजितुवॆंब मगनिद्दानॆंदु तिळिदिद्देनॆ. नन्न मातिन प्रभावदिंद नीनु निन्न प्रिय मगनन्नु ईग घोररूपद बाणदिंद कॊल्लुत्तीयॆ!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1731,6 +2043,11 @@ _वामदेवने कहा—_ नरेन्द्र! मैं ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “राजन्! वामदेवनु हीगॆ हेळलु बिट्ट अतिवेगद आ बाणवु अंतःपुरदल्लि राजपुत्रनन्नु संहरिसितु. इदन्नु केळि दलनु ई मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो वामदेवेन राज-  
@@ -1763,6 +2080,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 <details><summary>Ganguli</summary>
 
 And thereupon the king said, 'Ye men of Ikshvaku's race, behold me incapable of shooting the arrow that hath been taken up by me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“इक्ष्वाकुगळे! ई ब्राह्मणनन्नु कॊंदु नाशपडिसि. निमगॆ प्रियवादुदन्नु माडुत्तेनॆ. होगि इन्नॊंदु वेगवागि होगबल्ल बाणवन्नु तॆगॆदुकॊंडु बन्नि मत्तु क्षितीशरे! नन्न वीर्यवन्नु इंदु नोडि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1799,6 +2121,11 @@ _राजाने कहा—_ इक्ष्वाकुवंशी क्
 I fail to compass the death of this Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वामदेवनु हेळिदनु: “मानवेंद्र! विषदल्लि अद्दिद ई घोररूपि बाणवन्नु धनुस्सिगॆ हूडि नन्न मेलॆ गुरियिट्टिद्दीयल्ला, ई श्रेष्ठ शरवन्नु प्रयोगिसुवुदक्कागली ननगॆ गुरियिडुवुदक्कागली नीनु समर्थनागुवुदिल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् त्वमेनं सायकं घोररूपं  
@@ -1831,6 +2158,11 @@ _वामदेवजीने कहा—_ नरेश्वर! तुम �
 <details><summary>Ganguli</summary>
 
 Let Vamadeva who is blessed with a long life live.' Then Vamadeva said, 'Touching thy queen with this arrow, thou mayst purge thyself of the sin (of attempting to take the life of a Brahmana).' And king Dala did as he was directed and the queen then addressed the Muni, and said, 'O Vamadeva, let me be able to duly instruct this wretched husband of mine from day to day, imparting unto him words of happy import; and let me always wait upon and serve the Brahmanas, and by this acquire, O Brahmana, the sacred regions hereafter.' And hearing these words of the queen, Vamadeva said, 'O thou of beautiful eyes, thou hast saved this royal race. Beg thou an incomparable boon. I will grant thee whatever thou mayst ask. And, O thou faultless one, rule thou, O princess, these thy kinsmen and this great kingdom of the Ikshvakus!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “इक्ष्वाकुगळे! नानु गरबडॆदिरुवुदन्नु नोडि! ई शरवन्नु प्रयोगिसलु अशक्यनागिद्देनॆ! अवनन्नु कॊल्ललु ननगॆ साध्यवागुत्तिल्ल. आयुष्मंतनागिरुव वामदेवनु जीविसलि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1866,6 +2198,11 @@ _राजा बोले—_ इक्ष्वाकुवंशी क्ष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वामदेवनु हेळिदनु: “ई बाणदिंद निन्न राणियन्नु मुट्टु. अदरिंद नीनु निन्न पापदिंद मुक्तनागुत्तीयॆ!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1906,6 +2243,11 @@ _वामदेवजीने कहा—_ राजन्! तुम इस 
 And hearing these words of Vamadeva the princess said, 'This, O holy one, is the boon I seek, viz., that my husband may now be freed from his sin, and that thou mayst be employed in thinking of the weal of his son and kinsmen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “राजनु अवनिगॆ हेळिदंतॆ माडिदनु. आग राजपुत्रियु मुनिगॆ हेळिदळु: “वामदेव! नानु नन्न पतियॊडनॆ सरियागि मातनाडिद्दरॆ, प्रतिदिनवु अवनॊंदिगे मलगिद्दरॆ, ब्राह्मणरिंद आशीर्वादगळन्नु बेडिद्दरॆ, ब्रह्मन्! नानु पुण्यलोकवन्नु पडॆयुवंतागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा युक्ता वामदेवाहमेनं  
@@ -1940,6 +2282,11 @@ _राजपुत्री बोली—_ वामदेवजी! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वामदेवनु हेळिदनु: “शुभेक्षणे! नीनु राजकुलवन्नु उद्धरिसिद्दीयॆ. अप्रतिम वरवन्नु केळु. निनगॆ कॊडुत्तेनॆ. राजपुत्रि! अनिंदिते! निन्न जनरन्नु मत्तु इक्ष्वाकुगळ ई महा राज्यवन्नु आळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया त्रातं राजकुलं शुभेक्षणे  
@@ -1972,6 +2319,11 @@ _वामदेवने कहा—_ शुभ दृष्टिवाली
 <details><summary>Ganguli</summary>
 
 This is the boon that I ask, O thou foremost of Brahmanas!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजपुत्रियु हेळिदळु: “भगवन्! ऒंदे ऒंदु वरवन्नु केळुत्तेनॆ. नन्न पतियु इंदु किल्बिषदिंद मुक्तनागलि मत्तु पुत्र बांधवरॊडनॆ अवनिगॆ मंगळवागलि. द्विजाग्र! इदे नानु केळुव वर!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2008,6 +2360,11 @@ _राजकुमारी बोली—_ भगवन्! मैं यह�
 "Markandeya continued, 'Hearing these words of the queen, that Muni, O thou foremost of the Kuru race, said, 'So be it.' And thereupon king Dala became highly glad and gave unto the Muni his Vami steeds, having bowed down unto him with reverence!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “कुरुप्रवीर! राजपुत्रिय मातुगळन्नु केळिद मुनियु हागे आगलॆंदु हेळिदनु. आग राजनु संतोषगॊंडनु मत्तु अवनिगॆ नमस्करिसि वाम्यगळन्नित्तनु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा वचः स मुनी राजपुत्र्या-  
@@ -2019,6 +2376,11 @@ _राजकुमारी बोली—_ भगवन्! मैं यह�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _मार्कण्डेयजी कहते हैं—_ कुरुकुलके प्रमुख वीर युधिष्ठिर! राजपुत्रीकी यह बात सुनकर वामदेव मुनिने कहा—‘ऐसा ही होगा।’ तब राजा दल बड़े प्रसन्न हुए और उन्होंने महर्षिको प्रणाम करके वे दोनों वाम्य अश्व उन्हें लौटा दिये॥७२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि मार्कंडेयसमस्यापर्वदल्लि मंडूकोपाख्यानदल्लि नूरातॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

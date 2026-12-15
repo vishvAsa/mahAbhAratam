@@ -14,6 +14,11 @@ title_full = "187 अम्बाका द्वितीय जन्ममे
 
 अम्बाका द्वितीय जन्ममें पुनः तप करना और महादेवजीसे अभीष्ट वरकी प्राप्ति तथा उसका चिताकी आगमें प्रवेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शिवनु अंबॆगॆ भीष्मनन्नु वधिसुत्तीयॆ ऎंदु हेळि “पुरुषत्ववन्नू पडॆयुत्तीयॆ. अन्य देहक्कॆ होदागलू कूड इवॆल्लवन्नू नॆनपिसिकॊळ्ळुत्तीयॆ” ऎंदु वरवन्नित्तुदुदु (1-15). अनंतर अंबॆयु अग्निप्रवेश माडिदुदु (16-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "187 अम्बाका द्वितीय जन्ममे
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Then all those ascetics (that dwell in Vatsabhumi), beholding the princess of Kasi firmly resolved on ascetic austerities, dissuaded her and enquired of her, saying, 'What is thy business?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “मगू! आग अल्लिद्द तापसरॆल्ल तपस्सिनल्लि धृतनिश्चयळाद अवळु हिंदिरुगदे इद्दुदन्नु नोडि “एनु कार्य?” ऎंदु अवळन्नु प्रश्निसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _भीष्मजी कहते हैं—_ तात! उस जन्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ कन्यॆयु तपोवृद्ध ऋषिगळिगॆ हेळिदळु: “भीष्मनिंद निराकृतळागि पतिधर्मदिंद वंचितळागिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानुवाच ततः कन्या तपोवृद्धानृषींस्तदा।  
@@ -84,6 +99,11 @@ _भीष्मजी कहते हैं—_ तात! उस जन्म
 Thus addressed, the maiden answered those ascetics, old in ascetic penances, saying, 'Expelled I have been by Bhishma, prevented by him from the virtue that would have been mine by living with a husband!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपोधनरे! अवन वधॆगोस्कर दीक्षितळागिद्देनॆये हॊरतु उत्तम लोकगळिगल्ल. भीष्मनन्नु कॊंदु शांतियु दॊरॆयुत्तदॆ ऎंदु निश्चयिसिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वधार्थं तस्य दीक्षा मे न लोकार्थं तपोधनाः।  
@@ -105,6 +125,11 @@ Thus addressed, the maiden answered those ascetics, old in ascetic penances, say
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारिंदागि नानु ई निरंतर दुःखवन्नु अनुभविसुत्तिरुवॆनो, यारिंदागि शाश्वतवागि पतिलोकवन्नु कळॆदुकॊंडिद्देनो, यारिंदागि नानु हॆण्णू अल्लद पुरुषनू अल्लद जीवनवन्नु नडॆसुत्तिद्देनो आ गांगेयनन्नु युद्धदल्लि संहरिसि नानु हिंदॆ सरियुत्तेनॆ. तपोधनरे! इदु नन्न हृदयद संकल्प. इदर हॊरताद उद्देशविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +158,11 @@ Thus addressed, the maiden answered those ascetics, old in ascetic penances, say
 My observance of this vow is for his destruction and not for the sake of regions of bliss, ye that are endued with wealth of asceticism! Having compassed the death of Bhishma, peace will be mine. Even this is my resolve. He for whom mine hath been this state of continuous grief, he for whom I have been deprived of the region that would have been mine if I could obtain a husband, he for whom I have become neither woman nor man, without slaying in battle that son of Ganga I will not desist, ye that are endued with wealth of asceticism.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयागिद्दुकॊंडु ननगॆ माडबेकादुदु एनू इल्ल. पुरुषनागलु निश्चयिसिद्देनॆ. इदरिंद भीष्मनिगॆ प्रतीकार माडबल्लॆ. नन्नन्नु पुनः तडॆयबेडि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रीभावे परिनिर्विण्णा पुंस्त्वार्थे कृतनिश्चया।  
@@ -156,6 +186,11 @@ My observance of this vow is for his destruction and not for the sake of regions
 <details><summary>Ganguli</summary>
 
 Even this that I have said is the purpose that is in my heart. As a woman, I have no longer any desire. I am, however, resolved to obtain manhood, for I will be revenged upon Bhishma. I should not, therefore, be dissuaded by you.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ महर्षिगळ मध्यदल्लिये तन्नदे रूपदल्लि शूलपाणि देव उमापतियु आ भामिनिगॆ काणिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -183,6 +218,11 @@ Even this that I have said is the purpose that is in my heart. As a woman, I hav
 Unto them she said these words repeatedly. Soon, the divine lord of Uma, bearing the trident, showed himself in his own form unto that female ascetic in the midst of those great Rishis. Being asked to solicit the boon she wished, she begged of the deity my defeat. Thou shalt slay him,--were the words the god said unto that lady of great force of mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वरवेनन्नु कॊडलॆंदु केळलु अवळु नन्न पराजयवन्नु केळिकॊंडळु. “वधिसुत्तीयॆ!” ऎंदु देवनु आ मनस्विनिगॆ उत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 छन्द्यमाना वरेणाथ सा वव्रे मत्पराजयम्।  
@@ -206,6 +246,11 @@ Unto them she said these words repeatedly. Soon, the divine lord of Uma, bearing
 <details><summary>Ganguli</summary>
 
 Thus assured, the maiden, however, once more said unto Rudra, 'How can it happen, O god, that being a woman I shall yet be able to achieve victory in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग पुनः आ कन्यॆयु रुद्रनन्नु केळिदळु: “देव! स्त्रीयागिरुव नानु युद्धदल्लि जयवन्नु पडॆयलु हेगॆ साध्य? उमापते! स्त्रीभावदिंद नन्न मनस्सिनल्लि अत्यंत शांतियिदॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -237,6 +282,11 @@ Thus assured, the maiden, however, once more said unto Rudra, 'How can it happen
 <details><summary>Ganguli</summary>
 
 O lord of Uma, as a woman, my heart is quite stilled. Thou hast, however, promised me, O lord of creatures, the defeat of Bhishma. O lord, having the bull for thy mount, act in such a way that promise of thine may become true, that encountering Bhishma, the son of Santanu, in battle I may be able to slay him.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूतेश! नीनु भीष्मपराजयवन्नु केळिसिद्दीयॆ. वृषध्वज! अदु हेगॆ सत्यवागिसबहुदो, हेगॆ नानु भीष्म शांतनवनन्नु युद्धदल्लि ऎदुरिसि कॊल्लबल्लॆनो, हागॆ माडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -289,6 +339,11 @@ O lord of Uma, as a woman, my heart is quite stilled. Thou hast, however, promis
 The god of gods, having the bull for his symbol, then said unto that maiden, 'The words I have uttered cannot be false. O blessed lady, true they will be.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महादेव वृषध्वजनु आ कन्यॆगॆ हेळिदनु: “भद्रे! नन्न मातु सुळ्ळागुवुदिल्ल. हेळिदुदु सत्यवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामुवाच महादेवः कन्यां किल वृषध्वजः।  
@@ -312,6 +367,11 @@ The god of gods, having the bull for his symbol, then said unto that maiden, 'Th
 <details><summary>Ganguli</summary>
 
 Thou shalt slay Bhishma, and even obtain manhood. Thou shalt also remember all the incidents (of this life) even when thou shalt obtain a new body.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सती! रणदल्लि भीष्मनन्नु वधिसुत्तीयॆ. मत्तु पुरुषत्ववन्नू पडॆयुत्तीयॆ. अन्य देहक्कॆ होदागलू कूड इवॆल्लवन्नू नॆनपिसिकॊळ्ळुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -339,6 +399,11 @@ Thou shalt slay Bhishma, and even obtain manhood. Thou shalt also remember all t
 Born in the race of Drupada, thou shalt become a Maharatha. Quick in the use of weapons and a fierce warrior, thou shalt be well-skilled in battle. O blessed lady, all that I have said will be true.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महारथि द्रुपदन कुलदल्लि हुट्टि सुसम्मतनाद शीघ्रास्त्रनू चित्रयोधियू आगुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रुपदस्य कुले जाता भविष्यसि महारथः।  
@@ -364,6 +429,11 @@ Born in the race of Drupada, thou shalt become a Maharatha. Quick in the use of 
 Thou shalt become a man at the expiration of sometime (from thy birth)!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कल्याणी! एनु हेळिदॆनो अवॆल्लवू नडॆयुत्तवॆ. कालबंदाग नंतर हेगो नीनु पुरुषनागुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथोक्तमेव कल्याणि सर्वमेतद् भविष्यति।  
@@ -387,6 +457,11 @@ Thou shalt become a man at the expiration of sometime (from thy birth)!'
 <details><summary>Ganguli</summary>
 
 Having said so, the god of gods, called also Kapardin, having the bull for his symbol, disappeared then and there, in the very sight of those Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि आ विप्ररु नोडुत्तिद्दंतॆये महातेजस्वि कपर्दी वृषभध्वजनु अल्लिये अंतर्धाननादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -418,6 +493,13 @@ Having said so, the god of gods, called also Kapardin, having the bull for his s
 Upon this, that faultless maiden of the fairest complexion, the eldest daughter of the king of Kasi, procuring wood from that forest in the very sight of those great Rishis, made a large funeral pyre on the banks of the Yamuna, and having set fire to it herself, entered that blazing fire, O great king, with a heart burning with wrath, and uttering, O king, the words,--(I do so) for Bhishma's destruction!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ अनिंदितॆ वरवर्णिनियु आ महर्षिगळु नोडुत्तिद्दंतॆये वनदल्लिद्द कट्टिगॆगळन्नु ऒट्टुहाकिदळु.
+
+महाराज! राजन्! हिरिय काशिसुतॆयु यमुनानदिय तीरदल्लि अतिदॊड्ड चितॆयन्नु माडि, हुताशननन्नु हच्चि, उरियुत्तिरुव अग्नियल्लि रोषदिंद उरियुव चेतनदिंद “भीष्मवधाय” ऎंदु हेळि हुताशननन्नु प्रवेशिसिदळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सा पश्यतां तेषां महर्षीणामनिन्दिता।  
@@ -431,6 +513,11 @@ Upon this, that faultless maiden of the fairest complexion, the eldest daughter 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर उन महर्षियोंके देखते-देखते उस साध्वी एवं सुन्दरी कन्याने उस वनसे बहुत-सी लकड़ियोंका संग्रह किया और एक विशाल चिता बनाकर उसमें आग लगा दी। महाराज! जब आग प्रज्वलित हो गयी, तब वह क्रोधसे जलते हुए हृदयसे भीष्मके वधका संकल्प बोलकर उस आगमें प्रवेश कर गयी। राजन्! इस प्रकार काशिराजकी वह ज्येष्ठ पुत्री अम्बा दूसरे जन्ममें यमुनानदीके किनारे चिताकी आगमें जलकर भस्म हो गयी॥१७—१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि अंबोऽपाख्यान पर्वदल्लि अंबाहुताशनप्रवेशदल्लि नूराऎंभत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -18,6 +18,11 @@ title_full = "028 गरुडका अमृतके लिये जान�
 
 गरुडका अमृतके लिये जाना और अपनी माताकी आज्ञाके अनुसार निषादोंका भक्षण करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गरुडनु अमृतवन्नु तरलु हॊरडुवुदु, विनतॆयु अवनिगॆ निषादरन्नु आहारवन्नागि सूचिसि, ब्राह्मणरन्नु तिन्नबारदॆंदु हेळि, मगनन्नु बीळ्कॊडुवुदु (1-9). गरुडनु निषादरन्नु भक्षिसुवुदु (10-14).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "028 गरुडका अमृतके लिये जान�
 (Astika Parva continued)
 
 "Sauti said, 'Garuda, thus addressed by the snakes, then said unto his mother, 'I shall go to bring amrita, I desire to eat something in the way. Direct me to it.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “सर्पगळु हीगॆ हेळलु गरुडनु मातॆयन्नु कुरितु हेळिदनु: “अमृतवन्नु तरलु होगुत्तिद्देनॆ. एनन्नादरू तिन्नलु बयसुत्तेनॆ. एनन्नु तिन्नलि हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -75,6 +85,11 @@ _उग्रश्रवाजी कहते हैं—_ सर्पों
 Vinata replied, 'In a remote region in the midst of the ocean, the Nishadas have their fair home. Having eaten the thousands of Nishadas that live there, bring thou amrita.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विनतॆयु हेळिदळु: “समुद्रकुक्षद अडियल्लि उत्तम निषादालयविदॆ. सहस्रारु संख्यॆय अवरन्नु तिंदु अमृतवन्नु तॆगॆदुकॊंडु बा.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुद्रकुक्षावेकान्ते निषादालयमुत्तमम् ।  
@@ -100,6 +115,11 @@ _विनताने कहा—_ समुद्रके बीचमें
 But let not thy heart be ever set on taking the life of a Brahmana. Of all creatures a Brahmana must not be slain. He is, indeed, like fire. A Brahmana, when angry, becomes like fire or the Sun, like poison or an edged weapon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ ऎंदू नीनु ब्राह्मणनन्नु कॊल्लुव कॆलसवन्नु माडबेड. सर्वभूतगळल्लियू ब्राह्मणनु अवध्य. अवनु बॆंकिय हागॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च ते ब्राह्मणं हन्तुं कार्या बुद्धिः कथंचन।  
@@ -123,6 +143,11 @@ But let not thy heart be ever set on taking the life of a Brahmana. Of all creat
 <details><summary>Ganguli</summary>
 
 A Brahmana, it has been said, is the master of all creatures. For these and other reasons, a Brahmana is the adored of the virtuous.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुपित विप्रनु अग्नि, सूर्य, विष अथवा हरित शस्त्रद समान. ऎल्ल जीविगळल्लियू विप्रनु अग्रस्थानवन्नु हॊंदिद्दानॆ. पित मत्तु गुरुविनंतॆ अवन स्थानवु श्रेष्ठवादद्दु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -250,6 +275,11 @@ _गरुडने पूछा—_ माँ! ब्राह्मणका �
 Vinata replied, saying, 'O child, him shouldst thou know as the best amongst Brahmanas who having entered thy throat would torture thee as a fish-hook or burn thee as blazing charcoal.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गरुडनु हेळिदनु: “मातॆ! ब्राह्मणनन्नु हेगॆ गुरुतिसबहुदु हेळु. अवर शुभ लक्षणगळु यावुवु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किंस्विदग्निनिभो भाति किंस्वित् सौम्यप्रदर्शनः।  
@@ -286,6 +316,11 @@ Vinata replied, saying, 'O child, him shouldst thou know as the best amongst Bra
 <details><summary>Ganguli</summary>
 
 A Brahmana must never be slain by thee even in anger.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विनतॆयु हेळिदळु: “पुत्र! गंटलु सेरुत्तिद्दंतॆ मीनुहिडियलु बळसुव कॊक्कॆय हागॆ पीडिसुववनु अथवा बिसि कॆंडदंतॆ सुडुववने ब्राह्मणर्षभनॆंदु तिळि.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -326,6 +361,11 @@ _विनता बोली—_ बेटा! जो तुम्हारे 
 <details><summary>Ganguli</summary>
 
 And Vinata out of affection for her son, again told him these words, 'Him shouldst thou know as a good Brahmana who would not be digested in thy stomach.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “मगन अतुल वीर्यवन्नु तिळिदिद्दरू विनतॆयु हार्दिकवागि ई मातुगळिंद आशीर्वदिसिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -401,6 +441,11 @@ Although she knew the incomparable strength of her son, yet she blessed him hear
 And she said. 'Let Marut (the god of the winds) protect thy wings, and Surya and Soma thy vertebral regions; let Agni protect thy head, and the Vasus thy whole body. I also, O child (engaged in beneficial ceremonies), shall sit here for your welfare. Go then, O child, in safety to accomplish thy purpose.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पक्षिये! मारुतगळु निन्न रॆक्कॆगळन्नु रक्षिसलि. चंद्रनु निन्न बॆन्नन्नु रक्षिसलि. अग्नियु निन्न शिरवन्नु मत्तु भास्करनु निन्न सर्ववन्नू रक्षिसलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पक्षौ ते मारुतः पातु चन्द्रसूर्यौ च पृष्ठतः ॥ १४ ॥
@@ -437,6 +482,11 @@ _विनताने कहा—_ बेटा! वायु तुम्ह�
 <details><summary>Ganguli</summary>
 
 "Sauti continued, 'Then Garuda, having heard the words of his mother, stretched his wings and ascended the skies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्र! नानू कूड सदा शांतिस्वस्तिपरायणळागि निन्न दारियन्नु कायुत्तिरुत्तेनॆ. वत्स! निन्न कार्यार्थसिद्दियागलि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -478,6 +528,11 @@ _विनताने कहा—_ बेटा! वायु तुम्ह�
 And endued with great strength, he soon fell upon the Nishadas, hungry and like another Yama. And bent upon slaying the Nishadas, he raised a great quantity of dust that overspread the firmament, and sucking up water from amid the ocean, shook the trees growing on the adjacent mountains.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातुर्वचनवन्नु केळिद अवनु रॆक्कॆगळॆरडन्नू हरडि नभवन्नेरिदनु. हसिवॆयिंद बळलुत्तिद्द आ बलवंतनु अंतक महा कालनो ऎन्नुवंतॆ निषादर मेलॆ ऎरगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स मातुर्वचनं निशम्य  
@@ -510,6 +565,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकाद
 <details><summary>Ganguli</summary>
 
 And then that lord of birds obstructed the principal thoroughfares of the town of the Nishadas by his mouth, increasing its orifice at will. And the Nishadas began to fly in great haste in the direction of the open mouth of the great serpent-eater.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ निषादरन्नु उपसंहरिसलु उद्युक्तनागि अवनु आकाशदल्लि ऒंदु महत्तर धूळिन भिरुगाळियन्ने ऎब्बिसि, समुद्रद तळदिंद नीरन्नु हीरिकॊंडु हत्तिरद पर्वतगळल्लि बॆळॆदिद्द वृक्षगळु तत्तरिसुवंतॆ माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -552,6 +612,11 @@ And then that lord of birds obstructed the principal thoroughfares of the town o
 And as birds in great affliction ascend by thousand into the skies when the trees in a forest are shaken by the winds, so those Nishadas blinded by the dust raised by the storm entered the wide-extending cleft of Garuda's mouth open to receive them. And then the hungry lord of all rangers of the skies, that oppressor of enemies, endued with great strength, and moving with greatest celerity to achieve his end, closed his mouth, killing innumerable Nishadas following the occupation of fishermen.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ पक्षिराजनु तन्न अगल बायियन्नु निषादर मार्गदल्लि इट्टु तडॆगट्टिदनु; निषादरु आ भुजंगभोजिनिय बायियॆडॆगॆ ऒट्टागि ऎळॆयल्पट्टरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स चक्रे महदाननं तदा  
@@ -586,6 +651,11 @@ And as birds in great affliction ascend by thousand into the skies when the tree
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भयभरित पक्षिगळु हॆदरि गगनवन्नेरुवंतॆ अवरु अवन अगल बायियबळि मुत्तिगॆहाकिदरु. भिरुगाळियिंद ऎब्बिसल्पट्ट धूळिन मोडगळिंद सम्मोहितरागि अवरु सहस्र संख्यॆयल्लि भिरुगाळियिंद तरुबल्पट्ट पक्षिगळंतॆ अवन बायिय हत्तिर बंदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -622,6 +692,11 @@ And as birds in great affliction ascend by thousand into the skies when the tree
 So ends the twenty-eighth section in the Astika Parva of Adi Parva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग हसिवॆयिंद तन्न बायियन्नु दॊड्डदागि तॆरॆदिट्टिद्द शत्रुतापन महाबलि पक्षियु तन्न बायियन्नु मुच्चि बहुविधद मीनुगळन्नु सेविसुव आ निषाद संकुलवन्नु भक्षिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः खगो वदनममित्रतापनः  
@@ -633,6 +708,11 @@ So ends the twenty-eighth section in the Astika Parva of Adi Parva.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तत्पश्चात् शत्रुओंको संताप देनेवाले, अत्यन्त चपल, महाबली और क्षुधातुर पक्षिराज गरुडने मछली मारकर जीविका चलानेवाले उन अनेकानेक निषादोंका विनाश करनेके लिये अपने मुखको संकुचित कर लिया॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि सौपर्णदल्लि इप्पत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

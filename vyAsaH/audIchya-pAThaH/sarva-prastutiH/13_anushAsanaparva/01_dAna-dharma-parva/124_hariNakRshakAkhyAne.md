@@ -14,6 +14,11 @@ title_full = "124 नारदका पुण्डरीकको भगवा
 
 नारदका पुण्डरीकको भगवान् नारायणकी आराधनाका उपदेश तथा उन्हें भगवद्धामकी प्राप्ति, सामगुणकी प्रशंसा, ब्राह्मणका राक्षसके सफेद और दुर्बल होनेका कारण बताना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+साम-दानगळल्लि सामवे श्रेष्ठवॆंदु हेळुव हरिणकृशकाख्यान (१-३८).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -511,6 +516,11 @@ Tell me, O chief of Bharata's race, which of these two is superior in point of e
 'Bhishma said, 'Some become gratified by conciliation, while others are gratified by gifts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भरतश्रेष्ठ! निन्न अभिप्रायदल्लि साम मत्तु दान – इवॆरडरल्लि यावुदु श्रेष्ठवादुदु? इवुगळल्लि यावुदु अतिशयिसुत्तदॆ ऎन्नुवुदन्नु हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साम्नि चापि प्रदाने च ज्यायः किं भवतो मतम्।  
@@ -552,6 +562,11 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 Every man, according to his own nature, affects the one or the other.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “कॆलवरु सामदिंद प्रसन्नरागुत्तारॆ. इन्नुकॆलवरु दानदिंद प्रसन्नरागुत्तारॆ. मनुष्यन प्रकृतियन्नु तिळिदु अदरंतॆ ई ऎरडरल्लि ऒंदन्नु बळसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साम्ना प्रसाद्यते कश्चिद् दानेन च तथा परः।  
@@ -575,6 +590,11 @@ _भीष्मजीने कहा—_ बेटा! कोई मनुष�
 <details><summary>Ganguli</summary>
 
 Listen to me, O king, as I explain to thee the merits of conciliation, O chief of Bharata's race, so that the most furious creatures may be appeased by it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! भरतर्षभ! सामद गुणगळन्नु केळु. सांत्वनदिंद दारुण प्राणियन्नू वशपडिसिकॊळ्ळबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -610,6 +630,11 @@ In this connection is cited the ancient narrative of how a Brahmana, who had bee
 "The Brahmana said, 'Dwelling in a place that is distant from thy abode, moving in a sphere that is not thy own, and deprived of the companionship of thy friends and kinsmen, thou art enjoying vast affluence. It is for this that thou art so pale and lean.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई विषयदल्लि पुरातन इतिहासवाद काननदल्लि राक्षसन कैगॆ सिक्किद्द ब्राह्मणनु मुक्तनाद बगॆयन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -633,6 +658,11 @@ In this connection is cited the ancient narrative of how a Brahmana, who had bee
 <details><summary>Ganguli</summary>
 
 Verily, O Rakshasa, thy friends, though well-treated by thee, are still not well-disposed towards thee in consequence of their own vicious nature. It is for this that thou art pale and lean. Thou art endued with merit and wisdom and a well-regulated soul. Yet it is thy lot to see others that are destitute of merit and wisdom honoured in preference to thyself. It is for this that thou art pale and lean.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ निर्जन वनदल्लि बुद्धिसंपन्न ब्राह्मणनोर्वनु तन्नन्नु तिन्नलु बयसिद्द राक्षसन हिडितक्कॆ सिलुकि कष्टवन्नु अनुभविसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -660,6 +690,12 @@ Verily, O Rakshasa, thy friends, though well-treated by thee, are still not well
 Persons possessed of wealth and affluence much greater than thine but inferior to thee in point of accomplishments are, verily, disregarding thee. It is for this that thou art pale and lean. Though distressed through want of the means of support, thou art led by the highness of thy soul to disregard such means as are open to thee for drawing thy sustenance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बुद्धि-श्रुतसंपन्ननागिद्द अवनु अतीव भीषणनागिद्द
+राक्षसनन्नु नोडि भ्रांतनू व्यथितनू आगलिल्ल. राक्षसनॊडनॆ सांत्वनद मातुगळन्ने आडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स बुद्धिश्रुतिसम्पन्नस्तं दृष्ट्वातीव भीषणम्।  
@@ -683,6 +719,11 @@ Persons possessed of wealth and affluence much greater than thine but inferior t
 <details><summary>Ganguli</summary>
 
 It is for this that thou art pale and lean.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राक्षसनु अवन मातुगळिगॆ मॆच्चि द्विजनिगॆ कॆलवु प्रश्नॆगळन्नु केळिदनु: “नन्न प्रश्नॆगळिगॆ उत्तरिसिदरॆ नीनु बिडुगडॆहॊंदुत्तीयॆ. नानु एकॆ बिळिचिकॊंडिद्देनॆ मत्तु नानु एकॆ कृशनागिद्देनॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -723,6 +764,11 @@ In consequence of thy righteousness thou hadst stinted thyself for doing good to
 Though graced with the possession of wisdom, thou art ridiculed by others who are entirely destitute of it. Verily, persons of wicked conduct are condemning thee. It is for this that thou art pale and lean. Verily, some enemy of thine, with a friendly tongue, coming to thee behaved at first like a righteous person and then has left thee, beguiling thee like a knave. It is for this that thou art pale and lean. Thou art well-conversant with the course of world's affairs. Thou art well-skilled in all mysteries.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु मुहूर्तकाल अव्यग्रनागि योचिसि नंतर मुंदिन श्लोकगळ मूलक राक्षसनिगॆ उत्तरिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुहूर्तमथ संचिन्त्य ब्राह्मणस्तस्य रक्षसः।  
@@ -748,6 +794,11 @@ Though graced with the possession of wisdom, thou art ridiculed by others who ar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“विदेशदल्लिरुव, विलोकदल्लिरुव मत्तु सुहृज्जनरिंद विहीननागिरुव नीनु अतुल विषयभोगगळल्लि तॊडगिरुवॆ. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदेशस्थो विलोकस्थो विना नूनं सुहृज्जनैः।  
@@ -771,6 +822,11 @@ _ब्राह्मण बोला—_ राक्षस! निश्च�
 <details><summary>Ganguli</summary>
 
 Thou art endued with capacity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मित्ररन्नु नीनु चॆन्नागि गौरविद्दरू अवरु स्वभावदोषदिंदागि निन्नन्नु अगलिद्दारॆ. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -798,6 +854,11 @@ Thou art endued with capacity.
 Those who know thee to be such do not yet respect and praise thee. It is for this that thou art pale and lean. Staying in the midst of bad men engaged together in some enterprise, thou hadst discoursed to them, dispelling their doubts. For all that they did not admit thy superior merits. It is for this that thou art pale and lean. Verily, though destitute of wealth and intelligence and Vedic lore, thou desirest yet, with the aid of thy energy alone, to accomplish something great.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निनगिंतलू हॆच्चिन धनैश्वर्ययुक्तरु गुणगळल्लि निनगिंतलू अत्यंत कीळागिद्दरू निन्नन्नु अवहेळन माडुत्तारॆ. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनैश्वर्याधिकाः स्तब्धास्त्वद्‌गुणैः परमावराः ।  
@@ -817,6 +878,11 @@ Those who know thee to be such do not yet respect and praise thee. It is for thi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गुणवंतनू विद्यावंतनू विनयशीलनू आगिद्दरू निन्नन्नु यारू गौरविसुत्तिल्ल. बदलागि गुणहीनरन्नू, मूढरन्नू जनरु गौरविसुवुदन्नु नीनु नोडिद्दीयॆ. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -843,6 +909,11 @@ Those who know thee to be such do not yet respect and praise thee. It is for thi
 It is for this that thou art pale and lean. It seems that although thou art resolved to undergo severe austerities by retiring into the forest, yet thy kinsmen art not favourably inclined towards this project of thine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जीवनोपायक्कॆ मार्गविल्लदवनागि क्लेशपडुत्तिद्दरू आत्मगौरवद कारणदिंद नीनु प्रतिग्रहवे मॊदलादवुगळन्नु निंदिसुत्तीयॆ. इदर कुरितु तुंबा चिंतिसुत्तिरुवॆ. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवृत्त्या क्लिश्यमानोऽपि वृत्त्युपायान् विगर्हयन्।  
@@ -862,6 +933,11 @@ It is for this that thou art pale and lean. It seems that although thou art reso
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आर्यनाद नीनु कायक्लेशवन्नु अनुभविसियू इन्नॊब्बनिगॆ उपकारवन्नॆसगिरुवॆ. आदरॆ उपकारवन्नु पडॆदुकॊंडवनु तानु निन्नन्नु गॆद्दनॆंदू कार्यवन्नु साधिसिदनॆंदू तिळिदुकॊंडिद्दानॆ. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -888,6 +964,11 @@ It is for this that thou art pale and lean. It seems that although thou art reso
 It is this for that thou art pale and lean. Some neighbour of thine, possessed of great wealth and endued with youth and handsome features, verily, covets thy dear spouse.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कामक्रोधादिगळिंद आक्रमिसल्पट्टु दुर्मार्गगळल्लि प्रवृत्तरागि कष्टपडुत्तिरुव जनर कुरितु नीनु चिंतिसुत्तिरुवॆयॆंदु ननगन्निसुत्तदॆ. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्लिश्यमानान् विमार्गेषु कामक्रोधावृतात्मनः ।  
@@ -907,6 +988,11 @@ It is this for that thou art pale and lean. Some neighbour of thine, possessed o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु प्राज्ञनू संभावितनू आगिरुवॆ. आदरॆ अज्ञानिगळू दुष्टरू निन्नन्नु अपहास्यमाडुत्तारॆ. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -935,6 +1021,11 @@ It is for this that thou art pale and lean.
 The words spoken by thee, even when excellent, in the midst of wealthy men, are not regarded by them as wise or well-timed. It is for this that thou art pale and lean.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मित्रनंतॆ नटिसुत्तिद्द निन्न शत्रुवोर्वनु श्रेष्ठपुरुषनंतॆ व्यवहरिसुत्तिद्द निन्नन्नु संपूर्णवागि नंबिसि समयवन्नु कादु निन्नन्नु वंचिसि हॊरटुहोगिद्दानॆ. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नूनं मित्रमुखः शत्रुः कश्चिदार्यवदाचरन्।  
@@ -954,6 +1045,11 @@ The words spoken by thee, even when excellent, in the midst of wealthy men, are 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न अर्थगतियु ऎल्लरिगू तिळिदिदॆ. नीनु रहस्यवन्नु इट्टुकॊळ्ळुवुदरल्लि कुशलनू तज्ञनू आगिरुवॆ. आदरू तज्ञरु निन्नन्नु गौरविसुवुदिल्ल. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -980,6 +1076,11 @@ The words spoken by thee, even when excellent, in the midst of wealthy men, are 
 Some dear kinsman of thine, destitute of intelligence though repeatedly instructed in the scriptures, has become angry. Thou hast not succeeded in pacifying him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु दष्टपुष्टर मध्यदल्लियू याव विधद संशयवू इल्लदे उत्तम मातुगळन्ने आडुवॆ. आदरू निन्न गुणगळु अवरल्लि प्रकाशिसुवुदिल्ल. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असत्स्वपि निविष्टेषु ब्रुवतो मुक्तसंशयम्।  
@@ -1003,6 +1104,11 @@ Some dear kinsman of thine, destitute of intelligence though repeatedly instruct
 <details><summary>Ganguli</summary>
 
 It is for this that thou art pale and lean.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धन, बुद्धि, विद्यॆगळिंद विहीननागिद्दरू केवल तेजसान्वितनागि महा फलगळन्नु अपेक्षिसुत्तिरुवॆ. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1036,6 +1142,11 @@ It is for this that thou art pale and lean.
 <details><summary>Ganguli</summary>
 
 Verily, some-body, having first set thee to the accomplishment of some object desirable to thee is now seeking to snatch the fruit thereof from thy grasp. It is for this that thou art pale and lean.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तपस्सिनल्लिये निन्न मनस्सु आसक्तवागिदॆ. आदुदरिंद नीनु अरण्यदल्लिये इरबयसुत्तीयॆ. आदरॆ निन्न बंधुवर्गदवरु अदक्कॆ ऒप्पुत्तिल्ल. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1204,6 +1315,11 @@ Verily, thou desirest, with the aid of thy intelligence, to bring under thy infl
 Destitute of learning, without courage, and without much wealth, thou seekest such fame as is won by knowledge and prowess and gifts. Verily, it is for this that thou hast been pale and lean.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनवंतर मध्यदल्लि नीनु उत्तम कालोचित मातन्ने आडुत्तीयॆ. आदरॆ आ मातु अवर मेलॆ याव प्रभाववन्नू बीरुत्तिल्ल. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नूनमर्थवतां मध्ये तव वाक्यमनुत्तमम्।  
@@ -1229,6 +1345,11 @@ Destitute of learning, without courage, and without much wealth, thou seekest su
 Thou hast not been able to acquire something upon which thou hast set thy heart for a long time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दृढनिश्चयवुळ्ळ, मूर्खनाद, कोपगॊंडिरुव अत्यंतप्रियनादवनन्नु नीनु समाधानगॊळिसलु असमर्थनागिरुवॆ. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृढपूर्वं श्रुतं मूर्खं कुपितं हृदयप्रियम्।  
@@ -1248,6 +1369,11 @@ Thou hast not been able to acquire something upon which thou hast set thy heart 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारो ऒब्बनु निन्नन्नु ऒंदु कॆलसदल्लि नेमिसि नित्यवू मत्तॆ मत्तॆ ऒत्तायमाडुत्तिद्दानॆ. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1272,6 +1398,11 @@ Thou hast not been able to acquire something upon which thou hast set thy heart 
 <details><summary>Ganguli</summary>
 
 Or, that which thou seekest to do is sought to be undone by somebody else.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न गुणगळन्नु नोडि जनरु निन्नन्नु गौरविसुत्तारॆ. आदरॆ निन्न मित्रनु तन्निंदागि जनरु निन्नन्नु गौरविसुत्तारॆ ऎंदु तिळिदुकॊंडिद्दानॆ. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1300,6 +1431,11 @@ Or, that which thou seekest to do is sought to be undone by somebody else.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न अंतर्गत अभिप्रायवन्नु हेळिकॊळ्ळलु नाचिकॊळ्ळुत्तीयॆ. एकॆंदरॆ बेकादुदन्नु पडॆदुकॊळ्ळुवुदरल्लि निनगे संदेहवुंटागिदॆ. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तर्गतमभिप्रायं नूनं नेच्छसि लज्जया।  
@@ -1323,6 +1459,11 @@ Or, that which thou seekest to do is sought to be undone by somebody else.
 <details><summary>Ganguli</summary>
 
 It is for this that thou art pale and lean.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लिरुव नानाबुद्धिय मनुष्यरॆल्लरन्नू निन्न गुणगळिंद वशपडिसिकॊळ्ळलु इच्छिसुवॆ. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1350,6 +1491,11 @@ It is for this that thou art pale and lean.
 Verily, without being able to see any fault on thy part, thou hast been cursed by somebody. It is for this that thou art pale and lean. Destitute of both wealth and accomplishments thou seekest in vain to dispel the grief of thy friends and the sorrows of sorrowing men. It is for this that thou art pale and lean. Beholding righteous persons the domestic mode of life, unrighteous persons living according to the forest mode, and emancipated persons attached to domesticity and fixed abodes, thou hast become pale and lean.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अविद्यावंतनागिद्दरू, हेडियागिद्दरू मत्तु अल्पधननागिद्दरू नीनु विद्यॆ, विक्रम मत्तु दानगळिंद दॊरॆयुव यशस्सन्नु बयसुत्तिरुवॆ. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविद्वान् भीरुरल्पार्थे विद्याविक्रमदानजम् ।  
@@ -1369,6 +1515,11 @@ Verily, without being able to see any fault on thy part, thou hast been cursed b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बहळ कालदिंद नीनु बयसिद्द यावुदो ऒंदु फलवन्नु नीनु पडॆदुकॊळ्ळलिल्ल. आदरॆ अदन्ने इन्नॊब्बरु अपहरिसिद्दारॆ. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1393,6 +1544,11 @@ Verily, without being able to see any fault on thy part, thou hast been cursed b
 <details><summary>Ganguli</summary>
 
 Verily, thy acts connected with Righteousness, with Wealth, and with Pleasure, as also the well-timed words spoken by thee, do not bear fruit. It is for this that thou art pale and lean. Though endued with wisdom, yet desirous of living, thou livest with wealth obtained by thee in gift from somebody of evil conduct. It is for this that thou art pale and lean. Beholding unrighteousness increasing on every side and righteousness languishing, thou art filled with grief. It is for this that thou art pale and lean. Urged by time thou seekest to please all thy friends even when they are disputing and ranged on sides opposite to one another.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निश्चयवागियू नीनु यावुदे अपराधवन्नु माडदिद्दरू मत्तु यावुदू निन्न तिळुवळिकॆगॆ बंदिरदिद्दरू इतररु निष्कारणवागि नीने अपराधियॆंदु हेळुत्तिद्दारॆ. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1420,6 +1576,15 @@ Verily, thy acts connected with Righteousness, with Wealth, and with Pleasure, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अप्रमत्तरू अप्रमोक्षरू आद सुहृदर आर्थिक कष्टवन्नागली गुणहीनरागिरुवुदर दुःखवन्नागली परिहरिसलु नीनु समर्थनागिल्ल. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ. [^bmr_13_125_125_1]
+
+[^bmr_13_125_125_1]: सुहृदां दुःखमार्तानां न प्रमोक्ष्यसि चार्तिजम्।   (भारत दर्शन/गीता प्रॆस्).
+
+साधुगळु गृहस्थरागिरुवुदन्नु, असाधुगळु वनचररादुदन्नू, संन्यासिगळु मनॆगळन्नु कट्टिकॊंडु वासिसुत्तिरुवुदन्नू नोडि अदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1472,6 +1637,11 @@ Verily, thy acts connected with Righteousness, with Wealth, and with Pleasure, a
 It is for this that thou art pale and lean.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न मातुगळु धर्मार्थगळिंद युक्तवागियू देश-कालगळिगॆ हितवागियू इवॆ. आदरू जनरु अवन्नु गौरविसुत्तिल्ल. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्म्यमर्थ्यं च काम्यं च काले चाभिहितं वचः।  
@@ -1491,6 +1661,11 @@ It is for this that thou art pale and lean.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु विद्वांसनागिद्दरू अज्ञानिगळु कॊडुव धन-धान्यगळिंद जीवनवन्नु निर्वहिसुत्तिरुवॆ. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1515,6 +1690,13 @@ It is for this that thou art pale and lean.
 <details><summary>Ganguli</summary>
 
 Beholding persons possessed of Vedic lore engaged in improper acts, and persons of learning unable to keep their senses under control, thou art filled with grief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पापिगळु वर्धिसुत्तिरुवुदन्नू कल्याणपुरुषरु अधोगतिगिळियुत्तिरुवुदन्नू नोडि निश्चयवागियू नीनु योगवन्नु निंदिसुत्तिरुवॆ. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ. [^bmr_13_125_125_2]
+
+[^bmr_13_125_125_2]: ध्रुवं गर्हयते नित्यं (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1543,6 +1725,11 @@ Beholding persons possessed of Vedic lore engaged in improper acts, and persons 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+परस्पररन्नु विरोधिसुत्तिरुव निन्न मित्ररिगॆ प्रियवादुदन्नु माडलु बयसुत्तिरुवॆ. आदरॆ अवरु अदक्कॆ अवकाशवन्नु कॊडुत्तिल्ल. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परस्परविरुद्धानां प्रियं नूनं चिकीर्षसि।  
@@ -1566,6 +1753,11 @@ Beholding persons possessed of Vedic lore engaged in improper acts, and persons 
 <details><summary>Ganguli</summary>
 
 It is for this that thou art pale and lean.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+श्रोत्रियरू कॆट्टकॆलसगळल्लि तॊडगिरुवुदन्नु, प्राज्ञरू जितेंद्रियरागिल्लदे इरुवुदन्नु नोडि अंथवर कुरितु योचनामग्ननागिद्दीयॆ ऎंदु ननगन्निसुत्तदॆ. आदुदरिंद नीनु बिळिचिकॊंडिरुवॆ मत्तु कृशनागिरुवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1593,6 +1785,11 @@ It is for this that thou art pale and lean.'
 Thus praised, the Rakshasa worshipped that learned Brahmana in return, and making him his friend and bestowing sufficient wealth upon him in gift, let him off (without devouring him).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ संपूजितनाद राक्षसनु विप्रनन्नु प्रतिपूजिसिदनु. अवनन्नु सखनन्नागियू माडिकॊंडनु. मत्तु अवनिगॆ हणवन्नित्तु बिडुगडॆमाडिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सम्पूजितं रक्षो विप्रं तं प्रत्यपूजयत्।  
@@ -1602,6 +1799,11 @@ Thus praised, the Rakshasa worshipped that learned Brahmana in return, and makin
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ऐसा कहकर जब उस ब्राह्मणने राक्षसका समादर किया, तब राक्षसने भी ब्राह्मणका विशेष सत्कार किया। उसने ब्राह्मणको अपना मित्र बना लिया और उसे धन देकर छोड़ दिया॥३९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि हरिणकृशकाख्यान ऎन्नुव नूराइप्पत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "044 महाराज युधिष्ठिरके दिय
 
 महाराज युधिष्ठिरके दिये हुए विभिन्न भवनोंमें भीमसेन आदि सब भाइयोंका प्रवेश और विश्राम
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गृहविभाग (1-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "044 महाराज युधिष्ठिरके दिय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर नृपनु प्रजॆगळॆल्लरन्नू बीळ्कॊट्टनु. अवन अप्पणॆपडॆदु अवरु तम्म तम्म मनॆगळिगॆ होदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 "Vaisampayana said, 'Having got back the kingdom, king Yudhishthira of great wisdom and purity, after the ceremony of installation had been over, joining his hands together, addressed the lotus-eyed Krishna of Dasarha's race, saying, 'Through thy grace, O Krishna, through thy policy and might and intelligence and prowess, O tiger among the Yadus, I have got back this ancestral kingdom of mine. O thou of eyes like lotus leaves, I repeatedly bow to thee, O chastiser of foes! Thou hast been called the One only Being. Thou hast been said to be the refuge of all worshippers. The regenerate ones adore thee under innumerable names. Salutations to thee, O Creator of the Universe! Thou art the soul of the Universe and the Universe hath sprung from thee. Thou art Vishnu, thou art Jishnu, thou art Hari, thou art Krishna, thou art Vaikuntha, and thou art the foremost of all beings. Thou hast, as said in the Puranas, taken thy birth seven times in the womb of Aditi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर राजा युधिष्ठिरनु भीमपराक्रमि भीमनन्नु संतविसुत्ता अर्जुन मत्तु यमळरिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरो राजा भीमं भीमपराक्रमम्।  
@@ -78,6 +93,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“महारणदल्लि शत्रुगळ विविध शस्त्रगळिंद निम्म शरीरगळु गायगॊंडिवॆ. शोक-क्रोधगळिंद तपिसि बळलिद्दीरि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -104,6 +124,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 It was thou that tookest birth in the womb of Prishni. The learned say that thou art the three Yugas. All thy achievements are sacred. Thou art the lord of our senses. Thou art the great Lord worshipped in sacrifices. Thou art called the great swan.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषोत्तमराद नीवु नन्निंदागि अरण्यदल्लि, भाग्यहीनरंतॆ वासिसि दुःखगळन्नु अनुभविसिदिरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरण्ये दुःखवसतीर्मत्कृते भरतर्षभाः ।  
@@ -127,6 +152,11 @@ It was thou that tookest birth in the womb of Prishni. The learned say that thou
 <details><summary>Ganguli</summary>
 
 Thou art three-eyed Sambhu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यथासुखवागि यथेच्छॆयिंद ई जयवन्नु अनंदिसिरि! संपूर्ण विश्रांतियन्नु पडॆदु स्वस्थचित्तरादनंतर नाळॆ पुनः निम्मॊडनॆ सेरुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -162,6 +192,11 @@ Thou art three-eyed Sambhu.
 Thou art One, though known as Vibhu and Damodara. Thou art the great Boar, thou art Fire, thou art the Sun, thou hast the bull for the device on thy banner, and thou hast Garuda also as thy device. Thou art the grinder of hostile hosts, thou art the Being that pervadest every form in the universe and thou art of irresistible prowess. Thou art the foremost of all things, thou art fierce, thou art the generalissimo in battle, thou art the Truth, thou art the giver of food, and thou art Guha (the celestial generalissimo); Thyself unfading, thou causest thy foes to fade and waste. Thou art the Brahmana of pure blood, and thou art those that have sprung from intermixture. Thou art great.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर धृतराष्ट्रन अनुमतियन्नु पडॆदु अवनु प्रासादगळिंद शोभिसुत्तिद्द, अनेक रत्नगळिंद कूडिद्द, दासी-दासर गुंपुगळिद्द दुर्योधनन अरमनॆयन्नु सहोदर वृकोदरनिगित्तनु. मंदरवन्नु इंद्रनु हेगो हागॆ महाबाहु भीमसेननु अदन्नु स्वीकरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनगृहं प्रासादैरुपशोभितम् ।  
@@ -191,6 +226,11 @@ Thou art One, though known as Vibhu and Damodara. Thou art the great Boar, thou 
 Thou walkest on high, thou art the mountains, and thou art called Vrishadarbha and Vrishakapi. Thou art the Ocean, thou art without attributes, thou hast three humps, thou hast three abodes, and thou takest human forms on earth, descending from heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधनन अरमनॆयंतॆये प्रासादगळ सालुगळिंद कूडिद्द, हेमतोरणभूषितवाद, दासी-दासरिंद संपूर्णवागिद्द, धन-धान्यगळिंद समृद्धवागिद्द दुःशासनन अरमनॆयन्नु राजशासनदंतॆ महाबाहु अर्जुननु पडॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा दुर्योधनगृहं तथा दुःशासनस्य तु।  
@@ -216,6 +256,11 @@ Thou walkest on high, thou art the mountains, and thou art called Vrishadarbha a
 <details><summary>Ganguli</summary>
 
 Thou art Emperor, thou art Virat, and thou art Swarat. Thou art the Chief of the celestials, and thou art the cause whence the Universe has sprung. Thou art Almighty, thou art existence in every form, thou art without form, thou art Krishna, and thou art fire. Thou art the Creator, thou art the sire of the celestial physicians, thou art (the sage) Kapila, and thou art the Dwarf. Thou art Sacrifice embodied, thou art Dhruva, thou art Garuda, and thou art called Yajnasena. Thou art Sikhandin, thou art Nahusha, and thou art Vabhru. Thou art the constellation Punarvasu extended in the firmament, Thou art exceedingly tawny in hue, thou art the sacrifice known by the name of Uktha, thou art Sushena, thou art the drum (that sends forth its sound on every side).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! दुःशासनन अरमनॆगिंतलू श्रेष्ठवागिद्द, कुबेरभवनदंतिद्द, मणिहेमविभूषितवागिद्द दुर्मर्षणन अरमनॆयन्नु महावनदल्लि अनेक कष्टगळन्ननुभविसि, बहुमानक्कॆ योग्यनागिद्द नकुलनिगॆ धर्मराज युधिष्ठिरनु प्रीतियिंद कॊट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -271,6 +316,11 @@ Thou art Emperor, thou art Virat, and thou art Swarat. Thou art the Chief of the
 The track of thy car-wheels is light. Thou art the lotus of Prosperity, thou art the cloud called Pushkara, and thou art decked with floral wreaths. Thou art affluent, thou art puissant, thou art the most subtle, and it is thou whom the Vedas describe. Thou art the great receptacle of waters, thou art Brahman, thou art the sacred refuge, and thou knowest the abodes of all. Thou art called Hiranyagarbha, thou art the sacred mantras swadha and swaha, thou art Kesava.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कांतियुक्तवागिद्द, कनकभूषित, पद्मदलयताक्षी स्त्रीयर शयनमंदिरगळिंद संपन्नवागिद्द दुर्मुखन अग्र अरमनॆयन्नु युधिष्ठिरनु सततवू प्रियकारणियागिद्द सहदेवनिगॆ कॊट्टनु. कैलासवन्नु पडॆद कुबेरनंतॆ आ अरमनॆयन्नु पडॆद सहदेवनु मुदितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्मुखस्य च वेश्माग्र्यं श्रीमत् कनकभूषणम्।  
@@ -298,6 +348,11 @@ The track of thy car-wheels is light. Thou art the lotus of Prosperity, thou art
 Thou art the cause whence all this hath sprung, and thou art its dissolution.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युयुत्सु, विदुर, महाद्युति संजय, सुधर्मा मत्तु धौम्यरु तावु हिंदॆ वासमाडुत्तिद्द मनॆगळिगे तॆरळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युयुत्सुर्विदुरश्चैव संजयश्च विशाम्पते ।  
@@ -321,6 +376,11 @@ Thou art the cause whence all this hath sprung, and thou art its dissolution.
 <details><summary>Ganguli</summary>
 
 In the beginning it is thou that createst the universe. This universe is under thy control, O Creator of the universe! Salutations to thee, O wielder of Sarnga, discus and sword!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सात्यकियॊंदिगॆ पुरुषव्याघ्र शौरियु, गिरिगुहॆयन्नु प्रवेशिसुव व्याघ्रदंतॆ, अर्जुनन अरमनॆयन्नु प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -360,6 +420,11 @@ Thus hymned by king Yudhishthira the just in the midst of the court, the lotus-e
 [^g12_12_44_1_n6]: The son of Uttanapada, who in the Krita age had adored Vishnu at a very early age and obtained the most valuable boons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि भक्षान्न पानीयगळिंद तृप्तरागि, सुखवागि रात्रियन्नु कळॆदु, सुखिगळागिये ऎच्चॆत्तु राज युधिष्ठिरन बळि होदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र भक्ष्यान्नपानैस्ते मुदिताः सुसुखोषितः।  
@@ -369,6 +434,11 @@ Thus hymned by king Yudhishthira the just in the midst of the court, the lotus-e
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वहाँ अपने-अपने स्थानोंपर खान-पानसे संतुष्ट हो वे सब लोग रातभर बड़े सुखसे सोये और सबेरे उठकर राजा युधिष्ठिरकी सेवामें उपस्थित हो गये॥१६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि गृहविभाग ऎन्नुव नल्वत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -32,6 +32,16 @@ title_full = "169 पाण्डवोंकी पंचाल-यात्र
 
 पाण्डवोंकी पंचाल-यात्रा और अर्जुनके द्वारा चित्ररथ गन्धर्वकी पराजय एवं उन दोनोंकी मित्रता
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+रात्रियल्लि प्रयाणमाडुत्तिरुवाग धाळि माडिदुदक्कॆ कारणवन्नु केळलु गंधर्वनु अर्जुननिगॆ क्षत्रियरु पुरोहितरन्नु इरिसिकॊळ्ळुवुदर महत्ववन्नु विवरिसिदुदु (1-22).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मार्गदल्लि सायंकालद समयदल्लि गंगॆयन्नु दाटुत्तिद्दाग पांडवरन्नु गंधर्व चित्ररथनु तडॆदुदु (1-14). अर्जुननु प्रतिभटिसि आग्नेयास्त्रदिंद चित्ररथनन्नु दग्ध रथनन्नागि माडिदुदु (15-30). गंधर्व पत्नियु शरणु बरलु युधिष्ठिरनु जीवदानमाडिद्दुदु (30-34). संतोषगॊंड चित्ररथनु मैत्रियिंद चक्षुषी विद्यॆयन्नु अर्जुनननिगू अमूल्य कुदुरॆगळन्नु पांडवरिगू नीडिद्दुदु; बदलागि अर्जुननु चित्ररथनिगॆ आग्नेयन्नु नीडिदुदु (35-55).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -52,6 +62,11 @@ title_full = "169 पाण्डवोंकी पंचाल-यात्र
 (Chaitraratha Parva continued)
 
 "Vaisampayana said, 'After Vyasa had gone away, those bulls among men, the Pandavas, saluted the Brahmana and bade him farewell, and proceeded (towards Panchala) with joyous hearts and with their mother walking before them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “तायियन्नु मुंदिरिसिकॊंडु आ परंतप पुरुषर्षभरु सूचिसिद्द समतर मार्गदल्लि उत्तराभिमुखवागि हॊरटरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -115,6 +130,11 @@ Those slayers of all foes, in order to reach their destination, proceeded in a d
 Then those tigers among men, the sons of Pandu, arrived at the banks of the Ganga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पुरुषव्याघ्र पांडुनंदनरु अहोरात्रि नडॆदु गंगा तीरदल्लिरुव सोमश्रवायण तीर्थवन्नु तलुपिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते त्वगच्छन्नहोरात्रात् तीर्थं सोमाश्रयायणम्।  
@@ -158,6 +178,11 @@ Then those tigers among men, the sons of Pandu, arrived at the banks of the Gang
 Dhananjaya, that mighty car-warrior, walking before them, torch in hand, for showing the way and guarding them (against wild animals).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लर मुंदॆ दीवटिगॆयॊंदन्नु हिडिदु महायशस्वि धनंजयनु बॆळकु-रक्षणॆगळन्नु नीडुत्ता नडॆयुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उल्मुकं तु समुद्यम्य तेषामग्रे धनंजयः।  
@@ -188,6 +213,11 @@ Dhananjaya, that mighty car-warrior, walking before them, torch in hand, for sho
 And it so happened that at that time the proud king of the Gandharvas, with his wives, was sporting in that solitary region in the delightful waters of the Ganga. The king of the Gandharvas heard the tread of the Pandavas as they approached the river.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एकांत आ रम्य गंगाजलदल्लि स्त्रीयरॊडनॆ क्रीडॆगॆंदु बंद गंधर्वराजनु जलक्रीडॆयाडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र गङ्गाजले रम्ये विविक्ते क्रीडयन् स्त्रियः।  
@@ -213,6 +243,11 @@ And it so happened that at that time the proud king of the Gandharvas, with his 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नदियन्नु समीपिसुत्तिरुव अवर शब्धवन्नु अवनु केळिदनु. बलवंतरल्लिये बलशालि अवनु आ शब्धदिंद क्रोधाविष्ठनादनु. तायियॊंदिगिद्द आ परंतप पांडवरन्नु नोडि धनुस्सन्नु ठेंकरिसि ई मातुगळन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +307,11 @@ And it so happened that at that time the proud king of the Gandharvas, with his 
 On hearing the sounds of their foot-steps, the mighty Gandharvas were inflamed with wrath, and beholding those chastisers of foes, the Pandavas, approach towards him with their mother, he drew his frightful bow to a circle and said, 'It is known that excepting the first forty seconds the grey twilight preceding nightfall hath been appointed for the wandering of the Yakshas, the Gandharvas and the Rakshasas, all of whom are capable of going everywhere at will. The rest of the time hath been appointed for man to do his work.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कॆंपाद घोर संध्यॆयु मूलक रात्रि बीळुव गळिगॆयन्नु, मॊदलु ऎंटु मुहूर्तगळन्नु बिट्टु, कामचारिगळाद यक्ष, गंधर्व मत्तु राक्षसरिगॆ मीसलागि इडलागिदॆ मत्तु उळिद समयदल्लि मनुष्यरु इष्टबंदहागॆ विहरिसबहुदु ऎंदु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संध्या संरज्यते घोरा पूर्वरात्रागमेषु या।  
@@ -319,6 +359,11 @@ On hearing the sounds of their foot-steps, the mighty Gandharvas were inflamed w
 If therefore, men, wandering during those moments from greed of gain, come near us, both we and the Rakshasas slay those fools. Therefore, persons acquainted with the Vedas never applaud those men--not even kings at the head of their troops--who approach any pools of water at such a time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई वेळॆयल्लि लोभ मत्तु दड्डतनदिंद संचरिसुत्तिरुव नररन्नु नावु मत्तु राक्षसरु ऎदुरिसि शिक्षिसुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोभात् प्रचारं चरतस्तासु वेलासु वै नरान्।  
@@ -342,6 +387,11 @@ If therefore, men, wandering during those moments from greed of gain, come near 
 <details><summary>Ganguli</summary>
 
 Stay ye at a distance, and approach me not.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रात्रिवेळॆ नीरिरुवल्लिगॆ नररु - बलवंतराद राजरू कूड - होगुवुदु तप्पॆंदु ब्रह्मविद जनरु परिगणिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -384,6 +434,13 @@ Know ye not that I am bathing in the waters of the Bhagirathi? Know that I am An
 "Hearing these words of the Gandharva, Arjuna said, 'Blockhead, whether it be day, night, or twilight, who can bar others from the ocean, the sides of the Himalayas, and this river?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न समीप बरदे अल्लिये दूरदल्लि निल्लि! भागीरथी नीरिगॆ बंदिरुव नन्नन्नु नीवु हेगॆताने गुरुतिसलिल्ल!
+
+नन्नन्नु स्वबलाश्रय गंधर्व अंगारपर्णनॆंदु तिळियिरि. नानु ऒब्ब गर्वि मत्तु ईर्षॆय स्वभावदवनु. नानु कुबेरन प्रिय सखनू हौदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरात् तिष्ठत मा मह्यं समीपमुपसर्पत।  
@@ -411,6 +468,11 @@ Know ye not that I am bathing in the waters of the Bhagirathi? Know that I am An
 O ranger of the skies, whether the stomach be empty or full, whether it is night or day, there is no special time for anybody to come to the Ganga--that foremost of all rivers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंगारपर्णवॆंदु ख्यात गंगातीरदल्लिरुव ई सुंदर वन मत्तु नानु वासिसुत्तिरुव ई इलाखॆयु नन्नदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अङ्गारपर्णमित्येवं ख्यातं चेदं वनं मम।  
@@ -430,6 +492,11 @@ O ranger of the skies, whether the stomach be empty or full, whether it is night
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शवगळागली, कॊंबिरुव प्राणिगळागली, देवतॆगळागली अथवा मनुष्यरागली इदर समीप बरुवुदिल्ल. नीवु हेगॆ इल्लिगॆ बंदिरि?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -464,6 +531,11 @@ O ranger of the skies, whether the stomach be empty or full, whether it is night
 <details><summary>Ganguli</summary>
 
 As regards ourselves endued with might, we care not when we disturb thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “दुर्मते! समुद्र, हिमवत्पर्वत मत्तु नदी मार्गगळन्नु रात्रियागली, हगलागली अथवा सायंकालवागली यारु तानॆ तडॆहिडियुत्तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -534,6 +606,11 @@ _अर्जुन बोले—_ दुर्मते! समुद्र, 
 Wicked being, those who are weak in fighting worship thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नावु शक्ति संपन्नरागिद्देवॆ मत्तु इदु अकालवादरू नावु निन्नन्नु ऎदुरिसुत्तेवॆ. केवल अशक्त मानवरु निन्न ई क्रूर क्षणदल्लि निन्नन्नु पूजिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयं च शक्तिसम्पन्ना अकाले त्वामधृष्णुम।  
@@ -569,6 +646,13 @@ Wicked being, those who are weak in fighting worship thee.
 <details><summary>Ganguli</summary>
 
 This Ganga, issuing out of the golden peaks of Himavat, falleth into the waters of the ocean, being distributed into seven streams. They who drink the waters of these seven streams, viz., Ganga, Yamuna, Saraswati, Vitashtha, Sarayu, Gomati, and Gandaki, are, cleansed of all their sins. O Gandharva, this sacred Ganga again, flowing through the celestial region is called there the Alakananda, It hath again in the region of the Pitris become the Vaitarani, difficult of being crossed by sinners, and, Krishna-Dwaipayana himself hath said so. The auspicious and celestial river, capable of leading to heaven (them that touch its waters), is free from all dangers. Why dost thou then desire to bar us from it? This act of thine is not in consonance with eternal virtue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ हिमवंतद हेमशृंगगळिंद हॊरबंद गंगॆयु ऎंटु धारॆगळागि समुद्रद नीरन्नु सेरुत्ताळॆ.
+
+गंधर्व! द्वैपायननु हेळिरुवंतॆ ई शुचियु एकवप्रळागि देवतॆगळ आकाशदल्लि हरियुत्ताळॆ मत्तु मुंदॆ अवळे अलकनंदा ऎंदागि मुंदॆ पितृगळ मध्यदल्लि वैतरणि ऎंदु, नंतर पापकर्मिगळिगॆ दुस्तरळाद गंगा ऎंदू करॆयिसिकॊळ्ळुत्ताळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -618,6 +702,11 @@ This Ganga, issuing out of the golden peaks of Himavat, falleth into the waters 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई शुभ देवनदियु स्वर्गवन्नु सेरुत्तदॆ. इंथहुदन्नु नीनु बेरॆयवरिगॆ दॊरॆयदंतॆ हेगॆताने तडॆहिडियबल्लॆ? अदु सनातन धर्मवल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असम्बाधा देवनदी स्वर्गसम्पादनी शुभा।  
@@ -646,6 +735,11 @@ This Ganga, issuing out of the golden peaks of Himavat, falleth into the waters 
 <details><summary>Ganguli</summary>
 
 Disregarding thy words, why shall we not touch the sacred waters of the Bhagirathi free from all dangers and from which none can bar us?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनिवार्यवू असंबाधवू आद निन्न ई मातिनंतॆ नावु एकॆ नमगिष्ट बंदंतॆ ई पुण्य भागीरथीजलवन्नु मुट्टबारदु?””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -683,6 +777,11 @@ Disregarding thy words, why shall we not touch the sacred waters of the Bhagirat
 "Vaisampayana continued, 'Hearing these words of Arjuna, Angaraparna became inflamed with wrath and drawing his bow to a circle began to shoot his arrows like venomous snakes at the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु केळि अंगारपर्णनु कृद्धनागि तन्न धनुस्सन्नु ऎळॆदु बलशालि सर्प विषदंतॆ उरियुत्तिरुव बाणगळन्नु बिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अङ्गारपर्णस्तच्छ्रुत्वा क्रुद्ध आनम्य कार्मुकम्।  
@@ -711,6 +810,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Then Dhananjaya, the son of Pandu, wielding a good shield and the torch he held in his hand, warded off all those arrows and addressing the Gandharva again said, 'O Gandharva, seek not to terrify those that are skilled in weapons, for weapons hurled at them vanish like froth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ पांडव धनंजयनु तन्न धनुस्सु मत्तु उत्तम कवचगळिंद आ ऎल्ल शरगळन्नू तडॆहिडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -743,6 +847,11 @@ Then Dhananjaya, the son of Pandu, wielding a good shield and the torch he held 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “गंधर्व! ई रीतिय दब्बाळिकॆयु अस्त्रगळन्नु तिळिदवरल्लि प्रयोजनक्कॆ बारदु. इदन्नु अस्त्रज्ञरल्लि बळसिदरॆ अदु हालिन कॆनॆयंतॆ मायवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बिभीषिका वै गन्धर्व नास्त्रज्ञेषु प्रयुज्यते।  
@@ -762,6 +871,11 @@ _अर्जुनने कहा—_ गन्धर्व! जो अस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गंधर्व! सर्व गंधर्वरू मनुष्यरन्नु मीरिसुत्तारॆ ऎंदु तिळिदिद्देनॆ. आदुदरिंद नानु निन्नल्लि दिव्यास्त्रगळिंद होराडुत्तेनॆ. मायॆयिंदल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -793,6 +907,11 @@ _अर्जुनने कहा—_ गन्धर्व! जो अस्�
 I think, O Gandharva, that ye are superior (in prowess) to men; therefore shall I fight with thee, using celestial weapons and not with any crooked means.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्व! इदु आग्नेयास्त्र. हिंदॆ इदन्नु शतक्रतुविन गुरुपुत्र बृहस्पतियु भरद्वाजनिगॆ नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरास्त्रमिदमाग्नेयं प्रादात् किल बृहस्पतिः।  
@@ -822,6 +941,11 @@ I think, O Gandharva, that ye are superior (in prowess) to men; therefore shall 
 <details><summary>Ganguli</summary>
 
 This fiery weapon (that I shall hurl at thee), Vrihaspati the revered preceptor of Indra, gave unto Bharadwaja, from whom it was obtained by Agnivesya, and from Agnivesya by my preceptor, that foremost of Brahmanas, Drona, who gave it away to me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरद्वाजनिंद इदु अग्निवेशनिगॆ मत्तु नंतर नन्न गुरुविगॆ बंदितु. नंतर इदन्नु ब्राह्मणसत्तम द्रोणनु ननगॆ कॊट्टनु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -864,6 +988,13 @@ This fiery weapon (that I shall hurl at thee), Vrihaspati the revered preceptor 
 "Vaisampayana continued, 'Saying these words, the Pandava wrathfully hurled at the Gandharva that blazing weapon made of fire which burnt the Gandharva's chariot in a trice. Deprived of consciousness by the force of that weapon, the mighty Gandharva was falling, head downward, from his chariot. Dhananjaya seized him by the hair of his head adorned with garlands of flowers and thus dragged the unconscious Gandharva towards his brothers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कृद्ध पांडवनु हीगॆ हेळि उरियुत्तिरुव आग्नेयास्त्रवन्नु गंधर्वन मेलॆ बिडलागि, अदु अवन रथवन्नु सुट्टुहाकितु.
+
+रथवन्नु कळॆदुकॊंड आ महाबलि गंधर्वनु अस्त्र तेजस्सिनिंद मूर्छॆहॊंदि कॆळमुखनागि बूमिय मेलॆ बिद्दनु. आग धनंजयनु अस्त्रद हॊडॆतदिंद मूर्छितनागिद्द अवन कूदल जडॆयन्नु हिडिदु तन्न सहोदरर बळि ऎळॆतंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा पाण्डवः क्रुद्धो गन्धर्वाय मुमोच ह।  
@@ -892,6 +1023,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग कुंभीनसि ऎंब हॆसरिन अवन पत्नियु पतिय जीववन्नु उळिसबेकॆंदु शरणार्थियागि युधिष्ठिरनन्नु केळिकॊंडळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -923,6 +1059,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Beholding this, that Gandharva's wife Kumbhinasi, desirous of saving her husband, ran towards Yudhishthira and sought his protection. The Gandharvi said, 'O exalted one, extend to me thy protection! O, set my husband free! O lord, I am Kumbhinasi by name, the wife of this Gandharva, who seeketh thy protection!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वियु हेळिदळु: “महाराज! नन्नन्नु उळिसु मत्तु नन्न पतियन्नु बिडुगडॆमाडु. प्रभु! कुंभीनसि ऎंब हॆसरिन गंधर्वियु निन्न शरणु बंदिद्दाळॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रायस्व मां महाभाग पतिं चेमं विमुञ्च मे।  
@@ -947,6 +1088,11 @@ _गन्धर्वी बोली—_ महाभाग! मेरी र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “युद्धदल्लि सोतु यशोहीननागि स्त्रीयिंद रक्षिसल्पट्ट अपराक्रमियन्नु निन्नंथह वीरनु कॊल्लबारदु. रिपुसूदन! अवनन्नु बिट्टुबिडु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -983,6 +1129,11 @@ _युधिष्ठिरने कहा—_ तात! शत्रुस�
 Beholding her (so afflicted), the mighty Yudhishthira addressed Arjuna and said, 'O slayer of foes, O child, who would slay a foe who hath been vanquished in fight, who hath been deprived of fame, who is protected by a woman, and who hath no prowess?' Arjuna replied, saying, 'Keep thou thy life, O Gandharva! Go hence, and grieve not I Yudhishthira, the king of the Kurus, commandeth me to show thee mercy.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “हागॆये आगलि. अवनिगॆ जीववन्नु नीडोण. होगु गंधर्व! इन्नु कष्टक्कॊळगागबेड! कुरुराज युधिष्ठिरनु इंदु निनगॆ अभयवन्नु नीडुत्तिद्दानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जीवितं प्रतिपद्यस्व गच्छ गन्धर्व मा शुचः।  
@@ -1011,6 +1162,11 @@ _अर्जुन बोले—_ गन्धर्व! जीवन धा�
 <details><summary>Ganguli</summary>
 
 "The Gandharva replied, 'I have been vanquished by thee, I shall, therefore, abandon my former name Angaraparna (the blazing vehicle).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंधर्वनु हेळिदनु: “सोतुहोद नानु नन्न हिंदिन अंगारपर्ण ऎन्नुव हॆसरन्नु तॊरॆयुत्तेनॆ. इन्नु मुंदॆ जनसंसदियल्लि नन्न हॆसरु अथवा बलदिंद जंबकॊच्चिकॊळ्ळलु साध्यविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1048,6 +1204,11 @@ _गन्धर्वने कहा—_ अर्जुन! मैं पर�
 In name alone, O friend, I should not be boastful when my pride in my strength hath been overcome: I have been fortunate in that I have obtained thee; O Arjuna, that wielder of celestial weapons! I like to impart to thee the power of (producing) illusions which Gandharvas alone have.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युवकनॊंदिगॆ नन्न गांधर्व मायॆयिंद युद्धमाडलु बयसिद ननगॆ दिव्यास्त्रधारिणियु दॊरकिद्दुदु नन्न अदृष्टवे सरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साध्विमं लब्धवाल्ँलाभं योऽहं दिव्यास्त्रधारिणम्।  
@@ -1079,6 +1240,11 @@ In name alone, O friend, I should not be boastful when my pride in my strength h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न विचित्र उत्तम रथवु अस्त्राग्नियिंद सुट्टुहोयितु. चित्ररथनॆंब हॆसरन्नु हॊंदिद्द नानु दग्धरथनादॆनु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्राग्निना विचित्रोऽयं दग्धो मे रथ उत्तमः।  
@@ -1102,6 +1268,11 @@ In name alone, O friend, I should not be boastful when my pride in my strength h
 <details><summary>Ganguli</summary>
 
 My excellent and variegated chariot hath been burnt by means of thy fiery weapon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ तपस्सिनिंद पडॆदिद्द ई संभृत विद्यॆयन्नु इंदु नन्न प्राणवन्नु नीडिद महात्मनिगॆ कॊडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1134,6 +1305,11 @@ My excellent and variegated chariot hath been burnt by means of thy fiery weapon
 I who had formerly been called after my excellent chariot should now be called after my burnt chariot.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुवन्नु तन्न बलदिंद मूर्छॆगॊळिसि, नंतर अवनु शरणागतनादाग प्राणवन्नित्तवनिगॆ इदक्किंतलू कल्याणकर उडुगॊरॆयु बेरॆ एनिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संस्तम्भयित्वा तरसा जितं शरणमागतम्।  
@@ -1164,6 +1340,11 @@ I who had formerly been called after my excellent chariot should now be called a
 The science of producing illusions that I have spoken of was formerly obtained by me by ascetic penances. That science I will today impart to the giver of my life-thy illustrious self! What good luck doth he not deserve who, after overcoming a foe by his might, giveth him life when that foe asketh for it? This science is called Chakshushi. It was communicated by Manu unto Soma and by Soma unto Viswavasu, and lastly by Viswavasu unto me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चक्षुषी ऎंब हॆसरिन ई विद्यॆयन्नु मनुवु सोमनिगॆ कॊट्टनु मत्तु अवनु विश्वावसुविगॆ कॊट्टनु. विश्वावसुवु ननगॆ कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चाक्षुषी नाम विद्येयं यां सोमाय ददौ मनुः।  
@@ -1183,6 +1364,11 @@ The science of producing illusions that I have spoken of was formerly obtained b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गुरुदत्तवाद इदन्नु कापुरुषनिगॆ कॊट्टरॆ अदु नाशवागुत्तदॆ. इदर आगमवन्नु नानु हेळिद्देनॆ. वीर! इदन्नु नन्निंद पडॆदुको.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1207,6 +1393,11 @@ The science of producing illusions that I have spoken of was formerly obtained b
 <details><summary>Ganguli</summary>
 
 Communicated by my preceptor, that science, having come unto me who am without energy, is gradually becoming fruitless.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मूरू लोकगळल्लि यावुदन्नु नोडलु बयसुत्तेवो अदन्नु ई चक्षुषियिंद नोडबहुदु मत्तु अदन्नु यावरीतियल्लि नोडलु बयसुत्तेवो आ रीतियल्लि नोडबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1244,6 +1435,11 @@ Communicated by my preceptor, that science, having come unto me who am without e
 I have spoken to thee about its origin and transmission. Listen now to its power!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई विद्यॆयन्नु आरु तिंगळुगळु ऒंदे कालिन मेलॆ निंतु पडॆयबहुदु. आदरॆ स्वयं नानु इदन्नु मातु कॊट्टहागॆ निनगॆ नीडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकपादेन षण्मासान् स्थितो विद्यां लभेदिमाम्।  
@@ -1279,6 +1475,11 @@ I have spoken to thee about its origin and transmission. Listen now to its power
 One may see (by its aid) whatever one wisheth to see, and in whatever way he liketh (generally or particularly). One can acquire this science only after standing on one leg for six months. I shall however, communicate to thee this science without thyself being obliged to observe any rigid vow. O king, it is for this knowledge that we are superior to men. And as we are capable of seeing everything by spiritual sight, we are equal to the gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई विद्यॆयिंदले नावु नररिगिंथ श्रेष्ठरागिद्देवॆ मत्तु इदर विशेषतॆयिंदले नावु देवतॆगळिगिंत भिन्नरागिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्यया ह्यनया राजन् वयं नृभ्यो विशेषिताः।  
@@ -1309,6 +1510,11 @@ One may see (by its aid) whatever one wisheth to see, and in whatever way he lik
 O best of men, I intend to give thee and each of thy brothers a hundred steeds born in the country of the Gandharvas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषसत्तम! नीवु ऐवरु भ्रातृगळिगू तला नूरु नूरु गंधर्वरिंद बॆळॆसिद अश्वगळन्नु कॊडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धर्वजानामश्वानामहं पुरुषसत्तम ।  
@@ -1332,6 +1538,11 @@ O best of men, I intend to give thee and each of thy brothers a hundred steeds b
 <details><summary>Ganguli</summary>
 
 Of celestial colour and endued with the speed of the mind, those horses are employed in bearing the celestial, and the Gandharvas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दिव्यगंधवन्नु हॊंदिद ई मनोगामिगळु देवतॆगळु मत्तु गंधर्वर वाहनगळु. इवु ऎष्टे क्षीणरादरू अवर वेगवु कडिमॆयागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1369,6 +1580,11 @@ Of celestial colour and endued with the speed of the mind, those horses are empl
 They may be lean-fleshed but they tire not, nor doth their speed suffer on that account. In days of yore the thunderbolt was created for the chief of the celestials in order that he might slay (the Asura) Vritra with it. But hurled at Vritra's head it broke in a thousand pieces.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ वृत्रनन्नु कॊल्ललु महेंद्रन वज्रवन्नु माडलागित्तु. आदरॆ अदु वृत्रन तलॆय मेलॆ हॊडॆदाग हत्तु मत्तु नूरु चूरुगळागि ऒडॆदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा कृतं महेन्द्रस्य वज्रं वृत्रनिबर्हणम्।  
@@ -1397,6 +1613,11 @@ They may be lean-fleshed but they tire not, nor doth their speed suffer on that 
 <details><summary>Ganguli</summary>
 
 The celestials worship with reverence those fragments of the thunderbolt. That which is known in the three worlds as glory is but a portion of the thunderbolt.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंदिनिंद देवतॆगळु वज्रभागगळन्नु हंचिकॊंडु अवुगळन्नु पूजिसुत्ता बंदिद्दारॆ. लोकदल्लि यशस्वियागिरुवुदॆल्लवू वज्रतनुवॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1434,6 +1655,11 @@ The celestials worship with reverence those fragments of the thunderbolt. That w
 The hand of the Brahmana with which he poureth libations on the sacrificial fire, the chariot upon which the Kshatriya fighteth, the charity of the Vaisya, and the service of the Sudra rendered unto the three other classes, are all fragments of the thunderbolt.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु वज्रपाणियॆंदू, क्षत्रियनु वज्ररथियॆंदू वैश्यनु वज्रदानियॆंदू मत्तु इन्नू कॆळगिनवरु वज्रकर्मिगळॆंदू करॆयल्पट्टिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वज्रपाणिर्ब्राह्मणः स्यात् क्षत्रं वज्ररथं स्मृतम्।  
@@ -1467,6 +1693,11 @@ The hand of the Brahmana with which he poureth libations on the sacrificial fire
 <details><summary>Ganguli</summary>
 
 It hath been said that horses, forming as they do a portion of the Kshatriya's chariot, are, on that account, unslayable. Again horses which form a portion of the Kshatriya's chariot, are the offspring of Vadava.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुदुरॆगळे क्षत्रियन वज्र मत्तु कुदुरॆगळु अवध्य ऎंदु हेळुत्तारॆ. वडवनु रथांग कुदुरॆगळिगॆ जन्मवित्तनु. आदुदरिंद कुदुरॆगळन्नु ओडिसुववरिगॆ सूत ऎन्नुव हॆसरु बंदितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1505,6 +1736,11 @@ It hath been said that horses, forming as they do a portion of the Kshatriya's c
 Those amongst them that are born in the region of the Gandharvas can go everywhere and assume any hue and speed at the will of their owners. These horses of mine that I give thee will always gratify thy wishes."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वरल्लि हुट्टि बॆळॆद ई कुदुरॆगळु बेकाद बण्णवन्नु पडॆयबहुदु, बेकादष्टु वेगदल्लि होगबहुदु, यावुदे आसॆगळन्निट्टुकॊंडू अवुगळ बळि होगबहुदु मत्तु यावुदे बयकॆयगळन्नू पूरैसबल्लवु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामवर्णाः कामजवाः कामतः समुपस्थिताः।  
@@ -1538,6 +1774,11 @@ Those amongst them that are born in the region of the Gandharvas can go everywhe
 <details><summary>Ganguli</summary>
 
 "On hearing these words of the Gandharva, Arjuna said, 'O Gandharva, if from satisfaction for having obtained thy life at my hands in a situation of danger, thou givest me thy science, and these horses, I would not accept thy gift.' The Gandharva replied, saying, 'A meeting with an illustrious person is ever a source of gratification; besides thou hast given me my life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “गंधर्व! निन्न जीववन्नु पुनः पडॆदॆयॆन्नुव प्रीतियिंद अथवा संशयदिंद निन्न ई विद्यॆयन्नु अथवा संपत्तन्नु नमगॆ कॊडुवुदादरॆ अवु नमगॆ बेड!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1575,6 +1816,11 @@ _अर्जुनने कहा—_ गन्धर्व! यदि तु�
 Gratified with thee, I will give thee my science.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वनु हेळिदनु: “होराटदल्लि माडिद स्नेहवु संतोषवन्नु नीडुत्तदॆ. नन्न जीव प्रदानदिंद संतुष्टनागि नानु निनगॆ ई विद्यॆयन्नु कॊडुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संयोगो वै प्रीतिकरो महत्सु प्रतिदृश्यते।  
@@ -1605,6 +1851,11 @@ _गन्धर्व बोला—_ महापुरुषोंके स
 That the obligation, however, may not all be on one side, I will take from thee, O Vibhatsu, O bull in Bharata's race, thy excellent and eternal weapon of fire!'
 
 "Arjuna said, 'I would accept thy horses in exchange for my weapon. Let our friendship last for ever.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बीभत्सु! भरतर्षभ! निन्निंद नानु उत्तम आग्नेयास्त्रवन्नु स्वीकरिसुत्तेनॆ. हीगॆ नम्म सख्यवु चिरवागिरलि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1641,6 +1892,11 @@ That the obligation, however, may not all be on one side, I will take from thee,
 <details><summary>Ganguli</summary>
 
 O friend, tell us for what we human beings have to stand in fear of the Gandharvas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “अस्त्रक्कॆ बदलागि निन्निंद अश्वगळन्नु स्वीकरिसुत्तेनॆ मत्तु नम्म ई संयोगवु शाश्वतवागिरलि. सख! गंधर्व! निम्मंथवर भयवन्नु हेगॆ होगलाडिसबहुदु ऎन्नुवुदन्नु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1680,6 +1936,11 @@ _अर्जुनने कहा—_ ठीक है, मैं यह अ�
 Chastisers of foes that we are and virtuous and conversant with the Vedas, tell us, O Gandharva, why in travelling in the night-time we have been censured by thee.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “अरिंदम! गंधर्व! ब्रह्मविद नावॆल्लरू रात्रियल्लि प्रयाणमाडुत्तिरुवाग नम्म मेलॆ नीनु धाळिमाडिदुदर कारणवन्नु हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कारणं ब्रूहि गन्धर्व किं तद् येन स्म धर्षिताः।  
@@ -1704,6 +1965,11 @@ Chastisers of foes that we are and virtuous and conversant with the Vedas, tell 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गंधर्वनु हेळिदनु: “पांडवनंदन! अनग्न, अनाहुत मत्तु विप्रनन्नु मुंदुमाडिकॊंडिरदे होगुत्तिद्द निम्मन्नु नानु तडॆदु धाळिमाडिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1737,6 +2003,11 @@ _गन्धर्व बोला—_ पाण्डुकुमारो! �
 <details><summary>Ganguli</summary>
 
 "The Gandharva said, 'Ye are without wives (though ye have completed the period of study). Ye are without a particular Asrama (mode of life). Lastly, ye are out without a Brahmana walking before, therefore, ye sons of Pandu, ye have been censured by me. The Yakshas, Rakshasas, Gandharvas, Pisachas, Uragas and Danavas, are possessed of wisdom and intelligence, and acquainted with the history of the Kuru race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यक्ष, राक्षस, गंधर्व, पिशाच, उरग मत्तु मानवरु विस्तार श्रीमंत कुरुवंशद चरित्रॆयन्नु हेळुत्तिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1774,6 +2045,11 @@ _गन्धर्व बोला—_ पाण्डुकुमारो! �
 O hero, I have heard too from Narada and other celestial Rishis about the good deeds of your wise ancestors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! नारदरे मॊदलाद देवर्षिगळिंद निन्न धीमंत पूर्वजर गुणगळन्नु नानु केळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदप्रभृतीनां तु देवर्षीणां मया श्रुतम्।  
@@ -1799,6 +2075,11 @@ O hero, I have heard too from Narada and other celestial Rishis about the good d
 I myself, too, while roaming over the whole earth bounded by her belt of seas, have witnessed the prowess of thy great race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सागरांबरि ई वसुमतियल्लि संचरिसुत्तिरुवाग स्वयं नाने निन्न कुलद श्रेष्ठ प्रभाववन्नु कंडिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयं चापि मया दृष्टश्चरता सागराम्बराम्।  
@@ -1822,6 +2103,11 @@ I myself, too, while roaming over the whole earth bounded by her belt of seas, h
 <details><summary>Ganguli</summary>
 
 O Arjuna, I have personal knowledge of thy preceptor, the illustrious son of Bharadwaja, celebrated throughout the three worlds for his knowledge of the Vedas and the science of arms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुन! धनुर्विद्यॆयल्लि निन्न आचार्य मूरू लोकगळल्लि विशृत यशस्वि भारद्वाजनू ननगॆ गॊत्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1850,6 +2136,11 @@ O Arjuna, I have personal knowledge of thy preceptor, the illustrious son of Bha
 O tiger in Kuru's race, O son of Pritha, I also know Dharma, Vayu, Sakra, the twin Aswins, and Pandu,--these six perpetuators of Kuru race,--these excellent celestials and human progenitors of you all. I also know that you five brothers are learned and high-souled, that ye are foremost of all wielders of weapons, that ye are brave and virtuous and observant of vows. Knowing that your understanding and hearts are excellent and your behaviour faultless, I have yet censured you. For, O thou of Kuru's race, it behoveth no man endued with might of arms to bear with patience any ill usage in the sight of his wife.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! धर्म, वायु, शक्र, अश्विनियरु मत्तु देवमानुषसत्तम निन्न तंदॆ कुरुशार्दूल पांडु ई आरु कुलवर्धनरू ननगॆ गॊत्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मं वायुं च शक्रं च विजानाम्यश्विनौ तथा।  
@@ -1876,6 +2167,11 @@ O tiger in Kuru's race, O son of Pritha, I also know Dharma, Vayu, Sakra, the tw
 Especially as, O son of Kunti, our might increaseth during the hours of darkness, accompanied by my wife I was filled with wrath.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न भ्रातृगळॆल्लरू दिव्यात्मरू, महात्मरू, सर्वशस्त्रधारिगळल्लि श्रेष्ठरू, सुचरितव्रतरू आगिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्यात्मानो महात्मानः सर्वशस्त्रभृतां वराः।  
@@ -1895,6 +2191,11 @@ Especially as, O son of Kunti, our might increaseth during the hours of darkness
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! निम्मॆल्लर उत्तम मनोबुद्धियन्नु मत्तु भावित आत्मगळन्नु तिळिदिद्दरू नानु निम्म मेलॆ इल्लि धाळिमाडिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1924,6 +2225,11 @@ Especially as, O son of Kunti, our might increaseth during the hours of darkness
 <details><summary>Ganguli</summary>
 
 O best of vow-observing men, I have, however, been vanquished by thee in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! स्त्रीयर ऎदिरु उल्लंघनॆ माडुववरन्नु नोडिद बाहुद्रविण आश्रित यारू क्षमिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1962,6 +2268,11 @@ O best of vow-observing men, I have, however, been vanquished by thee in battle.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रात्रिवेळॆयल्लि नम्म बलवु वृद्धियागुत्तदॆ. आदुदरिंद कौंतेय! पत्नियॊडनिद्द नानु कोपाविष्टनागिबिट्टॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नक्तं च बलमस्माकं भूय एवाभिवर्धते।  
@@ -1985,6 +2296,11 @@ O best of vow-observing men, I have, however, been vanquished by thee in battle.
 <details><summary>Ganguli</summary>
 
 Listen to me as I tell thee the reasons that have led to my discomfiture.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तापत्यवर्धन! ईग नानु निन्निंद युद्धदल्लि सोलल्पट्टु सखनागि निंतिद्देनॆ. याव रीतियल्लि इदन्नु आचरिसबेकु ऎन्नुवुदन्नु हेळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2017,6 +2333,11 @@ Listen to me as I tell thee the reasons that have led to my discomfiture.
 The Brahmacharya is a very superior mode of life, and as thou art in that mode now, it is for this, O Partha, that I have been defeated by thee in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मचर्यवु परम धर्म मत्तु इदु निन्नल्लि गट्टियागि निंतुकॊंडिदॆ. पार्थ! इदरिंदले नीनु इंदु रणदल्लि नन्नन्नु गॆद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मचर्यं परो धर्मः स चापि नियतस्त्वयि।  
@@ -2040,6 +2361,11 @@ The Brahmacharya is a very superior mode of life, and as thou art in that mode n
 <details><summary>Ganguli</summary>
 
 O chastiser of foes, if any married Kshatriya fight with us at night, he can never escape, with life. But, O Partha, a married Kshatriya, who is sanctified with Brahma, and who hath assigned the cares of his State to a priest, might vanquish! all wanderers in the night.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ परंतप! कामवृत क्षत्रियरु ऎंदू यावरीतियल्लियू रात्रि वेळॆ नम्मल्लि युद्धमाडि जीवितवागिरलु साध्यविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2067,6 +2393,11 @@ O chastiser of foes, if any married Kshatriya fight with us at night, he can nev
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तापत्य! कामवृत राजनू कूड पुरोहितनन्नु मुंदिट्टुकॊंडु बंदरॆ रात्रिवेळॆ संगरदल्लि ऎल्ल निशाचरर मेलॆ जयवन्नु पडॆयबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु स्यात् कामवृत्तोऽपि पार्थ ब्रह्मपुरस्कृतः।  
@@ -2090,6 +2421,11 @@ O chastiser of foes, if any married Kshatriya fight with us at night, he can nev
 <details><summary>Ganguli</summary>
 
 O child of Tapati, men should therefore, ever employ learned priests possessing self-command for the acquisition of every good luck they desire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तापत्य! आदुदरिंदले मनुष्यनु इल्लि एने श्रेयस्सन्नु बयसिदरू आ कर्मदल्लि दांतात्म पुरोहितनन्नु बळसिकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2123,6 +2459,11 @@ O child of Tapati, men should therefore, ever employ learned priests possessing 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल नृपरू षडंगसहित वेदगळल्लि निरत, शुच, सत्यवादि, धर्मात्म, मत्तु कृतात्म पुरोहितरन्नु पडॆदिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदे षडङ्गे निरताः शुचयः सत्यवादिनः।  
@@ -2148,6 +2489,11 @@ O child of Tapati, men should therefore, ever employ learned priests possessing 
 That Brahmana is worthy of being the king's priest who is learned in the Vedas and the six branches thereof, who is pure and truthful, who is of virtuous soul and possessed of self-command.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शीलवंत, शुचि, वाग्मि मत्तु धर्मविद पुरोहितनन्नु पडॆदिद्द राजनिगॆ इल्लि जय मत्तु नंतर स्वर्गवु निश्चयवादद्दु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जयश्च नियतो राज्ञः स्वर्गश्च तदनन्तरम्।  
@@ -2167,6 +2513,11 @@ That Brahmana is worthy of being the king's priest who is learned in the Vedas a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अलब्धवन्नु पडॆयलु मत्तु पडॆदुदन्नु परिरक्षिसलु राजनु गुणसमन्वित पुरोहितनन्नु इट्टुकॊळ्ळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2198,6 +2549,11 @@ That Brahmana is worthy of being the king's priest who is learned in the Vedas a
 The monarch becometh ever victorious and finally earneth heaven who hath for his priest a Brahmana conversant with the rules of morality, who is a master of words, and is pure and of good behaviour. The king should always select an accomplished priest in order to acquire what he hath not and protect what he hath. He who desireth his own prosperity should ever be guided by his priest, for he may then obtain ever the whole earth surrounded by her belt of seas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरोहितन सलहॆयंतॆये नडॆदुकॊंडरॆ नृपनु मेरुवरोत्तंसॆ सागरांबरॆ सर्व पृथ्वियन्नू हॊंदलु इच्छिसबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरोहितमते तिष्ठेद् य इच्छेद् भूतिमात्मनः।  
@@ -2221,6 +2577,11 @@ The monarch becometh ever victorious and finally earneth heaven who hath for his
 <details><summary>Ganguli</summary>
 
 O son of Tapati, a king, who is without a Brahmana, can never acquire any land by his bravery or glory of birth alone.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तापत्य! अब्राह्मण भूमिपतियु केवल शौर्यदिंद अथवा उत्तम जन्मदिंद ऎंदू यावुदे रीतियल्लियू भूमियन्नु जयिसलु शक्यनागलार.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2248,6 +2609,11 @@ O son of Tapati, a king, who is without a Brahmana, can never acquire any land b
 Know, therefore, O perpetuator of Kuru's race, that the kingdom lasteth for ever in which Brahmanas have power.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुवंशवर्धन! आदुदरिंद ब्राह्मणप्रमुख राज्यवन्नु चिरवागि पालिसलु साध्य ऎन्नुवुदन्नु तिळिदुको.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादेवं विजानीहि कुरूणां वंशवर्धन।  
@@ -2257,6 +2623,16 @@ Know, therefore, O perpetuator of Kuru's race, that the kingdom lasteth for ever
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अतः कौरवोंके कुलकी वृद्धि करनेवाले अर्जुन! आप यह जान लें कि जहाँ विद्वान् ब्राह्मणोंकी प्रधानता हो, उसी राज्यकी दीर्घकालतक रक्षा की जा सकती है॥८०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि चैत्रपर्वदल्लि गंधर्वपराभवदल्लि नूराऐवत्तॊंभत्तनॆय अध्यायवु.
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि चैत्रपर्वदल्लि गंधर्वपराभवदल्लि नूराऐवत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

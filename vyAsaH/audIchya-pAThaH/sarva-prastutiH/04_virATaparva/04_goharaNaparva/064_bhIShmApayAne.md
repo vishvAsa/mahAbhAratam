@@ -14,6 +14,11 @@ title_full = "064 अर्जुन और भीष्मका अद्भ�
 
 अर्जुन और भीष्मका अद्‌भुत युद्ध तथा मूर्च्छित भीष्मका सारथिद्वारा रणभूमिसे हटाया जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीष्मार्जुनर युद्धद वर्णनॆ, अर्जुनन बाणगळिंद मूर्छितनाद भीष्मनन्नु सारथियु रणदिंद आचॆ कॊंडॊय्दुदु (1-44).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "064 अर्जुन और भीष्मका अद्भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग योधरु हतरागुत्तिरलु, दुराधर्ष प्रतापवान् शांतनव भीष्मनु धनंजयनॆडॆगॆ नुग्गिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -53,6 +63,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुवर्णखचित श्रेष्ठ धनुस्सन्नु हिडिदु, हरित मॊनॆगळ मत्तु मर्मभेदक शक्तिय बाणगळन्नु हिडिदु, तलॆयमेलॆ बॆळ्गॊडॆयन्नु तळॆद आ नरश्रेष्ठनु सूर्योदयदल्लि पर्वतदंतॆ शोभिसुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +114,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'After Bhishma had fled, leaving the van of battle, the illustrious son of Dhritarashtra hoisting high flag approached Arjuna, bow in hand and setting up a loud roar.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ गांगेयनु शंखवन्नूदि कौरवरिगॆ हर्षवन्नुंटुमाडि, बलक्कॆ तिरुगि बीभत्सुवन्नु ऎदुरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रध्माय शङ्खं गाङ्गेयो धार्तराष्ट्रान् प्रहर्षयन्।  
@@ -119,6 +139,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ बरुत्तिरुव अवनन्नु कंडु परवीरह कौंतेयनु संतोषगॊंडु मोडवन्नु पर्वतदंतॆ ऎदुरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुदीक्ष्य समायान्तं कौन्तेयः परवीरहा।  
@@ -138,6 +163,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग वीर्यवंत भीष्मनु भुसुगुडुव सर्पगळंतिरुव महावेगवुळ्ळ ऎंटु बाणगळन्नु पार्थन ध्वजद मेलॆ प्रयोगिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -165,6 +195,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उरियुत्तिद आ बाणवु पांडुपुत्रन ध्वजक्कॆ तागि कपियन्नू ध्वजाग्रदल्लि नॆलॆगॊंडिद्दवन्नू हॊडॆदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते ध्वजं पाण्डुपुत्रस्य समासाद्य पतत्त्रिणः।  
@@ -191,6 +226,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग पांडवनु अगल अलगन्नुळ्ळ दॊड्ड भल्लॆयिंद भीष्मन कॊडॆयन्नु कत्तरिदनु मत्तु अदु तक्षणवे नॆलदमेलॆ बिद्दितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भल्लेन महता पृथुधारेण पाण्डवः।  
@@ -216,6 +256,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शीघ्रकर्मि कौंतेयनु अवन दृढ ध्वजवन्नू, रथद कुदुरॆगळन्नू, पक्कदल्लिद्द इब्बरु सारथिगळन्नू बाणगळिंद हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -287,6 +332,11 @@ And with a spear-headed shaft shot from his bow stretched to the ear, he pierced
 And cut by that arrow, the warm life-blood gushed out profusely from the wound.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलि मत्तु वासवनिगॆ नडॆदंतॆ भीष्म पार्थरिगॆ रोमांचनकारि तुमुल युद्धवु नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोस्तदभवद् युद्धं तुमुलं लोमहर्षणम्।  
@@ -313,6 +363,11 @@ And cut by that arrow, the warm life-blood gushed out profusely from the wound.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मार्जुनरिगॆ नडॆद युद्धदल्लि भल्लॆगळु भल्लॆगळिगॆ तागि मळॆगालद मिणुकु हुळुगळंतॆ आकाशदल्लि हॊळॆदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -342,6 +397,13 @@ And cut by that arrow, the warm life-blood gushed out profusely from the wound.
 And the blood trickling down his body shone beautifully like a wreath of golden flowers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ऎडगै मत्तु बलगै ऎरडरिंदलू शरगळन्नु बिडुत्तिद्द पार्थन गांडीववु अग्निचक्रदंतित्तु.
+
+मळॆयिंद पर्वतवन्नु मुच्चिबिडुव मोडदंतॆ अवनु आ हरित नूरु बाणगळिंद भीष्मनन्नु मुच्चिबिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निचक्रमिवाविद्धं सव्यदक्षिणमस्यतः ।  
@@ -369,6 +431,11 @@ And the blood trickling down his body shone beautifully like a wreath of golden 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मेलॆद्दु बरुव अलॆयन्नु तडॆयुवंतॆ ऎरगुव आ बाणगळ मळॆयन्नु भीष्मनु बाणगळिंद कत्तरिसि अर्जुननन्नु तडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां स वेलामिवोद्‌भूतां शरवृष्टिं समुत्थिताम्।  
@@ -388,6 +455,11 @@ And the blood trickling down his body shone beautifully like a wreath of golden 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+समरदल्लि तुंडुतुंडागि कत्तरिसल्पट्ट आ बाणसमूहगळु अर्जुनन रथद मेलॆ उदुरिबिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -409,6 +481,11 @@ And the blood trickling down his body shone beautifully like a wreath of golden 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग पांडवन रथदिंद मिडितॆगळ हिंडिनंतॆ चिन्नद गरिगळन्नुळ्ळ बाणगळ मळॆयु शीघ्रवागि हॊम्मितु. भीष्मनु पुनः अदन्नु नूरारु हरित बाणगळिंद कत्तरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +511,11 @@ And the blood trickling down his body shone beautifully like a wreath of golden 
 <details><summary>Ganguli</summary>
 
 And struck by Duryodhana with the shaft, the swift-handed Arjuna of unfailing strength, swelling with rage, pierced the king in return, taking up arrows that were endued with the energy of snakes of virulent poison.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग कौरवरॆल्लरु नुडिदरु: “साधु! साधु! अर्जुननॊडनॆ युद्धमाडुत्तिरुव भीष्मनु असाध्यवादुदन्नु माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -463,6 +545,11 @@ And struck by Duryodhana with the shaft, the swift-handed Arjuna of unfailing st
 And Duryodhana of formidable energy attacked Partha, and Partha also, that foremost of heroes, attacked Duryodhana. And it was that those foremost of men, both born in the race of Ajamida, struck each other alike in the combat. And then (seated) on an infuriate elephant huge as a mountain and supported by four cars, Vikarna rushed against Jishnu, the son of Kunti. And beholding that huge elephant, advancing with speed, Dhananjaya struck him on the head between the temples with an iron arrow of great impetus shot from the bow-string stretched to the ear. And like the thunderbolt hurled by Indra splitting a mountain, that arrow furnished with vulturine wings, shot by Partha, penetrated, up to the very feathers, into the body of that elephant huge as hill.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु बलशालि, तरुण, दक्ष मत्तु शीघ्रकारि. शंतनुपुत्र भीष्म, देवकीसुत कृष्ण, महाबलशालि आचार्यशेष्ठ भारद्वाजनन्नु बिट्टरॆ बेरॆयारु ताने रणदल्लि पार्थन वेगवन्नु सहिसिकॊळ्ळबल्लरु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलवांस्तरुणो दक्षः क्षिप्रकारी धनंजयः।  
@@ -488,6 +575,11 @@ And Duryodhana of formidable energy attacked Partha, and Partha also, that forem
 <details><summary>Ganguli (vv. 22–26)</summary>
 
 And sorely afflicted by the shaft, that lord of the elephant species began to tremble, and deprived of strength fell down on the ground in intense anguish, like the peak of mountain riven by thunder.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबलशालिगळागिद्द आ पुरुषश्रेष्ठरीर्वरू अस्त्रगळिंद अस्त्रगळन्नु तडॆगट्टुत्ता युद्धक्रीडॆयन्नाडुत्ता ऎल्ल जीविगळ कण्णुगळन्नू मरुळुगॊळिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -517,6 +609,11 @@ And sorely afflicted by the shaft, that lord of the elephant species began to tr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्म, इंद्र, अग्नि, कुबेर, वरुण, यम, वायु इवरिंद पडॆद भयंकर अस्त्रगळन्नु प्रयोगिसुत्तिद्द आ महात्मरु रणरंगदल्लि चरिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राजापत्यं तथैवैन्द्रमाग्नेयं रौद्रदारुणम् ।  
@@ -538,6 +635,11 @@ And sorely afflicted by the shaft, that lord of the elephant species began to tr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवरिब्बरू युद्धदल्लि तॊडगिरुवुदन्नु कंडु ऎल्ल जीविगळू विस्मयगॊंडु “महाबाहु पार्थ! लेसु! भीष्म! लेसु!” ऎंदु नुडिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विस्मितान्यथ भूतानि तौ दृष्ट्वा संयुगे तदा।  
@@ -557,6 +659,11 @@ And sorely afflicted by the shaft, that lord of the elephant species began to tr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“भीष्म-पार्थर युद्धदल्लि कंडुबरुत्तिरुव ई महास्त्रगळ महाप्रयोगवु मनुष्यरल्लि काणतक्कद्दल्ल!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -582,6 +689,11 @@ And sorely afflicted by the shaft, that lord of the elephant species began to tr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ सर्वास्त्रकोविदर नडुवॆ अस्त्रयुद्धवु नडॆयितु. आग अर्जुननु पक्कक्कॆ सरिदु अगल अलगुगळन्नुळ्ळ बाणगळिंद भीष्मन स्वर्णखचित बिल्लन्नु कत्तरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -639,6 +751,11 @@ And that best of elephants falling down on the earth, Vikarna suddenly alighting
 And having slain with that thunder-like arrow that elephant huge as a mighty hill and looking like a mass of clouds, the son of Pritha smote Duryodhana in the breast with another arrow of the same kind. And both the elephant and the king having thus been wounded, and Vikarna having broken and fled along with the supporters of the king's car, the other warriors, smitten with the arrows shot from the Gandiva, fled from the field in panic. And beholding the elephant slain by Partha, and all the other warriors running away, Duryodhana, the foremost of the Kurus, turning away his car precipitately fled in that direction where Partha was not.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहु महाबलशालि भीष्मनु ऎवॆयिक्कुवष्टरल्लि बेरॊंदु बिल्लन्नु तॆगॆदुकॊंडु हॆदॆयेरिसि, कोपदिंद युद्धदल्लि धनंजयन मेलॆ बेग बाणगळन्नु बिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निमेषान्तरमात्रेण भीष्मोऽन्यत् कार्मुकं रणे।  
@@ -660,6 +777,11 @@ And having slain with that thunder-like arrow that elephant huge as a mighty hil
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महातेजस्वि अर्जुननू कूड भीष्मन मेलॆ विचित्रवू हरितवू आद अनेक बाणगळन्नु बिट्टनु. हागॆये भीष्मनू कूड अर्जुनन मेलॆ बिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनोऽपि शरांस्तीक्ष्णान्‌ भीष्माय निशितान् बहून्।  
@@ -679,6 +801,11 @@ And having slain with that thunder-like arrow that elephant huge as a mighty hil
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! निरंतरवागि बाणगळन्नु बिडुत्तिद्द आ दिव्यास्त्रविद महात्मरल्लि व्यत्यासवे काणुत्तिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -711,6 +838,11 @@ And having slain with that thunder-like arrow that elephant huge as a mighty hil
 And when Duryodhana was fast running away in alarm, pierced by that arrow and vomitting forth blood, Kiritin, still eager for battle and capable of enduring every enemy, thus censured him from wrath, 'Sacrificing thy great fame and glory, why dost thou fly away, turning the back?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग किरीटमाली अतिरथ कुंतीपुत्रनु हत्तु दिक्कुगळन्नू बाणगळिंद मुच्चिदनु. शांतनवनू हागॆये माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथावृणोद् दश दिशः शरैरतिरथस्तदा।  
@@ -730,6 +862,11 @@ And when Duryodhana was fast running away in alarm, pierced by that arrow and vo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ युद्ददल्लि अर्जुननन्नु भीष्मनू, भीष्मनन्नु अर्जुननू मीरिसिदंतित्तु. अदु लोकदल्लि अद्भुतवायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -757,6 +894,11 @@ And when Duryodhana was fast running away in alarm, pierced by that arrow and vo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग भीष्मन शूर रथरक्षकरु अर्जुननिंद हतरागि अवन रथदॆडॆयल्लि बिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवेन हताः शूरा भीष्मस्य रथरक्षिणः।  
@@ -777,6 +919,11 @@ And when Duryodhana was fast running away in alarm, pierced by that arrow and vo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग अर्जुनन गांडीवदिंद हॊरबंद गरिसहित बाणगळु हगॆयन्नु इल्लदंतॆ माडुव बयकॆयिंद मुन्नुग्गिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गाण्डीवनिर्मुक्ता निरमित्रं चिकीर्षवः।  
@@ -796,6 +943,11 @@ And when Duryodhana was fast running away in alarm, pierced by that arrow and vo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन रथदिंद हॊम्मुत्तिद्द, बॆळगुत्तिद्द सुवर्णखचित बाणगळु आकाशदल्लि हंसगळ सालिनंतॆ काणुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -820,6 +972,11 @@ And when Duryodhana was fast running away in alarm, pierced by that arrow and vo
 <details><summary>Ganguli</summary>
 
 Why are not those trumpet? sounded now, as they were when thou hadst set out from thy kingdom?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बलवागि प्रयोगिसलाद अवन आ विचित्र दिव्यास्त्रवन्नु इंद्रसहितरागि आकाशदल्लि देवतॆगळु नोडुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -847,6 +1004,11 @@ Why are not those trumpet? sounded now, as they were when thou hadst set out fro
 Lo, I am an obedient servant of Yudhishthira, myself being the third son of Pritha, standing here for battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विचित्रवू अद्भुतवू आद अदन्नु नोडि बहळ संतोषगॊंड पतापि गंधर्व चित्रसेननु देवेंद्रन मुंदॆ अर्जुननन्नु हॊगळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्वा परमप्रीतो गन्धर्वश्चित्रमद्‌भुतम्।  
@@ -866,6 +1028,11 @@ Lo, I am an obedient servant of Yudhishthira, myself being the third son of Prit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ऒंदक्कॊंदु अंटिकॊंडंतॆ होगुत्तिरुव शत्रुगळन्नु सीळुव ई बाणगळन्नु नोडु. अर्जुनन ई दिव्यास्त्रप्रयोगवु अद्भुतवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -895,6 +1062,11 @@ Lo, I am an obedient servant of Yudhishthira, myself being the third son of Prit
 <details><summary>Ganguli (vv. 39–46)</summary>
 
 Turn back, show me thy face, O son of Dhritarashtra, and bear in thy mind the behaviour of kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु मानवरु नंबुवुदिल्ल. इदु अवरल्लिल्ल. प्राचीन कालद ई महास्त्रगळ कूटवु विचित्रवादुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -943,6 +1115,11 @@ Turn back, show me thy face, O son of Dhritarashtra, and bear in thy mind the be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आकाशदल्लि ज्वलिसुत्तिरुव मध्याह्नद सूर्यनंतिरुव अर्जुननन्नु सैन्यगळु कण्णॆत्ति नोडलारवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मध्यंदिनगतं सूर्यं प्रतपन्तमिवाम्बरे ।  
@@ -981,6 +1158,11 @@ Turn back, show me thy face, O son of Dhritarashtra, and bear in thy mind the be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इवरिब्बरू तम्म कार्यगळल्लि प्रसिद्धरु. इब्बरू युद्धविशारदरु. इब्बरू कॆलसदल्लि समानरु. इब्बरू युद्धदल्लि ऎदुरिसलागदवरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभौ विश्रुतकर्माणावुभौ तीव्रपराक्रमौ ।  
@@ -1001,6 +1183,11 @@ Turn back, show me thy face, O son of Dhritarashtra, and bear in thy mind the be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! चित्रसेननु हीगॆ हेळलु देवेंद्रनु दिव्य हूमळॆयिंद आ पार्थ-भीष्मर कूटवन्नु गौरविसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तो देवराजस्तु पार्थभीष्मसमागमम् ।  
@@ -1020,6 +1207,11 @@ Turn back, show me thy face, O son of Dhritarashtra, and bear in thy mind the be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग शांतनव भीष्मनु बाणप्रयोगमाडुत्तिद्द अर्जुनननल्लि आस्पदवन्नु कंडु ऎडबदिगॆ हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1049,6 +1241,11 @@ Turn back, show me thy face, O son of Dhritarashtra, and bear in thy mind the be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग अर्जुननु नक्कु बहु तेजस्वि भीष्मन बिल्लन्नु हद्दिन गरिगळन्नुळ्ळ अगलवाद अलगिन बाणदिंद कत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रहस्य बीभत्सुः पृथुधारेण कार्मुकम्।  
@@ -1074,6 +1271,11 @@ Turn back, show me thy face, O son of Dhritarashtra, and bear in thy mind the be
 The name Duryodhana bestowed on thee before is hereby rendered meaningless. When thou runnest away, leaving the battle, where is thy persistence in battle? Neither do I behold thy body-guards. O Duryodhana, before nor behind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये कुंतीपुत्र धनंजयनु पराक्रमदिंद प्रयत्निसुत्तिद्द अवन ऎदॆगॆ हत्तु बाणगळिंद हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैनं दशभिर्बाणैः प्रत्यविध्यत् स्तनान्तरे।  
@@ -1093,6 +1295,11 @@ The name Duryodhana bestowed on thee before is hereby rendered meaningless. When
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यद्धदल्लि ऎदुरिसलागद महाबाहु गांगेयनु पीडितनागि रथद दंडवन्नु हिडिदु अस्वस्थनंतॆ बहळ हॊत्तु कुळितुबिट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1124,6 +1331,11 @@ The name Duryodhana bestowed on thee before is hereby rendered meaningless. When
 O foremost of men, fly thou away and save thy life which is dear from the hands of Pandu's son.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रज्ञॆतप्पिद आ महारथनन्नु रक्षिसुवुदक्कागि रथाश्वगळ सारथियु उपदेशवन्नु नॆनॆदु अवनन्नु कॊंडॊय्दनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं विसंज्ञमपोवाह संयन्ता रथवाजिनाम्।  
@@ -1133,6 +1345,11 @@ O foremost of men, fly thou away and save thy life which is dear from the hands 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वे बेहोश थे। ‘ऐसी दशामें सारथिको रथीकी रक्षा करनी चाहिये’ इस उपदेशका स्मरण करके महारथी भीष्मकी प्राणरक्षाके उद्देश्यसे उनके रथ और घोड़ोंको काबूमें रखनेवाला सारथि उन्हें संग्रामभूमिसे दूर हटा ले गया॥४९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि उत्तरगोग्रहदल्लि भीष्मापयानदल्लि ऐवत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

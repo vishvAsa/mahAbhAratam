@@ -14,6 +14,11 @@ title_full = "241 कौरवोंका गन्धर्वोंके स
 
 कौरवोंका गन्धर्वोंके साथ युद्ध और कर्णकी पराजय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुर्योधननु सेनॆयॊंदिगॆ द्वैतवनवन्नु बलवंत माडि प्रवेशिसलु गंधर्वरॊडनॆ नडॆद युद्ध (1-20). कोपगॊंड गंधर्वराज चित्रसेननु मायायुद्धवन्नु प्रारंभिसिदुदु; कर्णनु पलायन माडिदुदु (21-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "241 कौरवोंका गन्धर्वोंके स
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Those soldiers then, O king, all went back to Duryodhana and repeated to him every word that the Gandharvas had said.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महाराज! अवरॆल्लरू ऒट्टिगॆ दुर्योधनन बळिसारि अवरु कौरवन कुरितु हेळिदुदन्नु वरदिमाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 And, O Bharata, finding that his soldiers had been opposed by the Gandharvas, Dhritarashtra's son, endued with energy, was filled with rage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! गंधर्वरिंद सेनॆयु तडॆयल्पट्टितु ऎंदु केळि प्रतापि धार्तराष्ट्रनु सिट्टिनिंद सेनॆगॆ उत्तरिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धर्वैर्वारिते सैन्ये धार्तराष्ट्रः प्रतापवान्।  
@@ -87,6 +102,11 @@ And, O Bharata, finding that his soldiers had been opposed by the Gandharvas, Dh
 <details><summary>Ganguli</summary>
 
 And the king addressed his soldiers, saying, 'Punish these wretches who desire to oppose my will, even if they have come hither to sport, accompanied by all the celestials with him of a hundred sacrifices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ऎल्ल देवतॆगळॊंदिगॆ शतक्रतुवे आडुत्तिद्दरू धर्मवन्नु तिळियदे ननगॆ अप्रियवादुदन्नु माडुव अवरन्नु शिक्षिसि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +134,11 @@ And the king addressed his soldiers, saying, 'Punish these wretches who desire t
 And hearing these words of Duryodhana, the sons and officers of Dhritarashtra all endued with great strength, as also warriors by thousands, began to arm themselves for battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधनन मातन्नु केळि ऎल्ल महाबलशालि धार्तराष्ट्ररू सहस्रारु योधरू सन्नद्धरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनवचः श्रुत्वा धार्तराष्ट्रा महाबलाः।  
@@ -133,6 +158,11 @@ And hearing these words of Duryodhana, the sons and officers of Dhritarashtra al
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु गंधर्वरन्नु सदॆबडिदु, हत्तुदिक्कुगळन्नू महा सिंहनाददिंद तुंबिसि, बलात्कारवागि आ वनवन्नु प्रवेशिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +190,13 @@ And hearing these words of Duryodhana, the sons and officers of Dhritarashtra al
 <details><summary>Ganguli</summary>
 
 And filling the ten sides with loud leonine roars and rushing at those Gandharvas that had been guarding the gates, they entered the forest. And as the Kuru soldiers entered the forest, other Gandharvas came up and forbade them to advance. And though gently forbidden by the Gandharvas to advance, the Kuru soldiers, without regarding them in the least, began to enter that mighty forest. And when those rangers of the sky found that the warriors of Dhritarashtra along with their king could not be stopped by words they all went to their king Chitrasena and represented everything unto him. And when Chitrasena, the king of the Gandharvas, came to know all this he became filled with rage, alluding to the Kuru, and commanded his followers saying, 'Punish these wretches of wicked behaviour.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वसुधाधिप! इतर गंधर्वरु कुरुसैनिकरन्नु तडॆयुत्तिद्दरु; गंधर्वरु अवरन्नु सामदिंद तडॆयुत्तिद्दरु. आदरॆ अवरु गंधर्वरन्नु अनादरिसि आ महा वनवन्नु प्रवेशिसिदरु.
+
+राजरॊंदिगॆ धार्तराष्ट्ररु अवर मातिनंतॆ निल्लदिद्दाग अवरॆल्लरू आकाशक्केरि चित्रसेननिगॆ निवेदिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -193,6 +230,11 @@ And filling the ten sides with loud leonine roars and rushing at those Gandharva
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वराज चित्रसेननु कोपदिंद कौरवर कुरितु “आ अनार्यरन्नु शिक्षिसि!” ऎंदु अवरॆल्लरिगू हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धर्वराजस्तान् सर्वानब्रवीत् कौरवान् प्रति ॥ ८ ॥  
@@ -222,6 +264,11 @@ And filling the ten sides with loud leonine roars and rushing at those Gandharva
 <details><summary>Ganguli</summary>
 
 And, O Bharata, when the Gandharvas were so commanded by Chitrasena, they rushed weapons in hand, towards the Dhritarashtra ranks.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! चित्रसेननिंद हीगॆ अनुज्ञॆगॊळल्पट्ट गंधर्वरु ऎल्लरू आयुधगळन्नु हिडिदु धार्तराष्ट्रर मेलॆ धाळि माडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -255,6 +302,11 @@ And, O Bharata, when the Gandharvas were so commanded by Chitrasena, they rushed
 And beholding the Gandharvas impetuously rushing towards them with upraised weapons, the Kuru warriors precipitously fled in all directions at the very sight of Duryodhana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आयुधगळन्नु हिडिदु शीघ्रवागि मेलॆ बीळुत्तिरुव गंधर्वरन्नु नोडि सेनॆयल्लि ऎल्लरू धार्तराष्ट्रनु नोडुत्तिद्दंतॆये पलायन माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् दृष्ट्वा पततः शीघ्रान्‌ गन्धर्वानुद्यतायुधान् ॥ १० ॥  
@@ -284,6 +336,11 @@ And beholding the Gandharvas impetuously rushing towards them with upraised weap
 <details><summary>Ganguli</summary>
 
 And beholding the Kuru soldiers all flying from the field with their backs to the foe, the heroic Radheya alone fled not.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ ऎल्ल धार्तराष्ट्ररू पाराङ्मुखरागि ओडिदुदन्नु नोडिद वीर वैकर्तननु पराङ्मुखनागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -317,6 +374,11 @@ And beholding the Kuru soldiers all flying from the field with their backs to th
 And seeing the mighty host of the Gandharvas rushing towards him, Radheya checked them by a perfect shower of arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वर आ महासेनॆयु कॆळगिळियुत्तिद्दुदन्नु नोडि राधेयनु महा शरवर्षदिंद अवरन्नु तडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आपतन्तीं तु सम्प्रेक्ष्य गन्धर्वाणां महाचमूम् ॥ १२ ॥  
@@ -346,6 +408,11 @@ And seeing the mighty host of the Gandharvas rushing towards him, Radheya checke
 <details><summary>Ganguli</summary>
 
 And the Suta's son, owing to his extreme lightness of hand, struck hundreds of Gandharvas with Kshurapras and arrows and Bhallas and various weapons made of bones and steel.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनंदननु अति हरितवाद, करडिय करुविन हल्लिनिंद मत्तु उक्किनिंद तयारिसिद बाणगळिंद, तन्न लघुत्वदिंद नूरारु गंधर्वरन्नु गायगॊळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -379,6 +446,11 @@ And the Suta's son, owing to his extreme lightness of hand, struck hundreds of G
 And that mighty warrior, causing the heads of numerous Gandharvas to roll down within a short time, made the ranks of Chitrasena to yell in anguish.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वर शिरगळन्नु उरुळिसुत्ता आ महारथियु क्षणदल्लि चित्रसेनन आ वाहिनियन्नु चदुरिसि ऒडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पातयन्नुत्तमाङ्गानि गन्धर्वाणां महारथः ॥ १४ ॥  
@@ -410,6 +482,13 @@ And that mighty warrior, causing the heads of numerous Gandharvas to roll down w
 <details><summary>Ganguli</summary>
 
 And although they were slaughtered in great numbers by Karna endued with great intelligence, yet the Gandharvas returned to the charge by hundreds and thousands. And in consequence of the swarms of Chitrasena's warriors rushing impetuously to the field the earth itself became soon covered by the Gandharva host.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धीमंत सूतपुत्रनिंद हीगॆ गंधर्वरु वधिसल्पडलु, नूरारु सहस्रारु संख्यॆगळल्लि अवरु पुनः धाविसि बंदरु.
+
+क्षणमात्रदल्लि पृथ्वियु महावेगदिंद मेलॆ बीळुत्तिरुव चित्रसेनन सैनिकरिंद गंधर्वभूतवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -448,6 +527,11 @@ And although they were slaughtered in great numbers by Karna endued with great i
 Then king Duryodhana, and Sakuni, the son of Suvala, and Dussasana, and Vikarna, and other sons of Dhritarashtra, seated on cars the clatter of whose wheels resembled the roars of Garuda, returned to the charge, following the lead of Karna, and began to slaughter that host.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर गरुडनंतॆ किरुचित्तिरुव आ सेनॆय मेलॆ रथगळिंद राज दुर्योधन, सौबल शकुनि, दुःशासन, विकर्ण मत्तु धृतराष्ट्रन इतर मक्कळु आक्रमण माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ दुर्योधनो राजा शकुनिश्चापि सौबलः ॥ १७ ॥  
@@ -483,6 +567,11 @@ Then king Duryodhana, and Sakuni, the son of Suvala, and Dussasana, and Vikarna,
 And desirous of supporting Karna, these princes invested the Gandharva army, with a large number of cars and a strong body of horses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मत्तॊम्मॆ कर्णनन्नु मुंदिरिसिकॊंडु युद्धमाडि, वैकर्तननन्नु बॆंबलिसुत्ता, महा रथघोषदिंद मत्तु कुदुरॆगळ तुळितदिंद गंधर्वरन्नु तडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयश्च योधयामासुः कृत्वा कर्णमथाग्रतः।  
@@ -515,6 +604,13 @@ And desirous of supporting Karna, these princes invested the Gandharva army, wit
 <details><summary>Ganguli</summary>
 
 Then the whole of the Gandharva host began to fight with the Kauravas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग गंधर्वरॆल्लरू कौरवर मेलॆरगिदरु मत्तु अल्लि मैनविरेळिसुव महा तुमुल युद्दवु नडॆयितु.
+
+आग शरपीडितराद गंधर्वरु स्वल्प मृदुवागलु पीडितराद गंधर्वरन्नु नोडि कौरवरु जोरागि कूगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -554,6 +650,11 @@ And the encounter that took place between the contending hosts was fierce in the
 "And seeing the Gandharva host yielding to fear, the angry Chitrasena sprang from his seat, resolved to exterminate the Kuru army. And conversant with various modes of warfare, he waged on the fight, aided by his weapons of illusion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वरु हिंजरियुत्तिद्दन्नु नोडि रोषगॊंड चित्रसेननु कोपदिंद अवरॆल्लरन्नू ऒट्टिगे संहरिसलु आसनदिंद मेलॆद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धर्वांस्त्रासितान् दृष्ट्वा चित्रसेनो ह्यमर्षणः ॥ २२ ॥  
@@ -583,6 +684,11 @@ And the encounter that took place between the contending hosts was fierce in the
 <details><summary>Ganguli</summary>
 
 And the Kaurava warriors were then all deprived of their senses by the illusion of Chitrasena.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवनु मायास्त्रवन्नु बळसि चित्रमार्गदल्लि युद्धमाडिदनु. चित्रसेनन मायॆयु कौरवरन्नु मोसगॊळिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -617,6 +723,11 @@ And the Kaurava warriors were then all deprived of their senses by the illusion 
 And then, O Bharata, it seemed that every warrior of the Kuru army was fallen upon and surrounded by ten Gandharvas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! धार्तराष्ट्रन प्रतियॊब्ब योधनन्नू हत्तु हत्तु मंदि गंधर्वरु सुत्तुवरॆदु तडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकैको हि तदा योधो धार्तराष्ट्रस्य भारत।  
@@ -647,6 +758,11 @@ And then, O Bharata, it seemed that every warrior of the Kuru army was fallen up
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महाबलदिंद पीडितराद अवरु रणदल्लि भीतिगॊंडु राजा युधिष्ठिरनिद्दल्लिगॆ ओडिहोदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -684,6 +800,11 @@ And then, O Bharata, it seemed that every warrior of the Kuru army was fallen up
 And attacked with great vigour, the Kuru host was greatly afflicted and struck with panic. O king, all of them that liked to live, fled from the field. But while the entire Dhritarashtra host broke and fled, Karna, that offspring of the Sun, stood there, O king, immovable as a hill.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! धार्तराष्ट्ररॆल्लरू पीडितरागिरलु वैकर्तन कर्णनु गिरियंतॆ अचलवागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भज्यमानेष्वनीकेषु धार्तराष्ट्रेषु सर्वशः ।  
@@ -714,6 +835,11 @@ And attacked with great vigour, the Kuru host was greatly afflicted and struck w
 Indeed, Duryodhana and Karna and Sakuni, the son of Suvala, all fought with the Gandharvas, although every one of them was much wounded and mangled in the encounter. All the Gandharvas then, desirous of slaying Karna, rushed together by hundreds and thousands towards Karna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चॆन्नागि गायगॊंडिद्दरू दुर्योधन, कर्ण मत्तु सौबल शकुनियरु समरदल्लि गंधर्वरॊडनॆ होराडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनश्च कर्णश्च शकुनिश्चापि सौबलः।  
@@ -733,6 +859,11 @@ Indeed, Duryodhana and Karna and Sakuni, the son of Suvala, all fought with the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नूरारु सहस्रारु गंधर्वरॆल्लरू ऒट्टिगे अवनन्नु कॊल्लुव उद्देशदिंद रणदल्लि कर्णन मेलॆ ऎरगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -757,6 +888,11 @@ Indeed, Duryodhana and Karna and Sakuni, the son of Suvala, all fought with the 
 <details><summary>Ganguli</summary>
 
 And those mighty warriors, desirous of slaying the Suta's son, surrounded him on all sides, with swords and battle-axes and spears.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लकडॆयिंदलू सुत्तुवरॆदु सूतपुत्रनन्नु खड्गगळिंद, पट्टिशगळिंद, शूलगळिंद मत्तु गदॆगळिंद आ महाबलरु हॊडॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -784,6 +920,11 @@ And those mighty warriors, desirous of slaying the Suta's son, surrounded him on
 And some cut down the yoke of his car, and some his flagstaff, and some the shaft of his car, and some his horses, and some his charioteer. And some cut down his umbrella and some the wooden fender round his car and some the joints of his car.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु नॊगवन्नु मुरिदरु, अन्यरु ध्वजवन्नु कॆळगिळिसिदरु, इन्नू कॆलवरु कुदुरॆगळन्नु मत्तु इतररु सूतनन्नु कॆळगुरुळिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्येऽस्य युगमच्छिन्दन् ध्वजमन्ये न्यपातयन्।  
@@ -807,6 +948,11 @@ And some cut down the yoke of his car, and some his flagstaff, and some the shaf
 <details><summary>Ganguli</summary>
 
 It was thus that many thousands of Gandharvas, together attacking his car, broke it into minute fragments.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु छत्रवन्नु मत्तु वरूथवन्नु इन्नु कॆलवरु बंधुरवन्नु हीगॆ बहळ सहस्र गंधर्वरु अवन रथवन्नु तुंडु तुंडु माडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -841,6 +987,11 @@ It was thus that many thousands of Gandharvas, together attacking his car, broke
 And while his car was thus attacked, Karna leaped therefrom with sword and shield in hand, and mounting on Vikarna's car, urged the steeds for saving himself."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग सूतपुत्रनु खड्ग तुमुरगळन्नु हिडिदु हारि विकर्णन रथद मेलॆ कुळितु तप्पिसिकॊळ्ळलु कुदुरॆगळन्नु प्रचोदिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रथादवप्लुत्य सूतपुत्रोऽसिचर्मभृत् ।  
@@ -850,6 +1001,11 @@ And while his car was thus attacked, Karna leaped therefrom with sword and shiel
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब सूतपुत्र कर्ण हाथमें तलवार और ढाल लिये अपने रथसे कूद पड़ा और विकर्णके रथपर बैठकर अपने प्राण बचानेके लिये उसके घोड़ोंको जोर-जोरसे हाँकने लगा॥३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि घोषयात्रा पर्वदल्लि कर्णपराभवदल्लि इन्नूरामूवत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

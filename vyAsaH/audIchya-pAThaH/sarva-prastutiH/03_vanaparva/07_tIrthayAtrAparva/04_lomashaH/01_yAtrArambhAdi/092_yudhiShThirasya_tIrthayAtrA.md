@@ -15,6 +15,11 @@ title_full = "092 महर्षि लोमशके मुखसे इन�
 महर्षि लोमशके मुखसे इन्द्र और अर्जुनका संदेश सुनकर युधिष्ठिरका प्रसन्न होना  
 और तीर्थयात्राके लिये उद्यत हो अपने अधिक साथियोंको विदा करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धनंजयनु युधिष्ठिरनिगॆ कळुहिसिद संदेशवन्नु लोमशनु तिळिसुवुदु (1-7). लोमशनु युधिष्ठिरनिगॆ तीर्थयात्रॆयन्नु कैगॊळ्ळलू, जॊतॆगॆ तानू बरुवुदागियू हेळिदुदु (8-13). तीर्थयात्रॆगॆ मनस्सुमाडि युधिष्ठिरनु बहळष्टु ब्राह्मणरन्नु हस्तिनापुरक्कॆ कळुहिसिदुदु (14-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -35,6 +40,11 @@ title_full = "092 महर्षि लोमशके मुखसे इन�
 <details><summary>Ganguli</summary>
 
 "Lomasa continued, 'Listen now, O Yudhishthira, to what Dhananjaya hath said: 'Cause my brother Yudhishthira to attend to the practice of virtue which leadeth to prosperity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “युधिष्ठिर! धनंजयनु हेळि कळुहिसिदुदन्नु केळु. “नन्न अण्ण युधिष्ठिरनिगॆ जय, धर्म मत्तु श्रीयन्नु करुणिसु. तपोधन! श्रेष्ठ धर्मवन्नू तपस्सन्नू नीनु तिळिदिद्दीयॆ. सनातन श्रीमंत राजर धर्मवन्नू नीनु तिळिदिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -78,6 +88,11 @@ _लोमश मुनि कहते हैं—_ युधिष्ठि�
 Endued with wealth of asceticism, thou art conversant with the highest morality, with ascetic austerities of every kind, with the eternal duties of kings blessed with prosperity, and the high and sanctifying merit that men obtain from tirthas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषरन्नु पावनगॊळिसुव बेरॆ एनु गॊत्तिद्दरू अदन्नू आ तीर्थपुण्यदॊंदिगॆ पांडवनिगॆ दयपालिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भवान् परमं वेद पावनं पुरुषं प्रति।  
@@ -108,6 +123,11 @@ Endued with wealth of asceticism, thou art conversant with the highest morality,
 Persuade thou the sons of Pandu to acquire the merit attaching to tirthas. Do thou with thy whole soul persuade the king to visit the tirthas and give away kine.' This is what Arjuna said unto me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिवरु तीर्थगळिगॆ होगि गोवुगळ दानवन्निडुवंतॆ संपूर्णमनस्सिनिंद ई कार्यनडॆयलि! ” ऎंदु विजयनु ननगॆ हेळिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा तीर्थानि गच्छेत गाश्च दद्यात् स पार्थिवः।  
@@ -131,6 +151,11 @@ Persuade thou the sons of Pandu to acquire the merit attaching to tirthas. Do th
 <details><summary>Ganguli</summary>
 
 Indeed he also said, 'Let him visit all the tirthas protected by thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“निन्न रक्षणॆयल्लि अवनु ऎल्ल तीर्थगळन्नू संचरिसलि मत्तु दुर्ग-विषम प्रदेशगळल्लिय राक्षसरिंद रक्षितनागिरलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -158,6 +183,11 @@ Indeed he also said, 'Let him visit all the tirthas protected by thee.
 Thou wilt also protect him from Rakshasas, and watch over him in inaccessible regions and rugged mountain breasts. And as Dadhichi had protected Indra, and Angiras had protected the Sun, so do thou, O best of regenerate ones, protect the sons of Kunti from Rakshasas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दधीचियु देवेंद्रनन्नु मत्तु अंगिरसनु रवियन्नु रक्षिसिदंतॆ द्विजोत्तम! नीनु कौंतेयनन्नु राक्षसरिंद रक्षिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दधीच इव देवेन्द्रं यथा चाप्यङ्गिरा रविम्।  
@@ -183,6 +213,11 @@ Thou wilt also protect him from Rakshasas, and watch over him in inaccessible re
 Along the way are many Rakshasas, huge as mountain-cliffs. But protected by thee these will not be able to approach the sons of Kunti.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पर्वतगळ मेलॆ आक्रमणमाडुव बहळष्टु राक्षसरिद्दारॆ. नीनु रक्षणॆयन्नित्तरॆ कौंतेयनन्नु आक्रमणिसि कॊनॆगॊळिसुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यातुधाना हि बहवो राक्षसाः पर्वतोपमाः।  
@@ -206,6 +241,11 @@ Along the way are many Rakshasas, huge as mountain-cliffs. But protected by thee
 <details><summary>Ganguli</summary>
 
 Obedient to the words of Indra and at the request of Arjuna also protecting thee from dangers, I shall wander with thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ इंद्रन आदेश मत्तु अर्जुनन नियोगदंतॆ निम्मन्नु भयदिंद रक्षिसुत्ता निम्म जॊतॆ नानू संचरिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -239,6 +279,11 @@ Obedient to the words of Indra and at the request of Arjuna also protecting thee
 Before this, O son of the Kuru race, I have twice visited the tirthas. With thee I shall repair to them for the third time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! इदक्कू हिंदॆ ऎरडु बारि ई तीर्थगळन्नु नोडिद्देनॆ. ईग निन्नॊंदिगॆ बंदु अवुगळन्नु मूरनॆय बारि नोडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विस्तीर्थानि मया पूर्वं दृष्टानि कुरुनन्दन।  
@@ -269,6 +314,11 @@ Before this, O son of the Kuru race, I have twice visited the tirthas. With thee
 O Yudhishthira, Manu and other royal Rishis of meritorious deeds had undertaken journeys to tirthas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! महाराज! पुण्यकर्मिगळाद मनुवे मॊदलाद राजर्षिगळु भयवन्नु कळॆयुव तीर्थयात्रॆयन्नु कैगॊंडिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इयं राजर्षिभिर्याता पुण्यकृद्भिर्युधिष्ठिर ।  
@@ -294,6 +344,11 @@ O Yudhishthira, Manu and other royal Rishis of meritorious deeds had undertaken 
 Indeed, a trip to them is capable of dispelling all fear, O king! They that are crooked-minded, they that have not their souls under control, they that are illiterate and perverse, do not, O Kauravya, bathe in tirthas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! अप्रामाणिकनादवनु, आत्मसाधनॆ माडिकॊंडिरदवनु, विद्यॆयिल्लदवनु, पापकर्मगळन्नु माडिदवनु मत्तु वक्रमतियिरुव याव नरनू ई तीर्थगळल्लि स्नानमाडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानृजुर्नाकृतात्मा च नाविद्यो न च पापकृत्।  
@@ -317,6 +372,11 @@ Indeed, a trip to them is capable of dispelling all fear, O king! They that are 
 <details><summary>Ganguli</summary>
 
 But thou art ever of a virtuous disposition and conversant with morality and firm in thy promises. Thou wilt surely be able to free thyself from the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनादरो नित्यवू धर्ममतियागिद्दु, धर्मवन्नु तिळिदुकॊंडवनागि, सत्यसंगरनागिद्दीयॆ. निन्न ऎल्ल पापगळिंद विमुक्तनागुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -355,6 +415,11 @@ But thou art ever of a virtuous disposition and conversant with morality and fir
 For, O son of Pandu, thou art even as king Bhagiratha, or Gaya, or Yayati, or any one, O son of Kunti, that is like them.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! पांडव! राज भगीरथनंतॆ मत्तु गय, ययाति मॊदलाद राजरंतॆ नीनू कूड आगुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा भगीरथो राजा राजानश्च गयादयः।  
@@ -383,6 +448,11 @@ For, O son of Pandu, thou art even as king Bhagiratha, or Gaya, or Yayati, or an
 <details><summary>Ganguli</summary>
 
 "Yudhishthira answered, 'I am so overwhelmed with delight, O Brahmana, that I cannot find words to answer thee. Who can be more fortunate than he who is remembered even by the lord of the celestials?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “संतोषदिंद ननगॆ ई मातिगॆ उत्तरवे काणुत्तिल्ल. देवराजनु नॆनपिसिकॊंडिद्दानॆ ऎंदरॆ इदक्किंद हॆच्चिनदु एनिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -417,6 +487,11 @@ _युधिष्ठिर बोले—_ महर्षे! आपके �
 Who can be more fortunate than he who hath been favoured with thy company, who hath Dhananjaya for a brother, and who is thought of by Vasava himself?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनंजयन भ्रातनन्नु इंद्रने नॆनपिसिकॊंड मत्तु नीनु भेटियाद नन्नंथवनिगॆ इदक्किंदलू अधिकवादुदु एनिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवता संगमो यस्य भ्राता चैव धनंजयः।  
@@ -442,6 +517,11 @@ Who can be more fortunate than he who hath been favoured with thy company, who h
 As to thy words, O illustrious one, in respect of a trip to the tirthas, my mind had already been made up at the words of Dhaumya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तीर्थदर्शनद कुरितु नीनु ननगॆ हेळिदुदक्कॆ मॊदले नानु धौम्यन मातिनंतॆ मनस्सुमाडिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च मां भगवानाह तीर्थानां दर्शनं प्रति।  
@@ -465,6 +545,11 @@ As to thy words, O illustrious one, in respect of a trip to the tirthas, my mind
 <details><summary>Ganguli</summary>
 
 O Brahmana, I shall start, at whatever hour thou mayst be pleased to appoint, on the proposed journey to tirthas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! तीर्थदर्शनक्कॆ होगलु नीनु ऎंदु मनस्सु माडुत्तीयो अंदे नानू कूड निश्वयवागियू हॊरडुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -503,6 +588,11 @@ O Brahmana, I shall start, at whatever hour thou mayst be pleased to appoint, on
 Even this is my firm resolve!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हॊरडलु मनस्सुमाडिद्द आ पांडवनिगॆ लोमशनु हेळिदनु: “हगुरागु महाराज! हगुरादरॆ सुलभवागि होगबहुदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गमने कृतबुद्धिं तु पाण्डवं लोमशोऽब्रवीत्।  
@@ -538,6 +628,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Vaisampayana continued, "Lomasa then said unto Yudhishthira, who had made up his mind to start on the proposed journey, 'O mighty king, be thou light as regards thy retinue, for by this thou wilt be able to go more easily!'
 
 "Yudhishthira then said, 'Let those mendicants and Brahmanas and Yogis that are incapable of bearing hunger and thirst, the fatigues of travel and toil, and the severity of winter, desist.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भिक्षार्थिगळाद ब्राह्मणरु मत्तु यतिगळु, मत्तु राजभक्तियिंद नन्नन्नु गौरविसि अनुसरिसि बंद पौरजनरू हिंदिरुगलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -625,6 +720,13 @@ Let those citizens that have followed me from motives of loyalty, and whom I hav
 Vaisampayana continued, "And thereupon oppressed with grief, the citizens and the principal Brahmanas and Yatis set out for Hastinapura.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु महाराज धृतराष्ट्रनल्लिगॆ होगलि. अवरिगॆ यथाकालदल्लि उचितवागि दॊरॆयबेकादुदन्नु अवनु नीडुत्तानॆ.
+
+ऒंदुवेळॆ आ मनुजेश्वरनु अवरिगॆ यथोचितवाद वृत्तियन्नु कॊडदिद्दरॆ नन्न प्रीतिहितार्थवागि पांचालनु अवरिगॆ नीडुत्तानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये चाप्यनुरताः पौरा राजभक्तिपुरःसराः।  
@@ -667,6 +769,11 @@ Vaisampayana continued, "And thereupon oppressed with grief, the citizens and th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर तम्म भारवन्नु हॊत्तुकॊंडु पौरजनरु, विप्ररु मत्तु यतिगळु तम्म अनुयायिगळॊंदिगॆ ऒंदागि नागपुरद कडॆ हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भूयिष्ठशः पौरा गुरुभारप्रपीडिताः।  
@@ -690,6 +797,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And out of affection for Yudhishthira the just, the royal son of Amvika received them properly, and gratified them with proper allowances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मराजन मेलिन प्रीतियिंद अवरॆल्लरन्नू राज अंबिकासुतनु स्वागतिसि विविध धनगळिंद तृप्तिपडिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -717,6 +829,11 @@ And out of affection for Yudhishthira the just, the royal son of Amvika received
 And the royal son of Kunti, with only a small number of Brahmanas, abode for three nights at Kamyaka, cheered by Lomasa."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर कुंतीसुत राजनु स्वल्पवे ब्राह्मणरु मत्तु लोमशनॊंदिगॆ संतोषदिंद काम्यकदल्लि मूरु रात्रिगळन्नु कळॆदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कुन्तीसुतो राजा लघुभिर्ब्राह्मणैः सह।  
@@ -726,6 +843,11 @@ And the royal son of Kunti, with only a small number of Brahmanas, abode for thr
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर कुन्तीनन्दन राजा युधिष्ठिर थोड़े-से ब्राह्मणों और लोमशजीके साथ अत्यन्त प्रसन्नतापूर्वक तीन राततक काम्यक वनमें टिके रहे॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशसंवाद ऎन्नुव तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

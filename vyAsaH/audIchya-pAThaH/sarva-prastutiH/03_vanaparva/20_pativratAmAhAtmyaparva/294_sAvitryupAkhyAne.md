@@ -14,6 +14,11 @@ title_full = "294 सावित्रीका सत्यवान्\u200c�
 
 सावित्रीका सत्यवान्‌के साथ विवाह करनेका दृढ़ निश्चय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ऒम्मॆ अश्वपतियु नारदन जॊतॆ सभामध्यदल्लि कुळितु मातिनल्लि तॊडगिरलु सावित्रियु हिंदिरुगिदुदु; यारन्नु वरिसिदळॆंदु केळलु सत्यवाननन्नु ऎंदाग नारदनु “क्षीणायु सत्यवाननु इंदिनिंद ऒंदु वर्षदल्लि देहत्याग माडुत्तानॆ” ऎंदाग ऎष्टु हेळिदरू सत्यवानने तन्न पतियागुत्तानॆंदु सावित्रियु निर्धरिसिदुदु (1-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "294 सावित्रीका सत्यवान्\u200c�
 <details><summary>Ganguli</summary>
 
 "Markandeya continued, 'On one occasion, O Bharata, when that king, the lord of the Madras, was seated with Narada in the midst of his court, engaged in conversation, Savitri, accompanied by the king's counsellors, came to her father's abode after having visited various sacred regions and asylums.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “भारत! आग ऒम्मॆ मद्राधिप राजनु नारदन जॊतॆगॆ सभामध्यदल्लि कुळिदु मातिनल्लि तॊडगिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _मार्कण्डेयजी कहते हैं—_ भरतनन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग सर्व तीर्थ-आश्रमगळिगॆ होगिद्द सावित्रियु मंत्रिगळ सहित तंदॆय मनॆगॆ हिंदिरुगिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभिगम्य तीर्थानि सर्वाण्येवाश्रमांस्तथा ।  
@@ -82,6 +97,11 @@ _मार्कण्डेयजी कहते हैं—_ भरतनन
 <details><summary>Ganguli</summary>
 
 And beholding her father seated with Narada, she worshipped the feet of both by bending down her head. And Narada then said, 'Whither had this thy daughter gone?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनॊंदिगॆ कुळितिद्द तंदॆयन्नु नोडि आ शुभॆयु इब्बर पादगळिगू शिरबागि नमस्करिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -112,6 +132,11 @@ And beholding her father seated with Narada, she worshipped the feet of both by 
 <details><summary>Ganguli</summary>
 
 And, O king, whence also doth she come?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “नृप! निन्न मगळु ऎल्लिगॆ होगिद्दळु मत्तु ऎल्लिंद बरुत्तिद्दाळॆ? याव कारणदिंद नीनु ई युवतियन्नु इदूवरॆगू योग्य वरनिगॆ कॊट्टिल्ल?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -146,6 +171,11 @@ _नारदजीने पूछा—_ राजन्! आपकी यह 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अश्वपतियु हेळिदनु: “देवर्षे! इदे कार्यद सलुवागि नानु अवळन्नु कळुहिसिद्दॆ मत्तु अल्लिंदले बरुत्तिद्दाळॆ. अवळु यारन्नु पतियन्नागि वरिसिद्दाळॆ ऎन्नुवुदन्नु अवळिंदले केळोण.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्येण खल्वनेनैव प्रेषिताद्यैव चागता।  
@@ -174,6 +204,11 @@ _अश्वपतिने कहा—_ देवर्षे! इसे म�
 <details><summary>Ganguli</summary>
 
 Why also dost thou not bestow her on a husband, now that she hath arrived at the age of puberty?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “विस्तारवागि हेळु ऎंदु तंदॆयिंद आज्ञापितळाद आ शुभॆयु अवन मातन्नु देवनदॆंदे स्वीकरिसि हेळिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -208,6 +243,11 @@ Aswapati answered, saying, 'Surely it was on this very business that she had bee
 "Markandeya continued, 'Then the blessed maid, commanded by her father with the words,--Relate everything in detail,--regarded those words of her sire as if they were those of a god, and spoke unto him thus, 'There was, amongst the Salwas, a virtuous Kshatriya king known by the name of Dyumatsena. And it came to pass that in course of time he became blind. And that blind king possessed of wisdom had an only son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“शाल्वदल्लि धर्मात्म क्षत्रिय पृथिवीपति द्युमत्सेन ऎंदु ख्यातनाद राजनिद्दनु. आदरॆ अवनु अंधनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसीच्छाल्वेषु धर्मात्मा क्षत्रियः पृथिवीपतिः।  
@@ -231,6 +271,11 @@ _सावित्रीने कहा—_ पिताजी! शाल्�
 <details><summary>Ganguli</summary>
 
 And it so happened that an old enemy dwelling in the vicinity, taking advantage of the king's mishap, deprived him of his kingdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कण्णुगळन्नु कळॆदु कॊंड मत्तु मगनु इन्नू बालकनागिद्द आ धीमंतन मेलॆ हिंदिनिंदले वैरत्ववन्नु हॊंदिद्द नॆरॆय राजनु आक्रमण माडि राज्यवन्नु अपहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -270,6 +315,13 @@ And it so happened that an old enemy dwelling in the vicinity, taking advantage 
 And thereupon the monarch, accompanied by his wife bearing a child on her breast, went into the woods. And having retired into the forests, he adopted great vows and began to practise ascetic austerities. And his son, born in the city, began to grow in the hermitage. That youth, fit to be my husband, I have accepted in my heart for my lord!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु बालक मग मत्तु पत्नियॊडनॆ वनवन्नु सेरिदनु. महारण्यक्कॆ होगि आ महाव्रतनु तपस्सन्नु तपिसिदनु.
+
+राजधानियल्लि हुट्टिद अवन मगनु तपोवनदल्लि बॆळॆदनु. आ सत्यवाननु ननगॆ अनुरूप पतियॆंदु मनसा आरिसिकॊंडिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स बालवत्सया सार्धं भार्यया प्रस्थितो वनम्।  
@@ -307,6 +359,11 @@ And thereupon the monarch, accompanied by his wife bearing a child on her breast
 At these words of hers, Narada said, 'Alas, O king, Savitri hath committed a great wrong, since, not knowing, she hath accepted for her lord this Satyavan of excellent qualities! His father speaketh the truth and his mother also is truthful in her speech.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “अहो! नृपते! सावित्रियिंद महा पापवे नडॆदुहोयितु! तिळियदे गुणवंतनॆंदु इवळु सत्यवाननन्नु वरिसिद्दाळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो बत महत् पापं सावित्र्या नृपते कृतम्।  
@@ -338,6 +395,11 @@ _(यह सुनकर) नारदजी बोल उठे—_ अहो! 
 And it is for this that the Brahmanas have named the son Satyavan. In his childhood he took great delight in horses, and used to make horses of clay. And he used also to draw pictures of horses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन तंदॆयु सदा सत्यवन्नु नुडियुत्तानॆ. तायियू सत्यवन्ने नुडियुत्ताळॆ. आदुदरिंदले अवनिगॆ सत्यवाननॆंदु ब्राह्मणरु हॆसरन्निट्टिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं वदत्यस्य पिता सत्यं माता प्रभाषते।  
@@ -361,6 +423,11 @@ And it is for this that the Brahmanas have named the son Satyavan. In his childh
 <details><summary>Ganguli</summary>
 
 And for this that youth is sometimes called by the name of Chitraswa.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बाल्यदलि अवनिगॆ कुदुरॆगळु अति प्रियवागिद्दवु मत्तु अवनु कुदुरॆगळ चित्रवन्नू बरॆयुत्तिद्दनु. अश्वगळ चित्रवन्नु बरॆयुत्तिद्दुदरिंद अवनन्नु चित्राश्व ऎंदू करॆयुत्तारॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -393,6 +460,11 @@ And for this that youth is sometimes called by the name of Chitraswa.'
 The king then asked, 'And is prince Satyavan, who is devoted to his father, endued with energy and intelligence and forgiveness and courage?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “आ नृपात्मज पितृनंदननु तेजस्वियू, बुद्धिवंतनू आगिद्दानॆये? सत्यवाननु क्षमावंतनू शूरनू आगिद्दानॆये?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपीदानीं स तेजस्वी बुद्धिमान् वा नृपात्मजः।  
@@ -422,6 +494,11 @@ _राजाने पूछा—_ देवर्षे! इस समय प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “विवस्वतनंतॆ तेजस्वियू मतियल्लि बृहस्पतिय समनू आगिद्दानॆ. महेंद्रनंतॆ शूरनू वसुधॆयंतॆ क्षमान्वितनू हौदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -460,6 +537,11 @@ _नारदजीने कहा—_ वह राजकुमार सू�
 Narada replied, saying, 'In energy Satyavan is like unto the sun, and in wisdom like unto Vrihaspati! And he is brave like unto the lord of the celestials and forgiving like unto the Earth herself!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अश्वपतियु हेळिदनु: “आ राजात्मज सत्यवाननु दानियू ब्राह्मणरन्नु गौरविसुववनू आगिद्दानॆये? उदारनाद अवनु रूपवंतनू, नोडलु सुंदरनू आगिद्दानॆये?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि राजात्मजो दाता ब्रह्मण्यश्चापि सत्यवान्।  
@@ -488,6 +570,11 @@ _अश्वपतिने पूछा—_ क्या राजपुत्
 <details><summary>Ganguli</summary>
 
 Aswapati then said, 'And is the prince Satyavan liberal in gifts and devoted to the Brahmanas? Is he handsome and magnanimous and lovely to behold?' Narada said, 'In bestowal of gifts according to his power, the mighty son of Dyumatsena is like unto Sankriti's son Rantideva. In truthfulness of speech and devotion unto Brahmanas, he is like Sivi, the son of Usinara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “सांकृति रंतिदेवनंतॆ अवनु तन्न शक्तिगॆ तक्कंतॆ दानगळन्नु नीडुत्तानॆ. शिबि औषीनरनंतॆ ब्राह्मणरन्नु पूजिसुत्तानॆ मत्तु सत्यवादियागिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -525,6 +612,11 @@ _नारदजीने कहा—_ सत्यवान् अपनी �
 And he is magnanimous like Yayati, and beautiful like the Moon. And in beauty of person he is like either of the twin Aswins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ययातियंतॆ उदारनागिद्दानॆ मत्तु चंद्रनंतॆ नोडलु सुंदरनागिद्दानॆ. द्युमत्सेनन बलशालि मगनु रूपदल्लि इब्बरु अश्विनियरंतिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ययातिरिव चोदारः सोमवत् प्रियदर्शनः।  
@@ -544,6 +636,11 @@ And he is magnanimous like Yayati, and beautiful like the Moon. And in beauty of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु तन्न आसॆगळन्नु हिडितदलिट्टुकॊंडवनु, मृदु, शूर, सत्यवंत मत्तु जितेंद्रिय. अवनु स्नेहस्वभावदवनु, असूयॆयिल्लदवनु, स्वल्प नाचिकॆ स्वभावदवनु मत्तु धृतिवंतनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -570,6 +667,11 @@ And he is magnanimous like Yayati, and beautiful like the Moon. And in beauty of
 And with senses under control, he is meek, and brave, and truthful! And with passion in subjection he is devoted to his friends, and free from malice and modest and patient. Indeed, briefly speaking, they that are possessed of great ascetic merit and are of exalted character say that he is always correct in his conduct and that honour is firmly seated on his brow.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु नित्यवू नेरवागि नडॆदुकॊळ्ळुत्तानॆ मत्तु धृवनंतॆ स्थिरनागिरुत्तानॆ ऎंदु तपोवृद्धरू शीलवृद्धरू हेळुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यशश्चार्जवं तस्मिन् स्थितिस्तस्यैव च ध्रुवा।  
@@ -594,6 +696,11 @@ And with senses under control, he is meek, and brave, and truthful! And with pas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अश्वपतियु हेळिदनु: “भगवन्! अवनल्लिरुव ऎल्ल ऒळ्ळॆय गुणगळ कुरिते नीनु हेळुत्तिरुवॆ. अवनल्लि एनादरू दोषविद्दरॆ अदर कुरितू हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -657,6 +764,11 @@ _नारदजीने कहा—_ दोष तो एक ही है, �
 Within a year from this day, Satyavan, endued with a short life will cast off his body!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “अवनल्लि ऒंदे ऒंदु दोषविदॆ बेरॆ एनू इल्ल. क्षीणायु सत्यवाननु इंदिनिंद ऒंदु वर्षदल्लि देहत्याग माडुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एको दोषोऽस्ति नान्योऽस्य सोऽद्यप्रभृति सत्यवान्।  
@@ -685,6 +797,11 @@ Within a year from this day, Satyavan, endued with a short life will cast off hi
 <details><summary>Ganguli</summary>
 
 Hearing these words of the sage, the king said, 'Come, O Savitri, go thou and choose another for thy lord, O beautiful damsel! That one great defect (in this youth) existeth, covering all his merits.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “इल्लि बा सावित्रि! शोभने! होगु! बेरॆयवनन्नु वरिसु! अवनल्लिरुव ई महा दोषवॊंदे गुणगळॆल्लवन्नू मीरि निंतिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -719,6 +836,11 @@ _राजा बोले—_ बेटी सावित्री! यहा�
 The illustrious Narada honoured by even the gods, sayeth, that Satyavan will have to cast off his body within a year, his days being numbered!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवसत्कृत भगवान् नारदनु ननगॆ हेळिदंतॆ ऒंदु वर्षदल्लि आ अल्पायुवु देहत्याग माडुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा मे भगवानाह नारदो देवसत्कृतः।  
@@ -745,6 +867,13 @@ The illustrious Narada honoured by even the gods, sayeth, that Satyavan will hav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सावित्रियु हेळिदळु: “आस्तियन्नु ऒंदे बारि विंगडिसुत्तारॆ, कन्यॆयन्नु ऒंदे बारि कॊडुत्तारॆ, ऒंदे बारि दानवन्नु नीडलागुत्तदॆ. ई मूरन्नू ऒंदॊंदु बारिये माडलागुत्तदॆ.
+
+दीर्घायुवागिरलि अथवा अल्पायुवागिरलि, सुगुणनागिरलि अथवा निर्गुणनागिरलि, नानु अवनन्नु नन्न पतियन्नागि वरिसिद्देनॆ. ऎरडने बारि नानु वरिसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -787,6 +916,11 @@ _सावित्री बोली—_ भाइयोंमें धनक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनस्सिनल्लि निर्धारमाडि नंतर मातिनल्लि हॊरबरुत्तदॆ, मत्तु नंतरवे आ क्रियॆयन्नु माडलागुत्तदॆ. आ मनस्सिगॆ नाने प्रमाण.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनसा निश्चयं कृत्वा ततो वाचाभिधीयते।  
@@ -822,6 +956,11 @@ _सावित्री बोली—_ भाइयोंमें धनक
 At these words of her father, Savitri said, 'The death can fall but once; a daughter can be given away but one; and once only can a person say, I give away! These three things can take place only once. Indeed, with a life short or long, possessed of virtues or bereft of them, I have, for once, selected my husband. Twice I shall not select. Having first settled a thing mentally, it is expressed in words, and then it is carried out into practice. Of this my mind is an example!' Narada then said, 'O best of men, the heart of thy daughter Savitri wavereth not! It is not possible by any means to make her swerve from this path of virtue!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “नरश्रेष्ठ! निन्न मगळ बुद्धियु स्थिरवागिदॆ. धर्मदल्लि नॆलॆगॊंडिरुव इवळन्नु यारु एनु माडिदरू बदलायिसलिक्कागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थिरा बुद्धिर्नरश्रेष्ठ सावित्र्या दुहितुस्तव।  
@@ -845,6 +984,11 @@ _नारदजी बोले—_ नरश्रेष्ठ! आपकी �
 <details><summary>Ganguli</summary>
 
 In no other person are those virtues that dwell in Satyavan.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्यवानन गुणगळन्नु पडॆद अन्य पुरुषरु यारू इल्ल. आदुदरिंद निन्न मगळन्नु अवनिगे कॊडुवुदु सरियॆंदु ननगन्निसुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -876,6 +1020,11 @@ In no other person are those virtues that dwell in Satyavan.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “भगवन्! नीनु हेळुत्तिरुवुदु सत्य मत्तु माडलेबेकागिद्दुदु. आदुदरिंद नीनु हेळिदहागॆये माडुत्तेनॆ. नीनु नन्न गुरु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -919,6 +1068,11 @@ _राजा बोले—_ देवर्षे! आपने जो बा
 The bestowal of thy daughter, therefore, is approved by me!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “निन्न मगळु सावित्रिय विवाहवु विघ्नविल्लदे नडॆयुत्तदॆ. नानु ईग हॊरडुत्तिद्देनॆ. सर्वरिगू मंगळवागलि.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविघ्नमस्तु सावित्र्याः प्रदाने दुहितुस्तव।  
@@ -956,6 +1110,11 @@ The king said, 'What thou hast said, O illustrious one, should never be disobeye
 "Markandeya continued, 'Having said this, Narada rose up into the sky and went to heaven. On the other hand, the king began to make preparations for his daughter's wedding!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “हीगॆ हेळि नारदनु गगनवन्नेरि त्रिदिवक्कॆ तॆरळिदनु. राजनादरो मगळ वैवाहिक कार्यगळॆल्लवन्नू नडॆसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा समुत्पत्य नारदस्त्रिदिवं गतः।  
@@ -965,6 +1124,11 @@ The king said, 'What thou hast said, O illustrious one, should never be disobeye
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _मार्कण्डेयजी कहते हैं—_ युधिष्ठिर! ऐसा कहकर नारदजी उठे और स्वर्गलोकमें चले गये। इधर राजा भी अपनी पुत्रीके विवाहकी तैयारी कराने लगे॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि द्रौपदीहरणपर्वदल्लि पतिव्रतामहात्म्यॆयल्लि सावित्र्युपाख्यानदल्लि इन्नूराऎप्पत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

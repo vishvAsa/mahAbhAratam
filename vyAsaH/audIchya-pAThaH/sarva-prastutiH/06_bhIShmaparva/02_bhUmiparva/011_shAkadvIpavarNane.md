@@ -15,6 +15,11 @@ title_full = "011 शाकद्वीपका वर्णन"
 
 शाकद्वीपका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शाकद्वीपवर्णनॆ (1-37).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -35,6 +40,11 @@ title_full = "011 शाकद्वीपका वर्णन"
 (Bhumi Parva)
 
 "Dhritarashtra said,--'Thou hast, O Sanjaya, duly described Jamvukhanda to me. Tell me now its dimensions and extent truly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! यथावत्तागि नीनु जंबूखंडद कुरितु हेळिद्दीयॆ. ईग अदर सुत्तळतॆ मत्तु विस्तारवॆष्टॆंबुदन्नु इद्द हागॆ हेळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ Tell me also, O Sanjaya, of the extent of the ocean of Sakadwipa, and Kusadwipa,
 "Sanjaya said,--'There are, O king, many islands, over which the Earth extended.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! जंबूद्वीपद सुत्तलू इरुव समुद्रद, शाकद्वीप मत्तु कुशद्वीपगळ प्रमाणगळन्नु हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुद्रस्य प्रमाणं च सम्यगच्छिद्रदर्शनम्।  
@@ -88,6 +103,11 @@ Tell me also, O Sanjaya, of the extent of the ocean of Sakadwipa, and Kusadwipa,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गावल्गणे! हागॆये शाल्मल मत्तु क्रौंचद्वीपगळ कुरितु मत्तु राहु, चंद्र सूर्यर कुरितु ऎल्लवन्नू हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -117,6 +137,11 @@ Tell me also, O Sanjaya, of the extent of the ocean of Sakadwipa, and Kusadwipa,
 <details><summary>Ganguli</summary>
 
 I will describe to thee, however, only seven islands, and the moon, and the sun, and the planet (Rahu), also.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! ई समस्त जगत्तिनल्लि बहळष्टु द्वीपगळिवॆ. आदरॆ नानु निनगॆ एळु द्वीपगळ मत्तु चंद्र, आदित्यादि ग्रहगळ कुरितु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -151,6 +176,17 @@ _संजय बोले—_ राजन्! बहुत-से द्वी
 <details><summary>Ganguli</summary>
 
 The Jamvu mountain, O king, extends over full eighteen thousand and six hundred Yojanas. The extent of the salt ocean is said to be twice this. That ocean is covered with many kingdoms, and is adorned with gems and corals. It is, besides, decked with many mountains that are variegated with metals of diverse kinds. Thickly peopled by Siddhas and Charanas, the ocean is circular in form.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! जंबूपर्वत (द्वीप)वु संपूर्ण हदिनॆंटु साविर आरुनूरु योजनॆगळ विस्तीर्णदल्लिदॆ.
+
+नानाजनपदगळिंद तुंबिद मत्तु मणिविद्रुमगळिंद चित्रितवाद लवण समुद्रद विस्तारवु अदर ऎरडु पट्टु इदॆयॆंदु हेळुत्तारॆ[^bmr_06_012_12_1].
+
+[^bmr_06_012_12_1]: अंदरॆ लवणसमुद्रद विस्तीर्णवु 37,200 योजनॆगळु.
+
+अनेक खनिजगळिंद कूडिद विचित्र पर्वतगळिंद अदु शोभिसुत्तदॆ. सिद्धचारणरिंद तुंबिरुव आ सागरवु गोलाकारवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -189,6 +225,11 @@ The Jamvu mountain, O king, extends over full eighteen thousand and six hundred 
 "I will now tell thee truly of Sakadwipa, O Bharata. Listen to me, O son of Kuru's race, as I describe it to thee duly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! ईग शाकद्वीपद कुरितु हेळुत्तेनॆ. कुरुनंदन! यथान्यायवागि नानु हेळुवुदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शाकद्वीपं च वक्ष्यामि यथावदिह पार्थिव।  
@@ -214,6 +255,15 @@ The Jamvu mountain, O king, extends over full eighteen thousand and six hundred 
 That island, O ruler of men, is of twice the extent of Jamvudwipa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! शाकद्वीपवु प्रमाणदल्लि जंबूद्वीपक्किंत ऎरडु पट्टिदॆ[^bmr_06_012_12_2]. महाराज! भरतश्रेष्ठ! शाकद्वीपवन्नु सुत्तुवरॆदिरुव क्षीरसागरवु विस्तारदल्लि शाकद्वीपक्किंत ऎरडु पट्टिदॆ[^bmr_06_012_12_3].
+
+[^bmr_06_012_12_2]: अंदरॆ शाकद्वीपद विस्तार 37,200 योजनॆगळु. शाकद्वीप मत्तु लवणसमुद्रगळ विस्तीर्णगळु ऒंदे समनागिवॆ.
+
+[^bmr_06_012_12_3]: अंदरॆ क्षीरसागरद विस्तीर्ण 74,400 योजनॆगळु. क्षीरसागरद विस्तीर्णवु लवण समुद्रद विस्तीर्णद ऎरडु पट्टिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जम्बूद्वीपप्रमाणेन द्विगुणः स नराधिप।  
@@ -237,6 +287,11 @@ That island, O ruler of men, is of twice the extent of Jamvudwipa.
 <details><summary>Ganguli</summary>
 
 And the ocean also, O great king, is of twice the extent of that island.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिरुव जनपदगळु पुण्यवादवु मत्तु अल्लिय जनरु सायुवुदिल्ल. अवरु क्षम-तेजोयुतरागिरुवाग ऎल्लिंद अल्लि दुर्भिक्षविरबेकु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -265,6 +320,11 @@ And the ocean also, O great king, is of twice the extent of that island.
 Indeed, O best of the Bharatas, Sakadwipa is surrounded on all sides by the ocean. The kingdoms there are full of righteousness, and the men there never die. How can famine take place there? The people are all endued with forgiveness and great energy. I have now, O bull of Bharata's race, given thee duly a brief description of Sakadwipa. What else, O king, dost thou wish to hear?'" [^g6_6_11_4_n1]
 
 [^g6_6_11_4_n1]: The Bombay text reads Kimanyat Kathayami te. The Bengal reading is Kimanyat srotumicchasi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! शाकद्वीपद कुरितु इद्दुदन्नु संक्षेपवागि हेळिद्देनॆ. महाराज! इन्नु एनन्नु केळलु बयसुत्तीयॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -306,6 +366,11 @@ Indeed, O best of the Bharatas, Sakadwipa is surrounded on all sides by the ocea
 "Sanjaya said,--'In that island, O king, there are seven mountains that are decked with jewels and that are mines of gems, precious stones.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! शाकद्वीपद कुरितु इद्दुदन्नु संक्षिप्तवागि तिळिसिद्दीयॆ. महाभाग! नीनु हेळिदुदन्ने तत्वतः विस्तारवागि हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शाकद्वीपस्य संक्षेपो यथावदिह संजय ॥ १२ ॥  
@@ -343,6 +408,11 @@ _धृतराष्ट्र बोले—_ महाबुद्धिम�
 There are many rivers also in that island. Listen to me as I recount their names. Everything there, O king, is excellent and delightful, The first of these mountains is called Meru.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! अल्लिये इरुव एळु मणिभूषित पर्वतगळ, सागरगळ, नदिगळ हॆसरुगळन्नु नन्निंद केळु. जनाधिप! अल्लि ऎल्लवू अतीव गुणवत्तागिवॆ मत्तु पुण्यवागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव पर्वता राजन् सप्तात्र मणिभूषिताः ॥ १३ ॥  
@@ -374,6 +444,11 @@ _संजय बोले—_ राजन्! शाकद्वीपमे�
 <details><summary>Ganguli</summary>
 
 It is the abode of the gods, Rishis, and Gandharvas. The next mountain, O king, is called Malaya stretching towards the east. It is there that the clouds are generated and it is thence that they disperse on all sides.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देव-ऋषि-गंधर्वरिंद कूडिरुव मेरुवन्नु परमवॆंदु हेळुत्तारॆ. महाराज! अदर नंतर बरुत्तदॆ मलय ऎंब हॆसरिन पर्वत. ई पर्वतदिंदले मोडगळु हुट्टुत्तवॆ मत्तु ऎल्ल कडॆ पसरिसुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -435,6 +510,11 @@ The next, O thou of Kuru's race, is the large mountain called Jaladhara. Thence 
 It is from that water that we get showers in the season of rains, O ruler of men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! नंतरद्दु जलधार ऎंब महागिरियिदॆ. अल्लि वासवनु नित्यवू परम जलवन्नु पडॆयुत्तानॆ मत्तु जनेश्वर! अदे नीरन्नु मळॆगाळदल्लि मळॆयागि सुरिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो नित्यमुपादत्ते वासवः परमं जलम्।  
@@ -458,6 +538,11 @@ It is from that water that we get showers in the season of rains, O ruler of men
 <details><summary>Ganguli</summary>
 
 Next cometh the high mountain called Raivataka, over which, in the firmament, hath been permanently placed the constellation called Revati. This arrangement hath been made by the Grandsire himself. On the north of this, O great king, is the large mountain called Syama. It hath the splendour of newly-risen clouds, is very high, beautiful and of bright body.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर ऎत्तरद रैवतक गिरियिदॆ. अल्लि विधि पितामहनु माडिद रेवती नक्षत्रवु दिवियल्लि नित्यवू पतिष्ठितगॊंडिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -484,6 +569,11 @@ Next cometh the high mountain called Raivataka, over which, in the firmament, ha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अदर उत्तरदल्लि श्याम ऎंब हॆसरिन महागिरियिदॆ. जनपदेश्वर! अल्लिरुव प्रजॆगळु श्यामत्ववन्नु पडॆदिद्दारॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -542,6 +632,13 @@ And since the hue of those mountains is dark, the people residing there are all 
 "Sanjaya said,--'O great king, in all islands, O son of Kuru's race, men may be found that are fair, and those that are dark, and those also that are produced by a union of the fair and the dark races.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! नीनु ईग हेळिदुदरल्लि ननगॆ महासंशयविदॆ. सूतपुत्र! अल्लिय प्रजॆगळु हेगॆ श्यामत्ववन्नु पडॆदरु[^bmr_06_012_12_4]?”
+
+[^bmr_06_012_12_4]: पर्वतवु श्यामलवर्णवागिद्दरॆ प्रजॆगळेकॆ श्यामलवर्णदवरादरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुमहान् संशयो मेऽद्य प्रोक्तोऽयं संजय त्वया।  
@@ -579,6 +676,15 @@ _धृतराष्ट्र बोले—_ सूतपुत्र सं
 <details><summary>Ganguli</summary>
 
 But because the people there are all dark, therefore is that mountain called the Dark Mountain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “कुरुनंदन! महाप्राज्ञ! नृप! ऎल्ल द्वीपगळल्लियू गौरवर्णदवरु, कृष्णवर्णदवरु मत्तु इवॆरडू वर्णगळ नडुवॆ इरुववरु कंडुबरुत्तारॆ.
+
+भारत! अल्लिरुववरु हेगॆ श्यामवर्णदवरादरॆंदु निनगॆ हेळुत्तेनॆ. अल्लिरुववरु भगवान् कृष्णन कांतियिंद श्यामत्ववन्नु पडॆदरु[^bmr_06_012_12_5].
+
+[^bmr_06_012_12_5]: ई श्यामपर्वतदल्लिये भगवान् कृष्णनिद्दानॆ. श्यामलवर्णद (कडुनीलिबण्णद) कृष्णनिंदागॆ पर्वतवु श्यामवर्णद्दायितु; अल्लिरुववरू श्यामवर्णदवरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -622,6 +728,11 @@ _संजयने कहा—_ महाराज कुरुनन्दन
 After this, O chief of the Kurus, is the large mountain called Durgasaila. And then cometh the mountain called Kesari. The breezes that blow from that mountain are all charged with (odoriferous) effluvia. The measure of each of these mountains is double that of the one mentioned immediately before.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरवेंद्र! अदक्कू नंतरद महोदय दुर्गशैलविदॆ. अल्लि बीसुव गाळियु केसरी बण्णदागिद्दु केसरीयतवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः परं कौरवेन्द्र दुर्गशैलो महोदयः।  
@@ -645,6 +756,13 @@ After this, O chief of the Kurus, is the large mountain called Durgasaila. And t
 <details><summary>Ganguli</summary>
 
 O thou of Kuru's race, it hath been said by the wise that there are seven Varshas in that island.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! अवुगळ विस्तारवु क्रमवागि अदर मॊदलिनदक्किंत द्विगुणवागिरुत्तदॆ[^bmr_06_012_12_6]. अल्लि एळु वर्ष(खंड)गळिवॆ ऎंदु मनीषिगळु हेळुत्तारॆ.
+
+[^bmr_06_012_12_6]: मॊदलनॆय पर्वतवाद मेरुविन विस्तारवु ऒंदु साविर योजनॆगळिद्दरॆ ऎरडनॆयदाद मलय पर्वतवु ऎरडु साविर योजनॆगळ विस्तीर्णदल्लिदॆ. मूरनॆय पर्वतद विस्तीर्णवु नाल्कु साविर योजनॆगळु. हीगॆ ऒंदक्कॆरडरंतॆ पर्वतद विस्तीर्णवु क्रमवागि अधिकवागुत्त होगुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -672,6 +790,11 @@ O thou of Kuru's race, it hath been said by the wise that there are seven Varsha
 The Varsha of Meru is called Mahakasa; that of the water-giving (Malaya) is called Kumudottara. The Varsha of Jaladhara is called Sukumara: while that of Raivatak is called Kaumara; and of Syama, Manikanchana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! महामेरु पर्वतद समीप महाकाशवर्षविदॆ. जलद (मलय) पर्वतद पक्क कुमुदोत्तरवर्षविदॆ. इलधार पर्वतद समीप सुकुमार वर्षविदॆ ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महामेरुर्महाकाशो जलदः कुमुदोत्तरः ।  
@@ -695,6 +818,11 @@ The Varsha of Meru is called Mahakasa; that of the water-giving (Malaya) is call
 <details><summary>Ganguli</summary>
 
 The Varsha of Kesara is called Mandaki, and that called after the next mountain is called Mahapuman. In the midst of that island is a large tree called Saka.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रैवतद पक्कदल्लिरुवुदु कौमारवर्ष. श्यामपर्वतद पक्कदल्लिरुवुदु मणीचक वर्ष. केसर पर्वतद समीपद्दु मोदाकीखंड. मोदाकीखंडद नंतर महापुमान् ऎंब पर्वतविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -728,6 +856,11 @@ The Varsha of Kesara is called Mandaki, and that called after the next mountain 
 <details><summary>Ganguli</summary>
 
 In height and breadth the measure of that tree is equal to that of the Jamvu tree in Jamvudwipa. And the people there always adore that tree.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! आ द्वीपद मध्यदल्लि विख्यातवाद शाका ऎंब हॆसरिन महाद्रुमविदॆ. ऎत्तर मत्तु अगलगळल्लि अदु जंबूद्वीपदल्लिरुव जंबू वृक्षदंतिदॆ. अल्लिय पुण्यजनपदरु शंकरनन्नु पूजिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -765,6 +898,11 @@ In height and breadth the measure of that tree is equal to that of the Jamvu tre
 There in that island are, many delightful provinces where Siva is worshipped, and thither repair the Siddhas, the Charanas, and the celestials. The people there, O king, are virtuous, and all the four orders, O Bharata, are devoted to their respective occupation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! भारत! अल्लिगॆ सिद्धरू, चारणरू, देवतॆगळू, धार्मिक प्रजॆगळू ई नाल्वरू होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र गच्छन्ति सिद्धाश्च चारणा दैवतानि च।  
@@ -784,6 +922,11 @@ There in that island are, many delightful provinces where Siva is worshipped, an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि वर्णगळु स्वकर्मदल्लि निरतरागिरुवुदु कंडुबरुत्तदॆ. कळ्ळतनवॆंबुदिल्ल. महाराज! दीर्घायुषिगळाद अवरु जरामृत्यु विवर्जितरागिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -808,6 +951,11 @@ There in that island are, many delightful provinces where Siva is worshipped, an
 <details><summary>Ganguli</summary>
 
 No instance of theft can be seen there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिय प्रजॆगळु मळॆगालद नदिगळंतॆ बॆळॆयुत्तारॆ. अल्लिय नदिगळल्लि पुण्य नीरुगळिवॆ. गंगॆयू कूड बहु नदिगळागि हरियुत्ताळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -837,6 +985,13 @@ No instance of theft can be seen there.
 Freed from decrepitude and death and gifted with long life, the people there, O king, grow like rivers during the season of rains. The rivers there are full of sacred water, and Ganga herself, distributed as she hath been into various currents, is there, Sukumari, and Kumari, and Seta, and Keveraka, and Mahanadi, O Kauravya, and the river Manijala, and Chakshus, and the river Vardhanika, O thou best of the Bharatas,--these and many other rivers by thousands and hundreds, all full of sacred water, are there, O perpetuator of Kuru's race, from which Vasava draweth water for showering it as rain. It is impossible to recount the names and lengths of rivers. All of them are foremost of rivers and sin-cleansing.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! भरतसत्तम! आ नदिगळु सुकुमारी, कुमारी, सीता, कावेरका, महानदी, मणिजला, मत्तु इक्षुवर्धनिका.
+
+कुरुकुलोद्वह! हीगॆ अल्लि सहस्रारु नूरारु पुण्य नदिगळु हरियुत्तवॆ. वासवनु अल्लि मळॆसुरिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुकुमारी कुमारी च शीताशी वेणिका तथा।  
@@ -860,6 +1015,11 @@ Freed from decrepitude and death and gifted with long life, the people there, O 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवुगळ हॆसरुगळन्नु परिमाणगळन्नु पट्टि माडलु शक्यविल्ल. अवॆल्लवू पुण्यनदिगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -896,6 +1056,11 @@ Freed from decrepitude and death and gifted with long life, the people there, O 
 As heard by all men there, in that island of Saka, are four sacred provinces. They are the Mrigas, the Masakas, the Manasas, and the Mandagas. The Mrigas for the most part are Brahmanas devoted to the occupations of their order. Amongst the Masakas are virtuous Kshatriyas granting (unto Brahmanas) every wish (entertained by them).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि लोकसम्मतवाद नाल्कु पुण्य जनपदगळिवॆ - मगा, मशका, मानस मत्तु मंदगा.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मङ्गाश्च मशकाश्चैव मानसा मन्दगास्तथा।  
@@ -920,6 +1085,11 @@ As heard by all men there, in that island of Saka, are four sacred provinces. Th
 <details><summary>Ganguli</summary>
 
 The Manasas, O king, live by following the duties of the Vaisya order. Having every wish of theirs gratified, they are also brave and firmly devoted to virtue and profit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! मगारु हॆच्चागि स्वकर्मनिरतराद ब्राह्मणरु. मशकरल्लि सर्वकामगळन्नु नीडुव धार्मिक राजरिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -953,6 +1123,11 @@ The Manasas, O king, live by following the duties of the Vaisya order. Having ev
 The Mandagas are all brave Sudras of virtuous behaviour. In these provinces, O monarch, there is no king, no punishment, no person that deserves to be punished.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! मानसरु वैश्यर कर्मोपजीविगळु. अवरु सर्वकामसमायुक्तरु, शूररु मत्तु धर्मार्थनिश्चितरु. मंदगरु शूद्ररु - नित्यवू धर्मशीलपुरुषरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूद्रास्तु मन्दगा नित्यं पुरुषा धर्मशीलिनः ॥ ३८ ॥
@@ -981,6 +1156,11 @@ The Mandagas are all brave Sudras of virtuous behaviour. In these provinces, O m
 <details><summary>Ganguli</summary>
 
 Conversant with the dictates of duty they are all engaged in the practice of their respective duties and protect one another.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अल्लि राजनू इल्ल, दंडिसुववनू इल्ल, दंडनॆगॆ ऒळपडुववरू इल्ल. स्वधर्मवे परस्परर धर्मवन्नु रक्षिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1016,6 +1196,13 @@ This much is capable of being said of the island called Saka. This much also sho
 [^g6_6_11_8_n1]: Probably this mythical account of Sakadwipa embodies some vague tradition current in ancient India of some republic in Eastern Asia or Oceanic Asia (further east in the Pacific). Accustomed as the Hindus were to kingly form of government, a government without a king, would strike them exactly in the way described in the last two slokas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इष्टन्ने आ द्वीपद कुरितु मातनाडलु शक्य. मत्तु आ महौजस शाकद्वीपद कुरितु इष्टन्ने केळबेकु[^bmr_06_012_12_7].”
+
+[^bmr_06_012_12_7]: ई द्वीपद कुरितु हॆच्चुतिळिदुकॊळ्ळलु प्रयत्निसबारदु...एकॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावदेव शक्यं तु तत्र द्वीपे प्रभाषितुम्।  
@@ -1025,6 +1212,11 @@ This much is capable of being said of the island called Saka. This much also sho
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज! उस महान् तेजोमय शाकद्वीपके सम्बन्धमें इतना ही कहा जा सकता है और इतना ही सुनना चाहिये॥४०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भूमि पर्वदल्लि शाकद्वीपवर्णनॆ ऎन्नुव हन्नॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "041 अहंकारकी उत्पत्ति और उ�
 
 अहंकारकी उत्पत्ति और उसके स्वरूपका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ मोक्ष विषयक गुरु-शिष्यर संवादवन्नु मुंदुवरिसि हेळिदुदु (1-5).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "041 अहंकारकी उत्पत्ति और उ�
 <details><summary>Ganguli</summary>
 
 "Brahmana said, 'That Mahat who was first produced is called Egoism.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “मॊदलु हुट्टिद महत्तत्त्ववन्नु अहंकारवॆंदू करॆयुत्तारॆ. अदु “नानु” ऎंदुकॊंडे हुट्टिदुदरिंद अदन्नु ऎरडनॆय सृष्टियॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! ज�
 When it sprang up as I, it came to be called as the second creation. That Egoism is said to be the source of all creatures, for these have sprung from its modifications. It is pure effulgence and is the supporter of consciousness. It is Prajapati. It is a deity, the creator of deities, and of mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अहंकारवु प्राणिगळे मॊदलाद विकारगळिगॆ कारणवादुदरिंद इदन्नु वैकारिक ऎंदू करॆयुत्तारॆ. चेतन मत्तु तेजस्सुगळुळ्ळ इदु प्रजॆगळ सृष्टिगॆ धातुरूपवादुदु. आदुदरिंद इदन्नु प्रजापति ऎंदू करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहंकारश्च भूतादिर्वैकारिक इति स्मृतः।  
@@ -94,6 +109,11 @@ When it sprang up as I, it came to be called as the second creation. That Egoism
 It is that which creates the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई अहंकारवु देवतॆगळ मत्तु मनस्सिन उत्पत्तिस्थानवागिरुवुदरिंद इदन्नु त्रिलोककृत् ऎंदू अभिमंता ऎंदू करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवानां प्रभवो देवो मनसश्च त्रिलोककृत्।  
@@ -122,6 +142,11 @@ It is that which creates the three worlds.
 <details><summary>Ganguli</summary>
 
 It is said to be that which feels--I am all this.--That is the eternal world existing for those sages who are contented with knowledge relating to the soul, who have meditated on the soul, and who have won success by Vedic study and sacrifices. By consciousness of soul one enjoys the qualities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू अध्यात्मज्ञाननिरतराद भावितात्म मुनिगळ मत्तु स्वाध्याय-क्रतुगळल्लि निरतराद सिद्धरिगॆ इदे सनातन लोकवु दॊरकुवुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -162,6 +187,11 @@ It is said to be that which feels--I am all this.--That is the eternal world exi
 That source of all creatures, that creator of all creatures, creates (all creatures) even in this way. It is that which causes all changes. It is that which causes all beings to move. By its own light it illuminates the universe likewise.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समस्त भूतगळिगू आदियाद मत्तु ऎल्लवन्नू सृष्टिसुव अहंकारक्कॆ आधारभूतनाद जीवात्मनु अहंकारद मूलकवे ऎल्ल गुणगळन्नू सृष्टिसुत्तानॆ मत्तु अवुगळन्ने उपभोगिसुत्तानॆ. जगत्तिनल्लि नडॆयुव ऎल्ल चेष्टॆगळू विकारक्कॆ ऒळगागबल्ल अहंकारद स्वरूपगळे आगिवॆ. ई अहंकारवे तन्न प्रभावदिंद जगत्तॆल्लवन्नू रजोमयवन्नागि (भोगेच्छुवागि) माडिरुवुदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहंकारेणाहरतो गुणानिमान्  
@@ -173,6 +203,11 @@ That source of all creatures, that creator of all creatures, creates (all creatu
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 समस्त भूतोंका आदि और सबको उत्पन्न करनेवाला वह अहंकारका आधारभूत जीवात्मा अहंकारके द्वारा सम्पूर्ण गुणोंकी रचना करता है और उनका उपभोग करता है। यह जो कुछ भी चेष्टाशील जगत् है, वह विकारोंके कारणरूप अहंकारका ही स्वरूप है। वह अहंकार ही अपने तेजसे सारे जगत्‌को रजोमय (भोगोंका इच्छुक) बनाता है॥५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अनुगीतायां गुरुशिष्यसंवाद ऎन्नुव नल्वत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

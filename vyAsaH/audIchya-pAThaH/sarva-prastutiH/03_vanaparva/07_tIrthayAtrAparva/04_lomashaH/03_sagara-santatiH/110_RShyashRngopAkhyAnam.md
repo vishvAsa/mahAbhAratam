@@ -14,6 +14,16 @@ title_full = "110 नन्दा तथा कौशिकीका माह�
 
 नन्दा तथा कौशिकीका माहात्म्य, ऋष्यश्रृंग मुनिका उपाख्यान और उनको अपने राज्यमें लानेके लिये राजा लोमपादका प्रयत्न
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+लोमशनु ऋष्यशृंगन चरित्रॆयन्नु प्रारंभिसिदुदु (1-10). अप्सरॆ ऊर्वशियन्नु नोडि स्खलितगॊंड काश्यप विभांडकन वीर्यदिंद जिंकॆयॊंदरल्लि ऋष्यशृंगन जनन; तंदॆयन्नु बिट्टु बेरॆ याव मनुष्यनन्नू नोडदिद्द ऋष्यशृंगनु ब्रह्मचर्यदल्लिद्दुदु (11-18). बरगालदिंद पीडितवाद अंगदेशद राज लोमपादनिगॆ ऋष्यशृंगनन्नु करॆयिसिकॊंडरॆ मळॆयागुवुदॆंदु ब्राह्मणरु सलहॆ नीडुवुदु (19-26). ऋष्यशृंगनन्नु मोहिसि करॆतरलु स्त्रीयर गुंपॊंदु हॊरडुवुदु (27-36).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवरु नंद-उपनंदा नदिगळिगॆ होदुदु; हेमकूटद महिमॆ (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +42,11 @@ title_full = "110 नन्दा तथा कौशिकीका माह�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "O chief of the Bharata race! then the son of Kunti went at a slow pace to the two rivers Nanda and Aparananda, which had the virtue of destroying the dread of sin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भरतर्षभ! अनंतर क्रमेण कौंतेयनु पापभयवन्नु निवारिसुव नंद मत्तु अपरनंदा नदिगळिगॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ नृपनु अनामय हेमकूटवन्नु तलुपि अल्लि योचनॆगू सिलुकद हलवारु अद्भुत-भावगळन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्वतं स समासाद्य हेमकूटमनामयम्।  
@@ -83,6 +103,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि मातनाडिदरॆ मोडगळु कवियुववु मत्तु सहस्रारु बंडॆगळु उरुळुववु. आदुदरिंद विषण्ण मनस्क जनरु अदन्नु एरलु अशक्तरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -119,6 +144,13 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 And the protector of men having reached the healthy hill Hemakuta, beheld there very many strange and inconceivable sights. There the very utterance of words caused the gathering of clouds, and a thousand volleys of stones. And people at its sight, were struck sad, and were unable to ascend the hill. There the winds blew for aye, and the heavens always poured down rains; and likewise the sounds of the recitation of the sacred writ were heard, yet nobody was seen. In the evening and in the morning would be seen the blessed fire that carries offerings to the gods and there flies would bite and interrupt the practice of austerities. And there a sadness would overtake the soul, and people would become sick. The son of Pandu, having observed very many strange circumstances of this character again addressed his questions to Lomasa with reference to these wonderful things.
 
 "Lomasa said, 'O slayer of foes! O king! I am going to tell thee as we heard it before; do thou attend to the same with intent mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि वायुवु सदा बीसुत्तानॆ, देवतॆगळु नित्यवू मळॆसुरिसुत्तारॆ. बॆळिग्गॆ मत्तु सायंकालगळल्लि भगवान् हव्यवाहननु काणिसिकॊळ्ळुत्तानॆ.
+
+ई रीतिय बहुविधद भाव-अद्भुतगळन्नु नोडिद पांडवनु पुनः लोमशनन्नु आ अद्भुतगळ कुरितु केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -183,6 +215,11 @@ _युधिष्ठिरने कहा—_ महातेजस्वी 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “अरिकर्शन! राजन्! हिंदॆ ननगॆ एनन्नु हेळलागित्तो अदन्नु एकाग्रमनस्कनागि केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाश्रुतमिदं पूर्वमस्माभिररिकर्शन ।  
@@ -211,6 +248,11 @@ _तब लोमशजीने कहा—_ शत्रुसूदन! ह�
 <details><summary>Ganguli</summary>
 
 In this peak of Rishava, there was once a saint known by that name. And his life had lasted for many hundred years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई ऋषभ शिखरदल्लि ऋषभ ऎंब हॆसरिन तापसनिद्दनु. अनेक नूरु वर्षगळु तपस्सिनल्लि निरतनागिद्द अवनु बहळ कुपितनागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -245,6 +287,15 @@ In this peak of Rishava, there was once a saint known by that name. And his life
 <details><summary>Ganguli</summary>
 
 And he was devoted to penances and was greatly wrathful. And he, forsooth, for having been spoken to by others, from wrath addressed the hill thus, 'Whoever should utter any words here, thou must throw stones at him, and thou must call up the winds to prevent him from making any noise.' This was what the saint said. And so at this place, as soon as a man utters any words, he is forbidden by a roaring cloud. O king! thus these deeds were performed by that great saint, and from wrath he also forbade other acts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि बेरॆयवरु मातनाडुत्तिद्दुदन्नु नोडि कोपदिंद पर्वतक्कॆ हेळिदनु. इल्लि यारादरू एनादरू ऒम्मॆयादरू मातनाडिदरॆ कल्लु बंडॆगळन्नु उदुरिसबेकु.
+
+आ तापसनु वायुवन्नु करॆदु “इल्लि शब्ध बेड!” ऎंदु हेळिदनु. आदुदरिंद मातनाडिद नरनन्नु मेघगळु तडॆयुत्तवॆ.
+
+राजन्! हीगॆ आ महर्षियु कोपदिंद कॆलवु कॆलसगळन्नु माडिसिदनु मत्तु कॆलवन्नु इन्नॊब्बरिगॆ निषेदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -290,6 +341,11 @@ And he was devoted to penances and was greatly wrathful. And he, forsooth, for h
 O king! tradition says that when the gods of yore had come to the Nanda, suddenly came over (there) a number of men to look at the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हिंदॆ देवतॆगळु नंदा नदिगॆ बरुत्तिद्दरॆंदु केळुत्तेवॆ. अवरु बंद कूडले देवतॆगळन्नु नोडलु जनरु बरुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नन्दां त्वभिगता देवाः पुरा राजन्निति श्रुतिः।  
@@ -321,6 +377,11 @@ O king! tradition says that when the gods of yore had come to the Nanda, suddenl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रने मॊदलाद देवतॆगळु ई रीति नोटक्कॊळगागुवुदन्नु मॆच्चलिल्ल. आदुदरिंद गिरिगळिंद कोटॆयंतॆ माडि ई प्रदेशक्कॆ यारू बारदहागॆ माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते दर्शनं त्वनिच्छन्तो देवाः शक्रपुरोगमाः।  
@@ -351,6 +412,11 @@ O king! tradition says that when the gods of yore had come to the Nanda, suddenl
 Those same gods at whose head stood Indra did not, however, like to be seen; and so they rendered this spot inaccessible, by raising obstructions in the form of hills.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! अंदिनिंद ई पर्वतक्कॆ नररु एरुवुदेनु बरुवुदक्के अशक्तरादरु
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदाप्रभृति कौन्तेय नरा गिरिमिमं सदा।  
@@ -370,6 +436,11 @@ Those same gods at whose head stood Indra did not, however, like to be seen; and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! तपस्सन्नु तपिसद यारू ई महागिरियन्नु नोडलिक्कागुवुदिल्ल मत्तु हत्तलिक्कू आगुवुदिल्ल. आदुदरिंद निन्न मातन्नु नियंत्रिसिको.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -396,6 +467,11 @@ Those same gods at whose head stood Indra did not, however, like to be seen; and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लि ऎल्ल देवतॆगळू सदा उत्तम यज्ञगळन्नु यजिसुत्तिद्दरु. भारत! ईगलू अवुगळ ई गुरुतुगळु काणिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इह देवास्तदा सर्वे यज्ञानाजह्रुरुत्तमान्।  
@@ -419,6 +495,11 @@ Those same gods at whose head stood Indra did not, however, like to be seen; and
 <details><summary>Ganguli</summary>
 
 And from that day forward, O Kunti's son! men could not cast their eyes at any time on what looked like a hill, far less could they ascend the same. This big mountain is incapable of being seen by one who hath not led an austere life, nor can such a one ascend it. Therefore, O son of Kunti! keep thou thy tongue under control. Here at that time all those gods performed the best sacrificial rites.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई दूर्वॆगळु दर्बॆगळ आकारगळल्लिद्दु नॆलवन्नु मुच्चिवॆ. विशांपते! ई हलवारु वृक्षगळु यूपगळंतिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -452,6 +533,11 @@ And from that day forward, O Kunti's son! men could not cast their eyes at any t
 O Bharata's son! Even up to this day these marks thereof may be seen. This grass here hath the form of the sacred kusa grass: the ground here seemeth to be overspread with the sacred grass; and. O lord of men! many of these trees here look like the spots for tying the sacrificial beasts. O Bharata's son! still the Gods and saints have residence here; and their sacred fire is observed in the morning and in the evening. Here if one bathes, his sin is forthwith destroyed, O Kunti's son!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! देवतॆगळु मत्तु ऋषिगळु इंदू इल्लि वासिसुत्तिद्दारॆ. सायंकाल मत्तु बॆळगिन वेळॆगळल्लि अवर अग्नियन्नु नोडुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवाश्च ऋषयश्चैव वसन्त्यद्यापि भारत।  
@@ -475,6 +561,11 @@ O Bharata's son! Even up to this day these marks thereof may be seen. This grass
 <details><summary>Ganguli</summary>
 
 O most praiseworthy of the race of Kuru! do thou, therefore, perform thy ablutions, together with thy younger brothers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! इल्लि स्नानमाडिदवर पापगळु तक्षणवे नाशगॊळ्ळुत्तवॆ. कुरुश्रेष्ठ! आदुदरिंद निन्न तम्मंदिरॊंदिगॆ इल्लि स्नान माडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -513,6 +604,11 @@ O most praiseworthy of the race of Kuru! do thou, therefore, perform thy ablutio
 Then after having washed thyself in the Nanda, thou wilt repair to the river Kausiki, the spot where the most excellent and severest form of penances was practised by Viswamitra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंदा नदियल्लि कैकालुगळन्नु तॊळॆदु कौशिकी नदिगॆ होगोण. अल्लि विश्वामित्रनु उत्तम घोर तपस्सन्नु तपिसिद्दनु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो नन्दाप्लुताङ्गस्त्वं कौशिकीमभियास्यसि ।  
@@ -545,6 +641,11 @@ Then the king with his attendants, having washed his body there, proceeded to th
 "Lomasa said, 'This is the pure divine river by name Kausiki.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग अल्लि नृपनु तन्न तंडदवरॊंदिगॆ स्नानमाडिदनु. अनंतर, पुण्यॆ, रम्य, मंगळकर नीरिन कौशिकी नदिगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तत्र समाप्लुत्य गात्राणि सगणो नृपः।  
@@ -575,6 +676,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 O chief of Bharata's race! and this is the delightful hermitage of Viswamitra, conspicuous here.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “भरतर्षभ! इदु देवनदि पुण्य कौशिकी. इल्लि विश्वामित्रन रम्य आश्रमवु कंगॊळिसुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा देवनदी पुण्या कौशिकी भरतर्षभ।  
@@ -600,6 +706,11 @@ _वहाँ लोमशजीने कहा—_ भरतश्रेष्
 <details><summary>Ganguli</summary>
 
 And this is a hermitage, with a holy name, belonging to Kasyapa of mighty soul; whose son was Rishyasringa, devoted to penances, and of passions under control. He by force of his penances caused Indra to rain; and that god, the slayer of the demons Vala and Vritra, dreading him, poured down rain during a drought. That powerful and mighty son of Kasyapa was born of a hind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लि पुण्य ऎंदु करॆयल्पडुव महात्म काश्यप, संयतेंद्रिय, तपस्वि, ऋष्यशृंगन तंदॆय आश्रमवू इदॆ. ऋष्यशृंगन तपस्सिन प्रभावदिंद वासवनु मळॆयन्नु सुरिसिदनु. अवन भयदिंद बलवृत्रहनु अनावृष्ठियागिरुवाग मळॆयन्नु सुरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -642,6 +753,11 @@ And this is a hermitage, with a holy name, belonging to Kasyapa of mighty soul; 
 He worked a great marvel in the territory of Lomapada.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जिंकॆयिंद जनिसिद आ तेजस्वि प्रभु काश्यपन मगनु लोमपादन राज्यदल्लि महा अद्भुतवन्नु माडितोरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृग्यां जातः स तेजस्वी काश्यपस्य सुतः प्रभुः।  
@@ -665,6 +781,11 @@ He worked a great marvel in the territory of Lomapada.
 <details><summary>Ganguli</summary>
 
 And when the crops had been restored, king Lomapada gave his daughter Santa in marriage to him, as the sun gave in marriage his daughter Savitri.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुनः बॆळॆगळु बॆळॆयुवंतॆ माडिद अवनिगॆ नृप लोमपादनु तन्न मगळु शांतळन्नु सूर्यनु सावित्रियन्नु हेगो हागॆ कॊट्टनु”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -697,6 +818,13 @@ And when the crops had been restored, king Lomapada gave his daughter Santa in m
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'How was the son of Kasyapa, Rishyasringa, born of a hind? And how was he endowed with holiness, being the issue of a reprehensible sexual connexion? And for what reason was Indra, the slayer of the demons Vala and Vritra, afraid of that same sagacious boy, and poured down rain during a period of drought?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “काश्यपन मगनागि ऋष्यशृंगनु जिंकॆयल्लि हेगॆ जनिसिदनु? विरुद्ध योनिगळल्लि जनिसिद अवनु हेगॆ तपस्वियादनु?
+
+याव कारणक्कॆ आ धीमंत बालकन भयदिंद बलवृत्रहनु अनावृष्ठियागिद्दरू मळॆयन्नु सुरिसिदनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -737,6 +865,13 @@ _युधिष्ठिरने पूछा—_ भगवन्! कश्�
 And how beautiful was that princess Santa, pure in life, she who allured the heart of him when he had turned himself into a stag? And since the royal saint Lomapada is said to have been of a virtuous disposition, why was it that in his territory, Indra, the chastiser of the demon Paka, had withheld rain?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जिंकॆय रूपदल्लि वासिसुत्तिद्द अवन चेतनक्कॆ आसॆतोरिसिद राजपुत्रि यतव्रतॆ शांतिय रूपवादरू हेगित्तु?
+
+लोमपादनादरो राजर्षियू धार्मिकनू आगिद्दनॆंदु केळिद्देवॆ. अवन राज्यदल्लि पाकशासननु एकॆ मळॆयन्नु सुरिसलिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथंरूपा च सा शान्ता राजपुत्री यतव्रता।  
@@ -762,6 +897,11 @@ And how beautiful was that princess Santa, pure in life, she who allured the hea
 <details><summary>Ganguli</summary>
 
 O holy saint! all this in detail, exactly as it happened, thou wilt be pleased to narrate to me, for I am desirous of hearing the deeds of Rishyasringa's life.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन्! इवॆल्लवन्नू हेगॆ नडॆयितो हागॆ विस्तारवागि हेळबेकु. ऋष्यशृंगन क्रियॆगळन्नु केळिसु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -807,6 +947,11 @@ O holy saint! all this in detail, exactly as it happened, thou wilt be pleased t
 "Lomasa said, 'Hear how Rishyasringa, of dreaded name, was born as a son to Vibhandaka, who was a saint of the Brahmana caste, who had cultured his soul by means of religious austerities, whose seed never failed in causing generation, and who was learned and bright like the Lord of beings. And the father was highly honoured, and the son was possessed of a mighty spirit, and, though a boy, was respected by aged man.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “ब्रह्मर्षि, तपस्सिनिंद आत्मवन्नु अनुभविसिद अमोघवीर्य, सत्यवंत, प्रजापतियंतॆ  बॆळगुव विभांडकनल्लि प्रतापि, महाह्रद, महातेजस्वि, स्थविरसंहित बालक ऋष्यशृंगनु मगनागि हेगॆ जनिसिदनु ऎन्नुवुदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विभाण्डकस्य विप्रर्षेस्तपसा भावितात्मनः ।  
@@ -848,6 +993,11 @@ _लोमशजीने कहा—_ राजन्! ब्रह्मर�
 And that son of Kasyapa, Vibhandaka, having proceeded to a big lake, devoted himself to the practice of penances. And that same saint, comparable to a god, laboured for a long period.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+काश्यप विभांडकनु ई महा सरोवरवन्नु सेरि अल्लि दीर्घकाल परिश्रमिसि ऋषि-देवतॆगळिंद गौरविसल्पट्टु तपस्सिनल्लि निरतनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाह्रद समासाद्य काश्यपस्तपसि स्थितः।  
@@ -883,6 +1033,13 @@ And that son of Kasyapa, Vibhandaka, having proceeded to a big lake, devoted him
 <details><summary>Ganguli</summary>
 
 And once while he was washing his mouth in the waters, he beheld the celestial nymph Urvasi--whereupon came out his seminal fluid. And, O king! a hind at that time lapped it up along with the water that she was drinking, being athirst; and from this cause she became with child. That same hind had really been a daughter of the gods, and had been told of yore by the holy Brahma, the creator of the worlds, 'Thou shall be a hind; and when in that form, thou shall give birth to a saint; thou shalt then be freed.' As Destiny would have it, and as the word of the creator would not be untrue, in that same hind was born his (Vibhandaka's) son a mighty saint. And Rishyasringa, devoted to penances, always passed his days in the forest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवनु नीरिनल्लि स्नानमाडुत्तिरुवाग अप्सरॆ ऊर्वशियन्नु नोडि अवन वीर्यवु स्खलनवायितु. आगले अल्लिगॆ बायारिकॆयिंद बंदु नीरन्नु कुडियुत्तिद्द हॆण्णु जिंकॆयॊंदु अदन्नु कुडियितु मत्तु नृप! अदु गर्भिणियायितु. दैवनिर्मितवाद विधियु निश्चयिसिदुदु ऎष्टे अमोघवागिद्दरू नडॆयुत्तदॆ.
+
+आ जिंकॆयल्लि अवन पुत्र महानृषि ऋष्यशृंगनु जनिसिदनु. नित्यवू तपस्सिनल्लिद्द अवनु वनदल्लिये बॆळॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -935,6 +1092,11 @@ And once while he was washing his mouth in the waters, he beheld the celestial n
 O king! there was a horn on the head of that magnanimous saint and for this reason did he come to be known at the time by the name of Rishyasringa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ महात्मन शिरदल्लि जॆंकॆय कोडुगळिद्दवु. आदुदरिंद ऋष्यशृंग ऎंब हॆसरु अवनिगॆ बंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यर्षेः शृङ्गं शिरसि राजन्नासीन्महात्मनः।  
@@ -966,6 +1128,11 @@ O king! there was a horn on the head of that magnanimous saint and for this reas
 And barring his father, not a man had ever before been seen by him; therefore his mind, O protector of men! was entirely devoted to the duties of a continent life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न तंदॆय हॊरतागि बेरॆ याव मनुष्यरन्नू अवनु नोडिरलिल्ल. नृप! आदुदरिंद अवन मनस्सु नित्यवू ब्रह्मचर्यदल्लित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तेन दृष्टपूर्वोऽन्यः पितुरन्यत्र मानुषः।  
@@ -991,6 +1158,11 @@ And barring his father, not a man had ever before been seen by him; therefore hi
 At this very period there was a ruler of the land of Anga known by the name of Lomapada who was a friend of Dasaratha. We have heard that he from love of pleasure had been guilty of a falsehood towards a Brahmana. And that same ruler of the world had at that time been shunned by all persons of the priestly class. And he was without a ministering priest (to assist him in his religious rites). And the god of a thousand eyes (Indra) suddenly abstained from giving rain in his territory; so that his people began to suffer and O lord of the earth! he questioned a number of Brahmanas, devoted to penances, of cultivated minds, and possessed of capabilities with reference to the matter of rain being granted by the lord of gods, saying, 'How may the heavens grant us the rain? Think of an expedient (for this purpose).' And those same cultured men, being thus questioned, gave expression to their respective views. And one among them--the best of saints--spake to that same king, saying, 'O lord of kings! the Brahmanas are angry with thee. Do some act (therefore) for appeasing them. O ruler of the earth! send for Rishyasringa, the son of a saint, resident of the forest knowing nothing of the female sex, and always taking delight in simplicity. O king!
 
 if he, great in the practice of penances, should show himself in thy territory, forthwith rain would be granted by the heavens, herein I have no doubt at all.' And, O king! having heard these words Lomapada made atonement for his sins.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदे समयदल्लि दशरथन सख लोमपादनॆंदु ख्यातनु अंगदेशद राजनागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1019,6 +1191,13 @@ if he, great in the practice of penances, should show himself in thy territory, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु तन्न मनबंदंतॆ ब्राह्मणरन्नु नडॆसिकॊळ्ळुत्तिद्द ऎंदु केळिद्देवॆ. आदुदरिंद ब्राह्मणरु आ राजनन्नु परित्यजिसिदरु.
+
+आ राजन पुरोहितने हॊरटु होदुदरिंद सहस्राक्षनु अल्लि मळॆयन्नु सुरिसलिल्ल मत्तु प्रजॆगळु पीडितरादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1054,6 +1233,11 @@ if he, great in the practice of penances, should show himself in thy territory, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ राजनु इंद्रनिंद मळॆतरिसलु तपोधन, तिळिद, समर्थ ब्राह्मणरल्लि केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ब्राह्मणान् पर्यपृच्छत्‌ तपोयुक्तान् मनीषिणः।  
@@ -1073,6 +1257,11 @@ if he, great in the practice of penances, should show himself in thy territory, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“मळॆयन्नु हेगॆ सुरिसबहुदु? उपायवन्नु हुडुकि!” ई रीति प्रश्निसल्पट्ट विवेकिगळु तम्म तम्म अभिप्रायगळन्नु हेळिकॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1097,6 +1286,11 @@ if he, great in the practice of penances, should show himself in thy territory, 
 <details><summary>Ganguli</summary>
 
 And he went away; and when the Brahmanas had been appeased, he returned again, and seeing the king returned, the people were again glad at heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरल्लि ऒब्ब मुनियु राजनिगॆ हेळिदनु: “राजेंद्र! ब्राह्मणरु निन्नमेलॆ कुपितरागिद्दारॆ. अदन्नु सरिमाडु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1129,6 +1323,13 @@ And he went away; and when the Brahmanas had been appeased, he returned again, a
 <details><summary>Ganguli</summary>
 
 Then the king of Anga convened a meeting of his ministers, proficient in giving counsel. And he took great pains in order to settle some plan for securing a visit from Rishyasringa.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! वनदल्लिये बॆळॆद, नारिगळ कुरितु तिळियदे इद्द, सत्यरतनाद, मुनिसुत ऋष्यशृंगनन्नु करॆयिसु.
+
+राजन्! आ महातपस्वियु निन्न राज्यक्कॆ बंदरॆ तक्षणवे मळॆ सुरियुत्तदॆ ऎन्नुवुदरल्लि संशयवे इल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1166,6 +1367,11 @@ Then the king of Anga convened a meeting of his ministers, proficient in giving 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई मातन्नु केळिद राजनु तनगॆ प्रायश्चित्तवन्नु माडिकॊंडनु. अवनु हॊर होगि ब्राह्मणरु प्रसन्नराद नंतर हिंदिरुगिदनु. आगमिसिद राजनन्नु प्रजॆगळु स्वीकरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा वचो राजन्‌ कृत्वा निष्कृतिमात्मनः।  
@@ -1195,6 +1401,15 @@ Then the king of Anga convened a meeting of his ministers, proficient in giving 
 <details><summary>Ganguli</summary>
 
 And, O unswerving (prince)! with those ministers, who were versed in all branches of knowledge, and exceedingly proficient in worldly matters, and had a thorough training in practical affairs, he at last settled a plan (for gaining his object). And then he sent for a number of courtesans, women of the town, clever in everything. And when they came, that same ruler of the earth spake to them, saying, 'Ye lovely women! Ye must find some means to allure, and obtain the confidence of the son of the saint--Rishyasringa, whom ye must bring over to my territory.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर अंगपतियु मंत्रकोविद सचिवरन्नु करॆयिसि ऋष्यशृंगनन्नु करॆतरिसुवुदर कुरितु मंत्रालोचनॆ माडि निश्चयिसिदनु.
+
+शास्त्रज्ञरू, अर्थज्ञरू, नीतिप्रवीणरू आद अमात्यर सहायदिंद आ अच्युतनु ऒंदु उपायवन्नु तयारिसिदनु,
+
+आग आ पार्थिव महीपतियु अत्यंत श्रेष्ठ, ऎल्लदरल्लि पळगिद वेश्यॆयरन्नु करॆयिसि अवरिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1254,6 +1469,15 @@ And those same women, on the one hand afraid of the anger of the king and on the
 Thou wilt, however, have to procure for me certain things, in connection with the plan.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“सुंदरियरे! एनादरू उपायदिंद - आसॆतोरिसि अथवा भरवसॆगळन्नित्तु ऋषिपुत्र ऋष्यशृंगनन्नु नन्न राज्यक्कॆ करॆतरबेकु!”
+
+आ महिळॆयरु राजन भयदिंद मत्तु शापद भयदिंद हॆदरि विवर्णरागि, मनस्सन्नु कळॆदुकॊंडु, “इदु साध्यवे इल्ल!” ऎंदरु.
+
+आदरॆ अल्लिद्द ओर्व वृद्ध महिळॆयु राजनिगॆ हेळिदळु: “महाराज! आ तपोधननन्नु करॆतरलु नानु प्रयत्निसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोभयित्वाभिविश्वास्य विषयं मम शोभनाः।  
@@ -1294,6 +1518,11 @@ Thou wilt, however, have to procure for me certain things, in connection with th
 <details><summary>Ganguli</summary>
 
 In that case, I may be able to bring over the son of the saint--Rishyasringa.' Thereupon the king gave an order that all that she might ask for should be procured.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु बयसिद कॆलवु सौलभ्यगळिगॆ अप्पणॆ कॊडबेकु. आग आ ऋषिसुत ऋष्यशृंगनन्नु आसॆतोरिसि करॆतरबल्लॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1337,6 +1566,13 @@ In that case, I may be able to bring over the son of the saint--Rishyasringa.' T
 And he also gave a good deal of wealth and jewels of various kinds. And then, O Lord of the earth, she took with herself a number of women endowed with beauty and youth, and went to the forest without delay."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजनु अवळ ऎल्ल बेडिकॆगळन्नू पूरैसुवंतॆ माडि, हॆच्चिन प्रमाणदल्लि हण मत्तु विविध रत्नगळन्नु कॊडिसिदनु.
+
+आग महीपते! रूप मत्तु वयस्सिनल्लि संपन्नराद हलवारु स्त्रीयरॊंदिगॆ अंजिकॊंडे वनक्कॆ होदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनं च प्रददौ भूरि रत्नानि विविधानि च।  
@@ -1347,6 +1583,16 @@ And he also gave a good deal of wealth and jewels of various kinds. And then, O 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 साथ ही उसे प्रचुर धन और नाना प्रकारके रत्न भी दिये। युधिष्ठिर! तदनन्तर वह वेश्या रूप और यौवनसे सम्पन्न कुछ सुन्दरी स्त्रियोंको साथ लेकर शीघ्रतापूर्वक वनकी ओर चल दी॥५८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि ऋष्यशृंगोपाख्यानदल्लि नूराहत्तनॆय अध्यायवु.
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि नूराऒंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

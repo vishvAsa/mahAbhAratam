@@ -14,6 +14,11 @@ title_full = "301 सूर्यका कर्णको समझाते �
 
 सूर्यका कर्णको समझाते हुए उसे इन्द्रको कुण्डल न देनेका आदेश देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सूर्यनु तानु अवन तंदॆयॆंदु हेळिकॊळ्ळदे “निन्नल्लि यावुदो ऒंदु देवनिर्मित विशेषतॆयिदॆ. आदुदरिंद नानु निनगॆ हेळुवुदन्नु शंकिसदे अदन्नु माडु” ऎंदु कर्णन मनस्सन्नु बदलायिसलु प्रयत्निसुवुदु (1-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "301 सूर्यका कर्णको समझाते �
 <details><summary>Ganguli</summary>
 
 "Surya said, 'Never do, O Karna, anything that is harmful to thy self and thy friends; thy sons, thy wives, thy father, and thy mother; O thou best of those that bear life, people desire renown (in this world) and lasting fame in heaven, without wishing to sacrifice their bodies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यनु हेळिदनु: “कर्ण! निनगॆ, निन्न सुहृदयरिगॆ, पुत्ररिगॆ, भार्यॆयरिगॆ, मत्तु तायि-तंदॆयरिगॆ अहितवादुदन्नु माडबेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _सूर्यने कहा—_ कर्ण! तुम अपना, अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्राणविद्दवरल्लि श्रेष्ठने! प्राणिगळु तम्म शरीरवन्नु विरोधिसदे यशस्सन्नु मत्तु त्रिदिवदल्लि स्थिरवाद कीर्तियन्नु पडॆयलु बयसुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -95,6 +110,11 @@ _सूर्यने कहा—_ कर्ण! तुम अपना, अ�
 But as thou desirest undying fame at the expense of thy life, she will, without doubt, snatch away thy life! O bull among men, in this world, the father, the mother, the son, and other relatives are of use only to him that is alive.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ नीनु प्राणवन्नु विरोधिसि शाश्वतकीर्तियन्नु बयसुत्तीयॆ. नीनु पडॆयुव अदु प्राणदॊंदिगॆ हॊरटुहोगुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्त्वं प्राणविरोधेन कीर्तिमिच्छसि शाश्वतीम्।  
@@ -125,6 +145,11 @@ But as thou desirest undying fame at the expense of thy life, she will, without 
 O tiger among men, as regard kings, it is only when they are alive that prowess can be of any use to them. Do thou understand this? O thou of exceeding splendour, fame is for the good of these only that are alive!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! नरव्याघ्र! ई लोकदल्लि तंदॆ, तायि, मक्कळु मत्तु इतर बांधवरू, राजरू कूड पौरुषदिंद जीवक्कागिये माडुत्तारॆ ऎंदु नन्निंद तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जीवतां कुरुते कार्यं पिता माता सुतास्तथा।  
@@ -149,6 +174,11 @@ O tiger among men, as regard kings, it is only when they are alive that prowess 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाद्युते! जीवितनागिरुववन कीर्तियु ऒळ्ळॆयदु. भस्मीभूत देहि मृतन कीर्तियिंद एनु प्रयोजन?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +210,11 @@ O tiger among men, as regard kings, it is only when they are alive that prowess 
 Of what use is fame to the dead whose bodies have been reduced to ashes? One that is dead cannot enjoy renown. It is only when one is alive that one can enjoy it. The fame of one that is dead is like a garland of flowers around the neck of a corpse.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्तवनिगॆ कीर्तियु तिळियदु. जीवंतनागिरुववनु कीर्तियन्नु अनुभविसुत्तानॆ. मृतन कीर्तियु हॆणक्कॆ हाकिद मालॆय हागॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृतस्य कीर्त्या किं कार्यं भस्मीभूतस्य देहिनः।  
@@ -205,6 +240,11 @@ Of what use is fame to the dead whose bodies have been reduced to ashes? One tha
 As thou reverest me, I tell thee this for thy benefit, because thou art a worshipper of mine! They that worship me are always protected by me. That also is another reason for my addressing thee thus!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न हितक्कागि नानु इदन्नु हेळुत्तिद्देनॆ. नीनु नन्न भक्त मत्तु नानु भक्तरन्नु रक्षिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृतस्य कीर्तिर्मर्त्यस्य यथा माला गतायुषः।  
@@ -225,6 +265,11 @@ As thou reverest me, I tell thee this for thy benefit, because thou art a worshi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाभुज कर्ण! ई भक्तनु नन्न मेलॆ परम भक्तियिट्टिद्दानॆंदु ननगॆ तिळिदिदॆ. नन्न मेलॆ भक्तियुत्पन्नवागिद्दरॆ नानु हेळिद हागॆ माडु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +308,11 @@ As thou reverest me, I tell thee this for thy benefit, because thou art a worshi
 Thinking again, O mighty-armed one, that this one revereth me with great reverence, I have been inspired with love for thee! Do thou, therefore, act according to my words! There is, besides some profound mystery in all this, ordained by fate. It is for this, that I tell thee so. Do thou act without mistrust of any kind!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्नल्लि यावुदो ऒंदु देवनिर्मित विशेषतॆयिदॆ. आदुदरिंद नानु निनगॆ हेळुत्तिद्देनॆ. शंकिसदे अदन्नु माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्ति चात्र परं किञ्चिदध्यात्मं देवनिर्मितम्।  
@@ -290,6 +340,11 @@ Thinking again, O mighty-armed one, that this one revereth me with great reveren
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! देवतॆगळ गुट्टन्नु तिळियलु निनगॆ साध्यविल्ल. आदुदरिंद नानु आ गुट्टन्नु हेळुवुदिल्ल. समय बंदाग नीनु इदन्नु तिळियुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवगुह्यं त्वया ज्ञातुं न शक्यं पुरुषर्षभ।  
@@ -313,6 +368,11 @@ Thinking again, O mighty-armed one, that this one revereth me with great reveren
 <details><summary>Ganguli</summary>
 
 O bull among men, it is not fit for thee to know this which is a secret to the very gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राधेय! पुनः हेळुत्तिद्देनॆ. तिळिदुको. वज्रपाणिगॆ निन्न कुंडलगळन्नु भिक्षवागि कॊडबेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -340,6 +400,11 @@ O bull among men, it is not fit for thee to know this which is a secret to the v
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाद्युते! ई सुंदर कुंडलगळिंदले नीनु विमल आकाशदल्लि विशाखगळ मध्यदल्लि नडॆयुव चंद्रनंतॆ शोभिसुत्तीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -376,6 +441,11 @@ O bull among men, it is not fit for thee to know this which is a secret to the v
 Therefore, I do not reveal that secret unto thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! जीवंतनागिरुव पुरुषनिगॆ मात्र कीर्तियु ऒळ्ळॆयदु ऎंदु तिळिदु पुरंदरनिगॆ कुंडलगळन्नु निराकरिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीर्तिश्च जीवतः साध्वी पुरुषस्येति विद्धि तत्।  
@@ -399,6 +469,11 @@ Therefore, I do not reveal that secret unto thee.
 <details><summary>Ganguli</summary>
 
 Thou wilt, however, understand it in time. I repeat what I have already said. Do thou, O Radha's son, lay my words to heart! When the wielder of the thunder-bolt asketh thee for them, do thou never give him thy ear-rings! O thou of exceeding splendour, with thy handsome ear-rings, thou lookest beautiful, even like the Moon himself in the clear firmament, between the Visakha constellation! Dost thou know that fame availeth only the person that is living. Therefore, when the lord of the celestials will ask the ear-rings, thou shouldst, O son, refuse him! Repeating again and again answers fraught with various reasons, thou wilt, O sinless one, be able to remove the eagerness of the lord of the celestial for the possession of the ear-rings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! कुंडलगळन्नु बयसिबंद देवराजनन्नु बहुविधद हेतुयुक्त वाक्यगळिंद पुनः पुनः तडॆयलु प्रयत्निसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -426,6 +501,11 @@ Thou wilt, however, understand it in time. I repeat what I have already said. Do
 Do thou, O Karna, after Purandara's purpose by urging answers fraught with reason and grave import and adorned with sweetness and suavity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरंदरन ई योजनॆयन्नु बुद्धियुक्त मधुर सुंदर शब्धगळुळ्ळ मातुगळिंद तडॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हेतुमदुपपन्नार्थैर्माधुर्यकृतभूषणैः ।  
@@ -451,6 +531,11 @@ Do thou, O Karna, after Purandara's purpose by urging answers fraught with reaso
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! नित्यवू नीनु सव्यसाचियॊडनॆ स्पर्धिसुत्तीयॆ. हागॆये शूर सव्यसाचियू कूड युद्धदल्लि निन्न सरिसाटियागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं हि नित्यं नरव्याघ्र स्पर्धसे सव्यसाचिना।  
@@ -474,6 +559,11 @@ Do thou, O Karna, after Purandara's purpose by urging answers fraught with reaso
 <details><summary>Ganguli</summary>
 
 Thou dost always, O tiger among men, challenge him that can draw the bow with his left hand, and heroic Arjuna also will surely encounter thee in fight. But when furnished with thy ear-rings, Arjuna will never be able to vanquish thee in fight even if Indra himself comes to his assistance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ इंद्रने शरवादरू कुंडलगळिंद कूडिद निन्नन्नु अर्जुननु युद्धदल्लि जयिसलु शक्तनिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -507,6 +597,11 @@ Thou dost always, O tiger among men, challenge him that can draw the bow with hi
 Therefore, O Karna, if thou wishest to vanquish Arjuna in battle, these handsome ear-rings of thine should never be parted with to Sakra.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद संग्रामदल्लि अर्जुननन्नु जयिसलु इच्छिसिदरॆ नीनु ई शुभकुंडलगळन्नु शक्रनिगॆ कॊडबारदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मान्न देये शक्राय त्वयैते कुण्डले शुभे।  
@@ -516,6 +611,11 @@ Therefore, O Karna, if thou wishest to vanquish Arjuna in battle, these handsome
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अतः कर्ण! यदि तुम समरभूमिमें अर्जुनको जीतनेकी अभिलाषा रखते हो तो इन्द्रको ये दोनों शुभ कुण्डल कदापि न देना॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि कुंडलाहरण पर्वदल्लि सूर्यकर्णसंवाददल्लि इन्नूराऎंभत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

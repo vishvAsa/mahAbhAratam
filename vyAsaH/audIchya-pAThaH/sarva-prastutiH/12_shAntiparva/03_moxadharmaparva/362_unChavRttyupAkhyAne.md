@@ -14,6 +14,11 @@ title_full = "362 नागराजका ब्राह्मणके पू
 
 नागराजका ब्राह्मणके पूछनेपर सूर्यमण्डलकी आश्चर्यजनक घटनाओंको सुनाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्राह्मणनु केळलु नागराजनु सूर्यमंडलद आश्चर्यजनिक घटनॆगळन्नु वर्णिसिदुदु (1-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "362 नागराजका ब्राह्मणके पू
 <details><summary>Ganguli</summary>
 
 "The Brahmana said, 'Thou goest away for dragging the one-wheeled car of Vivaswat according to thy turn.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “नीनु विवस्वतन एकचक्ररथवन्नु हॊरलु सरदिय प्रकार होगुत्तीयॆ. अल्लेनादरू नीनु यावुदादरू आश्चयकर संगतियन्नु नोडिद्दादरॆ अदन्नु ननगॆ हेळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -88,6 +98,13 @@ _नागने कहा—_ ब्रह्मन्! भगवान् स�
 It behoveth thee to describe to me anything wonderful that thou mayst have noticed in those regions through which thou sojournest!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नागनु हेळिदनु: “पक्षिगळु वृक्षशाखॆगळल्लि हेगो हागॆ सूर्यन सहस्रारु रश्मिगळल्लि देवतॆगळॊंदिगॆ संसिद्ध मुनिगळु आश्रयपडॆदु वासिसिद्दारॆ. [^bmr_12_350_350_1]
+
+[^bmr_12_350_350_1]: इदक्कॆ मॊदलु ई ऒंदु अधिकश्लोकविदॆ: आश्चर्याणामनेकानां प्रतिष्ठा भगवान्रविः।   यतो भूताः प्रवर्तंते सर्वे त्रैलोक्यसम्मताः।।   (भारतदर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य रश्मिसहस्रेषु शाखास्विव विहंगमाः।  
@@ -111,6 +128,11 @@ It behoveth thee to describe to me anything wonderful that thou mayst have notic
 <details><summary>Ganguli</summary>
 
 "The Naga said, 'The divine Surya is the refuge or home of innumerable wonders. All the creatures that inhabit the three worlds have flowed from Surya. Innumerable Munis, crowned with ascetic success, together with all the deities, reside in the rays of Surya like birds perching on the branches of trees. What, again, can be more wonderful than this that the mighty Wind, emanating from Surya, takes refuge in his ray and thence yawns over the universe? What can be more wonderful than this, O regenerate Rishi, that Surya, dividing the Wind into many portions from desire of doing good to all creatures, creates rain that falls in the rainy season? What can be more wonderful than this that the Supreme Soul, from within the solar disc, himself bathed in blazing effulgence, looketh upon the universe? What can be more wonderful than this that Surya has a dark ray which transforms itself into clouds charged with rain and pours showers of rain when the season comes? What can be more wonderful than this that drinking up for eight months the rain he pours down, he pours it down once again in the rainy season? In certain rays of Surya, the Soul of the universe is said to reside.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विप्र! सूर्यनन्नु आश्रयिसिरुव महावायुवु अवन रश्मिगळिंद हॊरबंदु अंबरदल्लि विजृंभिसुत्तानॆ ऎंदरॆ अदक्किंतलू हॆच्चिन आश्चर्यवादुदादरू एनिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -179,6 +201,13 @@ It behoveth thee to describe to me anything wonderful that thou mayst have notic
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वर्षऋतुविनल्लि नीरन्नु सृष्टिसुव शुक्र ऎंब हॆसरिन नीरन्नु हॊत्त मोडवु अवन पादवे आगिदॆ. अदक्किंदलू हॆच्चिन आश्चर्यवु एनिदॆ? [^bmr_12_350_350_2]
+
+[^bmr_12_350_350_2]: इदक्कॆ मॊदलु ई ऎरडु अधिकश्लोकगळिवॆ: विभज्य तं तु विप्रर्षे प्रजानां हितकाम्यया।   तोयं सृजति वर्षासु किमाश्चर्यमतः परम्।।   यस्य मंडलमध्यस्थो महात्मा परमत्विषा।   दीप्तः समीक्षते लोकान्किमाश्चर्यमतः परम्।।   (भारतदर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुक्रो नामासितः पादो यश्च वारिधरोऽम्बरे।  
@@ -202,6 +231,11 @@ It behoveth thee to describe to me anything wonderful that thou mayst have notic
 <details><summary>Ganguli</summary>
 
 From Him is the seed of all things, and it is He that upholds the Earth with all her mobile and immobile creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुनः ऎंटु तिंगळु वार्षाकालद नीरन्नु शुद्ध किरणगळिंद सूर्यनु संग्रहिसुत्तानॆ. इदक्किंतलू आश्चर्यवादुदु बेरॆ एनिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -231,6 +265,11 @@ From Him is the seed of all things, and it is He that upholds the Earth with all
 What can be more wonderful, O Brahmana, than this, that the foremost of Purushas, eternal and mighty-armed, endued with exceeding effulgence, eternal, and without beginning and without end, resides in Surya? Listen however, to one thing I shall tell you now. It is the wonder of wonders.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूर्यन विशेष तेजस्सिनल्लि नित्यवू आत्मनु प्रतिष्ठितनागिरुवनु. अवनिंदले बीजगळागुत्तवॆ. अवने सचराचर महियन्नु धरिसिद्दानॆ. विप्र! अवने देव. महाबाहु. शाश्वत, परम अक्षर मत्तु अनादिनिधन. इदक्किंतलू आश्चर्यकरवादुदु बेरॆ एनिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य तेजोविशेषेषु स्वयमात्मा प्रतिष्ठितः।  
@@ -258,6 +297,11 @@ What can be more wonderful, O Brahmana, than this, that the foremost of Purushas
 I have seen it in the clear sky, in consequence of my adjacence to Surya. In former times, one day at the hour of noon, while Surya was shining in all his glory and giving heat to everything we beheld a Being coming towards Surya, who seemed to shine with effulgence that was equal to that of Surya himself. Causing all the worlds to blaze up with his glory and filling them with his energy, he came, as I have already told thee, towards Surya, rending the firmament, as it were, for making his path through it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूर्यन आश्रयवन्नु पडॆदिरुवाग निर्मल अंबरदल्लि ई ऎल्ल आश्चर्यगळल्लिये अत्यंत आश्चर्यकर विषयवॊंदन्नु नानु नोडिदॆ. अदर कुरितु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्चर्याणामिवाश्चर्यमिदमेकं तु मे शृणु।  
@@ -277,6 +321,11 @@ I have seen it in the clear sky, in consequence of my adjacence to Surya. In for
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॊम्मॆ मध्याह्नद समयदल्लि भास्करनु लोकगळन्नु सुडुत्तिद्दाग अवनंतॆये प्रकाशिसुत्तिद्द पुरुषनु ऎल्ल कडॆगळिंदलू काणिसतॊडगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +358,11 @@ I have seen it in the clear sky, in consequence of my adjacence to Surya. In for
 The rays that emanated from his body seemed to resemble the blazing effulgence of libations of clarified butter poured into the sacrificial fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न तेजस्सिनिंद ऎल्ल लोकगळन्नू प्रकाशगॊळिसुत्ता अवनु आकाशवन्ने सीळि बिडुवनो ऎन्नुवंतॆ वेगवागि सूर्यनिगॆ अभिमुखनागिये बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स लोकांस्तेजसा सर्वान् स्वभासा निर्विभासयन्।  
@@ -328,6 +382,11 @@ The rays that emanated from his body seemed to resemble the blazing effulgence o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आहुतियिंद प्रज्वलिसुव अग्नियंतॆ तेजोमय किरणगळिंद ज्योतिर्मंडलवन्ने व्यापिसि अनिर्वचनीय रूपदिंद ऎरडने भास्करनंतॆ अवनु हॊळॆयुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -354,6 +413,11 @@ The rays that emanated from his body seemed to resemble the blazing effulgence o
 In consequence of his energy and splendour he could not be looked at.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु तन्न समीपक्कॆ बरलु विवस्वतनु तन्न ऎरडु कैगळन्नु मुंदक्कॆ चाचि अवनन्नु स्वागतिसिदनु. अवनू कूड सूर्यनन्नु प्रतिसम्मानिसुव सलुवागि तन्न बलगैयन्नु मुंदक्कॆ चाचिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याभिगमनप्राप्तौ हस्तौ दत्तौ विवस्वता।  
@@ -374,6 +438,11 @@ In consequence of his energy and splendour he could not be looked at.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग गगनवन्ने भेदिसि अवनु रविमंडलवन्नु प्रवेशिसिदनु. क्षणदल्लिये आ तेजस्सु आदित्यनन्नु सेरि एकीभूतवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भित्त्वैव गगनं प्रविष्टो रश्मिमण्डलम्।  
@@ -393,6 +462,11 @@ In consequence of his energy and splendour he could not be looked at.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवर तेजस्सुगळु हागॆ ऒंदागलु नमगॆ संशयवुंटायितु. निजवाद सूर्यनु यारु? रथदल्लि कुळितिरुववने अथवा अवनिगॆ अभिमुखनागि बंदवने?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -419,6 +493,11 @@ In consequence of his energy and splendour he could not be looked at.
 His form seemed to be indescribable. Indeed, he appeared to us to be like a second Surya. As soon as he came near, Surya extended his two hands (for giving him a respectful reception). For honouring Surya in return, he also extended his right-hand. The latter then, piercing through the firmament, entered into Surya's disc. Mingling then with Surya's energy, he seemed to be transformed into Surya's self. When the two energies thus met together, we were so confounded that we could not any longer distinguish which was which. Indeed, we could not make out who was Surya whom we bore on his car, and who was the Being that we had seen coming through the sky. Filled with confusion, we then addressed Surya, saying,--'O illustrious one who is this Being that has mixed himself with thee and has been transformed into thy second self?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ संदेहग्रस्तराद नावु रवियन्नु केळिदॆवु: “इन्नॊब्ब सूर्यनंतॆये दिववन्नु आक्रमिसि बंदिद्दवनु यारु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वयं जातसंदेहाः पर्यपृच्छामहे रविम्।  
@@ -428,6 +507,11 @@ His form seemed to be indescribable. Indeed, he appeared to us to be like a seco
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ऐसी शंका होनेपर हमने सूर्यदेवसे पूछा—‘भगवन्! ये जो दूसरे सूर्यके समान आकाशको लाँघकर यहाँतक आये थे, कौन थे?’॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि उंचवृत्युपाख्यान ऎन्नुव मुन्नूराऐवत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "004 आजमीढके वंशका वर्णन तथ�
 
 आजमीढके वंशका वर्णन तथा विश्वामित्रके जन्मकी कथा और उनके पुत्रोंके नाम
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ऋचीकनु ब्रह्मतेजस्सन्नु इरिसि सिद्धपडिसिद्द चरुवन्नु गाधिय पत्नियु सेविसिदुदरिंद क्षत्रियनागिद्दरू विश्वामित्रनु ब्राह्मणत्ववन्नु पडॆदनॆंब कथॆयन्नु भीष्मनु युधिष्ठिरनिगॆ हेळिदुदु (1-47). विश्वामित्रन पुत्रर हॆसरुगळु (48-61).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "004 आजमीढके वंशका वर्णन तथ�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Listen truly in detail, O son of Pritha, how in olden times Viswamitra attained to the status of a Brahmana Rishi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “मगू! पार्थ! हिंदॆ विश्वामित्रनु हेगॆ ब्राह्मणत्ववन्नू ब्रह्मर्षित्ववन्नू पडॆदनु ऎन्नुवुदन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 There was, O foremost of Bharata's descendants, in the race of Bharata, a king of the name of Ajamida, who performed many sacrifices and was the best of all virtuous men. His son was the great king named Jahnu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतन कुलदल्लि अजमीढ ऎंब हॆसरिन पार्थिवनिद्दनु. यज्ञगळन्नु माडि आ धर्मभृतरल्लि श्रेष्ठनु भरतश्रेष्ठनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भरतस्यान्वये चैवाजमीढो नाम पार्थिवः।  
@@ -87,6 +102,11 @@ There was, O foremost of Bharata's descendants, in the race of Bharata, a king o
 <details><summary>Ganguli</summary>
 
 Ganga was the daughter of this high-minded prince.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन पुत्रनु जह्नु ऎंब हॆसरिन महा नरेश्वरनागिद्दनु. आ महात्मनु गंगॆयन्नु मगळन्नागि माडिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -120,6 +140,11 @@ Ganga was the daughter of this high-minded prince.
 The farfamed and equally virtuous Sindhudwipa was the son of this prince. From Sindhudwipa sprung the great royal sage Valakaswa. His son was named Vallabha who was like a second Dharma in embodied form.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुणगळिगॆ समनागिद्द अवन मगनु महायशस्वी सिंधुद्वीप. सिंधुद्वीपन मगनु राजर्षि महाबल बलाकाश्व.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यात्मजस्तुल्यगुणः सिन्धुद्वीपो महायशाः ।  
@@ -143,6 +168,11 @@ The farfamed and equally virtuous Sindhudwipa was the son of this prince. From S
 <details><summary>Ganguli</summary>
 
 His son again was Kusika who was refulgent with glory like unto the thousand-eyed Indra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन मगनु इन्नॊब्ब साक्षात् धर्मनो ऎंतिद्द वल्लभ. अवन तनयनु सहस्राक्षसमद्युति कुशिक.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -173,6 +203,11 @@ His son again was Kusika who was refulgent with glory like unto the thousand-eye
 <details><summary>Ganguli</summary>
 
 Kusika's son was the illustrious King Gadhi who, being childless and desiring to have a son born unto him, repaired to the forest. Whilst living there, a daughter was born unto him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुशिकन मगनु श्रीमान् गाधि ऎंब हॆसरिन जनेश्वरनु. पुत्रनिल्लद आ महाबाहुवु वनवासवन्नु कैगॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -211,6 +246,11 @@ Kusika's son was the illustrious King Gadhi who, being childless and desiring to
 She was called Satyavati by name, and in beauty of appearance she had no equal on Earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु वनदल्लि वासिसुत्तिरुवाग अवनिगॆ सत्यवती ऎंब हॆसरिन भुवियल्लिये अप्रतिम रूपवतियागिद्द कन्यॆयु जनिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कन्या जज्ञे सुतात् तस्य वने निवसतः सतः।  
@@ -239,6 +279,11 @@ She was called Satyavati by name, and in beauty of appearance she had no equal o
 <details><summary>Ganguli</summary>
 
 The illustrious son of Chyavana, celebrated by the name of Richika, of the race of Bhrigu, endued with austere penances, sought the hand of this lady.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळन्नु भार्गव श्रीमान् च्यवनन पुत्र प्रभु ऋचीक ऎंदु विख्यातनागिद्द विपुर तपोनिरतनु वरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -273,6 +318,11 @@ Gadhi, the destroyer of his enemies, thinking him to be poor, did not bestow her
 "Richika said, 'What dower, O king, shall I offer thee for the hand of thy daughter? Tell me truly, without feeling any hesitation in the matter. Gadhi said,--'O descendant of Bhrigu, do thou give me a thousand horses fleet as the wind, and possessing the hue of moon-beams, and each having one ear black.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु दरिद्र ऎंदु तिळिदु शत्रुनिबर्हण गाधियु अवळन्नु महात्म ऋचीकनिगॆ कॊडलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तां न प्रददौ तस्मै ऋचीकाय महात्मने।  
@@ -292,6 +342,11 @@ Gadhi, the destroyer of his enemies, thinking him to be poor, did not bestow her
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदन्नु केळि हिंदिरुगुत्तिद्द अवनिगॆ राजसत्तम राजनु हेळिदनु: “ननगॆ शुल्कवन्नु कॊट्ट नंतर नन्न सुतॆयन्नु पडॆदुकॊळ्ळबहुदु” ऎंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -323,6 +378,11 @@ Gadhi, the destroyer of his enemies, thinking him to be poor, did not bestow her
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऋचीकनु हेळिदनु: “राजेंद्र! नृप! निन्न मगळ सलुवागि निनगॆ नानु एनन्नु शुल्कवागि कॊडलि? निस्संकोचवागि हेळु. विचारमाडबेड!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं प्रयच्छामि राजेन्द्र तुभ्यं शुल्कमहं नृप।  
@@ -352,6 +412,11 @@ _ऋचीकने पूछा—_ राजेन्द्र! मैं आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गाधियु हेळिदनु: “भार्गव! चंद्ररश्मिय प्रकाशवुळ्ळ गाळिय वेगवुळ्ळ, ऒंदे किवियु कप्पागिरुव साविर कुदुरॆगळन्नु कॊडु!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -388,6 +453,11 @@ _गाधिने कहा—_ भृगुनन्दन! आप मुझ�
 "Bhishma said, 'Then that mighty son of Chyavana who was the foremost of Bhrigu's race, besought the deity Varuna, the son of Aditi, who was the lord of all the waters.--O best of gods, I pray to thee to give me a thousand horses, all endued with the speed of the wind and with complexion as effulgent as the moon's, but each having one ear black.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आग आ च्यवनन मग प्रभु भृगुशार्दूलनु नदिगळ पति आदित्य वरुणदेवनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स भृगुशार्दूलश्च्यवनस्यात्मजः प्रभुः।  
@@ -413,6 +483,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“देवसत्तम! ऒंदे किवियु कप्पागिरुव, चंद्रन वर्चस्सिरुव मत्तु वायुवेगविरुव साविर कुदुरॆगळन्नु नीनु भिक्षॆयागि नीडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकतः श्यामकर्णानां हयानां चन्द्रवर्चसाम्।  
@@ -436,6 +511,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब भृ
 <details><summary>Ganguli</summary>
 
 The god Varuna, the son of Aditi, said to that excellent scion of Bhrigu's race,--Be it so.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“हागॆये आगलि! नीनु बयसिदल्लि हागिन कुदुरॆगळु प्रकटवागुत्तवॆ” ऎंदु आदित्य वरुणदेवनु भृगुसत्तमनिगॆ हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -474,6 +554,11 @@ The god Varuna, the son of Aditi, said to that excellent scion of Bhrigu's race,
 Wheresoever thou shalt seek, the horses shalt arise (in thy presence).--As soon as Richika thought of them, there arose from the waters of Ganga thousand high-mettled horses, as lustrous in complexion as the moon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋचीकनु ध्यानिसिद मात्रदल्लिये गंगॆय जलदिंद चंद्रवर्चस विपुलौजस सहस्र कुदुरॆगळु मेलॆद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्यातमात्रमृचीकेन हयानां चन्द्रवर्चसाम् ।  
@@ -497,6 +582,13 @@ Wheresoever thou shalt seek, the horses shalt arise (in thy presence).--As soon 
 <details><summary>Ganguli</summary>
 
 Not far from Kanyakubja, the sacred bank of Ganga is still famous among men as Aswatirtha in consequence of the appearance of those horses at that place.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कन्यकुब्ज[^bmr_13_004_4_1]द हत्तिरदल्लिरुव आ उत्तम गंगातीरवु ईगलू मानवरिगॆ अश्वतीर्थवॆंदागिदॆ.
+
+[^bmr_13_004_4_1]: ईगिन कन्नौज् – उत्तर प्रदेशद कन्नौज् जिल्लॆय मुख्य पट्टण.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -524,6 +616,11 @@ Not far from Kanyakubja, the sacred bank of Ganga is still famous among men as A
 Then Richika, that best of ascetics, pleased in mind, gave those thousand excellent horses unto Gadhi as the marriage-dower.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! आ सहस्र शुभ अश्वगळन्नु शुल्कवॆंदु जपिगळल्लि श्रेष्ठ ऋचीकनु प्रीतनागि गाधिगॆ नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वै गाधये तात सहस्रं वाजिनां शुभम्।  
@@ -547,6 +644,11 @@ Then Richika, that best of ascetics, pleased in mind, gave those thousand excell
 <details><summary>Ganguli</summary>
 
 King Gadhi, filled with wonder and fearing to be cursed, gave his daughter, bedecked with jewels, unto that son of Bhrigu. That foremost of regenerate Rishis accepted her hand in marriage according to the prescribed rites.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग विस्मितनाद राजा गाधियु शापभयदिंद समलंकृतळाद आ कन्यॆयन्नु भृगुसुतनिगॆ नीडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -574,6 +676,11 @@ King Gadhi, filled with wonder and fearing to be cursed, gave his daughter, bede
 The princess too was well-pleased at finding herself the wife of that Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मर्षिसत्तमनु विधिपूर्वकवागि अवळ पाणिग्रहण माडिकॊंडनु. अवळू कूड अवनन्नु पतियन्नागि पडॆदु परम हर्षितळादळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जग्राह विधिवत् पाणिं तस्या ब्रह्मर्षिसत्तमः।  
@@ -597,6 +704,11 @@ The princess too was well-pleased at finding herself the wife of that Brahmana.
 <details><summary>Ganguli</summary>
 
 That foremost of regenerate Rishis, O Bharata, was well pleased with her conduct and expressed a wish to grant her boon. The princess, O excellent king, related this to her mother.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अवळ नडतॆयिंद आ विप्रर्षियु संतुष्टनादनु. आ वरवर्णिनिगॆ वरवन्नु नीडलु इच्छिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -629,6 +741,11 @@ That foremost of regenerate Rishis, O Bharata, was well pleased with her conduct
 The mother addressed the daughter that stood before her with down-cast eyes, saving,--It behoves thee, O my daughter, to secure a favour for me also from thy husband.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! आ कन्यॆयु तायिगॆ अवॆल्लवन्नू हेळिदळु. आग अवळु तलॆयन्नु स्वल्प तग्गिसि नाचिकॆयिंद मगळिगॆ हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मात्रे तत् सर्वमाचख्यौ सा कन्या राजसत्तम।  
@@ -655,6 +772,11 @@ The mother addressed the daughter that stood before her with down-cast eyes, sav
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“पुत्रि! निन्न पतियु ननगू कूड वरवन्नु नीडबेकु. आ महातपस्वियु मगनन्नु नीडलु समर्थनागिद्दानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममापि पुत्रि भर्ता ते प्रसादं कर्तुमर्हति।  
@@ -680,6 +802,11 @@ The mother addressed the daughter that stood before her with down-cast eyes, sav
 That sage of austere penances is capable of granting a boon to me, the boon, viz. of the birth of a son to me.--Then, O king, returning quickly to her husband Richika, the princess related to him all that had been desired by her mother. Richika said,--By my favour, O blessed one, she will soon give birth to a son possessed of every virtue. May thy request be fulfilled. Of thee too shall be born a mighty and glorious son who, endued with virtue, shall perpetuate my race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अनंतर अवळु त्वरॆमाडि होगि तायिय इच्छॆयॆल्लवन्नू ऋचीकनिगॆ हेळिदळु. आग अवनु अवळिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सा त्वरितं गत्वा तत् सर्वं प्रत्यवेदयत्।  
@@ -699,6 +826,11 @@ That sage of austere penances is capable of granting a boon to me, the boon, viz
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“कल्याणी! अवळिगॆ गुणवंत मगनु कूडले जनिसुत्तानॆ. निन्न जननिय प्रणयवु अन्यथा आगुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -723,6 +855,11 @@ That sage of austere penances is capable of granting a boon to me, the boon, viz
 <details><summary>Ganguli</summary>
 
 Truly do I say this unto thee!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुभे! निनगू कूड गुणश्लाघी पुत्रनु जनिसुत्तानॆ. निन्न वंशकर श्रीमान् भ्रातनु निन्न वंशवन्नु मुंदुवरिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -751,6 +888,11 @@ Truly do I say this unto thee!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कल्याणी! ऋतुस्नातळागि अवळु अश्वत्थ वृक्षवन्नू नीनु औदुंबर वृक्षवन्नू सुत्तुवरॆदरॆ निमगॆ इष्टवादुदन्नु पडॆदुकॊळ्ळुत्तीरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋतुस्नाता च साश्वत्थं त्वं च वृक्षमुदुम्बरम्।  
@@ -774,6 +916,11 @@ Truly do I say this unto thee!
 <details><summary>Ganguli</summary>
 
 When you two shall bathe in your season, she shall embrace a peepul tree, and thou, O excellent lady, shalt likewise embrace a fig tree, and by so doing shall ye attain the object of your desire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुचिस्मिते! ई ऎरडु मंत्रपूत चरुगळन्नु नीनु मत्तु अवळु भुंजिसिरि. आग निमगॆ मक्कळागुत्तारॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -807,6 +954,11 @@ When you two shall bathe in your season, she shall embrace a peepul tree, and th
 O sweetly-smiling lady, both she and you shall have to partake of these two sacrificial offerings (charu) rated with hymns, and then shall ye obtain sons (as desired).--At this, Satyavati, delighted at heart, told her mother all that had been said by Richika as also of the two balls of charu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग सत्यवतियु हृष्टळागि ऋचीकनु हेळिद्दुदन्नु तायिगॆ तिळिसिदळु. आ ऎरडु चरुगळ कुरितू अवळिगॆ हेळिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सत्यवती हृष्टा मातरं प्रत्यभाषत।  
@@ -830,6 +982,11 @@ O sweetly-smiling lady, both she and you shall have to partake of these two sacr
 <details><summary>Ganguli</summary>
 
 Then the mother, addressing her daughter Satyavati, said:--O daughter, as I am deserving of greater consideration from thee than thy husband, do thou obey my words.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग तायियु सुतॆ सत्यवतिगॆ नुडिदळु: “पुत्रि! नानु निनगिंथ हॆच्चिनवळादुदरिंद नन्न मातिनंतॆ माडु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -864,6 +1021,11 @@ The charu, duly consecrated with hymns, which thy husband has given to thee, do 
 O sweetly-smiling one of blameless character, if thou hast any respect for my word, let us change the trees respectively designed for us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न पतियु कॊट्टिरुव ई मंत्रपुरस्कृत चरुविनल्लि निन्नदन्नु ननगॆ कॊडु मत्तु नन्नदन्नु नीनु तॆगॆदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भर्त्रा य एष दत्तस्ते चरुर्मन्त्रपुरस्कृतः।  
@@ -889,6 +1051,11 @@ O sweetly-smiling one of blameless character, if thou hast any respect for my wo
 Every one desires to possess an excellent and stainless being for his own son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुचिस्मिते! अनिंदिते! तायियाद नन्न ई मातुगळल्लि विश्वासविद्दरॆ वृक्षगळल्लियू नावु व्यत्यास माडिकॊळ्ळोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यत्यासं वृक्षयोश्चापि करवाव शुचिस्मिते।  
@@ -908,6 +1075,13 @@ Every one desires to possess an excellent and stainless being for his own son.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भगवान् ऋचीकनु इदन्ने योचिसि चरुवन्नु सिद्धगॊळिसिरबहुदु. सुमध्यमे! आदुदरिंद निन्न चरु मत्तु वृक्षगळमेलॆ ननगॆ आसॆयुंटागिदॆ. निन्न भ्रातनु हेगॆ विशिष्टनागबहुदु ऎंदु योचिसु!” [^bmr_13_004_4_2]
+
+[^bmr_13_004_4_2]: इदक्कॆ मॊदलु ई श्लोकार्धविदॆ: स्वमपत्यं विशिष्ठं हि सर्व इच्छत्यनाविलम्।   अर्थात् ऎल्लरू तम्म मक्कळु गुणवंतरागिरबेकॆंदु बयसुत्तारॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -959,6 +1133,11 @@ The glorious Richika too must have acted from a similar motive in this matter, a
 For this reason, O beautiful girl, my heart inclines towards thy charu, and thy tree, and thou too shouldst consider how to secure an excellent brother for thyself.--The mother and the daughter Satyavati having acted in this way, they both, O Yudhishthira, became big with child.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातॆ मत्तु सत्यवतियरु हागॆये माडिदरु. युधिष्ठिर! अनंतर अवरिब्बरू गर्भवतियरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा च कृतवत्यौ ते माता सत्यवती च सा।  
@@ -978,6 +1157,11 @@ For this reason, O beautiful girl, my heart inclines towards thy charu, and thy 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भार्यॆयु गर्भवतियादुदन्नु नोडि महानृषि भृगुसत्तमनु खिन्ननागि सत्यवतिगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1004,6 +1188,11 @@ For this reason, O beautiful girl, my heart inclines towards thy charu, and thy 
 And that great Rishi, the excellent descendant of Bhrigu, finding his wife quick with child, was pleased at heart, and addressing her, said,--O excellent lady, thou hast not done well in exchanging the charu as will soon become apparent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“चरुविन उपयोगदल्लि व्यत्यासवादुदु व्यक्तवागुत्तिदॆ. शुभे! नीनु सुत्तुवरॆद वृक्षदल्लियू व्यत्यासवागिरुवुदु चॆन्नागि व्यक्तवागुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यत्यासेनोपयुक्तस्ते चरुर्व्यक्तं भविष्यति ।  
@@ -1023,6 +1212,11 @@ And that great Rishi, the excellent descendant of Bhrigu, finding his wife quick
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु निन्न चरुविनल्लि समस्त ब्रह्म तेजस्सन्नु इरिसिद्दॆनु मत्तु निन्न तायिय चरुविनल्लि सकल क्षत्रिय वीर्यवन्नु इरिसिद्दॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1055,6 +1249,11 @@ And that great Rishi, the excellent descendant of Bhrigu, finding his wife quick
 It is also clear that thou hast changed the trees.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु त्रिलोकविख्यात गुणयुत विप्रनन्नु हुट्टिसुत्तीयॆ मत्तु अवळु विशिष्ठ क्षत्रियनन्नु हुट्टिसुत्ताळॆ ऎंदु नानु हागॆ माडिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रैलोक्यविख्यातगुणं त्वं विप्रं जनयिष्यसि।  
@@ -1080,6 +1279,13 @@ It is also clear that thou hast changed the trees.
 <details><summary>Ganguli</summary>
 
 I had placed the entire accumulated energy of Brahma in thy charu and Kshatriya energy in the charu of thy mother. I had so ordered that thou wouldst give birth to a Brahmana whose virtues would be famous throughout the three worlds, and that she (thy mother) would give birth to an excellent Kshatriya. But now, O excellent lady, that thou hast reversed the order (of the charu) so, thy mother will give birth to an excellent Brahmana and thou too, O excellent lady, will give birth to a Kshatriya terrible in action.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु मत्तु निन्न तायियु इवुगळल्लि व्यत्यासमाडिकॊंडिरुवुदरिंद निन्न तायियु आ ब्राह्मणश्रेष्ठनन्नु हुट्टिसुत्ताळॆ.
+
+भद्रे! उग्रकर्मि क्षत्रियनन्नु नीनु हुट्टिसुत्तीयॆ. भामिनि! मातृस्नेहदिंद माडिद ई निन्न कृत्यवु साधुवल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1117,6 +1323,11 @@ I had placed the entire accumulated energy of Brahma in thy charu and Kshatriya 
 Thou hast not done will, O lady, by acting thus out of affection for thy mother.--Hearing this, O king the excellent lady Satyavati, struck with sorrow, fell upon the ground like a beautiful creeper cut in twain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अदन्नु केळि शोकसंतप्तळाद वरवर्णिनि सत्यवतियु कत्तरिसिद सुंदर लतॆयंतॆ भूमिय मेलॆ बिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा श्रुत्वा शोकसंतप्ता पपात वरवर्णिनी।  
@@ -1148,6 +1359,13 @@ Thou hast not done will, O lady, by acting thus out of affection for thy mother.
 <details><summary>Ganguli</summary>
 
 Regaining her senses and bowing unto her lord with head (bent), the daughter of Gadhi said to her husband, that foremost one of Bhrigu's race,--O regenerate Rishi, O thou that art foremost amongst those versed in Brahma, do thou take pity on me, thy wife, who is thus appeasing thee and so order that a Kshatriya son may not be born unto me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संज्ञॆगळन्नु पडॆद गाधेयी भार्यॆयु शिरसा वंदिसि पति ब्राह्मणर्षभनिगॆ हेळिदळु:
+
+“ब्रह्मविदरल्लि श्रेष्ठ! पत्नियाद ननगॆ नीनु करुणिसबेकु. विप्रर्षे! ननगॆ क्षत्रिय सुतनागदंतॆ प्रसादिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1190,6 +1408,11 @@ Regaining her senses and bowing unto her lord with head (bent), the daughter of 
 Let my grandson be such a one as will be famous for his terrible achievements, if it be thy desire, but not my son, O Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उग्रकर्मगळन्नु माडुववनु नन्न मॊम्मगनागलि; नन्न मगनु हागागबारदु ऎंदु बयसुत्तेनॆ. ब्रह्मन्! ई वरवन्नु ननगॆ नीडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामं ममोग्रकर्मा वै पौत्रो भवितुमर्हति।  
@@ -1219,6 +1442,11 @@ Let my grandson be such a one as will be famous for his terrible achievements, i
 <details><summary>Ganguli</summary>
 
 Do thou confer this favour on me.--Be it so,--said that man of austere penances to his wife and then, O king, she gave birth to a blessed son named Jamadagni.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“हागॆये आगलि!” ऎंदु आ महातपस्वियु पत्निगॆ हेळिदनु. आग अवळु शुभ सुत जमदग्निगॆ जन्मवित्तळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1252,6 +1480,11 @@ Do thou confer this favour on me.--Be it so,--said that man of austere penances 
 The celebrated wife of Gadhi too gave birth to the regenerate Rishi Viswamitra versed in the knowledge of Brahma, by favour of that Rishi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गाधिय पत्नि यशस्विनियु विश्वामित्रनिगॆ जन्मवित्तळु. राजेंद्र! ऋषिय प्रभावदिंद अवनु ब्रह्मर्षियू ब्रह्मवादिनियू आदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वामित्रं चाजनयद् गाधिभार्या यशस्विनी।  
@@ -1275,6 +1508,11 @@ The celebrated wife of Gadhi too gave birth to the regenerate Rishi Viswamitra v
 <details><summary>Ganguli</summary>
 
 The highly devout Viswamitra, though a Kshatriya, attained to the state of a Brahmana and became the founder of a race of Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर महातपस्वी विश्वामित्रनु ब्राह्मणत्ववन्नु पडॆदुकॊंडु, क्षत्रियनागिद्दरू ब्रह्मवंशद कारकनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1306,6 +1544,11 @@ The highly devout Viswamitra, though a Kshatriya, attained to the state of a Bra
 <details><summary>Ganguli</summary>
 
 His sons became high-souled progenitors of many races of Brahmanas who were devoted to austere penances, learned in the Vedas, and founders, of many clans.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन पुत्ररु महात्मरू, ब्रह्मवंशविवर्धनरू, तपस्विगळू, ब्रह्मविदरू, गोत्रकर्ताररू आदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1350,6 +1593,11 @@ His sons became high-souled progenitors of many races of Brahmanas who were devo
 <details><summary>Ganguli</summary>
 
 The adorable Madhuchcchanda and the mighty Devrat, Akshina, Sakunta, Vabhru, Kalapatha, the celebrated Yajnavalkya, Sthula of high vows, Uluka, Mudgala, and the sage Saindhavayana, the illustrious Valgujangha and the great Rishi Galeva, Ruchi, the celebrated Vajra, as also Salankayana, Liladhya and Narada, the one known as Kurchamuka, and Vahuli, Mushala, as also Vakshogriva, Anghrika, Naikadrik, Silayupa, Sita, Suchi, Chakraka, Marrutantavya, Vataghna, Aswalayana, and Syamayana, Gargya, and Javali, as also Susruta, Karishi, Sangsrutya, and Para Paurava, and Tantu, the great sage Kapila, Tarakayana, Upagahana, Asurayani, Margama, Hiranyksha, Janghari, Bhavravayani, and Suti, Bibhuti, Suta, Surakrit, Arani, Nachika, Champeya, Ujjayana, Navatantu, Vakanakha, Sayanya, Yati, Ambhoruha, Amatsyasin, Srishin, Gardhavi Urjjayoni, Rudapekahin, and the great Rishi Naradin,--these Munis were all sons of Viswamitra and were versed in the knowledge of Brahma. O king Yudhishthira, the highly austere and devout Viswamitra, although a Kshatriya (by descent), became a Brahmana for Richika having placed the energy of supreme Brahma (in the charu), O foremost prince of Bharata's race, I have now related to you, with all details, the story of the birth of Viswamitra who was possessed of energy of the sun, the moon, and the fire-god. O best of kings, if thou hast any doubt with regard to any other matter, do thou let me know it, so that I may remove it.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मधुच्छंद, भगवान् देवरात, वीर्यवान् अक्षीण, शकुंत, बभ्रु, कालपथ, विख्यात याज्ञवल्क्य, महाव्रत स्थूण, उलूक, यमदूत, ऋषि सैंधवायन, कर्णजंघ, भगवान् महानृषि गालव, ऋषि वज्र, ख्यात शालंकायन, लालाट, नारद, कूर्चमुख, वादुलि, मुसल, रक्षोग्रीव, अंघ्रिक, नैकभृ, शिलायूप, सित, शुचि, चक्रक, मारुतंतव्य, वातघ्न, अश्वलायन, श्यामायन, गार्ग्य, जाबालि, सुश्रुत, कारीषि, संश्रुत्य, परपौरवतंतव, महानृषि कपिल, ऋषि तारकायन, उपगहन, ऋषि अर्जुनायन, मार्गमित्रि, हिरण्याक्ष, जंघारि, बभ्रुवाहन, सूति, विभूति, सूत, सुरंग, आराद्धि, नामय, चांपेय, जयन, नवतंतु, बकनख, शयोनरति, शयोरुह, चारुमत्स्य, शिरीषी, गार्दभि, उज्जयोनि, अदापेक्षी, महानृषि नारदी – ई ऎल्ल ब्रह्मवादि मुनिगळु विश्वामित्रन मक्कळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1415,6 +1663,11 @@ The adorable Madhuchcchanda and the mighty Devrat, Akshina, Sakunta, Vabhru, Kal
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! युधिष्ठिर! महातपस्वि विश्वामित्रनु क्षत्रियनागिद्दरू ऋचीकनु अवनल्लि परम ब्रह्मवन्नु इरिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव क्षत्रियो राजन् विश्वामित्रो महातपाः ॥ ६० ॥  
@@ -1440,6 +1693,11 @@ The adorable Madhuchcchanda and the mighty Devrat, Akshina, Sakunta, Vabhru, Kal
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! इदो सोमसूर्याग्नितेजस्वी विश्वामित्रन जन्मद कुरितु ऎल्लवन्नू हेळिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1472,6 +1730,11 @@ The adorable Madhuchcchanda and the mighty Devrat, Akshina, Sakunta, Vabhru, Kal
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! ऎल्लॆल्लि निनगॆ संदेहवुंटागुवुदो अल्लल्लि  ननगॆ हेळु. निन्न संशयगळन्नु  निवारिसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र यत्र च संदेहो भूयस्ते राजसत्तम।  
@@ -1481,6 +1744,11 @@ The adorable Madhuchcchanda and the mighty Devrat, Akshina, Sakunta, Vabhru, Kal
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नृपश्रेष्ठ! अब फिर तुम्हें जहाँ-जहाँ संदेह हो उस-उस विषयकी बात मुझसे पूछो। मैं तुम्हारे संशयका निवारण करूँगा॥६२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि विश्वामित्रोपाख्यान ऎन्नुव नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

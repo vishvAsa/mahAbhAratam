@@ -14,6 +14,11 @@ title_full = "247 सेनासहित दुर्योधनका मा
 
 सेनासहित दुर्योधनका मार्गमें ठहरना और कर्णके द्वारा उसका अभिनन्दन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+हिंदिरुगि प्रयाण बॆळॆसुत्तिरुवाग कर्णनु दुर्योधननु गंधर्वरिंद बदुकुळिदु बंदद्दरिंद संतोषवन्नु व्यक्तपडिसलु दुर्योधननु दुःखितनादुदु (1-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,13 @@ title_full = "247 सेनासहित दुर्योधनका मा
 <details><summary>Ganguli</summary>
 
 Janamejaya said, "After his defeat and capture by the foe and his subsequent liberation by the illustrious sons of Pandu by force of arms, it seemeth to me that the entry into Hastinapura of the proud, wicked, boastful, vicious, insolent, and wretched Duryodhana, engaged in insulting the sons of Pandu and bragging of his own superiority, must have been exceedingly difficult. Describe to me in detail, O Vaisampayana, the entry into the capital, of that prince overwhelmed with shame and unmanned by grief!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “शत्रुगळिंद सोतु बंधितनागि नंतर महात्म पांडवरिंद युद्धद मूलक बिडुगडॆगॊंड नंतर अभिमानि, दुरात्म, नित्यवू सॊक्किनल्लिद्द, गर्वितनाद, सदा पौरुष औदार्यगळिंदिद्दु पांडवरन्नु अपमानिसुव पापि, नित्यवू अहंकारवादियाद दुर्योधननिगॆ हस्तिनापुरवन्नु प्रवेशिसुवुदु तुंबा दुष्करवागिरबहुदु ऎंदु ननगन्निसुत्तदॆ.
+
+वैशंपायन! नाचिकॆगॊंड शोकव्याकुल चेतनननाद अवन नगर प्रवेशवन्नु विस्तारवागि नीनु हेळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -85,6 +97,11 @@ _जनमेजय बोले—_ मुने! दुर्योधनक�
 Vaisampayana said, "Dismissed by the king Yudhishthira the just, Dhritarashtra's son Suyodhana, bending his head down in shame and afflicted with grief and melancholy, set out slowly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “धर्मराजनिंद कळुहिसल्पट्ट धार्तराष्ट्र सुयोधननु लज्जॆयिंद मुखवन्नु कॆळगॆ माडिकॊंडु दुःखितनागि ऎल्लवन्नू कळॆदुकॊंडवनंतॆ निधानवागि हिंदिरुगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मराजनिसृष्टस्तु धार्तराष्ट्रः सुयोधनः ।  
@@ -104,6 +121,11 @@ _वैशम्पायनजी बोले—_ राजन्! धर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चतुरंग बलवु हिंबालिसलु, शोकदिंद सोतु, पराभववन्नु मनस्सिनल्लिये चिंतिसुत्ता राजनु तन्न पुरक्कॆ प्रयाण बॆळॆसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +151,11 @@ _वैशम्पायनजी बोले—_ राजन्! धर्�
 <details><summary>Ganguli</summary>
 
 And the king, accompanied by his four kinds of forces, proceeded towards his city, his heart rent in grief and filled with thoughts of his defeat along the way in a region that abounded in grass and water.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्गदल्लि विपुल हुल्लु नीरिरुव प्रदेशदल्लि वाहनगळन्नु विसर्जिसि, शुभ-रम्य भूमिभागदल्लि इष्टपट्टु नॆलॆमाडिदनु. आनॆ, कुदुरॆ, रथ, मत्तु पादातिगळु यथास्थानदल्लि नॆलॆसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -163,6 +190,11 @@ And the king, accompanied by his four kinds of forces, proceeded towards his cit
 The king encamped on a delightful piece of ground as pleased him best, with his elephants and cars and cavalry and infantry stationed all around.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजनु उरियुत्तिरुव बॆंकियंतॆ हॊळॆयुत्तिद्द पर्यंकदल्लि राहुविन ग्रहणक्कॊळगाद चंद्रनंतॆ कुंदि कुळितु रात्रियन्नु कळॆयलु कर्णनु दुर्योधनन बळिबंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोपविष्टं राजानं पर्यङ्के ज्वलनप्रभे ॥ ८ ॥  
@@ -193,6 +225,11 @@ The king encamped on a delightful piece of ground as pleased him best, with his 
 <details><summary>Ganguli</summary>
 
 And as the king Duryodhana was seated on an elevated bedstead endued with the effulgence of fire, himself looking like the moon under an eclipse, towards the small hours of the morning Karna, approaching him, said, 'Fortunate it is, O son of Gandhari, that thou art alive! Fortunate it is, that we have once more met! By good luck it is that thou hast vanquished the Gandharvas capable of assuming any form at will.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“गांधारे! नीनु जीविसिरुवॆ ऎन्नुवुदे अदृष्ट! पुनः भेटियागुत्तिद्देवॆ ऎन्नुवुदे अदृष्ट! कामरूपिगळाद गंधर्वरन्नु नीनु गॆद्दॆ ऎन्नुवुदू अदृष्टवे!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -229,6 +266,11 @@ And as the king Duryodhana was seated on an elevated bedstead endued with the ef
 And, O son of the Kuru race, it is by good luck alone, that I am enabled to see thy brothers-- mighty warriors all--come off victorious from that encounter, having subjugated their foes!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! अदृष्टवशात् रणदल्लि अरिगळन्नु गॆद्दु विजयदिंद हिंदिरुगिद निन्न महारथि सहोदररॆल्लरन्नू नोडुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या समग्रान् पश्यामि भ्रातॄंस्ते कुरुनन्दन।  
@@ -252,6 +294,11 @@ And, O son of the Kuru race, it is by good luck alone, that I am enabled to see 
 <details><summary>Ganguli</summary>
 
 As regards myself, assailed by all the Gandharvas, I fled before thy eyes, unable to rally our flying host.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु नोडुत्तिद्दंतॆये आ गंधर्वरॆल्लरू नन्नन्नु ओडिहोगुवंतॆ माडिदरु. ओडिहोगुत्तिद्द नन्न सेनॆयन्नू कूड निल्लिसलु अशक्तनागि होदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -281,6 +328,13 @@ As regards myself, assailed by all the Gandharvas, I fled before thy eyes, unabl
 Assailed by the foe with all his might, my body mangled with their arrows, I sought safety in flight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! बाणगळिंद चॆन्नागि गायगॊंडु पीडितनागि नानु पलायनगैदॆ. ईग निन्नन्नु इल्लि काणुत्तिद्देनॆ ऎन्नुवुदे ऒंदु अद्भुतवॆंदु तिळियुत्तेनॆ.
+
+पीडितनागदे, गायगॊळ्ळदे, पत्नियरॊंदिगॆ, संपत्तिनॊंदिगॆ, वाहनगळॊंदिगॆ क्षेमवागि नीनु आ अमानुष युद्धदिंद बिडुगडॆ हॊंदिरुवुदन्नु काणुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरक्षताङ्गश्च भृशं व्यपयातोऽभिपीडितः ।  
@@ -306,6 +360,11 @@ Assailed by the foe with all his might, my body mangled with their arrows, I sou
 <details><summary>Ganguli</summary>
 
 This however, O Bharata, seemed to me to be a great marvel that I behold you all come safe and sound in body, with your wives, troops, and vehicles, out of that super-human encounter. O Bharata, there is another man in this world who can achieve what thou, O king, hast achieved in battle to-day with thy brothers."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! महाराज! भ्रातृगळॊंदिगॆ युद्धदल्लि नीनु माडिद कार्यवन्नु ई लोकद बेरॆ याव पुरुषनू माडिद्दुदु तिळिदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -344,6 +403,11 @@ This however, O Bharata, seemed to me to be a great marvel that I behold you all
 Vaisampayana continued, "Thus addressed by Karna, king Duryodhana replied unto the ruler of the Angas in a voice choked with tears."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कर्णनु हीगॆ हेळलु राजा दुर्योधननु कण्णीरु तुंबिद गंटलिन स्वरदल्लि ई मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु कर्णेन राजा दुर्योधनस्तदा।  
@@ -353,6 +417,11 @@ Vaisampayana continued, "Thus addressed by Karna, king Duryodhana replied unto t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ राजन्! कर्णके ऐसा कहनेपर राजा दुर्योधन उस समय अश्रुगद्गद वाणीद्वारा अंगराज (कर्ण)-से इस प्रकार बोला॥१६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि घोषयात्रा पर्वदल्लि कर्णदुर्योधनर संवाददल्लि इन्नूरामूवत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

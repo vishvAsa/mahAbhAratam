@@ -22,6 +22,11 @@ title_full = "002 श्रीकृष्णकी द्वारकाया�
 
 श्रीकृष्णकी द्वाराकायात्रा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+इंद्रप्रस्थदिंद द्वारकॆगॆ कृष्णनु प्रयाणिसिदुदु (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "002 श्रीकृष्णकी द्वारकाया�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said,--"Janardana deserving the worship of all, having lived happily at Khandavaprastha for some time, and having been treated all the while with respectful love and affection by the sons of Pritha, became desirous one day of leaving Khandavaprastha to behold his father. That possessor of large eyes, unto whom was due the obeisance of the universe, then saluted both Yudhishthira and Pritha and made obeisance with his head unto the feet of Kunti, his father's sister.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “खांडवप्रस्थदल्लि सुखवागि वासवागिद्दु, प्रीतिपर पार्थरिंद पूजनार्हनागि पूजिसिकॊंड जनार्दननु तंदॆयन्नु काणुव मनस्सुळ्ळवनागि, हॊरडलु इच्छिसिदनु. विशालनेत्र जगद्वंद्यनु धर्मराज मत्तु पृथॆगॆ बीळ्कॊडुत्ता तंदॆय सोदरिय पादगळल्लि तलॆयन्निट्टु वंदिसिदनु. अवळु केशवन शिरवन्नु आघ्राणिसि, तॊट्टि हिडिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -117,6 +127,11 @@ Thus revered by Kesava, Pritha smelt his head and embraced him.
 The illustrious Hrishikesa approached his own sister Subhadra affectionately, with his eyes filled with tears, and spoke unto her words of excellent import and truth, terse proper, unanswerable and fraught with good.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर महायश कृष्णनु तन्न तंगिय बळि होदनु. अवळन्नु नोडिद हृषीकेशनु प्रीतियिंद कण्णीरु तुंबिदवनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददर्शानन्तरं कृष्णो भगिनीं स्वां महायशाः।  
@@ -140,6 +155,11 @@ The illustrious Hrishikesa approached his own sister Subhadra affectionately, wi
 <details><summary>Ganguli</summary>
 
 The sweet-speeched Subhadra also, saluting him in return and worshipping him repeatedly with bent head, told him all that she wished to be conveyed to her relatives on the paternal side.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवंतनु भद्रॆ भद्रभाषिणि सुभद्रॆगॆ अर्थपूर्ण, तत्वपूर्ण, संक्षिप्त हित मातुगळन्नाडलु अवळु स्व-जनरिगॆ संदेशगळन्नु कळुहिसिसुत्ता अवनिगॆ पुनः पुनः शिरसा वंदिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -192,6 +212,11 @@ The sweet-speeched Subhadra also, saluting him in return and worshipping him rep
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भामिनि सुभद्रॆयन्नु बीळ्कॊंड नंतर जनार्दननु कृष्णॆ मत्तु धौम्यरन्नु नोडलु होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामनुज्ञाय वार्ष्णेयः प्रतिनन्द्य च भामिनीम्।  
@@ -222,6 +247,15 @@ The sweet-speeched Subhadra also, saluting him in return and worshipping him rep
 <details><summary>Ganguli</summary>
 
 And bidding her farewell and uttering benedictions on his handsome sister, he of the Vrishni race, next saw Draupadi and Dhaumya. That best of men duly made obeisance unto Dhaumya, and consoling Draupadi obtained leave from her. Then the learned and mighty Krishna, accompanied by Partha, went to his cousins. And surrounded by the five brothers, Krishna shone like Sakra in the midst of the celestials.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषसत्तम जनार्दननु धौम्यनिगॆ यथावत्तागि वंदिसिदनु. मत्तु द्रौपदिगॆ सांत्वनवन्नु नीडि, अवळिंद बीळ्कॊंडनु.
+
+नंतर आ धीमंत बलशालियु, पार्थन सहित सहोदरर बळि बंदनु; ऐवरु सहोदररिंद सुत्तुवरियल्पट्ट कृष्णनु अमररिंद सुत्तुवरियल्पट्ट शक्रनंतॆ कंडनु[^bmr_02_002_2_1].
+
+[^bmr_02_002_2_1]: गोरखपुर संपुटदल्लि इदर नंतरद श्लोक ई रीतियिदॆ: यात्राकालस्य योग्यानि कर्माणि गरुडध्वजः। कर्तुकामः शुचिर्भूत्वा स्नातवान् समलंकृतः।। अर्थात् - गरुडध्वजनु यात्राकालक्कॆ योग्यवाद कर्मगळन्नु माडि शुचियागि,񫛠स्नानमाडि, अलंकृतगॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -283,6 +317,11 @@ He whose banner bore the figure of Garuda, desirous of performing the rites prep
 The bull of the Yadu race then worshipped the gods and Brahmanas with floral wreaths, mantras, bows of the head, and excellent perfumes. Having finished all these rites, that foremost of steady and virtuous persons then thought of setting out.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यदुपुंगवनु मालॆ, जप, नमस्कार, मत्तु विविध गंधगळिंद देव-द्विजरन्नु पूजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्चयामास देवांश्च द्विजांश्च यदुपुङ्गवः।  
@@ -306,6 +345,13 @@ The bull of the Yadu race then worshipped the gods and Brahmanas with floral wre
 <details><summary>Ganguli</summary>
 
 The chief of the Yadu race then came out of the inner to the outer apartment, and issuing thence he made unto Brahmanas, deserving of worship, offerings of vessel-fulls of curd and fruits, and parched-grain and caused them to pronounce benedictions upon him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई ऎल्ल कार्यगळन्नू मुगिसिद नंतर श्रेष्ठनु हॊरटु, स्वस्ति वाचन माडुत्तिद्द विप्ररॆल्लरिगू मॊसरिन पात्रॆ, फलाक्षतॆ, मत्तु अरळन्नु नीडि, प्रदक्षिणॆ माडिदनु. [^bmr_02_002_2_2]
+
+[^bmr_02_002_2_2]: गोरखपुर संपुटदल्लि ई श्लोकद उत्तरार्धवु ई रीतियिदॆ: उपेत्य स यदुश्रेष्ठो बाह्यकक्षाद् विनिर्गतः।। अंदरॆ आ यदुश्रेष्ठनु ऒळगिनिंद हॊरटु हॊरकोणॆगॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -371,6 +417,15 @@ And making unto them presents also of wealth, he went round them.
 Then ascending his excellent car of gold endued with great speed and adorned with banner bearing the figure of Tarkhya (Garuda) and furnished also with mace, discus, sword, his bow Sharnga and other weapons, and yoking thereunto his horses Saivya and Sugriva, he of eyes like lotuses set out at an excellent moment of a lunar day of auspicious stellar conjunction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गरुडन चिह्नॆयन्नॊळगॊंड ध्वजवन्नु हॊत्त कांचन रथवन्नु एरि, गदा, चक्र, खड्ग मत्तु इतर आयुधगळन्नु धरिसिदनु.
+
+उत्तम तिथि, नक्षत्र मत्तु मुहूर्तदल्लि पुंडरीकाक्षनु सैन्य-सुग्रीव[^bmr_02_002_2_3] वाहननागि हॊरटनु.
+
+[^bmr_02_002_2_3]: इवॆरडू श्रीकृष्णन कुदुरॆय हॆसरुगळु. गोरखपुर संपुटदल्लि शैब्यसुग्रीववाहनः ऎंदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काञ्चनं रथमास्थाय तार्क्ष्यकेतनमाशुगम् ।  
@@ -406,6 +461,11 @@ Then ascending his excellent car of gold endued with great speed and adorned wit
 And Yudhishthira, the king of the Kurus, from affection, ascended the chariot after Krishna, and causing that best charioteer Daruka to stand aside, himself took the reins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रेमभावदिंद राज युधिष्ठिरनु अवनन्नु अनुसरिसि रथवन्नेरि, उत्तम सारथि दारुकनन्नु सरिसि, स्वयं कुरुपतिये कडिवाणवन्नु हिडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्वारुरोह चाप्येनं प्रेम्णा राजा युधिष्ठिरः।  
@@ -430,6 +490,11 @@ And Yudhishthira, the king of the Kurus, from affection, ascended the chariot af
 <details><summary>Ganguli</summary>
 
 And Arjuna also, of long arms, riding on that car, walked round Krishna and fanned him with a white chamara furnished with a handle of gold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननू सह रथवन्नेरि, चिन्नद दंडद चामरवन्नु अवन शिरद सुत्त सूर्य प्रदक्षिणॆयंतॆ बीसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -476,6 +541,15 @@ And Arjuna also, of long arms, riding on that car, walked round Krishna and fann
 And the mighty Bhimasena accompanied by the twin brothers Nakula and Sahadeva and the priests and citizens all followed Krishna from behind. And Kesava, that slayer of hostile heroes, followed by all the brothers, shone like a preceptor followed by his favourite pupils.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विजयी भीमसेननू कूड अवळिगळ सहित ऋत्विकरु मत्तु पौरजनरिंद सुत्तुवरियल्पट्ट कृष्णनन्नु अनुसरिसिदनु. [^bmr_02_002_2_4]
+
+[^bmr_02_002_2_4]: दक्षिणात्य कुंभकोण संपुटदल्लि ई ऎरडु श्लोकगळु अधिकवागिवॆ: छत्रं शतशलाकं च दिव्यमालोपशोभितं। वैडूर्यमणिदंडं च चामीकरविभूषितं।। दधार तरसा भीमश्छत्रं तत् शांगृधन्वने। उपारुह्य रथं शीघ्रं चामरव्यजने सिते।। नकुलः सहदेवश्च धूयमानौ जनार्दनं।।
+
+सहोदररिंद अनुसरिसल्पट्ट परवीरविनाशि केशवनु प्रिय शिष्यर मध्यदल्लिरुव गुरुविनंतॆ शुशोभिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव भीमसेनोऽपि यमाभ्यां सहितो बली ॥ १८ ॥  
@@ -515,6 +589,13 @@ And the mighty Bhimasena accompanied by the twin brothers Nakula and Sahadeva an
 <details><summary>Ganguli</summary>
 
 Then Govinda spoke unto Arjuna and clasped him firmly, and worshipping Yudhisthira and Bhima, embraced the twins. And embraced in return by the three elder Pandavas, he was reverentially saluted by the twins.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गोविंदनु पार्थनन्नु बिगिदप्पि, अति दुःखदिंद बीळ्कॊट्टनु मत्तु युधिष्ठिर-भीमसेनरिगॆ वंदिसिदनु[^bmr_02_002_2_5].
+
+[^bmr_02_002_2_5]: युधिष्ठिर-भीमसेनरु श्रीकृष्णनिगॆ हिरियरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -612,6 +693,13 @@ And Govinda, conversant with every duty, then reverentially saluted Yudhishthira
 Then the slayer of Madhu, making an appointment with them (about his return) in words that were proper, and preventing with difficulty the Pandavas from following him further on foot, gladly proceeded towards his own city, like Indra going towards Amravati. Out of the love and affection they bore him, the Pandavas gazed on Krishna as long as he was within sight, and their minds also followed him when he got out of sight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यमळरु अवनन्नु बाहुगळिंद बिगिदप्पि बीळ्कॊट्टरु. हीगॆ पांडवरन्नु बीळ्कॊट्टु, हिंबालिसि बंदिद्दवरॆल्लरल्लू मरळि कळुहिसि, कृष्णनु इन्नॊब्ब पुरंदरनंतॆ तन्न नगरक्कॆ प्रयाणिसिदनु[^bmr_02_002_2_6].
+
+[^bmr_02_002_2_6]: गोरखपुर संपुटदल्लि इदर नंतर मूरु श्लोकगळिवॆ: योजनार्धमथो गत्वा कृष्णः परपुरंजयः।। युधिष्ठिरं समामंत्र्य निवर्तस्वेति भारत।। ततोऽभिवाद्य गोविंदः पादौ जग्राह धर्मवित्। उत्थाप्य धर्मराजस्तु मूर्ध्न्स्युपाघ्राय केशवं।। पांडवो यादवश्रेष्ठं कृष्णं कमललोचनं। गम्यतामित्यनुज्ञाप्य धर्मराजो युधिष्ठिरः।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तैः संविदं कृत्वा यथावन्मधुसूदनः।  
@@ -646,6 +734,13 @@ Then the slayer of Madhu, making an appointment with them (about his return) in 
 <details><summary>Ganguli</summary>
 
 And Kesava of agreeable person soon disappeared from their sight, unsatiated though their minds were with looking at him. Those bulls among men, the sons of Pritha, with minds fixed on Govinda, desisted (from following him further) and unwillingly returned to their own city in haste.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कण्मरॆयागुववरॆगू कृष्णनन्नु कण्णिनल्लिये हिंबालिसि, नंतर आ प्रीतिसमन्वितनन्नु तम्म तम्म मनस्सिनल्लिये हिंबालिसिदरु.
+
+अवरॆल्लरु केशवदर्शनक्कागि अतृप्त मनस्सिनवरागिद्दंतॆ, प्रियदर्शन शौरियु शीघ्रदल्लिये अवर कण्णिंद अंतर्धाननादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -686,6 +781,13 @@ And Kesava of agreeable person soon disappeared from their sight, unsatiated tho
 <details><summary>Ganguli</summary>
 
 And Krishna in his car soon reached Dwaraka followed by that hero Satyaki.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गोविंदन जॊतॆ तम्म मनस्सुगळन्नू कळुहिसिकॊट्ट पुरुषर्षभ पार्थरॆल्लरू तम्म नगरक्कॆ मरळिदरु मत्तु समयदल्लि कृष्णनु तन्न रथदल्लि द्वारकॆयन्नु तलुपिदनु[^bmr_02_002_2_7].”
+
+[^bmr_02_002_2_7]: गोरखपुर संपुटदल्लि ई श्लोकद नंतर ८ श्लोकगळिवॆ: सात्वतेन च वीरेण पृष्ठतो यायिना तदा।   दारुकेण च सूतेन सहितो देवकीसुतः।। स गतो द्वारकां विष्णुर्गरूत्मानिव वेगवान्। निवृत्य धर्मराजस्तु सह भ्रातृभिरच्युतः। सुहृत्परिवृतो राजा प्रविवेश पुरोत्तमं।। विसृज्य सुहृदः सर्वान् भ्रातॄन् पुत्रांश्च धर्मराट्। मुमोद पुरुषव्याघ्रो द्रौपद्या सहितो नृप।।   केशवोऽपि मुदा युक्तः प्रविवेश पुरोत्तमं। पूज्यमानो यदुश्रेष्ठैरुग्रसेनमुखैस्तथा।। आहुकं पितरं वृद्धं मातरं च यशस्विनीं। अभिवाद्य बलं चैव स्थितः कमललोचनः।। प्रद्युम्नसांबनिशठांश्चारुदेष्णं򘶒गदं तथा। अनिरुद्धं च भानुं च परिष्वज्य जनार्दनः।। स वृद्धैरभ्यनुज्ञातो रुक्मिण्या भवनं ययौ। मयोऽपि स महाभागः सर्वरत्नविभूषितां। विधिवत् कल्पयामास सभां धर्मसुताय वै।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -894,6 +996,11 @@ Embracing Pradyumna, Shamva, Nishatha, Charudeshna, Gada, Aniruddha and Bhanu, a
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इधर महाभाग मयने भी धर्मपुत्र युधिष्ठिरके लिये विधिपूर्वक सम्पूर्ण रत्नोंसे विभूषित सभामण्डप बनानेकी मन-ही-मन कल्पना की॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद सभापर्वदल्लि सभापर्वदल्लि भगवंतन प्रयाण ऎन्नुव ऎरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

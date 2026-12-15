@@ -18,6 +18,11 @@ title_full = "069 दुष्यन्तका शिकारके लिय
 
 दुष्यन्तका शिकारके लिये वनमें जाना और विविध हिंसक वन-जन्तुओंका वध करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुःषंतनु बेटॆगॆ हॊरटिदुदु (1-2).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +114,11 @@ And, O holy one, I also desire to hear all about Dushmanta--that lion among men-
 "Vaisampayana said, 'Once on a time (king Dushmanta) of mighty arms, accompanied by a large force, went into the forest. And he took with him hundreds of horses and elephants. And the force that accompanied the monarch was of four kinds (foot-soldiers, car-warriors, cavalry, and elephants)--heroes armed with swords and darts and bearing in their hands maces and stout clubs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ऒम्मॆ आ महाबाहुवु नूरारु आनॆ कुदुरॆगळन्नॊडगूडिद महासेनॆयॊंदिगॆ गहन वनवॊंदक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कदाचिन्महाबाहुः प्रभूतबलवाहनः ॥ ३ ॥  
@@ -149,6 +159,11 @@ _वैशम्पायनजीने कहा—_ एक समयकी �
 And surrounded by hundreds of warriors with lances and spears in their hands, the monarch set out on his journey. And with the leonine roars of the warriors and the notes of conchs and sound of drums, with the rattle of the car-wheels and shrieks of huge elephants, all mingling with the neighing of horses and the clash of weapons of the variously armed attendants in diverse dresses, there arose a deafening tumult while the king was on his march. And ladies gifted with great beauty beheld from the terraces of goodly mansions that heroic monarch, the achiever of his own fame.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+खड्ग मत्तु शक्तिगळन्नु धरिसिद, गदॆ मुसलगळन्नु हिडिद नूरारु वीर योधरिंद आवृत राजनु मुंदॆ सागिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 खड्गशक्तिधरैर्वीरैर्गदामुसलपाणिभिः ।  
@@ -178,6 +193,13 @@ And surrounded by hundreds of warriors with lances and spears in their hands, th
 <details><summary>Ganguli</summary>
 
 And the ladies saw that he was like unto Sakra, the slayer of his enemies, capable of repulsing the elephants of foes--And they believed that he was the wielder of the thunderbolt himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु हॊरटाग योधर सिंहनाद, शंखदुंधुभिगळ स्वर, रथगालिगळ शब्ध, दॊड्ड दॊड्ड आनॆगळ कूगाट, कुदुरॆगळ कूगु, नडॆयुत्तिरुव सैनिकर आयुधगळ सद्दु इवुगळॆल्लवुगळ ऒट्टु आर्भटवु किविगळन्नु किवुडुमाडुवष्टु जोरिनल्लि केळिबरुत्तित्तु.
+
+शूरनू आत्मयशस्करनू आद आ सुंदर नृपनन्नु स्त्रीयरु मनॆगळ महडिगळ मेलॆ निंतु नोडुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -217,6 +239,13 @@ And the ladies saw that he was like unto Sakra, the slayer of his enemies, capab
 And they said, 'This is that tiger among men who in battle is equal unto the Vasus in prowess, and in consequence of the might of whose arms no foes are left.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रनंतॆ शत्रुगळन्नु नाशगॊळिसबल्ल, परर आनॆगळन्नु हॊडॆदोडिसबल्ल आ शस्त्रपाणियन्नु नोडिद स्त्रीगणगळु ई रीति योचिसिसुत्तिद्दवु:
+
+“रणदल्लि अद्भुतपराक्रमियाद इवनु पुरुषव्याघ्र. इवन बाहुबलक्कॆ सिलुकिद याव शत्रुवू उळियलिक्किल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यन्तः स्त्रीगणास्तत्र वज्रपाणिं स्म मेनिरे।  
@@ -244,6 +273,11 @@ And they said, 'This is that tiger among men who in battle is equal unto the Vas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिपन कुरितु प्रेमदिंद स्त्रीयरु ई रीति आडिकॊंडरु, मत्तु संतसदिंद अवन नॆत्तिय मेलॆ हूविन मळॆयन्ने सुरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -281,6 +315,11 @@ And they said, 'This is that tiger among men who in battle is equal unto the Vas
 And saying this, the ladies from affection gratified the monarch by showering flowers on his head. And followed by foremost of Brahmanas uttering blessings all the way, the king in great gladness of heart went towards the forest, eager for slaying the deer. And many Brahmanas, Kshatriyas, Vaisyas, and Sudras, followed the monarch who was like unto the king of the celestials seated on the back of a proud elephant.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु होदल्लॆल्ला विप्रेंद्ररु स्तुतिसुत्तिरलु अवनु अति संतसदिंद मृग बेटॆगॆंदु वनवन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्ययौ परमप्रीत्या वनं मृगजिघांसया।  
@@ -313,6 +352,11 @@ And saying this, the ladies from affection gratified the monarch by showering fl
 The citizens and other classes followed the monarch for some distance. And they at last refrained from going farther at the command of the king. And the king, then, ascending his chariot of winged speed, filled the whole earth and even the heavens, with the rattle of his chariot wheels.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु स्वल्पदूरदवरॆगॆ अनुसरिसिद नगर मत्तु ग्रामीण जनरु स्वल्प समयद नंतर राजन अनुज्ञॆयंतॆ हिंदिरुगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुदूरमनुजग्मुस्तं पौरजानपदास्तथा ।  
@@ -338,6 +382,13 @@ The citizens and other classes followed the monarch for some distance. And they 
 <details><summary>Ganguli</summary>
 
 And, as he went, he saw around him a forest like unto Nandana itself (the celestial garden). And it was full of Vilwa, Arka, Khadira (catechu), Kapittha (wood-apple) and Dhava trees. And he saw that the soil was uneven and scattered over with blocks of stone loosened from the neighbouring cliffs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गरुडनंतॆ अति वेगदल्लि प्रयाणिसुत्तिद्द आ वसुधाधिपन रथ घोषवु इडी भूमियन्नू सेरि मूरू लोकगळन्नू तुंबितु.
+
+हीगॆ होगुत्तिरुवाग आ धीमंतनु बिल्वाक, अर्क, खदिर, कीर्ण, कपित्थ मत्तु धव संकुलगळिंद कूडिद नंदनवनवन्ने होलुव वनवॊंदन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -372,6 +423,11 @@ And, as he went, he saw around him a forest like unto Nandana itself (the celest
 And he saw that it was without water and without human beings and lay extended for many Yojanas around. And it was full of deer, and lions, and other terrible beasts of prey.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु पर्वत, कणिवॆ, बंडॆगल्लुगळन्नुहॊंदिद्दु विषमवागित्तु; निर्जल निर्मनुष्यवागि बहळष्टु योजन विस्तीर्णगॊंडित्तु; जिंकॆ, सिंह मत्तु इन्नू इतर घोर वनप्राणिगळिंद तुंबिकॊंडित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विषमं पर्वतस्रस्तैरश्मभिश्च समावृतम् ।  
@@ -401,6 +457,15 @@ And he saw that it was without water and without human beings and lay extended f
 <details><summary>Ganguli</summary>
 
 "And king Dushmanta, that tiger among men, assisted by his followers and the warriors in his train, agitated that forest, killing numerous animals. And Dushmanta, piercing them with his arrows, felled numerous tigers that were within shooting range. And the king wounded many that were too distant, and killed many that were too near with his heavy sword. And that foremost of all wielders of darts killed many by hurling his darts at them. And well-conversant with the art of whirling the mace, the king of immeasurable prowess fearlessly wandered over the forest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न सेवकरु मत्तु सैनिकरॊडगूडिद आ मनुजव्याघ्र दुःषंतनु आ वनदल्लि विविध मृगगळन्नु बेटॆयाडिदनु.
+
+तन्न बाणगळ परिधियल्लि सिक्किद हलवारु व्याघ्रगळन्नु दुःषंतनु सायकगळिंद हॊडॆदु उरुळिसिदनु.
+
+आ नरर्षभनु दूरदल्लिरुववन्नु बाणगळिंद हॊडॆदनु; हत्तिरदल्लिरुववन्नु खड्गदिंद कत्तरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -442,6 +507,17 @@ And he saw that it was without water and without human beings and lay extended f
 And the king roamed about, killing the denizens of the wilderness sometimes with his sword and sometimes by fast-descending blows of his mace and heavy club.
 
 "And when the forest was so disturbed by the king possessed of wonderful energy and by the warriors in his train delighting in warlike sports, the lions began to desert it in numbers. And herds of animals deprived of their leaders, from fear and anxiety began to utter loud cries as they fled in all directions. And fatigued with running, they began to fall down on all sides, unable to slake their thirst, having reached river-beds that were perfectly dry.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ शक्तिवंतरल्लि श्रेष्ठनु कॆलवु प्राणिगळन्नु ईटियिंद हॊडॆदनु; आ अमितविक्रमियु कॆलवन्नु गदॆयिंद हॊडॆदु उरुळिसिदनु. ई रीति तोमर, खड्ग, गदॆ, मुसल मुंताद आयुधगळन्नु हिडिदु बेटॆयाडुवाग आ वनदल्लिरुव मृगगळॆल्लवू अल्लिंद पलायनगैय तॊडगिदवु.
+
+राजन आ समरप्रिय अद्भुतवीर्य योधर धाळिगॊळगाद आ महारण्यद महामृगगळॆल्लवू अल्लिंद ओडतॊडगिदवु.
+
+तम्म पडॆय नायकनन्नु कळॆदुकॊंडु गलिबिलिगॊंड जिंकॆगळ पडॆयु भय उद्वेगगळ आक्रंदवन्नीयुत्ता ऎल्ल दिक्कुगळल्लियू ओडतॊडगिदवु.
+
+बत्तिहोद नदिगळिंद तम्म बायारिकॆयन्नु नीगिकॊळ्ळलारदे कृषरागि, आयासदिंद बळलिदवरागि अल्लिये विचेतसरागि बिद्दवु. हसिवु बायारिकॆगळिंद बळलिदवुगळु भूमिय मेलॆ बिद्दवु. कॆलवन्नु अल्लिद्द नरव्याघ्ररु हसिदागिये भक्षिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -500,6 +576,13 @@ And the king roamed about, killing the denizens of the wilderness sometimes with
 And many so falling were eaten up by the hungry warriors. While others were eaten up after having been duly quartered and roasted in fires lit up by them. And many strong elephants, maddened with the wounds they received and alarmed beyond measure, fled with trunks raised on high. And those wild elephants, betraying the usual symptoms of alarm by urinating and ejecting the contents of their stomachs and vomiting blood in large quantities, trampled, as they ran, many warriors to death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवॊंदन्नु आ वनचररु बॆंकियन्नु हाकि अदरल्लि मांसवन्नु विधिवत्तागि सुट्टु तिंदरु.
+
+शस्त्रगळिंद गायगॊंडु भयभीतराद बलशाली मत्त गजगळु तम्म सॊंडिलुगळन्नु मेलेरिसि घीळिडुत्ता ओडतॊडगिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केचित् तत्र नरव्याघ्रैरभक्ष्यन्त बुभुक्षितैः।  
@@ -547,6 +630,13 @@ And many so falling were eaten up by the hungry warriors. While others were eate
 And that forest which had been full of animals, was by the king with his bands of followers and with sharp weapons soon made bereft of lions and tigers and other monarchs of the wilderness.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भयभीतरागि मल मूत्रगळन्नु विसर्जिसुत्ता रक्तवन्नु कारुत्ता ओडुत्तिद्द आ आनॆगळु हलवारु सैनिकरन्नु तुळिदु कॊंदुहाकिदवु.
+
+हलवारु प्राणिगळिंद तुंबिद्द आ वनवन्नु राजन असंख्य सेनॆयु सिंह, हुलि मत्तु इतर प्राणिगळिंद मुक्तमाडितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वन्या गजवरास्तत्र ममृदुर्मनुजान् बहून्।  
@@ -557,6 +647,11 @@ And that forest which had been full of animals, was by the king with his bands o
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 बड़े-बड़े जंगली हाथियोंने भी वहाँ भागते समय बहुत-से मनुष्योंको कुचल डाला। वहाँ बाणरूपी जलकी धारा बरसानेवाले सैन्यरूपी बादलोंने उस वनरूपी व्योमको सब ओरसे घेर लिया था। महाराज दुष्यन्तने जहाँके सिंहोंको मार डाला था, वह हिंसक पशुओंसे भरा हुआ वन बड़ी शोभा पा रहा था॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि शकुंतलोपाख्यानदल्लि अरवत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -22,6 +22,11 @@ title_full = "043 भीष्मजीके द्वारा शिशुप
 
 भीष्मजीके द्वारा शिशुपालके जन्मके वृत्तान्तका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शिशुपालनिगॆ कृष्णने विधि वहिसिद मृत्युवॆंदु अवनु शिशुवागिद्दागिन चरितॆयन्नु भीष्मनु हेळिद्दुदु (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "043 भीष्मजीके द्वारा शिशुप
 <details><summary>Ganguli</summary>
 
 "Bhishma said,--This Sisupala was born in the line of the king of Chedi with three eyes and four hands. As soon as he was born, he screamed and brayed like an ass.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “चेदिराजकुलदल्लि इवनु मूरु कण्णुगळु मत्तु नाल्कु भुजगळुळ्ळवनागि जनिसिदनु. मत्तु अवनु कत्तॆयहागॆ चीरिकॊळ्ळुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ _भीष्मजी बोले—_ भीमसेन! सुनो, चे
 On that account, his father and mother along with their relatives, were struck with fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बांधवरॊंदिगॆ अवन तंदॆ-तायियरु अवनन्नु नोडि नडुगिदरु मत्तु अवन वैकृतवन्नु कंडु अवनन्नु त्यागिसुव मनस्सु माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनास्य मातापितरौ त्रेसतुस्तौ सबान्धवौ।  
@@ -97,6 +112,11 @@ On that account, his father and mother along with their relatives, were struck w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पत्नि, अमात्यरु मत्तु पुरोहितरॊंदिगॆ चिंतॆयिंद सम्मूढ हृदयनाद आ नृपतिगॆ ऒंदु अशरीरवाणियु नुडियितु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +149,11 @@ On that account, his father and mother along with their relatives, were struck w
 And beholding these extraordinary omens, his parents resolved to abandon him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नृपते! निनगॆ हुट्टिद पुत्रनु श्रीमंतनू, महाबलियू आगिद्दानॆ. आदुदरिंद ई शिशुवन्नु जागरूकतॆयिंद परिपालिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष ते नृपते पुत्रः श्रीमान् जातो बलाधिकः।  
@@ -152,6 +177,13 @@ And beholding these extraordinary omens, his parents resolved to abandon him.
 <details><summary>Ganguli</summary>
 
 But an incorporeal voice, about this time, said unto the king and his wife with their ministers and priest, all with hearts paralysed by anxiety, those words,--'This thy son, O king, that hath been born will become both fortunate and superior in strength.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु इवन मृत्युविगॆ कारणनल्ल मत्तु इवन मृत्युविन कालवू बंदिल्ल. नराधिप! इवनन्नु शस्त्रदिंद कॊल्लुववनु[^bmr_02_040_40_1] ईगागले हुट्टिद्दानॆ.”
+
+[^bmr_02_040_40_1]: क्षत्रियनागि हुट्टिदुदक्कॆ शस्त्रदिंद संहरिसि मुक्तियन्नु दॊरकिसुववनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -179,6 +211,11 @@ But an incorporeal voice, about this time, said unto the king and his wife with 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीतिय अंतर्हित मातुगळन्नु केळिद अवन जननियु पुत्रस्नेहदिंद संतप्तळागि हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संश्रुत्योदाहृतं वाक्यं भूतमन्तर्हितं ततः।  
@@ -204,6 +241,13 @@ But an incorporeal voice, about this time, said unto the king and his wife with 
 <details><summary>Ganguli</summary>
 
 Therefore thou hast no fear from him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नन्न मगन कुरितागि ई वाक्यवन्नु हेळिदवनिगॆ कैजोडिसि नमस्करिसि पुनः हेळलु केळिकॊळ्ळुत्तेनॆ.
+
+नन्न ई पुत्रन मृत्युवु यारिंद आगुत्तदॆ ऎन्नुवुदन्नु तिळियलु बयसुत्तेनॆ.” आग अंतर्हित भूतवु पुनः हीगॆ हेळितु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -235,6 +279,11 @@ Therefore thou hast no fear from him.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“यारु तन्न तॊडॆयमेलॆ इवनन्नु हिडिदाग अवन अधिक ऎरडु कैगळु ऐदुहॆडॆय सर्पदंतॆ भूमियमेलॆ बीळुत्तवॆयो मत्तु ई बालकन हणॆय मेलिरुव मूरनॆय कण्णु करगि होगुत्तदॆयो अवने इवन मृत्युवागुत्तानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -277,6 +326,11 @@ Therefore thou hast no fear from him.
 Indeed cherish the child without anxiety. He will not die (in childhood). His time is not yet come. He that will slay him with weapons hath also been born.' Hearing these words, the mother, rendered anxious by affection for her son, addressed the invisible Being and said,--I bow with joined hands unto him that hath uttered these words respecting my son; whether he be an exalted divinity or any other being, let him tell me another word, I desire to hear who will be the slayer of this my son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ मूरु कण्णुगळु मत्तु नाल्कु भुजगळिवॆ ऎंदु केळिद धरणिय सर्व पार्थिव समुदायवू अवनन्नु नोडलु बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्र्यक्षं चतुर्भुजं श्रुत्वा तथा च समुदाहृतम् ॥ ११ ॥  
@@ -307,6 +361,11 @@ Indeed cherish the child without anxiety. He will not die (in childhood). His ti
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आगमिसिदवरन्नु महीपतियु यथार्ह स्वागतिसि ऒब्बॊब्बर तॊडॆय मेलू पुत्रनन्नु कूरिसिदनु. ई रीति आगमिसिद सहस्रारु राजर तॊडॆयमेलॆ कूरिसिदरू भविष्यवाणियु निजवागलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -371,6 +430,11 @@ The invisible Being then said,--'He upon whose lap this child being placed the s
 Hearing of the child's three eyes and four arms as also of the words of the invisible Being, all the kings of the earth went to Chedi to behold him. The king of Chedi worshipping, as each deserved, the monarchs that came, gave his child upon their laps one after another. And though the child was placed upon the laps of a thousand kings, one after another, yet that which the incorporeal voice had said came not to pass. And having heard of all this at Dwaravati, the mighty Yadava heroes Sankarshana and Janarddana also went to the capital of the Chedis, to see their father's sister--that daughter of the Yadavas (the queen of Chedi) And saluting everybody according to his rank and the king and queen also, and enquiring after every body's welfare, both Rama and Kesava took their seats.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग संकर्षण जनार्दनरिब्बरु यादवरू तम्म तंदॆय तंगि यादवियन्नु नोडलु चेदिपुरक्कॆ बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदेव तु संश्रुत्य द्वारवत्यां महाबलौ ॥ १४ ॥  
@@ -405,6 +469,11 @@ Hearing of the child's three eyes and four arms as also of the words of the invi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जेष्ठरन्नू नृपतियन्नू यथान्याय अभिवंदिसि राम-केशवरु कुशलप्रश्नॆगळन्नु केळि कुळितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवाद्य यथान्यायं यथाश्रेष्ठं नृपं च ताम्।  
@@ -435,6 +504,11 @@ Hearing of the child's three eyes and four arms as also of the words of the invi
 And after those heroes had been worshipped, the queen with great pleasure herself placed the child on the lap of Damodara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इब्बरु वीररन्नू स्वागतिसलायितु मत्तु अधिक प्रीतियिंद देवियु तन्न मगनन्नु स्वयं दामोदरन तॊडॆय मेलॆ कूरिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साभ्यर्च्य तौ तदा वीरौ प्रीत्या चाभ्यधिकं ततः।  
@@ -454,6 +528,11 @@ And after those heroes had been worshipped, the queen with great pleasure hersel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन तॊडॆयमेलॆ इट्टकूडले अधिकवागिद्द अवन ऎरडु कैगळु कॆळगॆ बिद्दवु मत्तु ललाटदल्लिद्द नयनवू करगिहोयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +557,11 @@ And after those heroes had been worshipped, the queen with great pleasure hersel
 <details><summary>Ganguli</summary>
 
 As soon as the child was placed on his lap, those superfluous arms of his fell down and the eye on his forehead also disappeared. And beholding this, the queen in alarm and anxiety begged of Krishna a boon. And she said,--'O mighty-armed Krishna, I am afflicted with fear; grant me a boon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु नोडि व्यथितळागि नडुगिद अवळु कृष्णनल्लि बेडिकॊंडळु: “महाभुज कृष्ण! भयार्त ननगॆ वरवन्नु कॊडु. नीनु आर्तर समाश्वास मत्तु भयभीतर अभयंकर.” आग तन्न तंदॆय तंगिगॆ जनार्दननु उत्तरिसिदनु: “हॆदरबेड! अत्तॆ! नानु निनगॆ याव वरवन्नु कॊडलि? एनु माडलि? अदु साध्यविरलि अथवा साध्यविल्लदिरलि. निन्न मातिनंतॆ माडुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -550,6 +634,11 @@ Thou art the assurer of all afflicted ones and that the dispeller of everybody's
 Krishna, that son of the Yadu race, said--'Fear not, O respected one. Thou art acquainted with morality. Thou needest have no fear from me. What boon shall I give thee? What shall I do, O aunt?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ अवळु यदुनंदन कृष्णनिगॆ हेळिदळु: “महाबल! नीनु शिशुपालन अपराधगळन्नु क्षमिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्यं वा यदि वाशक्यं करिष्यामि वचस्तव।  
@@ -605,6 +694,11 @@ Whether able or not, I shall do thy bidding.'--Thus spoken to by Krishna, the qu
 Krishna then said, 'O aunt, even when he will deserve to be slain, I will pardon an hundred offences of his. Grieve thou not.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णनु हेळिदनु: “अत्तॆ! वधार्हवागिद्दरू इवन नूरु अपराधगळन्नु क्षमिसुत्तेनॆ. शोकिसबेड.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपराधशतं क्षाम्यं मया ह्यस्य पितृष्वसः।  
@@ -652,6 +746,13 @@ _श्रीकृष्णने कहा—_ बुआ! तुम्हा�
 "Bhishma continued,--'Even thus, O Bhima, is this wretch of a king--Sisupala of wicked heart, who, proud of the boon granted by Govinda, summons thee to battle!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “वीर! आदुदरिंदले गोविंदवरदर्पित ई पापि नृप मूढ शिशुपालनु निन्नन्नु कॆरळिसुत्तिद्दानॆ[^bmr_02_040_40_2].”
+
+[^bmr_02_040_40_2]: निन्निंद अवन वधॆयागुवुदिल्लवॆंदु शिशुपालनिगॆ गॊत्तु. आदुदरिंदले निन्नन्नु कॆरळिसि युद्धमाडि निन्नन्नु सोलिसलु बयसुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेष नृपः पापः शिशुपालः सुमन्दधीः।  
@@ -661,6 +762,11 @@ _श्रीकृष्णने कहा—_ बुआ! तुम्हा�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _भीष्मजी कहते हैं—_ वीरवर भीमसेन! इस प्रकार यह मन्दबुद्धि पापी राजा शिशुपाल भगवान् श्रीकृष्णके दिये हुए वरदानसे उन्मत्त होकर तुम्हें युद्धके लिये ललकार रहा है॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि शिशुपालवधपर्वदल्लि शिशुपालवृत्तांतकथन ऎन्नुव नलवत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

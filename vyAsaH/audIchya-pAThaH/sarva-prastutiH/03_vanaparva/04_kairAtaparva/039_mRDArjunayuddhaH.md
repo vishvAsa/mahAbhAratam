@@ -14,6 +14,11 @@ title_full = "039 भगवान् शंकर और अर्जुनक�
 
 भगवान् शंकर और अर्जुनका युद्ध, अर्जुनपर उनका प्रसन्न होना एवं अर्जुनके द्वारा भगवान् शंकरकी स्तुति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+हरनु किरातवेष धरिसि पार्थन बळि बरुवुदु (1-6). अष्टरल्लिये हंदिय रूपदल्लि बंद राक्षस मूकनन्नु अर्जुन किरातरीर्वरू एककालदल्लि हॊडॆयुवुदु (7-16). कॆळगुरुळि असुनीगिद हंदिय कुरितु अर्जुन-हरर नडुवॆ नडॆद युद्ध (17-51). हरन निजरूपवन्नु तिळिद अर्जुननु अवनन्नु स्तुतिसिदुदु (52-61).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -30,6 +35,11 @@ title_full = "039 भगवान् शंकर और अर्जुनक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आ महात्म तपस्विगळॆल्लरू हॊरटु होगलु, सर्वपापहर पिनाकपाणि भगवान् हरनु कांचन वृक्षदंतॆ कांतियुक्तनागि, गिरिगळल्लि इन्नॊंदु मेरु पर्वतदंतॆ हॊळॆयुत्ता किरातन वेषवन्नु पडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -67,6 +77,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विषभरित सर्पगळंतिद्द श्रीमंत धनुस्सु मत्तु शरगळन्नु हिडिदु, सागरद ऒडलन्नु सुडुव अग्नियंतॆ बॆळगुत्ता कॆळगिळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रीमद् धनुरुपादाय शरांश्चाशीविषोपमान् ।  
@@ -92,6 +107,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "After all those illustrious ascetics had gone away, that wielder of the Pinaka and cleanser of all sins--the illustrious Hara--assuming the form of a Kirata resplendent as a golden tree, and with a huge and stalwart form like a second Meru, and taking up a hand some bow and a number of arrows resembling snakes of virulent poison, and looking like an embodiment of fire, came quickly down on the breast of Himavat. And the handsome god of gods was accompanied by Uma in the guise of a Kirata woman, and also by a swarm of merry spirits of various forms and attire, and by thousands of women in the form and attire of Kiratas. And, O king, that region suddenly blazed up in beauty, in consequence of the arrival of the god of gods in such company. And soon enough a solemn stillness pervaded the place. The sounds of springs, and water-courses, and of birds suddenly ceased.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ श्रीमान् देवनु अदे वेषवन्नु धरिसि, हागॆये नडॆदुकॊळ्ळुत्तिद्द देवि उमॆयॊडनॆ मत्तु वेषगळन्नु धरिसि संतोषदिंद कुणिदाडुत्तिद्द नाना भूतगळॊडनिद्दनु.
+
+राजन्! भारत! किरातवेषवन्नु धरिसिद्द सहस्रारु स्त्रीयरॊंदिगिद्द देवनु अतीव सुंदरनागि काणुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -134,6 +156,11 @@ Vaisampayana said, "After all those illustrious ascetics had gone away, that wie
 And as the god of gods approached Pritha's son of blameless deeds, he beheld a wonderful sight, even that of a Danava named Muka, seeking, in the form of a boar, to slay Arjuna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षणदल्लिये आ वन सर्ववू निःशब्धवायितु मत्तु झरि पक्षिगळ निनादवु निंतितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षणेन तद् वनं सर्वं निःशब्दमभवत् तदा।  
@@ -167,6 +194,13 @@ And as the god of gods approached Pritha's son of blameless deeds, he beheld a w
 <details><summary>Ganguli</summary>
 
 Phalguna, at the sight of the enemy seeking to slay him, took up the Gandiva and a number of arrows resembling snakes of virulent poison.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु अक्लिष्टकर्मि पार्थन बळि बरुत्तिद्दंतॆ अद्भुतवागि तोरुत्तिद्द मूक ऎंब हॆसरिन दितिय परम दुष्टात्म मगनु हंदिय रूपवन्नु ताळि अर्जुननन्नु कॊल्लुव योचनॆयल्लिद्दुदन्नु कंडनु.
+
+आग फल्गुननु गांडीव धनुस्सु मत्तु विषक्कॆ समान बाणगळन्नु ऎत्ति, आ श्रेष्ठ दनुस्सन्नु बिगिदु, ठेंकारवन्नु मॊळगिसि हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -205,6 +239,11 @@ And stringing his bow and filling the air with its twang, he addressed the boar 
 As thou seekest to slay me, I shall certainly send thee to the abode of Yama.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“एनू पापगळन्नॆसगदे इल्लिगॆ बंदिरुव नन्नन्नु कॊल्ललु बयसुत्तिरुवॆयादुदरिंद अदक्कॆ मॊदले नानु निन्नन्नु यमसादनक्कॆ कळुहिसुत्तेनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यन्मां प्रार्थयसे हन्तुमनागसमिहागतम् ।  
@@ -233,6 +272,11 @@ As thou seekest to slay me, I shall certainly send thee to the abode of Yama.'
 <details><summary>Ganguli</summary>
 
 And beholding that firm wielder of the bow--Phalguna--about to slay the boar, Sankara in the guise of a Kirata suddenly bade him stop saying, 'The boar like the mountain of Indrakila in hue hath been aimed at by me first'; Phalguna, however, disregarding these words, struck the boar. The Kirata also blazing splendour, let fly an arrow like flaming fire and resembling the thunderbolt at the same object. And the arrows thus shot by both fell at the same instant of time upon the wide body of Muka, hard as adamant.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दृढधन्वि फल्गुननु अवनन्नु हॊडॆयुत्तिरुवुदन्नु नोडिद किरातरूपि शंकरनु तक्षणवे अवनन्नु तडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -266,6 +310,11 @@ And beholding that firm wielder of the bow--Phalguna--about to slay the boar, Sa
 And the two shafts fell upon the boar with a loud sound, even like that of Indra's thunderbolt and the thunder of the clouds falling together upon the breast of a mountain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कप्पु मोडदंतिरुव इवनिगॆ मॊदलु गुरियिट्टवनु नानु!” आदरॆ अवन मातन्नु अनादरिसि फल्गुननु आ प्राणियन्नु हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयैष प्रार्थितः पूर्वमिन्द्रकीलसमप्रभः ।  
@@ -290,6 +339,11 @@ And the two shafts fell upon the boar with a loud sound, even like that of Indra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाद्युति किरातनू कूड एककालदल्लि अग्निशिखॆगॆ समान अथवा मिंचिनंतिरुव शरवन्नु अदक्के गुरियन्निट्टु हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -316,6 +370,11 @@ And the two shafts fell upon the boar with a loud sound, even like that of Indra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बरू बिट्ट बाणगळु ऒंदे कालदल्लि पर्वतदष्टु दॊड्डदागिद्द मूकन देहद मेलॆ बिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ मुक्तौ सायकौ ताभ्यां समं तत्र निपेततुः।  
@@ -340,6 +399,11 @@ And the two shafts fell upon the boar with a loud sound, even like that of Indra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पर्वतद मेलॆ मिंचु मत्तु सिडिलु बीळुवंतॆ आ ऎरडु बाणगळू अवन मेलॆ बिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,6 +433,11 @@ And the two shafts fell upon the boar with a loud sound, even like that of Indra
 <details><summary>Ganguli</summary>
 
 And Muka, thus struck by two shafts which produced numerous arrows resembling snakes of blazing mouths, yielded up his life, assuming once more his terrible Rakshasa form.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उरियुत्तिरुव बायिय सर्पगळंतिरुव आ ऎरडु बाणगळ हॊडॆतदिंद आ राक्षसनु सत्तु, तन्न विभीषण रूपवन्नु हॊंदि बिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -409,6 +478,11 @@ And Muka, thus struck by two shafts which produced numerous arrows resembling sn
 Jishnu--that slayer of foes--then beheld before him that person, of form blazing as god, and attired in the dress of a Kirata and accompanied by many women.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमित्रह कौंतेय जिष्णुवु कांचनप्रभॆय, किरातवेषदल्लिद्द, स्त्रीयर जॊतॆगूडिद्द पुरुषनन्नु नोडि संतोषदिंद नगुत्ता हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ददर्श ततो जिष्णुः पुरुषं काञ्चनप्रभम्।  
@@ -444,6 +518,11 @@ Jishnu--that slayer of foes--then beheld before him that person, of form blazing
 And beholding him, the son of Kunti with a joyous heart addressed him smilingly and said, 'Who art thou that thus wanderest in these solitary woods, surrounded by women? thou of the splendour of gold, art thou not afraid of this terrible forest? Why, again, didst thou shoot the boar that was first aimed at by me?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ई शून्य वनदल्लि स्त्रीगणगळिंद सुत्तुवरॆदु तिरुगाडुत्तिरुव नीनु यारु? कनकप्रभ! ई घोर वनदल्लि निनगॆ भयवागुवुदिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वमस्मिन् वने घोरे बिभेषि कनकप्रभ।  
@@ -467,6 +546,11 @@ And beholding him, the son of Kunti with a joyous heart addressed him smilingly 
 <details><summary>Ganguli</summary>
 
 This Rakshasa that came hither, listlessly or with the object, of slaying me, had been first aimed at by me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्नदागिद्द ई मृगवन्नु नीनु एकॆ हॊडॆदॆ? इल्लिगॆ बंदिद्द ई राक्षसनन्नु मॊदलु नोडिद्दुदु नानु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -499,6 +583,11 @@ This Rakshasa that came hither, listlessly or with the object, of slaying me, ha
 Thou shalt not, therefore, escape from me with life. Thy behaviour towards me is not consistent with the customs of the chase. Therefore, O mountaineer, I will take thy life.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बेकॆंदे नीनु इदन्नु माडिरबहुदु अथवा तप्पॆंदु तिळियदे माडिरबहुदु. आदरॆ नीनु मात्र जीवंतनागि नन्निंद तप्पिसकॊळ्ळलारॆ! इंदु नीनु नन्नॊडनॆ नडॆदुकॊंडिद्दुदु बेटॆयाडुववन धर्मवल्ल. पर्वतवासिये! नानु निन्निंद निन्न जीववन्नु तॆगॆयुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्येष मृगयाधर्मो यस्त्वयाद्य कृतो मयि।  
@@ -522,6 +611,11 @@ Thou shalt not, therefore, escape from me with life. Thy behaviour towards me is
 <details><summary>Ganguli</summary>
 
 Thus addressed by the son of Pandu, the Kirata, smiling replied unto his capable of wielding the bow with his left hand, in soft words, saying, 'O hero, thou needst not be anxious on my account.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवनु हीगॆ हेळलु किरातनु नगुत्ता आ सव्यसाचि पांडवनिगॆ मृदुध्वनियल्लि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -714,6 +808,11 @@ _किरातरूपधारी शिव बोले—_ मैंने
 He was first aimed at by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अदक्कॆ नाने मॊदलु गुरियिट्टिद्दॆयादुदरिंद अदु ननगे सेरिद्दु. मत्तु नन्न बाणद हॊडॆतदिंदले अवनु सत्तिद्दु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममैष लक्ष्यभूतो हि मम पूर्वपरिग्रहः।  
@@ -733,6 +832,11 @@ He was first aimed at by me.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नल्लिद्द दोषवन्नु इन्नॊब्बर मेलॆ हाकुवष्टु निन्न बलद कुरितु गर्व पडबेड. मूढ! नीनु नन्नन्नु अवहेळिसिदुदक्कॆ नन्निंद नीनु जीवंत तप्पिसिकॊळ्ळलारॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -770,6 +874,11 @@ He was first aimed at by me.
 And it is with my shot that he has been deprived of life. Proud of thy strength, it behoveth thee not to impute thy own fault to others. Thou art thyself in fault, O wretch, and, therefore, shalt not escape from me with life.
 
 Stay thou: I will shoot at thee shafts like thunderbolts. Strive thou also and shoot, to the best of thy power, thy arrows at me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्थिरनागु. सिडिलिनंतिरुव बाणगळन्नु बिडुत्तेनॆ. नीनू कूड निनगॆ ऎष्टु साद्यवो अष्टु बाणगळन्नु बिडु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -895,6 +1004,11 @@ Thus addressed, Arjuna, began to shower his arrows on him.
 Both of them then became angry and, engaging in fierce conflict, began to shoot at each other showers of arrows, each resembling a snake of virulent poison.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुनः पुनः घर्जिसुत्ता अवरिब्बरू सर्पगळंतिरुव विषकारी बाणगळिंद परस्पररन्नु चुच्चिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तौ तत्र संरब्धौ राजमानौ मुहुर्मुहुः।  
@@ -918,6 +1032,11 @@ Both of them then became angry and, engaging in fierce conflict, began to shoot 
 <details><summary>Ganguli</summary>
 
 And Arjuna rained a perfect shower of arrows on the Kirata, Sankara, however, bore that downpour on him with a cheerful heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अर्जुननु बाणगळ मळॆयन्ने किरातन मेलॆ सुरिसिदनु. अदन्नु शंकरनु प्रसन्न मनस्सिनिंद स्वीकरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -945,6 +1064,11 @@ And Arjuna rained a perfect shower of arrows on the Kirata, Sankara, however, bo
 But the wielder of the Pinaka, having borne that shower of arrows for a moment, stood unwounded, immovable like a hill.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पिनाकधारियु ऒंदु क्षण आ शरवर्षवन्नु तडॆदुकॊंडु शरीरदल्लि गायगॊळ्ळदे पर्वतदंतॆ अचलवागि निंतुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुहूर्तं शरवर्षं तत् प्रतिगृह्य पिनाकधृक्।  
@@ -970,6 +1094,11 @@ But the wielder of the Pinaka, having borne that shower of arrows for a moment, 
 Dhananjaya, beholding his arrowy shower become futile, wondered exceedingly, repeatedly saying, 'Excellent! Excellent!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न बाणगळ मळॆयु निरर्थकवादुदन्नु नोडि धनंजयनु परम विस्मितनागि “साधु! साधु!” ऎंदु हेळतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स दृष्ट्वा बाणवर्षं तु मोघीभूतं धनंजयः।  
@@ -993,6 +1122,11 @@ Dhananjaya, beholding his arrowy shower become futile, wondered exceedingly, rep
 <details><summary>Ganguli</summary>
 
 Alas, this mountaineer of delicate limbs, dwelling on the heights of the Himavat, beareth, without wavering, the shafts shot from the Gandiva! Who is he?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“आहा! ई हिमालय शिखरद मेलॆ वासिसुव, सुकुमारांगनु विह्वलनागदे गांडीवदिंद बिडल्पट्ट ई लोहद बाणगळन्नु तडॆदुकॊळ्ळुत्तिद्दानल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1025,6 +1159,11 @@ Alas, this mountaineer of delicate limbs, dwelling on the heights of the Himavat
 Is he Rudra himself, or some other god, or a Yaksha, or an Asura? The gods sometimes do descend on the heights of the Himavat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवनु यारिरबहुदु? देवनो, साक्षात् रुद्रनो, यक्षनो, इंद्रनो इरबहुदे? ई श्रेष्ठ पर्वतद मेलॆ मूवत्तु देवरुगळु ऒट्टुगूडुत्तारॆ ऎंदु तिळिदुकॊंडिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कोऽयं देवो भवेत् साक्षाद् रुद्रो यक्षः सुरोऽसुरः।  
@@ -1048,6 +1187,11 @@ Is he Rudra himself, or some other god, or a Yaksha, or an Asura? The gods somet
 <details><summary>Ganguli</summary>
 
 Except the god who wieldeth the Pinaka, there is none rise that can bear the impetuosity of the thousands of arrows shot by me from the Gandiva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देव पिनाकियन्नु बिट्टु बेरॆ यारिगू नन्निंद बिडल्पट्ट सहस्रारु बाणगळ मळॆय हॊडॆतवन्नु सहिसिकॊळ्ळलु साध्यविल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1080,6 +1224,11 @@ Except the god who wieldeth the Pinaka, there is none rise that can bear the imp
 Whether he is a god or a Yaksha, in fact, anybody except Rudra, I shall soon send him, with my shafts, to the regions of Yama.' Thus thinking, Arjuna, with a cheerful heart, began, O king, to shoot arrows by hundreds, resembling in splendour the rays of the sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆयागिरबहुदु अथवा यक्षनागिरबहुदु. रुद्रनल्लदे बेरॆ यारे इल्लिगॆ बंदिरलि, अवनन्नु नन्न ई तीक्ष्ण बाणगळिंद यमसादनक्कॆ कळुहिसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवो वा यदि वा यक्षो रुद्रादन्यो व्यवस्थितः।  
@@ -1099,6 +1248,11 @@ Whether he is a god or a Yaksha, in fact, anybody except Rudra, I shall soon sen
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग संतोषदिंद जिष्णुवु भास्करनु तन्न किरणगळन्नु पसरिसुवंतॆ नूरारु मर्मभेदि बाणगळन्नु बिट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1123,6 +1277,11 @@ Whether he is a god or a Yaksha, in fact, anybody except Rudra, I shall soon sen
 <details><summary>Ganguli</summary>
 
 That downpour of shafts, however, the illustrious Creator of the worlds--the wielder of the trident--bore with a glad heart, like a mountain bearing a shower of rocks.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोकभावन भगवान् शूलपाणियु मळॆयडियल्लि अचलवागि निल्लुव पर्वतदंतॆ प्रसन्न मनस्सिनिंदले आ बाणगळन्नु स्वीकरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1162,6 +1321,11 @@ That downpour of shafts, however, the illustrious Creator of the worlds--the wie
 Soon, however, the arrows of Phalguna were exhausted.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वल्प समयदल्लिये फल्गुनन बाणगळु मुगिदुहोदवु. तन्न बाणगळु इल्लवादुदन्नु नोडि अवनु अल्लिये तत्तरिसि निंतनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षणेन क्षीणबाणोऽथ संवृत्तः फाल्गुनस्तदा।  
@@ -1188,6 +1352,11 @@ Soon, however, the arrows of Phalguna were exhausted.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग जिष्णुवु हिंदॆ खांडववनदल्लि भगवंत अग्नियु कॊट्टिद्द ऎरडु अक्षय बत्तळिकॆगळ कुरितु योचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिन्तयामास जिष्णुस्तु भगवन्तं हुताशनम्।  
@@ -1209,6 +1378,13 @@ Soon, however, the arrows of Phalguna were exhausted.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“बाणगळु मुगिदु होदवल्ल! ईग नानु नन्न धनुस्सिनिंद एनन्नु प्रयोगिसलि? ऎल्ल बाणगळन्नू कबळिसुव ई पुरुषनादरू यारु?
+
+आनॆयन्नु ईटिय कॊनॆयिंद हॊडॆयुवंतॆ नानु इवनन्नु धनुस्सिन तुदियिंद हॊडॆदु दंडधारि यमन सदनक्कॆ कळुहिसुत्तेनॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1252,6 +1428,11 @@ Soon, however, the arrows of Phalguna were exhausted.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+परवीरह कौंतेयनु धनुस्सिन तुदियिंद हॊडॆयलु आ गिरिगोचरनु अवन आ दिव्य धनुस्सन्नू कसिदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रयुद्धो धनुष्कोट्या कौन्तेयः परवीरहा।  
@@ -1282,6 +1463,11 @@ Soon, however, the arrows of Phalguna were exhausted.
 And noticing this fact, Arjuna became greatly alarmed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न धनुस्सन्नु कळॆदुकॊंड अर्जुननु खड्गवन्नु हिडिदु निंतु युद्धवन्नु कॊनॆगॊळिसलु इच्छिसि, अवनन्नु अदरिंद वेगवागि आक्रमणिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनो ग्रस्तधनुः खड्‌गपाणिरतिष्ठत ।  
@@ -1305,6 +1491,11 @@ And noticing this fact, Arjuna became greatly alarmed.
 <details><summary>Ganguli</summary>
 
 And the son of Pandu then began to think of the illustrious god Agni who had before, during the burning of the Khandava, given him a couple of inexhaustible quivers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पर्वतद मेलॆ हॊडॆदरू मॊड्डागदंतिद्द आ हरित खड्गवन्नु कुरुनंदननु धैर्यदिंद तन्न भुज बलदिंद बीसि ऎसॆयलु, अवन तलॆयन्नु हॊडॆद खड्गवु चूरुचूरागि बिद्दितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1335,6 +1526,11 @@ And the son of Pandu then began to think of the illustrious god Agni who had bef
 <details><summary>Ganguli</summary>
 
 And he began to think, 'Alas, my arrows are all exhausted. What shall I shoot now from my bow? Who is this person that swalloweth my arrows? Slaying him with the end of my bow, as elephants are killed with lances, I shall send him to the domains of the mace-bearing Yama.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग फल्गुननु मरगळु मत्तु कल्लुबंडॆगळिंद युद्धमाडतॊडगिदनु मत्तु आ महाकायनु मरगळन्नू कल्लु बंडॆगळन्नू सहिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1369,6 +1565,11 @@ And he began to think, 'Alas, my arrows are all exhausted. What shall I shoot no
 The illustrious Arjuna then, taking up his bow and dragging the Kirata with his bow-string, struck him some fierce blows that descended like thunderbolts. When, however, that slayer of hostile heroes--the son of Kunti--commenced the conflict with the end of the bow, the mountaineer snatched from his hands that celestial bow. And beholding his bow snatched from him, Arjuna took up his sword, and wishing to end the conflict, rushed at his foe.
 
 And then the Kuru prince, with the whole might of his arms, struck that sharp weapon upon the head of the Kirata, a weapon that was incapable of being resisted even by solid rocks. But that first of swords, at touch of the Kirata's crown, broke into pieces.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग महाबलि पार्थनु बायियिंद हॊगॆयन्नु कारुत्ता आ किरातरूपि भगवंतन मेलॆ मिंचिनंतिद्द तन्न मुष्टियिंद गुद्दिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1411,6 +1612,11 @@ And then the Kuru prince, with the whole might of his arms, struck that sharp we
 Phalguna then commenced the conflict with trees and stones. The illustrious god in the form of the huge-bodied Kirata, however, bore that shower of trees and rocks with patience. The mighty son of Pritha then, his mouth smoking with wrath, struck the invincible god in the form of a Kirata, with hi clenched fists, blows that descended like thunderbolts. The god in the Kirata form returned Phalguna's blows with fierce blows resembling the thunderbolts of Indra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+किरातनंतॆ तोरुत्तिद्द आ किरातरूपियु इंद्रन वज्रायुधदंतिद्द तन्न मुष्टियिंद फल्गुननन्नु गुद्दि अवनिगॆ नोवुंटुमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शक्राशनिसमैर्मुष्टिभिर्भृशदारुणैः ।  
@@ -1434,6 +1640,11 @@ Phalguna then commenced the conflict with trees and stones. The illustrious god 
 <details><summary>Ganguli</summary>
 
 And in consequence of that conflict of blows between the son of Pandu and the Kirata, there arose in that place loud and frightful sounds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अल्लि घोर युद्धवु नडॆयितु. पांडव मत्तु किरातन मुष्टियुद्धदिंद चटचट शब्धवु केळि बरुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1461,6 +1672,11 @@ And in consequence of that conflict of blows between the son of Pandu and the Ki
 That terrible conflict of blows, resembling the conflict of yore between Vritra and Vasava, lasted but for a moment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भुजगळिंद हॊडॆदाडुत्तिद्द आ मै नविरेळिसुव युद्धवु स्वल्प समय वृत्र मत्तु इंद्रन नडुवॆ नडॆद युद्धदंतॆ तोरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुमुहूर्तं तु तद् युद्धमभवल्लोमहर्षणम्।  
@@ -1484,6 +1700,11 @@ That terrible conflict of blows, resembling the conflict of yore between Vritra 
 <details><summary>Ganguli</summary>
 
 The mighty Jishnu clasping the Kirata began to press him with his breast, but the Kirata, possessed of great strength pressed the insensible son of Pandu with force.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग बलशालि जिष्णुवु किरातन ऎदॆयन्नु बिगियागि हिडियलु किरातनु बलदिंद पांडवनन्नु मूर्छॆगॊळिसुवंतॆ हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1511,6 +1732,11 @@ The mighty Jishnu clasping the Kirata began to press him with his breast, but th
 And in consequence of the pressure of their arms and of their breasts, their bodies began to emit smoke like charcoal in fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर तोळुगळ पॆट्टिनिंद मत्तु अवर ऎदॆगळ संघर्षदिंद अवर देहगळिंद किडि मत्तु हॊगॆयुक्त बॆंकियु हुट्टितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोर्भुजविनिष्पेषात् संघर्षेणोरसोस्तथा ।  
@@ -1534,6 +1760,11 @@ And in consequence of the pressure of their arms and of their breasts, their bod
 <details><summary>Ganguli</summary>
 
 The great god then, smiting the already smitten son of Pandu, and attacking him in anger with his full might, deprived him of his senses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग महादेवनु अवन देहवन्नु बिगियागि हिडिदु रोषदिंद जोरागि हॊडॆदु अवनन्नु मूर्छॆगॊळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1564,6 +1795,11 @@ The great god then, smiting the already smitten son of Pandu, and attacking him 
 <details><summary>Ganguli</summary>
 
 Then, O Bharata, Phalguna, thus pressed by the god of the gods, with limbs, besides, bruised and mangled, became incapable of motion and was almost reduced to a ball of flesh. And struck by the illustrious god, he became breathless and, falling down on earth without power of moving, looked like one that was dead.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! देवदेवन हिडितक्कॆ सिलुकि मै मद्दॆयागलु फल्गुननु तन्न देहद नियंत्रणवन्नु कळॆदुकॊंडनु. महात्मनिंद सोलल्पट्टु, उसिराडुवुदन्नू निल्लिसि मूर्छॆगॊंडु बिद्दनु. आग भवनु संतुष्टनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1759,6 +1995,11 @@ And he prostrated himself thereupon at the feet of Bhava, and the god also was p
 And Hara, beholding the wonder of Arjuna and seeing that his body had been emaciated with ascetic austerities, spake unto him in a voice deep as the roaring of the clouds, saying, 'O Phalguna, I have been pleased with thee for thy act is without a parallel. There is no Kshatriya who is equal to thee in courage, and patience. And, O sinless one, thy strength and prowess are almost equal to mine. O mighty-armed one, I have been pleased with thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवंतनु हेळिदनु: “ओ फल्गुन! निन्न अप्रतिम कर्म, शौर्य मत्तु स्थिरतॆगळिंद संतुष्टनागिद्देनॆ. निन्न सरिसमनाद क्षत्रियनिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भो भोः फाल्गुन तुष्टोऽस्मि कर्मणाप्रतिमेन ते।  
@@ -1791,6 +2032,11 @@ _भगवान् शिवने कहा—_ फाल्गुन! मै�
 Behold me, O bull of the Bharata race! O large-eyed one! I will grant thee eyes (to see me in my true form). Thou wert a Rishi before.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! इंदु निन्न तेजस्सु मत्तु वीर्यवु नन्न सरिसाटियागित्तु. महाबाहो! निन्न मेलॆ प्रीतनागिद्देनॆ. पुरुषर्षभ! नन्नन्नु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समं तेजश्च वीर्यं च ममाद्य तव चानघ।  
@@ -1810,6 +2056,11 @@ Behold me, O bull of the Bharata race! O large-eyed one! I will grant thee eyes 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशालाक्ष! निनगॆ नानु कण्णुगळन्नु कॊडुत्तेनॆ. हिंदॆ नीनु ऋषियागिद्दॆ. देवतॆगळागिद्दरू नीनु रणदल्लि निन्न शत्रुगळन्नु जयिसुत्तीयॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1871,6 +2122,11 @@ Thou wilt vanquish all thy foes, even the dwellers of heaven; I will as I have b
 Vaisampayana continued, "Phalguna then beheld him--Mahadeva--that god of blazing splendour-that wielder of the Pinaka-that one who had his abode on the mountains (of Kailasa)--accompanied by Uma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर फल्गुननु शूलपाणि महाद्युति महादेव देव गिरीशनन्नु देविय सहित नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो देवं महादेवं गिरिशं शूलपाणिनम्।  
@@ -1894,6 +2150,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Bending down on his knee and bowing with his head, that conqueror of hostile cities-the son of Pritha-worshipped Hara and inclined him to grace.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न मॊळकालुगळन्नूरि नॆलक्कॆ मुट्टुवंतॆ तलॆबागि नमस्करिसि परपुरंजय पार्थनु हरनन्नु मॆच्चिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1924,6 +2185,11 @@ Bending down on his knee and bowing with his head, that conqueror of hostile cit
 <details><summary>Ganguli</summary>
 
 And Arjuna said, 'O Kapardin, O chief of all gods, O destroyer of the eyes of Bhaga, O god of gods, O Mahadeva, O thou of blue throat, O thou of matted locks, I know thee as the Cause of all causes. O thou of three eyes, O lord of all! Thou art the refuge of all the gods! This universe hath sprung from thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “कपर्दिने! सर्वभूतेश! भगनेत्रनिपातिने! शंकर! भगवन्! नन्न तप्पन्नु क्षमिसु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2098,6 +2364,11 @@ Thou art the lord of the Ganas, the source of universal blessing, the Cause of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवेश! निन्नन्नु काणलोसुगवे नानु निन्न अच्चुमॆच्चिन, तापसरिगॆ उत्तमवाद ई महागिरिगॆ बंदु तलुपिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यतिक्रमं मे भगवन् क्षन्तुमर्हसि शंकर।  
@@ -2121,6 +2392,11 @@ Thou art the lord of the Ganas, the source of universal blessing, the Cause of t
 <details><summary>Ganguli</summary>
 
 Thou art beyond the foremost of male beings, thou art the highest, thou art the subtlest, O Hara!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन्! सर्वभूतनमस्कृत! महादेव! नन्न ई अतिसाहसवु अपराधवागदिरलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2149,6 +2425,11 @@ Thou art beyond the foremost of male beings, thou art the highest, thou art the 
 O illustrious Sankara, it behoveth thee to pardon my fault. It was even to obtain a sight of thyself that I came to this great mountain, which is dear to thee and which is the excellent abode of ascetics. Thou art worshipped of all worlds. O lord, I worship thee to obtain thy grace. Let not this rashness of mine be regarded as a fault--this combat in which I was engaged with thee from ignorance. O Sankara, I seek thy protection. Pardon me all I have done."
 
 Vaisampayana continued, "Endued with great might, the god whose sign was the bull, taking into his the handsome hands of Arjuna, smilingly replied unto him, saying, 'I have pardoned thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शंकर! निनगॆ शरणु बंदु नन्नन्नु निनगॆ अर्पिसुत्तिद्देनॆ. तिळियदे निन्नॊंदिगॆ होराडिद नन्न ई तप्पन्नु क्षमिसु!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2184,6 +2465,11 @@ Vaisampayana continued, "Endued with great might, the god whose sign was the bul
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महातेजस्वि वृषभध्वजनु फल्गुनन सुंदर बाहुगळन्नु हिडिदु, नक्कु अवनिगॆ “क्षमिसिद्देनॆ!” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच महातेजाः प्रहस्य वृषभध्वजः।  
@@ -2218,6 +2504,11 @@ And the illustrious Hara, cheerfully clasping Arjuna with his arms, once more co
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 फिर उन्हें दोनों भुजाओंसे खींचकर हृदयसे लगाया और प्रसन्नचित्त हो वृषके चिह्नसे अंकितध्वजा धारण करनेवाले भगवान् रुद्रने पुनः कुन्तीकुमारको सान्त्वना देते हुए कहा॥८४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद आरण्यकपर्वदल्लि कैरातपर्वदल्लि महादेवस्तुतियल्लि नल्वत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

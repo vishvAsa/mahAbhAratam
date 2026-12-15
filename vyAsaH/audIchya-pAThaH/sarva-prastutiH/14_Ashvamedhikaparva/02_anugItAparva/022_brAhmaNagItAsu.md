@@ -14,6 +14,11 @@ title_full = "022 मन-बुद्धि और इन्द्रियर�
 
 मन-बुद्धि और इन्द्रियरूप सप्त होताओंका, यज्ञ तथा मन-इन्द्रिय-संवादका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ ब्राह्मण दंपतिगळ संवादवन्नु मुंदुवरॆसि हेळिदुदु (1-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "022 मन-बुद्धि और इन्द्रियर�
 <details><summary>Ganguli</summary>
 
 "The Brahmana said, 'In this connection is cited the ancient story, O blessed one, of what the institution is of the seven sacrificing priests.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “सुभगे! सप्तहोतृगळ विधानवु यावरीतियदु ऎन्नुवुदक्कॆ ई पुरातन इतिहासवन्नु उदाहरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,13 @@ The nose, the eye, the tongue, the skin, and the ear numbering the fifth, the mi
 "The Brahmana said, 'Not knowing the qualities (of any object) is ignorance (of that object); while knowledge of the qualities is (called) knowledge (of the object which possesses those qualities).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूगु, कण्णुगळु, नालिगॆ, चर्म, मत्तु ऐदनॆयदागि किविगळु, मनस्सु मत्तु बुद्धि ई एळु प्रत्येक होताररु.
+
+सूक्ष्म शरीरदल्लिरुव इवुगळु परस्पररन्नु नोडुवुदिल्ल. शोभने! ई सप्तहोतृगळ स्वभावगळन्नु नीनु तिळिदुको!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घ्राणश्चक्षुश्च जिह्वा च त्वक् श्रोत्रं चैव पञ्चमम्।  
@@ -96,6 +113,11 @@ The nose, the eye, the tongue, the skin, and the ear numbering the fifth, the mi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणियु हेळिदळु: “सूक्ष्मशरीरदल्लिरुव इवुगळु अन्योन्यरन्नु हेगॆ नोडुवुदिल्ल? भगवन्! विभो! इवुगळ स्वभावगळु हेगॆ ऎन्नुवुदन्नु ननगॆ हेळु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -127,6 +149,11 @@ _ब्राह्मणीने पूछा—_ भगवन्! जब स�
 These seven never succeed in apprehending or knowing the qualities of one another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “गुणगळ अज्ञानवे अज्ञानवु. गुणगळन्नु तिळिदुकॊळ्ळुवुदे अर्थमाडिकॊळ्ळुवुदु. आदरॆ ई सप्त होतृगळु परस्परर गुणगळन्नु ऎंदू तिळियलारवु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणाज्ञानमविज्ञानं गुणज्ञानमभिज्ञता ।  
@@ -152,6 +179,11 @@ _ब्राह्मणने कहा—_ प्रिये! (यहाँ 
 The tongue, the eye, the ear too, the skin, the mind, and the understanding, do not succeed in apprehending smells.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नालिगॆ, कण्णुगळु, किविगळु, चर्म, मनस्सु मत्तु बुद्धिगळु वासनॆगळन्नु अर्थमाडिकॊळ्ळुवुदिल्ल. आदरॆ मूगु वासनॆगळन्नु अर्थमाडिकॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जिह्वा चक्षुस्तथा श्रोत्रं वाङ्‌मनो बुद्धिरेव च।  
@@ -175,6 +207,11 @@ The tongue, the eye, the ear too, the skin, the mind, and the understanding, do 
 <details><summary>Ganguli</summary>
 
 It is the nose alone that apprehends them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मूगु, कण्णुगळु, किविगळु, चर्म, मनस्सु, मत्तु बुद्धिगळु रुचियन्नु अर्थमाडिकॊळ्ळलारवु. आदरॆ नालिगॆगॆ अदु अर्थवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -208,6 +245,11 @@ It is the nose alone that apprehends them.
 The nose, the tongue, the ear also, the skin, the mind, and the understanding, never succeed in apprehending colours. It is the eye alone that apprehends them. The nose, the tongue, the eye too, the ear, the understanding, and the mind, never succeed in apprehending sensations of touch It is the skin alone that apprehends them. The nose, the tongue, the eye, the skin, the mind, and the understanding, never succeed in apprehending sounds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूगु, नालिगॆ, किविगळु, चर्म, मनस्सु मत्तु बुद्धिगळु रूपवन्नु तिळिदुकॊळ्ळलारवु. आदरॆ कण्णुगळिगॆ रूपवु काणिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घ्राणं जिह्वा तथा श्रोत्रं वाङ्‌मनो बुद्धिरेव च।  
@@ -227,6 +269,11 @@ The nose, the tongue, the ear also, the skin, the mind, and the understanding, n
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूगु, नालिगॆ, कण्णुगळु, किविगळु, बुद्धि मत्तु मनस्सुगळु स्पर्शवन्नु तिळियलारवु. आदरॆ चर्मक्कॆ स्पर्शवु तिळियुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -251,6 +298,11 @@ The nose, the tongue, the ear also, the skin, the mind, and the understanding, n
 <details><summary>Ganguli</summary>
 
 It is the ear alone that apprehends them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मूगु, नालिगॆ, कण्णु, चर्म, मनस्सु मत्तु बुद्धिगळिगॆ शब्धवु तिळियलारदु. आदरॆ किविगळिगॆ शब्धवु तिळियुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -278,6 +330,11 @@ It is the ear alone that apprehends them.
 The nose, the tongue, the eye, the skin, the ear, and the understanding never succeed in apprehending doubt. It is the mind that apprehends it. The nose, the tongue, the eye, the skin, the ear, and the mind, never succeed in apprehending determination (certainty in respect of knowledge).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूगु, नालिगॆ, कण्णुगळु, चर्म, किविगळु मत्तु बुद्धि इवु संशयपडलारवु. आदरॆ मनस्सु संदेहपडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घ्राणं जिह्वा च चक्षुश्च त्वक् श्रोत्रं बुद्धिरेव च।  
@@ -303,6 +360,11 @@ The nose, the tongue, the eye, the skin, the ear, and the understanding never su
 It is the understanding alone that apprehends it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूगु, नालिगॆ, कण्णुगळु, चर्म, किवि, मत्तु मनस्सु कूड निश्चयमाडलारवु. बुद्धि मात्र निश्चयिसबल्लदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घ्राणं जिह्वा च चक्षुश्च त्वक् श्रोत्रं मन एव च।  
@@ -322,6 +384,11 @@ It is the understanding alone that apprehends it.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भामिनि! इदक्कॆ संबंधिसिदंतॆ इंद्रियगळ मत्तु मनस्सिन पुरातन संवादवन्नु इतिहासरूपदल्लि उदाहरिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +426,13 @@ In this connection, is cited, O beautiful lady, this ancient narrative of a disc
 "Hearing these words, the Senses said, 'Even this would be true as thou thinkest in this matter, if, indeed, thou couldst enjoy pleasures without either ourselves or our objects. What thou thinkest, would be true, if, when we are extinct, there be gratification and support of life, and a continuation of thy enjoyments, or, if, when we are absorbed and objects are existing, thou canst have thy enjoyments by thy desire alone, as truly as thou hast them with our aid.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनस्सु हेळितु: “नानिल्लदे मूगु मूसलारदु. नालिगॆयु रुचियन्नु तिळियलारदु. कण्णुगळु रूपवन्नु नोडलारवु. चर्मवु स्पर्शवन्नु तिळियलारदु.
+
+नानिल्लदे किविगळु शब्धवन्नु तिळियलारवु. आदुदरिंद नाने सर्वभूतगळल्लि मॊदलिग मत्तु सनातन.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाघ्राति मामृते घ्राणं रसं जिह्वा न वेत्ति च।  
@@ -381,6 +455,11 @@ _एक बार मनने इन्द्रियोंसे कहा—
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नानिल्लदे इंद्रियगळु – शून्य मनॆगळंतॆ मत्तु आरिहोद अग्नियंतॆ – ऎंदू प्रकाशिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अगाराणीव शून्यानि शान्तार्चिष इवाग्नयः।  
@@ -400,6 +479,11 @@ _एक बार मनने इन्द्रियोंसे कहा—
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळ मूलक प्रयत्निसिदरू सर्वजंतुगळु नानिल्लदिद्दरॆ हसियाद अथवा लॊड्डाद कट्टिगॆगळंतॆ विषयानुभववन्नु हॊंदलाररु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +513,11 @@ _एक बार मनने इन्द्रियोंसे कहा—
 <details><summary>Ganguli</summary>
 
 If, again, thou deemest thy power over our objects to be always complete, do thou then seize colour by the nose, and taste by the eye.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळु हेळिदवु: “ऒंदुवेळॆ नाविल्लदे इद्दरू नीनु विषयगळन्नु भोगिसबल्लॆयादरॆ नीनु एनन्नु भाविसिरुवॆयो मत्तु हेळुत्तिरुवॆयो अदु सत्यवे सरि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -462,6 +551,11 @@ _यह सुनकर इन्द्रियोंने कहा—_ म�
 Do thou also take smell by the ear, and sensations of touch by the tongue. Do thou also take sounds by the skin, and likewise touch by the understanding. They that are powerful do not own the dominion of any rules.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नावु लयहॊंदिदनंतरवू नीनु प्राणधारणॆमाडिकॊंडु भोगगळन्नु भोगिसुत्तीयॆ मत्तु रसगळन्नु आनंदिसुत्तीयॆ ऎंदादरॆ नीनु तिळिदंतॆये सरि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यस्मासु प्रलीनेषु तर्पणं प्राणधारणम्।  
@@ -485,6 +579,13 @@ Do thou also take smell by the ear, and sensations of touch by the tongue. Do th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा नावु लीनवाद नंतर इरुव विषय-भोगगळन्नु संकल्पमात्रदिंदले नीनु भोगिसबल्लॆयादरॆ नीनु भाविसिरुवुदु सत्यवादीतु.
+
+नमगॆ संबंधिसिद विषयगळल्लि निनगॆ नित्यवू सिद्धियिदॆ ऎंदु नीनु तिळिदिरुवॆयादरॆ मूगिनिंद रूपवन्नु नोडु, कण्णिनिंद रसवन्नु आस्वादिसु, किविगळिंद वासनॆयन्नु मूसु, नालिगॆयिंद निश्चयिसु, चर्मदिंद शब्धवन्नु केळु मत्तु बुद्धियिंद स्पर्शिसु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -513,6 +614,11 @@ Do thou also take smell by the ear, and sensations of touch by the tongue. Do th
 <details><summary>Ganguli</summary>
 
 Rules exist for those only that are weak. Do thou seize enjoyments unenjoyed before; it behoves thee not to enjoy what has been tasted before (by others).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बलवंतरिगॆ नियमगळिल्ल. नियमगळु दुर्बलरिगॆ मात्र. अपूर्ववाद भोगगळन्नु भोगिसु. आदरॆ नावु भोगिसिद नंतर उळिद उच्चिष्टवन्नु भोगिसबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -547,6 +653,11 @@ Rules exist for those only that are weak. Do thou seize enjoyments unenjoyed bef
 As a disciple repairs to a preceptor for the sake of (acquiring) the Srutis, and then, having acquired the Srutis, dwells on their import (by obeying their injunctions), even so dost thou regard as thine those objects which are shown by us, past or future, in sleep or in wakefulness. Of creatures, again, that are of little intelligence, when their mind becomes distracted and cheerless, life is seen to be upheld upon our objects discharging their functions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिष्यनु हेगॆ श्रुतिगळ अर्थवन्नु तिळियलु गुरुविन बळिहोगि अवुगळ अर्थवन्नु तिळिदु श्रुतिगळ अर्थदल्लिये तल्लीननागुवंतॆ नीनु ई हिंदॆ अथवा मुंदॆ नम्मिंद तोरिसल्पट्ट/तोरिसल्पडुव विषयगळन्नु स्वप्न मत्तु जागृतावस्थॆगळल्लि नीने नोडिदुदॆंदु अभिमानपट्टुकॊळ्ळुत्तिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा हि शिष्यः शास्तारं श्रुत्यर्थमभिधावति।  
@@ -577,6 +688,11 @@ As a disciple repairs to a preceptor for the sake of (acquiring) the Srutis, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनस्से इल्लद अल्पबुद्धिय प्राणिगळू कूड नमगागिये प्राणधारणॆ माडिकॊंडु कार्य निर्वहिसुवुदु काणुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैमनस्यं गतानां च जन्तूनामल्पचेतसाम्।  
@@ -602,6 +718,11 @@ As a disciple repairs to a preceptor for the sake of (acquiring) the Srutis, and
 It is seen also that a creature, after having formed even innumerable purposes and indulged in dreams, when afflicted by the desire to enjoy, runs to objects of sense at once. One entering upon enjoyments depending on mental purposes alone and unconnected with actual objects of sense, always meets with death upon the exhaustion of the life-breaths, like an enkindled fire upon the exhaustion of fuel.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनेक संकल्पगळन्नु हॊंदिद्दरू स्वप्नावस्थॆयल्लिद्दरू आ प्राणिगळु भोगद पीडॆगॊळगागि विषयगळ कडॆगे ओडुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहूनपि हि संकल्पान् मत्वा स्वप्नानुपास्य च।  
@@ -623,6 +744,11 @@ It is seen also that a creature, after having formed even innumerable purposes a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विषय भोगद संकल्पद बंधनक्कॆ ऒळगागि मनस्सु द्वारविल्लद मनॆयंतिरुव देहवन्नु प्रवेशिसि उपभोगिसुत्तदॆ. इंधनवु मुगिदुहोद नंतर उरियुत्तिरुव बॆंकियु हेगो हागॆ प्राणहोदकूडले अदु शाश्वत शांतियन्नु हॊंदुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -664,6 +790,11 @@ True it is that we have connections with our respective attributes; true it is, 
 [^g14_14_22_5_n3]: Both mental purposes and dreams having failed to gratify him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नम्म नम्म गुणगळिगॆ तक्कंतॆ नावु विषयगळ संगमाडलु बयसुत्तिरबहुदु. अन्योन्यर गुणगळन्नु तिळियलु बयसदे इरबहुदु. आदरॆ नाविल्लदे निनगॆ अनुभववु दॊरॆयलारदु. हागॆये नीनिल्लदे नावू कूड हर्षगॊळ्ळलारॆवु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामं तु नः स्वेषु गुणेषु सङ्गः  
@@ -675,6 +806,11 @@ True it is that we have connections with our respective attributes; true it is, 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भले ही हमलोगोंकी अपने-अपने गुणोंके प्रति आसक्ति हो और भले ही हम परस्पर एक-दूसरेके गुणोंको न जान सकें; किंतु यह बात सत्य है कि आप हमारी सहायताके बिना किसी भी विषयका अनुभव नहीं कर सकते। आपके बिना तो हमें केवल हर्षसे ही वंचित होना पड़ता है॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अनुगीतायां ब्राह्मणगीता ऎन्नुव इप्पत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

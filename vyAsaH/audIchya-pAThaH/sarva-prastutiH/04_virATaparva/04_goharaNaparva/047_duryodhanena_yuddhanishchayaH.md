@@ -14,6 +14,11 @@ title_full = "047 दुर्योधनके द्वारा युद्
 
 दुर्योधनके द्वारा युद्धका निश्चय तथा कर्णकी उक्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुर्योधननु भीष्म-द्रोण-कृपरन्नुद्देशिसि हदिमूरनॆय वर्षवु मुगियुवुदर ऒळगे पांडवरु काणिसिकॊंडिरुवुदरिंद ऒप्पंदद प्रकार अवरु इन्नू हन्नॆरडु वर्ष वनक्कॆ होगबेकॆंदू (1-6), अर्जुननु बंदिद्दानॆंदु यारू हिंदॆ तिरुगबेकागिल्लवॆंदू (7-15), अर्जुनन मेलॆ अति प्रीतियिरुव द्रोणरन्नु बिट्टु युद्धनीतियन्नु माडबेकॆंदु (16-31) हेळुवुदु.
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "047 दुर्योधनके द्वारा युद्
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'King Duryodhana then, on the field of battle said unto Bhishma, and unto Drona--that tiger among warriors, and unto Kripa--that mighty car-warrior, these words, 'Both myself and Kama had said this unto the preceptors I refer to the subject again, for I am not satisfied with having said it once.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “बळिक राज दुर्योधननु युद्धरंगदल्लि भीष्मनिगू रथिकश्रेष्ठ द्रोणनिगू सुमहारथ कृपनिगू हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ई विषयवन्नु अचार्यनिगॆ नानू कर्णनू अनेकसल हेळिद्देवॆ. अदन्नु हेळि तृप्तनागदे मत्तॆ हेळुत्तिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -89,6 +104,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Even this was the pledge of the sons of Pandu that if defeated (at dice) they would reside to our knowledge in countries and woods for twelve years, and one more year unknown to us. That thirteenth year, instead of being over, is yet running.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु जूजिनल्लि सोतरॆ हन्नॆरडु वर्ष काडिनल्लियू ऒंदु वर्ष अज्ञातरागि यावुदादरू देशदल्लियू वासमाडतक्कद्दु – इदे अल्लवे नम्म पण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पराभूतैर्हि वस्तव्यं तैश्च द्वादश वत्सरान्।  
@@ -112,6 +132,11 @@ Even this was the pledge of the sons of Pandu that if defeated (at dice) they wo
 <details><summary>Ganguli</summary>
 
 Vibhatsu, therefore, who is still to live undiscovered hath appeared before us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर अज्ञातवासद हदिमूरनॆय वर्ष मुगिदिल्ल; इन्नू नडॆयुत्तिदॆ. आदरॆ अर्जुननु नम्मॆदुरु बंदिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -139,6 +164,11 @@ Vibhatsu, therefore, who is still to live undiscovered hath appeared before us.
 And if Vibhatsu hath come before the term of exile is at end, the Pandavas shall have to pass another twelve years in the woods. Whether it is due to forgetfulness (on their part) induced by desire of dominion, or whether it is a mistake of ours, it behoveth Bhishma to calculate the shortness or excess (of the promised period). When an object of desire may or may not be attained, a doubt necessarily attaches to one of the alternatives, and what is decided in one way often ends differently. Even moralists are puzzled in judging of their own acts. As regards ourselves, we have come hither to fight with the Matsyas and to seize their kine stationed towards the north.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अज्ञातवास मुगियदिरुवाग अर्जुननु बंदिद्द पक्षदल्लि पांडवरु मत्तॆ हन्नॆरडु वर्ष काडिनल्लि वासमाडबेकागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिवृत्ते तु निर्वासे यदि बीभत्सुरागतः।  
@@ -158,6 +188,11 @@ And if Vibhatsu hath come before the term of exile is at end, the Pandavas shall
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु राज्य लोभदिंद अवधियन्नु मरॆतिद्दारॆयो अथवा नमगे भ्रांतियुंटागिदॆयो अवर अवधिय हॆच्चु कडिमॆगळन्नु लॆक्कहाकि तिळिसलु भीष्मरु समर्थरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -189,6 +224,11 @@ And if Vibhatsu hath come before the term of exile is at end, the Pandavas shall
 If, meanwhile, it is Arjuna that hath come, what fault can attach to us?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विषयक्कॆ ऎरडु मुखगळिरुवल्लि यावुदु सरियॆंबुदर बग्गॆ यावागलू संशयवुंटागुत्तदॆ. ऒंदु रीतियल्लि चिंतितवाद विषयवु कॆलवॊम्मॆ मत्तॊंदु रीतियल्लि परिणमिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थानां च पुनर्द्वैधे नित्यं भवति संशयः।  
@@ -213,6 +253,11 @@ If, meanwhile, it is Arjuna that hath come, what fault can attach to us?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मत्स्यसेनॆयॊडनॆ होराडुत्ता उत्तरनन्नु निरीक्षिसुत्तिद्द नम्मल्लि यारुतानॆ अर्जुननु बंदनॆंदु बॆन्नुतिरुगिसियारु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +291,11 @@ We have come hither to fight against the Matsyas on behalf of the Trigartas;
 and as numerous were the acts represented unto us of the oppressions committed by the Matsyas. it was for this that we promised aid to the Trigartas who were overcome with fear. And it was agreed between us that they should first seize, on the afternoon of the seventh lunar day, the enormous wealth of kine that the Matsyas have, and that we should, at sunrise of the eighteen day of the moon, seize these kine when the king of the Matsyas would be pursuing those first seized. It may be that the Trigartas are now bringing a way the kine, or being defeated, are coming towards us for negotiating with the king of the Matsyas. Or, it may be, that having driven the Trigartas off, the king of the Matsyas, at the head of this people and his whole army of fierce warriors, appeareth on the scene and advanceth to make night-attacks upon us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+त्रिगर्तरिगागि मत्स्यरॊंदिगॆ युद्धमाडलु नावु इल्लिगॆ बंदॆवु. मत्स्यरु माडिद कॆडकुगळन्नु त्रिगर्तरु नमगॆ बहुवागि हेळुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिगर्तानां वयं हेतोर्मत्स्यान् योद्‌धुमिहागताः।  
@@ -275,6 +325,11 @@ and as numerous were the acts represented unto us of the oppressions committed b
 <details><summary>Ganguli</summary>
 
 It may be that some one leader among them, endued with mighty energy, is advancing for vanquishing us, or, it may be that the king himself of the Matsyas is come.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भयग्रस्तराद अवरिगॆ नावु नॆरविन भरवसॆ कॊट्टॆवु.  मॊदलु अवरु मत्स्यर दॊड्ड गोधनवन्नु सप्तमियंदु अपराह्णदल्लि हिडियतक्कद्दॆंदू नावु अष्टमियंदु सूर्योदयद हॊत्तिगॆ इन्नष्टु गोधनवन्नु हिडियतक्कद्दॆंदू अवरिगू नमगू ऒप्पंदवागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -328,6 +383,11 @@ It may be that some one leader among them, endued with mighty energy, is advanci
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरिगॆ गोवुगळु सिक्कदिरबहुदु अथवा अवरु सोतिद्दरॆ नम्मन्नु वंचिसि मत्स्यराजनॊडनॆ संधि माडिकॊंडिरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वा गाश्चानयिष्यन्ति यदि वा स्युः पराजिताः।  
@@ -353,6 +413,11 @@ It may be that some one leader among them, endued with mighty energy, is advanci
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा मत्स्यनु जानपदरॊडनॆ सेरि अवरन्नोडिसि ऎल्ल सेनॆय सहित नम्मॊडनॆ युद्ध माडलु बंदिरबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -387,6 +452,11 @@ It may be that some one leader among them, endued with mighty energy, is advanci
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरल्लि यारो ऒब्ब महापराक्रमशालि मॊदलु नम्मन्नु जयिसलु इल्लिगॆ बंदिद्दानॆ. अथवा स्वयं मत्स्यराजने इरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामेव महावीर्यः कश्चिदेष पुरःसरः।  
@@ -415,6 +485,11 @@ It may be that some one leader among them, endued with mighty energy, is advanci
 <details><summary>Ganguli</summary>
 
 But be it the king of the Matsyas or Vibhatsu, we must all fight him. Even this hath been our pledge.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बंदिरुववनु मत्स्यराजने आगिरलि अथवा अर्जुनने आगिरलि, नावॆल्लरू अवनॊडनॆ होराडबेकॆंबुदु नावु माडिकॊंडिरुव ऒप्पंद.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -449,6 +524,13 @@ But be it the king of the Matsyas or Vibhatsu, we must all fight him. Even this 
 Why are all these of foremost car-warriors,--Bhishma and Drona and Kripa and Vikarna and Drona's son,--now sitting on their cars, panic-stricken? At present there is nothing better than fighting. Therefore, make up your minds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्म, द्रोण, कृप, विकर्ण, अश्वत्थाम - ई रथिक श्रेष्ठरु एतक्कॆ रथगळल्लि सुम्मनॆ निंतुबिट्टिद्दारॆ?
+
+ऎल्ल महारथरू ईग संभ्रांतचित्तरागिद्दारॆ. युद्धक्किंत श्रेयस्करवादुदु बेरॆयिल्ल. आद्दरिंद नावॆल्लरू मनस्सन्नु गट्टि माडिकॊळ्ळोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ कस्मात् स्थिता ह्येते रथेषु रथसत्तमाः।  
@@ -481,6 +563,11 @@ Why are all these of foremost car-warriors,--Bhishma and Drona and Kripa and Vik
 If, for the cattle we have seized, an encounter takes place with the divine wielder himself of the thunderbolt or even with Yama, who is there that will be liable to reach Hastinapura?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि देवेंद्रनागली यमनागली गोधनवन्नु नम्मिंद कित्तुकॊंडरॆ यारुतानॆ हस्तिनापुरक्कॆ ओडिहोगुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आच्छिन्ने गोधनेऽस्माकमपि देवेन वज्रिणा।  
@@ -509,6 +596,11 @@ If, for the cattle we have seized, an encounter takes place with the divine wiel
 <details><summary>Ganguli</summary>
 
 Pierced by the shafts (of the foe), how will the foot-soldiers, in flying through the deep forest with their backs on the field, escape with life, when escape for the cavalry is doubtful?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अश्वसेनॆयु तप्पिसिकॊळ्ळुवुदु संशयास्पदवागिरुवाग बाणगळु हिंदिनिंद इरियुत्तिरलु भग्नवाद पदातिगॆ यारुतानॆ दट्टवाद काडिनल्लि होगि बदुकियारु? आचार्यनन्नु हिंदिक्कि युद्धनीतियन्नु रूपिसतक्कद्दु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -571,6 +663,11 @@ Hearing these words of Duryodhana, Karna said, 'Disregarding the preceptor, make
 I see that his affection for Arjuna is very great. Seeing him only coming, he chanteth his praises. Make ye such arrangements that our troops may not break. Everything is in confusion for Drona's having only heard the neigh of (Arjuna's) steeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु आ पांडवर अभिप्रायवन्नु बल्लवनागिद्दु नमगॆ हॆदरिकॆयुंटुमाडुत्तिद्दानॆ. अर्जुनन मेलॆ अवनिगॆ मिगिलाद प्रीतियिरुवुदु ननगॆ गॊत्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानाति हि मतं तेषामतस्त्रासयतीह नः।  
@@ -596,6 +693,11 @@ I see that his affection for Arjuna is very great. Seeing him only coming, he ch
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ अर्जुननु बरुत्तिरुवुदन्नु नोडिये अवनु हॊगळतॊडगुत्तानॆ. सैन्य भग्नवागदंतॆ युद्धनीतियन्नु रूपिसतक्कद्दु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा हि दृष्ट्वा बीभत्सुमुपायान्तं प्रशंसति।  
@@ -620,6 +722,11 @@ I see that his affection for Arjuna is very great. Seeing him only coming, he ch
 <details><summary>Ganguli</summary>
 
 Make ye such arrangements that these troops, come to a distant land in this hot season and in the midst of this mighty forest, may not fall into confusion and be subjugated by the foe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई बेसगॆय महारण्यदल्लि स्वदेशदल्लिन सेनॆ शत्रुवशवागि गाबरिगॊळ्ळदंतॆ युद्धनीतियन्नु रूपिसतक्कद्दु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -685,6 +792,11 @@ Make ye such arrangements that these troops, come to a distant land in this hot 
 The Pandavas are always the special favourites of the preceptor.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुदुरॆगळ कॆनॆतवन्नु केळिये वैरिय विषदल्लि ऎंथ हॊगळिकॆ! निंतिरलि अथवा ओडुत्तिरलि, कुदुरॆगळु यावागलू कॆनॆयुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वानां ह्रेषितं श्रुत्वा कः प्रशंसापरो भवेत्।  
@@ -719,6 +831,13 @@ The selfish Pandavas have stationed Drona amongst us. Indeed, he betrayeth himse
 All this (on Drona's part), therefore, is due only to either the desire of doing good to Arjuna or to his wrath and hatred towards us. Preceptors are wise, and sinless, and very kind to all creatures. They, however, should never be consulted at times of peril.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गाळि यावागलू बीसुत्तदॆ. इंद्र यावागलू मळॆगरॆयुत्तानॆ. अंतॆये मोडगळ मॊळगु मेलिंद मेलॆ केळि बरुत्तदॆ.
+
+इवुगळल्लि पार्थनदेनु कॆलस? एतक्कागि अवनन्नु हॊगळबेकु? इदॆल्ल केवल अर्जुनन मेलिन प्रीतियिंदागि अथवा नम्म मेलिन द्वेष इल्लवॆ कोपदिंद अष्टॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदा च वायवो वान्ति नित्यं वर्षति वासवः।  
@@ -751,6 +870,11 @@ All this (on Drona's part), therefore, is due only to either the desire of doing
 It is in luxurious palaces, and assemblies and pleasure-gardens, that learned men, capable of making speeches, seem to be in their place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आचार्यरु करुणाळुगळु, ज्ञानिगळु. मुंबरुव अपायगळन्नु काणुववरु. महाभय ऒदगिरुवाग अवरन्नॆंदू केळबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचार्या वै कारुणिकाः प्राज्ञाश्चापापदर्शिनः।  
@@ -776,6 +900,11 @@ It is in luxurious palaces, and assemblies and pleasure-gardens, that learned me
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पंडितरु सुंदरवाद अरमनॆगळल्लि गोष्ठिगळल्लि मत्तु शालॆगळल्लि विचित्रवाद कथॆगळन्नु हेळुत्ता इद्दरॆ शोभिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रासादेषु विचित्रेषु गोष्ठीषूपवनेषु च।  
@@ -799,6 +928,11 @@ It is in luxurious palaces, and assemblies and pleasure-gardens, that learned me
 <details><summary>Ganguli</summary>
 
 Performing many wonderful things, in the assembly, it is there that learned men find their place, or even there where sacrificial utensils and their proper placing and washing are needed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पंडितरु बहळ आश्चर्यकरवाद विषयगळन्नु हेळुत्ता जनर सभॆयल्लि बिल्लिगॆ बाणवन्नु सरियागि सेरिसुवल्लि शोभिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -827,6 +961,11 @@ Performing many wonderful things, in the assembly, it is there that learned men 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पंडितरु इतरर दोषगळन्नु पत्तॆ हच्चुवल्लि, मनुष्य स्वभाववन्नु अरियुवल्लि, अन्नसंस्कार दोषगळन्नु कंडुहिडियुवल्लि शोभिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -860,6 +999,11 @@ Performing many wonderful things, in the assembly, it is there that learned men 
 In a knowledge of the lapses of others, in studying the characters of men, in the science of horses and elephants and cars, in treating the diseases of asses and camels and goats and sheeps and kine, in planning buildings and gateways, and in pointing out the defects of food and drink, the learned are truly in their own sphere.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अन्यर गुणगळन्नु हॊगळुव पंडितरन्नु अलक्षिसि, वैरियन्नु वधिसुवंतह युद्धनीतियन्नु रूपिसतक्कद्दु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पण्डितान् पृष्ठतः कृत्वा परेषां गुणवादिनः।  
@@ -885,6 +1029,11 @@ In a knowledge of the lapses of others, in studying the characters of men, in th
 Disregarding learned men that extol the heroism of the foe, make ye such arrangements that the foe may be destroyed. Placing the kine securely, array the troops in order of battle. Place guards in proper places so that we may fight the foe.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोवुगळन्नु सुरक्षितवागि इरिसतक्कद्दु. सेनॆ बेग व्यूहगॊळ्ळलि. शत्रुगळॊडनॆ नावु होराडुव ऎडॆगळल्लि कावलुदळद व्यवस्थॆ माडतक्कद्दु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गावश्च सम्प्रतिष्ठाप्य सेनां व्यूह्य समन्ततः।  
@@ -894,6 +1043,11 @@ Disregarding learned men that extol the heroism of the foe, make ye such arrange
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘गौओंको बीचमें खड़ी करके उनके चारों ओर सेनाका व्यूह बना लिया जाय तथा सब ओरसे रक्षाकी ऐसी व्यवस्था कर ली जाय, जिससे हम शत्रुओंके साथ युद्ध कर सकें’॥३४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि उत्तरगोग्रहदल्लि दुर्योधनवाक्यदल्लि नल्वत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

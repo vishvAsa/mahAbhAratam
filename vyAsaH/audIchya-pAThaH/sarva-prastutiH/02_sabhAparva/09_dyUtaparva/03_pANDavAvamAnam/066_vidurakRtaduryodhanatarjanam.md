@@ -18,6 +18,11 @@ title_full = "066 विदुरका दुर्योधनको फटक
 
 विदुरका दुर्योधनको फटकारना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रौपदियन्नु करॆदुकॊंडु बा ऎंदु दुर्योधननु विदुरनिगॆ हेळलु विदुरनु अवनिगॆ ऎच्चरिसुव मातुगळन्नाडुवुदु (1-12).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "066 विदुरका दुर्योधनको फटक
 <details><summary>Ganguli</summary>
 
 Duryodhana said,--'Come, Kshatta, bring hither Draupadi the dear and loved wife of the Pandavas. Let her sweep the chambers, force her thereto, and let the unfortunate one stay where our serving-women are.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “क्षत्त! इल्लि बा! पांडवरु गौरविसुव प्रिय भार्यॆ द्रौपदियन्नु करॆदुकॊंडु बा! तक्षणवे अवळु नम्म इतर दासियरॊंदिगॆ मनॆयन्नु गुडिसलि मत्तु इतर कॆलसगळन्नु माडलि. अदन्नु नोडलु एनु संतोष!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +87,11 @@ _दुर्योधन बोला—_ विदुर! यहाँ आओ�
 <details><summary>Ganguli</summary>
 
 "Vidura said,--'Dost thou not know, O wretch, that by uttering such harsh words thou art tying thyself with cords? Dost thou not understand that thou art hanging on the edge of a precipice? Dost thou not know that being a deer thou provokest so many tigers to rage?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “निन्नंथवरिंद नडॆयबारद्दुदु नडॆदुहोगुत्तदॆ. मूढ! पाशवन्नु सुत्तिहाकिकॊळ्ळुत्तिद्दीयॆ ऎन्नुवुदु निनगॆ तिळियुत्तिल्ल. सिट्टाद हुलिय मेलॆ बीळुव जिंकॆयंतॆ नीनु तिळियदे प्रपातदल्लि नेताडुत्तिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -123,6 +138,11 @@ _विदुर बोले—_ ओ मूर्ख! तेरे-जैसे
 Snakes of deadly venom, provoked to ire, are on thy head! Wretch, do not further provoke them lest thou goest to the region of Yama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाविषदिंद तुंबिद विषसर्पगळन्नु तलॆयमेलॆ हॊत्तिद्दीयॆ. मंदात्म! अवरन्नु इन्नू सिट्टिगॆब्बिसबेड. नीनु यमक्षयक्कॆ होगुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आशीविषास्ते शिरसि पूर्णकोपा महाविषाः।  
@@ -146,6 +166,11 @@ Snakes of deadly venom, provoked to ire, are on thy head! Wretch, do not further
 <details><summary>Ganguli</summary>
 
 In my judgement, slavery does not attach to Krishna, in as much as she was staked by the King after he had lost himself and ceased to be his own master.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! तन्न मेलिन ऒडॆतनवन्नु कळॆदुकॊंड नंतरवे राजनु अवळन्नु पडवागिट्टिदुदरिंद कृष्णॆयु इन्नू दासियागिल्ल ऎन्नुवुदु नन्न अभिप्राय.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -179,6 +204,11 @@ In my judgement, slavery does not attach to Krishna, in as much as she was stake
 <details><summary>Ganguli</summary>
 
 Like the bamboo that beareth fruit only when it is about to die, the son of Dhritarashtra winneth this treasure at play. Intoxicated, he perceiveth nor in these his last moments that dice bring about enmity and frightful terrors. No man should utter harsh speeches and pierce the hearts of the others. No man should subjugate his enemies by dice and such other foul means. No one should utter such words as are disapproved by the Vedas and lead to hell and annoy others. Some one uttereth from his lips words that are harsh. Stung by them another burneth day and night. These words pierce the very heart of another. The learned, therefore, should never utter them, pointing them at others. A goat had once swallowed a hook, and when it was pierced with it, the hunter placing the head of the animal on the ground tore its throat frightfully in drawing it out. Therefore, O Duryodhana, swallow not the wealth of the Pandavas. Make them not thy enemies. The sons of Pritha never use words such as these.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्नन्ने नाशपडिसुव बिदिरु हेगॆ हूवन्नु नीडुत्तदॆयो हागॆ राज धृतराष्ट्र पुत्रनु फलवन्नु नीडुत्तिद्दानॆ. यमांतकालवन्नु प्राप्ति हॊंदिद इवनिगॆ द्यूतवु महाभयंकर वैरक्कॆ दारिमाडिकॊडुत्तदॆ ऎन्नुवुदन्नु तिळिदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -215,6 +245,11 @@ Like the bamboo that beareth fruit only when it is about to die, the son of Dhri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆट्टद्दन्नु माडबेड, कॆट्टद्दन्नु मातनाडबेड. एनू इल्लदवनिंद ऎल्लवन्नू कसियबेड. घायगॊंडिरुववनिगॆ एनन्नु हेळिदरॆ इन्नॊब्बरिगॆ दुःखवन्नुंटुमाडुत्तदॆयो अंथह मातुगळन्नाडबेड.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -256,6 +291,11 @@ Like the bamboo that beareth fruit only when it is about to die, the son of Dhri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बायिंद हॊरबरुव मातुगळु यारन्नु तलुपुत्तदॆयो अवनु हगलु रात्रि शोकिसुत्तानॆ. इन्नॊब्बरिगॆ नोवन्नुंटुमाडुव मातुगळन्नु पंडितरु आडुवुदे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुच्चरन्त्यतिवादाश्च वक्त्राद्  
@@ -284,6 +324,11 @@ Like the bamboo that beareth fruit only when it is about to die, the son of Dhri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कळॆदु होद खड्गवन्नु ऒंदु आडु भूमियन्नु परचि अगॆदु तॆगॆयितंतॆ. आदरॆ मुंदॆ अदे खड्गवु अदर कुत्तिगॆयन्नु कडियुव घोर साधनवायितंतॆ. आदुदरिंद पांडुपुत्ररॊंदिगॆ वैरवन्नु बगॆयबेड.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -324,6 +369,11 @@ Like the bamboo that beareth fruit only when it is about to die, the son of Dhri
 It is only low men that are like dogs who use harsh words towards all classes of people, viz., those that have retired to the woods, those leading domestic lives, those employed in ascetic devotions and those that are of great learning.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंथवरु वनेचरर मेलॆ अथवा गृहस्थरमेलॆ अथवा परिपूर्ण विध्यावंतराद तपस्विगळ मेलॆ ऒळ्ळॆयदन्नागली कॆट्टद्दन्नागली मातनाडुवुदिल्ल. आदरॆ अवरु नायिगळंतॆ सदा बॊगळुत्तिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न किंचिदित्थं प्रवदन्ति पार्था  
@@ -361,6 +411,11 @@ It is only low men that are like dogs who use harsh words towards all classes of
 <details><summary>Ganguli</summary>
 
 Alas! the son of Dhritarashtra knoweth not that dishonesty is one of the frightful doors of hell. Alas! many of the Kurus with Dussasana amongst them have followed him in the path of dishonesty in the matter of this play at dice. Even gourds may sink and stones may float, and boats also may always sink in water, still this foolish king, the son of Dhritarashtra, listeneth not to my words that are even as regimen unto him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्र पुत्र! इदॊंदु घोर नरकद कडॆ तॆरॆयुव द्वार ऎंदु निनगॆ तिळिदिल्ल. ई द्यूतदॊंदिगॆ अल्लिगॆ निन्नन्नु दुःशासनन सहित अल्लि इन्नू बहळष्टु कुरुगळु हिंबालिसुवरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -404,6 +459,11 @@ Alas! the son of Dhritarashtra knoweth not that dishonesty is one of the frightf
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मूढ राज धृतराष्ट्रन पुत्रनु पद्यरूपद नन्न ई मातुगळन्नु केळदिद्दरॆ हलगॆगळु मुळुगुत्तवॆ मत्तु कल्लुगळु तेलुत्तवॆ. हडगुगळु समुद्रदल्लि शाश्वतवागि दारितप्पुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मज्जन्त्यलाबूनि शिलाः प्लवन्ते  
@@ -438,6 +498,11 @@ Alas! the son of Dhritarashtra knoweth not that dishonesty is one of the frightf
 Without doubt, he will be the cause of the destruction of the Kurus. When the words of wisdom spoken by friends and which are even as fit regimen are not listened to, but on the other hand temptation is on the increase, a frightful and universal destruction is sure to overtake all the Kurus."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तिळिदिरुववर मत्तु सुहृदयर पद्यरूपद मातुगळन्नु केळद मत्तु लोभवन्नु वृद्धिसुत्तिरुव इदु कुरुगळ सुदारुण, सर्वहर विनाशवन्नु तरुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तो नूनं भवितायं कुरूणां  
@@ -449,6 +514,11 @@ Without doubt, he will be the cause of the destruction of the Kurus. When the wo
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यह दुर्योधन निश्चय ही कुरुकुलका नाश करनेवाला होगा। इसके द्वारा अत्यन्त भयंकर सर्वनाशका अवसर उपस्थित होगा। यह अपने सुहृदोंका पाण्डित्यपूर्ण हितकर वचन भी नहीं सुनता; इसका लोभ बढ़ता ही जा रहा है॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि द्यूतपर्वदल्लि विदुरवाक्य ऎन्नुव ऐवत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

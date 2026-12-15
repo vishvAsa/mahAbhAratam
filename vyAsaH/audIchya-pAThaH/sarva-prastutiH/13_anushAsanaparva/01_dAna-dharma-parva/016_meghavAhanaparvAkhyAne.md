@@ -36,6 +36,11 @@ title_full = "016 उपमन्यु-श्रीकृष्ण-संवा
 "Upamanyu said, 'There was in the Krita age, O sire, a Rishi celebrated under the name of Tandi. With great devotion of heart he adored, with the aid of Yoga-meditation, the great God for ten thousand years. Listen to me as I tell thee fruit or reward he reaped of such extraordinary devotion. He succeeded in beholding Mahadeva and praised him by uttering some hymns.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! कृतयुगदल्लि तंडि ऎंदु विश्रुतनाद ऋषियिद्दनु. अवनु हत्तुसाविर वर्षगळु देवनन्नु तपिसिदनु. भक्तनिंद आराधितगॊंड शिवनु अवनिगॆ याव फलवन्नित्तनॆन्नुवुदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिरासीत् कृते तात तण्डिरित्येव विश्रुतः।  
@@ -254,6 +259,11 @@ Upon thee rests everything.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु महादेवनन्नु कंडनु. नानाविधद स्तोत्रगळिंद विभुवन्नु स्तुतिसिदनु. “पवित्ररल्लि पवित्रनु नीनु. गतिमंतर श्रेष्ठ गतियु नीनु. तेजस्सुगळल्लिये अत्युग्र तेजस्सुळ्ळवनु नीनु. तपस्विगळ परम तपस्सु नीनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पवित्राणां पवित्रस्त्वं गतिर्गतिमतां वर ॥ १२ ॥  
@@ -286,6 +296,11 @@ _तण्डिने कहा—_ सर्वश्रेष्ठ परम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विश्वावसु! हिरण्याक्ष! पुरुहूत! नमस्कृत! भूरिकल्याणद! विभो! पुरुसत्य! निनगॆ नमस्कार!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वावसुहिरण्याक्षपुरुहूतनमस्कृत ॥ १३ ॥  
@@ -316,6 +331,11 @@ _तण्डिने कहा—_ सर्वश्रेष्ठ परम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हुट्टु-सावुगळिगॆ भयपट्टु अवुगळिंद मुक्तरागलु प्रयत्निसुव यतिगळिगॆ मोक्षवन्नु दयपालिसुव विभो! सहस्रकिरण! सुखाश्रय! निनगॆ नमस्कार!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +368,11 @@ _तण्डिने कहा—_ सर्वश्रेष्ठ परम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्म, शतक्रतु, विष्णु, विश्वेदेवरु मत्तु महर्षिगळे निन्नन्नु तत्त्वतः तिळियलाररु. इन्नु नानु हेगॆ निन्नन्नु अरियबल्लॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -383,6 +408,11 @@ _तण्डिने कहा—_ सर्वश्रेष्ठ परम
 Thou art called Kala, thou art called Purusha, thou art called Brahma. Celestial Rishis conversant with the Puranas, say that thou hast three bodies viz., those pertaining to Kalas, those pertaining to Purusha and those pertaining to Brahma or the three forms namely Brahma, Vishnu and Rudra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालवु निन्निंदले हुट्टुत्तदॆ मत्तु कालवु निन्नल्लिये लीनवागुत्तदॆ. काल, पुरुष मत्तु ब्रह्म ई मूरु हॆसरुगळू निन्नवे आगिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालाख्यः पुरुषाख्यश्च ब्रह्माख्यश्च त्वमेव हि।  
@@ -413,6 +443,11 @@ Thou art called Kala, thou art called Purusha, thou art called Brahma. Celestial
 Thou art Adhi-Purusha, (occupying the physical flame from head to foot) thou art Adhyatma, thou art Adhibhuta, and Adhi-Daivata, thou art Adhi-loka, Adhi-Vijnanam and Adhi-Yajna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुराणज्ञ सुरर्षिगळु निन्नन्नु ई मूरु – काल, पुरुष मत्त ब्रह्म – निन्नवे शरीरगळॆंदु हेळुत्तारॆ. अधिपौरुष, आध्यात्म, अधिभूत, अधिदैवत, अधिलोक, अधिविज्ञान, अधियज्ञ इवॆल्लवू नीने आगिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधिपौरुषमध्यात्ममधिभूताधिदैवतम् ।  
@@ -437,6 +472,11 @@ Thou art Adhi-Purusha, (occupying the physical flame from head to foot) thou art
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळिगू तिळियलु कष्टकरवाद निन्नन्नु देहस्थनागिरुव आत्मनॆंदु तिळिद विद्वांसरु निर्मुक्तरागि अनामय परम भाववन्नु हॊंदुत्तारॆ,
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -463,6 +503,11 @@ Thou art Adhi-Purusha, (occupying the physical flame from head to foot) thou art
 Men of wisdom, when they succeed in knowing thee that residest in themselves and that art incapable of being known by the very gods, become freed from all bonds and pass into a state of existence that transcends all sorrow.
 
 They that do not wish to know thee, O thou of great puissance, have to undergo innumerable births and deaths. Thou art the door of heaven and of Emancipation. Thou art he that projectest all beings into existence and withdrawest them again into thyself. Thou art the great giver. Thou art heaven, thou art Emancipation, thou art desire (the seed of action). Thou art wrath that inspires creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! निन्न इच्छॆयिल्लदिद्दरॆ जीवगळु अनेक जन्म-मृत्युगळिगॆ सिलुकिकॊंडिरुत्तवॆ. स्वर्ग-मोक्षगळॆरडक्कू नीनु द्वारवागिरुवॆ. इवॆरडन्नू नीनु आक्षेपिसबल्लॆ अथवा नीडबल्लॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -495,6 +540,11 @@ They that do not wish to know thee, O thou of great puissance, have to undergo i
 Thou art Sattwa, thou art Rajas, thou art Tamas, thou art the nether regions, and thou art the upper regions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीने मोक्ष मत्तु स्वर्ग. काम-क्रोधगळू नीने. सत्व-रजस्-तमस्सुगळू नीने. नीने कॆळगॆ मत्तु मेलॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं वै स्वर्गश्च मोक्षश्च कामः क्रोधस्त्वमेव च।  
@@ -518,6 +568,11 @@ Thou art Sattwa, thou art Rajas, thou art Tamas, thou art the nether regions, an
 <details><summary>Ganguli</summary>
 
 Thou art the Grandsire Brahma, thou art Bhava, thou art Vishnu, thou art Skanda, thou art Indra, thou art Savitri, thou art Yama, thou art Varuna, Soma, thou art Dhatri, thou art Manu, thou art Vidhatri and thou art Kuvera, the Lord of treasures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु ब्रह्म, विष्णु, रुद्र, स्कंद, इंद्र, सूर्य, यम, वरुण, चंद्र, मनु, धाता, विधाता, मत्तु धनेश्वर.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -550,6 +605,13 @@ Thou art the Grandsire Brahma, thou art Bhava, thou art Vishnu, thou art Skanda,
 Thou art Earth, thou art Wind, thou art Water, thou art Agni, thou art Space, thou art Speech, thou art the Understanding, thou art Steadiness, thou art Intelligence, thou art the acts that creatures do, thou art Truth, thou art Falsehood, thou art existent and thou art non-existent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमि, वायु, ज्योति, आप, वाक्, बुद्धि, मति, मन, मत्तु कर्मगळु नीने. सत्य-सुळ्ळुगळॆरडू नीनॆ. अस्ति मत्तु नास्ति (इरुविकॆ मत्तु इल्लदिरुविकॆ) इवॆरडू नीने आगिरुवॆ. [^bmr_13_016_16_1]
+
+[^bmr_13_016_16_1]: भूर्वायुः सलिलाग्निश्च खं वाग्बुद्धिः स्थितिर्मतिः।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूर्वायुः सलिलाग्निश्च खं बाग्बुद्धिः स्थितिर्मतिः।  
@@ -579,6 +641,11 @@ Thou art Earth, thou art Wind, thou art Water, thou art Agni, thou art Space, th
 <details><summary>Ganguli</summary>
 
 Thou art the senses, thou art that which transcends Prakriti, thou art immutable. Thou art superior to the universe of existent objects, thou art superior to the universe of non-existent objects, thou art capable of being conceived, thou art incapable of being conceived.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळू, इंद्रियगळ विषयगळू, प्रकृतियू मत्तु अदर आचॆयिरुव ध्रुववू नीने आगिरुवॆ. विश्व मत्तु विश्वद आचॆयिरुववनू, चिंत्य, अचिंत्यनू नीने आगिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -613,6 +680,11 @@ That which is supreme Brahman, that which is the highest entity, that which is t
 Verily, rewarded have I been today by thee in consequence of thy granting me a sight of thy form. I have attained the end which the righteous alone attain to. I have been rewarded with that end which is solicited by persons whose understandings have been cleansed by Knowledge.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव परम ब्रह्मविदॆयो, याव परम पदवियिदॆयो, सांख्ययोगिगळ याव मार्गविरुवुदो अवु नीने ऎन्नवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्चैतत् परमं ब्रह्म यच्च तत् परमं पदम्।  
@@ -638,6 +710,11 @@ Verily, rewarded have I been today by thee in consequence of thy granting me a s
 Alas, so long I was steeped in Ignorance; for this long period I was a senseless fool, since I had no knowledge of thee that art the Supreme Deity, thee that art the only eternal Entity as can be only known by all persons endued with wisdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निर्मल बुद्धिय ज्ञानदिंद पडॆयुव गतियन्नु नावु इंदु पडॆदुकॊंडॆवु. इंदु नावु कृतार्थरादॆवु. सत्यवंतर गतियन्नु पडॆदुकॊंडॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नूनमद्य कृतार्थाः स्म नूनं प्राप्ताः सतां गतिम्।  
@@ -661,6 +738,11 @@ Alas, so long I was steeped in Ignorance; for this long period I was a senseless
 <details><summary>Ganguli</summary>
 
 In course of innumerable lives have I at last succeeded in acquiring that Devotion towards thee in consequence of which thou hast shown thyself to me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अहो! बहळकाल अचेतसरागि मूढरागि इद्दुबिट्टिद्दॆवु! यारन्नु विद्वांसरु परम देवनॆंदू शाश्वतनॆंदू तिळिदिद्दरो अवनन्नु नावु तिळिदुकॊळ्ळलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -693,6 +775,11 @@ In course of innumerable lives have I at last succeeded in acquiring that Devoti
 O thou that art ever inclined to extend thy grace to those that are devoted to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनेक जन्मगळल्लि माडिद प्रयत्नदिंद निन्नन्नु साक्षात् कंडॆनु. देव! नीनु भक्तरिगॆ अनुग्रहिसुववनु. निन्नन्नु तिळिदरॆ अमृतवन्नु कुडिदंतॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सेयमासादिता साक्षात् त्वद्भक्तिर्जन्मभिर्मया ।  
@@ -720,6 +807,11 @@ O thou that art ever inclined to extend thy grace to those that are devoted to t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवासुरमनुष्यरिगू गुह्यनागिरुव, सनातननागिरुव, गुहॆगळल्लि अडगिरुव ब्रह्म, सुररिंदलू तिळियलु कष्टसाध्यनाद अवने ई भगवन् देवनु. ऎल्लवन्नू माडुववनु मत्तु सर्वतोमुखनागिरुववनु. इवनु सर्वर आत्म. सर्ववन्नू काणुववनु. सर्वकडॆगळल्लियू होगुववनु. सर्ववन्नू तिळिदिरुववनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -754,6 +846,11 @@ O thou that art ever inclined to extend thy grace to those that are devoted to t
 <details><summary>Ganguli</summary>
 
 He that succeeds in knowing thee is enable to enjoy immortality.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवने प्राणगळ कर्तृ. प्राणगळन्नु पालिसुववनू इवने. इवने प्राण. प्राणद, प्राणिगळ गति. इवने देहगळ कर्तृ. देहगळन्नु पॊरॆयुववनु. देहगळल्लिरुववनु. देहगळन्नु भोगिसुववनु. मत्तु देहिगळ गति. निष्ठर, ध्यानिगळ मत्तु आत्मवेदिगळ आध्यात्म गतियू इवने. पुनर्जन्मवन्नु बयसदवरु होगुव मार्गद ईश्वरनू इवने.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -807,6 +904,13 @@ He that succeeds in knowing thee is enable to enjoy immortality.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळिगॆ शुभाशुभगतिगळन्नु नीडुववनु इवने. सर्वजंतुगळिगू जन्म-मरणगळन्नु नीडुववनू इवने.
+
+इवने सिद्धियन्नु बयसुव ऋषिगळिगॆ सिद्धियन्नु कॊडुव प्रभुवु. इवने मोक्षवन्नु बयसुव द्विजरिगॆ मोक्षवन्नु कॊडुव प्रभुवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं च सर्वभूतानां शुभाशुभगतिप्रदः।  
@@ -834,6 +938,13 @@ He that succeeds in knowing thee is enable to enjoy immortality.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दिवौकसरॊंदिगॆ भूमिये मॊदलाद सर्व भुवनगळन्नु सृष्टिसि देवनु तन्न ऎंटु शरीरगळिंद[^bmr_13_016_16_2] ई भुवनगळ पालनॆ-पोषणॆगळन्नु माडुत्तानॆ.
+
+[^bmr_13_016_16_2]: पृथ्वी, नीरु, तेजस्सु, वायु, आकाश, यजमान, चंद्र मत्तु सूर्य इवु ईश्वरन ऎंटु शरीरगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -867,6 +978,11 @@ He that succeeds in knowing thee is enable to enjoy immortality.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इवनिंदले इल्लवू प्रारंभवागुत्तवॆ. इवनल्लिये ऎल्लवू प्रतिष्ठितवागिवॆ. इवनल्लिये ऎल्लवू लयगॊळ्ळुत्तवॆ. इवनॊब्बने सनातननु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतः प्रवर्तते सर्वमस्मिन् सर्वं प्रतिष्ठितम्।  
@@ -886,6 +1002,11 @@ He that succeeds in knowing thee is enable to enjoy immortality.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्यनिष्ठॆयल्लिये इरलु बयसुववरिगॆ इवनु श्रेष्ठ सत्यलोकवागिद्दानॆ. मोक्षिगळिगॆ अपवर्गनू आत्मवादिगळिगॆ कैवल्यनू इवने आगिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -917,6 +1038,11 @@ He that succeeds in knowing thee is enable to enjoy immortality.
 Thou art that which is ever a mystery with the gods, the Asuras, and the ascetics.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई प्रभुवु देवासुरमनुष्यरिगॆ काणबारदॆंदु इवनन्नु ब्रह्मादि सिद्धरु तम्म हृदयगुहॆगळल्लि अडगिसिकॊंडिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं ब्रह्मादिभिः सिद्धैर्गुहायां गोपितः प्रभुः।  
@@ -942,6 +1068,11 @@ Thou art that which is ever a mystery with the gods, the Asuras, and the ascetic
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हृदयद गुहॆयन्नु प्रवेशिसिरुव भव निन्नन्नु मोहितराद देवासुरनररु तत्त्वतः तिळियलाररु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं त्वां देवासुरनरास्तत्त्वेन न विदुर्भवम्।  
@@ -966,6 +1097,11 @@ Thou art that which is ever a mystery with the gods, the Asuras, and the ascetic
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! भक्तियोगदिंद इवनन्नु पडॆयुत्तारॆ. हृदयदल्लि अडगिरुव इवनु अवर आत्मगळिगॆ मात्र तन्नन्नु काणिसिकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1004,6 +1140,11 @@ Thou art the creator of the life-breaths, thou possessest the life-breaths, thou
 Although thou residest in the heart, yet thou are concealed. Hence, stupefied by thee, deities and Asuras and human beings are all unable to understand thee, O Bhava, truly and in all thy details. Unto those persons that succeed in attaining to thee after having cleansed themselves by devotion, thou showest thyself of thy own accord, O thou that residest in all hearts. By knowing thee one can avoid both death and rebirth. Thou art the highest object of knowledge. By knowing thee no higher object remains for one to know. Thou art the greatest object of acquisition. The person that is truly wise, by acquiring thee, thinks that there is no higher object to acquire. By attaining to thee that art exceedingly subtile and that art the highest object of acquisition, the man of wisdom becomes immortal and immutable. The followers of the Sankhya system, well conversant with their own philosophy and possessing a knowledge of the attributes (of Sattwa, Rajas and Tamas) and of those called the topics of enquiry,--those learned men who transcend the destructible by attaining to a knowledge of the subtile or indestructible--succeed, by knowing thee, in freeing themselves from all bonds. Persons conversant with the Vedas regard thee as the one object of knowledge, which has been expounded in the Vedantas. These men, devoted to the regulation of the breaths, always meditate on thee and at last enter into thee as their highest end. Riding on the car made of Om, those men enter into Maheswara.
 
 Of that which is called the Devayana (the path of the deities) thou art the door called Aditya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारन्नु अरितरॆ पुनर्जन्म मरणगळुंटागुवुदिल्लवो; परमवेद्यनाद यारन्नु अरितरॆ अरियबेकाद बेरॆ यावुदू इरुवुदिल्लवो; याव परमतत्त्वद लाभवन्नु पडॆदु बेरॆ याव लाभवू अधिकवॆनिसुवुदिल्लवो; विद्वांसनादवनु याव परम प्राणवू, सूक्ष्मवू, अक्षयवू आदुदन्नु पडॆदुकॊळ्ळुत्तानो; यारन्नु तिळिदु सांख्यगुणतत्त्वज्ञरु, सांख्यविशारदरु मत्तु सूक्ष्मज्ञानरतरु मॊदलु अरितुकॊंडु बंधनगळिंद मुक्तरागुत्तारो; याव वेदविदु वेद्य, वेदांतगळल्लि प्रतिष्ठितनादवनन्नु प्राणायामवे मॊदलादवुगळिंद नित्यवू प्रवेशिसि जपिसुवरो, ई देवयानगळन्नु आदित्यद्वारवॆंदु करॆयुत्तारॆ. ई पितृयानवन्नु चंद्रन द्वारवॆंदु करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1047,6 +1188,11 @@ Of that which is called the Devayana (the path of the deities) thou art the door
 Thou art again, the door, called Chandramas, of that which is called the Pitriyana (the path of the Pitris). Thou art Kashtha, thou art the points of the horizon, thou art the year, and thou art the Yugas. Thine is the sovereignty of the heavens, thine is the sovereignty of the Earth, thou art the Northern and the Southern declensions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवने विचित्रवाद संवत्सर-युगादिगळ कालगति. इवनिंदले दक्षिण-उत्तर आयनगळ भावाभावगळुंटागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं च पितृयानानां चन्द्रमा द्वारमुच्यते।  
@@ -1077,6 +1223,11 @@ Thou art again, the door, called Chandramas, of that which is called the Pitriya
 <details><summary>Ganguli</summary>
 
 The Grandsire Brahma in days of yore uttered thy praises, O thou that art called Nilarohita (blue and red), by reciting diverse hymns and urged thee to create living creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ पूर्वदल्लि प्रजापतियु अनेक स्तवगळिंद नीललोहितनॆंदु करॆयल्पडुव इवनन्नु आराधिसि पुत्ररन्नु केळिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1116,6 +1267,11 @@ The Grandsire Brahma in days of yore uttered thy praises, O thou that art called
 <details><summary>Ganguli</summary>
 
 Brahmanas conversant with Richs praise thee by uttering Richs, regarding thee as unattached to all things and as divested of all forms. Adhyaryus, in sacrifices, pour libations, uttering Yajushes the while, in honour of thee that art the sole object of knowledge, according to the three well-known ways. Persons of cleansed understandings, that are conversant with Samans, sing thee with the aid of Samans. Those regenerate persons, again, that are conversant with the Atharvans, hymn thee as Rita, as Truth, as the Highest, and as Brahma. Thou art the highest cause, whence Sacrifice has flowed. Thou art the Lord, and thou art Supreme. The night and day are thy sense of hearing and sense of sight. The fortnights and months are thy head and arms. The seasons are thy energy, penances are thy patience, and the year is thy anus, thighs and feet.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋग्वेदिगळु कर्मतंत्रगळल्लि यारन्नु ऋग्वेदमंत्रगळिंद हॊगळुत्तारो, अध्वर्युगळु अध्वरगळल्लि त्रिविधनॆंदु तिळिदिरुव यार कुरितु यजुर्वेद मंत्रगळिंद होममाडुवरो, शुद्धबुद्धिय सामगरु यारन्नु सामवेदद मंत्रगळिंद हाडुत्तारो आ यज्ञद परम योनियू ऒडॆयनू ई परशिवनॆंदु स्मृतिगळु सारुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1165,6 +1321,11 @@ Brahmanas conversant with Richs praise thee by uttering Richs, regarding thee as
 Thou art Mrityu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रात्रि-हगलुगळु इवन कण्णु-किविगळु. पक्ष-मासगळु इवन शिरोभुजगळु. ऋतुवु इवन वीर्य. तपस्सु इवन धैर्य. वर्षगळु इवन तॊडॆ-पादगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रात्र्यहःश्रोत्रनयनः पक्षमासशिरोभुजः ।  
@@ -1195,6 +1356,11 @@ Thou art Mrityu.
 thou art Yama, thou art Hutasana, thou art Kala, thou art endued with speed in respect of destruction, thou art the original cause of Time, and thou art eternal Time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मृत्यु, यम, अग्नि, संहारवेगी काल, कालद परम योनियाद सनातन कालपुरुष – ऎल्लवू इवने आगिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृत्युर्यमो हुताशश्च कालः संहारवेगवान्।  
@@ -1221,6 +1387,11 @@ thou art Yama, thou art Hutasana, thou art Kala, thou art endued with speed in r
 <details><summary>Ganguli</summary>
 
 Thou art Chandramas and Aditya. with all the stars and planets and the atmosphere that fills space. Thou art the pole-star, thou art constellation called the seven Rishis, thou art the seven regions beginning with Bhu. Thou art Pradhana and Mahat, thou art Unmanifest, and thou art this world. Thou art the universe beginning with Brahman and ending with the lowest forms of vegetation. Thou art the beginning or original cause of all creatures. Thou art the eight Prakritis. Thou art, again, above the eight Prakritis. Everything that exists, represents a portion of thy divine Self. Thou art that supreme Felicity which is also Eternal. Thou art the end which is attained to by all things. Thou art that highest existence which is sought for by the Righteous.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नक्षत्र-ग्रह-वायुगळॊंदिगॆ चंद्रादित्यरु, ध्रुव, सप्तर्षिगळु, एळु भुवनगळु, प्रधान, महत्, अव्यक्तदिंद विशेषदवरॆगिन सृष्टिगळु, ब्रह्मनिंद स्तंभदवरॆगॆ इरुव ऎल्ल भूतगळु, अष्ट प्रकृतिगळु, प्रकृतिगिंतलू आचॆयिरुव पुरुष – चक्रदंतॆ तिरुगुत्तिरुव इवॆल्लवू महादेवन भागगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1267,6 +1438,11 @@ Thou art Chandramas and Aditya. with all the stars and planets and the atmospher
 Thou art that state which is freed from every anxiety. Thou art eternal Brahman!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवने परमानंद. शाश्वतनु. विरक्तर गतियु इवने. सत्यवंतर परम भाववू इवने.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्य देवस्य यद् भागं कृत्स्नं सम्परिवर्तते ॥ ५४ ॥  
@@ -1308,6 +1484,11 @@ Thou art that state which is freed from every anxiety. Thou art eternal Brahman!
 Thou art that highest state which constitutes the meditation of persons learned in the scriptures and the Vedangas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवन पदवु अनुद्विग्नवादुदु. इवने सनातन ब्रह्म. इवने शास्त्रवेदांगविदुषरु ध्यानिसुव परम पद.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् पदमनुद्विग्नमेतद् ब्रह्म सनातनम्।  
@@ -1338,6 +1519,11 @@ Thou art that highest state which constitutes the meditation of persons learned 
 <details><summary>Ganguli</summary>
 
 Thou art the highest Kashtha, thou art the highest Kala. Thou art the highest Success, and thou art the highest Refuge. Thou art the highest Tranquillity. Thou art the highest cessation of Existence. By attaining to thee, Yogins think that they attain to the highest success that is open to them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवने आ पराकाष्ठ. इवने आ परम कलॆ. इवने आ परम सिद्धि. इवने आ परम गति. इवने आ परम शांति. इवने आ परम निर्वृत्ति. यारन्नु पडॆदु वेधसरु कृतकृत्यरादॆवॆंदु मन्निसुत्तारो अवने इवनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1374,6 +1560,11 @@ Thou art the highest Kashtha, thou art the highest Kala. Thou art the highest Su
 Thou art Contentment, thou art Success, thou art the Sruti, and thou art the Smriti. Thou art that Refuge of the Soul after which Yogins strive, and thou art that indestructible Prapti which men of Knowledge pursue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवने तुष्टि. इवने सिद्धि. इवने श्रुति. इवने स्मृति. आध्यात्मगतिनिष्ठ विदुषरु पडॆयुव अव्ययने इवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इयं तुष्टिरियं सिद्धिरियं श्रुतिरियं स्मृतिः।  
@@ -1398,6 +1589,11 @@ Thou art Contentment, thou art Success, thou art the Sruti, and thou art the Smr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यज्ञमाडलु बयसि विपुलदक्षिणॆगळिंद यागमाडुववरिगॆ याव दिव्य देवतॆगळ गतियु दॊरॆयुत्तदॆयो आ सनातन गतियू नीने.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1427,6 +1623,11 @@ Thou art Contentment, thou art Success, thou art the Sruti, and thou art the Smr
 <details><summary>Ganguli</summary>
 
 Thou art, without doubt, that End which those persons have in view that are habituated to sacrifices and that pour sacrificial libations, impelled by specific desires, and that make large presents on such occasions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देव! जप, होम, व्रत, कृच्छ्र, नियम, देहपातनगळ मूलक तपस्सन्नु तपिसि याव गतियन्नु पडॆदु विराजिसुत्तारो आ गतियू नीने आगिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1465,6 +1666,11 @@ Thou art, without doubt, that End which those persons have in view that are habi
 Thou art that high End which is sought for by persons that waste and scorch their bodies with severe penances with ceaseless recitations, with those rigid vows and fasts that appertain to their tranquil lives, and with other means of self-affliction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्मन्यासमाडि विरक्तरादवरु याव ब्रह्मभवनद गतियन्नु पडॆयुत्तारो आ सनातन गतियू नीने.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मन्यासकृतानां च विरक्तानां ततस्ततः।  
@@ -1493,6 +1699,11 @@ Thou art that high End which is sought for by persons that waste and scorch thei
 <details><summary>Ganguli</summary>
 
 O Eternal one, thou art that End which is theirs that are unattached to all things and that have relinquished all acts. Thou, O Eternal one, art that End which is theirs that are desirous of achieving Emancipation from rebirth, that live in dissociation from all enjoyments, and that desire the annihilation of the Prakriti elements.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुनः जन्म-मरणगळन्नु अपेक्षिसदवरु विकृति-लयगळन्नु तिळिदु वैराग्यदिंद वर्तिसुववर सनातन गतियू नीने.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1525,6 +1736,11 @@ O Eternal one, thou art that End which is theirs that are unattached to all thin
 Thou art that high End, O illustrious one, which is indescribable, which is stainless, which is the immutable one, and which is theirs that are devoted to knowledge and science.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देव! ज्ञानविज्ञाननिष्ठरिगॆ याव अनिर्वचनीय, अज्ञानशून्य, कैवल्य गतियु प्राप्तवागुवुदो आ परम गतियू नीने.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानविज्ञानयुक्तानां निरुपाख्या निरञ्जना ।  
@@ -1555,6 +1771,11 @@ Thou art that high End, O illustrious one, which is indescribable, which is stai
 These are the live Ends that have been declared in the Vedas and the Scriptures and the Puranas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! वेदशास्त्रपुराणगळल्लि हेळिरुव याव ऐदु गतिगळु तिळिदिवॆयो अवुगळु निन्न प्रसाददिंदले दॊरॆयुत्तवॆ. अन्यथा दॊरॆयुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदशास्त्रपुराणोक्ताः पञ्चैता गतयः स्मृताः।  
@@ -1578,6 +1799,11 @@ These are the live Ends that have been declared in the Vedas and the Scriptures 
 <details><summary>Ganguli</summary>
 
 It is through thy grace that persons attain to those Ends, or, if they fail to attain to them, it is through thy grace being denied to them.--It was thus Tandi, who was a vast heap of penances, praised Isana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ तंडियु तपोयोगगळिंद ईशान अव्ययनन्नु तृप्तिगॊळिसिदनु. हिंदॆ लोककर्तृ ब्रह्मनु याव परमशिवन स्तोत्रवन्नु माडिद्दनो अदे स्तोत्रवन्नु तंडिमुनियु गानमाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1637,6 +1863,11 @@ _उपमन्यु कहते हैं—_ ब्रह्मवादी
 Tandi had further said,--Neither Brahma, nor Indra nor Vishnu, nor the Viswedevas, nor the great Rishis, know thee. Gratified at this, Siva said the following words.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ब्रह्म, शतक्रतु, विष्णु, विश्वेदेवरु मत्तु महर्षिगळु निन्नन्नु तिळियरु!” ऎंदनु. अदरिंद तुष्टनाद शिवनु अवनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मा शतक्रतुर्विष्णुर्विश्वेदेवा महर्षयः ।  
@@ -1667,6 +1898,11 @@ Tandi had further said,--Neither Brahma, nor Indra nor Vishnu, nor the Viswedeva
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नीनु अक्षयनू, अव्ययनू, दुःखवर्जितनू आगुवॆ. तेजोयुक्तनू, यशस्वियू, दिव्यज्ञानसमन्वितनू आगुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षयश्चाव्ययश्चैव भविता दुःखवर्जितः ।  
@@ -1691,6 +1927,11 @@ _भगवान् श्रीशिवने कहा—_ ब्रह्म
 <details><summary>Ganguli</summary>
 
 "The holy one said, 'Thou shalt be indestructible and eternal. Thou shalt be freed from all sorrow. Great fame shall be thine. Thou shalt be endued with energy. Spiritual knowledge shall be thine. All the Rishis shall seek thee, and thy son, through my grace, shall become the author of Sutras, O foremost of regenerate persons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजश्रेष्ठ! नन्न प्रसाददिंद सूत्रकर्तनाद मगनु निनगागुत्तानॆ. ऋषिगळू अवन बळि होगुत्तारॆ ऎन्नुवुदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1727,6 +1968,11 @@ _भगवान् श्रीशिवने कहा—_ ब्रह्म
 <details><summary>Ganguli</summary>
 
 What wishes of thine shall I grant today?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वत्स! अथवा बेरॆ याव वरवन्नु नीडबेकु? इंदु नीनु बयसिदुदन्नु हेळु.” आग कैमुगिदु तंडियु “निन्नमेलिन नन्न भक्तियु दृढवागिरलि!” ऎंदु केळिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1766,6 +2012,11 @@ Tell me, O son, what those objects are which thou desirest.--At this, Tandi join
 "Upamanyu continued, 'Having given unto Tandi these boons and having received the adorations of both the deities and the Rishis, the great Deity disappeared there and then.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ वरवन्नित्तु देवनु, सुरर्षिगळु नमस्करिसलु मत्तु विबुधरु स्तुतिसलु, अल्लिये अंतर्धाननादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतान् दत्त्वा वरान् देवो वन्द्यमानः सुरर्षिभिः।  
@@ -1789,6 +2040,11 @@ _उपमन्युने कहा—_ देवर्षियोंद्�
 <details><summary>Ganguli</summary>
 
 When the illustrious deity, O lord of the Yadavas, thus, disappeared with all his followers, the Rishi came to my asylum and said unto me all that had happened to him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यादवेश्वर! भगवंतनु अनुगरॊंदिगॆ अंतर्हितनागलु आ ऋषियु आश्रमक्कॆ बंदु ननगॆ इदन्नु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1816,6 +2072,11 @@ When the illustrious deity, O lord of the Yadavas, thus, disappeared with all hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मानवश्रेष्ठ! हिंदॆ तंडियु ननगॆ याव नामगळन्नु हेळिद्दनो अवुगळन्नु निन्न सिद्धिगोस्करवागि हेळुत्तेनॆ. केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1847,6 +2108,11 @@ When the illustrious deity, O lord of the Yadavas, thus, disappeared with all hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पितामहनु शिवन हत्तु साविरनामगळन्नु हेळिदनु. शास्त्रगळल्लि शर्वन साविर नामगळिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1881,6 +2147,11 @@ Do thou hear, O foremost of men, all those celebrated names (of Mahadeva) that T
 [^g13_13_16_5_n1]: Both the vernacular translators render the last verse most erroneously. K.P. Singha skips over every difficulty. In the Anusasana, this characteristic of his is more marked than in the Santi. The Burdwan translators very rarely skip over a verse, but they are very generally in the wrong. Nilakantha explains that Devesah is Brahma. The meaning, therefore, is that Tandi said unto me those secret names which Brahma had applied unto the high-souled one or Mahadeva. The Bengal reading Devesa, in the vocative, is incorrect.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अच्युत! देवेश! गुह्यवागिरुव भगवंतन ई नामगळन्नु महात्म तंडियु हिंदॆ देवप्रसाददिंद ननगॆ हेळिदनु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुह्यानीमानि नामानि तण्डिर्भगवतोऽच्युत ।  
@@ -1890,6 +2161,11 @@ Do thou hear, O foremost of men, all those celebrated names (of Mahadeva) that T
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अच्युत! पहले देवेश्वर ब्रह्माजीने महादेवजीकी कृपासे महात्मा तण्डिके निकट जिन नामोंका वर्णन किया था, महर्षि तण्डिने भगवान् महादेवके उन्हीं समस्त गोपनीय नामोंका मेरे समक्ष प्रतिपादन किया था॥७६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि मेघवाहनपर्वाख्यान ऎन्नुव हदिनारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

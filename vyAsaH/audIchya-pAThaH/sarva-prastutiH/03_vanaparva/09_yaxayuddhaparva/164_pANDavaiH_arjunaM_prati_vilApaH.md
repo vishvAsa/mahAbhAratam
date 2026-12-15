@@ -14,6 +14,11 @@ title_full = "164 पाण्डवोंकी अर्जुनके लि
 
 पाण्डवोंकी अर्जुनके लिये उत्कण्ठा और अर्जुनका आगमन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरादिगळु गंधमादन पर्वतद मेलॆ अर्जुनन निरीक्षॆयल्लि ऒंदु तिंगळु कळॆदुदु (1-16). इंद्ररथदल्लि अर्जुननन्नु करॆतंदु मातलियु हिंदिरुगिदुदु (17-24). संतोषदिंद नडॆदुदॆल्लवन्नू हेळि अर्जुननु रात्रियन्नु कळॆदुदु (26-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "164 पाण्डवोंकी अर्जुनके लि
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, "Dwelling in that best of mountains those high-souled ones observing excellent vows, felt themselves attracted (to that place), and diverted themselves, eager to behold Arjuna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अर्जुननन्नु नोडुव आक्षांक्षॆयिंद आ महात्म सद्व्रत निरतरॆल्लरू सुख संतोषदिंद आ पर्वतद मेलॆ वासिसिदरु. [^bmr_03_161_161_1]
+
+[^bmr_03_161_161_1]: गोरखपुर संपुटदल्लि ई अध्यायवन्नु यक्षयुद्ध पर्वद कॊनॆय अध्यायवन्नागि कॊट्टिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +89,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And multitudes of Gandharvas and Maharshis gladly visited those energetic ones, possessing prowess, of chaste desires and being the foremost of those endued with truth and fortitude.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वीर्ययुक्तरन्नु सुविशुद्ध सत्ववुळ्ळ तेजस्वि सत्यधृतियुक्तरन्नु बहळष्टु गंदर्व मत्तु महर्षिगणगळु काणलु बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् वीर्ययुक्तान् सुविशुद्धकामां-  
@@ -106,6 +123,11 @@ And multitudes of Gandharvas and Maharshis gladly visited those energetic ones, 
 And having arrived at that excellent mountain furnished with trees bearing blossoms, those mighty charioteers were exceedingly delighted, even as the Marutas, on arriving at the celestial regions. And experiencing great exhilaration, they lived (there), seeing the slopes and summits of that mighty mountain, filled with flowers, and resonant with the cries of peacocks and cranes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वर्गवन्नु सेरिद मरुत्गणगळंतॆ आ महारथिगळु हूबिडुव मरगळिंद शोभितवाद आ उत्तम पर्वतवन्नु सेरि परम प्रशांत मनस्सन्नु हॊंदिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं पादपैः पुष्पधरैरुपेतं  
@@ -133,6 +155,11 @@ And having arrived at that excellent mountain furnished with trees bearing bloss
 <details><summary>Ganguli</summary>
 
 And on that beautiful mountain they beheld lakes filled with lotuses, and having their shores covered with trees, and frequented by darkness, and karandavas and swans.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नविलु मत्तु हंसगळ ध्वनिगळिंद तुंबिद्द, कुसुमगळु हासिगॆयंतॆ हरडिद्द आ महागिरिय शिखरगळन्नू कणिवॆगळन्नू नोडि अवरु परम हर्षितरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -167,6 +194,11 @@ And on that beautiful mountain they beheld lakes filled with lotuses, and having
 <details><summary>Ganguli</summary>
 
 And the flourishing sporting-regions, graceful on account of the various flowers, and abounding in gems, was capable of captivating that king, the dispenser of wealth (Kuvera).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+साक्षात् कुबेरन आतिथ्यवन्नु पडॆद अवरु आ उत्तम पर्वतदमेलॆ पर्वतदिंद हरियुव नदिगळन्नू अवक्कॆ दडवागि निंतिद्द वनगळन्नू, काडंब, कारंड मत्तु हंसगळु आडुत्तिरुव तावरॆय हूगुच्छगळिंद कूडिद तावरॆय कॊळगळन्नू नोडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -205,6 +237,11 @@ And always ranging (there), those foremost of ascetics (the Pandavas)
 were incapable of conceiving (the significance of) that Summit, furnished with mighty trees, and masses of wide-spreading clouds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रीडाप्रदेशगळन्नू, समृद्धरूपद बण्णबण्णद मालॆगळिंद सुत्तुवरॆयल्पट्टु शोभिसुव, सुमनोहरवाद आरिसिद मणिगळन्नू, राज धनदन बळियल्लि एनिवॆयो अवॆल्लवन्नू नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रीडाप्रदेशांश्च समृद्धरूपान्  
@@ -232,6 +269,11 @@ were incapable of conceiving (the significance of) that Summit, furnished with m
 <details><summary>Ganguli</summary>
 
 And, O great hero, owing to its native splendour, and also on account of the brilliance of the annual plants, there was no difference there between night and day. And staying in the mountain, remaining in which the Sun of unrivalled energy cherisheth the mobile and immobile things, those heroes and foremost of men beheld the rising and the setting of the Sun.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तपस्सन्ने प्रधानवागिट्टुकॊंडिद्द अवरु सततवू तिरुगाडुत्तिरुवाग अनेक वर्णगळु मत्तु सुगंधगळिद्द मोडगळन्नु मुट्टुवंतिरुव महावृक्षगळन्नु नोडि पर्वतद शिखरवन्ने काणदंतादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -263,6 +305,11 @@ And, O great hero, owing to its native splendour, and also on account of the bri
 And having seen the rising and the setting points of the Sun and the rising and the setting mountain, and all the cardinal points, as well as the intervening spaces ever blazing with the rays of the Dispeller of darkness, those heroes, in expectation of the arrival of that mighty charioteer firm in truth, became engaged in reciting the Vedas, practising the daily rituals, chiefly discharging the religious duties, exercising sacred vows, and abiding by the truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषप्रवीर! आ नगोत्तमन स्वतेजस्सिनिंद मत्तु महौषधिगळ प्रभावदिंद अल्लि हगलु मत्तु रात्रिगळन्नु बेरागिसलु साध्यवागुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वतेजसा तस्य नगोत्तमस्य  
@@ -291,6 +338,11 @@ And having seen the rising and the setting points of the Sun and the rising and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अमितौजस विभावसुवु अल्लिये निंतु स्थावरजंगमगळिगॆ आधारनागिद्दानॆ. आ वीररु अल्लि उळिदुकॊंडिरुवाग अवन उदय मत्तु अस्तगळन्नु नोडुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -330,6 +382,13 @@ And having seen the rising and the setting points of the Sun and the rising and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ वीररु सूर्यन उदयदॊंदिगॆ रात्रियु हेगॆ ओडिहोयितु मत्तु अवनु मुळुगुव जॊतॆ पुनः बंदितु ऎन्नुवुदन्नु नोडिदरु. मत्तु अवरु अवन किरणगळु ऎल्ल दिक्कुगळन्नू जालगळंतॆ पसरिसुवुदन्नु नोडिदरु.
+
+आ महारथरु स्वाध्यायमाडुत्तिद्दरु. नित्यकर्मगळन्नु माडुत्तिद्दरु. धर्मवन्ने प्रधानवन्नागिरिसिकॊंडिद्दरु. शुचिव्रतरागिद्दरु. सत्यदल्लि नॆलॆसिद्दरु. मत्तु सत्यव्रतन आगमनवन्नु कायुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +438,11 @@ And having seen the rising and the setting points of the Sun and the rising and 
 And saying, 'Let us even here experience delight by joining without delay Arjuna accomplished in arms,' those highly blessed Parthas became engaged in the practice of Yoga. And beholding romantic woods on that mountain, as they always thought of Kiriti, every day and night appeared unto them even as a year. From that very moment joy had taken leave of them when, with Dhaumya's permission, the high-souled Jishnu, matting his hair, departed (for the woods).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“इल्लिये शीघ्रदल्लि नावु अस्त्रगळन्नु कलितुकॊंडु बरुव धनंजयनन्नु सेरुव हर्षवन्नु पडॆयुववरिद्देवॆ!” ऎंदु हेळिकॊळ्ळुत्ता आ पार्थरु परम आशीर्वादगळिंद तपस्सु मत्तु योगदल्लि निरतरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इहैव हर्षोऽस्तु समागतानां  
@@ -402,6 +466,11 @@ And saying, 'Let us even here experience delight by joining without delay Arjuna
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ विचित्र गिरिगळन्नू वनगळन्नू नोडि अवरु सदा किरीटिय कुरितु चिंतिसिदरु. अवर दिन-रात्रिगळु ऒंदॊंदु वरुषद समानवागि तोरुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +507,11 @@ And saying, 'Let us even here experience delight by joining without delay Arjuna
 So, how could they, absorbed in his contemplation, experience happiness there?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म धौम्यन अनुमतियंतॆ जटॆयन्नु धरिसि जिष्णुवु ऎंदु प्रव्राजितनादनो, अवनन्ने अनुसरिसिद्दनो, अंदिनिंद अवरु संतोषवन्ने पडॆदिरलिल्ल. अवनन्नु अनुसरिसि होद मनस्सुळ्ळवरु हेगॆ तानॆ संतोषपट्टारु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदैव धौम्यानुमते महात्मा  
@@ -465,6 +539,11 @@ So, how could they, absorbed in his contemplation, experience happiness there?
 <details><summary>Ganguli</summary>
 
 They had become overwhelmed with grief ever since the moment when at the command of his brother, Yudhishthira, Jishnu of the tread of a mad elephant had departed from the Kamyaka forest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मत्त गजगामि जिष्णुवु तन्न अण्ण युधिष्ठिरन आदेशदंतॆ काम्यकवन्नु बिट्टु होदागिनिंद अवरु शोकहतरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -499,6 +578,11 @@ They had become overwhelmed with grief ever since the moment when at the command
 <details><summary>Ganguli</summary>
 
 O Bharata, in this way, on that mountain those descendants of Bharata passed a month with difficulty, thinking of him of the white steeds, who had gone to Vasava's abode for learning arms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ श्वेताश्वगळन्नु ओडिसुव, वासवनल्लि अस्त्रार्थियागि होगिद्द भारतन कुरितु चिंतिसुत्ता आ भारतरु अल्लि कष्टदिंद ऒंदु तिंगळु कळॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

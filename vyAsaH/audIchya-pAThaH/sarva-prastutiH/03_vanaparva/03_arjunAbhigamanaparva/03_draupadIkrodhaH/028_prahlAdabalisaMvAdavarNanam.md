@@ -14,6 +14,11 @@ title_full = "028 द्रौपदीद्वारा प्रह्ला�
 
 द्रौपदीद्वारा प्रह्लाद-बलि-संवादका वर्णन—तेज और क्षमाके अवसर
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विरोचन मत्तु प्रह्लादर नडुवॆ क्षमॆ मत्तु सिट्टिन कुरितु नडॆद धर्म जिज्ञासॆयन्नु द्रौपदियु उदारिसिदुदु (1-32). धार्तराष्ट्रर कोप तोरिसुव संदर्भवे इदॆंदु हेळुवुदु (33-35).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "028 द्रौपदीद्वारा प्रह्ला�
 <details><summary>Ganguli</summary>
 
 "Draupadi continued, 'On this subject, the ancient story of the conversation between Prahlada and Vali, the son of Virochana, is quoted as an example.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “ई विषयद कुरितु पुरातन इतिहासदल्लिरुवंतॆ विरोचनन पुत्र बलि मत्तु प्रह्लादर संवादवन्नु उदाहरिसुत्तारॆ. असुरेंद्र महाप्राज्ञ बलियु तन्न तंदॆय तंदॆ दैत्येंद्र प्रह्लादनन्नु धर्मद आगुहोगुगळ कुरितु केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -99,6 +109,11 @@ One day Vali asked his grand-father Prahlada, the chief of the Asuras and the Da
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“अज्जा! यावुदु ऒळ्ळॆयदु - क्षमिसुवुदो अथवा सेडन्नु तीरिसुकॊळ्ळुवुदो? अज्जा! इदर कुरितु ननगॆ संशयविदॆ. दयविट्टु नानु केळिदुदक्कॆ उत्तरिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षमा स्विच्छ्रेयसी तात उताहो तेज इत्युत।  
@@ -122,6 +137,11 @@ _बलिने पूछा—_ तात! क्षमा और तेजम
 <details><summary>Ganguli</summary>
 
 He that forgiveth always suffereth many evils.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मज्ञ! इवॆरडरल्लि यावुदु एनू संशयविल्लदे श्रेयस्करवादुदु? नीनु ननगॆ तिळिसिद ऎल्लदरंतॆ नडॆदुकॊळ्ळुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -154,6 +174,11 @@ He that forgiveth always suffereth many evils.
 Servants and strangers and enemies always disregard him. No creature ever bendeth down unto him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई प्रश्नॆगॆ सर्व निश्चयगळन्नू तिळिद अवन अज्जनु अवनिगॆ ऎल्लवन्नू हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मै प्रोवाच तत् सर्वमेवं पृष्टः पितामहः।  
@@ -184,6 +209,11 @@ Servants and strangers and enemies always disregard him. No creature ever bendet
 Therefore it is, O child, that the learned applaud not a constant habit of forgiveness!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रह्लादनु हेळिदनु: “सेडु यावागलू ऒळ्ळॆयदल्ल. हागॆये क्षमॆयू यावागलू ऒळ्ळॆयदल्ल. मगू! आदुदरिंद निस्संशयवागि इवॆरडन्नू तिळिदुकॊंडिरबेकु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न श्रेयः सततं तेजो न नित्यं श्रेयसी क्षमा।  
@@ -209,6 +239,13 @@ _प्रह्लाद बोले—_ तात! न तो तेज ह�
 <details><summary>Ganguli</summary>
 
 The servants of an ever-forgiving person always disregard him, and contract numerous faults. These mean-minded men also seek to deprive him of his wealth. Vile souled servants also appropriate to themselves his vehicles and clothes and ornaments and apparel and beds and seats and food and drink and other articles of use.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! नित्यवू क्षमिसुवुदरल्लि बहळष्टु दोषगळिवॆ: अंथवन सेवकरु मत्तु इतररु अवनॊंदिगॆ उदासीनरागि नडॆदुकॊळ्ळुत्तारॆ
+
+सर्वभूतगळल्लि यावुदू अवननन्नु ऎंदू नमस्करिसुवुदिल्ल. मगू! आदुदरिंदले सदा क्षमिसुववनन्नु पंडितरु टीकिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -246,6 +283,11 @@ The servants of an ever-forgiving person always disregard him, and contract nume
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन सेवकरु अवनन्नु कडॆगाणिसि बहळष्टु दुष्ट व्यसनगळल्लि तॊडगुत्तारॆ - आ सण्णबुद्धियवरु अवन संपत्तन्नु, वाहन, वस्त्र, अलंकारगळु, हासिगॆ, आसनगळु, भोजन पदार्थगळु, पानीयगळु, हीगॆ सर्व उपकरणगळन्नू कसिदुकॊळ्ळलु प्रयत्निसुत्तारॆ,
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवज्ञाय हि तं भृत्या भजन्ते बहुदोषताम्।  
@@ -276,6 +318,11 @@ The servants of an ever-forgiving person always disregard him, and contract nume
 <details><summary>Ganguli</summary>
 
 They do not also at the command of their master, give unto others the things they are directed to give Nor do they even worship their master with that respect which is their master's due.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नॊब्बरिगॆ कॊडबेकु ऎंदु आदेशवन्नित्तरॆ अवन बुद्धियिल्लद सेवकरु इंथवरिगे कॊडबेकॆंदु तम्म यजमानन आज्ञॆयागिद्दरू, तमगॆ बेकादंतॆ कॊट्टु बिडुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -323,6 +370,11 @@ They do not also at the command of their master, give unto others the things the
 Disregard in this world is worse than death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु यजमाननिगॆ दॊरॆयबेकाद गौरववन्नु अवनिगॆ नीडुवुदिल्ल. इंथह अगौरववु मरणक्किंतलू कॆट्टद्दु ऎंदु ई लोकदल्लि तिळिदिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैनं भर्तृपूजाभिः पूजयन्ति कथंचन।  
@@ -353,6 +405,11 @@ Disregard in this world is worse than death.
 O child, sons and servants and attendants and even strangers speak harsh words unto the man who always forgiveth. Persons, disregarding the man of an ever-forgiving temper, even desire his wife, and his wife also, becometh ready to act as she willeth. And servants also that are ever fond of pleasure, if they do not receive even slight punishments from their master, contract all sorts of vices, and the wicked ever injure such a master.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! यावागलू क्षमिसुववनिगॆ अवन कुटुंब, सेवकरु, मक्कळु, अवलंबिसिरुववरु, मत्तु इतररू कूड गमनकॊडदे नडॆदुकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षमिणं तादृशं तात ब्रुवन्ति कटुकान्यपि।  
@@ -372,6 +429,11 @@ O child, sons and servants and attendants and even strangers speak harsh words u
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+क्षमावंतनन्नु हीयाळिसि अवन पत्नियन्नू केळुत्तारॆ मत्तु बुद्धियिल्लद हॆंडतियू कूड तनगिष्टबंदंतॆ नडॆदुकॊळ्ळुत्ताळॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -396,6 +458,11 @@ O child, sons and servants and attendants and even strangers speak harsh words u
 <details><summary>Ganguli</summary>
 
 These and many other demerits attach to those that are ever-forgiving!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यावागलू सुखिगळागिरुव आ अवलंबित जनरु तक्कुदाद स्वल्प शिक्षॆयन्नु विधिसिदरू दंगॆयेळुत्तारॆ मत्तु यजमानने तप्पितस्थनॆंदु साधिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -428,6 +495,11 @@ These and many other demerits attach to those that are ever-forgiving!
 "Listen now, O son of Virochana, to the demerits of those that are never forgiving! The man of wrath who, surrounded by darkness, always inflicteth, by help of his own energy, various kinds of punishment on persons whether they deserve them or not, is necessarily separated from his friends in consequence of that energy of his.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवु मत्तु इन्नू इतर दोषगळु सदा क्षमावंतनागिरुववनल्लि इरुत्तवॆ. वैरोचन! ईग नित्यवू अक्षमावंतनागिरुववनल्लि इरुव दोषगळ कुरितु केळु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते चान्ये च बहवो नित्यं दोषाः क्षमावताम्।  
@@ -451,6 +523,11 @@ These and many other demerits attach to those that are ever-forgiving!
 <details><summary>Ganguli</summary>
 
 Such a man is hated by both relatives and strangers. Such a man, because he insulteth others, suffereth loss of wealth and reapeth disregard and sorrow and hatred and confusion and enemies. The man of wrath, in consequence of his ire, inflicteth punishments on men and obtaineth (in return) harsh words. He is divested of his prosperity soon and even of life, not to say, of friends and relatives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कारणविद्दो अथवा कारणविल्लदॆयो यावागलू सिट्टिनिंद इद्दु, तन्न अधिकारदिंद सिट्टागि विविध शिक्षॆगळन्नु विधिसुव सिट्टिनवनन्नु मित्ररू कूड विरोधिसुत्तारॆ. अंथवनन्नु स्वजनरन्नू कूडि इडी लोकदवरु द्वेषिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -503,6 +580,11 @@ He that putteth forth his might both upon his benefactor and his foe, is an obje
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नॊब्बरन्नु अपमानिसुव अंथह मनुष्यनु तन्न संपत्तन्नु कळॆदुकॊंडु, जनर अनादरणीयनागुत्तानॆ. अंथवनु संताप, द्वेष, लोभ, मत्तु शत्रुगळन्नू पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽवमानादर्थहानिमुपालम्भमनादरम् ।  
@@ -528,6 +610,11 @@ He that putteth forth his might both upon his benefactor and his foe, is an obje
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सिट्टिनिंद विविध क्रूर शिक्षॆगळन्नु विधिसुव पुरुषनु बेगने तन्न अधिकार, ऐश्वर्य, प्राण मत्तु स्वजरनन्नू कळॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोधाद् दण्डान्मनुष्येषु विविधान् पुरुषोऽनयात्।  
@@ -547,6 +634,11 @@ He that putteth forth his might both upon his benefactor and his foe, is an obje
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तनगॆ ऒळ्ळॆयदन्नु अथवा कॆट्टदन्नु माडुववरन्नु एनू व्यत्यासविल्लदे सिट्टिनिंद शिक्षिसुववनिंद जनरु बिलदॊळगॆ हॊक्क सर्पदंतॆ हिंदॆसरियुत्तारॆ. जनरिंद दूरमाडल्पट्ट अवनिगॆ लोकदल्लि हेगॆ ताने यशस्सु दॊरकीतु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -572,6 +664,11 @@ He that putteth forth his might both upon his benefactor and his foe, is an obje
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु सण्ण अवकाश सिक्किदरू कूड जनरु अवनिगॆ कॆट्टदन्नु माडलु कायुत्तिरुत्तारॆ. आदुदरिंद यारू नित्यवू सिट्टिनिंद इरबारदु अथवा मृदुवागियू इरबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -630,6 +727,11 @@ He that becometh forgiving at the proper time and harsh and mighty also at the p
 "'I shall now indicate the occasions in detail of forgiveness, as laid down by the learned, and which should ever be observed by all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समयक्कॆ तक्कंतॆ मृदुवागुववनु मत्तु समयक्कॆ तक्कंतॆ सिट्टागुवनु ई लोकदल्लि मत्तु इदर नंतरद लोकगळल्लि सुखवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काले मृदुर्यो भवति काले भवति दारुणः।  
@@ -649,6 +751,11 @@ He that becometh forgiving at the proper time and harsh and mighty also at the p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ईग केळु. याव याव संदर्भगळल्लि क्षमावंतनागिरबेकु ऎन्नुवुदन्नु विस्तारवागि हेळुत्तेनॆ. तिळिदवरु हेळिद ई रीतियंतॆ नित्यवू नडॆदुकॊळ्ळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -678,6 +785,11 @@ He that becometh forgiving at the proper time and harsh and mighty also at the p
 <details><summary>Ganguli</summary>
 
 Hearken unto me as I speak!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ उपकार माडिदवनन्नु मुंदॆ ऎष्टे दॊड्ड अपराधवन्नॆसगिरलि, अवनु माडिद उपकारक्कागि आ अपराधियन्नु क्षमिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -713,6 +825,11 @@ Hearken unto me as I speak!
 <details><summary>Ganguli</summary>
 
 He that hath done thee a service, even if he is guilty of a grave wrong unto thee, recollecting his former service, shouldst thou forgive that offender. Those also that have become offenders from ignorance and folly should be forgiven for learning and wisdom are not always easily attainable by man.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न आश्रयदल्लिरुवरु तिळुवळिकॆयिल्लदे अपराधवन्नॆसगिदरॆ अवरन्नु क्षमिसबेकु. एकॆंदरॆ ऎल्ल पुरुषरिगू सुलभवागि पांडित्यवु दॊरॆयुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -751,6 +868,11 @@ He that hath done thee a service, even if he is guilty of a grave wrong unto the
 They that having offended thee knowingly, plead ignorance should be punished, even if their offences be trivial. Such crooked men should never be pardoned. The first offence of every creature should be forgiven. The second offence, however, should be punished, even if it be trivial.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तिळिदु माडि तिळियदे माडिदॆवॆंदु अप्रमाणिकवागिरववरन्नु, पापवु ऎष्टे सण्णदागिरलि, शिक्षिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ चेद्‌ बुद्धिजं कृत्वा ब्रूयुस्ते तदबुद्धिजम्।  
@@ -779,6 +901,11 @@ They that having offended thee knowingly, plead ignorance should be punished, ev
 <details><summary>Ganguli</summary>
 
 If, however, a person commiteth an offence unwillingly, it hath been said that examining his plea well by a judicious enquiry, he should be pardoned.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलनॆय अपराध, अदु याव प्राणियद्दे आगिरलि, अदन्नु क्षमिसबेकु. आदरॆ, ऎरडनॆयदन्नु, ऎष्टे सण्णदागिद्दरू, शिक्षिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -811,6 +938,11 @@ If, however, a person commiteth an offence unwillingly, it hath been said that e
 Humility may vanquish might, humility may vanquish weakness. There is nothing that humility may not accomplish. Therefore, humility is truly fiercer (than it seemeth)!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ तिळियदे अपराधवन्नु माडिद्दरॆ, अदन्नु सरियागि परीक्षॆमाडि, अनंतरवे क्षमिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजानता भवेत् कश्चिदपराधः कृतो यदि।  
@@ -838,6 +970,11 @@ One should act with reference to place and time, taking note of his own might or
 "Draupadi continued, 'I, therefore, regard, O king, that the time hath come for thee to put forth thy might!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मृदुत्वदिंद मृदुवागिरुववरन्नू दारुणवागिरुववरन्नू सोलिसबहुदु. मृदुवागिरुववरिगॆ यावुदू असाध्यविल्ल. आदुदरिंद मृदुवाद मनस्सु अत्यंत तीक्ष्णवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृदुना दारुणं हन्ति मृदुना हन्त्यदारुणम्।  
@@ -863,6 +1000,11 @@ One should act with reference to place and time, taking note of his own might or
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देश मत्तु कालगळॆरडन्नू मत्तु तन्न बलाबलगळन्नू नोडि नडॆदुकॊळ्ळबेकु. देश मत्तु कालक्कॆ सरियागिरद नडतॆयु सोलुत्तदॆ. आदुदरिंद सरियाद देश मत्तु समयक्कॆ कायबेकागुत्तदॆ. हागॆये जनर भयदिंदागियू ओर्व अपराधियन्नु क्षमिसबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -897,6 +1039,11 @@ One should act with reference to place and time, taking note of his own might or
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई विधद संदर्भगळल्लि क्षमिसुवुदे ऒळ्ळॆयदु ऎंदु हेळिद्दारॆ. इवुगळन्नु बिट्टु इतर संदर्भगळल्लि सिट्टिनिंद वर्तिसबहुदु ऎंदु हेळिद्दारॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एत एवंविधाः कालाः क्षमायाः परिकीर्तिताः।  
@@ -920,6 +1067,11 @@ One should act with reference to place and time, taking note of his own might or
 <details><summary>Ganguli</summary>
 
 Unto those Kurus the covetous sons of Dhritarashtra who injure us always, the present is not the time for forgiveness!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “नराधिप! आदुदरिंद सततवू अपकारगळन्नॆसगुत्ता बंदिरुव लुब्ध धार्तराष्ट्रर मेलॆ निनगॆ सिट्टु बरुव संदर्भवे बंदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -947,6 +1099,11 @@ _(द्रौपदी कहती है—)_  नरेश्वर! धृ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुगळ कुरितु क्षमाभावदिंदिरुव कालविन्नु ऎनू उळिदिल्ल. तेजस्सिनिंद नडॆदुकॊळ्ळुव कालवु बंदाग तेजस्सन्ने बळसबेकागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -978,6 +1135,11 @@ _(द्रौपदी कहती है—)_  नरेश्वर! धृ�
 It behoveth thee to put forth thy might. The humble and forgiving person is disregarded; while those that are fierce persecute others. He, indeed, is a king who hath recourse to both, each according to its time!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मृदुस्वभावदवरन्नु गमनिसुवुदिल्ल मत्तु तीक्ष्णबुद्धियवरिंद जनरु दूरविरुत्तारॆ. समय बंदाग ऎरडन्नू तिळिदवने महीपति.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृदुर्भवत्यवज्ञातस्तीक्ष्णादुद्विजते जनः ।  
@@ -987,6 +1149,11 @@ It behoveth thee to put forth thy might. The humble and forgiving person is disr
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कोमलतापूर्ण बर्ताव करनेवालेकी सब लोग अवहेलना करते हैं और तीक्ष्ण स्वभाववाले पुरुषसे सबको उद्वेग प्राप्त होता है। जो उचित अवसर आनेपर इन दोनोंका प्रयोग करना जानता है, वही सफल भूपाल है॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि कैरातपर्वदल्लि द्रौपदीपरितापवाक्यदल्लि इप्पत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

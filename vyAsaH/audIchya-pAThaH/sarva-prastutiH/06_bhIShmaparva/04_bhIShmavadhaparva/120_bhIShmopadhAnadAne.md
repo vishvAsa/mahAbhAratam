@@ -14,6 +14,11 @@ title_full = "120 भीष्मजीकी महत्ता तथा अ�
 
 भीष्मजीकी महत्ता तथा अर्जुनके द्वारा भीष्मको तकिया देना एवं उभय पक्षकी सेनाओंका अपने शिबिरमें जाना और श्रीकृष्ण-युधिष्ठिर-संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युद्धनिल्लिसि पांडव-कौरव योधरु बिद्दिद्द भीष्मन बळि बंदुदु (1-29). अर्जुननु भीष्मनिगॆ तलॆदिंबन्नु ऒदगिसिद्दुदु (30-46). उत्तरायणद वरॆगॆ कायुत्तेनॆंदु हेळि भीष्मनु तन्न गायगळिगॆ चिकित्सॆमाडलु बंद वैद्यरन्नु हिंदॆ कळुहिसिदुदु (47-56). कृष्ण-युधिष्ठिरर संवाद (57-65).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "120 भीष्मजीकी महत्ता तथा अ�
 <details><summary>Ganguli</summary>
 
 Dhritarashtra said, 'Alas, what was the state of (my) warriors, O Sanjaya, when they were deprived of the mighty and god-like Bhishma who had become a Brahmacharin for the sake of his reverend sire?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! बलि, देवकल्प, हिरियरिगागि ब्रह्मचारियागिद्द भीष्मनिल्लदे योधरु हेगिद्दरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _धृतराष्ट्रने पूछा—_ संजय! भीष�
 Even then I regarded the Kurus and all the others as slain by the Pandavas when Bhishma, despising the son of Drupada, struck him not.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रुपदात्मजनन्नु भीष्मनु दीननागि हॊडॆयदे इद्दागले नानु कुरुगळु अन्य पार्थिवरू हतरादरॆंदे भाविसिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदैव निहतान् मन्ये कुरूनन्यांश्च पाण्डवैः।  
@@ -102,6 +117,11 @@ Even then I regarded the Kurus and all the others as slain by the Pandavas when 
 Wretch that I am, also, I hear today of my sire's slaughter. What can be a heavier sorrow than this?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु नन्न तंदॆयु हतनादनॆंदु केळिदुदक्किंत इन्नू हॆच्चिन दुःखवादरू ई दुर्मतिगॆ आगलु हेगॆ साध्य?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुःखतरं मन्ये किमन्यत् प्रभविष्यति।  
@@ -125,6 +145,13 @@ Wretch that I am, also, I hear today of my sire's slaughter. What can be a heavi
 <details><summary>Ganguli</summary>
 
 My heart assuredly, O Sanjaya, is made of adamant, since it breaketh not into a hundred fragments on hearing of Bhishma's death!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! नन्न ई हृदयवु उक्किन सारदिंदॊडगूडिरबेकु. भीष्मनु हतनादनॆंदु केळियू इदु नूरागि ऒडॆदु होगुत्तिल्लवल्ल!
+
+हिंदॆ जामदग्नियिंद दिव्यास्त्रगळिगू हतनागिरदिद्द देवव्रतनु रणदल्लि हतनादनॆंदु केळि पुनः पुनः सहनॆयन्नु कळॆदुकॊळ्ळुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -156,6 +183,11 @@ My heart assuredly, O Sanjaya, is made of adamant, since it breaketh not into a 
 <details><summary>Ganguli</summary>
 
 Tell me, O thou of excellent vows, what was done by that lion among the Kurus, viz., the victory-desiring Bhishma when he was slain in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! इंदु हतनाद जयवन्नु इच्छिसिद्द नरसिंह भीष्मनु एनेनु माडिदनॆंदु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -221,6 +253,11 @@ I cannot at all brook it that Devavrata should be slain in battle. Alas, he that
 'Sanjaya said,--"Slain in the evening the Kuru grandsire Bhishma saddened the Dhartarashtras and delighted the Panchalas. Falling down on the earth, he lay on his bed of arrows without however, touching the earth with his body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “कुरुवृद्ध पितामहनु आ सायंकाल धार्तराष्ट्ररन्नु विषादगॊळिसि पांचालरन्नु संतोषगॊळिसि भूमिय मेलॆ बिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सायाह्ने निहतो भूमौ धार्तराष्ट्रान् विषादयन् ॥ ७ ॥  
@@ -251,6 +288,11 @@ _संजयने कहा—_ महाराज! कुरुकुलव�
 <details><summary>Ganguli</summary>
 
 Indeed, when Bhishma, thrown down from his car fell upon the surface of the earth, cries of Oh and Alas were heard among all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रथदिंद जारि धरणी तलदल्लि बिद्द भीष्मनु मेदिनिगॆ तागदहागॆ शरतल्पद मेलॆ मलगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -285,6 +327,11 @@ Indeed, when Bhishma, thrown down from his car fell upon the surface of the eart
 <details><summary>Ganguli</summary>
 
 When that boundary-tree of the Kurus, viz., the ever victorious Bhishma, fell down, fear entered the hearts, O king, of the Kshatriyas of both the armies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुगळ सीमावृक्षदंतिद्द अवनु बीळलु “हा! हा!” ऎंदु भूतगळ तुमुल शब्धवुंटायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -323,6 +370,11 @@ When that boundary-tree of the Kurus, viz., the ever victorious Bhishma, fell do
 Beholding Bhishma, the son of Santanu, with his standard overthrown and his armour cut open, both the Kurus and the Pandavas were inspired, O monarch, with sentiments of cheerlessness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! राजन्! ऎरडू सेनॆगळ क्षत्रियरन्नु भयवु आवेशगॊंडितु. हरिद कवच ध्वजगळ शांतनव भीष्मनन्नु नोडि कुरुगळू पांडवरू अवनन्नु सुत्तुवरॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मं शान्तनवं दृष्ट्वा विशीर्णकवचध्वजम्।  
@@ -347,6 +399,11 @@ Beholding Bhishma, the son of Santanu, with his standard overthrown and his armo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शांतनव भीष्मनु हतनागलु आकाशदल्लि अंधकारवु कवियितु. भानुमतनु प्रभाहीननादनु. भूमियू कूड भयंकर शब्धमाडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -373,6 +430,11 @@ Beholding Bhishma, the son of Santanu, with his standard overthrown and his armo
 And the welkin was enveloped with a gloom and the Sun himself became dim.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“इवनु ब्रह्मविदरल्लि श्रेष्ठनु. इवनु ब्रह्मविदर गति.” ऎंदु मलगिद्द भरतर्षभन कुरितु भूतगळु मातनाडिकॊळ्ळुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं ब्रह्मविदां श्रेष्ठो ह्ययं ब्रह्मविदां वरः।  
@@ -396,6 +458,11 @@ And the welkin was enveloped with a gloom and the Sun himself became dim.
 <details><summary>Ganguli</summary>
 
 The Earth seemed to utter loud shrieks when the son of Santanu was slain. This one is the foremost of those conversant with the Vedas!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“हिंदॆ ई पुरुषर्षभनु तंदॆ शंतनुवु कामार्तनागिद्दानॆंदु तिळिदु तन्नन्नु ऊर्ध्वरेतसनन्नागि माडिकॊंडनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -429,6 +496,11 @@ The Earth seemed to utter loud shrieks when the son of Santanu was slain. This o
 This one is the best of those that are conversant with the Vedas!--Even thus did creatures speak of that bull among men as he lay (on his bed of arrows).This one, formerly, ascertaining his sire Santanu to be afflicted by Kama, this bull among men, resolved to draw up his vital steed!--Even thus did the Rishis together with the Siddhas and the Charanas said of that foremost one of the Bharatas as he lay on his bed of arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळुत्त शरतल्पस्थनागिद्द आ भरतर प्रमुखन कुरितागि सिद्ध-चारणर सहित ऋषिगळु धाविसि बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति स्म शरतल्पस्थं भरतानां महत्तमम्।  
@@ -454,6 +526,11 @@ This one is the best of those that are conversant with the Vedas!--Even thus did
 When Santanu's son Bhishma, the grandsire of the Bharatas, was slain, thy sons, O sire, knew not what to do. Their faces wore an expression of grief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! भरतर पितामह शांतनव भीष्मनु हतनागलु निन्न पुत्ररु एनु माडलू कूड तिळियदादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हते शान्तनवे भीष्मे भरतानां पितामहे।  
@@ -477,6 +554,11 @@ When Santanu's son Bhishma, the grandsire of the Bharatas, was slain, thy sons, 
 <details><summary>Ganguli</summary>
 
 The splendour of their countenances seemed to abandon them, O Bharata! All of them stood in shame, hanging down their heads. The Pandavas, on the other hand, having, won the victory, stood at the head of their ranks.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! कांतियु तॊलगि विषण्णवदनरादरु. लज्जितरागि, नाचिकॆयिंद तलॆयन्नु कॆळमाडि निंतिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -509,6 +591,11 @@ The splendour of their countenances seemed to abandon them, O Bharata! All of th
 And they all blew their large conchs decked with gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरादरो जयवन्नु गळिसि संग्रामद अग्रभागदल्लि निंतु ऎल्लरू सुवर्णमय जालगळिंद अलंकृत महा शंखगळन्नु ऊदिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवाश्च जयं लब्ध्वा संग्रामशिरसि स्थिताः।  
@@ -534,6 +621,11 @@ And they all blew their large conchs decked with gold.
 <details><summary>Ganguli</summary>
 
 And when in consequence of their joys thousands of trumpets, O sinless one, were blown there, we beheld O monarch, the mighty Bhimasena, the son of Kunti, sporting in great glee, having quickly slain many hostile warriors endued with great strength.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अनघ! समरदल्लि महाबलसमन्वित शत्रुगळन्नु हननगॊळिसि अतियाद तूर्यनिनादगळु वाद्यगळु मॊळगलु रणदल्लि महाबल कौंतेय भीमसेननु महा हर्षदिंद कूडिदवनागि आटवाडुत्तिरुवुदु कंडुबंदितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -569,6 +661,11 @@ And when in consequence of their joys thousands of trumpets, O sinless one, were
 <details><summary>Ganguli</summary>
 
 And a great swoon overtook all the Kurus. And Karna and Duryodhana repeatedly drew long breaths. When the Kuru grandsire Bhishma fell down, thus, cries of sorrow were heard all round, and the greatest confusion prevailed (among the Kuru army).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुगळल्लियू कूड सम्मोहद तुमुलवुंटायितु. कर्ण-दुर्योधनरू कौरवर धुरंधररू भीष्मनु बीळलु पुनः पुनः सिट्टुसिरु बिडुत्तिद्दरु. ऎल्लकडॆ हाहाकारवॆद्दितु. ऎल्लरू लोकमर्यादॆयन्नु तॊरॆदु वर्तिसतॊडगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -624,6 +721,13 @@ And a great swoon overtook all the Kurus. And Karna and Duryodhana repeatedly dr
 Beholding Bhishma fallen, thy son Dussasana, with great speed, entered the division commanded by Drona. That hero, clad in mail and at the head of his own troops, had been placed by his elder brother (for the protection of Bhishma). That tiger among men now came, plunging the troops he had commanded into grief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु बिद्दुदन्नु नोडि निन्न पुत्र दुःशासननु उत्तम वेगदल्लि द्रोणन सेनॆयत्त धाविसि होदनु.
+
+अण्णनिंद कळुहिसल्पट्ट आ वीर पुरुषव्याघ्रनु तन्न सेनॆयु दुःखिसुत्तिरलु अदन्नु प्रचोदिसुत्ता हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा च पतितं भीष्मं पुत्रो दुःशासनस्तव।  
@@ -651,6 +755,11 @@ Beholding Bhishma fallen, thy son Dussasana, with great speed, entered the divis
 Beholding him coming towards them, the Kauravas surrounded prince Dussasana, desirous, O monarch, of hearing what he had to say. Then Dussasana of Kuru's race informed Drona of Bhishma's slaughter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! बरुत्तिरुव दुःशासननन्नु नोडि एनायितु हेळु ऎंदु कुरुगळु अवनन्नु सुत्तुवरॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमायान्तमभिप्रेक्ष्य कुरवः पर्यवारयन् ।  
@@ -674,6 +783,11 @@ Beholding him coming towards them, the Kauravas surrounded prince Dussasana, des
 <details><summary>Ganguli</summary>
 
 Drona then, hearing those evil tidings, suddenly fell down from his car.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग कौरवनु भीष्मनु निहतनादुदन्नु द्रोणनिगॆ हेळिदनु. आ अप्रियवादुदन्नु केळिद तक्षण द्रोणनु रथदिंद कॆळगॆ बिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -701,6 +815,11 @@ Drona then, hearing those evil tidings, suddenly fell down from his car.
 Then the valiant son of Bharadwaja, quickly recovering his senses, forbade the Kuru army, sire, to continue the fight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग संज्ञॆगळन्नु हिंदॆ पडॆदु प्रतापवान भारद्वाजनु तन्न सेनॆगळु युद्धवन्नु निल्लिसुवंतॆ माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स संज्ञामुपलभ्याशु भारद्वाजः प्रतापवान्।  
@@ -726,6 +845,11 @@ Then the valiant son of Bharadwaja, quickly recovering his senses, forbade the K
 Beholding the Kurus desist from battle, the Pandavas also, through messengers on fleet horses, forbade their orders, ceased to fight, the kings of both armies, putting off their armour, all repaired to Bhishma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुगळु विनिवृत्तरादुदन्नु कंडु पांडवरु कूड शीघ्रग दूतरन्नु कळुहिसि ऎल्ल वलयगळल्लियू युद्धवन्नु निल्लिसुवंतॆ माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विनिवृत्तान्‌ कुरून्‌ दृष्ट्वा पाण्डवाऽपि स्वसैनिकान्।  
@@ -745,6 +869,11 @@ Beholding the Kurus desist from battle, the Pandavas also, through messengers on
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎरडु सेनॆगळु विनिवृत्तराद नंतर परंपरॆयंतॆ ऎल्ल नराधिपरू कवचगळन्नु बिच्चिट्टु भीष्मन बळि बंदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -776,6 +905,11 @@ Beholding the Kurus desist from battle, the Pandavas also, through messengers on
 Desisting from the fight, thousands of (other) warriors then, proceeded towards the high-souled Bhishma like the celestials towards the Lord of all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग नूरारु सहस्रारु योधरु युद्धदिंद हिंदिरुगि अमररु प्रजापतियन्नु हेगो हागॆ आ महात्मन बळिसारिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्युपरम्य ततो युद्धाद् योधाः शतसहस्रशः।  
@@ -799,6 +933,11 @@ Desisting from the fight, thousands of (other) warriors then, proceeded towards 
 <details><summary>Ganguli</summary>
 
 Approaching Bhishma who was then, O bull of Bharata's race, lying (on his bed of arrows), the Pandavas and the Kurus stood there, having offered him their salutations.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मलगिद्द आ भरतर्षभ भीष्मन बळिबंदु पांडवरू कुरुगळू ऒट्टिगे अभिवंदिसि निंतुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -826,6 +965,11 @@ Approaching Bhishma who was then, O bull of Bharata's race, lying (on his bed of
 Then Santanu's son Bhishma of righteous soul addressed the Pandavas and the Kurus who having reverenced him thus, stood before him. And he said,--Welcome to you, ye highly blessed ones! Welcome to you, ye mighty car-warriors! Gratified am I with your sight, ye that are the equals of the very gods.--Thus addressing them with his head hanging down, he once more said,--'My head is hanging down greatly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कैमुगिदु मुंदॆ निंतिद्द पांडवरन्नू कुरुगळन्नू उद्देशिसि धर्मात्म भीष्म शांतनवनु हीगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ पाण्डून्‌ कुरूंश्चैव प्रणिपत्याग्रतः स्थितान्।  
@@ -846,6 +990,11 @@ Then Santanu's son Bhishma of righteous soul addressed the Pandavas and the Kuru
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“महाभागरे! निमगॆ स्वागत! महारथरे! निमगॆ स्वागत! अमरोपमरागिरुव निम्म दर्शनदिंद नानु तृप्तनागिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वागतं वो महाभागाः स्वागतं वो महारथाः।  
@@ -865,6 +1014,11 @@ Then Santanu's son Bhishma of righteous soul addressed the Pandavas and the Kuru
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति अवरन्नु अभिनंदिसि अवनु तन्न तलॆयु जोलाडुत्तिरलु “नन्न शिरवु जोलाडुत्तिदॆ. इदक्कॆ उपधानवन्नु नीडि!” ऎंदु हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -896,6 +1050,11 @@ Then Santanu's son Bhishma of righteous soul addressed the Pandavas and the Kuru
 Let a pillow be given to me!--The kings (standing there) then fetched many excellent pillows that were very soft and made of very delicate fabrics.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग नृपरु कोमलवू मृदुवू आद हलवु तलॆदिंबुगळन्नु तंदरु. आदरॆ पितामहनु अवुगळ्यावुदन्नू इष्टपडलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो नृपाः समाजह्रुस्तनूनि च मृदूनि च।  
@@ -919,6 +1078,11 @@ Let a pillow be given to me!--The kings (standing there) then fetched many excel
 <details><summary>Ganguli</summary>
 
 The grandsire, however, desired them not.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्रनु नगुत्ता आ नृपरिगॆ हेळिदनु: “पार्थिवरे! वीरशय्यॆगॆ इवु तक्कुदादवल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -948,6 +1112,11 @@ That tiger among men then said unto those kings with a laugh,--These, ye kings, 
 Give me a pillow such as thou regardest to be fit!--'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग सर्वलोकमहारथ दीर्घबाहु पांडव नरश्रेष्ठ धनंजयनन्नु वीक्षिसि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वीक्ष्य नरश्रेष्ठमभ्यभाषत पाण्डवम्।  
@@ -971,6 +1140,11 @@ Give me a pillow such as thou regardest to be fit!--'"
 <details><summary>Ganguli</summary>
 
 "Sanjaya said,--'Stringing then his large bow and reverentially saluting the grandsire, Arjuna, with eyes filled with tears, said these words, O foremost one among the Kurus, O thou that art the first among all wielders of weapons, command me, O invincible one, for I am thy slave!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“धनंजय महाबाहो! नन्न ई शिरस्सु जोलाडुत्तिदॆ. इदक्कॆ युक्तवादुदु एनॆंदु नीनु योचिसुत्तीयो अंतह तलॆदिंबन्नु नीडु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1009,6 +1183,11 @@ Give me a pillow such as thou regardest to be fit!--'"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु महाचापवन्नु कॆळगिट्टु, पितामहनन्नु नमस्करिसि, कण्णुगळल्लि कण्णीरन्नु तुंबिसिकॊंडु ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समारोप्य महच्चापमभिवाद्य पितामहम् ।  
@@ -1035,6 +1214,11 @@ _संजय कहते हैं—_ राजन्! तब अर्जु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“कुरुश्रेष्ठ! सर्व शस्त्रभृतरल्लि श्रेष्ठ! आज्ञापिसु! दुर्धर्ष! पितामह! नानु निन्न सेवक. एनु माडलि?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1067,6 +1251,11 @@ _संजय कहते हैं—_ राजन्! तब अर्जु
 What shall I do, O grandsire!--Unto him Santanu's son said,--My head, O sire, hangeth down!--O foremost one among the Kuru's O Phalguni, get me a pillow! Indeed, give me one without delay O hero, that would become my bed!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शांतनवनु अवनिगॆ हेळिदनु: “मगू! नन्न शिरवु जोलाडुत्तिदॆ. कुरुश्रेष्ठ! फल्गुन! ननगॆ तलॆदिंबन्नु माडिकॊडु. वीर! ई शयनक्कॆ अनुरूपवादुदन्नु शीघ्रवागि नीडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीच्छान्तनवः शिरो मे तात लम्बते।  
@@ -1097,6 +1286,11 @@ What shall I do, O grandsire!--Unto him Santanu's son said,--My head, O sire, ha
 <details><summary>Ganguli</summary>
 
 Thou O Partha, art competent, thou art the foremost of all wielders of bows! Thou art conversant with the duties of Kshatriyas and thou art endued with intelligence and goodness!--Then Phalguni, saying,--So be it--desired to do Bhishma's bidding.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! महाबाहो! एकॆंदरॆ नीनु सर्वधनुष्मतरल्लि श्रेष्ठ. क्षत्रधर्मवन्नु तिळिदिरुवॆ. बुद्धिसत्त्वगुणान्वितनागिरुवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1133,6 +1327,13 @@ Thou O Partha, art competent, thou art the foremost of all wielders of bows! Tho
 Taking up Gandiva and a number of straight shafts, and inspiring them with mantras, and obtaining the permission of that illustrious and mighty car-warrior of Bharata's race, Arjuna then, with three keen shafts endued with great force, supported Bhishma's head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+फल्गुननादरो हागॆये आगलॆंदु हेळि अवन हेळिकॆयन्नु पूरैसलु तॊडगिदनु. गांडीववन्नु हिडिदु नतपर्वण शरगळन्नु अभिमंत्रिसिदनु.
+
+भरतर प्रमुख आ महात्मन अनुमतियन्नु पडॆदु महावेगद मूरु तीक्ष्ण बाणगळिंद अवन शिरवन्नु मेलक्कॆत्तिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 फाल्गुनोऽपि तथेत्युक्त्वा व्यवसायमरोचयत् ॥ ४३ ॥  
@@ -1167,6 +1368,11 @@ Taking up Gandiva and a number of straight shafts, and inspiring them with mantr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अभिप्रायवन्नु तिळिदुकॊंड धर्मात्म सव्यसाचियिंद धर्मार्थतत्त्वविदु भरतश्रेष्ठ भीष्मनु संतुष्टनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1207,6 +1413,11 @@ Then that chief of the Bharatas, viz., Bhishma of virtuous soul, conversant with
 'Sanjaya continued,--"Then there came unto him some surgeons well trained (in their science) and skilled in plucking out arrows, with all becoming appliances (of their profession).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीडिद तलॆदिंबिगागि कुंतीपुत्र योधरल्लि श्रेष्ठ, सुहृदयर प्रीतिवर्धक धनंजयनन्नु प्रतिनंदिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपधानेन दत्तेन प्रत्यनन्दद् धनंजयम् ॥ ४६ ॥  
@@ -1241,6 +1452,11 @@ Then that chief of the Bharatas, viz., Bhishma of virtuous soul, conversant with
 Beholding them, the son of Ganga said unto thy son,--'Let these physicians, after proper respect being paid to them, be dismissed with presents of wealth. Brought to such a plight, what need have I now of physicians?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पांडव! हासिगॆगॆ तक्कुदाद तलॆदिंबन्ने ऒदगिसिकॊट्टिद्दीयॆ. बेरॆ एनन्नादरू कॊट्टिद्दरॆ सिट्टिनिंद नानु निन्नन्नु शपिसुत्तिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शयनस्यानुरूपं मे पाण्डवोपहितं त्वया।  
@@ -1271,6 +1487,11 @@ Beholding them, the son of Ganga said unto thy son,--'Let these physicians, afte
 I have won the most laudable and the highest state ordained in Kshatriya observances!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! धर्मदल्लि निष्ठॆयन्निट्टिरुव क्षत्रियरु इदे रीतिय शरतल्पद मेलॆ मलगबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेव महाबाहो धर्मेषु परितिष्ठता।  
@@ -1297,6 +1518,11 @@ I have won the most laudable and the highest state ordained in Kshatriya observa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बीभत्सुविगॆ हीगॆ हेळि पांडवर हत्तिर निंतिद्द ऎल्ल राजरु मत्तु राजपुत्ररिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तु बीभत्सुं सर्वांस्तानब्रवीद् वचः।  
@@ -1322,6 +1548,11 @@ I have won the most laudable and the highest state ordained in Kshatriya observa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नृपरे! ई हासिगॆयन्नु नोडि. ई शय्यॆयल्लिये नानु रविय आवर्तनदवरॆगॆ मलगिरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यध्वमुपधानं मे पाण्डवेनाभिसंधितम् ।  
@@ -1344,6 +1575,11 @@ I have won the most laudable and the highest state ordained in Kshatriya observa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यावाग वैश्रवणनिरुव दिक्किगॆ उत्तम तेजस्सिन रथदल्लि किरणगळिंद लोकगळन्नु सुडुत्ता दिवाकरनु होगुत्तानो आवाग नानु सुहृदवू सुप्रियवू आद प्राणगळन्नु बिडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये तदा मां गमिष्यन्ति ते च प्रेक्ष्यन्ति मां नृपाः।  
@@ -1365,6 +1601,11 @@ I have won the most laudable and the highest state ordained in Kshatriya observa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृपरे! नानिरुव इल्लि सुत्तलू कंदकवन्नु तोडिरि. नूरारु शरगळिंद चुच्चल्पट्ट नानु इल्लिये विवस्वतनन्नु ध्यानिसुत्तिरुत्तेनॆ. पार्थिवरे! ईगलादरू नीवु वैरत्ववन्नु बिसुटु युद्धदिंद विरतरागिरि!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1425,6 +1666,11 @@ Ye kings, lying as I do on a bed of arrows, it is not proper for me to submit no
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग शरीरदल्लि चुच्चुकॊंडिरुव बाणगळन्नु तॆगॆयुवुदरल्लि कुशलराद सकलविधद उपकरणगळिंदलू युक्तराद कुशलरू सुशिक्षितरू आद वैद्यरु बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपातिष्ठन्नथो वैद्याः शल्योद्धरणकोविदाः ॥ ५५ ॥  
@@ -1451,6 +1697,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरन्नु नोडि जाह्नवी पुत्रनु ई मातुगळन्नु हेळिदनु: “ई चिकित्सकरिगॆ कॊडबेकादुदन्नु कॊट्टु गौरविसि कळुहिसिकॊडि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1481,6 +1732,13 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु ई अवस्थॆयल्लिरुवाग वैद्यरिगॆ इल्लि याव कॆलसवू इल्ल. क्षत्रधर्मवु प्रशंसॆमाडुव उत्तम गतियन्नु नानु हॊंदिद्देनॆ.
+
+महीपालरे! शरतल्पगतनागिरुव ननगॆ इदु धर्मवागुवुदिल्ल. नराधिपरे! ई बाणगळॊंदिगे अंत्यदल्लि दग्धनागबेकॆंदु इच्चिसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1514,6 +1772,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 With these arrows on my body, ye rulers of men, should I be burnt!'--Hearing these words of his, thy son Duryodhana dismissed those physicians, having honoured them as they deserved.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन आ मातन्नु केळि निन्न पुत्र दुर्योधननु यथार्हवागि वैद्यरन्नु गौरविसि कळुहिसिकॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा वचनं तस्य पुत्रो दुर्योधनस्तव ॥ ५९ ॥  
@@ -1543,6 +1806,11 @@ With these arrows on my body, ye rulers of men, should I be burnt!'--Hearing the
 <details><summary>Ganguli</summary>
 
 Then those kings of diverse realms, beholding that constancy in virtue displayed by Bhishma of immeasurable energy, were filled with wonder.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमिततेजस्वि भीष्मन परम धर्मनिष्ठॆयन्नु नोडि नाना जनपदेश्वररु विस्मयगॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1579,6 +1847,13 @@ Then those kings of diverse realms, beholding that constancy in virtue displayed
 <details><summary>Ganguli</summary>
 
 Having given a pillow to thy sire thus, those rulers of men, those mighty car-warriors, viz., the Pandavas and the Kauravas, united together, once more approached the high-souled Bhishma lying on that excellent bed of his. Reverentially saluting that high-souled one and circumambulating him thrice, and stationing guards all around for his protection, those heroes, with bodies drenched in blood, repaired for rest towards their own tents in the evening, their hearts plunged into grief and thinking of what they had seen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनेश्वर! निन्न तंदॆगॆ तलॆदिंबन्नु माडिकॊट्टु पांडवरु मत्तु कौरवर सहित ऎल्ल महारथरू शुभ शयनदल्लि मलगिद्द महात्म भीष्मन बळिसारि प्रदक्षिणॆगळन्नू माडि अभिवंदिसिदरु.
+
+भीष्मनिगॆ ऎल्ल कडॆगळिंद रक्षणॆय व्यवस्थॆयन्नु माडि सायंकाल रक्तसिक्तराद वीररु  तम्म तम्म शिबिरगळन्नु स्मरिसिकॊळ्ळुत्ता परम आतुरदिंद बिडारगळिगॆ तॆरळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1625,6 +1900,11 @@ Having given a pillow to thy sire thus, those rulers of men, those mighty car-wa
 Then at the proper time, the mighty Madhava, approaching the Pandavas, those mighty car-warriors cheerfully seated together and filled with joy at the fall of Bhishma, said unto Dharma's son Yudhishthira these words,--"By good luck victory hath been thine, O thou of Kuru's rare!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मन पतनदिंद हृष्टरागि, परम प्रीतरागिद्द महारथ पांडवर बळिबंदु यादवनु कालक्कॆ तक्कंतॆ धर्मपुत्र युधिष्ठिरनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निविष्टान् पाण्डवांश्चैव प्रीयमाणान्‌ महारथान्।  
@@ -1651,6 +1931,11 @@ Then at the proper time, the mighty Madhava, approaching the Pandavas, those mig
 <details><summary>Ganguli</summary>
 
 By good luck hath Bhishma been overthrown, who is unslayable by men, and is a mighty car-warrior of aim incapable of being baffled!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कौरव्य! अदृष्टवषात् विजयिगागिरुवॆ. अदृष्टवषात् भीष्मनु कॆळगुरुळिदनु. पार्थ! ई सत्यसंध महारथनु, सर्वशस्त्रपारगनु मनुष्यरिंद अथवा देवतॆगळिंद अवध्य. केवल दृष्टिपातदिंदले इतररन्नु ध्वंसमाडबल्ल निन्नन्नु समीपिसिद अवनु निन्न घोर दृष्टियिंदले दग्धनादनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1684,6 +1969,11 @@ By good luck hath Bhishma been overthrown, who is unslayable by men, and is a mi
 <details><summary>Ganguli</summary>
 
 Or, perhaps, as destiny would have it, that warrior who was master of every weapon, having obtained thee for a foe that canst slay with thy eyes alone, hath been consumed by thy wrathful eye!--Thus addressed by Krishna, king Yudhishthira the just, replied unto Janardana, saying,--Through Thy grace is Victory, through Thy wrath is Defeat! Thou art dispeller of the fears of those that are devoted to thee. Thou art our refuge!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळिद जनार्दननिगॆ धर्मराजनु उत्तरिसिदनु: “निन्न प्रसाददिंद जय. निन्न क्रोधदिंद पराजय. भक्तरिगॆ अभयंकरनागिरुव कृष्ण! नीने नमगॆ शरण्य.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1726,6 +2016,11 @@ Or, perhaps, as destiny would have it, that warrior who was master of every weap
 It is not wonderful that they should have victory whom Thou always protectest in battle, and in whose welfare Thou art always engaged, O Kesava! Having got Thee for our refuge, I do not regard anything as wonderful!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशव! नीनु यारवनागिरुवॆयो अवरिगॆ जयवॊदगिदरॆ आश्चर्यवेनिल्ल. समरदल्लि नित्यवू नीनु नमगॆ रक्षक. नित्यवू नीनु नम्म हितरत. सर्वथा निन्नन्नु पडॆदिरुवाग इदु आश्चर्यवेनल्ल ऎंदु ननगन्निसुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनाश्चर्यो जयस्तेषां येषां त्वमसि केशव।  
@@ -1758,6 +2053,11 @@ It is not wonderful that they should have victory whom Thou always protectest in
 Thus addressed by him, Janardana answered with a smile,--O best of kings, these words can come from thee alone!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळिदुदक्कॆ मुगुळ्नक्कु जनार्दननु “पार्थिवोत्तम! ई मातु निनगॆ युक्तरूपवे आगिदॆ” ऎंदु उत्तरिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः प्रत्युवाच स्मयमानो जनार्दनः।  
@@ -1767,6 +2067,11 @@ Thus addressed by him, Janardana answered with a smile,--O best of kings, these 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरके ऐसा कहनेपर जनार्दन श्रीकृष्णने मुसकराते हुए कहा—‘नृपश्रेष्ठ! आपका कथन सर्वथा युक्तिसंगत है’॥७१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भीष्मवध पर्वदल्लि भीष्मोपधानदान ऎन्नुव नूराहदिनैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

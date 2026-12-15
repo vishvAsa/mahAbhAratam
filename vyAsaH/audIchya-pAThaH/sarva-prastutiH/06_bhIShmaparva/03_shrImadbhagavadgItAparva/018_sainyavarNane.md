@@ -14,6 +14,11 @@ title_full = "018 कौरव-सेनाका कोलाहल तथा �
 
 कौरवसेनाका कोलाहल तथा भीष्मके रक्षकोंका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुरुसेनावर्णनॆ (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "018 कौरव-सेनाका कोलाहल तथा �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “महाराज! आग मुहूर्तकालदल्लिये उत्साहदिंद बंदिरुव योधर हृदयवन्नु कंपिसुव तुमुल शब्धवु केळिबंदितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -54,6 +64,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शंख-दुंदुभिगळ निर्घोषदिंद, आनॆगळ घीळिनिंद, रथचक्रगळ घोषदिंद वसुंधरॆयु अतीव नोविगॊळगादळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शङ्खदुन्दुभिघोषैश्च वारणानां च बृंहितैः।  
@@ -77,6 +92,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 <details><summary>Ganguli</summary>
 
 Sanjaya said,--"Soon after, O king, a loud uproar, causing the heart to tremble was heard, made by the combatants ready for the fight. Indeed, with the sounds of conches and drums, the grunts of elephants, and the clatter of car-wheels, the Earth seemed to rend in twain. And soon the welkin and the whole Earth was filled with the neigh of chargers and the shouts of combatants. O irresistible one, the troops of thy sons and of the Pandavas both trembled when they encountered each other. There (on the field of battle) elephants and cars, decked in gold, looked beautiful like clouds decked with lightning. And standards of diverse forms, O king, belonging to the combatants on thy side, and adorned with golden rings, looked resplendent like fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग क्षणदल्लि आकाश दिक्कुगळु कुदुरॆगळ हेंकार मत्तु योधर गर्जनॆगळ शब्धगळिंद तुंबिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -105,6 +125,11 @@ Sanjaya said,--"Soon after, O king, a loud uproar, causing the heart to tremble 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न दुर्धर्ष पुत्रर मत्तु पांडवर सेनॆगळु परस्पररन्नु सेरि तत्तरिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्राणां तव दुर्धर्ष पाण्डवानां तथैव च।  
@@ -125,6 +150,11 @@ Sanjaya said,--"Soon after, O king, a loud uproar, causing the heart to tremble 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि बंगारदिंद विभूषितराद आनॆ-रथगळु मिंचिनिंद कूडिद मोडगळंतॆ हॊळॆयुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र नागा रथाश्चैव जाम्बूनदविभूषिताः।  
@@ -144,6 +174,11 @@ Sanjaya said,--"Soon after, O king, a loud uproar, causing the heart to tremble 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! निन्न सेनॆय बहुविधाकारद ध्वजगळु मत्तु कांचनांगदर सुरुळिगळु उरियुत्तिरुव पावकनंतॆ तोरिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -170,6 +205,11 @@ Sanjaya said,--"Soon after, O king, a loud uproar, causing the heart to tremble 
 And those standards of thy side and theirs, resembled, O Bharata, the banners of Indra in his celestial mansions. And the heroic warriors all accoutred and cased in golden coats of mail endued with the effulgence of the blazing Sun, themselves looked like blazing fire or the Sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! निन्न मत्तु शत्रुगळ शुभवाद महेंद्र ध्वजगळु महेंद्रन सदनदंतॆ तोरिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वेषां चैव परेषां च समदृश्यन्त भारत।  
@@ -189,6 +229,11 @@ And those standards of thy side and theirs, resembled, O Bharata, the banners of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सन्नद्धरागिद्द प्रज्वलिसुव सूर्यनंतॆ प्रभॆयिद्द कांचन कवचगळिद्द आ वीररु प्रज्वलिसुत्तिरुव ग्रहगळंतॆ कंडुबंदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +258,11 @@ And those standards of thy side and theirs, resembled, O Bharata, the banners of
 <details><summary>Ganguli</summary>
 
 All the foremost warriors amongst the Kurus, O king, with excellent bows, and weapons upraised (for striking), with leathern fences on their hands, and with standards,--those mighty bowmen, of eyes large as those of bulls, all placed themselves at the heads of their (respective) divisions. And these amongst thy sons, O king, protected Bhishma from behind, viz..
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बण्ण बण्णद करबंधगळन्नु धरिसिद्द, आयुधगळन्नु ऎत्तिहिडिद ऋषभाक्ष महेष्वास पताकिगळु सेनॆगळ मुंदॆ इद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -248,6 +298,13 @@ All the foremost warriors amongst the Kurus, O king, with excellent bows, and we
 <details><summary>Ganguli</summary>
 
 Dussasana, and Durvishaha, and Durmukha, and Dussaha and Vivinsati, and Chitrasena, and that mighty car-warrior Vikarna. And amongst them were Satyavrata, and Purumitra, and Jaya, and Bhurisravas, and Sala. And twenty thousand car-warriors followed them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! भीष्मनन्नु हिंदिनिंद निन्न पुत्रराद दुःशासन, दुर्विषह, दुर्मुख, विविंशति, चित्रसेन मत्तु मुहारथि विकर्णरु रक्षिसुत्तिद्दरु.
+
+अवरन्नु अनुसरिसि सत्यव्रत, पुरुमित्र, जय, भूरिश्रव, शल, हागू इप्पत्तु साविर रथगळु होदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -291,6 +348,11 @@ Dussasana, and Durvishaha, and Durmukha, and Dussaha and Vivinsati, and Chitrase
 The Abhishahas, the Surasenas, the Sivis, and the Vasatis, the Swalyas, the Matsyas, the Amvashtas, the Trigartas, and the Kekayas, the Sauviras, the Kitavas, and the dwellers of the Eastern, Western, and the Northern countries,--these twelve brave races were resolved to fight reckless of the lives. And these protected the grandsire with a multitudinous array of cars.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अभीषाहरु, शूरसेनरु, शिबिगळु, वसातयरु, शाल्वरु, मत्स्यरु, अंबष्ठरु, त्रिगर्तरु, केकयरु, सौवीररु, कितवरु, प्राच्यरु, पतीच्यरु, उदीच्यरु, मालवरु ई हन्नॆरडु जनपदगळु, ऎल्लरू तनुवन्नु त्यजिसिद शूररु, महा रथगुंपुगळॊंदिगॆ पितामहनन्नु रक्षिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभीषाहाः शूरसेनाः शिबयोऽथ वसातयः ॥ १२ ॥  
@@ -329,6 +391,11 @@ The Abhishahas, the Surasenas, the Sivis, and the Vasatis, the Swalyas, the Mats
 And with a division that consisted of ten thousand active elephants, the king of Magadha followed that large car division.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हत्तु साविर तरस्वि आनॆगळ सेनॆयॊंदिगॆ नृपति मागधनु आ सेनॆयन्नु अनुसरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनीकं दशसाहस्रं कुञ्जराणां तरस्विनाम्।  
@@ -348,6 +415,11 @@ And with a division that consisted of ten thousand active elephants, the king of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सेनॆगळ मध्यॆ रथगळ चक्रगळन्नु कायुववरु मत्तु आनॆगळ पादगळन्नु रक्षिसुत्तिद्दवर संख्यॆये ६० लक्षवागित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +451,11 @@ And with a division that consisted of ten thousand active elephants, the king of
 They that protected the wheels of the cars and they that protected the elephants, numbered full six millions. And the foot-soldiers that marched in advance (of the army), armed with bows, swords, and shields, numbered many hundreds of thousands. And they fought also using their nails and bearded darts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दनुस्सु, खड्ग तोमरगळन्नु हिडिदु सेनॆगळ मुंदॆ होगुत्तिद्द पदातिगळ संख्यॆयु अनेक लक्षगळागित्तु. अवरु उगुरु मत्तु प्रासगळन्नू बळसि होराडुववरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पादाताश्चाग्रतोऽगच्छन् धनुश्चर्मासिपाणयः ।  
@@ -406,6 +483,11 @@ And the ten and one Akshauhinis of thy son, O Bharata, looked, O mighty king, li
 [^g6_6_18_1_n1]: The Bombay edition reads Yamunantara for Yamunantare of the Bengal texts. The difference in meaning is not very material.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! महाराज! हन्नॊंदु अक्षौहिणिय निन्न पुत्रन सेनॆयु गंगॆयिंद अगलिद यमुनॆयंतॆ तोरितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षौहिण्यो दशैका च तव पुत्रस्य भारत।  
@@ -415,6 +497,11 @@ And the ten and one Akshauhinis of thy son, O Bharata, looked, O mighty king, li
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भारत! महाराज! आपके पुत्रकी ये ग्यारह अक्षौहिणी सेनाएँ यमुनामें मिली हुई गंगाके समान दिखायी देती थीं॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भगवद्गीता पर्वदल्लि सैन्यवर्णनॆयॆंब हदिनॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

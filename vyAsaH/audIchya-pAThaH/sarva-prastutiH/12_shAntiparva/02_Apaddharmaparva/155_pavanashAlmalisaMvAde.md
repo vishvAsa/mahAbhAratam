@@ -29,6 +29,11 @@ title_full = "155 नारदजीका सेमल-वृक्षको �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शल्मले! बंधुत्वदिंद अथवा सख्यदिंद सर्वत्रग भीम अनिलनु सततनू निन्नन्नु पालिसुत्तिद्दानॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बन्धुत्वादथवा सख्याच्छाल्मले नात्र संशयः।  
@@ -59,6 +64,11 @@ _नारदजीने कहा—_ शाल्मले! इसमें �
 "Narada said, 'Without doubt, O Salmali, the terrible and irresistible god of the wind always protects thee from friendliness or amity. It seems, O Salmali, that a close intimacy has come to subsist between thee and the Wind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शल्मले! नीनु वायुविन ऎदिरु अत्यंत विनम्रनागि “नानु निन्नवने आगिद्देनॆ” ऎंदु हेळुत्तिरबहुदु. आदुदरिंदले मारुतनु सदा निन्नन्नु रक्षिसुत्तिरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न्यग्भावं परमं वायोः शाल्मले त्वमुपागतः।  
@@ -84,6 +94,11 @@ _नारदजीने कहा—_ शाल्मले! इसमें �
 It seems thou hast said unto him these words, viz., 'I am thine,' and it is for this reason that the Wind-god protects thee. I do not see the tree or mountain or mansion in this world that may not, I think, be broken by the Wind. Without doubt thou standest here with all thy branches and twigs and leaves, simply because, O Salmali, thou art protected by the Wind for some reason or reasons (unknown to us).'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वायुविन बलदिंद भग्नवागद याव दृढ वृक्षवन्नागली पर्वतवन्नागली ई भूमियल्लि नोडिल्ल ऎंदु नन्न मत.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तं पश्याम्यहं वृक्षं पर्वतं वेश्म चेदृशम्।  
@@ -103,6 +118,11 @@ It seems thou hast said unto him these words, viz., 'I am thine,' and it is for 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शल्मले! अवश्यवागियू यावुदो कारणदिंद प्रेरितनागि वायुदेवनु निश्चितरूपदल्लि सपरिवार निन्न रक्षणॆयन्नु माडुत्तिद्दानॆ. इदरिंदले नीनु हीगॆ निंतिद्दीयॆ ऎन्नुवुदरल्लि संदेहवे इल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +152,11 @@ It seems thou hast said unto him these words, viz., 'I am thine,' and it is for 
 <details><summary>Ganguli</summary>
 
 "The Salmali said, 'The Wind, O regenerate one, is neither my friend nor mate nor well-wisher. Indeed, he is neither my great Ordainer that he should protect me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शल्मलियु हेळितु: “ब्रह्मन्! वायुवु नन्न सखनू अल्ल, बंधुवू अल्ल, सुहृदनू अल्ल. नन्नन्नु रक्षिसलु आ अनिलनु परमेष्ठि ब्रह्मनू अल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -168,6 +193,11 @@ My fierce energy and might, O Narada, are greater than the Wind's. In truth, the
 "Narada said, 'O Salmali, thy protection seems to be thoroughly perverse.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारद! नन्न तेजोबलवु वायुविगिंत भयंकरवागिदॆ. वायुवु नन्न प्राणशक्तिय हदिनॆंटरल्लि ऒंदु अंशदष्टन्नू हॊंदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम तेजो बलं भीमं वायोरपि हि नारद।  
@@ -187,6 +217,13 @@ My fierce energy and might, O Narada, are greater than the Wind's. In truth, the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वायुव परम बलदिंद वृक्ष, पर्वत मत्तु इतर वस्तुगळन्नु मुरियुत्ता नन्न बळि बंदाग नानु बलदिंद अवन वेगवन्नु तडॆयुत्तेनॆ. [^bmr_12_150_150_6]
+
+[^bmr_12_150_150_6]: परुषो ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +248,11 @@ My fierce energy and might, O Narada, are greater than the Wind's. In truth, the
 <details><summary>Ganguli</summary>
 
 There is no doubt in this.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवर्षे! ई रीति नानु ध्वंसमाडुव वायुविन गतियन्नु अनेक बारि तडॆदिद्देनॆ. अदरिंद अवनु कुपितनादरू ननगॆ अवन भयविल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -243,6 +285,11 @@ There is no doubt in this.
 There is no created thing which is equal to the Wind in strength.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “शल्मले! ई विषयदल्लि निन्न दृष्टियु विपरीतवागिदॆ ऎन्नुवुदरल्लि संशयविल्ल. एकॆंदरॆ वायुविन बलद समान याव जीविय बलवू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शाल्मले विपरीतं ते दर्शनं नात्र संशयः।  
@@ -268,6 +315,11 @@ _नारदजीने कहा—_ शाल्मले! इस विष�
 Even Indra, or Yama, or Vaisravana, the lord of the waters, is not equal to the god of the wind in might. What need, therefore, be said of thee that art only a tree?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वनस्पते! इंद्र, यम, वैश्रवण कुबेर मत्तु जलेश्वर वरुण इवरू कूड वायुविन समान बलशालिगळल्ल. इन्नु निन्नंतह साधारण वृक्षवेनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रो यमो वैश्रवणो वरुणश्च जलेश्वरः।  
@@ -287,6 +339,11 @@ Even Indra, or Yama, or Vaisravana, the lord of the waters, is not equal to the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शल्मले! भुवियल्लि याव जीवियू स्वल्पवादरू चलिसुत्तिदॆ ऎंदरॆ आ चलनाशक्ति मत्तु जीववन्नु नीडुववनु सर्वत्र सामर्थ्यशाली प्रभु भगवान् वायुवे आगिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -311,6 +368,11 @@ Even Indra, or Yama, or Vaisravana, the lord of the waters, is not equal to the 
 <details><summary>Ganguli</summary>
 
 Whatever creature in this world, O Salmali, does whatever act, the illustrious Wind-god it is that is at all times the cause of that act, since it is he that is the giver of life. When that god exerts himself with propriety, he makes all living creatures live at their ease. When, however, he exerts improperly, calamities overtake the creatures of the world. What else can it be than weakness of understanding which induces thee to thus withhold thy worship from the god of wind, that foremost of creatures in the universe, that being deserving of worship? Thou art worthless and of a wicked understanding.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवनु सरियागि प्राणवे मॊदलाद रूपगळल्लि विस्तरितनादाग समस्त प्राणिगळल्लियू चलनॆयुंटागुत्तदॆ मत्तु इवनु सरियागि कॆलसमाडदिद्दरॆ प्राणिगळ शरीरदल्लि विकृतियुंटागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -344,6 +406,11 @@ Whatever creature in this world, O Salmali, does whatever act, the illustrious W
 Indeed, thou indulgest only in unmeaning brag. Thy intelligence being confounded by wrath and other evil passions, thou speakest only untruths, O Salmali! I am certainly angry with thee for thy indulging in such speeches.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वसत्त्वगळल्लिये श्रेष्ठ पूज्य वायुवन्नु ई रीति नीनु गौरविसुवुदिल्लवॆंदादरॆ इदु निन्न बुद्धिय लघुत्ववल्लदे इन्नेनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वमेवंविधं वायुं सर्वसत्त्वभृतां वरम्।  
@@ -363,6 +430,11 @@ Indeed, thou indulgest only in unmeaning brag. Thy intelligence being confounded
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शल्मले! दुर्बुद्धे! नीनु सारहीननु. केवल अतियागि मातनाडुत्तीयॆ. क्रोध मॊदलाद दुर्गुणगळिंद प्रेरितनागि सुळ्ळु हेळुत्तिद्दीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -387,6 +459,11 @@ Indeed, thou indulgest only in unmeaning brag. Thy intelligence being confounded
 <details><summary>Ganguli</summary>
 
 I shall myself report to the god of the wind all these derogatory words of thine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु ई रीति मातनाडुवुदरिंद नन्न मनदल्लि रोषवुंटागिदॆ. स्वयं नाने वायुविगॆ निन्न ई दुर्वचनगळन्नु तिळिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -415,6 +492,15 @@ I shall myself report to the god of the wind all these derogatory words of thine
 <details><summary>Ganguli</summary>
 
 Chandanas, and Syandanas, and Salas, and Saralas and Devadarus and Vetavas and Dhanwanas and other trees of good souls that are far stronger than thou art, have never, O thou of wicked understanding, uttered such invectives against the Wind. All of them know the might of the Wind as also the might that is possessed by each of them. For these reasons those foremost of trees bow down their heads in respect to that deity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चंदन, नॆम्मिगिड, शाल, सरल, देवदारु, बागिरुव बॆत्त, मत्तु अन्य बलवत्तर कृतात्म वृक्षगळू वायुवन्नु निन्नंतॆ आक्षेपिसुवुदिल्ल. दुर्बुद्धे!  अवरु वायुविन मत्तु तम्म बलवन्नु चॆन्नागि तिळिदुकॊंडिद्दारॆ. आदुदरिंद आ श्रेष्ठ वृक्षगळु वायुदेवन ऎदिरु तलॆबागुत्तारॆ. नीनादरो मोहपरवशनागि वायुविन अनंत बलवन्नु तिळिदुकॊंडिल्ल.”” [^bmr_12_150_150_7] [^bmr_12_150_150_8]
+
+[^bmr_12_150_150_7]: स्यंदनैः ऎंब पाठांतरविदॆ (गीता प्रॆस्). इल्लि ई शब्धवे सरियागि तोरुत्तदॆ. स्यंदन ऎंदरॆ तिनिषवृक्ष अथवा नॆम्मि गिड.
+
+[^bmr_12_150_150_8]: इदर नंतर गीता प्रॆस् नल्लि ई ऒंदु श्लोकार्धविदॆ: एवं तस्माद्गमिष्यामि सकाशं मातरिष्वनः।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -462,6 +548,11 @@ Thou, however, through folly, knowest not the infinite might of the Wind. I shal
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तुम तो मोहवश वायुके अनन्त बलको कुछ समझते ही नहीं हो; अतः अब मैं यहाँसे सीधे वायुदेवके ही पास जाऊँगा॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि आपद्धर्म पर्वदल्लि पवनशाल्मलिसंवाद ऎन्नुव नूराऐवत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

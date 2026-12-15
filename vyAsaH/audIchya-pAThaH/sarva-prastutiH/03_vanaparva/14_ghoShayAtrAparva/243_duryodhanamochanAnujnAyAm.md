@@ -14,6 +14,11 @@ title_full = "243 युधिष्ठिरका भीमसेनको ग
 
 युधिष्ठिरका भीमसेनको गन्धर्वोंके हाथसे कौरवोंको छुड़ानेका आदेश और इसके लिये अर्जुनकी प्रतिज्ञा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गडुसागि मातनाडबारदॆंदु भीमनिगॆ हेळि युधिष्ठिरनु तम्मंदिरिगॆ दुर्योधनादिगळन्नु गंधर्वर सॆरॆयिंद बिडिसिकॊंडु बरलु आदेशिसिदुदु (1-18). अर्जुननु कौरवरन्नु बिडुगडॆगॊळिसुव प्रतिज्ञॆमाडिदुदु (19-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "243 युधिष्ठिरका भीमसेनको ग
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'O child, why dost thou use language such as this, towards the frightened Kurus, who are now in adversity and who have come to us, solicitous of protection!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “कष्टदल्लिरुव, भयार्तरागि नम्म शरणु बंदिरुव इवरिगॆ नीनु एकॆ ई रीति मातनाडबेकु मगू!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _युधिष्ठिर बोले—_ तात! ये लोग भय
 O Vrikodara, disunions and disputes do take place amongst those that are connected in blood.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृकोदर! दायादिगळल्लि भेद कलहगळु नडॆयुत्तवॆ. वैरत्ववु मुंदुवरॆदरू कुटुंब धर्मवु नशिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवन्ति भेदा ज्ञातीनां कलहाश्च वृकोदर।  
@@ -83,6 +98,11 @@ O Vrikodara, disunions and disputes do take place amongst those that are connect
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ हॊरगिनवरु यारादरू कुलदवरन्नु आक्रमिसिदरॆ संतरु आ हॊरगिनवर उद्धटतनवन्नु सहिसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -117,6 +137,11 @@ O Vrikodara, disunions and disputes do take place amongst those that are connect
 Hostilities such as these do go on.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई दुर्बुद्धि गंधर्वनु नावु इल्लि बहुकालदिंद उळिदुकॊंडिद्देवॆ ऎंदु तिळिदिद्दानॆ. आदरू अवनु नम्मन्नु निर्लक्षिसि नमगॆ अप्रियवादुदन्नु माडिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (परैः परिभवे प्राप्ते वयं पञ्चोत्तरं शतम्।  
@@ -144,6 +169,11 @@ Hostilities such as these do go on.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गंधर्वरु रणदल्लि बलवन्नुपयोगिसि दुर्योधननन्नु सॆरॆहिडिदुदरिंद मत्तु हॊरगिनवरु स्त्रीयरन्नु अतिक्रमिसिरुवुदरिंद नम्म कुलक्कॆ पॆट्टु कॊट्ट हागॆ आगलिल्लवे?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -176,6 +206,11 @@ Hostilities such as these do go on.
 But the honour of the family is never suffered to be interfered with.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शरणु बंदिरुववरन्नु रक्षिसलु मत्तु कुलवन्नु उळिसलु ऎद्देळु! नरव्याघ्र! बेगने सिद्धनागु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरणं च प्रपन्नानां त्राणार्थं च कुलस्य च।  
@@ -201,6 +236,11 @@ But the honour of the family is never suffered to be interfered with.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुन, यमळरु मत्तु अपराजित भीम नीनू कूड धार्तराष्ट्र सुयोधननन्नु सॆरॆयिंद बिडुगडॆ माडिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +271,13 @@ But the honour of the family is never suffered to be interfered with.
 If any stranger seeketh to insult the honour of a family, they that are good never tolerate such insult coming from the stranger. The wicked-souled king of the Gandharvas knoweth that we are living here from some time. Yet disregarding us, he hath done this deed which is so disagreeable to us! O exalted one, from this forcible seizure of Duryodhana and from this insult to the ladies of our house by a stranger, our family honour is being destroyed. Therefore, ye tigers among men, arise and arm yourselves without delay for rescuing those that have sought our protection and for guarding the honour of our family. Ye tigers among men, let Arjuna and the twins and thyself also that art brave and unvanquished, liberate Duryodhana, who is even now being taken away a captive! Ye foremost of warriors, these blazing cars, furnished with golden flagstaff's and every kind of weapons belonging to Dhritarashtra's sons, are ready here. With Indrasena and other charioteers skilled in arms, for guiding them, ride ye on these everfurnished cars of deep rattle! And riding on these, exert ye with activity for fighting with the Gandharvas to liberate Duryodhana. Even an ordinary Kashatriya (amongst those that are here), would to the height of his power, protect one that hath come hither for refuge!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्ररे! इगो सर्व शस्त्रगळन्नॊडगूडिद, कनक ध्वजगळन्नु हॊंदिद, इंद्रसेनने मॊदलाद सूतरु नडॆसुव रथगळिवॆ.
+
+तम्मंदिरे! इवुगळन्नु एरि गंधर्वरॊडनॆ युद्धमाडि सुयोधननन्नु बिडुगडॆगॊळिसलु ऎडॆबिडदॆ प्रयत्निसि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते रथा नरव्याघ्राः सर्वशस्त्रसमन्विताः।  
@@ -258,6 +305,11 @@ If any stranger seeketh to insult the honour of a family, they that are good nev
 <details><summary>Ganguli</summary>
 
 What then, O Vrikodara, shall I say of thee!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृकोदर! राजनु यारे आदरू शरणार्तियागि बंदिरुववरन्नु रक्षिसुवाग परम शक्तियुतनागिरुव नीनु एकॆ रक्षिसुवुदिल्ल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -506,6 +558,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लिरुव यारु ताने बिडुगडॆ माडु ऎंदु प्रचोदनॆगॊळपट्टु, अवनु हिंदॆ शत्रुवे आगिरलि, ईग कैमुगिदु शरणु बंदाग, बेरॆ माडियानु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क इहार्यो भवेत् त्राणमभिधावेति नोदितः।  
@@ -543,6 +600,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! वरप्रदान, राज्य, पुत्रजन्म, शत्रुवन्नु कष्टदिंद बिडुगडॆमाडुवुदु इवुगळल्लि कॊनॆयदु मॊदल मूरक्कॆ समनादद्दु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरप्रदानं राज्यं च पुत्रजन्म च पाण्डवाः।  
@@ -574,6 +636,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 What can be a source of greater joy to you than that Duryodhana sunk in distress seeketh his very life as depending on the might of your arms?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुयोधननु सहायवन्नु केळुत्तिद्दानॆ मत्तु अवनु जीवंतनागिरलु निन्न बाहुबलवन्नु आश्रयिसिद्दानॆ ऎन्नुवुदक्किंद हॆच्चिनदु एनिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं चाप्यधिकमेतस्माद् यदापन्नः सुयोधनः।  
@@ -597,6 +664,11 @@ What can be a source of greater joy to you than that Duryodhana sunk in distress
 <details><summary>Ganguli</summary>
 
 O Vrikodara, if the vow in which I am engaged had been over, there is little doubt that I would myself have run to his aid.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृकोदर! वीर! ई यज्ञवु नडॆयदे इरुत्तिद्दरॆ स्वयं नाने अवसरमाडि होगुत्तिद्दॆ. अदरल्लि विचारमाडुवुदु एनू इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -624,6 +696,11 @@ O Vrikodara, if the vow in which I am engaged had been over, there is little dou
 Strive thou by all means, O Bharata, to liberate Duryodhana by the arts of conciliation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीम! कुरुनंदन! सामदिंदले सुयोधननन्नु बिडुगडॆगॊळिसलु ऎल्ल उपायगळन्नू बळसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साम्नैव तु यथा भीम मोक्षयेथाः सुयोधनम्।  
@@ -649,6 +726,11 @@ Strive thou by all means, O Bharata, to liberate Duryodhana by the arts of conci
 If, however, the king of the Gandharvas cannot be managed by the arts of conciliation, then must thou try to rescue Suyodhana by lightly skirmishing with the foe. But if the chief of the Gandharvas do not let the Kurus off even then, they must be rescued by crushing the foe by all means.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ सामदिंद गंधर्वराजनु अवनन्नु हिंदिरुगिसदे इद्दरॆ मृदुवाद पराक्रमवन्नु उपयोगिसि सुयोधननन्नु बिडुगडॆगॊळिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न साम्ना प्रतिपद्येत यदि गन्धर्वराडसौ।  
@@ -668,6 +750,11 @@ If, however, the king of the Gandharvas cannot be managed by the arts of concili
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीम! मृदु युद्धक्कू अवनु कौरवनन्नु बिडुगडॆगॊळिसदे इद्दरॆ सर्व उपायगळिंद शत्रुवन्नु निग्रहिसि अवनन्नु बिडुगडॆमाडि बा.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -692,6 +779,11 @@ If, however, the king of the Gandharvas cannot be managed by the arts of concili
 <details><summary>Ganguli</summary>
 
 O Vrikodara, this is all I can tell thee now, for my vow hath been begun and is not ended yet!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृकोदर! भारत! नन्न ई कर्मगळु नडॆयुववरॆगॆ नानु ई आदेशवन्नु निनगॆ कॊडबल्लॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -724,6 +816,11 @@ O Vrikodara, this is all I can tell thee now, for my vow hath been begun and is 
 Vaisampayana continued, "Hearing these words of Ajatasatru, Dhananjaya pledged himself, from respect for these commands of his superior, to liberate the Kauravas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अजातशत्रुविन आ मातन्नु केळिद धनंजयनु कौरवरन्नु बिडुगडॆगॊळिसुव आ गुरुवाक्यदंतॆ ई प्रतिज्ञॆयन्नु माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजातशत्रोर्वचनं तच्छ्रुत्वा तु धनंजयः।  
@@ -752,6 +849,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And Arjuna said, 'If the Gandharvas do not set the Dhartarashtras free peacefully, the Earth shall this day drink the blood of the king of the Gandharvas!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “ऒंदुवेळॆ गंधर्वनु सामदिंद धृतराष्ट्रन मक्कळन्नु बिडुगडॆ माडदे इद्दरॆ इंदु गंधर्वराजन रक्तवु भूमिय मेलॆ बीळुत्तदॆ!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -786,6 +888,11 @@ _अर्जुन बोले—_ यदि गन्धर्वलोग �
 And hearing that pledge of the truth-speaking Arjuna, the Kauravas then, O king, regained (the lost) tenor of their minds."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! सत्यवादि अर्जुनन ई प्रतिज्ञॆयन्नु केळि कौरवर मनस्सु पुनः हिंदिरुगितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनस्य तु तां श्रुत्वा प्रतिज्ञां सत्यवादिनः।  
@@ -795,6 +902,11 @@ And hearing that pledge of the truth-speaking Arjuna, the Kauravas then, O king,
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! सत्यवादी अर्जुनकी वह प्रतिज्ञा सुनकर कौरवोंके जीमें जी आया॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि घोषयात्रा पर्वदल्लि दुर्योधनमोचनानुज्ञॆयल्लि इन्नूरामूवत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

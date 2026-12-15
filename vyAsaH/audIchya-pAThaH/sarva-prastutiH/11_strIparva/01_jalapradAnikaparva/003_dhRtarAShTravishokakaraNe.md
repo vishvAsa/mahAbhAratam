@@ -14,6 +14,11 @@ title_full = "003 विदुरजीका शरीरकी अनित्
 
 विदुरजीका शरीरकी अनित्यता बताते हुए धृतराष्ट्रको शोक त्यागनेके लिये कहना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विदुरनु तत्त्वयुक्त मातुगळिंद धृतराष्ट्रनन्नु संतविसिदुदु (1-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "003 विदुरजीका शरीरकी अनित्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “महाप्राज्ञ! ई सुभाषितगळिंद नन्न शोकवु दूरवागुत्तिदॆ. इन्नू इंतह तत्त्वयुक्त मातुगळन्नु केळबयसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -54,6 +64,11 @@ _धृतराष्ट्र बोले—_ परम बुद्धिम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इष्टविल्लदवुगळ संसर्गदिंदलू मत्तु इष्टवादवुगळ तॊगलिकॆयिंदलू उंटागुव मानसिक दुःखगळिंद पंडितरु हेगॆ बिडुगडॆ हॊंदुत्तारॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिष्टानां च संसर्गादिष्टानां च विसर्जनात्।  
@@ -79,6 +94,11 @@ _धृतराष्ट्र बोले—_ परम बुद्धिम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+याव-याव साधनगळिंद मनस्सु दुःख-सुखगळिंद मुक्तवागुवुदो आया साधनगळन्नु बळसि मनस्सन्नु शांतगॊळिसि तिळिदवरु सुगतियन्नु हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यतो यतो मनो दुःखात् सुखाद् वा विप्रमुच्यते।  
@@ -103,6 +123,11 @@ _विदुरजीने कहा—_ महाराज! विद्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरर्षभ! आलोचिसिदरॆ इवॆल्लवू अशाश्वतवु. बाळॆय दिंडिनंतॆ ई लोकवु सारविल्लद्दु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -188,6 +213,11 @@ _विदुरजीने कहा—_ महाराज! विद्व�
 The learned say that the bodies of men are like houses. In time these are destroyed. There is one being, however, that is eternal.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मर्त्यर देहगळु मनॆगळंतॆ ऎंदु पंडितरु हेळुत्तारॆ. कालांतरदल्लि नष्टवागिहोगुत्तदॆ. आदरॆ अदरॊळगिरुव शोभिसुव सत्त्ववॊंदे उळिदुकॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहाणीव हि मर्त्यानामाहुर्देहानि पण्डिताः।  
@@ -224,6 +254,11 @@ The learned say that the bodies of men are like houses. In time these are destro
 As a person, casting off one attire, whether old or new, wears another, even such is the case with the bodies of all embodied beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु हेगॆ उट्टिद वस्त्रवु हळॆयदागिरलि अथवा हळॆयदागदे इरलि बेरॊंदन्नु बयसुत्तानो हागॆ शरीरगळल्लिरुवुदू हॊस देहगळन्नु बयसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा जीर्णमजीर्णं वा वस्त्रं त्यक्त्वा तु पूरुषः।  
@@ -247,6 +282,11 @@ As a person, casting off one attire, whether old or new, wears another, even suc
 <details><summary>Ganguli</summary>
 
 O son of Vicitravirya, creatures obtain weal or woe as the fruit of their own acts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैचित्रवीर्य! भूतगळु सुख अथवा दुःखगळन्नु तावे माडिद कर्मगळिंद पडॆयुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -280,6 +320,11 @@ O son of Vicitravirya, creatures obtain weal or woe as the fruit of their own ac
 Through their acts they obtain heaven, O Bharata, or bliss, or woe. Whether able or unable, they have to bear their burdens which are the result of their own acts. As amongst earthen pots some break while still on the potter’s wheel, some while partially shaped, some as soon as brought into shape, some after removal from the wheel, some while in course of being removed, some after removal, some while wet, some while dry, some while being burnt, some while being removed from the kiln, some after removal therefrom, and some while being used, even such is the case with the bodies of embodied creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! कर्मगळिंदले स्वर्ग, सुख मत्तु दुःखगळु दॊरॆयुत्तवॆ. स्वाधीननागिरलि अथवा पराधीननागिरलि मनुष्यनु अवुगळ भारवन्नु हॊरले बेकागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणा प्राप्यते स्वर्गः सुखं दुःखं च भारत।  
@@ -303,6 +348,11 @@ Through their acts they obtain heaven, O Bharata, or bliss, or woe. Whether able
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शरीरवु मण्णिन मडिकॆयंतॆ. अदन्नु तयारिसुव प्रतियॊंदु हंतदल्लियू अदु ऒडॆदुहोगबहुदु: हदमाडिद मण्णन्नु चक्रदमेलॆ इरिसि चक्रवन्नु ऒंदॆरडु बारि तिरुगिसुत्तले अदु ऒडॆयबहुदु. अर्धाकारवु बंदमेलॆ अथवा संपूर्ण मडिकॆय आकार बंदाग अथवा मडिकॆयन्नु चक्रदिंद मेलॆत्तुवाग अथवा कॆळक्किडुवाग अथवा ऒणगिद मेलू अथवा बेयिसुवागलू, बेयिसि मेलॆत्तुवाग अथवा कट्टकडॆगॆ उपयोगिसुवागलू मडिकॆयु ऒडॆदुहोगबहुदु. देहगळू हागॆये.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -352,6 +402,11 @@ Through their acts they obtain heaven, O Bharata, or bliss, or woe. Whether able
 Some are destroyed while yet in the womb, some after coming out of the womb, some on the day after, some on the expiration of a fortnight or of a month, some on the expiration of a year or of two years, some in youth, some in middle age, and some when old.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गर्भस्थनागिरुवाग, अथवा हुट्टुवाग, अथवा हुट्टि ऒंदु दिनसद नंतर, अथवा अर्धमासदल्लि, अथवा ऒंदे तिंगळिनल्लि, अथवा ऒंदु संवत्सरवादमेलॆ, अथवा ऎरडु वर्षगळल्लि, अथवा यौवनावस्थॆयल्लिद्दाग अथवा मध्यवयस्सिनल्लिद्दाग, अथवा वृद्धाप्यदल्लि शरीरवु नाशवागबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गर्भस्थो वा प्रसूतो वाप्यथ वा दिवसान्तरः।  
@@ -379,6 +434,11 @@ Some are destroyed while yet in the womb, some after coming out of the womb, som
 Creatures are born or destroyed according to their acts in previous lives. When such is the course of the world, why do you then indulge in grief?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदिन कर्मगळिगनुगुणवागि भूतगळु इरुत्तवॆ अथवा इल्लवागुत्तवॆ. ई रीति लोकवु नडॆयुत्तिरुवाग अदरल्लि एकॆ परितपिसुत्तीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राक्कर्मभिस्तु भूतानि भवन्ति न भवन्ति च।  
@@ -404,6 +464,11 @@ Creatures are born or destroyed according to their acts in previous lives. When 
 <details><summary>Ganguli</summary>
 
 As men, while swimming in sport on the water, sometimes dive and sometimes emerge, O king, even so creatures sink and emerge in life’s stream. They that are of little wisdom suffer or meet with destruction as the result of their own acts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नराधिप! क्रीडार्थवागि नीरिनल्लि कॆलवॊम्मॆ मुळुगि मत्तु कॆलवॊम्मॆ मेलॆ तेलि ईसुवंतॆ ई गहन संसारदल्लि मेलॆद्दुकॊंडु अथवा मुळुगिकॊंडु ईसुत्तेवॆ. कर्मभोगक्कॆ बद्धराद अल्पबुद्धिगळु इदरिंद दुःखितरागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -441,6 +506,11 @@ As men, while swimming in sport on the water, sometimes dive and sometimes emerg
 They, however, that are wise, observant of virtue, and desirous of doing good unto all living creatures, they, acquainted with the real nature of the appearance of creatures in this world, attain at last to the highest end.’"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यदल्लिये इद्दुकॊंडु संसारदल्लि सर्व भूतगळ समागमगळ रहस्यवन्नु तिळिदुकॊंडिरुव प्राज्ञरु परम गतियन्नु हॊंदुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये तु प्राज्ञाः स्थिताः सत्त्वे संसारेऽस्मिन् हितैषिणः।  
@@ -450,6 +520,11 @@ They, however, that are wise, observant of virtue, and desirous of doing good un
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो बुद्धिमान् मानव इस संसारमें सत्त्वगुणसे युक्त, सबका हित चाहनेवाले और प्राणियोंके समागमको कर्मानुसार समझनेवाले हैं, वे परम गतिको प्राप्त होते हैं॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि स्त्रीपर्वदल्लि विशोकपर्वदल्लि धृतराष्ट्रशोककरण ऎन्नुव मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

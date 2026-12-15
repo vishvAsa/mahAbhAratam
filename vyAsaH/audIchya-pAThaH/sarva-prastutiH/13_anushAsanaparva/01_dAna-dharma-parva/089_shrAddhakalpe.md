@@ -14,6 +14,11 @@ title_full = "089 विभिन्न नक्षत्रोंमें श
 
 विभिन्न नक्षत्रोंमें श्राद्ध करनेका फल
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विभिन्न नक्षत्रगळल्लि श्राद्धमाडुवुदरिंद प्राप्तवागुव फलगळ वर्णनॆ: यम-शशबिंदु संवाद (1-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "089 विभिन्न नक्षत्रोंमें श
 <details><summary>Ganguli</summary>
 
 "Bhishma continued, 'Listen to me, O Yudhishthira, as I tell thee what those optional Sraddhas are that should be performed under the different constellations and that were first spoken of by Yama unto king Sasavindu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “यमनादरो शशबिंदुविगॆ बेरॆ बेरॆ नक्षत्रगळल्लि माडिद श्राद्धगळु याव कामनॆगळन्नु पूरैसुत्तवॆ ऎन्नुवुदन्नु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,15 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 That man who always performs the Sraddha under the constellation Krittika is regarded as performing a sacrifice after establishing the sacred fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृत्तिका योग[^bmr_13_089_89_1]दल्लि अग्नियन्नु स्थापिसि पुत्रसहित पितृगळिगॆ श्राद्धवन्नु यजन माडुव नरनु चिंतॆ-रोगगळिंद विमुक्तनागुत्तानॆ[^bmr_13_089_89_2].
+
+[^bmr_13_089_89_1]: कृत्तिका नक्षत्रविद्द दिनदल्लि (भारत दर्शन).
+
+[^bmr_13_089_89_2]: कृत्तिका नक्षत्रविद्द दिनदल्लि श्राद्धमाडुववनु पुत्रवंतनागि, रोगगळिंदलू चिंतॆगळिंदलू विमुक्तनागि अग्न्याधानवन्नु माडि यागगळन्नु माडुत्तानॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्राद्धं यः कृत्तिकायोगे कुर्वीत सततं नरः।  
@@ -83,6 +102,11 @@ That man who always performs the Sraddha under the constellation Krittika is reg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संतानवन्नु अपेक्षिसुववनु रोहिणी नक्षत्रदल्लियू, ओजस्सन्नु बयसुववनु उत्तम मृगा नक्षत्रदल्लियू श्राद्धमाडबेकु. आर्द्रानक्षत्रदल्लि श्राद्धमाडुव मानवनु क्रूरकर्मियागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +131,13 @@ That man who always performs the Sraddha under the constellation Krittika is reg
 <details><summary>Ganguli</summary>
 
 Such a person, freed from fear, ascends to heaven with his children. He that is desirous of children should perform the Sraddha under the constellation Rohini, while he that is desirous of energy should do it under the constellation Mrigasiras. By performing the Sraddha under the constellation Ardra, a man becomes the doer of fierce deeds. A mortal, by performing the Sraddha under Punarvasu, makes such again by agriculture. The man that is desirous of growth and advancement should perform the Sraddha under Pushya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुनर्वसु नक्षत्रदल्लि श्राद्धवन्नु माडि कृषीभागियागुत्तानॆ. पुष्टियन्नु बयसुव मानवनु पुष्या नक्षत्रदल्लि श्राद्धवन्नु माडबेकु. [^bmr_13_089_89_3]
+
+[^bmr_13_089_89_3]: धनकामो भवेन्मर्त्यः (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -140,6 +171,11 @@ Such a person, freed from fear, ascends to heaven with his children. He that is 
 By doing it under the constellation Aslesha one begets heroic children. By doing it under the Maghas one attains to pre-eminence among kinsmen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आश्लेषा नक्षत्रदल्लि श्राद्धवन्नित्तवनु वीरपुत्ररन्नु हुट्टिसुत्तानॆ. मघा नक्षत्रदल्लि श्राद्धमाडि ज्ञातिबांधवरल्लि श्रेष्ठनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्लेषायां ददच्छ्राद्धं धीरान् पुत्रान् प्रजायते।  
@@ -163,6 +199,11 @@ By doing it under the constellation Aslesha one begets heroic children. By doing
 <details><summary>Ganguli</summary>
 
 By doing it under the prior Phalgunis, the doer of it becomes endued with good fortune. By doing the Sraddha under the later Phalgunis one attains to many children; while by performing it under Hasta, one attains to the fruition of one's wishes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पूर्वफाल्गुनी नक्षत्रदल्लि माडिद श्राद्धदिंद भाग्यशालियागुत्तानॆ. उत्तरफाल्गुनी नक्षत्रदल्लि श्राद्धमाडिदवनु पुत्रवंतनागुत्तानॆ. हस्तानक्षत्रदल्लि श्राद्धमाडिदवनु अभीष्ट फलभागियागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -193,6 +234,11 @@ By doing it under the prior Phalgunis, the doer of it becomes endued with good f
 <details><summary>Ganguli</summary>
 
 By performing it under the constellation Chitra one obtains children endued with great beauty. By doing it under the constellation Swati, one makes much profit by trade.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चित्रानक्षत्रदल्लि श्राद्धवन्नित्तवनिगॆ रूपवंत सुतरु दॊरॆयुत्तारॆ. स्वातीनक्षत्रदल्लि पितृगळन्नु अर्चिसिदवनु वाणिज्यवृत्तियिंद जीविसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -226,6 +272,13 @@ By performing it under the constellation Chitra one obtains children endued with
 The man that desires children acquires the fruition of his wish by performing the Sraddha under the constellation Visakha. By doing it under Anuradha one becomes a king of kings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशाखा नक्षत्रदल्लि पितृश्राद्धवन्नु माडिद नरनु बहुपुत्रनागुत्तानॆ. अनुराधा नक्षत्रदल्लि माडुववनु राजचक्रवन्नु नडॆसुत्तानॆ[^bmr_13_089_89_4].
+
+[^bmr_13_089_89_4]: राज्यमंडलद शासकनागुत्तानॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुपुत्रो विशाखासु पुत्रमीहन् भवेन्नरः।  
@@ -251,6 +304,13 @@ The man that desires children acquires the fruition of his wish by performing th
 By making offerings in honour of the Pitris under the constellation Jyeshtha with devotion and humility, one attains to sovereignty, O foremost one of Kuru's race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुकुलश्रेष्ठ! ज्येष्ठानक्षत्रदल्लि श्रद्धॆ-इंद्रियसंयमगळिंद पिंडप्रदानमाडुव मनुष्यनु आदिपत्यवन्नु पडॆयुत्तानॆ. [^bmr_13_089_89_5]
+
+[^bmr_13_089_89_5]: ऋद्धो दमपुरःसरः।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आधिपत्यं व्रजेन्मर्त्यो ज्येष्ठायामपवर्जयन् ।  
@@ -270,6 +330,11 @@ By making offerings in honour of the Pitris under the constellation Jyeshtha wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूलानक्षत्रदल्लि श्राद्धमाडुववनु आरोग्यवंतनागुत्तानॆ. पूर्वाषाढा नक्षत्रदल्लि श्राद्धमाडुववनु उत्तम यशस्सन्नु पडॆयुत्तानॆ. उत्तराषाढा नक्षरदल्लि श्राद्धमाडुववनु शोकरहितनागि पृथ्वियल्लि संचरिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -294,6 +359,15 @@ By making offerings in honour of the Pitris under the constellation Jyeshtha wit
 <details><summary>Ganguli</summary>
 
 By doing the Sraddha under Mula one attains to health, and by doing it under the prior Ashadha, one acquires excellent fame. By performing it under the later Ashadha one succeeds in roving over the whole world, freed from every sorrow. By doing it under the constellation Abhijit one attains to high knowledge. By doing it under Sravana one, departing from this world, attains to a very high end.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अभिजित् नक्षत्रदल्लि श्राद्धमाडुववनु श्रेष्ठविद्यॆयन्नु पडॆयुत्तानॆ. श्रवणा नक्षत्रदल्लि  श्राद्धवन्नु नीडिदवनु मरणानंतर परम गतियल्लि होगुत्तानॆ. [^bmr_13_089_89_6] [^bmr_13_089_89_7]
+
+[^bmr_13_089_89_6]: भिषक्सिद्धिमाप्नुयात् (भारत दर्शन).
+
+[^bmr_13_089_89_7]: गच्छेत्स सद्गतिम्।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -327,6 +401,15 @@ By doing the Sraddha under Mula one attains to health, and by doing it under the
 The man that performs the Sraddha under the constellation Dhanishtha becomes the ruler of a kingdom. By doing it under the constellation presided over by Varuna (viz., Satabhisha), one attains to success as a physician.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनिष्ठानक्षत्रदल्लि श्राद्धमाडिद नरनु राज्यभागियागुत्तानॆ. वारुणी[^bmr_13_089_89_9] नक्षत्रदल्लि श्राद्धमाडिदवनु वैद्यनागि सिद्धियन्नु पडॆयुत्तानॆ. [^bmr_13_089_89_8]
+
+[^bmr_13_089_89_9]: शतभिषा नक्षत्र (भारत दर्शन).
+
+[^bmr_13_089_89_8]: नियतं (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्यभागी धनिष्ठायां भवेत नियतं नरः।  
@@ -357,6 +440,11 @@ The man that performs the Sraddha under the constellation Dhanishtha becomes the
 By performing the Sraddha under the constellation of the prior Bhadrapada one acquires large property in goats and sheep; while by doing it under the later Bhadrapada one acquires thousands of kine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पूर्वभाद्रपद नक्षत्रदल्लि माडुववनु बहुसंख्यात आडु-कुरिगळन्नु हॊंदुत्तानॆ. उत्तर भाद्रपददल्लि माडुववनु सहस्रारु गोवुगळन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वप्रोष्ठपदाः कुर्वन् बहून् विन्दत्यजाविकान्।  
@@ -380,6 +468,13 @@ By performing the Sraddha under the constellation of the prior Bhadrapada one ac
 <details><summary>Ganguli</summary>
 
 By performing the Sraddha under the constellation Revati one acquires much wealth in utensils of white brass and copper. By doing it under Aswini one acquires many steeds, while under Bharani one attains to longevity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रेवती नक्षत्रदल्लि श्राद्धमाडुववनु बॆळ्ळिय संपत्तन्नु पडॆयुत्तानॆ. अश्विनी नक्षत्रदल्लि श्राद्धमाडुववनु कुदुरॆगळन्नु हॊंदुत्तानॆ. भरणी नक्षत्रदल्लि श्राद्धमाडुववनु उत्तम आयुष्यवन्नु हॊंदुत्तानॆ.” [^bmr_13_089_89_10]
+
+[^bmr_13_089_89_10]: बहुकुप्यकृतं (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -411,6 +506,11 @@ Listening to these ordinances about the Sraddha, king Sasavindu acted accordingl
 [^g13_13_89_1_n2]: Literally, 'set in motion a body of kings,' i.e., become an Overlord."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई श्राद्धविधियन्नु केळि शशबिंदुवु हागॆये माडि, स्वल्पवू क्लेशविल्लदे पृथ्वियन्नु जयिसि आळिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमं श्राद्धविधिं श्रुत्वा शशबिन्दुस्तथाकरोत्।  
@@ -420,6 +520,11 @@ Listening to these ordinances about the Sraddha, king Sasavindu acted accordingl
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस श्राद्धविधिका श्रवण करके राजा शशबिन्दुने वही किया। उन्होंने बिना किसी क्लेशके ही पृथ्वीको जीता और उसका शासनसूत्र अपने हाथमें ले लिया॥१५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि श्राद्धकल्प ऎन्नुव ऎंभत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

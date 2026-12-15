@@ -34,6 +34,11 @@ title_full = "049 धर्मका निर्णय जाननेके �
 "The Rishis said,--'Which among the duties is deemed to be the most worthy of being performed? The diverse modes of duty, we see, are contradictory.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु हेळिदरु: “इल्लि याव धर्मवन्नु अनुसरिसुवुदु श्रेष्ठवॆंदु निनगन्निसुत्तदॆ? धर्मद विविध गतिगळु ऒंदन्नॊंदु घर्षिसुवंतॆ तोरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 को वा स्विदिह धर्माणामनुष्ठेयतमो मतः।  
@@ -62,6 +67,11 @@ _ऋषियोंने पूछा—_ ब्रह्मन्! इस ज�
 <details><summary>Ganguli</summary>
 
 Some say that (it remains) after the body (is destroyed). Others say that it does not exist. Some say that everything is doubtful. Others have no doubts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देहावसानद नंतर यावुदू इल्लवॆंदु ऒब्बरु हेळिदरॆ इतररु देहावसानद नंतर इदॆयॆंदु हेळुत्तारॆ. कॆलवरु ऎल्ल धर्मगळन्नू संशयिसिदरॆ इतररु ऎल्लवन्नु निःसंशयवागि काणुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -94,6 +104,11 @@ Some say that (it remains) after the body (is destroyed). Others say that it doe
 Some say that the eternal (principle) is not eternal. Some say that it exists, and some that it exists not.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनित्यवादुदु अथवा नित्यवादुदु ऎंदु ओर्वरु हेळिदरॆ ऎल्लवू नास्ति इंदु इतररु हेळुत्तारॆ. ऒंदे रूपद्दु, ऎरडु रूपद्दु ऎंदु कॆलवरु हेळिदरॆ इतररु अनेक मिश्ररूपद्दु ऎंदु हेळुत्तारॆ. ऎल्लवु ऒंदे, ऎल्लवू प्रत्येकवादवुगळु ऎंदु कॆलवरु हेळिदरॆ इतररु बहुत्वद कुरितु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनित्यं नित्यमित्येके नास्त्यस्तीत्यपि चापरे।  
@@ -118,6 +133,11 @@ Some say that the eternal (principle) is not eternal. Some say that it exists, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तत्त्वदर्शिगळु ब्राह्मणरन्नु प्राज्ञरॆंदु मन्निसुत्तारॆ. कॆलवरु जटाजिनगळन्नु धरिसिरुत्तारॆ. अन्यरु मुंडन माडिकॊंडिरुत्तारॆ. इन्नु कॆलवरु दिगंबररागिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +194,11 @@ Some say it is of one form, or two-fold, and others that it is mixed.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु स्नानमाडदे इरलु बयसुत्तारॆ. इतररु स्नानमाडबेकॆन्नुत्तारॆ. आहारवन्नु कॆलवरु बयसुत्तारॆ. इन्नु कॆलवरु निराहाररागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्नानं केचिदिच्छन्ति स्नानमप्यपरे जनाः।  
@@ -204,6 +229,11 @@ Some say it is of one form, or two-fold, and others that it is mixed.
 Some Brahmanas who are conversant with Brahman and utterers of truth regard it to be one. Others, that it is distinct; and others again that it is manifold. Some say that both time and space exist; others, that it is not so. Some bear matted locks on their heads and are clad in deer-skins. Others have shaven crowns and go entirely naked. Some are for entire abstention from bathing, and some for bathing. Such differences of views may be seen among deities and Brahmanas conversant with Brahman and endued with perceptions of truth. Some are for taking food; while some are devoted to fasts. Some applaud action; others applaud perfect tranquillity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु कर्मवन्नु प्रशंसिसुत्तारॆ. इन्नु कॆलवरु प्रशांततॆयन्नु प्रशंसिसुत्तारॆ. देश-कालगळॆरडू नित्यवॆंदु कॆलवरु हेळिदरॆ इन्नु कॆलवरु इवॆरडू इल्लवॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहारं केचिदिच्छन्ति केचिच्चानशने रताः।  
@@ -228,6 +258,11 @@ Some Brahmanas who are conversant with Brahman and utterers of truth regard it t
 <details><summary>Ganguli</summary>
 
 Some applaud Emancipation; some, various kinds of enjoyments. Some desire diverse kinds of wealth; some, poverty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु धनवन्नु बयसुत्तारॆ. इन्नु कॆलवरु निर्धनत्ववन्नु बयसुत्तारॆ. उपासनॆयु साधनॆयॆंदु कॆलवरु हेळिदरॆ इन्नु कॆलवरु अदु अल्लवॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -261,6 +296,11 @@ Some applaud Emancipation; some, various kinds of enjoyments. Some desire divers
 Some say that means should be resorted to; others, that this is not so. Some are devoted to a life of abstention from harm; others are addicted to destruction. Some are for merit and glory, others say that this is not so.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु अहिंसानिरतरागिद्दरॆ इन्नु कॆलवरु हिंसापरायणरागिरुत्तारॆ. पुण्यदिंद यशस्सागुत्तदॆ ऎंदु कॆलवरु हेळिदरॆ इतररु अदु अल्लवॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहिंसानिरताश्चान्ये केचिद् हिंसापरायणाः ।  
@@ -292,6 +332,11 @@ Some say that means should be resorted to; others, that this is not so. Some are
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु सद्भावनिररतागिद्दरॆ इन्नु कॆलवरु संशयस्थरागिये इरुत्तारॆ. कॆलवरु दुःखितरागि, इन्नु कॆलवरु सुखिगळागि मत्तु इन्नू इतररु ध्यानपररागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सद्भावनिरताश्चान्ये केचित् संशयिते स्थिताः।  
@@ -322,6 +367,11 @@ Some say that means should be resorted to; others, that this is not so. Some are
 Some are devoted to goodness; others are established on doubt.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु यज्ञवन्नु, मत्तु तिळिद इन्नितररु दानवन्नु प्रशंसिसुत्तारॆ. कॆलवरु ऎल्लवन्नू प्रशंसिसुत्तारॆ. इन्नु कॆलवरु एनन्नू प्रशंसिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञमित्यपरे विप्राः प्रदानमिति चापरे।  
@@ -341,6 +391,11 @@ Some are devoted to goodness; others are established on doubt.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अन्यरु तपस्सन्नु प्रशंसिसुत्तारॆ. स्वाध्यायवन्नु इतर जनरु प्रशंसिसुत्तारॆ. भूतचिंतकरु ज्ञान मत्तु संन्यास इवॆरडू ऒंदे स्वभावद्दु ऎंदु तिळियुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -372,6 +427,11 @@ Some are devoted to goodness; others are established on doubt.
 Some are for pleasure; some are for pain. Other people say that it is meditation. Other learned Brahmanas say that it is Sacrifice. Others, again, say that it is gift.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुरसत्तम! हीगॆ धर्मवु अनेक प्रकारवागिद्दु परस्पर विरोधवागि हेळल्पट्टिरुवुदरिंद संमूढराद नावु निश्चयक्कॆ बरलु असमर्थरागिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं व्युत्थापिते धर्मे बहुधा विप्रबोधिते।  
@@ -391,6 +451,11 @@ Some are for pleasure; some are for pain. Other people say that it is meditation
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदे श्रेयस्करवादुदु इदे श्रेयस्करवादुदु ऎंदु हेळिकॊंडु जनरु ऒब्बरु मत्तॊब्बर धर्मवन्नु विरोधिसुत्तारॆ. तानु यावधर्मदल्लि निरतनागिरुवनो आ धर्मवन्नु मात्र अवनु सदा गौरविसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -423,6 +488,11 @@ Some are for pleasure; some are for pain. Other people say that it is meditation
 Others applaud penances; others, the study of the scriptures. Some say that knowledge and renunciation (should be followed). Others who ponder on the elements say that it is Nature. Some extol everything; others, nothing. O foremost one of the deities, duty being thus confused and full of contradictions of various kinds, we are deluded and unable to come to any conclusion. People stand up for acting, saying,--This is good,--This is good--He that is attached to a certain duty applauds that duty as the best. For this reason our understanding breaks down and our mind is distracted. We therefore, wish, O best of all beings, to know what is good.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्तम! ई विषयदल्लि नम्म प्रज्ञॆ-मनस्सुगळु अनेक धारॆगळागि हरिदु होगिदॆ. श्रेयस्सादुदु यावुदु ऎंब ऒंदन्ने हेळबेकॆंदु बयसुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन नोऽविहिता प्रज्ञा मनश्च बहुलीकृतम्।  
@@ -451,6 +521,11 @@ Others applaud penances; others, the study of the scriptures. Some say that know
 <details><summary>Ganguli</summary>
 
 It behoves thee to declare to us, after this, what is (so) mysterious, and what is the cause of the connection between the Kshetrajna and Nature.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद परम गुह्यवादुदु एनिदॆयो अदन्नु नीनु हेळबेकु. सत्त्व मत्तु क्षेत्रज्ञर संबंधवु एनॆंदु हेळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -485,6 +560,11 @@ Thus addressed by those learned Brahmanas, the illustrious creator of the worlds
 [^g14_14_49_1_n1]: The doubts appertain to duties, that is whether they should be done or not, and whether they have any effects here and hereafter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ विप्ररु हीगॆ केळिकॊळ्ळलु धर्मात्म बुद्धिमान् लोकभावन भगवाननु अवरिगॆ इद्दुदन्नु इद्दहागॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स तैर्विप्रैर्भगवाल्ँलोकभावनः ।  
@@ -494,6 +574,11 @@ Thus addressed by those learned Brahmanas, the illustrious creator of the worlds
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 लोकोंकी सृष्टि करनेवाले धर्मात्मा बुद्धिमान् भगवान् ब्रह्माजी उन ऋषियोंकी यह बात सुनकर उनसे उनके प्रश्नोंका यथार्थ रूपसे उत्तर देने लगे॥१७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अनुगीतायां गुरुशिष्यसंवाद ऎन्नुव नल्वत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

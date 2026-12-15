@@ -14,6 +14,11 @@ title_full = "082 युधिष्ठिरका प्रातःकाल 
 
 युधिष्ठिरका प्रातःकाल उठकर स्नान और नित्यकर्म आदिसे निवृत्त हो ब्राह्मणोंको दान देना, वस्त्राभूषणोंसे विभूषित हो सिंहासनपर बैठना और वहाँ पधारे हुए भगवान् श्रीकृष्णका पूजन करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युद्धद हदिनाल्कनॆय दिनद बॆळिग्गॆ युधिष्ठिरनु सज्जादुदु (1-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "082 युधिष्ठिरका प्रातःकाल 
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'While Krishna and Daruka were thus conversing together, that night, O king, passed away. (When morning dawned), king Yudhishthira rose from his bed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! कृष्ण मत्तु दारुकर संवादवु नडॆयुत्तिद्दंतॆये रात्रियु कळॆयलु राजनु ऎच्चॆत्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _संजय कहते हैं—_ राजन्! इधर श्री
 Paniswanikas and Magadhas and Madhuparkikas and Sutas, gratified that bull among men (with songs and music).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पुरुषर्षभनन्नु पाणिस्वनिकरु, मागधरु, मधुपर्किकरु, वैतालिकरु, मत्तु सूतरु संतुष्टगॊळिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पठन्ति पाणिस्वनिका मागधा मधुपर्किकाः।  
@@ -92,6 +107,11 @@ Paniswanikas and Magadhas and Madhuparkikas and Sutas, gratified that bull among
 <details><summary>Ganguli</summary>
 
 And dancers began their dance, and sweet-voiced singers sang their sweet songs fraught with the praises of the Kuru race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नर्तकरु नाट्यमाडिदरु. इंपाद कंठद गायकरु कुरुवंशद कीर्तियन्नु हेळुव मधुर गीतॆगळन्नु हाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -132,6 +152,13 @@ And dancers began their dance, and sweet-voiced singers sang their sweet songs f
 And skilled musicians, well-trained (in their respective instruments), played on Mridangas and Jharjharas and Bheris, and Panavas, and Anakas, and Gomukhas, and Adamvaras, and conchs, and Dundubhis of loud sound, and diverse other instruments. That loud noise, deep as the roar of the clouds, touched the very heavens.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मृदंग, झर्झर, भेरि, पणवानक, गोमुख, आडंबर, शंख मत्तु दुंदुभिगळन्नु जोरागि नुडिसलायितु.
+
+भारत! इवु ऎल्ल मत्तु इन्नू अन्य वाद्यगळन्नु कुशलरू चॆन्नागि पळगिदवरू संहृष्टरागि बारिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृदङ्गा झर्झरा भेर्यः पणवानकगोमुखाः।  
@@ -166,6 +193,11 @@ And it awoke that foremost of kings, viz., Yudhishthira, from his slumber. Havin
 And the monarch, rising from his bed, proceeded to the bath-room for performing those acts that were absolutely necessary.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मेघदंतॆ मॊळगुत्तिद्द निर्घोष मत्तु दिववन्नु मुट्टुत्तिद्द महा शब्धवु मलगिद्द आ पार्थिवप्रवर युधिष्ठिरनन्नु ऎच्चरिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समेघसमनिर्घोषो महान् शब्दोऽस्पृशद् दिवम्।  
@@ -192,6 +224,11 @@ And the monarch, rising from his bed, proceeded to the bath-room for performing 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अति बॆलॆबाळुव उत्तम शयनदल्लि सुखवागि मलगिद्द अवनु ऎच्चॆत्तनु. अनंतर अवश्यकार्यगळिगागि ऎद्दु स्नानगृहक्कॆ तॆरळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिबुद्धः सुखं सुप्तो महार्हे शयनोत्तमे।  
@@ -217,6 +254,11 @@ And the monarch, rising from his bed, proceeded to the bath-room for performing 
 Then a hundred and eight servants, attired in white, themselves washed, and all young, approached the king with many golden jars filled to the brim.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग नूराऎंटु बिळिय वस्त्रगळन्नुट्टिद्द स्नानमाडिसुव तरुणरु स्नानमाडिसलु तुंबिद बंगारद कॊडगळिंद सिद्धरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शुक्लाम्बराः स्नातास्तरुणाः शतमष्ट च।  
@@ -240,6 +282,11 @@ Then a hundred and eight servants, attired in white, themselves washed, and all 
 <details><summary>Ganguli</summary>
 
 Seated at his ease on a royal seat, attired in a thin cloth, the king bathed in several kinds of water fragrant with sandal-wood and purified with Mantras. His body was rubbed by strong and well-trained servants with water in which diverse kinds of medicinal herbs had been soaked.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तॆळु बट्टॆयन्नुट्टु भद्रासनदल्लि सुखवागि कुळित अवनिगॆ अवरु अभिमंत्रिसिद चंदनयुक्त नीरिनिंद स्नानमाडिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -270,6 +317,11 @@ Seated at his ease on a royal seat, attired in a thin cloth, the king bathed in 
 <details><summary>Ganguli</summary>
 
 He then washed with adhivasha water rendered fragrant by various odoriferous substances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चॆन्नागि पळगिद बलवंतरु अवन अंगांगगळन्नु औषध-सुगंध युक्त नीरिनिंद चॆन्नागि तिक्किदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -327,6 +379,11 @@ Obtaining then a long piece of cloth (for the head) that was as white as the fea
 Smearing his body then with excellent sandal-paste, and wearing floral garlands, and addressing himself in clean robes, the mighty-armed monarch sat with face towards the cast, and his hands joined together. Following the path of the righteous, the son of Kunti then mentally said his prayers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरिषिण चंदनगळिंद अंगगळन्नु लेपिसियाद नंतर महाभुजनु हारवन्नु धरिसि, शुचि वस्त्रगळन्नु तॊट्टु कैजोडिसि पूर्वाभिमुखनागि निंतनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हरिणा चन्दनेनाङ्गमुपलिप्य महाभुजः ।  
@@ -355,6 +412,11 @@ Smearing his body then with excellent sandal-paste, and wearing floral garlands,
 <details><summary>Ganguli</summary>
 
 And then with great humility he entered the chamber in which the blazing fire (for worship) was kept.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेयनु संतर मार्गवन्नु अनुसरिसि जपवन्नु जपिसिदनु. अनंतर उरियुत्तिरुव अग्नियिरुव कॊठडियन्नु विनीतनागि प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -393,6 +455,11 @@ And then with great humility he entered the chamber in which the blazing fire (f
 And having worshipped the fire with faggots of sacred wood and with libations of clarified butter sanctified with Mantras, he came out of the chamber.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पवित्र समिद्धॆयन्नु अग्नियल्लि आहुतियन्नित्तु, मंत्रपूतगळिंद अर्चिसि नंतर आ कॊठडियिंद हॊरबंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समिद्भिः सपवित्राभिरग्निमाहुतिभिस्तथा ।  
@@ -418,6 +485,11 @@ And having worshipped the fire with faggots of sacred wood and with libations of
 Then that tiger among men, entering a second chamber, beheld there many bulls among Brahmanas well-acquainted with the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पार्थिव पुरुषव्याघ्रनु ऎरडनॆय कक्षवन्नु प्रवेशिसि अल्लि वेदविद विप्ररन्नू ब्राह्मणर्षभरन्नू नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वितीयां पुरुषव्याघ्रः कक्ष्यां निर्गम्य पार्थिवः।  
@@ -441,6 +513,11 @@ Then that tiger among men, entering a second chamber, beheld there many bulls am
 <details><summary>Ganguli</summary>
 
 And they were all self-restrained, purified by the study of the Vedas and by vows. And all of them had undergone the bath on the completion of sacrifices performed by them. Worshippers of the Sun, they numbered a thousand. And, besides them, there were also eight thousand others of the same class.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शांतरागिद्द अवरु वेदव्रत स्नानमाडिद्दरु मत्तु अवभृत स्नानवन्नू माडिद्दरु. आ सौररु ऒंदुसाविरविद्दरु. अवर अनुचररु ऎंटु साविरविद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -474,6 +551,11 @@ And they were all self-restrained, purified by the study of the Vedas and by vow
 And the mighty-armed son of Pandu, having caused them to utter, in distinct voices, agreeable benedictions, by making presents to them of honey and clarified butter and auspicious fruits of the best kind, gave unto each of them a nishka of gold, a hundred steeds decked with ornaments, and costly robes and such other presents as were agreeable to them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु अक्षतॆ मत्तु सुमनोहर आशीर्वादगळन्नु पठिसुत्तिरलु महाभुज पांडवनु आ द्विजरिगॆ जेनु, तुप्प, श्रेष्ठ सुमंगल फलगळन्नु इत्तु, ऒब्बॊब्बरिगू ऒंदॊंदु बंगारद निष्कवन्नू, अलंकरिसल्पट्ट ऒंदु नूरु कुदुरॆगळन्नू, वस्त्रगळन्नू दक्षिणॆगळन्नू नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षतैः सुमनोभिश्च वाचयित्वा महाभुजः।  
@@ -505,6 +587,11 @@ And the mighty-armed son of Pandu, having caused them to utter, in distinct voic
 <details><summary>Ganguli</summary>
 
 And making unto them presents also of kine yielding milk whenever touched, with calves and having their horns decked with gold and their hoofs with silver, the son of Pandu circumambulated them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये पांडुनंदननु कोडुगळन्नु बंगारदिंदलू खुरगळन्नु बॆळ्ळियिंदलू अलंकरिसल्पट्ट, हालुकॊडुव कपिल गोवुगळन्नु, करुळॊंदिगॆ कॊट्टु प्रदक्षिणॆ हाकिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -552,6 +639,11 @@ And then seeing and touching Swastikas fraught with increase of good fortune, an
 Then, O mighty-armed one, the attendants waiting in that chamber brought an excellent and costly seat of gold that was of a circular shape.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर कौंतेयनु आनंदवन्नु वृद्धिसुव स्वस्तिकगळन्नू, कांचनद नंद्यावर्तगळन्नू, मालॆगळन्नू, जलकुंभगळन्नू, ज्वलिसुव हुताशननन्नू, पूर्णवागिरुव नक्षत्र पात्रॆगळन्नू, बिसिलिनल्लि ऒणगिसिद अक्कियन्नू, अलंकृत शुभ कन्यॆयरन्नू, मॊसरु-तुप्प-जेनु-नीरन्नू, मंगल पक्षिगळन्नू, इतर पूजित वस्तुगळन्नू नोडि मुट्टुत्ता हॊरगिन कक्षक्कॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वस्तिकान् वर्धमानांश्च नन्द्यावर्तांश्च काञ्चनान्।  
@@ -590,6 +682,11 @@ Then, O mighty-armed one, the attendants waiting in that chamber brought an exce
 Decked with pearls and lapis lazuli, and overlaid with a very costly carpet over which was spread another cloth of fine texture, that scat was the handiwork of the artificer himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि महाबाहुवन्नु अवन परिचारकरु बंगारद, मुत्तु-वैडूर्यगळन्नु कूडिसिद्द, अति अमूल्यवाद रत्नगंबळियन्नु हॊदॆसिद्द, अदर मेलॆ मत्तॊंदु मृदु वस्त्रवन्नु हासिद्द, विश्वकर्मनिंद निर्मितवागिद्द दिव्य सर्वतोभद्र वरासनद मेलॆ कुळ्ळिरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्यां महाबाहोस्तिष्ठतः परिचारकाः ।  
@@ -625,6 +722,11 @@ Decked with pearls and lapis lazuli, and overlaid with a very costly carpet over
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवनु कुळितुकॊळ्ळलु ऎल्ल कडॆगळिंद महा अमूल्य शुभ्र भूषणगळन्नु तंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तस्योपविष्टस्य भूषणानि महात्मनः।  
@@ -650,6 +752,11 @@ Decked with pearls and lapis lazuli, and overlaid with a very costly carpet over
 After the high-souled monarch had taken his seat, the servants brought to him all his costly and bright ornaments. The high-souled son of Kunti put on those begemmed ornaments, whereupon his beauty became such as to enhance the grief of his foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आभरण उडुपुगळन्नु धरिसिद्द महात्म कौंतेयन रूपवु शत्रुगळ शोकवन्नु हॆच्चिसुवंतित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुक्ताभरणवेषस्य कौन्तेयस्य महात्मनः ।  
@@ -673,6 +780,11 @@ After the high-souled monarch had taken his seat, the servants brought to him al
 <details><summary>Ganguli</summary>
 
 And when the servants began to fan him with white yak-tails of the bright effulgence of the moon and all furnished with handles of gold, the king looked resplendent like a mass of clouds charged with lightning. And bards began to sing his praises, and panegyrists uttered his eulogies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चंद्रन किरणगळंतॆ बॆळ्ळगिद्द बंगारद दंडविद्द चामरगळन्नु बीसुत्तिरलु अवनु मिंचिनिंद कूडिद मोडदंतॆ शोभिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -706,6 +818,11 @@ And when the servants began to fan him with white yak-tails of the bright effulg
 And singers began to sing unto that delighter of Kuru's race, and in a moment the voices of the panegyrists swelled into a loud noise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्तुतिसुत्तिद्द सूतरु, वंदिसुत्तिद्द बंदिगळु, हाडुत्तिद्द गंधर्वरु कुरुनंदननन्नु संतोषगॊळिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संस्तूयमानः सूतैश्च वन्द्यमानश्च वन्दिभिः।  
@@ -737,6 +854,11 @@ And singers began to sing unto that delighter of Kuru's race, and in a moment th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग मुहूर्तदल्लिये बंदिगळ स्वर, रथिगळ चक्रगळ घोष, कुदुरॆगळ खुरगळ शब्धगळु जोरादवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मुहूर्तादासीत् तु स्यन्दनानां स्वनो महान्।  
@@ -760,6 +882,11 @@ And singers began to sing unto that delighter of Kuru's race, and in a moment th
 <details><summary>Ganguli</summary>
 
 And then was heard the clatter of car-wheels, and the tread of horse-hoofs. And in consequence of that noise mingling with the tinkle of elephants' bells and the blare of conchs and the tread of men, the very earth seemed to tremble.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आनॆगळ गंटॆगळ बारिसुविकॆयिंद, शंखगळ निनाददिंद, सैनिकर काल्नडुगॆय शब्धगळिंद मेदिनियु कंपिसुवंतित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -788,6 +915,11 @@ And then was heard the clatter of car-wheels, and the tread of horse-hoofs. And 
 <details><summary>Ganguli</summary>
 
 Then one of the orderlies in charge of the doors, cased in mail, youthful in years, decked with ear-rings, and his sword hanging by his side, entering the private apartment, knelt down on the ground, and saluting with (a bend of) his head the monarch who deserved every adoration, represented unto that high-souled and royal son of Dharma that Hrishikesa was waiting to be introduced.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग कुंडलगळन्नु धरिसिद्द, खड्गवन्नु ऒरसॆयल्लि कट्टिकॊंडिद्द, सन्नद्ध कवचनाद युवकनु बंदु कालुगळन्नु नॆलक्कॆ ऊरि वंदनीय जगत्पतियन्नु वंदिसि, द्वारदल्लि हृषीकेशनु ऒळबरनु कादुकॊंडिद्दानॆंदु महात्म धर्मात्मजनिगॆ निवेदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -831,6 +963,11 @@ Then one of the orderlies in charge of the doors, cased in mail, youthful in yea
 Then that tiger among men, having ordered his servants, 'Let an excellent seat and an Arghya be kept ready for him,' caused him of Vrishni's race to be introduced and seated on a costly seat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग पुरुषव्याघ्रनु हेळिदनु: “माधवनन्नु स्वागतिसि, आ परमार्चितनिगॆ अर्घ्य आसनगळन्नु नीडि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽब्रवीत् पुरुषव्याघ्रः स्वागतेनैव माधवम् ॥ ३३ ॥  
@@ -867,6 +1004,11 @@ Then that tiger among men, having ordered his servants, 'Let an excellent seat a
 And addressing Madhava with the usual enquiries of welcome, king Yudhishthira the just duly worshipped Kesava.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग वार्ष्णेयनु प्रवेशिसि वरासनदल्लि कुळितुकॊळ्ळलु सत्कृतनागि सत्करिसि युधिष्ठिरनु अवनन्नु केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रवेश्य वार्ष्णेयमुपवेश्य वरासने।  
@@ -876,6 +1018,11 @@ And addressing Madhava with the usual enquiries of welcome, king Yudhishthira th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब द्वारपालने भगवान् श्रीकृष्णको भीतर ले आकर एक श्रेष्ठ आसनपर बैठा दिया। तत्पश्चात् धर्मराज युधिष्ठिरने स्वयं ही विधिपूर्वक उनका पूजन किया॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि प्रतिज्ञा पर्वदल्लि युधिष्ठिरसज्जत ऎन्नुव ऐवत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

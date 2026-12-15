@@ -14,6 +14,11 @@ title_full = "075 श्रीकृष्णका भीमसेनको उ
 
 श्रीकृष्णका भीमसेनको उत्तेजित करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीमन आ अभूतपूर्व मृदुत्ववन्नु नोडि कृष्णनु जोरागि नक्कु बॆंकियन्नु इन्नू उरिसुव गाळियंतह मातुगळिंद अवनन्नु चेडिसि उत्तेजिसिदुदु (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,13 @@ title_full = "075 श्रीकृष्णका भीमसेनको उ
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Hearing these words from Bhima, that were fraught with such mildness and that were, as unexpected as if the hills had lost their weight and fire had become cold, Rama's younger brother Kesava of Sura's race and mighty arms, wielding the bow called Saranga, laughed aloud, and as if to stimulate Bhima by his words, like the breeze fanning a fire, addressed him who was then so overwhelmed by the impulse of kindness, saying, 'At other times, O Bhimasena, thou applaudest war only, desirous of crushing the wicked sons of Dhritarashtra that take delight in the destruction of others.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भीमन ई अभूतपूर्व, मृदु मातुगळन्नु केळि महाबाहु केशवनु जोरागि नक्कनु.
+
+पर्वतवे हगुरागिदॆयो, बॆंकियु तण्णगागिदॆयो ऎंदु भाविसि रामन तम्म, शौरि, शांङ्रधन्वियु बॆंकियन्नु इन्नू उरिसुव गाळियंतिरुव मातुगळिंद, कृपाभरितनागि कुळितुकॊंडिद्द वृकोदर भीमनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +84,11 @@ _वैशम्पायनजी कहते हैं—_ भीमसेन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“भीमसेन! बेरॆ ऎल्ल समयगळल्लि नीनु कॊल्लुवुदरिंद आनंदपडुव क्रूर धार्तराष्ट्ररन्नु विमर्दिसुव युद्धवे बेकॆंदु हेळुत्तिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमन्यदा भीमसेन युद्धमेव प्रशंससि।  
@@ -91,6 +108,11 @@ _श्रीभगवान् बोले—_ भैया भीमसेन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! नीनु निद्दॆमाडुवुदिल्ल, तलॆकॆळगॆ माडि मलगिकॊंडिद्दरू ऎच्चॆत्ते इरुत्तीयॆ. यावागलू घोरवाद, नोयिसुव, सिट्टिन मातन्ने आडुत्तिरुत्तीयॆ. भीम! नीनु सिट्टिनिंद शांतियिल्लदे हॊगॆतुंबिद बॆंकियंतॆ संतप्तनागि बॆंकिय निट्टुसिरन्नु बिडुत्तिरुत्तीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -148,6 +170,11 @@ _श्रीभगवान् बोले—_ भैया भीमसेन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारवन्नु हॊरलारद दुर्बलनंतॆ नरळुत्ता एकांतदल्लि बेरॆयागिये मलगुत्तीयॆ. निन्नन्नु चॆन्नागि तिळियद जनरु नीनु हुच्चनो ऎंदू आडिकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकान्ते निःश्वसञ्छेषे भारार्त इव दुर्बलः।  
@@ -179,6 +206,11 @@ _श्रीभगवान् बोले—_ भैया भीमसेन
 O chastiser of foes, thou dost not steep but wakest the whole night, sitting up face downwards. Thou often utterest frightful exclamation of wrath, indicative of the storm within thy heart. Inflamed with the fire of thy own fury, thou sighest, O Bhima with an unquiet heart, like a flame of fire mixed with smoke.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मेयुव आनॆयंतॆ मरगळन्नु कित्तु निर्मूलन माडुत्तीयॆ मत्तु भीम! जोरागि किरुचि कालिनिंद भूमियन्नु मॆट्टि तुळिदु ओडुत्तिरुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरुज्य वृक्षान् निर्मूलान् गजः परिरुजन्निव।  
@@ -203,6 +235,11 @@ O chastiser of foes, thou dost not steep but wakest the whole night, sitting up 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! नीनु ई जनरॊंदिगॆ रमिसुत्तिल्ल, अवरिंद दूरविरलु इष्टपडुत्तीयॆ. रात्रियागली हगलागली नीनु इन्नॊब्बरु बरुवुदन्नु इष्टपडुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +277,11 @@ O chastiser of foes, thou dost not steep but wakest the whole night, sitting up 
 Withdrawing from company thou liest down breathing hot sighs, like a weak man pressed down by a heavy load.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अकस्मात्तागि नगुत्ता अथवा अळुत्तिरुवंतॆ अथवा बहळ हॊत्तु कण्णन्नु मुच्चिकॊंडु निन्न मॊळकालमेलॆ तलॆयन्निरिसि कुळितुकॊंडिरुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकस्मात् स्मयमानश्च रहस्यास्से रुदन्निव।  
@@ -259,6 +301,11 @@ Withdrawing from company thou liest down breathing hot sighs, like a weak man pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवॊम्मॆ कण्णुहुब्बुगळन्नु गंटुहाकिकॊंडिरुत्तीयॆ अथवा तुटियन्नु नॆक्कुत्तिरुत्तीयॆ. भीम! इवॆल्लवू नीनु सिट्टागिरुवुदरिंदले ऎंदु तोरुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -287,6 +334,13 @@ Withdrawing from company thou liest down breathing hot sighs, like a weak man pr
 <details><summary>Ganguli</summary>
 
 They, who do not know the cause regard thee as insane. As an elephant breaking into fragments uprooted trees lying on the ground grunteth in rage while trampling them under his feet, so thou also, O Bhima, runnest on, breathing deep sighs and shaking the earth under the tread. Here in the region thou takest no delight in company but passest thy time in privacy. Night or day, Nothing pleases thee so much as seclusion. Sitting apart thou sometimes laughest aloud all on a sudden, and sometimes placing thy head between thy two knees, thou continuest in that posture for a long time with closed eyes. At the other times, O Bhima, contracting thy brows frequently and biting thy lips, thou starest fiercely before thee. All this is indicative of wrath. At one time, thou hadst, in the midst of thy brothers, grasped the mace, uttering this oath, 'As the sun is seen rising in the east displaying his radiance, and as he truly setteth in the west journeying around the Meru, so do I swear that I will certainly slay insolent Duryodhana with this mace of mine, and this oath of mine will never be untrue.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“हेगॆ पूर्वदल्लि सूर्यनु बॆळकन्नु पसरिसि काणिसिकॊळ्ळुत्तानॆ, मत्तु हेगॆ धृव नक्षत्रवन्नु सुत्तुवरिदु रश्मिवंतनु पश्चिमदल्लि मुळुगुत्तानो हागॆ नानु सत्यवन्नु हेळुत्तिद्देनॆ - अदन्नु अतिक्रमिसुवुदिल्ल – ई अमर्षण दुर्योधननन्नु नानु गदॆयिंद हॊडॆदु कॊल्लुत्तेनॆ.”
+
+ऎंदु निन्न सहोदरर मध्यॆ, हिडिद गदॆय आणॆयिट्टु नीनु प्रतिज्ञॆ माडिद्दॆ. परंतप! आ निन्न बुद्धिये इंदु ई शांतिय मातुगळन्नाडुत्तिदॆये?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -325,6 +379,11 @@ They, who do not know the cause regard thee as insane. As an elephant breaking i
 How then doth that same heart of thine, O chastiser of foes, now follow the counsels of peace? Alas, when fear entereth thy heart, O Bhima, it is certain that the hearts of all who desire war are upset when war becometh actually imminent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अहो भीम! युद्धद समयवु बंदिरुवाग, यद्धद लक्षणगळु हौदो अल्लवो ऎंदु काणुत्तिरुवाग नीनु भीतिगॊळ्ळलिल्ल ताने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो युद्धाभिकाङ्क्षाणां युद्धकाल उपस्थिते।  
@@ -348,6 +407,11 @@ How then doth that same heart of thine, O chastiser of foes, now follow the coun
 <details><summary>Ganguli</summary>
 
 Asleep or awake, thou beholdest, O son of Pritha, inauspicious omens.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अहो पार्थ! स्वप्नदल्लियागली ऎच्चरविरुवागलागली नीनु कॆट्ट निमित्तगळन्नु नोडुत्तिद्दीया? अदक्के शांतियन्नु बयसुत्तिद्दीया?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -381,6 +445,11 @@ Asleep or awake, thou beholdest, O son of Pritha, inauspicious omens.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अहो! तन्नल्लि पुरुषत्ववन्नु काणद नपुंसकनेनादरू आगिबिट्टिद्दीया? हेडितनवु निन्नन्नु आवरिसिदॆ. अदरिंदले निन्न मनस्सु विकृतवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो नाशंससे किञ्चित् पुंस्त्वं क्लीब इवात्मनि।  
@@ -404,6 +473,11 @@ Asleep or awake, thou beholdest, O son of Pritha, inauspicious omens.
 <details><summary>Ganguli</summary>
 
 Perhaps, it is this for which thou desirest peace. Alas, like a eunuch, thou dost not display any sign indicative of manliness in thee. Thou art overwhelmed by panic, and it is for this that thy heart is upset. The heart trembleth, thy mind is overwhelmed by despair, thy thighs tremble, and it is for this that thou desirest peace.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न हृदयवु कंपिसुत्तिदॆ. मनस्सु निराशॆगॊंडिदॆ. निन्न तॊडॆगळु मरगट्टिवॆ. आदुदरिंदले नीनु शांतियन्नु बयसुत्तिद्दीयॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -431,6 +505,11 @@ Perhaps, it is this for which thou desirest peace. Alas, like a eunuch, thou dos
 The hearts of mortals, O Partha, are surely as inconstant as the pods of the Salmali seed exposed to the force of the wind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! मनुष्यन बदलागुव चित्तवु भिरुगाळिय वेगदिंद सुय्दाडुव शाल्मली मरद मेलिन गॆड्डॆयंतॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनित्यं किल मर्त्यस्य पार्थ चित्तं चलाचलम्।  
@@ -455,6 +534,11 @@ The hearts of mortals, O Partha, are surely as inconstant as the pods of the Sal
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हसुविगॆ मातु हेगो हागॆ ई अभिप्रायवु निनगॆ स्वाभाविकवादुदल्ल. इदु मुळुगुत्तिरुव हडगिनल्लिरुव समुद्रयानिगळंतिरुव पांडुपुत्रर मनस्सुगळन्नु कुसियुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -487,6 +571,11 @@ The hearts of mortals, O Partha, are surely as inconstant as the pods of the Sal
 This frame of thy mind is as strange as articulate speech in kine. Indeed, the hearts of thy brothers are about to sink in an ocean of despair,--like swimmers in the sea without a raft to rescue them. That thou, O Bhimasena, shouldst utter words so unexpected of thee is as strange as the shifting of a hill.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमसेन! निनगॆ तक्कुदल्लद ई मातन्नाडुत्तिद्दीया ऎंदरॆ पर्वतवे हरिदु होगलु प्रारंभिसिदॆयो ऎन्नुवष्टु महदाश्चर्यवागुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं मे महदाश्चर्यं पर्वतस्येव सर्पणम्।  
@@ -510,6 +599,11 @@ This frame of thy mind is as strange as articulate speech in kine. Indeed, the h
 <details><summary>Ganguli</summary>
 
 Recollecting thy own deeds and the race also in which thou art born, arise, O Bharata, yield not, to grief, O hero, and be firm.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! निन्न उत्तम कुलदल्लिय जन्मवन्नु मत्तु निन्न महत्कार्यगळन्नु नोडिको! वीर! ऎद्देळु! विषादिसबेड! स्थिरनागिरु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -537,6 +631,11 @@ Recollecting thy own deeds and the race also in which thou art born, arise, O Bh
 Such langour, O repressor of foes, is not worthy of thee, for a Kshatriya never enjoyeth that which he doth not acquire through prowess.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! ई रीतिय असड्डतनवु निनगॆ अनुरूपवादुदल्ल. क्षत्रियनु यावुदन्नु तन्न वीर्यदिंद पडॆयुवुदिल्लवो अदन्नु उण्णुवुदिल्ल.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैतदनुरूपं ते यत् ते ग्लानिररिंदम।  
@@ -546,6 +645,11 @@ Such langour, O repressor of foes, is not worthy of thee, for a Kshatriya never 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 शत्रुदमन! तुम्हारे चित्तमें जो ग्लानि उत्पन्न हुई है, यह तुम्हारे-जैसे शूरवीरके योग्य कदापि नहीं है; क्योंकि क्षत्रिय जिसे ओज एवं पराक्रमसे प्राप्त नहीं करता, उसे अपने उपयोगमें नहीं लाता है॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि भीमोत्तेजक श्रीकृष्णवाक्य ऎन्नुव ऎप्पत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

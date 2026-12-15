@@ -14,6 +14,11 @@ title_full = "094 देवताओं और धर्मात्मा र�
 
 देवताओं और धर्मात्मा राजाओंका उदाहरण देकर महर्षि लोमशका युधिष्ठिरको अधर्मसे हानि बताना और तीर्थयात्राजनित पुण्यकी महिमाका वर्णन करते हुए आश्वासन देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तन्नल्लि गुण मत्तु धर्मगळिद्दरू दुःखवन्नु अनुभविसुत्तिद्देनॆ मत्तु शत्रुगळल्लि इवु इल्लदिद्दरू सुखवागिद्दारॆ; एकॆंदु युधिष्ठिरनु लोमशनन्नु केळिदुदु (1-2). देव-दैत्यर उदाहरणॆयन्नु नीडि लोमशनु तीर्थयात्रॆय पुण्यदिंद पांडवरु शीघ्रदल्लिये श्रीयन्नु पडॆयुत्तारॆ ऎन्नुवुदु (3-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "094 देवताओं और धर्मात्मा र�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'O best of celestial Rishis, I do not think that I am without merits. Yet am I afflicted with so much sorrow that there never was a king like me. I think, however, that my enemies are destitute of good qualities and even destitute of morality.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “देवर्षिसत्तम! नन्नल्लि गुणगळिल्ल ऎंदु ननगनिसुवुदिल्ल. आदरू अन्य महीपति यारू पडदंथह दुःखवन्नु अनुभविसुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _युधिष्ठिर बोले—_ देवर्षिप्रव�
 Yet why, O Lomasa, do they prosper in this world?"
 
 "Lomasa said, 'Grieve not ever, O king, O son of Pritha, that sinful men should often prosper in consequence of the sins they commit. A man may be seen to prosper by his sins, obtain good therefrom and vanquish his foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न शत्रुगळु निर्गुणरु मत्तु दर्मदल्लि नडॆयुत्तिल्ल ऎंदु नन्न अभिप्राय. लोमश! आदरू अवरु लोकदल्लि अभिवृद्धियन्नु हॊंदिद्दारॆ. इदक्कॆ कारणवेनिरबहुदु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -101,6 +116,11 @@ Yet why, O Lomasa, do they prosper in this world?"
 Destruction, however, overtakes him to the roots.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “राजन्! पार्थ! अधर्मदल्लिरुववरु अधर्मदल्लिद्दुकॊंडे वृद्धियन्नु हॊंदुत्तारॆ ऎंदु नीनु यावागलू दुःखपडबेकागिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नात्र दुःखं त्वया राजन् कार्यं पार्थ कथंचन।  
@@ -120,6 +140,11 @@ _लोमशजीने कहा—_ राजन्! कुन्तीन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मदिंद वृद्धिहॊंदुव मनुष्यनु सुरक्षतॆयन्नु काणुत्तानॆ मत्तु तन्न प्रतिस्पर्धिगळन्नु सोलिसुत्तानॆ, अवरन्नु समूलवागि विनाशगॊळिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +176,11 @@ _लोमशजीने कहा—_ राजन्! कुन्तीन�
 O king, I have seen many Daityas and Danavas prosper by sin but I have also seen destruction overtake them. O exalted one, I have seen all this in the righteous age of yore.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीपते! अधर्मदिंद वृद्धिहॊंदिये पुनः क्षयवन्नु हॊंदिद दैत्य दानवरन्नु नाने नोडिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया हि दृष्टा दैतेया दानवाश्च महीपते।  
@@ -170,6 +200,11 @@ O king, I have seen many Daityas and Danavas prosper by sin but I have also seen
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! हिंदॆ देवयुगदल्लि सुररु हेगॆ धर्मवन्नु तम्मदागिसिकॊंडरु मत्तु असुररु हेगॆ धर्मवन्नु वर्जिसिदरु ऎन्नुवुदन्नु नानु नोडिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +229,11 @@ O king, I have seen many Daityas and Danavas prosper by sin but I have also seen
 <details><summary>Ganguli</summary>
 
 The gods practised virtue, while the Asuras abandoned it. The gods visited the tirthas, while the Asuras did not visit them. And at first the sinful Asuras were possessed with pride.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! देवतॆगळु तीर्थक्षेत्रगळिगॆ भेटिनीडिदरु. असुररु हागॆ माडलिल्ल. अवरु माडिद अधर्मदिंद मॊदलु दर्पवु अवरन्नु आवेशिसितु. धर्मदिंद मानवु हुट्टिकॊंडितु. मानदिंद क्रोधवु हुट्टितु. क्रोधदिंद नाचिकॆ मत्तु नाचिकॆयु अवर नडतॆयन्ने नाशगॊळिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -263,6 +303,15 @@ The gods practised virtue, while the Asuras abandoned it. The gods visited the t
 And pride begat vanity and vanity begat wrath. And from wrath arose every kind of evil propensities, and from these latter sprang shamelessness. And in consequence of shamelessness, good behaviour disappeared from among them. And because they had become shameless and destitute of virtuous propensities and good conduct and virtuous vows, forgiveness and prosperity and morality forsook them in no time. And prosperity then, O king, sought the gods, while adversity sought the Asuras. And when the Daityas and the Danavas, deprived of sense by pride, were possessed by adversity. Kali also sought to possess them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु नाचिकॆगॊंडाग, मानकळॆदुकॊंडाग, हीननडतॆयुळ्ळवरादाग, मत्तु व्रतगळन्नु तॊरॆदाग क्षमा, लक्ष्मि मत्तु धर्मगळु स्वल्पहॊत्तू निल्लदे अवरन्नु तॊरॆदवु. नृप! लक्ष्मियु देवतॆगळ कडॆ होदळु. अलक्ष्मियु असुरर कडॆ होदळु.
+
+अलक्ष्मियु समावेशगॊळ्ळलु दर्पदिंद मनस्सन्नु कळॆदुकॊंड दैत्य दानवरल्लि कलहवु उंटायितु.
+
+कौंतेय! अलक्ष्मियु समाविष्टगॊळ्ळलु दानवरु दर्पदिंदॊडगूडि क्रियाहीनरागि, अचेतसरागि, मानाभिमानिगळागि अल्प समयदल्लिये विनाशवन्नु हॊंदिदरु. निर्यशस्करागि दैत्यरॆल्लरू लयगॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानलज्जान् गतह्रीकान् हीनवृत्तान्‌ वृथाव्रतान्।  
@@ -302,6 +351,15 @@ And pride begat vanity and vanity begat wrath. And from wrath arose every kind o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळादरो सागर, नदि मत्तु सरोवरगळिगॆ, इतर पुण्यक्षेत्रगळिगॆ धर्मशीलरागि होदरु.
+
+पांडव! तपस्सु, क्रतु, दान, मत्तु आशीर्वादगळिंद अवरु सर्वपापगळन्नु कळॆदुकॊंडु श्रेयस्सन्नु हॊंदिदरु.
+
+हीगॆ दानवांतकरु सर्वरू क्रियावंतरागि तीर्थगळिगॆ होगि उत्तम स्थानगळन्नु हॊंदिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -358,6 +416,11 @@ And pride begat vanity and vanity begat wrath. And from wrath arose every kind o
 And, O son of Kunti, overwhelmed with pride, and destitute of rites and sacrifices, and devoid of reason and feeling, and their hearts full of vanity, destruction overtook them soon. And covered with infamy, the Daityas were soon exterminated. The gods, however, who were virtuous in their practices, going to the seas, the rivers, the lakes and the holy spots, cleansed themselves of all sins, O son of Pandu, by means of ascetic penances and sacrifices and gifts and blessings, and obtained prosperity and the consequence. And because the gods always performed sacrifices and holy deeds abandoning every practice that was evil, and visited the tirthas, as the consequence thereof they acquired great good fortune. Guided by this, O king, do thou also, with thy brothers, bathe in tirthas, for then thou wilt obtain prosperity once more. Even this is the eternal road. And, O monarch, as king Nriga and Shivi and Ausinara and Bhagiratha and Vasumanas and Gaya and Puru and Pururavas, by practising ascetic penances and visiting tirthas and touching sacred waters and beholding illustrious ascetics, obtained fame and sanctity and merit and wealth, so wilt thou also obtain prosperity that is great.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये राजेंद्र! नीनू कूड निन्न अनुजरॊंदिगॆ तीर्थगळल्लि स्नानमाडि पुनः निन्न संपत्तन्नु पडॆयुत्तीयॆ. इदे सनातन धर्म. विशांपते! इदे रीति राज नृग, शिबिर, उशीनर, भगीरथ, वसुमन, गय, पुरु, पुरूरव इवरु नित्यवू तपस्सन्नु माडि, पुण्य तीर्थगळल्लि नीरन्नु मुट्टि महात्मर दर्शन माडि यशस्सु, पुण्य मत्तु संपत्तन्नु पडॆदरु. राजेंद्र! हागॆ नीनू कूड विपुल संपत्तन्नु हॊंदुत्तीयॆ. इक्ष्वाकुवु तन्न पुत्र-जन-बांधवरॊंदिगॆ, हागॆये मुचुकुंद, महीपति मांधात, मरुत्तरू, देवतॆ-देवर्षिगळंतॆ तपोबलवन्नु हॊंदिदरु. नीनू कूड अदन्नु हॊंदुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैव हि नृगो राजा शिबिरौशीनरो यथा ॥ १७ ॥  
@@ -406,6 +469,11 @@ And, O son of Kunti, overwhelmed with pride, and destitute of rites and sacrific
 And as Ikshwaku with his sons, friends and followers, as Muchukunda and Mandhatri and king Marutta, as the gods through power of asceticism and the celestial Rishis also, had all obtained fame, so wilt thou also obtain great celebrity. The sons of Dhritarashtra, on the other hand, enslaved by sinfulness and ignorance, will, without doubt, be soon exterminated like the Daityas.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दर्प मत्तु मोहगळिंद वशीकृतराद धार्तराष्ट्ररु दैत्यरंतॆ बेगनॆ नाशहॊंदुत्तारॆ ऎन्नुवुदरल्लि संशयविल्ल.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा चेक्ष्वाकुरभवत् सपुत्रजनबान्धवः ॥ २० ॥  
@@ -419,6 +487,11 @@ And as Ikshwaku with his sons, friends and followers, as Muchukunda and Mandhatr
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जैसे पुत्र, सेवक तथा बन्धु-बान्धवोंसहित राजा इक्ष्वाकु, मुचुकुन्द, मान्धाता तथा महाराज मरुत्तने पुण्यकीर्ति प्राप्त की थी, जैसे देवताओं और देवर्षियोंने तपोबलसे यश और ऐश्वर्य प्राप्त किया था; उसी प्रकार तुम भी पूर्णरूपसे यश और धन-सम्पत्ति प्राप्त करोगे। धृतराष्ट्रके पुत्र पाप और मोहके वशीभूत हैं; अतः वे दैत्योंकी भाँति शीघ्र नष्ट हो जायँगे; इसमें संशय नहीं है॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆ ऎन्नुव तॊंभत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

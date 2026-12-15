@@ -14,6 +14,11 @@ title_full = "194 अध्यात्मज्ञानका निरूप�
 
 अध्यात्मज्ञानका निरूपण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अध्यात्मज्ञानद निरूपणॆ (1-60).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,13 @@ title_full = "194 अध्यात्मज्ञानका निरूप�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Tell me, O grandsire, what and of what nature is that which is called by the name of Adhyatma and which is laid down for every person.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! मनुष्यनिगागि अध्यात्म ऎंब हॆसरिनिंद याव विचारविदॆयो आ अध्यात्म ज्ञानवु यावुदु? अदन्नु ननगॆ हेळु.” [^bmr_12_187_187_1]
+
+[^bmr_12_187_187_1]: इदर नंतर इन्नॊंदु अधिक श्लोकविदॆ: कृतः सृष्टमिदं विश्वं ब्रह्मन् स्थावरजंगमम्।   प्रलये कथमभ्येति तन्मे वक्तुमिहार्हसि।।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -103,6 +115,11 @@ O thou that art acquainted with Brahma, whence has this universe consisting of m
 "Bhishma said 'This, Adhyatma, O son of Pritha, that thou askest me about, I will presently discourse upon. It is highly agreeable and productive of great felicity. Great teachers have (before this) show the truths about Creation and the Destruction (of the universe). Knowing those truths, a person may obtain, even in this world, great satisfaction and felicity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “पार्थ! नीनु याव अध्यात्मविषयद कुरितु केळित्तिरुवॆयो निनगागि अदर व्याख्यॆयन्नु माडुत्तेनॆ. अय्या! इदु परम श्रेयस्करवू सुखकरवू आगिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अध्यात्ममिति मां पार्थ यदेतदनुपृच्छसि।  
@@ -128,6 +145,13 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु तिळिदु पुरुषनु लोकदल्लि सुख मत्तु प्रीतियन्नु हॊंदुत्तानॆ. अवनिगॆ अभीष्टफलगळु लभिसुत्तवॆ. ई अध्यात्मज्ञानवु समस्तप्राणिगळिगू हितकरवागिदॆ. [^bmr_12_187_187_2]
+
+[^bmr_12_187_187_2]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: सृष्टिप्रलयसंयुक्तमाचार्यः परिदर्शितम्।   (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +184,11 @@ _भीष्मजीने कहा—_ तात! कुन्तीनन�
 Such knowledge may lead also to the acquisition of great fruits, and it is highly beneficial to all creatures. Earth, air, space, water, and light numbered as the fifth, are regarded as Great Creatures. These constitute both the origin and the destruction of all created objects.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथ्वी, वायु, आकाश, जल मत्तु अग्नि – ई ऐदु महाभूतगळु संपूर्ण प्राणिगळ उत्पत्ति मत्तु प्रयलगळ स्थानगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथिवी वायुराकाशमापो ज्योतिश्च पञ्चमम्।  
@@ -184,6 +213,11 @@ Such knowledge may lead also to the acquisition of great fruits, and it is highl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सागरदल्लि हेगॆ अलॆगळु उत्पन्नवागि पुनः अदरल्लिये लीनवागुत्तवॆयो हागॆ ई पंच महाभूतगळू कूड याव परमात्मनिंद उत्पन्नवागिवॆयो अवनल्लिये सर्व प्राणिगळ सहित पुनः पुनः लीनगॊळ्ळुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +247,11 @@ Such knowledge may lead also to the acquisition of great fruits, and it is highl
 <details><summary>Ganguli</summary>
 
 Unto him from whom these great primal elements take their origin, they return repeatedly, severing themselves from all creatures (into whose compositions they enter), even like the waves of the ocean (subsiding into that from which they seem to take their rise). As the tortoise stretches its limbs and withdraws them again, even so the Supreme Soul creates all objects and again withdraws into Himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आमॆयु हेगॆ तन्न अंगगळन्नु विस्तरिसिकॊंडु पुनः ऒळक्कॆळॆदुकॊळ्ळुत्तदॆयो हागॆये संपूर्ण भूतात्मा परब्रह्म परमेश्वरनु तानु रचिसिद ई संपूर्ण जगत्तन्नु विस्तरिसि पुनः तन्न ऒळगॆ ऎळॆदुकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -251,6 +290,11 @@ Unto him from whom these great primal elements take their origin, they return re
 The Creator places the five primal elements in all created objects in different proportions. The living creature, however, does not see it (through ignorance). Sound, the organs of hearing, and all holes,--these three,--spring from Space as their progenitor.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूतकृतुवु सर्वभूतगळल्लि ऐदे महाभूतगळन्नु स्थापिसिद्दानॆ. आदरॆ अवुगळल्लि वैषम्यगळन्नु माडिद्दानॆ. आ वैषम्यतॆयु जीवक्कॆ काणिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाभूतानि पञ्चैव सर्वभूतेषु भूतकृत्।  
@@ -279,6 +323,13 @@ The Creator places the five primal elements in all created objects in different 
 <details><summary>Ganguli</summary>
 
 Touch, action, and skin are the triple attributes of the Wind. Form, eye, and digestion are the triple attributes of Fire or Energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शब्द, श्रोत्र, मत्तु छिद्र – ई मूरु आकाशद कार्यगळु. स्पर्श, चेष्टा, त्वगिंद्रिय मत्तु मातु – ई नाल्कु वायुविन कार्यगळु. [^bmr_12_187_187_3]
+
+[^bmr_12_187_187_3]: वायोः स्पर्शस्तथा चेष्टा त्वक्चैव त्रितयं स्मृतम्।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -311,6 +362,13 @@ Touch, action, and skin are the triple attributes of the Wind. Form, eye, and di
 Taste, all liquid secretions, and the tongue represent the three attributes of Water. Scents, the nose, and the body are the triple properties of Earth. The great (primal) elements are five.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रूप, चक्षु मत्तु पचन ई मूरु तेजद कार्यगळॆंदु हेळुत्तारॆ. रस, तेव मत्तु नालिगॆ ई मूरु जलद गुणगळॆंदु हेळिद्दारॆ. [^bmr_12_187_187_4]
+
+[^bmr_12_187_187_4]: पाकस्त्रिविधं (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रूपं चक्षुस्तथा पाकस्त्रिविधं तेज उच्यते।  
@@ -339,6 +397,11 @@ Taste, all liquid secretions, and the tongue represent the three attributes of W
 <details><summary>Ganguli</summary>
 
 The mind is the sixth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंध, घ्राणेंद्रिय, मत्तु शरीर ई मूरु भूमिय गुणगळु. महाभूतगळु ऐदु मत्तु आरनॆयदु मनस्सु ऎंदु हेळिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -371,6 +434,11 @@ The mind is the sixth.
 The senses and the mind, O Bharata, are (the sources of all) the perceptions of a living creature.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! इंद्रियगळु मत्तु मनस्सु जीवात्मनिगॆ विषयगळ ज्ञानवन्नुंटुमाडुत्तवॆ. एळनॆयदु बुद्धि मत्तु पुनः ऎंटनॆयदु क्षेत्रज्ञ ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणि मनश्चैव विज्ञानान्यस्य भारत।  
@@ -396,6 +464,11 @@ The senses and the mind, O Bharata, are (the sources of all) the perceptions of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+चक्षु मॊदलाद इंद्रियगळु विषयगळन्नु ग्रहिसुत्तवॆ. मनस्सु संशय ताळुत्तदॆ. बुद्धियु निश्चयिसुत्तदॆ. क्षेत्रज्ञनु साक्षियु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्षुरालोचनायैव संशयं कुरुते मनः।  
@@ -420,6 +493,11 @@ The senses and the mind, O Bharata, are (the sources of all) the perceptions of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पादतलदिंद हिडिदु मेलिनवरॆगिरुव शरीरवन्नु साक्षीभूत चेतनवु मेलॆ-कॆळगॆ ऎल्ल कडॆगळिंद नोडुत्तदॆ. अदु ई शरीरद ऒळगॆ मत्तु हॊरगॆ ऎल्ल कडॆ व्याप्तवागिदॆ. इदन्नु नीनु चॆन्नागि तिळिदुको.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -457,6 +535,11 @@ The senses and the mind, O Bharata, are (the sources of all) the perceptions of 
 The seventh is called the understanding; and the eighth is the soul. The senses are for perceiving; the mind (unable to deal with those perceptions) produces uncertainty. The understanding reduces all perceptions to certainty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषनु ई इंद्रियगळ, मनस्सु मत्तु बुद्धिगळ व्यवहारगळन्नु संपूर्णवागि तिळिदुकॊंडिरबेकु. एकॆंदरॆ सत्त्व-रज-तमो गुणगळु इवुगळन्ने आश्रयिसिवॆ ऎंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरुषैरिन्द्रियाणीह वेदितव्यानि कृत्स्नशः ।  
@@ -485,6 +568,11 @@ The seventh is called the understanding; and the eighth is the soul. The senses 
 <details><summary>Ganguli</summary>
 
 The Soul exists as a witness (without acting).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु तन्न बुद्धिय बलदिंद प्राणिगळ हुट्टु-सावुगळ स्वरूपवन्नु तिळिदुकॊंडु मॆल्लमॆल्लने उत्तम शांतियन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -518,6 +606,11 @@ The Soul exists as a witness (without acting).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सत्त्वरजस्तमोगुणगळे बुद्धियन्नु पुनः पुनः विषयगळ बळि कॊंडॊय्युत्तवॆ. बुद्धियॊंदिगॆ मनस्सु-इंद्रियगळन्नू मत्तु अवुगळ समस्त वृत्तिगळन्नू विषयगळत्त कॊंडॊय्युत्तवॆ. बुद्धियिल्लदे गुणगळु हेगॆ इरबल्लवु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणैर्नेनीयते बुद्धिर्बुद्धेरेवेन्द्रियाण्यपि ।  
@@ -548,6 +641,11 @@ The Soul exists as a witness (without acting).
 All that is above the two feet, all that is behind, and all that is above, are seen by the Soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्थावरजंगम सहितवाद ऎल्लवू बुद्धिय उदयदिंदले उत्पन्नवागिवॆ मत्तु बुद्धिय लयदॊडनॆये लीनवागुत्तवॆ. आदुदरिंदले ई सकल प्रपंचवू बुद्धिमयवे आगिदॆ. इदक्कागिये श्रुतियल्लि ऎल्लवू बुद्धिरूपवागिरुवुदॆंब निर्देशविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति तन्मयमेवैतत् सर्वं स्थावरजङ्गमम्।  
@@ -572,6 +670,11 @@ All that is above the two feet, all that is behind, and all that is above, are s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धियु यावुदरिंद नोडुत्तदॆयो अदन्नु कण्णु,  मत्तु यावुदरिंद केळुत्तदॆयो अदन्नु श्रोत्र ऎंदु करॆयुत्तारॆ. अदु यावुदरिंद मूसुत्तदॆयो अदन्नु मूगॆंदू मत्तु यावुदरिंद अदु रसवन्नु तिळियुत्तदॆयो अदन्नु नालिगॆयॆंदू हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -601,6 +704,11 @@ All that is above the two feet, all that is behind, and all that is above, are s
 <details><summary>Ganguli</summary>
 
 Know that the Soul pervades the entire being without any space being left unoccupied.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धियु त्वचॆयिंद स्पर्शद ज्ञानवन्नु पडॆयुत्तदॆ. हीगॆ पुनः पुनः विकारगॊळ्ळुत्तिरुत्तदॆ. अदु याव करणदिंद याव अनुभववन्नु पडॆय बयसुत्तदॆयो मनस्सु अदरद्दे रूपवन्नु धरिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -637,6 +745,11 @@ When, however, the Understanding is destroyed, the three qualities (of Darkness,
 That Intelligence which transcends the three qualities exist in the mind in a pure state of (unmodified) existence: alone. The quality of Darkness, however, that impels to action, soon pursues it. At that time, the Intelligence sets all the senses to action. The properties of the three are even thus: joy dwells in Goodness; sorrow in Passion; delusion in Darkness. All the states that exist (of the mind) are included in the three (that have been named). I have now, O Bharata, told thee about the course of the Understanding. An intelligent man should subdue all his senses.. The three qualities of Goodness, Passion, and Darkness, are always attached to living creatures. Three kinds of intelligence also are noticeable in every creature, viz., that which depends upon Goodness, that upon Passion, and that upon Darkness, O Bharata. The quality of Goodness brings happiness; the quality of Passion produces sorrow; and if these two combine with the quality of Darkness, then neither happiness nor sorrow is produced (but, instead, only delusion or error).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बुद्धिगॆ भिन्न भिन्न विषयगळन्नु ग्रहिसलु इरुव ऐदु अधिष्ठानगळन्ने पंचेंद्रियगळॆंदु करॆयुत्तारॆ. अदृश्य जीवात्मनु इवॆल्लवुगळ अधिष्ठाता अथवा प्रेरक ऎन्नुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधिष्ठानानि बुद्धेर्हि पृथगर्थानि पञ्चधा।  
@@ -666,6 +779,13 @@ That Intelligence which transcends the three qualities exist in the mind in a pu
 <details><summary>Ganguli</summary>
 
 Every state of happiness that appears in the body or the mind is said to be due to the quality of Goodness. A state of sorrow, disagreeable to oneself', that comes, is due to nothing but the quality of Passion. One should never think of it with fear.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषनिंद प्रेरितवाद बुद्धियु मूरु भावगळल्लि वर्तिसुत्तदॆ. ऒम्मॊम्मॆ प्रीतियन्नु हॊंदुत्तदॆ. ऒम्मॊम्मॆ शोकिसुत्तदॆ. इन्नु कॆलवॊम्मॆ सुख-दुःखगळन्नु अनुभविसदे इरुत्तदॆ. [^bmr_12_187_187_5]
+
+[^bmr_12_187_187_5]: पुरुषे तिष्ठती (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -700,6 +820,13 @@ Every state of happiness that appears in the body or the mind is said to be due 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ मनुष्यर मनस्सिनल्लि मूरु भावगळिवॆ. ई भावात्मिक बुद्धियु नदिगळ ऒडॆय ऊर्मिमंत सागरवु कॆलवॊम्मॆ[^bmr_12_187_187_6] तीरवन्नू अतिक्रमिसि होगुवंतॆ ई मूरु भावगळन्नू अतिक्रमिसि होगुत्तदॆ.
+
+[^bmr_12_187_187_6]: समाधिस्थितियल्लि बुद्धियु गुण-भावगळन्नु अतिक्रमिसि होगुत्तदॆ (गीता प्रॆस्/भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -745,6 +872,13 @@ Every state of happiness that appears in the body or the mind is said to be due 
 That state, again, which is allied with delusion and error, and in consequence of which one knows not what to do, which is unascertainable and unknown, should be regarded as belonging to the quality of Darkness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ भावगळन्नु अतिक्रमिसिदरू बुद्धियु मनस्सिनल्लिये इरुत्तदॆ. मरळि बंदनंतर बुद्धियु रजोगुणद स्वभाववन्नु अनुसरिसुत्तदॆ[^bmr_12_187_187_7].
+
+[^bmr_12_187_187_7]: हीगॆ समाधिस्थितियल्लि सुख-दुःख-मोहगळॆंब अथवा सत्त्व-रजस्सु-तमस्सुगळॆंब मूरु भागगळन्नु अतिक्रमिसि होदागलू बुद्धियु भावात्मक मनस्सिनल्लि सूक्ष्मरूपदल्लि इद्दे इरुत्तदॆ. समाधियिंद ऎद्द नंतर प्रवृत्त्यात्मकवाद रजोगुणवु बुद्धिभाववन्नु अनुसरिसुत्तदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिभावगता बुद्धिर्भावे मनसि वर्तते।  
@@ -773,6 +907,15 @@ That state, again, which is allied with delusion and error, and in consequence o
 <details><summary>Ganguli</summary>
 
 Gladness, satisfaction, delight, happiness, tranquillity of heart, these are the properties of the state of Goodness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्व इंद्रियगळू अदे मूरु भावगळन्नु प्रदर्शिसुत्तवॆ. प्रीतियु सत्त्वगुण. शोकवु रजोगुण, मत्तु मोहवु तमोगुण. [^bmr_12_187_187_8] [^bmr_12_187_187_9]
+
+[^bmr_12_187_187_8]: प्रवर्तयति सा तदा (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_12_187_187_9]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: ततः सत्त्वं तमोभावः प्रीतियोगात्प्रवर्तते।   (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -830,6 +973,11 @@ Gladness, satisfaction, delight, happiness, tranquillity of heart, these are the
 Man sometimes obtains a measure of them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ई लोकदल्लि याव याव भावगळिवॆयो अवॆल्लवू ई मूरु भावगळल्लिये अंतर्गतवागिवॆ. भारत! हीगॆ नानु निनगॆ बुद्धियु प्रवहिसुव मार्गगळॆल्लवन्नू वर्णिसिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति बुद्धिगतिः सर्वा व्याख्याता तव भारत।  
@@ -859,6 +1007,11 @@ Man sometimes obtains a measure of them.
 <details><summary>Ganguli</summary>
 
 Discontent, heart-burning, grief, cupidity, vindictiveness are all indications of the state of Passion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! बुद्धिवंतनादवनु सर्व इंद्रियगळन्नू गॆल्लबेकु. सत्त्व, रज मत्तु तमोगुणगळु सदा प्राणिगळन्नाश्रयिसिये इरुत्तवॆ. ई कारणदिंदले सर्व जीविगळल्लि – सात्विकी, राजसी मत्तु तामसी – ऎंब मूरु रीतिय अनुभूतिगळु कंडुबरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -898,6 +1051,11 @@ Discontent, heart-burning, grief, cupidity, vindictiveness are all indications o
 They are seen with or without adequate causes for producing them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुखस्पर्शवु सत्त्वगुण. दुःखस्पर्शवु रजोगुण. इवॆरडू तमोगुणदल्लि सेरिदाग सुख-दुःखगळॆरडू उळियुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखस्पर्शः सत्त्वगुणो दुःखस्पर्शो रजोगुणः।  
@@ -935,6 +1093,11 @@ They are seen with or without adequate causes for producing them.
 Disgrace, delusion, error, sleep and stupefaction, that overtake one through excess of ill-luck, are the various properties of the state of Darkness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शरीर अथवा मनस्सिनल्लि प्रीतियुंटादरॆ सात्त्विक भाववु उदयवागिदॆ ऎंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र यत् प्रीतिसंयुक्तं काये मनसि वा भवेत्।  
@@ -954,6 +1117,13 @@ Disgrace, delusion, error, sleep and stupefaction, that overtake one through exc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आत्मनल्लि दुःखसंयुक्त असंतृप्तियुंटादाग रजोगुणवु प्रवृत्तवागिदॆ ऎंदु तिळियबेकु. अदर कुरितु चिंतिसबारदु. [^bmr_12_187_187_10]
+
+[^bmr_12_187_187_10]: अप्रीतिकर (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -985,6 +1155,11 @@ Disgrace, delusion, error, sleep and stupefaction, that overtake one through exc
 That person whose mind is far-reaching, capable of extending in all directions, mistrustful in respect of winning the objects it desires, and well-restrained, is happy both here and hereafter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावाग मोहसंयुक्तवाद एनॊंदू तिळियदंतागुत्तदॆयो आग तमोगुणवु वृद्धियागिदॆयॆंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ यन्मोहसंयुक्तमव्यक्तविषयं भवेत् ।  
@@ -1004,6 +1179,11 @@ That person whose mind is far-reaching, capable of extending in all directions, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अति हर्ष, प्रीति, आनंद, सुख, मत्तु प्रसन्नतॆगळुंटादाग इवु सात्त्विकगुणगळॆनिसिकॊळ्ळुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1033,6 +1213,11 @@ That person whose mind is far-reaching, capable of extending in all directions, 
 <details><summary>Ganguli</summary>
 
 Mark the distinction between these two subtile things, viz., Intelligence and Soul. One of these (viz., intelligence), puts forth the qualities. The other (viz., the Soul), does nothing of the kind. A gnat and a fig may be seen to be united with each other. Though united, each however is distinct from the other.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कारणदॊंदिगॆ अथवा अकारणवागि अतृप्ति, परिताप, शोक, लोभ मत्तु अक्षमॆगळ लक्षणगळुंटादरॆ अवु रजोगुणवन्नु तोरिसुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1067,6 +1252,13 @@ Similarly, Intelligence and Soul, though distinguished from each other, by their
 The qualities do not know the Soul, but the Soul knows them all. The Soul is the spectator of the qualities and regards them all as proceeding from itself. The soul, acting through the senses, the mind, and the understanding numbering as the seventh, all of which are inactive and have no self-consciousness, discovers the objects (amid which it exists) like a (covered) lamp showing all objects around it by shedding its rays through an aperture in the covering. The understanding or Intelligence creates all the qualities. The Soul only beholds them (as a witness). Even such is certainly the connection between the intelligence and the Soul. There is no refuge on which either Intelligence or Soul depends. The Understanding creates the mind, but never the qualities. When the soul, by means of the mind, sufficiently restrains the rays that emanate from the senses, it is then that it becomes manifest (to the Understanding) like a lamp burning within a vessel that covers it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अभिमान, मोह, प्रमाद, स्वप्न मत्तु आलस्य – इवुगळु मनुष्यनन्नु हेगो आवरिसिकॊळ्ळुत्तवॆ. इवु विविध तामस गुणगळु. [^bmr_12_187_187_11]
+
+[^bmr_12_187_187_11]: अवमान (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवमानस्तथा मोहः प्रमादः स्वप्नतन्द्रिता।  
@@ -1091,6 +1283,11 @@ The qualities do not know the Soul, but the Soul knows them all. The Soul is the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दूरहोगुव, अनेक विषयगळ कडॆगॆ होगुव, अनेक वस्तुगळन्नु बयसुव मत्तु संशयात्मक मनस्सन्नु यारु संयमदल्लिट्टुकॊळ्ळुत्तानो अवनु इह मत्तु परगळल्लॆरडरल्लियू सुखियागिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1117,6 +1314,11 @@ The qualities do not know the Soul, but the Soul knows them all. The Soul is the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सत्त्व अथवा बुद्धि मत्तु क्षेत्रज्ञ अथवा आत्म ई सूक्ष्मतत्त्वगळल्लिन अंतरवन्नु नोडु. ऒंदु अनेक गुणगळन्नु हुट्टिसुत्तदॆ. इन्नॊंदु गुणगळन्नु हुट्टिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्त्वक्षेत्रज्ञयोरेतदन्तरं पश्य सूक्ष्मयोः ।  
@@ -1141,6 +1343,11 @@ The qualities do not know the Soul, but the Soul knows them all. The Soul is the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अत्तिय हण्णिनल्लि तिरुळु मत्तु हुळगळु हेगॆ एकत्रविद्दरू प्रत्येक अस्तित्वगळन्नु हॊंदिरुववो हागॆ बुद्धि मत्तु आत्म इवॆरडू ऒट्टिगे इद्दरू प्रत्येकवागिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1178,6 +1385,13 @@ The qualities do not know the Soul, but the Soul knows them all. The Soul is the
 That person who renounces all ordinary acts, practises penances, devotes himself to study the Soul, taking a delight therein, and regards himself as the Soul of all creatures, acquires a high end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीरु मत्तु मीनु प्रत्येकवादरू हेगॆ ऒंदक्कॊंदु सेरिकॊंडिरुववो हागॆ बुद्धि मत्तु आत्मगळु स्वभावतः प्रत्येकवागिद्दरू सदा ऒंदक्कॊंदु सेरिकॊंडिरुत्तवॆ[^bmr_12_187_187_12].
+
+[^bmr_12_187_187_12]: नीरिल्लदे हेगॆ मीनु इरुवुदिल्लवो हागॆ बुद्धिगॆ आधारभूतवाद आत्मनिल्लदिद्दरॆ बुद्धियु उळियुवुदिल्ल (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथग्भूतौ प्रकृत्या तौ सम्प्रयुक्तौ च सर्वदा।  
@@ -1209,6 +1423,11 @@ That person who renounces all ordinary acts, practises penances, devotes himself
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सत्त्वादि गुणगळु जडवागिरुवुदरिंद अवु आत्मनन्नु तिळियलारवु. आदरॆ आत्मवु चेतनवु. आदुदरिंद अदु गुणगळन्नु चॆन्नागि तिळिदिरुत्तदॆ. आत्मवु गुणगळिगॆ साक्षियागि अवुगळिंद सर्वथा भिन्नवागिद्दरू अदु तन्नन्नु गुणगळिंद कूडिदवनॆंदु भाविसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न गुणा विदुरात्मानं स गुणान् वेत्ति सर्वशः।  
@@ -1239,6 +1458,11 @@ That person who renounces all ordinary acts, practises penances, devotes himself
 As an aquatic fowl, while moving over the waters, is never drenched in that element, even thus does a person of wisdom move (in the world) among creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गडिगॆयल्लिट्ट दीपवु गडिगॆय रंध्रगळ मूलक हेगॆ हॊरगिन पदार्थगळन्नु प्रकाशगॊळिसुत्तदॆयो हागॆ मनुष्यन शरीरदल्लिरुव चैतन्यरूप आत्मनु चेष्टारहितवाद मत्तु ज्ञानशून्यवाद पंचेंद्रियगळु, मनस्सु मत्तु बुद्धि – ई एळु रंध्रगळ मूलक हॊरगिन ऎल्ल पदार्थगळन्नू अनुभविसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियैस्तु प्रदीपार्थं कुरुते बुद्धिसप्तमैः।  
@@ -1263,6 +1487,13 @@ As an aquatic fowl, while moving over the waters, is never drenched in that elem
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धियु गुणगळन्नु सृष्टिसुत्तिरुत्तदॆ[^bmr_12_187_187_13] मत्तु आत्मवु अदन्नु नोडुत्तिरुत्तदॆ. बुद्धि मत्तु आत्मगळ ई संयोगवु अनादियु.
+
+[^bmr_12_187_187_13]: बुद्धियु गुणगळन्नु सृष्टिसुत्तवॆ ऎन्नुवुदु मुंदॆ बुद्धिगॆ गुणगळॊडनॆ नेर संबंधविल्ल ऎन्नुव मुंदिन श्लोकद अर्थक्कॆ विरुद्धवागिरुवंतॆ तोरुत्तदॆ. आदरॆ गीता प्रॆस् मत्तु भारत दर्शन ऎरडरल्लियू इल्लि कॊट्टिरुव हागॆये अनुवादवन्नु माडिद्दारॆ. बहुषः इल्लि क्षेत्रज्ञनु गुणगळन्नु सृष्टिसुत्तानॆ ऎन्नुवुदु सरियॆंदु तोरुत्तदॆ. एकॆंदरॆ इदे अध्यायद ४८ ने श्लोकद प्रकार आत्मवे गुणगळन्नु जेडर बलॆयंतॆ हॆणॆयुत्तानॆ ऎंदिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1292,6 +1523,11 @@ As an aquatic fowl, while moving over the waters, is never drenched in that elem
 <details><summary>Ganguli</summary>
 
 By the aid of one's intelligence one should act in the world after this fashion, without grief, without joy, with an equal eye for all, and destitute of malice and envy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धिगॆ आत्मनन्नु बिट्टु बेरॆ आश्रयविल्ल. क्षेत्रज्ञनिगू बुद्धियन्नु बिट्टु बेरॆ आश्रयविल्ल. बुद्धियु मनस्सिनॊडनॆ निकट संबंधवन्नु हॊंदिदॆ. आदरॆ बुद्धिगॆ गुणगळॊडनॆ नेर संबंधविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1324,6 +1560,11 @@ By the aid of one's intelligence one should act in the world after this fashion,
 One living in this way succeeds in creating the qualities (instead of being oneself affected by them), like a spider creating threads. The qualities should, indeed, be regarded as the threads of the spider. Some say that the qualities in respect of such men are not lost.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बुद्धिय रश्मिगळंतिरुव इंद्रियगळन्नु मनस्सिनिंद नियंत्रिसिदाग घटस्थवागिरुव दीपवु प्रकाशिसुवंतॆ आत्मनु प्रकाशिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रश्मींस्तेषां स मनसा यदा सम्यङ्‌नियच्छति।  
@@ -1348,6 +1589,11 @@ One living in this way succeeds in creating the qualities (instead of being ones
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रकृतिसंबंध कर्मगळन्नु त्यजिसि नित्यवू आत्मरतियागिरुव मुनियु सर्वभूतात्मनागि परम गतियन्नु पडॆयुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1379,6 +1625,11 @@ One living in this way succeeds in creating the qualities (instead of being ones
 Some say that they are all lost.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीरिनल्लि नडॆयुव पक्षियु हेगॆ नीरिनिंद नॆनॆयुवुदिल्लवो हागॆ कृतप्रज्ञनु प्राणिगळ मध्यदल्लिद्दरू निर्लिप्तनागि वर्तिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा वारिचरः पक्षी सलिलेन न लिप्यते।  
@@ -1403,6 +1654,11 @@ Some say that they are all lost.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आत्मतत्त्ववु हीगॆ निर्लिप्त विशुद्ध स्वभावद्दॆंदु बुद्धिय मूलक तिळिदु नरनु शोक-हर्ष-मात्सर्यरहितनागि सर्वत्र समभावदिंदिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1432,6 +1688,13 @@ Some say that they are all lost.
 <details><summary>Ganguli</summary>
 
 Those who say that they are not lost rely upon the revealed scriptures (viz., the Srutis), which do not contain any declaration to the contrary.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जेडर हुळवु हेगॆ तन्न सुत्तलू बलॆयन्नु हॆणॆदुकॊंडु अदर मध्यदल्लि कुळितुकॊळ्ळुवुदो हागॆ अत्मनु तन्न स्वभावयुक्तनागि नित्यवू गुणगळन्नु सृष्टिसुत्तिरुत्तानॆ. गुणगळे आ बलॆय तंतुगळॆंदु तिळियबेकु. [^bmr_12_187_187_14]
+
+[^bmr_12_187_187_14]: स्वभावयुक्त्या युक्तस्तु (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1474,6 +1737,11 @@ They, on the other hand, who say that the qualities are all lost rely on the Smr
 As soon as such knowledge begins to bear fruits, the person may be regarded to have reached the other shore. They who thus know the Soul as freed from all worldly objects and is but the One, are said to obtain high and excellent knowledge. A person by knowing the origin and the end of all creatures, which is even such, and by reflecting upon the matter, gradually obtains infinite happiness. He that has understood the triple aggregate (viz., that it is liable to destruction instead of being eternal), and reflecting upon it, casts it away, succeeds by yoga to behold the Truth and obtain perfect felicity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आत्मसाक्षात्कारवादाग गुणगळु नष्टवागिबिडुत्तदॆयादरू अवु सर्वथा निर्वृत्तगॊळ्ळुवुदिल्ल. एकॆंदरॆ अवुगळ निवृत्तियन्नु प्रत्यक्ष नोडलिक्कागुवुदिल्ल. यावुदु परोक्षवो अदन्नु केवल अनुमानदिंदले सिद्धगॊळिसबेकागुत्तदॆ. इदु ऒंदु श्रेणिय विद्वांसर निश्चयवु. इतररु आत्मसाक्षात्कारदॊंदिगॆ गुणगळु सर्वथा निवृत्तियागुत्तवॆ ऎंदु अभिप्रायपडुत्तारॆ. ई ऎरडू मतगळ कुरितु चॆन्नागि विचारमाडिये तन्न बुद्धिय अनुसार यथार्थ वस्तुवन्नु निश्चयिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रध्वस्ता न निवर्तन्ते निवृत्तिर्नोपलभ्यते।  
@@ -1510,6 +1778,11 @@ The Soul is incapable of being seen unless the senses, which are employed on div
 To one possessed of wisdom, the acts of a former period (thus washed off) and those of this life also (which are accomplished without expectation of fruit), do not become productive of any disagreeable consequence (such as immurement in hell). But how can acts, if he continues to be engaged in accomplishing acts, bring about what is agreeable (viz., Emancipation)? People censure a person that is afflicted (with lust, envy, and other evil passions). Those vices hurl the person in his next life into diverse kinds of inferior orders.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बुद्धियु कल्पिसिद ई भेदवे हृदयद सुदृढ गंटु. अदन्नु बिच्चि संशयरहितनाद ज्ञानी पुरुषनु सुखदिंदिरुत्तानॆ. ऎंदू शोकिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतीमं हृदयग्रन्थिं बुद्धिभेदमयं दृढम्।  
@@ -1534,6 +1807,11 @@ To one possessed of wisdom, the acts of a former period (thus washed off) and th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शरीरवु कॊळॆयादाग मनुष्यरु तुंबिद नदियल्लि हेगॆ शुद्धियन्नु हॊंदुत्तारो हागॆ अज्ञानिगळु ज्ञानमयवाद ई नदियल्लि अवगाहनमाडिदरॆ शुद्धरू ज्ञानसंपन्नरू आगुत्तारॆंदु तिळि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1571,6 +1849,11 @@ To one possessed of wisdom, the acts of a former period (thus washed off) and th
 Mark with close attention the vicious in this world who grieve exceedingly for the loss of their possessions (such as sons and wives, etc.).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महानदिय मत्तॊंदु दडक्कॆ हेगॆ होगबेकॆंबुदु तिळिदिद्दरू अदन्नु दाटलु नौकॆ-नाविकन साधनवु बेकागुत्तदॆ. साधनगळु दॊरॆयुववरॆगॆ परितपिसुत्तले इरुत्तानॆ. आदरॆ तत्त्वज्ञनु संसारसागरवन्नु दाटलु यावुदे बाह्य साधनक्कागि कायबेकागुवुदिल्ल. तत्त्ववन्नु तिळिदमात्रदिंदले अवनु संसारसागरवन्नु दाटिबिडुत्तानॆ. संसारद सरपळिगळु तावागिये कळचिबीळुत्तवॆ. तत्त्वज्ञानवु स्वयं फलस्वरूपवे आगिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महानद्या हि पारज्ञस्तप्यते न तदन्यथा।  
@@ -1603,6 +1886,13 @@ Mark with close attention the vicious in this world who grieve exceedingly for t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति बुद्धिपूर्वकवागि सर्व भूतगळ हुट्टु-सावुगळ कुरितु विचारिसिदरॆ मॆल्लमॆल्लने अवनिगॆ शांतियुंटागुत्तदॆ. [^bmr_12_187_187_15]
+
+[^bmr_12_187_187_15]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: एवं ये विदुराध्यात्मं केवलं ज्ञानमुत्तमम्।   (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ये विदुराध्यात्मं केवलं ज्ञानमुत्तमम् ॥ ५५ ॥  
@@ -1631,6 +1921,13 @@ Mark with close attention the vicious in this world who grieve exceedingly for t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+त्रिवर्गवन्नु तिळिदिरुव, मॊदले इवुगळन्नु परित्यजिसिद मत्तु मनस्सिन मूलक आत्मतत्त्ववन्नु अनुसंधान माडि योगयुक्तनागिरुव हागू आत्मक्किंत भिन्न वस्तुगळल्लि निरुत्साहियागिरुववनु तत्त्वदर्शियु. [^bmr_12_187_187_16]
+
+[^bmr_12_187_187_16]: प्रेक्ष्य यश्च विमुंचति।   (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिवर्गो यस्य विदितः प्रेक्ष्य यश्च विमुञ्चति।  
@@ -1655,6 +1952,13 @@ Mark with close attention the vicious in this world who grieve exceedingly for t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्सन्नु तन्न वशदल्लिट्टुकॊंडिरद, भिन्न भिन्न विषयगळ कुरितु प्रेरितराद मत्तु इंद्रियगळन्नु नियंत्रिसलु शक्यरागदवरु आत्मसाक्षात्कारमाडिकॊळ्ळलु समर्थरागुवुदिल्ल. [^bmr_12_187_187_17]
+
+[^bmr_12_187_187_17]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: लोकमातुरमसूयतेजनस्तस्य तज्जनयतीह सर्वतः।   (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1684,6 +1988,11 @@ Mark with close attention the vicious in this world who grieve exceedingly for t
 <details><summary>Ganguli</summary>
 
 Behold also those that are gifted with judgment and who never grieve when thrown into similar circumstances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु तिळिदु अदरंतॆ मनस्सु-इंद्रियगळन्नु वशपडिसिकॊंडवनु बुद्धनागुत्तानॆ. ज्ञानिय लक्षणवु बेरॆ यावुदिदॆ? मनीषिणरु इदन्नु तिळिदुकॊंडरे कृतकृत्यरादॆवॆंदु भाविसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1718,6 +2027,11 @@ Behold also those that are gifted with judgment and who never grieve when thrown
 Those that are conversant with both (i.e., with gradual Emancipation and immediate Emancipation), deserve to be called truly wise.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अज्ञानिगळिगिरुव महाभयवु ज्ञानिगळिगिरुवुदिल्ल. आत्मज्ञानवादकूडले ऎल्लरिगू ऒंदे विधद मुक्तियुंटागुत्तदॆ. ऒब्बरिगॆ हॆच्चिन अथवा ऒब्बरिगॆ कडिमॆ उत्कृष्टतॆय गतियु दॊरॆयुवुदिल्ल. आत्मज्ञानिगळॆल्लरू त्रिगुणातीतरागुत्तारॆ. गुणगळ संबंधविरुववरॆगॆ तारतम्य. गुणगळन्नु मीरिदरॆ साम्य.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न भवति विदुषां ततो भयं  
@@ -1746,6 +2060,11 @@ Those that are conversant with both (i.e., with gradual Emancipation and immedia
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निष्कामभावदिंद माडुव कर्मफलगळु कर्तृवु हिंदॆ माडिद पापकर्मगळ फलगळॆल्लवन्नू तॊळॆदुहाकुत्तदॆ. हिंदिन जन्मदल्लि माडिद कर्मगळु अवनिगॆ प्रियवाद अथवा अप्रियवाद फलगळन्नु कॊडुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1807,6 +2126,13 @@ Those that are conversant with both (i.e., with gradual Emancipation and immedia
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि आतुरजनरु प्रियवादुदन्नु कळॆदुकॊंडु बहुवागि शोकिसुवुदन्नु नोडु. इन्नॊंदॆडॆ शोकिसदे इरुव कुशलरन्नु नोडु. अज्ञानिगळु शोकपडुवुदक्कॆ कारण मत्तु सुज्ञानिगळु शोकपडदे इरलु कारण – इवॆरडन्नू यारु सतत चिंतनॆयिंद तिळिदुकॊळ्ळुवरो अवरु उत्तम पदवन्नु पडॆयुत्तारॆ.” [^bmr_12_187_187_18]
+
+[^bmr_12_187_187_18]: सतां (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोक आतुरजनान् विराविण-  
@@ -1818,6 +2144,11 @@ Those that are conversant with both (i.e., with gradual Emancipation and immedia
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 लोकमें भोगासक्तिके कारण आतुर रहनेवाले लोग स्त्री, पुत्र आदिके नाश होनेपर उनके लिये बहुत शोक करते और फूट-फूटकर रोते हैं। तुम उनकी इस दुर्दशाको देख लो। साथ ही जो सारासार-विवेकमें कुशल हैं और सत्पुरुषोंको प्राप्त होनेवाले दो प्रकारके पदको अर्थात् सगुण-उपासना और निर्गुण-उपासनाके फलको जानते हैं, वे कभी शोक नहीं करते। उनकी अवस्थापर भी दृष्टिपात कर लो (फिर तुम्हें अपने लिये जो हितकर दिखायी दे, उसी पथका आश्रय लो)॥६३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि आध्यात्मकथन ऎन्नुव नूराऎंभत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

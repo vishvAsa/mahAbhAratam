@@ -14,6 +14,11 @@ title_full = "143 गन्धमादनकी यात्राके सम
 
 गन्धमादनकी यात्राके समय पाण्डवोंका आँधी-पानीसे सामना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गंधमादन पर्वतवन्नु एरुवाग चंडमारुतक्कॆ पांडवरु सिलुकिदुदु (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "143 गन्धमादनकी यात्राके सम
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "O king, then those foremost of bowmen, of immeasurable prowess, holding bows stringed at full stretch and equipped with quivers and arrows and wearing finger-caps made of the guana-skin, and with their swords on, proceeded with Panchali towards the Gandhamadana, taking with them the best of Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! अनंतर आ अमितौजस ऎल्ल धनुष्मतरल्लियू श्रेष्ठराद शूर धन्विगळु बाण-बत्तळिकॆगळन्नु एरिसिकॊंडु, बॆरळु मत्तु कैगळिगॆ पट्टिगळन्नु कट्टिकॊंडु, खड्गगळन्नु धरिसि ब्राह्मणश्रेष्ठरन्नु करॆदुकॊंडु पांचालिय सहित गंधमादन पर्वतद कडॆ हॊरटरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु सरोवरगळन्नु, नदिगळन्नु, पर्वतगळन्नु, पर्वतगळ मेलॆ बहळष्टु नॆरळन्नु नीडुव मत्तु नित्यवू पुष्प-फलगळन्नु नीडुव मरगळुळ्ळ वनगळन्नु, देवर्षिगणगळु सेविसुत्तिरुव प्रदेशगळन्नु कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरांसि सरितश्चैव पर्वतांश्च वनानि च।  
@@ -97,6 +112,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And on their way they saw various lakes, and rivers and mountains and forests, and trees of wide-spreading shade on mountain summits and places abounding in trees bearing flowers and fruit in all seasons and frequented by celestials and sages. And restraining their senses within their inner self and subsisting on fruits and roots, the heroes passed through rugged regions, craggy and difficult of passage, beholding many and various kinds of beasts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तम्म आत्मगळल्लि आत्मवन्निट्टुकॊंडु आ वीररु फलमूलगळन्नु तिंदुकॊंडु, ऎत्तर तग्गुगळिरुव विषम प्रदेशगळन्नु कष्टगळिंद पारुमाडिकॊंडु बहळ विधद जातिगळ मृगगळन्नु नोडुत्ता मुंदुवरॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -126,6 +146,11 @@ And on their way they saw various lakes, and rivers and mountains and forests, a
 Thus those high-souled ones entered the mountain inhabited by the sages, the Siddhas and the celestials, and frequented by the Kinnaras and the Apsaras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महात्मरु हीगॆ मुंदुवरॆदु ऋषि, सिद्ध, अमररिंद कूडिद, गंधर्व-अप्सरॆयरिगॆ प्रियवाद किन्नररु संचरिसुत्तिरुव गिरियन्नु प्रवेशिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिसिद्धामरयुतं गन्धर्वाप्सरसां प्रियम् ।  
@@ -151,6 +176,11 @@ Thus those high-souled ones entered the mountain inhabited by the sages, the Sid
 And, O lord of men, as those mighty heroes were entering the mountain Gandhamandana, there arose a violent wind, attended with a heavy shower. And owing to this, mighty clouds of dust bearing lots of dry leaves, rose, and all on a sudden covered earth, air and firmament. And when the heavens had been covered with dust nothing could be perceived, neither could they (the Pandavas) speak to one another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! आ वीररु गंधमादन पर्वतवन्नु प्रवेशिसुत्तिरुवाग अल्लि मळॆयन्नु सुरिसुव महा चंडमारुतवु बीसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रविशत्स्वथ वीरेषु पर्वतं गन्धमादनम्।  
@@ -170,6 +200,11 @@ And, O lord of men, as those mighty heroes were entering the mountain Gandhamand
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बहळष्टु धूळु तरगॆलॆगळिंद कूडिद महा चंडमारुतवु भूमि-अंतरिक्षगळन्नु मुच्चुत्तदॆयो ऎन्नुवंतॆ ऎद्दितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +231,13 @@ And, O lord of men, as those mighty heroes were entering the mountain Gandhamand
 <details><summary>Ganguli</summary>
 
 And with eyes enveloped with darkness and pushed by the wind carrying particles of rocks they could not see one another.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आकाशवु धूळिनिंद मुच्चिकॊंडिरलु एनू काणुत्तिरलिल्ल. अवरु परस्पररल्लि मातनाडलू साध्यवागलिल्ल.
+
+भारत! अवर कण्णुगळु कत्तलॆयिंद कुरुडागि ऒब्बरन्नॊब्बरु नोडलिक्कू आगलिल्ल मत्तु कल्लु-धूळुगळिंद तुंबिद्द भिरुगाळिय सॆळॆतक्कॆ सिलुकि ऎल्लरू चॆल्लापिल्लियादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -225,6 +267,11 @@ And with eyes enveloped with darkness and pushed by the wind carrying particles 
 And there began to arrive mighty sounds proceeding from the tree, and also from those breaking down incessantly under the force of the wind, and falling to the ground.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भिरुगाळिगॆ सिक्कि तुंडागि मरगिडगळु भूमिगॆ रभसदिंद बीळुत्तिरलु किवुडु माडुव महा शब्धवु उंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रुमाणां वातभग्नानां पततां भूतलेऽनिशम्।  
@@ -244,6 +291,11 @@ And there began to arrive mighty sounds proceeding from the tree, and also from 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ भिरुगाळियिंद मोहितराद अवरॆल्लरू आकाशवे भूमिय मेलॆ बीळुत्तिदॆयो अथवा पर्वतवे ऒडॆदु सीळागुत्तदॆयो ऎंदु तिळिदुकॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -268,6 +320,11 @@ And there began to arrive mighty sounds proceeding from the tree, and also from 
 <details><summary>Ganguli</summary>
 
 And distracted by gusts of the wind, they thought, 'Are the heavens falling down; or the earth and the mountains being rent?' And afraid of the wind, they felt about with their hands and took shelter under the way-side tree and ant-hills and in caverns.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ चंडमारुतक्कॆ हॆदरि अवरु अल्लल्लि कैचाचि हुडुकाडि हत्तिर सिक्किद मरवन्नो, हुत्तवन्नो, अथवा बिलगळन्नो हिडिदु कॆळगॆ बिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -300,6 +357,11 @@ And distracted by gusts of the wind, they thought, 'Are the heavens falling down
 Then holding his bow and supporting Krishna the mighty Bhimasena stood under a tree. And Yudhishthira the just with Dhaumya crept into the deep wood.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग महाबलि भीमसेननु तन्न धनुस्सन्नु ऎत्ति हिडिदु हेगो माडि द्रौपदियन्नु हिडिदुकॊंडु ऒंदु मरद कॆळगॆ आश्रयपडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कार्मुकमादाय भीमसेनो महाबलः।  
@@ -330,6 +392,11 @@ Then holding his bow and supporting Krishna the mighty Bhimasena stood under a t
 And Sahedeva carrying the sacred fire with him took shelter in a rock.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मराज मत्तु धौम्यरु महावनदल्लि मलगिकॊंडरु मत्तु अग्निहोत्रवन्नु हिडिदुकॊंडिद्द सहदेवनु पर्वतद मेलॆ निंतुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मराजश्च धौम्यश्च निलिल्याते महावने।  
@@ -353,6 +420,11 @@ And Sahedeva carrying the sacred fire with him took shelter in a rock.
 <details><summary>Ganguli</summary>
 
 And Nakula together with Lomasa and other Brahmanas of great asceticism stood in fright, each under a tree.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नकुल, महातपस्वि लोमश मत्तु इतर ब्राह्मणरु अल्लाडुत्तिरुव मरगळन्नु हिडिदु अल्लल्लि मलगिकॊंडिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -382,6 +454,11 @@ And Nakula together with Lomasa and other Brahmanas of great asceticism stood in
 Then when the wind had abated and the dust subsided, there came down a shower in torrents.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग गाळियु कडिमॆयागि, धूळु कॆळगॆ कुळितुकॊळ्ळलु, दॊड्ड मोडवे ऒडॆदंतॆ जोरागि धाराकारवागि मळॆसुरियितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्दीभूते तु पवने तस्मिन् रजसि शाम्यति।  
@@ -409,6 +486,11 @@ Then when the wind had abated and the dust subsided, there came down a shower in
 There also arose a loud rattling noise, like unto the thunder hurled; and quick-flashing lightning began to play gracefully upon the clouds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आनॆकल्लुगळ सहित भिरुगाळिय हॊडॆतक्कॆ सिक्कु सुरियुत्तिरुव मळॆयिंद तक्षणवे भूमिय मेलॆ ऎल्लकडॆयल्लियू नीरिन प्रवाह तुंबिकॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽश्मसहिता धाराः संवृण्वन्त्यः समन्ततः।  
@@ -433,6 +515,11 @@ There also arose a loud rattling noise, like unto the thunder hurled; and quick-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! नदिगळु नीरिनिंद तुंबिकॊंडु कॆसरु मत्तु नॊरॆगळिंद कूडिद नीरिन प्रवाहगळु ऎल्ल कडॆयिंदलू हरियतॊडगिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -463,6 +550,11 @@ There also arose a loud rattling noise, like unto the thunder hurled; and quick-
 <details><summary>Ganguli</summary>
 
 And being helped on by the swift wind, showers of rain poured down without intermissions, filling all sides round.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जोरागि रभसदिंद हरियुत्तिरुव आ प्रवाहदल्लि कॊच्चिकॊंडु होगुत्तिरुव मरगळु मत्तु मण्णु तुंबिकॊंडिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -497,6 +589,11 @@ And being helped on by the swift wind, showers of rain poured down without inter
 And, O lord of men, all around there began to flow many rivers covered with foam and turbid with mud; and these bearing volumes of water spread over the frothy rafts rushed down with tremendous roar uprooting trees. And afterwards when that sound had ceased and the air had arisen they (each of them) cautiously came out of their coverts and met together, O descendant of Bharata. And then the heroes started for the mountain Gandhamadana."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मळॆयु निंतु, गाळियु कडिमॆयागि, नीरु कॆळगॆ हरिदु होद नंतर सूर्यनु पुनः काणिसिकॊंडनु मत्तु आ वीररॆल्लरू मत्तॆ ऒंदुगूडिकॊंडु गंधमादन पर्वतवन्नु एरतॊडगिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्नुपरते शब्दे वाते च समतां गते।  
@@ -508,6 +605,11 @@ And, O lord of men, all around there began to flow many rivers covered with foam
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भारत! थोड़ी देर बाद जब तूफानका कोलाहल शान्त हुआ, वायुका वेग कम एवं सम हो गया, पर्वतका सारा जल बहकर नीचे चला गया और बादलोंका आवरण दूर हो जानेसे सूर्यदेव प्रकाशित हो उठे, उस समय वे समस्त वीर पाण्डव धीरे-धीरे अपने स्थानसे निकले और गन्धमादन पर्वतकी ओर प्रस्थित हो गये॥२२-२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि गंधमादनप्रवेशवॆंब नूरानल्वत्त्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

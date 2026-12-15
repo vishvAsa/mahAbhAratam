@@ -22,6 +22,11 @@ title_full = "145 वारणावतमें पाण्डवोंका 
 
 वारणावतमें पाण्डवोंका स्वागत, पुरोचनका सत्कारपूर्वक उन्हें ठहराना, लाक्षागृहमें निवासकी व्यवस्था और युधिष्ठिर एवं भीमसेनकी बातचीत
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वारणावतदल्लि पांडवर स्वागत, सत्कार; पुरोचननिंद उडुगॊरॆयागि पडॆद अरगिन मनॆय प्रवेश (1-12). संशयपट्ट युधिष्ठिर-भीमर संवाद (13-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -44,6 +49,11 @@ title_full = "145 वारणावतमें पाण्डवोंका 
 (Jatugriha Parva continued)
 
 "Vaisampayana said, 'Then all the citizens (of Varanavata) on hearing that the son of Pandu had come, were filled with joy at the tidings, speedily came out of Varanavata, in vehicles of various kinds numbering by thousands, taking with them every auspicious article as directed by the Sastras, for receiving those foremost of men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “वारणावतद सर्व पौरजनरू नरश्रेष्ठ पांडुपुत्ररु बंदिद्दारॆंदु केळिदॊडनॆ अति संतोषदिंद नाना वाहनगळल्लि सहस्रारु संख्यॆगळल्लि शास्त्रगळल्लि हेळिद ऎल्ल मंगल वस्तुगळन्नु तॆगॆदुकॊंडु नगरदिंद हॊरबंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -89,6 +99,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And the people of Varanavata, approaching the sons of Kunti blessed them by uttering the Jaya and stood surrounding them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वारणावतक जनरु कौंतेयरन्नु तलुपि सर्वरू अवरन्नु गौरवदिंद सुत्तुवरॆदु जयघोषगैदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते समासाद्य कौन्तेयान् वारणावतका जनाः।  
@@ -112,6 +127,11 @@ And the people of Varanavata, approaching the sons of Kunti blessed them by utte
 <details><summary>Ganguli</summary>
 
 That tiger among men, viz., the virtuous Yudhishthira thus surrounded by them looked resplendent like him having the thunderbolt in his hands (viz., Indra) in the midst of the celestials.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिंद आवृत पुरुषव्याघ्र धर्मराज युधिष्ठिरनु अमरर मध्यॆ देवसंकाश वज्रपाणियंतॆ कंगॊळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -139,6 +159,11 @@ That tiger among men, viz., the virtuous Yudhishthira thus surrounded by them lo
 And those sinless ones, welcomed by the citizens and welcoming the citizens in return, then entered the populous town of Varanavata decked with every ornament.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पौररिंद सत्कृतराद मत्तु पौररन्नु सत्करिसिद आ अनघरु अलंकृत जनसंकीर्ण वारणावतवन्नु प्रवेशिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्कृताश्चैव पौरैस्ते पौरान् सत्कृत्य चानघ।  
@@ -158,6 +183,11 @@ And those sinless ones, welcomed by the citizens and welcoming the citizens in r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महीपाल! पुरवन्नु प्रवेशिसिद कूडले आ वीररु तम्म कर्मगळल्लि निरत ब्राह्मणर मनॆगळिगॆ भॆट्टियिट्टरु. हागॆये नगरद अधिकारिगळ मत्तु रथिगळ मनॆगळिगॆ होदरु. ई नरश्रेष्ठरु वैश्य मत्तु शूद्रर मनॆगळिगू भॆट्टियन्नित्तरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +239,11 @@ Entering the town those heroes first went, O monarch, to the abodes of Brahmanas
 Those foremost of men then went to the abodes of the officials of the town, and then of the Sutas and the Vaisyas and then to those of even the Sudras, O bull of Bharata's race, thus adored by the citizens, the Pandavas at last went with Purochana going before them, to the palace that had been built for them, Purochana then began to place before them food and drink and beds and carpets, all of the first and most agreeable order. The Pandavas attired in costly robes, continued to live there, adored by Purochana and the people having their homes in Varanavata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पौरजनरिंद पूजिसिल्पट्ट नंतर भरतर्षभ पांडवरु तम्म वसतिगृहक्कॆ तॆरळि अल्लि पुरोचननिंद स्वागतिसल्पट्टरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्चिताश्च नरैः पौरैः पाण्डवा भरतर्षभ।  
@@ -235,6 +270,11 @@ Those foremost of men then went to the abodes of the officials of the town, and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुरोचननु अवरिगॆ भक्ष्यान्नगळन्नू, पानीयगळन्नू, सुंदर हासिगॆगळन्नू मत्तु मुख्य आसनगळन्नू इत्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेभ्यो भक्ष्याणि पानानि शयनानि शुभानि च।  
@@ -254,6 +294,11 @@ Those foremost of men then went to the abodes of the officials of the town, and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवरु तम्म राजपरिचारकरॊंदिगॆ अवनिंद सत्कृतरागि पुरनिवासिगळ सेवॆगळॊंदिगॆ वासिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -278,6 +323,11 @@ Those foremost of men then went to the abodes of the officials of the town, and 
 <details><summary>Ganguli</summary>
 
 "After the Pandavas had thus lived for ten nights, Purochana spoke to them of the mansion (he had built) called 'The Blessed Home,' but in reality the cursed house.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवरु हत्तु दिनगळु इरलागि पुरोचननु अशुभवादरू शिव ऎंदु करॆयल्पट्ट गृहवन्नु उडुगॊरॆयागित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -310,6 +360,11 @@ Those foremost of men then went to the abodes of the officials of the town, and 
 Then those tigers among men, attired in costly dress, entered that mansion at the instance of Purochana like Guhyakas entering the palace (of Siva) on the Kailasa mount.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरोचनन वचनदंतॆ आ पुरुषव्याघ्ररु तम्म परिचारकरॊंदिगॆ गुह्यकरु कैलासवन्नु प्रवेशिसुवंतॆ आ मनॆयन्नु प्रवेशिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र ते पुरुषव्याघ्रा विविशुः सपरिच्छदाः।  
@@ -335,6 +390,11 @@ Then those tigers among men, attired in costly dress, entered that mansion at th
 The foremost of all virtuous men, Yudhishthira, inspecting the house, said unto Bhima that it was really built of inflammable materials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ सर्वधर्मविशारद युधिष्ठिरनु आ मनॆयन्नु परीक्षिसि भीमसेननिगॆ “बॆण्णॆ मत्तु लाक्षगळिंद मिश्रित कॊब्बिन वासनॆ बरुत्तिरुव इदु ऒंदु अग्निजाल!” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्चागारमभिप्रेक्ष्य सर्वधर्मभृतां वरः ।  
@@ -358,6 +418,11 @@ The foremost of all virtuous men, Yudhishthira, inspecting the house, said unto 
 <details><summary>Ganguli</summary>
 
 Smelling the scent of fat mixed with clarified butter and preparations of lac, he said unto Bhima, 'O chastiser of foes, this house is truly built of inflammable materials! Indeed, it is apparent that such is the case! The enemy, it is evident, by the aid of trusted artists well-skilled in the construction of houses, have finely built this mansion, after procuring hemp, resin, heath, straw, and bamboos, all soaked in clarified butter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“परंतप! बॆंकियल्लि सुट्टु भस्ममाडुवुदक्कागिये ई मनॆयन्नु निर्मिसिद्दारॆ ऎन्नुवुदु व्यक्तवागुत्तदॆ. मनॆयन्नु कट्टुवुदक्कॆ बळसिद शण, सर्ज, गन्नॆ, हुल्लु, तॊगटॆ मत्तु बिदिरु ऎल्लवन्नू तुप्पदल्लि तोयिसिद्दारॆ ऎन्नुवुदू व्यक्तवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -400,6 +465,15 @@ Smelling the scent of fat mixed with clarified butter and preparations of lac, h
 This wicked wretch, Purochana, acting under the instruction of Duryodhana, stayeth here with the object of burning me to death when he seeth me trustful. But, O son of Pritha, Vidura of great intelligence, knew of this danger, and, therefore, hath warned me of it beforehand. Knowing it all, that youngest uncle of ours, ever wishing our good from affection hath told us that this house, so full of danger, hath been constructed by the wretches under Duryodhana acting in secrecy.'
 
 "Hearing this, Bhima replied, 'If, sir, you know this house to be so inflammable, it would then be well for us to return thither where we had taken up our quarters first.' Yudhishthira replied, 'It seems to me that we should rather continue to live here in seeming unsuspiciousness but all the while with caution and our senses wide awake and seeking for some certain means of escape. If Purochana findeth from our countenances that we have fathomed designs, acting with haste he may suddenly burn us to death. Indeed, Purochana careth little for obloquy or sin. The wretch stayeth here acting under the instruction of Duryodhana. If we are burnt to death, will our grandfather Bhishma be angry? Why will he, by showing his wrath, make the Kauravas angry with him? Or, perhaps, our grandfather Bhishma and the other bull of Kuru's race, regarding indignation at such a sinful act to be virtuous, may become wrathful. If however, from fear of being burnt, we fly from here, Duryodhana, ambitious of sovereignty will certainly compass our death by means of spies. While we have no rank and power, Duryodhana hath both; while we have no friends and allies, Duryodhana hath both; while we are without wealth, Duryodhana hath at his command a full treasury. Will he not, therefore, certainly destroy us by adopting adequate means? Let us, therefore, by deceiving this wretch (Purochana) and that other wretch Duryodhana, pass our days, disguising ourselves at times.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर वृत्तियन्नु चॆन्नागि तिळिदिरुव शिल्पिगळे इदन्नु निर्मिसिद्दारॆ ऎन्नुवुदु सत्य. नानु निश्चिंतॆयिंदिरुवाग पापि पुरोचननु नन्नन्नु सुट्टुहाकलु बयसिद्दानॆ.
+
+पार्थ! इदन्ने आ महाबुद्धि विदुरनु मॊदले वीक्षिसि इदर कुरितु ऎच्चरिकॆय मातुगळन्नाडिद्द.
+
+अवनु मॊदले नमगॆ ऎच्चरिकॆ नीडिद्दुदरिंद ईग नमगॆ ई मनॆयु अशुभवादद्दु मत्तु दुर्योधनन वशदल्लिद्दु अवनिगॆ विधेयरागिरुव गूढ कर्मिगळु इदन्नु निर्मिसिद्दारॆ ऎन्नुवुदु तिळिदिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -451,6 +525,11 @@ This wicked wretch, Purochana, acting under the instruction of Duryodhana, staye
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीमनु हेळिदनु: “ई मनॆयु अग्निजालवागि निर्मितवागिदॆ ऎंदु निन्न अभिप्रायवादरॆ नावु मॊदले वासिसुत्तिद्द मनॆगॆ होगुवुदु ऒळ्ळॆयदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदीदं गृहमाग्नेयं विहितं मन्यते भवान्।  
@@ -488,6 +567,11 @@ _भीमसेन बोले—_ भैया! यदि आप यह म�
 Let us also lead a hunting life, wandering over the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “इल्ल. नावु एनू तिळियदवरंतॆ उत्साहदिंद, नाशवागुत्तेवो ऎन्नुव हागॆ इल्लिये इद्दुकॊंडु इल्लिंद तप्पिसिकॊळ्ळुव निर्दिष्ठ मार्गवन्नु हुडुकबेकु ऎंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इह यत्तैर्निराकारैर्वस्तव्यमिति रोचये ।  
@@ -518,6 +602,11 @@ _युधिष्ठिर बोले—_ भाई! हमलोगों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ पुरोचननु नमगॆ इदॆल्ल तिळिदिदॆ ऎंदु योचिसिदरॆ शीघ्रदल्लिये कार्यवॆसगि नम्मन्नु सुट्टु सायिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि विन्देत चाकारमस्माकं स पुरोचनः।  
@@ -543,6 +632,11 @@ _युधिष्ठिर बोले—_ भाई! हमलोगों�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुयोधनन अनुमतियंतॆ नडॆयुत्तिरुव मूढ पुरोचननु यावुदे रीतिय अधर्म मत्तु उपक्रोशदिंद हिंजरियुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -572,6 +666,11 @@ _युधिष्ठिर बोले—_ भाई! हमलोगों�
 <details><summary>Ganguli</summary>
 
 We shall then, if we have to escape our enemies, be familiar with all paths.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नावु सुट्टु भस्मवादाग पितामह भीष्म अथवा इतर कौरवरु कुपितरागुत्तारो इल्लवो ऎन्नुवुदु प्रश्नॆ. धर्मपूरकवागि अवनु मत्तु अन्य कुरुपुंगवरु सिट्टिगेळलू बहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -640,6 +739,11 @@ We shall also, this very day, cause a subterranean passage to be dug in our cham
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ बॆंकिय भयदिंद नावु पलायन माडिदरॆ राज्यलुब्ध सुयोधननु नम्मॆल्लरन्नू तन्न गूढाचारिगळ मूलक सायिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयं तु यदि दाहस्य बिभ्यतः प्रद्रवेमहि।  
@@ -664,6 +768,11 @@ We shall also, this very day, cause a subterranean passage to be dug in our cham
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ स्थानमानगळिवॆ, नमगॆ स्थानमानगळिल्ल. अवनिगॆ तन्न पक्षदवरु ऎन्नुवुवरिद्दारॆ, नमगॆ नम्मवरु यारू इल्ल. अवनिगॆ महाकोशवे इदॆ. नमगॆ कोशवे इल्ल. निर्दिष्ठवागियू अवनु नम्मन्नु संहरिसबल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -690,6 +799,11 @@ We shall also, this very day, cause a subterranean passage to be dug in our cham
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद ई पापियन्नू मत्तु पापि सुयोधनन्नू वंचिसि नावु ऎल्लिये वासिसुत्तिरलि गूढवागि वासिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदस्माभिरिमं पापं तं च पापं सुयोधनम्।  
@@ -715,6 +829,11 @@ We shall also, this very day, cause a subterranean passage to be dug in our cham
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नावु बेटॆगाररंतॆ भूमियन्नॆल्ला सुत्तोण. इदरिंद भविष्यदल्लि पलायनगैयलु ऎल्ल मार्गगळू नमगॆ तिळियुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वयं मृगयाशीलाश्चराम वसुधामिमाम्।  
@@ -738,6 +857,11 @@ We shall also, this very day, cause a subterranean passage to be dug in our cham
 <details><summary>Ganguli</summary>
 
 If we act in this way, concealing what we do from all, fire shall never be able to consume us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चॆन्नागि मुच्चल्पट्ट ऒंदु बिलवन्नु भूमियल्लि अगॆयबेकु; अल्लि अडगि कॊंडरॆ बॆंकियु नम्मन्नु सुडुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -770,6 +894,11 @@ If we act in this way, concealing what we do from all, fire shall never be able 
 We shall live here, actively doing everything for our safety but with such privacy that neither Purochana nor any of the citizens of Varanavata may know what we are after.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नावु इल्लि वासिसुत्तिरुवाग पुरोचननिगागली अथवा इतर पौर जनरिगागली तिळियदंतॆ ऎल्ल जागरूकतॆयन्नू वहिसोण.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसतोऽत्र यथा चास्मान्न बुध्येत पुरोचनः।  
@@ -779,6 +908,11 @@ We shall live here, actively doing everything for our safety but with such priva
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 हमें आलस्य छोड़कर इस प्रकार कार्य करना चाहिये, जिससे यहाँ रहते हुए भी हमारे सम्बन्धमें पुरोचनको कुछ भी ज्ञात न हो सके और किसी पुरवासीको भी हमारी कानोंकान खबर न हो॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि जतुगृहदाह पर्वदल्लि भीमसेनयुधिष्ठिरसंवाद ऎन्नुव नूरामूवत्त्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "111 बृहस्पतिका युधिष्ठिरस�
 
 बृहस्पतिका युधिष्ठिरसे प्राणियोंके जन्मके प्रकारका और नानाविध पापोंके फलस्वरूप नरकादिकी प्राप्ति एवं तिर्यग्योनियोंमें जन्म लेनेका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+संसारचक्रवन्नु वर्णिसुव युधिष्ठिर-बृहस्पति संवाद (1-113).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,13 @@ title_full = "111 बृहस्पतिका युधिष्ठिरस�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'O grandsire, O thou that art possessed of great wisdom and conversant with all the scriptures. I desire to know those excellent ordinances in consequence of which mortal creatures have to travel through their rounds of rebirth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! महाबाहो! सर्वशास्त्रविशारद! मर्त्यर उत्तम संसारविधियन्नु केळबयसुत्तेनॆ. [^bmr_13_112_112_1]
+
+[^bmr_13_112_112_1]: भारत दर्शनदल्लि इदक्कॆ मॊदलु द्वादशीतिथिय उपासनॆय फल मत्तु मार्गशीर्षमासदल्लि माडुव चंद्रव्रतद कुरिताद ऎरडु अध्यायगळिवॆ. अनुक्रमवागि 17 मत्तु 10 श्लोकगळिरुव ई अध्यायगळन्नु अनुबंधदल्लि नीडलागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +71,11 @@ _युधिष्ठिरने कहा—_ सम्पूर्ण शा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! नृप! याव नडतॆयिंद नडॆदुकॊळ्ळुवुदरिंद नररु उत्तम स्वर्गवन्नु पडॆयुत्तारॆ मत्तु यावुदरिंद नरकवन्नु पडॆयुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केन वृत्तेन राजेन्द्र वर्तमाना नरा भुवि।  
@@ -82,6 +99,11 @@ _युधिष्ठिरने कहा—_ सम्पूर्ण शा
 <details><summary>Ganguli</summary>
 
 What is that conduct by following which, O king, men succeed in attaining to high heaven, and what is that conduct by which one sinks in Hell? When, abandoning the dead body that is as inert as a piece of wood or clod of earth, people proceed to the other world, what are those that follow them thither?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कट्टिगॆ मत्तु मण्णुहॆंटॆगॆ समनाद ई शरीरवन्नु बिट्टु जनरु मुंदिन लोकगळिगॆ होगुवाग यारु अवरन्नु अनुसरिसि होगुत्तारॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -118,6 +140,11 @@ What is that conduct by following which, O king, men succeed in attaining to hig
 "Yudhishthira said, 'O illustrious one, thou art conversant with all duties and all the scriptures. Do thou tell me, what is truly the friend of mortal creatures? Is the father, or mother, or son, or preceptor, or kinsmen, or relatives, or those called friends, that may be said to truly constitute the friend of a mortal creature?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ईग इल्लिगॆ उदारबुद्धि भगवान् बृहस्पतियु बरुत्तानॆ. ई सनातन गुट्टन्नु आ सुमहाभागनल्लिये केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयमायाति भगवान् बृहस्पतिरुदारधीः ।  
@@ -137,6 +164,11 @@ _भीष्मजीने कहा—_ वत्स! ये उदारब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु बिट्टु बेरॆ यारू ई प्रश्नॆगॆ उत्तरिसलु साध्यविल्ल. बृहस्पतिय समनाद वाग्मियु बेरॆ यारू ऎल्लियू इल्ल.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -168,6 +200,11 @@ _भीष्मजीने कहा—_ वत्स! ये उदारब�
 One goes to the next world, leaving one's dead body that is like a piece of wood or a clod of earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “गांगेय मत्तु पार्थरु हीगॆ मातनाडिकॊळ्ळुत्तिरलु अल्लिगॆ विशुद्धात्मा भगवान् बृहस्पतियु अगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोः संवदतोरेवं पार्थगांगेययोस्तदा ।  
@@ -193,6 +230,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Who is it that follows him thither?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग धृतराष्ट्रनन्नु मुंदिट्टुकॊंडु राजा युधिष्ठिरनु मेलॆद्दु अवनिगॆ अनुपम पूजॆयन्नित्तनु. सर्व सभासदरू हागॆये माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राजा समुत्थाय धृतराष्ट्रपुरोगमः।  
@@ -216,6 +258,11 @@ Who is it that follows him thither?'
 <details><summary>Ganguli</summary>
 
 "Vrihaspati said, 'One is born alone, O king, and one dies alone; one crosses alone the difficulties one meets with, and one alone encounters whatever misery falls to one's lot.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग सुव्रत धर्मसुत राजनु भगवान् बृहस्पतिय बळिसारि यथान्यायवाद प्रश्नॆयन्नु केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -249,6 +296,13 @@ Who is it that follows him thither?'
 <details><summary>Ganguli</summary>
 
 One has really no companion in these acts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भगवन्! सर्वधर्मज्ञ! सर्वशास्त्रविशारद! मनुष्यर सहायकर्यारु? तंदॆयो? तायियो? मगनो अथवा गुरुवो?
+
+कट्टिगॆ मत्तु मण्णुहॆंटॆगॆ समनाद शरीरवन्नु तॊरॆदु मृतरागि मनुष्यरु परलोकक्कॆ होगुवाग अवरन्नु यारु अनुसरिसिहोगुत्तारॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -292,6 +346,11 @@ _युधिष्ठिरने पूछा—_ भगवन्! आप स�
 The father, the mother, the brother, the son, the preceptor, kinsmen, relatives, and friends, leaving the dead body as if it were a piece of wood or a clod of earth, after having mourned for only a moment, all turn away from it and proceed to their own concerns.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बृहस्पतियु हेळिदनु: “राजेंद्र! जंतुवु ऒब्बंटियागि हुट्टुत्तदॆ मत्तु ऒब्बंटियागिये सायुत्तदॆ. एकाकियागिये कष्टगळन्नु दाटुत्तानॆ मत्तु एकाकियागिये दुर्गतियन्नू हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकः प्रसूयते राजन्नेक एव विनश्यति ॥ ११ ॥  
@@ -318,6 +377,11 @@ _बृहस्पतिजीने कहा—_ राजन्! प्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆ, तायि, सहोदर, मग, गुरु, ज्ञातिबांधव वर्गदवरु मत्तु मित्रवर्गदवरु अवनिगॆ सहायकरागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +412,11 @@ _बृहस्पतिजीने कहा—_ राजन्! प्र�
 <details><summary>Ganguli</summary>
 
 Only Righteousness follows the body that is thus abandoned by them all. Hence, it is plain, that Righteousness is the only friend and that Righteousness only should be sought by all.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु कट्टिगॆ-मण्णुहॆंटॆगॆ समनाद मृतन शरीरवन्नु बिट्टु मुहूर्तकाल निल्लुत्तारॆ. नंतर हिंदिरुगि होगुत्तारॆ. आदरॆ शरीरवन्नु बिट्ट अवनन्नु धर्मवॊंदे हिंबालिसि होगुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -407,6 +476,11 @@ Only Righteousness follows the body that is thus abandoned by them all. Hence, i
 One endued with righteousness would attain to that high end which is constituted by heaven. If endued with unrighteousness, he goes to Hell. Hence, the man of intelligence should always seek to acquire religious merit through wealth won by lawful means. Piety is the one only friend which creatures have in the world hereafter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद सहायक्कागि मनुष्यरु सदा धर्मवन्ने आचरिसुत्तिरबेकु. धर्मसमायुक्त प्राणिगळु परम उत्तम गतियन्नु पडॆयुत्तवॆ. हागॆये अधर्मसंयुक्त प्राणिगळु नरकगळन्नु पडॆयुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणी धर्मसमायुक्तो गच्छेत् स्वर्गगतिं पराम् ॥ १५ ॥  
@@ -432,6 +506,11 @@ One endued with righteousness would attain to that high end which is constituted
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद पंडितनादवनु न्यायदिंद पडॆद धनदिंद धर्मवन्नु आचरिसबेकु. धर्मवॊंदे मनुष्यर पारलौकिक विषयदल्लि सहायमाडुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -462,6 +541,11 @@ One endued with righteousness would attain to that high end which is constituted
 <details><summary>Ganguli</summary>
 
 Let by cupidity, or stupefaction, or compassion, or fear, one destitute of much knowledge is seen to do improper acts, for the sake of even another, his judgment thus stupefied by cupidity. Piety, wealth and pleasure,--these three constitute the fruit of life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अविद्यावंत नरनु लोभ-मोह-आक्रोश-भयगळिंद लोभमोहितनागि इतरर सलुवागि अकार्यगळन्नु माडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -495,6 +579,11 @@ Let by cupidity, or stupefaction, or compassion, or fear, one destitute of much 
 One should acquire these three by means of being free from impropriety and sin.' [^g13_13_111_5_n1]
 
 [^g13_13_111_5_n1]: The sense seems to be this: One that is not possessed of much learning is liable to do improper acts. These acts are all done for another, viz., one's body and the senses and not oneself. The para here is, the Not-self.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्म-अर्थ-काम ई मूरू जीवितद फलगळु. अधर्मवन्नु परित्यजिसि ई मूरन्नू पडॆदुकॊळ्ळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -535,6 +624,11 @@ One should acquire these three by means of being free from impropriety and sin.'
 [^g13_13_111_6_n1]: Nichayam is, as explained by the commentator Avasthitim.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भगवन्! धर्मयुक्तवाद परम हित वचनवन्नु निन्निंद केळिदॆ. शरीरद कुरितु तिळियबेकॆंदु नन्न बुद्धियु बयसुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतं भगवतो वाक्यं धर्मयुक्तं परं हितम् ॥ १९ ॥  
@@ -564,6 +658,11 @@ _युधिष्ठिरने पूछा—_ भगवन्! आपक�
 <details><summary>Ganguli</summary>
 
 "Vrihaspati said, 'Earth, Wind, Ether, Water, Light, Mind, Yama (the king of the dead), Understanding, the Soul, as also Day and Night, all together behold as witnesses the merits (and demerits) of all living creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मृतनागि शरीर रहितनादवनु अव्यक्तवाद सूक्ष्मगतियन्नु हॊंदुत्तानॆ. कण्णुगळिगॆ काणिसदे इरुव अदन्नु धर्मवु हेगॆ अनुसरिसुत्तदॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -602,6 +701,11 @@ _युधिष्ठिरने पूछा—_ भगवन्! आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बृहस्पतियु हेळिदनु: “पृथ्वी, वायु, आकाश, जल, अग्नि ई ऐदु मत्तु बुद्धि-आत्मगळु ऒट्टिगे नित्यवू जीवनु आचरिसुव धर्मवन्नु नोडुत्तिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथिवी वायुराकाशमापो ज्योतिर्मनोऽन्तकः ॥ २१ ॥  
@@ -639,6 +743,11 @@ _बृहस्पतिजीने कहा—_ धर्मराज! प�
 With these, Righteousness follows the creature (when dead).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निरंतरवू इवु जीविगळ ऎल्ल कर्मगळिगॆ साक्षिगळागिरुत्तवॆ. इवुगळॊडनॆ धर्मवू जीववन्नु अनुसरिसि होगुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणिनामिह सर्वेषां साक्षिभूता निशानिशम् ॥ २२ ॥  
@@ -669,6 +778,11 @@ With these, Righteousness follows the creature (when dead).
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महामते! चर्म, मूळॆ, मांस, शुक्र, शोणित इवु जीववु बिट्ट शरीरगळॊंदिगॆ नाशवागुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -755,6 +869,13 @@ When the body becomes bereft of life, skin, bones, flesh, the vital seed, and bl
 After birth, the Jiva receives woe and death from the messengers of Yama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद धर्मसमायुक्त जीववे इह मत्तु परलोकगळल्लि सुखवन्नु हॊंदुत्तदॆ. निनगॆ इन्नू एनन्नु हेळलि?” [^bmr_13_112_112_2]
+
+[^bmr_13_112_112_2]: ततो धर्मसमायुक्तः प्राप्नुते जीव एव हि।   ततोऽस्य कर्म पश्यंति शुभं वा यदि वाशुभम्।   देवताः पंचभूतस्थाः किं भूयः श्रोतुमिच्छसि।।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो धर्मसमायुक्तः स जीवः सुखमेधते।  
@@ -783,6 +904,11 @@ After birth, the Jiva receives woe and death from the messengers of Yama.
 <details><summary>Ganguli</summary>
 
 Indeed, misery and a painful round of rebirth are his inheritance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “धर्मवु जीववन्नु हेगॆ अनुसरिसि होगुत्तदॆ ऎन्नुवुदन्नु नीनु तोरिसिकॊट्टॆ. ईग नानु रेतस्सु हेगागुवुदॆन्नुवुदन्नु तिळियबयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -817,6 +943,13 @@ _युधिष्ठिरने पूछा—_ भगवन्! धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बृहस्पतियु हेळिदनु: “नरेश्वर! शरीरस्थरागिरुव पृथिवी, वायु, आकाश, जल, ज्योति मत्तु मनस्सुगळ अधिदेवतॆगळु आहारवन्नु सेविसुत्तारॆ.
+
+राजेंद्र! शुद्धात्मन्! पंचभूतगळु मत्तु आरनॆय मनस्सु इवु तृप्तरादाग महत्ताद रेतस्सु हुट्टुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्नमश्नन्ति यद् देवाः शरीरस्था नरेश्वर।  
@@ -844,6 +977,11 @@ _बृहस्पतिजीने कहा—_ शुद्धात्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! अनंतर स्त्री-पुरुषर संगमदल्लि गर्भवुंटागुत्तदॆ. इदर कुरिताद ऎल्लवन्नू हेळिद्देनॆ. इन्नू एनन्नु केळबयसुत्तीयॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गर्भः सम्भवति श्लेषात् स्त्रीपुंसयोर्नृप।  
@@ -868,6 +1006,11 @@ _बृहस्पतिजीने कहा—_ शुद्धात्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “नीनु गर्भवु हेगागुत्तदॆ ऎंदु हेळिदॆ. हागॆ हुट्टिद मनुष्यनु बंधनवन्नु हेगॆ हॊंदुत्तानॆ ऎन्नुवुदन्नु हेळबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -905,6 +1048,11 @@ _युधिष्ठिरने कहा—_ भगवन्! गर्भ �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बृहस्पतियु हेळिदनु: “गर्भवन्नु सेरिदॊडनॆये अदरल्लिरुव पंचभूतगळु शरीरवागि परिवर्तनगॊंडु जीववन्नु बंधिसिबिडुत्तवॆ. आ पंचभूतगळिंद बिडुगडॆ हॊंदिद जीववु पुनः इन्नॊंदु गतियन्नु हॊंदुत्तदॆ. शरीरदल्लि सर्वभूतगळिंद युक्तनाद जीववे सुख अथवा दुःखवन्नु अनुभविसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसन्नमात्रः पुरुषस्तैर्भूतैरभिभूयते ।  
@@ -934,6 +1082,11 @@ _बृहस्पतिजीने कहा—_ राजन्! जीव �
 <details><summary>Ganguli</summary>
 
 Endued with life, O king, the Jiva in this world, from the moment of his birth, enjoys and endures his own (previous) acts, depending upon righteousness (and its reverse).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ पंचभूतगळल्लिरुव देवतॆगळु अवन शुभ अथवा अशुभ कर्मगळन्नु नोडुत्तले इरुत्तारॆ. इन्नू एनन्नु केळबयसुत्तीयॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -972,6 +1125,11 @@ Endued with life, O king, the Jiva in this world, from the moment of his birth, 
 If the Jiva, according to the best of his power, follows righteousness from the day of his birth, he then succeeds in enjoying, when reborn, happiness without interruption. If, on the other hand, without following righteousness without interruption, he acts sinfully, he reaps happiness at first as the reward of his righteousness and endures misery after that.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भगवन्! चर्म, मूळॆ, मांसगळन्नु तॊरॆदु पंचभूतगळिंद विवर्जितनाद जीववु ऎल्लिद्दुकॊंडु सुखदुःखगळन्नु अनुभविसुत्तदॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वगस्थिमांसमुत्सृज्य तैश्च भूतैर्विवर्जितः ।  
@@ -1007,6 +1165,13 @@ _युधिष्ठिरने पूछा—_ भगवन्! जीव �
 Endued with unrighteousness, the Jiva has to go to the dominions of Yama and suffering great misery there, he has to take birth in an intermediate order of being, Listen to me as I tell thee what the different acts are by doing which the diva, stupefied by folly, has to take birth in different orders of being, as declared in the Vedas, the scriptures, and the (sacred) histories.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बृहस्पतियु हेळिदनु: “भारत! धर्मसमायुक्तनाद जीववु मरणानंतर शीघ्रदल्लिये रेतस्त्ववन्नु पडॆदुकॊळ्ळुत्तदॆ. स्त्रीयर रजस्सिनल्लि सेरिकॊंडु समयानुसारवागि जन्मताळुत्तदॆ. [^bmr_13_112_112_3]
+
+[^bmr_13_112_112_3]: कर्म (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जीवः कर्मसमायुक्तः शीघ्रं रेतस्त्वमागतः।  
@@ -1031,6 +1196,11 @@ _बृहस्पतिजीने कहा—_ भारत! जीव अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रेतस्सागि परिवर्तनॆगॊळ्ळुव मॊदलु सूक्ष्मशरीरदल्लिरुवागले जीववु यमदूतरिंद क्लेशगळन्नु मत्तु यमदूतरिंद हिंसॆगळन्नु अनुभविसुत्तदॆ. संसारचक्रवन्नू अदरिंदुंटागुव दुःख-क्लेशगळन्नु मनुष्यनु अनुभविसुत्तिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1058,6 +1228,15 @@ _बृहस्पतिजीने कहा—_ भारत! जीव अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! जन्मप्रभृति आ प्राणियु इहलोकदल्लि हिंदिन जन्मदल्लि ताने माडिद कर्म-धर्मगळ फलवन्नाश्रयिसि सुख-दुःखगळन्नु अनुभविसुत्तिरुत्तदॆ. [^bmr_13_112_112_4]
+
+[^bmr_13_112_112_4]: सुकृतं (भारत दर्शन).
+
+ई जन्मदल्लि हुट्टिदागिनिंद यथाशक्ति धर्मकार्यगळन्ने माडुत्तिद्दरॆ अदु मुंदिन जन्मदल्लि मनुष्यनागि हुट्टि नित्यवू सुखवन्ने अनुभविसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1094,6 +1273,11 @@ _बृहस्पतिजीने कहा—_ भारत! जीव अ�
 Mortals have to go to the frightful regions of Yama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मकार्यगळ मध्यॆ अधर्मकार्यगळन्नू माडुत्तिद्दरॆ जीववु सुखद नंतर दुःखवन्नू अनुभविसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथान्तरा तु धर्मस्याप्यधर्ममुपसेवते ।  
@@ -1113,6 +1297,11 @@ Mortals have to go to the frightful regions of Yama.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अधर्मदिंद समायुक्तनागि यमराज्यक्कॆ होदवनु महा दुःखवन्नु ऎदुरिसि तिर्यग्योनिगळल्लि हुट्टुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1139,6 +1328,11 @@ Mortals have to go to the frightful regions of Yama.
 In those regions, O king, there are places that are fraught with every merit and that are worthy on that account of being the abodes of the very deities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मोह समायुक्तवाद जीववु याव याव कर्मगळिंद याव याव योनियल्लि हुट्टुत्तदॆ ऎंदु नानु हेळुवुदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणा येन येनेह यस्यां योनौ प्रजायते।  
@@ -1158,6 +1352,11 @@ In those regions, O king, there are places that are fraught with every merit and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मरणहॊंदिद मनुष्यनु सूक्ष्मशरीरदल्लि यमन घोर लोकक्कॆ होगुत्तानॆ ऎंदु शास्त्र-इतिहास-छंदस्सुगळल्लि हेळिरुवुदु सत्य.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1266,6 +1465,13 @@ Indeed, there are spots of these kinds in the abode of Yama which (so far as its
 Creatures, bound by their acts, endure diverse kinds of misery. I shall, after this, tell thee what those acts and dispositions are in consequence of which a person obtains to an end that is fraught with great misery and terror. If a regenerate person, having studied the four Vedas, becomes stupefied by folly and accepts a gift from a fallen man, he has then to take birth in the asinine order.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नाल्कु वेदगळन्नु अध्ययनमाडिद्दरू मोहसमन्वितनागि पतितनिंद दानपडॆद द्विजनु कत्तॆय योनियल्लि हुट्टुत्तानॆ. [^bmr_13_112_112_5]
+
+[^bmr_13_112_112_5]: इदक्कॆ मॊदलु ई मूरु अधिक श्लोकगळिवॆ: इह स्थानानि पुण्यानि देवतुल्यानि भूपते।   तिर्यग्योन्यतिरिक्तानि गतिमंति च सर्वशः।।   यमस्य भवने दिव्ये ब्रह्मलोकसमे गुणैः।   कर्मभिर्नियतैर्बद्धो जंतुर्दुःखान्युपाश्नुते।।   येन येन तु भावेन कर्मणा पुरुषो गतिम्।   प्रयाति परुषां घोरं तत्ते वक्ष्याम्यतः परम्।।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधीत्य चतुरो वेदान् द्विजो मोहसमन्वितः।  
@@ -1289,6 +1495,11 @@ Creatures, bound by their acts, endure diverse kinds of misery. I shall, after t
 <details><summary>Ganguli</summary>
 
 He has to live as an ass for five and ten years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! कत्तॆयागि अवनु हदिनैदु वर्ष जीविसिरुत्तानॆ. कत्तॆयु सत्त नंतर ऎत्तागि हुट्टि एळु वर्षगळु जीविसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1316,6 +1527,11 @@ He has to live as an ass for five and ten years.
 Casting off his asinine form, he has next to take birth as an ox, in which state he has to live for seven years. Casting off his bovine form, he has next to take birth as a Rakshasa of regenerate order. Living as Rakshasa of the regenerate order for three months, he then regains his status (in his next birth) of a Brahmana. A Brahmana, by officiating at the sacrifice of a fallen person, has to take birth as a vile worm.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎत्तागियू मृतनाद नंतर अवनु ब्रह्मराक्षसनागि हुट्टुत्तानॆ. मूरु तिंगळु ब्रह्मराक्षसनागिद्दु नंतर ब्राह्मणनागि हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलीवर्दो मृतश्चापि जायते ब्रह्मराक्षसः।  
@@ -1341,6 +1557,11 @@ Casting off his asinine form, he has next to take birth as an ox, in which state
 In this form he has to live for five and ten years, O Bharata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! वेद-वेदांग पारंगतनु पतितनिगॆ यज्ञमाडिसिदरॆ कृमियोनियल्लि हुट्टुत्तानॆ. अल्लि हदिनैदु वर्षगळु जीविसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतितं याजयित्वा तु कृमियोनौ प्रजायते।  
@@ -1362,6 +1583,11 @@ In this form he has to live for five and ten years, O Bharata.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृमिभावदिंद विमुक्तनाद नंतर अवनु कत्तॆयागि हुट्टुत्तानॆ. कत्तॆयागि ऐदु वर्षगळिद्दु नंतर ऐदु वर्षगळु हंदियागि हुट्टुत्तानॆ. अनंतर ऒंदु वर्ष नायियागि हुट्टि नंतर मानवनागि हुट्टुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1402,6 +1628,13 @@ Freed from the status of a worm, be next takes birth as an ass. As an ass he has
 After that, he takes birth as a cock, and living for five years in that form, he takes birth as a jackal and lives for as many years in that state. He has next to take birth as a dog, and living thus for a year he regains his status of humanity. That foolish disciple who offends his preceptor by doing any injury to him, has certainly to undergo three transformations in this world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उपाध्यायनिगॆ पापवन्नॆसगिद मूढ शिष्यनु ई संसारदल्लि मूरु योनिगळल्लि हुट्टुत्तानॆ ऎन्नुवुदरल्लि संशयविल्ल.
+
+राजेंद्र! मॊदलु नायियागुत्तानॆ. अनंतर मांसाहारी क्रूर प्राणियागुत्तानॆ. नंतर कत्तॆयागि हुट्टुत्तानॆ. अनंतर प्रेतावस्थॆयल्लि कष्टगळन्नु अनुभविसि नंतर ब्राह्मणनागि हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपाध्यायस्य यः पापं शिष्यः कुर्यादबुद्धिमान्।  
@@ -1423,6 +1656,11 @@ After that, he takes birth as a cock, and living for five years in that form, he
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्सिनल्लिये आदरू गुरुपत्निगॆ पापवन्नॆसगुव शिष्यनु अधर्म चेतसनागि अधम योनिगळल्लि हुट्टुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1446,6 +1684,13 @@ After that, he takes birth as a cock, and living for five years in that form, he
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु नायिय योनियल्लि हुट्टि मूरु वर्षगळु जीविसुत्तानॆ. अल्लियू निधनवन्नु हॊंदि कृमियोनियल्लि हुट्टुत्तानॆ.
+
+कृमिभाववन्नु पडॆदु ऒंदु वर्ष जीविसुत्तानॆ. अनंतर निधनवन्नु हॊंदि ब्रह्मयोनियल्लि हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वयोनौ तु स सम्भूतस्त्रीणि वर्षाणि जीवति।  
@@ -1467,6 +1712,13 @@ After that, he takes birth as a cock, and living for five years in that form, he
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्रसम शिष्यनन्नु गुरुवु विनाकारण हॊडॆदरॆ तन्न कामकारणदिंद अवनू कूड हंसवागि हुट्टुत्तानॆ. [^bmr_13_112_112_6]
+
+[^bmr_13_112_112_6]: हिंस्रः (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1491,6 +1743,11 @@ After that, he takes birth as a cock, and living for five years in that form, he
 <details><summary>Ganguli</summary>
 
 Such a person, O monarch, has in the first instance to become a dog. He has then to become a beast of prey, and then an ass. Living his asinine form, he has to wander for some time in great affliction as a spirit. After the expiration of that period, he has to take birth as a Brahmana. That sinful disciple who even in thought commits adultery with the wife of his preceptor, has in consequence of such a sinful heart, to undergo many fierce shapes in this world. First taking birth in the canine order he has to live for three years. Casting off the canine form when death comes, he takes birth as a worm or vile vermin. In this form he has to live for a year.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! तंदॆ अथवा तायियन्नु पुत्रनु अपमानिसिदरॆ अवनू कूड मरणानंतर मॊदलु कत्तॆयागि हुट्टुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1566,6 +1823,13 @@ Assuming the asinine form he has to live for ten years. After that he has to tak
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कत्तॆयागि अवनु हत्तु तिंगळु जीविसिद्दु हन्नॆरडु तिंगळु नायियागि हुट्टुत्तानॆ. नंतर एळु तिंगळु बॆक्कागि हुट्टि नंतर मानवनागि जनिसुत्तानॆ. [^bmr_13_112_112_7]
+
+[^bmr_13_112_112_7]: 560 इदक्कॆ मॊदलु ई ऎरडु अधिक श्लोकगळिवॆ: गर्दभत्वं तु संप्राप्य दश वर्षाणि जीवति।   संवत्सरं तु कुंभीरस्ततो जायेत मानवः।।   पुत्रस्य मातापितरौ यस्य रुष्टावुभावपि।   गुर्वपध्यानतः सोऽपि मृतो जायति गर्दभः।।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 खरो जीवति मासांस्तु दश श्वा च चतुर्दश।  
@@ -1591,6 +1855,11 @@ Assuming the asinine form he has to live for ten years. After that he has to tak
 Having spoken ill of parents, one has to take birth as a Sarika.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! मातापितृगळन्नु निंदिसुववनु मैनाक पक्षियागि हुट्टुत्तानॆ. तंदॆ-तायिगळन्नु हॊडॆदवनु आमॆयागि हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातापितरावाक्रुश्य सारिकः सम्प्रजायते ।  
@@ -1610,6 +1879,11 @@ Having spoken ill of parents, one has to take birth as a Sarika.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अंथवनु हत्तु वर्षगळु आमॆयागिद्दु, मूरु वर्षगळु मुळ्ळुहंदियागि हुट्टुत्तानॆ. अनंतर सर्पजन्मदल्लि आरु तिंगळु कळॆदु नंतर मनुष्यनागि हुट्टुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1634,6 +1908,11 @@ Having spoken ill of parents, one has to take birth as a Sarika.
 <details><summary>Ganguli</summary>
 
 Striking them, one has to take birth, O king, as tortoise. Living as a tortoise for ten years, he has next to take birth as a porcupine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒब्ब राजन अन्नवन्नु तिंदुकॊंडिद्दु इन्नॊब्ब राजनन्नु सेविसुव मोहसंपन्ननु मृतनाद नंतर वानरनागि हुट्टुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1661,6 +1940,11 @@ Striking them, one has to take birth, O king, as tortoise. Living as a tortoise 
 After that he has to take birth as a snake, and living for six months in that form he regains the status of humanity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हत्तु वर्षगळु वानरनागिद्दु, मूरु वर्षगळु इलियागिद्दु, मत्तु आरु तिंगळु नायियागिद्दु नंतर मनुष्यनागि हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वानरो दश वर्षाणि पञ्च वर्षाणि मूषिकः।  
@@ -1684,6 +1968,11 @@ After that he has to take birth as a snake, and living for six months in that fo
 <details><summary>Ganguli</summary>
 
 That man who, while subsisting upon the food that his royal master supplies, commits acts that are injurious to the interests of his master,--that man, thus stupefied by folly, has after death to take birth as an ape. For ten years he has to live as an ape, and after that for five years as a mouse. After that he has to become a dog, and living in that form for a period of six months he succeeds in regaining his status of humanity. That man who misappropriates what is deposited with him in trustfulness has to undergo a hundred transformations. He at last takes birth as a vile worm.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+न्यासवन्नु अपहरिसिद नरनु यमलोकक्कॆ होगि संसारदल्लि नूरारु सल हुट्टि कृमियोनिगळल्लि हुट्टुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1711,6 +2000,11 @@ That man who, while subsisting upon the food that his royal master supplies, com
 In that order he has to live for a period of ten and five years, O Bharata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अल्लि हदिनैदु वर्षगळु जीविसि दुष्कृतवु क्षयवाद नंतर मनुष्यनागि हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र जीवति वर्षाणि दश पञ्च च भारत।  
@@ -1734,6 +2028,11 @@ In that order he has to live for a period of ten and five years, O Bharata.
 <details><summary>Ganguli</summary>
 
 Upon the exhaustion of his great demerit in this way, he succeeds in regaining his status of humanity. That man who harbours malice towards others has, after death, to take birth as a Sarngaka. That man of wicked understanding who becomes guilty of breach of trust has to take birth as a fish.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+असूयक नरनु मृतनाद नंतर जिंकॆयागि हुट्टुत्तानॆ. विश्वासघातक दुर्मति नरनु मीनागि हुट्टुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1761,6 +2060,11 @@ Upon the exhaustion of his great demerit in this way, he succeeds in regaining h
 Living as a fish for eight years, he takes birth, O Bharata, as a deer. Living as a deer for four months, he has next to take birth as a goat. After the expiration of a full year he casts off his goatish body, he takes birth then as a worm.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ऎंटु वर्षगळु मीनागिद्दु नंतर मृगवागि हुट्टुत्तानॆ. मृगनागि नाल्कु तिंगळु इद्दु नंतर आडागि हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूत्वा मीनोऽष्ट वर्षाणि मृतो जायति भारत।  
@@ -1784,6 +2088,11 @@ Living as a fish for eight years, he takes birth, O Bharata, as a deer. Living a
 <details><summary>Ganguli</summary>
 
 After that he succeeds in regaining his status of humanity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वर्षवु पूर्णवाद नंतर आडागि निधनवन्नु हॊंदि कीटवागि हुट्टुत्तानॆ. अनंतर आ जीववु मनुष्यनागि हुट्टुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1811,6 +2120,11 @@ After that he succeeds in regaining his status of humanity.
 <details><summary>Ganguli</summary>
 
 That shameless insensate man who, through stupefaction, steals paddy, barley, sesame, Masha, Kulattha, oil-seeds, oats, Kalaya, Mudga, wheat, Atasi, and other kinds of corn, has to take birth as a mouse. After leading the life for some time he has to take birth as a hog.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! मोहपरवशनागि नाचिकॆयिल्लदे यवॆ, ऎळ्ळु, उद्दु, हुरुळि, सासिवॆ, कडलॆ, बटाणि, हॆसरु, गोधि, अगसॆ – मॊदलाद धान्यगळन्नू हागू इतर सस्यगळिंद दॊरकुव भत्त, रागि मॊदलाद धान्यगळन्नू अपहरिसुव मूढनु मरणानंतर इलियागि हुट्टुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1843,6 +2157,11 @@ That shameless insensate man who, through stupefaction, steals paddy, barley, se
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! नृप! इलियागि सत्तु पुनः हंदियागि हुट्टुत्तानॆ. हंदियागि हुट्टुत्तले रोगदिंद मरणहॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रेत्य महाराज मृतो जायति सूकरः।  
@@ -1874,6 +2193,11 @@ That shameless insensate man who, through stupefaction, steals paddy, barley, se
 As soon as he takes birth as a hog he has to die of disease. In consequence of his sin, that foolish man has next to take birth as a dog, O king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! आ मूढनु तन्न कर्मद फलवागि नंतर नायियागि हुट्टुत्तानॆ. ऐदु वर्षगळु नायियागिद्दु नंतर मनुष्यनागि हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वा ततो जायते मूढः कर्मणा तेन पार्थिव।  
@@ -1897,6 +2221,11 @@ As soon as he takes birth as a hog he has to die of disease. In consequence of h
 <details><summary>Ganguli</summary>
 
 Living as a dog for five years, he then regains his status of humanity. Having committed an act of adultery with the spouse of another man, one has to take birth as a wolf. After that he has to assume the forms of a dog and jackal and vulture. He has next to take birth as a snake and then as a Kanka and then as a crane.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परदारॆयरन्नु कूडिदवनु क्रमेणवागि तोळ, नायि, गुळ्ळेनरि, रणहद्दु, सर्प, हद्दु मत्तु बकगळागि हुट्टुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1924,6 +2253,11 @@ Living as a dog for five years, he then regains his status of humanity. Having c
 That man of sinful soul who, stupefied by folly, commits an act of sexual congress with the spouse of a brother, has to take birth as a male Kokila and to live in that form for a whole year, O king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! मोहितनागि सोदरन पत्नियन्नु कॆडिसुव दुर्बुद्धियु ऒंदु वर्षद वरॆगॆ गंडु कोगिलॆयागि हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातुर्भार्यां तु पापात्मा यो धर्षयति मोहितः।  
@@ -1943,6 +2277,11 @@ That man of sinful soul who, stupefied by folly, commits an act of sexual congre
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्नेहितन पत्नियन्नू, गुरुपत्नियन्नू, राजपत्नियन्नू कामासक्तनागि दूषिसुववनु मरणानंतर हंदियागि हुट्टुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1969,6 +2308,15 @@ That man of sinful soul who, stupefied by folly, commits an act of sexual congre
 <details><summary>Ganguli</summary>
 
 He who, through lust, commits an act of sexual congress with the wife of a friend, or the wife of preceptor, or the wife of his king, has, after death, to take the form of a hog. He has to live in his porcine form for five years and then to assume that of a wolf for ten years. For the next five years he has to assume that of a wolf for ten years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऐदु वर्षगळु हंदियागिद्दु, ऐदु वर्षगळु मुळ्ळुहंदियागिद्दु, आरु तिंगळु इरुवॆयागिद्दु, नंतर कीटवागि हुट्टुत्तानॆ. हीगॆ कीटयोनिय संसारदिंद कृमियोनियल्लि हुट्टुत्तानॆ. [^bmr_13_112_112_8] [^bmr_13_112_112_9]
+
+[^bmr_13_112_112_8]: इदक्कॆ मॊदलु ई अधिक श्लोकार्धविदॆ: बिडालः पंच वर्षाणि दश वर्षाणि कुक्कुटः।   (भारत दर्शन).
+
+[^bmr_13_112_112_9]: पिपीलकस्तु मासांस्त्रीन्कीटः (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1998,6 +2346,11 @@ He who, through lust, commits an act of sexual congress with the wife of a frien
 For the next five years he has to live as a cat and then for the next ten years as a cock. He has next to live for three months as an ant, and then as a worm for a month. Having undergone these transformations he has next to live as a vile worm for four and ten years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि कृमियोनियल्लि हदिमूरु तिंगळु जीविसुत्तानॆ. अनंतर अधर्मवन्नु कळॆदुकॊंडु पुनः मनुष्यनागि हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र जीवति मासांस्तु कृमियोनौ चतुर्दश।  
@@ -2021,6 +2374,11 @@ For the next five years he has to live as a cat and then for the next ten years 
 <details><summary>Ganguli</summary>
 
 When his sin becomes exhausted by such chastisement, he at last regains the status of humanity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! विवाह, दान मत्तु यज्ञगळु नडॆयुत्तिरुवाग मोहदिंद विघ्नवन्नुंटुमाडुववनु मृतनागि कृमियागि हुट्टुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2048,6 +2406,11 @@ When his sin becomes exhausted by such chastisement, he at last regains the stat
 When a wedding is about to take place, or a sacrifice, or an act of gifts is about to be made, O thou of great puissance, the man who offers any obstruction, has to take birth in his next life as a vile worm, Assuming such a form he has to live, O Bharata, for five and ten years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! कृमियागि हदिनैदु वर्षगळु जीविसुत्तानॆ. अधर्मवन्नु कळॆदुकॊंडु नंतर मनुष्यनागि हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृमिर्जीवति वर्षाणि दश पञ्च च भारत।  
@@ -2067,6 +2430,11 @@ When a wedding is about to take place, or a sacrifice, or an act of gifts is abo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! तन्न कन्यॆयन्नु मॊदलु ऒब्बनिगॆ कॊट्टु नंतर इन्नॊब्बनिगॆ कॊडुववनू कूड मरणानंतर कृमियागि हुट्टुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2101,6 +2469,11 @@ When his demerit is exhausted by such suffering, he regains the status of humani
 Assuming such a form, O Yudhisthira, he has to live for a period of three and ten years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! अल्लि अवनु हदिमूरु वर्षगळु जीविसिद्दु अधर्मवु कळॆदनंतर पुनः मनुष्यनागि हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र जीवति वर्षाणि त्रयोदश युधिष्ठिर।  
@@ -2120,6 +2493,11 @@ Assuming such a form, O Yudhisthira, he has to live for a period of three and te
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवकार्य मत्तु पितृकार्यगळन्नु माडदे ऊटमाडुववनु कागॆयागि हुट्टुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2141,6 +2519,13 @@ Assuming such a form, O Yudhisthira, he has to live for a period of three and te
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हत्तु वर्षगळु कागॆयागिद्दु नंतर कोळियागि हुट्टुत्तानॆ. नंतर ऒंदु तिंगळु सर्पवागि हुट्टि अनंतर मानवनागि हुट्टुत्तानॆ. [^bmr_13_112_112_10]
+
+[^bmr_13_112_112_10]: शत (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वायसः शतवर्षाणि ततो जायति कुक्कुटः।  
@@ -2160,6 +2545,11 @@ Assuming such a form, O Yudhisthira, he has to live for a period of three and te
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पितृसमनाद ज्येष्ठ भ्रातृवन्नु अपमानिसुववनू कूड मरणानंतर क्रौंचयोनियल्लि हुट्टुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2186,6 +2576,13 @@ Assuming such a form, O Yudhisthira, he has to live for a period of three and te
 Upon the exhaustion of his demerit by such sufferance, he regains the status of humanity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रौंचनागि अवनु मूवत्तॆरडु तिंगळु जीविसुत्तानॆ. नंतर निधनवन्नु हॊंदि मानुषत्ववन्नु पडॆयुत्तानॆ. [^bmr_13_112_112_11]
+
+[^bmr_13_112_112_11]: क्रौंचो जीवति वर्षं तु ततो जायति चीरकः।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रौञ्चो जीवति वर्षं तु ततो जायति चीरकः।  
@@ -2205,6 +2602,15 @@ Upon the exhaustion of his demerit by such sufferance, he regains the status of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शूद्रनु ब्राह्मणियन्नु कूडिदरॆ कृमियोनियल्लि हुट्टुत्तानॆ. अल्लि संतानगळन्नु हुट्टिसि नंतर इलियागि हुट्टुत्तानॆ. [^bmr_13_112_112_12] [^bmr_13_112_112_13]
+
+[^bmr_13_112_112_12]: इदक्कॆ मॊदलु ई ऎरडु अधिक श्लोकगळिवॆ: ततः संप्राप्य निधनं जायते सूकरः पुनः।   सूकरो जातमात्रस्तु रोगेण म्रियते नृप।।   श्वा ततो जायते मूढः कर्मणा तेन पार्थिव।   श्वा भूत्वा कृतकर्मासौ जायते मानुषस्ततः।।
+
+[^bmr_13_112_112_13]: मृतो (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2276,6 +2682,11 @@ He who eats without having performed the rites in honour of the deities or those
 Living as a crow for a hundred years he next assumes the form of a cock.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कृतघ्ननादरो मृतनागि यमन लोकक्कॆ होगि अल्लि कृद्ध यमभटरु अवनिगॆ दारुण यातनॆयन्नु कॊडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतघ्नस्तु मृतो राजन् यमस्य विषयं गतः।  
@@ -2303,6 +2714,21 @@ Living as a crow for a hundred years he next assumes the form of a cock.
 His next transformation is that of a snake for a month. After this, he regains the status of humanity. He who disregards his eldest brother who is even like a sire, has, after death, to take birth in the order of cranes. Having assumed that form he has to live in it for two years. Casting off that form at the conclusion of that period, he regains the status of humanity. That Sudra who has sexual intercourse with a Brahmana woman, has, after death, to take birth as a hog. As soon as he takes birth in the porcine order he dies of disease, O king. The wretch has next to take birth as a dog. O king, in consequence of his dire act of sin. Casting off his canine form he regains upon the exhaustion of his demerit, the status of humanity. The Sudra who begets offspring upon a Brahmana woman, leaving off his human form, becomes reborn as a mouse.
 
 The man who becomes guilty of ingratitude O king, has to go to the regions of Yama and there to undergo very painful and severe treatment at the hands of the messengers, provoked to fury, of the grim king of the dead. Clubs with heavy hammers and mallets, sharp-pointed lances, heated jars, all fraught with severe pain, frightful forests of sword-blades, heated sands, thorny Salmalis--these and many other instruments of the most painful torture such a man has to endure in the regions of Yama, O Bharata!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! यमलोकदल्लि अवनु पट्टिश, मुद्गर, शूल, अग्निकुंभ[^bmr_13_112_112_15], दारुण असिपत्रवन[^bmr_13_112_112_16], घोर वालुक[^bmr_13_112_112_17] मत्तु कूटशाल्मलिगळु[^bmr_13_112_112_18] मत्तु अन्य अनेक यातनॆगळन्नु हॊंदि यमदूतर हिंसॆगॊळगागुत्तानॆ. [^bmr_13_112_112_14]
+
+[^bmr_13_112_112_15]: कुंभीपाकवॆंब नरक (भारत दर्शन).
+
+[^bmr_13_112_112_16]: कत्तिगळे ऎलॆगळागिरुव वन (भारत दर्शन).
+
+[^bmr_13_112_112_17]: काद मरळिरुव नरक (भारत दर्शन).
+
+[^bmr_13_112_112_18]: मुळ्ळिरुव शाल्मली वन (भारत दर्शन).
+
+[^bmr_13_112_112_14]: दंडं समुद्गरं (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2338,6 +2764,13 @@ The man who becomes guilty of ingratitude O king, has to go to the regions of Ya
 <details><summary>Ganguli</summary>
 
 The ungrateful person, O chief of Bharata's race, having endured such terrible treatment in the regions of the grim king of the dead, has to come back to this world and take birth among vile vermin. He has to live as a vile vermin for a period of five and ten years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! नंतर संसारचक्रक्कॆ सिलुकि कृमियोनियल्लि हुट्टुत्तानॆ. हदिनैदु वर्षगळु कृमियागिरुत्तानॆ. अनंतर गर्भस्थनागि अल्लि शिशुवागिये सायुत्तानॆ. [^bmr_13_112_112_19]
+
+[^bmr_13_112_112_19]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: ततो हतः कृतघ्नः स तत्रोग्रैर्भरतर्षभ।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2385,6 +2818,11 @@ O Bharata, He has then to enter the womb and die prematurely before birth. After
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर नूरारु अनेक जंतुगळ गर्भवन्नु सेरि अल्लिये सायुत्तिरुत्तानॆ. हीगॆ अनेक संसारगळिगॆ होगि नंतर तिर्यग्योनियल्लि हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गर्भशतैर्जन्तुर्बहुभिः सम्प्रपद्यते ।  
@@ -2408,6 +2846,11 @@ O Bharata, He has then to enter the womb and die prematurely before birth. After
 <details><summary>Ganguli</summary>
 
 Indeed, having, undergone a hundred rebirths, he at last becomes born as a creature in some intermediate order between man and inanimate nature. Having endured misery for a great many years, he has to take birth as a hairless tortoise. A person that steals curds has to take birth as a crane. One becomes a monkey by stealing raw fish.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अनेक वर्षगळु दुःखवन्नु पडॆयुत्ता मृतनागुत्तिरुत्तानॆ. आगलू मनुष्ययोनियन्नु पडॆयलागदे आमॆयागि हुट्टुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2782,6 +3225,13 @@ Upon the expiration of a year from the time of his birth as a deer, he has to yi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अर्थार्थियागि अथवा वैरदिंद अशस्त्रपुरुषनन्नु कॊंद सशस्त्रपुरुषाधमनु मरणानंतर कत्तॆयागि हुट्टुत्तानॆ. [^bmr_13_112_112_20]
+
+[^bmr_13_112_112_20]: इदक्कॆ मॊदलु ई हन्नॊंदु अधिक श्लोकगळिवॆ: दधि हृत्वा बकश्चापि प्लवो मत्स्यानसंकृतान्।   जोरयित्वा तु दुर्बुद्धिर्मधु दंशः प्रजायते।।   फलं वा मूलकं हृत्वा अपूपं वा पिपीलिकाः।   चोरयित्वा च निष्पावं जायते हलगोलकः।।   पायसं चोरयित्वा तु तित्तिरित्वमवाप्नुते।   हृत्वा पिष्टमयं पूपं कुंभोलूकः प्रजायते।।   अयो हृत्वा तु दुर्बुद्धिर्वायसो जायते नरः।   कांस्यं हृत्वा तु दुर्बुद्धिर्हारितो जायते नरः।।   राजतं भाजनं हृत्वा कपोतः संप्रजायते।   हृत्वा तु कांचनं भांडं कृमियोनौ प्रजायते।।   पत्रोर्णं चोरयित्वा तु कृकलत्वं निगच्छति।   कौशिकं त ततो हृत्वा नरो जायति वर्तकः।।   अंशुकं चोरयित्वा तु शुको जायति मानवः।   चोरयित्वा दुकूलं तु मृतो हंसः प्रजायते।।   क्रौंचः कार्पासिकं हृत्वा मृतो जायति मानवः।   चोरयित्वा नरः पट्टं त्वाविकं चैव भारत।   क्षौमं च वस्त्रमादाय शशो जंतुः प्रजायते।।   वर्णान् हृत्वा तु पुरुषो मृतो जायति बर्हिणः।   हृत्वा रक्तानि वस्त्राणि जायते जीवजीविकः।।   वर्णकादींस्तथा गंधान् चोरयित्वेह मानवः।   छुच्छुंदरित्वमाप्नोति राजन् लोभपरायणः।।   तत्र जीवति वर्षाणि ततो दश च पंच च।   अधर्मस्य क्षयं गत्वा ततो जायति मानुषः।।   चोरयित्वा पयश्चापि बलाका संप्रजायते।   यस्तु चोरयते तैलं नरो मोहसमन्वितः।   सोऽपि राजन्मृतो जंतुस्तैलपायी प्रजायते।।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशस्त्रं पुरुषं हत्वा सशस्त्रः पुरुषाधमः।  
@@ -2807,6 +3257,11 @@ Upon the expiration of a year from the time of his birth as a deer, he has to yi
 He has next to take birth as a beast of prey.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कत्तॆयागि ऎरडु वर्षगळिद्दु नंतर शस्त्रदिंदले सायुत्तानॆ. सत्तनंतर मृगयोनियल्लि हुट्टि नित्यवू उद्विग्ननागिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 खरो जीवति वर्षे द्वे ततः शस्त्रेण वध्यते।  
@@ -2826,6 +3281,11 @@ He has next to take birth as a beast of prey.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वर्षद नंतर आ मृगवू शस्त्रदिंद वधॆगीडागुत्तदॆ. मृगवागि सत्तनंतर मीनागि हुट्टि जालदिंद बंधितनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2852,6 +3312,11 @@ He has next to take birth as a beast of prey.
 For ten years he has to live in that form, and then he takes birth as a pard in which form he has to live for a period of five years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नाल्कु तिंगळु कळॆदनंतर नायियागि हुट्टुत्तानॆ. हत्तुवर्षगळु नायियाद नंतर ऐदु वर्षगळु चिरतॆयागि हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मासे चतुर्थे सम्प्राप्ते श्वापदः सम्प्रजायते।  
@@ -2871,6 +3336,11 @@ For ten years he has to live in that form, and then he takes birth as a pard in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कालपर्यायदिंद चोदितनागि अल्लियू निधनवन्नु हॊंदि अधर्मवन्नु कळॆदुकॊंडु नंतर मनुष्यनागि हुट्टुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2892,6 +3362,11 @@ For ten years he has to live in that form, and then he takes birth as a pard in 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयन्नु संहरिसिद दुर्बुद्धियु यमलोकक्कॆ होगि अनेक क्लेशगळन्नु हॊंदि इप्पत्तु संसारगळल्लि हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रियं हत्वा तु दुर्बुद्धिर्यमस्य विषयं गतः।  
@@ -2911,6 +3386,11 @@ For ten years he has to live in that form, and then he takes birth as a pard in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! अनंतर कृमियोनियल्लि हुट्टुत्तानॆ. इप्पत्तु वर्षगळु कृमियागिद्दु नंतर मनुष्यनागि हुट्टुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2932,6 +3412,11 @@ For ten years he has to live in that form, and then he takes birth as a pard in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऊटवन्नु कद्द नरनु नॊणवागि हुट्टुत्तानॆ. नॊणगळ संघदल्लिये अनेक तिंगळुगळु इरुत्तानॆ. अनंतर पापवन्नु कळॆदुकॊंडु मानुषत्ववन्नु पडॆयुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2967,6 +3452,13 @@ For ten years he has to live in that form, and then he takes birth as a pard in 
 Impelled by the change that is brought about by time, he then casts off that form, and his demerit having been exhausted he regains the status of humanity. That man of little understanding who kills a woman has to go the regions of Yama and to endure diverse kinds of pain and misery. He then has to pass through full one and twenty transformations.
 
 After that, O monarch, he has to take birth as a vile vermin. Living as a vermin for twenty years, he regains the status of humanity. By stealing food, one has to take birth as a bee. Living for many months in the company of other bees, his demerit becomes exhausted and he regains the status of humanity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वाद्यवन्नु कद्द पुरुषनु सॊळ्ळॆयागि हुट्टुत्तानॆ. ऎळ्ळिन पुडियन्नु सेरिसिद अन्नवन्नु कद्द नरनु मुंगुसियंतिरुव दारुण हॆग्गणवागि हुट्टुत्तानॆ.
+
+उप्पन्नु कद्दवनु चीरीवाकवागि हुट्टुत्तानॆ. मॊसरन्नु कद्दवनु बकपक्षियागियू असंस्कृत मीनुगळन्नु कद्दवनु कप्पॆयागियू हुट्टुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3005,6 +3497,25 @@ After that, O monarch, he has to take birth as a vile vermin. Living as a vermin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हालन्नु कद्दवनु बॆळ्ळक्कियागि हुट्टुत्तानॆ. ऎण्णॆयन्नु कद्दवनु जिरलॆयागि हुट्टुत्तानॆ. जेनुतुप्पवन्नु कद्द दुर्बुद्धियु काडुनॊणवागि हुट्टुत्तानॆ.
+
+कब्बिणवन्नु कद्द दुर्बुद्धि नरनु कागॆयागि हुट्टुत्तानॆ. पायसवन्नु कद्दवनु तित्तिरिपक्षियागि हुट्टुत्तानॆ.
+
+हिट्टिनिंद माडिद रॊट्टियन्नु कद्दवनु कुंभजातिय गूबॆयागि हुट्टुत्तानॆ. फल अथवा गॆड्डॆ-गॆणसु अथवा होळिगॆयन्नु कद्दवनु इरुवॆयागुत्तानॆ.
+
+कंचन्नु कद्द दुर्बुद्धि नरनु हारितवॆंब पक्षियागि हुट्टुत्तानॆ. बॆळ्ळिय पात्रॆयन्नु कद्दवनु पारिवाळवागि हुट्टुत्तानॆ.
+
+चिन्नद पात्रॆयन्नु कद्दवनु कृमियोनियल्लि हुट्टुत्तानॆ. हत्तिय बट्टॆयन्नु कद्द मानवनु मरणानंतर कॊक्करॆयागि हुट्टुत्तानॆ.
+
+भारत! पीतांबर, उण्णॆबट्टॆ मत्तु रेष्मॆय वस्त्रगळन्नु कद्दवनु मरणानंतर मॊलवागि हुट्टुत्तानॆ.
+
+बण्णद बट्टॆगळन्नु कद्द पुरुषनु मरणानंतर नविलागि हुट्टुत्तानॆ. कॆंपु वस्त्रगळन्नु कद्दवनु चकोरपक्षियागि हुट्टुत्तानॆ.
+
+राजन्! सुगंधद्रव्यगळन्नू वर्णगळन्नू लोभपरायणनागि कद्द मानवनु मूगिलियागि हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घृतं हृत्वा तु दुर्बुद्धिः काकमद्‌गुः प्रजायते ॥ १२२ ॥  
@@ -3039,6 +3550,11 @@ After that, O monarch, he has to take birth as a vile vermin. Living as a vermin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विश्वासदिंद इट्टिद्दुदन्नु नुंगिहाकुव मानवनु मृतनादनंतर मीनागि हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वासेन तु निक्षिप्तं यो विनिह्नोति मानवः।  
@@ -3064,6 +3580,11 @@ After that, O monarch, he has to take birth as a vile vermin. Living as a vermin
 By stealing paddy, one becomes a cat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मत्स्ययोनियन्नु पडॆदु मरणानंतर मनुष्यनागि हुट्टुत्तानॆ. मानुषत्ववन्नु पडॆदु क्षीणायुवागिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्स्ययोनिमनुप्राप्य मृतो जायति मानुषः।  
@@ -3087,6 +3608,11 @@ By stealing paddy, one becomes a cat.
 <details><summary>Ganguli</summary>
 
 That man who steals food mixed with sesame cakes has in his next birth to assume the form of a mouse large or small according to the largeness or smallness of the quantity stolen. He bites human beings every day and as the consequence thereof becomes sinful and travels through a varied round of rebirths. That man of foolish understanding who steals ghee has to take birth as a gallinule. That wicked person who steals fish has to take birth as a crow. By stealing salt one has to take birth as a mimicking bird. That man who misappropriates what is deposited with him through confidence, has to sustain a diminution in the period of his life, and after death has to take birth among fishes. Having lived for some time as a fish he dies and regains the human form. Regaining, however, the status of humanity, he becomes short-lived. Indeed, having committed sins, O Bharata, one has to take birth in an order intermediate between that of humanity and vegetables. Those people are entirely unacquainted with righteousness which has their own hearts for its authority.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! पापगळन्नु माडि नररु तिर्यग्योनिगळिगॆ होगुत्तारॆ. आ योनिगळल्लि तावु यारॆंब अरिवु अवरिगिरुवुदिल्ल. याव रीतिय धर्मवन्नू अरितिरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3116,6 +3642,11 @@ That man who steals food mixed with sesame cakes has in his next birth to assume
 Those men that commit diverse acts of sin and then seek to expiate them by continuous vows and observances of piety, become endued with both happiness and misery and live in great anxiety of heart. Those men that are of sinful conduct and that yield to the influence of cupidity and stupefaction, without doubt, take birth as Mlechchhas that do not deserve to be associated with. Those men on the other hand, who abstain from sin all their lives, become free from disease of every kind, endued with beauty of form and possessed of wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोभमोहसमन्वित नररु पापगळन्नॆसगुत्तिरुत्तारॆ. व्रतगळिंद सदा आ पापगळन्नु तॊळॆदुकॊळ्ळलु प्रयत्निसुत्तारॆ. सुख-दुःखगळन्नु व्याधिगळन्नू अवरु अनुभविसुत्तारॆ. अंथवरु मरणानंतर नॆलॆयिल्लदवरागियू म्लेच्छरागियू हुट्टुत्तारॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये पापानि नराः कृत्वा निरस्यन्ति व्रतैः सदा।  
@@ -3143,6 +3674,11 @@ Those men that commit diverse acts of sin and then seek to expiate them by conti
 Women also, when they act in the way indicated, attain to births of the same kind. Indeed, they have to take births as the spouses of the animals I have indicated. I have told thee all the faults that relate to the appropriation of what belongs to others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जन्मप्रभृति पापगळन्नु वर्जिसिद नररु अरोगिगळागि रूपवंतरू मत्तु धनिकरू आगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्जयन्ति च पापानि जन्मप्रभृति ये नराः।  
@@ -3162,6 +3698,11 @@ Women also, when they act in the way indicated, attain to births of the same kin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयरू कूड इदे रीतिय पापगळिगॆ इदे विधद जन्मगळन्नु पडॆयुत्तारॆ. हागॆ हुट्टुवाग आया प्राणिगळ पत्नियरागिये हुट्टुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3186,6 +3727,11 @@ Women also, when they act in the way indicated, attain to births of the same kin
 <details><summary>Ganguli</summary>
 
 I have discoursed to thee very briefly on the subject, O sinless one.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नानु इतररद्दन्नु अपहरिसुवुदरल्लिरुव दोषगळॆल्लवन्नू हेळिद्देनॆ. अनघ! आदरॆ ईग नानु हेळिरुवुदु लेशमात्रवु. भारत! बेरॆ संदर्भदल्लि इदक्कू विस्तारवागि केळुवॆयंतॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3216,6 +3762,13 @@ I have discoursed to thee very briefly on the subject, O sinless one.
 In connection with some other subject, O Bharata, thou shalt again hear of those faults. I heard all this, O king, in days of old, from Brahman himself, and I asked all about it in a becoming way, when he discoursed on it in the midst of the celestial Rishis. I have told thee truly and in detail all that thou hadst asked me. Having listened to all this, O monarch, do thou always set thy heart on righteousness.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! हिंदॆ सुरर्षिगळ मध्यॆ ब्रह्मनु हेळुत्तिद्द इदन्नु नानु केळिद्दॆ. अदन्ने नीनु केळिद्दुदरिंद यथावत्तागि हेळिद्देनॆ.
+
+महाराज! नानू कूड निनगॆ संपूर्णवागि हेगॆ केळिद्दॆनो हागॆ वर्णिसिद्देनॆ. इदन्नु केळि सदा मनस्सन्नु धर्मदल्लि तॊडगिसिको.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपरस्मिन् कथायोगे भूयः श्रोष्यसि भारत।  
@@ -3228,6 +3781,11 @@ In connection with some other subject, O Bharata, thou shalt again hear of those
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतनन्दन! अब दूसरी बार बातचीतके प्रसंगमें फिर कभी इस विषयको सुनना। महाराज! पूर्वकालमें ब्रह्माजी देवर्षियोंके बीच यह प्रसंग सुना रहे थे। वहाँ उन्हींके मुँहसे मैंने ये सारी बातें सुनी थीं और तुम्हारे पूछनेपर उन्हीं सब बातोंका मैंने भी यथार्थरूपसे वर्णन किया है। राजन्! यह सुनकर तुम सदा धर्ममें मन लगाओ॥१३२-१३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि संसारचक्र ऎन्नुव नूराहन्नॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

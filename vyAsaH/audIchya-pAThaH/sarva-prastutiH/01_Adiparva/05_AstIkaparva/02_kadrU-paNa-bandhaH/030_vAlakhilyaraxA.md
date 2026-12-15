@@ -18,6 +18,11 @@ title_full = "030 गरुडका कश्यपजीसे मिलना
 
 गरुडका कश्यपजीसे मिलना, उनकी प्रार्थनासे वालखिल्य ऋषियोंका शाखा छोड़कर तपके लिये प्रस्थान और गरुडका निर्जन पर्वतपर उस शाखाको छोड़ना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वालखिल्यरिरुव मरद रॆंबॆयन्नू हिडिदु गरुडनु हारिदुदु (1-15). मरद रॆंबॆयन्नु पर्वतद मेलिरिसि गरुडनु आनॆ-कच्छपरन्नु भक्षिसुवुदु (16-25). देवतॆगळिगॆ अपशकुनगळु कंडुबरुवुदु, देवतॆगळु आयुधगळन्नु धरिसिदुदु (26-47).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "030 गरुडका कश्यपजीसे मिलना
 (Astika Parva continued)
 
 "Sauti said, 'At the very touch by Garuda of great might with his feet, the branch of the tree broke as it was caught by Garuda.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “महाबलि गरुडनु तन्न पंजुगळिंद आ रॆंबॆयन्नु मुट्टिदाक्षणवे अदु मुरियलु अवनु आ तुंडाद रॆंबॆयन्नू हिडिदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +87,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकाद
 Casting his eyes around in wonder he saw Valakhilya Rishis hanging therefrom with heads downwards and engaged in ascetic penances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तुंडाद आ महाशाखॆयन्नु मुगुळ्नगुत्ता नोडुत्तिरलु अल्लि अधोमुखरागि नेलुत्तिद्द वालखिल्यरन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां भङ्‌क्त्वा स महाशाखां स्मयमानो विलोकयन्।  
@@ -100,6 +115,11 @@ Casting his eyes around in wonder he saw Valakhilya Rishis hanging therefrom wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवर नाशद भयपट्ट खगाधिपनु अवरन्नु उळिसुव अपेक्षॆयिंद आ रॆंबॆयन्नु तन्न कॊक्किनल्लि हिडिदु, पर्वतवन्ने नडुगिसुत्ता निधानवागि मेलेरिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -202,6 +222,11 @@ And from fear of slaying the Rishis and desire of saving them, held that bough i
 And as he soared with the elephant and the tortoise (in his claws), he beheld various regions underneath.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति आनॆ-कच्छप-वालखिल्यरन्नु हिडिदु हारुत्तिद्द अवनु बहळष्टु देशगळन्नु नोडिदरू इळियलु योग्यवाद याव प्रदेशवन्नू काणलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शनैः पर्यपतत् पक्षैः शैलान् प्रकम्पयन्।  
@@ -254,6 +279,11 @@ Desiring as he did to save the Valakhilyas, he saw not a spot whereon to sit. At
 There he saw his father Kasyapa engaged in ascetic devotions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अव्यय पर्वतश्रेष्ठ गंधमादनक्कॆ होगि अल्लि तपस्सिनल्लि निरतनागिद्द तंदॆ कश्यपनन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददर्श कश्यपं तत्र पितरं तपसि स्थितम्।  
@@ -275,6 +305,11 @@ There he saw his father Kasyapa engaged in ascetic devotions.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तेजस्सु मत्तु बलदिंदॊडगूडिद, मनोमारुतद वेगवुळ्ळ, शैलशृंगदंतॆ महाकायनाद, ब्राह्मणन शापदंतॆ तीक्ष्णनाद, अचिंत्यनू अनभिज्ञेयनू आद, सर्वभूतभयंकर, महावीर्यधर, साक्षात् अग्नियंतॆ  देदीप्यमाननाद, देवदानवराक्षसरिंद अजेयनाद, गिरिशृंगगळन्नु पुडिपुडिमाडबल्ल, सागरद नीरन्नॆल्ल हीरबल्ल, लोकगळन्नॆल्ल नाशपडिसबल्ल, कृतांत सदृश, आ दिव्यरूपी विहंगमनन्नु नोडिद अवन तंदॆ भगवान्  कश्यपनु अवन संकल्पवेनॆंदु तिळिदु अवनन्नुद्देशिसि हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -372,6 +407,11 @@ The illustrious Kasyapa, seeing him approach and knowing also his motive, spoke 
 The Valakhilyas, supporting themselves by drinking the rays of the sun, might, if angry, blast thee.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पुत्र! मुंदॆ नोवन्नु अनुभविसबेकागि बरुवंथह याव साहसवन्नू माडबेड. सूर्यन किरणगळिंद जीविसुत्तिरुव वालखिल्यरु कुपितरादरॆ निन्नन्नु सुट्टुबिडबल्लरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्र मा साहसं कार्षीर्मा सद्यो लप्स्यसे व्यथाम्।  
@@ -437,6 +477,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न पुत्रन सलुवागि कश्यपनु तपःसिद्ध वालखिल्यरन्नु संतुष्टगॊळिसलोसुग ई रीति हेळिदनु: “तपोधनरे! प्रजाहितार्थक्कागिये गरुडन उद्भववागिदॆ. ऒंदु महत्तर कर्यवन्नु कैगॊंडिद्दानॆ. अदक्कॆ निम्म अनुज्ञॆयन्नु नीडबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजाहितार्थमारम्भो गरुडस्य तपोधनाः ।  
@@ -467,6 +512,11 @@ _कश्यपजी बोले—_ तपोधनो! गरुडका �
 The task is great that he is striving to accomplish. It behoveth you to accord him your permission.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवान् मुनिय मातुगळन्नु केळिद तपार्थि मुनिगळु आ रॆंबॆयन्नु बिट्टु पुण्यकर हिमवत् गिरिगॆ तॆरळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ता भगवता मुनयस्ते समभ्ययुः।  
@@ -490,6 +540,11 @@ _उग्रश्रवाजी कहते हैं—_ भगवान्
 <details><summary>Ganguli</summary>
 
 "Sauti continued, 'Those ascetics thus addressed by the illustrious Kasyapa, abandoned that bough and went to the sacred mountain of Himavat for purposes of ascetic penances. After those Rishis had gone away, the son of Vinata, with voice obstructed by the bough in his beaks, asked his father Kasyapa saying, 'O illustrious one, where shall I throw this arm of the tree?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु हॊरटुहोद नंतर विनतात्मजनु रॆंबॆयन्नु कच्चिहिडिद बायियिंदले तन्न तंदॆ कश्यपनन्नु केळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -522,6 +577,11 @@ _उग्रश्रवाजी कहते हैं—_ भगवान्
 O illustrious one, indicate to me some region without human beings.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! ई मुहावृक्षद शाखॆयन्नु ऎल्लि इळिसलि? भगवन्! ब्राह्मणरिल्लदिरुव ऒंदु प्रदेशवन्नु ननगॆ तोरिसिकॊडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् क्व विमुञ्चामि तरोः शाखामिमामहम्।  
@@ -545,6 +605,11 @@ O illustrious one, indicate to me some region without human beings.'
 <details><summary>Ganguli</summary>
 
 Then Kasyapa spoke of a mountain without human beings with caves and dales always covered with snow and incapable of approach by ordinary creatures even in thought. And the great bird bearing that branch, that elephant, and that tortoise, proceeded with great speed towards that mountain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग कश्यपनु ब्राह्मणरु इल्लदे इरुव हिमसंवृद्ध कंदरगळिरुव, साधारण मनुष्यर योचनॆगू निलुकद पर्वतवॊंदन्नु तोरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -574,6 +639,11 @@ Then Kasyapa spoke of a mountain without human beings with caves and dales alway
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ महाकंदरवन्नु मनस्सिनल्लिये कंड पक्षि तार्क्षनु रॆंबॆ, आमॆ मत्तु आनॆगळन्नु हिडिदु अदरॆडॆगॆ अत्यंत वेगदिंद हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं पर्वतं महाकुक्षिमुद्दिश्य स महाखगः।  
@@ -602,6 +672,11 @@ Then Kasyapa spoke of a mountain without human beings with caves and dales alway
 <details><summary>Ganguli</summary>
 
 The great arm of the tree with which that bird of huge body flew away could not be girt round with a cord made of a hundred (cow) hides.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ पक्षियु कच्चि हारुत्तिद्द महाशाखॆयन्नु ऒंदु नूरु महामृगगळ चर्मदिंद तयारिसिद तॆळु वस्त्रदिंदलू सुत्तलु साध्यवागुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -640,6 +715,11 @@ The great arm of the tree with which that bird of huge body flew away could not 
 Garuda, the lord of birds, then flew away for hundreds of thousand of yojanas within--the shortest time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पक्षिश्रेष्ठ गरुडनु स्वल्पवे समयदल्लि नूरु साविर योजनॆगळन्नु दाटिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ततः शतसाहस्रं योजनान्तरमागतः।  
@@ -660,6 +740,11 @@ Garuda, the lord of birds, then flew away for hundreds of thousand of yojanas wi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ खेचरनु क्षणमात्रदल्लि तंदॆयु हेळिद पर्वतवन्नु तलुपि महाशाखॆयन्नु बिडुगडॆ माडिदाग अदु अब्बरदिंद कॆळगुरुळितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तं गत्वा क्षणेनैव पर्वतं वचनात् पितुः।  
@@ -679,6 +764,11 @@ Garuda, the lord of birds, then flew away for hundreds of thousand of yojanas wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन रॆक्कॆगळिंद ऎब्बिसल्पट्ट भिरुगाळियिंद शैलराजनु तत्तरिसिदनु मत्तु अल्लिरुव मरगळु कॆळगुरुळि बीळुवाग पुष्पवर्षवे आयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -705,6 +795,11 @@ Garuda, the lord of birds, then flew away for hundreds of thousand of yojanas wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महागिरिय शिखरगळन्नु अलंकरिसिद्द मणि-कांचनगळु सडिलवागि पर्वतद ऎल्ल कडॆगळिंद उदुरिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -733,6 +828,11 @@ And going according to the directions of his father to that mountain almost in a
 "Then that best of birds, Garuda, perching on the summit of that mountain, ate both the elephant and the tortoise, rose on his wings with great speed from the top of the mountain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कांचन कुसुमगळ हलवारु रॆंबॆगळ मेलॆ ई रॆंबॆयु बिद्दाग अवु मिंचुबडिद कप्पु मोडगळंतॆ कंडवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शाखिनो बहवश्चापि शाखयाभिहतास्तया ।  
@@ -752,6 +852,11 @@ And going according to the directions of his father to that mountain almost in a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पर्वत खनिजगळन्नॊडगूडि कॆळगॆ उरुळुत्तिद्द बंगारद हॊळपिन रॆंबॆगळु सूर्यन किरणगळन्नु प्रतिबिंबिसुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -783,6 +888,11 @@ And going according to the directions of his father to that mountain almost in a
 "And various omens began to appear among the gods foreboding fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ खगोत्तम गरुडनु गिरिशिखरद मेलेरि आनॆ-आमॆगळॆरडन्नू भक्षिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्य गिरेः शृङ्गमास्थाय स खगोत्तमः।  
@@ -802,6 +912,11 @@ And going according to the directions of his father to that mountain almost in a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्सिनष्टे वेगवागि अवनु आ पर्वत शिखरदिंद मेलेरुत्तिद्दंतॆ देवतॆगळिगॆ भय-नोवुगळन्नु सूचिसुव अपशकुनगळु काणिसिकॊंडवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -826,6 +941,11 @@ And going according to the directions of his father to that mountain almost in a
 <details><summary>Ganguli</summary>
 
 Indra's favourite thunderbolt blazed up in a fright. Meteors with flames and smoke, loosened from the welkin, shot down during the day.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रन प्रिय वज्रवु भयदिंद प्रज्वलगॊंडितु. हगलिनल्लियू नभदिंद हॊगॆ-बॆंकिगळन्नॊडगूडिद उल्कॆगळु बीळतॊडगिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -855,6 +975,13 @@ Indra's favourite thunderbolt blazed up in a fright. Meteors with flames and smo
 <details><summary>Ganguli</summary>
 
 And the weapons of the Vasus, the Rudras, the Adityas, the Sabhyas, the Maruts, and other gods, began to spend their force against one another. Such a thing had never happened even during the war between the gods and the Asuras. And the winds blew accompanied with thunder, and meteors fell by thousands. And the sky, though cloudless, roared tremendously.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वसु, रुद्र, आदित्य, साध्य, मरुत मत्तु अन्य देवगणगळ आयुधगळॆल्लवू परस्पर हॊडॆदाडलु प्रारंभिसिदवु.
+
+इदक्कॆ मॊदलु ऎंदू - देवासुर संग्रामद समयदल्लियू - हीगॆ आगिरलिल्ल. गुडुगिनॊंदिगॆ भिरुगाळि बीसुत्ता ऒंदे समनॆ उल्कॆगळु तूरतॊडगिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -888,6 +1015,11 @@ And the weapons of the Vasus, the Rudras, the Adityas, the Sabhyas, the Maruts, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मोडगळिल्लदिद्दरू आकाशवु जोरागि गर्जिसितु. देवतॆगळ देवनु रक्तद मळॆयन्नु सुरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निरभ्रमेव चाकाशं प्रजगर्ज महास्वनम्।  
@@ -918,6 +1050,11 @@ And the weapons of the Vasus, the Rudras, the Adityas, the Sabhyas, the Maruts, 
 And even he who was the god of gods shed showers of blood.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळ मालॆगळु मासिदवु. अवर तेजस्सु कुंदितु. मोडगळु मेलॆद्दु रौद्राकारवागि गर्जिसुत्ता अतियागि रक्तद मळॆयन्नु सुरिसिदवु. मेलॆद्द धूळिन भिरुगाळियु देवतॆगळ किरीटगळन्नु मरॆमाडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम्लुर्माल्यानि देवानां नेशुस्तेजांसि चैव हि।  
@@ -942,6 +1079,11 @@ And even he who was the god of gods shed showers of blood.
 <details><summary>Ganguli</summary>
 
 And the flowery garlands on the necks of the gods faded and their prowess suffered diminution. And terrible masses of clouds dropped thick showers of blood. And the dust raised by the winds darkened the splendour of the very coronets of the gods. And He of a thousand sacrifices (Indra), with the other gods, perplexed with fear at the sight of those dark forebodings spoke unto Vrihaspati thus, 'Why, O worshipful one, have these natural disturbances suddenly arisen?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई दारुण उत्पातगळन्नु कंडु उद्विग्ननाद शतक्रतुवु इतर देवतॆगळॊडगूडि बृहस्पतियन्नु केळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -973,6 +1115,11 @@ And the flowery garlands on the necks of the gods faded and their prowess suffer
 <details><summary>Ganguli</summary>
 
 No foe do I behold who would oppress us in war.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! ई घोर महोत्पातगळु एकॆ काणिसिकॊळ्ळुत्तिवॆ? युद्धदल्लि नम्म मेलॆ जयगळिसुव शत्रु यारू काणबरुत्तिल्लवल्ल?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1007,6 +1154,11 @@ _इन्द्रने पूछा—_ भगवन्! सहसा ये 
 Vrihaspati answered, 'O chief of the gods, O thou of a thousand sacrifices, it is from thy fault and carelessness, and owing also to the ascetic penance of the high-souled great Rishis, the Valakhilyas, that the son of Kasyapa and Vinata, a ranger of the skies endued with great strength and possessing the capacity of assuming at will any form, is approaching to take away the Soma. And that bird, foremost among all endued with great strength, is able to rob you of the Soma. Everything is possible with him; the unachievable he can achieve.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बृहस्पतियु हेळिदनु: “शतक्रतु देवेंद्र! निन्नदे अपराधदिंद मत्तु वालखिल्यर तपस्सिनिंद अद्भुत जीवियॊंदु मुनि कश्यप मत्तु विनतॆयर पुत्रनागि उत्पन्ननागिद्दानॆ. इष्टबंद रूप धरिसबल्ल आ बलशालि पक्षियु अमृतवन्नु ऎत्तिकॊंडु होगलु बरुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तवापराधाद् देवेन्द्र प्रमादाच्च शतक्रतो।  
@@ -1039,6 +1191,11 @@ _बृहस्पतिजीने कहा—_ देवराज इन्
 "Sauti continued, 'Indra, having heard these words, then spoke unto those that guarded the amrita, saying, 'A bird endued with great strength and energy has set his heart on taking away the amrita. I warn you beforehand so that he may not succeed in taking it away by force.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलशालिगळल्ले श्रेष्ठ आ पक्षियु सोमवन्नु तॆगॆदुकॊंडु होगलु समर्थनागिद्दानॆ. अवनिगॆ ऎल्ल असाध्यगळू साध्यवागुत्तवॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समर्थो बलिनां श्रेष्ठो हर्तुं सोमं विहंगमः।  
@@ -1068,6 +1225,11 @@ _बृहस्पतिजीने कहा—_ देवराज इन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “ई वचनवन्नु केळिद शक्रनु अमृत रक्षकरिगॆ हेळिदनु: “महा वीर बलशालि पक्षियोर्वनु सोमवन्नु अपहरिसलु निश्चयिसिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1101,6 +1263,11 @@ _उग्रश्रवाजी कहते हैं—_ बृहस्प
 Vrihaspati has told me that his strength is immeasurable.' And the gods hearing of it were amazed and took precautions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु बलात्कारवागि अदन्नु ऎत्तिकॊंडु होगबारदॆंदु नानु निमगॆ मॊदले चेताग्नियन्नु नीडुत्तिद्देनॆ. बृहस्पतिय मातिनंतॆ बलदल्लि अवन सरिसाटि यारू इल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युष्मान् सम्बोधयाम्येष यथा न स हरेद् बलात्।  
@@ -1124,6 +1291,11 @@ Vrihaspati has told me that his strength is immeasurable.' And the gods hearing 
 <details><summary>Ganguli</summary>
 
 And they stood surrounding the amrita and Indra also of great prowess, the wielder of the thunder, stood with them. And the gods wore curious breastplates of gold, of great value, and set with gems, and bright leathern armour of great toughness. And the mighty deities wielded various sharp-edged weapons of terrible shapes, countless in number, emitting, even all of them, sparks of fire with smoke.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई मातन्नु केळि विस्मितराद देवतॆगळु वज्रधारि शतक्रतु इंद्रन जॊतॆगूडि अमृतद सुत्तलू कावलु निंतरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1155,6 +1327,11 @@ And they stood surrounding the amrita and Indra also of great prowess, the wield
 <details><summary>Ganguli</summary>
 
 And they were also armed with many a discus and iron mace furnished with spikes, and trident, battle-axe, and various kinds of sharp-pointed missiles and polished swords and maces of terrible form, all befitting their respective bodies. And decked with celestial ornaments and resplendent with those bright arms, the gods waited there, their fears allayed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु मनसूसुव, बॆलॆबाळुव, कांचन मत्तु विचित्र वैढूर्यगळिंद तयारिसिद कवचगळन्नु धरिसिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1192,6 +1369,13 @@ And they were also armed with many a discus and iron mace furnished with spikes,
 And the gods, of incomparable strength, energy, and splendour, resolved to protect the amrita. Capable of splitting the towns of the Asuras, all displayed themselves in forms resplendent as the fire. And in consequence of the gods standing there, that (would be) battle-field, owing to hundreds of thousands of maces furnished with iron spikes, shone like another firmament illumined by the rays of the Sun.'"
 
 So ends the thirtieth section in the Astika Parva of the Adi Parva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सहस्र संख्यॆगळल्लिद्द अवरु मॊनचागि मसॆद अनेक घोररूपी आयुधगळन्नु धरिसिद्दरु.
+
+ऎल्लरू तम्म तम्म देहगळिगॆ तक्कंतॆ धूम-ज्वालॆगळन्नु हॊरचॆल्लुत्तिद्द चक्र, परिघ, त्रिशूल, परशु, विविध शक्ति, तीक्ष्ण करवालगळु मत्तु उग्र गदॆगळन्नु धरिसिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1237,6 +1421,11 @@ So ends the thirtieth section in the Astika Parva of the Adi Parva.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दिव्याभरण भूषित सुरगणवु शस्त्रगळ कांतियिंद बॆळगुत्ता निर्भयवागि अल्लि निंतितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैः शस्त्रैर्भानुमद्भिस्ते दिव्याभरणभूषिताः ।  
@@ -1258,6 +1447,11 @@ So ends the thirtieth section in the Astika Parva of the Adi Parva.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनुपम बलवीर्य तेजसरू, असुरपुरगळन्नु पुडिमाडबल्ल, ज्वालॆयंतॆ प्रकाशिसुत्तिरुव सुररॆल्लरू धृढमनस्करागि अमृतक्कॆ कावलु निंतरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1288,6 +1482,11 @@ So ends the thirtieth section in the Astika Parva of the Adi Parva.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नूरारु सहस्रारु परिघगळन्नु हिडिदु निंत सुररिंदागि आ समरभूमियु आकाशदल्लि सूर्यन बिसिलिनिंद सुडुत्तिरुव ऒलॆयंतॆ कंडुबंदितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति समरवरं सुराः स्थितास्ते  
@@ -1299,6 +1498,11 @@ So ends the thirtieth section in the Astika Parva of the Adi Parva.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार वे तेजस्वी देवता उस श्रेष्ठ समरके लिये तैयार खड़े थे। वह रणांगण लाखों परिघ आदि आयुधोंसे व्याप्त होकर सूर्यकी किरणोंद्वारा प्रकाशित एवं टूटकर गिरे हुए दूसरे आकाशके समान सुशोभित हो रहा था॥५२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वणि आस्तीकपर्वदल्लि सौपर्णदल्लि इप्पत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

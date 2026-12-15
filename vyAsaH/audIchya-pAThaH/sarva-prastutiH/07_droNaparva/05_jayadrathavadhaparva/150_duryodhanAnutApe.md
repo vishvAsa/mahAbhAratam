@@ -14,6 +14,11 @@ title_full = "150 व्याकुल हुए दुर्योधनका
 
 व्याकुल हुए दुर्योधनका खेद प्रकट करते हुए द्रोणाचार्यको उपालम्भ देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुर्योधननु अनुतापगॊंडु द्रोणनल्लि हेळिकॊंडिदुदु (1-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "150 व्याकुल हुए दुर्योधनका
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, Upon the fall, O king, of the ruler of the Sindhus, thy son Suyodhana, his face bedewed with tears, and himself filled with grief and breathing hot sighs like a snake whose fangs have been broken, that offender against the whole world, viz., thy son, experienced bitter affliction.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! सैंधवनु हतनागलु निन्न पुत्र सुयोधननु कण्णीरुतुंबि, बेसरद मुखदल्लि दीननू, शत्रुगळन्नु जयिसलु निरुत्साहियू आदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -123,6 +133,11 @@ Beholding that great terrible slaughter of his troops caused by Jishnu and Bhima
 And he came to think no warrior existed on the earth that could be compared with Arjuna. Neither Drona, nor the son of Radha, nor Aswatthaman, nor Kripa, O sire, is competent to stand before Arjuna when the latter is excited with wrath, And Suyodhana, said unto himself, 'Having vanquished in battle all the mighty car-warriors of my army, Partha slew the ruler of the Sindhus. None could resist him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुनन समनाद योधनु भुवियल्लिये इल्ल मत्तु मारिष! क्रुद्धनाद अवनन्नु ऎदुरिसि निल्लनु द्रोणनागली, राधेयनागली, अश्वत्थामनागली पर्याप्तरल्ल ऎंदु अवनु ऒप्पिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमन्यतार्जुनसमो न योद्धा भुवि विद्यते ॥ ४ ॥  
@@ -157,6 +172,11 @@ And he came to think no warrior existed on the earth that could be compared with
 This my vast host hath almost been exterminated by the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नन्न सर्व महारथरन्नू रणदल्लि सोलिसि सैंधवनन्नु संहरिसिदनु. रणदल्लि यारू अवनन्नु तडॆयलागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्जित्य हि रणे पार्थः सर्वान् मम महारथान्।  
@@ -180,6 +200,11 @@ This my vast host hath almost been exterminated by the Pandavas.
 <details><summary>Ganguli</summary>
 
 I think, there is no one that can protect my army, no, not even Purandara himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरवर ई महासेनॆयु सर्वथा नाशवागिहोयितु. साक्षात् पुरंदरने बंदरू इदन्नु रक्षिसलारनु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -207,6 +232,13 @@ I think, there is no one that can protect my army, no, not even Purandara himsel
 He, relying upon whom I have been engaged in this passage-at-arms in battle, alas, that Karna hath been defeated in battle and Jayadratha slain. That Karna relying upon whose energy I regarded Krishna as straw who came to sue me for peace, alas, that Karna hath been vanquished in battle.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारन्नु उपाश्रयिसि नानु ई संग्रामक्कॆ शस्त्रगळन्नु संग्रहिसलु प्रारंभिसिदॆनो अदे कर्णने रणदल्लि पराजितनागि जयद्रथनु हतनादनु!
+
+सभामध्यदल्लि पांडवरिगॆ क्रूरवागि मातनाडिद आ कर्णने रणदल्लि पराजितनागि जयद्रथनु हतनादनु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमुपाश्रित्य संग्रामे कृतः शस्त्रसमुद्यमः।  
@@ -226,6 +258,11 @@ He, relying upon whom I have been engaged in this passage-at-arms in battle, ala
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यार वीर्यवन्नु आश्रयिसि शांतियन्नु याचिसुत्तिद्द अच्युतनन्नु तृणक्कॆ समानवागि कंडॆनो आ कर्णने युद्धदल्लि पराजितनागिद्दानॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -252,6 +289,11 @@ He, relying upon whom I have been engaged in this passage-at-arms in battle, ala
 Grieving so within his heart, that offender against the whole world, O king, went to Drona, O bull of Bharata's race, for seeing him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! भरतर्षभ! हीगॆ बेसत्त मनस्सिनिंद निन्न मगनु सर्वलोकवन्नू तिरस्करिसि द्रोणनन्नु काणलु होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं क्लान्तमना राजन्नुपायाद् द्रोणमीक्षितुम्।  
@@ -275,6 +317,11 @@ Grieving so within his heart, that offender against the whole world, O king, wen
 <details><summary>Ganguli</summary>
 
 Repairing unto him, he informed Drona of that immense slaughter of the Kurus, the victory of his foes, and the dire calamity of the Dhartarashtras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवनिगॆ कुरुगळ महानाशवन्नू, शत्रुगळ विजयवन्नू, धार्तराष्ट्ररु शोकदल्लि मुळुगिरुवुदन्नू हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -307,6 +354,11 @@ Repairing unto him, he informed Drona of that immense slaughter of the Kurus, th
 And Suyodhana said, 'Behold, O preceptor, this immense slaughter of kings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “आचार्य! नायकनागि अभिषेकगॊंडु कदनवन्नाडिद नन्न पितामह शूर भीष्मनन्नु नोडिरि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य मूर्धाभिषिक्तानामाचार्य कदनं महत्।  
@@ -330,6 +382,11 @@ _दुर्योधन बोला—_ आचार्य! जिनके �
 <details><summary>Ganguli</summary>
 
 I came to battle, placing that grandsire of mine, viz., the heroic Bhishma, at our head. Having slain him, Sikhandin, his aspiration fulfilled, stayeth at the very van of all the troops, surrounded by all the Panchalas, covetous of another triumph.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु कॊंदु प्रलुब्धनाद ई शिखंडियु संपूर्ण मनस्कनागि ऎल्ल पांचालरॊंदिगॆ ऎदिरुनिंतु सेनॆगळन्नु नडॆसुत्तिद्दानॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -364,6 +421,13 @@ I came to battle, placing that grandsire of mine, viz., the heroic Bhishma, at o
 Another disciple of thine, viz., the invincible Savyasachin, having slain seven. Akshauhinis of troops hath despatched king Jayadratha to Yama's abode. How, O preceptor, shall I be freed from the debt I owe to those allies of mine who, desirous of victory to me and ever engaged in my good, have gone to Yama's abode?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतरवू कूड निम्म शिष्य दुर्धर्ष सव्यसाचियु एळु अक्षौहिणिगळन्नु संहरिसि, राजा जयद्रथनन्नु वधिसिदनु.
+
+नमगॆ विजयवन्नु बयसि यमसादनक्कॆ होद आ उपकारी सुहृदयर ऋणवन्नु हेगॆ तीरिसलि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपरश्चापि दुर्धर्षः शिष्यस्ते सव्यसाचिना।  
@@ -385,6 +449,11 @@ Another disciple of thine, viz., the invincible Savyasachin, having slain seven.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ननगागि ई वसुंधरॆयन्नु यारु बयसिद्दरो आ वसुधाधिपरे ई वसुधॆय ऐश्वर्यवन्नु तॊरॆदु वसुधॆय मेलॆ मलगिद्दारॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +480,11 @@ Another disciple of thine, viz., the invincible Savyasachin, having slain seven.
 Those lords of earth who had desired the sovereignty of the earth, are now lying on the earth, abandoning all their earthly prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मित्रर ई रीतिय विनाशवन्नॆसगि हेडियाद नानु सहस्र अश्वमेधगळन्नु माडियू नन्न ई पापवन्नु तॊळॆदु पुनीतनागलारॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहं कापुरुषः कृत्वा मित्राणां क्षयमीदृशम्।  
@@ -430,6 +504,11 @@ Those lords of earth who had desired the sovereignty of the earth, are now lying
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लुब्धनाद, पापियाद, मत्तु धर्मनाशकनाद ननगॆ विजयवन्नु बयसि होराडुत्तिद्दवरु यमलोकक्कॆ हॊरटुहोदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -461,6 +540,11 @@ Those lords of earth who had desired the sovereignty of the earth, are now lying
 Truly, I am a coward.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पतितनंतॆ नडॆदुकॊंडिरुव, सुहृदरिगॆ द्रोहवन्नॆसगिद ननगॆ पार्थिवसंसदियल्लि ई भूमियु एकॆ सीळिहोगि अवकाशमाडिकॊडुवुदिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं पतितवृत्तस्य पृथिवी सुहृदां द्रुहः।  
@@ -487,6 +571,11 @@ Truly, I am a coward.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजर मध्यॆ युद्धमाडुत्ता, अवन अंगगळु रक्तदिंद तोयुत्तिरलु पितामह भीष्मनु हतनागि मलगिदाग नानु अवनन्नु रक्षिसलु शक्तनागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽहं रुधिरसिक्ताङ्गं राज्ञां मध्ये पितामहम्।  
@@ -510,6 +599,11 @@ Truly, I am a coward.
 <details><summary>Ganguli</summary>
 
 Having caused such a slaughter of friends, I dare not think that I shall be sanctified by performing even a hundred horse-sacrifices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ दुर्धर्ष परलोकवन्नु जयिसिरुववनु ई अनार्यपुरुष, मित्रद्रोहि, अधार्मिक ननगॆ एनु हेळियानु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -539,6 +633,11 @@ I am covetous and sinful and a transgressor against righteousness. Through my ac
 Alas, what will the grandsire with blood-red eyes, that invincible hero who hath conquered the other world, tell me in the midst of the kings when he meets me? Behold that mighty bowman, Jalasandha, slain by Satyaki. That great car-warrior, that hero, came proudly to battle for my sake, prepared to lay down his life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ननगागि प्राणवन्नु त्यजिसि होराडिद महारथ शूर महेष्वास जलसंधनन्नु सात्यकियु संहरिसिदुदन्नु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जलसंधं महेष्वासं पश्य सात्यकिना हतम्।  
@@ -562,6 +661,11 @@ Alas, what will the grandsire with blood-red eyes, that invincible hero who hath
 <details><summary>Ganguli</summary>
 
 Beholding the ruler of the Kamvojas slain, as also Alamvusha and many other allies of mine, what object can I have for preserving my life? Those unretreating heroes who, fighting for my sake and struggling to the utmost of their powers to vanquish my foes, have laid down their lives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कांबोज, अलंबुस मत्तु इन्नू अनेक सुहृदयरु हतरादुदन्नु नोडि इंदु नानु बदुकिरुवुदर अर्थवेनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -591,6 +695,13 @@ Beholding the ruler of the Kamvojas slain, as also Alamvusha and many other alli
 I shall today, O scorcher of foes, exerting the utmost measure of my might, free myself from the debt that I owe them and gratify them with oblations of water by repairing to the Yamuna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न विजयक्कागि हितक्कागि पराङ्मुखरागदे परम शक्तियिंद प्रयत्नमाडिद शूररु हतरादरु.
+
+परंतप! इंदु हॊरटुहोगिरुव अवर ऋणवन्नु नानु शक्तियिंद यमुनॆय जलदिंद तर्पणगळन्नित्तु तीरिसिकॊळ्ळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यायच्छन्तो हताः शूरा मदर्थे येऽपराङ्‌मुखाः।  
@@ -618,6 +729,13 @@ I shall today, O scorcher of foes, exerting the utmost measure of my might, free
 <details><summary>Ganguli</summary>
 
 O foremost of all bearers of arms, I tell thee truly and swear by the good acts I have performed, by the prowess I possess and by my sons, that slaying all the Panchalas with the Pandavas, I shall obtain peace of mind, or slain by them in battle I shall repair to those regions whither those allies of mine have gone.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वशस्त्रधारिगळल्लि श्रेष्ठने! निनगॆ सत्यवादुदन्नु प्रतिज्ञॆमाडि हेळुत्तेनॆ. नन्न वीर्य मत्तु सुतर मेलॆ आणॆयिट्टु इष्टापूर्तियिंद शपथ माडुत्तेनॆ.
+
+रणदल्लि आ ऎल्ल पांचालरन्नू पांडवरॊंदिगॆ संहरिसि शांतियन्नु पडॆयुत्तेनॆ अथवा अवरु होगिरुव लोकगळिगॆ होगुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -676,6 +794,11 @@ O foremost of all bearers of arms, I tell thee truly and swear by the good acts 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाभुज! नन्नन्नु अनुसरिसिबंदवरु ईग ननगॆ सहायवन्नु माडलु बयसुत्तिल्ल. एकॆंदरॆ ईग अवरु नम्मन्नल्ल - पांडवरन्ने श्रेष्ठरॆंदु तिळिदिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हीदानीं सहाया मे परीप्सन्त्यनुपस्कृताः।  
@@ -701,6 +824,11 @@ O foremost of all bearers of arms, I tell thee truly and swear by the good acts 
 I shall certainly proceed thither whither those bulls among men, slain, while engaged in battle for my sake, by Arjuna have gone!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ सत्यसंध भीष्मनु संयुगदल्लि ताने तनगॆ मृत्युवन्नु तंदुकॊंडनु. नीवु निम्म प्रिय शिष्य धनंजयनिंदागि उपेक्षॆ माडुत्तिद्दीरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयं हि मृत्युर्विहितः सत्यसंधेन संयुगे।  
@@ -724,6 +852,11 @@ I shall certainly proceed thither whither those bulls among men, slain, while en
 <details><summary>Ganguli</summary>
 
 Our allies, seeing that they are not well-protected by us, no longer desire to stand by us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नमगॆ जयवन्नु बयसिदवरॆल्लरू ईग हतरागिबिट्टिद्दारॆ. आदरॆ सद्यदल्लि कर्णनल्लि मात्र ननगॆ जयवन्नु तरुव बयकॆयन्नु काणुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -753,6 +886,11 @@ O thou of mighty arms, they now regard the Pandavas to be preferable to ourselve
 Thyself, of sure aim, hast ordained our extermination in battle, for thou treatest Arjuna leniently, since he is thy disciple. It is for this that all those have been slain who had endeavoured to secure victory to us. It seems that only Karna now wishes us victory.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव मंदबुद्धियु मित्रनु हेगिद्दानॆंदु सरियागि तिळिदुकॊळ्ळदे मित्ररु माडुव कॆलसवन्नु अवनिगॆ वहिसिदरॆ अदु हाळागि होगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो हि मित्रमविज्ञाय याथातथ्येन मन्दधीः।  
@@ -776,6 +914,11 @@ Thyself, of sure aim, hast ordained our extermination in battle, for thou treate
 <details><summary>Ganguli</summary>
 
 The man of weak understanding who without duly examining another, accepteth him for a friend and engageth him in concerns that require friends for their accomplishment, is certain to suffer injury even so hath this affair of mine been managed by my best friend! I am exceedingly covetous, sinful, crooked-hearted, and characterised by avarice!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लुब्ध, पापि, कुटिल, धनलोभियाद नन्न कार्यगळू सुहृदयरॆंदु हेळिसिकॊळ्ळुववरिंद हीगॆये हाळागि होयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -809,6 +952,11 @@ The man of weak understanding who without duly examining another, accepteth him 
 Alas, king Jayadratha hath been slain, and Somadatta's son also of great energy, and the Abhishahas, the Surasenas, the Sivis, and the Vasatis!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जयद्रथ, वीर्यवान् सौमदत्ति, अभीषाहरु, शूरसेनरु, शिबिगळु मत्तु वसाहतरु हतरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतो जयद्रथश्चैव सौमदत्तिश्च वीर्यवान्।  
@@ -828,6 +976,11 @@ Alas, king Jayadratha hath been slain, and Somadatta's son also of great energy,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ननगागि संग्रामदल्लि होराडुत्ता आ पुरुषर्षभरु किरीटियिंद हतरागि ऎल्लिगॆ होगिरुवरो अल्लिगॆ नानू कूड इंदु होगुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -860,6 +1013,11 @@ Alas, king Jayadratha hath been slain, and Somadatta's son also of great energy,
 I shall go thither today whither those bulls among men, slain, while engaged in battle for my sake, by Arjuna, have gone. In the absence of those bulls among men, I have no need for life. O preceptor of the sons of Pandu, let me have thy permission in this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पुरुषर्षभरु इल्लदे नानु बदुकिरुवुदरल्लि अर्थविल्ल. पांडुपुत्रर आचार्यराद नीवु ननगॆ अनुमतियन्नु नीडबेकु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि मे जीवितेनार्थस्तानृते पुरुषर्षभान्।  
@@ -869,6 +1027,11 @@ I shall go thither today whither those bulls among men, slain, while engaged in 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उन पुरुषरत्न मित्रोंके बिना अब मेरे जीवित रहनेका कोई प्रयोजन नहीं है। आप हम पाण्डुपुत्रोंके आचार्य हैं, अतः मुझे जानेकी आज्ञा दें॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि जयद्रथवध पर्वदल्लि दुर्योधनानुताप ऎन्नुव नूराइप्पत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

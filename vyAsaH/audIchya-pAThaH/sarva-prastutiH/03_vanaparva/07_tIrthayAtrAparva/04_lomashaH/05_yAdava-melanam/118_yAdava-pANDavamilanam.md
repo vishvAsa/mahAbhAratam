@@ -14,6 +14,11 @@ title_full = "118 युधिष्ठिरका विभिन्न ती
 
 युधिष्ठिरका विभिन्न तीर्थोंमें होते हुए प्रभासक्षेत्रमें पहुँचकर तपस्यामें प्रवृत्त होना और यादवोंका पाण्डवोंसे मिलना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तीर्थयात्रॆयन्नु मुंदुवरॆसि युधिष्ठिरनु प्रभासक्षेत्रक्कॆ बंदुदु (1-15). राम-जनार्दनरु मत्तु इतर वृष्णिगळु पांडवर कष्टवन्नु नोडि दुःखिसिदुदु (16-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "118 युधिष्ठिरका विभिन्न ती
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "The magnanimous monarch pursued his journey, and at different spots on the shore of the sea visited the various bathing places, all sacred and pleasant and frequented by men of the sacerdotal caste.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! आ महानुभाव राजनु मुंदुवरॆदु ऎल्ल विप्ररिंदॊडगूडि ऒंदॊंदागि सागरतीरदल्लि पुण्य मत्तु रम्य तीर्थगळन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And O son of Parikshit! He in proper form took his bath in them together with his younger brothers and then went to an excellent river, the holiest of all. There also the magnanimous king, took his plunge, and offered libations to his forefathers and the gods, and distributed riches to the leaders of the twice-born class.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पारिक्षित! पार्थिवर मग-मॊम्मगनाद आ पांडुपुत्रनु अनुजरॊंदिगॆ अवुगळल्लि विनीतनागि स्नानमाडि पुण्यतम प्रशस्त समुद्रगॆगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वृत्तवांस्तेषु कृताभिषेकः  
@@ -104,6 +119,11 @@ And O son of Parikshit! He in proper form took his bath in them together with hi
 Then he went to the Godavari, a river that falls directly into the sea. There he was freed from his sins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लियू कूड महानुभावनु स्नानमाडि पितृगळिगॆ देवतॆगळिगॆ तर्पणवन्नित्तु, ब्राह्मण प्रमुखरिगॆ धनवन्नु हंचि, सागरवन्नु सेरुव गोदावरिगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रापि चाप्लुत्य महानुभावः  
@@ -131,6 +151,11 @@ Then he went to the Godavari, a river that falls directly into the sea. There he
 <details><summary>Ganguli</summary>
 
 And he reached the sea in the Dravida land, and visited the holy spot passing under Agastya's name, which was exceedingly sacred and exceptionally pure.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग राजन्! द्रविडदल्लि पापविरहितनागि समुद्रवन्नु सेरि लोकपुण्यक पवित्रपुण्य अगस्त्यतीर्थ, नारीतीर्थ मत्तु इतर तीर्थगळन्नु वीरनु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -174,6 +199,13 @@ And he reached the sea in the Dravida land, and visited the holy spot passing un
 And the valiant king visited the feminine sacred spots. Here he listened to the story of that well-known feat which was achieved by Arjuna, chief of all wielders of the bow, and which was beyond the power of human beings to perform. And here he was praised by the highest members of the saintly class, and the son of Pandu experienced the greatest delight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि अग्रधनुर्धर अर्जुननन पौरसाहस कर्मगळ कुरितु केळिदनु. परम ऋषिगळ गुंपुगळु अवनन्नु गौरविसलु पांडुसुतनु परम संतोषवन्नु हॊंदिदनु.
+
+आ तीर्थगळल्लि कृष्णॆय सहित मत्तु तम्मंदिरॊडनॆ अंगांगगळन्नु तॊळॆदु, अर्जुनन विक्रमक्कॆ गौरविसि, महीपाल पतियु पृथ्वियल्लि रमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रार्जुनस्याग्र्यधनुर्धरस्य  
@@ -207,6 +239,11 @@ And the valiant king visited the feminine sacred spots. Here he listened to the 
 And, O protector of the earth! the ruler of the world, accompanied by Krishnâ bathed in those holy spots, and speaking of Arjuna's valour in laudatory terms delightfully spent his time in the place. Then he gave away thousands of cows at those holy spots on the coast of the sea;
 
 and with his brothers narrated well pleased how Arjuna had made a gift of kine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननन्नु तम्मंदिरॊडनॆ प्रशंसिसुत्ता आ उत्तम नदी तीर्थगळल्लि सहस्रारु गोवुगळन्नु दानवन्नागित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -254,6 +291,11 @@ and with his brothers narrated well pleased how Arjuna had made a gift of kine.
 And he, O king! visited one by one those holy places on the coast of the sea and many other sacred spots, and thus fulfilled his heart's desire, till he came to the holiest of all known by the name of Suparaka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! सागरतीरदल्लि आ पुण्य तीर्थगळिगू इन्नू इतर बहळ तीर्थगळिगू होगि क्रमेणवागि आ परिपूर्णकामनु पुण्यतम शूर्पारकवन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तानि तीर्थानि च सागरस्य  
@@ -281,6 +323,11 @@ And he, O king! visited one by one those holy places on the coast of the sea and
 <details><summary>Ganguli</summary>
 
 Then having crossed a certain tract on the coast of the sea, he reached a forest celebrated on earth. There the deities had practised asceticism in former days, and likewise virtuous rulers of men had performed sacrificial rites.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सागरतीरदल्लि कॆलवु प्रदेशगळन्नु दाटि भूमियल्लिये ख्यात, हिंदॆ देवतॆगळु तपस्सन्नु तपिसिद, नरेंद्रररिगॆ इष्टवाद पुण्यतम वनद बळिबंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -321,6 +368,11 @@ Then having crossed a certain tract on the coast of the sea, he reached a forest
 <details><summary>Ganguli</summary>
 
 There he, possessed of long and lusty arms, beheld the celebrated altar of Richika's son, who was the foremost of all wielders of the bow. And the altar was girt round by hosts of ascetics, and was fit to be worshipped by persons of a virtuous life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अनंतर आ वसुधाधिप राजनु वसुगळ, मरुद्गणगळ, हागॆये अश्विनियर, वैवस्वत, आदित्य, कुबेरन, इंद्र, विष्णु, विभु सवितुविन, भग, चंद्र मत्तु दिवाकरन, अपांपति, मत्तु साध्यगणद, धातृ, पितृगळ, मत्तु गणगळॊंदिगॆ महात्म रुद्रन, सरस्वतिय, सिद्धगणगळ, पूष्णन, मत्तु इतर अमरर पुण्य, अवरिगॆ प्रियवाद सुमनोहर तीर्थगळन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -397,6 +449,11 @@ Then the king beheld the holy and delightful shrines of all the gods and of the 
 And in those shrines the king observed various fasts, and gave away large quantities of gems. He plunged his body in all the holy spots, and then came again to Surparaka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि उपवासदिंदिद्दु विविध रत्नगळन्नु महाधनगळन्नु दानवन्नागित्तु ऎल्ल तीर्थगळल्लि स्नानमाडि पुनः शूर्पारकक्कॆ बंदनु,
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषूपवासान् विबुधानुपोष्य  
@@ -425,6 +482,11 @@ And in those shrines the king observed various fasts, and gave away large quanti
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सागर तीरदल्लिरुव आ ऎल्ल तीर्थगळिगू होगि, तन्न तम्मंदिरॊडनॆ पुनः प्रयाणमाडि ब्राह्मणरु सागरदिंद पडॆद भूमि प्रभास तीर्थक्कॆ बंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -466,6 +528,11 @@ And in those shrines the king observed various fasts, and gave away large quanti
 And he by the same landing-place of the sea again proceeded with his uterine brothers and came over to the holy spot Prabhasa, whereof fame hath been spread by mighty Brahmanas throughout the world. There he, possessed of a pair of large red eyes, washed himself with all his younger brothers, and offered libations to the forefathers and the celestial hosts; and so did Krishna and all those Brahmanas together with Lomasa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अगलवाद कॆंपुकण्णुगळुळ्ळ अवनु अल्लि अनुजरु मत्तु कृष्णॆयॊंदिगॆ, लोमश मत्तु विप्ररॊंदिगॆ पितृ-देवगणगळिगॆ तर्पणवन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राभिषिक्तः पृथुलोहिताक्षः  
@@ -495,6 +562,11 @@ And he by the same landing-place of the sea again proceeded with his uterine bro
 For twelve days he subsisted upon air and water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मभृतरल्लि श्रेष्ठनाद अवनु हन्नॆरडु दिनगळु केवल नीरु-गाळियन्नु सेविसिकॊंडिद्दु प्रातः मत्तु संध्याकालगळल्लि स्नानमाडि, सुत्तलू अग्नियन्नु उरियिसिकॊंडु तपस्सन्नु तपिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स द्वादशाहं जलवायुभक्षः  
@@ -518,6 +590,11 @@ For twelve days he subsisted upon air and water.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु उग्रतपस्सिनल्लि निरतनागिद्दानॆंदु राम-जनार्दरनु केळिदरु. अवरिब्बरू ऎल्ल वृष्णिप्रमुखरु मत्तु सैन्यदॊंदिगॆ अजमीढ युधिष्ठिरनल्लिगॆ बंदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -548,6 +625,11 @@ For twelve days he subsisted upon air and water.
 And he performed ablutions for days and nights and surrounded himself with fires kindled on all sides.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वृष्णिगळु नॆलद मेलॆ मलगुत्तिद्द, अंगागगळल्लि धूळु तुंबिसिकॊंडिद्द पांडुसुतरन्नु नोडि मत्तु इवुगळिगॆ अर्हळल्लद द्रौपदियन्नू नोडि बहळ दुःखितरागि आर्तनादमाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वृष्णयः पाण्डुसुतान् समीक्ष्य  
@@ -571,6 +653,11 @@ And he performed ablutions for days and nights and surrounded himself with fires
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ अदीनसत्वरु राम, जनार्दन, कृष्णन मग सांब, शिनिय मॊम्मग मत्तु इतर वृष्णिगळ बळि बंदु यथाधर्मवागि पूजिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -606,6 +693,11 @@ And he performed ablutions for days and nights and surrounded himself with fires
 Thus that greatest of all virtuous men engaged himself in asceticism. While he was acting thus, information reached both Valarama and Krishna that the king was practising penances of a most austere form and these two leaders of the entire Vrishni tribe accompanied with troops came to Yudhishthira of Ajamidha's race. And when the Vrishnis beheld that the sons of Pandu lay down on the ground, their bodies besmeared all over with dirt and when they beheld the daughter of Drupada in a sad state, their grief was great and they could not refrain from breaking out in loud lamentations. Then the king, whose courage was such that misfortune never could cast him down, cordially met Rama and Krishna and Samva, Krishna's son, and the grand-son of Sini and other Vrishnis, and paid honour to them in a suitable form.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवरॆल्लरू कूड पार्थरन्नु प्रतिपूजिसिदरु. हागॆये पांडुसुतरिंद सत्कृतरादरु. इंद्रनन्नु देवगणगळु हेगो हागॆ अवरु युधिष्ठिरनन्नु सुत्तुवरॆदु कुळितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते चापि सर्वान् प्रतिपूज्य पार्थां-  
@@ -637,6 +729,11 @@ And they also in return paid honour to all the sons of Pritha, and were similarl
 And they seated themselves round about Yudhishthira, as round Indra, O king! are seated the celestial hosts. And highly pleased, he recounted to them all the machinations of his adversaries, and how also he had resided in the forest, and how Arjuna had gone to Indra's abode in order to learn the science of arms--all this he related with a gladdened heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ परमप्रतीतनु अवरिगॆ मत्तु कृष्णनिगॆ तन्न शत्रुगळ ऎल्ल नडतॆगळ कुरितु, मत्तु वनदल्लि वासिसुत्तिरुवुदर कुरितु, इंद्रन मग पार्थनु अस्त्रगळिगागि इंद्रनल्लिगॆ होगिद्दुदर कुरितु वरदिमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां स सर्वं चरितं परेषां  
@@ -666,6 +763,11 @@ And they seated themselves round about Yudhishthira, as round Indra, O king! are
 And they were happy to learn all this news from him; but when they saw the Pandavas so exceedingly lean, the majestic and magnanimous Vrishnis could not forbear shedding tears, which spontaneously gushed from their eyes on account of the agony they felt."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन मातुगळन्नु प्रतीतरागि केळि, अवरु कृषरागिद्दुदन्नु नोडि आ महानुभाव दाशार्हर कण्णुगळिंद जनिसिद दुःखद कण्णीरु हरियितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा तु ते तस्य वचः प्रतीता-  
@@ -677,6 +779,11 @@ And they were happy to learn all this news from him; but when they saw the Panda
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरका यह वचन सुनकर उन्हें कुछ सान्त्वना मिली। परंतु पाण्डवोंको अत्यन्त दुर्बल देखकर वे परम पूजनीय महानुभाव यादव वीर दुःख और वेदनासे पीड़ित हो आँसू बहाने लगे॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि प्रभासदल्लि यादवपांडवसमागमदल्लि नूराहदिनॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

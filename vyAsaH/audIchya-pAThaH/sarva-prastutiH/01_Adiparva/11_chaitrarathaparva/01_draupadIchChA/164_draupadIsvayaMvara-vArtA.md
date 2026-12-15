@@ -19,6 +19,11 @@ title_full = "164 पाण्डवोंका एक ब्राह्मण
 
 पाण्डवोंका एक ब्राह्मणसे विचित्र कथाएँ सुनना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+एकचक्रनगरक्कॆ बंदिद्द ब्राह्मणनोर्वनु विचित्र कथॆगळन्नु हेळुत्ता द्रौपदि-धृष्टद्युम्नर जननद कथॆयन्नु प्रारंभिसुवुदु (1-12).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -39,6 +44,11 @@ title_full = "164 पाण्डवोंका एक ब्राह्मण
 (Chaitraratha Parva)
 
 After this citizens returned to their respective houses and the Pandavas continued to dwell at Ekachakra as before.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “ब्रह्मन्! आ पुरुषव्याघ्र पांडवरु बक राक्षसनन्नु कॊंद नंतर एनु माडिदरु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -78,6 +88,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! पुर�
 "Vaisampayana said, 'The Pandavas, O king, after slaying the Rakshasa Vaka, continued to dwell in the abode of that Brahmana, employed in the study of the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! बकराक्षसनन्नु कॊंद बळिक अवरु आ ब्राह्मणन मनॆयल्लिये श्रेष्ठ ब्रह्माध्ययन निरतरागि वासिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रैव न्यवसन् राजन् निहत्य बकराक्षसम्।  
@@ -102,6 +117,11 @@ _वैशम्पायनजीने कहा—_ राजन्! बक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवु दिनगळ नंतर संशितव्रत ब्राह्मणनोर्वनु आश्रय हुडुकिकॊंडु आ ब्राह्मणन मनॆगॆ बंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -137,6 +157,11 @@ _वैशम्पायनजीने कहा—_ राजन्! बक�
 <details><summary>Ganguli</summary>
 
 Within a few days there came a Brahmana of rigid vows unto the abode of their host to take up his quarters there. Their host, that bull among Brahmanas, ever hospitable unto all guests, worshipping the newly-arrived Brahmana with due ceremonies, gave him quarters in his own abode.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सदा सर्व अतिथिव्रत आ विद्वान् विप्रर्षभनु अवनन्नु आह्वानिसि चॆन्नागि सत्करिसि आश्रयवन्नित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -175,6 +200,11 @@ Within a few days there came a Brahmana of rigid vows unto the abode of their ho
 Then those bulls among men, the Pandavas, with their mother Kunti, solicited the new lodger to narrate to them his interesting experiences.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कुंतिय सहित नरर्षभ सर्व पांडवरू कथॆगळन्नु हेळुवुदरल्लि कुशलनागिद्द आ विप्रनन्नु सुत्तुवरॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते पाण्डवाः सर्वे सह कुन्त्या नरर्षभाः।  
@@ -194,6 +224,11 @@ Then those bulls among men, the Pandavas, with their mother Kunti, solicited the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु अवरिगॆ विविध देश-तीर्थ, विविध राजर, मत्तु विविध पुरगळ आश्चर्यकर कथॆगळन्नु हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -218,6 +253,11 @@ Then those bulls among men, the Pandavas, with their mother Kunti, solicited the
 <details><summary>Ganguli</summary>
 
 The Brahmana spake to them of various countries and shrines and (holy) rivers, of kings and many wonderful provinces and cities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! आ विप्रनु कथॆगळ अंत्यदल्लि पांचालदेशदल्लि नडॆयुव याज्ञसेनिय अद्भुत स्वयंवर, धृष्टध्युम्नन उत्पत्ति, शिखंडिय उत्पत्ति, दृपदन महामखदल्लि अयोनिजॆ कृष्णॆय जनन - इवुगळ कुरितु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -270,6 +310,11 @@ And after this narration was over, that Brahmana, O Janamejaya, also spoke of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि नडॆदिद्द आ अद्भुत घटनॆगळन्नु केळिद आ पुरुषर्षभरु कथॆयन्नु विस्तारवागि हेळबेकॆंदु महात्मनिगॆ केळिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदद्भुततमं श्रुत्वा लोके तस्य महात्मनः।  
@@ -300,6 +345,11 @@ And after this narration was over, that Brahmana, O Janamejaya, also spoke of th
 "Then those bulls among men, the Pandavas, hearing of these extraordinary facts regarding that illustrious monarch (Drupada), and desiring to know the details thereof, asked the Brahmana, after his narration was concluded, to satisfy their curiosity. The Pandavas said, 'How, O Brahmana, did the birth of Dhrishtadyumna the son of Drupada, take place from the (sacrificial) fire? How also did the extraordinary birth of Krishna take place from the centre of the sacrificial platform? How also did Drupada's son learn all weapons from the great bowman Drona? And, O Brahmana, how and for whom and for what reason was the friendship between Drona and Drupada broken off?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“वेदिमध्यद पावकनिंद द्रुपदपुत्र धृष्टध्युम्नन मत्तु कृष्णॆय अद्भुत जन्मवु हेगॆ आयितु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं द्रुपदपुत्रस्य धृष्टद्युम्नस्य पावकात्।  
@@ -319,6 +369,11 @@ _पाण्डव बोले—_ द्रुपदपुत्र धृष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हेगॆ आ महेष्वासनु द्रोणनिंद सर्व अण्यस्त्रगळन्नु कलितुकॊंडनु? मत्तु प्रियसखरागिद्द अवरीर्वरल्लि भिन्नत्ववु हेगॆ उंटायितु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -355,6 +410,11 @@ _पाण्डव बोले—_ द्रुपदपुत्र धृष
 "Vaisampayana continued, 'Thus questioned, O monarch, by those bulls among men, the Brahmana narrated all the particulars about the birth of Draupadi.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई रीति पुरुषर्षभरु ऒत्तायिसलागि आ विप्रनु द्रौपदिय हुट्टिन कथॆयन्नु संपूर्णवागि हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तैश्चोदितो राजन् स विप्रः पुरुषर्षभैः।  
@@ -364,6 +424,11 @@ _पाण्डव बोले—_ द्रुपदपुत्र धृष
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ राजन्! पुरुषशिरोमणि पाण्डवोंके इस प्रकार पूछनेपर आगन्तुक ब्राह्मणने उस समय द्रौपदीकी उत्पत्तिका सारा वृत्तान्त सुनाना आरम्भ किया॥१२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि चैत्रपर्वदल्लि द्रौपदीसंभवदल्लि नूराऐवत्त्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

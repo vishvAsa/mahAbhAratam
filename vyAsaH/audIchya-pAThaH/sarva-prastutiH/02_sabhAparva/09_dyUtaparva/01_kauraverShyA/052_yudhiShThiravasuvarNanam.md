@@ -24,6 +24,11 @@ title_full = "052 युधिष्ठिरको भेंटमें मि
 
 युधिष्ठिरको भेंटमें मिली हुई वस्तुओंका दुर्योधनद्वारा वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भूमिपालरु पांडवरिगागि तंद मुख्य ऐश्वर्यगळ वर्णनॆयन्नु दुर्योधननु मुंदुवरिसिदुदु (1-42).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "052 युधिष्ठिरको भेंटमें मि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “अनघ! यज्ञार्थवागि राजरु तंदिद्द विविध महा धनसंचयवन्नु हेळुत्तेनॆ. केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -78,6 +88,11 @@ _दुर्योधन बोला—_ अनघ! राजाओंद्�
 <details><summary>Ganguli</summary>
 
 Duryodhana said,--'O sinless one, listen to me as I describe that large mass of wealth consisting of various kinds of tribute presented unto Yudhishthira by the kings of the earth. They that dwell by the side of the river Sailoda flowing between the mountains of Mer and Mandara and enjoy the delicious shade of topes of the Kichaka bamboo, viz., the Khashas, Ekasanas, the Arhas, the Pradaras, the Dirghavenus, the Paradas, the Kulindas, the Tanganas, and the other Tanganas, brought as tribute heaps of gold measured in dronas (jars) and raised from underneath the earth by ants and therefore called after these creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मेरु मत्तु मंदरगळ मध्यॆ शैलोद नदी तीरदल्लि बिदिरु मत्तु कब्बुगळ नॆरळिनल्लि वासिसुव खश, एकाशन, ज्योह, प्रदर, दीर्घवेन, पशुप, कुणिंद, तंगण, परतंगण मॊदराद राजरुगळु, पिपीलक इरुवॆगळु नीडुव पिपीलिक ऎंब हॆसरिन चिन्नवन्नु पात्रॆगळल्लि तुंबिसि राशिगट्टलॆ तंदिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -121,6 +136,11 @@ Duryodhana said,--'O sinless one, listen to me as I describe that large mass of 
 <details><summary>Ganguli</summary>
 
 The mountain tribes endued with great strength having brought as tribute numerous Chamaras (long brushes) soft and black and others white as moon-beam and sweet honey extracted from the flowers growing on the Himavat as also from the Mishali champaka and garlands of flowers brought from the region of the northern Kurus, and diverse kinds of plants from the north even from Kailasa, waited with their heads bent down at the gate of king Yudhishthira, being refused permission to enter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कप्पु मत्तु बिळिय चुक्कॆगळ शशिप्रभॆय चामरगळु, हिमालयद पुष्पगळिंद तयाराद जेनुतुप्प, उत्तर कुरुविनिंद बंद सुगंधयुक्त नीरु, उत्तर कैलासदिंद महाशक्तियुळ्ळ औषधगळु इवॆल्लवन्नू काणिकॆयागि तंद पार्वतीयरु अजातशत्रु नृपतिय द्वारदल्लि प्रवेश दॊरॆयदे निंतिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -167,6 +187,11 @@ The mountain tribes endued with great strength having brought as tribute numerou
 <details><summary>Ganguli</summary>
 
 I also beheld there numberless chiefs of the Kiratas armed with cruel weapons and ever engaged in cruel deeds, eating of fruits and roots and attired in skins and living on the northern slopes of the Himavat and on the mountain from behind which the sun rises and in the region of Karusha on the sea-coast and on both sides of the Lohitya mountains.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! हिमालय मत्तु सूर्योदयगिरिय इन्नॊंदु कडॆय नृपरु, वारिषेण समुद्रद कॊनॆयल्लिरुववरु, लोहित्यद बळि इरुव फलमूलगळन्नु सेविसुव चर्मगळन्नु धरिसिद किरातरु गंध, अगरु मत्तु कालीयक तुंडुगळ हॊरॆगळन्नु, चर्म, रत्न, सुवर्ण मत्तु सुगंधगळ राशिगळु, सुंदर कैरात दासियरु, दूरदल्लि जनिसिद रमणीय मृगपक्षिगळु, पर्वतगळल्लि दॊरॆयुव सुंदर हिरण्यगळु - इवॆल्लवन्नू तंदु प्रवेश दॊरॆयदे द्वारदल्लिये निंतिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -259,6 +284,11 @@ And, O king, having brought with them as tribute loads upon loads of sandal and 
 The Kairatas, the Daradas, the Darvas, the Suras, the Vaiamakas, the Audumvaras, the Durvibhagas, the Kumaras, the Paradas along with the Vahlikas, the Kashmiras, the Ghorakas, the Hansakayanas, the Sivis, the Trigartas, the Yauddheyas, the ruler of Madras and the Kaikeyas, the Amvashtas, the Kaukuras, the Tarkshyas, the Vastrapas along with the Palhavas, the Vashatayas, the Mauleyas along with the Kshudrakas, and the Malavas, the Paundrayas, the Kukkuras, the Sakas, the Angas, the Vangas, the Punras, the Sanavatyas, and the Gayas--these good and well-born Kshatriyas distributed into regular clans and trained to the use of arms, brought tribute unto king Yudhishthira by hundreds and thousands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! कायव्य, दरद, दर्व, शूर, वैयमक, औदुंबर, दुर्विभाग, पौरक, हंसकायन, शिबि, त्रिगर्त, यौधेय, मद्र, केकय राजरुगळु; अंबष्ठ, कौकुर, तार्क्ष्य, वस्त्रप, फह्लव, वसत, मौलेय, क्षद्रकमाल, शौंडिक, कुंकुर, शक, अंग, वंग, पुंड्र, शानवत्य, गय, सुजत, श्रेणिमंत, मत्तु ऎल्ल श्रेय शस्त्रपाणि क्षत्रियरु अजातशत्रुविगॆ नूरारु तरहद संपत्तन्नु तंदॊप्पिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कैराता दरदा दर्वाः शूरा वै यमकास्तथा।  
@@ -311,6 +341,13 @@ And the Vangas, the Kalingas, the Magadhas, the Tamraliptas, the Supundrakas, th
 Then the kings of those nations each gave a thousand elephants furnished with tusks like unto the shafts of ploughs and decked with girdles made of gold, and covered with fine blankets and therefore, resembling the lotus in hue. And they were all darkish as rocks and always musty, and procured from the sides of the Kamyaka lake, and covered with defensive armour. And they were also exceedingly patient and of the best breed. And having made these presents, those kings were permitted to enter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वंग, कलिंग, ताम्रलिप्त मत्तु पुंड्रकरु कौशिक नदियल्लि दॊरॆयुव दुकूल मत्तु रेष्मॆय वस्त्रगळन्नु तंदरु.
+
+आग अल्लिद्द द्वारपालकरु राजशासनदंतॆ “नीवु ऒळ्ळॆय प्रमाणदल्लि कप्प काणिकॆगळन्नु तरलिल्लवादरॆ निमगॆ द्वारदल्लि प्रवेश दॊरॆयदु” ऎंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वङ्गाः कलिङ्गा मगधास्ताम्रलिप्ताः सपुण्ड्रकाः।  
@@ -348,6 +385,11 @@ Then the kings of those nations each gave a thousand elephants furnished with tu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒब्बॊब्बरू ऒंदॊंदु साविर हेमकक्षगळन्नु हॊंदिद्द, पद्मवर्णद बट्टॆगळन्नु हॊदिसल्पट्ट पर्वतगळंथह नित्यवू मदिसिरुव काम्यक सरोवरदल्लि जनिसिद, कवचगळिंद आवृत, क्षमावंत, ऒळ्ळॆय जातिय उद्द दंतगळ आनॆगळॊंदिगॆ द्वारवन्नु प्रवेशिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -389,6 +431,11 @@ Then the kings of those nations each gave a thousand elephants furnished with tu
 O king, these and many others, coming from various regions, and numberless other illustrious kings, brought jewels and gems unto this sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवरु मत्तु इन्नितर बहळष्टु गणगळु दिक्कुदिक्कुगळिंद सेरिद्दरु मत्तु आ महात्मरु रत्नगळन्नु नीडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते चान्ये च बहवो गणा दिग्भ्यः समागताः।  
@@ -418,6 +465,11 @@ O king, these and many others, coming from various regions, and numberless other
 <details><summary>Ganguli</summary>
 
 And Chitraratha, also the king of Gandharvas, the friend of Indra, gave four hundred horses gifted with the speed of the wind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजा चित्ररथनॆंब हॆसरिन वासवानुग गंधर्वनु माविन तळिरिन बण्णद ऒंदु नूरु हेममालिन कुदुरॆगळन्नु नीडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -476,6 +528,11 @@ And the Gandharva Tumvuru gladly gave a hundred horses of the colour of mango le
 And, O thou of the Kuru race, the celebrated king of the Mlechcha tribe, called the Sukaras, gave many hundreds of excellent elephants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! कौरव्य! शूकरर राज कृतियु अनेक नूरु गजरत्नगळन्नु उडुगॊरॆयन्नागित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृती राजा च कौरव्य शूकराणां विशाम्पते।  
@@ -512,6 +569,11 @@ And, O thou of the Kuru race, the celebrated king of the Mlechcha tribe, called 
 And Virata, the king of Matsya, gave as tribute two thousand elephants decked in gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मत्स्य विराटनु काणिकॆयागि ऎरडुसाविर हेममालिनि मत्त कुंजरगळन्नु तंदॊप्पिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विराटेन तु मत्स्येन बल्यर्थं हेममालिनाम्।  
@@ -537,6 +599,11 @@ And Virata, the king of Matsya, gave as tribute two thousand elephants decked in
 <details><summary>Ganguli</summary>
 
 And king Vasudana from the kingdom of Pansu presented unto the son of Pandu six and twenty elephants and two thousand horses. O king, all decked in gold and endued with speed and strength and in full vigour of youth, and diverse other kinds of wealth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! पांडुराष्ट्रद राज वसुदाननु इप्पत्तारु आनॆगळन्नु, ऎरडु सहस्र वेग मत्तु सत्वयुत, कांचनमालिन बॆळॆद अश्वगळन्नु काणिकॆयागि तंदु पांडवनिगॆ ऒप्पिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -574,6 +641,11 @@ And king Vasudana from the kingdom of Pansu presented unto the son of Pandu six 
 <details><summary>Ganguli</summary>
 
 And Yajnasena presented unto the sons of Pandu for the sacrifice, fourteen thousand serving-girls and ten thousand serving-men with their wives, many hundreds of excellent elephants, six and twenty cars with elephants yoked unto them, and also his whole kingdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! याज्ञसेननु हदिनाल्कु साविर दासियरन्नु, हत्तु साविर मदुवॆयागिरुव दासरन्नु नीडिदनु. महाराज! इप्पत्तारु गजयुक्त रथगळन्नु मत्तु इडी राज्यवन्ने पार्थन यज्ञार्थवागि निवेदिसिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -734,6 +806,11 @@ And the Kings of Chola and Pandya, though they brought numberless jars of gold f
 And the king of the Singhalas gave those best of sea-born gems called the lapis lazuli, and heaps of pearls also, and hundreds of coverlets for elephants. And numberless dark-coloured men with the ends of their, eyes red as copper, attired in clothes decked with gems, waited at the gate with those presents.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सिंहळरु समुद्रसारदल्लिद्द वैडूर्य, मुत्तु, शंख, गजशालॆगळ सहित नूरारु आनॆगळन्नु उडुगॊरॆयन्नागित्तरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुद्रसारं वैदूर्यं मुक्तासङ्घांस्तथैव च ॥ ३५ ॥  
@@ -770,6 +847,11 @@ And the king of the Singhalas gave those best of sea-born gems called the lapis 
 <details><summary>Ganguli</summary>
 
 And numberless Brahmanas and Kshatriyas who had been vanquished, and Vaisyas and serving Sudras, from love of Yudhishthira, brought tribute unto the son of Pandu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मणिगळिंदलंकृत वस्त्रगळन्नु धरिसिद्द कॆंपु कण्णु मत्तु कप्पु बण्णदवरु ऎल्लरू सेरि हलवारु उडुगॊरॆगळन्नु हिडिदुकॊंडु बंदवरु द्वारदल्लि कायुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -810,6 +892,11 @@ And numberless Brahmanas and Kshatriyas who had been vanquished, and Vaisyas and
 <details><summary>Ganguli</summary>
 
 And even all the Mlechchas, from love and respect, came unto Yudhishthira.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरु प्रीतियिंद, सोलन्ननुभविसिद्दुदक्कागि क्षत्रियरु, शुश्रूषॆगॊळ्ळुववरॆंदु वैश्य शूद्ररु उडुगॊरॆगळन्नु तॆगॆदुकॊंडु बंदरु. युधिष्ठिरनल्लिगॆ प्रीतियिंद उडुगॊरॆगळन्नु तॆगॆदुकॊंडु सर्व म्लेच्छरू, सर्ववर्णदवरू, आदि मद्यांत जातियवरू, नानादेशगळिंद, नाना जातिबिरादरिगळिंद, बंदिद्दरु. पूर्ण लोकवे युधिष्ठिरन मनॆयल्लि प्रतिनिधिसल्पट्टित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -871,6 +958,13 @@ And even all the Mlechchas, from love and respect, came unto Yudhishthira.
 And all orders of men, good, indifferent and low, belonging to numberless races, coming from diverse lands made Yudhishthira's habitation the epitome of the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग हेळिद्द हेळदे इद्द बहळष्टु उडुगॊरॆगळन्नु राजरुगळु नन्न शत्रुविगॆ नीडिदुदन्नु नोडि दुःखदिंद इंदे मरणबरलि ऎंदॆनिसुत्तिदॆ.
+
+भारत! पांडव युधिष्ठिरन पक्व मत्तु तरकारिगळन्ने अवलंबिसि ऎष्टु जनरिद्दरु ऎन्नुवुदन्नु हेळुत्तेनॆ:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उच्चावचानुपग्राहान् राजभिः प्रापितान् बहून् ॥ ४० ॥  
@@ -906,6 +1000,11 @@ And all orders of men, good, indifferent and low, belonging to numberless races,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लॆक्कक्के सिगद मूरु पद्मगळष्टु गजारोहरु मत्तु मावुतरु, तिळियुवुदक्के साद्यवागदष्टु संख्यॆयल्लिन बहळष्टु काल्दाळुगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयुतं त्रीणि पद्मानि गजारोहाः ससादिनः ॥ ४२ ॥  
@@ -935,6 +1034,11 @@ And all orders of men, good, indifferent and low, belonging to numberless races,
 <details><summary>Ganguli</summary>
 
 "And beholding the kings of the earth to present unto the foes such excellent and valuable presents, I wished for death out of grief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आहारसामाग्रिगळन्नु ऒंदुकडॆ अळॆयुत्तिद्दरॆ इन्नॊंदॆडॆ अडुगॆयागुत्तित्तु. मत्तॊंदॆडॆ नीडलागुत्तिद्दरॆ मॊगदॊंदॆडॆ पुण्याहवाचनवु केळिबरुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -973,6 +1077,11 @@ And all orders of men, good, indifferent and low, belonging to numberless races,
 And O king, I will now tell thee of the servants of the Pandavas, people for whom Yudhishthira supplieth food, both cooked and uncooked. There are a hundred thousand billions of mounted elephants and cavalry and a hundred millions of cars and countless foot soldiers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरन मनॆयल्लि ऊट नीडिसल्पट्टिरद, असंतुष्ट, असुभिक्ष यारन्नू याव वर्णदवरल्लियू काणलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाभुक्तवन्तं नापीतं नालङ्कृतमसत्कृतम् ॥ ४४ ॥  
@@ -1002,6 +1111,11 @@ And O king, I will now tell thee of the servants of the Pandavas, people for who
 <details><summary>Ganguli</summary>
 
 At one place raw provisions are being measured out; at another they are being cooked; and at another place the foods are being distributed. And the notes of festivity are being heard everywhere. And amongst men of all orders I beheld not a single one in the mansion of Yudhishthira that had not food and drink and ornaments. And eighty-eight thousands of Snataka Brahmanas leading domestic lives, all supported by Yudhishthira, with thirty serving-girls given unto each, gratified by the king, always pray with complacent hearts for the destruction of his foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि युधिष्ठिरनु पॊरॆयुत्तिरुव ऎंभत्तॆंटु साविर स्नातक कुटुंबगळिवॆ. ई कुटुंबगळिगॆ ऒंदॊंदरल्लि मूवत्तु आळुगळिद्दरु. सुप्रीत परितुष्टराद इवरु अवन शत्रुगळ अंत्यक्कागि आशिसुत्तिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1059,6 +1173,11 @@ At one place raw provisions are being measured out; at another they are being co
 And ten thousands of other ascetics with vital seed drawn up, daily eat of golden plates in Yudhishthira's palace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नू दशसहस्र यतिगळु, ऊर्ध्वरेतसरु युधिष्ठिरन मनॆयल्लि चिन्नद तट्टॆगळल्लि भोजिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशान्यानि सहस्राणि यतीनामूर्ध्वरेतसाम् ।  
@@ -1082,6 +1201,11 @@ And ten thousands of other ascetics with vital seed drawn up, daily eat of golde
 <details><summary>Ganguli</summary>
 
 And, O king, Yajnaseni, without having eaten herself, daily seeth whether everybody, including even the deformed and the dwarfs, hath eaten or not.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! कुब्ज वामनरवरॆगॆ सर्वरू ऊटमाडि तृप्तिहॊंदिद्दारॆंदु नोडिकॊळ्ळुवुदरॊळगॆ याज्ञसेनियु ऊट माडलिल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1109,6 +1233,11 @@ And, O king, Yajnaseni, without having eaten herself, daily seeth whether everyb
 And, O Bharata, only two do not pay tribute unto the son of Kunti, viz., the Panchalas in consequence of their relationship by marriage, and the Andhakas and Vrishnis in consequence of their friendship.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! विवाह संबंधिकराद पांचालरु मत्तु सख्यराद अंधक-वृष्णियवरु इवरिब्बरु मात्र कुंतीपुत्रनिगॆ काणिकॆयन्नु तंदिरलिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वौ करौ न प्रयच्छेतां कुन्तीपुत्राय भारत।  
@@ -1118,6 +1247,11 @@ And, O Bharata, only two do not pay tribute unto the son of Kunti, viz., the Pan
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भारत! कुन्तीनन्दन युधिष्ठिरको दो ही कुलके लोग कर नहीं देते थे। सम्बन्धके कारण पांचाल और मित्रताके कारण अन्धक एवं वृष्णि॥४९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि द्यूतपर्वदल्लि दुर्योधनसंताप ऎन्नुव नलवत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

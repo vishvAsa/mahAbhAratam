@@ -15,6 +15,11 @@ title_full = "104 राज्य, खजाना और सेना आदि
 
 राज्य, खजाना और सेना आदिसे वंचित हुए असहाय क्षेमदर्शी राजाके प्रति कालकवृक्षीय मुनिका वैराग्यपूर्ण उपदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राज्यदिंदलू, सैनिकरिंदलू, स्वजनरिंदलू वंचितनाद क्षेमदर्शिगॆ कालकवृक्षीयन वैराग्योपदेश (1-53).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -29,6 +34,11 @@ title_full = "104 राज्य, खजाना और सेना आदि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “धार्मिकनागिद्दरू संपत्तन्नु कळॆदुकॊंड, आमात्यरिंद बाधितनाद, कोश-सैन्यगळन्नु कळॆदुकॊंड राजनु सुखवन्नु बयसि एनु माडबेकु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -65,6 +75,11 @@ _युधिष्ठिरने पूछा—_ पितामह! यद�
 "Yudhishthira said, 'How should a righteous king, who is opposed by his own officers, whose treasury and army are no longer under his control, and who has no wealth, conduct himself for acquiring happiness?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “युधिष्ठिर! इदक्कॆ संबंधिसिदंतॆ क्षेमदर्शीय ऎंब इतिहासवन्नु हेळुत्तारॆ. अदन्ने नानु हेळुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रायं क्षेमदर्शीय इतिहासोऽनुगीयते ।  
@@ -89,6 +104,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'In this connection, the story of Kshemadarsin is often recited.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नृपसुत क्षेमदर्शी ऎन्नुववनु क्षीणबलनागिद्दनु. महा आपत्तिनल्लि सिलुकिद्द अवनु मुनि कालकवृक्षीयन बळि होगि साष्टांग प्रणाम माडि अवनन्नु हीगॆ प्रश्निसिदनु ऎंदु केळिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -116,6 +136,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ब्रह्मन्! पुरुषनु अर्थक्कॆ भागियागिद्दानॆ. आदरॆ पुनः पुनः अर्थवन्नु अपेक्षिसुत्तिद्दरू अर्थवन्नागली राज्यवन्नागली पडॆदुकॊळ्ळलु साध्यवागदे इद्द नन्नंथवनु एनु माडबेकु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +172,13 @@ _राजाने इस प्रकार प्रश्न किया—
 I shall narrate that story to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्तम! आत्महत्यॆ, कळ्ळतन, पराश्रय मत्तु क्षुद्र व्यवहारगळन्नु बिट्टु राज्य-धन संपादनॆगळिगॆ बेरॆ यावुदादरू उपायविद्दरॆ अदन्नु ननगॆ तिळिसु. [^bmr_12_105_105_1]
+
+[^bmr_12_105_105_1]: मरणाद्दैन्यादन्यत्र ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यत्र मरणाद् दैन्यादन्यत्र परसंश्रयात्।  
@@ -166,6 +198,11 @@ I shall narrate that story to thee.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मानसिक मत्तु इतर व्याधिगळिंद पीडितनागिरुव ननगॆ बहुश्रुतनू कृतप्रज्ञनू आगिरुव निन्नंथवरे शरण्यनागबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -197,6 +234,13 @@ I shall narrate that story to thee.
 Listen to it, O Yudhishthira!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कामभोगगळिंद वैराग्यवन्नु हॊंदि विरक्तनाद मनुष्यनु प्रीति-शोकगळॆरडन्नू त्यजिसि ज्ञानमय ऐश्वर्यवन्नु पडॆदुकॊंडु सुखियागुत्तानॆ. [^bmr_12_105_105_2]
+
+[^bmr_12_105_105_2]: कामान्निर्विद्य ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्विद्यति नरः कामान्निर्विद्य सुखमेधते।  
@@ -222,6 +266,11 @@ Listen to it, O Yudhishthira!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुखवु धनवन्ने आश्रयिसिदॆयॆंदु भाविसिरुवववर विषयदल्लि ननगॆ अनुतापविदॆ. नन्नल्लिद्द अपार्य ऐश्वर्य-संपत्तु स्वप्नदल्लि कंड संपत्तिनंतॆ नष्टवागि होदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखमर्थाश्रयं येषामनुशोचामि तानहम् ।  
@@ -241,6 +290,11 @@ Listen to it, O Yudhishthira!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तम्मल्लिरुव महासंपत्तन्नु त्यजिसुववरु निश्चयवागियू अत्यंत दुष्करकार्यवन्ने माडुववरु. नन्नल्लि ईग धनद लेशवू उळिदिल्ल. आदरू धनद मेलिन मोहवु मात्र नन्नन्नु बिट्टु होगिल्ल. धनवन्नु त्यागमाडलू नानु शक्यनागिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +321,11 @@ Listen to it, O Yudhishthira!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! संपत्तिनिंद च्युतनागि ई अवस्थॆयन्नु पडॆदु नानु दीननू आर्तनू आगिद्देनॆ. अन्य रीतियल्लि सुखवु दॊरकुवुदिद्दरॆ अदन्नु ननगॆ उपदेशिसु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +354,11 @@ It has been heard by us that in days of old, when prince Kshemadarsin became wea
 [^g12_12_104_2_n1]: In the Bengal texts there is an error of reading viz., Satru for Yatra in the first line of verse 3. The Burdwan Pundits repeat the error in their vernacular version. K.P. Singha, of course, avoids it.
 
 "The king said, 'What should a person like me who deserves wealth but who has, after repeated efforts, failed to recover his kingdom, do, O Brahmana, excepting suicide, thieving and robbery, acceptance of refuge with others, and other acts of meanness of a similar kind? O best of men, tell me this. One like thee that is conversant with morality and full of gratefulness is the refuge of a person afflicted by disease either mental or physical.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धीमत कौसल्य राजपुत्रनु हीगॆ हेळलु महाद्युति मुनि कालकवृक्षीयनु उत्तरिसिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -333,6 +397,11 @@ Man should cast off his desires. By acting in that way, by abandoning joy and so
 "The sage said, 'Thou hast, it seems, already understood it. Possessed of knowledge as thou art, thou shouldst act as thou thinkest. Thy belief is right, viz., All this that I see is unstable, myself as also everything that I have. Know, O prince, that those things which thou regardest as existing are in reality non-existent. The man of wisdom knows this, and accordingly is never pained whatever the distress that may overwhelm him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“निन्न ई बुद्धियु मॊदले “इवॆल्लवू अनित्यवादवु मत्तु इवुगळल्लि नन्नदु ऎन्नुवुदु यावुदू इल्ल” ऎन्नुव विषयवन्नु तिळिदुकॊळ्ळबेकागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरस्तादेव ते बुद्धिरियं कार्या विजानता।  
@@ -363,6 +432,11 @@ _मुनि बोले—_ राजकुमार! तुम समझद�
 Whatever has taken place and whatever will take place are all unreal. When thou wilt know this which should be known by all, thou shalt be freed from unrighteousness. Whatever things had been earned and acquired by those that came before, and whatever was earned and acquired by those that succeeded them, have all perished.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदन्नु नीनु इदॆ ऎंदु तिळिदुकॊंडिरुवॆयो अवु ऎल्लवू इल्ल ऎंदु तिळिदुको. हीगॆ तिळिदुकॊंडिरुववनु कष्टतम आपत्तिनल्लि सिक्किकॊंडरू व्यथितनागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् किंचिन्मन्यसेऽस्तीति सर्वं नास्तीति विद्धि तत्।  
@@ -387,6 +461,11 @@ Whatever has taken place and whatever will take place are all unreal. When thou 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ इद्दुदु ईग इल्ल; मुंदॆ आगुवुदू यावुदू इरुवुदिल्ल ऎंदु तिळिदुकॊंडिरबेकादुदन्नु तिळिदुकॊंडरॆ नीनु ऎल्ल विधद अधर्मगळिंदलू मुक्तनागुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -418,6 +497,11 @@ Whatever has taken place and whatever will take place are all unreal. When thou 
 Reflecting on this, who is there that will yield to grief? Things that were, are no more. Things that are, will again be (no more). Grief has no power to restore them. One should not, therefore, indulge in grief. Where, O king, is thy sire to-day, and where thy grandsire?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नडॆदुहोदुदु, परंपरागतवागि बंदुदु ऎल्लवू ईग इल्ल ऎंदु तिळिदुकॊंडव यारु ताने इंदु इल्लदिरुवुदक्कॆ चिंतिसुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च पूर्वं समाहारे यच्च पूर्वं परे परे।  
@@ -442,6 +526,11 @@ Reflecting on this, who is there that will yield to grief? Things that were, are
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ इद्दुदु ईग इल्ल. यारल्लि इल्लवो अवरिगॆ दॊरकुत्तदॆ. कळॆदुहोदुदन्नु हिंदॆ तंदु कॊडलु शोकक्कॆ सामर्थ्यविल्ल. आदुदरिंद नरनु हेगॆ शोकपडुत्तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -473,6 +562,11 @@ Reflecting on this, who is there that will yield to grief? Things that were, are
 Thou seest them not today, nor do they see thee now.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इंदु निन्न तंदॆयॆल्लिद्दानॆ? पितामहनॆल्लिद्दानॆ? नीनु अवरन्नु ईग नोडुत्तिल्ल. अवरू निन्नन्नु नोडुत्तिल्ल अल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्व नु तेऽद्य पिता राजन् क्व नु तेऽद्य पितामहः।  
@@ -496,6 +590,11 @@ Thou seest them not today, nor do they see thee now.
 <details><summary>Ganguli</summary>
 
 Reflecting on thy own instability, who dost thou grieve for them? Reflect with the aid of thy intelligence, and thou wilt understand that verily thou shalt cease to be.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीने अनित्यनु ऎंदु नोडियू नीनु एकॆ शोकिसुत्तिरुवॆ? निश्चयवागियू नीनु भविष्यदल्लि इरुवुदिल्ल. बुद्धियिंद इदन्नु योचिसि तिळिदुको.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -528,6 +627,11 @@ Reflecting on thy own instability, who dost thou grieve for them? Reflect with t
 Myself, thyself, O king, thy friends, and thy foes, shall, without doubt, cease to be.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपते! नानु, नीनु, शत्रुगळु मत्तु स्नेहितरु ऎल्लरू अवश्यवागि भविष्यदल्लि इल्लवागुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं च त्वं च नृपते सुहृदः शत्रवश्च ते।  
@@ -547,6 +651,11 @@ Myself, thyself, O king, thy friends, and thy foes, shall, without doubt, cease 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ईग इप्पत्तु मत्तु मूवत्तु वर्षद मनुष्यरु ऎल्लरू मुंदिन नूरु वर्षगळॊळगॆये मृतरागुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -571,6 +680,11 @@ Myself, thyself, O king, thy friends, and thy foes, shall, without doubt, cease 
 <details><summary>Ganguli</summary>
 
 Indeed, everything will cease to be.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगिरुवाग अपार ऐश्वर्यवन्नु पडॆदुकॊंडरू इदु नन्नदल्ल ऎंदु तिळिदुकॊंडु आत्मकल्याणवन्नु माडिकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -605,6 +719,11 @@ Indeed, everything will cease to be.
 Those men that are now of twenty or thirty years of age will, without doubt, all die within the next hundred years. If a man cannot have the heart to give up his vast possessions, he should then endeavour to think his possessions are not his own and by that means seek to do good to himself. Acquisitions that are future should be regarded by one as not one's own. Acquisitions that have disappeared, should also be regarded by one as not one's own. Destiny should be regarded as all powerful. They that think in this strain are said to be possessed of wisdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुंदॆ दॊरॆयुवुदन्नू अदु नन्नदल्ल ऎंदु तिळियबेकु. कळॆदुहोदुदू नन्नदल्ल ऎंदु भाविसबेकु. अदृष्टवे बलिष्ठवादुदु ऎंदु तिळिदवरु विद्वांसरे सरि. अदे सत्पुरुषर स्थान ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनागतं यन्न ममेति विद्या-  
@@ -637,6 +756,13 @@ Those men that are now of twenty or thirty years of age will, without doubt, all
 <details><summary>Ganguli</summary>
 
 Such a habit of looking at things is an attribute of the good.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनाड्यरल्लदवरू जीविसुत्तारॆ. राज्यवन्नू आळुत्तारॆ. बुद्धि पौरुषगळल्लि निन्न समनादवरू इद्दारॆ. निनगॆ मिगिलादवरू इद्दारॆ.
+
+आदरॆ अवरु निन्नंतॆ शोकिसुवुदिल्ल. आदुदरिंद नीनू शोकिसबेड. बुद्धि-पौरुषगळल्लि नीनु अवरिगिंतलू अधिक अथवा समाननागिल्लवे?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -675,6 +801,11 @@ Many persons who are equal or superior to thee in intelligence and exertion, tho
 "The sage said, 'Moved by the knowledge of what is true (in life) one should never grieve for either the past or the future.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजपुत्रनु हेळिदनु: “द्विज! अनायासवागि नन्न वशवागिद्द अखंड साम्राज्य सर्ववन्नू महा कालनु अपहरिसिदनॆंदु भाविसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यादृच्छिकं सर्वमासीत्‌ तद् राज्यमिति चिन्तये।  
@@ -699,6 +830,11 @@ _राजाने कहा—_ ब्रह्मन्! मैं तो य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तपोधन! प्रवाहवु ऎल्लवन्नू कॊच्चिकॊंडु होगुवंतॆ नन्न ऎल्लवू हॊरटु होगिवॆ. यावुदु यावाग दॊरकुवुदो अदरिंदले जीवन निर्वहणॆयन्नु माडुत्तिद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -741,6 +877,11 @@ _राजाने कहा—_ ब्रह्मन्! मैं तो य
 Be thou of such a frame of mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुनियु हेळिदनु: “कौसल्य! यथातथ्यवन्नु निश्चयिसियादमेलॆ मुंदागुवुदक्कॆ मत्तु आगिहोदुदक्कॆ शोकिसबारदु. ऎल्ल विषयगळल्लियू नीनु हागागबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनागतमतीतं च याथातथ्यविनिश्चयात् ।  
@@ -760,6 +901,11 @@ _मुनिने कहा—_ कोसलराजकुमार! यथ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पडॆयबहुदादुदन्नु बयसु. पडॆयलसाध्यवादुदन्नु ऎंदू बयसबेड. नीनु पडॆदिरुवुदन्नु उपभोगिसु मत्तु अलभ्यवादवुगळिगॆ शोकिसबेड.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -781,6 +927,11 @@ _मुनिने कहा—_ कोसलराजकुमार! यथ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौसल्य! आग नीनु हेगॆ उपलब्धवादवुगळिंद संतुष्टनागिद्दॆयो हागॆ ईगलू लभ्यवादवुगळिंद संतुष्टनागु. शुद्धस्वभावदवनाद नीनु राज्यनाशक्कागि शोकिसुत्तिल्ल ताने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथालब्धोपपन्नार्थैस्तथा कौसल्य रंस्यसे ।  
@@ -800,6 +951,11 @@ _मुनिने कहा—_ कोसलराजकुमार! यथ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्मतियादवनु हिंदॆ पडॆदिद्द संपत्तु नष्टवागि होदरॆ तानु भाग्यहीननॆंदु भाविसि नित्यवू धातारनन्नु निंदिसुत्तिरुत्तानॆ. आदरॆ ऐश्वर्यवु बंदरॆ अदु दैवलब्धवॆंदु भाविसुदिल्ल. अदु स्वप्रयत्नदिंदले बंदितॆंदु भाविसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -825,6 +981,11 @@ _मुनिने कहा—_ कोसलराजकुमार! यथ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्रीमंत जनरन्नु नोडि अवरु ऐश्वर्यक्कॆ अनर्हरॆंदु भाविसुत्तानॆ. ईर्ष्यॆयिंद हुट्टिद आ दुःखवु सदा अवनन्नु हिंबालिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -856,6 +1017,11 @@ _मुनिने कहा—_ कोसलराजकुमार! यथ�
 O prince of Kosala, in respect of every affair that may engage thy attention. Desiring to obtain only that which is obtainable and not that which is unobtainable, do thou enjoy thy present possessions and never grieved for that which is absent. Be thou delighted, O prince of Kosala, with whatever thou succeedest in winning with ease. Even if divested of prosperity, do not grieve for Abut seek to preserve a pure disposition. Only an unfortunate man who is of a foolish understanding, when deprived of former prosperity, censures the supreme Ordainer, without being contented with his present possessions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कोसलाधिप! पौरुषमानिनिगळादवरु ई ईर्ष्यॆयिंद कूडिरुत्तारॆ. प्राज्ञ! नीनु हागॆ मत्सरियागिल्ल ताने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईर्ष्याभिमानसम्पन्ना राजन् पुरुषमानिनः ।  
@@ -876,6 +1042,13 @@ O prince of Kosala, in respect of every affair that may engage thy attention. De
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नल्लि संपत्तिल्लदिद्दरू अदु बेरॆयवर बळियल्लिरुवुदन्नु सहनॆयिंद काणु. कुशल जनरु बेरॆयवरल्लिरुव संपत्तन्नू भोगिसुत्तारॆ. असूयॆयिंद इतरन्नु द्वेषिसुववरु श्रीमंतरागिद्दरू बहु बेग नाशहॊंदुत्तारॆ. [^bmr_12_105_105_3]
+
+[^bmr_12_105_105_3]: सदा (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -914,6 +1087,13 @@ O prince of Kosala, in respect of every affair that may engage thy attention. De
 Such a person regards others, however undeserving, as men blessed with prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+त्यागधर्मवन्नु तिळिदिरुव वीररु मत्तु धर्मचारी मनुष्यरु संपत्तु मत्तु पुत्र-पौत्ररन्नु तावागिये त्यजिसुत्तारॆ. [^bmr_12_105_105_4]
+
+[^bmr_12_105_105_4]: योगधर्मविदो (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रियं च पुत्रपौत्रं च मनुष्या धर्मचारिणः।  
@@ -942,6 +1122,15 @@ Such a person regards others, however undeserving, as men blessed with prosperit
 <details><summary>Ganguli</summary>
 
 For this reason, they that are possessed of malice and vanity and filled with a sense of their own importance, suffer more misery still.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निरंतर प्रयत्नदिंद संपादिसिद धनवू अस्थिरवागिरुत्तदॆ ऎन्नुवुदन्नु तिळिदु धनवु परम दुर्लभवादुदॆंदु भाविसि अन्य जनरु धनवन्ने त्यजिसुत्तारॆ. [^bmr_12_105_105_5] [^bmr_12_105_105_6]
+
+[^bmr_12_105_105_5]: दक्षिणात्य पाठदल्लि इदक्कॆ मॊदलु ई ऎरडु अधिक श्लोकगळिवॆ: त्यक्तं स्वायंभुवे वंशे शुभेन भरतेन च। नानारत्नसमाकीर्णं राज्यं स्फीतमित श्रुतम्।। तथान्यैर्भूमिपालैश्च त्यक्तं राज्यं महोदयम्।   त्यक्त्वा राज्यानि सर्वे च वने वन्यफलाशनाः। गताश्च तपसः पारं दुःखस्यांतं च भूमिपाः।। (गीता प्रॆस्).
+
+[^bmr_12_105_105_6]: विधित्सासाधनेन (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -985,6 +1174,11 @@ For this reason, they that are possessed of malice and vanity and filled with a 
 Thou however, O king, art not stained by such vices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनादरो प्राज्ञनंतॆ काणुवॆ. सुखोपभोगगळु दैवाधीनवॆंबुदु निनगॆ तिळिदिदॆ. ऐश्वर्यवु अस्थिर ऎन्नुवुदू निनगॆ तिळिदिदॆ. आदरू अपेक्षिसलु अयोग्यवादवुगळन्नु नीनु अपेक्षिसुत्तिरुवॆ. कृपणनागि परितपिसुत्तिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं पुनः प्राज्ञरूपः सन् कृपणं परितप्यसे।  
@@ -1023,6 +1217,11 @@ Endure the prosperity of others although thou art thyself divested of prosperity
 Others, regarding earthly wealth to be exceedingly unstable and unattainable, dependent as it is upon ceaseless action and effort, are also seen to renounce it. Thou seemest to be possessed of wisdom. Why dost thou then grieve so piteously, desiring things that should not be desired, that are unstable, and that are dependent on others? Thou desirest to enquire after that particular frame of mind (which would enable thee to enjoy felicity notwithstanding the loss of thy possessions). The advice I give thee is to renounce all those objects of desire. Objects that should be avoided appear in the guise of those that should be striven for, while those that should be striven for appear in the guise of objects that should be avoided. Some lose their wealth in the pursuit of wealth. Others regard wealth as the root of infinite happiness, and, therefore pursue it eagerly. Some again, delighted with wealth, think that there is nothing superior to it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई बुद्धिवादवन्नु ग्रहिसि मननमाडिकॊळ्ळलु प्रयत्निसु. भोगेच्छॆयन्नु बिट्टुबिडु. निनगॆ अर्थरूपदल्लि काणुत्तिरुवुदॆल्लवू अनर्थगळे आगिवॆ. एकॆंदरॆ समस्त भोगगलू अनर्थरूपगळे आगिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां बुद्धिमुपजिज्ञासुस्त्वमेवैतान् परित्यज ।  
@@ -1047,6 +1246,11 @@ Others, regarding earthly wealth to be exceedingly unstable and unattainable, de
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्थसंपादनॆय सलुवागिये कॆलवर धनवु नाशवागुत्तदॆ. इन्नु कॆलवरु संपत्तिनिंदले अक्षय सुखवु दॊरॆयुवुदॆंदु तिळिदु ऐश्वर्यद हिंदॆ ओडुत्तिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1078,6 +1282,11 @@ Others, regarding earthly wealth to be exceedingly unstable and unattainable, de
 In his eager desire for the acquisition of wealth, such a person loses all other objects of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संपत्तिनिंद आनंदिसुत्तिरुववनु संपत्तिगिंतलू बेरॆ सुखसाधनव्यावुदू इल्लवॆंदे भाविसुत्तानॆ. हागॆये धनवन्नु बयसुववर प्रयत्नगळु प्रारंभदल्लिये नाशवागबल्लवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रममाणः श्रिया कश्चिन्नान्यच्छ्रेयोऽभिमन्यते ।  
@@ -1107,6 +1316,13 @@ In his eager desire for the acquisition of wealth, such a person loses all other
 <details><summary>Ganguli</summary>
 
 If, O prince of Kosala, a person loses that wealth which had been earned with difficulty and which had been proportionate to his desires, he then, overcome by the inactivity of despair, gives up all desire of wealth. Some persons of righteous souls and high birth betake themselves to the acquisition of virtue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौसल्य! अत्यंत कष्टदिंद संग्रहिसिद्द धनवु विनाशहॊंदिदरॆ प्रयत्नगळु भग्नगॊंड मनुष्यनु धनदिंद विरक्तनागुत्तानॆ. [^bmr_12_105_105_7]
+
+[^bmr_12_105_105_7]: दक्षिणात्य पाठदल्लि इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: अनित्यां तां श्रियं मत्वा श्रियं वा कः परीप्सति। (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1141,6 +1357,11 @@ If, O prince of Kosala, a person loses that wealth which had been earned with di
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मरणानंतरद सुखवन्नु बयसुव कल्याण कुलद जनरु धर्मवन्नु मात्र अवलंबिसुत्तारॆ मत्तु लौकिक व्यवहारगळिंद विरक्तरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्ममेकेऽभिपद्यन्ते कल्याणाभिजना नराः ।  
@@ -1168,6 +1389,11 @@ These renounce every kind of worldly happiness from desire of winning felicity i
 Some persons lay down life itself, moved by the desire of acquiring wealth. These do not think that life has any use if dissociated from wealth. Behold their pitiable condition. Behold their foolishness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनलोभपररादवरु धनक्कागि जीवितवन्नू त्यजिसलु सिद्धरागिरुत्तारॆ. अंथवरु धनविल्लदे जीवितदल्लि अर्थविल्ल ऎंदु भाविसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जीवितं संत्यजन्त्येके धनलोभपरा जनाः।  
@@ -1193,6 +1419,11 @@ Some persons lay down life itself, moved by the desire of acquiring wealth. Thes
 When life is so short and uncertain, these men, moved by ignorance, set their eyes on wealth. Who is there that would set his heart upon hoarding when destruction is its end, upon life when death is its end, and upon union when separation is its end? sometimes man renounces wealth, and sometimes wealth renounces man.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर कृपणतॆयन्नु नोडु. अवर मूढतनवन्नु नोडु. निश्चितवागिरद जीवितक्कागि मोहदिंद अर्थतृष्णॆयन्नु अवरु आश्रयिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य तेषां कृपणतां पश्य तेषामबुद्धिताम्।  
@@ -1212,6 +1443,11 @@ When life is so short and uncertain, these men, moved by ignorance, set their ey
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संग्रहवु विनाशदल्लि अंत्यवागुत्तदॆ. जीवितवु मरणदल्लि कॊनॆगॊळ्ळुत्तदॆ. सेरुविकॆयु वियोगदल्लि कॊनॆगॊळ्ळुत्तदॆ. हीगिरुवाग यारुताने अवुगळ कुरितु मनस्सन्नु कॆडिसिकॊळ्ळुत्तारॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1247,6 +1483,11 @@ When life is so short and uncertain, these men, moved by ignorance, set their ey
 <details><summary>Ganguli</summary>
 
 What man possessed of knowledge is there that would feel grieved at the loss of wealth? There are many other persons in the world that lose wealth and friends. Behold, O king, with thy intelligence, and thou wilt understand that the calamities which overtake men are all due to the conduct of men themselves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! मनुष्यनु धनवन्नु बिडबहुदु अथवा धनवू मनुष्यनन्नु बिडबहुदु. हीगिरुवाग अदर कुरितु याव विद्वांसनु ताने चिंतिसुत्तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1292,6 +1533,13 @@ What man possessed of knowledge is there that would feel grieved at the loss of 
 <details><summary>Ganguli</summary>
 
 Do thou, therefore, (as a remedy), restrain thy senses and mind and speech. For, if those become weak and productive of evil there is no man who can keep himself free from temptation of external objects by which he is always surrounded.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नदु मात्रवे अल्ल. बेरॆयवर सुहृदरू धनगळू नाशवागुत्तवॆ. राजन्! ऎल्ल मनुष्यरिगू ऒदगिबरुवंथह आपत्ते निनगू ऒदगि बंदिदॆ ऎन्नुवुदन्नु बुद्धिपूर्वकवागि विचारिसि नोडु. इंद्रियगळन्नु संयमदल्लिडु. मनस्सन्नु वशदल्लिट्टुको. मातन्नु कडिमॆमाडि मौनियागु. [^bmr_12_105_105_8]
+
+[^bmr_12_105_105_8]: दक्षिणात्य पाठदल्लि इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: अन्यत्रोपनता ह्यापत्पुरुषं तोषयत्युत। तेन शांति न लभते नाहमेवेति कारणात्।। (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1356,6 +1604,13 @@ As no one can form an adequate idea of the past nor can foresee the future, ther
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्बलरु इंद्रियगळु, मनस्सु मत्तु मातुगळु अहितवागिद्दरू अवुगळन्नु नियंत्रणदल्लिट्टुकॊळ्ळुवुदिल्ल.  निकट संपर्कदिंद ऎल्ल वस्तुगळू दृष्टिगोचरवागुत्तवॆ. दूरवादनंतर दृष्टिगॆ सिलुकुवुदिल्ल. नाशवादनंतर वस्तुवन्नु नोडलिक्कागुवुदिल्ल. प्रज्ञानतृप्त विक्रमियु दृष्टिगॆ गोचरवागदे इरुव अर्थक्कागि शोकिसवुदिल्ल. [^bmr_12_105_105_9]
+
+[^bmr_12_105_105_9]: प्रतिषेद्धा न चाप्येषु (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्तिसृष्टेषु भावेषु व्यपकृष्टेष्वसम्भवे ।  
@@ -1379,6 +1634,13 @@ As no one can form an adequate idea of the past nor can foresee the future, ther
 <details><summary>Ganguli</summary>
 
 A person of such mildness of disposition, well-restrained soul, and settled conclusions, and observant of Brahmacharya vows, never indulges in grief and never becomes restless from desire of acquiring or fear of losing anything of small value. It is not fit that such a man should adopt a deceitful life of mendicancy, a life that is sinful and wicked and cruel and worthy of only a wretch among men. Do thou repair to the great forest and lead a life of happiness there, all alone and subsisting upon fruit and roots, restraining speech and soul, and filled with compassion for all creatures. He that cheerfully leads such a life in the forest, with large-tusked elephants for companions, with no human being by his side, and contented with the produce of the wilderness, is said to act after the manner of the wise. A large lake when it becomes turbid, resumes its tranquillity of itself. Similarly, a man of wisdom, when disturbed in such matters, becomes tranquil of himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नंतॆ अल्पतृप्त[^bmr_12_105_105_10], अचपल, मृदु, दांत, सुसंशित, ब्रह्मचारियु शोकपडुवुदिल्ल.
+
+[^bmr_12_105_105_10]: स्वल्पदरल्लिये तृप्तनागुववनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1413,6 +1675,13 @@ A person of such mildness of disposition, well-restrained soul, and settled conc
 I see that a person that has fallen into such a plight as thine may live happily even thus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंतह सर्वगुणसंपन्ननाद निनगॆ तुच्छवू क्रूरवू पापिष्ठवू, दुष्टवू, कापुरुषरिगॆ उचितवू आद कापाली[^bmr_12_105_105_11] वृत्तियू योग्यवल्ल.
+
+[^bmr_12_105_105_11]: भिक्षॆबेडुवुदु .
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वेव जाल्मीं कापालीं वृत्तिमेषितुमर्हसि।  
@@ -1432,6 +1701,11 @@ I see that a person that has fallen into such a plight as thine may live happily
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु कंदमूलफलगळन्ने तिंदु जीविसुत्ता विशाल अरण्यदल्लि एकाकियागि संचरिसु. मातु, मनस्सु, इंद्रियगळन्नु संयमदल्लिट्टुकॊंडु सर्वप्राणिगळ विषयदिंदलू दयाभावदिंदिरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1459,6 +1733,11 @@ I see that a person that has fallen into such a plight as thine may live happily
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पंडितनंतॆ नीनू कूड गाडिय मूकिय मरद दंडक्कॆ समान दंतवन्नु हॊंदिरुव महागजदंतॆ एकाकियागि संचरिसुत्ता अरण्यदल्लि सिगुव कंदमूलफलगळिंदले तृप्तनागिरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदृशं पण्डितस्यै तदीषादन्तेन दन्तिना।  
@@ -1483,6 +1762,13 @@ I see that a person that has fallen into such a plight as thine may live happily
 <details><summary>Ganguli</summary>
 
 When thy prosperity is almost impossible to recover, and when thou art without ministers and counsellors, such a course is open to thee. Dost thou hope to reap any benefit by depending upon destiny?'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवॊम्मॆ क्षोभॆगॊंड सरोवरवु तानागिये शांतवागुवंतॆ कडडिद मनस्सू कूड तानागिये शांतवागुत्तदॆ. ई तरहद जीवनवे सुखमयवॆंदु नानु भाविसुत्तेनॆ. [^bmr_12_105_105_12]
+
+[^bmr_12_105_105_12]: दक्षिणात्य पाठदल्लि इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: इत्थं नरोऽप्यात्मनैव कृतप्रज्ञः प्रसीदति। (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1512,6 +1798,11 @@ When thy prosperity is almost impossible to recover, and when thou art without m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्!  ईग निन्न संपत्तु इल्लवागिदॆ. सचिवादिगळिंदलू नीनु हीननागिरुवॆ. इदर जॊतॆगॆ दैववू निनगॆ प्रतिकूलवागिदॆ. इंतह अवस्थॆयल्लिरुव नीनु नानु हेळिदुदक्किंतलू बेरॆ यावुदन्नु श्रेयस्करवॆंदु भाविसुत्तीयॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असम्भवे श्रियो राजन् हीनस्य सचिवादिभिः।  
@@ -1521,6 +1812,11 @@ When thy prosperity is almost impossible to recover, and when thou art without m
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! तुम्हारे लिये अब धन-सम्पत्तिकी कोई सम्भावना नहीं है। तुम मन्त्री आदिसे भी रहित हो गये हो तथा दैव भी तुम्हारे प्रतिकूल ही है, ऐसी अवस्थामें तुम अपने लिये किस मार्गका अवलम्बन अच्छा समझते हो?॥५४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि शांति पर्वदल्लि राजधर्म पर्वदल्लि कालकवृक्षीय ऎन्नुव नूराऐदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

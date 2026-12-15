@@ -14,6 +14,11 @@ title_full = "022 धृतराष्ट्रका संजयसे पा
 
 धृतराष्ट्रका संजयसे पाण्डवोंके प्रभाव और प्रतिभाका वर्णन करते हुए उसे संदेश देकर पाण्डवोंके पास भेजना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धृतराष्ट्रनु संजयनिगॆ पांडवर मत्तु अवरल्लि बंदु सेरिद योधर पराक्रमवन्नु वर्णिसुत्ता तानु अवर बलक्कॆ हॆदरुववनॆंदू, तानु पांडवरॊंदिगॆ शांतियन्नु बयसुत्तानॆंदू, युद्धद विषयवन्नु ऎत्तबारदॆंदू हेळि पांडवरल्लिगॆ कळुहिसिदुदु (1-39).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "022 धृतराष्ट्रका संजयसे पा
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, 'They say, O Sanjaya, that the Pandavas have arrived at Upaplavya. Go thou and enquire after them. Thou must greet Ajatasatru in the following words, 'By good luck it is that (emerged from the woods) thou hast reached such a city.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! पांडुपुत्ररु उपप्लव्यक्कॆ बंदिद्दारॆंदु हेळुत्तारॆ. होगि तिळिदुकॊंडु बा. अजातशत्रुवन्नु ई रीति संभोधिसु: “अनघ! नीनु ग्रामक्कॆ बंदिरुवुदु ऒळ्ळॆयदे आयितु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _धृतराष्ट्रने कहा—_ संजय! लोग क�
 <details><summary>Ganguli</summary>
 
 And to all of them thou must say, O Sanjaya, these words.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! ऎल्लरिगू हेळबेकु: “अनर्हरागिद्दरू वनवासद कष्टगळन्नु मुगिसिद नीवु चॆन्नागिद्दीरा?” मोसगॊंडिद्दरू शीघ्रदल्लिये अवरु नम्म मेलॆ शांतियन्नु ताळुत्तारॆ. एकॆंदरॆ अवरु उपकारिगळु मत्तु ऒळ्ळॆयवरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -105,6 +120,11 @@ And to all of them thou must say, O Sanjaya, these words.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! नानु ऎंदू पांडवरल्लि मिथ्यावृत्तियन्नु कंडवनल्ल. अवरु ऎल्ला संपत्तन्नू तम्मदे वीर्यदिंद गळिसिद्दरू पांडवरु नन्न परिचारकरंतिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं क्वचित् संजय पाण्डवानां  
@@ -134,6 +154,11 @@ And to all of them thou must say, O Sanjaya, these words.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नित्य परीक्षिसिदरू पार्थरल्लि दूषिसुवंथह स्वल्पवू दोषवन्नु नानु काणलिल्ल. नित्यवू अवरु धर्म मत्तु अर्थगळिगागि कार्यगळन्नु माडुत्तारॆ. सुखप्रियरागि कामदिंद माडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दोषं ह्येषां नाध्यगच्छं परीच्छन्  
@@ -162,6 +187,11 @@ And to all of them thou must say, O Sanjaya, these words.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उष्ण, शीत, हसिवु मत्तु बायारिकॆ, निद्रॆ, मैथुन, क्रोध, हर्ष, प्रमादगळन्नु सहिसिकॊंडु प्रज्ञॆयल्लिद्दुकॊंडु पार्थरु धर्मार्थयोगगळल्लि नडॆयुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +235,13 @@ And to all of them thou must say, O Sanjaya, these words.
 Are ye well, having spent that harassing period of sojourn, ye who were unworthy of such harassment?' In no time will they be appeased towards us, for though treated treacherously (by foes), yet they are righteous and good. In no case, O Sanjaya, have I ever met with any untruthfulness on the part of the Pandavas. It was by their own valour that they had won all their prosperity, and (yet) they were ever dutiful to me. Though I scrutinized their conduct, I could never find fault with them,--no, not even a single fault for which we might blame them. They always act mindful of virtue and wealth; they never give way to love of sensual enjoyments, or cold, or hunger, or thirst; they subdue steep and laziness and wrath and joy and heedlessness. The sons of Pritha, mindful of both virtue and wealth, are ever pleasant to all. On proper occasions they part with their wealth to friends. Friendship with them never loses its ardour on account of length of time; for they bestow honours and wealth on every one according to his deserts.
 
 Not a soul in the race of Ajamida ever entertains hatred for them excepting this vile, capricious, dull-headed Duryodhana, and excepting also the still more mean-minded Karna. These two always enhance the energy of those high-souled ones who have been divested of both friends and happiness. Enterprising and brought up in every indulgence, Duryodhana reckons all that to be well-done. It is childish on Duryodhana's part to think that it is possible to rob the Pandavas of their just share so long as they are alive.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कालक्कॆ सरियागि अवरु मित्ररल्लि धनवन्नु बिडुत्तारॆ. इवरॊंदिगिन मैत्रवु समय हॆच्चादंतॆ जीर्णवागुवुदिल्ल. एकॆंदरॆ पार्थरु यथार्हवागि गौरव संपत्तुगळन्नु नीडुत्तारॆ. अजमीढन पक्षदल्लि अवरन्नु द्वेषिसुववरु यारू इल्ल.
+
+ई पापि, विषमान्, मंदबुद्धि दुर्योधन मत्तु क्षुद्रतर कर्णरहॊरतागि! इवरिब्बरू सुख मत्तु स्नेहितरन्नु कळॆदुकॊंड आ महात्मर तेजस्सन्नु हॆच्चिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -254,6 +291,11 @@ Not a soul in the race of Ajamida ever entertains hatred for them excepting this
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हॆच्चिन वीर्यवुळ्ळ मत्तु सुखवन्ने अनुभविसिद दुर्योधननु उत्तम कार्यगळन्ने गौरविसुत्तानॆ. आदरू अवरु जीवंतविरुवागले पांडवर पालन्नु कसिदुकॊळ्ळबहुदु ऎन्नुवुदु बालतन.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्थानवीर्यः सुखमेधमानो  
@@ -286,6 +328,11 @@ Not a soul in the race of Ajamida ever entertains hatred for them excepting this
 <details><summary>Ganguli</summary>
 
 It is wise to yield to Yudhishthira his due share before the war,--to him whose steps are followed by Arjuna and Krishna and Bhima and Satyaki and the two sons of Madri and the warriors of the Srinjaya race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यार हॆज्जॆगळन्नु अर्जुन-केशवरु, वृकोदर-सात्यकियरु, माद्री पुत्ररु मत्तु सृंजयरॆल्लरू अनुसरिसुत्तारो आ अजातशत्रुविगॆ युद्धक्कॆ मॊदले कॊडुवुदु ऒळ्ळॆयदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -324,6 +371,13 @@ It is wise to yield to Yudhishthira his due share before the war,--to him whose 
 <details><summary>Ganguli</summary>
 
 That wielder of the Gandiva, Savyasachin, seated on his car, would alone be able to devastate the whole world. And likewise the victorious and high-souled Krishna, the lord of the three worlds, incapable of defeat is able to do the same. What mortal would stand before him who is the one worthiest person in all the worlds and who discharges his multitude of arrows that roar like the clouds, covering all sides, like flights of swiftly-coursing locusts?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रथदल्लि कुळित सव्यसाची गांडीवधन्वियॊब्बने पृथ्वियन्नु सदॆबडियलु साकु. हागॆये जयिसलसाध्य विष्णु, केशव, लोकत्रयगळ अधिपति महात्मनू अदन्ने माडुववनु.
+
+सर्वदेवरल्लि श्रेष्ठनाद, इष्टपात्रनाद, मोडगळंतॆ घोषिसुव, शीघ्रवागि संचरिसबल्ल चिट्टॆगळ हिंडुगळंथ बाणगळन्नु प्रयोगिसुववन ऎदिरु याव मानवनु ताने निंतानु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -376,6 +430,11 @@ Alone on his car, holding the Gandiva, he had conquered the northern regions as 
 It was Falguna, the wielder of the Gandiva, who defeating in the Khandava woods all the gods together with Indra, made offerings to Agni, enhancing the honour and fame of the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सव्यसाचियु गांडीववन्नु हिडिदु, रथदल्लि कुळितु ऒब्बने उत्तरदिक्कन्नु मत्तु उत्तरद कुरुगळन्नु गॆद्दु अवर धनवन्नु तंदनु मत्तु अवर सेनॆगळन्नु तन्न बलद भागवन्नागि माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिशं ह्युदीचीमपि चोत्तरान् कुरून्  
@@ -403,6 +462,11 @@ It was Falguna, the wielder of the Gandiva, who defeating in the Khandava woods 
 <details><summary>Ganguli</summary>
 
 Of all wielders again of the mace, there is none equal to Bhima; and there is none also who is so skilful a rider of elephants.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गांडीवधन्वि सव्यसाचि फल्गुननु खांडवदल्लि इंद्रनन्नू सेरि ऎल्ल देवतॆगळन्नू सोलिसि जातवेदसनिगॆ उणिसि, पांडवर यशस्सन्नू मानवन्नू हॆच्चिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -439,6 +503,11 @@ Of all wielders again of the mace, there is none equal to Bhima; and there is no
 On car, they say, he yields not to even Arjuna; and as to might of arms, he is equal to ten thousand elephants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गदॆयन्नु हिडियुववरल्लि भीमन समनादवरु इंदु यारू इल्ल. आनॆयन्नु एरुववरल्लि अवन समनादवरिल्ल. रथदल्लि अवनु अर्जुननिगू मणियुवुदिल्ल ऎंदु हेळुत्तारॆ. बाहुबलदल्लि अवनु हत्तु साविर आनॆगळिगॆ सम.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदाभृतां नास्ति समोऽत्र भीमा-  
@@ -468,6 +537,11 @@ On car, they say, he yields not to even Arjuna; and as to might of arms, he is e
 Well-trained and active, he who hath again been rendered bitterly hostile, would in anger consume the Dhartarashtras in no time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुशिक्षितनाद, वैरत्ववन्नु बॆळॆसिकॊंड, आ तरस्वियु कृद्धनादरॆ क्षणमात्रदल्लि धार्तराष्ट्ररन्नु सुट्टुबिडुत्तानॆ. सदा कोपदल्लिरुव आ बलवाननन्नु साक्षात् वासवनू कूड युद्धदल्लि जयिसनु शक्यनिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुशिक्षितः कृतवैरस्तरस्वी  
@@ -495,6 +569,11 @@ Well-trained and active, he who hath again been rendered bitterly hostile, would
 <details><summary>Ganguli</summary>
 
 Always wrathful, and strong of arms, he is not capable of being subdued in battle by even Indra himself. Of great heart, and strong, and endued with great lightness of hand, the two (twin) brothers, sons of Madri, carefully trained by Arjuna, would leave not a foe alive, like to a pair of hawks preying upon large flocks of birds. This our army, so full, to tell thee the truth, will be nowhere when it will encounter them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुचेतसराद, बलशालिगळाद, शीघ्र कैचळकवुळ्ळ, अण्ण फल्गुननिंद तरबेतिपडॆद, पक्षिगळ हिंडिन मेलॆ हाराडुव गिडुगगळंतिरुव माद्रीपुत्ररीर्वरु कुरुगळ मेलॆ हाराडुत्तिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -534,6 +613,11 @@ Always wrathful, and strong of arms, he is not capable of being subdued in battl
 <details><summary>Ganguli</summary>
 
 In their side will be Dhrishtadyumna, endued with great activity,--one who is regarded as one of the Pandavas themselves. The chief of the Somaka tribe, with his followers, is, I have heard, so devoted to the cause of the Pandavas that he is ready to lay down his very life for them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर मध्यॆ ओडाडुव तरस्वी धृष्टद्युम्ननु पांडवरल्ले ऒब्बनॆंदु हेळुत्तारॆ. अवनु पांडवर जयक्कागि अमात्यरॊंदिगॆ सोमकर मत्तु तन्न आत्मवन्नू त्यजिसलु सिद्धनिद्दानॆंदु केळिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -578,6 +662,11 @@ Who would be able to withstand Yudhishthira who hath the best of the Vrishni tri
 I have heard that Virata, the chief of the Matsyas, with whom the Pandavas had lived for some time and whose wishes were fulfilled by them, old in years, is devoted, along with his sons to the Pandava cause, and hath become an adherent of Yudhishthira.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारबळियल्लि स्वल्प समय उळिदुकॊंडिद्दरो आ वयस्थ, शाल्वेयानर अधिप विराटनु पुत्ररॊंदिगॆ पांडवरिगागि इद्दानॆ मत्तु अवनु युधिष्ठिरन भक्त ऎंदु नानु केळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहोषितश्चरितार्थो वयःस्थो  
@@ -618,6 +707,11 @@ I have heard that Virata, the chief of the Matsyas, with whom the Pandavas had l
 Deposed from the throne of the Kekaya land, and desirous of being reinstated thereon, the five mighty brothers from that land, wielding mighty bows, are now following the sons of Pritha ready to fight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केकय राज्यदिंद भ्रष्ट बलशालि ऐवरु महेष्वास सहोदररिद्दारॆ. राज्याकांक्षिगळाद अवरु युद्धार्थिगळागि पार्थरन्नु अवलंबिसिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवरुद्धा रथिनः केकयेभ्यो  
@@ -652,6 +746,11 @@ Deposed from the throne of the Kekaya land, and desirous of being reinstated the
 All who are valiant among the lords of the earth have been brought together and are devoted to the Pandava cause. I hear that they are bold, worthy, and respectful,--they who have allied themselves to the virtuous king Yudhishthira from feelings of attachment to him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथ्वीपतिगळल्लि वीररॆल्लरू पांडवर विषयदल्लि निष्ठरागि सेरिद्दारॆ. आ शूररु भक्तिमतरागि प्रीतियिंद धर्मराजनन्नु सेरिद्दारॆ ऎंदु नानु केळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वांश्च वीरान् पृथिवीपतीनां  
@@ -681,6 +780,11 @@ All who are valiant among the lords of the earth have been brought together and 
 And many warriors dwelling on the hills and inaccessible fastnesses, and many that are high in lineage and old in years, and many Mlechcha tribes also wielding weapons of various kinds, have been assembled together and are devoted to the cause of the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गिरि दुर्गगळल्लि वासिसुववरु मत्तु पृथ्वियल्लि विशुद्ध कुलदल्लि हुट्टिद योधरु, नाना आयुधवीर्यवंत म्लेच्चरु पांडवरिगागि निष्ठॆयिंद सेरिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गिर्याश्रया दुर्गनिवासिनश्च  
@@ -708,6 +812,11 @@ And many warriors dwelling on the hills and inaccessible fastnesses, and many th
 <details><summary>Ganguli</summary>
 
 And there hath come Pandya also, who, hardly inferior to Indra on the field of battle, is followed when he fights by numberless warriors of great courage. Remarkably heroic and endued with prowess and energy that have no parallel, he is devoted to the Pandava cause.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रसमनाद राज पांड्यनू युद्धदल्लि बहु प्रवीरररॊंदिगॆ लोकप्रवीर, अप्रतिम वीर्य तेजस्विगळाद महात्म पांडवरिगागि सेरिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -742,6 +851,11 @@ And there hath come Pandya also, who, hardly inferior to Indra on the field of b
 <details><summary>Ganguli</summary>
 
 That same Satyaki who, I have heard, obtained weapons from Drona and Arjuna and Krishna and Kripa and Bhishma, and who is said to be equal to the son of Krishna, is devotedly attached to the Pandava cause.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोण, अर्जुन, वासुदेव, कृप मत्तु भीष्मरिंद कलित कृष्णन मगनिगॆ सरिसमनाद सात्यकियु पांडवरिगागि निष्ठावंतनागिद्दानॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -780,6 +894,11 @@ That same Satyaki who, I have heard, obtained weapons from Drona and Arjuna and 
 <details><summary>Ganguli</summary>
 
 And the assembled kings of the Chedi and the Karusha tribes have all taken the part of the Pandavas with all their resources. That one in their midst, who, having been endued with blazing beauty, shone like the sun, whom all persons deemed unassailable in battle and the very best of all drawers of the bow on earth, was slain by Krishna in a trice, by help of his own great might, and counting for naught the bold spirit of all the Kshatriya kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चेदि मत्तु करूषगळ भूमिपालरु ऎल्लरू उत्साहदिंद सेरिद्दारॆ. अवर मध्यॆ सूर्यनंतॆ सुडुत्तिरुव श्रीयिंद प्रज्वलिसुव चेदिपतियन्नु संहरिसिद, युद्धदल्लि अजेयनाद, गौरवान्वित, बिल्लन्नु ऎळॆयुववरल्लॆल्ला श्रेष्ठनाद, क्षत्रियर सर्वोत्साहवन्नु कसिदुकॊंडु नगुत्तिरुव तरस्वि कृष्णनिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -830,6 +949,11 @@ And the assembled kings of the Chedi and the Karusha tribes have all taken the p
 Kesava cast his eyes on that Sishupala and smote him, enhancing the fame and honour of the sons of Pandu. It was the same Sishupala who was highly honoured by those kings at whose head stood the king of the Karusha tribe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हिंदॆ शिशुपालनन्नु संहरिसि यादवर यशस्सु मानगळन्नु वर्धिसिदनु. अदे करूषराज प्रमुखनन्नु नरेंद्ररॆल्लरू गौरविसि वर्धिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यशोमानौ वर्धयन् पाण्डवानां  
@@ -862,6 +986,11 @@ Kesava cast his eyes on that Sishupala and smote him, enhancing the fame and hon
 <details><summary>Ganguli</summary>
 
 Then the other kings, deeming Krishna unassailable when seated on his car drawn by Sugriva and other steeds, left the chief of the Chedis and ran away like small animals at the sight of a lion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि सुग्रीव मत्तु इतर कुदुरॆगळन्नु कट्टिद रथदल्लिद्द कृष्ण केशवनु असह्यनॆंदु तिळिदु, चेदिपतियन्नु बिट्टु, सिंहवन्नु नोडिद क्षुद्रमृगगळंतॆ इतररु ओडिहोदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -904,6 +1033,11 @@ Then the other kings, deeming Krishna unassailable when seated on his car drawn 
 And it was thus that he, who, from audacity had sought to oppose and encounter Krishna in a combat hand to hand, was slain by Krishna and lay down lifeless, resembling a Karnikara tree uprooted by a gale.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सॊक्किनिंद तरस्तनागि वासुदेवनन्नु द्वंद्वयुद्धदल्लि ऎदुरिसलु अवनु कृष्णनिंद भिरुगाळिय हॊडॆतक्कॆ सिलुकि उरुळिद कर्णिकार वृक्षदंतॆ हॊडॆततिंदु जीववन्नु कळॆदुकॊंडु बिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तं प्रतीपस्तरसा प्रत्युदीया-  
@@ -936,6 +1070,11 @@ And it was thus that he, who, from audacity had sought to oppose and encounter K
 <details><summary>Ganguli</summary>
 
 O Sanjaya, O son of Gavalgana, what they have told me of the activity of Krishna in cause of Pandu's sons, and what I remember of his past achievements, leave me no peace of mind. No foe whatsoever is capable of withstanding them, who are under the lead of that lion of the Vrishni tribe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! गावल्गणे! अवरिगागि केशवनु एनॆल्ल माडिद ऎंदु हेळुवुदन्नु केळिदरॆ मत्तु आ विष्णुविन कर्मगळन्नु स्मरिसिकॊंडरॆ ननगॆ शांतियॆन्नुवुदे इल्लवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -972,6 +1111,11 @@ O Sanjaya, O son of Gavalgana, what they have told me of the activity of Krishna
 My heart is trembling with fear upon learning that the two Krishnas, are seated on the selfsame car.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वृष्णिसिंहन नायकत्वदल्लिरुव अवरन्नु याव शत्रुवू ऎदुरिसलु साध्यविल्ल. इब्बरु कृष्णरू ऒंदे रथदल्लि सेरिद्दारॆ ऎंदु केळि नन्न हृदयवु भयदिंद कंपिसुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न जातु ताञ्छत्रुरन्यः सहेत  
@@ -1004,6 +1148,11 @@ My heart is trembling with fear upon learning that the two Krishnas, are seated 
 <details><summary>Ganguli</summary>
 
 If my dull-headed son forbear to fight with those two, then may he fare well,--else those two will consume the race of Kuru as Indra and Upendra consume the Daitya hosts. Dhananjaya is, I conceive, equal to Indra, and the greatest of the Vrishni race, Krishna, is the Eternal Vishnu himself. The son of Kunti and Pandu, Yudhishthira, is virtuous and brave and eschews deeds that bring on shame.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न मंदबुद्धि मगनु अवरॊंदिगॆ संगरवन्नु माडलु उत्सुकनागिद्दरॆ, संजय, अवनु अदन्नु माडियानु. इल्लदिद्दरॆ इंद्र मत्तु विष्णु इब्बरू दैत्यसेनॆयन्नु हेगो हागॆ शक्रसमनाद धनंजय मत्तु सनातन विष्णु वृष्णिवीररु अवनन्नु संहरिसुत्तारॆ ऎंदु ननगन्निसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1046,6 +1195,13 @@ If my dull-headed son forbear to fight with those two, then may he fare well,--e
 <details><summary>Ganguli</summary>
 
 Endued with great energy, he hath been wronged by Duryodhana. If he were not high-minded, the would in wrath burn the Dhritarashtras. I do not so much dread Arjuna or Bhima or Krishna or the twin brothers as I dread the wrath of the king, O Suta, when his wrath is excited. His austerities are great; he is devoted to Brahmacharya practices. His heart's wishes will certainly be fulfilled.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुंतीपुत्र पांडव अजातशत्रुवु धार्मिक. मर्यादॆयन्नु कळॆदुकॊळ्ळुव कॆलसगळन्नु माडदे इरुववनु. मत्तु तरस्वी. आ मनस्वियु दुर्योधननिंद मोसगॊंडिद्दानॆ. कृद्धनागि अवनु धार्तराष्ट्ररन्नु सुट्टुबिडुवुदिल्लवे?
+
+सूत! क्रोधदीप्तनाद राजन सिट्टिगॆ सदैव हॆदरुवष्टु नानु अर्जुन, वासुदेव, भीम अथवा यमळरिगॆ हॆदरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1114,6 +1270,17 @@ When I think of his wrath, O Sanjaya, and consider how just it is, I am filled w
 Possessed of great learning, he is ever devoted to their cause.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपस्सु मत्तु ब्रह्मचर्यदिंद युक्तनाद अवनु मनस्सिनल्लि संकल्पिसिदुदु सिद्धियागुत्तदॆ. संजय! अवन क्रोधवन्नु मत्तु अदु ऎष्टु न्यायवादुदु ऎंदु तिळिदाग नन्नन्नु भीतियु आवरिसुत्तदॆ.
+
+नन्निंद कळुहिसल्पट्ट रथदल्लि शीघ्रवागि पांचालराजन सेनॆयु तंगिरुवल्लिगॆ होगु. अजातशत्रुविन कुशलवन्नु केळु. पुनः पुनः अवनन्नु प्रीतियिंद मातनाडिसु.
+
+मगू! नीनु महामात्रनू, वीर्यवतनू, उदारनू, अनामयनू आद जनार्दननन्नु भेटियागुवॆ. नन्न मातिनंतॆ कुशलवन्नु केळुवॆ मत्तु धृतराष्ट्रनु पांडवरॊंदिगॆ शांतियन्नु बयसुत्तानॆ ऎंदु हेळुवॆ.
+
+सूत! कुंतीपुत्रनु वासुदेवन मातिल्लदे एनन्नू माडलार. कृष्णनु अवरिगॆ आत्मदष्टे प्रियनादवनु. विध्वांसनाद अवनु नित्यवू अवर एळ्गॆय कॆलसवन्ने माडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य क्रोधं संजयाहं समीक्ष्य  
@@ -1166,6 +1333,13 @@ Possessed of great learning, he is ever devoted to their cause.
 Thou wilt also enquire about the welfare of all the assembled sons of Pandu and the Srinjayas and Satyaki and Virata and all the five sons of Draupadi, professing to be a messenger from me. And whatsoever also thou mayst deem to be opportune, and beneficial for the Bharata race, all that, O Sanjaya, thou must say in the midst of those kings,--everything, in sooth, that may not be unpalatable or provocative of war.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरन्नु, सृंजयरन्नु, जनार्दननन्नु, युयुधाननन्नु, विराटनन्नु, मत्तु ऐवरु द्रौपदेयरन्नू भेटिमाडि नन्न मातिनंतॆ कुशलवन्नु केळु.
+
+संजय! अल्लि इन्नू इतर कालक्कॆ तक्कंतह, भारतर हितवॆंदॆनिसिद, अस्वीकृतगॊळ्ळद, युद्धवन्नु सूचिसद ऎल्लवन्नू राजमध्यदल्लि हेळु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रियश्चैषामात्मसमश्च कृष्णो  
@@ -1183,6 +1357,11 @@ Thou wilt also enquire about the welfare of all the assembled sons of Pandu and 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 क्योंकि श्रीकृष्ण इनको आत्माके समान प्रिय हैं। श्रीकृष्ण विद्वान् हैं और सदा पाण्डवोंके हितके कार्यमें लगे रहते हैं। संजय! तुम वहाँ एकत्र हुए पाण्डवों तथा सृंजयवंशी क्षत्रियोंसे और श्रीकृष्ण, सात्यकि, राजा विराट एवं द्रौपदीके पाँचों पुत्रोंसे भी मेरी ओरसे स्वास्थ्यका समाचार पूछना। इसके सिवा जैसा अवसर हो और जिसमें तुम्हें भरतवंशियोंका हित प्रतीत हो, वैसी बातें पाण्डवपक्षके लोगोंसे कहना। राजाओंके बीचमें ऐसा कोई वचन न कहना, जो उनके क्रोधको बढ़ाने तथा युद्धका कारण बने॥३९-४०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि संजययान पर्वदल्लि धृतराष्ट्रसंदेशदल्लि इप्पत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

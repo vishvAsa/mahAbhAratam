@@ -22,6 +22,11 @@ title_full = "228 शार्ङ्गकोपाख्यान—मन्�
 
 शार्ङ्गकोपाख्यान—मन्दपाल मुनिके द्वारा जरिता-शार्ङ्गिकासे पुत्रोंकी उत्पत्ति और उन्हें बचानेके लिये मुनिका अग्निदेवकी स्तुति करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+खांडवदहनदल्लि सारंगगळु एकॆ सायलिल्ल ऎन्नुव जनमेजयन प्रश्नॆगॆ वैशंपायननु उत्तरिसिद्दुदु (1-5). संतानविल्लदे इरुवुदरिंद तनगॆ लोकगळु दॊरॆयुत्तिल्लवॆन्नुवुदन्नु ऋषि मंदपालनु देवतॆगळिंद तिळियुवुदु (6-14). अवनु शांगृकॆ जरितॆयल्लि नाल्वरु मक्कळन्नु पडॆदु, खांडवदहनद समयदल्लि अग्नियन्नु स्तुतिसिदुदु; अग्नियु अवन मक्कळन्नु सुडुवुदिल्लवॆंदु भरवसॆयन्नित्तुदुदु (15-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "228 शार्ङ्गकोपाख्यान—मन्�
 (Khandava-daha Parva continued)
 
 "Janamejaya said, 'O Brahmana, tell me why and when that forest burnt in that way, Agni consumed not the birds called Sarngakas?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “ब्रह्मन्! आ वनवु उरियुत्तिरुवाग अग्नियु सारंगगळन्नु एकॆ सुडलिल्ल ऎन्नुवुदन्नु नडॆदहागॆ हेळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +84,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! इस प�
 Thou hast, O Brahmana, recited (to us) the cause of Aswasena and the Danava Maya not having been consumed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! अश्वसेन मत्तु दानव मयरु एकॆ सुट्टुहोगलिल्ल ऎन्नुवुदक्कॆ कारणवन्नु हेळिद्दीयॆ. आदरॆ सारंगगळ कुरितु हेळलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदाहे ह्यश्वसेनस्य दानवस्य मयस्य च।  
@@ -99,6 +114,11 @@ Thou hast, O Brahmana, recited (to us) the cause of Aswasena and the Danava Maya
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! सारंगगळु नाशहॊंददे इद्दुदु ऒंदु अद्भुतवे सरि. आ अग्निसम्मर्ददल्लि अवुगळु हेगॆ विनाशवागलिल्ल ऎन्नुवुदन्नु हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -138,6 +158,11 @@ But thou hast not as yet said what the cause was of the escape of the Sarngakas?
 "Vaisampayana said, 'O slayer of all foes, I shall tell thee all as to why Agni did not burn up those birds during the conflagration.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! आग अग्नियु सारंगगळन्नु एकॆ सुडलिल्ल ऎन्नुवुदन्नु सर्ववागि यथावत्तागि हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदर्थं शार्ङ्गकानग्निर्न ददाह तथागते।  
@@ -161,6 +186,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुद
 <details><summary>Ganguli</summary>
 
 There was, O king, a great Rishi known by the name of Mandapala, conversant with all the shastras, of rigid vows, devoted to asceticism, and the foremost of all virtuous persons. Following in the wake of Rishis that had drawn up their virile fluid, that ascetic, O monarch, with every sense under complete control, devoted himself to study and virtue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मंदपालनॆंदु प्रसिद्ध धर्मज्ञरल्लि मुख्यतम संशितव्रत तपस्वि महर्षियु इद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -188,6 +218,11 @@ There was, O king, a great Rishi known by the name of Mandapala, conversant with
 Having reached the opposite shores of asceticism, O Bharata, he left his human form and went to the region of the Pitris. But going thither he failed to obtain the (expected) fruit of his acts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ऊर्ध्वरेतस ऋषिगळ मार्गवन्नु हिडिदिद्द आ विजितेंद्रिय तपस्वियु धर्मरतनागि स्वाध्यायदल्लि निरतनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मार्गमाश्रितो राजन्नृषीणामूर्ध्वरेतसाम् ।  
@@ -207,6 +242,11 @@ Having reached the opposite shores of asceticism, O Bharata, he left his human f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! तपस्सिन पराकाष्टॆयन्नु तलुपिद अवनु देहवन्नु तॊरॆदु पितृलोकवन्नु सेरिदनु. आदरॆ अल्लि अवनिगॆ फलवु दॊरॆयलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +271,11 @@ Having reached the opposite shores of asceticism, O Bharata, he left his human f
 <details><summary>Ganguli</summary>
 
 He asked the celestials that sat around the king of the dead as to the cause of his treatment, saying, 'Why have these regions become unattainable by me,--regions that I had thought had been acquired by me by my ascetic devotions? Have I not performed those acts whose fruits are these regions?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गळिसिद्दरू तन्न तपस्सिनिंद फलवु दॊरॆयदे इद्द लोकगळन्नु कंड अवनु धर्मराजन समीपदल्लि कुळितिद्द दिवौकसरिगॆ केळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -265,6 +310,11 @@ Ye inhabitants of heaven, tell me why these regions are shut against me! I will 
 "The celestials answered, 'Hear, O Brahmana, of those acts and things on account of which men are born debtors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नानु तपस्सिनिंद गळिसिद ई लोकगळु ननगॆ एकॆ मुच्चिहोगिवॆ? नानु एनन्नु माडिल्लवॆंदु इदु नन्न कर्म फलवागिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमर्थमावृता लोका ममैते तपसार्जिताः।  
@@ -289,6 +339,11 @@ _मन्दपाल बोले—_ देवताओ! मेरी तप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदरिंदागि नन्न तपस्सिन फलवु दॊरॆयदे इदॆयो अदन्नु माडुत्तेनॆ. दिवौकसरे! हेळिरि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +377,11 @@ _मन्दपाल बोले—_ देवताओ! मेरी तप�
 Without doubt, it is for religious rites, studies according to the ordinance, and progeny, that men are born debtors. These debts are all discharged by sacrifices, asceticism, and offspring. Thou art an ascetic and hast also performed sacrifices; but thou hast no offspring. These regions are shut against thee only for want of children. Beget children, therefore!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु हेळिदरु: “ब्रह्मन्! मानवरु यावुदक्कॆ ऋणिगळागि हुट्टुत्तारॆ ऎन्नुवुदन्नु केळु: क्रियॆ, ब्रह्मचर्य मत्तु संतान. इदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋणिनो मानवा ब्रह्मन् जायन्ते येन तच्छृणु।  
@@ -343,6 +403,11 @@ _देवताओंने कहा—_ ब्रह्मन्! मनु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवॆल्लवुगळन्नू यज्ञ, तपस्सु मत्तु सुतरिंद तीरिसबहुदु. नीनु तपस्वि मत्तु यज्ञकर्तृवागिद्दीयॆ. आदरॆ निनगॆ मक्कळिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -372,6 +437,11 @@ _देवताओंने कहा—_ ब्रह्मन्! मनु�
 <details><summary>Ganguli</summary>
 
 Thou shalt then enjoy multifarious regions of felicity. The Vedas declared that the son rescueth the father from a hell called Put. Then, O best of Brahmanas, strive to beget offspring.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मुनि! पु ऎंब हॆसरिन नरकदिंद पितृगळन्नु पारुमाडुवनन्नु पुत्र ऎंदु करॆयुत्तारॆ. द्विजसत्तम! आदुदरिंद कुलवन्नु मुंदुवरॆसिकॊंडु होगुव संतानक्कॆ प्रयत्निसु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -409,6 +479,11 @@ Thou shalt then enjoy multifarious regions of felicity. The Vedas declared that 
 "Vaisampayana continued, 'Mandapala, having heard these words of the dwellers in heaven, reflected how best he could obtain the largest number of offspring within the shortest period of time. The Rishi, after reflection, understood that of all creatures birds alone were blest with fecundity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “दिवौकसर आ मातुगळन्नु केळिद मंदपालनु नानु ऎल्लि शीघ्रवागि बहळ मक्कळन्नु पडॆयबहुदु ऎंदु योचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा मन्दपालस्तु वचस्तेषां दिवौकसाम्।  
@@ -432,6 +507,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Assuming the form of a Sarngaka the Rishi had connection with a female bird of the same species called by the name of Jarita. And he begat upon her four sons who were all reciters of the Vedas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ योचिसुत्तिरुवाग पक्षिगळिगॆ बहळ मक्कळु आगुत्तवॆ ऎंब योचनॆयु अवनिगॆ बंदितु. अवनु सारंगनागि जरिता ऎन्नुव सारंगियॊडनॆ सेरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -476,6 +556,11 @@ Assuming the form of a Sarngaka the Rishi had connection with a female bird of t
 Leaving all those sons of his with their mother in that forest, while they were still within eggs, the ascetic went to (another wife called by the name of) Lapita.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळल्लि अवनु ब्रह्मवादिगळाद नाल्कु पुत्ररन्नु पडॆदनु. इन्नू अंडदल्लिये इद्द तन्न बाल सुतरन्नु तायियॊडनॆ वनदल्लिये बिट्टु आ मुनियु लपितळ कडॆ हॊरटुहोदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां पुत्रानजनयच्चतुरो ब्रह्मवादिनः ।  
@@ -518,6 +603,11 @@ Leaving all those sons of his with their mother in that forest, while they were 
 And, O Bharata, when the exalted sage went away for the company of Lapita, moved by affection for her offspring, Jarita became very thoughtful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आ महाभागनु लपितॆय कडॆ हॊरटुहोद नंतर जरितॆयु मक्कळ मेलिन प्रीतियिंदागि बहळ चिंतिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् गते महाभागे लपितां प्रति भारत ॥ १८ ॥  
@@ -553,6 +643,11 @@ And, O Bharata, when the exalted sage went away for the company of Lapita, moved
 <details><summary>Ganguli</summary>
 
 Though forsaken by their father in the forest of Khandava, Jarita, anxious in her affection for them, could not forsake her offspring, those infant Rishis encased in eggs. Moved by parental affection, she brought up these children born of her, herself following the pursuits proper to her own species.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! इन्नू हुट्टदे अंडदल्लिये इद्द आ पुत्र ऋषिगळन्नु खांडववनदल्लि आर्त जरितॆयु बिट्टु होगलारदे स्नेहविक्लवळागि हुट्टिद अवरन्नु पालिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -594,6 +689,11 @@ Though forsaken by their father in the forest of Khandava, Jarita, anxious in he
 Some time after, the Rishi, in wandering over that forest in the company of Lapita, saw Agni coming towards Khandava to burn it down. Then the Brahmana Mandapala, knowing the intention of Agni and remembering also that his children were all young moved by fear, gratified the god, of the burning element, that regent of the universe, endued with great energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर अग्नियु खांडववन्नु सुडलु बरुत्तिरुवुदन्नु नोडिद ऋषि मंदपालनु लपितळॊडनॆ आ वनक्कॆ धाविसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽग्निं खाण्डवं दग्धुमायान्तं दृष्टवानृषिः।  
@@ -614,6 +714,11 @@ Some time after, the Rishi, in wandering over that forest in the company of Lapi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन संकल्पवन्नु तिळिदु मत्तु पुत्ररु बालकरॆंदु तिळिदु आ विप्रर्षि ब्राह्मणनु तन्न पुत्रर रक्षणॆगॆ भीतनागि महौजस लोकपाल जातवेदसनन्नु स्तुतिस तॊडगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -656,6 +761,11 @@ Some time after, the Rishi, in wandering over that forest in the company of Lapi
 And he did this, desiring to put in a word for his unfledged offspring.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मंदपालनु हेळिदनु: “अग्नि! नीनु सर्वदेवतॆगळ बायि! नीनु हव्यवन्नु सागिसुववनु! नीनु सर्वभूतगळ अंतराळदल्लि गूढवागिद्दीयॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमग्ने सर्वलोकानां मुखं त्वमसि हव्यवाट् ॥ २३ ॥
@@ -686,6 +796,11 @@ _मन्दपालने कहा—_ अग्निदेव! आप स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कव्यरु निन्नन्नु ऒंदे ऎंदु करॆयुत्तारॆ आदरॆ पुनः त्रिविधवॆंदू करॆयुत्तारॆ. निन्नन्नु अष्टधा ऎंदु कल्पिसि यज्ञवाहननॆंदू कल्पिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -722,6 +837,11 @@ _मन्दपालने कहा—_ अग्निदेव! आप स�
 Addressing Agni, the Rishi said, 'Thou art, O Agni, the mouth of all the worlds!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु ई विश्ववन्नु सृष्टिसिदवनु ऎंदु परमऋषिगळु हेळुत्तारॆ. हुताशन! नीनिल्लदे ई जगत्तु क्षणमात्रदल्लि अदृश्यवागिबिडुत्तदॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वामष्टधा कल्पयित्वा यज्ञवाहमकल्पयन् ।  
@@ -751,6 +871,11 @@ Addressing Agni, the Rishi said, 'Thou art, O Agni, the mouth of all the worlds!
 <details><summary>Ganguli</summary>
 
 Thou art the carrier of the sacrificial butter! O purifier (of all sins), thou movest invisible with the frame of every creature! The learned have spoken of thee as an One, and again as possessed of triple nature. The wise perform their sacrifices before thee, taking thee as consisting of eight (mouths). The great Rishis declare that this universe hath been created by thee. O thou that feedest on sacrificial butter, without thee this whole universe would be destroyed in a single day.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विप्ररु पत्नि मत्तु सुतर सहित निन्नन्नु नमस्करिसिये स्वकर्मगळन्नु माडलु शाश्वत जयद दारियल्लि नडॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -789,6 +914,11 @@ Thou art the carrier of the sacrificial butter! O purifier (of all sins), thou m
 Bowing to thee, the Brahmanas, accompanied by their wives and children, go to eternal regions won by them by help of their own deeds. O Agni, the learned represent thee as the clouds in the heavens charged with lightning. O Agni, the flames put forth by thee consume every creature. O thou of great splendour, this universe hath been created by thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु तम्म मिंचुगळिंद पूर्वदिक्किन आकाशवन्नु मुट्टुव मोडगळॆंदु हेळुत्तारॆ. निन्न मुखदिंद हॊरबरुव ज्वालॆयु सर्वभूतगळन्नु सुडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वामग्ने जलदानाहुः खे विषक्तान् सविद्युतः ॥ २७ ॥
@@ -822,6 +952,11 @@ Bowing to thee, the Brahmanas, accompanied by their wives and children, go to et
 <details><summary>Ganguli</summary>
 
 The Vedas are thy word.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाद्युते! जातवेद! ई विश्ववु निन्नदे सृष्टि! सर्व कर्मगळू चराचर भूतगळू निन्निंदले विहितवागिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -859,6 +994,11 @@ The Vedas are thy word.
 All creatures, mobile and immobile, depend upon thee. Water primarily dependeth on thee, so also the whole of this universe. All offerings of clarified butter and oblations of food to the pitris have been established in thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नीरु निन्निंदले विहितवागित्तु. ई सर्व जगत्तू निन्निंदले विहितवागिदॆ. हव्य कव्यगळॆल्लवू यथावत्तागि निन्नन्ने आधरिसिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तवैव कर्म विहितं भूतं सर्वं चराचरम्।  
@@ -888,6 +1028,11 @@ All creatures, mobile and immobile, depend upon thee. Water primarily dependeth 
 <details><summary>Ganguli</summary>
 
 O god, thou art the consumer, and thou art the creator and thou art Vrihaspati himself (in intelligence). Thou art the twin Aswins; thou art Surya; thou art Soma; thou art Vayu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अग्नि! नीने ज्वलन! नीने धाता मत्तु बृहस्पति! नीनॆ अश्विनी देवतॆगळु! यम, मित्र, सोम मत्तु अनिलनू नीने!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -927,6 +1072,11 @@ O god, thou art the consumer, and thou art the creator and thou art Vrihaspati h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नृप! मंदपालन ई स्तुतियिंद पावकनु आ अमिततेजस मुनियल्लि संतुष्टनादनु. प्रीतात्मनागि अवनल्लि “निनगिष्टवाद एनन्नु माडलि?” ऎंदु केळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -968,6 +1118,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 "Vaisampayana continued, 'O monarch, thus praised by Mandapala, Agni was gratified with that Rishi of immeasurable energy; and the god, well-pleased, replied, 'What good can I do to thee?' Then Mandapala with joined palms said unto the carrier of clarified butter, 'While thou burnest the forest of Khandava, spare my children.' The illustrious bearer of clarified butter replied, 'So be it.' It was, therefore, O monarch, that he blazed not forth, while consuming the forest of Khandava, for the destruction of Mandapala's children.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मंदपालनु अंजलीबद्धनागि हव्यवाहननिगॆ हेळिदनु: “खांडववनवन्नु दहिसुवाग नन्न पुत्ररन्नु बिट्टुबिडु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीन्मन्दपालः प्राञ्जलिर्हव्यवाहनम् ।  
@@ -988,6 +1143,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भगवान् हव्यवाहननु हागॆये आगलॆंदु उत्तरिसि, अदे समयदल्लि खांडववनवन्नु सुडुव इच्छॆयिंद तन्न ज्वालॆगळन्नु पसरिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेति तत् प्रतिश्रुत्य भगवान् हव्यवाहनः।  
@@ -997,6 +1157,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘बहुत अच्छा’ कहकर भगवान् हव्यवाहनने वैसा करनेकी प्रतिज्ञा की और उस समय खाण्डववनको जलानेके लिये वे प्रज्वलित हो उठे॥३४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि खांडवदाहपर्वदल्लि शांङृकोपाख्यान ऎन्नुव इन्नूरा इप्पत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

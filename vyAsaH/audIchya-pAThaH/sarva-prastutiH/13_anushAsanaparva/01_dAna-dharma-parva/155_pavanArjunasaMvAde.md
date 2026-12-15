@@ -14,6 +14,11 @@ title_full = "155 ब्रह्मर्षि अगस्त्य और �
 
 ब्रह्मर्षि अगस्त्य और वसिष्ठके प्रभावका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अगस्त्यन महात्म्यॆ (1-14). वसिष्ठन महात्म्यॆ (15-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "155 ब्रह्मर्षि अगस्त्य और �
 <details><summary>Ganguli</summary>
 
 "Bhishma said, "Thus addressed, king Arjuna remained silent. The god of wind once more spoke to him, 'Listen now, O king, to the story of the greatness of the Brahmana Agastya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “वायुवु इदन्नु हेळलु राजनु सुम्मने इद्दनु. आग वायुवु हेळिदनु: “राजन्! ब्राह्मण अगस्त्यन महात्म्यॆयन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 Once on a time, the gods were subjugated by the Asuras upon which they became very cheerless. The sacrifices of the deities were all seized, and the Swadha of the Pitris was also misappropriated. Indeed, O Chief of the Haihayas, all the religious acts and observances of human beings also were suspended by the Danavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+असुररिंद सोत देवतॆगळु निरुत्साहरागिद्दरु. अवर यज्ञभागगळन्नू पितृगळ स्वधा ऎल्लवन्नू अवरु अपहरिसिद्दरु.
+
+हैहयर्षभ! मानवर कर्मगळन्नू यज्ञगळन्नू दानवरु भ्रष्टगॊळिसिदरु. आग देवतॆगळु भूमिय मेलॆ अलॆदाडुत्तिद्दरॆंदु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असुरैर्निर्जिता देवा निरुत्साहाश्च ते कृताः।  
@@ -87,6 +104,11 @@ Once on a time, the gods were subjugated by the Asuras upon which they became ve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग ऒम्मॆ अवरु आदित्यवर्चस्सिनिंद बॆळगुत्तिद्द तेजोयुक्तनाद विपुलव्रत अगस्त्यनन्नु कंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -113,6 +135,11 @@ Once on a time, the gods were subjugated by the Asuras upon which they became ve
 Divested of their prosperity, the deities wandered over the earth as we have heard.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! देवतॆगळु यशस्सिनिंद आवृतनागिद्द आ महात्मनन्नु नोडि अभिवंदिसि कालक्कॆ तक्कुदाद ई मातन्नाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवाद्य तु तं देवाः पृष्ट्‌वा कुशलमेव च।  
@@ -132,6 +159,11 @@ Divested of their prosperity, the deities wandered over the earth as we have hea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“मुनिपुंगव! युद्धदल्लि नावु दानवरिंद भग्नरादॆवु. ऐश्वर्यदिंदलू वंचितरादॆवु. अदरिंद नम्मल्लि तीव्र भयवुंटागिदॆ. नीने नम्मन्नु रक्षिसबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -156,6 +188,11 @@ Divested of their prosperity, the deities wandered over the earth as we have hea
 <details><summary>Ganguli</summary>
 
 One day, in course of their wandering they met Agastya of high vows, that Brahmana, O king, who was endued with great energy and splendour which was as blazing as that of the sun. Saluting him duly, the deities made the usual enquiries of politeness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु हीगॆ हेळलु अगस्यनु कुपितनादनु. आ तेजस्वियु युगांत्यद कालाग्नियंतॆ प्रज्वलिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -183,6 +220,11 @@ One day, in course of their wandering they met Agastya of high vows, that Brahma
 They then, O King, said these words unto that high-souled one, 'We have been defeated by the Danavas in battle and have, therefore, fallen off from affluence and prosperity. Do thou, therefore, O foremost of ascetics, rescue us from this situation of great fear.' Thus informed of the plight to which the deities had been reduced, Agastya became highly incensed (with the Danavas). Possessed of great energy, he at once blazed forth like the all-consuming fire at the time of the universal dissolution. With the blazing rays that then emanated from the Rishi, the Danavas began to be burnt. Indeed, O king, thousands of them began to drop down from the sky. Burning with the energy of Agastya, the Danavas, abandoning both heaven and earth, fled towards the southern direction. At that time the Danava king Vali was performing a Horse-sacrifice in the nether regions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! अवनिंद हॊरहॊम्मिद बॆंकिय किडिगळ जालदिंदले सहस्रारु दानवरु दग्धरागि अंतरिक्षदिंद कॆळक्कुरुळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन दीप्तांशुजालेन निर्दग्धा दानवास्तदा।  
@@ -202,6 +244,11 @@ They then, O King, said these words unto that high-souled one, 'We have been def
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अगस्त्यन तेजस्सिनिंद सुट्टुहोगुत्तिद्द आ दैत्यरु ऎरडू लोकगळन्नू परित्यजिसि दक्षिण दिक्किगॆ ओडि होदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -226,6 +273,11 @@ They then, O King, said these words unto that high-souled one, 'We have been def
 <details><summary>Ganguli</summary>
 
 Those great Asuras who were with him in those regions or who were dwelling in the bowels of the earth, were not burnt. The deities, upon the destruction of their foes, then regained their own regions, their fears entirely dispelled. Encouraged by what he accomplished for them, they then solicited the Rishi to destroy those Asuras who had taken refuge within the bowels of the earth or in the nether regions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बलियादरो आग भूमिगॆ होगि अश्वमेधयज्ञदल्लि तॊडगिद्दनु. आग अवन जॊतॆयल्लि भूमिय मेलिद्द महासुररु स्वस्थरागिद्दरु. अवरु अगस्त्यन तेजस्सिनिंद सुट्टुहोगलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -253,6 +305,11 @@ Those great Asuras who were with him in those regions or who were dwelling in th
 Thus solicited by the gods, Agastya replied unto them, saying, 'Yes, I am fully competent to consume those Asuras that are dwelling underneath the earth; but if I achieve such a feat, my penances will suffer a diminution.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर पुनः तम्म लोकगळन्नु पडॆदु सुररु शांतरादरु. मत्तॆ देवतॆगळु अवनिगॆ “भूमिय मेलिद्द असुररन्नु संहरिसु!” ऎंदु केळिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो लोकाः पुनः प्राप्ताः सुरैः शान्तभयैर्नृप।  
@@ -278,6 +335,11 @@ Thus solicited by the gods, Agastya replied unto them, saying, 'Yes, I am fully 
 Hence, I shall not exert my power.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! आग अवनु देवतॆगळिगॆ “भूमिय मेलिरुववरन्नु दहिसलु नानु शक्यनागिल्ल. अवरन्नु सुट्टरॆ नन्न तपस्सु क्षीणवागुत्तदॆ. आदुरिंद अवरन्नु सुडुवुदिल्ल” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः प्राह देवान् स न शक्तोऽस्मि महीगतान्।  
@@ -301,6 +363,11 @@ Hence, I shall not exert my power.'
 <details><summary>Ganguli</summary>
 
 Even thus, O king, were the Danavas consumed by the illustrious Rishi with his own energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! हीगॆ भावितात्म भगवान् अगस्यनु तन्नदे तेजस्सिनिंद दानवरन्नु सुट्टुहाकिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -336,6 +403,11 @@ Even thus did Agastya of cleansed soul, O monarch, accomplish that feat with the
 "Bhishma continued, 'Thus addressed, king Arjuna remained silent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! नानु हेळिदंतॆ अगस्त्यनु हीगिद्दनु. अगस्त्यनिगिंतलू श्रेष्ठनाद क्षत्रियनिद्दरॆ हेळु. अथवा नानु मुंदुवरिसि हेळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईदृशश्चाप्यगस्त्यो हि कथितस्ते मयानघ।  
@@ -366,6 +438,11 @@ Even thus did Agastya of cleansed soul, O monarch, accomplish that feat with the
 The god of wind once more said, 'Hear, O king, one of the great feats of the illustrious Vasishtha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वायुवु हीगॆ हेळलु राजनु सुम्मनादनु. आग वायुवु हेळिदनु: “राजन्! यशस्वी वसिष्ठन मुख्य कर्मद कुरितु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स तदा तूष्णीमभूद् वायुस्ततोऽब्रवीत्।  
@@ -389,6 +466,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! उन�
 <details><summary>Ganguli</summary>
 
 Once on a time the deities were engaged in performing a sacrifice on the shores of the lake Vaikhanasa. Knowing of his puissance, the sacrificing gods thought of Vasishtha and made him their priest in imagination.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठमुनिय महिमॆयन्नु तिळिदु मनसारॆ अवन शरणुहॊक्कु आदित्यरु मानससरोवरद बळि सत्रदल्लि तॊडगिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -416,6 +498,11 @@ Once on a time the deities were engaged in performing a sacrifice on the shores 
 Meanwhile, seeing the gods reduced and emaciated in consequence of the Diksha they were undergoing, a race of Danavas, of the name of Khalins, of statures as gigantic as mountains, desired to slay them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यज्ञद यजमानरागि दीक्षॆयन्नु पडॆद देवतॆगळु व्यग्ररू, दीनरू, दुर्बलरू आगिरुवुदन्नु कंडु पर्वतगळंतह शरीरवुळ्ळ खलि ऎंब हॆसरिन दानवरु अवरन्नु संहरिसलु बयसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यजमानांस्तु तान्‌ दृष्ट्‌वा सर्वान् दीक्षानुकर्शितान्।  
@@ -439,6 +526,11 @@ Meanwhile, seeing the gods reduced and emaciated in consequence of the Diksha th
 <details><summary>Ganguli</summary>
 
 Those amongst the Danavas that were either disabled or slain in the fight were plunged into the waters of the Manasa lake and in consequence of the boon of the Grandsire they instantly came back to vigour and life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हत्तिरदल्लिये ब्रह्मनु वरवन्नित्तिद्द सरोवरवित्तु. सत्त दानवरन्नु अल्लि हाकिदाग अवरु जीवितरागि मेलेळुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -466,6 +558,13 @@ Those amongst the Danavas that were either disabled or slain in the fight were p
 <details><summary>Ganguli</summary>
 
 Taking up huge and terrible mountain summits and maces and trees, they agitated the waters of the lake, causing them to swell up to the height of a hundred yojanas. They then ran against the deities numbering ten thousand. Afflicted by the Danavas, the gods then sought the protection of their chief, Vasava-Sakra, however, was soon afflicted by them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु महाघोर पर्वतगळन्नू, परिघगळन्नू, वृक्षगळन्नू हिडिदु शतयोजन विस्तीर्णद आ सरोवरवन्नु क्षोभॆगॊळिसुत्ता मेलेळुत्तिद्दरु.
+
+हत्तु साविर दानवरु बॆन्नट्टि बरलु आर्दितराद देवतॆगळु वासवन शरणुहॊक्करु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -497,6 +596,13 @@ Taking up huge and terrible mountain summits and maces and trees, they agitated 
 In his distress he sought the protection of Vasishtha. At this, the holy Rishi Vasishtha assured the deities, dispelling their fears. Understanding that the gods had become exceedingly cheerless, the ascetic did this through compassion. He put forth his energy and burnt, without any exertion, those Danavas called Khalins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यथितनाद शक्रनु वसिष्ठन शरणुहॊक्कनु. आग भगवान् ऋषि वसिष्ठनु अवरिगॆ अभयवन्नित्तनु.
+
+अवरु हागॆ दुःखितरादुदन्नु तिळिदु परम दयाळुवाद मुनियु तन्नदे तेजस्सिनिंद स्वल्पवू यत्नविल्लदे आ खलिगळन्नु संहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च तैर्व्यथितः शक्रो वसिष्ठं शरणं ययौ।  
@@ -526,6 +632,13 @@ In his distress he sought the protection of Vasishtha. At this, the holy Rishi V
 Possessed of wealth of penances, the Rishi brought the River Ganga, who had gone to Kailasa, to that spot. Indeed, Ganga appeared, piercing through the waters of the lake. The lake was penetrated by that river. And as that celestial stream, piercing through the waters of the lake, appeared, it flowed on, under the name of Sarayu. The place whereon those Danavas fell came to be called after them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महातपस्वियु कैलासद कडॆ होगुत्तिद्द गंगानदियन्नु आ सरोवरक्कॆ करॆतंदनु. दिव्य गंगॆयु आ सरोवरद दंडॆगळन्ने ऒडॆदु हाकिदळु.
+
+गंगानदियिंद आ सरोवरवु ऒडॆदुहोगि नदियल्लि सेरलु गंगॆयु सरयू ऎंदादळु. खलिगळु नाशवाद आ प्रदेशवु खलिनदेशवॆंदायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कैलासं प्रस्थितां चैव नदीं गङ्गां महातपाः।  
@@ -553,6 +666,11 @@ Possessed of wealth of penances, the Rishi brought the River Ganga, who had gone
 Even thus were the denizens of Heaven, with Indra at their head, rescued from great distress by Vasishtha, It was thus that those Danavas, who had received boons from Brahman, were slain by that high-souled Rishi. O sinless one, I have narrated to thee the feat which Vasishtha accomplished. Shall I go on? Or, will you say anything!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ इंद्रनॊडनॆ देवतॆगळन्नु वसिष्ठनु रक्षिसिदनु. ब्रह्मनु वरवन्नु कॊट्टिद्दरू आ दैत्यरु महात्म वसिष्ठनिंद हतरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सेन्द्रा वसिष्ठेन रक्षितास्त्रिदिवौकसः।  
@@ -578,6 +696,11 @@ Even thus were the denizens of Heaven, with Indra at their head, rescued from gr
 Was there a Kshatriya who could be said to surpass the Brahmana Vasishtha?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! इगो नानु निनगॆ वसिष्ठन महत्कर्मद कुरितु हेळिद्देनॆ. वसिष्ठनिगिंतलू श्रेष्ठनाद क्षत्रियनिद्दरॆ हेळु. अथवा नानु मुंदुवरिसि हेळुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् कर्म वसिष्ठस्य कथितं हि मयानघ।  
@@ -587,6 +710,11 @@ Was there a Kshatriya who could be said to surpass the Brahmana Vasishtha?'
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘निष्पाप नरेश! मैंने ब्रह्मर्षि वसिष्ठजीके इस कर्मका वर्णन किया है। मैं कहता हूँ, ब्राह्मण श्रेष्ठ है। यदि वसिष्ठसे बड़ा कोई क्षत्रिय है तो बताओ’॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि पवनार्जुनसंवाद ऎन्नुव नूरानल्वत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

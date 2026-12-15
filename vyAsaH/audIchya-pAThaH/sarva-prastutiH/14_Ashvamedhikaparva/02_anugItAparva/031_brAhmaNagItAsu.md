@@ -14,6 +14,11 @@ title_full = "031 राजा अम्बरीषकी गायी हु�
 
 राजा अम्बरीषकी गायी हुई आध्यात्मिक स्वराज्यविषयक गाथा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ ब्राह्मण दंपतिगळ संवादवन्नु मुंदुवरॆसि हेळिदुदु 1-13).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "031 राजा अम्बरीषकी गायी हु�
 <details><summary>Ganguli</summary>
 
 "The Brahmana said, 'There are three foes in the world. They are said to be ninefold, agreeably to their qualities. Exultation, satisfaction, and joy,--these three qualities appertain to Goodness. Cupidity, wrath, and hatred, these three qualities are said to appertain to Passion. Lassitude, procrastination, and delusion, these three qualities appertain to darkness. Cutting these with showers of arrows, the man of intelligence, free from procrastination, possessed of a tranquil soul, and with his senses under subjection, ventures to vanquish others.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “लोकदल्लि मूरु गुणगळिंद उंटाद ऒंभत्तु शत्रुगळिद्दारॆ: हर्ष, प्रीति मत्तु अभिमान ई मूरु सत्त्वगुणदिंद हुट्टिदवु. शोक, क्रोध मत्तु द्वेष ई मूरु राजस गुणदिंद हुट्टिदवु. स्वप्न, आलस्य मत्तु मोह इवु मूरु तामस गुणदिंद हुट्टिदवु. [^bmr_14_031_31_1]
+
+[^bmr_14_031_31_1]: प्रहर्षः प्रीतिरानंदस्त्रयस्ते सात्विका गुणाः।   तुष्णा क्रोधोऽभिसंरब्धो राजसास्ते गुणाः स्मृताः।   श्रमसंद्रा च मोहश्च त्रयस्ते तामसा गुणाः।।   ऎंब पाठांतरविदॆ. अर्थात् प्रहर्ष, प्रीति, आनंद ई मूरु सत्त्वगुणद प्रभेदगळु. तृष्णॆ, क्रोध मत्तु द्वेषभाव ई मूरु राजसगुणद प्रभेदगळु. श्रम, आलस्य मत्तु मोह ई मूरु तामसगुणद प्रभेदगळु (भरतदर्शन, संपुट 3०).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +76,11 @@ _ब्राह्मणने कहा—_ देवि! इस संसा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रशांतात्मनू जितेंद्रियनू आलस्यरहितनू मत्तु धैर्यवंतनू आदवनु बाणसंघगळिंद इवुगळन्नु कत्तरिसिदरॆ इतर शत्रुगळन्नु गॆल्लबल्लनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -101,6 +118,11 @@ _ब्राह्मणने कहा—_ देवि! इस संसा�
 In this connection, persons conversant with (the occurrence of) ancient cycles recite some verses which were sung in days of old by king Amvarisha who had acquired a tranquil soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई विषयदल्लि हिंदिन कल्पवन्नु तिळिद जनरु राज्यवन्नु आळिद राजा अंबरीषन ई गीतॆयन्नु हाडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र गाथाः कीर्तयन्ति पुराकल्पविदो जनाः।  
@@ -132,6 +154,11 @@ In this connection, persons conversant with (the occurrence of) ancient cycles r
 When diverse kinds of faults were in the ascendant and when the righteous were afflicted, Amvarisha of great fame put forth his strength for assuming sovereignty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दोषगळु हॆच्चुत्तिरलु मत्तु साधुपुरुषर वधॆगळागुत्तिरलु अंबरीषनु बेगने राज्यवन्नु तॆगॆदुकॊंडनॆंदु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुदीर्णेषु दोषेषु बाध्यमानेषु साधुषु।  
@@ -157,6 +184,11 @@ When diverse kinds of faults were in the ascendant and when the righteous were a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु महादोषगळन्नु होगलाडिसि, साधुजनरन्नु गौरविसि महा सिद्धियन्नु पडॆदुकॊंडनु. आग अवनु ई गीतॆयन्नु हाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स निगृह्यात्मनो दोषान् साधून् समभिपूज्य च।  
@@ -180,6 +212,11 @@ When diverse kinds of faults were in the ascendant and when the righteous were a
 <details><summary>Ganguli</summary>
 
 Subduing his own faults and worshipping the righteous, he attained to great success and sang these verses.--I have subdued many faults. I have killed all foes. But there is one, the greatest, vice which deserves to be destroyed but which has not been destroyed by me! Urged by that fault, this Jiva fails to attain to freedom from desire. Afflicted by desire, one runs into ditches without knowing it. Urged by that fault, one indulges in acts that are forbidden. Do thou cut off, cut off, that cupidity with sharp-edged swords. From cupidity arise desires. From desire flows anxiety.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नानु अनेक दोषगळन्नु जयिसिद्देनॆ. सर्वशत्रुगळन्नू संहरिसिद्देनॆ. आदरॆ ऒंदे ऒंदु वध्यवाद दोषवु उळिदुकॊंडुबिट्टिदॆ. अदन्नु नानु संहरिसलागलिल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -207,6 +244,11 @@ Subduing his own faults and worshipping the righteous, he attained to great succ
 The man who yields to desire acquires many qualities that appertain to passion. When these have been acquired, he gets many qualities that appertain to Darkness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई दोषदिंदागिये जंतुगळु तृप्तियन्नु हॊंदुवुदिल्ल. तृष्णार्तनागि नीच कर्मगळन्नु माडुत्तिरुवुदन्नू तिळियुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्प्रयुक्तो जन्तुरयं वैतृष्ण्यं नाधिगच्छति।  
@@ -231,6 +273,11 @@ The man who yields to desire acquires many qualities that appertain to passion. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदरिंदागि माडबारद कार्यगळन्नू नरनु माडुत्तानॆ. ई लोभवन्नु तीक्ष्ण खड्गदिंद कत्तरिसुववनु बिडुगडॆयागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +309,11 @@ The man who yields to desire acquires many qualities that appertain to passion. 
 <details><summary>Ganguli</summary>
 
 In consequence of those qualities, he repeatedly takes birth, with the bonds of body united, and is impelled to action.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोभदिंद तृष्णॆयु हुट्टुत्तदॆ. तृष्णॆयिंद चिंतॆयु हुट्टुत्तदॆ. अवुगळु तगलिकॊंडवनल्लि राजस गुणगळु हॆच्चागुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -299,6 +351,11 @@ In consequence of those qualities, he repeatedly takes birth, with the bonds of 
 Upon the expiration of life, with body becoming dismembered and scattered, he once meets with death which is due to birth itself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ गुणगळिंदागिये अवनु देहबंधनक्कॊळगागि पुनः पुनः हुट्टुत्तानॆ, कर्मगळन्नु माडुत्तानॆ मत्तु हतनागुत्तानॆ. जन्मवु क्षयवागलु देहवु भिन्नवागि हरडिहोदरू पुनः अवनु जन्मवन्नु ताळुत्तानॆ मत्तु मृत्युवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तैर्गुणैः संहतदेहबन्धनः  
@@ -332,6 +389,11 @@ Upon the expiration of life, with body becoming dismembered and scattered, he on
 <details><summary>Ganguli</summary>
 
 Hence, duly understanding this, and subduing cupidity by intelligence, one should desire for sovereignty in one's soul. This is (true) sovereignty. There is no other sovereignty here. The soul, properly understood, is the king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद ई लोभवन्नु चॆन्नागि अवलोकिसि धृतियिंद अदन्नु निग्रहिसि आत्मन राज्यवन्नु बयसबेकु. इदे राज्यवु. बेरॆ यावुदू इल्ल. एकॆंदरॆ इल्लि राजनु नन्नदु ऎन्नुव ऒंदन्ने गॆद्दिरुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -372,6 +434,11 @@ Even these were the verses sung by king Ambarisha of great celebrity, on the sub
 [^g14_14_31_1_n3]: Nilakantha explains that dosha here refers to attachment, cupidity and the rest; while Sadhu implies not men but the virtues of tranquillity and the rest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे यशस्वि राजा अंबरीषनु लोभवॊंदन्ने कडिदु आत्मवॆन्नुव राज्यवन्नु गौरविसि हाडिद गीतॆयु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति राज्ञाम्बरीषेण गाथा गीता यशस्विना।  
@@ -381,6 +448,11 @@ Even these were the verses sung by king Ambarisha of great celebrity, on the sub
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार यशस्वी अम्बरीषने आत्मराज्यको आगे रखकर एकमात्र प्रबल शत्रु लोभका उच्छेद करते हुए उपर्युक्त गाथाका गान किया था॥१३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अनुगीतायां ब्राह्मणगीता ऎन्नुव मूवत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

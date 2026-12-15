@@ -14,6 +14,11 @@ title_full = "017 कौरवमहारथियोंका युद्ध�
 
 कौरवमहारथियोंका युद्धके लिये आगे बढ़ना तथा उनके व्यूह, वाहन और ध्वज आदिका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युद्धक्कॆ सेरिद्द महीपालरिगॆ भीष्मन मातु; कर्णनु तन्न अनुयायि-बंधुगळॊडनॆ शस्त्रवन्नु कॆळगिट्टुदुदु (1-13). कर्णनिल्लदे तवकगॊंड कौरव सेनॆय रणयात्रॆ (14-39).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "017 कौरवमहारथियोंका युद्ध�
 <details><summary>Ganguli</summary>
 
 Sanjaya said,--"Just as the holy Krishna-Dwaipayana Vyasa had said, in that very manner the kings of the Earth, mustered together, came to the encounter. On that day on which the battle commenced Soma approached the region of Pitris. The seven large planets, as they appeared in the firmament, all looked blazing like fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “आ भगवान व्यास कृष्णद्वैपायननु हेळिदहागॆये ऎल्ल महीक्षितरू ऒट्टिगे सेरिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _संजय कहते हैं—_ राजन्! श्रीकृष�
 The Sun, when he rose, seemed to be divided in twain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ दिन सोमनु मघानक्षत्रदल्लिद्दनु. आकाशदल्लि एळु महाग्रहगळु बॆळगुत्तिरुवुदु कंडुबरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मघाविषयगः सोमस्तद् दिनं प्रत्यपद्यत।  
@@ -102,6 +117,11 @@ The Sun, when he rose, seemed to be divided in twain.
 Besides, that luminary, as it appeared in the firmament, seemed to blaze forth in flames.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उदयकालदल्लि सूर्यनु ऎरडागिद्दनो ऎन्नुवंतॆ तोरुत्तित्तु. अल्लदे आ भानुवु आकाशदल्लि काणिसिकॊंडाग ज्वालॆगळॊंदिगॆ उरियुत्तिरुवंतॆ तोरुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विधाभूत इवादित्य उदये प्रत्यदृश्यत।  
@@ -125,6 +145,11 @@ Besides, that luminary, as it appeared in the firmament, seemed to blaze forth i
 <details><summary>Ganguli</summary>
 
 Carnivorous jackals and crows, expecting dead bodies to feast upon, began to utter fierce cries from all directions that seemed to be ablaze.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उरिदु बॆळगुत्तिद्द दिक्कुगळिंद मृतदेहगळन्नु भक्षिसुव नरि-कागॆगळु कॆळगुरुळुव शरीरगळ मांस-रक्तगळ भोजनगळिगागि कादु कूगुत्तिरुवुदु केळि बरुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -157,6 +182,11 @@ Carnivorous jackals and crows, expecting dead bodies to feast upon, began to utt
 <details><summary>Ganguli</summary>
 
 Every day the old grandsire of the Kurus, and the son of Bharadwaja, rising from bed in the morning, with concentrated mind, said,--'Victory to the sons of Pandu'--while those chastisers of foes used (at the same time) yet to fight for thy sake according to the pledge they had given.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदमराद वृद्ध कुरुपितामह मत्तु भरद्वाजात्मजरु, माडिकॊंड ऒप्पंददंतॆ निनगागि पार्थरन्नु ऎदुरिसि युद्धमाडुववरागिद्दरू, प्रतिदिनवू बॆळिग्गॆ ऎद्दु मनस्सन्नु संयमदल्लिरिसिकॊंडु “पांडुपुत्ररिगॆ जयवागलि!” ऎंदु हेळुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -194,6 +224,11 @@ Every day the old grandsire of the Kurus, and the son of Bharadwaja, rising from
 Thy father Devavrata, fully conversant with every duty, summoning all the kings, said these words (unto them).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न पित सर्मधर्मविशेषज्ञ देवव्रतनु महीपालरन्नु करॆदु ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वधर्मविशेषज्ञः पिता देवव्रतस्तव ।  
@@ -217,6 +252,11 @@ Thy father Devavrata, fully conversant with every duty, summoning all the kings,
 <details><summary>Ganguli</summary>
 
 'Ye Kshatriyas, this broad door is open to you for entering heaven. Go ye through it to the region of Sakra and Brahman.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“क्षत्रियरे! स्वर्गद ई महाद्वारवु तॆरॆदुकॊंडिदॆ. इदर मूलक शक्र मत्तु ब्रह्मन लोकगळन्नु सेरि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -244,6 +284,11 @@ Thy father Devavrata, fully conversant with every duty, summoning all the kings,
 The Rishis of olden times have showed you this eternal path. Honour ye yourselves by engaging in battle with attentive minds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ होगिरुव हिंदिनवरु इदे दारियल्लि होगिद्दरु. युद्धदल्लि अव्यग्रमनस्करागि इरुवंतॆ निम्मन्नु नीवु नोडिकॊळ्ळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष वः शाश्वतः पन्थाः पूर्वैः पूर्वतरैः कृतः।  
@@ -269,6 +314,11 @@ The Rishis of olden times have showed you this eternal path. Honour ye yourselve
 Nabhaga, and Yayati, and Mandhatri, and Nahusa, and Nriga, were crowned with success and obtained the highest region of bliss by feats like these.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ नाभाग, ययाति, मांधात, नहुष, नृग मॊदलादवरु इंतहदे कर्मगळिंद संसिद्धरागि परम गतियन्नु पडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाभागोऽथ ययातिश्च मान्धाता नहुषो नृगः।  
@@ -292,6 +342,11 @@ Nabhaga, and Yayati, and Mandhatri, and Nahusa, and Nriga, were crowned with suc
 <details><summary>Ganguli</summary>
 
 To die of disease at home is sin for a Kshatriya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनॆयल्लि व्याधियिंद मरणहॊंदुवुदु क्षत्रियरिगॆ अधर्म. युद्धदल्लि निधनवन्नु हॊंदुवुदे इवर सनातन धर्म.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -324,6 +379,11 @@ To die of disease at home is sin for a Kshatriya.
 The death he meets with in battle is his eternal duty.'--Thus addressed, O bull of Bharata's race, by Bhishma, the kings, looking beautiful in their excellent cars, proceeded to the heads of their respective divisions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! भीष्मनु हीगॆ हेळलु महीपालरु उत्तम रथगळिंद शोभिसुत्तिद्द तम्म तम्म सेनॆगळिगॆ तॆरळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ता महीपाला भीष्मेण भरतर्षभ।  
@@ -349,6 +409,11 @@ The death he meets with in battle is his eternal duty.'--Thus addressed, O bull 
 Only Vikartana's son Karna, with his friends and relatives, O bull of Bharata's race, laid aside his weapons in battle for the sake of Bhishma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ वैकर्तन कर्णनु मात्र तन्न अमात्य- बंधुगळॊंदिगॆ भीष्मन समरदल्लि शस्त्रवन्नु कॆळगिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु वैकर्तनः कर्णः सामात्यः सह बन्धुभिः।  
@@ -372,6 +437,11 @@ Only Vikartana's son Karna, with his friends and relatives, O bull of Bharata's 
 <details><summary>Ganguli</summary>
 
 Without Karna then, thy sons and all the kings on thy side proceeded, making the ten points of the horizon resound with their leonine roars.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग कर्णनिल्लदे तवकगॊंड निन्न पुत्ररु मत्तु राजरु हत्तू दिक्कुगळन्नु सिंहनाददिंद मॊळगिसुत्ता हॊरटरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -405,6 +475,11 @@ Without Karna then, thy sons and all the kings on thy side proceeded, making the
 And their divisions shone brightly, O king, with white umbrellas, banners, standards, elephants, steeds, cars, and foot-soldiers. And the Earth was agitated with the sounds of drums and tabors and cymbals, and the clatter of car-wheels. And the mighty car-warriors, decked with their bracelets and armlets of gold and with their bows (variegated with gold), looked resplendent like hills of fire. And with his large palmyra-standard decked with five stars, Bhishma, the generalissimo of the Kuru army, looked like the resplendent Sun himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्वेत छत्रगळिंद, पताकॆगळिंद, ध्वज, आनॆ, कुदुरॆगळिंद, रथगळिंद, पादातिगळिंद आ सेनॆगळु शोभिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वेतैश्छत्रैः पताकाभिर्ध्वजवारणवाजिभिः ।  
@@ -431,6 +506,11 @@ And their divisions shone brightly, O king, with white umbrellas, banners, stand
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भेरि-पणवगळ शब्धगळिंद, पटहगळ निस्वनगळिंद, रथगालिगळ निनादगळिंद महियु व्याकुलितगॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भेरीपणवशब्दैश्च दुन्दुभीनां च निःस्वनैः।  
@@ -451,6 +531,11 @@ And their divisions shone brightly, O king, with white umbrellas, banners, stand
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कांचनद अंगद-केयूरगळु मत्तु धनुस्सुगळिंद आ महारथरु उरियुत्तिरुव जंगम पर्वतगळंतॆ तोरुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काञ्चनाङ्गदकेयूरैः कार्मुकैश्च महारथाः ।  
@@ -470,6 +555,11 @@ And their divisions shone brightly, O king, with white umbrellas, banners, stand
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महा तालवृक्ष मत्तु ऐदु नक्षत्रगळ ध्वजद कुरुचमूपति भीष्मनु विमल आकाशदल्लिरुव आदित्यनंतॆ निंतिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -501,6 +591,11 @@ And their divisions shone brightly, O king, with white umbrellas, banners, stand
 Those mighty bowmen of royal birth, O bull of Bharata's race, that were on thy side, all took up their positions, O king, as Santanu's son ordered.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! राजन्! निन्न आ ऎल्ल महेष्वास राजरू शांतनवन आदेशदंतॆ तम्म तम्म स्थळगळल्लि निंतुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये त्वदीया महेष्वासा राजानो भरतर्षभ।  
@@ -528,6 +623,13 @@ Those mighty bowmen of royal birth, O bull of Bharata's race, that were on thy s
 (King) Saivya of the country of the Govasanas, accompanied by all the monarchs, went out on a princely elephant worthy of royal use and graced with a banner on its back.
 
 And Aswatthaman, of the complexion of the lotus, went out ready for every emergency, stationing himself at the very head of all the divisions, with his standard bearing the device of the lion's tail.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गोवासन शैब्यनु ऎल्ल राजरॊंदिगॆ राजार्हवाद, पताकॆगळुळ्ळ मातंगराजनॊंदिगॆ नडॆदनु.
+
+ध्वजदल्लि सिंहद बालविद्द पद्मवर्णि अश्वत्थामनु सर्व सेनॆगळ मुंदॆ होगि निंतुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -571,6 +673,11 @@ And Aswatthaman, of the complexion of the lotus, went out ready for every emerge
 And Srutayudha and Chitrasena and Purumitra and Vivinsati, and Salya and Bhurisravas, and that mighty car-warrior Vikarna,--these seven mighty bowmen on their carts and cased in excellent mail, followed Drona's son behind but in advance of Bhishma. The tall standards of these warriors, made of gold, beautifully set up for adorning their excellent cars, looked highly resplendent. The standard of Drona, the foremost of preceptors, bore the device of a golden altar decked with a water-pot and the figure of a bow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रुतायु, चित्रसेन, पुरुमित्र, विविंशति, शल्य, भूरिश्रव, महारथ विकर्ण ई एळु महेष्वासरु, वरवर्णद कवचगळन्नु धरिसि रथगळल्लि निंतु द्रोणपुत्रनन्नु मुंदिट्टुकॊंडु, भीष्मन मुंदॆ सागिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतायुधश्चित्रसेनः पुरुमित्रो विविंशतिः ॥ २१ ॥  
@@ -601,6 +708,11 @@ And Srutayudha and Chitrasena and Purumitra and Vivinsati, and Salya and Bhurisr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवर उत्तम रथगळिगॆ कट्टिद्द ऎत्तरवाद बंगारद ध्वजगळु हॊळॆयुत्तिरुवुदु तोरितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामपि महोत्सेधाः शोभयन्तो रथोत्तमान् ॥ २३ ॥  
@@ -626,6 +738,11 @@ And Srutayudha and Chitrasena and Purumitra and Vivinsati, and Salya and Bhurisr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आचार्य मुख्य द्रोणन बंगारद ध्वजदल्लि कमंडलु विभूषित वेदिय जॊतॆ धनुस्सु इत्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -658,6 +775,11 @@ And Srutayudha and Chitrasena and Purumitra and Vivinsati, and Salya and Bhurisr
 The standard of Duryodhana guiding many hundreds and thousands of divisions bore the device of an elephant worked in gems. Paurava and the ruler of the Kalingas, and Salya, these Rathas took up their position in Duryodhana's van.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनेक शतसहस्र सेनॆगळु हिंबालिसुत्तिरुव दुर्योधनन महा ध्वजवु मणिमय आनॆय चिह्नॆयन्नु हॊंदित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेकशतसाहस्रमनीकमनुकर्षतः ॥ २५ ॥  
@@ -686,6 +808,11 @@ The standard of Duryodhana guiding many hundreds and thousands of divisions bore
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन रथदल्लि प्रमुख रथिगळाद पौरव-कलिंगरु, कांबोजद सुदक्षिण, क्षेमधन्वि सुमित्ररु निंतिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पौरवकालिङ्गौ काम्बोजश्च सुदक्षिणः ॥ २६ ॥  
@@ -709,6 +836,11 @@ The standard of Duryodhana guiding many hundreds and thousands of divisions bore
 <details><summary>Ganguli</summary>
 
 On a costly car with his standard bearing the device of a bull, and guiding the very van (of his division), the ruler of the Magadhas marched against the foe. That large force of the Easterners looking like the fleecy clouds of autumn was (besides) protected by the chief of the Angas (Karna's son Vrishaketu) and Kripa endued with great energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृषभद चिह्नॆय ध्वजविरुव महार्हद रथदल्लि, तन्न सेनॆयन्नु ऎळॆदुकॊंडु होगुत्तिरुवंतॆ मागध नृपनु नडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -737,6 +869,11 @@ On a costly car with his standard bearing the device of a bull, and guiding the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शुभ्र मोडगळंतॆ तोरुत्तिद्द आ पूर्वदवर महासेनॆयन्नु अंगपति मत्तु महात्म कृपरु रक्षिसुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -774,6 +911,11 @@ On a costly car with his standard bearing the device of a bull, and guiding the 
 Stationing himself in the van of his division with his beautiful standard of silver bearing the device of the boar, the famous Jayadratha looked highly resplendent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वराहद मुख्य ध्वजवन्नु हॊंदिद रजत रथदल्लि तन्न सेनॆय प्रमुखनागि जयद्रथनु विराजिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनीकप्रमुखे तिष्ठन् वराहेण महायशाः।  
@@ -804,6 +946,11 @@ Stationing himself in the van of his division with his beautiful standard of sil
 A hundred thousand cars, eight thousand elephants, and sixty thousand cavalry were under his command.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु लक्ष रथगळु, ऎंटु साविर आनॆगळु मत्तु आरु साविर अश्वारूढरु अवन वशदल्लिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतं रथसहस्राणां तस्यासन् वशवर्तिनः।  
@@ -827,6 +974,11 @@ A hundred thousand cars, eight thousand elephants, and sixty thousand cavalry we
 <details><summary>Ganguli</summary>
 
 Commanded by the royal chief of the Sindhus, that large division occupying the very van (of the army) and abounding with untold cars, elephants, and steeds, looked magnificent.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ ध्वजिनी प्रमुख सिंधुपतियिंद पालितगॊंड अनंत रथ-आनॆ-कुदुरॆगळिंद कूडिद महाबलवु शोभिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -854,6 +1006,11 @@ Commanded by the royal chief of the Sindhus, that large division occupying the v
 With sixty thousand cars and ten thousand elephants, the ruler of the Kalingas, accompanied by Ketumat, went out.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरवत्तु साविर रथगळु मत्तु ऒंदु लक्ष आनॆगळ सेनॆय पति कलिंगनु केतुमतनॊंदिगॆ हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्ट्या रथसहस्रैस्तु नागानामयुतेन च।  
@@ -877,6 +1034,11 @@ With sixty thousand cars and ten thousand elephants, the ruler of the Kalingas, 
 <details><summary>Ganguli</summary>
 
 His huge elephants, looking like hills, and adorned with Yantras, lances, quivers and standards, looked exceedingly beautiful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन पर्वतसंकाश महागजगळु यंत्र-तोमर-तूणीरगळिंद मत्तु शोभिसुव पताकॆगळिंद विराजिसिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -904,6 +1066,11 @@ His huge elephants, looking like hills, and adorned with Yantras, lances, quiver
 And the ruler of the Kalingas, with his tall standard effulgent as fire, with his white umbrella, and golden curass, and Chamaras (wherewith he was fanned), shone brilliantly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कलिंगराजनादरो ऎत्तर पादपद ध्वज, श्वेत छत्र, निष्क-चामरगळिंद शोभिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुशुभे केतुमुख्येन पावकेन कलिङ्गकः।  
@@ -928,6 +1095,11 @@ And the ruler of the Kalingas, with his tall standard effulgent as fire, with hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! केतुमाननू कूड विचित्र परम अंकुशद आनॆयन्नु एरि समरदल्लि मेघवन्नेरिद भानुवंतॆ कंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -956,6 +1128,13 @@ And the ruler of the Kalingas, with his tall standard effulgent as fire, with hi
 And Ketumat also, riding on an elephant with a highly excellent and beautiful hook, was stationed in battle, O King, like the Sun in the midst of (black) clouds. And king Bhagadatta, blazing with energy and riding on that elephant of his, went out like the wielder of the thunder. And the two princes of Avanti named Vinda and Anuvinda, who were regarded as equal to Bhagadatta, followed Ketumat, riding on the necks of their elephants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वज्रधरनंतॆ तेजस्सिनिंद बॆळगुत्तिद्द राजा भगदत्तनु उत्तम आनॆय मेलॆ कुळितु हॊरटनु.
+
+आनॆय हॆगलमेलेरि होगुत्तिरुव भगदत्तनॊंदिगॆ, केतुमंतनन्नु अनुसरिसि अवंतिय विंदानुविंदरु हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेजसा दीप्यमानस्तु वारणोत्तममास्थितः ।  
@@ -977,6 +1156,11 @@ And Ketumat also, riding on an elephant with a highly excellent and beautiful ho
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! द्रोण, राज शांतनव, आचार्यपुत्र, बाह्लीक, कृपरिंत रचितगॊंड आ व्यूहवु अनेक रथगळिंद कूडिद्दु, आनॆगळु अदर उत्तमांगगळु, राजरु तलॆगळु, कुदुरॆगळु अदर रॆक्कॆगळागिद्दु, ऎल्लकडॆयिंदलू मेलॆ नोडुत्ता उग्रवागि तोरुत्तित्तु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1012,6 +1196,11 @@ And, O king, arrayed by Drona and the royal son of Santanu, and Drona's son, and
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 द्रोणाचार्य, राजा शान्तनुनन्दन भीष्म, आचार्यपुत्र अश्वत्थामा, बाह्लीक और कृपाचार्यने उस सैन्यव्यूहका निर्माण किया था॥३९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भगवद्गीता पर्वदल्लि सैन्यवर्णनॆयॆंब हदिनेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

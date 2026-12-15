@@ -21,6 +21,11 @@ title_full = "036 राजसूययज्ञमें ब्राह्म�
 
 राजसूययज्ञमें ब्राह्मणों तथा राजाओंका समागम, श्रीनारदजीके द्वारा श्रीकृष्ण-महिमाका वर्णन और भीष्मजीकी अनुमतिसे श्रीकृष्णकी अग्रपूजा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+याग सभॆयल्लि नारदनु ब्रह्मभवनदल्लि रचिसल्पट्ट अंशावतरणवन्नु नॆनपिसिकॊंडु, संपूर्णमानवनागिद्द हरियन्नु कंडु पुळकितनादुदु (1-20). भीष्मन सूचनॆयंतॆ कृष्णनिगॆ प्रथमार्घ्यवन्नु नीडलु, शिशुपालनु अदन्नु आक्षेपिसिद्दुदु (21-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -35,6 +40,11 @@ title_full = "036 राजसूययज्ञमें ब्राह्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नंतर अभिषेकद दिनदंदु ब्राह्मण-राजरुगळु सेरि महर्षिगळ सत्कार कार्यक्कॆ ऒळवेदियन्नु प्रवेशिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -77,6 +87,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 (Arghyaharana Parva)
 
 "Vaisampayana said,--On the last day of the sacrifice when the king was to be sprinkled over with the sacred water, the great Brahmana Rishis ever deserving of respectful treatment, along with the invited kings, entered together the inner enclosure of the sacrificial compound. And those illustrious Rishis with Narada as their foremost, seated at their ease with those royal sages within that enclosure, looked like the gods seated in the mansion of Brahma in the company of the celestial Rishis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदरे मॊदलाद महात्मरु वेदिकॆय हत्तिरदल्लि, राजर्षिगळॊडनॆ ब्रह्म भवनदल्लि देव-देवर्षिगळु हेगॆ ऒट्टिगे कुळितिरुत्तारो हागॆ, कुळितुकॊंडरु. आ अमितौजसरु कर्मगळन्नु ऒंदॊंदागि नॆरवेरिसि मध्यदल्लि अवुगळ कुरितु चर्चिसुत्तिद्दरु.
+
+“इदु सरि! इदु हीगल्ल! इदन्नु हीगॆये माडबेकु! बेरॆ यावरीतियू सरियल्ल!” ऎंदु गुंपिनल्लि परस्पररॊंदिगॆ वादमाडुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -131,6 +148,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदे शास्त्रनिश्चितवॆंदु कॆलवरु चिक्क विषयगळन्नु दॊड्डदागि माडिदरु. इन्नु कॆलवरु दॊड्ड दॊड्ड विषयगळन्नु चिक्क विषयगळन्नागि माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृशानर्थांस्ततः केचिदकृशांस्तत्र कुर्वते ।  
@@ -159,6 +181,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Endued with immeasurable energy those Rishis, having obtained leisure, started various topics of conversation. 'This is so,' 'This is not so,' 'This is even so.' 'This cannot be otherwise,'--thus did many of them engage in discussions with one another.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवु मेधाविगळु इन्नॊब्बर निश्चयगळन्नु आकाशदल्लि ऎसॆद मांसद तुंडन्नु गिडुगवु हेगो हागॆ चिंदिमाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -191,6 +218,11 @@ Endued with immeasurable energy those Rishis, having obtained leisure, started v
 Some amongst the disputants, by well-chosen arguments made the weaker position appear the stronger and the stronger the weaker.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नु कॆलवु सर्व वेदविदरल्लि श्रेष्ठ महाव्रतरु धर्मार्थसंयुक्त कथॆगळन्नु हेळि संतोषपट्टरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केचिद् धर्मार्थकुशलाः केचित् तत्र महाव्रताः।  
@@ -214,6 +246,11 @@ Some amongst the disputants, by well-chosen arguments made the weaker position a
 <details><summary>Ganguli</summary>
 
 Some disputants endued with great intelligence fell upon the position urged by others like hawks darting at meat thrown up into the air, while some amongst them versed in the interpretations of religious treatises and others of rigid vows, and well-acquainted with every commentary and gloss engaged themselves in pleasant converse. And, O king, that platform crowded with gods, Brahmanas and great Rishis looked extremely handsome like the wide expanse of the firmament studded with stars.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदसंपन्नरिंद, देव द्विजरिंद, महर्षिगळिंद कूडिद्द आ वेदिकॆयु नक्षत्रगळिंद हॊळॆयुत्तिरुव निर्मल आकाशदंतॆ कंडुबंदितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -241,6 +278,11 @@ Some disputants endued with great intelligence fell upon the position urged by o
 O monarch, there was then no Sudra near that platform of Yudhisthira's mansion, nor anybody that was without vows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! युधिष्ठिरन मनॆय ऒळगिन आ वेदिकॆय बळि याव शूद्रनू अथवा अव्रतनू इरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तस्यां संनिधौ शूद्रः कश्चिदासीन्न चाव्रती।  
@@ -266,6 +308,11 @@ O monarch, there was then no Sudra near that platform of Yudhisthira's mansion, 
 "And Narada, beholding the fortunate Yudhisthira's prosperity that was born of that sacrifice, became highly gratified.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यज्ञविधियिंद उंटाद धीमंत श्रीमंत धर्मराजन संपत्तन्नु कंड नारदनु संतोषगॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां तु लक्ष्मीवतो लक्ष्मीं तदा यज्ञविधानजाम्।  
@@ -289,6 +336,11 @@ O monarch, there was then no Sudra near that platform of Yudhisthira's mansion, 
 <details><summary>Ganguli</summary>
 
 Beholding that vast concourse all the Kshatriyas, the Muni Narada, O king of men, became thoughtful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुजाधिप! भरतर्षभ! आग मुनि नारदनु सर्व क्षत्रियर आ समागमवन्नु नोडि हिंदॆ ब्रह्मन भवनदल्लि कट्टलाद अंशावतरणद कथॆयन्नु नॆनपिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -346,6 +398,11 @@ And, O bull amongst men, the Rishi began to recollect the words he had heard of 
 And knowing, O son of the Kuru race, that that was a concourse (of incarnate) gods, Narada thought in his mind of Hari with eyes like lotus-petals.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! इदु देवतॆगळद्दे समागमवॆंदु तिळिद नारदनु मनस्सिनल्लिये पुंडरीकाक्ष हरियन्नु स्मरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवानां संगमं तं तु विज्ञाय कुरुनन्दन।  
@@ -369,6 +426,11 @@ And knowing, O son of the Kuru race, that that was a concourse (of incarnate) go
 <details><summary>Ganguli</summary>
 
 He knew that that creator himself of every object one, that exalted of all gods--Narayana--who had formerly commanded the celestials, saying,--'Be ye born on earth and slay one another and come back to heaven'--that slayer of all the enemies of the gods, that subjugator of all hostile towns, in order to fulfil his own promise, had been born in the Kshatriya order.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“अन्योन्यरन्नु संहरिसि नीवु पुनः निम्म लोकवन्नु सेरुत्तीरि” ऎंदु हिंदॆ देवतॆगळिगॆ आज्ञॆयन्नित्तिद्द देवशत्रुगळ संहारक, धीमंत, परपुरंजय विभु नारायणनु आज्ञॆयन्नु पालिसलु स्वयं साक्षात् क्षत्रियरल्लि हुट्टिद्दानॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -415,6 +477,11 @@ He knew that that creator himself of every object one, that exalted of all gods-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ देवतॆगळिगॆ आदेशवन्नित्तिद्द शंभु, भगवन्, वंशोद्धारकरल्लि श्रेष्ठ प्रभु नारायणनु अंधक वृष्णिगळ वंशदल्लि यदुकुलदल्लि जन्मताळि ईग नक्षत्रगळ मध्यदल्लिरुव चंद्रनंतॆ अत्यंत शोभॆयिंद विजृंभिसुत्तिद्दानॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -471,6 +538,11 @@ And Narada knew that the exalted and holy Narayana, also called Sambhu the lord 
 Narada knew that Hari the grinder of foes, whose strength of arm was ever praised by all the celestials with Indra among them, was then living in the world in human form.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यार बाहुबलवन्नु इंद्रनू सेरि सर्व सुररू पूजिसुत्तारो आ अरिमर्दन हरियु इंदु संपूर्ण मानवनागिद्दानॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य बाहुबलं सेन्द्राः सुराः सर्व उपासते।  
@@ -494,6 +566,13 @@ Narada knew that Hari the grinder of foes, whose strength of arm was ever praise
 <details><summary>Ganguli</summary>
 
 Oh, the Self-Create will himself take away (from the earth) this vast concourse of Kshatriyas endued with so much strength.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अहो! ई महद्भूत, स्वयंभुवु महत्तरवागि बॆळॆदिरुव ई क्षत्रियकुलवन्नु स्वयं तन्नॊंदिगॆ करॆदॊय्युत्तानॆ! ऎंब योचनॆयन्नु योचिसिद धर्मविद नारदनु, इवने यज्ञगळिगॆल्ल ऒडॆयनाद हरि नारायण” ऎंदु तिळिदनु[^bmr_02_033_33_1].
+
+[^bmr_02_033_33_1]: अंशावतरण पर्वदल्लि जनमेजयनु महाभारत युद्धवु नडॆयलु कारणवेनु ऎंदु केळिदाग वैशंपायननु इदु ऒंदु देवरहस्य ऎंदु हेळिद्दनु. धर्मराजन राजसूय यागदल्लि सेरिद्द भूमिय सर्व क्षत्रियरू युद्धदल्लि परस्पररॊंदिगॆ होराडि सायुत्तारॆ. भगवान् विष्णुवु निर्देशिसिद इदु ऒंदु नाटकवे? ई ऎल्लवुगळ अर्थवेनु? ई नाटकद उद्देशवेनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -531,6 +610,11 @@ Oh, the Self-Create will himself take away (from the earth) this vast concourse 
 <details><summary>Ganguli</summary>
 
 Such was the vision of Narada the omniscient who knew Hari or Narayana to be that Supreme Lord whom everybody worshipped with sacrifice. And Narada, gifted with great intelligence and the foremost of all persons and conversant with morality, thinking of all this, sat at that sacrifice of the wise king Yudhisthira the just with feelings of awe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मविदरल्लि श्रेष्ठ आ महाबुद्धियु धीमंत धर्मराजनिगॆ उडुगॊरॆय रूपदल्लि आ महाध्वरदल्लि उळिदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -578,6 +662,11 @@ Such was the vision of Narada the omniscient who knew Hari or Narayana to be tha
 "Then Bhishma, O king, addressing king Yudhisthira the just, said, "O Bharata, let Arghya (an article of respect) be offered unto the kings as each of them deserveth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग भीष्मनु धर्मराज युधिष्ठिरनु हेळिदनु: “भारत! यथार्हवागि राजरिगॆ उडुगॊरॆगळन्नित्तु गौरविसुव कार्यक्रमवु नडॆयलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भीष्मोऽब्रवीद् राजन् धर्मराजं युधिष्ठिरम्।  
@@ -601,6 +690,11 @@ Such was the vision of Narada the omniscient who knew Hari or Narayana to be tha
 <details><summary>Ganguli</summary>
 
 Listen, O Yudhishthira, the preceptor, the sacrificial priest, the relative, the Snataka, the friend, and the king, it hath been said are the six that deserve Arghya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! आचार्य, ऋत्विज, संबंधि, स्नातक, स्नेहित, मत्तु राज ई आरु मंदियु अतिथि गौरवक्कॆ पात्ररु ऎंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -631,6 +725,11 @@ Listen, O Yudhishthira, the preceptor, the sacrificial priest, the relative, the
 <details><summary>Ganguli</summary>
 
 The wise have said that when any of these dwell with one for full one year he deserveth to be worshipped with Arghya. These kings have been staying with us for some time.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वर्ष पर्यंत बंदु उळिदुकॊंडिद्दवरू इदक्कॆ अर्हरॆंदु हेळुत्तारॆ. ई राजरु कॆलवु समयद हिंदॆये नम्मल्लिगॆ बंदिद्दारॆ. अवरल्लि प्रतियॊब्ब अतिथिगू उडुगॊरॆगळन्नु कॊडुव समयवु बंदिदॆ. मॊट्ट मॊदलु इवरल्लि यारु वरिष्ठनो अवनिगॆ उडुगॊरॆयन्नु तरिसु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -693,6 +792,11 @@ Therefore, O king, let Arghyas be procured to be offered unto each of them. And 
 "Hearing these words of Bhishma, Yudhishthira said--'O Grandsire, O thou of the Kuru race, whom thou deemest the foremost amongst these and unto whom the Arghya should be presented by us, O tell me.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “कुरुनंदन! पितामह! याव ओर्वनिगॆ ई अर्घ्यवन्नु नीडबेकॆंदु निन्न अभिप्राय? यावुदु युक्तवॆंदु ननगॆ हेळु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्मै भवान् मन्यतेऽर्घ्यमेकस्मै कुरुनन्दन।  
@@ -728,6 +832,11 @@ _युधिष्ठिरने पूछा—_ कुरुनन्दन 
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued,--Then, O Bharata, Bhishma the son of Santanu, judged it by his intelligence that on earth Krishna was the foremost of all. And he said--'As is the sun among all luminous objects, so is the one (meaning Krishna) (who shines like the sun) among us all, in consequence of his energy, strength and prowess.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग भीष्म शांतनवनु मनदल्लिये निश्चयिसि, “भारत! वार्ष्णेय कृष्णने ई गौरवक्कॆ ई भुवियल्लिये अत्यंत अर्हनु ऎंदु नन्न अनिसिकॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -774,6 +883,15 @@ _वैशम्पायनजी कहते हैं—_ तब महा�
 And this our sacrificial mansion is illuminated and gladdened by him as a sunless region by the sun, or a region of still air by a gust of breeze.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवने इल्लि सेरिरुवरल्लॆल्ला तेजस्सु, बल, मत्तु पराक्रमगळिंद नक्षत्रगळल्लॆल्ला सूर्यनु हेगो हागॆ प्रज्वलिसुत्तिद्दानॆ.
+
+कत्तलल्लि सूर्यनिंद मत्तु गाळियिल्लदिरुवाग गाळियिंद हेगॆ संतोषवु दॊरॆयुत्तदॆयो हागॆ कृष्णनिंद ई सभासदरॆल्लरू कांतियुक्तरागिद्दारॆ मत्तु मुदितरागिद्दारॆ[^bmr_02_033_33_2].”
+
+[^bmr_02_033_33_2]: श्रीकृष्णन दैवत्वद कुरितु भीष्मनिगॆ हेगॆ तिळियितु? मुंदॆ अवने हेळिदंतॆ अवनु ऋषिमुनिगळ सेवॆ माडुवाग अवरिंद श्रीकृष्णन दैवत्वद कुरितु तिळिदुकॊंडनु. भीष्मनन्नु महा भागवतनॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष ह्येषां समस्तानां तेजोबलपराक्रमैः।  
@@ -808,6 +926,11 @@ _भीष्मने कहा—_ कुन्तीनन्दन! ये �
 Thus commanded by Bhishma, Sahadeva endued with great prowess duly presented the first Arghya of excellent ingredients unto Krishna of the Vrishni race. Krishna also accepted it according to the forms of the ordinance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मन अनुज्ञॆयंतॆ प्रतापि सहदेवनु विधिवत्तागि आ उत्तम अर्घ्यवन्नु वार्ष्णॆयनिगॆ समर्पिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मै भीष्माभ्यनुज्ञातः सहदेवः प्रतापवान्।  
@@ -831,6 +954,11 @@ Thus commanded by Bhishma, Sahadeva endued with great prowess duly presented the
 <details><summary>Ganguli</summary>
 
 But Sisupala could not bear to see that worship offered unto Vasudeva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णनु अदन्नु शास्त्रोक्तवागि स्वीकरिसिदनु. आदरॆ शिशुपालनु मात्र वासुदेवनिगित्त आ पूजॆयन्नु सहिसलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -858,6 +986,11 @@ But Sisupala could not bear to see that worship offered unto Vasudeva.
 And this mighty king of Chedi, reproving in the midst of that assembly both Bhishma and. Yudhishthira, censured Vasudeva thereafter."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबलि चेदिराजनु आ संसदियल्लि भीष्म, धर्मराज मत्तु वासुदेवरन्नु हीयाळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स उपालभ्य भीष्मं च धर्मराजं च संसदि।  
@@ -867,6 +1000,11 @@ And this mighty king of Chedi, reproving in the midst of that assembly both Bhis
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाबली चेदिराज भरी सभामें भीष्म और धर्मराज युधिष्ठिरको उलाहना देकर भगवान् वासुदेवपर आक्षेप करने लगा॥३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि अर्घाभिहरणपर्वदल्लि श्रीकृष्णनिगॆ अर्घ्यप्रदान ऎन्नुव मूवत्त्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

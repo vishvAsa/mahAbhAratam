@@ -14,6 +14,11 @@ title_full = "144 विदुरकी बात सुनकर युद्�
 
 विदुरकी बात सुनकर युद्धके भावी दुष्परिणामसे व्यथित हुई कुन्तीका बहुत सोच-विचारके बाद कर्णके पास जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुरुगळ वीरनाशद कुरितु तनगिरुव चिंतॆयन्नु विदुरनु कुंतियल्लि हेळिकॊंडिदुदु (1-9). अवन मातुगळन्नु केळि चिंतितळाद कुंतियु तन्न मग कर्णनन्नु नॆनपिसिकॊंडु, अवनन्नु भेटियागलु योचिसिदुदु (10-25). कुंतियु कर्णनन्नु भेटियादुदु (26-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "144 विदुरकी बात सुनकर युद्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “संधान प्रयत्नवु यशस्वियागदे कृष्णनु कुरुगळिंद पांडवर कडॆ हॊरटुहोदनंतर क्षत्तनु पृथॆय बळि होगि शोकदिंद मॆल्लने हीगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'Upon the failure of Krishna's solicitations (for peace), and after he had started for the Pandavas from the Kurus, Kshatri approached Pritha and said these words slowly in grief, 'O mother of living children, thou knowest that my inclination is always for peace, and although I cry myself hoarse, yet Suyodhana doth not accept my words.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“जीवपुत्रे! नन्न भाववु नित्यवू अनुग्रहवादुदु ऎंदु निनगॆ तिळिदिदॆ. नानु कूगिकॊंडरू कूड सुयोधननु नन्न मातन्नु स्वीकरिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानासि मे जीवपुत्रि भावं नित्यमविग्रहे।  
@@ -87,6 +102,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 King Yudhishthira, having the Chedis, the Panchalas, and the Kekayas, Bhima and Arjuna, Krishna, Yuyudhana, and the twins for his allies, stayeth yet at Upaplavya, and from affection for kinsmen, looketh up to righteousness only, like a weak man, though he is possessed of great strength.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि चेदि, पांचाल, केकय, भीमार्जुनरु, कृष्ण, युयुधानरॊडनॆ उपप्लवदल्लि नॆलॆसिरुव राजा युधिष्ठिरनु ज्ञातिसौहार्दतॆयिंद बलवंतनागिद्दरू दुर्बलनंतॆ धर्मवन्ने बयसुत्तिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -139,6 +159,11 @@ King Yudhishthira, having the Chedis, the Panchalas, and the Kekayas, Bhima and 
 King Dhritarashtra here, though old in years, doth not effect peace, and intoxicated with pride of children, treadeth a sinful path.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लि राजा धृतराष्ट्रनु वयोवृद्धनादरू शांतियन्नु तरुत्तिल्ल. पुत्रमददिंद मत्तनागि विधर्मद मार्गदल्लि नडॆयुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा तु धृतराष्ट्रोऽयं वयोवृद्धो न शाम्यति।  
@@ -169,6 +194,11 @@ King Dhritarashtra here, though old in years, doth not effect peace, and intoxic
 In consequence of the wickedness of Jayadratha and Karna and Dussasana and Suvala's son, intestine dissensions will break out.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जयद्रथ, कर्ण, दुःशासन मत्तु सौबलर दुर्बुद्धियिंद मिथोभेदवु मुंदुवरॆयुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जयद्रथस्य कर्णस्य तथा दुःशासनस्य च।  
@@ -192,6 +222,11 @@ In consequence of the wickedness of Jayadratha and Karna and Dussasana and Suval
 <details><summary>Ganguli</summary>
 
 They that behave unrighteously towards him that is righteous, verily that sin of theirs soon produceth its consequences.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अधर्मदिंद आ धर्मिष्ठन राज्यवन्नु ई रीति अपहरिसिदवरन्नु धर्मवु हिंदॆ हाकुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -224,6 +259,11 @@ They that behave unrighteously towards him that is righteous, verily that sin of
 Who is there that will not be filled with sorrow at the sight of the Kurus persecuting righteousness in this way? When Kesava returneth without being able to bring about peace, the Pandavas will certainly address themselves for battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुगळु बलात्कारवागि धर्मवन्नु अपहरिसिदाग यारु तानॆ कोपगॊळ्ळुवुदिल्ल? केशवनन्नु सेरिकॊंडु पांडवरु बंदु सदॆबडियुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रियमाणे बलाद् धर्मे कुरुभिः को न संज्वरेत्।  
@@ -254,6 +294,11 @@ Who is there that will not be filled with sorrow at the sight of the Kurus perse
 Thereupon, the sin of the Kurus will lead to a destruction of heroes. Reflecting on all this, I do not get sleep by day or by night.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग ई कुरुगळ वीरनाशनवागुत्तदॆ. इदन्नु चिंतिसि ननगॆ हगलागली रात्रियागली निद्दॆये बरुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कुरूणामनयो भविता वीरनाशनः।  
@@ -277,6 +322,11 @@ Thereupon, the sin of the Kurus will lead to a destruction of heroes. Reflecting
 <details><summary>Ganguli</summary>
 
 "Hearing these words uttered by Vidura, who always wished her sons the accomplishment of their objects, Kunti began to sigh heavily, afflicted with grief, and began to think within herself, 'Fie to wealth, for the sake of which this great slaughter of kinsmen is about to take place.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒळ्ळॆयदन्ने बयसि अवनाडिद मातन्नु केळिद कुंतियु एनन्नो कळॆदुकॊळ्ळुवळंतॆ दुःखार्तळागि मनस्सिनल्लिये विमर्शिसिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -309,6 +359,11 @@ Thereupon, the sin of the Kurus will lead to a destruction of heroes. Reflecting
 Indeed, in this war, they that are friends will sustain defeat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“यावुदक्कागि ई महा क्षयकारक ज्ञातिवधॆयु नडॆयुत्तदॆयो आ संपत्तिगॆ धिक्कार! ई युद्धदल्लि सुहृदयर वधॆयागुत्तदॆ मत्तु पराभववे दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धिगस्त्वर्थं यत्कृतेऽयं महान् ज्ञातिवधः कृतः।  
@@ -339,6 +394,11 @@ Indeed, in this war, they that are friends will sustain defeat.
 What can be a greater grief than this that the Pandavas, the Chedis, the Panchalas, and the Yadavas, assembled together, will fight with the Bharatas? Verily, I behold demerit in war. (On the other hand) if we do not fight, poverty and humiliation would be ours. As regards the person that is poor, even death is beneficial (to him). (On the other band) the extermination of one's kinsmen is not victory. As I reflect on this, my heart swelleth with sorrow. The grandsire (Bhishma), the son of Santanu, the preceptor (Drona), who is the foremost of warriors, and Karna, having embraced Duryodhana's side, enhance my fears. The preceptor Drona, it seemeth to me, will never fight willingly against his pupils. As regards the Grandsire, why will he not show some affection for the Pandavas?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरु चेदि, पांचाल मत्तु यादवरॊंदिगॆ सेरिकॊंडु भारतरॊंदिगॆ होराडुत्तारॆ ऎंदरॆ इदक्किंतलू हॆच्चिन दुःखवु यावुदिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवाश्चेदिपञ्चाला यादवाश्च समागताः ।  
@@ -362,6 +422,11 @@ What can be a greater grief than this that the Pandavas, the Chedis, the Panchal
 <details><summary>Ganguli</summary>
 
 There is only this sinful Karna then, of deluded understanding and ever following the deluded lead of the wicked Duryodhana, that hateth the Pandavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लिय पराभवदंतॆ युद्धदल्लिये दोषवन्नु काणुत्तिद्देनॆ. ज्ञातिक्षयदल्लि जयवन्नु पडॆयुवुदक्किंत धनविल्लदे सायुवुदे श्रेयस्करवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -390,6 +455,11 @@ There is only this sinful Karna then, of deluded understanding and ever followin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धार्तराष्ट्रर कडॆयिरुव पितामह शांतनव, योधर नायक आचार्य, मत्तु कर्ण इवरु नन्न भयवन्नु हॆच्चिसुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति मे चिन्तयन्त्या वै हृदि दुःखं प्रवर्तते।  
@@ -416,6 +486,11 @@ There is only this sinful Karna then, of deluded understanding and ever followin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आचार्य द्रोणनु शिष्यर मेलिन प्रीतियिंद युद्धवन्नु माडदे इरबहुदु. पितामहनू कूड पांडवरॊंदिगॆ युद्धमाडलु हेगॆ मनस्सु माडुत्तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -446,6 +521,11 @@ There is only this sinful Karna then, of deluded understanding and ever followin
 <details><summary>Ganguli</summary>
 
 Obstinately pursuing that which injureth the Pandavas, this Karna is, again, very powerful. It is this which burneth me at present.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तिळियदे दुर्मति धार्तराष्ट्रनन्नु अनुसरिसि पांडवरन्नु सततवागि पापदिंद द्वेषिसुववनु इव (कर्ण) नु ऒब्बने!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -479,6 +559,13 @@ Obstinately pursuing that which injureth the Pandavas, this Karna is, again, ver
 <details><summary>Ganguli</summary>
 
 Proceeding to gratify him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवरिगॆ सदा महा कॆडुकन्नु माडलु बद्धनागिरुव विशेषवागि बलवंतनागिरुव कर्णनु नन्नन्नु सुडुत्तिद्दानॆ.
+
+इंदु कर्णन करुणॆयन्नु बेडि बळिहोगि नडॆदुदन्नु तोरिसिकॊट्टु अवन मनस्सन्नु पांडवर कडॆ सॆळॆयुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -519,6 +606,13 @@ Proceeding to gratify him.
 I will today disclose the truth and seek to draw his heart towards the Pandavas. Pleased with me, while I was living in the inner apartments of the palace of my father, Kuntibhoja, the holy Durvasa gave me a boon in the form of an invocation consisting of mantras. Long reflecting with a trembling heart on the strength or weakness of those mantras and the power also of the Brahmana's words, and in consequence also of my disposition as a woman, and my nature as a girl of unripe years, deliberating repeatedly and while guarded by a confidential nurse and surrounded by my waiting-maids, and thinking also of how not to incur any reproach, how to maintain the honour of my father, and how I myself might have an accession of good fortune without being guilty of any transgression, I, at last, remembered that Brahmana and bowed to him, and having obtained that mantras from excess of curiosity and from folly, I summoned, during my maidenhood, the god Surya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वसंतदल्लि तंदॆय मनॆयल्लिरुवाग भगवान् दुर्वासनु संतृप्तनागि देवतॆगळन्नु आह्वानिसबल्ल वरवन्नु ननगॆ नीडिद्दनु.
+
+आग राजा कुंतिभोजनिंद पुरस्कृतळाद नानु अंतःपुरदल्लि हृदयद नोविनिंद बहुविधवागि चिंतिसुत्तिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तोषितो भगवान् यत्र दुर्वासा मे वरं ददौ ॥ १९ ॥  
@@ -552,6 +646,11 @@ I will today disclose the truth and seek to draw his heart towards the Pandavas.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मंत्रगळ बलाबलवन्नू ब्राह्मणन वाग्बलवन्नू स्त्रीभावदिंद मत्तु बालभावदिंद पुनः पुनः चिंतिसतॊडगिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रीभावाद् बालभावाच्च चिन्तयन्ती पुनः पुनः।  
@@ -580,6 +679,11 @@ I will today disclose the truth and seek to draw his heart towards the Pandavas.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग नंबिकॆयिरुव धात्रिकॆ मत्तु गुप्त सखीजनरॊंदिगॆ आवृतळाद नानु, दूषितळागबारदॆंदु, तंदॆय चारित्रवन्नु रक्षिसबेकॆंदु, ननगॆ ऒळ्ळॆयदागुव हागॆ हेगॆ नडॆदुकॊळ्ळलि, नन्निंद हेगॆ अपराधवागदे इरलि ऎंदु योचिसुत्ता, आ ब्राह्मणनन्नु नमस्करिसि, बालिकॆय कुतूहलदिंद कन्यॆ सती नानु देव अर्कनन्नु हत्तिर करॆदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -623,6 +727,11 @@ I will today disclose the truth and seek to draw his heart towards the Pandavas.
 He, therefore, who was held in my womb during my maidenhood,--why should he not obey my words that are certainly acceptable and beneficial to his brothers?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कन्यॆयागिद्दाग नन्न गर्भदल्लिद्द, पुत्रनंतॆ परिवर्तितनाद अवनु ईग एकॆ नन्न मातिनंतॆ भ्रातृहितनागि बेकादुदन्नु माडुवुदिल्ल?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽसौ कानीनगर्भो मे पुत्रवत् परिरक्षितः।  
@@ -646,6 +755,11 @@ He, therefore, who was held in my womb during my maidenhood,--why should he not 
 <details><summary>Ganguli</summary>
 
 And reflecting in this strain, Kunti formed an excellent resolution. And having formed that resolution, she went to the sacred stream called after Bhagiratha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुंतियु ई रीति योचिसि आ उत्तम कार्यवन्नु माडलु निश्चयिसिदळु. कार्यार्थक्कागि यारिगू तिळियदंतॆ भागीरथिय कडॆ नडॆदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -678,6 +792,11 @@ And reflecting in this strain, Kunti formed an excellent resolution. And having 
 And having reached the banks of Ganga, Pritha heard the chanting of the Vedic hymns by her son, endued with great kindness and firmly devoted to truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंगातीरदल्लि पृथॆयु दयाळु, सत्यसंगि मगनु पठिसुत्तिरुव मंत्रगळ सद्दन्नु केळिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मजस्य ततस्तस्य घृणिनः सत्यसङ्गिनः।  
@@ -703,6 +822,11 @@ And having reached the banks of Ganga, Pritha heard the chanting of the Vedic hy
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु बाहुगळन्नु मेलॆत्ति पूर्वाभिमुखवागि निंतिरलु आ तपस्विनियु अवन हिंदॆ होगि अवन जपवु मुगियुवुदक्कॆ मत्तु तन्न कार्यवु सिद्धियागलु कादु निंतळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राङ्‌मुखस्योर्ध्वबाहोः सा पर्यतिष्ठत पृष्ठतः।  
@@ -722,6 +846,11 @@ And having reached the banks of Ganga, Pritha heard the chanting of the Vedic hy
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णन उत्तरीयद नॆरळल्लि निंतिद्द आ कौरवपत्नि वार्ष्णेयियु सूर्यन तापदिंद बळलि ऒणगिद्द पद्ममालॆयंतॆ तोरिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -747,6 +876,11 @@ And having reached the banks of Ganga, Pritha heard the chanting of the Vedic hy
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यन किरणगळु बॆन्नन्नु सुडुववरॆगॆ आ यतव्रतनु जपिसुतिद्दनु. हिंदॆ निंतिद्द कुंतियन्नु नोडि यथान्यायवागि आ महातेजस्वि मानिनी धर्मभृतरल्लि श्रेष्ठनु कैमुगिदु नमस्करिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -787,6 +921,11 @@ And as Karna stood with face directed to the east and arms upraised, then helple
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 धर्मात्माओंमें श्रेष्ठ, अभिमानी और महातेजस्वी सूर्यपुत्र कर्ण जिसका दूसरा नाम वृष भी था, कुन्तीको यथोचित रीतिसे प्रणाम करके मुसकराता हुआ बोला॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि कर्णविवाद पर्वदल्लि कुंतीकर्णसमागमदल्लि नूरानल्वत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "129 भीमसेन और कर्णका युद्ध �
 
 भीमसेन और कर्णका युद्ध तथा कर्णकी पराजय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीमसेननिंद कर्णन पराजय, पांडव सेनॆयल्लि हर्ष (1-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "129 भीमसेन और कर्णका युद्ध �
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, 'While mighty Bhimasena was uttering those loud shouts deep as the roar of the clouds or peals of thunder, what heroes (of our side) surrounded him?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “हागॆ मोडगळ गुडुगिनंतॆ  गर्जिसुत्तिद्द महाबल भीमसेननन्नु याव वीररु सुत्तुवरॆदरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _धृतराष्ट्रने पूछा—_ संजय! इस प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! रणदल्लि क्रुद्धनाद भीमसेनन ऎदिरु निल्लुववरन्नु ई मूरु लोकगळल्लियू काणॆवु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि पश्याम्यहं तं वै त्रिषु लोकेषु कंचन।  
@@ -82,6 +97,11 @@ _धृतराष्ट्रने पूछा—_ संजय! इस प�
 <details><summary>Ganguli</summary>
 
 I do not behold that warrior, O Sanjaya, in the three worlds, who is capable of staying before the enraged Bhimasena in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! महायुद्धदल्लि कालनंतॆ गदॆयन्नॆत्ति बरुव भीमनन्नु रणदल्लि तडॆदु निल्लुववरन्नु नानु काणॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +129,11 @@ I do not behold that warrior, O Sanjaya, in the three worlds, who is capable of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रथवन्नु रथदिंद मत्तु आनॆयन्नु आनॆयिंद नाशपडिसुव अवन ऎदिरु, साक्षात् शतक्रतुवे आदरू, यारु ताने निंतारु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथं रथेन यो हन्यात् कुञ्जरं कुञ्जरेण च।  
@@ -132,6 +157,11 @@ I do not behold that warrior, O Sanjaya, in the three worlds, who is capable of 
 <details><summary>Ganguli</summary>
 
 I do not, O son, behold him that can stay on the field of battle before Bhimasena armed with mace and resembling Death himself. Who will stand before that Bhima, not excepting Sakra himself, that destroys a car with a car and an elephant with an elephant? Who, amongst those devoted to Duryodhana's welfare stood in battle before Bhimasena excited with rage and engaged in slaughtering my sons?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न मक्कळन्नु कॊल्ललु बयसिद क्रुद्ध भीमसेनन मुंदॆ दुर्योधनन हितदल्लि निरतराद यारु तानॆ निंतुकॊंडरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -159,6 +189,11 @@ I do not, O son, behold him that can stay on the field of battle before Bhimasen
 Who were those men that stood in battle in front of Bhimasena, engaged in consuming my sons like a forest conflagration consuming dry leaves and straw?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न मक्कळन्नु हुल्लिन मॆदॆगळंतॆ भस्ममाडिबिडबल्ल भीमसेननॆंब दावाग्नियन्नु याव वीररु ऎदुरिसि निंतरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनदवाग्नेस्तु मम पुत्रांस्तृणोपमान् ।  
@@ -182,6 +217,11 @@ Who were those men that stood in battle in front of Bhimasena, engaged in consum
 <details><summary>Ganguli</summary>
 
 Who were they that surrounded Bhima in battle, beholding my sons slain by him one after another like Death himself cutting off all creatures?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रजॆगळॆल्लरन्नू संहरिसुव कालनंतॆ नन्न मक्कळन्नु संहरिसुत्तिद्द भीमनन्नु नोडि संयुगददल्लि यारु ताने भीमनन्नु सुत्तुकट्टिदरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -238,6 +278,11 @@ Tell me, O Sanjaya, who were those heroes that rushed against that blazing fire,
 "Sanjaya, said, 'While the mighty car-warriors Bhimasena was uttering those roars, mighty Karna, unable to bear them, rushed at him with a loud shout, stretching his bow with great force. Indeed, the mighty Karna, desirous of battle, displayed his strength and checked Bhima's course like a tall tree withstanding tempest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न पुत्ररन्नु सुडुव उरियुत्तिरुव भीमाग्नियन्नु याव शूररु आक्रमणिसिदरु? अदन्नु ननगॆ हेळु संजय!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमवह्नेः प्रदीप्तस्य मम पुत्रान् दिधक्षतः।  
@@ -269,6 +314,11 @@ Tell me, O Sanjaya, who were those heroes that rushed against that blazing fire,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “हागॆ गर्जिसुत्तिद्द महारथ भीमसेननन्नु अष्टे तुमुल शब्धदिंद बली कर्णनु ऎदुरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तु नर्दमानं तं भीमसेनं महाबलम्।  
@@ -289,6 +339,11 @@ _संजयने कहा—_ राजन्! इस प्रकार ग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीमनन्नु सहिसलारदे बलवत्तागि चापवन्नु सॆळॆदु युद्धाकांक्षियागि बली कर्णनु बलवन्नु प्रदर्शिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -387,6 +442,11 @@ Karna received all those shafts and sped many in return.
 At that encounter between Bhima and Karna, hearing the sounds of their palms, the limbs of all the struggling combatants, car-warriors, and horsemen, began to tremble.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्ण-भीमसेनर आ समागमदल्लि अवरिब्बर चप्पाळॆ शब्धवन्नु केळिये रथिगळु मत्तु अश्वारोहिगळ शरीरगळु कंपिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु सर्वयोधानां यततां प्रेक्षतां तदा।  
@@ -432,6 +492,11 @@ At that encounter between Bhima and Karna, hearing the sounds of their palms, th
 Indeed, hearing the terrible roars of Bhimasena on the field of battle, even all the foremost of Kshatriyas regarded the whole earth and the welkin to be filled with that noise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रणरंगदल्लि भीमसेनन घोर निनादवन्नु केळि भूमि-आकाशगळु गाभरिगॊंडिवॆयो ऎंदु क्षत्रियर्षभरु तिळिदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 खं च भूमिं च संरुद्धां मेनिरे क्षत्रियर्षभाः।  
@@ -456,6 +521,11 @@ Indeed, hearing the terrible roars of Bhimasena on the field of battle, even all
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुनः महात्म पांडवन घोरनाददिंदागि समरदल्लिद्द सर्वयोधर धनुस्सुगळु नॆलद मेलॆ बिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -489,6 +559,13 @@ Indeed, hearing the terrible roars of Bhimasena on the field of battle, even all
 <details><summary>Ganguli</summary>
 
 And at the fierce peals uttered by the high-souled son of Pandu, the bows of all warriors in that battle dropped on the earth. And steeds and elephants, O king, dispirited, ejected urine and excreta.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! वाहक प्राणिगळॆल्लवू हॆदरि मल-मूत्रगळन्नु विसर्जिसिदवु. लवलविकॆयन्नू कळॆदुकॊंडवु.
+
+राजन्! भीम मत्तु कर्णर आ तुमुल समागमदल्लि अनेक घोर निमित्तगळु उंटादवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -527,6 +604,11 @@ And at the fierce peals uttered by the high-souled son of Pandu, the bows of all
 Various frightful omens of evil then made their appearance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर कर्णनु इप्पत्तु शरगळिंद भीमनन्नु गायगॊळिसिदनु. त्वरॆमाडि अवन सारथियन्नु कूड ऐदु आशुगगळिंद हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कर्णस्तु विंशत्या शराणां भीममार्दयत् ॥ २० ॥  
@@ -552,6 +634,11 @@ Various frightful omens of evil then made their appearance.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाबल भीमसेननादरो जोरागि नक्कु अरवत्नाल्कु क्षिप्रकारी सायकगळिंद रणदल्लि कर्णनन्नु हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -579,6 +666,11 @@ Various frightful omens of evil then made their appearance.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! महेष्वास कर्णनु अवन मेलॆ नाल्कु सायकगळन्नु प्रयोगिसिदनु. अवु तलुपुवुदरॊळगे अवुगळन्नु भीमनु सायक नतपर्वगळिंद अनेक चूरुगळागि तुंडरिसि तन्न कैचळकवन्नु तोरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -611,6 +703,13 @@ Various frightful omens of evil then made their appearance.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनिंद बहळ बारि मुच्चल्पट्ट पांडुनंदननु कर्णनन्नू कूड अनेक शरसमूहगळिंद मुच्चिदनु.
+
+महारथ भीमनु कर्णन धनुस्सन्नु मुष्टिदेशदल्लि कत्तरिसिदनु मत्तु अनेक नतपर्व सायकगळिंद अवनन्नू हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं कर्णश्छादयामास शरव्रातैरनेकशः ।  
@@ -638,6 +737,11 @@ Various frightful omens of evil then made their appearance.
 The welkin was covered with flights of vultures and Kankas during that terrific encounter between Bhima and Karna. Then Karna struck Bhima with twenty arrows, and quickly pierced the latter's charioteer also with five. Smiling the while, the mighty and active Bhima then, in that battle, quickly sped at Karna four and sixty arrows. Then Karna, O king, sped four shafts at him. Bhima, by means of his straight shafts, cut them into many fragments, O king, displaying his lightness of hand. Then Karna covered him with dense showers of arrows. Thus covered by Karna, the mighty son of Pandu, however, cut off Karna's bow at the handle and then pierced Karna with ten straight arrows. The Suta's son then, that mighty car-warrior of terrible deeds, taking up another bow and stringing it quickly, pierced Bhima in that battle (with many shafts). Then Bhima, excited with rage, struck the Suta's son with great force on the chest with three straight shafts. With those arrows sticking at his breast, Karna looked beautiful, O bull of Bharata's race, like a mountain with three tall summits. Thus pierced with mighty shafts, blood began to flow from his wounds, like torrents of liquid red-chalk down the breast of a mountain. Afflicted with those shafts shot with great force, Karna became agitated a little. Fixing an arrow then on his bow, he pierced Bhima, again, O sire! And once more he began to shoot arrows by hundreds and thousands. Suddenly shrouded with shafts by that firm bowman, viz., Karna, the son of Pandu, smiling the while, cut off Karna's bow-string. And then with a broad-headed arrow, he despatched Karna's charioteer to the abode of Yama. And that mighty car-warrior, viz., Bhima, deprived the four steeds also of Karna of their lives. The mighty car-warrior Karna then speedily jumping down, O king, from his steedless car, mounted the car of Vrishasena. The valiant Bhimasena then, having vanquished Karna in battle, uttered a loud shout deep as the roar of the clouds. Hearing that roar, O Bharata, Yudhishthira became highly gratified, knowing that Karna had been vanquished by Bhimasena. And the combatants of the Pandava army blew their conchs from every side, Their enemies, viz., thy warriors, hearing that noise, roared loudly. Arjuna stretched Gandiva, and Krishna blew Panchajanya. Drowning, however, all those sounds, the noise made by the roaring Bhima, was, O king, heard by all the combatants, O sire! Then those two warriors, viz., Karna, and Bhima, each struck the other with straight shafts. The son of Radha, however, shot shafts mildly, but the son of Pandu shot his with great force.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग इन्नॊंदु धनुस्सन्नु तॆगॆदुकॊंडु शिंजनियन्नु बिगिदु सूतज कर्णनु समरदल्लि महारथि भीमकर्मि भीमनन्नु हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथान्यद् धनुरादाय सज्यं कृत्वा च सूतजः।  
@@ -658,6 +762,11 @@ The welkin was covered with flights of vultures and Kankas during that terrific 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन मेलॆ तुंबा क्रुद्धनाद भीमनु मूरु नतपर्व शरगळन्नु वेगदिंद सूतपुत्रन ऎदॆगॆ गुरियिट्टु हॊडॆदु नाटिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य भीमो भृशं क्रुद्धस्त्रीन् शरान् नतपर्वणः।  
@@ -677,6 +786,11 @@ The welkin was covered with flights of vultures and Kankas during that terrific 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अवन ऎदॆय मध्यवन्नु हॊक्क आ बाणगळिंद कर्णनु मूरु शृंगगळुळ्ळ पर्वतदंतॆ कंगॊळिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -704,6 +818,11 @@ The welkin was covered with flights of vultures and Kankas during that terrific 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ तीक्ष्ण शरगळिंद गायगॊंड अवनु धातुगळु तुंबिद नीरन्नु प्रसविसुव पर्वतदंतॆ रक्तवन्नु सुरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुस्राव चास्य रुधिरं विद्धस्य परमेषुभिः।  
@@ -723,6 +842,11 @@ The welkin was covered with flights of vultures and Kankas during that terrific 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तम प्रहारदिंद तुंबा पीडितनागिद्दरू कर्णनु स्वल्पवू विचलितनागलिल्ल. मारिष! धनुस्सन्ने सहायवागिरिसिकॊंडु कर्णनु पुनः नूरारु सहस्रारु बाणगळन्नु भीमन मेलॆ प्रयोगिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -750,6 +874,11 @@ The welkin was covered with flights of vultures and Kankas during that terrific 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दृढधन्वि कर्णनिंद हागॆ ऒम्मॆले मुच्चिहोद पांडुनंदन महारथ भीमनु नगुत्ता बिल्लन्नु सॆळॆदु भल्लदिंद कर्णन सारथियन्नु यमसादनक्कॆ कळुहिसिदनु. रणदल्लि अवन नाल्कु कुदुरॆगळन्नू संहरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -799,6 +928,11 @@ The welkin was covered with flights of vultures and Kankas during that terrific 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! कुदुरॆगळु हतवाद आ रथदिंद हारि महारथ कर्णनु मग वृषसेनन रथवन्नु एरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हताश्वात्‌ तु रथात्‌ कर्णः समाप्लुत्य विशाम्पते।  
@@ -819,6 +953,11 @@ The welkin was covered with flights of vultures and Kankas during that terrific 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि कर्णनन्नु सोलिसि प्रतापवान् भीमसेननु मळॆगालद गुडुगिनंतॆ जोरागि गर्जिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्जित्य तु रणे कर्णं भीमसेनः प्रतापवान्।  
@@ -838,6 +977,11 @@ The welkin was covered with flights of vultures and Kankas during that terrific 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अवन आ कूगन्नु केळि, भीमसेननिंद कर्णनु सोतनु ऎंदु तिळिदु युधिष्ठिरनु परम हर्षितनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -864,6 +1008,11 @@ The welkin was covered with flights of vultures and Kankas during that terrific 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग पांडवर सेनॆयल्लि ऎल्ल कडॆ शंखवन्नु ऊदिदरु. शत्रुसेनॆगळ ध्वनियन्नु केळि निन्नवरू कूड कूगिदरु. पार्थनु गांडीववन्नु मॊळगिसिदनु मत्तु कृष्णनु शंखवन्नूदिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -912,6 +1061,11 @@ The welkin was covered with flights of vultures and Kankas during that terrific 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! भारत! आ ऎल्ल कूगुगळन्नू अडगिसि गर्जिसुत्तिद्द भीमसेनन कूगिन ध्वनियु ऎल्ल सेनॆगळल्लू केळिबंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गाण्डीवं व्याक्षिपत् पार्थः कृष्णोऽप्यब्जमवादयत्।  
@@ -932,6 +1086,11 @@ The welkin was covered with flights of vultures and Kankas during that terrific 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ इब्बरु अरिंदम कर्ण-भीमरु बेरॆ बेरॆ अस्त्रगळिंद - राधेयनु मृदुवागियू पांडवनु जोरागियू - होराडिदरु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -993,6 +1152,11 @@ The welkin was covered with flights of vultures and Kankas during that terrific 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजाके ऐसा कहनेपर दुःशल कर्णके पास दौड़ा गया; फिर महारथी कर्ण दुःशलके रथपर आरूढ़ हो गया। इसी समय भीमसेनने सहसा जाकर दस बाणोंसे उन दोनोंको घायल कर दिया। तत्पश्चात् पुनः कर्णपर आघात किया और दुःशलका सिर काट लिया।
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि जयद्रथवध पर्वदल्लि भीमसेनप्रवेशे कर्णपराजय ऎन्नुव नूरानाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

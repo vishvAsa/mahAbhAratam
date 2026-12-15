@@ -14,6 +14,11 @@ title_full = "012 अर्जुनका भीमको समझाना �
 
 अर्जुनका भीमको समझाना और युधिष्ठिरका धृतराष्ट्रको यथेष्ट धन देनेकी स्वीकृति प्रदान करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धृतराष्ट्रनिगॆ धनवन्नु तन्न कोशदिंद कॊडुत्तेनॆंदु अर्जुननु हेळिदुदु (1-5). युधिष्ठिरनु भीमन मेलॆ धृतराष्ट्रनु सिट्टागबारदॆंदू, अर्जुनन मत्तु तन्न कोशगळिंद बेगादष्टु धनवन्नु अवनु पडॆदुकॊळ्ळबहुदॆंदू विदुरनिगॆ हेळि कळुहिसिदुदु (6-12).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "012 अर्जुनका भीमको समझाना �
 <details><summary>Ganguli</summary>
 
 "Arjuna said, 'O Bhima, thou art my elder brother and, therefore, my senior and preceptor. I dare not say anything more than what I have already said. The royal sage Dhritarashtra deserves to be honoured by us in every respect.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “भीम! ननगिंतलू हिरियवनागिरुव नीनु ननगॆ गुरुवु. निन्न मुंदॆ हॆच्चु मातनाडलु बयसुवुदिल्ल. राजर्षि धृतराष्ट्रनु सर्वथा गौरवक्कॆ योग्यनागिद्दानॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -57,6 +67,11 @@ _अर्जुन बोले—_ भैया भीमसेन! आप म
 <details><summary>Ganguli</summary>
 
 They that are good, they that are distinguished above the common level, they that break not the distinctions which characterise the good, remember not the wrongs done to them but only the benefits they have received.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आर्यमर्यादॆयन्नु मीरदिरुव पुरुषश्रेष्ठ सत्पुरुषरु इतरर अपराधगळन्नु ऎंदू स्मरिसुवुदिल्ल. उत्तम कर्मगळन्नु मात्र स्मरिसिकॊळ्ळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -104,6 +119,11 @@ Hearing these words of the high-souled Phalguna, the righteous-souled Yudhishthi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्त! कौरव पार्थिवनल्लि नन्न ई मातन्नु हेळु! अवनु पुत्रर श्राद्धक्कागि ऎष्टु धनवन्नु अपेक्षिसुवनो अष्टन्नू नानु कॊडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं मद्वचनात् क्षत्तः कौरवं ब्रूहि पार्थिवम्।  
@@ -127,6 +147,11 @@ Hearing these words of the high-souled Phalguna, the righteous-souled Yudhishthi
 <details><summary>Ganguli</summary>
 
 Let not Bhima be cheerless at this!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! भीष्मादि सर्व सुहृदयर मत्तु उपकारिगळ श्राद्धक्कागि नन्न कोशदिंद कॊडुत्तेनॆ. इदक्कागि भीमन मनस्सन्नु कॆडिसुवुदु बेड!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -159,6 +184,11 @@ Let not Bhima be cheerless at this!'
 "Vaisampayana continued, 'Having said these words, king Yudhishthira the just, highly applauded Arjuna. Meanwhile Bhimasena began to cast angry glances at Dhananjaya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ हीगॆ हेळलु धर्मराजनु अर्जुननन्नु प्रशंसिसिदनु. भीमसेननु कडॆगण्णिनिंद धनंजयनन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा धर्मराजस्तमर्जुनं प्रत्यपूजयत् ।  
@@ -182,6 +212,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Then Yudhishthira, endued with great intelligence, once more addressed Vidura and said, 'It behoves not king Dhritarashtra to be angry with Bhimasena.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर धीमान् युधिष्ठिरनु विदुरनिगॆ इंतॆंदनु: “आ नृपतियु भीमसेनन मेलॆ कोपिसिकॊळ्ळबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -209,6 +244,11 @@ Then Yudhishthira, endued with great intelligence, once more addressed Vidura an
 This Bhima of great intelligence was greatly afflicted by cold and rain and heat and by a thousand other griefs while residing in the woods. All this is not unknown to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ भीमसेननु अरण्यदल्लि मंजु, मळॆ, बिसिलु मॊदलादवुगळिंद बहुविधद कष्ट-दुःखगळन्नु अनुभविसिद्दानॆ. धीमंतनाद निनगॆ इदु तिळिदे इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिक्लिष्टो हि भीमोऽपि हिमवृष्ट्‌यातपादिभिः।  
@@ -232,6 +272,11 @@ This Bhima of great intelligence was greatly afflicted by cold and rain and heat
 <details><summary>Ganguli</summary>
 
 Do thou, however, instructed by me, say unto the king, O foremost one of Bharata's race, that he may take from my house whatever articles he wishes and in whatever measure also he likes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ नीनु राज भरतर्षभनिगॆ नन्न ई मातन्नु हेळु. अवनिगॆ एनु बेको अवॆल्लवन्नू नन्न अरमनॆय बॊक्कसदिंद तॆगॆदुकॊळ्ळलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -259,6 +304,11 @@ Do thou, however, instructed by me, say unto the king, O foremost one of Bharata
 Thou shalt also tell the king that he should not allow his heart to dwell on this exhibition of pride in which Bhima, deeply afflicted, has indulged.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तुंबा दुःखितनागि मात्सर्यभाववन्नु तोरिसुत्तिरुव ई भीमन मातुगळन्नु आ राजनु मनस्सिगॆ तॆगॆदुकॊळ्ळबारदु. इदन्नु नीनु राजनिगॆ हेळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यन्मात्सर्यमयं भीमः करोति भृशदुःखितः।  
@@ -282,6 +332,11 @@ Thou shalt also tell the king that he should not allow his heart to dwell on thi
 <details><summary>Ganguli</summary>
 
 Whatever wealth I have and whatever Arjuna has in his house, the owner thereof is king Dhritarashtra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न मत्तु अर्जुनन अरमनॆगळल्लिरुव धनवॆल्लवक्कू आ पार्थिव महाराजने स्वामि ऎंदु हेळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -309,6 +364,11 @@ Whatever wealth I have and whatever Arjuna has in his house, the owner thereof i
 Even this thou shouldst tell him. Let the king make gifts unto the Brahmanas. Let him spend as largely as he likes. Let him free himself from the debt he owes to his sons and well-wishers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु विप्ररिगागि इष्टबंदष्टु खर्चु माडलि. दाननीडलि. इंदु अवनु मक्कळ मत्तु सुहृदयर ऋणदिंद मुक्तनागलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददातु राजा विप्रेभ्यो यथेष्टं क्रियतां व्ययः।  
@@ -334,6 +394,11 @@ Even this thou shouldst tell him. Let the king make gifts unto the Brahmanas. Le
 Let him be told besides,--O Monarch, this very body of mine is at thy disposal and all the wealth I have. Know this, and let there be no doubt in this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! नन्न ई शरीर मत्तु धनवु निनगोस्करवागिवॆ ऎन्नुवुदरल्लि संशयवे बेड! क्षत्त! इदन्नु राजनिगॆ तिळिसु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं चापि शरीरं मे तवायत्तं जनाधिप।  
@@ -343,6 +408,11 @@ Let him be told besides,--O Monarch, this very body of mine is at thy disposal a
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘उनसे कहिये, जनेश्वर! मेरा यह शरीर और सारा धन आपके ही अधीन है। इस बातको आप अच्छी तरह जान लें। इस विषयमें मेरे मनमें संशय नहीं है’॥१३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि आश्रमवासिकपर्वदल्लि आश्रमवासपर्वदल्लि युधिष्ठिरानुमोदन ऎन्नुव हदिनॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

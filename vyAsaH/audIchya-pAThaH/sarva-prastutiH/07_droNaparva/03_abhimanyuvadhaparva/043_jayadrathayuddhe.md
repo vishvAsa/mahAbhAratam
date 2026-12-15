@@ -14,6 +14,11 @@ title_full = "043 पाण्डवोंके साथ जयद्रथक
 
 पाण्डवोंके साथ जयद्रथका युद्ध और व्यूहद्वारको रोक रखना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जयद्रथन युद्ध (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "043 पाण्डवोंके साथ जयद्रथक
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Thou askest me, O monarch, about the prowess of the ruler of the Sindhus.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजेंद्र! सिंधुराजन विक्रमवन्नु नीनु एनु केळुत्तिरुवॆयो अवॆल्लवन्नू मत्तु पांडवरॊंदिगॆ अवनु हेगॆ युद्धमाडिदुदन्नू हेळुत्तेनॆ. केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _संजय कहते हैं—_ राजेन्द्र! आप म
 <details><summary>Ganguli</summary>
 
 Listen to me as I describe in detail how he fought with the Pandavas. Large steeds of the Sindhu breed, well-trained and fleet as the wind, and obedient to the commands of the charioteer, bore him (on that occasion). His car, duly equipped, looked like a vapoury edifice in the welkin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सारथिय वशवर्तिगळाद, हॆच्चु भारवन्नु हॊरबल्ल, नानाप्रकारद नडिगॆगळन्नुळ्ळ वायुविन वेगगतियिद्द अतिदॊड्ड कुदुरॆगळु अवन रथवन्नु कॊंडॊय्युत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -95,6 +110,11 @@ Listen to me as I describe in detail how he fought with the Pandavas. Large stee
 His standard bearing the device of a large boar in silver, looked exceedingly beautiful. With his white umbrella and banners, and the yak-tails with which he was fanned--which are regal indications--he shone like the Moon himself in the firmament.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वनगराकारद, विधिवत्तागि रचिसल्पट्ट रथवु वराहद चिह्नॆय बॆळ्ळिय महा केतुवॊंदिगॆ शोभिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धर्वनगराकारं विधिवत्कल्पितं रथम् ।  
@@ -114,6 +134,11 @@ His standard bearing the device of a large boar in silver, looked exceedingly be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्वेत चत्र-पताकॆगळिंद मत्तु चामर-व्यजनगळिंद मत्तु इतर राज चिह्नॆगळिंद अवनु अंबरदल्लि तारापतियंतॆ काणिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -138,6 +163,11 @@ His standard bearing the device of a large boar in silver, looked exceedingly be
 <details><summary>Ganguli</summary>
 
 His car-fence made of iron was decked with pearls and diamonds and gems and gold. And it looked resplendent like the firmament bespangled with luminous bodies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मुक्त-वज्र-मणि-सुवर्णगळिंद भूषितवागिद्द लोहमयवागिद्द आ रथद कटांजनवु नक्षत्रगळिंद आवृत आकाशदंतॆ प्रकाशिसुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -176,6 +206,11 @@ His car-fence made of iron was decked with pearls and diamonds and gems and gold
 Drawing his large bow and scattering countless shafts, he once more filled up that array in those places where openings had been made by the son of Arjuna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु महाचापवन्नु ऎळॆदु अनेक बाणसमूहगळन्नु प्रयोगिसि आर्जुनियु द्वारवन्नागिसिद्द व्यूहद आ खंडवन्नु मुच्चिबिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विस्फार्य महच्चापं किरन्निषुगणान् बहून्।  
@@ -205,6 +240,11 @@ Drawing his large bow and scattering countless shafts, he once more filled up th
 And he pierced Satyaki with three arrows, and Vrikodara with eight; and having pierced Dhrishtadyumna. with sixty arrows, he pierced Drupada with five sharp ones, and Sikhandin with ten. Piercing then the Kaikeyas with five and twenty arrows, Jayadratha pierced each of the five sons of Draupadi with three arrows. And piercing Yudhishthira then with seventy arrows, the ruler of the Sindhus pierced the other heroes of the Pandava army with thick showers of shafts. And that feat of his seemed exceedingly wonderful. Then, O monarch, the valiant son of Dharma, aiming Jayadratha's bow, cut it off with a polished and well-tempered shaft, smiling the while. Within the twinkling, however, of the eye, the ruler of the Sindhus took up another bow and piercing Pratha (Yudhishthira) with ten arrows struck each of the others with three shafts. Marking that lightness of hands showed by Jayadratha, Bhima then with three broad-headed shafts, quickly felled on the earth his bow, standard and umbrella. The mighty Jayadratha then, taking up another bow, strung it and felled Bhima's standard and bow and steeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु सात्यकियन्नु मूरु बाणगळिंद, ऎंटरिंद वृकोदरनन्नु, हागॆये धृष्टद्युम्ननन्नु आरवत्तरिंद, विराटनन्नु हत्तु शरगळिंद, द्रुपदनन्नु ऐदु तीक्ष्ण शरगळिंद, हत्तरिंद शिखंडियन्नु, इप्पत्तैदरिंद केकयरन्नु, द्रौपदेयरनु मूरु मूरु बाणगळिंद मत्तु युधिष्ठिरनन्नु ऎप्पत्तु बाणगळिंदलू प्रहरिसि, उळिदवरन्नू बाणगळ महा जालगळन्नु सुरिसि ओडिसिबिट्टनु. अदॊंदु अद्भुतवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सात्यकिं त्रिभिर्बाणैरष्टभिश्च वृकोदरम्।  
@@ -228,6 +268,11 @@ And he pierced Satyaki with three arrows, and Vrikodara with eight; and having p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग प्रतापवान् राजा धर्मपुत्रनु नसुनगुत्ता हॊंबण्णद निशित भल्लवन्नु प्रयोगिसि अवन कार्मुकवन्नु कत्तरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +299,11 @@ And he pierced Satyaki with three arrows, and Vrikodara with eight; and having p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कण्णु मुच्चि तॆगॆयुवुदरॊळगागि अवनु इन्नॊंदु बिल्लन्नु ऎत्तिकॊंडु हत्तु बाणगळिंद पार्थनन्नू, अन्यरन्नु मूरु मूरु बाणगळिंदलू हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्ष्णोर्निमेषमात्रेण सोऽन्यदादाय कार्मुकम् ।  
@@ -273,6 +323,11 @@ And he pierced Satyaki with three arrows, and Vrikodara with eight; and having p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन आ हस्तलाघवन्नु अर्थमाडिकॊंड भीमनु मूरु मूरु बाणगळिंद पुनः अवन धनुस्सन्नू, ध्वजवन्नू, चत्रवन्नू भूमिय मेलॆ बीळिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -303,6 +358,11 @@ And he pierced Satyaki with three arrows, and Vrikodara with eight; and having p
 <details><summary>Ganguli</summary>
 
 O sire!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मारिष! आ बलवाननु इन्नॊंदु धनुस्सन्नु तॆगॆदुकॊंडु हॆदॆयेरिसि भीमन केतु, धनुस्सु मत्तु कुदुरॆगळन्नु कडिदु उरुळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -336,6 +396,11 @@ O sire!
 His bow cut off, Bhimasena then jumping down from that excellent car whose steeds had been slain, mounted on the car of Satyaki, like a lion jumping to the top of a mountain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनुस्सन्नु कळॆदुकॊंड अवनु कुदुरॆगळु हतवागिद्द आ उत्तम रथदिंद धुमुकि सिंहवु पर्वत शिखरवन्नेरुवंतॆ सात्यकिय रथवन्नेरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हताश्वादवप्लुत्य च्छिन्नधन्वा रथोत्तमात्।  
@@ -361,6 +426,11 @@ His bow cut off, Bhimasena then jumping down from that excellent car whose steed
 Seeing this, thy troops were filled with joy. And they loudly shouted, 'Excellent! Excellent!' And they repeatedly applauded that feat of the ruler of the Sindhus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रवणमात्रदिंद नंबलागद परमाद्भुतवाद सिंधुराजन आ साहसकर्मवन्नु प्रत्यक्षवागिये नोडिद निन्न कडॆयवरु संहृष्टरागि “साधु! साधु!” ऎंदु कूगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्त्वदीयाः संहृष्टाः साधु साध्विति वादिनः।  
@@ -380,6 +450,11 @@ Seeing this, thy troops were filled with joy. And they loudly shouted, 'Excellen
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अस्त्रतेजस्सिनिंद अवनु ऒब्बने संक्रुद्ध पांडवरन्नु तडॆहिडिद अवन आ कर्मवन्नु नोडि सर्व भूतगळू अवनन्नु गौरविसिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +481,11 @@ Seeing this, thy troops were filled with joy. And they loudly shouted, 'Excellen
 Indeed, all creatures highly applauded that feat of his, which consisted in his resisting, single-handed, all the Pandavas together, excited with wrath. The path that the son of Subhadra had made for the Pandavas by the slaughter of numerous warriors and elephants was then filled up by the ruler of the Sindhus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मॊदलु सौभद्रनु अनेक गज-योधरन्नु संहरिसि पांडवरिगॆ तोरिसिकॊट्टिद्द दारियन्ने सैंधवनु मुच्चिबिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौभद्रेण हतैः पूर्वं सोत्तरायोधिभिर्द्विपैः।  
@@ -429,6 +509,11 @@ Indeed, all creatures highly applauded that feat of his, which consisted in his 
 <details><summary>Ganguli</summary>
 
 Indeed, those heroes, viz., the Matsyas, the Panchalas, the Kaikeyas, and the Pandavas, exerting themselves vigorously, succeeded in approaching the presence of Jayadratha, but none of them could bear him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ मत्स्य-पांचाल-केकय वीररु मत्तु पांडवरु ऎष्टे प्रयत्नपट्टरू सैंधवनन्नु अल्लिंद कदलिसलु अवरिगॆ साध्यवागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -462,6 +547,11 @@ Indeed, those heroes, viz., the Matsyas, the Panchalas, the Kaikeyas, and the Pa
 Everyone amongst thy enemies who endeavoured to pierce the array that had been formed by Drona, was checked by the ruler of the Sindhus in consequence of the boon he had got (from Mahadeva).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न शत्रुगळल्लि यार्यारु द्रोणन व्यूहवन्नु भेदिसलु प्रयत्निसुत्तिद्दरो अवरन्नु देववरवन्नु पडॆदिद्द सैंधवनु तडॆयुत्तिद्दनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो यो हि यतते भेत्तुं द्रोणानीकं तवाहितः।  
@@ -471,6 +561,11 @@ Everyone amongst thy enemies who endeavoured to pierce the array that had been f
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 आपका जो-जो शत्रु द्रोणाचार्यके व्यूहको तोड़नेका प्रयत्न करता, उसी-उसी श्रेष्ठ वीरके पास पहुँचकर जयद्रथ उसे रोक देता था॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि अभिमन्युवध पर्वदल्लि जयद्रथयुद्ध ऎन्नुव नल्वत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "140 नारदजीके द्वारा हिमालय
 
 नारदजीके द्वारा हिमालय पर्वतपर भूतगणोंके सहित शिवजीकी शोभाका विस्तृत वर्णन, पार्वतीका आगमन, शिवजीकी दोनों आँखोंको अपने हाथोंसे बंद करना और तीसरे नेत्रका प्रकट होना, हिमालयका भस्म होना और पुनः प्राकृत अवस्थामें हो जाना तथा शिव-पार्वतीके धर्मविषयक संवादकी उत्थापना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शिवनु पर्वतदल्लि तपस्सन्नाचरिसुत्तिद्दाग ऒम्मॆ पार्वतियु हिंदिनिंद बंदु अवन कण्णुगळॆरडन्नू मुच्चिबिट्टिदुदु (1-26). आग लोकगळॆल्लवू कत्तलॆयागि चेतनाहीनवागलु शिवन मूरनॆय कण्णिनिंद हुट्टिद अग्नियु हिमालय पर्वतवन्नु सुट्टिदुदु (27-39). पार्वतियु प्रश्निसलु शिवनु उत्तरिसिदुदु (40-45). पार्वतिय इतर प्रश्नॆगळु (46-51).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "140 नारदजीके द्वारा हिमालय
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Then Narada, that holy Rishi, that friend of Narayana, recited the following narrative of the discourse between Sankara and his spouse Uma.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आग नारायणन सुहृद ऋषि भगवान् नारदनु शंकर-उमॆयर नडुवॆ नडॆद संवादवन्नु वरदिमाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 "Narada said, 'Once on a time the righteous-souled lord of all the deities, viz., Mahadeva with the bull for his device, practised severe penances on the sacred mountains of Himavat that are the resort of Siddhas and Charanas. Those delightful mountains are overgrown with diverse kinds of herbs and adorned with various species of flowers. At that time they were peopled by the different tribes of Apsaras and crowds of ghostly beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“धर्मात्मा सुरेश्वर वृषभांकनु भूतसंघगळिंद सेवितवाद, अप्सरगणगळिंद तुंबिद्द, नानापुष्पगळिंद कूडिद्द, नाना औषधिगळिंद रमिसुत्तिद्द, सिद्धचारणसेवित पुण्य हिमवद्गिरियल्लि तपस्सन्नु तपिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपश्चचार धर्मात्मा वृषभाङ्कः सुरेश्वरः।  
@@ -87,6 +102,11 @@ _नारदजीने कहा—_ भगवन्! जहाँ सिद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि देवनु नानारूप-विरूपगळिद्द दिव्यवू अद्भुतरागियू काणुत्तिद्द, नरि-चिरतॆ-करडिगळ मुखविद्द गूबॆगळ मुखविद्द, भयंकर गिडुगगळ मुखविद्द नूरारु भूतसंघगळिंद आवृतनागि, सिंह-हुलि-आनॆगळे मॊदलाद सर्वजातिगळिंद समान्वितागि, नानामृगप्रमुखगळिंद, सर्वयोनिगळल्लि जनिसिद किन्नर-देव-गंधर्व-यक्ष-भूतगणगळॊंदिगॆ मुददिंदिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +189,11 @@ The great god was also surrounded by Kinnaras and Yakshas and Gandharvas and Rak
 And it echoed with the sounds of celestial instruments. Indeed, it resounded with the beat of Mridangas and Panavas, the blare of conchs, and the sound of drums. It teemed with ghostly beings of diverse tribes that danced in joy and with peacocks also that danced with plumes outspread.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिव्यपुष्पगळन्नु हरडिद्द, दिव्यमालाविभूषितवागिद्द, दिव्यचंदनसंयुक्तवागिद्द, दिव्यधूपदिंद धूपितवागिद्द वृषभांकन आ सभॆयु दिव्यवादित्रगळिंद मॊळगुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किंनरैर्यक्षगन्धर्वै रक्षोभूतगणैस्तथा ।  
@@ -208,6 +233,11 @@ And it echoed with the sounds of celestial instruments. Indeed, it resounded wit
 Forming as it did the resort of the celestial Rishis, the Apsaras danced there in joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मृदंग-पणवगळ घोषदिंदलू, शंख-भेरिगळ निनादगळिंदलू, सुत्तलू इद्द भूतसंघगळ मत्तु नविलुगळ नृत्यदिंद मत्तु दिव्य नर्तनमाडुत्तिद्द देवस्त्री अप्सरॆयरिंद आ पर्वतवु अद्भुतवू दिव्यवू आगि शोभिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रनृत्ताप्सरसं दिव्यं देवर्षिगणसेवितम् ।  
@@ -227,6 +257,11 @@ Forming as it did the resort of the celestial Rishis, the Apsaras danced there i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भूतेशन तपस्सिनिंद आ गिरियु विराजिसुत्तित्तु. माधव! आ अप्रतिम गिरियु स्वाध्यायनिरतराद विप्रर ब्रह्मघोषगळिंद मत्तु दुंबिगळ झेंकारगळिंद निनादिसुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -252,6 +287,11 @@ Forming as it did the resort of the celestial Rishis, the Apsaras danced there i
 <details><summary>Ganguli</summary>
 
 The place was exceedingly agreeable to the sight. It was exceedingly beautiful, resembling Heaven itself. Its entire aspect was wonderful and, indeed, it is indescribable in respect of its beauty and sweetness. Verily, with the penances of that great deity who sleeps on mountain breasts, that prince of mountains shone with great beauty. It resounded with the chant of the Vedas uttered by learned Brahmanas devoted to Vedic recitation. Echoing with the hum of bees, O Madhava, the mountain became incomparable in beauty. The ascetics, beholding the great deity who is endued with a fierce form and who looks like a great festival, became filled, O Janardana, with great joy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! भयंकररूपवन्नु धरिसिद्द आदरू महोत्सवदंतिद्द आ पर्वतवन्नु नोडि मुनिगणगळु प्रीतवादवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -286,6 +326,11 @@ The place was exceedingly agreeable to the sight. It was exceedingly beautiful, 
 <details><summary>Ganguli</summary>
 
 All the highly blessed ascetics, the Siddhas who have drawn in their vital seed, the Maruts, the Vasus, the Sadhyas, the Viswedevas, Vasava himself, the Yakshas, the Nagas, the Pisachas, the Regents of the world, the several sacred Fires, the Winds, and all the great creatures dwelt on that mountain with minds concentrated in Yoga.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासवनॊंदिगॆ महाभाग मुनिगळू, ऊर्ध्वरेतस सिद्धरू, मरुत्तरू, वसुगळू, साध्यरू, सनातन विश्वेदेवरू, यक्षरू, नागरू, पिशाचिगळू, लोकपालकरू, अग्निगळू, सर्वभावगळू, अल्लि सेरिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -325,6 +370,11 @@ All the Seasons were present there and scattered those regions with all kinds of
 Diverse kinds of blazing herbs illuminated the woods and forests on that mountain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल ऋतुगळू महाद्भुत पुष्पगळन्नु चॆल्लुत्तिद्दवु. औषधिगळु बॆळगि आ वनक्कॆ बॆळकन्नु नीडुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋतवः सर्वपुष्पैश्च व्यकिरन्त महाद्‌भुतैः ॥ १५ ॥  
@@ -356,6 +406,11 @@ Diverse kinds of blazing herbs illuminated the woods and forests on that mountai
 Various species of birds, filled with joy, hopped about and sang merrily on the delightful beast of that mountain. Those birds were exceedingly lovable in consequence of the notes they uttered.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गिरिपृष्ठद आ रम्य वनगळल्लि पक्षिगळु मुददिंद नृत्यमाडुत्ता जनरिगॆ प्रियवन्नुंटुमाडुत्ता कूगुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विहङ्गाश्च मुदा युक्ताः प्रानृत्यन् व्यनदंश्च ह ॥ १६ ॥  
@@ -385,6 +440,11 @@ Various species of birds, filled with joy, hopped about and sang merrily on the 
 <details><summary>Ganguli</summary>
 
 The high-souled Mahadeva sat, displayed in beauty, on one of the peaks that was adorned with excellent minerals, as if it served the purposes of a fine bedstead. Round his loins was a tiger-skin, and a lion-skin formed his upper garments. His sacred thread consisted of a snake.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दिव्यधातुगळिंद विभूषितवाद पर्यंकदंतिद्द आ गिरितटदल्लि व्याघ्रचर्मांबरधर, सिंहचर्मवन्नु उत्तरीयवन्नागि हॊदॆदुकॊंडिद्द, सर्पवन्ने यज्ञोपवीतवन्नागि धरिसिद्द, कॆंपु अंगदगळिंद भूषितनागिद्द, हॊंबण्णद गड्ड-मीसॆगळिद्द, सुरर शत्रुगळिगॆ भयवन्नुंटुमाडुव, भयंकर, सर्वभूत भक्तरिगॆ अभयनाद महामनस्वी देवनु विराजिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -451,6 +511,11 @@ His arms were decked with a pair of red Angadas, His beard was green. He had mat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु नोडि सर्व ऋषिगळू तलॆबागि नमस्करिसलु सर्वपापगळिंद विमुक्तरागि, कल्मषगळन्नु कळॆदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा महर्षयः सर्वे शिरोभिरवनिं गताः ॥ २० ॥  
@@ -478,6 +543,11 @@ His arms were decked with a pair of red Angadas, His beard was green. He had mat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महा सर्पगळिंद तुंबिद्द भूतपतिय आ स्थानवु भयंकर रूपवन्नु धरिसित्तु मत्तु दुर्धर्षवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य भूतपतेः स्थानं भीमरूपधरं बभौ ॥ २१ ॥  
@@ -503,6 +573,11 @@ His arms were decked with a pair of red Angadas, His beard was green. He had mat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! भीमरूपवन्नु धरिसिद्द वृषभांकन आ सभॆयु ऎल्लवू क्षणदल्लिये अद्भुतवागि शोभिसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -530,6 +605,11 @@ His arms were decked with a pair of red Angadas, His beard was green. He had mat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग हिमवत्पर्वतद मग्गुलिनिंद हरन पक्कक्कॆ भूतस्त्रीगणगळिंद संवृतळाद, हरनंतॆये वस्त्रगळन्नु धरिसिद्द, समान व्रतचारिणी शैलसुतॆयु सर्वतीर्थगळ जलदिंद तुंबिद हॊळॆयुत्तिरुव बंगारद कलशवन्नु हिडिदुकॊंडु, पर्वतद मत्तु नदिगळ शुभ अधिदेवतॆगळिंद अनुसरिसल्पडुत्ता बहुविधद सुगंध पुष्पगळ मळॆसुरिसुत्ता आगमिसिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -587,6 +667,11 @@ His arms were decked with a pair of red Angadas, His beard was green. He had mat
 He is adored by his worshippers as the deity having the bovine bull for his device. The great Rishis, beholding Mahadeva, bowed to him by touching the ground with their heads. Endued with forgiving souls, they all became (in consequence of the sight they had obtained of the great deity) freed from every sin and thoroughly cleansed. The retreat of that lord of all creatures with many terrible forms, shone with a peculiar beauty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ चारुदर्शनॆ शुभॆ देवियु नगुत्ता विनोदक्कागि तन्न ऎरडू कैगळिंद हरन कण्णुगळन्नु मुच्चिबिट्टळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स्मयन्ती पाणिभ्यां नर्मार्थं चारुहासिनी।  
@@ -613,6 +698,11 @@ He is adored by his worshippers as the deity having the bovine bull for his devi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन ऎरडू कण्णुगळन्नु मुच्चिद कूडले कत्तलॆयु कवियितु, चेतनविल्लवायितु. होमगळु निंतवु. वषट्कारगळु निंतवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संवृताभ्यां तु नेत्राभ्यां तमोभूतमचेतनम्।  
@@ -636,6 +726,11 @@ He is adored by his worshippers as the deity having the bovine bull for his devi
 <details><summary>Ganguli</summary>
 
 Abounding with many large snakes, it became unapproachable and unbearable (by ordinary beings).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनरु विमनस्करादरु. ऎल्लरू भयदिंद नडुगतॊडगिदरु. भूतपतियु कण्णुमुच्चलु सूर्यने कळॆदुहोदंतायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -663,6 +758,11 @@ Abounding with many large snakes, it became unapproachable and unbearable (by or
 Within the twinkling of the eye. O slayer of Madhu, everything there became exceedingly wonderful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोकवु कत्तलॆयाद क्षणदल्लिये अवन हणॆयिंद उरियुत्तिद्द महा ज्वालॆयु हॊरहॊम्मितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वितिमिरो लोकः क्षणेन समपद्यत।  
@@ -686,6 +786,11 @@ Within the twinkling of the eye. O slayer of Madhu, everything there became exce
 <details><summary>Ganguli</summary>
 
 Indeed, the abode of that great deity having the bovine bull for his device began to blaze with a terrible beauty. Unto Mahadeva seated there, came his spouse, the daughter of Himavat, surrounded by the wives of the ghostly beings who are the companions of the great deity. Her attire was like that of her lord and the vows she observed were like those of his.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदित्यनंतिद्द अवन मूरनॆय कण्णिनिंद हुट्टिद युगांतद अग्नियंतॆ उरियुत्तिद्द अग्नियु हिमवद्गिरियन्नु भस्ममाडितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -713,6 +818,11 @@ Indeed, the abode of that great deity having the bovine bull for his device bega
 She held a jar on her loins that was filled with the waters of every Tirtha, and was accompanied by the presiding deities (of her own sex) of all the mountain streams.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उरियुत्तिद्द अवन अग्निसदृश दृष्टियन्नु नोडि आयतलोचनॆ गिरिसुतॆयु हरनिगॆ तलॆबागि नमस्करिसि नोडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गिरिसुता दृष्ट्वा दीप्ताग्निसदृशेक्षणम्।  
@@ -732,6 +842,11 @@ She held a jar on her loins that was filled with the waters of every Tirtha, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उरियुत्तिद्द आ वनदल्लिद्द शाल-सरल वृक्षगळू, रम्य चंदनवनदल्लि बॆळगुत्तिद्द दिव्यौषधिगळू, मृगगळ हिंडुगळू, भयगॊंडु ओडिबंदु हरन पादगळन्नु सेरिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -773,6 +888,11 @@ She held a jar on her loins that was filled with the waters of every Tirtha, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग विद्युत्तिनंतॆ चंचलवागि उरियुत्तिद्द द्वादश आदित्यर समनागिद्द, मत्तु इन्नॊंदु युगांतद अग्नियो ऎन्नुवंतिद्द आ ज्वालॆयु नभवन्नु मुट्टितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो नभस्पृशज्वालो विद्युल्लोलाग्निरुल्बणः ।  
@@ -792,6 +912,11 @@ She held a jar on her loins that was filled with the waters of every Tirtha, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ अग्नियु क्षणदल्लिये हिमवत्पर्वतवन्नु, अदरल्लिद्द खनिज, शिखर, लतॆगळु मत्तु वनौषधिगळॊंदिगॆ सुट्टुहाकितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -813,6 +938,11 @@ She held a jar on her loins that was filled with the waters of every Tirtha, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पर्वतवु सुट्टुहोदुदन्नु नोडि शैलराजसुतॆयु अंजली बद्धळागि निंतु भगवंतनन्नु प्रपन्नगॊळिसतॊडगिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्वा मथितं शैलं शैलराजसुता ततः।  
@@ -832,6 +962,11 @@ She held a jar on her loins that was filled with the waters of every Tirtha, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆय दैन्यभाववन्नु बयसद उमॆयु स्त्रीभावदिंद दीनळादुदन्नु नोडिद शर्वनु प्रीतियिंद आ पर्वतद कडॆ नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -856,6 +991,11 @@ She held a jar on her loins that was filled with the waters of every Tirtha, and
 <details><summary>Ganguli</summary>
 
 Those auspicious ladies walked in her train. The goddess approached raining flowers on every side and diverse kinds of sweet perfumes. She who loved to reside on the breast of Himavat advanced in this guise towards her great lord.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ पर्वतवॆल्लवू पुनः मॊदलिनंतॆये सुंदरवायितु. पक्षिगळु हर्षगॊंडवु. वनवृक्षगळु पुष्पभरितवादवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -885,6 +1025,11 @@ The beautiful Uma, with smiling lips and desirous of playing a jest, covered fro
 That eye began to blaze forth like the Yuga-fire and began to consume that mountain. The large-eyed daughter of Himavat, beholding what occurred, bowed her head unto Mahadeva endued with that third eye which resembled a blazing fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गिरियु मॊदलिनंतॆये आदद्दन्नु नोडि प्रीतळाद अनिंदितॆ देवियु सर्वभूतगळ पति महेश्वरनिगॆ हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकृतिस्थं गिरिं दृष्ट्वा प्रीता देवं महेश्वरम्।  
@@ -909,6 +1054,11 @@ That eye began to blaze forth like the Yuga-fire and began to consume that mount
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! सर्वभूतेश! शूलपाणे! महाव्रत! नन्नल्लि ऒंदु महा संशयवु हुट्टिदॆ. अदर कुरितु नीनु व्याख्यानमाडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -935,6 +1085,13 @@ _उमा बोलीं—_ भगवन्! सर्वभूतेश्�
 <details><summary>Ganguli</summary>
 
 She stood there with gaze fixed on her lord.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न हणॆयिंद मूरनॆय कण्णु एकॆ उद्भविसितु? अदु एकॆ पक्षिगण-काननगळॊडनॆ गिरियन्नु सुट्टुहाकितु?
+
+मत्तु देव! महेश्वर!  क्षणदल्लिये अदु एकॆ मॊदलिनंतॆये आयितु? एकॆ अदन्नु मरगळिंद कूडुवंतॆ माडिदॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1120,6 +1277,11 @@ Indeed, the mountain put forth a cheerful aspect. All its trees became adorned w
 "Maheswara said, 'O goddess without any fault, in consequence of thy having covered my eyes through an act of indiscretion the universe became in a moment devoid of light.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महेश्वरनु हेळिदनु: “अनिंदिते! बाल्यतनदिंद नीनु नन्न कण्णुगळन्नु मुच्चिबिट्टॆ. तक्षणवे लोकवु दृष्टियन्नु कळॆदुकॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेत्रे मे संवृते देवि त्वया बाल्यादनिन्दिते।  
@@ -1153,6 +1315,11 @@ When the universe became sunless and, therefore, all became dark, O daughter of 
 "Uma said, 'O holy one, why are those faces of thine which are on the east, the north, and the west, so handsome and so agreeable to look at like the very moon? And why is that face of thine which is on the south so terrible? Why are thy matted locks tawny in hue and so erect? Why is thy throat blue after the manner of the peacock's plumes?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नगात्मजे! आदित्यनिल्लदादाग हेगो हागॆ लोकवु कत्तलॆगूडितु. प्रजॆगळन्नु रक्षिसलोसुग बॆळगुत्तिद्द मूरनॆय कण्णिन सृष्टियायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नष्टादित्ये तथा लोके तमोभूते नगात्मजे।  
@@ -1178,6 +1345,11 @@ When the universe became sunless and, therefore, all became dark, O daughter of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ कण्णिन महा तेजस्सिनिंद ई गिरियु भस्मवायितु. देवी! निन्न प्रीतिगागि नानु क्षणदल्लिये इदन्नु मॊदलिन रूपक्कॆ तंदॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1206,6 +1378,11 @@ When the universe became sunless and, therefore, all became dark, O daughter of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उमॆयु हेळिदळु: “भगवन्! निन्न पूर्व, उत्तर मत्तु पश्चिम दिक्किन मुखगळु चंद्रनंतॆ प्रियदर्शनवू, श्रीकांतवु आगिवॆ. आदरॆ निन्न दक्षिण मुखवु मात्र रौद्रवागिदॆ. इदु एकॆ? निन्न ऊर्ध्वजटॆयु एकॆ कपिलवर्णद्दागिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् केन ते वक्त्रं चन्द्रवत् प्रियदर्शनम्।  
@@ -1233,6 +1410,11 @@ _उमाने कहा—_ भगवन्! (आपके चार मु�
 Why, O illustrious deity, is the Pinaka always in thy hand?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न कंठवु एकॆ नविलुगरिय बण्णदंतॆ नीलवर्णद्दायितु? नीनु एकॆ सततवू कैयल्लि पिनाकवन्नु हिडिदु निल्लुत्तीयॆ? नीनु एकॆ नित्यवू जटिल ब्रह्मचारियागिरुत्तीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हस्ते देव पिनाकं ते सततं केन तिष्ठति।  
@@ -1256,6 +1438,11 @@ Why, O illustrious deity, is the Pinaka always in thy hand?
 <details><summary>Ganguli</summary>
 
 Why art thou always a Brahmacharin with matted locks? O lord, it behoves thee to explain all these to me. I am thy spouse who seeks to follow the same duties with thee. Further, I am thy devoted worshipper, O deity, having the bull for thy mark!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूतपते! अनघ! वृषध्वज! इदु नन्न संशयवु. ऎल्लवन्नू हेळु. नानु निन्न सहधर्मचारिणियू भक्तॆयू आगिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1288,6 +1475,11 @@ Why art thou always a Brahmacharin with matted locks? O lord, it behoves thee to
 "Narada continued, 'Thus addressed by the daughter of the prince of mountains, the illustrious wielder of Pinaka, the puissant Mahadeva, became highly gratified with her. The great god then addressed her saying, 'O blessed lady, listen to me as I explain, with the reasons thereof, why my forms are so.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शैलपुत्रियु हीगॆ हेळलु पिनाकधारी प्रभुवु अवळ वर्तनॆ बुद्धिगळिंद प्रीतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स भगवान् शैलपुत्र्या पिनाकधृत्।  
@@ -1308,6 +1500,11 @@ _भीष्मजी कहते हैं—_ राजन्! गिरि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवनु अवळिगॆ “सुभगे! रुचिरानने! नन्न ई रूपगळ कारणगळन्नु केळु!” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तामब्रवीद् देवः सुभगे श्रूयतामिति।  
@@ -1317,6 +1514,11 @@ _भीष्मजी कहते हैं—_ राजन्! गिरि�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तत्पश्चात् उन्होंने पार्वतीजीसे कहा—‘सुभगे! रुचिरानने! जिन हेतुओंसे मेरे ये रूप हुए हैं, उन्हें बता रहा हूँ, सुनो॥५१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि उमामहेश्वरसंवाद ऎन्नुव नूराइप्पत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

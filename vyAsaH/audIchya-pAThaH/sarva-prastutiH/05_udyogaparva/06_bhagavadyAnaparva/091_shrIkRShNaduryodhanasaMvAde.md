@@ -14,6 +14,11 @@ title_full = "091 श्रीकृष्णका दुर्योधनक�
 
 श्रीकृष्णका दुर्योधनके घर जाना एवं उसके निमन्त्रणको अस्वीकार करके विदुरजीके घरपर भोजन करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुर्योधननु भोजनक्कॆ करॆदाग कृष्णनु आमंत्रणवन्नु स्वीकरिसदे इद्दुदु (1-11). दुर्योधननु कारणवन्नु केळलु कृष्णनु “दूतरु बंद कॆलसवु यशस्वियादरॆ ऊटमाडुत्तारॆ मत्तु सत्कारवन्नु स्वीकरिसुत्तारॆ. नानु यशस्वियादरॆ नीनु अमात्यरॊंदिगॆ नन्नन्नु सत्करिसबल्लॆ” ऎन्नुवुदु (12-18). दूतनागि अल्ल संबंधियागि निन्नन्नु सत्करिसलु बयसुत्तेनॆंदु दुर्योदननु पुनः कारणवन्नु केळलु कृष्णनु “प्रीतियिंद अथवा आपत्तिनल्लिरुवाग इन्नॊब्बरल्लि ऊटमाडुत्तारॆ. आदरॆ नीनु ननगॆ प्रीतिपात्रनल्ल मत्तु नावु आपत्तिनल्लिल्ल...दुष्टतनदिंद कलुषितवागिरुव ई ऎल्ल अन्नवू ननगॆ अभोज्यवागिदॆ” ऎंदु हेळि विदुरन मनॆगॆ तॆरळिदुदु (19-34). इतर कुरुगळु अवनन्नु तम्म मनॆगळिगॆ करॆदरू इल्लवॆंदु कळुहिसि कृष्णनु विदुरन मनॆयल्लिये ऊटमाडिदुदु (35-41).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "091 श्रीकृष्णका दुर्योधनक�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'With Pritha's leave and having walked round her, the chastiser of foes, Govinda, also called Sauri, went to Duryodhana's palace that was furnished with great wealth, adorned with beautiful seats, and was like unto the abode of Purandara himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “प्रदक्षिणॆ माडि पृथॆयन्नु बीळ्कॊंडु गोविंद, शौरि, अरिंदमनु दुर्योधनन मनॆगॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरंदरन मनॆयंतॆ परमसंपत्तिनिंद कूडिद्द, आकाशदल्लि मोडदंतिरुव मनॆय मूरु कक्षॆगळन्नु द्वारपालकरिंद तडॆयल्पडदे आ गिरिकूटदंतॆ ऎत्तरवागिरुव, ऐश्वर्यदिंद बॆळगुत्तिरुव, महायशस्वि प्रासादगळन्नु एरि होदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -122,6 +137,11 @@ Unobstructed by the orderlies-in-waiting, that hero of great fame crossed three 
 And he there beheld Dhritarashtra's son of mighty arms seated on his throne in the midst of a thousand kings and surrounded by all the Kurus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि सहस्रारु राजरुगळिंद मत्तु कुरुगळिंद परिवृतनागि आसनदल्लि कुळितिद्द महाबाहु धार्तराष्ट्रनन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र राजसहस्रैश्च कुरुभिश्चाभिसंवृतम् ॥ ४ ॥  
@@ -151,6 +171,11 @@ And he there beheld Dhritarashtra's son of mighty arms seated on his throne in t
 <details><summary>Ganguli</summary>
 
 And he also beheld there Dussasana and Karna and Sakuni, the son of Suvala, seated on their respective seats by the side of Duryodhana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधनन समीपदल्लि तम्म तम्म आसनगळल्लिद्द दुःशासन, कर्ण, सौबल शकुनियरन्नू अवनु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -184,6 +209,11 @@ And he also beheld there Dussasana and Karna and Sakuni, the son of Suvala, seat
 And on that scion of Dasarha's race entering the court, Dhritarashtra's son of great fame rose up from his seat with his counsellors for honouring the slayer of Madhu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दाशार्हनु हत्तिर बरलु महायशस्वि धार्तराष्ट्रनु अमात्यरॊंदिगॆ ऎद्दु मधुसूदननन्नु पूजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्यागच्छति दाशार्हे धार्तराष्ट्रो महायशाः ॥ ६ ॥  
@@ -213,6 +243,11 @@ And on that scion of Dasarha's race entering the court, Dhritarashtra's son of g
 <details><summary>Ganguli</summary>
 
 And Kesava then greeted Dhritarashtra's sons and all his counsellors as also all the kings that were present there, according to their respective ages.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वार्ष्णेय केशवनु अमात्यरॊंदिगॆ धार्तराष्ट्ररन्नू भेटिमाडि अल्लिद्द राजरन्नू कूड वयस्सिगॆ तक्कुदागि भेटि माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -246,6 +281,11 @@ And Kesava then greeted Dhritarashtra's sons and all his counsellors as also all
 And Achyuta of Vrishni's race then took his seat on a beautiful seat made of gold and overlaid with carpet embroidered with gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि अच्युतनु विविध रत्नगळिंद अलंकरिसल्पट्ट बंगारद पर्यंकद मेलॆ कुळितुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र जाम्बूनदमयं पर्यङ्कं सुपरिष्कृतम् ॥ ८ ॥  
@@ -275,6 +315,11 @@ And Achyuta of Vrishni's race then took his seat on a beautiful seat made of gol
 <details><summary>Ganguli</summary>
 
 And the Kuru king then offered unto Janardana a cow, and honey and curds and water, and placed at his service palaces and mansions and the whole kingdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग कौरवनु जनार्दननिगॆ गोवु मधुपर्कगळन्नित्तु मनॆगळन्नू राज्यवन्नू अवनिगॆ निवेदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -308,6 +353,11 @@ And the Kuru king then offered unto Janardana a cow, and honey and curds and wat
 And then the Kauravas, with all the kings there present, worshipped Govinda on his seat and resembling the sun himself in splendour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि कुळितिद्द प्रसन्नादित्यवर्चस गोविंदनन्नु कुरुगळु राजरॊंदिगॆ उपासिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र गोविन्दमासीनं प्रसन्नादित्यवर्चसम् ॥ १० ॥  
@@ -339,6 +389,11 @@ And then the Kauravas, with all the kings there present, worshipped Govinda on h
 The worship being over, king Duryodhana invited him of Vrishni's race--that foremost of victors--to eat at his house, Kesava, however did not accept the invitation. The Kuru king Duryodhana seated in the midst of the Kurus, in a gentle voice but with deception lurking behind his words, eyeing Karna, and addressing Kesava, then said, 'Why, O Janardana, dost thou not accept the diverse kinds of viands and drinks, robes and beds that have all been prepared and kept ready for thee?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजा दुर्योधननु जयंतरल्लि श्रेष्ठनाद वार्ष्णेयनन्नु भोजनक्कॆ आमंत्रिसिदनु. आदरॆ केशवनु आमंत्रणवन्नु स्वीकरिसलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनो राजा वार्ष्णेयं जयतां वरम् ॥ ११ ॥  
@@ -364,6 +419,11 @@ The worship being over, king Duryodhana invited him of Vrishni's race--that fore
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग राजसंसदियल्लि दुर्यॊधननु मृदुवाद आदरॆ व्यंग्यद दाटियल्लि, कर्णनन्नु नोडुत्ता, कृष्णनिगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +454,11 @@ The worship being over, king Duryodhana invited him of Vrishni's race--that fore
 <details><summary>Ganguli</summary>
 
 Thou hast granted aid to both sides; thou art engaged in the good of both parties.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“जनार्दन! एकॆ नीनु निनगागि तयारिसिद अन्न-पानीयगळन्नु, वस्त्र-हासिगॆगळन्नु स्वीकरिसुत्तिल्ल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -432,6 +497,13 @@ Thou hast granted aid to both sides; thou art engaged in the good of both partie
 <details><summary>Ganguli</summary>
 
 Thou art again the foremost of Dhritarashtra's relations and much loved by him. Thou, O Govinda, also knowest fully, and all things in details, both religion and profit. I, therefore, desire to hear, O bearer of the discus and the mace, what the true reason is of this thy refusal.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+माधव! ऎरडू पक्षदवरिगॆ नीनु सहायमाडुत्तिद्दीयॆ. इब्बर हितदल्लियू इरुवॆ. धृतराष्ट्रन संबंधियू प्रीतिपात्रनू आगिद्दीयॆ.
+
+गोविंद! चक्रगदाधर! नीनु धर्म-अर्थगळॆरडन्नू ऎल्ल तत्वगळन्नू तिळिदिद्दीयॆ. इदर कारणवन्नु केळलु बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -482,6 +554,11 @@ Thou art again the foremost of Dhritarashtra's relations and much loved by him. 
 "Vaisampayana continued, 'The high-souled Govinda, of eyes like lotus leaves, then raising his mighty (right) arm, and in a voice deep as that of the clouds, replied unto the king in excellent words fraught with reasons,--words that were clear, distinct, correctly pronounced, and without a single letter dropped, saying, 'Envoys, O king, eat and accept worship only after the success of their missions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग गोविंद, महामनस्वि, राजीवनेत्रनु तन्न विपुल भुजवन्नु हिडिदु गुडुगिनंथह स्वरदल्लि, स्पष्टवाद, उत्तमवागि रचिसल्पट्ट, मुच्चुमरॆयिल्लद, नीरसवल्लद, याव शब्धवन्नू नुंगदे राजनिगॆ कारणद कुरितु उत्तरिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्तो गोविन्दः प्रत्युवाच महामनाः।  
@@ -516,6 +593,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Therefore, O Bharata, after my mission becomes successful, thou mayest entertain me and my attendants.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भारत! दूतरु बंद कॆलसवु यशस्वियादरॆ ऊटमाडुत्तारॆ मत्तु सत्कारवन्नु स्वीकरिसुत्तारॆ. नानु यशस्वियादरॆ नीनु अमात्यरॊंदिगॆ नन्नन्नु सत्करिसबल्लॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतार्था भुञ्जते दूताः पूजां गृह्णन्ति चैव ह।  
@@ -539,6 +621,11 @@ Therefore, O Bharata, after my mission becomes successful, thou mayest entertain
 <details><summary>Ganguli</summary>
 
 Thus answered, Dhritarashtra's son again said unto Janardana, It behoveth thee not, O Kesava, to behave towards us in this way, Whether thou becomest successful, or unsuccessful, we are endeavouring to please thee, O slayer of Madhu, because of thy relationship with us. It seems, however, that all our efforts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु धार्तराष्ट्रनु जनार्दननिगॆ हेळिदनु: “नम्मॊडनॆ ई रीति व्यवहरिसुवुदु सरियल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -571,6 +658,11 @@ Thus answered, Dhritarashtra's son again said unto Janardana, It behoveth thee n
 O thou of Dasarha's race, are fruitless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! गोविंद! नीनु निन्न कार्यदल्लि यशस्वियागुत्तीयो अथवा इल्लवो, निनगॆ नम्मॊंदिगिरुव संबंधद कारण नावु निनगॆ पूजॆ सल्लिसबल्लॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतार्थं वाकृतार्थं च त्वां वयं मधुसूदन।  
@@ -596,6 +688,11 @@ O thou of Dasarha's race, are fruitless.
 Nor do we see the reason, O slayer of Madhu, in consequence of which, O foremost of men, thou acceptest not the worship offered by us from love and friendship.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! पुरुषोत्तम! आदरू प्रीतियिंद माडिद पूजॆयन्नु नीनु स्वीकरिसदे इद्दुदर कारणवु नमगॆ तिळियलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च तत् कारणं विद्मो यस्मिन् नो मधुसूदन।  
@@ -619,6 +716,11 @@ Nor do we see the reason, O slayer of Madhu, in consequence of which, O foremost
 <details><summary>Ganguli</summary>
 
 With thee, O Govinda, we have no hostility, no war. Therefore, on reflection, it will seem to thee that words such as these scarcely become thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गोविंद! निन्नॊंदिगॆ नम्म वैरवू इल्ल, कदनवू इल्ल. आदुदरिंद योचिसिदरॆ निन्न ई मातुगळु निनगॆ तक्कुदल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -656,6 +758,11 @@ With thee, O Govinda, we have no hostility, no war. Therefore, on reflection, it
 "Vaisampayana continued, 'Thus addressed by the king, Janardana of Dasarha's race, casting his eyes on Dhritarashtra's son and ah his counsellors, replied, saying, 'Not from desire, nor from wrath, nor from malice, nor for gain, nor for the sake of argument, nor from temptation, would I abandon virtue. One taketh another's food when one is in distress. At present, however, O king, thou hast not inspired love in me by any act of thine, nor have I myself been plunged into distress. Without any reason, O king, thou hatest, from the moment of their birth, thy dear and gentle brothers,--the Pandavas--endued with every virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु जनार्दन दाशार्हनु अमात्यरॊंदिगिद्द धार्तराष्ट्रनन्नु नोडि नगुत्ता उत्तरिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः प्रत्युवाच धार्तराष्ट्रं जनार्दनः।  
@@ -675,6 +782,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नानु कामक्कागली, अनुमानदिंदागली, द्वेषदिंदागली, संपत्तिगागली, लोभद कारणदिंदागली ऎंदू धर्मवन्नु बिडुववनल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -706,6 +818,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 This unreasonable hatred of thine for the sons of Pritha ill becometh thee. The sons of Pandu are all devoted to virtue. Who, indeed, can do them the least injury? He that hateth them, hateth me; he that loveth them, loveth me. Know that the virtuous Pandavas and my own self have but a common soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रीतियिंद अथवा आपत्तिनल्लिरुवाग इन्नॊब्बरल्लि ऊटमाडुत्तारॆ. राजन्! नीनु ननगॆ प्रीतिपात्रनल्ल मत्तु नावु आपत्तिनल्लिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रीतिभोज्यान्यन्नानि आपद्भोज्यानि वा पुनः।  
@@ -729,6 +846,11 @@ This unreasonable hatred of thine for the sons of Pritha ill becometh thee. The 
 <details><summary>Ganguli</summary>
 
 He, who, following the impulses of lust and wrath, and from darkness of soul, hateth and seeketh to injure one that is possessed of every good quality, is regarded as the vilest of men. That wrathful wretch of every good quality, is regarded as the vilest of men. That wrathful wretch of uncontrolled soul, who, from ignorance and avarice hateth his kinsmen endued with every auspicious quality, can never enjoy his prosperity long.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! सर्व गुणगळिंद समुदितरागिरुव, निन्नॊंदिगॆ प्रीतियिंद नडॆदुकॊळ्ळुव निन्न सहोदर पांडवरन्नु नीनु अवरु हुट्टिदागलिंदलू, विनाकारण, द्वेषिसिकॊंडु बंदिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -756,6 +878,11 @@ He, who, following the impulses of lust and wrath, and from darkness of soul, ha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थर मेलिरुव ई कारणविल्लद द्वेषवु निनगॆ सरियल्ल. धर्मदल्लि स्थितरागिरुव पांडवरिगॆ यारु ताने केडन्नु बयसियारु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकस्माच्चैव पार्थानां द्वेषणं नोपपद्यते।  
@@ -781,6 +908,11 @@ He, who, following the impulses of lust and wrath, and from darkness of soul, ha
 He, on the other hand, who, by good offices, winneth over persons endued with good qualities, even if he beareth aversion of them within his heart, enjoyeth prosperity and fame for ever and ever.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारु अवरन्नु द्वेषिसुत्तारो अवरु नन्नन्नू द्वेषिसुत्तारॆ. अवरन्नु प्रीतिसुववरु नन्नन्नू प्रीतिसुत्तारॆ. धर्मचारिगळाद पांडवर मत्तु नन्न आत्मगळु ऒंदे ऎन्नुवुदन्नु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तान् द्वेष्टि स मां द्वेष्टि यस्ताननु स मामनु।  
@@ -800,6 +932,11 @@ He, on the other hand, who, by good offices, winneth over persons endued with go
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारु काम-क्रोधगळन्नु अनुसरिसि मोहदिंद गुणवंतरादवरन्नु द्वेषिसुत्तानो अवनन्नु पुरुषाधमनॆंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -825,6 +962,11 @@ He, on the other hand, who, by good offices, winneth over persons endued with go
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्नन्नु तानु नियंत्रणदल्लिट्टुकॊळ्ळदे, क्रोधवन्नु जयिसदे कल्याणगुणगळन्नु हॊंदिद बांधवरन्नु मोह-लोभगळिंद नोडुववनु तुंबा समय संपत्तन्नु हॊंदिरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -860,6 +1002,11 @@ He, on the other hand, who, by good offices, winneth over persons endued with go
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ हृदयदल्लि अप्रियतॆयन्निट्टुकॊंडिद्दरू गुणसंपन्नरिगॆ प्रियवादुदन्नु माडि अवरन्नु वशपडॆसिकॊळ्ळुववनु दीर्घकालद यशस्सन्नु पडॆयुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -906,6 +1053,11 @@ He, on the other hand, who, by good offices, winneth over persons endued with go
 Defiled by wickedness, all this food, therefore, deserveth not to be eaten by me. The food supplied by Vidura alone, should, I think, be eaten by me.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुष्टतनदिंद कलुषितवागिरुव ई ऎल्ल अन्नवू ननगॆ अभोज्यवागिदॆ. क्षत्तनु नीडिदुदु मात्र ननगॆ भोक्तव्य ऎंदु नन्न मतिगॆ तिळिदिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वमेतन्न भोक्तव्यमन्नं दुष्टाभिसंहितम् ।  
@@ -935,6 +1087,11 @@ Defiled by wickedness, all this food, therefore, deserveth not to be eaten by me
 <details><summary>Ganguli</summary>
 
 'Having said this unto Duryodhana who was ever incapable of bearing anything against his own wishes, Kesava of mighty arms then came out of that blazing palace of Dhritarashtra's son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि आ महाबाहुवु दुर्योधन, अमर्षण, धार्तराष्ट्रन शुभ्रनिवेशनदिंद हॊरबंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -967,6 +1124,11 @@ Defiled by wickedness, all this food, therefore, deserveth not to be eaten by me
 And the high-souled Vasudeva of mighty arms, coming out of that mansion, directed his steps towards the abode of the illustrious Vidura.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हॊरटुबंदु महाबाहु वासुदेव महामनस्वियु महात्म विदुरन मनॆगॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्याय च महाबाहुर्वासुदेवो महामनाः।  
@@ -994,6 +1156,13 @@ And the high-souled Vasudeva of mighty arms, coming out of that mansion, directe
 And while that mighty-armed one staying within Vidura's abode, thither came unto him Drona, and Kripa, and Bhishma, and Vahlika, and many of the Kauravas. And the Kauravas that came there addressed Madhava, the heroic slayer of Madhu, saying, 'O thou of Vrishni's race, we place at thy disposal our houses with all the wealth within them.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महाबाहुवु विदुरन मनॆयल्लिद्दाग अल्लिगॆ द्रोण, कृप, भीष्म, बाह्लिक मत्तु इतर कुरुगळु बंदरु.
+
+अल्लिगॆ बंद कुरुगळु मधुसूदननिगॆ “वार्ष्णेय! रत्नगळन्नुळ्ळ नम्म मनॆगळन्नु निनगॆ कॊडुत्तेवॆ” ऎंदु हेळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमभ्यगच्छद् द्रोणश्च कृपो भीष्मोऽथ बाह्लिकः।  
@@ -1015,6 +1184,11 @@ And while that mighty-armed one staying within Vidura's abode, thither came unto
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महातेजस्वि कौरवरिगॆ मधुसूदननु “नीवॆल्लरू होगि. निम्मॆल्लरिंद नानु सत्कृतनागिद्देनॆ” ऎंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1041,6 +1215,11 @@ And while that mighty-armed one staying within Vidura's abode, thither came unto
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुगळु हॊरटु होगलु क्षत्तनु दाशार्ह, अपराजितनन्नु सर्म कामगळिंद प्रयत्नपट्टु अर्चिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यातेषु कुरुषु क्षत्ता दाशार्हमपराजितम्।  
@@ -1066,6 +1245,11 @@ And while that mighty-armed one staying within Vidura's abode, thither came unto
 'The slayer of Madhu, of mighty energy, answered them saying, 'Ye may go away. I am much honoured by these your offers.' And after all the Kurus had gone away, Vidura, with great care entertained that unvanquished hero of Dasarha's race with every object of desire. And Kunti then placed before the illustrious Kesava clean and savoury food in abundance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग क्षत्तनु महात्म केशवनिगॆ शुचियाद, उत्तम गुणद अन्न पानीयगळन्नू अनेक उपाहरगळन्नु नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः क्षत्तान्नपानानि शुचीनि गुणवन्ति च।  
@@ -1089,6 +1273,11 @@ And while that mighty-armed one staying within Vidura's abode, thither came unto
 <details><summary>Ganguli</summary>
 
 Therewith the slayer of Madhu first gratified the Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रथमवागि ब्राह्मणरन्नु तृप्तिपडिसि, आ वेदविदरिगॆ परम द्रव्यगळन्नू दानवागित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1122,6 +1311,11 @@ Therewith the slayer of Madhu first gratified the Brahmanas.
 Indeed, from that food he first gave a portion, along with much wealth, unto a number of Brahmanas conversant with the Vedas, and then with his attendants, like Vasava in the midst of the Marutas, he dined on what remained of the clean and savoury food supplied by Vidura.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर तन्न अनुयायिगळॊंदिगॆ, मरुतरॊंदिगॆ वासवनु हेगो हागॆ, विदुरन शुचियाद मत्तु गुणवंत आहारवन्नु भुंजिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽनुयायिभिः सार्धं मरुद्भिरिव वासवः।  
@@ -1131,6 +1325,11 @@ Indeed, from that food he first gave a portion, along with much wealth, unto a n
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर देवताओंसहित इन्द्रकी भाँति अनुचरोंसहित भगवान् श्रीकृष्णने विदुरजीके पवित्र एवं गुणकारक अन्न-पान ग्रहण किये॥४१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि श्रीकृष्णदुयोधनसंवाद ऎन्नुव ऎंभत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

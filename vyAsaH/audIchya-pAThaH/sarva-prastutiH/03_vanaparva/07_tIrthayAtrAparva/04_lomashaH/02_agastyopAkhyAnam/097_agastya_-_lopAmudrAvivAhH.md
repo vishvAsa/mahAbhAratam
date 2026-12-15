@@ -14,6 +14,11 @@ title_full = "097 महर्षि अगस्त्यका लोपाम
 
 महर्षि अगस्त्यका लोपामुद्रासे विवाह, गंगाद्वारमें तपस्या एवं पत्नीकी इच्छासे धनसंग्रहके लिये प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अगस्त्य-लोपामुद्रॆयर विवाह; अगस्त्यनु बॆलॆबाळुव उडुगॆ-आभरणगळन्नु बिसाडलु पत्निगॆ हेळिदुदु (1-12). लोपामुद्रॆयन्नु अगस्त्यनु संभोगक्कॆ करॆदाग अवळु इब्बरू दिव्याभरणगळिंद अलंकृतरागि कूडबेकॆंदु केळुवुदु; अगस्त्यनु संपत्तन्नु अरसि हॊरडुवुदु (13-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "097 महर्षि अगस्त्यका लोपाम
 <details><summary>Ganguli</summary>
 
 "Lomasa continued, 'When Agastya thought that girl to be competent for the duties of domesticity, he approached that lord of earth-the ruler of Vidharbhas-and addressing him, said, 'I solicit thee, O king, to bestow thy daughter Lopamudra on me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “अवळु गृहिणियागलु सिद्धळागिद्दाळॆ ऎंदु योचिसिद अगस्त्यनु पृथ्वीपति विदर्भराजनल्लिगॆ होगि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“राजन्! पुत्रनु बेकॆंब कारणदिंद नानु मदुवॆयागलु मनस्सुमाडिद्देनॆ. महीपाल! निन्नल्लि नानु केळिकॊळ्ळुत्तिद्देनॆ - लोपामुद्रॆयन्नु ननगॆ कॊडु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -89,6 +104,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! ज�
 Thus addressed by the Muni, the king of the Vidharbhas swooned away. And though unwilling to give the Muni his daughter, he dared not refuse.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुनियु हीगॆ हेळलु महीपालनु निराकरिसलु अशक्तनागि, कॊडलु मनस्सिल्लदवनागि द्वंद्वदल्लि सिलुकिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स मुनिना महीपालो विचेतनः।  
@@ -112,6 +132,11 @@ Thus addressed by the Muni, the king of the Vidharbhas swooned away. And though 
 <details><summary>Ganguli</summary>
 
 And that lord of earth then, approaching his queen, said, 'This Rishi is endued with great energy. If angry, he may consume me with the fire of his curse. O thou of sweet face, tell me what is thy wish." Hearing these words of the king, she uttered not a word.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ राजनु तन्न हॆंडतियल्लिगॆ होगि हेळिदनु: “ई महर्षियु महावीर्यवंत! सिट्टादरॆ तन्न शापाग्नियिंद सुट्टुबिडुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -139,6 +164,11 @@ And that lord of earth then, approaching his queen, said, 'This Rishi is endued 
 And beholding the king along with the queen afflicted with sorrow, Lopamudra approached them in due time and said, O monarch, it behoveth thee not to grieve on my account.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति तन्न पत्नियॊंदिगॆ दुःखितनागिद्द राजनन्नु नोडिद लोपामुद्रॆयु अवरल्लिगॆ होगि समयक्कॆ सरियागि ई मातुगळन्नाडिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तथा दुःखितं दृष्ट्वा सभार्यं पृथिवीपतिम्।  
@@ -164,6 +194,11 @@ And beholding the king along with the queen afflicted with sorrow, Lopamudra app
 Bestow me on Agastya, and, O father, save thyself, by giving me away.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अप्पा! महीपाल! नन्निंदागि ई रीतिय पीडॆयन्नु अनुभविसुवुदु सरियल्ल. नन्नन्नु अगस्त्यनिगॆ कॊडु. ई रीति नन्निंद निन्नन्नु उळिसिकॊळ्ळबहुदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मत्कृते महीपाल पीडामभ्येतुमर्हसि।  
@@ -183,6 +218,11 @@ Bestow me on Agastya, and, O father, save thyself, by giving me away.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! तन्न मगळ मातिनंतॆ आ राजनु महात्म अगस्त्यनिगॆ लोपामुद्रॆयन्नु विधिवत्तागि कॊट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -207,6 +247,11 @@ Bestow me on Agastya, and, O father, save thyself, by giving me away.'
 <details><summary>Ganguli</summary>
 
 And at these words of his daughter, O monarch, the king gave away Lopamudra unto the illustrious Agastya with due rites. And obtaining her as wife, Agastya addressed Lopamudra, saying, 'Cast thou away these costly robes and ornaments.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हॆंडतियन्नु पडॆद अगस्त्यनु लोपामुद्रॆगॆ हेळिदनु: “ई बॆलॆबाळुव उडुगॆयन्नू आभरणगळन्नु तॆगॆदु बिसाडु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -234,6 +279,13 @@ And at these words of his daughter, O monarch, the king gave away Lopamudra unto
 <details><summary>Ganguli</summary>
 
 And at these words of her lord, that large-eyed damsel of thighs tapering as the stem of the plantain tree cast away her handsome and costly robes of fine texture. And casting them away she dressed herself in rags and barks and deerskins, and became her husband's equal in vows and acts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवुगळु अतीव सुंदरवागिद्दरू बॆलॆबाळुववुगळागिद्दरू आ रंभोरु, उद्द कण्णिनवळु तन्न उडुगॆतॊडुगॆगळन्नु बिसुटळु.
+
+अनंतर आ आयतलोचनॆयु जीराणियन्नु तॆगॆदुकॊंडु वल्कल मत्तु इतर जिन वस्त्रगळन्नु उट्टु तन्न पतियॊंदिगॆ समान व्रतवन्नु कैगॊंडळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -273,6 +325,11 @@ And at these words of her lord, that large-eyed damsel of thighs tapering as the
 And proceeding then to Gangadwara that illustrious and best of Rishis began to practise the severest penances along with his helpful wife. And Lopamudra herself, well pleased, began to serve her lord from the deep respect that she bore him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवान् ऋषिसत्तमनु गंगाद्वारक्कॆ बंदु तन्न अनुकूलगळन्नु नडॆसिकॊडुत्तिद्द पत्नियॊंदिगॆ उग्रतम तपस्सन्नु कैगॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गङ्गाद्वारमथागम्य भगवानृषिसत्तमः ।  
@@ -302,6 +359,11 @@ And the exalted Agastya also began to manifest great love for his wife.
 "After a considerable time, O king, the illustrious Rishi one day beheld Lopamudra, blazing in ascetic splendour come up after the bath in her season. And pleased with the girl, for her services, her purity, and self control, as also with her grace and beauty, he summoned her for marital intercourse. The girl, however, joining her hands, bashfully but lovingly addressed the Rishi, saying, 'The husband, without doubt, weddeth the wife for offspring. But it behoveth thee, O Rishi, to show that love to me which I have for thee. And it behoveth thee, O regenerate one, to approach me on a bed like to that which I had in the palace of my father. I also desire that thou shouldst be decked in garlands of flowers and other ornaments, and that I should approach thee adorned in those celestial ornaments that I like. Otherwise, I cannot approach thee, dressed in these rags dyed in red. Nor, O regenerate Rishi, it is sinful to wear ornaments (on such an occasion).' Hearing these words of his wife, Agastya replied, 'O blessed girl, O thou of slender waist, I have not wealth like what thy father hath, O Lopamudra!' She answered saying, 'Thou who art endued with wealth of asceticism, art certainly able to bring hither within a moment, by ascetic power, everything that exists in the world of men.' Agastya said, 'It is even so as thou hast said. That, however, would waste my ascetic merit. O bid me do that which may not loosen my ascetic merit.' Lopamudra then said, 'O thou endued with wealth of asceticism, my season will not last long, I do not desire, however, to approach thee otherwise. Nor do I desire to diminish thy (ascetic) merit in any way. It behoveth thee, however, to do as I desire, without injuring thy virtue.'
 
 "'Agastya then said, 'O blessed girl, if this be the resolve that thou hast settled in thy heart, I will go out in quest of wealth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळु प्रीति मत्तु गौरवगळिंद तन्न पतिय परिचरियन्नु माडिदळु, मत्तु प्रभु अगस्त्यनु तन्न पत्नियिंद परम प्रीतियन्नु पडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -336,6 +398,13 @@ And the exalted Agastya also began to manifest great love for his wife.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! बहळ दिनगळ नंतर भगवान् ऋषियु स्नानमाडिद, तपस्सिनिंद कांतियुक्तळागिद्द लोपामुद्रॆयन्नु नोडिदनु.
+
+अवळ शौच, दम, परिचारिकॆ, रूप मत्तु गुणगळिंद प्रीतनागि अवळन्नु संभोगक्कॆ करॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो बहुतिथे काले लोपामुद्रां विशाम्पते।  
@@ -367,6 +436,11 @@ And the exalted Agastya also began to manifest great love for his wife.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ भामिनियु अंजली बद्धळागि, नाचिकॊंडु, आ भगवंतनल्लि ई सप्रणय मातुगळन्नाडिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सा प्राञ्जलिर्भूत्वा लज्जमानेव भाविनी।  
@@ -392,6 +466,11 @@ And the exalted Agastya also began to manifest great love for his wife.
 <details><summary>Ganguli</summary>
 
 Meanwhile, stay thou here as it pleaseth thee.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“मक्कळिगोस्कर पतियु पत्नियन्नु माडिकॊळ्ळुतानॆ ऎन्नुवुदरल्लि संशयविल्ल. ऋषे! नन्निंद निनगॆ दॊरॆयुव सुखवन्नु ननगू नीनु नीडबेकु. विप्र! नन्न तंदॆय मनॆयल्लि अंतःपुरदल्लि यावरीतिय हासिगॆयित्तो अदे रीतिय हासिगॆय मेलॆ नन्नॊडनॆ मलगबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -437,6 +516,11 @@ Meanwhile, stay thou here as it pleaseth thee.'"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ननगिष्टवाद दिव्याभरणगळिंद नानु अलंकरिसिकॊळ्ळुव हागॆ नीनू कूड मालॆ मत्तु भूषणगळिंद विभूषितनागि बरबेकॆंदु बयसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -498,6 +582,11 @@ Meanwhile, stay thou here as it pleaseth thee.'"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अगस्त्यनु हेळिदनु: “सुमध्यमे! लोपामुद्रा! कल्याणि! आदरॆ निन्न तंदॆयल्लि इरुव हागिन धनवु नन्नल्लि इल्लवल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ते धनानि विद्यन्ते लोपामुद्रे तथा मम।  
@@ -525,6 +614,11 @@ _अगस्त्यजीने कहा—_ सुन्दर कटिप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोपामुद्रॆयु हेळिदळु: “महेश्रर! निन्न तपस्सिन शक्तियिंद ई जीवलोकदल्लिरुव यावुदन्नागली नीनु ऒंदे क्षणदल्लि पडॆदुकॊळ्ळबहुदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईशोऽसि तपसा सर्वं समाहर्तुं तपोधन।  
@@ -551,6 +645,11 @@ _लोपामुद्रा बोली—_ तपोधन! इस जी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अगस्त्यनु हेळिदनु: “नीनु हेळिदंतॆ माडिदरॆ नन्न तपोशक्तिय व्ययवागुत्तदॆ. नन्न तपोशक्तियु नाशवागदंतॆ नन्नल्लि केळिको.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -586,6 +685,11 @@ _अगस्त्यजीने कहा—_ प्रिये! तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोपामुद्रॆयु हेळिदळु: “तपोधन! नन्न ऋतुविन स्वल्पवे समय उळिदिदॆ. अन्यथा नानु निन्नॊडनॆ संभोग माडलु बयसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अल्पावशिष्टः कालोऽयमृतोर्मम तपोधन ।  
@@ -612,6 +716,11 @@ _लोपामुद्रा बोली—_ तपोधन! मेरे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तपोधन! नानु निन्नन्नु धर्मभ्रष्टनन्नागि माडलू बयसुवुदिल्ल. नानु बयसिदंतॆ इवुगळन्नु नीनु संपादिसबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -640,6 +749,11 @@ _लोपामुद्रा बोली—_ तपोधन! मेरे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अगस्त्यनु हेळिदनु: “सुभगे! निन्न बुद्धियु निश्चयिसिदंतॆये नीनु बयसिद्दीयॆ. आगलि. भद्रे! नानु होगुत्तेनॆ. नीनु इल्लि निनगिष्टवाद हागॆ इरु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्येष कामः सुभगे तव बुद्ध्या विनिश्चितः।  
@@ -649,6 +763,11 @@ _लोपामुद्रा बोली—_ तपोधन! मेरे �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _अगस्त्यजीने कहा—_ सुभगे! यदि तुमने अपनी बुद्धिसे यही मनोरथ पानेका निश्चय कर लिया है तो मैं धन लानेके लिये जाता हूँ, तुम यहीं रहकर इच्छानुसार धर्माचरण करो॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि अगस्त्योपाख्यानदल्लि तॊंभत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

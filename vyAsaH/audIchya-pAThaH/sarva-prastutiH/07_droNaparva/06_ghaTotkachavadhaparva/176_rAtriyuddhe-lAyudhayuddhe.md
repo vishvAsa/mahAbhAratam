@@ -14,6 +14,11 @@ title_full = "176 अलायुधका युद्धस्थलमें 
 
 अलायुधका युद्धस्थलमें प्रवेश तथा उसके स्वरूप और रथ आदिका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बकन बंधु अलायुधनु पांडवरन्नु तानु कॊल्लुत्तेनॆ ऎंदु दुर्योधननिगॆ बंदु हेळुवुदु (1-11). अलायुधन वर्णनॆ (12-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "176 अलायुधका युद्धस्थलमें 
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'During the progress of that battle between Karna and the Rakshasa, the valiant Alayudha, that prince of Rakshasa, appeared (on the field).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “हीगॆ अल्लि कर्ण मत्तु राक्षसर मध्यॆ युद्धवु नडॆयुत्तिरुवाग वीर्यवान् राक्षसेंद्र अलायुधनु आगमिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -57,6 +67,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 <details><summary>Ganguli</summary>
 
 Accompanied by a large force, he approached Duryodhana. Indeed, surrounded by many thousands of frightful Rakshasas of diverse forms and endued with great heroism, he appeared (on the field) recollecting his old quarrel (with the Pandavas). His kinsmen, that valiant Vaka, who ate Brahmanas, as also Kirmira of great energy, and his friend Hidimva, had been slain (by Bhima). He had waited for a long time, brooding over his old quarrel. Learning now that a nocturnal battle was raging, he came, impelled by the desire of slaying Bhima in fight, like an infuriated elephant or an angry snake. Desirous of battle, he addressed Duryodhana and said, 'It is known to thee, how my kinsmen, the Rakshasa Vaka and Kirmira and Hidimva have been slain by Bhima.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदिन वैरवन्नु स्मरिसिकॊंडु अवनु सहस्रारु नानारूपधर, वीर विरूप राक्षसरिंद सुत्तुवरॆयल्पट्टु सुयोधनन बळिगॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -85,6 +100,11 @@ Accompanied by a large force, he approached Duryodhana. Indeed, surrounded by ma
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणभक्षक विक्रांत बकनु अलायुधन बंधुवागिद्दनु. हतराद महातेजस्वि किर्मीर हिडिंबरू कूड अवन सखरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानारूपधरैर्वीरैः पूर्ववैरमनुस्मरन् ।  
@@ -104,6 +124,11 @@ Accompanied by a large force, he approached Duryodhana. Indeed, surrounded by ma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बहळ हिंदिनिंदलू मनस्सिनल्लडगिद्द वैरवन्नु स्मरणॆगॆ तंदुकॊंडु सेडन्नु तीरिसिकॊळ्ळुव सलुवागि अलायुधनु अल्लिगॆ बंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -131,6 +156,11 @@ Accompanied by a large force, he approached Duryodhana. Indeed, surrounded by ma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मदिसिद सलगदंतिद्द मत्तु संक्रुद्ध सर्पदंतिद्द आ युद्धलालसनु दुर्योधननिगॆ ई मातन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +194,11 @@ Accompanied by a large force, he approached Duryodhana. Indeed, surrounded by ma
 What shall I say more, the virgin Hidimva was formerly deflowered by him, disregarding us and the other Rakshasas. I am here, O king, to slay that Bhima with all his followers, steeds, cars, and elephants, as also that son of Hidimva with friends. Slaying today all the sons of Kunti, Vasudeva and others that walk before them, I will devour them with all their followers. Command all thy troops to desist from battle. We will fight with the Pandavas.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“महाराज! हेगॆ नन्न बांधव हिडिंब, बक मत्तु किर्मीर राक्षसरु भीमनिंद हतरादरॆन्नुवुदु निनगॆ तिळिदे इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदितं ते महाराज यथा भीमेन राक्षसाः ॥ ६ ॥  
@@ -189,6 +224,11 @@ What shall I say more, the virgin Hidimva was formerly deflowered by him, disreg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अष्टुमात्रवल्लदे हिंदॆ अन्य नम्मंथह राक्षसरन्नु बिट्टु कन्यॆ हिडिंबॆयु भीमनन्नु वरिसिदळु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +256,11 @@ What shall I say more, the virgin Hidimva was formerly deflowered by him, disreg
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन्नॆल्ल परामर्शिसि राजन्! वाजि-रथ-कुंजर गणगळॊंदिगॆ मत्तु अमात्यरॊंदिगॆ हैडिंबनन्नु संहरिसलु स्वयं नाने बंदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमहं सगणं राजन् सवाजिरथकुञ्जरम् ॥ ८ ॥  
@@ -241,6 +286,11 @@ What shall I say more, the virgin Hidimva was formerly deflowered by him, disreg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु वासुदेप्रमुखराद ऎल्ल कुंतीसुतरन्नू अवर अनुचररॊंदिगॆ संहरिसि भक्षिसुत्तेनॆ. ऎल्ल सेनॆगळन्नू निल्लिसु. नावु पांडवरॊंदिगॆ होराडुत्तेवॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -274,6 +324,11 @@ What shall I say more, the virgin Hidimva was formerly deflowered by him, disreg
 "Hearing these words of his, Duryodhana became very glad.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन आ मातन्नु केळि संतोषगॊंड दुर्योधननु सहोदररिंद सुत्तुवरॆयल्पट्टु अवनन्नु अभिनंदिसि ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवारय बलं सर्वं वयं योत्स्याम पाण्डवान् ॥ १० ॥  
@@ -303,6 +358,11 @@ What shall I say more, the virgin Hidimva was formerly deflowered by him, disreg
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“ससैन्यनाद निन्नन्नु मुंदॆमाडिकॊंडु नावू कूड शत्रुगळॊंदिगॆ युद्धमाडुत्तेवॆ. एकॆंदरॆ वैरवन्नु मुगिसुव सलुवागिरुव नन्न सैनिकरु सुम्मनॆ कुळितिरलाररु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वां पुरस्कृत्य सगणं वयं योत्स्यामहे परान्।  
@@ -331,6 +391,11 @@ What shall I say more, the virgin Hidimva was formerly deflowered by him, disreg
 <details><summary>Ganguli</summary>
 
 Surrounded by his brothers, the king, accepting the words of the Rakshasa, said, 'Placing thee with thine in the van, we will fight the foe. My troops will not stand as indifferent spectators since their enmity has not cooled.' That bull amongst Rakshasa, saying, 'Let it be so,' unto the king, speedily proceeded against Bhima, accompanied by his cannibal force. Endued with a blazing form, Alayudha rode a car bright like the sun.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये आगलॆंदु राजनिगॆ हेळि राक्षसपुंगवनु त्वरॆमाडि भयंकर नरभक्षकरॊडनॆ धाविसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -365,6 +430,11 @@ Surrounded by his brothers, the king, accepting the words of the Rakshasa, said,
 Indeed, O monarch, that car of his was similar to Ghatotkacha's car. The rattle also of Alayudha's car was as deep as that of Ghatotkacha's, and it was decked with many arches.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! देदीप्यमान शरीरकांतियिंद कूडिद्द अलायुधनु घटोत्कचनंतॆये आदित्यवर्चस्सिन रथदमेलॆ कुळितिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीप्यमानेन वपुषा रथेनादित्यवर्चसा ।  
@@ -390,6 +460,11 @@ Indeed, O monarch, that car of his was similar to Ghatotkacha's car. The rattle 
 That large car was covered with bear-skins, and its measure was a nalwa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अलायुधन रथवू बहुतोरणगळिंद अलंकृतवागित्तु. करडिय चर्मवन्नु हॊदिसलागित्तु. अवन महा रथद सुत्तळतॆयू नाल्कु नूरु मॊळदष्टिद्दितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याप्यतुलनिर्घोषो बहुतोरणचित्रितः ।  
@@ -410,6 +485,11 @@ That large car was covered with bear-skins, and its measure was a nalwa.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदक्कॆ कट्टिद्द कुदुरॆगळू कूड आनॆगळंतॆ महादेहवुळ्ळद्दागिद्दवु, शीघ्रवागिद्दवु मत्तु कत्तॆगळंतॆ किरुचित्तिद्दवु. कट्टिद्द अंतह नूरु महाकाय कुदुरॆगळिगॆ रक्तमांसगळे भोजनवागिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यापि तुरगाः शीघ्रा हस्तिकायाः खरस्वनाः।  
@@ -429,6 +509,11 @@ That large car was covered with bear-skins, and its measure was a nalwa.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन रथनिर्घोषवू महामेघगळ गर्जनॆयंतिद्दितु. अवन महाचापवू दृढमौर्वियिंद कूडिद्दु बलवत्तरवागिद्दितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,6 +538,11 @@ That large car was covered with bear-skins, and its measure was a nalwa.
 <details><summary>Ganguli</summary>
 
 His steeds, like those of Ghatotkacha, were endued with great speed, resembled elephants in shape, and had the voice of asses. Subsisting on flesh and blood and gigantic in size, a hundred of them were yoked unto his vehicle. Indeed, the rattle of his car, like that of his rival, was loud and strong, and its string was as hard. His shafts also, winged with gold and whetted on stone, were as large as Ghatotkacha's, being of the measure of Akshas. The heroic Alayudha was as mighty-armed as Ghatotkacha, and the standard of his car, endued with the splendour of the sun or fire, was, like Ghatotkacha's, pierced upon by vultures and ravens.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन बाणगळु कूड रथद अच्चुमरदष्टु दप्पनागिद्दवु, रुक्मपुंखगळागिद्दवु. शिलाशितगळागिद्दवु. घटोत्कचनंतॆ अवनू कूड महाबाहु वीरनागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -482,6 +572,11 @@ His steeds, like those of Ghatotkacha, were endued with great speed, resembled e
 In form, he was more handsome than Ghatotkacha, and his face, agitated (with wrath) looked blazing.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुळ्ळॆनरिगळ समूहगळिंद रक्षिसल्पट्टिद्द अवन ध्वजवू कूड ज्वलनदल्लि सूर्यन समानवागिद्दितु. अवन रूपवू सह घटोत्कचन रूपदंतॆ अत्यंत कांतियुक्तवागित्तु. मुखवु व्याकुलगॊंडित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यापि गोमायुबलाभिगुप्तो  
@@ -509,6 +604,11 @@ In form, he was more handsome than Ghatotkacha, and his face, agitated (with wra
 <details><summary>Ganguli</summary>
 
 With blazing Angadas and blazing diadem and garlands, decked with floral wreaths and headgear and sword armed with mace and Bhushundis and short clubs and ploughs and bows and arrows, and with skin black and hard as that of the elephant, riding on that car possessed of the splendour of fire, he looked, while employed in afflicting and routing the Pandava host, like a roving cloud in the welkin, decked with flashes of lighting.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+थळथळिसुव अंगदगळन्नु धरिसिद्द, बॆळगुत्तिरुव किरीट मालॆगळन्नु धरिसिद्द, तलॆय रुमालिनल्लिये कत्तियन्नु कट्टिकॊंडिद्द अवनु गदॆ-भुषंडि-मुसल-हल-बत्तळिकॆ मत्तु आनॆगळ गात्रद कल्लुबंडॆगळन्नु हॊंदिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -541,6 +641,11 @@ With blazing Angadas and blazing diadem and garlands, decked with floral wreaths
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अग्निसमान तेजस्सिनिंद बॆळगुत्तिद्द रथदल्लि कुळितु अवनु पांडव सेनॆयन्नु ओडिसुत्ता रणदल्लि संचरिसुत्तिरलु अंतरिक्षदल्लि मिंचिनिंद कूडिद मेघदंतॆ प्रकाशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथेन तेनानलवर्चसा तदा  
@@ -570,6 +675,11 @@ With blazing Angadas and blazing diadem and garlands, decked with floral wreaths
 (As Alayudha came to battle), the principal kings of the Pandava army endued with great might, and armed with (sword and) shield, and clad in mail, engaged in fight, O king, with joyous hearts.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ ऎल्ल नरेंद्रप्रमुखरू पांडव योध वीररू कूड महाबलदिंद, कवच-गुराणिगळॊडनॆ हर्षान्वितरागि अवनन्नु सुत्तुवरॆदु युद्धमाडतॊडगिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते चापि सर्वप्रवरा नरेन्द्रा  
@@ -581,6 +691,11 @@ With blazing Angadas and blazing diadem and garlands, decked with floral wreaths
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! तब पाण्डवपक्षके सर्वश्रेष्ठ महाबली वीर योद्धा नरेश भी कवच और ढालसे सुसज्जित हो हर्ष और उत्साहमें भरकर सब ओरसे उस राक्षसके साथ युद्ध करने लगे॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि घटोत्कचवध पर्वदल्लि रात्रियुद्धे अलायुधयुद्ध ऎन्नुव नूराऐवत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

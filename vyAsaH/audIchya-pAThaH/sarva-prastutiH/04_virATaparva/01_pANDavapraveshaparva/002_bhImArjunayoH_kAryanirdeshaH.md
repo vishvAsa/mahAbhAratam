@@ -22,6 +22,11 @@ title_full = "002 भीमसेन और अर्जुनद्वारा
 
 भीमसेन और अर्जुनद्वारा विराटनगरमें किये जानेवाले अपने अनुकूल कार्योंका निर्देश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बल्लवनॆंब हॆसरन्निट्टुकॊंडु अडुगॆयवनॆंदु हेळिकॊंडु राज विराटनल्लिगॆ होगुत्तेनॆंदु भीमनु निर्धरिसुवुदु (1-8). षंढकनागिद्देनॆंदु प्रतिज्ञॆ माडि बृहन्नळा ऎन्नुव हॆसरिनवळागि, स्त्री भावदिंद महीपालन अंतःपुरदल्लिरुत्तेनॆंदु अर्जुननु हेळुवुदु (9-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "002 भीमसेन और अर्जुनद्वारा
 <details><summary>Ganguli</summary>
 
 Bhima said, "I intend to present myself before the lord of Virata as a cook bearing the name of Vallabha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमनु हेळिदनु: “बल्लवनॆंब हॆसरन्निट्टुकॊंडु अडुगॆयवनॆंदु हेळिकॊंडु राज विराटनल्लिगॆ होगुत्तेनॆंदु नन्न अभिमत.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -81,6 +91,11 @@ _भीमसेनने कहा—_ भरतवंशशिरोमणे!
 I am skilled in culinary art, and I shall prepare curries for the king, and excelling all those skilful cooks that had hitherto dressed his food I shall gratify the monarch. And I shall carry mighty loads of wood. And witnessing that mighty feat, the monarch will be pleased.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारी अडुगॆयल्लि कुशलनागिद्देनॆ, सूपगळन्नु तयारिसबल्लॆ, इदक्कू मॊदलु पळगिदवरु माडिद पदार्थगळिगू मीरिद अडुगॆयन्नु माडबल्लॆ ऎंदु तोरिसि अवनन्नु संतोष पडिसुवॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूपानस्य करिष्यामि कुशलोऽस्मि महानसे।  
@@ -112,6 +127,11 @@ I am skilled in culinary art, and I shall prepare curries for the king, and exce
 <details><summary>Ganguli</summary>
 
 And, O Bharata, beholding such superhuman feats of mine, the servants of the royal household will honour me as a king. And I shall have entire control over all kinds of viands and drinks. And commanded to subdue powerful elephants and mighty bulls, I will do as bidden.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎष्टे भारियागिद्दरू कट्टिगॆगळ हॊरॆयन्नु हॊत्तु तरुत्तेनॆ. इंथह भारि कॆलसगळन्नु नोडिद राजनु संतोषगॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -178,6 +198,11 @@ And if any combatants will fight with me in the lists, then will I vanquish them
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! बलशालि आनॆगळन्नागली महाबलि होरिगळन्नागली निग्रहिसबेकागि बंदरॆ अवुगळन्नू निग्रहिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विपा वा बलिनो राजन् वृषभा वा महाबलाः।  
@@ -201,6 +226,11 @@ And if any combatants will fight with me in the lists, then will I vanquish them
 <details><summary>Ganguli</summary>
 
 Thus shall I, O king, maintain myself."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारादरू जट्टिगळु मल्लयुद्ध माडबयसिदरॆ अवरन्नू हॊडॆदुहाकि अवन संतोषवन्नु हॆच्चिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -234,6 +264,11 @@ Thus shall I, O king, maintain myself."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदरू नन्नॊडनॆ होराडुववरन्नु कॊल्लुवुदिल्ल, नाश पडिसदे अवरन्नु कॆडहुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वेतान् युद्ध्यमानान् वै हनिष्यामि कथञ्चन।  
@@ -264,6 +299,11 @@ Thus shall I, O king, maintain myself."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यारादरू केळिदरॆ युधिष्ठिरनल्लि अडुगॆयवनागि अन्न, मांस मत्तु सारन्नु तयारिसुववनू जट्टियू आगिद्दॆनॆंदु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरालिको गोविकर्ता सूपकर्ता नियोधकः।  
@@ -293,6 +333,11 @@ Thus shall I, O king, maintain myself."
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! नन्नन्नु नानु रक्षिसिकॊंडु इरुत्तेनॆ. ई रीतियल्लि नानु इरुत्तेनॆंदु तिळिदिद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -326,6 +371,11 @@ Thus shall I, O king, maintain myself."
 Yudhishthira said, "And what office will be performed by that mighty descendant of the Kurus, Dhananjaya, the son of Kunti, that foremost of men possessed of long arms, invincible in fight, and before whom, while he was staying with Krishna, the divine Agni himself desirous of consuming the forest of Khandava had formerly appeared in the guise of a Brahmana?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “हिंदॆ खांडववन्नु सुडलु बयसिद अग्नियु ब्राह्मणनागि दाशार्हन जॊतॆगिद्द याव नरश्रेष्ठ, महाबलि, महाबाहु, अजित, कुरुनंदनन बळि बंदिद्दनो आ कौंतेय धनंजयनु याव कॆलसवन्नु माडुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमग्निर्ब्राह्मणो भूत्वा समागच्छन्नृणां वरम्।  
@@ -353,6 +403,11 @@ _युधिष्ठिर बोले—_ जो मनुष्योंम
 <details><summary>Ganguli</summary>
 
 What office will be performed by that best of warriors, Arjuna, who proceeded to that forest and gratified Agni, vanquishing on a single car and slaying huge Nagas and Rakshasas, and who married the sister of Vasuki himself, the king of the Nagas?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिगॆ होगि एकरथदल्लि इंद्रनन्नु गॆद्दु पन्नगराक्षसरन्नु संहरिसि पावकनन्नु तृप्तिपडिसिद प्रतियुधरल्लि श्रेष्ठनॆंदु हॆसरन्नु हॊत्त अर्जुननु एनु माडुत्तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -393,6 +448,11 @@ What office will be performed by that best of warriors, Arjuna, who proceeded to
 <details><summary>Ganguli</summary>
 
 Even as the sun is the foremost of all heat-giving bodies, as the Brahmana is the best of all bipeds, as the cobra is the foremost of all serpents, as Fire is the first of all things possessed of energy, as the thunderbolt is the foremost of all weapons, as the humped bull is the foremost of all animals of the bovine breed, as the ocean is the foremost of all watery expanses, as clouds charged with rain are the foremost of all clouds, as Ananta is the first of all Nagas, as Airavata is the foremost of all elephants, as the son is the foremost of all beloved objects, and lastly, as the wife is the best of all friends, so, O Vrikodara, is the youthful Gudakesa, the foremost of all bowmen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रतपतरल्लि सूर्यनु श्रेष्ठ, द्विपदरल्लि ब्राह्मणनु श्रेष्ठ, सर्पगळल्लि आशीविष मत्तु तेजस्विगळल्लि अग्नियु श्रेष्ठ, आयुधगळल्लि वज्र श्रेष्ठ, गोवुगळल्लि होरियु श्रेष्ठ, नीरुगळल्लि समुद्रवु श्रेष्ठ, मोडगळल्लि पर्जन्यवु श्रेष्ठ, नागगळल्लि धृतराष्ट्रनू, हस्तिगळल्लि ऐरावतनू श्रेष्ठ, प्रियरल्लि पुत्रनु अधिक मत्तु सुहृदयरल्लि भार्यॆयु श्रेष्ठ. वृकोदर! आयाया जातिगळल्लि इवु विशिष्टवागिरुवंतॆ युवकरल्लि ई सर्वधनुष्मत गुडाकेशनु श्रेष्ठ. भारत! इंद्र-वासुदेवरिगू कडिमॆयिल्लद, गांडीव धनुर्धारि, श्वेताश्व ई बीभत्सुवु एनु माडुत्तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -478,6 +538,11 @@ And O Bharata, what office will be performed by Vibhatsu, the wielder of Gandiva
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सहस्राक्षन मनॆयल्लि प्रकाशिसुव देवरूपदिंद ऐदु वर्षगळु उळिदु दिव्यास्त्रगळन्नु पडॆद, हन्नॆरडनॆय रुद्रनॆंदू हदिमूरनॆय आदित्यनॆंदू मन्नणॆ पडॆदिरुव, बिल्लिन आघातदिंद कठिनवाद चर्मगळ, गूळिय हिणिलुगळंतॆ सम मत्तु दीर्घवाद ऎड मत्तु बल बाहुगळन्नु हॊंदिरुव, पर्वतगळल्लि हिमवंतनंतॆ, जलाशयगळल्लि समुद्रदंतॆ, त्रिदशरल्लि शक्रनंतॆ, मत्तु वसुगळल्लि इंद्रनंतॆ, मृगगळल्लि शार्दूलनंतॆ, मत्तु पक्षिगळल्लि गरुडनंतिरुव योद्धरल्लि श्रेष्ठ अर्जुननु एनु माडुत्तानॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -604,6 +669,11 @@ Arjuna replied, "O lord of the Earth, I will declare myself as one of the neuter
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “महीपते! षंढकनागिद्देनॆंदु प्रतिज्ञॆ माडुत्तेनॆ. नृप! बिल्लिन आघातद गुरुतुळ्ळ नन्न ई महा तोळुगळन्नु मुच्चिडलु कष्टवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिज्ञां षण्ढकोऽस्मीति करिष्यामि महीपते।  
@@ -646,6 +716,11 @@ _अर्जुनने कहा—_ महाराज! मैं राज�
 <details><summary>Ganguli</summary>
 
 Wearing brilliant rings on my ears and conch-bangles on my wrists and causing a braid to hang down from my head, I shall, O king, appear as one of the third sex, Brihannala by name.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अग्निज्वालॆयंतॆ हॊळॆयुव कुंडलगळन्नु किवियल्लि धरिसि, तलॆयल्लि जडॆ हाकिकॊंडु, बृहन्नळा ऎन्नुव हॆसरिनवळागि, स्त्री भावदिंद पुनः पुनः कथॆगळन्नु हेळुत्ता, महीपालन अंतःपुरद जनरन्नु रंजिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -719,6 +794,11 @@ And living as a female I shall (always) entertain the king and the inmates of th
 And, O king, I shall also instruct the women of Virata's palace in singing and delightful modes of dancing and in musical instruments of diverse kinds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! विराटभवनदल्लि स्त्रीयरिगॆ नानु गीत, अद्भुत नृत्य, विविध वादनगळन्नु हेळिकॊडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गीतं नृत्यं विचित्रं च वादित्रं विविधं तथा।  
@@ -742,6 +822,11 @@ And, O king, I shall also instruct the women of Virata's palace in singing and d
 <details><summary>Ganguli</summary>
 
 And I shall also recite the various excellent acts of men and thus conceal myself, O son of Kunti, by feigning disguise.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! प्रजॆगळ ऒळ्ळॆय नडवळिकॆगळन्नू, माडिद कॆलसगळन्नू बहळष्टु हॊगळुत्ता मायॆयिंद नन्नन्नु नानु मरॆमाडिसिकॊंडिरुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -772,6 +857,11 @@ And I shall also recite the various excellent acts of men and thus conceal mysel
 <details><summary>Ganguli</summary>
 
 And, O Bharata should the king enquire, I will say that, I lived as a waiting maid of Draupadi in Yudhishthira's palace.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! राजनु ऒम्मॆ केळिदरॆ, नानु युधिष्ठिरन मनॆयल्लि द्रौपदिय परिचारिकॆयागिद्दॆ ऎंदु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -810,6 +900,11 @@ Vaisampayana continued, "Having said this, Arjuna, that best of men and foremost
 [^g4_4_2_4_n1]: This speech of Vaisampayana is not included in some texts within the second section. To include it, however, in the third, is evidently a mistake.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! ई रीतियल्लि नानु नलनंतॆ कृतकनागि मरॆसिकॊंडु विराटभवनदल्लि सुखदिंद काल कळॆयुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतेन विधिना छन्नः कृतकेन यथानलः।  
@@ -819,6 +914,11 @@ Vaisampayana continued, "Having said this, Arjuna, that best of men and foremost
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजेन्द्र! इस प्रकार कृत्रिम वेशभूषासे राखमें छिपी हुई अग्निके समान अपनेको छिपाकर मैं विराटके महलमें सुखपूर्वक निवास करूँगा॥३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद विराटपर्वदल्लि वैराटपर्वदल्लि युधिष्ठिर मॊदलादवर समालोचनॆयल्लि ऎरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

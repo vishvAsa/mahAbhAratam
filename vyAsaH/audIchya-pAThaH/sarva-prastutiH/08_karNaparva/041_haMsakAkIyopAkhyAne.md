@@ -14,6 +14,11 @@ title_full = "041 राजा शल्यका कर्णको एक ह�
 
 राजा शल्यका कर्णको एक हंस और कौएका उपाख्यान सुनाकर उसे श्रीकृष्ण और अर्जुनकी प्रशंसा करते हुए उनकी शरणमें जानेकी सलाह देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कर्णनु परशुरामनु तनगाडिद मातुगळन्नु नॆनपिसिकॊळ्ळुत्ता तानु अर्जुननन्नु इंदिन युद्धदल्लि परायजगॊळिसुत्तेनॆ ऎंदु शल्यनिगॆ हेळिदुदु (1-30). हिंदॆ ब्राह्मणनु तनगित्त शापद कुरितु कर्णनु शल्यनिगॆ हेळिदुदु (31-40).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "041 राजा शल्यका कर्णको एक ह�
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Hearing, O sire, these words of Radha's son who delighted in battle, Shalya once more addressed Karna, citing an example, "I am born in the race of men who performed great sacrifices, who never retreated from battle, who were kings whose coronal locks underwent the sacred bath. I am also myself devoted to the practice of virtue. Thou, O Vrisha, seemest to be like one that is intoxicated with spirits.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “मारिष! युद्धाभिनंदिन आधिरथ कर्णन मातन्नु केळि शल्यनु पुनः कर्णनिगॆ निदर्शनगळन्नु उदाहरिसुत्ता हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -90,6 +100,11 @@ _संजय कहते हैं—_ माननीय नरेश! यु
 For all that, I will, from friendship, seek to cure thy erring and intoxicated self.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“मद्यद मत्तिनल्लिरुवंतॆ तोरुत्तिद्दीयॆ. स्नेहभावदिंद निन्न आ प्रमादवन्नु कॊनॆगॊळिसुवंतॆ निनगॆ चिकित्सॆयन्नु माडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैव मत्तो मद्येन त्वं तथा लक्ष्यसे वृष।  
@@ -115,6 +130,11 @@ For all that, I will, from friendship, seek to cure thy erring and intoxicated s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कुलपांसन! नीच! कर्ण! नानु ईग हेळलिरुव कागॆय दृष्टांतवन्नु चॆन्नागि केळु. इदन्नु केळिदनंतर निनगिष्टबंदंतॆ माडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमां काकोपमां कर्ण प्रोच्यमानां निबोध मे।  
@@ -134,6 +154,11 @@ For all that, I will, from friendship, seek to cure thy erring and intoxicated s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कर्ण! महाबाहो! नानु निनगॆ यावुदे रीतिय अपराधवन्नॆसगिदुदू नॆनपिल्ल. नीनु एकॆ अनपराधियागिरुव नन्नन्नु कॊल्ललु बयसुत्तिरुवॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -158,6 +183,11 @@ For all that, I will, from friendship, seek to cure thy erring and intoxicated s
 <details><summary>Ganguli</summary>
 
 Listen, O Karna, to this simile of a crow that I am about to narrate. Having heard it, thou mayest do what thou choosest, O thou that art destitute of intelligence and that art a wretch of thy race. I do not, O Karna, remember the slightest fault in me for which, O thou of mighty arms, thou mayst desire to slay my innocent self. I must tell thee what is for thy good and what is for thy ill, acquainted as I am with both, especially as I am the driver of thy car and desirous of the good of king Duryodhana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रथदल्लि सारथियागि कुळितिरुव हितैषिणि राजनाद नानु निनगॆ हितवागुवंतॆ तिळिदुद्दन्नु हेळबेकादुदु अवश्यकवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -188,6 +218,11 @@ Listen, O Karna, to this simile of a crow that I am about to narrate. Having hea
 <details><summary>Ganguli</summary>
 
 What land is level and what not, the strength or weakness of the warrior (on my vehicle), the fatigue and faintness, at all times, of the steeds and the warrior (I am driving), a knowledge of the weapons that are available, the cries of animals and birds, what would be heavy for the steeds and what exceedingly heavy for them, the extraction of arrows and the curing of wounds which weapons counteract which, the several methods of battle, and all kinds of omens and indications, I who am so nearly connected with this car, being none else than its driver, should be familiar with. For this, O Karna, I narrate this instance to thee once more. There lived on the other side of the ocean a Vaishya who had abundance of wealth and corn.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सम-विषम प्रदेशगळु, रथिगळ बलाबलगळु, सततवू रथिगळ मत्तु कुदुरॆगळ श्रम मत्तु खेदगळु, आयुधद परिज्ञान, मृगपक्षिगळ सूचनॆगळ अरिवु, भार-अतिभारगळु, बाणगळिंदुंटाद गायगळ चिकित्सॆ, अस्त्रप्रयोग, युद्ध निमित्तगळु ई ऎल्लवन्नू चॆन्नागि तिळिदुकॊंडिरुव नानु रथकुटुंबक्के सेरिदवनु. कर्ण! पुनः निनगॆ निदर्शनरूपकवागिरुव ई कथॆयन्नु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -234,6 +269,11 @@ What land is level and what not, the strength or weakness of the warrior (on my 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+समुद्रतीरद धर्मप्रधान राजन राष्ट्रदल्लि धनधान्यवंतनाद, यज्ञगळन्नाचरिसुव दानपति क्षांत शुचियु स्वकर्मगळल्लि निरतनागिद्दनु. अनेक पुत्ररन्नु मत्तु प्रिय पत्नियन्नु हॊंदिद्द आ सर्वभूतानुकंपननु निर्भयनागि वासिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैश्यः किल समुद्रान्ते प्रभूतधनधान्यवान् ॥ १० ॥  
@@ -274,6 +314,11 @@ What land is level and what not, the strength or weakness of the warrior (on my 
 He performed sacrifices, made liberal gifts, was peaceful, devoted to the duties of his own order, and pure in habits and mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन यशस्वी बालक कुमार पुत्ररु तिंदु मिक्क अन्नवन्ने सेविसुत्ता जीविसुत्तिद्द कागॆयॊंदु अल्लित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्राणां तस्य बालानां कुमाराणां यशस्विनाम् ॥ १२ ॥  
@@ -299,6 +344,11 @@ He performed sacrifices, made liberal gifts, was peaceful, devoted to the duties
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदक्कॆ सदा वैश्यपुत्र कुमारकरु मांस, अन्न, मॊसरु, हालु, पायस, जेनुतुप्प, तुप्प इवुगळन्नु कॊडुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +381,11 @@ He performed sacrifices, made liberal gifts, was peaceful, devoted to the duties
 He had many sons whom he loved, and was kind unto all creatures. He lived fearlessly in the dominions of a king that was guided by virtue. There was a crow that lived on the refuse of the dishes set before those well-behaved young children of the Vaishya. Those Vaishya children always gave the crow meat and curds, and milk, and sugared milk with rice, and honey, and butter. Thus fed with the refuse of their dishes by the young children of that Vaishya, the crow became arrogant and came to disregard all birds that were equal to him or even superior.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैश्यपुत्र कुमारकर उच्चिष्टवन्नु तिंदु कॊब्बिहोगिद्द आ कागॆयु तनगॆ समान मत्तु तनगिंतलू श्रेष्ठ पक्षिगळन्नु तिरस्कारदिंद काणुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चोच्छिष्टभृतः काको वैश्यपुत्रैः कुमारकैः ॥ १४ ॥  
@@ -360,6 +415,11 @@ He had many sons whom he loved, and was kind unto all creatures. He lived fearle
 <details><summary>Ganguli</summary>
 
 It chanced that once certain swans of cheerful hearts, of great speed and capable of going everywhere at will and equal unto Garuda himself in range and speed of flight, came to that side of the ocean. The Vaishya boys, beholding those swans, addressed the crow and said, 'O ranger of the skies, thou art superior to all winged creatures.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ आ समुद्रतीरक्कॆ गरुडनंतॆये हारुत्तिद्द प्रहृष्ट हंसगळु हारि बंदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -395,6 +455,11 @@ It chanced that once certain swans of cheerful hearts, of great speed and capabl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ हंसगळन्नु नोडिद कुमाररु कागॆगॆ “विहंगम! पक्षिगळल्लॆल्ला नीने विशिष्टनागिद्दीयॆ!” ऎंदु हेळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुमारकास्तदा हंसान्‌ दृष्ट्वा काकमथाब्रुवन् ॥ १६ ॥  
@@ -427,6 +492,11 @@ It chanced that once certain swans of cheerful hearts, of great speed and capabl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्पबुद्धिय कुमाररिंद ई रीति सुळ्ळिनिंद वंचिसल्पट्ट कागॆयु तन्नदे मूर्खतन मत्तु दर्पदिंद अवर मातु सत्यवॆंदे भाविसिबिट्टितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -466,6 +536,13 @@ It chanced that once certain swans of cheerful hearts, of great speed and capabl
 Deceived by those children of little understanding, that oviparous creature from folly and pride, regarded their words to be true.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तम्मल्लि श्रेष्ठनु यारॆंदु तिळियलोसुग उच्चिष्टदर्पित कागॆयु बहुदूर हारबल्ल आ पक्षिगळिद्दल्लिगॆ बंदितु.
+
+अवुगळल्लि यावुदन्नु श्रेष्ठवॆंदु आरिसिकॊंडितो अदर बळिहोगि दुर्बुद्धि कागॆयु “नाविब्बरू हारोण!” ऎंदु हारुव स्पर्धॆगॆ करॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् सोऽभिपत्य जिज्ञासुः क एषां श्रेष्ठभागिति ॥ १८ ॥  
@@ -501,6 +578,11 @@ Deceived by those children of little understanding, that oviparous creature from
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बहळवागि मातनाडुत्तिद्द आ कागॆय मातन्नु केळि अल्लि सेरिद्द बलशालि पक्षिश्रेष्ठ हंसगळॆल्लवू नक्कवु. आ चक्रांग पक्षिगळु कागॆगॆ ई रीति हेळिदवु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -546,6 +628,11 @@ Deceived by those children of little understanding, that oviparous creature from
 Proud of the refuse of the children's dishes upon which he fed, the crow then, alighting in the midst of those swans capable of traversing great distances, desired to enquire as to who amongst them was their leader. The foolish crow at last challenged him amongst those birds of tireless wings whom he regarded their leader, saying, 'Let us compete in flight.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नावु मानससरोवरदल्लि वासिसुव हंसगळु. पृथ्वियल्लि संचरिसुत्तिरुत्तेवॆ. बहळ दूरदवरॆगॆ हारिहोगबल्ल सामर्थ्यविरुवुदरिंदले नित्यवू नम्मन्नु पक्षिगळल्लिये श्रेष्ठरॆंब मान्यतॆयिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयं हंसाश्चरामेमां पृथिवीं मानसौकसः।  
@@ -575,6 +662,11 @@ _हंसोंने कहा—_ काक! हम मानसरोवर�
 <details><summary>Ganguli</summary>
 
 Hearing those words of the raving crow, the swans that had assembled there, those foremost of birds endued with great strength, began to laugh.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्मति कागॆये! बलिष्ट वज्रांग मत्तु दूरहारबल्ल हंसदॊंदिगॆ नीनु हेगॆ स्पर्धिसुवॆ? कागॆयागिद्दुकॊंडु नम्मॊडनॆ हारुवुदक्कॆ हेगॆ करॆयुत्तिरुवॆ? नम्मॊडनॆ नीनु हेगॆ हारुवॆयॆन्नुवुदन्नादरू मॊदलु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -607,6 +699,11 @@ Hearing those words of the raving crow, the swans that had assembled there, thos
 <details><summary>Ganguli</summary>
 
 The swans then, that were capable of going everywhere at will, addressed the crow, saying.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हंसगळ आ मातन्नु पुनः पुनः निंदनॆमाडुत्ता मूढ कागॆयु तन्न जातिगत लघुत्वदिंद तन्न बलद विषयदल्लि कॊच्चिकॊळ्ळुत्ता हीगॆ उत्तरिसितु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -646,6 +743,11 @@ The swans then, that were capable of going everywhere at will, addressed the cro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नूरॊंदु पात18गळल्लि हारबल्लॆ ऎन्नुवुदरल्लि संशयविल्ल! ऒंदॊंदु नूरु योजनवन्नू विविध विचित्र गतियल्लि हारबल्लॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतमेकं च पातानां पतितास्मि न संशयः।  
@@ -680,6 +782,11 @@ _कौआ बोला—_ हंस! मैं एक सौ एक प्र�
 <details><summary>Ganguli</summary>
 
 'We are swans, having our abode in the Manasa lake.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उड्डीन (मेलक्कॆ हारुवुदु), अवडीन (कॆळक्कॆ हारुवुदु), प्रडीन (नाल्कु दिक्कुगळिगू हारुवुदु), डीन (साधारणवागि हारुवुदु), निडीन (निधानवागि हारुवुदु), संडीन (ललितगतियिंद हारुवुदु), तिर्यग्डीन (अड्डवागि हारुवुदु), विडीन (मत्तॊंदु पक्षियु हारुत्तिरुवंतॆये हारुवुदु), परिडीन (हत्तु दिक्कुगळल्लियू हारुवुदु), पराडीन (हिंदक्कॆ हारुवुदु), सुडीन (स्वर्गद कडॆ हारुवुदु), अतिडीन (प्रचंडवागि हारुवुदु), महाडीन (बहळ वेगवागि हारुवुदु), निडीन (रॆक्कॆगळन्नु अल्लाडिसदॆये हारुवुदु), परिडीन, गत (यावुदो लक्ष्यवन्नु गुरियिट्टु हारुवुदु), आगत (लक्ष्यवन्नु तलुपि पुनः हॊरटिद्द स्थळक्के हिंदिरुगुवुदु), प्रतिगत (हॊरळिकॊंडु बरुवुदु), बह्वि मत्तु निकूडीनिक – इवॆल्लवुगळन्नू नीवु नोडुत्तिद्दंतॆये माडबल्लॆ! इंदु नन्न बलवन्नु नोडिविरंतॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -793,6 +900,11 @@ _कौआ बोला—_ हंस! मैं एक सौ एक प्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कागॆयु हीगॆ हेळलु, अवुगळल्लिय ऒंदु हंसवु नगुत्ता हेळितु. आ हंसवु कागॆगॆ हेळिदुदन्नु हेळुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ते तु काकेन प्रहस्यैको विहंगमः ॥ ३२ ॥  
@@ -833,6 +945,13 @@ We traverse the whole Earth, and amongst winged creatures we are always applaude
 Tell us, O crow, how thou shalt fly with us.' The boastful crow, in consequence of the foolishness of his species, repeatedly finding fault with the words of that swan, at last gave this answer. The crow said, 'I shall without doubt fly displaying a hundred and one different kinds of motion. Doing every hundred Yojanas in a separate and beautiful kind of motion, I shall display all those motions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कागॆये! नीनु नूराऒंदु पतनक्रमगळन्नू बल्लॆ ऎन्नुवुदु निश्चयवादुदु. एकॆंदरॆ ऎल्ल पक्षिगळू ऒंदे पतनक्रमवन्नु अनुसरिसुत्तवॆ19.
+
+कागॆये! अदे पतनक्रमवन्नु नानू कूड अनुसरिसुत्तेनॆ. बेरॆ यावुदू ननगॆ तिळिदिल्ल. रक्ताक्ष! निनगॆ इष्टवागिरुव यावुदादरू पतनक्रमवन्नुसरिसि हारु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतमेकं च पातानां त्वं काक पतिता ध्रुवम् ॥ ३३ ॥  
@@ -870,6 +989,13 @@ _हंस बोला—_ काग! तू अवश्य एक सौ ए�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“ऒंदे पातदिंद ई हंसवु नूरुपातन क्रमगळन्नु तिळिदिरुव कागॆयन्नु जयिसीतु!” ऎंदु अल्लि सेरिद्द इतर कागॆगळू अपहास्यमाडिदवु.
+
+“शीघ्रवागि हारबल्ल ई बलिष्ठ कागॆयु नूररल्लि ऒंदे पतनक्रमदिंद हंसवन्नु उरुळिसिबिडुत्तदॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ काकाः प्रजहसुर्ये तत्रासन् समागताः ॥ ३५ ॥  
@@ -906,6 +1032,11 @@ _हंस बोला—_ काग! तू अवश्य एक सौ ए�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ हंस-वायसगळु स्पर्धॆगॆ इळिदरु: चक्रांगवु ऒंदे पतनक्रमवन्नु बळसितु मत्तु कागॆयु नूरु पतनक्रमवन्नु बळसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रपेततुः स्पर्धया च ततस्तौ हंसवायसौ ॥ ३७ ॥  
@@ -935,6 +1066,13 @@ _हंस बोला—_ काग! तू अवश्य एक सौ ए�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चक्रांग हंसवु हारितु. आग कागॆयू कूड नोडुववरन्नु विस्मयगॊळिसलु तनगॆ तिळिदिद्द ऎल्ल पतन क्रमगळन्नु तोरिसुत्ता हारितु.
+
+कागॆय विचित्र पतनक्रमगळन्नु नोडि मुदितराद कागॆगळु जोरु स्वरमाडि अदन्नु प्रोत्साहिसुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -970,6 +1108,13 @@ _हंस बोला—_ काग! तू अवश्य एक सौ ए�
 Rising up, and swooping down, and whirling around, and coursing straight, and proceeding gently, and advancing steadily, and performing the diverse courses up and receding back, and soaring high, and darting forward and soaring upwards with fiercer velocity, and once more proceeding gently and then proceeding with great impetuosity, and once again swooping down and whirling around and advancing steadily, and rising up by the jerks, and soaring straight, and once more falling down and wheeling in a circle and rushing proudly, and diverse other kinds of motion, these all I shall display in the sight of all you.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अप्रियवागि मातनाडि हंसवन्नु अपहास्यमाडुत्तिद्दवु. अल्लिंदिल्लिगॆ हारुत्ता हंसवु निधानवायितॆंदु हेळुत्तिद्दवु.
+
+मरगळिंद कॆळक्कॆ मत्तु नॆलदिंद मेलक्कॆ हारुत्तिद्दवु मत्तु विविधवागि कूगुत्ता कागॆगॆ जयकारहाकुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हंसांश्चावहसन्ति स्म प्रावदन्नप्रियाणि च ॥ ४० ॥  
@@ -1000,6 +1145,11 @@ Rising up, and swooping down, and whirling around, and coursing straight, and pr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हंसवादरो मृदुगतियॊंदरल्लिये हारलु तॊडगितु. मारिष! क्षणकाल कागॆये मुंदॆयिद्दंतॆ तोरितु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हंसस्तु मृदुनैकेन विक्रान्तुमुपचक्रमे ॥ ४२ ॥  
@@ -1029,6 +1179,11 @@ Rising up, and swooping down, and whirling around, and coursing straight, and pr
 <details><summary>Ganguli</summary>
 
 Ye shall then witness my strength.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हंसद हारुविकॆयन्नु अपहास्यमाडुत्त “स्पर्धिसलु हारिहोद निम्म ई हंसवु हिंदॆये उळिदुकॊंडिदॆ!” ऎंदु कूगि हंसगळिगॆ कागॆगळु हेळिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1062,6 +1217,11 @@ Ye shall then witness my strength.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु केळिद हंसवु वेगदिंद पश्चिम दिक्किनल्लि मेलॆ मेलॆ हारि वरुणालय सागरवन्नु तलुपि अदर मेलॆ हारतॊडगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ हंसः स तच्छ्रुत्वा प्रापतत् पश्चिमां दिशम् ॥ ४४ ॥  
@@ -1093,6 +1253,11 @@ Ye shall then witness my strength.
 With one of these different kinds of motion I shall presently rise into the sky.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कागॆयन्नु भयवु प्रवेशिसितु. श्रमान्वित कागॆयु विचेतसनागि इळियलु आ जलार्णवदल्लि याव द्वीप-मरगळन्नू काणदे विश्रांतिगॆ ऎल्लि इळियलि ऎंदु योचिसतॊडगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भीः प्राविशत् काकं तदा तत्र विचेतसम् ॥ ४५ ॥  
@@ -1119,6 +1284,11 @@ With one of these different kinds of motion I shall presently rise into the sky.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“बहुसत्त्वगणालयवागिरुव ई समुद्रवन्नु दाटलु असाध्य. नूरारु महाप्राणिगळु ई नीरिनल्लिवॆ मत्तु इदु आकाशक्किंतलू दॊड्डदागि तोरुत्तिदॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1154,6 +1324,11 @@ With one of these different kinds of motion I shall presently rise into the sky.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुलाधम कर्ण! दिक्कुगळल्लॆल्ला नीरन्ने तुंबिसिकॊंडिरुव समुद्रद विशेष गांबीर्यवन्नु समुद्रदल्लिरुववरिगे तिळिदुकॊळ्ळलु असाध्य! कर्ण! स्वल्पवे दूर हारिरुव कागॆगॆ ताने हेगॆ अदु तिळियबेकु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1213,6 +1388,11 @@ With one of these different kinds of motion I shall presently rise into the sky.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मुहूर्तकालदल्लिये कागॆयन्नु दाटि होगिद्द चक्रांग हंसवु कागॆयु हिंदॆ बरुत्तिरुवुदन्नु काणदे होदाग हिंदिरुगलु कागॆगॆ शक्यवागलारदु ऎंदु तिळिदु कागॆय निरीक्षणॆयल्लि आकाशदल्लिये कायतॊडगितु20.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिक्रम्य च चक्राङ्गः काकं तं समुदैक्षत ॥ ५० ॥  
@@ -1244,6 +1424,11 @@ With one of these different kinds of motion I shall presently rise into the sky.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कागॆयु निःशक्तनागुत्तिरुवुदन्नु कंड हंसवु सत्पुरुषरु नडॆदुकॊळ्ळबेकाद रीतियन्नु स्मरिसिकॊंडु21 मुळुगुत्तिद्द कागॆयन्नु मेलॆत्तबेकॆंदु निश्चयिसि हेळितु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1284,6 +1469,11 @@ With one of these different kinds of motion I shall presently rise into the sky.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“पदे पदे नीनु अनेक पतनक्रमगळ बग्गॆ मातनाडुत्तिद्दॆ. आदरॆ ई रीतिय पतनक्रमवन्नु मात्र रहस्यवागिट्टुकॊंडु नमगॆ हेळले इल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहूनि पतितानि त्वमाचक्षाणो मुहुर्मुहुः।  
@@ -1303,6 +1493,11 @@ _हंस बोला—_ काग! तू तो बारंबार अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कागॆये! नीनु ईग कष्टपट्टु हारुत्ता रॆक्कॆगळिंद मत्तु पुनः पुनः कॊक्कॆयिंद नीरन्नु स्पर्षिसुत्तिरुव निन्न ई पतन क्रमद हॆसरेनु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1412,6 +1607,11 @@ Adopting all those different motion, ye shall have to course with me through sup
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कागॆयु रॆक्कॆगळॆरडरिंद मत्तु कॊक्किनिंद समुद्रद नीरन्नु मुट्टुत्तित्तु. तुंबा बळलिद्द कागॆयु ऒम्मॆले नीरिनॊळगॆ बिद्दितु कूड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पक्षाभ्यां स्पृशन्नार्तस्तुण्डेन च महार्णवे।  
@@ -1456,6 +1656,11 @@ Thou touchest the waters with thy wings and beak repeatedly.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हंसवु हेळितु: “कागॆये! नूरा ऒंदु पतनक्रमगळन्नु तिळिदिद्दॆयॆंदु कॊच्चिकॊळ्ळुत्तिद्दॆ! हिंदॆ नानाविधदल्लि मातनाडिदुदु अनृतवायिते?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1538,6 +1743,11 @@ Which amongst those diverse kinds of flight is this, O crow, that thou art now p
 Come, come, quickly, O crow, for I am waiting for thee.''"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कागॆयु हेळितु: “हंस! उच्चिष्टवन्नु तिंदु कॊब्बिद्द नानु नन्नन्नु गरुडनॆंदे तिळिदुकॊंडु अनेक कागॆगळन्नु मत्तु इतर पक्षिगळन्नु अपमानिसिद्देनॆ. प्राणगळॊंदिगॆ निन्नल्लिगॆ शरणु बंदिद्देनॆ. नन्नन्नु द्वीपद तीरक्कॆ तलुपिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उच्छिष्टदर्पितो हंस मन्येऽऽत्मानं सुपर्णवत्।  
@@ -1571,6 +1781,11 @@ _कौआ बोला—_ भाई हंस! मैं जूठन खा-�
 If, O swan, I can, O lord, return in safety to my own country, I will never again disregard anybody. Oh rescue me now from this calamity.' Him that said so and was so melancholy and weeping and deprived of senses, him that was sinking in the ocean, uttering cries 'caw, caw,' him so drenched by the water and so disgusting to look at and trembling with fear, the swan, without a word, took up with his feet, and slowly caused him to ride on his back. Having caused the crow whose senses had deserted him to ride upon his back, the swan quickly returned to that island whence they had both flown, challenging each other. Placing down that ranger of the sky on dry land and comforting him, the swan, fleet as the mind, proceeded to the region he desired. Thus was that crow, fed on the remains of others' dinners, vanquished by the swan.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हंस! ऒंदुवेळॆ नानु क्षेमवागि स्वदेशक्कॆ पुनः तॆरळिदरॆ नानु इन्नु मुंदॆ यारन्नू अपमानिसुवुदिल्ल! ई आपत्तिनिंद नन्नन्नु उद्धरिसु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणैर्हंस प्रपद्ये त्वां द्वीपान्तं प्रापयस्व माम्।  
@@ -1599,6 +1814,11 @@ If, O swan, I can, O lord, return in safety to my own country, I will never agai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि महासागरदल्लि मुळुगिहोगुत्तिद्द दीन, शक्तियिल्लदे का का ऎंदु कूगुत्ता कागॆयु नीरिनल्लि नरळुत्तिरुवुदन्नु सहिसिकॊळ्ळलागदे हंसवु नडुगुत्तिद्द कागॆयन्नु कालुगळिंद हिडिदु मेलॆत्ति मॆल्लनॆ तन्न बॆन्नमेलॆ हाकिकॊंडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1630,6 +1850,11 @@ If, O swan, I can, O lord, return in safety to my own country, I will never agai
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कर्ण! बळलि मूर्छॆहोगिद्द आ कागॆयन्नु बॆन्निनमेलिरिसिकॊंडु हंसवु स्पर्धॆगागि ऎल्लिंद हारिद्दरो आ द्वीपक्कॆ पुनः बंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरोप्य पृष्ठं हंसस्तं काकं तूर्णं विचेतनम् ॥ ६८ ॥  
@@ -1655,6 +1880,11 @@ If, O swan, I can, O lord, return in safety to my own country, I will never agai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कागॆयन्नु अल्लिगॆ तंदिरिसि आरैकॆमाडि पक्षि हंसवु मनोवेगदल्लि तनगिष्टवाद प्रदेशक्कॆ हॊरटुहोयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1719,6 +1949,11 @@ The crow, then, casting off the pride of might and energy, adopted a life of pea
 Indeed, even, as that crow, fed upon the remains of the dinners of the Vaishya children, disregarded his equals and superiors, so dost thou, O Karna, that art fed by the sons of Dhritarashtra upon the remains of their dishes, disregard all thy equals and superiors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्ण! वैश्यकुलदवर उच्छिष्टभोजनवन्नुंड आ कागॆयंतॆ नीनू कूड धार्तराष्ट्रर ऎंजलूटवन्नु उंडु निनगॆ समनादवर मत्तु श्रेष्ठरादवरॆल्लरन्नू अपमानगॊळिसुत्तिरुवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उच्छिष्टभोजनः काको यथा वैश्यकुले पुरा ॥ ७१ ॥  
@@ -1753,6 +1988,11 @@ Indeed, even, as that crow, fed upon the remains of the dinners of the Vaishya c
 Why didst thou not slay Partha at Virata's city when thou hadst the advantage of being protected by Drona and Drona's son and Kripa and Bhishma and the other Kauravas?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंदु विराटनगरदल्लि द्रोण-द्रौणि-कृप-भीष्म मत्तु अन्य कौरवरिंद रक्षितनागिद्दागलू, ऒंटिगनागिद्द पार्थनन्नु नीनु एकॆ संहरिसलिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणद्रौणिकृपैर्गुप्तो भीष्मेणान्यैश्च कौरवैः ।  
@@ -1776,6 +2016,11 @@ Why didst thou not slay Partha at Virata's city when thou hadst the advantage of
 <details><summary>Ganguli</summary>
 
 There where, like a pack of jackals defeated by a lion, ye all were defeated with great slaughter by the diadem-decked Arjuna, what became of your prowess?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंदु किरीटियु सिंहवु गुळ्ळेनरियन्नु भयपडिसुवंतॆ एकांगियागि निम्मॆल्लरन्नू प्रत्येकवागि मत्तु सामूहिकवागि चदुरिसि पराजयगॊळिसुवाग निन्न वीर्यवु ऎल्लिगॆ होगित्तु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1809,6 +2054,11 @@ There where, like a pack of jackals defeated by a lion, ye all were defeated wit
 Beholding also thy brother slain by Savyasaci, in the very sight of the Kuru heroes, it was thou that didst fly away first.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विजयि सव्यसाचियु निन्न सहोदरनन्नु संहरिसिदुदन्नु नोडियू कूड कुरुवीररु नोडुत्तिद्दंतॆये मॊदलु पलायनमाडिदवनु नीने अल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातरं निहतं दृष्ट्वा समरे सव्यसाचिना।  
@@ -1832,6 +2082,11 @@ Beholding also thy brother slain by Savyasaci, in the very sight of the Kuru her
 <details><summary>Ganguli</summary>
 
 By the skirts also of the dvaitya lake, O Karna, when thou wert assailed by the Gandharvas, it was thou that, deserting all the Kurus, didst first run away.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्ण! हागॆये द्वैतवनदल्लि गंधर्वरु आक्रमिसिदाग ऎल्ल कुरुगळन्नू बिट्टु मॊदलु पलायनमाडिदवनु नीने अल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1859,6 +2114,11 @@ By the skirts also of the dvaitya lake, O Karna, when thou wert assailed by the 
 Having vanquished in battle the Gandharvas headed by Citrasena, with great slaughter, it was Partha, O Karna, that liberated Duryodhana with his wife.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्ण! रणदल्लि चित्रसेनने मुख्यनागिद्द गंधर्वसेनॆयन्नु संहरिसि गॆद्दु पार्थनु पत्नियॊडनॆ दुर्योधननन्नु बिडुगडॆगॊळिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हत्वा जित्वा च गन्धर्वांश्चित्रसेनमुखान् रणे।  
@@ -1882,6 +2142,11 @@ Having vanquished in battle the Gandharvas headed by Citrasena, with great slaug
 <details><summary>Ganguli</summary>
 
 Rama himself, O Karna, before the kings in the (Kuru) assembly spake of the great prowess of both Partha and Keshava.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्ण! पुराणपुरुषराद पार्थ-केशवर प्रभाववन्नु राजसंसदियल्लि सभॆयल्लि परशुरामने पुनः वर्णिसिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1909,6 +2174,11 @@ Rama himself, O Karna, before the kings in the (Kuru) assembly spake of the grea
 Thou didst frequently hear the words of Drona and Bhishma, speaking in the presence of all the kings, that the two Krishnas are unslayable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीक्षितर सन्निधियल्लि द्रोण-भीष्मरू कूड कृष्णार्जुनरु अवध्यरु ऎंदु सततवू हेळुत्तिद्दुदन्नु नीनू केळिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सततं च त्वमश्रौषीर्वचनं द्रोणभीष्मयोः।  
@@ -1934,6 +2204,11 @@ Thou didst frequently hear the words of Drona and Bhishma, speaking in the prese
 I have told thee a little only regarding those matters in which Dhananjaya is superior to thee like the brahmana who is superior to all created beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एनेनन्नु माडुवुदरल्लि धनंजयनु निनगिंतलू अतिरिक्त ऎन्नुवुदन्नु नानु निनगॆ हेळुत्तिद्देनॆ. सर्वप्राणिगळल्लियू ब्राह्मणनु हेगॆ श्रेष्ठनो हागॆ अर्जुननु निनगिंतलू अधिकनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कियत् तत् तत् प्रवक्ष्यामि येन येन धनंजयः।  
@@ -1957,6 +2232,11 @@ I have told thee a little only regarding those matters in which Dhananjaya is su
 <details><summary>Ganguli</summary>
 
 Soon wilt thou see, stationed on that foremost of cars, the son of Vasudeva and the son of Kunti and Pandu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईगले नीनु प्रधान रथदल्लि कुळितिरुव वसुदेवन पुत्र मत्तु पांडव धनंजयरन्नु नोडुवियंतॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2056,6 +2336,11 @@ When Partha will, with hundreds of arrows, quell thy pride, then wilt thou behol
 Those two best of persons are celebrated among the gods, the Asuras and human beings. Thou that art a firefly, do not, from folly, think disrespectfully of those two resplendent luminaries.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवासुर मनुष्यरल्लि प्रख्यातराद ई नरर्षभरिब्बरू प्रकाशदल्लि सूर्यचंद्ररिगॆ समानरादवरॆंदु विख्यातरागिद्दारॆ. अवरन्नु अपमानगॊळिसबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवासुरमनुष्येषु प्रख्यातौ यौ नरोत्तमौ।  
@@ -2118,6 +2403,11 @@ Like the Sun and moon, Keshava and Arjuna are celebrated for their resplendence.
 O learned one, O son of a Suta, do not think disrespectfully of Acyuta and Arjuna. Those two high-souled persons are lions among men. Forbear indulging in such boasts."'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतपुत्र! अच्युत-अर्जुनरु ई रीति नरसिंहरॆंदु तिळिदु अवरन्नु मातुगळिंद अवमानिसबेड. कॊच्चिकॊळ्ळुवुदन्नु निल्लिसि सुम्मनागु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विद्वान् मावमंस्थाः सूतपुत्राच्युतार्जुनौ।  
@@ -2127,6 +2417,11 @@ O learned one, O son of a Suta, do not think disrespectfully of Acyuta and Arjun
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सूतपुत्र! तुम महात्मा पुरुषसिंह श्रीकृष्ण और अर्जुनको ऐसा जानकर उनका अपमान न करो। बढ़-बढ़कर बातें बनाना बंद करके चुपचाप बैठे रहो॥८७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि कर्णपर्वदल्लि कर्णशल्यसंवादे हंसकाकीयोपाख्यान ऎन्नुव इप्पत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

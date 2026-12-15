@@ -14,6 +14,16 @@ title_full = "069 दमयन्तीका अपने पिताके �
 
 दमयन्तीका अपने पिताके यहाँ जाना और वहाँसे नलको ढूँढ़नेके लिये अपना संदेश देकर ब्राह्मणोंको भेजना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नलनन्नु हुडुकलु ब्राह्मणरन्नु कळुहिसिद्दुदु (1-7). हॊरडुवाग दमयंतियु ब्राह्मणरिगॆ कॆलवु प्रश्नॆगळन्नित्तु ई प्रश्नॆगळिगॆ उत्तरिसुववन विवरगळन्नु तिळिदु बन्नि ऎंदु हेळि कळुहिसुवुदु (8-22).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दमयंतिय मच्चॆयन्नु नोडि अवळु तन्न तंगिय मगळॆंदु गुरुतिसिद (1-10) राजमातॆयु, तंदॆय मनॆगॆ मक्कळन्नु नोडलु होग बयसिद अवळन्नु कळुहिसिकॊट्टिदुदु (11-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +42,11 @@ title_full = "069 दमयन्तीका अपने पिताके �
 <details><summary>Ganguli</summary>
 
 "Sudeva said, 'There is a virtuous and illustrious ruler of the Vidarbhas, Bhima by name. This blessed lady is his daughter, and widely known by the name of Damayanti.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुदेवनु हेळिदनु: “भीमपराक्रमि धर्मात्मा भीमनु विदर्भद राज. दमयंति ऎंदु विश्रुत कल्याणि अवन मगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +79,11 @@ _सुदेवने कहा—_ देवि! विदर्भदेश�
 And there is a king ruling the Nishadhas, named Nala, the son of Virasena. This blessed lady is the wife of that wise and righteous monarch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज नैषधनु नल ऎंब हॆसरिन वीरसेनन मग. आ धीमत पुण्यश्लोकन भार्यॆये आ कल्याणि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा तु नैषधो नाम वीरसेनसुतो नलः।  
@@ -87,6 +107,11 @@ And there is a king ruling the Nishadhas, named Nala, the son of Virasena. This 
 <details><summary>Ganguli</summary>
 
 Defeated at dice by his brother, and despoiled of his kingdom, that king, accompanied by Damayanti, went away without the knowledge of any one.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महीपतियु द्यूतदल्लि सहोदरनिंद गॆल्लल्पट्टु, राज्यवन्नु कळिदुकॊंडु दमयंतियॊडगूडि हॊरटुहोदनु. अवनु ऎल्लिगॆ होदनॆंदु यारिगू तिळियदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +139,11 @@ Defeated at dice by his brother, and despoiled of his kingdom, that king, accomp
 We have been wandering over the whole earth in search of Damayanti. And that girl is at last found in the house of thy son. No woman existeth that is her rival in beauty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दमयंतिगोस्करवागि नावु ई पृथ्वियन्ने तिरुगुत्तिद्देवॆ. ईग निन्न पुत्रन निवेशनदल्लि आ बालकियन्नु नोडिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वयं दमयन्त्यर्थे चरामः पृथिवीमिमाम्।  
@@ -133,6 +163,11 @@ We have been wandering over the whole earth in search of Damayanti. And that gir
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रूपदल्लि इवळ सदृशळाद इन्नॊब्ब मानुषियिल्ल. ई श्यामॆय हुब्बुगळ मध्यॆ सहजवाद उत्तमवाद, पद्मद आकारद मच्चॆयिद्दुदन्नु नानु नोडिद्दॆ; ईग अदु काणुत्तिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +199,11 @@ We have been wandering over the whole earth in search of Damayanti. And that gir
 Between the eye-brows of this ever-youthful damsel, there is an excellent mole from birth, resembling a lotus. Noticed by us (before) it seems to have disappeared, covered, (as her forehead is) with (a coat of) dust even like the moon hid in clouds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चंद्रमनु हगुराद मोडगळिंद मुच्चिकॊंडिरुवंतॆ, विधातनु विभूति मत्तु ऐश्वर्यगळ चिह्नॆयॆंदु अवळ मुखद मेलॆ इट्ट मच्चॆयु कॊळॆयिंद आवृतवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्यामायाः पद्मसंकाशो लक्षितोऽन्तर्हितो मया।  
@@ -191,6 +231,13 @@ Between the eye-brows of this ever-youthful damsel, there is an excellent mole f
 <details><summary>Ganguli</summary>
 
 Placed there by the Creator himself as an indication of prosperity and wealth, that mole is visible faintly, like the cloud-covered lunar crescent of the first day of the lighted fortnight. And covered as her body is with dust, her beauty hath not disappeared. Though careless of her person, it is still manifest, and shineth like gold. And this girl--goddess-like--capable of being identified by this form of hers and that mole, hath been discovered by me as one discovereth a fire that is covered, by its heat!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मोड आवरिसिद अमवास्यॆय रात्रि चंद्रन हॊर नक्षॆ हेगो हागॆ ईग अदु सरियागि काणुत्तिल्ल. आदरॆ अवळ रूपवु स्पल्पवू नशिसिल्ल; अवळु मलिनळागिरबहुदु मत्तु एनू अलंकारगळन्नु माडिकॊळ्ळदे इरबहुदु. आदरू नोडुववरिगॆ अवळु कांचनदंतॆ बॆळगुत्तिद्दाळॆ.
+
+ई देह मत्तु मच्चॆयन्नु नोडिये नानु नन्न बालकि देवियन्नु हॊगॆयिंद मुच्चिकॊंड बॆंकियन्नु हेगो हागॆ गुरुतिसिदॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -222,6 +269,11 @@ Placed there by the Creator himself as an indication of prosperity and wealth, t
 "O king, hearing these words of Sudeva, Sunanda washed the dust that covered the mole between Damayanti's eye-brows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “विशांपतॆ! सुदेवन ई मातुगळन्नु केळिद सुनंदळु आ मच्चॆयन्नु मुच्चिद्द कॊळॆयन्नु तॊळॆसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा वचनं तस्य सुदेवस्य विशाम्पते।  
@@ -245,6 +297,11 @@ Placed there by the Creator himself as an indication of prosperity and wealth, t
 <details><summary>Ganguli</summary>
 
 And thereupon it became visible like the moon in the sky, just emerged from the clouds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॊळॆयन्नु तॊळॆदनंतर, मोडविल्लद आकाशदल्लि निशाकरनु हॊळॆयुवंतॆ दमयंतिय मच्चॆयु काणिसिकॊंडितु. भारत! मच्चॆयन्नु नोडिद सुनंद मत्तु राजमातॆयु अवळन्नु स्वल्प हॊत्तु अप्पि हिडिदु रोदिसिदरु. कण्णीरन्नु ऒरॆसिकॊंडु राजमातॆयु मृदुवागि हेळिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -308,6 +365,11 @@ And seeing that mole, O Bharata, Sunanda and the queen-mother began to weep, and
 And the queen-mother, shedding tears as she spoke, said in gentle accents, 'By this thy mole, I find that thou art the daughter of my sister.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नीनु नन्न तंगिय मगळु. निन्न मच्चॆयु सूचिसुत्तिदॆ.  चारुदर्शिनी! नानु मत्तु निन्न तायि दशार्णाधिपति महात्म राज सुदामन पुत्रियरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्सृज्य बाष्पं शनकै राजमातेदमब्रवीत्।  
@@ -358,6 +420,11 @@ O beauteous girl, thy mother and I are both daughters of the high-souled Sudaman
 She was bestowed upon king Bhima, and I on Viravahu. I witnessed thy birth at our father's palace in the country of the Dasarnas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळन्नु भीमराजनिगॆ मत्तु नन्नन्नु वीरबाहुविगॆ कॊडलायितु. नीनु हुट्टिदाग निन्नन्नु नानु नन्न तंदॆय मनॆयल्लि नोडिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमस्य राज्ञः सा दत्ता वीरबाहोरहं पुनः।  
@@ -381,6 +448,11 @@ She was bestowed upon king Bhima, and I on Viravahu. I witnessed thy birth at ou
 <details><summary>Ganguli</summary>
 
 O beautiful one, my house is to thee even as thy father's.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भामिनि! दमयंति! ई मनॆयू कूड निन्न तंदॆय मनॆ. मत्तु नन्न ई ऐश्वर्यवु निन्नदिद्दंतॆये.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -414,6 +486,11 @@ O beautiful one, my house is to thee even as thy father's.
 And this wealth, O Damayanti, is thine as much as mine.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! प्रहृष्ट मनस्कळाद दमयंतियु तायिय तंगियन्नु अभिवंदिसि ई मातुगळन्नु हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां प्रहृष्टेन मनसा दमयन्ती विशाम्पते।  
@@ -437,6 +514,11 @@ And this wealth, O Damayanti, is thine as much as mine.'
 <details><summary>Ganguli</summary>
 
 As this, O king, Damayanti bowing down to her mother's sister with a glad heart, spake unto her these words, 'Unrecognised, I have still lived happily with thee, every want of mine satisfied and myself cared for by thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नानु यारॆंदु गुरुतिसल्पडदिद्दरू इल्लि निन्न रक्षणॆयल्लि नन्न ऎल्ल बयकॆगळू पूरैसल्पट्टु नानु सदा सुखवागिये इद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -465,6 +547,11 @@ As this, O king, Damayanti bowing down to her mother's sister with a glad heart,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नु मुंदॆयू इल्लि नन्न वासवु इन्नू सुखकरवागिरुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल. माता! आदरॆ ननगॆ होगलु अनुमतियन्नु कॊडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखात् सुखतरो वासो भविष्यति न संशयः।  
@@ -488,6 +575,11 @@ As this, O king, Damayanti bowing down to her mother's sister with a glad heart,
 <details><summary>Ganguli</summary>
 
 And happy as my stay hath been, it would, without doubt, be happier still. But, mother, I have long been an exile.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न इब्बरु बालक मक्कळु अल्लि वासिसुत्तिद्दारॆ. पितृ विहीनरागि शोकार्तराद अवरु नानू इल्लदे हेगिद्दारो!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -524,6 +616,13 @@ And happy as my stay hath been, it would, without doubt, be happier still. But, 
 It behoveth thee, therefore, to grant me permission (to depart). My son and daughter, sent to my father's palace, are living there. Deprived of their father, and of their mother also, how are they passing their days stricken with sorrow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु विदर्भक्कॆ होगलु बयसुत्तेनॆ. इन्नू ननगॆ प्रियवादुद्दन्नु माडबेकॆंदॆनिसिदरॆ, ईगले ऒंदु यानवन्नु तरिसिकॊडु.”
+
+नृप! भरतश्रेष्ठ! अवळ तायिय भगिनि राजमातॆयु हर्षदिंद खंडित हागॆये आगलि ऎंदु पुत्रन अनुमतियन्नु पडॆदु पुरुषरिंद हॊरल्पट्ट, साकष्टु अन्न-पान-सरकुगळिंद तुंबल्पट्ट सुंदर पल्लक्कियल्लि दॊड्ड दंडिनॊडनॆ अवळन्नु कळुहिसिकॊट्टळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि चापि प्रियं किंचिन्मयि कर्तुमिहेच्छसि।  
@@ -553,6 +652,11 @@ It behoveth thee, therefore, to grant me permission (to depart). My son and daug
 If thou wishest to do what is agreeable to me, do thou without loss of time, order a vehicle, for I wish to go to the Vidarbhas.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आ शुभॆयु अल्प समयदल्लिये विदर्भक्कॆ आगमिसिदळु. अवळ बंधु जनरॆल्लरू प्रहृष्टरागि अवळन्नु स्वागतिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सा न चिरादेव विदर्भानगमत् पुनः।  
@@ -578,6 +682,11 @@ If thou wishest to do what is agreeable to me, do thou without loss of time, ord
 <details><summary>Ganguli</summary>
 
 At this, O king, the sister to (Damayanti's) mother, with a glad heart, said, 'So be it'. And the queen-mother with her son's permission, O chief of the Bharatas, sent Damayanti in handsome litter carried by men, protected by a large escort and provided with food and drink and garments of the first quality. And soon enough she reached the country of the Vidarbhas. And all her relatives, rejoicing (in her arrival) received her with respect. And seeing her relatives, her children, both her parents, and all her maids, to be well, the illustrious Damayanti, O king, worshipped the gods and Brahmanas according to the superior method. And the king rejoiced at beholding his daughter gave unto Sudeva a thousand kine and much wealth and a village. And, O king, having spent that night at her father's mansion and recovered from fatigue, Damayanti addressed her mother, saying, 'O mother, if thou wishest me to live, I tell thee truly, do thou endeavour to bring Nala, that hero among men.' Thus addressed by Damayanti, the venerable queen became filled with sorrow. And bathed in tears, she was unable to give any answer.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपतॆ! मक्कळु मत्तु माता-पितरन्नू सेरि ऎल्ल बंधुगळु मत्तु सखिजनरु कुशलदिंदिद्दारॆंदु नोडि यशस्विनि कल्याणि दमयंतियु विधिवत्तागि ब्राह्मण-देवतॆगळ पूजॆगैदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -607,6 +716,11 @@ At this, O king, the sister to (Damayanti's) mother, with a glad heart, said, 'S
 And beholding her in that plight, all the inmates of the inner apartments broke out into exclamation of 'Oh!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगळन्नु नोडि हर्षितनाद पार्थिवनु सुदेवनिगॆ ग्राम, दक्षिणॆ मत्तु सहस्र गोवुगळन्नित्तु तृप्तिपडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतर्पयत् सुदेवं च गोसहस्रेण पार्थिवः।  
@@ -626,6 +740,11 @@ And beholding her in that plight, all the inmates of the inner apartments broke 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अल्लि तंदॆय मनॆयल्लि रात्रियन्नु कळॆदु विश्रांतिहॊंदिद भामिनियु तन्न मातॆयॊडनॆ ई मातुगळन्नाडिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -662,6 +781,11 @@ And beholding her in that plight, all the inmates of the inner apartments broke 
 And 'Alas'! and began to cry bitterly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दमयंतियु हेळिदळु: “माता! नानु सत्यवन्नु हेळुत्तिद्देनॆ. नन्नन्नु जीवंत नोडबेकॆंदु निन्न इच्चॆ इद्दरॆ आ नरवीर नलनन्नु इल्लिगॆ करॆतरॆसु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मां चेदिच्छसि जीवन्तीं मातः सत्यं ब्रवीमि ते।  
@@ -694,6 +818,11 @@ _दमयन्ती बोली—_ माँ! यदि मुझे जी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “दमयंतिय ई मातुगळन्नु केळि बहुदुःखितळागि कण्णीरिडुत्तिद्द आ देविगॆ यावुदे रीतिय उत्तरवन्नु कॊडलू आगलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमयन्त्या तथोक्ता तु सा देवी भृशदुःखिता।  
@@ -713,6 +842,11 @@ _दमयन्ती बोली—_ माँ! यदि मुझे जी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई अवस्थॆयन्नु नोडि अंतःपुरदल्लिद्दवरॆल्लरू “हा! हा!” ऎंदु अतीव दुःखदिंद रोदिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -737,6 +871,11 @@ _दमयन्ती बोली—_ माँ! यदि मुझे जी
 <details><summary>Ganguli</summary>
 
 And then the queen addressed the mighty monarch Bhima, saying, 'Thy daughter Damayanti mourneth on account of her husband.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग महाराणियु भीमनिगॆ हेळिदळु: “निन्न सुतॆ दमयंतियु तन्न पतियन्नु कुरितु शोकिसुत्तिद्दाळॆ. राज! स्वल्पवू लज्जिसदे अवळु स्वतः नन्नल्लि ई मातन्नु हेळिकॊंडिद्दाळॆ. पुण्यश्लोकनन्नु हुडुकलु निन्न जनरन्नु कळुहिसिकॊडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -795,6 +934,11 @@ Nay, banishing away all bashfulness, she hath herself, O king, declared her mind
 Let thy men strive to find out (Nala) the righteous.' Thus informed by her the king sent the Brahmanas under him in all directions, saying, 'Exert ye to discover Nala.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळिंद प्रचोदितनाद राजनु नलनन्नु हुडुकलु तन्न कॆळगॆ कॆलस माडुत्तिद्द ब्राह्मणरन्नु ऎल्ल दिक्कुगळिगू कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तया प्रदेशितो राजा ब्राह्मणान् वशवर्तिनः।  
@@ -823,6 +967,11 @@ Let thy men strive to find out (Nala) the righteous.' Thus informed by her the k
 <details><summary>Ganguli</summary>
 
 And those Brahmanas, commanded by the ruler of the Vidarbhas (to seek Nala) appeared before Damayanti and told her of the journey they were about to undertake.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विदर्भाधिपतिय आदेशदंतॆ आ ब्राह्मणर्षभरु दमयंतियन्नु कंडु “नावु हॊरडुत्तिद्देवॆ!” ऎंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -855,6 +1004,11 @@ And those Brahmanas, commanded by the ruler of the Vidarbhas (to seek Nala) appe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भैमियु अवरन्नुद्देशिसि हेळिदळु: “ऎल्ला राष्ट्रगळल्लि मत्तु ऎल्लॆल्लि जनसमूहगळिरुत्तवॆयो अल्लल्लि ई प्रश्नॆयन्नु पुनः पुनः वाचिसि:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -892,6 +1046,11 @@ And those Brahmanas, commanded by the ruler of the Vidarbhas (to seek Nala) appe
 And Bhima's daughter spake unto them saying, 'Do ye cry in every realm and in every assembly, 'O beloved gambler, where hast thou gone cutting off half of my garment, and deserting the dear and devoted wife asleep in the forest?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“प्रिय! विपिनदल्लि अनुरक्तळागि मलगिद्द निन्न ई प्रियॆय अर्ध वस्त्रवन्नु कत्तरिसि बिट्टु हॊरटु होद नीनु ऎल्लिद्दीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्व नु त्वं कितवच्छित्त्वा वस्त्रार्धं प्रस्थितो मम।  
@@ -918,6 +1077,11 @@ And Bhima's daughter spake unto them saying, 'Do ye cry in every realm and in ev
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु अवळिगॆ ऎल्लिगॆ होगलु तोरिसिद्दॆयो अल्लिये मुग्धळाद अवळु अर्धवस्त्रवन्ने धरिसि शोकसंतप्तळागि निन्नन्नु प्रतीक्षिसुत्तिद्दाळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा वै यथा त्वया दृष्टा तथाऽऽस्ते त्वत्प्रतीक्षिणी।  
@@ -941,6 +1105,11 @@ And Bhima's daughter spake unto them saying, 'Do ye cry in every realm and in ev
 <details><summary>Ganguli</summary>
 
 And that girl, as commanded by thee stayeth expecting thee, clad in half a piece of cloth and burning with grief!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! वीर! निन्न शोकदिंद सततवागि रोदिसुत्तिरुव अवळिगॆ प्रीतियुत मातुगळन्नित्तु अनुग्रहिसु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -979,6 +1148,11 @@ And that girl, as commanded by thee stayeth expecting thee, clad in half a piece
 O king, O hero, relent towards, and answer, her who incessantly weepeth for that grief. This and more ye will say, so that he may be inclined to pity me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वायुविनिंद हब्बिसिद पावकनु हेगॆ वनवन्निडी दहिसुवनो हागॆ ऎल्लॆडॆयू ई वाख्यवन्नु इदेरीति वाचिसि नन्न मेलॆ कृपॆ माडि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमन्यच्च वक्तव्यं कृपां कुर्याद् यथा मयि।  
@@ -1007,6 +1181,11 @@ O king, O hero, relent towards, and answer, her who incessantly weepeth for that
 <details><summary>Ganguli</summary>
 
 Assisted by the wind, fire consumeth the forest. (Further, ye will say that) the wife is always to be protected and maintained by the husband. Why then, good as thou art and acquainted with every duty, hast thou neglected both the duties?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“पतियु यावागलू पत्निय सहाय मत्तु रक्षणॆ माडबेकल्लवे? आदरॆ धर्मज्ञनाद नीनु एकॆ ई ऎरडन्नू तिरस्करिसिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1040,6 +1219,11 @@ Assisted by the wind, fire consumeth the forest. (Further, ye will say that) the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न भाग्य कळॆदु होदुदरिंदले सदा ख्यातनू. प्राज्ञनू, कुलीननू, अनुकंपितनू आगिद्द नीनु ईग निरनुक्रोषनागिद्दीयॆ ऎंदु शंकिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ख्यातः प्राज्ञः कुलीनश्च सानुक्रोशो भवान् सदा।  
@@ -1072,6 +1256,11 @@ Possessed of fame and wisdom, and lineage, and kindness, why hast thou be unkind
 I have heard it from thee that kindness is the highest virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरर्षभ! महेष्वास! नन्न मेलॆ दयॆतोरु! दयॆये परम धर्मवॆंदु नानु निन्निंदले केळिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् कुरुष्व नरव्याघ्र दयां मयि नरर्षभ।  
@@ -1091,6 +1280,11 @@ I have heard it from thee that kindness is the highest virtue.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निम्म ई मातुगळिगॆ यारादरू प्रतियागि मातनाडिदरॆ, आ मनुष्यन कुरितु ऎल्लवन्नू - यारु, ऎल्लि एनु माडुत्तानॆ - तिळियिरि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1115,6 +1309,11 @@ I have heard it from thee that kindness is the highest virtue.
 <details><summary>Ganguli</summary>
 
 Speaking so, if anybody answereth you, that person should by all means, be known, and ye should learn who he is, and where he dwelleth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तमरे! ई मातुगळन्नु केळि प्रतियागि यारादरू हेळिदरॆ तक्षणवे अवरु हेळिद्दुदन्नु ननगॆ बंदु तिळिसि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1148,6 +1347,11 @@ Speaking so, if anybody answereth you, that person should by all means, be known
 And ye foremost of regenerate ones, do ye bring me the words of him who hearing this your speech will chance to answer. Ye should also act with such care that no one may know the words ye utter to be at my command, nor that ye will come back to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदिरुगुवाग तडमाडबारदु. मत्तु नीवु भीमन हेळिकॆयंतॆ हॊरगॆ तिरुगुत्तिद्दीरि ऎंदु अवनिगॆ तिळियबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा च वो न जानीयाद् ब्रुवतो मम शासनात्।  
@@ -1178,6 +1382,11 @@ And ye foremost of regenerate ones, do ye bring me the words of him who hearing 
 And ye should also learn whether that answers is wealthy, or poor, or destitute of power, in fact all about him.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु श्रीमंतनिरलि अथवा बडवनिरलि अथवा ऐश्वर्यद हसिवॆयिंदिरलि, अवन उद्देशगळन्नु तिळियिरि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि वासौ समृद्धः स्याद् यदि वाप्यधनो भवेत्।  
@@ -1203,6 +1412,13 @@ And ye should also learn whether that answers is wealthy, or poor, or destitute 
 <details><summary>Ganguli</summary>
 
 "Thus instructed by Damayanti, O king, the Brahmanas set out in all directions in search of Nala overtaken with such disaster. And the Brahmanas, O king, searched for him in cities and kingdoms and villages, and retreats of ascetics, and places inhabited by cow-herds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि हॊरट ब्राह्मणरु व्यसनि राज नलनन्नु अरसुत्ता सर्वदिक्कुगळल्लि हॊरटरु.
+
+नलनन्नु अन्वेशिसुत्ता आ द्विजरु पुर, राष्ट्र, ग्राम, गोशालॆ, आश्रम, ऎल्ला कडॆ होदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1232,6 +1448,11 @@ And ye should also learn whether that answers is wealthy, or poor, or destitute 
 And, O monarch, wherever they went they recited the speeches that Damayanti had directed them to do."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! विप्ररु होदल्लॆल्ला दमयंतियु कॊट्टिद्द वाख्यवन्नु ऎल्लरिगू केळुवंतॆ हेळिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्च वाक्यं तथा सर्वे तत्र तत्र विशाम्पते।  
@@ -1241,6 +1462,16 @@ And, O monarch, wherever they went they recited the speeches that Damayanti had 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज! दमयन्तीने जैसा बताया था, उस वाक्यको सभी ब्राह्मण भिन्न-भिन्न स्थानोंमें जाकर लोगोंको सुनाया करते थे॥५०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि नलोपाख्यानदल्लि नलान्वेषण ऎन्नुव अरवत्तेळनॆय अध्यायवु.
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि नलोपाख्यानदल्लि दमयंती-सुदेव संवाद ऎन्नुव अरवत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

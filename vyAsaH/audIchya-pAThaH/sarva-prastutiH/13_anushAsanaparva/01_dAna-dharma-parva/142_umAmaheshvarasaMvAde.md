@@ -14,6 +14,11 @@ title_full = "142 उमा-महेश्वर-संवाद, वानप�
 
 उमा-महेश्वर-संवाद, वानप्रस्थ-धर्म तथा उसके पालनकी विधि और महिमा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वानप्रस्थधर्माचरणॆ मत्तु महिमॆ (1-57).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "142 उमा-महेश्वर-संवाद, वानप�
 <details><summary>Ganguli</summary>
 
 "Uma said, 'Forest recluses reside in delightful regions, among the springs and fountains of rivers, in bowers by the sides of streams and rills, on hills and mountains, in woods and forests, and in sacred spots full of fruits and roots. With concentrated attention and observant of vows and rules, they dwell in such places.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उमॆयु हेळिदळु: “शंकर! देवेश! रमणीय प्रदेशगळल्लि, गिरि-निर्झरगळल्लि, नदीतीरद लताकुंजगळल्लि, पर्वतगळ उपवनगळल्लि, विचित्र फल-मूलगळिंद समृद्धवाद प्रदेशगळल्लि नियतव्रतरागि स्वशरीरोपजीविगळाद वानप्रस्थरु वासिसुत्तारॆ. अवर पुण्य विधियन्नु केळबयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -105,6 +115,11 @@ These recluses, O god of all gods, are persons that depend, for the protection o
 [^g13_13_142_1_n1]: Swasarirapa-jivishu implies persons that do not stand in need of the services of others for the support of their bodies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महेश्वरनु हेळिदनु: “देवि! वानप्रस्थरिगॆ इरुव धर्मवन्नु समाहितळागि केळु. एकमनस्सिनिंद केळि धर्मबुद्धिपरळागु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वानप्रस्थेषु यो धर्मस्तं मे शृणु समाहिता।  
@@ -134,6 +149,11 @@ _भगवान् महेश्वरने कहा—_ देवि! (ग
 <details><summary>Ganguli</summary>
 
 Maheswara said, 'Do thou hear with concentrated attention what the duties are of forest recluses. Having listened to them with one mind, O goddess, do thou set thy heart upon righteousness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नियमव्रतपालनॆगळिंद संसिद्धरागि वनवासक्कॆ तॆरळिद साधु वानप्रस्थरु ई कर्मगळन्नु माडबेकु. अवर कर्तव्यवु यावुदॆंदु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -319,6 +339,11 @@ Listen then to what the acts are that should be practised by righteous recluses 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मूरू हॊत्तू स्नानमाडबेकु. पितृ-देवार्चनॆगळन्नु माडबेकु. अग्निहोत्रवन्नू, इष्टि-होमगळन्नू विधिवत्तागि माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिकालमभिषेकं च पितृदेवार्चनं तथा।  
@@ -350,6 +375,11 @@ Listen then to what the acts are that should be practised by righteous recluses 
 Performing ablutions thrice a day, worshipping the Pitris and the deities, pouring libations on the sacred fire, performing those sacrifices and rites that go by the name of Ishti-homa, picking up the grains of Nivara-paddy, eating fruit and roots, and using oil that is pressed out from Inguda and castor-seeds are their duties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु नवणे अक्कियन्नू फल-मूलगळन्नू सेविसबेकु. मैगॆ हच्चिकॊळ्ळलु इंगळद मत्तु हरळिन ऎण्णॆयन्नु बळसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नीवारग्रहणं चैव फलमूलनिषेवणम् ।  
@@ -373,6 +403,11 @@ Performing ablutions thrice a day, worshipping the Pitris and the deities, pouri
 <details><summary>Ganguli</summary>
 
 Having gone through the practices of Yoga and become crowned with (ascetic) success and freed from lust and wrath, they should seat themselves in the attitude called Virasana. Indeed, they should reside in those places which are inaccessible to cowards.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+योगाभ्यासमाडुत्ता आसनसिद्धियन्नु पडॆदुकॊळ्ळबेकु. कामक्रोधगळन्नु त्यजिसबेकु. वीररु वासिसबल्ल महारण्यदल्लि वासिसुत्ता वीरासनदल्लि कुळितुकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -399,6 +434,17 @@ Having gone through the practices of Yoga and become crowned with (ascetic) succ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू वीरासनदल्लि कुळितुकॊळ्ळबेकु. नॆलद मेलॆ मलगबेकु. आ धर्मबुद्धिगळु शीतयोग-अग्नियोगळन्नु[^bmr_13_130_130_3] आचरिसुत्तिरबेकु. [^bmr_13_130_130_1] [^bmr_13_130_130_2]
+
+[^bmr_13_130_130_3]: शीतकालदल्लि नीरिनल्लिरुवुदु; मळॆगालदल्लि बयलिनल्लिरुवुदु मत्तु बेसगॆयलि अग्निगळ मध्यॆ इरुवुदु (भारत दर्शन).
+
+[^bmr_13_130_130_1]: हठयोगद ऒंदु प्रसिद्ध योग (भारत दर्शन).
+
+[^bmr_13_130_130_2]: शीततोयाग्नियोगश्च (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -460,6 +506,11 @@ Observant of the excellent ordinances relating to Yoga, sitting in summer in the
 Even thus do they pass their lives for the measure of time allotted to them, according to the ordinances (set forth in the scriptures). Remaining in woods and forests, they wander within woods and forests, live within them, and are always to be found within them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीरन्ने अथवा वायुवन्ने आहारवन्नागि माडिकॊंडिरुववरिंदलू, पाचियन्ने तिंदु जीविसुववरिंदलू, भत्तवन्नु कल्लिनिंद कुट्टि हॊट्टुतॆगॆदु अक्कियन्नु माडिकॊंडु जीविसुववरिंदलू, हल्लिनिंदले हॊट्टन्नु बेर्पडिसिद धान्यवन्नु तिंदु जीविसुववरिंदलू, नाळॆगेनॆंबुदन्नु योचिसदॆ दिनकळॆयुत्तिरुववरिंदलू वानप्रस्थाश्रमवु कूडिकॊंडिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अब्भक्षैर्वायुभक्षैश्च शैवलोत्तरभोजनैः ।  
@@ -483,6 +534,11 @@ Even thus do they pass their lives for the measure of time allotted to them, acc
 <details><summary>Ganguli</summary>
 
 Indeed, these forest recluses entering into woods and forests live within them as disciples, obtaining a preceptor, live with him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारुबट्टॆगळन्नु कॆळवस्त्रवन्नागियू मृगचर्मवन्नु मेल्वस्त्रवागियू धरिसुव वानप्रस्थाश्रमिगळु यथाकाल यथाधर्म मत्तु यथाविधियागि तीर्थयात्रॆगळन्नु माडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -516,6 +572,11 @@ Indeed, these forest recluses entering into woods and forests live within them a
 The performance of the rites of Homa is their duty, as also the observance of the five sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू वनदल्लिये इरुव, वनदल्लिये कालकळॆयुव, वनदल्लिये संचरिसुव वनजीवी वानप्रस्थरु शिष्यनु गुरुवन्नु हेगो हागॆ अरण्यवन्ने आश्रयिसिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वननित्यैर्वनचरैर्वनस्थैर्वनगोचरैः ।  
@@ -535,6 +596,13 @@ The performance of the rites of Homa is their duty, as also the observance of th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+होमक्रियॆगळू मत्तु पंचयज्ञगळू अवर धर्मवागिदॆ. वेदोक्त नागपंचमयज्ञवन्नू अवरु पालिसबेकु. [^bmr_13_130_130_4]
+
+[^bmr_13_130_130_4]: भागं च पंचयज्ञस्य (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -565,6 +633,11 @@ A due observance of the rules about distribution (in respect of time) of the fiv
 "Uma said, 'O holy one, O lord of all creatures, O thou that art worshipped by all beings, I desire to hear what the religion is of those Munis that are followers of the scriptures treating of ascetic success.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टमीयज्ञपररागिरबेकु. चातुर्मास्यवन्नु आचरिसबेकु. पौर्णमास-दर्शादि यज्ञगळन्नू नित्ययज्ञगळन्नू अवरु माडुत्तिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अष्टमीयज्ञपरता चातुर्मास्यनिषेवणम् ।  
@@ -584,6 +657,11 @@ A due observance of the rules about distribution (in respect of time) of the fiv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु पत्नीसमागमगळिंद मुक्तरागिरुत्तारॆ. सर्वसंपर्कगळिंदलू मुक्तरागिरुत्तारॆ. सर्वपापगळिंदलू विमुक्तरागि अवरु मुनिगळंतॆ वनदल्लि संचरिसुत्तिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -610,6 +688,11 @@ A due observance of the rules about distribution (in respect of time) of the fiv
 Do thou recite it to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू स्रुक्-स्रुव मॊदलाद यज्ञपात्रॆगळे अवरिगॆ उत्तम सलकरणॆगळागिरुत्तवॆ. सदा अवरु मूरु अग्निगळन्नु आश्रयिसिरुत्तारॆ. नित्यवू सत्पथदल्लिये इरुव आ सत्पुरुषरु परम गतियन्नु पडॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्रुग्भाण्डपरमा नित्यं त्रेताग्निशरणाः सदा।  
@@ -629,6 +712,13 @@ Do thou recite it to me.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऋषिधर्मवन्नु आश्रयिसिद आ सिद्ध मुनिगळु महापुण्यकरवाद ब्रह्मलोकवन्नू शाश्वत सोमलोकवन्नु पडॆयुत्तारॆ. [^bmr_13_130_130_5]
+
+[^bmr_13_130_130_5]: सत्य (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -653,6 +743,11 @@ Do thou recite it to me.
 <details><summary>Ganguli</summary>
 
 Residing in woods and forests and well-accomplished in the scriptures of success, some amongst them live and act as they like, without being restrained by particular practices; others have wives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवि! हीगॆ नानु वानप्रस्थाश्रमवन्नु आश्रयिसिरुव शुभ धर्मगळन्नु विस्तारवागि अर्थसंपन्नवागि यथास्थूलवागि उदाहरिसि हेळिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -683,6 +778,11 @@ Residing in woods and forests and well-accomplished in the scriptures of success
 <details><summary>Ganguli</summary>
 
 How, indeed, have their practices been laid down?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उमॆयु हेळिदळु: “भगवन्! देवदेवेश! सर्वभूतनमस्कृत! सिद्धि-वादगळल्लि निष्णातराद मुनिसंघगळ धर्मवेनॆंदु हेळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -722,6 +822,11 @@ _उमादेवी बोलीं—_ भगवन्! सर्वभू�
 "Mahadeva said, 'O goddess, the shaving of the head and the wearing of the brown robes are the indications of those recluses that rove about in freedom; while the indications of those that sport with wedded wives consist in passing their nights at home. Performing ablutions there times a day is the duty of the classes, while the Homa, with water and fruits from the wilderness, belongs to the wedded recluses as performed by the Rishis in general.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सिद्धि-वादगळल्लि सिद्धियन्नु पडॆदु स्वच्छंदवागि तिरुगुव मत्तु पत्नीसमेतरागि वनदल्लि वासिसुव अवरिगॆ याव धर्मवन्नु हेळलागिदॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिद्धिवादेषु संसिद्धास्तथा वननिवासिनः ।  
@@ -755,6 +860,11 @@ _उमादेवी बोलीं—_ भगवन्! सर्वभू�
 <details><summary>Ganguli</summary>
 
 Absorption, Yoga-meditation, and adherence to those duties that constitute piety and that have been laid down as such (in the scriptures and the Vedas) are some of the other duties prescribed for them. All those duties also of which I have spoken to thee before as appertaining to recluses residing in forests, are the duties of these also.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महेश्वरनु हेळिदनु: “देवि! वानप्रस्थिगळु ऎल्लरू तपस्विगळागिरुत्तारॆ. कॆलवरु पत्नियरिल्लदे स्वच्छंदवागि तिरुगाडुत्तिरुत्तारॆ. मुंडन माडिकॊंडु काषायवस्त्रवन्नु धरिसिरुत्तारॆ. इन्नु कॆलवरु पत्नियरॊडगूडिरुत्तारॆ मत्तु रात्रि आश्रमदल्लिये तंगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -793,6 +903,11 @@ _श्रीमहेश्वरने कहा—_ देवि! सभी �
 Indeed, if those duties are observed, they that observe them, attain to the rewards that attach to severe penances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+त्रिकालस्नान, अग्निहोत्र, ध्यानपररागि समाधिस्थितियन्नु हॊंदुवुदु, सन्मार्गदल्लिरुवुदु, शास्त्रोक्तकर्मगळन्नु माडुवुदु इवॆल्लवू आ ऎरडू बगॆय मुनिगळिगॆ हेळिद धर्मगळागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिकालमभिषेकश्च होत्रं त्वृषिकृतं महत्।  
@@ -818,6 +933,11 @@ Indeed, if those duties are observed, they that observe them, attain to the rewa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदले हेळिद वननिवासिगळ धर्मगळन्नु नडॆसुववरु तपःफलवन्नु पडॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये च ते पूर्वकथिता धर्मास्ते वनवासिनाम्।  
@@ -839,6 +959,11 @@ Indeed, if those duties are observed, they that observe them, attain to the rewa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दांपत्यधर्मवन्नु परिपालिसुत्ता पत्नियरॊंदिगिद्दुकॊंडु जितेंद्रियरागि वेदविहित कर्मानुष्ठानुगळन्नु माडुत्ता ऋतुकालदल्लि मात्रवे पत्नीसमागम माडुव धर्मात्मरिगॆ ऋषिधर्मवन्नु पालिसुववरिगॆ सिगुव पुण्यवे सिगुत्तदॆ. आदरॆ आ धर्मदर्शिगळु बेरॆ याव कामोपभोगगळन्नू सेविसबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -870,6 +995,11 @@ Indeed, if those duties are observed, they that observe them, attain to the rewa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिंसारोषगळिंद मुक्तनागि सर्वभूतगळिगू उत्तम अभयवन्नु नीडुववनु पुण्यात्मनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वभूतेषु यः सम्यग् ददात्यभयदक्षिणाम्।  
@@ -889,6 +1019,11 @@ Indeed, if those duties are observed, they that observe them, attain to the rewa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळॊडनॆयू अनुकंपदिंदिरुव, सर्वभूतगळॊंदिगू सरळतॆयिंद व्यवहरिसुव, सर्वभूतगळन्नू तन्नंतॆये काणुववनु पुण्यात्मनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -913,6 +1048,11 @@ Indeed, if those duties are observed, they that observe them, attain to the rewa
 <details><summary>Ganguli</summary>
 
 Those forest recluses that lead wedded lives should confine the gratification of their senses to these wedded wives of theirs. By indulging in sexual congress with their wives at only those times when their seasons come, they conform to the duties that have been laid down for them. The religion which these virtuous men are to follow is the religion that has been laid down and followed by the Rishis. With their eyes set upon the acquisition of righteousness, they should never pursue any other object of desire from a sense of unrestrained caprice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्ववेदगळल्लि स्नातकनागुवुदु मत्तु सर्वभूतगळॊंदिगॆ सरळतॆयिंद व्यवहरिसुवुदु इवॆरडू समनाद फलगळन्ने कॊडुत्तवॆ अथवा सरळतॆयु वेदपांडित्यक्किंतलू हॆच्चिन फलवन्ने नीडबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -940,6 +1080,11 @@ Those forest recluses that lead wedded lives should confine the gratification of
 That man who makes the gift unto all creatures of an assurance of perfect harmlessness or innocence, freed as his soul becomes from the stain of malice or harmfulness, becomes endued with righteousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सरळतॆये धर्मवॆंदु हेळुत्तारॆ. कुटिलतॆयन्नु अधर्मवॆन्नुत्तारॆ. सरळतॆयिंदिरुव मनुष्यनु पुण्यात्मनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्जवं धर्ममित्याहुरधर्मो जिह्म उच्यते।  
@@ -959,6 +1104,13 @@ That man who makes the gift unto all creatures of an assurance of perfect harmle
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सरळस्वभावदवनु नित्यवू देवतॆगळ सान्निध्यवन्नु हॊंदुत्तानॆ. आदुदरिंद पुण्यात्मनाग बयसुववनु ऎल्लरॊडनॆयू सरळवागिये व्यवहरिसबेकु. [^bmr_13_130_130_6]
+
+[^bmr_13_130_130_6]: आर्जवे तु रते नित्यं (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -985,6 +1137,11 @@ That man who makes the gift unto all creatures of an assurance of perfect harmle
 Verily, that person who shows compassion to all creatures, who adopts as a vow a behaviour of perfect sincerity towards al creatures, and who constitutes himself the soul of all creatures, becomes endued with righteousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षमाशील, जितेंद्रिय, जितक्रोध, धर्मनिष्ठ, अहिंसक, मत्तु सदा धर्मनिरतनाद नरनु पुण्यात्मनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षान्तो दान्तो जितक्रोधो धर्मभूतो विहिंसकः।  
@@ -1004,6 +1161,11 @@ Verily, that person who shows compassion to all creatures, who adopts as a vow a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आलस्यरहितनागि, धर्मात्मनागि शक्त्यानुसार सन्मार्गदल्लिये व्यवहरिसुव सच्चरित्र ज्ञानियु ब्रह्मभाववन्नु हॊंदुत्तानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1539,6 +1701,11 @@ By what acts again, do kings and princes who are possessed of great wealth, and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उमॆयु हेळिदळु: “देव! आश्रमवासी तपोधनरु याव आचरणॆगळिंद तेजस्विगळागुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्रमाभिरता देव तापसा ये तपोधनाः।  
@@ -1559,6 +1726,11 @@ _उमाने पूछा—_ देव! जो तपस्याके ध
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भगवन्! राजनागिरलि, राजपुत्रनागिरलि, निर्धनिकनागिरलि अथवा महाधनिकनागिरलि, याव कर्मगळिंद महाफलवन्नु पडॆदुकॊळ्ळबहुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजानो राजपुत्राश्च निर्धना ये महाधनाः।  
@@ -1578,6 +1750,11 @@ _उमाने पूछा—_ देव! जो तपस्याके ध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देव! याव कर्मगळिंद आ वनगोचररु दिव्यचंदनविभूषितरागि नित्य स्थानवन्नु पडॆयुत्तारॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1602,6 +1779,13 @@ _उमाने पूछा—_ देव! जो तपस्याके ध
 <details><summary>Ganguli</summary>
 
 O illustrious god of three eyes, O destroyer of the triple city, do thou dispel this doubt of mine connected with the auspicious subject of the observance of penances by telling everything in detail.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देव! त्रिपुरनाशन! त्र्यक्ष[^bmr_13_130_130_7]! शुभ तपश्चर्यर कुरितु नन्नल्लि ई संशयवुंटागिदॆ. ऎल्लवन्नू संपूर्णवागि हेळु.”
+
+[^bmr_13_130_130_7]: मूरु कण्णुगळुळ्ळवने!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1632,6 +1816,11 @@ O illustrious god of three eyes, O destroyer of the triple city, do thou dispel 
 <details><summary>Ganguli</summary>
 
 "The illustrious deity said, 'Those who observe the vows relating to fasts and restrain their senses, who abstain from injury of any kind to any creature, and who practise truthfulness of speech, attain to success and ascending to Heaven sport in felicity with the Gandharvas as their companions, freed from every kind of evil.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महेश्वरनु हेळिदनु: “जितेंद्रिय, अहिंसक सत्यवादिगळु उपवासव्रतगळिंद सिद्धियन्नु पडॆदु मरणानंतर गंधर्वरॊडनॆ अनामयरागि मोदिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1665,6 +1854,11 @@ _श्रीमहेश्वरने कहा—_ जो उपवास �
 The righteous souled man who lies down in the attitude which appertains to Manduka-Yoga, and who properly and according to the ordinance performs meritorious acts after having taken the Diksha, sports in felicity in the next world in the company of the Nagas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यथास्थानदल्लि यथाविधियागि मंडूक योगासनदल्लि मलगुव दीक्षॆयन्नाचरिसुव धर्मात्मनु नागरॊडनॆ मोदिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मण्डूकयोगशयनो यथान्यायं यथाविधि ।  
@@ -1688,6 +1882,11 @@ The righteous souled man who lies down in the attitude which appertains to Mandu
 <details><summary>Ganguli</summary>
 
 That man who lives in the company of deer and subsists upon such grass and vegetables as fall off from their mouths, and who has undergone the Diksha and attends to the duties attached to it, succeeds in attaining to Amaravati (the mansions of Indra).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जिंकॆयु हुल्लुतिन्नुवाग अदर कटवायिगळिंद हॊरबरुव चिगुरु हुल्लन्नु जिंकॆगळॊंदिगॆ तिन्नुव दीक्षॆयन्नु नडॆसिदवनु मुदायुक्तनागि अमरावतिगॆ होगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1715,6 +1914,11 @@ That man who lives in the company of deer and subsists upon such grass and veget
 That man who subsists upon the moss he gathers and the fallen leaves of trees that he picks up, and endures all the severities of cold, attains to very high place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू पाचि अथवा तरॆगॆलॆगळन्नु तिन्नुत्ता छळिगालदल्लि तण्णीरिनल्लि इरुव व्रतवन्नाचरिसुववनु परम गतियन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शैवालं शीर्णपर्णं वा तद्‌व्रती यो निषेवते।  
@@ -1740,6 +1944,11 @@ That man who subsists upon the moss he gathers and the fallen leaves of trees th
 That man who subsists upon either air or water, or fruits and roots, attains in after life to the affluence that belongs to the Yakshas and sports in felicity in the company of diverse tribes of Apsaras. Having practised for two and ten years, according to the rites laid down in the ordinances, the vow relating to the endurance of the five fires in the summer season, one becomes in one's next life a king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वायुभक्ष, जलभक्ष, अथवा फल-मूलगळन्नु सेविसुववनु यक्षर ऐश्वर्यवन्नु पडॆदु अप्सरगणगळॊंदिगॆ मोदिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वायुभक्षोऽम्बुभक्षो वा फलमूलाशनोऽपि वा।  
@@ -1759,6 +1968,11 @@ That man who subsists upon either air or water, or fruits and roots, attains in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वेदविहित कर्मगळंतॆ हन्नॆरडु वर्षगळु ग्रीष्म ऋतुविनल्लि अग्नियोगवन्नु कैगॊळ्ळुववनु भूमंडलद राजनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1783,6 +1997,11 @@ That man who subsists upon either air or water, or fruits and roots, attains in 
 <details><summary>Ganguli</summary>
 
 That man who, having observed vows with respect to food, practises penances for two and twelve years, carefully abstaining from all interdicted food, taken at forbidden hours, during the periods becomes in his next life a ruler of earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हन्नॆरडु वर्षगळु आहारनियमवन्नु माडिकॊंडु यत्नपूर्वकवागि नीरन्नू बिडुववनु भूमंडलद राजनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1822,6 +2041,13 @@ That man who, having observed vows with respect to food, practises penances for 
 That man who sits and lies on the bare ground with the cope of the firmament alone for his shelter, observes the course of duties that attach to Diksha, and then casts off his body by abstaining from all food, attains to great felicity in Heaven. The rewards of one who sits and lies down upon the bare ground (with the welkin alone for his shelter) are said to be excellent vehicles and beds, and costly mansions possessed of the resplendence of the moon, O lady!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हन्नॆरडु वर्षगळ पर्यंत शुद्ध आकाशवन्ने हॊदिकॆयन्नागिरिसिकॊंडु नॆलद मेलॆ मलगुव दीक्षायुक्तनु स्वर्गवन्नु प्रवेशिसि आनंदिसुत्तानॆ. [^bmr_13_130_130_8]
+
+[^bmr_13_130_130_8]: इदर नंतर ई ऒंदु श्लोकार्धविदॆ: देहं चानशने त्यक्त्वा स स्वर्गे सुखमेधते।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थण्डिले शुद्धमाकाशं परिगृह्य समन्ततः।  
@@ -1854,6 +2080,11 @@ That man who sits and lies on the bare ground with the cope of the firmament alo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भामिनि! बयलिनल्लि नॆलद मेलॆ मलगुववनिगॆ बॆलॆबाळुव शयनगळु, मत्तु चंद्रनंतॆ शुभ्रवागिरुव बॆलॆबाळुव मनॆगळु फलवागि दॊरॆयुत्तवॆ ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थण्डिलस्य फलान्याहुर्यानानि शयनानि च ॥ ४६ ॥  
@@ -1885,6 +2116,11 @@ That man who sits and lies on the bare ground with the cope of the firmament alo
 That man who, having subsisted upon abstemious diet and observed diverse excellent vows, lives depending upon his own self and then casts off his body by abstaining from all food, succeeds in ascending to heaven and enjoying all its felicity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नियमपूर्वकवागि नियत आहारवन्नु सेविसुत्ता तन्न देहवन्नु धारणॆमाडिकॊंडु कडॆयल्लि उपवासदिंदले शरीरत्याग माडुववनु स्वर्गवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मानमुपजीवन् यो नियतो नियताशनः ॥ ४७ ॥  
@@ -1914,6 +2150,11 @@ That man who, having subsisted upon abstemious diet and observed diverse excelle
 <details><summary>Ganguli</summary>
 
 That man who, having lived in entire dependence upon his own self, observes for two and ten years the duties that appertain to Diksha, and at last casts off his body on the great ocean, succeeds in attaining to the regions of Varuna after death.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वावलंबनॆय जीवनवन्नु माडुत्ता हन्नॆरडु वर्षगळ दीक्षॆयन्नु पूरैसि देहवन्नु समुद्रदल्लि त्यजिसुववनु वारुणलोकवन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1950,6 +2191,11 @@ That man who, having lived in entire dependence upon his own self, observes for 
 That man who, living in entire dependence upon his own self observes the duties that attach to Diksha for two and ten years, and pierces his own feet with a sharp stone, attains to the felicity of the region that belongs to the Guhyakas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हन्नॆरडु वर्षगळु स्वावलंबनॆय जीवनवन्नु माडुत्ता कालुगळन्नु कल्लिनिंद जज्जिकॊंडु प्राणत्यागमाडुववनु गुह्यकरॊंदिगॆ मोदिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मानमुपजीवन् दीक्षां द्वादशवार्षिकीम् ॥ ४९ ॥  
@@ -1982,6 +2228,13 @@ That man who, living in entire dependence upon his own self observes the duties 
 He who cultivates self with the aid of self, who frees himself from the influence of all pairs of opposites (such as heat and cold, joy and sorrow, etc), who is freed from every kind of attachment, and who mentally observes for two and ten years such a course of conduct after Diksha, attains to Heaven and enjoys every happiness with the deities as his companions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्नन्नु तानु साधनॆयल्लि तॊडगिसिकॊंडु निर्द्वंदनू निष्परिग्रह[^bmr_13_130_130_9]नू आगि मनोगत दीक्षॆयन्नु तानॊब्बने कैगॊंडु हन्नॆरडु वर्षगळु इरुववनु स्वर्गलोकवन्नु पडॆदु देवतॆगळॊंदिगॆ मोदिसुत्तानॆ.
+
+[^bmr_13_130_130_9]: यारिंद एनन्नू तॆगॆदुकॊळ्ळदे इरुवुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चीर्त्वा द्वादशवर्षाणि दीक्षामेतां मनोगताम्।  
@@ -2005,6 +2258,11 @@ He who cultivates self with the aid of self, who frees himself from the influenc
 <details><summary>Ganguli</summary>
 
 He who lives in entire dependence upon his own self and observes for two and ten years the duties that attach to Diksha and finally casts off his body on the fire as an oblation to the deities, attains to the regions of Brahman and is held in high respect there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हन्नॆरडु वर्षगळु स्वावलंबनॆय जीवनवन्नु माडुत्ता देहवन्नु अग्नियल्लि आहुतियन्नागित्तु त्यजिसुववनु अग्निलोकदल्लि मोदिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2036,6 +2294,11 @@ He who lives in entire dependence upon his own self and observes for two and ten
 That regenerate man, O goddess, who having properly gone through the Diksha keeps his senses under subjugation, and placing his Self on Self frees himself from the sense of meum, desirous of achieving righteousness, and sets out, without a covering for his body, after the due observance of the duties of Diksha for two and ten years and after having placed his sacred fire on a tree, and walks along the path that belongs to heroes and lies down (when need for lying down comes) in the attitude of heroes, and conducts himself always after the manner of heroes, certainly attains to the end that is reserved for heroes. Such a man repairs to the eternal region of Sakra where he becomes crowned with the fruition of all his wishes and where he sports in joy, his person decked with garlands of celestial flowers and celestial perfumes.
 
 Indeed, that righteous souled person lives happily in Heaven, with the deities as his companions. The hero, observant of the practices of heroes and devoted to that Yoga which belongs to heroes, living in the practice of Goodness, having renounced everything, having undergone the Diksha and subjugated his senses, and observing purity of both body and mind, is sure to attain to that path which is reserved for heroes. Eternal regions of happiness are his. Riding on a car that moves at the will of the rider, he roves through all those happy regions as he likes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवि! यथान्यायवागि नियतनाद मनस्सन्नु परमात्मचिंतनॆयल्लिये तॊडगिसि, निर्द्वंद्वनू निष्परिग्रहनू आगिद्दुकॊंडु हन्नॆरडु वर्षगळु मनोगत दीक्षॆयन्नु परिपालिसुत्ता, अग्नियन्नु अरणीसहित मरद कांडक्कॆ कट्टि अनावृतनागि यात्रॆमाडुव, वीरर मार्गदल्लि नडॆयुव, नित्यवू वीरासनदल्लि कुळितुकॊळ्ळुव मत्तु सततवू वीरनंतॆ निल्लुव द्विजनु वीरगतियन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2084,6 +2347,11 @@ Indeed, that righteous souled person lives happily in Heaven, with the deities a
 Indeed, dwelling in the region of Sakra, that blessed person always sports in joy, freed from every calamity."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ धर्मात्मनु शक्रलोकक्कॆ होगि नित्यवू सर्वकामनॆगळिंद पूर्णनागुत्तानॆ. अवन मेलॆ दिव्यपुष्पगळ मळॆयागुत्तदॆ. दिव्यचंदनगळिंद भूषितनागि अवनु देवगणगळॊंदिगॆ सुखदिंद वासिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स शक्रलोकगो नित्यं सर्वकामपुरस्कृतः।  
@@ -2124,6 +2392,11 @@ Indeed, dwelling in the region of Sakra, that blessed person always sports in jo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्ववन्नू परित्यजिसि सत्त्वस्थनागि दीक्षॆयन्नु कैगॊंडु नियतनू शुचियागियू इद्दु, सदा वीरयोगवन्नु आचरिसुत्ता वीरर पथदल्लि होगुव वीरनु वीरलोकक्कॆ होगि सनातन लोकगळन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्त्वस्थः सर्वमुत्सृज्य दीक्षितो नियतः शुचिः।  
@@ -2144,6 +2417,11 @@ Indeed, dwelling in the region of Sakra, that blessed person always sports in jo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निरामयनागि शक्रलोकक्कॆ होगि आ श्रीमाननु बेकादल्लि होगबल्ल विमानदल्लि स्वच्चंदवागि संचरिसुत्ता मोदिसुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामगेन विमानेन स वै चरति छन्दतः।  
@@ -2153,6 +2431,11 @@ Indeed, dwelling in the region of Sakra, that blessed person always sports in jo
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वह इन्द्रलोकमें जाकर नीरोग और दिव्य शोभासे सम्पन्न हो आनन्द भोगता है और इच्छानुसार चलनेवाले विमानके द्वारा स्वच्छन्द विचरता रहता है॥५९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि उमामहेश्वरसंवाद ऎन्नुव नूरामूवत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

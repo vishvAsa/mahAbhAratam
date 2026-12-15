@@ -14,6 +14,11 @@ title_full = "345 भगवान् वराहके द्वारा प�
 
 भगवान् वराहके द्वारा पितरोंके पूजनकी मर्यादाका स्थापित होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नरनारायणरु नारदनिगॆ वराहस्वामियु पितृपूजॆय नियमवन्नु स्थापिसिदुदर कुरितु हेळिदुदु (1-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "345 भगवान् वराहके द्वारा प�
 <details><summary>Ganguli</summary>
 
 "Nara and Narayana said, 'Deserving art thou of the highest praise, and highly favoured hast thou been, since thou hast beheld the puissant Narayana himself (in the form of Aniruddha). None else, not even Brahma himself who was sprung from the primal lotus, has been able to behold him. That foremost of Purushas, endued with puissance and holiness, is of unmanifest origin and incapable of being seen. These words that we say unto thee are very true, O Narada.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ऒम्मॆ परमेष्ठिज नारदनु यथान्यायवागि देवकार्यगळन्नु माडि अनंतर पितृकार्गगळन्नु पूरैसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -61,6 +71,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 There exists no one in the universe that is dearer to him than one that adores him with devotion. It is for this, O best of regenerate ones, that he showed himself unto thee. No one can repair to that realm where the Supreme Soul is engaged in the observance of penances, except we two, O foremost of regenerate persons. In consequence of that spot being adorned by Him, its splendour resembles the effulgence of a thousands Suns collected together. From that illustrious Being, O Brahmana, from Him who is the origin of the Creator of the universe, O foremost of all persons endued with forgiveness, springs the attribute of forgiveness which attaches to the Earth. It is from that illustrious Being who seek the welfare of all beings, that Rasa (Taste) hath arisen. The attribute of Rasa attaches to the waters which are, again, liquid.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग धर्मात्मज ज्येष्ठ प्रभुवु अवनिगॆ हीगॆ हेळिदनु: “द्विजश्रेष्ठ! नीनु कल्पिसिरुव ई देव-पितृकार्यगळल्लि यारन्नु पूजिसुत्तीयॆ?
+
+मतिवंतरल्लि श्रेष्ठ! ई कर्मगळन्नु एकॆ माडबेकु? इवुगळिंद याव फलवु दॊरकुत्तदॆ? आगमगळल्लिरुवंतॆ ननगॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तं वचनं प्राह ज्येष्ठो धर्मात्मजः प्रभुः।  
@@ -87,6 +104,11 @@ There exists no one in the universe that is dearer to him than one that adores h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “देवकार्यवन्नु माडुवुदु प्रतियॊब्बन कर्तव्यवू आगिदॆ ऎंदु हिंदॆ नीने ननगॆ हेळिरुवॆ. देवकार्यवु परम यज्ञ. आ यज्ञवे सनातन परमात्म स्वरूप.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +142,11 @@ _नारदजीने कहा—_ प्रभो! आपने ही प
 It is from Him that Heat or Light having the attribute of form or vision has arisen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदरिंदले प्रभावितनाद ननु नित्यवू अव्यय वैकुंठनन्नु पूजिसुत्तेनॆ. अवनिंदले पूर्वदल्लि लोकपितामह ब्रह्मनु हुट्टिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तद्भावितो नित्यं यजे वैकुण्ठमव्ययम्।  
@@ -139,6 +166,11 @@ It is from Him that Heat or Light having the attribute of form or vision has ari
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परमेष्ठियु प्रीतनाद नन्न तंदॆ प्रजापतियनु हुट्टिसिदनु. नानु अवनिगॆ संकल्पदिंदले हुट्टिद मॊदल मगनागिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +201,11 @@ It attaches itself to the sun in consequence of which the Sun becomes able to sh
 It is from that illustrious and foremost of Beings that Touch also has arisen. It is attached to the Wind, in consequence of which the Wind moves about in the world producing the sensation of touch. It is from that puissant Lord of the entire universe that Sound has arisen. It attaches to Space, which, in consequence thereof, exists uncovered and unconfined. It is from that illustrious Being that Mind, which pervades all Beings, has arisen. It attaches to Chandramas, in consequence of which Chandramas comes to be invested with the attribute of displaying all the things. That spot where the divine Narayana, that partaker of the libations and other offerings made in sacrifices, resides with Knowledge alone for his companion, has in the Vedas, been called by the name of the productive cause of all things or Sat. The path that is theirs, O foremost of regenerate persons, that are stainless and that are freed from both virtue and sin, is fraught with auspiciousness and felicity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारायणनन्नु पूजिसिद नंतर नानु पितृगळ पूजॆयन्नु माडुत्तेनॆ. हीगॆ आ भगवंतने नन्न पित, माता मत्तु पितामहनु. नित्य पितृयज्ञगळल्लियू नानु आ जगत्पतियन्ने पूजिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यजामि वै पितॄन् साधो नारायणविधौ कृते।  
@@ -192,6 +229,11 @@ It is from that illustrious and foremost of Beings that Touch also has arisen. I
 <details><summary>Ganguli</summary>
 
 Aditya, who is the dispeller of the darkness of all the worlds, is said to be the door (through which the Emancipate must pass). Entering Aditya, the bodies of such persons become consumed by his fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देव! पितृगळे पुत्ररन्नु पूजिसिदरॆंदु मत्तॊंदु श्रुतियु हेळुत्तदॆ. वेदश्रुतिगळु नाशवादाग सुतरे अदन्नु पुनः कलितुकॊंडरु. आग मंत्रगळन्नु कलित पुत्ररे पितृगळिगॆ अवुगळन्नु उपदेशिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -242,6 +284,11 @@ Aditya, who is the dispeller of the darkness of all the worlds, is said to be th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भावितात्मराद निमगॆ हिंदॆ पुत्ररु मत्तु पितृगळु परस्पररन्नु पूजिसिदरु ऎंब विषयवु तिळिदिदॆयल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नूनं पुरैतद् विदितं युवयोर्भावितात्मनोः।  
@@ -267,6 +314,11 @@ Aditya, who is the dispeller of the darkness of all the worlds, is said to be th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नॆलद मेलॆ दर्भॆगळन्नु हासि अवुगळ मेलॆ मूरु पिंडगळन्नित्तु पूजिसुवुदर कारणवेनु? हिंदॆ पितृगळु पिंडसंज्ञॆयन्नु हेगॆ पडॆदुकॊंडरु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -298,6 +350,11 @@ Aditya, who is the dispeller of the darkness of all the worlds, is said to be th
 They then become invisible for after that they cannot be seen by anybody at any time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरनारायणरु हेळिदरु: “हिंदॆ सागरमेखलॆ धरणियु नष्टवादाग गोविंदनु वराह रूपवन्नु ताळि बहळ बेग मेलॆत्तिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमां हि धरणीं पूर्वं नष्टां सागरमेखलाम्।  
@@ -325,6 +382,11 @@ _नर-नारायण बोले—_ मुने! यह समुद्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ पुरुषोत्तमनु धरणियन्नु अदर स्थानदल्लि स्थापिसि नीरु-कॆसरुगळिंद लिप्तांगनागि लोककार्यवन्नु प्रारंभिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थापयित्वा तु धरणीं स्वे स्थाने पुरुषोत्तमः।  
@@ -350,6 +412,11 @@ _नर-नारायण बोले—_ मुने! यह समुद्
 <details><summary>Ganguli</summary>
 
 Reduced into invisible atoms, they then enter (Narayana in manifested form and residing in the middle of the region covered by Aditya) into the form of Aniruddha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारद! सूर्यनु हगलिन मध्यभागक्कॆ बंदु मध्याह्निकद कालवु प्राप्तवागलु प्रभु वराहनु तन्न कोरॆदाडॆगळिगॆ मॆत्तिद्द मण्णिनिंद मूरु पिंडगळन्नु माडि, नॆलद मेलॆ दर्बॆगळन्नु हासि अदर मेलॆ आ मूरु पिंडगळन्नु स्थापिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -389,6 +456,11 @@ Reduced into invisible atoms, they then enter (Narayana in manifested form and r
 Losing all physical attributes and being altogether and transformed into Mind alone, they then enter into Pradyumna. Passing out of Pradyumna, those foremost of regenerate persons, including both those that are conversant with Sankhya philosophy and those that are devoted to the Supreme deity, then enter Sankarsana who is otherwise called Jiva. After this, divested of the three primal attributes of Sattwa, Rajas, and Tamas, those foremost of regenerate beings quickly enter the Paramatma (Supreme Soul) otherwise called Kshetrajna and which itself transcends the three primal attributes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवनु तन्नन्ने उद्देशिसि यथाविधियागि पितृकार्यवन्नु नडॆसिदनु. प्रभुवु तन्नदे विधियिंद संकल्पमाडि तन्न शरीरशाखदिंद हुट्टिद ऎण्णॆयिंद कूडिद ऎळ्ळुगळिंद मूरु पिंडगळन्नू अप्रदक्षिणवागि प्रोक्षिसिदनु. इदर कुरितु ऒंदु नियमवन्नु स्थापिसुव सलुवागि देवेशनु पूर्वाभिमुखवागि कुळिदु ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संकल्पयित्वा त्रीन् पिण्डान् स्वेनैव विधिना प्रभुः।  
@@ -426,6 +498,11 @@ Losing all physical attributes and being altogether and transformed into Mind al
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नाने ऎल्ल लोकगळ सृष्टिकर्त पित. परम वितृकार्यविधियन्नु चिंतिसित्तिद्दाग नन्न कोरॆ दाडॆगळिंद मूरु पिंडगळु दक्षिणदिक्किनॆडॆगॆ भूमिय मेलॆ बिद्दवु. आदुदरिंद ई मूरु पिंडगळू पितृस्वरूपगळे आगिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं हि पितरः स्रष्टुमुद्यतो लोककृत् स्वयम्।  
@@ -447,6 +524,11 @@ _भगवान् वराहने कहा—_ मैं ही सम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूर्तिविहीनराद पितृगळु नानु माडिद ई मूरु पिंडगळ रूपवन्नु धरिसिद्दारॆ. नानु सृष्टिसिद इवरु लोकदल्लि सनातन पितृगळु ऎंदॆनिसिकॊळ्ळलि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -474,6 +556,11 @@ _भगवान् वराहने कहा—_ मैं ही सम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई मूरु पिंडगळल्लियू पित, पितामह मत्तु प्रपितामहनागि नाने इरुत्तेनॆ ऎंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिता पितामहश्चैव तथैव प्रपितामहः।  
@@ -493,6 +580,11 @@ _भगवान् वराहने कहा—_ मैं ही सम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ननगिंतलू अधिकनादवनु यारू इल्ल. नन्निंदले पूजिसल्पडुववनु यारिद्दानॆ? ई लोकदल्लि नन्न पितनारु? नाने पितामह. पितामहन पितनू नाने. नाने ऎल्लवक्कू कारणनु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -521,6 +613,11 @@ _भगवान् वराहने कहा—_ मैं ही सम्�
 Know that Vasudeva is He when called Kshetrajna. Verily shouldst thou know that, that Vasudeva is the abode or original refuge of all things in the universe. Only they whose minds are concentrated, who are observant of all kinds of restraint, whose senses are controlled, and who are devoted to One, succeed in entering Vasudeva. We two, O foremost of regenerate ones, have taken birth in the house of Dharma. Residing in this delightful and spacious retreat we are undergoing the austerest penances. We are thus engaged, O regenerate one, being moved by the desire of benefiting those manifestations of the Supreme Deity, dear to all the celestials, that will occur in the three worlds (for achieving diverse feats that are incapable of being achieved by any other Being).
 
 In accordance with such ordinances as are uncommon and as apply to us two only, O best of regenerate persons, we are duly observing all excellent and high vows fraught with the austerest penances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विप्र! ई मातन्नु हेळि देवदेव वृषाकपियु वराहपर्वतद मेलॆ विस्तार पिंडगळन्नु नीडि तन्नन्ने पूजिसिकॊंडु अल्लिये अंतर्धाननादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -558,6 +655,11 @@ In accordance with such ordinances as are uncommon and as apply to us two only, 
 Thou, O celestial Rishi, endued with wealth of penances wert beheld by us in White Island when thou wert there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुभमते! पिंडसंज्ञितराद पितृगळ अर्थवे इदु. वृषाकपिय वचनदंतॆ पितृगळु सततवू पूजिसल्पडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा तस्य स्थितिर्विप्र पितरः पिण्डसंज्ञिताः।  
@@ -583,6 +685,11 @@ Thou, O celestial Rishi, endued with wealth of penances wert beheld by us in Whi
 <details><summary>Ganguli</summary>
 
 Having met with Narayana, thou hast made a particular resolution, which is known to us. In the three worlds consisting of mobile and immobile Beings, there is nothing that is unknown to us. Of good or evil that will occur or has occurred or is occurring, that God of gods, O great ascetic, has informed thee!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारु कर्म, मनस्सु मत्तु मातुगळ मूलक पितृगळन्नू, देवतॆगळन्नू, गुरुगळन्नू, अतिथिगळन्नू, गोवुगळन्नु, द्विजमुख्यरन्नू, पृथ्वियन्नू, तायियन्नू आराधिसुवरो अवरु विष्णुवन्ने पूजिसिदंतॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -612,6 +719,11 @@ Having met with Narayana, thou hast made a particular resolution, which is known
 Vaisampayana continued, "Having heard these words of Nara and Narayana both of whom were engaged in the practice of the austerest penances, the celestial Rishi Narada joined his hands in reverence and became entirely devoted to Narayana. He employed his time in mentally reciting, with due observances, innumerable sacred Mantras that are approved by Narayana. Worshipping the Supreme Deity Narayana, and adoring those two ancient Rishis also that had taken birth in the house of Dharma, the illustrious Rishi Narada, endued with great energy, continued to reside, thus employed, in that retreat, called Vadari, on the breast of Himavat, belonging to Nara and Narayana, for a thousand years as measured by the standard of the celestials.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ भगवाननु सत्त्वनागि सर्व शरीरगळल्लि अंतर्गतनागिद्दानॆ. सुखदुःखगळिगॆ ईश्वरनाद अवनु सर्वप्राणिगळल्लियू समरूपियागिद्दानॆ. नारायणनु महान् महात्मनॆंदू सर्वात्मनॆंदु श्रुतियु हेळुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समः सर्वेषु भूतेषु ईश्वरः सुखदुःखयोः।  
@@ -621,6 +733,11 @@ Vaisampayana continued, "Having heard these words of Nara and Narayana both of w
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सुख और दुःखके स्वामी श्रीहरि समस्त प्राणियोंमें समभावसे स्थित हैं। श्रीनारायण महान् महात्मा एवं सर्वात्मा हैं; ऐसा श्रुतिमें कहा गया है॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि नारायणीय ऎन्नुव मुन्नूरामूवत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

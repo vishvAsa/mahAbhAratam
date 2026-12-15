@@ -14,6 +14,11 @@ title_full = "112 पापसे छूटनेके उपाय तथा �
 
 पापसे छूटनेके उपाय तथा अन्नदानकी विशेष महिमा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पापवन्नु कळॆदुकॊळ्ळुव विधान; अन्नदानद महिमॆ (1-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "112 पापसे छूटनेके उपाय तथा �
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Thou hast told me, O regenerate one, what the end is of unrighteousness or sin. I desire now to hear, O foremost of speakers, of what the end is of Righteousness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “ब्रह्मन्! अनघ! मातनाडुववरल्लि श्रेष्ठ! नीनु ननगॆ अधर्मियु होगुव गतिय कुरितु हेळिदॆ. धर्ममार्गदल्लिरुववनु होगुव गतिय कुरितु केळ बयसुत्तेनॆ. पाप कर्मगळन्नु माडिदवनु हेगॆ शुभ गतियन्नु पडॆयबहुदु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -91,6 +101,11 @@ Having committed diverse acts of sin, by what acts of people succeed in attainin
 "Vrihaspati said, 'By committing sinful acts with perverted mind, one yields to the sway of unrighteousness and as a consequence goeth to hell.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बृहस्पतियु हेळिदनु: “पापकर्मगळन्नु माडि अधर्मवशनागि विपरीत मनस्सुळ्ळवनागि मनुष्यनु नरकक्कॆ होगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वा पापानि कर्माणि अधर्मवशमागतः।  
@@ -110,6 +125,11 @@ _बृहस्पतिजीने कहा—_ राजन्! जो म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मोहदिंद अधर्मवन्नॆसगि अदर कुरितु पश्चात्ताप पडुव मनः-समाधिसंयुक्तनु पुनः दुष्कृतगळन्नु माडुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -182,6 +202,13 @@ That man who, having perpetrated sinful acts through stupefaction of mind, feels
 If one having committed a sin, O king, proclaims it in the presence of Brahmanas conversant with duties, one becomes quickly cleansed from the obloquy arising from one's sin. Accordingly as one becomes cleansed therefrom fully or otherwise, like a snake freed from his diseased slough.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु हेगॆ हेगॆ समाहित मनस्सिनिंद अधर्मवन्नु निंदिसि पश्चात्तापपडुत्तानो हागॆ  पॊरॆयन्नु कळचिद सर्पदंतॆ पापगळिंद बिडुगडॆ हॊंदुत्तानॆ. [^bmr_13_113_113_1]
+
+[^bmr_13_113_113_1]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: यथा यथा मनस्तस्य दुष्कृतं कर्म गर्हते।   तथा तथा शरीरं तु तेनाधर्मेण मुच्यते।।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा यथा नरः सम्यगधर्ममनुभाषते।  
@@ -212,6 +239,13 @@ If one having committed a sin, O king, proclaims it in the presence of Brahmanas
 <details><summary>Ganguli</summary>
 
 By making, with a concentrated mind, gifts of diverse kinds unto a Brahmana, and concentrating the mind (on the deity), one attains to an auspicious end.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनः-समाधिसंयुक्तनागि समाहितनागि विविध दानगळन्नु कॊडुवुदरिंदलू उत्तम गतियन्नु पडॆदुकॊळ्ळुत्तानॆ. [^bmr_13_113_113_2]
+
+[^bmr_13_113_113_2]: दत्त्वा विप्रस्य दानानि (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -245,6 +279,11 @@ By making, with a concentrated mind, gifts of diverse kinds unto a Brahmana, and
 I shall now tell thee what those gifts are, O Yudhisthira, by making which a person, even if guilty of having committed sinful acts, may become endued with merit. Of all kinds of gifts, that of food is regarded as the best.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! याव दानगळन्नित्तु नरनु यावुदे अकार्यगळन्नु माडिद्दरू धर्मवन्नु पडॆदुकॊळ्ळुत्तानॆ ऎन्नुवुदन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रदानानि तु वक्ष्यामि यानि दत्त्वा युधिष्ठिर।  
@@ -270,6 +309,11 @@ I shall now tell thee what those gifts are, O Yudhisthira, by making which a per
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल दानगळिगिंतलू अन्नदानवे श्रेष्ठवॆंदु हेळुत्तारॆ. आदुदरिंद धर्मवन्निच्छिसुव सरळबुद्धियु मॊदलु अन्नदान माडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -303,6 +347,11 @@ I shall now tell thee what those gifts are, O Yudhisthira, by making which a per
 One desirous of attaining to merit should, with a sincere heart, make gifts of food. Food is the life-breath of men. From it all creatures are born. All the worlds of living creatures are established upon food. Hence food is applauded. The deities, Rishis, Pitris, and men, all praise food.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यरिगॆ अन्नवे प्राणस्वरूपवागिदॆ. प्राणिगळु हुट्टुवुदू अन्नदिंदले. लोकगळु अन्नद मेलॆये प्रतिष्ठितगॊंडिवॆ. आदुदरिंद अन्नवु प्रकाशिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणा ह्यन्नं मनुष्याणां तस्माज्जन्तुश्च जायते।  
@@ -328,6 +377,13 @@ One desirous of attaining to merit should, with a sincere heart, make gifts of f
 King Rantideva, in days of old, proceeded to Heaven by making gifts of food.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देव-ऋषि-पितृ-मानवरु अन्नवन्ने प्रशंसिसुत्तारॆ. अन्नदान माडिये कौशिकनु स्वर्गवन्नु पडॆदुकॊंडनु. [^bmr_13_113_113_3]
+
+[^bmr_13_113_113_3]: रंतिदेवो दिवं गतः।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्नमेव प्रशंसन्ति देवर्षिपितृमानवाः ।  
@@ -347,6 +403,11 @@ King Rantideva, in days of old, proceeded to Heaven by making gifts of food.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+न्यायवागि संपादिसिद उत्तम अन्नवन्नु अंतरात्मदल्लि प्रहृष्टराद स्वाध्यायनिरत द्विजरिगॆ दानमाडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -373,6 +434,11 @@ King Rantideva, in days of old, proceeded to Heaven by making gifts of food.
 Food that is good and that has been acquired lawfully, should be given, with a cheerful heart, unto such Brahmanas as are possessed of Vedic lore.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हृष्ट मनस्सिनिंद ऒंदु साविर ब्राह्मणरिगॆ अन्नवन्नु नीडुववनु तिर्यग्योनिगळल्लि जन्मताळबेकागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य ह्यन्नमुपाश्नन्ति ब्राह्मणानां शतं दश।  
@@ -393,6 +459,13 @@ Food that is good and that has been acquired lawfully, should be given, with a c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नरर्षभ! पापगळल्लि निरतनागिरुव नरनु हत्तु साविर ब्राह्मणरिगॆ भोजन माडिसिदरॆ अधर्मदिंद मुक्तनागुत्तानॆ. [^bmr_13_113_113_4]
+
+[^bmr_13_113_113_4]: योगेष्वभिरतः सदा।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणानां सहस्राणि दश भोज्य नरर्षभ।  
@@ -412,6 +485,11 @@ Food that is good and that has been acquired lawfully, should be given, with a c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वेदवन्नु हेळिकॊंडु भिक्षाटनॆयन्नु माडि अन्नवन्नु संग्रहिसि अदन्नु स्वाध्यायनिरत ब्राह्मणनिगॆ भोजन माडिसिदरॆ अवनु ई लोकदल्लि सुखवागिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -520,6 +598,11 @@ A Brahmana conversant with the Vedas, by giving away food acquired by him as alm
 That Kshatriya who, without taking anything that belongs to a Brahmana, protects his subjects lawfully, and makes gifts of food, obtained by the exercise of his strength, unto Brahmanas foremost in Vedic knowledge, with concentrated heart, succeeds by such conduct, O thou of righteous soul, in cleansing himself, O son of Pandu, of all his sinful acts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! ब्राह्मणरन्नु हिंसिसदॆये, नित्यवू न्यायदिंद परिपालिसिकॊंडु संग्रहिसिद अन्नवन्नु प्रयत्नपट्टु सुसमाहितनागि द्विजरिगू वेदवृद्धरिगू नीडुव धर्मात्मा क्षत्रियनु माडिद दुष्कृतकर्मगळॆल्लवन्नू कळॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहिंसन् ब्राह्मणस्वानि न्यायेन परिपाल्य च।  
@@ -547,6 +630,11 @@ That Kshatriya who, without taking anything that belongs to a Brahmana, protects
 That Vaisya who divides the produce of his fields into six equal shares and makes a gift of one of those shares unto Brahmanas, succeeds by such conduct in cleansing himself from every sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृषिय आदायद परिशुद्ध आरने ऒंदु भागवन्नु द्विजरिगॆ नीडुव वैश्यनु पापगळिंद मुक्तनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षड्भागपरिशुद्धं च कृषेर्भागमुपार्जितम् ।  
@@ -570,6 +658,11 @@ That Vaisya who divides the produce of his fields into six equal shares and make
 <details><summary>Ganguli</summary>
 
 That Sudra who, earning food by hard labour and at the risk of life itself, makes a gift of it to Brahmanas, becomes cleansed from every sin. That man who, by putting forth his physical strength, earns food without doing any act of injury to any creature, and makes gift of it unto Brahmanas succeeds in avoiding all calamities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्राणवन्नु मुडुपागिट्टु कार्कश्यदिंद उत्तमवागि गळिसिद अन्नवन्नु द्विजातियरिगित्त शूद्रनु पापगळिंद मुक्तनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -603,6 +696,11 @@ That Sudra who, earning food by hard labour and at the risk of life itself, make
 A person by cheerfully making gifts of food acquired by lawful means unto Brahmanas pre-eminent for Vedic lore, becomes cleansed of all his sins. By treading in the path of the righteous one becomes freed from all sins. A person by making gifts of such food as is productive of great energy, becomes himself possessed of great energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अहिंसकनागि तन्नदे बलदिंद शुद्ध अन्नवन्नु संपादिसि ब्राह्मणरिगॆ दानमाडुववनु नरकगळन्नु अनुभविसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 औरसेन बलेनान्नमर्जयित्वाविहिंसकः ।  
@@ -622,6 +720,11 @@ A person by cheerfully making gifts of food acquired by lawful means unto Brahma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+न्यायपूर्वकवागि गळिसिद अन्नवन्नु लोभवर्जित नरनु द्विजरिगू वेदवृद्धरिगू नीडि पापगळिंद मुक्तनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -652,6 +755,11 @@ A person by cheerfully making gifts of food acquired by lawful means unto Brahma
 <details><summary>Ganguli</summary>
 
 The path made by charitable persons is always trod by those that are endued with wisdom. They that make gifts of food are regarded as givers of life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अन्नवु लोकदल्लि बलवन्नु हॆच्चिसुत्तदॆ. आदुदरिंद अन्नवन्नु नीडिद नरनु बलशालियागुत्तानॆ. सत्पुरुषर मार्गवन्नु आश्रयिसि अवनु सर्वपापगळिंद मुक्तनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -685,6 +793,11 @@ The path made by charitable persons is always trod by those that are endued with
 The merit they acquire by such gifts is eternal.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दानिगळु माडिकॊट्ट मार्गवन्ने मनीषिणरू अनुसरिसुत्तारॆ. अन्नदानिगळु प्राणवन्ने नीडुववरु. अवर धर्मवु सनातनवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानवद्‌भिः कृतः पन्था येन यान्ति मनीषिणः।  
@@ -710,6 +823,11 @@ The merit they acquire by such gifts is eternal.
 Hence, a person should, under all circumstances, seek to earn food by lawful means, and having earned to make always gifts of it unto deserving men. Food is the great refuge of the world of living creatures. By making gifts of food, one has never to go to hell. Hence, one should always make gifts of food, having earned it by lawful means. The householder should always seek to eat after having made a gift of food unto a Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वावस्थॆगळल्लियू न्यायदिंद संपादिसिद अन्नवन्नु मनुष्यनु सत्पात्ररल्लि दानमाडबेकु. नित्यवू अन्नवे परम गतियु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वावस्थं मनुष्येण न्यायेनान्नमुपार्जितम् ।  
@@ -729,6 +847,11 @@ Hence, a person should, under all circumstances, seek to earn food by lawful mea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अन्नदानदिंद नरनु नरकक्कॆ होगुवुदिल्ल. आदुदरिंद अन्यायवन्नु तॊरॆदु अन्नवन्नु दानमाडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -753,6 +876,11 @@ Hence, a person should, under all circumstances, seek to earn food by lawful mea
 <details><summary>Ganguli</summary>
 
 Every man should make the day fruitful by making gifts of food.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गृहस्थनादवनु सदा मॊदलु ब्राह्मणनिगॆ ऊटमाडिसि नंतर तानु ऊटमाडलु प्रयत्निसबेकु. अन्नदानदिंद मानवनु आ दिनवन्नु व्यर्थवागदंतॆ माडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -780,6 +908,11 @@ Every man should make the day fruitful by making gifts of food.
 <details><summary>Ganguli</summary>
 
 A person by feeding, O king, a thousand Brahmanas all of whom are conversant with duties and the scriptures and the sacred histories, has not to go to Hell and to return to this world for undergoing rebirths. Endued with the fruition of every wish, he enjoys great felicity hereafter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! वेदविदराद, न्यायविदुगळाद, धर्मविदुषरू इतिहासविदुगळू आद ऒंदु साविर ब्राह्मणरिगॆ भोजन माडिसिद नरनु नरकक्कॆ होगुवुदिल्ल, घोर संसारचक्रदल्लि बीळुवुदिल्ल मत्तु सर्वकामसमायुक्तनागि मरणानंतर फलवन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -811,6 +944,11 @@ Possessed of such merit, he sports in happiness, freed from every anxiety, posse
 I have thus told thee all about the high merit of gifts of food.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ सुखसमायुक्तनागि विगतज्वरनागि रूपवाननू कीर्तिवंतनू मत्तु धनवंतनू आगि रमिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं खलु समायुक्तो रमते विगतज्वरः।  
@@ -836,6 +974,11 @@ I have thus told thee all about the high merit of gifts of food.
 Even this is the root of all righteousness and merit, as also of all gifts, O Bharata!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! इदो नानु अन्नदानद महा फलद कुरितु ऎल्लवन्नू हेळिद्देनॆ. दानवु ऎल्ल धर्मगळ मूलवॆंदु तिळि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते सर्वमाख्यातमन्नदानफलं महत्।  
@@ -845,6 +988,11 @@ Even this is the root of all righteousness and merit, as also of all gifts, O Bh
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भारत! अन्न-दान सब प्रकारके धर्मों और दानोंका मूल है। इस प्रकार मैंने तुम्हें यह अन्नदानका सारा महान् फल बताया है॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि संसारचक्र ऎन्नुव नूराहदिमूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

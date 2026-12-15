@@ -18,6 +18,11 @@ title_full = "008 प्रमद्वराका जन्म, रुरु�
 
 प्रमद्वराका जन्म, रुरुके साथ उसका वाग्दान तथा विवाहके पहले ही साँपके काटनेसे प्रमद्वराकी मृत्यु
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+रुरुविन कथॆ मत्तु प्रमद्वतिय जनन वृत्तांत (1-10). रुरुवु प्रमद्वरॆयन्नु प्रीतिसि विवाहक्कॆ सिद्धतॆगळन्नु माडुत्तिरलु प्रमद्वरॆय मरण (11-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,13 @@ title_full = "008 प्रमद्वराका जन्म, रुरु�
 (Pauloma Parva continued)
 
 "Sauti said, 'O Brahmana, Chyavana, the son of Bhrigu, begot a son in the womb of his wife Sukanya. And that son was the illustrious Pramati of resplendent energy. And Pramati begot in the womb of Ghritachi a son called Ruru. And Ruru begot on his wife Pramadvara a son called Sunaka.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “ब्राह्मण! भार्गव च्यवननु सुकन्यॆयिंद महात्म दीप्ततेजस प्रमति ऎन्नुव सुतनन्नु पडॆदनु.
+
+प्रमतियु घृताचियल्लि रुरु ऎंब हॆसरिन मगनन्नु पडॆदनु. रुरुवु प्रमद्वरॆयल्लि शुनकनन्नु पडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -116,6 +128,13 @@ And I shall relate to you in detail, O Brahmana, the entire history of Ruru of a
 O listen to it then in full!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण! ईग नानु आ भूरितेजस रुरुविन सर्व चरितवन्नु विस्तारवागि हेळुत्तेनॆ. एनन्नू बिडदे केळु. [^bmr_01_008_8_1]
+
+[^bmr_01_008_8_1]: नीलकंठीयदल्लि इदर मॊदलु ई श्लोकगळिवॆ: शौनकस्तु महाभाग शुनकस्य सुतो भवान्।   शुनकस्तु महासत्वः सर्वभार्गवनंदनः।   जातस्तपसि तीव्रे च स्थितः स्थिरयशास्ततः।।   अर्थात्: महाभाग शुनकन पुत्रनाद नीनु शौनक. शुनकनु महा सत्वशालियागिद्दु सर्व भार्गवरिगू आनंददायकनागिद्दनु. हुट्टिदॊडनॆये अवनु तीव्र तपस्सिनल्लि निरतनागि, शाश्वत कीर्तियन्नु पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य ब्रह्मन् रुरोः सर्वं चरितं भूरितेजसः।  
@@ -141,6 +160,11 @@ O listen to it then in full!
 "Formerly there was a great Rishi called Sthulakesa possessed of ascetic power and learning and kindly disposed towards all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ महा तपोविद्यासमन्वित, सर्व भूतहितरत स्थूलकेश ऎंब ख्यात ऋषियोर्वनिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिरासीन्महान् पूर्वं तपोविद्यासमन्वितः ।  
@@ -164,6 +188,11 @@ O listen to it then in full!
 <details><summary>Ganguli</summary>
 
 At that time, O Brahmana sage, Viswavasu, the King of the Gandharvas, it is said, had intimacy with Menaka, the celestial dancing-girl.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विप्रर्षि! अदे समयदल्लि मेनकॆयु गंधर्वराज विश्वावसुविनिंद गर्भवतियागिद्दळु ऎंदु केळिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -201,6 +230,11 @@ At that time, O Brahmana sage, Viswavasu, the King of the Gandharvas, it is said
 And the Apsara, Menaka, O thou of the Bhrigu race, when her time was come, brought forth an infant near the hermitage of Sthulakesa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुनंदन! समयबंदाग अप्सरॆ मेनकॆयु आ गर्भवन्नु स्थूलकेशन आश्रमद बळि बिट्टळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्सरा मेनका तस्य तं गर्भं भृगुनन्दन।  
@@ -224,6 +258,11 @@ And the Apsara, Menaka, O thou of the Bhrigu race, when her time was come, broug
 <details><summary>Ganguli</summary>
 
 And dropping the newborn infant on the banks of the river, O Brahmana, Menaka, the Apsara, being destitute of pity and shame, went away.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रूपदल्लि अमरर मगुविनंतॆ प्रज्वलिसुत्तिद्द आ कन्यॆयन्नु नदीतीरदल्लि बिट्टु अवळु हॊरटु होदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -253,6 +292,13 @@ And dropping the newborn infant on the banks of the river, O Brahmana, Menaka, t
 <details><summary>Ganguli</summary>
 
 And the Rishi, Sthulakesa, of great ascetic power, discovered the infant lying forsaken in a lonely part of the river-side. And he perceived that it was a female child, bright as the offspring of an Immortal and blazing, as it were, with beauty: And the great Brahmana, Sthulakesa, the first of Munis, seeing that female child, and filled with compassion, took it up and reared it. And the lovely child grew up in his holy habitation, the noble-minded and blessed Rishi Sthulakesa performing in due succession all the ceremonies beginning with that at birth as ordained by the divine law. And because she surpassed all of her sex in goodness, beauty, and every quality, the great Rishi called her by the name of Pramadvara. And the pious Ruru having seen Pramadvara in the hermitage of Sthulakesa became one whose heart was pierced by the god of love.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महान् ऋषि स्थूलकेशनु विजन नदीतीरदल्लि बंधुवर्जितळाद आ तेजस्विनियन्नु नोडिदनु.
+
+द्विजोत्तम! मुनिश्रेष्ठ स्थूलकेशनु आ कन्यॆयन्नु नोडि कृपाविष्टनागि अवळन्नु करॆदुकॊंडु होगि पोषिसिदनु. अवन आश्रमदल्लि आ शुभॆ वरारोहॆयु बॆळॆदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -299,6 +345,13 @@ And the Rishi, Sthulakesa, of great ascetic power, discovered the infant lying f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व रूपगुणगळल्लि इतररॆल्लरिगिंथ श्रेष्ठळागिद्दुदरिंद आ महान् ऋषियु अवळिगॆ प्रमद्वरा ऎन्नुव हॆसरन्नित्तनु. [^bmr_01_008_8_2]
+
+[^bmr_01_008_8_2]: नीलकंठीयदल्लि इदक्कॆ मॊदलु ई श्लोकविदॆ: जातकाद्याः क्रियाश्चास्या विधिपूर्वं यथाक्रमं।   स्थूलकेशो महाभागश्चकार सुमहानृषिः।।   अर्थात्: महाभाग महानृषि स्थूलकेशनु अवळिगॆ जातकादि क्रियॆगळन्नु विधिपूर्वकवागि मत्तु यथाक्रमवागि नॆरवेरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रमदाभ्यो वरा सा तु सत्त्वरूपगुणान्विता।  
@@ -324,6 +377,11 @@ And the Rishi, Sthulakesa, of great ascetic power, discovered the infant lying f
 And Ruru by means of his companions made his father Pramati, the son of Bhrigu, acquainted with his passion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ आश्रमद बळियल्लि प्रमद्वरॆयन्नु नोडि धर्मात्म रुरुवु अवळल्लि मदनानुगतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामाश्रमपदे तस्य रुरुर्दृष्ट्वा प्रमद्वराम्।  
@@ -347,6 +405,11 @@ And Ruru by means of his companions made his father Pramati, the son of Bhrigu, 
 <details><summary>Ganguli</summary>
 
 And Pramati demanded her of the far-famed Sthulakesa for his son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मित्रर मूलक ई विषयवन्नु तन्न तंदॆ भार्गव प्रमतिगॆ तिळिसिदनु मत्तु प्रमतियु स्थूलकेशनल्लि यशस्विनियन्नु कॊडुवंतॆ केळिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -376,6 +439,11 @@ And her foster-father betrothed the virgin Pramadvara to Ruru, fixing the nuptia
 "Then within a few days of the time fixed for the nuptials, the beautiful virgin while at play with companions of her own sex, her time having come, impelled by fate, trod upon a serpent which she did not perceive as it lay in coil. And the reptile, urged to execute the will of Fate, violently darted its envenomed fangs into the body of the heedless maiden. And stung by that serpent, she instantly dropped senseless on the ground, her colour faded and all the graces of her person went off.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कन्यॆय तंदॆयु प्रमद्वरॆयन्नु रुरुविगॆ कॊडुवुदॆंदु निर्धरिसिदनु मत्तु भगदेवत (पूर्व पाल्गुणी) नक्षत्रदल्लि विवाह निश्चयवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रादात् पिता कन्यां रुरवे तां प्रमद्वराम्।  
@@ -400,6 +468,11 @@ And her foster-father betrothed the virgin Pramadvara to Ruru, fixing the nuptia
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विवाहक्कॆ इन्नू कॆलवु दिनगळिरुवाग आ कन्यॆ वरवर्णिनियु तन्न सखिगळॊंदिगॆ आडुत्तिद्दळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -431,6 +504,11 @@ And her foster-father betrothed the virgin Pramadvara to Ruru, fixing the nuptia
 And with dishevelled hair she became a spectacle of woe to her companions and friends.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालचोदितळाद अवळु काणदहागॆ सुरुळिसुत्ति मलगिद्द हावॊंदन्नु मॆट्टिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नापश्यत् सम्प्रसुप्तं वै भुजङ्गं तिर्यगायतम्।  
@@ -450,6 +528,11 @@ And with dishevelled hair she became a spectacle of woe to her companions and fr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कालधर्मक्कॆ तक्कंतॆ अदु तन्न विषभरित हल्लुगळिंद अवळ कालन्नु कच्चि कॆळगुरिळिसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +566,13 @@ And with dishevelled hair she became a spectacle of woe to her companions and fr
 And she who was so agreeable to behold became on her death what was too painful to look at.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदरिंद कच्चल्पट्ट अवळु तक्षणवे मूर्छितळागि भूमियमेलॆ बिद्दळु, परिस्थितियु अप्रेक्षणीयवागिद्दरू अवळ सौंदर्यवु प्रेक्षणीयवागिये इत्तु. [^bmr_01_008_8_3]
+
+[^bmr_01_008_8_3]: नीलकंठीयदल्लि इदक्कॆ मॊदलु ई श्लोकविवॆ: विवर्णा विगतश्रीका भ्रष्टाभरणचेतना।   निरानंदकरी तेषां बंधूनां मुक्तमूर्धजा।।   अर्थात्: बण्णवन्नु कळॆदुकॊंड अवळ कांतियु कुंदिहोगित्तु. अवळु चेतनवन्नु कळॆदुकॊंडु बिद्दाग आभरणगळु चदुरि बिद्दवु. तलॆगूदलु बिच्चिहोगिद्द अवळु बंधुगळिगॆ दुःखवन्नु तंदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा दष्टा तेन सर्पेण पपात सहसा भुवि।  
@@ -509,6 +599,11 @@ And she who was so agreeable to behold became on her death what was too painful 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्पविषदिंद नॆलदमेलॆ मलगिकॊंडिद्द आ तनुमध्यमॆयु इन्नू हॆच्चु मनोहरॆयागि काणुत्तिद्दळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -540,6 +635,11 @@ And she who was so agreeable to behold became on her death what was too painful 
 And the girl of slender waist lying on the ground like one asleep--being overcome with the poison of the snake-once more became more beautiful than in life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पद्मवर्चसळाद अवळु मूर्छितळागि भूमिय मेलॆ बिद्दुदन्नु अवळ तंदॆ मत्तु अन्य तपस्विगळु नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददर्श तां पिता चैव ये चैवान्ये तपस्विनः।  
@@ -568,6 +668,11 @@ And the girl of slender waist lying on the ground like one asleep--being overcom
 And her foster-father and the other holy ascetics who were there, all saw her lying motionless upon the ground with the splendour of a lotus. And then there came many noted Brahmanas filled with compassion, and they sat around her. And Swastyatreya, Mahajana, Kushika, Sankhamekhala, Uddalaka, Katha, and Sweta of great renown, Bharadwaja, Kaunakutsya, Arshtishena, Gautama, Pramati, and Pramati's son Ruru, and other inhabitants of the forest, came there. And when they saw that maiden lying dead on the ground overcome with the poison of the reptile that had bitten her, they all wept filled with compassion. But Ruru, mortified beyond measure, retired from the scene.'"
 
 So ends the eighth section of the Pauloma Parva of the Adi Parva of the blessed Mahabharata.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिगॆ स्वस्त्यात्रेय, महाजानु, कुशिक, शंखमेखल, भारद्वाज, कौणकुत्स, आर्ष्टिषेण, गौतम, पुत्र समेत प्रमति मत्तु अन्य वनवासि कृपान्वित द्विजवररॆल्लरू बंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -602,6 +707,11 @@ So ends the eighth section of the Pauloma Parva of the Adi Parva of the blessed 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हाविन विषदिंद नॆलदमेलॆ मलगिद्द कन्यॆयन्नु नोडि, कृपाविष्टरागि ऎल्लरू रोदिसिदरु. बहु आर्तनाद रुरुवु अल्लिंद हॊरटु होदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां ते कन्यां व्यसुं दृष्ट्वा भुजङ्गस्य विषार्दिताम् ॥ २६ ॥  
@@ -612,6 +722,11 @@ So ends the eighth section of the Pauloma Parva of the Adi Parva of the blessed 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वे सब लोग उस कन्याको सर्पके विषसे पीड़ित हो प्राणशून्य हुई देख करुणावश रोने लगे। रुरु तो अत्यन्त आर्त होकर वहाँसे बाहर चला गया और शेष सभी द्विज उस समय वहीं बैठे रहे॥२६-२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि पौलोमपर्वदल्लि प्रमद्वरासर्पदंश ऎन्नुव ऎंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

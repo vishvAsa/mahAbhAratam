@@ -14,6 +14,11 @@ title_full = "212 निषिद्ध आचरणके त्याग, स�
 
 निषिद्ध आचरणके त्याग, सत्त्व, रज और तमके कार्य एवं परिणामका तथा सत्त्वगुणके सेवनका उपदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+निषिद्धाचरणॆगळ त्याग; सत्त्वरजस्तमोगुणगळ कार्य मत्तु सत्त्वगुणवन्नु सेविसबेकॆंब उपदेश (1-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,15 @@ title_full = "212 निषिद्ध आचरणके त्याग, स�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Persons engaged in the practice of acts regard the practice of acts highly. Similarly, those that are devoted to Knowledge do not regard anything other than Knowledge.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गुरुवु हेळिदनु: “प्रवृत्तिलक्षणगळिरुववरु कर्मदिंदले धर्मवन्नु पडॆदुकॊळ्ळबहुदॆंदु तिळिदिरुत्तारॆ. आदरॆ विज्ञाननिष्ठरु अदरल्लि रुचियन्निट्टुकॊंडिरुवुदिल्ल.[^bmr_12_205_205_2] [^bmr_12_205_205_1]
+
+[^bmr_12_205_205_2]: कर्मनिष्ठरिगॆ प्रवृत्तिलक्षणगळिंद कूडिरुव धर्मवु बहळवागि रुचिसुत्तदॆ. अदे रीतियल्लि ज्ञाननिष्ठरागिरुववरिगॆ ज्ञानक्किंतलू बेरॆ याव तत्त्ववू रुचिसुवुदिल्ल. (भारत दर्शन)
+
+[^bmr_12_205_205_1]: भीष्म उवाच।   (गीता प्रॆस्/भारत दर्शन)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +80,15 @@ _भीष्मजी कहते हैं—_ राजन्! कर्म�
 Persons fully conversant with the Vedas and depending upon the utterances contained in them, are rare. They that are more intelligent desire the path of abstention from acts as the better of the two, viz., heaven and emancipation. Abstention from acts is observed by those that are possessed of great wisdom. That conduct, therefore, is laudable. The intelligence which urges to abstention from acts, is that by which one attains to Emancipation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदविद्वांसरु मत्तु वेदोक्त कर्मगळल्लि व्यवस्थितरादवरु दुर्लभरु. आदरॆ बुद्धिवंतरु हॆच्चु संस्तुतवाद मत्तु हॆच्चु प्रयोजनकारियाद मोक्षमार्गवन्ने इष्टपडुत्तारॆ[^bmr_12_205_205_4]. [^bmr_12_205_205_3]
+
+[^bmr_12_205_205_4]: बुद्धिवंतरादवरु वेदोक्त स्वर्ग मत्तु मोक्षगळल्लि महत्वपूर्णवू प्रशंसनीयवू आद मोक्ष मार्गवन्ने अनुसरिसलु इच्छॆपडुत्तारॆ. (भारत दर्शन)
+
+[^bmr_12_205_205_3]: प्रयोजनं महत्वात्तु (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्लभा वेदविद्वांसो वेदोक्तेषु व्यवस्थिताः।  
@@ -85,6 +108,11 @@ Persons fully conversant with the Vedas and depending upon the utterances contai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्पुरुषरु यावागलू दोषरहितवाद मोक्षमार्गवन्ने अनुसरिसुत्तारॆ. मोक्षमार्गदल्लि होगलु निवृत्तात्मक बुद्धियिरबेकु. अंथवनु परम गतियन्नु हॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -111,6 +139,13 @@ Persons fully conversant with the Vedas and depending upon the utterances contai
 Possessed of body, a person, through folly, and endued with wrath and cupidity and all the propensities born of Passion and Darkness, becomes attached to all earthly objects. One, therefore, who desires to destroy one's connection with the body, should never indulge in any impure act. On the other hand, one should create by one's acts a path for attaining to emancipation, without wishing for regions of felicity (in the next world).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शरीरवन्नु पडॆद ऎल्लवू मोहद सॆरॆयल्लिरुत्तदॆ. काम-क्रोधादि भावगळिंद हागू राजस-तामस गुणगळिंद कूडिरुत्तदॆ.[^bmr_12_205_205_5]
+
+[^bmr_12_205_205_5]: देहाभिमानि पुरुषनु मोहवशनागि क्रोध-लोभगळे मॊदलाद राजस-तामस भावगळिंद युक्तनागि ऎल्ल विधद वस्तुगळन्नू संग्रहिसुत्ता होगुत्तानॆ (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरीरवानुपादत्ते मोहात् सर्वान् परिग्रहान्।  
@@ -130,6 +165,13 @@ Possessed of body, a person, through folly, and endued with wrath and cupidity a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देहबंधनदिंद मुक्तनाग बयसुववनु अशुद्ध आचरणॆगळन्नु माडबारदु. निष्काम कर्मगळ मूलक मोक्षद बागिलन्नु तॆरॆदुकॊळ्ळबेकु. काम्य कर्मगळ मूलक स्वर्गवे मॊदलाद शुभ लोकगळ इच्छॆयन्निट्टुकॊळ्ळबारदु[^bmr_12_205_205_6].
+
+[^bmr_12_205_205_6]: Having driven deeds into a hole, one obtains the auspicious worlds. (Bibek Debroy)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -156,6 +198,13 @@ Possessed of body, a person, through folly, and endued with wrath and cupidity a
 As gold, when united with iron, loses its purity and fails to shine, even so Knowledge, when existing with attachment to earthly objects and such other faults, fails to put forth its splendour. He who, influenced by cupidity and following the dictates of desire and wrath, practises unrighteousness, transgressing the path of righteousness, meets with complete destruction. One who is desirous of benefiting oneself should never follow, with excess of attachments, earthly possessions represented by the objects of the senses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोहयुक्त चिन्नवु बॆंकियल्लि सुट्टु शुद्धवागदे तन्न स्वरूपदिंद हेगॆ प्रकाशितगॊळ्ळुवुदिल्लवो हागॆ चित्तद रागादि दोषगळन्नु नाशपडिसदॆये ज्ञानस्वरूप आत्मनु प्रकाशितनागुवुदिल्ल.[^bmr_12_205_205_7]
+
+[^bmr_12_205_205_7]: When gold is mixed with iron, it becomes impure and does not shine. In that way, if mixed with the impure and the astringent, knowleddge no longer shines. (Bibek Debroy) चित्तदल्लिरुव राग-द्वेषादि दोषगळिंद कूडिद आत्मवु आ दोषगळु ज्ञानदिंद पक्ववाद हॊरतु प्रकाशिसुवुदिल्ल (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोहयुक्तं यथा हेम विपक्वं न विराजते।  
@@ -175,6 +224,13 @@ As gold, when united with iron, loses its purity and fails to shine, even so Kno
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मोहदिंद काम-लोभवशनागि अधर्मवन्नु आचरिसुववनु मत्तु धर्ममार्गवन्नु उल्लंघिसुववनु मत्तॆ मत्तॆ नाशहॊंदुत्तानॆ.[^bmr_12_205_205_8]
+
+[^bmr_12_205_205_8]: ज्ञाति-बांधवरॊंदिगॆ विनाशहॊंदुत्तानॆ (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +269,13 @@ If one does it, wrath and joy--and sorrow arise from one another (and make one m
 As a house made of earth is plastered over with earth, even so this body which is made of earth is kept from destruction by food which is only a modification of earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद रागवशनागि शब्दादि विषयगळन्नु सेविसुत्तिरबारदु. एकॆंदरॆ विषयासक्तियिंद क्रोध-हर्ष-विषादगळॆंब राजसिक, सात्त्विक मत्तु तामसिक भावगळु ऒंदर मेलॆ ऒंदरंतॆ हुट्टिकॊळ्ळुत्तवॆ[^bmr_12_205_205_9].
+
+[^bmr_12_205_205_9]: Anger, delight and misery feed on each other. (Bibek Debroy)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शब्दादीन् विषयांस्तस्मान्न संरागादयं व्रजेत्।  
@@ -238,6 +301,11 @@ As a house made of earth is plastered over with earth, even so this body which i
 Honey and oil and milk and butter and meat and salt and treacle and grain of all kinds and fruit and roots are all modifications of earth and water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पंचभूतात्मिकवाद मत्तु सत्त्वरजतमोगुणगळिंद युक्तवाद ई देहदल्लि वासिसुव निर्विकार जीवात्मवु एनॆंदु हेळि यारन्नु निंदिसबल्लदु अथवा यारन्नु स्तुतिसबल्लदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चभूतात्मके देहे सत्त्वे राजसतामसे।  
@@ -257,6 +325,11 @@ Honey and oil and milk and butter and meat and salt and treacle and grain of all
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अज्ञानियु स्पर्श, रूप, मत्तु रसादि विषयगळल्लि आसक्तनागिरुत्तानॆ. तन्न शरीरवु पृथ्विय विकारवॆंदु अविज्ञानद कारणदिंदागि अवनिगॆ तिळिदिरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +362,13 @@ Honey and oil and milk and butter and meat and salt and treacle and grain of all
 Recluses living in the wilderness, giving up all longing (for rich and savoury food), take simple food, that is again unsavoury, for only supporting the body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मण्णिन मनॆयु मण्णिन लेपनदिंदले हेगॆ सुरक्षितवागिरुत्तदॆयो हागॆ पृथ्विय विकाररूपवाद ई पार्थिव शरीरवु पृथ्विय विकारगळाद अन्नादिगळ सेवनॆयिंदले नाशहॊंददे सुरक्षितवागिरुत्तदॆ.[^bmr_12_205_205_10]
+
+[^bmr_12_205_205_10]: A house made of earth is pastered with earth. Like that, this body is made out of earth and is attached to earth. (Bibek Debroy)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृन्मयं शरणं यद्वन्मृदैव परिलिप्यते।  
@@ -308,6 +388,13 @@ Recluses living in the wilderness, giving up all longing (for rich and savoury f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जेनुतुप्प, ऎण्णॆ, हालु, तुप्प, मांस, उप्पु, बॆल्ल, धान्यगळु मत्तु फलमूलगळु जलदॊंदिगिन पृथ्विय विकारगळे आगिवॆ[^bmr_12_205_205_11].
+
+[^bmr_12_205_205_11]: जलवू पृथ्विय विकारवु ऎंदू इदॆ (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -330,6 +417,11 @@ Recluses living in the wilderness, giving up all longing (for rich and savoury f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अरण्यदल्लि वासिसुव तपस्वियु तुंबा हसिवॆयादाग सरळवाद आहारवन्नु, अदु रुचियागिल्लदिद्दरू, सेविसि देहयापनवन्नु माडुव हागॆ संसारवॆंब ई अरण्यदल्लिरुववरु श्रमवुंटादाग देहयात्रॆगॆ ऎष्टुबेको अष्टे आहारवन्नु रोगियु औषधियन्नु सेविसुवंतॆ चिकित्सा रूपदल्लि, स्वल्प प्रमाणदल्लि, सिहि-कहिगळिगॆ लक्ष्य कॊडदे सेविसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +460,13 @@ Recluses living in the wilderness, giving up all longing (for rich and savoury f
 After the same manner, a person that dwells in the wilderness of the world, should be ready for labour and should take food for passing through life, like a patient taking medicine. A person of noble soul, examining all things of an earthly nature that come upon him, by the aid of truth, purity, candour, a spirit of renunciation, enlightenment, courage, forgiveness, fortitude, intelligence, reflection, and austerities, and desirous of obtaining tranquillity, should restrain his senses. All creatures, stupefied, in consequence of Ignorance, by the attributes of Goodness and Passion and Darkness, are continually revolving like a wheel. All faults, therefore, that are born of Ignorance, should be closely examined and the idea of Self which has its origin in Ignorance, and which is productive of misery, should be avoided. The fivefold elements, the senses, the attributes of Goodness, Passion, and Darkness, the three worlds with the Supreme Being himself, and acts, all rest on Self-consciousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्य, शौच, सरळतॆ, त्याग, यशस्सु, विक्रम, क्षमॆ, धैर्य, बुद्धि, मनस्सु मत्तु तपस्सुगळ मूलक सर्व विषयात्मक भावगळ मेलॆ आलोचनात्मक दृष्टियन्निट्टु शांतिय इच्छॆयिंद तन्न इंद्रियगळन्नु संयमदल्लिरिसिकॊळ्ळबेकु. [^bmr_12_205_205_12]
+
+[^bmr_12_205_205_12]: वर्चसा (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यशौचार्जवत्यागैर्वर्चसा विक्रमेण च ।  
@@ -389,6 +488,11 @@ After the same manner, a person that dwells in the wilderness of the world, shou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अजितेंद्रिय जीववु अज्ञानवशदिंदागि सत्त्व, रज मत्तु तमोगुणगळिंद मोहितगॊंडु निरंतरवागि चक्रदंतॆ तिरुगुत्तिरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -415,6 +519,13 @@ After the same manner, a person that dwells in the wilderness of the world, shou
 As Time, under its own laws, always displays the phenomena of the seasons one after another, even so one should know that Consciousness in all creatures is the inducer of acts. Tamas (from which proceeds Consciousness) should be known as productive of delusions. It is like Darkness and is born of Ignorance. To the three attributes of Goodness, Passion, and Darkness are attached all the joys and sorrows (of creatures). Listen now to those consequences that spring from the attributes of Goodness, Passion, and Darkness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद अज्ञानदिंदुंटागुव दोषगळन्नु चॆन्नागि परिशीलिसबेकु. मत्तु अज्ञानदिंदुंटागुव अहंकारवन्नु नित्यवू परित्यजिसबेकु. [^bmr_12_205_205_13]
+
+[^bmr_12_205_205_13]: दुःखमहंकारं (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् सम्यक् परीक्षेत दोषानज्ञानसम्भवान्।  
@@ -438,6 +549,11 @@ As Time, under its own laws, always displays the phenomena of the seasons one af
 <details><summary>Ganguli</summary>
 
 Contentment, the satisfaction that arises from joy, certainty, intelligence, and memory,--these are the consequences born of the attribute of Goodness. I shall now mention the consequences of Passion and Darkness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पंचमहाभूतगळु, इंद्रियगळु, शब्दादि गुणगळु, सत्त्व-रज मत्तु तमोगुणगळु हागू लोकपालर सहित मूरू लोकगळू अहंकारदल्लिये प्रतिष्ठितवागिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -466,6 +582,11 @@ Contentment, the satisfaction that arises from joy, certainty, intelligence, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नियत कालवु हेगॆ ऋतुगळ गुण-लक्षणगळन्नु तोरिसुत्तदॆयो हागॆ अहंकारवे जीविगळ कर्मप्रवर्तक ऎंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथेह नियतः कालो दर्शयत्यार्तवान् गुणान्।  
@@ -489,6 +610,11 @@ Contentment, the satisfaction that arises from joy, certainty, intelligence, and
 <details><summary>Ganguli</summary>
 
 Desire, wrath, error, cupidity, stupefaction, fear, and fatigue, belong to the attribute of Passion. Cheerlessness, grief, discontent, vanity, pride, and wickedness, all belong to Darkness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तमोगुणवु सम्मोहकवॆंदु तिळियबेकु. अज्ञानदिंद हुट्टुव अदु कप्पुबण्णद्दागिदॆ. समस्त प्रीति-दुःखगळू सत्त्व, रज मत्तु तमगळॆंब मूरु गुणगळिगॆ संबंधिसिवॆ. अवुगळ कुरितु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -527,6 +653,13 @@ Examining the gravity or lightness of these and other faults that dwell in the S
 "Yudhishthira said, 'What faults are abandoned by persons desirous of Emancipation? What are those that are weakened by them? What are the faults that come repeatedly (and are, therefore, incapable of being got rid of)?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निर्गॊंदल, हर्ष, प्रीति, असंदेह, धृति मत्तु स्मृति – इवु सत्त्वगुणगळु ऎंदु तिळि. काम, क्रोध, प्रमाद, लोभ, मोह, भय, आयास, विषाद, शोक, मान, दर्प, मत्तु अनार्यतॆ इवु रजोगुण-तमोगुणगळ कार्यवॆंदु तिळियबेकु. [^bmr_12_205_205_14]
+
+[^bmr_12_205_205_14]: प्रसादो (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्त्वस्य रजसश्चैव तमसश्च निबोध तान्।  
@@ -558,6 +691,11 @@ Examining the gravity or lightness of these and other faults that dwell in the S
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवे मॊदलाद दोषगळन्नु परीक्षिसि, अवुगळ प्रमाणवु तन्नल्लि हॆच्चागिदॆयो कडिमॆयागिदॆयो ऎन्नुवुदन्नु विमर्शिसि तन्नल्लिरुव ऎल्ल दोषगळन्नू दूरीकरिसलु सततवागि प्रयत्निसबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -595,6 +733,11 @@ Examining the gravity or lightness of these and other faults that dwell in the S
 What, again, are regarded as weak, through stupefaction (and, therefore, as permissible)? What, indeed, are those faults upon whose strength and weakness a wise man should reflect with the aid of intelligence and of reasons? I have doubts upon these subjects. Discourse to me on these, O grandsire!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिष्यनु हेळिदनु: “याव दोषगळन्नु मनस्सिन मूलक त्यजिसुत्तारॆ मत्तु यावुदन्नु बुद्धिय मूलक शिथिलगॊळिसुत्तारॆ? याव दोषगळु पुनः पुनः बरुत्तले इरुत्तवॆ? मत्तु याव दोषगळु अज्ञानद कारणदिंद निष्फलवादंतॆ तोरुत्तवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 के दोषा मनसा त्यक्ताः के बुद्ध्या शिथिलीकृताः।  
@@ -618,6 +761,11 @@ _युधिष्ठिरने पूछा—_ पितामह! पू�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'A person of pure Soul, by extracting all his faults by their roots, succeeds in obtaining Emancipation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! बुद्धिवंतनु तन्न बुद्धि मत्तु युक्तिगळ मूलक याव दोषगळ बलाबलगळन्नु विमर्शिसबेकु? प्रभो! इवॆल्लवन्नु ननगॆ तिळियुवंतॆ हेळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -652,6 +800,17 @@ _युधिष्ठिरने पूछा—_ पितामह! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुवु हेळिदनु: “शुद्धात्मनु ई दोषगळन्नु बेरुसहित कित्तुतॆगॆदु विमुक्तनागुत्तानॆ[^bmr_12_205_205_16]. लोहदिंद माडल्पट्ट उळिय तुदियु लोहवन्नु कत्तरिसुत्ता तानू मॊंडागि होगुवंतॆ शुद्धवाद बुद्धियु रजोगुणजनित सहज दोषगळन्नु नाशपडिसि अवुगळॊंदिगॆ तानू कूड शांतवागिबिडुत्तदॆ.[^bmr_12_205_205_17] [^bmr_12_205_205_15]
+
+[^bmr_12_205_205_16]: अंतःकरण शुद्धियिंद ई दोषगळन्नु बेरुसहित कित्तु मुक्तनागबहुदु.
+
+[^bmr_12_205_205_17]: त्रिगुणगळु बुद्धियल्लि इरुववरॆगॆ अदु आत्मवसुत्विनिंद बेरॆयागिरुत्तदॆ. आदरॆ त्रिगुणातीतवादनंतर आ बुद्धियु त्रिगुणातीतनाद परमात्मनल्लिये लीनवागिबिडुत्तदॆ. आदुदरिंद दोषगळन्नु नाशगॊळिसिद बुद्धियु तानू नाशवागुत्तदॆ. (भारत दर्शन)
+
+[^bmr_12_205_205_15]: तामसैः (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दोषैर्मूलादवच्छिन्नैर्विशुद्धात्मा विमुच्यते ।  
@@ -676,6 +835,13 @@ _भीष्मजीने कहा—_ राजन्! इन दोषो�
 <details><summary>Ganguli</summary>
 
 As an axe made of steel cuts a steel chain (and accomplishing the act becomes broken itself), after the same manner, a person of cleansed Soul, destroying all the faults that spring from Darkness and that are born with the Soul (when it is reborn), succeeds in dissolving his connection with the body (and attaining Emancipation).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आत्मगळिरुव सर्व देहगळल्लियू राजस, तामस मत्तु शुद्धात्मकर्मगळन्नुंटुमाडुव सत्त्वगुण इवु बीजगळंतिरुत्तवॆ. आदरू आत्मवतरिगॆ सत्त्वगुणवे समतॆगॆ (ब्रह्मप्राप्तिगॆ) साधनवागुत्तदॆ. [^bmr_12_205_205_18]
+
+[^bmr_12_205_205_18]: शुद्धात्मकमअल्मषम्।   (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -703,6 +869,11 @@ As an axe made of steel cuts a steel chain (and accomplishing the act becomes br
 The qualities having their origin in Passion, those that spring from Darkness, and those stainless one characterised by purity (viz., those included under the quality of Goodness), constitute as it were the seed from which all embodied creatures have grown. Amongst these, the attribute of Goodness alone is the cause through which persons of cleansed Souls succeed in attaining to Emancipation. A person of cleansed soul, therefore, should abandon all the qualities born of Passion and Darkness. Then again, when the quality of Goodness becomes freed from those of Passion and Darkness, it becomes more resplendent still.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद आत्मवतनु रज मत्तु तमोगुणगळन्नु संपूर्णवागि वर्जिसबेकु. रजोतमोगुणगळिंद मुक्तवाद जीववु निर्मलतॆयन्नु हॊंदुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादात्मवता वर्ज्यं रजश्च तम एव च।  
@@ -726,6 +897,13 @@ The qualities having their origin in Passion, those that spring from Darkness, a
 <details><summary>Ganguli</summary>
 
 Some say that sacrifices and other acts performed with the aid of mantras, and which certainly contribute to the purification of the Soul, are evil or cruel acts. (This view is not correct).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु मंत्रयुक्त बलि मत्तु यज्ञगळु शुद्धधर्मवन्नु पालिसुवुदरल्लि कारणगळागुत्तवॆ ऎंदु हेळुत्तारॆ. [^bmr_12_205_205_19]
+
+[^bmr_12_205_205_19]: अथवा मंत्त्रवद्ब्रूयुरात्मादानाय दुष्कृतम्।   (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -753,6 +931,11 @@ Some say that sacrifices and other acts performed with the aid of mantras, and w
 On the other hand, those acts are the chief means for dissociating the Soul from all worldly attachments, and for the observance of the religion of tranquillity. Through the influence of the qualities born of Passion, all unrighteous acts are performed, and all acts fraught with earthly purposes as also all such acts as spring from desire are accomplished. Through qualities born of Darkness, one does all acts fraught with cupidity and springing from wrath. In consequence of the attribute of Darkness, one embraces sleep and procrastination and becomes addicted to all acts of cruelty and carnal pleasure. That person, however, who, possessed of faith and scriptural knowledge, is observant of the attribute of Goodness, attends only to all good things, and becomes endued with (moral) beauty and soul free from every taint.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ रजोगुणयुक्तनागि अथवा अर्थसिद्दिगागि माडुव धर्मकर्मगळॆल्लवू कामवन्ने पूरैसुवंथहुगळागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रजसाधर्मयुक्तानि कार्याण्यपि समाप्नुते ।  
@@ -772,6 +955,11 @@ On the other hand, those acts are the chief means for dissociating the Soul from
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तमोगुणवु लोभवन्नु सेरिकॊंडाग अदु क्रोधवन्ने सेविसुत्तदॆ. हिंसाचारगळल्लि तॊडगि रतिसुख, आलस्य मत्तु निद्रॆगळल्लिये निरतवागिरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -800,6 +988,11 @@ On the other hand, those acts are the chief means for dissociating the Soul from
 [^g12_12_212_4_n1]: I have expanded the last line for bringing out the meaning of the word nasyati clearly. Of course, I follow Nilakantha's explanation of the simile.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ सत्त्वगुणदल्लिरुववनु सात्त्विक शुद्ध भावगळन्नु ताळुत्तानॆ. शुद्धवादवुगळन्ने नोडुत्तानॆ मत्तु आश्रयिसुत्तानॆ. आ देहदल्लिरुव जीववु विमलवू, श्रीमाननू, शुद्धनू विद्यासमन्वितनू आगिरुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्त्वस्थः सात्त्विकान् भावान् शुद्धान् पश्यति संश्रितः।  
@@ -809,6 +1002,11 @@ On the other hand, those acts are the chief means for dissociating the Soul from
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सत्त्वगुणमें स्थित हुआ पुरुष शुद्ध सात्त्विक भावोंको ही देखता और उन्हींका आश्रय लेता है। वह अत्यन्त निर्मल और कान्तिमान् होता है। उसमें श्रद्धा और विद्याकी प्रधानता होती है॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि वार्ष्णेयाध्यात्मकथन ऎन्नुव इन्नूराऐदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -34,6 +34,11 @@ title_full = "169 पाण्डवपक्षके रथी आदिका
 "Bhishma said, 'I have now, O king, indicated who thy Rathas are and who thy Atirathas and half Rathas. Listen now to the tale of Rathas and Atirathas among the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “नृप! राजन्! नानु इल्लिरुव रथरन्नु, अतिरथरन्नु मत्तु अर्धरथरन्नू ऎणिसिद्देनॆ. नृप! महाबाहो! ईग निनगॆ कुतूहलविद्दरॆ पांडवरल्लिद्दवर कुरितु, पांडवर बलदल्लिरुव रथर ऎणिकॆयन्नु वसुधाधिपरॊंदिगॆ केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते रथास्तवाख्यातास्तथैवातिरथा नृप ।  
@@ -89,6 +94,11 @@ If thou feelest any curiosity, listen then, O king, with these monarchs, to the 
 The king himself, son of Pandu and Kunti, is a mighty Ratha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वयं राजा पांडव कुंतिनंदननु रथोदारनु. मगू! अवनु समरदल्लि अग्नियंतॆ संचरिसुत्तानॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयं राजा रथोदारः पाण्डवः कुन्तिनन्दनः।  
@@ -113,6 +123,11 @@ The king himself, son of Pandu and Kunti, is a mighty Ratha.
 <details><summary>Ganguli</summary>
 
 Without doubt, O sire, be will glide along the field of battle like a blazing fire; Bhimasena, O king, is regarded equal to eight Rathas. In an encounter with the mace or even with arrows, there is none equal to him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! भीमसेननु ऎंटु रथर गुणसम्मितनागिद्दानॆ. साविर आनॆगळ बलवन्नुळ्ळ आ मानी तेजस्वियु मनुष्यनल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -147,6 +162,11 @@ Without doubt, O sire, be will glide along the field of battle like a blazing fi
 Endued with the strength of ten thousand elephants, and filled with pride, in energy he is superhuman. Those two bulls among men, the sons of Madri, are both Rathas. In beauty, they are equal to the twin Aswinis, and they are endued with great energy. Stationed at the head of their divisions, all of them, remembering their great sufferings, without doubt, wander along the field like so many Indras!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इब्बरु माद्रीपुत्ररू रथरु. ई पुरुषर्षभरिब्बरू अश्विनियरंतॆ रूप मत्तु तेजस्सुगळिंद समन्वितरागिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माद्रीपुत्रौ च रथिनौ द्वावेव पुरुषर्षभौ ॥ ५ ॥  
@@ -172,6 +192,11 @@ Endued with the strength of ten thousand elephants, and filled with pride, in en
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तम्म क्लेशगळन्नु स्मरिसिकॊळ्ळुत्ता इवरु सेनॆगळ मुंभागदल्लि रुद्ररंतॆ संचरिसुत्तारॆ ऎन्नुवुदरल्लि ननगॆ संशयविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +229,11 @@ Endued with the strength of ten thousand elephants, and filled with pride, in en
 All of them are endued with high souls, and are tall in stature like the trunks of Sala trees. Taller than other men by half-a-cubit in stature, all the sons of Pandu are brave as lions and endued with great strength.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई ऎल्ल महात्मरू शालस्कंधगळंतॆ ऎत्तरवागिद्दारॆ. प्रमाणदल्लि अवरु उळिद पुरुषरिगिंत ऒंदु अळतॆ हॆच्चिनवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्व एव महात्मानः शालस्तम्भा इवोद्‌गताः ॥ ७ ॥  
@@ -234,6 +264,11 @@ All of them are endued with high souls, and are tall in stature like the trunks 
 <details><summary>Ganguli</summary>
 
 All of them, O sire, have practised Brahmacharya vows and other ascetic austerities. Endued with modesty, those tigers among men are possessed of fierce strength like the veritable tigers. In speed, in smiting, and in crushing (foes), all of them are more than human.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ला पांडुपुत्ररू महाबलरु, सिंहसंहननरु. ऎल्लरू ब्रह्मचर्यवन्नु पालिसुववरु, तपस्विगळु कूड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -270,6 +305,11 @@ All of them, O sire, have practised Brahmacharya vows and other ascetic austerit
 All of them, on the occasion of the campaign of universal conquest, vanquished great kings, O bull of Bharata's race! No other men can wield their weapons, maces, and shafts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विनीतरागिद्दरू ई पुरुषव्याघ्ररु व्याघ्रदंतॆ बलोत्कटरु. ऎल्लरू वेगदल्लि, ऎसॆयुवुदरल्लि मत्तु होराडुवुदरल्लि अतिमानुषरु. भरतर्षभ! दिग्विजयद समयदल्लि ऎल्लरू महीपालरन्नु गॆद्दवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जवे प्रहारे सम्मर्दे सर्व एवातिमानुषाः।  
@@ -296,6 +336,13 @@ All of them, on the occasion of the campaign of universal conquest, vanquished g
 <details><summary>Ganguli</summary>
 
 Indeed, O Kaurava, there are no men that can even string their bows, or uplift their maces, or shoot their arrows in battle. In speed, in hitting the aim, in eating, and in sports on the dust, they used to beat all of you even when they were children.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव! याव पुरुषनू अवर आयुधगळन्नु, गदॆगळन्नु मत्तु शरगळन्नु बळसलार. अवर धनुस्सन्नू कट्टलाररु. अवर गदॆयन्नु ऎत्तलाररु. बाणगळन्नु तडॆहिडियलाररु.
+
+बालकरागिद्दाग कूड वेगदल्लि, गुरियिडुवुदरल्लि, अपहरिसिकॊंडु होगुवुदरल्लि, तिन्नुवुदरल्लि, मत्तु सॆणसाडुवुदरल्लि अवरॆल्लरू निमगिंत विशिष्टरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -339,6 +386,11 @@ Indeed, O Kaurava, there are no men that can even string their bows, or uplift t
 Possessed of fierce might they will, when they encounter this force, exterminate it in battle. A collision, therefore, with them is not desirable. Each of them can alone slay all the kings of the earth!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्याघ्ररंतॆ बलोत्कटराद अवरु रणदल्लि निन्न सैन्यवन्नु ऎदुरिसि विध्वंसगॊळिसुत्तारॆ. अवरन्नु ऎदुरिसुव साहस माडबेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् सैन्यं समासाद्य सर्व एव बलोत्कटाः ॥ १३ ॥  
@@ -368,6 +420,11 @@ Possessed of fierce might they will, when they encounter this force, exterminate
 <details><summary>Ganguli</summary>
 
 That which happened, O great king, on the occasion of the Rajasuya sacrifice, had occurred before thy very eyes!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒब्बॊब्बरन्नागि अवरु संग्रामदल्लि ऎल्ल महीक्षितरन्नु कॊल्लबल्लरु. राजेंद्र! राजसूयदल्लि एनायितॆन्नुवुदन्नु प्रत्यक्षवागि नीनु नोडिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -401,6 +458,11 @@ That which happened, O great king, on the occasion of the Rajasuya sacrifice, ha
 Remembering the sufferings of Draupadi and the harsh speeches uttered after their defeat at dice, they will wander in battle like so many Rudras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्यूतदल्लि द्रौपदिगाद परिक्लेशवन्नु मत्तु हीयाळिसिद मातुगळन्नु स्मरिसिकॊंडु अवरु संग्रामदल्लि कालरंतॆ संचरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपद्याश्च परिक्लेशं द्यूते च परुषा गिरः ॥ १५ ॥  
@@ -430,6 +492,11 @@ Remembering the sufferings of Draupadi and the harsh speeches uttered after thei
 <details><summary>Ganguli</summary>
 
 As regards Gudakesha, of reddish eyes, having Narayana for his ally, there is not among both the armies any brave car-warrior that can be regarded as his equal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वीर! नारायणन सहायवन्नु पडॆदिरुव लोहिताक्ष गुडाकेशन सदृशनागिरुव रथनु ऎरडू सेनॆगळल्लि कंडुबरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -466,6 +533,11 @@ As regards Gudakesha, of reddish eyes, having Narayana for his ally, there is no
 Let men alone, it hath not been heard by us that even among gods, Asuras, Uragas, Rakshasas and Yakshas, there ever was born before, or there ever will be born hereafter, any car-warrior like unto him!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! हिंदॆ देवतॆगळल्लियागली, दानवरल्लियागली, उरगरल्लियागली, राक्षसरल्लियागली, यक्षरल्लियागली, इन्नु नररल्लेनु धीमंत पार्थनंतॆ समायुक्तनागिरुव रथनन्नु भूतदल्लियागली अथवा भविष्यदल्लियागली इरुवरॆंदु नानु केळिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि देवेषु सर्वेषु नासुरेषूरगेषु च ॥ १७ ॥  
@@ -496,6 +568,11 @@ Let men alone, it hath not been heard by us that even among gods, Asuras, Uragas
 <details><summary>Ganguli</summary>
 
 O great king, intelligent Partha owneth that car which is furnished with the banner bearing the device of the ape; the driver of that car is Vasudeva! Dhananjaya himself is the warrior who fighteth from it;
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु सारथि. धनंजयनु योद्ध. गांडीववु दिव्य धनुस्सु. कुदुरॆगळु गाळियंतॆ होगबल्लवुगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -543,6 +620,11 @@ his, again, is that celestial bow called Gandiva; he owneth again those steeds f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन दिव्य कवचवु अभेद्यवादुदु. ऎरडु महा भत्तळिकॆगळु अक्षयवादवुगळु. अवन अस्त्रगुच्छगळु महेंद्रनदु, रुद्रनदु, कुबेरनदु, यमनदु, वरुणनदु. अवन गदॆयु नोडलु उग्रवादुदु. अवनल्लि मुख्यवागि वज्रादि नाना प्रहरणगळिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्रग्रामश्च माहेन्द्रो रौद्रः कौबेर एव च।  
@@ -567,6 +649,13 @@ his, again, is that celestial bow called Gandiva; he owneth again those steeds f
 <details><summary>Ganguli</summary>
 
 What car-warrior can be regarded as his equal, who, stationed on a single car' slew in battle a thousand Danavas, having their abode in Hiranyapura?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदे रथदल्लि सहस्रारु हिरण्यपुरवासिनि दानवरन्नु संहरिसिदनु[^bmr_05_166_166_3]. इवन सदृशराद रथरु यारिद्दारॆ?
+
+[^bmr_05_166_166_3]: अर्जुननु हिरण्यपुरियन्नु नाशपडिसिद प्रकरणद वर्णनॆयु हिंदॆ अरण्यक पर्वद अध्याय 170रल्लि बंदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -601,6 +690,11 @@ What car-warrior can be regarded as his equal, who, stationed on a single car' s
 Inflamed with wrath, possessed of great might and prowess, incapable of being baffled, that mighty-armed warrior, while protecting his own army, will certainly exterminate thy troops!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई संरंभी, बलवान्, सत्यविक्रमि महाबाहुवु तन्न सेनॆयन्नु रक्षिसिकॊंडु निन्न सेनॆयन्नु हॊडॆदुरुळिसबल्लनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष हन्याद्धि संरम्भी बलवान् सत्यविक्रमः ॥ २३ ॥  
@@ -631,6 +725,11 @@ Inflamed with wrath, possessed of great might and prowess, incapable of being ba
 <details><summary>Ganguli</summary>
 
 Myself and preceptor (Drona) among the two armies, and no third car-warrior, O great king, can advance against Dhananjaya, that scatterer of arrowy showers!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनंजयनन्नु नानु अथवा आचार्यनु ऎदुरिसबल्लॆवु. राजेंद्र! ऎरडू सेनॆगळल्लि मूरनॆयवरु यारू इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -673,6 +772,13 @@ Myself and preceptor (Drona) among the two armies, and no third car-warrior, O g
 Pouring his shafts, like the very clouds during the rainy season when propelled by mighty winds, that son of Kunti when Vasudeva as his second, steppeth for battle! He is skilful and young, while both of us are old and worn out!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ रथियु बाणगळ मळॆयन्नु सुरिसि बेसिगॆय कॊनॆयल्लि महा भिरुगाळियिंद ऎब्बिसल्पट्ट मोडगळंतॆ मेलेरुत्तानॆ.
+
+आदरॆ वासुदेवन सहायवन्नु पडॆद कौंतेयनु तरुण मत्तु कौशलि. नाविब्बरू वयस्सादवरु, जीर्णरादवरु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जीमूत एव घर्मान्ते महावातसमीरितः।  
@@ -713,6 +819,11 @@ Pouring his shafts, like the very clouds during the rainy season when propelled 
 "Vaisampayana continued, 'Hearing these words of Bhishma, and recollecting with trembling heart, the well-known valour of the sons of Pandu and thinking of it, as if it were present before their eyes, the massive arms of kings, decked with bracelets and smeared with sandal-paste, seemed to hang down divested of might.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “भीष्मन ई मातुगळन्नु केळि, पांडवेयर पुरातन सामर्थ्यवन्नु तम्म कण्मुंदॆये नडॆयितो ऎन्नुवंतॆ नॆनपिसिकॊंडु, आवेग चिंतॆगळिंद कूडि राजर कांचनांगदि, चंदन रूषित, तुंबिद बाहुगळु सडिलवागि जोतुबिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा तु भीष्मस्य राज्ञां दध्वंसिरे तदा।  
@@ -724,6 +835,11 @@ Pouring his shafts, like the very clouds during the rainy season when propelled 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! भीष्मकी यह बात सुनकर पाण्डवोंके पुरातन बल-पराक्रमको प्रत्यक्ष देखनेकी भाँति स्मरण करके राजाओंकी सुवर्णमय भुजबंदोंसे विभूषित चन्दनचर्चित स्थूल भुजाएँ एवं मन भी आवेगयुक्त होकर शिथिल हो गये॥२७-२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि रथाथिरथसंख्यान पर्वदल्लि पांडवरथाथिरथसंख्यॆयल्लि नूराअरवत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

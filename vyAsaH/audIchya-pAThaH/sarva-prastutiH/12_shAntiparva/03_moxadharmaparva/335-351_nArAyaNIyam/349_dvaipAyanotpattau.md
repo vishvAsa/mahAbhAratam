@@ -14,6 +14,11 @@ title_full = "349 व्यासजीका सृष्टिके प्र
 
 व्यासजीका सृष्टिके प्रारम्भमें भगवान् नारायणके अंशसे सरस्वतीपुत्र अपान्तरतमाके रूपमें जन्म होनेकी और उनके प्रभावकी कथा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+व्यासन पूर्वजन्म वृत्तांत (1-69).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "349 व्यासजीका सृष्टिके प्र
 <details><summary>Ganguli</summary>
 
 Janamejaya said, "The illustrious Hari becomes gracious unto them that are devoted to him with their whole souls. He accepts also all worship that is offered to Him agreeably to the ordinance. Of those persons that have burnt off their fuel, and that are divested of both merit and demerit, that have attained the Knowledge as handed down from preceptor to preceptor--such persons always attain to that end which is called the fourth, viz., the essence of the Purushottama or Vasudeva, --through the three others. Those persons, however, that are devoted to Narayana with their whole souls at once attain to the highest end Without doubt, the religion of devotion seems to be superior (to that of Knowledge) and is very dear to Narayana. These, without going through the three successive stages (of Aniruddha, Pradyumna, and Sankarshana), at once attain to the immutable Hari. The end that is attained by Brahmanas, who, attending to due observances, study the Vedas with the Upanishads according to the rules laid down for regulating such study, and by those that adopt the religion of Yatis, is inferior, I think, to that attained by persons devoted to Hari with their whole souls. Who first promulgated this religion of Devotion? Was it some deity or some Rishi that declared it? What are the practices of those that are said to be devoted with their whole souls? When did those practices begin?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “ब्रह्मर्षे! लोकगळल्लि सांख्य, योग, पंचरात्र, मत्तु उपनिषद् ऎंब ज्ञानगळु प्रचलितवागिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -53,6 +63,11 @@ _जनमेजयने पूछा—_ ब्रह्मर्षे! स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई नाल्कू शास्त्रगळू ऒंदे लक्ष्यवन्नु कुरितु हेळुत्तवॆये अथवा ऒंदॊंदक्कू प्रत्येक प्रत्येकवाद गुरिगळिवॆये? नन्न ई प्रश्नॆगॆ उत्तरवन्नू प्रवृत्तिमार्गवन्नू यथाक्रमवागि हेळबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +109,11 @@ I have doubts on these topics. Do thou remove those doubts. Great is nay curiosi
 [^g12_12_349_1_n4]: The word Ekantin is explained by the commentator to mean a nishkama worshipper, i.e., one who adores the Supreme Deity without the expectation of any fruit whatever. There can be no error, however in rendering it as one devoted with his whole soul. Such devotion verily implies nishkama worship.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “बहुज्ञानी परम उदारि पराशर-गंधवतियरिगॆ द्वीपमध्यदल्लि हुट्टिद आत्मवंत सुत महर्षि अज्ञानतमवन्नु होगलाडिसुव व्यासनिगॆ नानु नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जज्ञे बहुज्ञं परमत्युदारं  
@@ -130,6 +150,13 @@ _वैशम्पायनजीने कहा—_ राजन्! दे�
 Vaisampayana said, "When the diverse divisions of the Pandava and the Kuru armies were drawn up in the array for the battle and when Arjuna became cheerless, the holy one himself explained the question of what is the end and what is not the end attained by persons of different characters. I have before this recited to thee the words of the holy one. The religion preached by the holy one on that occasion is difficult of comprehension. Men of uncleansed souls cannot apprehend it at all. Having created this religion in days of yore, viz., in the Krita age, in perfect consonance with the Samans, it is borne, O king, by the Supreme Lord, viz., Narayana, himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पितामहनिगू मॊदलिगनाद नारायणनिंद आरनॆयवनॆंदु[^bmr_12_337_337_1] यारन्नु करॆयुत्तारो, ऋषिगळ ऐश्वर्यदिंद कूडिरुव महर्षि, नारायणन अंशज, पराशरन एकमात्र पुत्र वेदगळ महानिधि द्वैपायननन्नु नमस्करिसुत्तेनॆ.
+
+[^bmr_12_337_337_1]: नारायण, ब्रह्म, वसिष्ठ, शक्ति, पराशर, व्यास- ई क्रमदल्लि व्यासनु नारायणनिगॆ आरनॆयवनु (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहाद् यं प्रवदन्ति षष्ठं  
@@ -159,6 +186,11 @@ Vaisampayana said, "When the diverse divisions of the Pandava and the Kuru armie
 <details><summary>Ganguli</summary>
 
 This very topic was raised by the highly blessed Partha to Narada (for the latter's discourse) in the midst of the Rishis and in the presence of Krishna and Bhishma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदिकालदल्लि महावैभवसंपन्न नारायणनु ब्रह्ममहानिधियाद उदारतेजस्वी महात्मा अज पुराण व्यासनन्नु पुत्रनन्नागि सृष्टिसिदनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -195,6 +227,11 @@ This very topic was raised by the highly blessed Partha to Narada (for the latte
 My preceptor, viz., the Island-born Krishna heard what Narada said. Receiving it from the celestial Rishis, O best of kings, my preceptor imparted it to me in exactly the same way in which he had obtained it from the celestial Rishi. I shall now recite it to thee, O monarch, in the same way as it has been received from Narada. Listen, therefore, to me. In that Kalpa when Brahma the Creator, O king, took his birth in the mind of Narayana and issued from the latter's mouth, Narayana himself performed, O Bharata, his Daiva and Paitra rites in accordance with this religion. Those Rishis that subsist upon the froth of water then obtained it from Narayana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “द्विजसत्तम! नीने ई मॊदलु हेळिद्दॆ – वसिष्ठन मग शक्ति, शक्तिय पुत्र पराशर मत्तु पराशरन मगनागि मुनि कृष्णद्वैपायननु हुट्टिदनु ऎंदु. मत्तॆ नीनु ईग अवनु नारायणन सुतनॆंदू हेळुत्तिरुवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वयैव कथितं पूर्वं सम्भवे द्विजसत्तम।  
@@ -216,6 +253,11 @@ _जनमेजयने कहा—_ द्विजश्रेष्ठ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तम मते! अमिततेजस्वी व्यासनिगॆ हिंदॆ मत्तॊंदु जन्मविद्दिते? नारायणनिंद अवन जन्मवु यावाग मत्तु हेगॆ आयितु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -245,6 +287,15 @@ _जनमेजयने कहा—_ द्विजश्रेष्ठ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “वेदार्थगळन्नु तिळियुव इच्छॆयुळ्ळवनागिद्द धर्मनिष्ठ ज्ञाननिष्ठ तपोनिधि नन्न गुरुवु हिमवत्पर्वतद तप्पलिनल्लि वासिसुत्तिद्दनु.
+
+राजन्! महाभारत आख्यानवन्नु रचिसि तपस्सिनिंद बळलिद्द आ धीमतन शुश्रूषॆयल्लि विद्यॆयन्नु कलितु मुगिसिद्द नावु तत्पररागिद्दॆवु.
+
+सुमंतु, जैमिनि, सुदृढव्रत पैल, नाल्कनॆयवनागि नानु मत्तु व्यासन मग शुक.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -281,6 +332,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई ऐवरु उत्तम शिष्यरिंद परिवृतनाद व्यासनु हिमवत्पर्वतद तप्पलिनल्लि भूतगळिंद सुत्तुवरॆयल्पट्ट भूतपतियंतॆ शोभिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एभिः परिवृतो व्यासः शिष्यैः पञ्चभिरुत्तमैः।  
@@ -312,6 +368,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मे�
 From the froth-eating Rishis, this religion was obtained by those Rishis that go by the name of Vaikanasas. From the Vaikanasas, Shoma got it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+षडंगयुक्त वेदगळन्नू महाभारतद अर्थगळन्नू आवर्तनॆमाडुत्ता दांत एकमनस्क गुरुवन्नु नावॆल्लरू उपासिसुत्तिद्दॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदानावर्तयन् साङ्गान् भारतार्थांश्च सर्वशः।  
@@ -331,6 +392,11 @@ From the froth-eating Rishis, this religion was obtained by those Rishis that go
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वेदार्थगळन्नू भारतद अर्थगळन्नू केळुत्तिद्दाग यावुदो ऒंदु कथॆय मध्यॆ आ नारायणनिंद अवनिगाद जन्मद कुरितु केळिदॆवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -357,6 +423,11 @@ From the froth-eating Rishis, this religion was obtained by those Rishis that go
 Afterwards, it disappeared from the universe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ तत्त्वविदुवु वेदार्थगळन्नू भारतद अर्थगळन्नू मॊदलु हेळि नंतर नारायणनिंदाद अवन जन्मद कुरितु हेळलु प्रारंभिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पूर्वमुक्त्वा वेदार्थान् भारतार्थांश्च तत्त्ववित्।  
@@ -376,6 +447,11 @@ Afterwards, it disappeared from the universe.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“विप्ररे! आदिकालदल्लि नडॆद ऋषिसंबंधवाद ई उत्तम आख्यानवन्नु केळि. तपश्चरणॆयिंद ई विषयवन्नु नानु तिळिदुकॊंडॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +482,11 @@ After the second birth of Brahma, viz., when he sprang from the eyes of Narayana
 The God of wind communicated it unto such Rishis as subsist upon what remains of sacrificial offerings after feeding guests and others. From those Rishis this excellent religion was obtained by the Great Ocean. It once more disappeared from the universe and became merged into Narayana. In the next birth of the high-souled Brahman when he Sprang from the ear of Narayana, listen, O chief of men, to what happened in that Kalpa. The illustrious Narayana, otherwise called Hari, when he resolved upon Creation, thought of a Being who would be puissant enough to create the universe. While thinking of this, a Being sprang from his ears competent to create the universe. The Lord of all called him by the name of Brahma. Addressing Brahma, the Supreme Narayana said unto him,--Do thou, O son, create all kinds of creatures from thy mouth and feet.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एळनॆय बारि प्रजासृष्टिय कालवु प्राप्तवादाग शुभाशुभविवर्जित महायोगी नारायणनु तन्न नाभिकमलदिंद अमितप्रभॆय पुत्र ब्रह्मनन्नु हुट्टिसिदनु. अवनु हुट्टिदनंतर ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्ते प्रजाविसर्गे वै सप्तमे पद्मसम्भवे।  
@@ -428,6 +509,11 @@ The God of wind communicated it unto such Rishis as subsist upon what remains of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“प्रजॆगळन्नु सृष्टिसुव प्रभु नीनु नन्न नाभियिंद हुट्टिरुवॆ. ब्रह्मन्! नीनु जड मत्तु पंडित प्रजॆगळन्नु सृष्टिसु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम त्वं नाभितो जातः प्रजासर्गकरः प्रभुः।  
@@ -447,6 +533,11 @@ The God of wind communicated it unto such Rishis as subsist upon what remains of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हीगॆ हेळलु ब्रह्मनु चिंताव्याकुल मानसनागि विमुखनागि नमस्करिसि वरद देव हरि ईश्वरनिगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -471,6 +562,11 @@ The God of wind communicated it unto such Rishis as subsist upon what remains of
 <details><summary>Ganguli</summary>
 
 O thou of excellent vows, I shall do what will be beneficial for thee, for I shall impart to thee both energy and strength sufficient to render thee competent for this task.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“देवेश! निनगॆ नमस्करिसुत्तेनॆ. प्रजॆगळन्नु सृष्टिसलु नन्नल्लि याव शक्तियिदॆ? नानु अप्रज्ञावाननु. देव! मुंदॆ नानेनु माडबेकॆंदु नीने हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -498,6 +594,11 @@ O thou of excellent vows, I shall do what will be beneficial for thee, for I sha
 Do thou receive also from me this excellent religion known by the name of Sattwata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हीगॆ हेळलु बुद्धिवंतरल्लि श्रेष्ठ भगवान् देवेशनु अंतर्हितनागि बुद्धिय कुरितु चिंतिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्तो भगवान् भूत्वाथान्तर्हितस्ततः।  
@@ -523,6 +624,11 @@ Do thou receive also from me this excellent religion known by the name of Sattwa
 Aided by that religion do thou create the Krita age and ordain it duly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग बुद्धियु शरीरवन्नु धरिसि प्रभु हरिय बळि निंतुकॊंडळु. निर्योगनाद अवनु स्वयं ताने अवळन्नु योगदिंद संयोजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वरूपिणी ततो बुद्धिरुपतस्थे हरिं प्रभुम्।  
@@ -542,6 +648,11 @@ Aided by that religion do thou create the Krita age and ordain it duly.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभु अव्यय देवनु हागॆ योगैश्वर्ययुक्तळागिद्द शक्तिमती सती बुद्धिगॆ ई मातन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -563,6 +674,11 @@ Aided by that religion do thou create the Krita age and ordain it duly.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“लोकसृष्टिगागि नीनु ब्रह्मनन्नु प्रवेशिसु!” ईश्वरन आदेशदंतॆ आ बुद्धियु क्षिप्रवागि ब्रह्मनन्नु प्रवेशिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्माणं प्रविशस्वेति लोकसृष्ट्यर्थसिद्धये ।  
@@ -582,6 +698,11 @@ Aided by that religion do thou create the Krita age and ordain it duly.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग बुद्धिसंयुक्तनाद ब्रह्मनन्नु हरियु पुनः नोडिदनु मत्तु “विविध प्रजॆगळन्नु सृष्टिसु!” ऎंदु पुनः हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -603,6 +724,11 @@ Aided by that religion do thou create the Krita age and ordain it duly.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि भगवाननु अल्लिये अंतर्धाननादनु मत्तु मुहूर्तमात्रदल्लिये देवसंज्ञितवाद स्वस्थानक्कॆ तॆरळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाढमित्येव कृत्वासौ यथाऽऽज्ञां शिरसा हरेः।  
@@ -622,6 +748,11 @@ Aided by that religion do thou create the Krita age and ordain it duly.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि तन्न मूलप्रकृतियन्नु हॊंदि अवळॊडनॆ एकीभूतनादनु. अनंतर पुनः अवन मनस्सिनल्लि इन्नॊंदु विचारवु हुट्टितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -674,6 +805,11 @@ Thus addressed, Brahma bowed his head unto the illustrious Hari, the god of the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“परमेष्ठि ब्रह्मनु दैत्य, दानव, गंधर्व, राक्षस गण समाकुलगळ ई ऎल्ल प्रजॆगळन्नू सृष्टिसिद्दानॆ. आदरॆ इवर भारदिंद तपस्विनी वसुमतियु पीडितळागिद्दाळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैत्यदानवगन्धर्वरक्षोगणसमाकुला ।  
@@ -694,6 +830,11 @@ Thus addressed, Brahma bowed his head unto the illustrious Hari, the god of the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनेक बलशालि दैत्य-दानव-राक्षसरु भूमिय मेलॆ हुट्टुत्तारॆ. अवरु तपोयुक्तरागि उत्तम वरगळन्नु पडॆदुकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहवो बलिनः पृथ्व्यां दैत्यदानवराक्षसाः।  
@@ -713,6 +854,11 @@ Thus addressed, Brahma bowed his head unto the illustrious Hari, the god of the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वरदानगळिंद दर्पितराद अवरॆल्लरिंद सुरगणगळू मत्तु तपोधन ऋषिगळू अवश्यवागि बाधॆगॊळगागुत्तारॆ. आदुदरिंद नानु अवतरिसि भारवन्नु कडिमॆमाडुवुदु न्यायवाद कर्तव्यवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -754,6 +900,13 @@ Thus addressed, Brahma bowed his head unto the illustrious Hari, the god of the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वसुधॆयल्लि यथाक्रमवागि नाना अवतारगळन्नॆत्ति पापिगळन्नु निग्रहिसि मत्तु साधुगळन्नु अनुग्रहिसि ई तपस्विनी सत्यॆ मेदिनियन्नु धरिसुत्तेनॆ. [^bmr_12_337_337_2]
+
+[^bmr_12_337_337_2]: इयं तपस्विनी सत्या धारयिष्यति मेदिनी।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निग्रहेण च पापानां साधूनां प्रग्रहेण च।  
@@ -773,6 +926,11 @@ Thus addressed, Brahma bowed his head unto the illustrious Hari, the god of the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पातालदल्लिरुव नागनागि नानु इवळन्नु हॊरुत्तेनॆ. नन्निंद हॊरल्पट्ट इवळु चराचरगळॊंदिगॆ जगत्तन्नु धारणॆमाडुत्ताळॆ. आदुदरिंद नानु पृथ्वियमेलॆ अवतरिसि अवळन्नु रक्षिसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -808,6 +966,11 @@ From the Brahmana known by the name of Jeshthya, this cult was obtained by a kin
 Incapable of being comprehended with ease and exceedingly difficult of being practised, it is always upheld by persons wedded to the attribute of Sattwa. It is by means of acts that are well-performed and accomplished with a full knowledge of duties and in which there is nothing of injury to any creature,--that Hari the Supreme Lord becomes gratified. Some persons adore Narayana as possessed of only one form, viz., that of Aniruddha. Some adore Him as endued with two forms, viz., that of Aniruddha and Pradyumna. Some adore Him as having three forms, viz., Aniruddha, Pradyumna, and Sankarshana. A fourth class adore him as consisting of four forms, viz., Aniruddha, Pradyumna, Sankarshana, and Vasudeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवान् मधुसूदनननु हीगॆ योचिसि वराह, नारसिंह, वामन मत्तु मनुष्य हीगॆ अनेक रूपगळन्नु सृष्टिसि “इवुगळिंद सुरर दुर्विनीत शत्रुगळन्नु संहरिसुत्तेनॆ” ऎंदु अवतरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् पृथ्व्याः परित्राणं करिष्ये सम्भवं गतः।  
@@ -840,6 +1003,11 @@ Incapable of being comprehended with ease and exceedingly difficult of being pra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर जगत्स्रष्टनु “भोः” ऎंब शब्ददिंद प्रतिध्वनियन्नुंटुमाडुत्ता सरस्वतियन्नु करॆदनु. आग सारस्वतन आविर्भाववायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ भूयो जगत्स्रष्टा भोःशब्देनानुनादयन् ॥ ३८ ॥  
@@ -869,6 +1037,11 @@ Incapable of being comprehended with ease and exceedingly difficult of being pra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विभुविन वाक्संभवनाद अवन सुतन हॆसरु अपांतरतमा ऎंदायितु. आ सत्यवादी दृढव्रतनु भूत-भव्य-भविष्यगळन्नु तिळिदवनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूतभव्यभविष्यज्ञः सत्यवादी दृढव्रतः ।  
@@ -888,6 +1061,11 @@ Incapable of being comprehended with ease and exceedingly difficult of being pra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तलॆबागि नमस्करिसिद अवनिगॆ देवतॆगळ आदि अव्ययनु हेळिदनु: “बुद्धिवंतरल्लि श्रेष्ठ! वेदगळन्नु व्याख्यानिसलु निन्निंद श्रुतिगळ कार्यवागबेकु. आदुदरिंद मुने! नानु हेगॆ आज्ञापिसुत्तेनो हागॆ माडु. नन्न मातिनंतॆये माडु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -910,6 +1088,11 @@ Incapable of being comprehended with ease and exceedingly difficult of being pra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अपांतरतमनु स्वायंभुव मन्वंतरदल्लि वेदगळन्नु विंगडिसि चॆन्नागि तपिसिद तपस्सिनिंद मत्तु यम-नियमगळे मॊदलाद तन्न कर्मगळिंद  भगवान् हरियन्नु मॆच्चिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -942,6 +1125,13 @@ Incapable of being comprehended with ease and exceedingly difficult of being pra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+श्रीभगवंतनु हेळिदनु: “पुत्र! मन्वंतरगळल्लि नीनु लोकप्रवर्तकनागु. ब्रह्मन्! भविष्यदल्लि नीनु नित्यवू अचलनू अजेयनू आगुवॆ.
+
+द्वापर-कलिगळ संधिकालवु प्राप्तवादाग कुरुगळॆंब भारतरु आगुत्तारॆ. आ महात्म राजरु भुवियल्लि प्रथितरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भविष्यस्यचलो ब्रह्मन्नप्रधृष्यश्च नित्यशः ।  
@@ -968,6 +1158,11 @@ Incapable of being comprehended with ease and exceedingly difficult of being pra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! निन्निंदले प्रसूतरागुव अवरल्लि, निन्नन्नु बिट्टु परस्पर विनाशरागुव, कुलभेदवु उंटागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1000,6 +1195,11 @@ Incapable of being comprehended with ease and exceedingly difficult of being pra
 Hari is Himself the Kshetrajna (Soul).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आगलू कूड तपसान्वितनाद नीनु वेदगळन्नु अनेकभागगळन्नागि विंगडिसुवॆ. कृष्णयुगवु प्राप्तवागलु नीनु कृष्णवर्णनागुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राप्यनेकधा वेदान् भेत्स्यसे तपसान्वितः ॥ ४६ ॥  
@@ -1025,6 +1225,11 @@ Hari is Himself the Kshetrajna (Soul).
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विविध धर्मगळ कर्तनागुवॆ. ज्ञानकरनागुवॆ. तपोयुक्तनू आगुवॆ. आदरॆ रागादिगळिंद मुक्तनागिरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1058,6 +1263,11 @@ Hari is Himself the Kshetrajna (Soul).
 He is without parts (being ever full).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महेश्वरन प्रसाददिंद निन्न मगनु वीतरागनागि परमात्मनागुत्तानॆ. नन्न ई वचनवु अन्यथा आगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वीतरागश्च पुत्रस्ते परमात्मा भविष्यति।  
@@ -1083,6 +1293,11 @@ He is without parts (being ever full).
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारन्नु पितामहन मानसपुत्रनॆंदु करॆयुत्तारो आ उत्तमबुद्धियुक्त, अग्र्य, तपस्सिन निधि, सूर्यनिगू मीरि प्रकाशिसुव महर्षि वसिष्ठन कुलदल्लि पराशर ऎंब हॆसरिन महाप्रभावनु हुट्टुत्तानॆ. आ वेदनिधि वरिष्ठ महातपस्वियु निन्न पितनागुत्तानॆ. इन्नू तंदॆय मनॆयल्लिये इद्द कन्यॆयॊब्बळल्लि नीनु पुत्रनागि हुट्टुवॆ मत्तु अदर कारण कानीनगर्भनॆंदागुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1145,6 +1360,11 @@ He is without parts (being ever full).
 He is the Jiva in all creatures, transcending the five primal elements. He is the Mind, O monarch, that directs and controls the five senses. Endued with the highest intelligence. He is the Ordainer of the universe, and the Creator thereof. He is both active and inactive. He is both Cause and the Effect.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूत-भव्य-भविष्यत्तुगळल्लि निनगॆ याव संशयवू इरुवुदिल्ल. तपसान्वितनाद नीनु सहस्रयुगगळ हिंदॆयू नन्न उद्देशदिंद नडॆदुहोदवुगळन्नु स्पष्टवागि नोडुवॆ. मुंदिन साविर युगगळल्लि नडॆयुव विषयगळन्नू नीनु स्पष्टरूपदिंद काणुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूतभव्यभविष्याणां छिन्नसर्वार्थसंशयः ।  
@@ -1172,6 +1392,11 @@ He is the Jiva in all creatures, transcending the five primal elements. He is th
 He is the one immutable Purusha, who sports as He likes, O king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुने! नित्यवू नन्नन्नु ध्यानमाडुवुदरिंद अनादिनिधननाद चक्रपाणियाद नन्नन्नु नीनु काणुत्तिरुवॆ. नन्न ई मातु अन्यथा आगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनादिनिधनं लोके चक्रहस्तं च मां मुने।  
@@ -1197,6 +1422,15 @@ He is the one immutable Purusha, who sports as He likes, O king.
 <details><summary>Ganguli</summary>
 
 Thus have I recited to thee the religion of desireless Devotees, O best of kings, incapable of being comprehended by persons of uncleansed souls but this I acquired through the grace of my preceptor.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भविष्यदल्लि सूर्यपुत्र शनैश्चरनु महामनुवागुत्तानॆ. वत्स! नन्न प्रसाददिंद अवन मन्वंतरदल्लि नीनु सप्तर्षिगणगळिगॆ प्रधाननागुवॆ. इदरल्लि संशयविल्ल.”” [^bmr_12_337_337_3] [^bmr_12_337_337_4]
+
+[^bmr_12_337_337_3]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: भविष्यति महासत्त्व ख्यातिश्चाप्यतुला तव।   (भारत दर्शन).
+
+[^bmr_12_337_337_4]: मन्वादिगणपूर्वकः (भारतदर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1241,6 +1475,11 @@ Thus have I recited to thee the religion of desireless Devotees, O best of kings
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “हीगॆ आ सारस्वत ऋषि अपांतरतमनिगॆ हेळि ईशाननु मुंदिन कार्यगळन्नु साधिसलु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सारस्वतमृषिमपान्तरतमं तथा ।  
@@ -1261,6 +1500,11 @@ Thus have I recited to thee the religion of desireless Devotees, O best of kings
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नानु आ देव हरिमेधसन प्रसाददिंद अपांतरतम ऎंब हॆसरिनिंद हुट्टिदॆनु. हरिय आज्ञॆयंतॆये पुनः नानु विख्यात वसिष्ठन कुलदल्लि हुट्टिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1286,6 +1530,11 @@ Thus have I recited to thee the religion of desireless Devotees, O best of kings
 <details><summary>Ganguli</summary>
 
 Persons are very rare, O king, that are devoted to Narayana with whole souls.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नारायणन कृपॆयिंद नानु नारायणांशदिंद हुट्टिद्दॆनु. इदो नन्न पूर्वजन्मद कुरितु हेळिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1314,6 +1563,11 @@ Persons are very rare, O king, that are devoted to Narayana with whole souls.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मतिवंतरल्लि श्रेष्ठरे! हिंदॆ नानु परम समाधियिंद परम दारुणवाद महातपस्सन्नु तपिसिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया हि सुमहत् तप्तं तपः परमदारुणम्।  
@@ -1333,6 +1587,11 @@ Persons are very rare, O king, that are devoted to Narayana with whole souls.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्ररे! नन्नन्नु केळिद नन्न पूर्वजन्म मत्तु भविष्य ऎल्लवन्नू, भक्तर मेलिन स्नेहदिंद, निमगॆ हेळिद्देनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1359,6 +1618,11 @@ Persons are very rare, O king, that are devoted to Narayana with whole souls.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नृप! नीनु ननगॆ केळिदंतॆ नन्न गुरु अक्लिष्टमनस्क व्यासन पूर्वजन्मद कुरितु हेळिद्देनॆ. इन्नू कॆलवु विषयगळिवॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष ते कथितः पूर्वं सम्भवोऽस्मद्‌गुरोर्नृप।  
@@ -1382,6 +1646,11 @@ _वैशम्पायनजी कहते हैं—_ नरेश्व
 <details><summary>Ganguli</summary>
 
 If, O son of Kuru's race the world had been full of such persons, that are full of universal compassion, that are endued with knowledge of the soul, and that are always employed in doing good to others, then the Krita age would have set in.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजर्षे! सांख्य, योग, पंचरात्र, वेदगळु मत्तु पाशुपत – ई ऎल्ल ज्ञानगळू ऒंदे. आदरॆ नाना अभिप्रायगळॆंदु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1409,6 +1678,11 @@ If, O son of Kuru's race the world had been full of such persons, that are full 
 All men would have betaken themselves to the accomplishment of acts without desire of fruit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सांख्यद वक्तारनु कपिल. अवनु परम ऋषियॆंदु हेळुत्तारॆ. पुरातन हिरण्यगर्भने योगद वेतारनु. बेरॆ यारू अल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सांख्यस्य वक्ता कपिलः परमर्षिः स उच्यते।  
@@ -1434,6 +1708,11 @@ All men would have betaken themselves to the accomplishment of acts without desi
 It was even in this way, O monarch, that, that foremost of regenerate persons, (viz., the illustrious Vyasa), my preceptor, fully conversant with all duties, discoursed unto king Yudhishthira the just on this religion of Devotion, in the presence of many Rishis and in the hearing of Krishna and Bhishma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अपांतरतमनन्नु वेदाचार्यनॆंदु हेळुत्तारॆ. कॆलवरु आ ऋषियन्नु प्राचीनगर्भ ऎंदू करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपान्तरतमाश्चैव वेदाचार्यः स उच्यते।  
@@ -1453,6 +1732,11 @@ It was even in this way, O monarch, that, that foremost of regenerate persons, (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन पुत्र उमापति भूतपति श्रीकंठ अव्यग्र शिवनु पाशुपत ज्ञानवन्नु नीडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1503,6 +1787,13 @@ Janamejaya said, "How can one that is fraught with the principle of change succe
 Vaisampayana said, "That which is the twenty-fifth (in the enumeration of topics as made in the Sankhya system) viz., when it becomes able to abstain entirely from acts, succeeds in attaining to the Purushottama which is exceedingly subtile, which is invested with the attribute of Sattwa (in its subtile form), and which is fraught with the essences symbolised by three letters of the alphabet (viz., A, U, and M). The Sankhya system, the Aranyaka-Veda, and the Pancharatra scriptures, are all one and the same and form parts of one whole. Even this is the religion of those that are devoted with their whole souls to Narayana, the religion that has Narayana for its essence. As waves of the ocean, rising from the ocean, rush away from it only to return to it in the end, even so diverse kinds of knowledge, springing from Narayana, return to Narayana in the end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपश्रेष्ठ! पंचरात्रवु संपूर्णवागि स्वयं भगवाननिगॆ तिळिदिदॆ. ई सर्व ज्ञानगळू अवनल्लिये इरुवुदु.
+
+विशांपते! ऎल्ल अनुभवगळू ज्ञानगळू प्रभु नारायणनल्लिये नॆलॆसिवॆ. अज्ञानांधकारदल्लिरुववरिगॆ इदु तिळिदिरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाञ्चरात्रस्य कृत्स्नस्य वेत्ता तु भगवान् स्वयम्।  
@@ -1524,6 +1815,13 @@ Vaisampayana said, "That which is the twenty-fifth (in the enumeration of topics
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ज्ञानिगळु निष्ठ नारायण ऋषियन्ने शास्त्रकर्तारनॆंदु हेळुत्तारॆ. अन्यरु यारू इल्ल ऎंदु हेळुत्तारॆ. [^bmr_12_337_337_5]
+
+[^bmr_12_337_337_5]: वचो मम (भारतदर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1554,6 +1852,11 @@ Vaisampayana said, "That which is the twenty-fifth (in the enumeration of topics
 <details><summary>Ganguli</summary>
 
 I have thus explained to thee, O son of Kuru's race, what the religion of Sattwa is.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्व विषयगळल्लि निःसंशयनागिरुववनल्लि नित्यवू हरियु वासिसुत्तानॆ. आदरॆ कुतर्कगळिंद संशयान्वितरादवर हृदयदल्लि माधवनु ऎंदू वासिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1587,6 +1890,11 @@ I have thus explained to thee, O son of Kuru's race, what the religion of Sattwa
 If thou beest competent for it, O Bharata, do thou practise that religion duly. Even thus did the highly-blessed Narada explain to my preceptor,--the Island-born Krishna--the eternal and immutable course, called Ekanta, (ending in One) followed by the Whites as also by the yellow-robed Yatis. Vyasa gratified with Dharma's son Yudhishthira, imparted this religion to king Yudhishthira the just who was possessed of great intelligence. Derived from my preceptor I have also communicated it to thee! O best of kings, this religion is for these reasons, exceedingly difficult of practice. Others, hearing it, become as much confounded as thou hast suffered thyself to be. It is Krishna who is the protector of the universe and its beguiler.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! पंचरात्रवन्नु तिळिदुकॊंड यारु यथाक्रमवागि एकांतभावदिंद हरियन्नु आराधिसुवरो अवरु हरियन्ने प्रवेशिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाञ्चरात्रविदो ये तु यथाक्रमपरा नृप।  
@@ -1618,6 +1926,11 @@ It is He who is the destroyer and the cause, O monarch." [^g12_12_349_6_n1] [^g1
 [^g12_12_349_6_n2]: Who are the Whites referred to in this place? The commentator explains that the word has reference to persons leading the domestic mode of life. Yatis wear robes that are coloured yellow or yellowish red. Households, however, use cloth that is white. The word may also mean the inhabitants of White Island.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! सांख्य, योग, पंचरात्र मत्तु पाशुपतगळॆंब ऎरडु सनातन शास्त्रगळु मत्तु वेदगळु इवॆल्लवू हागॆये इडी विश्ववू संपूर्णवागि नारायण स्वरूपवे ऎंदु सर्व ऋषिगळू हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सांख्यं च योगं च सनातने द्वे  
@@ -1642,6 +1955,11 @@ It is He who is the destroyer and the cause, O monarch." [^g12_12_349_6_n1] [^g1
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दिवि, अंतरिक्ष, भूमि मत्तु नीरु - ई ऎल्ल लोकगळल्लि याव शुभाशुभकर्मगळु नडॆयुत्तवॆयो अवॆल्लवू नारायण ऋषियिंदले नडॆयुत्तवॆ ऎन्नुवुदन्नु तिळियबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुभाशुभं कर्म समीरितं यत्  
@@ -1653,6 +1971,11 @@ It is He who is the destroyer and the cause, O monarch." [^g12_12_349_6_n1] [^g1
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 स्वर्ग, अन्तरिक्ष, भूतल और जल—इन सभी स्थानोंमें और सम्पूर्ण लोकोंमें जो कुछ भी शुभाशुभ कर्म होता बताया गया है, वह सब नारायणकी सत्तासे ही हो रहा है—ऐसा जानना चाहिये॥७४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि द्वैपायनोत्पत्ति ऎन्नुव मुन्नूरामूवत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

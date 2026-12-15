@@ -14,6 +14,11 @@ title_full = "180 भीष्म और परशुरामका घोर �
 
 भीष्म और परशुरामका घोर युद्ध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दिव्यास्त्रगळिंद होराडुवाग परशुरामनु भीष्मन बाणगळिगॆ सिलुकि मूर्छॆहोदुदु (1-23). ऎरडनॆय दिनद युद्ध समाप्ति (24-36).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "180 भीष्म और परशुरामका घोर �
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'After the battle had ceased, my charioteer, well-skilled in such operations, drew out from his own body, from the bodies of my steeds, and from my body as well, the arrows that struck there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “विशांपते! कुशलसम्मतनाद सूतनु तन्न, कुदुरॆगळ मत्तु नन्न देहगळिंद चुच्चिकॊंडिद्द बाणगळन्नु कित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 Next morning, when the sun rose, the battle commenced again, my horses having (a little while before) been bathed and allowed to roll on the ground and having had their thirst slaked and thereby re-invigorated.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभातदल्लि सूर्यनु उदयिसलु, कुदुरॆगळिगॆ स्नानमाडिसि, हुल्लिनल्लि हॊरळाडिसि, नीरु कुडिसि, आयासवन्नु कळॆदुकॊंडु युद्धक्कॆ हिंदिरुगिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्नातापवृत्तैस्तुरगैर्लब्धतोयैरविह्वलैः ।  
@@ -89,6 +104,11 @@ Next morning, when the sun rose, the battle commenced again, my horses having (a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रथद मेलॆ कुळितु कवचगळन्नु धरिसि मॊदले बंदिद्द नन्नन्नु नोडि प्रतापवान् रामनु सिद्धतॆगळन्नु माडिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा मां तूर्णमायान्तं दंशितं स्यन्दने स्थितम्।  
@@ -112,6 +132,11 @@ Next morning, when the sun rose, the battle commenced again, my horses having (a
 <details><summary>Ganguli</summary>
 
 And beholding me coming quickly to the encounter attired in a coat of mail and stationed on my car, the mighty Rama equipped his car with great care. And I myself also, beholding Rama coming towards me from desire of battle, placed aside my bow and quickly descended from my car.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग नानु समरकांक्षिणियागि बरुत्तिद्द रामनन्नु नोडि तक्षणवे श्रेष्ठ धनुस्सन्नु बदिगिट्टु रथदिंद कॆळगिळिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -139,6 +164,11 @@ And beholding me coming quickly to the encounter attired in a coat of mail and s
 Saluting Rama I re-ascended it, O Bharata, and desirous of giving battle, stood fearlessly before that son of Jamadagni.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अवनन्नु नमस्करिसि रथवन्नेरि युद्धमाडलोसुग भयविल्लदे जामदग्निय ऎदिरु निंतॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवाद्य तथैवाहं रथमारुह्य भारत।  
@@ -162,6 +192,11 @@ Saluting Rama I re-ascended it, O Bharata, and desirous of giving battle, stood 
 <details><summary>Ganguli</summary>
 
 I then overwhelmed him with a thick shower of arrows, and he too covered me with an arrowy shower in return. And filled with wrath.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवनु नन्नन्नु महा शरवर्षदिंद मुच्चिदनु. नानू कूड शरवर्षवन्नु सुरिसि अवनन्नु मुच्चिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -194,6 +229,11 @@ I then overwhelmed him with a thick shower of arrows, and he too covered me with
 Jamadagni's son once more shot at me a number of fierce shafts of great force and blazing mouths looking like veritable snakes!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! संक्रुद्ध जामदग्नियु पुनः बॆंकियन्नु कारुव सर्पगळंतिरुव पतत्रि बाणगळन्नु नन्न मेलॆ प्रयोगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संक्रुद्धो जामदग्न्यस्तु पुनरेव सुतेजितान्।  
@@ -217,6 +257,11 @@ Jamadagni's son once more shot at me a number of fierce shafts of great force an
 <details><summary>Ganguli</summary>
 
 And I too, O king, shooting sharp shafts by hundreds and thousands, repeatedly cut: off Rama's arrows in mid-air before they could come at me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! तक्षणवे नानु अवुगळन्नु नूरारु सहस्र हरित भल्लॆगळिंद अंतरिक्षदल्लिये पुनः पुनः तुंडरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -243,6 +288,11 @@ And I too, O king, shooting sharp shafts by hundreds and thousands, repeatedly c
 <details><summary>Ganguli</summary>
 
 Then the mighty son of Jamadagni began to hurl celestial weapons at me, all of which I repelled, desirous of achieving mightier feats, O thou of strong arms, with-my weapons. And loud was the din that then arose in the welkin all around.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग प्रतापवान् जामदग्नियु दिव्यास्त्रगळन्नु नन्न मेलॆ प्रयोगिसतॊडगिदनु. अवुगळन्नू नानु तडॆहिडिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -276,6 +326,13 @@ Then the mighty son of Jamadagni began to hurl celestial weapons at me, all of w
 <details><summary>Ganguli</summary>
 
 At that time, I hurled at Rama the weapon named Vayavya which Rama neutralised, O Bharata, by the weapon called Guhyaka.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! अस्त्रगळिंदले नन्न क्रियॆयु अधिकवागलु दिवियल्लि ऎल्लॆडॆयिंद महानादवुंटायितु.
+
+भारत! आग नानु वायुव्यास्त्रवन्नु जामदग्निय मेलॆ प्रयोगिसिदनु. गुह्यकास्त्रदिंद रामनु अदन्नु तुंडरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -312,6 +369,11 @@ At that time, I hurled at Rama the weapon named Vayavya which Rama neutralised, 
 Then I applied, with proper mantras, the weapon called Agneya but the lord Rama neutralised that weapon of mine by one (of his) called Varuna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग नानु आग्नेयास्त्रवन्नु अनुमंत्रिसि प्रयोगिसलु नन्न विभु रामनु अदन्नु वारुणदिंद तडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहमस्त्रमाग्नेयमनुमन्त्र्य प्रयुक्तवान् ।  
@@ -335,6 +397,11 @@ Then I applied, with proper mantras, the weapon called Agneya but the lord Rama 
 <details><summary>Ganguli</summary>
 
 And it was in this way that I neutralised the celestial weapons of Rama, and that chastiser of foes, Rama also, endued with great energy and acquainted with celestial weapons, neutralised the weapons shot by me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नानु रामन दिव्यास्त्रगळन्नु तडॆगट्टलु तेजस्वि दिव्यास्त्रविदु अरिंदम रामनू कूड नन्नवन्नु तडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -362,6 +429,11 @@ And it was in this way that I neutralised the celestial weapons of Rama, and tha
 Then, O monarch, that best of Brahmanas, the mighty son of Jamadagni, filled with wrath, suddenly wheeling to my right, pierced me in the breast.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजन्! आ द्विजोत्तम जामदग्न्य महाबल रामनु संक्रुद्धनागि नन्न बलदियल्लि बंदु ऎदॆयन्नु चुच्चिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मां सव्यतो राजन् रामः कुर्वन् द्विजोत्तमः।  
@@ -385,6 +457,11 @@ Then, O monarch, that best of Brahmanas, the mighty son of Jamadagni, filled wit
 <details><summary>Ganguli</summary>
 
 At this, O best of the Bharatas, I swooned on my best of cars. And beholding me, reft of consciousness, my charioteer quickly bore me away from the field.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! आग नानु नोविनिंद बळलि आ उत्तम रथदल्लिये ऒरगिदॆनु. भरतश्रेष्ठ! ऎदॆयल्लि रामबाणपीडितनागि नोविनल्लिद्द नन्नन्नु मत्तु रथवन्नु सूतनु युद्धदिंद दूर करॆदॊय्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -414,6 +491,11 @@ At this, O best of the Bharatas, I swooned on my best of cars. And beholding me,
 And seeing me afflicted and pierced with Rama's weapons and borne away drooping and in a swoon, all the followers of Rama, including Akritavrana and others and the princess of Kasi, filled with joy, O Bharata, began to shout aloud!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग नानु अचेतसनागि ऒय्यल्पडुत्तिद्दुदन्नु नोडिद अकृतव्रण मत्तु काशिकन्यॆये मॊदलाद रामन अनुचररॆल्लरू संतोषगॊंडु कूगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ग्लायन्तं भरतश्रेष्ठ रामबाणप्रपीडितम् ।  
@@ -435,6 +517,11 @@ And seeing me afflicted and pierced with Rama's weapons and borne away drooping 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग ननगॆ ऎच्चर बंदु सूतनिगॆ हेळिदॆनु: “सूत! रामनिरुवल्लिगॆ करॆदुकॊंडु होगु! वेदनॆयु कळॆदु नानु सिद्धनागिद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -459,6 +546,11 @@ And seeing me afflicted and pierced with Rama's weapons and borne away drooping 
 <details><summary>Ganguli</summary>
 
 Regaining consciousness then, I addressed my charioteer, saying,--Go where Rama stayeth!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग कौरव्य! सूतनु नन्नन्नु गाळियंतॆ होगबल्ल परम शोभित कुदुरॆगळिंद रणक्कॆ करॆदॊय्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -488,6 +580,11 @@ My pains have left me, and I am ready for battle!--Thus instructed, my chariotee
 And approaching Rama then, O thou of Kuru's race, and filled with wrath, from desire of vanquishing his angry self, I overwhelmed him with an arrowy shower!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव! आग नानु रामनन्नु सेरि सिट्टिनिंद आ सिट्टागुववनन्नु गॆल्ललु बयसि अवनन्नु बाणजालगळिंद मुच्चिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं राममासाद्य बाणवर्षैश्च कौरव।  
@@ -511,6 +608,11 @@ And approaching Rama then, O thou of Kuru's race, and filled with wrath, from de
 <details><summary>Ganguli</summary>
 
 But Rama, shooting three for every single of mine, cut into fragments every one of my straight-going arrows in mid air before any of them could reach him!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ रामनु नन्न प्रतियॊंदक्कू मूरु बाणगळन्नु बिट्टु, नन्नवु अवनन्नु तलुपुव मॊदले कत्तरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -538,6 +640,11 @@ But Rama, shooting three for every single of mine, cut into fragments every one 
 And beholding those well-furnished arrows of mine by hundreds and thousands, each cut off in twain by Rama's arrows, all the followers of Rama were filled with joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महाहवदल्लि नन्न सुसंशित नूरारु बाणगळन्नु रामन बाणगळु ऎरडागि तुंडरिसलु अवरॆल्लरू संतोषगॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते सूदिताः सर्वे मम बाणाः सुसंशिताः।  
@@ -561,6 +668,11 @@ And beholding those well-furnished arrows of mine by hundreds and thousands, eac
 <details><summary>Ganguli</summary>
 
 Impelled then by the desire of slaying him, I shot at Rama, the son of Jamadagni, a good-looking arrow of blazing effulgence with Death's self sitting at its head.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग नानु जामदग्नि रामनन्नु कॊल्लबेकॆंदु बयसि उरियुत्तिरुव प्रभॆयुळ्ळ, मृत्युवन्नु कूडिरुव शरवन्नु प्रयोगिसिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -588,6 +700,11 @@ Impelled then by the desire of slaying him, I shot at Rama, the son of Jamadagni
 Struck very forcibly therewith and succumbing to its impetus, Rama fell into a swoon and dropped down on the ground.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ बाणदिंद गाढवागि हॊडॆततिंदु रामनु तक्षणवे मूर्छॆगॊंडु नॆलद मेलॆ बिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन त्वभिहतो गाढं बाणवेगवशं गतः।  
@@ -611,6 +728,11 @@ Struck very forcibly therewith and succumbing to its impetus, Rama fell into a s
 <details><summary>Ganguli</summary>
 
 And when Rama thus dropped on the ground, exclamations of Oh and Alas arose on all sides, and the whole universe, O Bharata, was filled with confusion and alarm, such as may be witnessed if the sun himself were ever to fall down from the firmament!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग रामनु नॆलद मेलॆ मलगिरलु ऎल्लरू हाहाकार माडिदरु. भारत! सूर्यने कॆळगॆ बिद्दनो ऎन्नुवंतॆ जगत्तु संविग्नगॊंडितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -640,6 +762,13 @@ And when Rama thus dropped on the ground, exclamations of Oh and Alas arose on a
 Then all those ascetics together with the princess of Kasi, quietly proceeded, O son of Kuru's race, with great anxiety towards Rama. And embracing him, O Kaurava, they began to comfort him softly with the touch of their hands, rendered cold by contact with water, and with assurances of victory.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग सुसंविग्नराद ऎल्ल तपोधरनू काश्यॆयॊंदिगॆ तक्षणवे भृगुनंदननल्लिगॆ धाविसिदरु.
+
+कौरव! अवनन्नु मॆल्लगॆ तब्बिकॊंडु, कैगळिंद तण्णीरन्नु चुमुकिसि जय आशीर्वचनगळिंद आश्वासनॆयन्नित्तरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत एनं समुद्विग्नाः सर्व एवाभिदुद्रुवुः।  
@@ -661,6 +790,11 @@ Then all those ascetics together with the princess of Kasi, quietly proceeded, O
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग विह्वलनाद रामनु मेलॆद्दु धनुस्सिगॆ बाणवन्नु हूडि “भीष्म! निल्लु! निन्नन्नु कॊल्लुत्तेनॆ!” ऎंदु हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -689,6 +823,11 @@ Thus comforted, Rama rose up and fixing an arrow to his bow he addressed me in a
 And let off by him, that arrow quickly pierced my left side in that fierce encounter. And struck therewith, I began to tremble like a tree shaken by the tempest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाहवदल्लि बिट्ट आ बाणवु नन्न ऎडबदिगॆ बंदु पॆट्टुतिंद मरदंतॆ नन्नन्नु चॆन्नागि गायगॊळिसि संविग्ननन्नागिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मुक्तो न्यपतत् तूर्णं सव्ये पार्श्वे महाहवे।  
@@ -714,6 +853,11 @@ And let off by him, that arrow quickly pierced my left side in that fierce encou
 Slaying my horses then in terrific combat, Rama, fighting with great coolness, covered me with swarms of winged arrows, shot with remarkable lightness of hand. At this, O mighty-armed one, I also began to shoot arrows with great lightness of hand for obstructing Rama's arrowy shower.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! महाहवॆयल्लि शीघ्रास्त्रदिंद नन्न कुदुरॆगळन्नु कॊंदु लोमवाहि बाणगळन्नु नन्न मेलॆ प्रयोगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हत्वा हयांस्ततो रामः शीघ्रास्त्रेण महाहवे।  
@@ -734,6 +878,11 @@ Slaying my horses then in terrific combat, Rama, fighting with great coolness, c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहु! आग नानू कूड समरदल्लि तडॆयलसाध्यवाद श्रीघ्रास्त्रवन्नु प्रयोगिसलु आ शरगळु मध्यदल्लिये निंतुकॊंडवु. नन्न मत्तु रामन बाणगळु आकाशवन्नु ऎल्लॆडॆयल्लियू आवृतगॊंडवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -767,6 +916,11 @@ Slaying my horses then in terrific combat, Rama, fighting with great coolness, c
 Then those arrows shot by myself and Rama covering the welkin all around, stayed even there (without failing down). And, thereupon, enveloped by clouds of arrows the very sun could not shed its rays through them. And the very wind, obstructed by those clouds, seemed to be unable to pass through them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शरजालदिंद समावृतनाद सूर्यनु सुडलिल्ल. मोडगळो ऎन्नुवंतिरुव अवुगळ मूलक गाळियु सुळिदाडि शब्धवन्नुंटु माडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न स्म सूर्यः प्रतपति शरजालसमावृतः ॥ ३२ ॥  
@@ -792,6 +946,11 @@ Then those arrows shot by myself and Rama covering the welkin all around, stayed
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग गाळियिंदाद घर्षणॆ मत्तु सूर्यन किरणगळु सेरि अल्लि प्राकृतिकवागिये बॆंकि ऎद्दितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -824,6 +983,11 @@ Then those arrows shot by myself and Rama covering the welkin all around, stayed
 Then, in consequence of the obstructed motion of the wind, the rays of the sun, and the clash of the arrows against one another, a conflagration was caused in the welkin. And then those arrows blazed forth in consequence of the fire generated by themselves, and fell on the earth, consumed into ashes!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! तम्मल्लिये उंटाद बॆंकियिंद सुट्टु आ बाणगळॆल्लवू उरिदु भस्मीभूतवागि भूमिय मेलॆ बिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते शराः स्वसमुत्थेन प्रदीप्ताश्चित्रभानुना ॥ ३४ ॥  
@@ -854,6 +1018,11 @@ Then, in consequence of the obstructed motion of the wind, the rays of the sun, 
 <details><summary>Ganguli</summary>
 
 Then Rama, O Kaurava, filled with rage, covered me with hundreds and thousands and hundreds of thousands and hundreds of millions arrows!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव! नृपते! संक्रुद्धनागि रामनु नन्न मेलॆ नूरुगट्टलॆ, साविरगट्टलॆ, कोटिगट्टलॆ, हत्तु साविर, नूरुकोटिगट्टलॆ बाणगळन्नु प्रयोगिसलु नानु रणदल्लि नागगळंथह शरगळिंद अवुगळन्नु कत्तरिसि सर्पगळंतॆ अवुगळन्नु भूमिय मेलॆ बीळिसिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -917,6 +1086,11 @@ And it was thus, O best of the Bharatas, that combat took place.
 When, however, the shades of evening approached, my preceptor withdrew from the fight.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! हीगॆ आगिन आ युद्धवु नडॆयितु. संध्याकालवु कळॆयलु नन्न गुरुवु युद्धदिंद हिंदॆसरिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तदभवद् युद्धं तदा भरतसत्तम।  
@@ -926,6 +1100,11 @@ When, however, the shades of evening approached, my preceptor withdrew from the 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतभूषण! इस प्रकार वह युद्ध चलता रहा। संध्याकाल बीतनेपर मेरे गुरु रणभूमिसे हट गये॥३८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि अंबोऽपाख्यान पर्वदल्लि रामभीष्मयुद्धदल्लि नूराऎंभत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

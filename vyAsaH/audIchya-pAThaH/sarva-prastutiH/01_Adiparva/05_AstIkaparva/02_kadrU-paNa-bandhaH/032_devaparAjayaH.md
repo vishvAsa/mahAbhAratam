@@ -18,6 +18,11 @@ title_full = "032 गरुडका देवताओंके साथ य�
 
 गरुडका देवताओंके साथ युद्ध और देवताओंकी पराजय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गरुडनु युद्धदल्लि देवतॆगळन्नु सोलिसिदुदु (1-20). बॆंकिय भिरुगाळियन्नु ऎब्बिसिदुदु (21-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,13 @@ title_full = "032 गरुडका देवताओंके साथ य�
 (Astika Parva continued)
 
 "Sauti said, 'O foremost of Brahmanas, the gods having prepared for battle in that way, Garuda, the king of birds, soon came upon those wise ones. And the gods beholding him of excessive strength began to quake with fear, and strike one another with all their weapons. And amongst those that guarded the Soma was Brahmana (the celestial architect), of measureless might, effulgent as the electric fire and of great energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “द्विजश्रेष्ठ! देवतॆगळॆल्लरू युद्धक्कॆ सिद्धरागि निंतिरुवाग पक्षिराज गुरुत्मंतनु अवर बळि तलुपिदनु.
+
+आ अतिबलनन्नु कंडु देवतॆगळु भयदिंद तत्तरिसुत्ता अवरॆल्लर आयुधगळिंद परस्पररल्लिये हॊडॆदाडलु प्रारंभिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +82,11 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सोमद परिरक्षकरल्लि अमेयात्म, विद्युदग्निसमप्रभ, सुमहावीर्य भौवननू इद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -106,6 +123,11 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 And after a terrific encounter lasting only a moment, managed by the lord of birds with his talons, beak, and wings, he lay as dead on the fields.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु ऒंदे क्षण युद्ध माडि पतगेंद्रन रॆक्कॆ, कॊक्कु मत्तु पंजुगळिगॆ सिलुकि रणभूमियल्लि मडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेन पतगेन्द्रेण पक्षतुण्डनखक्षतः।  
@@ -136,6 +158,11 @@ And after a terrific encounter lasting only a moment, managed by the lord of bir
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ खेचरनु तन्न विस्तार रॆक्कॆगळिंद अतिदॊड्ड धूळिन भिरुगाळियन्ने ऎब्बिसि मूरू लोकगळन्नु अंधकारदल्लि मुळुगिसि, देवतॆगळन्नु उद्विग्नगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रजश्चोद्‌धूय सुमहत् पक्षवातेन खेचरः।  
@@ -161,6 +188,11 @@ And after a terrific encounter lasting only a moment, managed by the lord of bir
 And the ranger of the skies making the worlds dark with the dust raised by the hurricane of his wings, overwhelmed the celestials with it. And the latter, overwhelmed with that dust, swooned away.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धूळिनिंद आवरिसल्पट्टु देवतॆगळु मूर्छॆ हॊंदिदरु. अमृतवन्नु कायलु निंतवरु आ धूळिनल्लि अवनन्नु नोडलु असमर्थरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनावकीर्णा रजसा देवा मोहमुपागमन्।  
@@ -184,6 +216,11 @@ And the ranger of the skies making the worlds dark with the dust raised by the h
 <details><summary>Ganguli</summary>
 
 And the immortals who guarded the amrita, blinded by that dust, could no longer see Garuda. Even thus did Garuda agitate the region of the heavens. And even thus he mangled the gods with the wounds inflicted by his wings and beak.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ गरुडनु तन्न रॆक्कॆ कॊक्कुगळ प्रहारदिंद मूरुलोकगळ पालकराद देवतॆगळन्नु मुद्दॆ माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -221,6 +258,11 @@ And the immortals who guarded the amrita, blinded by that dust, could no longer 
 "Then the god of a thousand eyes commanded Vayu (the god of wind), saying, 'Dispel thou this shower of dust soon. O Maruta, this is indeed, thy task.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग देव सहस्राक्षनु गाबरियिंद वायुविगॆ आज्ञॆयन्नित्तनु: “मारुत! ई धूळिन मळॆयन्नु निल्लिसुवुदु निन्न कॆलस!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो देवः सहस्राक्षस्तूर्णं वायुमचोदयत्।  
@@ -244,6 +286,11 @@ And the immortals who guarded the amrita, blinded by that dust, could no longer 
 <details><summary>Ganguli</summary>
 
 Then the mighty Vayu soon drove away that dust.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बलशालि वायुवु आ धूळिन मळॆयन्नु होगलाडिसिदनु. कत्तलॆयु नाशवादाग देवतॆगळु पक्षिय मेलॆरगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -271,6 +318,11 @@ Then the mighty Vayu soon drove away that dust.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति सुरगणगळ हॊडॆतक्कॆ सिलुकिद आ बलवान् पक्षियु सर्वभूतगळिगू भयवन्नुंटुमाडुव महामेघदंतॆ गर्जिसिदनु. महावीर्य पक्षिराजनु तन्न रॆक्कॆगळन्नेरि हारिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ननादोच्चैः स बलवान् महामेघ इवाम्बरे।  
@@ -292,6 +344,11 @@ Then the mighty Vayu soon drove away that dust.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मेलॆ हारिद अवनु अंतरिक्षदल्लि देवतॆगळ मेलॆ निंतनु. आग वासवनू सेरि ऎल्ल देवतॆगळू अवन मेलॆ नाना शस्त्रगळिंद, पट्टिश, परिघ, शूल, गदॆ, प्रज्वलिसुत्तिरुव बाणगळु मत्तु आदित्यरूपी चक्रगळिंद प्रहारमाडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +401,11 @@ Then the mighty Vayu soon drove away that dust.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ऒंदेसमनॆ नाना शस्त्रगळ प्रहारक्कॊळगादरू सरिसाटियागि युद्ध माडुत्तिद्द पक्षिराजनु स्वल्पवू आयासगॊळ्ळलिल्ल. आकाशदल्लि उरियुत्तिद्द प्रतापवान् वैनतेयनु सुररॆल्लरन्नू तन्न रॆक्कॆ मत्तु छातिगळिंद धाळिमाडि ऎल्ल कडॆगू ओडिहोगुवंतॆ माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुर्वन् सुतुमुलं युद्धं पक्षिराण्न व्यकम्पत।  
@@ -382,6 +444,11 @@ Then the mighty Vayu soon drove away that dust.
 And when the darkness had disappeared, the celestials attacked Garuda. And as he of great might was attacked by the gods, he began to roar aloud, like the great cloud that appeareth in the sky at the end of the Yuga, frightening every creature. And that king of birds, of great energy, that slayer of hostile heroes, then rose on his wings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गरुडन हॊडॆतक्कॆ सिलुकिद देवतॆगळु सोतु पलायन माडतॊडगिदरु. अवन उगुरु पंजगळिंद पॆट्टु तिंदवर देहगळिंद बहळष्टु रक्तवु सोरतॊडगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते विक्षिप्तास्ततो देवा दुद्रुवुर्गरुडार्दिताः।  
@@ -405,6 +472,11 @@ And when the darkness had disappeared, the celestials attacked Garuda. And as he
 <details><summary>Ganguli</summary>
 
 All the wise ones (the celestials) with Indra amongst them armed with double-edged broad swords, iron maces furnished with sharp spikes, pointed lances, maces, bright arrows, and many a discus of the form of the sun, saw him over head. And the king of birds, attacked them on all sides with showers of various weapons and fought exceedingly hard without wavering for a moment. And the son of Vinata, of great prowess blazing in the sky, attacked the gods on all sides with his wings and breast. And blood began to flow copiously from the bodies of the gods mangled by the talons and the beak of Garuda. Overcome by the lord of birds, the Sadhyas with the Gandharvas fled eastwards, the Vasus with the Rudras towards the south, the Adityas towards the west, and the twin Aswins towards the north.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पतगेंद्रन हॊडॆत तिंद साध्यरु मत्तु गंधर्वरु पूर्वदिक्किगॆ पलायन गैदरु. वसुगळु मत्तु रुद्ररु दक्षिणद कडॆ ओडिदरु. आदित्यरु पश्चिमक्कॆ, नासत्यरु उत्तरक्कॆ, युद्धदल्लि तॊडगिरुव महोजसनन्नु पुनः पुनः तिरुगि नोडुत्ता पलायनगैदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -465,6 +537,11 @@ Gifted with great energy, they retreated fighting, looking back every moment on 
 "And Garuda had encounters with the Yakshas, Aswakranda of great courage, Rainuka, the bold Krathanaka, Tapana, Uluka, Swasanaka, Nimesha, Praruja, and Pulina.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति खेचर पक्षियु वीर अश्वक्रंद मत्तु रेणुक, शूर क्रथन मत्तु तपन, उलूक, अश्वसन, निमिष, प्ररुज, प्रलिन, मुंतादवरॊंदिगॆ युद्ध माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वक्रन्देन वीरेण रेणुकेन च पक्षिराट्।  
@@ -502,6 +579,11 @@ Gifted with great energy, they retreated fighting, looking back every moment on 
 And the son of Vinata mangled them with his wings, talons, and beak, like Siva himself, that chastiser of enemies, and the holder of Pinaka in rage at the end of the Yuga. And those Yakshas of great might and courage, mangled all over by that ranger of the skies, looked like masses of black clouds dropping thick showers of blood.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महाबल विनतसुतनु युगांतकालदल्लि संकृद्ध पिनाकिय हागॆ तन्न रॆक्कॆ, उगुरु मत्तु पंजगळ तुदियिंद गायगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् पक्षनखतुण्डाग्रैरभिनद् विनतासुतः ।  
@@ -533,6 +615,11 @@ And the son of Vinata mangled them with his wings, talons, and beak, like Siva h
 "And Garuda, depriving them of life, and then went to where the amrita was. And he saw that it was surrounded on all sides by fire. And the terrible flames of that fire covered the entire sky. And moved by violent winds, they seemed bent on burning the Sun himself. The illustrious Garuda then assumed ninety times ninety mouths and quickly drinking the waters of many rivers with those mouths and returning with great speed, that chastiser of enemies, having wings for his vehicle extinguished that fire with that water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महावीर्य महोत्साही देवतॆगळु अवनिंद हॊडॆत तिंदु रक्तद मळॆ सुरिसुत्तिरुव कप्पु मोडगळंतॆ कंडुबंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाबला महोत्साहास्तेन ते बहुधा क्षताः।  
@@ -556,6 +643,11 @@ And the son of Vinata mangled them with his wings, talons, and beak, like Siva h
 <details><summary>Ganguli</summary>
 
 And extinguishing that fire, he assumed a very small form, desirous of entering into (the place where the Soma was).'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति सर्व देवतॆगळन्नु निर्जीवरन्नागि माडि आ पतगश्रेष्ठनु अमृतद कडॆ मुंदुवरॆदनु. अदर ऎल्ल कडॆयिंदलू अग्नियु आवरिसिरुवुदन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -588,6 +680,11 @@ And extinguishing that fire, he assumed a very small form, desirous of entering 
 So ends the thirty-second section in the Astika Parva of the Adi Parva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ बॆंकिय महाज्वालॆगळु इडी आकाशवन्ने आवरिसुवंतिद्दवु मत्तु घोर भिरुगाळियिंद तत्तरिसुत्ता अवु सूर्यनन्ने सुडुत्तिवॆयो ऎंबंतॆ तोरुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आवृण्वानं महाज्वालमर्चिर्भिः सर्वतोऽम्बरम् ।  
@@ -614,6 +711,11 @@ So ends the thirty-second section in the Astika Parva of the Adi Parva.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग महात्म गरुडनु ऎंभत्तॊंदु मुखगळन्नु धरिसि आ बायिगळिंद हलवारु नदिगळन्नु कुडिदु तन्न रॆक्कॆगळ रथवन्नेरि सुशीघ्रवागि मरळि बंदु उरियुत्तिरुव अग्नियल्लि आ नदिगळन्नु सुरुविदनु. बॆंकियन्नु आरिसिद तक्षणवे अल्प रूपवन्नु ताळि अमृतवन्निट्टिद्द स्थळवन्नु प्रवेशिसलु सिद्धनादनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो नवत्या नवतीर्मुखानां  
@@ -629,6 +731,11 @@ So ends the thirty-second section in the Astika Parva of the Adi Parva.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब वेगशाली महात्मा गरुडने अपने शरीरमें आठ हजार एक सौ मुख प्रकट करके उनके द्वारा नदियोंका जल पी लिया और पुनः बड़े वेगसे शीघ्रतापूर्वक वहाँ आकर उस जलती हुई आगपर वह सब जल उड़ेल दिया। इस प्रकार शत्रुओंको ताप देनेवाले पक्षवाहन गरुडने नदियोंके जलसे उस आगको बुझाकर अमृतके पास पहुँचनेकी इच्छासे एक दूसरा बहुत छोटा रूप धारण कर लिया॥२४-२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद आदिपर्वदल्लि आस्तीकपर्वदल्लि सौपर्णदल्लि इप्पत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

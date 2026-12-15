@@ -14,6 +14,11 @@ title_full = "173 राजधर्मा और गौतमका पुन�
 
 राजधर्मा और गौतमका पुनः जीवित होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राजधर्म मत्तु गौतमरु पुनः जीवितरागुवुदु (1-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "173 राजधर्मा और गौतमका पुन�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'The Rakshasa king then caused a funeral pyre to be made for that prince of cranes and adorned it with jewels and gems, and perfumes, and costly robes. Setting fire to it with the body of that prince of birds, the mighty chief of the Rakshasas caused the obsequial rites of his friend to be performed according to the ordinance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अनंतर विरूपाक्षनु बकराजनिगॆ ऒंदु चितॆयन्नु सिद्धगॊळिसिदनु. अदन्नु अनेक रत्नगळिंद, सुगंधित चंदनगळिंद मत्तु वस्त्रगळिंद अलंकरिसलागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृपते! अदर मेलॆ बकराजनन्निट्टु चितॆयन्नु प्रज्वलिसि प्रतापवान् राक्षसेंद्रनु विधिवत्तागि अवन प्रेतकार्यगळन्नु नडॆसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -90,6 +105,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 At that time, the auspicious goddess Surabhi, the daughter of Daksha, appeared in the sky above the place where the pyre had been set up. Her breasts were full of milk.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ समयदल्लि दिव्य धेनु दक्षकन्यॆ सुरभियु अल्लिगॆ बंदु आकाशदल्लि नेरवागि चितॆय मेलॆ निंतुकॊंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् काले च सुरभिर्देवी दाक्षायणी शुभा।  
@@ -113,6 +133,11 @@ At that time, the auspicious goddess Surabhi, the daughter of Daksha, appeared i
 <details><summary>Ganguli</summary>
 
 From her mouth, O sinless monarch, froth mixed with milk fell upon the funeral pyre of Rajadharman. At this, the prince of cranes became revived.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळ मुखदिंद बिद्द धूममिश्रित हालिन नॊरॆयु कॆळगॆ बिद्दु राजधर्मन चितॆय मेलॆ बिद्दितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -140,6 +165,11 @@ From her mouth, O sinless monarch, froth mixed with milk fell upon the funeral p
 Rising up, he approached his friend Virupaksha, the king of the Rakshasas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! अदरिंद आग बकराजनु जीवितगॊंडु मेलॆद्दनु मत्तु विरूपाक्षनन्नु कूडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः संजीवितस्तेन बकराजस्तदानघ ।  
@@ -163,6 +193,11 @@ Rising up, he approached his friend Virupaksha, the king of the Rakshasas.
 <details><summary>Ganguli</summary>
 
 At this time, the chief of the celestials himself came to the city of Virupaksha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग देवराज इंद्रनु विरूपाक्षन पुरक्कॆ बंदनु मत्तु विरूपाक्षनिगॆ हेळिदनु: “अदृष्टवशात् निन्निंदागि बकराजनु जीवितनादनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -196,6 +231,11 @@ At this time, the chief of the celestials himself came to the city of Virupaksha
 Addressing the Rakshasa king, Indra said, 'By good luck, thou hast revived the prince of cranes.' The chief of the deities further recited to Virupaksha the old story of the curse denounced by the Grandsire upon that best of birds named Rajadharman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु आग विरूपाक्षनिगॆ हिंदॆ राजधर्मनिगॆ ब्रह्मनित्तिद्द शापद घटनॆयन्नु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रावयामास चेन्द्रस्तं विरूपाक्षं पुरातनम्।  
@@ -215,6 +255,11 @@ Addressing the Rakshasa king, Indra said, 'By good luck, thou hast revived the p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ऒम्मॆ बकराजनु ब्रह्मसभॆयल्लि उपस्थितनागिरलिल्ल. आग पितामहनु रोषदिंद बकेंद्रनिगॆ हीगॆ हेळिद्दनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -241,6 +286,11 @@ Addressing the Rakshasa king, Indra said, 'By good luck, thou hast revived the p
 Addressing; the king he said, 'Once on a time, O monarch, this prince of cranes absented himself from the region of Brahman (when his presence was expected).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“आ मूर्ख बकाधमनु नन्न सभॆगॆ बरलिल्ल. आदुदरिंद शीघ्रवे आ दुष्टात्मनिगॆ वधॆय कष्टवन्नु अनुभविसबेकागुत्तदॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मान्मूढो मम सभां नागतोऽसौ बकाधमः।  
@@ -260,6 +310,11 @@ Addressing; the king he said, 'Once on a time, O monarch, this prince of cranes 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन आ मातिनंतॆये गौतमनु अवनन्नु वधिसिदनु मत्तु ब्रह्मनु पुनः अमृतवन्नु सिंपडिसि राजधर्मनिगॆ जीवदानवन्नु नीडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +340,11 @@ Addressing; the king he said, 'Once on a time, O monarch, this prince of cranes 
 <details><summary>Ganguli</summary>
 
 In wrath the Grandsire said unto this prince of birds, 'Since this vile crane hath not presented himself today in my assembly, therefore, that wicked-souled one shall not soon die (so as to be able to leave the earth).' In consequence of these words of the Grandsire, the prince of cranes, though slain by Gautama, has come back to life, through the virtue of the nectar with which his body was drenched.' After Indra had become silent, Rajadharman, having bowed unto the chief of the celestials, said 'O first of gods, if thy heart be inclined towards me for grace, then let my dear friend Gautama be restored to life!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग राजधर्मनु पुरंदरनन्नु नमस्करिसि हेळिदनु: “पुरंदर! नन्नमेलॆ अनुग्रहवन्नु माडुव बुद्धियिद्दरॆ नन्न प्रीतिय सख गौतमनु जीविसलि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -319,6 +379,11 @@ In wrath the Grandsire said unto this prince of birds, 'Since this vile crane ha
 Hearing these words of his, Vasava, O foremost of men, sprinkled nectar over the Brahmana Gautama and restored him to life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! अवन मातन्नु तिळिद वासवनु गौतमनन्नु पुनः जीवगॊळिसि सखनिगित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य वाक्यं समादाय वासवः पुरुषर्षभ ॥ १२ ॥  
@@ -348,6 +413,11 @@ Hearing these words of his, Vasava, O foremost of men, sprinkled nectar over the
 <details><summary>Ganguli</summary>
 
 The prince of cranes, approaching his friend Gautama, who still bore on his shoulders the load of gold (that he had got from the king of the Rakshasas) embraced him and felt great joy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! पात्रॆगळु मत्तु सुवर्ण मॊदलाद ऎल्ल सामाग्रिसहित प्रिय सुहृद गौतमनन्नु पडॆद बकराजनु अत्यंत प्रेमदिंद अवनन्नु हृदयपूर्वकवागि आलंगिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -381,6 +451,11 @@ The prince of cranes, approaching his friend Gautama, who still bore on his shou
 Rajadharman, that prince of cranes, dismissing Gautama of sinful deeds, together with his wealth, returned to his own abode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग बकराज राजधर्मनु आ पापचारियन्नु धनसहित बीळ्कॊट्टु तन्न मनॆयन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तं पापकर्माणं राजधर्मा बकाधिपः ॥ १४ ॥  
@@ -406,6 +481,11 @@ Rajadharman, that prince of cranes, dismissing Gautama of sinful deeds, together
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर बकनु यथोचितवागि ब्रह्मसदनक्कॆ होदनु. ब्रह्मनू कूड आ महात्मन अतिथिसत्कारवन्नु नडॆसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -436,6 +516,11 @@ Rajadharman, that prince of cranes, dismissing Gautama of sinful deeds, together
 <details><summary>Ganguli</summary>
 
 At the due hour he repaired (the next day) to the Grandsire's region. The latter honoured the high-souled bird with such attentions as are shown to a guest. Gautama also, returning to his home in the village of the hunters, begot many sinful children upon his Sudra wife.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गौतमनू कूड शबरालयक्कॆ होगि पुनः अल्लिये वासिसतॊडगिदनु. अल्लि अवनु शूद्रकन्यॆयल्लिये पापचारी पुत्ररन्नु हुट्टिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -471,6 +556,11 @@ At the due hour he repaired (the next day) to the Grandsire's region. The latter
 A heavy curse was denounced upon him by the gods to the effect that having begotten, within a few years, upon the body of his remarried wife many children that ungrateful sinner should sink into a terrible hell for many years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग सुरगणगळु गौतमनिगॆ महा शापवन्नित्तरु: “इवनु कृतघ्ननु. इतर पतिगळन्नु स्वीकरिसुव शूद्रकन्यॆय हॊट्टॆयल्लि अनेक समयदवरॆगॆ पुत्ररन्नु हुट्टिसुत्तिद्दानॆ. ई पापद कारणदिंद इवनु नरकदल्लि बीळुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शापश्च सुमहांस्तस्य दत्तः सुरगणैस्तदा।  
@@ -504,6 +594,11 @@ A heavy curse was denounced upon him by the gods to the effect that having begot
 All this, O Bharata, was recited to me formerly by Narada. Recollecting the incidents of this grave story, O bull of Bharata's race, I have recited to thee all its details duly. Whence can an ungrateful person derive fame? Where is his place? Whence can he have happiness? An ungrateful person does not deserve to be trusted. One that is ungrateful can never escape. No person should injure a friend. He that injures a friend sinks into terrible and everlasting hell. Every one should be grateful and every one should seek to benefit his friends. Everything may be obtained from a friend. Honours may be obtained from friends. In consequence of friends one may enjoy various objects of enjoyment. Through the exertions of friends, one may escape from various kinds of danger and distress.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! इवॆल्लवन्नू हिंदॆ ननगॆ नारदनु हेळिदनु. पुरुषर्षभ! ई सुमहदाख्यानवन्नु नॆनपिसिकॊंडु निनगॆ यथावत्तागि सर्ववन्नू हेळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् प्राह पुरा सर्वं नारदो मम भारत ॥ १८ ॥  
@@ -533,6 +628,11 @@ All this, O Bharata, was recited to me formerly by Narada. Recollecting the inci
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कृतघ्ननिगॆ ऎल्लिय यशस्सु? अवनिगॆ हेगॆ स्थान सुखगळु दॊरॆयुत्तवॆ? कृतघ्ननु विश्वासक्कॆ योग्यनागुवुदिल्ल. कृतघ्नन उद्धारक्कागि शास्त्रगळल्लियू याव प्रायश्चित्तगळू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुतः कृतघ्नस्य यशः कुतः स्थानं कुतः सुखम्।  
@@ -556,6 +656,11 @@ All this, O Bharata, was recited to me formerly by Narada. Recollecting the inci
 <details><summary>Ganguli</summary>
 
 He that is wise would honour his friend with his best attentions. An ungrateful, shameless, and sinful wight should be shunned by those that are wise.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषनु विशेषवागि मित्रद्रोहवन्नु माडबारदु. मित्रद्रोहियु अनंतकालद वरॆगॆ घोर नरकदल्लि बीळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -603,6 +708,15 @@ He that is wise would honour his friend with his best attentions. An ungrateful,
 One that injures his friends is a wretch of his race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! सदा कृतज्ञनागिरबेकु. मित्रन इच्छॆयन्निरिसिकॊंडिरबेकु. एकॆंदरॆ मित्रनिंद सर्ववू दॊरॆयुत्तदॆ. मित्रनिंद बलवू दॊरॆयुत्तदॆ. आदुदरिंद बुद्धिवंतनु उत्तम सत्कारगळिंद मित्रनन्नु पूजिसबेकु. [^bmr_12_167_167_1] [^bmr_12_167_167_2]
+
+[^bmr_12_167_167_1]: मित्रात् पूजां लभेत च।।   (गीता प्रॆस्).
+
+[^bmr_12_167_167_2]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: मित्राद् भोगांश्च भुंजीत मित्रेणापत्सु मुच्यते।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मित्राद् भोगांश्च भुञ्जीत मित्रेणापत्सु मुच्यते।  
@@ -622,6 +736,11 @@ One that injures his friends is a wretch of his race.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पापि, कृतघ्न, निर्लज्ज, मित्रद्रोही, कुलांगार मतु पापकर्मि नराधमनन्नु विद्वांसरु सदा परित्यजिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -651,6 +770,11 @@ One that injures his friends is a wretch of his race.
 <details><summary>Ganguli</summary>
 
 Such a sinful wight is the vilest of men. I have thus told thee, O foremost of all virtuous men, what the characteristics are of that sinful wretch who is stained by ingratitude and who injures his friend. What else dost thou wish to hear?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मभृतरल्लि श्रेष्ठ! हीगॆ नानु निनगॆ पापी, मित्रद्रोही कृतघ्नन कुरितु हेळिदॆ. इन्नू एनन्नु केळलु बयसुत्तीयॆ?””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -683,6 +807,11 @@ Such a sinful wight is the vilest of men. I have thus told thee, O foremost of a
 "Vaisampayana continued, 'Hearing these words spoken by the high-souled Bhishma, Yudhishthira, O Janamejaya, became highly gratified.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “जनमेजय! महात्म भीष्मनाडिद ई मातन्नु केळि युधिष्ठिरनु प्रीतमनस्कनादनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा तदा वाक्यं भीष्मेणोक्तं महात्मना।  
@@ -692,6 +821,13 @@ Such a sinful wight is the vilest of men. I have thus told thee, O foremost of a
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! महात्मा भीष्मका यह वचन सुनकर राजा युधिष्ठिर मन ही मन बड़े प्रसन्न हुए॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि आपद्धर्मपर्वदल्लि कृतघ्नोपाख्यान ऎन्नुव नूराअरवत्तेळने अध्यायवु.  
+इदु श्री महाभारतदल्लि शांतिपर्वदल्लि आपद्धर्मपर्ववु।  
+इदूवरॆगिन ऒट्टु महापर्वगळु – 11/18, उपपर्वगळु-85/100, अध्यायगळु-1495/1995, श्लोकगळु-56082/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

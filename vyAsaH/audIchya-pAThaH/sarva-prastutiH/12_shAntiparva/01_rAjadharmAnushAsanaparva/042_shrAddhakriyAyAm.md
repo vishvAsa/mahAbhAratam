@@ -14,6 +14,11 @@ title_full = "042 राजा युधिष्ठिर तथा धृत�
 
 राजा युधिष्ठिर तथा धृतराष्ट्रका युद्धमें मारे गये सगे-सम्बन्धियों तथा अन्य राजाओंके लिये श्राद्धकर्म करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+श्राद्धक्रिया (1-12).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "042 राजा युधिष्ठिर तथा धृत�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Having heard those words, suitable to time and place, of his subjects, king Yudhishthira answered them in the following words, 'Great must be the sons of Pandu, in sooth, whose merits, true or false, are thus recited by such foremost of Brahmanas assembled together. Without doubt, we are all objects of favour with you since you so freely describe us to be possessed of such attributes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर उदारमति राजा युधिष्ठिरनु युद्धदल्लि हतराद ज्ञाति-बांधवरिगॆ प्रत्येक-प्रत्येकवागि श्राद्धगळन्नु माडिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -63,6 +73,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 King Dhritarashtra, however, is our father and god. If ye desire to do what is agreeable to me, always render your obedience to him and what is agreeable to him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महायशस्वी राजा धृतराष्ट्रनु तन्न मक्कळ देहावसानद नंतरद कर्मगळन्नु माडि सर्वकामगुणोपेत अन्न, गोवुगळु, धन, विचित्र बॆलॆबाळुव रत्नगळन्नित्तु नॆरवेरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -97,6 +112,11 @@ King Dhritarashtra, however, is our father and god. If ye desire to do what is a
 <details><summary>Ganguli</summary>
 
 Having slaughtered all my kinsmen, I live for him alone. My great duty is to always serve him in every respect with watchfulness. If ye, as also my friends, think that I should be an object of favour with you and them, let me then request you all to show the same behaviour towards Dhritarashtra as ye used to show before. He is the lord of the world, of yourselves, and of myself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु द्रौपदी समेतनागि महात्म द्रोण, धृष्टद्युम्न, अभिमन्यु, राक्षस हैडिंबि, विराटने मॊदलाद सुहृदय-उपकारिगळ, द्रुपद-द्रौपदेयरु ऒब्बॊब्बरन्नू उद्देशिसि सहस्रारु ब्राह्मणरिगॆ धन-वस्त्र-रत्न-गोवुगळन्नित्तु तर्पणगळन्नित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -165,6 +185,11 @@ The whole world, with the Pandavas, belongs to him.
 Ye should always bear these words of mine in your minds.' The king then told them to go whithersoever they liked.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुहृज्जनरु यारू इल्लदिद्द इन्नू अन्य पृथिवीपालरन्नु उद्देशिसि अवर और्ध्वदैहिक कर्मगळन्नू माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये चान्ये पृथिवीपाला येषां नास्ति सुहृज्जनः ॥ ६ ॥  
@@ -190,6 +215,11 @@ Ye should always bear these words of mine in your minds.' The king then told the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ पांडवनु सभॆगळन्नू, अरवट्टिगॆगळन्नू, विविध तटाकगळन्नू निर्मिसि सर्व सुहृदयर श्राद्धकर्मगळन्नु नॆरवेरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -227,6 +257,11 @@ Ye should always bear these words of mine in your minds.' The king then told the
 Having dismissed the citizens and the people of the provinces, the delighter of the Kurus appointed his brother Bhimasena as Yuvaraja.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर ऋणगळिंद मुक्तनागि, यार आक्षेप-निंदनॆगळिगू ऒळगागदे धर्मदिंद प्रजॆगळन्नु पालिसि राजनु कृतकृत्यनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेषामनृणो भूत्वा गत्वा लोकेष्ववाच्यताम् ॥ ८ ॥  
@@ -258,6 +293,11 @@ Having dismissed the citizens and the people of the provinces, the delighter of 
 And he cheerfully appointed Vidura of great intelligence for assisting him with his deliberations and for overlooking the sixfold requirements of the state.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदिनंतॆ धृतराष्ट्र, गांधारी, विदुर, कौरवर सर्व अमात्यरन्नू सेवकरन्नू समनागि पूजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रं यथापूर्वं गान्धारीं विदुरं तथा ॥ ९ ॥  
@@ -283,6 +323,11 @@ And he cheerfully appointed Vidura of great intelligence for assisting him with 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वीरपतिगळन्नु मत्तु मक्कळन्नु कळॆदुकॊंडिद्द स्त्रीयरॆल्लरन्नू दयापर कौरव राजनु गौरविसि पालिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -313,6 +358,11 @@ And he cheerfully appointed Vidura of great intelligence for assisting him with 
 <details><summary>Ganguli</summary>
 
 And he appointed Sanjaya of mature years and possessed of every accomplishment, as general director and supervisor of the finances. And the king appointed Nakula for keeping the register of the forces, for giving them food and pay and for supervising other affairs of the army.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजा प्रभुवु दीनरन्नू, अंध-कृपणरन्नू मनॆ-वस्त्र-बोजनगळिंद कृपॆदोरि अनुग्रहिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -348,6 +398,11 @@ And king Yudhishthira appointed Phalguna for resisting hostile forces and chasti
 [^g12_12_42_1_n1]: These are peace, war, marching, halting, sowing dissensions, and defence of the kingdom by seeking alliances and building forts, &c.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अखंड भूमंडलवन्नू जयिसि, वैरिगळ ऋणगळिंदलू मुक्तनागि, शत्रुरहितनाद राजा युधिष्ठिरनु सुखियागि विहरिसतॊडगिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विजित्य महीं कृत्स्नामानृण्यं प्राप्य वैरिषु।  
@@ -357,6 +412,11 @@ And king Yudhishthira appointed Phalguna for resisting hostile forces and chasti
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस सारी पृथ्वीको जीतकर शत्रुओंसे उऋण हो शत्रुहीन राजा युधिष्ठिर सुखपूर्वक विहार करने लगे॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि श्राद्धक्रियॆगळु ऎन्नुव नल्वत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

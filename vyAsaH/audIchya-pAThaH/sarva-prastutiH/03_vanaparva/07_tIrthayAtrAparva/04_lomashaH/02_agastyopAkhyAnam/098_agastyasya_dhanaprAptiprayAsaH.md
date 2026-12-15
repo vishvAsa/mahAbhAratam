@@ -14,6 +14,11 @@ title_full = "098 धन प्राप्त करनेके लिये �
 
 धन प्राप्त करनेके लिये अगस्त्यका श्रुतर्वा, ब्रध्नश्व और त्रसदस्यु आदिके पास जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धनवन्नु केळिकॊंडु अगस्त्यनु राज श्रुतर्वाणनल्लिगॆ होदुदु (1-6). अवनल्लि साकष्टु धनविल्लवॆंदु अवनन्नू करॆदुकॊंडु धनवन्नरसि राज वर्ध्रश्वनल्लिगॆ होदुदु (7-11). अवनल्लियू साकष्टु धनविल्लवॆंदु, श्रुतर्वाण मत्तु वर्ध्रश्वनन्नु करॆदुकॊंडु अगस्त्यनु राज त्रसदस्यनल्लिगॆ होदुदु (12-17). अवनल्लियू साकष्टु धनविल्लवॆंदु तिळिदु, नाल्वरू इल्वलनल्लिगॆ होदुदु (18-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "098 धन प्राप्त करनेके लिये �
 <details><summary>Ganguli</summary>
 
 "Lomasa continued, 'Agastya then, O son of the Kuru race, went to king Srutarvan who was regarded as richer than other kings, to beg for wealth. And that monarch, learning of the arrival of the pot-born Rishi on the frontiers of his kingdoms, went out with his ministers and received the holy man with respect. And the king duly offering the Arghya in the first instance, submissively and with joined hands enquired then after the reason of the Rishi's arrival. And Agastya answered saying, O lord of the earth, know that I have come to thee, desirous of wealth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “कौरव्य! अनंतर अगस्त्यनु संपत्तन्नु केळिकॊंडु इवनल्लि इतर राजरुगळिगिंत हॆच्चु धनविदॆ ऎंदु तिळिदु, महीपाल श्रुतर्वाणनल्लिगॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _लोमशजी कहते हैं—_ कुरुनन्दन! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुंभयोनियल्लि हुट्टिद्द अवनु बंदिद्दानॆंदु तिळिद नृपतियु तन्न देशद गडिगॆ अमात्यरॊंदिगॆ बंदु अवनन्नु चॆन्नागि सत्करिसि बरमाडिकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -87,6 +102,11 @@ _लोमशजी कहते हैं—_ कुरुनन्दन! त�
 <details><summary>Ganguli</summary>
 
 Give me a portion according to thy ability and without doing injury to others.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ यथाविधियागि अर्घ्यवन्नित्त नंतर पृथिवीपतियु अंजली बद्धनागि, तलॆबागि, अवन आगमनद कारणवन्नु केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -119,6 +139,11 @@ Give me a portion according to thy ability and without doing injury to others.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अगस्त्यनु हेळिदनु: “पृथिवीपते! वित्तवन्नु पडॆयलोसुग नानु बंदिद्देनॆ ऎंदु तिळि. इन्नॊब्बरिगॆ कडिमॆयागदंतॆ, अदरल्लिय भागवन्नु ननगॆ कॊडु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वित्तार्थिनमनुप्राप्तं विद्धि मां पृथिवीपते।  
@@ -147,6 +172,11 @@ _तब अगस्त्यजीने कहा—_ पृथ्वीपत
 <details><summary>Ganguli</summary>
 
 "Lomasa continued, 'The king, then, representing unto the Rishi the equality of his expenditure and income, said, 'O learned one, take thou from my possessions the wealth thou pleasest.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “आग राजनु अवनिगॆ तन्न आदाय वॆच्चगळ कुरितु संपूर्णवागि विवरिसि, निवेदिसिदनु: “ईग निनगॆ तिळिदिदॆ. इदरल्लि निनगॆ ऎष्टु बेको अष्टन्नु तॆगॆदुको!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -181,6 +211,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 Beholding, however, the equality of that monarch's expenditure with income, the Rishi who always saw both sides with equal eyes, thought that if he took anything under the circumstances, his act would result in injury to creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन आदाय वॆच्छगळु सरिसमनागिवॆ ऎंदु नोडिद सममति द्विजनु एनन्नू तॆगॆदॊकॊंडरू अदु प्रजॆगळिगॆ कष्टवन्नॊड्डिद हागॆ ऎंदु योचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत आयव्ययौ दृष्ट्वा समौ सममतिर्द्विजः।  
@@ -211,6 +246,11 @@ Beholding, however, the equality of that monarch's expenditure with income, the 
 Taking, therefore, Srutarvan with him, the Rishi went to Vradhnaswa. The latter, hearing of their arrival on his frontiers, received them duly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु श्रुतर्वाणनन्नू करॆदुकॊंडु वध्र्यश्वनल्लिगॆ होदनु. अवरीर्वरन्नू अवनु तन्न देशद गडियल्लि यथाविधियागि स्वागतिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स श्रुतर्वाणमादाय ब्रध्नश्वमगमत् ततः।  
@@ -234,6 +274,11 @@ Taking, therefore, Srutarvan with him, the Rishi went to Vradhnaswa. The latter,
 <details><summary>Ganguli</summary>
 
 And Vradhnaswa also offered them the Arghyas and water to wash their feet.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वद्र्यश्वनु अवनिगॆ अर्घ्य पाद्यगळन्नु नीडिद नंतर अवनु “बंद कारणद कुरितु अप्पणॆयागबेकु!” ऎंदु केळिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -265,6 +310,11 @@ And Vradhnaswa also offered them the Arghyas and water to wash their feet.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अगस्त्यनु हेळिदनु: “पृथिवीपते! वित्तवन्नु बयसि नाविब्बरू इल्लिगॆ बंदिद्देवॆ ऎंदु तिळि. इन्नॊब्बरिगॆ कष्टवागद रीतियल्लि निन्न संपत्तिन भागवन्नु नमगॆ नीडु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -301,6 +351,11 @@ _अगस्त्यजीने कहा—_ पृथ्वीपते! �
 And the monarch, with their permission, then enquired after the reason of their coming.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “आग राजनु इब्बरिगू तन्न आदाय वॆच्चगळ कुरितु हेळि, “इदन्नु तिळिद नीवु उळिदिद्दन्नु तॆगॆदुकॊंडु होगि” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत आयव्ययौ पूर्णौ ताभ्यां राजा न्यवेदयत्।  
@@ -320,6 +375,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आयव्ययगळु समनागिवॆ ऎंदु नोडिद आ सममति द्विजनु एनन्नु तॆगॆदुकॊंडरू अदु प्रजॆगळिगॆ कष्टवन्नु कॊट्टहागॆ ऎंदु योचिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +408,11 @@ And Agastya said, 'O lord of earth, know that we have come to thee desirous of w
 "Lomasa continued, 'That monarch then represented unto them the equality of his expenditure and income, and said, 'Knowing this, take ye what ye desire.' The Rishi, however, who saw both sides with equal eyes, beholding the equality of that monarch's income with expenditure, thought that if he took anything under the circumstances, his act would result in injury to all creatures. Agastya and Srutarvan, with king Vradhnaswa then went to Purokutsa's son, Trasadasyu, of enormous wealth. The high-souled Trasadasyu, learning of their arrival on the confines of his kingdom went out, O king, and received them well. And that best of monarchs in Ikshvaku's line, having worshipped all of them duly, enquired after the reason of their arrival. And Agastya answered, 'O lord of earth, know that we have all come to thee, desirous of wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर अगस्त्य, श्रुतर्व मत्तु वध्र्यश्व मूवरू महाधनि महीपति पौरुकुत्स त्रसदस्यनल्लिगॆ होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौरुकुत्सं ततो जग्मुस्त्रसदस्युं महाधनम्।  
@@ -369,6 +434,13 @@ And Agastya said, 'O lord of earth, know that we have come to thee desirous of w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज त्रसदस्युवु वाहनवन्नेरि तन्न राज्यद गडियवरॆगू बंदु अवरॆल्लरन्नू यथाविधियागि बरमाडिकॊंडनु.
+
+आ इक्ष्वाकु राजसत्तमनु यथान्यायवागि पूजिसिदनु. अवरॆल्लरू विश्रांतियन्नु तॆगॆदुकॊंड बळिक अवर बरविन कारणवन्नु केळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -410,6 +482,11 @@ And Agastya said, 'O lord of earth, know that we have come to thee desirous of w
 Give us what you can, without injuring others.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अगस्त्यनु हेळिदनु: “पृथिवीपते! नावु इल्लिगॆ संपत्तन्नु अरसि बंदिद्देवॆ ऎंदु तिळि. इतररिगॆ हिंसॆयागद रीतियल्लि नमगॆ निन्न संपत्तिन भागवन्नु नीडु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वित्तकामानिह प्राप्तान् विद्धि नः पृथिवीपते।  
@@ -442,6 +519,13 @@ _अगस्त्यने कहा—_ पृथ्वीपते! आप�
 "Lomasa continued, 'That monarch then, represented unto them the equality of his income with expenditure, and said, 'Knowing this, take ye what ye desire.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “अनंतर राजनु अवरिगॆ तन्न आदाय वॆच्चगळ कुरितु संपूर्णवागि विवरिसि, “इदन्नु तिळिद नीवु उळिदिद्दुदन्नु तॆगॆदुकॊंडु होगि” ऎंदु निवेदिसिदनु.
+
+आदाय-वॆच्चगळु सरिसमवागिरुवुदन्नु नोडिद आ सममति द्विजनु एनन्नू तॆगॆदुकॊंडरू अदु इतररिगॆ कष्ववन्नु तरुत्तदॆ ऎंदु तिळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत आयव्ययौ पूर्णौ तेषां राजा न्यवेदयत्।  
@@ -469,6 +553,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 Beholding, however, the equality of that monarch's expenditure with income, the Rishi who saw both sides with equal eyes, thought that if he took anything under the circumstances, his act would result in injury to all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आग ऎल्ल राजरू परस्पररन्नु नोडि, आ महामुनिगॆ हेळिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वे समेत्याथ ते नृपास्तं महामुनिम्।  
@@ -492,6 +581,11 @@ Beholding, however, the equality of that monarch's expenditure with income, the 
 <details><summary>Ganguli</summary>
 
 Then, O monarch, all those kings looking at one another, together spoke unto the Rishis saying, 'O Brahmana, there is a Danava of the name Ilwala who of all persons on earth, is possessed of enormous wealth. Let us all approach him to-day and beg wealth of him.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ब्रह्मन्! ई भुवियल्लि महा धनवन्नु हॊंदिद इल्वल ऎन्नुव दानवनिद्दानॆ. नावॆल्लरू अवनल्लिगॆ होगि हणवन्नु केळोण!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -529,6 +623,11 @@ Then, O monarch, all those kings looking at one another, together spoke unto the
 "Lomasa continued, 'This suggestion, O king, of begging wealth of Ilwala appeared to them to be proper. And, O monarch, all of them went together to Ilwala after this!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवरॆल्लरू इल्वलनल्लिगॆ होगि धनवन्नु केळुवुदु सरियॆंदु योचिसि, ऒट्टिगे इल्वलनल्लिगॆ प्रयाण बॆळॆसिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तदासीदुचितमिल्वलस्यैव भिक्षणम् ।  
@@ -538,6 +637,11 @@ Then, O monarch, all those kings looking at one another, together spoke unto the
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _लोमशजी कहते हैं—_ युधिष्ठिर! उस समय उन सबको इल्वलके यहाँ याचना करना ही ठीक जान पड़ा, अतः वे एक साथ होकर इल्वलके यहाँ शीघ्रतापूर्वक गये॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि अगस्त्योपाख्यानदल्लि तॊंभत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

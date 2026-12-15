@@ -14,6 +14,11 @@ title_full = "070 भगवान् श्रीकृष्णके विभ
 
 भगवान् श्रीकृष्णके विभिन्न नामोंकी व्युत्पत्तियोंका कथन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+संजयनु धृतराष्ट्रनिगॆ कृष्णन नामार्थगळन्नु तिळिसिदुदु (1-14).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "070 भगवान् श्रीकृष्णके विभ
 "Dhritarashtra said, 'I request thee, O Sanjaya, to tell me again of the lotus-eyed Krishna; for, by being acquainted with the import of his names, I may, O son, obtain that most exalted of male beings.'
 
 "Sanjaya said, 'The auspicious names (of Kesava) have been previously heard by me. Of those I will tell thee as many as I know.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! पुंडरीकाक्षन कुरितु नानु केळिदुदक्कॆ इन्नू हॆच्चु हेळु. अय्या! अवन हॆसरु मत्तु कार्यगळ अर्थवन्नु माडिकॊंडरॆ आ पुरुषोत्तमनन्नु तलुपबहुदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _धृतराष्ट्र बोले—_ संजय! तुम भग�
 Kesava, however, is immeasurable, being above the power of speech to describe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “नानु आ देवन शुभनामगळ विवरणॆगळन्नु केळिद्देनॆ. ननगॆ तिळिदंतॆ केशवनु अप्रमेयनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतं मे वासुदेवस्य नामनिर्वचनं शुभम्।  
@@ -99,6 +114,11 @@ _संजयने कहा—_ राजन्! मैंने वसुद�
 <details><summary>Ganguli</summary>
 
 He is called Vasudeva in consequence of his enveloping all creatures with the screen of illusion, or of his glorious splendour, or of his being the support and resting-place of the gods. He is called Vishnu because of his all-pervading nature.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळिगॆ वसनवन्नीयुवुदरिंद, वसुवागिरुवुदरिंद, मत्तु देवयोनियागिरुवुदरिंद अवनन्नु वासुदेवनॆंदु तिळियुत्तारॆ. वृषत्वदिंदागि विष्णुवॆंदु करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -131,6 +151,11 @@ He is called Vasudeva in consequence of his enveloping all creatures with the sc
 He is called Madava, O Bharata, because of his practising as a Muni, concentration of mind on truth and Yoga-absorption. He is called Madhusudana because of his having slain the Asura Madhu, and also because of his being the substance of the twenty-four objects of knowledge.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! मुनियागिद्दुदरिंद, योगियागिरुवुदरिंद अवनन्नु माधवनॆंदु तिळि. सर्वतत्वगळन्नू लयगॊळिसुवुदरिंद मत्तु मधुविन संहारकनागिदुदरिंद अवनु मधुसूदन.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मौनाद् ध्यानाच्च योगाच्च विद्धि भारत माधवम्।  
@@ -159,6 +184,11 @@ He is called Madava, O Bharata, because of his practising as a Muni, concentrati
 <details><summary>Ganguli</summary>
 
 Born of the Sattwata race, he is called Krishna because he uniteth in himself what are implied by the two words Krishi which signifieth 'what existeth' and na which signifieth 'eternal peace'.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+‘कृषि’ शब्धवु भूमियन्नु सूचिसुत्तदॆ मत्तु ‘ण’ वु निवृत्तियन्नु सूचिसुत्तदॆ. कृष्णनल्लि इवॆरडू सेरिरुवुदरिंद कृष्णनु शाश्वतनॆंदागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -191,6 +221,11 @@ Born of the Sattwata race, he is called Krishna because he uniteth in himself wh
 He is called Pundarikaksha from Pundarika implying his high and eternal abode, and Aksha implying 'indestructible'; and he is called Janardana because he striketh fear into the hearts of all wicked beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुंडरीकवु नित्यवू, अक्षयवू, अक्षरवू आद परम धाम. आदुदरिंद अवनु पुंडरीकाक्ष. दस्युगळन्नु काडुवुदरिंद अवनु जनार्दन.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्डरीकं परं धाम नित्यमक्षयमव्ययम्।  
@@ -219,6 +254,11 @@ He is called Pundarikaksha from Pundarika implying his high and eternal abode, a
 <details><summary>Ganguli</summary>
 
 He is called Sattwata, because the attribute of Sattwa is never dissociated from him and also because he is never dissociated from it; and he is called Vrishabhakshana from Vrishabha implying the 'Vedas' and ikshana implying 'eye', the union of the two signifying that the Vedas are his eyes, or the Vedas are the eyes through which he may be seen, That conqueror of hosts is called Aja, or unborn', because he hath not taken his birth from any being in the ordinary way.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारल्लि सत्ववु तोरिसिकॊळ्ळुवुदिल्लवो, यारल्लि सत्ववु कडिमॆयागुवुदिल्लवो, अंथह सत्वक्कागि अवनु सात्वत. वृषभनंतिरुवुदरिंद अवनु वृषभेक्षण.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -257,6 +297,11 @@ He is called Sattwata, because the attribute of Sattwa is never dissociated from
 That Supreme Soul is called Damodara because unlike the gods his effulgence is increate and his own, and also because he hath self-control and great splendour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जननियल्लि जनिसदे इरुवुदरिंद, जयिसलसाध्यनागिरुवुदरिंद अवनु अज (जन्मविल्लदवनु). देवतॆगळ स्वप्रकाशविरुवुदरिंद अवनन्नु दामोदरनॆंदु तिळियुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न जायते जनित्रायमजस्तस्मादनीकजित् ।  
@@ -285,6 +330,11 @@ That Supreme Soul is called Damodara because unlike the gods his effulgence is i
 <details><summary>Ganguli</summary>
 
 He is called Hrishikesa, from Hrishika meaning 'eternal happiness' and Isa meaning 'the six divine attributes', the union signifying one having joy, happiness, and divinity. He is called Mahavahu, because he upholdeth the earth and the sky with his two arms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हर्ष, सुख मत्तु ऐश्वर्यगळिंद अवनु हृषीकेशनागिद्दानॆ. भूमि-आकाशगळन्नु ऎरडु बाहुगळल्लि हॊत्तिरुवुदरिंद अवनु महाबाहुवॆंदु विश्रुतनागिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -323,6 +373,11 @@ He is called Hrishikesa, from Hrishika meaning 'eternal happiness' and Isa meani
 He is called Adhakshaja, because he never falleth down or suffereth any deterioration, and is called Narayana from his being the refuge of all human beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆळमुखवागि क्षीणवागदे इरुवुदरिंद अवनु अधोक्षज. नरर प्रयाणनागिद्दुदरिंद अवनु नारायणनॆंदू करॆयल्पडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधो न क्षीयते जातु यस्मात् तस्मादधोक्षजः।  
@@ -352,6 +407,11 @@ He is called Adhakshaja, because he never falleth down or suffereth any deterior
 <details><summary>Ganguli</summary>
 
 He is called Purusottama from Puru implying 'he that createth and preserveth' and so meaning 'he that destroyeth, the union signifying one that createth, preserveth, and destroyeth the universe'.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पूर्णगॊळिसुववनु मत्तु कडिमॆमाडुववनागिरुवुदरिंद अवनु पुरुषोत्तम. इरुव मत्तु इल्लदिरुव ऎल्लवुगळ प्रभुवादुदरिंद मत्तु ज्ञानद मूलक ऎल्लवन्नू काणुवुदरिंद अवनु सर्व.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -391,6 +451,11 @@ He is called Purusottama from Puru implying 'he that createth and preserveth' an
 He possesseth a knowledge of all things, and, therefore, is called Sarva, Krishna is always in Truth and Truth is always in him, and Govinda is Truth's Truth. Therefore, he is called Satya. He is called Vishnu because of his prowess, and Jishnu because of his success.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णनु सत्यदल्लि नॆलॆसिद्दानॆ मत्तु सत्यवु अवनल्लि नॆलॆसिदॆ. गोविंदनु सत्य असत्यगळॆरडू. आदुदरिंद अवनिगॆ सत्य ऎंब हॆसरू इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्ये प्रतिष्ठितः कृष्णः सत्यमत्र प्रतिष्ठितम् ॥ १२ ॥  
@@ -427,6 +492,11 @@ He possesseth a knowledge of all things, and, therefore, is called Sarva, Krishn
 He is called Ananta from his eternity, and Govinda from his knowledge of speech of every kind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विक्रमदिंदागि अवनु विष्णु. जयदिंदागि जिष्णु ऎन्नुत्तारॆ. शाश्वतनागिरुवुदरिंद अनंतनॆंदू गोवुगळन्नु तिळिदुकॊंडिदुदक्कॆ गोविंदनॆंदू करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विष्णुर्विक्रमणाद् देवो जयनाज्जिष्णुरुच्यते ॥ १३ ॥  
@@ -460,6 +530,11 @@ He is called Ananta from his eternity, and Govinda from his knowledge of speech 
 <details><summary>Ganguli</summary>
 
 He maketh the unreal appear as real and thereby beguileth all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तत्त्ववल्लदवुगळन्नु तत्त्ववुळ्ळवुगळन्नागि माडि प्रजॆगळन्नु मोहगॊळिसुत्तानॆ. ई रीतियागि धर्मनित्यनाद भगवान् महाबाहु अच्युतनु हिंसॆयन्नु तडॆयलु मुनिगळॊंदिगॆ इल्लिगॆ बरुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -506,6 +581,11 @@ Possessed of such attributes, ever devoted to righteousness, and endued with div
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 निरन्तर धर्ममें तत्पर रहनेवाले उन भगवान् मधुसूदनका स्वरूप ऐसा ही है। अपनी मर्यादासे कभी च्युत न होनेवाले महाबाहु श्रीकृष्ण कौरवोंपर कृपा करनेके लिये यहाँ पधारनेवाले हैं॥१५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि यानसंधि पर्वदल्लि संजयवाक्यदल्लि अरवत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

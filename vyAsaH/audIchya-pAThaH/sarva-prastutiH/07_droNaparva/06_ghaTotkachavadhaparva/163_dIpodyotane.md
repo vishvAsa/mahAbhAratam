@@ -14,6 +14,11 @@ title_full = "163 कौरवों और पाण्डवोंकी स�
 
 कौरवों और पाण्डवोंकी सेनाओंमें प्रदीपों (मशालों)-का प्रकाश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दीपोद्योतन (1-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "163 कौरवों और पाण्डवोंकी स�
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'During the progress of that fierce and terrible battle, when the world was enveloped with darkness and dust, O king, the combatants, as they stood on the field, could not see one another.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “महीपते! घोररूपी भयावह आ युद्धवु हागॆ नडॆयुत्तिरलु लोकवु कत्तलॆ मत्तु धूळिनिंद मुच्चिहोयितु.
+
+रणदल्लि ऎदुरिसिद्द योधरिगॆ परस्पररन्नु गुरुतिसलागुत्तिरलिल्ल. अनुमानदिंद मत्तु संकेतगळिंद आ मनुष्य-आनॆ-कुदुरॆगळ संहारकार्य, रोमराशिगळु निमिरि निल्लुवष्टु रोमांचकारि महा युद्धवु नडॆयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -63,6 +75,11 @@ _संजय कहते हैं—_ राजन्! जिस समय �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृपसत्तम! वीरराद द्रोण-कर्ण-कृपरु मत्तु भीम-पार्षत-सात्यकियरु अन्योन्यर सेनॆगळन्नु अल्लोलकल्लोलगॊळिसुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -96,6 +113,11 @@ _संजय कहते हैं—_ राजन्! जिस समय �
 Those foremost of Kshatriyas fought with each other, guided by conjectures and the personal and other names (they uttered).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महारथरिंद वधिसल्पट्टु सेनॆगळु ऎल्लकडॆ ओडिहोगुत्तिद्दवु. हागॆये कत्तलॆ मत्तु धूळिनिंद दिक्कुकाणदॆ सेनॆगळु ओडि होगुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वध्यमानानि सैन्यानि समन्तात् तैर्महारथैः ॥ ४ ॥  
@@ -122,6 +144,11 @@ Those foremost of Kshatriyas fought with each other, guided by conjectures and t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! बळलि निद्दॆगॆट्टिद्द योधरु ऎल्लकडॆ ओडिहोगुत्तिद्दवरन्नू युद्धदल्लि संहरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते सर्वतो विद्रवन्तो योधा विध्वस्तचेतनाः ॥ ५ ॥  
@@ -147,6 +174,11 @@ Those foremost of Kshatriyas fought with each other, guided by conjectures and t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न मगन योजनॆयंतॆ आ रात्रिय अंधकारदल्लि सहस्रारु मूढ महारथरु रणरंगदल्लि अन्योन्यरन्नु संहरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -183,6 +215,11 @@ And during the progress, O lord, of that terrible carnage of car-warriors and el
 [^g7_7_162_1_n2]: This is a Triplet.
 
 "Dhritarashtra said, 'What became the state of your mind then when, afflicted by that darkness, ye all were deprived of your energy and furiously agitated by the Pandavas!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आग रणांगणवु गाढांधकारदिंद आवृतवागिरलु ऎल्ल सेनॆगळू, सेनाधिपतिगळू मोहगॊंडरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -222,6 +259,11 @@ And during the progress, O lord, of that terrible carnage of car-warriors and el
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “ओजस्सु कुंठितरागि कत्तलॆयल्लि अंधरागि पांडवरिंद संहरिसल्पडुत्तिद्द निम्म मनस्सु आग हेगिद्दितु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां संलोड्यमानानां पाण्डवैर्विहतौजसाम् ।  
@@ -254,6 +296,11 @@ How also, O Sanjaya, when everything was enveloped in darkness, did the Pandava 
 "Sanjaya continued, 'Then the remnant of the army (of the Katirava), under the orders of their leaders, were once more disposed in (compact) array.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! नीनु हेळिदंतॆ लोकवु कत्तलॆयिंद आवरिसल्पट्टिरलु नन्न अथवा अवर सेनॆगळल्लि प्रकाशवु हेगॆ दॊरकितु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं प्रकाशस्तेषां वा मम सैन्यस्य वा पुनः।  
@@ -278,6 +325,11 @@ How also, O Sanjaya, when everything was enveloped in darkness, did the Pandava 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “अनंतर दुर्योधननु अळियदे उळिदिरुव ऎल्ल सेनॆगळन्नू सेनानायकरन्नू ऒट्टुगूडिसि पुनः ऒंदु नूतन व्यूहवन्ने कल्पिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +361,11 @@ _संजयने कहा—_ राजन्! तदनन्तर जि�
 <details><summary>Ganguli</summary>
 
 Drona placed himself at the van, and Salya at the rear. And Drona's son and Sakuni, the son of Suvala, placed themselves on the right and the left flanks.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ व्यूहद मुंबागदल्लि द्रोण, हिंबागदल्लि शल्य, पक्कगळल्लि द्रौणि-सौबलरिद्दरु. राजन्! स्वयं राजा दुर्योधननु आ रात्रियल्लि सर्वसेनॆगळन्नु रक्षिसुत्ता मुंदॆ होगुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -346,6 +403,11 @@ Drona placed himself at the van, and Salya at the rear. And Drona's son and Saku
 And king Duryodhana himself, O monarch, on that night, busied himself in protecting all the troops. Cheering all the foot-soldiers, O king, Duryodhana said unto them, 'Laying aside your great weapons, take ye all blazing lamps in your hands.' Thus commanded by that best of kings, the foot-soldiers joyfully took up burning lamps.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजा दुर्योधननु सांत्वनपूर्वकवागि ऎल्ल पदातिपडॆगळिगॆ ई रीति हेळिदनु: “नीवॆल्लरू परम आयुधगळन्नु कॆळगिट्टु प्रज्वलिसुत्तिरुव पंजुगळन्नु हिडिदुकॊळ्ळिरि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवाच सर्वांश्च पदातिसङ्घान्  
@@ -375,6 +437,11 @@ And king Duryodhana himself, O monarch, on that night, busied himself in protect
 <details><summary>Ganguli</summary>
 
 The gods and Rishis, Gandharvas and celestial Rishis, and the diverse tribes of Vidyadharas and Apsaras, and Nagas and Yakshas and Uragas and Kinnaras, stationed on the welkin also joyfully took up blazing lamps. Many lamps, filled with sweet-scented oil, were seen to fall from the Regents of the cardinal and the subsidiary points of the compass.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिवसत्तमनिंद हीगॆ प्रचोदनॆगॊंड योधरु संतोषगॊंडु उरियुत्तिरुव पंजुगळन्नु हिडिदुकॊंडरु. आ अग्निप्रभॆयिंद रात्रियागिद्दरू ऎरडु कडॆय दळगळु प्रत्येकवागि काणतॊडगिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -498,6 +565,11 @@ Set in their places within a short time, those lamps speedily lighted up thy arm
 Indeed, all the troops, thus made radiant by the foot-soldiers with oil-fed lamps in their hands, looked beautiful like clouds in the nocturnal sky illumined by flashes of lightning. When the Kuru host had thus been illuminated, Drona, endued with the effulgence of fire, scorching everything around, looked radiant, O king, in his golden armour, like the midday sun of blazing ray.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमूल्य दिव्य आभरणगळ मत्तु हॊळॆयुत्तिद्द शस्त्रगळ मेलॆ बॆळकु बिद्दु ऎरडू पक्षगळ सेनॆगळु प्रकाशमानवागि काणुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथे रथे पञ्च विदीपकास्तु  
@@ -537,6 +609,11 @@ Indeed, all the troops, thus made radiant by the foot-soldiers with oil-fed lamp
 The light of those lamps began to be reflected from the golden ornaments, the bright cuirasses and bows, and the well-tempered weapons of the combatants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎण्णॆयन्नू पंजुगळन्नू हिडिदिद्द पदातिगळु बॆळकन्नु तोरिसुत्तिरलु ऎल्ल सेनॆगळू रात्रिय आकाशदल्लि मिंचुगळिंद बॆळगिसल्पडुत्तिद्द कप्पु मोडगळंतॆ तोरुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वास्तु सेना व्यतिसेव्यमानाः  
@@ -561,6 +638,11 @@ The light of those lamps began to be reflected from the golden ornaments, the br
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! हागॆ प्रकाशितगॊंड सेनॆगळ मध्यॆ सुवर्णकवचवन्नु धरिसिद्द द्रोणनु मध्याह्नद सूर्यनंतॆ अग्निसदृशनागि बॆळगुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकाशितायां तु ततो ध्वजिन्यां  
@@ -584,6 +666,11 @@ The light of those lamps began to be reflected from the golden ornaments, the br
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुवर्णमय आभरणगळल्लियू, ऎदॆगॆ हाकुव शुद्ध निष्कगळल्लियू, धनुस्सुगळल्लियू, पीतल शस्त्रगळल्लियू पंजुगळ बॆळकु प्रतिबिंबिसुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -614,6 +701,11 @@ The light of those lamps began to be reflected from the golden ornaments, the br
 And maces twined with strings, and bright Parighas, and cars and shafts and darts, as they coursed along, repeatedly created, O Ajamidha, by their reflection myriads of lamps.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अजमीढन वंशदवने! झळपिसुत्तिद्द गदॆगळू, शक्त्यायुधगळू, परिघगळू, रथशक्तिगळू पंजुगळन्नु प्रतिबिंबिसुत्ता पुनः पुनः इन्नू अनेक दीपगळिवॆयो ऎन्नुवंतॆ तोरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदाश्च शैक्याः परिघाश्च शुभ्रा  
@@ -637,6 +729,11 @@ And maces twined with strings, and bright Parighas, and cars and shafts and dart
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! छत्रगळू, चामरगळू, खड्गगळू, अल्लाडुत्तिद्द सुवर्णमालॆगळू आग दीपगळ बॆळकिनिंद शोभायमानवागि काणुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -673,6 +770,11 @@ And maces twined with strings, and bright Parighas, and cars and shafts and dart
 And umbrellas and yak-tails and scimitars and blazing brands, O king, and necklaces of gold, as these were whirled or moved, reflecting that light, looked exceedingly beautiful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शस्त्रगळ प्रभॆगळिंद मत्तु दीवटिगॆगळ प्रभॆयिंद विराजमानवागि काणुत्तिद्द निन्न सेनॆयु आग आभरण प्रभॆयिंद इन्नू हॆच्चिन प्रकाशदिंद बॆळगुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शस्त्रप्रभाभिश्च विराजमानं  
@@ -697,6 +799,11 @@ And umbrellas and yak-tails and scimitars and blazing brands, O king, and neckla
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बंगारद बण्णद शस्त्रगळू मत्तु अल्लाडुतिद्द वीरर कवचगळू दीवटिगॆगळ प्रभॆयन्नु आगाग प्रतिबिंबिसुत्तिरलु अंतरिक्षदल्लिरुव मिंचुगळंतॆ हॊळॆयुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पीतानि शस्त्राण्यसृगुक्षितानि  
@@ -720,6 +827,11 @@ And umbrellas and yak-tails and scimitars and blazing brands, O king, and neckla
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हॊडॆतगळ वेगदिंद प्रकंपिसुत्तिद्द, प्रहरिसलु वेगवागि मुंदॆ बरुत्तिद्द मनुष्यर मुखगळु गाळियिंद विचलितवाद दॊड्ड दॊड्ड कमलगळंतॆ काणुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -748,6 +860,11 @@ And umbrellas and yak-tails and scimitars and blazing brands, O king, and neckla
 <details><summary>Ganguli</summary>
 
 Illuminated by the light of those lamps and irradiated by the reflection from weapons and ornaments, that host, O king, blazed up with splendour. Well-tempered and beautiful weapons, red with blood, and whirled by heroes, created a blazing effulgence there, like flashes of lightning in the sky at the end of summer.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! महावनदल्लि उरियुत्तिरुव काड्गिच्चु हेगॆ भास्करन प्रभॆयन्नू कुंठितगॊळिसुत्तदॆयो हागॆ निन्न महाभयंकर भीमरूपद सेनॆयु बॆळगि प्रकाशिसुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -779,6 +896,11 @@ Illuminated by the light of those lamps and irradiated by the reflection from we
 The faces of warriors, impetuously pursuing foes for striking them down and themselves trembling in the ardour of the rush, looked beautiful like masses of clouds urged on by the wind. As the splendour of the sun becomes fierce on the occasion of the conflagration of a forest full of trees, even so on that terrible night became the splendour of that fierce and illuminated host. Beholding that host of ours illumined, the Parthas also, with great speed, stirring up the foot-soldiers throughout their army, acted like ourselves. On each elephant, they placed seven lamps; on each car, ten; and on the back of each steed they placed two lamps; and on the flanks and rear (of their cars) and on their standard also, they placed many lamps.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नम्मवर सेनॆयु हागॆ बॆळगुत्तिरुवुदन्नु नोडि पार्थरू कूड कूडले तम्म ऎल्ल सेनॆगळ पदातिपडॆगळिगॆ दीवटिगॆगळन्नु हिडिदु बॆळकुतोरुवंतॆ प्रचोदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् सम्प्रदीप्तं बलमस्मदीयं  
@@ -802,6 +924,11 @@ The faces of warriors, impetuously pursuing foes for striking them down and them
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रतियॊंदु आनॆय मेलू एळेळु दीपगळन्निट्टिद्दरु. प्रतियॊंदु रथदल्लि हत्तु हत्तु दीपगळन्निट्टिद्दरु. प्रतियॊंदु कुदुरॆय मेलू, पार्श्वगळल्लियू, ध्वजगळल्लियू मत्तु जघनगळल्लियू ऎरडॆरडु दीपगळन्नु इट्टिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -838,6 +965,11 @@ The faces of warriors, impetuously pursuing foes for striking them down and them
 And on the flanks of their host, and on the rear and the van, and all around and within, many other lamps were lighted. The Kurus having done the same, both the armies were thus lighted.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल सेनॆगळ पार्श्वगळल्लियू, हिंदॆ-मुंदॆ मत्तु सुत्तलू, मध्यदल्लियू उरियुत्तिरुव दीवटिगॆगळन्नु हिडिद नररु ऎरडू सेनॆगळ मध्यॆ संचरिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सेनासु सर्वासु च पार्श्वतोऽन्ये  
@@ -867,6 +999,11 @@ And on the flanks of their host, and on the rear and the van, and all around and
 <details><summary>Ganguli</summary>
 
 Throughout the host, the foot-soldiers became mingled with elephants and cars and cavalry. And the army of Pandu's son was also illuminated by others (than foot-soldiers) standing with blazing torches in their hands. With those lamps that host became fiercely effulgent, like a blazing fire made doubly resplendent by the dazzling rays of the maker of day.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल सेनॆगळल्लियू पदातिपडॆगळु आनॆ-रथ-कुदुरॆगळ गुंपुगळॊडनॆ मध्य मध्यदल्लि मिश्रितवागि पांडुसुतन सेनॆयन्नु बॆळगिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -901,6 +1038,11 @@ Throughout the host, the foot-soldiers became mingled with elephants and cars an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+किरणगळन्नु हॊरसूसुव मत्तु किरणगळन्नु हॊंदिरुव दिवाकर सूर्यग्रहनिंद रक्षित अग्नियु रात्रियल्लि हॆच्चु प्रकाशमाननागि उरियुवंतॆ युधिष्ठिरन सेनॆगळ दीपगळिंद निन्न सेनॆगळ प्रकाशवू हॆच्चागि तोरितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन प्रदीप्तेन तथा प्रदीप्तं  
@@ -934,6 +1076,11 @@ Throughout the host, the foot-soldiers became mingled with elephants and cars an
 <details><summary>Ganguli</summary>
 
 The splendour of both the armies, over-spreading the earth, the welkin, and all the points of the compass, seemed to increase. With that light, thy army as also theirs became distinctly visible.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ प्रभॆगळु पृथ्वि, अंतरिक्ष मत्तु ऎल्ल दिक्कुगळन्नू अतिक्रमिसि बॆळॆयलु अवुगळ प्रकाशदिंद निन्न मत्तु अवर सेनॆगळु इन्नू प्रकाशमानवागि काणुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -971,6 +1118,11 @@ The splendour of both the armies, over-spreading the earth, the welkin, and all 
 Awakened by that light which reached the skies, the gods, the Gandharvas, the Yakshas, the Rishis and other crowned with (ascetic) success, and the Apsaras, all came there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ बॆळकिनिंद आह्वानितरागि दिवंगमदल्लि देवगणगळू, गंधर्व-यक्ष-असुर-सिद्ध संघगळु मत्तु ऎल्ल अप्सरॆयरू बंदु सेरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन प्रकाशेन दिवं गतेन  
@@ -1004,6 +1156,11 @@ Awakened by that light which reached the skies, the gods, the Gandharvas, the Ya
 <details><summary>Ganguli</summary>
 
 Crowded then with gods and Gandharvas, and Yakshas, and Rishis crowned with (ascetic) success, and Apsaras, and the spirits of slain warriors about to enter the celestial regions, the field of battle looked like a second heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ देव-गंधर्व समाकुलगळिंद, यक्ष-असुर-इंद्र अप्सर गणगळिंद मत्तु हतरागि दिववन्नु एरिद्द वीररिंद कूडिद्द आ आकाशवु स्वर्गलोकदंतॆये कंडितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1041,6 +1198,11 @@ Crowded then with gods and Gandharvas, and Yakshas, and Rishis crowned with (asc
 Teeming with cars and steeds and elephants, brilliantly illumined with lamps, with angry combatants and horses slain or wandering wildly, that vast force of arrayed warriors and steeds and elephants looked like the arrays of the celestials and the Asuras in days of old. The rush of darts formed the fierce winds; great cars, the cloud; the neigh and grunt of steeds and elephants, the roars; shafts, the showers; and the blood of warriors and animals, the flood, of that tempest like nocturnal encounter between those god-like men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बॆळगुत्तिरुव रथ-अश्व-गज समूहगळिंद, हतरागुत्तिद्द मत्तु ओडिहोगुत्तिद्द योधरिंद कूडिद्द आ रथाश्वगज सेनॆगळ महाबलवु सुरासुरर व्यूहगळ समनागिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथाश्वनागाकुलदीपदीप्तं  
@@ -1076,6 +1238,11 @@ Teeming with cars and steeds and elephants, brilliantly illumined with lamps, wi
 In the midst of that battle, that foremost of Brahmanas, viz., the high-souled Aswatthaman, scorching the Pandavas, O ruler of men, resembled the midday sun at the end of the season of rains, scorching everything with his fierce ray.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरदेव! आ रात्रिय युद्धदल्लि शक्त्यायुधगळ प्रयोगवे चंडमारुतवागित्तु. महारथगळे मोडगळागिद्दवु. रथ-कुदुरॆगळ घोषवे गुडुगुगळागिद्दवु. शस्त्रगळ प्रयोगवे सुरिमळॆयंतित्तु. रक्तवे मळॆय नीरागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छक्तिसंघाकुलचण्डवातं  
@@ -1106,6 +1273,11 @@ In the midst of that battle, that foremost of Brahmanas, viz., the high-souled A
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नरेंद्र! मळॆगालवु मुगियुत्तले हेगॆ सूर्यनु आकाशद मध्यदल्लिये इरुत्तानो हागॆ आ सेनॆयल्लि महा अग्निप्रतिमनागिद्द महात्म द्रोणनु पांडव प्रमुखरन्नु संतापगॊळिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् महाग्निप्रतिमो महात्मा  
@@ -1117,6 +1289,11 @@ In the midst of that battle, that foremost of Brahmanas, viz., the high-souled A
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरेन्द्र! जैसे शरत्कालमें मध्याह्नका सूर्य अपनी प्रखर किरणोंसे भारी संताप देता है, उसी प्रकार उस युद्धस्थलमें महान् अग्निके समान तेजस्वी महामना विप्रवर द्रोणाचार्य पाण्डवोंके लिये संतापकारी हो रहे थे॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि घटोत्कचवध पर्वदल्लि रात्रियुद्धे दीपोद्योतन ऎन्नुव नूरामूवत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

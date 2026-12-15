@@ -18,6 +18,11 @@ title_full = "036 शेषनागकी तपस्या, ब्रह्�
 
 शेषनागकी तपस्या, ब्रह्माजीसे वर-प्राप्ति तथा पृथ्वीको सिरपर धारण करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शेषनु तायियन्नु तॊरॆदु तपस्सु माडिदुदु (1-5). ब्रह्मनिंद वरदान (6-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "036 शेषनागकी तपस्या, ब्रह्�
 (Astika Parva continued)
 
 "Saunaka said, 'O child, thou hast named many of the serpents gifted with great energy and incapable of being easily overcome.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शौनकनु हेळिदनु: “वीर्यवंत दुरासद नागगळ कुरितु तिळिदुकॊंडॆवु. शापवन्नु तिळिद नंतर अवरु एनु माडिदरु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +87,11 @@ What did they do after hearing of that curse?'
 "Sauti said, 'The illustrious Sesha amongst them, of great renown, leaving his mother practised hard penances, living upon air and rigidly observing his vows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “महायश भगवान् शेषनु कद्रुवन्नु तॊरॆदु यतव्रतनागि, गाळियन्नु मात्र सेविसुत्ता विपुल तपस्सन्नु कैगॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तु भगवाञ्च्छेषः कद्रूं त्यक्त्वा महायशाः।  
@@ -102,6 +117,13 @@ _उग्रश्रवाजीने कहा—_ शौनक! उन न�
 <details><summary>Ganguli</summary>
 
 He practised these ascetic devotions, repairing to Gandhamadana, Vadri, Gokarna, the woods of Pushkara, and the foot of Himavat. And he passed his days in those sacred regions, some of which were sacred for their water and others for their soil in the rigid observance of his vows, with singleness of aim, and his passions under complete control.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंधमादन, बदरि, गोकर्ण, मत्तु पुष्करगळ अरण्यगळल्लि मत्तु हिमत् पर्वतदल्लि तपस्सु माडिदनु.
+
+ई ऎल्ल पुण्य तीर्थ-आयतनगळल्लि एकांतशीलनू, नियतव्रतनू, सतत जितेंद्रियनू आगिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -131,6 +153,13 @@ He practised these ascetic devotions, repairing to Gandhamadana, Vadri, Gokarna,
 <details><summary>Ganguli</summary>
 
 And the Grandsire of all, Brahma, saw that ascetic with knotted hair, clad in rags, and his flesh, skin, and sinews dried up owing to the hard penances he was practising.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जटॆ कट्टि हरुकु बट्टॆयन्नु धरिसि, चर्म-मांसगळु ऒणगिहोगि, घोर तपस्सन्नु तपिसुत्तिरुव आ प्रभुवन्नु पितामहनु नोडिदनु.
+
+तपिसुत्तिरुव सत्यधृतिगॆ पितामहनु हेळिदनु: “शेष! इदेनु माडुत्तिद्दीयॆ? लोकक्कॆ ऒळितन्नु माडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -167,6 +196,11 @@ And the Grandsire addressing him, that penance-practising one of great fortitude
 "And Sesha replied, 'My uterine brothers are all of wicked hearts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! निन्न ई तीव्र तपस्सिनिंद लोकगळु सुडुत्तिवॆ. शेष! निन्न हृदयदल्लिरुव बयकॆयन्नु ननगॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं हि तीव्रेण तपसा प्रजास्तापयसेऽनघ।  
@@ -192,6 +226,11 @@ And the Grandsire addressing him, that penance-practising one of great fortitude
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शेषनु हेळिदनु: “नन्न सहोदररॆल्लरू मंदचेतसरु. ननगॆ अवरॊडनॆ वासिसुवुदु बेड. भगवन्! इदन्ने ननगॆ करुणिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोदर्या मम सर्वे हि भ्रातरो मन्दचेतसः।  
@@ -215,6 +254,11 @@ _शेषनाग बोले—_ भगवन्! मेरे सब सह
 <details><summary>Ganguli</summary>
 
 I do not desire to live amongst them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु परस्पररल्लि सदा असूयॆ मत्तु शत्रुत्वदल्लिये निरतरागिद्दारॆ. आदुदरिंदले नानु तपस्सन्नु कैगॊंडॆनु. अवरन्नु नोडुवुदू बेडवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -248,6 +292,11 @@ I do not desire to live amongst them.
 Let this be sanctioned by thee. Like enemies they are always jealous of one another. I am, therefore, engaged in ascetic devotions. I will not see them even. They never show any kindness for Vinata and her son. Indeed, Vinata's son capable of ranging through the skies, is another brother of ours. They always envy him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पितामह! विनतॆ मत्तु अवळ मग, नम्म तम्म, वैनतेयरिगॆ अवरु सदा कष्टगळन्नु कॊडुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मर्षयन्ति ससुतां सततं विनतां च ते।  
@@ -273,6 +322,11 @@ Let this be sanctioned by thee. Like enemies they are always jealous of one anot
 And he, too, is much stronger owing to the bestowal of that boon by our father, the high-souled Kasyapa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆ महात्म कश्यपन वरदानदिंद महाबलनाद अवनन्नु द्वेषिसुत्ता बंदिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं च द्विषन्ति सततं स चापि बलवत्तरः।  
@@ -296,6 +350,11 @@ And he, too, is much stronger owing to the bestowal of that boon by our father, 
 <details><summary>Ganguli</summary>
 
 For these, I engaged in ascetic penances, and I will cast off this body of mine, so that I may avoid companionship with them, even in another state of life.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देहदिंद मुक्तियन्नु पडॆयलोसुगवे नानु ई तपस्सन्नु माडुत्तिरुवॆनु. याव कारणदिंदलू नानु अवरॊंदिगॆ जीविसलु बयसुवुदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -328,6 +387,11 @@ For these, I engaged in ascetic penances, and I will cast off this body of mine,
 "Unto Sesha who had said so, the Grandsire said, 'O Sesha, I know the behaviour of all thy brothers and their great danger owing to their offence against their mother.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “शेष! निन्न सहोदरर कुरितु ऎल्लवन्नू नानु तिळिदिद्देनॆ. अपराधगैदु तायियिंद पडॆद शापदिंद निन्न सहोदररल्लि महाभयविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमेवंवादिनं शेषं पितामह उवाच ह।  
@@ -351,6 +415,11 @@ For these, I engaged in ascetic penances, and I will cast off this body of mine,
 <details><summary>Ganguli</summary>
 
 But O Snake, a remedy (for this) hath been provided by me even beforehand. It behoveth thee not to grieve for thy brothers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भुजंगम! पूर्वदल्लिये नानु इदक्कॆ परिहारवन्नु माडिद्देनॆ. निन्न सहोदररॆल्लर सलुवागि नीनु शोकिस बेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -378,6 +447,11 @@ But O Snake, a remedy (for this) hath been provided by me even beforehand. It be
 O Sesha, ask of me the boon thou desirest. I have been highly gratified with thee and I will grant thee today a boon. O best of snakes, it is fortunate that thy heart hath been set on virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शेष! निनगिष्टवाद याव वरवन्नादरू केळु. निन्निंद परम प्रीतनाद नानु इंदु निनगॆ वरवन्नु कॊडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातॄणां तव सर्वेषां न शोकं कर्तुमर्हसि।  
@@ -398,6 +472,11 @@ O Sesha, ask of me the boon thou desirest. I have been highly gratified with the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पन्नगोत्तम! निन्न बुद्धियु धर्मदल्लि निरतवागिरुवुदन्नु गमनिसिद्देनॆ. निन्न बुद्धियु धर्मदल्लि इन्नू सुस्थिरवागिरलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -430,6 +509,11 @@ O Sesha, ask of me the boon thou desirest. I have been highly gratified with the
 Let thy heart be more and more firmly set on virtue.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शेषनु हेळिदनु: “प्रपितामह! ईश्वर, धर्म मत्तु तपस्सिनल्लि नन्न बुद्धियु रमिसुत्तिरलि. इदे नन्न बयकॆय वर.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष एव वरो देव काङ्क्षितो मे पितामह।  
@@ -459,6 +543,11 @@ _शेषजीने कहा—_ देव! पितामह! परमे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “शेष! निन्न ई दम मत्तु प्रशमनगळिंद प्रीतनागिद्देनॆ. प्रजाहितक्कोस्कर नन्न नियोगदंतॆ नानु हेळुव ई कार्यवू निन्निंद आगलि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -496,6 +585,11 @@ _ब्रह्माजी बोले—_ शेष! तुम्हार�
 "Sesha said, 'O divine Lord of all creatures, O bestower of boons, O lord of the Earth, lord of every created thing, lord of the universe, I will, even as thou sayest hold the Earth steady.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शेष! पर्वत, कणिवॆ, सागर, पट्टणगळन्नु हॊत्तु ओलाडुत्तिरुव ई महियु अचलवागिरुवंतॆ नीनु अवळन्नु सरियागि हॊत्ति निल्लु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमां महीं शैलवनोपपन्नां  
@@ -529,6 +623,11 @@ _ब्रह्माजी बोले—_ शेष! तुम्हार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शेषनु हेळिदनु: “देव! वरद! प्रजापति! महीपति! भूतपति! जगत्पति! प्रजापति! निन्न हेळिकॆयंतॆ ई महियन्नु निश्चलवागि नन्न शिरदमेलॆ हॊरुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -580,6 +679,11 @@ Therefore, O lord of all creatures, place her on my head.'
 "Sauti continued, 'Then the elder brother of the king of the snakes, entering a hole, passed to the other side of the Earth, and holding her, supported with his head that goddess with her belt of seas passing all round.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “भुजंगमोत्तम शेष! महिय अडियल्लि होगु. निनगॆ अवळे दारियन्नु माडिकॊडुवळु. ई भूमियन्नु नीनु हॊरुवुदरिंद ननगॆ महा प्रियवादुदन्नु माडिदहागॆ आगुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधो महीं गच्छ भुजङ्गमोत्तम  
@@ -608,6 +712,11 @@ _ब्रह्माजीने कहा—_ नागराज शेष! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “नागगळ अग्रज आ प्रभुवु “हागॆये आगलि” ऎंदु हेळि, दरवन्नु प्रवेशिसि, महीदेवियन्नु शिरद मेलॆ हॊत्तु ई समुद्रनेमियन्नु परिग्रहिसिदनु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -647,6 +756,11 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 So ends the thirty-sixth section in the Astika Parva of the Adi Parva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “शेष! ऒब्बने ई महियन्नु धारणमाडिद नीनु नागगळल्लॆल्ला उत्तमनू धर्मदेवनू आगिद्दीयॆ. इंद्र मत्तु नानु मात्र ई महियन्नु हॊरबल्लॆवु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शेषोऽसि नागोत्तम धर्मदेवो  
@@ -684,6 +798,11 @@ _तदनन्तर ब्रह्माजी बोले—_ नागो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “ई रीति विभु ब्रह्मन शासनदंतॆ प्रतापि नाग अनंतनु भूमिय अडियल्लि वासिसुत्ता ऒब्बने ई वसुधॆयन्नु हॊत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधोभूमौ वसत्येवं नागोऽनन्तः प्रतापवान्।  
@@ -710,6 +829,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भगवान् अमरोत्तम पितामहनु वैनतेय सुपर्णनन्नु अनंतन सखनागि नियोजिसिदनु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -745,6 +869,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! इ�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अनन्त नागके चले जानेपर नागोंने महाबली वासुकिका नागराजके पदपर उसी प्रकार अभिषेक किया, जैसे देवताओंने इन्द्रका देवराजके पदपर अभिषेक किया था।
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि शेषवृत्तकथन ऎन्नुव मूवत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

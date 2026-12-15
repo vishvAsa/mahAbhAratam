@@ -14,6 +14,11 @@ title_full = "183 भीष्मको अष्टवसुओंसे प्
 
 भीष्मको अष्टवसुओंसे प्रस्वापनास्त्रकी प्राप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ऒंदु रात्रि वसुगळु कनसिनल्लि बंदु भीष्मनिगॆ प्रस्वापवॆंब अस्त्रवन्नु बळसॆंदु सूचिसिदुदु (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -30,6 +35,11 @@ title_full = "183 भीष्मको अष्टवसुओंसे प्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजेंद्र! विशांपते! आ रात्रि नानु ब्राह्मणरिगॆ, पितृगळिगॆ, देवतॆगळॆल्लरिगू, रात्रि संचरिसुव ऎल्ल भूतगळिगू, रात्रिगू तलॆबागि नमस्करिसि, एकांतद शयनवन्नु तलुपि मनस्सिनल्लिये चिंतिसिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -65,6 +75,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 "Bhishma said, 'Then, O great king, during the night, having bowed unto the Brahmanas, the Rishis, the gods, and all those creatures that wander during the dark, and also all the kings of the earth, I laid myself down on my bed, and in the solitude of my room, I began to reflect in the following way.--For many days hath this fierce combat of terrible consequence lasted between myself and Jamadagni.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“जामदग्नि मत्तु नन्न ई परमदारुण मत्तु महात्यय युद्धवु ईग बहळ दिनगळिंद नडॆयुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जामदग्न्येन मे युद्धमिदं परमदारुणम्।  
@@ -88,6 +103,11 @@ _भीष्मजी कहते हैं—_ राजेन्द्र! �
 <details><summary>Ganguli</summary>
 
 I am unable, however, to vanquish on the field of battle that Rama of mighty energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु महावीर्य, महाबल, विप्र जामदग्नि रामनन्नु समर रणदल्लि जयिसलु साद्यनागिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -119,6 +139,11 @@ I am unable, however, to vanquish on the field of battle that Rama of mighty ene
 <details><summary>Ganguli</summary>
 
 If indeed, I am competent to vanquish in battle that Brahmana of mighty strength, viz., Jamadagni's son of great prowess, then let the gods kindly show themselves to me this night!--Mangled with arrows as I lay asleep, O great king, that night on my right side, towards the morning, those foremost of Brahmanas who had raised me when I had fallen down from my car and held me up and said unto me--Do not fear--and who had comforted me, showed themselves to me, O king, in a dream! And they stood surrounding me and said these words.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रतापवान् जामदग्नियन्नु नानु जयिसलु शक्यनॆंदादरॆ प्रसन्नरागि देवतॆगळु ई रात्रि ननगॆ काणिसिकॊळ्ळलि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -153,6 +178,11 @@ If indeed, I am competent to vanquish in battle that Brahmana of mighty strength
 <details><summary>Ganguli</summary>
 
 Listen to them as I repeat them to thee, O perpetuator of Kuru's race!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! आग नानु बाणगळिंद गायगॊंड बलभागदल्लि रात्रि मलगिदॆनु. बॆळगागुत्तदॆ ऎन्नुव समयदल्लि नानु रथदिंद बिद्दाग मेलॆत्ति हॆदरबेड ऎंदु संतविसि धैर्यवन्नित्तिद्द आ विप्ररे स्वप्नदल्लि काणिसिकॊंडरु. नन्नन्नु सुत्तुवरॆदु हेळिद मातुगळन्नु केळु कुरूद्वह!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -194,6 +224,11 @@ Listen to them as I repeat them to thee, O perpetuator of Kuru's race!
 Rise, O Ganga's son, thou needst have no fear! We will protect thee, for thou art our own body!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ऎद्देळु! गांगेय! भयपडबेड! निनगॆ याव रीतिय भयवू इल्ल. नरव्याघ्र! नम्मदे शरीरवागिरुव निन्नन्नु नावु रक्षिसुत्तेवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तिष्ठ मा भैर्गाङ्गेय न भयं तेऽस्ति किंचन।  
@@ -217,6 +252,11 @@ Rise, O Ganga's son, thou needst have no fear! We will protect thee, for thou ar
 <details><summary>Ganguli</summary>
 
 Rama, the son of Jamadagni, will never be able to vanquish thee in battle!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जामदग्नि रामनु रणदल्लि ऎंदू निन्नन्नु गॆल्ललारनु. भरतर्षभ! नीने समरदल्लि रामनन्नु गॆल्लुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -244,6 +284,13 @@ Rama, the son of Jamadagni, will never be able to vanquish thee in battle!
 <details><summary>Ganguli</summary>
 
 Thou, O bull of Bharata's race, wilt be the conqueror of Rama in combat! This beloved weapon, O Bharata, called Praswapa, appertaining to the lord of all creatures, and forged by the divine artificer, will come to thy knowledge, for it was known to thee in thy former life!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु ई प्रियवाद अस्त्रवन्नु गुरुतिसुत्तीयॆ. एकॆंदरॆ निन्न पूर्व देहधारणॆयल्लि इदन्नु नीनु तिळिदिद्दॆ.
+
+भारत! प्रस्वापवॆंब हॆसरिन इदन्नु प्रजापतिगागि विश्वकर्मनु निर्मिसिदनु. इदु रामनिगू अथवा भूमियल्लिरुव याव पुरुषनिगू गॊत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -284,6 +331,11 @@ Thou, O bull of Bharata's race, wilt be the conqueror of Rama in combat! This be
 <details><summary>Ganguli</summary>
 
 Neither Rama, nor any person on earth is acquainted with it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! नराधिप! अदन्नु स्मरिसिकॊंडु चॆन्नागि प्रयोगिसु. ई अस्त्रदिंद रामनु सायुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -336,6 +388,11 @@ Recollect it, therefore, O thou of mighty arms, and apply it with strength! O ki
 With it, O Kaurava, thou wilt be able to check all persons endued with mighty energy! O king, Rama will not be slain outright by it, thou shalt not, therefore, O giver of honours, incur any sin by using it! Afflicted by the force of this thy weapon, the son of Jamadagni, will fall asleep!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मानद! इदरिंद नीनु यावुदे पापवन्नू हॊंदुवुदिल्ल. ई बाणद बलदिंद पीडितनागि जामदग्नियु निद्दॆमाडुत्तानॆ अष्टॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एनसा न तु संयोगं प्राप्स्यसे जातु मानद।  
@@ -359,6 +416,11 @@ With it, O Kaurava, thou wilt be able to check all persons endued with mighty en
 <details><summary>Ganguli</summary>
 
 Vanquishing him thus, thou wilt again awaken him in battle, O Bhishma, with that dear weapon called Samvodhana!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्म! इदरिंद अवनन्नु सोलिसि निनगॆ प्रियवाद संबोदनास्त्रदिंद अवनन्नु पुनः ऎच्चरिसबल्लॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -386,6 +448,11 @@ Vanquishing him thus, thou wilt again awaken him in battle, O Bhishma, with that
 Do what we have told thee, O Kauravya, in the morning, stationed on thy car. Asleep or dead we reckon it as the same, O king, Rama will not surely die!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! प्रभातदल्लि रथदल्लिद्दु हीगॆ माडु. मलगिरुव अथवा सत्तिरुववरन्नु नावु समनागि काणुत्तेवल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं कुरुष्व कौरव्य प्रभाते रथमास्थितः।  
@@ -411,6 +478,11 @@ Do what we have told thee, O Kauravya, in the morning, stationed on thy car. Asl
 Apply, therefore, this Praswapa weapon so happily thought of!--Having said this, O king, those foremost of Brahmanas, eight in number and resembling one another in form, and possessed of effulgent bodies, all vanished from my sight!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! रामनु ऎंदू सायुवुदिल्ल. आदन्नु नॆनपिगॆ तंदुकॊंडु ई प्रस्वापवन्नु बळसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च रामेण मर्तव्यं कदाचिदपि पार्थिव।  
@@ -431,6 +503,11 @@ Apply, therefore, this Praswapa weapon so happily thought of!--Having said this,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हीगॆ हेळि आ ऎंटु ऒंदे रूपदवराद, भास्वरमूर्तराद द्विजोत्तमरॆल्लरू अंतर्हितरादरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वान्तर्हिता राजन् सर्व एव द्विजोत्तमाः।  
@@ -440,6 +517,11 @@ Apply, therefore, this Praswapa weapon so happily thought of!--Having said this,
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! ऐसा कहकर वे वसुस्वरूप सभी श्रेष्ठ ब्राह्मण अदृश्य हो गये। वे आठों समान रूपवाले थे। उन सबके शरीर तेजोमय प्रतीत होते थे॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि अंबोऽपाख्यान पर्वदल्लि भीष्मप्रस्वापनास्त्रलाभदल्लि नूराऎंभत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

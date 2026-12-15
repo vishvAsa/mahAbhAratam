@@ -14,6 +14,11 @@ title_full = "283 वानर-सेनाका संगठन, सेतु�
 
 वानर-सेनाका संगठन, सेतुका निर्माण, विभीषणका अभिषेक और लंकाकी सीमामें सेनाका प्रवेश तथा अंगदको रावणके पास दूत बनाकर भेजना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+रामनु सुग्रीव मत्तु इतर कपींद्रर सेनॆगळॊडनॆ समुद्र तीरक्कॆ बंदुदु (1-22). समुद्र राजन सलहॆयंतॆ देवशिल्पि विश्वकर्मन मग वानर नलनिंद सागरक्कॆ सेतुवॆयु निर्माणवादुदु (23-45). अल्लिये विभीषणनॊंदिगॆ रामनु सख्यवन्नु बॆळॆसिदुदु (46-54).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "283 वानर-सेनाका संगठन, सेतु�
 <details><summary>Ganguli</summary>
 
 "Markandeya said, 'It was on the breast of that very hill where Rama was seated with those foremost of monkeys that great monkey chiefs at the command of Sugriva, began to flock together.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “आग अल्लि रामनु अवरॊंदिगॆ कुळितुकॊंडिरलु, सुग्रीवन वचनदंतॆ कपिश्रेष्ठरु बंदु सेरिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 The father-in-law of Vali, the illustrious Sushena, accompanied by a thousand crores of active apes, came to Rama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वालिय माव श्रीमान् सुषेणनु कोटिसहस्र तरस्वि वानररन्नॊडगूडि रामनल्लिगॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृतः कोटिसहस्रेण वानराणां तरस्विनाम्।  
@@ -83,6 +98,11 @@ The father-in-law of Vali, the illustrious Sushena, accompanied by a thousand cr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महावीरराद वानरेंद्ररिब्बरु गज मत्तु गवय प्रतियॊब्बरू नूरु कोटि कपिगळॊंदिगॆ बंदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +127,11 @@ The father-in-law of Vali, the illustrious Sushena, accompanied by a thousand cr
 <details><summary>Ganguli</summary>
 
 And those two foremost of monkeys endued with mighty energy, viz., Gaya and Gavakshya, each accompanied by a hundred crores of monkeys, showed themselves there. And, O king, Gavakshya also of terrible mien and endued with a bovine tail, showed himself there, having collected sixty thousand crores of monkeys.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! भीमदर्शन गोलांगुल गवाक्षनु आरु कोटि साविर कपिगळन्नु करॆदुकॊंडु काणिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -140,6 +165,11 @@ And those two foremost of monkeys endued with mighty energy, viz., Gaya and Gava
 And the renowned Gandhamadana, dwelling on the mountains of the same name, collected a hundred thousand crores of monkeys.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधमादनदल्लि वासिसुव प्रसिद्ध गंधमादननु कोटिसहस्र उग्र कपिगळन्नु करॆतंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धमादनवासी तु प्रथितो गन्धमादनः।  
@@ -171,6 +201,11 @@ And the renowned Gandhamadana, dwelling on the mountains of the same name, colle
 And the intelligent and mighty monkey known by the name of Panasa mustered together fifty-two crores of monkeys.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पनस ऎंब हॆसरिन मेधावी सुमहाबल वानरनु हत्तु, हन्नॆरडु मत्तु मूवत्तैदु कोटि वानररन्नु करॆतंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पनसो नाम मेधावी वानरः सुमहाबलः।  
@@ -196,6 +231,11 @@ And the intelligent and mighty monkey known by the name of Panasa mustered toget
 And that foremost and illustrious of monkeys named Dadhimukha of mighty energy mustered a large army of monkeys possessed of terrible prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दधिमुख ऎंब हॆसरिन श्रीमान्, वीर्यवान् कपिवृद्धनू कूड भीम तेजस्सिन कपिगळ महासेनॆयन्नु तंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रीमान् दधिमुखो नाम हरिवृद्धोऽतिवीर्यवान्।  
@@ -215,6 +255,11 @@ And that foremost and illustrious of monkeys named Dadhimukha of mighty energy m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जांबवंतनु नूरुकोटिसाविर भीमकर्मिगळाद कप्पु मत्तु बिळी मुखगळ करडिगळॊंदिगॆ काणिसिकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -241,6 +286,11 @@ And that foremost and illustrious of monkeys named Dadhimukha of mighty energy m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! इवु मत्तु इन्नू इतर बहळ कपिनायकरु असंख्य सेनॆगळॊंदिगॆ रामन कारणक्कॆ सेरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते चान्ये च बहवो हरियूथपयूथपाः।  
@@ -260,6 +310,11 @@ And that foremost and illustrious of monkeys named Dadhimukha of mighty energy m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शिरीषकुसुमदंतिद्द अवरु सिंहनाद माडुत्ता अल्लिंदल्लिगॆ ओडुत्तिद्दाग तुमुल शब्धवु केळिबंदितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -286,6 +341,11 @@ And that foremost and illustrious of monkeys named Dadhimukha of mighty energy m
 And Jamvuvan showed himself there with a hundred thousand crores of black bears of terrible deeds and faces having the Tilaka mark. And these and many other chiefs of monkey-chiefs, countless in number, O king, came there for aiding Rama's cause. And endued with bodies huge as mountain-peaks and roaring like lions, loud was the uproar that was heard there made by those monkeys running restlessly from place to place. And some of them looked like mountain-peaks, and some looked like buffaloes.
 
 And some were of the hue of autumnal clouds and the faces of some were red as vermillion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु गिरिशिखरगळंतिद्दरॆ कॆलवरु गात्रदल्लि ऎम्मॆगळंतिद्दरु, मळॆगालद मोडगळिंतिद्दरु, मत्तु तेय्द कुंकुमद बण्णद मुखवुळ्ळवरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -318,6 +378,11 @@ And some were of the hue of autumnal clouds and the faces of some were red as ve
 And some rose high, and some fell down, and some cut capers, and some scattered the dust, as they mustered together from various directions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुप्पळिसुत्तिद्द, कॆळगॆ बीळुत्तिद्द, हारुत्तिद्द वानररु धूळॆब्बिसि ऎल्ल कडॆगळिंदलू बंदु सेरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पतन्तः पतन्तश्च प्लवमानाश्च वानराः।  
@@ -341,6 +406,11 @@ And some rose high, and some fell down, and some cut capers, and some scattered 
 <details><summary>Ganguli</summary>
 
 And that monkey army, vast as the sea at full tide, encamped there at Sugriva's bidding.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नॆरॆबंद सागरदंतिद्द आ वानर महालोकवु सुग्रीवन अनुमतियंतॆ अल्लिये बीडुबिट्टितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -368,6 +438,11 @@ And that monkey army, vast as the sea at full tide, encamped there at Sugriva's 
 <details><summary>Ganguli</summary>
 
 And after those foremost of monkeys had mustered from every direction, the illustrious descendant of Raghu, with Sugriva by his side, set out in an auspicious moment of a very fair day under a lucky constellation, accompanied by that host arrayed in order of battle, as if for the purpose of destroying all the worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग प्रशस्त दिन नक्षत्रद मंगळ मुहूर्तदल्लि श्रीमान् राघवनु सुग्रीवनॊंदिगॆ, लोकगळन्ने चिंदिमाडुवंतॆ व्यूहगळल्लि रचितगॊंडिरुव अल्लि सेरिरुव ऎल्ल कपींद्रर सेनॆगळॊंदिगॆ हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -400,6 +475,11 @@ And after those foremost of monkeys had mustered from every direction, the illus
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ सेनॆय मुंदॆ मारुतात्मज हनूमंतनिद्दनु; स्वल्पवू भयविल्लद सौमित्रियु अदर हिंबागवन्नु रक्षिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुखमासीत् तु सैन्यस्य हनूमान् मारुतात्मजः।  
@@ -431,6 +511,11 @@ And after those foremost of monkeys had mustered from every direction, the illus
 And Hanuman, the son of the Wind-god, was in the van of that host, while the rear was protected by the fearless son of Sumitra. And surrounded by the monkey-chiefs, those princes of Raghu's house with fingers cased in guana skin, shone, as they went, like the Sun and the Moon in the midst of the planets.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोधांगुलिगळन्नु कट्टिद आ राघवरिब्बरू महामात्रराद कपिगळ मध्यदल्लि ग्रहगळ मध्यॆ चंद्र-सूर्यरंतॆ शोभिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बद्धगोधाङ्गुलित्राणौ राघवौ तत्र जग्मतुः।  
@@ -454,6 +539,11 @@ And Hanuman, the son of the Wind-god, was in the van of that host, while the rea
 <details><summary>Ganguli</summary>
 
 And that monkey host armed with stones and Sala and Tala trees, looked very much like a far-extending field of corn under the morning sun.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शाल, ताल, शिलायुधगळन्नु हिडिदु होगुत्तिरुव आ कपिसेनॆयु सूर्योदयदल्लि विस्तारवाद भत्तद गद्दॆयंतॆ तोरुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -492,6 +582,11 @@ And that monkey host armed with stones and Sala and Tala trees, looked very much
 And that mighty army, protected by Nala and Nila and Angada and Kratha and Mainda and Dwivida, marched forth for achieving the purpose of Raghava.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनल, नील, अंगद, क्राथ, मैंद, द्विविदरिंद पालित आ अतिदॊड्ड सेनॆयु राघवन कार्यसिद्धिगागि हॊरटितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नलनीलाङ्गदक्राथमैन्दद्विविदपालिता ।  
@@ -517,6 +612,11 @@ And that mighty army, protected by Nala and Nila and Angada and Kratha and Maind
 <details><summary>Ganguli</summary>
 
 And encamping successively, without interruption of any kind, on wide and healthy tracts and valleys abounding with fruits and roots and water and honey and meat, the monkey host at last reached the shores of the briny sea.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बहुमूलफलगळन्नुळ्ळ, मधुमांसगळु हेरळवागिद्द, शुद्ध नीरिद्द सुंदर प्रदेशगळन्नु दाटि, अल्लल्लि गिरिकंदरगळल्लि निराबाधरागि बीडुबिडुत्ता, आ कपिसेनॆयु उपायदंतॆ उप्पिननीरिन सागरदंचिगॆ बंदितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -554,6 +654,11 @@ And encamping successively, without interruption of any kind, on wide and health
 And like unto a second ocean, that mighty army with its countless colours, having reached the shores of sea, took up its abode there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎरडनॆय सागरवो ऎंबंतिद्द आ बहुध्वजगळ बलवु तीरदल्लिद्द वनदल्लि बीडुबिट्टितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वितीयसागरनिभं तद् बलं बहुलध्वजम्।  
@@ -579,6 +684,11 @@ And like unto a second ocean, that mighty army with its countless colours, havin
 Then the illustrious son of Dasaratha, addressing Sugriva amongst all those foremost monkeys, spoke unto him these words that were suited to the occasion, 'This army is large. The ocean also is difficult to cross. What contrivance, therefore, commends itself to thee for crossing the ocean?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर श्रीमान् दाशरथियु मानरमुख्यर मध्यदल्लि सुग्रीवनिगॆ कालक्कॆ तक्कंतह ई मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दाशरथिः श्रीमान् सुग्रीवं प्रत्यभाषत।  
@@ -598,6 +708,11 @@ Then the illustrious son of Dasaratha, addressing Sugriva amongst all those fore
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ई सागरवन्नु लंघिसुव एनादरू उपायवु निम्मल्लि इदॆये? ई सेनॆयादरो अती दॊड्डदु. सागरवू कूड दुस्तरवागिदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -622,6 +737,11 @@ Then the illustrious son of Dasaratha, addressing Sugriva amongst all those fore
 <details><summary>Ganguli</summary>
 
 At these words, many vain-glorious monkeys answered, 'We are fully able to cross the sea.' This answer, however, was not of much use, as all could not avail of that means.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि तीव्रबुद्धिय कॆलवु वानररु हेळिदरु: “वानररु ई सागरद विस्तिर्णवन्नु लंघिसलु असमर्थरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -649,6 +769,11 @@ At these words, many vain-glorious monkeys answered, 'We are fully able to cross
 Some of the monkeys proposed to cross the sea in boats, and some in rafts of various kinds. Rama, however, conciliating them all, said, 'This cannot be.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु दोणिगळ कुरितु योचिसिदरॆ कॆलवरु विविध रीतिय हारुविकॆयु बग्गॆ सूचिसिदरु. रामनु आ ऎल्लरन्नू संतविसि “अल्ल” ऎंदु उत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केचिन्नौभिर्व्यवस्यन्ति केचिच्च विविधैः प्लवैः।  
@@ -674,6 +799,11 @@ Some of the monkeys proposed to cross the sea in boats, and some in rafts of var
 'The sea here is a full hundred Yojanas in width.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“वीररे! ऎल्ल वानररू नूरुयोजन विस्तीर्णवन्नु दाटलु शक्तरिल्ल. इदु निम्म अंतिम निर्धारवल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतयोजनविस्तारं न शक्ताः सर्ववानराः।  
@@ -693,6 +823,11 @@ Some of the monkeys proposed to cross the sea in boats, and some in rafts of var
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई महासेनॆयन्नु दाटिसलु बेकागुवष्टु दोणिगळिल्ल. अल्लदे नम्मंथवरु एकॆ वणिजरिगॆ उपघातवॆसगबेकु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -725,6 +860,11 @@ Some of the monkeys proposed to cross the sea in boats, and some in rafts of var
 All the monkeys, ye heroes, will not be able to cross it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विस्तीर्णवाद ई सेनॆयु भागवादरॆ शत्रुवु आक्रमण माडबल्लनु. हारिहोगुवुदरिंदागली अथवा तॆप्पगळ मेलॆ होगि इदन्नु दाटलारॆवु ऎंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विस्तीर्णं चैव नः सैन्यं हन्याच्छिद्रेण वै परः।  
@@ -755,6 +895,11 @@ All the monkeys, ye heroes, will not be able to cross it.
 This proposal, therefore, that ye have made, is not consonant to reason. Besides we have not the number of boats necessary for carrying all our troops. How, again, can one like us raise such obstacles in the way of the merchants? Our army is very large. The foe wilt make a great havoc if a hole is detected. Therefore, to cross the sea in boats and rafts doth not recommend itself to me. I will, however, pray to the Ocean for the necessary means. Foregoing food, I will lie down on the shore. He will certainly show himself to me.
 
 If, however, he doth not show himself, I will chastise him then by means of my great weapons that are more blazing than fire itself and are incapable of being baffled!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु ई जलनिधियन्नु बाणगळिंद हॊडॆदु नीरन्नु हिंदॆसरिसुत्तेनॆ. आग कॆळगॆ वासिसुववनु ननगॆ काणिसिकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -798,6 +943,11 @@ If, however, he doth not show himself, I will chastise him then by means of my g
 Having said these words, both Rama and Lakshmana touched water and duly laid themselves down on a bed of kusa grass on the seashore.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ अवनु ननगॆ मार्गवन्नु तोरिसदे इद्दरॆ, अग्नि-वायुगळन्नु कारुव महास्त्रगळिंद इदन्नु सुडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चेद् दर्शयिता मार्गं धक्ष्याम्येनमहं ततः।  
@@ -817,6 +967,11 @@ Having said these words, both Rama and Lakshmana touched water and duly laid the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि राघवनु सौमित्रियॊडनॆ विधिवत्तागि नीरन्नु मुट्टि, कुशवन्नु हरडि, जलनिधियन्नु हिंदॆ सरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -841,6 +996,11 @@ Having said these words, both Rama and Lakshmana touched water and duly laid the
 <details><summary>Ganguli</summary>
 
 The divine and illustrious Ocean then that lord of male and female rivers, surrounded by aquatic animals, appeared unto Rama in a vision.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग नदनदिगळ पति, देव, श्रीमान् सगरनादरो नीरिन गणगळिंद आवृतनागि राघवन स्वप्नदल्लि काणिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -871,6 +1031,11 @@ The divine and illustrious Ocean then that lord of male and female rivers, surro
 <details><summary>Ganguli</summary>
 
 And addressing Rama in sweet accents, the genius of the Ocean, surrounded by countless mines of gems, said, 'O son of Kausalya, tell me what aid, O bull among men, I am to render thee!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कौसल्यॆय मगने” ऎंदु करॆदु मधुर मातिनल्लि नूरारु रत्नाकररॊंदिगॆ आवृतनाद अवनु हीगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -908,6 +1073,11 @@ And addressing Rama in sweet accents, the genius of the Ocean, surrounded by cou
 I also have sprung from the race of Ikshwaku and am, therefore, a relative of thine!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पुरुषर्षभ! निनगॆ नानु हेगॆ सहाय माडलि हेळु.” रामनु उत्तरिसिदनु: “नानु इक्ष्वाकु, निन्न कुलदवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रूहि किं ते करोम्यत्र साहाय्यं पुरुषर्षभ।  
@@ -938,6 +1108,11 @@ I also have sprung from the race of Ikshwaku and am, therefore, a relative of th
 Rama replied unto him, saying, 'O lord of rivers, male and female, I desire thee to grant me a way for my troops, passing along which I may slay the Ten-headed (Ravana), that wretch of Pulastya's race!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नदनदीपते! नन्न सैन्यक्कॆ मार्गवन्नु माडिकॊडबेकॆंदु बयसुत्तेनॆ. हीगॆ होगि नानु पौलस्त्यर पापि दशग्रीवनन्नु संहरिसबल्लॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मार्गमिच्छामि सैन्यस्य दत्तं नदनदीपते।  
@@ -961,6 +1136,11 @@ Rama replied unto him, saying, 'O lord of rivers, male and female, I desire thee
 <details><summary>Ganguli</summary>
 
 If thou dost not grant the way I beg of thee, I will then dry thee up by means of my celestial arrows inspired with mantras!' And hearing these words of Rama, the genius of Varuna's abode, joining his hands, answered in great affliction, 'I do not desire to put any obstacle in thy way. I am no foe of thine!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ याचिसिद मार्गवन्नु नीनु ननगॆ नीडदिद्दरॆ, प्रतिमंत्रिसिद द्विव्यास्त्र बाणगळिंद निन्नन्नु ऒणगिसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -988,6 +1168,11 @@ If thou dost not grant the way I beg of thee, I will then dry thee up by means o
 Listen, O Rama, to these words, and having listened, do what is proper! If, at thy command, I get a way for the passage of thy army, others then, from strength of their bows, will command me to do the same!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळुत्तिरुव रामनन्नु केळिद वरुणालयनु  व्यथितनागि, कैमुगिदु निंतु ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवं ब्रुवतः श्रुत्वा रामस्य वरुणालयः।  
@@ -1013,6 +1198,11 @@ Listen, O Rama, to these words, and having listened, do what is proper! If, at t
 In thy army there is a monkey of the name of Nala, who is a skilful mechanic.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नानु निन्नन्नु तडॆयलु बयसुवुदिल्ल. निनगॆ विघ्नवन्नुंटुमाडुवुदिल्ल. राम! नानु हेळुव ई मातुगळन्नु केळि माडबेकादुदन्नु माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेच्छामि प्रतिघातं ते नास्मि विघ्नकरस्तव।  
@@ -1032,6 +1222,11 @@ In thy army there is a monkey of the name of Nala, who is a skilful mechanic.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ मुंदॆ सागलु कादिरुव निन्न सेनॆगॆ निन्न आज्ञॆयंतॆ दारियन्नु कॊट्टरॆ अन्यरू कूड धनुस्सिन बलदिंद ननगॆ आज्ञापिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1063,6 +1258,11 @@ In thy army there is a monkey of the name of Nala, who is a skilful mechanic.
 And endued with great strength, Nala is the son of Tashtri, the divine artificer of the Universe. And whether it is wood, or grass or stone, that he will throw into my waters, I will support the same on my surface, and thus wilt thou have a bridge (over which to pass)!' And having said these words, the genius of the Ocean disappeared. And Rama awaking, called Nala unto him and said, 'Build thou a bridge over the sea! Thou alone, I am sure, art able to do it!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्नल्लि शिल्पिगळिंद गौरविसल्पट्ट, देवशिल्पि बलवान् विश्वकर्मन मग नल ऎंब हॆसरिन वानरनिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्ति त्वत्र नलो नाम वानरः शिल्पिसम्मतः।  
@@ -1083,6 +1283,11 @@ And endued with great strength, Nala is the son of Tashtri, the divine artificer
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु कड्डियन्नागली, हुल्लन्नागली अथवा कल्लन्नागली नन्नल्लि ऎसॆदरॆ अवॆल्लवन्नू नानु तेलिसुत्तेनॆ. अदु निनगॆ सेतुवॆयागुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स यत् काष्ठं तृणं वापि शिलां वा क्षेप्स्यते मयि।  
@@ -1102,6 +1307,11 @@ And endued with great strength, Nala is the son of Tashtri, the divine artificer
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि अवनु अंतर्धाननागलु रामनु नलनिगॆ हेळिदनु: “समुद्रदल्लि सेतुवॆयन्नु कट्टु. नीनु इदरल्लि शक्त ऎंदु नन्न मत.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1128,6 +1338,11 @@ And endued with great strength, Nala is the son of Tashtri, the divine artificer
 And it was by this means that the descendant of Kakutstha's race caused a bridge to be built that was ten Yojanas in width and a hundred Yojanas in length.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई उपायदिंद काकुत्स्थनु हत्तु योजनॆ अगलद नूरु योजनॆ उद्दद सेतुवॆयन्नु कट्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनोपायेन काकुत्स्थः सेतुबन्धमकारयत् ।  
@@ -1151,6 +1366,11 @@ And it was by this means that the descendant of Kakutstha's race caused a bridge
 <details><summary>Ganguli</summary>
 
 And to this day that bridge is celebrated over all the world by the name of Nala's bridge. And having completed that bridge, Nala, of body huge as a hill, came away at the command of Rama.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नलसेतुवॆंदु करॆयल्पडुव अदु रामन आज्ञॆयंतॆ गिरियंतॆ ईगलू निंतिद्दु, भुवियल्लि प्रसिद्धवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1183,6 +1403,11 @@ And to this day that bridge is celebrated over all the world by the name of Nala
 "And while Rama was on this side of the ocean, the virtuous Vibhishana, the brother of the king of the Rakshasas accompanied by four of his counsellors, came unto Rama. And the high-souled Rama received him with due welcome.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिये राक्षसेंद्रन तम्म धर्मात्म विभीषणनु तन्न नाल्वरु सचिवरॊंदिगॆ बंदु सेरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रस्थं स तु धर्मात्मा समागच्छद् विभीषणः।  
@@ -1206,6 +1431,11 @@ And to this day that bridge is celebrated over all the world by the name of Nala
 <details><summary>Ganguli</summary>
 
 Sugriva, however, feared, thinking he might be a spy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महामनस्वि रामनु अवनन्नु स्वागतिसि स्वीकरिसिदनु. अवनु गूढचरनिरबहुदॆंदु सुग्रीवनु शंकिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1249,6 +1479,11 @@ Sugriva, however, feared, thinking he might be a spy.
 The son of Raghu, meanwhile perfectly satisfied (with Vibhishana) in consequence of the sincerity of his exertions and the many indications of his good conduct, worshipped him with respect.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राघवनादरो अवन चेष्टॆ, चरित मत्तु इंगितगळन्नु  चॆन्नागि परीक्षिसि तृप्तनागि अवनन्नु सत्करिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राघवः सत्यचेष्टाभिः सम्यक् च चरितेङ्गितैः।  
@@ -1272,6 +1507,11 @@ The son of Raghu, meanwhile perfectly satisfied (with Vibhishana) in consequence
 <details><summary>Ganguli</summary>
 
 And he also installed Vibhishana in the sovereignty of all the Rakshasas and made him his own junior counsellor, and a friend of Lakshmana's.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विभीषणनन्नु सर्व राक्षसर राजनन्नागि अभिषेकिसि अवनन्नु लक्ष्मणन मंत्रि, अनुचर मत्तु स्नेहितनन्नागि माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1300,6 +1540,11 @@ And he also installed Vibhishana in the sovereignty of all the Rakshasas and mad
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! विभीषणन सलहॆयंतलू अवनु सेतुवॆय मूलक ऒंदु तिंगळ अवधियल्लि सैन्यदॊंदिगॆ आ महार्णववन्नु दाटिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विभीषणमते चैव सोऽत्यक्रामन्महार्णवम् ।  
@@ -1323,6 +1568,11 @@ And he also installed Vibhishana in the sovereignty of all the Rakshasas and mad
 <details><summary>Ganguli</summary>
 
 And it was under Vibhishana's guidance, O king, that Rama with all his troops crossed the great ocean by means of that bridge in course of a month. And having crossed the ocean and arrived at Lanka, Rama caused its extensive and numerous gardens to be devastated by his monkeys.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि होगि ऒंदागि बहुसंख्यॆगळल्लिद्द कपिगळ मूलक विस्तारवागिद्द लंकॆय अनेक  उद्यानगळन्नु ध्वंसमाडिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1355,6 +1605,11 @@ And it was under Vibhishana's guidance, O king, that Rama with all his troops cr
 And while Rama's troops were there, two of Ravana's counsellors and officers, named Suka and Sarana, who had come as spies, having assumed the shape of monkeys, were seized by Vibhishana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि वानररूपदल्लिद्द रावणन इब्बरु चार राक्षस शुक मत्तु सारणरन्नु विभीषणनु हिडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तौ रावणामात्यौ मन्त्रिणौ शुकसारणौ।  
@@ -1378,6 +1633,11 @@ And while Rama's troops were there, two of Ravana's counsellors and officers, na
 <details><summary>Ganguli</summary>
 
 And when those wanderers of the night assumed their real Rakshasa forms, Rama showed them his troop and dismissed them quietly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ निशाचररु तम्म राक्षसरूपवन्नु तळॆदाग रामनु अवरन्नु तन्न सेनॆगॆ तोरिसि, नंतर बिडुगडॆमाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1405,6 +1665,11 @@ And when those wanderers of the night assumed their real Rakshasa forms, Rama sh
 And having quartered his troops in those woods that skirted the city, Rama then sent the monkey Angada with great wisdom as his envoy to Ravana."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उपवनदल्लि सेनॆयन्नु बीडुबिट्टु आ शूरनु प्राज्ञ वानर अंगदनन्नु तन्न दूतनागि रावणनल्लिगॆ कळुहिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवेश्योपवने सैन्यं तत् पुरः प्राज्ञवानरम्।  
@@ -1414,6 +1679,11 @@ And having quartered his troops in those woods that skirted the city, Rama then 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 लंकापुरीके उपवनमें वानरसेनाको ठहराकर श्रीरघुनाथजीने बुद्धिमान् वानर अंगदको दूतके रूपमें रावणके यहाँ भेजा॥५४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि द्रौपदीहरण पर्वदल्लि रामोपाख्यानदल्लि सेतुबंधनदल्लि इन्नूराअरवत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -33,6 +33,11 @@ title_full = "052 सर्पसत्रका आरम्भ और उस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर विधिवत्तागि सर्पसत्रद कर्मगळु प्रारंभवादवु. प्रतियॊब्ब याजकनू तन्न तन्न कर्मांगगळन्नु विधिवत्तागि माडतॊडगिदनु. ऎल्लरू कप्पु बट्टॆगळन्नु उट्टिद्दरु मत्तु हॊगॆयिंद अवर कण्णुगळु कॆंपागिद्दवु. अवरु मंत्रोच्छारणॆ माडुत्ता समित्तन्नु जातवेदसनल्लि हाकुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कर्म प्रववृते सर्पसत्रविधानतः।  
@@ -103,6 +108,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! त�
 "Sauti said, 'The snake-sacrifice then commenced according to due form. And the sacrificial priests, competent in their respective duties according to the ordinance, clad in black garments and their eyes red from contact with smoke, poured clarified butter into the blazing fire, uttering the appropriate mantras. And causing the hearts of all the snakes to tremble with fear, they poured clarified butter into the mouth of Agni uttering the names of the snakes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्पगळन्नॆल्लवन्नू अग्निय बायियल्लि आहुतियन्नागि हाकुत्ता सर्व सर्पगळ मनस्सिनल्लि आतंकवन्नु हुट्टिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कम्पयन्तश्च सर्वेषामुरगाणां मनांसि च।  
@@ -139,6 +149,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! त�
 And the snakes thereupon began to fall into the blazing fire, benumbed and piteously calling upon one another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आर्तरागि परस्पररन्नु कूगि करॆयुत्ता, ऒंदक्कॊंदु सुत्तिकॊंडिद्द सर्पगळु ऒंदॊंदे उरियुत्तिरुव हव्यवाहननल्लि बंदु बीळतॊडगिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्पाः समापेतुः प्रदीप्ते हव्यवाहने।  
@@ -164,6 +179,11 @@ And the snakes thereupon began to fall into the blazing fire, benumbed and piteo
 And swollen and breathing hard, and twining each other with their heads and tails, they came in large numbers and fell into the fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भुसगुट्टुत्ता, उब्बिकॊंडु, तलॆगळिंद अथवा बालगळिंद ऒंदु मत्तॊंदन्नु सुत्तिकॊळ्ळुत्ता, तलॆ मुंदागि अथवा बाल मुंदागि उरियुत्तिरुव बॆंकिगॆ बंदु बीळतॊडगिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विस्फुरन्तः श्वसन्तश्च वेष्टयन्तः परस्परम्।  
@@ -187,6 +207,11 @@ And swollen and breathing hard, and twining each other with their heads and tail
 <details><summary>Ganguli</summary>
 
 The white, the black, the blue, the old and the young--all fell alike into the fire, uttering various cries.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बिळिदाद, कप्पाद, नीलवर्णद, मुदियाद, हरयद सर्पगळु रोदिसुत्ता भैरव निनादगैयुत्ता, भुगिलॆन्नुत्तिरुव बॆंकिगॆ बंदु बीळतॊडगिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -239,6 +264,11 @@ Those measuring a krosa, and those measuring a yojana, and those of the measure 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! ई रीति लक्षगट्टलॆ कोटिगट्टलॆ सर्पगळु निश्यक्तगॊंडु विनाशहॊंदिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं शतसहस्राणि प्रयुतान्यर्बुदानि च।  
@@ -262,6 +292,11 @@ Those measuring a krosa, and those measuring a yojana, and those of the measure 
 <details><summary>Ganguli</summary>
 
 And amongst those that perished, there were some that were like horses, other like trunks of elephants, and others of huge bodies and strength like maddened elephants Of various colours and virulent poison, terrible and looking like maces furnished with iron-spikes, of great strength, ever inclined to bite, the snakes, afflicted with their mother's curse, fell into the fire.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवु इलिगळंतॆ सण्णवागिद्दरॆ कॆलवु आनॆगळष्टु दॊड्डवागिद्दवु, मातंगगळंतॆ उन्मत्तगॊंडु महाबलशालिगळू महाकायरू आगिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -290,6 +325,11 @@ And amongst those that perished, there were some that were like horses, other li
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तायिय शापदिंद पीडितरागि नाना बण्णद, कडुविषगळ घोर, कब्बिणद हल्लुगळन्नु हॊंदिद्द परिघगळंतिरुव बहळष्टु महाबलशाली सर्पगळु सुट्टु भस्मवादवु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उच्चावचाश्च बहवो नानावर्णा विषोल्बणाः।  
@@ -300,6 +340,11 @@ And amongst those that perished, there were some that were like horses, other li
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भयंकर विषवाले छोटे-बड़े अनेक रंगके बहु-संख्यक सर्प, जो देखनेमें भयानक, परिघके समान मोटे, अकारण ही डँस लेनेवाले और अत्यन्त शक्तिशाली थे, अपनी माताके शापसे पीड़ित होकर स्वयं ही आगमें पड़ रहे थे॥१०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि सर्पसत्रोपक्रमदल्लि नलवत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

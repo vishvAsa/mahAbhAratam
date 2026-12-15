@@ -18,6 +18,11 @@ title_full = "084 ययातिका अपने पुत्र यदु, 
 
 ययातिका अपने पुत्र यदु, तुर्वसु, द्रुह्यु और अनुसे अपनी युवावस्था देकर वृद्धावस्था लेनेके लिये आग्रह और उनके अस्वीकार करनेपर उन्हें शाप देना, फिर अपने पुत्र पूरुको जरावस्था देकर उनकी युवावस्था लेना तथा उन्हें वर प्रदान करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ययातियु तन्न मुप्पन्नु कॊट्टु मक्कळ यौवनवन्नु पडॆयलु प्रयत्निसलु, पूरुवु अदक्कॆ ऒप्पिकॊंडिदुदु (1-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "084 ययातिका अपने पुत्र यदु, 
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'Yayati, then, overcome with decrepitude, returned to his capital and summoning his eldest son Yadu who was also the most accomplished, addressed him thus, 'Dear child, from the curse of Kavya called also Usanas, decrepitude and wrinkles and whiteness of hair have come over me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “वृद्धाप्यवन्नु पडॆद ययातियु तन्न नगरवन्नु सेरि ज्रेष्ठनू वरिष्ठनू आद यदुवन्नु करॆदु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _वैशम्पायनजी कहते हैं—_ राजा य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“मगने! उशनस काव्यन शापदिंद वृद्धाप्यवु नन्नन्नु आवरिसिबिट्टिदॆ - कूदलु नॆरॆतिदॆ मत्तु चर्मवु नॆरॆकट्टिदॆ. आदरॆ यौवनद सुखगळिंद नानिन्नू तृप्तनागिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरा वली च मां तात पलितानि च पर्यगुः।  
@@ -100,6 +115,13 @@ _ययातिने कहा—_ तात! कविपुत्र शु�
 <details><summary>Ganguli</summary>
 
 But I have not been gratified yet with the enjoyment of youth. Do thou, O Yadu, take this my weakness along with my decrepitude. I shall enjoy with thy youth. And when a full thousand years will have elapsed, returning to thee thy youth, I shall take back my weakness with this decrepitude!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यदु! नीनु नन्न पापद जॊतॆ ई वृद्धाप्यवन्नु स्वीकरिसु. निन्न ई यौवनदिंद नानु विषयसुखवन्नु अनुभविसुत्तेनॆ.
+
+ऒंदु सहस्र वर्षगळु तुंबिद नंतर निन्न यौवनवन्नु निनगॆ हिंदिरुगिसि, नन्न पाप-वृद्धाप्यगळन्नु हिंदॆ तॆगॆदुकॊळ्ळुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -163,6 +185,11 @@ _यदु बोले—_ राजन्! बुढ़ापेमें ख�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यदुवु हेळिदनु: “गड्ड-तलॆकूदलुगळु बिळियागि, दीननागि, वृद्धाप्यदिंद शिथिलीकृतनागि, देहवु नॆरॆहिडिदु, दुर्दर्श, दुर्बल मत्तु कृशनागि, याव कॆलसवन्नु माडलू अशक्तनादवनन्नु युवकरु मत्तु सहोपजीविगळु यारू गौरविसुवुदिल्ल. अंथह वृद्धाप्यवन्नु नानु बयसुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -234,6 +261,11 @@ _यदु बोले—_ राजन्! बुढ़ापेमें ख�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ययातियु हेळिदनु: “नन्न हृदयदिंद जनिसिदॆयादरू नीनु निन्न यौवनवन्नु ननगॆ कॊडुत्तिल्ल. आदुदरिंद, मगने! निन्न संततियु राज्यविहीनवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् त्वं मे हृदयाज्जातो वयः स्वं न प्रयच्छसि।  
@@ -254,6 +286,11 @@ _ययातिने कहा—_ तात! तुम मेरे हृद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तुर्वसु! ई वृद्धाप्यद जॊतॆ नन्न पापवन्नू स्वीकरिसु. निन्न यौवनदिंद नानु विषयसुखवन्नु अनुभविसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुर्वसो प्रतिपद्यस्व पाप्मानं जरया सह।  
@@ -273,6 +310,11 @@ _ययातिने कहा—_ तात! तुम मेरे हृद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु सहस्र वर्षगळु तुंबिद नंतर निन्न यौवनवन्नु निनगॆ हिंदिरुगिसि, नन्न पाप-वृद्धाप्यगळन्नु हिंदॆ तॆगॆदुकॊळ्ळुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +341,11 @@ _ययातिने कहा—_ तात! तुम मेरे हृद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तुर्वसुवु हेळिदनु: “कामभोगगळन्नु नाशपडिसुव, बल मत्तु रूपवन्नु अंत्यगॊळिसुव, बुद्धि-प्राणगळन्नु विनाशमाडुव वृद्धाप्यवु ननगॆ बेड तंदे!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कामये जरां तात कामभोगप्रणाशिनीम्।  
@@ -324,6 +371,11 @@ _तुर्वसु बोले—_ तात! काम-भोगका न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ययातियु हेळिदनु: “नन्न हृदयदिंद जनिसिदॆयादरू नीनु निन्न यौवनवन्नु ननगॆ कॊडुत्तिल्ल. आदुदरिंद, तुर्वसु, निन्न संतानवु क्षीणवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् त्वं मे हृदयाज्जातो वयः स्वं न प्रयच्छसि।  
@@ -344,6 +396,11 @@ _ययातिने कहा—_ तुर्वसो! तू मेरे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु संकीर्ण आचारधर्मगळन्नुळ्ळ, शिष्टाचारगळन्नु बिट्ट, मांसवन्ने तिन्नुव कीळु जनांगद राजनागुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संकीर्णाचारधर्मेषु प्रतिलोमचरेषु च ।  
@@ -363,6 +420,11 @@ _ययातिने कहा—_ तुर्वसो! तू मेरे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु आळुव म्लेच्छरु गुरुपत्नियरल्लि आसक्तरागिरुत्तारॆ, अत्यंत कीळु योनिगळॊडनॆ संभोगिसुत्तारॆ, पशुधर्मिगळागिद्दु पापकृत्यगळल्लि तॊडगिरुत्तारॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -405,6 +467,11 @@ _ययातिने कहा—_ तुर्वसो! तू मेरे 
 "Yayati at last turned to his youngest child, Puru, and addressing him said, 'Thou art, O Puru, my youngest son!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “तन्नदे मग तुर्वसुविगॆ ययातियु ई रीति शपिसि, शर्मिष्ठॆय मग द्रुह्युवन्नु करॆदु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स तुर्वसुं शप्त्वा ययातिः सुतमात्मनः।  
@@ -430,6 +497,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“द्रुह्यु! बण्ण मत्तु रूपगळन्नु नाशपडिसुव नन्न ई वृद्धाप्यवन्नु ऒंदु साविर वर्षगळवरॆगॆ तॆगॆदुकॊंडु, ननगॆ निन्न यौवनवन्नु कॊडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रुह्यो त्वं प्रतिपद्यस्व वर्णरूपविनाशिनीम्।  
@@ -449,6 +521,11 @@ _ययातिने कहा—_ द्रुह्यो! कान्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु साविर वर्षगळु तुंबिद नंतर यौवनवन्नु हिंदिरुगिसुत्तेनॆ, मत्तु नन्न ई पापद जॊतॆगॆ वृद्धाप्यवन्नू हिंदॆ तॆगॆदुकॊळ्ळुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -474,6 +551,11 @@ _ययातिने कहा—_ द्रुह्यो! कान्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्रुह्युवु हेळिदनु: “वृद्धनु गज, रथ, अश्व, आहार, मत्तु स्त्रीयरन्नु अनुभविसलु शक्यनागिरुवुदिल्ल मत्तु सरियागि मातनाडलू आगुवुदिल्ल. अंथह वृद्धाप्यवु ननगॆ बेड.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -505,6 +587,11 @@ _द्रुह्यु बोले—_ पिताजी! बूढ़ा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ययातियु हेळिदनु: “नन्न हृदयदिंद जनिसिदॆयादरू नीनु निन्न यौवनवन्नु ननगॆ कॊडुत्तिल्ल. आदुदरिंद निन्न प्रिय आसॆयु ऎंदू पूरैसल्पडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् त्वं मे हृदयाज्जातो वयः स्वं न प्रयच्छसि।  
@@ -527,6 +614,11 @@ _ययाति बोले—_ द्रुह्यो! तू मेरे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि दोणि-तॆप्पगळन्नु मात्र बळसि तिरुगाडबहुदो अंतह स्थळदल्लि वासिसि, भोजनागि राजनॆंदु करॆयिसि कॊळ्ळुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -561,6 +653,11 @@ _ययाति बोले—_ द्रुह्यो! तू मेरे 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनु! नीनु नन्न पापद जॊतॆगॆ ई वृद्धाप्यवन्नू स्वीकरिसु. ऒंदु साविरवर्षगळ पर्यंत नानु निन्न यौवनवन्नु जीविसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनो त्वं प्रतिपद्यस्व पाप्मानं जरया सह।  
@@ -585,6 +682,11 @@ _तदनन्तर ययातिने [अनुसे] कहा—_ अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनुवु हेळिदनु: “वृद्धनु ऒंदु मगुविनंतॆ दिनद याव समयदल्लियू जॊल्लुसुरिसुत्ता, स्वच्छवागिरदे तिन्नुत्तानॆ. मत्तु अवनु ऎंदू सकालदल्लि अग्निकार्यवन्नु माडलार. अंतह वृद्धाप्यवु ननगॆ बेड.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -612,6 +714,13 @@ _अनु बोले—_ पिताजी! बूढ़ा मनुष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ययातियु हेळिदनु: “नन्न हृदयदिंद जनिसिदॆयादरू नीनु निन्न यौवनवन्नु ननगॆ कॊडुत्तिल्ल. आदुदरिंद नीनु हेळिद वृद्धाप्यद दोषगळन्नु नीने पडॆयुत्तीयॆ.
+
+निन्न जॊतॆ निन्न संतानवू यौवन प्राप्तियागुत्तिद्दंते विनाशवन्नु हॊंदुत्तदॆ. नीने अग्निकार्यवन्नु सरियाद रीतियल्लि माडदवनागुत्तीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -661,6 +770,11 @@ _ययातिने कहा—_ अनो! तू मेरे हृदय
 But thou shall be the first of all!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पूरु! नीनु नन्न प्रीतिय मग. नीनु श्रेष्ठ. मगने! उशनस काव्यन शापदिंद वृद्धाप्यवु नन्नन्नु आवरिसिबिट्टिदॆ. कूदलु नॆरॆतिदॆ मत्तु चर्मवु नॆरॆकट्टिदॆ. आदरॆ यौवनद सुखगळिंद नानिन्नू तृप्तनागिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूरो त्वं मे प्रियः पुत्रस्त्वं वरीयान् भविष्यसि।  
@@ -694,6 +808,13 @@ _ययातिने [पूरुसे] कहा—_ पूरो! तु�
 Decrepitude, wrinkles, and whiteness of hair have come over me in consequence of the curse of Kavya called also Usanas. I have not yet however, been satiated with my youth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पूरु! नन्न ई पापद जॊतॆ वृद्धाप्यवन्नू स्वीकरिसु. निन्न यौवनवन्नु पडॆदु कॆलवु काल नानु विषयसुखवन्नु अनुभविसुत्तेनॆ.
+
+ऒंदु सहस्र वर्षगळु तुंबिद नंतर निन्न यौवनवन्नु निनगॆ हिंदिरुगिसि, नन्न पाप मत्तु वृद्धाप्यगळन्नु हिंदॆ तॆगॆदुकॊळ्ळुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काव्यस्योशनसः शापान्न च तृप्तोऽस्मि यौवने।  
@@ -725,6 +846,11 @@ Decrepitude, wrinkles, and whiteness of hair have come over me in consequence of
 <details><summary>Ganguli</summary>
 
 O Puru, take thou this my weakness and decrepitude!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “तंदॆय ई मातुगळिगॆ तक्षणवे पूरुवु उत्तरिसिदनु: “महाराज! नीनु हेळिदंतॆये माडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -786,6 +912,11 @@ _वैशम्पायनजी कहते हैं—_ ययातिक
 With thy youth I shall enjoy for some years the pleasures of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! वृद्धाप्यद जॊतॆ निन्न पापवन्नू स्वीकरिसुत्तेनॆ. नन्न ई यौवनवन्नु पडॆदु यथेच्छवागि निन्न आसॆगळन्नु पूरैसिको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिपत्स्यामि ते राजन् पाप्मानं जरया सह।  
@@ -816,6 +947,11 @@ With thy youth I shall enjoy for some years the pleasures of life.
 And when a thousand years have passed away, I shall give back to thee thy youth and take back my own decrepitude.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न वयोरूपवन्नु ताळि वृद्धाप्यवन्नु हॊद्दुकॊळ्ळुत्तेनॆ. नन्न यौवनवन्नु निनगित्तु नीनु हेळिदहागॆ जीविसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरयाहं प्रतिच्छन्नो वयोरूपधरस्तव ।  
@@ -840,6 +976,11 @@ And when a thousand years have passed away, I shall give back to thee thy youth 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ययातियु हेळिदनु: “पूरु! नन्न मगने! निन्निंद नानु बहळ प्रीतनागिद्देनॆ. प्रीतियिंद निनगॆ इदन्नु कॊडुत्तिद्देनॆ. निन्न संततियु सर्वकामगळल्लि समृद्धरागि राज्यवन्नाळुत्तारॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -877,6 +1018,11 @@ _ययाति बोले—_ वत्स! पूरो! मैं तु�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ऐसा कहकर महातपस्वी ययातिने शुक्राचार्यका स्मरण किया और अपनी वृद्धावस्था महात्मा पूरुको देकर उनकी युवावस्था ले ली॥३४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि ययाति-उपाख्यानदल्लि ऎप्पत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

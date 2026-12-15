@@ -14,6 +14,11 @@ title_full = "141 युधिष्ठिरका भीमसेनसे अ
 
 युधिष्ठिरका भीमसेनसे अर्जुनको न देखनेके कारण मानसिक चिन्ता प्रकट करना एवं उनके गुणोंका स्मरण करते हुए गन्धमादन पर्वतपर जानेका दृढ़ निश्चय करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननिल्लद शोकवन्नु व्यक्तपडिसुत्ता युधिष्ठिरनु गंधमादन पर्वतवन्नु प्रवेशिसिदुदु (1-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "141 युधिष्ठिरका भीमसेनसे अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भीमसेन! नकुल सहदेवरे! मत्तु पांचालि द्रौपदि! केळिरि. वनदल्लि नडॆयुत्तिरुव नम्मन्नु नोडिकॊळ्ळि. हिंदिनदु नाशवागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -54,6 +64,11 @@ _युधिष्ठिर बोले—_ भीमसेन, नकुल-�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नावु दुर्बलरॆंदु, नोविगॊळगादवरॆंदू परस्पररल्लि हेळिकॊळ्ळबहुदु. आदरू धनंजयनन्नु नोडलु नावु अशक्यरादरू ई प्रयाणवन्नु माडुत्तिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्बलाः क्लेशिताः स्मेति यद् ब्रुवामेतरेतरम्।  
@@ -74,6 +89,11 @@ _युधिष्ठिर बोले—_ भीमसेन, नकुल-�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वीर धनंजयनु नम्म हत्तिर काणुत्तिल्लवॆन्नुवुदु नन्न देहवन्नु अग्नियु हत्तिय राशियन्नु सुडुवंतॆ सुडुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तन्मे दहति गात्राणि तूलराशिमिवानलः।  
@@ -93,6 +113,11 @@ _युधिष्ठिर बोले—_ भीमसेन, नकुल-�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वीर! अवनन्नु नोडुव तवक, अनुजरॊंदिगॆ वनदल्लिरुवुदु, याज्ञसेनि द्रौपदिय मानभंग इवु नन्नन्नु सुडुत्तिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -126,6 +151,11 @@ _युधिष्ठिर बोले—_ भीमसेन, नकुल-�
 "Bhima replied, 'O descendant of Bharata, although this blessed princess hath been sore afflicted by toil and distress, yet she easily proceedeth, in the hope of beholding him of the white steeds (Arjuna). Thy dejection also is already very great at not seeing the high-souled Arjuna, who never retreateth from fight. O Bharata, it is superfluous then to say that if thou seest neither myself nor Sahadeva nor Krishna, thy dejection will certainly increase. The Brahmanas had better return with our servants, charioteers cooks and whomsoever else thou mayst command.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृकोदर! नकुलन मॊदलु हुट्टिद आ अमित तेजस्वि, अजेय, उग्रधन्वि पार्थनन्नु नोडदे परितपिसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलात् पूर्वजं पार्थं न पश्याम्यमितौजसम्।  
@@ -149,6 +179,11 @@ _युधिष्ठिर बोले—_ भीमसेन, नकुल-�
 <details><summary>Ganguli</summary>
 
 I never shall leave thee in these rugged and inaccessible mountainous regions, infested by Rakshasas. And, O tiger among men, also this princess of high fortune, ever devoted to her lords, desireth not to return without thee. Sahadeva is always devoted to thee; he too will never retrace his steps. His disposition is known to me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निम्म ऒट्टिगे, अवनन्नु काणुव आसॆयिंद, तीर्थगळिगू, रम्य वनगळिगू, सरोवरगळिगू होगिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -176,6 +211,11 @@ I never shall leave thee in these rugged and inaccessible mountainous regions, i
 O king, O mighty monarch, we are all eager to behold Savyasachin, and therefore, will we all go together. If we are unable to go over this mountain in our cars, abounding as it doth in defiles, well, we would go on foot. Trouble thyself not, O king, I shall carry Panchala's daughter wherever she will be incapable of walking.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर सत्यसंध धनंजयनन्नु नोडदे ऐदु वर्षगळायितु. वृकोदर! बीभत्सुवन्नु नोडदे परितपिसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चवर्षाण्यहं वीरं सत्यसंधं धनंजयम्।  
@@ -199,6 +239,11 @@ O king, O mighty monarch, we are all eager to behold Savyasachin, and therefore,
 <details><summary>Ganguli</summary>
 
 O king, I have decided upon this.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृकोदर! आ श्यामवर्णद गुडाकेशनन्नु, सिंहद विक्रांत नडुगॆयुळ्ळ अ महाबाहुवन्नु नोडदे नानु परितपिसुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -226,6 +271,11 @@ O king, I have decided upon this.
 Therefore let not thy mind be distracted. I shall also carry over inaccessible tracts those tender-bodied heroes, the twins, the delight of their mother, wherever they will be incapable of proceeding.'
 
 "Yudhishthira said, 'May thy strength increase, O Bhima, as thou speakest thus, and as thou boldly undertakest to carry the illustrious Panchali and these twins. Blessed be thou! Such courage dwelleth not in any other individual. May thy strength, fame, merit, and reputation increase! O long-armed one, as thou offerest to carry Krishna and our brothers the twins, exhaustion and defeat never be thine!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृकोदर! आ नरश्रेष्ठ, अस्त्रगळन्नु सिद्धिमाडिकॊंडिरुव युद्धदल्लि अप्रतिमनाद, धनुष्मंतनन्नु नोडदे परितपिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -270,6 +320,11 @@ Vaisampayana said, "O king, thus conversing together, they saw with delight the 
 "Yudhishthira said, 'O Bhimasena, O Panchali, and ye twins, hearken unto my words. The acts done (by a person) in a former birth do not perish, (without producing their effects). Behold! Even we have become rangers of the wilderness. Even to see Dhananjaya, exhausted and distressed as we are, we have to bear each other, and pass through impassable places. This burneth me even as fire doth a heap of cotton. O hero, I do not see Dhananjaya at my side. I reside in the wood with my younger brothers, anxious for beholding him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ सिंहस्कंध धनंजयनु तन्न शत्रुगळ नडुवॆ कोपगॊंड अंतक कालनंतॆ मत्तु मदवेरिद आनॆयंतॆ नडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चरन्तमरिसंघेषु काले क्रुद्धमिवान्तकम् ।  
@@ -304,6 +359,11 @@ This thought, as also the memory of that grave insult offered to Yajanaseni, con
 possessed of the prowess of an elephant with the temporal juice trickling down; endued with leonine shoulders; not inferior to Sakra himself in prowess and energy; elder in years to the twins; of white steeds; unrivalled in heroism; invincible; and wielding a strong bow. For this, O Vrikodara, I am miserable. And he is always of a forgiving temper,--even when insulted by the meanest individual. And he conferreth benefit and protection to the righteous; but to that tortuous person who by craft attempts to do him mischief, Dhananjaya is like unto virulent poison, albeit that one were Sakra himself. And the mighty Vibhatsu of immeasurable soul and possessing great strength, showeth mercy and extendeth protection even to a foe when fallen. And he is the refuge of us all and he crusheth his foes in fight. And he hath the power to collect any treasure whatever, and he ministereth unto our happiness. It was through his prowess that I had owned formerly measureless precious jewels of various kinds which at present Syodhana hath usurped. It was by his might, O hero, that I had possessed before that palatial amphitheatre embellished with all manner of jewels, and celebrated throughout the three worlds. O Pandu's son, in prowess, Phalguni is like unto Vasudeva, and in fight he is invincible and unrivalled, even like unto Kartavirya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नाने हिंदॆ माडिद तप्पुगळिंदागि वीर्य मत्तु शक्तियल्लि शक्रनिगू कडिमॆयिल्लद, अवळिगळाद नकुल सहदेवर अण्ण श्वेताश्व, अमितविक्रमि, अजेय, उग्रधन्वि, पार्थ फल्गुननन्नु नानु नोडलिक्कागुवुदिल्ल ऎंदु महा दुःखवु नन्नन्नु आवरिसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः स शक्रादनवरो वीर्येण द्रविणेन च।  
@@ -332,6 +392,11 @@ possessed of the prowess of an elephant with the temporal juice trickling down; 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तनगिंतलू कीळागिरुववनु अपमानिसिदरू अवनु यावागलू क्षमाशीलनु. सरियाद मार्गदल्लि नडॆयुववरिगॆ अवनु आश्रय मत्तु रक्षणॆयन्नु नीडुववनु. आदरॆ कॆट्टदागि मातनाडुववरिगॆ मत्तु मोसदिंद कॊल्ललु प्रयत्निसुववरिगॆ अवनु वज्रधर इंद्रनिगिंतलू हॆच्चिन कालविषदंतॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +427,13 @@ possessed of the prowess of an elephant with the temporal juice trickling down; 
 Alas!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुवू शरणुबंदरॆ आ प्रतापि, अमितात्म, महाबलि बीभत्सुवु अवरिगॆ करुणॆतोरिसि अभयवन्नु नीडुत्तानॆ.
+
+अवनु नम्मॆल्लर आश्रय. रणदल्लि अरिगळन्नु सदॆबडियुववनु ऎल्ल रत्नगळन्नू तंदु नम्मॆल्लरिगॆ सुखवन्नु नीडिदवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शत्रोरपि प्रपन्नस्य सोऽनृशंसः प्रतापवान्।  
@@ -389,6 +461,11 @@ Alas!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन वीर्यदिंद हिंदॆ नानु बहळष्टु बहुजातिय दिव्य रत्नगळन्नु पडॆदिद्दॆ. अवॆल्लवू सुयोधननिगॆ प्राप्तवागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रत्नानि यस्य वीर्येण दिव्यान्यासन् पुरा मम।  
@@ -408,6 +485,11 @@ Alas!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वीर! पांडव! अवन बाहुबलदिंद हिंदॆ नन्नल्लि ऎल्लॆल्लू रत्नगळिंद तुंबिद मूरु लोकगळल्लियू विख्यातवागिद्द सभॆयित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -432,6 +514,11 @@ Alas!
 <details><summary>Ganguli</summary>
 
 I see him not, O Bhima.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वीर्यदल्लि वासुदेव कृष्णन समनाद, युद्धदल्लि कार्तवीर्यन समनाद, युद्धद अजेयनू गॆल्ललसाध्यनू आद आ फल्गुननन्नु काणुत्तिल्लवल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -464,6 +551,11 @@ I see him not, O Bhima.
 In might, that conqueror of foes goeth in the wake of the invincible and most powerful Sankarshana (Valarama) and Vasudeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ शत्रुहनु महावीर संकर्षण बलरामन, अपराजितनाद भीम निन्न, मत्तु वासुदेवन नंतर हुट्टिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संकर्षणं महावीर्यं त्वां च भीमापराजितम्।  
@@ -494,6 +586,13 @@ In might, that conqueror of foes goeth in the wake of the invincible and most po
 <details><summary>Ganguli</summary>
 
 In strength of arms, and spirit, he is like unto Purandara himself. And in swiftness, he is even as the wind, and in grace, as the moon, and in ire, he is the eternal Death himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरंदर इंद्रनू कूड अवन बाहुबल-प्रभावगळिगॆ, वायुवु अवन वेगक्कॆ, चंद्रनु अवन सौंदर्यक्कॆ मत्तु सनातननाद मृत्युवू अवन क्रोधक्कॆ सरिसमरल्ल!
+
+वीर! महाबाहो! आ नरव्याघ्रनन्नु काणलोसुग नावॆल्लरू, विशाल बदरी वृक्षवू नर-नारायणर आश्रमवू इरुव गंधमादन पर्वतवन्नु प्रवेशिसोण.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -530,6 +629,11 @@ In strength of arms, and spirit, he is like unto Purandara himself. And in swift
 O mighty-armed one, with the object of beholding that war-like tiger among men, shall we repair to the Gandhamadana mountain, where lies the hermitage of Nara and Narayana at the site of the celebrated jujube tree, and which is inhabited by the Yakshas. We shall see that best of mountains. And, practising severe austerities only on foot we shall go to Kuvera's beautiful lake guarded by Rakshasas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सदा यक्षरिंदॊडगूडिद, राक्षसर रक्षणॆयल्लिरुव कुबेरन सुंदर तावरॆय कॊळवन्नुळ्ळ नावु नोडुत्तिरुव आ उत्तम गिरिगॆ महातपस्सिनल्लि निरतरागि काल्नडुगॆयल्लिये होगोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशाला बदरी यत्र नरनारायणाश्रमः।  
@@ -562,6 +666,11 @@ O mighty-armed one, with the object of beholding that war-like tiger among men, 
 That place cannot be reached by vehicles, O Vrikodara. Neither can cruel or avaricious, or irascible people attain to that spot, O Bharata's son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृकोदर! तपस्सन्नु तपिसदे इद्दवनिंद, क्रूरियादवनिंद, आसॆबुरुकनादवनिंद, मत्तु शांतनागिल्लदिरुववनिंद आ प्रदेशक्कॆ होगलु शक्यविल्ल. भारत!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च यानवता शक्यो गन्तुं देशो वृकोदर।  
@@ -587,6 +696,11 @@ That place cannot be reached by vehicles, O Vrikodara. Neither can cruel or avar
 O Bhima, in order to see Arjuna, thither shall we repair, in company, with Brahmanas of strict vows, girding on our swords, and wielding our bows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीम! अल्लिगॆ नावॆल्लरू अर्जुनन हॆज्जॆगुरुतुगळन्ने हिडिदु आयुधगळॊंदिगॆ खड्गगळन्नु कट्टिकॊंडु महाव्रतराद ब्राह्मणरॊंदिगॆ होगोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र सर्वे गमिष्यामो भीमार्जुनगवेषिणः।  
@@ -610,6 +724,11 @@ O Bhima, in order to see Arjuna, thither shall we repair, in company, with Brahm
 <details><summary>Ganguli</summary>
 
 Those only that are impure, meet with flies gad-flies, mosquitoes, tigers, lions, and reptiles, but the pure never come across them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नियत्तागि इल्लदिरुववरिगॆ नॊण, नुसि, हुलि, सिंह मत्तु हावुगळु काणुत्तवॆ. आदे नियतरागिद्दवरिगॆ एनू काणुवुदिल्ल पार्थ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -642,6 +761,13 @@ Those only that are impure, meet with flies gad-flies, mosquitoes, tigers, lions
 Therefore, regulating our fare, and restraining our senses, we shall go to the Gandhamadana, desirous of seeing Dhananjaya.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नावु नियतात्मरागिद्दुकॊंडु, मिताहारिगळागिद्दुकॊंडु धनंजयनन्नु नोडलु गंधमादन पर्वतवन्नु प्रवेशिसोण[^bmr_03_142_142_1].””
+
+[^bmr_03_142_142_1]: गोरखपुर संपुटदल्लि ई अध्यायद नंतर अध्याय 142रल्लि नरकासुर वधॆय कुरितु लोमशनु युधिष्ठिरनिगॆ हेळिद कथॆयिदॆ. पुणॆय संपुटदल्लिरद इदन्नु अनुबंधदल्लि नीडलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वयं नियतात्मानः पर्वतं गन्धमादनम्।  
@@ -651,6 +777,11 @@ Therefore, regulating our fare, and restraining our senses, we shall go to the G
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अतः हमलोग भी अर्जुनको देखनेकी इच्छासे अपने मनको संयममें रखकर स्वल्पाहार करते हुए गन्धमादनकी पर्वतमालाओंमें प्रवेश करेंगे॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि गंधमादनप्रवेशवॆंब नूरानल्वत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

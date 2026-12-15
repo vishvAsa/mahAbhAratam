@@ -14,6 +14,11 @@ title_full = "055 श्रीकृष्णका उत्तंक मुन
 
 श्रीकृष्णका उत्तंक मुनिको विश्वरूपका दर्शन कराना और मरुदेशमें जल प्राप्त होनेका वरदान देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु उत्तंकनिगॆ हिंदॆ अर्जुननिगॆ तोरिसिद्द तन्न शाश्वत वैष्णवी रूपवन्नु तोरिसिदुदु, उत्तंकनिंद कृष्णस्तुति (1-8). उत्तंकनिगॆ “मरुभूमियल्लि निनगॆ नीरु बेकॆंदागलॆल्ला नन्नन्नु स्मरिसु!” ऎंदु हेळि कृष्णनु द्वारकॆगॆ तॆरळिदुदु (9-13). ऒम्मॆ मातंगनिंद नीरन्नु स्वीकरिसदे इद्द उत्तंकनिगॆ कृष्णनु मांतंग वेषदल्लिद्द इंद्रनु अवनिगॆ अमृतवन्नु नीडलु बंदिद्दनु ऎंदु हेळि अवनिगॆ मरुभूमियल्लियू मळॆसुरिसुव वरवन्नु नीडिदुदु (14-35).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "055 श्रीकृष्णका उत्तंक मुन
 <details><summary>Ganguli</summary>
 
 "Utanka said, 'I know thee, O Janarddana, to be the creator of the universe. Without doubt, this knowledge that I have is the result of thy grace towards me, O thou of unfading glory, my heart is possessed of cheerful tranquillity in consequence of its being devoted to thee. Know, O chastiser of foes, that my heart is no longer inclined to curse thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तंकनु हेळिदनु: “जनार्दन! नीने ई जगत्तिन कर्तारनॆंदु तिळिदुकॊंडिद्देनॆ. ई आध्यात्मतत्त्ववु निन्न प्रसाददिंदले ननगॆ दॊरॆयितु ऎन्नुवुदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _उत्तंकने कहा—_ जनार्दन! मैं यह 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अच्युत! निन्नमेलिन भक्तियिंद नन्न चित्तवु प्रसन्नवागिदॆ. परंतप! नन्न कोपवू हॊरटुहोयितॆंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चित्तं च सुप्रसन्नं मे त्वद्भावगतमच्युत।  
@@ -82,6 +97,11 @@ _उत्तंकने कहा—_ जनार्दन! मैं यह 
 <details><summary>Ganguli</summary>
 
 If, O Janarddana, I deserve the least grace from thee, do thou then show me once thy sovereign form.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न अनुग्रहक्कॆ नानु स्वल्पवादरू अर्हनागिद्दरॆ जनार्दन! निन्न ईश्वरी रूपवन्नु नोडलु बयसुत्तेनॆ. अदन्नु तोरिसु!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +134,11 @@ If, O Janarddana, I deserve the least grace from thee, do thou then show me once
 "Vaisampayana continued, 'Gratified with him, the holy one then showed Utanka that eternal Vaishnava form which Dhananjaya of great intelligence had seen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग धीमान् कृष्णनु प्रीतात्मनागि धनंजयनिगॆ तोरिसिद्द शाश्वत वैष्णवी रूपवन्नु उत्तंकनिगू तोरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स तस्मै प्रीतात्मा दर्शयामास तद् वपुः।  
@@ -140,6 +165,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विप्रनु आ महात्म विश्वरूप महाभुजनन्नु नोडिदनु. अवन ईश्वरीय रूपवन्नु नोडि विस्मितनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -298,6 +328,11 @@ Utanka beheld the high-souled Vasudeva's universal form, endued with mighty arms
 It stood before him filling all space.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तंकनु हेळिदनु: “विश्वकर्मन्! ई रूपविरुव निनगॆ नमस्कारगळु. निन्न पादगळु भूमियन्नु व्यापिसिवॆ मत्तु शिरस्सु नभवन्नु आवरिसिदॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वकर्मन्‌ नमस्तेऽस्तु विश्वात्मन् विश्वसम्भव।  
@@ -325,6 +360,11 @@ It stood before him filling all space.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आकाश-पृथ्विगळ नडुविन भागवु निन्न जठरिंदले व्याप्तवागिदॆ. अच्युत! निन्न ऎरडु भुजगळिंद दिक्कुगळॆल्लवू व्याप्तवागिवॆ. हीगॆ ऎल्लवन्नू नीने आवरिसिरुवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्यावापृथिव्योर्यन्मध्यं जठरेण तवावृतम् ।  
@@ -348,6 +388,11 @@ It stood before him filling all space.
 <details><summary>Ganguli</summary>
 
 It had faces on every side.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देव! निन्न ई अक्षय अनुत्तम रूपवन्नु पुनः हिंदॆ तॆगॆदुको! पुनः निन्न अदे शाश्वत रूपदिंद नोडलु बयसुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -386,6 +431,11 @@ Beholding that high and wonderful Vaishnava form of Vishnu, in act, seeing the S
 "Utanka said, 'I must accomplish that, O lord, which thou thinkest should be done.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “जनमेजय! प्रसन्ननाद गोविंदनु अवनिगॆ “वरवन्नु केळिको!” ऎंदु हेळिदनु. आग उत्तंकनु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच प्रसन्नात्मा गोविन्दो जनमेजय।  
@@ -409,6 +459,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 I desire to have water wherever my wish for it may arise. Water is scarce in such deserts.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“महाद्युते! कृष्ण! निन्न ई विश्वरूपवन्नेनु नानु काणुत्तिरुवॆनो अदे इंदु नीनु ननगॆ नीडिरुव वर!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -436,6 +491,11 @@ I desire to have water wherever my wish for it may arise. Water is scarce in suc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णनु पुनः अवनिगॆ “नन्न ई विश्वरूप दर्शनवु अमोघवादुदु. आदुदरिंद नीनु अवश्यवागि वरवन्नु केळिको! अदरल्लि विचारिसबेड!” ऎंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -468,6 +528,11 @@ I desire to have water wherever my wish for it may arise. Water is scarce in suc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तंकनु हेळिदनु: “विभो! नानु अवश्यवादुदन्नु माडलेबेकॆंदु निन्न अभिप्रायवादरॆ इष्टवादल्लि नीरु दॊरकुवंतॆ बयसुत्तेनॆ. ई मरुभूमियल्लि नीरु दुर्लभवागिदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवश्यं करणीयं च यद्येतन्मन्यसे विभो।  
@@ -487,6 +552,11 @@ _उत्तंक बोले—_ प्रभो! यदि वर माँ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर ईश्वर कृष्णनु तन्न तेजस्सन्नु हिंदॆतॆगॆदुकॊंडु “निनगॆ नीरु बेकादागलॆल्ला नन्नन्नु स्मरिसु!” ऎंदु हेळि द्वारकॆगॆ तॆरळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -518,6 +588,11 @@ _उत्तंक बोले—_ प्रभो! यदि वर माँ
 Withdrawing that energy, the Supreme Lord then said unto Utanka--Whenever thou wilt require water, think of me!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक ऒम्मॆ भगवान् उत्तंकनु अत्यंत बायारिदवनागि मरुभूमियल्लि नीरन्नु बयसि अच्युतनन्नु स्मरिसुत्ता नीरिगागि हुडुकाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कदाचिद् भगवानुत्तङ्कस्तोयकाङ्क्षया ।  
@@ -537,6 +612,11 @@ Withdrawing that energy, the Supreme Lord then said unto Utanka--Whenever thou w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग मरुभूमियल्लि अवनु दिगंबरनू कॊळकिनिंद कूडिदवनू नायिगळिंद परिवृतनू आगिद्द मातंगनॊब्बनन्नु कंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -566,6 +646,11 @@ Withdrawing that energy, the Supreme Lord then said unto Utanka--Whenever thou w
 <details><summary>Ganguli</summary>
 
 Having said so, he proceeded towards Dwaraka.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+खड्गवन्नु बिगिदु, बाण-बिल्लुगळन्नु हिडिदु भीषणनागिद्द अवन बळि नीरुतुंबि सुरियुत्तिरुवुदन्नु आ द्विजोत्तमनु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -600,6 +685,11 @@ Having said so, he proceeded towards Dwaraka.
 Subsequently, one day, the illustrious Utanka, solicitous of water and exceedingly thirsty, wandered over the desert. In course of his wanderings he thought of Krishna of unfading glory. The intelligent Rishi then beheld in that desert a naked hunter (of the Chandala class), all besmeared with dirt, surrounded by a pack of dogs. Extremely fierce-looking, he carried a sword and was armed with bow and arrows. That foremost of regenerate ones beheld copious streams of water issuing from the urinary organs of that hunter. As soon as Utanka had thought of Krishna, that hunter smilingly addressed him, saying,--'O Utanka, O thou of Bhrigu's race, do thou accept this water from me. Beholding thee afflicted by thirst I have felt great compassion for thee.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णनन्नु स्मरिसुत्तिद्दंतॆये आ मातंगनु नगुत्तिरुवनो ऎन्नुवंतॆ उत्तंकनिगॆ हेळिदनु: “भृगूद्वह! उत्तंक! इत्त बा! नन्न ई नीरन्नु तॆगॆदुको! बायारिकॆयिंद बळलिरुव निन्नन्नु नोडि ननगॆ अत्यंत कनिकरवुंटागिदॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्मरन्नेव च तं प्राह मातङ्गः प्रहसन्निव।  
@@ -629,6 +719,13 @@ Subsequently, one day, the illustrious Utanka, solicitous of water and exceeding
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हीगॆ हेळलु मुनियु आ नीरन्नु स्वीकरिसलिल्ल. आ धीमाननु अच्युतन मातुगळन्नु उग्रवागि निंदिसिदनु.
+
+मातंगनु अवनिगॆ पुनः पुनः नीरन्नु कुडि ऎंदु हेळिदनु. आदरॆ अवनु क्रोधदिंदागि मत्तु तन्नॊळगे क्षोभॆगॊंडवनागि नीरन्नु कुडियलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -661,6 +758,11 @@ Subsequently, one day, the illustrious Utanka, solicitous of water and exceeding
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आ महात्मनु तन्न निश्चयवन्नु तिळिसिद नंतर नायिगळॊंदिगॆ आ मातंगनु अल्लिये अंतर्धाननादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चापिबत् स सक्रोधः क्षुभितेनान्तरात्मना।  
@@ -687,6 +789,11 @@ Subsequently, one day, the illustrious Utanka, solicitous of water and exceeding
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हागॆ अंतर्धाननादुदन्नु नोडि उत्तंकनु अमित्रघाति कृष्णनिंद तानु मोसहोदॆनॆंदु नाचिकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -722,6 +829,13 @@ Subsequently, one day, the illustrious Utanka, solicitous of water and exceeding
 Thus addressed by the hunter, the ascetic showed no inclination to accept that water. The intelligent Utanka even began to censure Krishna of unfading glory. The hunter, how ever, repeatedly addressed the Rishi, saying,--'Drink!' The ascetic refused to drink the water thus offered. On the other hand, with heart afflicted by hunger and thirst, he even gave way to wrath.
 
 Disregarded by the high-souled Rishi through that conviction, the hunter, O king, with his pack of dogs, disappeared there and then. Beholding that (wonderful) disappearance, Utanka became filled with shame. He even thought that Krishna, that slayer of foes, had beguiled him (in the matter of the boon he had granted). Soon after, the holder of the conch and discus and mace, endued with great intelligence, came to Utanka by the way (along which the hunter had come). Addressing Krishna, the Brahmana said,--'O foremost of beings, it was scarcely proper for thee to offer water unto foremost of Brahmanas in the form of a hunter's urine, O lord.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अदे मार्गदिंद शंकचक्रगदाधरनु बंदनु. महाबाहु उत्तंकनु अवनिगॆ हीगॆ हेळिदनु:
+
+“पुरुषसत्तम! विभो! हागॆ विप्रमुख्यनिगॆ मातंगन मूलक नीरन्नु कॊडुवंतॆ माडिदुदु निनगॆ युक्तवल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -764,6 +878,11 @@ Disregarded by the high-souled Rishi through that conviction, the hunter, O king
 Unto Utanka who said these words, Janarddana of great intelligence replied, comforting him with many soft words--'That form which it was proper to assume for offering thee water, in that form was water offered to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद धीमान् महाबुद्धिवंत जनार्दननु उत्तंकनन्नु संतविसुत्ता मधुरवाद ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तवचनं तं तु महाबुद्धिर्जनार्दनः ॥ २५ ॥  
@@ -789,6 +908,11 @@ Unto Utanka who said these words, Janarddana of great intelligence replied, comf
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“निनगॆ यावरूपदल्लि नीरन्नु कॊडुवुदु उचितवागित्तो अदे रूपवन्नु धरिसि अवनु निनगॆ नीरन्नु कुडियलु कॊट्टिरुवनु. आदरॆ नीनु आ रहस्यवन्नु तिळिदुकॊळ्ळलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -824,6 +948,13 @@ Unto Utanka who said these words, Janarddana of great intelligence replied, comf
 But, also, thou couldst not understand it. The wielder of the thunder bolt, Purandara, was requested by me for thy sake. My words to that puissant deity were--'Do thou give nectar in the form of water unto Utanka.' The chief of the celestials replied to me saying--It is not proper that a mortal should become immortal. Let some other boon be granted to Utanka.'--O son of Bhrigu's race, these words were repeatedly addressed to me.
 
 The lord of Sachi, however, was once more requested by me in these words, viz., even nectar should be given to Utanka.'--The chief of the celestials then, comforting me, said,--'If, O thou of great intelligence, nectar is to be given to him, I shall then assume the form of a hunter and give it to that high-souled descendant of Bhrigu's race. If that son of Bhrigu accepts it thus, I then go to him, O lord, for giving it unto him. If, however, he sends me away from disregard,--I shall not then give it to him on any account,--Having made this compact with me, Vasava appeared before thee, in that disguise, for giving thee nectar. Thou, however, didst disregard him and send him away, seeing that the illustrious one had put on the guise of a Chandala. Thy fault has been great. Once more, with regard to thy desire, I am prepared to do what is in my power. Indeed, this painful thirst of thine, I shall arrange, shall be slaked.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निनगोस्करवागि नानु वज्रपाणि प्रभु पुरंदरनल्लि उत्तंकनिगॆ नीरिन रूपदल्लि अमृतवन्नु कॊडु ऎंदु हेळिद्दॆनु.
+
+भृगुनंदन! आग देवेंद्रनु “मनुष्यरिगॆ अमर्त्यरागुवंथह अमृतवन्नु कॊडबारदु. अवनिगॆ बेरॆ एनादरू वरवन्नु कॊडु!” ऎंदु ननगॆ हेळिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -862,6 +993,15 @@ The lord of Sachi, however, was once more requested by me in these words, viz., 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“अमृतवन्ने कॊडबेकु!” ऎंदु नानु हेळलु शचीपति देवेंद्रनु नन्नन्नु प्रसन्नगॊळिसलु पुनः इदन्नु हेळिदनु:
+
+“महाद्युते! ऒंदुवेळॆ अवनिगॆ अमृतवन्ने अवश्यवागि कॊडबेकादरॆ नानु मातंगनागि महात्म भार्गवनिगॆ कॊडुत्तेनॆ.
+
+प्रभो! ऒंदु वेळॆ आ भार्गवनु इंदु नन्निंद हीगॆ अमृतवन्नु स्वीकरिसुत्तानादरॆ भार्गवनिगॆ अमृतवन्नु नीडलु होगुत्तेनॆ. भार्गवनु अदन्नु तिरस्करिसिदरॆ नानु अवनिगॆ अदन्नु कॊडुवुदिल्ल!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -902,6 +1042,11 @@ The lord of Sachi, however, was once more requested by me in these words, viz., 
 On those days, O regenerate one, in which thou wilt feel a desire for water, clouds well-charged with water will rise over this desert. Those clouds, O son of Bhrigu's race, will give thee savoury water to drink.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नन्नॊडनॆ ऒप्पंदवन्नु माडिकॊंडु वासवनु आ रूपदिंद निनगॆ अमृतवन्नु कॊडलु बंदाग नीनु अदन्नु तिरस्करिसिदॆ. चंडालरूपदल्लिद्द भगवंतनिगॆ नीनु महा अपराधवन्नॆसगिरुवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तथा समयं कृत्वा तेन रूपेण वासवः।  
@@ -921,6 +1066,11 @@ On those days, O regenerate one, in which thou wilt feel a desire for water, clo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरू निन्न बयकॆयंतॆ नन्निंद एनु माडलु साध्यवो अदन्नु माडुत्तेनॆ. दुर्धर्ष! निन्न ई नीरिन बयकॆयन्नु सफलगॊळिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -948,6 +1098,13 @@ On those days, O regenerate one, in which thou wilt feel a desire for water, clo
 <details><summary>Ganguli</summary>
 
 Verily, those clouds will become known in the world as Utanka-clouds.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! निनगॆ यावागलॆल्ल नीरिन बयकॆयागुत्तदॆयो आग ई मरुभूमियल्लि मळॆतुंबिद मोडगळु कवियुत्तवॆ.
+
+भृगुनंदन! अवु रसवत्ताद मळॆयन्नु सुरिसुत्तवॆ. आ मोडगळु उत्तंकमेघगळॆंदे ख्यातिहॊंदुत्तवॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -986,6 +1143,11 @@ Verily, those clouds will become known in the world as Utanka-clouds.'
 Thus addressed by Krishna, Utanka became filled with gladness, and to this day, O Bharata, Utanka-clouds (appear and) shower rain on and deserts.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! कृष्णनु हीगॆ हेळलु विप्रनु संतोषगॊंडनु. इंदू कूड मरुभूमियल्लि आ उत्तंकमेघगळु मळॆगरॆयुत्तवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः प्रीतिमान् विप्रः कृष्णेन स बभूव ह।  
@@ -995,6 +1157,11 @@ Thus addressed by Krishna, Utanka became filled with gladness, and to this day, 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भारत! भगवान् श्रीकृष्णके ऐसा कहनेपर विप्रवर उत्तंक मुनि बड़े प्रसन्न हुए। इस समय भी मरुभूमिमें उत्तंक मेघ प्रकट होकर जलकी वर्षा करते हैं॥३७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि उत्तंकोपाख्यान ऎन्नुव ऐवत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

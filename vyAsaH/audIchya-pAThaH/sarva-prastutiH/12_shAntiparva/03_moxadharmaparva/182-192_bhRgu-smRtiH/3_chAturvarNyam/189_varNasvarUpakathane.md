@@ -14,6 +14,11 @@ title_full = "189 चारों वर्णोंके अलग-अलग �
 
 चारों वर्णोंके अलग-अलग कर्मोंका और सदाचारका वर्णन तथा वैराग्यसे परब्रह्मकी प्राप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नाल्कू वर्णगळ प्रत्येक कर्मगळु मत्तु सदाचारगळ वर्णनॆ; वैराग्यदिंद परब्रह्मप्राप्ति (1-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "189 चारों वर्णोंके अलग-अलग �
 <details><summary>Ganguli</summary>
 
 "Bharadwaja said, 'By what acts does one become a Brahmana?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरद्वाजनु हेळिदनु: “द्विजोत्तम! विप्रर्षे! मातनाडुववरल्लि श्रेष्ठ! मनुष्यनु याव कर्मगळन्नु माडुवुदरिंद ब्राह्मण, क्षत्रिय, वैश्य अथवा शूद्रनागुत्तानॆ ऎन्नुवुदन्नु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +75,13 @@ _भरद्वाजने पूछा—_ वक्ताओंमें श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भृगुवु हेळिदनु: “जातकर्मादि संस्कारगळिंद संस्कृतनागि शुचियागिरुव, वेदाध्ययन संपन्ननागि आरु कर्मगळल्लि[^bmr_12_182_182_1] व्यवस्थितनागिरुव, शौच मत्तु सदाचारगळल्लि तॊडगिरुव, उत्तम यज्ञशिष्ठवन्ने उण्णुव, गुरुप्रिय, नित्यव्रति, सत्यपरनन्ने ब्राह्मणनॆन्नुत्तारॆ.
+
+[^bmr_12_182_182_1]: अध्ययन, अध्यापन, यज्ञ, याजन, दान मत्तु परिग्रहगळु आरु कर्मगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +124,13 @@ _भृगुजीने कहा—_ जो जाति, कर्म आद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सत्य, दान, दम, अद्रोह, आनृशंस्यत्व, क्षमॆ, दयॆ मत्तु तपगळु यारल्लि काणुत्तवॆयो अवने ब्राह्मणनॆंदु हेळिद्दारॆ. [^bmr_12_182_182_2]
+
+[^bmr_12_182_182_2]: त्रपा (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं दानमथाद्रोह आनृशंस्यं त्रपा घृणा।  
@@ -145,6 +169,11 @@ By what, a Kshatriya? O best of regenerate ones, by what acts again does one bec
 "Bhrigu said, 'That person is called a Brahmana who has been sanctified by such rites as those called jata and others; who is pure in behaviour; who is engaged in studying the Vedas; who is devoted to the six well-known acts (of ablutions every morning and evening, silent recitation of mantras, pouring libations on the sacrificial fire, worshipping the deities, doing the duties of hospitality to guests, and offering food to the Viswedevas); who is properly observant of all pious acts; who never takes food without having offered it duly to gods and guests; who is filled with reverence for his preceptor; and who is always devoted to vows and truth. He is called a Brahmana in whom are truth, gifts, abstention from injury to others, compassion, shame, benevolence, and penance. He who is engaged in the profession of battle, who studies the Vedas, who makes gifts (to Brahmanas) and takes wealth (from those he protects) is called a Kshatriya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियोचित युद्धादि कर्मगळल्लि तॊडगिरुव, वेदाध्ययन माडुव, दाननीडुव मत्तु प्रजॆगळिंद करवन्नु तॆगॆदुकॊंडु अवर रक्षणॆयन्नु माडुववनु क्षत्रिय ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रजं सेवते कर्म वेदाध्ययनसंगतः।  
@@ -173,6 +202,13 @@ By what, a Kshatriya? O best of regenerate ones, by what acts again does one bec
 <details><summary>Ganguli</summary>
 
 He who earns fame from keep of cattle, who is employed in agriculture and the means of acquiring wealth, who is pure in behaviour and attends to the study of the Vedas, is called a Vaisya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृषि, गोपालनॆ, वाणिज्यवन्नु माडिकॊंडिरुव, सर्वदा शुचियागिरुव, वेदाध्ययन संपन्ननन्नु वैश्यनॆंदु करॆयुत्तारॆ. [^bmr_12_182_182_3]
+
+[^bmr_12_182_182_3]: वाणिज्यपशुरक्षा च कृष्यादानरतिः शुचिः।   (गीता प्रॆस्/भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -205,6 +241,11 @@ He who earns fame from keep of cattle, who is employed in agriculture and the me
 He who takes pleasure in eating every kind of food, who is engaged in doing every kind of work, who is impure in behaviour, who does not study the Vedas, and whose conduct is unclean, is said to be a Sudra. If these characteristics be observable in a Sudra, and if they be not found in a Brahmana, then such a Sudra is no Sudra, and, such a Brahmana is no Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदगळन्नु मत्तु सदाचारगळन्नु त्यजिसि ऎल्लवन्नू तिन्नुव, ऎल्ल कर्मगळन्नू माडुव, अशुचियू अनित्यनू आदवनन्नु शूद्र ऎंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वभक्षरतिर्नित्यं सर्वकर्मकरोऽशुचिः ।  
@@ -224,6 +265,11 @@ He who takes pleasure in eating every kind of food, who is engaged in doing ever
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मेलॆ हेळिद ब्राह्मणन लक्षणगळु शूद्रनल्लिद्दरॆ अवनु शूद्रनागिये उळियुवुदिल्ल. हागॆये सत्यादि गुणगळु ब्राह्मणनल्लिल्लदिद्दरॆ अवनु ब्राह्मणनागि उळियुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,6 +301,11 @@ He who takes pleasure in eating every kind of food, who is engaged in doing ever
 By every means should cupidity and wrath be restrained. This as also self-restraint, are the highest results of Knowledge.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वोपायगळिंद लोभ मत्तु क्रोधगळन्नु निग्रहिसिकॊंडिरुवुदु मत्तु आत्मसंयमवु पवित्रवॆंदु तिळिदुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वोपायैस्तु लोभस्य क्रोधस्य च विनिग्रहः।  
@@ -284,6 +335,15 @@ By every means should cupidity and wrath be restrained. This as also self-restra
 <details><summary>Ganguli</summary>
 
 Those two passions (viz., cupidity and wrath), should, with one's whole heart, be resisted.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू तपस्सन्नु क्रोधदिंद रक्षिसबेकु मत्तु संपत्तन्नु मत्सरदिंद रक्षिसिकॊळ्ळबेकु. विद्यॆयन्नु मानापमानदिंद मत्तु तन्नन्नु तानु प्रमाददिंद रक्षिसिकॊळ्ळबेकु. [^bmr_12_182_182_4] [^bmr_12_182_182_5]
+
+[^bmr_12_182_182_4]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: वार्यो सर्वात्मना तौ हि श्रेयोघातार्थमुच्छ्रितौ।   (गीता प्रॆस्/भारत दर्शन).
+
+[^bmr_12_182_182_5]: नित्यं क्रोधाच्छ्रियं रक्षेत्तपो रक्षेच्च मत्सरात्।   (गीता प्रॆस्/भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -318,6 +378,11 @@ Those two passions (viz., cupidity and wrath), should, with one's whole heart, b
 They make their appearance for destroying one's highest good.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल कार्यगळन्नू कामनॆगळ बंधनरहितवन्नागिसि त्यागद अग्नियल्लि सर्ववन्नू होममाडिदवने त्यागि मत्तु अवने बुद्धिवंतनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य सर्वे समारम्भा निराशीर्बन्धना द्विज ॥ ११ ॥  
@@ -348,6 +413,13 @@ They make their appearance for destroying one's highest good.
 <details><summary>Ganguli</summary>
 
 One should always protect one's prosperity from one's wrath, one's penances from pride; one's knowledge from honour and disgrace; and one's soul from error. That intelligent person, O regenerate one, who does all acts without desire of fruit, whose whole wealth exists for charity, and who performs the daily Homa, is a real Renouncer. One should conduct oneself as a friend to all creatures, abstaining from all acts of injury. Rejecting the acceptance of all gifts, one should, by the aid of one's own intelligence, be a complete master of one's passions. One should live in one's soul where there can be no grief. One would then have no fear here and attain to a fearless region hereafter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळिगू हिंसॆमाडदे मैत्रीभावदिंद व्यवहरिसबेकु. विश्वासक्कॆ अर्हवल्लद मार्गदल्लि होगबारदु. विश्वासार्ह मार्गदल्लि मनस्सन्निरिसिकॊंडिरबेकु.
+
+ममतॆ मत्तु आसक्तिगळन्नु परित्यजिसि बुद्धिय मूलक इंद्रियगळन्नु जयिसि, ई लोकदल्लि मत्तु परलोकदल्लि भय-शोकरहितवाद स्थानवन्नु हॊंदबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -391,6 +463,11 @@ One should always protect one's prosperity from one's wrath, one's penances from
 One should live always devoted to penances, and with all passions completely restrained; observing the vow of taciturnity, and with soul concentrated on itself; desirous of conquering the unconquered senses, and unattached in the midst of attachments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गॆल्ललु असाध्यवाद संसारवन्नु जयिसलिच्छिसुव मुनियु नित्यवू तपस्सिनल्लिये निरतनागि इंद्रियगळन्नु दमनमाडि मनस्सन्नु संयमगॊळिसबेकु. आसक्तिगॆ आश्रयभूतगळादवुगळल्लि अनासक्तनागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपोनित्येन दान्तेन मुनिना संयतात्मना।  
@@ -415,6 +492,11 @@ One should live always devoted to penances, and with all passions completely res
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळिंद ग्रहिसलु साध्यवादवुगळन्नु व्यक्तवॆंदु तिळियबेकु. यावुदु इंद्रियगळिगॆ अतीतवादुदो मत्तु यावुदन्नु अनुमानदिंद मात्र तिळियबहुदो अदन्नु अव्यक्तवॆंदु तिळियबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -444,6 +526,13 @@ One should live always devoted to penances, and with all passions completely res
 <details><summary>Ganguli</summary>
 
 All things that can be perceived by the senses are called Manifest. All, however, that is Unmanifest, that is beyond the ken of the senses, that can be ascertained only by the subtile senses, should be sought to be known. If there be no faith, one will never succeed in attaining to that subtile sense. Therefore, one should hold oneself in faith.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्सन्नु प्राणदल्लि हिडिदिट्टिरबेकु. प्राणवन्नु ब्रह्मनल्लि स्थापिसबेकु. वैराग्यदिंदले निर्वाणवु दॊरॆयुत्तदॆ. इदन्नु पडॆदवनु यावुदे अनात्म विषयद कुरितु योचिसुवुदू इल्ल. [^bmr_12_182_182_6]
+
+[^bmr_12_182_182_6]: निर्वेदादेव निर्वाणं (गीता प्रॆस्/भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -514,6 +603,11 @@ The mind should be united with Prana, and Prana should then be held within Brahm
 [^g12_12_189_2_n4]: The gross world is perceivable by the ordinary senses. Behind the gross world is a subtile one which the subtile senses i.e., the senses when sharpened by yoga, can perceive. With death, the gross body alone is dissolved The subtile body or form, called the Linga-sarira, and made up of what is called the Tanmatras of the primal elements, remains. Even that retains all the characteristics of the world in an incipient form. The Linga-sarira also must be destroyed before absorption into Brahma can take place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावागलू शौच मत्तु सदाचारगळिंद युक्तनागि प्राणिगळ विषयदल्लि दयाभावदिंदिरुवुदु ब्राह्मणर लक्षण.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शौचेन सततं युक्तः सदाचारसमन्वितः।  
@@ -523,6 +617,11 @@ The mind should be united with Prana, and Prana should then be held within Brahm
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सर्वदा शौच और सदाचारका पालन करे और समस्त प्राणियोंपर दयाभाव बनाये रक्खे; यह ब्राह्मणका प्रधान लक्षण है॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि भृगुभरद्वाजसंवादे वर्णस्वरूपकथन ऎन्नुव नूराऎंभत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

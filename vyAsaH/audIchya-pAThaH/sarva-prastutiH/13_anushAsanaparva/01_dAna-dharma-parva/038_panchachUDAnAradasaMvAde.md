@@ -14,6 +14,11 @@ title_full = "038 पंचचूड़ा अप्सराका नारद
 
 पञ्चचूड़ा अप्सराका नारदजीसे स्त्रियोंके दोषोंका वर्णन करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनु स्त्रीयर स्वभावद कुरितु केळलु भीष्मनु पंचचूडा ऎंब अप्सरॆ मत्तु नारदर संवादवन्नु उदाहरिसिदुदु (1-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "038 पंचचूड़ा अप्सराका नारद
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'O best of the Bharatas, I wish to hear thee discourse on the disposition of women. W omen are said to be the root of all evil. They are all regarded as exceedingly frail.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भरतसत्तम! पितामह! स्त्रीयर स्वभाववन्नु केळलु बयसुत्तेनॆ. एकॆंदरॆ लघुचित्त स्त्रीयरु दोषगळिगॆ मूल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _युधिष्ठिरने कहा—_ भरतश्रेष्ठ!
 "Bhishma said, 'In this connection is cited the old history of the discourse between the celestial Rishi Narada and the (celestial) courtezan Panchachuda.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “इदक्कॆ संबंधिसिद पुरातन इतिहासवाद नारद मत्तु कामचारिणी पंचचूडळ नडुविन संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -100,6 +115,11 @@ Once in ancient times, the celestial Rishi Narada, having roamed over all the wo
 "Bhishma continued, 'Hearing these words of the celestial Rishi, that foremost of Apsaras replied unto him, saying, 'I am unable, being myself a woman, to speak ill of women. Thou knowest what women are and with what nature they are endued. It behoveth thee not, O celestial Rishi, to set me to such a task.' Unto her the celestial Rishi said, 'It is very true, O thou of slender waist! One incurs fault by speaking what is untrue. In saying, however, what is true, there can be no fault.' Thus addressed by him, the Apsara Panchachuda of sweet smiles consented to answer Narada's question.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ लोकगळन्नु सुत्ताडुत्ता देवर्षि धीमान् नारदनु ब्राह्मी अप्सरॆ अनिंदितॆ पंचचूडळन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकाननुचरन् सर्वान् देवर्षिर्नारदः पुरा।  
@@ -124,6 +144,11 @@ Once in ancient times, the celestial Rishi Narada, having roamed over all the wo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ चारुसर्वांगि अप्सरॆयन्नु कंडु मुनियु केळिदनु: “सुमध्यमे! नन्न हृदयदल्लि ऒंदु संशयविदॆ. अदन्नु हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +178,11 @@ Once in ancient times, the celestial Rishi Narada, having roamed over all the wo
 <details><summary>Ganguli</summary>
 
 She then addressed herself to mention what the true and eternal faults of women are!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि अवळु विप्र नारदनिगॆ उत्तरिसिदळु: “आ विषयद कुरितु हेळलु नानु समर्थळागिद्देनॆंदु नीनु अभिप्रायपडुवुदादरॆ केळबहुदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -190,6 +220,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 "Panchachuda said, 'Even if high-born and endued with beauty and possessed of protectors, women wish to transgress the restraints assigned to them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “भद्रे! वरानने! केळबारद विषयवन्नु केळि ऎंदू निन्नन्नु ऒत्तायिसुवुदिल्ल. स्त्रीयर स्वभाववन्नु, इरुवहागॆ केळलु बयसुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वामविषये भद्रे नियोक्ष्यामि कथंचन।  
@@ -215,6 +250,11 @@ _नारदजीने कहा—_ भद्रे! मैं तुम्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “देवर्षिय ई मातन्नु केळि आ अप्सरोत्तमॆयु उत्तरिसिदळु: “स्त्रीयागिद्दुकॊंडु स्त्रीयरन्नु निंदिसलु इष्टपडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा वचस्तस्य देवर्षेरप्सरोत्तमा ।  
@@ -234,6 +274,11 @@ _भीष्मजी कहते हैं—_ राजन्! नारद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवर्षे! स्त्रीयरु हेगिरुत्तारॆ मत्तु याव याव स्वभावदवरागिरुत्तारॆ ऎंदु निनगॆ तिळिदिदॆ. ई रीतिय प्रश्नॆयन्नु नन्नल्लि केळुवुदु सरियल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,6 +300,11 @@ _भीष्मजी कहते हैं—_ राजन्! नारद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग देवर्षियु अवळिगॆ हेळिदनु: “सुमध्यमे! सत्यवन्नु हेळु. सुळ्ळन्नु हेळुवुदु दोष. सत्यदल्लि याव दोषवू इल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामुवाच स देवर्षिः सत्यं वद सुमध्यमे।  
@@ -274,6 +324,11 @@ _भीष्मजी कहते हैं—_ राजन्! नारद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद आ चारुहासिनियु निश्चयिसि शाश्वतवू सत्यवू आद स्त्रीदोषगळ कुरितु हेळ तॊडगिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -316,6 +371,11 @@ _भीष्मजी कहते हैं—_ राजन्! नारद�
 This fault truly stains them, O Narada! There is nothing else that is more sinful than women. Verily, women, are the root of all faults. That is, certainly known to thee, O Narada! Women, even when possessed of husbands having fame and wealth, of handsome features and completely obedient to them, are prepared to disregard them if they get the opportunity. This, O puissant one, is a sinful disposition with us women that, casting off modesty, we cultivate the companionship of men of sinful habits and intentions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पंचचूडळु हेळिदळु: “नारद! सत्कुलप्रसूतॆयरू, रूपवतियरू, पतियन्नु पडॆदिरुववरू आद स्त्रीयरू कूड मर्यादॆयॊळगॆ निल्लुवुदिल्ल. इदे स्त्रीयरल्लिरुव दोष.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलीना रूपवत्यश्च नाथवत्यश्च योषितः।  
@@ -348,6 +408,11 @@ _पंचचूड़ा बोली—_ नारदजी! कुलीन, 
 Women betray a liking for those men who court them, who approach their presence, and who respectfully serve them to even a slight extent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वैरिणियराद स्त्रीयरिगिंत पापिष्ठरादवरु बेरॆ यारू इल्ल, मत्तु स्त्रीयरे दोषगळ मूल ऎंदु नीनू कूड तिळिदिद्दीयल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न स्त्रीभ्यः किञ्चिदन्यद्‌ वै पापीयस्तरमस्ति वै।  
@@ -373,6 +438,11 @@ Women betray a liking for those men who court them, who approach their presence,
 Through want of solicitation by persons of the other sex, or fear of relatives, women, who are naturally impatient of all restraints, do not transgress those that have been ordained for them, and remain by the side of their husbands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अन्यपुरुषर समागमद संदर्भवु बंदाग कामुक स्त्रीयरु सद्गुणगळिंद विख्यात, धनवंत, अनुपम रूपवुळ्ळ तन्न वशवर्ति पतियन्नू लक्षिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समाज्ञातानृद्धिमतः प्रतिरूपान् वशे स्थितान्।  
@@ -396,6 +466,11 @@ Through want of solicitation by persons of the other sex, or fear of relatives, 
 <details><summary>Ganguli</summary>
 
 There is none whom they are incapable of admitting to their favours.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! स्त्रीयराद नम्मल्लि ई ऒंदु अधर्मविदॆ. नावु लज्जॆयन्नु तॊरॆदु पापि मनुष्यरन्नू सेविसुत्तेवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -425,6 +500,11 @@ They never take into consideration the age of the person they are prepared to fa
 Women living in the bosom of respectable families envy the condition of those members of their sex that are young and well-adorned with jewels and gems and that lead a free life. Even those women that are loved by their husbands and treated with great respect, are seen to bestow their favours upon men that are hump-backed, that are blind, that are idiots, or that are dwarfs. Women may be seen to like the companionship of even those men that are destitute of the power of locomotion or those men that are endued with great ugliness of features. O great Rishi, there is no man in this world whom women may regard as unfit for companionship. Through inability to obtain persons of the opposite sex, or fear of relatives, or fear of death and imprisonment, women remain, of themselves, within the restraints prescribed for them. They are exceedingly restless, for they always hanker after new companions. In consequence of their nature being unintelligible, they are incapable of being kept in obedience by affectionate treatment. Their disposition is such that they are incapable of being restrained when bent upon transgression. Verily, women are like the words uttered by the wise. Fire is never satiated with fuel. Ocean can never be filled with the waters that rivers bring unto him. The Destroyer is never satiated with slaying even all living creatures. Similarly, women are never satiated with men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीय बळिहोगि बेडिकॊळ्ळुव मत्तु अवळ सेवॆयन्नु माडुव पुरुषनन्ने स्त्रीयरु बयसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रियं हि यः प्रार्थयते संनिकर्षं च गच्छति।  
@@ -444,6 +524,11 @@ Women living in the bosom of respectable families envy the condition of those me
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मर्यादॆयॊळगिरद स्त्रीयरु तम्मन्नु बयसुव अन्य पुरुषरु इल्लदिरुवाग मत्तु परिजनर भयदिंद मात्र पतिय कट्टुनिट्टुगळल्लि इरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -465,6 +550,11 @@ Women living in the bosom of respectable families envy the condition of those me
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इंथवरॊंदिगॆ होगबारदु अथवा होगबहुदु ऎंब विवेचनॆये स्त्रीयरिगिरुवुदिल्ल. वयस्सिनल्लि तमगॆ अनुरूपवागिरुववरॊडनॆ समागम माडबेकु ऎंब निश्चयवू अवरिगिरुवुदिल्ल. रूपवंतनो कुरूपियो पुरुषनागिद्दरॆ साकु. अवनॊडनॆ रतिसुखवन्नु हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नासां कश्चिदगम्योऽस्ति नासां वयसि निश्चयः।  
@@ -485,6 +575,11 @@ Women living in the bosom of respectable families envy the condition of those me
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भयदिंदागली, दयॆयिंदागली, धनलोभदिंदागली अथवा ज्ञातिकुलसंबंधगळिंदागली स्त्रीयरु पतिगळ वशदल्लिरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न भयान्नाप्यनुक्रोशान्नार्थहेतोः कथंचन ।  
@@ -504,6 +599,11 @@ Women living in the bosom of respectable families envy the condition of those me
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुंदर वस्त्राभरणगळन्नु तॊट्टु स्वेच्छॆयिंद व्यवहरिसुव युव स्त्रीयरन्नु नोडि कुलस्त्रीयरू अवरंतागबेकॆंदु बयसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -536,6 +636,11 @@ Women living in the bosom of respectable families envy the condition of those me
 This, O celestial Rishi. is another mystery connected with women.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषनु प्रीतियिंद मत्तु बहुमान्यतॆयिंद रक्षिसुत्तिरुव स्त्रीयरू कूड अवकाशवु दॊरॆतरॆ कुळ्ळर-कुरुडर, मूर्खर अथवा मोटर समागम माडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 याश्च शश्वद् बहुमता रक्ष्यन्ते दयिताः स्त्रियः।  
@@ -555,6 +660,11 @@ This, O celestial Rishi. is another mystery connected with women.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवर्षे! महामुने! हॆळवनॊडनॆ मत्तु अन्य कुत्सित पुरुषरॊंदिगू समागम माडुत्तारॆ. ई लोकदल्लि स्त्रीयरिगॆ अगम्यनाद पुरुषनु यारू इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -579,6 +689,11 @@ This, O celestial Rishi. is another mystery connected with women.
 <details><summary>Ganguli</summary>
 
 As soon as they see a man of handsome and charming features, unfailing signs of desire appear on their persons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! गंडनु हत्तिरदल्लिरदिद्दरॆ मत्तु बेरॆ याव पुरुषनू दॊरकदे इद्दरॆ स्वेच्छाचारी स्त्रीयरु अन्योन्यरॊंदिगे मुंदुवरॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -617,6 +732,11 @@ As soon as they see a man of handsome and charming features, unfailing signs of 
 They never show sufficient regard for even such husbands as accomplish all their wishes, as always do what is agreeable to them and as protect them from want and danger.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषर अभावदिंदलू, बंधु-जनर भयदिंदलू, हिंसॆ-बंधनगळ भयदिंदलू स्त्रीयरु सुरक्षितरागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलाभात् पुरुषाणां हि भयात् परिजनस्य च।  
@@ -636,6 +756,11 @@ They never show sufficient regard for even such husbands as accomplish all their
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयरु चंचलस्वभावदवरु. अवर सेवॆमाडुवुदु अति कष्ट. अवर भावगळन्नु तिळिदुकॊळ्ळुवुदु अति कष्ट. स्त्रीयर मातुगळु प्राज्ञ पुरुषन मातिनंतॆ अर्थमाडिकॊळ्ळुवुदु कष्ट.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -668,6 +793,11 @@ They never show sufficient regard for even such husbands as accomplish all their
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कट्टिगॆगळिंद अग्नियु तृप्तिहॊंददंतॆ, नदिगळिंद सागरवु तृप्तिहॊंददंतॆ, सर्वभूतगळिंदलू अंतकनु तृप्तिहॊंददंतॆ वामलोचनॆयरु पुरुषरिंद तृप्तरागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाग्निस्तृप्यति काष्ठानां नापगानां महोदधिः।  
@@ -698,6 +828,11 @@ They never show sufficient regard for even such husbands as accomplish all their
 Women never regard so highly even articles of enjoyment in abundance or ornaments or other possessions of an agreeable kind as they do the companionship of persons of the opposite sex.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवर्षे! सर्व स्त्रीयरल्लियू इरुव इन्नॊंदु रहस्यवन्नु हेळुत्तेनॆ. आकर्षित पुरुषनन्नु नोडिदॊडनॆये स्त्रीयर योनियु ऒद्दॆयागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदमन्यच्च देवर्षे रहस्यं सर्वयोषिताम्।  
@@ -717,6 +852,11 @@ Women never regard so highly even articles of enjoyment in abundance or ornament
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बेकादवुगळन्नॆल्ला कॊडुव, मनस्सिगॆ प्रियवादुदन्ने माडुव, मत्तु रक्षिसुव परम पतियन्नू स्त्रीयरु सहिसिकॊळ्ळुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -743,6 +883,11 @@ Women never regard so highly even articles of enjoyment in abundance or ornament
 The destroyer, the deity of wind, death, the nether legions, the equine mouth that roves through the ocean, vomiting ceaseless flames of fire, the sharpness of the razor, virulent poison, the snake, and Fire--all these exist in a state of union in women.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रतिसुखद हॊरतागि स्त्रीयरु कामभोगगळागली, बहळ अलंकारगळन्नागली, मत्तु ऐश्वर्यवन्नागली हॆच्चॆंदु अभिप्रायपडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कामभोगान् विपुलान् नालंकारान्‌ न संश्रयान्।  
@@ -766,6 +911,11 @@ The destroyer, the deity of wind, death, the nether legions, the equine mouth th
 <details><summary>Ganguli</summary>
 
 That eternal Brahman whence the five great elements have sprung into existence, whence the Creator Brahma hath ordained the universe, and whence, indeed, men have sprung, verily from the same eternal source have women sprung into existence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंतक, शमन, मृत्यु, पाताल, वडवामुख, कत्तिय अलगु, विषसर्प मत्तु अग्नि इवु ऒट्टागि स्त्रीय सम.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -800,6 +950,11 @@ That eternal Brahman whence the five great elements have sprung into existence, 
 At that time, again, O Narada, when women were created, these faults that I have enumerated were planted in them!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारद! ऎंदु पंचमहाभूतगळु हुट्टिदवो, ऎंदु ब्रह्मनु लोकगळन्नु सृष्टिसिदनो, ऎंदु स्त्री-पुरुषर निर्माणवायितो अंदिनिंदले स्त्रीयरल्लि ई दोषगळु सेरिबंदिवॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यतश्च भूतानि महान्ति पञ्च  
@@ -811,6 +966,11 @@ At that time, again, O Narada, when women were created, these faults that I have
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नारद! जहाँसे पाँचों महाभूत उत्पन्न हुए हैं, जहाँसे विधाताने सम्पूर्ण लोकोंकी सृष्टि की है तथा जहाँसे पुरुषों और स्त्रियोंका निर्माण हुआ है, वहींसे स्त्रियोंमें ये दोष भी रचे गये हैं (अर्थात् ये स्त्रियोंके स्वाभाविक दोष हैं)॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि पंचचूडानारदसंवाद ऎन्नुव मूवत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

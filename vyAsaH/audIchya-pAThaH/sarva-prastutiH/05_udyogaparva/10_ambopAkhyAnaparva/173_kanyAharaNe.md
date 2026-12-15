@@ -15,6 +15,11 @@ title_full = "173 अम्बोपाख्यानका आरम्भ—�
 
 अम्बोपाख्यानका आरम्भ—भीष्मजीके द्वारा काशिराजकी कन्याओंका अपहरण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शिखंडियन्नु नीनु एकॆ कॊल्लुवुदिल्लवॆंदु दुर्योधननु केळलु, भीष्मनु ऎल्ल नृपर समक्षमदल्लि कारणवन्नु हेळलु प्रारंभिसिदुदु (1-3). तम्म विचित्रवीर्यनिगॆ विवाहमाडलु बयसि भीष्मनु काशीराजकुमारियर स्वयंवरक्कॆ होगि अंबॆ, अंबिकॆ, अंबालिकॆयरन्नु रथद मेलॆ कुळ्ळिरिसिकॊंडु ऎदुरिसिद राजरन्नॆल्ल एकरथनागि सोलिसि हस्तिनापुरक्कॆ मरळिदुदु (4-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +38,11 @@ title_full = "173 अम्बोपाख्यानका आरम्भ—�
 <details><summary>Ganguli</summary>
 
 "Duryodhana said, 'For what reason, O chief of the Bharatas, wilt thou not slay Sikhandin even if thou beholdest him approach thee as a foe with arms upraised?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “भरतश्रेष्ठ! समरदल्लि बाणगळन्नु गुरियिट्टु निन्नन्नु कॊल्ललु बरुव शिखंडियन्नु नोडियू अवनन्नु नीनु कॊल्लदे इरलु कारणवेनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +75,11 @@ _दुर्योधनने पूछा—_ भरतश्रेष्ठ!
 Thou hadst, O mighty-armed one, formerly told me,--I will slay the Panchalas with the Somakas'--O son of Ganga, tell me, O grandsire (the reason of the present reservation),'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! मॊदलु नीनु हेळिद्दॆ – सोमकरॊंदिगॆ पांडवरन्नु वधिसुत्तेनॆंदु. गांगेय! पितामह! अदन्नु ननगॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वमुक्त्वा महाबाहो पञ्चालान् सह सोमकैः।  
@@ -95,6 +110,11 @@ Thou hadst, O mighty-armed one, formerly told me,--I will slay the Panchalas wit
 "Bhishma said, 'Listen, O Duryodhana, to this history, with all these lords of earth, as to why I will not slay Sikhandin even if I behold him in battle!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “दुर्योधन! एकॆ नानु युद्धदल्लि ऎदुराद शिखंडियन्नु कॊल्लुवुदिल्लवॆन्नुवुदन्नु वसुधाधिपरॊंदिगॆ केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु दुर्योधन कथां सहैभिर्वसुधाधिपैः।  
@@ -120,6 +140,13 @@ _भीष्मजीने कहा—_ दुर्योधन! मैं �
 <details><summary>Ganguli</summary>
 
 My father, Santanu, O king, was celebrated over all the world. O bull of the Bharata race, that king of virtuous soul paid his debt to nature in time, Observing my pledge, O chief of the Bharatas, I then installed my brother, Chitrangada, on the throne of the extensive kingdom of the Kurus.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! नन्न तंदॆ भरतर्षभ धर्मात्म महाराजा शंतनुवु समयदल्लि दैवनिश्चित अंत्यवन्नु सेरिदनु.
+
+आग भरतश्रेष्ठ! नानु प्रतिज्ञॆयन्नु परिपालिसि तम्म चित्रांगदनन्नु महाराजनन्नागि अभिषेकिसिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -154,6 +181,11 @@ My father, Santanu, O king, was celebrated over all the world. O bull of the Bha
 After Chitrangada's demise, obedient to the counsels of Satyavati, I installed, according to the ordinance, Vichitravirya as king. Although young in age, yet being installed duly by me, O monarch, the virtuous Vichitravirya looked up to me in everything.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु निधनवन्नु हॊंदलु सत्यवतिय सलहॆयंतॆ नडॆदुकॊंडु यथाविधियागि विचित्रवीर्यनन्नु राजनन्नागि अभिषेकिसलायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंश्च निधनं प्राप्ते सत्यवत्या मते स्थितः।  
@@ -173,6 +205,11 @@ After Chitrangada's demise, obedient to the counsels of Satyavati, I installed, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! इन्नू चिक्कवनागिद्दरू विचित्रवीर्यनन्नु धर्मतः नानु अभिषेकिसिदॆनु. आ धर्मात्मनादरो सलहॆगळिगॆ नन्नन्ने नोडुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +236,11 @@ After Chitrangada's demise, obedient to the counsels of Satyavati, I installed, 
 Desirous of marrying him, I set my heart upon procuring daughters from a suitable family.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! अवनिगॆ विवाह माडलु बयसि नानु अनुरूपवाद कुलव्यावुदॆंदु मनस्सिनल्लिये चिंतिसतॊडगिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य दारक्रियां तात चिकीर्षुरहमप्युत।  
@@ -219,6 +261,11 @@ Desirous of marrying him, I set my heart upon procuring daughters from a suitabl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग महाबाहो! रूपदल्लि अप्रतिमराद, ऎल्ल मूवरु काशीराज सुतॆ कन्यॆयर - अंबा, अंबिका मत्तु इन्नॊब्बळु अंबालिका - स्वयंवरवॆंदु केळिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -248,6 +295,11 @@ Desirous of marrying him, I set my heart upon procuring daughters from a suitabl
 (At that time) I heard, O thou of mighty arms, that three maidens, all unrivalled for beauty, daughters of the ruler of Kasi, by name Amva, Amvika, and Amvalika would select husbands for themselves, and that all the kings of the earth, O bull of the Bharata's race, had been invited. Amongst those maidens Amva was the eldest, Amvika the second, while the princess Amvalika, O monarch, was the youngest. Myself repairing on a single car to the city of the ruler of Kasi, I beheld, O thou of mighty arms, the three maidens adorned with ornaments and also all the kings of the earth invited thither on the occasion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! पृथ्विय ऎल्ल राजरन्नू आह्वानिसलागित्तु. हिरियवळु अंबा. अंबिकॆयु मध्यदवळु. राजेंद्र! राजकन्यॆ अंबालिकॆयु किरियवळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजानश्च समाहूताः पृथिव्यां भरतर्षभ।  
@@ -269,6 +321,11 @@ Desirous of marrying him, I set my heart upon procuring daughters from a suitabl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग नानु ऒब्बने रथदल्लि काशीपतिय पुरिगॆ होदॆनु. महाबाहो! पृथिवीपते! अल्लि स्वलंकृतराद मूवरु कन्यॆयरन्नू, सुत्तुवरॆदिद्द पार्थिव राजरन्नू नोडिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -293,6 +350,11 @@ Desirous of marrying him, I set my heart upon procuring daughters from a suitabl
 <details><summary>Ganguli</summary>
 
 Then, O bull of Bharata's race, challenging to battle all those kings who were ready for the encounter, I took up those maidens on my car and repeatedly said unto all the kings assembled there these words--Bhishma, the son of Santanu, is carrying away by force these maidens. Ye kings, strive ye all to the best of your power for rescuing them!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आग नानु निंत आ नृपरॆल्लरन्नू समरक्कॆ आह्वानिसि, आ कन्यॆयरन्नु रथद मेलेरिसिकॊंडॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -323,6 +385,13 @@ Then, O bull of Bharata's race, challenging to battle all those kings who were r
 By force do I take them away, ye bulls among men, making you spectators of my act!--At these words of mine those rulers of the earth sprang up with weapons unsheathed. And they angrily urged the drivers of their cars, saying, 'Make ready the cars,--Make ready the cars.' And those monarchs sprang up to the rescue, with weapons unsheathed; car-warriors on their cars resembling masses of clouds, those fighting from elephants, on their elephants, and others on their stout and plump steeds. Then all those kings, O monarch, surrounded me on all sides with a multitudinous number of cars.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरन्नु वीर्यशुल्कवॆंदु तिळिदु रथद मेलेरिसिकॊंडु अल्लि समागतरागिद्द सर्व पार्थिवरिगॆ कूगि “भीष्म शांतनवनु कन्यॆयरन्नु अपहरिसुत्तिद्दानॆ” ऎंदु पुनः पुनः हेळिदॆनु.
+
+“सर्व पार्थिवरे! परम शक्तियन्नुपयोगिसि इवरन्नु नीवु बिडिसिकॊळ्ळि! नराधिपरे! निम्म कण्णॆदुरिगे नानु इवरन्नु बलात्कारवागि कॊंडॊय्युत्तिद्देनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वीर्यशुल्काश्च ता ज्ञात्वा समारोप्य रथं तदा।  
@@ -351,6 +420,11 @@ By force do I take them away, ye bulls among men, making you spectators of my ac
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग पृथिवीपालरु कृद्धरागि आयुधगळन्नु हिडिदॆत्ति “रथगळन्नु हूडि! हूडि!” ऎंदु सारथिगळन्नु प्रचोदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते पृथिवीपालाः समुत्पेतुरुदायुधाः ।  
@@ -377,6 +451,11 @@ By force do I take them away, ye bulls among men, making you spectators of my ac
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मेघगळंतॆ गर्जिसुव रथगळ मेलॆ, गजगळ मेलॆ गजयोद्धरु, इतर महीपालरु रथगळ मेलॆ आयुधगळन्नु ऎत्ति हिडिदु आक्रमणिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते रथैर्गजसंकाशैर्गजैश्च गजयोधिनः ।  
@@ -396,6 +475,11 @@ By force do I take them away, ye bulls among men, making you spectators of my ac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! आग आ महीपालरॆल्लरू रथगळ महा समूहदॊंदिगॆ ऎल्ल कडॆयिंद नन्नन्नु सुत्तुवरॆदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -420,6 +504,11 @@ By force do I take them away, ye bulls among men, making you spectators of my ac
 <details><summary>Ganguli</summary>
 
 With a shower of arrows, I stopped their onrush on all sides and vanquished them like the chief of celestials vanquishing hordes of Danavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु महा शरवर्षदिंद, देवराजनु दानवरन्नु हेगो हागॆ आ ऎल्ल नृपरन्नू सोलिसि तडॆदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -447,6 +536,11 @@ With a shower of arrows, I stopped their onrush on all sides and vanquished them
 Laughingly, with easiness I cut down the variegated standards, decked with gold, of the advancing kings, with blazing shafts, O bull of Bharata's race!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदॊंदे बाणगळिंद अवर बण्णबण्णद बंगारदिंद परिष्कृतगॊंडिद्द ध्वजगळन्नु नानु भूमिय मेलॆ बीळिसिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपातयं शरैर्दीप्तैः प्रहसन् भरतर्षभ।  
@@ -470,6 +564,11 @@ Laughingly, with easiness I cut down the variegated standards, decked with gold,
 <details><summary>Ganguli</summary>
 
 In that combat I overthrew their steeds and elephants and car-drivers, each with a single arrow. Beholding that lightness (of hand) of mine, they desisted (from the fight) and broke.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! रणदल्लि नगुत्ता, उरियुव शरगळिंद अवर कुदुरॆगळन्नु, आनॆगळन्नु मत्तु सारथिगळन्नू कॆळगुरुळिसिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -497,6 +596,11 @@ In that combat I overthrew their steeds and elephants and car-drivers, each with
 <details><summary>Ganguli</summary>
 
 And having vanquished all those rulers of the earth, I came back to Hastinapura, I then, O thou of mighty arms, made over those maidens, intending them for my brothers to Satyavati and represented unto her everything I had done.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न लाघववन्नु नोडि अवरु भग्नरागि निवृत्तरादरु. महीक्षितरन्नु गॆद्दु नानु हस्तिनापुरक्कॆ बंदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -527,6 +631,11 @@ And having vanquished all those rulers of the earth, I came back to Hastinapura,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! महाबाहो! अल्लि नानु सत्यवतिगॆ तम्मनिगागि तंद आ कन्यॆयर मत्तु नडॆद कार्यगळ कुरितु निवेदिसिदॆनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं ताश्च कन्या वै भ्रातुरर्थाय भारत।  
@@ -536,6 +645,11 @@ And having vanquished all those rulers of the earth, I came back to Hastinapura,
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाबाहु भरतनन्दन! फिर मैंने उन कन्याओंको अपने भाईसे ब्याहनेके लिये माता सत्यवतीको सौंप दिया और अपना वह पराक्रम भी उन्हें बताया॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि अंबोऽपाख्यान पर्वदल्लि कन्याहरणदल्लि नूराऎप्पत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

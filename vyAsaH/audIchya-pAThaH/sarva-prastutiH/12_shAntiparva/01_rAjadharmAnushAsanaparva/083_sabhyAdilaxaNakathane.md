@@ -14,6 +14,11 @@ title_full = "083 सभासद् आदिके लक्षण, गुप�
 
 सभासद् आदिके लक्षण, गुप्त सलाह सुननेके अधिकारी और अनधिकारी तथा गुप्त-मन्त्रणाकी विधि एवं स्थानका निर्देश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सभासदरे मॊदलादवर लक्षण; गुप्तसमालोचनॆगॆ अर्ह मत्तु अनर्ह अधिकारिगळ वर्णनॆ; गुप्रसमालोचनॆय विधि मत्तु स्थान (1-57).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -61,6 +66,13 @@ _युधिष्ठिरने पूछा—_ प्रजापालक 
 "Bhishma said, 'Such persons as are possessed of modesty, self-restraint, truth, sincerity, and courage to say what is proper, should be thy legislators.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “लज्जाशीलरू, जितेंद्रियरू, सत्यनिष्टरू, सरळ स्वभावदवरू, विषयगळन्नु चॆन्नागि प्रतिपादिसि हेळलु समर्थरू आदवरे निन्न सभासदरागिरबेकु. [^bmr_12_084_84_1]
+
+[^bmr_12_084_84_1]: इदक्कॆ मॊदलु भारतदर्शनदल्लि ई अधिक श्लोकविदॆ: युधिष्ठिर उवाच। सभासदः सहायाश्च सुहृदश्च विशांपते। परिच्छदास्तथामात्याः कीदृशाः स्युः पितामह।। अर्थात् युधिष्ठिरनु हेळिदनु: “विशांपते! पितामह! राजन सभासदरू, सहायकरू, सुहृदरू, परिच्छदरू, अमात्यरू ऎंथवरागिरबेकु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ह्रीनिषेवास्तथा दान्ताः सत्यार्जवसमन्विताः ।  
@@ -90,6 +102,11 @@ _भीष्मजीने कहा—_ बेटा! जो लज्जा�
 <details><summary>Ganguli</summary>
 
 They that are always by thy side, that are possessed of great courage, that are of the regenerate caste, possessed of great learning, well pleased with thee, and endued with perseverance in all acts, should, O son of Kunti, be desired by thee for becoming thy ministers of war at all seasons of distress, O Bharata!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! भारत! अमात्यरु, महाशूररु, बहुश्रुत ब्राह्मणरु, नित्यसंतुष्टरु, मत्तु कार्यगळल्लि महोत्साहविरुववरु – इवरन्नु ऎल्ल आपत्तुगळल्लि सहायकरन्नागि अपेक्षिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -124,6 +141,11 @@ They that are always by thy side, that are possessed of great courage, that are 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू पूजितनाद कुलीननु तन्न शक्तियन्नु मरॆमाचुवुदिल्ल. राजनु प्रसन्ननागिरलि, अप्रसन्ननागिरलि, पीडितनागिरलि अथवा आहतने आगिरलि – अवनु राजन अनुसरणॆयन्ने माडुत्तिरुत्तानॆ. अंथवने सुहृदनागलु योग्यनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +186,11 @@ They that are always by thy side, that are possessed of great courage, that are 
 One who is of high descent, who, treated with honour by thee, always exerts his powers to the utmost on thy behalf, and who will never abandon thee in weal or woe, illness or death, should be entertained by thee as a courtier.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न परिच्चदरु (सेनापतिय मॊदलादवरु) सत्कुल प्रसूतरागिरबेकु. निन्न देशदल्लिये हुट्टिदवरागिरबेकु. प्राज्ञरू, रूपवंतरू, बहुश्रुतरू आगिरबेकु. प्रतिभान्वितरागिरबेकु मत्तु निन्नल्लि अनुरक्तरागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलीना देशजाः प्राज्ञा रूपवन्तो बहुश्रुताः।  
@@ -183,6 +210,11 @@ One who is of high descent, who, treated with honour by thee, always exerts his 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! दुष्ट कुलदल्लि हुट्टिदवरु, लुब्धरु, क्रूररु मत्तु नाचिकॆयिल्लदवरु ऊटमाडि कैतॊळॆदनंतर कै ऒद्दॆयागिरुववरॆगॆ मात्र निन्न सेवॆमाडुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +286,11 @@ They that are of good birth and good behaviour, that can read all signs and gest
 They that have been won over with gifts of wealth, honours, regardful receptions, and means of procuring felicity, and who on that account may be regarded by thee as persons inclined to benefit thee in all thy affairs, should always be made sharers of thy happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न प्रियरॆंदु यारन्नु नीनु तिळिदुकॊंडिरुवॆयो अवरन्नु सन्मान-अर्घ्य-सत्कारगळिंदलू नानाविधद भोगगळिंदलू संतुष्टिगॊळिसबेकु. निन्न प्रिय जनरु धन-सुखगळल्लि निन्न सहभागिगळागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थमानार्घ्यसत्कारैर्भोगैरुच्चावचैः प्रियान् ॥ ९ ॥  
@@ -284,6 +321,11 @@ They that have been won over with gifts of wealth, honours, regardful receptions
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदे तरनॆ नडॆदुकॊळ्ळुव, विद्वांस, उत्तम नडॆतॆयुळ्ळ, व्रतानुष्ठानगळन्नु माडुव सत्यवादी अक्षुद्ररु नित्यवू निन्नन्नु याव कारणक्कू बिट्टुहोगुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +364,11 @@ They that have been won over with gifts of wealth, honours, regardful receptions
 They that are unchangeable in conduct, possessed of learning and good behaviour, observant of excellent vows, large-hearted, and truthful in speech, will always be attentive to thy affairs and will never abandon thee, They, on the other hand, that are disrespectable, that are not observant of restraints, that are of wicked souls, and that have fallen away from good practices, should always be compelled by thee to observe all wholesome restraints. When the question is which of two sides should be adopted, thou shouldst not abandon the many for adopting the side of one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनार्यरू, प्रतिज्ञापालनॆयन्नु तिळियद मंदचेतसरु, प्रतिज्ञापालनॆयन्नु उल्लंघिसुववरु - इवरिंद नीनु निन्नन्नु रक्षिसिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनार्या ये न जानन्ति समयं मन्दचेतसः।  
@@ -350,6 +397,11 @@ They that are unchangeable in conduct, possessed of learning and good behaviour,
 <details><summary>Ganguli</summary>
 
 When, however, that one person transcends the many in consequence of the possession of many accomplishments, then thou shouldst, for that one, abandon the many.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒब्बने इरुव पक्षवन्नु बिट्टु बहुजनरिरुव पक्षवन्नु आरिसिकॊळ्ळबेकु. आदरॆ अवनॊब्बने अनेकरिगिंत उत्तमनागिद्दरॆ अवन पक्षवन्नु आरिसि बहुजनर पक्षवन्नु त्यजिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -392,6 +444,11 @@ When, however, that one person transcends the many in consequence of the possess
 These are regarded as marks of superiority, viz., prowess, devotion to pursuits that bring fame, and observance of wholesome restraints.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यार पराक्रमवु प्रत्यक्षप्रमाणदिंद सिद्धवागिदॆयो, यारिगॆ कीर्तिये प्रधानवागिरुवुदो, यारु प्रतिज्ञॆयन्नु परिपालिसुवनो, यारु समर्थरन्नु गौरविसुवनो, तनगॆ समानरल्लदवरॊडनॆ यारु स्पर्धिसुवुदिल्लवो, काम-भय-क्रोध-लोभगळिंद यारु धर्मवन्नु त्यजिसुवुदिल्लवो, यारल्लि दुरभिमानविल्लवो अंथह सत्यनिष्ठ, क्षमावंत, जितेंद्रिय मत्तु मानिष्ठनु सर्वावस्थॆगळल्लि परीक्षॆगॊळगाद नंतर राजनॊंदिगॆ मंत्रालोचनॆगॆ अर्हनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रेयसो लक्षणं चैतद् विक्रमो यस्य दृश्यते।  
@@ -431,6 +488,11 @@ These are regarded as marks of superiority, viz., prowess, devotion to pursuits 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! कुलीन, सत्यसंपन्न, सहनशील, दक्ष, जितेंद्रिय, शूर, कृतज्ञ, सत्यवंत इवु श्रेष्ठ पुरुषन लक्षणवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलीनः कुलसम्पन्नस्तितिक्षुर्दक्ष आत्मवान् ।  
@@ -461,6 +523,11 @@ These are regarded as marks of superiority, viz., prowess, devotion to pursuits 
 He, again, that honours all persons possessed of ability, that never indulges in feelings of rivalry with persons possessed of no merit, that never abandons righteousness from lust or fear or wrath or covetousness, that is adorned with humility, that is truthful in speech and forgiving in temper, that has his soul under control, that has a sense of dignity, and that has been tried in every situation, should be employed by thee as thy counsellor.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंतह सद्गुणसंपन्न विद्वांस पुरुषनॊंदिगॆ शत्रुगळू प्रसन्नारागि अवनॊडनॆ मैत्रियन्नु बॆळॆसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यैवं वर्तमानस्य पुरुषस्य विजानतः।  
@@ -480,6 +547,11 @@ He, again, that honours all persons possessed of ability, that never indulges in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदर नंतर संयतात्म कृतप्रज्ञ ऐश्वर्यकामी भूमिपनु अमात्यर गुणागुणगळन्नु परीक्षिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -513,6 +585,13 @@ He, again, that honours all persons possessed of ability, that never indulges in
 High descent, purity of blood, forgiveness, cleverness, and purity of soul, bravery, gratefulness, and truth, are, O son of Pritha marks of superiority and goodness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संबंधिगळू, आप्तरू, सत्कुलप्रसूतरू, स्वदेशदल्लि हुट्टिदवरू मत्तु लंचतॆगॆदुकॊळ्ळुववरू व्यभिचारविल्लदवरू आदवर मूलक मंत्रियागुववनन्नु सर्वतः चॆन्नागि परीक्षिसबेकु.
+
+योधरू, वेदगळन्नु पालिसुववरू, उत्तम परंपरॆयुळ्ळवरू, अहंकार रहितरू आगिरुववरन्नु ऐश्वर्यकामी राजनु मंत्रिगळन्नागि माडिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्बन्धिपुरुषैराप्तैरभिजातैः स्वदेशजैः ।  
@@ -543,6 +622,11 @@ High descent, purity of blood, forgiveness, cleverness, and purity of soul, brav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नित्य परीक्षॆगळिंद स्थिरपडिसिकॊंडु राजन कार्यनिर्वहणॆयल्लि प्रौढरागिरुव, राज्यभारवन्नु हॊरलु समर्थरागिरुव, मत्तु निष्कपटिगळाद, विनयबुद्धियिरुव, सरळस्वभावविरुव, तेजस्सु-धैर्य-क्षमॆ-पवित्रतॆ-प्रेम-स्थिरबुद्धिगळिरुववनन्नु राजनु अर्थसचिवनन्नागि नियमिसिकॊळ्ळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -590,6 +674,11 @@ A wise man who conducts himself in this way, succeeds in disarming his very foes
 The king should employ five such persons to look after his affairs as are possessed of intelligence unstained by pride, a disposition that is good, energy, patience, forgiveness, purity, loyalty, firmness, and courage, whose merits and faults have been well tested, who are of mature years, who are capable of bearing burthens, and who are free from deceit. Men that are wise in speech, that are possessed of heroism, that are full of resources under difficulties, that are of high birth, that are truthful, that can read signs, that are free from cruelty, that are conversant with the requirements of place and time, and that desire the good of their masters, should be employed by the king as his ministers in all affairs of the kingdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातिनल्लि कुशलरागिरुव, वीर, कार्यनिर्वहणाविशारदरागिरुव, कुलीन, सत्यसंपन्न, इंगितज्ञ, दयाळु, देश-कालविधानगळन्नु तिळिदिरुव, ऒडॆयन हितैषिगळू कार्यकर्तरू आगिरुववरन्नु सर्वार्थसिद्धिगागि मंत्रिगळन्नागि नियोजिसिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्याप्तवचनान् वीरान् प्रतिपत्तिविशारदान् ।  
@@ -625,6 +714,11 @@ The king should employ five such persons to look after his affairs as are posses
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तेजोहीन मंत्रिय सहवासदिंद राजनु संतोषदिंदिरुवुदिल्ल. अंथह मंत्रियु अवश्यवागियू सर्वकर्मगळल्लि संशयवन्ने उंटुमाडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हीनतेजोऽभिसंसृष्टो नैव जातु व्यवस्यति।  
@@ -655,6 +749,11 @@ The king should employ five such persons to look after his affairs as are posses
 One who is bereft of energy and who has been abandoned by friends can never work with perseverance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अल्पश्रुत मंत्रियु सत्कुलप्रसूतनागिद्दरू, धर्मार्थकामगळन्नु तिळिदवनागिद्दरू रहस्यविषयगळन्नु परिशीलिसलु समर्थनागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमल्पश्रुतो मन्त्री कल्याणाभिजनोऽप्युत ।  
@@ -679,6 +778,11 @@ One who is bereft of energy and who has been abandoned by friends can never work
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये सत्कुलप्रसूतनागिरदिद्दरू बहुश्रुतनु मंत्रियागबल्लने? इल्ल. एकॆंदरॆ कैहिडिदु नडॆसुववरिल्लदॆ कुरुडुनंतॆ अवनु सण्णपुट्ट कार्यगळल्लियू मोहगॊंडु भ्रांतनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -708,6 +812,11 @@ One who is bereft of energy and who has been abandoned by friends can never work
 <details><summary>Ganguli</summary>
 
 Such a man, if employed, fails in almost every business.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्थिरसंकल्पविल्लदिरुवुदू मंत्रियादवनिगॆ महादोषवे सरि. अस्थिरसंकल्पनु उपायज्ञनू बुद्धिवंतनू शास्त्रज्ञने आगिरलि अवनु यावुदे कॆलसवन्नु माडिमुगिसलु बहळ समयवन्नु तॆगॆदुकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -740,6 +849,11 @@ Such a man, if employed, fails in almost every business.
 A minister possessed of little learning, even if blessed with high birth and attentive to virtue, profit, and pleasure, becomes incompetent in choosing proper courses of action. Similarly, a person of low descent, even if possessed of great learning, always errs, like a blind man without a guide, in all acts requiring dexterity and foresight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्मतियू अश्रुतनू आगिरुववनु विशेषकार्यगळ निर्वहणॆयल्लि माडुव परामर्शॆयु युक्तिसंगतवागिरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केवलात् पुनरादानात् कर्मणो नोपपद्यते।  
@@ -765,6 +879,11 @@ A minister possessed of little learning, even if blessed with high birth and att
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजनल्लि अनुरक्तनागिरद मंत्रियु विश्वसनीयनागिरुवुदिल्ल. आदुदरिंद अनुरक्तनागिल्लदिरुववनल्लि रहस्यगळन्नु हॊरगॆडहबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्त्रिण्यननुरक्ते तु विश्वासो नोपपद्यते।  
@@ -788,6 +907,11 @@ A minister possessed of little learning, even if blessed with high birth and att
 <details><summary>Ganguli</summary>
 
 A person, again, who is of infirm purposes, even if possessed of intelligence and learning, and even if conversant with means, cannot long act with success.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कपट मंत्रियु राजरहस्यवन्नु तिळिदुकॊंडरॆ इतर मंत्रिगळॊडनॆ कूडिकॊंडु मरद पॊटरॆयल्लिद्द अग्नियु गाळिय सहायदिंद आ मरवन्ने सुट्टुबिडुवंतॆ राजनन्नु बहळवागि पीडिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -821,6 +945,11 @@ A person, again, who is of infirm purposes, even if possessed of intelligence an
 A man of wicked heart and possessed of no learning may set his hand to work but he fails to ascertain what the results will be of his work. A king should never repose trust on a minister that is not devoted to him. He should, therefore, never disclose his counsels to a minister that is not devoted to him. Such a wicked minister, combining with the other ministers of the king, may ruin his master, like a fire consuming a tree by entering its entrails through the holes in its body with the aid of the wind. Giving way to wrath, a master may one day pull down a servant from his office or reprove him, from rage, in harsh words, and restore him to power again. None but a servant devoted to the master can bear and forgive such treatment. Ministers also become sometime highly offended with their royal masters.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ राजनु क्रुद्धनागि मंत्रियन्नु अवन स्थानदिंद तॆगॆदुहाकबहुदु. रोषपूरितनागि निंदिसबहुदु. कडॆयल्लि प्रसन्ननू आगबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संक्रुद्धश्चैकदा स्वामी स्थानाच्चैवापकर्षति ।  
@@ -846,6 +975,11 @@ A man of wicked heart and possessed of no learning may set his hand to work but 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन अंतह स्वभाववन्नु अवनल्लि अनुरक्तनागिरुव मंत्रिये सहिसिकॊळ्ळबल्लनु. अनुरागविल्लद मंत्रिय कोपवु अंथह संदर्भगळल्लि सिडिलिगॆ समानवागि भयंकरवागिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानि तान्यनुरक्तेन शक्यानि हि तितिक्षितुम्।  
@@ -865,6 +999,13 @@ A man of wicked heart and possessed of no learning may set his hand to work but 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒडॆयनिगॆ प्रियवादुदन्नु माडलु बयसि राजन क्षणरुष्ट-क्षणतुष्ट स्वभाववन्नु सहिसिकॊळ्ळुववनु राजनल्लि अनुरक्तनागिरुववनॆंदु तिळिदुकॊळ्ळबेकु. राजन सुख-दुःकगळन्नु तन्न सुख-दुःखगळिगॆ समानवॆंदु भाविसुव मनुष्यनॊडनॆ ऎल्ल विषयगळल्लियू समालोचनॆ माडबेकु. [^bmr_12_084_84_2]
+
+[^bmr_12_084_84_2]: संसहते ऎंब पाठांतरविदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -891,6 +1032,11 @@ A man of wicked heart and possessed of no learning may set his hand to work but 
 That one, however, amongst them, who subdues his wrath from desire of doing good to his master,--that person who is a sharer with the king of his weal and woe,--should be consulted by the king in all his affairs. A person who is of crooked heart, even if he be devoted to his master and possessed of wisdom and adorned with. numerous virtues, should never be consulted by the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनल्लि अनुरक्तनागिद्दरू, इतर गुणगळिंद संपन्ननागिद्दरू, प्रज्ञानयुक्तनागिद्दरू मंत्रियु कपटियागिद्दरॆ अवनु राजरहस्यगळन्नु केळलु अनर्हनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनृजुस्त्वनुरक्तोऽपि सम्पन्नश्चेतरैर्गुणैः ।  
@@ -910,6 +1056,11 @@ That one, however, amongst them, who subdues his wrath from desire of doing good
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारिगॆ शत्रुगळॊडनॆ संबंधविरुवुदो, प्रजॆगळ योग-क्षेमगळु मुख्यवॆंदु भाविसुवुदिल्लवॊ अंथवरु राजरहस्यगळन्नु केळलु अनर्हरागुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -938,6 +1089,11 @@ One who is allied with foes and who does not regard the interests of the king's 
 One who is possessed of no learning, who is not pure, who is stained with pride, who pays court to the king's enemies, who indulges in brag, who is unfriendly, wrathful, and covetous should not be consulted by the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विद्वांसनल्लद, अशुचि, स्तब्ध, शत्रुसेवी, आत्मश्लाघी, क्रोधन मत्तु लुब्धनु राजरहस्यगळन्नु केळलु अनर्हरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविद्वानशुचिः स्तब्धः शत्रुसेवी विकत्थनः।  
@@ -961,6 +1117,11 @@ One who is possessed of no learning, who is not pure, who is stained with pride,
 <details><summary>Ganguli</summary>
 
 One who is a stranger, even if he be devoted to the king and possessed of great learning, may be honoured by the king and gratified with assignment of the means of sustenance, but the king should never consult him in his affairs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनल्लि अनुरक्तनागिद्दरू, बहुश्रुतनागिद्दरू, सत्कृतनू संविभक्तनू आगिद्दरू हॊरदेशदिंद बंदवनागिद्दरॆ अवनु राजरहस्यगळन्नु केळलु अनर्हनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1018,6 +1179,13 @@ One who is a stranger, even if he be devoted to the king and possessed of great 
 A person whose sire was unjustly banished by royal edict should not be consulted by the king even if the king may have subsequently bestowed honours upon him and assigned to him the means of sustenance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अत्यल्प अनुचित कार्यक्कागियादरू दंडनॆगीडागि निर्धननादवनु मित्रने आगिद्दरू मत्तु सकलगुणसंपन्नने आगिद्दरू राजरहस्यगळन्नु केळलु अनर्हनागुत्तानॆ. [^bmr_12_084_84_3]
+
+[^bmr_12_084_84_3]: इदक्कॆ मॊदलु भारत दर्शनदल्लि ई श्लोकविदॆ: विधर्मतो विप्रकृतः पिता यस्याभवत्पुरा। सत्कृतः स्थापितः सोऽपि न मंत्रः श्रोतुमर्हति।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः स्वल्पेनापि कार्येण सुहृदाक्षारितो भवेत्।  
@@ -1048,6 +1216,11 @@ A person whose sire was unjustly banished by royal edict should not be consulted
 A well-wisher whose property was once confiscated for a slight transgression, even if he be possessed of every accomplishment should not still be consulted by the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृतप्रज्ञनू, मेधावियू, बुद्धिवंतनो, स्वदेशदवनो, शुचियो, सर्वकर्मगळल्लि शुद्धनो अवनु राजरहस्यगळन्नु केळलु अर्हनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतप्रज्ञश्च मेधावी बुधो जानपदः शुचिः।  
@@ -1072,6 +1245,11 @@ A well-wisher whose property was once confiscated for a slight transgression, ev
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ज्ञानविज्ञानसंपन्न, तन्न कडॆय मत्तु शत्रुगळ कडॆयवर स्वभाववन्नु तिळिदिरुव, राजन आत्मसम सुहृदनु राजरहस्यगळन्नु केळलु अर्हनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1103,6 +1281,11 @@ A well-wisher whose property was once confiscated for a slight transgression, ev
 A person possessed of wisdom, intelligence, and learning, who is born within the kingdom, who is pure and righteous in all his acts, deserves to be consulted by the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यवाग्मि, शीलसंपन्न, गंभिर, लज्जाशील, मृदु, मत्तु यार तंदॆ-तातंदिरू राजसेवॆयल्लि निरतरागिद्दरो अवनु राजरहस्यगळन्नु केळलु अर्हनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यवाक् शीलसम्पन्नो गम्भीरः सत्रपो मृदुः।  
@@ -1127,6 +1310,11 @@ A person possessed of wisdom, intelligence, and learning, who is born within the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संतुष्टनू, सम्मतनू, सत्यनू, शूरनू, पापवन्नु द्वेषिसुववनू, मंत्रालोचनॆमाडलु तिळिदिरुव, कालवन्नु तिळिदिरुव, शूरनु राजरहस्यगळन्नु केळलु अर्हनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1158,6 +1346,11 @@ A person possessed of wisdom, intelligence, and learning, who is born within the
 One who is endued with knowledge and wisdom, who is acquainted with the dispositions of his friends and foes, who is such a friend of the king as to be his second self, deserves to be consulted.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दंडधारियागि प्रजापालनॆयल्लि निरतनाद नृपनु सर्वलोकगळन्नू सांत्वनदिंदले वशीकरिसबल्लवनल्लि मंत्रालोचनॆ माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वलोकमिमं शक्तः सान्त्वेन कुरुते वशे।  
@@ -1183,6 +1376,11 @@ One who is endued with knowledge and wisdom, who is acquainted with the disposit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुर-ग्रामीणजनरु यारल्लि धर्मतः विश्वासवन्निट्टिरुवरो, यारु युद्धदल्लि कुशलनागिरुवनो मत्तु नीति शास्त्रवन्नु तिळिदिरुवनो अवनु राजरहस्यवन्नु केळलु अर्हनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौरजानपदा यस्मिन् विश्वासं धर्मतो गताः।  
@@ -1202,6 +1400,11 @@ One who is endued with knowledge and wisdom, who is acquainted with the disposit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद ई सर्वगुणसंपन्नराद सुपूजितराद, प्रजॆगळ स्वभाव-गुणगळन्नु तिळिदुकॊंडिरुव, महात्वाकांक्षिगळाद कनिष्ठ मूरादरू मंत्रिगळन्नागि माडिकॊंडिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1228,6 +1431,11 @@ One who is endued with knowledge and wisdom, who is acquainted with the disposit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तम्म मत्तु शत्रुगळ प्रकृतिगळल्लि दोषगळन्नु हुडुकुत्तिरबेकु. अंथह मंत्रिगळ सलहॆगळे राजन राष्ट्रवन्नु वर्धिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वासु प्रकृतिषुच्छिद्रं लक्षयेरन् परस्य च।  
@@ -1252,6 +1460,11 @@ One who is endued with knowledge and wisdom, who is acquainted with the disposit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तम्मल्लिरुव दोषगळन्नु शत्रुगळिगॆ काणदंतॆ आमॆयु तन्न अवयवगळन्नु ऒळक्कॆ सॆळॆदुकॊंडु मुच्चिकॊळ्ळुवंतॆ मुच्चिकॊंडिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1289,6 +1502,13 @@ One who is endued with knowledge and wisdom, who is acquainted with the disposit
 One who is truthful in speech and modest and mild and who is a hereditary servant of the king, deserves to be consulted.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बुद्धिवंत मंत्रिगळे राजन रहस्यगळन्नु हिडिदिट्टुकॊंडिरुत्तारॆ. मंत्रालोचनॆये राजन देह. इतर जनरु अदर अंगगळु. [^bmr_12_084_84_4]
+
+[^bmr_12_084_84_4]: मंत्रगूढा हि ऎंब पाठांतरविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्त्रगूढा हि राज्यस्य मन्त्रिणो ये मनीषिणः।  
@@ -1313,6 +1533,11 @@ One who is truthful in speech and modest and mild and who is a hereditary servan
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गुप्तचाररे राज्यद अभिवृद्दिगॆ मूलकारणरॆंदु हेळुत्तारॆ. मंत्रिगळादरो तम्म जीविकॆगागि राजनन्ने अवलंबिसिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1344,6 +1569,13 @@ One who is truthful in speech and modest and mild and who is a hereditary servan
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मद-क्रोधगळन्नु तॊरॆदु, मान-ईर्ष्यॆगळिंद निर्वृत्तनागि नित्यवू ऐदु विषयगळन्नु[^bmr_12_084_84_5] परीक्षिसि मंत्रिगळॊंदिगॆ समालोचनॆ माडबेकु.
+
+[^bmr_12_084_84_5]: कायक, वाचक, मानसिक, कर्मकृत मत्तु संकेतजनित – इवु आ ऐदु विषयगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1381,6 +1613,11 @@ One who is truthful in speech and modest and mild and who is a hereditary servan
 <details><summary>Ganguli</summary>
 
 One who is contented and honoured, who is truthful and dignified, who hates wickedness and wicked men, who is conversant with policy and the requirements of time, and who is courageous, deserves to be consulted by the king. One who is competent to win over all men by conciliation should be consulted, O monarch, by the king that is desirous of ruling according to the dictates of the science of chastisement. One upon whom the inhabitants of both the capital and the provinces repose confidence for his righteous conduct, who is competent to fight and conversant with the rules of policy, deserves to be consulted by the king. Therefore, men possessed of such qualities, men conversant with the dispositions of all and desirous of achieving high acts, should be honoured by the king and made his ministers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मंत्रालोचनॆयल्लिरुव मूरु मंत्रिगळ प्रत्येक सलहॆगळन्नु केळि, तानू सह आ विषयवन्नु चॆन्नागि मथिसि, तन्न मत्तु मंत्रिगळित्तिरुव सलहॆगळन्नु क्रोढीकरिसि, आचार्य अथवा पुरोहितनॊंदिगॆ समालोचनॆ माडुवाग अवर मुंदिडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1423,6 +1660,11 @@ One who is contented and honoured, who is truthful and dignified, who hates wick
 Their number also should not be less than three.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सावधानचित्तनागि धर्मार्थकामगळल्लि निष्णात ब्राह्मणगुरुविन बळिहोगि उत्तरार्थवागि प्रश्निसबेकु. गुरुविन अंत्यनिर्धारवु नाल्वर अभिप्रायगळिगू हॊंदिकॊंडिद्दरॆ कूडले आ मंत्रालोचनॆय निर्धारवन्नु कार्यरूपक्कॆ तरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मार्थकामज्ञमुपेत्य पृच्छेद्  
@@ -1459,6 +1701,11 @@ Ministers should be employed in observing the laches of their masters, of themse
 Those ministers of a kingdom that succeed in concealing their counsels are said to be possessed of wisdom. Counsels constitute the armour of a king, and the limbs of his subjects and officers. A kingdom is said to have its roots in spies and secret agents, and its strength is said to lie in counsels of policy. If masters and ministers follow each other for deriving support from each other, subduing pride and wrath, and vanity and envy, they may then both become happy. A king should also consult with such ministers as are free from the five kinds of deceit. Ascertaining well, in the first instance, the different opinions of the three amongst them whom he has consulted, the king should, for subsequent deliberation, repair to his preceptor for informing him of those opinions and his own. His preceptor should be a Brahmana well versed in all matters of virtue, profit, and pleasure. Repairing, for such subsequent deliberation, to him, the king should, with collected mind, ask his opinion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सदा हीगॆये मंत्रालोचनॆ माडबेकॆंदु मंत्रतत्वार्थविनिश्चय तज्ञरु हेळुत्तारॆ. प्रजासंग्रहणॆगॆ समर्थवाद विषयगळन्ने सदा मंत्रालोचनॆय विषयवन्नागि आरिसिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सदा मन्त्रयितव्यमाहु-  
@@ -1488,6 +1735,11 @@ Those ministers of a kingdom that succeed in concealing their counsels are said 
 When a decision is arrived at after deliberation with him, the king should then, without attachment, carry it out into practice. They that are conversant with the conclusions of the science of consultation say that kings should always hold consultation in this way. Having settled counsels in this way, they should then be reduced to practice, for then they will be able to win over all the subjects.
 
 There should be no dwarfs, no humpbacked persons, no one of an emaciated constitution, no one who is lame or blind, no one who is an idiot, no woman, and no eunuch, at the spot where the king holds his consultations. Nothing should move there before or behind, above or below, or in transverse directions. Getting up on a boat, or repairing to an open space destitute of grass or grassy bushes and whence the surrounding land may be clearly seen, the king should hold consultations at the proper time, avoiding faults of speech and gestures.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रहस्य मंत्रालोचनॆ नडॆयुवाग अदर हिंदॆ-मुंदॆ, ऎड-बलभागगळल्लि, मेलॆ-कॆळगॆ – वामनरू, कुब्जरू, कृशरू, कुंटरू, कुरुडरू, जडरू, स्त्रीयरू, नपुंसकरू सुळिदाडबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1525,6 +1777,11 @@ There should be no dwarfs, no humpbacked persons, no one of an emaciated constit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अरमनॆय उप्परिगॆय मेलॆ, अथवा निर्जन विशालबॆळकिरुव, जंडुहुल्लु-दर्भॆ-गरिकॆगळिल्लदिरुव बयलु प्रदेशदल्लियादरू कुळितु कॆलसक्कॆ बारद अंगचेष्टॆगळन्नु बिट्टु मुंदिन कार्यगळ विषयवागि राजनु मंत्रिगळॊडनॆ समालोचिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरुह्य वा वेश्म तथैव शून्यं  
@@ -1536,6 +1793,11 @@ There should be no dwarfs, no humpbacked persons, no one of an emaciated constit
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महलके ऊपरी मंजिलपर चढ़कर अथवा सूने एवं खुले हुए समतल मैदानमें जहाँ कुश-कास—घास-पात बढ़े हुए न हों, ऐसी जगह बैठकर वाणी और शरीरके सारे दोषोंका परित्याग करके उपयुक्त समयमें भावी कार्यके सम्बन्धमें गुप्त विचार करना चाहिये॥५७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांति पर्वद राजधर्म पर्वदल्लि सभ्यादिलक्षणकथन ऎन्नुव ऎंभत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

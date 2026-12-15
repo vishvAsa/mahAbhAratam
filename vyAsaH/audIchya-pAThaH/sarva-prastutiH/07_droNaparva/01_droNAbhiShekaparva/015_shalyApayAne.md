@@ -14,6 +14,11 @@ title_full = "015 शल्यके साथ भीमसेनका यु�
 
 शल्यके साथ भीमसेनका युद्ध तथा शल्यकी पराजय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीमसेन-शल्यर गदायुद्ध; शल्यन पलायन (1-37).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "015 शल्यके साथ भीमसेनका यु�
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, 'Thou hast, O Sanjaya, described to me many excellent single combats. Hearing about them, I envy those that have eyes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! विचित्रवागिरुव अनेक द्वंद्व युद्धगळ कुरितु नीनु हेळिदुदन्नु केळि कण्णुगळिरुववर सौभाग्यवन्नु अपेक्षिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 This battle between the Kurus and the Pandavas, resembling that (of old) between the gods and the Asuras, will be spoken of as exceedingly wonderful by all men. I am scarcely gratified by listening to thy narrations of this stirring battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवासुरर युद्धक्कॆ समान कुरु-पांडवर युद्धवन्नु लोकगळल्लि मानवरु आश्चर्यभूतवादुदॆंदु हेळिकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्चर्यभूतं लोकेषु कथयिष्यन्ति मानवाः।  
@@ -94,6 +109,11 @@ This battle between the Kurus and the Pandavas, resembling that (of old) between
 <details><summary>Ganguli</summary>
 
 Tell me, therefore, about this combat between Artayani (Salya) and Subhadra's son.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई उत्तम युद्धद कुरितु केळुत्तिरुव ननगॆ तृप्तियॆंबुदे इल्ल. आदुदरिंद शल्य मत्तु सौभद्रर युद्धद कुरितु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -126,6 +146,11 @@ Tell me, therefore, about this combat between Artayani (Salya) and Subhadra's so
 "Sanjaya said, 'Beholding his driver slain, Salya, upraising a mace made wholly of iron, jumped down in rage from his excellent car. Bhima, then taking up his own huge mace, quickly rushed towards Salya who then resembled the blazing Yuga-fire or the Destroyer himself armed with his bludgeon. Subhadra's son also, taking up a prodigious mace resembling the bolt of heaven, addressed Salya, saying, 'Come, Come!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “तन्न सूतनु हतनादुदन्नु नोडि शल्यनु क्रुद्धनागि उक्किन गदॆयन्नु मेलॆ ऎत्ति हिडिदु गर्जिसुत्ता उत्तम रथदिंद धुमुकिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सादितं प्रेक्ष्य यन्तारं शल्यः सर्वायसीं गदाम्।  
@@ -151,6 +176,11 @@ _संजयने कहा—_ राजन्! राजा शल्य अ
 Bhima, however, with much ado, persuaded him to stand aside.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालाग्नियंतॆ उरियुत्तिद्द, दंडवन्नु हिडिद अंतकनंतिद्द अवनन्नु नोडि भीमनु महा गदॆयन्नु हिडिदु वेगदिंद ऎदुरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दीप्तमिव कालाग्निं दण्डहस्तमिवान्तकम्।  
@@ -170,6 +200,11 @@ Bhima, however, with much ado, persuaded him to stand aside.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सौभद्रनू कूड वज्रायुधदंतिद्द महा गदॆयन्नु हिडिदु “बा! बा!” ऎंदु शल्यनन्नु करॆयुत्तिरलु भीमनु अवनन्नु प्रयत्नपट्टु तडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -202,6 +237,11 @@ Bhima, however, with much ado, persuaded him to stand aside.
 The valiant Bhimasena, then, having persuaded Subhadra's son to stand aside, approached Salya in battle and stood immovable as a hill.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सौभद्रनन्नु तडॆदु प्रतापवान् भीमसेननु शल्यनन्नु ऎदुरिसि समरदल्लि गिरियंतॆ अचलनागि निंतनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वारयित्वा तु सौभद्रं भीमसेनः प्रतापवान्।  
@@ -225,6 +265,11 @@ The valiant Bhimasena, then, having persuaded Subhadra's son to stand aside, app
 <details><summary>Ganguli</summary>
 
 The mighty ruler of Madras also, beheld Bhima, and proceeded towards him like a tiger towards an elephant.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग मद्रराजनू कूड महाबल भीमनन्नु नोडि हुलियु आनॆयन्नु आक्रमणिसुवंतॆ अवनिगॆ ऎदुरागि होगि आक्रमणिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -252,6 +297,11 @@ The mighty ruler of Madras also, beheld Bhima, and proceeded towards him like a 
 Then was heard there the loud blare of trumpets and conchs by thousands and leonine shouts, and the sound of drums.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कूडले सहस्रारु शंखगळ निनादगळु, सिंहनादगळु मत्तु भेरिगळ महाशब्धवु उंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तूर्यनिनादाश्च शङ्खानां च सहस्रशः।  
@@ -275,6 +325,11 @@ Then was heard there the loud blare of trumpets and conchs by thousands and leon
 <details><summary>Ganguli</summary>
 
 And loud cries of 'Bravo, Bravo,' arose among hundreds of Pandava and Kaurava warriors rushing towards each other.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नोडुत्तिरुव नूरारु पांडव-कौरवर कडॆयवरु समचेतसराद अन्योन्यरन्नु “साधु! साधु!” ऎंदु हुरिदुंबिसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -302,6 +357,11 @@ And loud cries of 'Bravo, Bravo,' arose among hundreds of Pandava and Kaurava wa
 There is none else among all the kings, O Bharata, save the ruler of Madras who can venture to bear the might of Bhimasena in battle; similarly, who else save Vrikodara, in the world, can venture to bear the impetus of the illustrious Salya's mace in battle?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! संयुगदल्लि भीमसेनन वेगवन्नु सहिसिकॊळ्ळुववरु सर्वराजरल्लि मद्राधिपनन्नु बिट्टु बेरॆ यारू इरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि मद्राधिपादन्यः सर्वराजसु भारत।  
@@ -321,6 +381,11 @@ There is none else among all the kings, O Bharata, save the ruler of Madras who 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये महात्म मद्राधिपन गदावेगवन्नु युद्धदल्लि वृकोदरनन्नु बिट्टु बेरॆ यारू सहिसिकॊळ्ळलु उत्सुकरिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -345,6 +410,11 @@ There is none else among all the kings, O Bharata, save the ruler of Madras who 
 <details><summary>Ganguli</summary>
 
 Bound in hempen strings mixed with wires of gold, the prodigious mace, of Bhima, capable of delighting by its beauty all spectators, being grasped by him, shone, brilliantly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बंगारद पट्टियिंद कट्टल्पट्टिद्द भीमनु हिडिदिद्द जनहर्षिणी महागदॆयु उरियुव बॆंकियंतॆ हॊळॆयुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -374,6 +444,11 @@ And similarly the mace of Salya, also, who coursed in beautiful circles, looked 
 Both of them roared like bulls, and both coursed in circles.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये मंडलाकार मार्गदल्लि चलिसुत्तिद्द शल्यन गदॆयू कूड भागशः आकाशदल्लिरुव महामिंचिनंतॆ हॊळॆयत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव चरतो मार्गान् मण्डलानि च सर्वशः।  
@@ -397,6 +472,11 @@ Both of them roared like bulls, and both coursed in circles.
 <details><summary>Ganguli</summary>
 
 And both Salya and Vrikodara, standing as they did, with their maces slightly bent, looked like a couple of horned bulls.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गूळिगळंतॆ कूगुत्ता, मंडलाकारगळल्लि चलिसुत्ता आ शल्य-वृकोदररिब्बरु शृंगगळंतिरुव गदॆगळिंद हॊडॆदाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -424,6 +504,11 @@ And both Salya and Vrikodara, standing as they did, with their maces slightly be
 Whether as regards coursing in circles or in whirling and striking with their maces, the combat that took place between those two lions among men was in every way equal.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मंडलाकारवागि तिरुगुवुदरल्लि, गदॆयन्नु तिरुगिसुवुदरल्लि आ पुरुषसिंहर युद्धदल्लि व्यत्यासवे इरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मण्डलावर्तमार्गेषु गदाविहरणेषु च ।  
@@ -447,6 +532,11 @@ Whether as regards coursing in circles or in whirling and striking with their ma
 <details><summary>Ganguli</summary>
 
 Struck by Bhimasena with his mace, the prodigious mace of Salya, emitting fierce sparks of fire, soon broke unto fragments.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेननिंद हॊडॆयल्पट्ट शल्यन महागदॆयु अग्निज्वालॆयॊंदिगॆ महारौद्रवागि चूरु चूरायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -474,6 +564,11 @@ Struck by Bhimasena with his mace, the prodigious mace of Salya, emitting fierce
 And similarly, Bhimasena's mace, struck by the foe, looked beautiful like a tree covered fire-flies during the season of rains at even-tide.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये भीमसेनन द्वेषियिंद हॊडॆयल्पट्ट गदॆयु मळॆगालद प्रदोषकालदल्लि मिंचिन हुळुगळु मुत्तिरुव वृक्षदंतॆ तोरितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव भीमसेनस्य द्विषताभिहता गदा।  
@@ -497,6 +592,11 @@ And similarly, Bhimasena's mace, struck by the foe, looked beautiful like a tree
 <details><summary>Ganguli</summary>
 
 And the mace that the ruler of Madras hurled in that battle, irradiating the welkin, O Bharata, frequently caused sparks of fire (to fly around).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! मद्रराजनु समरदल्लि ऎसॆद गदॆयु आकाशवन्ने बॆळगिसुत्ता अनेक बॆंकिय किडिगळन्नुंटुमाडितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -524,6 +624,11 @@ And the mace that the ruler of Madras hurled in that battle, irradiating the wel
 Similarly, the mace hurled by Bhimasena at the foe scorched his antagonist's forces like a fierce meteor falling down (from the firmament).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये भीमसेननु कोपदिंद ऎसॆद गदॆयु बीळुत्तिरुव महा उल्कॆयंतॆ आ सैन्यवन्नु सुट्टितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव भीमसेनेन द्विषते प्रेषिता गदा।  
@@ -543,6 +648,11 @@ Similarly, the mace hurled by Bhimasena at the foe scorched his antagonist's for
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गदॆयल्लि श्रेष्ठराद अवरिब्बरू परस्पररन्नु ऎदुरिसि नागकन्यॆयरंतॆ भुसुगुट्टुत्ता बॆंकिय किडिगळन्नु हॊरहॊम्मिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -580,6 +690,11 @@ Similarly, the mace hurled by Bhimasena at the foe scorched his antagonist's for
 And both those best of maces, striking against each other, resembled sighing she-snakes and caused flashes of fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाव्याघ्रगळु उगुरुगळिंद हेगो हागॆ मत्तु महागजगळॆरडु दंतगळिंद हेगो हागॆ अवरिब्बरू गदॆगळिंद परस्पररन्नु तागिसि हॊडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नखैरिव महाव्याघ्रौ दन्तैरिव महागजौ।  
@@ -611,6 +726,11 @@ And both those best of maces, striking against each other, resembled sighing she
 Like two large tigers attacking each other with their claws, or like two mighty elephants with their tusks, those mighty warriors coursed in circles, encountering each other with those two foremost of maces, and soon covered with blood, those two illustrious warriors seemed to resemble a couple of flowering Kinsukas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग क्षणदल्लिये गदॆयिंद पॆट्टुतिंदु रक्तदिंद तोय्दुहोगिद्द आ इब्बरु महात्मरु हूबिट्ट किंशुक वृक्षगळंतॆ कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गदाग्राभिहतौ क्षणेन रुधिरोक्षितौ।  
@@ -634,6 +754,11 @@ Like two large tigers attacking each other with their claws, or like two mighty 
 <details><summary>Ganguli</summary>
 
 And the blows, loud as Indra's thunder, of the maces wielded by those two lions among men were heard on all sides.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ पुरुषसिंहर गदाप्रहारद शब्धवु सिडुलिन गर्जनॆयंतॆ ऎल्ल दिक्कुगळल्लि केळिबरुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -661,6 +786,11 @@ And the blows, loud as Indra's thunder, of the maces wielded by those two lions 
 Struck by the ruler of Madras with his mace on both the left and the right side, Bhima moved not in the least, like a hill riven by the thunder.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मद्रराजनु गदॆयिंद ऎड मत्तु बलभागगळॆरडक्कॆ हॊडॆदरू भीमनु पर्वतदंतॆ अलुगाडलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदया मद्रराजेन सव्यदक्षिणमाहतः ।  
@@ -686,6 +816,11 @@ Struck by the ruler of Madras with his mace on both the left and the right side,
 Similarly, the mighty ruler of Madras, struck by Bhima with his mace, patiently stood still like a hill struck with the thunder. Both of them, with upraised maces, endued as they were with great impetus, fell upon each other, coursing in shorter circles.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये भीमन गदावेगदिंद हॊडॆयल्पट्ट महाबल मद्राधिपनु धैर्यदिंद वज्रदिंद हॊडॆयलट्ट पर्वतदंतॆ निंतिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा भीमगदावेगैस्ताड्यमानो महाबलः ।  
@@ -705,6 +840,11 @@ Similarly, the mighty ruler of Madras, struck by Bhima with his mace, patiently 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुनः महावेगयुक्तरागिद्द अवरु महागदॆगळन्नु ऎत्तिकॊंडु अंतर मार्गस्थरागि मंडलाकरद गतियिंद चलिसतॊडगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -729,6 +869,11 @@ Similarly, the mighty ruler of Madras, struck by Bhima with his mace, patiently 
 <details><summary>Ganguli</summary>
 
 Quickly nearing each other, then by eight steps and falling upon each other like two elephants, they suddenly struck each other with those maces of theirs made entirely or iron.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎंटु हॆज्जॆगळष्टु दूर कुप्पळिसि ऎरडु आनॆगळोपादियल्लि होराडुत्ता ऒडनॆये आ लोहदंडगळिंद परस्पररन्नु हॊडॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -756,6 +901,11 @@ Quickly nearing each other, then by eight steps and falling upon each other like
 And each of those heroes, in consequence of the other's impetuosity and violence being struck with each other's mace, fell down at the same instant of time like a couple of Indra's poles.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परस्परर गदॆगळ वेग प्रहारगळिंद तुंबा गायगॊंड आ इब्बरू वीररू ऒट्टिगे इंद्रध्वजगळंतॆ भूमिय मेलॆ बिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ परस्परवेगाच्च गदाभ्यां च भृशाहतौ।  
@@ -781,6 +931,11 @@ And each of those heroes, in consequence of the other's impetuosity and violence
 Then the mighty car-warrior Kritavarman quickly approached Salya who, deprived of his senses, was breathing hard as he lay on the field.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग शल्यनु विह्वलमाननागि पुनः पुनः भुसुगुट्टुत्ता बिद्दिरलु ऒडनॆये अल्लिगॆ महारथ कृतवर्मनु आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विह्वलमानं तं निःश्वसन्तं पुनः पुनः।  
@@ -800,6 +955,11 @@ Then the mighty car-warrior Kritavarman quickly approached Salya who, deprived o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! गदॆयिंद पीडितनागि सर्पदंतॆ मूर्छॆतप्पि हॊरळाडुत्तिद्द अवनन्नु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -828,6 +988,11 @@ And beholding him, O king, struck violently with the mace, and writhing like a s
 Ground then by the Pandavas desirous of victory, those warriors of thy army, struck with fear, fled away in all directions, like masses of clouds driven away by the wind. And those mighty car-warriors, viz., the Pandavas, having vanquished the Dhritarashtras, looked resplendent in that battle. O king, like blazing fires.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग गदॆयॊंदिगॆ मद्राधिपनन्नु रथदल्लि एरिसिकॊंडु महारथ कृतवर्मनु रणदिंद वेगवागि हॊरटुहोदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स्वरथमारोप्य मद्राणामधिपं रणे।  
@@ -851,6 +1016,11 @@ Ground then by the Pandavas desirous of victory, those warriors of thy army, str
 <details><summary>Ganguli</summary>
 
 And they uttered loud leonine roars, and blew their conchs, elated with joy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विह्वलनागिद्द आयासगॊंडिद्द सुमहाबाहु वीर भीमनादरो निमिषदल्लिये गदॆयन्नु हिडिदु निंतनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -878,6 +1048,11 @@ And they uttered loud leonine roars, and blew their conchs, elated with joy.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मारिष! आग मद्राधिपनु पराङ्मुखनादुदन्नु नोडि निन्न पुत्रनु गज-रथ-अश्व-पदातिगळन्नु नडुगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मद्राधिपं दृष्ट्वा तव पुत्राः पराङ्‌मुखम्।  
@@ -903,6 +1078,11 @@ And they uttered loud leonine roars, and blew their conchs, elated with joy.
 And they beat their drums, large and small, and cymbals and other instruments.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गॆलुविनिंद सॊक्किद्द पांडवरिंद मर्दिसल्पडुत्तिद्द निन्नवरु भिरुगाळिगॆ सिलुकिद मोडगळंतॆ भीतरागि दिक्कापालागि ओडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते पाण्डवैरर्द्यमानास्तावका जितकाशिभिः ।  
@@ -922,6 +1102,11 @@ And they beat their drums, large and small, and cymbals and other instruments.'"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! धार्तराष्ट्ररन्नु सोलिसि महारथ यशस्वि पांडवरु रणदल्लि बॆळगुत्ता राराजिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -943,6 +1128,11 @@ And they beat their drums, large and small, and cymbals and other instruments.'"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गट्टियागि सिंहनादगैदरु. हर्षितरागि शंखगळन्नु ऊदिदरु. अनकगळॊंदिगॆ भेरिगळन्नू मृदंगगळन्नू बारिसतॊडगिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिंहनादान् भृशं चक्रुः शङ्खान्‌ दध्मुश्च हर्षिताः।  
@@ -952,6 +1142,11 @@ And they beat their drums, large and small, and cymbals and other instruments.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उन्होंने हर्षित होकर बारंबार सिंहनाद किये और बहुत-से शंख बजाये; साथ ही उन्होंने भेरी, मृदंग और आनक आदि वाद्योंको भी बजवाया॥३७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि द्रोणाभिषेक पर्वदल्लि शल्यापयान ऎन्नुव हदिनाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

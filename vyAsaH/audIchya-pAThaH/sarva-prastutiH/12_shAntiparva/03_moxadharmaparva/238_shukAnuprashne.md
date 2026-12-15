@@ -14,6 +14,11 @@ title_full = "238 नाना प्रकारके भूतोंकी �
 
 नाना प्रकारके भूतोंकी समीक्षापूर्वक कर्मतत्त्वका विवेचन, युगधर्मका वर्णन एवं कालका महत्त्व
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कर्मतत्त्वद विवेचनॆ (1-6); युगधर्मवर्णनॆ (7-18) मत्तु कालद महत्व (19-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "238 नाना प्रकारके भूतोंकी �
 <details><summary>Ganguli</summary>
 
 "Vyasa said, 'These, then, are the obligatory acts ordained for Brahmanas. One possessed of knowledge always attains to success by going through (the prescribed) acts. If no doubt arises in respect of acts, then acts done are sure to lead to success.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “ब्राह्मणनिगॆ ई वृत्तियु बहळ हिंदिनिंदलू विधिसल्पट्टिदॆ. ज्ञानदिंद कर्मगळन्नु माडि अवनु सर्वत्र सिद्धियन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,13 @@ _व्यासजी कहते हैं—_ बेटा! यह ब्र
 The doubt to which we refer is this: whether acts are obligatory or whether they are optional. As regards this (doubt about the true character of acts, it should be said that), if acts are ordained for man for inducing knowledge (by which alone Brahma or Emancipation is to be attained, even then) they should be regarded as obligatory (and not optional).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्मनिश्चयदल्लि अवनिगॆ संशयविरुवुदिल्ल. याव कर्मगळु स्वाभाविकवागि माडुवंथवुगळु मत्तु याव कर्मगळु ज्ञानयुक्तवागि माडबेकादवु?[^bmr_12_230_230_1]
+
+[^bmr_12_230_230_1]: ई श्लोकक्कॆ इन्नॊंदु अर्थबरुव अनुवादविदॆ: आदरॆ कर्मवु हागॆये माडिदरॆ सिद्धिसुत्तदॆयो अथवा ज्ञानयुक्तवागिद्दरॆ सिद्धिसुत्तदॆयो ऎन्नुवुदरल्लि संशयविरबारदु. हागॆ संशयविल्लदे कर्मवन्नु आचरिसिदरॆ अदु सिद्धिसुत्तदॆ. (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र चेन्न भवेदेवं संशयः कर्मसिद्धये।  
@@ -92,6 +109,11 @@ The doubt to which we refer is this: whether acts are obligatory or whether they
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यरल्लि ज्ञानवन्नुंटुमाडुव कर्मगळ कुरितु नानु इदन्नु तिळिदुकॊंडिद्देनॆ मत्तु अनुभविसिद्देनॆ. अदन्नु वर्णिसुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र वेदविधिः स स्याज्ज्ञानं चेत् पुरुषं प्रति।  
@@ -115,6 +137,11 @@ The doubt to which we refer is this: whether acts are obligatory or whether they
 <details><summary>Ganguli</summary>
 
 I shall now discourse on them by the light of inferences and experience. Listen to me. With respect to acts some men say that Exertion is their cause. Others say that Necessity is their cause. Others, again, maintain that Nature is the cause. Some say that acts are the result of both Exertion and Necessity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मानवर कर्मगळल्लि पुरुषप्रयत्नवे कारणवॆंदु कॆलवरु हेळुत्तारॆ. कॆलवरु दैववॊंदन्ने प्रशंसिसुत्तारॆ. इतर जनरु स्वभाववन्नु प्रशंसिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -142,6 +169,11 @@ I shall now discourse on them by the light of inferences and experience. Listen 
 Some maintain that acts flow from Time, Exertion, and Nature. Some say that of the three (viz., Exertion, Necessity, and Nature), one only (and not the other two) is the cause. Some are of opinion that all the three combined are the cause.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नु कॆलवरु पुरुषप्रयत्न, दैव मत्तु स्वाभाविक फलवृत्ति – ई मूरन्नू प्रत्येक प्रत्येकवागि अथवा ऒंदक्कॊंदु सेरि कारणगळागुत्तवॆ ऎंदू हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौरुषं कर्म दैवं च कालवृत्तिस्वभावतः।  
@@ -161,6 +193,11 @@ Some maintain that acts flow from Time, Exertion, and Nature. Some say that of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कर्मस्थरल्लि कॆलवरु इवुगळल्लि ऒंदे ऒंदु कारणवु ऎंदू इन्नु कॆलवरु इवुगळल्लि ऎरडु कारणगळॆंदू, मत्तु इन्नु कॆलवरु ऒंदु प्रधान कारण, इन्नॊंदु गौण कारण – हीगॆ इवुगळन्नु बेरॆबेरॆयागि काणुत्तारॆ. आदरॆ सत्वस्थरु इवु मूरू समान कारणगळॆंदु कंडु अदन्ने हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -189,6 +226,11 @@ Some persons that are engaged in the performance of acts say, with respect to al
 (These then are the diverse views entertained by men). They, however, that are Yogins, behold Brahma to be the universal cause. The men of the Treta, the Dwapara, and the Kali Yugas are inspired with doubts. The men, however, of the Krita Yuga are devoted to penances, possessed of tranquil souls, and observant of righteousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+त्रेत, द्वापर मत्तु कलियुगगळल्लि संशयगळिरुत्तवॆ. कृतयुगदल्लि तपस्विगळु सत्त्वगुणदल्लि नॆलॆसिद्दु प्रशांतरागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रेतायां द्वापरे चैव कलिजाश्च ससंशयाः।  
@@ -212,6 +254,13 @@ Some persons that are engaged in the performance of acts say, with respect to al
 <details><summary>Ganguli</summary>
 
 In that age all men regard the Richs, the Samans, and the Yajuses as identical not withstanding their apparent diversity. Analysing desire and aversion, they worship only penance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृतयुगदल्लि ऎल्लरू ऋक्, यजुः मत्तु सामगळन्नु प्रत्येकवागि नोडुवुदिल्ल. काम-द्वेषगळन्नु नोडि अवरु तपस्सन्ने उपासिसुत्तारॆ. [^bmr_12_230_230_2]
+
+[^bmr_12_230_230_2]: कृत्वा (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -239,6 +288,11 @@ In that age all men regard the Richs, the Samans, and the Yajuses as identical n
 Devoted to the practice of penances, steadfast in them, and rigid in their observance, one obtains the fruition of all desires by penances alone. By penance one attains to that by becoming which one creates the universe. By penance one becomes that in consequence of which one becomes the puissant master of all things.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपोधर्मसंयुक्तनागि नित्यवू तपस्सिनल्लिरुव कठोर व्रतनिष्ठनु तन्न मनोवांछित सकल कामनॆगळन्नू पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपोधर्मेण संयुक्तस्तपोनित्यः सुसंशितः ।  
@@ -258,6 +312,11 @@ Devoted to the practice of penances, steadfast in them, and rigid in their obser
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तपस्सिनिंद जगत्तन्नु सृष्टिसबल्लवनागुत्तानॆ. आग अवनु सर्व भूतगळ प्रभुवागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +341,13 @@ Devoted to the practice of penances, steadfast in them, and rigid in their obser
 <details><summary>Ganguli</summary>
 
 That Brahma has been expounded in the declarations of the Vedas. For all that, Brahma is inconceivable by even those that are conversant with those declarations. Once more has Brahma been declared in the Vedanta. Brahma, however, cannot be beheld by means of acts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ ब्रह्मवस्तुविन कुरितु वेदगळल्लि हेळिद्दारॆ. वेददर्शिगळिगू अदु गहनवादुदु. वेदांतगळल्लि पुनः इदन्नु व्यक्तपडिसिद्दारॆ. क्रमयोगदिंद इदन्नु काणबहुदु. [^bmr_12_230_230_3]
+
+[^bmr_12_230_230_3]: कर्मयोगेन (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -311,6 +377,13 @@ The sacrifice ordained for Brahmans consists in japa (meditation and recitation)
 By observing the duties laid down for him and by studying the Vedas and other scriptures, one becomes a Dwija (regenerate).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पशुवधॆय यज्ञगळु क्षत्रियनिगॆ मत्तु हविर्यज्ञगळु वैश्यनिगॆ ऎंदु हेळिद्दारॆ. परिचार यज्ञगळु शूद्ररिगॆ मत्तु जपयज्ञवु ब्राह्मणरिगॆ. [^bmr_12_230_230_4]
+
+[^bmr_12_230_230_4]: अलांभयज्ञाः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आलम्भयज्ञाः क्षत्राश्च हविर्यज्ञा विशः स्मृताः।  
@@ -338,6 +411,11 @@ By observing the duties laid down for him and by studying the Vedas and other sc
 Whether one does any other act or not, one becomes a Brahmana by becoming the friend of all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैदिक कर्मगळन्नु माडुवुदरिंद मत्तु स्वाध्यायदिंद ब्राह्मणनागुत्तानॆ. अवनु अन्य कार्यगळन्नु माडलि अथवा माडदे इरलि, सर्वभूतगळ मेलिन मैत्रभावदिंद अवनु ब्राह्मणनॆनिसिकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिनिष्ठितकार्यो हि स्वाध्यायेन द्विजो भवेत्।  
@@ -361,6 +439,11 @@ Whether one does any other act or not, one becomes a Brahmana by becoming the fr
 <details><summary>Ganguli</summary>
 
 In the beginning of Treta, the Vedas and sacrifices and the divisions of caste and the several modes of life existed in, their entirety.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+त्रेतायुगद आदियल्लि वेदगळु, यज्ञगळु मत्तु वर्णाश्रमगळु ऎल्लवू इरुत्तवॆ. आदरॆ द्वापर युगदल्लि आयुस्सु कडिमॆयागुवुदरिंद अवुगळू क्षीणिसुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -388,6 +471,11 @@ In the beginning of Treta, the Vedas and sacrifices and the divisions of caste a
 In consequence, however, of the duration of life being decreased in Dwapara, those are overtaken by decline. In the Dwapara age as also in the Kali, the Vedas are overtaken by perplexity. Towards the close of Kali again, it is doubtful if they ever become even visible to the eye. In that age, the duties of the respective order disappear, and men become afflicted by iniquity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्वापर मत्तु कलियुगगळल्लि वेदगळु क्षोभॆगॊळगागुत्तवॆ. कलिय अंत्यदल्लियंतू वेदगळु पुनः पुनः इरुवंतॆ काणुत्तवॆ मत्तु काणुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वापरे विप्लवं यान्ति वेदाः कलियुगे तथा।  
@@ -407,6 +495,11 @@ In consequence, however, of the duration of life being decreased in Dwapara, tho
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वधर्मगळु हाळागुत्तवॆ. अधर्मदिंद पीडॆगॊळगागुत्तारॆ. गोवु मत्तु भूमिगळल्लि ओषधि-नीरु-रसगळु क्षीणिसुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -431,6 +524,11 @@ In consequence, however, of the duration of life being decreased in Dwapara, tho
 <details><summary>Ganguli</summary>
 
 The juicy attributes of kine, of the earth, of water, and (medicinal and edible) herbs, disappear.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदगळू, वेदधर्मगळू, आश्रमगळू अधर्मगळिंद मुच्चिहोगुत्तवॆ. स्थावर जंगमगळॆल्लवू स्वधर्मगळिंद विकारगॊळ्ळुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -458,6 +556,11 @@ The juicy attributes of kine, of the earth, of water, and (medicinal and edible)
 Through (universal) iniquity the Vedas disappear and with them all the duties inculcated in them as also the duties in respect of the four modes of life. They who remain observant of the duties of their own order become afflicted, and all mobile and immobile objects undergo a change for the worse. As the showers of heaven cause all products of the earth to grow, after the same manner the Vedas, in every age, cause all the angas to grow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमिय मेलॆ मळॆबिद्दु हेगॆ सर्व भूतगळ पुष्टियागुत्तदॆयो हागॆ युग युगगळल्लि वेदगळु तम्म अंगगळन्नु सृष्टिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा सर्वाणि भूतानि वृष्टिर्भौमानि वर्षति।  
@@ -477,6 +580,11 @@ Through (universal) iniquity the Vedas disappear and with them all the duties in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ कालवु नानारूपगळल्लि विसृतगॊळ्ळुत्तदॆ. अदक्कॆ आदि-अंत्यगळिल्ल. कालवे ऎल्लवन्नू हुट्टिसुत्तदॆ मत्तु संक्षिप्तगॊळिसुत्तदॆ ऎन्नुवुदन्नु नानु ई मॊदले निनगॆ हेळिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -505,6 +613,11 @@ Without doubt, Time assumes diverse shapes. It has neither beginning nor end. It
 Time is that which makes them grow; Time is that which is their destroyer; and lastly it is time that is their ruler.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सृष्टिस्थानदल्लि धातनिद्दानॆ. भूतगळन्नु यमनु नियंत्रिसुत्तानॆ. स्वभावदिंदागि इवु अनेक द्वंद्वरूपगळन्नु सृष्टिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्चेदं प्रभवः स्थानं भूतानां संयमो यमः।  
@@ -530,6 +643,11 @@ Time is that which makes them grow; Time is that which is their destroyer; and l
 Subject to pairs of opposites (such as heat and cold, pleasure and pain, etc.), creatures of infinite variety rest on Time according to their own natures (without being otherwise than how they have been ordained by supreme Brahma).'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! नीनु केळिद सृष्टि, काल, धृति, वेदगळु, कर्त, कार्य मत्तु क्रियाफलगळ कुरितु निनगॆ हेळिद्देनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्गः कालो धृतिर्वेदाः कर्ता कार्यं क्रियाफलम्।  
@@ -539,6 +657,11 @@ Subject to pairs of opposites (such as heat and cold, pleasure and pain, etc.), 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तात! तुमने मुझसे जो कुछ पूछा था, उसके अनुसार मैंने तुम्हारे समक्ष सर्ग, काल, धारणा, वेद, कर्ता, कार्य और क्रियाफलके विषयमें ये सब बातें कही हैं॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि शुकानुप्रश्न ऎन्नुव इन्नूरामूवत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

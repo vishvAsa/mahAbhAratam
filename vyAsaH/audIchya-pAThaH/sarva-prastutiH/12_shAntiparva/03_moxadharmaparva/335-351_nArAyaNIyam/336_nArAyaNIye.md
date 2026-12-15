@@ -14,6 +14,11 @@ title_full = "336 राजा उपरिचरके यज्ञमें �
 
 राजा उपरिचरके यज्ञमें भगवान्‌पर बृहस्पतिका क्रोधित होना, एकत आदि मुनियोंका बृहस्पतिसे श्वेतद्वीप एवं भगवान्‌की महिमाका वर्णन करके उनको शान्त करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+उपरिचरन यज्ञदल्लि भगवंतन विषयदल्लि बृहस्पतिय कोप (1-14); एकतने मॊदलाद ऋषिगळु श्वेतद्वीपद मत्तु भगवंतन महिमॆयन्नु हेळि बृहस्पतियन्नु समाधानगॊळिसिदुदु (15-57).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "336 राजा उपरिचरके यज्ञमें �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हिंदिन महाकल्पद प्रारंभदल्लि अंगिरसनिगॆ हुट्टिद मगनु देवपुरोहितनादनु. अवनिंद देवतॆगळु परमप्रीतरादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -49,6 +59,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! बृहत्, ब्रह्म मत्तु महत् ऎंब पर्यायवाचक शब्धगळ समन्वितनाद बृहस्पतियु ई गुणगळिंदलू समन्वितनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहद् ब्रह्म महच्चेति शब्दाः पर्यायवाचकाः।  
@@ -68,6 +83,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राज उपरिचर वसुव अवन अग्र्य शिष्यनादनु. अवनु चित्रशिखंडिगळिंद माडल्पट्टिद्द पंचरात्र शास्त्रवन्नु संपूर्णवागि अध्ययन माडिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -102,6 +122,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 "Narada said, Let that object be accomplished for which thou, O self-born Being, hast taken birth in four forms in the house of Dharma! I shall now repair (to the White Island) for beholding thy original nature. I always worship my seniors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ विधि दैववे भाविसिद्दंतॆ राजा वसुवु इंद्रनु दिवियन्नु हेगो हागॆ पृथ्वियन्नु पालिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजा भावितः पूर्वं दैवेन विधिना वसुः।  
@@ -121,6 +146,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महात्मनु ऒंदु महा अश्वमेध यज्ञवन्नु माडिदनु. आ यज्ञदल्लि उपाध्याय बृहस्पतियु होतृवागिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +175,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>Ganguli</summary>
 
 I have never divulged the secrets of others.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ यज्ञदल्लि प्रजापतिय मक्कळाद एकत, द्वित मत्तु त्रित महर्षिगळु सदस्यरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -174,6 +209,11 @@ I have never divulged the secrets of others.
 <details><summary>Ganguli</summary>
 
 O lord of the universe, I have studied the Vedas with care. I have undergone austere penances. I have never spoken an untruth. As ordained in the scriptures, I have always protected the four that should be protected. I have always behaved equally towards friends and foes. Wholly and conclusively devoted to Him, that first of deities, viz., the Supreme Soul, I incessantly adore Him. Having cleansed my soul by these acts of special merit, why shall I not succeed in obtaining a sight of that Infinite Lord of the universe?--Hearing these words of Parameshthi's son, Narayana, that protector of the scriptures, dismissed him, saying,--Go, O Narada!--Before dismissing him, however, the great deity worshipped the celestial Rishi with those rites and ceremonies which have been laid down in the scriptures by himself. Narada also gave due honours to the ancient Rishi Narayana. After such honours had been mutually given and received, the son of Parameshthi departed from that spot. Endued with high Yoga-puissance, Narada suddenly soared into the firmament and reached the summit of the mountains of Meru. Proceeding to a retired spot on that summit, the great ascetic took rest for a short while.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवरन्नू सेरि ऒट्टु हदिरारु ऋषिगळु – धनुषाक्ष, रैभ्य, अरावसु, परावसु, ऋषि मेधातिथि, महानृषि तांड्य, ऋषि शक्ति, महाभाग वेदशिर, शालिहोत्रन पितामह ऋषिश्रेष्ठ कपिल, आद्यकठ, वैशंपायनन पूर्वज तैत्तिरि, कण्व,  मत्तु देवहोत्र – इवरु ऋत्विजरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -210,6 +250,11 @@ O lord of the universe, I have studied the Vedas with care. I have undergone aus
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ महाक्रतुविनल्लि सर्व सामग्रिगळन्नू संग्रहिसलागित्तु. आदरॆ अदरल्लि पशुघातविरलिल्ल. राजने हागॆ माडिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्भूताः सर्वसम्भारास्तस्मिन् राजन्‌ महाक्रतौ।  
@@ -230,6 +275,11 @@ O lord of the universe, I have studied the Vedas with care. I have undergone aus
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ यज्ञवु हिंसॆयिंद रहितवागित्तु. शुचियू, उदारवू, फलसंकल्प रहितवू, कर्मसंस्तुतवू आगित्तु. अरण्यद कंद-मूल-फलगळे देवतॆगळ हविर्भागगळागि उपयोगिसल्पट्टिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहिंस्रः शुचिरक्षुद्रो निराशीः कर्मसंस्तुतः।  
@@ -249,6 +299,11 @@ O lord of the universe, I have studied the Vedas with care. I have undergone aus
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदरिंद प्रीतनाद पुरातन भगवान् देवदेवनु अवनिगॆ साक्षात्तागि काणिसिकॊंडनु. अदरॆ इतररिगॆ अवनु अदृश्यनागिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -273,6 +328,11 @@ O lord of the universe, I have studied the Vedas with care. I have undergone aus
 <details><summary>Ganguli</summary>
 
 He than cast his eyes towards the north western direction and beheld an exceedingly wonderful sight. Towards the north, in the ocean of milk, there is a large island named the White Island.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हयग्रीवस्वरूपनागिद्द देवनु स्वयं पुरोडाशवन्नु स्वीकरिसि आघ्राणिसि हविर्भागवन्नु अपहरिसि अदृश्यनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -300,6 +360,11 @@ He than cast his eyes towards the north western direction and beheld an exceedin
 The learned say that its distance from the mountains of Meru is greater than two and thirty thousand Yojanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इद्दक्किद्द हागॆये पुरोडाशवु मायवादुदन्नु नोडि कृद्धनाद बृहस्पतियु स्रुचवन्नॆत्ति अदरिंद वेगवागि आकाशदत्त प्रहरिसिदनु. रोषदिंद अवन कण्णुगळिंद काद कंबनिगळु सुरियुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहस्पतिस्ततः क्रुद्धः स्रुचमुद्यम्य वेगितः।  
@@ -323,6 +388,11 @@ The learned say that its distance from the mountains of Meru is greater than two
 <details><summary>Ganguli</summary>
 
 The denizens of that realm have no senses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु उपरिचरनिगॆ हेळिदनु: “हविर्भागवन्नु नानु ऎत्ति हिडिदुकॊंडिद्देनॆ. स्वयं देवने नन्न समक्षमदल्लि इदन्नु स्वीकरिसुत्तानॆ ऎन्नुवुदरल्लि संशयवे इल्ल!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -355,6 +425,13 @@ The denizens of that realm have no senses.
 They live without taking food of any kind. Their eyes are winkless. They always emit excellent perfumes. Their complexions are white.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युदिष्ठिरनु हेळिदनु: “ऎल्ल देवतॆगळू प्रत्यक्षवागिये बंदु तम्म तम्म हविर्भागगळन्नु स्वीकरिसुत्तिद्दाग विभु श्रीहरियु हविस्सन्नु स्वीकरिसलु अल्लिगॆ बंदिद्दरू ऎल्लरिगू दर्शनवन्नेकॆ कॊडलिल्ल?” [^bmr_12_323_323_1]
+
+[^bmr_12_323_323_1]: कॆलवु संपुटगळल्लि इदक्कॆ मॊदलु युधिष्ठिर उवाच ऎंदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्यता यज्ञभागा हि साक्षात् प्राप्ताः सुरैरिह।  
@@ -383,6 +460,13 @@ _युधिष्ठिरने पूछा—_ पितामह! जब �
 <details><summary>Ganguli</summary>
 
 They are cleansed from every sin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हागॆ सिट्टिनिंद उरिदॆद्दिद्द मुनियन्नु भूमिपाल महान् वसु मत्तु सदस्यरु ऎल्लरीतिगळल्लियू समाधानगॊळिसतॊडगिदरु. [^bmr_12_323_323_2]
+
+[^bmr_12_323_323_2]: कॆलवु संपुटगळल्लि इदक्कॆ मॊदलु भीष्म उवाच ऎंदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -417,6 +501,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस�
 They blast the eyes of those sinners that look at them. Their bones and bodies are as hard as thunder. They regard honour and dishonour in the same light. They all look as if they are of celestial origin. Besides, all of them are endued, with auspicious marks and great strength. Their heads seem to be like umbrellas. Their voices are deep like that of the clouds. Each of them has four Mushkas. The soles of their feet are marked by hundreds of lines. They have sixty teeth all of which are white (and large), and eight smaller ones. They have many tongues. With those tongues they seem to lick the very Sun whose face is turned towards every direction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु अवनिगॆ हेळिदरु: “नीनु हीगॆ संभ्रांतगॊंडु रोष माडबारदु. निन्न ई रोषवु कृतयुगद धर्मवल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊचुश्चैनमसम्भ्रान्ता न रोषं कर्तुमर्हसि।  
@@ -447,6 +536,11 @@ Indeed, they seem to be capable of devouring that deity from whom hath sprung th
 [^g12_12_336_2_n2]: The word Mushka as ordinarily understood, implies the scrotum or testes. The commentator Nilakantha supposes that it may stand for the shoulder-knot. He believes that the phrase implies that the people of this island had each four arms.
 
 "Yudhishthira said,--'O grandsire, thou hast said that those beings have no senses, that they do not eat anything for supporting their lives; that their eyes are winkless; and that they always emit excellent perfumes. I ask, how were they born? What also is the superior end to which they attain? O chief of Bharata's race, are the indications of those men that become emancipate the same as those by which the denizens of the White Island are distinguished? Do thou dispel my doubts? The curiosity I feel is very great. Thou art the repository of all histories and discourses. As regards ourselves, we entirely depend on thee for knowledge and instruction!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु ऎत्ति हिडिदिरुव ई हविर्भागवु याव देवनिगागिदॆयो अवनल्लि रोषवॆन्नुवुदिल्ल. बृहस्पते! अवनन्नु नोडलु निनगागली नमगागली शक्यविल्ल. यारु अवनन्नु प्रसन्नगॊळिसुत्तानो अवने अवनन्नु नोडलु साध्य.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -480,6 +574,11 @@ Indeed, they seem to be capable of devouring that deity from whom hath sprung th
 <details><summary>Ganguli</summary>
 
 "Bhishma continued,--'This narrative, O monarch, which I have heard from my sire, is extensive. I shall now recite it to thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+एकत-द्वित-त्रितरु हेळिदरु: “ब्रह्मन मानस पुत्ररॆंदु विख्यातराद नावु ऒम्मॆ नम्म श्रेयःप्राप्तिगागि उत्तर दिक्किगॆ होदॆवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -522,6 +621,11 @@ Indeed, it is regarded as the essence of all narratives. There was, in times pas
 His kingdom and wealth and spouses and animals were all regarded by him as obtained from Narayana. He, therefore, offered all his possessions to that great deity. Adopting the Sattwata ritual, king Uparichara, with concentrated soul, used to discharge all his sacrificial acts and observances, both optional and obligatory. In the place of that illustrious king, many foremost Brahmanas, well conversant with the Pancharatra ritual, used to eat before all others the food offered to the god Narayana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नावु देव नारायणनन्नु हेगॆ नोडबल्लॆवु? ऎंदु मेरुविन उत्तर भागदल्लिद्द क्षीरसागरद तीर प्रदेशदल्लि नाल्कु साविर वर्षगळ पर्यंत समाहितरागि, काष्ठरागि ऒंदे पादरागि निंतुकॊंडु परम दारुणवाद उत्तम तपवन्नु तपिसिदॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तप्त्वा वर्षसहस्राणि चरित्वा तप उत्तमम्।  
@@ -546,6 +650,11 @@ His kingdom and wealth and spouses and animals were all regarded by him as obtai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+व्रतद अवभृथसमयदल्लि अशरीरवाणियॊंदु नुडियितु: “विप्ररे! अंतरात्मदल्लि प्रसन्नरागिद्दुकॊंडु उत्तम तपवन्ने पतिसिद्दीरि!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -600,6 +709,11 @@ His kingdom and wealth and spouses and animals were all regarded by him as obtai
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भक्तराद नीवु अवनन्नु तिळिदुकॊळ्ळुव बयकॆयन्निट्टुकॊंडिरुविरि. अवनन्नु नीवु हेगॆ काणबहुदु ऎन्नुवुदन्नु हेळुत्तेनॆ. क्षीरसागरद उत्तरदल्लि महाप्रभॆय श्वेतद्वीपविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षीरोदधेरुत्तरतः श्वेतद्वीपो महाप्रभः ॥ २७ ॥  
@@ -626,6 +740,11 @@ His kingdom and wealth and spouses and animals were all regarded by him as obtai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि नारायणनन्नु काणुव चंद्रवर्चस मानवरु इद्दारॆ. नारायणनल्लिये अनन्य भक्तियन्निट्टिरुव परमभक्तराद अवरु सनातन देव सहस्रार्चियन्नु प्रवेशिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -661,6 +780,11 @@ His kingdom and wealth and spouses and animals were all regarded by him as obtai
 As long as that slayer of foes continued to rule his kingdom righteously, no untruth ever escaped his lips and no evil thought ever entered his mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अतींद्रियरू, निराहाररू, निश्चेष्टरू सुगंधितरू आद श्वेतद्वीपवासि पुरुषरु नन्नल्लिये अनन्य भक्तियन्निट्टुरुवरु. अवर बळि होगि. अल्लि नन्न आत्मवु प्रकाशितगॊंडिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकान्तिनस्ते पुरुषाः श्वेतद्वीपनिवासिनः ।  
@@ -684,6 +808,11 @@ As long as that slayer of foes continued to rule his kingdom righteously, no unt
 <details><summary>Ganguli</summary>
 
 With his limbs he never committed even the slightest sin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ अशरीर वाणियन्नु केळि नावॆल्लरू अदु हेळिद मार्गदल्लि आ प्रदेशवन्नु तलुपिदॆवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -711,6 +840,11 @@ With his limbs he never committed even the slightest sin.
 The seven celebrated Rishis, viz., Marichi, Atri, Angiras, Pulastya, Pulaha, Kratu, and Vasishta of great energy, who came to be known by the name of Chitra-sikhandins, uniting together on the breast of that foremost of mountains, viz., Meru, promulgated an excellent treatise on duties and observances that was consistent with the four Vedas. The contents of that treatise were uttered by seven mouths, and constituted the best compendium of human duties and observances. Known, as already stated, by the name of Chitra-sikhandins, those seven Rishis constitute the seven (Pravriti) elements (of Mahat, Ahankara, etc.) and the Selfborn Manu, who is the eighth in the enumeration, constituted original Prakriti.
 
 These eight uphold the universe, and it was these eight that promulgated the treatise adverted to.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु काणुवुदन्ने उद्देशवन्नागिट्टुकॊंडु नावु आ श्वेतमहाद्वीपवन्नु तलुपिदाग आ प्रदेशदल्लिद्द प्रभॆयिंद नम्म दृष्टियु कुरुडायितु. आ तेजस्सिनिंद कुरुडराद नावु आ पुरुषनन्नु नोडलाररादॆवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -745,6 +879,11 @@ These eight uphold the universe, and it was these eight that promulgated the tre
 With their senses and minds under complete control, and ever devoted to Yoga, these eight ascetics, with concentrated souls, are fully conversant with the Past, the Present and the Future, and are devoted to the religion of Truth.--This is good this is Brahma,--this is highly beneficial,--reflecting in their minds in this way, those Rishis created the worlds, and the science of morality and duty that governs those worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग नमगॆ नम्म कण्णुगळिंद इवनन्नु नोडलु तपस्सन्नु तपिसिदवरिगॆ मात्र शक्यवॆल्लवे ऎंब देवयोगदिंदुंटाद विज्ञानवु नन्नल्लि हुट्टिकॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च पश्याम पुरुषं तत्तेजोहृतदर्शनाः।  
@@ -772,6 +911,11 @@ With their senses and minds under complete control, and ever devoted to Yoga, th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिये पुनः नूरु वर्षगळु तपस्सन्नु तपिसि आ व्रतावसानदल्लि नावु आ सुशुभ नररन्नु कंडॆवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -802,6 +946,11 @@ With their senses and minds under complete control, and ever devoted to Yoga, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+श्वेतवर्णदरू चंद्रसदृशरू, सर्वलक्षणगळिंदलू तुंबिद्द अवरु नित्यवू अंजलीकृतरागि ईशान्यदिक्किगॆ मुखमाडि ब्रह्मजपवन्नु माडुत्तिद्दरु. आ महात्मरु मानस ऎंब हॆसरिन जपवन्नु जपिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्याञ्जलिकृतान् ब्रह्म जपतः प्रागुदङ्‌मुखान्।  
@@ -822,6 +971,11 @@ With their senses and minds under complete control, and ever devoted to Yoga, th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवर एकाग्रमनस्सिनिंद हरियु प्रीतनागुत्तिद्दनु. मुनिशार्दूल! श्वेतद्वीपदल्लिद्द प्रतियॊब्ब मानवनल्लियू युक्षयद सूर्यन प्रभॆयित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -849,6 +1003,11 @@ With their senses and minds under complete control, and ever devoted to Yoga, th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ द्वीपवु तेजस्सिन निवास ऎंदे नावु तिळिदुकॊंडॆवु. अल्लि यारिगू हॆच्चु अथवा कडिमॆ प्रभॆयिरलिल्ल. ऎल्लरू सवतेजसरागिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -881,6 +1040,11 @@ With their senses and minds under complete control, and ever devoted to Yoga, th
 In that treatise the authors discoursed on Religion and Wealth and Pleasure, and subsequently on Emancipation also.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बृहस्पते! आग पुनः नावु सहस्रसूर्यरू ऒंदे समनॆ उदयिसुत्तिद्दंतह प्रभॆयन्नु नोडिदॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ सूर्यसहस्रस्य प्रभां युगपदुत्थिताम् ॥ ३९ ॥  
@@ -906,6 +1070,11 @@ In that treatise the authors discoursed on Religion and Wealth and Pleasure, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्वेतद्वीपवासी मानवरु ऒंदागि कृतांजलिपुटरागि, संतोषदिंद नम इति ऎंदु हेळुत्ता आ प्रभॆयॆडॆगॆ ओडि होगुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -933,6 +1102,11 @@ In that treatise the authors discoursed on Religion and Wealth and Pleasure, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नमस्करिसुवाग अवर विपुल ध्वनियन्नु केळिदॆवु. अ नररु आ देवनिगॆ बलिगळन्नु नीडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो हि वदतां तेषामश्रौष्म विपुलं ध्वनिम् ॥ ४१ ॥  
@@ -958,6 +1132,11 @@ In that treatise the authors discoursed on Religion and Wealth and Pleasure, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒडनॆये अवन तेजस्सिनिंद नम्म चेतनवु अपहृतगॊळ्ळलु दृष्टि, बल मत्तु इंद्रियगळिंद हीनरागिद्द नावु एनन्नू नोडलिक्कागलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -991,6 +1170,13 @@ In that treatise the authors discoursed on Religion and Wealth and Pleasure, and
 They also laid down in it the various restrictions and limitations intended for the Earth as also for Heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु कूगि हेळुत्तिद्द ऒंदे ऒंदु शब्दवु अविरतवागि केळिबरुत्तित्तु: “पुंडरीकाक्ष! निनगॆ जयवागलि! विश्वभावन! निनगॆ नमस्कार! हृषीकेश! महापुरुषन पूर्वज! निनगॆ नमस्कार!” [^bmr_12_323_323_3]
+
+[^bmr_12_323_323_3]: जितं ते पुंडरीकाक्ष नमस्ते विश्वभावन।   ऎंदु प्रारंभवागुव आरु भागगळल्लिरुव दिव्य स्तोत्रवु पांचरात्रागमदल्लि बरुत्तदॆ. इदन्नु ऋग्वेदद खिलभागवॆंदु पूर्वसूरिगळु हेळुत्तारॆ. ई श्लोकवु विष्णुपुराणद मंगलाचरणॆयल्लियू बरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकस्तु शब्दो विततः श्रुतोऽस्माभिरुदीरितः ॥ ४३ ॥  
@@ -1022,6 +1208,11 @@ They also laid down in it the various restrictions and limitations intended for 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शिक्षाक्षरसमायुक्तवागिद्द ई शब्दवन्नु नावु केळिदॆवु. इ मध्यदल्लि सर्वगंधगळन्नू हॊत्तुतरुव शुचि वायुवु दिव्य पुष्पगळन्नू, कर्मणिगळन्नू, औषधिगळन्नू हॊत्तु तंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1061,6 +1252,11 @@ They composed that treatise after having worshipped with penances the puissant a
 Having composed that treatise sanctified with the syllable Om, the Rishis first of all read it to Narayana who became highly pleased with what he heard. The foremost of all Beings then addressed those Rishis in an incorporeal voice and said,--Excellent is this treatise that ye have composed consisting of a hundred thousand verses. The duties and observances of all the worlds will flow from this your work!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पंचकालज्ञराद हरियल्लि अनन्य भक्तियुळ्ळवरागिद्द आ नररु अवुगळिंद देवनन्नु जोरागि स्तुतिसुत्ता पूजिसिदरु. आदरॆ अवन मायॆयिंदागि नावु अवनन्नु नोडलिक्कागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नूनं तत्रागतो देवो यथा तैर्वागुदीरिता ॥ ४७ ॥  
@@ -1092,6 +1288,11 @@ Having composed that treatise sanctified with the syllable Om, the Rishis first 
 In complete accordance with the four Vedas, viz., the Yajushes, the Samans, and the Atharvans of Angiras, the treatise of yours will be an authority in all the worlds in respect of both Pravritti and Nivritti.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आंगिरसरल्लि श्रेष्ठने! वायुवु निल्ललु मत्तु बलिगळन्नु समर्पिसलु नावु चिंताव्याकुलरादॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मारुते संनिवृत्ते च बलौ च प्रतिपादिते ॥ ४८ ॥  
@@ -1117,6 +1318,11 @@ In complete accordance with the four Vedas, viz., the Yajushes, the Samans, and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिद्द सहास्रारु शुद्ध योनि मानवरल्लि यारू कूड नम्मन्नु मनस्सिनिंदलू स्मरिसलिल्ल मत्तु कण्णॆत्तियू नोडलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1144,6 +1350,11 @@ In complete accordance with the four Vedas, viz., the Yajushes, the Samans, and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनन्यभावदिंद अनुव्रतरागि ब्रह्मभावदल्लि अनुष्ठितरागि स्वस्थरागिद्द आ मुनिगणवु नम्मन्नु गमनिसले इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽपि स्वस्था मुनिगणा एकभावमनुव्रताः ॥ ५० ॥  
@@ -1169,6 +1380,11 @@ In complete accordance with the four Vedas, viz., the Yajushes, the Samans, and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग तपस्सिनिंद परिश्रांतरागिद्द मत्तु कृशरागिद्द नमगॆ आकाशदल्लि निंतिद्द यावुदो ऒंदु अशरीरक भूतवु हेळितु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1201,6 +1417,11 @@ In complete accordance with the four Vedas, viz., the Yajushes, the Samans, and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“द्विजोत्तमरे! नीवु सर्वेंद्रियवर्जितराद श्वेतद्वीपद पुरुषरन्नु नोडिदिरि. इवरन्नु नोडिदुदरिंद नीवु देवेशनन्नु नोडिदंतॆये आयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्टा वः पुरुषाः श्वेताः सर्वेन्द्रियविवर्जिताः ॥ ५२ ॥  
@@ -1227,6 +1448,11 @@ _देवता बोले—_ मुनिवरो! तुमलोगो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीवु ऎल्ल मुनिगळू कूडले ऎल्लिंद बंदिद्दिरो अल्लिगॆ होगि. भक्तनल्लदवनु देवनन्नु नोडलु ऎंदू शक्यनागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1257,6 +1483,11 @@ _देवता बोले—_ मुनिवरो! तुमलोगो�
 <details><summary>Ganguli</summary>
 
 Agreeably to the authority of the scriptures I have created Brahman from the attribute of Grace, Rudra from my Wrath, and yourselves, Ye Brahmanas, as representing the Pravriti-elements (of Mahat, Ahankara, etc.), Surya, and Chandramas, Wind, and Earth, and Water and Fire, all the stars and planets and constellations, all else that is called by the name of creatures, and utterers of Brahma (or the Vedas), they all live and act in their respective spheres and are all respected as authorities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महा कालदवरॆगू अनन्य भक्तियिंद नारायणन उपासनॆयन्नु माडि एकांतित्ववन्नु हॊंदिदवरु मात्र प्रभामंडलयुक्तनागि नोडलु असाध्यनागिरुव भगवंतनन्नु नोडलु शक्यरागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1290,6 +1521,11 @@ Agreeably to the authority of the scriptures I have created Brahman from the att
 <details><summary>Ganguli</summary>
 
 Even this treatise that ye have composed shall be regarded by all persons in the same light, viz., as a work of the highest authority.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तमरे! नीवु ऒंदु महत्कारवन्नु माडबेकु. ई कृतयुगवु कळॆयलु धर्मदल्लि विपर्यासवुंटागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1327,6 +1563,11 @@ Even this treatise that ye have composed shall be regarded by all persons in the
 This is my command.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्ररे! वैवस्वत मन्वंतरदल्लि त्रेतायुगवु प्राप्तवादाग सुरर कार्यसिद्धिगागि नीवु सहायकरागुत्तीरि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तदद्भुतं वाक्यं निशम्यैवामृतोपमम् ॥ ५७ ॥  
@@ -1352,6 +1593,11 @@ This is my command.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अमृतोपमवाद आ अद्भुत वाक्यवन्नु केळिदॊडनॆये अवन प्रसाददिंद आयास कळॆदुकॊंडवरागि नमगॆ अभीष्तवाद स्थळवन्नु सेरिदॆवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1382,6 +1628,11 @@ This is my command.
 <details><summary>Ganguli</summary>
 
 Guided by this treatise, the Self-born Manu himself will declare to the world its course of duties and observances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ महातपस्सिनिंदलू मत्तु हव्यकव्यगळिंदलू नावु आ देवनन्नु नोडलिक्कागलिल्ल. नीनु हेगॆ अवनन्नु नोडबल्लॆ? नारायणनु महापुरुषनु. विश्ववन्ने सृष्टिसिरुववनु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1416,6 +1667,11 @@ Guided by this treatise, the Self-born Manu himself will declare to the world it
 When Usanas and Vrihaspati will arise, they also will promulgate their respective treatises on morality and religion, guided by and quoting from this your treatise. After the publication of his treatise by the Self-born Manu and of that by Usanas, and after the publication of the treatise also by Vrihaspati, this science composed by you will be acquired by king Vasu (otherwise known by the name of Uparichara). Indeed ye foremost of regenerate ones, that king will acquire this knowledge of this work from Vrihaspati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ई रीति एकत, द्वित मत्तु त्रितरु ऒंदे मतदिंद हेळिद सदस्यर वाक्यदिंद संतैसल्पट्ट उदारबुद्धि बृहस्पतियु यज्ञवन्नु समाप्तिगॊळिसि देवनन्नु पूजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेकतवाक्येन द्वितत्रितमतेन च ॥ ६० ॥  
@@ -1444,6 +1700,11 @@ When Usanas and Vrihaspati will arise, they also will promulgate their respectiv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यज्ञवन्नु समाप्तिगॊळिसिद राजा वसुवादरो प्रजॆगळन्नु पालिसिदनु. अनंतर ब्रह्मशापदिंदागि अवनु दिवदिंद भ्रष्टनागि महियन्नु प्रवेशिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1476,6 +1737,13 @@ That King, filled with all good thoughts, will become deeply devoted to me. Guid
 Then those sires of the world, those Rishis that bestowed their thoughts on the ends pursued by the world, duly promulgated that treatise which is the eternal origin of all duties and observances. Subsequently, when Vrihaspati was born in Angiras's race in the first or the Krita age, those seven Rishis charged him with the task of promulgating their treatise which was consistent with the Upanishads and the several branches of the Vedas. They themselves who were upholders of the universe and the first promulgators of duties and religious observances, then proceeded to the place they chose, resolved to devote themselves to penances.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंतर्भूमियन्नु सेरि अल्लियू सततव्वागि नारायणपरनागि आ धर्मवत्सलनु नारायणपदवन्नु सेरिदनु.
+
+अवन प्रसाददिंदले अवनु पुनः महीतलदिंद मेलॆद्दु  ब्रह्मस्थानवन्नु पडॆदु अनंतर निष्ठावंतरिगॆ दॊरॆयुव परम गतियन्नु हॊंदिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजा राजशार्दूल सत्यधर्मपरायणः।  
@@ -1489,6 +1757,11 @@ Then those sires of the world, those Rishis that bestowed their thoughts on the 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नृपश्रेष्ठ! सदा धर्मपर अनुराग रखनेवाले सत्यधर्मपरायण राजा उपरिचर भूमिके भीतर प्रवेश करके भी निरन्तर नारायण-मन्त्रका जप करते हुए भी उन्हींकी आराधनामें तत्पर रहते थे। अतः उन्हींकी कृपासे वे पुनः ऊपरको उठे और भूतलसे ब्रह्मलोकमें जाकर उन्होंने परम गति प्राप्त कर ली। अनायास ही उन्हें निष्ठावानोंकी यह उत्तम गति प्राप्त हो गयी॥६३—६५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि नारायणीय ऎन्नुव मुन्नूराइप्पत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

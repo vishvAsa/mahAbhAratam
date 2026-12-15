@@ -14,6 +14,11 @@ title_full = "020 द्रोणाचार्यके द्वारा ग
 
 द्रोणाचार्यके द्वारा गरुडव्यूहका निर्माण, युधिष्ठिरका भय, धृष्टद्युम्नका आश्वासन, धृष्टद्युम्न और दुर्मुखका युद्ध तथा संकुल युद्धमें गजसेनाका संहार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननु संशप्तकरॊडनॆ युद्धक्कॆ होगलु, द्रोणनु व्यूहवन्नु रचिसिकॊंडु युधिष्ठिरनन्नु आक्रमणिसिद्दुदु (1-20). संकुल युद्ध (21-64).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,15 @@ title_full = "020 द्रोणाचार्यके द्वारा ग
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Having passed the night, that mighty car-warrior viz., Bharadwaja's son, addressed Suyodhana, O monarch, saying, 'I am thine! I have made arrangements for Partha's encounter with the Samsaptaka.' After Partha went out for slaying the Samsaptakas, Drona then, at the head of his troops arrayed for battle, proceeded, O chief of the Bharatas, for seizing king Yudhishthira the just.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! महारथ भारद्वाजनु राजा सुयोधननॊडनॆ अनेक मातुगळन्नाडि रात्रियन्नु कळॆदनु.
+
+संशप्तकगणगळॊंदिगॆ पार्थनु युद्धमाडबेकॆंदु तंत्रहूडि, पार्थनन्नु रणदिंद संशप्तकर वधॆगॆ कळुहिसलायितु.
+
+भरतश्रेष्ठ! आग द्रोणनु धर्मराजनन्नु सॆरॆहिडियुव आसॆयिंद व्यूहवन्नु रचिसिकॊंडु पांडवर महासेनॆय मेलॆ आक्रमण माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +86,11 @@ _संजय कहते हैं—_ राजेन्द्र! महा�
 Seeing that Drona had arrayed his forces in the form of a Garuda, Yudhishthira disposed his troops in counter array in the form of a semi-circle. In the mouth of that Garuda was the mighty car-warrior Drona himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारद्वाजनु रचिसिद गरुडव्यूहवन्नु नोडि युधिष्ठिरनु अदक्कॆ प्रतियागि मंडलार्धव्यूहवन्नु रचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यूढं दृष्ट्वा सुपर्णं तु भारद्‌वाजकृतं तदा।  
@@ -96,6 +115,11 @@ Seeing that Drona had arrayed his forces in the form of a Garuda, Yudhishthira d
 <details><summary>Ganguli</summary>
 
 And its head was formed by king Duryodhana, surrounded by his uterine brothers. And Kritavarman and the illustrious Kripa formed the two eyes of that Garuda.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गरुड व्यूहदल्लि मुखदल्लि महारथ भारद्वाजनिद्दनु. शिरोभागदल्लि सोदररु मत्तु अनुयायिगळॊंदिगॆ राजा दुर्योधननिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -131,6 +155,11 @@ And its head was formed by king Duryodhana, surrounded by his uterine brothers. 
 <details><summary>Ganguli</summary>
 
 And Bhutasarman, and Kshemasarman, and the valiant Karakaksha, and the Kalingas, the Singhalas, the Easterners, the Sudras, the Abhiras, the Daserakas, the Sakas, the Yavanas, the Kamvojas, the Hangsapadas, the Surasenas, the Daradas, the Madras, and the Kalikeyas, with hundreds and thousands of elephants, steeds, cars, and foot-soldiers were stationed at its neck.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृतवर्म मत्तु बिल्लुगाररल्लि श्रेष्ठ गौतमरु कण्णुगळागिद्दरु. भूतवर्म, क्षेमशर्म, वीर्यवान् करकर्ष, कलिंगरु, सिंहलरु, पूर्वदेशदवरु, शूर अभीररु, दशेरकरु, शक, यवन, कांबोजरु, हंसपददवरु, शूरसेनरु, दरदरु, मद्ररु मत्तु केकयरु नूरारु सहस्रारु आनॆ-कुदुरॆ-रथ-पदाति संकुलगळॊडनॆ कुत्तिगॆय भागदल्लिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -170,6 +199,11 @@ And Bhutasarman, and Kshemasarman, and the valiant Karakaksha, and the Kalingas,
 And Bhurisravah. and Salya, and Somadatta, and Valhika, these heroes, surrounded by a full Akshauhini, took up their position in the right wing.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूरिश्रव, शल, शल्य, सोमदत्त मत्तु बाह्लिकरु वीर अक्षौहिणिगळिंद आवृतरागि बलभागवन्नु आश्रयिसिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूरिश्रवास्तथा शल्यः सोमदत्तश्च बाह्लिकः ॥ ८ ॥  
@@ -199,6 +233,11 @@ And Bhurisravah. and Salya, and Somadatta, and Valhika, these heroes, surrounded
 <details><summary>Ganguli</summary>
 
 And Vinda and Anuvinda of Avanti, and Sudakshina, the ruler of the Kamvojas, stationed themselves in the left wing at the head, however, of Drona's son Aswatthaman.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवंतिय विंदानुविंदरु मत्तु कांबोजद सुदक्षिणरु द्रोणपुत्रन नेतृत्वदल्लि ऎडभागवन्नु आश्रयिसि निंतिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -232,6 +271,11 @@ And Vinda and Anuvinda of Avanti, and Sudakshina, the ruler of the Kamvojas, sta
 In the back (of that Garuda) were the Kalingas, the Amvashthas, the Magadhas, the Paundras, the Madrakas, the Gandharas, the Sakunas, the Easterners, the Mountaineers, and the Vasatis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंबागदल्लि कलिंगरु, अंबष्ठरु, मागधरु, पौंड्ररु, मद्रकरु, शकुनियॊडनॆ गांधाररु, पूर्वदेशदवरु, मत्तु पर्वतदवरु नॆलॆसिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृष्ठे कलिङ्गाः साम्बष्ठा मागधाः पौण्ड्रमद्रकाः ॥ १० ॥  
@@ -257,6 +301,11 @@ In the back (of that Garuda) were the Kalingas, the Amvashthas, the Magadhas, th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुच्छद भागदल्लि वैकर्तन कर्णनु नाना ध्वजसमूहगळिंद कूडिद महासेनॆयॊंदिगॆ मक्कळु मत्तु ज्ञातिबांधवरॊंदिगॆ निंतिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -291,6 +340,11 @@ In the back (of that Garuda) were the Kalingas, the Amvashthas, the Magadhas, th
 In the tail stood Vikartana's son Karna, with his sons, kinsmen and friends, and surrounded by a large force raised from diverse realms, Jayadratha, and Bhimaratha, and Sampati, and the Jays, and the Bhojas, and Bhuminjaya, and Vrisha, and Kratha, and the mighty ruler of the Nishadhas, all accomplished in battle, surrounded by a large host and keeping the region of Brahma before their eyes, stood, O king, in the heart of that array.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ब्रह्मलोकपुरस्कृत युद्धविशारद जयद्रथ, भीमरथ, संयाति, ऋषभ, जय, भूमिंजय, वृषक्राथ, महाबल नैषधरु महा बलदिंदॊडगूडि व्यूहद वक्षस्थळद प्रदेशदल्लिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जयद्रथो भीमरथः सम्पातिऋषभो जयः ॥ १२ ॥  
@@ -321,6 +375,11 @@ In the tail stood Vikartana's son Karna, with his sons, kinsmen and friends, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणनिंद रचितवागिद्द आ गजाश्वरथपदातिगळ व्यूहवु भिरुगाळिगॆ सिलुकि अल्लोलकल्लोलवागुत्तिरुव समुद्रदंतॆ काणुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणेन विहितो व्यूहः पदात्यश्वरथद्विपैः ॥ १४ ॥  
@@ -350,6 +409,11 @@ In the tail stood Vikartana's son Karna, with his sons, kinsmen and friends, and
 <details><summary>Ganguli</summary>
 
 That array, formed by Drona, in consequence of its foot-soldiers, steeds, cars and elephants, seemed to surge like the tempest-tossed ocean (as it advanced to battle). Warriors, desirous of battle, began to start out from the wings and sides of that array, like roaring clouds charged with lightning rushing from all sides (in the welkin) at summer.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वर्षाकालदल्लि मिंचिनिंद कूडि गर्जिसुव मोडगळु ऎल्ल दिक्कुगळिंदलू बंदु सेरुवंतॆ आ व्यूहद पक्षपक्षगळिंद युद्धोत्साही योधरु रणरंगक्कॆ धुमुकुतिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -383,6 +447,11 @@ That array, formed by Drona, in consequence of its foot-soldiers, steeds, cars a
 And in the midst of that army, the ruler of the Pragjyotishas, mounted on his duly equipped elephant, looked resplendent, O king, like the rising sun. Decked, O monarch, in garlands of flower, and with a white umbrella held over his head, he looked like the full moon when in conjunction with the constellation Krittika. And blind with the wine-like exudation, the elephant, looking like a mass of black antimony, shone like a huge mountain washed by mighty clouds (with their showers). And the ruler of the Pragjyotishas was surrounded by many heroic kings of the hilly countries, armed with diverse weapons, like Sakra himself surrounded by the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अदर मध्यदल्लि विधिवत्तागि सज्जुगॊळिसिद आनॆय मेलॆ प्रग्ज्योतिषाधिपति भगदत्तनु उदयिसुत्तिरुव सूर्यनंतॆ शोभिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य प्राग्ज्योतिषो मध्ये विधिवत् कल्पितं गजम् ॥ १६ ॥  
@@ -414,6 +483,11 @@ And in the midst of that army, the ruler of the Pragjyotishas, mounted on his du
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजा भगदत्तन तलॆय मेलॆ सुवर्णद दारदिंद कट्टल्पट्ट मालॆगळिंद समलंकृतवागिद्द श्वेतछत्रविद्दितु. अदरिंद कृत्तिकानक्षत्रयुक्तवाद हुण्णिमॆय चंद्रनंतॆ अवनु प्रकाशिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माल्यदामवता राजन् श्वेतच्छत्रेण धार्यता ॥ १७ ॥  
@@ -439,6 +513,11 @@ And in the midst of that army, the ruler of the Pragjyotishas, mounted on his du
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मददिंद कॊब्बिहोगिद्द काडिगॆय राशियंतॆ काणुत्तिद्द अवन आनॆयु महामेघगळु सुरिसिद मळॆयिंद तोय्द महा पर्वतदंतॆ हॊळॆयुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -470,6 +549,11 @@ And in the midst of that army, the ruler of the Pragjyotishas, mounted on his du
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवगणगळिंद शक्रनु हेगो हागॆ अवनु नाना नृपति वीररिंद मत्तु विविध आयुध भूषणगळिंद कूडिद पर्वतेयरॊंदिगॆ आवृतनागिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -508,6 +592,13 @@ Then Yudhishthira, beholding that superhuman array incapable of being vanquished
 [^g7_7_20_1_n2]: It seems that the text here is vicious. It certainly requires settling. One complete Sloka seems to be wanting.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुगळिगॆ अजेयवाद आ अतिमानुष व्यूहवन्नु नोडि युधिष्ठिरनु रणदल्लि पार्षतनिगॆ हेळिदनु:
+
+“पारिवाळद बण्णद कुदुरॆगळ ऒडॆयने! इंदु नानु ब्राह्मणन वशदल्लि बारदहागॆ युद्धनीतियन्नु रूपिसु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरः प्रेक्ष्य व्यूहं तमतिमानुषम् ॥ २० ॥  
@@ -544,6 +635,11 @@ Then Yudhishthira, beholding that superhuman array incapable of being vanquished
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धृष्टद्युम्ननु हेळिदनु: “सुव्रत! द्रोणनु प्रयत्निसिदरू नीनु अवन वशनागुवुदिल्ल. इंदु नानु द्रोणनन्नु, अवन अनुयायिगळॊंदिगॆ तडॆयुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणस्य यतमानस्य वशं नैष्यसि सुव्रत।  
@@ -563,6 +659,11 @@ _धृष्टद्युम्न बोले—_ उत्तम व्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! नानु जीविसिरुवाग नीनु उद्वेगगॊळ्ळबारदु. रणदल्लि ऎंदू द्रोणनु नन्नन्नु जयिसलु शक्यनागुवुदिल्ल.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -589,6 +690,11 @@ _धृष्टद्युम्न बोले—_ उत्तम व्र
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “हीगॆ हेळि पारिवाळदबण्णद कुदुरॆगळन्नुळ्ळ बलशाली द्रुपदन मगनु स्वयं ताने बाणगळन्नु ऎरचि द्रोणनन्नु आक्रमणिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा किरन् बाणान् द्रुपदस्य सुतो बली।  
@@ -614,6 +720,11 @@ _संजय कहते हैं—_ महाराज! ऐसा कहक
 "Dhrishtadyumna said, 'O thou of excellent vows, never shalt thou be placed under the power of Drona, however much may he strive. Even I shall check Drona today with all his followers. As long as I am alive, O thou of Kuru's race, it behoveth thee not to feel any anxiety. Under no circumstances will Drona be able to vanquish me in battle.'
 
 "Sanjaya continued, 'Having said these words, the mighty son of Drupada owning steeds of the hue of pigeons, scattering his shafts, rushed himself at Drona. Beholding that (to him) evil omen in the form of Dhrishtadyumna stationed before him, Drona soon became exceedingly cheerless. Beholding this, that crusher of foes, viz., thy son Durmukha, desirous of doing what was agreeable to Drona, began to resist Dhrishtadyumna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनिष्टदर्शन धृष्टद्युम्ननु ऎदुरादुदन्नु नोडि ऒंदु क्षण द्रोणनु असंतुष्टनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -661,6 +772,11 @@ _संजय कहते हैं—_ महाराज! ऐसा कहक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु नोडि निन्न मग शत्रुकर्शन दुर्मुखनु द्रोणनिगॆ प्रियवादुदन्नु माडबयसि धृष्टद्युम्ननन्नु तडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तु सम्प्रेक्ष्य पुत्रस्ते दुर्मुखः शत्रुकर्षणः।  
@@ -692,6 +808,11 @@ _संजय कहते हैं—_ महाराज! ऐसा कहक
 Then a terrible and a fierce battle took place, O Bharata, between the brave son of Prishata and thy son, Durmukha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अवनु प्रहरिसलु पार्षत मत्तु शूर दुर्मुखर नडुवॆ तुमुल युद्धवु नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सम्प्रहारस्तुमुलः सुघोरः समपद्यत।  
@@ -715,6 +836,11 @@ Then a terrible and a fierce battle took place, O Bharata, between the brave son
 <details><summary>Ganguli</summary>
 
 Then Prishata's son, quickly covering Durmukha, with a shower of arrows, checked Bharadwaja's son also with a thick arrowy downpour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्षतनु क्षिप्रवागि शरजालदिंद दुर्मुखनन्नु मुच्चि भारद्वाजनन्नु महा शरगळ महाजालदिंद तडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -748,6 +874,11 @@ Then Prishata's son, quickly covering Durmukha, with a shower of arrows, checked
 Beholding Drona checked, thy son Durmukha quickly rushed at Prishata's son and confounded him with clouds of arrows of diverse kinds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणनन्नु तडॆदुदन्नु नोडि निन्न मगनु नाना तरहद शरसमूहगळिंद पार्षतनन्नु संमोहगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणमावारितं दृष्ट्वा भृशायस्तस्तवात्मजः ।  
@@ -778,6 +909,11 @@ Beholding Drona checked, thy son Durmukha quickly rushed at Prishata's son and c
 And while the prince of the Panchalas and that foremost one of Kuru's race were thus engaged in battle, Drona consumed many sections of Yudhishthira's host.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पांचाल्य-कुरुमुख्यरिब्बरू परस्पररल्लि युद्धमाडुत्तिरलु द्रोणनु युधिष्ठिरन सेनॆयन्नु अनेक शरगळिंद मर्दिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोर्विषक्तयोः संख्ये पाञ्चाल्यकुरुमुख्ययोः ।  
@@ -801,6 +937,11 @@ And while the prince of the Panchalas and that foremost one of Kuru's race were 
 <details><summary>Ganguli</summary>
 
 As a mass of clouds is dispersed in different directions by the wind, even so was Yudhisthira's host, in many parts of the field, scattered by Drona.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गाळियिंद हेगॆ मोडगळु ऎल्लकडॆ चदुरि होगुववो हागॆ पार्थन सेनॆगळु छिन्न-भिन्नवागि ऎल्लॆल्लियो ओडिहोयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -828,6 +969,11 @@ As a mass of clouds is dispersed in different directions by the wind, even so wa
 For only a short while did that battle look like an ordinary combat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! मुहूर्तकाल आ युद्धवु नोडलु मधुरवागित्तु. अनंतर अवरु उन्मत्तरादवरंतॆ निर्मार्यादॆयिंद वर्तिसलु प्रारंभिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुहूर्तमिव तद् युद्धमासीन्मधुरदर्शनम् ।  
@@ -847,6 +993,11 @@ For only a short while did that battle look like an ordinary combat.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! तम्मवरन्नु मत्तु शत्रुगळन्नु परस्पर गुरितिसलारदादरु. अनुमानदिंद संज्ञॆगळन्नु नोडि युद्ध माडुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -871,6 +1022,11 @@ For only a short while did that battle look like an ordinary combat.
 <details><summary>Ganguli</summary>
 
 And then, O king, it became an encounter of infuriated persons in which no consideration was shown for anybody.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर चूडामणिगळ मेलॆ, सरगळ मेलॆ इतर भूषणगळ मेलॆ मत्तु कवचगळ मेलॆ सूर्यन किरणगळु बिद्दु प्रकाशिसुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -899,6 +1055,11 @@ And then, O king, it became an encounter of infuriated persons in which no consi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हाराडुत्तिद्द पताकॆगळु, रथ, आनॆ, कुदुरॆगळु आकाशदल्लि तेलुव मोडगळंतॆ मत्तु बॆळ्ळक्किगळंतॆ कंडवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्प्रकीर्णपताकानां रथवारणवाजिनाम् ।  
@@ -926,6 +1087,11 @@ And the combatants could no longer distinguish their own men from the foe. And t
 Upon the gems on their headgears, upon their necklaces and other ornaments, and upon their coats of mail, rays of light like those of the Sun seemed to fall and play.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नररन्नु नररु संहरिसिदरु. कुदुरॆगळु कुदुरॆगळन्नु कॊंदवु. रथिगळन्नु रथिगळु मत्तु श्रेष्ठ आनॆगळन्नु आनॆगळु कॊंदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरानेव नरा जघ्नुरुदग्राश्च हया हयान्।  
@@ -949,6 +1115,11 @@ Upon the gems on their headgears, upon their necklaces and other ornaments, and 
 <details><summary>Ganguli</summary>
 
 And cars and elephants and steeds, decked with streaming banners, seemed in that battle to resemble masses of clouds with flocks of cranes under them. And men slew men, and steeds of fiery metal slew steeds, and car-warriors slew car-warriors and elephants slew elephants.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षणदल्लिये हाराडुत्तिरुव पताकॆगळ, आनॆगळॊंदिगॆ आनॆगळ घोर तुमुल संग्रामवु नडॆयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -976,6 +1147,11 @@ And cars and elephants and steeds, decked with streaming banners, seemed in that
 And soon a fierce and terrible encounter took place between elephants with tall standards on their backs and mighty compeers (rushing against them). All in consequence of those huge creatures rubbing their bodies against those of hostile compeers and tearing one another (with their tusks), fires mixed with smoke were generated there by (such) friction of countless tusks with tusks. Shorn of the standards (on their backs), those elephants, in consequence of the fires caused by their tusks, looked like masses of clouds in the welkin charged with lightning.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आनॆगळ गायगॊंड देहगळ, ऒब्बरु इन्नॊब्बरन्नु कूगि करॆयुव युद्धदल्लि दंत संघात संघर्षगळिंद हॊगॆयॊंदिगॆ अग्नियु हुट्टिकॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां संसक्तगात्राणां कर्षतामितरेतरम् ।  
@@ -995,6 +1171,11 @@ And soon a fierce and terrible encounter took place between elephants with tall 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तुंडाद पताकॆगळिंद कूडिद, दंतगळल्लि अग्नियु उरियुत्तिरलु आ आनॆगळु आकाशदल्लि मिंचिनिंद कूडिद मोडगळंतॆ कंडवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1021,6 +1202,11 @@ And soon a fierce and terrible encounter took place between elephants with tall 
 And the earth, strewn with elephants dragging (hostile compeers) and roaring and falling down, looked beautiful like the autumnal sky overspread with clouds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हरडिकॊंडु बिद्दिद्द मत्तु कूगुत्तिद्द आनॆगळिंद रणभूमियु शरदृतुविनल्लि चदुरिद मोडगळिंद कूडिद आकाशदंतॆ तोरितु
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विक्षिपद्भिर्नदद्भिश्च निपतद्भिश्च वारणैः ।  
@@ -1040,6 +1226,11 @@ And the earth, strewn with elephants dragging (hostile compeers) and roaring and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बाण-तोमर-ऋष्टिगळिंद वधिसल्पडुत्तिद्द आ आनॆगळ कूगु मळॆगालदल्लि मोडगळ गुडुगिनंतॆ केळुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1066,6 +1257,11 @@ And the earth, strewn with elephants dragging (hostile compeers) and roaring and
 And the roars of those elephants while they were being slaughtered with showers of shafts and lances, sounded like the roll of clouds in the rainy season.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवु आनॆगळु तोमरगळिंद इन्नु कॆलवु बाणगळिंद पॆट्टु तिंदु सर्वभूतगळिगू भयवन्नुंटुमाडुवंतॆ कूगुत्ता रणदिंद बेरॆकडॆ ओडिहोगुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तोमराभिहताः केचिद् बाणैश्च परमद्विपाः।  
@@ -1085,6 +1281,11 @@ And the roars of those elephants while they were being slaughtered with showers 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवु आनॆगळु अल्लि इतर आनॆगळ दंतगळिंद पॆट्टुतिंदु आर्तस्वरदल्लि प्रळयकालद उरुळुव घोर मोडगळंतॆ कूगिकॊळ्ळुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1111,6 +1312,11 @@ And the roars of those elephants while they were being slaughtered with showers 
 And some huge elephants, wounded with lances and shafts, became panic-stricken.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इतर श्रेष्ठ आनॆगळिंद हॊडॆततिंदु नाचि कॆलवु आनॆगळु ओडिहोगुत्तिद्दवु अंकुशगळिंद तिवियल्पट्टु प्रेरितरागि उन्मत्थरागि पुनः ओडि बरुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतीपाः क्रियमाणाश्च वारणा वरवारणैः।  
@@ -1130,6 +1336,11 @@ And some huge elephants, wounded with lances and shafts, became panic-stricken.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाकायद आनॆगळु महाकायगळिंद मत्तु बाण-तोमरगळिंद हॊडॆयल्पट्टु अंकुशगळ प्रहरणदिंद मुक्तगॊंडु भूमिय मेलॆ बिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1156,6 +1367,11 @@ And some huge elephants, wounded with lances and shafts, became panic-stricken.
 And others amongst those creatures, left the field with loud cries.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मावुतरन्नु कळॆदुकॊंड आनॆगळु किरचुत्ता अल्लल्लि चदुरिद मोडगळंतॆ ओडुत्तिरलु परस्पररन्नु डिक्कि हॊडॆदु उरुळिबिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्मनुष्याश्च मातङ्गा विनदन्तस्ततस्ततः ।  
@@ -1175,6 +1391,11 @@ And others amongst those creatures, left the field with loud cries.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवु महा आनॆगळु सत्तवरन्नु हॊत्तु, परमायुधगळन्नु ऎळॆयुत्ता ऒंटियागि दिक्कापालागि ओडाडुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1204,6 +1425,11 @@ And others amongst those creatures, left the field with loud cries.
 <details><summary>Ganguli</summary>
 
 And some elephants there, struck by others with their tusks, uttered fierce yells of distress that resounded like the roll of the all-destroying clouds at the end of the Yuga.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवु आनॆगळु तोमर-ऋष्टि-परशायुधगळिंद हॊडॆयुत्ता अथवा हॊडॆयल्पट्टु आर्तस्वरदल्लि कूगुत्ता नॆलक्कुरुळिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1237,6 +1463,11 @@ And some elephants there, struck by others with their tusks, uttered fierce yell
 And some, turned back by huge antagonists, returned to the charge, urged on by sharp hooks.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पर्वतगळंतह देहगळन्नुळ्ळ आनॆगळु ऎल्ल कडॆ हॊडॆदु दॊप्पॆंदु बीळुत्तिरलु भूमियु कंपिसितु मत्तु कूगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां शैलोपमैः कायैर्निपतद्भिः समन्ततः।  
@@ -1256,6 +1487,11 @@ And some, turned back by huge antagonists, returned to the charge, urged on by s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लॆडॆयू सज्जागिद्द, मावुतरिंद कूडिद्द, पताकॆगळन्नुळ्ळ आनॆगळिंद कूडिद भूमियु चॆल्लिहोद पर्वतगळंतॆ शोभिसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1280,6 +1516,11 @@ And some, turned back by huge antagonists, returned to the charge, urged on by s
 <details><summary>Ganguli</summary>
 
 And crushing hostile ranks, they began to kill all who came in their way. And elephant-drivers, attacked by elephant-drivers with arrows and lances, fell down from the backs of their beasts, their weapons and hooks being loosened from their hands. And many elephants, without riders on their backs, wandered hither and thither like clouds torn from mightier masses, and then fell down, encountering one another.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाकायद आनॆगळ आरोहिगळु रणदल्लि रथिगळ भल्ल-अंकुश-तोमरगळिंद गायगॊंडु मत्तु हृदयगळु ऒडॆदु बिद्दिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1307,6 +1548,11 @@ And crushing hostile ranks, they began to kill all who came in their way. And el
 And some huge elephants, bearing on their backs slain and fallen warriors, or those whose weapons had fallen down, wandered in all directions singly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अन्य गजगळु नाराचगळिंद हॊडॆयल्पट्टु क्रौंचगळंतॆ किरचुत्ता शत्रुगळन्नू तम्मवरन्नू तुळियुत्ता दिक्कुदिक्कुगळल्लि ओडि होगुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रौञ्चवद् विनदन्तोऽन्ये नाराचाभिहता गजाः।  
@@ -1326,6 +1572,11 @@ And some huge elephants, bearing on their backs slain and fallen warriors, or th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! गज-अश्व-रथगळ गुंपुगळिंद मत्तु शरीरगळ राशिगळिंद हागू मांस-रक्त-कर्दमगळिंद रणभूमियु तुंबिहोयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1350,6 +1601,11 @@ And some huge elephants, bearing on their backs slain and fallen warriors, or th
 <details><summary>Ganguli</summary>
 
 And in the midst of that carnage, some elephants attacked, or in course of being attacked with lances, swords and battle axes, fell down in course of that awful carnage, uttering sounds of distress.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आनॆगळ दंतगळ अग्रभागदिंद सीळिहोद, ऎत्ति हाकल्पट्ट चक्रविद्द मत्तु चक्रविल्लद रथगळल्लिये इद्द महारथरु, रथिगळिल्लद रथगळू, मनुष्यरु एरिरद कुदुरॆगळु, आरोहिगळन्नु कळॆदुकॊंड आनॆगळु शरगळिंद पीडितवागि दिक्कापालागि होदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1404,6 +1660,11 @@ And the drivers on the backs of many elephants, with their breasts pierced by ca
 Cars were seen deprived of warriors. And riderless steeds and elephants ran in all directions, afflicted with wounds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि मक्कळु तंदॆयन्नू, तंदॆयु मगनन्नू कॊंदरु. हीगॆ आ तुमुल युद्धदल्लि एनू तिळियुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जघानात्र पिता पुत्रं पुत्रश्च पितरं तथा।  
@@ -1423,6 +1684,11 @@ Cars were seen deprived of warriors. And riderless steeds and elephants ran in a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रक्तमांसगळ कॆसरिनल्लि हुगिदु होगिद्द नररु काड्गिच्चिगॆ सिलुकि उरियुत्तिद्द महावृक्षगळंतॆ तोरुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1449,6 +1715,11 @@ Cars were seen deprived of warriors. And riderless steeds and elephants ran in a
 And there father slew his son, and son slew his sire, for the battle that took place was exceedingly fierce and nothing could be distinguished.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वस्त्रगळु, कवचगळु, चत्र-पताकगळु रक्तदिंद तोय्दुहोगिरलु ऎल्लवू कॆंपागि काणुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोणितैः सिच्यमानानि वस्त्राणि कवचानि च।  
@@ -1472,6 +1743,11 @@ And there father slew his son, and son slew his sire, for the battle that took p
 <details><summary>Ganguli</summary>
 
 Men sank ankle-deep in the gory mire and looked like tall trees whose lower parts were swallowed up in a blazing forest-conflagration. And robes and coats of mail and umbrellas and standards having been dyed with blood, everything seemed to be bloody on the field. Large bodies of slain steeds, of cars, and of men, were again cut into fragments by the rolling of car-wheels.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लकडॆ बिद्दिरुव कुदुरॆगळ राशि, रथगळ राशि, मत्तु पदातिगळ राशिगळु ऒडुत्तिद्द रथचक्रगळिंद पुनः पुनः तुंडागुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1505,6 +1781,11 @@ Men sank ankle-deep in the gory mire and looked like tall trees whose lower part
 And that sea of troops having elephants for its current, and slain men for its floating moss and weeds, and cars for its fierce, eddies, looked terribly grim.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आनॆगळे प्रवाहवागिद्द, पदातिगळ शरीरगळे तेलिहोगुत्तिरुव हुल्लुकड्डिगळंतिरुव, मत्तु रथगळ राशिगळे मडुवन्नागुळ्ळ आ सैन्यसागरवु घोररूपवन्नु ताळितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सगजौघमहावेगः परासुनरशैवलः ।  
@@ -1528,6 +1809,11 @@ And that sea of troops having elephants for its current, and slain men for its f
 <details><summary>Ganguli</summary>
 
 Warriors, having steeds and elephants for their large vessels, and desirous of victory as their wealth, plunged into that sea, and instead of sinking in it endeavoured to deprive their enemies of their senses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वाहनगळॆंब महानौकॆगळन्नु हॊंदिद्द जयधनवन्नु बयसिद्द योधरु मुळुगिहोगदे दाटि शत्रुगळन्नु मोडिमाडुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1561,6 +1847,11 @@ Warriors, having steeds and elephants for their large vessels, and desirous of v
 When all the warriors, each bearing particular signs, were covered with arrowy showers, there was none amongst them lost heart, though all were deprived of their signs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शरवर्षगळिंद तम्म गॆलुविन लक्षणगळु मुच्चिहोगलु योधरु तम्म लांछनगळन्नु कळॆदुकॊंडरू दुःखितरागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरवर्षाभिवृष्टेषु योधेष्वञ्चितलक्ष्मसु ।  
@@ -1591,6 +1882,11 @@ When all the warriors, each bearing particular signs, were covered with arrowy s
 In that fierce and awful battle, Drona confounding the senses of his foes, (at last) rushed at Yudhishthira.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ भयंकरवू घोररूपवू आद युद्धवु नडॆयुत्तिरलु द्रोणनु शत्रुगळन्नु मोडिगॊळिसि युधिष्ठिरनन्नु ऎदुरिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्तमाने तथा युद्धे घोररूपे भयंकरे।  
@@ -1600,6 +1896,11 @@ In that fierce and awful battle, Drona confounding the senses of his foes, (at l
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार जब अत्यन्त भयंकर घोर युद्ध चल रहा था, उस समय शत्रुओंको मोहित करके द्रोणाचार्यने युधिष्ठिरपर आक्रमण किया॥६३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि संशप्तकवध पर्वदल्लि संकुलयुद्ध ऎन्नुव हत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

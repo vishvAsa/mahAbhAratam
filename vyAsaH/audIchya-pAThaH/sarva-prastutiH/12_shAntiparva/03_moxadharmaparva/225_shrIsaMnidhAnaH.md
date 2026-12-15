@@ -14,6 +14,11 @@ title_full = "225 इन्द्र और लक्ष्मीका सं�
 
 इन्द्र और लक्ष्मीका संवाद, बलिको त्यागकर आयी हुई लक्ष्मीकी इन्द्रके द्वारा प्रतिष्ठा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+इंद्र-श्रीयर संवाद (1-19); बलियन्नु त्यजिसि बंद श्रीयन्नु इंद्रनु प्रतिष्ठापिसिदुदु (20-38).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "225 इन्द्र और लक्ष्मीका सं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आग शतक्रतुवु महात्म बलिय शरीरदिंद हॊरबरुत्तिद्द परमसुंदरि प्रकाशमान श्रीयन्नु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -61,6 +71,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 "Bhishma said, 'After this, he of hundred sacrifices beheld the goddess of Prosperity, in her own embodied form that blazed splendour, issue out of the form of the high-souled Vali.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभॆयिंद बॆळगुत्तिद्द अवळन्नु नोडि भगवान् पाकशासन वासवनु विस्मितनागि तॆरॆद कण्णुगळिंद बलियन्नु केळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां दृष्ट्वा प्रभया दीप्तां भगवान् पाकशासनः।  
@@ -91,6 +106,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 The illustrious chastiser of Paka, beholding the goddess blazing with radiance, addressed Vali in these words, with eyes expanded in wonder.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“बले! जडॆयन्नु कट्टि केयूरगळन्नु धरिसि तन्नदे तेजस्सिनिंद बॆळगुत्ता निन्न शरीरदिंद हॊरबरुत्तिरुव इवळु यारु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बले केयमपक्रान्ता रोचमाना शिखण्डिनी।  
@@ -115,6 +135,11 @@ _इन्द्र बोले—_ बले! यह वेणी धारण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बलियु हेळिदनु: “वासव! इवळु आसुरियो, देवियो अथवा मनुष्यळो ननगॆ तिळिदिल्ल. बेकादरॆ नीने इवळन्नु प्रश्निसु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -155,6 +180,13 @@ _बलिने कहा—_ इन्द्र! मेरी समझमे�
 "Sakra said, 'O Vali, who is this one, thus shining with splendour, thus decked with head plumes, thus adorned with golden bracelets on her upper arms, and thus emitting a halo of glory on all sides in consequence of her energy that is issuing out of thy body.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “जडॆकट्टिकॊंडु बॆळगुत्ता बलियिंद हॊरबरुत्तिरुव नीनु यारु? शुचिस्मिते! ननगॆ निन्नन्नु गुरुतिसलागुत्तिल्ल. निन्न नामधेयवन्नु हेळु.
+
+सुभ्रु! दैत्येश्वरनन्नु त्यजिसि निन्नदे तेजस्सिनिंद बॆळगुत्ता नन्न बळि निंतिरुव नीनु यारु? तत्त्वतः ननगॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 का त्वं बलेरपक्रान्ता रोचमाना शिखण्डिनी।  
@@ -191,6 +223,11 @@ _तब इन्द्रने पूछा—_ पवित्र मुस�
 "Sree said, 'Virochana did not know me. This Vali also that is the son of Virochana knows me not. The learned called me by the name of Duhshaha. Some knew me by the name of Vidhitsa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रीयु हेळिदळु: “विरोचननू नान्यारॆंदु तिळिदिरलिल्ल. वैरोचन बलियू नान्यारॆंदु तिळिदिल्ल. नन्नन्नु दुःसहा ऎंदु करॆयुत्तारॆ. कॆलवरु नन्नन्नु विधित्सा ऎंदू तिळिदिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मां विरोचनो वेद नायं वैरोचनो बलिः।  
@@ -224,6 +261,11 @@ I have other names also, O Vasava! They are Bhuti, Lakshmi, and Sree. Thou knowe
 "Sakra said, 'O lady that is difficult of being borne, why do you desert Vali now after having lived in him for a long time?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासव! तिळिदवरु नन्नन्नु भूति, लक्ष्मि, मत्तु श्री ऎंदू करॆयुत्तारॆ. शक्र! नीनू नन्नन्नु तिळिदिल्ल. सर्व देवतॆगळू नान्यारॆंदु तिळियरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूतिर्लक्ष्मीति मामाहुः श्रीरित्येवं च वासव।  
@@ -254,6 +296,11 @@ I have other names also, O Vasava! They are Bhuti, Lakshmi, and Sree. Thou knowe
 Is it due to any act of mine or is it due to any act that Vali has done?'
 
 "Sree said, 'Neither the Creator nor the Ordainer rules me. It is Time that moves me from one place to another.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “दुःसहे! बहळकालदिंद बलिय शरीरदल्लिये वासिसुत्तिद्द नीनु ईग नन्न हितक्कागि बलियन्नु त्यजिसि बंदिद्दीया अथवा बलिय हितद सलुवागिये अवनन्नु त्यजिसिद्दीया?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -290,6 +337,13 @@ Do not, O Sakra, disregard Vali.'
 'Sree said, 'I live in truth, in gifts, in good vows, in penances, in prowess, and in virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रीयु हेळिदळु: “शक्र! धातनागली विधातनागली नन्नन्नु ऎंदू याव कार्यक्कू नियोजिसुवुदिल्ल. कालवु नन्न चलनॆयन्नु निर्धरिसुत्तदॆ. शक्र! अदन्नु नीनु अपमानिसबेड!”[^bmr_12_218_218_1]
+
+[^bmr_12_218_218_1]: कालद आदेशवन्नु नानु मन्निसुत्तेनॆ. ईग कालनु बलियन्नु परित्यजिसलु नन्नन्नु प्रेरेपिसिद्दानॆ. आदुदरिंद नानु बलिय शरीरदिंद हॊरबंदिद्देनॆ. आदुदरिंद नीनु बलियन्नु याव कारणदिंदलू अवहेळन माडबेड. (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नो धाता न विधाता मां विदधाति कथंचन।  
@@ -318,6 +372,11 @@ _लक्ष्मीने कहा—_ इन्द्र! धाता य�
 <details><summary>Ganguli</summary>
 
 Vali hath fallen off from all these. Formerly, he was devoted to the Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “सुंदर जडॆयन्नु धरिसिदवळे! बलियन्नु एकॆ मत्तु हेगॆ त्यजिसिदॆ? शुचिस्मिते! हेगॆ नीनु नन्नन्नू त्यजिसदे इरुवॆ? अदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -350,6 +409,11 @@ _इन्द्रने पूछा—_ वेणी धारण करन�
 He was truthful and had controlled his passions. Latterly, however, he began to cherish feelings of animosity towards the Brahmanas and touched clarified butter with soiled hands. Formerly, he was always engaged in the performance of sacrifices. At last, blinded by ignorance and afflicted by Time he began to boast before all persons, saying that his adorations towards me were ceaseless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रीयु हेळिदळु: “नानु सत्य, दान, व्रत, तपस्सु, पराक्रम मत्तु धर्मदल्लि नॆलॆसिरुत्तेनॆ. ईग बलियु ई ऎल्लदरिंदलू विमुखनागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्ये स्थितास्मि दाने च व्रते तपसि चैव हि।  
@@ -370,6 +434,11 @@ _लक्ष्मीने कहा—_ मैं सत्य, दान, �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इवनु सदा ब्रह्मण्यनागिद्दुकॊंडु सत्यवादियू जितेंद्रियनू आगिद्दनु. नंतर इवनिगॆ ब्राह्मणर मेलॆ असूयॆयुंटायितु. उच्चिष्ट कैयिंद तुप्पवन्नु मुट्टुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मण्योऽयं पुरा भूत्वा सत्यवादी जितेन्द्रियः।  
@@ -389,6 +458,11 @@ _लक्ष्मीने कहा—_ मैं सत्य, दान, �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलु यज्ञशीलनागिद्दनु. आदरॆ नंतर ई मूढात्मनु कालपीडितनागि “नन्न सलुवागिये यज्ञमाडिरि!” ऎंदु लोकगळिगॆ हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -419,6 +493,11 @@ Deserting him (for these faults) I shall henceforth, O Sakra, dwell in thee. Tho
 "Sakra said, 'O thou that dwellest amid lotuses, there is not a single person among gods, men, and all creatures, that can bear thee for ever.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासव! शक्र! अवनन्नु परित्यजिसि निन्नल्लि वासिसुत्तेनॆ. अप्रमत्ततॆ, तपस्सु मत्तु विक्रमदिंद नन्नन्नु धरिसबल्लॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपाकृता ततः शक्र त्वयि वत्स्यामि वासव।  
@@ -443,6 +522,11 @@ Deserting him (for these faults) I shall henceforth, O Sakra, dwell in thee. Tho
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “कमलवासिनिये! देवतॆगळल्लि, मनुष्यरल्लि अथवा सर्वभूतगळल्लि तानॊब्बने सदाकाल निन्नन्नु धरिसिकॊंडिरुव पुरुषनु यारू इल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -472,6 +556,11 @@ _इन्द्रने कहा—_ कमलालये! देवता�
 <details><summary>Ganguli</summary>
 
 "Sree said, 'Truly, O Purandara, there is none among gods, Gandharvas, Asuras, or Rakshasas, that can bear me for ever.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+श्रीयु हेळिदळु: “पुरंदर! देवतॆगळल्लागली, गंधर्वरल्लागली, असुररल्लागली, राक्षसरल्लागली तानॊब्बने नन्नन्नु चिरकाल धरिसिकॊळ्ळबहुदादवरु यारू इल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -504,6 +593,11 @@ _लक्ष्मीने कहा—_ पुरंदर! देवता, 
 "Sakra said, 'O auspicious lady, tell me how I should conduct myself so that thou mayst dwell in me always. I shall certainly obey thy behests. It behoveth thee to answer me truly.'
 
 "Sree said, 'O chief of the deities, I shall tell thee as to how I may be enabled to dwell in thee always.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “शुभे! नानु हेगिद्दरॆ नीनु नन्नल्लि नित्यवू नॆलॆसिरुवॆ ऎन्नुवुदन्नु हेळु. निन्न मातिनंतॆये नानु नडॆदुकॊळ्ळुत्तेनॆ. ननगॆ नीनु सत्यवन्नु हेळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -543,6 +637,11 @@ _इन्द्रने कहा—_ शुभे! तुम जिस प्
 Divide me into four parts according to the ordinance laid down in the Vedas.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रीयु हेळिदळु: “देवेंद्र! नित्यवू निन्नल्लि हेगॆ नानु निल्लबल्लॆ ऎन्नुवुदन्नु हेळुत्तेनॆ. केळु. वेददृष्ट विधियिंद नन्नन्नु नाल्कु भागगळन्नागि विंगडिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थास्यामि नित्यं देवेन्द्र यथा त्वयि निबोध तत्।  
@@ -567,6 +666,11 @@ _लक्ष्मीने कहा—_ देवेन्द्र! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “लक्ष्मि! शक्ति मत्तु बलगळिगनुगुणवागि नानु निन्नन्नु प्रतिष्ठापिसुत्तेनॆ. नीनु नन्नॊडनिरुववरॆगॆ नानु निन्नन्नु अतिक्रमिसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -594,6 +698,11 @@ _इन्द्रने कहा—_ लक्ष्मी! मैं शा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भूतभाविनी! मनुष्यरल्लि भूमियु निन्नन्नु धरिसुत्ताळॆ. अवळु निन्न ऒंदु कालु भागवन्नु हॊरलु समर्थळु ऎंदु नन्न अभिप्रायवु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +736,11 @@ _इन्द्रने कहा—_ लक्ष्मी! मैं शा�
 "Sree said, 'Here, I yield up a quarter of myself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रीयु हेळिदळु: “इदो! नन्न ई ऒंदु पादवन्नु भूमिय मेलॆ प्रतिष्ठापिसिद्देनॆ. शक्र! नन्न ऎरडनॆय पादवन्नु ऎल्लिडबेकॆंदु निश्चयमाडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष मे निहितः पादो योऽयं भूमौ प्रतिष्ठितः।  
@@ -655,6 +769,11 @@ _लक्ष्मीने कहा—_ इन्द्र! यह जो म
 <details><summary>Ganguli</summary>
 
 Let it be established on the earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “मनुष्यरल्लि जलवे द्रव्यरूपदल्लि सेवॆसल्लिसुत्तदॆ. निन्न ऒंदु कालुभागवु जलदल्लि प्रतिष्ठितगॊळ्ळलि. जलवु निन्नन्नु हॊरबल्लदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -693,6 +812,11 @@ Do thou, after this, make a proper disposition, O Sakra, for my second quarter.'
 "Sakra said, 'The Vedas, the sacrifices, and the deities are all established in Fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रीयु हेळिदळु: “इदो! नन्न ई ऒंदु पादवन्नु जलदल्लि प्रतिष्ठापिसिद्देनॆ. शक्र! नन्न मूरनॆय पादवन्नु ऎल्लिडबेकॆंदु निश्चयमाडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष मे निहितः पादो योऽयमप्सु प्रतिष्ठितः।  
@@ -723,6 +847,11 @@ _लक्ष्मीने कहा—_ इन्द्र! लो, मैं
 Fire will bear thy third quarter, when it is placed therein.'
 
 "Sree said, 'Here I yield up my third quarter which is to be placed in Fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “यारल्लि देवतॆगळू, यज्ञगळू मत्तु वेदगळु प्रतिष्ठितवागिवॆयो आ अग्नियु निन्न मूरनॆय कालुभागवन्नु चॆन्नागि धरिसिकॊळ्ळुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -761,6 +890,11 @@ Do thou, O Sakra, after this, assign a proper place for my last quarter.'
 "Sakra said, 'Listen to these words of mine. I have thus distributed thee among different creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रीयु हेळिदळु: “इदो! नन्न ई ऒंदु पादवन्नु अग्नियल्लि प्रतिष्ठापिसिद्देनॆ. शक्र! नन्न नाल्कनॆय पादवन्नु ऎल्लिडबेकॆंदु निश्चयमाडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष मे निहितः पादो योऽयमग्नौ प्रतिष्ठितः।  
@@ -791,6 +925,11 @@ _लक्ष्मीने कहा—_ इन्द्र! यह तीस�
 Those among creatures that will offend against thee shall be chastised by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “मनुष्यरल्लि ब्रह्मण्यरू सत्यवादिगळू आद संतरिद्दारॆ. आ अमल संतरु निन्नन्नु धरिसलु समर्थरागिद्दारॆ. अवरु निन्न ऒंदु पादवन्नु धरिसुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये वै सन्तो मनुष्येषु ब्रह्मण्याः सत्यवादिनः।  
@@ -815,6 +954,11 @@ _इन्द्र बोले—_ देवि! मनुष्योंम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्रीयु हेळिदळु: “इदो! नन्न ई ऒंदु पादवन्नु सत्पुरुषरल्लि प्रतिष्ठापिसिद्देनॆ. शक्र! हीगॆ भूतगळल्लि इरिसल्पट्ट नन्नन्नु नीनु रक्षिसु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -848,6 +992,11 @@ _लक्ष्मीने कहा—_ इन्द्र! यह मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “हीगॆ नानु निन्नन्नु विंगडिसि भूतगळल्लि इरिसिद्देनॆ. नन्न ई मातन्नु केळु. निन्नन्नु हिंसिसुववरन्नु नानु कॊल्लुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूतानामिह यो वै त्वां मया विनिहितां सतीम्।  
@@ -874,6 +1023,15 @@ _इन्द्रने कहा—_ देवि! मेरेद्वा�
 The chief of the Daityas, viz., Vali, thus deserted by Sree, then said these words.'
 
 "Vali said, 'At present the Sun shines as much in the east as in the west, and as much in the north as in the south.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हीगॆ श्रीयिंद त्यक्तनाद दैत्यर राज बलियु हेळिदनु: “सूर्यनु ऎल्लियवरॆगॆ पूर्वदिक्किनल्लि प्रकाशमाननागिरुत्तानो अंदिनवरॆगू अवनु दक्षिण, उत्तर, मत्तु पश्चिम दिक्कुगळन्नू बॆळगुत्तिरुत्तानॆ. सूर्यनु यावाग मध्याह्नदल्लिये इद्दु अस्तंगतनागुवुदिल्लवो आग पुनः देवासुरर युद्धवागुत्तदॆ. आग नानु निन्नन्नु गॆल्लुत्तेनॆ.[^bmr_12_218_218_3] [^bmr_12_218_218_2]
+
+[^bmr_12_218_218_3]: ईग वैवस्वत मन्वंतरवु नडॆयुत्तिदॆ. इदर नंतरद सावर्णिक मन्वंतरदल्लि बलिये इंद्रनागुवनॆंदू अदन्नु सूचिसिये बलियु ई मातन्नु हेळिरुवनॆंदु व्याख्यानकारर अभिप्रायवु (भारत दर्शन). वैवस्वत मन्वंतरवन्नु ऎंटु भागगळल्लि विंगडिसि ऎंटने भागवु कळॆयुत्ता बरुवाग पूर्वादि नाल्कू दिक्कुगळल्लिरुव इंद्र, यम, वरुण मत्तु कुबेरर नाल्कू पुरिगळु नष्टवागुत्तवॆ. आ समयदल्लि केवल ब्रह्मलोकदल्लि स्थितनागि सूर्यनु कॆळगिन संपूर्ण लोकगळन्नु प्रकाशिसुत्तानॆ. आ समयदल्लि सावर्णिक मन्वंतरद आरंभवागुत्तदॆ मत्तु आग राजा बलियु इंद्रनागुत्तानॆ. (नीलकंठी, गीता प्रॆस्).
+
+[^bmr_12_218_218_2]: नास्तमेति (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -939,6 +1097,11 @@ When the Sun, withdrawing himself from all sides, will shine fixedly upon only t
 "Sakra said, 'Brahman hath commanded me saying that I should never kill thee. It is for this reason, O Vali, that I do not hurl my thunderbolt upon thy head. Go whithersoever thou wishest, O chief of the Daityas!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शतक्रतो! यावाग सूर्यनु ऒंदे स्थानदल्लिद्दुकॊंडु ऎल्ल लोकगळन्नू बॆळगुत्तानो आग नडॆयुव देवासुर युद्धदल्लि नानु निन्नन्नु गॆल्लुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वलोकान्‌ यदाऽऽदित्य एकस्थस्तापयिष्यति ।  
@@ -965,6 +1128,11 @@ When the Sun, withdrawing himself from all sides, will shine fixedly upon only t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “बले! निन्नन्नु नानु कॊल्लकूडदॆंदु ब्रह्मनु ननगॆ आज्ञॆयित्तिद्दानॆ. आदुदरिंद निन्न तलॆय मेलॆ वज्रवन्नु प्रहरिसुत्तिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -998,6 +1166,11 @@ _इन्द्रने कहा—_ बले! ब्रह्माजी�
 O great Asura, peace to thee! No time will come when the Sun will shine from only the meridian.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दैत्येंद्र! महासुर! इष्टवादल्लिगॆ होगु. निनगॆ मंगळवागलि. आदित्यनु ऎंदू मध्यदल्लि स्थितनागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथेष्टं गच्छ दैत्येन्द्र स्वस्ति तेऽस्तु महासुर।  
@@ -1024,6 +1197,11 @@ O great Asura, peace to thee! No time will come when the Sun will shine from onl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆये स्वयंभुवु अवनिगॆ मर्यादॆयन्नु स्थापिसिद्दानॆ. अदे सत्यमर्यादॆय अनुसार सूर्यनु संपूर्ण लोकगळिगॆ तापवन्नु नीडुत्ता निरंतर परिभ्रमिसुत्तिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थापितो ह्यस्य समयः पूर्वमेव स्वयम्भुवा।  
@@ -1047,6 +1225,11 @@ O great Asura, peace to thee! No time will come when the Sun will shine from onl
 <details><summary>Ganguli</summary>
 
 The Self-born (Brahman) hath before this ordained the laws that regulate the Sun's motions. Giving light and heat to all creatures, he goes on ceaselessly. For six months he travels in a northward course and then for the other six in a southward course. The sun travels by these courses (one after another), creating winter and summer for all creatures.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ आरु मासगळ उत्तर मत्तु दक्षिण मार्गगळिवॆ. इदरिंदले रवियु संपूर्ण जगत्तिनल्लि छळि मत्तु बेसगॆ कालगळन्नु सृष्टिसुत्तानॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1079,6 +1262,11 @@ The Self-born (Brahman) hath before this ordained the laws that regulate the Sun
 "Bhishma continued, 'Thus addressed by Indra, O Bharata, Vali, the chief of the Daityas, proceeded towards the south. Purandara proceeded towards the north. The thousand-eyed Indra, after having listened to this speech of Vali which was characterised by an entire absence of pride, then ascended the skies.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भारत! इंद्रनु हीगॆ हेळलु दैत्येंद्र बलियु दक्षिणाभिमुखनागि होदनु. पुरंदरनु उत्तर दिक्किनल्लि होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु दैत्येन्द्रो बलिरिन्द्रेण भारत।  
@@ -1099,6 +1287,11 @@ _भीष्मजी कहते हैं—_ भारत! इन्द्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनहंकारवन्नु सूचिसुव बलिय ई गीतॆयन्नु केळि सहस्राक्षनु आकाशवन्नेरिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येतद् बलिना गीतमनहंकारसंज्ञितम् ।  
@@ -1108,6 +1301,11 @@ _भीष्मजी कहते हैं—_ भारत! इन्द्�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजा बलिका वह पूर्वोक्त अनहंकारसंज्ञक वाक्य सुनकर सहस्रनेत्रधारी इन्द्र पुनः आकाशको ही उड़ चले॥३८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि श्रीसन्निधान ऎन्नुव इन्नूराहदिनॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

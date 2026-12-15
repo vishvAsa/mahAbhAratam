@@ -14,6 +14,11 @@ title_full = "128 सोमकको सौ पुत्रोंकी प्�
 
 सोमकको सौ पुत्रोंकी प्राप्ति तथा सोमक और पुरोहितका समानरूपसे नरक और पुण्यलोकोंका उपभोग करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तायंदिरु चीरि प्रतिभटिसिदरू याजकनु जंतुवन्नु बलात्कारवागि यज्ञक्कॆ आहुतियन्नागित्तुदु; होमधूमवन्नु सेविसि गर्भिणियराद राजपत्नियरल्लि ऒंदु नूरु मक्कळु जनिसुवुदु; जंतुवु हिरियवनागि चिह्नॆयॊंदिगॆ अवनदे तायियल्लि पुनः जनिसिदुदु (1-9). राज सोमकनु मरण हॊंदिदाग तन्न पुरोहितनु नरकदल्लि नरळुत्तिरुवुदन्नु नोडि, अवनिगॆ कॊडुव शिक्षॆयन्नु तनगॆ कॊडबेकॆंदु धर्मराजनिगॆ केळिदुदु (10-12). ऒब्बनु माडिदुदर फलवन्नु इन्नॊब्बनु अनुभविसलिक्कागुवुदिल्लवॆंदु धर्मनु हेळलु सोमकनु तन्न पुरोहितनॊंदिगॆ तानू इद्दुकॊंडु नरकवन्नु अनुभविसि नंतर सद्गतियन्नु पडॆदुदु (13-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "128 सोमकको सौ पुत्रोंकी प्�
 <details><summary>Ganguli</summary>
 
 "Somaka said, 'O Brahmana! whatever is to be performed--do precisely as it may be necessary. As I am desirous of having a number of sons, I shall do all that may be prescribed by thee."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सोमकनु हेळिदनु: “ब्रह्मन्! याव्यावाग एनेनन्नु माडबेको हागॆये माडु. मक्कळन्नु पडॆयुव आसॆयिंद नीनु हेळिदुदॆल्लवन्नू माडुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +87,17 @@ _सोमकने कहा—_ ब्रह्मन्! जो-जो का
 "Lomasa said, "Then the priest officiated in the sacrifice in which Jantu was offered as the victim. But the mothers is in pity forcibly snatched the son and took him away. And they cried, 'We are undone!' And they were smitten with torturing grief and they caught hold of Jantu by his right hand, and wept in a piteous way. But the officiating priest held the boy by the right hand and pulled him. And like female ospreys they screamed in agony! but the priest dragged the son killed him and made a burnt offering of his fat in the proper form. And, O delight of the race of Kuru!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “अनंतर अवनु सोमकनिगागि जंतुवन्नु आहुतियन्नागित्तनु. आदरॆ कृपान्वित तायंदिरु आ बालकनन्नु बलात्कारवागि ऎळॆदिट्टुकॊंडरु.
+
+“अय्यो नावु नाशगॊंडॆवु!” ऎंदु तीव्र शोकसमान्वितरागि आ तायंदिरु अवन बलगैयन्नु हिडिदु ऎळॆदरु. आदरॆ याजकनु अवन ऎडगैयन्नु हिडिदु हिंदक्कॆ ऎळॆदुकॊंडनु.
+
+चीराडुत्तिरुव आर्तरिंद आ मगननन्नु ऎळॆदु विधिवत्तागि अवनन्नु अग्नियल्लि आहुतियन्नागित्तनु.
+
+कुरुनंदन! अवन देहवन्नु आहुतियन्नागि कॊडुत्तिरुवाग आर्त तायंदिरु आ हॊगॆयन्नु सेविसि तक्षणवे भुविय मेलॆ उरुळि बिद्दरु. अनंतर राजन पत्नियरॆल्लरू गर्भवतियरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स याजयामास सोमकं तेन जन्तुना।  
@@ -117,6 +138,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 While the fat was being made an offering of the agonised mothers smelt its smell, and of a sudden fell to the ground (and swooned away.) And then all those lovely women became with child, and O lord of men! O scion of Bharata's race!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! विशांपते! हत्तु तिंगळिन नंतर सोमकनिगॆ अवरॆल्लरल्लि संपूर्णवागि ऒंदु नूरु मक्कळु जनिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दशसु मासेषु सोमकस्य विशाम्पते।  
@@ -142,6 +168,11 @@ While the fat was being made an offering of the agonised mothers smelt its smell
 When ten months had passed a full century of sons was born to Somaka begotten on all those women. And, O monarch of the earth! Jantu became the eldest and was born of his former mother and he became the most beloved to the women,--not so were their own sons. And on his back there was that mark of gold and of that century of sons, he was also superior in merit. Then that family priest of Somaka departed this life as also Somaka after a certain time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अदे तायियल्लि जंतुवु हिरियवनागि जनिसिदनु. मत्तु अवरॆल्लरू तम्मदे मक्कळिगिंत अधिकवागि अवनन्नु प्रीतिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जन्तुर्ज्येष्ठः समभवज्जनित्र्यामेव पार्थिव ।  
@@ -161,6 +192,11 @@ When ten months had passed a full century of sons was born to Somaka begotten on
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन ऎडभागदल्लि बंगारद चिह्नॆयित्तु. गुणगळिंद समायुक्तनागि अवनु नूरु मक्कळल्लि अग्रनॆनिसिकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +230,13 @@ When ten months had passed a full century of sons was born to Somaka begotten on
 Now he beheld that the priest was being grilled in a terrible hell.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर सोमकन गुरुवु परम लोकवन्नु सेरिदनु. कालकळॆदंतॆ सोमकनू कूड परम गतियन्नु हॊंदिदनु.
+
+अल्लि अवनु घोर नरकदल्लि सुडुत्तिरुवुदन्नु कंडनु. आग नीनु एकॆ नरकदल्लि सुडुत्तिद्दीयॆ ऎंदु आ द्विजनन्नु केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स लोकमगमत् सोमकस्य गुरुः परम्।  
@@ -224,6 +267,13 @@ Now he beheld that the priest was being grilled in a terrible hell.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अग्नियल्लि चॆन्नागि सुडुत्तिरुव अवन गुरुवु हेळिदनु: “राजन्! निनगोस्कर नानु आ यज्ञवन्नु नडॆसिदॆ. आ कर्मद फलवे इदु!”
+
+इदन्नु केळिद आ राजर्षियु धर्मराजनिगॆ हेळिदनु: “नन्न याजकनन्नु बिडुगडॆमाडु. नानु अवन जागक्कॆ होगुत्तेनॆ. ननगागि माडिद कार्यदिंदले आ महाभागनु नरकाग्नियल्लि सुडुत्तिद्दानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +317,11 @@ Now he beheld that the priest was being grilled in a terrible hell.
 And thereupon he questioned him, 'Why art thou, O Brahmana! being grilled in this hell?" Then the family priest exceedingly scorched with fire, spake to him saying, 'This is the outcome of my having officiated in that sacrifice of thine.' O king, hearing this, the saintly king thus spake to the god who meteth out punishments to departed souls, 'I shall enter here. Set free my officiating priest; this reversed man is being grilled by hell-fire on my account only.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मनु हेळिदनु: “राजन्! ऒब्बनु माडिदुदर फलवन्नु इन्नॊब्बनु ऎंदू अनुभविसुवुदिल्ल. दानिगळल्लि श्रेष्ठ! नीनु नोडुत्तिरुवुदु निन्न फलगळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नान्यः कर्तुः फलं राजन्नुपभुङ्‌क्ते कदाचन।  
@@ -305,6 +360,11 @@ _धर्मने कहा—_ राजन्! कर्ताके सि�
 <details><summary>Ganguli</summary>
 
 "Dharmaraja thereat answered thus, 'One cannot enjoy or suffer for another person's acts. O best of speakers! these are the fruits of thy acts; see it here.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सोमकनु हेळिदनु: “ई ब्रह्मवादिनियिल्लदे नानु लोकद पुण्यगळन्नु बयसुवुदिल्ल. धर्मराज! इवनॊट्टिगॆ वासिसलु - सुरालयविरलि अथवा नरकदल्लिरलि – बयसुत्तेनॆ. इवन कर्मवू नन्न कर्मवू ऒंदे. देव! पुण्यवागिरलि अपुण्यवागिरलि नाविब्बरु ऒंदे फलवन्नु हंचिकॊळ्ळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -348,6 +408,11 @@ _सोमक बोले—_ धर्मराज! मैं अपने व
 "Somaka said, 'Without this Brahmana here, I desire not go to the blessed regions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मनु हेळिदनु: “राजन्! अदन्ने नीनु बयसुवॆयादरॆ अवनॊंदिगॆ अवन फलवन्नु अष्टे काल अनुभविसु. अनंतर सद्गतियन्नु हॊंदुत्तीयॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्येवमीप्सितं राजन् भुङ्‌क्ष्वास्य सहितः फलम्।  
@@ -378,6 +443,11 @@ _धर्मराज बोले—_ राजन्! यदि तुम्�
 My desire is to dwell in company with this very man, either in the abode of the gods, or in hell, for, O Dharmaraja! my deed is identical with what hath been done by him and the fruit of our virtuous or evil deed must be the same for both of us.'
 
 "Dharmaraja said, 'O king! If this is thy wish, then taste with him the fruit of that act, for the same period that he must do.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “आ राजीवलोचन राजनु हागॆये ऎल्लवन्नू माडिदनु मत्तु गुरुप्रियनाद अवनु आ विप्र गुरुविनॊंदिगॆ पुनः तन्न कर्मगळिंद गॆद्दिद्द शुभ लोकगळन्नु पडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -430,6 +500,11 @@ After that thou shall go to the blessed regions.'
 "Lomasa said, The lotus-eyed king did all that exactly in the way prescribed to him. And when his sins were worked off, he was set free together with the priest. O king! Fond of the priest as he was, he won all those blessings to which he had entitled himself by his meritorious acts and shared everything with the family priest. This is his hermitage which looketh lovely before our eyes. Any one would attain the blessed regions, if he should spend six nights here controlling his passions. O king of kings!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नमगॆ तोरुत्तिरुव इदे अवन पुण्याश्रम. इल्लि आरु रात्रिगळन्नु कळॆदवनु ऒळ्ळॆय गतियन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष तस्याश्रमः पुण्यो य एषोऽग्रे विराजते।  
@@ -460,6 +535,11 @@ After that thou shall go to the blessed regions.'
 O leader of the tribe of Kurus! Here, free from excitement and self-controlled, we must spend six nights. Be thou ready therefor.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरूद्वह! राजेंद्र! इल्लि नावू कूड चिंतॆयिल्लदे नियतात्मरागि आरु रात्रिगळन्नु कळॆयोण! अणियागु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नपि राजेन्द्र वत्स्यामो विगतज्वराः।  
@@ -469,6 +549,11 @@ O leader of the tribe of Kurus! Here, free from excitement and self-controlled, 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कुरुश्रेष्ठ! हम सब लोग इस आश्रममें छः राततक मन और इन्द्रियोंपर संयम रखते हुए निश्चिन्त होकर निवास करेंगे। तुम इसके लिये तैयार हो जाओ॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि जंतूपख्यानदल्लि नूराइप्पत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

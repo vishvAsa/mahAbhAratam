@@ -14,6 +14,11 @@ title_full = "307 सूर्यद्वारा कुन्तीके उ
 
 सूर्यद्वारा कुन्तीके उदरमें गर्भस्थापन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुंतियन्नु सेरि अवळिगॆ गर्भवन्नित्तु सूर्यनु अंतर्धाननादुदु (1-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "307 सूर्यद्वारा कुन्तीके उ
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Although that noble girl addressed him in various sweet words, yet she was unable to dissuade that deity of a thousand rays. And when she failed to dissuade the dispeller of darkness, at last from fear of a curse, she reflected, O king, for a long time!--'How may my innocent father, and that Brahmana also, escape the angry Surya's curse for my sake?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आ मनस्विनि कन्यॆयादरो बहुविधवागि मधुर वचनगळिंद मातनाडिदरू सहस्रांशुवन्नु हिंदॆ कळुहिसलु शक्यळागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवनन्नु हिंदॆ कळुहिसलु अशक्यळाद बालकियु शापदिंद भीतळागि बहळ समयद नंतर ऒंदु उपायवन्नु कंडुकॊंडळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -89,6 +104,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Although energy and asceticism are capable of destroying sins, yet even honest persons, if they be of unripe age, should not foolishly court them. By foolishly acting in that way I have today been placed in a frightful situation. Indeed, I have been placed entirely within the grasp of this deity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नन्न कारणदिंद विभावसुविन कोपदिंद अनागस तंदॆ मत्तु आ ब्राह्मणरु शापहॊंददंतॆ तडॆयलु एनु माडलि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनागसः पितुः शापो ब्राह्मणस्य तथैव च।  
@@ -114,6 +134,11 @@ Although energy and asceticism are capable of destroying sins, yet even honest p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बालॆयागिद्दरू, सत्पुरुषर तेजस्सु-तपस्सुगळु बहिरंगवागिद्दरू मोहदिंद अवुगळन्नु मुट्टलु होगबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -143,6 +168,11 @@ Although energy and asceticism are capable of destroying sins, yet even honest p
 <details><summary>Ganguli</summary>
 
 Ye how can I do what is sinful by taking it on myself to surrender my person to him?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु नन्न कैयन्नु अवनु गट्टियागि हिडिदुकॊंडिद्दुदरिंद नानु तुंबा भयभीतळागिद्देनॆ. नन्नन्नु नाने कॊट्टु हेगॆ ई अकार्यवन्नु माडलि?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -181,6 +211,13 @@ Ye how can I do what is sinful by taking it on myself to surrender my person to 
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, afflicted with fear of a curse, and thinking much within herself, an utter stupefaction of the senses came upon her. And she was so confounded that she could not settle what to do.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शापक्कॆ तुंबा हॆदरि बहळ चिंतिसुत्तिद्द अवळु मोहदिंद देहवु नडुगुत्तिरलु पुनः पुनः मुगुळ्नगुत्तिद्दळु.
+
+राजसत्तम! विशांपते! अवळु बंधुगळिगॆ हॆदरि देवनिगॆ नाचि, विह्वलळागि शापक्कॆ हॆदरि ई मातुगळन्नु हेळिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -229,6 +266,11 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 Afraid, on the one hand, O king, of the reproach of friends if she obeyed the deity, and, on the other, of his curse if she disobeyed him, the damsel at last, O foremost of kings, said these words unto that god, in accents tremulous with bashfulness, 'O god, as my father and mother and friends are still living, this violation of duty on my part should not take place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंतियु हेळिदळु: “देव! नन्न तंदॆयू तायियू मत्तु इतर बांधवरू जीविसिद्दारॆ. अवरु जीविसिरुवाग ई विधिलोपवु आगकूडदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिता मे ध्रियते देव माता चान्ये च बान्धवाः।  
@@ -253,6 +295,11 @@ _कुन्तीने कहा—_ देव! मेरे पिता, �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देव! ऒंदुवेळॆ नन्न मत्तु निन्न संगमवु विधिवर्जितवागिद्दरॆ नन्न कारणदिंद लोकदल्लि ई कुलद कीर्तियु नाशवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -284,6 +331,11 @@ _कुन्तीने कहा—_ देव! मेरे पिता, �
 If; O god, I commit this unlawful act with thee, the reputation of this race shall be sacrificed in this world on my account.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा तपस्विगळल्लि श्रेष्ठने! इदु धर्मवॆंदे नीनु तिळिदरॆ नन्न बंधुगळिंद कॊडल्पडदे निनगिष्टवादुदन्नु माडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा धर्ममेतं त्वं मन्यसे तपतां वर।  
@@ -307,6 +359,11 @@ If; O god, I commit this unlawful act with thee, the reputation of this race sha
 <details><summary>Ganguli</summary>
 
 If thou, however, O thou foremost of those that impart heat, deem this to be a meritorious act, I shall then fulfil thy desire even though my relatives may not have bestowed me on thee! May I remain chaste after having surrendered my person to thee! Surely, the virtue, the reputation, the fame, and the life of every creature are established in thee!' Hearing these words of hers, Surya replied, 'O thou of sweet smiles, neither thy father, nor thy mother, nor any other superior of thine, is competent to give thee away!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्दर्ष! नानु निनगॆ नन्नन्नु कॊट्टुकॊंडरू सतियागिये इरुत्तेनॆ. याकॆंदरॆ निन्नल्लि देहिगळ धर्म, यशस्सु, कीर्ति मत्तु आयस्सुगळु इवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -339,6 +396,11 @@ If thou, however, O thou foremost of those that impart heat, deem this to be a m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यनु हेळिदनु: “शुचिस्मिते! निन्न तंदॆयागली तायियागली मत्तु हिरियरागली शक्यरिल्ल. वरारोहे! निनगॆ मंगळवागलि! नन्न मातन्नु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -377,6 +439,11 @@ _भगवान् सूर्यने कहा—_ शुचिस्मि
 May good betide thee, O beauteous damsel! Do thou listen to my words!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भामिनि! सुश्रोणी! वरवर्णिनी! ऎल्ल कामगळॆंब अर्थवुळ्ळ कने ऎंब धातुविनिंद बंदिद्दुदक्कॆ कन्यॆयन्नु स्वतंत्रळॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वान् कामयते यस्मात् कमेर्धातोश्च भाविनि।  
@@ -405,6 +472,11 @@ May good betide thee, O beauteous damsel! Do thou listen to my words!
 <details><summary>Ganguli</summary>
 
 It is because a virgin desireth the company of every one, that she hath received the appellation of Kanya, from the root kama meaning to desire. Therefore, O thou of excellent hips and the fairest complexion, a virgin is, by nature, free in this world. Thou shalt not, O lady, by any means, be guilty of any sin by complying with my request. And how can I, who am desirous of the welfare of all creatures, commit an unrighteous act? That all men and women should be bound by no restraints, is the law of nature. The opposite condition is the perversion of the natural state. Thou shalt remain a virgin after having gratified me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भामिनि! इदरल्लि निन्निंद यावुदे अधर्मवु नडॆयुवुदिल्ल. लोककामदिंद नडॆयुव नानु अधर्मवन्नु हेगॆ माडियेनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -437,6 +509,11 @@ It is because a virgin desireth the company of every one, that she hath received
 And thy son shall also be mighty-armed and illustrious.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वरवर्णिनी! ऎल्ल स्त्रीयरू नररू अनावृतरु. लोकगळ स्वभाववे इदु. बेरॆ रीतियल्लिल्ल ऎंदु स्मृतिगळु हेळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनावृताः स्त्रियः सर्वा नराश्च वरवर्णिनि।  
@@ -461,6 +538,11 @@ And thy son shall also be mighty-armed and illustrious.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्नॊडनॆ कूडि पुनः कन्यॆयागुत्तीयॆ. निन्न मगनु महाबाहुवू महायशस्वियू आगुत्तानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -492,6 +574,11 @@ And thy son shall also be mighty-armed and illustrious.'
 Thereupon Kunti said, 'If, O dispeller of darkness, I obtain a son from thee, may he be furnished with a coat of mail and ear-rings, and may he be mighty-armed and endued with great strength!' Hearing these words of hers, Surya answered, 'O gentle maiden, thy son shall be mighty-armed and decked with ear-rings and a celestial coat of mail. And both his ear-rings and coat of mail will be made of Amrita, and his coat will also be invulnerable.' Kunti then said, 'If the excellent mail and ear-rings of the son thou wilt beget on me, be, indeed, made of Amrita, then, O god, O worshipful deity, let thy purpose be fulfilled! May he be powerful, strong, energetic, and handsome, even like thee, and may he also be endued with virtue!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंतियु हेळिदळु: “सर्वकत्तलॆयन्नू कळॆयुववने! निन्निंद पडॆद नन्न पुत्रनु कुंडलियागिद्दु, कवचियागिद्दु, शूरनू, महाबाहुवू, महाबलनू आगलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि पुत्रो मम भवेत् त्वत्तः सर्वतमोनुद।  
@@ -516,6 +603,11 @@ _कुन्ती बोली—_ समस्त अन्धकारको
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यनु हेळिदनु: “भद्रे! अवनु महाबाहुवू, मत्तु धरिसिद कुंडल दिव्यकवचगळॆरडू अमृत मयवागिरुत्तवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -548,6 +640,13 @@ _सूर्यने कहा—_ भद्रे! तुम्हारा �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुंतियु हेळिदळु: “नन्न पुत्रन उत्तम कुंडल कवचगळु अमृतमयवागिरुत्तवॆयॆंदादरॆ अवनन्नु नन्नल्लि हुट्टिसु.
+
+देव! भगवन्! नीनु हेळिदंतॆ निन्नॊडनॆ नन्न संगमवागलि. अवनु वीर्यदल्लि, रूपदल्लि, सत्वदल्लि, तेजस्सिनल्लि निन्न हागॆये आगलि. धर्मयुक्तनागिरलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -590,6 +689,11 @@ _कुन्ती बोली—_ प्रभो! आप मेरे गर
 Surya then said, 'O princess, O excellent damsel, these ear-rings had been given to me by Aditi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूर्यनु हेळिदनु: “राणि! मत्तकाशिनी! भीरु! अदितियु ननगॆ कॊट्टिद्द कुंडलगळन्नू अनुत्तम कवचवन्नू अवनिगॆ नीडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदित्या कुण्डले राज्ञि दत्ते मे मत्तकाशिनि।  
@@ -618,6 +722,11 @@ _सूर्यदेवने कहा—_ यौवनके मदसे �
 <details><summary>Ganguli</summary>
 
 O timid lady, I will bestow them, as also this excellent mail, on thy son!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथॆयु हेळिदळु: “परम भगवन्! देव! गोपते! नीनु हेळिदंथ पुत्रनागुत्तानॆंदरॆ नानु निन्नॊडनॆ कूडुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -652,6 +761,11 @@ Kunti then said, 'Very well, O worshipful one! If my son, O lord of light, becom
 Vaisampayana continued, "Hearing these words of hers Surya said, 'So be it!' And that ranger of the skies, that enemy of Swarbhanu, with soul absorbed in Yoga, entered into Kunti, and touched her on the navel.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हागॆये आगलॆंदु हेळि आ विहंगमनु कुंतियन्नु प्रवेशिसिदनु. आ स्वर्भानुशत्रु योगात्मनु अवळ हॊक्कळन्नु मुट्टिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्युक्त्वा तु तां कुन्तीमाविवेश विहङ्गमः।  
@@ -675,6 +789,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 At this, that damsel, on account of Surya's energy, became stupefied. And that reverend lady then fell down on her bed, deprived of her senses. Surya then addressed her, saying, 'I will now depart, O thou of graceful hips!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ देवि कन्यॆयु सूर्यन तेजस्सिनिंद विह्वलळागि मूढचेतनळागि हासिगॆय मेलॆ बिद्दळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -707,6 +826,11 @@ At this, that damsel, on account of Surya's energy, became stupefied. And that r
 Thou shalt bring forth a son who will become the foremost of all wielders of weapons. At the same time thou shalt remain a virgin.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूर्यनु हेळिदनु: “सुश्रोणी! मुगिसुत्तिद्देनॆ. निनगॆ पुत्रनु जनिसुत्तानॆ. कन्ये! शस्त्रभृतरॆल्लरल्लि श्रेष्ठनागुत्तानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साधयिष्यामि सुश्रोणि पुत्रं वै जनयिष्यसि।  
@@ -730,6 +854,11 @@ _सूर्यने कहा—_ सुन्दरी! मैं ऐसी 
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, "Then, O foremost of kings, as the highly effulgent Surya was about to depart, that girl bashfully said unto him, 'So be it!' And it was thus that the daughter of king Kuntibhoja, importuned by Surya, had after soliciting a son from him, fallen down stupefied on that excellent bed, like a broken creeper. And it was thus that deity of fierce rays, stupefying her, entered into her by virtue of Yoga power, and placed his own self within her womb. The deity, however, did not sully her by deflowering her in the flesh. And after Surya had gone away, that girl regained her consciousness."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग नाचिकॆयिंद आ बालकियु हागॆये आगलॆंदु सूर्यनिगॆ हेळिदळु. राजेंद्र! अनंतर भूरिवर्चस सूर्यनु मुंदुवरॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -771,6 +900,11 @@ Vaisampayana continued, "Then, O foremost of kings, as the highly effulgent Sury
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति भरवसॆयन्नु पडॆद कुंतिराजन मगळु विवस्वतनन्नु याचिसुवुदरल्लि लज्जितळागि, मोहाविष्टळागि, तुंडरिसिद लतॆयंतॆ आ पुण्य शयनदल्लि बिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति स्मोक्ता कुन्तिराजात्मजा सा  
@@ -795,6 +929,11 @@ _वैशम्पायनजी कहते हैं—_ ऐसा कह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तिग्मांशुवु तेजस्सिनिंद अवळन्नु मोहिसुत्ता योगदिंद अवळन्नु प्रवेशिसि गर्भिणियन्नागि माडिदनु. आदरॆ आ भानुवु अवळन्नु दूषिसलिल्ल. मत्तु आ बालकियु पुनः तन्न संज्ञॆगळन्नु पडॆदळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिग्मांशुस्तां तेजसा मोहयित्वा  
@@ -806,6 +945,11 @@ _वैशम्पायनजी कहते हैं—_ ऐसा कह�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तत्पश्चात् सूर्यदेवने उसे अपने तेजसे मोहित कर दिया और योगशक्तिके द्वारा उसके भीतर प्रवेश करके अपना तेजोमय वीर्य स्थापित कर दिया। उन्होंने कुन्तीको दूषित नहीं किया—उसका कन्याभाव अछूता ही रहा। तदनन्तर वह राजकन्या फिर सचेत हो गयी॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि कुंडलाहरण पर्वदल्लि सूर्यकुंतीसमागमदल्लि इन्नूरातॊंभत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

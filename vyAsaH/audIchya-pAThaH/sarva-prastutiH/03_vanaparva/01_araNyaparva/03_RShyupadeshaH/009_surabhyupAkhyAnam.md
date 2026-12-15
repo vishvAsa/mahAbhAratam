@@ -18,6 +18,11 @@ title_full = "009 व्यासजीके द्वारा सुरभि
 
 व्यासजीके द्वारा सुरभि और इन्द्रके उपाख्यानका वर्णन तथा उनका पाण्डवोंके प्रति दया दिखलाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तानु दुर्योधननन्नु परित्यजिसलु शक्तनिल्लवॆंदु हेळिद धृतराष्ट्रनिगॆ व्यासनु पुत्रवात्सल्यद कुरितु इंद्र मत्तु सुरभियर नडुवॆ नडॆद संवादवन्नु उदाहरिसुवुदु (1-18). “निन्न मक्कळल्लि ऎल्लरू समनागिद्दरू दीनर मेलॆ अधिक कृपॆयिरलि” ऎंदू, दुर्योधननु पांडवरॊंदिगॆ संधिमाडिकॊळ्ळलॆंदू व्यासनु धृतराष्ट्रनिगॆ सलहॆ नीडुवुदु (19-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "009 व्यासजीके द्वारा सुरभि
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, 'O holy one, I did not like this business of gambling, but, O Muni, I think, I was made to consent to it drawn by fate!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “भगवन्! ई द्यूतद मातु ननगू इष्टवागलिल्ल. मुने! आदरॆ विधियु नन्नन्नू मीरि नन्निंद इदु नडॆयुव हागॆ माडितु ऎंदु ननगन्निसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _धृतराष्ट्रने कहा—_ भगवन्! यह ज�
 Neither Bhishma, nor Drona, nor Vidura, nor Gandhari liked this game at dice. No doubt, it was begot of folly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदु भीष्मनिगू, द्रोण मत्तु विदुररिगू इष्टवागिरलिल्ल. गांधारियू इदन्नु बयसिरलिल्ल. आदरू मोहदिंद द्यूतवु नडॆदुहोयितु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतद् रोचयते भीष्मो न द्रोणो विदुरो न च।  
@@ -91,6 +106,11 @@ Neither Bhishma, nor Drona, nor Vidura, nor Gandhari liked this game at dice. No
 <details><summary>Ganguli</summary>
 
 And, O thou who delightest in the observance of vows, O illustrious one, knowing everything yet influenced by paternal affection, I am unable to cast off my senseless son, Duryodhana!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन्! यतव्रत! तिळिदिद्दरू कूड पुत्रस्नेहदिंदागि नानु आ अचेतन दुर्योधननन्नु परित्यजिसलु शक्तनागिल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -123,6 +143,11 @@ And, O thou who delightest in the observance of vows, O illustrious one, knowing
 "Vyasa said, 'O king, O son of Vichitravirya, what thou sayest is true!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “नृपते वैचित्रवीर्य! नीनु हेळुत्तिरुवुदु सत्य. मगने श्रेष्ठ. मगनन्नु मीरि इन्नॊंदिल्ल ऎन्नुवुदन्नु नानू कूड धृढवागि तिळिदुकॊंडिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैचित्रवीर्य नृपते सत्यमाह यथा भवान्।  
@@ -153,6 +178,11 @@ _व्यासजी बोले—_ राजन्! विचित्र�
 We know it well that a son is the best of all things and that there is nothing that is so good as a son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनू कूड, ऎष्टे बॆलॆबाळुवंथहदागिद्दरू मगनिंत श्रेष्ठवाद संपत्तु बेरॊंदिल्ल ऎन्नुव सत्यवन्नु सुरभिय कण्णीरिनिंद कंडुकॊंडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रोऽप्यश्रुनिपातेन सुरभ्या प्रतिबोधितः ।  
@@ -181,6 +211,11 @@ We know it well that a son is the best of all things and that there is nothing t
 <details><summary>Ganguli</summary>
 
 Instructed by the tears of Suravi, Indra came to know that the son surpasseth in worth other valuable possessions. O monarch, I will, in this connection, relate to thee that excellent and best of stories, the conversation between Indra and Suravi. In days of yore, Suravi, the mother of cows was once weeping in the celestial regions. O child, Indra took compassion upon her, and asked her, saying, 'O auspicious one! why dost thou weep? Is everything well with the celestials? Hath any misfortune, ever so little, befallen the world of men or serpents?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! इदक्कॆ संबंधिसिद सुरभि मत्तु इंद्रर नडुवॆ नडॆद संवादद ऒंदु उत्तम महदाख्यानवन्नु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -219,6 +254,11 @@ Instructed by the tears of Suravi, Indra came to know that the son surpasseth in
 Suravi replied, 'No evil hath befallen thee that I perceive.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! मगू! हिंदॆ गोवुगळ मातॆ सुरभियु स्वर्गक्कॆ होगि तुंबा रोदिसिदळु. अदन्नु नोडिद इंद्रनिगॆ अनुकंपवुंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिविष्टपगता राजन् सुरभी प्रारुदत् किल।  
@@ -248,6 +288,11 @@ Suravi replied, 'No evil hath befallen thee that I perceive.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “शुभे! याव कारणक्कागि नीनु ई रीति रोदिसुत्तिरुवॆ? दिवौकसरु, मनुष्यरु मत्तु गोवुगळु क्षेमदिंदिद्दारॆ तानॆ? इदु सण्ण विषयवागिरलिक्किल्ल!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -284,6 +329,11 @@ _इन्द्रने पूछा—_ शुभे! तुम क्यो�
 <details><summary>Ganguli</summary>
 
 But I am aggrieved on account of my son, and it is therefore, O Kausika, that I weep! See, O chief of the celestials, yonder cruel husbandman is belabouring my weak son with the wooden stick, and oppressing him with the (weight of the) plough, in consequence of which my child agitated with agony is falling upon the ground and is at the point of death.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुरभियु हेळिदळु: “त्रिदशाधिप! निमगॆल्लरिगू यावुदे रीतिय आपत्तू बंदॊदगिल्ल! कौशिक! नानु नन्न पुत्रनिगोस्कर शोकिसि अळुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -323,6 +373,11 @@ _सुरभिने कहा—_ देवेश्वर! आपलोग�
 At sight of this, O lord of the celestials, I am filled with compassion, and my mind is agitated!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नेगिल भारदडियल्लि नन्न दुर्बल पुत्रनन्नु भयंकर बारिकोलिनिंद आ रैतनु हॊडॆयुत्तिरुवुदन्नु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यैनं कर्षकं क्षुद्रं दुर्बलं मम पुत्रकम्।  
@@ -356,6 +411,15 @@ At sight of this, O lord of the celestials, I am filled with compassion, and my 
 <details><summary>Ganguli</summary>
 
 The one that is the stronger of the pair is bearing his burthen of greater weight (with ease), but, O Vasava, the other is lean, and weak and is a mass of veins and arteries! He beareth his burthen with difficulty! And it is for him that I grieve. See, O Vasava, sore inflicted with the whip, and harassed exceedingly, he is unable to bear his burthen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुराधिप! बहळष्टु आयासगॊंडिरुववनन्नु चॆन्नागि हॊडॆयुत्तिरुवुदन्नु नोडि कृपाविष्टळागिद्देनॆ. देवेंद्र! नन्न मनस्सिनल्लि शोकवु हुट्टिदॆ.
+
+अल्लि ऒब्ब बलवंतनु अधिक भारवन्नु हॊत्तिद्दानॆ. इन्नॊब्बनु कडिमॆ बलवुळ्ळवनु कृशनादवनु कडिवाणद नियंत्रणदल्लिद्दानॆ. वासव! अवनु हेगॆ भारवन्नु हॊरबल्ल ऎन्नुवुदर कुरिते चिंतिसुत्तिद्देनॆ.
+
+वासव! ऒंदे समनॆ अवनन्नु हॊडॆयुत्तिद्दरू, तिवियुत्तिद्दरू अवनु आ भारवन्नु ऎळॆयलु शक्यनिल्ल. नोडु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -392,6 +456,11 @@ The one that is the stronger of the pair is bearing his burthen of greater weigh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंदले अवनिगागि दुःखार्तळागि दुःखदिंद तुंबा रोदिसुत्तिद्देनॆ. करुणॆयिंद कण्णुगळिंद कण्णीरु हरियुत्तिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं तस्य शोकार्ता विरौमि भृशदुःखिता।  
@@ -420,6 +489,11 @@ The one that is the stronger of the pair is bearing his burthen of greater weigh
 <details><summary>Ganguli</summary>
 
 And it is for him that, moved by grief, I weep in heaviness of heart and these tears of compassion trickle down my eyes!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “शोभने! निन्न सहस्रारु पुत्ररु पीडनॆगॊळगागुत्तिद्दारॆ. ई ऒब्बने पुत्रन पीडनॆयिंद नीनु एकॆ कृपाविष्टळागिद्दीयॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -457,6 +531,11 @@ _इन्द्रने कहा—_ कल्याणी! तुम्ह�
 "Sakra said, 'O fair one, when thousands of thy son are (daily) oppressed, why dost thou grieve for one under infliction?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुरभियु हेळिदळु: “शक्र! ननगॆ सहस्रारु पुत्ररिद्दरू सर्वरू ननगॆ समनागिद्दारॆ. आदरॆ दीननाद सुतन मेलॆ कृपॆयु अधिक!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि पुत्रसहस्राणि सर्वत्र समतैव मे।  
@@ -489,6 +568,11 @@ Suravi replied. 'Although I have a thousand offspring, yet my affections flow eq
 "Vyasa continued, 'Then Indra having heard these words of Suravi, was much surprised, and O thou of the Kuru race, he became convinced that a son is dearer than one's life!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “कौरव्य! सुरभिय मातुगळन्नु केळिद इंद्रनु अत्यंत विस्मितनादनु मत्तु आत्मजनु जीवक्किंतलू अधिकवॆंदु तन्नल्लिये योचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदिन्द्रः सुरभीवाक्यं निशम्य भृशविस्मितः।  
@@ -512,6 +596,11 @@ _व्यासजी कहते हैं—_ कुरुराज! सु�
 <details><summary>Ganguli</summary>
 
 And the illustrious chastiser of Paka thereupon suddenly poured there a thick shower and caused obstruction to the husbandman's work.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग भगवान् पाकशासननु अल्लि तक्षणवे अति मळॆयन्नु सुरिसि कृषिकन हूळुविकॆगॆ विघ्नवन्नुंटुमाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -544,6 +633,11 @@ And the illustrious chastiser of Paka thereupon suddenly poured there a thick sh
 And as Suravi said, thy affections, O king, equally flow towards all thy sons. Let them be greater towards those that are weak!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! सुरभियु हेळिदंतॆ निन्न मक्कळल्लि ऎल्लरू समनागिद्दरू दीनर मेलॆ अधिक कृपॆयिरलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् यथा सुरभिः प्राह समवेतास्तु ते तथा।  
@@ -569,6 +663,11 @@ And as Suravi said, thy affections, O king, equally flow towards all thy sons. L
 And as my son Pandu is to me, so art thou, O son, and so also Vidura of profound wisdom! It is out of affection that I tell you all this!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु हेगॆ नन्न मगनो हागॆये पांडुवू नन्नदे मग. महाप्राज्ञ विदुरनू कूड. स्नेहदिंद निनगॆ इदन्नु हेळुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यादृशो मे सुतः पाण्डुस्तादृशो मेऽसि पुत्रक।  
@@ -592,6 +691,11 @@ And as my son Pandu is to me, so art thou, O son, and so also Vidura of profound
 <details><summary>Ganguli</summary>
 
 O Bharata, thou art possessed of a hundred and one sons, but Pandu hath only five. And they are in a bad plight and passing their days in sorrow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! निनगॆ नूराऒंदु मक्कळिद्दारॆ. आदरॆ पांडुविगॆ ऐवरे इद्दरू अवरु सरळरागिद्दु तुंबा दुःखितरागिरुवंतॆ काणुत्तिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -624,6 +728,11 @@ O Bharata, thou art possessed of a hundred and one sons, but Pandu hath only fiv
 How may they save their lives, how may they thrive such thoughts regarding the distressed sons of Pritha continually agitate my soul!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु हेगॆ कॊनॆयवरॆगॆ उळियुत्तारॆ मत्तु हेगॆ वृद्धिसुत्तारॆ ऎंदु आ दीन पार्थर कुरितु नन्न मनस्सु परितपिसुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं जीवेयुरत्यन्तं कथं वर्धेयुरित्यपि।  
@@ -649,6 +758,11 @@ How may they save their lives, how may they thrive such thoughts regarding the d
 O king of the earth, if thou desirest all the Kauravas to live, let thy son Duryodhana make peace with the Pandavas!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! कौरव्यरु जीवंतरागिरबेकॆंदु बयसुवॆयादरॆ निन्न सुत दुर्योधननु पांडवरल्लि होगि संधिमाडिकॊळ्ळलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि पार्थिव कौरव्याञ्जीवमानानिहेच्छसि ।  
@@ -658,6 +772,11 @@ O king of the earth, if thou desirest all the Kauravas to live, let thy son Dury
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! यदि तुम चाहते हो कि समस्त कौरव यहाँ जीवित रहें तो तुम्हारा पुत्र दुर्योधन पाण्डवोंसे मेल करके शान्तिपूर्वक रहे॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि अरण्यकपर्वदल्लि सुरभिय कथॆ ऎन्नुव हत्तनॆयु अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

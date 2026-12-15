@@ -14,6 +14,11 @@ title_full = "031 नारदजीके द्वारा पूजनीय
 
 नारदजीके द्वारा पूजनीय पुरुषोंके लक्षण तथा उनके आदर-सत्कार और पूजनसे प्राप्त होनेवाले लाभका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मानवरल्लि यारु पूज्यरु मत्तु नमस्कारक्कॆ अर्हरु ऎंब युधिष्ठिरन प्रश्नॆगॆ भीष्मनु कृष्ण-नारदर संभाषणॆयन्नु उदाहरिसुवुदु (1-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "031 नारदजीके द्वारा पूजनीय
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'What men, O chief of Bharata's race, are worthy of reverent homage in the three worlds? Tell me this in detail verily. I am never satiated with hearing thee discourse on these topics.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भरतर्षभ! मानवरल्लि यारु पूज्यरु मत्तु यारु नमस्कारक्कॆ अर्हरु? अदन्नु विस्तारवागि हेळु. एकॆंदरॆ केळुवुदरल्लि नानु इन्नू तृप्तनागिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -75,6 +85,11 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 "Bhishma said, 'In this connection is cited the old narrative of the discourse between Narada and Vasudeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “इदक्कॆ पुरातन इतिहासवाद वासुदेव मत्तु नारदरिब्बर नडुविन संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -98,6 +113,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 <details><summary>Ganguli</summary>
 
 Beholding Narada on one occasion worshipping many foremost of Brahmanas with joined hands, Kesava addressed him saying, Whom dost thou worship? Whom amongst these Brahmanas, O holy one dost thou worship with so great reverence? If it is a matter that I can heard of, I then wish to hear it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु अंजली बद्धनागिद्दुदन्नु नोडि द्विजर्षभरन्नु पूजिसुत्तिद्द केशवनु केळिदनु: “भगवन्! एकॆ नमस्करिसुत्तिद्दीयॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -125,6 +145,11 @@ Beholding Narada on one occasion worshipping many foremost of Brahmanas with joi
 Do, O foremost of righteous men, tell me this!' [^g13_13_31_2_n1]
 
 [^g13_13_31_2_n1]: Teshu (Brahmaneshu) Vahumanaprah (san) kan namsvasi--this is the Grammar, as explained by the commentator.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु यारन्नु परम गौरविसुत्तीयॆ? नीनु यारन्नु नमस्करिसुत्तीयॆ? धर्मवित्तम! शक्यनादरॆ केळबयसुत्तेनॆ. हेळु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -162,6 +187,11 @@ Do, O foremost of righteous men, tell me this!' [^g13_13_31_2_n1]
 "Narada said, 'Hear, O Govinda, as to who those are whom I am worshipping, O grinder of foes. Who else is there in this world that so much deserves to hear this?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “गोविंद! अरिमर्दन! नानु यारन्नु पूजिसुत्तेनॆन्नुवुदन्नु केळु. इदन्नु केळलु लोकदल्लि नीनल्लदे बेरॆ यारु अर्हरागिद्दारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु गोविन्द यानेतान् पूजयाम्यरिमर्दन।  
@@ -195,6 +225,11 @@ _नारदजीने कहा—_ शत्रुमर्दन गोव
 I worship the Brahmanas, O puissant one, who constantly worship Varuna and Vayu and Aditya and Parjanya and the deity of Fire, and Sthanu and Skanda and Lakshmi and Vishnu and the Brahmanas, and the lord of speech, and Chandramas, and the Waters and Earth and the goddess Saraswati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! यारु वरुण, वायु, आदित्य, पर्जन्य, जातवेदस, स्थाणु, स्कंद, लक्ष्मी, विष्णु, ब्रह्म, वाचस्पति, चंद्रमस, नीरु, पृथ्वि मत्तु सरस्वति – इवरन्नु सततवू नमस्करिसुवरो अवरन्नु नानु नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरुणं वायुमादित्यं पर्जन्यं जातवेदसम्।  
@@ -220,6 +255,11 @@ I worship the Brahmanas, O puissant one, who constantly worship Varuna and Vayu 
 <details><summary>Ganguli</summary>
 
 O tiger of Vrishni's race, I always worship those Brahmanas that are endued with penances, that are conversant with the Vedas, that are always devoted to Vedic study, and that are possessed of high worth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृष्णिशार्दूल! अत्यंत दुर्लभराद तपोधनरन्नु, वेदविदुगळन्नु, मत्तु नित्य वेदपरायणरन्नु सदा संपूजिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -252,6 +292,11 @@ O tiger of Vrishni's race, I always worship those Brahmanas that are endued with
 O puissant one, I bow down my head unto those persons who are freed from boastfulness, who discharge, with an empty stomach, the rites in honour of the deities, who are always contented with what they have and who are endued with forgiveness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! आहारसेविसदे देवकार्यवन्नु माडुववरन्नु, तम्मन्नु तावे हॊगळिकॊळ्ळदिरुववरन्नु, संतुष्टरन्नु मत्तु क्षमावंतरन्नु नानु नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभुक्त्वा देवकार्याणि कुर्वते येऽविकत्थनाः।  
@@ -280,6 +325,11 @@ O puissant one, I bow down my head unto those persons who are freed from boastfu
 <details><summary>Ganguli</summary>
 
 I worship them, O Yadava, that are performers of sacrifices, that are of a forgiving disposition, and self restrained, that are masters of their own senses, that worship truth and righteousness, and that give away land and kine unto good Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यादव! चॆन्नागि इष्टि-दानगळन्नु माडिरुववनु, दांतनु. जितेंद्रियनु, सस्य-धन-भूमि मत्तु गोवुगळन्नु रक्षिसुववनन्नु नानु नमस्करिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -314,6 +364,11 @@ I bow unto them, O Yadava, that are devoted to the observance of penances, that 
 I bow unto them, O Yadava, that feed and cherish their servants, that are always hospitable to guests, and that eat only the remnants of what is offered to the deities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यादव! वनदल्लि मूल-फलगळन्नु तिन्नुत्ता तपस्सिनल्लि निरतरादवरन्नु मत्तु संग्रहिसदे इरुव क्रियावंतरन्नु नानु नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये वै तपसि वर्तन्ते वने मूलफलाशनाः।  
@@ -333,6 +388,11 @@ I bow unto them, O Yadava, that feed and cherish their servants, that are always
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यादव! कुटुंब मत्तु सेवकर भरण-पोषणॆगळन्नु माडुव, सततवू अतिथिप्रियरागिरुव, देवरिगॆ कॊट्टु उळिदुदन्नु भुंजिसुववरन्नु नानु नमस्करिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +419,11 @@ I bow unto them, O Yadava, that feed and cherish their servants, that are always
 I worship them that have become irresistible by studying the Vedas, that are eloquent in discoursing on the scriptures, that are observant of the vow of Brahmacharyya, and that are always devoted to the duties of officiating at the sacrifices of others and of teaching disciples. I worship them that are endued with compassion towards all creatures, and that study the Vedas till noon (i.e. till their backs are heated by the sun).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदवन्नु पडॆदु दुर्धर्षरू वाग्मिगळू ब्रह्मवादिगळू आद, मत्तु याजन-अध्यापनगळल्लि नित्यवू युक्तरागिरुववरन्नु नानु पूजिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये वेदं प्राप्य दुर्धर्षा वाग्मिनो ब्रह्मचारिणः।  
@@ -378,6 +443,11 @@ I worship them that have become irresistible by studying the Vedas, that are elo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वसत्वगळ कुरितु प्रसन्नहृदयिगळागिरुव, नित्यवू मध्याह्नद वरॆगॆ स्वाध्यायदल्लि युक्तरागिरुववरन्नु नानु पूजिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +477,11 @@ I worship them that have become irresistible by studying the Vedas, that are elo
 <details><summary>Ganguli</summary>
 
 I bow unto them, O Yadava, that strive to obtain the grace of their preceptors, that labour in the acquisition of their Vedas, that are firm in the observance of vows, that wait, with dutiful obedience, upon their preceptors and seniors, and that are free from malice and envy. I bow unto them, O Yadava, that are observant of excellent vows, that practice taciturnity, that have knowledge of Brahman, that are firm in truth, that are givers of libations of clarified butter and oblations of meat. I bow to them, O Yadava, that subsist upon eleemosynary alms, that are emaciated for want of adequate food and drink, that have lived in the abodes of their preceptors, that are averse to and destitute of all enjoyments, and that are poor in the goods of this Earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यादव! गुरुवन्नु प्रसन्नगॊळिसुवुदरल्लि मत्तु स्वाध्यायदल्लि प्रयत्नपडुत्तिरुव स्थिरव्रतरु मत्तु असूयॆयिल्लदे शुश्रूषॆमाडुववरन्नु नानु नमस्करिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -439,6 +514,11 @@ I bow unto them, O Yadava, that strive to obtain the grace of their preceptors, 
 I bow unto them, O Yadava, that have no affection for things of this Earth, that have no quarrels to wage with others, that do not clothe themselves, that have no wants, that have become irresistible through the acquisition of the Vedas, that are eloquent in the exposition of righteousness, and that are utterers of Brahma, I bow unto them that are devoted to the practice of the duty of compassion towards all creatures, that are firm in the observance of truth, that are self-restrained, and that are peaceful in their behaviour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यादव! सुव्रत मुनिगळु, सत्यसंगर ब्रह्मण्यरु मत्तु हव्य-कव्यगळन्नु निर्वहिसुववरन्नु नानु नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुव्रता मुनयो ये च ब्राह्मणाः सत्यसंगराः।  
@@ -462,6 +542,11 @@ I bow unto them, O Yadava, that have no affection for things of this Earth, that
 <details><summary>Ganguli</summary>
 
 I bow unto them, O Yadava, that are devoted to the worship of deities and guests, that are observant of the domestic mode of life, and that follow the practice of pigeons in the matter of their subsistence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यादव! भैक्ष्यचर्यदल्लि निरतरागिरुववरु, गुरुकुलाश्रयदल्लि कृशरादवरु, सुखविल्लदवरु, निर्धनरु – इवरन्नु नानु नमस्करिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -495,6 +580,11 @@ I bow unto them, O Yadava, that are devoted to the worship of deities and guests
 <details><summary>Ganguli</summary>
 
 I always bow unto those persons whose aggregate of three exists, without being weakened, in all their acts, and who are observant of truth and righteous behaviour, I bow unto them, O Kesava, that are conversant with Brahma, that are endued with knowledge of the Vedas, that are attentive to the aggregate of three, that are free from cupidity, and that are righteous in their behaviour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+केशव! ममकारविल्लदवरू, द्वंद्वरहितरादवरू, नाचिकॆयिल्लदवरू, निष्प्रयोजनरू, अहिंसानिरतरू, सत्यव्रत नररू, दांतरू, शमपररू आदवरन्नु नानु नमस्करिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -537,6 +627,11 @@ I always bow unto those persons whose aggregate of three exists, without being w
 I bow unto them, O Madhava, that subsist upon water only, or upon air alone, or upon the remnants of the food that is offered to deities and guests, and that are observant of diverse kinds of excellent vows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यादव! देव-अतिथिपूजनॆगळल्लि प्रसक्तरागिरुव, नित्यवू कपोतवृत्तियल्लिरुव गृहस्थरन्नु नानु नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवतातिथिपूजायां युक्ता ये गृहमेधिनः।  
@@ -565,6 +660,11 @@ I bow unto them, O Madhava, that subsist upon water only, or upon air alone, or 
 <details><summary>Ganguli</summary>
 
 I always worship them that have no spouses (in consequence of the vow of celibacy they observe), that have spouses and the domestic fire (in consequence of the domestic mode of life they lead), that are the refuge of the Vedas, and that are the refuge of all creatures in the universe (in consequence of the compassion they feel towards them).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यार कृत्यगळल्लि धर्म-अर्थ-कामगळॆंब त्रिवर्गगळू अडकवागिरुववो, यावुदक्कू हानियुंटागदंतॆ यारु नडॆदुकॊळ्ळुत्तारो, मत्तु यारु शिष्टाचारप्रवृत्तरो अवरन्नु सदा नानु नमस्करिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -597,6 +697,11 @@ I always worship them that have no spouses (in consequence of the vow of celibac
 I always bow unto those Rishis, O Krishna, that are the creators of the universe, that are the elders of the universe, that are the eldest members of the race or the family, that are dispellers of the darkness of ignorance, and that are the best of all persons in the universe (for righteousness of behaviour and knowledge of the scriptures).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशव! मूरु लोकगळल्लियू त्रिवर्गवन्नु साधिसुव, यावुदक्कू लोपवुंटागदे इरुव पुण्यशील ब्राह्मणरन्नु नानु नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणाः श्रुतसम्पन्ना ये त्रिवर्गमनुष्ठिताः।  
@@ -627,6 +732,11 @@ I always bow unto those Rishis, O Krishna, that are the creators of the universe
 For these reasons, do thou also, O scion of Vrishni's race, worship every day those regenerate persons of whom I speak.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माधव! नीरन्नु सेविसुत्ता, वायुवन्नु सेविसुत्ता मत्तु सदा यज्ञोशिष्टवन्नु सेविसुत्ता विविध व्रतगळल्लि युक्तरादवरन्नु नानु नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अब्भक्षा वायुभक्षाश्च सुधाभक्षाश्च ये सदा।  
@@ -651,6 +761,11 @@ For these reasons, do thou also, O scion of Vrishni's race, worship every day th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अयोनिगळु, अग्नियोनिगळु, ब्रह्मयोनिगळु, मत्तु सर्वभूतात्मयोनि द्विजरन्नु नानु नमस्करिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -682,6 +797,11 @@ For these reasons, do thou also, O scion of Vrishni's race, worship every day th
 Deserving as they are of reverent worship, they will when worshipped, confer happiness on thee, O sinless one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! लोकज्येष्ठरन्नू, अज्ञानवॆंब तमवन्नु कळॆयुव लोक भास्कररंतिरुव ज्ञाननिष्ठरन्नू, लोककर ऋषिगळन्नू नानु नित्यवू नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यमेतान् नमस्यामि कृष्ण लोककरानृषीन्।  
@@ -708,6 +828,11 @@ Deserving as they are of reverent worship, they will when worshipped, confer hap
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! वार्ष्णेय! आदुदरिंद नीनू कूड नित्यवू द्विजरन्नु पूजिसु. पूजिसिद पूजनार्हरु सुखवन्नु करुणिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् त्वमपि वार्ष्णेय द्विजान् पूजय नित्यदा।  
@@ -731,6 +856,11 @@ Deserving as they are of reverent worship, they will when worshipped, confer hap
 <details><summary>Ganguli</summary>
 
 Those persons of whom I speak are always givers of happiness in this world as well as in the next.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवरु लोकदल्लि सदा इतररिगॆ सुखवन्नु नीडुत्तारॆ. गौरविसिद निनगू कूड इवरु सुखवन्नु नीडुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -764,6 +894,11 @@ Those persons of whom I speak are always givers of happiness in this world as we
 Reverenced by all, they move about in this world, and if worshipped by thee are sure to grant thee happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल अतिथिगळु, गोवुगळु मत्तु ब्राह्मणरल्लि नित्यवू निरतरागिरुववरु मत्तु नित्यवू सत्यदल्लि निरतरागिरुववरु कष्टगळन्नु दाटुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये सर्वातिथयो नित्यं गोषु च ब्राह्मणेषु च।  
@@ -789,6 +924,11 @@ Reverenced by all, they move about in this world, and if worshipped by thee are 
 They who are hospitable to all persons that come unto them as guests, and who are always devoted to Brahmanas and kine, as also to truth (in speech and behaviour), succeed in crossing all calamities and obstacles.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू शमपररागिरुव मत्तु अनसूयकरागिरुव इवरु नित्यवू स्वाध्यायपररागिद्दु कष्टगळन्नु दाटुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यं शमपरा ये च तथा ये चानसूयकाः।  
@@ -812,6 +952,11 @@ They who are hospitable to all persons that come unto them as guests, and who ar
 <details><summary>Ganguli</summary>
 
 They who are always devoted to peacefulness of behaviour, as also they who are freed from malice and envy, and they who are always attentive to the study of the Vedas, succeed in crossing all calamities and obstacles. They who bow unto all the deities (without showing a preference for any and thereby proving their tolerance), they who betake themselves to one Veda as their refuge, they who are possessed of faith and are self-restrained, succeed in crossing all calamities and obstacles. They who worship the foremost of Brahmanas with reverence and are firm in the observance of excellent vows and practise the virtue of charity, succeed in crossing all calamities and obstacles.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्व देवरन्नू नमस्करिसुव, ऒब्बने देवनन्नु आश्रयिसिरुव, श्रद्धधान दांतरु कष्टगळन्नु दाटुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -848,6 +993,11 @@ They who are always devoted to peacefulness of behaviour, as also they who are f
 <details><summary>Ganguli</summary>
 
 They who are engaged in the practice of penances, they who are always observant of the vow of celibacy, and they whose souls have been cleansed by penances, succeed in crossing all calamities and obstacles.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये विप्रप्रवररन्नु यतव्रतरन्नु नमस्करिसि दानरतरागि इरुववरु कष्टगळन्नु दाटुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -915,6 +1065,11 @@ They who are engaged in the practice of penances, they who are always observant 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नियन्नु आधानदिंद उत्पत्तिमाडि, सदा रक्षिसिकॊंडु सोमाहुतियन्नु नीडुववरु कष्टगळन्नु दाटुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निमाधाय विधिवत् प्रणता धारयन्ति ये।  
@@ -938,6 +1093,11 @@ They who are engaged in the practice of penances, they who are always observant 
 <details><summary>Ganguli</summary>
 
 They who are devoted to the worship of the deities and guests and dependants, as also of the Pitris, and they who eat the remnant of the food that is offered to deities, Pitris, guests and dependants, succeed in crossing all calamities and obstacles. They who, having ignited the domestic fire, duly keep it burning and worship it with reverence and they who have duly poured libations (to the deities) in Soma-sacrifices, succeed in crossing all calamities and obstacles.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृष्णिशार्दूल! निन्नंतॆ मातापित्रुगळु मत्तु गुरुगळ कुरितागि सदा उत्तमवागि नडॆदुकॊळ्ळुववरू कष्टगळन्नु दाटुत्तारॆ.” हीगॆ हेळि नारदनु सुम्मनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -967,6 +1127,11 @@ They who behave as they should towards their mothers and fathers and preceptors 
 "Bhishma continued. 'For these reasons, do thou also, O son of Kunti, always worship with reverence the deities, the Pitris, the Brahmanas, and guests arrived at thy mansion and as the consequence of such conduct thou art sure to attain to a desirable end!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! नीनू कूड पितृ-देव-द्विज-अतिथिगळन्नु चॆन्नागि पूजिसुवुदरिंद इष्टगतियन्नु पडॆयुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् त्वमपि कौन्तेय पितृदेवद्विजातिथीन्।  
@@ -976,6 +1141,11 @@ They who behave as they should towards their mothers and fathers and preceptors 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अतः कुन्तीनन्दन! यदि तुम भी सदा देवताओं, पितरों, ब्राह्मणों और अतिथियोंका भलीभाँति पूजन एवं सत्कार करते रहोगे तो अभीष्ट गति प्राप्त कर लोगे॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि कृष्णनारदसंवाद ऎन्नुव मूवत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

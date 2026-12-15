@@ -14,6 +14,11 @@ title_full = "163 काम, क्रोध आदि तेरह दोषो
 
 काम, क्रोध आदि तेरह दोषोंका निरूपण और उनके नाशका उपाय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+काम, क्रोध मॊदलाद हदिमूरु दोषगळ निरूपणॆ मत्तु अवुगळ नाशद उपाय (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "163 काम, क्रोध आदि तेरह दोषो
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Tell me, O thou of great wisdom, everything about that from which spring wrath and lust, O bull of Bharata's race, and sorrow and loss of judgment, and inclination to do (evil to others), and jealousy and malice and pride, and envy, and slander, and incapacity to bear the good of others, and unkindness, and fear.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भरतर्षभ! महाप्राज्ञ! क्रोध, काम, शोक, मोह, पडॆदुकॊळ्ळबेकॆन्नुव आसॆ, इतररन्नु कॊल्लुव इच्छॆ, मद, लोभ, मात्सर्य, ईर्ष्यॆ, निंदनॆ, दोषदृष्टि मत्तु कंजूसि (दैन्यभाव) ई दोषगळु ऎल्लिंद उत्पन्नवागुत्तवॆ? इवॆल्लवन्नू ननगॆ तिळियुवंतॆ यथावत्तागि हेळु.” [^bmr_12_157_157_1]
+
+[^bmr_12_157_157_1]: विधित्सा ऎंब पाठांतरविदॆ (गीता प्रॆस्). विवित्सा ऎंदरॆ पडॆदुकॊळ्ळबेकॆन्नुव आसॆ (जि.ऎन्, चक्रवर्ति, संस्कृत-कन्नड निघंटु) मत्तु विधित्सा ऎंदरॆ शास्त्रगळ विरुद्ध होगुवुदु. मुंदिन श्लोक ९न्नु नोडिदरॆ विधित्सा ऎन्नुवुदे सरियॆंदु तोरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -79,6 +91,11 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “महाराज! ई हदिमूरन्नु प्राणिगळ अतिबलशाली शत्रुगळॆंदु हेळलागिदॆ. इवु इल्लि मनुष्यरन्नु ऎल्ल कडॆगळिंद मुत्तिकॊंडिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयोदशैतेऽतिबलाः शत्रवः प्राणिनां स्मृताः।  
@@ -106,6 +123,13 @@ Tell me everything truly and in detail about all these.'
 "Bhishma said, 'These thirteen vices are regarded as very powerful foes of all creatures. These, O Monarch, approach and tempt men from every side. They goad and afflict a heedless man or one that is insensate.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवु प्रमत्तवागिद्दुकॊंडु अप्रमत्त पुरुषनन्नु पीडिसुत्तवॆ. अंथह पुरुषरन्नु नोडिदॊडनॆये इवु तोळगळंतॆ बलपूर्वकवागि अवन मेलॆ बीळुत्तवॆ. [^bmr_12_157_157_2]
+
+[^bmr_12_157_157_2]: पुरुषमप्रमत्तास्तुदंति ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते प्रमत्तं पुरुषमप्रमत्तास्तुदन्ति च।  
@@ -131,6 +155,11 @@ Tell me everything truly and in detail about all these.'
 Indeed, as soon as they see a person, they assail him powerfully like wolves jumping upon their prey. From these proceed all kinds of grief. From these proceed all kinds of sin. Every mortal, O foremost of men, should always know this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! इवुगळिंदले दुःखवुंटागुत्तदॆ मत्तु इवुगळ प्रेरणॆयिंदले मनुष्यनु पापकर्मगळन्नॆसगुत्तानॆ. मनुष्यरु सदा इदन्नु गमनदल्लिट्टुकॊंडिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एभ्यः प्रवर्तते दुःखमेभ्यः पापं प्रवर्तते।  
@@ -151,6 +180,15 @@ Indeed, as soon as they see a person, they assail him powerfully like wolves jum
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषोत्तम! निल्लु! इवुगळ उदय स्थान मत्तु क्षयगळ कुरितु हेळुत्तेनॆ[^bmr_12_157_157_4]. नानु हेळुवुदन्नु केळु. [^bmr_12_157_157_3]
+
+[^bmr_12_157_157_4]: ई मुंदिन श्लोकगळल्लि कुत्स मत्तु मोह इवुगळ निरूपणॆगळिल्ल. आदरॆ गीता प्रॆस् नल्लि मोहद निरूपणॆयिदॆ. कुत्सद निरूपणॆयिल्ल.
+
+[^bmr_12_157_157_3]: एतेषामुदयं स्थानं क्षयं च पृथिवीपते।   हंत ते कथयिष्यामि क्रोधस्योत्पत्तिमादितः।।   यथातत्त्वं क्षितिपते तदिहैकमनाः शृणु।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -182,6 +220,13 @@ Indeed, as soon as they see a person, they assail him powerfully like wolves jum
 <details><summary>Ganguli</summary>
 
 I shall now speak to thee of their origin, of the objects upon which they rest, and of the means of their destruction, O lord of the earth! Listen, first, O king, with undivided attention, to the origin of wrath truly and in detail. Anger springs from covetousness. It is strengthened by the faults of others. Through forgiveness it remains dormant, and through forgiveness it disappears.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! श्रीमान्! लोभदिंद क्रोधवुंटागुत्तदॆ मत्तु इतरर दोषगळन्नु नोडुवुदरिंद क्रोधवु हॆच्चागुत्तदॆ. क्षमॆयिंद क्रोधवु निंतुकॊळ्ळुत्तदॆ मत्तु क्षमॆयिंदले हिंदिरुगुत्तदॆ. [^bmr_12_157_157_5]
+
+[^bmr_12_157_157_5]: क्षमया ऎंब पाठांतरविदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -218,6 +263,13 @@ I shall now speak to thee of their origin, of the objects upon which they rest, 
 <details><summary>Ganguli</summary>
 
 As regards lust, it springs from resolution. Indulgence strengthens it. When the man of wisdom resolutely turns away from it, it disappears and dies. Envy of others proceeds from between wrath and covetousness. It disappears in consequence of compassion and knowledge of self.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कामवु संकल्पदिंद हुट्टुत्तदॆ मत्तु अदर सेवॆगैयुवुदरिंद हॆच्चागुत्तदॆ. धीमतर तत्त्वज्ञानदिंद मत्तु कामवन्नु अवलोकिसदे इरुवुदरिंद अदु नष्टवागुत्तदॆ. [^bmr_12_157_157_6]
+
+[^bmr_12_157_157_6]: गीता प्रॆस् नल्लि इदक्कॆ मॊदलु ई ऒंदूवरॆ अधिक श्लोकविदॆ: यदा प्राज्ञो विरमते तदा सद्यः प्रणश्यति।।   परासुता क्रोधलोभादभ्यासाच्च प्रवर्तते।   दयया सर्वभूतानां निर्वेदात्सा निवर्तते।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -321,6 +373,15 @@ In consequence of compassion for all creatures, and of that disregard for all wo
 Men, O thou of Kuru's race, see conflicting scriptures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्म विरुद्ध शास्त्रगळन्नु अवलोकिसुव अल्पबुद्धिगळल्लि अनुचित कर्मगळन्नॆसगुव विवित्सतॆयु उत्पन्नवागुत्तदॆ. अदु तत्त्वज्ञानदिंद निवृत्तगॊळ्ळुत्तदॆ. [^bmr_12_157_157_7] [^bmr_12_157_157_8]
+
+[^bmr_12_157_157_7]: गीता प्रॆस् नल्लि इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: अज्ञानप्रभवो मोहः पापाभ्यासात् प्रवर्तते।   यदा प्राज्ञेषु रमते तदा सद्यः प्रणश्यति।।   मोहवु हदिमूरु दोषगळल्लि सेरिकॊंडिरुवुदरिंद ई श्लोकवु अगत्यविदॆ ऎंदु तोरुत्तदॆ.
+
+[^bmr_12_157_157_8]: विरुद्धानीह शास्त्राणि ये पश्यंति कुरूद्वह।   विधित्सा जायते तेषां तत्त्वज्ञानान्निवर्तते।।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विरुद्धानीह शास्त्राणि ये पश्यन्ति कुरूद्वह।  
@@ -351,6 +412,11 @@ Men, O thou of Kuru's race, see conflicting scriptures.
 From that circumstance springs the desire for diverse kinds of action. When true Knowledge has been gained, that desire is allayed. The grief of an embodied creature proceeds from affection which is awakened by separation. When, however, one learns that the dead do not return (whatever the grief one may feel for them), it subsides. Incapacity to bear other people's good proceeds from wrath and covetousness. Through compassion for every creature and in consequence of a disregard for all earthly objects, it is extinguished. Malice proceeds from the abandonment of truth and indulgence in wickedness. This vice, O child, disappears in consequence of one's waiting upon the wise and good. Pride, in men, springs from birth, learning, and prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रियवाद जीविय वियोगदिंद शोकवुंटागुत्तदॆ. शोकवु निरर्थकवादुदु ऎंदु तिळिदुकॊंडाग कूडले शोकद शांतियागिबिडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीत्या शोकः प्रभवति वियोगात् तस्य देहिनः।  
@@ -375,6 +441,11 @@ From that circumstance springs the desire for diverse kinds of action. When true
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+क्रोध, लोभ मत्तु अभ्यासद कारणगळिंदागि परासुता अर्थात् इतररन्नु कॊल्लुव इच्छॆयुंटागुत्तदॆ. समस्त प्राणिगळ मेलॆ दयॆ मत्तु वैराग्यवुंटागुवुदरिंद अदु निवृत्तवागिबिडुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +477,11 @@ From that circumstance springs the desire for diverse kinds of action. When true
 When those three, however, are truly known, that vice instantly disappears.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! सत्यद त्याग मत्तु अहितर संगदोषदिंद मात्सर्यवुंटागुत्तदॆ. सत्पुरुषर सेववॆयिंद मात्सर्यवु क्षीणिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यत्यागात् तु मात्सर्यमहितानां च सेवया।  
@@ -425,6 +501,11 @@ When those three, however, are truly known, that vice instantly disappears.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न उत्तम कुल, ज्ञान मत्तु ऐश्वर्यदिंद जीविगळिगॆ मदवुंटागुत्तदॆ. इदर यथार्थ स्वरूपवन्नु तिळिदुकॊंडाग इदू कूड कूडले नाशवागिबिडुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -451,6 +532,15 @@ When those three, however, are truly known, that vice instantly disappears.
 Jealousy springs from lust and delight in low and vulgar people. In consequence of wisdom it is destroyed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! कामदिंद मत्तु इतरर हर्षगळिंद ईर्ष्यॆयुंटागुत्तदॆ. मर्त्यर कुरिताद प्रज्ञॆयिंद इदु नाशवागुत्तदॆ. [^bmr_12_157_157_9] [^bmr_12_157_157_10]
+
+[^bmr_12_157_157_9]: संहर्षाच्चैव ऎंब पाठांतरविदॆ (गीता प्रॆस्). इदे इल्लि सरियॆंदु तोरुत्तदॆ.
+
+[^bmr_12_157_157_10]: सत्त्वानां ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईर्ष्या कामात् प्रभवति संहर्षाच्चैव जायते।  
@@ -470,6 +560,13 @@ Jealousy springs from lust and delight in low and vulgar people. In consequence 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! लोकबहिष्कृत असंगतर द्वेषपूर्ण भ्रमिक मातुगळन्नु केळुवुदरिंद निंदिसुव अभ्यासवुंटागुत्तदॆ. अवरन्नु उपेक्षिसुवुदरिंद अदु नाशवागुत्तदॆ. [^bmr_12_157_157_11]
+
+[^bmr_12_157_157_11]: राजन् लोकान् प्रेक्ष्याभिशाम्यति।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -500,6 +597,11 @@ Jealousy springs from lust and delight in low and vulgar people. In consequence 
 <details><summary>Ganguli</summary>
 
 From errors (of conduct) inconsistent with the ordinary course of men, and through disagreeable speeches expressive of aversion, slander takes its rise. It disappears, O king, upon a survey of the whole world. When the person that injures is powerful and the injured one is unable to avenge the injury, hate shows itself. It subsides, however, through kindliness. Compassion proceeds from a sight of the helpless and miserable persons with whom the world abounds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तमगॆ अपकारवन्नॆसगिद बलशालिगळिगॆ प्रतीकारवन्नॆसगलु अशक्यरादाग असूयॆयु हुट्टुत्तदॆ. तीव्र कारुण्यदिंद अदु हिंदॆ सरियुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -536,6 +638,11 @@ From errors (of conduct) inconsistent with the ordinary course of men, and throu
 <details><summary>Ganguli</summary>
 
 That sentiment disappears when one understands the strength of virtue. Covetousness in all creatures spring from ignorance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सततवू कृपणरन्नु नोडुवुदरिंद कृपणत्ववु हुट्टुत्तदॆ. धर्मनिष्ठर उदारतॆयन्नु तिळिदुकॊंडाग कृपणतॆयु नाशवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -603,6 +710,15 @@ It has been said that tranquillity of soul can alone subdue all these thirteen f
 [^g12_12_163_2_n2]: The commentator explains that compassion, like the faults enumerated above, agitates the heart and should be checked for the sake of individual happiness or tranquillity of soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई हदिमूरु दोषगळन्नु शांतिय मूलक गॆल्लबहुदु ऎंदु हेळुत्तारॆ. धार्तराष्ट्ररल्लि ई ऎल्ल हदिमूरु दोषगळू इद्दवु. नित्यवू सर्वात्मनागिरुव नीनु इवरॆल्लरन्नू गॆद्दिरुवॆ.” [^bmr_12_157_157_12] [^bmr_12_157_157_13]
+
+[^bmr_12_157_157_12]: गीता प्रॆस् नल्लि इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: अज्ञानप्रभवो लोभो भूतानां दृश्यते सदा।   अस्थिरत्वं च भोगानां दृष्ट्वा ज्ञात्वा निवर्तते।।
+
+[^bmr_12_157_157_13]: त्वया सत्यार्थिना नित्यं विजिता ज्येष्ठसेवनात्।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतान्येव जितान्याहुः प्रशमाच्च त्रयोदश।  
@@ -613,6 +729,11 @@ It has been said that tranquillity of soul can alone subdue all these thirteen f
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कहते हैं, ये तेरहों दोष शान्ति धारण करनेसे जीत लिये जाते हैं। धृतराष्ट्रके पुत्रोंमें ये सभी दोष मौजूद थे और तुम सत्यको ग्रहण करना चाहते हो; इसलिये तुमने श्रेष्ठ पुरुषोंके सेवनसे इन सबपर विजय प्राप्त कर ली॥२२-२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि आपद्धर्म पर्वदल्लि लोभनिरूपणॆ ऎन्नुव नूराऐवत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

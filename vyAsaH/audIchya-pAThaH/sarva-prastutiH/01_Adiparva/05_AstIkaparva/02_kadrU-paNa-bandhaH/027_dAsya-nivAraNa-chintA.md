@@ -18,6 +18,11 @@ title_full = "027 रामणीयक द्वीपके मनोरम �
 
 रामणीयक द्वीपके मनोरम वनका वर्णन तथा गरुडका दास्यभावसे छूटनेके लिये सर्पोंसे उपाय पूछना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गरुडनु सर्पगळन्नु द्वीपवॊंदक्कॆ कॊंडॊय्दुदु (1-5). तम्म दासत्वद कारणवन्नु गरुडनिगॆ विनतॆयु विवरिसिदुदु (6-10). दासत्वद मुक्तिगॆ बदलागि सर्पगळु गरुडनल्लि अमृतवन्नु केळिदुदु (11-12).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -95,6 +100,11 @@ That island had been fixed by the Creator of the Universe as the abode of the ma
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “सुपर्णनिंद करॆदॊय्यल्पट्ट नागगळु सागरद नीरन्नु दाटि पक्षियॊडनॆ संतोषदिंद आ द्वीपवन्नु तलुपिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुपर्णसहिताः सर्पाः काननं च मनोरमम्।  
@@ -118,6 +128,11 @@ That island had been fixed by the Creator of the Universe as the abode of the ma
 <details><summary>Ganguli</summary>
 
 There they saw the terrible Lavana Samudra (ocean of salt).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदु विचित्र फल पुष्पगळन्नु हॊत्त वनराशियिंद तुंबिकॊंडित्तु हागू रम्य भवन पद्माकरगळन्नु हॊंदित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -150,6 +165,11 @@ There they saw the terrible Lavana Samudra (ocean of salt).
 On arriving there with Garuda, they saw there a beautiful forest washed by the waters of the sea and resounding with the music of winged choirs. And there were clusters of trees all around laden with various fruits and flowers. And there were also fair mansions all around; and many tanks full of lotuses. And it was also adorned with many lakes of pure water. And it was refreshed with pure incense-breathing breezes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु प्रसन्न जलदिंदॊडगूडिद सुंदर सरोवरगळिंद अलंकरिसल्पट्टित्तु मत्तु दिव्यगंधवन्नु सूसुव पुण्य मारुतदिंद पुनर्जीवनगॊंडित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसन्नसलिलैश्चापि ह्रदैर्दिव्यैर्विभूषितम् ।  
@@ -180,6 +200,11 @@ On arriving there with Garuda, they saw there a beautiful forest washed by the w
 And it was adorned with many a tree that grew only on the hills of Malaya, and seemed by their tallness to reach the very heavens.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मलयदल्लि हुट्टि बीसुव गाळियु आकाशवन्नु  मुत्तिडुवंतिरुव सुंदर वृक्षगळिंद पुष्पवृष्टियन्नु सुरिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पतद्भिरिवाकाशं वृक्षैर्मलयजैरपि ।  
@@ -203,6 +228,11 @@ And it was adorned with many a tree that grew only on the hills of Malaya, and s
 <details><summary>Ganguli</summary>
 
 And there were also various other trees whose flowers were scattered all around by the breeze.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिरुव वृक्षगळु पुष्पगळन्ने नीरिनंतॆ सुरिसि स्नानमाडिसुत्तिरुवंतॆ तोरुत्तिद्दवु. मनस्सिगॆ आनंदवन्नु नीडुव, पुण्यप्रद, गंधर्व अप्सरॆयरिगॆ प्रियकर, नाना पक्षिगळ कलरवगळिंद प्रतिध्वनिसुत्तिद्द आ प्रदेशवु कद्रु पुत्ररन्नु हर्षगॊळिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -293,6 +323,11 @@ And, echoing with the notes of various birds, it delighted greatly the sons of K
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ वनवन्नु सेरिद नागगळु साकष्टु मुदितरादरु मत्तु पतगोत्तम महावीर सुपर्णनिगॆ हेळिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् ते वनं समासाद्य विजह्रुः पन्नगास्तदा।  
@@ -318,6 +353,11 @@ And, echoing with the notes of various birds, it delighted greatly the sons of K
 Thou ranger of the skies, thou must have seen many fair regions while coursing (through the air).'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“इदक्किंतलू विपुलवागि नीरिरुव सुरम्य द्वीपक्कॆ नम्मन्नु करॆदॊय्यि. नीनु आकाशदल्लि हारि बरुवाग बहळष्टु रम्य प्रदेशगळन्नु नोडिरबहुदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वहास्मानपरं द्वीपं सुरम्यं विमलोदकम्।  
@@ -341,6 +381,11 @@ Thou ranger of the skies, thou must have seen many fair regions while coursing (
 <details><summary>Ganguli</summary>
 
 Garuda, alter reflecting for a few moments, asked his mother Vinata, saying, 'Why, mother, have I to do the bidding of the snakes?' Vinata thus questioned by him spake unto that ranger of the skies, her son, invested with every virtue, of great energy, and great strength, as follows: "Vinata said, 'O thou best of birds, I have become, from misfortune, the slave of my co-wife.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वल्पहॊत्तु योचिसि आ पक्षियु मातॆ विनतॆयन्नु केळिदनु: “मातॆ! ई सर्पगळु हेळिद कॆलसगळन्नॆल्ल नानु एकॆ माडबेकु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -380,6 +425,11 @@ Garuda, alter reflecting for a few moments, asked his mother Vinata, saying, 'Wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विनतॆयु हेळिदळु: “पतगोत्तम! सर्पगळ मोसदिंद नानु पणवन्नु सोतु नन्न पतिय ऎरडने पत्नि नन्न सहोदरिय दासियागिद्देनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दासीभूतास्मि दुर्योगात् सपत्न्याः पतगोत्तम।  
@@ -410,6 +460,11 @@ _विनता बोली—_ बेटा पक्षिराज! मै�
 The snakes, by an act of deception, caused me to lose my bet and have made me so.' When his mother had told him the reason, that ranger of the skies, dejected with grief, addressed the snakes, saying, 'Tell me, ye snakes, by bringing what thing, gaining a knowledge of what thing, or doing what act of prowess, we may be freed from this state of bondage to you.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “तायियिंद कारणवन्नु तिळिद गगनेचरनु दुःखितनागि सर्पगळिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्तु कथिते मात्रा कारणे गगनेचरः।  
@@ -435,6 +490,11 @@ The snakes, by an act of deception, caused me to lose my bet and have made me so
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“सर्पगळे! एनन्नु तंदुकॊडुवुदरिंद, अथवा एनन्नु हेळिकॊडुवुदरिंद, अथवा ऎंथह पौरुष कॆलसवन्नु माडुवुदरिंद नावु ई दासत्वदिंद बिडुगडॆ हॊंदबहुदु हेळि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -471,6 +531,11 @@ The snakes, by an act of deception, caused me to lose my bet and have made me so
 Sauti continued, 'The snakes, hearing him, said, 'Bring thou amrita by force. Then O bird, shall you be freed from bondage.'" And so ends the twenty-seventh section in the Astika Parva of the Adi Parva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हेळिद्दुदन्नु केळिद सर्पगळु “खेचर! बलवन्नुपयोगिसि अमृतवन्नु तॆगॆदुकॊंडु बा. आग नीवु दासत्वदिंद मुक्तरागुविरि” ऎंदवु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा तमब्रुवन् सर्पा आहरामृतमोजसा।  
@@ -480,6 +545,11 @@ Sauti continued, 'The snakes, hearing him, said, 'Bring thou amrita by force. Th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _उग्रश्रवाजी कहते हैं—_ गरुडकी बात सुनकर सर्पोंने कहा—‘गरुड! तुम पराक्रम करके हमारे लिये अमृत ला दो। इससे तुम्हें दास्यभावसे छुटकारा मिल जायगा’॥१६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि सौपर्णदल्लि इप्पत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "093 ऋषियोंको नमस्कार करके �
 
 ऋषियोंको नमस्कार करके पाण्डवोंका तीर्थयात्राके लिये विदा होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+उळिदुकॊंड कॆलवु ब्राह्मणरु तम्मन्नू तीर्थयात्रॆगॆ करॆदुकॊंडु होगबेकॆंदु केळिकॊळ्ळलु युधिष्ठिरनु ऒप्पिकॊंडिदुदु (1-15). तीर्थयात्रॆगॆ सिद्धतॆगळु नडॆयुत्तिरुवाग व्यास, नारद-पर्वतरु बंदु तीर्थयात्रॆ माडुवाग शरीर नियम, मनस्सु मत्तु बुद्धिय शुद्धतॆगळ कुरितु हेळुवुदु; प्रयाण (16-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "093 ऋषियोंको नमस्कार करके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! वनवासि ब्राह्मणरु प्रयाणक्कॆ हॊरडुत्तिद्द कौंतेयन बळि बंदु ई मातुगळन्नाडिदरु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Vaisampayana said, "Those Brahmanas then, that had been dwelling (with him) in the woods, beholding the son of Kunti about to set out (on the pious pilgrimage), approached him, O king, and said, 'Thou art about to set out, O king, on thy journey to the sacred tirthas, along with thy brothers and accompanied by the illustrious Rishi Lomasa. O king, it behoveth thee, O son of Pandu, to take us with thee. Without thee, we shall not be able, O son of the Kuru race, to visit them at any time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! नीनु निन्न सहोदररॊंदिगॆ मत्तु देवर्षि महात्म लोमशन सहित पुण्यतीर्थगळिगॆ होगुत्तिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजंस्तीर्थानि गन्तासि पुण्यानि भ्रातृभिः सह।  
@@ -78,6 +93,11 @@ Vaisampayana said, "Those Brahmanas then, that had been dwelling (with him) in t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! पांडव! कौरव! नम्मन्नु कूड करॆदुकॊंडु होगु. निन्न सहायविल्लदे नावागिये आ पुण्यतीर्थगळिगॆ होगलु शक्यरिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -102,6 +122,11 @@ Vaisampayana said, "Those Brahmanas then, that had been dwelling (with him) in t
 <details><summary>Ganguli</summary>
 
 Surrounded by dangers and difficult of access, they are infested by beasts of prey.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुजेश्वर! आ दुर्ग विषम प्रदेशगळु घोरमृगगळिंद कूडिवॆ मत्तु आ तीर्थगळन्नु प्रयाणिकर सण्ण गुंपु तलुपलु साध्यविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -135,6 +160,11 @@ Surrounded by dangers and difficult of access, they are infested by beasts of pr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न सहोदररु शूररू धनुर्धररल्लि श्रेष्ठरू आगिद्दारॆ. शूरराद निम्मिंद सदा रक्षितरागि नावू कूड आ प्रदेशगळिगॆ होगबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवतो भ्रातरः शूरा धनुर्धरवराः सदा।  
@@ -154,6 +184,11 @@ Surrounded by dangers and difficult of access, they are infested by beasts of pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! पृथिवीपाल! निन्न करुणॆयिंद नावु तीर्थयात्रा व्रतद शुभ फलवन्नु पडॆयबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +216,11 @@ Surrounded by dangers and difficult of access, they are infested by beasts of pr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! निन्न वीर्यदिंद परिरक्षितराद नावु आ तीर्थगळन्नु भेटिमाडि मत्तु अल्लि स्नानमाडि शुद्धात्मरागुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव वीर्यपरित्राताः शुद्धास्तीर्थपरिप्लुताः ।  
@@ -206,6 +246,11 @@ Surrounded by dangers and difficult of access, they are infested by beasts of pr
 <details><summary>Ganguli</summary>
 
 Those tirthas, O lord of men, are inaccessible to persons in small parties. Foremost of all wielders of the bow, thy brothers are ever brave. Protected by your heroic selves, we also would proceed to them. Permit us to acquire, O lord of earth, through thy grace the blessed fruit of tirthas. Protected by thy energy, let us, O king, be cleansed of all our sins by visiting those tirthas and purified by baths therein. Bathing in those tirthas, thou also, O Bharata, wilt acquire without doubt the regions difficult of acquisition that Kartavirya and Ashtaka, the royal sage Lomapada and the imperial and heroic Bharata only had earned.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! नीनू कूड ई तीर्थगळल्लि स्नानमाडि नरेंद्र कार्तवीर्यनंतॆ, अष्टकनंतॆ, राजर्षि लोमपादनंतॆ, वीर सार्वभौम पार्थिव भरतनंतॆ दुर्लभ लोकगळन्नु हॊंदुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -246,6 +291,13 @@ Those tirthas, O lord of men, are inaccessible to persons in small parties. Fore
 In thy company, O king, we desire to behold Prabhasa and other tirthas, Mahendra and other hills, Ganga and other rivers, and Plaksha and other gigantic trees. If, O lord of men, thou hast any regard for the Brahmanas, do thou our bidding. Thou wilt surely have prosperity from this. O thou of mighty arms, the tirthas are infested by Rakshasas that ever obstruct ascetic penances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्नॊंदिगॆ नावू कूड प्रभासवे मॊदलाद तीर्थगळन्नू, महेंद्रादि पर्वतगळन्नू, गंगॆये मॊदलाद नदिगळन्नू, प्लक्षवे मॊदलाद वनगळन्नू नोडलु बयसुत्तेवॆ.
+
+जनाधिप! निनगॆ ब्राह्मणर मेलॆ स्पल्पवादरू प्रीतियिदॆयॆंदादरॆ नम्म मातिनंतॆ माडु. इदरिंद निनगॆ श्रेयस्सुंटागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभासादीनि तीर्थानि महेन्द्रादींश्च पर्वतान्।  
@@ -282,6 +334,11 @@ In thy company, O king, we desire to behold Prabhasa and other tirthas, Mahendra
 It behoveth thee to protect us from them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! ई तीर्थगळु यावागलू तपस्सन्नु भंगगॊळिसुव राक्षसरिंद तुंबिवॆ. अवरिंद नम्मन्नु नीनु रक्षिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तीर्थानि हि महाबाहो तपोविघ्नकरैः सदा ॥ १२ ॥  
@@ -315,6 +372,11 @@ It behoveth thee to protect us from them.
 Protected by Lomasa and taking us with thee, go thou to all the tirthas spoken of by Dhaumya and the intelligent Narada, as also all those that have been spoken of by the celestial Rishi Lomasa, endued with great ascetic wealth, and be thou, by this, cleansed of all thy sins."
 
 "Thus addressed respectfully by them, the king--that bull amongst the sons of Pandu--surrounded by his heroic brothers headed by Bhima, with tears of joy in his eyes, said unto all those ascetics, 'Let it be so.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! धौम्य, धीमंत नारदरु हेळिद मत्तु सुमहातप देवर्षि लोमशनु हेळिद ऎल्ल विविध तीर्थगळिगॆ, नम्मन्नू करॆदुकॊंडु, लोमशनिंद पालितनागि संचारमाडि पापगळन्नु त्यजिसु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -359,6 +421,11 @@ Protected by Lomasa and taking us with thee, go thou to all the tirthas spoken o
 With the permission then of Lomasa, as also of his priest Dhaumya, that foremost of Pandu's sons with soul under complete control, resolved, along with his brothers and Drupada's daughter of faultless features, to set out.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अवरु हर्षद कण्णीरिट्टु प्रार्थिसिद नंतर भीमसेनने मॊदलाद वीर सहोदररिंद सुत्तुवरॆयल्पट्ट पांडवर्षभनु आ ऎल्ल ऋषिगळिगू “हागॆये आगलि! ” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजा पूज्यमानस्तैर्हर्षादश्रुपरिप्लुतः ॥ १५ ॥  
@@ -388,6 +455,11 @@ With the permission then of Lomasa, as also of his priest Dhaumya, that foremost
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोमश मत्तु पुरोहित धौम्यनिंद अप्पणॆयन्नु पडॆदुकॊंड नंतर आ पांडवश्रेष्ठनु तन्न भ्रातृगळ मत्तु अनवध्यांगी द्रौपदिय सहित हॊरडुव तयारि माडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -420,6 +492,13 @@ With the permission then of Lomasa, as also of his priest Dhaumya, that foremost
 <details><summary>Ganguli</summary>
 
 Just at this time, the blessed Vyasa, as also Parvata and Narada, all endued with high intelligence, came to Kamyaka for seeing the son of Pandu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदे समयदल्लि महाभाग व्यास, मत्तु नारद-पर्वतरु पांडवनन्नु काणलु काम्यकवनक्कॆ आगमिसिदरु.
+
+राजा युधिष्ठिरनु अवरिगॆ यथाविधियागि पूजॆगैदनु. सत्कृतराद आ महाभागरु युधिष्ठिरनिगॆ ई रीति हेळिदरु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -463,6 +542,11 @@ Just at this time, the blessed Vyasa, as also Parvata and Narada, all endued wit
 Beholding them, king Yudhishthira worshipped them with due rites. And worshipped by the monarch thus, those blessed ones, addressing Yudhishthira, said, 'O Yudhishthira, O Bhima, and ye twins, banish all evil thoughts from your minds. Purify your hearts and then set out for the tirthas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“युधिष्ठिर! यमळरे! भीम! निम्म मनस्सिनल्लि धर्मवन्नु पालिसि! मनस्सन्नु शुद्धिमाडिकॊंडे शुद्धात्मरागिये ई तीर्थगळिगॆ होगबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिर यमौ भीम मनसा कुरुतार्जवम्।  
@@ -500,6 +584,11 @@ _ऋषियोंने कहा—_ युधिष्ठिर! भीम�
 The Brahmanas have said that the observance of regulations in respect of the body are called earthly vows, while efforts to purify the heart, so that it may be free from evil thoughts, are called spiritual vows. O king, the mind that is free from all evil thoughts is highly pure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शरीरनियमवे मनुष्यन व्रतवॆंदु ब्राह्मणरु हेळुत्तारॆ. बुद्धियिंद मनस्सन्नु शुद्धिगॊळिसुवुदे देवतगळ व्रतवॆंदु द्विजरु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरीरनियमं प्राहुर्ब्राह्मणा मानुषं व्रतम्।  
@@ -525,6 +614,11 @@ The Brahmanas have said that the observance of regulations in respect of the bod
 Purifying yourselves, therefore, harbouring only friendly feelings for all, behold ye the tirthas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! कल्मषविल्लद मनस्से शूररिगॆ पर्याप्त. मैत्रीभाववन्निट्टुकॊंडु शुद्धनागि तीर्थगळिगॆ होगु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनो ह्यदुष्टं शौचाय पर्याप्तं वै नराधिप।  
@@ -544,6 +638,11 @@ Purifying yourselves, therefore, harbouring only friendly feelings for all, beho
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्सन्नु शुद्धवागिट्टुकॊंडु मत्तु शरीरनियम व्रतनागिद्दु दैवव्रतवन्नु पालिसिदरॆ हेळिद फलवन्नु हॊंदुत्तीयॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -568,6 +667,11 @@ Purifying yourselves, therefore, harbouring only friendly feelings for all, beho
 <details><summary>Ganguli</summary>
 
 Observing earthly vows in respect of your bodies and purifying your minds by spiritual vows, obtain ye the fruits as recited, of pilgrimages."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णॆयॊंदिगॆ पांडवरु “हागॆये माडुत्तेवॆ!” ऎंदु प्रतिज्ञॆ माडिदरु. राजेंद्र! लोमश, द्वैपायन, नारद मत्तु देवर्षि पर्वतन पादगळन्नु हिडिदु नमस्करिसलु अवर प्रयाणवन्नु सर्व मुनिगळू दिव्यमानुषरू हरसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -603,6 +707,11 @@ Observing earthly vows in respect of your bodies and purifying your minds by spi
 "Saying, 'So be it,' the Pandavas with Krishna, caused those celestial and human Rishis to perform the usual propitiatory ceremonies. And those heroes, having worshipped the feet of Lomasa and Dwaipayana and Narada and the celestial Rishi Parvata, O king, and accompanied by Dhaumya as also the ascetics that had been residing with them in the woods, set out on the day following the full moon of Agrahayana in which the constellation Pushya was ascendant.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर धौम्य मत्तु इतर वनवासिगळन्नॊडगूडि आ वीररु अल्लिंद मार्गशीर्षवु कळॆद पुष्यदल्लि हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोमशस्योपसंगृह्य पादौ द्वैपायनस्य च।  
@@ -628,6 +737,11 @@ Observing earthly vows in respect of your bodies and purifying your minds by spi
 <details><summary>Ganguli</summary>
 
 Dressed in barks and hides, and with matted lock on head, they were all cased in impenetrable mail and armed with swords.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कठिन चीराजिनगळन्नु धरिसि, जटाधारिगळागि, अभेध्य कवचगळन्नु धरिसि तीर्थयात्रॆगॆ हॊरटरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -658,6 +772,11 @@ Dressed in barks and hides, and with matted lock on head, they were all cased in
 <details><summary>Ganguli</summary>
 
 And O Janamejaya, the heroic sons of Pandu with quivers and arrows and scimitars and other weapons, and accompanied by Indrasena and other attendants with fourteen and one cars, a number of cooks and servants of other classes, set out with faces turned towards the east!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! इंद्रसेनने मॊदलाद सेवकरॊंदिगॆ, हदिनाल्कु रथगळल्लि, अडुगॆमाडुव मत्तु इतर परिचारकरॊंदिगॆ, बाण-भत्तळिकॆ, खड्ग मॊदलाद आयुधगळन्नु तॆगॆदुकॊंडु, वीर पांडवरु पूर्वाभिमुखवागि हॊरटरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -694,6 +813,11 @@ And O Janamejaya, the heroic sons of Pandu with quivers and arrows and scimitars
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जनमेजय! वीर पाण्डव आवश्यक अस्त्र-शस्त्र ले कमरमें तलवार बाँधकर पीठपर तरकस कसे हुए हाथोंमें बाण लिये पूर्वदिशाकी ओर मुँह करके वहाँसे प्रस्थित हुए॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆ ऎन्नुव तॊंभत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

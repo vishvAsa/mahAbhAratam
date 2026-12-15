@@ -14,6 +14,11 @@ title_full = "091 शोकातुर निमिका पुत्रके
 
 शोकातुर निमिका पुत्रके निमित्त पिण्डदान तथा श्राद्धके विषयमें निमिको महर्षि अत्रिका उपदेश, विश्वेदेवोंके नाम एवं श्राद्धमें त्याज्य वस्तुओंका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शोकातुरनाद निमियु पुत्रनिगॆ पिंडवन्नित्तुदिदु; श्राद्धद कुरितु अत्रिय उपदेश; विश्वेदेवतॆगळ नामधेयगळु, श्राद्धदल्लि त्याज्यवस्तुगळु (1-45).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "091 शोकातुर निमिका पुत्रके
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'By whom was the Sraddha first conceived and at what time? What also is its essence? During the time when the world was peopled by only the descendants of Bhrigu and Angiras; who was the muni that established the Sraddha?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “श्राद्धवन्नु मॊदलु यारु संकल्पिसिदरु? यावकालदल्लि मत्तु याव स्वरूपदल्लि इदु प्रारंभगॊंडितु? भृगु-अंगिरसर कालदल्लिये इदु प्रारंभगॊंडिद्दरॆ याव मुनियु इदन्नु प्रारंभिसिदनु?
+
+श्राद्धगळल्लि यावुदन्नु वर्जिसबेकु? हागॆये श्राद्धगळल्लि याव फलमूलगळन्नु, धान्यजातिगळन्नु वर्जिसबेकु? पितामह! अदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +89,11 @@ What acts should not be done at Sraddha? What are those Sraddhas in which fruits
 "Bhishma said, 'Listen to me, O ruler of men, as I tell thee how the Sraddha was introduced, the time of such introduction, the essences of the rite, and the Muni who conceived it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “जनाधिप! श्राद्धवु हेगॆ प्रारंभवायितु, याव कालदल्लि याव रूपदल्लि यारिंद संकल्पिसल्पट्टु प्रारंभवायितु ऎन्नुवुदन्नु नन्निंद केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा श्राद्धं सम्प्रवृत्तं यस्मिन् काले यदात्मकम्।  
@@ -108,6 +125,11 @@ _भीष्मजीने कहा—_ राजन्! श्राद्�
 From the Self-born Brahman sprang Atri, O thou of Kuru's race. In Atri's race was born a Muni of the name of Dattatreya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! महाराज! स्वयंभु ब्रह्मन मग अत्रियु परम ऋषि प्रतापवंतनागिद्दनु. अवन वंशदल्लि दत्तात्रेय ऎन्नुववनादनु ऎंदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वायम्भुवोऽत्रिः कौरव्य परमर्षिः प्रतापवान्।  
@@ -133,6 +155,11 @@ From the Self-born Brahman sprang Atri, O thou of Kuru's race. In Atri's race wa
 Dattatreya got a son of the name of Nimi possessed of wealth of asceticism. Nimi got a son named Srimat who was endued with great beauty of person. Upon the expiration of a full thousand years, Srimat, having undergone the severest austerities, succumbed to the influence of Time and departed from this world. His sire Nimi, having performed the Purificatory rites according to the ritual laid down in the ordinance, became filled with great grief, thinking continually of the loss of his son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दत्तात्रेयन मगनु तपोधन निमि ऎंब हॆसरिनवनादनु. निमिगॆ श्रीयिंद कूडिद श्रीमान् ऎंब पुत्रनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दत्तात्रेयस्य पुत्रोऽभून्निमिर्नाम तपोधनः ।  
@@ -152,6 +179,11 @@ Dattatreya got a son of the name of Nimi possessed of wealth of asceticism. Nimi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुष्कर तपस्सन्नाचरिसि सहस्रवर्षगळु पूर्णवागलु श्रीमाननु कालधर्मक्कॊळगागि निधन हॊंदिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -176,6 +208,11 @@ Dattatreya got a son of the name of Nimi possessed of wealth of asceticism. Nimi
 <details><summary>Ganguli</summary>
 
 Thinking of that cause of sorrow the high-souled Nimi collected together various agreeable objects (of food and drink) on the fourteenth day of the moon. The next morning he rose from bed. Pained his heart was with grief, as he rose from sleep that day--he succeeded in withdrawing it from the one object upon which it had been working.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निमियादरो विधिदृष्टकर्मगळिंद शौचगळन्नु माडिकॊंडु पुत्रशोकपरायणनागि तीव्र संतापक्कॊळगादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -203,6 +240,11 @@ Thinking of that cause of sorrow the high-souled Nimi collected together various
 His understanding succeeded in busying itself with other matters.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महामति निमियु चतुर्दशियंदु श्राद्धदल्लि कॊडबेकाद वस्तुगळॆल्लवन्नू संग्रहिसि पुत्रशोकदल्लिये मग्ननागि रात्रियन्नु कळॆदु बॆळिग्गॆ मेलॆद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ कृत्वोपहार्याणि चतुर्दश्यां महामतिः।  
@@ -227,6 +269,11 @@ His understanding succeeded in busying itself with other matters.
 <details><summary>Ganguli</summary>
 
 With concentrated attention he then conceived the idea of a Sraddha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन बुद्धियु शोकदिंद पीडितवागित्तु. तन्न मनस्सन्नु आ विषयदिंद हिंतॆगॆदुकॊंडु बुद्धियन्नु विस्तरिसि चिंतिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -256,6 +303,13 @@ With concentrated attention he then conceived the idea of a Sraddha.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग एकाग्रचित्तनागि श्राद्धकल्पद कुरितु – याव फल-मूलगळन्नु भोजनक्कॆ नीडबेकॆंदु – चिंतिसतॊडगिदनु.
+
+वेदगळल्लि यावुदन्नु हेळिद्दारॆ मत्तु अन्य यावुदु अवनिगॆ इष्टवागिद्दवु इवॆल्लवन्नू आ तपोधननु मनस्सिनल्लिये निश्चयिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -291,6 +345,11 @@ With concentrated attention he then conceived the idea of a Sraddha.
 All those articles of his own food, consisting of fruits and roots, and all those kinds of staple grains that were agreeable to him, were carefully thought of by that sage possessed of wealth of penances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमवास्यॆयंदु महाप्राज्ञनु विप्ररन्नु करॆदु पूजिसि ताने माडिद दक्षिणाग्र दर्भासनगळल्लि अवरॆल्लरन्नू कूरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमावास्यां महाप्राज्ञो विप्रानानाय्य पूजितान्।  
@@ -322,6 +381,11 @@ All those articles of his own food, consisting of fruits and roots, and all thos
 On the day of the New moon he invited a number of adorable Brahmanas (to his asylum).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभुवु आ एळु विप्ररिगू ऒम्मॆगे भोजनद व्यवस्थॆयन्नु माडिदनु. उप्पिल्लद सामेअक्किय अन्नवन्नु अवरिगॆ बडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्त विप्रांस्ततो भोज्ये युगपत् समुपानयत्।  
@@ -347,6 +411,11 @@ On the day of the New moon he invited a number of adorable Brahmanas (to his asy
 <details><summary>Ganguli</summary>
 
 Possessed of great wisdom, Nimi caused them to be seated on seats (of Kusa grass) and honoured them by going around their persons. Approaching seven such Brahmanas whom he had brought to his abode together, the puissant Nimi gave unto them food consisting of Syamaka rice, unmixed with salt. Towards the feet of those Brahmanas engaged in eating the food that was served unto them a number of Kusa blades was spread out on the seats they occupied, with the top ends of the blades directed towards the south. With a pure body and mind and with concentrated attention, Nimi, having placed those blades of sacred grass in the way indicated, offered cakes of rice unto his dead son, uttering his name and family. Having done this, that foremost of Munis became filled with regret at the idea of having achieved an act that had not (to his knowledge) been laid down in any of the scriptures. Indeed, filled with regret he began to think of what he had done. 'Never done before by the Munis, alas, what have I done! How shall I (for having done an act that has not been ordained) avoid being cursed by the Brahmanas (as an introducer of strange rites)?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग निमियु विप्रर कालकॆळगॆ दर्भासनद मेलॆ दक्षिणाग्र दर्भॆगळन्निट्टनु. बळिक दर्भॆगळन्नु तन्न ऎदिरु दक्षिणाग्रवागि इरिसिदनु. नंतर शुचियागि विनीतनागि मग श्रीमंतन नाम-गोत्रगळन्नु हेळुत्ता ऎदुरिद्द दर्भॆगळ मेलॆ पिंडप्रदान माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -376,6 +445,11 @@ Possessed of great wisdom, Nimi caused them to be seated on seats (of Kusa grass
 He then thought of the original progenitor of his race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु माडिद मुनिश्रेष्ठनु तानु धर्मसंकरमाडिदॆनॆंब महा पश्चात्तापदिंद परितपिसि चिंतिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् कृत्वा स मुनिश्रेष्ठो धर्मसंकरमात्मनः।  
@@ -399,6 +473,11 @@ He then thought of the original progenitor of his race.
 <details><summary>Ganguli</summary>
 
 As soon as he was thought of, Atri endued with wealth of penances came there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ऋषिगळु हिंदॆंदू माडदिद्द कर्मवन्नु नानेकॆ इंदु माडिबिट्टॆ? नन्न स्वेच्छावर्तनॆयन्नु नोडि ब्राह्मणरु शापकॊट्टु नन्नन्नु भस्ममाडदे इरुवरे?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -432,6 +511,11 @@ As soon as he was thought of, Atri endued with wealth of penances came there.
 Beholding him exceedingly afflicted with grief on account of the death of his son, the immortal Atri comforted him with agreeable counsels.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवनु तन्न वंशकर्तारनन्नु स्मरिसिदनु. स्मरिसिद मात्रदल्लिये अल्लिगॆ तपोधन अत्रियु आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः संचिन्तयामास वंशकर्तारमात्मनः ।  
@@ -451,6 +535,11 @@ Beholding him exceedingly afflicted with grief on account of the death of his so
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्रशोकदिंद संकटपडुत्तिद्द निमियन्नु नोडि अव्यय अत्रियु इष्टवाद मत्तु मदुरवाद मातुगळिंद संतैसिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -477,6 +566,11 @@ Beholding him exceedingly afflicted with grief on account of the death of his so
 He said unto him, 'O Mini, this rite that thou hast conceived, is a sacrifice in honour of the Pitris.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“निमे! तपोधन! नीनु पितृयज्ञवन्नु संकल्पिसि माडिरुवॆ. इदरिंद नीनु भयपडबेड. पूर्वदल्लि स्वयं ब्रह्मने ई धर्मवन्नु कंडुकॊंडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निमे संकल्पितस्तेऽयं पितृयज्ञस्तपोधन ।  
@@ -497,6 +591,11 @@ He said unto him, 'O Mini, this rite that thou hast conceived, is a sacrifice in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्वयंभुविहितवाद धर्मवन्ने नीनु संकल्पिसि आचरिसिरुवॆ. स्वयंभुवल्लदे बेरॆ यारु ताने श्राद्धद विधियन्नु आचरिसबल्लरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽयं स्वयम्भुविहितो धर्मः संकल्पितस्त्वया।  
@@ -516,6 +615,11 @@ He said unto him, 'O Mini, this rite that thou hast conceived, is a sacrifice in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्र! स्वयंभुविहितवाद उत्तम श्राद्धविधियन्नु निनगू हेळुत्तेनॆ. अदन्नु केळि अदरंतॆये माडु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -538,6 +642,11 @@ He said unto him, 'O Mini, this rite that thou hast conceived, is a sacrifice in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तपोधन! मॊदलु मंत्रपूर्वकवागि अग्निकरणवन्नु माडि नंतर अग्निगू, सोमनिगू, वरुणनिगू, नित्यवू पितृगळॊंदिगिरुव विश्वेदेवरिगू मंत्रपूर्वकवागि होममाडबेकु. स्वयं स्वयंभुवे इवरॆल्लरिगू पितृयज्ञदल्लि हविर्भागगळन्नु कल्पिसिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -566,6 +675,11 @@ He said unto him, 'O Mini, this rite that thou hast conceived, is a sacrifice in
 Let no fear be thine, O thou that art possessed of the wealth of asceticism! The Grandsire Brahman himself, in days of old, laid it down!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर श्राद्धक्कॆ आधारभूतळाद पृथ्वियन्नु वैष्णवी, काश्यपी, मत्तु अक्षय ऎंब नामगळिंद स्तुतिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्तोतव्या चेह पृथिवी निवापस्येह धारिणी।  
@@ -585,6 +699,11 @@ Let no fear be thine, O thou that art possessed of the wealth of asceticism! The
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! नीरन्नु तरुवाग विभु वरुणनन्नु स्तुतिसबेकु. बळिक अग्नियन्नू सोमनन्नू तृप्तिगॊळिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -609,6 +728,11 @@ Let no fear be thine, O thou that art possessed of the wealth of asceticism! The
 <details><summary>Ganguli</summary>
 
 This rite that thou hast conceived has been ordained by the Self-born himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वयंभुवनिंद पितृगळॆंब हॆसरिन देवतॆगळु निर्मितरागिद्दारॆ. ऊष्मपरॆंब आ सुमहाभागरिगू अवनु श्राद्धदल्लि भागगळन्नु कल्पिसिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -636,6 +760,11 @@ This rite that thou hast conceived has been ordained by the Self-born himself.
 Who else than the Self-born could ordain this ritual in Sraddhas?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्राद्धदिंद ऊष्मपरन्नु अर्चिसिदरॆ पितृगळु पापदिंद मुक्तरागुत्तारॆ. हिंदॆ स्वयंभवु कंड पितृवंशगळु एळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते श्राद्धेनार्च्यमाना वै विमुच्यन्ते ह किल्बिषात्।  
@@ -660,6 +789,11 @@ Who else than the Self-born could ordain this ritual in Sraddhas?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विश्वेदेवरु अग्निमुखरु. अवरू श्राद्धकर्मगळल्लि भागार्हरु ऎंदु मॊदले हेळिद्देनॆ. श्राद्धदल्लि भागार्हराद महात्मर नामगळन्नु हेळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -700,6 +834,25 @@ Who else than the Self-born could ordain this ritual in Sraddhas?
 I shall presently tell thee, O son, the excellent ordinance laid down in respect of Sraddhas. Ordained by the Self-born himself, O son, do thou follow it. Listen to me first! Having first performed the Karana on the sacred fire with the aid of Mantras, O thou that art possessed of wealth of penances, one should always pour libations next unto the deity of fire, and Soma, and Varuna. Unto the Viswedevas also, who are always the companions of the Pitris, the Self-born then ordained a portion of the offerings. The Earth also, as the goddess that sustains the offerings made at Sraddhas, should then be praised under the names of Vaishnavi, Kasyapi, and the inexhaustible. When water is being fetched for the Sraddha, the deity Varuna of great puissance should be praised. After this, both Agni and Soma should be invoked with reverence and gratified (with libations), O sinless one. Those deities that are called by the name of Pitris were created by the Self-born.
 
 Others also, highly blessed, viz., the Ushnapsa, were created by him. For all these shares have been ordained of the offerings made at Sraddhas. By adoring all these deities at Sraddhas, the ancestors of the persons performing them become freed from all sins. The Pitris referred to above as those created by the Self-born number seven. The Viswedevas having Agni for their mouth (for it is through Agni that they feed), have been mentioned before. I shall now mention the names of those high-souled deities who deserve shares of the offerings made at Sraddhas. Those names at Vala, Dhriti, Vipapa, Punyakrit, Pavana, Parshni, Kshemak, Divysanu, Vivaswat, Viryavat, Hrimat, Kirtimat, Krita, Jitatman, Munivirya, Diptaroman, Bhayankara, Anukarman, Pratia, Pradatri, Ansumat, Sailabha, Parama krodhi, Dhiroshni, Bhupati, Sraja, Vajrin, and Vari,--these are the eternal Viswedevas. There are others also whose names are Vidyutvarchas, Somavarchas, and Suryasri. Others also are numbered amongst them, viz., Somapa, Suryasavitra, Dattatman, Pundariyaka, Ushninabha, Nabhoda, Viswayu, Dipti, Chamuhara, Suresa, Vyomari, Sankara Bhava, Isa, Kartri, Kriti, Daksha, Bhuvana, Divya, Karmakrit, Ganita Panchavirya, Aditya, Rasmimat, Saptakrit, Somavachas, Viswakrit, Kavi, Anugoptri, Sugoptri, Naptri, and Iswara:--these highly blessed ones are numbered as the Viswedevas. They are eternal and conversant with all that occurs in Time.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सह, कृति, विपाप्मा, पुण्यकृत्, पावन, ग्राम्नि, क्षेम, समूह, दिव्यसानु, विवस्वान्, वीर्यवान्, ह्रीमान्, कीर्तिमान्, कृत, विपूर्व, सोमपूर्व, सूर्यश्री, सोमप, सूर्यसावित्र, दत्तात्मा, पुष्करीयक, उष्णिनाभ, नभोद, विश्वायु, दीप्ति, चमूहर, सुवेष, व्योमारि, शंकर, भव, ईश, कर्ता, कृति, दक्ष, भुवन, दिव्यकर्मकृत्, गणित, पंचवीर्य, आदित्य, रश्मिमान्, सप्तकृत्, सोमवर्च, विश्वकृत्, कवि, अनुगोप्ता, सुगोप्ता, नप्ता, ईश्वर, जितात्मा, मुनिवीर्य, दीप्तलोम, भयंकर, अतिकर्मा, प्रतीत, प्रदाता, अंशुमान्, शैलाभ, परमक्रोधी, धीरोष्णि, भूपति, स्रजी, वज्री, वर – इवरॆल्लरू सनातन विश्वेदेवरु. कालद गतिगोचरराद ई महाभागर कुरितु हेळिद्देनॆ. [^bmr_13_091_91_1] [^bmr_13_091_91_2] [^bmr_13_091_91_3] [^bmr_13_091_91_4] [^bmr_13_091_91_5] [^bmr_13_091_91_6] [^bmr_13_091_91_7]
+
+[^bmr_13_091_91_1]: बलं धृतिर्विपाप्मा (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_13_091_91_2]: पार्ष्णिः (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_13_091_91_3]: विद्युद्वर्चाः सोमवर्चाः (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_13_091_91_4]: पुंडरीयकः (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_13_091_91_5]: सुरेशश्च (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_13_091_91_6]: अनुकर्मा (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_13_091_91_7]: ई ऒंदु श्लोकवु भारत दर्शन/गीता प्रॆस् गळल्लि इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -766,6 +919,11 @@ Others also, highly blessed, viz., the Ushnapsa, were created by him. For all th
 The species of paddy which should not be offered at Sraddhas are those called Kodrava, and Pulka. Assafoetida also, among articles used in cooking, should not be offered, as also onions and garlic, the produce of the Moringa pterygosperma, Bauhinia Variegata, the meat of animals slain with envenomed shafts all varieties of Sucuribita Pepo, Sucuribita lagenaria, and black salt. The other articles that should not be offered at Sraddhas are the flesh of the domesticated hog, the meat of all animals not slaughtered at sacrifices, Nigella sativa, salt of the variety called Vid, the potherb that is called Sitapaki, all sprouts (like those of the bamboo), and also the Trapa bispinosa. All kinds of salt should be excluded from the offerings made at Sraddhas, and also the fruits of the Eugenia Jamblana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हारक धान्यगळन्नागली, क्षुद्रधान्यगळन्नागली श्राद्धदल्लि उपयोगिसबारदु. ऒग्गरणॆयल्लि हिंगन्नु उपयोगिसबारदु. तरकारिगळल्लि ईरुळ्ळि, बॆळ्ळुळ्ळि, नुग्गेकायि, कॆंचनाळ कायि, गज्जरि, बूदिगुंबुळ, सोरॆ मॊदलादवु, कप्पु बण्णद उप्पु, ग्रामवासी हंदिय मांस, अप्रोक्षित पदार्थगळु, कप्पुजीरिगॆ, निंबुप्पु, शीतपाकी, मॊळकॆबंदिरुव धान्यगळु, शृंगाटक मॊदलाद बळ्ळिगळु – इवुगळन्नु श्राद्धदल्लि उपयोगिसबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्राद्धेयानि धान्यानि कोद्रवाः पुलकास्तथा।  
@@ -812,6 +970,11 @@ The species of paddy which should not be offered at Sraddhas are those called Ko
 All articles, again, upon which any one has spat or upon which tears have fallen should not be offered at Sraddhas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल विधद उप्पन्नू नेरळॆय हण्णन्नू वर्जिसबेकु. सीनु मत्तु कण्णीरिनिंद दूषित पदार्थगळन्नु श्राद्धदल्लि वर्जिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्जयेल्लवणं सर्वं तथा जम्बूफलानि च।  
@@ -835,6 +998,11 @@ All articles, again, upon which any one has spat or upon which tears have fallen
 <details><summary>Ganguli</summary>
 
 Among offerings made to the Pitris or with the Havya and Kavya offered to the deities, the potherb called Sudarsana (Menispermum tomentosum, Rox) should not be included. Havi mixed with this is not acceptable to Pitris.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितृतर्पणद समयदल्लागली, हव्य-कव्यगळ समयदल्लागली नायिय दर्शनवु गर्हितवादुदु. नायियु नोडिद हविस्सन्नु पितृगळागली देवतॆगळागली इष्टपडुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -868,6 +1036,11 @@ Among offerings made to the Pitris or with the Havya and Kavya offered to the de
 <details><summary>Ganguli</summary>
 
 From the place where the Sraddha is being performed, the Chandala and the Swapacha should be excluded, as also all who wear clothes steeped in yellow, and persons affected with leprosy, or one who has been excasted (for transgressions), or one who is guilty of Brahmanicide, or a Brahmana of mixed descent or one who is the relative of an excasted man.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पिंडप्रदानद समयदल्लि चंडालनागली श्वपचनागली इरबारदु. काषायवस्त्रवन्नु धरिसिदवनु, कुष्ठरोगि, पतित, ब्रह्महत्यॆमाडिदवनु, संकरयोनियल्लि हुट्टिद ब्राह्मण, धर्मभ्रष्ट संबंधि – इवरुगळन्नु विद्वांसरु श्राद्धदल्लि वर्जिसबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -905,6 +1078,11 @@ From the place where the Sraddha is being performed, the Chandala and the Swapac
 These all should be excluded by persons possessed of wisdom from the place where a Sraddha is being performed,' Having said these words in days of old unto the Rishi Nimi of his own race, the illustrious Atri possessed of wealth of penances then went back to the Grandsire's assembly in Heaven.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ स्ववंशजनाद ऋषिगॆ हीगॆ हेळि तपोधन भगवान् अत्रियु पितामहन दिव्य सभॆगॆ तॆरळिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवमुक्त्वा भगवान् स्ववंश्यं तमृषिं पुरा।  
@@ -914,6 +1092,11 @@ These all should be excluded by persons possessed of wisdom from the place where
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पूर्वकालमें अपने वंशज निमि ऋषिको श्राद्धके विषयमें यह उपदेश देकर तपस्याके धनी भगवान् अत्रि ब्रह्माजीकी दिव्य सभामें चले गये॥४५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि श्राद्धकल्प ऎन्नुव तॊंभत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -29,6 +29,11 @@ title_full = "117 कुत्तेका शरभकी योनिमें
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ व्याघ्रवु तानु कॊंद मृगगळन्नु तिंदु तृप्तनागि आश्रमद समीपदल्लि मलगिद्दाग अल्लिगॆ मेलॆद्दु बंद मेघदोपादियल्लि मदिसिद आनॆयॊंदु आगमिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्याघ्रश्चोटजमूलस्थस्तृप्तः सुप्तो हतैर्मृगैः ।  
@@ -59,6 +64,11 @@ _भीष्मजी कहते हैं—_ राजन्! वह बा
 "Bhishma said, 'The dog transformed into a tiger, gratified with the flesh of slain beasts, slept at his ease. One day as he lay on the yard of the hermitage, an infuriated elephant came there, looking like a risen cloud. Of huge stature, with rent cheeks, having signs of the lotus on his body, and with broad frontal globes, the animal had long tusks and a voice deep as that of the clouds. Beholding that infuriated elephant, proud of his strength, approaching towards him, the tiger agitated with fear, sought the protection of the Rishi. That best of sages thereupon transformed the tiger into an elephant.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदर गंडस्थळदिंद मदोदकवु सुरियुत्तित्तु. अदर विशाल कुंभस्थलद मेलॆ कमलद चिह्नॆयित्तु. सुंदर दंतगळिद्द आ महाकायवु मेघदंतॆ गंभीरवागि घींगकरिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभिन्नकरटः प्रांशुः पद्मी विततकुम्भकः।  
@@ -82,6 +92,11 @@ _भीष्मजी कहते हैं—_ राजन्! वह बा
 <details><summary>Ganguli</summary>
 
 The real elephant, seeing an individual of his own species, huge as mass of clouds, became terrified.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मदगर्वितनागि मुंदॆ बरुत्तिद्द आ मदिसिद आनॆयन्नु नोडि व्याघ्रवु आनॆय भयदिंद नडुगुत्ता ऋषिय शरणुहॊक्कितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +124,11 @@ The real elephant, seeing an individual of his own species, huge as mass of clou
 The Rishi's elephant then, freckled with the dust of lotus filaments, dived delightfully into lakes overgrown with lotuses and wandered by their banks indented with rabbit holes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग ऋषिसत्तमनु आ व्याघ्रक्कॆ कुंजरतॆयन्नु नीडिदनु. महामेघदंतिद्द आ आनॆयन्नु नोडि, बंदिद्द आनॆयु भयगॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽनयत् कुञ्जरत्वं व्याघ्रं तमृषिसत्तमः।  
@@ -128,6 +148,11 @@ The Rishi's elephant then, freckled with the dust of lotus filaments, dived deli
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर आनॆय रूपदल्लिद्द आ नायियु कमलगळ समूहगळल्लियू गहन सल्लकीलतॆगळ मध्यवू नुग्गुत्ता कमल परागदिंद विभूषितवागि मुददिंद संचरिसुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +184,11 @@ The Rishi's elephant then, freckled with the dust of lotus filaments, dived deli
 A considerable time elapsed in this way.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॊम्मॆ आ सुंदर मुखद आनॆयु तिरुगाडुत्ता ऋषिय आश्रमद बळियू बरुत्तित्तु. हीगॆ अनेक दिनगळु कळॆदुहोदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कदाचिद् भ्रममाणस्य हस्तिनः सम्मुखं तदा।  
@@ -183,6 +213,11 @@ A considerable time elapsed in this way.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ आ प्रदेशक्कॆ ऎणॆगॆंपिन बण्णद कूदलिन सिंहवॊंदु आगमिसितु. गिरिकंदरगळल्लि हुट्टिद्द आ भयंकर सिंहवु आनॆगळ कुलगळन्ने नाशपडिसुवंथद्दागित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +244,11 @@ A considerable time elapsed in this way.
 One day as the elephant was cheerfully striding along the vicinity of the hermitage, there came before him unto that spot a maned lion born in a mountain cave and accustomed to slay elephants. Beholding the lion coming, the Rishi's elephant, from fear of life, began to tremble and sought the protection of the sage. The sage thereupon transformed that prince of elephants into a lion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुंदॆ बरुत्तिद्द आ सिंहवन्नु नोडि सिंहक्कॆ हॆदरिद आनॆयु भयातुरनागि नडुगुत्ता ऋषियन्नु शरणुहॊक्कितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्वा सिंहमायान्तं नागः सिंहभयार्दितः।  
@@ -228,6 +268,11 @@ One day as the elephant was cheerfully striding along the vicinity of the hermit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग मुनियु आनॆगॆ सिंहत्ववन्नु नीडिदनु. तन्न जातिय सिंहदंतॆये आद आ आनॆयन्नु, बंदिद्द सिंहवु गणनॆगे तॆगॆदुकॊळ्ळलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +304,11 @@ One day as the elephant was cheerfully striding along the vicinity of the hermit
 As the wild lion was an animal of same species with himself, the Rishi's lion no longer feared him. On the other hand, the wild lion seeing a stronger beast of his own species before him, became terrified. The Rishi's lion began to dwell in that hermitage within the forest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरण्यद सिंहवु तन्न ऎदुरिगिद्द सिंहवन्नु नोडि भयगॊंडु ओडि होयितु. सिंहद रूपदल्लिद्द आ नायियु आश्रमदल्लिये वासमाडतॊडगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा च सोऽभवत् सिंहो वन्यो भयसमन्वितः।  
@@ -278,6 +328,11 @@ As the wild lion was an animal of same species with himself, the Rishi's lion no
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जीववन्नु उळिसिकॊळ्ळुव इच्छॆयिद्द मत्तु भयभीत क्षुद्र पशुगळु आ सिंहद भयदिंद आश्रमद समीपदल्लियू सुळिदाडुत्तिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -304,6 +359,11 @@ As the wild lion was an animal of same species with himself, the Rishi's lion no
 <details><summary>Ganguli</summary>
 
 Through fear of that animal, the other animals no longer ventured to approach the hermitage. Indeed, they all seemed to be inspired with fear about the safety of their lives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ कालयोगदिंद सर्वप्राणिगळन्नू हिंसिसुव, बलशाली, रक्तवन्नु कुडियुव, नानासत्त्वभयंकर, ऎंटु कालुगळिद्द, कण्णुगळु मेल्मुखवागिद्द वनगोचर शरभवॊंदु आ सिंहवन्नु संहरिसलु मुनिय आश्रमक्कॆ बंदितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -362,6 +422,11 @@ Some time after one day, a slayer of all animals, possessed of great strength in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! आग मुनियु आ सिंहवन्नु बलोत्कट शरभवन्नागि माडिदनु. वन्य शरभवु मुनिय मुंदिद्द बलशाली अत्युग्र  शरभवन्नु नोडि भयदिंद ओडिहोयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं मुनिः शरभं चक्रे बलोत्कटमरिंदम।  
@@ -394,6 +459,11 @@ Some time after one day, a slayer of all animals, possessed of great strength in
 Indeed he came to that very hermitage for the object of slaying the Rishi's lion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ मुनियिंद शरभस्थानदल्लिरिसल्पट्टिद्द आ नायियु शारभ्यत्ववन्नु पडॆदु मुनिय बळियल्लिये वासवागिद्दुकॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवं शरभस्थाने संन्यस्तो मुनिना तदा ॥ १५ ॥  
@@ -419,6 +489,11 @@ Indeed he came to that very hermitage for the object of slaying the Rishi's lion
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अग आ शरभक्कॆ हॆदरिद सर्व मृगगणगळू भयदिंद जीववन्नु उळिसिकॊळ्ळलु बयसि दिक्कुदिक्कुगळल्लि ओडि होदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,6 +528,11 @@ Seeing this, the sage transformed his lion into a Sarabha of great strength. The
 "The sage said, 'O dog, thou wert first transformed into a leopard. From a leopard thou wert then made a tiger. From a tiger thou wert next transformed into an elephant with the temporal juice trickling down thy cheeks. Thy next transformation was into a lion. From a mighty lion thou wert then transformed into a Sarabha. Filled with affection for thee, it was I that transformed thee into these diverse shapes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू प्राणिवधॆयल्लिये निरतनागि मांसाशियागिद्द आ दुष्ट शरभवु फलमूलगळन्नु तिन्नलु इच्छिसुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरभोऽप्यतिसंहृष्टो नित्यं प्राणिवधे रतः ॥ १७ ॥  
@@ -478,6 +558,11 @@ Seeing this, the sage transformed his lion into a Sarabha of great strength. The
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग नायियागि हुट्टिद्द आ बलशाली शरभवु रक्तदाहदिंद पीडितनागि कृतज्ञतॆयिल्लदे अदे मुनियन्नु कॊल्ललु बयसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -582,6 +667,11 @@ Seeing this, the sage transformed his lion into a Sarabha of great strength. The
 Thou didst not, and dost not, belong by birth, to any of those species.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग तन्न तपःशक्तिय ज्ञानदृष्टियिंद अदर इंगितवन्नु तिळिदुकॊंड महाप्राज्ञ मुनियु नायिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तेन तपःशक्त्या विदितो ज्ञानचक्षुषा ॥ १९ ॥  
@@ -613,6 +703,11 @@ Thou didst not, and dost not, belong by birth, to any of those species.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नायियागिद्द नीनु चिरतॆयादॆ. चिरतॆयागिद्दवनु हुलियादॆ. व्याघ्रदिंद आनॆयादॆ मत्तु मदिसिद आनॆयागिद्दवनु सिंहत्ववन्नु पडॆदुकॊंडॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -654,6 +749,13 @@ Thou didst not, and dost not, belong by birth, to any of those species.
 Since, however, O sinful wretch, thou desirest to stay me who have done thee no injury, thou shalt return to thy own species and be a dog again.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अतिबलसंयुक्तनाद सिंहदिंद पुनः शरभनादॆ. नीच कुलदल्लि हुट्टिद्दरू स्नेहबॆळॆदुदरिंद निन्नन्नु नानु परित्यजिसलिल्ल.
+
+यावुदे रीतिय पापभाववू इल्लद नन्नन्ने पापियाद नीनु हिंसिसलु इच्छिसुत्तिरुवॆ. आदुदरिंद निन्नदे योनियन्नु पडॆदुकॊंडु नीनु नायिये आगुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया स्नेहपरीतेन विसृष्टो न कुलान्वयः।  
@@ -691,6 +793,11 @@ Since, however, O sinful wretch, thou desirest to stay me who have done thee no 
 After this, that mean and foolish animal of wicked soul, transformed into a Sarabha once more assumed, in consequence of the Rishi's curse, his own proper form of a dog.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषियिंद शप्तवाद आ दुष्टात्म शरभवु मुनिजनर द्वेषदिंदागि पुनः तन्न नायिय रूपवन्नु पडॆदुकॊंडितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मुनिजनद्वेष्टा दुष्टात्मा प्राकृतोऽबुधः।  
@@ -700,6 +807,11 @@ After this, that mean and foolish animal of wicked soul, transformed into a Sara
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महर्षिके इस प्रकार शाप देते ही वह मुनिजनद्रोही दुष्टात्मा नीच और मूर्ख शरभ फिर कुत्तेके रूपमें परिणत हो गया॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि शांति पर्वदल्लि राजधर्म पर्वदल्लि ऋषिर्संवाद ऎन्नुव नूराहदिनेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

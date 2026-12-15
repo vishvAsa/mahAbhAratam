@@ -14,6 +14,11 @@ title_full = "109 पृथ्वीपर गंगाजीके उतरन
 
 पृथ्वीपर गंगाजीके उतरने और समुद्रको जलसे भरनेका विवरण तथा सगरपुत्रोंका उद्धार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+हरनु ऒप्पिकॊंडु गणगळॊंदिगॆ हिमालयद मेलॆ निंतु गंगॆयन्नु धरिसिदुदु (1-10). गंगॆयु समुद्रवन्नु तुंबिसिदुदु; सागररन्नु पावनगॊळिसिदुदु (11-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "109 पृथ्वीपर गंगाजीके उतरन
 <details><summary>Ganguli</summary>
 
 "Lomasa said, 'The blessed God having heard what Bhagiratha had said, and with a view to doing what was agreeable to the residents of heaven, replied to the king, saying, 'So let it be. O most righteous of the protectors of men, O (prince) of a powerful arm!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “भगीरथन मातन्नु केळि मत्तु देवतॆगळ हितक्कागि भगवंतनु राजनिगॆ ई रीति उत्तरिसिदनु.
+
+“महाबाहो! नृपसत्तम! गगनदिंद कॆळबीळुव शिवॆ, पुण्यॆ, दिव्य देवनदियन्नु निनगोस्कर धरिसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +80,11 @@ _लोमशजी कहते हैं—_ राजन्! राजा भ
 For thy sake I shall sustain the river of the gods, when she will take her descent from the sky, she who is pure and blessed and divine, O (king) of a mighty arm!' Saying this, he came to the snowy mountain, surrounded by his attendants, of awful mien, and with uplifted weapons of diverse forms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! हीगॆ हेळि अवनु नाना तरहद घोर आयुधगळन्नु हिडिद गणगळिंद सुत्तुवरॆयल्पट्टु हिमालयक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा महाबाहो हिमवन्तमुपागमत् ।  
@@ -93,6 +110,11 @@ For thy sake I shall sustain the river of the gods, when she will take her desce
 <details><summary>Ganguli</summary>
 
 And standing there, he said to Bhagiratha, the most praiseworthy of men, 'O (prince) of a powerful arm! do thou pray to the river, the daughter of the king of mountains. I shall sustain that most praiseworthy of rivers when she falls down from the third region of the world (heaven).'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि निंतु नरश्रेष्ठ भगीरथनिगॆ हेळिदनु: “महाबाहो! ईग शैलराजसुतॆ नदियल्लि प्रार्थनॆमाडु. स्वर्गदिंद बीळुत्तिरुव आ नदिश्रेष्ठॆयन्नु धरिसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -131,6 +153,15 @@ And standing there, he said to Bhagiratha, the most praiseworthy of men, 'O (pri
 <details><summary>Ganguli</summary>
 
 Having heard these words uttered by Siva, the king became devout (in heart), made obesiance and directed his thoughts towards Ganga. Then the delightful (river), of pure water in being so thought of by the king, and seeing that the great lord (Siva) was standing (to receive her fall), came down all of a sudden from the sky. And seeing that she had taken her leap from the sky, the gods, together with the mighty saints, the Gandharvas, the snakes, and the Yakshas, assembled there as spectators.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शर्वन ई मातन्नु केळि राजनु संतोषदिंद विनीतनागि, तलॆबागि नमस्करिसि तन्न मनस्सिनॊंदिगॆ गंगॆयन्नु नॆनॆदनु.
+
+आग तन्नन्ने चिंतिसुत्तिरुव राज मत्तु अल्ले निंतिरुव ईशाननन्नु नोडि रम्य पुण्यजलॆयु ऒम्मॆगे जोरागि गगनदिंद कळचि धुमुकिदळु.
+
+धुमुकि बरुत्तिद्द अवळन्नु नोडि देवतॆगळॊंदिगॆ महर्षिगळू, गंधर्व-उरग-राक्षसरू कूड नोडलु बंदु सेरिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -176,6 +207,13 @@ Having heard these words uttered by Siva, the king became devout (in heart), mad
 Then came down from the sky Ganga, the daughter of the snowy mountain. And her whirlpools were raging, and she was teeming with fishes and sharks. O king! she directing her course towards the sea, separated herself, into three streams; and her water was bestrewn with piles of froth, which looked like so many rows of (white) ganders.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग मीनु-मॊसळॆगळ महा संकुलगळॆल्लवन्नू तन्नल्लिट्टुकॊंड हिमवंतन मगळु गंगॆयु गगनदिंद धुमुकि बिद्दळु.
+
+राजन्! आग हरनु तन्न ललाटद मेलॆ बीळुत्तिद्द गगनमेखलॆ गंगॆयन्नु मुत्तुगळन्नु हारदल्लि पोणिसुवंतॆ धरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुद्‌धृतमहावर्ता मीनग्राहसमाकुला ।  
@@ -207,6 +245,17 @@ Then came down from the sky Ganga, the daughter of the snowy mountain. And her w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! प्रवाहवन्नु कट्टिहिडिदुदरिंदुंटाद नॊरॆयिंद अल्लि आ समुद्रगॆयु हंसगळ सालिनंतॆ कंडळु. अवळु हॊरबरलु प्रयत्निसुत्ता[^bmr_03_108_108_1] मूरु धारॆगळागि चिम्मिदळु.
+
+[^bmr_03_108_108_1]: सर्पगळंतॆ कोपदिंद कष्टदल्लि नुसुळिबरुत्ता
+
+अवळु ऒम्मॆम्मॆ सिट्टिनिंद भुसुगुट्टि रोषदल्लि मुन्नुग्गुववळंतॆ मत्तु इन्नॊम्मॆ तन्नदे नॊरॆय सीरॆयन्नुट्टु, अमलिनल्लि जोलाडिबरुव स्त्रीयंतॆ तोरुत्तिद्दळु. इन्नॊम्मॆ अवळ प्रवाहदल्लि इंपाद नादवन्नु माडुत्ता बरुववळंतॆ कंडु बरुत्तिद्दळु.
+
+ई रीति हलवु प्रकारगळल्लि हलवन्नु माडुत्ता गगनवन्नु बिट्टु भूमिय तलवन्नु तलुपिद अवळु भगीरथनिगॆ हेळिदळु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -250,6 +299,11 @@ Then came down from the sky Ganga, the daughter of the snowy mountain. And her w
 And crooked and tortuous in the movement of her body, at places; and at others stumbling at it were; and covered with foam as with a robe: she went forward like a woman drunk. And elsewhere, by virtue of the roar of her waters, she uttered loud sounds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“महाराज! नानु याव मार्गदल्लि होगबेकॆन्नुवुदन्नु नीने तोरिसु. भूपती! निनगोस्करवे नानु भूमिगॆ इळिदु बंदिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दर्शयस्व महाराज मार्गं केन व्रजाम्यहम्।  
@@ -274,6 +328,11 @@ And crooked and tortuous in the movement of her body, at places; and at others s
 <details><summary>Ganguli</summary>
 
 Thus assuming very many different aspects, when she fell from the sky, and reached the surface of the earth, she said to Bhagiratha, 'O great king! show me the path that I shall have to take. O lord of the earth! for thy sake have I descended to the earth.' Having heard these words, king Bhagiratha directed his course towards the spot where lay those bodies of mighty Sagara's sons, in order that, O most praiseworthy of men, the holy water might flood (the same).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरश्रेष्ठ! ई मातुगळन्नु केळिद राज भगीरथनु आ पुण्य जलदिंद पावनगॊळिसलु महात्म सागरर शरीरगळिरुवल्लि होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -309,6 +368,13 @@ Thus assuming very many different aspects, when she fell from the sky, and reach
 <details><summary>Ganguli</summary>
 
 Having achieved the task of sustaining Ganga, Siva, saluted by men, went to Kailasa the most praiseworthy of mountains, accompanied by the celestials.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंगॆयन्नु धरिसि लोकमस्कृत हरनु देवतॆगळॊंदिगॆ पर्वतश्रेष्ठ कैलासक्कॆ होदनु.
+
+गंगॆयॊडनॆ नृपनु समुद्रवन्नु तलुपिदॊडनॆये वरुणालय समुद्रवु तुंबिकॊंडितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -349,6 +415,11 @@ Having achieved the task of sustaining Ganga, Siva, saluted by men, went to Kail
 And the protector of men (Bhagiratha) accompanied by Ganga reached the sea; and the sea, the abode of Varuna, was quickly filled. And the king adopted Ganga as a daughter of himself, and at that spot offered libations of water to the names of his forefathers; thus was his heart's wish fulfilled. Thus asked by thee, I have narrated the whole story how Ganga running in three streams, was brought down to the earth for filling the sea; how the mighty saint had drunk up the sea for a particular reason, and how, O lord!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपतियादरो अल्लि गंगॆयन्नु तन्न मगळागि माडिकॊंडनु मत्तु पितृगळिगॆ नीरन्नित्तु पूर्णमनोरथनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितॄणां चोदकं तत्र ददौ पूर्णमनोरथः।  
@@ -383,6 +454,11 @@ And the protector of men (Bhagiratha) accompanied by Ganga reached the sea; and 
 Vatapi, the slayer of Brahmanas, was destroyed by Agastya.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! महाराज! गंगॆयु समुद्रवन्नु तुंबिसलु धरॆगिळिदु त्रिपथॆयादद्दु हेगॆ, याव कारणक्कॆ महात्म अगस्त्यनु ब्राह्मणर अन्नवाद वातापियन्नु नाशगॊळिसिद मत्तु समुद्रवन्नु कुडिद ऎंब निन्न प्रश्नॆगळिगॆ इवॆल्लवन्नू हेळिदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूरणार्थं समुद्रस्य पृथिवीमवतारिता ।  
@@ -395,6 +471,11 @@ Vatapi, the slayer of Brahmanas, was destroyed by Agastya.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज! समुद्रको भरनेके लिये ही गंगा पृथ्वीपर उतारी गयी थी। राजन्! देवताओंने कालेय नामक दैत्योंको जिस प्रकार मार गिराया और कारणवश महात्मा अगस्त्यने जिस प्रकार समुद्र पी लिया तथा उन्होंने ब्राह्मणोंकी हत्या करनेवाले वातापि नामक दैत्यको जिस प्रकार नष्ट किया, वह सब प्रसंग, जिसके विषयमें तुमने पूछा था, मैंने बता दिया॥२०-२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि सगरसंततिकथनदल्लि नूराऎंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

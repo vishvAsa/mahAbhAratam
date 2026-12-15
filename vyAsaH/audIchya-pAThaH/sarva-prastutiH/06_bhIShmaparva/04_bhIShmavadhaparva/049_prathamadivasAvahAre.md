@@ -646,6 +646,11 @@ As is the construction of an embankment when the waters have disappeared, so is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मदिसिद आनॆय विक्रमवुळ्ळ अवनु मेलॆ बीळलु निन्नवरु एळु रथिकरु मृत्युविन दाडॆगळ मध्यॆ होगुत्तिरुव मद्रराजनन्नु रक्षिसुव सलुवागि अवनन्नु ऎल्ल कडॆगळिंद सुत्तुवरॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमापतन्तं सम्प्रेक्ष्य मत्तवारणविक्रमम् ॥ २८ ॥  
@@ -774,6 +779,11 @@ Then the mighty-armed Bhishma, roaring like the very clouds, and taking up a bow
 And beholding that mighty car-warrior and great bowman thus rushing, the Pandava host began to tremble like a boat tossed by a violence of the tempest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग महाबाहु भीष्मनु मोडदंतॆ गर्जिसुत्ता नाल्कु मॊळ उद्दद धनुस्सन्नु हिडिदु शंखन कडॆगॆ धाविसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भीष्मो महाबाहुर्विनद्य जलदो यथा।  
@@ -793,6 +803,11 @@ And beholding that mighty car-warrior and great bowman thus rushing, the Pandava
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु आक्रमणिसि बरुत्तिद्द आ महेष्वास महाबलनन्नु नोडि पांडव सेनॆयु भिरुगाळिगॆ सिलुकिद नावॆयंतॆ संत्रस्तगॊंडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -817,6 +832,11 @@ And beholding that mighty car-warrior and great bowman thus rushing, the Pandava
 <details><summary>Ganguli</summary>
 
 Then Arjuna, quickly advancing, placed himself in front of Sankha, thinking that Sankha should, then be protected from Bhishma. And then the combat commenced between Bhishma and Arjuna. And loud cries of oh and alas arose among the warriors engaged in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनिंद अवनन्नु रक्षिसलोसुग अर्जुननु त्वरॆमाडि शंखन मुंदॆ बंदु निल्ललु युद्धवु नडॆयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -850,6 +870,11 @@ Then Arjuna, quickly advancing, placed himself in front of Sankha, thinking that
 And one force seemed to merge into another force. And thus all were filled with wonder.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि युद्धमाडुत्तिरुव योधरल्लि महा हाहाकारवुंटायितु. तेजस्सु तेजस्सन्नु सेरिदंतॆ ऎंदु विस्मितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हाहाकारो महानासीद् योधानां युधि युध्यताम्।  
@@ -875,6 +900,11 @@ And one force seemed to merge into another force. And thus all were filled with 
 Then Salya, mace in hand, alighting from his large car, slew, O bull of Bharata's race, the four steeds of Sankha. Jumping down from his car thus deprived of steeds, and taking a sword, Sankha ran towards Vibhatsu's car and (mounting on it) was once more at his ease.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आग गदापाणि शल्यनु महारथदिंद कॆळगिळिदु शंखन नाल्कू कुदुरॆगळन्नु वधिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ शल्यो गदापाणिरवतीर्य महारथात्।  
@@ -894,6 +924,11 @@ Then Salya, mace in hand, alighting from his large car, slew, O bull of Bharata'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒडनॆये शंखनु खड्गवन्नु हिडिदु अश्वगळु हतवागिद्द रथदिंद हारि बीभत्सुविन रथवन्नु एरि शांतनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -918,6 +953,11 @@ Then Salya, mace in hand, alighting from his large car, slew, O bull of Bharata'
 <details><summary>Ganguli</summary>
 
 And then there fell from Bhishma's car innumerable arrows by which were covered the entire welkin and the earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग भीष्मन रथदिंद वेगवागि बरुत्तिद्द पतत्रिगळु अंतरिक्ष-भूमिगळन्नु ऎल्लकडॆगळिंदलू मुसुकिबिट्टवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -945,6 +985,11 @@ And then there fell from Bhishma's car innumerable arrows by which were covered 
 And that foremost of smiters, Bhishma, slaughtered with his arrows the Panchala, the Matsya, the Kekaya, and the Prabhadraka host.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रहरिगळल्लि श्रेष्ठ भीष्मनु मार्गणगळिंद पांचाल, मत्स्य, केकय मत्तु प्रभद्रकरन्नु उरुळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चालानथ मत्स्यांश्च केकयांश्च प्रभद्रकान्।  
@@ -969,6 +1014,11 @@ And that foremost of smiters, Bhishma, slaughtered with his arrows the Panchala,
 <details><summary>Ganguli</summary>
 
 And soon abandoning in that battle, Pandu's son (Arjuna) capable of drawing the bow with even his left hand, Bhishma rushed towards Drupada, the king of the Panchalas, surrounded by his host. And he soon covered his dear relative with innumerable arrows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु अनंतर समरदल्लि पांडव सव्यसाचियन्नु बिट्टु पांचाल्य द्रुपदन सेनॆगॆ मुत्तिगॆ हाकि, आ प्रिय संबंधियन्नु बहळ शरगळिंद मुच्चिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1003,6 +1053,11 @@ And soon abandoning in that battle, Pandu's son (Arjuna) capable of drawing the 
 Like a forest consumed by fire at the end of winter, the troops of Drupada were seen to be consumed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+छळिगालद अंत्यदल्लि काड्गिच्चु वनगळन्नु सुट्टुहाकुवंतॆ अवन शरगळु द्रुपदन सेनॆयन्नु सुट्टुबिट्टंतॆ तोरितु. रणदल्लि भीष्मनु हॊगॆयिल्लद बॆंकियंतॆ निंतिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निनेव प्रदग्धानि वनानि शिशिरात्यये ॥ ४४ ॥  
@@ -1029,6 +1084,11 @@ Like a forest consumed by fire at the end of winter, the troops of Drupada were 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मध्याह्नदल्लि तेजस्सिनिंद उरियुत्तिरुव सूर्यनन्नु हेगो हागॆ भीष्मनन्नु नोडलु पांडवर योधरिगॆ शक्यवागलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1062,6 +1122,11 @@ Like a forest consumed by fire at the end of winter, the troops of Drupada were 
 <details><summary>Ganguli</summary>
 
 And Bhishma stood in that battle like a blazing fire without smoke, or like the Sun himself at midday scorching everything around with his heat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+छळियिंद आर्दितराद हसुगळु त्रातारनन्नु पडॆयदे हुडुकाडुवंतॆ भयपीडितराद पांडवरु ऎल्लकडॆ नोडतॊडगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1110,6 +1175,11 @@ And Bhishma stood in that battle like a blazing fire without smoke, or like the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! पांडुसैन्यगळल्लि हतरागदे उळिद सेनॆयल्लि निरुत्साहवुंटागि महा हाहाकारवुंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हते विप्रद्रुते सैन्ये निरुत्साहे विमर्दिते।  
@@ -1129,6 +1199,11 @@ And Bhishma stood in that battle like a blazing fire without smoke, or like the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग शांतनव भीष्मनु निल्लिसदे धनुस्सन्नु मंडलाकारवागि सॆळॆदु उरियुत्तिद्द तीक्ष्णमॊनॆगळिंद कूडिद सर्पगळंतिरुव बाणगळन्नु बिडुत्तले इद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1153,6 +1228,11 @@ And Bhishma stood in that battle like a blazing fire without smoke, or like the 
 <details><summary>Ganguli</summary>
 
 The combatants of the Pandavas were not able to even look at Bhishma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आ यतव्रतनु ऎल्ल दिक्कुगळन्नू ऒंदे मार्गवागि माडुत्ता पांडवरथिकरन्नु करॆ करॆदु हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1185,6 +1265,11 @@ The combatants of the Pandavas were not able to even look at Bhishma.
 And afflicted with fear, the Pandava host cast its eyes around, and not beholding any protector, looked like a herd of kine afflicted by cold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिंद सदॆबडियल्पट्ट आ सेनॆयु भग्नवागलु दिनकरनु अस्तनादनु. ऎल्लकडॆ एनू काणुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सैन्येषु भग्नेषु मथितेषु च सर्वशः।  
@@ -1214,6 +1299,11 @@ Slaughtered or retreating in despondence being crushed the while, loud cries, O 
 [^g6_6_49_2_n2]: The sense is that Arjuna representing one force, and Bhishma another, the two forces seemed to mingle, into one another, like one bolt of heaven against another, as one may say.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! भीष्मनु निल्लिसदे इद्दुदन्नु नोडि पांडवरु तम्म सेनॆगळन्नु महाहवदिंद हिंदॆ तॆगॆदुकॊंडरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मं च समुदीर्यन्तं दृष्ट्‌वा पार्था महाहवे।  
@@ -1223,6 +1313,11 @@ Slaughtered or retreating in despondence being crushed the while, loud cries, O 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतश्रेष्ठ! इधर, उस महान् युद्धमें भीष्मका वेग अधिकाधिक प्रचण्ड होता जा रहा था, यह देख कुन्तीके पुत्रोंने अपनी सेनाओंको युद्धक्षेत्रसे पीछे हटा लिया॥५३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भीष्मवध पर्वदल्लि प्रथमदिवसावहार ऎन्नुव नल्वत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

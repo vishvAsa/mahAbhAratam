@@ -14,6 +14,11 @@ title_full = "069 उत्तराका विलाप और भगवा�
 
 उत्तराका विलाप और भगवान् श्रीकृष्णका उसके मृत बालकको जीवन-दान देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मूर्छॆयिंद ऎच्चॆद्द उत्तरॆयु पुनः रोदिसिदुदु (1-15). कृष्णनु ब्रह्मास्त्रवन्नु उपशमनगॊळिसि परिक्षितनन्नु बदुकिसिदुदु (16-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "069 उत्तराका विलाप और भगवा�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'The helpless Uttara, desirous of getting back her child, having indulged in these piteous lamentations, fell down in affliction on the earth like a demented creature.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पुत्रप्रियळू शोचनीयळु आगिद्द तपस्विनी उत्तरॆयु ई रीति करुणाजनकवागि विलपिसुत्ता हुच्चुहिडिदवळंतॆ भूमिय मेलॆ बिद्दुबिट्टळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Beholding the princess fallen on the earth deprived of her son and with her body uncovered, Kunti as also all the (other) Bharata ladies deeply afflicted, began to weep aloud.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बंधुगळन्नू पुत्रनन्नू कळॆदुकॊंड अवळु बिद्दुदन्नु नोडि दुःखार्तराद कुंती मत्तु भरतस्त्रीयरॆल्लरू गट्टियागि गोळिट्टरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां तु दृष्ट्वा निपतितां हतपुत्रपरिच्छदाम्।  
@@ -96,6 +111,11 @@ Beholding the princess fallen on the earth deprived of her son and with her body
 Resounding with the voice of lamentation, the palace of the Pandavas, O king, was soon converted into a mansion of sorrow where nobody could remain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ऒंदु मुहूर्तकाल पांडवर आ निवेशनवु आर्तस्वर गोळाटद ध्वनियिंद प्रतिध्वनिगॊंडु अप्रेक्षणीयवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुहूर्तमिव राजेन्द्र पाण्डवानां निवेशनम्।  
@@ -119,6 +139,11 @@ Resounding with the voice of lamentation, the palace of the Pandavas, O king, wa
 <details><summary>Ganguli</summary>
 
 Exceedingly afflicted by grief on account of her son, Virata's daughter, O king, seemed to be struck down for some time by sorrow and cheerlessness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! वीर! पुत्रशोकदिंद पीडितळागिद्द वैराटियु मुहूर्तकाल मूर्छितळागिये बिद्दिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -152,6 +177,11 @@ Exceedingly afflicted by grief on account of her son, Virata's daughter, O king,
 Regaining consciousness, O chief of Bharata's race, Uttara took up her child on her lap and said these words: Thou art the child of one who was conversant with every duty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अनंतर उत्तरॆयु ऎच्चॆत्तु तन्न पुत्रनन्नु तॊडॆयमेलिरिसिकॊंडु ई मातुगळन्नाडिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिलभ्य तु सा संज्ञामुत्तरा भरतर्षभ।  
@@ -171,6 +201,11 @@ Regaining consciousness, O chief of Bharata's race, Uttara took up her child on 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“धर्मज्ञन मगनागिरुव नीनु ईग अधर्मवन्नु माडुत्तिद्दीयॆ ऎंदु तिळियदवनागिरुवॆ! आदुदरिंदले नीनु वृष्णिप्रवीरनिगॆ नमस्करिसुत्तिल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +240,13 @@ Regaining consciousness, O chief of Bharata's race, Uttara took up her child on 
 Art thou not conscious then of the sin thou committest, since thou dost not salute this foremost one of the Vrishni's race? O son, repairing to thy sire tell him these words of mine, viz.,--it is difficult for living creatures to die before their time comes, since though reft of thee, my husband, and now deprived of my child also, I am yet alive when I should die, unendued as I am with everything auspicious and everything possessed of value.--O mighty-armed one, with the permission of king Yudhishthira the just I shall swallow some virulent poison or cast myself on the blazing fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र! होगि निन्न तंदॆगॆ नन्न ई मातुगळन्नु हेळु: “वीर! कालवु सन्निहितवागदे प्राणिगळिगॆ ऎंदू मरणवुंटागुवुदिल्ल!
+
+पतियाद निन्निंद मत्तु ईग ई मगनिंदलू विहीनळागि मृतळागबेकागिद्द नानु इन्नू बदुकिये इद्देनल्ला!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्र गत्वा मम वचो ब्रूयास्त्वं पितरं त्विदम्।  
@@ -235,6 +277,11 @@ Art thou not conscious then of the sin thou committest, since thou dost not salu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाभुज! अथवा धर्मराजन अनुज्ञॆयन्नु पडॆदु तीक्ष्ण विषवन्नादरू कुडियुत्तेनॆ अथवा अग्नियन्नादरू प्रवेशिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा धर्मराज्ञाहमनुज्ञाता महाभुज ।  
@@ -260,6 +307,11 @@ Art thou not conscious then of the sin thou committest, since thou dost not salu
 O sire, difficult of destruction is my heart since, though I am deprived of husband and child, that heart of mine does not yet break into a thousand pieces.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! अथवा मरणवु कष्टसाध्यवॆनिसुत्तदॆ. पति-पुत्ररन्नु कळॆदुकॊंडु नन्न ई हृदयवु साविर चूरुगळागि एकॆ ऒडॆयुत्तिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा दुर्मरं तात यदिदं मे सहस्रधा।  
@@ -279,6 +331,11 @@ O sire, difficult of destruction is my heart since, though I am deprived of husb
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्र! मेलेळु! शोकसागरदल्लि मुळुगि दुःखितळागिरुव ई निन्न दीन आर्त मुत्तज्जियन्नु नोडु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +366,11 @@ O sire, difficult of destruction is my heart since, though I am deprived of husb
 <details><summary>Ganguli</summary>
 
 Rise, O son and behold this thy afflicted great-grandmother. She is deeply afflicted with grief, bathed in tears, exceedingly cheerless, and plunged in an ocean of sorrow. Behold the reverend princess of Panchala, and the helpless princess of the Satwata race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्याधनु हॊडॆद जिंकॆयंतॆ अत्यंत दुःखार्तरागिरुव आर्यॆ पांचाली, तपस्विनी सात्वती मत्तु नन्नन्नू नोडु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -342,6 +404,11 @@ Rise, O son and behold this thy afflicted great-grandmother. She is deeply affli
 Behold myself, exceedingly afflicted with grief, and resembling a deer pierced by a hunter. Rise, O child, and behold the face of this lord of the worlds, that is endued with great wisdom, and possessed of eyes like lotus-petals and resembling thy sire of restless glance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎद्देळु! हिंदॆ नानु चपलेक्षण अभिमन्युवन्नु नोडुत्तिद्दंतॆये इरुव धीमंत लोकनाथ पुंडरीकपलाक्षनन्नु नोडु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तिष्ठ पश्य वदनं लोकनाथस्य धीमतः।  
@@ -370,6 +437,11 @@ Behold myself, exceedingly afflicted with grief, and resembling a deer pierced b
 <details><summary>Ganguli</summary>
 
 Beholding Uttara, who indulged in these lamentations, fallen on the earth, all those ladies, raising her, caused her to sit up.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति रोदिसुत्ता पुनः बिद्द उत्तरॆयन्नु नोडि आ ऎल्ल स्त्रीयरू अवळन्नु पुनः ऎद्दु कुळ्ळिरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -403,6 +475,11 @@ Beholding Uttara, who indulged in these lamentations, fallen on the earth, all t
 Having sat up, the daughter of the king of the Matsyas, summoning her patience, joined her hands in reverence and touched the earth with her head for saluting Kesava of eyes like the petals of the lotus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मत्स्यपतिय मगळु मेलॆद्दु धैर्यतंदुकॊंडु कुळितल्लिंदले पुनः पुंडरीकाक्षनिगॆ कैमुगिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्थाय च पुनर्धैर्यात् तदा मत्स्यपतेः सुता।  
@@ -428,6 +505,11 @@ Having sat up, the daughter of the king of the Matsyas, summoning her patience, 
 That foremost of beings, hearing those heart-rending lamentations of hers, touched water and withdrew the (force of the) Brahma-weapon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळ आ विपुल विलापवन्नु केळि पुरुषर्षभ कृष्णनु आचमन माडि ब्रह्मास्त्रवन्नु उपशमनगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा स तस्या विपुलं विलापं पुरुषर्षभः।  
@@ -451,6 +533,11 @@ That foremost of beings, hearing those heart-rending lamentations of hers, touch
 <details><summary>Ganguli</summary>
 
 That hero of unfading glory, belonging to the race of the Dasarhas, promised to give the child his life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशुद्धात्मा दाशार्ह अच्युतनु मगुवन्नु जीवितगॊळिसलोसुग जगत्तॆल्लवू केळुवंतॆ प्रतिज्ञॆमाडि इंतॆंदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -484,6 +571,11 @@ That hero of unfading glory, belonging to the race of the Dasarhas, promised to 
 Then he of pure soul, said these words in the hearing of the whole universe,--'O Uttara, I never utter an untruth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“उत्तरे! नानु सुळ्ळुहेळुववनल्ल. इदु सत्यवागिये नडॆयुत्तदॆ. सर्वदेहिगळू नोडुत्तिरुवंतॆये नानु इवनन्नु बदुकिसुत्तेनॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ब्रवीम्युत्तरे मिथ्या सत्यमेतद् भविष्यति।  
@@ -503,6 +595,11 @@ Then he of pure soul, said these words in the hearing of the whole universe,--'O
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई मॊदलु नानु परिहासक्कागियू ऎंदू सुळ्ळुहेळिरदे इद्दरॆ मत्तु युद्धदिंद पराङ्मुखनागदे इद्दिद्दरॆ इवनु बदुकलि!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -527,6 +624,11 @@ Then he of pure soul, said these words in the hearing of the whole universe,--'O
 <details><summary>Ganguli</summary>
 
 My words will prove true. I shall revive this child in the presence of all creatures. Never before have I uttered an untruth even in jest. Never have I turned back from battle. (By the merit of those acts) let this child revive! As righteousness is dear to me, as Brahmanas are specially dear to me, (by the merit of that disposition of mine) let Abhimanyu's son, who is born dead, revive!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ननगॆ धर्म मत्तु अदरल्लू विशेषवागि ब्राह्मणरु प्रियरागिद्दारॆ ऎंदादरॆ अभिमन्युविन ई सत्तुहुट्टिरुव मगनु जीवितनागलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -554,6 +656,11 @@ My words will prove true. I shall revive this child in the presence of all creat
 Never hath a misunderstanding arisen between me and my friend Vijaya. Let this dead child revive by that truth!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विजय अर्जुननिगॆ ऎंदू विरोधवागि नानु नडॆदुकॊंडिदुदु नॆनपिल्ल. आ सत्यदिंद ई मृत शिशुवु जीवितगॊळ्ळलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाहं नाभिजानामि विजये तु कदाचन।  
@@ -577,6 +684,11 @@ Never hath a misunderstanding arisen between me and my friend Vijaya. Let this d
 <details><summary>Ganguli</summary>
 
 As truth and righteousness are always established in me, let this dead child of Abhimanyu revive (by the merit of these)!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्य-धर्मगळु नित्यवू नन्नल्लि हेगॆ प्रतिष्ठितगॊंडिवॆयो हागॆ अभिमन्युविन ई मृत शिशुवु जीवितनागलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -604,6 +716,11 @@ As truth and righteousness are always established in me, let this dead child of 
 As Kansa and Kesi have been righteously slain by me, let this child revive today by that truth!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कंस-केशियरु नन्निंद धर्मपूर्वकवागिये हतरादरॆन्नुव आ सत्यदिंद ई बालकनु पुनः जीवितनागलि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा कंसश्च केशी च धर्मेण निहतौ मया।  
@@ -629,6 +746,11 @@ As Kansa and Kesi have been righteously slain by me, let this child revive today
 After these words were uttered by Vasudeva, that child, O foremost one of Bharata's race, became animate and began gradually to move, O monarch.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! महाराज! वासुदेवनु हीगॆ हेळलु आ बालकनु मॆल्ल मॆल्लने चेतनगॊंडु अवयवगळन्नु आडिसतॊडगिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तो वासुदेवेन स बालो भरतर्षभ।  
@@ -638,6 +760,11 @@ After these words were uttered by Vasudeva, that child, O foremost one of Bharat
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतश्रेष्ठ! महाराज! भगवान् श्रीकृष्णके ऐसा कहनेपर उस बालकमें चेतना आ गयी। वह धीरे-धीरे अंग-संचालन करने लगा॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि परिक्षित्संजीवन ऎन्नुव अरवत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

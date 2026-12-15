@@ -20,6 +20,11 @@ title_full = "219 यादवोंकी युद्धके लिये �
 
 यादवोंकी युद्धके लिये तैयारी और अर्जुनके प्रति बलरामजीके क्रोधपूर्ण उद्‌गार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+रैवतगिरियन्नु पूजिसि मरळुत्तिरुवाग सुभद्रॆयन्नु अर्जुननु बलवंतवागि ऎत्ति रथद मेलिरिसि हस्तिनापुरदत्त होदुदु (1-8). दूतरिंद विषयवन्नु तिळिद बलरामनु कोपगॊंडु अर्जुननन्नु ऎदुरिसलु सेनॆयन्नु सिद्धगॊळिसिदुदु (9-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "219 यादवोंकी युद्धके लिये �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “जनमेजय! अवन अनुज्ञॆयिदॆ ऎंदु तिळिद धनंजयनु कन्यॆयु रैवतक्कॆ होगिद्दाळॆ ऎन्नुवुदन्नू तिळिदुकॊंडनु. कृष्णनॊंदिगॆ उपायवन्नु चर्चिसि, अवन अनुज्ञॆयन्नु पडॆदु, कृष्णन मनस्सन्नु तिळिदुकॊंडु भरतर्षभनु यथाविधियागि तयारिसिद, सैन्य-सुग्रीवरन्नु कट्टिद, गंटॆ मालॆगळिंद अलंकृतवाद कांचनांग रथवन्नेरि हॊरटनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -84,6 +94,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अरिगळ हर्षघातिय आ रथदल्लि मळॆय मोडगळंतॆ घर्जिसबल्ल मत्तु अग्निप्रकाशदिंद ज्वलिसुव ऎल्ल शस्त्रगळू इद्दवु.
+
+भारत! कवच, खड्ग, कै मत्तु बॆरळुगळ कवचगळिंद सन्नद्धनागि बेटॆयाडलु होगुव नॆपदल्लि वेगदिंद हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथेन काञ्चनाङ्गेन कल्पितेन यथाविधि।  
@@ -116,6 +133,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 (Subhadra-harana Parva continued)
 
 "Vaisampayana said, 'Then Dhananjaya, informed of the assent of Yudhishthira, and ascertaining, O Janamejaya, that the maiden had gone to the Raivataka hill, obtained the assent of Vasudeva also, after having settled in consultation with him all that required to be done. Then that bull of Bharata's race, that foremost of men, with Krishna's assent, riding in his well-built car of gold equipped with rows of small bells and with every kind of weapon and the clatter of whose wheels resembled the roar of the clouds and whose splendour was like unto that of a blazing fire and which struck terror into the hearts of all foes and unto which were yoked the steeds Saivya and Sugriva, himself accoutred in mail and armed with sword and his fingers encased in leathern gloves, set out, as it were, on a hunting expedition. Meanwhile Subhadra, having paid her homage unto that prince of hills, Raivataka and having worshipped the deities and made the Brahmanas utter benedictions upon her, and having also walked round the hill, was coming towards Dwaravati. The son of Kunti, afflicted with the shafts of the god of desire, suddenly rushed towards that Yadava girl of faultless features and forcibly took her into his car. Having seized that girl of sweet smiles, that tiger among men proceeded in his car of gold towards his own city (Indraprastha).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुभद्रॆयु शैलेंद्र रैवतवन्नू मत्तु अल्लिरुव सर्व देवतॆगळन्नू ब्राह्मणर स्वस्ति वाचगळॊंदिगॆ पूजिसि, गिरिय प्रदक्षिणॆ माडि द्वारकॆय कडॆ बरुत्तिद्दळु. आग कामबाण पीडित कौंतेयनु चारु सर्वांगी सुभद्रॆयन्नु ऎत्ति बलवंतवागि तन्न रथद मेलॆ इरिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -157,6 +179,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ शुचिस्मितॆयन्नु पडॆद कूडले पुरुषव्याघ्रनु आकाशवेगदल्लि तन्न रथदल्लि स्वपुरद कडॆ प्रयाणिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स पुरुषव्याघ्रस्तामादाय शुचिस्मिताम्।  
@@ -188,6 +215,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Meanwhile, the armed attendants of Subhadra, beholding her thus seized and taken away, all ran, crying towards the city of Dwaraka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ, सुभद्रॆयु अपहरणवागुत्तिरुवुदन्नु नोडिद अवळ सैनिक जनरु सर्वरू कूगुत्ता द्वारकापुरिगॆ ओडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ह्रियमाणां तु तां दृष्ट्‌वा सुभद्रां सैनिका जनाः।  
@@ -213,6 +245,11 @@ Meanwhile, the armed attendants of Subhadra, beholding her thus seized and taken
 Reaching all together the Yadava court called by the name of Sudharma, they represented everything about the prowess of Partha unto the chief officer of the court.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवसरदल्लि सुधर्म सभॆयन्नु सेरिद अवरु पार्थविक्रमद कुरितु सर्ववन्नु सभापालनिगॆ निवेदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते समासाद्य सहिताः सुधर्मामभितः सभाम्।  
@@ -232,6 +269,11 @@ Reaching all together the Yadava court called by the name of Sudharma, they repr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदन्नु केळिद सभापालनु बंगारदिंद अलंकृत महाघोषद युद्ध भेरियन्नु हॊडॆयिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +305,11 @@ Reaching all together the Yadava court called by the name of Sudharma, they repr
 The chief officer of the court, having heard everything from those messengers, blew his gold-decked trumpet of loud blare, calling all to arms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शब्धदिंद बॆदरिद भोज वृष्णि अंधकरु अन्नपानगळन्नु अल्लिये तॊरॆदु सभॆयन्नु सेरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षुब्धास्तेनाथ शब्देन भोजवृष्ण्यन्धकास्तदा ।  
@@ -290,6 +337,11 @@ The chief officer of the court, having heard everything from those messengers, b
 Stirred up by that sound, the Bhojas, the Vrishnis, and the Andhakas began to pour in from all sides. Those that were eating left their food, and those that were drinking left their drink. Those tigers among men, those great warriors of the Vrishni and the Andhaka tribes, took their seats upon their thousand thrones of gold covered with excellent carpets and variegated with gems and corals and possessed of the lustre of blazing fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग पुरुषव्याघ्र वृष्णि अंधक महारथिगळु नूरारु संख्यॆगळल्लि हुताशननु अग्निकुंडवन्नु एरुवंतॆ बंगारदिंद माडल्पट्ट, बॆलॆबाळुव दिंबुगळिद्द, मणिविद्रुमचित्रगळिंद ज्वलिताग्नि प्रभावळिगळिंद कूडिद सिंहासनगळन्नु अलंकरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र जाम्बूनदाङ्गानि स्पर्ध्यास्तरणवन्ति च।  
@@ -311,6 +363,11 @@ Stirred up by that sound, the Bhojas, the Vrishnis, and the Andhakas began to po
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू देवतॆगळंतॆ कुळितुकॊळ्ळलु सभापाल मत्तु सहानुगरु जिष्णुविन चेष्टॆयन्नु वरदिमाडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -342,6 +399,11 @@ Stirred up by that sound, the Bhojas, the Vrishnis, and the Andhakas began to po
 Indeed they took their seats upon those thrones, like blazing fires receiving faggots to increase their splendour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु केळिद मददिंद रक्तांतलोचनराद वृष्णिवीररु पार्थनन्नु क्षमिसदॆये ऒट्टादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा वृष्णिवीरास्ते मदसंरक्तलोचनाः ।  
@@ -361,6 +423,11 @@ Indeed they took their seats upon those thrones, like blazing fires receiving fa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“रथगळन्नु कट्टि. महा बॆलॆबाळुव कवच, धनुस्सु मुंतात अनेक आयुधगळन्नु तन्नि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -387,6 +454,11 @@ Indeed they took their seats upon those thrones, like blazing fires receiving fa
 And after they were seated in that court which was like unto a conclave of the celestials themselves, the chief officer of the court, assisted by those that stood at his back, spoke of the conduct of Jishnu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु तम्म अनुचररिगॆ रथगळन्नु कट्टुवंतॆ कूगि हेळिदरु. इन्नु कॆलवरु तावे विभूषित तुरगगळन्नु कट्टिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूतानुच्चुक्रुशुः केचिद् रथान् योजयतेति च।  
@@ -406,6 +478,11 @@ And after they were seated in that court which was like unto a conclave of the c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रथगळन्नु, कवचगळन्नु, ध्वजगळन्नु तरुवाग कूगाडुत्तिद्द आ नरवीररल्लि महा गॊंदलवुंटायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -435,6 +512,11 @@ And after they were seated in that court which was like unto a conclave of the c
 <details><summary>Ganguli</summary>
 
 The proud Vrishni heroes, of eyes red with wine, as soon as they heard of it, rose up from their seats, unable to brook what Arjuna had done. Some amongst them said, 'Yoke our cars', and some, 'Bring our weapons' and some said, 'Bring our costly bows and strong coats of mail; and some loudly called upon their charioteers to harness their cars, and some, from impatience, themselves yoked their horses decked with gold unto their cars. And while their cars and armours and standards were being brought, loud became the uproar of those heroes. Then Valadeva, white and tall as the peak of Kailasa, decked with garlands of wild flowers and attired in blue robes, and proud and intoxicated with drink, said these words:
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवुगळ मध्यदल्लि कैलासशिखरोपमवागि ऎत्तरवागिद्द, नीलवस्त्रगळन्नु धरिसिद्द, कुडिद अमलिनल्लिद्द वनमालि [बलराम] यु ई मातुगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -467,6 +549,11 @@ The proud Vrishni heroes, of eyes red with wine, as soon as they heard of it, ro
 'Ye senseless men, what are ye doing, when Janardana sitteth silent?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“जनार्दननु सुम्मनिरुवाग नीवॆल्ल मूढरु एनु माडुत्तिरुविरि? अवन मनस्सिनल्लि एनिदॆयॆंदु तिळियदे संकृद्ध मेघगळंतॆ गर्जिसुत्तिद्दीरल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमिदं कुरुथाप्रज्ञास्तूष्णींभूते जनार्दने ।  
@@ -486,6 +573,11 @@ The proud Vrishni heroes, of eyes red with wine, as soon as they heard of it, ro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलु आ महामतियु तन्न मनस्सिनल्लि एनिदॆ ऎन्नुवुदन्नु हेळलि. नंतर अवनु एनन्नु बयसुत्तानॆ अदन्ने हिंजरियदे माडि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -510,6 +602,11 @@ The proud Vrishni heroes, of eyes red with wine, as soon as they heard of it, ro
 <details><summary>Ganguli</summary>
 
 Without knowing what is in his mind, vainly do we roar in wrath! Let the high-souled Krishna give out what he proposeth. Accomplish promptly what he desireth to do.' Then all of them, hearing those words of Halayudha that deserved to be accepted, exclaimed, 'Excellent! Excellent!' They then all became silent.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हलायुधधारिय ई ऒळ्ळॆय सलहॆयन्नु केळिद अवरॆल्लरू साधु साधु ऎंदु सुम्मनादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -542,6 +639,11 @@ Without knowing what is in his mind, vainly do we roar in wrath! Let the high-so
 Silence having been restored by the words of the intelligent Valadeva, they took their seats once more in that assembly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धीमंत बलदेवन मातु सरियादुदॆंदु पुनः सर्वरू सभामध्यदल्लि कुळितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समं वचो निशम्यैव बलदेवस्य धीमतः।  
@@ -565,6 +667,11 @@ Silence having been restored by the words of the intelligent Valadeva, they took
 <details><summary>Ganguli</summary>
 
 Then Rama, that oppressor of foes, spoke unto Vasudeva, saying, 'Why, O Janardana, sittest thou, gazing silently?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग कामपालनु परंतप वासुदेवनन्नुद्देशिसि हेळिदनु: “जनार्दन! नीनु एकॆ एनन्नू हेळदे इल्लिये नोडुत्ता कुळितिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -592,6 +699,11 @@ Then Rama, that oppressor of foes, spoke unto Vasudeva, saying, 'Why, O Janardan
 O Achyuta, it was for thy sake that the son of Pritha had been welcomed and honoured by us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अच्युत! निन्न कारणदिंदले नावॆल्लरू पार्थनन्नु इल्लिगॆ बरमाडिसिकॊंडॆवु. आ दुर्बुद्धि कुलपापियु नम्म ई गौरवक्कॆ अर्हनिरलिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्कृतस्त्वत्कृते पार्थः सर्वैरस्माभिरच्युत ।  
@@ -611,6 +723,11 @@ O Achyuta, it was for thy sake that the son of Pritha had been welcomed and hono
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तानु ऒंदु ऒळ्ळॆय कुलदल्लि हुट्टिदवनॆंदु तिळियुव याव पुरुषनु तानॆ ऊटमाडिद तट्टॆयन्नु स्वयं ऒडॆयुत्तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -635,6 +752,11 @@ O Achyuta, it was for thy sake that the son of Pritha had been welcomed and hono
 <details><summary>Ganguli</summary>
 
 It seemeth, however, that that vile wretch deserved not our homage. What man is there born of a respectable family that would break the plate after having dined from it! Even if one desireth to make such an alliance, yet remembering all the services he hath received, who is there, desirous of happiness, that acts so rashly?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संबंधवन्नु बॆळॆसलु मत्तु हिंदॆ माडिद उपकारगळन्नु गौरविसि बंद यारुताने ई रीतिय साहसवन्नु माडबल्लरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -667,6 +789,11 @@ It seemeth, however, that that vile wretch deserved not our homage. What man is 
 That Pandava disregarding us and thee too hath today outraged Subhadra, desiring (to compass) his own death. He hath placed his foot on the crown of my head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुभद्रॆयन्नु बलवंतवागि अपहरिसि अवनु नम्म मेलॆ मत्तु केशवन मेलॆ अवनिगिरुव असह्यभावनॆयन्नु तोरिसि अपमान माडिद्दानॆ मत्तु तन्न मृत्युवन्नु बयसिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽवमन्य तथास्माकमनादृत्य च केशवम्।  
@@ -690,6 +817,11 @@ That Pandava disregarding us and thee too hath today outraged Subhadra, desiring
 <details><summary>Ganguli</summary>
 
 How shall I, O Govinda, tamely bear it? Shall I not resent it, even like a snake that is trodden upon?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गोविंद! नन्न तलॆय मेलॆ कालन्निट्ट अवनन्नु हेगॆताने क्षमिसलि? पाददिंद तुळियल्पट्ट हावु क्षमिसबल्लदे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -717,6 +849,11 @@ How shall I, O Govinda, tamely bear it? Shall I not resent it, even like a snake
 Alone shall I today make the earth destitute of Kauravas! Never shall I put up with this transgression by Arjuna.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु नानॊब्बने वसुधॆयल्लि कौरवरे इल्लदंतॆ माडुत्तेनॆ. अर्जुनन ई अतिक्रमवन्नु नानु सहिसलारॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य निष्कौरवामेकः करिष्यामि वसुंधराम्।  
@@ -742,6 +879,11 @@ Alone shall I today make the earth destitute of Kauravas! Never shall I put up w
 Then all the Bhojas, Vrishnis, and Andhakas, present there, approved of everything that Valadeva had said, deeply roaring like unto a kettle-drum or the clouds.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मेघदुंदुभियंतॆ गर्जसुत्तिरुव अवनन्नु सर्व भोज वृष्णि अंधकरू अनुमोदिसिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तथा गर्जमानं तु मेघदुन्दुभिनिःस्वनम्।  
@@ -751,6 +893,13 @@ Then all the Bhojas, Vrishnis, and Andhakas, present there, approved of everythi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मेघ और दुन्दुभिकी गम्भीर ध्वनिके समान बलरामजीकी वैसी गर्जना सुनकर उस समय भोज, वृष्णि और अन्धकवंशके समस्त वीरोंने उन्हींका अनुसरण किया॥३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद आदिपर्वदल्लि सुभद्राहरणपर्वदल्लि बलरामक्रॊध ऎन्नुव इन्नूरा हन्नॆरडनॆय अध्यायवु.  
+इदु श्री महाभारतद आदिपर्वदल्लि सुभद्राहरणपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-0/18, उपपर्वगळु-17/100, अध्यायगळु-212/1995, श्लोकगळु-6770/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

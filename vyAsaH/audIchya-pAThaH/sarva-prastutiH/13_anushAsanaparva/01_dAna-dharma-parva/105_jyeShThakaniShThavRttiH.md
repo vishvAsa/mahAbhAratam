@@ -14,6 +14,11 @@ title_full = "105 बड़े और छोटे भाईके पारस�
 
 बड़े और छोटे भाईके पारस्परिक बर्ताव तथा माता-पिता, आचार्य आदि गुरुजनोंके गौरवका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अण्ण-तम्मंदिर परस्पर व्यवहार; माता-पितृ-गुरुगळन्नु गौरविसुवुदु (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "105 बड़े और छोटे भाईके पारस�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Tell me, O chief of Bharata's race, how the eldest brother should behave towards his younger brothers and how the younger brothers should behave towards their eldest brother.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भरतर्षभ! अण्णनु तम्मनॊंदिगॆ हेगॆ वर्तिसबेकु? तम्मनु अण्णनॊंदिगॆ हेगॆ नडॆदुकॊळ्ळबेकु? अदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 "Bhishma said, 'Do thou, O son, always behave towards thy younger brothers as their eldest brother should. Thou art always the eldest of all these thy brothers. That high conduct which the preceptor should always adopt towards his disciples should be adopted by thee towards thy younger brothers. If the preceptor happens to be unendued with wisdom, the disciple cannot possibly behave towards him in a respectful or proper way.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “मगू भारत! नीनु ज्येष्ठनागिरुवॆ. आदुदरिंद नीनु यावागलू ज्येष्ठनंतॆये वर्तिसबेकु. गुरुवु तन्न शिष्यरल्लि हेगॆ गौरवयुक्तवागि नडॆदुकॊळ्ळुत्तानो हागॆ नीनू कूड निन्न तम्मंदिरॊडनॆ नडॆदुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्येष्ठवत् तात वर्तस्व ज्येष्ठोऽसि सततं भवान्।  
@@ -99,6 +114,11 @@ _भीष्मजीने कहा—_ तात भरतनन्दन! �
 If the preceptor happens to be possessed of purity and highness of conduct, the disciple also succeeds in attaining to conduct of the same kind, O Bharata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! गुरुवु प्रज्ञाशीलनागिरदिद्दरॆ शिष्यनिगॆ अवनन्नु अनुसरिसुवुदु शक्यवागुवुदिल्ल. गुरुवु दीर्घदर्शियागिद्दरॆ शिष्यनू दीर्घदर्शियागबल्लनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न गुरावकृतप्रज्ञे शक्यं शिष्येण वर्तितुम्।  
@@ -118,6 +138,11 @@ If the preceptor happens to be possessed of purity and highness of conduct, the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अण्णनु कुरुडनागबेकाद समयदल्लि कुरुडनंतॆयू, जडनागिरबेकादाग जडनंतॆयू, कॆलवु समयगळल्लि विद्वांसनंतॆयू इरबेकागुत्तदॆ. तन्न अनुजरु यावुदे अपराधवन्नु माडुत्तिद्दरॆ नोडियू नोडदवंतिरबेकु. अपराधमाडिदुदन्नु तिळिदू एनू तिळियद जडनंतिरबेकु. अवरु पुनः अपराधवन्नॆसगंतॆ समयोचितवागि ऒळ्ळॆय मातिनल्लि अवरिगॆ बुद्धिहेळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +174,11 @@ If the preceptor happens to be possessed of purity and highness of conduct, the 
 The eldest brother should at times be blind to the acts of his younger brothers, and though possessed of wisdom should at times act as if he does not understand their acts. If the younger brothers be guilty of any transgression, the eldest brother should correct them by indirect ways and means. If there be good understanding among brothers and if the eldest brother seek to correct his younger brothers by direct or ostensible means, persons that are enemies, O son of Kunti, that are afflicted with sorrow at the sight of such good understanding and who, therefore, always seek to bring about a disunion, set themselves to disunite the brothers and cause dissension among them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! तप्पुमाडिद तम्मंदिरन्नु अण्णनु ऒडनॆये दंडिसिदरॆ अवर मनस्सिनल्लि भेदवुंटागुत्तदॆ. अवर ऐश्वर्यवन्नु नोडि सहिसिकॊळ्ळदे समयकादिरुव शत्रुगळु मध्यदल्लि प्रवेशिसि अण्ण-तम्मंदिर संबंधवन्नु ऒडॆयलु प्रयत्निसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्यक्षं भिन्नहृदया भेदयेयुः कृतं नराः।  
@@ -173,6 +203,11 @@ The eldest brother should at times be blind to the acts of his younger brothers,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ज्येष्ठनादवनु कुलवन्नु वर्धिसुत्तानॆ अथवा विनाशगॊळिसुत्तानॆ. अवनु नीतिगॆट्टु व्यवहरिसिदरॆ कुलद सर्ववन्नू नाशगॊळिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -201,6 +236,11 @@ It is the eldest brother that enhances the prosperity of the family or destroys 
 The eldest brother who injures his younger brothers ceases to be regarded as the eldest and forfeits his share in the family property and deserves to be checked by the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिरियण्णनागिद्दरू तन्न तम्मंदिरॊडनॆ सद्व्यवहारवन्नु इट्टुकॊंडिल्लदवनु अण्णनू आगुवुदिल्ल मत्तु ज्येष्ठांशक्कू अधिकारियागुवुदिल्ल. अंथवनन्नु राजनु दंडिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ यो विनिकुर्वीत ज्येष्ठो भ्राता यवीयसः।  
@@ -225,6 +265,13 @@ The eldest brother who injures his younger brothers ceases to be regarded as the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वंचक मनुष्यनु निस्संशयवागि पापिगळ लोकगळिगॆ होगुत्तानॆ. जन्मदात तंदॆगॆ अंथवनु नीरुहब्बेगिडद हूविनंतॆ[^bmr_13_108_108_1] निरर्थकनागुत्तानॆ.
+
+[^bmr_13_108_108_1]: “विदुल पुष्प”क्कॆ बिदिरिन हूवु ऎंब अनुवादवू इदॆ (बिबेक् दॆब्रोय्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -256,6 +303,11 @@ The eldest brother who injures his younger brothers ceases to be regarded as the
 That man who acts deceitfully, has, without doubt, to go to regions of grief and every kind of evil. The birth of such a person serves no useful purpose even as the flowers of the cane. That family in which a sinful person takes birth becomes subject to every evil.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पापपुरुषनु हुट्टिद कुलदल्लि सर्ववू अनर्थवागुत्तदॆ. अवनु कुलद कीर्तियन्नु हाळुमाडुवुदल्लदे अपकीर्तियन्नू तरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वानर्थः कुले यत्र जायते पापपूरुषः।  
@@ -281,6 +333,11 @@ That man who acts deceitfully, has, without doubt, to go to regions of grief and
 Such a person brings about infamy, and all the good acts of the family disappear. Such among the brothers as are wedded to evil acts forfeit their shares of the family property. In such a case; the eldest brother may appropriate the whole Yautuka property without giving any portion thereof to his younger brothers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निषिद्ध कर्माचरणॆयल्लि तॊडगिरुव ऎल्ल सहोदररू पित्रार्जित आस्तिय भागक्कॆ अर्हरागुवुदिल्ल. ज्येष्ठनु किरियरिगॆ पित्रार्जित आस्तियन्नु कॊडदे ताने तॆगॆदुकॊळ्ळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे चापि विकर्मस्था भागं नार्हन्ति सोदराः।  
@@ -304,6 +361,13 @@ Such a person brings about infamy, and all the good acts of the family disappear
 <details><summary>Ganguli</summary>
 
 If the eldest brother makes any acquisition, without using the paternal property and by going to a distant place he may appropriate for his own use, such acquisitions, without giving any share thereof to his younger brothers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ज्येष्ठनु तन्न स्वंत श्रमदिंद पित्रार्जित आस्तियन्नु बळसदे, संपत्तन्नु माडिकॊंडरॆ अवनु अदरल्लिन भागवन्नु तम्मंदिरिगॆ कॊडबेकागिल्ल. [^bmr_13_108_108_2]
+
+[^bmr_13_108_108_2]: अनुपघ्नन् पितुर्दायं (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -336,6 +400,11 @@ If the eldest brother makes any acquisition, without using the paternal property
 If unseparated brothers desire (during the lifetime of their father) to portion the family property, the father should give equal shares unto all his sons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆयु जीवंतविरुवागले मक्कळु आस्तियल्लि पालुमाडकॊळ्ळ बयसिदरॆ तंदॆयु पुत्ररल्लि समपालन्ने माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातॄणामविभक्तानामुत्थानमपि चेत् सह ।  
@@ -365,6 +434,11 @@ If unseparated brothers desire (during the lifetime of their father) to portion 
 <details><summary>Ganguli</summary>
 
 If the eldest brother happens to be of sinful acts and undistinguished by accomplishments of any kind he may be disregarded by his younger brothers. If the wife or the younger brother happens to be sinful, her or his good must still be looked after. Persons conversant with the efficacy of righteousness say that righteousness is the highest good.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+साधुवागिरलि अथवा दुष्टनागिरलि ज्येष्ठनन्नु पित्रार्जित आस्तिगॆ पालुगारनन्नागि माडबेकु. अवन पत्नियु दुष्टळागिद्दरू अवळ श्रेयस्सन्नू परिगणिसबेकु. धर्मवन्नु तिळिदवरु इदे धर्मवे श्रेयस्करवादुदु ऎंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -405,6 +479,11 @@ If the eldest brother happens to be of sinful acts and undistinguished by accomp
 The Upadhyaya is superior to even ten Acharyas. The sire is equal to ten Upadhyayas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हत्तु आचार्यरिगिंतलू उपाध्यायनु श्रेष्ठनु. हत्तु उपाध्यायरिगिंतलू तंदॆयु श्रेष्ठनु. तायियु हत्तु तंदॆयरिगिंतलू श्रेष्ठळु मत्तु अवळु इडी भूमिगिंतलू श्रेष्ठळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशाचार्यानुपाध्याय उपाध्यायान् पिता दश ॥ १४ ॥  
@@ -439,6 +518,13 @@ The Upadhyaya is superior to even ten Acharyas. The sire is equal to ten Upadhya
 The mother is equal to ten sires or even the whole earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातृसम गुरुविल्ल. इरुव ऎल्ल गौरवगळू अवळिगे सल्लुत्तवॆ. आदुदरिंदले जनरु तायियु हॆच्चिनवळॆंदु अभिप्रायपडुत्तारॆ.
+
+भारत! तंदॆयु तीरिहोद नंतर ज्येष्ठ भ्रातनु पितृसमनागुत्तानॆ. अवने ऎल्लरिगू वृत्तिदातनागुत्तानॆ मत्तु ऎल्लरन्नू परिपालिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माता गरीयसी यच्च तेनैतां मन्यते जनः।  
@@ -463,6 +549,11 @@ The mother is equal to ten sires or even the whole earth.
 <details><summary>Ganguli</summary>
 
 There is no senior equal to the mother Verily, she transcends all in respect of the reverence due to her. It is for this reason that people regard the mother to deserve so much reverence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+किरियवरॆल्लरू अवनिगॆ नमस्करिसबेकु मत्तु अवन आज्ञॆगळन्नु परिपालिसबेकु. तंदॆयंतॆ अवने अवरिगॆ उपजीवनवन्नु दॊरकिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -497,6 +588,11 @@ There is no senior equal to the mother Verily, she transcends all in respect of 
 After the father has ceased to breathe, O Bharata, the eldest brother should be regarded as the father. It is the eldest brother who should assign unto them their means of support and protect and cherish them. All the younger brothers should bow to him and obey his authority. Indeed, they should live in dependence upon him even as they did upon their father while he was alive. So far as the body is concerned, O Bharata, it is the father and the mother that create it. That birth, however, which the Acharya ordains, is regarded as the true birth, that is, besides, really unfading and immortal.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ई शरीरवु तंदॆ-तायियरिंद सृष्टिसल्पट्टिदॆ. आदरॆ आचार्यन उपदेशवे निजवाद जन्मवु. अदक्कॆ मुप्पू इल्ल. सावू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरीरमेतौ सृजतः पिता माता च भारत ॥ १८ ॥  
@@ -528,6 +624,13 @@ After the father has ceased to breathe, O Bharata, the eldest brother should be 
 The eldest sister, O chief of Bharata's race, is like unto the mother The wife of the eldest brother also is like unto the mother, for the younger brother, in infancy, receives, suck from her.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! ज्येष्ठ अक्कळू कूड मातृसमळु. अण्णन पत्नियू मत्तु बाल्यदल्लि हालुणिसि साकिदवळू मातृसमानरागुत्तारॆ[^bmr_13_108_108_3].”
+
+[^bmr_13_108_108_3]: The wife of the elder borther is also like that, since in infancy, the younger brother is suckled at her breast (Bibek Debroy).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्येष्ठा मातृसमा चापि भगिनी भरतर्षभ ॥ १९ ॥  
@@ -537,6 +640,11 @@ The eldest sister, O chief of Bharata's race, is like unto the mother The wife o
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतश्रेष्ठ! बड़ी बहिन भी माताके समान है। इसी तरह बड़े भाईकी पत्नी तथा बचपनमें जिसका दूध पिया गया हो, वह धाय भी माताके समान है॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि ज्येष्ठकनिष्ठवृत्ति ऎन्नुव नूराऎंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

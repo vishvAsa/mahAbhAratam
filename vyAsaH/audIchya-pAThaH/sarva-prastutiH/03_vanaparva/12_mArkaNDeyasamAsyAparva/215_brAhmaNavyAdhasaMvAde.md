@@ -14,6 +14,11 @@ title_full = "215 धर्मव्याधका कौशिक ब्रा
 
 धर्मव्याधका कौशिक ब्राह्मणको माता-पिताकी सेवाका उपदेश देकर अपने पूर्वजन्मकी कथा कहते हुए व्याध होनेका कारण बताना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ताळ्मॆ मत्तु सत्यशीलतॆयिंद शुश्रूषॆ माडुवुदू तपस्से, आ तपस्सिन बलदिंदले आ पतिव्रतॆयु निन्नन्नु इल्लिगॆ कळुहिसिदळु ऎंदु व्याधनु कौशिकनिगॆ हेळि, तन्न तंदॆतायियर बळि हिंदिरुगि शुश्रूषॆ माडॆंदु हेळुवुदु (1-10). धर्मात्मनाद अवनु शूद्रयोनियल्लि हेगॆ जनिसिदनॆंदु केळलु (11-20) व्याधनु तन्न पूर्वजन्मवृत्तांतवन्नु कौशिकनिगॆ हेळिदुदु (21-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "215 धर्मव्याधका कौशिक ब्रा
 <details><summary>Ganguli</summary>
 
 "Markandeya continued, 'The virtuous fowler, having introduced his (both) parents to that Brahmana as his highest gurus, again spoke to him as follows, 'Mark thou the power of this virtue of mine, by which my inner spiritual vision is extended.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “हिरियराद तंदॆ तायंदिरिब्बरन्नू विप्रनिगॆ परिचय माडिसिकॊट्टु आ धर्मात्म व्याधनु ब्राह्मणनिगॆ पुनः हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 For this, thou wast told by that self-restrained, truthful lady, devoted to her husband, 'Hie thee to Mithila; for there lives a fowler who will explain to thee, the mysteries of religion.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अंतर्गत दृष्टियन्नु नीडिरुव नन्न तपस्सिन बलवन्नु नोडु. आदुदरिंदले ताळ्मॆयिंद मत्तु सत्यशीलतॆयिंद पतिशुश्रूषणॆयल्लि निरतळागिरुव अवळु निनगॆ “मिथिलॆगॆ होगु! मिथिलॆयल्लि वासिसुव व्याधनु निनगॆ धर्मगळ कुरितु हेळुत्तानॆ” ऎंदु हेळिदळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रवृत्तचक्षुर्जातोऽस्मि सम्पश्य तपसो बलम्।  
@@ -105,6 +120,11 @@ For this, thou wast told by that self-restrained, truthful lady, devoted to her 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “धर्मज्ञ! यतव्रत! आ पतिव्रतॆ, सत्यॆ, शीलाध्यॆयु तिळिदे हेळिरबेकु. एकॆंदरॆ अवॆल्ल गुणगळू निन्नल्लिवॆ ऎंदु ननगन्निसुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतिव्रतायाः सत्यायाः शीलाढ्याया यतव्रत।  
@@ -135,6 +155,11 @@ _ब्राह्मण बोला—_ उत्तम व्रतका �
 The Brahmana said, 'O pious man, so constant in fulfilling thy religious obligations, bethinking myself of what that truthful good-natured lady so true to her husband, hath said, I am convinced that thou art really endowed with every high quality.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्याधनु हेळिदनु: “द्विजश्रेष्ठ! प्रभो! नन्न कुरितु अवळु निनगॆ एनु हेळिद्दाळो अदन्नु अवळु ऎल्लवन्नु नोडिये हेळिद्दाळॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् तदा त्वं द्विजश्रेष्ठ तयोक्तो मां प्रति प्रभो।  
@@ -158,6 +183,11 @@ _धर्मव्याधने कहा—_ द्विजश्रेष�
 <details><summary>Ganguli</summary>
 
 The fowler replied, 'I have no doubt, my lord, that what that lady, so faithful to her husband, said to thee about me, was said with full knowledge of the facts. I have, O Brahmana, explained to thee all this as a matter of favour. And now, good sir, listen to me. I shall explain what is good for thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विप्र! द्विज! मित्र! अनुग्रहिसलॆंदे नानु निनगॆ इवॆल्लवन्नू तिळिसिद्देनॆ. ईग केळु. निनगॆ हितवादुदु एनॆंदु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -185,6 +215,13 @@ The fowler replied, 'I have no doubt, my lord, that what that lady, so faithful 
 <details><summary>Ganguli</summary>
 
 O good Brahmana, of irreproachable character, thou hast wronged thy father and thy mother, for thou hast left home without their permission, for the purpose of learning the Vedas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! नीनु निन्न तायि-तंदॆयरॊंदिगॆ सरियागि नडॆदुकॊंडिल्ल. अनिंदित! अवरिगॆ हेळदे नीनु वेदोच्छारणक्कॆंदु मनॆयिंद हॊरगॆ होदॆ.
+
+निन्न शोकदिंद आ वृद्ध तपस्विगळु कुरुडरागिद्दारॆ. अवरन्नु संतविसलु होगु. नीनु ई महा धर्मद मार्गवन्नु तप्पदिरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -216,6 +253,11 @@ O good Brahmana, of irreproachable character, thou hast wronged thy father and t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महात्मा! नीनु तपस्वि मत्तु सदा धर्मदल्लि निरतनागिरुवॆ. आदरॆ इवॆल्लवू निनगॆ अपार्थगळागिवॆ. त्वरॆमाडि अवरीर्वरन्नु संतविसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ प्रसादयितुं गच्छ मा त्वां धर्मोऽत्यगादयम्।  
@@ -240,6 +282,11 @@ O good Brahmana, of irreproachable character, thou hast wronged thy father and t
 <details><summary>Ganguli</summary>
 
 Thou hast not acted properly in this matter, for thy ascetic and aged parents have become entirely blind from grief at thy loss.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! नन्नल्लि श्रद्धॆयन्निडु. अन्यथा माडबेड! विप्रर्षे! इंदे होगु. निनगॆ ऒळ्ळॆयदागुत्तदॆयॆंदु नानु हेळुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -267,6 +314,11 @@ Thou hast not acted properly in this matter, for thy ascetic and aged parents ha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “नीनु हेळुवुदॆल्लवू सत्य ऎन्नुवुदरल्लि संशयविल्ल. धर्मज्ञ! साध्वाचार गुणान्वित! निन्निंद नानु संतोषगॊंडिद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -298,6 +350,11 @@ _ब्राह्मण बोला—_ धर्म, सदाचार औ�
 Do thou return home to console them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्याधनु हेळिदनु: “नीनु दैवत प्रतिमॆयागिद्दीयॆ. नीनु अनुसरिसुव धर्मवु पुराणवु, शाश्वतवु, दिव्यवु. मत्तु कृतात्मरिगू कष्टसाध्यवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवतप्रतिमो हि त्वं यस्त्वं धर्ममनुव्रतः।  
@@ -318,6 +375,11 @@ _धर्मव्याधने कहा—_ विप्रवर! आप �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ बेगनॆ होगि नीनु निन्न मातापितृगळ पूजनॆयन्नु माडु. इदक्किंत हॆच्चिन धर्मवन्नु नानु बेरॆ यावुदरल्लियू काणुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +412,11 @@ _धर्मव्याधने कहा—_ विप्रवर! आप �
 May this virtue never forsake thee Thou art high-minded, of ascetic merit, and always devoted to thy religion but all these have become useless to thee. Do thou without delay return to console thy parents. Do have some regard for my words and not act otherwise; I tell thee what is good for thee, O Brahmana Rishi, Do thou return home this very day.' The Brahmana replied, 'This that thou hast said, is undoubtedly true; mayst thou, O pious man, attain prosperity; I am much pleased with thee.' The fowler said, 'O Brahmana, as thou practisest with assiduousness those divine, ancient, and eternal virtues which are so difficult of attainment even by pure-minded persons, thou appearest (to me) like a divine being.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “नानु इल्लिगॆ बंदुदु ऒळ्ळॆयदायितु. निन्नन्नु भेटिमाडिदॆनॆंदु ऒळ्ळॆयदायितु. ई रीतिय धर्मप्रदर्शक नररु लोकदल्लि दुर्लभ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इहाहमागतो दिष्ट्या दिष्ट्या मे सङ्गतं त्वया।  
@@ -375,6 +442,11 @@ _ब्राह्मण बोला—_ नरश्रेष्ठ! मे�
 Return to the side of thy father and mother and be quick and diligent in honouring thy parents; for, I do not know if there is any virtue higher than this.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+साविररल्लि ऒब्ब नरनु धर्मवन्नु तिळिदिरबहुदु. पुरुषोत्तम! निन्न सत्यदिंद प्रीतनागिद्देनॆ. निनगॆ मंगळवागलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एको नरसहस्रेषु धर्मविद् विद्यते न वा।  
@@ -394,6 +466,11 @@ Return to the side of thy father and mother and be quick and diligent in honouri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरकदल्लि बीळुत्तिद्द नन्नन्नु नीनु मेलक्कॆत्तिद्दीयॆ. अनघ! नीनु नन्न दारियल्लि दॊरॆयबेकॆंदु मॊदले निर्धितवागिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -426,6 +503,13 @@ Return to the side of thy father and mother and be quick and diligent in honouri
 The Brahmana replied, 'By a piece of singular good luck have I arrived here, and by a piece of similar good luck have I thus been associated with thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषशार्दूल! राजा ययातियु कॆळगॆ बीळुत्तिरुवाग हेगॆ अवन उत्तम मगळ मक्कळिंद पारुगॊळिसल्पट्टनो[^bmr_03_205_205_1] हागॆ निन्निंद नानु पारुगॊंडॆ.
+
+[^bmr_03_205_205_1]: ई वृत्तांतवु उद्योगपर्वद भगवद्यानपर्वदल्लि विस्तारवागि बरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा ययातिर्दौहित्रैः पतितस्तारितो यथा।  
@@ -449,6 +533,11 @@ The Brahmana replied, 'By a piece of singular good luck have I arrived here, and
 <details><summary>Ganguli</summary>
 
 It is very difficult to find out, in our midst, a person who can so well expound the mysteries of religion; there is scarcely one man among thousands, who is well versed in the science of religion. I am very glad, O great man, to have secured thy friendship; mayst thou be prosperous. I was on the point of falling into hell, but was extricated by thee. It was destined to be so, for thou didst (unexpectedly) come in my way. And, O great man, as the fallen King Yayati was saved by his virtuous grandsons (daughter's sons), so, have I know been saved by thee. According to thy advice, I shall honour my father and my mother; for a man with an impure heart can never expound the mysteries of sin and righteousness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न मातिनंतॆ मातापितृगळ शुश्रूषॆयन्नु माडुत्तेनॆ. एकॆंदरॆ अकृतात्मनु धर्माधर्म विनिश्चियवन्नु तिळिदिरलार.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -476,6 +565,11 @@ It is very difficult to find out, in our midst, a person who can so well expound
 As it is very difficult for a person born in the Sudra class to learn the mysteries of the eternal religion, I do not consider thee to be a Sudra. There must surely be some mystery in connection with this matter. Thou must have attained the Sudra's estate by reason of the fruition of thine own past karma. O magnanimous man, I long to know the truth about this matter. Do thou tell it to me with attention and according to thy own inclination.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शूद्रयोनियल्लि जनिसिदवनिगॆ शाश्वत धर्मवन्नु अरितिरुवुदु असाध्यवादुदरिंद नानु निन्नन्नु शूद्रनॆंदु परिगणिसुवुदिल्ल. नीनु याव कर्मविपाकदिंद ई शूद्रत्ववन्नु पडॆदिरुवॆयो अदू कूड भवितव्यद कारणदिंदिरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्ज्ञेयः शाश्वतो धर्मः शूद्रयोनौ हि वर्तते।  
@@ -496,6 +590,11 @@ As it is very difficult for a person born in the Sudra class to learn the myster
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महामते! इदन्नु तिळियलु बयसुत्तेनॆ. प्रयतात्मवान्! इदर तत्ववन्नु निनगिष्टवादरॆ ऎल्लवन्नू इद्दहागॆ ननगॆ हेळुववनागु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -533,6 +632,11 @@ As it is very difficult for a person born in the Sudra class to learn the myster
 "The fowler replied, 'O good Brahmana, Brahmanas are worthy of all respect from me. Listen, O sinless one, to this story of a previous existence of mine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्याधनु हेळिदनु: “द्विजोत्तम! ब्राह्मणरु अनतिक्रमणीयरल्लवे? अनघ! नन्न पूर्वदेहद ऎल्ल ई वृत्तांतवन्नू केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनतिक्रमणीया वै ब्राह्मणा मे द्विजोत्तम।  
@@ -556,6 +660,11 @@ _धर्मव्याधने कहा—_ विप्रवर! मु�
 <details><summary>Ganguli</summary>
 
 O son of an excellent Brahmana, I was formerly a Brahmana, well-read in the Vedas, and an accomplished student of the Vedangas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजवरात्मज! हिंदॆ नानू कूड विद्याध्यायी, सुकुशल, वेदांगगळ पारंगत ब्राह्मणनागिद्दॆ. ब्रह्मन्! नाने माडिद दोषदिंद ई अवस्थॆयन्नु पडॆदिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -582,6 +691,11 @@ O son of an excellent Brahmana, I was formerly a Brahmana, well-read in the Veda
 <details><summary>Ganguli</summary>
 
 Through my own fault I have been degraded to my present state. A certain king, accomplished in the science of dhanurveda (science of archery), was my friend; and from his companionship, O Brahmana, I, too became skilled in archery; and one day the king, in company with his ministers and followed by his best warriors, went out on a hunting expedition. He killed a large number of deer near a hermitage.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विज! यारो ऒब्ब धनुर्वेदपरायण राजनु नन्न सखनागिद्दनु. अवन संसर्गदिंद नानू कूड श्रेष्ठ धनुषियादॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -617,6 +731,11 @@ Through my own fault I have been degraded to my present state. A certain king, a
 I, too, O good Brahmana, discharged a terrible arrow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगिरुवाग ऒम्मॆ नृपनु सेनापतिगळॊंदिगॆ मंत्रिगळिंद सुत्तुवरॆयल्पट्टु बेटॆगॆ हॊरटनु. ऒंदु आश्रमद बळि बहळष्टु जिंकॆगळन्नु अवनु बेटॆयाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नेव काले तु मृगयां निर्गतो नृपः ॥ २४ ॥  
@@ -646,6 +765,11 @@ I, too, O good Brahmana, discharged a terrible arrow.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! आग नानू कूड घोरवाद बाणवन्नु बिट्टॆनु. आ शरवु ऒंदु मुनियन्नु हॊडॆदु मॊंडायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ क्षिप्तः शरो घोरो मयापि द्विजसत्तम।  
@@ -671,6 +795,11 @@ I, too, O good Brahmana, discharged a terrible arrow.
 And a rishi was wounded by that arrow with its head bent out.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमियल्लि बिद्द ब्राह्मणनु जोरागि हेळिदनु: “नानु एनू अपराधवन्नु माडलिल्ल. ई पापवन्नु माडिदवनु यारु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूमौ निपतितो ब्रह्मन्नुवाच प्रतिनादयन्।  
@@ -690,6 +819,11 @@ And a rishi was wounded by that arrow with its head bent out.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदु मृगवॆंदु तिळिदु नानु ऒम्मॆले मुनिय बळिसारि आ ऋषिय देहवन्नु नन्न बाणवु सीळिद्दुदन्नु नोडिदॆ. नन्न ई कॆट्ट कॆलसदिंद मनस्सु तुंबा व्यथितगॊंडितु. आग नॆलदमेलॆ बिद्दु नरळुत्तिद्द आ उग्रतपस्विगॆ हेळिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -752,6 +886,11 @@ He fell down upon the ground, and screaming loudly said, 'I have harmed no one, 
 And then I said to that rishi of severe ascetic merit, who was loudly crying, lying upon the ground, 'I have done this unwittingly, O rishi.' And also this I said to the muni: 'Do thou think it proper to pardon all this transgression.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ब्रह्मन्! तिळियदे ई कॆलसवन्नु नानु माडिबिट्टॆ. नन्नन्नु क्षमिसबेकु” ऎंदु मुनिगॆ हेळिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजानता कृतमिदं मयेत्यहमथाब्रुवम् ।  
@@ -777,6 +916,11 @@ And then I said to that rishi of severe ascetic merit, who was loudly crying, ly
 But, O Brahmana, the rishi, lashing himself into a fury, said to me, 'Thou shalt be born as a cruel fowler in the Sudra class."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग क्रोधमूर्छितनाद ऋषियु ननगॆ उत्तरिसिदनु: “क्रूर! द्विज! नीनु शूद्र व्याधनागुत्तीयॆ!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रत्यब्रवीद् वाक्यमृषिर्मां क्रोधमूर्च्छितः।  
@@ -786,6 +930,11 @@ But, O Brahmana, the rishi, lashing himself into a fury, said to me, 'Thou shalt
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मेरी बात सुनकर ऋषि क्रोधसे व्याकुल हो गये और उत्तर देते हुए बोले—‘निर्दयी ब्राह्मण! तू शूद्रयोनिमें जन्म लेकर व्याध होगा’॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि मार्कंडेयसमस्या पर्वदल्लि ब्राह्मणव्याधसंवाददल्लि इन्नूराऐदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

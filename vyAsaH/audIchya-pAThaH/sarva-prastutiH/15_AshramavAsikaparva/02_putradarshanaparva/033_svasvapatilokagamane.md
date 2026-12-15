@@ -14,6 +14,11 @@ title_full = "033 परलोकसे आये हुए व्यक्त�
 
 परलोकसे आये हुए व्यक्तियोंका परस्पर राग-द्वेषसे रहित होकर मिलना और रात बीतनेपर अदृश्य हो जाना, व्यासजीकी आज्ञासे विधवा क्षत्राणियोंका गङ्गाजीमें गोता लगाकर अपने-अपने पतिके लोकको प्राप्त करना तथा इस पर्वके श्रवणकी महिमा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बॆळगागुत्तले व्यासनु मडिदवरन्नु यथास्थानगळिगॆ विसर्जिसिदुदु (1-16). युद्धदल्लि विधवॆयरागिद्द कुरुस्त्रीयरु गंगानदियल्लि मुळुगि तम्म तम्म पतियर लोकगळिगॆ तॆरळिदुदु (17-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "033 परलोकसे आये हुए व्यक्त�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: "आग ब्रह्मर्षियु विहिसिद शुभ विधिय प्रकार आ भरतश्रेष्ठरॆल्लरू देवलोकद अमररंतॆ क्रोध-मात्सर्यगळन्नु तॊरॆदु, दुःखगळिल्लदे, परस्पररॊडनॆ कलॆतरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +75,11 @@ _वैशम्पायनजी कहते हैं—_ क्रोध �
 'Then those foremost of men divested of wrath and jealousy, and cleansed of every sin, met with one another, agreeably to those high and auspicious ordinances that have been laid down by regenerate Rishis. All of them were happy of hearts and looked like gods moving in Heaven. Son met with sire or mother, wives with husbands, brother with brother, and friend with friend, O king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! मगनु तंदॆ-तायियरॊंदिगू, पत्नियु पतियॊंदिगू, सहोदरनु सहोदरनॊंदिगू मत्तु मित्रनु मित्रनॊडनॆयू कलॆतरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रः पित्रा च मात्रा च  
@@ -92,6 +107,11 @@ _वैशम्पायनजी कहते हैं—_ क्रोध �
 The Pandavas, full of joy, met with the mighty bowman Karna as also with the son of Subhadra, and the children of Draupadi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरु महेष्वास कर्णनन्नू, सौभद्रनन्नु, द्रौपदेयरॆल्लरन्नू अत्यंत हर्षदिंद सेरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवास्तु महेष्वासं कर्णं सौभद्रमेव च।  
@@ -115,6 +135,11 @@ The Pandavas, full of joy, met with the mighty bowman Karna as also with the son
 <details><summary>Ganguli</summary>
 
 With happy hearts the sons of Pandu approached Karna, O monarch, and became reconciled with him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनॊडनॆ पांडवरू मत्तु पृथिवीपालरु अन्योन्यरन्नू भेटिमाडि सौहार्दतॆयिंदिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -143,6 +168,11 @@ With happy hearts the sons of Pandu approached Karna, O monarch, and became reco
 All those warriors, O chief of Bharata's race, meeting with one another through the grace of the great ascetic, became reconciled with one another. Casting off all unfriendliness, they became established on amity and peace. It was even thus that all those foremost of men, viz., the Kauravas and other kings became united with the Kurus rid other kinsmen of theirs as also with their children. The whole of that night they passed in great happiness. Indeed, the Kshatriya warriors, in consequence of the happiness they felt, regarded that place as Heaven itself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिय अनुग्रहदिंद अन्य क्षत्रियरू कोपवन्नु कळॆदुकॊंडु, शत्रुभाववन्नु बिट्टु सौहार्दतॆयिंद वर्तिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परस्परं समागम्य योधास्ते भरतर्षभ।  
@@ -164,6 +194,11 @@ All those warriors, O chief of Bharata's race, meeting with one another through 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ कुरु पुरुषव्याघ्र पुत्ररू अन्य मानवरू हिरियरु मत्तु बंधवरॊंदिगॆ सेरि कलॆतरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं समागताः सर्वे गुरुभिर्बान्धवैः सह ॥ ७ ॥  
@@ -183,6 +218,11 @@ All those warriors, O chief of Bharata's race, meeting with one another through 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ नृपरु इडी रात्रियन्नु ऒंदागि प्रीतमनस्करागि विहरिसुत्ता तावु स्वर्गद सदस्यरो ऎन्नुवंतॆ संतोषदिंद कळॆदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +249,11 @@ All those warriors, O chief of Bharata's race, meeting with one another through 
 There was no grief, no fear, no suspicion, no discontent, no reproach in that region, as those warriors, O monarch, met with one another on that night. Meeting with their sires and brothers and husbands and sons, the ladies cast off all grief and felt great raptures of delight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आ योधरु परस्पररन्नु सेरिदाग अल्लि शोकवागली, भयवागली, कष्टवागली, असंतोषवागली, अपयशस्सागली उंटागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नात्र शोको भयं त्रासो नारतिर्नायशोऽभवत् ॥ ९ ॥  
@@ -228,6 +273,11 @@ There was no grief, no fear, no suspicion, no discontent, no reproach in that re
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नारियरु अल्लि दुःखवन्नु तॊरॆदु तंदॆगळॊंदिगू, सहोदररॊंदिगू, पतिगळॊंदिगू, मक्कळॊंदिगू कलॆतु अत्यंत संतोषवन्नु अनुभविसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -252,6 +302,11 @@ There was no grief, no fear, no suspicion, no discontent, no reproach in that re
 <details><summary>Ganguli</summary>
 
 Having sported with one another thus for one night, those heroes and those ladies, embracing one another and taking one another's leave returned to the places they had come from.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति आ वीररू मत्तु अवर पत्नियरू ऒंदु रात्रि विहरिसि, रात्रिकळॆद कूडले अन्योन्यरन्नु आलंगिसि, बीळ्कॊंडु ऎल्लिंद बंदिद्दरो अल्लिगॆ हॊरटु होदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -279,6 +334,13 @@ Having sported with one another thus for one night, those heroes and those ladie
 <details><summary>Ganguli</summary>
 
 Indeed, that foremost of ascetics dismissed that concourse of warriors. Within the twinkling of an eye that large crowd disappeared in the very sight of all those (living) persons. Those high-souled persons, plunging into the sacred river Bhagirathi proceeded, with their cars and standards, to their respective abodes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग मुनिपुंगवनु आ लोकगळन्नु विसर्जिसिदनु. ऎल्लरू नोडुत्तिद्दंतॆये क्षणदल्लिये अवरु अंतर्धानरादरु.
+
+आ महात्मनु पुण्य त्रिपथगा नधियल्लि रथ-ध्वज-अश्वगळॊंदिगॆ अवरन्नु अवरवर स्थानगळिगॆ कळुहिसिकॊट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -309,6 +371,11 @@ Indeed, that foremost of ascetics dismissed that concourse of warriors. Within t
 Some went to the regions of the gods, some to the region of Brahman, some to the region of Varuna, and some to the region of Kuvera. Some among those kings proceeded to the region of Surya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु देवलोकक्कॆ होदरॆ इन्नु कॆलवरु ब्रह्मसदनक्कॆ होदरु. कॆलवरु वरुणलोकवन्नू इन्नु कॆलवरु कुबेरन लोकवन्नू सेरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवलोकं ययुः केचित् केचित् ब्रह्मसदस्तथा ॥ १४ ॥  
@@ -334,6 +401,13 @@ Some went to the regions of the gods, some to the region of Brahman, some to the
 <details><summary>Ganguli</summary>
 
 Amongst the Rakshasas and Pisachas some proceeded to the country of Uttara-Kurus. Others, moving in delightful attitudes, went in the company of the deities. Even thus did all those high-souled persons disappear with their vehicles and animals and with all their followers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये कॆलवु राजरु वैवस्वत लोकवन्नू, इन्नु कॆलवरु राक्षस, पिशाच मत्तु उत्तर कुरुलोकक्कू हॊरटुहोदरु.
+
+अमररॊंदिगॆ वाहन-अनुयायिगळॊंदिगॆ बंदिद्द आ महात्मरॆल्लरू हीगॆ विचित्र गतिगळन्नु पडॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -369,6 +443,15 @@ Amongst the Rakshasas and Pisachas some proceeded to the country of Uttara-Kurus
 After all of them had gone away, the great sage, who was standing in the waters of the sacred stream viz., Vyasa of great righteousness and energy, that benefactor of the Kurus, then addressed those Kshatriya ladies who had become widows, and said these words, 'Let those amongst these foremost of women that are desirous of attaining to the regions acquired by their husbands cast away all sloth and quickly plunge into the sacred Bhagirathi.--Hearing these words of his, those foremost ladies, placing faith in them, took the permission of their father-in-law, and then plunged into the waters of the Bhagirathi. Freed from human bodies, those chaste ladies then proceeded, O king, with their husbands to the regions acquired by the latter. Even thus, those ladies of virtuous conduct, devoted to their husbands entering, the waters of the Bhagirathi, became freed from their mortal tenements and attained to the companionship of their husbands in the regions acquired by them. Endued with celestial forms, and adorned with celestial ornaments, and wearing celestial vestments and garlands, they proceeded to those regions where their husbands had found their abodes. Possessed of excellent behaviour and many virtues, their anxieties all dispelled, they were seen to ride on excellent cars, and endued with every accomplishment they found those regions of happiness which were theirs by right.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू हॊरटु होदनंतर नदियल्लि निंतिद्द सदा कुरुगळ हितवन्ने माडुत्तिद्द आ महातेजस्वि धर्मशील महामुनियु पतिगळन्नु कळॆदुकॊंडिद्द क्षत्रिय स्त्रीयरिगॆ हेळिदनु:
+
+"परमस्त्रीयरे! निम्मल्लि यारु यारु निम्म निम्म गंडंदिरु होगिरुव लोकगळिगॆ होगलु इच्छिसुविरो अवरु आलस्यवन्नु तॊरॆदु बेगने गंगानदियल्लि मुळुगिरि!"
+
+अवन आ मातन्नु केळि श्रद्धॆयन्निट्टिद्द वरांगनॆयरु मावन अनुमतियन्नु पडॆदु जाह्नवी नदियन्नु प्रवेशिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गतेषु तेषु सर्वेषु सलिलस्थो महामुनिः ॥ १७ ॥  
@@ -401,6 +484,11 @@ After all of them had gone away, the great sage, who was standing in the waters 
 Devoted to the duties of piety, Vyasa, at that time, becoming a giver of boons, granted unto all the men there assembled the fruition of the wishes they respectively cherished.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! मानुष देहगळन्नु तॊरॆदु आ साध्वियरॆल्लरू तम्म तम्म पतियरॊंदिगॆ हॊरटुहोदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमुक्ता मानुषैर्देहैस्ततस्ता भर्तृभिः सह।  
@@ -420,6 +508,11 @@ Devoted to the duties of piety, Vyasa, at that time, becoming a giver of boons, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ क्रमेणवागि आ ऎल्ल शीलवंत कुलस्त्रीयरु नीरिनल्लि मुळुगि मुक्तरागि तम्म तम्म पतिगळ लोकगळिगॆ हॊरटुहोदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -444,6 +537,11 @@ Devoted to the duties of piety, Vyasa, at that time, becoming a giver of boons, 
 <details><summary>Ganguli</summary>
 
 People of diverse realms, hearing of this meeting between the hallowed dead and living human beings, became highly delighted.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर पतिगळंतॆये आ शीलसत्त्वसंपन्न स्त्रीयरु दिव्यरूपगळन्नु धरिसि, दिव्याभरणभूषितरागि, दिव्य माल्यांबरगळन्नु धरिसि सर्वगुणगळिंद युक्तरागि, आयासवन्नु कळॆदुकॊंडु तम्म तम्म स्थानगळिगॆ तॆरळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -491,6 +589,11 @@ That man who duly listens to this narrative meets with everything that is dear t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वरद धर्मवत्सल व्यासनु आ समयदल्लि यार यार बयकॆयु यावुदित्तो अवॆल्लवन्नू पूरैसिकॊट्टु बेकाद लोकगळन्नु सृष्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य यस्य तु यः कामस्तस्मिन्‌ काले बभूव ह।  
@@ -514,6 +617,11 @@ That man who duly listens to this narrative meets with everything that is dear t
 <details><summary>Ganguli</summary>
 
 Indeed, he obtains all agreeable objects both here and hereafter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरदेवर पुनरागमनद कुरितु केळिद मनुष्यरू अन्य देहगळल्लि होदवरू मुदितरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -541,6 +649,11 @@ Indeed, he obtains all agreeable objects both here and hereafter.
 That man of learning and science, that foremost of righteous persons, who recites this narrative for the hearing of others acquires great fame here and an auspicious end hereafter, as also a union with kinsmen and all desirable objects. Such a man has not to undergo painful labour for his sustenance, and meets with all sorts of auspicious objects in life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ प्रियर समागमवन्नु यारु केळुत्तारो अवरिगॆ इह मत्तु परलोकगळल्लि नित्यवू प्रियवादुदु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रियैः समागमं तेषां यः सम्यक् शृणुयान्नरः।  
@@ -565,6 +678,11 @@ That man of learning and science, that foremost of righteous persons, who recite
 <details><summary>Ganguli</summary>
 
 Even these are the rewards reaped by a person who, endued with devotion to Vedic studies and with penances, recites this narrative in the hearing of others.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इष्टबांधवरॊडनॆ अनायासवागि समागमवागुत्तदॆ. इदन्नु याव विद्वांसनु इतररिगॆ केळिसुत्तानो अवनु परम संसिद्धियन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -596,6 +714,11 @@ Even these are the rewards reaped by a person who, endued with devotion to Vedic
 Those persons who possessed of good conduct, devoted to self-restraint, cleansed of all sins by the gifts they make, endued with sincerity, having tranquil souls, freed from falsehood and the desire of injuring others, adorned with faith, belief in the scriptures, and intelligence, listen to this wonderful parvan, surely attain to the highest goal hereafter."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! स्वाध्यायदल्लि निरतरादवरू, क्रियाशीलरादवरू, मत्तु आध्यात्मयोगयुक्तराद धृतिमंत मनुष्यरु ई पर्ववन्नु नित्यवू केळि परम गतियन्नु पडॆयुत्तारॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वाध्याययुक्ता मनुजास्तपोयुक्ताश्च भारत ॥ २९ ॥  
@@ -608,6 +731,11 @@ Those persons who possessed of good conduct, devoted to self-restraint, cleansed
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भारत! जो मनुष्य स्वाध्यायपरायण, तपस्वी, सदाचारी, जितेन्द्रिय, दानके द्वारा पापरहित, सरल, शुद्ध, शान्त, हिंसा और असत्यसे दूर, आस्तिक, श्रद्धालु और धैर्यवान् हैं, वे इस आश्चर्यजनक पर्वको सुनकर उत्तम गति प्राप्त करेंगे॥२९—३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि आश्रमवासिकपर्वदल्लि पुत्रदर्शनपर्वदल्लि स्त्रीणां स्वस्वपतिलोकगमन ऎन्नुव नल्वत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

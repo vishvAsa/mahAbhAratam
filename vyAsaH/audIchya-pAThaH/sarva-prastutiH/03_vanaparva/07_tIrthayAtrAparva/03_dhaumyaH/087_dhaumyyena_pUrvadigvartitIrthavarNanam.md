@@ -14,6 +14,11 @@ title_full = "087 धौम्यद्वारा पूर्वदिशा�
 
 धौम्यद्वारा पूर्वदिशाके तीर्थोंका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धौम्यनु युधिष्ठिरनिगॆ पूर्वदिक्किनल्लिरुव तीर्थक्षेत्रगळ कुरितु हेळिदुदु (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "087 धौम्यद्वारा पूर्वदिशा�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Beholding the Pandavas afflicted with anxiety and depressed in spirits, Dhaumya, who resembled Vrihaspati, spake thus, comforting them, 'O bull of the Bharata race, O sinless one, listen to me as I mention certain sacred asylums and regions and tirthas and mountains that are approved of by Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “बेसरदिंदिद्द पांडवरु ऎल्लरू हॊरडलु उत्सुकरागिद्दुदन्नु कंडु बृहस्पतिय समनागिद्द धौम्यनु अवरिगॆ आश्वासनॆयन्नु नीडुत्ता हेळिदनु:
+
+“भरतर्षभ! नृप! ब्राह्मणरु अनुमति नीडुव, बेरॆ बेरॆ दिक्कुगळल्लिरुव पुण्याश्रम, तीर्थ, मत्तु पर्वतगळ कुरितु हेळुत्तेनॆ. केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -128,6 +140,11 @@ O king, listen to me as I speak, thyself with the daughter of Drupada and thy br
 First, O king, I will, so far as I recollect, speak of the beautiful eastern country, much regarded, O Yudhishthira, by royal Rishis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! राजन्! मॊदलु पश्चिम दिक्किनल्लिरुव राजर्षिगण सेवित रम्य तीर्थगळ कुरितु स्मृतिगळल्लि हेळिरुव हागॆ हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वं प्राचीं दिशं राजन् राजर्षिगणसेविताम्।  
@@ -151,6 +168,11 @@ First, O king, I will, so far as I recollect, speak of the beautiful eastern cou
 <details><summary>Ganguli</summary>
 
 In that direction, O Bharata is a place called Naimisha which is regarded by the celestials. There in that region are several sacred tirthas belonging to the gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अल्लि देवर्षिगळु बयसुव नैमिष ऎंब हॆसरिन अरण्यविदॆ. अल्लि बेरॆ बेरॆ देवतॆगळिगॆ पुण्यकरवाद अनेक तीर्थगळिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -184,6 +206,11 @@ In that direction, O Bharata is a place called Naimisha which is regarded by the
 There also is the sacred and beautiful Gomati which is adored by celestial Rishis and there also in [possibly 'is'?--JBH] the sacrificial region of the gods and the sacrificial stake of Surya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि देवर्षिसेवित रम्य पुण्य गोमतियु हरियुत्तदॆ, देवतॆगळ यज्ञ भूमियिदॆ मत्तु विवस्वतन कटुकस्थानविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र सा गोमती पुण्या रम्या देवर्षिसेविता।  
@@ -212,6 +239,11 @@ There also is the sacred and beautiful Gomati which is adored by celestial Rishi
 <details><summary>Ganguli</summary>
 
 In that quarter also is that best of hills called Gaya, which is sacred and much regarded by royal ascetics. There on that hill, is the auspicious lake called Brahmasara which is adored by celestial Rishis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि राजर्षिगळिंद सत्कृत गय ऎन्नुव पुण्य पर्वतविदॆ मत्तु मूवत्तु देवतॆगळु सेविसुव मंगळकर ब्रह्मसरोवरविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -246,6 +278,11 @@ In that quarter also is that best of hills called Gaya, which is sacred and much
 It is for this that the ancients say that one should wish for many sons, so that even one among them may visit Gaya, celebrate the horse-sacrifice or give away a nila bull, and thereby deliver ten generations of his race up and down.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! अदक्कागिये पुरातन कीर्तनॆयिदॆ - ऒब्बनादरू गयक्कॆ होगलिक्कॆंदु बहळ पुत्ररन्नु बयसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदर्थे पुरुषव्याघ्र कीर्तयन्ति पुरातनाः।  
@@ -275,6 +312,11 @@ It is for this that the ancients say that one should wish for many sons, so that
 There, O monarch, is a great river, and spot called Gayasira. In Gayasira is a banian, which is called by the Brahmanas the Eternal banian, for the food that is offered there to the Pitris becometh eternal, O exalted one!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! अल्लिये महानदी मत्तु गयशिर नदिगळिवॆ. अल्लिये इरुव अक्षयकरण वटवृक्षवन्नु विप्ररु प्रशंसिसुत्तारॆ. प्रभो! अल्लि पितृगळिगॆ नीडिद अन्नवु अक्षयवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महानदी च तत्रैव तथा गयशिरो नृप।  
@@ -300,6 +342,11 @@ There, O monarch, is a great river, and spot called Gayasira. In Gayasira is a b
 <details><summary>Ganguli</summary>
 
 The great river that floweth by the place is known by the name of Phalgu, and its waters are all sacred. And, O bull among the Bharatas, there also, in that place, is the Kausiki, whose basin abounds in various fruit and roots, and where Viswamitra endued with wealth of asceticism acquired Brahmanahood.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अल्लि फल्गु ऎंब हॆसरिन पुण्यनदियु हरियुत्तदॆ. अल्लिये तपोधन विश्वामित्रनु ब्राह्मणत्ववन्नु पडॆद बहळष्टु फलमूलगळिरुव कौशिकी नदियू हरियुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -337,6 +384,11 @@ The great river that floweth by the place is known by the name of Phalgu, and it
 Towards that direction also is the sacred Ganga, on whose banks Bhagiratha celebrated many sacrifices with profuse gifts (to Brahmanas).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! अल्लि भगीरथनु बहळष्टु दक्षिणॆगळिंदॊडगूडिद हलवारु क्रतुगळन्नु नॆरवेरिसिद पुण्य गंगानदिय तीरवू इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गङ्गा यत्र नदी पुण्या यस्यास्तीरे भगीरथः।  
@@ -360,6 +412,11 @@ Towards that direction also is the sacred Ganga, on whose banks Bhagiratha celeb
 <details><summary>Ganguli</summary>
 
 They say that in the country of Panchala, there is a wood called Utpala, where Viswamitra of Kusika's race had performed sacrifices with his son, and where beholding the relics of Viswamitra's superhuman power, Rama, the son of Jamadagni, recited the praises of his ancestry.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! पांचालदेशदल्लि उत्पलावतदल्लि शक्रनॊंदिगॆ कौशिक विश्वामित्रनु यागमाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -387,6 +444,11 @@ They say that in the country of Panchala, there is a wood called Utpala, where V
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिगॆ होगिद्द भगवान् जामदग्नियु विशामित्रन अमानुष अति विभूतियन्नु नोडि ई रीति हेळिद्दनु: “कन्यकुब्जदल्लि कौशिकनु इंद्रनॊंदिगॆ सोमवन्नु कुडिद नंतर अवनु “क्षात्रपददिंद हॊरबंद नानु ब्राह्मणनागिद्देनॆ!” ऎंदु घोषिसिदनु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -436,6 +498,11 @@ At Kamyaka, Kusika's son had quaffed the Soma juice with Indra. Then abandoning 
 <details><summary>Ganguli</summary>
 
 In that quarter, O hero is the sacred confluence of Ganga and Yamuna which is celebrated over the world. Holy and sin-destroying, that tirtha is much regarded by the Rishis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु भेटिनीडुव, पवित्र, पुण्य, पावन, उत्तम, लोकविश्रुत गंगॆ मत्तु यमुनॆयर संगमविदॆ. अल्लि हिंदॆ भूतात्म पितामहनु यज्ञ माडिद्दनु. भरतसत्तम! अदु प्रयागवॆंदु विख्यातवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -493,6 +560,11 @@ It is there that the soul of all things, the Grandsire, had, in olden days, perf
 In this direction, O foremost of kings, lieth the excellent asylum of Agastya, O monarch, and the forest called Tapasa, decked by many ascetics.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! नृप! अल्लि महा श्रेष्ठवाद हिरण्य बिंदु मत्तु कालंजर गिरिगळॆंदु ऎंदु करॆयल्पट्ट अगस्त्यन आश्रमविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अगस्त्यस्य तु राजेन्द्र तत्राश्रमवरो नृप।  
@@ -543,6 +615,11 @@ And there also is the great tirtha called Hiranyavinda on the Kalanjara hills, a
 In that quarter, O descendant of the Kuru race, is the mountain called Mahendra, sacred to the illustrious Rama of the Bhrigu race. There, O son of Kunti, the Grandsire performed sacrifices of yore.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कौरव्य! बेरॆ याव पर्वतगळिंगिंतलू पुण्यकरवाद, मंगळकरवाद महेंद्र ऎंब हॆसरिन महात्म भार्गवन श्रेष्ठ गिरियिदॆ. कौंतेय! हिंदॆ अल्लि पितामहनु यागमाडिद्दनु. युधिष्ठिर! आ यागदल्लि पुण्य गंगॆयु सदस्यळागिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महेन्द्रो नाम कौरव्य भार्गवस्य महात्मनः।  
@@ -567,6 +644,11 @@ In that quarter, O descendant of the Kuru race, is the mountain called Mahendra,
 <details><summary>Ganguli</summary>
 
 There, O Yudhishthira, the sacred Bhagiratha entereth a lake and there also, O king, is that sacred river known by the name of the merit-bestowing Brahmasara, whose banks are inhabited by persons whose sins have been washed away, and whose sight alone produceth merit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अल्लिये ब्रह्मशाल ऎंदु ख्यात पुण्यकर प्रदेशविदॆ. अल्लि पापगळन्नु तॊळॆदुकॊंडवर गुंपे इदॆ. अदर दर्शनवे पुण्यकरवादुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -606,6 +688,11 @@ There, O Yudhishthira, the sacred Bhagiratha entereth a lake and there also, O k
 <details><summary>Ganguli</summary>
 
 In that direction also lieth the high-souled Matanga's excellent asylum, called Kedara which is sacred and auspicious and celebrated over the world. And there also is the mountain called Kundoda, which is so delightful and abounding in fruits and roots and waters, and where the king of the Nishadhas (Nala) had slaked his thirst and rested for a while.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पवित्रवू, मंगळकरवू, लोकदल्लि ख्यातवू, सनातनवू आद मतंगन बयलुप्रदेशद महा आश्रमविदॆ. हागॆये अल्लि रम्यवू, बहळ फल मूल नीरिनिंद कूडिद कुंडोद पर्वतविदॆ. बायारिद निषाधरु इदन्नु नीरिन मूल मत्तु निवासस्थानवन्नागि कंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -650,6 +737,11 @@ In that direction also lieth the high-souled Matanga's excellent asylum, called 
 In that quarter also is the delightful Deva-vana which is graced by ascetics. There also are the rivers Vahuda and Nanda on the mountain's crest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिये तापसरिंद शोभितगॊंड रम्य देववनविदॆ. आ गिरिय नॆत्तिय मेलॆ बाहुदा मत्तु नंदा नदिगळु हरियुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र देववनं पुण्यं तापसैरुपशोभितम् ॥ २६ ॥  
@@ -688,6 +780,13 @@ In that quarter also is the delightful Deva-vana which is graced by ascetics. Th
 O mighty king, I have described unto thee all the tirthas and sacred spots in the Eastern quarter. Do thou now hear of the sacred tirthas, and rivers and mountains and holy spots in the other three quarters!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! नानु ईग पूर्वदिक्किनल्लिरुव तीर्थगळु, नदिगळु, गिरिपर्वतगळु मत्तु पुण्य स्थळगळ कुरितु निनगॆ हेळिद्देनॆ.
+
+ईग उळिद मूरु दिक्कुगळल्लिरुव पुण्य तीर्थगळु, नदिगळु, पर्वतगळु मत्तु पुण्यक्षेत्रगळ कुरितु नन्निंद केळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तीर्थानि सरितः शैलाः पुण्यान्यायतनानि च ॥ २७ ॥  
@@ -699,6 +798,11 @@ O mighty king, I have described unto thee all the tirthas and sacred spots in th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘महाराज! पूर्वदिशामें जो बहुत-से तीर्थ, नदियाँ, पर्वत और पुण्य मन्दिर आदि हैं, उनका मैंने तुमसे (संक्षेपमें) वर्णन किया है। अब शेष तीन दिशाओंके सरिताओं, पर्वतों और पुण्यस्थानोंका वर्णन करता हूँ, सुनो’॥२७-२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि धौम्यतीर्थयात्रा ऎन्नुव ऎंभत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

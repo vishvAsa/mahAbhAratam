@@ -14,6 +14,11 @@ title_full = "126 राजा मान्धाताकी उत्पत्
 
 राजा मान्धाताकी उत्पत्ति और संक्षिप्त चरित्र
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राजा मांधातनु आ हॆसरन्नु हेगॆ पडॆदनु ऎंदु केळलु लोमशनु युधिष्ठिरनिगॆ मांधात चरित्रॆयन्नु प्रारंभिसिदुदु (1-4). मक्कळिल्लद इक्ष्वाकुवंशद राज युवनाश्वनु राज्यवन्नु मंत्रिगळिगॊप्पिसि वनदल्लि वासिसुत्तिरलु ऒंदु रात्रि बायारिकॆयिंद बळलि भृगुविन आश्रमवन्नु प्रवेशिसिदुदु (5-8). अदे रात्रि युवनाश्वन पत्नियु कुडिदु इंद्रसमान पुत्रनन्नु पडॆयलॆंदु भृगुवु यागमाडि, कलशदल्लि अभिमंत्रिसिट्ट नीरन्नु तिळियदॆये युवनाश्वनु कुडिदुदु (9-15). विषयवन्नु तिळिद भृगुवु नीने महाबलि मगनिगॆ जन्म नीडुत्तीयॆ ऎन्नुवुदु (16-24). नूरु वर्षगळ नंतर युवनाश्वन ऎडभागवु सीळि महातेजस्वि मगनु हॊरबरलु, इंद्रनु तन्न तोरुबॆरळन्निट्टु, तन्निंद पोषणॆयन्नु पडॆद अवनन्नु मांधातनॆंदु करॆदुदु (25-28). मांधातन राज्यभार (29-43).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "126 राजा मान्धाताकी उत्पत्
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'O great Brahmana, how was that tiger among kings, Mandhata, Yuvanaswa's son, born,--even he who was the best of monarchs, and celebrated over the three worlds?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “राजशार्दूल मांधातनु मूरु लोकगळल्लियू विश्रुतनागिद्दनु. महाब्राह्मण! आ नृपोत्तम यौवनाश्वनु हेगॆ हुट्टिद? मत्तु आ अमितद्युतियु तन्न पराकाष्टॆयन्नु हेगॆ तलुपिदनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _युधिष्ठिरने पूछा—_ ब्राह्मणश�
 <details><summary>Ganguli</summary>
 
 And how did he of unmeasured lustre attain the very height of real power, since all the three worlds were as much under his subjection, as they are under that of Vishnu of mighty soul? I am desirous of hearing all this in connection with the life and achievements of that sagacious monarch.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मूरु लोकगळू विष्णुविनल्लिरुवंतॆ आ महात्मन वशदल्लिद्दवु. आ धीमंतन चरित्रॆयन्नु केळलु बयसुत्तेनॆ. आ शक्रसमद्युति, अप्रतिमवीरनु हुट्टिदाग मांधात ऎन्नुव हॆसरन्नु हेगॆ पडॆदनु? नीनु हेळुवुदरल्लि कुशलनागिद्दीयॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -135,6 +150,11 @@ I should also like to hear how his name of Mandhata originated, belonging as it 
 "Lomasa said, 'Hear with attention, O king! how the name of Mandhata belonging to that monarch of mighty soul hath come to be celebrated throughout all the worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “आ राज महात्मनन्नु लोकवु मांधात ऎन्नुव हॆसरिनिंद एकॆ करॆयुत्तदॆ ऎन्नुवुदन्नु गमनविट्टु केळु राजन्!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणुष्वावहितो राजन् राज्ञस्तस्य महात्मनः।  
@@ -160,6 +180,11 @@ _लोमशजीने कहा—_ राजन्! लोकमें उ�
 Yuvanaswa, the ruler of the earth, was sprung from Ikshvaku's race. That protector of the earth performed many sacrificial rites noted for magnificent gifts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इक्ष्वाकु वंशदल्लि युवनाश्व ऎन्नुव महीपतियु हुट्टिद्दनु. आ पृथ्वीपालनु भूरिदक्षिणॆगळन्नॊडगूडिद क्रतुविगॆ यजमाननागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इक्ष्वाकुवंशप्रभवो युवनाश्वो महीपतिः ।  
@@ -183,6 +208,11 @@ Yuvanaswa, the ruler of the earth, was sprung from Ikshvaku's race. That protect
 <details><summary>Ganguli</summary>
 
 And the most excellent of all virtuous men performed a thousand times the ceremony of sacrificing a horse.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मभृतरल्लि श्रेष्ठनाद अवनु साविर अश्वमेधगळन्नु पूरैसि, इन्नू इतर प्रमुख क्रतुगळन्नु आप्तरु मत्तु दक्षिणॆगळॊंदिगॆ कैगॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -214,6 +244,17 @@ And the most excellent of all virtuous men performed a thousand times the ceremo
 <details><summary>Ganguli</summary>
 
 And he also performed other sacrifices of the highest order, wherein he made abundant gifts. But that saintly king had no son. And he of mighty soul and rigid vows made over to his ministers the duties of the state, and became a constant resident of the woods. And he of cultured soul devoted himself to the pursuits enjoined in the sacred writ.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ आ दृढव्रत महात्म राजर्षिगॆ मक्कळिरलिल्ल. आ राज्यवन्नु मंत्रिगळिगॊप्पिसि अवनु वनदल्लिये नित्य वासिसतॊडगिदनु.
+
+तन्नन्नु शास्त्रगळल्लि हेळिद विधिगळिगॆ तॊडगिसिकॊंडु, बायारिकॆयिंद ऒणगिद हृदयदवनागि अवनु भृगुविन आश्रमवन्नु प्रवेशिसिदनु.
+
+राजेंद्र! अदे रात्रि महात्म महर्षि भृगुनंदननु सौध्युम्निगॆ[^bmr_03_126_126_1] मक्कळागलॆंब कारणदिंद यागवन्नु नडॆसिद्दनु.
+
+[^bmr_03_126_126_1]: युवनाश्व .
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -254,6 +295,11 @@ And he also performed other sacrifices of the highest order, wherein he made abu
 And once upon a time, that protector of men, O king! had observed a fast. And he was suffering from the pangs of hunger and his inner soul seemed parched with thirst. And (in this state) he entered the hermitage of Bhrigu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु दॊड्ड कलशदल्लि नीरन्नु तुंबि मंत्रगळिंद शुद्धीकरिसलागित्तु. राजेंद्र! अदन्नु कुडिदु अवन पत्नियु शक्रन समनाद मगनन्नु पडॆयलॆंदु मॊदले मंत्रगळिंद शुद्दीकरिसिद नीरन्नु दॊड्ड कलशदल्लि तुंबिसिडलागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रातिष्ठत राजेन्द्र पूर्वमेव समाहितः।  
@@ -273,6 +319,11 @@ And once upon a time, that protector of men, O king! had observed a fast. And he
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदन्नु वेदिकॆय मेलिट्टु रात्रियिडी जागरणॆ माडि आयासगॊंडिद्द महर्षिगळु मलगिद्दाग अल्लिगॆ सौद्युम्नियु बंदनु. अ राजनु कंठवॊणगि, अति बायारिकॆयिंद नीरन्नु अरसुत्ता आ आश्रमवन्नु आयासदिंद प्रवेशिसि नीरन्नु केळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -326,6 +377,11 @@ O king of kings! at the spot stood a large jar filled with water, consecrated wi
 Those mighty saints had deposited the jar on the altar and had gone to sleep, having been fatigued by keeping up the night.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ आयासगॊंड राजनु ऒणगिद कंठदिंद नीरन्नु याचिसिद कूगु यारिगू केळलिल्ल. अदु हक्किय कूगिनंतॆ क्षीणवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य श्रान्तस्य शुष्केण कण्ठेन क्रोशतस्तदा।  
@@ -350,6 +406,11 @@ Those mighty saints had deposited the jar on the altar and had gone to sleep, ha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग नीरिनिंद तुंबिद्द कलशवन्नु नोडि आ राजनु बेगनॆ अल्लिगॆ ओडि होगि नीरन्नु कुडिदु उळिदुदन्नु चॆल्लिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -382,6 +443,11 @@ Those mighty saints had deposited the jar on the altar and had gone to sleep, ha
 And as Saudyumni passed them by, his palate was dry, and he was suffering greatly from thirst.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ तण्णगिन नीरन्नु कुडिदु बायारिसिकॊंड धीमंत राजनु संतोषदिंद अल्लिये गाढ निद्रॆ माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पीत्वा शीतलं तोयं पिपासार्तो महीपतिः।  
@@ -412,6 +478,11 @@ And as Saudyumni passed them by, his palate was dry, and he was suffering greatl
 And the king was very much in need of water to drink. And he entered that hermitage and asked for drink. And becoming fatigued, he cried in feeble voice, proceeding from a parched throat, which resembled the weak inarticulate utterance of a bird. And his voice reached nobody's ears. Then the king beheld the jar filled with water. And he quickly ran towards it, and having drunk the water, put the jar down. And as the water was cool, and as the king had been suffering greatly from thirst, the draught of water relieved the sagacious monarch and appeased his thirst. Then those saints together with him of ascetic wealth, awoke from sleep; and all of them observed that the water of the jar had gone. Thereupon they met together and began to enquire as to who might have done it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनॊंदिगॆ ऎच्चरगॊंड ऋषिगळु ऎल्लरू कलशदिंद नीरु बरिदागिद्दुदन्नु कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते प्रत्यबुध्यन्त मुनयः सतपोधनाः।  
@@ -439,6 +510,11 @@ Then Yuvanaswa truthfully admitted that it was his act. Then the revered son of 
 a son would have been born to thee of exceeding strength and valour, and strengthened by austerities, and who would have sent by his bravery even Indra to the abode of the god of death. It was in this manner, O king! that this water had been prepared by me. By drinking this water, O king, thou hast done what was not at all right. But it is impossible now for us to turn back the accident which hath happened. Surely what thou hast done must have been the fiat of Fate. Since thou, O great king, being a thirst hast drunk water prepared with sacred hymns, and filled with the virtue of my religious labours, thou must bring forth out of thy own body a son of the character described above.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू ऒट्टिगॆ “इदु यार कार्य?” ऎंदु केळलु युवनाश्वनु “नाने अदन्नु माडिद्दुदु” ऎंदु सत्यवन्नु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्य कर्मेदमिति ते पर्यपृच्छन् समागताः।  
@@ -460,6 +536,13 @@ a son would have been born to thee of exceeding strength and valour, and strengt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग भगवान् भार्गवनु “अदु सरियल्ल! ई नीरन्नु तपस्सिनिंद संग्रहिसि निन्न मगनिगोस्करवागि इडलागित्तु” ऎंदनु.
+
+“राजर्षे! निनगॆ महाबल पराक्रमियाद मगनागलॆंदु दारुणवाद तपस्सिन नंतर ऒब्ब ब्राह्मणनन्नु अदक्कॆ नियोगिसिद्दॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -490,6 +573,13 @@ a son would have been born to thee of exceeding strength and valour, and strengt
 To that end we shall perform a sacrifice for thee, of wonderful effect so that, valorous as thou art, thou wilt bring forth a son equal to Indra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न वीर्यदिंद शक्रनन्नू यमसदनक्कॆ कळुहिसबल्ल तपोबलसमन्वितनाद, महाबलशालि, महावीर मगनिगागि.
+
+राजन्! ई विधियिंद अदन्नु तयारिसिद्दॆ. राजन्! इंदु नीनु अदन्नु कुडिदिद्दुदु सरियल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाबलो महावीर्यस्तपोबलसमन्वितः ।  
@@ -511,6 +601,11 @@ To that end we shall perform a sacrifice for thee, of wonderful effect so that, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ इंदु नीनु माडिद्दुदन्नु बेरॆयागिसुवुदक्कॆ साध्यविल्ल. याकॆंदरॆ नीनु एनु माडिदॆयो अदु दैववे नडॆसिद्दुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -539,6 +634,13 @@ To that end we shall perform a sacrifice for thee, of wonderful effect so that, 
 <details><summary>Ganguli</summary>
 
 Nor with thou experience any trouble on account of the labour pains.' Then when one hundred years had passed away, a son shining as the sun pierced the left side of the king endowed with a mighty soul, and came forth. And the son was possessed of mighty strength.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विधिवत्तागि मंत्र पुरस्कृतगॊंड नन्न तपोवीर्यदिंद तुंबिद आ नीरन्नु बायारिकॆयिंद नीनु कुडिदिद्दुदरिंद, महाराज! अंथह महावीर पुत्रनु निन्नल्लिये हुट्टुत्तानॆ.
+
+ई परमाद्भुत इष्टियन्नु निनगोस्कर नावे माडुत्तेवॆ. इदरिंद वीर्यवंत नीनु इंद्रसम मगनिगॆ जन्मनीडुत्तीयॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -577,6 +679,11 @@ Nor with thou experience any trouble on account of the labour pains.' Then when 
 Nor did Yuvanaswa die--which itself was strange.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु नूरु वर्षगळु तुंबिद नंतर आ महात्म राजन ऎडभागवु सीळि इन्नॊब्ब सूर्यनंतॆ प्रकाशिसुव महातेजस्वि मगनु हॊरबंदनु. आदरॆ नरपति युवनाश्वनु सायलिल्ल ऎन्नुवुदे अदक्किंतलू अद्भुतवागिद्दितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वर्षशते पूर्णे तस्य राज्ञो महात्मनः।  
@@ -602,6 +709,11 @@ Nor did Yuvanaswa die--which itself was strange.
 <details><summary>Ganguli</summary>
 
 Then Indra of mighty strength came to pay him a visit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग महातेजस्वि इंद्रनु अवनन्नु नोडलु बंदनु. इंद्रनु तन्न तोरुबॆरळन्नु आ शिशुविन बायल्लिट्टु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -639,6 +751,13 @@ And the deities enquired of the great Indra, 'What is to be sucked by this boy?'
 And when the wielder of the thunderbolt said, 'He will suck me,' the dwellers of heaven together with Indra christened the boy Mandhata, (literally, Me he shall suck).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“इवनु नन्निंद पोषणॆयन्नु पडॆयलि!” आदुदरिंद इंद्रनॊंदिगॆ इतर देवतॆगळु अवनिगॆ मांधात ऎंब हॆसरन्नित्तरु.
+
+महाराज! इंद्रनु नीडिद तोरुबॆरळन्नु चीपिद आ शिशुवु हदिमूरु किष्कूणदष्टु बॆळॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रदेशिनीं ततोऽस्यास्ये शक्रः समभिसंदधे।  
@@ -672,6 +791,11 @@ And when the wielder of the thunderbolt said, 'He will suck me,' the dwellers of
 Then the boy having tasted the forefinger extended by Indra, became possessed of mighty strength, and he grew thirteen cubits, O king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! धनुर्वेददॊंदिगॆ वेदगळु, दिव्यास्त्रगळु ऎल्लवू आ राजनिगॆ, केवल नॆनॆसिकॊंडिद्दक्के, काणिसिकॊंडवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदास्तं सधनुर्वेदा दिव्यान्यस्त्राणि चेश्वरम्।  
@@ -700,6 +824,11 @@ Then the boy having tasted the forefinger extended by Indra, became possessed of
 <details><summary>Ganguli</summary>
 
 And O great king! the whole of sacred learning together with the holy science of arms, was acquired by that masterful boy, who gained all that knowledge by the simple and unassisted power of his thought.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अजगव ऎंब हॆसरिन धनुस्सु, शृंगदिंद माडल्पट्ट बाण, मत्तु अभेद्य कवचगळु तक्षणवे अवन वशवादवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -738,6 +867,11 @@ And O great king! the whole of sacred learning together with the holy science of
 And all at once, the bow celebrated under the name of Ajagava and a number of shafts made of horn, together with an impenetrable coat of mail, came to his possession on the very same day, O scion of Bharata's race! And he was placed on the throne by Indra himself and he conquered the three worlds in a righteous way, as Vishnu did by his three strides.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! मघवत इंद्रने अवनन्नु अभिषेकिसिदनु मत्तु विक्रमदिंद विष्णुवु हेगो हागॆ धर्मदिंद मूरु लोकगळन्नू गॆद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽभिषिक्तो मघवता स्वयं शक्रेण भारत।  
@@ -763,6 +897,11 @@ And all at once, the bow celebrated under the name of Ajagava and a number of sh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ महात्मन चक्रवु अप्रतिहतवागि उरुळितु मत्तु तम्म इच्छॆयिंदले रत्नगळु राजर्षिगॆ बंदु सेरिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याप्रतिहतं चक्रं प्रावर्तत महात्मनः।  
@@ -786,6 +925,11 @@ And all at once, the bow celebrated under the name of Ajagava and a number of sh
 <details><summary>Ganguli</summary>
 
 And the wheel of the car of that mighty king as irresistible in its course (throughout the world).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वसुधाधिप! संपत्तिनिंद तुंबिद ई भूमियु संपूर्णवागि अवनद्दागित्तु. बहळष्टु दक्षिणॆगळिंद कूडिद अनेक विविध यज्ञगळन्नु अवनु नॆरवेरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -819,6 +963,11 @@ And the wheel of the car of that mighty king as irresistible in its course (thro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! साकष्टु यागचैत्यगळन्नु मत्तु धर्मवन्नु संपादिसिद आ महातेजस्वि अमितद्युतियु इंद्रन अर्ध सिंहासनवन्नु पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चितचैत्यो महातेजा धर्मान् प्राप्य च पुष्कलान्।  
@@ -848,6 +997,11 @@ And the wheel of the car of that mighty king as irresistible in its course (thro
 <details><summary>Ganguli</summary>
 
 And the gems, of their own accord, came into the possession of that saintly king. This is the tract of land, O lord of earth, which belonged to him. It abounds in wealth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ धर्मनित्य धीमंतनु ऒंदे ऒंदु दिनदल्लि रत्नगळ गणि मत्तु पट्टणगळॊडनॆ इडी भूमियन्ने तन्न शासनदडियल्लि तंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -882,6 +1036,11 @@ He performed a number of sacrificial rites of various kinds, in which abundant g
 That sagacious king of unswerving piety sent forth his fiat, and simply by its virtue conquered the earth, together with the sea--that source of gems--and all the cities (or [of?--JBH] the earth), O great king!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! नाल्कु मूलॆगळन्नु हॊंदिद्द भूमियु भूरिदक्षिणॆगळिंद अवनु नॆरवेरिसिद्द क्रतुगळ यागवेदिकॆगळिंद तुंबिहोगित्तु. ऒंदु स्थळवू बिट्टिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य चैत्यैर्महाराज क्रतूनां दक्षिणावताम्।  
@@ -901,6 +1060,11 @@ That sagacious king of unswerving piety sent forth his fiat, and simply by its v
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! आ महात्मनु सहस्रारु पद्मगळष्टु हसुगळन्नु ब्राह्मणरिगॆ दानवन्नागित्त ऎंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -925,6 +1089,11 @@ That sagacious king of unswerving piety sent forth his fiat, and simply by its v
 <details><summary>Ganguli</summary>
 
 The sacrificial grounds prepared by him were to be found all over the earth on all sides round--not a single spot, but was marked with the same. O great king! the mighty monarch is said to have given to the Brahmanas ten thousand padmas of kine. When there was a drought, which continued for twelve consecutive years, the mighty king caused rain to come down for the growth of crops, paying no heed to Indra, the wielder of the thunder-bolt, who remained staring (at him).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हन्नॆरडु वर्षगळ अनावृष्टियादाग आ महात्मनु सस्यगळु बॆळॆयलोसुग इंद्रनु नोडुत्तिद्दंतॆये मळॆयन्नु सुरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -957,6 +1126,11 @@ The sacrificial grounds prepared by him were to be found all over the earth on a
 The mighty ruler of the Gandhara land, born in the lunar dynasty of kings, who was terrible like a a roaring cloud, was slain by him, who wounded him sorely with his shafts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ सोमकुलोत्पन्ननु महामेघगळंतिरुव बाणगळिंद महा गांधाराधिपतियन्नु वशपडिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन सोमकुलोत्पन्नो गान्धाराधिपतिर्महान् ।  
@@ -980,6 +1154,11 @@ The mighty ruler of the Gandhara land, born in the lunar dynasty of kings, who w
 <details><summary>Ganguli</summary>
 
 O king! he of cultured soul protected the four orders of people, and by him of mighty force the worlds were kept from harm, by virtue of his austere and righteous life. This is the spot where he, lustrous like the sun, sacrificed to the god.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ महात्मनु चतुर्विध प्रजॆगळन्नु गॆद्दु आत्मतपस्सिन तेजस्सिनिंद लोकगळल्लि तन्न शासनवन्नु स्थापिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1007,6 +1186,11 @@ O king! he of cultured soul protected the four orders of people, and by him of m
 <details><summary>Ganguli</summary>
 
 Look at it! here it is, in the midst of the field of the Kurus, situated in a tract, the holiest of all.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदे स्थळदल्लि आ आदित्यवर्चसनु देवयज्ञगळन्नु माडिदनु. कुरुक्षेत्रद मध्यदल्लिरुव ई पुण्यतम प्रदेशवन्नु नोडु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1045,6 +1229,11 @@ Look at it! here it is, in the midst of the field of the Kurus, situated in a tr
 <details><summary>Ganguli</summary>
 
 O preceptor of earth! requested by thee, I have thus narrated to thee the great life of Mandhata, and also the way in which he was born, which was a birth of an extraordinary kind.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महीपाल! नीनु ननगॆ केळिदंतॆ अवन हुट्टिनिंद मॊदलागि ई मांधातन महा चरित्रॆयन्नु संपूर्णवागि हेळिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1086,6 +1275,11 @@ Vaisampayana said, "O scion of Bharata's race! Kunti's son, thus addressed by th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ भारत! महर्षि लोमशके ऐसा कहनेपर कुन्तीनन्दन युधिष्ठिरने पुनः सोमकके विषयमें प्रश्न किया॥४७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि मांधातोपख्यानदल्लि नूराइप्पत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

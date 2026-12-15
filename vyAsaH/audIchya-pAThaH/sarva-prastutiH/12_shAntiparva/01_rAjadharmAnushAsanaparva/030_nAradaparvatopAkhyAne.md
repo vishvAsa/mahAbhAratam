@@ -14,6 +14,11 @@ title_full = "030 महर्षि नारद और पर्वतका �
 
 महर्षि नारद और पर्वतका उपाख्यान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नारद-पर्वतोपाख्यान (1-42)
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "030 महर्षि नारद और पर्वतका �
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'How did the son of Srinjaya become Suvarnashthivin? Why also did Parvata give Srinjaya that child? And why did he die? When the lives of all men in those days extended for a thousand years, why did Srinjaya's son die in infancy?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “स्वर्णष्ठीवियु सृंजयन सुतनादद्दु हेगॆ? याव कारणक्कागि पर्वतनु अवनन्नु सृंजयनिगॆ दयपालिसिदनु मत्तु याव कारणक्कागि स्वर्णष्ठीवियु कौमार्यदल्लिये मरणहॊंदिदनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +75,11 @@ _युधिष्ठिरने पूछा—_ भगवन्! पर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनिगॆ ऒंदु साविर वर्षगळ आयुस्सु इरुवंथह आ कालदल्लि सृंजयन मगनु कौमार्यदल्लिये हेगॆ मृतनादनु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -101,6 +116,11 @@ Or, was he in name only Suvarnashthivin? How also did he come to be so? I desire
 "Krishna said, "I will recite to thee, O king, the facts as they happened.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हॆसरिनल्लि मात्र स्वर्णष्ठीवियागिद्दनो? अथवा अवनन्नु सुवर्णष्ठीवियॆंदु एकॆ करॆयुत्तिद्दरु? इवॆल्लवन्नू तिळियलु बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उताहो नाममात्रं वै सुवर्णष्ठीविनोऽभवत्।  
@@ -133,6 +153,11 @@ There are two Rishis, the foremost ones in the world, named Narada and Parvata. 
 Bright as the filaments of the lotus, she is beautiful and of faultless limbs, accomplished and of sweet manners, and is called Sukumari by name.' 'Very well,' said the Rishis in reply, upon which the king directed his daughter, telling her, 'O child, attend upon these two Brahmanas as thou wouldst upon the gods or thy sire.' The virtuous princess, saying, 'So be it' began to attend upon them in obedience to her father's behest. Her dutiful services and her unrivalled beauty very soon inspired Narada with a tender flame towards her. That tender sentiment began to grow in the heart of the illustrious saint like the moon gradually waxing on the accession of the lighted fortnight. The virtuous Narada, however, overwhelmed by shame, could not disclose that burning attachment to his sister's son, the high-souled Parvata. By his ascetic power, as also by signs, Parvata understood all. Inflamed with rage, the latter thereupon resolved to curse the love-afflicted Narada. And he said, 'Having of thy own accord made a compact with me that, whatever wish, good or bad, would be cherished by either of us should be disclosed to the other, thou hast violated it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “जनेश्वर! अदु हेगॆ नडॆयितॆन्नुवुदन्नु निनगॆ हेळुत्तेनॆ. ऋषिगळाद नारद-पर्वतरु लोकपूजितरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ते वर्णयिष्यामि यथावृत्तं जनेश्वर।  
@@ -152,6 +177,11 @@ _श्रीकृष्ण बोले—_ जनेश्वर! इस व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! हिंदॊम्मॆ आ सोदरमाव-सोदरळियंदिरु मनुष्यलोकदल्लि संचरिसबेकॆंदु बयसि देवलोकदिंद इल्लिगिळिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -176,6 +206,11 @@ _श्रीकृष्ण बोले—_ जनेश्वर! इस व�
 <details><summary>Ganguli</summary>
 
 These were thy own words.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तापसिगळागिद्द सोदरमाव नारद मत्तु सोदरळिय पर्वतरु पवित्रवाद हविस्सन्नू, देवभोजनक्कॆ योग्यवाद आहारपदार्थगळन्नू तिन्नुत्ता, मनुष्यर भोगगळन्नु भोगिसुत्ता स्वेच्छॆयिंद भूमियल्लि संचरिसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -229,6 +264,11 @@ These were thy own words.
 O Brahmana!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परस्पर प्रीतिपात्ररागिद्द अवरु तम्म-तम्मल्लिये ऒंदु ऒप्पंदवन्नु माडिकॊंडरु: “यारॊब्बरल्लि यावुदे शुभ अथवा अशुभ संकल्पवु मूडिकॊंडरू अदन्नु अन्योन्यरल्लि हेळिकॊळ्ळबेकु. अदन्नु हेळिकॊळ्ळदे इद्दरॆ अथवा सुळ्ळन्नु हेळिदरॆ अवरु शापक्कॆ गुरियागबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीतिमन्तौ मुदा युक्तौ समयं चैव चक्रतुः।  
@@ -255,6 +295,11 @@ O Brahmana!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये आगलॆंदु प्रतिज्ञॆमाडि आ इब्बरु लोकपूजित महर्षिगळू श्वेतपुत्रन मग राजा सृंजयनल्लि होगि इंतॆंदरु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +330,11 @@ O Brahmana!
 <details><summary>Ganguli</summary>
 
 It is for this that I shall curse thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“पृथिवीपाल! निन्न हितक्कागि नावु कॆलवु काल निन्न बळियल्लिये वासिसुत्तेवॆ. नाविरुवल्लियवरॆगॆ नमगॆ अनुकूलकरनागिरु!” हागॆये आगलॆंदु हेळि राजनु अवरिब्बरन्नू सत्करिसि उपचरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -320,6 +370,13 @@ It is for this that I shall curse thee.
 <details><summary>Ganguli</summary>
 
 Thou didst not tell me before that thy heart has been pierced by the charms of the maiden Sukumari! It is for this that I shall curse thee. Thou art a Brahmacharin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग ऒम्मॆ परमप्रीतनाद राजनु तन्न वरवर्णिनी मगळन्नु आ महात्मर बळि करॆदुकॊंडु होगि हीगॆंदनु:
+
+अनवद्यांगियू शीलचारित्र्यगळिंद कूडिदवळू, कमलद कुसुमदंतॆ कांतियुक्तळागिरुव ई सुंदर युवतियु नन्न ओर्वळे मगळु कुमारी सुकुमारि. इवळु निम्म सेवॆयन्नु माडुत्ताळॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -361,6 +418,11 @@ Thou didst not tell me before that thy heart has been pierced by the charms of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“तुंबा ऒळ्ळॆयदायितु!” ऎंदु अवरु हेळलु राजनु अवळिगॆ “कन्ये! देव-पितृगळंतॆ ई विप्ररन्नु उपचरिसु!” ऎंदु शासनवन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परमं सौम्यमित्युक्तं ताभ्यां राजा शशास ताम् ॥ १४ ॥  
@@ -399,6 +461,11 @@ Thou art my preceptor. Thou art an ascetic and a Brahmana.
 Yet hast thou broken the compact thou hadst made with me. Fitted with rage I shall, for this, curse even thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ धर्मचारिणी कन्यॆयु तंदॆगॆ हागॆये आगलॆंदु हेळि, राजन निर्देशनदंतॆ अवरिब्बरन्नू सत्करिसि उपचरिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तु कन्या तथेत्युक्त्वा पितरं धर्मचारिणी ॥ १५ ॥  
@@ -430,6 +497,11 @@ Yet hast thou broken the compact thou hadst made with me. Fitted with rage I sha
 Listen to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळ उपचारगळिंद मत्तु अप्रतिम रूपदिंद नारदन हृदयदल्लि मलगिद्द कामनु ऒम्मॆले ऎद्दु अवनन्नु आक्रमणिसलारंभिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यास्तेनोपचारेण रूपेणाप्रतिमेन च ॥ १६ ॥  
@@ -455,6 +527,11 @@ Listen to me.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शुक्लपक्शदल्लि उडुराज चंद्रनु हेगॆ मॆल्ल मॆल्लने वर्धिसुत्तानो हागॆ आ महात्मन हृदयदल्लि कामवु वृद्धियागतॊडगितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -482,6 +559,11 @@ Listen to me.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ धर्मविदुवाद अवनु नाचिकॊंडु तनगागुत्तिद्द मन्मथन तीव्रतॆयन्नु सोदरळिय महात्म पर्वतनल्लि हेळिकॊळ्ळले इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च तं भागिनेयाय पर्वताय महात्मने ॥ १८ ॥  
@@ -507,6 +589,11 @@ Listen to me.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न तपस्सिन प्रभावदिंद अवन इंगितवन्नु तिळिदुकॊंड पर्वतनु क्रुद्धनागि कामार्तनाद नारदनिगॆ भयंकरवाद ई शापवन्नित्तनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -535,6 +622,11 @@ Listen to me.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“एनेनु शुभाशुभ संकल्पगळु हुट्टुत्तवॆयो अवुगळन्नु अन्योन्यरल्लि हेळबेकु” ऎंदु अव्यग्रनागि नन्नॊडनॆ ऒप्पॊंद माडिकॊंडिरुव नीनु आ वचनक्कॆ सुळ्ळागि माडुत्तिरुवॆ! ब्रह्मन्! आदुदरिंद नानु निनगॆ हीगॆ हेळुत्तिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -569,6 +661,11 @@ Listen to me.
 <details><summary>Ganguli</summary>
 
 This Sukumari shall, without doubt, become thy wife.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुमारि सुकुमारिय कुरितु निन्नल्लि हुट्टिरुव ई कामद कुरितु नीनु ननगॆ ई मॊदले हेळलिल्ल! आदुदरिंद नानु निन्नन्नु शपिसुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -608,6 +705,13 @@ This Sukumari shall, without doubt, become thy wife.
 From the time of thy marriage, however, O puissant one, both she and all men shall behold thee an ape, for thy true features having disappeared, an ape shalt thou appear unto all.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मवादियू, गुरुवू, तपस्वी ब्राह्मणनू आगिरुव नीनु नम्मिब्बर नडुवॆ माडिकॊंड ऒप्पंदवन्नु मुरिदिरुवॆ!
+
+आदुदरिंद संक्रुद्धनागि नानु निन्नन्नु शपिसुत्तिद्देनॆ. नानु हेळुवुदन्नु केळु! सुकुमारियु निन्न पत्नियागुत्ताळॆ ऎन्नुवुदरल्लि संशयविल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मचारी गुरुर्यस्मात्‌ तपस्वी ब्राह्मणश्च सन् ॥ २३ ॥  
@@ -643,6 +747,11 @@ From the time of thy marriage, however, O puissant one, both she and all men sha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ प्रभो! आ कन्यॆयन्नु विवाहवादॊडनॆये नीनु वानर रूपवन्नु ताळुत्तीयॆ! स्वरूपवन्नु कळॆदुकॊंडु कपिमुखनागुव निन्नन्नु जनरु नोडुत्तारॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुकुमारी च ते भार्या भविष्यति न संशयः।  
@@ -675,6 +784,13 @@ From the time of thy marriage, however, O puissant one, both she and all men sha
 <details><summary>Ganguli</summary>
 
 Hearing these words of his, the uncle Narada, filled with wrath, cursed his nephew Parvata in return, saying, 'Although thou hast ascetic merit and Brahmacharya and truth and self-restraint, and although thou art ever devoted to virtue, thou shalt not yet succeed in proceeding to heaven.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पर्वतन आ मातन्नु केळिद सोदर माव नारदनू कूड कुपितनागि तन्न अळियनन्नू शपिसिदनु:
+
+“तपस्सु, ब्रह्मचर्य, सत्य मत्तु दमगळिंद युक्तनागिद्दरू, धर्मनित्यनागिद्दरू, निनगॆ स्वर्गवासवु दॊरकुवुदिल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -712,6 +828,11 @@ Hearing these words of his, the uncle Narada, filled with wrath, cursed his neph
 Filled with rage and desire of vengeance, they thus cursed and flamed against each other like a couple of infuriated elephants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ क्रुद्धरागि परस्पररन्नु घोरवागि शपिसि क्रुद्ध गजोत्तमरंतॆ ऒब्बरन्नॊब्बरु सहिसिकॊळ्ळलागदे अगलि हॊरटुहोदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ तु शप्त्वा भृशं क्रुद्धौ परस्परममर्षणौ ॥ २८ ॥  
@@ -741,6 +862,11 @@ Filled with rage and desire of vengeance, they thus cursed and flamed against ea
 <details><summary>Ganguli</summary>
 
 From that time the high-souled Parvata began to wander over the earth, respected as he deserved, O Bharata, for his own energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! महामुनि पर्वतनु, तन्नदे तेजस्सिनिंद यथान्यायवागि पूजिसल्पडुत्ता, भूमियन्निडी संचरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -774,6 +900,11 @@ From that time the high-souled Parvata began to wander over the earth, respected
 Narada then, that foremost of Brahmanas, obtained according to due rites the hand of Srinjaya's daughter, the faultless Sukumari.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर धर्मप्रवर नारदनु सृंजयन मगळु अनिंदितॆ कन्यॆ सुकुमारियन्नु धर्मप्रकारवागि पडॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तामलभत् कन्यां नारदः सृंजयात्मजाम् ॥ ३० ॥  
@@ -803,6 +934,11 @@ Narada then, that foremost of Brahmanas, obtained according to due rites the han
 <details><summary>Ganguli</summary>
 
 The princess, however, beheld Narada exactly as the curse had said. Indeed, just after the last of the wedding mantras had been recited, Sukumari beheld the celestial Rishi to have a face like that of an ape.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पाणिग्रहण मंत्रगळु मत्तु प्रयोगगळु मुगिदाक्षणवे आ कन्यॆयु, शापविद्दंतॆ, नारदनन्नु वानररूपदल्लि कंडळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -836,6 +972,11 @@ The princess, however, beheld Narada exactly as the curse had said. Indeed, just
 She, however, did not on that account, disregard her lord. On the other hand, she dedicated her love to him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वानरन मुखवन्नु हॊंदिद्द देवर्षियन्नु सुकुमारियु अवमानगॊळिसलिल्ल. अवन मेलॆ प्रीतिभाववन्ने हॊंदिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुकुमारी च देवर्षिं वानरप्रतिमाननम् ॥ ३२ ॥  
@@ -867,6 +1008,11 @@ She, however, did not on that account, disregard her lord. On the other hand, sh
 Indeed, the princess, chaste as she was, devoted herself entirely to her lord and did not in her heart even desire any one else among the gods, Munis, and Yakshas for a husband.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पतिय सेवानिरतळागिद्द अवळु मनस्सिनल्लि कूड देव, मुनि, यक्षरु मत्तु बेरॆ यारल्लियू पतित्ववन्नु काणलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपतस्थे च भर्तारं न चान्यं मनसाप्यगात् ॥ ३३ ॥  
@@ -892,6 +1038,11 @@ Indeed, the princess, chaste as she was, devoted herself entirely to her lord an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगिरलु ऒम्मॆ भगवान् पर्वतनु यावुदो कारणक्कागि वनदल्लि विहरिसुत्तिरुवाग अल्लि नारदनन्नु कंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -922,6 +1073,11 @@ Indeed, the princess, chaste as she was, devoted herself entirely to her lord an
 <details><summary>Ganguli</summary>
 
 One day, as the illustrious Parvata, in course of his wanderings, entered a solitary forest, he beheld Narada there. Saluting him, Parvata said, 'Show thy grace unto me by permitting me, O puissant one, to co to heaven.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग पर्वतनु नारदनन्नु अभिवंदिसि “प्रभो! निन्न करुणॆयिंद नानु स्वर्गक्कॆ होगुवंतॆ माडु!” ऎंदु केळिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -955,6 +1111,11 @@ One day, as the illustrious Parvata, in course of his wanderings, entered a soli
 Seeing the cheerless Parvata kneeling before him with joined hands, Narada, himself mere cheerless, said unto him, 'Thou hadst cursed me first, saying, 'Be thou an ape!' After thou hadst said so unto me, I cursed thee from anger, saying, 'From this day thou shalt not dwell in heaven!' It was not well of thee, since thou art like a son unto me.' The two saints then freed each other from their mutual curses. Beholding her husband possessed of celestial form and blazing with beauty, Sukumari fled from him, taking him to be somebody other than her lord. Seeing the beautiful princess flying away from her lord, Parvata addressed her, saying, 'This one is even thy husband. Do not entertain any scruple. This one is the illustrious and puissant Rishi Narada, that foremost of virtuous persons. He is thy lord, of one soul with thee. Do not have any doubt.' Assured in diverse ways by the high Parvata and formed also of the curse on her lord, the princess regained her equanimity. Then Parvata proceeded to heaven and Narada to his home."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तनगिंतलू दीननागि कैमुगिदु कुळितुकॊंडु याचिसुत्तिद्द पर्वतनन्नु नोडि नारदनु अवनिगॆ इंतॆंदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच ततो दृष्ट्वा पर्वतं नारदस्तथा ॥ ३६ ॥  
@@ -982,6 +1143,11 @@ Seeing the cheerless Parvata kneeling before him with joined hands, Narada, hims
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नीने नन्नन्नु मॊदलु वानरनागॆंदु शपिसिदॆ. इदन्नु केळिद नानु मत्सरदिंद इंदिनिंद निनगॆ स्वर्गवासवु दॊरॆयदिरलि ऎंदु निन्नन्नू प्रतियागि शपिसिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1019,6 +1185,13 @@ Seeing the cheerless Parvata kneeling before him with joined hands, Narada, hims
 "Vasudeva continued, 'The illustrious Rishi Narada, who was himself an actor in this matter, is here.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न पुत्रस्थानदल्लिरुव नीनु ई रीति माडबारदागित्तु!” अनंतर आ इब्बरु मुनिगळू अन्योन्यरिगित्तिद्द शापवन्नु हिंदॆ तॆगॆदुकॊंडरु.
+
+आग कांतियुक्तनागिद्द देवरूपी आ नारदनन्नु नोडि सुकुमारियु परपुरुषनॆंब संदेहदिंद ओडिहोदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न्यवर्तयेतां तौ शापावन्योन्येन तदा मुनी ॥ ३९ ॥  
@@ -1048,6 +1221,11 @@ Seeing the cheerless Parvata kneeling before him with joined hands, Narada, hims
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ओडिहोगुत्तिद्द आ अनिंदितॆयन्नु नोडि पर्वतनु इंतॆंदनु: “इवने निन्न पति. अदरल्लि विचारमाडबेकादुदे इल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां पर्वतस्ततो दृष्ट्वा प्रद्रवन्तीमनिन्दिताम्।  
@@ -1073,6 +1251,11 @@ Seeing the cheerless Parvata kneeling before him with joined hands, Narada, hims
 O best of men, asked by thee, he will tell thee everything that happened.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई ऋषि, परम धर्मात्मा भगवान् प्रभु नारदनु निन्न अभेद्यहृदय पति. अदरल्लि निनगॆ संशयवागदिरलि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिः परमधर्मात्मा नारदो भगवान् प्रभुः।  
@@ -1093,6 +1276,11 @@ O best of men, asked by thee, he will tell thee everything that happened.'"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महात्म पर्वतनु बहुविधवागि अवळन्नु ऒप्पिसलु, तन्न पतियु शापदोषक्कॊळगागिद्दुदन्नु केळि सुकुमारियु स्वस्थचित्तळादळु. आग पर्वतनु स्वर्गक्कू नारदनु पत्नियॊडनॆ तन्न मनॆगू तॆरळिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1126,6 +1314,11 @@ O best of men, asked by thee, he will tell thee everything that happened.'"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नरोत्तम! ई महानृषि नारदने इदर प्रत्यक्षकर्मियागिद्दनु. नीनु केळिदुदन्नु नडॆदंतॆ इवने हेळुत्तानॆ!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्यक्षकर्ता सर्वस्य नारदो भगवानृषिः।  
@@ -1135,6 +1328,11 @@ O best of men, asked by thee, he will tell thee everything that happened.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _श्रीकृष्ण कहते हैं—_ नरश्रेष्ठ! भगवान् नारद ऋषि इन सब घटनाओंके प्रत्यक्षदर्शी हैं। तुम्हारे पूछनेपर ये सारी बातें बता देंगे॥४४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि नारदपर्वतोपाख्यान ऎन्नुव मूवत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

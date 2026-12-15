@@ -18,6 +18,11 @@ title_full = "040 जरत्कारुकी तपस्या, राज�
 
 जरत्कारुकी तपस्या, राजा परीक्षित्‌का उपाख्यान तथा राजाद्वारा मुनिके कंधेपर मृतक साँप रखनेके कारण दुःखी हुए कृशका शृंगीको उत्तेजित करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+“जरात्कारु”विन शब्धार्थ मत्तु अवन तपस्सु (1-7). परिक्षितनु बेटॆगॆ होदाग जिंकॆयन्नु हुडुकुत्ता ऋषियोर्वनिगॆ अपमानिसिदुदु (8-20). ऋषिय मगनिगॆ ई अपमानद कुरितु तिळिदुदु (21-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "040 जरत्कारुकी तपस्या, राज�
 (Astika Parva continued)
 
 "Saunaka said, 'O son of Suta, I desire to know the reason why the illustrious Rishi whom thou hast named Jaratkaru came to be so called on earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शौनकनु हेळिदनु: “सूतनंदन! आ महात्म ऋषियु जरत्कारुवॆंदु एकॆ करॆयल्पट्ट ऎन्नुवुदन्नु तिळियलु इच्छिसुत्तेनॆ. याव कारणदिंद अवनु ई भुवियल्लि जरत्कारुवॆंदु प्रतिथनादनु? जरत्कारुविन शब्दार्थवन्नु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -81,6 +91,11 @@ _शौनकजीने पूछा—_ सूतनन्दन! आपन�
 It behoveth thee to tell us the etymology of the name Jaratkaru.'
 
 "Sauti said, 'Jara is said to mean waste, and Karu implies huge. This Rishi's body had been huge, and he gradually reduced it by severe ascetic penances. For the same reason, O Brahmanas, the sister of Vasuki was called Jaratkaru.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “‘जर’ ऎंदरॆ क्षयवागुवुदु मत्तु ‘कारु’ ऎंदरॆ अति दॊड्ड देह ऎंदु तिळि. आ धीमंतनु तीव्र तपस्सिनिंद स्वल्प स्वल्पवे तन्न अति स्थूल कायवन्नु बडकलु माडिकॊंडनॆंदु हेळुत्तारॆ. ब्राह्मण! इदे कारणक्कागि वासुकिय तंगियू जरत्कारुवॆंदु करॆयल्पट्टळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -131,6 +146,11 @@ _उग्रश्रवाजीने कहा—_ शौनकजी! ज�
 The virtuous Saunaka, when he heard this, smiled and addressing Ugrasravas said, 'It is even so.'
 
 Saunaka then said, 'I have heard all that thou hast before recited.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद धर्मात्म शौनकनु मुगुळ्नगुत्ता “नीनु हेळुवुदु सरि!” ऎंदु उग्रश्रवनिगॆ हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -246,6 +266,11 @@ _उग्रश्रवाजी बोले—_ नागराज वास
 But days went on, yet that wise Muni of rigid vows, deeply engaged in ascetic devotions, did not seek for a wife.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “बहळष्टु समयवु कळॆयितु. आदरू तपस्सिनल्लिये निरतनाद आ संशितव्रत धीमंत मुनियु पत्नियन्नु बयसले इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ कालस्य महतः स मुनिः संशितव्रतः।  
@@ -271,6 +296,11 @@ But days went on, yet that wise Muni of rigid vows, deeply engaged in ascetic de
 <details><summary>Ganguli</summary>
 
 That high-souled Rishi, engaged in studies and deeply devoted to asceticism, his vital seed under full control, fearlessly wandered over the whole earth and had no wish for a wife.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महात्म ऊर्ध्वरेतनु अध्याय मत्तु तपस्सिनल्लि प्रसक्तनागि स्वल्पयू भयभीतियिल्लदे पृथ्वियॆल्लवन्नू संचरिसिदनु. अवन मनस्सिनल्लि पत्निगागि स्वल्पवू बयकॆ बरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -306,6 +336,11 @@ That high-souled Rishi, engaged in studies and deeply devoted to asceticism, his
 "Afterwards, once upon a time, there was a king, O Brahmana, of the name of Parikshit, born in the race of the Kauravas. And, like his great-grandfather Pandu of old, he was of mighty arms, the first of all bearers of bows in battle, and fond of hunting.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बहळष्टु समयवु कळॆदनंतर, काल प्राप्तवाद हागॆ, कौरव वंशदल्लि परिक्षितनॆंब ख्यात राजनु जनिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽपरस्मिन् सम्प्राप्ते काले कस्मिंश्चिदेव तु।  
@@ -330,6 +365,11 @@ That high-souled Rishi, engaged in studies and deeply devoted to asceticism, his
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न पुरातन प्रपितामहनंतॆ अवनु महाबाहुवू, भूमंडलद धनुर्धररल्लि श्रेष्ठनू मत्तु मृगयाशीलनू आगिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -356,6 +396,11 @@ That high-souled Rishi, engaged in studies and deeply devoted to asceticism, his
 And the monarch wandered about, hunting deer, and wild boars, and wolves, and buffaloes and various other kinds of wild animals.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पृथिवीपतियु जिंकॆ, वराह, हयीन, काडॆम्मॆगळु मत्तु इतर हलवारु वन्य मृगगळन्नु बेटॆयाडुत्ता संचरिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृगान् विध्यन् वराहांश्च तरक्षून् महिषांस्तथा।  
@@ -375,6 +420,11 @@ And the monarch wandered about, hunting deer, and wild boars, and wolves, and bu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ ऒंदु जिंकॆयन्नु बाणदिंद हॊडॆद अवनु तन्न धनुस्सन्नु भुजद मेलेरिसि अदर हिंदॆ होगुत्ता दट्ट वनवन्नु प्रवेशिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -399,6 +449,11 @@ And the monarch wandered about, hunting deer, and wild boars, and wolves, and bu
 <details><summary>Ganguli</summary>
 
 One day, having pierced a deer with a sharp arrow and slung his bow on his back, he penetrated into the deep forest, searching for the animal here and there, like the illustrious Rudra himself of old pursuing in the heavens, bow in hand, the deer which was Sacrifice, itself turned into that shape, after the piercing.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवान् रुद्रनु स्वर्गलोकदल्लि यज्ञमृगवन्नु अरसिदंतॆ आ धनुष्पाणियु अदन्नु अल्लि इल्लि अरस तॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -426,6 +481,11 @@ One day, having pierced a deer with a sharp arrow and slung his bow on his back,
 <details><summary>Ganguli</summary>
 
 No deer that was pierced by Parikshit had ever escaped in the wood with life. This deer, however wounded as before, fled with speed, as the (proximate) cause of the king's attainment to heaven. And the deer that Parikshit--that king of men--had pierced was lost to his gaze and drew the monarch far away into the forest. And fatigued and thirsty, he came across a Muni, in the forest, seated in a cow-pen and drinking to his fill the froth oozing out of the mouths of calves sucking the milk of their dams. And approaching him hastily, the monarch, hungry and fatigued, and raising his bow, asked that Muni of rigid vows, saying, 'O Brahmana, I am king Parikshit, the son of Abhimanyu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदक्कू मॊदलु अवनु हॊडॆद याव मृगवू जीवंतवागि होगिरलिल्ल. ईग कळॆदुहोद आ मृगवु राज परीक्षितन सावन्नु सूचिसुवंतित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -474,6 +534,15 @@ No deer that was pierced by Parikshit had ever escaped in the wood with life. Th
 A deer pierced by me hath been lost. Hast thou seen it?' But that Muni observing then the vow of silence, spoke not unto him a word. And the king in anger thereupon placed upon his shoulder a dead snake, taking it up with the end of his bow. The Muni suffered him to do it without protest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जिंकॆयन्नु हिंबालिसुत्ता बहुदूर होद महीपतियु आयासगॊंडु बायारिकॆयिंद बळलि आ वनदल्लि ऒंदु गोशालॆयल्लि करुगळु हालु कुडियुवाग अवर बायियिंद हॊरचॆल्लुत्तिद्द हालिन नॊरॆयन्ने कुडियुत्तिद्द ओर्व मुनियन्नु कंडनु.
+
+वेगदिंद अवन बळि बंदु, धनुस्सन्नु मेलेरिसि, हसिवु बायारिकॆगळिंद बळलुत्तिद्द राजनु आ संशितव्रत मुनियन्नु केळिदनु:
+
+“ब्राह्मण! नानु अभिमन्युविन मग राज परिक्षित. नन्निंद हॊडॆयल्पट्ट जिंकॆयॊंदु कळॆदु होगिदॆ. नीनु अदु ऎल्लि होयितॆंदु कंडॆया?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिश्रान्तः पिपासार्त आससाद मुनिं वने।  
@@ -512,6 +581,11 @@ A deer pierced by me hath been lost. Hast thou seen it?' But that Muni observing
 And he spoke not a word, good or bad.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मौनव्रत पालिसुत्तिद्द आ मुनियु अवनिगॆ यावुदे उत्तरवन्नू कॊडलिल्ल. इदरिंद क्रोधितनाद राजनु तन्न धनुस्सिन कॊनॆयिंद सत्त सर्पवॊंदन्नु ऎत्ति अवन कॊरळल्लि हाकिदनु. आगलू कूड अवनु ऒळ्ळॆय अथवा कॆट्ट याव मातन्नू आडलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य स्कन्धे मृतं सर्पं क्रुद्धो राजा समासजत्।  
@@ -541,6 +615,11 @@ And he spoke not a word, good or bad.
 <details><summary>Ganguli</summary>
 
 And the king seeing him in that state, cast off his anger and became sorry. And he returned to his capital but the Rishi continued in the same state.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋषियन्नु आ अवस्थॆयल्लि नोडिद राजनु कोपवन्नु बिट्टु बेसरदिंद तन्न नगरक्कॆ तॆरळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -629,6 +708,11 @@ That tiger amongst monarchs, that foremost one of Bharata's race, also did not k
 "That Rishi had a son by name Sringin, of tender years, gifted with great energy, deep in ascetic penances, severe in his vows, very wrathful, and difficult to be appeased.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ महा तेजस्वि, महातपस्वि, महा क्रोधि, महाव्रत मत्तु ऒलिसलु दुष्कर शृंगि ऎंब हॆसरिन तरुण मगनिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तरुणस्तस्य पुत्रोऽभूत् तिग्मतेजा महातपाः।  
@@ -654,6 +738,11 @@ That tiger amongst monarchs, that foremost one of Bharata's race, also did not k
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ सर्वभूतहितरतनु काल कालदल्लि सुसंयमनागि तन्न आसनदल्लि कुळितुकॊंडु परमीषान ब्रह्मदेवनन्नु उपासिसुत्तिद्दनु. ब्रह्मन अप्पणॆयंतॆ अवनु तन्न मनॆगॆ बंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -689,6 +778,11 @@ That tiger amongst monarchs, that foremost one of Bharata's race, also did not k
 At times, he worshipped with great attention and respect his preceptor seated with ease on his seat and ever engaged in the good of creatures.
 
 "And commanded by his preceptor, he was coming home when, O best of Brahmanas, a companion of his, a Rishi's son named Krisa in a playful mood laughingly spoke unto him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विषसमान अतिकोपवन्नु हॊंदिद्द आ ऋषिसुतनिगॆ इन्नॊब्ब ऋषिय मग कृश ऎन्नुव सखनु नगुनगुत्ता हास्यदल्लि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -735,6 +829,11 @@ At times, he worshipped with great attention and respect his preceptor seated wi
 And Sringin, wrathful and like unto poison itself, hearing these words in reference to his father, blazed up in rage.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“शृंगि! निन्न गर्ववन्नु बिडु. नीनु तपस्वियू तेजस्वियू आगिरबहुदु.  आदरॆ निन्न तंदॆयु तन्न हॆगलमेलॆ ऒंदु शववन्नु हॊत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेजस्विनस्तव पिता तथैव च तपस्विनः।  
@@ -760,6 +859,11 @@ _कृशने कहा—_ शृंगिन्! तुम बड़े त
 "And Krisa said, 'Be not proud, O Sringin, for ascetic as thou art and possessed of energy, thy father bears on his shoulders a dead snake. Henceforth speak not a word to sons of Rishis like ourselves who have knowledge of the truth, are deep in ascetic penances, and have attained success. Where is that manliness of thine, those high words of thine begotten of pride, when thou must have to behold thy father bearing a dead snake?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपस्विगळू, सिद्धरू, ब्रह्मविदरू आद नम्मंतह ऋषिपुत्ररल्लि नीनु याव व्यवहारवन्नू माडबेकागिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्याहरत्स्वृषिपुत्रेषु मा स्म किंचिद् वचो वद।  
@@ -779,6 +883,11 @@ _कृशने कहा—_ शृंगिन्! तुम बड़े त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न तंदॆयु ऒंदु शववन्नु हॊत्तिरुवुदन्नु नोडिदाग निन्न पुरुषमानित्व ऎल्लिदॆ मत्तु निन्न दर्पद मातुगळु ऎल्लि होगुत्तवॆ?””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -814,6 +923,11 @@ O best of all the Munis, thy father too had done nothing to deserve this treatme
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मुनिजनशिरोमणे! तुम्हारे पिताके द्वारा कोई अनुचित कर्म नहीं बना था; इसलिये जैसे मेरे ही पिताका अपमान हुआ हो उस प्रकार तुम्हारे पिताके तिरस्कारसे मैं अत्यन्त दुःखी हो रहा हूँ॥३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि परिक्षिदुपख्यान ऎन्नुव मूवत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

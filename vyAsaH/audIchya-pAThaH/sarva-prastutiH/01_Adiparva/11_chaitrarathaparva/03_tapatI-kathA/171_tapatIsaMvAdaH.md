@@ -18,6 +18,11 @@ title_full = "171 तपती और संवरणकी बातचीत"
 
 तपती और संवरणकी बातचीत
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तन्न तंदॆ सूर्यनु अवळन्नु संवरणनिगॆ कॊडलु ऒप्पिदरॆ अभ्यंतरविल्लवॆंदु तपतियु हेळुवुदु (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "171 तपती और संवरणकी बातचीत"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गंधर्वनु हेळिदनु: “अवळु अदृश्यळाद नंतर शत्रुसंघगळन्नु कॆळगुरुळिसबल्ल नृपतियु काममोहितनागि धरणीतलदल्लि बिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -57,6 +67,11 @@ _गन्धर्व कहता है—_ अर्जुन! जब तप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु आ रीति भूमिय मेलॆ बीळलु आ चारुहासिनी पीनायतश्रोणियु पुनः नृपतिगॆ काणिसिकॊंडळु. आ कल्याणियु तन्न मधुर मातुगळिंद कामाभिहतचेतन आ कुरुकुलकर नृपतियन्नुद्देशिसि हेळिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -95,6 +110,17 @@ _गन्धर्व कहता है—_ अर्जुन! जब तप
 (Chaitraratha Parva continued)
 
 "The Gandharva continued, 'When that maiden disappeared, that feller of hostile ranks deprived of his senses by Kama (concupiscence) himself fell down on the earth. And as the monarch fell down, that maiden of sweet smiles and prominent and round hips appeared again before him, and smiling sweetly, said unto that perpetuator of Kuru's race these honeyed words, 'Rise, rise, O chastiser of foes! Blest be thou; it behoveth thee not, O tiger among kings, to lose thy reason, a celebrated man as thou art in the world.' Addressed in these honeyed words, the king opened his eyes and saw before him that selfsame girl of swelling hips. The monarch who was burning with the flame of desire then addressed that black-eyed damsel in accents, weak with emotion, and said, 'Blest be thou O excellent woman of black eyes! As I am burning with desire and paying thee court, O, accept me! My life is ebbing away. O thou of large eyes, for thy sake it is, O thou of the splendour of the filaments of the lotus, that Kama is incessantly piercing me with his keen shafts without stopping for a moment!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ऎद्देळु! अरिंदम! निनगॆ मंगळवागलि! नृपतिशार्दूल! मोह आविष्कृतनागि ई रीति भूमिय मेलॆ बीळुवुदु निनगॆ अर्हवादुदल्ल.”
+
+ई मधुर मातुगळन्नु केळिद नृपतियु मेलॆ नोडलु तन्न ऎदुरे निंतिद्द आ विपुलश्रोणियन्नु कंडनु.
+
+आग मन्मथाग्नि परीतात्म आ नराधिपनु तामसिता अपांगिगॆ संदिग्धाक्षरगळन्नॊडगूडिद मातिनिंद उत्तरिसिदनु.
+
+“मत्तकाशिनी! असितापांगे! कामार्तनाद नन्नन्नु प्रीतिसु. बयसुत्तिरुव नन्नन्नु बयसु. नन्न प्राणवे नन्नन्नु तॊरॆयुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -163,6 +189,11 @@ _गन्धर्व कहता है—_ अर्जुन! जब तप
 O amiable and cheerful girl, I have been bitten by Kama who is even like a venomous viper. O thou of swelling and large hips, have mercy on me! O thou of handsome and faultless features, O thou of face like unto the lotus-petal or the moon, O thou of voice sweet as that of singing Kinnaras, my life now depends on thee! Without thee, O timid one, I am unable to live!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशालाक्षि! कमलगर्भाभे! कामद ई निशित शरगळु निन्निंदागि नन्नन्नु चुच्चुवुदन्नु निल्लिसुत्तले इल्ल. भद्रे! कामद विषदिंद ग्रस्तनागिद्देनॆ. पीनायतश्रोणि! शुभानने! नन्नन्नु तृप्तिगॊळिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा त्वं पीनायतश्रोणि मामाप्नुहि वरानने।  
@@ -192,6 +223,11 @@ O amiable and cheerful girl, I have been bitten by Kama who is even like a venom
 <details><summary>Ganguli</summary>
 
 O thou of eyes like lotus-petals, Kama is piercing me incessantly!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चारु! सर्वानवद्यांगी! पद्मेंदुसदृशानने! नन्न ई प्राणवु किन्नरर गीतभाषिणि निन्न अधीनवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -237,6 +273,11 @@ O thou of eyes like lotus-petals, Kama is piercing me incessantly!
 <details><summary>Ganguli</summary>
 
 O large-eyed girl, be merciful unto me! It becometh thee not, O black-eyed maid, to cast me off; O handsome girl, it behoveth thee to relieve me from such affliction by giving me thy love! At first sight thou hast attracted my heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीरु! निन्न हॊरतागि नानु नाने जीवितविरलु शक्यनिल्ल. आदुदरिंद विशालाक्षि! अंगने! नन्न मेलॆ अनुक्रोशवन्नु तोरु. असितापांगे! भक्तनाद नन्नन्नु त्यजिसबेड. भामिनी! नीने नन्नन्नु प्रीतियोगदिंद उद्धार माडबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -351,6 +392,11 @@ O thou of the fairest complexion, wed me according to the Gandharva form, for, O
 "The Gandharva continued, 'Hearing those words of the monarch, Tapati made answer, 'O king, I am not the mistress of my own self!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीरु! सुंदरि! गांधर्व विवाहदिंदले नन्नवळागु. रंभोरु! विवाहगळल्लिये गंधर्व विवाहवु श्रेष्ठवॆंदु हेळुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गान्धर्वेण विवाहेन मामुपेहि वराङ्गने।  
@@ -382,6 +428,11 @@ O thou of the fairest complexion, wed me according to the Gandharva form, for, O
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तपतियु हेळिदळु: “राजन्! नन्न ऒडति नानल्ल. नन्न तंदॆयु इद्दानॆ. नन्नल्लि निन्न प्रीतियिद्दरॆ नन्न तंदॆयल्लि केळिको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहमीशाऽऽत्मनो राजन् कन्या पितृमती ह्यहम्।  
@@ -401,6 +452,11 @@ _तपतीने कहा—_ राजन्! मैं ऐसी कन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरेश्वर! निन्न प्राणवु हेगॆ नन्निंद बंधिसल्पट्टिदॆयो अदेरीति निन्नन्नु नोडिद क्षणदिंद नन्न प्राणवन्नू नीनु अपहरिसिद्दीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -433,6 +489,13 @@ _तपतीने कहा—_ राजन्! मैं ऐसी कन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु नन्न ई देहद ऒडतियल्ल. आदुदरिंद नृपतिसत्तम! निन्न समीप बरलारॆनु. कन्यॆयु स्वतंत्रळल्ल.
+
+आदरॆ याव कन्यॆयु तानॆ सर्व लोकगळल्लियू विश्रुत कुलदल्लि जनिसिद नृपनन्नु तन्न नाथ, भक्तवत्सल भर्तारनन्नागि अभिलाषिसुवुदिल्ल?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -469,6 +532,11 @@ _तपतीने कहा—_ राजन्! मैं ऐसी कन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद ईग समय बंदिरुवुदरिंद नन्न तंदॆ आदित्यनल्लि प्रणिपात, तपस्सु मत्तु नियमगळिंद बेडिको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादेवं गते काले याचस्व पितरं मम।  
@@ -492,6 +560,11 @@ _तपतीने कहा—_ राजन्! मैं ऐसी कन्
 <details><summary>Ganguli</summary>
 
 Be it known that I am a maiden under the control of my father. If thou really entertainest an affection for me, demand me of my father. Thou sayest, O king, that thy heart hath been robbed by me. But thou also hast, at first sight, robbed me of my heart; I am not the mistress of my body, and therefore, O best of kings, I do not approach thee; women are never independent. What girl is there in the three worlds that would not desire thee for her husband, as thou art kind unto all thy dependents and as thou art born in a pure race? Therefore, when the opportunity comes, ask my father Aditya for my hand with worship, ascetic penances, and vows. If my father bestoweth me upon thee, then, O king, I shall ever be thy obedient wife.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिमर्दन! राजन्! ऒंदु वेळॆ अवनु नन्नन्नु निनगॆ कॊडलु बयसिदरॆ सततवागियू निन्न वशवर्तिनियागिरुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -519,6 +592,11 @@ Be it known that I am a maiden under the control of my father. If thou really en
 My name is Tapati and I am the younger sister of Savitri, and the daughter, O bull amongst Kshatriyas of Savitri, of (Sun) the illuminator of the universe.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियर्षभ! नानु ई लोकप्रदीप सवितुविन मगळु, सावित्रिय तंगि. नन्न हॆसरु तपती.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं हि तपती नाम सावित्र्यवरजा सुता।  
@@ -528,6 +606,11 @@ My name is Tapati and I am the younger sister of Savitri, and the daughter, O bu
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियशिरोमणे! मैं इन्हीं अखिलभुवनभास्कर भगवान् सविताकी पुत्री और सावित्रीकी छोटी बहिन हूँ। मेरा नाम तपती है॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि चैत्रपर्वदल्लि तपत्युपाख्यानदल्लि नूराअरवत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

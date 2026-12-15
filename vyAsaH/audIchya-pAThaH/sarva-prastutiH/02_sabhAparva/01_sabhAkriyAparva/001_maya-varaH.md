@@ -28,6 +28,11 @@ title_full = "001 भगवान् श्रीकृष्णकी आज्
 
 भगवान् श्रीकृष्णकी आज्ञाके अनुसार मयासुरद्वारा सभाभवन बनानेकी तैयारी
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जीववुळिसिद्दक्कॆ एनुमाडबेकॆंदु मयनु केळलु, कृष्णनु पांडवरिगॆ ऒंदु अद्भुत सभॆयन्नु निर्मिसलु हेळुवुदु (1-12). सभॆगॆ भूमियन्नु अळतॆमाडिदुदु (13-19).
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -81,6 +86,13 @@ Om! After having bowed down to Narayana, and Nara, the most exalted male being, 
 "Vaisampayana said,--"Then, in the presence of Vasudeva, Maya Danava, having worshipped Arjuna, repeatedly spoke unto him with joined hands and in amiable words,--'O son of Kunti, saved have I been by thee from this Krishna in spate and from Pavaka (fire) desirous of consuming me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नंतर मय[^bmr_02_001_1_1]नु अंजलिबद्धनागि श्लाघनीय मातुगळिंद पुनः पुनः पूजिसुत्ता वासुदेवन सन्निधियल्लि पार्थनन्नु उद्देशिसि हेळिदनु:
+
+[^bmr_02_001_1_1]: मयनु ईगिन इरान् अथवा मध्यपूर्व एषिया प्रदेशद शिल्पियॆंदु वान् ब्यूटिनॆन् न विचार.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीन्मयः पार्थं वासुदेवस्य संनिधौ।  
@@ -114,6 +126,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Tell me what I have to do for thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कुंतिपुत्र! संकृद्ध कृष्ण मत्तु धगिसलु सिद्ध पावकनिंद नन्नन्नु रक्षिसिद्दीयॆ. निनगागि नानु एनु माडलि? हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -153,6 +170,13 @@ _मयासुर बोला—_ कुन्तीनन्दन! आप�
 "Maya said,--'O bull amongst men, what thou hast said is worthy of thee, O exalted one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “नीनु सर्ववन्नू माडिद्दीयॆ[^bmr_02_001_1_2]! मंगळवागलि! इन्नु नीनु होगबहुदु. नम्म मेलॆ निन्न प्रीति यावागलू इरलि. निन्न मेलॆयू नम्म प्रीति सदा इरुत्तदॆ.”
+
+[^bmr_02_001_1_2]: अर्जुननिगागि मयनु माडिद्दुदर कुरितु इदूवरॆगॆ उल्लेखवागिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतमेव त्वया सर्वं स्वस्ति गच्छ महासुर।  
@@ -183,6 +207,11 @@ _अर्जुनने कहा—_ असुरराज! तुमने �
 But O Bharata, I desire to do something for thee cheerfully.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मयनु हेळिदनु: “स्वामी! भारत! पुरुषर्षभनंतॆ मातनाडिद्दीयॆ. आदरू, प्रीतिपूर्वकवागि निनगोस्कर एनन्नादरू माडलु इच्छिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युक्तमेतत् त्वयि विभो यथाऽऽत्थ पुरुषर्षभ।  
@@ -208,6 +237,13 @@ _मयासुर बोला—_ प्रभो! पुरुषोतम! 
 I am a great artist, a Viswakarma among the Danavas. O son of Pandu, being what I am, I desire to do something for thee.'
 
 "Arjuna said,--'O sinless one, thou regardest thyself as saved (by me) from imminent death. Even if it hath been so, I cannot make thee do anything for me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! नानॊब्ब महाकवि. दानवर विश्वकर्मनिद्दंतॆ[^bmr_02_001_1_3]. आद्दरिंद निनगोस्कर एनन्नादरू माडलु इच्छिसुत्तेनॆ.”
+
+[^bmr_02_001_1_3]: विश्वकर्मनु देवतॆगळ शिल्पि. हागॆ मयनु दानवर शिल्पि ऎंदर्थ. दक्षिणात्य संपुटदल्लि मयन मातिनल्लिये अवनु अवनु दानवरिगागि माडिकॊट्ट कॆलसगळ वर्णनॆयु ई नाल्कु श्लोकगळल्लिवॆ: दानवानां पुरा पार्थ प्रासादा हि मया कृताः। रम्याणि सुखगर्भाणि भोगाढ्यानि सहस्रशः।। उद्यानानि च रम्याणि रसांसि विविधानि च। विचित्राणि च शस्त्राणि रथाः कामगमास्तथा।। नगराणि विशालानि साट्टप्राकारतोरणैः। वाहनानि च मुख्यानि विचित्राणि सहस्रशः।। बिलानि रमणीयानि सुखयुक्तानि वै भृषं। एतत् कृतं मया सर्वं तस्मादिच्छामि फाल्गुन।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -277,6 +313,11 @@ At the same time, O Danava, I do not wish to frustrate thy intentions. Do thou s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “नानु निन्नन्नु प्राणसंकटदिंद विमुक्तगॊळिसिदॆ ऎंदु तिळिदिरुवॆ. हागिद्दरू नानु निन्निंद एनन्नू माडिसिकॊळ्ळलु शक्यनिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणकृच्छ्राद् विमुक्तं त्वमात्मानं मन्यसे मया।  
@@ -314,6 +355,11 @@ _अर्जुन बोले—_ मयासुर! तुम मेरे 
 That will be a sufficient requital for my services to thee.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दानव! हागॆंदु निन्न इच्छॆयन्नु भंगगॊळिसलू ननगॆ इष्टविल्ल. कृष्णनिगोस्कर एनन्नादरू माडु. अदे ननगॆ प्रतीकार माडिदंतागुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चापि तव संकल्पं मोघमिच्छामि दानव।  
@@ -337,6 +383,11 @@ That will be a sufficient requital for my services to thee.'
 <details><summary>Ganguli</summary>
 
 Vaisampayana said,--"Then, O bull of the Bharata race, urged by Maya, Vasudeva reflected for a moment as to what he should ask Maya to accomplish. Krishna, the Lord of the universe and the Creator of every object, having reflected in his mind, thus commanded Maya,--'Let a palatial sabha (meeting hall) as thou choosest, be built (by thee), if thou, O son of Diti, who art the foremost of all artists, desirest to do good to Yudhishthira the just. Indeed, build thou such a palace that persons belonging to the world of men may not be able to imitate it even after examining it with care, while seated within.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भरतर्षभ!  मयनु वासुदेवनन्नु ऒत्तायिसलु अवनु एनन्नु केळबेकॆंदु मुहूर्तकाल योचिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -377,6 +428,11 @@ Vaisampayana said,--"Then, O bull of the Bharata race, urged by Maya, Vasudeva r
 And, O Maya, build thou a mansion in which we may behold a combination of godly, asuric and human designs.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर कृष्णनु अवनिगॆ प्रचोदिसिदनु: “दैत्य! धर्मराजनिगॆ तक्कदु ऎंदु निनगन्निसुव ऒंदु सभाभवनवन्नु निर्मिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विचिन्त्य मनसा लोकनाथः प्रजापतिः।  
@@ -412,6 +468,11 @@ And, O Maya, build thou a mansion in which we may behold a combination of godly,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नोडि विस्मितराद ई मनुष्यलोकद याव मानवरिंदलू अदरंथहुदन्नु कट्टिसलु असाध्यवागुव अद्भुत सभाभवनवन्नु निर्मिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यां कृतां नानुकुर्वन्ति मानवाः प्रेक्ष्य विस्मिताः।  
@@ -441,6 +502,13 @@ And, O Maya, build thou a mansion in which we may behold a combination of godly,
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued,--"Having heard those words, Maya became exceedingly glad. And he forthwith built a magnificent palace for the son of Pandu like unto the palace of the celestials themselves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मय! देवतॆगळ, असुरर मत्तु मनुष्यर विन्यासगळु कंडुबरुवंतह ऒंदु सभाभवनन्नु[^bmr_02_001_1_4] निर्माणमाडु!”
+
+[^bmr_02_001_1_4]: श्रीकृष्णनु योचिसि सूचिसिद ई सभाभवनवे मुंदॆ दुर्योधननिगाद अपमान-असूयॆगळु, पांडव-कौरवरॊडनॆ द्यूत, मत्तु महाभारत युद्धदल्लाद सर्व क्षत्रियर नाश इवॆल्लवक्कॆ कारणवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -479,6 +547,11 @@ Vaisampayana continued,--"Having heard those words, Maya became exceedingly glad
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई मातन्नु केळिद मयनु संतुष्टनागि, देवतॆगळ विमानदंतिरुव सभाभवनवन्नु पांडवरिगागि निर्मिसलु संतोषदिंद ऒप्पिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिगृह्य तु तद्वाक्यं सम्प्रहृष्टो मयस्तदा।  
@@ -509,6 +582,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Then Krishna and Partha (Arjuna) after having narrated everything unto king Yudhishthira the just, introduced Maya unto him. Yudhishthira received Maya with respect, offering him the honour he deserved.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर, कृष्ण मत्तु पार्थरु नडॆदुदॆल्लवन्नू यथावत्तागि धर्मराज युधिष्ठिरनिगॆ वरदि माडिदरु मत्तु मयनिगॆ भॆट्टि माडिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कृष्णश्च पार्थश्च धर्मराजे युधिष्ठिरे।  
@@ -532,6 +610,11 @@ Then Krishna and Partha (Arjuna) after having narrated everything unto king Yudh
 <details><summary>Ganguli</summary>
 
 And, O Bharata, Maya accepted that honour thinking highly of it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु अवनिगॆ यथार्ह पूजिसिदनु मत्तु मयनू ऎल्ल सत्कारगळन्नू सत्कृतनागि स्वीकरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -559,6 +642,11 @@ And, O Bharata, Maya accepted that honour thinking highly of it.
 O monarch of the Bharata race, that great son of Diti then recited unto the sons of Pandu the history of the Danava Vrisha-parva, and that foremost of artists then, having rested awhile, set himself after much thoughtful planning to build a palace for the illustrious sons of Pandu. Agreeably to the wishes of both Krishna and the sons of Pritha, the illustrious Danava of great prowess, having performed on an auspicious day the initial propitiatory rites of foundation and having also gratified thousands of well-versed Brahmanas with sweetened milk and rice and with rich presents of various kinds, measured out a plot of land five thousand cubits square, which was delightful and exceedingly handsome to behold and which was favourable for construction of a building well-suited to the exigencies of every season."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! विशांपते! नंतर आ दैत्यनु पांडुपुत्ररिगॆ पूर्वकालदल्लि अल्लल्लि नडॆद देवचरित्रॆयन्नु तिळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पूर्वदेवचरितं तदा तत्र विशाम्पते।  
@@ -583,6 +671,11 @@ O monarch of the Bharata race, that great son of Diti then recited unto the sons
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वल्प काल विश्रांति पडॆद आ विश्वकर्मनु महात्म पांडवरिगोस्कर सभाभवनद योजनॆयन्नु तयारिसि कट्टलु प्रारंभिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -613,6 +706,13 @@ O monarch of the Bharata race, that great son of Diti then recited unto the sons
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थर मत्तु महात्म कृष्णन अभिप्रायदंतॆ आ महातेजस्वि, कृतकौतकि, मंगलकर, वीर्यवंत असुरनु पुण्यकालदल्लि साविरारु द्विजश्रेष्ठरिगॆ पायस मत्तु बहुविध धनवन्नित्तु तृप्तिपडिसि सर्वऋतुगुणसंपन्न, दिव्यरूपि हत्तु साविर किष्कु मनोहर भूमियन्नु अळतॆमाडिदनु[^bmr_02_001_1_5].”
+
+[^bmr_02_001_1_5]: भूमिय अळतॆय प्रमाण? ऒंदु साविर मॊळ उद्द मत्तु ऒंदु साविर मॊळ अगल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिप्रायेण पार्थानां कृष्णस्य च महात्मनः।  
@@ -626,6 +726,11 @@ O monarch of the Bharata race, that great son of Diti then recited unto the sons
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उसने कुन्तीपुत्रों तथा महात्मा श्रीकृष्णकी रुचिके अनुसार सभाभवन बनानेका निश्चय किया। किसी पवित्र तिथिको (शुभ मुहूर्तमें) मंगलानुष्ठान, स्वस्तिवाचन आदि करके महातेजस्वी और पराक्रमी मयने हजारों श्रेष्ठ ब्राह्मणोंको खीर खिलाकर तृप्त किया तथा उन्हें अनेक प्रकारका धन दान किया। इसके बाद उसने सभाभवन बनानेके लिये समस्त ऋतुओंके गुणोंसे सम्पन्न दिव्य रूपवाली मनोरम सब ओरसे दस हजार हाथकी (अर्थात् दस हजार हाथ चौड़ी और दस हजार हाथ लम्बी) धरती नपवायी॥१९—२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद सभापर्वदल्लि सभापर्वदल्लि सभास्थाननिर्णयवॆन्नुव मॊदलनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

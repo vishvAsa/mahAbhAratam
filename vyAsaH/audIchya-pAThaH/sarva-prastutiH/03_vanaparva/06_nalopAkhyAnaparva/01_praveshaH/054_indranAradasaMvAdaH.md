@@ -14,6 +14,11 @@ title_full = "054 स्वर्गमें नारद और इन्द�
 
 स्वर्गमें नारद और इन्द्रकी बातचीत, दमयन्तीके स्वयंवरके लिये राजाओं तथा लोकपालोंका प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीमनु दमयंतिय स्वयंवरवन्नु एर्पडिसिद्दुदु (1-8); नृपरॆल्लरू स्वयंवरक्कॆ नडॆदुदु (9-10). नारद-पर्वतरिंद स्वयंवरद कुरितु केळिद इंद्रनु अग्नि मत्तु लोकपालकरॊडनॆ स्वयंवरदल्लि भागवहिसलु हॊरटिदुदु (11-25). मार्गदल्लि नलनन्नु कंड इंद्रादिगळु अवन सहायवन्नु केळिदुदु (26-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "054 स्वर्गमें नारद और इन्द�
 <details><summary>Ganguli</summary>
 
 "Vrihadaswa said, 'O Bharata, hearing those words of the swan, Damayanti thenceforth lost all peace of mind on account of Nala. And heaving frequent sighs she was filled with anxiety, and became melancholy and pale-faced and lean.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “भारत! हंसद मातुगळन्नु केळिद दमयंतियु, नलन कारणदिंदागि बहळष्टु अस्वस्थळादळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _बृहदश्व मुनि कहते हैं—_ भारत! द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दमयंतियु चिंतापरळागि, दीनळागि, मुखद बण्णवन्ने कळॆदुकॊंडु, कृशळागि, दीर्घ निट्टुसिरु बिडुत्तिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततश्चिन्तापरा दीना विवर्णवदना कृशा।  
@@ -91,6 +106,11 @@ _बृहदश्व मुनि कहते हैं—_ भारत! द
 And with her heart possessed by the god of love, she soon lost colour, and with her upturned gaze and modes of abstraction, looked like one demented. And she lost all inclination for beds and seats and object of enjoyment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळु दिट्टु हिडिदु मेलॆये नोडुत्तिद्दु अथवा योचनॆयल्लि मग्नळागिये इरुत्तिद्दु, उन्मत्तळादंतॆ काणुत्तिद्दळु. अवळु शयनदल्लियागली, कुळितुकॊळ्ळुवुदरल्लागली, अथवा ऊटदल्लियागली यावुदे रीतिय आनंदवन्नु काणुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊर्ध्वदृष्टिर्ध्यानपरा बभूवोन्मत्तदर्शना ।  
@@ -114,6 +134,11 @@ And with her heart possessed by the god of love, she soon lost colour, and with 
 <details><summary>Ganguli</summary>
 
 And she ceased to lie down by day or night, always weeping with exclamation of Oh! and Alas!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मत्तॆ मत्तॆ हा हा ऎंदु नरळुत्ता अवळु दिन-रात्रि ऎरडरल्लियू निद्रिसुत्तिरलिल्ल, अवळ ई अवस्थॆयन्नु नोडिद सखियरु अवळ इंगितवन्नु अरितरु. नरेश्वर! नंतर दमयंतिय सखीगणवु दमयंतियु स्वस्थळिल्ल ऎंदु विदर्भपतिगॆ निवेदिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -143,6 +168,11 @@ And she ceased to lie down by day or night, always weeping with exclamation of O
 <details><summary>Ganguli</summary>
 
 And beholding her uneasy and fallen into that condition, her hand-maids represented, O king, the matter of her illness unto the ruler of Vidarbha by indirect hints. And king Bhima, hearing of this from the handmaids of Damayanti, regarded the affair of his daughter to be serious. And he asked himself, 'Why is it that my daughter seemeth to be so ill now?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दमयंतिय सखीगणदिंद ई मातन्नु केळिद नृपति भीमनु तन्न सुतॆय सलुवागि माडबेकाद कार्यद कुरितु योचिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -181,6 +211,11 @@ And beholding her uneasy and fallen into that condition, her hand-maids represen
 And the king, reflecting by himself that his daughter had attained to puberty, concluded that Damayanti's Swayamvara should take place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीपालनु तन्न सुतॆयु यौवनवन्नु हॊंदिद्दाळॆ ऎंदु समीक्षिसि, दमयंतिय स्वयंवरवन्नु एर्पडिसुवुदु तन्न कार्य ऎंदु कंडुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स समीक्ष्य महीपालः स्वां सुतां प्राप्तयौवनाम्।  
@@ -200,6 +235,11 @@ And the king, reflecting by himself that his daughter had attained to puberty, c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभु! विशांपते! अवनु “वीररे! नम्म ई स्वयंवरक्कॆ बन्नि!” ऎंदु ऎल्ल महीपालरन्नू ऒंदुगूडिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -237,6 +277,13 @@ And the king, reflecting by himself that his daughter had attained to puberty, c
 <details><summary>Ganguli</summary>
 
 And the monarch, O exalted one, (invited) all the rulers of the earth, saying, Ye heroes, know that Damayanti's Swayamvara is at hand, And all the kings, hearing of Damayanti's Swayamvara, came unto Bhima, agreeable to his message, filling the earth with the clatter of their cars, the roar of their elephants, and the neighing of their horses, and accompanied with their fine-looking battalions decked in ornaments and graceful garlands.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दमयंतिय स्वयंवरवन्नु केळि पार्थिव सर्वरू राज भीमन करॆयंतॆ भीमनल्लिगॆ हॊरटरु.
+
+तम्म तम्म आनॆ, कुदुरॆ, रथ मत्तु विचित्र माल्याभरणगळिंद अलंकृतराद सेनॆगळ घर्जनॆयिंदागि इडी वसुंधरॆये घर्जिसुत्तिदॆयो ऎंबंतॆ कंडुबंदितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -288,6 +335,11 @@ And the monarch, O exalted one, (invited) all the rulers of the earth, saying, Y
 And the mighty-armed Bhima paid due reverence unto those illustrious monarchs. And duly honoured by him they took up their quarters there.'
 
 "And at the juncture, those foremost of celestial Rishis possessed of great splendour, of great wisdom and great vows--namely, Narada and Parvata--having arrived in course of their wandering at the regions of Indra entered the mansion of the lord of the immortals, receiving proper worship. And Maghavat having worshipped them reverentially, inquired after their undisturbed peace and welfare as regards all respects. And Narada said, 'O lord, O divine one, peace attendeth us in every respect.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदे समयदल्लि, महात्मरू, महाव्रतरू, पुराण ऋषिसत्तमरू आद नारद मत्तु पर्वतरु संचरिसुत्ता इंद्रलोकक्कॆ आगमिसिदरु. देवराजन भवनवन्नु प्रवेशिसि, सुपूजितरादरु. अवरन्नु अर्चिसिद सहस्राक्ष विभुवु अवरु ऎल्लि होदरू अव्ययवाद अवर कुशलतॆय कुरितु विचारिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -342,6 +394,11 @@ And, O Maghavat, peace attendeth also O exalted one, the kings of the whole worl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “ईश्वर! नावीर्वरु होदल्लॆल्ला कुशलवागिये इद्देवॆ. मत्तु मघवत्! विभो! भूलोकदल्लियू कूड नृपरॆल्लरू उत्तम कुशलतॆयिंद इद्दारॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आवयोः कुशलं देव सर्वत्रगतमीश्वर।  
@@ -374,6 +431,11 @@ _तब नारदजीने कहा—_ प्रभो! देवेश�
 "Vrihadaswa continued. 'Hearing the words of Narada the slaver of Vala and Vritra said, 'Those righteous rulers of the earth who fight renouncing all desire of life, and who meet death when their time is come by means of weapons, without flying from the field,--theirs is this region, everlasting unto them and granting all desires, even as it is to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “नारदन मातन्नु केळि बलवृत्रहनु प्रश्निसिदनु: “जीववन्ने त्यजिसि युद्धमाडुव धर्मज्ञराद पृथिवीपालरु पराङ्मुखरागदे, कालबंदाग शस्त्रगळिंद निधनहॊंदि ई लोकक्कॆ बरुत्तारॆ. आदरॆ ईग अंथवर संख्यॆयु कडिमॆयागुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदस्य वचः श्रुत्वा पप्रच्छ बलवृत्रहा।  
@@ -400,6 +462,11 @@ _बृहदश्व कहते हैं—_ राजन्! नारद�
 <details><summary>Ganguli</summary>
 
 Where be those Kshatriya heroes? I do not see those kings approach (now) Where are my favourite guests?' Thus addressed by Sakra, Narada replied, 'Listen, O Mahavat, why seest not thou the kings (now)?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ आ ऎल्ल शूर क्षत्रियरु ईग ऎल्लिद्दारॆ? नन्न प्रीतिय अतिथिगळागि महीपालरु यारू बरुत्तिरुवंतॆ काणुवुदिल्लवल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -438,6 +505,13 @@ Where be those Kshatriya heroes? I do not see those kings approach (now) Where a
 <details><summary>Ganguli</summary>
 
 The ruler of the Vidarbhas hath a daughter--the celebrated Damayanti. In beauty she transcendeth all the women of the earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रन ई प्रश्नॆगॆ नारदनु उत्तरिसिदनु: “भगवन्! नीनु एकॆ महीक्षितर्यारन्नू नोडुत्तिल्ल ऎंदु नन्निंद केळु.
+
+विदर्भ राजनिगॆ दमयंति ऎन्नुव मगळिद्दाळॆ. रूपदल्लि अवळु पृथ्विय ऎल्लरन्नू मीरिसिदवळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -479,6 +553,11 @@ _नारदजी बोले—_ मघवन्! मैं वह कार
 Her Swayamvara, O Sakra, will take place shortly. Thither are going all the kings and Princes from all directions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सद्यदल्लिये अवळ स्वयंवरवु नडॆयलिदॆ. आदुदरिंद शक्र! राजरु मत्तु राजपुत्ररॆल्लरू अल्लिगॆ होगुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याः स्वयंवरः शक्र भविता न चिरादिव।  
@@ -502,6 +581,11 @@ Her Swayamvara, O Sakra, will take place shortly. Thither are going all the king
 <details><summary>Ganguli</summary>
 
 And all the lords of the earth desire to have that pearl of the earth,--desire to have her eagerly, O slaver of Vala and Vritra.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बल-वृत्र निशूदन! ई भूरत्नवन्नु पडॆयलु हॊरटिरुव ऎल्ल महीक्षितरू अवळन्नु विशेषवागि आकांक्षिसुत्तिद्दारॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -529,6 +613,11 @@ And all the lords of the earth desire to have that pearl of the earth,--desire t
 And while they were talking thus, those foremost of the immortals, the Lokapalas with Agni among them, appeared before the lord of the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळुत्तिरुवागले, अमरोत्तम लोकपालकरु अग्नियन्नू ऒडगॊंडु, देवराजन बळि आगमिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन् कथ्यमाने तु लोकपालाश्च साग्निकाः।  
@@ -552,6 +641,11 @@ And while they were talking thus, those foremost of the immortals, the Lokapalas
 <details><summary>Ganguli</summary>
 
 And all of them heard the words of Narada fraught with grave import. And as soon as they heard them, they exclaimed in rapture, We also will go there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू नारदन महत्तर मातुगळन्नु केळि हर्षगॊंडु “नावू कूड अल्लिगॆ होगोण!” ऎंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -579,6 +673,11 @@ And all of them heard the words of Narada fraught with grave import. And as soon
 And, O mighty monarch, accompanied by their attendants and mounted on their (respective) vehicles, they set out for the country of Vidarbhas, whither (had gone) all the kings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! हीगॆ अवरॆल्लरू गण-वाहन समेतरागि ऎल्ल महीक्षितरू सेरिद्द विदर्भक्कॆ हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वे महाराज सगणाः सहवाहनाः।  
@@ -602,6 +701,11 @@ And, O mighty monarch, accompanied by their attendants and mounted on their (res
 <details><summary>Ganguli</summary>
 
 And, O son of Kunti, the high-souled king Nala also hearing of that concourse of kings, set out with a cheerful heart, full of Damayanti's love.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! दमयंतियल्लिये अनुवृतनाद राज नलनू कूड राजर समागमद कुरितु केळि, मुददिंद अल्लिगॆ हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -629,6 +733,11 @@ And, O son of Kunti, the high-souled king Nala also hearing of that concourse of
 And (it came to pass) that the gods saw Nala on the way treading on the earth. And his form owing to its beauty was like that of the god of love himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्गदल्लि देवतॆगळु भूतलदल्लि पयणिसुत्तिद्द साक्षात् मन्मथने अवतरिसिद्दानो ऎन्नुव रूप संपद नलनन्नु नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ देवाः पथि नलं ददृशुर्भूतले स्थितम्।  
@@ -652,6 +761,11 @@ And (it came to pass) that the gods saw Nala on the way treading on the earth. A
 <details><summary>Ganguli</summary>
 
 And beholding him resplendent as the sun, the Lokapalas were filled with astonishment at his wealth of beauty, and abandoned their intention.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यनंतॆ शोभिसुत्तिद्द अवनन्नु नोडिद लोकपालरु, तम्म तम्म उद्देशगळन्ने मरॆतु, विस्मितरागि अवन रूपसंपत्तन्ने नोडतॊडगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -679,6 +793,11 @@ And beholding him resplendent as the sun, the Lokapalas were filled with astonis
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ दिवौकसरु अंतरिक्षदल्लिये तम्म तम्म विमानगळन्नु निल्लिसि, नभस्तलदिंद कॆळगिळिदु, नैषधनन्नुद्देशिसि हेळिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽन्तरिक्षे विष्टभ्य विमानानि दिवौकसः।  
@@ -704,6 +823,11 @@ And beholding him resplendent as the sun, the Lokapalas were filled with astonis
 And, O king, leaving their cars in the sky the dwellers of heaven alighted from the welkin and spake unto the ruler of the Nishadhas, saying, 'O foremost of monarchs ruling the Nishadhas, O Nala, thou art devoted to truth. Do thou help us. O best of men, be thou our messenger.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भो भो नैषध! राजेंद्र! नल! नरोत्तम! सत्यव्रत नीनु नम्म दूतनागि नमगॆ सहायवन्नु माडु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भो भो निषधराजेन्द्र नल सत्यव्रतो भवान्।  
@@ -713,6 +837,11 @@ And, O king, leaving their cars in the sky the dwellers of heaven alighted from 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘निषधदेशके महाराज नरश्रेष्ठ नल! आप सत्य-व्रती हैं, हमलोगोंकी सहायता कीजिये। हमारे दूत बन जाइये’॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि नलोपाख्यानदल्लि इंद्रनारद संवाद ऎन्नुव ऐवत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

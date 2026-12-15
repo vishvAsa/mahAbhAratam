@@ -14,6 +14,11 @@ title_full = "044 ब्रह्मचर्य तथा ब्रह्मक
 
 ब्रह्मचर्य तथा ब्रह्मका निरूपण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सनत्सुजातनु धृतराष्ट्रनिगॆ ब्रह्मचर्यद कुरितु विवरिसुवुदु (1-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "044 ब्रह्मचर्य तथा ब्रह्मक
 "Dhritarashtra said, 'Excellent, O Sanat-sujata, as this thy discourse is, treating of the attainment of Brahman and the origin of the universe. I pray thee, O celebrated Rishi, to go on telling me words such as these, that are unconnected with objects of worldly desire and are, therefore, rare among men.'
 
 "Sanat-sujata said, 'That Brahman about which thou askest me with such joy is not to be attained soon. After (the senses have been restrained and) the will hath been merged in the pure intellect, the state that succeeds in one of utter absence of worldly thought. Even that is knowledge (leading to the attainment of Brahman).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “सनत्सुजात! कुमार! नीनु सर्वोत्तमवाद, ब्रह्मसंबंधियाद, बहुरूपद मातन्नाडिद्दीयॆ. कामगळल्लि ई विषयद कुरित मातुकथॆयु दुर्लभ. आदुदरिंद इदन्नु इन्नू विस्तारवागि हेळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -84,6 +94,11 @@ _धृतराष्ट्रने कहा—_ सनत्सुजात�
 It is attainable only by practising Brahmacharya.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सनत्सुजातनु हेळिदनु: “संतोषदिंद नीनु नन्नन्नु केळुत्तिरुव ई ब्रह्मविद्यॆयु अवसर माडिदरॆ दॊरॆयुवुदिल्ल. ई पुराण, अव्यक्त विद्यॆयन्नु ब्रह्मचर्यदिंद सिद्धिपडिसिकॊळ्ळबहुदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतद् ब्रह्म त्वरमाणेन लभ्यं  
@@ -130,6 +145,11 @@ _सनत्सुजातने कहा—_ राजन्! तुम ज�
 "Dhritarashtra said, 'Thou sayest that the knowledge of Brahman dwelleth of itself in the mind, being only discovered by Brahmacharya; that is dwelling in the mind, it requires for its manifestation no efforts (such as are necessary for work) being manifested (of itself) during the seeking (by means of Brahmacharya). How then is the immortality associated with the attainment of Brahman?'
 
 "Sanat-sujata said, 'Though residing in and inherent to the mind, the knowledge of Brahman is still unmanifest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “ब्रह्मचर्यदिंद सिद्धियागबल्ल ई सनातन अव्यक्त विद्यॆय कुरितु नीनु हेळु. अनारभ्यवाद आर्यकालदल्लि नॆलसिरुव ब्राह्मण्यद अमृतत्ववन्नु हेगॆ पडॆयबहुदु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -290,6 +310,11 @@ _सनत्सुजातजी बोले—_ जो लोग आचा�
 They that in this world desirous of obtaining the state of Brahman, subdue all desires, and endued as they are with righteousness, they succeed in dissociating the Soul from the body like a blade projected from a clump of heath.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सनत्सुजातनु हेळिदनु: “यारु ई लोकदल्लिये इद्दुकॊंडु कामगळन्नू जयिसि बाह्मी स्थितियन्नु अपेक्षिसुत्ता इरुवरो अवरु मुंजद हुल्लिनिंद अदर ऒळगिरुव मृदुवाद कांडवन्नु बेर्पडिसुवंतॆ, आत्मवन्नु देहदिंद प्रत्येकिसुत्तिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिल्ँलोके वै जयन्तीह कामान्  
@@ -326,6 +351,11 @@ They that in this world desirous of obtaining the state of Brahman, subdue all d
 <details><summary>Ganguli</summary>
 
 The body, O Bharata, is created by these, viz., the father and the mother; the (new) birth, however, that is due to the preceptor's instructions is sacred, free from decrepitude, and immortal. Discoursing upon Brahman and granting immortality, he who wraps all persons with (the mantle of) truth, should be regarded as father and mother; and bearing in mind the good he does, one should never do him any injury.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! तंदॆ-तायियरु ई शरीरवन्नु मात्र माडुत्तारॆ. आदरॆ आचार्यन उपदेशदिंद यावुदु हुट्टुत्तदॆयो अदु सत्यवू अजरामरवू (हुट्टु-साविल्लदू) आदुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -366,6 +396,11 @@ The body, O Bharata, is created by these, viz., the father and the mother; the (
 A disciple must habitually salute his preceptor with respect, and with purity (of body and mind) and well-directed attention, he must betake to study.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारु सुळ्ळन्नु सत्यदिंद आवृतगॊळिसुत्तानो, ऎल्लवक्कू अमृतत्ववन्नु नीडुत्तानो अंथवनन्नु तंदॆ-तायियॆंदु मन्निसबेकु. अवनिगॆ मनस्सिनल्लियू द्रोहवन्नॆसगबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः प्रावृणोत्यवितथेन वर्णा-  
@@ -394,6 +429,11 @@ A disciple must habitually salute his preceptor with respect, and with purity (o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शिष्यनु गुरुविगॆ नित्यवू अभिवंदिसबेकु. शुचियागिद्दुकॊंडु, अप्रमत्तनागि, स्वाध्यायदल्लि निरतनागिरबेकु. अभिमान पडबारदु. रोषगॊळ्ळबारदु. इवु ब्रह्मचर्यद मॊदलनॆय पादद नियमगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +492,11 @@ He must not consider any service as mean, and must not harbour anger.
 Even this is the first step of Brahmacharya. The practices of that disciple who acquires knowledge by observing the duties ordained for one of his class are regarded also as the first step of Brahmacharya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्राणद मूलकवादरू अथवा धनद मूलकवादरू, कर्म, मनस्सु, मातुगळल्लि आचार्यनिगॆ प्रियवादुदन्नु माडबेकु. इदन्नु ऎरडनॆय पादवॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचार्यस्य प्रियं कुर्यात् प्राणैरपि धनैरपि।  
@@ -475,6 +520,11 @@ Even this is the first step of Brahmacharya. The practices of that disciple who 
 <details><summary>Ganguli</summary>
 
 A disciple should, with his very life and all his possessions, in thought, word and deed, do all that is agreeable to the preceptor.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गुरुविनॊंदिगॆ याव रीतिय वर्तनॆयिरुत्तदॆयो अदक्कॆ समनादुदु गुरुपत्नियल्लियू इरबेकु. प्रियकृत्यवन्नु माडबेकु ऎन्नुवुदन्नु मूरनॆय पादवॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -547,6 +597,11 @@ This is regarded as the second step of Brahmacharya. He should behave towards hi
 <details><summary>Ganguli</summary>
 
 This is the fourth step of Brahmacharya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आचार्यनिगॆ वरदिमाडुवाग प्राज्ञनु नानु इदन्नु माडलिल्ल ऎंदु हेळबारदु. हागॆ तिळिदुकॊंडरू हेळबारदु. इदे ब्रह्मचर्यद नाल्कनॆय पाद.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -646,6 +701,11 @@ He attaineth the first step of (knowledge of Brahman which is) the object of Bra
 Whatever wealth a disciple, thus engaged, may earn, should all be given to the preceptor. It is thus that the preceptor obtaineth his highly praise-worthy livelihood.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ वासिसुवाग एनन्नु गळिसुत्तानो आ धनवन्नु आचार्यनिगॆ कॊडबेकु. इदरिंद संतर संपत्तु इम्मडियागि बॆळॆयुत्तदॆ. हीगॆये गुरुपुत्रनल्लियू नडॆदुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं प्रवृत्तो यदुपालभेत वै  
@@ -678,6 +738,11 @@ Whatever wealth a disciple, thus engaged, may earn, should all be given to the p
 <details><summary>Ganguli</summary>
 
 And thus also should the disciple behave towards the preceptor's son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ वासिसुवाग अवन ऎल्लवू वृद्धियागुत्तदॆ: बहळ पुत्ररू प्रतिष्ठॆयू दॊरॆयुत्तवॆ. ऎल्ल दिक्कुगळिंदलू मळॆयु सुरियुत्तदॆ. बहळ जनरु अवनल्लि ब्रह्मचर्यदल्लि वासिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -716,6 +781,11 @@ And thus also should the disciple behave towards the preceptor's son.
 <details><summary>Ganguli</summary>
 
 Thus stationed (in Brahmacharya), the disciple thriveth by all means in this world and obtaineth numerous progeny and fame. Men also from all directions shower wealth upon him; and many people come to his abode for practising Brahmacharya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीतिय ब्रह्मचर्यदिंद देवतॆगळु देवत्ववन्नु, महाभाग मनीषी ऋषिगळु ब्रह्मलोकवन्नु, गंधर्व-अप्सरॆयरु तम्म रूपवन्नु पडॆदरु. इदे ब्रह्मचर्यदिंद सूर्यनु दिनदल्लि हुट्टुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -795,6 +865,11 @@ Men, O Kshatriya, by work, however, pure, obtain only worlds that are perishable
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! यारु तपस्सन्नु तपिसि शरीरवॆल्लवन्नू मलगिसि हॊडॆयुत्तानो अवनु बाल्यवन्नु मीरि विद्वांसनागुत्तानॆ मत्तु कॊनॆयल्लि मृत्युवन्नू जयिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य आश्रयेत् पावयेच्चापि राजन्  
@@ -833,6 +908,11 @@ Men, O Kshatriya, by work, however, pure, obtain only worlds that are perishable
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, 'The existence of Brahman, thou sayest, a wise man perceiveth in his own soul. Now, is Brahman white, or red, or black or blue, or purple? Tell me what is the true form and colour of the Omnipresent and Eternal Brahman?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षत्रिय! जनरु कर्मदिंद गॆल्लुव लोकगळु निर्माणदल्लि कॊनॆयुळ्ळवुगळु. ब्रह्मवन्नु तिळिदुकॊळ्ळुवुदरिंद विद्वांसनु ब्रह्मवॆल्लवन्नू पडॆयुत्तानॆ. अदक्कॆ बेरॆ याव मार्गवू तिळिदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -875,6 +955,11 @@ Men, O Kshatriya, by work, however, pure, obtain only worlds that are perishable
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “ई विद्वांस ब्राह्मणनु काणुव आ अमृत, अक्षरवु ऎल्लिरुत्तदॆ मत्तु यावरूपद्दु? बॆळ्ळगिरुवुदो? कॆंपागिरुवुदो? अथवा अंजनदंतॆ कप्पागिरुवुदो? अथवा बूदुबण्णद्दागिरुवुदो?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आभाति शुक्लमिव लोहितमिवाथो  
@@ -914,6 +999,11 @@ _धृतराष्ट्र बोले—_ विद्वान् पु
 "Sanat-sujata said, 'Indeed, Brahman as (perceived) may appear as white, red, black, brown, or bright.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सनत्सुजातनु हेळिदनु: “अदु बिळियागियू, कॆंपागियू, कप्पागियू, बूदुबण्णद्दागियू, सूर्यन बॆळकिनंतॆयू हॊळॆयुवुदिल्ल. अदु भूमिय मेलिल्ल, अंतरिक्षदल्लिल्ल. समुद्रद नीरू कूड अदन्नु हॊत्तिरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आभाति शुक्लमिव लोहितमिवाथो  
@@ -948,6 +1038,11 @@ _सनत्सुजातने कहा—_ यद्यपि श्वे
 But neither on the earth, nor in the sky, nor in the water of the ocean, is there anything like it, Neither in the stars, nor in lightning, nor in the clouds, is its form to be seen, nor is it visible in the atmosphere, nor in the deities, nor in the moon, nor in the sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु नक्षत्रगळल्लिल्ल; विद्युत्तिनल्लिरुवुदिल्ल, मत्तु अदर रूपवु मोडगळल्लि काणिसुवुदिल्ल. अदु गाळियल्लिल्ल, देवतॆगळल्लियू इल्ल. अदु सूर्यनल्लियू, चंद्रनल्लियू काणिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तारकासु न च विद्युदाश्रितं  
@@ -980,6 +1075,11 @@ But neither on the earth, nor in the sky, nor in the water of the ocean, is ther
 <details><summary>Ganguli</summary>
 
 Neither in the Riks, nor among the Yajus, nor among the Atharvans, nor in the pure Samans, it is to be found. Verily, O king, it is not to be found in Rathantara or Varhadratha, nor in great sacrifices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अदु ऋक्किनल्लि दॊरॆयुवुदिल्ल, यजुर्वेददल्लिल्ल, अथर्वदल्लियू इल्ल मत्तु अमल सामदल्लियू, रथंतर-बार्हतगळल्लियू काणुवुदिल्ल. मत्तु महाव्रतदल्लियू अदु काणुवुदिल्लवॆन्नुवुदु सत्य.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1022,6 +1122,11 @@ Neither in the Riks, nor among the Yajus, nor among the Atharvans, nor in the pu
 Incapable of being compassed and lying beyond the reach of the limited intellect, even the universal Destroyer, after the Dissolution, is himself lost in it. Incapable of being gazed at, it is subtle as the edge of the razor, and grosser than mountains. It is the basis upon which everything is founded; it is unchangeable; it is this visible universe (omnipresent); it is vast; it is delightful; creatures have all sprung from it and are to return to it. Free from all kinds of duality, it is manifest as the universe and all-pervading. Men of learning say that it is without any change, except in the language used to describe it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कत्तलॆगिंतलू आचॆ अदक्कॆ होगलिक्किल्ल. विनाशकालदल्लि अंतकनू अदरल्लि सायुत्तानॆ. अदु कत्तिय अलुगिगिंत तीक्ष्णवादुदु आदरॆ पर्वतदंतॆ अति दॊड्ड रूपवुळ्ळद्दु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपारणीयं तमसः परस्तात्  
@@ -1048,6 +1153,11 @@ Incapable of being compassed and lying beyond the reach of the limited intellect
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ अमृतवादुदु लोक मत्तु ब्रह्मन अधार. अदरिंद इरुववु हुट्टुत्तवॆ मत्तु अदरल्लिये प्रलयवागि होगुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1081,6 +1191,11 @@ Incapable of being compassed and lying beyond the reach of the limited intellect
 They are emancipated that are acquainted with That in which this universe is established.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनामय, उल्भणगॊळ्ळुव आ महा यशस्सु मातिन विकारवॆंदु कविगळु हेळुत्तारॆ. अदरिंदले ई जगत्तॆल्लवू निंतिदॆ. अदन्नु तिळिदुकॊंडवरु मृत्युवन्नु जयिसिदवरागुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनामयं तन्महदुद्यतं यशो  
@@ -1092,6 +1207,11 @@ They are emancipated that are acquainted with That in which this universe is est
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 विद्वान् कहते हैं, कार्यरूप जगत् वाणीका विकारमात्र है; किंतु जिसमें यह सम्पूर्ण जगत् प्रतिष्ठित है, वह ब्रह्म रोग, शोक और पापसे रहित है और उसका महान् यश सर्वत्र फैला हुआ है। उस नित्य कारण-स्वरूप ब्रह्मको जो जानते हैं, वे अमर हो जाते हैं अर्थात् मुक्त हो जाते हैं॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि सनत्सुजात पर्वदल्लि सनत्सुजातवाक्यदल्लि नल्वत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

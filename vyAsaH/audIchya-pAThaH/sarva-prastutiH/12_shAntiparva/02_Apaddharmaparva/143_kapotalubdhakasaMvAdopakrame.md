@@ -14,6 +14,11 @@ title_full = "143 शरणागतकी रक्षा करनेके �
 
 शरणागतकी रक्षा करनेके विषयमें एक बहेलिये और कपोत-कपोतीका प्रसंग, सर्दीसे पीड़ित हुए बहेलियेका एक वृक्षके नीचे जाकर सोना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शरणागतर रक्षणॆय कुरितागि कपोथ-लुब्धकर संवादकथनद प्रारंभ (1-5). भिरुगाळि-मळॆगॆ सिलुकि पीडितनाद व्याधनु पारिवाळगळु वासिसुत्तिद्द मरद बुडक्कॆ शरणागतनागि बंदुदु (6-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "143 शरणागतकी रक्षा करनेके �
 "Yudhishthira said, 'O grandsire, O thou of great wisdom, O thou that are conversant with every kind of scripture, tell me what the merit is of one who cherishes a suppliant that craves for protection.'
 
 "Bhishma said, 'Great is the merit, O monarch, in cherishing a suppliant.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! महाप्राज्ञ! सर्वशास्त्रविशारद! शरणागतननन्नु परिपालिसुववनिगॆ याव धर्मवु प्राप्तवागुत्तदॆ ऎन्नुवुदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -78,6 +88,11 @@ _युधिष्ठिरने पूछा—_ परमबुद्धि�
 Thou art worthy, O best of the Bharatas, of asking such a question.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “महाराज! भरतसत्तम! शरणागतपालनॆयु महान् धर्मवु. ई प्रश्नॆयन्नु केळलु नीनु अर्हनागिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महान् धर्मो महाराज शरणागतपालने।  
@@ -101,6 +116,13 @@ _भीष्मजीने कहा—_ महाराज! शरणाग�
 <details><summary>Ganguli</summary>
 
 Those high-souled kings of old, viz., Sivi and others, O king, attained to great bliss in heaven by having protected suppliants.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! महाराज! नृगने मॊदलाद राजरु शरणागतरन्नु परिपालिसि परम संसिद्धियन्नु पडॆदुकॊंडरु. [^bmr_12_141_141_1]
+
+[^bmr_12_141_141_1]: शिबिप्रभृतयो ऎंब पाठांतरविदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -128,6 +150,11 @@ Those high-souled kings of old, viz., Sivi and others, O king, attained to great
 It is heard that a pigeon received with respect a suppliant foe according to due rites and even fed him with his own flesh.'
 
 "Yudhishthira said, 'How, indeed, did a pigeon in days of old feed a suppliant foe with his own flesh?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पारिवाळवॊंदु शरणागतनाद शत्रुवन्नु यथान्यायवागि सत्करिसि तन्न मांसवन्ने तिन्नलु आमंत्रिसितु ऎंदु केळिद्देवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -160,6 +187,11 @@ It is heard that a pigeon received with respect a suppliant foe according to due
 What also was the end, O Bharata, that he won by such conduct?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भारत! हिंदॆ पारिवाळवु शरणागतनाद शत्रुविगॆ हेगॆ तन्न मांसवन्ने उण्णिसितु मत्तु हीगॆ माडिद अदक्कॆ याव सद्गतियु प्राप्तवायितु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं कपोतेन पुरा शत्रुः शरणमागतः।  
@@ -190,6 +222,13 @@ _युधिष्ठिरने पूछा—_ भरतनन्दन! �
 "Bhishma said, 'Listen, O king, to this excellent story that cleanses the hearer of every sin, the story, viz., that Bhrigu's son (Rama) had recited to king Muchukunda. This very question, O son of Pritha had been put to Bhrigu's son by Muchukunda with due humility.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजन्! नृपति मुचुकुंदनिगॆ भार्गवनु[^bmr_12_141_141_2] हेळिद्द ई सर्वपापप्रणाशिनी दिव्य कथॆयन्नु केळु.
+
+[^bmr_12_141_141_2]: भार्गव परशुराम (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन् कथां दिव्यां सर्वपापप्रणाशिनीम्।  
@@ -217,6 +256,11 @@ Unto him desirous of listening with humility the son of Bhrigu narrated this sto
 "The sage said, 'O mighty-armed monarch, listen to me as I narrate to thee this story that is fraught with truths connected with Virtue, Profit, and Pleasure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! भरतर्षभ! हिंदॆ नराधिप मुचुकुंदनु भार्गवनिगॆ नमस्करिसि इदे प्रश्नॆयन्नु केळिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इममर्थं पुरा पार्थ मुचुकुन्दो नराधिपः।  
@@ -242,6 +286,11 @@ Unto him desirous of listening with humility the son of Bhrigu narrated this sto
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+केळलु उत्सुकनागिद्द नराधिपनिगॆ भार्गवनु सिद्धियन्नु पडॆदुकॊंड पारिवाळद ई कथॆयन्नु हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -273,6 +322,11 @@ Unto him desirous of listening with humility the son of Bhrigu narrated this sto
 A wicked and terrible fowler, resembling the Destroyer himself, used in days of old to wander through the great forest. He was black as a raven and his eyes were of a bloody hue. He looked like Yama himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! महाभुज! धर्मनिश्चयसंयुक्तवाद मत्तु कामार्थसहितवाद ई कथॆयन्नु हेळुत्तेनॆ. समाहितनागि केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मनिश्चयसंयुक्तां कामार्थसहितां कथाम् ।  
@@ -298,6 +352,11 @@ _मुनि बोले—_ महाबाहो! यह कथा धर्
 His legs were long, his feet short, his mouth large, and his cheeks protruding. He had no friend, no relative, no kinsman. He had been cast off by them all for the exceedingly cruel life he led.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदो ऒंदु महावनदल्लि ओर्व हक्किगळन्नु हिडियुव व्याधनु संचरिसुत्तिद्दनु. अवनु पापियू घोरनू आगिद्दु भूमिय मेलिन कालनंतॆये तोरुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कश्चित् क्षुद्रसमाचारः पृथिव्यां कालसम्मितः।  
@@ -317,6 +376,15 @@ His legs were long, his feet short, his mouth large, and his cheeks protruding. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन शरीरवु काकोल कागॆयंतॆ कप्पागित्तु. कठोरनागिद्दनु मत्तु पापसमाहितनागिद्दनु. अवन हॊट्टॆयु दॊड्डदागित्तु. कत्तु सण्णदागित्तु. कालुगळु सण्णगागिद्दवु मत्तु अवन हल्लुगळु दॊड्डवागिद्दवु. [^bmr_12_141_141_3] [^bmr_12_141_141_4]
+
+[^bmr_12_141_141_3]: रक्ताक्षः कालसम्मितः ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+
+[^bmr_12_141_141_4]: दीर्घजंघो ह्रस्वपादो महावक्त्रो महाहनुः। ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -346,6 +414,11 @@ His legs were long, his feet short, his mouth large, and his cheeks protruding. 
 <details><summary>Ganguli</summary>
 
 Indeed, a man of wicked conduct should be renounced from a distance by the wise, for he who injures his own self cannot be expected to do good to others.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ स्नेहितर्यारू इरलिल्ल. संबंधि-बांधवरू इरलिल्ल. अवन घोर कर्मगळिंदागि ऎल्लरू अवनन्नु परित्यजिसिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -418,6 +491,13 @@ Those cruel and wicked-souled men that take the lives of other creatures are alw
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! प्रतिदिन अवनु बलॆयन्नु तॆगॆदुकॊंडु वनक्कॆ होगि अनेक पक्षिगळन्नु कॊंदु आ पक्षिगळन्नु मारुकट्टॆयल्लि मारुत्तिद्दनु. [^bmr_12_141_141_5]
+
+[^bmr_12_141_141_5]: इदक्कॆ मॊदलु गीता प्रॆस् नल्लि ई ऎरडु अधिक श्लोकगळिवॆ: नरः पापसमाचारस्त्यक्तव्यो दूरतो बुधैः। आत्मानं योऽभिसंधत्ते सोऽन्यस्य स्त्यात्कथं हितः।। ये नृशंसा दुरात्मानः प्राणिप्राणहरा नराः। उद्देजनीया भूतानां व्याला इव भवंति ते।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वै क्षारकमादाय द्विजान् हत्वा वने सदा।  
@@ -448,6 +528,11 @@ Those cruel and wicked-souled men that take the lives of other creatures are alw
 Taking his nets with him, and killing birds in the woods, he used to sell the meat of those winged creatures, O king (for livelihood).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ दुरात्मनु बहळ कालद वरॆगॆ हीगॆये तन्न वृत्तियु नडॆसिकॊंडु बंदनु. आदरू अवनिगॆ तन्न अधर्मद कुरितु अरिवॆये मूडलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तु वर्तमानस्य तस्य वृत्तिं दुरात्मनः।  
@@ -475,6 +560,11 @@ Following such conduct, the wicked-souled wretch lived for many long years witho
 In a moment dense clouds appeared on the sky, with flashes of lightning playing amidst them, presenting the aspect of a sea covered with merchants' boats and vessels. He of a hundred sacrifices having entered the clouds with a large supply of rain, in a moment the earth became flooded with water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सदा तन्न पत्नियॊडनॆ संचरिसुत्तिद्द आ व्याधनु दैवयोगदिंद ऎंथह विमूढनागिद्दनॆंदरॆ अवनिगॆ बेरॆ याव वृत्तियू हिडिसुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य भार्यासहायस्य रममाणस्य शाश्वतम्।  
@@ -494,6 +584,11 @@ In a moment dense clouds appeared on the sky, with flashes of lightning playing 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर ऒंदु दिन अवनु वनदल्लि संचरिसुत्तिद्दाग नाल्कू कडॆगळिंद जोराद भिरुगाळियु बीसतॊडगितु. गाळिय प्रचंड वेगदिंद समस्त वृक्षगळु कॆळगुरुळुत्तवॆयो ऎंदु तोरुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -528,6 +623,11 @@ In a moment dense clouds appeared on the sky, with flashes of lightning playing 
 While yet the rain fell to torrents, the fowler lost his senses through fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मिंचिन मंडलगळ मध्यॆ आकाशदल्लि मेघसंकुलगळु काणिसिकॊंडवु. क्षणदल्लिये समुद्रदल्लि नावॆगळु तुंबिकॊळ्ळुवंतॆ शतक्रतुवु संप्रहृष्टनागि धारकार मळॆय समूहगळिंद क्षणमात्रदल्लि भूमियन्नु तुंबिसिबिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मेघसंकुलमाकाशं विद्युन्मण्डलमण्डितम् ।  
@@ -558,6 +658,13 @@ While yet the rain fell to torrents, the fowler lost his senses through fear.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ लोकदल्लि धाराकार मळॆयु सुरियुत्तिरलु व्याधनु छळियिंद पीडितनागि नष्टचेतननादनु मत्तु व्याकुलनागि वनदल्लॆल्ला तिरुगाडतॊडगिदनु. [^bmr_12_141_141_6]
+
+[^bmr_12_141_141_6]: काले ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो धाराकुले काले सम्भ्रमन् नष्टचेतनः।  
@@ -581,6 +688,11 @@ While yet the rain fell to torrents, the fowler lost his senses through fear.
 <details><summary>Ganguli</summary>
 
 Trembling with cold and agitated with fear, he roved through the forest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु नडॆयुत्तिद्द आ वन मार्गवु नीरिनल्लि मुळुगिहोगित्तु. अवनिगॆ तग्गु-ऎत्तरवु ऎल्लि ऎंदु एनू तिळियुवंतिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -609,6 +721,11 @@ Trembling with cold and agitated with fear, he roved through the forest.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भिरुगाळिय वेगक्कॆ सिलुकि हलवारु पक्षिगळु हतगॊंडु कॆळगॆ बिद्दवु. कॆलवॊंदिष्टु तम्म गूडुगळल्लि अडगिकॊंडवु. सिंह-वराह मॊदलाद मृगगळु गुहॆगळन्नु आश्रयिसि निंतुकॊंडवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पक्षिणो वर्षवेगेन हता लीनास्तदाभवन्।  
@@ -628,6 +745,11 @@ Trembling with cold and agitated with fear, he roved through the forest.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारी चंडमारुत मत्तु मळॆयिंद आतंकक्कॊळगाद वनौकस जीवजंतुगळु भय मत्तु हसिवॆयिंद पीडितगॊंडु हिंडु हिंडागि वनदल्लि सुत्तुवरॆयुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -652,6 +774,17 @@ Trembling with cold and agitated with fear, he roved through the forest.
 <details><summary>Ganguli</summary>
 
 The killer of birds failed to find any high spot (which was not under water).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+छळियिंद अंगागगळॆल्लवू नडुगुत्तिद्द आ व्याधनु नडॆयलारनागिद्दनु मत्तु ऎल्लियू निल्ललू अवनिगॆ कष्टवागुत्तित्तु. इदे अवस्थॆयल्लि अवनु वृक्षसमूहगळ मध्यदल्लि ऒंदु मेघनील वृक्षवन्नु कंडनु.
+
+<12141024a [^bmr_12_141_141_8]ताराढ्यं कुमुदाकारमाकाशं निर्मलं च ह। [^bmr_12_141_141_7]
+
+[^bmr_12_141_141_8]: इदक्कॆ मॊदलु गीता प्रॆस् नल्लि ई ऎरडु अधिक श्लोकगळिवॆ: सेव्यमानं विहंगैघैश्छायावासफलार्थिभिः। धात्रा परोपकाराय स साधुरिव निर्मितः।। अथाभवत् क्षणेनैव वियद्विमलतारकम्। महत्सर इवोत्फुल्लं कुमुदन्छुरितोदकम्।।
+
+[^bmr_12_141_141_7]: इदक्कॆ मॊदलु गीता प्रॆस् नल्लि ई ऎरडूवरॆ अधिक श्लोकगळिवॆ: ददर्श पतितां भूमौ कपोतीं शीतविह्वलाम्। दृष्ट्वाऽऽर्तोऽपि हि पपात्मा सतां पंजरकेऽक्षिपत्। स्वयं दुःखाभिभूतोऽपि दुःखमेवाकरोत्परे।।  ापात्मा पापकारित्वात् पापमॆव चकार सः।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -777,6 +910,11 @@ Turning his eyes towards the clear firmament rich with stars, the fowler began t
 He then resolved to pass the night under the shade of that tree. Bowing down to it with joined hands, he addressed that monarch of the forest, saying, 'I am a suppliant for the shelter unto all the deities that have this tree for their resort.' Having said these words, he spread some leaves for a bed, and laid himself down on it, resting his head on a stone.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! तारॆगळिंद तुंबिद्द अत्यंत निर्मल आकाशवु विकसित कुमुदकुसुमगळिंद सुशोभित सरोवरदंतॆ तोरुत्तित्तु. आकाशवु मेघगळिंद मुक्तवादुदन्नु नोडि छळियिंद नडुगुत्तिद्द आ व्याधनु ऎल्लदिक्कुगळल्लियू कण्णुहायिसि गाढ अंधकारदिंद तुंबिद्द रात्रियन्नु कंडु तन्न निवास ग्रामवु इल्लिंत अति दूरदल्लिदॆ ऎंदु मनदल्लिये योचिसि, अल्लिये उळिदु आ रात्रियन्नु वनदल्लिये कळॆयुव मनस्सुमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताराढ्यं कुमुदाकारमाकाशं निर्मलं बहु।  
@@ -799,6 +937,11 @@ He then resolved to pass the night under the shade of that tree. Bowing down to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! कैमुगिदु नमस्करिसि अवनु आ वृक्षक्कॆ “ई वृक्षदल्लिरुव देवतॆगळ शरणुहॊगुत्तेनॆ” ऎंदु हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -832,6 +975,11 @@ He then resolved to pass the night under the shade of that tree. Bowing down to 
 Though overwhelmed with affliction, the man soon fell asleep.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि नॆलद मेलॆ ऎलॆगळन्नु हासि ऒंदु शिलॆय मेलॆ तलॆयन्निट्टु महा दुःखदिंद मलगिद आ पक्षिव्याधनु निद्रिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स शिलायां शिरः कृत्वा पर्णान्यास्तीर्य भूतले।  
@@ -841,6 +989,11 @@ Though overwhelmed with affliction, the man soon fell asleep.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ऐसा कहकर उसने पृथ्वीपर पत्ते बिछा दिये और एक शिलापर सिर रखकर महान् दुःखसे घिरा हुआ वह बहेलिया वहाँ सो गया॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि आपद्धर्मपर्वदल्लि कपोतलुब्धकसंवादोपक्रम ऎन्नुव नूरानल्वत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

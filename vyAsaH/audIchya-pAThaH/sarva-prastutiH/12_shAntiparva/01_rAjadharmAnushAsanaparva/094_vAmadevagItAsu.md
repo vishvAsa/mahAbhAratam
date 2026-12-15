@@ -14,6 +14,16 @@ title_full = "094 वामदेवके उपदेशमें राजा
 
 वामदेवके उपदेशमें राजा और राज्यके लिये हितकर बर्ताव
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विजयाभिलाषी राजन धार्मिक व्यवहारगळु मत्तु युद्धनीति (1-21).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वामदेवनु राज मत्तु राज्यद हितद कुरितु मातनाडिदुदु (1-13).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +42,11 @@ title_full = "094 वामदेवके उपदेशमें राजा
 <details><summary>Ganguli</summary>
 
 "Vamadeva said, 'The king should win victories without battles. Victories achieved by battles are not spoken of highly. O monarch, by the wise.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वामदेवनु हेळिदनु: “वसुधाधिपनु युद्ध माडदॆये विजयवन्नु गळिसबेकु. नराधिप! युद्धमाडि विजयवन्नु गळिसुवुदु कीळुमट्टद राजनीतियॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +86,11 @@ _वामदेवजी कहते हैं—_ नरेश्वर! र�
 When the sovereign's own power has not been confirmed, he should not seek to make new acquisitions. It is not proper that a king whose power has not been consolidated should seek to make such acquisitions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज्यद मूलवु दृढवागिल्लदे इद्दरॆ अलब्धवादुदन्नु पडॆदुकॊळ्ळलु बयसबारदु. मूलवे दुर्बलवागिद्द राजनिगॆ राज्यलाभवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चाप्यलब्धं लिप्सेत मूले नातिदृढे सति।  
@@ -95,6 +115,11 @@ When the sovereign's own power has not been confirmed, he should not seek to mak
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यार जनपदवु संपद्भरितवागिदॆयो, धनधान्यगळिंद संपन्नवागिदॆयो मत्तु प्रजॆगळु राजनन्नु प्रीतिसुत्तारो हागू यारिगॆ संतुष्टरू पुष्टरू आद सचिवरु इरुवरो आ पार्थिवन मूलवु दृढवागिरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -130,6 +155,11 @@ When the sovereign's own power has not been confirmed, he should not seek to mak
 <details><summary>Ganguli</summary>
 
 The power of that king whose dominions are wide and abound with wealth, whose subjects are loyal and contented, and who has a large number of officers, is said to be confirmed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यार योधरु संतुष्टरागिरुवरो, राजनिंद सांत्वनवन्नु पडॆयुवरो, मत्तु शत्रुगळन्नु वंचिसुवुदरल्लि चतुररो अंतह राजनु अल्पसैन्यदिंदले भूमंडलवन्नु जयिसलु समर्थनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -201,6 +231,11 @@ That king whose soldiery are contented, gratified (with pay and prize), and comp
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यार नगर-ग्रामगळल्लि वासिसुव जनरु समस्त जीविगळ मेलॆ दयापररागिरुवरो धनवंतरू धानवंतरू आगिरुवरो आ राजनु दृढमूलनॆंदु ऎनिसिकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +311,13 @@ The power of that king whose subjects, whether belonging to the cities or the pr
 A king whose resources are increasing, who is compassionate unto all creatures, who never loses any time by procrastination, and who is careful in protecting, his own self, succeeds in earning advancement.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न मेल्गैयन्नु तोरिसलु सरियाद कालवु बंदिदॆ ऎंदु तिळिदे मेधावी राजनु शत्रुविन भूमि-धनवन्नु पडॆदुकॊळ्ळलु प्रयत्निसबेकु. [^bmr_12_095_95_1]
+
+[^bmr_12_095_95_1]: धत्तं (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतापकालमधिकं यदा मन्येत चात्मनः।  
@@ -306,6 +348,11 @@ A king whose resources are increasing, who is compassionate unto all creatures, 
 That king who behaves deceitfully towards his own people that have not been guilty of any fault, shears his own self like a person cutting down a forest with an axe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यार बोग-वैभवगळु दिनदिनक्कू अभिवृद्धियन्नु हॊंदुत्तिवॆयो, यारु सकलजीविगळल्लियू दयावंतनागिरुवनो मत्तु यारु तन्नन्नु तानु रक्षिसिकॊंडिरुवनो आ राजन राज्यवु बेगने वृद्धियागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भोगेषूदयमानस्य भूतेषु च दयावतः।  
@@ -325,6 +372,11 @@ That king who behaves deceitfully towards his own people that have not been guil
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सदाचारिगळाद तन्नवरॊडनॆये सुळ्ळागि नडॆदुकॊळ्ळुव राजनु मरद कांडविरुव कॊडलिये अरण्यद मरगळन्नु कत्तरिसुवंतॆ तन्नन्ने तानु विनाशमाडिकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -349,6 +401,13 @@ That king who behaves deceitfully towards his own people that have not been guil
 <details><summary>Ganguli</summary>
 
 If the king does not always attend to the task of slaying his foes, the latter do not diminish. That king, again, who knows how to kill his own temper finds no enemies. If the king be possessed of wisdom, he would never do any act that is disapproved by good men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्वेषिगळन्नु नित्यवू नाशपडिसुत्तिद्दरू राजन द्वेषिगळु कडिमॆयागुवुदिल्ल. यारु क्रोधवन्नु नियंत्रिसिकॊळ्ळुवुदन्नु तिळिदुकॊंडिरुवनो अवनिगॆ द्वेषवॆंबुदे इरुवुदिल्ल. [^bmr_12_095_95_2]
+
+[^bmr_12_095_95_2]: प्रतापकालमधिकं (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -376,6 +435,11 @@ If the king does not always attend to the task of slaying his foes, the latter d
 He would, on the other hand, always engage himself in such acts as would lead to his own benefit and that of others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आर्यजनरु यावुदन्नु माडबारदॆंदु हेळुत्तारो अदन्नु तिळिदवनु माडले बारदु. यावुदु ऎल्लरिगू कल्याणकारियो अदन्ने माडलु राजनु प्रयत्निसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदार्यजनविद्विष्टं कर्म तन्नाचरेद् बुधः।  
@@ -395,6 +459,11 @@ He would, on the other hand, always engage himself in such acts as would lead to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव राजनु तन्न कर्तव्यगळन्नु संपूर्णवागि माड? नंतर सुखवन्ननुभविसलु इच्छिसुवनो अवनन्नु यारू अनादरिसुवुदिल्ल. राजनू परितपिसबेकागिरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -432,6 +501,11 @@ He would, on the other hand, always engage himself in such acts as would lead to
 That king who, having accomplished all his duties, becomes happy in the approbation of his own conscience, has never to incur the reproach of others and indulge in regrets.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव महीपतियु मनुष्यरॊडनॆ ई रीति वर्तिसुत्तानो अवनु ऎरडू लोकगळन्नु जयिसि विजयदल्लि नॆलॆसिरुत्तानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं वृत्तं मनुष्येषु वर्तते यो महीपतिः।  
@@ -464,6 +538,26 @@ That king who observes such conduct towards men succeeds in subjugating both the
 "Bhishma continued, 'Thus addressed by Vamadeva, king Vasumana did as he was directed. Without doubt, thyself also, following these counsels, shalt succeed in conquering both the worlds.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “वामदेवनु हीगॆ हेळलु अवॆल्लवन्नू नृपनु माडिदनु. नीनू कूड हागॆये नडॆदुकॊंडरॆ ऎरडू लोकगळन्नु जयिसुत्तीयॆ ऎन्नुवुदरल्लि संशयविल्ल.”
+
+वैशंपायननु हेळिदनु: “पांडुनंदनरु, विदुर, धृतराष्ट्र मत्तु सर्व भरतस्त्रीयरु ऎल्ल सुहृदयरिगू उदक क्रियॆगळन्नु पूरैसिदरु. बळिक महात्म कुरुनंदनरु शुद्धिकार्यगळन्नाचरिसुत्ता ऒंदु तिंगळ काल पुरदिंद हॊरगॆ गंगातीरदल्लिये उळिदुकॊंडरु.
+
+उदक क्रियॆगळन्नु पूरैसिद राजा धर्मात्म युधिष्ठिरनल्लिगॆ महात्म सिद्ध ब्रह्मर्षिसत्तमरु आगमिसिदरु.
+
+द्वैपायन, नारद, महान् ऋषि देवल, देवस्थान, कण्व मत्तु अवन सत्तम शिष्यरु, अन्य वेदविद्वांसरू, कृतप्रज्ञ द्विजातियरू, गृहस्थरू, स्नातकरू ऎल्लरू कुरुसत्तमनन्नु कंडरु.
+
+आगमिसिद महाऋषिगळु यथाविधियागि पूजिसल्पट्टु अमूल्य आसनगळल्लि कुळितुकॊंडरु.
+
+आ शोकसमयक्कॆ तक्कुदाद पूजॆगळन्नु स्वीकरिसि नूरारु सहस्रारु विप्ररु आ पुण्य भागीरथी तीरदल्लि शोकव्याकुल चेतस राज युधिष्ठिरनन्नु यथान्यायवागि गौरविसि सुत्तुवरॆदु कुळितु समाधानपडिसुत्तिद्दरु.
+
+आ समयदल्लि इतर मुनिगळॊंदिगॆ विचारिसि नारदनु आ कालक्कॆ तक्कुदाद ई मातुगळन्नु धर्मात्म युधिष्ठिरनिगॆ हेळिदनु:
+
+“युधिष्ठिर! निन्न बाहुवीर्यदिंद मत्तु माधवन प्रसाददिंद नीनु ई इडी भूमियन्नु धर्मपूर्वकवागि  
+गॆद्दिरुवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तो वामदेवेन सर्वं तत् कृतवान् नृपः।  
@@ -473,6 +567,11 @@ That king who observes such conduct towards men succeeds in subjugating both the
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _भीष्मजी कहते हैं—_ राजन्! वामदेवजीके इस प्रकार उपदेश देनेपर राजा वसुमना सब कार्य उसी प्रकार करने लगे। यदि तुम भी ऐसा ही आचरण करोगे तो निःसंदेह लोक और परलोक दोनों सुधार लोगे॥१३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांति पर्वद राजधर्म पर्वदल्लि वामदेवगीत ऎन्नुव तॊंभत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

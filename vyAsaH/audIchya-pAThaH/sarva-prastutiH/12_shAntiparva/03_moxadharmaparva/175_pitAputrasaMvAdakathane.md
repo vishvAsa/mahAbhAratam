@@ -14,6 +14,13 @@ title_full = "175 अपने कल्याणकी इच्छा रख�
 
 अपने कल्याणकी इच्छा रखनेवाले पुरुषका क्या कर्तव्य है, इस विषयमें पिताके प्रति पुत्रद्वारा ज्ञानका उपदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कल्याणवन्नु बयसुववनु एनु माडबेकु ऎन्नुवुदर कुरितु मगनु तंदॆगित्त उपदेश[^bmr_12_169_169_s_1] (1-37).
+
+[^bmr_12_169_169_s_1]: मगनु तंदॆगॆ उपदेशिसुवुदे ई अध्यायद विशेषतॆ.
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +35,11 @@ title_full = "175 अपने कल्याणकी इच्छा रख�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! सर्वभूतगळन्नू क्षयगॊळिसुव ई कालवु कळॆयुत्तले इरुत्तदॆ. हीगिरुवाग मनुष्यनु श्रेयस्सिगागि एनन्नु माडबहुदु? अदन्नु ननगॆ हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -68,6 +80,11 @@ _राजा युधिष्ठिरने पूछा—_ पिताम
 "Bhishma said, 'In this connection, O king, is cited the old narrative of a discourse between sire and son, O Yudhishthira! A certain Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “इदक्कॆ संबंधिसिदंतॆ ई ऒंदु पुरातन इतिहासवाद तंदॆ-मगन संवादवन्नु उदाहरिसुत्तारॆ. अदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -93,6 +110,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 O Partha, who was devoted to the study of the Vedas, got a very intelligent son who (for this) was called Medhavin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! स्वाध्यायनिरतनाद ओर्व ब्राह्मणनिद्दनु. अवनिगॆ मेधावी ऎंब हॆसरिन ओर्व मेधावी पुत्रनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विजातेः कस्यचित् पार्थ स्वाध्यायनिरतस्य वै।  
@@ -112,6 +134,11 @@ O Partha, who was devoted to the study of the Vedas, got a very intelligent son 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मोक्षधर्मार्थगळल्लि कुशलनागिद्द मत्तु लोकतत्त्वगळन्नु अरितिद्द आ पुत्रनु स्वाध्यायदल्लि निरतनागिद्द तन्न तंदॆगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +171,11 @@ O Partha, who was devoted to the study of the Vedas, got a very intelligent son 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“अप्पा! मनुष्यन आयुस्सु तीव्र गतियल्लि कळॆदुहोगुत्तिदॆ. इदन्नु तिळिदू धीरनादवनु एनु माडबल्लनु? तंदॆये! ननगॆ आ उपायवन्नु यथार्थवागि उपदेशिसु. अदरंतॆ नानु धर्माचरणॆयन्नु माडबहुदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -197,6 +229,11 @@ One day, the son, well conversant with the truths of the religion of Emancipatio
 "The sire said, 'O son, observing the Brahmacharya mode of life, one should first study the Vedas. He should then wish for children for rescuing his ancestors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆयु हेळिदनु: “पुत्र! ब्रह्मचर्यदल्लिद्दुकॊंडु वेदगळन्नु अध्ययन माडि पितृगळन्नु पावनगॊळिसलु पुत्ररन्नु बयसबेकु. विधिवत्तागि अग्नियन्नु स्थापिसि यज्ञगळन्नु माडबेकु. अनंतर वनवन्नु प्रवेशिसि मुनियागिरबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदानधीत्य ब्रह्मचर्येण पुत्र  
@@ -243,6 +280,11 @@ Setting up his fire next, he should seek to perform the (prescribed) sacrifices 
 "The son said, 'When the world is thus surrounded on all sides and is thus assailed, and when such irresistible things of fatal consequences fall upon it, how can you say these words so calmly?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगनु हेळिदनु: “ई लोकवे आक्रमणक्कॊळगागिरुवाग, ऎल्लकडॆगळिंद मुत्तिगॆगॆ सिलुकिरुवाग, यशस्वियु कडिमॆयागुत्तिरुवाग नीनु धीरनंतॆ ऎंथह मातुगळन्नाडुत्तिरुवॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमभ्याहते लोके समन्तात् परिवारिते।  
@@ -272,6 +314,11 @@ _पुत्रने कहा—_ पिताजी! यह लोक जब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆयु हेळिदनु: “नन्नन्नु एकॆ नीनु हॆदरिसुत्तिद्दीयॆ? ई लोकवु यार आक्रमणक्कॊळपट्टिदॆ? यारु इदन्नु मुत्तिगॆ हाकिद्दारॆ? मत्तु तन्न कॆलसवन्नु चॆन्नागि पूरैसिद यारु ताने कडिमॆयागुत्तिद्दारॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -305,6 +352,11 @@ _पिताने पूछा—_ बेटा! तुम मुझे भय
 "The son said, 'Death is that by which the world is assailed. Decrepitude encompasses it. Those irresistible things that come and go away are the nights (that are continually lessening the period of human life). When I know that Death tarries for none (but approaches steadily towards every creature), how can I pass my time without covering myself with the garb of knowledge?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगनु हेळिदनु: “ई लोकवु मृत्युविनिंद आक्रमणिसल्पट्टिदॆ. मुप्पिनिंद मुत्तल्पट्टिदॆ. हगलु-रात्रिगळु कळॆदु होगुत्तिवॆ. इदन्नु नीनु एकॆ अरियुत्तिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृत्युनाभ्याहतो लोको जरया परिवारितः।  
@@ -329,6 +381,13 @@ _पुत्रने कहा—_ पिताजी! देखिये, य
 <details><summary>Ganguli</summary>
 
 When each succeeding night, passing away lessens the allotted period of one's existence, the man of wisdom should regard the day to be fruitless. (When death is approaching steadily) who is there that would, like a fish in a shallow water, feel happy? Death comes to a man before his desires have been gratified.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मृत्युवु ऒंदु क्षणवू निल्लुवुदिल्ल मत्तु नानु अदर जालदल्लि सिलुकिकॊंडु अलॆदाडुत्तिद्देनॆ ऎंदु तिळिदू नानु स्वल्प समयवादरू हेगॆ कायबल्लॆनु? [^bmr_12_169_169_2]
+
+[^bmr_12_169_169_2]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: अमोघा रात्रयश्चापि नित्यमायंति यांति च।   अर्थात्: ई अमोघ रात्रिगळु नित्यवू बरुत्तिरुत्तवॆ मत्तु होगिबिडुत्तवॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -363,6 +422,11 @@ When each succeeding night, passing away lessens the allotted period of one's ex
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदॊंदु रात्रियू कळॆयलु अदरॊंदिगॆ आयुस्सु कूड कडिमॆयागुत्तिरुवाग कडिमॆयागुत्तिरुव नीरिनल्लि वासिसुत्तिरुव मीनिनंतॆ नानु हेगॆ ताने सुखवन्नु हॊंदबल्लॆनु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -433,6 +497,13 @@ Death snatches away a person when he is engaged in plucking flowers and when his
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मानवनु तन्न कामगळन्नु पूरैसुवुदरॊळगॆ मृत्युवु बंदुबिडुत्तदॆ. मेयुत्तिद्द आडिन बळि अकस्मात्तागि हुलियु बंदु अदन्नु दोचिकॊंडु होगुवंतॆ मनुष्यन मनस्सु बेरॊंदु विषयदल्लि मग्नवागिरुवाग ऒम्मिंदॊम्मॆले मृत्युवु बंदु अवनन्नु ऎत्तिकॊंडु होगिबिडुत्तदॆ. [^bmr_12_169_169_3]
+
+[^bmr_12_169_169_3]: इदक्कॆ मॊदलु ई ऒंदु श्लोकविदॆ: यस्यां रात्र्यां व्यतीतायां न किंचिच्छुभमाचरेत्।   तदैव वंध्यं दिवसमिति विद्याद्विचक्षणः।।   अर्थात्: यावुदे शुभ कर्मगळन्नु माडदे रात्रियु कळॆदुहोदरॆ आ दिनवन्नु विद्वांसनु व्यर्थवायितॆंदे तिळियुत्तानॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शष्पाणीव विचिन्वन्तमन्यत्रगतमानसम् ।  
@@ -469,6 +540,11 @@ Death snatches away a person when he is engaged in plucking flowers and when his
 Do thou, this very day, accomplish that which is for thy good. Let not this Death come to thee. Death drags its victims before their acts are accomplished. The acts of tomorrow should be done today, those of the afternoon in the forenoon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद श्रेय कार्यवन्नु इंदे माडु. ई कालवु तप्पि होगदिरलि. एकॆंदरॆ मृत्युवु निन्नन्नु ऎळॆदुकॊंडु होगुवाग ऎल्ल कॆलसगळू अर्धदल्लिये निंतुबिडुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्यैव कुरु यच्छ्रेयो मा त्वां कालोऽत्यगादयम्।  
@@ -488,6 +564,13 @@ Do thou, this very day, accomplish that which is for thy good. Let not this Deat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नाळॆ माडबेकॆंदिद्द कार्यवन्नु इंदे माडबेकु. सायंकाल माडुत्तेनॆ ऎंदिद्द कार्यवन्नु बॆळिग्गॆये माडबेकु. एकॆंदरॆ मृत्युवु यार कॆलसवु मुगिदिदॆ मत्तु यार कॆलसवु मुगिदिल्ल ऎन्नुवुदन्नु नोडि कायुवुदिल्ल. मृत्युविन कालवु इंदे ऎंदु यारिगॆ तिळिदिरुत्तदॆ? [^bmr_12_169_169_4]
+
+[^bmr_12_169_169_4]: इदर नंतर ई ऒंदु श्लोकार्धविदॆ: न मृत्युरामंत्रयते हर्तुकामो जगत्प्रभुः।।   अर्थात्: जगत्प्रभु मृत्युवु यारन्नादरू अपहरिसिकॊंडु होगबेकॆंदरॆ अवरिगॆ निमंत्रणवन्नित्तु बरुवुदिल्ल (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -536,6 +619,11 @@ Death does not wait to see whether the acts of its victim have all been accompli
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद युवावस्थॆयल्लिये ऎल्लरिगू धर्माचरणॆयन्नु माडबेकु. एकॆंदरॆ निस्संदेहवागि जीवनवु अनित्यवु. धर्माचरणॆयिंद ई लोकदल्लि मनुष्यन कीर्तियु विस्तारवागुत्तदॆ मत्तु परलोकदल्लियू अवनिगॆ सुखवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युवैव धर्मशीलः स्यादनित्यं खलु जीवितम्।  
@@ -573,6 +661,11 @@ Death does not wait to see whether the acts of its victim have all been accompli
 In prime of age one should betake oneself to the practice of virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मोहदिंद समाविष्टनादवनु पुत्र-पत्नियरिगागि उद्योगशीलनागुत्तानॆ मत्तु माडबेकादुदन्नु मत्तु माडबारदुदन्नु माडि अवर पालन-पोषणॆगॆ प्रयत्निसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मोहेन हि समाविष्टः पुत्रदारार्थमुद्यतः।  
@@ -601,6 +694,11 @@ In prime of age one should betake oneself to the practice of virtue.
 <details><summary>Ganguli</summary>
 
 Life is transitory. If virtue be practised, fame here and felicity hereafter will be the consequences. Overwhelmed by ignorance, one is ready to exert oneself for sons and wives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मलगिद्द प्राणियन्नु हुलियु ऎत्तिकॊंडु होगुवंतॆ पुत्र-पशुसंपन्ननागिद्द मत्तु अवरल्लिये मनस्सिन आसक्तियन्निट्टुकॊंडिद्दवनन्नु ऒंदु दिन मृत्युवु ऎत्तिकॊंडु होगिबिडुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -633,6 +731,11 @@ Life is transitory. If virtue be practised, fame here and felicity hereafter wil
 Achieving virtuous or vicious acts, one brings them up and aggrandises them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हुलियु पशुवन्नु हेगो हागॆ मृत्युवु केवल संग्रहिसुवुदरल्लिये तॊडगिरुव मत्तु कामनॆगळ तृप्तियिल्लदवनन्नु ऎत्तिकॊंडु होगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संचिन्वानकमेवैनं कामानामवितृप्तकम् ।  
@@ -658,6 +761,11 @@ Achieving virtuous or vicious acts, one brings them up and aggrandises them.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु माडियायितु, इदन्नु इन्नू माडबेकु मत्तु इदु अर्धदल्लिये निंतुहोयितु इवे मॊदलागि ईहासुखासक्तनादवन्नु कृतांत कालनु वशमाडिकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं कृतमिदं कार्यमिदमन्यत् कृताकृतम्।  
@@ -682,6 +790,11 @@ Achieving virtuous or vicious acts, one brings them up and aggrandises them.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु तन्न हॊल, अंगडि मत्तु मनॆगळल्लिये सिलुकिकॊंडिरुत्तानॆ मत्तु तन्न कर्मगळ फलवु दॊरकुव मॊदले आ कर्मासक्तनन्नु मृत्युवु ऎत्तिकॊंडु होगुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -734,6 +847,13 @@ Achieving virtuous or vicious acts, one brings them up and aggrandises them.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई शरीरद मेलॆ मृत्यु, मुप्पु, व्याधि मत्तु अनेक कारणगळिंदुंटागुव दुःख इवुगळ आक्रमणवु नडॆयुत्तिरुवाग नीनु हेगॆ ताने स्वस्थनागि कुळितुकॊळ्ळबहुदु? [^bmr_12_169_169_5]
+
+[^bmr_12_169_169_5]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: दुर्बलं बलवंतं च शूरं भीरुं जडं कविम्।   अप्राप्तं सर्वकामार्थान् मृत्युरादाय गच्छति।।   अर्थात्: दुर्बलनागिरली अथवा बलशालियागिरलि, शूरनागिरली अथवा हेडियागिरलि, मूर्खनागिरलि अथवा विद्वाननागिरलि मृत्युवु अवन समस्त कामनॆगळु पूर्णवागुवुदर मॊदले अवनन्नु ऎत्तिकॊंडु होगुत्तदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृत्युर्जरा च व्याधिश्च दुःखं चानेककारणम्।  
@@ -759,6 +879,11 @@ Achieving virtuous or vicious acts, one brings them up and aggrandises them.
 Like a tiger bearing away a sleeping deer, Death snatches away the man addicted to the gratification of desire and engaged in the enjoyment of sons and animals. Before he has been able to pluck the flowers upon which he has set his heart, before he has been gratified by the acquisition of the objects of his desire, Death bears him away like a tiger bearing away its prey. Death overpowers a man while the latter is stilt in the midst of the happiness that accrues from the gratification of desire, and while, still thinking, 'This has been done; this is to be done; this has been half-done.' Death bears away the man, however designated according to his profession, attached to his field, his shop, or his home, before he has obtained the fruit of his acts. Death bears away the weak, the strong, the brave, the timid, the idiotic, and the learned, before any of these obtains the fruits of his acts. When death, decrepitude, disease, and sorrow arising from diverse causes, are all residing in thy body, how is it that thou livest as if thou art perfectly hale? As soon as a creature is born, Decrepitude and Death pursue him for (effecting) his destruction. All existent things, mobile and immobile, are affected by these two. The attachment which one feels for dwelling in villages and towns (in the midst of fellowmen) is said to be the very mouth of Death.
 
 The forest, on the other hand, is regarded as the fold within which the senses may be penned.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देहधारी जीववु जन्मवॆत्तुत्तले अंत्यगॊळिसलु मृत्यु मत्तु मुप्पुगळु अदर हिंदॆ बिद्दिरुत्तवॆ. ई समस्त स्थावर-जंगमगळू इवॆरडरिंद बंधिसल्पट्टिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -791,6 +916,11 @@ The forest, on the other hand, is regarded as the fold within which the senses m
 This is declared by the Srutis. The attachment a person feels for dwelling in a village or town (in the midst of men) is like a cord that binds him effectually.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ग्राम-नगरगळल्लिद्दुकॊंडु मनॆयल्लि पत्नी-पुत्ररल्लि आसक्तनागिरुवुदे मृत्युवु. वनदल्लिरुववनु ई इंद्रियरूपी गोवुगळन्नु कट्टलिरुव गूटदंतॆ ऎंदु श्रुतिगळु हेळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृत्योर्वा मुखमेतद् वै या ग्रामे वसतो रतिः।  
@@ -821,6 +951,11 @@ This is declared by the Srutis. The attachment a person feels for dwelling in a 
 They that are good break that cord and attain to emancipation, while they that are wicked do not succeed in breaking them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ग्राम-नगरदल्लि इरुवुदरिंद अल्लिय पत्नि-पुत्र मॊदलाद विषयगळल्लि इरुव आसक्तिये जीवनन्नु बंधिसुव हग्गवु. पुण्यात्मने इदन्नु तुंडरिसि बिडुगडॆहॊंदबल्लनु. पापिगळिगॆ इदन्नु तुंडरिसलु साध्यवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निबन्धनी रज्जुरेषा या ग्रामे वसतो रतिः।  
@@ -845,6 +980,13 @@ They that are good break that cord and attain to emancipation, while they that a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्सु, मातु मत्तु शरीरगळिंद यारु प्राणिगळन्नु हिंसिसुवुदिल्लवो अवन जीवितार्थ कर्मगळु अवनन्नु बंधिसुवुदिल्ल. [^bmr_12_169_169_6]
+
+[^bmr_12_169_169_6]: जीवितार्थापनयनैः प्राणिभिर्न स हिंस्यते।।   (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -879,6 +1021,11 @@ They that are good break that cord and attain to emancipation, while they that a
 He who never injures living creatures by thought, word, or deed, is never injured by such agencies as are destructive of life and property.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यवंतनल्लदे बेरॆ याव मनुष्यनू ऎदुरागि बरुव मृत्युसेनॆयनन्नु ऎदुरिसलारनु. आदुदरिंद असत्यवन्नु त्यजिसबेकु. अमृतत्ववु सत्यदल्लिये स्थितवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मृत्युसेनामायान्तीं जातु कश्चित् प्रबाधते।  
@@ -903,6 +1050,13 @@ He who never injures living creatures by thought, word, or deed, is never injure
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद सत्यव्रतवन्नु आचरिसबेकु. सत्ययोगपरायणनागिरबेकु. सत्यदल्लिये रमिसबेकु. समनागिरुव, दांतनागिरुव मत्तु सत्यवंतनागिरुववनु अंतकनन्नु जयिसबल्लनु. [^bmr_12_169_169_7]
+
+[^bmr_12_169_169_7]: सत्यागमः सदा दांतः (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -932,6 +1086,13 @@ He who never injures living creatures by thought, word, or deed, is never injure
 <details><summary>Ganguli</summary>
 
 Nothing can resist the messengers (Disease and Decrepitude) of Death when they advance except Truth which devours Untruth. In Truth is immortality. For these reasons one should practise the vow of Truth; one should devote oneself to a union with Truth; one should accept Truth for one's Veda; and restraining one's senses, one should vanquish the Destroyer by Truth. Both Immortality and Death are planted in the body. One comes to Death through ignorance and loss of judgment; while Immortality is achieved through Truth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमृत मत्तु मृत्यु इवॆरडू ई देहदल्लिये नॆलॆसिवॆ. मोहदिंद मृत्युवन्नु मत्तु सत्यदिंद अमृतवन्नु पडॆदुकॊळ्ळुत्तेवॆ[^bmr_12_169_169_8].
+
+[^bmr_12_169_169_8]: प्रमादवे मृत्युवॆंदू अप्रमादवे अमृतत्ववॆंदू सनत्सुजातन प्रतिपादनॆयिदॆ: प्रमादं वै मृत्युमहं ब्रवीमि।   सदाप्रमादममृतत्वं ब्रवीमि।।   (उद्योग पर्व, सनत्सुजात पर्व, अध्याय ४२).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -967,6 +1128,11 @@ Nothing can resist the messengers (Disease and Decrepitude) of Death when they a
 I shall, therefore, abstain from injury and seek to achieve Truth, and transgressing the sway of desire and wrath, regard pleasure and pain with an equal eye, and attaining tranquillity, avoid Death like an immortal.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद ईग नानु हिंसॆयन्नु तॊरॆदु सत्यार्थियागुत्तेनॆ. क्रामक्रोधगळन्नु हॊरगॆ हाकि दुःख मत्तु सुखगळल्लि समान भाववन्नु ताळुत्तेनॆ. ऎल्लरॊंदिगू कल्याणकरनागिद्दुकॊंडु देवतॆगळंतॆ मृत्युभयदिंद मुक्तनागुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहं ह्यहिंस्रः सत्यार्थी कामक्रोधबहिष्कृतः।  
@@ -995,6 +1161,11 @@ I shall, therefore, abstain from injury and seek to achieve Truth, and transgres
 <details><summary>Ganguli</summary>
 
 Upon the advent of that season when the sun will progress towards the north, I shall restraining my senses, set to the performance of the Santi-sacrifice, the Brahma-sacrifice, the Mind-sacrifice, and the Work-sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु निवृत्तिपरनागि शांतिमय यज्ञदल्लि तॊडगुत्तेनॆ. इंद्रियगळु मत्तु मनस्सन्नु नियंत्रणदल्लिट्टुकॊंडु ब्रह्मयज्ञदल्लि तॊडगुत्तेनॆ. उत्तरायण मार्गदल्लि होगलु नानु जप मत्तु स्वाध्यायरूपी वाग्यज्ञ, ध्यानरूपी मनोयज्ञ मत्तु अग्निहोत्रवे मॊदलाद गुरुशुश्रूषादिरूपी कर्मयज्ञवन्नु अनुष्ठानमाडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1027,6 +1198,13 @@ Upon the advent of that season when the sun will progress towards the north, I s
 How can one like me worship his Maker in animal-sacrifices involving cruelty, or sacrifices of the body, such as Pisachas only can perform and such as produce fruits that are transitory?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्नंतह प्राज्ञनु हिंसायुक्तवाद पशुयज्ञ मत्तु पिशाचियंतॆ तन्न रक्त-मांसदिंदले माडुव क्षत्रयज्ञवन्नु हेगॆ ताने माडबल्लनु? [^bmr_12_169_169_9]
+
+[^bmr_12_169_169_9]: क्षेत्रयज्ञैः (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पशुयज्ञैः कथं हिंस्रैर्मादृशो यष्टुमर्हति।  
@@ -1051,6 +1229,11 @@ How can one like me worship his Maker in animal-sacrifices involving cruelty, or
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यार मातु मत्तु मनस्सुगळु सरियाद एकाग्रतॆयल्लिरुववो मत्तु यारु त्याग, तपस्सु मत्तु सत्यसंपन्नरागिरुवरो अवरु निश्चयवागियू ऎल्लवन्नू पडॆदुकॊळ्ळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1082,6 +1265,13 @@ How can one like me worship his Maker in animal-sacrifices involving cruelty, or
 That person whose words, thoughts, penances, renunciation, and yoga meditation, all rest on Brahma, succeeds in earning the highest good. There is no eye which is equal to (the eye of) Knowledge. There is no penance like (that involved in) Truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विद्यॆगॆ समनाद कण्णिल्ल; विद्यॆगॆ समनाद बलविल्ल. बयकॆय समनाद दुःखविल्ल मत्तु त्यागक्कॆ समनाद सुखविल्ल. [^bmr_12_169_169_10]
+
+[^bmr_12_169_169_10]: इदे श्लोकवु पुनः मुंदॆ शांतिपर्वद अध्याय 316 रल्लि (श्लोक 6) नारदनु शुकनिगॆ माडुव उपदेशदल्लि सनत्कुमारन ई मातुगळन्नु हेळुवागलू बरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्ति विद्यासमं चक्षुर्नास्ति सत्यसमं तपः।  
@@ -1106,6 +1296,11 @@ That person whose words, thoughts, penances, renunciation, and yoga meditation, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु संतानरहितनादरू परमात्मनल्लिये परमात्मनिंद उत्पन्ननागिद्देनॆ. परमात्मनल्लिये स्थितनागिद्देनॆ. मुंदॆयू कूड आत्मनल्लिये लीननागुत्तेनॆ. संतानवु नन्नन्नु पारुमाडुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1137,6 +1332,11 @@ That person whose words, thoughts, penances, renunciation, and yoga meditation, 
 <details><summary>Ganguli</summary>
 
 There is no sorrow equal to (that involved in) attachment. There is no happiness (that which is obtainable from) renunciation. I have sprung from Brahma through Brahma. I shall devote myself to Brahma, though I am childless. I shall return to Brahma. I do not require a son for rescuing me. A Brahmana can have no wealth like to the state of being alone, the state in consequence of which he is capable of regarding everything with an equal eye, the practice of truthfulness, good behaviour, patience, abstention from injury, simplicity, and avoidance of all rites and visible sacrifices. What use hast thou, O Brahmana, of wealth or kinsmen and relatives, of wives, when thou shalt have to die? Seek thy Self which is concealed in a cave. Where are thy grandsires and where thy sire?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परमात्मनॊंदिगॆ एकतॆ मत्तु समतॆ, सत्यभाषॆ, सदाचार, ब्रह्मनिष्ठॆ, अहिंसॆ, सरळतॆ मत्तु ऎल्ल रीतिय सकाम कर्मगळिंद निवृत्ति – इवुगळंथह बेरॆ याव धनवू ब्राह्मणनल्लिरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1173,6 +1373,11 @@ There is no sorrow equal to (that involved in) attachment. There is no happiness
 "Bhishma continued, 'Do thou also, O monarch, conduct thyself in that way in which the sire (in this story), conducts himself, devoted to the religion of Truth, after having listened to the speech of his son.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण तंदॆये! नीनु ऒंदल्ल ऒंदु दिन सत्तुहोगुत्तीयादुदुदरिंद ई धनद प्रयोजनवादरू एनु अथवा बंधु-बांधवरॊंदिगॆ निनगिरुव कॆलसवादरू एनु मत्तु पत्नी-पुत्ररिंद निनगॆ दॊरॆयुव लाभवादरू एनु? निन्न हृदयरूपी गुहॆयल्लिरुव परमात्मनन्नु हुडुकु. निन्न पित-पितामहरु ऎल्लि होदरु ऎन्नुवुदन्नादरू योचिसु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं ते धनैर्बान्धवैर्वापि किं ते  
@@ -1205,6 +1410,11 @@ There is no sorrow equal to (that involved in) attachment. There is no happiness
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “नृप! मगन आ मातन्नु केळि तंदॆयु हेगॆ सत्यधर्मद पालनॆयल्लि निरतनागिद्दनो हागॆ नीनू कूड सत्यधर्मनिरतनागिरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रस्यैतद् वचः श्रुत्वा यथाकार्षीत् पिता नृप।  
@@ -1214,6 +1424,11 @@ There is no sorrow equal to (that involved in) attachment. There is no happiness
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _भीष्मजी कहते हैं—_ नरेश्वर! पुत्रका यह वचन सुनकर पिताने जैसे सत्य-धर्मका अनुष्ठान किया था, उसी प्रकार तुम भी सत्य-धर्ममें तत्पर रहकर यथायोग्य बर्ताव करो॥३९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि पितापुत्रसंवादकथन ऎन्नुव नूराअरवत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

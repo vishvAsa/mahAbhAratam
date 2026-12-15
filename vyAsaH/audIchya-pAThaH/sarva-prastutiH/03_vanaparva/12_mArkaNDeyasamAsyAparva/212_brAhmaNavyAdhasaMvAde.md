@@ -14,6 +14,11 @@ title_full = "212 तीनों गुणोंके स्वरूप औ�
 
 तीनों गुणोंके स्वरूप और फलका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+त्रिगुणगळ वर्णनॆ (1-12). शरीराग्नि मत्तु प्राणवायुगळु जीववन्नु नडॆसुवुदर वर्णनॆ (13-32). जीवात्म स्वरूपवन्नु कंडुकॊळ्ळुव विधानगळु (33-51).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "212 तीनों गुणोंके स्वरूप औ�
 <details><summary>Ganguli</summary>
 
 Markandeya continued, "O Bharata, the fowler having expounded these abstruse points, the Brahmana with great attention again enquired of him about these subtle topics.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “भारत! ई रीति सूक्ष्मवाद विचारगळन्नु धर्मव्याधनु हेळलु ब्राह्मणनु पुनः सुसमाहितनागि सूक्ष्म विषयद कुरितु केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _मार्कण्डेयजी कहते हैं—_ भारत! �
 The Brahmana said, 'Do thou truly describe to me, who now duly ask thee, the respective virtues of the qualities of sattwa, rajas, and tamas.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “सत्व, रजस् मत्तु तमोगुणगळ तत्वगळन्नु यथावत्तागि केळिदुदक्कॆ इद्दहागॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्त्वस्य रजसश्चैव तमसश्च यथातथम्।  
@@ -99,6 +114,11 @@ _ब्राह्मण बोला—_ व्याध! मैं यहा�
 The fowler replied, 'Very well, I shall tell thee what thou hast asked. I shall describe separately their respective virtues, do thou listen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्याधनु हेळिदनु: “नीनु ननगॆ केळिद्दुदन्नु निनगॆ हेळुत्तेनॆ. ई गुणगळ कुरितु ऒंदॊंदागि हेळुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्त ते कथयिष्यामि यन्मां त्वं परिपृच्छसि।  
@@ -122,6 +142,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! आ�
 <details><summary>Ganguli</summary>
 
 Of them tamas is characterised by illusion (spiritual), rajas incites (men to action), sattwa is of great grandeur, and on that account, it is said to be the greatest of them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवुगळल्लि तमस्सु मोहात्मकवु. अवुगळल्लि रजस्सु प्रवर्तक. सत्ववु कत्तलॆगॆ प्रकाशवन्नु नीडुवुदु. आदुदरिंद अदन्नु अत्युत्तमवॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -155,6 +180,11 @@ Of them tamas is characterised by illusion (spiritual), rajas incites (men to ac
 He who is greatly under the influence of spiritual ignorance, who is foolish, senseless and given to dreaming, who is idle, unenergetic and swayed by anger and haughtiness, is said to be under the influence of tamas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अविद्य, बहळ मूढ, स्वप्नशील, विचेतन, सोमारि, उत्साहविल्लदवनु, सिट्टु मत्तु सॊक्किगॆ सदा सिलुकुववनु तामसनॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविद्याबहुलो मूढः स्वप्नशीलो विचेतनः।  
@@ -183,6 +213,11 @@ He who is greatly under the influence of spiritual ignorance, who is foolish, se
 <details><summary>Ganguli</summary>
 
 And, O Brahmana rishi, that excellent man who is agreeable in speech, thoughtful, free from envy, industrious in action from an eager desire to reap its fruits, and of warm temperament, is said to be under the influence of rajas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विप्रर्षे! उत्तम मातनाडुववनु, चॆन्नागि योचिसुव, अनुरागवुळ्ळ, असूयॆपडद, फलितांशवन्नु बयसि कार्यशीलनागिरुव मत्तु स्नेहभावदिंदिरुववनु राजसनॆंदु तिळियबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -215,6 +250,11 @@ And, O Brahmana rishi, that excellent man who is agreeable in speech, thoughtful
 And he who is resolute, patient, not subject to anger, free from malice, and is not skilful in action from want of a selfish desire to reap its fruits, wise and forbearing, is said to be under the influence of sattwa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अचलनागिरुव, धीरनागिरुव, फलितांशक्कॆ मात्र कार्यनिरतनागिरद, ताळ्मॆयन्निट्टुकॊंडिरुव, असूयॆपडद, सिट्टिगेळद, धीमान्, नरनु सात्विक.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकाशबहुलो धीरो निर्विधित्सोऽनसूयकः ।  
@@ -238,6 +278,11 @@ And he who is resolute, patient, not subject to anger, free from malice, and is 
 <details><summary>Ganguli</summary>
 
 When a man endowed with the sattwa quality, is influenced by worldliness, he suffers misery; but he hates worldliness, when he realises its full significance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सात्विकनु लोकवृत्तियल्लि सिलुकिदाग कष्टवन्नु अनुभविसुत्तानॆ. तिळुवळिकॆयु बंदाग लोकवृत्तिय कुरितु जिगुप्सॆयन्नु ताळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -264,6 +309,11 @@ When a man endowed with the sattwa quality, is influenced by worldliness, he suf
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैराग्यद रूपवन्नु ई मॊदले हेळियागिदॆ. अवन अहंकारवु कडिमॆयागुत्तदॆ. मत्तु आर्जववु हॆच्चागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -301,6 +351,11 @@ When a man endowed with the sattwa quality, is influenced by worldliness, he suf
 And then a feeling of indifference to worldly affairs begins to influence him. And then his pride decreases, and uprightness becomes more prominent, and his conflicting moral sentiments are reconciled. And then self-restraint in any matter becomes unnecessary.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवन ऎल्ल द्वंद्वगळू परस्पर नाशगॊळ्ळुत्तवॆ. आग अवनिगॆ संयम ऎन्नुवुदु ऎंदू बेकागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽस्य सर्वद्वन्द्वानि प्रशाम्यन्ति परस्परम्।  
@@ -331,6 +386,11 @@ And then a feeling of indifference to worldly affairs begins to influence him. A
 A man, O Brahmana, may be born in the Sudra caste, but if he is possessed of good qualities, he may attain the state of Vaisya and similarly that of a Kshatriya, and if he is steadfast in rectitude, he may even become a Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! शूद्रयोनियल्लि हुट्टिद्दरू कूड सद्गुणगळिद्दरॆ वैश्यत्ववन्नु पडॆयबहुदु अथवा क्षत्रियत्ववन्नू पडॆयबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूद्रयोनौ हि जातस्य सद्गुणानुपतिष्ठतः।  
@@ -359,6 +419,11 @@ A man, O Brahmana, may be born in the Sudra caste, but if he is possessed of goo
 <details><summary>Ganguli</summary>
 
 I have described to thee these virtues, what else dost thou wish to learn?'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नडतॆयल्लि आर्जवविद्दरॆ ब्राह्मण्यत्ववन्नू पडॆयबहुदु. गुणगळ कुरितु ऎल्लवन्नू हेळिद्देनॆ. इन्नू एनन्नु केळलु बयसुत्तीयॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

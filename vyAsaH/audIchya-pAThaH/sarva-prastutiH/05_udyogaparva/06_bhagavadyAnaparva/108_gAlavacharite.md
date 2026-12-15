@@ -14,6 +14,11 @@ title_full = "108 गरुडका गालवसे पूर्व दि�
 
 गरुड़का गालवसे पूर्व दिशाका वर्णन करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गरुडनु गालवनिगॆ पूर्व दिक्कन्नु वर्णिसिदुदु (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "108 गरुडका गालवसे पूर्व दि�
 <details><summary>Ganguli</summary>
 
 "Garuda said, 'O Galava, commanded I have been by God, who is the cause of all knowledge. I ask thee, towards which quarter shall I first take thee to see what lie there?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुपर्णनु हेळिदनु: “गालव! अज्ञात योनि देवन अप्पणॆयागिदॆ. मॊदलु यावदिक्कन्नु नोडलु बयसुत्तीयॆ हेळु. अल्लिगॆ करॆदॊय्युत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _गरुड़ने कहा—_ गालव! अनादिदेव भ�
 The eastern, the southern, the western, or the northern, towards which, O best of regenerate persons, shall I go, O Galava?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गालव! पूर्व अथवा दक्षिणक्कॆ कॊंडॊय्यलो अथवा पश्चिम अथवा उत्तर दिक्किगो? याव दिक्किनल्लि होगलि ऎंदु हेळु द्विजश्रेष्ठ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वां वा दक्षिणां वाहमथवा पश्चिमां दिशम्।  
@@ -98,6 +113,11 @@ The eastern, the southern, the western, or the northern, towards which, O best o
 <details><summary>Ganguli</summary>
 
 That quarter towards which Surya the illuminator of the universe first riseth; where, at eve, the Sadhyas engage in their ascetic austerities; where that Intelligence, which pervades the whole universe first springeth; where the two eyes of Dharma, as well as he himself, are stationed; where the clarified butter first poured in sacrifice subsequently flowed all around; that quarter, O best of all regenerate persons, is the gate of Day and Time.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजश्रेष्ठ! ऎल्लि सर्वलोकप्रभावन सूर्यनु मॊदलु उदयिसुत्तानो, ऎल्लि संध्यासमयदल्लि साध्यरु तपस्सिनल्लि तॊडगुत्तारो, ऎल्लि ई जगत्तन्ने व्यापिसिद बुद्धियु मॊदलु हुट्टितो, ऎल्लि स्वयं धर्म मत्तु अवन ऎरडु कण्णुगळु स्थापितवागिवॆयो, ऎल्लि यागमुखदल्लि सुरिद तुप्पद आहुतियु ऎल्ल दिक्कुगळल्लि हरिदुहोयितो इदे दिवसद मत्तु कालद द्वार.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -148,6 +168,11 @@ That quarter towards which Surya the illuminator of the universe first riseth; w
 There the daughters of Daksha, in primeval times, gave birth to their children. There the sons of Kasyapa first multiplied.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि दक्षन हॆण्णुमक्कळु हिंदॆ मक्कळन्नु हडॆदरु. आ दिक्किनल्लिये कश्यपन आत्मसंभवरु प्रवृद्धरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र पूर्वं प्रसूता वै दाक्षायण्यः प्रजाः स्त्रियः।  
@@ -176,6 +201,11 @@ There the daughters of Daksha, in primeval times, gave birth to their children. 
 <details><summary>Ganguli</summary>
 
 That quarter is the source of all the prosperity of the gods, for it was there that Sakra was first anointed as the king of the celestials.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विप्रर्षे! इदु सुरर संपत्तिन मूल. एकॆंदरॆ इल्लिये शक्रनु सुरराज्यदिंद अभिषिक्तनागिद्दनु. देवतॆगळु इल्लिये तपस्सन्नाचरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -210,6 +240,11 @@ That quarter is the source of all the prosperity of the gods, for it was there t
 It was there, O regenerate Rishi, that both Indra and the gods underwent their ascetic penances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! ई कारणदिंदले इदक्कॆ पूर्वदिक्कॆंदु करॆयुत्तारॆ. मॊदल कालगळल्लि पूर्ववु सुररिंद तुंबिहोगित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मात् कारणाद् ब्रह्मन् पूर्वेत्येषा दिगुच्यते।  
@@ -239,6 +274,11 @@ It was there, O regenerate Rishi, that both Indra and the gods underwent their a
 <details><summary>Ganguli</summary>
 
 It is for this, O Brahmana, that this quarter is called Purva (the first).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदल पूर्वजरु इल्लिये आशयदिंद नोडिदरु. सुखवन्नु बयसिद देवतॆगळू कूड इल्लिये मॊदल कर्मगळन्नु नॆरवेरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -276,6 +316,11 @@ It is for this, O Brahmana, that this quarter is called Purva (the first).
 And because in the earliest of times this quarter was overspread by the Suras, it is for this that it is called Purva. The gods, desirous of prosperity, performed all their religious ceremonies here. It was here that the divine Creator of the universe first sang the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि हिंदॆ भगवान् लोकभावननु वेदगळन्नु हाडिदनु. अल्लिये सूर्यनु सावित्रिगॆ आ ब्रह्मवादि गायत्रियन्नु हेळिकॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र वेदाञ्जगौ पूर्वं भगवाल्ँलोकभावनः।  
@@ -305,6 +350,11 @@ And because in the earliest of times this quarter was overspread by the Suras, i
 <details><summary>Ganguli</summary>
 
 It was here that the Gayatri was first preached by Surya unto the reciters of that sacred hymn. It was here, O best of Brahmanas, that the Yajurvedas were delivered by Surya (unto Yajnavalkya).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! अल्लिये सूर्यनु यजुर्वेदवन्नु (याज्ञवल्क्यनिगॆ) नीडिदनु. अल्लिये सुररु वरगळन्नु पडॆदु क्रतुगळल्लि सोमवन्नु कुडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -337,6 +387,11 @@ It was here that the Gayatri was first preached by Surya unto the reciters of th
 It was here that the Soma juice, sanctified by boons, was first drunk in sacrifices by Suras. It was here that the Homa-fires, (gratified by mantras), first drank articles of cognate origin. It was here that Varuna first repaired to the nether regions, and attained to all his prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि आहुतिगळिंद तृप्तवागि यज्ञगळु स्व-योनियल्लि हुट्टिदवुगळन्नु भुंजिसिदवु. अल्लि मॊदलु वरुणनु पातालवन्नु सेरि संपत्तन्नु पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र तृप्ता हुतवहाः स्वां योनिमुपभुञ्जते।  
@@ -365,6 +420,11 @@ It was here that the Soma juice, sanctified by boons, was first drunk in sacrifi
 <details><summary>Ganguli</summary>
 
 It was here, O bull among the twice-born, that the birth, growth, and death of the ancient Vasishtha took place.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजर्षभ! इल्लिये पौराणिक वसिष्ठन मॊदल जनन, प्रतिष्ठॆ मत्तु निधनगळु काणिसिकॊंडवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -397,6 +457,11 @@ It was here, O bull among the twice-born, that the birth, growth, and death of t
 Here first grew the hundred different branches of Om! It was here that the smoke-eating Munis are the smoke of sacrificial fires.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लिये ॐकारद नूरारु शाकॆगळु हुट्टिकॊंडवु. इल्लिये मुनिगळु धूमगळागि हविस्सु मत्तु सोमगळन्नु कुडियुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ओङ्कारस्यात्र जायन्ते सृतयो दशतीर्दश।  
@@ -427,6 +492,11 @@ Here first grew the hundred different branches of Om! It was here that the smoke
 It was in that region that myriads of boars and other animals were killed by Sakra and offered as sacrificial portions unto the gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लिये शक्रनु वराहादि वन्य मृगगळन्नु बेटॆयाडि देवतॆगळिगॆ हंचिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रोक्षिता यत्र बहवो वराहाद्या मृगा वने।  
@@ -450,6 +520,11 @@ It was in that region that myriads of boars and other animals were killed by Sak
 <details><summary>Ganguli</summary>
 
 It is here that the thousand-rayed sun, arising, consumeth, out of ire, all those that are wicked and ungrateful among men and the Asuras. This is the gate of the three worlds. This is the path of heaven and felicity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लिये विभावसु उदयनु कॆट्ट मत्तु कृतघ्न मनुष्य-असुररॆल्लरन्नू क्रोधदिंद सुडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -480,6 +555,11 @@ It is here that the thousand-rayed sun, arising, consumeth, out of ire, all thos
 <details><summary>Ganguli</summary>
 
 This quarter is called Purva (east). We will go hither, if it pleaseth thee. I shall always do what is agreeable to him who is my friend.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदु त्रिलोकद, स्वर्गद मत्तु सुखद द्वार. निनगिष्टवादरॆ ई पूर्वदिक्किन भागक्कॆ होगोण.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -516,6 +596,11 @@ Tell me, O Galava, if any other quarter pleaseth thee, for we will then go there
 [^g5_5_108_1_n2]: i.e., the subdivisions of the Pranava, the mysterious Mantra, which is the beginning of everything, were first promulgated here. Nilakantha supposes this to refer to the origin of the Vedas, the Upanishads, and the various branches of the Srutis and the Smritis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गालव! नानु ननगॆ प्रियरादवर कार्यवन्नु माडलु सर्वदा सिद्धनिद्देनॆ. निनगॆ बेरॆयॆल्लियादरू होगबेकॆंदिद्दरॆ अदन्नू हेळु. नानु ईग अन्य दिक्कुगळ कुरितु हेळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रियं कार्यं हि मे तस्य यस्यास्मि वचने स्थितः।  
@@ -525,6 +610,11 @@ Tell me, O Galava, if any other quarter pleaseth thee, for we will then go there
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मैं जिनकी आज्ञाके अधीन हूँ, उन भगवान् विष्णुका प्रिय कार्य मुझे अवश्य करना है; अतः गालव! बताओ, क्या मैं पूर्व दिशामें चलूँ अथवा दूसरी दिशाका भी वर्णन सुन लो॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि गालवचरितॆयल्लि नूराआरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

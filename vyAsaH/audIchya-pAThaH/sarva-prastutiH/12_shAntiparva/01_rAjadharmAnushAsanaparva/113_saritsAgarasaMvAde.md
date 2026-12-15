@@ -15,6 +15,11 @@ title_full = "113 शक्तिशाली शत्रुके सामन
 
 शक्तिशाली शत्रुके सामने बेंतकी भाँति नतमस्तक होनेका उपदेश—सरिताओं और समुद्रका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+प्रबल शत्रुविन मुंदॆ विनीतनागिरबेकॆंदु सूचिसुव गंगॆ मत्तु समुद्रगळ संवाद (1-14).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +38,11 @@ title_full = "113 शक्तिशाली शत्रुके सामन
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Tell me O bull of Bharata's race, how a king, without the usual aids, having obtained a kingdom that is so precious a possession, behave himself towards a powerful foe.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भरतर्षभ! राज्यवन्नु पडॆदुकॊंडिद्दरू दुर्बलनू मित्ररहितनू अतिवृद्धनू मत्तु साधनरहितनू आगिद्दरॆ अवनु बलशाली शत्रुविन मुंदॆ हेगॆ निल्लबेकु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 "Bhishma said, In this connection is cited the old story of the discourse between the Ocean and the Rivers. In days of old, eternal Ocean, that lord of Rivers, that refuge of the foes of the celestials, asked all the Rivers for resolving this doubt that had arisen in his mind.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भारत! इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद समुद्र-नदिगळ संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -89,6 +104,11 @@ _भीष्मजीने कहा—_ भारत! इस विषयम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुरारिगळिगॆ आश्रयस्थाननाद नदिगळ ऒडॆय समुद्रनु तन्नल्लि हुट्टिद संशयवन्नु होगलाडिसलोसुग सर्व सरित्तुगळन्नू प्रश्निसिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -118,6 +138,11 @@ _भीष्मजीने कहा—_ भारत! इस विषयम�
 <details><summary>Ganguli</summary>
 
 "The Ocean said, 'Ye Rivers, I see that all of you, with your full currents, bring away trees of large trunks, tearing them off with their roots and branches. Ye do not, however, ever bring to me a cane.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नीवु तुंबि हरियुवाग दॊड्ड दॊड्ड वृक्षगळन्ने बेरु-रॆंबॆगळ समेत कित्तु कॊच्चिसिकॊंडु बरुवुदन्नु नानु नोडिद्देनॆ. आदरॆ अल्लिरुव बॆत्तद गिडगळन्नु नीवु कॊच्चिकॊंडु बरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -157,6 +182,14 @@ _समुद्रने कहा—_ नदियो! मैं देखत�
 The canes that grow on your banks are of mean stems and destitute of strength. Do you refuse to wash them down through contempt, or are they of any use to you?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गात्रविल्लद, अल्पशक्तियुळ्ळ, मत्तु दडद बुडदल्लिये हुट्टि
+बॆळॆद बॆत्तद गिडगळन्नु नीवु एकॆ कॊच्चिकॊंडु बरुत्तिल्ल? अवुगळ मेलिन तिरस्कारदिंदलो अथवा निमगॆ अदु शक्यविल्लवॆंदो? [^bmr_12_114_114_1]
+
+[^bmr_12_114_114_1]: अवज्ञया वा नानीतः ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकायश्चाल्पसारश्च वेतसः कूलजश्च वः।  
@@ -187,6 +220,11 @@ The canes that grow on your banks are of mean stems and destitute of strength. D
 I desire, therefore, to hear what the motive is that inspires all of you. Indeed, why is it that canes are not washed down by any of you, uprooted from the banks where they grow?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ बॆत्तद गिडगळन्नु कित्तु नीवु एकॆ हॊत्तुकॊंडु बरुत्तिल्ल? निम्मॆल्लरिंदलू नानु ई विषयवन्नु केळबयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदहं श्रोतुमिच्छामि सर्वासामेव वो मतम्।  
@@ -214,6 +252,11 @@ Thus addressed, the River Ganga, replied unto Ocean, that lord of all Rivers, in
 "Ganga said, 'Trees stand in one and the same place and are unyielding in respect of the spot where they stand.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग गंगानदियु तन्न ग्राहक सरित्तुगळ ऒडॆय सागरनिगॆ ई अर्थवत्ताद उत्तरवन्नु नीडि हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र प्राह नदी गंगा वाक्यमुत्तममर्थवत्।  
@@ -238,6 +281,13 @@ Thus addressed, the River Ganga, replied unto Ocean, that lord of all Rivers, in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“वृक्षगळु तम्म तम्म स्थानगळल्लिये बलवागि निंतिरुत्तवॆ. नम्म प्रवाहक्कॆ अवु तलॆतग्गिसुवुदिल्ल. प्रवाहद समयदल्लि नम्म प्रतिकूलवागि व्यवहरिसुवुदरिंद आ मूढचेतनगळु तम्मस्थानवन्नु त्यजिसबेकागुत्तदॆ. [^bmr_12_114_114_2]
+
+[^bmr_12_114_114_2]: प्रातिलोम्यान्न वेतसः। ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +319,11 @@ _गंगा बोली—_ नदीश्वर! ये वृक्ष अ
 In consequence of this disposition of theirs to resist our currents, they are obliged to leave the place of their growth. Canes, however, act differently. The cane, beholding the advancing current, bends to it. The others do not act in that way. After the current has passed away, the cane resumes its former posture. The cane knows the virtues of Time and opportunity. It is docile and obedient. It is yielding, without being stiff. For these reasons, it stands where it grows, without having to come with us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बॆत्तद गिडगळादरो बरुत्तिरुव प्रवाहद वेगवन्नु कंडॊडनॆये बागिकॊंडुबिडुत्तवॆ. नम्म प्रवाहक्कॆ ऎदुरागि निल्लुव साहसवन्नु माडुवुदिल्ल. प्रवाहवु कडिमॆयादॊडनॆये तम्म स्थानदल्लिये निंतिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेतसो वेगमायातं दृष्ट्वा नमति नापरे।  
@@ -288,6 +343,13 @@ In consequence of this disposition of theirs to resist our currents, they are ob
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बॆत्तद गिडगळु सदा काल-समयगळन्नु तिळिदुकॊंडिरुत्तवॆ. मरगळु हागल्ल. नावु प्रवहिसुव कडॆये अदु बग्गिकॊंडिरुत्तदॆ. प्रवाहक्कॆ ऎदुरागि निल्लुवुदिल्ल. आदुदरिंद अहंकारविल्लद बॆत्तद गिडगळु नम्मॊडनॆ बरुवुदिल्ल. [^bmr_12_114_114_3]
+
+[^bmr_12_114_114_3]: नोद्धतः ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -318,6 +380,11 @@ In consequence of this disposition of theirs to resist our currents, they are ob
 <details><summary>Ganguli</summary>
 
 Those plants, trees, and creepers that bend and rise before the force of wind and water, have never to suffer discomfiture (by being taken up by the roots).'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गाळिय मत्तु नीरिन वेगक्कॆ बागुव मत्तु वेगवु कडिमॆयादॊडनॆ ऎद्दु निल्लुव औषधद गिडगळु, गुल्मगळु ऎंदू पराभववन्नु हॊंदुवुदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -351,6 +418,13 @@ Those plants, trees, and creepers that bend and rise before the force of wind an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ बलदल्लि अधिकनाद, मत्तु वध-विनाशगळल्लि प्रभुवॆनिसिद शत्रुविन वेगवन्नु मॊदले नतशिरनागि सहिसिकॊळ्ळदवनु बेगने नाशहॊंदुत्तानॆ. [^bmr_12_114_114_4]
+
+[^bmr_12_114_114_4]: प्रभोर्बंधविनाशने (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो हि शत्रोर्विवृद्धस्य प्रभोर्बन्धविनाशने।  
@@ -370,6 +444,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न मत्तु शत्रुविन सारासारगळन्नू बलवन्नू वीर्यवन्नू तिळिदु विचारिसि नडॆदुकॊळ्ळुव प्राज्ञनु पराभववन्नु हॊंदुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -398,6 +477,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 [^g12_12_113_5_n1]: The true policy, therefore, is to wait for the time when the foe becomes weak.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆये विद्वांस राजनु शत्रुवु तनगिंतलू अधिक बलशालियॆंदु तिळिदाग तलॆतग्गिसुव वैतसीवृत्तियन्नु आश्रयिसबेकु. इदे बुद्धिशालिय लक्षणवु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेव यदा विद्वान् मन्यतेऽतिबलं रिपुम्।  
@@ -407,6 +491,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार विद्वान् राजा जब शत्रुके बलको अपनेसे अधिक समझे, तब बेंतका ही ढंग अपना ले; अर्थात् उसके सामने नतमस्तक हो जाय। यही बुद्धिमानीका लक्षण है॥१४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि शांति पर्वदल्लि राजधर्म पर्वदल्लि सरित्सागरसंवाद ऎन्नुव नूराहदिनाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

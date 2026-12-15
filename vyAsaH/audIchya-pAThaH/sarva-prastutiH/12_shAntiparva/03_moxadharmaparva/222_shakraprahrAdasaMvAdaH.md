@@ -14,6 +14,11 @@ title_full = "222 सनत्कुमारजीका ऋषियोंक�
 
 सनत्कुमारजीका ऋषियोंको भगवत्स्वरूपका उपदेश देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मनुष्यनु शुभाशुभ कर्मगळ कर्तृवो अथवा अल्लवो ऎन्नुवुदर कुरिताद इंद्र-प्रह्रादर संवाद (1-37).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -1003,6 +1008,15 @@ Such a person is, according to my judgment, unacquainted with the truth.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भारत! ई लोकदल्लि नडॆयुव शुभाशुभ कर्मगळु मनुष्यनन्नु फलभोगदल्लि नियोजिसुत्तवॆ. [^bmr_12_215_215_1]
+
+[^bmr_12_215_215_1]: दक्षिणात्य पाठदल्लि इदक्कॆ मॊदलु सनत्कुमारनु ऋषिगळिगॆ भगवंतन स्वरूपद कुरितु उपदेश नीडुव 45 अधिक श्लोकगळिवॆ (गीता प्रॆस्). ई श्लोकगळन्नु अनुबंधदल्लि नीडलागिदॆ.
+
+पितामह! आदरॆ मनुष्यनु ई कर्मगळ कर्तृवु हौदो अथवा अल्लवो ऎंदु संशयवागुत्तिदॆ. इदर कुरितागि तत्त्वतः निन्निंद तिळिय बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदिदं कर्म लोकेऽस्मिन् शुभं वा यदि वाशुभम्।  
@@ -1038,6 +1052,11 @@ _युधिष्ठिरने पूछा—_ भारत! इस लो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “युधिष्ठिर! ई विषयदल्लि पुरातन इतिहासवाद प्रह्राद मत्तु इंद्रर ई संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1079,6 +1098,13 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 <details><summary>Ganguli</summary>
 
 If, O Sakra, the being called person were really the actor, then all acts undertaken for his own benefit would certainly be crowned with success.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+असक्तनू, पापगळन्नु तॊळॆदुकॊंडवनू, कुलीननू, विद्वांसनू, ममकार-अहंकाररहितनू, सत्त्वदल्लिये नॆलॆसिदवनू, धर्मद मर्यादॆयन्नु पालिसुवुदरल्लि तत्परनू, स्तुति-निंदॆगळन्नु समनागि काणुववनू, मनस्सु-इंद्रियगळन्नु निग्रहिसिद दांतनू, चराचरभूतगळ उत्पत्ति-लयगळन्नु तिळिदवनू, प्रिय-अप्रियगळ कुरितु हर्ष-क्रोधगळन्नु ताळदवनू, एकांतगृहदल्लि वासिसुत्तिद्दवनू, चिन्न-मण्णुहॆंटॆगळॆरडन्नू समनागि काणुववनू, आनंदमय आत्मज्ञानदल्लि नित्यनिश्चयवुळ्ळवनू, धीरनू, प्राणिगळ भूत-भविष्यगळन्नु तिळिदवनू, सर्वज्ञनू, समदर्शननू, संयतेंद्रियनू आद प्रह्रादनु एकांतदल्लि कुळितुकॊंडिरलु, अवन बुद्धि-विचारगळन्नु तिळियलोसुग शक्रनु अवन बळिसारि इंतॆंदनु: [^bmr_12_215_215_2]
+
+[^bmr_12_215_215_2]: दक्षिणात्य पाठदल्लि इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: भक्तं भगवतं नित्यं नारायणपरायणम्।   ध्यायंतं परमात्मानं हिरण्यकशिपोः सुतम्।।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1125,6 +1151,11 @@ If, O Sakra, the being called person were really the actor, then all acts undert
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“लोकद जनरु पुरुषन याव गुणगळन्नु सम्मानिसुत्तारो आ ऎल्ल गुणगळू निन्नल्लि स्थिरगॊंडिरुवुदन्नु नानु नोडुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यैः कश्चित् सम्मतो लोके गुणैः स्यात्‌ पुरुषो नृषु।  
@@ -1156,6 +1187,11 @@ If, O Sakra, the being called person were really the actor, then all acts undert
 None of those acts would be defeated.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आत्मानुभववन्नु पडॆदिरुव निन्न बुद्धियु बालजनर बुद्धियंतॆ तोरुत्तदॆ. नीनु यावुदन्नु श्रेयस्करवॆंदु मन्निसुत्तीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ ते लक्ष्यते बुद्धिः समा बालजनैरिह।  
@@ -1181,6 +1217,11 @@ None of those acts would be defeated.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रह्राद! पाशगळिंद बंधितनागिरुवॆ. चक्रवर्तिय स्थानदिंद च्युतनागिद्दीयॆ. शत्रुगळ वशनागिद्दीयॆ. संपत्तिनिंद विहीननागिद्दीयॆ. शोकिसबेकाद परिस्थितियल्लिद्दरू नीनु शोकिसुत्तिल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1213,6 +1254,11 @@ None of those acts would be defeated.
 Among even persons struggling their utmost the suspension of what is not desired and the occurrence of what is desired are not to be seen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दैतेय! व्यसनदल्लिरुवुदन्नु नोडियू नीनु हेगॆ स्वस्थरूपनागिरुवॆ? निन्न ई निश्चल समस्थितिगॆ आत्मज्ञानवु कारणवो अथवा धैर्यवु कारणवो?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रज्ञालाभात् तु दैतेय उताहो धृतिमत्तया।  
@@ -1238,6 +1284,11 @@ Among even persons struggling their utmost the suspension of what is not desired
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हीगॆ संचोदिसलु निश्चितनिश्चयि धीर प्रह्रादनु प्रज्ञॆयन्नु वर्णिसुत्ता ई सुमधुर मातुगळन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1269,6 +1320,11 @@ Among even persons struggling their utmost the suspension of what is not desired
 What becomes then of personal exertion?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भूतगळ प्रवृत्ति-निवृतिगळन्नु तिळियदे इरुववनल्लि अविवेकद कारणदिंद जडतॆ मत्तु मोहवुंटागुत्तदॆ. आदरॆ अवुगळन्नु तिळिदुकॊंडिरुववनिगॆ जडतॆ-मोहगळुंटागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रवृत्तिं च निवृत्तिं च भूतानां यो न बुद्ध्यते।  
@@ -1296,6 +1352,13 @@ _प्रह्लादजी बोले—_ देवराज! जो प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व भाव-अभावगळू स्वभावदिंदले बरुत्तिरुत्तवॆ मत्तु होगुत्तिरुत्तवॆ. अदरल्लि पुरुषप्रयत्नवेनू इल्ल[^bmr_12_215_215_3].
+
+[^bmr_12_215_215_3]: हसुवु गर्भधरिसि करुवन्नु हॆरुव मॊदले कॆच्चलिनल्लि हालु तुंबिरुत्तदॆ. करुवु इन्नू हुट्टिल्लवादुदरिंद हागागलु करुविन मेलिन वात्सल्यवु कारणवागिरुवुदिल्ल. करुविन अभावविद्दरू कॆच्चलिनल्लि हालिन भाव – ई ऎरडू स्वाभाविकवागिये नडॆयुवंथवु. इल्लि पुरुषप्रयत्नवेनू इल्ल. (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वभावात् सम्प्रवर्तन्ते निवर्तन्ते तथैव च।  
@@ -1321,6 +1384,13 @@ _प्रह्लादजी बोले—_ देवराज! जो प�
 In the case of some, we see that without any exertion on their part, what is not desired is suspended and what is desired is accomplished.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषप्रयत्नविल्लदे इरुवाग मनुष्यनु स्वतः कर्तृवागुवुदिल्ल. आदरॆ ताने माडुत्तिद्देनॆंदु अवनिगॆ अभिमानवुंटागुत्तदॆ. [^bmr_12_215_215_4]
+
+[^bmr_12_215_215_4]: न (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरुषार्थस्य चाभावे नास्ति कश्चिच्च कारकः।  
@@ -1340,6 +1410,13 @@ In the case of some, we see that without any exertion on their part, what is not
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शुभाशुभगळ कर्तृवु ताने ऎंदु तिळियुववन प्रज्ञॆयु दोषयुक्तवादुदु मत्तु तन्न स्वरूपद कुरिताद अज्ञानवॆंदु नन्न मतवु. [^bmr_12_215_215_5]
+
+[^bmr_12_215_215_5]: अतत्वज्ञेति (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1372,6 +1449,11 @@ This then must be the result of Nature. Some persons again are seen to present e
 "In this world all fruits, good or bad, that attach themselves to persons, are regarded as the result of acts. I shall now discourse to thee in full on the subject of acts. Listen to me. As a crow, while eating some food, proclaims the presence of that food (to the members of its species) by its repeated cawing, after the same manner all our acts only proclaim the indications of Nature. He who is acquainted with only the transformations of Nature but not with Nature that is supreme and exists by herself, feels stupefaction in consequence of his ignorance. He, however, who understands the difference between Nature and her transformations is never stupefied. All existent things have their origin in Nature. In consequence of one's certainty of conviction in this respect, one would never be affected by pride or arrogance. When I know what the origin is of all the ordinances of morality and when I am acquainted with the unstability of all objects, I am incapable, O Sakra, of indulging in grief. All this is endued with an end. Without attachments, without pride, without desire and hope, freed from all bonds, and dissociated from everything, I am passing my time in great happiness, engaged in beholding the appearance and disappearance of all created objects. For one that is possessed of wisdom, that is self-restrained, that is contented, that is without desire and hope, and that beholds all things with the light of self-knowledge, no trouble or anxiety exists, O Sakra! I have no affection or aversion for either Nature or her transformations. I do not behold any one now who is my foe nor any one who is mine own. I do not O, Sakra, at any time covet either heaven, or this world, or the nether regions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्र! ऒंदु वेळॆ पुरुषने कर्तृवागिद्दरॆ निश्चितवागि अवनु तन्न श्रेयस्सिगॆ प्रयत्निसुत्तिद्दनु. अवनु आरंभिसिद कार्यगळॆल्लवू सिद्धियागुत्तिद्दवु. अवनिगॆ पराभववे आगुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि स्यात् पुरुषः कर्ता शक्रात्मश्रेयसे ध्रुवम्।  
@@ -1391,6 +1473,11 @@ This then must be the result of Nature. Some persons again are seen to present e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ इष्टसिद्धिगागि प्रयत्निसुववरिगॆ अनिष्टप्राप्तियागुवुदू मत्तु अवरु प्रियवादुदरिंद वंचितगॊळ्ळुवुदू कंडुबरुत्तदॆ. हीगिरुवाग पुरुष प्रयत्नवु ऎल्लि होयितु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1418,6 +1505,11 @@ This then must be the result of Nature. Some persons again are seen to present e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नु कॆलवरिगॆ याव प्रयत्नवू इल्लदे अनिष्टवु निवारणॆयागुवुदन्नू इष्टवु प्राप्तवागुवुदन्नू काणुत्तेवॆ. इदु स्वाभावकवागिये नडॆदुहोगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिष्टस्याभिनिर्वृत्तिमिष्टसंवृत्तिमेव च ।  
@@ -1437,6 +1529,11 @@ This then must be the result of Nature. Some persons again are seen to present e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हॆच्चुबुद्धिवंतरु मत्तु हॆच्चु रूपवंतरल्लि कॆलवरु विरूपरु मत्तु अल्पबुद्धियवरिंद हणवन्नु पडॆदुकॊळ्ळलु अपेक्षिसुवुदु कंडुबरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1458,6 +1555,11 @@ This then must be the result of Nature. Some persons again are seen to present e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ सर्व शुभाशुभकर्मगळु स्वभावप्रेरित गुणगळिंदले नडॆयुत्तवॆ. हीगिरुवाग अभिमान पडुव कारणवेनू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वभावप्रेरिताः सर्वे निविशन्ते गुणा यदा।  
@@ -1477,6 +1579,11 @@ This then must be the result of Nature. Some persons again are seen to present e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वभावदिंदले ऎल्लवू नडॆयुत्तदॆ ऎन्नुवुदु नन्न निश्चित मतवु. इदक्कॆ बेरॆयाद आत्मनिष्ठॆयागली प्रज्ञॆयागली ननगिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1498,6 +1605,11 @@ This then must be the result of Nature. Some persons again are seen to present e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शुभाशुभफलगळ योगवु कर्मदिंदले हुट्टुत्तवॆ ऎंदु नन्न मतवु. कर्मगळ विषयवन्नु संपूर्णवागि हेळुत्तेनॆ. अदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मजं त्विह मन्यन्ते फलयोगं शुभाशुभम्।  
@@ -1517,6 +1629,13 @@ This then must be the result of Nature. Some persons again are seen to present e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कागॆयॊंदु ऎल्लियो बिद्दिरुव अन्नवन्नु तिन्नुवाग का का ऎंदु कूगि अन्नवु ऎल्लिदॆयॆंदु अन्य कागॆगळिगॆ सूचनॆ नीडुवंतॆ समस्त कर्मगळू तम्म स्वभाववन्ने सूचिसुत्तवॆ[^bmr_12_215_215_6].
+
+[^bmr_12_215_215_6]: याव रीतियल्लि ऒंदु कागॆयु ऎल्लियो हाकिद अन्नवन्नु तिन्नुत्तिरुवाग इतर कागॆगळु का का ऎंदु कूगिकॊंडु आ पिंडद बळि होगुववो अदे रीतियल्लि ऎल्ल कर्मगळू स्वभावलक्षणगळिंदले कूडिवॆ (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1541,6 +1660,11 @@ This then must be the result of Nature. Some persons again are seen to present e
 <details><summary>Ganguli</summary>
 
 It is not the case that there is no happiness in understanding the Soul.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कार्यरूपद विकारगळन्नु मात्र तिळिदिरुव मत्तु परम प्रकृति स्वभाववन्नु तिळियदिरुव मनुष्यनिगॆ अविवेकद कारणदिंद मोह अथवा अभिमानवुंटागुत्तदॆ. ई विषयवन्नु चॆन्नागि तिळिदिरुववनिगॆ मोहवुंटागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1569,6 +1693,11 @@ It is not the case that there is no happiness in understanding the Soul.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल भावगळू स्वभावदिंदले हुट्टुत्तवॆ ऎन्नुवुदन्नु निश्चयवागि तिळिदवरिगॆ दर्पवागली अभिमानवागली एनु माडीतु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वभावभाविनो भावान् सर्वानेवेह निश्चयात्।  
@@ -1592,6 +1721,11 @@ It is not the case that there is no happiness in understanding the Soul.
 <details><summary>Ganguli</summary>
 
 But the Soul, being dissociated from everything, cannot enjoy felicity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्र! संपूर्ण धर्मविधियन्नू भूतगळ अनित्यतॆयन्नू तिळिदुकॊंडिद्देनॆ. आदुदरिंद सर्ववू अंत्यगॊळ्ळुत्तवॆ ऎन्नुवुदन्नु तिळिदु नानु शोकिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1625,6 +1759,13 @@ But the Soul, being dissociated from everything, cannot enjoy felicity.
 Hence I desire nothing.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निर्ममनागि, निरहंकारनागि, आसॆगळिल्लदे बंधनगळिंद मुक्तनागि आत्मनिष्टनागि नानु भूतगळ उत्पत्ति-विनाशगळन्नु नोडुत्तले इरुत्तेनॆ. [^bmr_12_215_215_7]
+
+[^bmr_12_215_215_7]: निराशी (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्ममो निरहंकारो निराशीर्मुक्तबन्धनः ।  
@@ -1652,6 +1793,15 @@ Hence I desire nothing.'
 "Prahlada said, 'By simplicity, by heedfulness, by cleansing the Soul, by mastering the passions, and by waiting upon aged seniors, O Sakra, a person succeeds in attaining to Emancipation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्र! कृतप्रज्ञ, दांत, तृष्णॆगळिल्लद, आशॆगळिल्लद ननगॆ लोकद विद्यमानगळन्नु नोडि आयासवागुवुदिल्ल[^bmr_12_215_215_9]. [^bmr_12_215_215_8]
+
+[^bmr_12_215_215_9]: राज्य-कोशादिगळन्नु कळॆदुकॊंडिदुदरिंद याव कष्टवू काणुत्तिल्ल (भारत दर्शन).
+
+[^bmr_12_215_215_8]: लोकमव्ययम् (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतप्रज्ञस्य दान्तस्य वितृष्णस्य निराशिषः।  
@@ -1671,6 +1821,11 @@ Hence I desire nothing.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रकृति मत्तु अदर कार्यगळ विषयवागि ननगॆ प्रीतियू इल्ल द्वेषवू इल्ल. यारन्नू नानु नन्न द्वेषियॆंदागली आत्मीयनॆंदागली भाविसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1695,6 +1850,13 @@ Hence I desire nothing.'
 <details><summary>Ganguli</summary>
 
 Know this, however, that one acquires wisdom from Nature, and that the acquisition of tranquillity also is due to the same cause.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मेलागली, कॆळगागली, अड्डड्डवागली, यावुदे स्थळदल्लियागली नानु एनन्नू अपेक्षिसुवुदिल्ल. विज्ञानदल्लागली, विज्ञेयदल्लागली मत्तु अज्ञानदल्लागली नन्न नॆलॆयिल्ल.” [^bmr_12_215_215_10]
+
+[^bmr_12_215_215_10]: न हि ज्ञेये न विज्ञाने न ज्ञाने कर्म विद्यते।   (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1725,6 +1887,11 @@ Know this, however, that one acquires wisdom from Nature, and that the acquisiti
 <details><summary>Ganguli</summary>
 
 Indeed, everything else that thou perceivest is due to Nature.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “प्रह्राद! यावुदरिंद प्रज्ञॆयु दॊरॆयुत्तदॆयो, यावुदरिंद शांतियु दॊरॆयुत्तदॆयो आ उपायवन्नु हेळु. केळुत्तिरुव ननगॆ अदन्नु सरियागि हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1764,6 +1931,13 @@ _इन्द्रने कहा—_ प्रह्लादजी! जि�
 "Thus addressed by the lord of the Daityas, Sakra became filled with wonder, and commended those words, O king, with a cheerful heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रह्रादनु हेळिदनु: “शक्र! सरळतॆयिंद, अप्रमाददिंद, आत्मवंतनागि प्रशांतनागिरुवुदरिंद मत्तु वृद्धर शुश्रूषॆगैयुवुदरिंद पुरुषनु परमपदवन्नु पडॆदुकॊळ्ळुत्तानॆ. [^bmr_12_215_215_11]
+
+[^bmr_12_215_215_11]: बुद्धिय नैर्मल्य, चित्तद स्थिरतॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्जवेनाप्रमादेन प्रसादेनात्मवत्तया ।  
@@ -1791,6 +1965,11 @@ _प्रह्लादने कहा—_ इन्द्र! सरलत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्वभावदिंदले प्रज्ञॆयुंटागुत्तदॆ. शांतियू स्वभावतः दॊरॆयुत्तदॆ. नीनु एनॆल्ल नोडुत्तीयो अवॆल्लवू स्वभावदिंदले उंटागिवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वभावाल्लभते प्रज्ञां शान्तिमेति स्वभावतः।  
@@ -1814,6 +1993,11 @@ _प्रह्लादने कहा—_ इन्द्र! सरलत�
 <details><summary>Ganguli</summary>
 
 The lord of the three worlds then, having worshipped the lord of the Daityas, took his leave and proceeded to his own abode.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “दैत्यपतियु हीगॆ हेळलु शक्रनु विस्मितनादनु. राजन्! प्रीतिमाननागि अवन आ मातन्नु इंद्रनु गौरविसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1842,6 +2026,11 @@ The lord of the three worlds then, having worshipped the lord of the Daityas, to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ त्रैलोक्यपति ईश्वर इंद्रनु दैत्येंद्रनन्नु पूजिसि, असुरेंद्रन अनुमतियन्नु पडॆदु तन्न निवेशनक्कॆ तॆरळिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तदाभ्यर्च्य दैत्येन्द्रं त्रैलोक्यपतिरीश्वरः।  
@@ -1851,6 +2040,11 @@ The lord of the three worlds then, having worshipped the lord of the Daityas, to
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इतना ही नहीं, त्रिलोकीनाथ देवेश्वर इन्द्रने उस समय दैत्यों और असुरोंके स्वामी प्रह्लादका पूजन किया और उनकी आज्ञा लेकर वे अपने निवास-स्थान स्वर्गलोकको चले गये॥३७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि शक्रप्रह्रादसंवाद ऎन्नुव इन्नूराहदिनैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

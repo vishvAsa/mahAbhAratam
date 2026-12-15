@@ -36,6 +36,11 @@ title_full = "006 दुर्योधनका द्रोणाचार्�
 "Duryodhana said, 'For the superiority of the order of thy birth, for the nobility of thy parentage, for thy learning, years and intelligence, for also thy prowess, skill, invincibility, knowledge of worldly matters, policy, and self-conquest, by reason also of thy ascetic austerities and thy gratitude, superior as thou art as regards every virtue, among these kings there is none who can make so good a leader as thou.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “कर्णन मातन्नु केळि राजा दुर्योधननु सेनॆय मध्य होगि द्रोणनिगॆ ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णस्य वचनं श्रुत्वा राजा दुर्योधनस्तदा।  
@@ -69,6 +74,13 @@ _संजय कहते हैं—_ राजन्! कर्णका य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“वर्णद श्रेष्ठतॆयल्लि, जन्मताळिद कुलदल्लि, शस्त्रज्ञानदल्लि, वयस्सिनल्लि, बुद्धियल्लि, वीर्यदल्लि, दक्षतॆयल्लि, अजेयत्वदल्लि, अर्थज्ञानदल्लि, जयदल्लि, तपस्सिनल्लि, कृतज्ञतॆयल्लि मत्तु इतर सर्व गुणगळल्लि निमगॆ समनागिरुववरु मत्तु रक्षकरु यारू इल्लवॆंदु राजनिगॆ तिळिदिदॆ.
+
+द्विजसत्तम!  वासवनु देवतॆगळन्नु हेगो हागॆ नीवु नम्मॆल्लरन्नू रक्षिसबेकु. निम्म नेतृत्वदल्लि शत्रुगळन्नु जयिसलु इच्छिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -119,6 +131,11 @@ _दुर्योधन बोला—_ द्विजश्रेष्ठ!
 Protect thou, therefore, ourselves, like Vasava protecting the celestials. Having thee for our leader, we desire, O best of Brahmanas, to vanquish our foes. As Kapali amongst the Rudras, Pavaka among the Vasus, Kuvera among the Yakshas, Vasava among the Maruts, Vasishtha among Brahmanas, the Sun amongst luminous bodies, Yama among the Pitris, Varuna among aquatic creatures, as the Moon among the stars, and Usanas among the sons of Diti, so art thou the foremost of all leaders of forces. Be thou, therefore, our leader. O sinless one, let these ten and one Akshauhinis of troops be obedient to thy word of command.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रुद्ररल्लि कपालियंतॆ, वसुगळल्लि पावकनंतॆ, यक्षरल्लि कुबेरनंतॆ, मरुतरल्लि वासवनंतॆ, विप्ररल्लि वसिष्ठनंतॆ, तेजस्विगळल्लि भास्करनंतॆ, पितृगळल्लि धर्मनंतॆ, आदित्यरल्लि सूर्यनंतॆ, नक्षत्रगळल्लि शशियंतॆ, दैत्यरल्लि शुक्रनंतॆ सेनापतिगळल्लि श्रेष्ठनागि नन्न सेनापतियागु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुद्राणामिव कापाली वसूनामिव पावकः।  
@@ -153,6 +170,11 @@ Protect thou, therefore, ourselves, like Vasava protecting the celestials. Havin
 Disposing these troops in battle array, slay thou our foes, like Indra slaying the Danavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! ई हन्नॊंदु अक्षौहिणिगळु निन्न वशदल्लि बंदिवॆ. नीनू शत्रुगळ प्रतियागि व्यूहवन्नु रचिसि दानवरन्नु इंद्रनु हेगो हागॆ शत्रुगळन्न्नु संहरिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षौहिण्यो दशैका च वशगाः सन्तु तेऽनघ।  
@@ -176,6 +198,11 @@ Disposing these troops in battle array, slay thou our foes, like Indra slaying t
 <details><summary>Ganguli</summary>
 
 Proceed thou art the head of us all, like Pavaka's son (Kartikeya) at the head of the celestial forces.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पावकी कार्तिकेयनु देवसेनॆय अग्रभागदल्लि होगुवंतॆ निवु नम्म मुंभागदल्लि नडॆयिरि. हसुगळु होरियन्नु अनुसरिसुवंतॆ नावु निम्मन्नु हिंबालिसि बरुत्तेवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -208,6 +235,11 @@ Proceed thou art the head of us all, like Pavaka's son (Kartikeya) at the head o
 We will follow thee to battle, like bulls following a bovine leader. A fierce and great bowman as thou art, beholding thee stretching the bow at our head. Arjuna will not strike.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिव्य धनुस्सन्नु टेंकरिसि मुंदिरुव महेष्वास उग्रधन्वि निम्मन्नु नोडि अर्जुननु प्रहरिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उग्रधन्वा महेष्वासो दिव्यं विस्फारयन् धनुः।  
@@ -231,6 +263,11 @@ We will follow thee to battle, like bulls following a bovine leader. A fierce an
 <details><summary>Ganguli</summary>
 
 Without doubt, O tiger among men, if thou becomest our leader, I will vanquish Yudhishthira with all his followers and relatives in battle.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! ऒंदुवेळॆ नीवु नन्न सेनापतियादरॆ युद्धदल्लि बांधवरु मत्तु अनुयायिगळॊंदिगॆ युधिष्ठिरनन्नु गॆल्लुत्तेनॆ ऎन्नुवुदरल्लि संशयविल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -258,6 +295,11 @@ Without doubt, O tiger among men, if thou becomest our leader, I will vanquish Y
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणनिगॆ हीगॆ हेळलु जयुवागलॆंदु नराधिपरु कूगि हेळि, महा सिंहनाददिंद निन्न मगनन्नु हर्षिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ते ततो द्रोणं जयेत्यूचुर्नराधिपाः।  
@@ -282,6 +324,11 @@ _संजय कहते हैं—_ राजन्! दुर्योध�
 <details><summary>Ganguli</summary>
 
 "Sanjaya continued, 'After Duryodhana had uttered these words, the kings (in the Kaurava army) all cried victory to Drona. And they delighted thy son by uttering a loud leonine shout. And the troops, filled with joy, and with Duryodhana at their head, desirous of winning great renown, began to glorify that best of Brahmanas. Then, O king, Drona addressed Duryodhana fin those words.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संतोषदिंद सैनिकरु द्विजोत्तमनिगॆ जयकार हाकिदरु. दुर्योधननन्नु मुंदिरिसिकॊंडु महद्यशनन्नु बेडिकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

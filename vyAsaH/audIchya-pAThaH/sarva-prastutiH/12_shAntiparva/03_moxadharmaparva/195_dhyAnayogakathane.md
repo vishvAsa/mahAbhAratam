@@ -14,6 +14,11 @@ title_full = "195 ध्यानयोगका वर्णन"
 
 ध्यानयोगका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ध्यानयोगद वर्णनॆ (1-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "195 ध्यानयोगका वर्णन"
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'I shall now, O son of Pritha, discourse to thee upon the four kinds of yoga meditation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “पार्थ! ईग नानु निनगॆ नाल्कुविधद ध्यानयोगद कुरितु हेळुत्तेनॆ. इदन्नु तिळिदु परम ऋषिगळु शाश्वत सिद्धियन्नु पडॆदुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _भीष्मजी कहते हैं—_ कुन्तीनन्द
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निर्वाणद मनस्सुमाडिद ज्ञानतृप्त महर्षि योगिगळु इदे ध्यानविधियन्नु चॆन्नागि अनुष्ठान माडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा स्वनुष्ठितं ध्यानं तथा कुर्वन्ति योगिनः।  
@@ -82,6 +97,11 @@ _भीष्मजी कहते हैं—_ कुन्तीनन्द
 <details><summary>Ganguli</summary>
 
 The great Rishis, obtaining a knowledge of the same, attain to eternal success even here.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! आत्मस्वभावदल्लि स्थितराद अवरु संसारदोषगळिंद मुक्तरागि जन्मदोषगळन्नु कळॆदुकॊंडु पुनः संसारक्कॆ हिंदिरुगुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -110,6 +130,13 @@ The great Rishis, obtaining a knowledge of the same, attain to eternal success e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ध्यानयोगद साधकनु द्वंद्वगळन्नु त्यजिसि, नित्यवू सत्त्वगुणदल्लिये इद्दुकॊंडु, ऎल्ल दोषगळिंद विमुक्तनागि नित्यवू ध्यानवन्नाश्रयिसबेकु. अवनु असंगनागि ध्यानविरोधी वस्तुगळिल्लदे इरुव मत्तु मनस्सिगॆ शांतियन्नु नीडुव स्थळदल्लि इंद्रियगळन्नु विषयगळिंद ऎळॆदुकॊंडु कट्टिगॆयंतॆ स्थिरभावदिंद कुळितुकॊळ्ळबेकु मत्तु मनस्सन्नु एकाग्रगॊळिसि परमात्मन ध्यानदल्लि तॊडगबेकु. [^bmr_12_188_188_1]
+
+[^bmr_12_188_188_1]: नियमस्थिताः (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +174,11 @@ The great Rishis, obtaining a knowledge of the same, attain to eternal success e
 Great Rishis gratified with knowledge, with hearts set upon Emancipation, and conversant with yoga, act in such a way that their yoga meditation may get on properly. These, O son of Pritha, being freed from the faults of the world, never come back (for rebirth). Liberated from liability to rebirth, they live in their original Soul-state. Freed from the influence of all pairs of opposites (such as heat and cold, joy and sorrow, etc.), ever existing in their own (original) state, liberated (from attachments), never accepting anything (in gift), they live in places free from the companionship of wives and children, without others with whom disputes may arise, and favourable to perfect tranquillity of heart. There such a person, restraining speech, sits like a piece of wood, crushing all the senses, and with mind undividedly united by the aid of meditation (with the Supreme Soul). He has no perception of sound through the ear; no perception of touch through the skin; no perception of form through the eye; no perception of taste through the tongue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर्यवान् ध्यानयोगियु किविगळिंद शब्दवन्नु केळबारदु. चर्मदिंद स्पर्शद अनुभववन्नु हॊंदबारदु. कण्णिनिंद रूपवन्नु नोडबारदु मत्तु नालिगॆयिंद रसवन्नु ग्रहिसबारदु. हागॆये योगविदुवु मूसलु योग्यवाद समस्त वस्तुगळन्नू त्यजिसबेकु. पंचेंद्रियगळन्नु मथिसुव ई विषयगळ इच्छॆयन्नु तन्न मनस्सिनिंदलू तॆगॆदुहाकबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शब्दं न विन्देच्छ्रोत्रेण स्पर्शं त्वचा न वेदयेत्।  
@@ -181,6 +213,13 @@ Great Rishis gratified with knowledge, with hearts set upon Emancipation, and co
 He has no perception also of scents through the organ of smell.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर बुद्धिवंतनु पंचेंद्रियगळन्नु मनस्सिनल्लि स्थिरगॊळिसबेकु. नंतर पंचेंद्रियगळॊंदिगॆ मनस्सन्नु परमात्मन ध्यानदल्लि एकाग्रगॊळिसबेकु. [^bmr_12_188_188_2]
+
+[^bmr_12_188_188_2]: संगृह्य (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मनसि संगृह्य पञ्चवर्गं विचक्षणः।  
@@ -205,6 +244,11 @@ He has no perception also of scents through the organ of smell.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यावागलू ऎल्लकडॆ संचरिसुत्तिरुव, यावुदरल्लियू नॆलॆगॊंडिरद, अल्लल्लि तिरुगाडलु ऐदु द्वारगळन्नु हॊंदिरुव मत्तु अत्यंत चंचलवाद मनस्सन्नु धीर योगियु ध्यानमार्गदिंद मॊदलु तन्न हृदयदॊळगॆ एकाग्रगॊळिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -237,6 +281,11 @@ He has no perception also of scents through the organ of smell.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यावाग योगियु इंद्रियगळ सहित मनस्सन्नु एकाग्रगॊळिसुत्तानो आगले अवन ध्यानमार्गद प्रारंभिक आरंभवागुत्तदॆ. इदो नानु निनगॆ ध्यानमार्गद प्रथम विधानवन्नु वर्णिसिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणि मनश्चैव यदा पिण्डीकरोत्ययम्।  
@@ -261,6 +310,11 @@ He has no perception also of scents through the organ of smell.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ मॊदलु पंचेंद्रियगळु मत्तु आरनॆय मनस्सन्नु कॆल समय स्थिरगॊळिसिदाग मोडगळल्लि मिंचु हॊळॆयुवंतॆ पुनः पुनः मनस्सु विषयगळ कडॆ हरिदुहोगलु चंचलगॊंडु स्फुरिसुत्तिरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -287,6 +341,11 @@ He has no perception also of scents through the organ of smell.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎलॆय मेलॆ बिद्द नीरिन हनियु हेगॆ ऎल्लकडॆ सिडियुत्तदॆयो हागॆये ध्यानमार्गस्थनाद साधकन मनस्सू कूड प्रारंभदल्लि चंचलगॊळ्ळुत्तिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जलबिन्दुर्यथा लोलः पर्णस्थः सर्वतश्चलः।  
@@ -306,6 +365,11 @@ He has no perception also of scents through the organ of smell.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+एकाग्रगॊळिसिदाग स्वल्प समय अदु ध्यानदल्लि स्थितवागिरुत्तदॆ. आदरॆ पुनः अदु नाडी मार्गवन्नु तलुपि भ्रांतगॊंडु गाळियंतॆ चंचलवागि मेलेळुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +401,11 @@ He has no perception also of scents through the organ of smell.
 Immersed in yoga, he would abandon all things, rapt in meditation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ध्यानयोगविदुवु आग खेदिसुवुदिल्ल अथवा क्लेषवन्नु अनुभविसुवुदिल्ल. आलस्य मत्तु मत्सरगळन्नु तॊरॆदु मनस्सन्नु पुनः एकाग्रगॊळिसलु प्रयत्निसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिर्वेदो गतक्लेशो गततन्द्रिरमत्सरी ।  
@@ -361,6 +430,11 @@ Immersed in yoga, he would abandon all things, rapt in meditation.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मुनियु ध्यानवन्नु आरंभिसिदाग मॊदलु अवन मनस्सिनल्लि ध्यानविषयक विचार, विवेक मत्तु वितर्कगळु प्रकटवागुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -389,6 +463,11 @@ Immersed in yoga, he would abandon all things, rapt in meditation.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्सु ऎष्टे क्लेशक्कॊळगादरू अदन्नु समाधानगॊळिसबेकु. मुनियु दुःखक्कॊळगागदे सदा तनगॆ हितवागुव कार्यवन्ने माडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +503,11 @@ Immersed in yoga, he would abandon all things, rapt in meditation.
 Possessed of great energy of mind, he has no desire for anything that excites the five senses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हुडिमण्णु, बूदि मत्तु ऒणगिद सगणिय कुरुळुगळ राशिगळ मेलॆ नीरन्नु चिमुकिसिदरॆ कूडले अवु ऒद्दॆयागुवुदिल्ल. कॆलभागवु ऒद्दॆयागुत्तदॆ मत्तु इन्नु कॆलवु भागवु ऒणगिये इरुत्तदॆ. स्वल्प स्वल्प नीरन्नु मत्तॆ मत्तॆ निधानवागि चिमुकिसि कलॆसिदाग अदु संपूर्णवागि नॆनॆदु मुद्दॆयागुत्तदॆ. अदे रीतियल्लि इंद्रियग्रामगळन्नु ध्यानद मूलक स्वल्पस्वल्पवागिये गॆल्लबेकु. इदरिंद चित्तवु उत्तम शांतियन्नु पडॆदुकॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पांसुभस्मकरीषाणां यथा वै राशयश्चिताः।  
@@ -457,6 +541,11 @@ Possessed of great energy of mind, he has no desire for anything that excites th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! मॊदलु मनस्सनू मत्तु पंचेंद्रियगळन्नू ध्यानपथदल्लि स्थापिसि नित्यवू ध्यानमाडुवुदरिंद परम शांतियन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयमेव मनश्चैवं पञ्चवर्गं च भारत।  
@@ -485,6 +574,11 @@ Possessed of great energy of mind, he has no desire for anything that excites th
 <details><summary>Ganguli</summary>
 
 The wise man, withdrawing his five senses into the mind, should then fix the unstable mind with the five senses (into the Intellect).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ संयतात्मनागि ध्यानमाडुवुदरिंद दॊरॆयुव सुखवु पुरुषप्रयत्नदिंदागली अथवा दैवयोगदिंदागली दॊरॆयुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -526,6 +620,11 @@ Possessed of patience, the yogin should fix his mind which always wanders (among
 [^g12_12_195_1_n3]: Everything that man has is the product of either exertion or destiny; of exertion, that is, as put forth in acts, and destiny as dependent on the acts of a past life or the will of the gods or pure chance. Yoga felicity is unattainable through either of these two means.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ सुखदिंद संयुक्तनादवनु ध्यानकर्मदल्लिये रमिसुत्तानॆ. अंथह योगिगळु निरामयवाद निर्वाणपदवन्नु हॊंदुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखेन तेन संयुक्तो रंस्यते ध्यानकर्मणि।  
@@ -535,6 +634,11 @@ Possessed of patience, the yogin should fix his mind which always wanders (among
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उस ध्यानजनित सुखसे सम्पन्न होकर योगी उस ध्यानयोगमें अधिकाधिक अनुरक्त होता जाता है। इस प्रकार योगीलोग दुःख—शोकसे रहित निर्वाण (मोक्ष) पदको प्राप्त हो जाते हैं॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि ध्यानयोगकथन ऎन्नुव नूराऎंभत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

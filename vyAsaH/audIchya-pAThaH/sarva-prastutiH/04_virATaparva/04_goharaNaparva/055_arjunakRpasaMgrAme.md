@@ -14,6 +14,11 @@ title_full = "055 अर्जुनद्वारा कौरवसेना�
 
 अर्जुनद्वारा कौरवसेनाका संहार और उत्तरका उनके रथको कृपाचार्यके पास ले जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननु उत्तरनिगॆ कुरुसेनॆयल्लिरुव षड्रथराद कृप, द्रोण, अश्वत्थाम, दुर्योधन, कर्ण मत्तु भीष्मर परिचय माडिकॊडुवुदु (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "055 अर्जुनद्वारा कौरवसेना�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'After the son of Radha had fled from the field, other warriors headed by Duryodhana, one after another, fell upon the son of Pandu with their respective divisions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कर्णनु हॊरटुहोगलु उळिदवरु दुर्योधननन्नु मुंदिट्टुकॊंडु तम्म तम्म सैन्यदॊडनॆ कूडि अर्जुननन्नु बाणगळिंद हॊडॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And like the shore withstanding the fury of the surging sea, that warrior withstood the rage of that countless host rushing towards him, arrayed in order of battle and showering clouds of arrows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्यूहगॊंडु बहुप्रकारवागि बाणगळिंद ऎरगुत्तिद्द आ सैन्यद मेलॆ बीळबेकॆंब अर्जुनन अभिप्रायवन्नु तिळिदु उत्तरनु हीगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1070,6 +1085,11 @@ There is to be seen the van of Kripa's division. Take me thither. I shall show t
 Do thou, therefore, circumambulate that great hero cheerfully.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अर्जुन! ई सुंदर रथदल्लि नन्नन्नु सारथियन्नागि माडिकॊंडु कुळितिरुव नीनु ईग याव सैन्यदत्त होगबयसुवॆ ऎंबुदन्नु हेळिदरॆ अल्लिगॆ करॆदॊय्युत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् प्रभग्नं बलं दृष्ट्वा पार्थमाजिस्थितं पुनः।  
@@ -1098,6 +1118,13 @@ Do thou, therefore, circumambulate that great hero cheerfully.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “उत्तर! आ कॆंपुकण्णुळ्ळ, अजेय, व्याघ्रचर्मवन्नु धरिसिद, नीलिबण्णद बावुटद रथदल्लि कुळित, निनगॆ काणिसुत्तिरुव अवनल्लिगॆ होगबेकु.
+
+अदु कृपन रथसैन्य. अल्लिगे नन्नन्नु करॆदॊय्यि. आ दृढधनुर्धरनिगॆ नन्न अस्त्रवेगवन्नु तोरिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1131,6 +1158,11 @@ _अर्जुन बोले—_ उत्तर! जिनके लाल-
 Let us bend our heads there, for that is the eternal virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ध्वजदल्लि सुवर्णमय शुभ कमंडलु इरुव ईतने सर्वशस्त्रधररल्लि श्रेष्ठ आचार्य द्रोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्वजे कमण्डलुर्यस्य शातकौम्भमयः शुभः।  
@@ -1150,6 +1182,11 @@ Let us bend our heads there, for that is the eternal virtue.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वीर! इल्लिये सुप्रसन्नचित्तदिंद विरोधविल्लदे इवनिगॆ प्रदक्षिणॆ हाकु. इदु सनातन धर्म.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1175,6 +1212,11 @@ Let us bend our heads there, for that is the eternal virtue.
 <details><summary>Ganguli</summary>
 
 If Drona strikes my body first, then I shall strike him, for then he will not be able to resent it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलु द्रोणनु ननगॆ हॊडॆदनॆंदरॆ नंतर नानु अवनिगॆ हॊडॆयुत्तेनॆ. आग अवनिगॆ कोप बरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1212,6 +1254,13 @@ If Drona strikes my body first, then I shall strike him, for then he will not be
 There, close to Drona, that warrior whose flag beareth the device of a bow, is the preceptor's son, the great car-warrior Aswatthaman, who is always an object of regard with me as also with every bearer of arms. Do thou, therefore, stop again and again, while thou comest by his car.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ हत्तिरदल्लि काणिसुत्तिरुव, ध्वजाग्रदल्लि धनुविन चिह्नॆयन्नु हॊंदिद इवने आचार्यपुत्र महारथि अश्वत्थाम.
+
+इवनु यावागलू ननगॆ मत्तु ऎल्ल शस्त्रधररिगॆ मान्यनादवनु. इवन रथवन्नु समीपिसिदाग अल्लिंद मत्तॆ मत्तॆ हिम्मॆट्टु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्याविदूरे हि धनुर्ध्वजाग्रे यस्य दृश्यते।  
@@ -1241,6 +1290,11 @@ There, close to Drona, that warrior whose flag beareth the device of a bow, is t
 There, that warrior who stayeth on his car, cased in golden mail and surrounded by a third part of the army consisting of the most efficient troops, and whose flag beareth the device of an elephant in a ground of gold, is the illustrious king Duryodhana, the son of Dhritarashtra. O hero, take before him this thy car that is capable of grinding hostile cars. This king is difficult of being vanquished in battle and is capable of grinding all foes. He is regarded as the first of all Drona's disciples in lightness of hand.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रथसैन्यदल्लि सुवर्णकवचवन्नु धरिसि, सेनॆय श्रेष्ठ मूरनॆय ऒंदु भागदिंद परिवृतनागि, ध्वजाग्रदल्लि चिन्नदल्लि कॆत्तिद आनॆयुळ्ळवनागिरुव ईतने धृतराष्ट्रपुत्र श्रीयुत राज सुयोधन.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य एष तु रथानीके सुवर्णकवचावृतः।  
@@ -1268,6 +1322,11 @@ There, that warrior who stayeth on his car, cased in golden mail and surrounded 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! रथवन्नु इवन मुंदक्कॆ ऒय्यि. इवनु शत्रुरथगळन्नु ध्वंसमाडुववनु, शत्रुगळ तेजस्सन्नु कॆडिसुववनु मत्तु युद्धदुर्मदवुळ्ळवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्याभिमुखं वीर रथं पररथारुजम्।  
@@ -1293,6 +1352,11 @@ There, that warrior who stayeth on his car, cased in golden mail and surrounded 
 I shall, in battle, show him my superior swiftness in archery.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवनु द्रोणन शिष्यरल्लॆल्ल अस्त्रवेगदल्लि मॊदलिगनॆंदु तिळियलागिदॆ. इवनिगॆ विपुल शरगळिंद नन्न अस्त्रवेगवन्नु तोरिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष द्रोणस्य शिष्याणां शीघ्रास्त्रे प्रथमो मतः।  
@@ -1316,6 +1380,11 @@ I shall, in battle, show him my superior swiftness in archery.
 <details><summary>Ganguli</summary>
 
 There, that warrior whose flag beareth the device of a stout chord for binding elephants, is Karna, the son of Vikartana, already known to thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ध्वजाग्रदल्लि प्रकाशमानवाद आनॆगॆ कट्टुव हग्गवन्नुळ्ळ ईतने सूर्यपुत्र कर्ण. इवनन्नु हिंदॆये नीनु तिळिदिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1346,6 +1415,11 @@ There, that warrior whose flag beareth the device of a stout chord for binding e
 <details><summary>Ganguli</summary>
 
 When thou comest before that wicked son of Radha, be thou very careful, for he always challengeth me to an encounter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई दुरात्म कर्णन रथवन्नु समीपिसिदाग जागरूकनागिरु. इवनु यावागलू युद्धदल्लि नन्नॊडनॆ स्पर्धिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1379,6 +1453,19 @@ When thou comest before that wicked son of Radha, be thou very careful, for he a
 <details><summary>Ganguli</summary>
 
 And that warrior whose flag is blue and beareth the device of five stars with a sun (in the centre), and who endued with great energy stayeth on his car holding a huge bow in hand and wearing excellent fences, and over whose head is an umbrella of pure white, who standeth at the head of a multitudinous array of cars with various flags and banners like the sun in advance of masses of black clouds, and whose mail of gold looks bright as the sun or the moon, and who with his helmet of gold striketh terror into my heart, is Bhishma, the son of Santanu and the grandsire of us all. Entertained with regal splendour by Duryodhana, he is very partial and well-affected towards that prince.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवनु नीलिबण्णद ऐदु नक्षत्रगळ बावुटवुळ्ळवनु. दॊड्ड बिल्लन्नु कैयल्लि हिडिदु रथदल्लि कुळित पराक्रमि.
+
+इवन रथद मेलॆ सूर्य मत्तु नक्षत्रगळ चित्रवुळ्ळ श्रेष्ठ ध्वजविदॆ. इवन तलॆय मेलॆ विमल बॆळ्गॊडॆयिदॆ.
+
+इवनु मोडगळ मुंदॆ निंत सूर्यनॆंबंतॆ नाना ध्वजपताकॆगळिंद कूडिद दॊड्ड रथसमूहद मुंदॆ निंतिद्दानॆ.
+
+इवन कवचवु सूर्य-चंद्ररंतॆ हॊळॆयुत्तिदॆ. इवनु चिन्नद तलॆगापन्नुळ्ळवनु. नन्न मनस्सिगॆ अंजिकॆयन्नुंटुमाडुत्तिद्दानॆ.
+
+इवने शंतनुपुत्र भीष्म. नम्मॆल्लर अज्ज. राजैश्वर्यक्कॆ कट्टुबिद्दु दुर्योधनन वशवर्तियागिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1435,6 +1522,11 @@ And that warrior whose flag is blue and beareth the device of five stars with a 
 Let him be approached last of all, for he may, even now, be an obstacle to me. While fighting with me, do thou carefully guide the steeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कडॆयल्लि इवन बळि होगबेकु. एकॆंदरॆ इवनिंद ननगॆ विघ्नवागबारदु. इवनॊडनॆ युद्धमाडुवाग नन्न कुदुरॆगळन्नु ऎच्चरिकॆयिंद नडॆसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्चादेष प्रयातव्यो न मे विघ्नकरो भवेत्।  
@@ -1460,6 +1552,11 @@ Let him be approached last of all, for he may, even now, be an obstacle to me. W
 Thus addressed by him, Virata's son, O king, guided Savyasachin's car with great alacrity towards the spot where Kripa stood anxious to fight.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज! अनंतर उत्तरनु उद्वेगविल्लदे सव्यसाचि धनंजयनन्नु युद्धमाडलु उत्सुकनागि निंतिद्द कृपनल्लिगॆ करॆदॊय्दनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभ्यवहदव्यग्रो वैराटिः सव्यसाचिनम् ।  
@@ -1469,6 +1566,11 @@ Thus addressed by him, Virata's son, O king, guided Savyasachin's car with great
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! अर्जुनकी यह बात सुनकर विराटपुत्र उत्तर निर्भय एवं सावधान हो सव्यसाची धनंजयको उस स्थानपर ले गया, जहाँ कृपाचार्य उनसे युद्ध करनेके लिये खड़े थे॥६०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि उत्तरगोग्रहदल्लि ऐवत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "061 दुर्योधनद्वारा आत्मप्�
 
 दुर्योधनद्वारा आत्मप्रशंसा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+देवतॆगळ सहायविरुव पार्थरन्नु इल्लवागिसलु साध्यविल्ल ऎन्नुव धृतराष्ट्रन भयवन्नु आक्षेपिसुत्ता दुर्योधननु देवतॆगळु मनुष्यर व्यवहारगळल्लि तलॆहाकुववरल्लवॆंदू, पांडवरु पडुत्तिरुव कष्टगळन्नु नोडिदरॆ अवरिगॆ याव देवतॆगळ सहायवू इल्लवॆंदू, ऒंदु वेळॆ अवरिगॆ देवतॆगळु सहायमाडुत्तिद्दरॆ तन्न तेजस्सु देवतॆगळल्लिद्दुदक्किंतलू हॆच्चिनदु ऎंदु हेळि (1-10) तन्न मंत्रसिद्धिगळ कुरितु हेळिकॊंडिदुदु (11-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "061 दुर्योधनद्वारा आत्मप्�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Hearing these words of his father, the passionate son of Dhritarashtra inflamed with great wrath, again said these words, of envy, of 'Thou thinkest the Parthas having the celestials for their allies, are incapable of being vanquished.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “तंदॆय मातुगळन्नु केळि अति अमर्षण धार्तराष्ट्रनु तुंबा कोपगॊंडु पुनः इदन्नु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“राजसत्तम! देवतॆगळ सहायविरुव पार्थरन्नु इल्लवागिसलु साध्यविल्ल ऎंदु निनगनिसिदरॆ आ भयवन्नु नीनु कित्तॊगॆयबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशक्या देवसचिवाः पार्थाः स्युरिति यद् भवान्।  
@@ -82,6 +97,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Let this thy fear, O best of kings, be dispelled. The gods attained to their divinity for absence of desire, covetousness, and of enmity, as also for their indifference to all worldly affairs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! काम-द्वेष-संयोग-द्रोह-लोभगळिल्लवॆंतले देवतॆगळु देवत्व भाववन्नु पडॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -120,6 +140,11 @@ Let this thy fear, O best of kings, be dispelled. The gods attained to their div
 Formerly, Dwaipayana-Vyasa and Narada of great ascetic austerities, and Rama, the son of Jamadagni, told us this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु नमगॆ द्वैपायन व्यास, महातपस्वि नारद, राम जामदग्नि इवरु हिंदॆ हेळिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति द्वैपायनो व्यासो नारदश्च महातपाः।  
@@ -143,6 +168,11 @@ Formerly, Dwaipayana-Vyasa and Narada of great ascetic austerities, and Rama, th
 <details><summary>Ganguli</summary>
 
 The gods never like human beings engage in work, O bull of the Bharata race, from desire, or wrath, or covetousness, or envy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! देवतॆगळु ऎंदू काम, लोभ, अनुक्रोश, द्वेषगळन्नु हॊंदिद मनुष्यरंतॆ नडॆदुकॊळ्ळुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -170,6 +200,11 @@ The gods never like human beings engage in work, O bull of the Bharata race, fro
 Indeed, if Agni, or Vayu, or Dharma, or Indra, or the Aswins had ever engaged themselves in works from worldly desire, then the sons of Pritha could never have fallen into distress.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ अग्नि, वायु, धर्म, इंद्र मत्तु अश्विनियरु काम हॊंदिदवरंतॆ नडॆदुकॊंडरू पार्थरु दुःखवन्नु पडॆयबारदागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा ह्यग्निश्च वायुश्च धर्म इन्द्रोऽश्विनावपि।  
@@ -193,6 +228,11 @@ Indeed, if Agni, or Vayu, or Dharma, or Indra, or the Aswins had ever engaged th
 <details><summary>Ganguli</summary>
 
 Do not, therefore, by any means, indulge in such anxiety, because the gods, O Bharata, always set their eyes on affairs worthy of themselves. If, however, envy or lust become noticeable in the gods in consequence of their yielding to desire, then, according to what has been ordained by the gods themselves, such envy or Just can never prevail. Charmed by me, Agni will be instantly extinguished, even if he blazes up all around for consuming all creatures. The energy with which the gods are endued is, indeed, great, but know, O Bharata, that mine is greater than that of the gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद भारत! नीनु ऎंदू अदर कुरितु चिंतिसबारदु. एकॆंदरॆ देवतॆगळु तमगॆ तक्कुदाद कार्यगळल्लि भागवहिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -219,6 +259,11 @@ Do not, therefore, by any means, indulge in such anxiety, because the gods, O Bh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ देवतॆगळल्लि काम, संयोग, द्वेष, लोभगळिरुवंतॆ कंडरू, देव प्रमाणदिंद अवु हरडुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -248,6 +293,11 @@ Do not, therefore, by any means, indulge in such anxiety, because the gods, O Bh
 <details><summary>Ganguli</summary>
 
 If the Earth herself cleaves in twain, or mountain crests split, I can re-unite them, O king, by my incantations before the eyes of all.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु अभिमंत्रिसिदरॆ जातवेदसनु, सकल लोकगळन्नु ऎल्लकडॆयिंद सुडुत्तिरुवंतॆ कंडुबंदरू नंदिहोगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -281,6 +331,11 @@ If the Earth herself cleaves in twain, or mountain crests split, I can re-unite 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! दिवौकसरु परम तेजस्सिनिंद कूडिदवरु ऎंदु तिळिदिदॆ. आदरॆ नन्न तेजस्सु देवतॆगळल्लिद्दुदक्किंतलू इन्नू हॆच्चिनदु ऎंदु तिळिदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद् वा परमकं तेजो येन युक्ता दिवौकसः।  
@@ -306,6 +361,11 @@ If the Earth herself cleaves in twain, or mountain crests split, I can re-unite 
 If for the destruction of this universe of animate and inanimate, mobile and immobile creatures, there happeneth a terrific tempest or stony shower of loud roar, I can always, from compassion for created beings, stop it before the eyes of all. When the waters are solidified by me, even cars and infantry can move over them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! वसुधॆयु सीळिहोदरू, गिरि-शिखरगळु तुंडादरू नानु अवुगळन्नु अभिमंत्रिसि ऎल्लरू नोडुत्तिद्दंतॆ जोडिसबल्लॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदीर्यमाणां वसुधां गिरीणां शिखराणि च।  
@@ -327,6 +387,11 @@ If for the destruction of this universe of animate and inanimate, mobile and imm
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चेतनविरुव, चेतनविल्लदिरुव, जंगम स्थावरगळ विनाशक्कागि मेलॆद्द महाघोर महास्वन, कल्लुगळन्नु सुरिसुव चंडमारुतवन्नु कूड नानु इरुववुगळिगॆ अनुकंपवन्नु तोरि जगत्तु गाभरियागि नोडुत्तिद्दंतॆ निल्लिसबल्लॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -355,6 +420,11 @@ If for the destruction of this universe of animate and inanimate, mobile and imm
 It is I who set agoing all the affairs of both gods and Asuras. Unto whatever countries I go with my Akshauhinis on any mission, my steeds move whithersoever I desire. Within my dominions there are no fearful snakes, and protected by my incantations, creatures within my territories are never injured by others that are frightful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु नीरन्नु हॆप्पुगट्टिसिदाग रथ-पदातिगळु अदर मेलॆ होगबल्लवु. देवासुरर भावगळन्नु नानॊब्बने परिवर्तिसबल्लॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्तम्भितास्वप्सु गच्छन्ति मया रथपदातयः।  
@@ -374,6 +444,11 @@ It is I who set agoing all the affairs of both gods and Asuras. Unto whatever co
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदे देशगळिगॆ नन्न अक्षौहिणियु यावुदे कार्यक्कॆंदु होदरू, ऎल्लि होदरू नीरु नन्न प्रकार नडॆदुकॊळ्ळुत्तदॆ मत्तु बेकादल्लि होगुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -398,6 +473,11 @@ It is I who set agoing all the affairs of both gods and Asuras. Unto whatever co
 <details><summary>Ganguli</summary>
 
 The very clouds, O king, pour, as regards those dwelling in my dominions, showers as much as they desire and when they desire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नानिरुव प्रदेशदल्लि हावु मॊदलादवुगळ भयवु ननगिरुवुदिल्ल. अल्लिरुव भूतगळु मत्तरागि मलगुत्तारॆ मत्तु भयंकर भूतगळु हिंसिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -425,6 +505,11 @@ The very clouds, O king, pour, as regards those dwelling in my dominions, shower
 All my subjects, again, are devoted to religion and are never subject to calamities of season.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नन्न राज्यदल्लि वासिसुववर इष्टदंतॆ मोडगळु मळॆसुरिसुत्तवॆ. नन्न प्रजॆगळॆल्लरू धर्मिष्ठरु मत्तु अवरु दुरंतगळन्नु अनुभविसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निकामवर्षी पर्जन्यो राजन् विषयवासिनाम्।  
@@ -450,6 +535,11 @@ All my subjects, again, are devoted to religion and are never subject to calamit
 The Aswins, Vayu, Agni, Indra with the Maruts, and Dharma will not venture to protect my foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अश्विनियरु, वायु, अग्नि, मरुत्तुगळ सहित वृत्रह मत्तु धर्मनू कूड नन्न शत्रुगळन्नु रक्षिसलु मुंदुवरॆयुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्विनावथ वाय्वग्नी मरुद्भिः सह वृत्रहा।  
@@ -473,6 +563,11 @@ The Aswins, Vayu, Agni, Indra with the Maruts, and Dharma will not venture to pr
 <details><summary>Ganguli</summary>
 
 If these had been able to protect by their might my adversaries, never would the sons of Pritha have fallen into such distress for three and ten years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ अवरु तम्म ओजस्सिनिंद नन्न वैरिगळन्नु रक्षिसलु समर्थरागिद्दरॆ पार्थरु हदिमूरु वर्षगळु दुःखवन्नु अनुभविसुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -505,6 +600,11 @@ If these had been able to protect by their might my adversaries, never would the
 I tell thee truly that neither gods, nor Gandharvas nor Asuras nor Rakshasas are capable of saving him who hath incurred my displeasure; I have never before been baffled as regards the reward to punishment that I intended to bestow or inflict on friend or foe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु द्वेषिसुववरन्नु देवतॆगळ, गंधर्वर, असुरर, मत्तु राक्षसर शक्तिगळु रक्षिसलु असमर्थरु. निनगॆ सत्यवन्नु हेळुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव देवा न गन्धर्वा नासुरा न च राक्षसाः।  
@@ -524,6 +624,11 @@ I tell thee truly that neither gods, nor Gandharvas nor Asuras nor Rakshasas are
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न मित्ररु मत्तु वैरिगळल्लि यारिगॆ शिक्षॆ कॊडबेकु यारिगॆ प्रोत्साहिसबेकु ऎंब कुरितु इदूवरॆगॆ ननगॆ द्वंद्वगळिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -561,6 +666,11 @@ I tell thee truly that neither gods, nor Gandharvas nor Asuras nor Rakshasas are
 If ever, O repressor of foes, I said this is to be,--that hath always been. People, therefore, have always known me as a speaker of truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परंतप! इदूवरॆगॆ मुंदॆ इदु आगुत्तदॆ ऎंदु नानु हेळिदुदु बेरॆयागिल्ल. सत्यवागुवुदन्ने हेळुववनु ऎंदु नन्नन्नु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भविष्यतीदमिति वा यद् ब्रवीमि परंतप।  
@@ -580,6 +690,11 @@ If ever, O repressor of foes, I said this is to be,--that hath always been. Peop
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! नन्न ई महात्मॆयन्नु जनरु साक्षात् नोडिद्दारॆ मत्तु दिक्कुगळल्लि केळिबंदिदॆ. इदन्नु निनगॆ अश्वासनॆयन्नु नीडलु हेळुत्तिद्देनॆये हॊरतु हॊगळिकॊळ्ळलु अल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -606,6 +721,11 @@ If ever, O repressor of foes, I said this is to be,--that hath always been. Peop
 All persons can bear witness to my greatness, the fame of which hath spread all around. I mention this, O king, for thy information and not from pride. Never had I, O king, praised myself before, for to praise one's own self is mean.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई हिंदॆ नानु ऎंदू आत्मश्लाघनॆयन्नु माडलिल्ल. तन्नन्नु ताने प्रशंसिसिकॊळ्ळुवुदु सदाचारवल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्यहं श्लाघनो राजन् भूतपूर्वः कदाचन।  
@@ -629,6 +749,11 @@ All persons can bear witness to my greatness, the fame of which hath spread all 
 <details><summary>Ganguli</summary>
 
 Thou wilt hear of defeat of the Pandavas and the Matsyas, the Panchalas and the Kekayas, of Satyaki and Vasudeva, at my hands. Indeed, as rivers, on entering the ocean, are entirely lost in it, so the Pandavas with all their followers, on approaching me, will all be annihilated.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवरु, मत्स्यरु, पांचालरु, केकयरु, सात्यकि मत्तु वासुदेवनु कूड नन्निंद गॆल्लल्पट्टिद्दुदन्नु नीनु केळुवॆयंतॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -657,6 +782,11 @@ Thou wilt hear of defeat of the Pandavas and the Matsyas, the Panchalas and the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नदिगळु सागरवन्नु सेरि हेगॆ संपूर्णवागि नाशवागुववो हागॆ अनुयायिगळॊंदिगॆ अवरु नन्न बळिसारि विनाशगॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरितः सागरं प्राप्य यथा नश्यन्ति सर्वशः।  
@@ -680,6 +810,11 @@ Thou wilt hear of defeat of the Pandavas and the Matsyas, the Panchalas and the 
 <details><summary>Ganguli</summary>
 
 My intelligence is superior, my energy is superior, my prowess is superior, my knowledge is superior, my resources are superior by far to those of the Pandavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न बुद्धियु हॆच्चिनदु, तेजस्सु हॆच्चिनदु मत्तु नन्न वीर्यवू हॆच्चिनदु. विद्यॆयु हॆच्चिनदु, योगवु हॆच्चिनदु. इवॆरडू अवरिगिंत नन्नल्लि विशेषवागिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -713,6 +848,11 @@ My intelligence is superior, my energy is superior, my prowess is superior, my k
 Whatever knowledge of weapons is in the Grandsire, in Drona, and Kripa, and Salya, and Shalya, exist in me as well.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पितामह, द्रोण, कृप, शल्य, मत्तु शल इवरुगळु अस्त्रगळ कुरितु एनन्नु तिळिदिद्दारो अवु नन्नल्लियू इवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहश्च द्रोणश्च कृपः शल्यः शलस्तथा।  
@@ -738,6 +878,11 @@ Whatever knowledge of weapons is in the Grandsire, in Drona, and Kripa, and Saly
 'Having said these words, O Bharata, Duryodhana, that repressor of foes, again asked Sanjaya, in order to ascertain the proceedings of Yudhishthira bent upon war.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! इदन्नु हेळि आ अरिंदमनु युद्धक्कॆ माडिकॊळ्ळबेकाद सिद्धतॆगळ कुरितु इन्नू तिळिदुकॊळ्ळलु संजयनन्नु पुनः प्रश्निसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्ते संजयं भूयः पमेर्यपृच्छत भारतः।  
@@ -747,6 +892,11 @@ Whatever knowledge of weapons is in the Grandsire, in Drona, and Kripa, and Saly
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 शत्रुओंका दमन करनेवाले जनमेजय! दुर्योधनके ऐसा कहनेपर भरतनन्दन धृतराष्ट्रने युद्धकी इच्छा रखनेवाले दुर्योधनके अभिप्रायको समझकर पुनः संजयसे समयोचित प्रश्न किया॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि यानसंधि पर्वदल्लि दुर्योधनवाक्यदल्लि अरवत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

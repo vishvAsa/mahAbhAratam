@@ -14,6 +14,11 @@ title_full = "092 विदुरजीका धृतराष्ट्रप�
 
 विदुरजीका धृतराष्ट्रपुत्रोंकी दुर्भावना बताकर श्रीकृष्णको उनके कौरवसभामें जानेका अनौचित्य बतलाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ऊटवाद नंतर रात्रि विदुरनु कृष्णनिगॆ “बहुसंख्यॆयल्लि सेरिरुव आ दुष्टचेतस शत्रुगळ मध्यॆ नीनु हेगॆ होगुत्तीयॆ?” ऎंदु कौरवर दुष्टतनवन्नू अविश्वासवन्नू वर्णिसिदुदु (1-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "092 विदुरजीका धृतराष्ट्रप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवनु ऊटमाडि चेतरिसिकॊंड नंतर रात्रियल्लि विदुरनु हेळिदनु: “केशव! निन्न ई आगमनवु सरियागि विचारमाडिद्दुदल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -53,6 +63,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याकॆंदरॆ जनार्दन! इवनु अर्थधर्मगळन्नु तिळियदवनु मत्तु दुडुकु स्वभावदवनु. इन्नॊब्बरन्नु हीयाळिसुत्तानॆ आदरॆ तानु मात्र गौरववन्नु बयसुत्तानॆ. वृद्धर मातन्नु मीरि नडॆयुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -81,6 +96,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 The foolish Duryodhana of limited sight, having assembled a huge army regardeth, O slayer of Madhu, that his purposes are already achieved. The foolish son of Dhritarashtra hath arrived at the conclusion that Karna, single-handed, is competent to vanquish his foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! धार्तराष्ट्रनु धर्मशास्त्रगळन्नु तिळियदवनु. दुरात्म. विधिय गतिगॆ सिलुकिदवनु. अळतॆगॆ दॊरकदवनु. श्रेयस्सन्नु बयसुववरिगॆ कॆट्टद्दन्नु माडुववनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मशास्त्रातिगो मूढो दुरात्मा प्रग्रहं गतः।  
@@ -105,6 +125,11 @@ The foolish Duryodhana of limited sight, having assembled a huge army regardeth,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु कामात्म. तुंबा तिळिदुकॊंडिद्देनॆंदु अभिमानपडुत्तानॆ. निजवाद मित्रर शत्रु. ऎल्लरन्नू शंकिसुत्तानॆ. एनन्नू माडुवुदिल्ल. माडिदवरिगॆ अकृतज्ञ. धर्मवन्नु त्यजिसिदवनु. सुळ्ळन्नु प्रीतिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -156,6 +181,11 @@ The foolish Duryodhana of limited sight, having assembled a huge army regardeth,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवु मत्तु इन्नू इतर बहळष्टु दोषगळिंद अवनु कूडिद्दानॆ. नीनु हेळुवुदु अवनिगॆ श्रेयस्करवादुदादरू अवनु दुडुकिनिंद अदन्नु स्वीकरिसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -232,6 +262,11 @@ He will, therefore, never make peace.
 Thou, O Kesava, desirest to establish peace and brotherly feelings between the two parties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! तन्न सेनासमुदायवन्नु नोडि आ बालक पार्थिवनु तानु कृतार्थनादॆनॆंदु तिळिदुकॊंडिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सेनासमुदयं कृत्वा पार्थिवं मधुसूदन।  
@@ -262,6 +297,15 @@ Thou, O Kesava, desirest to establish peace and brotherly feelings between the t
 But know that all the sons of Dhritarashtra have come to the conclusion that they would not give unto the Pandavas what, indeed, the latter have a right to. With those that are so resolved thy words will certainly prove vain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनॊब्बने शत्रुगळन्नु गॆल्ललु समर्थ ऎंदु निश्चयिसिद दुर्बुद्धि धार्तराष्ट्रनु शांतियन्नु बयसुवुदिल्ल.
+
+भीष्म, द्रोण, कृप, कर्ण, द्रोणपुत्र मत्तु जयद्रथर मेलॆ तुंबा नंबिकॆयन्नु इट्टिद्दानॆ. आदुदरिंद अवनु शांतिगॆ मनस्सुमाडुवुदिल्ल.
+
+जनार्दन! पार्थरु भीष्म-द्रोण-कृपरन्नु नोडलू कूड शक्तरल्ल ऎंदु कर्णनॊंदिगॆ धार्तराष्ट्ररु निश्चयिसिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकः कर्णः पराञ्जेतुं समर्थ इति निश्चितम्।  
@@ -283,6 +327,13 @@ But know that all the sons of Dhritarashtra have come to the conclusion that the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+केशव! सौभ्रातृत्ववन्नु बयसि शांतिगॆ प्रयत्निसुत्तिरुव नीनु धार्तराष्ट्ररॆल्लरन्नू चॆन्नागि तिळिदुको.
+
+पांडवरिगॆ यथोचितवादुदन्नु नावु कॊडुवुदिल्ल ऎंदु निर्धरिसिद धार्तराष्ट्ररिगॆ निन्न मातु निरर्थकवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -316,6 +367,11 @@ But know that all the sons of Dhritarashtra have come to the conclusion that the
 Where, O slayer of Madhu, words, good or bad, are of the same effect, no wise man would spend his breath for nothing, like a singer before the deaf.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! ऎल्लि ऒळ्ळॆय मातु मत्तु कॆट्ट मातु समवॆंदु परिगणिसल्पडुत्तदॆयो अल्लि प्राज्ञनु किवुडनिगॆ गायन माडिदंतॆ ऎंदु मातनाडुवुदे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र सूक्तं दुरुक्तं च समं स्यान्मधुसूदन।  
@@ -339,6 +395,11 @@ Where, O slayer of Madhu, words, good or bad, are of the same effect, no wise ma
 <details><summary>Ganguli</summary>
 
 As a Brahmana before a conclave of Chandalas, thy words, O Madhava, would command no respect among those ignorant and wicked wretches that have no reverence for all that deserveth reverence. Foolish, as long as he hath strength, he will never obey thy counsels. Whatever words thou mayest speak to him will be perfectly futile. It doth not seem proper to me, O Krishna, that thou shouldst go into the midst of these wicked-minded wretches seated together.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+माधव! चांडालर मुंदॆ द्विजन मातु हेगो हागॆ युक्तवाद निन्न मातुगळु तिळुवळिकॆयिल्लदिरुववर, मूढर मत्तु मर्यादॆयन्नु नीडदवर मुंदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -366,6 +427,11 @@ As a Brahmana before a conclave of Chandalas, thy words, O Madhava, would comman
 It doth not seem proper to me, O Krishna, that going thither thou shouldst utter words against those wicked-souled, foolish, unrighteous wights, strong in number.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलशालियागिरुव ई मूढनु निन्न मातन्नु नडॆसुवुदिल्ल. नीनु अवनिगॆ एनॆल्ल मातुगळन्नाडुत्तीयो अवु निरर्थक.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽयं बलस्थो मूढश्च न करिष्यति ते वचः।  
@@ -387,6 +453,13 @@ It doth not seem proper to me, O Krishna, that going thither thou shouldst utter
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ ऎल्ल पापचेतनरु सेरिरुववर मध्यॆ नीनु होगुवुदु ननगॆ सरियॆनिसुत्तिल्ल कृष्ण!
+
+बहुसंख्यॆयल्लिरुव आ दुर्बुद्धिगळ, अशिष्टर मत्तु पापचेतसर विरुद्ध अवर मध्यॆये नीनु मातनाडुवुदु ननगॆ सरियॆन्निसुवुदिल्ल, कृष्ण!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -413,6 +486,11 @@ It doth not seem proper to me, O Krishna, that going thither thou shouldst utter
 <details><summary>Ganguli</summary>
 
 In consequence of their having never worshipped the aged, in consequence of their having been blinded by prosperity and pride, and owing to the pride of youth and wrath, they will never accept the good advice thou mayest place before them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृद्धर सेवॆयन्नु माडदे इरुव, संपत्तु मोहगळिंद दर्पितराद, वयस्सिनिंद दर्पितराद, क्रूरराद अवरु निन्न श्रेयस्कर मातुगळन्नु स्वीकरिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -445,6 +523,11 @@ In consequence of their having never worshipped the aged, in consequence of thei
 He hath mustered a strong force, O Madhava, and he hath his suspicions of thyself. He will, therefore, never obey any counsel that thou mayest offer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माधव! अवनु बलवाद सेनॆयन्नु ऒट्टुगूडिसिद्दानॆ. अवनिगॆ निन्न मेलॆ महा शंकॆयिदॆ. आदुदरिंद अवनु निन्न मातिनंतॆ माडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलं बलवदप्यस्य यदि वक्ष्यसि माधव।  
@@ -470,6 +553,11 @@ He hath mustered a strong force, O Madhava, and he hath his suspicions of thysel
 The sons of Dhritarashtra, O Janardana, are inspired with the firm belief that at present Indra himself, at the head of all the celestials, is incapable of defeating them in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! इंदु युद्धदल्लि अमररन्नॊडगूडिद इंद्रनिगू कूड तम्मॊंदिगॆ होराडलु साध्यविल्ल ऎंदु धार्तराष्ट्ररॆल्लरू नंबिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेदमद्य युधा शक्यमिन्द्रेणापि सहामरैः।  
@@ -493,6 +581,11 @@ The sons of Dhritarashtra, O Janardana, are inspired with the firm belief that a
 <details><summary>Ganguli</summary>
 
 Efficacious as thy words always are, they will prove to be of no efficacy with persons impressed with such a conviction and who always follow the impulses of lust and wrath.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंथह गाढनंबिकॆयन्निट्टिरुववन मत्तु कामक्रोधगळंतॆ नडॆदुकॊळ्ळुववन ऎदिरु निन्न मातुगळु समर्थवागिद्दरू असमर्थवागुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -522,6 +615,11 @@ Efficacious as thy words always are, they will prove to be of no efficacy with p
 Staying in the midst of his ranks of elephants and his army consisting of cars and heroic infantry, the foolish and wicked Duryodhana, with all fears dispelled, regardeth the whole earth to have already been subjugated by him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आनॆगळ, रथगळ, अश्वगळ मत्तु सेनॆय मध्यॆ निंतु आ मूढ मंद दुर्योधननु भयवन्नु कळॆदुकॊंडु ईगागले तानु इडी भूमियन्ने गॆद्दुबिट्टिद्देनॆ ऎंदु तिळिदुकॊंडिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मध्ये तिष्ठन् हस्त्यनीकस्य मन्दो  
@@ -549,6 +647,11 @@ Staying in the midst of his ranks of elephants and his army consisting of cars a
 <details><summary>Ganguli</summary>
 
 Indeed, Dhritarashtra's son coveteth extensive empire on the earth without any rivals. Peace, therefore, with him is unattainable. That which he hath in his possession he regardeth as unalterably his.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रन पुत्रनु प्रतिस्पर्धिगळिल्लदे भूमिय महाराज्यवन्नु आळुत्तिद्दानॆ. अवनिंद शांतियु दॊरॆयुवुदु असंभव. तन्नल्लिरुवुदॆल्ल केवल तनगे सेरिद्दुदु ऎंदु तिळिदुकॊंडिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -593,6 +696,11 @@ Alas, the destruction on the earth seems to be at hand for the sake of Duryodhan
 All those kings, O Krishna, are in enmity with thee and have all been deprived of their possessions before this by thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालदिंद पक्ववाद पृथ्विय नाशवु समीपिसुत्तिरुवंतिदॆ. दुर्योधननिगागि पांडवरॊंदिगॆ युद्धमाडलु भूमिय सर्व योधरू राजरू क्षितिपालरू बंदु सेरिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्यस्तेयं पृथिवी कालपक्वा  
@@ -620,6 +728,11 @@ All those kings, O Krishna, are in enmity with thee and have all been deprived o
 <details><summary>Ganguli</summary>
 
 Through fear of thee those heroic monarchs have joined together with Karna and made an alliance with Dhritarashtra's sons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! इवरॆल्लरू निन्न मेलॆ हिंदिनिंदलू वैरवन्नु साधिसिकॊंडु बंदिद्दारॆ. ई राजर सारवन्नू नीनु अपहरिसिद्दीयॆ. निन्न कुरिताद उद्वेगदिंद आ वीररु कर्णन जॊतॆसेरिकॊंडु धार्तराष्ट्ररर पक्षदल्लिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -651,6 +764,11 @@ Through fear of thee those heroic monarchs have joined together with Karna and m
 Reckless of their very lives, all those warriors have united with Duryodhana and are filled with delight at the prospect of fighting the Pandavas. O hero of Dasarha's race, it doth not commend itself to me that thou shouldst enter into their midst. How, O grinder of foes, wilt thou repair into the midst of those numerous enemies of thine, of wicked souls, and seated together? O thou of mighty arms, thou art, indeed, incapable of being vanquished by the very gods, and I know, O slayer of foes, thy manliness and intelligence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तम्मन्नु तावे तॊरॆदु ई ऎल्ल योधरू दुर्योधनन जॊतॆगूडि पांडवरॊंदिगॆ युद्धमाडलु दॊरकिदॆयॆंदु संतोषदिंदिद्दारॆ. नीनु अवर मध्यॆ प्रवेशिसुत्तीयॆ ऎंदरॆ ननगेनो हिडिसुवुदिल्ल वीर दाशार्ह!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्यक्तात्मानः सह दुर्योधनेन  
@@ -680,6 +798,15 @@ Reckless of their very lives, all those warriors have united with Duryodhana and
 <details><summary>Ganguli</summary>
 
 O Madhava, the love I bear to thee is equal to that I bear to the sons of Pandu. I say, therefore, these words to thee from my affection, regard, and friendship for thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुकर्शन! बहुसंख्यॆयल्लि सेरिरुव आ दुष्टचेतस शत्रुगळ मध्यॆ नीनु हेगॆ होगुत्तीयॆ?
+
+महाबाहो! नीनु सर्वथा देवतॆगळिगू गॆल्ललसाध्यनु. शत्रुहन्! निन्न प्रभाव, पौरुष मत्तु बुद्धियन्नु तिळिदुकॊंडिद्देनॆ.
+
+आदरू माधव! निन्नल्लि मत्तु पांडवरल्लि ननगॆ प्रीतियिरुवुदरिंद, प्रेमदिंद, सौहार्दतॆयिंद बहळ गौरवदिंद निनगॆ इदन्नु हेळुत्तिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -720,6 +847,11 @@ What need is there in expressing to thee the delight that has been mine at sight
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘कमलनयन! आपके दर्शनसे आपके प्रति मेरा जो प्रेम उमड़ आया है, उसका आपसे क्या वर्णन किया जाय? आप समस्त देहधारियोंके अन्तर्यामी आत्मा हैं (अतः स्वयं ही सब कुछ देखते और जानते हैं)’॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि श्रीकृष्णविदुरसंवाद ऎन्नुव तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

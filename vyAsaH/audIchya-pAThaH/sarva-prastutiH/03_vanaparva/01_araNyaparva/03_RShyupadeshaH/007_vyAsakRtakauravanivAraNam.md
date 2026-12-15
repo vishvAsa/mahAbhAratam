@@ -20,6 +20,11 @@ title_full = "007 दुर्योधन, दुःशासन, शकुन�
 
 दुर्योधन, दुःशासन, शकुनि और कर्णकी सलाह, पाण्डवोंका वध करनेके लिये उनका वनमें जानेकी तैयारी तथा व्यासजीका आकर उनको रोकना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विदुरनु हिंदिरुगि बंदिद्दानॆ ऎंदु तिळिद दुर्योधननु अवनु पांडवरन्नु हिंदॆ करॆसियानु ऎंदु हॆदरि तन्न मित्ररॊंदिगॆ मंत्रालोचनॆ माडुवुदु (1-14). पांडवरन्नु कॊल्ललु निर्धरिसि दुर्योधन, दुःशासन, कर्ण मत्तु शकुनियरु हॊरडुवष्टरल्लि व्यासन आगमन (15-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "007 दुर्योधन, दुःशासन, शकुन�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Hearing that Vidura had returned, and that the king had consoled him, the evil-minded son of Dhritarashtra began to burn in grief. His understanding clouded by ignorance, he summoned the son of Suvala, and Karna and Dussasana, and addressed them saying, 'The learned Vidura, the minister of the wise Dhritarashtra, hath returned!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “विदुरनु हिंदिरुगि बंदिद्दानॆ मत्तु राजनु अवनन्नु संतविसिद्दानॆ ऎंदु केळिद धृतराष्ट्रात्मज दुर्मति राजनु परितपिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 The friend of the sons of Pandu, he is ever engaged in doing what is beneficial to them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु सौबल, कर्ण मत्तु दुःशासरन्नु करॆयिसि तन्न बुद्धियिंद हुट्टिद कत्तलॆयन्नु प्रवेशिसुत्ता ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सौबलेयमानाय्य कर्णदुःशासनौ तथा।  
@@ -98,6 +113,11 @@ The friend of the sons of Pandu, he is ever engaged in doing what is beneficial 
 <details><summary>Ganguli</summary>
 
 So long as this Vidura doth not succeed in inducing the king to bring them back, do ye all think of what may benefit me! If ever I behold the sons of Pritha return to the city, I shall again be emaciated by renouncing food and drink, even though there be no obstacle in my path! And I shall either take poison or hang myself, either enter the pyre or kill myself with my own weapons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“पांडुपुत्रर हितरतनागिरुव मत्तु अवर बुद्धिवंत मित्रनागिरुव मंत्रि विदुरनु धृतराष्ट्रन सम्मतियंतॆ हिंदिरुगि बंदिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -130,6 +150,11 @@ So long as this Vidura doth not succeed in inducing the king to bring them back,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विदुरनु पांडवरन्नु हिंदॆ करॆयिसलु राजन मनस्सन्नु पुनः बदलायिसदे इरुवंतॆ नन्न हितदल्लि एनादरू सलहॆ माडिरि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +189,11 @@ But I shall never be able to behold the sons of Pandu in prosperity!
 "Sakuni said, 'O king, O lord of the earth, what folly hath taken possession of thee!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थरु ऎंदादरू इल्लिगॆ हिंदिरुगुवुदन्नु नोडिदरॆ नानु पुनः जीवविल्लदवनंतॆ, सारविल्लदवनंतॆ ऒणगि होगुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ पश्याम्यहं पार्थान् प्राप्तानिह कथंचन।  
@@ -192,6 +222,11 @@ But I shall never be able to behold the sons of Pandu in prosperity!
 <details><summary>Ganguli</summary>
 
 The Pandavas have gone to the forest, having given a particular pledge, so that what thou apprehendest can never take place!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु इल्लिगॆ पुनः बंदु अभिवृद्धि हॊंदुत्तारादरॆ, अदन्नु सहिसिकॊळ्ळलारदे नानु विषवन्नु सेविसुत्तेनॆ अथवा नेणु हाकिकॊळ्ळुत्तेनॆ अथवा बॆंकियल्लि बीळुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -224,6 +259,11 @@ The Pandavas have gone to the forest, having given a particular pledge, so that 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शकुनियु हेळिदनु: “विशांपते! राजन्! एकॆ हीगॆ बालिषवागि योचिसुत्तिरुवॆ? ऒप्पंदवन्नु माडिकॊंडु हॊरटु होद अवरु ऎंदू हिंदिरुगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं बालिशमतिं राजन्नास्थितोऽसि विशाम्पते।  
@@ -247,6 +287,11 @@ _शकुनि बोला—_ राजन्! तुम भी क्या
 <details><summary>Ganguli</summary>
 
 O bull of the Bharata race, the Pandavas ever abide by the truth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! पांडवरॆल्लरू सत्यवाक्यदल्लि निंतवरु. तात! निन्न तंदॆय मातन्नु याव कारणक्कू अवरु स्वीकरिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -280,6 +325,11 @@ O bull of the Bharata race, the Pandavas ever abide by the truth.
 They will never, therefore, accept the words of thy father!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा ऒंदु वेळॆ अवरु अवन मातन्नु स्वीकरिसि पुनः पुरक्कॆ मरळिदरॆ अवरु ऒप्पंदवन्नु मुरिदुदक्कागि अवरॊंदिगॆ इन्नॊम्मॆ पणवन्निट्टु जूजाडबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा ते ग्रहीष्यन्ति पुनरेष्यन्ति वा पुरम्।  
@@ -308,6 +358,11 @@ They will never, therefore, accept the words of thy father!
 <details><summary>Ganguli</summary>
 
 If however, accepting the commands of the king, they come back to the capital, violating their vow, even this would be our conduct, viz., assuming, an aspect of neutrality, and in apparent obedience to the will of the monarch, we will closely watch the Pandavas, keeping our counsels!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नावॆल्लरू राजन अनुवर्तिगळंतिद्दु तटस्थरागिरोण मत्तु पांडवरन्नु सुत्तुवरॆदु अवरन्नु कायुत्तिरोण.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -340,6 +395,11 @@ If however, accepting the commands of the king, they come back to the capital, v
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दुःशासननु हेळिदनु: “माव! महाप्राज्ञ! नीनु हेळिद्दुदु सरियागिये इदॆ. निन्न मनस्सिनल्लिरुवुदन्नु नीनु हेळिदागलॆल्ल ननगॆ हितवॆनिसुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतन्महाप्राज्ञ यथा वदसि मातुल।  
@@ -370,6 +430,11 @@ _दुःशासनने कहा—_ महाबुद्धिमान�
 "Dussasana said, 'O uncle of great intelligence, it is even as thou sayest! The words of wisdom thou utterest always recommend themselves to me!'"Karna said, 'O Duryodhana, all of us seek to accomplish thy will and, O king, I see that unanimity at present prevaileth among us! The sons of Pandu, with passions under complete control, will never return without passing away the promised period. If, however, they do return from failing sense, do thou defeat them again at dice.'
 
 "Vaisampayana said, 'Thus addressed by Karna, king Duryodhana with cheerless heart, averted his face from his counsellors. Marking all this, Karna expanding his beautiful eyes, and vehemently gesticulating in anger, haughtily addressed Duryodhana and Dussasana and Suvala's son saying, 'Ye princes, know ye my opinion!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “दुर्योधन! नीनु बयसिद्दुदन्ने नावॆल्लरू बयसुत्तेवॆ. राजन्! नम्मल्लि ऎल्लरल्लियू ऒंदे मतविरुवंतॆ तोरुत्तदॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -422,6 +487,11 @@ _कर्ण बोला—_ दुर्योधन! हम सब लोग
 We are all servants of the king (Duryodhana) waiting upon him with joined palms!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कर्णनु हीगॆ हेळलु राज दुर्योधननु संतोषगॊळ्ळदे तक्षणवे तन्न मुखवन्नु तिरुगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु कर्णेन राजा दुर्योधनस्तदा।  
@@ -448,6 +518,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु नोडिद कर्णनु तन्न शुभकण्णुगळन्नु दॊड्डदु माडि परम कृद्धनागि रोषदिंद तन्नन्नु ताने उद्रेकिसिकॊंडु दुःशासन मत्तु सौबलरिब्बरन्नू उद्देशिसि हेळिदनु: “अहो! नराधिपरे! इदर कुरितु नन्न विचारवेनु ऎन्नुवुदन्नु केळि!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -481,6 +556,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 We should, therefore, do what is agreeable to him!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒट्टिगे नावु शस्त्रगळन्नु तॆगॆदुकॊंडु कवचगळन्नु धरिसि रथगळन्नेरि वनदल्लि तिरुगुत्तिरुव पांडवरन्नु कॊल्ललु होगोण!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -538,6 +618,11 @@ We should, therefore, do what is agreeable to him!
 But we are not always able to seek his welfare with promptness and activity (owing to our dependence on Dhritarashtra)! But let us now, encased in mail and armed with our weapons, mount our cars and go in a body to slay the Pandavas now living in the forest! After the Pandavas have been quieted and after they have gone on the unknown journey, both ourselves and the sons of Dhritarashtra will find peace!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू यारिगू तिळियद मार्गदल्लि होगि शांतराद नंतर धृतराष्ट्र मत्तु नावु प्रतिस्पर्धिगळिल्लदे इरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषु सर्वेषु शान्तेषु गतेष्वविदितां गतिम्।  
@@ -557,6 +642,11 @@ But we are not always able to seek his welfare with promptness and activity (owi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लियवरॆगॆ अवरु दीनरागिरुत्तारो, ऎल्लियवरॆगॆ अवरु दुःखितरागिरुत्तारो, मत्तु ऎल्लियवरॆगॆ अवरु मित्रविहीनरागिरुत्तारो अल्लियवरॆगॆ नावु अवरन्नु हिडितदल्लिट्टुकॊळ्ळबहुदु ऎंदु नन्न अभिप्राय.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -583,6 +673,11 @@ But we are not always able to seek his welfare with promptness and activity (owi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन ई मातुगळन्नु केळि अवनन्नु पुनः पुनः “अदु हौदु!” ऎंदु हेळुत्ता ऎल्लरू आ सूतपुत्रनन्नु गौरविसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा पूजयन्तः पुनः पुनः।  
@@ -602,6 +697,11 @@ But we are not always able to seek his welfare with promptness and activity (owi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि संकृद्धराद अवरॆल्लरू तम्म तम्म रथगळन्नेरि पांडवरन्नु कॊल्लुवुदक्कॆ निर्धरिसि ऒट्टिगॆ हॊरटरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -630,6 +730,11 @@ As long as they are in distress, as long as they are in sorrow, as long as they 
 'Hearing those words of the charioteer's son, they repeatedly applauded him, and at last exclaimed, 'Very well!' And saying this each of them mounted his car, and sanguine of success, they rushed in a body to slay the sons of Pandu. And knowing by his spiritual vision that they had gone out, the master Krishna-Dwaipayana of pure soul came upon them, and commanded them to desist.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु हॊरटिद्दुदन्नु तन्न दिव्य दृष्टियिंद कंडु तिळिद विशुद्धात्म कृष्ण द्वैपायननु अल्लिगॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् प्रस्थितान् परिज्ञाय कृष्णद्वैपायनः प्रभुः।  
@@ -655,6 +760,11 @@ As long as they are in distress, as long as they are in sorrow, as long as they 
 And sending them away, the holy one, worshipped by all the worlds, quickly appeared before the king whose intelligence served the purposes of eye-sight, and who was then seated (at his ease). And the holy one addressed the monarch thus.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोक पूजित आ भगवाननु अवरॆल्लरन्नू तडॆहिडिदु निल्लिसि, अवसर माडि कुळितिद्द प्रज्ञाचक्षुविनल्लिगॆ बंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिषिध्याथ तान्‌ सर्वान् भगवाल्ँलोकपूजितः।  
@@ -664,6 +774,11 @@ And sending them away, the holy one, worshipped by all the worlds, quickly appea
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उन लोकपूजित भगवान् व्यासने उन सबको रोका और सिंहासनपर बैठे हुए प्रज्ञाचक्षु धृतराष्ट्रके पास शीघ्र आकर कहा॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि अरण्यकपर्वदल्लि व्यासागमन ऎन्नुव ऎंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

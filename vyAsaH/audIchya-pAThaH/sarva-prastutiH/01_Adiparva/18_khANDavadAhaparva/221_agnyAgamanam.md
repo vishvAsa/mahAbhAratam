@@ -21,6 +21,11 @@ title_full = "221 युधिष्ठिरके राज्यकी वि
 
 युधिष्ठिरके राज्यकी विशेषता, कृष्ण और अर्जुनका खाण्डववनमें जाना तथा उन दोनोंके पास ब्राह्मणवेशधारी अग्निदेवका आगमन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवर संतोषद दिनगळु (1-13). कृष्ण-धनंजयरु गॆळॆयरॊंदिगॆ जलविहारक्कॆ यमुनॆगॆ होदुदु (14-25). कृष्णार्जुनरु कुळितिरुवल्लि विप्ररूपदल्लि अग्नियु काणिसिकॊंडिदुदु (26-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -41,6 +46,11 @@ title_full = "221 युधिष्ठिरके राज्यकी वि
 (Khandava-daha Parva)
 
 "Vaisampayana said, 'The Pandavas, after they had taken up their abode at Indraprastha at the command of Dhritarashtra and Bhishma began to bring other kings under their sway.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राज धृतराष्ट्र मत्तु शांतनुविन शासनदंतॆ इंद्रप्रस्थदल्लि वासिसुत्तिद्द अवरु अन्य नराधिपरन्नु सदॆबडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -80,6 +90,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 All the subjects (of the kingdom) lived most happily depending upon Yudhishthira the just, like a soul living happily depending upon a body blest with auspicious marks and pious deeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मराजन आश्रयदल्लि सर्व जनरू पुण्यलक्षण कर्मगळिंदॊडगूडिद देहगळॊळगिरुव आत्मगळंतॆ सुखवागि वासिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्रित्य धर्मराजानं सर्वलोकोऽवसत् सुखम्।  
@@ -113,6 +128,11 @@ All the subjects (of the kingdom) lived most happily depending upon Yudhishthira
 <details><summary>Ganguli</summary>
 
 And, O bull in Bharata's race, Yudhishthira paid homage unto virtue, pleasure, and profit, in judicious proportion, as if each were a friend dear unto him as his own self.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभरु धर्म, अर्थ, काम ई मूरु बंधुगळन्नू आत्मसमान बंधुगळॆंदु तिळिदु समवागि बॆळॆसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -150,6 +170,13 @@ And, O bull in Bharata's race, Yudhishthira paid homage unto virtue, pleasure, a
 It seemed as if the three pursuits--virtue, pleasure, and profit--became personified on earth, and amongst them the king shone as a fourth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पार्थिवनु भूमिय मेलॆ सम भागगळल्लि देह तळॆद धर्म, अर्थ, कामगळिगॆ नाल्कनॆयवनंतॆ[^bmr_01_214_214_1] इद्दनु.
+
+[^bmr_01_214_214_1]: पुरुषार्थगळिगॆ नाल्कनॆयदॆंदरॆ मोक्ष.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां समविभक्तानां क्षितौ देहवतामिव।  
@@ -178,6 +205,13 @@ It seemed as if the three pursuits--virtue, pleasure, and profit--became personi
 <details><summary>Ganguli</summary>
 
 The subjects having obtained Yudhishthira as their king, obtained in their monarch one that was devoted to the study of the Vedas, one that was performer of the great sacrifices, and one that was protector of all good people. In consequence of Yudhishthira's influence, the good fortune of all the monarchs of the earth became stationary, and their hearts became devoted to the meditation of the Supreme Spirit, and virtue itself began to grow every way all round. And in the midst of and assisted by his four brothers, the king looked more resplendent (than he would have done if he were alone), like a great sacrifice depending upon and assisted by the four Vedas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई जनाधिपनल्लि वेदगळु ऒब्ब परम विद्यार्थियन्नु, महाध्वरगळु ऒब्ब प्रयोक्तारनन्नु मत्तु वर्णगळु ऒब्ब परम संरक्षकनन्नु पडॆदवु[^bmr_01_214_214_2].
+
+[^bmr_01_214_214_2]: गोरखपुर संपुटदल्लि “अध्येतारं परं वेदान् प्रयोक्तारं महाध्वरे। रक्षितारं शुभांल्लोकान्लेभिरे तं जनाधिपं।।” अर्थात् “आ जनाधिपनल्लि परमात्मन चिंतकनन्नु, महाध्वरगळल्लि वेदगळन्नु बळसुववनन्नु, मत्तु शुभ लोकगळल्लि रक्षिसुवनन्नु पडॆदरु” ऎंदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -211,6 +245,15 @@ The subjects having obtained Yudhishthira as their king, obtained in their monar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई पृथिवीक्षितनल्लि लक्ष्मियु अधिष्ठानवन्नू मतियु परायणवन्नू पडॆदरु[^bmr_01_214_214_3] मत्तु अखिल बंधुगळू धर्मनिरतरागिद्दरु[^bmr_01_214_214_4].
+
+[^bmr_01_214_214_3]: अर्थात् - स्वाभाविकवागि चंचलवागिरुव लक्ष्मि अथवा संपत्तु स्थिरवायितु मत्तु बुद्धियु उत्तम निष्ठापरवायितु.
+
+[^bmr_01_214_214_4]: गोरखपुर संपुटदल्लि “बंधुमानखिलो” ऎन्नुवुदर बदलागि “वर्धमानोऽखिलो” ऎंदिदॆ. अंदरॆ धर्मद संपूर्ण वृद्धियायितु ऎंदर्थ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधिष्ठानवती लक्ष्मीः परायणवती मतिः।  
@@ -235,6 +278,11 @@ The subjects having obtained Yudhishthira as their king, obtained in their monar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वेदगळिंद नडॆयुत्तिरुव महाध्वरवु हेगॆ प्रज्वलित वागिरुत्तदॆयो हागॆ नाल्वरु सहोदरन्नॊडगूडिद राजनु अधिक प्रायुज्यमाननागिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +320,11 @@ The subjects having obtained Yudhishthira as their king, obtained in their monar
 Many learned Brahmanas with Dhananjaya at their head, each like unto Vrihaspati, waited upon the monarch, like the celestials waiting upon the Lord of the creation. From excess of affection, the eyes and hearts of all the people equally took great delight in Yudhishthira who was even as the full moon without a stain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बृहस्पतिसमान अमर प्रमुखरु प्रजापतियन्नु हेगो हागॆ धौम्यादि विप्ररु अवनन्नु सुत्तुवरिदु कुळितिरुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तु धौम्यादयो विप्राः परिवार्योपतस्थिरे।  
@@ -291,6 +344,13 @@ Many learned Brahmanas with Dhananjaya at their head, each like unto Vrihaspati,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मराजनल्लि अति प्रीतराद प्रजॆगळ कण्णु-हृदयगळल्लि पूर्णचंद्र समान संतोषवित्तु[^bmr_01_214_214_5].
+
+[^bmr_01_214_214_5]: ई श्लोकक्कॆ - अमल पूर्णचंद्रनंतॆ आनंदवन्नु नीडुव धर्मराजन प्रीतिपात्रराद प्रजॆगळ कण्णु-हृदयगळल्लियू अदे रीतिय आनंदवु हॊरसूसुत्तित्तु - ऎन्नुव इन्नॊंदु अर्थवन्नू कॊडबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -320,6 +380,11 @@ Many learned Brahmanas with Dhananjaya at their head, each like unto Vrihaspati,
 <details><summary>Ganguli</summary>
 
 The people took delight in him not only because he was their king but also from sincere affection.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवने देव ऎन्नुव भावनॆ मात्रवल्लदे अवनिगॆ अवर मेलिद्द प्रजाभावदिंद, मनस्सिगॆ आनंदवन्नीयुव कर्मगळिंद प्रजॆगळु सुखदिंदिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -357,6 +422,13 @@ The people took delight in him not only because he was their king but also from 
 The king always did what was agreeable to them. The sweet-speeched Yudhishthira of great intelligence never uttered anything that was improper or untrue or unbearable or disagreeable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ चारुभाषि धीमंत पार्थनिंद यावुदे रीतिय अयुक्त, असत्य, सत्यवल्लद मत्तु विप्रिय मातुगळु हॊरबरुत्तिरलिल्ल[^bmr_01_214_214_6].
+
+[^bmr_01_214_214_6]: गोरखपुर संपुटदल्लि ई श्लोकद मॊदलनॆय पादवु ई रीतियिदॆ: न ह्ययुक्तं न चासत्यं नासह्यं न च वाप्रियं। अर्थात् चारुभाषी धीमंत पार्थन मातिनल्लि अयुक्तवादद्दागली (तक्कुदागिरद), असत्यवागली (सुळ्ळागली), असह्यवागली (केळिदवरिगॆ सहिसलसाध्यवाद), मत्तु अप्रियवाद (केळुववरिगॆ इष्टवागदिरद) यावुदू बरुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्ययुक्तं न चासत्यं नासह्यं न च वाप्रियम्।  
@@ -387,6 +459,11 @@ The king always did what was agreeable to them. The sweet-speeched Yudhishthira 
 The best of monarchs of the Bharata race, endued with great energy, passed his days happily for the welfare of all as his own.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न मत्तु सर्वलोक हितकारक कृत्यगळन्नु माडुवल्लि आ सुमहातेजस्वि भरतसत्तमनु आनंद पडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि सर्वस्य लोकस्य हितमात्मन एव च।  
@@ -412,6 +489,11 @@ The best of monarchs of the Bharata race, endued with great energy, passed his d
 His brothers also bringing by their energy other kings under their sway, passed their days in happiness, without a foe to disturb their peace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरु हीगॆ कष्टगळिंद बिडुगडॆ हॊंदि संतोष मत्तु तम्म तेजस्सिनिंद इतर पृथ्विपालरन्नु संतप्तगॊळिसुत्ता वासिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तु मुदिताः सर्वे पाण्डवा विगतज्वराः।  
@@ -435,6 +517,11 @@ His brothers also bringing by their energy other kings under their sway, passed 
 <details><summary>Ganguli</summary>
 
 "After a few days, Vibhatsu, addressing Krishna, said, 'The summer days have set in, O Krishna! Therefore, let us go to the banks of the Yamuna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवु दिनगळ नंतर बीभत्सुवु कृष्णनिगॆ हेळिदनु: “कृष्ण! बेसगॆय दिनगळु नडॆयुत्तिवॆ! यमुनॆय कडॆ होगोण!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -472,6 +559,11 @@ His brothers also bringing by their energy other kings under their sway, passed 
 O slayer of Madhu, sporting there in the company of friends, we will, O Janardana, return in the evening'.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! जनार्दन! नम्म गॆळॆयरॊंदिगॆ अल्लि होगि विहरिसोण! निनगॆ बेकॆंदरॆ सायंकालवे हिंदिरुगोण.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुहृज्जनवृतौ तत्र विहृत्य मधुसूदन।  
@@ -500,6 +592,11 @@ O slayer of Madhu, sporting there in the company of friends, we will, O Janardan
 <details><summary>Ganguli</summary>
 
 Thereupon Vasudeva said, 'O son of Kunti, this is also my wish. Let us, O Partha, sport in the waters as we please, in the company of friends.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “मातॆ कुंतिय मग पार्थ! नानू कूड गॆळॆयरॊंदिगॆ जलदल्लि यथासुखवागि विहरिसलु बयसुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -542,6 +639,11 @@ _वासुदेव बोले—_ कुन्तीनन्दन! म�
 "Vaisampayana continued, 'Then, O Bharata, having consulted thus with each other, Partha and Govinda, with Yudhishthira's leave, set out, surrounded by friends.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! धर्मराजनल्लि विचारिसि अवन अनुज्ञॆयन्नु पडॆदु तम्म सुहृदयरिंदॊडगूडि पार्थ-गोविंदरु हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आमन्त्र्य तौ धर्मराजमनुज्ञाप्य च भारत।  
@@ -569,6 +671,13 @@ _वैशम्पायनजी कहते हैं—_ भारत! य�
 <details><summary>Ganguli</summary>
 
 Reaching a fine spot (on the banks of the Yamuna) suitable for purposes of pleasure, overgrown with numerous tall trees and covered with several high mansions that made the place look like the celestial city and within which had been collected for Krishna and Partha numerous costly and well-flavoured viands and drinks and other articles of enjoyment and floral wreaths and various perfumes, the party entered without delay the inner apartments adorned with many precious gems of pure rays. Entering those apartments, everybody, O Bharata, began to sport, according to his pleasure. The women of the party, all of full rotund hips and deep bosoms and handsome eyes, and gait unsteady with wine began to sport there at the command of Krishna and Partha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अवरॆल्लरू नाना प्रकारद उत्तम वृक्षगळिंद कूडिद्द, अल्लल्लि पुरंदर गृहक्कॆ समान मनॆगळिंद कूडिद्द, वार्ष्णेय पार्थरिगॆ तक्कुदाद बॆलॆबाळुव भक्ष्य, भोज्य, पानीय, रसगळु, मालॆगळन्नु इरिसिद्द, विहारप्रदेशवन्नु सेरि रत्नद हॊळपिन नीरिनिंद तुंबिरुव कॊळगळन्नु प्रवेशिसि मन बंदंतॆ जलक्रीडॆयाडिदरु. [^bmr_01_214_214_7]
+
+[^bmr_01_214_214_7]: गोरखपुर संपुटदल्लि श्लोकद ई पादवु - मालैश्च विविधैर्गंधैर्युक्तं वार्ष्णेयपार्थयोः। - ऎंदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -654,6 +763,13 @@ Reaching a fine spot (on the banks of the Yamuna) suitable for purposes of pleas
 Some amongst the women sported as they liked in the woods, some in the waters, and some within the mansions, as directed by Partha and Govinda.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+[^bmr_01_214_214_8]कॆलवु अंगनॆयरु वनदल्लि, कॆलवरु नीरिनल्लि मत्तु कॆलवरु मनॆगळल्लि हीगॆ कृष्ण-पार्थरिगॆ इष्टवाद कडॆगळल्लि आडिदरु.
+
+[^bmr_01_214_214_8]: गोरखपुर संपुटदल्लि, ई श्लोकद मॊदलु, इन्नॊंदु श्लोकविदॆ. स्ट्रियश्च विपुलशोण्यश्चारुपीनपयोधराः। मदस्खलितगामिन्यश्चीक्रीडुर्वामलोचनाः।। अंदरॆ विपुल शोणिय, पीनपयोधरॆयरु, मदस्खलित गामिनियराद सुंदर वामलोचनॆयरु अल्लि आडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वने काश्चिचज्जले काश्चित् काश्चिद् वेश्मसु चाङ्गनाः।  
@@ -690,6 +806,13 @@ Some amongst the women sported as they liked in the woods, some in the waters, a
 Draupadi and Subhadra, exhilarated with wine, began to give away unto the women so sporting, their costly robes and ornaments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मदोत्कट द्रौपदी-सुभद्रॆयरु अत्यंत बॆलॆ बाळुव वस्त्र-आभरणगळन्नु स्त्रीयरिगॆ नीडिदरु. [^bmr_01_214_214_9]
+
+[^bmr_01_214_214_9]: गोरखपुर संपुटदल्लि ई श्लोकवु ई रीतियिदॆ: प्रायच्छतां महाराज ते तु तस्मिन्मदोत्कटे।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपदी च सुभद्रा च वासांस्याभरणानि च।  
@@ -715,6 +838,11 @@ Draupadi and Subhadra, exhilarated with wine, began to give away unto the women 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु संतोषदिंद कुणिदरु, कॆलवरु जोरागि कूगाडिदरु, कॆलवरु जोरागि नक्करु मत्तु इन्नु कॆलवरु इष्टबंद मदिरवन्नु कुडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -747,6 +875,11 @@ Draupadi and Subhadra, exhilarated with wine, began to give away unto the women 
 And some amongst those women began to dance in joy, and some began to sing; and some amongst them began to laugh and jest, and some to drink excellent wines.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु अळुत्तिद्दरॆ इन्नु कॆलवरु परस्पररल्लि जगळवाडुत्तिद्दरु. मत्तॆ कॆलवरु परस्पररल्लि गुट्टिन पिसुमातुगळन्नाडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुरुधुश्चापरास्तत्र प्रजघ्नुश्च परस्परम् ।  
@@ -766,6 +899,11 @@ And some amongst those women began to dance in joy, and some began to sing; and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ सुसमृद्ध वनवु मनसॆळॆयुव वेणु, वीणा मत्तु मृदंगगळ शब्धदिंद तुंबिकॊंडित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -790,6 +928,11 @@ And some amongst those women began to dance in joy, and some began to sing; and 
 <details><summary>Ganguli</summary>
 
 Some began to obstruct one another's progress and some to fight with one another, and to discourse with one another in private.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! हीगॆ नडॆयुत्तिरलु कुरु-दाशार्हनंदनरिब्बरू समीपद सुमनोहर प्रदेशवॊंदन्नु सेरिदरु. अल्लि होगि महात्म, परपुरंजय कृष्णरु सॊगसाद आसनवॊंदरल्लि कुळितुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -830,6 +973,11 @@ Some began to obstruct one another's progress and some to fight with one another
 Those mansions and the woods, filled with the charming music of flutes and guitars and kettledrums, became the scene of Prosperity personified.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि पार्थ-माधवरु हिंदिन बहळष्टु विक्रांत मत्तु प्रीतिय घटनॆगळन्नु हेळिकॊळ्ळुत्ता संतोष पडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र गत्वा महात्मानौ कृष्णौ परपुरंजयौ।  
@@ -857,6 +1005,11 @@ Those mansions and the woods, filled with the charming music of flutes and guita
 "When such was the state of things there, Arjuna and Vasudeva went to a certain charming spot (in those woods) not far from the place where the others were. O monarch, the high-souled Krishna, and that subjugators of hostile cities, viz., Arjuna, going thither, sat down upon two very costly seats. Vasudeva and Partha amused themselves there with discoursing upon many past achievements of prowess and other topics. Unto Vasudeva and Dhananjaya happily sitting there like the Aswins in heaven, a certain Brahmana came. The Brahmana that came there looked like a tall Sala tree.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति वासुदेव-धनंजयरु स्वर्गदल्लिरुव अश्विनिगळंतॆ संतोषदिंद कुळितुकॊंडिरलु अल्लिगॆ विप्रनोर्वनु आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रोपविष्टौ मुदितौ नाकपृष्ठेऽश्विनाविव ।  
@@ -876,6 +1029,11 @@ Those mansions and the woods, filled with the charming music of flutes and guita
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु बृहत्ताद शालवृक्षदंतॆ ऎत्तरवागिद्दनु. करगिसिद बंगारद प्रभॆयन्नु हॊंदिद्दनु. कित्तळॆ बण्णदवनागिद्दनु. अवन गड्ड कॆंपागित्तु. सम प्रमाणनागि आयतनागिद्दनु. उदयिसुत्तिरुव आदित्यनंतिद्दनु. कप्पु वस्त्रगळन्नु धरिसिद्दु, जटाधरनागिद्दनु. कण्णुगळु पद्मपत्रगळंतिद्दवु. प्रज्वलिसुवंथह हळदि तेजस्सिनिंद कूडिद्दनु. भ्राजिसुत्तिरुव आ द्विजोत्तमनन्नु नोडिद कूडले कृष्णवर्णि अर्जुन-वासुदेवरु ऎद्दु निंतरु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -946,6 +1104,11 @@ Beholding that foremost of Brahmanas blazing with splendour approach towards the
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वे तेजस्वी द्विजश्रेष्ठ जब निकट आ गये, तब अर्जुन और भगवान् श्रीकृष्ण तुरंत ही आसनसे उठकर खड़े हो गये॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि खांडवदाहपर्वदल्लि ब्राह्मणरूपदल्लि अनलन आगमन ऎन्नुव इन्नूरा हदिनाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

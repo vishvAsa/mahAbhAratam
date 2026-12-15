@@ -14,6 +14,11 @@ title_full = "152 दुर्योधन और कर्णकी बात�
 
 दुर्योधन और कर्णकी बातचीत तथा पुनः युद्धका आरम्भ
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुर्योधननुद द्रोणनन्नु निंदिसि कर्णनॊडनॆ मातनाडलु कर्णनु अवनिगॆ द्रोणनन्नु निंदिसबेड; जयद्रथनु वधिसल्पट्टिदुदु दैवदृष्टवु ऎन्नुवुदु (1-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "152 दुर्योधन और कर्णकी बात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “आग राजा दुर्योधननु द्रोणनिंदले प्रचोदितनागि कोपाविष्टनागि युद्धद कुरिते मनस्सु माडिदनु. आग निन्न मग दुर्योधननु कर्णनिगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -60,6 +70,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Thus urged by Drona, king Duryodhana, filled with rage set his heart on battle. And thy son, Duryodhana, then said unto Karna, 'Behold, the diadem-decked son of Pandu, with Krishna alone for helpmate, penetrated into the array formed by the preceptor, an array that the gods themselves could not pierce, and in the very sight of the illustrious Drona struggling in battle and of many other foremost of warriors, slew the ruler of the Sindhus. Behold, O son of Radha, many foremost of kings lying on the earth, slain in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“आचार्यरु रचिसिद देवतॆगळिगू दुर्भेद्य व्यूहवन्नू कूड पांडव किरीटियु कृष्णन सहायदिंद ऒडॆदुदन्नु नोडु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -98,6 +113,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 Partha unaided by any one, in the very sight of the illustrious Drona and myself, vigorously exerting ourselves like a host of inferior animals-slain by a lion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्मराद नीनु मत्तु द्रोणरु युद्धमाडुत्तिरुवाग योधप्रमुखरु नोडुत्तिरुवंतॆये सैंधवनन्नु बीळिसिदुदन्नु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य राधेय पृथ्वीशाः पृथिव्यां प्रवरा युधि ॥ ४ ॥  
@@ -127,6 +147,11 @@ Partha unaided by any one, in the very sight of the illustrious Drona and myself
 <details><summary>Ganguli</summary>
 
 The son of Sakra hath reduced my host to a small remnant of what it was.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राधेय! युद्धदल्लि पृथ्विय प्रमुख राजरु पार्थनॊब्बनिंदले सिंहदिंद इतर मृगगळंतॆ हतरागिरुवुदन्नु नोडु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -159,6 +184,11 @@ The son of Sakra hath reduced my host to a small remnant of what it was.
 <details><summary>Ganguli</summary>
 
 How, indeed, could Phalguna, in spite of the resistance offered by Drona in battle, accomplish his vow by slaying the ruler of the Sindhus? If Drona had not himself willed it, O hero, how could the son of Pandu, in battle, have pierced that impenetrable array, overcoming his struggling preceptor? Truly, Phalguna is exceedingly dear to the illustrious preceptor!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुसूदन! समरदल्लि नाने युद्धमाडुत्तिद्दरू ई शक्रात्मजनु नन्न सेनॆयल्लि स्वल्पवे उळिदुकॊळ्ळुवंतॆ माडिबिट्टिद्दानॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -215,6 +245,11 @@ For this, the latter gave him admittance, without having fought with him.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि द्रोणनु बिट्टुकॊडदे इद्दिद्दरॆ फल्गुननु संयुगदल्लि ऎष्टे प्रयत्निसिद्दरू हेगॆ ताने ई दुर्भेद्य व्यूहवन्नु भेदिसुत्तिद्दनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिच्छतः कथं वीर द्रोणस्य युधि पाण्डवः।  
@@ -238,6 +273,11 @@ For this, the latter gave him admittance, without having fought with him.
 <details><summary>Ganguli</summary>
 
 Behold my misfortune!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म फल्गुननु यावागलू  प्रियनल्लवे? आदुदरिंदले अरिमर्दन! अवनु अवनॊंदिगॆ युद्धमाडदे दारिमाडिकॊट्टनु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -265,6 +305,11 @@ Behold my misfortune!
 Having in the first instance promised protection unto the ruler of the Sindhus, Drona, that scorcher of foes, gave unto the diadem-decked Arjuna admittance into the array! If he had in the beginning granted permission to the ruler of the Sindhus for his return home, without doubt, such an awful carnage would then have never occurred.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परंतप द्रोणनु सैंधवनिगॆ अभयवन्नित्तु किरीटिगॆ द्वारवन्नु तॆरॆदनु. नन्न निर्गुणतॆयन्नु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभयं सिन्धुराजाय दत्त्वा द्रोणः परंतपः।  
@@ -284,6 +329,11 @@ Having in the first instance promised protection unto the ruler of the Sindhus, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ मॊदले मनॆगॆ होगलु सिंधुराजनिगॆ अनुमतियन्नित्तिद्दरॆ समरदल्लि ई जनक्षयवु नडॆयुत्तिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -308,6 +358,11 @@ Having in the first instance promised protection unto the ruler of the Sindhus, 
 <details><summary>Ganguli</summary>
 
 Alas!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ नानु अनार्यनंतॆ रणदल्लि संरुद्ध द्रोणन अभयवन्नु पडॆदु जीवितार्थ जयद्रथनन्नु मनॆगॆ होगदंतॆ तडॆदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -427,6 +482,11 @@ Alas, today my brothers having Chitrasena for their head, have all perished in t
 [^g7_7_151_1_n1]: This is a triplet in the Bengal texts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नावॆल्ल दुरात्मरु नोडुत्तिद्दंतॆये इंदु युद्धदल्लि भीमसेननन्नु ऎदुरिसि चित्रसेनने मॊदलाद नन्न तम्मंदिरु असुनीगिदरु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य मे भ्रातरः क्षीणाश्चित्रसेनादयो रणे।  
@@ -451,6 +511,11 @@ Alas, today my brothers having Chitrasena for their head, have all perished in t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “आचार्यनन्नु निंदिसदिरु. आ द्विजनु परम शक्तियिंद युद्धमाडुत्तिद्दानॆ. युद्धदल्लि पांडवरु अस्त्रविद द्रोणनिंद अजेयरॆंदु तिळि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -582,6 +647,11 @@ I think that which is ordained by Fate never occurs otherwise.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हेगॆ अवनन्नु अतिक्रमिसि श्वेतवाहननु प्रवेशिसिदनो अदु दैवदृष्टवे हॊरतु अन्यथा अदन्नु तिळिदुकॊळ्ळबारदु. बेरॆ एनू अदरल्लिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजय्यान् पाण्डवान् मन्ये द्रोणेनास्त्रविदा मृधे।  
@@ -612,6 +682,11 @@ I think that which is ordained by Fate never occurs otherwise.
 <details><summary>Ganguli</summary>
 
 And since, O Suyodhana, in spite of ourselves fighting to the utmost extent of our powers, the ruler of the Sindhus has been slain in battle, it seems that Fate is all-powerful. With thyself we had all been exerting to the utmost of our might on the field of battle. Fate, however, baffling our exertions, did not smile on us. We have always exerted to injure the Pandavas, relying both on deceit and prowess. Whatever act, O king, a person afflicted by Fate does, is frustrated by Fate, however, much the person himself may strive to achieve it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुयोधन! राजन्! परम शक्तियिंद नावु युद्धमाडुत्तिद्दरू सैंधवनु हतनादनॆंदरॆ अदरल्लि दैववे मेलु ऎन्नुवुदन्नु नॆनपिसिकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -652,6 +727,11 @@ And since, O Suyodhana, in spite of ourselves fighting to the utmost extent of o
 Whatever, indeed, a man endued with perseverance should do, ought to be done fearlessly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रणांगणदल्लि निन्न जॊतॆगे परम यत्नवन्नु माडुत्तिरुव, सततवू मोसदिंद अथवा विक्रमदिंद नडॆदुकॊळ्ळुत्तिरुव नम्म ई पौरुषवन्नु कॊंदु दैववु मेलुगै माडुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परं यत्नं कुर्वतां च त्वया सार्धं रणाजिरे ॥ २४ ॥  
@@ -680,6 +760,11 @@ Whatever, indeed, a man endued with perseverance should do, ought to be done fea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दैवदिंद पीडित पुरुषनु यावुदे कर्मवन्नु माडलु तॊडगिदरू अवन ऒंदॊंदु कॆलसवन्नू दैववु हाळुमाडुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -711,6 +796,11 @@ Whatever, indeed, a man endued with perseverance should do, ought to be done fea
 Success depends on Fate!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु सदा उद्योगशीलनागि कार्यवु सिद्धियागुवुदो इल्लवो ऎंब शंकॆयिल्लदे कर्तव्यवन्नु माडुत्तिरबेकु. अदर सिद्धियु दैवाधीनवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् कर्तव्यं मनुष्येण व्यवसायवता सदा।  
@@ -738,6 +828,13 @@ Success depends on Fate!
 By deceit the sons of Pritha were beguiled as also by the administration of poison, O Bharata! Burnt they were in the palace of lac, vanquished they were at dice. In accordance with the dictates of statecraft, they were exited into the woods. All these, though done by us with care, have been baffled by Fate. Fight with resolution, O king, setting Fate at nought. Between thee and them, both striving to the best of your prowess even Fate may prove auspicious to that party which excels the other.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! पार्थरन्नु नावु विषकॊडुवुदरिंद मत्तु मोसदिंद वंचिसिद्देवॆ. जतुगृहदल्लि सुट्टॆवु मत्तु द्यूतदल्लि सोलिसिदॆवु.
+
+राजनीतियन्नु आश्रयिसि अवरन्नु काननक्कॆ कळुहिसियू आयितु. प्रयत्नपूर्वकवागि माडिद ई ऎल्लवन्नु दैववु मण्णुगूडिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निकृत्या वञ्चिताः पार्था विषयोगैश्च भारत।  
@@ -763,6 +860,11 @@ By deceit the sons of Pritha were beguiled as also by the administration of pois
 <details><summary>Ganguli</summary>
 
 No wise measures have been adopted by the Pandavas with the aid of superior intelligence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मृत्युवन्नु हिंदॆ हाकि प्रयत्नपूर्वकवागि युद्धमाडु. प्रयत्निसुत्तिरुव निन्न मत्तु अवर मार्गदल्लि दैववु होगुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -793,6 +895,11 @@ No wise measures have been adopted by the Pandavas with the aid of superior inte
 <details><summary>Ganguli</summary>
 
 Nor, O hero, do we see, O perpetuator of Kuru's race, that thou hast done anything unwise from want of intelligence!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरूद्वह! अवरु बुद्धिपूर्वकवागि माडिरबहुदाद सुकृतवु नमगॆ एनू काणुवुदिल्ल. हागॆये वीर! बुद्धिहीनतॆयिंद नीनु माडिरुव दुष्कृतगळू काणुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -831,6 +938,11 @@ Nor, O hero, do we see, O perpetuator of Kuru's race, that thou hast done anythi
 It is Fate that decides the result of acts, wise or unwise; Fate, ever intent on its own purposes is awake when all else sleeps.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुकृत-दुष्कृतगळॆल्लवक्कू दैववे प्रमाणवागिरुत्तदॆ. निद्दॆमाडुत्तिरुवागलू जागृतवागिद्दु दैववु अनन्यवागि इदे कॆलसवन्नु माडुत्तिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवं प्रमाणं सर्वस्य सुकृतस्येतरस्य वा।  
@@ -861,6 +973,11 @@ It is Fate that decides the result of acts, wise or unwise; Fate, ever intent on
 Vast was thy host, and thy warriors are many. Even thus the battle began. With their small force, much greater and consisting of men capable of smiting effectually, hath been much reduced.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग निन्नल्लि सैन्यगळू बहळवागिद्दवु. योधरू बहळवागिद्दरु. पांडुपुत्ररद्दु हागिरदिद्दरू युद्धवु नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहूनि तव सैन्यानि योधाश्च बहवस्तव।  
@@ -880,6 +997,11 @@ Vast was thy host, and thy warriors are many. Even thus the battle began. With t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्परागिद्द अवरिंद बहळवागिद्द नावु क्षयहॊंदुत्तिद्देवॆ. नम्म पौरुषवन्नु नाशमाडिद इदु दैवद कॆलसवॆंदु शंकॆयागुत्तिदॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -926,6 +1048,11 @@ I fear, it is the work of Fate, that has frustrated our exertions.' [^g7_7_151_2
 "Sanjaya continued, 'While they were discoursing thus, O king, the Pandava divisions appeared for battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “जनाधिप! हीगॆ अवरु बहळवागि मातनाडिकॊळ्ळुत्तिद्दाग संयुगदल्लि पांडवर सेनॆगळु काणिसिकॊंडवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सम्भाषमाणानां बहु तत् तज्जनाधिप।  
@@ -951,6 +1078,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 Then occurred a fierce battle between thy warriors and theirs, in which cars and elephants encountered one another. All this, however, O king, was due to thy evil policy!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजन्! निन्न दुर्मंत्रदिंदाद, निन्नवर मत्तु परर नडुवॆ रथ-गजगळ सम्मिश्र युद्धवु प्रारंभवायितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रववृते युद्धं व्यतिषक्तरथद्विपम्।  
@@ -960,6 +1092,13 @@ Then occurred a fierce battle between thy warriors and theirs, in which cars and
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! तदनन्तर आपकी कुमन्त्रणाके अनुसार आपके पुत्रोंका शत्रुओंके साथ घोर युद्ध छिड़ गया, जिसमें रथसे रथ और हाथीसे हाथी भिड़ गये थे॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि जयद्रथवध पर्वदल्लि पुनर्युद्धारंभ ऎन्नुव नूराइप्पत्तेळने अध्यायवु.  
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि जयद्रथवध पर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-6/18, उपपर्वगळु-69/100, अध्यायगळु-1104/1995, श्लोकगळु-38703/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

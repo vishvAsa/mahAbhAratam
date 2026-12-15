@@ -14,6 +14,11 @@ title_full = "009 ब्राह्मणोंको देनेकी प्
 
 ब्राह्मणको देनेकी प्रतिज्ञा करके न देने तथा उसके धनका अपहरण करनेसे दोषकी प्राप्तिके विषयमें सियार और वानरके संवादका उल्लेख एवं ब्राह्मणोंको दान देनेकी महिमा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+“ब्राह्मणरिगॆ कॊडुत्तेनॆंदु हेळि कॊडदे इद्दवरिगॆ एनागुत्तदॆ?” ऎंब युधिष्ठिरन प्रश्नॆगॆ भीष्मनु नरि मत्तु कपिय संवादवन्नु उदाहरिसि, अंथवरु अशुभ योनिगळल्लि जन्मताळुत्तारॆ ऎन्नुवुदु (1-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "009 ब्राह्मणोंको देनेकी प्
 <details><summary>Ganguli</summary>
 
 "Yudhisthira said, 'O grandsire, O thou of great splendour, what do those men become who, through stupefaction of intellect, do not make gifts unto Brahmanas after having promised to make those gifts?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! महामते! लोकदल्लि ब्राह्मणरिगॆ कॊडुत्तेनॆंदु हेळि मोहदिंद कॊडदे इद्दरॆ अंथवरिगॆ एनागुत्तदॆ?
+
+धर्मभृतरल्लि श्रेष्ठ! कॊडुत्तेनॆंदु हेळि कॊडदे इरुव दुरात्म नररिगागुवुदर कुरितु तत्त्वतः हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -75,6 +87,11 @@ O thou that art the foremost of all righteous persons, do tell me what the dutie
 "Bhishma said, 'The person that, after having promised, does not give, be it little or much, has the mortification to see his hopes (in every direction) become fruitless like the hopes of a eunuch in respect of progeny.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “स्वल्पवागली अधिकवागली – कॊडुत्तेनॆंदु हेळि कॊडदे इरुववन आशयगळु नपुंसकनिगॆ संतानद आशॆयंतॆ – ऎल्लवू निष्फलवागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो न दद्यात् प्रतिश्रुत्य स्वल्पं वा यदि वा बहु।  
@@ -102,6 +119,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! जो �
 Whatever good acts such a person does between the day of his birth and that of his death, O Bharata, whatever libations he pours on the sacrificial fire, whatever gifts he makes, O chief of Bharata's race, and whatever penances he performs all become fruitless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आ पापियु हुट्टिद रात्रियिंद हिडिदु मरणहॊंदुव रात्रियवरॆगॆ एनॆल्ल माडिरुत्तानो, एनन्नादरू होम-दान-तपस्सुगळन्नु माडिद्दरू – अवॆल्लवू नष्टवागिहोगुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यां रात्रिं जायते जीवो यां रात्रिं च विनश्यति।  
@@ -127,6 +149,11 @@ Whatever good acts such a person does between the day of his birth and that of h
 <details><summary>Ganguli</summary>
 
 They that are conversant with the scriptures declare this as their opinion, arriving at it, O chief of the Bharatas, with the aid of a well-ordered understanding.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदर कुरितु धर्मशास्त्रगळन्नु तिळिद जनरु हेळुत्तारॆ. भरतश्रेष्ठ! इदन्नु परम बुद्धियुक्तनागि केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -159,6 +186,11 @@ They that are conversant with the scriptures declare this as their opinion, arri
 Persons conversant with the scriptures are also of opinion that such a man may be cleansed by giving away a thousand horses with ears of a dark hue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मशास्त्रगळन्नु तिळिद जनरु इदन्नू कूड उदाहरिसुत्तारॆ: श्यामवर्णद किविगळिरुव सहस्र अश्वगळन्नु दानमाडुवुदरिंद मात्र अवनु प्रतिज्ञाभंगद पापदिंद विमुक्तनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि चोदाहरन्तीमं धर्मशास्त्रविदो जनाः।  
@@ -187,6 +219,11 @@ Persons conversant with the scriptures are also of opinion that such a man may b
 <details><summary>Ganguli</summary>
 
 In this connection is cited the old narrative of the discourse between a jackal and an ape.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद नरि मत्तु कपिय संवादवन्नु उदाहरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -225,6 +262,11 @@ In this connection is cited the old narrative of the discourse between a jackal 
 While both were human beings, O scorcher of foes, they were intimate friends. After death one of them became a jackal and the other an ape.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परंतप! हिंदॆ मनुष्यजन्मदल्लि सखरागिद्द इब्बरु इन्नॊंदु जन्मदल्लि नरि मत्तु कपिय योनिगळल्लि जनिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ सखायौ पुरा ह्यास्तां मानुषत्वे परंतप।  
@@ -252,6 +294,13 @@ While both were human beings, O scorcher of foes, they were intimate friends. Af
 Beholding the jackal one day eating an animal carcase in the midst of a crematorium, the ape, remembering his own and his friend's former birth as human beings, addressed him, saying,--Verily, what terrible sin didst thou perpetrate in thy former birth in consequence of which thou art obliged in this birth to feed in a crematorium upon such repulsive fare as the putrid carcase of an animal?--Thus addressed, the jackal replied unto the ape, saying,--Having promised to give unto a Brahmana I did not make him the gift.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग श्मशानमध्यदल्लि शवगळन्नु तिन्नुत्तिद्द नरियन्नु नोडि पूर्वजन्मवन्नु स्मरिसिकॊंडु कपियु हेळितु:
+
+“श्मशानदल्लि ई रीति कॊळॆयुत्तिरुव मृतशरीरगळन्नु तिन्नुत्तिरुव नीनु हिंदिन जन्मदल्लि याव सुदारुण पापकर्मवन्नु माडिद्दॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः परासून् खादन्तं शृगालं वानरोऽब्रवीत्।  
@@ -275,6 +324,13 @@ Beholding the jackal one day eating an animal carcase in the midst of a cremator
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि नरियु कपिगॆ हेळितु: “ब्राह्मणनिगॆ कॊडुत्तेनॆंदु हेळि अदरंतॆ नानु माडलिल्ल.
+
+कपिये! अदन्नु माडिदुदक्कागि नानु ई पापि योनियल्लि जनिसिद्देनॆ. आदुदरिंदले हसिद नानु ई विधद आहारवन्नु तिन्नुत्तिद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -374,6 +430,11 @@ _वानरने कहा—_ मैं सदा ब्राह्मण�
 "The ape said, 'In my former life I used to appropriate the fruits belonging to Brahmanas. Hence have I become an ape. Hence it is clear that one possessed of intelligence and learning should never appropriate what belongs to Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! पुरातन पुण्य कथॆगळन्नु हेळुत्तिद्द ब्राह्मणनिंद नानु इदन्नु केळिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येतद् ब्रुवतो राजन् ब्राह्मणस्य मया श्रुतम्।  
@@ -404,6 +465,11 @@ _भीष्मजी कहते हैं—_ राजन्! यह कथ
 Verily, as one should abstain from this, one should avoid also all disputes with Brahmanas. Having promised, one should certainly make the promised gift unto them.'
 
 "Bhishma continued, 'I heard this, O king, from my preceptor while he was engaged in discoursing upon the subject of Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! पांडव! अल्लदे इदे कथॆयन्नु हिंदॆ कृष्णनु ब्राह्मणनॊब्बनिगॆ हेळुत्तिरुवागलू केळिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -456,6 +522,11 @@ Verily, as one should abstain from this, one should avoid also all disputes with
 I heard this from that righteous person when he recited the old and sacred declaration on this topic. I heard this from Krishna also, O king, while he was engaged in discoursing, O son of Pandu, upon Brahmanas. The property of a Brahmana should never be appropriated. They should always be let alone. Poor, or miserly, or young in years, they should never be disregarded. The Brahmanas have always taught me this. Having promised to make them a gift, the gift should be made. A superior Brahmana should never be disappointed in the matter of his expectations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरू कूड नित्यवू ननगॆ इदन्ने उपदेशिसुत्तिद्दरु. ब्राह्मणरिगॆ कॊडुत्तेनॆंदु हेळि कॊडले बेकु. अवरल्लि आशॆयन्नु हुट्टिसबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेव च मां नित्यं ब्राह्मणाः संदिशन्ति वै।  
@@ -481,6 +552,11 @@ I heard this from that righteous person when he recited the old and sacred decla
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! मॊदले हुट्टिसिद आशॆयिंद ब्राह्मणनु काष्ठगळिंद प्रज्वलितनाद यज्ञेश्वरनंतॆ उद्दीप्तनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणो ह्याशया पूर्वं कृतया पृथिवीपते।  
@@ -504,6 +580,11 @@ I heard this from that righteous person when he recited the old and sacred decla
 <details><summary>Ganguli</summary>
 
 A Brahmana, O king, in whom an expectation has been raised, has, O king, been said to be like a blazing fire. That man upon whom a Brahmana with raised expectations casts his eye, is sure, O monarch, to be consumed even as a heap of straw is capable of being consumed by a blazing fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! मॊदलु अवनल्लि आशॆयन्नु हुट्टिसिदवनन्नु नोडिये अक्षयभुंजियाद अग्नियंतॆ अवनन्नु सुट्टुबिडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -536,6 +617,11 @@ A Brahmana, O king, in whom an expectation has been raised, has, O king, been sa
 When the Brahmana, gratified (with honours and gifts) by the king addresses the king in delightful and affectionate words, he becomes, O Bharata, a source of great benefit to the king, for he continues to live in the kingdom like a physician combating against diverse ills of the body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अदे रीति तुष्टनादवनु ऒळ्ळॆय मातुगळिंद राजनन्नु प्रतिनंदिसुत्तानॆ. अवन राज्यदल्लि चिकित्सकनंतॆ इरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एव हि यदा तुष्टो वचसा प्रतिनन्दति।  
@@ -564,6 +650,11 @@ When the Brahmana, gratified (with honours and gifts) by the king addresses the 
 <details><summary>Ganguli</summary>
 
 Such a Brahmana is sure to maintain by his puissance and good wishes, the sons and grandsons and animals and relatives and ministers and other officers and the city and the provinces of the king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संतुष्ट ब्राह्मणनु दानियन्नू, दानिय पुत्र-पौत्ररन्नू, पशुगळन्नू, बांधवरन्नू, सचिवरन्नू, पुर-ग्राम प्रदेशगळन्नू शांति-क्षेमदिंद पालिसबल्लनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -602,6 +693,11 @@ Such a Brahmana is sure to maintain by his puissance and good wishes, the sons a
 Even such is the energy, so great, of the Brahmana like unto that of the thousand-rayed Surya himself, on the Earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति सहस्रकिरण सवितुविन तेजस्सिनंतॆ ब्राह्मणन परम तेजस्सु भूमियल्लि कंगॊळिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद्धि परमं तेजो ब्राह्मणस्येह दृश्यते।  
@@ -627,6 +723,11 @@ Even such is the energy, so great, of the Brahmana like unto that of the thousan
 There-fore, O Yudhishthira, if one wishes to attain to a respectable or happy order of being in one's next birth, one should, having passed the promise to a Brahmana, certainly keep it by actually making the gift to him. By making gifts to a Brahmana one is sure to attain to the highest heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! भरतसत्तम! आदुदरिंद शुभ जन्मवन्नु पडॆयलु बयसुववनु कॊडुत्तेनॆंदु हेळिदुदन्नु कॊडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् दातव्यमेवेह प्रतिश्रुत्य युधिष्ठिर।  
@@ -646,6 +747,11 @@ There-fore, O Yudhishthira, if one wishes to attain to a respectable or happy or
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनिगॆ नीडिद दानदिंद विशेषवागि अनुत्तम स्वर्गवन्नु निश्चितवागि पडॆयलु शक्यवागुत्तदॆ. दानवे महाक्रियॆयु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -670,6 +776,11 @@ There-fore, O Yudhishthira, if one wishes to attain to a respectable or happy or
 <details><summary>Ganguli</summary>
 
 Verily, the making of gifts is the highest of acts that one can achieve. By the gifts one makes to a Brahmana, the deities and the pitris are supported. Hence one possessed of knowledge should ever make gifts unto the Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीतिय दानदिंदले देवतॆगळु मत्तु पितृगळु जीविसुत्तारॆ. आदुदरिंद ब्राह्मणरिगॆ दानमाडबेकु ऎंदु तिळिदिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -712,6 +823,11 @@ O chief of the Bharatas, the Brahmana is regarded as the highest object unto who
 [^g13_13_9_5_n5]: Santirishta is the rishti or benefits caused by santi. The commentator cites Medini for explaining that 'rishti' is 'kshema'.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! ब्राह्मणने महातीर्थ ऎंदु हेळुत्तारॆ. यावुदे समदल्लियू आगमिसिद ब्राह्मणनु सत्कृतनागदे हिंदिरुगि होगबारदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महद्धि भरतश्रेष्ठ ब्राह्मणस्तीर्थमुच्यते ।  
@@ -721,6 +837,11 @@ O chief of the Bharatas, the Brahmana is regarded as the highest object unto who
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतश्रेष्ठ! ब्राह्मण महान् तीर्थ कहे जाते हैं; अतः वे किसी भी समय घरपर आ जायँ तो बिना सत्कार किये उन्हें नहीं जाने देना चाहिये॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि सृगालवानरसंवाद ऎन्नुव ऒंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

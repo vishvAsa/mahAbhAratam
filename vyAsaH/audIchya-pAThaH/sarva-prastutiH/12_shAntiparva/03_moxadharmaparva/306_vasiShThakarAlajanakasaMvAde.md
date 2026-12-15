@@ -14,6 +14,11 @@ title_full = "306 योग और सांख्यके स्वरूप�
 
 योग और सांख्यके स्वरूपका वर्णन तथा आत्मज्ञानसे मुक्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+योग मत्तु सांख्य स्वरूपगळ वर्णनॆ (1-49).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "306 योग और सांख्यके स्वरूप�
 <details><summary>Ganguli</summary>
 
 '"Janaka said, O holy one, it has been said that the relation between male and female is like that which subsists between the Indestructible and the destructible (or Purusha and Prakriti).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+करालजनकनु हेळिदनु: “ऋषिसत्तम! नीनु क्षरवु अनेक रूपी मत्तु अक्षरवु एकरूपी ऎंदु हेळिदॆ. आदरॆ इवॆरडू तत्त्वगळ कुरितु नीनु नीडिद निदर्शनद कुरितु इन्नू संदिग्धतॆयन्नु काणुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -61,6 +71,11 @@ _जनकने पूछा—_ मुनिश्रेष्ठ! आपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! नन्न मंदबुद्धिय कारणदिंदागि यारन्नु अज्ञानिगळु अनेकनॆंदू ज्ञानिगळु एकनॆंदू काणुत्तारो आ परमात्मननन्नु अरियदवनागिद्देनॆ. नन्न ई हेळिकॆयल्लि स्वल्पवू संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा बुद्धप्रबुद्धाभ्यां बुद्ध्यमानस्य चानघ।  
@@ -86,6 +101,11 @@ _जनकने पूछा—_ मुनिश्रेष्ठ! आपन�
 Without a male, a female can never conceive.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! अक्षर मत्तु क्षरगळन्नु तिळिदुकॊळ्ळलु नीनु अनेक युक्तिगळन्नु हेळिद्दीयॆ. आदरू नन्न बुद्धियु अस्थिरवागिरुवुदरिंद नीनु हेळिदुदॆल्लवू मरॆतुहोगुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षरक्षरयोरुक्तं त्वया यदपि कारणम्।  
@@ -105,6 +125,11 @@ Without a male, a female can never conceive.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद आ नानात्व मत्तु एकत्वरूप दर्शनवन्नु पुनः केळबयसुत्तेनॆ. बुद्ध (ज्ञानि) नु यारु? अप्रतिबुद्ध (ज्ञानहीन) नु यारु? मत्तु बुद्ध्यमान (ज्ञेय) वु यावुदु? इदर कुरितु तत्त्वतः हेळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +154,11 @@ Without a male, a female can never conceive.
 <details><summary>Ganguli</summary>
 
 Without a female a male also can never create form.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन्! नानु विद्या, अविद्या, अक्षर, क्षर, सांख्य मत्तु योगगळ कुरितु प्रत्येक प्रत्येक वागि संपूर्णवागि तिळियबयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -162,6 +192,11 @@ Without a female a male also can never create form.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठनु हेळिदनु: “महाराज! निल्लु! नीनु एनन्नु केळिद्दीयो अदर कुरितु हेळुत्तेनॆ. ईग प्रत्येकवागि योगसंबंधी कृत्यद कुरितु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्त ते सम्प्रवक्ष्यामि यदेतदनुपृच्छसि।  
@@ -183,6 +218,11 @@ _वसिष्ठजीने कहा—_ महाराज! तुम ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+योगिगळिगॆ ध्यानवे परम कर्तव्य मत्तु परम बल. वेदविद जनरु ऎरडु विधद ध्यानगळ कुरितु हेळिद्दारॆ. ऒंदु मनस्सिन एकाग्रतॆ मतु इन्नॊंदु प्राणायाम. प्राणायामदल्लियू ऎरडु प्रकारगळिवॆ: सगुण मत्तु निर्गुण. मनस्सिन संबंधवन्नु सगुणदॊंदिगॆ इट्टुकॊंडु माडुव प्राणायामवु सगुण प्राणायाम. मनस्सन्नु निर्गुणतत्त्वदल्लिरिसि माडुव प्राणायामवु निर्गुण प्राणायाम.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +249,11 @@ _वसिष्ठजीने कहा—_ महाराज! तुम ज�
 <details><summary>Ganguli</summary>
 
 In consequence of their union with each other, and each depending upon the attributes of the other, forms (of living creatures) are seen to flow. This is the case with all orders of being. Through each other's union for purposes of (sexual) congress, and through each depending upon the attributes of the others, forms (of living creatures) flow in menstrual seasons. I shall tell to thee the indications thereof. Hear what the attributes are that belong to the sire and what those are that belong to the mother. Bones, sinews and marrow, O regenerate one, we know, are derived from the sire. Skin, flesh, and blood, we hear are derived from the mother. Even this, O foremost of regenerate persons, is what may be read of in the Vedas and other scriptures. Whatever is read as declared in the Vedas and in other scriptures is regarded as authority. The authority, again, of the Vedas and other scriptures (not inconsistent with the Vedas), is eternal. If Prakriti and Purusha be always united together in this way by each opposing and each depending on the other's attributes, I see, O holy one, that Emancipation cannot exist. Thou, O holy one, art possessed of spiritual vision so that thou seest all things as if they are present before thy eyes. If, therefore, there be any direct evidence of the existence of Emancipation, do thou, speak of it to me. We are desirous of attaining to Emancipation. Indeed, we wish to attain to That which is auspicious, bodiless, not subject to decrepitude, eternal beyond the ken of the senses, and having nothing superior to it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! मलविसर्जनॆ, मूत्रविसर्जनॆ मत्तु भोजन – ई मूरर समयगळल्लि योगाभ्यासवन्नु माडबारदु. उळिद समयदल्लि तत्परनागि योगाभ्यासवन्नु माडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -238,6 +283,13 @@ In consequence of their union with each other, and each depending upon the attri
 '"Vasishtha said, What thou sayest about the indications of the Vedas and the other scriptures (in respect of the matter) is even so. Thou takest those indications in the way in which they should be taken.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनस्सिन मूलक इंद्रियगळन्नु इंद्रिय विषयगळिंद हिंतॆगॆदुकॊंडु मुनियु इप्पत्तॆरडु प्रकारद[^bmr_12_294_294_1] प्रेरणॆगळ मूलक इप्पत्नाल्कु तत्त्वगळन्नू मीरिरुव, यारन्नु मनीषिणरु आत्मस्वरूपवॆंदु हेळुत्तारो आ जररहित जीवात्म, परम पुरुष परमात्मनन्नु प्रचोदिसबेकु.
+
+[^bmr_12_294_294_1]: गडिगॆयल्लि नीरु तुंबिसुवंतॆ पादांगुष्ठदिंद नॆत्तियवरॆगॆ संपूर्ण शरीरदल्लि मूगिन हॊळ्ळॆगळ मूलक वायुवन्नु सॆळॆदु तुंबिसबेकु. नंतर वायुवन्नु ब्रह्मरंध्र (नॆत्ति) दिंद ललाटदल्लि स्थापिसबेकु. ईदु प्राणवायुविन प्रत्याहरद प्रथम स्थानवु. इदे रीति ऒंदाद मेलॆ ऒंदरम्तॆ उसिरन्नु तॆगॆदु निल्लिसुत्ता क्रमशः भ्रू मध्य, कण्णुगळु, मूगिन मूल, नालिगॆय मूल, कंटकूप, हृदय मध्य, नाभिमध्य, मेड्र, उदर, गुद, ऊरुमध्य, जानु, चितिमूल, जंघामध्य, गुल्फ मत्तु पादांगुष्ठ – ई स्थानगळल्लि वायुवन्नु स्थापिसबेकु. ई हदिनॆंटु स्थानगळल्लि माडुव प्रत्याहारगळन्नु हदिनॆंटु प्रकारद प्रेरणॆगळु ऎंदु तिळियबेकु. इदल्लदे ध्यान, धारण, समाअदि मत्तु “सत्त्वपुरुषान्यता ख्याति” अंदरॆ बुद्धि मत्तु पुरुष इवॆरडर भिन्नतॆय बोध – ई नाल्कु प्रेरणॆगळिवॆ. इवॆल्लवू सेरि ऒट्टु इप्पत्तॆरडु प्रकारद प्रेरणॆगळु (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणीन्द्रियार्थेभ्यो निवर्त्य मनसा शुचिः।  
@@ -262,6 +314,13 @@ In consequence of their union with each other, and each depending upon the attri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ प्राणायाम माडुववरु सदा परमात्मनन्नु तिळिदुकॊळ्ळुत्तारॆ ऎंदु नानु केळिद्देनॆ. द्रव्य हीन मनस्सिगे इदु साध्य अन्यथा साध्यविल्ल ऎंब निश्चयविदॆ. [^bmr_12_294_294_2]
+
+[^bmr_12_294_294_2]: व्रतं (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैश्चात्मा सततं ज्ञेय इत्येवमनुशुश्रुम।  
@@ -281,6 +340,11 @@ In consequence of their union with each other, and each depending upon the attri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वसंगगळिंद विमुक्तनागि लघु आहारियागि मत्तु जितेंद्रियनागिद्दुकॊंडु रात्रिय मॊदलने मत्तु हिंदिन प्रहरगळल्लि मनस्सन्नु आत्मनल्लि एकाग्रगॊळिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -307,6 +371,11 @@ In consequence of their union with each other, and each depending upon the attri
 <details><summary>Ganguli</summary>
 
 Thou bearest, however, in thy understanding, only the texts of the Vedas and the other scriptures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मिथिलेश्वर! मनस्सिन मूलक इंद्रियग्रामगळन्नु स्थिरीकरिसि, बुद्धियिंद मनस्सन्नु स्थिरी करिसि कल्लिनंतॆ निश्चलनागबेकु, ऒण कट्टिगॆयंतॆ निष्कंपनागबेकु मत्तु पर्वतदंतॆ निश्चलनागबेकु. अंथवनन्ने विधिविधानज्ञ विद्वांसरु योग युक्तनॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -346,6 +415,11 @@ Thou bearest, however, in thy understanding, only the texts of the Vedas and the
 Thou art not, O monarch, truly conversant with the real meaning of those texts. That person who bears in his understanding merely the texts of the Vedas and the other scriptures without being conversant with the true sense or meaning of those texts, bears them fruitlessly. Indeed, one who holds the contents of a work in memory without comprehending their meaning is said to bear an useless burden. He, however, who is conversant with the true meaning of a treatise, is said to have studied that treatise to purpose.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ समयदल्लि अवनु केळुवुदिल्ल, मूसुवुदिल्ल, स्वादिसुवुदिल्ल, नोडुवुदिल्ल, मुट्टुवुदिल्ल मत्तु अवन मनस्सिनल्लि यावुदे रीतिय संकल्पगळू इरुवुदिल्ल. ऒण कट्टिगॆयंतॆ एनन्नू अनुभविसुवुदिल्ल मत्तु यावुदर अरिवॆयू अवनिगिरुवुदिल्ल. अंतह स्थितियन्नु पडॆदुकॊंडवरन्नु मनीषिणरु योगयुक्तनॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न शृणोति न चाघ्राति न रंस्यति न पश्यति।  
@@ -376,6 +450,11 @@ Thou art not, O monarch, truly conversant with the real meaning of those texts. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ समयदल्लि अवनु गाळियिल्लद प्रदेशदल्लि इट्टिरुव निश्चलभावदिंद प्रज्वलित दीपदंतॆ प्रकाशितगॊळ्ळुत्तानॆ. लिंग शरीरदॊंदिगॆ अवन यावुदे संबंधवू इरुवुदिल्ल. अवनु ऎष्टु निश्चलनागुत्तानॆ अंदरॆ अवन मेलॆ, कॆळगॆ, अथवा मध्यदल्लि ऎल्लियू यावुदे तरहद गतियू उंटागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्वाते हि यथा दीप्यन् दीपस्तद्वत् प्रकाशते।  
@@ -401,6 +480,11 @@ Thou art not, O monarch, truly conversant with the real meaning of those texts. 
 Questioned regarding the meaning of a text, it behoveth one to communicate that meaning which he has comprehended by a careful study.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारन्नु नोडिदरॆ माते बरुवुदिल्लवो अवनन्नु नोडुत्तानॆ. अय्या! नन्नंथवरु हृदयस्थनागिरुव ज्ञेयनन्ने अंतरात्म ऎंदु तिळिदुकॊंडिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदा तमनुपश्येत यस्मिन् दृष्टे न कथ्यते।  
@@ -420,6 +504,11 @@ Questioned regarding the meaning of a text, it behoveth one to communicate that 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ समयदल्लि योगिगॆ अवन आत्मवु हृदयदल्लि हॊगॆयिल्लद अग्नियंतॆ, किरणयुक्त सूर्यनंतॆ मत्तु आकाशदल्लिन मिंचिन प्रकाशदंतॆ काणुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -446,6 +535,11 @@ Questioned regarding the meaning of a text, it behoveth one to communicate that 
 That person of dull intelligence who refuses to expound the meanings of texts in the midst of a conclave of the learned, that person of foolish understanding, never succeeds in expounding the meaning correctly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्मरु, धृतिमंत मनीषिणरु, ब्रह्मनिष्ठावंत ब्राह्मणरे आ अमृतात्मक अयोनियन्नु नोडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये पश्यन्ति महात्मानो धृतिमन्तो मनीषिणः।  
@@ -469,6 +563,13 @@ That person of dull intelligence who refuses to expound the meanings of texts in
 <details><summary>Ganguli</summary>
 
 An ignorant person, going to expound the true meaning of treatises, incurs ridicule.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ ब्रह्मवन्नु अणुविगिंतलू अणु मत्तु महत्तरवादुदक्किंतलू महत्तरवादुदु ऎंदु हेळुत्तारॆ. अदु निश्चयवागियू सर्वभूतगळल्लिद्दरू काणुवुदिल्ल. [^bmr_12_294_294_3]
+
+[^bmr_12_294_294_3]: तत्तत्त्वं (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -500,6 +601,15 @@ An ignorant person, going to expound the true meaning of treatises, incurs ridic
 Even those possessed of a knowledge of the Soul have to incur ridicule on such occasions (if what they go to explain has not been acquired by study).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बुद्धिसंपन्ननु मनोदीपदिंद आ लोककृतनन्नु नोडबहुदु. अय्या! अवनु महा तमस्सिन आचॆयिद्दानॆ मत्तु तमोगुण रहितनागिद्दानॆ.
+
+आदुदरिंद वेदपारग सत्त्वज्ञरु अवनन्नु तमोनुद अर्थात् अज्ञाननाशक ऎन्नुत्तारॆ. अवनु विमल, वितमस्क, निर्लिंग मत्तु अलिंग ऎंदू करॆयल्पट्टिद्दानॆ.
+
+इदे योगिगळ योगवॆंदु तिळि. इदे योगिय लक्षण. हीगॆये योगिगळु अजरवू मत्तु ऎल्लर द्रष्टनू आगिरुव परामात्मनन्नु काणुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बुद्धिद्रव्येण दृश्येत मनोदीपेन लोककृत्।  
@@ -529,6 +639,11 @@ Even those possessed of a knowledge of the Soul have to incur ridicule on such o
 Listen now to me, O monarch, as to how the subject of Emancipation has been explained (by preceptors to disciple from days of old) among highsouled persons conversant with the Sankhya and the Yoga systems of philosophy. That which the Yogin, behold is precisely that which the Sankhyas arrive after to attain. He who sees the Sankhya and the Yoga systems to be one and the same is said to be endued with intelligence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदूवरॆगॆ नानु निनगॆ योगदर्शनद कुरितु हेळिदॆ. ईग परिसंख्यानदर्शन सांख्यज्ञानद कुरितु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योगदर्शनमेतावदुक्तं ते तत्त्वतो मया।  
@@ -554,6 +669,11 @@ Listen now to me, O monarch, as to how the subject of Emancipation has been expl
 Skin, flesh, blood, fat, bile, marrow, and sinews, and these senses (of both knowledge and action), about which thou wert speaking unto me, exist. Objects flow from objects; the senses from the senses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! प्रकृतिवादिगळु मूल प्रकृतियन्नु अव्यक्त ऎंदु हेळुत्तारॆ. अदरिंद उत्पन्नवाद ऎरडने तत्त्ववन्नु महत् ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्यक्तमाहुः प्रकृतिं परां प्रकृतिवादिनः।  
@@ -573,6 +693,11 @@ Skin, flesh, blood, fat, bile, marrow, and sinews, and these senses (of both kno
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महत्तिनिंद उंटाद अहंकारवु मूरनॆयदु ऎंदु केळिद्देवॆ. पंचभूतगळु अहंकारदिंदादवु ऎंदु सांख्यानुदर्शिगळु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -597,6 +722,11 @@ Skin, flesh, blood, fat, bile, marrow, and sinews, and these senses (of both kno
 <details><summary>Ganguli</summary>
 
 From body one obtains a body, as a seed is obtained from seed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई ऎंटु प्रकृतिगळु. इवुगळिंद हदिनारु विकारगळु उत्पन्नवागुत्तवॆ: ऐदु ज्ञानेंद्रियगळु, ऐदु कर्मेंद्रियगळु, ऒंदु मनस्सु मत्तु ऐदु स्थूलभूतगळु. इवुगळल्लि ऐदु तत्त्वगळु मत्तु ऐदु ज्ञानेंद्रियगळन्नु विशेष ऎंदु करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -624,6 +754,11 @@ From body one obtains a body, as a seed is obtained from seed.
 When the Supreme Being is without senses, without seed, without matter, without body, He must be divested of all attributes! and in consequence of His being so, how, indeed, can He have attributes of any kind? Space and other attributes arise from the attributes of Sattwa and Rajas and Tamas, and disappear ultimately in them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू सांख्यपथदल्लिये इरुव सांख्य विधिविधानज्ञ मनीषिणरु ई तत्त्वगळन्ने सांख्यगळु ऎन्नुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावदेव तत्त्वानां सांख्यमाहुर्मनीषिणः ।  
@@ -644,6 +779,15 @@ When the Supreme Being is without senses, without seed, without matter, without 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+याव तत्त्ववु यावुदरिंद उत्पन्नवागुत्तदॆयो अदु अदरल्लिये लीनवू आगुत्तदॆ. अनुलोमक्रमदंतॆ[^bmr_12_294_294_4] आ तत्त्वगळ उत्पत्तियागुत्तदॆ. आदरॆ अवर संहारवु विलोमक्रमदंतॆ[^bmr_12_294_294_5] आगुत्तदॆ. ई ऎल्ल तत्त्वगळू अंतरात्मनिंदले सृष्टिसल्पडुत्तवॆ.
+
+[^bmr_12_294_294_4]: प्रकृतियिंद महत्तत्त्व, महत्तत्त्वदिंद अहंकार, अहंकारदिंद सूक्ष्म भूत मॊदलादवुगळु अनुक्रमवागि सृष्टियागुत्तवॆ (गीता प्रॆस्).
+
+[^bmr_12_294_294_5]: अर्थात् पृथ्वियु जलदल्लि, जलवु तेजस्सिनल्लि, तेजस्सु वायुविनल्लि लीनवागुत्तवॆ. हीगॆ ऎल्ल तत्त्वगळू तम्म तम्म कारणगळल्लि लीनवागुत्तवॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्माद् यदभिजायेत तत् तत्रैव प्रलीयते।  
@@ -663,6 +807,11 @@ When the Supreme Being is without senses, without seed, without matter, without 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+समुद्रद अलॆगळु पुनः अवुगळल्लिये शांतवागुवंतॆ सततवू गुणगळु गुणगळिंद अनुलोम क्रमदल्लि उत्पन्नवागुत्तवॆ मत्तु गुणगळु गुणगळल्लि प्रतिलोमक्रमदल्लि लयगॊळ्ळुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -693,6 +842,11 @@ Thus the attributes arise from Prakriti. Skin, flesh, blood, fat, bile, marrow, 
 As the seasons though unendued with forms, are nevertheless inferred from the appearance of particular fruits and flowers, after the same manner, Prakriti, though formless, is inferred from the attributes of Mahat and the rest that spring from it. In this way from the existence of Chaitanya in the body, the Supreme Soul, divested of all attributes whatever and perfectly stainless, is inferred. Without beginning and destruction, without end, the overseer of all things, and auspicious, that Soul, only in consequence of its identifying itself with the body and other attributes, comes to be taken as invested with attributes. Those persons that are truly conversant with attributes know that only objects endued with attributes can have attributes but that That which transcends all attributes can have none.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! नृपसत्तम! इष्टे प्रकृतिय सृष्टि मत्तु प्रलयद विषयवु. प्रलयदल्लि इवुगळ एकत्ववागुत्तदॆ मत्तु सृष्टिय समयदल्लि इवुगळ बहुत्ववुंटागुत्तदॆ. ज्ञेयचिंतकरु इदन्ने तिळिदुकॊंडिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्गप्रलय एतावान् प्रकृतेर्नृपसत्तम ।  
@@ -720,6 +874,11 @@ As the seasons though unendued with forms, are nevertheless inferred from the ap
 When the Jiva-soul conquers all attributes born of Prakriti and which it assumes under error, only then does it behold the Supreme Soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अव्यक्त प्रकृतिये अधिष्ठाता पुरुषनन्नु सृष्टिकालदल्लि बहुत्वद कडॆ ऎळॆदॊय्युत्तदॆ. इदे पुरुषन एकत्वद निदर्शनवु. प्रकृतियू कूड प्रलयकालदल्लि एकत्ववन्नू सृष्टिकालदल्लि बहुत्ववन्नू पडॆदुकॊळ्ळुत्तदॆ ऎन्नुवुदन्नू तत्त्ववानरु तिळिदुकॊंडिरुत्तारॆ. इदे रीति पुरुषनू कूड प्रलयकालदल्लि एकत्ववन्नु हॊंदिरुत्तानॆ. आदरॆ सृष्टिकालदल्लि प्रकृतिय प्रेरकनागुव कारणदिंद अवनल्लि बहुत्वद आरोपवुंटागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकत्वं च बहुत्वं च प्रकृतेरर्थतत्त्ववान्।  
@@ -745,6 +904,11 @@ When the Jiva-soul conquers all attributes born of Prakriti and which it assumes
 Only the highest Rishis conversant with the Sankhya and the Yoga systems know that Supreme Soul which Sankhya and Yogins and believers in all other systems say is beyond the Understanding, which is regarded as Knower and endued with the highest wisdom in consequence of its casting off all consciousness of identification with Prakriti, which transcends the attribute of Ignorance or Error, which is Unmanifest, which is beyond all attributes, which is called the Supreme, which is dissociated from all attributes, which ordains all things, which is Eternal and Immutable, which overrules Prakriti and all the attributes born of Prakriti, and which, transcending the four and twenty topics of enquiry, forms the twenty-fifth. When men of knowledge, who stand in fear of birth, of the several conditions of living consciousness, and of death, succeed in knowing the Unmanifest, they succeed in understanding the Supreme Soul at the same time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परमात्मने प्रसवात्मिका प्रकृतियन्नु नाना रूपगळल्लि परिवर्तनगॊळिसुत्तानॆ. प्रकृति मत्तु अदर विकारगळन्नु क्षेत्र ऎंदु हेळुत्तारॆ. इप्पत्नाल्कु तत्त्वगळिगिंतलू भिन्नवाद इप्पत्तैदनॆयदु महान् आत्मवु. अदु क्षेत्रदल्लि अधिष्ठानन रूपदल्लि वासिसिकॊंडिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुधाऽऽत्मा प्रकुर्वीत प्रकृतिं प्रसवात्मिकाम्।  
@@ -765,6 +929,11 @@ Only the highest Rishis conversant with the Sankhya and the Yoga systems know th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! आदुदरिंदले यतिसत्तमरु अदन्नु अधिष्ठात ऎंदु करॆयुत्तारॆ. क्षेत्रगळ अधिष्ठाननागिरुव कारणदिंद अवनु अधिष्ठातनॆनिसिकॊळ्ळुत्तानॆ ऎंदु नावु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधिष्ठातेति राजेन्द्र प्रोच्यते यतिसत्तमैः।  
@@ -784,6 +953,11 @@ Only the highest Rishis conversant with the Sankhya and the Yoga systems know th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदु क्षेत्रवाद अव्यक्त प्रकृतियन्नु तिळिदुकॊंडिरुवुदरिंद अदन्नु क्षेत्रज्ञ ऎंदु हेळुत्तारॆ. अव्यक्त प्राकृतिक शरीरवॆंब पुरदल्लि शयनमाडुवुदरिंद अवनन्नु पुरुष ऎंदू करॆयुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -818,6 +992,11 @@ An intelligent man regards the unity of Jiva-soul with the Supreme Soul as consi
 When one begins to study and understands properly the five and twenty topics of enquiry, one then comprehends that the Oneness of the Soul is consistent with the scriptures and its multiplicity is what is opposed to them. These are the several indications of what is included in the tale of topics or principles created and what transcends that tale. The wise have said that the tale of topics numbers only five and twenty. That which transcends the topics is beyond that number and forms the twenty-sixth. The study or comprehension of created things (numbered five and twenty) according to their aggregates (of five) is the study and comprehension of topics. Transcending these is That which is eternal.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वास्तववागि क्षेत्रवु अन्य मत्तु क्षेत्रज्ञनु अन्य ऎंदु हेळुत्तारॆ. क्षेत्रवन्नु अव्यक्त ऎंदु हेळुत्तारॆ मत्तु क्षेत्रज्ञनु इप्पत्तैदनॆयदु ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यदेव च क्षेत्रं स्यादन्यः क्षेत्रज्ञ उच्यते।  
@@ -844,6 +1023,11 @@ When one begins to study and understands properly the five and twenty topics of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ज्ञानवु अन्य मत्तु ज्ञेयनु अदक्किंतलू भिन्नवादुदु ऎंदु हेळुत्तारॆ. ज्ञानवन्नु अव्यक्त प्रकृतियॆंदू ज्ञेयनु इप्पत्तैदनॆयदॆंदू हेळिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यदेव च ज्ञानं स्यादन्यज्ज्ञेयं तदुच्यते।  
@@ -866,6 +1050,11 @@ When one begins to study and understands properly the five and twenty topics of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अव्यक्तवन्नु क्षेत्र ऎंदु हेळिद्दारॆ. अदक्के सत्त्व (बुद्धि) मत्तु शासक ऎन्नुव संज्ञॆगळन्नू कॊट्टिद्दारॆ. आदरॆ इप्पत्तैदनॆयदु तत्त्ववल्लद्दु मत्तु ईश्वररहितवागि भिन्नवागिरुवुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्यक्तं क्षेत्रमित्युक्तं तथा सत्त्वं तथेश्वरः।  
@@ -885,6 +1074,11 @@ When one begins to study and understands properly the five and twenty topics of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदे सांख्यदर्शनद परिसंख्यानदर्शन. इदु तत्त्वगळ गणनॆयन्नु माडुत्तदॆ मत्तु प्रकृतियन्ने जगत्तिन कारणवॆंदु हेळुत्तदॆ. आदुदरिंद ई दर्शनद हॆसरु सांख्यदर्शनवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -906,6 +1100,11 @@ When one begins to study and understands properly the five and twenty topics of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सांख्यज्ञरु प्रकृतिसहित इप्पत्नाल्कु तत्त्वगळन्नु ऎणिसि परम पुरुषनन्नु जड तत्त्वगळिगिंत भिन्नवाद इप्पत्तैदनॆयदु ऎंदु निश्चयिसिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्त्वानि च चतुर्विंशत् परिसंख्याय तत्त्वतः।  
@@ -925,6 +1124,13 @@ When one begins to study and understands properly the five and twenty topics of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई इप्पत्तैदनॆयदन्नु अप्रबुद्धात्मा मत्तु बुध्यमान ऎंदु हेळिद्दारॆ. यावाग अदु तन्नन्नु तानु अरितुकॊळ्ळुत्तदॆयो आग अदु केवलवागुत्तदॆ. [^bmr_12_294_294_6]
+
+[^bmr_12_294_294_6]: पंचविंशोऽप्रकृत्यात्मा (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -946,6 +1152,11 @@ When one begins to study and understands properly the five and twenty topics of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नानु सम्यग्दर्शनवन्नु यथावत्तागि हेळिद्देनॆ. यारु इदन्नु ई प्रकारवागि तिळिदुकॊळ्ळुत्तारो अवरु साम्यतॆयन्नु पडॆदुकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्यग्दर्शनमेतावद् भाषितं तव तत्त्वतः।  
@@ -965,6 +1176,11 @@ When one begins to study and understands properly the five and twenty topics of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रकृति-पुरुषर प्रत्यक्ष दर्शनवे सम्यग्दर्शनवु. ई गुणमय तत्त्वगळिगिंतलू भिन्न परम पुरुष परमात्मनु निर्गुणनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -992,6 +1208,11 @@ When one begins to study and understands properly the five and twenty topics of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई दर्शनद प्रकार ज्ञानवन्नु पडॆदुकॊंडवरु ई संसारदल्लि पुनारावृत्तियन्नु हॊंदुवुदिल्ल. एकॆंदरॆ अवरु अविनाशी ब्रह्मभाववन्नु हॊंदुत्तारॆ मत्तु अवनल्लिये अवरु सेरिकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वेवं वर्तमानानामावृत्तिर्विद्यते पुनः।  
@@ -1012,6 +1233,11 @@ When one begins to study and understands properly the five and twenty topics of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! यार बुद्धियु बहुत्ववन्नु काणुत्तदॆयो अवरिगॆ सम्यक् ज्ञानवु प्राप्तवागुवुदिल्ल. इंथवरु पुनः पुनः शरीरधारणॆ माडबेकागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्येरन्नैकमतयो न सम्यक् तेषु दर्शनम्।  
@@ -1031,6 +1257,11 @@ When one begins to study and understands properly the five and twenty topics of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारु ई ऎल्ल प्रपंचवन्नू तिळिदिरुत्तारो आदरॆ इदक्किंतलू भिन्नवाद परमात्म तत्त्ववन्नु तिळिदिरुवुदिल्लवो अवरु निश्चयवागियू शरीरधारिगळागुत्तारॆ मत्तु काम-क्रोधादि दोषगळ वशवर्तिगळागिये उळियुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1058,6 +1289,11 @@ When one begins to study and understands properly the five and twenty topics of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अव्यक्तक्कॆ “सर्व” ऎंब हॆसरिदॆ मत्तु सर्वक्किंतलू भिन्नवाद इप्पत्तैदनॆय परमात्मनन्नु “असर्व” ऎंदु हेळिद्दारॆ. अवनन्नु यारु ई रीति तिळिदिरुत्तारो अवरिगॆ पुनः पुनः बंदु-होगुव भयविरुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वमव्यक्तमित्युक्तमसर्वः पञ्चविंशकः ।  
@@ -1067,6 +1303,11 @@ When one begins to study and understands properly the five and twenty topics of 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘सर्व’ नाम है अव्यक्त प्रकृतिका और उससे भिन्न पचीसवें तत्त्व परमात्माको असर्व कहा गया है। जो उन्हें इस प्रकार जानते हैं, उन्हें आवागमनका भय नहीं होता है॥५०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि वसिष्ठकरालजनकसंवाद ऎन्नुव इन्नूरातॊंभत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "177 पाण्डवोंका गन्धमादनसे 
 
 पाण्डवोंका गन्धमादनसे बदरिकाश्रम, सुबाहुनगर और विशाखयूप वनमें होते हुए सरस्वती-तटवर्ती द्वैतवनमें प्रवेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वृषपर्व मत्तु सुबाहुगळ राज्यगळन्नु भेटिमाडि यमुनाद्रिगॆ बंदुदु (1-20). हन्नॆरडनॆय वर्ष पुनः द्वैतवनक्कॆ बंदुदु (21-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -30,6 +35,11 @@ title_full = "177 पाण्डवोंका गन्धमादनसे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “झरिगळिंद कूडिद्द, दिग्गजगळिंद, किन्नररिंद मत्तु पक्षिगळिंद कूडिद्द, सुखनिवासवागिद्द आ उत्तम पर्वतवन्नु बिट्टुबरुवाग भरतर्षभरु संतसगॊळ्ळलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -72,6 +82,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Vaisampayana said, "When they had left their happy home in the beautiful mountain abounding in cascades, and having birds, and the elephants of the eight quarters, and the supernatural attendants of Kuvera (as dwellers thereof), all happiness forsook those foremost of men of Bharata's race. But afterwards on beholding Kuvera's favourite mountain, Kailasa, appearing like clouds, the delight of those pre-eminent heroes of the race of Bharata, became very great.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ मरुक्षणदल्लिये कुबेरनिगॆ बहुप्रियवागिद्द कप्पाद मोडगळिंद प्रकाशमानवागि काणुत्तिद्द कैलासपर्वतवन्नु कंडॊडनॆये अवर मनस्सु आह्लादितवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु तेषां पुनरेव हर्षः  
@@ -104,6 +119,13 @@ Vaisampayana said, "When they had left their happy home in the beautiful mountai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ वीररु पर्वतद दारिगळन्नू, भारी कणिवॆगळन्नू, गुड्डगळ राशियन्नू, गिरिगळ नडुविन सेतुवॆगळन्नू, बहळष्टु प्रपातगळन्नू, मत्तु अल्लल्लि तग्गिन प्रदेशगळन्नू नोडिदरु.
+
+हागॆये आ नरव्याघ्ररु धनुस्सु खड्गगळन्नु धरिसि अति विश्वासदिंद इतर महावनगळन्नू, मृगगळन्नू, आनॆगळन्नू नोडुत्ता मुंदुवरॆदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -143,6 +165,11 @@ Vaisampayana said, "When they had left their happy home in the beautiful mountai
 <details><summary>Ganguli</summary>
 
 And those foremost of heroic men, equipped with scimitars and bows, proceeded contentedly, beholding elevations and defiles, and dens of lions and craggy causeways and innumerable water-falls and lowlands, in different places, as also other great forests inhabited by countless deer and birds and elephants. And they came upon beautiful woodlands and rivers and lakes and caves and mountain caverns; and these frequently by day and night became the dwelling place of those great men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ नरर्षभरु रात्रिय नंतर रात्रिगळल्लि वनगळल्लि, रम्य सरोवर-नदी दडगळल्लि, गिरिगळल्लि, गिरिकंदरगळल्लि शिबिरगळन्नु निर्मिसि वासिसुत्ता मुंदुवरॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -185,6 +212,11 @@ And those foremost of heroic men, equipped with scimitars and bows, proceeded co
 And having dwelt in all sorts of inaccessible places and crossing Kailasa of inconceivable grandeur, they reached the excellent and surpassingly beautiful hermitage of Vrishaparba.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हलवु रात्रिगळन्नु गिरिदुर्गगळल्लि कळॆयुत्ता अचिंत्य रूपि कैलासवन्नु दाटि अवरु सुंदरवो मनोरमवू आगिद्द वृषपर्वणन आश्रमवन्नु तलुपिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते दुर्गवासं बहुधा निरुष्य  
@@ -214,6 +246,11 @@ And having dwelt in all sorts of inaccessible places and crossing Kailasa of inc
 And meeting king Vrishaparba and received by him being they became free from depression and then they accurately narrated in detail to Vrishaparba the story of their sojourn in the mountains.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज वृषपर्वनन्नु भेटिमाडि, अवनिंद सत्कारगॊंडु आयासवन्नु कळॆदुकॊंडु अवरु वृषपर्वनिगॆ विस्तारवागि मत्तु यथावत्तागि अवर मंगळ प्रवासद कुरितु हेळिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समेत्य राज्ञा वृषपर्वणा ते  
@@ -241,6 +278,11 @@ And meeting king Vrishaparba and received by him being they became free from dep
 <details><summary>Ganguli</summary>
 
 And having pleasantly passed one night in his sacred abode frequented by gods and Maharshis, those great warriors proceeded smoothly towards the jujube tree called Visala and took up their quarters there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देव-महर्षिगळु अरसुव अवन आ पुण्याश्रमदल्लि ऒंदु रात्रियन्नु सुखवागि कळॆदु आ वीररु विशाल बदरियल्लि पुनः वास्तव्यवन्नु माडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -278,6 +320,11 @@ And having pleasantly passed one night in his sacred abode frequented by gods an
 Then all those magnanimous men having reached the place of Narayana, continued to live there, bereft of all sorrow, at beholding Kuvera's favourite lake, frequented by gods and Siddhas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ महानुभाव नरव्याघ्ररु नारायणस्थानक्कॆ होगि अल्लि कुबेरनिगॆ इष्टवाद शोकवन्नु नाशपडिसबल्ल, सुररु मत्तु सिद्धरु बयसुव सरोवरवन्नु नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊषुस्ततस्तत्र महानुभावा  
@@ -310,6 +357,11 @@ Then all those magnanimous men having reached the place of Narayana, continued t
 <details><summary>Ganguli</summary>
 
 And viewing that lake, those foremost of men, the sons of Pandu traversed that place, renouncing all grief even as immaculate Brahmana rishis (do) on attaining a habitation in the Nandana gardens.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ सरोवरवन्नु नोडि नरप्रवीर पांडुसुतरॆल्लरू नंदनवनवन्नु सेरिद द्विजर्षिगळु हेगॆ वीतभयरागुत्तारो हागॆ विशोकरागि रमिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -346,6 +398,11 @@ And viewing that lake, those foremost of men, the sons of Pandu traversed that p
 Then all those warriors having in due course happily lived at Badari for one month, proceeded towards the realm of Suvahu, king of the Kiratas, by following the same track by which they had come.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बदरियल्लि अवरु ऒंदु तिंगळु सुखदिंद कळॆदरु. नंतर आ वीररु किरातराज सुबाहुविन राज्यवन्नु क्रमेणवागि हिंदॆ बंदिद्द दारियन्ने अनुसरिसि बंदु सेरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः क्रमेणोपययुर्नृवीरा  
@@ -373,6 +430,11 @@ Then all those warriors having in due course happily lived at Badari for one mon
 <details><summary>Ganguli</summary>
 
 And crossing the difficult Himalayan regions, and the countries of China, Tukhara, Darada and all the climes of Kulinda, rich in heaps of jewels, those warlike men reached the capital of Suvahu. And hearing that those sons and grandsons of kings had all reached his kingdom, Suvahu, elated with joy, advanced (to meet them).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ वीररु रत्नभरित चीन, तुखार, दरद, दार्व मत्तु कुणिंद देशगळन्नु दाटि, हिमालयद दुर्गद मूलक सुबाहुविन पुरवन्नु तलुपिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -410,6 +472,11 @@ And crossing the difficult Himalayan regions, and the countries of China, Tukhar
 Then the best of the Kurus welcomed him also.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ राजपुत्ररू पौत्ररू तन्न राज्यक्कॆ आगमिसिद्दारॆंदु केळिद राज सुबाहुवु संतोषदिंद हॊरबंदु स्वागतिसिदनु मत्तु कुरुवृषभरु अवनन्नु अभिनंदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा च तान् पार्थिवपुत्रपौत्रान्  
@@ -437,6 +504,11 @@ Then the best of the Kurus welcomed him also.
 <details><summary>Ganguli</summary>
 
 And meeting king Suvahu, and being joined by all their charioteers with Visoka at their head and by their attendants, Indrasena and others, and also by the superintendents and servants of the kitchen, they stayed there comfortably for one night.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु राज सुबाहुवन्नु, मत्तु विशोकन नायकत्वदल्लिद्द ऎल्ल सूतरन्नू, इंद्रसेननॊंदिगॆ परिचारकरन्नू, अडुगॆ भट्टरन्नू मत्तु अवर मेल्विचारकरन्नू भेटिमाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -479,6 +551,11 @@ And meeting king Suvahu, and being joined by all their charioteers with Visoka a
 Then taking all the chariots and chariot-men and dismissing Ghatotkacha together with his followers, they next repaired to the monarch of mountains in the vicinity of the Yamuna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु अल्लि ऒंदु रात्रियन्नु सुखदिंद कळॆदरु. घटोत्कच मत्तु अवन अनुचररन्नु कळुहिसि ऎल्ल रथगळिगू सूतरन्नु कूडिसिकॊंडु यमुनाद्रिय कडॆ हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखोषितास्तत्र त एकरात्रं  
@@ -511,6 +588,11 @@ Then taking all the chariots and chariot-men and dismissing Ghatotkacha together
 <details><summary>Ganguli</summary>
 
 In the midst of the mountain abounding in waterfalls and having grey and orange-coloured slopes and summits covered with a sheet of snow, those warlike men having then found the great forest of Visakhayupa like unto the forest of Chitraratha and inhabited by wild boars and various kinds of deer and birds, made it their home.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हरियुत्तिरुव झरिगळ मत्तु कॆंपु मत्तु बिळिबण्णगळ, उत्तरीयदंतॆ हिमदिंद आच्छादितवाद आ गिरियमेलॆ विशालवॆंब यूपवन्नु तलुपि अल्लि पुरुष प्रवीररु निवासस्थानवन्नु रचिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -553,6 +635,11 @@ In the midst of the mountain abounding in waterfalls and having grey and orange-
 Addicted to hunting as their chief occupation, the sons of Pritha peacefully dwelt in that forest for one year.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चैत्ररथन वनदंतिरुव आ महावनदल्लि हंदि मत्तु नाना मृगपक्षिगळ संकुलवित्तु. अवरु एनू आतंकविल्लदॆ मृगगळन्नु बेटॆयाडुत्तिद्दरु. हीगॆ आ वनदल्लि ऒंदु वर्षवन्नु कळॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वराहनानामृगपक्षिजुष्टं  
@@ -580,6 +667,11 @@ Addicted to hunting as their chief occupation, the sons of Pritha peacefully dwe
 <details><summary>Ganguli</summary>
 
 There in a cavern of the mountain, Vrikodara, with a heart afflicted with distraction and grief, came across a snake of huge strength distressed with hunger and looking fierce like death itself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिये वृकोदरनु पर्वत कंदरदल्लि हसिविनिंद बळलिद्द, अतिबलशालि, मृत्युविनंतॆ उग्रवागि तोरुत्तिद्द, अंतरात्मवु विषाद मत्तु मोहगळिंद व्यतिथवागिद्द  सर्पवन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -614,6 +706,11 @@ There in a cavern of the mountain, Vrikodara, with a heart afflicted with distra
 <details><summary>Ganguli</summary>
 
 At this crisis Yudhishthira, the best of pious men, became the protector of Vrikodara and he, of infinite puissance, extricated Bhima whose whole body had been fast gripped by the snake with its folds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिद्द ऒंदु द्वीपदल्लि धर्मभृतरल्लि वरिष्ठ, अनंत तेजस्वि युधिष्ठिरनु देहद ऎल्ल अंगांगगळू हिडिदवन हिडितक्कॆ सिक्काग अवनन्नु बिडुगडॆ माडिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -656,6 +753,13 @@ And the twelfth year of their sojourn in forests having arrived, those scions of
 Then seeing them enter Dwaitabana, the dwellers of that place engaged in asceticism, religious ordinances, and self-restraining exercises and in deep and devout meditation and subsisting on things ground with stone (for want of teeth) having procured grass-mats and water-vessels, advanced to meet them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु अल्लि हन्नॆरडनॆय वर्षवु उरुळि बरलु वनदल्लि विहरिसुत्ता कळॆदरु. अनंतर तपस्सु मत्तु श्रीयिंद बॆळगुत्ता चैत्ररथन वनदंतिद्द आ वनवन्नु बिट्टरु.
+
+सदा धनुर्वेदवन्ने अति प्रधानवागिट्टुकॊंडिद्द अवरु अनंतर मरुभूमिय पक्कक्कॆ होगि, अल्लिंद सरस्वती तीरक्कॆ बंदु अल्लि द्वैतवनदल्लिद्द सरोवरद बळि बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते द्वादशं वर्षमुपोपयातं  
@@ -683,6 +787,11 @@ Then seeing them enter Dwaitabana, the dwellers of that place engaged in ascetic
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्वैतवनक्कॆ अवर बरवन्नु कंडु अल्लिरुव तपस्सु, दम, आचार मत्तु समाधियुक्त निवासिगळु हुल्लु, नीरु, पात्र, आहार, मत्तु ऒरलुगळॊंदिगॆ आगमिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -722,6 +831,13 @@ Then seeing them enter Dwaitabana, the dwellers of that place engaged in ascetic
 The holy fig, the rudaraksha, the rohitaka, the cane and the jujube, the catechu, the sirisha, the bel and the inguda and the karira and pilu and sami trees grew on the banks of the Saraswati. Wandering about with contentment in (the vicinity of) the Saraswati which was, as it were, the home of the celestials, and the favourite (resort) of Yakshas and Gandharvas and Maharshis, those sons of kings lived there in happiness."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अत्तिय मरगळु, रुद्राक्षद मरगळु, रोहीतकगळु, बिदिरु, बदरि, खदिर, शिरीष, बिल्व, इंगुद, पीलू, शमीकरी मॊदराद वृक्षगळु सरस्वती तीरदल्लि तुंबिकॊंडिद्दवु.
+
+आ राजपुत्ररु यक्ष, गंधर्व मत्तु महर्षिगळ प्रीतिपात्ररागि देवतॆगळद्दे यागभूमियागिद्द आ सरस्वती तीरदल्लि संतोषदिंद संचरिसुत्ता सुखवागि कालकळॆदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्लक्षाक्षरौहीतकवेतसाश्च  
@@ -737,6 +853,11 @@ The holy fig, the rudaraksha, the rohitaka, the cane and the jujube, the catechu
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सरस्वतीके तटपर पाकड़, बहेड़ा, रोहितक, बेंत, बेर, खैर, सिरस, बेल, इंगुदी, पीलु, शमी और करीर आदिके वृक्ष खड़े थे। वह नदी यक्ष, गन्धर्व और महर्षियोंको प्रिय थी। देवताओंकी तो वह मानो बस्ती ही थी। राजपुत्र पाण्डव बड़ी प्रसन्नता और सुखसे वहाँ विचरने और निवास करने लगे॥२३-२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि अजगरपर्वदल्लि पुनर्द्वैतवनप्रवेशदल्लि नूराऎप्पत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

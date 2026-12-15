@@ -14,6 +14,11 @@ title_full = "239 ज्ञानका साधन और उसकी मह�
 
 ज्ञानका साधन और उसकी महिमा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ज्ञानद साधनॆ मत्तु महिमॆ (1-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "239 ज्ञानका साधन और उसकी मह�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Thus addressed (by his sire), Suka, highly applauding these instructions of the great Rishi, set himself about asking the following, question relating to the import of duties that lead to Emancipation.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हीगॆ महर्षियु उपदेशिसलु अवन शासनवन्नु प्रशंसिसि शुकनु मोक्षधर्मार्थसंयुक्तवाद ई प्रश्नॆयन्नु केळलु उपक्रमिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>Ganguli</summary>
 
 "Suka said, 'By what means doth one possessed of wisdom, conversant with the Vedas, observant of sacrifices, endued with wisdom, and free from malice, succeed in attaining to Brahma which is incapable of being apprehended by either direct evidence or inference, and unsusceptible of being indicated by the Vedas? Asked by me, tell me by what means is Brahma to be apprehended?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुकनु हेळिदनु: “संतानवन्नु पडॆद, श्रोत्रीयनाद, याज्ञिकनाद, अनसूयकनाद मत्तु शुद्ध बुद्धियुळ्ळवनु इदु हीगॆ ऎंदु निष्कर्षिसलु असाध्यवागिरुव ब्रह्मवन्नु हेगॆ पडॆदुकॊळ्ळुत्तानॆ? [^bmr_12_231_231_1]
+
+[^bmr_12_231_231_1]: प्रज्ञावान् (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -100,6 +117,11 @@ Is it by penance, by Brahmacharya, by renunciation of everything, by intelligenc
 "Vyasa said, 'No man ever attains to success by means other than the acquisition of knowledge, the practice of penances, the subjugation of the senses, and renunciation of everything.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु अदन्नु तपस्सिनिंद अथवा ब्रह्मचर्यदिंद अथवा सर्वत्यागदिंद अथवा मेधाशक्तियिंद अथवा ज्ञानदिंद अथवा योगदिंद – यावुदरिंद पडॆदुकॊळ्ळुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसा ब्रह्मचर्येण सर्वत्यागेन मेधया।  
@@ -125,6 +147,11 @@ Is it by penance, by Brahmacharya, by renunciation of everything, by intelligenc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव उपायदिंद मनुष्यनु मनस्सु मत्तु इंद्रियगळन्नु एकाग्रगॊळिसबल्लनु? इदर कुरितु हेळबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -156,6 +183,11 @@ Is it by penance, by Brahmacharya, by renunciation of everything, by intelligenc
 The great entities (five in number) represent the first (or initial) creation of the Self-born.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “विद्यॆ, तपस्सु, इंद्रियनिग्रह, मत्तु सर्वत्याग – इवुगळ हॊरतागि यारू सिद्धियन्नु हॊंदुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नान्यत्र विद्यातपसोर्नान्यत्रेन्द्रियनिग्रहात् ।  
@@ -175,6 +207,11 @@ _व्यासजीने कहा—_ बेटा! विद्या, त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्व पंचमहाभूतगळू स्वयंभुविनिंद मॊदलु सृष्टिसल्पट्टवु. अवु समस्त प्राणिसमुदायगळल्लियू शरीरिगळल्लियू अधिकवागि सेरिकॊंडिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +236,11 @@ _व्यासजीने कहा—_ बेटा! विद्या, त
 <details><summary>Ganguli</summary>
 
 They have been very largely placed in embodied creatures included in the world of life. The bodies of all embodied creatures are derived from earth. The humours are from water. Their eyes are said to be derived from light. Prana, Apana (and the three other vital breaths) have the wind for their refuge.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देहवु भूमितत्त्वदिंदलू, सारवु जलतत्त्वदिंदलू, कण्णुगळु ज्योतितत्त्वदिंदलू आगिवॆयॆंदु हेळुत्तारॆ. प्राणापानगळु वायुवन्नाश्रयिसिवॆ मत्तु रंध्रगळु आकाशतत्त्वदिंद उंटागिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -226,6 +268,11 @@ They have been very largely placed in embodied creatures included in the world o
 And, lastly, all unoccupied apertures within them (such as the nostrils, the cavities of the ear, etc.) are of Space. In the feet (of living creatures) is Vishnu. In their arms is Indra. Within the stomach is Agni desirous of eating. In the ears are the points of the horizon (or the compass) representing the sense of hearing. In the tongue is speech which is Saraswati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नडुगॆयल्लि विष्णुविद्दानॆ. भुजबलदल्लि इंद्रनिद्दानॆ. जठरदल्लि अग्नियु भोजनवन्नु बयसुत्तानॆ. किविगळल्लि श्रवणशक्ति मत्तु दिक्कुगळिवॆ. नालिगॆयल्लि मातु मत्तु सरस्वतियरिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रान्ते विष्णुर्बले शक्रः कोष्ठेऽग्निर्भोक्तुमिच्छति।  
@@ -245,6 +292,11 @@ And, lastly, all unoccupied apertures within them (such as the nostrils, the cav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+किविगळु, चर्म, कण्णुगळु, नालिगॆ, मत्तु ऐदनॆयदागि मूगु – इवु ज्ञानेंद्रियगळु. इवुगळन्नु विषयानुभवगळ द्वारवॆंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -271,6 +323,11 @@ And, lastly, all unoccupied apertures within them (such as the nostrils, the cav
 The ears, skin, eyes, tongue and nose forming the fifth, are said to be the sense of knowledge. These exist for the purposes of apprehension of their respective objects. Sound, touch, form, taste and scent forming the fifth, are the objects of the (five) senses. These should always be regarded as separate from (or independent of) the senses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शब्द, स्पर्श, रूप, रस, मत्तु ऐदनॆय गंध इवु इंद्रियगळ विषयगळु. इवु इंद्रियगळिगिंत यावागलू प्रत्येकवागिरुववु ऎंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शब्दः स्पर्शस्तथा रूपं रसो गन्धश्च पञ्चमः।  
@@ -290,6 +347,11 @@ The ears, skin, eyes, tongue and nose forming the fifth, are said to be the sens
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सारथियु कडिवाणगळिंद कुदुरॆगळन्नु नियंत्रिसि नडॆसुवंतॆ मनस्सु इंद्रियगळन्नु तन्न वशदल्लिरिसिकॊंडु इच्छानुसारवागि विषयगळ कडॆ प्रचोदिसुत्तिरुत्तदॆ. आदरॆ हृदयदल्लिरुव भूतात्मनु सदा मनस्सन्नु नियंत्रिसुत्तिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -324,6 +386,11 @@ Like the charioteer setting his well-broken steeds along the paths he pleases, t
 The mind, in its turn, is employed by the knowledge sitting in the heart. The mind is the lord of all these senses in respect of employing them in their functions and guiding or restraining them. Similarly, the knowledge is the lord of the mind (in employing, and guiding or restraining it).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनस्सु हेगॆ ऎल्लरीतियल्लियू इंद्रियगळ ईश्वरनो हागॆ भूतात्मनू कूड मनस्सन्नु ऒळक्कॆ ऎळॆदुकॊळ्ळुवुदरल्लि मत्तु हॊरक्कॆ बिडुवुदरल्लि ईश्वरनागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणां तथैवैषां सर्वेषामीश्वरं मनः।  
@@ -349,6 +416,11 @@ The mind, in its turn, is employed by the knowledge sitting in the heart. The mi
 The senses, the objects of the senses, the attributes of those objects represented by the word nature, knowledge, mind, the vital breaths, and Jiva dwell in the bodies of all embodied creatures. The body within which the knowledge dwells has no real existence. The body, therefore, is not the refuge of the knowledge. Primordial Nature (Prakriti) having the three attributes (of Goodness and Passion and Darkness) is the refuge of the knowledge which exists only in the form of a sound. The Soul also is not the refuge of the knowledge. It is Desire that creates the knowledge. Desire, however, never creates the three attributes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळु, इंद्रियार्थगळु, स्वभावगळु, चेतन, मनस्सु, प्राणापानगळु मत्तु नित्यवू देहिगळ देहगळल्लि इरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणीन्द्रियार्थाश्च स्वभावश्चेतना मनः ।  
@@ -370,6 +442,11 @@ The senses, the objects of the senses, the attributes of those objects represent
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शुद्ध बुद्धिगॆ गुणगळागली, शब्दादि इंद्रियविषयगळागली, चेतनवागली आश्रयस्थानवल्ल. एकॆंदरॆ बुद्धिये तेजस्सन्नु सृष्टिसुत्तदॆ. बुद्धियु त्रिगुणात्मक प्रकृतियन्नु सृष्टिसुवुदिल्ल. आदरॆ बुद्धियु प्रकृतिय कार्यवे आगिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -396,6 +473,13 @@ The senses, the objects of the senses, the attributes of those objects represent
 The man of wisdom, capable of subduing his senses, beholds the seventeenth, viz., the Soul, as surrounded by six and ten attributes, in his own knowledge by the aid of the mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ बुद्धिवंत विप्रनु देहदल्लि हदिनारु गुणगळिंद[^bmr_12_231_231_2] आवृतनागिरुव हदिनेळनॆय परमात्मनन्नु अंतःकरणदल्लि साक्षात्करिसिकॊळ्ळुत्तानॆ.
+
+[^bmr_12_231_231_2]: हदिनारु गुणगळु: ऐदु इंद्रियगळु, ऐदु इंद्रियार्थगळु, स्वभाव, चेतन, मनस्सु, प्राण, अपान मत्तु जीव. (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सप्तदशं देहे वृतं षोडशभिर्गुणैः।  
@@ -419,6 +503,11 @@ The man of wisdom, capable of subduing his senses, beholds the seventeenth, viz.
 <details><summary>Ganguli</summary>
 
 The Soul cannot be beheld with the aid of the eye or with that of all the senses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ परमात्मनन्नु कण्णुगळिंद नोडुवुदक्कागुवुदिल्ल. सर्व इंद्रियगळिंदलू अवनन्नु तिळियुवुदक्कागुवुदिल्ल. विशुद्ध मनस्सिन दीपदिंदले महान् आत्मवु प्रकाशिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -448,6 +537,13 @@ Transcending all, the Soul becomes visible by only the light of the mind's lamp.
 Unmanifest and supreme, it dwells in all mortal bodies. Following the lead of the preceptor and the Vedas, he who beholds it hereafter becomes Brahma's self. They that are possessed of wisdom look with an equal eye upon a Brahmana possessed of knowledge and disciples, a cow, an elephant, a dog, and a Chandala. Transcending all things, the Soul dwells in all creatures mobile and immobile.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आत्मतत्त्ववु शब्द-स्पर्श-रूप-रस-गंधगळिंद रहितवागिदॆ. अविकारियागिदॆ. अदक्कॆ शरीरविल्ल. इंद्रियगळिल्ल. आदरू अदन्नु शरीरदल्लिये काणबहुदागिदॆ[^bmr_12_231_231_3].
+
+[^bmr_12_231_231_3]: शरीरदिंदल्लदे आत्मनन्नु बेरॆ यावुदरिंदलू काणलु/अनुभविसलु साध्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशब्दस्पर्शरूपं तदरसागन्धमव्ययम् ।  
@@ -473,6 +569,11 @@ Unmanifest and supreme, it dwells in all mortal bodies. Following the lead of th
 Indeed, all things are pervaded by it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यक्तदेहदल्लि अव्यक्तनागिरुव मत्तु सायुव देहवन्नु आश्रयिसिरुव आ अमरनन्नु काणुववनु मरणानंतर ब्रह्मभूयनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्यक्तं सर्वदेहेषु मर्त्येषु परमाश्रितम्।  
@@ -492,6 +593,11 @@ Indeed, all things are pervaded by it.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पंडितरु विद्या-कुल संपन्ननागिरुव ब्राह्मणनल्लियू, गोविनल्लियू, नायियल्लियू, नायियमांसवन्नु तिन्नुववनल्लियू, साम्यवन्नु काणुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -524,6 +630,11 @@ Indeed, all things are pervaded by it.
 When a living creature beholds his own Soul in all things, and all things in his own Soul, he is said to attain to Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारिंद ई सर्ववू आगिवॆयो आ महान् आत्मनॊब्बने सर्व चराचरप्राणिगळल्लि वासमाडुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि सर्वेषु भूतेषु जङ्गमेषु ध्रुवेषु च।  
@@ -543,6 +654,11 @@ When a living creature beholds his own Soul in all things, and all things in his
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भूतात्मनु यावाग सर्वभूतगळल्लि तन्नन्नु मत्तु सर्वभूतगळन्नु तन्नल्लि कंडुकॊळ्ळुत्तानो आग अवनु ब्रह्मभाववन्नु हॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -567,6 +683,11 @@ When a living creature beholds his own Soul in all things, and all things in his
 <details><summary>Ganguli</summary>
 
 One occupies that much of the Supreme Soul as is commensurate with what is occupied in one's own soul by Vedic sound. He that can always realise the identity of all things with his own self certainly attains to immortality.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्नल्लि याव आत्मनिद्दानो अदे आत्मनु पररल्लियू इद्दानॆ ऎंदु सततवू तिळिदुकॊंडिरुववनु अमृतत्त्ववन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -600,6 +721,11 @@ One occupies that much of the Supreme Soul as is commensurate with what is occup
 The very gods are stupefied in the track of that trackless man who constitutes himself the soul of all creatures, who is engaged in the good of all beings, and who desire to attain to (Brahma which is) the final refuge (of all things).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतात्मभूत सर्वभूतहित मत्तु अस्पष्टमार्गनाद आ परमात्मन पदवन्नु बयसुव देवतॆगळू कूड मार्गदल्लि भ्रमॆगॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वभूतात्मभूतस्य विभोर्भूतहितस्य च ।  
@@ -625,6 +751,11 @@ The very gods are stupefied in the track of that trackless man who constitutes h
 Indeed, the track which is pursued by men of knowledge is as visible as that of birds in the sky or of fish in water. Time of its own power, cooks all entities within itself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आकाशदल्लि पक्षिगळ पदचिह्नॆगळु मत्तु नीरिनल्लि मीनुगळ पदचिह्नॆगळु हेगॆ अगोचरवागिरुववो हागॆ महात्मर मार्गगळू काणसिगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शकुन्तानामिवाकाशे मत्स्यानामिव चोदके ।  
@@ -644,6 +775,11 @@ Indeed, the track which is pursued by men of knowledge is as visible as that of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कालनु सर्वभूतगळन्नू तन्नल्लि सेरिसिकॊंडु बेयिसुत्तिरुत्तानॆ. आदरॆ कालनन्ने बेयिसुव परमात्मनन्नु यारू तिळियरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -669,6 +805,11 @@ Indeed, the track which is pursued by men of knowledge is as visible as that of 
 <details><summary>Ganguli</summary>
 
 No one, however, knows That in which Time, in its turn, is itself cooked.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु मेलागली, कॆळगागली, अक्क-पक्कदल्लागली, मध्यदल्लागली – यावुदू यावकडॆयिंदलू, ऎल्लियू हिडिदुकॊळ्ळलु साध्यविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -703,6 +844,11 @@ No one, however, knows That in which Time, in its turn, is itself cooked.
 That (of which I speak) does not occur above, or in the middle or below, or in transverse or in any other direction. That is to tangible entity; it is not to be found in any place. All these worlds are within That.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई ऎल्ल लोकगळू अवनल्लिये अडगिकॊंडिवॆ. अवन हॊरगॆ एनू इरुवुदिल्ल. ऒंदु साविर बाणगळन्नु ऒंदे समनॆ ऒंदाद मेलॆ ऒंदरंतॆ मनोवेगदल्लि प्रयोगिसिदरू सर्वक्कू कारणवागिरुव अदर कॊनॆयन्नू मुट्टुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यजस्रं समागच्छेद् यथा बाणो गुणच्युतः ॥ २७ ॥  
@@ -735,6 +881,11 @@ That (of which I speak) does not occur above, or in the middle or below, or in t
 There is nothing in these worlds that exists out of that. Even if one goes on ceaselessly with the celerity of a shaft impelled from the bow-string, even if one goes on with the speed of the mind, itself, one would not still reach the end of that which is the cause of all this. That is so gross that there is nothing grosser. His hands and feet extend everywhere. His eyes, head, and face are everywhere. His ears are everywhere in the universe. He exists overwhelming all things. That is minuter than the minutest, that is the heart of all entities. Existing, without doubt, that is still imperceptible. Indestructible and destructible,--these are the dual forms of existence of the (Supreme) Soul. In all mobile and immobile entities the existence it displays is destructible; while the existence it displays in Chaitanya is celestial, immortal, and indestructible. Though the lord of a existent beings both mobile and immobile, though inactive and divested of attributes, it enters, nevertheless, the well-known mansion of nine doors and becomes engaged in action.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदक्किंतलू सूक्ष्मतरवादुदु इल्ल. अदक्किंतलू स्थूलवादुदू इल्ल. सर्वतः पाणि-पादगळन्नुळ्ळ, सर्वतः शिर-मुखगळन्नुळ्ळ, सर्वतः किविगळन्नुळ्ळ अदु सर्वलोकगळन्नू आवरिसिकॊंडिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् सूक्ष्मात् सूक्ष्मतरं नास्ति स्थूलतरं ततः ॥ २८ ॥  
@@ -764,6 +915,11 @@ There is nothing in these worlds that exists out of that. Even if one goes on ce
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ ब्रह्मवस्तुवु अणुविगिंतलू चिक्कदु. अति दॊड्डदक्किंतलू दॊड्डदु. सर्वभूतगळल्लियू निश्चयवागि इरुव अदु यारिगू काणिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदेवाणोरणुतरं तन्महद्भ्यो महत्तरम् ।  
@@ -783,6 +939,13 @@ There is nothing in these worlds that exists out of that. Even if one goes on ce
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदक्कॆ अक्षर मत्तु क्षर ऎंब ऎरडू भावगळिवॆ. सर्वभूतगळल्लियू अदर क्षरभावविदॆ. अवुगळल्लिरुव अक्षरभाववु दिव्यवादुदु मत्तु अमृतवु[^bmr_12_231_231_4].
+
+[^bmr_12_231_231_4]: द्वाविमौ पुरुषौ लोके क्षरश्चाक्षर एव च।   क्षरः सर्वाणि भूतानि कूटस्थोऽक्षर उच्यते।।   लोकदल्लि इब्बरु पुरुषरिद्दारॆ: क्षर मत्तु अक्षर. सर्वभूतगळु क्षर. अवुगळल्लिरुव कूटस्थनु अक्षर. (भीष्मपर्व, भगवद्गीता पर्व, अध्याय 37, श्लोक 16).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -809,6 +972,11 @@ There is nothing in these worlds that exists out of that. Even if one goes on ce
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळ – स्थावर जंगमगळ – ईशनु नवद्वारगळिरुव पुरक्कॆ होगि अदर वशनागि हंसनॆंब हॆसरिनिंद निवासिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -837,6 +1005,11 @@ Men of wisdom who are capable of beholding the other shore say that the Unborn (
 A person of knowledge, by attaining to that indestructible essence, gives up for good both life and birth.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जन्मरहितनागिद्दरू अदु हॊस हॊस शरीरगळल्लि आश्रयिसि हानि, भंग मत्तु विकल्पगळन्नु स्वेच्छॆयिंद संग्रहिसुवुदरिंद अदक्कॆ तत्त्वज्ञानिगळु हंस ऎंदु हेळिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हानिभङ्गविकल्पानां नवानां संचयेन च।  
@@ -857,6 +1030,11 @@ A person of knowledge, by attaining to that indestructible essence, gives up for
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हंस ऎंदु करॆयल्पट्टिरुववने अक्षरनु. आ अक्षरने कूटस्थनु. आ अक्षरनन्नु पडॆदु विद्वांसरु प्राणजन्मगळ बंधनगळन्नु कळचिकॊळ्ळुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हंसोक्तं चाक्षरं चैव कूटस्थं यत् तदक्षरम्।  
@@ -866,6 +1044,11 @@ A person of knowledge, by attaining to that indestructible essence, gives up for
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 हंस नामसे जिस अविनाशी जीवात्माका प्रतिपादन किया गया है, वह कूटस्थ अक्षर ही है, इस प्रकार जो विद्वान् उस अक्षर आत्माको यथार्थरूपसे जान लेता है, वह प्राण, जन्म और मृत्युके बन्धनको सदाके लिये त्याग देता है॥३४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि शुकानुप्रश्न ऎन्नुव इन्नूरामूवत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

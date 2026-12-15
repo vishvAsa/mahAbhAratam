@@ -30,6 +30,11 @@ title_full = "222 अग्निदेवका खाण्डववनको 
 
 अग्निदेवका खाण्डववनको जलानेके लिये श्रीकृष्ण और अर्जुनसे सहायताकी याचना करना, अग्निदेव उस वनको क्यों जलाना चाहते थे, इसे बतानेके प्रसंगमें राजा श्वेतकिकी कथा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+इंद्रनिंद सदा रक्षिसल्पट्टिरुव खांडव वनवन्नु सुडलु तनगॆ सहायमाडबेकॆंदु अग्नियु कृष्णार्जुनरल्लि केळिकॊळ्ळुवुदु (1-11). तमगॆ समर्थवाद आयुध-रथगळु बेकु ऎंदु अर्जुननु केळिकॊळ्ळुवुदु (12-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -50,6 +55,11 @@ title_full = "222 अग्निदेवका खाण्डववनको 
 (Khandava-daha Parva continued)
 
 "Vaisampayana said, 'Then that Brahmana addressed Arjuna and Vasudeva of the Satwata race, saying, 'Ye who are now staying so near unto Khandava are the two foremost of heroes on earth. I am a voracious Brahmana that always eateth much.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “खांडवद समीपदल्लिये निंतिद्द लोकप्रवीर अर्जुन मत्तु सात्वत वासुदेव इब्बरन्नू उद्देशिसि अवनु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -89,6 +99,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 O thou of the Vrishni race, and O Partha, I solicit you to gratify me by giving me sufficient food.' Thus addressed by the Brahmana, Krishna and the son of Pandu answered him, saying, 'O, tell us what kind of food will gratify thee so that we may endeavour to give it thee.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“सदा अतियागि तिन्नुव बहुभोक्त ब्राह्मणनु नानु. वार्ष्णेय! पार्थ! नानु निम्मल्लि ऒंदु भिक्षॆयन्नु केळुत्तिद्देनॆ. नन्नन्नु तृप्तगॊळिसि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणो बहुभोक्तास्मि भुञ्जेऽपरिमितं सदा।  
@@ -113,6 +128,11 @@ O thou of the Vrishni race, and O Partha, I solicit you to gratify me by giving 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हीगॆ हेळलु, कृष्ण-पांडवरु केळिदरु: “यावुदरिंद नीनु तृप्तिगॊळ्ळुवॆ? अदन्ने नावु निनगॆ तॆगॆदुकॊंडु बरुत्तेवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -142,6 +162,11 @@ O thou of the Vrishni race, and O Partha, I solicit you to gratify me by giving 
 <details><summary>Ganguli</summary>
 
 The illustrious Brahmana, thus replied to, said unto those heroes who were enquiring after the kind of food he sought, 'I do not desire to eat ordinary food. Know that I am Agni!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“एनु अन्नवन्नु तयारिसबेकु?” ऎंदु केळुत्तिद्द आ वीररिगॆ भगवाननु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -185,6 +210,11 @@ The illustrious Brahmana, thus replied to, said unto those heroes who were enqui
 Give me that food which suiteth me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नानु अन्नवन्नु तिन्नुवुदिल्ल! नन्नन्नु पावकनॆंदु तिळियिरि. ननगॆ अनुरूपवाद आहारवन्नु तॆगॆदुकॊंडु बन्नि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहमन्नं बुभुक्षे वै पावकं मां निबोधतम्।  
@@ -208,6 +238,11 @@ _ब्राह्मणदेवताने कहा—_ वीरो! म�
 <details><summary>Ganguli</summary>
 
 This forest of Khandava is always protected by Indra. And as it is protected by the illustrious one, I always fail to consume it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु सदा ई खांडववन्नु सुडुवुदरिंद रक्षिसिकॊंडु बंदिद्दानॆ. ऎल्लियवरॆगॆ आ महात्मनु इदन्नु रक्षिसुत्तानो अल्लियवरॆगॆ इदन्नु सुडुव शक्ति ननगिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -235,6 +270,13 @@ This forest of Khandava is always protected by Indra. And as it is protected by 
 In that forest dwelleth, with his followers and family, a Naga, called Takshaka, who is the friend of Indra. It is for him that the wielder of the thunderbolt protecteth this forest. Many other creatures also are thus protected here for the sake of Takshaka. Desiring to consume the forest I succeed not in my attempts in consequence of Indra's prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन सख पन्नग तक्षकनु तन्न गणसमेत सदा इल्लि वासिसुत्तानॆ. अवनिगोस्कर वज्रभृतनु इदन्नु सुडुवुदरिंद रक्षिसुत्तिद्दानॆ[^bmr_01_215_215_1].
+
+[^bmr_01_215_215_1]: इंद्र मत्तु तक्षकर नडुवॆ इरुव मित्रत्ववु एनु? जनमेजयन सर्प यज्ञदल्लि कूड इंद्रनु तक्षकनन्नु रक्षिसलु प्रयत्नपट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसत्यत्र सखा तस्य तक्षकः पन्नगः सदा।  
@@ -254,6 +296,11 @@ In that forest dwelleth, with his followers and family, a Naga, called Takshaka,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रसंगतः अल्लि इन्नू अनेक जीविगळु रक्षिसल्पट्टिवॆ. शक्रन तेजस्सिनिंदागि अवर्यारन्नू सुडलु शक्तनागिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -291,6 +338,11 @@ In that forest dwelleth, with his followers and family, a Naga, called Takshaka,
 Beholding me blazing forth, he always poureth upon me water from the clouds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु अदन्नु सुडुवुदन्नु नोडिद कूडले अवनु मोडगळिंद कूडिद धारकार मळॆयन्नु सुरिसुत्तानॆ. आग ननगॆ सुडबेकॆंदु ऎष्टु आसॆयिद्दरू नानु अदन्नु सुडलु शक्तनागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मां प्रज्वलितं दृष्ट्‌वा मेघाम्भोभिः प्रवर्षति।  
@@ -318,6 +370,11 @@ Therefore, I succeed not in consuming the forest of Khandava, although I desire 
 "Janamejaya said, 'Why did the illustrious Agni desire to consume the forest of Khandava that was filled with various living creatures and protected by the chief of the celestials? When Agni consumed in wrath the forest of Khandava, it is evident there was a grave cause. I desire, O Brahmana, to hear all this in detail from thee. Tell me, O sage, how the Khandava forest was consumed in days of yore.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अस्त्रविद निम्मिब्बरन्नू भॆट्टियागि सहायवन्नु केळिद्देनाद्दरिंद नानु ईग खांडववन्नु सुडुत्तेनॆ. इदे नानु केळिकॊळ्ळुव आहार.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स युवाभ्यां सहायाभ्यामस्त्रविद्‌भ्यां समागतः।  
@@ -337,6 +394,11 @@ Therefore, I succeed not in consuming the forest of Khandava, although I desire 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तम अस्त्रविदराद नीवु ऎल्ल जीविगळन्नू मोडगळन्नू ऎल्ल कडॆगळिंदलू तडॆहिडियबल्लिरि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

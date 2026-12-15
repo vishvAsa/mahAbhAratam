@@ -14,6 +14,11 @@ title_full = "061 अर्जुनका उत्तरकुमारको 
 
 अर्जुनका उत्तरकुमारको आश्वासन तथा अर्जुनसे दुःशासन आदिकी पराजय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननु तन्न पौरुषवन्नु हेळिकॊंडु भीष्मनल्लिगॆ रथवन्नु कॊंडॊय्यलु हेळुवुदु (1-15). अर्जुननु दुःशासननॊंदिगॆ (16-22), विकर्णनॊंदिगॆ (23-24), मत्तु दुःस्सहनॊंदिगॆ युद्धमाडि सोलिसि भीष्मनन्नु समीपिसिदुदु (25-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "061 अर्जुनका उत्तरकुमारको 
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Having defeated Vikartana's son, Arjuna said unto the son of Virata, 'Take me towards that division where yonder device of a golden palmyra is seen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कर्णनन्नु गॆद्द पार्थनु उत्तरनिगॆ नुडिदनु: “इदो चिन्नद ताळॆमरद ध्वजचिह्नॆयिरुव सैन्यदॆडॆगॆ नन्नन्नु कॊंडॊय्यि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 There our grandfather, Santanu's son, like unto a celestial, waiteth, desirous of an encounter with me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि शंतनुपुत्र देवसदृश नम्म पितामह भीष्मनु नन्नॊडनॆ युद्धकातुरनागि रथदल्लिद्दानॆ. युद्धदल्लि अवन बिल्लन्नू हॆदॆयन्नू कत्तरिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -437,6 +452,15 @@ Blessed be thou, thou art a prince and born in the illustrious line of Matsyas. 
 "Vaisampayana continued, 'Having said this unto Virata's son, that best of men and foremost of car-warriors, the mighty-armed Arjuna, again addressed the son of Virata, saying. 'Take me without delay to the van of Bhishma's division. I will cut off his very bow-string in the battle. Thou shalt behold today the celestial weapons of blazing beauty, shot by me, look like flashes of lightning disporting amid the clouds in the sky. The Kauravas shall behold the gold decked back of my Gandiva today, and assembled together the foe shall dispute, saying,--By which hand of his, the right or the left, doth he should? And I shall cause a dreadful river (of death) to flow today towards the other world with blood for its waters and cars for its eddies, and elephants for its crocodiles. I shall today, with my straight arrows, extirpate the Kuru forest having hands and feet and heads and backs and arms for the branches of its trees. Alone, bow in hand, vanquishing the Kuru host, a hundred paths shall open before me like those of a forest in conflagration. Struck by me thou shalt today behold the Kuru army moving round and round like a wheel (unable to fly off the field). I shall show thee today my excellent training in arrows and weapons. Stay thou on my car firmly, whether the ground be smooth or uneven. I can pierce with my winged arrows even the mountain of Sumeru that stands touching the very heavens.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आकाशदल्लि मोडदिंद नूरारु मिंचुगळु हॊम्मुवंतॆ इंदु दिव्यास्त्रगळन्नु अद्भुतवागि बिडुव नन्नन्नु नोडु.
+
+चिन्नद हिंबदियुळ्ळ नन्न गांडीववन्नु कौरवरु इंदु काणुत्तारॆ. शत्रुगळॆल्ल सेरि बलगैयिंदलो अथवा ऎडगैयिंदलो? यावुदरिंद बाणवन्नु बिडुत्तानॆ? ऎंदु नन्न विषयदल्लि तर्किसुत्तारॆ.
+
+रक्तवॆंब जलवन्नू, रथगळॆंब सुळिगळन्नू, आनॆगळॆंब मॊसळॆगळन्नू कूडिद, दाटलागद, परलोकदत्त हरियुव नदियॊंदन्नु नानु इंदु हरियिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्यन्तं दिव्यमस्त्रं मां चित्रमद्य निशामय।  
@@ -467,6 +491,11 @@ Blessed be thou, thou art a prince and born in the illustrious line of Matsyas. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कै, कालु, बॆन्नु, तोळुगळ कॊंबॆगळन्नुळ्ळ दट्टवाद कुरुवनवन्नु नेर्पडिसिद गिण्णिन भल्लॆगळिंद कडिदुहाकुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाणिपादशिरःपृष्ठबाहुशाखानिरन्तरम् ।  
@@ -486,6 +515,11 @@ Blessed be thou, thou art a prince and born in the illustrious line of Matsyas. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बिल्लु हिडिदु कुरु सैन्यवन्नु ऒंटियागि गॆल्लुव ननगॆ काडिनल्लि अग्निगॆ हेगो हागॆ नूरु मार्गगळु उंटागुत्तवॆ. नन्निंद हॊडॆत तिंद सैन्यवॆल्ल चक्रदंतॆ सुत्तुवुदन्नु नीनु नोडुत्तीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -537,6 +571,11 @@ Blessed be thou, thou art a prince and born in the illustrious line of Matsyas. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नॆल ऒंदेसमनागिरलि अथवा हळ्ळतिट्टुगळिंद कूडिरलि. नीनु गाबरिकॊळ्ळदॆ रथदल्लि कुळितिरु. आकाशवन्नु आवरिसि निंतिरुव गिरियन्नु कूड नानु बाणगळिंद भेदिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असम्भ्रान्तो रथे तिष्ठ समेषु विषमेषु च।  
@@ -562,6 +601,11 @@ Blessed be thou, thou art a prince and born in the illustrious line of Matsyas. 
 I slew of old, at Indra's command, hundreds and thousands of Paulomas and Kalakhanjas in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नानु इंद्रन मातिनंतॆ युद्धदल्लि नूरारु साविरारु मंदि पौलोम कालखंजरन्नु कॊंदिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमिन्द्रस्य वचनात् संग्रामेऽभ्यहनं पुरा।  
@@ -585,6 +629,11 @@ I slew of old, at Indra's command, hundreds and thousands of Paulomas and Kalakh
 <details><summary>Ganguli</summary>
 
 I have obtained my firmness of grasp from Indra, and my lightness of hand from Brahman, and I have learnt various modes of fierce attack and defence amid crowds of foes from Prajapati.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु इंद्रनिंद दृढमुष्ठियन्नू, ब्रह्मनिंद कैचळकवन्नू, प्रजापतियिंद गाढ, भयंकर अद्भुत भेदशक्तियन्नू पडॆदिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -615,6 +664,11 @@ I have obtained my firmness of grasp from Indra, and my lightness of hand from B
 <details><summary>Ganguli</summary>
 
 I vanquished, on the other side of the great ocean, sixty thousands of car-warriors--all fierce archers--residing in Hiranyapura.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु समुद्रद आचॆयिद्द अरवत्तु साविर उग्रधनुर्धारि रथिकरन्नु गॆद्दु हिरण्यपुरवन्नु नाशमाडिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -668,6 +722,11 @@ Behold, now I defeat the multitudinous host of the Kurus like a tempest scatteri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बावुटगळॆंब मरगळिंदलू, पदातिगळॆंब हुल्लिनिंदलू, रथगळॆंब सिंह समूहदिंदलू कूडिद कुरुवनवन्नु नन्न अस्त्रगळ तेजस्सिनिंद सुट्टुहाकुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्वजवृक्षं पत्तितृणं रथसिंहगणायुतम् ।  
@@ -699,6 +758,11 @@ Behold, now I defeat the multitudinous host of the Kurus like a tempest scatteri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवेंद्रनु राक्षसरन्नु अट्टिदंतॆ नानॊब्बने नेर्पडिसिद गिण्णिन बाणगळन्नु बिट्टु आ शत्रुगळन्नु रथगळॆंब गूडुगळिंद ऎळॆदुहाकुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानहं रथनीडेभ्यः शरैः संनतपर्वभिः।  
@@ -726,6 +790,11 @@ Behold, now I defeat the multitudinous host of the Kurus like a tempest scatteri
 Like unto the wielder of the thunderbolt overthrowing the Danavas, alone I shall, with my straight arrows, bring down from the chambers of their cars the mighty warrior of the Kuru army stationed therein and struggling in the conflict to the best of their power. I have obtained from Rudra the Raudra, from Varuna the Varuna from Agni the Agneya, from the god of Wind the Vayava, and from Sakra the thunderbolt and other weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु रुद्रनिंद रौद्रास्त्रवन्नू, वरुणनिंद वारुणास्त्रवन्नू, अग्नियिंद आग्नेयास्त्रवन्नू, वायुविनिंद वायुव्यास्त्रवन्नू, इंद्रनिंद वज्रायुधवे मुंताद अस्त्रगळन्नु पडॆदुकॊंडिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रौद्रं रुद्रादहं ह्यस्त्रं वारुणं वरुणादपि।  
@@ -750,6 +819,11 @@ Like unto the wielder of the thunderbolt overthrowing the Danavas, alone I shall
 <details><summary>Ganguli</summary>
 
 I shall certainly exterminate the fierce Dhartarashtra-forest though protected by many leonine warriors.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तर! नरश्रेष्ठरिंद रक्षितवाद धृतराष्ट्रपुत्ररॆंब ई घोर वनवन्नु नानु कित्तुहाकुत्तेनॆ. निन्न भयवु तॊलगलि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -784,6 +858,11 @@ Therefore, O Virata's son, let thy fears be dispelled.'
 "Vaisampayana continued, 'Thus assured by Savyasachin, the son of Virata penetrated into that fierce array of cars protected by Bhishma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आ सव्यसाचियिंद आश्वासनॆगॊंड उत्तरनु धीमंत भीष्मन भयंकर रथसैन्यवन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमाश्वासितस्तेन वैराटिः सव्यसाचिना ।  
@@ -808,6 +887,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि शत्रुगळन्नु गॆल्लबयसिद आ महाबाहु धनंजयनन्नु क्रूरकार्यगळन्नु माडिद भीष्मनु उद्वेगविल्लदे तडॆगट्टिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -871,6 +955,13 @@ The son of Ganga, however, of fierce deeds, cheerfully withstood the mighty-arme
 And at this, four mighty warriors, Dussasana and Vikarna and Dussaha and Vivingsati, skilled in weapons and endued with great energy, and all decked with handsome garlands and ornaments, rushed towards that terrible bowman. And advancing towards Vibhatsu--that fierce archer, these all encompassed him around.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुंदर मालॆगळन्नू, आभरणगळन्नू धरिसिद्द विद्यापरिणित आ चतुरनु तोळुगळिंद बिल्लिन हॆदॆयन्नु मिडियुत्त भयंकर धनुर्धरन मेलॆरगिदनु.
+
+दुःशासन, विकर्ण, दुःस्सह मत्तु विविंशति – इवरु भयंकर धनुर्धर अर्जुननत्त नुग्गि सुत्तुगट्टिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं चित्रमाल्याभरणाः कृतविद्या मनस्विनः।  
@@ -898,6 +989,11 @@ And at this, four mighty warriors, Dussasana and Vikarna and Dussaha and Vivings
 Then the heroic Dussasana pierced the son of Virata with a crescent-shaped arrow and he pierced Arjuna with another arrow in the breast. And Jishnu, confronting Dussasana, cut off by means of a sharp-edged arrow furnished with vulturine wings his adversary's bow plaited with gold, and then pierced his person in the breast by means of five arrows. And afflicted by the arrows of Partha. Dussasana fled, leaving the combat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर दुःशासननु भल्लॆयिंद विराटपुत्र उत्तरनन्नु हॊडॆदु इन्नॊंदरिंद अर्जुनन ऎदॆगॆ हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनस्तु भल्लेन विद्‌ध्वा वैराटमुत्तरम्।  
@@ -918,6 +1014,11 @@ Then the heroic Dussasana pierced the son of Virata with a crescent-shaped arrow
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तिरुगि अर्जुननु हद्दिन गरिय विशाल अलगुगळ बाणगळिंद अवन सुवर्णखचित बिल्लन्नु कत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य जिष्णुरुपावृत्य पृथुधारेण कार्मुकम्।  
@@ -937,6 +1038,11 @@ Then the heroic Dussasana pierced the son of Virata with a crescent-shaped arrow
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आमेलॆ ऐदु बाणगळिंद अवन ऎदॆगॆ हॊडॆदनु. पार्थन बाणगळिंद भादितनाद अवनु युद्धरंगवन्नु बिट्टु ओडि होदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -973,6 +1079,11 @@ Then the heroic Dussasana pierced the son of Virata with a crescent-shaped arrow
 Then Vikarna, the son of Dhritarashtra, pierced Arjuna--that slayer of hostile heroes, by means of sharp and straight arrows furnished with vulturine wings. But the son of Kunti within a moment hit him also in the forehead with straight shafts. And pierced by Arjuna, he fell down from his car.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रपुत्र विकर्णनु शत्रुवीररन्नु कॊल्लुव अर्जुननन्नु हद्दिन गरिगळ, हरित नेरगतिय बाणगळिंद हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं विकर्णः शरैस्तीक्ष्णैर्गृध्रपत्रैरजिह्मगैः ।  
@@ -992,6 +1103,11 @@ Then Vikarna, the son of Dhritarashtra, pierced Arjuna--that slayer of hostile h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अर्जुननु नेर्पडिसिद गिण्णिन बाणदिंद बेग अवन हणॆगॆ हॊडॆदनु. पॆट्टुतिंद अवनु रथदिंद बिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1016,6 +1132,11 @@ Then Vikarna, the son of Dhritarashtra, pierced Arjuna--that slayer of hostile h
 <details><summary>Ganguli</summary>
 
 And at this, Dussaha, supported by Vivingsati, covered Arjuna with a cloud of sharp arrows, impelled by the desire of rescuing his brother.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर युद्धदल्लि सोदररन्नु रक्षिस बयसिद दुःस्सहनु विविंशतियॊडगूडि पार्थनत्त नुग्गि तीक्ष्णबाणगळिंद अवनन्नु मुच्चिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1043,6 +1164,11 @@ And at this, Dussaha, supported by Vivingsati, covered Arjuna with a cloud of sh
 Dhananjaya, however, without the least anxiety, pierced both of them almost at the same instant by means of couple of keen-edged arrows and then slew the steeds of both.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनंजयनु उद्विग्ननागदे हद्दिन गरिगळिंद कूडिद हरित बाणगळिंद अवरिब्बरन्नू एककालदल्लि हॊडॆदु अवर कुदुरॆगळन्नु कॊंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावुभौ गार्ध्रपत्राभ्यां निशिताभ्यां धनंजयः।  
@@ -1066,6 +1192,11 @@ Dhananjaya, however, without the least anxiety, pierced both of them almost at t
 <details><summary>Ganguli</summary>
 
 And there upon, both those sons of Dhritarashtra, deprived of their steeds and their bodies mangled were taken away by the warrior behind them who had rushed forward with other cars.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुदुरॆगळु सत्तु, अवर देहगळु गायगॊळ्ळलु आ धृतराष्ट्रपुत्ररिब्बरन्नू अवर कालाळुगळु मुन्नुग्गि बेरॆ रथगळल्लि कॊंडॊय्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1093,6 +1224,11 @@ And there upon, both those sons of Dhritarashtra, deprived of their steeds and t
 Then the unvanquished Vibhatsu, the mighty son of Kunti, decked with diadem and sure of aim, simultaneously attacked all sides with his arrows.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सोलिल्लद, किरीटधारि, गुरितप्पद, बहाबलि अर्जुननु ऎल्ल दिक्कुगळन्नू आक्रमिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वा दिशश्चाभ्यपतद् बीभत्सुरपराजितः ।  
@@ -1102,6 +1238,11 @@ Then the unvanquished Vibhatsu, the mighty son of Kunti, decked with diadem and 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 किसीसे परास्त न होनेवाले किरीट-मालाधारी महाबली कुन्तीनन्दन अर्जुनका निशाना कभी चूकता नहीं था। वे उस सेनामें सब ओर विचरने लगे॥४६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि उत्तरगोग्रहदल्लि अर्जुनदुःशासनादियुद्धदल्लि ऐवत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

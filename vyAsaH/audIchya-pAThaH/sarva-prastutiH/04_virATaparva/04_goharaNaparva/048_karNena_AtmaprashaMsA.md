@@ -14,6 +14,11 @@ title_full = "048 कर्णकी आत्मप्रशंसापूर�
 
 कर्णकी आत्मप्रशंसापूर्ण अहंकारोक्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कर्णनु तानु अर्जुननन्नु ऎदुरिसि सोलिसुवॆनॆंदु पौरुषवन्नु कॊच्चिकॊळ्ळुवुदु (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "048 कर्णकी आत्मप्रशंसापूर�
 <details><summary>Ganguli</summary>
 
 "Karna said, 'I behold all these blessed ones, looking as if alarmed and panic-struck and unresolved and unwilling to fight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “ई ऎल्ल आयुष्मंतरू हॆदरिदवरंतॆ, तल्लणगॊंडवरंतॆ, युद्धमाडलु मनस्सिल्लदवरंतॆ मत्तु अस्थिररंतॆ कंडु बरुत्तिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _कर्ण बोला—_ मैं आप सब आयुष्मान�
 If he that is come is the king of the Matsyas or Vibhatsu, even I will resist him as the banks resist the swelling sea.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बंदिरुववनु मत्स्यनागिरलि अथवा अर्जुननागिरलि, अवनन्नु दडवु समुद्रवन्नु तडॆयुवंतॆ नानु तडॆयुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्येष राजा मत्स्यानां यदि बीभत्सुरागतः।  
@@ -87,6 +102,11 @@ If he that is come is the king of the Matsyas or Vibhatsu, even I will resist hi
 <details><summary>Ganguli</summary>
 
 Shot from my bow these straight and flying arrows, like gliding snakes, are all sure of aim.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न बिल्लिनिंद हॊरट, नेरगॊळिसिद गॆण्णुगळन्नुळ्ळ, सर्पगळंतॆ हरियुव बाणगळु ऎंदू व्यर्थवागि हिंदिरुगि बरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -117,6 +137,11 @@ Shot from my bow these straight and flying arrows, like gliding snakes, are all 
 <details><summary>Ganguli</summary>
 
 Discharged by my light hands, these keen-edged arrows furnished with golden wings shall cover Partha all over, like locusts shrouding a tree.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न पळगिद कैगळिंद हॊरडुव चिन्नद गरिय चूपु मॊनॆय बाणगळु मरवन्नु कवियुव मिडतॆगळंतॆ पार्थनन्नु कवियलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -150,6 +175,11 @@ Discharged by my light hands, these keen-edged arrows furnished with golden wing
 Strongly pressed by these winged arrows, the bow-string will cause these my leathern fences to produce sounds that will be heard to resemble those of a couple of kettle-drums.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गरिगळुळ्ळ बाणगळ मेलॆ बलवागि अप्पळिसिद हॆदॆयिंद नन्न कैगापिन मेलॆ उंटागुव भेरि बारिसिदंथ शब्धवन्नु शत्रुगळु केळलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शराणां पुङ्खसक्तानां मौर्व्याभिहतया दृढम्।  
@@ -180,6 +210,11 @@ Strongly pressed by these winged arrows, the bow-string will cause these my leat
 Having been engaged in ascetic austerities for the (last) eight and five years, Vibhatsu will strike me but mildly in this conflict, and the son of Kunti having become a Brahmana endued with good qualities, hath thus become a fit person to quietly receive shafts by thousands shot by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हदिमूरु वर्ष संयमदिंदिद्द अर्जुननु ईग युद्धदल्लि आसक्तियुळ्ळवनागि नन्नन्नु बलवागिये हॊडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समाहितो हि बीभत्सुर्वर्षाण्यष्टौ च पञ्च च।  
@@ -203,6 +238,11 @@ Having been engaged in ascetic austerities for the (last) eight and five years, 
 <details><summary>Ganguli</summary>
 
 This mighty bowman is indeed, celebrated over the three worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गुणशालि ब्राह्मणनंतॆ दानपात्रनागिरुव आ कुंतीपुत्रनु नानु बिडुव साविरारु बाणगळ समूहवन्नु स्वीकरिसलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -230,6 +270,11 @@ This mighty bowman is indeed, celebrated over the three worlds.
 I, too, am, by no means, inferior to Arjuna, that foremost of human beings. With golden arrows furnished with vulturine wings shot on all sides, let the firmament seem today to swarm with fire-flies. Slaying Arjuna in battle, I will discharge today that debt, difficult of repayments, but promised of old by me unto Dhritarashtra's son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवनु मूरुलोकगळल्लू प्रसिद्धनाद दॊड्ड बिल्लुगार. कुरुश्रेष्ठरे! नानु कूड ई अर्जुननिगॆ याव रीतियल्लू कडिमॆयिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष चैव महेष्वासस्त्रिषु लोकेषु विश्रुतः।  
@@ -249,6 +294,11 @@ I, too, am, by no means, inferior to Arjuna, that foremost of human beings. With
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु ऎल्ल कडॆगळल्लू बिडुव हद्दिन गरिगळिंद कूडिद चिन्नद बाणगळिंद आकाशवु मिंचु हुळुगळिंद तुंबिदंतागुवुदन्नु इंदु नोडिरि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -278,6 +328,11 @@ I, too, am, by no means, inferior to Arjuna, that foremost of human beings. With
 <details><summary>Ganguli</summary>
 
 When man is there, even amongst all the gods and the Asuras, that will endure to stand in the teeth of the straight arrows shot from my bow?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानिंदु युद्धदल्लि अर्जुननन्नु कॊंदु दुर्योधननिगॆ हिंदॆ मातुकॊट्टिद्दंतॆ अक्षयवाद ऋणवन्नु तीरिसिबिडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -316,6 +371,11 @@ When man is there, even amongst all the gods and the Asuras, that will endure to
 Let my flying arrows, winged and depressed at the middle, present the spectacle of the coursing of the fire-flies through the welkin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मध्यमार्गदल्लॆ कडिदुहोगि बाणगळ उदुरिद गरिगळ संचारवु आकाशदल्लि मिडतॆगळ संचारदंतॆ तोरलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तराच्छिद्यमानानां पुङ्खानां व्यतिशीर्यताम् ।  
@@ -344,6 +404,11 @@ Let my flying arrows, winged and depressed at the middle, present the spectacle 
 <details><summary>Ganguli</summary>
 
 Hard though he be as Indra's thunderbolt and possessed of the energy of the chief of the celestials, I will surely grind Partha, even as one afflicts an elephant by means of burning brands.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पंजुगळु आनॆयन्नु पीडिसुवंतॆ, इंद्रन वज्रायुधदंतॆ कठिनस्पर्शदवनू महेंद्रसमानवाद तेजस्सुळ्ळवनू आद आ पार्थनन्नु पीडिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -404,6 +469,13 @@ A heroic and mighty car-warrior as he is, and the foremost of all wielders of we
 Irresistible like fire, and fed by the fuel of swords, darts, and arrows, the blazing Pandava-fire that consumeth foes, will be extinguished even by myself who am like unto a mighty cloud incessantly dropping an arrowy shower,--the multitude of cars (I will lead) constituting its thunder, and the speed of my horses, the wind in advance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎदुरिसलागद, खड्ग, शक्ति, शरगळन्नु इंधनवागुळ्ळ, शत्रुगळन्नु सुट्टुहाकुवंतॆ ज्वलिसुव पांडवाग्नियु अवनु.
+
+कुदुरॆगळ वेगवे मुंदॆ होगुव गाळियागिरुव, रथगळ रभसवे गुडुगागियू बाणगळे मळॆयागियू उळ्ळ महामेघनागि नानु आ बॆंकियंतह पांडवनन्नु नंदिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमग्निमिव दुर्धर्षमसिशक्तिशरेन्धनम् ।  
@@ -429,6 +501,11 @@ Irresistible like fire, and fed by the fuel of swords, darts, and arrows, the bl
 <details><summary>Ganguli</summary>
 
 Discharged from my bow, my arrows like venomous snakes will pierce Partha's body, like serpent penetrating through an ant-hill. Pierced with well-tempered and straight shafts endued with golden wings and great energy, behold ye today the son of Kunti decked like a hill covered with Karnikara flowers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हावुगळु हुत्तवन्नु हॊगुवंतॆ नन्न बिल्लिनिंद हॊरडुव विषसर्प समान बाणगळु पार्थनन्नु तागलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -481,6 +558,11 @@ Discharged from my bow, my arrows like venomous snakes will pierce Partha's body
 Having obtained weapons from that best of ascetics--the son of Jamadagni, I would, relying on their energy, fight with even the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिश्रेष्ठ परशुरामनिंद अस्त्रवन्नु पडॆदिरुव नानु अदर सत्ववन्नु अवलंबिसि देवेंद्रनॊडनॆ कूड युद्धमाडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जामदग्न्यान्मया ह्यस्त्रं यत् प्राप्तमृषिसत्तमात्।  
@@ -500,6 +582,11 @@ Having obtained weapons from that best of ascetics--the son of Jamadagni, I woul
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुनन बावुटद तुदियल्लिरुव वानरनु इंदे नन्न भल्लॆयिंद हतनागि भयंकरवागि शब्धमाडुत्ता रथदिंद नॆलक्कुरळलि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -524,6 +611,11 @@ Having obtained weapons from that best of ascetics--the son of Jamadagni, I woul
 <details><summary>Ganguli</summary>
 
 Struck with my javelin, the ape stationed on his banner-top shall fall down today on the ground, uttering terrible cries. The firmament will today be filled with the cries of the (super-human) creatures stationed in the flagstaff of the foe, and afflicted by me, they will fly away in all directions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दिक्कुगळल्लि प्रतिष्ठितवागिरुव मत्तु शत्रुगळ ध्वजगळल्लि बंदु वासिसुव भूतगळु नन्निंद बाधॆगॊंडु हॊरडिसुव चीत्कारवु आगसवन्नु मुट्टलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -554,6 +646,11 @@ Struck with my javelin, the ape stationed on his banner-top shall fall down toda
 <details><summary>Ganguli</summary>
 
 I shall today pluck up by the roots the long-existing dart in Duryodhan's heart by throwing Arjuna down from his car.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु अर्जुननन्नु रथदिंद कॆडवि दुर्योधनन हृदयदल्लि बहुकालदिंद नाटिकॊंडिरुव मुळ्ळन्नु बेरुसहित कित्तु हाकुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -587,6 +684,11 @@ I shall today pluck up by the roots the long-existing dart in Duryodhan's heart 
 The Kauravas will today behold Partha with his car broken, his horses killed, his valour gone, and himself sighing like a snake.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुदुरॆगळु हतवागि रथहीनरागि पौरुषवन्नु कळॆदुकॊंड पार्थ हाविनंतॆ निट्टुसिरु बिडुवुदन्नु कौरवरु इंदु नोडलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हताश्वं विरथं पार्थं पौरुषे पर्यवस्थितम्।  
@@ -612,6 +714,11 @@ The Kauravas will today behold Partha with his car broken, his horses killed, hi
 Let the Kauravas, following their own will go away taking this wealth of kine, or, if they wish, let them stay on their cars and witness my combat.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बेकादरॆ कौरवरु केवल गोधनवन्नु तॆगॆदुकॊंडु होगिबिडलि अथवा रथगळल्लिद्दु नन्न युद्धवन्नु नोडलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामं गच्छन्तु कुरवो धनमादाय केवलम्।  
@@ -621,6 +728,11 @@ Let the Kauravas, following their own will go away taking this wealth of kine, o
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कौरवोंकी इच्छा हो, तो वे केवल गोधन लेकर यहाँसे चले जायँ अथवा अपने रथोंपर बैठे रहकर अर्जुनके साथ मेरा युद्ध देखें॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि उत्तरगोग्रहदल्लि कर्णविकत्थनदल्लि नल्वत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

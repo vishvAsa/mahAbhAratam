@@ -43,6 +43,11 @@ title_full = "033 भीमसेनका पुरुषार्थकी प
 
 भीमसेनका पुरुषार्थकी प्रशंसा करना और युधिष्ठिरको उत्तेजित करते हुए क्षत्रिय-धर्मके अनुसार युद्ध छेड़नेका अनुरोध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राजधर्मवन्नु तॊरॆदु नावु एकॆ काननदल्लि वासिसुत्तिद्देवॆ ऎंदु कुपितनागि भीमनु युधिष्ठिरनन्नु प्रश्निसिदनु (1-20). तन्नन्नू मत्तु मित्ररन्नू संकटक्कॊळपडिसुव धर्मवु धर्मवॆनिसिकॊळ्ळुवुदिल्ल; काम-अर्थ-धर्मगळन्नु क्रमवागि पालिसबेकॆंबुदे शास्त्रगळल्लि माडिट्ट विधियॆंदु हेळुवुदु (21-41). इतर जातियर धर्मवन्नु अनुसरिसुवुदक्किंत स्वधर्मवाद क्षत्रियधर्मवन्ने आचरिसबेकु ऎन्नुवुदु (42-60). तन्न सत्व बलदिंद पालन माडुवुदे तम्म पुरातन धर्मवॆंदू; अदन्नु साधिसुवाग अल्प पापगळन्नॆसगिदरू विपुलदक्षिणगळन्नित्तु यज्ञगळ मूलक निवारिसिकॊळ्ळबहुदॆंदु हेळुवुदु (61-77). इंदे हस्तिनापुरद मेलॆ धाळियिट्टु निन्न संपत्तन्नु हिंदॆ पडॆयॆंदु भीमनु युधिष्ठिरनिगॆ हेळुवुदु (78-85).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -61,6 +66,11 @@ title_full = "033 भीमसेनका पुरुषार्थकी प
 <details><summary>Ganguli</summary>
 
 'Vaisampayana said, "Hearing these words of Yajnaseni, Bhimasena, sighing in wrath, approached the king and addressed him, saying, 'Walk, O monarch, in the customary path trodden by good men, (before thee) in respect of kingdoms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “याज्ञसेनिय मातुगळन्नु केळिद भीमसेननु अति कुपितनागि निट्टुसिरु बिडुत्ता कृद्धनागि राजनिगॆ हेळिदनु: “सत्पुरुषरिगॆ उचितवाद राजधर्मद मार्गदल्लि नडॆ! धर्म, काम मत्तु अर्थहीनरागि हीगॆ एकॆ तपोवनदल्लि वासिसुत्तिद्देवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -130,6 +140,11 @@ What do we gain by living in the asylum of ascetics, thus deprived of virtue, pl
 It is not by virtue, nor by honesty, nor by might, but by unfair dice, that our kingdom hath been snatched by Duryodhana. Like a weak offal-eating jackal snatching the prey from mighty lions, he hath snatched away our kingdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु नम्म राज्यवन्नु धर्मदिंद अथवा प्रामाणिकतॆयिंद अथवा वीरतनदिंद तॆगॆदुकॊळ्ळलिल्ल. अवनु मोसद जूजिन मूलक अपहरिसलिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव धर्मेण तद् राज्यं नार्जवेन न चौजसा।  
@@ -154,6 +169,11 @@ It is not by virtue, nor by honesty, nor by might, but by unfair dice, that our 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु दुर्बल नरियु बलवंत सिंहद बायियिंद हसिमांसद तुंडन्नु कसिदुकॊंडंतॆ नम्म राज्यवन्नु नम्मिंद कसिदुकॊळ्ळलायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +210,11 @@ It is not by virtue, nor by honesty, nor by might, but by unfair dice, that our 
 Why, O monarch, in obedience to the trite merit of sticking to a promise, dost thou suffer such distress, abandoning that wealth which is the source of both virtue and enjoyments? It was for thy carelessness, O king, that our kingdom protected by the wielder of the Gandiva and therefore, incapable of being wrested by Indra himself, was snatched from us in our very sight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! धर्मवॆंब हरिदुहोद चादरवन्नु हॊद्दु धर्म मत्तु कामगळिगॆ मूलवाद अर्थवन्नु बिसाडि ई दट्ट काडिनल्लि एकॆ परितपिसुत्तिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मलेशप्रतिच्छन्नः प्रभवं धर्मकामयोः ।  
@@ -214,6 +239,11 @@ Why, O monarch, in obedience to the trite merit of sticking to a promise, dost t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गांडीव धनुस्सन्नु हिडिद अर्जुननिंद रक्षिसल्पट्ट नम्म राज्यवन्नु शक्रनू कसिदुकॊळ्ळलु असाध्यनागिरुवाग, निन्न अनुयायिगळाद नावु नोडुत्तिद्दंतॆये नम्मिंद अदन्नु अपहरिसलायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -248,6 +278,11 @@ Why, O monarch, in obedience to the trite merit of sticking to a promise, dost t
 <details><summary>Ganguli</summary>
 
 It was for thee, O monarch, that, ourselves living, our prosperity was snatched away from us like a fruit from one unable to use his arms, or like kine from one incapable of using his legs. Thou art faithful in the acquisition of virtue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कैयिल्लदवनु बिल्वद हण्णन्नु कित्तुकॊंडंतॆ मत्तु कुंटनु हसुवन्नु कद्दुकॊंडु होदंतॆ, निन्न कारणदिंद, नाविल्लरू जीवंतविरुवागले नम्म ऐश्वर्यवन्नु अपहरिसिकॊंडु होदरल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -285,6 +320,11 @@ It was for thee, O monarch, that, ourselves living, our prosperity was snatched 
 It was to please thee, O Bharata, that we have suffered ourselves to be overwhelmed with such dire calamity. O bull of the Bharata race, it was because we were subject to thy control that we are thus tearing the hearts of our friends and gratifying our foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! धर्मदल्लिये नडॆयुवुदरल्लि सुखवन्नु पडॆयुव निनगॆ इष्टवादुदन्नु माडलॆंदु नावु ई महा व्यसनवन्नु सहिसिकॊंडिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवतः प्रियमित्येवं महद् व्यसनमीदृशम्।  
@@ -314,6 +354,11 @@ It was to please thee, O Bharata, that we have suffered ourselves to be overwhel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! निन्न सिद्धांतवन्नु अनुसरिसि नावु नम्म मित्ररिंद दूररागि शत्रुगळिगॆ आनंदवन्नु नीडुत्तिद्देवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -356,6 +401,11 @@ It was to please thee, O Bharata, that we have suffered ourselves to be overwhel
 That we did not, in obedience to thee, even then slay the sons of Dhritarashtra, is an act of folly on our part that grieveth me sorely. This thy abode, O king, in the woods, like that of any wild animal, is what a man of weakness alone would submit to.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न शास्त्रवन्नु स्वीकरिसि अंदे नावु धार्तराष्ट्ररन्नु कॊल्लदे इद्दुदे तप्पागि होयितु. अदक्कागिये नावु ई दुष्कृतवन्नु अनुभविसुत्तिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद् वयं न तदैवैतान् धार्तराष्ट्रान् निहन्महि।  
@@ -384,6 +434,11 @@ That we did not, in obedience to thee, even then slay the sons of Dhritarashtra,
 <details><summary>Ganguli</summary>
 
 Surely, no man of might would ever lead such a life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मृगदंतॆ जीविसुत्तिरुवुदन्नु नोडु. राजन्!  वीररल्लदवरु ई रीति नडॆदुकॊळ्ळुत्तारॆये हॊरतु बलविरुववरु हीगॆ नडॆदुकॊळ्ळुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -421,6 +476,11 @@ Surely, no man of might would ever lead such a life.
 This thy course of life is approved neither by Krishna, nor Vibhatsu, nor by Abhimanyu, nor by the Srinjayas, nor by myself, nor by the sons of Madri. Afflicted with the vows, thy cry is Religion!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न ई नडतॆयन्नु कृष्णनागली, बीभत्सुवागली, अभिमन्युवागली, सृंजयनागली, नानागली मत्तु ई इब्बरु माद्री सुतरागली खंडितवागियू अनुमोदिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यां न कृष्णो न बीभत्सुर्नाभिमन्युर्न सृंजयाः।  
@@ -444,6 +504,11 @@ This thy course of life is approved neither by Krishna, nor Vibhatsu, nor by Abh
 <details><summary>Ganguli</summary>
 
 Religion!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु धर्म धर्म ऎंदु सततवू व्रतनिरतनागिरुत्तीयॆ. राजन्! ई जीवन कष्टवन्नु सहिसलागदॆ निरासॆयुंटागि ई विधद नपुंसक जीवनवन्नु अवलंबिसिल्ल ताने?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -481,6 +546,11 @@ Religion!
 Hast thou from despair been deprived of thy manliness? Cowards alone, unable to win back their prosperity, cherish despair, which is fruitless and destructive of one's purposes. Thou hast ability and eyes. Thou seest that manliness dwelleth in us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्बलरादवरु मात्र तावु कळॆदुकॊंड संपत्तन्नु पुनः पडॆयलु असमर्थरागि निराशॆहॊंदुत्तारॆ. जीवनदल्लि निराशॆयु सर्वघातकवादुदु मत्तु निष्फलवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्मनुष्या हि निर्वेदमफलं स्वार्थघातकम्।  
@@ -509,6 +579,11 @@ Hast thou from despair been deprived of thy manliness? Cowards alone, unable to 
 <details><summary>Ganguli</summary>
 
 It is because thou hast adopted a life of peace that thou feelest not this distress.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! निनगॆ दूरदृष्ठियिदॆ मत्तु शक्तनागिरुवॆ. नावु पराक्रमिगळॆंदु निनगॆ गॊत्तु. आदरू शांतपरनाद नीनु आगिरुव अनर्थवन्नु अर्थमाडिकॊळ्ळुत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -542,6 +617,11 @@ It is because thou hast adopted a life of peace that thou feelest not this distr
 These Dhritarashtras regard us who are forgiving, as really incompetent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तुंबा क्षमापररागिरुव नम्मन्नु धार्तराष्ट्ररु अशक्तरॆंदे तिळिदुकॊंडिद्दारॆ. इदु रणदल्लि सायुवुदक्किंतलू दुःखतरवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मानमी धार्तराष्ट्राः क्षममाणानलं सतः।  
@@ -571,6 +651,11 @@ These Dhritarashtras regard us who are forgiving, as really incompetent.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नेरवागि, हिंदिरुगदे, अल्लिये युद्धमाडिद्दरॆ चॆन्नागिरुत्तित्तु. नावॆल्लरू सत्तरू नंतर श्रेयवाद लोकगळन्नु पडॆयुत्तिद्दॆवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -604,6 +689,11 @@ This, O king, grieveth me more than death in battle. If we all die in fair fight
 Our kingdom wrested from us, if we engage in battle, our deeds when known to the world will procure for us fame and not slander. And that virtue, O king, which tortureth one's own self and friends, is really no virtue. It is rather vice, producing calamities. Virtue is sometimes also the weakness of men. And though such a man might ever be engaged in the practice of virtue, yet both virtue and profit forsake him, like pleasure and pain forsaking a person that is dead. He that practiseth virtue for virtue's sake always suffereth. He can scarcely be called a wise man, for he knoweth not the purposes of virtue like a blind man incapable of perceiving the solar light. He that regardeth his wealth to exist for himself alone, scarcely understandeth the purposes of wealth. He is really like a servant that tendeth kine in a forest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अथवा अवरन्नु संहरिसि नम्म भूमि सर्ववन्नू हिंदॆ तॆगॆदुकॊंडिद्दरॆ अदू श्रेयस्करवे आगुत्तिरलिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा वयमेवैतान् निहत्य भरतर्षभ।  
@@ -629,6 +719,11 @@ Our kingdom wrested from us, if we engage in battle, our deeds when known to the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नम्म धर्मदंतॆ नडॆदुकॊळ्ळबेकॆंदरॆ, विपुल कीर्तियन्नु बयसिदरॆ, वैरिगळन्नु ऎदुरिसि कार्यनिरतरागुवुदे सर्वथा ऒळ्ळॆयदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वथा कार्यमेतन्नः स्वधर्ममनुतिष्ठताम् ।  
@@ -653,6 +748,11 @@ Our kingdom wrested from us, if we engage in battle, our deeds when known to the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अन्यरिंद अपहृतवाद राज्यक्कागि नावु युद्धमाडिदॆवॆंदरॆ नावु सरियादुदन्ने माडिदॆवॆंदु तिळियुत्तारॆ. ऎल्लरू हॊगळुत्तारॆये हॊरतु निंदिसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -683,6 +783,11 @@ Our kingdom wrested from us, if we engage in battle, our deeds when known to the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्नन्नू मत्तु मित्ररन्नू संकटक्कॊळपडिसुव धर्मवु धर्मवॆनिसुवुदे? राजन्! अदु धर्मवल्ल, कुधर्म. यावागलू धर्मवॆंदु कुळितिरुव पुरुषनन्नु धर्मवे दुर्बलनन्नागि माडिबिडुत्तदॆ. सत्तवनन्नु दुःखसुखगळु परित्यजिसुवंतॆ दुर्बलनादवनन्नु धर्मार्थगळॆरडू तॊरॆयुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -750,6 +855,11 @@ Our kingdom wrested from us, if we engage in battle, our deeds when known to the
 He again that pursueth wealth too much without pursuing virtue and enjoyments, deserveth to be censured and slain by all men. He also that ever pursueth enjoyments without pursuing virtue and wealth, loseth his friends and virtue and wealth also.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मक्कागि कष्टपडुवुदु पंडितन धर्मवल्ल. ऒब्ब कुरुडनु सूर्यन बॆळकन्नु अरियदे इरुवंतॆ अंथवनु धर्मद अर्थवन्नु तिळिदुकॊंडिरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य धर्मो हि धर्मार्थं क्लेशभाङ् न स पण्डितः।  
@@ -785,6 +895,11 @@ He again that pursueth wealth too much without pursuing virtue and enjoyments, d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदरंतॆ केवल ऐश्वर्यक्कागिये हणद संपादनॆ माडुववनु हणद प्रयोजनवन्नु तिळियलारनु. अरण्यदल्लि कूलिगागि दनगळन्नु कायुव गोपालकनंतॆ अवनु हणद रक्षणॆयल्लि मात्र आसक्तनागिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -829,6 +944,11 @@ Destitute of virtue and wealth such a man, indulging in pleasure at will, at the
 It is for these reasons that they that are wise are ever careful of both virtue and wealth, for a union of virtue and wealth is the essential requisite of pleasure, as fuel is the essential requisite of fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अतियागि हणवन्नु संपादनॆ माडुववनु, इतर ऎरडु गुरिगळन्नु (धर्म मत्तु काम) निर्लक्षिसिदरॆ सर्वजीविगळिंदलू वध्य मत्तु ब्राह्मणनन्नु कॊंदवनष्टु ऎल्लर निंदॆगॆ पात्रनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिवेलं हि योऽर्थार्थी नेतरावनुतिष्ठति।  
@@ -859,6 +979,11 @@ It is for these reasons that they that are wise are ever careful of both virtue 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये, सदा कामगळन्नु पूरैसुवुदरल्लि तॊडगि, इतर ऎरडु पुरुषार्थगळन्नु निर्लक्षिसुववनिगॆ मित्ररु इल्लवागुत्तारॆ मत्तु अवनु धर्म मत्तु अर्थगळॆरडन्नू कळॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सततं यश्च कामार्थी नेतरावनुतिष्ठति।  
@@ -887,6 +1012,11 @@ It is for these reasons that they that are wise are ever careful of both virtue 
 <details><summary>Ganguli</summary>
 
 Pleasure hath always virtue for its root, and virtue also is united with pleasure. Know, O monarch, that both are dependent on each other like the ocean and the clouds, the ocean causing the clouds and the clouds filling the ocean. The joy that one feeleth in consequence of contact with objects of touch or of possession of wealth, is what is called pleasure.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्म मत्तु अर्थहीननादवनु कामगळन्नु पूरैसिकॊंड नंतर, कॊळवु बत्तिहोगुव तनक कामदल्लि रमिसुत्तिरुव मीनिनंतॆ सायुवुदु सत्य.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -919,6 +1049,11 @@ Pleasure hath always virtue for its root, and virtue also is united with pleasur
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई कारणदिंदले पंडितरु धर्मार्थगळ विषयदल्लि बहळ जागरूकतॆयिंदिरुत्तारॆ. अग्निगॆ अरणियु प्रकृतियागिरुवंतॆ कामप्राप्तिगॆ धर्मार्थगळॆरडू मुख्यांगगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् धर्मार्थयोर्नित्यं न प्रमाद्यन्ति पण्डिताः।  
@@ -947,6 +1082,11 @@ Pleasure hath always virtue for its root, and virtue also is united with pleasur
 <details><summary>Ganguli</summary>
 
 It existeth in the mind, having no corporeal existence that one can see. He that wisheth (to obtain) wealth, seeketh for a large share of virtue to crown his wish with success. He that wisheth for pleasure, seeketh wealth, (so that his wish may be realised). Pleasure however, yieldeth nothing in its turn.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्थवू सर्वथा धर्मद मूलवागिरबेकु. अदरंतॆ धर्मवू अर्थप्रयोजनवुळ्ळद्दागिरबेकु. समुद्रवु मोडवन्नू, मोडवु समुद्रवन्नू अवलंबिसिकॊंडिरुवंतॆ धर्मार्थगळॆरडू ऒंदन्नॊंदु अवलंबिसि निंतिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -978,6 +1118,11 @@ It existeth in the mind, having no corporeal existence that one can see. He that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्रव्यार्थगळ स्पर्षसंयोगदिंदले प्रीति (काम) उंटागुत्तदॆ. कामवॆंबुदु केवल मनस्सिनल्लिरुवुदे हॊरतु अदक्कॆ बेरॆय शरीरविल्ल. अदु अनंग. यारू अदन्नु नोडलु साध्यविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1012,6 +1157,11 @@ It existeth in the mind, having no corporeal existence that one can see. He that
 <details><summary>Ganguli</summary>
 
 One pleasure cannot lead to another, being its own fruit, as ashes may be had from wood, but nothing from those ashes in their turn. And, O king, as a fowler killeth the birds we see, so doth sin slay the creatures of the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अर्थवन्नु अरसुव पुरुषनु अदन्नु धर्मदिंद पडॆयुत्तानॆ. कामार्थियु अदन्नु अर्थदिंद पडॆयुत्तानॆ. आदरॆ कामदिंद ऎनन्नु पडॆयलू साध्यविल्ल. याकॆंदरॆ, कामदिंद इन्नॊंदु कामवु फलवागि हुट्टुवुदिल्ल. कामवन्ने फलवॆंदु उपभोगमाडुवुदरिंद कट्टिगॆयन्नु सुट्टरॆ भस्मवे उळिदुकॊळ्ळुवंतॆ कामदिंद बेरॆ एनु फलवू दॊरॆयुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1071,6 +1221,13 @@ One pleasure cannot lead to another, being its own fruit, as ashes may be had fr
 He, therefore, who misled by pleasure or covetousness, beholdeth not the nature of virtue, deserveth to be slain by all, and becometh wretched both here and here-after.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई अरण्यदल्लिरुव पक्षिगळन्नु बेडनु हेगॆ हिंसॆपडिसुत्तानो हागॆ अधर्मवु लोकद जीविगळन्नु हिंसिसुत्तदॆ.
+
+कामलोभगळिगॆ अधीननागि धर्मद निजस्वरूपवन्नु यारु तिळियुवुदिल्लवो अवनु वधार्ह. इह-परगळॆरडरल्लू अवनु दुर्मतियॆनिसिकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमाञ्छकुनकान् राजन् हन्ति वैतंसिको यथा।  
@@ -1118,6 +1275,11 @@ He, therefore, who misled by pleasure or covetousness, beholdeth not the nature 
 It is evident, O king, that thou knowest that pleasure may be derived from the possession of various objects of enjoyment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अर्थवॆंदरॆ द्रव्यपरिग्रह ऎन्नुवुदु निनगॆ तिळिदे इदॆ. अर्थद निजस्वरूपवन्नू विकृतियन्नू नीनु चॆन्नागि तिळिदुकॊंडिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यक्तं ते विदितो राजन्नर्थो द्रव्यपरिग्रहः।  
@@ -1159,6 +1321,11 @@ It is evident, O king, that thou knowest that pleasure may be derived from the p
 Thou also well knowest their ordinary states, as well as the great changes they undergo.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृद्धाप्यदल्लि अथवा मरणकालदल्लि ऐश्वर्यवु नाशवादरॆ अनर्थऎंदु तिळियुत्तारॆ. अंथह परिस्थिति ईग नम्मदागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य नाशे विनाशे वा जरया मरणेन वा।  
@@ -1193,6 +1360,11 @@ Thou also well knowest their ordinary states, as well as the great changes they 
 <details><summary>Ganguli</summary>
 
 At their loss or disappearance occasioned by decrepitude or death, ariseth what is called distress. That distress, O king, hath now overtaken us. The joy that ariseth from the five senses, the intellect and the heart, being directed to the objects proper to each, is called pleasure. That pleasure, O king, is, as I think, one of the best fruits of our actions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पंचेंद्रियगळु, मनस्सु मत्तु हृदयवु विषयदल्लि तॊडगिदाग उंटागुवुदे काम. ऎल्ल कर्मगळिंद दॊरॆयुव उत्तम फलवे काम ऎंदु नन्न अभिप्राय.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1235,6 +1407,17 @@ At their loss or disappearance occasioned by decrepitude or death, ariseth what 
 "Thus, O monarch, one should regard virtue, wealth and pleasure one after another. One should not devote one self to virtue alone, nor regard wealth as the highest object of one's wishes, nor pleasure, but should ever pursue all three. The scriptures ordain that one should seek virtue in the morning, wealth at noon, and pleasure in the evening.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंदले धर्म, अर्थ, कामगळन्नु बेरॆ बेरॆयागि नोडबारदु. मनुष्यनु मॊदलु धर्मपरनागिद्दु नंतर अर्थवन्नु पडॆदु तदनंतर कामवन्नु पूरैसिकॊळ्ळबेकु. यावागलू ई मूरन्नू सेविसबेकु[^bmr_03_034_34_1].
+
+[^bmr_03_034_34_1]: भारतदर्शन: ई कारणदिंदले धर्मार्थकामगळु हिरियरिंद अनुक्रमवागि हेळल्पट्टिवॆ. धर्मदिंद अर्थप्राप्तियू अर्थदिंद कामप्राप्तियू आगुत्तदॆ. यारे आगली केवल धर्मवन्ने अनुसरिसुत्ता अर्थ-कामगळन्नु तिरस्करिसबारदु. अर्थवन्ने आश्रयिसि धर्म-कामगळन्नु बिडबारदु. अथवा केवल कामियागि धर्मार्थगळन्नू अलक्षिसबारदु.
+
+दिनद मॊदलभागदल्लि धर्मवन्नू, मध्यभागदल्लि धनवन्नू मत्तु अंत्यदल्लि कामवन्नू आचरिसबेकु. इदे शास्त्रगळु माडिट्ट विधि[^bmr_03_034_34_2].
+
+[^bmr_03_034_34_2]: भारत दर्शन: दिनद पूर्वाह्णदल्लि धर्मकार्यगळन्नु माडबेकु, मध्याह्नदल्लि धनार्जनॆयन्नु माडबेकु, सायंकालदल्लि तन्न मनोगतवाद अभिलाषॆयन्नु पूरैसिकॊळ्ळबेकु. हीगॆ माडबेकॆंबुदे शास्त्रविधियागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेव पृथग् दृष्ट्वा धर्मार्थौ काममेव च ॥ ३८ ॥  
@@ -1275,6 +1458,11 @@ At their loss or disappearance occasioned by decrepitude or death, ariseth what 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु कामवन्नु अरसबेकु, मध्यदल्लि अर्थवन्नु पडॆयबेकु मत्तु जीवनद कॊनॆय भागदल्लि धर्मवन्नु पालिसबेकु. ऒंदाद नंतर इन्नॊंदु. इदे शास्त्रगळु माडिट्ट विधि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामं पूर्वे धनं मध्ये जघन्ये धर्ममाचरेत्।  
@@ -1310,6 +1498,11 @@ At their loss or disappearance occasioned by decrepitude or death, ariseth what 
 The scriptures also ordain that one should seek pleasure in the first portion of life, wealth in the second, and virtue in the last. And, O thou foremost of speakers, they that are wise and fully conversant with proper division of time, pursue all three, virtue, wealth, and pleasure, dividing their time duly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातनाडुववरल्लि श्रेष्ठने! धर्म, अर्थ, कामगळन्नु यथावत्तागि कालक्कॆ सरियागि विभजनॆ माडि कालवन्नरित पंडितनु ई मूरन्नू सेविसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मं चार्थं च कामं च यथावद् वदतां वर।  
@@ -1335,6 +1528,11 @@ The scriptures also ordain that one should seek pleasure in the first portion of
 <details><summary>Ganguli</summary>
 
 O son of the Kuru race, whether independence of these (three), or their possession is the better for those that desire happiness, should be settled by thee after careful thought.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! कुरुनंदन! सुखवन्नु अरसुववनिगॆ सर्वपरित्यागवु ऒळ्ळॆयदो अथवा साधिसुवुदु ऒळ्ळॆयदो ऎन्नुवुदक्कॆ बुद्धियुपयोगिसि उत्तरवन्नु कंडुकॊळ्ळुबेकु. राजन्! अदन्नु निर्धरिसिद नंतर तक्षणवे मॊदलनॆयदन्नु माडबेकु अथवा साधनॆगॆ प्रयत्निसबेकु. याकॆंदरॆ इवॆरडर मध्यॆ ओलाडुववन जीवनवु रोगिष्टन दुःखक्कॆ समानवादुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1382,6 +1580,11 @@ O son of the Kuru race, whether independence of these (three), or their possessi
 And thou shouldst then, O king, unhesitatingly act either for acquiring them, or abandoning them all. For he who liveth wavering between the two doubtingly, leadeth a wretched life. It is well known that thy behaviour is ever regulated by virtue. Knowing this thy friends counsel thee to act.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु धर्मवन्नु तिळिदिद्दीयॆ मत्तु सदा धर्मदल्लिये नडॆदुकॊंडु बंदिद्दीयॆ. निन्न स्नेहितरु निन्नन्नु अर्थमाडिकॊंडिद्दारॆ मत्तु निन्न कर्मचोदनॆयन्नु प्रशंसिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदितश्चैव मे धर्मः सततं चरितश्च ते।  
@@ -1412,6 +1615,11 @@ And thou shouldst then, O king, unhesitatingly act either for acquiring them, or
 Gift, sacrifice, respect for the wise, study of the Vedas, and honesty, these, O king, constitute the highest virtue and are efficacious both here and hereafter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! दान, यज्ञ, संतर पूजॆ, वेदधारण, मार्जव इवॆल्लवू फलवन्नु नीडुव उत्तम धर्मवे सरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानं यज्ञाः सतां पूजा वेदधारणमार्जवम्।  
@@ -1431,6 +1639,11 @@ Gift, sacrifice, respect for the wise, study of the Vedas, and honesty, these, O
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ राजन्! अर्थविहीननादवनु (बडवनु) इदन्नु (धर्मवन्नु) सेविसलु शक्तनागुवुदिल्ल. पुरुषव्याघ्र! बेरॆ यावुदु इद्दरू ई गुणगळन्नु संपूर्णवागि इरिसिकॊळ्ळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1470,6 +1683,11 @@ These virtues, however, cannot be attained by one that hath no wealth, even if, 
 There is nothing higher than virtue. And virtue, O king, is attainable by one that hath plenty of wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई जगत्तिन मूल धर्म. धर्मक्किंत हिरिदादुदु बेरॆ यावुदू इल्ल. राजन्! मत्तु ई धर्मवन्नु महा संपत्तिनिंद मात्र सेविसलु साध्य.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्ममूलं जगद् राजन् नान्यद् धर्माद्‌ विशिष्यते।  
@@ -1489,6 +1707,11 @@ There is nothing higher than virtue. And virtue, O king, is attainable by one th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अंथह संपत्तन्नु बेडुवुदरिंदागली दीनतॆयिंदागली ऎंदू पडॆयलिक्कागुवुदिल्ल. राजन्! केवल सदा धर्मबुद्धियिंद मात्र अदन्नु संपादिसलु शक्य.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1525,6 +1748,11 @@ There is nothing higher than virtue. And virtue, O king, is attainable by one th
 Wealth cannot be earned by leading a mendicant life, nor by a life of feebleness. Wealth, however, can be earned by intelligence directed by virtue. In thy case, O king, begging, which is successful with Brahmanas, hath been forbidden.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजरिगॆ सिद्धियन्नु तरुव याचनॆयु निनगॆ निषिद्धवादुदु. आदुदरिंद, पुरुषर्षभ! निन्न तेजस्सिनिंद संपत्तिन निन्न कॊरतॆयन्नु पूरैसिको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिषिद्धा हि ते याच्ञा यया सिद्ध्यति वै द्विजः।  
@@ -1559,6 +1787,11 @@ Wealth cannot be earned by leading a mendicant life, nor by a life of feebleness
 <details><summary>Ganguli</summary>
 
 Therefore, O bull amongst men, strive for the acquisition of wealth by exerting thy might and energy. Neither mendicancy, nor the life of a Sudra is what is proper for thee. Might and energy constitute the virtue of the Kshatriya in especial. Adopt thou, therefore, the virtue of thy order and slay the enemies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भिक्षाटनॆ माडुवुदागली, वैश्यर अथवा शूद्रर जीवनवन्नु अनुसरिसुवुदागली क्षत्रियरिगॆ सरियादुदल्ल. क्षत्रियरिगॆ अवन ऎदॆय बलवे अतिदॊड्ड धर्म.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1620,6 +1853,11 @@ Destroy the might of Dhritarashtra's sons, O son of Pritha, with my and Arjuna's
 <details><summary>Ganguli</summary>
 
 Acquire sovereignty, therefore, for it behoveth thee not to live in a state of inferiority.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उदारतॆये धर्मवॆंदु तिळिद विद्वांसरु हेळुत्तारॆ. उदारतॆयन्नु निन्नदागिसि अदरमेलॆ स्थिरनागि निल्लु. राजेंद्र! ऎद्देळु! सनातन धर्मवन्नु नीनु तिळिदिद्दीयॆ. इतररिगॆ कष्टकॊडुव क्रूर कर्मगळन्नु कॊनॆगॊळिसले नीनु हुट्टिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1693,6 +1931,11 @@ Acquire sovereignty, therefore, for it behoveth thee not to live in a state of i
 Awake, O king, and understand the eternal virtues (of the order).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजापालनॆयिंद नीनु पडॆयुव फलवन्नु यारू निंदिसलाररु. राजन्! इदे धातनु नमगॆ विहिसिद सनातन धर्मवल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजापालनसम्भूतं फलं तव न गर्हितम्।  
@@ -1712,6 +1955,11 @@ Awake, O king, and understand the eternal virtues (of the order).
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! इदरिंद नीनु विचलितनादरॆ लोकद हास्यक्कॆ ऒळपडुत्तीयॆ. याकॆंदरॆ, स्वधर्मक्कॆ हॊरतागि नडॆदुकॊळ्ळुव मनुष्यरन्नु प्रशंसिसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1743,6 +1991,11 @@ Awake, O king, and understand the eternal virtues (of the order).
 By birth thou belongest to an order whose deeds are cruel and are a source of pain to man.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न हृदयवन्नु क्षत्रिय हृदयवन्नागिसि मनस्सिनल्लिरुव दुर्बलतॆयन्नु कित्ति हाकु. कौंतेय! वीर्यवन्नु तोरिसु मत्तु होराडबेकाद युद्धवन्नु होराडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स क्षात्रं हृदयं कृत्वा त्यक्त्वेदं शिथिलं मनः।  
@@ -1767,6 +2020,11 @@ By birth thou belongest to an order whose deeds are cruel and are a source of pa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! केवल धर्मात्मनागिद्दुकॊंडु याव राजनू पृथ्वियन्नु गॆल्ललिल्ल अथवा संपत्तन्नु गळिसलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1801,6 +2059,13 @@ By birth thou belongest to an order whose deeds are cruel and are a source of pa
 <details><summary>Ganguli</summary>
 
 Cherish thy subjects and reap the fruit thereof.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरियु तन्न आहारवन्नु पडॆयुवंतॆ, क्षुद्ररू लोभिगळू आद जनरिगॆ सिहिमातुगळन्नित्तु मोसमाडि राज्यवन्नु तॆगॆदुकॊळ्ळबेकागुत्तदॆ[^bmr_03_034_34_3].
+
+[^bmr_03_034_34_3]: भारतदर्शन: बेडनु काडुप्राणिगळिगॆ आहारवन्नु ऎरचि अवु बंदॊडनॆये बलॆयन्नु बीसि अवुगळन्नु हिडियुवंतॆ अथवा बॆस्तनु गाळक्कॆ हुळुवन्नु कटि अदन्नु नीरिनल्लि बिट्टु मीनु हिडियुवंतॆ, राजरु शत्रुपक्षदल्लिरुव अधिकारिगळन्नु एकांतदल्लि संधिसि, अवरिगॆ यथेच्छ धन-कनक-वस्तु-वाहनगळन्नु कॊडुवुदागि मातुकॊट्टु, अवरन्नु शत्रुराजनिंद बेर्पडिसि, शत्रुराज्यद रहस्यगळन्नु तिळिदु, शत्रुराजरन्नु पराभवगॊळिसि राज्यवन्नु वशपडॆदुकॊळ्ळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1840,6 +2105,11 @@ That can never be a reproach. Even this, O king, is the virtue ordained by God h
 Therefore, O thou of the Kuru race, making thy heart what it ought to be, agreeably to the order to which thou belongest, and casting away this course of feebleness, summon thy energy and bear thy weight like one that beareth it manfully. No king, O monarch, could ever acquire the sovereignty of the earth or prosperity or affluence by means of virtue alone. Like a fowler earning his food in the shape of swarms of little easily-tempted game, by offering them some attractive food, doth one that is intelligent acquire a kingdom, by offering bribes unto low and covetous enemies. Behold, O bull among kings, the Asuras, though elder brothers in possession of power and affluence, were all vanquished by the gods through stratagem. Thus, O king, everything belongeth to those that are mighty. And, O mighty-armed one, slay thy foes, having recourse to stratagem.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवर्षभ! देवतॆगळ अण्णंदिराद, अवरिगिंत मॊदले हुट्टिद्द, ऎल्ल रीतियल्लियू सुसमृद्धरागिद्द असुररन्नु देवतॆगळु मोसदिंदले सोलिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातरः पूर्वजाताश्च सुसमृद्धाश्च सर्वशः।  
@@ -1859,6 +2129,11 @@ Therefore, O thou of the Kuru race, making thy heart what it ought to be, agreea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महीपते! महाबाहो! सर्ववू बलशालिगे सेरिद्दु ऎंदु तिळिदु, मोसदिंद निन्न शत्रुगळन्नु गॆल्लुवुदे श्रेष्ठ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1895,6 +2170,11 @@ Therefore, O thou of the Kuru race, making thy heart what it ought to be, agreea
 There is none equal unto Arjuna in wielding the bow in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि धनुर्धर अर्जुनन समनाद इन्नॊब्ब योधनिल्ल. गदाधरनाद नन्न समनादवरु यारिद्दारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्यर्जुनसमः कश्चिद् युधि योद्धा धनुर्धरः।  
@@ -1920,6 +2200,11 @@ There is none equal unto Arjuna in wielding the bow in battle.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! पांडव! उत्तम बलशालियू कूड तन्न सत्वद आधारद मेलॆये युद्धवन्नु माडुत्तानॆ. नीनू कूड प्रमाणदिंदल्लदे, उत्साहदिंदल्लदे, सत्वदिंद होराडु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1962,6 +2247,11 @@ There is none equal unto Arjuna in wielding the bow in battle.
 Nor is there anybody that may be equal unto me in wielding the mace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्ववे अर्थद मूल मत्तु इदक्कॆ हॊरतादुदु सुळ्ळु. छळिगालदल्लि मरद नॆरळिनंतॆ इदु सुळ्ळल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्त्वं हि मूलमर्थस्य वितथं यदतोऽन्यथा।  
@@ -1991,6 +2281,11 @@ Nor is there anybody that may be equal unto me in wielding the mace.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! बीजवन्नु बित्तुव हागॆ संपत्तन्नु पडॆयबेकॆंदरॆ स्वल्प संपत्तन्नु त्यागमाडबेकागुत्तदॆ. इदरल्लि निनगॆ संशयविल्लदिरलि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2033,6 +2328,11 @@ Nor is there anybody that may be equal unto me in wielding the mace.
 Strong men, O monarch, engage in battle depending on their might, and not on the force of numbers nor on information of the enemy's plans procured through spies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ यावुदरल्लि हाकिद बंडवाळदष्टे अथवा अदक्किंतलू कडिमॆ दॊरॆयुत्तदॆयो अल्लि बंडवाळवन्नु हाकबारदु, याकॆंदरॆ अदु तुरिकॆयन्नु तुरिसिकॊंडहागॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थेन तु समो नार्थो यत्र लभ्येत नोदयः।  
@@ -2069,6 +2369,11 @@ Strong men, O monarch, engage in battle depending on their might, and not on the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्येंद्र! अदे रीतियल्लि स्वल्प धर्मवन्नु तॊरॆदु मनुष्यनु अधिक धर्मवन्नु पडॆयुत्तानॆ. अंथवनु तिळिदवनु ऎंदु निश्चितनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेव मनुष्येन्द्र धर्मं त्यक्त्वाल्पकं नरः।  
@@ -2102,6 +2407,11 @@ Strong men, O monarch, engage in battle depending on their might, and not on the
 <details><summary>Ganguli</summary>
 
 Therefore, O son of Pandu exert thy might. Might is the root of wealth. Whatever else is said to be its root is really not such.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पंडितरु तम्म मित्रर मूलक शत्रुगळन्नु अवर मित्ररिंद बेर्पडिसुत्तारॆ. मित्ररिंद बेरॆयागि, अवरिंद परित्यक्तनागि दुर्बलनादाग अवनन्नु वशपडिसिकॊळ्ळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2145,6 +2455,11 @@ Therefore, O son of Pandu exert thy might. Might is the root of wealth. Whatever
 As the shade of the tree in winter goeth for nothing, so without might everything else becometh fruitless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! उत्तम बलशालिगळू कूड सत्वदिंदले युद्धवन्नु माडुत्तारॆ. केवल श्रमदिंद अथवा सिहिमातुगळिंद ऎल्लरू प्रजॆगळन्नागि स्वीकरिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्त्वेन कुरुते युद्धं राजन् सुबलवानपि।  
@@ -2178,6 +2493,11 @@ As the shade of the tree in winter goeth for nothing, so without might everythin
 <details><summary>Ganguli</summary>
 
 Wealth should be spent by one who wisheth to increase his wealth, after the manner, O son of Kunti, of scattering seeds on the ground. Let there be no doubt then in thy mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्बलरु ऒट्टागि मित्ररिल्लद बलशालियन्नू कूड जेनन्नु कीळुववनन्नु जेनुहुळगळु हेगो हागॆ संहरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2216,6 +2536,11 @@ Wealth should be spent by one who wisheth to increase his wealth, after the mann
 Where, however, wealth that is more or even equal is not to be gained, there should be no expenditure of wealth. For investment of wealth are like the ass, scratching, pleasurable at first but painful afterwards. Thus, O king of men, the person who throweth away like seeds a little of his virtue in order to gain a larger measure of virtue, is regarded as wise. Beyond doubt, it is as I say. They that are wise alienate the friends of the foe that owneth such, and having weakened him by causing those friends to abandon him thus, they then reduce him to subjection. Even they that are strong, engage in battle depending on their courage. One cannot by even continued efforts (uninspired by courage) or by the arts of conciliation, always conquer a kingdom. Sometimes, O king, men that are weak, uniting in large numbers, slay even a powerful foe, like bees killing the despoiler of the honey by force of numbers alone.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! सूर्यनु हेगॆ तन्न किरणगळिंद सर्व प्रजॆगळन्नू पालिसुत्तानो हागॆ नीनू कूड सूर्यनंतॆ आगबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा राजन् प्रजाः सर्वाः सूर्यः पाति गभस्तिभिः।  
@@ -2249,6 +2574,11 @@ Where, however, wealth that is more or even equal is not to be gained, there sho
 <details><summary>Ganguli</summary>
 
 (As regards thyself), O king, like the sun that sustaineth as well as slayeth creatures by his rays, adopt thou the ways of the sun. To protect one's kingdom and cherish the people duly, as done by our ancestors, O king, is, it hath been heard by us, a kind of asceticism mentioned even in the Vedas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नम्म पितामहरु माडिदहागॆ विधियिंद ई भूमियन्नु पालन माडुवुदे नम्म पुरातन तपस्सु ऎंदु केळिल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2312,6 +2642,11 @@ By ascetism, O king, a Kshatriya cannot acquire such regions of blessedness as h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न ई व्यथॆयन्नु नोडि लोकद जनरु सूर्यनु तन्न कांतियन्नु मत्तु चंद्रनु तन्न सौंदर्यवन्नु कळॆदुकॊळ्ळुत्तिद्दारो ऎंदु चिंतॆगॊळगागिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपेयात्‌ किल भाः सूर्याल्लक्ष्मीश्चन्द्रमसस्तथा।  
@@ -2353,6 +2688,11 @@ By ascetism, O king, a Kshatriya cannot acquire such regions of blessedness as h
 Beholding, O king, this thy distress, the world hath come to the conclusion that light may forsake the Sun and grace the Moon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! जनरु सेरिद परिषत्तुगळल्लॆल्ल निन्न प्रशंसॆ मत्तु इतरर निंदनॆये नडॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवतश्च प्रशंसाभिर्निन्दाभिरितरस्य च ।  
@@ -2372,6 +2712,11 @@ Beholding, O king, this thy distress, the world hath come to the conclusion that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! इदक्कू हॆच्चिनदुदॆंदरॆ, ब्राह्मणरु, हिरियरु ऒट्टिगॆ सेरिदागलॆल्ल, मोहविल्लद, कार्पण्यदिंदल्लद, लोभदिंदल्लद, भयदिंदल्लद, अनृतवल्लद, कामदिंदल्लद, अर्थक्कागिरद निन्न ई सत्यसंधतॆयन्ने संतोषदिंद मातनाडिकॊळ्ळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2423,6 +2768,11 @@ And, O king, good men separately as well as assembling together, converse with o
 There is this, moreover, O monarch, viz., that both the Kurus and the Brahmanas, assembling together, gladly speak of thy firm adherence to truth, in that thou hast never, from ignorance, from meanness, from covetousness, or from fear, uttered an untruth. Whatever sin, O monarch, a king committeth in acquiring dominion, he consumeth it all afterwards by means of sacrifices distinguished by large gifts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमियन्नु पडॆयुवाग राजनु स्वल्प एनादरू पापवन्नु गळिसिदरू अवॆल्लवन्नू नंतर विपुल दक्षिणॆगळन्नित्तु यज्ञगळ मूलक इल्लवागिसबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदेनः कुरुते किंचिद् राजा भूमिमवाप्नुवन्।  
@@ -2453,6 +2803,11 @@ There is this, moreover, O monarch, viz., that both the Kurus and the Brahmanas,
 Like the Moon emerging from the clouds, the king is purified from all sins by bestowing villages on Brahmanas and kine by thousands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चंद्रन मूलक कत्तलॆयिंद बिडुगडॆहॊंदुवंतॆ ब्राह्मणरिगॆ ग्रामगळन्नू, सहस्रारु गोवुगळन्नू कॊडुवुदरिंद सर्वपापगळिंद बिडुगडॆयागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणेभ्यो ददद् ग्रामान् गाश्च राजन् सहस्रशः।  
@@ -2478,6 +2833,11 @@ Like the Moon emerging from the clouds, the king is purified from all sins by be
 Almost all the citizens as well as the inhabitants of the country, young or old, O son of the Kuru race, praise thee, O Yudhishthira!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! युधिष्ठिर! ग्रामीण मत्तु पुरजनरॆल्लरू, वृद्धरू बालकरू सेरि निन्नन्नु प्रायशः हॊगळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौरजानपदाः सर्वे प्रायशः कुरुनन्दन।  
@@ -2501,6 +2861,11 @@ Almost all the citizens as well as the inhabitants of the country, young or old,
 <details><summary>Ganguli</summary>
 
 This also, O Bharata, the people are saying amongst themselves, viz., that as milk in a bag of dog's hide, as the Vedas in a Sudra, as truth in a robber, as strength in a woman, so is sovereignty in Duryodhana. Even women and children are repeating this, as if it were a lesson they seek to commit to memory. O represser of foes, thou hast fallen into this state along with ourselves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! दुर्योधननल्लि राज्यविरुवुदु नायिय चर्मदिंद माडिद चीलदल्लि हालिरुवंतॆ, कीळुजातियवनल्लि वेदगळिरुवंतॆ, कळ्ळनल्लि सत्यभाषणविरुवंतॆ मत्तु हॆंगसरल्लि पराक्रमविरुवंतॆ सर्वथा अनुचितवादुदु ऎंदु जनरु परस्पररल्लि मातनाडिकॊळ्ळुत्तिद्दारॆ. ई रीतिय निर्वचनवु हिंदिनिंदलू लोकदल्लि प्रसिद्धवागिदॆ. वटुगळु अनुदिनवू वेदवन्नु अध्ययन माडुवंतॆ स्त्रीयरू मक्कळू ई श्लोकवन्नु हेळुत्तिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2594,6 +2959,11 @@ Alas, we also are lost with thee for this calamity of thine. Therefore, ascendin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न रथवन्नेरि, सर्वोपकरणगळन्नू तॆगॆदुकॊंडु, त्वरॆमाडि, द्विजश्रेष्ठरु निनगॆ सिद्धियु बेग आगलि ऎंदु वाचिसुत्तिरलु, इंदे गजसाह्वयक्कॆ हॊरडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भवान् रथमास्थाय सर्वोपकरणान्वितम्।  
@@ -2631,6 +3001,13 @@ Alas, we also are lost with thee for this calamity of thine. Therefore, ascendin
 <details><summary>Ganguli</summary>
 
 Surrounded by thy brothers, who are firm wielders of the bow, and by heroes skilled in weapons and like unto snakes of virulent poison, set thou out even like the slayer Vritra surounded by the Marutas. And, O son of Kunti, as thou art powerful, grind thou with thy might thy weak enemies, like Indra grinding the Asuras; and snatch thou from Dhritarashtra's son the prosperity he enjoyeth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अस्त्रदंतिरुव निन्न ई तम्मंदिरिंद सुत्तुवरॆयल्पट्टु, सर्पगळ विषसमान अवर आयुधगळॊंदिगॆ मरुत्तुगळॊडनॆ वृत्रहनु हेगो हागॆ हॊरडु.
+
+कौंतेय! महाबल! असुररन्नु इंद्रनु संहरिसिदंतॆ निन्न तेजस्सिनिंद शत्रुगळन्नु संहरिसि निन्न संपत्तन्नु तिरुगि पडॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2677,6 +3054,11 @@ Surrounded by thy brothers, who are firm wielders of the bow, and by heroes skil
 There is no mortal that can bear the touch of the shafts furnished with the feathers of the vulture and resembling snakes of virulent poison, that would be shot from the Gandiva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गांडीवदिंद बिडल्पट्ट हद्दिन पुक्कगळन्नु धरिसिद बाणगळ आघातवन्नु तडॆदुकॊळ्ळुव याव मनुष्यनू ई भूमियल्लि इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि गाण्डीवमुक्तानां शराणां गार्ध्रवाससाम्।  
@@ -2707,6 +3089,11 @@ There is no mortal that can bear the touch of the shafts furnished with the feat
 And, O Bharata, there is not a warrior, nor an elephant, nor a horse, that is able to bear the impetus of my mace when I am angry in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! युद्धदल्लि कृद्धनाद नन्न गदावेगवन्नु सहिसुव यारॊब्ब वीरनू इल्ल, आनॆयू इल्ल, मत्तु ऒळ्ळॆय कुदुरॆयू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न स वीरो न मातङ्गो न च सोऽश्वोऽस्ति भारत।  
@@ -2730,6 +3117,11 @@ And, O Bharata, there is not a warrior, nor an elephant, nor a horse, that is ab
 <details><summary>Ganguli</summary>
 
 Why, O son of Kunti, should we not wrest our kingdom from the foe, fighting with the aid of the Srinjayas and Kaikeyas, and the bull of the Vrishni race? Why, O king, should we not succeed in wresting the (sovereignty of the) earth that is now in the hands of the foe, if, aided by a large force, we do but strive?"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सृंजयर, कैकेयर, वृष्णिवृषभर जॊतॆगूडि नमगॆ युद्धदल्लि राज्यवन्नु हिंदॆ पडॆयलु एकॆ साध्यवागुवुदिल्ल?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2780,6 +3172,11 @@ Why, O son of Kunti, should we not wrest our kingdom from the foe, fighting with
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘राजन्! आप विशाल सेनासे सम्पन्न हो यहाँ प्रयत्नपूर्वक युद्ध ठानकर शत्रुओंके हाथमें गयी हुई पृथ्वीको उनसे छीन क्यों नहीं लेते?’॥ ९०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि कैरातपर्वदल्लि भीमवाक्यदल्लि मूवत्त्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

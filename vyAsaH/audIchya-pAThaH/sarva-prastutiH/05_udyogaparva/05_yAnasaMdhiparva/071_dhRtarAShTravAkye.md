@@ -14,6 +14,11 @@ title_full = "071 धृतराष्ट्रके द्वारा भग
 
 धृतराष्ट्रके द्वारा भावद्‌गुणगान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धृतराष्ट्रनु महाविष्णुवन्नु प्रार्थिसिदुदु (1-7).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "071 धृतराष्ट्रके द्वारा भग
 <details><summary>Ganguli (vv. 1–3)</summary>
 
 "Dhritarashtra said, 'O Sanjaya, I envy those gifted with sight, who will behold before them that Vasudeva whose body endued with great beauty shineth with effulgence, illuminating the cardinal and subsidiary points of the compass; who will give utterance to words that will be listened to with respect by the Bharatas,--words that are auspicious to the Srinjayas, acceptable, by those desirous of prosperity, faultless in every respect, and unacceptable by those that are doomed to death; who is full of high resolves, eternal, possessed of unrivalled heroism, who is the bull of the Yadavas and their leader, and who is the slayer and awe-inspirer of all foes, and who is the destroyer of the fame of every enemy?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! दिक्कुगळन्नु दिक्सूचियंतॆ प्रकाशगॊळिसुव परम शरीरदिंद बॆळगुव वासुदेवनन्नु हत्तिरदिंद नोडबल्ल कण्णुळ्ळवर मेलॆ असूयॆपडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ _धृतराष्ट्र बोले—_ संजय! जो लोग 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु भारतरु गौरवदिंद केळुवहागॆ, सृंजयरिगॆ मंगळवन्नु माडुव, अभिवृद्धियन्नु बयसुववरु केळबेकाद, यावरीतियल्लियू निंदनीयवल्लद, सायलु बयसुववरु केळद मातुगळन्नु आडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईरयन्तं भारतीं भारताना-  
@@ -100,6 +115,11 @@ _धृतराष्ट्र बोले—_ संजय! जो लोग 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सात्वतर एकवीरनु नम्मल्लिगॆ बरुत्तानॆ. यादवर प्रणेतार आ वृषभ, शत्रुगळ क्षोभण मत्तु हंतार, मत्तु द्वेषिसुववर यशस्सन्नु ऎळॆदुकॊळ्ळुववनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -135,6 +155,11 @@ _धृतराष्ट्र बोले—_ संजय! जो लोग 
 The assembled Kauravas will behold that high-souled and adorable One, that slayer of foes, that chief of the Vrishnis, uttering words full of kindness, and fascinating all of my party.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुगळु ऒट्टिगे आ महात्म, शत्रुहरण, वरेण्य, अहिंसॆय कुरितागि मातनाडि नम्मवरन्नु मोहिसुवंतह आ वृष्णिश्रेष्ठनन्नु नोडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रष्टारो हि कुरवस्तं समेता  
@@ -167,6 +192,11 @@ The assembled Kauravas will behold that high-souled and adorable One, that slaye
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ ऋषि, अत्यंत सनातन, मातुगळ समुद्र, यतिगळ कलश, अरिष्टनेमि, गरुड, सुपर्ण, प्रजॆगळ पति, भुवनद धाम, सहस्रशीर्ष, पुरुष, पुराण, आदि-मध्य-अंत्यगळिल्लदिरुव, अनंत कीर्ति, शुक्रद धातार, हुट्टिरद जनित्र, परम परेभ्यनिगॆ शरणु होगुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -208,6 +238,11 @@ The assembled Kauravas will behold that high-souled and adorable One, that slaye
 I put myself in the hand of that Eternal one, that Rishi endued with knowledge of Self, that ocean of eloquence, that Being who is easily attainable by ascetics, that bird called Arishta furnished with beautiful wings, that destroyer of creatures, that refuge of the universe; that one of a thousand heads, that Creator and Destroyer of all things, that Ancient one, that one without beginning, middle, or end, that one of infinite achievements, that cause of the Prime seed, that unborn one, that Eternity's self, that highest of the high, that Creator of the three worlds, that Author of gods, Asuras, Nagas, and Rakshasas, that foremost of all learned persons and rulers of men, that younger brother of Indra.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूरूलोकगळन्नु निर्मिसिद, देवासुररन्नू नाग-राक्षसरन्नू, प्रधान नराधिपरन्नू, विदुषरन्नू हुट्टिसिद, इंद्रन अनुजनिगॆ शरणु होगुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रैलोक्यनिर्माणकरं जनित्रं  
@@ -219,6 +254,13 @@ I put myself in the hand of that Eternal one, that Rishi endued with knowledge o
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो तीनों लोकोंका निर्माण करनेवाले हैं, जिन्होंने देवताओं, असुरों, नागों तथा राक्षसोंको भी जन्म दिया है तथा जो ज्ञानी नरेशोंके प्रधान हैं, इन्द्रके छोटे भाई वामन-स्वरूप उन भगवान् श्रीकृष्णकी मैं शरण ग्रहण करता हूँ॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि यानसंधि पर्वदल्लि धृतराष्ट्रवाक्यदल्लि अरवत्तॊंभत्तनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि यानसंधि पर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-4/18, उपपर्वगळु-53/100, अध्यायगळु-732/1995, श्लोकगळु-23985/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

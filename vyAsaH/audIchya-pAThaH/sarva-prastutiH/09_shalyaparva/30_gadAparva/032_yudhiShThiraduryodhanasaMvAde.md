@@ -14,6 +14,11 @@ title_full = "032 युधिष्ठिरके कहनेसे दुर
 
 युधिष्ठिरके कहनेसे दुर्योधनका तालाबसे बाहर होकर किसी एक पाण्डवके साथ गदायुद्धके लिये तैयार होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुर्योधननु तानु युद्धक्कॆ सिद्धनागिद्देनॆंदु हेळिदुदु (1-21). युधिष्ठिरनु तम्मवरल्लि ओर्वनन्नु आरिसिकॊंडु युद्धमाडॆंदु दुर्योधननिगॆ हेळिदुदु (22-32). दुर्योधननु सरोवरदिंद मेलॆद्दु पांडवरन्नु युद्धक्कॆ आह्वानिसिदुदु (33-48). “ऐवरु पांडवरल्लि यारॊडनॆ युद्धमाडलु इच्छिसुवॆयो अवनन्नु संहरिसि राजनागु अथवा हतनागि स्वर्गवन्नु पडॆ!” ऎंदु युधिष्ठिरनु हेळिदुदु (49-53). “नन्नॊडनॆ इंदु युद्धमाडुववनु गदॆयन्नॆत्तिकॊळ्ळलि!” ऎंदु दुर्योधननु गदॆयॆत्ति निंतिदुदु (54-60).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "032 युधिष्ठिरके कहनेसे दुर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “हीगॆ चुच्चुमातुगळिंद हॆदरिसल्पडलु स्वाभावदल्लिये कोपिष्टनागिद्द नन्न मग वीर महीपति परंतपनु हेगिद्दनु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,11 @@ _धृतराष्ट्रने पूछा—_ संजय! शत्�
 (Gada-yuddha Parva)
 
 "Dhritarashtra said, 'Thus admonished (by his foes), how, indeed, did that scorcher of enemies, my heroic and royal son, who was wrathful by nature, then behave? He had never before listened to admonitions such as these! He had, again, been treated by all with the respect due to a king!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई हिंदॆ अवनु इंथह बॆदरिकॆय मातुगळन्नु ऎंदू केळिरलिल्ल. राजभावदिंद सर्वलोकगळ गौरवक्कॆ पात्रनागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -116,6 +131,11 @@ He, who had formerly grieved to stand in the shade of an umbrella, thinking he h
 Thou hast, with thy own eyes, O Sanjaya, seen the whole earth, with even her Mlecchas and nomad tribes, depend upon his grace! Rebuked thus at that spot by the sons of Pandu in particular, while lying concealed in such a solitary place after having been deprived of his followers and attendants, alas, what answer did he make unto the Pandavas upon hearing such bitter and repeated taunts from his victorious enemies?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+म्लेच्छ-काडुजनरन्नू सेरि ई इडी भूमियू इवन प्रसाददिंद नडॆयुत्तित्तु. संजय! इदन्नु नीनु प्रत्यक्ष कंडिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इयं च पृथिवी सर्वा सम्लेच्छाटविका भृशम्।  
@@ -149,6 +169,13 @@ Thou hast, with thy own eyes, O Sanjaya, seen the whole earth, with even her Mle
 Tell me everything, O Sanjaya, about it!'
 
 "Sanjaya continued, 'Thus rebuked, O monarch, by Yudhishthira and his brothers, thy royal son, lying within those waters, O king of kings, heard those bitter words and became very miserable.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न सेवकर्यारू इल्लद आ निर्जन प्रदेशदल्लि विशेषवागि पांडुपुत्ररिंद सुत्तुवरॆयल्पट्टु एकाकियागि अवनु बॆदरिकॆगॊळपट्टिद्दनु!
+
+विजयिगळादवर आ कटुक मातुगळन्नु पुनः पुनः केळि अवनु पांडवेयरिगॆ एनु हेळिदनु ऎन्नुवुदन्नु ननगॆ हेळु संजय!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -190,6 +217,15 @@ Tell me everything, O Sanjaya, about it!'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजेंद्र! राजन्! नीरिनल्लिद्द निन्न मगनन्नु सहोदररॊंदिगॆ युधिष्ठिरनु बहळवागि बॆदरिसिदनु.
+
+कटुकु मातुगळन्नु केळि विषम परिस्थितियल्लि नीरिनल्लिद्द जनाधिपनु पुनः पुनः दीर्घ बिसियुसिरन्नु बिडुत्तिद्दनु.
+
+नीरिनल्लि हुदुगिद्द राजनु पुनः पुनः कैगळन्नु कॊडवुत्ता युद्धद मनस्सु माडि राजनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तर्ज्यमानस्तदा राजन्नुदकस्थस्तवात्मजः ।  
@@ -219,6 +255,11 @@ _संजयने कहा—_ राजाधिराज! राजन्! 
 Breathing hot and long sighs repeatedly, the king waved his arms again and again, and setting his heart on battle, thus answered, from within the waters, the royal son of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पार्थरे! नीवॆल्लरू सुहृदयरॊंदिगिद्दीरि. रथवाहनगळॊंदिगिद्दीरि. नानादरो एकांगियागिद्देनॆ. विरथनागिद्देनॆ. वाहनगळन्नु कळॆदुकॊंडिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यूयं ससुहृदः पार्थाः सर्वे सरथवाहनाः।  
@@ -243,6 +284,11 @@ Breathing hot and long sighs repeatedly, the king waved his arms again and again
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पदातियागिरुव, शस्त्ररहितनागिरुव, एकांगियागिरुव नानु रथारूढरागिरुव, अनेकरिंद सुत्तुवरॆयल्पट्टिरुव निम्मॊडनॆ हेगॆ युद्धमाडलि?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -270,6 +316,11 @@ Breathing hot and long sighs repeatedly, the king waved his arms again and again
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! नीवु योधरु ऒब्बॊब्बरे नन्नॊडनॆ युद्धमाडि! अनेक वीररॊंदिगॆ ऒब्बनन्ने युद्धदल्लि तॊडगिसुवुदु न्यायवल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकैकेन तु मां यूयं योधयध्वं युधिष्ठिर।  
@@ -289,6 +340,11 @@ Breathing hot and long sighs repeatedly, the king waved his arms again and again
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशेषवागि नानु कवचगळिल्लदवनागिद्देनॆ. बहळवागि बळलिद्देनॆ. नीरन्नु आश्रयिसि कुळितिद्देनॆ. देहवु बहळवागि गायगॊंडिदॆ. वाहन-सैनिकरु हतरागिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -317,6 +373,13 @@ Breathing hot and long sighs repeatedly, the king waved his arms again and again
 "'Duryodhana said, "Ye Parthas, all of you are possessed of friends, of cars, and of animals! I, however, am alone, cheerless, without a car, and without an animal! Being alone and destitute of weapons, how can I venture to fight on foot, against numerous foes all well-armed and possessed of cars? Do you, however, O Yudhishthira, fight me one at a time! It is not proper that one should in battle fight many endued with courage, especially when that one is without armour, fatigued, afflicted with calamity, exceedingly mangled in his limbs, and destitute of both animals and troops! I do not entertain the least fear, O monarch, of either thee, or Vrikodara, the son of Pritha, or Phalguna, or Vasudeva, or all the Pancalas, or the twins, or Yuyudhana, or all the other troops thou hast!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ननगॆ निन्न भयविल्ल. पार्थ वृकोदर, फल्गुन-वासुदेवर अथवा पुनः पांचालरिब्बरु – धृष्टद्युम्न-शिखंडियर भयवू ननगिल्ल.
+
+नकुल-सहदेवर अथवा युयुधान सात्यकिय अथवा निन्न अन्य सैनिकर भयविल्ल. युद्धदल्लि क्रुद्धनाद नानॊब्बने अवरन्नु ऎदुरिसबल्लॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे त्वत्तो भयं राजन् न च पार्थाद् वृकोदरात्।  
@@ -342,6 +405,11 @@ Breathing hot and long sighs repeatedly, the king waved his arms again and again
 <details><summary>Ganguli</summary>
 
 Standing in battle, alone as I am, I shall resist all of you! The fame, O king, of all righteous men hath righteousness for its basis!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! सत्पुरुषर कीर्तिगॆ धर्मवे मूल. धर्म मत्तु कीर्तियन्नु पालिसुवंतह ई मातुगळन्नाडुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -375,6 +443,11 @@ Standing in battle, alone as I am, I shall resist all of you! The fame, O king, 
 I say all this to you, observant of both righteousness and fame! Rising (from this lake), I shall fight all of you in battle!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संवत्सरवु ऎल्ल ऋतुगळन्नु ऒंदाद नंतर ऒंदन्नु ऎदुरिसुवंतॆ मेलॆद्दु नानु युद्धदल्लि ऒब्बॊब्बरागि निम्मॆल्लरन्नू ऎदुरिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमुत्थाय सर्वान् वै प्रतियोत्स्यामि संयुगे।  
@@ -399,6 +472,11 @@ I say all this to you, observant of both righteousness and fame! Rising (from th
 <details><summary>Ganguli</summary>
 
 Like the year that gradually meets all the seasons, I shall meet all of you in fight!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवरे! स्थिररागिरि! निःशस्त्र मत्तु विरथनागिद्दरू नानु इंदु निम्मॆल्लरन्नू रात्रिकळॆयुवाग सूर्यनु सर्व नक्षत्रगळन्नु हेगो हागॆ नन्न तेजस्सिनिंद नाशगॊळिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -437,6 +515,13 @@ Like the year that gradually meets all the seasons, I shall meet all of you in f
 <details><summary>Ganguli</summary>
 
 Wait, ye Pandavas! Like the sun destroying by his energy the light of all stars at dawn, I shall today, though weaponless and carless, destroy all of you possessed of cars and steeds! Today I shall free myself from the debt I owe to the many illustrious Kshatriyas (that have fallen for me), to Bahlika and Drona and Bhishma and the high-souled Karna, to the heroic Jayadratha and Bhagadatta, to Shalya the ruler of the Madras and Bhurishrava, to my sons, O chief of Bharata's race, and Shakuni the son of Subala, to all my friends and well-wishers and kinsmen! Today I shall free myself from that debt by slaying thee with thy brothers!" With these words, the (Kuru) king ceased speaking.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! इंदु नानु यशस्वि क्षत्रियर – बाह्लीक, द्रोण, भीष्म, महात्म कर्ण, शूर जयद्रथ, भगदत्त, मद्रराज शल्य, भूरिश्रव, सौबल शकुनि मत्तु पुत्रर – ऋणमुक्तनागुत्तेनॆ.
+
+सहोदररॊंदिगॆ निन्नन्नु संहरिसि इंदु नानु मित्र-सुहृदय-बांधवर ऋणमुक्तनागुत्तेनॆ!” हीगॆ हेळि जनाधिपनु सुम्मनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -488,6 +573,11 @@ Wait, ye Pandavas! Like the sun destroying by his energy the light of all stars 
 "'Yudhishthira said, "By good luck, O Suyodhana, thou knowest the duties of a Kshatriya! By good luck, O thou of mighty arms, thy heart inclineth to battle! By good luck, thou art a hero, O thou of Kuru's race, and, by good luck, thou art conversant with battle, since, single-handed, thou wishest to meet all of us in battle! Fight any one of us, taking whatever weapon thou likest!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “ऒळ्ळॆयदायितु! सुयोधन! नीनू कूड क्षत्रधर्मवन्नु तिळिदुकॊंडिरुवॆ! महाभुज! ऒळ्ळॆयदायितु! नीनु युद्धक्कॆ मनस्सु माडिरुवॆ! कौरव्य! ऒळ्ळॆयदायितु! नीनॊब्बने नम्मॆल्लरॊडनॆयू रणदल्लि होराडलु बयसुत्तिरुवॆ! शूरनागिरुवॆ. युद्धवन्नु तिळिदुकॊंडिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या त्वमपि जानीषे क्षत्रधर्मं सुयोधन ॥ २३ ॥  
@@ -518,6 +608,11 @@ _युधिष्ठिर बोले—_ सुयोधन! सौभा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+एकांगियागि निनगॆ सम्मतवाद आयुधवन्नु तॆगॆदुकॊंडु ऒब्बनॊंदिगे युद्धमाडु. नावु प्रेक्षकरागि निंतिरुत्तेवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -551,6 +646,11 @@ _युधिष्ठिर बोले—_ सुयोधन! सौभा�
 All of us will stand as spectators here!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! निनगिष्टवाद ई अवकाशवन्नु पुनः नानु नीडुत्तिद्देनॆ. ऒब्बनन्नु संहरिसिदरू राज्यवु निन्नदागुवुदु. अथवा नीने हतनादरॆ स्वर्गवन्नु हॊंदुत्तीयॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयमिष्टं च ते कामं वीर भूयो ददाम्यहम् ॥ २६ ॥  
@@ -581,6 +681,11 @@ All of us will stand as spectators here!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “ऒब्बनॊडनॆये युद्धमाडबहुदॆंदादरॆ आ ऒब्बनन्नु आरिसि ननगॆ कॊडु! निन्न अनुमतियंतॆ आयुधगळल्लि नानु गदॆयन्नु आरिसिकॊंडिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -619,6 +724,11 @@ _दुर्योधन बोला—_ राजन्! यदि ऐसी 
 I grant thee also, O hero, this (other) wish of thy heart, that if thou slayest any of us, thou shalt then become king!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न सहोदररल्लि नन्नॊडनॆ होराडलु शक्यनॆंदु तिळिदुकॊंडिरुववनु रणदल्लि पदातियागि गदॆयन्नु हिडिदे नन्नॊडनॆ युद्धमाडलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्तैकं भवतामेकः शक्यं मां योऽभिमन्यते ॥ २८ ॥  
@@ -648,6 +758,11 @@ I grant thee also, O hero, this (other) wish of thy heart, that if thou slayest 
 <details><summary>Ganguli</summary>
 
 Otherwise, slain by us, go to heaven!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विचित्र रथयुद्धगळु पदे पदे नडॆयुत्तले इरुत्तवॆ. महत्तर अद्भुतवाद इदॊंदु गदायुद्धवू नडॆदुहोगलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -681,6 +796,11 @@ Otherwise, slain by us, go to heaven!"
 "'Duryodhana said, "A brave man as thou art, if thou grantest me the option of fighting only one of you, this mace that I hold in my hand is the weapon that I select! Let any one amongst you who thinks that he will be my match come forward and fight with me on foot, armed with mace! Many wonderful single combats have occurred on cars! Let this one great and wonderful combat with the mace happen today! Men (while fighting) desire to change weapons. Let the manner of the fight be changed today, with thy permission!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सामान्यवागि मानवरु ऒंदर नंतर इन्नॊंदु अस्त्रगळन्नु बळसुत्तारॆ. निन्न अनुमतियंतॆ युद्धगळ पर्यायवू नडॆदुहोगलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्राणामपि पर्यायं कर्तुमिच्छन्ति मानवाः ॥ ३० ॥  
@@ -711,6 +831,11 @@ Otherwise, slain by us, go to heaven!"
 <details><summary>Ganguli</summary>
 
 O thou of mighty arms, I shall, with my mace, vanquish thee today with all thy younger brothers, as also all the Pancalas and the Srinjayas and all the other troops thou still hast! I do not cherish the least fear, O Yudhishthira, of even Shakra himself!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! गदॆयिंदले नानु अनुजरॊंदिगॆ निन्नन्नु, हागॆये पांचाल-सृंजयरन्नू, निन्न इतर सैनिकरन्नू जयिसुत्तेनॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -754,6 +879,13 @@ O thou of mighty arms, I shall, with my mace, vanquish thee today with all thy y
 "'Yudhishthira said, "Rise, rise, O son of Gandhari, and fight me, Suyodhana! Alone as thou art, fight us, encountering one at a time, thou of great might, armed with thy mace! Be a man, O son of Gandhari, and fight with good care! Today thou shalt have to lay down thy life even if Indra becomes thy ally!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “गांधारे! सुयोधन! एळु ऎद्देळु! नन्नॊडनॆ युद्धमाडु. बलशालियाद नीनु नम्मल्लिन ऒब्ब योधनॊडनॆये गदॆयिंद युद्धमाडु.
+
+गांधारे! पुरुषनागु! समाहितनागि युद्धमाडु! ऒंदुवेळॆ मनस्सिन वेगवुळ्ळवनागिद्दरू इंदु नीनु जीवंतवागिरलारॆ!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तिष्ठोत्तिष्ठ गान्धारे मां योधय सुयोधन।  
@@ -781,6 +913,11 @@ _युधिष्ठिर बोले—_ गान्धारीनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “निन्न मग नरशार्दूलनिगॆ इदन्नु सहिसिकॊळ्ळलागलिल्ल. नीरिनल्लिद्द अवनु बिलदल्लिद्द महानागदंतॆ भुसुगुट्टुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् स नरशार्दूलो नामृष्यत तवात्मजः।  
@@ -806,6 +943,11 @@ _संजय कहते हैं—_ राजन्! युधिष्ठ�
 "Sanjaya continued, 'That tiger among men, thy son, could not bear these words of Yudhishthira.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रेष्ठ कुदुरॆयु चावटियन्नु हेगो हागॆ पुनः पुनः चुच्चुत्तिद्द अवन आ मातॆंब चावटियेटुगळन्नु अवनु सहिसिकॊळ्ळलारदे होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथासौ वाक्प्रतोदेन तुद्यमानः पुनः पुनः।  
@@ -826,6 +968,11 @@ _संजय कहते हैं—_ राजन्! युधिष्ठ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ वीर्यवाननु लोहमय-बहुभार-कांचनांगदगळिंद विभूषितवागिद्द गदॆयन्नु हिडिदु नागेंद्रनंतॆ भुसुगुट्टुत्ता, नीरन्नु अल्लोलकल्लोलगॊळिसुत्ता वेगदिंद सरोवरद तळदिंद मेलॆद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -859,6 +1006,11 @@ _संजय कहते हैं—_ राजन्! युधिष्ठ�
 He breathed long and heavy sighs from within the water like a mighty snake from within its hole. Struck repeatedly with such wordy goads, he could not endure it at all, like a horse of high breed that cannot endure the whip.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्तंभित नीरन्नु ऒडॆदु उक्किन गदॆयन्नु हॆगलमेलिरिसिकॊंडु निन्न मगनु सूर्यनंतॆ सुडुत्ता सरोवरदिंद मेलॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भित्त्वा स्तम्भितं तोयं स्कन्धे कृत्वाऽऽयसीं गदाम् ॥ ३८ ॥  
@@ -884,6 +1036,11 @@ He breathed long and heavy sighs from within the water like a mighty snake from 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग महाबल धार्तराष्ट्रनु बंगारदिंद परिष्कृतगॊंड आ लोहमय भार गदॆयन्नु कैयल्लि हिडिदुकॊंडिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -916,6 +1073,11 @@ He breathed long and heavy sighs from within the water like a mighty snake from 
 Agitating the waters with great force, that valiant warrior rose like a prince of elephants from within the lake, breathing heavily in rage, and armed with his heavy mace that was endued with the strength of adamant and decked with gold. Piercing the solidified waters, thy son rose, shouldering his mace of iron, like the sun himself scorching everything with his rays. Endued with great strength, thy son, possessed of great intelligence, began to handle his heavy mace made of iron and equipped with a sling.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिखरवुळ्ळ पर्वतदंतॆ गदॆयन्नु हिडिदिद्द अवनु प्रजॆगळ मेलॆ संक्रुद्धनागि निंतिद्द शूलपाणियंतॆ कंडनु. गदॆयन्नु हिडिदिद्द भारतनु तापवन्नुंटुमाडुव भास्करनंतॆ काणुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदाहस्तं तु तं दृष्ट्वा सशृङ्गमिव पर्वतम् ॥ ४० ॥  
@@ -946,6 +1108,11 @@ Agitating the waters with great force, that valiant warrior rose like a prince o
 <details><summary>Ganguli</summary>
 
 Beholding him armed with mace and resembling a crested mountain or the trident-wielding Rudra himself casting angry glances on living creatures, they observed that Bharata chief shedding an effulgence around like the scorching sun himself in the sky. Indeed, all creatures then regarded that mighty-armed chastiser of foes, as he stood shouldering his mace after rising from the waters, looking like the Destroyer himself armed with his bludgeon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆ गदॆयन्नु हिडिदु मेलॆ बरुत्तिरुव आ महाबाहु अरिंदमनन्नु नोडि सर्वभूतगळू दंडवन्नु हिडिद अंतकने मेलेरि बरुत्तिद्दानो ऎंदु अभिप्रायपट्टरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -982,6 +1149,11 @@ Beholding him armed with mace and resembling a crested mountain or the trident-w
 Indeed, all the Pancalas then saw thy royal son to look like the thunder-wielding Shakra or the trident-bearing Hara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! सर्व पांचालरिगॆ निन्न मगनु वज्रवन्नु हिडिद शक्रनंतॆ मत्तु शूलवन्नु हिडिद हरनंतॆ कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वज्रहस्तं यथा शक्रं शूलहस्तं यथा हरम्।  
@@ -1011,6 +1183,11 @@ Indeed, all the Pancalas then saw thy royal son to look like the thunder-wieldin
 <details><summary>Ganguli</summary>
 
 Seeing him, however, rise from within the waters, all the Pancalas and the Pandavas began to rejoice and seize each other's hands.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मेलॆद्दुबरुत्तिद्द अवनन्नु नोडि ऎल्लॆडॆयू हर्षवुंटायितु. पांचाल-पांडवरु अन्योन्यर अंगैगळिगॆ हॊडॆदु चप्पाळॆतट्टिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1044,6 +1221,11 @@ Seeing him, however, rise from within the waters, all the Pancalas and the Panda
 Thy son Duryodhana regarded that action of the spectators to be an insult directed towards him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु तनगॆ अपहास्यवॆंदु तिळिद निन्न मग दुर्योधननु सिट्टिनिंद कण्णुगळन्नु मेलॆमाडि सुट्टुबिडुवनो ऎंबंतॆ पांडवरन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवहासं तु तं मत्वा पुत्रो दुर्योधनस्तव।  
@@ -1075,6 +1257,11 @@ Thy son Duryodhana regarded that action of the spectators to be an insult direct
 Rolling his eyes in wrath, and as if burning the Pandavas with his glances, and contracting his brow into three furrows, and repeatedly biting his nether lip, he addressed the Pandavas with Keshava in their midst, saying, "You Pandavas, you shall have to bear the fruit of these taunts!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हुब्बन्नु गंटिक्कि अवुडुगच्चुत्ता अवनु केशवसहितराद पांडवरिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिशिखां भ्रुकुटीं कृत्वा संदष्टदशनच्छदः।  
@@ -1103,6 +1290,11 @@ Rolling his eyes in wrath, and as if burning the Pandavas with his glances, and 
 <details><summary>Ganguli</summary>
 
 Slain by me today, you shall, with the Pancalas, have to repair to the abode of Yama!"'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“पांडवरे! नीवु माडुव ई अपहास्यक्कॆ प्रतीकारवन्नु इंदे पडॆयुविरि! सद्यदल्लिये नीवु पांचालरॊंदिगॆ हतरागि यमक्षयक्कॆ होगुविरि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1137,6 +1329,11 @@ _दुर्योधन बोला—_ पांचालो और पा�
 "'Duryodhana said, "You will have, O Yudhishthira, to encounter me one at a time!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रक्तदिंद तुंबिकॊंडिद्द निन्न मग दुर्योधननु नीरिनिंद मेलॆद्दु गदापाणियागि निंतनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्थितश्च जलात् तस्मात् पुत्रो दुर्योधनस्तव।  
@@ -1160,6 +1357,11 @@ _संजय कहते हैं—_ राजन्! आपका पुत
 <details><summary>Ganguli</summary>
 
 It is not proper, that one hero should fight with many at the same time, especially when that single warrior is divested of armour, fatigued with exertion, covered with water, exceedingly mangled in limbs, and without cars, animals and troops!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रक्तमिश्रित नीरिन्नु सुरिसुत्तिद्द अवन शरीरवु लोहमय नदियन्नु सुरिसुत्तिद्द पर्वतदंतॆ तोरुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1187,6 +1389,11 @@ It is not proper, that one hero should fight with many at the same time, especia
 Let the gods in heaven behold me fight single-handed destitute of all equipment and deprived of even armour and weapons!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि मेलॆद्दु निंतिद्द अवनु क्रुद्ध वैवस्वतनंतॆ मत्तु शूलपाणि रुद्रनंतॆ पांडवरिगॆ तोरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुद्यतगदं वीरं मेनिरे तत्र पाण्डवाः।  
@@ -1206,6 +1413,11 @@ Let the gods in heaven behold me fight single-handed destitute of all equipment 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गूळियंतॆ हर्षदिंद मेघस्वरदल्लि कूगुत्ता आ वीर्यवाननु गदॆयिंद पार्थरन्नु युद्धक्कॆ आह्वानिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1241,6 +1453,11 @@ Let the gods in heaven behold me fight single-handed destitute of all equipment 
 <details><summary>Ganguli</summary>
 
 I shall certainly fight all of you!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “युधिष्ठिर! नीवु ऒब्बॊब्बरागिये नन्नॊडनॆ युद्धमाडिरि! वीर! युद्धदल्लि अनेकरु ऒब्बनॊडनॆ, अदरल्लू विशेषवागि, कवचवन्नु बिच्चिट्टिद्द, बळलिरुव, नीरिनिंद मेलॆद्दुबंदिरुव, देहदल्लि तुंबागायगॊंडिरुव, वाहन-सैनिकरन्नु कळॆदुकॊंडिरुववनॊडनॆ, युद्धमाडुवुदु न्यायवल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1323,6 +1540,11 @@ Thou shalt be judge, as thou hast the necessary qualifications, of the propriety
 <details><summary>Ganguli</summary>
 
 "'Yudhishthira said, "How is it, O Duryodhana, that thou hadst not this knowledge when many great car-warriors, uniting together, slew Abhimanyu in battle?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “सुयोधन! युद्धदल्लि अभिमन्युवन्नु अनेक महारथरु कॊल्लुवाग ई प्रज्ञॆयु निनगॆ एकॆ इरलिल्ल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1448,6 +1670,11 @@ All creatures, when in difficulty forget considerations of virtue. They then vie
 Take everything else, O Bharata, of which thou standest in need!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! कवचवन्नु धरिसु! तलॆगूदलन्नु कट्टिको! भारत! इन्न्यावुदादरू निन्नल्लि इल्लदिद्दरॆ अदन्नू नीनु पडॆदुकॊळ्ळबहुदु. वीर! नानु पुनः निनगॆ निनगिष्टवादुदॊंदन्नु कॊडुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आमुञ्च कवचं वीर मूर्धजान् यमयस्व च।  
@@ -1475,6 +1702,11 @@ Take everything else, O Bharata, of which thou standest in need!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऐवरु पांडवरल्लि यारॊडनॆ युद्धमाडलु इच्छिसुवॆयो अवनन्नु संहरिसि राजनागु अथवा हतनागि स्वर्गवन्नु पडॆ! वीर! निन्नन्नु जीवंत बिडुवुदर हॊरतागि युद्धदल्लि निनगॆ प्रियवाद बेरॆ एनन्नु माडबल्लॆवु?””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1511,6 +1743,11 @@ Take everything else, O Bharata, of which thou standest in need!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! आग निन्न मगनु कांचन कवचवन्नु मत्तु कांचनपरिष्कृत विचित्र शिरस्त्राणवन्नू धरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तव सुतो राजन् वर्म जग्राह काञ्चनम्।  
@@ -1530,6 +1767,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! शिरस्त्राणवन्नु कट्टिद, शुभकांचन कवचवन्नु धरिसिद निन्न मगनु कांचनपर्वतदंतॆ राराजिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1558,6 +1800,11 @@ This another wish of thine, O hero, I grant thee in addition, that if thou canst
 "Sanjaya continued, 'Then thy son, O king, cased his body with armour made of gold, and put on a beautiful head-gear adorned with pure gold. Clad in bright armour of gold, he put on that head-gear. Indeed, O king, thy son then looked resplendent like a golden cliff. Clad in mail, armed with mace, and accoutred with other equipments, thy son Duryodhana then, O king, standing on the field of battle, addressed all the Pandavas, saying, 'Amongst you (five) brothers, let any one fight me, armed with mace!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! संग्राममूर्धनियल्लि हागॆ गदॆयन्नु हिडिदु सन्नद्धनागिरुव निन्न मग दुर्योधननु पांडवरॆल्लरिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संनद्धः सगदो राजन् सज्जः संग्राममूर्धनि।  
@@ -1582,6 +1829,11 @@ This another wish of thine, O hero, I grant thee in addition, that if thou canst
 <details><summary>Ganguli</summary>
 
 As regards myself, I am willing to fight either Sahadeva, or Bhima, or Nakula, or Phalguna, or thee today, O bull of Bharata's race!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भातृगळाद निम्मल्लि ऒब्बनु नन्नॊडनॆ गदायुद्धमाडलि! नानादरो सहदेवनॊडनॆ अथवा भीमनॊडनॆ अथवा नकुलनॊंदिगॆ अथवा फल्गुननॊंदिगॆ अथवा भरतर्षभ निन्नॊडनॆ युद्धमाडबल्लॆ. रणरंगदल्लि युद्धमाडि नानु विजयवन्नु पडॆयुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1617,6 +1869,11 @@ As regards myself, I am willing to fight either Sahadeva, or Bhima, or Nakula, o
 Accorded an encounter, I will fight any one amongst you and will certainly gain the victory on the field!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! कांचनपट्टियिरुव ई गदॆयिंद नानु इंदु नम्म ई सुदुर्गम वैरद अंत्यवन्नु काणुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योत्स्येऽहं संगरं प्राप्य विजेष्ये च रणाजिरे ॥ ६७ ॥  
@@ -1649,6 +1906,11 @@ Accorded an encounter, I will fight any one amongst you and will certainly gain 
 <details><summary>Ganguli</summary>
 
 Today I will reach the end of these hostilities that is difficult to reach, with the aid, O tiger among men, of my mace wrapped with cloth of gold. I think, there is none to be my match in an encounter with the mace! With my mace I shall slay all of you one after another! Amongst all of you there is no one who is competent to fight fairly with me! It is not proper for me to speak such words of pride with respect to my own self!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गदायुद्धदल्लि नन्न समानरु यारू इल्लवॆंदु नानु योचिसुत्ता बंदिद्देनॆ. नन्नन्नु ऎदुरिसुव ऎल्लरन्नू गदॆयिंद संहरिसुत्तेनॆ. नन्नॊडनॆ इंदु युद्धमाडुववनु गदॆयन्नॆत्तिकॊळ्ळलि!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1707,6 +1969,11 @@ I shall, however, make these words of mine true in your presence! Within this ve
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘मेरा वचन सत्य है या मिथ्या, यह इसी मुहूर्तमें स्पष्ट हो जायगा। आज मेरे साथ जो भी युद्ध करनेको उद्यत हो, वह गदा उठावे’॥७१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शल्यपर्वदल्लि सारस्वतपर्वदल्लि सुयोधनयुधिष्ठिरसंवाद ऎन्नुव मूवत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

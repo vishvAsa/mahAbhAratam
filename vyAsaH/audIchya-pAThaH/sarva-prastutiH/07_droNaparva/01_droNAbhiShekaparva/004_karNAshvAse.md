@@ -14,6 +14,11 @@ title_full = "004 भीष्मजीका कर्णको प्रोत
 
 भीष्मजीका कर्णको प्रोत्साहन देकर युद्धके लिये भेजना तथा कर्णके आगमनसे कौरवोंका हर्षोल्लास
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीष्मनु कर्णनन्नु युद्धक्कॆ बीळ्कॊट्टिदुदु (1-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "004 भीष्मजीका कर्णको प्रोत
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Unto him who was talking thus, the aged Kuru grandsire with a cheerful heart, said these words adapted to both time and place: 'Like the ocean unto rivers, like the Sun unto all luminous bodies, like the righteous unto Truth, like a fertile soil unto seeds, like the clouds unto all creatures, be thou the refuge of thy relatives and friends!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “अवन आ ललापगळन्नु केळिद प्रीतमनस्क वृद्ध कुरुपितामहनु देश कालोचितवाद मातन्नाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -67,6 +77,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नदिगळिगॆ समुद्रदंतॆ, बॆळगुत्तिरुववरल्लि भास्करनंतॆ, संतरिगॆ सत्यदंतॆ, फलवत्ताद भूमिगॆ बीजदंतॆ, जीविगळिगॆ मळॆयंतॆ निन्न सुहृदयरल्लि नॆलॆसिरु. सहस्राक्षनन्नु अवलंबिसि अमररु इरुवंतॆ बांधवरु निन्नन्नु अवलंबिसिरलि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +135,11 @@ Like the celestials upon him of a thousand eyes, let thy kinsmen depend on thee.
 Desirous of doing what was agreeable to Dhritarashtra's son, thou didst with the might and prowess of own arms, O Karna, vanquish the Kamvojas having proceeded to Rajpura.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्ण! धार्तराष्ट्रनिगॆ प्रियवादुदन्नु माडलिच्छिसि नीनु राजपुरक्कॆ होगि कांबोजरन्नु संहरिसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वबाहुबलवीर्येण धार्तराष्ट्रजयैषिणा ।  
@@ -143,6 +163,11 @@ Desirous of doing what was agreeable to Dhritarashtra's son, thou didst with the
 <details><summary>Ganguli</summary>
 
 Many kings, amongst whom Nagnajit was the foremost, while staying in Girivraja, as also the Amvashthas, the Videhas, and the Gandharvas, were all vanquished by thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गिरिव्रजक्कॆ होगि नग्नजितने मॊदलाद प्रमुख नृपरन्नू, अंबष्ठ, विदेह, गांधाररन्नु नीनु गॆद्दॆ. कर्ण! हिंदॆ नीनु हिमवत्पर्वतद कणिवॆगळल्लि वासिसुव रणकर्कश किरातरु दुर्योधनन वशदल्लि बरुवंतॆ माडिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -226,6 +251,11 @@ And so also, the Utpalas, the Mekalas, the Paundras, the Kalingas, the Andhras, 
 In many other countries, O Karna, impelled by the desire of doing good to Duryodhana, thou didst, O hero, vanquish many races and kings of great energy. Like Duryodhana, O child, with his kinsmen, and relatives, and friends, be thou also the refuge of all the Kauravas. In auspicious words I command thee, go and fight with the enemy. Lead the Kurus in battle, and give victory unto Duryodhana. Thou art to us our grandson even as Duryodhana is.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्ण! दुर्योधननिगॆ हितवन्नु माडलु बयसि निन्न वीर्य मत्तु महा ओजस्सिनिंद नीनु अल्लल्लि अनेकरन्नु गॆद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तत्र च संग्रामे दुर्योधनहितैषिणा।  
@@ -252,6 +282,11 @@ In many other countries, O Karna, impelled by the desire of doing good to Duryod
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! दुर्योधननु ज्ञातिकुलबांधवरिगॆ हेगो हागॆ नीनू कूड सर्व कौरवरिगॆ गतियागिरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा दुर्योधनस्तात सज्ञातिकुलबान्धवः ।  
@@ -271,6 +306,11 @@ In many other countries, O Karna, impelled by the desire of doing good to Duryod
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मंगळकरवागि निनगॆ हेळुत्तिद्देनॆ. होगु! शत्रुगळॊंदिगॆ युद्धमाडु! युद्धदल्लि कुरुगळन्नु नडॆसि दुर्योधननिगॆ जयवन्नु कॊडु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -303,6 +343,11 @@ In many other countries, O Karna, impelled by the desire of doing good to Duryod
 According to the ordinance, all of us also are as much thine as Duryodhana's!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेगो हागॆ नीनू कूड नमगॆ मॊम्मगन समनागिरुवॆ. आदुदरिंद धर्मतः नम्मदॆल्लवू निन्नदू कूड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवान् पौत्रसमोऽस्माकं यथा दुर्योधनस्तथा।  
@@ -326,6 +371,11 @@ According to the ordinance, all of us also are as much thine as Duryodhana's!
 <details><summary>Ganguli</summary>
 
 The wise, O foremost of men, say that the companionship of the righteous with the righteous is a superior relationship to that born of the same womb.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरश्रेष्ठ! ऒंदे तायियल्लि हुट्टिदवरिगिंत सज्जनर संगवु विशिष्टवादुदॆंदु तिळिदवरु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -355,6 +405,11 @@ Without falsifying, therefore, thy relationship with Kurus, protect thou the Kau
 [^g7_7_4_1_n1]: The second fine of 12 is read incorrectly in the Bengal text. Instead of tathapi the true reading (as in the Bombay edition) is tavapi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद सत्यसंगरनागिद्दुकॊंडु दुर्योधनन सेनॆयन्नु नन्नदे ऎंदु निश्चयिसि कुरुगळन्नु पालिसु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सत्यसंगतो भूत्वा ममेदमिति निश्चितः।  
@@ -380,6 +435,11 @@ Without falsifying, therefore, thy relationship with Kurus, protect thou the Kau
 "Hearing these words of his, Vikartana's. son Karna, reverentially saluting Bhishma's feet, (bade him farewell) and came to that spot where all the Kaurava bowmen were.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन आ मातन्नु केळि वैकर्तन कर्णनु अवन चरणगळिगॆ नमस्करिसि बेगने दुर्योधनन कडॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निशम्य वचनं तस्य चरणावभिवाद्य च।  
@@ -403,6 +463,11 @@ Without falsifying, therefore, thy relationship with Kurus, protect thou the Kau
 <details><summary>Ganguli</summary>
 
 Viewing that wide and unparalleled encampment of the vast host, he began to cherish (by words of encouragement) those well-armed and broad-chested warriors.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु आ अप्रतिम स्थानद महा सेनॆयन्नु नोडि व्यूहवन्नु विशाल ऎदॆय अवनु उत्तेजिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -463,6 +528,11 @@ And all the Kauravas headed by Duryodhana were filled with joy.
 And beholding the mighty-armed and high-souled Karna come to the field and station himself at the head of the whole army, for battle, the Kauravas received him with loud shouts and slapping of arm-pits and leonine roars and twang of bows and diverse other kinds of noise.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धक्कॆ बंदॊदगिद महेष्वास कर्णनन्नु नोडि कौरवरु अवनन्नु भुजगळन्नु तट्टुवुदर मूलक, सिंहनाददॊंदिगॆ विविध धनुस्सुगळ शब्धगळॊंदिगॆ गौरविसिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्ष्वेडितास्फोटितरवैः सिंहनादरवैरपि ।  
@@ -472,6 +542,11 @@ And beholding the mighty-armed and high-souled Karna come to the field and stati
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उन समस्त कौरवोंने उस समय गर्जने, ताल ठोकने, सिंहनाद करने तथा नाना प्रकारसे धनुषकी टंकार फैलाने आदिके द्वारा कर्णका स्वागत-सत्कार किया॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि द्रोणाभिषेक पर्वदल्लि कर्णाश्वास ऎन्नुव नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

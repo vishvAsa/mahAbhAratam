@@ -14,6 +14,11 @@ title_full = "285 श्रीराम और रावणकी सेना�
 
 श्रीराम और रावणकी सेनाओंका द्वन्द्वयुद्ध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युद्धवर्णनॆ (1-14)
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "285 श्रीराम और रावणकी सेना�
 <details><summary>Ganguli</summary>
 
 "Markandeya said, 'And while those troops (thus withdrawn) were reposing themselves in their quarters, many little Rakshasas and Pisachas owning Ravana as their leader, penetrated amongst them. And among these were Parvana, Patana, Jambha, Khara, Krodha-vasa, Hari, Praruja, Aruja and Praghasa, and others. And as these wicked ones were penetrating (the monkey host) in their invisible forms, Vibhishana, who had the knowledge thereof, broke the spell of their invisibility. And once seen, O king, by the powerful and long-leaping monkeys, they were all slain and prostrated on the earth, deprived of life. And unable to endure this, Ravana marched out at the head of his troops. And surrounded by his terrible army of Rakshasas and Pisachas, Ravana who was conversant with the rules of warfare like a second Usanas invested the monkey host, having disposed his troops in that array which is named after Usanas himself. And beholding Ravana advancing with his army disposed in that array, Rama, following the mode recommended by Vrihaspati, disposed his troops in counter array for opposing that wanderer of the night. And coming up quickly, Ravana began to fight with Rama.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “आग सैनिकरु अल्लि बीडुबिट्टिरलु, अवरन्नु रावणन कॆलवु पिशाच मत्तु राक्षस अनुचररु - पर्वण, पूतन, जंभ, खर, क्रोधवश, हरि, प्ररुज, अरुज, प्रघास मत्तितररु - आक्रमणमाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ दुरात्मरु अदृश्यरागि आक्रमण माडिदरु. आदरॆ विभीषणनु अवर अंतर्धानत्ववन्नु कॊनॆगाळिसिदनु. राजन्! अवरु काणुवंतादाग बलशालिगळु दूरहारबल्लवरू आद कपिगळु अवरॆल्लरन्नू कॊंदरु मत्तु अवरु सत्तु नॆलदमेलॆ बिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +131,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु सहिसलारदे रावणनु, ऎल्लकपिगळन्नू संहरिसुव उद्देशदिंद उशानसन व्यूहवन्नु रचिसि तन्न बलदॊंदिगॆ हॊरबंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -168,6 +188,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राघवनादरू बृहस्पतिय व्यूहरचनॆयन्नु माडि निशाचर दशाननन सेनॆयन्नु ऎदुरिसि मुंदॆबंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राघवस्तु विनिर्यान्तं व्यूढानीकं दशाननम्।  
@@ -187,6 +212,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि राम-रावणरु युद्धदल्लि सॆणसाडिदरु. हागॆये लक्ष्मणनु इंद्रजितुविनॊंदिगॆ, सुग्रीवनु विरूपाक्षनॊंदिगॆ, निखरव्रतनु तारनॊंदिगॆ, नलनु तुंडनॊंदिगॆ, मत्तु पटुषनु पनसनॊंदिगॆ युद्ध माडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -233,6 +263,11 @@ And Lakshmana singled out Indrajit, and Sugriva singled out Virupakshya, and Nik
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यारन्नु युद्धदल्लि सरिसाटियॆंदु परिगणिसिदरो अवरॊंदिगॆ युद्धद वेळॆगळल्लि स्वबाहुबलवन्नु आश्रयिसि युद्धमाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विषह्यं यं हि यो मेने स स तेन समेयिवान्।  
@@ -256,6 +291,11 @@ And Lakshmana singled out Indrajit, and Sugriva singled out Virupakshya, and Nik
 <details><summary>Ganguli</summary>
 
 And each warrior, advancing up to him whom he regarded as his match, began to fight with him on that field of battle, relying on the strength of his own arms, and that encounter, so frightful to timid persons, soon became terrible and fierce like that between the gods and the Asuras in the days of old.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ हॊडॆदाटवु हेडिगळ भयवन्नु हॆच्चुमाडितु. मैनविरेळिसुव आ घोर युद्धवु हिंदॆ नडॆद देवासुरर युद्धदंतित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -283,6 +323,13 @@ And each warrior, advancing up to him whom he regarded as his match, began to fi
 <details><summary>Ganguli</summary>
 
 And Ravana covered Rama with a shower of darts and lances and swords, and Rama also afflicted Ravana with his whetted arrows of iron furnished with the sharpest points, and in the same way Lakshmana smote the contending Indrajit with arrows capable of penetrating into the most vital parts and Indrajit also smote Sumitra's son with an arrowy shower.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रावणनु रामन मेलॆ शक्ति, शूल मत्तु खड्गगळ मळॆयन्नु सुरिसलु, राघवनू कूड रावणनन्नु हरित तीक्ष्ण उक्किन शरगळिंद आक्रमणमाडिदनु.
+
+हागॆये लक्ष्मणनु जागरूकनागिद्द इंद्रजितुवन्नु मर्मभेदि शरगळिंद घातिगॊळिसलु इंद्रजितुवू कूड सौमित्रियन्नु बहुशरगळिंद भेदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -325,6 +372,11 @@ And Ravana covered Rama with a shower of darts and lances and swords, and Rama a
 And Vibhishana showered upon Prahasta and Prahasta showered upon Vibhishana, without any regard for each other a thick downpour of winged arrows furnished with the sharpest points. And thus between those mighty warriors there came about an encounter of celestial weapons of great force, at which the three worlds with their mobile and immobile creatures were sorely distressed."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभीषणनु प्रहस्तन मेलॆ मत्तु प्रहस्तनु विभीषणन मेलॆ एनू चिंतिसदे पक्षिगळ रॆक्कॆगळुळ्ळ, तीक्ष्णबाणगळन्नु हॊडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विभीषणः प्रहस्तं च प्रहस्तश्च विभीषणम्।  
@@ -345,6 +397,11 @@ And Vibhishana showered upon Prahasta and Prahasta showered upon Vibhishana, wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि बलवत्ताद महास्त्रगळ समागमवागुत्तित्तु. इदरिंद मूरु लोकगळ सकल चराचररू व्याकुलरादरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां बलवतामासीन्महास्त्राणां समागमः ।  
@@ -354,6 +411,11 @@ And Vibhishana showered upon Prahasta and Prahasta showered upon Vibhishana, wit
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 बड़े-बड़े अस्त्र धारण करनेवाले उन बलवान् वीरोंका वह संग्राम इतना भयंकर था कि उससे तीनों लोकोंके समस्त चराचर प्राणी व्यथित हो उठे॥१५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि द्रौपदीहरण पर्वदल्लि रामोपाख्यानदल्लि रामरावणद्वंद्वयुद्धदल्लि इन्नूराअरवत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

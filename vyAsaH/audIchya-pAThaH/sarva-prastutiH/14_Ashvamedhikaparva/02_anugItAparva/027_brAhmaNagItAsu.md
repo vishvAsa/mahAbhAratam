@@ -14,6 +14,11 @@ title_full = "027 अध्यात्मविषयक महान् वन
 
 अध्यात्मविषयक महान् वनका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ ब्राह्मण दंपतिगळ संवादवन्नु मुंदुवरॆसि हेळिदुदु (1-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "027 अध्यात्मविषयक महान् वन
 "The wife of the Brahmana said, 'Where is that foremost, O thou of great wisdom? What are its trees? What its rivers? What its mountains and hills? How far is that forest?'
 
 "The Brahmana said, 'There exists nothing that is separate from it. There is nothing more delightful than it. There is nothing that is unseparated from it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “संकल्पगळे काडुनॊण-सॊळ्ळॆगळंतिरुव, शोक-हर्षगळे छळि-बिसिलुगळंतिरुव, मोहांधकारवे कत्तलॆयंतिरुव, लोभवे हरियुव सर्पगळंतिरुव, विषयगळॆंब अडचणॆगळन्नु ऒब्बने दाटिहोगबेकाद, काम-क्रोधगळॆंब विरोधविरुव महादुर्गवन्नु दाटि नानॊंदु महावनवन्नु प्रवेशिसिद्देनॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +84,11 @@ _ब्राह्मणने कहा—_ प्रिये! जहाँ �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणियु हेळिदळु: “महाप्राज्ञ! आ वनवु ऎल्लिदॆ? अदरल्लिरुव वृक्षगळु यावुवु? नदि-झरिगळु यावुवु? गिरि-पर्वतगळु यावुवु? मत्तु आ वनवु ऎष्टु दूरदल्लिदॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्व तद् वनं महाप्राज्ञ के वृक्षाः सरितश्च काः।  
@@ -109,6 +124,13 @@ _ब्राह्मणीने पूछा—_ महाप्राज्�
 There is nothing more afflicting than it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “इदरिंद प्रत्येकवाद बेरॆ यावुदू इल्ल ऎन्नुवुदक्किंत हॆच्चिन समभाववु बेरॆ एनिदॆ? प्रत्येकतॆय भाववे इल्लदिरुवाग इदक्किंतलू हत्तिरवादुदु एनिदॆ? [^bmr_14_027_27_1]
+
+[^bmr_14_027_27_1]: तस्माद्ध्रस्वतरं नास्ति न ततोऽस्ति महत्तरम्।   नास्ति तस्मात्सूक्ष्मतरं नास्त्यन्यत्तत्समं सुखम्।।   अर्थात् अदक्किंतलू चिक्कुदाद अथवा दॊड्डदादुदु इल्ल. अदक्किंतलू सूक्ष्मवादुदु यावुदू इल्ल. अल्लि दॊरकुव सुखक्कॆ समनाद सुखवु मत्तॆल्लू दॊरकुवुदिल्ल ऎंब पाठांतरविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतदस्ति पृथग्भावः किंचिदन्यत् ततः सुखम्।  
@@ -133,6 +155,13 @@ _ब्राह्मणने कहा—_ प्रिये! उस वन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदक्किंत चिक्कुदादुदु इल्ल. अदक्किंत दॊड्ददादुदू इल्ल. अदक्किंतलू हॆच्चिन दुःखविल्ल. अदक्किंतलू हॆच्चिन सुखवू इल्ल. [^bmr_14_027_27_2]
+
+[^bmr_14_027_27_2]: घ्राण, जिह्वॆ, चक्षुस्सु, त्वच, श्रोत्र, मनस्सु मत्तु बुद्धि ई एळु महावृक्षगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -163,6 +192,11 @@ _ब्राह्मणने कहा—_ प्रिये! उस वन�
 <details><summary>Ganguli</summary>
 
 There is nothing smaller than that. There is nothing vaster than that. There is nothing minuter than that. There is no happiness that can resemble it. Regenerate persons, entering into it, at once transcend both joy and sorrow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदन्नु प्रवेशिसि द्विजरु शोकिसुवुदिल्ल मत्तु हर्षितरू आगुवुदिल्ल. अल्लि यारिंदलू भयविल्ल. अवरिंदलू अल्लि यारिगू भयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -198,6 +232,21 @@ There is nothing smaller than that. There is nothing vaster than that. There is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ वनदल्लि एळु महावृक्षगळू[^bmr_14_027_27_3], एळु फलगळू[^bmr_14_027_27_4], एळु अतिथिगळू[^bmr_14_027_27_5], एळु आश्रमगळू[^bmr_14_027_27_6], एळु दीक्षॆगळू[^bmr_14_027_27_7] इवॆ. इदु आ अरण्यद रूपवु.
+
+[^bmr_14_027_27_3]: गंध, रस, रूप, शब्ध, स्पर्श, मंत्र मत्तु बोध ई एळु फलगळु.
+
+[^bmr_14_027_27_4]: घ्राता, भक्षयिता, द्रष्टा, वक्ता, श्रोता, मंता मत्तु बोद्धा इवु एळु अतिथिगळु.
+
+[^bmr_14_027_27_5]: सप्तऋषिगळ एळु आश्रमगळु.
+
+[^bmr_14_027_27_6]: अहिंसॆ, सत्य, अक्रोध, त्याग, शांति, अपैशुन (चाडिहेळदिरुवुदु) मत्तु प्राणिगळल्लि दयॆ इवे एळु दीक्षॆगळु.
+
+[^bmr_14_027_27_7]: प्रज्ञावृक्षं मोक्षफलं अर्थात् प्रज्ञारूपद वृक्ष मत्तु मोक्षरूपद फल ऎंब पाठांतरविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् वने सप्त महाद्रुमाश्च  
@@ -230,6 +279,11 @@ There is nothing smaller than that. There is nothing vaster than that. There is 
 They (then) never stand in fear of any creature, nor does any creature stand in fear of them. In that forest are seven large trees, seven fruits, and seven guests. There are seven hermitages, seven (forms of) Yoga concentration, and seven (forms) of initiation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऐदु बण्णगळ दिव्य पुष्प-फलगळन्नु नीडुव वृक्षगळु आ वनवन्नु व्यापिसि निंतिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चवर्णानि दिव्यानि पुष्पाणि च फलानि च।  
@@ -260,6 +314,13 @@ They (then) never stand in fear of any creature, nor does any creature stand in 
 Even this a description of that forest. The trees which stand filling that forest, produce excellent flowers and fruits of five colours. The trees which stand there filling that forest, produce flowers and fruits that are of excellent colours and that are, besides, of two kinds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुंदरवाद ऎरडु बण्णगळ पुष्प-फलगळन्नु नीडुव वृक्षगळु आ वनवन्नु व्यापिसि निंतिवॆ.
+
+नाल्कु बण्णगळ पुष्प-फलगळन्नु नीडुव वृक्षगळु आ वनवन्नु व्यापिसि निंतिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुवर्णानि द्विवर्णानि पुष्पाणि च फलानि च।  
@@ -284,6 +345,11 @@ Even this a description of that forest. The trees which stand filling that fores
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मिश्रितवाद मूरु बण्णगळ पुष्प-फलगळन्नु नीडुव वृक्षगळु आ वनवन्नु व्यापिसि निंतिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +381,11 @@ Even this a description of that forest. The trees which stand filling that fores
 The trees which stand there filling that forest, produce flowers and fruits that are endued with fragrance and that are, besides, of two colours. The trees which stand there filling that forest, produce flowers and fruits that are possessed of fragrance and that are, besides, of one colour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुगंधित ऒंदे बण्णद पुष्प-फलगळन्नु नीडुव वृक्षगळु आ वनवन्नु व्यापिसि निंतिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुरभीण्येकवर्णानि पुष्पाणि च फलानि च।  
@@ -339,6 +410,11 @@ The trees which stand there filling that forest, produce flowers and fruits that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनेक अव्यक्त बण्णगळ पुष्प-फलगळन्नु कॊडुव महावृक्षगळॆरडू आ वनवन्नु व्यापिसि निंतिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -372,6 +448,11 @@ The trees which stand there filling that forest, produce flowers and fruits that
 The two trees which stand filling that forest, produce many flowers and fruits that are of unmanifest colours. There is one fire here, possessed of a good mind. That is connected with Brahmana. The five senses are the fuel here. The seven forms of Emancipation flowing from them are the seven forms of Initiation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि ऒंदे अग्नियिदॆ. मनस्से ब्राह्मणनु. ऐदु इंद्रियगळु समिधॆगळु. एळु दीक्षॆगळिंद एळु मोक्षगळु दॊरॆयुत्तवॆ. गुणगळे अतिथिगळु भुंजिसुव फलगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एको वह्निः सुमना ब्राह्मणोऽत्र  
@@ -402,6 +483,11 @@ The two trees which stand filling that forest, produce many flowers and fruits t
 <details><summary>Ganguli</summary>
 
 The qualities are the fruits, and the guests eat those fruits. There, in diverse places, the great Rishis accept hospitality. When they, having been worshipped, become annihilated, then another forest shines forth. In that forest, Intelligence is the tree; Emancipation is the fruit; Tranquillity is the shade of which it is possessed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि सप्त महर्षिगळु आतिथ्यवन्नु स्वीकरिसुत्तारॆ. अर्चितगॊंड अवरु लयहॊंदुत्तारॆ. आग आ वनवु अन्यरूपदिंद प्रकाशिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -440,6 +526,11 @@ The qualities are the fruits, and the guests eat those fruits. There, in diverse
 It has knowledge for its resting house, contentment for its water, and the Kshetrajna for its sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वनदल्लि हण्णिल्लद वृक्षवे प्रतिज्ञॆ. आ वृक्षदडियल्लि शांतियॆंब नॆरळिदॆ. ज्ञानवु अदरडियल्लि आश्रयवन्नु हॊंदिरुत्तदॆ. तृप्तिये अदक्कॆ हाकुव नीरु. आ वृक्षदल्लि क्षेत्रज्ञ सूर्यनु बॆळगुत्तिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रज्ञावृक्षं मोक्षफलं शान्तिच्छायासमन्वितम् ।  
@@ -468,6 +559,11 @@ It has knowledge for its resting house, contentment for its water, and the Kshet
 <details><summary>Ganguli</summary>
 
 Its end cannot be ascertained upwards, downwards, or horizontally. Seven females always dwell there, with faces downwards, possessed of effulgence, and endued with the cause of generations.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ वृक्षदडियल्लि आश्रयहॊंदिद संतरिगॆ पुनः भयवे इरुवुदिल्ल. कॊनॆये इल्लद आ वृक्षवु मेलॆ, कॆळगॆ, मत्तु अड्डवागि बॆळॆदिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -500,6 +596,11 @@ Its end cannot be ascertained upwards, downwards, or horizontally. Seven females
 <details><summary>Ganguli</summary>
 
 They take up all the different tastes from all creatures, even as inconstancy sucks up truth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि सदा अधोमुखरागि प्रकाशिसुव एळु जननी स्त्रीयरु वासिसिरुत्तारॆ. अनित्यतॆयु ऎल्लवन्नू स्वीकरिसुवंतॆ मेलिरुव प्रजॆगळिंद उत्तम रसवन्नु अवरु स्वीकरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -540,6 +641,11 @@ They take up all the different tastes from all creatures, even as inconstancy su
 In that itself dwell, and from that emerge, the seven Rishis who are crowned with ascetic success, with those seven having Vasishtha for their foremost.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिये वसिष्ठ प्रमुखराद सप्त ऋषिगळु वासिसुत्तारॆ मत्तु पुनः अल्लिंदले उदयिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रैव प्रतितिष्ठन्ति पुनस्तत्रोपयन्ति च।  
@@ -564,6 +670,11 @@ In that itself dwell, and from that emerge, the seven Rishis who are crowned wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆये यशस्सु, वर्चस्सु, ऐश्वर्य, महात्मॆ, विजय, सिद्धि, मत्तु तेजस्सु ई एळु ज्योतिगळू भास्करनन्नु अनुसरिसि होगुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -601,6 +712,11 @@ In that itself dwell, and from that emerge, the seven Rishis who are crowned wit
 Glory, effulgence, greatness, enlightenment, victory, perfection, and energy, these seven always follow this same like rays following the sun. Hills and mountains also exist there, collected together; and rivers and streams bearing waters in their course, waters that are born of Brahma. And there happens a confluence also of streams in the secluded spot for sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गिरिगळू, पर्वतगळु, ब्रह्मसंभव नीरिनिंद हरियुव नदि-सरित्तुगळू अल्लि इवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गिरयः पर्वताश्चैव सन्ति तत्र समासतः।  
@@ -625,6 +741,11 @@ Glory, effulgence, greatness, enlightenment, victory, perfection, and energy, th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि निगूढ प्रदेशगळल्लि आत्मतृप्त यतिगळन्नु साक्षात् पितामहनॆडॆगॆ कॊंडॊय्युव नदिगळ याग संगमगळू इवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -656,6 +777,11 @@ Glory, effulgence, greatness, enlightenment, victory, perfection, and energy, th
 Thence those that are contented with their own souls proceed to the Grandsire. Those whose wishes have been reduced, whose wishes have been directed to excellent vows, and whose sins have been burnt off by penances, merging themselves in their souls, succeed in attaining to Brahman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आसॆगळन्नु क्षणिसिदवरू, सुव्रतरू, तपस्सिनिंद पापगळन्नु सुट्टवरू अल्लि अत्मनिंद आत्मनन्नु प्रवेशिसि ब्रह्मनन्नु उपासिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृशाशाः सुव्रताशाश्च तपसा दग्धकिल्बिषाः।  
@@ -684,6 +810,11 @@ Thence those that are contented with their own souls proceed to the Grandsire. T
 <details><summary>Ganguli</summary>
 
 Tranquillity is praised by those who are conversant with the forest of knowledge. Keeping that forest in view, they take birth so as not to lose courage.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विद्यॆय ई अरण्यवन्नु तिळिद जनरु अल्लि सत्यवन्ने नुडियुत्तारॆ. आ अरण्यवन्नु सेरि धीररागिये हुट्टुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -718,6 +849,11 @@ Even such is that sacred forest that is understood by Brahmanas, and understandi
 [^g14_14_27_3_n1]: The seven large trees are the five senses, the mind, and the understanding. The fruits are the pleasures and pains derived from or through them. The guests are the powers of each sense, for it is they that receive those pleasures and pains. The hermitages are those very trees under which the guests take shelter. The seven forms of Yoga are the extinctions of the seven senses. The seven forms of initiation are the repudiation, one after another, of the actions of the seven senses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंतह दिव्य अरण्यवन्नु ब्राह्मणरु तिळिदिरुत्तारॆ. इदन्नु तिळिदु अवरु क्षेत्रज्ञनिंद उपदेशिसल्पट्टु अदरंतॆये नडॆदुकॊळ्ळुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदेवेदृशं पुण्यमरण्यं ब्राह्मणा विदुः।  
@@ -727,6 +863,11 @@ Even such is that sacred forest that is understood by Brahmanas, and understandi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मण ऐसे गुणवाले इस पवित्र वनको जानते हैं और तत्त्वदर्शीके उपदेशसे प्रबुद्ध हुए आत्मज्ञानी पुरुष उस ब्रह्मवनको शास्त्रतः जानकर शम आदि साधनोंके अनुष्ठानमें लग जाते हैं॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अनुगीतायां ब्राह्मणगीता ऎन्नुव इप्पत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

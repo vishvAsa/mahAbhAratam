@@ -14,6 +14,11 @@ title_full = "195 कौरव-सेनाका रणके लिये प�
 
 कौरव-सेनाका रणके लिये प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+हस्तिनापुरदिंद कौरव सेनॆयु हॊरटु कुरुक्षेत्रद अर्धभागदल्लि बीडु बिट्टिदुदु (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "195 कौरव-सेनाका रणके लिये प�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Next morning, under a cloudless sky, all the kings, urged by Dhritarashtra's son, Duryodhana,--set out against the Pandavas. And all of them had purified themselves by baths, were decked in garlands, and attired in white robes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग विमल प्रभातदल्लि धार्तराष्ट्र दुर्योधननिंद प्रचोदितरागि राजरु पांडवर कडॆ प्रयाणिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _वैशम्पायनजी कहते है—_ जनमेजय! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरू स्नानमाडि शुचियागिद्दरु. ऎल्लरू मालॆगळन्नु धरिसिद्दरु, बिळिय वस्त्रगळन्नुट्टिद्दरु, शस्त्रगळन्नु हिडिदिद्दरु, ध्वजगळन्नु हॊंदिद्दरु, स्वस्ति वाचनगळन्नु केळिद्दरु मत्तु अग्निगळल्लि आहुतिगळन्नित्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -87,6 +102,11 @@ _वैशम्पायनजी कहते है—_ जनमेजय! �
 <details><summary>Ganguli</summary>
 
 And having poured libations on fire, caused Brahmanas to utter benedictions on them, they took up their weapons and raised their (respective) standards.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरू वेदविदरागिद्दरु, ऎल्लरू शूररू, सुचरितव्रतरू आगिद्दरु. ऎल्लरू कर्मगळन्नु माडिमुगिसिद्दरु. ऎल्लरू युद्धक्कॆ लक्षणरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -120,6 +140,11 @@ And having poured libations on fire, caused Brahmanas to utter benedictions on t
 And all of them were conversant with the Vedas, and endued with great bravery, and had practised excellent vows. And all of them were grantors of (other people's) wishes, and all were skilled in battle. Endued with great strength, they set out, reposing confidence on one another, and with singleness of purpose desiring to win in battle the highest regions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि परम लोकगळन्नु गॆल्लुव उद्देशवन्निट्टुकॊंडिद्द आ महाबलरु ऎल्लरू एकाग्रमनस्करागिद्दरु मत्तु परस्पररल्लि श्रद्धॆयन्निट्टिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहवेषु पराल्ँलोकान् जिगीषन्तो महाबलाः।  
@@ -151,6 +176,11 @@ And all of them were conversant with the Vedas, and endued with great bravery, a
 And first Vinda and Anuvinda, both of Avanti, and Kekayas, and the Vahlikas, all set out with Bharadwaja's son at their head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु अवंतिय विंदानुविंदरिब्बरू केकय मत्तु बाह्लीकरॊंदिगॆ ऎल्लरू भारद्वाजनन्नु मुंदिट्टुकॊंडु हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विन्दानुविन्दावावन्त्यौ केकया बाह्लिकैः सह।  
@@ -178,6 +208,11 @@ And first Vinda and Anuvinda, both of Avanti, and Kekayas, and the Vahlikas, all
 <details><summary>Ganguli</summary>
 
 Then came Aswatthaman, and Santanu's son (Bhishma), and Jayadratha of the country of the Sindhu, and the kings of the southern and the western countries and of the hilly regions, and Sakuni, the ruler of the Gandharas, and all the chiefs of the eastern and the northern regions, and the Sakas, the Kiratas, and Yavanas, the Sivis and the Vasatis with their Maharathas at the heads of their respective divisions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर अश्वत्थाम, शांतनव, सैंधव जयद्रथ, दक्षिणदवरु, पश्चिमदवरु, पर्वतवासि रथरु, गांधारराज शकुनि, पूर्वदेशदवरॆल्लरू, शकरु, किरातरु, यवनरु, शिबिगळु, वसातरु तम्म तम्म सेनॆगळिंद सुत्तुवरॆयल्पट्टु ऒट्टिगे हॊरटरु. ई महारथिगळु ऎल्लरू ऎरडनॆय सेनॆयागि हॊरटरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -221,6 +256,11 @@ Then came Aswatthaman, and Santanu's son (Bhishma), and Jayadratha of the countr
 All these great car-warriors marched in the second division. Then came Kritavarman at the head of his troops, and that mighty car-warrior, viz., the ruler of the Trigartas, and the king Duryodhana surrounded by his brothers, and Sala, and Bhurisravas, and Salya, and Vrihadratha, the ruler of the Kosalas. These all marched in the rear, with Dhritarashtra's sons at their head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर सेनॆयॊंदिगॆ कृतवर्म, महाबलिगळाद त्रिगर्तरु, भ्रातृगळिंद परिवृतनाद नृपति दुर्योधन, शल, भूरिश्रव, शल्य, कौसल्य बृहद्बल इवरु धार्तराष्ट्रनन्नु मुंदिट्टुकॊंडु हिंदिनिंद हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतवर्मा सहानीकस्त्रिगर्तश्च महारथः ।  
@@ -251,6 +291,11 @@ All these great car-warriors marched in the second division. Then came Kritavarm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धमाडलिरुव ई कवचधारी महारथिगळु समनाद पथदल्लि प्रयाणिसि कुरुक्षेत्रद इन्नॊंदु अर्धदल्लि वसतिमाडिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते समेत्य यथान्यायं धार्तराष्ट्रा महाबलाः।  
@@ -276,6 +321,13 @@ All these great car-warriors marched in the second division. Then came Kritavarm
 <details><summary>Ganguli</summary>
 
 And all these Dhartarashtras endued with great might, uniting together in proper order, and all clad in mail, took up their position at the other end of Kurukshetra, and, O Bharata, Duryodhana caused his encampment to be so adorned as to make it look like a second Hastinapura. Indeed, O king, even those that were clever among the citizens of Hastinapura could not distinguish their city from the encampment.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! दुर्योधननादरो ऎंथह शिबिरगळन्नु माडिसिद्दनॆंदरॆ अवु ऎरडनॆय हस्तिनापुरवो ऎंबंतॆ समलंकृतवागिद्दवु.
+
+राजेंद्र! नगरवासि कुशल जनरिगू कूड तम्म नगर मत्तु शिबिरद व्यत्यासवन्नु तिळियलिक्कागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -305,6 +357,11 @@ And all these Dhartarashtras endued with great might, uniting together in proper
 And the Kuru king caused inaccessible pavilions, similar to his own, to be erected by hundreds and thousands for the (other) kings (in his army).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीपति कौरव्यनु तनगिद्द हागिन नूरारु सहस्रारु दुर्गगळन्नु इतर राजरिगू माडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तादृशान्येव दुर्गाणि राज्ञामपि महीपतिः।  
@@ -328,6 +385,11 @@ And the Kuru king caused inaccessible pavilions, similar to his own, to be erect
 <details><summary>Ganguli</summary>
 
 And those tents, O king, for the accommodation of the troops were well-planted on an area measuring full five yojanas of that field of battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ रणांगणदल्लि ऐदु योजन विस्तीर्णदल्लि नूरारु गुंपु सेनानिवेशगळन्नु कट्टलागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -355,6 +417,11 @@ And those tents, O king, for the accommodation of the troops were well-planted o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि आ पृथिवीपालरु अवरवर उत्साह मत्तु बलक्कॆ तक्कंतॆ द्रव्यगळिंद तुंबिद सहस्रारु शिबिरगळन्नु प्रवेशिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र ते पृथिवीपाला यथोत्साहं यथाबलम्।  
@@ -380,6 +447,11 @@ And those tents, O king, for the accommodation of the troops were well-planted o
 <details><summary>Ganguli</summary>
 
 And into those tents by thousands that were full of provisions, the rulers of the earth entered, each according to his courage according to the strength he possessed. And king Duryodhana ordered excellent provisions to be supplied for all those high-souled kings with their troops consisting of infantry, elephants, and horses, and with all their followers. And as regards all those that subsisted upon mechanical arts and all the bards, singers, and panegyrists devoted to his cause, and vendors and traders, and prostitutes, and spies, and persons who had come to witness the battle, the Kuru king made due provision for all of them.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राज दुर्योधननु सैन्यदॊंदिगिरुव आ महात्मरिगॆ अनुत्तम भक्ष्य भोज्यगळ व्यवस्थॆयन्नू माडिसिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -412,6 +484,11 @@ And into those tents by thousands that were full of provisions, the rulers of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जॊतॆगिरुव आनॆगळु, कुदुरॆगळु, मनुष्यरु, शिल्पिगळु, उपजीविगळु, हिंबालिसि बंदिरुव सूत, मागध, बंदिगळु, वर्तकरु, लॆक्क माडुववरु, वेश्यॆयरु, मत्तु प्रेक्षक जनरु ऎल्लरन्नू राज कौरवनु विधिवत्तागि नोडिकॊंडनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वणिजो गणिकाश्चारा ये चैव प्रेक्षका जनाः।  
@@ -421,6 +498,11 @@ And into those tents by thousands that were full of provisions, the rulers of th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वहाँ जो वणिक्, गणिकाएँ, गुप्तचर तथा दर्शक मनुष्य आते थे, उन सबकी कुरुराज दुर्योधन विधिपूर्वक देखभाल करता था॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि अंबोऽपाख्यान पर्वदल्लि कौरवसैन्यनिर्याणदल्लि नूरातॊंभत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

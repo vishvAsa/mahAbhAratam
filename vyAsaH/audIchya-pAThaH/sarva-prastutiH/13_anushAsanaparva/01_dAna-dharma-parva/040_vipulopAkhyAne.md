@@ -14,6 +14,11 @@ title_full = "040 भृगुवंशी विपुलके द्वार
 
 भृगुवंशी विपुलके द्वारा योगबलसे गुरुपत्नीके शरीरमें प्रवेश करके उसकी रक्षा करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्रह्मनु हिंदॆ मोहरूपी नारियरन्नु सृष्टिसिदुदन्नु हेळि भीष्मनु हिंदॆ विपुलनु गुरुपत्नियन्नु रक्षिसिदुदर कथॆयन्नु प्रारंभिसिदुदु (1-15). तन्न रूपवती पत्नि रुचियन्नु कामुक इंद्रनिंद रक्षिसबेकॆंदु यज्ञकार्यक्कॆ होगुत्तिद्द ऋषि देवशर्मनु शिष्य विपुलनिगॆ हेळिदुदु (16-40). आलोचिसि विपुलनु योगबलदिंद रुचिय शरीरवन्नु प्रवेशिसि अवळन्नु रक्षिसिदुदु (41-59).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "040 भृगुवंशी विपुलके द्वार
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'It is even so as thou sayest, O thou of mighty arms. There is nothing untrue in all this that thou sayest, O thou of Kuru's race, on the subject of women.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “महाबाहो! कौरव्य! जनाधिप! अदु हीगॆये इदॆ. नारियर कुरितु नीनु हेळिदुदरल्लि स्वल्पवू सुळ्ळिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _भीष्मजीने कहा—_ महाबाहो! कुरु�
 In this connection I shall recite to thee the old history of how in days of yore the high-souled Vipula had succeeded in restraining women within the bounds laid down for them. I shall also tell thee, O king, how women were created by the Grandsire Brahman and the object for which they were created by Him. There is no creature more sinful, O son, than women.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदर कुरितु हिंदॆ महात्म विपुलनु हेगॆ स्त्रीयन्नु रक्षिसिदनु ऎन्नुव ऒंदु पुरातन इतिहासवन्नु नानु निनगॆ हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ते वर्तयिष्यामि इतिहासं पुरातनम्।  
@@ -83,6 +98,11 @@ In this connection I shall recite to thee the old history of how in days of yore
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अय्या! वसुधाधिप! ब्रह्मनु याव रीतियल्लि मत्तु याव उद्देशदिंद युवतियरन्नु सृष्टिसिदनु ऎन्नुवुदन्नू निनगॆ हेळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -109,6 +129,11 @@ In this connection I shall recite to thee the old history of how in days of yore
 Woman is a blazing fire. She is the illusion, O king, that the Daitya Maya created.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र! विभो! स्त्रीयरिगिंतलू परम पापीयरु यारू इल्ल. यौवन मददिंद उन्मत्तळागिरुववळु उरियुत्तिरुव अग्नियंतॆ! इदु मयनिंद हुट्टिरुव मायॆ. कत्तिय अलगु, विषसर्प मत्तु मृत्यु इवु ऒट्टागि ऒंदुकडॆयिद्दरॆ स्त्रीयरु इन्नॊंदु कडॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि स्त्रीभ्यः परं पुत्र पापीयः किंचिदस्ति वै।  
@@ -133,6 +158,11 @@ Woman is a blazing fire. She is the illusion, O king, that the Daitya Maya creat
 <details><summary>Ganguli</summary>
 
 She is the sharp edge of the razor. She is poison. She is a snake. She is fire. She is, verily, all these united together. It has been heard by us that all persons of the human race are characterised by righteousness, and that they, in course of natural progress and improvement, attain to the status of deities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! ई प्रजॆगळु धार्मिकरागिये इद्दरॆंदु नावु केळिद्देवॆ. अवरु स्वयं देवत्ववन्नु पडॆदुकॊळ्ळुत्तारॆंदु देवतॆगळिगॆ भयवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -167,6 +197,11 @@ She is the sharp edge of the razor. She is poison. She is a snake. She is fire. 
 This circumstance alarmed the deities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! आग आ देवतॆगळु पितामहन बळिहोगि तम्म मनस्सिनल्लिरुवुदन्नु निवेदिसि मुखवन्नु कॆळमाडिकॊंडु सुम्मने कुळितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाभ्यगच्छन् देवास्ते पितामहमरिंदम ॥ ६ ॥  
@@ -192,6 +227,11 @@ This circumstance alarmed the deities.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळ अंतराळदल्लि नडॆयुत्तिद्दुदन्नु तिळिदु पितामह प्रभुवु मानवरन्नु प्रमोहगॊळिसलोसुग मोहरूप नारियरन्नु सृष्टिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +263,13 @@ This circumstance alarmed the deities.
 <details><summary>Ganguli</summary>
 
 They, therefore, O chastiser of foes, assembled together and repaired to the presence of the Grandsire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! सृष्टिय आरंभदल्लि नारियरु साध्विगळागिये इरुत्तिद्दरु. असाध्वियरु प्रजापतिय ई हॊस सृष्टियिंद उत्पन्नरादरु.
+
+पितामहनु अवरु बयसिद कामभाववन्नु नीडिदनु. आ कामलुब्ध युवतियरु नररन्नु मथिसुत्तले इरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -258,6 +305,11 @@ They, therefore, O chastiser of foes, assembled together and repaired to the pre
 <details><summary>Ganguli</summary>
 
 Informing Him of what was in their minds, they stood silent in his presence, with downcast eyes. The puissant Grand sire having ascertained what was in the hearts of the deities, created women, with the aid of an Atharvan rite. In a former creation, O son of Kunti, women were all virtuous. Those, however, that sprang from this creation by Brahman with the aid of an illusion became sinful. The grandsire bestowed upon them the desire of enjoyment, all kinds of carnal pleasure. Tempted by the desire of enjoyment, they began to pursue persons of the other sex.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभु देवेशनु कामद सहायक्कॆंदु क्रोधवन्नु सृष्टिसिदनु. इवे काम-क्रोधगळ वशक्कॆ सिलुकि मनुष्यरॆल्लरू परस्पर आकर्शितरागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -339,6 +391,17 @@ The puissant lord of the deities created Wrath as the companion of Lust. Persons
 The Sruti declares that women are endued with senses the most powerful, that they have no scriptures to follow, and that they are living lies. Beds and seats and ornaments and food and drink and the absence of all that is respectable and righteous, indulgence in disagreeable words, and love of sexual companionship,--these were bestowed by Brahman upon women. Men are quite unable to restrain them within bounds. The Creator himself is incapable of restraining them within the limits that are proper: what need then be said of men?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयरिगॆ यावुदे रीतिय वैदिक कर्मगळन्नु माडुव विधानविल्ल. इदे धर्मद व्यवस्थॆ. स्त्रीयरु निरिंद्रियरु[^bmr_13_040_40_1], अमंत्ररु[^bmr_13_040_40_2] मत्तु असत्यरु ऎंब शृतिवाक्यविदॆ.
+
+[^bmr_13_040_40_1]: इंद्रियगळन्नु हतोटियल्लिट्टुकॊळ्ळलु असमर्थरु (भारत दर्शन).
+
+[^bmr_13_040_40_2]: शास्त्रज्ञानरहितरु (भारत दर्शन).
+
+प्रजापतियु स्त्रीयरिगॆ शय्यॆ, आसन, अलंकार, अन्न, पान, अनार्यता, दुर्वचन, प्रीति मत्तु रतिसुखवन्नु नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च स्त्रीणां क्रियाः काश्चिदिति धर्मो व्यवस्थितः ॥ ११ ॥  
@@ -369,6 +432,11 @@ The Sruti declares that women are endued with senses the most powerful, that the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! विश्वकर्ता पुरुषनू कूड अवर रक्षणॆयन्नु माडलु शक्यनागदिरुवाग इन्नु साधारण पुरुषरु ऎल्लिंद अवर रक्षणॆयन्नु माडबल्लरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तासां रक्षणं शक्यं कर्तुं पुंसां कथंचन ॥ १३ ॥  
@@ -394,6 +462,11 @@ The Sruti declares that women are endued with senses the most powerful, that the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मातिनिंदागली, वधॆयिंदागली, बंधनदिंदागली, अथवा विविध कष्टगळन्नु कॊडुवुदरिंदागली नारियरन्नु रक्षिसलु शक्यविल्ल. एकॆंदरॆ अवरु नित्यवू असंयमशीलरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +497,11 @@ The Sruti declares that women are endued with senses the most powerful, that the
 <details><summary>Ganguli</summary>
 
 This, O chief of men, I heard in former days, viz., how Vipula had succeeded in protecting his preceptor's spouse in ancient times.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! पूर्वकालदल्लि विपुलनु गुरुस्त्रीयन्नु हेगॆ रक्षिसिद्दनु ऎंदु केळिद्देनॆ. अदन्ने निनगू हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -457,6 +535,11 @@ This, O chief of men, I heard in former days, viz., how Vipula had succeeded in 
 There was in days of yore a highly blessed Rishi of the name of Devasarman of great celebrity. He had a wife, Ruchi by name, who was unequalled on earth for beauty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवशर्मनॆंदु विश्रुतनाद महाभाग ऋषियोर्वनिद्दनु. अवनिगॆ रुचि ऎंब हॆसरिन भुवियल्लिये असदृश रूपवतियाद पत्नियिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिरासीन्महाभागो देवशर्मेति विश्रुतः ॥ १६ ॥  
@@ -486,6 +569,11 @@ There was in days of yore a highly blessed Rishi of the name of Devasarman of gr
 <details><summary>Ganguli</summary>
 
 Her loveliness intoxicated every beholder among the deities and Gandharvas and Danavas. The chastiser of Paka, viz., Indra, the slayer of Vritra, O monarch, was in particular enamoured of her and coveted her person.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अवळ रूपदिंद देव-गंधर्व-दानवरू, विशेषवागि वृत्रह पाकशासननू संमत्तरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -521,6 +609,11 @@ The great ascetic Devasarman was fully cognisant of the disposition of women. He
 "Devasarman said, 'I shall leave home (for a while) in order to perform a sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारियर नडतॆयन्नु तिळिदिद्द महामुनि देवशर्मनु यथाशक्तियागि मत्तु यथोत्साहदिंद आ पत्नियन्नु रक्षिसिकॊंडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारीणां चरितज्ञश्च देवशर्मा महामुनिः ॥ १८ ॥  
@@ -546,6 +639,11 @@ The great ascetic Devasarman was fully cognisant of the disposition of women. He
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरंदरनु परस्त्रीकामियॆन्नुवुदू अवनिगॆ तिळिदित्तु. आदुदरिंद अवनु प्रयत्नपट्टु अवनिंद पत्नियन्नु रक्षिसुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -573,6 +671,11 @@ The great ascetic Devasarman was fully cognisant of the disposition of women. He
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! ऒम्मॆ ऋषिगॆ यज्ञमाडुव मनस्सायितु. आग अवनु “पत्निय संरक्षणॆयन्नु हेगॆ माडुवुदु?” ऎंदु चिंतिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कदाचिदृषिस्तात यज्ञं कर्तुमनास्तदा ॥ २० ॥  
@@ -598,6 +701,11 @@ The great ascetic Devasarman was fully cognisant of the disposition of women. He
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रक्षणाविधानवन्नु मनस्सिनल्लिये योचिसि आ महातपस्वियु तन्न प्रिय शिष्य भार्गव विपुलनन्नु करॆदु हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -635,6 +743,11 @@ The great ascetic Devasarman was fully cognisant of the disposition of women. He
 The chief of the celestials always covets this Ruchi of mine. Do thou, during my absence, protect her, putting forth all thy might!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पुत्र! यज्ञमाडलु होगुत्तिद्देनॆ. इवळन्नु यथाबलवागि रक्षिसु. एकॆंदरॆ इवळल्लि रुचियन्निट्टिरुव सुरेश्वरनु इवळन्नु नित्यवू काडुत्तिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञकारो गमिष्यामि रुचिं चेमां सुरेश्वरः ॥ २२ ॥  
@@ -665,6 +778,11 @@ _देवशर्मा बोले—_ वत्स! मैं यज्ञ 
 <details><summary>Ganguli</summary>
 
 Thou shalt pass thy time heedfully in view of Purandara. O foremost one of Bhrigu's race, that Indra assumes various disguises.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भृगूद्वह! पुरंदरन कुरितु सदा जागरूकतॆयिंद इरबेकु. एकॆंदरॆ अवनु विविध रूपगळन्नु धरिसबल्लनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -705,6 +823,11 @@ Thou shalt pass thy time heedfully in view of Purandara. O foremost one of Bhrig
 Bhishma continued, 'Thus addressed by his preceptor, the ascetic Vipula with senses under control, always engaged in severe penances, possessed of the splendour, O king, of fire or the sun conversant with all the duties of righteousness, and ever truthful in speech, answered him, saying, 'So be it.' Once more, however, as his preceptor was about to set out Vipula asked him in these words.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इदन्नु केळिद तपस्वी नियतेंद्रिय, उग्रतपस्सिनिंद सदैव अग्नि-सूर्यरंतॆ बॆळगुत्तिद्द धर्मज्ञ सत्यवादी विपुलनु हागॆये आगलॆंदु उत्तरिसिदनु. महाराज! हॊरटिद्द गुरुविनल्लि अवनु पुनः इदन्नु केळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तो विपुलस्तेन तपस्वी नियतेन्द्रियः ॥ २४ ॥  
@@ -739,6 +862,11 @@ _भीष्मजी कहते हैं—_ राजन्! गुरु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“मुने! आगमिसुव इंद्रनिगॆ याव रूपगळिरुत्तवॆ? मत्तु आग अवन मुखवु हेगॆ हॆच्चिन तेजस्सुळ्ळद्दागुत्तदॆ? इदन्नु ननगॆ हेळबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -779,6 +907,11 @@ _विपुलने पूछा—_ मुने! इन्द्र जब 
 "Bhishma continued, 'The illustrious Rishi then truly described unto the high-souled Vipula all the illusions of Sakra, O Bharata.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आग आ भगवाननु महात्म विपुलनिगॆ शक्रन मायॆगळन्नु इद्दहागॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स भगवांस्तस्मै विपुलाय महात्मने।  
@@ -815,6 +948,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! त�
 "Devasarman said, 'The puissant chastiser of Paka, O regenerate Rishi, is full of illusion. Every moment he assumes those forms that he chooses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“विप्रर्षे! बलहा पाकशासननल्लि अनेक मायॆगळिवॆ. अवनु मत्तॆ मत्तॆ अनेक रूपगळन्नु धरिसुत्तिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुमायः स विप्रर्षे भगवान् पाकशासनः।  
@@ -846,6 +984,11 @@ _देवशर्माने कहा—_ ब्रह्मर्षे! �
 <details><summary>Ganguli</summary>
 
 Sometimes he wears a diadem and holds the thunderbolt.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+किरीटी, वज्रधारि, धन्वी, मुकुटी मत्तु बद्धकुंडलनागिद्दवनु मुहूर्तदल्लिये चंडालनंतॆ काणुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -882,6 +1025,13 @@ Sometimes he wears a diadem and holds the thunderbolt.
 Sometimes armed with the thunderbolt and wearing a crown on his head, he adorns himself with ear-rings, in a moment he transforms himself into the shape and aspect of Chandala. Sometimes, he appears with coronal locks on his head: soon again, O son, he shows himself with matted locks, his person clad the while in rags. Sometimes, he assumes a goodly and gigantic frame. The next moment he transforms himself into one of emaciated limbs, and dressed in rags. Sometimes he becomes fair, sometimes darkish, sometimes dark of complexion. Sometimes he becomes ugly and sometimes as possessed of great comeliness of person.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रक! पुनः शिखी, जटी मत्तु चीरवाससनागुत्तानॆ. दॊड्ड कायदवनागिद्दवनु पुनः दृढकायदवनागि मत्तु पुनः कृशशरीरदवनागि काणिसिकॊळ्ळुत्तानॆ.
+
+गौरवर्णदवनागिद्दवनु पुनः श्यामल वर्णदवनन्नागियू कृष्णवर्णदवनन्नागियू माडिकॊळ्ळुत्तानॆ. विरूपनागियू रूपवंतनागियू युवकनागियू वृद्धनागियू माडिकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहत् शरीरश्च पुनश्चीरवासाः पुनः कृशः।  
@@ -913,6 +1063,11 @@ Sometimes armed with the thunderbolt and wearing a crown on his head, he adorns 
 Sometimes he shows himself as young and sometimes as old Sometimes he appears as a Brahmana, sometimes as a Kshatriya, sometimes as a Vaisya, and sometimes as a Sudra. Verily, he of a hundred sacrifices appears at times as a person born of impure order, that is as the son of a superior father by an inferior mother or of an inferior father by a superior mother. Sometimes he appears as a parrot, sometimes as a crow, sometimes as a swan, and sometimes as a cuckoo. He assumes the forms also of a lion, a tiger, or an elephant. Sometimes he shows himself as a god, sometimes as a Daitya, and sometimes he assumes the guise of a king. Sometimes he appears as fat and plump.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शतक्रतुवु प्राज्ञ, जड, मूक, गिड्ड, मत्तु ऎत्तरनागिरुववनागबल्लनु. ब्राह्मण, क्षत्रिय, वैश्य मत्तु शूद्रनागबल्लनु. प्रतिलोमनू अनुलोमनू आगबल्लनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विरूपो रूपवांश्चैव युवा वृद्धस्तथैव च।  
@@ -936,6 +1091,11 @@ Sometimes he shows himself as young and sometimes as old Sometimes he appears as
 <details><summary>Ganguli</summary>
 
 Sometimes as one whose limbs have been broken by the action of disordered wind in the system, sometimes as a bird, and sometimes as one of exceedingly ugly features. Sometimes he appears as a quadruped. Capable of assuming any form, he sometimes appears as an idiot destitute of all intelligence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गिळि-हद्दिन रूपियागबल्लनु. हंस-कोकिलॆगळ रूपवन्नू धरिसबल्लनु. पुनः सिंह-हुलि-आनॆगळ रूपवन्नू धरिसबल्लनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -964,6 +1124,11 @@ Sometimes as one whose limbs have been broken by the action of disordered wind i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆय, दैत्यन, राजन मत्तु हागॆये दष्टपुष्टन, वायुदोषदिंद भग्ननादवन मत्तु विकृत पक्षिय रूपवन्नु धरिसबल्लनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिंहव्याघ्रगजानां च रूपं धारयते पुनः।  
@@ -987,6 +1152,11 @@ Sometimes as one whose limbs have been broken by the action of disordered wind i
 <details><summary>Ganguli</summary>
 
 He assumes also the forms of flies and gnats.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नाल्कु कालुगळ प्राणियू, बहुरूपियू मत्तॆ पुनः बालिषनू आगुत्तानॆ. अवनु नॊण मत्तु सॊळ्ळॆगळे मॊदलाद रूपवन्नू धरिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1016,6 +1186,11 @@ He assumes also the forms of flies and gnats.
 O Vipula, no one can make him out in consequence of these innumerable disguises that he is capable of assuming. The very Creator of the universe is not equal to that feat. He makes himself invisible when he chooses. He is incapable of being seen except with the eye of knowledge. The chief of the celestials sometimes transforms himself into the wind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विपुल! अय्या! अवनन्नु हिडियलु यारिगू शक्यविल्ल. ई जगत्तन्नु सृष्टिसिद विश्वकृतनिगू शक्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मक्षिकामशकादीनां वपुर्धारयतेऽपि च ।  
@@ -1041,6 +1216,11 @@ O Vipula, no one can make him out in consequence of these innumerable disguises 
 <details><summary>Ganguli</summary>
 
 The chastiser of Paka always assumes these disguises.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुनः अंतर्हितनाद शक्रनु ज्ञानद कण्णुगळिगॆ काणुत्तानॆ. पुनः अवनु वायुभूतनागि पुनः देवराजनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1075,6 +1255,11 @@ The chastiser of Paka always assumes these disguises.
 Do thou, therefore, O Vipula, protect this slender-waisted spouse of mine with great care. O foremost one of Bhrigu's race, do thou take every care for seeing that the chief of the celestials may not defile this spouse of mine like a wretched dog licking the Havi kept in view of a sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विपुल! भृगुसत्तम! पाकशासननु सततवू ई रूपगळन्नु धरिसिकॊळ्ळुत्तिरुत्तानॆ. आदुदरिंद यज्ञद हविस्सन्नु नॆक्कलु कातर नायियंतिरुव आ दुरात्म देवेंद्रनिंद ई तनुमध्यमॆ रुचियन्नु प्रयत्नपट्टु रक्षिसबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् विपुल यत्नेन रक्षेमां तनुमध्यमाम्।  
@@ -1105,6 +1290,11 @@ Do thou, therefore, O Vipula, protect this slender-waisted spouse of mine with g
 <details><summary>Ganguli</summary>
 
 Having said these words, the highly-blessed Muni, viz., Devasarman, intend upon performing a sacrifice, set out from his abode, O chief of the Bharatas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! हीगॆ हेळि महाभाग मुनि देवशर्मनु यज्ञवन्नु माडलु हॊरटुहोदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1140,6 +1330,11 @@ Hearing these words of his preceptor, Vipula began to think, 'I shall certainly 
 The chief of the celestials is endued with large powers of illusion. Possessed of great energy, he is difficult of being resisted. Indra cannot be kept out by enclosing this retreat of ours or fencing this yard, since he is capable of assuming innumerable forms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुविन मातन्नु केळिद विपुलनादरो अत्यंत चिंतापरनादनु. महाबलवन्नुपयोगिसि देवराजनिंद अवळिगॆ परम रक्षणॆयन्नु माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विपुलस्तु वचः श्रुत्वा गुरोश्चिन्तामुपेयिवान् ॥ ४१ ॥  
@@ -1165,6 +1360,11 @@ The chief of the celestials is endued with large powers of illusion. Possessed o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“गुरुपत्नियन्नु रक्षिसलु नानु हेगॆ शक्यनागुत्तेनॆ. एकॆंदरॆ सुरेंद्रनु मायावियल्लदे दुर्धर्षनू वीर्यवाननू आगिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1197,6 +1397,11 @@ The chief of the celestials is endued with large powers of illusion. Possessed o
 Assuming the form of the wind, the chief of the celestials may assault the spouse of my preceptor.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बागिलन्नु मुच्चि पाकशासननिंद ई आश्रमवन्नु रक्षिसलु शक्यविल्ल. अवनु नाना रूपगळन्नु धरिसि बरबल्लनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नापिधायाश्रमं शक्यो रक्षितुं पाकशासनः ॥ ४३ ॥  
@@ -1222,6 +1427,11 @@ Assuming the form of the wind, the chief of the celestials may assault the spous
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा शक्रनु वायुरूपदल्लि गुरुपत्नियन्नु दूषिसबल्लनु. आदुदरिंद इंदु नानु रुचियन्नु प्रवेशिसि अवळल्लिये वासिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1255,6 +1465,13 @@ Assuming the form of the wind, the chief of the celestials may assault the spous
 The best course, therefore, for me, would be to enter (by Yoga-power) the body of this lady and remain there. By putting forth my prowess I shall not be able to protect the lady, for the puissant chastiser of Paka, it has been heard by me, is capable of assuming any form he likes. I shall, therefore, protect this one from Indra by my Yoga-power. For carrying out my object I shall with my body enter the body of this lady. If my preceptor, coming back, beholds his spouse defiled, he will, without doubt, curse me through wrath, for endued with great ascetic merit, he is possessed of spiritual vision. This lady is incapable of being protected in the way in which other women are protected by men, since the chief of the celestials is endued with large powers of illusion. Alas, the situation in which I find myself is very critical. The behest of my preceptor should certainly be obeyed by me. If, therefore, I protect her by my Yoga-power, the feat will be regarded by all as a wonderful one. By my Yoga-power, therefore, I shall enter the body of my preceptor's lady.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा पौरुषदिंद नानु इवळन्नु रक्षिसलु शक्यनिल्ल. एकॆंदरॆ भगवान् हरिवाहननु बहुरूपियॆंदु केळिद्देवॆ.
+
+आदुदरिंद नानु योगबलदिंदले इवळन्नु पाकशासननिंद रक्षिसबल्लॆनु. अवळन्नु रक्षिसलु नानु नन्न अंगगळन्नु अवळ अंगगळॊंदिगॆ ऒंदागिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा पौरुषेणेयं न शक्या रक्षितुं मया ॥ ४५ ॥  
@@ -1285,6 +1502,11 @@ The best course, therefore, for me, would be to enter (by Yoga-power) the body o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पत्नि रुचियु उच्चिष्टळादुदन्नु नन्न गुरुवु कंडरॆ निस्संशयवागि आ दिव्यज्ञानी महातपस्वियु कोपदिंद नन्नन्नु शपिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गात्राणि गात्रैरस्याहं सम्प्रवेक्ष्ये हि रक्षितुम्।  
@@ -1312,6 +1534,11 @@ The best course, therefore, for me, would be to enter (by Yoga-power) the body o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इवळन्नु अन्य नररिंदलू रक्षिसलु नानु शक्यनागिल्ल. एकॆंदरॆ सुरेंद्रनु मायावियु! अय्यो! ऎंथह संशय स्थितिगॆ नानु बंदुबिट्टॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चेयं रक्षितुं शक्या यथान्या प्रमदा नृभिः ॥ ४८ ॥  
@@ -1337,6 +1564,11 @@ The best course, therefore, for me, would be to enter (by Yoga-power) the body o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गुरुविन शासनदंतॆ नानु अवश्यवागि माडबेकागिदॆ. ऒंदु वेळॆ इदन्नु माडिदरॆ नानु ऒंदु आश्चर्यकर कार्यवन्नु माडिदंतॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1364,6 +1596,11 @@ The best course, therefore, for me, would be to enter (by Yoga-power) the body o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+योगदिंद नानु गुरुपत्निय शरीरवन्नु प्रवेशिसुत्तेनॆ. रजोरूपदिंद निर्मुक्तनाद नन्निंद अपराधवुंटागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1396,6 +1633,13 @@ The best course, therefore, for me, would be to enter (by Yoga-power) the body o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दारियल्लिरुव शून्य सभामध्यदल्लि पथिकनु वासिसुवंतॆ नानु गुरुपत्निय ई शरीरदल्लि वासिसुत्तेनॆ.
+
+पद्मपत्रद मेलिरुव जलबिंदुवु अदक्कॆ हेगॆ अंटिकॊळ्ळदे इरुवुदो हागॆये नानु इवळ शरीरदल्लि समाहितनागि वासिसिकॊंडिरुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्मुक्तस्य रजोरूपान्नापराधो भवेन्मम ।  
@@ -1425,6 +1669,11 @@ The best course, therefore, for me, would be to enter (by Yoga-power) the body o
 I shall stay within her and yet not touch her person, like a drop of water on a lotus-leaf which lies on it and yet does not drench it at all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीतियल्लि धर्मवन्नु अवलोकिसि, संपूर्ण वेदशास्त्रगळन्नु अवलोकिसि, गुरुविन मत्तु तन्न विपुल तपस्सन्नु नोडि आ भार्गवनु अवळ रक्षणॆय कुरितु निश्चयिसि परम यत्नमाडुत्ता निंतनु. पार्थिव! अदर कुरितु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवं धर्ममालोक्य वेदवेदांश्च सर्वशः।  
@@ -1450,6 +1699,11 @@ I shall stay within her and yet not touch her person, like a drop of water on a 
 <details><summary>Ganguli</summary>
 
 If I be free from the taint of passion, I cannot incur any fault by doing what I wish to do.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महातपस्वी विपुलनु कुळितिद्द गुरुपत्निय हत्तिर कुळितुकॊंडु मातुकथॆगळिंद आ अनवद्यांगियन्नु लोभिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1485,6 +1739,11 @@ As a traveller, in course of his sojourn, takes up his residence (for a while) i
 Penetrating her eyes with his eyes and her face with his face, Vipula stayed, without moving, within her invisibly, like her shadow. Restraining every part of the lady's body, Vipula continued to dwell within her, intent on protecting her from Indra. The lady herself knew nothing of this. It was in this way, O monarch, that Vipula continued to protect the lady till the time of his high-souled preceptor's coming back after accomplishing the sacrifice which he had gone out to perform.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळ कण्णुगळल्लि तन्न कण्णुगळन्निट्टु अवळ कण्णुगळ किरणगळॊंदिगॆ तन्न कण्णुगळ किरणगळन्नु जोडिसि अदे मार्गवागि वायुवु आकाशवन्नु हेगो हागॆ विपुलनु अवळन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेत्राभ्यां नेत्रयोरस्या रश्मिं संयोज्य रश्मिभिः।  
@@ -1504,6 +1763,11 @@ Penetrating her eyes with his eyes and her face with his face, Vipula stayed, wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव चेष्टॆगळन्नू माडदे आ मुनियु लक्षणदिंद लक्षणवन्नू वदनदिंद वदनवन्नू प्रवेशिसि अंतर्गतनागिये इद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1531,6 +1795,11 @@ Penetrating her eyes with his eyes and her face with his face, Vipula stayed, wi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग विपुलनु गुरुपत्निय शरीरवन्नु प्रवेशिसि अवळ रक्षणॆयल्लि युक्तनागि वासिसतॊडगिदनु. आदरॆ इदु अवळिगॆ तिळियलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विष्टभ्य विपुलो गुरुपत्न्याः कलेवरम्।  
@@ -1551,6 +1820,11 @@ Penetrating her eyes with his eyes and her face with his face, Vipula stayed, wi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ऎल्लियवरॆगॆ महात्म गुरुवु यज्ञवन्नु समाप्तगॊळिसि स्वगृहक्कॆ हिंदिरुगि बरलिल्लवो अल्लियवरॆगॆ  अवनु अवळन्नु रक्षिसुत्तिद्दनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं कालं नागतो राजन् गुरुस्तस्य महात्मनः।  
@@ -1560,6 +1834,11 @@ Penetrating her eyes with his eyes and her face with his face, Vipula stayed, wi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘राजन्! जबतक महात्मा विपुलके गुरु यज्ञ पूरा करके अपने घर नहीं लौटे तबतक विपुल इसी प्रकार अपनी गुरुपत्नीकी रक्षा करते रहे’॥६०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि विपुलोपाख्यान ऎन्नुव नल्वत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

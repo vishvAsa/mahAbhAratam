@@ -14,6 +14,11 @@ title_full = "055 नलका दूत बनकर राजमहलमे�
 
 नलका दूत बनकर राजमहलमें जाना और दमयन्तीको देवताओंका संदेश सुनाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+इंद्रादिगळु तम्म परिचयवन्नू उद्देशवन्नू हेळिकॊंडु तम्म संदेशवॊंदन्नु दमयंतिगॆ तलुपिसबेकॆंदु नलनन्नु दमयंतियल्लिगॆ कळुहिसुवुदु (1-10). नलनु दमयंतिगॆ देवतॆगळ संदेशवन्नु नीडुवुदु (11-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "055 नलका दूत बनकर राजमहलमे�
 <details><summary>Ganguli</summary>
 
 "Vrihadaswa continued, 'O Bharata, Nala pledged his word to the celestials saying, 'I will do it.' And then approaching these, he asked with folded hands. 'Who are ye? And who also is he that desireth me to be his messenger? And what, further, shall I have to do for you?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “भारत! “माडुत्तेनॆ!” ऎंदु अवरिगॆ प्रतिज्ञॆयन्नित्त नलनु अंजलीबद्धनागि निंतु अवरन्नु प्रश्निसिदनु:
+
+“नीवु यारु? नन्नन्नु दूतनन्नागि बळसलु इच्छिसुव इवनु यारु? इदरल्लि नन्न कार्यवेनु? यथावत्तागि तिळिसिरि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +78,11 @@ _बृहदश्व मुनि कहते हैं—_ भारत! द
 <details><summary>Ganguli</summary>
 
 O tell me truly!'--When the king of the Nishadhas spoke thus, Maghavat replied, saying, 'Know us as the immortals come hither for Damayanti's sake.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नैषधन ई मातुगळिगॆ मघवाननु उत्तरिसिदनु: “दमयंतियन्नु बयसि बंद अमररु नावु ऎंदु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -101,6 +118,13 @@ O tell me truly!'--When the king of the Nishadhas spoke thus, Maghavat replied, 
 I am Indra, this one is Agni, this the lord of waters, and this, O king, is even Yama the destroyer of the bodies of men. Do thou inform Damayanti of our arrival, saying, 'The guardians of the world, (consisting of) the great Indra and the others, are coming to the assembly, desirous of beholding (the Swayamvara).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु इंद्र. इवनु अग्नि. मत्तु ईतनु अपांपति. मत्तु पार्थिव! इवनु नृणर शरीरांतकर यम.
+
+नीनु “नावु बंदिद्देवॆ!” ऎंदु दमयंतिगॆ हेळु: “इंद्रनू सेरि लोकपालकरु निन्नन्नु नोडुव इच्छॆयिंद बरुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमिन्द्रोऽयमग्निश्च तथैवायमपां पतिः ।  
@@ -128,6 +152,11 @@ I am Indra, this one is Agni, this the lord of waters, and this, O king, is even
 The gods, Sakra and Agni and Varuna and Yama, desire to obtain thee. Do thou, therefore, choose one of them for thy lord.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळाद शक्र, अग्नि, वरुण मत्तु यम निन्नन्नु हॊंदलु इच्छिसुत्तारॆ. ई देवतॆगळल्लि ऒब्बरन्नु निन्न पतियन्नागि वरिसु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्तुमिच्छन्ति देवास्त्वां शक्रोऽग्निर्वरुणो यमः।  
@@ -153,6 +182,11 @@ The gods, Sakra and Agni and Varuna and Yama, desire to obtain thee. Do thou, th
 Thus addressed by Sakra, Nala said with joined hands, 'I have come here with the self same object. It behoveth thee not to send me (on this errand). How can a person who is himself under the influence of love bring himself to speak thus unto a lady on behalf of others? Therefore, spare me, ye gods' The gods, however, said, 'O ruler of the Nishadhas, having promised first, saying, 'I will! why wilt thou not act accordingly now? O ruler of the Nishadhas, tell us this without delay.'
 
 "Vrihadaswa continued, 'Thus addressed by those celestials, the ruler of Nishadhas spake again, saying, 'Those mansions are well-guarded. How can I hope to enter them?' Indra replied, 'Thou shalt be able to enter.' And, saying, So be it.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रन ई मातुगळन्नु केळिद नलनु अंजलीबद्धनागि हेळिदनु: “अदे उद्देशवन्निट्टुकॊंडु हॊरट नन्नन्नु कळुहिसुवुदु सरियॆनिसुवुदिल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -211,6 +245,11 @@ Thus addressed by Sakra, Nala said with joined hands, 'I have come here with the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु हेळिदरु: “नैषध! माडुत्तेनॆ ऎंदु मॊदले नमगॆ मातु कॊट्टिद्दीयॆ. ईग एकॆ नीनु हागॆ माडुवुदिल्ल? नैषध! होगु, तडमाडबेड.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 करिष्य इति संश्रुत्य पूर्वमस्मासु नैषध।  
@@ -236,6 +275,11 @@ _देवताओंने कहा—_ निषधनरेश! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “हीगॆ हेळिद देवतॆगळिगॆ नैषधनु उत्तरिसिदनु: “सुरक्षित अरमनॆयन्नु हेगॆ प्रवेशिसलु साद्य?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स देवैस्तैर्नैषधः पुनरब्रवीत्।  
@@ -259,6 +303,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 <details><summary>Ganguli</summary>
 
 Nala thereupon went to the palace of Damayanti.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नीनु प्रवेशिसुत्तीयॆ!” ऎंदु शक्रनु उत्तरिसिदनु. “हागॆये आगलि” ऎंदु अवनु दमयंतिय निवेशनक्कॆ होदनु. अल्लि सखीगणदिंद समावृतगॊंड, रूपदिंद देदीप्यमानळाद, वरवर्णिनी वैदर्भियन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -311,6 +360,11 @@ Nala thereupon went to the palace of Damayanti.
 And having arrived there, he beheld the daughter of the king of Vidarbha surrounded by her hand-maids, blazing in beauty and excelling in symmetry of form, of limbs exceedingly delicate, of slender waist and fair eyes. And she seemed to rebuke the light of the moon by her own splendour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अतीव सुकुमारांगि तनुमध्यॆ सुलोचनॆयु तन्न तेजस्सिनिंद शशिय किरणगळन्नु हिडिदिट्टहागिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतीवसुकुमाराङ्गीं तनुमध्यां सुलोचनाम् ।  
@@ -330,6 +384,11 @@ And having arrived there, he beheld the daughter of the king of Vidarbha surroun
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ चारुहासिनियन्नु नोडिदॊडनॆये अवनल्लि कामवु वृद्दिसितु; आदरॆ कॊट्ट मातन्नु सत्यमाडलोसुग आकर्षणॆयन्नु हृदयदल्लिये हिडिदिट्टुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -354,6 +413,11 @@ And having arrived there, he beheld the daughter of the king of Vidarbha surroun
 <details><summary>Ganguli</summary>
 
 And as he gazed on that lady of sweet smiles.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नैषधनन्नु नोडिद आ परमांगनॆयरु संभ्रांतरागि, अवन तेजस्सिनिंद घर्शितरागि तम्म तम्म आसनगळिंद ऎद्दु निंतरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -386,6 +450,11 @@ And as he gazed on that lady of sweet smiles.
 Nala's love increased, but desirous of keeping his truth, he suppressed his passion. And at the sight of Naishadha, overpowered by his effulgence, those first of women sprang up from their seats in amazement. And filled with wonder (at his sight), they praised Nala in gladness of heart. And without saying anything, they mentally paid him homage, 'Oh, what comeliness! Oh, what gentleness belongeth to this high-souled one! Who is he?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुप्रीतरू विस्मयरू आद अवरु अवनॊडनॆ मातनाडदे, तम्म मनस्सिनॊळगॆ अवनन्नु बहळष्टु प्रशंसिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रशशंसुश्च सुप्रीता नलं ता विस्मयान्विताः।  
@@ -411,6 +480,11 @@ Nala's love increased, but desirous of keeping his truth, he suppressed his pass
 Is he some god or Yaksha or Gandharva?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“आहा रूपवे! आहा कांतिये! आहा ई महात्मन धैर्यवे! इवन्न्यारु? देवनिरबहुदे? यक्षनिरबहुदे? अथवा गंधर्वनिरबहुदे?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो रूपमहो कान्तिरहो धैर्यं महात्मनः।  
@@ -430,6 +504,11 @@ Is he some god or Yaksha or Gandharva?'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरल्लि यारू ऒंदु शब्धवन्नू मातनाडलु शक्यरिरलिल्ल. ऎल्ल वरांगनॆयरू अवन तेजस्सिनिंद घर्शितरागि नाचिकॊंडिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -462,6 +541,11 @@ Is he some god or Yaksha or Gandharva?'
 And those foremost of women, confounded by Nala's splendour and bashfulness would not accost him at all in speech. And Damayanti although herself struck with amazement, smilingly addressed the warlike Nala who also gently smiled at her, saying, 'What art thou, O thou of faultless features, that hast come here awakening my love? O sinless one, O hero of celestial form, I am anxious to know who thou art that hast come hither. And why hast thou come hither? And how is it that thou hast not been discovered by any one, considering that my apartments are well-guarded and the king's mandates are stern.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ विस्मित दमयंतियु वीर नलनन्नुद्देशिसि मातनाडिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैनं स्मयमानं तु स्मितपूर्वाभिभाषिणी।  
@@ -488,6 +572,11 @@ And those foremost of women, confounded by Nala's splendour and bashfulness woul
 <details><summary>Ganguli</summary>
 
 Thus addressed by the daughter of the king of the Vidarbhas, Nala replied, 'O beauteous lady, know that my name is Nala. I come here as the messenger of the gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नन्न हृदयद आसॆयन्नु वृद्धिसुव, सर्वानवद्यांग नीनु यारु? वीर! ऒब्ब अमरनंतॆ नीनु इल्लिगॆ बंदिद्दीयॆ. अनघ! नीनु यारिगू काणदंतॆ इल्लिगॆ हेगॆ आगमिसिदॆ ऎंदु तिळियलु बयसुत्तेनॆ. याकॆंदरॆ नन्न ई अरमनॆयु सुरक्षितवागिदॆ मत्तु राजन उग्रशासनविदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -532,6 +621,11 @@ Thus addressed by the daughter of the king of the Vidarbhas, Nala replied, 'O be
 The celestials, Sakra, Agni, Varuna and Yama, desire to have thee. O beautiful lady, do thou choose one of them for thy lord.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैदर्भिय ई मातुगळिगॆ नलनु उत्तरिसिदनु: “कल्याणि! नन्नन्नु नलनॆंदु तिळि. देवदूतनागि इल्लिगॆ आगमिसिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नलं मां विद्धि कल्याणि देवदूतमिहागतम् ॥ २२ ॥  
@@ -562,6 +656,11 @@ _नलने कहा—_ कल्याणि! तुम मुझे नल
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु निन्नन्नु हॊंदलु इच्छिसुवरु - शक्र, अग्नि, वरुण मत्तु यम. शोभनॆ! ई देवरुगळल्लि यारादरू ऒब्बनन्नु पतियागि वरिसु. अवर प्रभावदिंदले नानु इल्लिगॆ यारिगू काणिसिकॊळ्ळदे प्रवेशिसिद्देनॆ. नानु प्रवेशिसुवाग यारू नन्नन्नु नोडलिल्ल मत्तु तडॆयलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामेव प्रभावेण प्रविष्टोऽहमलक्षितः ।  
@@ -587,6 +686,11 @@ _नलने कहा—_ कल्याणि! तुम मुझे नल
 It is through their power that I have entered here unperceived, and it is for this reason that none saw me on my way or obstructed my entrance. O gentle one, I have been sent by the foremost of the celestials even for this object. Hearing this, O fortunate one, do what thou pleasest.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भद्रे! ई उद्देशक्कोस्करवे सुरसत्तमरिंद नानु कळुहिसल्पट्टिद्देनॆ. शुभे! इदन्नु केळिदनंतर निनगॆ इष्टबंदहागॆ माडु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदर्थमहं भद्रे प्रेषितः सुरसत्तमैः।  
@@ -596,6 +700,11 @@ It is through their power that I have entered here unperceived, and it is for th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भद्रे! इसीलिये श्रेष्ठ देवताओंने मुझे यहाँ भेजा है। शुभे! इसे सुनकर तुम्हारी जैसी इच्छा हो, वैसा निश्चय करो॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि नलोपाख्यानदल्लि नलन देवदौत्य ऎन्नुव ऐवत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "044 अर्जुनका उत्तरकुमारसे 
 
 अर्जुनका उत्तरकुमारसे अपना और अपने भाइयोंका यथार्थ परिचय देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननु वेषमरॆसिकॊंडु अज्ञातवास माडुत्तिद्द तन्न, सहोदरर मत्तु द्रौपदिय कुरुहन्नु उत्तरनिगॆ हेळुवुदु (1-6). अदन्नु नंबदे केळिद उत्तरनिगॆ बृहन्नडॆयु अर्जुननिगिरुव हत्तु हॆसरुगळन्नू अवुगळ अर्थदॊंदिगॆ विवरिसुवुदु (7-20). इदन्नु केळि उत्तरनु अर्जुननल्लि क्षमॆयन्नु केळुवुदु (21-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,13 @@ title_full = "044 अर्जुनका उत्तरकुमारसे 
 "Uttara said, 'Indeed, these weapons adorned with gold, belonging to the light-handed and high-souled Partha, look exceedingly beautiful. But where are that Arjuna, the son of Pritha, and Yudhishthira of the Kuru race, and Nakula, and Sahadeva, and Bhimasena, the sons of Pandu? Having lost their kingdom at dice, the high-souled Pandavas, capable of destroying all foes, are no longer heard of. Where also is Draupadi, the princess of Panchala, famed as the gem among women, who followed the sons of Pandu after their defeat at dice to the forest?'
 
 "Arjuna said, 'I am Arjuna, called also Partha. Thy father's courtier is Yudhishthira and thy father's cook Vallava is Bhimasena, the groom of horses is Nakula, and Sahadeva is in the cow-pen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तरनु हेळिदनु: “महात्मरू, शीघ्रकर्मिगळू आद पांडवर ई चिन्नदिंद माडिद सुंदर आयुधगळु प्रकाशिसुत्तिवॆ.
+
+आदरॆ कुंतीसुत अर्जुननॆल्लि? कौरव्य युधिष्ठिरनॆल्लि? नकुल सहदेवरॆल्लि? पांडव भीमसेननॆल्लि?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +86,11 @@ _उत्तरने पूछा—_ बृहन्नले! रणमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पगडॆयाटदिंद राज्यवन्नु कळॆदुकॊंड नंतर आ सर्वशत्रुनाशक महात्मर विषयवु ऎंदू केळिबंदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्व एव महात्मानः सर्वामित्रविनाशनाः।  
@@ -99,6 +116,11 @@ _उत्तरने पूछा—_ बृहन्नले! रणमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीरत्नवॆंदु हॆसराद पांचालि द्रौपदियॆल्लि? आग कृष्णॆयु पगडॆयाटदल्लि सोत आ पांडवरन्ने अनुसरिसि काडिगॆ होदळष्टॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपदी क्व च पाञ्चाली स्त्रीरत्नमिति विश्रुता।  
@@ -123,6 +145,11 @@ _उत्तरने पूछा—_ बृहन्नले! रणमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “नाने कुंतीपुत्र अर्जुन. आस्थानिकने युधिष्ठिर. निन्न तंदॆगॆ रुचिकर आडुगॆ माडुव बल्लवने भीमसेन. अश्वपालकने नकुल. गोशालॆयल्लिरुववने सहदेव, यारिगागि कीचकरु हतरादरो आ सैरंध्रिये द्रौपदियॆंदु तिळि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -179,6 +206,11 @@ And know thou that the Sairindhri is Draupadi, for whose sake the Kichakas have 
 "Uttara said, 'I would believe all this if thou canst enumerate the ten names of Partha, previously heard by me!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तरनु हेळिदनु: “नानु हिंदॆ केळिद्द पार्थन हत्तु हॆसरुगळन्नु नीनु हेळुवुदादरॆ निन्न हेळिकॆयॆल्लवन्नू नंबुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दश पार्थस्य नामानि यानि पूर्वं श्रुतानि मे।  
@@ -210,6 +242,11 @@ _उत्तर बोला—_ मैंने पहलेसे जो अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “नन्न हत्तु हॆसरुगळन्नू निनगॆ हेळुत्तेनॆ: अर्जुन, फल्गुन, जिष्णु, किरीटि, श्वेतवाहन, बीभत्सु, विजय, कृष्ण, सव्यसाचि मत्तु धनंजय.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -273,6 +310,11 @@ _अर्जुनने कहा—_ विराटपुत्र! मे�
 <details><summary>Ganguli</summary>
 
 I have heard before about the origin of the several names of that hero, and can put faith in thy words if thou canst tell me all about them.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तरनु हेळिदनु: “यावुदरिंद नीनु विजयनॆंदादॆ? एतरिंद श्वेतवाहननादॆ? एतरिंद किरीटि ऎंदादॆ? सव्यसाचि हेगादॆ? एतरिंद अर्जुन, फल्गुन, जिष्णु, कृष्ण, बीभत्सु, धनंजय ऎंदॆनिसिकॊंडॆ? ननगॆ निजवागि हेळु. आ वीरन हॆसरुगळिगॆ कारणगळन्नु चॆन्नागि केळि बल्लॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -351,6 +393,11 @@ _उत्तरने पूछा—_ किस कारणसे आपक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “नानु ऎल्ल देशगळन्नू गॆद्दु ऐश्वर्यवन्नॆल्ल सुलिदुकॊंडु संपत्तिन नडुवॆ इरुत्तेनॆ. आदुदरिंद नन्नन्नु धनंजयनॆंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वान् जनपदान् जित्वा वित्तमादाय केवलम्।  
@@ -374,6 +421,11 @@ _अर्जुनने कहा—_ मैं सम्पूर्ण द�
 <details><summary>Ganguli</summary>
 
 They called me Vijaya because when I go out to battle with invincible kings, I never return (from the field) without vanquishing them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु युद्धदुर्मदरन्नु युद्धदल्लि ऎदुरिसिदाग अवरन्नु गॆल्लदे हिंदिरुगुवुदिल्ल. आदुदरिंद नन्नन्नु विजयनॆंदु तिळियुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -401,6 +453,13 @@ They called me Vijaya because when I go out to battle with invincible kings, I n
 <details><summary>Ganguli</summary>
 
 I am called Swetavahana because when battling with the foe, white horses decked in golden armour are always yoked unto my car. They call me Falguna because I was born on the breast of the Himavat on a day when the constellation Uttara Falguna was on the ascendent.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु युद्धदल्लि कादुवाग चिन्नद कवचवुळ्ळ बिळियकुदुरॆगळन्नु नन्न रथक्कॆ हूडलागुत्तदॆ. अदरिंद नानु श्वेतवाहन.
+
+नानु उत्तर मत्तु पूर्व फल्गुनी नक्षत्रदंदु हिमवत्पर्वतद तप्पलिनल्लि हुट्टिदॆ. आदुदरिंद नन्नन्नु फल्गुननॆंदु तिळियुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -440,6 +499,11 @@ I am called Swetavahana because when battling with the foe, white horses decked 
 I am named Kiritin from a diadem, resplendent like the sun, having been placed of old on my head by Indra during my encounter with the powerful Danavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ दानवश्रेष्ठरॊडनॆ युद्धमाडुवाग इंद्रनु सूर्यसमान किरीटवन्नु नन्न तलॆगिट्टनु. आदुदरिंद नन्नन्नु किरीटियॆन्नुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा शक्रेण मे दत्तं युध्यतो दानवर्षभैः।  
@@ -469,6 +533,11 @@ I am named Kiritin from a diadem, resplendent like the sun, having been placed o
 <details><summary>Ganguli</summary>
 
 I am known as Vibhatsu among gods and men, for my never having committed a detestable deed on the battle-field.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु युद्धमाडुवाग ऎंदू बीभत्सवाद कर्मवन्नॆसगुवुदिल्ल. अदरिंद देव-मानवरु नन्नन्नु बीभत्सुवॆंदु तिळियुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -506,6 +575,11 @@ I am known as Vibhatsu among gods and men, for my never having committed a detes
 And since both of my hands are capable of drawing the Gandiva, I am known as Savyasachin among gods and men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गांडीववन्नु सॆळॆयुवाग नन्न ऎरडु कैगळू बलगैगळे. अदरिंद देव-मानवरु नन्नन्नु सव्यसाचियॆंदु तिळियुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभौ मे दक्षिणौ पाणी गाण्डीवस्य विकर्षणे।  
@@ -534,6 +608,11 @@ And since both of my hands are capable of drawing the Gandiva, I am known as Sav
 <details><summary>Ganguli</summary>
 
 They call me Arjuna because my complexion is very rare within the four boundaries of the earth and because also my acts are always stainless.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चतुःसमुद्रपर्यंतवाद ई भूमियल्लि नन्न बण्णक्कॆ समानवाद बण्ण दुर्लभ. अल्लदॆ नानु निर्मलवाद कार्यवन्नु माडुत्तेनॆ. अदरिंद नन्नन्नु अर्जुननॆंदु तिळियुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -566,6 +645,13 @@ They call me Arjuna because my complexion is very rare within the four boundarie
 <details><summary>Ganguli</summary>
 
 I am known among human beings and celestials by the name of Jishnu, because I am unapproachable and incapable of being kept down, and a tamer of adversaries and son of the slayer of Paka. And Krishna, my tenth appellation, was given to me by my father out of affection towards his black-skinned boy of great purity.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पाकशासनन मगनाद नानु समीपिसलागदवनु; ऎदुरिसलागदवनु, शत्रुगळन्नु दमनमाडतक्कवनु. अदरिंद देव-मानवरल्लि नानु जिष्णुवॆंदु प्रसिद्धनागिद्देनॆ.
+
+बाल्यदल्लि नानु कप्पुबण्णदिंद कूडि हॊळॆयुत्तिद्दुदरिंदलू, तंदॆगॆ प्रियनागिद्दुदरिंदलू नन्न तंदॆयु ननगॆ कृष्णनॆंब हत्तनॆय हॆसरन्निट्टनु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -607,6 +693,11 @@ I am known among human beings and celestials by the name of Jishnu, because I am
 "Vaisampayana continued, "The son of Virata then, approaching nearer saluted Partha and said, 'My name is Bhuminjaya, and I am also called Uttara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “बळिक आ विराटपुत्रनु पार्थनन्नु समीपिसि अभिवादन माडि हेळिदनु: “नानु भूमिंजय. उत्तरनॆंब हॆसरू ननगुंटु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स पार्थं वैराटिरभ्यवादयदन्तिकात्।  
@@ -644,6 +735,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 It is by good luck, O Partha, that I behold thee. Thou art welcome, O Dhananjaya. O thou with red eyes, and arms that are mighty and each like unto the trunk of an elephant, it behoveth thee to pardon what I said unto thee from ignorance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! अदृष्टवशात् नानु निन्नन्नु नोडुत्तिद्देनॆ. धनंजय! निनगॆ स्वागत! कॆंपु कण्णुळ्ळवने! गजराजन सॊंडिलिनंथ महाबाहुगळुळ्ळवने! अज्ञानदिंद नानु निन्न बग्गॆ नुडिदुदन्नु क्षमिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या त्वां पार्थ पश्यामि स्वागतं ते धनंजय।  
@@ -676,6 +772,11 @@ It is by good luck, O Partha, that I behold thee. Thou art welcome, O Dhananjaya
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु हिंदॆ अद्भुतवू दुष्करवू आद कार्यगळन्नु माडिद्दवनाद्दरिंद नन्न हॆदरिकॆ कळॆयितु. निन्नल्लि ननगॆ परम प्रीतियुंटागिदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -719,6 +820,11 @@ And as wonderful and difficult have been the feats achieved by thee before, my f
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘पार्थ! मैं आपका दास होऊँगा। आप मेरी ओर कृपापूर्ण दृष्टिसे देखें। मैंने आपके सारथिका कार्य करनेके लिये पहले जो प्रतिज्ञा की थी, उसके लिये अब मेरा मन स्वस्थ हो गया है। मेरा महान् सौभाग्य प्रकट हुआ है (जिससे मुझे आपकी सेवाका यह शुभ अवसर प्राप्त हो रहा है)’।
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि उत्तरगोग्रहदल्लि अर्जुनपरिचयदल्लि मूवत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

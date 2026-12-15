@@ -14,6 +14,11 @@ title_full = "357 नागपत्नीके द्वारा ब्रा
 
 नागपत्नीके द्वारा ब्राह्मणका सत्कार और वार्तालापके बाद ब्राह्मणके द्वारा नागराजके आगमनकी प्रतीक्षा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नागपत्नियु ब्राह्मणनन्नु सत्करिसिदुदु मत्तु ब्राह्मणनु नागराजन आगमनवन्ने प्रतीक्षिसुवुदु (1-13).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "357 नागपत्नीके द्वारा ब्रा
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Proceeding by many delightful forests and lakes and sacred waters, the Brahmana at last arrived at the retreat of a certain ascetic.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अवनु विचित्र वनगळन्नू, तीर्थगळन्नू, सरोवरगळन्नु दाटि क्रमेणवागि ओर्व मुनिय बळि होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _भीष्मजी कहते हैं—_ राजन्! वह ब्
 Arrived there, he enquired of him, in proper words, about the Naga of whom he had heard from his guest, and instructed by him he pursued his journey.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु तनगॆ आ विप्रनु हेळिद्द नागन कुरितु अवनल्लि केळिदनु. यथान्यायवागि अवनन्नु केळि अल्लिगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं स तेन यथोद्दिष्टं नागं विप्रेण ब्राह्मणः।  
@@ -82,6 +97,11 @@ Arrived there, he enquired of him, in proper words, about the Naga of whom he ha
 <details><summary>Ganguli</summary>
 
 With a clear idea of the purpose of his journey, the Brahmana then reached the house of the Naga. Entering it duly, he proclaimed himself in proper words, saying,--Ho! who is there!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हेळिदंतल्लिगे नागन मनॆगॆ होगि आ अर्थविदुवु “भो!” ऎंब शब्ददिंद समलंकृतवाद “अहमस्मि” ऎंदु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +129,11 @@ With a clear idea of the purpose of his journey, the Brahmana then reached the h
 I am a Brahmana, come hither as a guest!--Hearing these words, the chaste wife of the Naga, possessed of great beauty and devoted to the observance of all duties, showed herself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन आ मातन्नु केळि रूपिणी धर्मवत्सलॆ पतिव्रतॆ नागपत्नियु आ विप्रनिगॆ काणिसिकॊंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् तस्य वचनं श्रुत्वा रूपिणी धर्मवत्सला।  
@@ -132,6 +157,11 @@ I am a Brahmana, come hither as a guest!--Hearing these words, the chaste wife o
 <details><summary>Ganguli</summary>
 
 Always attentive to the duties of hospitality, she worshipped the guest with due rites, and welcoming him, said, 'What can I do for you?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ धर्मपरायणॆयु विधिवत्तागि अवनन्नु पूजिसि स्वागतिसि मनॆयॊळगॆ बरमाडिकॊंडु “एनु माडलि?” ऎंदु केळिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -164,6 +194,11 @@ Always attentive to the duties of hospitality, she worshipped the guest with due
 "The Brahmana said, 'O lady, I am sufficiently honoured by thee with the sweet words thou hast said unto me. The fatigue of my journey has also been dispelled. I desire, O blessed lady, to see thy excellent lord. This is my high object. This is the one object of my desire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “नीनु मधुर मातिनिंद नन्नन्नु अर्चिसिद्दीयॆ मत्तु नानु विश्रांतनागिद्देनॆ. उत्तम नागदेवनन्नु नोडलु बयसिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्रान्तोऽभ्यर्चितश्चास्मि भवत्या श्लक्ष्णया गिरा।  
@@ -187,6 +222,11 @@ _ब्राह्मणने कहा—_ देवि! आपने मध�
 <details><summary>Ganguli</summary>
 
 It is for this reason that I have come today to the residence of the Naga, thy husband.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदे नन्न परम कार्यवागिदॆ. इदन्ने बयसि बंदिद्देनॆ. ई उद्देशदिंदले नानु इंदु नागराजन आलयक्कॆ बंदिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -225,6 +265,11 @@ It is for this reason that I have come today to the residence of the Naga, thy h
 "The wife of the Naga said, 'Reverend sir, my husband has gone to drag the car of Surya for a month. O learned Brahmana, he will be back in fifteen days, and will, without doubt show himself unto thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नागभार्यॆयु हेळिदळु: “विप्र! आर्यनु सूर्यरथवन्नु हॊरलु होगिद्दानॆ. ऒंदु तिंगळु ई कार्यवन्नु अवनु माडबेकागिदॆ. इन्नु हदिनैदु दिनगळल्लि अवनु निनगॆ दर्शनवन्नीयुत्तानॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्यः सूर्यरथं वोढुं गतोऽसौ मासचारिकः।  
@@ -248,6 +293,11 @@ _नागपत्नीने कहा—_ विप्रवर! मेर�
 <details><summary>Ganguli</summary>
 
 I have thus told thee the reason of my husband's absence from home. Be that as it may, what else is there that I can do for thee? Tell me this!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इगो अवनु मनॆयल्लि इल्लदिरुवुदक्कॆ कारणवन्नु हेळिद्देनॆ. पतियु बरुववरॆगॆ अन्य याव कॆलसवन्नु माडबेकु ऎंदु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -280,6 +330,11 @@ I have thus told thee the reason of my husband's absence from home. Be that as i
 "The Brahmana said, 'O chaste lady, I have come hither with the object of seeing thy husband. O reverend dame, I shall dwell in the adjacent forest, waiting for his return. When thy husband comes back, do kindly tell him that I have arrived at this place impelled by the desire of seeing him. Thou shouldst also inform me of his return when that event occurs. O blessed lady, I shall, till then, reside on the banks of the Gomati, waiting for his return and living all the while upon frugal fare. Having said this repeatedly unto the wife of the Naga, that foremost of Brahmanas proceeded to the banks of the Gomati for residing there till the time of the Naga's return.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “साध्वि! अवनन्नु भेटियागुव निश्चयदिंदले नानु इल्लिगॆ बंदिद्देनॆ. देवि! अवन आगमनवन्ने कायुत्ता ई महावनदल्लि नानु वासिसिकॊंडिरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेन निश्चयेनाहं साध्वि सम्प्राप्तवानिह।  
@@ -307,6 +362,11 @@ _ब्राह्मणने कहा—_ सती-साध्वी द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु बंदॊडनॆये अव्यग्रळागि नानु इल्लिगॆ बंदिरुव विषयवन्नु अवनिगॆ तिळिसबेकु. मत्तु अवनु नन्न बळि बंदु दर्शनवन्नीयुवंतॆ निन्न पतिगॆ हेळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्राप्तस्यैव चाव्यग्रमावेद्योऽहमिहागतः ।  
@@ -326,6 +386,11 @@ _ब्राह्मणने कहा—_ सती-साध्वी द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु गोमती नदिय शुभ तीरदल्लि मिताहारनागि नीनु हेळिरुव कालवन्नु कायुत्तिरुत्तेनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +412,11 @@ _ब्राह्मणने कहा—_ सती-साध्वी द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आग आ विप्र ब्राह्मणर्षभनु नागपत्नियन्नु पुनः पुनः समाधानगॊळिसुत्ता नदिय तटप्रदेशक्कॆ हॊरटुहोदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स विप्रस्तां नागीं समाधाय पुनः पुनः।  
@@ -356,6 +426,11 @@ _ब्राह्मणने कहा—_ सती-साध्वी द�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर वह श्रेष्ठ ब्राह्मण नागपत्नीको बारंबार (नागराजको भेजनेके लिये) जताकर गोमती नदीके तटपर ही चला गया॥१३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि उंचवृत्युपाख्यान ऎन्नुव मुन्नूरानल्वत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

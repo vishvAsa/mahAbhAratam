@@ -14,6 +14,11 @@ title_full = "072 ऋतुपर्णके उत्तरीय वस्त
 
 ऋतुपर्णके उत्तरीय वस्त्र गिरने और बहेड़ेके वृक्षके फलोंको गिननेके विषयमें नलके साथ ऋतुपर्णकी बातचीत, ऋतुपर्णसे नलको द्यूतविद्याके रहस्यकी प्राप्ति और उनके शरीरसे कलियुगका निकलना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ऋतुपर्णनु तन्न उत्तरीयवु कॆळगॆ बिद्दिदॆ, रथनिल्लिसॆंदु हेळलु बाहुकनु बहुदूर बंदागिदॆ, अदन्नु ऎत्तिकॊंडु बरलिक्कागुवुदिल्ल ऎन्नुवुदु (1-5). बाहुकनु हीगॆ हेळुवष्टरल्लि ऋतुपर्णनु वनदल्लि बिभीतक मरवन्नु नोडि अदरल्लि ऎष्टु ऎलॆगळु, हण्णुगळिवॆयॆंदु लॆख्क माडि तन्नल्लिद्द परम बलवन्नु तोरिसिदुदु (6-10). आग बाहुकनु रथवन्नु निल्लिसि, ऋतुपर्णनिगॆ कुंडिनपुरक्कॆ बेग तलुपिसुत्तेनॆंब भरवसॆयन्नु नीडि, मरदल्लिद्द ऎलॆ-हण्णुगळन्नु ऎणिसि, ऋतुपर्णन लॆख्कवु सरियादुदॆंदु खात्रिपडिसिकॊंडिदुदु (11-22). बाहुकनु ऋतुपर्णनिंद अक्षहृदय विद्यॆयन्नु पडॆदुदु; तक्षणवे कलियु अवन शरीरदिंद कार्कोटकन विषवन्नु कारुत्ता हॊरबिद्दु बिभीतकवन्नु प्रवेशिसिदु; नलनु तन्न तेजस्सन्नु – रूपवन्नल्ल - पुनः पडॆदुदु (23-39).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "072 ऋतुपर्णके उत्तरीय वस्त
 <details><summary>Ganguli</summary>
 
 "Vrihadaswa said, 'Like a bird coursing through the sky, Nala soon crossed rivers and mountains, and woods and lakes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृददश्वनु हेळिदनु: “अवनु ऎल्लियू निल्लदे खेचरनु आकाशदल्लि हारुवंतॆ नदि-पर्वत-वन-सरोवरगळन्नु अतिक्रमिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 And while the car was coursing thus, that conqueror of hostile cities, the royal son of Bhangasura, saw his upper garment drop down on the ground.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ रथवु वेगदिंद ओडुत्तिरुवाग परपुरंजय नृप भांगस्वरियु तन्न उत्तरीयवु कळचि बिद्दुदन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा प्रयाते तु रथे तदा भाङ्गासुरिर्नृपः।  
@@ -89,6 +104,13 @@ And while the car was coursing thus, that conqueror of hostile cities, the royal
 <details><summary>Ganguli</summary>
 
 And at soon as his garment had dropped down the high-minded monarch, without loss of time, told Nala, 'I intend to recover it. O thou of profound intelligence, retain these steeds endued with exceeding swiftness until Varshneya bringeth back my garment.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेगदल्लि होगुत्तिरुवाग उत्तरीयवु बिद्द कूडले महामन राजनु नलनिगॆ हेळिदनु: “अदन्नु तॆगॆदुकॊळ्ळुत्तेनॆ.”
+
+“महाबुद्धि! ई महावेगदल्लि चलिसुत्तिरुव हयगळन्नु निल्लिसु. याकॆंदरॆ वार्ष्णेयनु बिद्दुहोद नन्न उत्तरीयवन्नु तॆगॆदुकॊंडु बरुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -118,6 +140,11 @@ And at soon as his garment had dropped down the high-minded monarch, without los
 Thereupon Nala replied unto him, 'The sheet is dropped down far away. We have travelled one yojana thence. Therefore, it is incapable of being recovered.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नलनु उत्तरिसिदनु: “बहळ दूरद हिंदॆये निन्न उत्तरीयवु बिद्दुहोयितु. अल्लिंद ऒंदु योजन दूर ईगागले बंदुबिट्टिद्देवॆ. पुनः अदन्नु तॆगॆदुकॊंडु बरलु शक्यवागुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नलस्तं प्रत्युवाचाथ दूरे भ्रष्टः पटस्तव।  
@@ -141,6 +168,11 @@ Thereupon Nala replied unto him, 'The sheet is dropped down far away. We have tr
 <details><summary>Ganguli</summary>
 
 After Nala had addressed him thus, O king, the royal son of Bhangasura came upon a Vibhitaka tree with fruits in a forest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नलनु हीगॆ हेळुत्तिरुवागले नृप भांगस्वरियु आ वनदल्लि हण्णुगळिंद तुंबिद्द ऒंदु बिभीतकवन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -174,6 +206,11 @@ After Nala had addressed him thus, O king, the royal son of Bhangasura came upon
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु नोडि, अवसरदल्लिद्द राजनु बाहुकनिगॆ हेळिदनु: “सूत! ऎणिसुवुदरल्लि नन्नल्लिरुव ई परम बलवन्नु नोडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्वा बाहुकं राजा त्वरमाणोऽभ्यभाषत।  
@@ -201,6 +238,11 @@ And seeing that tree, the king hastily said to Vahuka, 'O charioteer, do thou al
 Do thou examine these two branches and all their boughs.' Thereupon staying the car Vahuka addressed the king, saying, 'O crusher of foes, thou takest credit to thyself in a matter which is beyond my perception.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरू ऎल्लवन्नू तिळिदिरुवुदिल्ल. सर्वज्ञनॆन्नुवनु यारू इल्ल. ज्ञानवु ऒब्बने पुरुषनल्लि एकत्रवागि यावागलू इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वः सर्वं न जानाति सर्वज्ञो नास्ति कश्चन।  
@@ -224,6 +266,13 @@ Do thou examine these two branches and all their boughs.' Thereupon staying the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बाहुक! कॆळगॆ बिद्द मत्तु मेलॆ इरुव ऎल्लवन्नू सेरि ई वृक्षदल्लि नूरा ऒंदु ऎलॆ मत्तु पुष्पगळिवॆ. बाहुक! ऒंदु ऎलॆ मत्तु ऒंदु फल मात्र अधिकवागिदॆ.
+
+आ ऎरडू शाखॆगळल्लि ऐदु कोटि ऎलॆगळिवॆ. आ ऎरडू शाखॆगळन्नु मत्तु रॆंबॆगळन्नु तॆगॆदुकॊंडरॆ, अवुगळल्लि ऎरडु साविरद ऒंदु नूरा तॊंभत्तैदु फलगळु दॊरकुववु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -256,6 +305,13 @@ Do thou examine these two branches and all their boughs.' Thereupon staying the 
 <details><summary>Ganguli</summary>
 
 But, O monarch, I will ascertain it by the direct evidence of my senses, by cutting down the Vibhitaka. O king, when I actually count, it will no longer be matter of speculation. Therefore, in thy presence, O monarch, I will hew down this Vibhitaka. I do not know whether it be not (as thou hast said). In thy presence, O ruler of men, I will count the fruits and leaves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग बाहुकनु रथदिंद कॆळगिळिदु राजनन्नु उद्देशिसि हेळिदनु: “शत्रुकर्शन राजन्! नीनु हेळुत्तिरुवुदु ननगॆ मीरिद्दु.
+
+राजन्! आद्दरिंद नीनु लॆख्क माडिदुदरल्लि विशेषवेनू इल्ल. महाराज! निन्न प्रत्यक्षदल्लिये नानु ई बिभीतकवन्नु ऎणिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -297,6 +353,11 @@ But, O monarch, I will ascertain it by the direct evidence of my senses, by cutt
 Let Varshneya hold the reins of the horses for a while.' Unto the charioteer the king replied, 'There is no time to lose.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याकॆंदरॆ नीनु माडिदुदु सरियो इल्लवो ऎंदु ननगॆ तिळियदु. जनाधिप! निन्न ऎदुरिनल्लिये नानु इदरल्लिरुव फलगळन्नु ऎणिसुत्तेनॆ. वार्ष्णेय! स्वल्प हॊत्तु ई कुदुरॆगळ हग्गवन्नु हिडिदुको.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संख्यास्यामि फलान्यस्य पश्यतस्ते जनाधिप।  
@@ -322,6 +383,13 @@ Let Varshneya hold the reins of the horses for a while.' Unto the charioteer the
 <details><summary>Ganguli</summary>
 
 But Vahuka answered with humility, 'Stay thou a short space, or, if thou art in a hurry, go then, making Varshneya thy charioteer. The road lies direct and even.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग नृपनु “विलंब माडलु नमगॆ ईग समयविल्ल!” ऎंदु सूतनिगॆ हेळिदनु. आदरू बाहुकनु ऒत्तायमाडि हेळिदुदरिंद निंतरु.
+
+“ऒंदु स्वल्पवे समय प्रतीक्षिसु. अथवा नीनु मुंदॆ होगु. इल्लिंद दारियु सुगमवागिदॆ. होगु. वार्ष्णेयनु सारथियागुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -351,6 +419,11 @@ But Vahuka answered with humility, 'Stay thou a short space, or, if thou art in 
 And at this, O son of the Kuru race, soothing Vahuka, Rituparna said, 'O Vahuka, thou art the only charioteer, there is none other in this world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! ऋतिपर्णनु आग सांत्वन मातुगळन्नु नुडिदनु: “बाहुक! इडी पृथिवियल्लि निन्नंतह सारथियु बेरॆ यारू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अब्रवीदृतुपर्णस्तु सान्त्वयन् कुरुनन्दन ।  
@@ -376,6 +449,11 @@ And at this, O son of the Kuru race, soothing Vahuka, Rituparna said, 'O Vahuka,
 And, O thou versed in horse lore, it is through thy help that I expect to go to the Vidarbhas. I place myself in thy hands. It behoveth thee not to cause any obstacle. And, O Vahuka, whatever thy wish. I will grant it if taking me to the country of the Vidarbhas to-day, thou makest me see the sun rise.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हयकोविद! निन्निंदागिये ननगॆ विदर्भवन्नु तलुपुव भरवसॆयिदॆ. निन्नल्लि नानु शरणु होगुत्तेनॆ. विघ्नवन्नु माडबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वत्कृते यातुमिच्छामि विदर्भान् हयकोविद।  
@@ -395,6 +473,11 @@ And, O thou versed in horse lore, it is through thy help that I expect to go to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बाहुक! विदर्भक्कॆ करॆदुकॊंडु होगि अल्लि ननगॆ सूर्योदयद दर्शनवन्नु माडिसिदॆयादरॆ नीनु हेळिद कॆलसवन्नु माडुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -421,6 +504,11 @@ And, O thou versed in horse lore, it is through thy help that I expect to go to 
 At this, Vahuka answered him, saying, 'After having counted (the leaves and fruits of the) Vibhitaka, I shall proceed to Vidarbha, do thou agree to my words.
 
 Then the king reluctantly told him, 'Count.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“बिभीतकवन्नु ऎणिसिद नंतरवे विदर्भक्कॆ करॆदॊय्युत्तेनॆ. नानु हेळिदंतॆये माडु!” ऎंदु बाहुकनु अवनिगॆ हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -450,6 +538,11 @@ Then the king reluctantly told him, 'Count.
 And on counting the leaves and fruits of a portion of this branch, thou wilt be satisfied of the truth of my assertion.' And thereupon Vahuka speedily alighted from the car, and felled that tree.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इष्टविल्लदिद्दरू राजनु अवनिगॆ “ऎणिसु!” ऎंदनु. आतनु रथदिंद कॆळगिळिदु आ मरवन्नु कडिदु बीळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकाम इव तं राजा गणयस्वेत्युवाच ह।  
@@ -471,6 +564,11 @@ And on counting the leaves and fruits of a portion of this branch, thou wilt be 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर अवनु विस्मयगॊंडु राजनन्नुद्देशिसि हेळिदनु: “नीनु हेळिदष्टे ऎलॆगळु मत्तु फलगळन्नु ऎणिसिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -497,6 +595,13 @@ And on counting the leaves and fruits of a portion of this branch, thou wilt be 
 <details><summary>Ganguli</summary>
 
 And struck with amazement upon finding the fruits, after calculation, to be what the king had said, he addressed the king, saying, 'O monarch, this thy power is wonderful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! इदॊंदु अत्यद्भुतवादद्दु! निन्न बलवन्नु नानु नोडिदॆ. नृप! नीनु याव विद्यॆय मूलक ऎणिसिदॆयो अदन्नु तिळियलु बयसुत्तेनॆ.”
+
+होगुवुदर अवसरदल्लिद्द राजनु अवनिगॆ हेळिदनु: “ननगॆ अक्षहृदयद ज्ञानविदॆ मत्तु संख्यॆगळल्लि नानु विशारदनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -539,6 +644,11 @@ And struck with amazement upon finding the fruits, after calculation, to be what
 I desire, O prince, to know the art by which thou hast ascertained all this.' And at this king, intent upon proceeding speedily, said unto Vahuka. 'Know that I am proficient at dice besides being versed in numbers. And Vahuka said unto him, 'Impart unto me this knowledge and, O bull among men, take from me my knowledge of horses.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बाहुकनु हेळिदनु: “पुरुषर्षभ! ई विद्यॆयन्नु ननगॆ कॊट्टु नन्निंद ई अश्वहृदयवन्नु स्वीकरिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाहुकस्तमुवाचाथ देहि विद्यामिमां मम।  
@@ -562,6 +672,11 @@ _बाहुकने कहा—_ ‘पुरुषश्रेष्ठ! �
 <details><summary>Ganguli</summary>
 
 And king Rituparna, having regard to the importance of the act that depended upon Vahuka's good-will, and tempted also by the horse-lore (that his charioteer possessed), said, 'So be it.' As solicited by thee, receive this science of dice from me, and, O Vahuka, let my equine science remain with thee in trust.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग राज ऋतुपर्णनु कार्यगौरवार्थवागि मत्तु हयज्ञानद आसॆयिंद बाहुकनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -588,6 +703,11 @@ And king Rituparna, having regard to the importance of the act that depended upo
 <details><summary>Ganguli</summary>
 
 And saying this, Rituparna imparted unto Nala the science (he desired).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“बाहुक! हागॆये आगलि. श्रेष्ठवाद अक्षहृदयवन्नु स्वीकरिसु. आदरॆ ननगागि अश्वहृदयवन्नु निन्नल्लिये इट्टुको!” ऎंदु हेळि ऋतुपर्णनु नलनिगॆ आ विद्यॆयन्नु कॊट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -625,6 +745,13 @@ And Nala upon becoming acquainted with the science of dice, Kali came out of his
 And when Kali, afflicted (by Damayanti's curse) came out (of Nala's body), the fire of that curse also left Kali.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु अक्षहृदयवन्नु तिळिदॊडनॆये कलियु अवन शरीरदिंद कार्कोटक विषवन्नु मुखदिंद कारुत्ता हॊरबिद्दनु.
+
+याव कारणदिंद राजनु बत्तिहोगिद्दनो मत्तु दीर्घकालदिंद तानु तानागिये इरलिल्लवो आ कलिय शापाग्नियु आर्तनाद अवनिंद हॊरबंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याक्षहृदयज्ञस्य शरीरान्निःसृतः कलिः ।  
@@ -659,6 +786,11 @@ And when Kali, afflicted (by Damayanti's curse) came out (of Nala's body), the f
 Indeed, long had been the time for which the king had been afflicted by Kali, as if he were of unregenerate soul. And Kala the ruler of the Nishadhas, in wrath, was bent upon cursing Kali, when the latter, frightened, and trembling, said with joined hands, 'Control thy wrath, O king!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विषदिंद विमुक्तनाद कलियु स्वरूपवन्नु हॊंदलु कुपितनाद निषधाधिप नलनु अवनिगॆ शपिसलु बयसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विषविमुक्तात्मा स्वं रूपमकरोत् कलिः।  
@@ -682,6 +814,11 @@ Indeed, long had been the time for which the king had been afflicted by Kali, as
 <details><summary>Ganguli</summary>
 
 I will render thee illustrious.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीतिगॊड कलियु नडुगुत्ता, अंजलीबद्धनागि अवनिगॆ हेळिदनु: “नृपते! निन्न कोपवन्नु हिडिदिट्टुको. निनगॆ श्रेष्ठवाद कीर्तियन्नु कॊडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -709,6 +846,11 @@ I will render thee illustrious.
 Indrasena's mother had formerly cursed me in anger when she had been deserted by thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ निन्निंद परित्यक्तळादाग कोपदिंद इंद्रसेनन जननियु नन्नन्नु शपिसिद्दळु. अंदिनिंद नानु नोविनिंद पीडितनागिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रसेनस्य जननी कुपिता माशपत् पुरा।  
@@ -734,6 +876,11 @@ Indrasena's mother had formerly cursed me in anger when she had been deserted by
 Ever since that time undergoing sore affliction I resided in thee, O mighty monarch, O unconquered one, miserably and burning night and day with the venom of the prince of snakes. I seek thy protection.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अपराजित राजेंद्र! निन्नल्लि बहळष्टु दुःखदिंद नागराजन विषदिंद दिनरात्रि बेयुत्ता वासिसुत्तिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवसं त्वयि राजेन्द्र सुदुःखमपराजित।  
@@ -756,6 +903,11 @@ Ever since that time undergoing sore affliction I resided in thee, O mighty mona
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लि याव मनुजरु निन्न कीर्तियन्नु निरंतरवागि पाडुत्तारो अवरिगॆ नन्निंद ऎंदू याव भयवू इरुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -794,6 +946,11 @@ Ever since that time undergoing sore affliction I resided in thee, O mighty mona
 If thou dost not curse me who am affrighted and seek thy protection, then those men that will attentively recite thy history, shall be even free from fear on my account.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद राज नलनु तन्न कोपवन्नु नियंत्रिसिकॊंडनु. कूडले भीतिगॊंड कलियु बिभीतकवन्नु प्रवेशिसिदनु. कलियु नैषधनॊडनॆ मातनाडिद्दुदन्नु यारू नोडलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भीतः कलिः क्षिप्रं प्रविवेश बिभीतकम्।  
@@ -820,6 +977,11 @@ If thou dost not curse me who am affrighted and seek thy protection, then those 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ज्वर बिट्ट परवीरह राज नैषधनु कलियु नाशनादनॆंदु मत्तु फलगळन्नु ऎणिसलु कलितॆनॆंदु परम संतसगॊंडु हिंदिन तन्न परम तेजस्सन्नु पुनः पडॆदुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -853,6 +1015,15 @@ If thou dost not curse me who am affrighted and seek thy protection, then those 
 <details><summary>Ganguli</summary>
 
 And thus addressed by Kali, king Nala controlled his wrath. And thereupon the frightened Kali speedily entered into the Vibhitaka tree. And while the Kali was conversing with Naishadha, he was invisible to others. And delivered from his afflictions, and having counted the fruits of that tree, the king, filled with great joy and of high energy, mounted on the car and proceeded with energy, urging those fleet horses. And from the touch of Kali the Vibhitaka tree from that hour fell into disrepute. And Nala, with a glad heart, began to urge those foremost of steeds which sprang into the air once and again like creatures endued with wings. And the illustrious monarch drove (the car) in the direction of the Vidarbhas. And after Nala had gone far away, Kali also returned to his abode.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ तेजस्वियु रथवन्नेरि हयगळन्नु वेगवागि ओडिसिदनु. कलियु आवरिसिदुदरिंद अंदिनिंद बिभीतकवु अप्रसिद्धवागिदॆ.
+
+उत्तेजनगॊंड नलनु अंतरात्मदल्लि प्रहृष्टनागि आ उत्तम कुदुरॆगळन्नु पुनः पुनः हुरिदुंबिसिदनु मत्तु अवु पक्षिगळंतॆ हारतॊडगिदवु.
+
+महामन राजनु विदर्भाभिमुखवागि प्रयाणिसिदनु मत्तु नलनु साकष्टु दूर होद नंतर कलियु तन्न मनॆगॆ तॆरळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -896,6 +1067,11 @@ And thus addressed by Kali, king Nala controlled his wrath. And thereupon the fr
 And abandoned by Kali, O king, that lord of earth, the royal Nala, became freed from calamity though he did not assume his native form.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! कलियिंद विमुक्तनाद राज नलनु ज्वरवन्नु कळॆदुकॊंडनु. आदरॆ तन्न रूपवन्नु मात्र पडॆयलिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नले तु समतिक्रान्ते कलिरप्यगमद् गृहम्।  
@@ -906,6 +1082,11 @@ And abandoned by Kali, O king, that lord of earth, the royal Nala, became freed 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नलके चले जानेपर कलि अपने घर चले गये। राजन्! कलिसे मुक्त हो भूमिपाल राजा नल सारी चिन्ताओंसे छुटकारा पा गये; किंतु अभीतक उन्हें अपना पहला रूप नहीं प्राप्त हुआ था। उनमें केवल इतनी ही कमी रह गयी थी॥४३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि नलोपाख्यानदल्लि कलिनिर्गम ऎन्नुव ऎप्पत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

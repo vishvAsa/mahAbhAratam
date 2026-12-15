@@ -18,6 +18,11 @@ title_full = "079 शुक्राचार्यद्वारा देव�
 
 शुक्राचार्यद्वारा देवयानीको समझाना और देवयानीका असंतोष
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शक्रनु देवयानिगॆ सहनॆयन्नु सूचिसिदरू अवळु सेडन्नु तीरिसिकॊळ्ळलु ऒत्तायिसुवुदु (1-12).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,13 @@ title_full = "079 शुक्राचार्यद्वारा देव�
 (Sambhava Parva continued)
 
 "Sukra continued, 'Know, then, O Devayani, that he that mindeth not the evil speeches of others, conquereth everything! The wise say that he is a true charioteer who without slackening holdeth tightly the reins of his horses. He, therefore, is the true man that subdueth, without indulging in his rising wrath. Know thou, O Devayani, that by him is everything conquered, who calmly subdueth his rising anger. He is regarded as a man who by having recourse to forgiveness, shaketh off his rising anger like a snake casting off its slough He that suppresseth his anger, he that regardeth not the evil speeches of others, he that becometh not angry, though there be cause, certainly acquireth the four objects for which we live (viz., virtue, profit, desire, and salvation) Between him that performeth without fatigue sacrifices every month for a hundred years, and him that never feeleth angry at anything, he that feeleth not wrath is certainly the higher. Boys and girls, unable to distinguish between right and wrong, quarrel with each other. The wise never imitate them.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुक्रनु हेळिदनु: “इन्नॊब्बर निंदनॆय मातुगळन्नु सहिसिकॊळ्ळुववनु सर्ववन्नू जयिसिदंतॆ ऎन्नुवुदन्नु तिळिदुको, देवयानि!
+
+हग्गगळन्नु हिडॆदॆळॆदु कुदुरॆगळन्नु हेगो हागॆ एरुत्तिरुव कोपवन्नु हिडितदल्लि तॆगॆदुकॊळ्ळुववने निजवाद सारथि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -89,6 +101,11 @@ _शुक्राचार्यने कहा—_ बेटी! मेर�
 Devayani, on hearing this speech of her father, said, 'O father, I know, also what the difference is between anger and forgiveness as regards the power of each.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवयानि! क्रोधवन्नु अक्रोधदिंद शांतगॊळिसववनु सर्ववन्नू गॆद्दवनु ऎंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः समुत्पतितं क्रोधमक्रोधेन निरस्यति।  
@@ -114,6 +131,11 @@ Devayani, on hearing this speech of her father, said, 'O father, I know, also wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+एरुत्तिरुव क्रोधवन्नु क्षमॆयिंद यारु शांतगॊळिसुत्तारो अंथह पुरुषरन्नु पॊरॆबिडुव हाविगॆ होलिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः समुत्पतितं क्रोधं क्षमयेह निरस्यति।  
@@ -133,6 +155,11 @@ Devayani, on hearing this speech of her father, said, 'O father, I know, also wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सिट्टन्नु हिडितदल्लिट्टुकॊंडु, निंदनॆय मातुगळन्नु सहिसि, तानु नॊंदरू इतररन्नु नोयिसदवनु निश्चयवागियू संपत्तिन कॊप्परिगॆये सरि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -158,6 +185,11 @@ Devayani, on hearing this speech of her father, said, 'O father, I know, also wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु नूरु वर्षगळवरॆगॆ प्रति तिंगळू यज्ञमाडुववनु मत्तु यार मेलू सिट्टागदे इरुववनु ई ईर्वरल्लि सिट्टागदे इरुववने श्रेष्ठनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +231,11 @@ Devayani, on hearing this speech of her father, said, 'O father, I know, also wh
 <details><summary>Ganguli</summary>
 
 But when a disciple behaveth disrespectfully, he should never be forgiven by the preceptor if the latter is really desirous of benefiting the former.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धियिल्लद मक्कळु मक्कळल्ले जगळवागुत्तदॆ. आदरॆ अदन्नु प्राज्ञरु अनुसरिसुवुदिल्ल. याकॆंदरॆ अवरिगॆ बल मत्तु दुर्बलगळेनु ऎंदु तिळिदिरुवुदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -252,6 +289,11 @@ But when a disciple behaveth disrespectfully, he should never be forgiven by the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवयानियु हेळिदळु: “तंदे! बालकियादरू नानु धर्मगळ कुरितु तिळिदिद्देनॆ. क्रोध-अक्रोधगळ अंतरवन्नू तिळिदिद्देनॆ. बलाबलगळन्नु अरितिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदाहं तात बालापि धर्माणां यदिहान्तरम्।  
@@ -284,6 +326,11 @@ _देवयानीने कहा—_ पिताजी! यद्यप�
 Therefore, I do not desire to live any longer in a country where evil behaviour is at a premium.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ याव गुरुवू अशिष्यरागि वर्तिसुव तम्म शिष्यरन्नु क्षमिसबारदु. कॆट्टदागि नडॆदुकॊंडिरुववर मध्यॆ वासिसलु ननगिष्टविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिष्यस्याशिष्यवृत्तेस्तु न क्षन्तव्यं बुभूषता।  
@@ -309,6 +356,11 @@ Therefore, I do not desire to live any longer in a country where evil behaviour 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+श्रेयोर्थियाद यारू तन्न कुल मत्तु नडतॆयन्नु निंदिसुव पापबुद्धिगळॊडनॆ वासिसबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुमांसो ये हि निन्दन्ति वृत्तेनाभिजनेन च।  
@@ -332,6 +384,11 @@ Therefore, I do not desire to live any longer in a country where evil behaviour 
 <details><summary>Ganguli</summary>
 
 The wise man desirous of good, should not dwell among those sinfully inclined men who always speak ill of good behaviour and high birth. But there should one live,--indeed, that hath been said to be the best of dwelling places,--where good behaviour and purity of birth are known and respected.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तम कुल मत्तु नडतॆयन्नु तिळिदु गौरविसुववर जॊतॆ वासिसुवुदु श्रेष्ठवॆंदु हेळुत्तारॆ. अंथवरल्लिये नावु वासिसोण.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -416,6 +473,11 @@ The cruel words uttered by Vrishaparvan's daughter burn my heart even as men, de
 I do not think anything more miserable for a man in the three worlds than to adore one's enemies blessed with good fortune, himself possessing none.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृषपर्वन मगळ महा घोर मत्तु क्रूर मातुगळष्टु दुष्करतरवादद्दु ई मूरू लोकगळल्लिये इल्लवॆंदु नन्न अनिसिकॆ. तन्न प्रतिद्वंधिय उज्वल कीर्तियन्नु नोडि संतोषपडुववनु सोतवने सरि.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्यतो दुष्करतरं मन्ये लोकेष्वपि त्रिषु।  
@@ -470,6 +532,11 @@ It hath been indeed said by the learned that for such a man even death would be 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नीच पुरुषोंके संगसे मनुष्य धीरे-धीरे अपमानित हो जाता है। मुखसे जो कटुवचनरूपी बाण छूटते हैं, उनसे आहत होकर मनुष्य रात-दिन शोकमें डूबा रहता है। शस्त्र, विष और अग्निसे प्राप्त होनेवाला दुःख शनैः-शनैः अनुभवमें आता है (परंतु कटुवचन तत्काल ही अत्यन्त कष्ट देने लगता है)। अतः विद्वान् पुरुषको चाहिये कि वह दूसरोंपर वाग्बाण न छोड़े। बाणसे बिंधा हुआ वृक्ष और फरसेसे काटा हुआ जंगल फिर पनप जाता है, परंतु वाणीद्वारा जो भयानक कटु वचन निकलता है, उससे घायल हुए हृदयका घाव फिर नहीं भरता।
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि ययाति-उपाख्यानदल्लि ऎप्पत्त्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

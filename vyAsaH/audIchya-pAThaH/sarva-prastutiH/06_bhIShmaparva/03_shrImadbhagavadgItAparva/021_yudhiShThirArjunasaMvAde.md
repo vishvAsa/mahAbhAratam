@@ -14,6 +14,11 @@ title_full = "021 कौरव-सेनाको देखकर युधि�
 
 कौरवसेनाको देखकर युधिष्ठिरका विषाद करना और ‘श्रीकृष्णकी कृपासे ही विजय होती है’ यह कहकर अर्जुनका उन्हें आश्वासन देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धार्तराष्ट्रर अति दॊड्ड सेनॆयन्नु नोडि विषादगॊंड युधिष्ठिरनिगॆ अर्जुननु कृष्णनॆल्लिरुवनो अल्लि जयविरुवुदु ऎंदु हेळि तम्म विजयद अश्वासनॆयन्नु नीडुवुदु (1-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "021 कौरव-सेनाको देखकर युधि�
 <details><summary>Ganguli</summary>
 
 Sanjaya said,--"Beholding the vast Dhartarashtra army ready for battle, king Yudhisthira, the son of Kunti, gave way to grief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “युद्धसन्नद्धवागिद्द धार्तराष्ट्रर अति दॊड्ड सेनॆयन्नु नोडि कुंतीपुत्र राजा युधिष्ठिरनिगॆ विषादवुंटायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _संजय कहते हैं—_ राजन्! युद्धके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु रचिसिद्द आ अभेद्य व्यूहवन्नु नोडि पांडवनु अदु अभेद्यवॆंदु अरितु विषण्णनागि अर्जुननिगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -90,6 +105,11 @@ _संजय कहते हैं—_ राजन्! युद्धके 
 Seeing that impenetrable array formed by Bhishma and regarding it as really impenetrable, the king became pale and addressed Arjuna, saying,--O, mighty-armed Dhananjaya, how shall we be able to fight in battle with the Dhartarashtras who have the Grandsire for their (chief) combatant? Immovable and impenetrable is this array that hath been designed, according to the rules laid down in the scriptures, by that grinder of foes, Bhishma, of transcendent glory.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“धनंजय! महाबाहो! यार योद्धनु पितामहनो आ धार्तराष्ट्ररन्नु युद्धदल्लि नावु हेगॆ ऎदुरिसबल्लॆवु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनंजय कथं शक्यमस्माभिर्योद्‌धुमाहवे ।  
@@ -109,6 +129,11 @@ Seeing that impenetrable array formed by Bhishma and regarding it as really impe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ अमित्रकर्शि, भूरितेजस भीष्मनु शास्त्रगळल्लिरुवंतॆ विधिवत्तागि रचिसिरुव ई व्यूहवु अभेद्यवादुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +158,11 @@ Seeing that impenetrable array formed by Bhishma and regarding it as really impe
 <details><summary>Ganguli</summary>
 
 With our troops we have become doubtful (of success), O grinder of foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुकर्शन! नम्म ई सेनॆयिंद ननगॆ संशयबंदॊदगिदॆ. हेगॆ ताने नावु ई महा व्यूहवन्नु ऎदुरिसि विजयवन्नु पडॆयबहुदु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -165,6 +195,11 @@ With our troops we have become doubtful (of success), O grinder of foes.
 How, indeed, will victory be ours in the face of this mighty array?'--Thus addressed, that slayer of foes Arjuna answered Yudhisthira, the son of Pritha, who had been plunged into grief at sight, O king, of thy army, in these words,--Hear, O king, how soldiers that are few in number may vanquish the many that are possessed of every quality.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग अमित्रह अर्जुननु निन्न सेनॆयन्नु नोडिये दुःखितनाद पार्थ युधिष्ठिरनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथार्जुनोऽब्रवीत् पार्थं युधिष्ठिरममित्रहा ।  
@@ -188,6 +223,11 @@ How, indeed, will victory be ours in the face of this mighty array?'--Thus addre
 <details><summary>Ganguli</summary>
 
 Thou art without malice; I shall, therefore, tell thee means, O king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“विशांपते! गुणयुक्तराद शूररन्नु अधिक संख्यॆयल्लिद्दरू कडिमॆ संख्यॆयल्लिरुववरु हॆच्चिन बुद्धियन्नुपयोगिसि हेगॆ जयिसबहुदु ऎन्नुवुदन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -215,6 +255,11 @@ Thou art without malice; I shall, therefore, tell thee means, O king.
 The Rishi Narada knows it, as also both Bhishma and Drona.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! पांडव! नीनु अनसूयनागिद्दीयॆ ऎंब कारणदिंद निनगॆ नानु हेळुत्तेनॆ. इदन्नु ऋषि नारदनू, भीष्म-द्रोणरू तिळिदिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र ते कारणं राजन् प्रवक्ष्याम्यनसूयवे।  
@@ -240,6 +285,11 @@ The Rishi Narada knows it, as also both Bhishma and Drona.
 Referring to this means, the Grandsire himself in days of old on the occasion of the battle between the Gods and the Asuras said unto Indra and the other celestials.--They that are desirous of victory do not conquer by might and energy so much as by truth, compassion, righteousness and energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे विषयद कुरितु देवासुरर युद्धदल्लि हिंदॆ पितामहनु महेंद्रादि दिवौकसरिगॆ हेळिरलिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एनमेवार्थमाश्रित्य युद्धे देवासुरेऽब्रवीत् ।  
@@ -259,6 +309,11 @@ Referring to this means, the Grandsire himself in days of old on the occasion of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विजयवन्नु बयसुववरु सत्य, अहिंसॆ, धर्म मत्तु उद्यमदिंद गॆल्लुवष्टु बल-वीर्यगळिंद गॆल्लुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -283,6 +338,11 @@ Referring to this means, the Grandsire himself in days of old on the occasion of
 <details><summary>Ganguli</summary>
 
 Discriminating then between righteousness, and unrighteousness, and understanding what is meant by covetousness and having recourse to exertion fight without arrogance, for victory is there where righteousness is.--For this know, O king, that to us victory is certain in (this) battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अधर्म, लोभ, मोहगळन्नु तॊरॆदु उद्यमदल्लि निरतरागि अहंकारविल्लदे युद्धमाडबेकु. धर्मवॆल्लिदॆयो अल्लि जय.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -316,6 +376,11 @@ Discriminating then between righteousness, and unrighteousness, and understandin
 Indeed, as Narada said,--There is victory where Krishna is.--Victory is inherent to Krishna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई रणदल्लि जयवु निश्चयवागियू नम्मदे ऎंदु तिळि. नारदनु नमगॆ हेळिदंतॆ कृष्णनॆल्लिरुवनो अल्लि जयविरुवुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं राजन् विजानीहि ध्रुवोऽस्माकं रणे जयः।  
@@ -339,6 +404,11 @@ Indeed, as Narada said,--There is victory where Krishna is.--Victory is inherent
 <details><summary>Ganguli</summary>
 
 Indeed, it followeth Madhava. And as victory is one of its attributes, so humility is his another attribute.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जयवु कृष्णनल्लिरुव गुण. अदु माधवन हिंदॆ अनुसरिसि होगुत्तदॆ. विजय मात्रवल्लदे सन्नतियू इवन इन्नॊंदु गुण.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -371,6 +441,11 @@ Indeed, it followeth Madhava. And as victory is one of its attributes, so humili
 Govinda is possessed of energy that is infinite.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंत तेजस्सुळ्ळ गोविंदनु असंख्य शत्रुगळिंदलू व्यथॆगॊळ्ळलारनु. सनातनतम पुरुष कृष्णनु ऎल्लिरुवनो अल्लि जय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनन्ततेजा गोविन्दः शत्रुपूगेषु निर्व्यथः।  
@@ -394,6 +469,11 @@ Govinda is possessed of energy that is infinite.
 <details><summary>Ganguli</summary>
 
 Even in the midst of immeasurable foes he is without pain. He is the most eternal of male beings. And there victory is where Krishna is.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ इवने वैकुंठ हरियागि सिडिलिन शब्धद ध्वनियल्लि सुरासुररिगॆ कूगि “निम्मल्लि यारु गॆल्लुत्तीरि?” ऎंदु केळिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -426,6 +506,11 @@ Even in the midst of immeasurable foes he is without pain. He is the most eterna
 Even he, indestructible and of weapons incapable of being baffled, appearing as Hari in olden days, said in a loud voice unto the Gods and the Asuras,--Who amongst you would be victorious?--Even the conquered who said.--With Krishna in the front we will conquer. --And it was through Hari's grace that the three worlds were obtained by the gods headed by Sakra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कृष्णनु नम्मॊडनिरुवुदरिंद नमगे जय” ऎंदु हेळि शक्रादि सुररु अल्लिये अवन प्रसाददिंद दैत्यरन्नु गॆद्दु त्रैलोक्यवन्नु पडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं कृष्ण जयेमेति यैरुक्तं तत्र तैर्जितम्।  
@@ -455,6 +540,11 @@ I do not, therefore, behold the slightest cause of sorrow in thee, thee that has
 [^g6_6_21_1_n2]: The sense is that they, viz., the gods, who accepted Krishna's lead, or selected him for their leader, became victorious. The Bengal reading is evidently superior, viz., Anu Krishna literally "behind Krishna," i.e., "with Krishna in the front, or "with Krishna as a leader." The Bombay reading is Katham Krishna. If this were adopted, the meaning would be, "How O Krishna, shall we conquer?" I do not understand how victory should be theirs who answered in this way. Of course, the answer implies modesty. But modesty is not the sole requisite of victory, nor is modesty inculcated here as the chief means of victory.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आदुदरिंद निन्न व्यथॆगॆ यावुदे कारणवु ननगॆ काणुत्तिल्ल. जयवन्नु आशिसुत्तिरुव विश्वभुक् त्रिदशेश्वरनु निन्नॊडनॆ इद्दानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य ते न व्यथां काञ्चिदिह पश्यामि भारत।  
@@ -464,6 +554,11 @@ I do not, therefore, behold the slightest cause of sorrow in thee, thee that has
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘अतः भारत! मैं आपके लिये किसी प्रकारकी व्यथा या चिन्ता होनेका कारण नहीं देखता; क्योंकि देवेश्वर तथा विश्वम्भर भगवान् श्रीकृष्ण आपके लिये विजयकी आशा करते हैं’॥१७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भगवद्गीता पर्वदल्लि युधिष्ठिरार्जुनसंवादवॆंब इप्पत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

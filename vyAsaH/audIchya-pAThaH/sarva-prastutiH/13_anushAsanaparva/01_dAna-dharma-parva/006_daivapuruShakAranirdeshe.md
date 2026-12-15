@@ -14,6 +14,11 @@ title_full = "006 दैवकी अपेक्षा पुरुषार्
 
 दैवकी अपेक्षा पुरुषार्थकी श्रेष्ठताका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दैव मत्तु मनुष्य प्रयत्नगळल्लि यावुदु श्रेष्ठ ऎंब युधिष्ठिरन प्रश्नॆगॆ भीष्मनु वसिष्ठ-ब्रह्मर संवादवन्नु उदाहरिसि ऎरडू परस्पर अवलंबिसिवॆ ऎन्नुवुदु (1-49).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "006 दैवकी अपेक्षा पुरुषार्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! महाप्राज्ञ! सर्वशास्त्रविशारद! दैवानुकूल मत्तु पुरुषप्रयत्न इवॆरडरल्लि यावुदु श्रेष्ठतरवादुदु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -72,6 +82,11 @@ _युधिष्ठिरने पूछा—_ सम्पूर्ण श
 "Bhishma said, 'This ancient story of the conversation of Vasishtha and Brahma, O Yudhishthira, is an illustration in point.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “युधिष्ठिर! इदर कुरितु पुरातन इतिहासवागिरुव वसिष्ठ मत्तु ब्रह्मर संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -97,6 +112,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 In olden times the adorable Vasishtha enquired of Brahma as to which among these two, viz., the Karma of a creature acquired in this life, or that acquired in previous lives (and called Destiny), is the more potent in shaping his life. Then, O king, the great god Brahma, who had sprung from the primeval lotus, answered him in these exquisite and well-reasoned words, full of meaning.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ वसिष्ठनु “दैव मत्तु मानुष प्रयत्नगळल्लि यावुदु श्रेष्ठ?” ऎंदु भगवान् पितामहनन्नु प्रश्निसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवमानुषयोः किंस्वित् कर्मणोः श्रेष्ठमित्युत।  
@@ -116,6 +136,11 @@ In olden times the adorable Vasishtha enquired of Brahma as to which among these
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग देवदेव पितामह पद्मोद्भवनु कारणभूषितवाद ई मधुर वाक्यवन्नु हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -176,6 +201,11 @@ _ब्रह्माजीने कहा—_ मुने! बीजसे �
 Good or bad as the seed is that the husbandman soweth in his field, good or bad are the fruits that he reaps. As, unsown with seed, the soil, though tilled, becomes fruitless, so, without individual Exertion, Destiny is of no avail.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“बीजविल्लदे यावुदू हुट्टुवुदिल्ल. बीजविल्लदे फलवागुवुदिल्ल. बीजदिंद बीजवु उत्पत्तियागुत्तदॆ. आदुदरिंद बीजदिंदले फलवु उंटागुत्तदॆ ऎंदु तिळिदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाबीजं जायते किंचिन्न बीजेन बिना फलम्।  
@@ -208,6 +238,11 @@ Good or bad as the seed is that the husbandman soweth in his field, good or bad 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कृषिकनु हॊलदल्लि याव रीतिय बीजवन्नु बित्तुत्तानो अंतहुदे फसलन्नु पडॆयुत्तानॆ. हागॆये सुकृत-दुष्कृतगळिंद अदे रीतिय फलवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यादृशं वपते बीजं क्षेत्रमासाद्य कर्षकः।  
@@ -238,6 +273,11 @@ Good or bad as the seed is that the husbandman soweth in his field, good or bad 
 One's own acts are like the soil, and Destiny (or the sum of one's acts in previous births) is compared to the seed. From the union of the soil and the seed doth the harvest grow. It is observed every day in the world that the doer reaps the fruit of his good and evil deeds; that happiness results from good deeds, and pain from evil ones; that acts, when done, always fructify; and that, if not done, no fruit arises.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बीजविल्लदे हॊलवु हेगॆ निष्फलवागुवुदो हागॆ पुरुषकार्यद विना दैववु सिद्धियागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा बीजं विना क्षेत्रमुप्तं भवति निष्फलम्।  
@@ -262,6 +302,11 @@ One's own acts are like the soil, and Destiny (or the sum of one's acts in previ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हॊलवन्नु पुरुषप्रयत्नक्कू दैववन्नु बीजक्कू होलिसुत्तारॆ. हॊल मत्तु बीजगळ समायोगदिंद सस्यवु हुट्टुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -293,6 +338,11 @@ One's own acts are like the soil, and Destiny (or the sum of one's acts in previ
 A man of (good) acts acquires merits with good fortune, while an idler falls away from his estate, and reaps evil like the infusion of alkaline matter injected into a wound. By devoted application, one acquires beauty, fortune, and riches of various kinds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्मगळ फलवन्नु – सुकृतवागिरलि अथवा दुष्कृतवागिरलि – स्वयं कारकने पडॆदुकॊळ्ळुत्तानॆ ऎन्नुवुदु लोकदल्लि प्रत्यक्षवागि काणुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणः फलनिर्वृत्तिं स्वयमश्नाति कारकः।  
@@ -318,6 +368,11 @@ A man of (good) acts acquires merits with good fortune, while an idler falls awa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शुभ कर्मगळिंद सुख मत्तु पाप कर्मगळिंद दुःख. माडिदुदॆल्लवुगळ फलवु दॊरॆयुत्तदॆ. एनन्नू माडदे इरुववनिगॆ याव फलवू दॊरकुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुभेन कर्मणा सौख्यं दुःखं पापेन कर्मणा।  
@@ -341,6 +396,11 @@ A man of (good) acts acquires merits with good fortune, while an idler falls awa
 <details><summary>Ganguli</summary>
 
 Everything can be secured by Exertion: but nothing can be gained through Destiny alone, by a man that is wanting in personal Exertion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्मगळन्नु माडुववनु सदा भाग्ययुक्तवाद प्रतिष्ठॆयन्नु पडॆयुत्तानॆ. कर्मगळन्नु माडदवनु भ्रष्टनागि गायद मेलॆ उप्पु सुरिदुकॊंडवन परिस्थितियन्नु पडॆदुकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -368,6 +428,11 @@ Everything can be secured by Exertion: but nothing can be gained through Destiny
 Even so does one attain to heaven, and all the objects of enjoyment, as also the fulfilment of one's heart's desires by well-directed individual Exertion. Al!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपस्सिनिंद रूपसौभाग्य मत्तु विविध रत्नगळन्नु पडॆदुकॊळ्ळबहुदु. कर्मदिंद सर्ववू दॊरॆयुत्तदॆ. आदरॆ एनन्नू माडदे इरुववनिगॆ दैवानुकूलवू आगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसा रूपसौभाग्यं रत्नानि विविधानि च।  
@@ -393,6 +458,11 @@ Even so does one attain to heaven, and all the objects of enjoyment, as also the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये स्वर्ग, भोग, निष्ठॆ हागू बुद्धिवंतिकॆ ऎल्लवन्नू पुरुषनु इष्टपट्टु माडुव कार्यगळिंद पडॆदुकॊळ्ळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा स्वर्गश्च भोगश्च निष्ठा या च मनीषिता।  
@@ -416,6 +486,11 @@ Even so does one attain to heaven, and all the objects of enjoyment, as also the
 <details><summary>Ganguli</summary>
 
 the luminous bodies in the firmament, all the deities, the Nagas, and the Rakshasas, as also the Sun and the Moon and the Winds, have attained to their high status by evolution from man's status, through dint of their own action.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नक्षत्रगळु, देवतॆगळु, नागरु, यक्षरु, चंद्र-सूर्य-वायुगळु ऎल्लरू पुरुष प्रयत्नदिंदले मनुष्यत्वदिंद देवत्ववन्नु पडॆदुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -454,6 +529,11 @@ the luminous bodies in the firmament, all the deities, the Nagas, and the Raksha
 Riches, friends, prosperity descending from generation to generation, as also the graces of life, are difficult of attainment by those that are wanting in Exertion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्मगळन्नु माडदे इरुववरिगॆ अर्थवागली, मित्रवर्गवागली, अथवा ऐश्वर्यवागली, उत्तम कुलदल्लि जन्मवागली, मत्तु श्रीयागली भोगिसलु दुर्लभवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थो वा मित्रवर्गो वा ऐश्वर्यं वा कुलान्वितम्।  
@@ -485,6 +565,11 @@ Riches, friends, prosperity descending from generation to generation, as also th
 The Brahmana attains to prosperity by holy living, the Kshatriya by prowess, the Vaisya by manly exertion, and the Sudra by service. Riches and other objects of enjoyment do not follow the stingy, nor the impotent, nor the idler.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शौचदिंद विप्रनू, विक्रमदिंद क्षत्रियनू, पुरुषप्रयत्नदिंद वैश्यनू मत्तु शुश्रूषॆयिंद शूद्रनू संपत्तन्नु पडॆदुकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शौचेन लभते विप्रः क्षत्रियो विक्रमेण तु।  
@@ -509,6 +594,11 @@ The Brahmana attains to prosperity by holy living, the Kshatriya by prowess, the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दानमाडदवनन्नु, नपुंसकनन्नु, कॆलसमाडदे इरुववनन्नु, कर्मशीलनल्लदवनन्नु, शूरनल्लदवनन्नु मत्तु तपस्वियल्लदवनन्नु ऐश्वर्यवु सेविसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -541,6 +631,11 @@ The Brahmana attains to prosperity by holy living, the Kshatriya by prowess, the
 Nor are these ever attained by the man that is not active or manly or devoted to the exercise of religious austerities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूरु लोकगळ, दैत्यरु मत्तु सर्व देवतॆगळ सृष्टनाद भगवान् विष्णुवे समुद्रदल्लि तपस्सन्नु तपिसुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन लोकास्त्रयः सृष्टा दैत्याः सर्वाश्च देवताः।  
@@ -571,6 +666,11 @@ Nor are these ever attained by the man that is not active or manly or devoted to
 Even he, the adorable Vishnu, who created the three worlds with the Daityas and all the gods, even He is engaged in austere penances in the bosom of the deep. If one's Karma bore no fruit, then all actions would become fruitless, and relying on Destiny men would become idlers. He who, without pursuing the human modes of action, follows Destiny only, acts in vain, like unto the woman that has an impotent husband. In this world the apprehension that accrues from performance of good or evil actions is not so great if Destiny be unfavourable as one's apprehension of the same in the other world if Exertion be wanting while here.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ कर्मगळिगॆ फलवॆंबुदे इल्लदागिद्दरॆ मत्तु सर्व कर्मगळु निष्फलगॊळ्ळुत्तिद्दरॆ लोकवु दैववन्ने अवलंबिसि उदासीनवागुत्तित्तु ताने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वं चेत् कर्मफलं न स्यात् सर्वमेवाफलं भवेत्।  
@@ -595,6 +695,11 @@ Even he, the adorable Vishnu, who created the three worlds with the Daityas and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्य कर्मगळन्नु माडदे दैववन्ने अवलंबिसिरुववनु पत्नियन्नु समीपिसि नपुंसकनागुव पतियंतॆ वृथा श्रमपडुववनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -624,6 +729,11 @@ Even he, the adorable Vishnu, who created the three worlds with the Daityas and 
 <details><summary>Ganguli</summary>
 
 Man's powers, if properly exerted, only follow his Destiny, but Destiny alone is incapable of conferring any good where Exertion is wanting. When it is seen that even in the celestial regions, the position of the deities themselves is unstable, how would the deities maintain their own position or that of others without proper Karma?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवलोकदल्लि स्वल्पदरिंदले भयवुंटागुवंतॆ मनुष्यलोकदल्लि शुभाशुभ कर्मगळ भयवु अष्टॊंदु इरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -662,6 +772,11 @@ Man's powers, if properly exerted, only follow his Destiny, but Destiny alone is
 The deities do not always approve of the good deeds of others in this world, for, apprehending their own overthrow, they try to thwart the acts of others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषन कर्मफलगळु दैवानुकूलवन्ने अनुसरिसि दॊरॆयुत्तवॆ. एनन्नू माडदे इरुववनिगॆ दैववु एनन्नू कॊडलु शक्यवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतः पुरुषकारस्तु दैवमेवानुवर्तते ।  
@@ -690,6 +805,11 @@ The deities do not always approve of the good deeds of others in this world, for
 <details><summary>Ganguli</summary>
 
 There is a constant rivalry between the deities and the Rishis, and if they all have to go through their Karma, still it can never be averted that there is no such thing as Destiny, for it is the latter that initiates all Karma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळ स्थानगळू अनित्यवॆंदु काणुत्तिरुवाग कर्मगळिल्लदे दैववु सदा तन्न स्थानदल्लिये स्थापिसिरलु हेगॆ साध्य?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -723,6 +843,11 @@ There is a constant rivalry between the deities and the Rishis, and if they all 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्य प्रयत्नवन्नु देवतॆगळू प्रोत्साहिसुवुदिल्ल. मनुष्यरु तम्मंतॆ आगि बिडुत्तारॆ ऎन्नुव संशयदिंद अवरु अवन प्रयत्नगळिगॆ विघ्नगळन्नुंटुमाडुत्तले इरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न दैवतानि लोकेऽस्मिन् व्यापारं यान्ति कस्यचित्।  
@@ -751,6 +876,11 @@ There is a constant rivalry between the deities and the Rishis, and if they all 
 <details><summary>Ganguli</summary>
 
 How does Karma originate, if Destiny form the prime spring of human action? (The answer is) that by this means, an accretion of many virtues is made even in the celestial regions. One's own self is one's friend and one's enemy too, as also the witness of one's good and evil deeds. Good and evil manifest themselves through Karma. Good and evil acts do not give adequate results. Righteousness is the refuge of the gods, and by righteousness is everything attained.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळिगू देवतॆगळिगू सदा कलहवागुत्तिरुत्तदॆ. “यार मातिनिंद दैववु निष्पलवागुत्तदॆ? यावाग दैववु तन्न कार्यवन्नु प्रारंभिसुत्तदॆ? दैवद उत्पत्तियु हेगॆ मत्तु दैववु हेगॆ कॆलसमाडुत्तदॆ?” हीगॆ देवतॆगळल्लियू कूड अनेक जिज्ञासॆगळु नडॆयुत्तिरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -808,6 +938,11 @@ Destiny thwarts not the man that has attained to virtue and righteousness.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु तनगॆ ताने बंधुवु. तनगॆ ताने शत्रुवु. तन्न सत्कर्म-दुष्कर्मगळिगॆ ताने साक्षियागिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः।  
@@ -833,6 +968,11 @@ Destiny thwarts not the man that has attained to virtue and righteousness.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+माडुव कर्मवु स्वल्प न्यूनतॆयिंद कूडिद्दरू कार्यवन्नु मुंदुवरिसिकॊंडु होदरॆ अदु सिद्धियागुत्तदॆ. सुकृतवन्नु माडुवुदरिंद दुष्कृतगळु यथार्थ फलवन्नु नीडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतं चाप्यकृतं किंचित्‌ कृते कर्मणि सिद्‌ध्यति।  
@@ -857,6 +997,11 @@ Destiny thwarts not the man that has attained to virtue and righteousness.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळू पुण्यक्कॆ शरणु होगुत्तारॆ. ऎल्लवू पुण्यदिंदले दॊरॆयुत्तदॆ. पुण्यशील नररिगॆ दैववु एनु माडबल्लदु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -886,6 +1031,11 @@ Destiny thwarts not the man that has attained to virtue and righteousness.
 <details><summary>Ganguli</summary>
 
 In olden times, Yayati, falling from his high estate in heaven descended on the Earth but was again restored to the celestial regions by the good deeds of his virtuous grandsons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ ययातियु पुण्यदिंद भ्रष्टनागि तळ्ळल्पट्टु भूमिय मेलॆ बीळलु पुण्यकर्मगळन्नु माडिद मगळ मक्कळिंदागि पुनः स्वर्गवन्नेरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -918,6 +1068,11 @@ In olden times, Yayati, falling from his high estate in heaven descended on the 
 The royal sage Pururavas, celebrated as the descendant of Ila, attained to heaven through the intercession of the Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ ऐल ऎंदु विख्यातनाद पुरूरव राजर्षि महीपतियु द्विजरु हेळिदुदन्नु अनुसरिसि स्वर्गवन्नु पडॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरूरवाश्च राजर्षिर्द्विजैरभिहितः पुरा ।  
@@ -941,6 +1096,11 @@ The royal sage Pururavas, celebrated as the descendant of Ila, attained to heave
 <details><summary>Ganguli</summary>
 
 Saudasa, the king of Kosala, though dignified by the performance of Aswamedha and other sacrifices, obtained the status of a man-eating Rakshasa, through the curse of a great Rishi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अश्वमेधवे मॊदलाद यज्ञगळिंद सत्कृतनागिद्द कोसलाधिप सौदासनु महर्षि वसिष्ठन शापदिंद नरभक्षकनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -973,6 +1133,11 @@ Saudasa, the king of Kosala, though dignified by the performance of Aswamedha an
 Aswatthaman and Rama, though both warriors and sons of Munis, failed to attain to heaven by reason of their own actions in this world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुनिपुत्ररू धनुर्धररू आद अश्वत्थाम मत्तु रामरु तावु माडिद सुकृत कर्मगळिंद चिरंजीविगळागि स्वर्गलोकक्के होगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वत्थामा च रामश्च मुनिपुत्रौ धनुर्धरौ।  
@@ -996,6 +1161,11 @@ Aswatthaman and Rama, though both warriors and sons of Munis, failed to attain t
 <details><summary>Ganguli</summary>
 
 Vasu, though he performed a hundred sacrifices like a second Vasava, was sent to the nethermost regions, for making a single false statement.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नूरु यज्ञ-इष्टिगळन्नु माडि ऎरडने वासवनो ऎंबंतिद्द उपचर वसुवु ऒंदे ऒंदु सुळ्ळिनिंदागि रसातल तलक्कॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1028,6 +1198,11 @@ Vasu, though he performed a hundred sacrifices like a second Vasava, was sent to
 Vali, the son of Virochana, righteously bound by his promise, was consigned to the regions under the Earth, by the prowess of Vishnu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विरोचनन मग बलियन्नु देवतॆगळु धर्मपाशदिंद बंधिसिदरु मत्तु विष्णुविन पुरुषप्रयत्नदिंद अवनु पातालशयननादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलिर्वैरोचनिर्बद्धो धर्मपाशेन दैवतैः ।  
@@ -1051,6 +1226,11 @@ Vali, the son of Virochana, righteously bound by his promise, was consigned to t
 <details><summary>Ganguli</summary>
 
 Was not Janamejaya, who followed the foot-prints of Sakra, checked and put down by the gods for killing a Brahmana woman?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजस्त्रीयरन्नु वधिसिद्दरू जनमेजयनु शक्रन चरणगळ आश्रयवन्नु पडॆदु स्वर्गक्कॆ हॊरटुहोदनु. दैववु अवनन्नु तडॆयितेनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1081,6 +1261,11 @@ Was not Janamejaya, who followed the foot-prints of Sakra, checked and put down 
 <details><summary>Ganguli</summary>
 
 Was not the regenerate Rishi Vaisampayana too, who slew a Brahmana in ignorance, and was polluted by the slaughter of a child, put down by the gods? In olden times the royal sage Nriga became transmuted into a lizard.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विप्रर्षि वैशंपायननु अज्ञानदिंद ब्राह्मणनन्नु संहरिसि बालवधॆय पापदिंदलू लिप्तरागिद्दनु. दैववु अवनन्नु तडॆयितेनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1114,6 +1299,13 @@ Was not the regenerate Rishi Vaisampayana too, who slew a Brahmana in ignorance,
 He had made gifts of kine unto the Brahmanas at his great sacrifice, but this availed him not.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ राजर्षि नृगनु महामखदल्लि ब्राह्मणरिगॆ गोदानवन्नु नीडुत्तिद्दाग मिथ्याचारवन्नाचरिसिदनु[^bmr_13_006_6_1]. अवनिगॆ हॆंटेगॊद्दद योनियल्लि हुट्टबेकायितु.
+
+[^bmr_13_006_6_1]: नृगनु गोदान माडुवाग ऒंदे हसुवन्नु ऎरडु बारि दारॆयॆरॆदु कॊट्ट पापवन्नु माडिदनॆंदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोप्रदानेन मिथ्या च ब्राह्मणेभ्यो महामखे।  
@@ -1142,6 +1334,11 @@ He had made gifts of kine unto the Brahmanas at his great sacrifice, but this av
 <details><summary>Ganguli</summary>
 
 The royal sage Dhundhumara was overwhelmed with decrepitude even while engaged in performing his sacrifices, and foregoing all the merits thereof, he fell asleep at Girivraja.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजर्षि धुंधुमारनु यज्ञगळन्नु माडुत्तले वृद्धनादनु. आग देवतॆगळु प्रीतरागि कॊट्ट वरवन्नू त्यजिसि अवनु गिरिव्रजदल्लि सुखवागि मलगिबिट्टनु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1174,6 +1371,11 @@ The royal sage Dhundhumara was overwhelmed with decrepitude even while engaged i
 The Pandavas too regained their lost kingdom, of which they had been deprived by the powerful sons of Dhritarashtra, not through the intercession of the fates, but by recourse to their own valour. Do the Munis of rigid vows, and devoted to the practice of austere penances, denounce their curses with the aid of any supernatural power or by the exercise of their own puissance attained by individual acts? All the good which is attained with difficulty in this world is possessed by the wicked, is soon lost to them. Destiny does not help the man that is steeped in spiritual ignorance and avarice. Even as a fire of small proportions, when fanned by the wind, becomes of mighty power, so does Destiny, when joined with individual Exertion, increase greatly (in potentiality). As with the diminution of oil in the lamp its light is extinguished so does the influence of Destiny is lost if one's acts stop. Having obtained vast wealth, and women and all the enjoyments of this world, the man, without action is unable to enjoy them long, but the high-souled man, who is even diligent, is able to find riches buried deep in the Earth and watched over by the fates. The good man who is prodigal (in religious charities and sacrifices) is sought by the gods for his good conduct, the celestial world being better than the world of men, but the house of the miser though abounding in wealth is looked upon by the gods as the house of dead.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबल धार्तराष्ट्ररु पांडवर राज्यवन्नु अपहरिसिदरु. पुनः अवरु अदन्नु हिंदॆ पडॆदुकॊंडरु. इदु दैवद भुजाश्रयदिंदल्लदे आगलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवानां हृतं राज्यं धार्तराष्ट्रैर्महाबलैः।  
@@ -1202,6 +1404,11 @@ The Pandavas too regained their lost kingdom, of which they had been deprived by
 <details><summary>Ganguli</summary>
 
 The man that does not exert himself is never contented in this world nor can Destiny alter the course of a man that has gone wrong.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तपोनियम संयुक्तराद संशितव्रत मुनिगळु दैवबलदिंद शपिसुवरेनु? तम्मदे कर्मगळ बलदिंद ताने?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1235,6 +1442,11 @@ The man that does not exert himself is never contented in this world nor can Des
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अतिशय पुण्यकार्यवन्नु माडुववनु लोकदल्लि दुर्लभवाद सर्ववन्नू पडॆदु पापगळन्नु कळॆदुकॊळ्ळुत्तानॆ. लोभ-मोहगळिंद संपन्ननाद नरनन्नु दैववू कूड रक्षिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पापमुत्सृजते लोके सर्वं प्राप्य सुदुर्लभम्।  
@@ -1263,6 +1475,11 @@ The man that does not exert himself is never contented in this world nor can Des
 <details><summary>Ganguli</summary>
 
 So there is no authority inherent in Destiny.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अग्नियु सूक्ष्मवे आगिद्दरू गाळियिंद मेलॆद्दरॆ महा अग्नियागुवंतॆ कर्मदिंद मेलॆब्बिसल्पट्ट दैववु चॆन्नागि वृद्धियागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1295,6 +1512,11 @@ So there is no authority inherent in Destiny.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎण्णॆयु मुगिदुहोगलु दीपवू आरिहोगुवंतॆ कर्मगळु क्षयवागुत्तिद्दंतॆ दैवसहायवू इल्लवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1329,6 +1551,11 @@ So there is no authority inherent in Destiny.
 As the pupil follows one's own individual perception, so the Destiny follows Exertion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विपुल धनवन्नू, भोगवस्तुगळन्नू, मत्तु स्त्रीयरन्नु हॊंदिद्दरू कर्महीन पुरुषनु अवुगळन्नु भोगिसलु शक्तनागुवुदिल्ल. आदरॆ कर्मगळल्लि निरतनाद साधुवु देवतॆगळिंद रक्षिसल्पट्ट ऐश्वर्यवन्नू पडॆदुकॊंडु भोगिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विपुलमपि धनौघं प्राप्य भोगान् स्त्रियो वा  
@@ -1357,6 +1584,13 @@ As the pupil follows one's own individual perception, so the Destiny follows Exe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु मनुजलोकदल्लि देवलोकदल्लिरुववरिगिंतलू विशिष्टनागुत्तानॆ. आ मनुष्यन मनॆगळु बहुतरनागि सुसमृद्धवागिरुत्तदॆ. आदरॆ कर्मगळन्नु त्यजिसिरुववन मनॆयु बहुविधवाद संपत्तिनिंद कूडिद्दरू देवतॆगळिगॆ श्मशान सदृशवागि काणुत्तदॆ. [^bmr_13_006_6_2]
+
+[^bmr_13_006_6_2]: इदर मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: व्ययगुणमपि साधुं कर्मणा संश्रयंते।   (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1390,6 +1624,11 @@ As the pupil follows one's own individual perception, so the Destiny follows Exe
 <details><summary>Ganguli</summary>
 
 The affairs in which one's own Exertion is put forth, there only Destiny shows its hand. O best of Munis, I have thus described all the merits of individual Exertion, after having always known them in their true significance with the aid of my yogic insight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्मार्गदल्लि होगुत्तिरुववनन्नु सन्मार्गदल्लि तरुव प्रभुत्ववु दैवक्किरुवुदिल्ल. गुरुवन्नु मुंदॆमाडिकॊंडु शिष्यनु होगुवंतॆ दैववु कर्मद हिंदॆये होगुत्तिरुत्तदॆ. पुरुषन संचित कर्मगळे दैववागि अल्लिंदिल्लिगॆ कॊंडॊय्युत्तिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1432,6 +1671,11 @@ The affairs in which one's own Exertion is put forth, there only Destiny shows i
 By the influence of Destiny, and by putting forth individual Exertion, do men attain to heaven. The combined aid of Destiny and Exertion, becomes efficacious.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुनिसत्तम! पुरुषकर्मगळ फलवन्नु सदा काणुत्तिरुव नानु तत्त्वतः ऎल्लवन्नू हेळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते सर्वमाख्यातं मया वै मुनिसत्तम।  
@@ -1457,6 +1701,11 @@ By the influence of Destiny, and by putting forth individual Exertion, do men at
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दैवबलद उदयदिंद प्रारंभिसिद कर्मदिंद मत्तु विधिवत्तागि माडिद कर्मदिंद स्वर्गमार्गवन्नु पडॆदुकॊळ्ळबहुदु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्युत्थानेन दैवस्य समारब्धेन कर्मणा।  
@@ -1466,6 +1715,11 @@ By the influence of Destiny, and by putting forth individual Exertion, do men at
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मनुष्य दैवके उत्थानसे आरम्भ किये हुए पुरुषार्थसे उत्तम विधि और शास्त्रोक्त सत्कर्मसे ही स्वर्गलोकका मार्ग पा सकता है॥४९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि दैवपुरुषकारनिर्देश ऎन्नुव आरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

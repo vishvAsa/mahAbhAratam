@@ -26,6 +26,11 @@ title_full = "174 वसिष्ठजीके अद्भुत क्षम
 
 वसिष्ठजीके अद्भुत क्षमा-बलके आगे विश्वामित्रजीका पराभव
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बेटॆयाडि बळलि बंदिद्द राजा विश्वामित्र मत्तु अवन सेनॆयन्नु वसिष्ठनु तन्न आश्रमदल्लिद्द सुरधेनु नंदिनिय सहायदिंद तृप्तिगॊळिसिदुदु (1-12). नंदिनियन्नु बयसिद विश्वामित्रनिगॆ वसिष्ठनु निराकरिसलु, विश्वामित्रनु अवळन्नु बलात्कारवागि कॊंडॊय्यलु प्रयत्निसिदुदु (13-21). वसिष्ठनु क्षमागुणवन्नु तन्नदागिसिकॊंडु, तन्न असहायकतॆयन्नु तोरिसलु नंदिनियु तन्निंदले सेनॆयन्नु सृष्टिसि विश्वामित्रन सेनॆयन्नु ध्वंसगॊळिसिदुदु (22-40). क्षत्रिय बलक्किंत ब्रह्मबलवे मेलॆंदु तिळिदु विश्वामित्रनु घोर तपस्सन्नु तपिसि ब्राह्मणत्ववन्नु पडॆदुदु (41-44).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -44,6 +49,11 @@ title_full = "174 वसिष्ठजीके अद्भुत क्षम
 <details><summary>Ganguli</summary>
 
 (Chaitraratha Parva continued)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “पुण्याश्रमगळल्लि वासिसुव वसिष्ठ मत्तु विश्वामित्ररल्लि याव कारणक्कागि विरसवुंटायितु? सर्ववन्नू हेळु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -76,6 +86,11 @@ _अर्जुनने पूछा—_ गन्धर्वराज! व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वनु हेळिदनु: “पार्थ! वसिष्ठन ई आख्यानवु मूरू लोकगळ पुराणगळल्लि हेळल्पट्टिदॆ. अदन्नु यथावत्तागि नानु हेळुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं वासिष्ठमाख्यानं पुराणं परिचक्षते।  
@@ -101,6 +116,11 @@ _गन्धर्वने कहा—_ पार्थ! वसिष्ठ�
 "Vaisampayana said, 'That bull among the Bharatas, Arjuna, hearing these words of the Gandharva, was inspired with feelings of devotion and stood shes (???--JBH), killing deer and wild boars.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! कन्यकुब्जदल्लि महा पार्थिवनिरुत्तिद्दनु. सत्यधर्मपरायणनाद अवनु लोकगळल्लि गाधी ऎंदु विश्रुतनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कान्यकुब्जे महानासीत् पार्थिवो भरतर्षभ।  
@@ -124,6 +144,11 @@ _गन्धर्वने कहा—_ पार्थ! वसिष्ठ�
 <details><summary>Ganguli</summary>
 
 Once on a time, while out in quest of deer, the king became weak with exertion and thirst.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई धर्मात्मनिगॆ समृद्धबलवाहन रिपुमर्दन विश्वामित्र ऎंब ख्यात मगनॊब्बनिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -153,6 +178,15 @@ Once on a time, while out in quest of deer, the king became weak with exertion a
 <details><summary>Ganguli</summary>
 
 The monarch arrived in that state at the asylum of Vasishtha, and the blessed and illustrious Rishi beholding him arrive, reverenced with his homage that best of men, king Viswamitra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु अमात्यरॊंदिगॆ बेटॆयाडुत्ता रम्य मरुभूमि मत्तु हुल्लुगावलुगळल्लि जिंकॆ वराहगळन्नु कॊल्लुत्ता गहन वनक्कॆ होदनु.
+
+ऒम्मॆ जिंकॆयॊंदन्नु अरसुत्ता बरुत्तिरुवाग बायारिकॆयिंद बळलिद आ नरश्रेष्ठनु वसिष्ठन आश्रमद बळि बंदनु.
+
+अवन आगमनवन्नु कंड श्रेष्ठ महाऋषि वसिष्ठनु नरश्रेष्ठ विश्वामित्रनन्नु आदरदिंद स्वागतिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -193,6 +227,11 @@ The monarch arrived in that state at the asylum of Vasishtha, and the blessed an
 And O Bharata, the Rishi saluted the monarch by offering him water to wash his face and feet with, and Arghya, and wild fruits, and clarified butter. For the illustrious Rishi had a cow yielding anything that was desired of her.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अवनन्नु पाद्यार्घ्य, आचमनीयगळिंद स्वागतिसि, वनगळल्लि दॊरॆयुव संग्रहगळन्नु अर्पिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाद्यार्घ्याचमनीयैस्तं स्वागतेन च भारत।  
@@ -221,6 +260,11 @@ And O Bharata, the Rishi saluted the monarch by offering him water to wash his f
 <details><summary>Ganguli</summary>
 
 When she was addressed, saying, 'O give',--she always yielded the article that was sought.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म वसिष्ठनल्लि कामधुग्धेनुवॊंदित्तु: अदु अवनु इष्टपट्टु कॊडलु हेळिद यावुदन्नू कॊडुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -256,6 +300,11 @@ When she was addressed, saying, 'O give',--she always yielded the article that w
 <details><summary>Ganguli</summary>
 
 And she yielded various fruits and corn, wild or grown in gardens and fields, and milk, and many excellent nutritive viands full of six different kinds of juice (taste?) and like unto nectar itself, and various other kinds of enjoyable things, O Arjuna, of ambrosial taste for drinking and eating, and for licking and sucking, and also many precious gems and robes of various kinds. With these desirable objects in profusion the monarch was worshipped. And the king with his minister and troops became highly pleased.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुन! ग्राम मत्तु अरण्यगळ औषधिगळु, हालु, षड्रस, अमृतरस, उत्तम रसायन, भोजन, पानीयगळु, विविध भक्ष्यगळु, लेह, मत्तु इतर अमृतकल्पगळन्नु, रुचियागि अवळु नीडुत्तिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -294,6 +343,11 @@ And she yielded various fruits and corn, wild or grown in gardens and fields, an
 And the monarch wondered much, beholding that cow with six elevated limbs and the beautiful flanks and hips, and five limbs that were broad, and eyes prominent like those of the frog and beautiful in size, and high udders, and faultless make, and straight and uplifted ears, and handsome horns, and well-developed head and neck.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीपतियु बयसिद ऎल्लवुगळन्नु संपूर्णवागि पडॆदनु. सेनॆ मत्तु अमात्यर सहित नृपनु अत्यंत तृप्तिहॊंदिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सामात्यः सबलश्चैव तुतोष स भृशं तदा।  
@@ -322,6 +376,11 @@ And the monarch wondered much, beholding that cow with six elevated limbs and th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आरु अळतॆ उद्द, मूरु अळतॆ अगल, मत्तु ऐदु अळतॆ सुत्तळतॆयन्नु हॊंदिद्द, सुंदर कालु-तॊडॆगळ, कप्पॆयंथ कण्णुगळ, ऒळ्ळॆय नडुगॆय, तुंबिद मॊलॆगळ, सुंदर बालवुळ्ळ, शंखदंतह किविगळन्नु हॊंदिद्द, सुंदर कॊंबिन, उद्द मत्तु दप्पनागिरुव तलॆ मत्तु कुत्तिगॆयन्नु हॊंदिद्द आ मनोरमॆ हसुवन्नु विश्वामित्रनु विस्मितनागि नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +453,11 @@ And the monarch wondered much, beholding that cow with six elevated limbs and th
 Enjoy thou my kingdom (giving me thy cow).'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठन आ पयस्विनी नंदिनियन्नु अभिनंदिसि अतीव तृप्तनाद विश्वामित्रनु मुनियन्नुद्देशिसि हेळिदनु: “ब्रह्मन्! महामुनि! लॆक्कविल्लदष्टु गोवुगळु अथवा नन्न राज्यक्कॆ बदलागि ई नंदिनियन्नु ननगित्तु नन्न राज्यवन्नु आळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अब्रवीच्च भृशं तुष्टः स राजा तमृषिं तदा।  
@@ -431,6 +495,11 @@ Enjoy thou my kingdom (giving me thy cow).'
 "Hearing these words of Viswamitra, Vasishtha said, 'O sinless one, this cow hath been kept by me for the sake of the gods, guests, and the Pitris, as also for my sacrifices. I cannot give Nandini in exchange for even thy kingdom.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठनु हेळिदनु: “देवतॆ, अतिथि, मत्तु पितृगळिगॆ ऊटक्कॆ नीडलु मत्तु तुप्पक्कागि ई यशस्विनि नंदिनियु नन्नल्लिद्दाळॆ. अनघ! राज्यवन्नित्तरू इदन्नु निनगॆ कॊडलारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवतातिथिपित्रर्थं याज्यार्थं च पयस्विनी ॥ १७ ॥  
@@ -462,6 +531,11 @@ _वसिष्ठजीने कहा—_ अनघ! देवता, अत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विश्वामित्रनु हेळिदनु: “नानु क्षत्रिय मत्तु नीनु तपस्सु, अध्याय, साधनॆगळल्लिरुव विप्र. अत्मवन्नु गॆद्द प्रशांत ब्राह्मणरल्लि इंथह प्रतिभटनॆ ऎल्लिंद बरुत्तदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियोऽहं भवान् विप्रस्तपस्स्वाध्यायसाधनः ॥ १८ ॥
@@ -490,6 +564,11 @@ _विश्वामित्रजी बोले—_ मैं क्षत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ननगॆ बेकाद गोवन्नु अर्बुद गोवुगळिगू नीनु कॊडदे इद्दरॆ स्वधर्मवन्नु नानु बिडुवुदिल्ल. गोवन्नु नानु बलवंतवागि निन्निंद हिडिदॊय्युत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -532,6 +611,11 @@ Viswamitra replied, 'I am a Kshatriya, but thou art a Brahmana devoted to asceti
 "Vasishtha said, 'Thou art a Kshatriya endued with might of arms. Thou art a powerful monarch. O, do in haste what thou desirest; and stop not to consider its propriety.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठनु हेळिदनु: “राज! निन्नल्लि सेनॆयिदॆ मत्तु क्षत्रियन बाहुवीर्यविदॆ. तडमाडदे, एनन्नू विचारमाडदे निनगिष्टबंदंतॆ माडु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलस्थश्चासि राजा च बाहुवीर्यश्च क्षत्रियः ॥ २० ॥  
@@ -568,6 +652,11 @@ _वसिष्ठजीने कहा—_ तुम सेनाके स�
 <details><summary>Ganguli</summary>
 
 "The Gandharva continued, 'Thus addressed by Vasishtha, Viswamitra, O Partha, then forcibly seized Nandini, that cow (white) like the swan or the moon, and attempted to take her away, afflicting her with stripes and persecuting her otherwise.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंधर्वनु हेळिदनु: “पार्थ! ई मातुगळन्नु केळिद विश्वामित्रनु बलवंतवागि हंस अथव चंद्रनंतिरुव नंदिनियन्नु ऎळॆदुकॊंडु हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -611,6 +700,13 @@ _गन्धर्व कहता है—_ अर्जुन! वसिष�
 The innocent Nandini then began, O Partha, to low piteously, and approaching the illustrious Vasishtha stood before him with uplifted face.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+काश मत्तु दंडगळिंद हॊडॆत तिन्नुत्ता ऎळॆदुकॊंडु करॆदॊय्यल्पट्ट वसिष्ठन कल्याणि नंदिनियु कूगतॊडगिदळु.
+
+पार्थ! अवळु हिंदिरुगि बंदु भगवान् ऋषिय ऎदुरिगॆ निंतुकॊंडळु मत्तु ऎष्टे जोरागि हॊडॆदरू आश्रमदिंद हॊरहोगलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हम्भायमाना कल्याणी वसिष्ठस्याथ नन्दिनी।  
@@ -647,6 +743,11 @@ The innocent Nandini then began, O Partha, to low piteously, and approaching the
 <details><summary>Ganguli</summary>
 
 Though persecuted very cruelly, she refused to leave the Rishi's asylum.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठनु हेळिदनु: “भद्रे! नोविनिंद नरळुत्तिरुव निन्न कूगन्नु पुनः पुनः केळुत्तिद्देनॆ. नानोर्व क्षमावंत ब्राह्मणनादुदरिंद निन्नन्नु नन्निंद बलात्कारवागि तॆगॆदुकॊंडु होगुत्तिद्दारॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -691,6 +792,11 @@ _वसिष्ठजी बोले—_ भद्रे! तुम बार-
 "The Gandharva continued, 'Then, O bull in Bharata's race, Nandini, alarmed at the sight of Viswamitra's troops and terrified by Viswamitra himself, approached the Rishi still closer, and said, 'O illustrious one, why art thou so indifferent to my poor self afflicted with the stripes of the cruel troops of Viswamitra and crying so piteously as if I were masterless?' Hearing these words of the crying and persecuted Nandini, the great Rishi lost not his patience nor turned from his vow of forgiveness. He replied, 'The Kshatriya's might lies in physical strength, the Brahmana's in forgiveness. Because I cannot give up forgiveness, go thou, O Nandini, if thou choosest.' Nandini answered, 'Castest thou me away, O illustrious one, that thou sayest so? If thou dost not cast me off, I cannot, O Brahmana, be taken away by force.' Vasishtha said, 'O blessed one, I do not cast thee off!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वनु हेळिदनु: “भरतर्षभ! आ सैनिकर बल मत्तु विश्वामित्ररिंद भयोद्विग्नळाग आ नंदिनियु वसिष्ठन इन्नू हत्तिर बंदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा भयान्नन्दिनी तेषां बलानां भरतर्षभ।  
@@ -728,6 +834,11 @@ _गन्धर्व कहता है—_ भरतवंशशिरोम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गोवु हेळितु: “भगवन्! विश्वामित्रन बलदिंद घोरवागि पाषाण दंडगळिंद हॊडॆततिंदु अनाथळंतॆ कूगुत्तिरुव नन्नन्नु एकॆ उपेक्षिसुत्तिरुवॆ?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कशाग्रदण्डाभिहतां क्रोशन्तीं मामनाथवत् ।  
@@ -760,6 +871,11 @@ _गौने कहा—_ भगवन्! विश्वामित्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वनु हेळिदनु: “पार्थ! ई रीति गोवु आक्रमणक्कॊळगादाग आ महामुनि धृतव्रतनु यावुदे रीतिय आतंकवन्नागली कोपवन्नागली हॊंददे विचलितनागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नन्दिन्यामेवं क्रन्दन्त्यां धर्षितायां महामुनिः।  
@@ -790,6 +906,11 @@ _गन्धर्व कहता है—_ अर्जुन! नन्द�
 Stay if thou canst!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठनु हेळिदनु: “क्षत्रियरिगॆ तेजस्सु बल मत्तु ब्राह्मणरिगॆ क्षमॆये बल. क्षमॆये नन्नन्नु आवरिसिदॆ. आदुदरिंद निनगिष्टवादरॆ नीनु होगबहुदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियाणां बलं तेजो ब्राह्मणानां क्षमा बलम्।  
@@ -814,6 +935,11 @@ _वसिष्ठजी बोले—_ भद्रे! क्षत्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गोवु हेळितु: “भगवन्! नीनु ई रीति मातनाडुत्तिद्दीयल्ल! नन्नन्नु त्यजिसिबिट्टिद्दीया हेगॆ? ब्रह्मन्! नीनु नन्नन्नु तॊरॆदिल्लवॆंदादरॆ अवरु नन्नन्नु बलात्कारवागि कॊंडॊय्यलु शक्यरागुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -843,6 +969,11 @@ _नन्दिनीने कहा—_ भगवन्! क्या आप�
 <details><summary>Ganguli</summary>
 
 O, yonder is thy calf, tied with a stout cord, and even now being weakened by it!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठनु हेळिदनु: “नानु निन्नन्नु त्यजिसिल्ल कल्याणि! शक्यवादरॆ इल्लिये इरु. अवरु निन्न करुवन्नु गट्टियागि कट्टिहाकि बलात्कारवागि कॊंडॊय्युत्तिद्दारॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -882,6 +1013,11 @@ _वसिष्ठजी बोले—_ कल्याणि! मैं त�
 "The Gandharva continued, 'Then the cow of Vasishtha, hearing the word stay, raised her head and neck upward, and became terrible to behold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वनु हेळिदनु: “निल्लु! ऎंब वशिष्ठन मातन्नु केळिद आ यशस्विनियु तन्न तलॆ मत्तु कुत्तिगॆयन्नु मेलॆत्तलु अवळु घोररूपिणियागि कंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थीयतामिति तच्छ्रुत्वा वसिष्ठस्य पयस्विनी।  
@@ -914,6 +1050,11 @@ _गन्धर्व कहता है—_ अर्जुन! ‘यही�
 With eyes red with rage and lowing repeatedly, she then attacked Viswamitra's troops on all sides.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रोधदिंद अवळ कण्णुगळु कॆंपादवु. गुडुगिनंतॆ “अंभा!” ऎंदु कूगुत्ता अवळु विश्वामित्रन सेनॆयन्नु ऎल्लकडॆ ओडिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोधरक्तेक्षणा सा गौर्हम्भारवघनस्वना ।  
@@ -937,6 +1078,11 @@ With eyes red with rage and lowing repeatedly, she then attacked Viswamitra's tr
 <details><summary>Ganguli</summary>
 
 Afflicted with their stripes and running hither and thither with those red eyes of hers, her wrath increased. Blazing with rage, she soon became terrible to behold like unto the sun in his midday glory. And from her tail she began to rain showers of burning coals all around.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कट्टिगॆ दंडगळिंद पॆट्टुतिंदु ऒंदु कडॆयिंद इन्नॊंदु कडॆगॆ ओडुत्तिरुवाग अवळ कण्णुगळु क्रोधदिंद उरिदॆद्दवु मत्तु क्रोधवु हॆच्चागुत्तले होयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -964,6 +1110,11 @@ Afflicted with their stripes and running hither and thither with those red eyes 
 <details><summary>Ganguli</summary>
 
 And some moments after, from her tail she brought forth an army of Palhavas, and from her udders, an army of Dravidas and Sakas; and from her womb, an army of Yavanas, and from her dung, an army of Savaras; and from her urine, an army of Kanchis; and from her sides, an army of Savaras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मध्याह्नद आदित्यनंतॆ अवळ देहवु क्रोधदिंद उरिदॆद्दितु मत्तु अवळ बायि-बालगळिंद महा कॆंडगळ सुरिमळॆये हॊरहॊम्मितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1001,6 +1152,11 @@ And some moments after, from her tail she brought forth an army of Palhavas, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्रोधमूर्छितळाद अवळु हिंभागदिंद पह्लवरन्नु सृष्टिसिदळु, शबर-शकरन्नु सगणियिंद, मत्तु मूत्रदिंद यवनरन्नु सृष्टिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मूत्रतश्चासृजत् कांश्चिच्छबरांश्चैव पार्श्वतः ।  
@@ -1032,6 +1188,11 @@ And some moments after, from her tail she brought forth an army of Palhavas, and
 And from the froth of her mouth came out hosts of Paundras and Kiratas, Yavanas and Sinhalas, and the barbarous tribes of Khasas and Chivukas and Pulindas and Chinas and Hunas with Keralas, and numerous other Mlechchhas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हालिन नॊरॆयिंद पुंड्र, किरात, द्रमिड, सिंहल, बर्बर, दरद, मत्तु म्लेच्छरन्नु सृष्टिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिबुकांश्च पुलिन्दांश्च चीनान् हूणान् सकेरलान्।  
@@ -1057,6 +1218,11 @@ And from the froth of her mouth came out hosts of Paundras and Kiratas, Yavanas 
 <details><summary>Ganguli</summary>
 
 And that vast army of Mlechchhas in various uniforms, and armed with various weapons, as soon as it sprang into life, deploying in the very sight of Viswamitra, attacked that monarch's soldiers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति अवळु सृष्टिसिद म्लेच्छर नाना गुंपिन महा सेनॆयु नाना रीतिय कवचगळन्नु मत्तु नानारीतिय आयुधगळन्नु धरिसिदवरागि, विश्वामित्रनु नोडुत्तिद्दंतॆये अवन सेनॆयन्नु चदुरिसि ओडिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1086,6 +1252,11 @@ And that vast army of Mlechchhas in various uniforms, and armed with various wea
 And so numerous was that Mlechchha host that each particular soldier of Viswamitra was attacked by a band of six or seven of their enemies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रतियॊब्ब योधनू इन्नू ऐदु योधरिंद सुत्तुवरॆयल्पट्टिद्दनु. विश्वामित्रनु नोडुत्तिद्दंतॆये अवन बलवु ऎल्ला कडॆयिंदलू महा अस्त्रवर्षगळिगॆ सिलुकि ऎल्लकडॆयिंदलू नाशहॊंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्रवर्षेण महता वध्यमानं बलं तदा।  
@@ -1111,6 +1282,11 @@ And so numerous was that Mlechchha host that each particular soldier of Viswamit
 Assailed with a mighty shower of weapons, Viswamitra's troops broke and fled, panic-stricken, in all directions, before his very eyes. But, O bull in Bharata's race, the troops of Vasishtha, though excited with wrath, took not the life of any of Viswamitra's troops.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आदरू विश्वामित्रन यारॊब्ब सैनिकनू वसिष्ठन संकृद्ध सैनिकरिंद प्राणवन्नु कळॆदुकॊळ्ळलिल्ल
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च प्राणैर्वियुज्यन्ते केचित् तत्रास्य सैनिकाः।  
@@ -1131,6 +1307,11 @@ Assailed with a mighty shower of weapons, Viswamitra's troops broke and fled, pa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भयोद्विग्नवागि कूगुत्तिद्दरू याव त्रातारनन्नू काणद विश्वामित्रन सैन्यवु मूरु योजनॆगळवरॆगॆ ओडिहोयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1271,6 +1452,11 @@ _गन्धर्व कहता है—_ राजन्! विश्व�
 Viswamitra, beholding this wonderful feat that resulted from Brahmana prowess, became disgusted with Kshatriya prowess and said, 'O, fie on Kshatriya prowess! Brahmana prowess is true prowess! In judging of strength and weakness, I see that asceticism is true strength.' Saying this, the monarch, abandoning his large domains and regal splendour and turning his back upon all pleasures, set his mind on asceticism. Crowned with success in asceticism and filling the three worlds with the heat of his ascetic penances, he afflicted all creatures and finally became a Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मतेजस्सिनिंद हुट्टिद आ महदाश्चर्यवन्नु कंड विश्वामित्रनु तन्न क्षात्रभावदिंद निर्विण्णनागि ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्‌वा तन्महदाश्चर्यं ब्रह्मतेजोभवे तदा ॥ ४४ ॥  
@@ -1309,6 +1495,15 @@ Viswamitra, beholding this wonderful feat that resulted from Brahmana prowess, b
 The son of Kusika at last drank Soma with Indra himself (in Heaven).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“क्षत्रियबलवॆंदॆनिसिकॊंड बलक्कॆ धिक्कार! ब्रह्मतेजोबलवे बलवु. बलाबलवन्नु नोडिदरॆ तपस्सिन बलवे परम बलवॆंदु निश्चितवागुत्तदॆ.”
+
+अवनु तन्न श्रीमंत राज्य मत्तु बॆळगुत्तिरुव नृपश्रीयन्नु तिरस्करिसि ऎल्ल भोगगळन्नु हिंदक्कॆ तळ्ळि तपस्सिनल्लिये तन्न मनस्सन्नु तॊडगिसिदनु.
+
+अवनु तपस्सिनल्लि सिद्धियन्नु पडॆदु तन्न तेजस्सिनिंद लोकगळन्नॆल्ला तुंबिसि तन्न ओजस्सिन दीपदिंद ऎल्लवन्नु बॆळगिसि ब्राह्मणत्ववन्नु पडॆदनु. इंद्रन सहित कौशिकनु सोमवन्नु सेविसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलाबलं विनिश्चित्य तप एव परं बलम्।  
@@ -1322,6 +1517,11 @@ The son of Kusika at last drank Soma with Indra himself (in Heaven).'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार बलाबलका विचार करके उन्होंने तपस्याको ही सर्वोत्तम बल निश्चत किया और अपने समृद्धिशाली राज्य तथा देदीप्यमान राज्यलक्ष्मीको छोड़कर, भोगोंको पीछे करके तपस्यामें ही मन लगाया। इस तपस्यासे सिद्धिको प्राप्त हो उद्दीप्त तेजवाले विश्वामित्रजीने अपने प्रभावसे सम्पूर्ण लोकोंको स्तब्ध एवं संतप्त कर दिया और (अन्ततोगत्वा) ब्राह्मणत्व प्राप्त कर लिया; फिर वे इन्द्रके साथ सोमपान करने लगे॥४६—४८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि चैत्रपर्वदल्लि विश्वामित्रपराभवदल्लि नूराअरवत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

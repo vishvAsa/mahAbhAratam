@@ -14,6 +14,11 @@ title_full = "187 वैवस्वत मनुका चरित्र त�
 
 वैवस्वत मनुका चरित्र तथा मत्स्यावतारकी कथा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मार्कंडेयनु वैवस्वत मनुविन चरित्रॆयन्नु प्रारंभिसुवुदु (1-2). मनुवु तपस्सन्नाचरिसुत्तिरलु मीनॊंदु अवन रक्षणॆयन्नु केळिद्दुदु (3-9). अदन्नु दॊड्डदागुववरॆगॆ आरैकॆमाडि, अतिदॊड्डदादरिंद अदन्नु सागरक्कॆ बिडुवुदु (10-23). आ मीनु मनुविगॆ बरलिरुव प्रळयद कुरितु हेळिदुदु (24-32). मीनु हेळिदंतॆ मनुवु ऒंदु दॊड्ड नावॆयन्नु निर्मिसि ऎल्ल बीजगळन्नू ऒट्टुगूडिसि सागरवन्नु प्रवेशिसिदुदु, प्रलय वर्णनॆ (33-47). मीनिन आदेशदंतॆ मनुवु पुनः सृष्टिसिदुदु (48-54).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "187 वैवस्वत मनुका चरित्र त�
 Then Yudhishthira, the son of Pandu, said to the Brahmana, Markandeya, 'Do thou now narrate the history of Vaivaswata Manu?
 
 "Markandeya replied, 'O king, O foremost of men, there was a powerful and great Rishi of the name of Manu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर आ पांडवनु पुनः मार्कंडेयनिगॆ हेळिदनु: “ननगॆ वैवस्वत मनुविन चरित्रॆयन्नु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 He was the son of Vivaswan and was equal unto Brahma in glory.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “राजन्! विवस्वतनिगॆ प्रतापि, परम ऋषि, नरशार्दूल, प्रजापतिय समद्युति मगनिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विवस्वतः सुतो राजन् महर्षिः सुप्रतापवान्।  
@@ -99,6 +114,11 @@ _मार्कण्डेयजी बोले—_ नरश्रेष्�
 <details><summary>Ganguli</summary>
 
 And he far excelled his father and grandfather in strength, in power, in fortune, as also in religious austerities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ओजस्सिनल्लि, तेजस्सिनलि, संपत्तिनल्लि, मत्तु विशेषवागि तपस्सिनल्लि आ मनुवु तन्न तंदॆयन्नू पितामहनन्नू मीरिसिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -131,6 +151,13 @@ And he far excelled his father and grandfather in strength, in power, in fortune
 <details><summary>Ganguli</summary>
 
 And standing on one leg and with uplifted hand, that lord of men did severe penance in the jujube forest called Visala. And there with head downwards and with steadfast eyes he practised the rigid and severe penance for ten thousand years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ नराधिपनु विशाल बदरियल्लि बाहुगळन्नु मेलक्कॆत्ति, ऒंदे कालिन मेलॆ निंतु तीव्रवाद महातपस्सन्नु माडिदनु.
+
+तलॆयन्नु कॆळमाडि कण्णुरॆप्पॆगळन्नु बडियदे अवनु हत्तुसाविर वर्षगळ पर्यंत घोर तपस्सन्नु कैगॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -173,6 +200,11 @@ And standing on one leg and with uplifted hand, that lord of men did severe pena
 And one day, whilst he was practising austerities there with wet clothes on and matted hair on head, a fish approaching the banks of the Chirini, addressed him thus, 'Worshipful sir, I am a helpless little fish, I am afraid of the large ones; therefore, do thou, O great devotee, think it worth thy while to protect me from them; especially as this fixed custom is well established amongst us that the strong fish always preys upon the weak ones.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ अवनु हीगॆ ऒद्दॆयागिद्द चीरवन्नुट्टु जटाधारियागि तपस्सिनल्लि निरतनागिरलु ऒंदु मीनु विरिणीतीरक्कॆ बंदु ई मातुगळन्नाडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं कदाचित् तपस्यन्तमार्द्रचीरजटाधरम् ।  
@@ -203,6 +235,11 @@ And one day, whilst he was practising austerities there with wet clothes on and 
 Therefore do thou think it fit to save me from being drowned in this sea of terrors!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! नानॊंदु चिक्क मीनु. नानु दॊड्ड मीनुगळिंद भयपट्टिद्देनॆ. सुव्रत! आदुदरिंद नीनु नन्नन्नु रक्षिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् क्षुद्रमत्स्योऽस्मि बलवद्भ्यो भयं मम।  
@@ -222,6 +259,11 @@ Therefore do thou think it fit to save me from being drowned in this sea of terr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सनातनवागि विहितवागिरुव नडतॆयंतॆ विशेषवागि बलवंत मीनुगळु दुर्बल मीनुगळन्नु तिन्नुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +288,11 @@ Therefore do thou think it fit to save me from being drowned in this sea of terr
 <details><summary>Ganguli</summary>
 
 I shall requite thee for thy good offices.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई विशेषवागि अलॆयंतॆ हॊडॆयुत्तिरुव ई महा भयदिंद नन्नन्नु उद्धरिसबेकु. हागॆ माडिदरॆ नानु निनगॆ प्रतीकारवन्नु माडुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -281,6 +328,13 @@ I shall requite thee for thy good offices.'
 On hearing these words from the fish, Vaivaswata Manu was overpowered with pity and he took out the fish from the water with his own hands. And the fish which had a body glistening like the rays of the moon when taken out of the water was put back in an earthen water-vessel. And thus reared that fish O king, grew up in size and Manu tended it carefully like a child.
 
 And after a long while, it became so large in size, that there was no room for it in that vessel. And then seeing Manu (one day), it again addressed these words to him, 'Worshipful sir, do thou appoint some better habitation for me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ मीनिन मातुगळन्नु केळिद वैवस्वत मनुवु कृपॆयिंद तुंबि, आ मीनन्नु तन्न अंगैगळल्लि ऎत्तिकॊंडनु.
+
+वैवस्वत मनुवु चंद्रन किरणगळंतॆ हॊळॆयुत्तिद्द आ मीनन्नु नीरिनिंद ऎत्ति नीरिन भरणियल्लि इरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -325,6 +379,13 @@ And after a long while, it became so large in size, that there was no room for i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अल्लि परम सत्कृतवाद आ मीनु बॆळॆयितु. मनुवु अदन्नु पुत्रनॆंदे तिळिदु विशेषवागि आरैकॆमाडिदनु.
+
+बहळ समयद नंतर आ मीनु तुंबा दॊड्डदागि आ नीरिन भरणियु अदक्कॆ साकागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तत्र ववृधे राजन् मत्स्यः परमसत्कृतः।  
@@ -357,6 +418,11 @@ And after a long while, it became so large in size, that there was no room for i
 And then the adorable Manu, the conqueror of hostile cities, took it out of that vessel and carried it to a large tank and placed it there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग मनुवन्नु नोडि मत्स्यवु पुनः हीगॆ मातनाडितु: “भगवन्! दयविट्टु नन्नन्नु बेरॆ कडॆ कॊंडॊय्दिडु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ मत्स्यो मनुं दृष्ट्वा पुनरेवाभ्यभाषत।  
@@ -376,6 +442,11 @@ And then the adorable Manu, the conqueror of hostile cities, took it out of that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परपुरंजय! भगवान् मुनि मनुवु आग आ मीनन्नु भरणियिंद तॆगॆदु दॊड्ड सरोवरवॊंदक्कॆ तंदु अल्लि अदन्नु ऎसॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +471,11 @@ And then the adorable Manu, the conqueror of hostile cities, took it out of that
 <details><summary>Ganguli</summary>
 
 And there again the fish grew for many a long year.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ मीनु बहळ वर्षगळ वरॆगॆ बॆळॆयतॊडगितु. आ सरोवरवु ऎरडु योजन अगलवू ऒंदु योजन विस्तीर्णवागियू इद्दितु. राजीवलोचन! विशांपते! अदरल्लियू कूड मत्स्यवु हिडियदिद्दाग मत्तु चलिसलिक्कागदिद्दाग अदु मनुविगॆ हेळितु: “भगवन्! साधो! प्रभो! दयविट्टु नन्नन्नु समुद्रमहिषी गंगॆगॆ तॆगॆदुकॊंडु होगु. तात! नीनु ऒप्पिकॊंडरॆ नानु अल्लि वासिसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -506,6 +582,11 @@ And beholding Manu it said again, 'O pious and adorable father, take me to the G
 O sinless one, as I have grown to this great bulk by thy favour I shall do thy bidding cheerfully.' Thus asked the upright and continent and worshipful Manu took the fish to the river Ganga and he put it into the river with his own hands. And there, O conqueror of thy enemies, the fish again grew for some little time and then beholding Manu, it said again, 'O lord, I am unable to move about in the Ganga on account of my great body; therefore, worshipful sir, do thou please take me quickly to the sea!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदर मातिनंतॆ भगवान् मनुवु आ मीनन्नु गंगानदिगॆ तॆगॆदुकॊंडु होगि अल्लि अदन्नु ताने ऎसॆदनु. अरिंदम! अल्लि मत्स्यवु कॆलवु काल बॆळॆयितु. आग पुनः मनुवन्नु नोडि मत्स्यवु मातनाडितु. “भगवन्! प्रभो! दॊड्डदागि बॆळिदिरुव नानु गंगॆयल्लियू चलिसलु अशक्तनागिद्देनॆ. तक्षणवे समुद्रक्कॆ करॆदॊय्दु ननगॆ कृपॆ तोरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो मनुर्मत्स्यमनयद् भगवान् वशी।  
@@ -540,6 +621,11 @@ O sinless one, as I have grown to this great bulk by thy favour I shall do thy b
 O son of Pritha, Manu then taking it out of the Ganga, carried it to the sea and consigned it there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! मनुवु मत्स्यवन्नु गंगॆय नीरिनिंद मेलॆत्ति समुद्रक्कॆ तंदु अल्लि ताने अदन्नु विसर्जिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तत्र ववृधे मत्स्यः किंचित्कालमरिंदम।  
@@ -569,6 +655,11 @@ O son of Pritha, Manu then taking it out of the Ganga, carried it to the sea and
 And despite its great bulk, Manu transported it easily and its touch and smell were also pleasant to him.
 
 And when it was thrown into the sea by Manu, it said these words to him with a smile, 'O adorable being, thou hast protected me with special care; do thou now listen to me as to what thou shouldst do in the fulness of time!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तुंबा दॊड्डदागिद्दरू आ मत्स्यवु मनुविन मनस्सिगॆ ऎत्तिकॊळ्ळलु तुंबा सुलभवागित्तु मत्तु मुट्टलु- मूसलु सुखकरवागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -606,6 +697,11 @@ And when it was thrown into the sea by Manu, it said these words to him with a s
 O fortunate and worshipful sir, the dissolution of all this mobile and immobile world is nigh at hand. The time for the purging of this world is now ripe. Therefore do I now explain what is good for thee! The mobile and immobile divisions of the creation, those that have the power of locomotion, and those that have it not, of all these the terrible doom hath now approached. Thou shall build a strong massive ark and have it furnished with a long rope.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समुद्रदल्लि बिडल्पट्ट आ मत्स्यवु मनुविगॆ मुगुळ्नगुत्ता ई मातुगळन्नाडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा समुद्रे प्रक्षिप्तः स मत्स्यो मनुना तदा।  
@@ -629,6 +725,11 @@ O fortunate and worshipful sir, the dissolution of all this mobile and immobile 
 <details><summary>Ganguli</summary>
 
 On that must thou ascend, O great Muni, with the seven Rishis and take with thee all the different seeds which were enumerated by regenerate Brahmanas in days of yore, and separately and carefully must thou preserve them therein. And whilst there, O beloved of the Munis, thou shall wait for me, and I shall appear to thee like a horned animal, and thus, O ascetic, shall thou recognise me!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! नीनु ननगॆ ऎल्लरीतिय रक्षणॆयन्नू नीडिद्दीयॆ. ईग कालप्राप्तवादाग  नीनु एनु माडबेकॆंदु नन्निंद केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -662,6 +763,11 @@ On that must thou ascend, O great Muni, with the seven Rishis and take with thee
 And I shall now depart, and thou shall act according to my instructions, for, without my assistance, thou canst not save thyself from that fearful flood.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवन्! महाभाग! स्वल्पवे समयदल्लि ई भूमियल्लिरुव स्थावर जंगमगळॆल्लवू प्रलयदल्लि होगुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अचिराद् भगवन् भौममिदं स्थावरजङ्गमम्।  
@@ -681,6 +787,11 @@ And I shall now depart, and thou shall act according to my instructions, for, wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोकगळन्नु तॊळॆयुव कालवु बंदॊदगिदॆ. आदुदरिंद निनगॆ हितवादुदन्नु इंदु तिळिसिकॊडुत्तिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -717,6 +828,11 @@ And I shall now depart, and thou shall act according to my instructions, for, wi
 Then Manu said unto the fish, 'I do not doubt all that thou hast said, O great one!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चलिसुव मत्तु चलिसदिरुव, हंदाडुव मत्तु हंदाडदिरुव ऎल्लरिगू परमदारुण कालवु बंदॊदगिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रसानां स्थावराणां च यच्चेङ्गं यच्च नेङ्गति।  
@@ -746,6 +862,11 @@ Then Manu said unto the fish, 'I do not doubt all that thou hast said, O great o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महामुने! नीनु ऒंदु दृढ नौकॆयन्नु माडबेकु. अदक्कॊंदु हग्गवन्नु कट्टिरबेकु. सप्तऋषिगळॊडनॆ अदन्नु एरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -782,6 +903,11 @@ Then Manu said unto the fish, 'I do not doubt all that thou hast said, O great o
 Even so shall I act!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुनिजनप्रिय! नानु हिंदॆ हेळिद ऎल्लवुगळ बीजगळन्नु आ नावॆयल्लिट्टु ननगॆ कायबेकु. तापस! नानु बंदिदुदन्नु नन्न कोडुगळिंद गुरुतिसबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बीजानि चैव सर्वाणि यथोक्तानि द्विजैः पुरा।  
@@ -814,6 +940,11 @@ Even so shall I act!'
 And giving instructions to each other, they both went away.
 
 And Manu then, O great and powerful king and conqueror of thy enemies, procured all the different seeds as directed by the fish, and set sail in an excellent vessel on the surging sea.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नीनु कार्यनिर्वहिसबेकु. नानु होगुत्तेनॆ. विभो! नन्न ई मातुगळन्नु अतियागि शंकिसबेड!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -858,6 +989,11 @@ And Manu then, O great and powerful king and conqueror of thy enemies, procured 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नानु हागॆये माडुत्तेनॆ” ऎंदु मत्स्यक्कॆ उत्तरिसिदनु. परस्पररिंद बीळ्कॊंडु तमगॆनिसिद्दल्लिगॆ होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाभिशङ्क्यमिदं चापि वचनं मे त्वया विभो।  
@@ -883,6 +1019,11 @@ And Manu then, O great and powerful king and conqueror of thy enemies, procured 
 <details><summary>Ganguli</summary>
 
 And then, O lord of the earth, he bethought himself of that fish.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! वीर! अनंतर महाराज मनुवु मत्स्यवु हेळिदंतॆ ऎल्ल बीजगळन्नू ऒट्टुगूडिसि, सुंदर नावॆयल्लि इट्टु उक्कुत्तिद्द सागरदल्लि तेलिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -924,6 +1065,13 @@ And then, O lord of the earth, he bethought himself of that fish.
 And the fish too, O conqueror of thy enemies and foremost scion of Bharata's race, knowing his mind, appeared there with horns on his head. And then, O tiger among men, beholding in the ocean that horned fish emerging like a rock in the form of which he had been before appraised, he lowered the ropy noose on its head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! मनुवु मत्स्यद कुरितु चिंतिसिदनु. परपुरंजय! भरतसत्तम! अवनु चिंतिसुत्तिद्दानॆ ऎंदु तिळिदु कोडन्नुळ्ळ मत्स्यवु अल्लि बंदितु.
+
+हेळिदंतॆ कोडन्नु हॊंदि रूपदल्लि पर्वतदंतिरुव अदन्नु इंद्र मनुवु समुद्रदल्लि नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिन्तयामास च मनुस्तं मत्स्यं पृथिवीपते।  
@@ -959,6 +1107,19 @@ And the fish too, O conqueror of thy enemies and foremost scion of Bharata's rac
 And fastened by the noose, the fish, O king and conqueror of hostile cities, towed the ark with great force through the salt waters. And it conveyed them in that vessel on the roaring and billow beaten sea. And, O conqueror of thy enemies and hostile cities, tossed by the tempest on the great ocean, the vessel reeled about like a drunken harlot. And neither land nor the four cardinal points of the compass, could be distinguished.
 
 And there was water everywhere and the waters covered the heaven and the firmament also.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हग्गक्कॆ गंटु माडि अदन्नु मत्स्यद तलॆय मेलिद्द कोडिगॆ सिलुकिसिदनु.
+
+परपुरंजय! गंटिगॆ सिलुकिद आ मत्स्यवु आ नावॆयन्नु बहुवेगदिंद समुद्रदल्लि ऎळॆदुकॊंडु होयितु.
+
+मनुजेश्वर! अदु अलॆगळॊंदिगॆ नर्तिसुत्तिद्द, नीरिनिंद भोर्गरॆयुत्तिद्द समुद्रवन्नु नावॆयॊंदिगॆ दाटितु.
+
+परपुरंजय! महागाळिय हॊडॆतक्कॆ सिलुकिद आ नावॆयु अमलिनल्लिद्द चपल स्त्रीयंतॆ ओलाडुत्तित्तु.
+
+नरपुंगव! नोडलु ऒंदु चूरु भूमियू इरलिल्ल, आकाशद बिंदुवू इरलिल्ल. आकाश मत्तु दिगंत ऎल्लवू नीरिनिंद तुंबित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1014,6 +1175,19 @@ And there was water everywhere and the waters covered the heaven and the firmame
 And, O bull of Bharata's race, when the world was thus flooded, none but Manu, the seven Rishis and the fish could be seen. And, O king, the fish diligently dragged the boat through the flood for many a long year and then, O descendant of Kuru and ornament of Bharata's race, it towed the vessel towards the highest peak of the Himavat. And, O Bharata, the fish then told those on the vessel to tie it to the peak of the Himavat. And hearing the words of the fish they immediately tied the boat on that peak of the mountain and, O son of Kunti and ornament of Bharata's race, know that that high peak of the Himavat is still called by the name of Naubandhana (the harbour). Then the fish addressing the associated Rishis told them these words, 'I am Brahma, the Lord of all creatures; there is none greater than myself. Assuming the shape of a fish, I have saved you from this cataclysm.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! ई रीति लोकवु संकुलक्कॆ सिलुकिदाग केवल सपर्षिगळु, मनु मत्तु मत्स्यरन्नु काणबहुदागित्तु.
+
+राजन्! ई रीति बहळ वर्षगळ पर्यंत आ मत्स्यवु नावॆयन्नु निरायासवागि आ नीरिन मेलॆ ऎळॆयितु.
+
+पुरुषर्षभ! कुरुनंदन! अनंतर मत्स्यवु नावॆयन्नु हिमालयद परम शिखरक्कॆ ऎळॆदॊय्यितु.
+
+आग तॆळुवागि मुगुळ्नगुत्ता मत्स्यवु ऋषिगळिगॆ हेळितु: “तडमाडदे नौकॆयन्नु ई हिमालयद शिखरक्कॆ कट्टि.”
+
+भरतर्षभ! मत्स्यन मातुगळन्नु केळि अवरु बेगनॆ नौकॆयन्नु हिमालयद शिखरक्कॆ कट्टिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वमाम्भसमेवासीत् खं द्यौश्च नरपुङ्गव।  
@@ -1065,6 +1239,11 @@ And, O bull of Bharata's race, when the world was thus flooded, none but Manu, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! भरतर्षभ! ईगलू कूड हिमालयद आ परम शृंगवु नौबंधन ऎंब हॆसरिनिंद ख्यातियागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ख्यातमद्यापि कौन्तेय तद् विद्धि भरतर्षभ।  
@@ -1090,6 +1269,13 @@ And, O bull of Bharata's race, when the world was thus flooded, none but Manu, t
 <details><summary>Ganguli</summary>
 
 Manu will create (again) all beings--gods, Asuras and men, all those divisions of creation which have the power of locomotion and which have it not. By practicing severe austerities he will acquire this power, and with my blessing, illusion will have no power over him.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग रॆप्पॆबडियद आ मत्स्यवु सेरिद्द ऋषिगळिगॆ हेळितु: “नानु प्रजापति ब्रह्म. ननगिंत अधिकवादुदु इन्नॊंदिल्ल. मत्स्यरूपदिंद निम्मन्नु ई भयदिंद मोक्षगॊळिसिद्देनॆ.
+
+ईग मनुवु ऎल्ल प्रजॆगळन्नू – देवासुरमानवरन्नु, ऎल्ल लोकगळन्नू, चलिसुव मत्तु जलिसदिरुववुगळन्नु – सृष्टिसुववनिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1124,6 +1310,11 @@ Manu will create (again) all beings--gods, Asuras and men, all those divisions o
 "So saying the fish vanished instantly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अति तीव्र तपस्सिनिंद अवनिगॆ मुंदागुवुदॆल्लवू तोरिसिकॊळ्ळुत्तदॆ. नन्न प्रसाददिंद प्रजॆगळ सृष्टियल्लि यावुदे तप्पु नडॆयुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसा चापि तीव्रेण प्रतिभास्य भविष्यति।  
@@ -1149,6 +1340,11 @@ Manu will create (again) all beings--gods, Asuras and men, all those divisions o
 <details><summary>Ganguli</summary>
 
 And Vaivaswata Manu himself became desirous of creating the world. In this work of creation illusion overtook him and he, therefore, practised great asceticism.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई मातुगळन्नाडि क्षणार्धदल्लि मत्स्यवु काणिसदे होयितु. मनु वैवस्वतनु स्वयं प्रजॆगळन्नु सृष्टिसलु बयसिदनु. प्रजॆगळन्नु सृष्टिसुवुदु हेगॆंदु तिळियदे महत्तर तपस्सन्नु तपिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1178,6 +1374,13 @@ And Vaivaswata Manu himself became desirous of creating the world. In this work 
 And endowed with ascetic merit, Manu, O ornament of Bharata's race, again set about his work of creating all beings in proper and exact order.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आ महातपस्सिनिंद युक्तनाद मनुवु ताने सर्व प्रजॆगळन्नु सृष्टिसलु तॊडगिदनु.
+
+हीगॆ नानु मत्स्यक ऎंब पुराणवन्नु विवरिसिद्देनॆ. सर्वपापगळन्नू हरणगॊळिसुव ई आख्यानवन्नु नानु हेळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वाः प्रजा मनुः साक्षाद् यथावद् भरतर्षभ।  
@@ -1204,6 +1407,11 @@ And endowed with ascetic merit, Manu, O ornament of Bharata's race, again set ab
 This story which I have narrated to thee and the hearing of which destroyeth all sin, is celebrated as the Legend of the Fish. And the man who listeneth every day to this primeval history of Manu, attaineth happiness and all other objects of desire and goeth to heaven."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुविन ई चरित्रॆयन्नु प्रारंभदिंद यारु नित्यवू केळुत्तारो आ नररु सुखिगळू, सर्वार्थ सिद्धरू आगि स्वर्गलोकवन्नु पडॆयुत्तारॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आख्यानमिदमाख्यातं सर्वपापहरं मया ।  
@@ -1214,6 +1422,11 @@ This story which I have narrated to thee and the hearing of which destroyeth all
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मेरे द्वारा वर्णित यह उपाख्यान सब पापोंको नष्ट करनेवाला है। जो मनुष्य प्रतिदिन प्रारम्भसे ही मनुके इस चरित्रको सुनता है, वह सुखी हो सम्पूर्ण मनोरथोंको पा लेता और सब लोकोंमें जा सकता है॥५८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि मार्कंडेयसमस्यापर्वदल्लि मत्स्योपाख्यानदल्लि नूराऎंभत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

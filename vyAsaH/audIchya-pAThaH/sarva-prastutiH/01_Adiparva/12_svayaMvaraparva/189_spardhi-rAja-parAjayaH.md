@@ -26,6 +26,11 @@ title_full = "189 अर्जुन और भीमसेनके द्व�
 
 अर्जुन और भीमसेनके द्वारा कर्ण तथा शल्यकी पराजय और द्रौपदीसहित भीम-अर्जुनका अपने डेरेपर जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननु कर्णनन्नू भीमसेननु शल्यनन्नू ऎदुरिसि होराडिदुदु (1-14). कर्ण-अर्जुनर संवाद (15-21). कर्ण-शल्यरु हिंजरिदाग, कृष्णनु क्षत्रियरन्नु तडॆहिडिदुदु (22-31). भीमार्जुनरु द्रौपदियॊडनॆ मनॆगॆ तॆरळिदुदु (32-40).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -46,6 +51,11 @@ title_full = "189 अर्जुन और भीमसेनके द्व�
 (Swayamvara Parva continued)
 
 "Vaisampayana said, 'Then those bulls among Brahmanas shaking their deer-skins and water-pots made of cocoanut-shells exclaimed, 'Fear not, we will fight the foe!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आ ईर्वरु द्विजर्षभरु तम्म जिन-करकगळन्नु बिसुटु “भयपडुवुदु बेड! नावु ई शत्रुगळन्नु ऎदुरिसुत्तेवॆ!” ऎंदु द्रुपदनिगॆ हेळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -89,6 +99,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Arjuna smilingly addressing those Brahmanas exclaiming thus, said, 'Stand ye aside as spectators (of the fray) Showering hundreds of arrows furnished with straight points even I shall check, like snakes with mantras, all those angry monarchs.' Having said this, the mighty Arjuna taking up the bow he had obtained as dower accompanied by his brother Bhima stood immovable as a mountain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु नसुनगुत्ता “नीवु पक्कदल्लि निंतु नोडि!” ऎंदु ब्राह्मणरिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानेवं वदतो विप्रानर्जुनः प्रहसन्निव।  
@@ -115,6 +130,11 @@ Arjuna smilingly addressing those Brahmanas exclaiming thus, said, 'Stand ye asi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“मंत्रोच्छारणॆयिंद विषसर्पगळन्नु तडॆगट्टुवंतॆ नानु ई नूरारु नेर मॊनचाद बाणगळन्नु सुरिसि ई कुपित क्षत्रियरन्नु तडॆयुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमेनानजिह्माग्रैः शतशो विकिरञ्छरैः ।  
@@ -134,6 +154,11 @@ Arjuna smilingly addressing those Brahmanas exclaiming thus, said, 'Stand ye asi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆन्नुत्ता आ महारथियु अल्ले बिद्दिद्द धनुस्सन्नु ऎत्ति हिडिदु अचल पर्वतदंतॆ भ्राता भीमन हत्तिर भिरुसागि निंतुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -170,6 +195,11 @@ Arjuna smilingly addressing those Brahmanas exclaiming thus, said, 'Stand ye asi
 And beholding those Kshatriyas who were ever furious in battle with Karna ahead, the heroic brothers rushed fearlessly at them like two elephants rushing against a hostile elephant. Then those monarchs eager for the fight fiercely exclaimed, 'The slaughter in battle of one desiring to fight is permitted.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर इब्बरू कुपितरागि कर्णन नायकत्वदल्लि दंगॆयॆद्द क्षत्रियर मेलॆ तम्म प्रतिकामिगळ मेलॆ ऎरगुव ऎरडु आनॆगळंतॆ ऎरगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कर्णमुखान्‌ दृष्ट्वा क्षत्रियान् युद्धदुर्मदान्।  
@@ -193,6 +223,11 @@ And beholding those Kshatriyas who were ever furious in battle with Karna ahead,
 <details><summary>Ganguli</summary>
 
 And saying this, the monarchs suddenly rushed against the Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कटुकरंतिद्द राजरु रोषदिंद “युद्धदल्लि होराडलु बयसुत्तिद्द ब्राह्मणनन्नू कॊल्लबहुदु” ऎंदु अंदुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -240,6 +275,11 @@ And saying this, the monarchs suddenly rushed against the Brahmanas.
 And Karna endued with great energy rushed against Jishnu for fight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु आनॆयु इन्नॊंदु प्रतिस्पर्दि आनॆय मेलॆरगुवंतॆ वैकर्तन कर्णनु युद्धद उत्सुकतॆयिंद अर्जुनन मेलॆ धाळि माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युद्धार्थी वासिताहेतोर्गजः प्रतिगजं यथा।  
@@ -270,6 +310,11 @@ And Karna endued with great energy rushed against Jishnu for fight.
 And Salya the mighty king of Madra rushed against Bhima like an elephant rushing against another for the sake of a she-elephant in heat; while Duryodhana and others engaged with the Brahmanas, skirmished with them lightly and carelessly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मद्राधीश्वर महाबलि शल्यनु भीमसेननन्नु ऎदुरिसिदनु. दुर्योधन मत्तितररु ब्राह्मणर मेलॆ मृदुवागि हॆच्चु कष्टगळन्नु तॆगॆदुकॊळ्ळदॆ धाळि माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनादयः सर्वे ब्राह्मणैः सह संगताः।  
@@ -293,6 +338,11 @@ And Salya the mighty king of Madra rushed against Bhima like an elephant rushing
 <details><summary>Ganguli</summary>
 
 Then the illustrious Arjuna beholding Karna, the son of Vikartana (Surya), advancing towards him, drew his tough bow and pieced him with his sharp arrows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैकर्तन कर्णनु तन्न मेलॆ बीसि बरुत्तिद्दंतॆ धीमंत अर्जुननु तन्न बलवाद धनस्सन्नु ऎळॆदु अवन मेलॆ मूरु बाणगळन्नु बिट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -320,6 +370,11 @@ Then the illustrious Arjuna beholding Karna, the son of Vikartana (Surya), advan
 And the impetus of those whetted arrows furnished with fierce energy made Radheya (Karna) faint.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेगवागि बंद मॊनचाद आ बाणगळु राधेयनन्नु तत्तरिसिदवु. अवनु जाग्रतॆयिंद मुंदुवरॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां शराणां वेगेन शितानां तिग्मतेजसाम्।  
@@ -339,6 +394,11 @@ And the impetus of those whetted arrows furnished with fierce energy made Radhey
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इब्बर चलनॆय वेगदिंदागि ऒब्बरिगॊब्बरु सरियागि काणुत्तिरलिल्ल मत्तु श्रेष्ठराद आ इब्बरू विजयोद्धरु परस्पररन्नु सोलिसलु भीषण युद्धदल्लि तॊडगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -364,6 +424,11 @@ And the impetus of those whetted arrows furnished with fierce energy made Radhey
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नानु अदन्नु हेगॆ तडॆहिडिदॆ नोडु! ईग नन्न बाहुबलवन्नु नोडु!” हीगॆ वीरर भाषॆयल्लि परस्पर छेडिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +465,11 @@ And the impetus of those whetted arrows furnished with fierce energy made Radhey
 Recovering consciousness Karna attacked Arjuna with greater care than before. Then Karna and Arjuna, both foremost of victorious warriors, desirous of vanquishing each other, fought madly on. And such was the lightness of hand they both displayed that (each enveloped by the other's shower of arrows) they both became invisible (unto the spectators of their encounter). 'Behold the strength of my arms.'--'Mark, how I have counteracted that feat,'--those were the words--intelligible to heroes alone--in which they addressed each other. And incensed at finding the strength and energy of Arjuna's arms unequalled on the earth, Karna, the son of Surya, fought with greater vigour. And parrying all those impetuous arrows shot at him by Arjuna, Karna sent up a loud shout. And this feat of his was applauded by all the warriors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भुवियल्लिये अप्रतिम अर्जुनन भुजबलवन्नु कंड वैकर्तन कर्णनु इन्नू रोषदिंद होराडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनस्य भुजयोर्वीर्यमप्रतिमं भुवि ।  
@@ -423,6 +493,11 @@ Recovering consciousness Karna attacked Arjuna with greater care than before. Th
 <details><summary>Ganguli</summary>
 
 Then addressing his antagonist, Karna said, 'O thou foremost of Brahmanas, I am gratified to observe the energy of thy arms that knoweth no relaxation in battle and thy weapons themselves fit for achieving victory.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननिंद वेगवागि बरुत्तिद्द बाणगळन्नु तडॆहिडिदु जोरागि निनादिसुत्तिरुव अवनन्नु अल्लिरुव सैनिकरॆल्ल मॆच्चिकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -460,6 +535,11 @@ Then addressing his antagonist, Karna said, 'O thou foremost of Brahmanas, I am 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “विप्रमुख्य! निन्न भुजवीर्य, ऎडॆबिडद युद्ध मत्तु शस्त्रास्त्र विनयवु नन्नन्नु संतुष्टगॊळिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुष्यामि ते विप्रमुख्य भुजवीर्यस्य संयुगे।  
@@ -490,6 +570,11 @@ _कर्ण बोला—_ विप्रवर! युद्धमें �
 <details><summary>Ganguli</summary>
 
 Art thou the embodiment of the science of weapons, or art thou Rama that best of Brahmanas, or Indra himself, or Indra's younger brother Vishnu called also Achyuta, who for disguising himself hath assumed the form of a Brahmana and mustering such energy of arms fighteth with me?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आत्मरक्षणॆगॆंदु विप्ररूपवन्नु तळॆदु बाहुवीर्यदिंद नन्नॊडनॆ घोरवागि होराडुत्तिरुव विप्रसत्तम! नीनु साक्षात् देवदेवनो अथवा रामनो अथवा साक्षात् हरिहयनो अथवा साक्षात् अच्युत विष्णुवो?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -542,6 +627,11 @@ Art thou the embodiment of the science of weapons, or art thou Rama that best of
 No other person except the husband himself of Sachi or Kiriti, the son of Pandu, is capable of fighting with me when I am angry on the field of battle.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याकॆंदरॆ साक्षात् शचीपति मत्तु पांडव किरीटिय हॊरतु इन्न्यारू कृद्धनाद नन्नॊडनॆ युद्धमाडलु शक्तरल्ल.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि मामाहवे क्रुद्धमन्यः साक्षाच्छचीपतेः।  
@@ -565,6 +655,11 @@ No other person except the husband himself of Sachi or Kiriti, the son of Pandu,
 <details><summary>Ganguli</summary>
 
 Then hearing those words of his, Phalguna replied, saying, 'O Karna, I am neither the science of arms (personified), nor Rama endued with superhuman powers. I am only a Brahmana who is the foremost of all warriors and all wielders of weapons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवन ई मातुगळिगॆ फल्गुणनु उत्तरिसिदनु: “इल्ल कर्ण! धनुर्देवनल्ल, प्रतापि रामनू अल्ल. युद्धश्रेष्ठ! सर्व शस्त्रगळन्नु हिडियुववरल्लि श्रेष्ठनाद नानु ओर्व ब्राह्मण.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -596,6 +691,11 @@ Then hearing those words of his, Phalguna replied, saying, 'O Karna, I am neithe
 <details><summary>Ganguli</summary>
 
 By the grace of my preceptor I have become accomplished in the Brahma and the Paurandara weapons. I am here to vanquish thee in battle. Therefore, O hero, wait a little.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गुरुशासनदंतॆ नानु ब्रह्म मत्तु पौरंदर अस्त्रगळल्लि निपुणनागिद्देनॆ. इंदु रणदल्लि निनन्नु गॆल्ललु सिद्धनागिद्देनॆ. वीर! विचलनागु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -635,6 +735,11 @@ By the grace of my preceptor I have become accomplished in the Brahma and the Pa
 "Vaisampayana continued, 'Thus addressed (by Arjuna), Karna the adopted son of Radha desisted from the fight, for that mighty chariot-fighter thought that Brahma energy is ever invincible.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मातुगळन्नु केळिद राधेय कर्णनु युद्धदिंद हिंदॆ सरिदनु. आ महारथियु ब्रह्म तेजस्सु अजेयवादद्दु ऎंदु तिळिदिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु राधेयो युद्धात् कर्णो न्यवर्तत ॥ २२ ॥  
@@ -666,6 +771,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Meanwhile on another part of the field, the mighty heroes Salya and Vrikodara, well-skilled in battle and possessed of great strength and proficiency, challenging each other, engaged in fight like two elephants in rut. And they struck each other with their clenched fists and knees. And sometimes pushing each other forward and sometimes dragging each other near, sometimes throwing each other down; face downward, and sometimes on the sides, they fought on, striking, each other at times with their clenched fists.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अदे स्थळदल्लि शल्य मत्तु वृकोदरर नडुवॆ युद्धवु नडॆयितु, इब्बरू बलशालिगळागिद्दु ऒंदे रीतिय मद, स्पर्धाभाव मत्तु बलगळन्नु हॊंदिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -701,6 +811,11 @@ Meanwhile on another part of the field, the mighty heroes Salya and Vrikodara, w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मदिसिद महागजगळंतॆ अन्योन्यरन्नु कूगि करॆयुत्तिद्दरु, मत्तु परस्पररन्नु मुष्ठि मत्तु तॊडॆगळिंद हॊडॆयुत्तिद्दरु. स्वल्प समय अवरीर्वरू परस्पररन्नु हिडिदु रणरंगद सुत्त हिडिदु ऎळॆदाडिदरु. आग बलशालिगळल्लि श्रेष्ठ भीमनु तन्न बाहुगळिंद शल्यनन्नु मेलक्कॆ ऎत्ति नॆलद मेलॆ हॊत्तु हाकिदनु. ब्राह्मणरु नक्करु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -791,6 +906,11 @@ Fighting with each other thus for a few seconds, Bhima the foremost of the Kuru 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग पुरुषर्षभ बलशालिगळल्लिये बलशालि भीमसेननु नॆलद मेलॆ बिद्दिद्द शल्यनन्नु कॊल्लदे ऒंदु पवाडवन्ने माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राश्चर्यं भीमसेनश्चकार पुरुषर्षभः ।  
@@ -814,6 +934,11 @@ Fighting with each other thus for a few seconds, Bhima the foremost of the Kuru 
 <details><summary>Ganguli</summary>
 
 And they hastily surrounded Bhima and exclaimed, 'Surely these bulls amongst Brahmanas are excellent (warriors)!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेननु शल्यनन्नु कॆळगुरुळिसिदाग मत्तु कर्णनु हिंजरिदाग, अल्लिद्द ऎल्ल राजरुगळू हिंजरियुत्ता वृकोदरनन्नु सुत्तुवरॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -841,6 +966,11 @@ And they hastily surrounded Bhima and exclaimed, 'Surely these bulls amongst Bra
 Ascertain in what race they have been born and where they abide.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“साधु ब्राह्मणर्षभरे! अवरु ऎल्लि हुट्टिद्दरु मत्तु ऎल्लि वासिसुत्तिद्दारॆ ऎन्नुवुदन्नु केळि तिळियोण!” ऎंदु अवरॆल्लरू हेळुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊचुश्च सहितास्तत्र साध्विमौ ब्राह्मणर्षभौ।  
@@ -864,6 +994,11 @@ Ascertain in what race they have been born and where they abide.
 <details><summary>Ganguli</summary>
 
 Who can encounter Karna, the son of Radha, in fight, except Rama or Drona, or Kiriti, the son of Pandu?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“राम अथवा द्रॊण अथवा शारद्वत कृप अथवा देवकीपुत्र कृष्ण अथवा परंतप फल्गुणनन्नु बिट्टु बेरॆ यारुतानॆ रणरंगदल्लि राधासुत कर्णनॊंदिगॆ युद्धमाडलु शक्तरु? अदेरीति दुर्योधन अथवा वीर बलदेव अथवा पांडव वृकोदरन हॊरतागि बेरॆ यारु रणरंगदल्लि बलवंतरल्लिये श्रेष्ठ मद्रराज शल्यनन्नु ऎदुरिसलु शक्तरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -958,6 +1093,11 @@ Who also can overthrow in battle Salya, that first of mighty warriors, except th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“ब्राह्मणरू सेरिरुव ई युद्धवन्नु नावु निल्लिसोण मत्तु अवरु यारॆंदु तिळिदु कॊंड नंतर पुनः युद्ध माडोण.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणा हि सदा रक्ष्याः सापराधापि नित्यदा।  
@@ -1025,6 +1165,11 @@ And first let us ascertain who these are; for after we have done that we may che
 "Vaisampayana continued, 'And Krishna, having beheld that feat of Bhima, believed them both to be the son of Kunti. And gently addressing the assembled monarchs, saying, 'This maiden hath been justly acquired (by the Brahmana),' he induced them to abandon the fight. Accomplished in battle, those monarchs then desisted from the fight. And those best of monarchs then returned to their respective kingdoms, wondering much. And those who had come there went away saying. 'The festive scene hath terminated in the victory of the Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमन आ कृत्यवन्नु नोडिद कृष्णनु अवरु कुंतीपुत्ररे इरबेकॆंदु शंकिसि अवळन्नु धर्मपूर्वक पडॆदिद्दारॆ ऎंदु सूक्ष्मवागि ऎल्ल महीपतिगळन्नु तडॆहिडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् कर्म भीमस्य समीक्ष्य कृष्णः  
@@ -1055,6 +1200,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग युद्धविशारद राजसत्तमरु युद्धदिंद हिंजरिदु ऎल्लरू विस्मितरागि तम्म तम्म प्रदेशगळिगॆ हिंदिरुगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ते विनिवृत्तास्तु युद्धाद् युद्धविशारदाः।  
@@ -1078,6 +1228,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 The princess of Panchala hath become the bride of a Brahmana.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रंगवु ब्राह्मणरिंद सुत्तुवरॆयल्पट्टिदॆ, पांचालियु ब्राह्मणरिंद आवृतळागिद्दाळॆ ऎंदु हेळुत्ता अल्लि सेरिदवरॆल्लरू हिंदिरुगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1112,6 +1267,11 @@ And surrounded by Brahmanas dressed in skins of deer and other wild animals, Bhi
 "Meanwhile Kunti seeing that her sons were late in returning from their eleemosynary round, was filled with anxiety.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रुरु मत्तु जिनवस्त्रगळन्नु धरिसिद्द ब्राह्मणरिंद सुत्तुवरॆयल्पट्ट भीमसेन-धनंजयरिगॆ अल्लिंद हॊरबरुवुदु कष्टवे आयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणैस्तु प्रतिच्छन्नौ रौरवाजिनवासिभिः ।  
@@ -1135,6 +1295,11 @@ And surrounded by Brahmanas dressed in skins of deer and other wild animals, Bhi
 <details><summary>Ganguli</summary>
 
 She began to think of various evils having overtaken her sons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनर मत्तु शत्रुगळ भीडिनिंद तप्पिसिकॊंड आ वीररु हिंबालिसुत्तिरुव कृष्णॆयॊडगूडि विराजिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1172,6 +1337,15 @@ She began to think of various evils having overtaken her sons.
 At one time she thought that the sons of Dhritarashtra having recognised her sons had slain them. Next she feared that some cruel and strong Rakshasas endued with powers of deception had slain them. And she asked herself, 'Could the illustrious Vyasa himself (who had directed my sons to come to Panchala) have been guided by perverse intelligence?' Thus reflected Pritha in consequence of her affection for her offspring. Then in the stillness of the late afternoon, Jishnu, accompanied by a body of Brahmanas, entered the abode of the potter, like the cloud-covered sun appearing on a cloudy day.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भिक्षासमयवु मुगिदु होगि तुंबा हॊत्तागिद्दरू तन्न पुत्ररु बारदे इद्दुदन्नु नोडि अवर तायियु बहुविध आपत्तुगळ कुरितु चिंतिसुत्तिद्दळु.
+
+“आ कुरुपुंगवरन्नु गुरितिसिद धार्तराष्ट्ररु अवरन्नु संहरिसिरबहुदे? अथवा दृढवैरि घोर मायावि राक्षसरिंद कॊल्लल्पट्टरे?
+
+आदरू महात्म व्यासन अभिप्रायक्किंत विपरीतवागलु साध्यविदॆये?” ई रीतियागि पुत्रर मेलिन प्रीतियिंद पृथॆयु चिंतिसतॊडगिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौर्णमास्यां घनैर्मुक्तौ चन्द्रसूर्याविवोदितौ ।  
@@ -1203,6 +1377,11 @@ At one time she thought that the sons of Dhritarashtra having recognised her son
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग अपराह्णक्किंत तुंबा समयद नंतर मोडगळिंद आवृत सूर्यनु हेगो हागॆ ब्राह्मणरिंद सुत्तुवरॆयल्पट्ट जिष्णुवु ब्रह्मपुरस्कृतनागि हॊरबंदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवं चिन्तयामास सुतस्नेहावृता पृथा।  
@@ -1214,6 +1393,11 @@ At one time she thought that the sons of Dhritarashtra having recognised her son
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार पुत्रस्नेहमें पगी कुन्तीदेवी जब चिन्तामें मग्न हो रही थीं, आकाशमें मेघोंकी भारी घटा घिर आनेके कारण जब दुर्दिन-सा हो रहा था और जनता सब काम छोड़कर सोये हुएकी भाँति अपने-अपने घरोंपर निश्चेष्ट होकर बैठी थी, उसी समय दिनके तीसरे पहरमें बादलोंसे घिरे हुए सूर्यके समान ब्राह्मणमण्डलीसे घिरे हुए अर्जुनने वहाँ उस कुम्हारके घरमें प्रवेश किया॥४६-४७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि स्वयंवरपर्वदल्लि पांडवप्रत्यागमनदल्लि नूराऎंभत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

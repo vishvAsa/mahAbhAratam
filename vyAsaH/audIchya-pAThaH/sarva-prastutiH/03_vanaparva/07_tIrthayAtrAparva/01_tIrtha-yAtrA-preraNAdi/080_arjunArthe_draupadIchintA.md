@@ -15,6 +15,11 @@ title_full = "080 अर्जुनके लिये द्रौपदीस
 
 अर्जुनके लिये द्रौपदी-सहित पाण्डवोंकी चिन्ता
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननु हॊरटु होद नंतर पांडवरु खुषियिल्लदे वासिसिद्दुदु (1-10). अर्जुननन्नु नॆनपिसिकॊंडु द्रौपदि, भीमसेन, नकुल मत्तु सहदेवरु अवन वर्णनॆ माडिद्दुदु (11-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -35,6 +40,11 @@ title_full = "080 अर्जुनके लिये द्रौपदीस
 (Tirtha-yatra Parva)
 
 Janamejaya said, "O holy one, after my great-grandfather Partha had gone away from the woods of Kamyaka, what did the sons of Pandu do in the absence of that hero capable of drawing the bow with his left hand?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “भगवन्! नन्न प्रपितामह पार्थनु हॊरटु होद नंतर काम्यकदल्लि पांडवरु, सव्यसाचियिल्लदे एनु माडिदरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +84,11 @@ _जनमेजयने पूछा—_ भगवन्! मेरे प्�
 It seemeth to me that mighty bowman and vanquisher of armies was their refuge, as Vishnu of the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याकॆंदरॆ नन्न अभिप्रायदल्लि आ महेष्वास अनीकजितुवु आदित्यरिगॆ विष्णुवु हेगिद्दनो हागॆये अवरिगॆ गतियागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि तेषां महेष्वासो गतिरासीदनीकजित्।  
@@ -97,6 +112,11 @@ It seemeth to me that mighty bowman and vanquisher of armies was their refuge, a
 <details><summary>Ganguli</summary>
 
 How did my heroic grandsires pass their time in the forest, deprived of the company of that hero, who resembled Indra himself in prowess and never turned his back in battle?"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वीर्यदल्लि इंद्रनिगॆ समनाद मत्तु संग्रामदिंद ऎंदू ओडिहोगदे इद्द अवनु इल्लदे नन्न वीर पितामहरु आ वनदल्लि हेगॆ इद्दरु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -129,6 +149,11 @@ How did my heroic grandsires pass their time in the forest, deprived of the comp
 Vaisampayana said, "After Arjuna of unbaffled prowess had gone away from Kamyaka, the sons of Pandu, O son, were filled with sorrow and grief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “मगु! आ सव्यसाचि पांडवनु काम्यकदिंद हॊरटुहोद नंतर आ कौरवरु दुःख मत्तु शोकदल्लि मुळुगिहोदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गते तु पाण्डवे तात काम्यकात् सत्यविक्रमे।  
@@ -152,6 +177,11 @@ _वैशम्पायनजी कहते हैं—_ तात! सत�
 <details><summary>Ganguli</summary>
 
 And the Pandavas with cheerless hearts very much resembled pearls unstrung from a wreath, or birds shorn of their wings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ ऎल्ल पांडवरू दार कडिद मणिगळंतॆ अथवा रॆक्कॆगळन्नु कळॆदुकॊंड पक्षिगळंतॆ अप्रीतमनस्करागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -184,6 +214,11 @@ And the Pandavas with cheerless hearts very much resembled pearls unstrung from 
 And without that hero of white steeds that forest looked like the Chaitraratha woods when deprived of the presence of Kuvera.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अक्लिष्टकर्मणियन्नु कळॆदुकॊंड आ वनवु कुबेरनन्नु कळॆदुकॊंड चैत्ररथदंतॆ आगित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वनं तु तदभूत् तेन हीनमक्लिष्टकर्मणा।  
@@ -209,6 +244,11 @@ And without that hero of white steeds that forest looked like the Chaitraratha w
 And, O Janamejaya, those tigers among men--the sons of Pandu--deprived of the company of Arjuna, continued to live in Kamyaka in perfect cheerlessness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! आ पुरुषव्याघ्रनिल्लदे पांडवरु काम्यकदल्लि संतोषवे इल्लदे वासिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमृते ते नरव्याघ्राः पाण्डवा जनमेजय।  
@@ -232,6 +272,13 @@ And, O Janamejaya, those tigers among men--the sons of Pandu--deprived of the co
 <details><summary>Ganguli</summary>
 
 And, O chief of the Bharata race, those mighty warriors endowed with great prowess slew with pure arrows various kinds of sacrificial animals for the Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! आ पराक्रांत महारथरु बाह्मणरिगोस्कर बहुविधद मेद्य मृगगळन्नु शुद्ध बाणगळिंद संहरिसिसुत्तिद्दरु[^bmr_03_079_79_1].
+
+[^bmr_03_079_79_1]: ब्राह्मणरिगॆ मृगगळन्नु बेटॆयाडि तरुत्तिद्दरे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -272,6 +319,11 @@ And, O chief of the Bharata race, those mighty warriors endowed with great prowe
 And those tigers among men and repressors of foes, daily slaying those wild animals and sanctifying them properly, offered them unto the Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू आ पुरुषव्याघ्र अरिंदमरु वनदल्लि दूर दूर होगि आहारगळन्नु तंदु ब्राह्मणरिगॆ निवेदिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यं हि पुरुषव्याघ्रा वन्याहारमरिंदमाः।  
@@ -302,6 +354,11 @@ And those tigers among men and repressors of foes, daily slaying those wild anim
 And it was thus, O king, that those bulls among men afflicted with sorrow lived there with cheerless hearts after Dhananjaya's departure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हीगॆ धनंजयनु हॊरटु होद नंतर आ पुरुषर्षभरु खुषिये इल्लदे अहृष्ठमनस्करागि अल्लि वासिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे संन्यवसंस्तत्र सोत्कण्ठाः पुरुषर्षभाः।  
@@ -321,6 +378,11 @@ And it was thus, O king, that those bulls among men afflicted with sorrow lived 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग पांचालियु जॊतॆयल्लि इल्लद तन्न मध्यम पति वीरनन्नु स्मरिसुत्ता पांडवश्रेष्ठनिगॆ (हिरिय पांडवनिगॆ) ई मातुगळन्नु हेळिदळु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -345,6 +407,13 @@ And it was thus, O king, that those bulls among men afflicted with sorrow lived 
 <details><summary>Ganguli</summary>
 
 The princess of Panchala in particular, remembering her third lord, addressed the anxious Yudhishthira and said, 'That Arjuna who with two hands rivals the thousand-armed Arjuna (of old), alas, without that foremost of the sons of Pandu, this forest doth not seem at all beautiful in my eyes. Without him, whenever I cast my eyes, this earth seems to be forlorn. Even this forest with its blossoming trees and so full of wonders, without Arjuna seems not so delightful as before.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“पांडवश्रेष्ठ! बहुर्बाहु अर्जुनन[^bmr_03_079_79_2] सरिसमनाद आ द्विबाहु अर्जुननिल्लदे ई वनवु ननगॆ हिडिसुत्तिल्ल.
+
+[^bmr_03_079_79_2]: सहस्रबाहुगळन्नु हॊंदिद्द कार्तिवीर्यार्जुन
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -383,6 +452,15 @@ The princess of Panchala in particular, remembering her third lord, addressed th
 Without him who is like a mass of blue clouds (in hue), who hath the prowess of an infuriated elephant, and whose eyes are like the leaves of the lotus, this Kamyaka forest doth not seem beautiful to me. Remembering that hero capable of drawing the bow with his left hand, and the twang of whose bow sounds like the roar of thunder, I cannot feel any happiness, O king!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई महियु ऎल्लॆडॆयल्लियू शूनवागि काणुत्तिदॆ. कुसुम द्रुमगळिंद कूडिद बहु आश्चर्यदायक ई वनवू कूड सव्यसाचियु इल्लदिदरिंद रमणीयवागि तोरुत्तिल्ल.
+
+मळॆय मोडगळंतॆ कत्तलॆयिंदॊडगूडिद, मत्तमातंगगळिंदॊडगूडिद ई काम्यकवु आ पुंडरीकाक्षनिल्लदे संतसवन्नु कॊडुत्तिल्ल.
+
+राजन्! यार धनुर्घोषवु सिडिलिनंतॆ केळिबरुत्तित्तो आ सव्यसाचियन्नु स्मरिसुत्तिरुव ननगॆ आसरॆये इल्लदंतागिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शून्यामिव प्रपश्यामि तत्र तत्र महीमिमाम्।  
@@ -413,6 +491,11 @@ Without him who is like a mass of blue clouds (in hue), who hath the prowess of 
 And, O monarch, hearing her lament in this strain, that slayer of hostile heroes, Bhimasena, addressed Draupadi in these words, 'O blessed lady of slender waist, the agreeable words thou utterest delight my heart like the quaffing of nectar.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! ई रीति ललापिसुत्तिरुव द्रौपदियन्नु कुरितु शत्रुवीरर संहारि भीमसेननु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा लालप्यमानां तां निशम्य परवीरहा।  
@@ -437,6 +520,11 @@ And, O monarch, hearing her lament in this strain, that slayer of hostile heroes
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“सुमद्यमे! भद्रे! नीनु एनन्नु हेळुत्तिद्देयो अदु नन्न मनस्सन्नु संतसगॊळिसुत्तिदॆ मत्तु नन्न हृदयक्कॆ अमृतद रुचियन्नु इत्तहागॆ आगिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -470,6 +558,11 @@ _भीमसेन बोले—_ भद्रे! सुमध्यमे! 
 <details><summary>Ganguli</summary>
 
 Without him whose arms are long and symmetrical, and stout and like unto a couple of iron maces and round and marked by the scars of the bow-strings and graced with the bow and sword and other weapons and encircled with golden bracelets and like unto a couple of five-headed snakes, without that tiger among men the sky itself seemeth to be without the sun.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन ऎरडू भुजगळु उद्दवागिद्दवु, नुणुपागिद्दवु मत्तु परिघदंतॆ दष्ठपुष्ठवागिद्दवु, बिल्लु, खड्ग, मत्तु गदायुधगळन्नु हिडिद गुरुतुगळिद्दवु, हागू मेल्तोळिन बिगियाद बळॆगळिंद कूडिदवुगळागि ऐदु तलॆय नागनंतॆ तोरुत्तिद्दवु. अंतह पुरुषव्याघ्रनिल्लदे ई वनवु तन्न सूर्यनन्नु कळॆदुकॊंडंतिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -510,6 +603,13 @@ Without him whose arms are long and symmetrical, and stout and like unto a coupl
 Without that mighty-armed one relying upon whom the Panchalas and the Kauravas fear not the sternly-exerting ranks of the celestials themselves, without that illustrious hero relying upon whose arms we all regard our foes as already vanquished and the earth itself as already conquered, without that Phalguna I cannot obtain any peace in the woods of Kamyaka. The different directions also, wherever I cast my eyes, appear to be empty!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांचालरु मत्तु कुरुगळु आ महाबाहुविन आश्रयदल्लिये इद्दारॆ मत्तु अवन ऎदिरु सुररन्नु तंदु कूडिसिदरू हिंजरियुववनल्ल.
+
+नावॆल्लरू आ महात्मन बाहुगळल्लि आश्रयवन्नु पडॆदिद्दॆवु मत्तु शत्रुगळन्नु यद्धदल्लि गॆद्दु मेदिनियन्नु पडॆयुव योचनॆयल्लिद्दॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमाश्रित्य महाबाहुं पाञ्चालाः कुरवस्तथा।  
@@ -544,6 +644,11 @@ Without that mighty-armed one relying upon whom the Panchalas and the Kauravas f
 <details><summary>Ganguli</summary>
 
 "After Bhima had concluded, Nakula the son of Pandu, with voice choked with tears, said, 'Without him whose extraordinary deeds on the field of battle constitute the talk of even the gods, without that foremost of warriors, what pleasure can we have in the woods?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वीर फाल्गुननिल्लदे काम्यकदल्लि मनस्सिल्ल मत्तु ई महिय ऎल्लॆडॆ नोडिदरू खालि खालि काणिसुत्तिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -596,6 +701,11 @@ _नकुलने कहा—_ जिन महावीर अर्जु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नकुलनु हेळिदनु: “राजन्! आ श्रीमान् वासवियु उत्तरदिशॆयल्लि होगि महाबलरन्नु युद्धदल्लि गॆद्दु अकल्मश तित्तिरि बण्णद, वायुविनष्टे वेगगळुळ्ळ नूरारु गंधर्व हयगळन्नु पडॆदु राजसूय महाक्रतुविनल्लि तन्न प्रिय अण्णनिगॆ प्रेमदिंद ऒप्पिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -654,6 +764,11 @@ Without him who having gone towards the north had vanquished mighty Gandharva ch
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीमधनुस्सन्नु हिडिद, अमरर समान, भीमसेनन अनुजनिल्लदे ई काम्यकदल्लि वासिसलु इष्टवागुत्तिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमृते भीमधन्वानं भीमादवरजं वने।  
@@ -686,6 +801,13 @@ Without him who having gone towards the north had vanquished mighty Gandharva ch
 "After Nakula's lamentations, Sahadeva said, 'He who having vanquished mighty warriors in battle won wealth and virgins and brought them unto the king on the occasion of the great Rajasuya sacrifice, that hero of immeasurable splendour who having vanquished single-handed the assembled Yadavas in battle, ravished Subhadra with the consent of Vasudeva, he, who having invaded the dominion of the illustrious Drupada gave, O Bharata, unto the preceptor Drona his tuition fee--beholding, O king, that Jishnu's bed of grass empty in our asylum, my heart refuses consolation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहदेवनु हेळिदनु: “हिंदॆ अवनु युद्धदल्लि महारथिगळन्नु गॆद्दु धन-कन्यॆयरन्नु तंदु महाक्रतु राजसूयदल्लि राजनिगॆ समर्पिसिदनु.
+
+आ अमितद्युतियु वासुदेवन सम्मतियंतॆ सेरिरुव यादवरन्नॆल्ला ऒब्बने युद्धदल्लि गॆद्दु सुभद्रॆयन्नु अपहरिसिकॊंडु बंद.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो धनानि च कन्याश्च युधि जित्वा महारथः।  
@@ -715,6 +837,13 @@ _सहदेवने कहा—_ जिन महारथी वीरन�
 A migration from this forest is what, O represser of foes, I would prefer for without that hero this forest cannot be delightful."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! नम्म ई निवेशनदल्लि आ जिष्णुविन बरिदाद हासिगॆयन्नु नोडि नन्न हृदयक्कॆ शांतिये इल्लवागिदॆ.
+
+अरिंदम! ई वनदल्लि इन्नु वासिसबारदु ऎंदु नन्न योचनॆ. याकॆंदरॆ आ वीरनिल्लदॆ ई वनवु नमगॆल्लरिगू रमणीयवॆनिसुत्तिल्ल.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य जिष्णोर्बृसीं दृष्ट्वा शून्यामिव निवेशने।  
@@ -726,6 +855,13 @@ A migration from this forest is what, O represser of foes, I would prefer for wi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज! उन्हीं विजयी भ्राता धनंजयके आसनको अब अपनी कुटियामें सूना देखकर मेरे हृदयको कभी शान्ति नहीं मिलती। अतः शत्रुदमन! मैं इस वनसे अन्यत्र चलना पसंद करता हूँ। वीरवर अर्जुनके बिना अब यह वन रमणीय नहीं लगता॥२९–३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि इंद्रलोकागमनपर्वदल्लि अर्जुनन कुरितु शोक ऎन्नुव ऎप्पत्तॊंभत्तनॆय अध्यायवु.  
+इदु महाभारतद आरण्यकपर्वदल्लि इंद्रलोकागमनपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-2/18, उपपर्वगळु-32/100, अध्यायगळु-376/1995, श्लोकगळु-12308/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

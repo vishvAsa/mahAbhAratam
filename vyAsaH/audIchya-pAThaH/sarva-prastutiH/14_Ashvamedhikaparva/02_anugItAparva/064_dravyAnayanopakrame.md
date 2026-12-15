@@ -14,6 +14,11 @@ title_full = "064 पाण्डवोंका हिमालयपर पह
 
 पाण्डवोंका हिमालयपर पहुँचकर वहाँ पड़ाव डालना और रातमें उपवासपूर्वक निवास करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवरु निधिय बळि बीडुबिट्टिदुदु (1-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "064 पाण्डवोंका हिमालयपर पह
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'They then set out, with cheerful hearts, and accompanied by men and animals all of whom and which were equally cheerful. They filled the whole Earth with the loud clatter of their wheels.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर संतोषदिंद अवरु हर्षित नर-वाहनगळॊंदिगॆ महा रथघोषगळिंद भूमियन्नु मॊळगिसुत्ता प्रयाणिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Their praises hymned by eulogists and Sutas and Magadhas and bards, and supported by their own army, they looked like so many Adityas adorned with their own rays.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूत-मागध-बंदिगळु स्तुतिगळिंद प्रशंसिसुत्तिरलु पांडवरु आदित्यरु तम्म किरणगळिंद प्रकाशिसुवंतॆ तम्म सैन्यगळिंद आवृतरागि प्रकाशिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संस्तूयमानाः स्तुतिभिः सूतमागधवन्दिभिः ।  
@@ -96,6 +111,11 @@ Their praises hymned by eulogists and Sutas and Magadhas and bards, and supporte
 With the white umbrella held over his head, king Yudhishthira shone with beauty like the lord of the stars on the night when he is at full. That foremost of men, the eldest son of Pandu, accepted, with due forms, the blessings and cheers of his gladdened subjects as he proceeded on his way. As regards the soldiers that followed the king, their confused murmurs seemed to fill the entire welkin. That host crossed many lakes and rivers and forests and pleasure gardens. They at last came upon the mountains. Arrived at that region where that wealth was buried, O king, the royal Yudhishthira fixed his camp with all his brothers and troops.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नॆत्तिय मेलॆ बॆळ्गॊडॆयन्नु धरिसिद्द युधिष्ठिरनु आग हुण्णिमॆयंदु बॆळदिंगळिनिंद आवृतनाद चंद्रनंतॆये शोभिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डुरेणातपत्रेण ध्रियमाणेन मूर्धनि ।  
@@ -115,6 +135,11 @@ With the white umbrella held over his head, king Yudhishthira shone with beauty 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मार्गदल्लि आ पुरुषर्षभ पांडवनु प्रहृष्ट जनरु न्यायोचितवागि माडुत्तिद्द जयकार-आशीर्वादगळन्नु यथावत्तागि स्वीकरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -142,6 +167,11 @@ With the white umbrella held over his head, king Yudhishthira shone with beauty 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! राजनन्नु अनुसरिसि होगुत्तिद्द सैनिकर हलाहल शब्धवु आकाशवन्नु स्तब्धगॊळिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव सैनिका राजन् राजानमनुयान्ति ये।  
@@ -162,6 +192,11 @@ With the white umbrella held over his head, king Yudhishthira shone with beauty 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वन-उपवन-नदि-सरोवरगळन्नु दाटि महाराजनु गिरियन्नु तलुपिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +233,15 @@ With the white umbrella held over his head, king Yudhishthira shone with beauty 
 <details><summary>Ganguli</summary>
 
 The region selected for the purpose, O chief of Bharata's race, was perfectly level and auspicious There the king pitched his camp, placing in his van such Brahmanas as were endued with penances and learning and self-restraint, as also his priest Agnivesya, O thou of Kuru's race, who was well-conversant with the Vedas and all their branches. Then the royal sons of Pandu, and the other kings (who accompanied that expedition), and the Brahmanas and priests well-skilled in sacrificial rites, having duly performed same propitiatory ceremonies, spread themselves all over that spot. Having duly placed the king and his ministers in the middle, the Brahmanas caused the camp to be pitched by laying out six roads and nine divisions. King Yudhishthira caused a separate encampment to be duly made for the infuriate elephants that accompanied his force.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! भरतसत्तम! कौरव्य! याव प्रदेशदल्लि आ उत्तम द्रव्यवित्तो अल्लि शुभकर समतट्टु प्रदेशदल्लि राजा पांडवनु तपस्सु-विद्यॆ-इंद्रियनिग्रहगळिंद युक्तराद ब्राह्मणरन्नू वेदवेदांगपारग पुरोहितनन्नू मुंदॆ माडिकॊंडु सैनिकरॊंदिगॆ बिडारहूडिदनु.
+
+पुरोहित सहित ब्राह्मणरु मॊदलु शांतिकर्मगळन्नु माडि यथान्यायवागि राजा युधिष्ठिरन बिडारवन्नु सुत्तुवरॆदु उळिदुकॊंडरु.
+
+यथाविधियागि राजनन्नू अमात्यरन्नू मध्यदल्लिरिसि द्विजरु आरु मार्गगळल्लि ऒंभत्तु निवेशनगळ गुंपुगळन्नु रचिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -243,6 +287,11 @@ The region selected for the purpose, O chief of Bharata's race, was perfectly le
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मदिसिद आनॆगळिगू यथाविधियागि निवेशनगळन्नु निर्मिसि राजेंद्रनु ब्राह्मणरिगॆ इंतॆंदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षट्‌पदं नवसंख्यानं निवेशं चक्रिरे द्विजाः।  
@@ -282,6 +331,13 @@ The region selected for the purpose, O chief of Bharata's race, was perfectly le
 When everything was complete, he addressed the Brahmanas, saying, 'Ye foremost of Brahmanas, let that be done which you think should be done in view of the matter at hand.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“द्विजश्रेष्ठरे! ई कार्यवन्नु याव शुभ नक्षत्र-दिनदल्लि माडबेकॆंदु नीवु अभिप्रायपडुत्तीरो आगले माडबेकु.
+
+विप्रेंद्ररे! इल्लिये हॆच्चु समय उळियुवंतागि नम्म कालवु व्यर्थवागद रीतियल्लि नंतरद कर्मगळन्नु माडबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन् कार्ये द्विजश्रेष्ठा नक्षत्रे दिवसे शुभे ॥ ११ ॥  
@@ -311,6 +367,11 @@ When everything was complete, he addressed the Brahmanas, saying, 'Ye foremost o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन आ मातन्नु केळिद पुरोहितनॊडगूडिद ब्राह्मणरु हृष्टरागि धर्मराजन प्रियवन्ने बयसि ई मातुगळन्नाडिदरु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -346,6 +407,11 @@ When everything was complete, he addressed the Brahmanas, saying, 'Ye foremost o
 Indeed, let an auspicious day and constellation be fixed for it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! इंदे पवित्र नक्षत्र मत्तु पुण्य दिनवागिदॆ. आदुदरिंद इंदिनिंदले नावु श्रेष्ठतम क्रियॆगळन्नु माडलु प्रयत्निसुत्तेवॆ. इंदु नावु केवल नीरन्नु कुडियुत्तेवॆ. नीनू कूड इंदु उपवासदिंदिरबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्यैव नक्षत्रमहश्च पुण्यं  
@@ -373,6 +439,11 @@ Indeed, let an auspicious day and constellation be fixed for it.
 <details><summary>Ganguli</summary>
 
 Let not a long time pass away over our heads as we wait in suspense here. Ye foremost of learned Brahmanas, having formed this resolution, let that be done which should be done after this.' Hearing these words of the king, the Brahmanas with those amongst them that were well-skilled in the performance of religious rites, became filled with gladness and desirous of doing what was agreeable to king Yudhishthira the just, said these words in reply, 'This very day is, an auspicious one with an auspicious constellation. We shall, therefore, strive to accomplish those high rites we propose.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तमर आ मातन्नु केळि नरेंद्ररु उपवासदल्लिद्दुकॊंडु दर्भॆय हासिन मेलॆ मलगि आ रात्रियन्नु कळॆदरु. आग अवरु यज्ञदल्लि प्रज्वलिसुव हव्यवाहनरंतॆये काणुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -414,6 +485,11 @@ We shall today, O king, live upon water alone. Do you all fast also today' Heari
 [^g14_14_64_1_n2]: Three roads running north to south, and three running cast to west and intersecting the former, are the six roads that are directed to be laid out in pitching encampments. Those give nine squares with two boundary lines at right angles with each other.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्रर सुमधुर मातुगळन्नु केळुत्तले महात्मरिगॆ आ रात्रियु कळॆदु होयितु. निर्मल प्रभातवागलु द्विजर्षभरु नराधिप धर्मसुतनिगॆ ई मातुगळन्नाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निशा सा व्यगमन्महात्मनां  
@@ -425,6 +501,11 @@ We shall today, O king, live upon water alone. Do you all fast also today' Heari
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर ब्राह्मणोंकी कही हुई बातें सुनते हुए महात्मा पाण्डवोंकी वह रात सकुशल व्यतीत हुई। फिर निर्मल प्रभातका उदय होनेपर उन श्रेष्ठ ब्राह्मणोंने धर्मनन्दन राजा युधिष्ठिरसे इस प्रकार कहा॥१६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि द्रव्यानयनोपक्रम ऎन्नुव अरवत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

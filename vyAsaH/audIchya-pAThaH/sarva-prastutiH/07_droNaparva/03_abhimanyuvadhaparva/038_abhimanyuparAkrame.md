@@ -14,6 +14,11 @@ title_full = "038 अभिमन्युके द्वारा शल्य
 
 अभिमन्युके द्वारा शल्यके भाईका वध तथा द्रोणाचार्यकी रथसेनाका पलायन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अभिमन्युवु शल्यन तम्मनन्नु वधिसि तन्नन्नु आक्रमणिसिद मद्रसेनॆयन्नु हिम्मॆट्टिसिदुदु (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "038 अभिमन्युके द्वारा शल्य
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, 'While Arjuna's son was thus grinding, by means of his straight arrows, our foremost bowmen, what warriors of my army endeavoured to check him?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “ई रीति जिह्मगगळिंद महेष्वास आर्जुनियन्नु नन्नवरॆल्लरल्लि यार्यारु अवनन्नु ऎदुरिसि युद्ध माडिदरु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -76,6 +86,11 @@ _धृतराष्ट्रने पूछा—_ संजय! अर्�
 "Sanjaya said, 'Hear, O king, of the splendid prowess in battle of youthful Abhimanyu while engaged in breaking the car-ranks (of the Kauravas), protected by the son of Bharadwaja himself.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! भारद्वाजनिंद रक्षितवागिद्द रथसेनॆयन्नु भेदिसलु बयसिद कुमारन महत्तर रणक्रीडॆयन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन् कुमारस्य रणे विक्रीडितं महत्।  
@@ -108,6 +123,11 @@ _संजयने कहा—_ राजन्! रणक्षेत्र�
 "Beholding the ruler of the Madras disabled in battle by Subhadra's son with his shafts, the younger brother of Salya, filled with wrath, advanced against Abhimanyu, scattering his shafts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सौभद्रनु रणदल्लि आशुगगळिंद मद्रेशनन्नु प्रहरिसिदुदन्नु नोडि शल्यन तम्मनु क्रुद्धनागि बाणगळ मळॆगरॆयुत्ता अवनन्नु आक्रमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मद्रेशं सादितं दृष्ट्वा सौभद्रेणाशुगै रणे।  
@@ -133,6 +153,11 @@ _संजयने कहा—_ राजन्! रणक्षेत्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हत्तु बाणगळिंद आर्जुनियन्नु कुदुरॆ-सारथिगळॊडनॆ हॊडॆदु “निल्लु! निल्लु!” ऎंदु महास्वरदल्लि कूगि हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -168,6 +193,11 @@ _संजयने कहा—_ राजन्! रणक्षेत्र�
 <details><summary>Ganguli</summary>
 
 Arjuna's son however. endued with great lightness of hand, cut off his antagonist's head and charioteer, his triple bamboo-pole, his bed (on the car), his car-wheels, his yoke, and shafts and quiver, and car-bottom, by means of his arrows, as also his banner and every other implements of battle with which his car was equipped. So quick were his movements that none could obtain a sight of his person.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आर्जुनियु अवन तलॆ, कत्तु, कैकालुगळु, धनुस्सु, कुदुरॆगळु, चत्र, ध्वज, रथद मूरु बॊंबुगळु, रथद मेलिद्द आसन, रथद चक्रगळु, नॊग, तूणीरगळु, तोळुमरगळु, पताकॆ, चक्ररक्षकरु मत्तु सर्वोपकरणगळन्नु सायकगळिंद हस्तलाघववन्नु बळसि कत्तरिसि चूरुचूरु माडिदनु. आग वधिसल्पट्टवनन्नु यारिंदलू नोडलु साध्यवागुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -216,6 +246,13 @@ Arjuna's son however. endued with great lightness of hand, cut off his antagonis
 Deprived of life, that foremost and chief of all ornaments of battle fell down on the earth, like a huge hill uprooted by a mighty tempest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चंडमारुतद आघातक्कॆ सिलुकिद गिरियंतॆ अमित तेजस्वियिंद भग्ननाद अवनु क्षीणनागि, वस्त्राभरणगळॆल्ल चॆल्ला-पिल्लियागि, भूमिय मेलॆ बिद्दनु. अवन अनुयायिगळु भयगॊंडु दिक्कापालागि ओडि होदरु.
+
+भारत! आर्जुनिय आ अद्भुत पराक्रमवन्नु नोडि ऎल्ल प्राणिगळू ऎल्ल दिक्कुगळिंद “साधु! साधु!” ऎंदु जयकारगैदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुगास्तस्य वित्रस्ताः प्राद्रवन् सर्वतो दिशः ॥ ८ ॥  
@@ -249,6 +286,11 @@ Deprived of life, that foremost and chief of all ornaments of battle fell down o
 <details><summary>Ganguli</summary>
 
 His followers then, struck with fear, fled away in all directions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शल्यन तम्मनु हतनागलु अवन अनेक सैनिकरु संक्रुद्धरागि विविध आयुधगळन्नु हिडिदु तम्म कुल-निवास-नामधेयगळन्नु केळिसुत्ता अर्जुनात्मजन मेलॆ ऎरगिदरु. बलोत्कटराद अवरु रथ-अश्व-गजगळन्नेरि, इन्नु कॆलवरु काल्नडुगॆयल्लि बाणगळ महा शब्ध मत्तु रथद चक्रगळ शब्धगळॊंदिगॆ, हूंकारगळिंद, कोपदिंद गुरुगुट्टुत्ता, सिंहनादद गर्जनॆगळॊंदिगॆ, धनुस्सन्नु ठेंकरिसुत्ता चप्पाळॆ तट्टुत्ता, अर्जुननंदननन्नु गर्जिसुत्ता “नम्मिंद नीनु जीवसहित होगलारॆ!” ऎंदु कूगुत्ता आक्रमिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -331,6 +373,11 @@ Beholding that feat of the son of Arjuna, all creatures were highly gratified, a
 Hearing them say so, the son of Subhadra, smiling the while, pierced with his shafts those amongst them that had pierced him first.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु हागॆ हेळुत्तिरुवुदन्नु नोडि सौभद्रनु नक्कु यार्यारु मॊदलु तन्नन्नु हॊडॆदरो अवरन्नु पत्रिगळिंद हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्तथा ब्रुवतो दृष्ट्वा सौभद्रः प्रहसन्निव।  
@@ -354,6 +401,11 @@ Hearing them say so, the son of Subhadra, smiling the while, pierced with his sh
 <details><summary>Ganguli</summary>
 
 Displaying diverse weapons of beautiful look and of great celerity, the heroic son of Arjuna battled mildly with them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न विचित्र अस्त्रगळन्नू हस्तलाघवन्नू तोरिसलु बयसि समर शूर आर्जुनियु मॊदलु मृदुवागिये युद्धमाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -381,6 +433,11 @@ Displaying diverse weapons of beautiful look and of great celerity, the heroic s
 Those weapons that he had received from Vasudeva and those that he had received from Dhananjaya, Abhimanyu displayed in the very same way as Vasudeva and Dhananjaya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेव मत्तु धनंजयनिंद पडॆदिद्द अस्त्रगळन्नु कार्ष्णियु आ इब्बरु कृष्णरन्नू मीरिसि प्रदर्शिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवादुपात्तं यदस्त्रं यच्च धनंजयात्।  
@@ -405,6 +462,11 @@ Those weapons that he had received from Vasudeva and those that he had received 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संधान, दूर, गुरुतर, भार, साधनगळल्लि पुनः पुनः अवरिगू तनगू व्यत्यासवे इल्लदंतॆ तोरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -431,6 +493,11 @@ Those weapons that he had received from Vasudeva and those that he had received 
 Disregarding the heavy burthen he had taken upon himself and casting off all fear, he repeatedly shot his arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शरत्कालदल्लि उरियुत्तिद्द सूर्यमंडलोपादियल्लि अवन धनुस्सु मंडलाकारवागि मात्र ऎल्ल दिक्कुगळल्लियू प्रकाशिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चापमण्डलमेवास्य विस्फुरद् दिक्ष्वदृश्यत ।  
@@ -450,6 +517,11 @@ Disregarding the heavy burthen he had taken upon himself and casting off all fea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वर्षाकालदल्लि मिंचन्नु हॊरबिडुव मेघद गर्जनॆयंतॆ अवन धनुस्सिन शिंजनिय शब्धवू अंगैय दारुण शब्धवू केळिबरुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -471,6 +543,11 @@ Disregarding the heavy burthen he had taken upon himself and casting off all fea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लज्जाशीलनाद, असहिष्णुवाद, इतररन्नु गौरविसुव स्वभाववुळ्ळ सुंदरनाद सौभद्रनु शत्रुपक्षद वीररन्नु सम्मानिसबेकॆंब इच्छॆयिंद अवरॊडनॆ बाणगळिंद मत्तु अस्त्रगळॊडनॆ होराडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ह्रीमानमर्षी सौभद्रो मानकृत् प्रियदर्शनः।  
@@ -490,6 +567,11 @@ Disregarding the heavy burthen he had taken upon himself and casting off all fea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! भगवान् दिवाकरनु वर्षाकालवु मुगियलु हेगॆ प्रचंडरश्मियागुत्तानो हागॆ अवनु मॊदमॊदलु मृदुवागिद्दु कडॆकडॆगॆ उग्रनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -516,6 +598,11 @@ Disregarding the heavy burthen he had taken upon himself and casting off all fea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यनु तन्न किरणगळन्नु चॆल्लुवंतॆ अवनु क्रुद्धनागि नूरारु विचित्र दॊड्ड दॊड्ड रुक्मपुंखगळ शिलाशित शरगळन्नु प्रयोगिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -546,6 +633,11 @@ No interval, again, could be noticed between his aiming and letting off an arrow
 [^g7_7_36_4_n1]: I omit the names as they occur in the text. These are: (1) Kshurupras, i.e., arrows sharp as razors, (2) Vatsadantas, i.e., arrows having heads like the calf-tooth, (3) Vipathas, i.e., long arrows having stout bodies, (4) Narachas, long arrows; Ardhachandrabhais, i.e., looking like shafts furnished with heads of the form of the half-moon; it is an adjective qualifying Narachis, (5) Anjalikas were broad-headed shafts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारद्वाजनु नोडुत्तिद्दंतॆये आ महायशनु अवन रथसेनॆयन्नु क्षुरप्रगळिंद, वत्सदंतगळिंद, विपाठगळिंद, नाराचगळिंद, अर्धनाराचगळिंद, भल्लगळिंद, अंजलीकगळिंद मुच्चिबिट्टनु. शरपीडिद आ सेनॆयु आग युद्धदिंद हिम्मॆट्टितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षुरप्रैर्वत्सदन्तैश्च विपाठैश्च महायशाः ।  
@@ -557,6 +649,11 @@ No interval, again, could be noticed between his aiming and letting off an arrow
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उस महायशस्वी वीरने द्रोणाचार्यके देखते-देखते उनकी रथसेनापर क्षुरप्र, वत्सदन्त, विपाठ, नाराच, अर्धचन्द्राकार बाण, भल्ल एवं अंजलिक आदिकी वर्षा आरम्भ कर दी। इससे उन बाणोंद्वारा पीड़ित हुई वह सेना युद्धसे विमुख होकर भाग चली॥२३-२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि अभिमन्युवध पर्वदल्लि अभिमन्युपराक्रम ऎन्नुव मूवत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

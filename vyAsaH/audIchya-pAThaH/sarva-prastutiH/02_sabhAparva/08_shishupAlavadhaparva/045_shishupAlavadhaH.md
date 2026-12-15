@@ -36,6 +36,11 @@ title_full = "045 श्रीकृष्णके द्वारा शिश
 
 श्रीकृष्णके द्वारा शिशुपालका वध, राजसूययज्ञकी समाप्ति तथा सभी ब्राह्मणों, राजाओं और श्रीकृष्णका स्वदेशगमन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शिशुपालनु कृष्णनॊंदिगॆ युद्धक्कॆ सन्नद्धनागि अवनन्नू निंदिसिदुदु (1-4). कृष्णनु शिशुपालन अपराधगळन्नु वर्णिसि, अवनु वधार्हनॆन्नुवुदु (5-16). शिशुपालनु प्रतियागि मातनाडुत्तिरुवागले चक्रदिंद कृष्णनु अवन शिरवन्नु कत्तरिसिदुदु (17-29). यागसमाप्ति (30-60).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -54,6 +59,11 @@ title_full = "045 श्रीकृष्णके द्वारा शिश
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said,--Hearing these words of Bhishma, the ruler of Chedi endued with exceeding prowess, desirous of combating with Vasudeva addressed him and said,--O Janarddana, I challenge thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भीष्मनन्नु केळिद अतिविक्रमि चेदिराजनु वासुदेवनॊंदिगॆ युद्धमाडलु उत्सुकनागि वासुदेवनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -88,6 +98,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नानु निन्नन्नु अह्वानिसुत्तिद्देनॆ. जनार्दन! नन्नॊडनॆ रणक्कॆ बा. पांडवरॆल्लर सहित निन्नन्नु निर्नामगॊळिसुत्तेनॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आह्वये त्वां रणं गच्छ मया सार्धं जनार्दन।  
@@ -112,6 +127,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! नृपतिगळन्नॆल्ल अतिक्रमिसि राजनल्लद निन्नन्नु अर्चिसिद आ पांडवरन्नू नानु वधिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -141,6 +161,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Come, fight with me until I slay thee today with all the Pandavas. For, O Krishna, the sons of Pandu also, who disregarding the claims of all these kings, have worshipped thee who art no king, deserve to be slain by me along with thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! बाल्यदल्लि दुर्मति, दास मत्तु अराजनाद निन्नन्नु अनर्हनागिद्दरू अर्हनॆंदु तिळिदु अर्चिसिद अवरन्नू वधिसबेकॆंदु योचिसुत्तिद्देनॆ.” ई रीति हेळिद राजशार्दूलनु गर्जिसुत्ता कोपवन्नु कारुत्ता ऎद्दु निंतनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -194,6 +219,11 @@ Come, fight with me until I slay thee today with all the Pandavas. For, O Krishn
 <details><summary>Ganguli</summary>
 
 Even this is my opinion, O Krishna, that they who from childishness have worshipped thee, as if thou deservest it, although thou art unworthy of worship, being only a slave and a wretch and no king, deserve to be slain by me.' Having said this, that tiger among kings stood there roaring in anger.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद कृष्णनु मृदुपूर्वक मातुगळल्लि अल्लिद्द सर्व पार्थिव-पांडवर समक्षमदल्लि हेळिदनु: “ई सात्वतीसुतनु पार्थिवर अत्यंत शत्रु. ई नृशंसात्मनु सात्वतर हितवंतनल्ल. अनपकारि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -264,6 +294,11 @@ And after Sisupala had ceased, Krishna addressing all the kings in the presence 
 This wretch of cruel deeds, ye kings, hearing that we had gone to the city of Pragjyotisha, came and burnt Dwaraka, although he is the son of my father's sister.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिपरे! नानु प्राग्जोतिषपुरक्कॆ होदद्दन्नु तिळिद ई कपटियु स्वस्त्रीयर द्वारकॆयन्नु सुट्टुहाकलु प्रयत्निसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राग्ज्योतिषपुरं यातानस्मान् ज्ञात्वा नृशंसकृत्।  
@@ -293,6 +328,11 @@ This wretch of cruel deeds, ye kings, hearing that we had gone to the city of Pr
 <details><summary>Ganguli</summary>
 
 While king Bhoja was sporting on the Raivataka hill, this one fell upon the attendants of that king and slew and led away many of them in chains to his own city.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ भोजराजरु रैवतक गिरियल्लि आडुत्तिरुवाग इवनु अवरॆल्लरन्नू हॊडॆदु, बंधिसि तन्न नगरक्कॆ करॆदॊय्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -326,6 +366,11 @@ While king Bhoja was sporting on the Raivataka hill, this one fell upon the atte
 Sinful in all his purpose, this wretch, in order to obstruct the sacrifice of my father, stole the sacrificial horse of the horse-sacrifice that had been let loose under the guard of armed men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रक्षणॆय जॊतॆ अश्वमेधद कुदुरॆयन्नु इवन तंदॆयु बिट्टाग ई पापनिश्चयियु अवन यज्ञक्कॆ विघ्नवन्नुंटुमाडलोसुग कुदुरॆयन्नु कद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वमेधे हयं मेध्यमुत्सृष्टं रक्षिभिर्वृतम्।  
@@ -349,6 +394,11 @@ Sinful in all his purpose, this wretch, in order to obstruct the sacrifice of my
 <details><summary>Ganguli</summary>
 
 Prompted by sinful motives, this one ravished the reluctant wife of the innocent Vabhru (Akrura) on her way from Dwaraka to the country of the Sauviras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सौवीरक्कॆ होगुत्तिरुवाग इवनु यशस्विनि बभ्रुविन भार्यॆयन्नु मोहिसि अवळिगॆ इष्टविल्लदिद्दरू अपहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -384,6 +434,11 @@ Prompted by sinful motives, this one ravished the reluctant wife of the innocent
 <details><summary>Ganguli</summary>
 
 This injurer of his maternal uncle, disguising himself in the attire of the king of Karusha, ravished also the innocent Bhadra, the princess of Visala, the intended bride of king Karusha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न माव करूषनिगॆंदिरुव तपस्विनी भद्रॆ वैशालियन्नु इवनु मायॆय मसुकन्नु ऎसॆदु मोसगॊळिसि ऎत्तिकॊंडु होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -422,6 +477,11 @@ This injurer of his maternal uncle, disguising himself in the attire of the king
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न अत्तॆय दुःखवन्नु नोडि ई महत्तर हिंसॆयन्नु तडॆदुकॊळ्ळुत्तिद्देनॆ. अदरॆ दुरदृष्टवशात् इदु ई ऎल्ल राजर सभॆयल्लि नडॆयुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितृष्वसुः कृते दुःखं सुमहन्मर्षयाम्यहम्।  
@@ -445,6 +505,11 @@ This injurer of his maternal uncle, disguising himself in the attire of the king
 <details><summary>Ganguli</summary>
 
 I have patiently borne all these sorrows for the sake of my father's sister.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु इवनु नन्न कुरितु माडिद अतीव विरोधगळन्नु नोडिद्दीरि. अवनु परोक्षवागि नन्न विरुद्ध ऎनेनु माडिद्दानॆ ऎन्नुवुदन्नु केळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -477,6 +542,11 @@ I have patiently borne all these sorrows for the sake of my father's sister.
 It is, however, very fortunate that all this hath occurred today in the presence of all the kings. Behold ye all today the hostility this one beareth towards me. And know ye also all that he hath done me at my back. For the excess of that pride in which he hath indulged in the presence of all these monarchs, he deserveth to be slain by me. I am ill able to pardon today the injuries that he hath done me. Desirous of speedy death, this fool had desired Rukmini.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु नडॆसिद इवन अतिक्रमवन्नु नानु क्षमिसलु शक्यनिल्ल. मत्तु समग्र राजमंडलदल्लि माडिद ई अपमानक्कॆ अवनु मरणार्ह.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमं त्वस्य न शक्ष्यामि क्षन्तुमद्य व्यतिक्रमम्।  
@@ -500,6 +570,11 @@ It is, however, very fortunate that all this hath occurred today in the presence
 <details><summary>Ganguli</summary>
 
 But the fool obtained her not, like a Sudra failing to obtain the audition of the Vedas."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सावन्नु बयसुत्तिरुव ई मूढनु ऒम्मॆ रुक्मिणियन्नु केळिदनु. आदरॆ मूढ शूद्रनु वेदवन्नु हेगॆ केळलिक्कागुवुदिल्लवो हागॆ अवळन्नु पडॆयलिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -532,6 +607,11 @@ But the fool obtained her not, like a Sudra failing to obtain the audition of th
 Vaisampayana continued,--"Hearing these words of Vasudeva, all the assembled monarchs began to reprove the ruler of Chedi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि नॆरॆदिद्द सर्व नराधिपरू वासुदेवन ई मातुगळन्नु केळि चेदिराजनन्नु निंदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमादि ततः सर्वे सहितास्ते नराधिपाः।  
@@ -557,6 +637,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 But the powerful Sisupala, having heard these words, laughed aloud and spoke thus,--'O Krishna, art thou not ashamed in saying in this assembly, especially before all these kings that Rukmini (thy wife) had been coveted by me?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ इदन्नु प्रतापि शिशुपालनु केळि जोरागि नक्कनु मत्तु नगुत्ता हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा शिशुपालः प्रतापवान्।  
@@ -576,6 +661,11 @@ But the powerful Sisupala, having heard these words, laughed aloud and spoke thu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“कृष्ण! निन्नवळागुवुदर मॊदलु रुक्मिणियु इन्नॊब्बनद्दागिद्दळु ऎंदु विशेषवागि ई पार्थिवर मुंदॆ हेळिकॊळ्ळलु निनगॆ नाचिकॆयागुवुदिल्लवे?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -601,6 +691,11 @@ But the powerful Sisupala, having heard these words, laughed aloud and spoke thu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! निन्नन्नु हॊरतु इन्नु याव गौरवान्वित पुरुषनु तन्न स्त्रीयु तन्न मॊदलु इन्नॊब्बनद्दागिद्दळु ऎंदु सत्यपुरुषरल्लि हेळिकॊळ्ळुत्तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -632,6 +727,11 @@ But the powerful Sisupala, having heard these words, laughed aloud and spoke thu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! क्षमिसु अथवा नन्न मेलॆ नंबिकॆयिल्लदिद्दरॆ क्षमिसबेड. निनगॆ सिट्टादरू संतोषवादरू निन्निंद ननगेनागुवुदिदॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -746,6 +846,11 @@ O slayer of Madhu, who else is there than thee, who regarding himself a man woul
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हीगॆ मतनाडुत्तिद्दागले अमित्रकर्शण भगवान् मधुसूदननु कोपगॊंडु चक्रदिंद अवन शिरवन्नु कत्तरिसिदनु. आ महाबाहुवु वज्रहत पर्वतदंतॆ कॆळगॆ बिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा यदुश्रेष्ठश्चेदिराजस्य तत्क्षणात् ।  
@@ -773,6 +878,11 @@ O slayer of Madhu, who else is there than thee, who regarding himself a man woul
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! आग चेदिपतिय देहदिंद आकाशदल्लि मेलेरुत्तिरुव भास्करनंतॆ गुह्य तेजस्सॊंदु हॊरबंदु आ तेजस्सु कमलपत्राक्ष, लोकनमस्कृत, कृष्णनन्नु वंदिसि अवनन्नु प्रवेशिसिदुदन्नु नृपरु नोडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -811,6 +921,11 @@ O slayer of Madhu, who else is there than thee, who regarding himself a man woul
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ तेजस्सु महाबाहु पुरुषोत्तमनन्नु प्रवेशिसिद अद्भुतवन्नु सर्व महीक्षितरू संपूर्णवागि नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदद्भुतममन्यन्त दृष्ट्वा सर्वे महीक्षितः।  
@@ -847,6 +962,11 @@ O slayer of Madhu, who else is there than thee, who regarding himself a man woul
 O Krishna, pardon me if thou pleasest, or pardon me not.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णनु चैद्यनन्नु वधिसुत्तिद्दंतॆ मोडगळिल्लद आकाशदिंद मळॆसुरियितु, ज्वलिसुव मिंचुगळु बिद्दवु मत्तु वसुंधरॆयु कंपिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनभ्रे प्रववर्ष द्यौः पपात ज्वलिताशनिः।  
@@ -880,6 +1000,11 @@ But angry or friendly, what canst thou do unto me?'
 "And while Sisupala was speaking thus, the exalted slayer of Madhu thought in his mind of the discus that humbleth the pride of the Asuras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि कॆलवु महीपालरु एनन्नू मातनाडदे इद्दरु. मत्तु ई अतीतवाक्पथ (मूकरन्नागिसुव) कालदल्लि जनार्दनन्नु नोडुत्तले इद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः केचिन्महीपाला नाब्रुवंस्तत्र किंचन।  
@@ -903,6 +1028,11 @@ But angry or friendly, what canst thou do unto me?'
 <details><summary>Ganguli</summary>
 
 And as soon as the discus came into his hands, skilled in speech the illustrious one loudly uttered these words,--'Listen ye lords of earth, why this one had hitherto been pardoned by me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु अमर्षितरागि कैयल्लि कैयन्नु तिक्किदरु. इन्नु कॆलवरु क्रोधमूर्छितरागि तुटिगळन्नु कच्चिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -930,6 +1060,11 @@ And as soon as the discus came into his hands, skilled in speech the illustrious
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवु नराधिपरु गुट्टिनल्लिये वार्ष्णेयनन्नु प्रशंसिदरु. कॆलवरु सिट्टिगॆद्दरॆ इन्नु कॆलवरु मध्यस्थरागि उळिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -960,6 +1095,11 @@ And as soon as the discus came into his hands, skilled in speech the illustrious
 <details><summary>Ganguli</summary>
 
 As asked by his mother, a hundred offences (of his) were to be pardoned by me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रहृष्ट महर्षिगळु, महात्म ब्राह्मणरु मत्तु महाबलि पार्थिवरु केशवनिद्दल्लिगॆ होगि अवनन्नु स्तुतिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -995,6 +1135,11 @@ As asked by his mother, a hundred offences (of his) were to be pardoned by me.
 Even this was the boon she had asked, and even this I granted her.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवनु दमघोषात्मज आ वीर महीपतिय मरणक्रियॆगळन्नु नॆरवेरिसलु हेळिदनु. अवन शासनदंतॆ भ्रातृगळु नडॆदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवस्त्वब्रवीद् भ्रातॄन् सत्कारेण महीपतिम् ॥ ३४ ॥  
@@ -1023,6 +1168,11 @@ Even this was the boon she had asked, and even this I granted her.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थनु इतर वसुधाधिपरॊडनॆ आ महीपतिय पुत्रनन्नु चेदिय अधिपतियन्नागि अभिषेकिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1055,6 +1205,11 @@ Even this was the boon she had asked, and even this I granted her.
 That number, ye kings, hath become full.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नंतर कुरुराजन सर्वसमृद्ध क्रतुवु विपुल तेजस्सिनिंद नडॆयितु मत्तु युवकरल्लि संतोषवन्नु तंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स कुरुराजस्य क्रतुः सर्वसमृद्धिमान्।  
@@ -1080,6 +1235,11 @@ That number, ye kings, hath become full.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदर विघ्नवु शांतवागि, सुखदिंद आरंभगॊंडु, धनधान्यगळिंद कूडि, अन्न मत्तु बहुभक्षगळिंद कूडि, केशवनिंद सुरक्षितगॊंडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1909,6 +2069,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहु जनार्दननु आ महाक्रतु राजसूय यज्ञवन्नु समाप्तगॊळिसि, शांङ्रचक्रगदाधर शौरियु अवरन्नु रक्षिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समापयामास च तं राजसूयं महाक्रतुम्।  
@@ -1940,6 +2105,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And all the Kshatriya monarchs, having approached the virtuous Yudhishthira who had bathed after the conclusion of the sacrifice, said these words: 'By good fortune thou hast come out successful. O virtuous one, thou hast obtained the imperial dignity. O thou of the Ajamida race, by thee hath been spread the fame of thy whole race. And, O king of kings, by this act of thine, thou hast also acquired great religious merit. We have been worshipped by thee to the full extent of our desires.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवभृतनात धर्मराज युधिष्ठिरनन्नु समस्त पार्थिव क्षत्रियरु समीपिसि हेळिदरु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1975,6 +2145,13 @@ And all the Kshatriya monarchs, having approached the virtuous Yudhishthira who 
 We now tell thee that we are desirous of returning to our own kingdoms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“विभो! धर्मज्ञ! अदृष्टवशात् नीनु साम्राज्यवन्नु पडॆदिद्दीयॆ. आजमीढ! निन्निंद आजमीढर यसस्सु वृद्धिगॊंडिदॆ. राजेंद्र! धर्मज्ञ! ई कर्मदिंद नीनु अत्युन्नत धर्मवन्नु प्रतिपादिसिद्दीयॆ!
+
+नरव्याघ्र! नावु हिंदिरुगुत्तेवॆ! नमगिष्टवाद रीतियल्लि नावु सर्वरू सुपूजितरागिद्देवॆ. नावु नम्म राष्ट्रगळिगॆ होगुत्तिद्देवॆ. अनुज्ञॆयन्नु नीडबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या वर्धसि धर्मज्ञ साम्राज्यं प्राप्तवानसि।  
@@ -2006,6 +2183,13 @@ We now tell thee that we are desirous of returning to our own kingdoms.
 It behoveth thee to grant us permission.'
 
 "Hearing these words of the monarchs, king Yudhishthira the just, worshipping each as he deserved, commanded his brothers, saying, 'These monarchs had all come to us at their own pleasure. These chastisers of foes are now desirous of returning to their own kingdoms, bidding me farewell.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजर ई मातुगळन्नु केळिद धर्मराज युधिष्ठिरनु नृपतिगळन्नु यथार्हवागि सत्करिसि तन्न सहोदररॆल्लरिगू हेळिदनु:
+
+“ई ऎल्ल राजरू नम्ममेलिन प्रीतियिंद इल्लिगॆ बंदिद्दारॆ. ई परंतपरु नन्नन्नु बीळ्कॊंडु तम्म तम्म राष्ट्रगळिगॆ हॊरटिद्दारॆ. निमगॆ मंगळवागलि! ई नृपोत्तमरन्नु नम्म देशद गडियवरॆगॆ बिट्टु बन्नि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2053,6 +2237,11 @@ It behoveth thee to grant us permission.'
 Blest be ye, follow ye these excellent kings to the confines of our own dominions.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मचारि पांडवरु अण्णन वचनवन्नु नडॆसिकॊट्टरु मत्तु नृपतिमुख्यरन्नु ऒब्बॊब्बरन्नागि यथार्हवागि कळुहिसिकॊट्टरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातुर्वचनमाज्ञाय पाण्डवा धर्मचारिणः ।  
@@ -2082,6 +2271,11 @@ Blest be ye, follow ye these excellent kings to the confines of our own dominion
 <details><summary>Ganguli</summary>
 
 Hearing these words of their brother, the virtuous Pandava princes followed the kings, one after another as each deserved.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रतापि धृष्टद्युम्ननु विराटनन्नु कळुहिसिकॊट्टनु, महारथि धनंजयनु महात्म यज्ञसेननन्नु, महाबलि भीमसेननु भीष्म मत्तु दृतराष्ट्ररन्नु, महारथि वीर सहदेवनु द्रोण मत्तु अवन पुत्रनन्नु, नकुलनु राज सुबल मत्तु अवन पुत्रनॊंदिगॆ होदनु मत्तु द्रौपदेयरु सौभद्रनॊंदिगॆ पर्वतद महीपतिगळन्नु कळुहिसिकॊट्टरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2176,6 +2370,13 @@ And other bulls among Kshatriyas followed other Kshatriyas. And the Brahmanas by
 "After all the Kings and the Brahmanas had gone away, the powerful Vasudeva addressing Yudhishthira said,--'O son of the Kuru race, with thy leave, I also desire to go to Dwaraka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ क्षत्रियर्षभरु अन्य क्षत्रियरन्नू अनुसरिसि होदरु. सर्व विप्ररू कूड हीगॆ संपूजितरागि हिंदिरुगिदरु.
+
+भरतर्षभ! सर्व पार्थिवेंद्ररु हॊरटु होद नंतर प्रतापि वासुदेवनु युधिष्ठिरनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्वगच्छंस्तथैवान्यान् क्षत्रियान् क्षत्रियर्षभाः ।  
@@ -2201,6 +2402,11 @@ And other bulls among Kshatriyas followed other Kshatriyas. And the Brahmanas by
 <details><summary>Ganguli</summary>
 
 By great good fortune, thou hast accomplished the foremost of sacrifices--Rajasuya!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कुरुनंदन! निन्नन्नु बीळ्कॊंडु नानु द्वारकॆगॆ हिंदिरुगुत्तेनॆ. अदृष्ठवशात् नीनु क्रतुश्रेष्ठ राजसूयवन्नु पूरैसिद्दीयॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2234,6 +2440,11 @@ By great good fortune, thou hast accomplished the foremost of sacrifices--Rajasu
 Thus addressed by Janarddana, Yudhishthira replied, 'Owing to thy grace, O Govinda. I have accomplished the great sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मातुगळिगॆ धर्मराजनु मधुसूधननिगॆ हेळिदनु: “गोविंद! निन्न प्रसाददिंदले नानु ई क्रतुवन्नु पूरैसलु शक्यनागिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाचैवमुक्तस्तु धर्मराजो जनार्दनम् ।  
@@ -2259,6 +2470,11 @@ Thus addressed by Janarddana, Yudhishthira replied, 'Owing to thy grace, O Govin
 And it is owing to thy grace that the whole Kshatriya world having accepted my sway, had come hither with valuable tribute. O hero, without thee, my heart never feeleth any delight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न अनुग्रहदिंद समस्त क्षत्रिय पार्थिवरू नन्न वशदल्लि बंदु, कप्प काणिकॆगळन्नु तंदु नन्ननु मुख्यनन्नागि कंडिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रं समग्रमपि च त्वत्प्रसादाद् वशे स्थितम्।  
@@ -2282,6 +2498,11 @@ And it is owing to thy grace that the whole Kshatriya world having accepted my s
 <details><summary>Ganguli</summary>
 
 How can I, therefore, O hero, give thee, O sinless one, leave to go?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वीर! नीनिल्लदे ऎंदू नावु संतोषवन्नु हॊंदुवुदिल्ल. आदरू नीनु निन्न द्वारवती पुरिगॆ अवश्यवागियू होगबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2317,6 +2538,13 @@ How can I, therefore, O hero, give thee, O sinless one, leave to go?
 <details><summary>Ganguli</summary>
 
 But thou must have to go to the city of Dwaraka.' The virtuous Hari of worldwide fame, thus addressed by Yudhishthira, cheerfully went with his cousin to Pritha and said,--'O aunt, thy sons have now obtained the imperial dignity. They have obtained vast wealth and been also crowned with success. Be pleased with all this. Commanded by thee, O aunt, I desire to go to Dwaraka.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि धर्मात्म पृथुयश हरियु युधिष्ठिरनन्नॊडगॊंडु पृथॆयल्लिगॆ होगि प्रीतियिंद हेळिदनु:
+
+“अत्तॆ! निन्न मक्कळु इंदु साम्राज्यवन्नु ऒळ्ळॆयदागि पडॆदु सिद्धार्थरू वसुमंतरू आगिद्दारॆ. निनगॆ संतोषवागिरबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2358,6 +2586,11 @@ But thou must have to go to the city of Dwaraka.' The virtuous Hari of worldwide
 After this, Kesava bade farewell to Draupadi and Subhadra. Coming out then of the inner apartments accompanied by Yudhishthira, he performed his ablutions and went through the daily rites of worship, and then made the Brahmanas utter benedictions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्निंद अनुज्ञॆयन्नु पडॆदु द्वारकॆगॆ होगलु उत्सुकनागिद्देनॆ.” सुभद्रॆ-द्रौपदियरन्नू केशवनु भेटि माडि, युधिष्ठिरन सहित अंतःपुरवन्नु बिट्टनु. महाराज! स्नानमुगिसि, जपवन्नु माडि, ब्राह्मणरिंद स्वस्तिवाचगळन्नु केळिद नंतर सुंदर मोडदंतॆ काणुत्तिद्द सुकल्पित रथवन्नु दारुकनु कट्टि कृष्णनिद्दल्लिगॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुभद्रां द्रौपदीं चैव सभाजयत केशवः।  
@@ -2396,6 +2629,11 @@ After this, Kesava bade farewell to Draupadi and Subhadra. Coming out then of th
 <details><summary>Ganguli</summary>
 
 Then the mighty armed Daruka came there with a car of excellent design and body resembling the clouds. And beholding that Garuda-bannered car arrived thither, the high-souled one, with eyes like lotus leaves, walked round it respectfully and ascending on it set out for Dwaravati.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तार्क्षप्रवरकेतनवाद रथवु उपस्थितविद्दुदन्नु नोडि महात्मनु प्रतक्षिणॆमाडि मेलेरि, पुंडरीकाक्षनु द्वारवती पुरक्कॆ पयणिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2453,6 +2691,11 @@ Then the mighty armed Daruka came there with a car of excellent design and body 
 And king Yudhishthira the just, blessed with prosperity, accompanied by his brothers, followed on foot the mighty Vasudeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मराज युधिष्ठिरनु भ्रातृगळ सहित काल्नडुगॆयल्लि श्रीमान् वासुदेव महाबलियन्नु हिंबालिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (सात्यकिः कृतवर्मा च रथमारुह्य सत्वरौ।  
@@ -2498,6 +2741,11 @@ And king Yudhishthira the just, blessed with prosperity, accompanied by his brot
 Then Hari with eyes like lotus leaves, stopping that best of cars for a moment, addressing Yudhishthira the son of Kunti, said,--'O king of kings, cherishest thou thy subjects with ceaseless vigilance and patience. And as the clouds are unto all creatures, as the large tree of spreading bough is unto birds, as he of a thousand eyes is unto the immortals, be thou the refuge and support of thy relatives. And Krishna and Yudhishthira having thus talked unto each other took each other's leave and returned to their respective homes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुंडरीकाक्ष स्यंदनप्रवर हरियु स्वल्प समय रथवन्नु निल्लिसि कुंतीपुत्र युधिष्ठिरनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मुहूर्तं संगृह्य स्यन्दनप्रवरं हरिः।  
@@ -2525,6 +2773,13 @@ Then Hari with eyes like lotus leaves, stopping that best of cars for a moment, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“विशांपते! पर्जन्यनु भूतगळन्नु मत्तु महाद्रुमवु पक्षिगळन्नु हेगो हागॆ नित्यवू अप्रमत्तनागिद्दु प्रजॆगळन्नु पालिसु. अमररु सहस्राक्षनल्लिरुवंतॆ निन्न बांधवरु निन्नॊंदिगॆ उपजीविसलि.”
+
+परस्पररल्लि संविदवन्नु माडिकॊंडु कृष्णपांडवरिब्बरू अन्योन्यरिंद बीळ्कॊंडु तम्म तम्म मनॆगळ कडॆ हॊरटरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2575,6 +2830,11 @@ Then Hari with eyes like lotus leaves, stopping that best of cars for a moment, 
 And, O king, after the chief of the Satwata race had gone to Dwaravati, king Duryodhana alone, with king Suvala's son, Sakuni,--these bulls among men,--continued to live in that celestial assembly house.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! सात्वतप्रवर कृष्णनु द्वारवतिगॆ होगलु अवन दिव्य सभॆयल्लि राजा दुर्योधन मत्तु सौबल शकुनि - ई नरर्षभरिब्बरु उळिदुकॊंडरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गते द्वारवतीं कृष्णे सात्वतप्रवरे नृप ॥ ६७ ॥  
@@ -2585,6 +2845,13 @@ And, O king, after the chief of the Satwata race had gone to Dwaravati, king Dur
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! यदुवंशशिरोमणि श्रीकृष्णके द्वारका चले जानेपर भी राजा दुर्योधन तथा सुबलपुत्र शकुनि—ये दोनों नरश्रेष्ठ उस दिव्य सभाभवनमें ही रहे॥६७-६८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि शिशुपालवधपर्वदल्लि शिशुपालवध ऎन्नुव नलवत्तॆरडनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि सभापर्वदल्लि शिशुपालवधपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-1/18, उपपर्वगळु-26/100, अध्यायगळु-267/1995, श्लोकगळु-8614/73784
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

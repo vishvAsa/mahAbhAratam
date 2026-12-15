@@ -14,6 +14,11 @@ title_full = "136 विदुलाके उपदेशसे उसके �
 
 विदुलाके उपदेशसे उसके पुत्रका युद्धके लिये उद्यत होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+“राजनादवनु ऎंतहुदे आपत्तु बंदरू ऎंदू भयपडबारदु. ऒंदुवेळॆ हॆदरिदरू हॆदरिदवनंतॆ नडॆदुकॊळ्ळबारदु” ऎंदु तन्न मगनन्नु विदुलॆयु प्रचोदिसिदुदु (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "136 विदुलाके उपदेशसे उसके �
 <details><summary>Ganguli</summary>
 
 "The mother said, 'Into whatever calamity a king may fail, he should not still betray it. Beholding the king afflicted with fright, the whole kingdom, the army, the counsellors, all yield to fear, and all the subjects become disunited.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मातॆयु हेळिदळु: “राजनादवनु ऎंतहुदे आपत्तु बंदरू ऎंदू भयपडबारदु. ऒंदुवेळॆ हॆदरिदरू हॆदरिदवनंतॆ नडॆदुकॊळ्ळबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _माता बोली—_ पुत्र! कैसी भी आपत्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु हॆदरिदुदन्नु नोडि ऎल्लरू हॆदरुत्तारॆ. राष्ट्र, सेनॆ, मत्तु अमात्यरु निनगॆ विरुद्धवागिये माडुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -87,6 +102,11 @@ _माता बोली—_ पुत्र! कैसी भी आपत्
 <details><summary>Ganguli</summary>
 
 Some go and embrace the side of the enemy; others simply abandon the king; and others again, that had before been humiliated, strive to strike. They, however, that are intimate friends wait by his side, and though desiring his welfare yet from inability to do anything wait helplessly, like a cow whose calf hath been tethered. As friends grieve for friends that are plunged into distress, so those well-wishers also grieve upon beholding their lord plunged into grief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु शत्रुगळॊडनॆ ऒंदागुत्तारॆ. इतररु राज्यवन्नु त्यजिसुत्तारॆ. हिंदॆ अपमानितरादवरु अवनन्नु कॊल्ललू प्रयत्निसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -119,6 +139,11 @@ Some go and embrace the side of the enemy; others simply abandon the king; and o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अत्यंत आत्मीयरादवरु मात्र अवन सेवॆ माडुत्तिरुत्तारॆ. कट्टिहाकिद करुविनॊडनिरुव हसुविनंतॆ आ अशक्तरु ऒळ्ळॆयदन्ने आशिसुत्तिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -156,6 +181,11 @@ Some go and embrace the side of the enemy; others simply abandon the king; and o
 Even thou hast many friends whom thou hadst worshipped before. Even thou hast many friends after thy heart, who feel for thy kingdom and who desire to take a state of thy calamities on themselves. Do not frighten those friends, and do not suffer them to abandon thee on beholding thee afflicted with fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शोकिसुव बांधवरंतॆ अवरू कूड जॊतॆगॆ शोकिसुत्तारॆ. अंतह सुहृदयरु, हिंदॆ गौरविसल्पट्टवरु, निनगॆ यारादरू इद्दारॆये?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोचन्तमनुशोचन्ति पतितानिव बान्धवान् ।  
@@ -180,6 +210,11 @@ Even thou hast many friends whom thou hadst worshipped before. Even thou hast ma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारु राष्ट्रद अभिमानिगळो, यारु राजनु व्यसनदल्लिरुवाग सहायमाडलु बयसुत्तारो अंथह सुहृदयरन्नु दूरमाडबेड. अवरू निन्नन्नु अगलदिरलि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +244,11 @@ Even thou hast many friends whom thou hadst worshipped before. Even thou hast ma
 <details><summary>Ganguli</summary>
 
 Desiring to test thy might, manliness, and understanding, and wishing also to encourage thee, I have said all this for enhancing thy energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न प्रभाव, पौरुष मत्तु बुद्धियन्नु तिळिदुकॊंडे दुर्बलनंतिरुव निन्नन्नु बलवंतनागि ऎब्बिसि आश्वासनॆ नीडुवुदक्कागिये नानु निनगॆ ई रीति मातनाडिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -241,6 +281,11 @@ Desiring to test thy might, manliness, and understanding, and wishing also to en
 If thou understandest what I have said, and if all I have said appears proper and sufficient, then, O Sanjaya, muster thy patience and gird up thy lions for victory. We have a large number of treasure-houses unknown to thee. I alone know of their existence, and no other person. I will place all these at thy disposal. Thou hast also, O Sanjaya, more than one friend who sympathise with thee in thy joys and woes, and who, O hero, never retreat from the field of battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! नानु हेळिदुदॆल्लवन्नू चॆन्नागि अर्थमाडिकॊंडिरुवॆयादरॆ निन्न सौम्य स्वभाववन्नु बदलायिसि जयक्कागि ऎद्दु निल्लु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदेतत् संविजानासि यदि सम्यग् ब्रवीम्यहम्।  
@@ -264,6 +309,11 @@ If thou understandest what I have said, and if all I have said appears proper an
 <details><summary>Ganguli</summary>
 
 O grinder of foes, allies such as these, always play the part of faithful counsellors to a person who seeketh his own welfare and desireth to acquire what is agreeable to himself.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नम्मल्लि इन्नू अपार धनविदॆ. अदु निनगॆ तिळियदु. बेरॆयारिगू अल्लदे ननगॊब्बळिगे तिळिदिरुव अदन्नु नानु निनगॆ कॊडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -291,6 +341,11 @@ O grinder of foes, allies such as these, always play the part of faithful counse
 "Kunti continued, 'Hearing this speech of his mother fraught with excellent words, and sense, the despair that had overtaken Sanjaya's heart left instantly, although that prince was not gifted with great intelligence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! वीर! ऒब्बरल्ल निन्न नूरारु सुहृदयरु, सुख-दुःखगळल्लि जॊतॆगिरुव, युद्धदिंद पलायन माडदिरुववरु इद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सन्ति नैकतमा भूयः सुहृदस्तव संजय।  
@@ -310,6 +365,11 @@ O grinder of foes, allies such as these, always play the part of faithful counse
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुकर्शन! निन्न ऒळितन्ने बयसुव, युद्धमाडियादरू निन्न शत्रुविनिंद निनगिष्टवादुदन्नु कित्तु तरलु समर्थरादवरु निन्न सचिवरागबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -334,6 +394,11 @@ O grinder of foes, allies such as these, always play the part of faithful counse
 <details><summary>Ganguli</summary>
 
 And the son said, 'When I have thee that are so observant of my future welfare for my guide, I shall certainly either rescue my paternal kingdom that is sunk in water or perish in the attempt. During thy discourse I was almost a silent listener. Now and then only I interposed a word. It was, however, only with the view of drawing thee out, so that I might hear more on the subject.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगनु हेळिदनु: “सुचित्रार्थ पदाक्षरगळिंद कूडिद, कत्तलॆयन्नु कळॆयुव ई वाक्यवन्नु केळि याव स्वल्पचेतसनु ताने मेलेळुवुदिल्ल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -365,6 +430,11 @@ And the son said, 'When I have thee that are so observant of my future welfare f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुवॆंब नीरिनल्लि मुळुगि होगिरुव नन्न राज्यवन्नु उद्धरिसबेकु अथवा युद्धरूपद प्रपातदल्लि बिद्दु प्राणवन्नु नीगबेकॆंदु हेळि ननगॆ शिक्षकियागिरुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -398,6 +468,11 @@ I have not been satiated with thy words, like a person not satiated with drinkin
 "Kunti continued, 'Pierced by the wordy arrows of his mother, the son roused himself like a steed of proud mettle and achieved all that his mother had pointed out. When a king is afflicted by foes and overcome with despair, his minister should make him hear this excellent history that enhanceth energy and inspireth might.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु निन्न मातन्नु अर्थमाडिकॊंडरू इन्नू हॆच्चु केळुव आसॆयिंद नीनु हेळिदुदक्कॆ मत्तॆ मत्तॆ एनादरू विरोधवागि मातनाडि सुम्मनागुत्तिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं हि वचनं त्वत्तः शुश्रूषुरपरापरम्।  
@@ -426,6 +501,11 @@ I have not been satiated with thy words, like a person not satiated with drinkin
 <details><summary>Ganguli</summary>
 
 Indeed, this history is called Jaya and should be listened to by every one desirous of victory.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कष्टवन्नु अनुभविसिद्दुदरिंदले अमृतोपमवाद ई मातुगळन्नु केळलु अवकाशवायितु. केळुत्तिद्दरू इन्नष्टु केळबेकॆन्निसुत्तदॆ. ईग नानु शत्रुगळ दमनक्कू नम्म विजयक्कू बांधवरॊडनॆ कार्यगतनागुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -464,6 +544,11 @@ Indeed, this history is called Jaya and should be listened to by every one desir
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कुंतियु हेळिदळु: “मातिन बाणगळिंद चुच्चल्पट्टवनागि चावटियिंद हॊडॆयल्पट्ट उत्तम कुदुरॆयंतॆ अवनु अवळु हेळिदुदॆल्लवन्नू हागॆये माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदश्व इव स क्षिप्तः प्रणुन्नो वाक्यसायकैः।  
@@ -489,6 +574,11 @@ _कुन्ती कहती है—_ श्रीकृष्ण! मा�
 Indeed, having listened to it, one may soon subjugate the whole earth and grind his foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हेडिगळिगॆ भयंकरवू उत्तमरिगॆ तेजोवर्धनवू आद इदन्नु शत्रुपीडितनागि हताशनागिरुव राजनिगॆ मंत्रिगळु इदन्नु हेळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदमुद्धर्षणं भीमं तेजोवर्धनमुत्तमम् ।  
@@ -508,6 +598,11 @@ Indeed, having listened to it, one may soon subjugate the whole earth and grind 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जय ऎंब हॆसरिन ई इतिहासवन्नु जयवन्नु बयसुववरु केळबेकु. इदन्नु केळि महियन्नु जयिसुत्तानॆ मत्तु बेगने क्षत्रुगळन्नु मर्दिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -532,6 +627,11 @@ Indeed, having listened to it, one may soon subjugate the whole earth and grind 
 <details><summary>Ganguli</summary>
 
 This history causeth a woman to bring forth a heroic son, the woman quick with child that listeneth to it repeatedly, certainly giveth birth to a hero.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गर्भिणियरु इदन्नु केळिदरॆ वीर गंडुमक्कळन्नु पडॆयुत्तारॆ. सामान्यरु केळिदरू वीररागुत्तारॆ ऎन्नुवुदु निश्चय.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -568,6 +668,11 @@ This history causeth a woman to bring forth a heroic son, the woman quick with c
 The Kshatriya woman that listeneth to it bringeth forth a brave son of irresistible prowess, one that is foremost in learning, foremost in ascetic austerities, foremost in liberality, devoted to asceticism, blazing forth with Brahmic beauty, enumerable with the good, radiant with effulgence, endued with great might, blessed, a mighty car-warrior, possessed of great intelligence, irresistible (in battle), ever victorious, invincible, a chastiser of the wicked and a protector of all practisers of virtue.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गर्भिणि क्षत्रिणियु इदन्नु केळिदरॆ विद्याशूर, तपःशूर, दमशूर, तपस्विनि, ब्राह्म्यद श्रीयिंद बॆळगुव, साधुवाददिंद सम्मतनागिरुव, प्रकाशमाननाद, बलोपेतनाद, महाभाग, महारथ, धृष्टवंत, अनाधृष्ठ, जेतार, अपराजित, दुष्टर नियंतार, धर्मचारिगळ गोप्तार, वीर, सत्यपराक्रमिगॆ जन्म नीडुत्ताळॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्याशूरं तपःशूरं दानशूरं तपस्विनम्।  
@@ -581,6 +686,11 @@ The Kshatriya woman that listeneth to it bringeth forth a brave son of irresisti
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इसे सुनकर प्रत्येक क्षत्राणी विद्याशूर, तपःशूर, दानशूर, तपस्वी, ब्राह्मी शोभासे सम्पन्न, साधुवादके योग्य, तेजस्वी, बलवान्, परम सौभाग्यशाली, महारथी, धैर्यवान्, दुर्धर्ष विजयी, किसीसे भी पराजित न होनेवाले, दुष्टोंका दमन करनेवाले, धर्मात्माओंके रक्षक तथा सत्य-पराक्रमी वीर पुत्रको उत्पन्न करती है॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि विदुलापुत्रानुशासनसमाप्तियल्लि नूरामूवत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

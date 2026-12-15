@@ -14,6 +14,11 @@ title_full = "099 अगस्त्यजीका इल्वलके यह
 
 अगस्त्यजीका इल्वलके यहाँ धनके लिये जाना, वातापि तथा इल्वलका वध, लोपामुद्राको पुत्रकी प्राप्ति तथा श्रीरामके द्वारा हरे हुए तेजकी परशुरामजीको तीर्थस्नानद्वारा पुनः प्राप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तम्म वातापियन्नु जीर्णिसिकॊंड अगस्त्यनल्लि इल्वलनु बंद कारणवन्नु केळिकॊळ्ळुवुदु (1-8). अगस्त्यनु इल्वलनिंद तनगू मत्तु जॊतॆयल्लि बंदिरुव राजरिगू धनवन्नु पडॆदु लोपामुद्रॆयल्लिगॆ मरळिदुदु (9-16). अगस्त्यनिगॆ लोपामुद्रॆयल्लि दृढस्यु ऎंब मगन जनन (17-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "099 अगस्त्यजीका इल्वलके यह
 <details><summary>Ganguli</summary>
 
 "Lomasa said, 'When Ilwala learnt that those kings along with the great Rishi had arrived on the confines of his domain, he went out with his ministers and worshipped them duly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “नृपरॊंदिगॆ महर्षियु बंदिद्दानॆ ऎंदु तिळिद इल्वलनु अमात्यरॊंदिगॆ तन्न राज्यद गडियवरॆगू बंदु अवरन्नु पूजिसि बरमाडिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _लोमशजी कहते हैं—_ राजन्! इल्वल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! आ असुरश्रेष्ठनु अवरिगॆ आतिथ्यवन्नु नीडिदनु मत्तु तन्न तम्म वातापियन्ने अडुगॆ माडि अवरिगॆ बडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां ततोऽसुरश्रेष्ठस्त्वातिथ्यमकरोत् तदा ।  
@@ -82,6 +97,11 @@ _लोमशजी कहते हैं—_ राजन्! इल्वल�
 <details><summary>Ganguli</summary>
 
 And that prince of Asuras received them hospitably, entertaining them, O son of the Kuru race, with well dressed meat supplied by his brother Vatapi (transformed into a ram). Then all those royal sages, beholding the mighty Asura Vatapi, who had been transformed into a ram thus cooked for them, became sad and cheerless and were nearly deprived of themselves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग ऎल्ल राजर्षिगळू महासुर वातापियन्नु कुरिय मांसदंतॆ अडुगॆमाडिद्दुदन्नु नोडि विषण्णरागि मूर्छितरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -111,6 +131,13 @@ And that prince of Asuras received them hospitably, entertaining them, O son of 
 But that best of Rishis--Agastya--addressing those royal sages, said, 'Yield ye not to grief, I will eat up the great Asura.' And the mighty Rishi then sat himself down on an excellent seat, and the prince of Asuras, Ilwala, began to distribute the food smilingly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिसत्तम अगस्त्यनु आ राजर्षिगळिगॆ हेळिदनु: “विषादिस बेडि. ई महासुरनन्नु नानु तिन्नुत्तेनॆ!”
+
+महामुनियु उत्तम आसनवन्नु हिडिदु कुळितुकॊंडनंतर दैत्येंद्र इल्वलनु नसुनगुत्ता बडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाब्रवीदगस्त्यस्तान् राजर्षीनृषिसत्तमः ।  
@@ -138,6 +165,11 @@ But that best of Rishis--Agastya--addressing those royal sages, said, 'Yield ye 
 And Agastya ate up the whole of the meat supplied by Vatapi (transformed into a ram). And after the dinner was over, Ilwala began to summon his brother. But thereupon a quantity of air alone came out of the illustrious Rishi's stomach, with a sound that was as loud, O child, as the roar of the clouds. And Ilwala repeatedly said, 'Come out, O Vatapi!' Then that best of Munis--Agastya--bursting out in laughter, said, 'How can he come out?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अगस्त्यनु वातापियन्नु संपूर्णवागि भुंजिसिदनु. अवनु ऊटवन्नु मुगिसिद नंतर असुर इल्वलनु तन्न तम्मनन्नु कूगि करॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अगस्त्य एव कृत्स्नं तु वातापिं बुभुजे ततः।  
@@ -157,6 +189,11 @@ And Agastya ate up the whole of the meat supplied by Vatapi (transformed into a 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग महात्म अगस्त्यनु तेगु बिट्टनु. आ महासुरनन्नु जीर्णगॊळिसिकॊंडिदुदन्नु कंडु इल्वलनु विषण्णनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +260,11 @@ I have already digested that great Asura.' And beholding his brother already dig
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु अमात्यरॊंदिगॆ कैजोडिसि हीगॆ हेळिदनु: “नीवु इल्लिगॆ याव कारणदिंद बंदिद्दीरि? नानु निमगॆ एनु माडबेकु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राञ्जलिश्च सहामात्यैरिदं वचनमब्रवीत् ।  
@@ -248,6 +290,11 @@ I have already digested that great Asura.' And beholding his brother already dig
 And Agastya smilingly answered Ilwala, saying, 'We know thee, O Asura, to be possessed of great power and also enormous wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अगस्त्यनु नसुनगुत्ता उत्तरिसिदनु: “असुर! नीनु तुंबा धनेश्वरनॆंदु नावॆल्लरू तिळिदिद्देव्तॆ
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्युवाच ततोऽगस्त्यः प्रहसन्निल्वलं तदा।  
@@ -267,6 +314,11 @@ And Agastya smilingly answered Ilwala, saying, 'We know thee, O Asura, to be pos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ननगॆ धनद तुंबा अवश्यकतॆयिदॆ. इन्नॊब्बरिगॆ हिंसॆयागद रीतियल्लि निन्न धनद भागवॊंदन्नु यथाशक्तियागि नीडु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -291,6 +343,11 @@ And Agastya smilingly answered Ilwala, saying, 'We know thee, O Asura, to be pos
 <details><summary>Ganguli</summary>
 
 These kings are not very wealthy while my need also of wealth is great.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ ऋषिगॆ नमस्करिसि इल्वलनु हेळिदनु: “नानु एनन्नु कॊडबेकॆंदिरुवॆनो अदु निनगॆ तिळिदिद्दरॆ आ संपत्तन्नु निनगॆ नीडुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -323,6 +380,11 @@ These kings are not very wealthy while my need also of wealth is great.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अगस्त्यनु हेळिदनु: “असुर! महासुर! प्रतियॊब्ब राजनिगू नीनु हत्तु सहस्र गोवुगळन्नु मत्तु अष्टे सुवर्णगळन्नु नीडबेकॆंदु नीनु बयसिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गवां दशसहस्राणि राज्ञामेकैकशोऽसुर ।  
@@ -346,6 +408,11 @@ _अगस्त्यजीने कहा—_ महान् असुर! �
 <details><summary>Ganguli</summary>
 
 Give us what thou canst, without injuring others.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महासुर! ननगॆ इदर ऎरडु पट्टु मत्तु बंगारद रथवन्नू, मनोवेगदल्लि होगुव ऎरडु कुदुरॆगळन्नू  नीडलु बयसुत्तीयॆ. तक्षणवे रथवन्नु परीक्षिसु - अदु संपूर्णवागि बंगारदिंद माडिरबेकु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -431,6 +498,11 @@ _अगस्त्यजीने कहा—_ महादैत्य! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “कौंतेय! आ रथवु संपूर्णवागि बंगारदिंद माडिदुदॆंदु परीक्षिसलायितु. अनंतर आ दैत्यनु बहळ व्यथॆयिंद आ अधिक संपत्तन्नु नीडिदनु. विवाज मत्तु सुवाज ऎंब कुदुरॆगळन्नु रथक्कॆ कट्टलायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जिज्ञास्यमानः स रथः कौन्तेयासीद्धिरण्मयः।  
@@ -466,6 +538,13 @@ _लोमशजी कहते हैं—_ कुन्तीनन्दन
 <details><summary>Ganguli</summary>
 
 Hearing this Agastya said, 'O great Asura, thou hast even purposed to give unto each of these kings ten thousand kine and as many gold coins. And unto me thou hast purposed to give twice as much, as also a car of gold and a couple of horses fleet as thought. If thou enquirest now, thou wilt soon learn that your car is made of gold.' Thereupon, O son of Kunti, Ilwala made enquiries and learnt that the car he had intended to give away was really a golden one. And the Daitya then with a sad heart, gave away much wealth and that car, unto which were yoked two steeds called Virava and Surava. And those steeds, O Bharata, took those kings and Agastya and all that wealth to the asylum of Agastya within the twinkling of an eye. And those royal sages then obtaining Agastya's permission, went away to their respective cities. And Agastya also (with that wealth) did all that his wife Lopamudra had desired. And Lopamudra then said, 'O illustrious one, thou hast now accomplished all my wishes. Beget thou a child on me that shall be possessed of great energy.' And Agastya replied unto her, saying, 'O blessed and beauteous one, I have been much gratified with thy conduct. Listen thou unto me as regards the proposal I make in respect of thy offspring. Wouldst thou have a thousand sons, or a century of sons each equal to ten, or ten sons equal each to an hundred, or only one son who may vanquish a thousand?' Lopamudra answered, 'Let me have one son equal unto a thousand, O thou endued with wealth of asceticism! One good and learned son is preferable to many evil ones.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! कण्णु मुच्चि बिडुवुदरॊळगॆ आ संपत्तन्नु अगस्त्यन आश्रमक्कॆ तरलायितु. आग अगस्त्यनु ऎल्ल राजरन्नू बीळ्कॊंडनु.
+
+अगस्त्यनिंद बीळ्कॊंड राजर्षिगळु तॆरळिदरु. मत्तु आ मुनियु लोपामुद्रॆयु बयसिदंतॆ ऎल्लवन्नू माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -508,6 +587,11 @@ Hearing this Agastya said, 'O great Asura, thou hast even purposed to give unto 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोपामुद्रॆयु हेळिदळु: “भगवन्! नन्न ऎल्ल बयकॆगळन्नू पूरैसिद्दीयॆ. ईग महा वीर्यशालियाद मगनन्नु नन्नल्लि हुट्टिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतवानसि तत् सर्वं भगवन्‌ मम काङ्क्षितम्।  
@@ -538,6 +622,11 @@ _लोपामुद्रा बोली—_ भगवन्! मेरी �
 "Lomasa continued, 'Saying, 'So be it,' that pious Muni thereupon knew his devout wife of equal behaviour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अगस्त्यनु हेळिदनु: “कल्याणि! शोभने! निन्न नडवळिकॆयिंद नानु संतुष्टनागिद्देनॆ. निन्न संतानद कुरितु नानु एनन्नु योचिसुत्तिद्देनॆ ऎन्नुवुदन्नु हेळुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुष्टोऽहमस्मि कल्याणि तव वृत्तेन शोभने।  
@@ -557,6 +646,11 @@ _अगस्त्यजीने कहा—_ शोभामयी कल्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु ऒंदु साविर पुत्ररन्नु बयसुत्तीया अथवा प्रतियॊब्बरू हत्तु मक्कळिगॆ समराद नूरु मक्कळन्नु बयसुत्तीया अथवा प्रतियॊब्बरू नूरु मक्कळिगॆ समनाद हत्तु मक्कळन्नु बयसुत्तीया अथवा साविर मक्कळिगॆ समनाद ओर्वने मगनन्नु बयसुत्तीया?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -593,6 +687,11 @@ _अगस्त्यजीने कहा—_ शोभामयी कल्
 And after she had conceived, he retired into the forest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोपामुद्रॆयु हेळिदळु: “तपोधन! साविर मक्कळिगॆ समनाद ओर्वने पुत्रनु बेकु. ऒळ्ळॆयतनविरुव सहस्रारु मक्कळिगिंत विद्वांसनू साधुवू आद ऒब्बने मगनु श्रेयस्कर.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रसम्मितः पुत्र एकोऽप्यस्तु तपोधन।  
@@ -621,6 +720,11 @@ _लोपामुद्रा बोली—_ तपोधन! मुझे �
 <details><summary>Ganguli</summary>
 
 And after the Muni had gone away, the foetus began to grow for seven years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “हागॆये आगलि ऎंदु मातुकॊट्ट मुनियु सरियाद समयदल्लि श्रद्धावंतनागि श्रद्धावंत समशीलॆयॊडनॆ कूडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -654,6 +758,11 @@ _लोमशजी कहते हैं—_ राजन्! तब ‘तथ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गर्भवन्नु नीडि अवनु वनवन्नु सेरिदनु. अवनु वनक्कॆ होगलु, गर्भवु एळु वर्षगळ पर्यंत बॆळॆयितु. भारत! एळु वर्षगळु कळॆद नंतर दृडस्यु ऎंब हॆसरिन शक्तियिंद उरियुत्तिरुव महाकवियु, उपनिषत्तुगळ जॊतॆ महायश वेदगळन्नु जपिसुत्ता जनिसिदनु. आ तेजस्वि महानृषियु अगस्त्यन मगनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -741,6 +850,11 @@ And the great Brahmana and illustrious ascetic, endued with mighty energy, took 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बालकनागिद्दागले आ तेजस्वियु तन्न तंदॆय मनॆयल्लि भारवाद इंधनगळन्नु हॊत्तु तरुत्तिरुवुदरिंद अवनु इध्मवाहनॆंदु करॆयल्पट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स बाल एव तेजस्वी पितुस्तस्य निवेशने।  
@@ -764,6 +878,11 @@ And the great Brahmana and illustrious ascetic, endued with mighty energy, took 
 <details><summary>Ganguli</summary>
 
 And the Muni, beholding his son possessed of such virtues, became highly glad.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति समर्थनागिरुव मगनन्नु नोडि मुनियु संतोषगॊंडनु. राजन्! हीगॆ अवन पितृगळु अवरु बयसिद लोकगळन्नु पडॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -819,6 +938,11 @@ And the Muni, beholding his son possessed of such virtues, became highly glad.
 <details><summary>Ganguli</summary>
 
 Indeed, O king, this is the asylum graced with numerous beauties, of that Agastya who had slain Vatapi of Prahrada's race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदु ख्यात अगस्तन आश्रम. इल्लि सर्व ऋतुगळल्लि हूवुगळु अरळुत्तवॆ. ई रीतियल्लि अगस्तनिंद वातापियु नाशगॊंडनु ऎंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -900,6 +1024,13 @@ The sacred Bhagirathi, adored by gods and Gandharvas gently runneth by, like a b
 <details><summary>Ganguli</summary>
 
 Bathe ye as ye like in this sacred river, ye son of Pandu!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवन आश्रमवु रमणीयवू, विशिष्ठवू आगिदॆ. इदे पुण्य भागीरथी नदि. इल्लि निनगिष्टवादष्टु स्नानमाडबहुदु[^bmr_03_097_97_1].”
+
+[^bmr_03_097_97_1]: ई श्लोकद नंतर गोरखपुर संपुटदल्लि 40 श्लोकगळल्लि जामदग्नि रामन तेजोवधॆय कुरिताद कथॆयिदॆ. पुणॆय संपुटदल्लि सेरिसिल्लदिरुव ई श्लोकगळन्नु अनुबंध 3रल्लि नीडलागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1686,6 +1817,11 @@ Even this O child, was what befell Rama of spotless deeds in days in of yore, af
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तात महाराज युधिष्ठिर! इस प्रकार पूर्वकालमें अनायास ही महान् कर्म करनेवाले परशुराम विष्णुस्वरूप श्रीरामचन्द्रजीसे भिड़कर इस दशाको प्राप्त हुए थे॥७१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि अगस्त्योपाख्यानदल्लि तॊंभत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

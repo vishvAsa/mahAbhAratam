@@ -14,6 +14,11 @@ title_full = "122 महर्षि च्यवनको सुकन्या
 
 महर्षि च्यवनको सुकन्याकी प्राप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दीर्घकालदिंद तपस्सन्नाचरिसुत्तिद्द भृगुमहर्षिय मग च्यवनन सुत्त हुत्तवु बॆळॆदुदु (1-4). बहुकालद नंतर अदे प्रदेशक्कॆ राज शर्यातियु तन्न मगळु सुकन्यॆयन्नू सेरि नाल्कुसाविर स्त्रीयरॊंदिगॆ विहारक्कागि बंदुदु (5-6). कुतूहलदिंद हुत्तदॊळगिनिंद हॊळॆयुत्तिद्द च्यवनन कण्णुगळन्नु सुकन्यॆयु मुळ्ळिनिंद चुच्चिदुदु (7-12).  कोपिष्टनाद च्यवननु शर्यातिय सैनिकर मलमूत्रगळन्नु निल्लिसिदुदु (13). सुकन्यॆयु तिळियदे तानु माडिदुदन्नु तिळिसलु, च्यवनन केळिकॆयंतॆ सुकन्यॆयन्नु अवनिगॆ विवाहमाडि कॊट्टिदुदु (14-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,15 @@ title_full = "122 महर्षि च्यवनको सुकन्या
 <details><summary>Ganguli</summary>
 
 "Lomasa said, 'A son was born to the great saint Bhrigu, Chyavana by name.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “भृगु महर्षिगॆ च्यवन भार्गवनॆंब हॆसरिन मगनिद्दनु[^bmr_03_122_122_1] मत्तु आ महाद्युतियु इदे सरोवरद बळि तपस्सन्नाचरिसुत्तिद्दनु.
+
+[^bmr_03_122_122_1]: च्यवनन जन्मकथॆयु आदिपर्वदल्लिदॆ.
+
+पांडव! विशांपते! आ महातेजस्वियु वीरासनदल्लि अचलवागिद्दु ऒंदे स्थळदल्लि बहळष्टु काल निंतु तपस्सन्नाचरिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +79,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! बहु समयद नंतर अवन मेलॆ बळ्ळिगळु बॆळॆदु, इरुवॆगळ तंडवु वासमाडुव हुत्तवादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वल्मीकोऽभवदृषिर्लताभिरिव संवृतः ।  
@@ -84,6 +103,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आ धीमंतनु ऎल्लॆडॆयिंदलू हुत्तदिंद मुच्चिकॊंडु मण्णिन राशियंतॆ आदनु. राजन्! हुत्तदिंद अवरिसल्पट्ट अवनु तपस्सन्नु तपिसुत्तले इद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -105,6 +129,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दीर्घकालदवरॆगॆ हीगिरलु, शर्याति ऎंब हॆसरिन राजनु ई उत्तम रम्य सरोवरक्कॆ विहरिसलु बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ दीर्घस्य कालस्य शर्यातिर्नाम पार्थिवः।  
@@ -124,6 +153,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अवनॊंदिगॆ नाल्कु साविर स्त्रीयरिद्दरु. अवरल्लि ऒब्बळु सुकन्या ऎंब हॆसरिन अवन शुभ्रॆ मगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +185,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सखियरिंद सुत्तुवरॆदु सर्वाभरण भूषितळागि अल्लिये तिरुगाडुत्तिद्द अवळु अल्लिये इद्द भार्गवन हुत्तवन्नु नोडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा सखीभिः परिवृता दिव्याभरणभूषिता।  
@@ -170,6 +209,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि आ सुंदर हल्लिनवळु मनोरम गिडमरगळन्नु गमनविट्टु नोडुत्ता तन्न सखिगळॊंदगूडि तिरुगाडिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +243,13 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रूपदल्लि मत्तु वयस्सिनल्लि मदनन मत्तेरिद अवळु तुंबा हूबिट्टु भारवागि बग्गिद्द काडु मरगळ रॆंबॆगळन्नु मुरिय तॊडगिदळु.
+
+ऒंदे वस्त्रवन्नुट्टु अलंकृतळागि मिंचिनंतॆ ओडाडुत्तिरुव, सखियरिल्लदे ऒब्बळे इरुव अवळन्नु धीमंत भार्गवनु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रूपेण वयसा चैव मदनेन मदेन च।  
@@ -220,6 +271,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ निर्जनप्रदेशदल्लि अवळन्नु कंड परमद्युति, बायॊणगिद, ब्रह्मर्षि तपोबलसमन्वित च्यवननु नोडि संतोषगॊंडनु. आ कल्याणियन्नु उद्देशिसि मातनाडिसिदरॆ अवळिगॆ अदु केळदायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +315,15 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! म�
 <details><summary>Ganguli</summary>
 
 And he, of an exceedingly resplendent form, began to practise austerities by the side of yonder lake.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग सुकन्यॆयु हुत्तदल्लि भार्गवन कण्णुगळन्नु कंडु कुतूहलदिंद मोहवु बुद्धियन्नु आवरिसलु इदु एनिरबहुदु ऎंदु हेळुत्ता मुळ्ळिनिंद आ कण्णुगळन्नु चुच्चिदळु.
+
+अवळु कण्णुगळन्नु हीगॆ चुच्चलु मॊदले कोपिष्टनागिद्द अवनु अत्यंत कुपितनागि शर्यातिय सैनिकर मलमूत्रगळन्नु निल्लिसिदनु. अनंतर तन्न सेनॆयु मलबद्धतॆ मत्तु मूत्र बद्धतॆगळिंद बळलुत्तिरुवुदन्नु नोडि राजनु अदु एकॆ हागायितॆंदु प्रश्निसतॊडगिदनु.
+
+“तपोनिरतनागिरुव वृद्धनाद मत्तु विशेषवागि कोपिष्टनाद महात्म भार्गवनिगॆ इंदु माडबारद्दन्नु माडिदवरु यारु? तिळिदु अथवा तिळियदे माडिदुदॆल्लवन्नू ननगॆ वरदिमाडि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -328,6 +393,21 @@ And he, of an exceedingly resplendent form, began to practise austerities by the
 And, O Pandu's son! O protector of men! he of mighty energy assumed the posture called Vira, quiet and still like an inanimate post, and for a long period, remained at the same spot of ground. And he was turned into an anthill covered over with creepers. And after the lapse of a long period, swarms of ants enveloped him. And covered all over with ants, the sagacious saint looked exactly like a heap of earth. And he went on practising austerities, enveloped on all sides with that ant-hill. Now after the lapse of a long space of time, that ruler of earth, Saryati by name, for amusement visited this pleasant and excellent lake. With him were four thousand females, espoused by him, O son of Bharata's race! there was also his only daughter endued with beautiful brows, named Sukanya. She surrounded by her maids, and decked out with jewels fit for the celestials, while walking about, approached the anthill where Bhrigu's son was seated. And surrounded by her maids, she began to amuse herself there, viewing the beautiful scenery, and looking at the lofty trees of the wood. And she was handsome and in the prime of her youth; and she was amorous and bent on frolicking. And she began to break the twigs of the forest trees bearing blossoms. And Bhrigu's son endued with intelligence beheld her wandering like lightning, without her maids, and wearing a single piece of cloth and decked with ornaments. And seeing her in the lone forest, that ascetic of exceeding effulgence was inspired with desire. And that regenerate Rishi possessing ascetic energy, who had a low voice, called the auspicious one,--but she heard him not. Then seeing the eyes of Bhrigu's son from the ant-hill, Sukanya from curiosity and losing her sense, said, 'What is this?'--and with thorns pierced the eyes (of the Rishi). And as his eyes being pierced by her, he felt exceeding pain and became wroth. And (from anger) he obstructed the calls of nature of Saryati's forces. And on their calls of nature being obstructed, the men were greatly afflicted. And seeing this state of things, the king asked. 'Who is it that hath done wrong to the illustrious son of Bhrigu, old and ever engaged in austerities and of wrathful temper? Tell me quick if ye know it'. The soldiers (thereupon) answered him saying, 'We do not know whether any one hath done wrong to the Rishi. Do thou, as thou list, make a searching enquiry into the matter. Thereupon that ruler of earth, using (as he saw occasion) both menace and conciliation, asked his friends (about the circumstance). But they too did not know anything. Seeing that the army was distressed owing to the obstruction of the calls of nature, and also finding her father aggrieved, Sukanya said, 'Roving in the forest, I lighted in the ant-hill here upon some brilliant substance. Thereupon taking it for a glow-worm I neared it, and pierced it (with thorns); Hearing this Saryati immediately came to the ant-hill, and there saw Bhrigu's son, old both in years and austerities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग सैनिकरॆल्लरू हेळिदरु: “नावु यारू अपकृतियन्नु माडिद्दुदु गॊत्तिल्ल. निमगिष्टविद्दरॆ नीवे कंडुकॊळ्ळबेकु.”
+
+अनंतर राजनु स्वतः साम मत्तु उग्र विधानगळन्नु बळसि तन्न गुंपिनल्लिद्द ऎल्लरन्नू, मित्रगणगळन्नू, प्रश्निसिदनु.
+
+आ सेनॆयु मलबद्धतॆयिंद पीडॆगॊळपट्टु दुःखिसुत्तिरुवुदन्नु मत्तु तन्न तंदॆयू दुःखितनागिरुवुदन्नु गमनिसि सुकन्यॆयु हीगॆ हेळिदळु:
+
+“नानु तिरुगाडुत्तिरुवाग हुत्तद ऒळगिंद हॊरसूसुव बॆंकियतॆ हॊळॆयुत्तिरुवुदन्नु नोडिदॆनु. अदॊंदु बॆंकिय हुळुवागिरबहुदु ऎंदु तिळिदु अदन्नु चुच्चिदॆनु.”
+
+इदन्नु केळिद शर्यातियु कूडले हुत्तदॆडॆगॆ धाविसिदनु मत्तु अल्लि तपोवृद्धनू वयोवृद्धनू आगिद्द भार्गवनन्नु कंडनु.
+
+राजनु कैमुगिदु “अज्ञानदिंद बालकियु माडिदुदन्नु, सेनॆगोस्करवागि क्षमिसबेकु” ऎंदु याचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वोपायैर्यथाकामं भवांस्तदधिगच्छतु ।  
@@ -379,6 +459,11 @@ And, O Pandu's son! O protector of men! he of mighty energy assumed the posture 
 Then the lord of earth with joined hands, besought (the ascetic) saying, 'It behoveth thee to forgive what my daughter through ignorance and greenness, hath done unto thee."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग भार्गव च्यवननु राजनिगॆ हेळिदनु: “राजन्! महीपाल! रूप मत्तु औदार्यगळिंद कूडिद आदरॆ लोभ मोहगळिगॆ सिलुकिद निन्न ई मगळन्नु नीनागिये ननगॆ कॊट्टरॆ निन्नन्नु क्षमिसुत्तेनॆ. सत्यवन्ने हेळुत्तिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अज्ञानाद् बालया यत् ते कृतं तत् क्षन्तुमर्हसि।  
@@ -415,6 +500,11 @@ Chyavana the son of Bhrigu, addressed the monarch saying, 'Disregarding me, this
 Lomasa said, "Hearing the words of the sage, Saryati, without pausing, bestowed his daughter on the high-souled Chyavana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिय मातन्नु आज्ञॆयॆंदु तिळिदु शर्यातियु एनू विचारमाडदे आ महात्म च्यवननिगॆ तन्न मगळन्नु कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषेर्वचनमाज्ञाय शर्यातिरविचारयन् ।  
@@ -434,6 +524,11 @@ _लोमशजी कहते हैं—_ च्यवन ऋषिका �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ कन्यॆयन्नु स्वीकरिसि च्यवननु शांतनादनु. क्षमॆयन्नु पडॆद राजनु सैन्यदॊंदिगॆ मरळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -458,6 +553,11 @@ _लोमशजी कहते हैं—_ च्यवन ऋषिका �
 <details><summary>Ganguli</summary>
 
 Having received the hand of that girl, the holy one was pleased with the king. And having won the Rishi's grace, the king went to his city, accompanied by his troops. And the faultless Sukanya also having obtained that ascetic for her husband, began to tend him, practising penances, and observing the ordinance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनिंदितॆ सुकन्यॆयू कूड तपस्वियन्नु पतियन्नागि पडॆदु प्रीति, तपस्सु, नियमगळिंद नित्यवू अवन सेवॆ माडिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -485,6 +585,11 @@ Having received the hand of that girl, the holy one was pleased with the king. A
 And that one of a graceful countenance, and void of guile worshipped Chyavana, and also ministered unto guests, and the sacred fire."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बेगनॆ एनू तकरारिल्लदे अग्नि मत्तु अतिथिगळ शुश्रूषॆयन्नु माडुत्ता आ शुभाननॆयु च्यवननॊंदिगॆ संतोषपट्टळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्नीनामतिथीनां च शुश्रूषुरनसूयिका ।  
@@ -494,6 +599,11 @@ And that one of a graceful countenance, and void of guile worshipped Chyavana, a
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सुमुखी सुकन्या किसीके गुणोंमें दोष नहीं देखती थी। वह त्रिविध अग्नियों और अतिथियोंकी सेवामें तत्पर हो शीघ्र ही महर्षि च्यवनकी आराधनामें लग गयी॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि सौकन्यदल्लि नूराइप्पत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

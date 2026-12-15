@@ -20,6 +20,11 @@ title_full = "072 मेनका-विश्वामित्र-मिलन
 
 मेनका-विश्वामित्र-मिलन, कन्याकी उत्पत्ति, शकुन्त पक्षियोंके द्वारा उसकी रक्षा और कण्वका उसे अपने आश्रमपर लाकर शकुन्तला नाम रखकर पालन करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विश्वामित्र-मेनकॆयरल्लि हॆण्णु मगुविन जनन (1-5). हुट्टिद मगुवन्नु अरण्यदल्लिये तॊरॆदु होगलु, कण्वनु मगुवन्नु तंदु, शकुंतलॆयॆंदु साकिदुदु (6-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "072 मेनका-विश्वामित्र-मिलन
 (Sambhava Parva continued)
 
 Kanwa continued, 'And Sakra, thus addressed by her, then commanded him who could approach every place (viz., the god of the wind) to be present with Menaka at the time she would be before the Rishi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शकुंतलॆयु हेळिदळु: ““अवळु हीगॆ हेळिद नंतर, मेनकॆयु ऋषिय सन्निधियल्लिरुवाग वायुवू कूड अल्लिरुवंतॆ शक्रनु आदेशवन्नित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _(शकुन्तला दुष्यन्तसे कहती है—
 <details><summary>Ganguli</summary>
 
 And the timid and beautiful Menaka then entered the retreat and saw there Viswamitra who had burnt, by his penances, all his sins, and was engaged still in ascetic penances. And saluting the Rishi, she then began to sport before him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर भीरु वरारोहॆ मेनकॆयु तपस्सिनिंद तन्न पापगळन्नॆल्ल भस्ममाडिकॊंडु तपस्सिनल्लि तॊडगिद्द विश्वामित्रन आश्रमक्कॆ बंदु अवनन्नु नोडिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -103,6 +118,11 @@ And the timid and beautiful Menaka then entered the retreat and saw there Viswam
 And just at that time Marut robbed her of her garments that were white as the Moon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु अभिवादिसि अवळु ऋषिसन्निधियल्लि आटवाडलु तॊडगिदळु. अदे समयदल्लि मारुतनु अवळ शशिसन्निभ वस्त्रवन्नु हारिसिबिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवाद्य ततः सा तं प्राक्रीडदृषिसंनिधौ।  
@@ -126,6 +146,11 @@ And just at that time Marut robbed her of her garments that were white as the Mo
 <details><summary>Ganguli</summary>
 
 And she thereupon ran, as if in great bashfulness, to catch hold of her attire, and as if she was exceedingly annoyed with Marut.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ वरवर्णिनियु नाचुत्ता मारुतन ई क्रियॆयिंद सिडुकिद्दाळो ऎंदु तोरुवंतॆ तन्न वस्त्रवन्नु हिडियलु अदर हिंदॆ ओडतॊडगिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -159,6 +184,11 @@ And she thereupon ran, as if in great bashfulness, to catch hold of her attire, 
 <details><summary>Ganguli</summary>
 
 And she did all this before the very eyes of Viswamitra who was endued with energy like that of fire. And Viswamitra saw her in that attitude. And beholding her divested of her robes, he saw that she was of faultless feature. And that best of Munis saw that she was exceedingly handsome, with no marks of age on her person.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदे समयदल्लि मुनिसत्तमनु आ नग्न मेनकॆयु यावुदे रीतिय वयस्सिन गुरुते इल्लद अतीव सुंदरि ऎन्नुवुदन्नु गमनिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -199,6 +229,11 @@ And she did all this before the very eyes of Viswamitra who was endued with ener
 <details><summary>Ganguli</summary>
 
 And beholding her beauty and accomplishments that bull amongst Rishis was possessed with lust and made a sign that he desired her companionship.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळ रूपगुणवन्नु कंडु आ विप्रर्षभनु कामवशनागि अवळ संसर्गवन्नु बयसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -247,6 +282,15 @@ And beholding her beauty and accomplishments that bull amongst Rishis was posses
 <details><summary>Ganguli</summary>
 
 And he invited her accordingly, and she also of faultless features expressed her acceptance of the invitation. And they then passed a long time there in each other's company. And sporting with each other, just as they pleased, for a long time as if it were only a single day, the Rishi begat on Menaka a daughter named Sakuntala. And Menaka (as her conception advanced) went to the banks of the river Malini coursing along a valley of the charming mountains of Himavat. And there she gave birth to that daughter. And she left the new-born infant on the bank of that river and went away. And beholding the new-born infant lying in that forest destitute of human beings but abounding with lions and tigers, a number of vultures sat around to protect it from harm. No Rakshasas or carnivorous animals took its life. Those vultures protected the daughter of Menaka. I went there to perform my ablution and beheld the infant lying in the solitude of the wilderness surrounded by vultures. Bringing her hither I have made her my daughter. Indeed, the maker of the body, the protector of life, the giver of food, are all three, fathers in their order, according to the scriptures. And because she was surrounded in the solitude of the wilderness, by Sakuntas (birds), therefore, hath she been named by me Sakuntala (bird-protected). O Brahman, learn that it is thus that Sakuntala hath become my daughter. And the faultless Sakuntala also regards me as her father.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळन्नु तन्न बळि बरलु आमंत्रिसलु आ अनिंदितॆयु आमंत्रणवन्नु स्वीकरिसिदळु. अवरीर्वरू आ वनदल्लि बहळ काल रमिसिदरु. अवर कामकेळियल्लि वर्षगळू दिनगळागि तोरिदवु.
+
+आ मुनियु मेनकॆयल्लि शकुंतलॆयन्नु हुट्टिसिदनु. मेनकॆयु हिमालयद कणिवॆयल्लि हरियुत्तिरुव रम्य मालिनी नदिय तीरक्कॆ होगि मगळिगॆ जन्मवन्नित्तु अवळन्नु अल्लिये बिट्टु, तन्न कार्यवन्नु पूरैसि स्वर्गलोकक्कॆ तॆरळिदळु.
+
+सिंह व्याघ्रगळिंद कूडिद आ निर्जन वनदल्लि आ मगुवन्नु कंड शकुन पक्षिगळु अदर सुत्तलू कुळितु रक्षिसिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -306,6 +350,11 @@ And he invited her accordingly, and she also of faultless features expressed her
 <details><summary>Ganguli</summary>
 
 "This is what my father had said unto the Rishi, having been asked by him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति आ हिमालयद वनदल्लि शकुंत पक्षिगळु मेनकात्मजॆयन्नु यावुदे मांसाहारि प्राणिगळिंद रक्षिसिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -380,6 +429,11 @@ _पक्षी बोले—_ ब्रह्मन्! यह विश्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्नानकार्यगळिगॆ होगिद्द नानु आ निर्जन विपिनारण्यदलि शकुंत पक्षिगळिंद सुत्तुवरॆयल्पट्टु मलगिद्द ई मगुवन्नु नोडिदॆनु. अवळन्नु इल्लिगॆ तंदु नन्न मगळन्नागि माडिकॊंडॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वभूतरुतज्ञोऽहं दयावान् सर्वजन्तुषु ।  
@@ -407,6 +461,11 @@ _कण्व मुनि कहते हैं—_ ब्रह्मन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मनिश्चयद प्रकार क्रमवागि मूरु रीतियल्लि तंदॆयॆनिसिकॊळ्ळबहुदु: शरीरवन्नु नीडुवुदरिंद, प्राणवन्नु रक्षिसुवुदरिंद मत्तु आहारवन्नु नीडुवुदरिंद.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरीरकृत् प्राणदाता यस्य चान्नानि भुञ्जते।  
@@ -432,6 +491,11 @@ _कण्व मुनि कहते हैं—_ ब्रह्मन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ निर्जन वनदल्लि शकुंतगळिंद परिरक्षित अवळिगॆ नानु शकुंतल ऎंब हॆसरन्निट्टॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्जने तु वने यस्माच्छकुन्तैः परिवारिता।  
@@ -456,6 +520,11 @@ _कण्व मुनि कहते हैं—_ ब्रह्मन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सौम्य! ई रीति शकुंतलॆयन्नु नन्न मगळॆंदु तिळियुत्तेनॆ. अनिंदितॆ शकुंतलॆयू कूड नन्नन्नु तन्न तंदॆयॆंदु भाविसुत्ताळॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -484,6 +553,13 @@ _कण्व मुनि कहते हैं—_ ब्रह्मन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्नन्नु केळिदाग आ महर्षियु नन्न जन्मद कुरितु ई रीति हेळिदनु. मनुजाधिप! आदुदरिंद नीनु नन्नन्नु कण्वन सुतॆयॆंदे तिळि.
+
+राजन्! नन्न पितनारॆंदु तिळियद नानु कण्वनन्ने नन्न पितनॆंदु भाविसुत्तेनॆ. नानु केळिद्दुदन्नु यथावत्तागि निनगॆ हेळिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदाचष्ट पृष्टः सन् मम जन्म महर्षये।  
@@ -495,6 +571,11 @@ _कण्व मुनि कहते हैं—_ ब्रह्मन्! 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _शकुन्तला कहती है—_ राजन्! उन महर्षिके पूछनेपर पिता कण्वने मेरे जन्मका यह वृत्तान्त उन्हें बताया था। इस तरह आप मुझे कण्वकी ही पुत्री समझिये। मैं अपने जन्मदाता पिताको तो जानती नहीं, कण्वको ही पिता मानती हूँ। महाराज! इस प्रकार जो वृत्तान्त मैंने सुन रखा था, वह सब आपको बता दिया॥१८-१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि शकुंतलोपाख्यानदल्लि अरवत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

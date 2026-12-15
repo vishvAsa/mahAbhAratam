@@ -22,6 +22,11 @@ title_full = "149 धृतराष्ट्र आदिके द्वार
 
 धृतराष्ट्र आदिके द्वारा पाण्डवोंके लिये शोकप्रकाश एवं जलांजलिदान तथा पाण्डवोंका वनमें प्रवेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मरुदिन पौरजनरु पांडवरन्नु हुडुकलु, सुट्टुहोगिद्द नैषादि मत्तु अवळ मक्कळे कुंति पांडवरॆंदु तिळिदु शोकिसिदुदु; खनिकनु बंदु बिलवन्नु मुच्चि कुरुहुगळिल्लदंतॆ माडिदुदु (1-9). पांडुपुत्रर विनाशवन्नु केळि धृतराष्ट्रनु शोकिसि, अवरिगॆ तर्पणगळन्नित्तुदुदु (10-16). भीमनु तायि मत्तु सहोदररन्नु ऎत्तिकॊंडु पलायनगैदुदु (17-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "149 धृतराष्ट्र आदिके द्वार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “रात्रियु कळॆद नंतर नगरद ऎल्ल जनरू बेगनॆ अल्लिगॆ बंदु पांडुनंदनरन्नु हुडुक तॊडगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -69,6 +79,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'Then, when the night had passed away, a large concourse of the townspeople came there in haste to see the sons of Pandu. After extinguishing the fire, they saw that the house just burnt down had been built of lac in materials and that (Duryodhana's) counsellor Purochana had been burnt to death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बॆंकिय उरियन्नु आरिसिद नंतर आ जनरु अदॊंदु जातुगृहवागित्तु मत्तु अदरल्लि अमात्य पुरोचननू सुट्टु होगिद्दानॆ ऎन्नुवुदन्नु कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्वापयन्तो ज्वलनं ते जना ददृशुस्ततः।  
@@ -94,6 +109,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And the people began to bewail aloud saying, 'Indeed, this had been contrived by the sinful Duryodhana for the destruction of the Pandavas. There is little doubt that Duryodhana hath, with Dhritarashtra's knowledge, burnt to death the heirs of Pandu, else the prince would have been prevented by his father.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“इदु पांडवर विनाशक्कागि दुर्यॊधननु नडॆसिद पाप कर्म!” ऎंदु कूगाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नूनं दुर्योधनेनेदं विहितं पापकर्मणा।  
@@ -113,6 +133,11 @@ And the people began to bewail aloud saying, 'Indeed, this had been contrived by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ई रीति दायादि पांडुपुत्ररन्नु सुट्टुहाकिद धार्तराष्ट्रन ई कृत्यवु धृतराष्ट्रनिगॆ निस्संशयवागियू तिळिदित्तु. आदरू अवनु इदन्नु निल्लिसलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -137,6 +162,11 @@ And the people began to bewail aloud saying, 'Indeed, this had been contrived by
 <details><summary>Ganguli</summary>
 
 There is little doubt that even Bhishma, the son of Santanu, and Drona and Vidura and Kripa and other Kauravas have not, any of them, followed the dictates of duty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निजवागि शांतनव भीष्मनागली, द्रोण, विदुर, कृप मत्तु अन्य कौरवरागली यारू धर्मवन्नु अनुसरिसुत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -172,6 +202,11 @@ Let us now send to Dhritarashtra to say, 'Thy great desire hath been achieved! T
 "They then began to extinguish the members to obtain some trace of the Pandavas, and they saw the innocent Nishada woman with her five sons burnt to death. Then the miner sent by Vidura, while removing the ashes, covered the hole he had dug with those ashes in such a way that it remained unnoticed by all who had gone there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरन्नु सुट्टुहाकुव निन्न ई संचु सफलवायितु ऎंदु आ दुरात्म धृतराष्ट्रनिगॆ संदेशवन्नु कळिसोण.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वयं धृतराष्ट्रस्य प्रेषयामो दुरात्मनः।  
@@ -198,6 +233,11 @@ Let us now send to Dhritarashtra to say, 'Thy great desire hath been achieved! T
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बॆंकियल्लि पांडवरन्नु हुडुकुत्तिद्दाग मुग्ध निषादि मत्तु अवळ ऐवरु पुत्ररु सुट्टुहोगिद्दुदन्नु कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो व्यपोहमानास्ते पाण्डवार्थे हुताशनम्।  
@@ -223,6 +263,11 @@ Let us now send to Dhritarashtra to say, 'Thy great desire hath been achieved! T
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनॆयन्नु हुडुकुवाग अदे खनकनु आ बिलवन्नु संपूर्णवागि कसदिंद मुच्चि, इतर जनरिगॆ काणदहागॆ माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 खनकेन तु तेनैव वेश्म शोधयता बिलम्।  
@@ -246,6 +291,11 @@ Let us now send to Dhritarashtra to say, 'Thy great desire hath been achieved! T
 <details><summary>Ganguli</summary>
 
 "The citizens then sent to Dhritarashtra to inform him that the Pandavas along with (Duryodhana's) counsellor Purochana had been burnt to death.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर नागरीकरु पांडवरु मत्तु अमात्य पुरोचन अग्नियल्लि सुट्टुहोदरु ऎन्नुव विषयवन्नु धृतराष्ट्रनिगॆ कळुहिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -279,6 +329,11 @@ Let us now send to Dhritarashtra to say, 'Thy great desire hath been achieved! T
 King Dhritarashtra, on hearing the evil news of the death of the Pandavas, wept in great sorrow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज धृतराष्ट्रनु पांडुपुत्रर महा अप्रिय विनाशवन्नु केळि बहु दुःखितनागि विलपिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा तु धृतराष्ट्रस्तद् राजा सुमहदप्रियम्।  
@@ -302,6 +357,11 @@ King Dhritarashtra, on hearing the evil news of the death of the Pandavas, wept 
 <details><summary>Ganguli</summary>
 
 And he said, 'King Pandu, my brother of great fame, hath, indeed, died today when those heroic sons of his together with their mother have been burnt to death.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“विशेषवागि अवन वीररु मातॆय सहित सुट्टुहोद नंतर ईग नन्न सुदुर्लभ तम्म राज पांडुवु मृतनाद.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -329,6 +389,11 @@ And he said, 'King Pandu, my brother of great fame, hath, indeed, died today whe
 Ye men, repair quickly to Varanavata and cause the funeral rites to be performed of those heroes and of the daughter of Kuntiraj!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनरु शीघ्रवे वारणावत नगरक्कॆ होगि आ वीररिगॆ मत्तु कुंतिराजसुतॆगॆ संस्कारक्रियॆगळन्नु माडलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छन्तु पुरुषाः शीघ्रं नगरं वारणावतम्।  
@@ -352,6 +417,11 @@ Ye men, repair quickly to Varanavata and cause the funeral rites to be performed
 <details><summary>Ganguli</summary>
 
 Let also the bones of the deceased be sanctified with the usual rites, and let all the beneficial and great acts (usual on such occasions) be performed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर अस्तिगळिगॆ शुभ्र दॊड्ड कुंडगळन्नु तयारिसि अल्लि मृतरादवर सुहृदयरु अवरन्नु सत्करिसलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -392,6 +462,11 @@ Let also the bones of the deceased be sanctified with the usual rites, and let a
 Let the friends and relatives of those that have been burnt to death repair thither. Let also all other beneficial acts that ought, under the circumstances, to be performed by us for the Pandavas and Kunti be accomplished by wealth.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई गतियन्नु हॊंदिद पांडवरु मत्तु कुंतिगॆ नन्निंद एनॆल्ल माडुवुदो हितवो मत्तु धनगळिंद शख्यवो अवॆल्लवन्नु माडबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं गते मया शक्यं यद् यत् कारयितुं हितम्।  
@@ -419,6 +494,11 @@ Let the friends and relatives of those that have been burnt to death repair thit
 <details><summary>Ganguli</summary>
 
 "Having said this, Dhritarashtra, the son of Ambika, surrounded by his relatives, offered oblations of water to the sons of Pandu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆंद अंबिका सुत धृतराष्ट्रनु तन्न कुलदवरिंद सुत्तुवरॆयल्पट्टु पांडुपुत्ररिगॆ तर्पणवन्नित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -502,6 +582,11 @@ Oh prince of the Kuru race!'--While others cried aloud, 'Oh, Bhima!--O Phalguna!
 <details><summary>Ganguli</summary>
 
 The citizens also wept for the Pandavas but Vidura did not weep much, because he knew the truth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शोकपरायण सर्व कौरवरू दुःखितरागि रोदिसिदरु. आदरॆ अवरिगिंथ हॆच्चु तिळिदिद्द विदुरनु स्वल्पवे शोकवन्नु व्यक्तपडिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -766,6 +851,11 @@ _विदुर बोले—_ धृतराष्ट्र, शकुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! पांडवरादरू वारणावत नगरवन्नु बिट्टु वेगदल्लि दक्षिण दिक्किन मुखवागि प्रयाणमाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवाश्चापि निर्गत्य नगराद् वारणावतात्।  
@@ -811,6 +901,11 @@ We are now in the deep woods.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नक्षत्रगळ चिह्नॆगळिंद दारियन्नु तिळियुत्ता अति कष्टदिंद दक्षिणाभिमुखवागि होगुत्ता गहन वनवॊंदन्नु समीपिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो नावं परित्यज्य प्रययुर्दक्षिणां दिशम्।  
@@ -843,6 +938,13 @@ We are now in the deep woods.
 <details><summary>Ganguli</summary>
 
 We know not which side is which, nor can we proceed much further.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडुनंदनरु आयासगॊंडिद्दरु, बायारिकॆयिंद बळलिद्दरु मत्तु निद्दॆयिंद कुरुडरागिद्दरु. पुनः अवरु महावीर भीमसेननिगॆ हेळिदरु:
+
+“ई गहन वनदल्लि इरुवुदक्किंद कष्टतरवादुद्दादरू एनिदॆ? याव दिक्कू नमगॆ तिळियुत्तिल्ल मत्तु मुंदुवरॆयलु शक्तियू इल्लवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -882,6 +984,11 @@ We know not which side is which, nor can we proceed much further.
 We do not know whether that wretch Purochana hath or hath not been burnt to death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पापि पुरोचननु सुट्टु सत्तनो इल्लवो ऎंदू नमगॆ तिळियदु. हेगॆतानॆ नावु ई भयदिंद यारिगू काणद रीतियल्लि तप्पिसिकॊळ्ळबहुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं च पापं न जानीमो यदि दग्धः पुरोचनः।  
@@ -905,6 +1012,11 @@ We do not know whether that wretch Purochana hath or hath not been burnt to deat
 <details><summary>Ganguli</summary>
 
 How shall we escape from these dangers unseen by others? O Bharata, taking us on thyself, proceed thou as before. Thou alone amongst us art strong and swift as the wind.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! मॊदलु माडिदंतॆ नम्मन्नु पुनः ऎत्तिको. नम्मॆल्लरल्लि नीनॊब्बने वायुविनष्टु बलवंतनागिद्दीयॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -932,6 +1044,11 @@ How shall we escape from these dangers unseen by others? O Bharata, taking us on
 "Thus addressed by Yudhishthira the just, the mighty Bhimasena, taking up on his body Kunti and his brothers, began to proceed with great celerity.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मराजनु हीगॆ हेळलु महाबलि भीमसेननु कुंति मत्तु भ्रातृगळन्नु ऎत्तिकॊंडु हॊरटनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तो धर्मराजेन भीमसेनो महाबलः।  
@@ -941,6 +1058,11 @@ How shall we escape from these dangers unseen by others? O Bharata, taking us on
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 धर्मराजके यों कहनेपर महाबली भीमसेन माता कुन्ती तथा भाइयोंको अपने ऊपर चढ़ाकर बड़ी शीघ्रताके साथ चलने लगे॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि जतुगृहदाह पर्वदल्लि पांडववनप्रवेश ऎन्नुव नूरामूवत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

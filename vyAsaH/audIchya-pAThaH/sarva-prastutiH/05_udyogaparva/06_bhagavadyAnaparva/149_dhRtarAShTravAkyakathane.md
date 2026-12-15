@@ -14,6 +14,11 @@ title_full = "149 दुर्योधनके प्रति धृतरा
 
 दुर्योधनके प्रति धृतराष्ट्रके युक्तिसंगत वचन—पाण्डवोंको आधा राज्य देनेके लिये आदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु कुरुसंसदियल्लि दुर्योधननिगॆ धृतराष्ट्रनु नुडिद हितवचनगळन्नु वरदिमाडिदुदु (1-35).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "149 दुर्योधनके प्रति धृतरा
 <details><summary>Ganguli</summary>
 
 "Vasudeva said, 'After Gandhari had said this, that ruler of men, Dhritarashtra, then said these words to Duryodhana in the midst of the (assembled) monarchs, 'O Duryodhana, listen, O son, to what I say, and blessed be thou; do that if thou hast any respect for thy father.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “जनाधिप! गांधारियु हीगॆ हेळलु जनेश्वर धृतराष्ट्रनु नृपर मध्यदल्लि दुर्योधननिगॆ हीगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 The lord of creatures, Soma, was the original progenitor of the Kuru race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पुत्रक! दुर्योधन! ईग नानु निनगॆ एनु हेळुत्तेनो अदन्नु केळि, निनगॆ तंदॆय मेलॆ गौरवविदॆयंतादरॆ अदरंतॆ नडॆदुको! निनगॆ मंगळवागलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधन निबोधेदं यत् त्वां वक्ष्यामि पुत्रक।  
@@ -87,6 +102,11 @@ The lord of creatures, Soma, was the original progenitor of the Kuru race.
 <details><summary>Ganguli</summary>
 
 Sixth in descent from Soma, was Yayati, the son of Nahusha. Yayati had five best of royal sages as his sons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ प्रजापति सोमनु कुरुगळ वंशवन्नु स्थापिसिदनु. सोमनिंद आरनॆयवनु नहुषात्मज ययातियागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -116,6 +136,13 @@ Sixth in descent from Soma, was Yayati, the son of Nahusha. Yayati had five best
 Amongst them, lord Yadu of mighty energy was the eldest-born. Younger to Yadu was Puru, who, as our progenitor, brought forth by Sarmistha the daughter of Vrishaparvan.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ ऐवरु राजर्षिसत्तम मक्कळिद्दरु. अवरल्लि महातेजस्वि प्रभु यदुवु ज्येष्ठनागिद्दनु.
+
+नम्म वंशवन्नु बॆळॆसिद, किरियव पुरुवु वृषपर्वणन मगळु शर्मिष्ठॆयल्लि जनिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पुत्रा बभूवुर्हि पञ्च राजर्षिसत्तमाः।  
@@ -143,6 +170,11 @@ Amongst them, lord Yadu of mighty energy was the eldest-born. Younger to Yadu wa
 Yadu, O best of the Bharatas, was born of Devayani and, therefore, O sire, was the daughter's son of Sukra, otherwise called Kavya, of immeasurable energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! यदुवादरो अमित तेजस्वि काव्य शुक्रन मगळु देवयानिय मगनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदुश्च भरतश्रेष्ठ देवयान्याः सुतोऽभवत्।  
@@ -166,6 +198,11 @@ Yadu, O best of the Bharatas, was born of Devayani and, therefore, O sire, was t
 <details><summary>Ganguli</summary>
 
 Endued with great strength and prowess, that progenitor of the Yadavas, filled with pride and possessed of wicked understanding, humiliated all the Kshatriyas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यादवर कुलकर बलवान् वीर्यसम्मतनु दर्पदिंद तुंबि, मंदबुद्धियुळ्ळवनागि क्षत्रियत्ववन्नु कीळागि कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -193,6 +230,11 @@ Endued with great strength and prowess, that progenitor of the Yadavas, filled w
 Intoxicated with pride of strength, he obeyed not the injunctions of his father. Invincible in battle, he insulted his father and brother.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलदर्पविमोहितनाद अवनु तंदॆय शासनदंतॆ नडॆदुकॊळ्ळलिल्ल. आ अपराजितनु तंदॆयन्नू सहोदररन्नू अवमानिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चातिष्ठत् पितुः शास्त्रे बलदर्पविमोहितः।  
@@ -216,6 +258,11 @@ Intoxicated with pride of strength, he obeyed not the injunctions of his father.
 <details><summary>Ganguli</summary>
 
 On this earth girt on four sides by the sea, Yadu became all-powerful, and reducing all to subjection, he established himself in this city called after the elephant.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूमिय नाल्कू कडॆगळल्लियू यदुवु बलशालियागिद्दनु. नृपतिगळन्नु वशपडिसिकॊंडु नागसाह्वयदल्लि वासिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -243,6 +290,11 @@ On this earth girt on four sides by the sea, Yadu became all-powerful, and reduc
 His father Yayati, the son of Nahusha, enraged with him, cursed that son of his, and, O son of Gandhari, even expelled him from the kingdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गांधारे! अवन तंदॆ नहुषात्मज ययातियु अवनन्नु शपिसि राज्यदिंद हॊरहाकिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं पिता परमक्रुद्धो ययातिर्नहुषात्मजः।  
@@ -266,6 +318,11 @@ His father Yayati, the son of Nahusha, enraged with him, cursed that son of his,
 <details><summary>Ganguli</summary>
 
 Angry Yayati also cursed those brothers of Yadu who were obedient to that eldest brother of theirs, who was so proud of his strength.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बलदर्पितनाद आ अण्णनन्नु अनुसरिसिद तन्न इतर मक्कळन्नू कूड क्रुद्धनाद ययातियु शपिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -293,6 +350,11 @@ Angry Yayati also cursed those brothers of Yadu who were obedient to that eldest
 And having cursed his these sons, that best of kings placed on his throne his youngest son Puru who was docile and obedient to him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ नृपसत्तमनु तन्नंतॆ नडॆदुकॊंड किरिय पुत्र विधेय पुरुवन्नु राज्यदल्लिरिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यवीयांसं ततः पूरुं पुत्रं स्ववशवर्तिनम्।  
@@ -316,6 +378,11 @@ And having cursed his these sons, that best of kings placed on his throne his yo
 <details><summary>Ganguli</summary>
 
 Thus even the eldest son may be passed over and deprived of the kingdom, and younger sons may, in consequence of their respectful behaviour to the aged, obtain the kingdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ज्येष्ठनादरू जंबपडुत्तिद्दवनु राज्यवन्नु पडॆयलिल्ल. आदरॆ किरियवनागिद्दरू वृद्धर सेवॆयन्नु माडुववनु राज्यवन्नु पडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -348,6 +415,11 @@ Thus even the eldest son may be passed over and deprived of the kingdom, and you
 So also, conversant with every virtue there was my father's grandfather, king Pratipa, who was celebrated over the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆये नन्न तंदॆय अज्ज प्रतीपनु सर्वधर्मज्ञनागिद्दु मूरु लोकगळल्लियू विश्रुतनाद राजनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव सर्वधर्मज्ञः पितुर्मम पितामहः।  
@@ -373,6 +445,11 @@ So also, conversant with every virtue there was my father's grandfather, king Pr
 Unto that lion among kings, who ruled his kingdom virtuously were born three sons of great fame and resembling three gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज्यवन्नु धर्मदिंद शासनमाडुत्तिद्द आ पार्थिवसिंहनिगॆ मूवरु देवकल्पराद यशस्वी पुत्ररु जनिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पार्थिवसिंहस्य राज्यं धर्मेण शासतः।  
@@ -396,6 +473,11 @@ Unto that lion among kings, who ruled his kingdom virtuously were born three son
 <details><summary>Ganguli</summary>
 
 Of them, Devapi was the eldest, Vahlika the next and Santanu of great intelligence, who, O sire, was my grandfather, was the youngest. Devapi, endued with great energy, was virtuous, truthful in speech, and ever engaged in waiting upon his father. But that best of kings had a skin-disease. Popular with both the citizens and the subjects of the provinces, respected by the good, and dearly loved by the young and the old, Devapi was liberal firmly adhering to truth, engaged in the good of all creatures, and obedient to the instructions of his father as also of the Brahmanas. He was dearly loved by his brother Vahlika as also the high-souled Santanu. Great, indeed, was the brotherly love that prevailed between him and his high-souled brothers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवापियु ज्येष्ठनागिद्दनु. बाह्लीकनु अवन नंतरदवनु. मगू! मूरनॆयवनु नन्न अज्ज धृतिमान् शंतनुवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -425,6 +507,13 @@ Of them, Devapi was the eldest, Vahlika the next and Santanu of great intelligen
 In course of time, the old and best of kings, Pratipa, caused all preparations to be made according to the scriptures for the installation of Devapi (on the throne).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महातेजस्वि, राजसत्तम, धार्मिक, सत्यवादी, पितुशुश्रूषणरतनागिद्द देवापियादरो चर्मरोगियागिद्दनु.
+
+अवनु पौर-जानपदगळिगॆ सम्मतनागिद्दनु. साधु सत्कृतनागिद्दनु. ऎल्लर - बालक-वृद्धर मत्तु देवतॆगळ हृदयंगमनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवापिस्तु महातेजास्त्वग्दोषी राजसत्तमः ।  
@@ -451,6 +540,11 @@ In course of time, the old and best of kings, Pratipa, caused all preparations t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्राज्ञनू, सत्यसंधनू, सर्वभूतहितरतनू आगिद्द अवनु तंदॆ, शास्त्र मत्तु ब्राह्मणर प्रकार नडॆदुकॊळ्ळुत्तिद्दनु. बाह्लीकन मत्तु महात्म शंतनुविन प्रिय अण्णनागिद्दनु. आ महात्मर ऒट्टिगिद्द सौभ्रातृत्ववु उदाहरणीयवागित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -492,6 +586,11 @@ In course of time, the old and best of kings, Pratipa, caused all preparations t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग कालवु प्राप्तवादाग वृद्ध नृपतिसत्तम विभुवु अवन अभिषेकक्कागि शास्त्रोक्त सामग्रिगळन्नु संग्रहिसि ऎल्ल मंगल कार्यगळन्नू माडतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ कालस्य पर्याये वृद्धो नृपतिसत्तमः।  
@@ -512,6 +611,11 @@ In course of time, the old and best of kings, Pratipa, caused all preparations t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग ब्राह्मणरु, हिरियरु नगर-ग्रामगळॊंदिगॆ ऎल्लरू देवापिय अभिषेकवन्नु निल्लिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -539,6 +643,11 @@ In course of time, the old and best of kings, Pratipa, caused all preparations t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु अभिषेकवन्नु निल्लिसुत्तिद्दारॆ ऎंदु केळिद राजा नृपतिय गंटलिनल्लि कण्णीरु तुंबिकॊंडितु मत्तु तन्न मगनिगागि बहळ शोकिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -572,6 +681,11 @@ In course of time, the old and best of kings, Pratipa, caused all preparations t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ दानि, धर्मज्ञ, सत्यसंधनु प्रजॆगळिगॆ प्रियनागिद्दरू चर्मद दोषदिंद प्रदूषितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं वदान्यो धर्मज्ञः सत्यसंधश्च सोऽभवत्।  
@@ -595,6 +709,11 @@ In course of time, the old and best of kings, Pratipa, caused all preparations t
 <details><summary>Ganguli</summary>
 
 Indeed, the lord Pratipa caused every auspicious preparation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीनांगनन्नु राजनन्नागि देवतॆगळु आनंदिसुवुदिल्ल. आदुदरिंद द्विजर्षभरु आ नृपश्रेष्ठनन्नु तडॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -622,6 +741,11 @@ Indeed, the lord Pratipa caused every auspicious preparation.
 The installation of Devapi, however, was forbidden by the Brahmanas and all aged persons amongst the citizens and the inhabitants of the provinces. Hearing that the installation of his son was forbidden, the voice of the old king became choked with tears and he began to grieve for his son. Thus, though Devapi was liberal, virtuous, devoted to truth, and loved by the subjects, yet in consequence of his skin-disease, he was excluded from his inheritance. The gods do not approve of a king that is defective of a limb. Thinking of this, those bulls among Brahmanas forbade king Pratipa to install his eldest son. Devapi then, who was defective of one limb, beholding the king (his father) prevented (from installing him on the throne) and filled with sorrow on his account, retired into the woods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अत्यंत व्यथितनाद पुत्रशोकसमन्वितनाद अवनु मरणहॊंदलु, अदन्नु नोडि देवापियु वनवन्नु सेरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रव्यथिताङ्गोऽसौ पुत्रशोकसमन्वितः ।  
@@ -641,6 +765,11 @@ The installation of Devapi, however, was forbidden by the Brahmanas and all aged
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बाह्लीकनु राज्यवन्नु त्यजिसि अवन सोदर मावन कुलदल्लि नॆलॆसिदनु. तंदॆ-तम्मरन्नु परित्यजिसि अभिवृद्धि हॊंदिद पुरवन्नु पडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -670,6 +799,11 @@ The installation of Devapi, however, was forbidden by the Brahmanas and all aged
 <details><summary>Ganguli</summary>
 
 As regards Vahlika, abandoning his (paternal) kingdom he dwelt with his maternal uncle. Abandoning his father and brother, he obtained the highly wealthy kingdom of his maternal grandfather. With Vahlika's permission, O prince, Santanu of world-wide fame, on the death of his father (Pratipa), became king and ruled the kingdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! तंदॆय मरणद नंतर बाह्लीकनु हॊरटुहोगलु लोकविश्रुत शंतनुवु राजनागि राज्यवन्नाळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -702,6 +836,11 @@ As regards Vahlika, abandoning his (paternal) kingdom he dwelt with his maternal
 In this way also, O Bharata, though I am the eldest, yet being defective of a limb, I was excluded from the kingdom by intelligent Pandu, no doubt, after much reflection. And Pandu himself, though younger to me in age, obtained the kingdom and became king. At his death, O chastiser of foes, that kingdom must pass to his sons. When I could not obtain the kingdom, how canst thou covet it?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! हागॆये ज्येष्ठनाद नानू कूड हीनांगनॆंदु मतिमतनाद पांडुविनिंद, तुंबा आलोचनॆगळ नंतर, राज्यदिंद परिभ्रंषितनादॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैवाहं मतिमता परिचिन्त्येह पाण्डुना।  
@@ -721,6 +860,11 @@ In this way also, O Bharata, though I am the eldest, yet being defective of a li
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+किरियवनागिद्दरू पांडुवु राज्यवन्नु पडॆदु राजनादनु. अरिंदम! अवन मरणद नंतर ई राज्यवु अवन मक्कळद्दायितु. ई राज्यक्कॆ नाने भागियागिरदिरुवाग नीनु हेगॆ अदन्नु बयसुत्तीयॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -774,6 +918,11 @@ Thou art not the son of a king, and, therefore, hast no right to this kingdom. T
 High-souled Yudhishthira is the son of a king. This kingdom is lawfully his. Of magnanimous soul, even he is the ruler and lord of this race of Kuru. He is devoted to truth, of clear perception, obedient to the counsels of friends, honest, loved by the subjects, kind to all well-wishers, master of his passions, and the chastiser of all that are not good. Forgiveness, renunciation, self-control, knowledge of the scriptures, mercy to all creatures, competence to rule according to the dictates of virtue, of all these attributes of royalty exist in Yudhishthira.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+न्यायगतवागि ई राज्यवु राजपुत्र, महात्म युधिष्ठिरनद्दु. अवनु कौरव जनर ऒडॆय. आ महानुभावने इदन्नु आळुववनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्टिरो राजपुत्रो महात्मा  
@@ -809,6 +958,11 @@ High-souled Yudhishthira is the son of a king. This kingdom is lawfully his. Of 
 Thou art not the son of a king, and art always sinfully inclined towards thy relatives.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु सत्यसंध. सततवू अप्रमत्तनागि, शास्त्रगळल्लि नॆलॆसिद्दानॆ. बंधुजनर साधु. प्रजॆगळ प्रिय. सुहृदयर अनुकंपि. जितेंद्रिय मत्तु साधुजनर नायक.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सत्यसंधः स तथाप्रमत्तः  
@@ -838,6 +992,11 @@ Thou art not the son of a king, and art always sinfully inclined towards thy rel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्षमॆ, तितिक्षा, दम, आर्जव, सत्यव्रतत्व, श्रुत, अप्रमाद, भूतानुकंपनॆ, अनुशासन ई समस्त राजगुणगळू युधिष्ठिरनल्लिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षमा तितिक्षा दम आर्जवं च  
@@ -865,6 +1024,11 @@ Thou art not the son of a king, and art always sinfully inclined towards thy rel
 <details><summary>Ganguli</summary>
 
 O wretch, how canst thou succeed in appropriating this kingdom that lawfully belongeth to others?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन मगनल्लद, अनार्यनंतॆ नडॆदुकॊळ्ळुव, लुब्धनाद, बंधुगळल्लि पापबुद्धियन्नु तोरिसुव, दुर्विनीतनाद नीनु हेगॆ ताने क्रमागतवागि बेरॆयवरद्दागिरुव ई राज्यवन्नु अपहरिसलु साध्य?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -896,6 +1060,11 @@ O wretch, how canst thou succeed in appropriating this kingdom that lawfully bel
 Dispelling this delusion, give half the kingdom with (a share of the) animals and other possessions. Then, O king, mayest thou hope to live for some time with thy younger brothers.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हुच्चन्नु तॊरॆदु वाहन परिचारकरॊंदिगॆ अर्धराज्यवन्नु बिट्टुकॊडु. नरेंद्र! हागॆ माडिदरॆ मात्र नीनु मत्तु निन्न अनुजरु उळिद आयुस्सन्नु जीविसबल्लिरि!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रयच्छ राज्यार्धमपेतमोहः  
@@ -907,6 +1076,11 @@ Dispelling this delusion, give half the kingdom with (a share of the) animals an
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरेन्द्र! तू मोह छोड़कर वाहनों और अन्यान्य सामग्रियोंसहित (कम-से-कम) आधा राज्य पाण्डवों-को दे दे। तभी अपने छोटे भाइयोंके साथ तेरा जीवन बचा रह सकता है॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि कर्णविवाद पर्वदल्लि धृतराष्ट्रवाक्यकथनदल्लि नूरानल्वत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

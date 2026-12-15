@@ -14,6 +14,11 @@ title_full = "017 अपने समस्त पुत्रों और स�
 
 अपने समस्त पुत्रों और सैनिकोंके मारे जानेके विषयमें युधिष्ठिरका श्रीकृष्णसे पूछना और उत्तरमें श्रीकृष्णके द्वारा महादेवजीकी महिमाका प्रतिपादन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अश्वत्थामनल्लि याव शक्तियित्तु ऎंदु युधिष्ठिरनु केळलु कृष्णनु अश्वत्थामनु शिवनन्नु आराधिसि आ शक्तियन्नु पडॆदनॆंदु हेळुत्ता, शिवन शक्तिय कुरितु हेळिदुदु (1-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "017 अपने समस्त पुत्रों और स�
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "After all the troops had been slain during the hour of sleep by those three car-warriors, king Yudhishthira in great grief said these words unto him of Dasharha's race: ‘How, O Krishna, could my sons, all of whom were mighty car-warriors, be slaughtered by the sinful and wretched Ashvatthama of no great skill in battle?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “मलगिद्द सर्वसेनॆगळू आ मूवरु महारथरिंद हतवादवॆंदु शोकिसुत्तिद्द राजा युधिष्ठिरनु दाशार्हनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“कृष्ण! अक्लिष्टकर्मिगळागिद्द नन्न महारथ पुत्ररॆल्लरू क्षुद्र पापि द्रौणियिंद हेगॆ हतरादरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं नु कृष्ण पापेन क्षुद्रेणाकृतकर्मणा।  
@@ -82,6 +97,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 How also could Drona's son slay the children of Drupada, all of whom were accomplished in weapons, possessed of great prowess, and capable of battling with hundreds of thousands of foes?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये कृतास्त्ररागिद्द, सहस्रशत योधरॊंदिगॆ होराडबल्लवरागिद्द द्रुपदन मक्कळू कूड द्रोणपुत्रनिंद हतरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +129,11 @@ How also could Drona's son slay the children of Drupada, all of whom were accomp
 How could he slay that foremost of car-warriors, Dhrishtadyumna, before whom the great bowman Drona himself could not appear?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि महेष्वास द्रोणनु यार कडॆ मुखवन्नु कूड तिरुगिसुत्तिरलिल्लवो अंतह रथश्रेष्ठ धृष्टद्युम्ननन्नु अवनु हेगॆ संहरिसिदनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य द्रोणो महेष्वासो न प्रादादाहवे मुखम्।  
@@ -132,6 +157,11 @@ How could he slay that foremost of car-warriors, Dhrishtadyumna, before whom the
 <details><summary>Ganguli</summary>
 
 What act was done by the preceptor's son, O bull among men, in consequence of which he succeeded in slaying, single-handed, all our men in battle?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरर्षभ! एकांगियागि शिबिरदल्लिद्द ऎल्लरन्नू वधिसिद आ गुरुसुतनु याव कर्मवन्नु माडि आ शक्तियन्नु पडॆदनु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -164,6 +194,11 @@ What act was done by the preceptor's son, O bull among men, in consequence of wh
 The holy one said, "Verily, Drona's son had sought the aid of that highest of all the gods, the eternal Mahadeva. It was for this that he succeeded in slaying, single-handed, so large a number of warriors. If Mahadeva be gratified, he can bestow even immortality.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “द्रौणियु देवदेवनिगू ईश्वरनाद अव्ययनन्नु शरणु होदनु. अदरिंदागि अवनॊब्बने अनेकरन्नु संहरिसबल्लवनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नूनं स देवदेवानामीश्वरेश्वरमव्ययम् ।  
@@ -189,6 +224,11 @@ _श्रीभगवान् बोले—_ राजन्! निश्�
 Girisha can give such valour as will succeed in checking Indra himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महादेवनु प्रसन्ननादरॆ अमृतत्ववन्नू दयपालिसुवनु. गिरीशनु इंद्रनन्नू सोलिसुवंतह वीर्यवन्नु कॊडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसन्नो हि महादेवो दद्यादमरतामपि।  
@@ -212,6 +252,11 @@ Girisha can give such valour as will succeed in checking Indra himself.
 <details><summary>Ganguli</summary>
 
 I know Mahadeva truly, O bull of Bharata's race! I know also his various acts of old.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! नानु महादेवनन्नु तत्त्वशः तिळिदुकॊंडिद्देनॆ. हिंदॆ अवनु माडिद अनेक कर्मगळू ननगॆ तिळिदिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -245,6 +290,11 @@ I know Mahadeva truly, O bull of Bharata's race! I know also his various acts of
 He, O Bharata, is the beginning, the middle, and the end of all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! भूतगळ आदि, मध्य मत्तु अंत्यगळु अवने! अवनिंदले ई जगत्तॆल्लवू कर्मगळल्लि तॊडगिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदिरेष हि भूतानां मध्यमन्तश्च भारत।  
@@ -269,6 +319,11 @@ He, O Bharata, is the beginning, the middle, and the end of all creatures.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पितामह विभुवु भूतगळन्नु सृष्टिसलु इच्छिसिदाग प्रप्रथमवागि इवनन्ने नोडि “कूडले भूतगळन्नु सृष्टिसु!” ऎंदु हेळिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -300,6 +355,11 @@ He, O Bharata, is the beginning, the middle, and the end of all creatures.
 This entire universe acts and moves through his energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महातपस्वि हरिकेशनु हागॆये आगलॆंदु हेळि तानु सृष्टिसिद भूतगळल्लि दोषगळन्ने कंडु नीरिनल्लि मुळुगि दीर्घकाल तपस्सन्नु तपिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हरिकेशस्तथेत्युक्त्वा भूतानां दोषदर्शिवान् ।  
@@ -319,6 +379,11 @@ This entire universe acts and moves through his energy.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाकालदवरॆगॆ प्रतीक्षॆयल्लिद्द पितामहनु इन्नॊब्ब सर्वभूतगळ सृष्टारनन्नु मनस्सिनिंदले सृष्टिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +415,11 @@ This entire universe acts and moves through his energy.
 The puissant Grandsire, desirous of creating living creatures, saw Rudra; and the Grandsire asked him, saying, "Create living creatures without delay!" Thus asked, Rudra of tawny locks, saying, "So be it!" plunged into the water and practised austerities for a long time, inasmuch as he was sensible of the defects of living creatures. Having waited in expectation of Rudra for a very long time, the Grandsire, by a fiat of his will, invoked into existence another being for making him the creator of all kinds of living things. Beholding Girisha plunged into the waters, this (second) being said unto his sire, "If there be no being born before me, then I will create living creatures!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीरिनल्लि मग्ननागिरुव गिरीशनन्नु नोडि अवनु तंदॆगॆ “ननगॆ अग्रजनादवनु अन्यनिद्दरॆ नानु प्रजॆगळन्नु सृष्टिसुवुदिल्ल!” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽब्रवीत् पितरं दृष्ट्वा गिरिशं सुप्तमम्भसि।  
@@ -373,6 +443,11 @@ The puissant Grandsire, desirous of creating living creatures, saw Rudra; and th
 <details><summary>Ganguli</summary>
 
 His sire replied unto him, saying, "There is no other first-born being besides thee! This Sthanu has plunged into the water!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ पितनु “निन्न अग्रजनागि इन्नॊब्ब पुरुषनिल्ल. स्थाणुवादरो जलदल्लि मग्ननागिद्दानॆ. निश्चिंतॆयिंद सृष्टियन्नु माडु!” ऎंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -409,6 +484,11 @@ That being then created many living creatures, having Daksha for their first, wh
 After the creatures had multiplied and the Grandsire had become well pleased, the first-born rose from the water and beheld the living creation. He saw that diverse kinds of creatures had been created and that they had multiplied by their own energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु एळुप्रकारद भूतगळन्नू, दक्षादि प्रजापतिगळन्नू सृष्टिसि ऎल्लवन्नू नाल्कु प्रकारवागि विंगडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूतान्यन्वसृजत् सप्त दक्षादींस्तु प्रजापतीन्।  
@@ -428,6 +508,11 @@ After the creatures had multiplied and the Grandsire had become well pleased, th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! प्रजॆगळॆल्लवू सृष्टियादॊडनॆये हसिदु प्रजापतियन्ने तिन्नलु बयसि धाविसिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -455,6 +540,11 @@ After the creatures had multiplied and the Grandsire had become well pleased, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भक्षणॆयागुवॆनॆंब भयदिंद शरणार्थियागि अवनु पितामहन बळिसारि “भगवान्! इवरिंद नन्नन्नु रक्षिसबेकु मत्तु इवुगळिगॆ वृत्तिगळन्नु विधिसबेकु” ऎंदु केळिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भक्ष्यमाणस्त्राणार्थी पितामहमुपाद्रवत् ।  
@@ -480,6 +570,11 @@ After the creatures had multiplied and the Grandsire had become well pleased, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवनु अवुगळिगॆ अन्न, औषधिगळन्नु, स्थाविर पदार्थगळन्नु मत्तु बलशाली जंगम प्राणिगळिगॆ दुर्बल प्राणिगळन्नू विधिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ताभ्यो ददावन्नमोषधीः स्थावराणि च।  
@@ -500,6 +595,11 @@ After the creatures had multiplied and the Grandsire had become well pleased, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अन्नगळन्नु पडॆद प्रजॆगळु तुष्टरागि हिंदिरुगि, प्रीतिमत्तरागि तम्म तम्म योनिगळल्लि वृद्धिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विहितान्नाः प्रजास्तास्तु जग्मुः सृष्टा यथागतम्।  
@@ -519,6 +619,11 @@ After the creatures had multiplied and the Grandsire had become well pleased, th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रजासंकुलगळु वृद्धिसुत्तिरलु मत्तु लोकगुरुवु तुष्टनागिरलु ज्येष्ठनु नीरिनिंद मेलॆद्दु प्रजागणगळन्नु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -543,6 +648,11 @@ After the creatures had multiplied and the Grandsire had become well pleased, th
 <details><summary>Ganguli</summary>
 
 At this sight, Rudra became angry and caused his procreative limb to disappear in the bowels of the Earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बहुरूपी प्रजॆगळु तम्मदे तेजस्सिनिंद वृद्धिसुत्तिरुवुदन्नु नोडि भगवान् रुद्रनु क्रोधदिंद तन्न लिंगवन्नु कित्तु बिसुटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -570,6 +680,11 @@ At this sight, Rudra became angry and caused his procreative limb to disappear i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ बिसुट लिंगवु भूमियल्लिये प्रतिष्ठितवायितु. अवनन्नु शांतगॊळिसलोसुग अव्यय ब्रह्मनु ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् प्रविद्धं तथा भूमौ तथैव प्रत्यतिष्ठत।  
@@ -593,6 +708,11 @@ At this sight, Rudra became angry and caused his procreative limb to disappear i
 <details><summary>Ganguli</summary>
 
 The unfading Brahma, soothing him by soft words, said unto him, "O Sharva, what wert thou doing so long within the water? For what reason, also hast thou caused thy limb of generation to disappear in the bowels of the Earth?" Thus questioned, that lord of the universe wrathfully answered the lord Brahman, "Somebody else has created all these creatures!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“शर्व! बहळकाल नीरिनल्लिद्दुकॊंडु नीनु एनु माडिदॆ?” “इन्नॊब्बनिंद ई प्रजॆगळु सृष्टिसल्पट्टिद्दारॆ. ईग इदरिंद नानेनु माडलि?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -646,6 +766,11 @@ The unfading Brahma, soothing him by soft words, said unto him, "O Sharva, what 
 What purpose then would be served by this limb of mine? I have by my austerities, O Grandsire, created food for all these creatures. These herbs and plants also will multiply like those that will subsist upon them!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पितामह! प्रजॆगळिगोस्करवागि नानु तपस्सुमाडि अन्नवन्नु पडॆदुकॊंडॆनु. प्रजॆगळु सततवागि परिवर्तनॆगॊळ्ळुवंतॆ औषधिगळू परिवर्तिसुत्तिरुत्तवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसाधिगतं चान्नं प्रजार्थं मे पितामह।  
@@ -676,6 +801,11 @@ What purpose then would be served by this limb of mine? I have by my austerities
 Having said these words, Bhava went away, in cheerlessness and rage, to the foot of the Menjavat mountains for practising severer austerities."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कोपदिंद हीगॆ हेळि महातपस्वि भवनु विमनस्कनागि  तपस्सन्नु तपिसलु मुंजवंत गिरिय तप्पलिगॆ हॊरटु होदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा स सक्रोधो जगाम विमना भवः।  
@@ -685,6 +815,11 @@ Having said these words, Bhava went away, in cheerlessness and rage, to the foot
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ऐसा कहकर क्रोधमें भरे हुए महातपस्वी महादेवजी उदास मनसे मुंजवान् पर्वतकी घाटीपर तपस्या करनेके लिये चले गये॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि सौप्तिकपर्वदल्लि ऐषीकपर्वदल्लि युधिष्ठिरकृष्णसंवाद ऎन्नुव हदिनेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

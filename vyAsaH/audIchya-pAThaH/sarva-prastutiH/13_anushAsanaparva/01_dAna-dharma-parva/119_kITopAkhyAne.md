@@ -14,6 +14,11 @@ title_full = "119 कीड़ेका ब्राह्मणयोनिम�
 
 कीड़ेका ब्राह्मणयोनिमें जन्म लेकर ब्रह्मलोकमें जाकर सनातनब्रह्मको प्राप्त करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कीटवु मॊदलु क्षत्रियनागि नंतर ब्राह्मणनागि ब्रह्मलोकवन्नु पडॆदुदु (1-14).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "119 कीड़ेका ब्राह्मणयोनिम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजन्! हीगॆ कीटत्ववन्नु त्यजिसि आ वीर्यवाननु क्षत्रधर्मवन्नु पडॆदुकॊंडु तन्न हिंदिन जन्मगळन्नु स्मरिसुत्ता विपुल तपस्सन्नाचरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -53,6 +63,11 @@ _भीष्मजी कहते हैं—_ राजा युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन आ विपुल तपस्सन्नु नोडि धर्मार्थविदुष द्विजश्रेष्ठ कृष्णद्वैपायननु अल्लिगॆ आगमिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -82,6 +97,11 @@ _भीष्मजी कहते हैं—_ राजा युधिष�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Having cast off the status of a worm and taken birth as a Kshatriya of great energy, the person (of whom I am speaking), remembering his previous transformations, O monarch, began to undergo severe austerities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “हिंदॆ कीटवागिद्दवने! जीविगळ परिपालनॆये क्षत्रियर व्रत. इदन्नु ध्यानदल्लिट्टुकॊंडु क्षात्रव्रतवन्ने परिपालिसु. अनंतर नीनु विप्रत्ववन्नु पडॆदुकॊळ्ळुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -122,6 +142,13 @@ Beholding those severe austerities of the Kshatriya who was well-conversant with
 "Bhishma continued, 'Although he had retired into the woods, yet, O Yudhishthira, having heard the words of the great Rishi he began to cherish and protect his subjects righteously. Soon, O best of kings, that worm, in consequence of the due discharge of the duty of protecting his subjects, became a Brahmana after casting off his Kshatriya body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न शुभाशुभकर्मगळु यावुदॆंदु तिळिदुकॊंडु सर्व प्रजॆगळन्नू चॆन्नागि परिपालिसु. शुभकामनॆगळिंद निन्न ऐश्वर्यवन्नु दानमाडु. अशुभकर्मगळन्नु परित्यजिसु. पावननागु.
+
+स्वधर्माचरणॆयल्लि निरतनागि सुप्रीतनागु. आत्मवंतनागु. क्षत्रिय तनुवन्नु परित्यजिसिद नंतर विप्रत्ववन्नु पडॆयुत्तीयॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाहि सर्वाः प्रजाः सम्यक् शुभाशुभविदात्मवान्।  
@@ -150,6 +177,13 @@ Beholding those severe austerities of the Kshatriya who was well-conversant with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “युधिष्ठिर! महर्षिय मातन्नु केळि अवनु पुनः अरण्यदिंद हिंदिरुगि प्रजॆगळन्नु धर्मदिंद पालिसिदनु.
+
+पार्थिवसत्तम! स्वल्पवे समयदल्लि अवनु मरणहॊंदि प्रजापालनधर्मदिंद विप्रत्ववन्नु पडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +214,11 @@ Beholding him transformed into a Brahmana, the celebrated Rishi, viz., the Islan
 "Vyasa said, 'O chief of Brahmanas, O blessed one, be not troubled (through fear of death)!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ ब्राह्मणनन्नु नोडि पुनः महायशस्वी महाप्राज्ञ कृष्णद्वैपायननु अल्लिगॆ आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तं ब्राह्मणं दृष्ट्वा पुनरेव महायशाः।  
@@ -205,6 +244,11 @@ Beholding him transformed into a Brahmana, the celebrated Rishi, viz., the Islan
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “भो भो श्रीमान् विप्रर्षभ! याव कारणक्कू नीनु इन्नु व्यथॆपडबेड. शुभकर्मगळन्नु माडिदवनु शुभयोनिगळल्लियू पापकर्मियु पापयोनिगळल्लियू हुट्टुत्तानॆ. धर्मज्ञ! यारु याव धर्मवन्नु पालिसुत्तानो अदक्कॆ तक्कंतह योनियन्नु अवनु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भो भो ब्रह्मर्षभ श्रीमन् मा व्यथिष्ठाः कथंचन।  
@@ -229,6 +273,11 @@ _व्यासजीने कहा—_ ब्राह्मणशिरो�
 <details><summary>Ganguli</summary>
 
 He who acts righteously attains to respectable birth. He, on the other hand, who acts unrighteously attains to a low and vile birth, O thou that art conversant with righteousness, one attains to misery agreeably the measure of one's sin. Therefore, O worm, do not be troubled through fear of death. The only fear thou shouldst entertain is about the loss of righteousness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ कीटवागिद्दवने! निनगॆ मृत्युभयविल्लदिरलि. यावुदे व्यथॆयू आगदिरलि. धर्मवु लोपवादीतॆंब भयवु यावागलू निन्नल्लिरलि. अदरिंद उत्तम धर्मवन्नु आचरिसु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -272,6 +321,11 @@ Do thou, therefore, go on practising righteousness.'
 "Bhishma said, 'The worm having, at the command of the holy Rishi, attained to the status of a Brahmana that is so difficult to attain, caused the earth to be marked with a thousand sacrificial stakes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कीटवु हेळितु: “भगवन्! निन्न अनुग्रहदिंद नानु ऒंदु सुखस्थानदिंद इन्नू हॆच्चिन सुखस्थानवन्नु पडॆदुकॊंडॆ. धर्ममूलवाद संपत्तन्नु पडॆदु इंदु नानु पापगळन्नु नष्टगॊळिसुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखात् सुखतरं प्राप्तो भगवंस्त्वत्कृते ह्यहम् ॥ ११ ॥  
@@ -310,6 +364,11 @@ _भूतपूर्व कीटने कहा—_ भगवन्! आप�
 That foremost of all persons conversant with Brahma then obtained a residence in the region of Brahman himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजन्! भगवान् व्यासन मातिनंतॆ आ कीटवु दुर्लभ ब्राह्मणत्ववन्नु पडॆदु पृथ्वियन्नु नूरु यज्ञयूपगळिंद अंकितवन्नागि माडितु. अनंतर आ ब्रह्मवित्तमनु ब्रह्मन सालोक्यवन्नु पडॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवद्वचनात् कीटो ब्राह्मण्यं प्राप्य दुर्लभम् ॥ १२ ॥  
@@ -344,6 +403,11 @@ _भीष्मजी कहते हैं—_ राजन्! भगवा�
 Indeed, O son of Pritha, the worm attained to the highest status, viz., that of eternal Brahma, as the result of his own acts done in obedience to the counsels of Vyasa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासन वचनदंतॆ आ कीटवु याव योनियल्लि अथवा वर्णदल्लि हुट्टिदरू आया योनि-वर्णगळ धर्मवन्नु पालिसुत्तित्तु. पार्थ! अदरिंदागि आ जीववु सनातन ब्रह्मपदवियन्नु पडॆदुकॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवाप च पदं कीटः पार्थ ब्रह्म सनातनम्।  
@@ -369,6 +433,11 @@ Indeed, O son of Pritha, the worm attained to the highest status, viz., that of 
 Those bulls among Kshatriyas, also, who have cast off their life-breaths (on the field of Kurukshetra) exerting their energy the while, have all attained to a meritorious end. Therefore O king, do not mourn on their account.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रक! निन्नॊडनॆ युद्धमाडिद क्षत्रियपुंगवरू कूड तम्म स्वभावदल्लिद्दुकॊंडु हतरागि पुण्य गतियन्नु पडॆदुकॊंडरु. आदक्कागि शोकिसबेड.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽपि यस्मात् प्रभावेण हताः क्षत्रियपुंगवाः।  
@@ -378,6 +447,11 @@ Those bulls among Kshatriyas, also, who have cast off their life-breaths (on the
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 बेटा! (क्षत्रिययोनिमें उस कीटने युद्ध करके प्राण त्याग किया था, इसलिये उसे उत्तम गतिकी प्राप्ति हुई।) इसी प्रकार जो प्रधान-प्रधान क्षत्रिय अपनी शक्तिका परिचय देते हुए इस रणभूमिमें मारे गये हैं, वे भी पुण्यमयी गतिको प्राप्त हुए हैं। अतः उसके लिये तुम शोक न करो॥१५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि कीटोपाख्यान ऎन्नुव नूराइप्पत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

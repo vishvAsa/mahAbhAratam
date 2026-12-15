@@ -14,6 +14,11 @@ title_full = "012 दुर्योधनका वर माँगना औ�
 
 दुर्योधनका वर माँगना और द्रोणाचार्यका युधिष्ठिरको अर्जुनकी अनुपस्थितिमें जीवित पकड़ लानेकी प्रतिज्ञा करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रोणन प्रतिज्ञॆ (1-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "012 दुर्योधनका वर माँगना औ�
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Yes, as I saw everything with my own eyes, I will describe to thee how Drona fell down, slain by the Pandavas and the Srinjayas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “प्रत्यक्षवागि ऎल्लवन्नू कंड नानु निनगॆ हेगॆ पाडव-सृंजयरु द्रोणनन्नु कॊंदु कॆळगुरुळिसिदरु ऎन्नुवुदन्नु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _संजयने कहा—_ महाराज! मैं बड़े द
 Having obtained the command of the troops, that mighty car-warrior, viz., Bharadwaja's son, said these words unto thy son in the midst of all the troops, 'Inasmuch as, O king, thou hast honoured me with the command of the troops immediately after that bull among the Kauravas, viz., the son of the Ocean-going (Ganga), take thou, O Bharata, the adequate fruit of that act of thine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सेनापतित्ववन्नु पडॆदु महारथ भारद्वाजनु सर्व सेनॆगळ मध्यॆ निन्न मगनिगॆ ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सेनापतित्वं सम्प्राप्य भारद्वाजो महारथः।  
@@ -98,6 +113,13 @@ Having obtained the command of the troops, that mighty car-warrior, viz., Bharad
 What business of thine shall I now achieve? Ask thou the boon that thou desirest.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! कौरवर ऋषभ आपगेयन नंतर नन्नन्नु सेनापत्यदिंद गौरविसिद्दीयॆ.
+
+ई कर्मक्कॆ तक्कुदाद फलवन्नु पडॆयुत्तीयॆ. पार्थिव! निन्न आसॆ एनिदॆ हेळु. अदन्नु नानु इंदु माडुत्तेनॆ. बेकाद वरवन्नु केळिको!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् कौरवाणामृषभादापगेयादनन्तरम् ।  
@@ -123,6 +145,11 @@ What business of thine shall I now achieve? Ask thou the boon that thou desirest
 <details><summary>Ganguli</summary>
 
 Then king Duryodhana having consulted with Karna and Duhsasana and others, said unto the preceptor, that invincible warrior and foremost of all victors, these words, 'If thou wouldst give me a boon, then, seizing that foremost of car-warriors, viz., Yudhishthira, alive, bring him unto me here.' Then that preceptor of the Kurus, hearing those words of thy son, returned him the following answer, gladdening all the troops therewith, Praised be Kunti's son (Yudhishthira) whose seizing only thou desirest. O thou that art difficult of being vanquished, thou askest not any other boon (one for example) for his slaughter. For what reason, O tiger among men, dost thou not desire his death? Thou art, without doubt, O Duryodhana, not ignorant of policy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग दुर्योधननु कर्ण-दुःशासनादिगळॊंदिगॆ चर्चिसि आ विजयिगळल्लि श्रेष्ठ, दुर्धर्ष आचार्यनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -156,6 +183,11 @@ Then king Duryodhana having consulted with Karna and Duhsasana and others, said 
 Why, therefore, dost thou not allude to Yudhisthira's death? It is a matter of great wonder that king Yudhisthira, the just, hath no enemy desirous of his death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ननगॆ वरवन्नु कॊडुविरादरॆ युधिष्ठिरनन्नु जीवंतवागि सॆरॆहिडियिरि. आ रथिगळल्लि श्रेष्ठनन्नु हिडिदु नन्न बळि करॆदुकॊंडु बन्नि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददासि चेद् वरं मह्यं जीवग्राहं युधिष्ठिरम्।  
@@ -175,6 +207,11 @@ Why, therefore, dost thou not allude to Yudhisthira's death? It is a matter of g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग कुरुगळ आचार्यनु निन्न मगन मातन्नु केळि सर्व सेनॆगळन्नू हर्षगॊळिसुत्ता ई मातन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +233,11 @@ Why, therefore, dost thou not allude to Yudhisthira's death? It is a matter of g
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“यारन्नु सॆरॆहिडियलु बयसुत्तीयो आ राजा कुंतीपुत्रनु धन्य. सुदुर्धर्ष! अवन वधॆयन्नु इंदु वरवन्नागि केळुत्तिल्लवल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धन्यः कुन्तीसुतो राजन् यस्य ग्रहणमिच्छसि।  
@@ -215,6 +257,11 @@ Why, therefore, dost thou not allude to Yudhisthira's death? It is a matter of g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! याव कारणक्कागि नीनु अवन वधॆयन्नु बयसुत्तिल्ल? निश्चयवागि दुर्योधननु मत्तनागि ई कॆलसवन्नु हेळुत्तिल्ल ताने?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +287,11 @@ Why, therefore, dost thou not allude to Yudhisthira's death? It is a matter of g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आहा! धर्मपुत्रन वधॆयन्नु बयसुववनु यारू इल्लवॆंदरॆ अदॊंदु अद्भुतवे सरि. अवनन्नु जीवंतविरिसि नीनु निन्नन्नू निन्न कुलवन्नू रक्षिसलु बयसुत्तिद्दीया?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +324,11 @@ Why, therefore, dost thou not allude to Yudhisthira's death? It is a matter of g
 Inasmuch as thou wishest him to be alive, thou (either) seekest to preserve thy race from extinction, or, O chief of the Bharatas, thou, having vanquished the Pandavas in battle, art desirous of establishing brotherly relation (with them) by giving them their kingdom. Auspicious was the birth of that intelligent prince.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा भरतश्रेष्ठ! युद्धदल्लि पांडवरन्नु सोलिसि अवर राज्यांशवन्नु अवरिगॆ हिंदिरुगिसि उत्तम सहोदरत्ववन्नु कल्पिसलु बयसुत्तिरुवॆया?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा भरतश्रेष्ठ निर्जित्य युधि पाण्डवान्।  
@@ -295,6 +352,11 @@ Inasmuch as thou wishest him to be alive, thou (either) seekest to preserve thy 
 <details><summary>Ganguli</summary>
 
 Truly is he called Ajatasatru (the foeless one), for even thou bearest affection for him.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तम कुलदल्लि जनिसिद धीमत राजा कुंतीसुतने धन्य. नीनू कूड अवनल्लि स्नेहभाववन्नु तोरिसुत्तिरुवॆयॆंदरॆ अवन अजातशत्रुत्ववु सत्यवादंतायितु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -325,6 +387,11 @@ Truly is he called Ajatasatru (the foeless one), for even thou bearest affection
 <details><summary>Ganguli</summary>
 
 Thus addressed by Drona, O Bharata, the feeling that is ever present in thy son's breast suddenly made itself known.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! द्रोणनु हीगॆ हेळलु नित्यवू निन्न पुत्रनल्लि मलगिद्द निजभावनॆयु ऒम्मिंदॊम्मॆले प्रकटवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -358,6 +425,11 @@ Thus addressed by Drona, O Bharata, the feeling that is ever present in thy son'
 Not even persons like Vrihaspati can conceal the expressions of their countenance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बृहस्पतियंतिरुववनू कूड अवन आकारवन्नु ऊहिसलु शक्यरागिरलिल्ल. राजन्! अदक्कॆ निन्न मगनु प्रहृष्टनागि हीगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाकारो गूहितुं शक्यो बृहस्पतिसमैरपि।  
@@ -383,6 +455,11 @@ Not even persons like Vrihaspati can conceal the expressions of their countenanc
 For this, thy son, O king, filled with joy, said these words, 'By the slaughter of Kunti's son in battle, O preceptor, victory cannot be mine. If Yudhishthira were slain, Partha then, without doubt, would slay all of us. All of them, again, cannot be slain by the very gods. He amongst them that will, in that case, survive, will exterminate us. Yudhishthira, however, is truthful in his promises. If brought hither (alive), vanquished once more at dice, the Pandavas will once more go to the woods, for they are all obedient to Yudhishthira. It is evident that such a victory will be an enduring one. It is for this that I do not, by any means, desire the slaughter of king Yudhishthira the just.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“आचार्य! कुंतीसुतन वधॆयल्लि नन्न विजयविल्ल. युधिष्ठिरनु हतनादरॆ पार्थनु सर्वरन्नू संहरिसुत्तानॆ ऎन्नुवुदु खंडित.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वधे कुन्तिसुतस्याजौ नाचार्य विजयो मम।  
@@ -406,6 +483,11 @@ For this, thy son, O king, filled with joy, said these words, 'By the slaughter 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि अवरॆल्लरन्नु संहरिसलु अमररिंदलू साध्यविल्ल. अवरल्लि यारु उळिदरू अवरु नम्मॆल्लरन्नू उळियगॊडुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -437,6 +519,11 @@ For this, thy son, O king, filled with joy, said these words, 'By the slaughter 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ सत्यप्रतिज्ञनन्नु नीनु करॆदुकॊंडु बंदरॆ पुनः द्यूतदल्लि अवनन्नु सोलिसि, पुनः अरण्यक्कॆ कळुहिसुत्तेनॆ. कौंतेयरु अवनन्नु हिंबालिसि होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यप्रतिज्ञे त्वानीते पुनर्द्यूतेन निर्जिते।  
@@ -456,6 +543,11 @@ For this, thy son, O king, filled with joy, said these words, 'By the slaughter 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अंथह जयवु ननगॆ दीर्घकालवुळियुत्तदॆ ऎंदु व्यक्तवागुत्तिदॆ. इदरिंदागि नानु ऎंदू धर्मराजन वधॆयन्नु बयसुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -485,6 +577,11 @@ For this, thy son, O king, filled with joy, said these words, 'By the slaughter 
 <details><summary>Ganguli</summary>
 
 Ascertaining this crooked purpose of Duryodhana, Drona who was conversant with the truths of the science of profit and gifted with great intelligence, reflected a little and gave him the boon circumscribing it in the following way.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन नालिगॆयिंद अवन अभिप्रायवन्नु तिळिद अर्थतत्वगळन्नु तिळिदिद्द बुद्धिमान् द्रोणनु कूडले योचिसि अवनिगॆ वरवन्नित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -523,6 +620,11 @@ Ascertaining this crooked purpose of Duryodhana, Drona who was conversant with t
 "Drona said, 'If the heroic Arjuna do not protect Yudhishthira in battle, thou mayst think the eldest Pandava as already brought under thy control.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु हेळिदनु: “वीर ऒंदुवेळॆ अर्जुननु युद्धदल्लि युधिष्ठिरनन्नु रक्षिसुत्तिल्लवादरॆ ज्येष्ठ पांडवनन्नु नानु सॆरॆहिडिदु तरुत्तेनॆ ऎंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चेद् युधिष्ठिरं वीरः पालयत्यर्जुनो युधि।  
@@ -546,6 +648,11 @@ _द्रोणाचार्य बोले—_ राजन्! यदि �
 <details><summary>Ganguli</summary>
 
 As regards Partha, the very gods and the Asuras together headed by Indra, cannot advance against him in battle. It is for this that I dare not do what thou askest me to do. Without doubt, Arjuna is disciple, and I was his first preceptor in arms. He is, however, young, endued with great good fortune, and excessively intent (on the achievement of his purposes).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि पार्थनन्नु जयिसलु इंद्रसमेतराद देवासुररिंदलू शक्यवागुवुदिल्ल. आदुदरिंद अवन मेलॆ आक्रमणिसलागली जयिसलागली नानु यावागलू योचिसुवुदे इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -586,6 +693,13 @@ As regards Partha, the very gods and the Asuras together headed by Indra, cannot
 He hath obtained, again, many weapons from Indra and Rudra. He hath besides been provoked by thee. I dare not, therefore, do what thou askest me. Let Arjuna be removed, by whatsoever means that can be done, from the battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु नन्न शिष्यनॆंबुवुदरल्लि संशयविल्ल. अस्त्रगळन्नु बोधिसिदवरल्लि अवनिगॆ नाने मॊदलिगनु. अवनिन्नू तरुणनु. अनेक पुण्यकार्यगळन्नु माडिद सुकृतनु.
+
+इन्नु हॆच्चागि इंद्र मत्तु रुद्ररिंद अस्त्रगळन्नु संपादिसिद्दानॆ. राजन्! निन्न मेलॆ कुपितनागिद्दानॆ. नानु अवन मेलॆ सिट्टागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंशयं स मे शिष्यो मत्पूर्वश्चास्त्रकर्मणि।  
@@ -618,6 +732,11 @@ He hath obtained, again, many weapons from Indra and Rudra. He hath besides been
 Upon Partha being withdrawn, thou mayst regard king Yudhishthira as already vanquished.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदादरू उपायवन्नु हूडि युद्धदिंद नीनु पार्थनन्नु दूरकळुहिसलु शक्यनादरॆ नीनु धर्मराजनन्नु गॆद्दंतॆये.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चापक्रम्यतां युद्धाद् येनोपायेन शक्यते।  
@@ -641,6 +760,11 @@ Upon Partha being withdrawn, thou mayst regard king Yudhishthira as already vanq
 <details><summary>Ganguli</summary>
 
 Upon his seizure is victory and not upon his slaughter, O bull among men!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! अवनन्नु हिडियुवुदरिंदले जयवॆंदु नीनु अभिप्राय पट्टिद्दीये. ई उपायदिंद अवनन्नु हिडियुवुदु खंडित साध्यवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -668,6 +792,11 @@ Upon his seizure is victory and not upon his slaughter, O bull among men!
 <details><summary>Ganguli</summary>
 
 Even by stratagem, can his seizure be accomplished. Seizing that king devoted to truth and righteousness, I will, without doubt, O monarch, bring him to thy control this very day, if he stays before me in battle even for a moment, of course, if Dhananjaya, the son of Kunti, that tiger among men, be withdrawn from the field.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नरव्याघ्र कुंतीपुत्र धनंजयनन्नु दूरक्कॆ ऒय्द नंतर ऒंदु क्षणकालवू अवनु नन्न ऎदिरु निंतरॆ आ सत्यधर्मपरायण राजनन्नु हिडिदु निन्न वशदल्लि इंदु तरुत्तेनॆ. अदरल्लि संशय बेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -699,6 +828,11 @@ In Phalguni's presence, however, O king, Yudhishthira is incapable of being take
 "Sanjaya continued, 'After Drona had promised the king's seizure even under these limitations, thy foolish sons regarded Yudhishthira as already taken.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ फल्गुननु नोडुत्तिरुवागले समरदल्लि युधिष्ठिरनन्नु सॆरॆहिडियलु इंद्रनॊंदिगॆ सुरासुररिगू साध्यविल्ल.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 फाल्गुनस्य समीपे तु न हि शक्यो युधिष्ठिरः।  
@@ -724,6 +858,11 @@ In Phalguni's presence, however, O king, Yudhishthira is incapable of being take
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजनन्नु सॆरॆहिडियलु द्रोणनु ई रीति निबंधनॆगळॊंदिगॆ प्रतिज्ञॆ माडलु निन्न पुत्ररु बालकरंतॆ अवनु सॆरॆहिडियल्पट्टनॆंदे भाविसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सान्तरं तु प्रतिज्ञाते राज्ञो द्रोणेन निग्रहे।  
@@ -743,6 +882,11 @@ _संजय कहते हैं—_ राजन्! द्रोणाच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवरॊंदिगॆ द्रोणन पक्षपातविदॆयॆंदु निन्न मगनु तिळिदिद्दनु. आदुदरिंद रहस्यदल्लि माडिद्द प्रतिज्ञॆयन्नु बहिरंगगॊळिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -781,6 +925,11 @@ _संजय कहते हैं—_ राजन्! द्रोणाच�
 Thy son (Duryodhana) knew Drona's partiality for the Pandavas. In order to make Drona stick to his promise, therefore, he divulged those counsels. Then, O chastiser of foes, the fact of Drona's having promised to seize the (eldest) Pandava was proclaimed by Duryodhana unto all his troops.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! आग दुर्योधननु पांडवन सॆरॆहिडियुवुदर कुरितु ऎल्ल सैन्य स्थानगळल्लि घोषिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनेनापि ग्रहणं पाण्डवस्य तत्।  
@@ -791,6 +940,11 @@ Thy son (Duryodhana) knew Drona's partiality for the Pandavas. In order to make 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 शत्रुओंका दमन करनेवाले आर्य धृतराष्ट्र! तदनन्तर दुर्योधनने युद्धकी सारी छावनियोंमें तथा सेनाके विश्राम करनेके प्रायः सभी स्थानोंपर द्रोणाचार्यकी युधिष्ठिरको पकड़ लानेकी उस प्रतिज्ञाको घोषित करवा दिया॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि द्रोणाभिषेक पर्वदल्लि द्रोणप्रतिज्ञॆ ऎन्नुव हन्नॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

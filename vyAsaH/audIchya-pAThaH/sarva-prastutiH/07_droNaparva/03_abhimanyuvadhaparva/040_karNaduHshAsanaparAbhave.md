@@ -14,6 +14,11 @@ title_full = "040 अभिमन्युके द्वारा दुःश
 
 अभिमन्युके द्वारा दुःशासन और कर्णकी पराजय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुःशासनन पराभव (1-19). कर्णन पराभव (20-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +63,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 "Sanjaya said, 'Then the intelligent Abhimanyu, with limbs mangled with arrows, smilingly addressed his foe, Duhsasana, stationed before him saying, 'By good luck it is that I behold in battle that vain hero arrived before me, who is cruel, who hath cast away all righteousness, and who brawleth out lustily his own praises.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “तन्न शरगळिंद गायगॊंडु ऎदुरिसि निंतिद्द शत्रु दुःशासननिगॆ धीमान् अभिमन्युवु नसुनगुत्ता हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरविक्षतगात्रं तु प्रत्यमित्रमवस्थितम् ।  
@@ -90,6 +100,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“ऒळ्ळॆयदायितु! संग्रामदल्लि मानिनियू, शूरनू, क्रूरियू, धर्मवन्नु त्यजिसि सदा इतररन्नु निंदिसुवुदरल्ले निरतनागिरुव निष्ठुर शत्रुवन्नु काणुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या पश्यामि संग्रामे मानिनं शूरमागतम्।  
@@ -116,6 +131,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 <details><summary>Ganguli</summary>
 
 In the assembly (for the Kurus) and in the hearing of king Dhritarashtra, thou hadst, with thy harsh speeches, angered king Yudhishthira. Relying on the deception of the dice and the skill (therein) of Suvala's son, thou hadst also maddened by success, addressed many delirious speech to Bhima! In consequence of the anger of those illustrious persons, thou art, at last, about to obtain the fruit of that conduct of thine!. O thou of wicked understanding, obtain thou without delay the fruit of the robbery of other people's possessions, wrathfulness, of thy hatred of peace, of avarice, of ignorance, of hostilities (with kinsmen), of injustice and persecution, of depriving my sires--those fierce bowmen--of their kingdom, and of thy own fierce temper. I shall today chastise thee with my arrows in the sight of the whole army. Today, I shall in battle disburden myself of that wrath which I cherish against thee. I shall today free myself of the debt I owe to angry Krishna and to my sire who always craveth for an opportunity to chastise thee. O Kaurava, today I shall free myself of the debt I owe to Bhima.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सभॆयल्लि राजा धृतराष्ट्रनू केळुवंतॆ नीनु धर्मराज युधिष्ठिरनन्नु पौरुषद मातुगळिंद कुपितगॊळिसिद्दॆ. जयदिंद उन्मत्तनागि भीमनल्लि कूड बहळ अबद्धवागि मातनाडिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -150,6 +170,11 @@ In the assembly (for the Kurus) and in the hearing of king Dhritarashtra, thou h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परवित्तापहरण, क्रोध, अशांति, लोभ, ज्ञाननाश, द्रोह, अति अहित कर्मगळ, उग्रधन्विगळाद नन्न पितृगळ राज्यवन्नु अपहरिसिददर मत्तु आ महात्मर कोपदिंदागि निनगॆ ई दुर्दिनवु प्राप्तवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -187,6 +212,11 @@ In the assembly (for the Kurus) and in the hearing of king Dhritarashtra, thou h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्मते! सद्यवे नीनु आ उग्रधर्मद फलवन्नु अनुभविसुत्तीयॆ. सर्व सेनॆयु नोडुत्तिरुवंतॆये इंदु निन्नन्नु बाणगळिंद शिक्षिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तस्योग्रमधर्मस्य फलं प्राप्नुहि दुर्मते ॥ ७ ॥  
@@ -221,6 +251,11 @@ In the assembly (for the Kurus) and in the hearing of king Dhritarashtra, thou h
 With life thou shalt not escape me, if indeed, thou dost not abandon the battle.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु नानु रणदल्लि आ कोपद ऋणवन्नु तीरिसुत्तेनॆ. कौरव्य! इंदु क्रोधळागिरुव कृष्णॆय मत्तु नन्न दॊड्डप्प भीमन आसॆगळन्नु पूरैसि युद्धदल्लि ऋणमुक्तनागुत्तेनॆ. रणवन्नु बिट्टु ओडिहोगदे इद्दरॆ नीनु नन्निंद जीवंत उळियलारॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमर्षितायाः कृष्णायाः काङ्क्षितस्य च मे पितुः।  
@@ -245,6 +280,11 @@ With life thou shalt not escape me, if indeed, thou dost not abandon the battle.
 <details><summary>Ganguli</summary>
 
 Having said these words, that mighty-armed warrior, that slayer of hostile heroes, aimed a shaft endued with the splendour of Yama or of Agni or of the Wind-god, capable of despatching Duhsasana to the other world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि काल-अग्नि-वायुगळ तेजस्सुळ्ळ आ महाबाहु परवीरघ्ननु दुःशासननन्नु कॊनॆगॊळिसलु धनुस्सन्नु हूडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -278,6 +318,11 @@ Having said these words, that mighty-armed warrior, that slayer of hostile heroe
 <details><summary>Ganguli</summary>
 
 Quickly approaching Duhsasana's bosom, that shaft fell upon his shoulder-joint and penetrated into his body up to the very wings, like a snake into an ant-hill.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदु कूडले अवन बळिसारि कुत्तिगॆय प्रदेशवन्नु भेदिसितु. आग इन्नॊम्मॆ इप्पत्तैदु बाणगळिंद अवनन्नु हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -315,6 +360,11 @@ Quickly approaching Duhsasana's bosom, that shaft fell upon his shoulder-joint a
 And soon Abhimanyu once more struck him with five and twenty arrows whose touch resembled that of fire, and which were sped from his bow drawn to its fullest stretch, Deeply pierced and greatly pained, Duhsasana, sat down on the terrace of his car and was, O king, overtaken by a swoon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! गाढवागि गायगॊंडु दुःखितनाद दुःशासननु रथद आसनक्कॆ ऒरगि कुळितुकॊंडनु मत्तु महा मूर्छितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरैरग्निसमस्पर्शैराकर्णसमचोदितैः ।  
@@ -347,6 +397,11 @@ And soon Abhimanyu once more struck him with five and twenty arrows whose touch 
 Afflicted thus by the arrows of Subhadra's son and deprived of his senses, Duhsasana. was speedily borne away from the midst of the fight by his charioteer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सौभद्रन शरदिंद पीडितनागि अचेतसनागिद्द दुःशासननन्नु अवन सारथियु त्वरॆमाडि रणदिंद आचॆ तॆगॆदुकॊंडु होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सारथिस्त्वरमाणस्तु दुःशासनमचेतनम् ॥ १४ ॥  
@@ -372,6 +427,11 @@ Afflicted thus by the arrows of Subhadra's son and deprived of his senses, Duhsa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवरु, द्रौपदेयरु, विराट, पांचालरु मत्तु केकयरु अदन्नु नोडि सिंहनादगैदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -399,6 +459,11 @@ Afflicted thus by the arrows of Subhadra's son and deprived of his senses, Duhsa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि पांडवर सैनिकरु संहृष्टरागि ऎल्लरीतिय वाद्यगळन्नु ऎल्लॆडॆ बारिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +506,11 @@ Beholding this, the Pandavas, the five sons of Draupadi, Virata, the Panchalas, 
 Seeing that implacable and proud foe of theirs thus vanquished, those mighty car-warriors, viz., the (five) sons of Draupadi, who had on their banners the images of Yama and Maruta and Sakra and the twin Aswins, and Satyaki, and Chekitana, and Dhrishtadyumna, and Sikhandin, and the Kekayas, and Dhrishtaketu, and the Matsyas, Panchalas, and the Srinjayas, and the Pandavas headed by Yudhishthira, were filled with joy. And all of them rushed with speed, desirous of piercing Drona's array. Then a dreadful battle took place between the warriors and those of the foe, All of them were unretreating heroes, and inspired by desire of victory.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आटवाडुत्तिद्द सौभद्रनन्नु मत्तु अत्यंत वैरि दृप्त शत्रुवु पराजितनादुदन्नु नोडि नसुनक्कु युधिष्ठिरनन्नु मुंदिरिसिकॊंडु ध्वजाग्रगळल्लि धर्म, वायु, शक्र, मत्तु अश्विनी देवतॆगळ प्रतिमॆगळन्नु हॊंदिद्द रथगळू महारथ द्रौपदेयरू, सात्यकि, चेकितानरु, धृष्टद्युम्न-शिखंडियरू, केकयरू, धृष्टकेतु, मत्स्य-पांचाल-सृंजयरु, पांडवरू संतोषदिंद द्रोणन सेनॆयन्नु भेदिसलु बयसि मुन्नुग्गिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्यन्तवैरिणं दृप्तं दृष्ट्वा शत्रुं पराजितम्।  
@@ -475,6 +545,11 @@ Seeing that implacable and proud foe of theirs thus vanquished, those mighty car
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग जयवन्नु बयसुत्तिद्दवर हिंदिरुगदे इद्द शत्रुगळॊंदिगॆ निन्नवर महायुद्धवु नडॆयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -532,6 +607,11 @@ During the progress of that dreadful encounter, Duryodhana, O monarch, addressin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग महाराज दुर्योधननु राधेयनिगॆ हेळिदनु: “नोडु! दुःशासननु आदित्यनंतॆ सुडुत्ता रणदल्लि शत्रुगळन्नु संहरिसुत्तिरुव वीर सौभद्र अभिमन्युविन वशनादुदन्नु नोडु! हागॆये आयुधगळन्नु हिडिदु पांडवरु मुन्नुग्गि बरुत्तिद्दारॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -595,6 +675,11 @@ The Pandavas also, filled with rage and looking fierce like mighty lions, are ru
 Thus addressed, Karna with rage and desirous of doing good to thy son, rained showers of sharp arrows on the invincible Abhimanyu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग निन्न मगनिगॆ हितवन्नु माडलोसुग कर्णनु संक्रुद्धनागि दुरासद अभिमन्युवन्नु तीक्ष्ण शरगळिंद मुसुकिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कर्णः शरैस्तीक्ष्णैरभिमन्युं दुरासदम् ॥ २५ ॥  
@@ -624,6 +709,11 @@ Thus addressed, Karna with rage and desirous of doing good to thy son, rained sh
 <details><summary>Ganguli</summary>
 
 And the heroic Karna, as if in contempt of his antagonist, also pierced the latter's followers on the field of battle, with many excellent shafts of great sharpness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ वीरनु रणरंगदल्लि सौभद्रन अनुचररन्नु तीक्ष्ण मत्तु श्रेष्ठ अस्त्रगळिंद तिरस्कार भावदिंद हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -659,6 +749,11 @@ The high-souled Abhimanyu, however, O king, desirous of proceeding against Drona
 No car-warrior of thy army succeeded at that time in obstructing the progress towards Drona, of Abhimanyu, who was the son of Indra's son and who was afflicting all the foremost car-warriors of the Kaurava host.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! महामनस्वि अभिमन्युवादरो राधेयनन्नु त्वरॆमाडि ऎप्पत्मूरु शिलीमुखगळिंद हॊडॆदु द्रोणनन्नु तलुपिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिमन्युस्तु राधेयं त्रिसप्तत्या शिलीमुखैः ॥ २७ ॥  
@@ -684,6 +779,11 @@ No car-warrior of thy army succeeded at that time in obstructing the progress to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वज्रहस्तनु असुररन्नु हेगो हागॆ आक्रमणिसि बरुत्तिद्द अवनन्नु द्रोणनिंद तडॆहिडिदु निल्लिसलु रणदल्लि याव रथश्रेष्ठनिगू शक्यवागलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -718,6 +818,13 @@ No car-warrior of thy army succeeded at that time in obstructing the progress to
 Then Karna, the most honoured of all bowmen, desirous of obtaining victory, pierced the son of Subhadra with hundreds of arrows, displacing his best weapons. That foremost of all persons conversant with weapons, that valiant disciple of Rama, by means of his weapons, thus afflicted Abhimanyu who was incapable of being defeated by foes. Though afflicted in battle by Radha's son with showers of weapons, still Subhadra's son who resembled a very celestial (for prowess) felt no pain. With his shafts whetted on stone and furnished with sharp points, the son of Arjuna, cutting off the bows of many heroic warriors, began to afflict Karna in return. With shafts resembling snakes of virulent poison and shot from his bow drawn to a circle, Abhimanyu quickly cut off the umbrella, standard, the charioteer, and the steeds of Karna, smiling the while. Karna then shot five straight arrows at Abhimanyu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग जयवन्नु बयसिद सर्वधनुभृतरल्लि माननीयनाद कर्णनु उत्तम अस्त्रगळन्नु प्रदर्शिसुत्ता सौभद्रनन्नु नूरारु बाणगळिंद हॊडॆदनु.
+
+आ अस्त्रविदरल्लि श्रेष्ठ, रामशिष्य, प्रतापवाननु समरदल्लि शत्रुदुर्धर्ष अभिमन्युवन्नु पीडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कर्णो जयप्रेप्सुर्मानी सर्वधनुष्मताम् ॥ २९ ॥  
@@ -748,6 +855,11 @@ Then Karna, the most honoured of all bowmen, desirous of obtaining victory, pier
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति समरदल्लि राधेयन अस्त्रवृष्ठिगळिंद पीडितनाद अमरसंकाश सौभद्रनु सहिसिकॊळ्ळलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तथा पीड्यमानस्तु राधेयेनास्त्रवृष्टिभिः ॥ ३१ ॥  
@@ -773,6 +885,11 @@ Then Karna, the most honoured of all bowmen, desirous of obtaining victory, pier
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग आर्जुनियु शिलाशित तीक्ष्ण भल्लगळु-सन्नतपर्वगळिंद धनुस्सन्नु कत्तरिसि शूर कर्णनन्नु हॊडॆदनु. अवन ध्वज-कार्मुकवु तुंडागि नॆलद मेलॆ बिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -897,6 +1014,13 @@ Beholding Karna in such distress, his younger brother, drawing the bow with grea
 The Parthas then, and their followers uttered loud shouts and beat their musical instruments and applauded the son of Subhadra [for his heroism].'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कर्णनु कष्टदल्लि सिलुकिदुदन्नु नोडिद कर्णन तम्मनु दृढ कार्मुकवन्नु ऎत्ति हिडिदु तक्षणवे सौभद्रन मेलॆ ऎरगिदनु.
+
+आग पांडवरु मत्तु अवर अनुचर जनरु वाद्यगळन्नु नुडिसिदरु मत्तु सौभद्रनन्नु हॊगळिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कृच्छ्रगतं कर्णं दृष्ट्वा कर्णादनन्तरः ॥ ३६ ॥  
@@ -908,6 +1032,11 @@ The Parthas then, and their followers uttered loud shouts and beat their musical
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कर्णको संकटमें पड़ा देख उसका छोटा भाई सुदृढ़ धनुष हाथमें लेकर तुरंत ही सुभद्राकुमारका सामना करनेके लिये आ पहुँचा। उस समय कुन्तीके सभी पुत्र और उनके अनुगामी सैनिक जोर-जोरसे गरजने, बाजे बजाने और अभिमन्युकी भूरि-भूरि प्रशंसा करने लगे॥३६-३७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि अभिमन्युवध पर्वदल्लि कर्णदुःशासनपराभव ऎन्नुव मूवत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

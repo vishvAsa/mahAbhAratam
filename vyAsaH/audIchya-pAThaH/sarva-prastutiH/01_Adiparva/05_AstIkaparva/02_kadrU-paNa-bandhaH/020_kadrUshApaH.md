@@ -18,6 +18,11 @@ title_full = "020 कद्रू और विनताकी होड़, क
 
 कद्रू और विनताकी होड़, कद्रूद्वारा अपने पुत्रोंको शाप एवं ब्रह्माजीद्वारा उसका अनुमोदन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विनतॆ मत्तु कद्रुविन नडुवॆ उच्छैश्रवद बालदबण्णद कुरितु पण (1-5). कद्रुवु तन्न मक्कळाद सर्पगळिगॆ नीडिद शाप (6-10).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,13 @@ title_full = "020 कद्रू और विनताकी होड़, क
 (Astika Parva continued)
 
 "Sauti said, 'Thus have I recited to you the whole story of how Amrita was churned out of the Ocean, and the occasion on which the horse Uchchaihsravas of great beauty and incomparable prowess was obtained. It was this horse about which Kadru asked Vinata, saying, 'Tell me, amiable sister, without taking much time, of what colour Uchchaishravas is.' And Vinata answered, 'That prince of steeds is certainly white. What dost thou think, sister? Say thou what is its colour. Let us lay a wager upon it.' Kadru replied, then, 'O thou of sweet smiles.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “अमृतमथनद कुरितु ऎल्लवन्नू नानु निनगॆ हेळिद्देनॆ. अदे समयदल्लि अतुल विक्रमि सुंदर अश्ववु हुट्टितु.
+
+अदन्नु वीक्षिसुत्ता कद्रुवु विनतळन्नु केळिदळु: “भद्रे! आ उच्छैश्रववु याव वर्णद्दु? बेग हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -83,6 +95,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकाद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विनतॆयु हेळिदळु: “ई अश्वराजनु बिळियागिद्दानॆ. शुभे! निन्न अभिप्रायवेनु? अदर बण्णवु यावुदु ऎंदु नीनु हेळु. अदर मेलॆ पणविडोण.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वेत एवाश्वराजोऽयं किं वा त्वं मन्यसे शुभे।  
@@ -116,6 +133,11 @@ _विनता बोली—_ शुभे! यह अश्वराज श
 <details><summary>Ganguli</summary>
 
 I think that horse is black in its tail. Beauteous one, bet with me that she who loseth will become the other's slave.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कद्रुवु हेळिदळु: “शुचिस्मिते! ई कुदुरॆय बालवु कप्पु बण्णद्दु ऎंदु नन्न अनिसिकॆ. भामिनि! इदरल्लि सोतवरु इन्नॊब्बर दासियागबेकु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -155,6 +177,11 @@ _कद्रूने कहा—_ पवित्र मुसकानवा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “ई रीति ऒब्बरिगॊब्बरु दासियागुव पणवन्नु तॊट्टु “नाळॆ बंदु कुदुरॆयन्नु नोडोण” ऎंदु तम्म तम्म मनॆगळिगॆ तॆरळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ते समयं कृत्वा दासीभावाय वै मिथः।  
@@ -182,6 +209,13 @@ _उग्रश्रवाजी कहते हैं—_ इस प्र�
 <details><summary>Ganguli</summary>
 
 'Sauti continued, 'Thus wagering with each other about menial service as a slave, the sisters went home, and resolved to satisfy themselves by examining the horse next day. And Kadru, bent upon practising a deception, ordered her thousand sons to transform themselves into black hair and speedily cover the horse's tail in order that she might not become a slave. But her sons, the snakes, refusing to do her bidding, she cursed them, saying, 'During the snake-sacrifice of the wise king Janamejaya of the Pandava race, Agni shall consume you all.' And the Grandsire (Brahman) himself heard this exceedingly cruel curse pronounced by Kadru, impelled by the fates. And seeing that the snakes had multiplied exceedingly, the Grandsire, moved by kind consideration for his creatures, sanctioned with all the gods this curse of Kadru.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मोसमाडुव उद्देशदिंद कद्रुवु तन्न सहस्र पुत्ररिगॆ “नानु दासियागबारदॆंदादरॆ तक्षणवे होगि आ अश्वद बालक्कॆ सुत्तिकॊंडु, अदु कप्पागि काणुवंतॆ माडि” ऎंदु अज्ञापिसिदळु.
+
+अवळ मातन्नु परिपालिसलु इच्छॆ तोरद आ भुजंगगळिगॆ अवळु “धीमंत पांडवेय राजर्षि जनमेजयनु नडॆसुव सर्पसत्रदल्लि निम्मॆल्लरन्नू पावकनु सुट्टु भस्ममाडुवनु” ऎंदु शापवन्नित्तळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -224,6 +258,11 @@ _उग्रश्रवाजी कहते हैं—_ इस प्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दैवाधीन कद्रुविनिंद हॊरबंद ई अति क्रूर शापवन्नु स्वयं पितामहनू केळिदनु. आदरॆ सर्पगळु वृद्धियागुत्तिरुवुदन्नु नोडि प्रजॆगळ हितक्कागि अवनु ऎल्ल देवगणगळ सहित आ शापवन्नु अनुमोदिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -284,6 +323,15 @@ Indeed, as the snakes were of virulent poison, great prowess and excess of stren
 <details><summary>Ganguli</summary>
 
 The gods, having exchanged such sentiments with one another, supported Kadru's action (and went away). And Brahman, calling Kasyapa to him, spake unto him these words, 'O thou pure one who overcomest all enemies, these snakes begotten by you, who are of virulent poison and huge bodies, and ever intent on biting other creatures, have been cursed by their mother. O son, do not grieve for it in the least.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“अत्यंत परिणामकारियाद अवर विष, अवर महा शक्ति, तीक्ष्ण विष, मत्तु कच्चुव स्वभाववन्नु परिगणिसिदरॆ प्रजॆगळ हितक्कॆ इदु ऒळ्ळॆयदे आयितु!” ऎंदु अवनु महात्म काश्यपनिगॆ विषहरणी विध्यॆयन्नु प्रदानिसिदनु.”[^bmr_01_018_18_2] [^bmr_01_018_18_1]
+
+[^bmr_01_018_18_2]: दक्षिणात्य पाठद कुंभकोण प्रतियल्लि ई अध्यायद कॊनॆयल्लि ई श्लोकगळिवॆ: एवं शप्तेषु नागेषु कद्र्वा च द्विजसत्तम। उद्विग्नः शापतस्तस्याः कद्रूं कर्कोटकोऽब्रवीत्।। मातरं परमप्रीतस्तदा भुजगसत्तमः। आविष्य वाजिनं मुख्यं वालो भूत्वांजनप्रभः।। दर्शयिष्यामि तत्राहमात्मानं काममाष्वस। एवमस्त्विति तं पुत्रं प्रत्युवाच यशस्विनी।। अर्थात्: द्विजसत्तम! हीगॆ कद्रुवु नागगळिगॆ शपिसलु, अवळ शापदिंद उद्विग्ननाद भुजगसत्तम कर्कोटकनु तायि कद्रुविगॆ परम संतोषवन्नु नीडलु ई मातन्नाडिदनु: “मातॆ! कप्पागि हॊळॆयुव बालवागि नानु आ उच्छैश्रववन्नु प्रवेशिसि निनगॆ नानु अल्लि काणिसिकॊळ्ळुत्तेनॆ!” अदक्कॆ युशस्विनी कद्रुवु “हागॆये आगलि!” ऎंदळु.
+
+[^bmr_01_018_18_1]: इदक्कॆ मॊदलु नीलकंठीयदल्लि ई श्लोकगळिवॆ: युक्तं मात्रा कृतं तेषां परपीडोपसर्पिणां। अन्येषामपि सत्वानां नित्यं दोषपरास्तु ये।। तेषां प्राणांतको दंडो दैवेन विनिपात्यते। एवं संभाष्य देवस्तु पूज्य कद्रूं च तां तदा।। आयूय कश्यपं देव इदं वचनमब्रवीत्। यदेते दंतशूकाश्च सर्पा जातास्तवानघ।। विषोल्बणा महाभोगा मात्रा शप्ताः परंतप। तत्र मन्युस्त्वया तात न कर्तव्यः कथंचन।। दृष्टं पुरातनं एतद्यज्ञे सर्पविनाशनं। इत्युक्त्वा सृष्टिकृद्देवस्तं प्रसाद्य प्रजापतिं।। अर्थात्: “पररिगॆ पीडॆगळन्नु नीडुव सर्पगळिगॆ अवर तायियु माडिरुवुदु युक्तवे आगिदॆ. बेरॆयवरिगॆ यावागलू तॊंदरॆयन्ने उंटुमाडुववरिगॆ प्राणांतकर शिक्षॆयु दैवदिंदले सिद्धवागुत्तदॆ.” ब्रह्मनु हीगॆ हेळि कद्रुवन्नु प्रशंसिसिदनु. अनंतर देवनु कश्यपनन्नु करॆदु हीगॆंदनु: “अनघ! इवळल्लि निनगॆ हुट्टिद सर्पगळल्लि विषभरित हल्लुगळिवॆ. अत्यंत विषभरितवागिरुव, महाकायद ई सर्पगळिगॆ तायिये शपिसिद्दाळॆ. परंतप! मगने! ई विषयदल्लि नीनु यावकारणक्कू कुपितनागबारदु. यज्ञदल्लि सर्पगळ विनाशवु हिंदॆये निश्चितवागित्तु.” हीगॆ हेळि सृष्टिकर्त देवनु प्रजापतियन्नु समाधानगॊळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -367,6 +415,11 @@ And so ends the twentieth section in the Astika Parva of the Adi Parva.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 द्विजश्रेष्ठ! इस प्रकार माता कद्रूने जब नागोंको शाप दे दिया, तब उस शापसे उद्विग्न हो भुजंगप्रवर कर्कोटकने परम प्रसन्नता व्यक्त करते हुए अपनी मातासे कहा—‘मा! तुम धैर्य रखो, मैं काले रंगका बाल बनकर उस श्रेष्ठ अश्वके शरीरमें प्रविष्ट हो अपने-आपको ही इसकी काली पूँछके रूपमें दिखाऊँगा।’ यह सुनकर यशस्विनी कद्रूने पुत्रको उत्तर दिया—‘बेटा! ऐसा ही होना चाहिये’।
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि सुपर्णदल्लि हदिनॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

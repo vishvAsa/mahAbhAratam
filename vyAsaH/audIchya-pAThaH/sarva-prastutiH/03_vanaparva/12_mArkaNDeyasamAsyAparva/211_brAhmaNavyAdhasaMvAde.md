@@ -14,6 +14,11 @@ title_full = "211 पंचमहाभूतोंके गुणोंका 
 
 पञ्चमहाभूतोंके गुणोंका और इन्द्रियनिग्रहका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पंचभूतगळल्लि प्रतियॊंदर गुणगळ वर्णनॆ (1-10). इंद्रिय निग्रहद महत्व (11-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "211 पंचमहाभूतोंके गुणोंका 
 <details><summary>Ganguli</summary>
 
 "Markandeya continued, 'O Bharata, the Brahmana, thus interrogated by the virtuous fowler, resumed again this discourse so pleasing to the mind. The Brahmana said, 'O best of the cherishers of religion, it is said that there are five great elements; do thou describe to me in full the properties of any one of the five.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “भारत! धर्मव्याधनु हीगॆ हेळलु, विप्रनु मनस्सिगॆ सुखवन्नु नीडुव ई मातुकतॆयन्नु मुंदुवरॆसिदनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _मार्कण्डेयजी कहते हैं—_ भरतनन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “धर्मवन्नु तिळिदवरल्लि श्रेष्ठने! ऐदु महाभूतगळिवॆयॆंदु हेळुत्तारॆ. ई ऐदरल्लि प्रतियॊंदर गुणगळन्नु सरियागि ननगॆ तिळिसि हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाभूतानि यान्याहुः पञ्च धर्मभृतां वर।  
@@ -94,6 +109,11 @@ _ब्राह्मण बोला—_ धर्मात्माओंम�
 The fowler replied, 'The earth, water, fire, air and sky all have properties interlapping each other. I shall describe them to thee. The earth, O Brahmana, has five qualities, water four, fire three and the air and sky together three also. Sound, touch, form, odour and taste--these five qualities belong to earth, and sound, touch, form and taste, O austere Brahmana, have been described to thee as the properties of water, and sound, touch and form are the three properties of fire and air has two properties sound and touch, and sound is the property of sky. And, O Brahmana, these fifteen properties inherent in five elements, exist in all substances of which this universe is composed. And they are not opposed to one another; they exist, O Brahmana, in proper combination. When this whole universe is thrown into a state of confusion, then every corporeal being in the fulness of time, assumes another corpus. It arises and perishes in due order.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्याधनु हेळिदनु: “भूमि, नीरु, ज्योति, वायु, आकाशगळिवॆ. अवॆल्लवुगळल्लि प्रतियॊंदर गुणगळन्नु निनगॆ हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूमिरापस्तथा ज्योतिर्वायुराकाशमेव च ।  
@@ -119,6 +139,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! भूमियु ऐदु गुणगळन्नु मत्तु उदकवु नाल्कु गुणगळन्नु हॊंदिवॆ. तेजक्कॆ मूरु गुणगळिवॆ मत्तु आकाश वातगळ मध्यॆ मूरु गुणगळिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूमिः पञ्चगुणा ब्रह्मन्नुदकं च चतुर्गुणम्।  
@@ -143,6 +168,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लक्किंतलू हॆच्चु गुणगळन्नुळ्ळ भूमियु ई ऐदु गुणगळन्नु हॊंदिदॆ: शब्द, स्पर्श, रूप, रस मत्तु गंध.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -170,6 +200,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! सुव्रत! ब्रह्मन्! शब्द, स्पर्श, रूप, मत्तु रसगळु नीरिन गुणगळॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शब्दः स्पर्शश्च रूपं च रसश्चापि द्विजोत्तम।  
@@ -190,6 +225,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शब्द, स्पर्श मत्तु रूप इवु तेजस्सिन मूरु गुणगळु. गाळियु शब्द स्पर्शगळन्नु हॊंदिदॆ मत्तु आकाशक्कॆ शब्दवु मात्र.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शब्दः स्पर्शश्च रूपं च तेजसोऽथ गुणास्त्रयः।  
@@ -209,6 +249,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! ई हदिनैदु गुणगळु ऐदु भूतगळल्लिवॆ. मत्तु इवु लोकगळ आधारवाद ऎल्ल भूतगळल्लि नडॆयुत्तवॆ. द्विज! अवु अन्योन्यवन्नु अतिक्रमिसुवुदिल्ल; अवु ऒंदागिरुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +285,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! प�
 <details><summary>Ganguli</summary>
 
 And there are present the five elementary substances of which all the mobile and immobile world is composed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ चराचरगळल्लि इवुगळ वैषम्यवुंटादाग, समयदल्लि देहियु अन्य देहवन्नु प्रवेशिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -284,6 +334,11 @@ And there are present the five elementary substances of which all the mobile and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धातुगळु ऒंदर नंतर ऒंदरंतॆ नाशहॊंदुत्तवॆ मत्तु ऒंदर नंतर ऒंदरंतॆ हुट्टुत्तवॆ. प्रति क्षणदल्लियू पंचभौतिकगळ धातुगळु काणिसिकॊळ्ळुत्तवॆ. अवु ई जगत्तिन स्थावर जंगमगळॆल्लवन्नू आवरिसिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तत्र हि दृश्यन्ते धातवः पाञ्चभौतिकाः।  
@@ -314,6 +369,13 @@ And there are present the five elementary substances of which all the mobile and
 Whatever is perceptible by the senses, is called vyakta (knowable or comprehensible) and whatever is beyond the reach of the senses and can only be perceived by guesses, is known to be avyakta (not vyakta). When a per on engages in the discipline of self-examination, after having subdued the senses which have of their own proper objective play in the external conditions of sound, form, &c, then he beholds his own spirit pervading the universe, and the universe reflected in itself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळिंद सृष्टिसिदवुगळन्नु व्यक्तवॆंदु हेळुत्तारॆ. अतींद्रियवादवुगळन्नु, लिंगवॆंदु तिळियबेकादुदन्नु अव्यक्तवॆंदु हेळुत्तारॆ[^bmr_03_202_202_1].
+
+[^bmr_03_202_202_1]: इंद्रियगळिंद यावुदु तिळियल्पडुवुदो अदक्कॆ व्यक्तवॆंदू, इंद्रियगळिगॆ तिळियल्पडदे केवल ऊहामात्रदिंद तिळियल्पडुव अतींद्रिय वस्तुगळिगॆ अव्यक्तवॆंदू हॆसरु (भारत दर्शन प्रकाशन, संपुट 7, पुट 3448).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियैः सृज्यते यद् यत् तत् तद् व्यक्तमिति स्मृतम्।  
@@ -338,6 +400,11 @@ Whatever is perceptible by the senses, is called vyakta (knowable or comprehensi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शब्दादिगळन्नु यावुदरिंद ग्रहिसुत्तानो आ इंद्रियगळु तन्नवु ऎंब तिळुवळिकॆयिंद इरुवाग देहियु परितपिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -367,6 +434,11 @@ Whatever is perceptible by the senses, is called vyakta (knowable or comprehensi
 <details><summary>Ganguli</summary>
 
 He who is wedded to his previous karma, although skilled in the highest spiritual wisdom, is cognisant only of his soul's objective existence, but the person whose soul is never affected by the objective conditions around, is never subject to ills, owing to its absorption in the elementary spirit of Brahma. When a person has overcome the domination of illusion, his manly virtues consisting of the essence of spiritual wisdom, turn to the spiritual enlightenment which illumines the intelligence of sentient beings. Such a person is styled by the omnipotent, intelligent Spirit as one who is without beginning and without end, self-existent, immutable, incorporeal and incomparable.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आत्मवन्नु मुंदुवरिसि लोकवन्नू, लोकदल्लि आत्मवन्नू काणुववनु मेलिन मत्तु कॆळगिन लोकगळॆरडन्नू तिळिदुकॊंडु, अंटिकॊंडिद्दरू सर्वभूतगळन्नु काणुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -405,6 +477,11 @@ He who is wedded to his previous karma, although skilled in the highest spiritua
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वदा सर्व भूतगळ सर्वावस्थॆगळन्नु नोडुववनु ब्रह्मनागुत्तानॆ. अवनु ऎंदू अशुभदॊंदिगॆ कूडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यतः सर्वभूतानि सर्वावस्थासु सर्वदा।  
@@ -438,6 +515,11 @@ He who is wedded to his previous karma, although skilled in the highest spiritua
 <details><summary>Ganguli</summary>
 
 This, O Brahmana, that thou hast enquired of me is only the result of self discipline.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मोहदिंद उंटागुव अतिक्लेशद नडतॆयन्नु ज्ञानद मूलदिंद तॆगॆयबहुदु. ज्ञानमार्गद बुद्धिप्रकाशदिंद लोकवु काणुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -475,6 +557,11 @@ This, O Brahmana, that thou hast enquired of me is only the result of self disci
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अंथवनु अनादिनिधन, सदा अव्ययनागिरुव, अनौपम, अमुहूर्त, बुद्धिवंत प्राणियोनियल्लि हुट्टुत्तानॆ. विप्र! नीनु एनु नन्नन्नु केळुत्तिद्दीयो इवॆल्लवुगळ मूलवू तपस्सु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -543,6 +630,11 @@ It cannot be otherwise, heaven and hell are both dependent on our senses. When s
 This subjugation of the senses is the highest means of attaining spiritual light.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळिंदले स्वर्ग नरकगळॆरडू इवॆ. अवुगळन्नु निग्रहदल्लिट्टुकॊंडरॆ स्वर्ग, स्वच्छंदवागि बिट्टरॆ नरक.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाण्येव तत् सर्वं यत् स्वर्गनरकावुभौ।  
@@ -573,6 +665,11 @@ This subjugation of the senses is the highest means of attaining spiritual light
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई इंद्रिय धारणॆये संपूर्ण योगविधि. इंद्रियगळे नम्म तपस्सिन अथवा नरकद मूल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष योगविधिः कृत्स्नो यावदिन्द्रियधारणम्।  
@@ -596,6 +693,11 @@ This subjugation of the senses is the highest means of attaining spiritual light
 <details><summary>Ganguli</summary>
 
 Our senses are at the (cause) root of our spiritual advancement as also at the root of our spiritual degradation. By indulging in them, a person undoubtedly contracts vices, and by subduing these, he attains salvation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळ प्रसंगदिंद दोषवुंटागुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल. अवुगळन्ने संयमदल्लिट्टुकॊंडरॆ सिद्धियन्नु हॊंदुत्तेवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -633,6 +735,11 @@ Our senses are at the (cause) root of our spiritual advancement as also at the r
 The self-restrained person who acquires mastery over the six senses inherent in our nature, is never tainted with sin, and consequently evil has no power over him. Man's corporeal self has been compared to a chariot, his soul to a charioteer and his senses to horses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नम्मल्लिरुव आरु इंद्रियगळ मेलॆ अधिकारवन्नु साधिसुव जिंतेंद्रियनन्नु पापगळु अंटुवुदिल्ल. अनर्थवु ऎल्लिंद?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षण्णामात्मनि नित्यानामैश्वर्यं योऽधिगच्छति ।  
@@ -659,6 +766,11 @@ The self-restrained person who acquires mastery over the six senses inherent in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषन शरीरवन्नु रथक्कॆ, आत्मवन्नु सारथिगॆ मत्तु इंद्रियगळन्नु रथक्कॆ कट्टिद कुदुरॆगळिगॆ होलिसुत्तारॆ. कुशल सारथियु अप्रमत्तनागि अश्वगळन्नु नडॆसुत्तानॆ. मत्तु धीर रथिकनिगॆ नियंत्रणद मूलक सुखवन्नु तरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -697,6 +809,11 @@ The self-restrained person who acquires mastery over the six senses inherent in 
 A dexterous man drives about without confusion, like a quiet charioteer with well-broken horses. That man is an excellent driver who knows how to patiently wield the reins of those wild horses,--the six senses inherent in our nature.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अश्वगळंतिरुव नम्मल्लिरुव आरु इंद्रियगळन्नु (पंचेंद्रियगळु मत्तु मनस्सु) यारु ताळ्मॆयिंद नियंत्रणदल्लिट्टुकॊळ्ळुत्तानो आ धीरने परम सारथि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षण्णामात्मनि युक्तानामिन्द्रियाणां प्रमाथिनाम् ।  
@@ -733,6 +850,11 @@ A dexterous man drives about without confusion, like a quiet charioteer with wel
 When our senses become ungovernable like horses on the high road, we must patiently rein them in; for with patience, we are sure to get the better of them. When a man's mind is overpowered by any one of these senses running wild, he loses his reason, and becomes like a ship tossed by storms upon the high ocean.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हॆद्दारियल्लि होगुत्तिरुव कुदुरॆगळन्नु हेगॆ नियंत्रणदल्लिट्टुकॊंडिरबेको हागॆ सारथियु धृतनागिद्दरॆ जयवु निर्धिष्ट.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणां प्रसृष्टानां हयानामिव वर्त्मसु।  
@@ -764,6 +886,11 @@ When our senses become ungovernable like horses on the high road, we must patien
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यार इंद्रियवु मनस्सिन मेलॆ अतियाद नियंत्रणवन्नु हाकुत्तदॆयो अंथवन बुद्धियु समुद्रदल्लि गाळिगॆ सिलुकिद नावॆयंतॆ कळॆदुहोगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणां विचरतां यन्मनोऽनु विधीयते।  
@@ -794,6 +921,11 @@ When our senses become ungovernable like horses on the high road, we must patien
 Men are deceived by illusion in hoping to reap the fruits of those six things, whose effects are studied by persons of spiritual insight, who thereby reap the fruits of their clear perception."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई आरु इंद्रियगळ फलगळ आसॆयिंद जनरु मोहितरागुत्तारॆ. आदरॆ अवुगळन्नु अध्ययन माडुववनु ध्यानद मूलकवे अवुगळ फलवन्नु अनुभविसुत्तानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येषु विप्रतिपद्यन्ते षट्‌सु मोहात् फलागमम्।  
@@ -803,6 +935,11 @@ Men are deceived by illusion in hoping to reap the fruits of those six things, w
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सभी मनुष्य इन छः इन्द्रियोंके शब्द आदि विषयोंमें उनसे प्राप्त होनेवाले सुखरूप फल पानेके सम्बन्धमें मोहसे संशयमें पड़ जाते हैं। परंतु जो उनके दोषोंका अनुसंधान करनेवाला वीतराग पुरुष है, वह उनका निग्रह करके ध्यानजनित आनन्दका अनुभव करता है॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि मार्कंडेयसमस्या पर्वदल्लि ब्राह्मणव्याधसंवाददल्लि इन्नूराऎरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

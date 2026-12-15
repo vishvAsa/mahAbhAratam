@@ -14,6 +14,11 @@ title_full = "249 दुर्योधनका कर्णसे अपनी
 
 दुर्योधनका कर्णसे अपनी ग्लानिका वर्णन करते हुए आमरण अनशनका निश्चय, दुःशासनको राजा बननेका आदेश, दुःशासनका दुःख और कर्णका दुर्योधनको समझाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गंधर्वरु पांडवरॊंदिगॆ युधिष्ठिरनल्लिगॆ होगि नम्म कॆट्ट उपायद कुरितु हेळि बंधनदल्लिद्द नम्मन्नु अर्पिसिदरु ऎंदु दुर्योधननु हेळिकॊंडु दुःखिसि तानु प्रायोपवेश माडि जीवतॆगॆदुकॊळ्ळुत्तेनॆंदु कर्णनिगॆ हेळुवुदु (1-20). दुःशासननिगॆ राज्यवाळु होगु ऎंदु हेळुवुदु (21-26). दुःशासन मत्तु कर्णरु दुर्योधननन्नु तडॆयलु प्रयत्निसिदुदु (27-49).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "249 दुर्योधनका कर्णसे अपनी
 <details><summary>Ganguli</summary>
 
 Duryodhana said, "That slayer of hostile heroes, Arjuna, then approaching Chitrasena, smilingly addressed him in these manly words: 'O hero, O foremost of the Gandharvas, it behoveth thee to set my brothers at liberty. They are incapable of being insulted as long as the sons of Pandu are alive.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “चित्रसेननन्नु सेरि परवीरह अर्जुननु नक्कु हेडितनदल्लद ई मातुगळन्नाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _दुर्योधन बोला—_ कर्ण! चित्रसे�
 'Thus addressed by the illustrious son of Pandu, the chief of the Gandharvas, O Karna, disclosed unto the Pandavas the object we had in view in proceeding to that place, viz., that we came there for casting our eyes on the sons of Pandu with their wife, all plunged in misery.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“गंधर्वसत्तम! वीर! नम्म सहोदरनन्नु नीनु बिडबेकु. पांडवरु जीवंतवागिरुववरॆगॆ इवरु पीडॆगॊळगागलु अनर्हरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातॄनर्हसि मे वीर मोक्तुं गन्धर्वसत्तम।  
@@ -88,6 +103,11 @@ _दुर्योधन बोला—_ कर्ण! चित्रसे�
 <details><summary>Ganguli</summary>
 
 And while the Gandharva was disclosing those counsels of ours, overwhelmed with shame I desired the earth to yield me a crevice, so that I might disappear there and then.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्ण! महात्म पांडवनु हीगॆ हेळलु गंधर्वनु नावु याव उपायदिंद अल्लिगॆ बंदिद्दॆवु - पत्नियॊंदिगॆ पांडवरु दीनरागिरुवुदन्नु नोडि सुखपडलु - ऎन्नुवुदन्नु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -116,6 +136,11 @@ And while the Gandharva was disclosing those counsels of ours, overwhelmed with 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गंधर्वनु ई मातुगळन्नाडुत्तिरलु नाचिकॆयिंद तुंबिद नानु मनदल्लिये भूमियु सीळि अदरॊळगॆ प्रवेशिसलु इच्छिसिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -146,6 +171,11 @@ And while the Gandharva was disclosing those counsels of ours, overwhelmed with 
 <details><summary>Ganguli</summary>
 
 The Gandharvas then, accompanied by the Pandavas, went to Yudhishthira, and, disclosing unto him also counsels, made us over, bound as we were, to him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग गंधर्वरु पांडवरॊंदिगॆ युधिष्ठिरनल्लिगॆ होगि नम्म कॆट्ट उपायद कुरितु हेळि बंधनदल्लिद्द नम्मन्नु अर्पिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -179,6 +209,11 @@ The Gandharvas then, accompanied by the Pandavas, went to Yudhishthira, and, dis
 Alas, what greater sorrow could be mine than that I should thus be offered as a tribute unto Yudhishthira, in the very sight of the women of our household, myself in chains and plunged in misery, and under the absolute control of my enemies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि नानु स्त्रीयर समक्षमदल्लि दीननागि बंदियागि शत्रुवशनागिद्द युधिष्ठिरनिगॆ समर्पणगॊंडाग अदक्किंतलू हॆच्चिन दुःखवादरू एनिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रीसमक्षमहं दीनो बद्धः शत्रुवशं गतः ॥ ६ ॥  
@@ -208,6 +243,11 @@ Alas, what greater sorrow could be mine than that I should thus be offered as a 
 <details><summary>Ganguli</summary>
 
 Alas, they, who have ever been persecuted by me, they unto whom I have ever been a foe released me from captivity, and wretch that I am, I am indebted to them for my life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारन्नु नानु नित्यवू निराकरिसि सदा द्वेषिसुत्तेनो अवरे दुर्बुद्धियाद नन्नन्नु बिडुगडॆगॊळिसिदरु. नन्न जीववु अवर ऋणियागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -241,6 +281,11 @@ Alas, they, who have ever been persecuted by me, they unto whom I have ever been
 If, O hero, I had met with my death in that great battle, that would have been far better than that I should have obtained my life in this way.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! ई रीतिय जीवनवन्नु जीविसुवुदक्किंत आ महारणदल्लि नानु वधिसल्पट्टिद्दरे ऒळ्ळॆयदागुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्तः स्यां यद्यहं वीर वधं तस्मिन् महारणे ॥ ८ ॥  
@@ -270,6 +315,11 @@ If, O hero, I had met with my death in that great battle, that would have been f
 <details><summary>Ganguli</summary>
 
 If I had been slain by the Gandharvas, my fame would have spread over the whole earth, and I should have obtained auspicious regions of eternal bliss in the heaven of Indra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंधर्वनिंद हतनादॆनॆंदु नन्न यशवु भूमियल्लि ख्यातियागुत्तित्तु मत्तु महेंद्रसदनदल्लि अक्षयवाद, पुण्य लोकगळन्नु पडॆयुत्तिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -308,6 +358,11 @@ If I had been slain by the Gandharvas, my fame would have spread over the whole 
 Listen to me therefore, ye bulls among men, as to what I intend to do now. I will stay here forgoing all food, while ye all return home.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरषर्षभरे! इंदु नानु एनु माडबेकॆंदु निर्धरिसिद्देनॆ ऎन्नुवुदन्नु केळि. नानु इल्लिये कुळितु सायुववरॆगॆ उपवासमाडुत्तेनॆ. नीवु मनॆगॆ होगि. नन्न सहोदररॆल्लरू कूड पुरद कडॆ प्रयाणिसि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् त्वद्य मे व्यवसितं तच्छृणुध्वं नरर्षभाः ॥ १० ॥  
@@ -340,6 +395,11 @@ Listen to me therefore, ye bulls among men, as to what I intend to do now. I wil
 Let all my brothers also go to Hastinapura. Let all our friends, including Karna, and all our relatives headed by Dussasana, return now to the capital. Insulted by the foe, I myself will not repair thither. I who had before wrested from the foe his respect, I who had always enchanced the respect of my friends, have now become a source of sorrow unto friends and of joy unto enemies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णने मॊदलाद सुहृदयरू बांधवरू दुःशासननन्नु मुंदिट्टुकॊंडु पुरद कडॆ प्रयाणिसलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातरश्चैव मे सर्वे यान्त्वद्य स्वपुरं प्रति ॥ ११ ॥  
@@ -369,6 +429,11 @@ Let all my brothers also go to Hastinapura. Let all our friends, including Karna
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुगळ मानवन्नु अपहरिसिद मत्तु सुहृदर मानवन्नु हॆच्चिसिद नानु ईग शत्रुगळिंद निराकृतनादुदरिंद पुरक्कॆ हिंदिरुगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्यहं सम्प्रयास्यामि पुरं शत्रुनिराकृतः।  
@@ -392,6 +457,11 @@ Let all my brothers also go to Hastinapura. Let all our friends, including Karna
 <details><summary>Ganguli</summary>
 
 What shall I now say unto the king, going to the city named after the elephant?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुहृदयर शोकवन्नु हॆच्चिसिदवनागि मत्तु शत्रुगळ हर्षवन्नु हॆच्चिसिद नानु वारणाह्वयक्कॆ बंदु जनाधिपनिगॆ एनु हेळलि?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -419,6 +489,11 @@ What shall I now say unto the king, going to the city named after the elephant?
 <details><summary>Ganguli</summary>
 
 What will Bhishma and Drona, Kripa, and Drona's son, Vidura and Sanjaya, Vahuka and Somadatta and other revered seniors,--what will the principal men of the other orders and men of independent professions, say to me and what shall I say unto them in reply? Having hitherto stayed over the heads of my enemies, having hitherto trod upon their breasts, I have fallen away from my position. How shall I ever speak with them?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्म, द्रोण, कृप, द्रौणि, विदुर, संजय, बाह्लीक, सोमदत्त मत्तु वृद्धरिंद गौरविसल्पट्ट इतररु, ब्राह्मणरु, श्रेणिमुख्यरु, मत्तु तम्मदे वृत्तियल्लिरुववरु - इवरॆल्लरू ननगॆ एनु हेळबहुदु मत्तु नानु अवरिगॆ एनु उत्तरिसियेनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -453,6 +528,11 @@ What will Bhishma and Drona, Kripa, and Drona's son, Vidura and Sanjaya, Vahuka 
 Insolent men having obtained prosperity and knowledge and affluence, are seldom blest for any length of time like myself puffed up with vanity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रिपुगळ तलॆयन्नु तुळिदु अवर ऎदॆय मेलॆ नडॆद नानु नन्नदे तप्पिनिंद परिभ्रष्टनादॆनॆंदु अवरिगॆ हेगॆ हेळलि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रिपूणां शिरसि स्थित्वा तथा विक्रम्य चोरसि।  
@@ -478,6 +558,11 @@ Insolent men having obtained prosperity and knowledge and affluence, are seldom 
 Alas, led by folly I have done a highly improper and wicked act, for which, fool that I am, I have fallen into such distress.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्नंथ मदगर्वित दुर्विनीतरु श्री, विद्यॆ, मत्तु ऐश्वर्यगळन्नु हॊंदि बहुकाल इट्टुकॊळ्ळुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्विनीताः श्रियं प्राप्य विद्यामैश्वर्यमेव च।  
@@ -497,6 +582,11 @@ Alas, led by folly I have done a highly improper and wicked act, for which, fool
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्यो! नानु इदॆंथह कष्ट दुश्चरितवन्नु माडिबिट्टॆ! स्वयं दुर्बुद्धि मोहदिंद इदन्नु पडॆदॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,6 +613,11 @@ Alas, led by folly I have done a highly improper and wicked act, for which, fool
 Therefore, will I perish by starving, life having become insupportable to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद प्रायदल्लि कुळितुकॊळ्ळुत्तेनॆ. जीविसलु शक्तनागिल्ल. चेतनविरुव यारु ताने कष्टदल्लि शत्रुविनिंद जीव उळिसिकॊंडु जीविसिरुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् प्रायमुपासिष्ये न हि शक्ष्यामि जीवितुम्।  
@@ -546,6 +641,11 @@ Therefore, will I perish by starving, life having become insupportable to me.
 <details><summary>Ganguli</summary>
 
 Relieved from distress by the foe, what man of spirit is there who can drag on his existence? Proud as I am, shorn of manliness, the foe hath laughed at me, for the Pandavas possessed of prowess have looked at me plunged in misery!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मानियाद नन्नन्नु शत्रुगळु अणगिसिद्दारॆ. नन्निंद पुरुषत्ववन्नु तॆगॆदुहाकिद्दारॆ. विक्रमाढ्यराद पांडवरु नन्नन्नु कीळागि कंडिद्दारॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -578,6 +678,11 @@ Relieved from distress by the foe, what man of spirit is there who can drag on h
 Vaisampayana continued, 'While giving way to such reflections Duryodhana spoke unto Dussasana thus: 'O Dussasana, listen to these words of mine, O thou of the Bharata race! Accepting this installation that I offer thee, be thou king in my place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ चिंतापरनागि दुःशासननिगॆ हेळिदनु: “भारत! दुःशासन! नन्न ई मातन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं चिन्तापरिगतो दुःशासनमथाब्रवीत् ।  
@@ -603,6 +708,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Rule thou the wide earth protected by Karna and Suvala's sons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु नीडुव अभिषेकवन्नु स्वीकरिसु. नृपनागु. कर्ण-सौबलरिंद रक्षितवाद ई समृद्ध भूमियन्नु आळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतीच्छ त्वं मया दत्तमभिषेकं नृपो भव।  
@@ -626,6 +736,11 @@ Rule thou the wide earth protected by Karna and Suvala's sons.
 <details><summary>Ganguli</summary>
 
 Like Indra himself looking after the Maruts, cherish thou thy brothers in such a way that they may all confide in thee. Let the friends and relatives depend on thee like the gods depending on him of a hundred sacrifices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृत्रहनु मरुतरन्नु हेगो हागॆ तम्मंदिरन्नु घनतॆयिंद पालिसु. देवतॆगळु शतक्रतुविन मेलॆ हेगो हागॆ बांधवरु निन्निंद उपजीवनवन्नु पडॆयलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -659,6 +774,11 @@ Like Indra himself looking after the Maruts, cherish thou thy brothers in such a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तप्पदे सदा ब्राह्मणर वृत्तियन्नु नडॆसुत्तिरु. सदा बंधुगळ मत्तु सुहृदयर गतियागिरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणेषु सदा वृत्तिं कुर्वीथाश्चाप्रमादतः।  
@@ -686,6 +806,13 @@ Like Indra himself looking after the Maruts, cherish thou thy brothers in such a
 Always shouldst thou bestow pensions on Brahmanas, without idleness, and be thou ever the refuge of thy friends and relatives.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विष्णुवु देवगणवन्नु नोडिकॊळ्ळुवंतॆ निन्न कुलदवरन्नु नोडिको! हिरियरन्नु पालिसु. होगु! मेदिनियन्नु पालिसु.
+
+सुहृदरॆल्लरन्नू संतोषगॊळिसुत्ता मत्तु शत्रुगळन्नु बॆदरिसुत्तिरु.” अवन कुत्तिगॆयन्नु हिडिदु बिगिदप्पि “होगु!” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञातींश्चाप्यनुपश्येथा विष्णुर्देवगणान् यथा ।  
@@ -711,6 +838,13 @@ Always shouldst thou bestow pensions on Brahmanas, without idleness, and be thou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन आ वचनवन्नु केळि दीननाद दुःशासननु, कंठदल्लि कण्णीरन्नु तुंबिकॊंडु, तुंबा दुःखार्तनागि, कैमुगिदु, तन्न हिरिय अण्णन कालिगॆ बिद्दु, गद्गदभरित ई मातन्नु हेळिदनु.
+
+“प्रसीद!” ऎंदु हेळि चेतनवे कुंदि अवनु भूमिय मेलॆ बिद्दनु. दुःखितनागि अवन पादगळन्नु कण्णीरिनिंद तॊळॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -755,6 +889,15 @@ Always shouldst thou bestow pensions on Brahmanas, without idleness, and be thou
 Like Vishnu looking after the celestials, thou shouldst always look after all consanguineous relatives. Thou shouldst also ever cherish thy superiors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ नरव्याघ्रनु पुनः हेळिदनु: “हीगॆ ऎंदू आगुवुदिल्ल! भूमियु सीळबहुदु, स्वर्गद मळिगॆयु चूरागि कॆळगॆ बीळबहुदु, सूर्यनु तन्न प्रभॆयन्नु तॊरॆदानु, चंद्रनु तन्न शीतांशुवन्नु त्यजिसियानु!
+
+वायुवु तन्न वेगवन्नु कडिमॆमाडियानु, हिमालयवु तन्न स्थळवन्नु बदलायिसबहुदु, समुद्रगळ नीरु बत्तिहोगबहुदु, मत्तु अग्नियु उष्णतॆयन्नु त्यजिसबहुदु.
+
+आदरॆ, राजन्! नीनिल्लदे नानु ई भूमियन्नु आळुवुदिल्ल!” पुनः पुनः “प्रसीद!” ऎंदु हेळुत्ता ई मातन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदीर्येत्‌ सकला भूमिर्द्यौश्चापि शकलीभवेत्।  
@@ -783,6 +926,11 @@ Like Vishnu looking after the celestials, thou shouldst always look after all co
 <details><summary>Ganguli</summary>
 
 Go, rule thou the earth gladdening thy friends and reproving thy foes.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नम्म कुलदल्लि नीने नूरुवर्षगळु राजनागिरुत्तीयॆ!” राजेंद्र! भारत! हीगॆ हेळि अवनु मानार्हनाद हिरियण्णन पादगळन्नु हिडिदु जोरागि अत्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -819,6 +967,11 @@ And clasping his neck, Duryodhana said, 'Go!' Hearing these words of his, Dussas
 "And beholding Dussasana and Duryodhana thus weeping, Karna in great grief approached them both and said, 'Ye, Kuru princes, why do you thus yield to sorrow like ordinary men, from senselessness?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग दुःशासन-सुयोधनरिब्बरू दुःखितरागिदुदन्नु नोडि व्यथॆयिंद तुंबिद्द अवर बळि बंदु कर्णनु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तौ दुःखितौ दृष्ट्वा दुःशासनसुयोधनौ ॥ ३५ ॥  
@@ -844,6 +997,11 @@ And clasping his neck, Duryodhana said, 'Go!' Hearing these words of his, Dussas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“कौरवरे! सामान्य जनरंतॆ हीगॆ एकॆ बालतनदिंद शोकिसुत्तिरुविरि? शोकिसुवुदरिंद शोकिसुत्तिरुववन शोकवु कडिमॆयेनू आगुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -875,6 +1033,11 @@ And clasping his neck, Duryodhana said, 'Go!' Hearing these words of his, Dussas
 <details><summary>Ganguli</summary>
 
 Mere weeping can never ease a sorrowing man's grief. When weeping can never remove one's griefs, what do you gain by thus giving way to sorrow? Summon patience to your aid to not gladden the foe by such conduct. O king, the Pandavas only did their duty in liberating thee. They that reside in the dominions of the king, should always do what is agreeable to the king. Protected by thee, the Pandavas are residing happily in thy dominion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यावाग शोकिसुवुदरिंद शोकवु कडिमॆयागुवुदिल्लवो आग शोकिसुवुदरिंद शोकिसुववनु एनु लाभवन्नु पडॆयलु साध्य?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -911,6 +1074,11 @@ Mere weeping can never ease a sorrowing man's grief. When weeping can never remo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धृतियन्नु तॆगॆदुकॊळ्ळि! हीगॆ शोकिसि शत्रुगळन्नु संतोषगॊळिसबेडि! राजन्! पांडवरु निन्नन्नु बिडिसि तम्म कर्तव्यवन्नु मात्र माडिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्तव्यं हि कृतं राजन् पाण्डवैस्तव मोक्षणम्।  
@@ -934,6 +1102,11 @@ Mere weeping can never ease a sorrowing man's grief. When weeping can never remo
 <details><summary>Ganguli</summary>
 
 It behoveth thee not to indulge in such sorrow like an ordinary person.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन राज्यदॊळगिरुववरु नित्यवू अवनिगॆ प्रियवाद कार्यवन्नु माडबेकु. निन्निंदले पालनॆगॊंडु ताने अवरु भयविल्लदे वासिसुत्तिद्दारॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -960,6 +1133,11 @@ It behoveth thee not to indulge in such sorrow like an ordinary person.
 <details><summary>Ganguli</summary>
 
 Behold, thy uterine brothers are all sad and cheerless at seeing thee resolved to put an end to thy life by forgoing food. Blest be thou! Rise up and come to thy city and console these thy uterine brothers."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सामान्यरंतॆ ई रीति दुःखपडुवुदक्कॆ नीनु अनर्ह. प्रायदल्लि कुळितिरुव निन्नन्नु नोडि निन्न सोदररु विषण्णरागिद्दारॆ. निनगॆ मंगळवागलि! ऎद्देळु! सोदररिगॆ अश्वासनॆयन्नु नीडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

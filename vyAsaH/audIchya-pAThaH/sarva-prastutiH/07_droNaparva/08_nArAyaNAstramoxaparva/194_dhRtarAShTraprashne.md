@@ -14,6 +14,11 @@ title_full = "194 धृतराष्ट्रका प्रश्न"
 
 धृतराष्ट्रका प्रश्न
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रोणन वधॆय नंतर अश्वत्थामनु एनु माडिदनॆंदु धृतराष्ट्रनु संजयनन्नु प्रश्निसिदुदु (1-15). तंदॆय मरणद कुरितु केळि क्रुद्धनाद अश्वत्थामनु महा नारायणास्त्रवन्नु प्रयोगिसुवॆनॆंदु दुर्योधननिगॆ हेळिदुदु (16-60)
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "194 धृतराष्ट्रका प्रश्न"
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, 'Hearing, O Sanjaya, of the slaughter, by unrighteous means, of his aged sire, by Dhrishtadyumna, what, did the valiant Aswatthaman say, he, that is, in whom human and Varuna and Agneya and Brahma and Aindra and Narayana weapons are always present? Indeed, learning that the preceptor, that foremost of virtuous men, had been unrighteously slain by Dhrishtadyumna in battle, what did Aswatthaman say?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! धृष्टद्युम्ननिंद तन्न तंदॆ ब्राह्मण वृद्धनु अधर्मदिंद हतनादनॆंदु केळि अश्वत्थामनु एनु हेळिदनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _धृतराष्ट्रने पूछा—_ संजय! अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मानुष, वारुण, आग्नेय, ब्रह्मास्त्रगळु, ऐंद्र मत्तु नारायणास्त्रगळु नित्यवू यारल्लि प्रतिष्ठितवागिद्दवो आ धर्मिष्ठ आचार्यनन्नु अधर्मदिंद धृष्टद्युम्ननु कॊंदनु ऎंदु केळि वीर्यवान् अश्वत्थामनु एनु हेळिदनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मानवं वारुणाग्नेयं ब्राह्ममस्त्रं च वीर्यवान्।  
@@ -103,6 +118,11 @@ _धृतराष्ट्रने पूछा—_ संजय! अपन�
 The high-souled Drona, having obtained the science of weapons from Rama have imparted (a knowledge of) all the celestial weapons unto his son desirous of seeing the latter adorned with all the accomplishments (of a warrior).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु महात्म रामनिंद धनुर्वेदवन्नु पडॆदु मगनन्नु दॊड्डवनन्नागि माडबेकॆंदु बयसि अवनिगॆ दिव्य अस्त्रगळन्नु तिळिसिकॊट्टिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन रामादवाप्येह धनुर्वेदं महात्मना।  
@@ -126,6 +146,11 @@ The high-souled Drona, having obtained the science of weapons from Rama have imp
 <details><summary>Ganguli</summary>
 
 There is only one person in this world, viz., the son, and none else, whom people desire to become superior to themselves. All high-souled preceptors have this characteristic, viz., that they impart all the mysteries of their science unto either sons or devoted disciples.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लि पुरुषनु तनगिंतलू मगनु हॆच्चिन गुणवंतनागबेकॆंदु बयसुत्तानॆये हॊरतु बेरॆ एनन्नू बयसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -153,6 +178,11 @@ There is only one person in this world, viz., the son, and none else, whom peopl
 Becoming his sire's pupil.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म आचार्यरु तम्मल्लिरुव रहस्यगळन्नु तम्म पुत्रनिगॆ अथवा शुश्रूषॆमाडुव शिष्यरिगॆ कॊट्टिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचार्याणां भवन्त्येव रहस्यानि महात्मनाम्।  
@@ -176,6 +206,11 @@ Becoming his sire's pupil.
 <details><summary>Ganguli</summary>
 
 O Sanjaya, and obtaining all those mysteries with every detail, the son of Saradwat's daughter has become a second Drona, and a great hero.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ ऎल्ल कुशलगळन्नु विशेष रहस्यगळॊंदिगॆ पडॆदु शारद्वतीपुत्रनु रणदल्लि द्रोणन नंतर शूरनॆनिसिकॊंडिरुवनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -205,6 +240,11 @@ O Sanjaya, and obtaining all those mysteries with every detail, the son of Sarad
 <details><summary>Ganguli</summary>
 
 Aswatthaman is equal to Karna in knowledge of weapons, to Purandara in battle, to Kartavirya in energy, and Vrihaspati in wisdom. In fortitude, that youth is equal to a mountain, and in energy to fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शस्त्रविध्यॆयल्लि रामन समनाद, युद्धदल्लि पुरंदरन समनाद, वीर्यदल्लि कार्तवीर्यन समनाद, बुद्धियल्लि बृहस्पतिय समनाद, धृतियल्लि महीधरॆय समनागिरुव, तेजस्सिनल्लि अग्निय समनागिरुव, समुद्रदंतॆ गांभीर्यवुळ्ळ, क्रोधदल्लि सर्पद विषदंतिरुव आ युवकनु लोकदल्लि प्रप्रथम रथि. दृढधन्वि. श्रमवन्नु जयिसिदवनु. अंतकनंतॆ क्रुद्धनागि, अनिलनंतॆ शीघ्रवागि संचरिसुववनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -238,6 +278,11 @@ Aswatthaman is equal to Karna in knowledge of weapons, to Purandara in battle, t
 In gravity, he is equal to an ocean, and in wrath, to the poison of the snake. He is the foremost of all car-warriors in battle, a firm bowman, and above all fatigue. In speed he is equal to the wind itself and he careens in the thick of fight like Yama in rage. While his engaged in shooting arrows in battle, the very earth becomes afflicted. Of prowess incapable of being baffled, hero is never fatigued by exertions. Purified by the Vedas and by vows, he is a thorough master of the science of arms, like Rama, the son of Dasharatha. He is like the ocean, incapable of being agitated.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु संग्रामक्कॆ तॊडगलु भूमिये पीडॆगॊळगागुत्तदॆ. आ वीर सत्यपराक्रमनु संग्रामदल्लि व्यथॆपडुवुदिल्ल. अवनु वेदस्नात. व्रतस्नात. धनुर्वेद पारंगत. दाशरथि रामनंतॆ, महासागरदंतॆ शांतनागिरुववनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्यता येन संग्रामे धरण्यभिनिपीडिता।  
@@ -265,6 +310,11 @@ In gravity, he is equal to an ocean, and in wrath, to the poison of the snake. H
 Hearing that the preceptor, that foremost of righteous persons, had been unrighteously slain in battle by Dhrishtadyumna, what, indeed, did Aswatthaman say? Aswatthaman hath been ordained to be the slayer of Dhrishtadyumna, even as Yajnasena's son, the prince of the Panchalas, was ordained to be the slayer of Drona. What, Oh, did Aswatthaman say, hearing that his sire, the preceptor, had been slain by the cruel, sinful, and mean Dhrishtadyumna of little foresight?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंतह अश्वत्थामनु संयुगदल्लि धर्मिष्ठ आचार्यनु अधर्मपूर्वकवागि धृष्टद्युम्ननिंद हतनादनॆंदु केळि एनु हेळिदनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमधर्मेण धर्मिष्ठं धृष्टद्युम्नेन संयुगे।  
@@ -285,6 +335,11 @@ Hearing that the preceptor, that foremost of righteous persons, had been unright
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणन मृत्युवागि पांचाल यज्ञसेननिगॆ अवनु हेगॆ मगनादनो हागॆ धृष्टद्युम्नन मृत्युवागि महात्म द्रोणनु मगनन्नु सृष्टिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नस्य यो मृत्युः सृष्टस्तेन महात्मना।  
@@ -304,6 +359,11 @@ Hearing that the preceptor, that foremost of righteous persons, had been unright
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ नृशंस, पापि, क्रूरि, अल्पदर्शियु आचार्यनन्नु कॊंदनॆंदु केळि अश्वत्थामनु एनु हेळिदनु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

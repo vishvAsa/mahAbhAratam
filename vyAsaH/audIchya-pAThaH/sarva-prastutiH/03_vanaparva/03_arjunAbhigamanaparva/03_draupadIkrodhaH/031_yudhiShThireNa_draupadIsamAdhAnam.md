@@ -26,6 +26,11 @@ title_full = "031 युधिष्ठिरद्वारा द्रौप�
 
 युधिष्ठिरद्वारा द्रौपदीके आक्षेपका समाधान तथा ईश्वर, धर्म और महापुरुषोंके आदरसे लाभ और अनादरसे हानि
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तानु फलवन्नु बयसि धर्मवन्नु आचरिसुत्तिल्ल; आदरॆ अदु फल कॊडलि अथवा कॊडदिरलि, ऒब्ब गृहस्थनु माडबेकाद्दन्नु माडुत्तिद्देनॆ ऎंदु युधिष्ठिरनु हेळुवुदु (1-22). धर्मवु निष्फलवागिद्दरॆ प्रपंचवे गाढांधकारदल्लि मुळुगिहोगुत्तित्तु; धर्मद फलवन्नु सद्य काणद मात्रक्कॆ धर्मवन्नू देवतॆगळन्नू शंकिसबारदॆंदु हेळुवुदु (23-40).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -44,6 +49,11 @@ title_full = "031 युधिष्ठिरद्वारा द्रौप�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Thy speech, O Yajnaseni, is delightful, smooth and full of excellent phrases. We have listened to it (carefully). Thou speakest, however, the language of atheism. O princess, I never act, solicitous of the fruits of my actions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “याज्ञसेनि! नीनु हेळिद मातुगळु उत्तम शब्धगळन्नॊडगूडिवॆ मत्तु चॆन्नागिदॆ. आदरॆ नीनु हेळुवुदु नास्तिकर भाषॆयंतॆ ननगॆ केळुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +87,11 @@ _युधिष्ठिर बोले—_ यज्ञसेनकुमा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजपुत्रि! नानु धर्मद फलवन्नु बयसि नडॆयुत्तिल्ल. कॊडबेकु ऎंदु कॊडुत्तेनॆ मत्तु याजिसबेकॆंदु यज्ञगळन्नु माडुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -113,6 +128,11 @@ _युधिष्ठिर बोले—_ यज्ञसेनकुमा�
 I give away, because it is my duty to give; I sacrifice because it is my duty to sacrifice! O Krishna, I accomplish to the best of my power whatever a person living in domesticity should do, regardless of the fact whether those acts have fruits or not.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णे! अदु फलवन्नु कॊडलि अथवा कॊडदिरलि, ऒब्ब गृहस्थ पुरुषनु माडबेकादुदन्नु यथाशक्ति माडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्तु वात्र फलं मा वा कर्तव्यं पुरुषेण यत्।  
@@ -143,6 +163,11 @@ I give away, because it is my duty to give; I sacrifice because it is my duty to
 <details><summary>Ganguli</summary>
 
 O thou of fair hips, I act virtuously, not from the desire of reaping the fruits of virtue, but of not transgressing the ordinances of the Veda, and beholding also the conduct of the good and wise! My heart, O Krishna, is naturally attracted towards virtue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुश्रोणि! नानु धर्मदल्लि नडॆयुत्तेनॆ. आदरॆ धर्मदिंद नडॆयुवुदु फलवन्नु कॊडुत्तदॆ ऎन्नुव कारणदिंदल्ल. धर्मवन्नु अतिक्रमिसबारदॆंदु मत्तु सत्यवंतरंतॆ नडॆदुकॊळ्ळबेकॆंदु. कृष्णे! स्वभावतः नन्न मनस्सु धर्मदल्लिये दृढवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -182,6 +207,11 @@ O thou of fair hips, I act virtuously, not from the desire of reaping the fruits
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मवन्नु बळसिकॊळ्ळलु बयसुववनु, मत्तु धर्मदंतॆ नडॆदुकॊंडु आमेलॆ अदर कुरितु शंकिसुववनु, मत्तु नास्तिकनागिद्दुकॊंडु धर्मवन्नु पालिसुववनु मत्तु पापबुद्धियिंद धर्माचरणॆ माडुववनु धर्मद फलवन्नु हॊंदुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न धर्मफलमाप्नोति यो धर्मं दोग्धुमिच्छति।  
@@ -210,6 +240,11 @@ O thou of fair hips, I act virtuously, not from the desire of reaping the fruits
 <details><summary>Ganguli</summary>
 
 The man who wisheth to reap the fruits of virtue is a trader in virtue. His nature is mean and he should never be counted amongst the virtuous. Nor doth he ever obtain the fruits of his virtues! Nor doth he of sinful heart, who having accomplished a virtuous act doubteth in his mind, obtain the fruits of his act, in consequence of that scepticism of his!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु वेदप्रामाण्यदिंदले ई मातुगळन्नु हेळुत्तिद्देनॆ. वेदगळ प्रमाणवे नम्मॆल्लरिगू मार्गदर्शनवागिदॆ. वेदप्रमाणवागिरुव धर्मद विषयदल्लि खंडितवागियू संशयपडबेड. यावनु धर्मद विषयदल्लि संशयपडुवनो अवनु जन्मांतरदल्लि तिर्यग्योनियल्लि पशु-पक्षिगळागि हुट्टुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -242,6 +277,11 @@ The man who wisheth to reap the fruits of virtue is a trader in virtue. His natu
 I speak unto thee, under the authority of the Vedas, which constitute the highest proof in such matters, that never shouldst thou doubt virtue! The man that doubteth virtue is destined to take his birth in the brute species.
 
 The man of weak understanding who doubteth religion, virtue or the words of the Rishis, is precluded from regions of immortality and bliss, like Sudras from the Vedas!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारिगॆ धर्मद विषयदल्लि ऋषिप्रोक्त प्रवचनगळ विषयदल्लि दुर्बल बुद्धियिरुवुदो अवरिगॆ, श्रूद्ररिगू वेदगळिगू ऎष्टु अंतरविरुवुदो अष्टे उत्तमलोकगळू मत्तु मोक्षमार्गवू अतिदूरवागुववु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -279,6 +319,11 @@ The man of weak understanding who doubteth religion, virtue or the words of the 
 O intelligent one, if a child born of a good race studieth the Vedas and beareth himself virtuously, royal sages of virtuous behaviour regard him as an aged sage (not withstanding his years)!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तम कुलदल्लि हुट्टिद यशस्विनी वेदाध्यायी धर्मपरनन्नु धर्मात्मरु केवल ज्ञानक्कॆ मत्तु धर्मक्कॆ प्राधान्यतॆयन्नु कॊट्टु राजर्षिगळंतॆ पूजिसि गौरविसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदाध्यायी धर्मपरः कुले जातो मनस्विनि।  
@@ -309,6 +354,11 @@ O intelligent one, if a child born of a good race studieth the Vedas and beareth
 The sinful wretch, however, who doubteth religion and transgresseth the scriptures, is regarded as lower even than Sudras and robbers!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शास्त्रगळन्नु तिरस्करिसि धर्मवन्नु शंकिसिसुव मंदबुद्धियु शूद्ररु मत्तु कळ्ळरिगिंतलू पापि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पापीयान् स हि शूद्रेभ्यस्तस्करेभ्यो विशिष्यते।  
@@ -332,6 +382,11 @@ The sinful wretch, however, who doubteth religion and transgresseth the scriptur
 <details><summary>Ganguli</summary>
 
 Thou hast seen with thy own eyes the great ascetic Markandeya of immeasurable soul come to us! It is by virtue alone that he hath acquired immortality in the flesh.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लिगॆ बंदिद्द महातपस्वि ऋषिगळन्नु -अप्रमेयात्म, धर्मदिंद चिरंजीवियागिरुव मार्कंडेय, व्यास, वसिष्ठ, मैत्रेय, नारद, लोमश, शुक मत्तु धर्मदल्लिये निरतरागिरुव सिद्ध सुचेतस ऋषिगळन्नु-नीनु प्रत्यक्षवागि कंडिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -389,6 +444,11 @@ Vyasa, and Vasistha and Maitreya, and Narada and Lomasa, and Suka, and other Ris
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळिगिंतलू हिरियराद, शाप मत्तु अनुग्रहगळन्नु नीडलु शक्यराद ई दिव्ययोगसमन्वितरन्नु नीनु प्रत्यक्षवागि नोडिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्यक्षं पश्यसि ह्येतान् दिव्ययोगसमन्वितान्।  
@@ -408,6 +468,11 @@ Vyasa, and Vasistha and Maitreya, and Narada and Lomasa, and Suka, and other Ris
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अमररिगॆ समानराद, प्रत्यक्षवागि आगमगळ विचारवन्नु कंडुकॊंड इवरे ननगॆ सदा धर्मदल्लिये नडॆदुकॊळ्ळलु हेळुत्ता बंदिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -437,6 +502,11 @@ Vyasa, and Vasistha and Maitreya, and Narada and Lomasa, and Suka, and other Ris
 <details><summary>Ganguli</summary>
 
 It behoveth thee not, therefore, O amiable Queen, to either doubt or censure God or act, with a foolish heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कल्याणि! आदुदरिंद रजोगुणदिंद प्रभावित मनस्सिनिंद नीनु धातरनन्नु मत्तु धर्मवन्नु अवहेळनमाडुवुदु मत्तु शंकिसुवुदु सरियल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -469,6 +539,11 @@ It behoveth thee not, therefore, O amiable Queen, to either doubt or censure God
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मदल्लि अतियागि संशयविरुववनिगॆ प्रमाणवॆन्नुवुदु एनू दॊरॆयदे तन्नन्ने प्रमाणवॆंदु तिळिदु इतरर श्रेयस्सन्नु अल्लगळॆयुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -507,6 +582,11 @@ It behoveth thee not, therefore, O amiable Queen, to either doubt or censure God
 The fool that doubteth religion and disregardeth virtue, proud of the proof derived from his own reasoning, regardeth not other proofs and holdeth the Rishis, who are capable of knowing the future as present as mad men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कण्णिगॆ काणुव मत्तु इंद्रियसुखक्कॆ संबंधिसिद लोकवे साक्षियॆंदु तिळिदु बुद्धियिल्लद बालकनंतॆ बेरॆ ऎल्लियो होगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मप्रमाण उन्नद्धः श्रेयसो ह्यवमन्यकः।  
@@ -543,6 +623,11 @@ The fool that doubteth religion and disregardeth virtue, proud of the proof deri
 The fool regardeth only the external world capable of gratifying his senses, and is blind to everything else. He that doubteth religion hath no expiation for his offence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मदल्लि संशयवन्निट्टुकॊंडु नडॆयुववनिगॆ प्रायश्चित्तवॆन्नुवुदे इल्ल. ऎष्टे योचिसिदरू अंथह पापि कृपणनु लोकगळन्नु हॊंदुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रायश्चित्तं न तस्यास्ति यो धर्ममभिशङ्कते।  
@@ -571,6 +656,11 @@ The fool regardeth only the external world capable of gratifying his senses, and
 <details><summary>Ganguli</summary>
 
 That miserable wretch is full of anxiety and acquireth not regions of bliss hereafter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदप्रमाणगळन्नु निराकरिसुववनु, वेद मत्तु शास्त्रगळ अर्थगळन्नु निंदिसुववनु, मत्तु कामलोभगळ हिंदॆहोगुव मूढनु नरकवन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -603,6 +693,11 @@ That miserable wretch is full of anxiety and acquireth not regions of bliss here
 A rejector of proofs, a slanderer of the interpretation of the Vedic scriptures, a transgressor urged by lust and covetousness, that fool goeth to hell.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कल्याणि! यारु वेद मत्तु धर्मगळ विषयदल्लि शंकिसदे कर्तव्यदृष्टियिंद नित्यवू धर्माचरणॆ माडुवनो अंतवनिगॆ निश्चयवागियू उत्तम लोकगळु सिगुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु नित्यं कृतमतिर्धर्ममेवाभिपद्यते ।  
@@ -631,6 +726,11 @@ A rejector of proofs, a slanderer of the interpretation of the Vedic scriptures,
 <details><summary>Ganguli</summary>
 
 O amiable one, he on the other hand, who ever cherisheth religion with faith, obtaineth eternal bliss in the other world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळ प्रमाणगळन्नु अल्लगळॆयुत्ता धर्मवन्नु परिपालिसदे सर्व शास्त्रगळन्नु विरोधिसि नडॆदुकॊळ्ळुव मूढनु जन्मजन्मांतरगळल्लियू सुखवन्नु हॊंदुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -694,6 +794,11 @@ The fool who cherisheth not religion, transgressing the proofs offered by the Ri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णे! शिष्ठरु आचरिसुव, सर्ववन्नू तिळिदिरुव, सर्ववन्नू प्रमाणपूर्वकवागि कंडिरुव पुराण ऋषिगळु हेळिद धर्मद कुरितु संशयपडबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिष्टैराचरितं धर्मं कृष्णे मा स्माभिशङ्किथाः।  
@@ -717,6 +822,11 @@ The fool who cherisheth not religion, transgressing the proofs offered by the Ri
 <details><summary>Ganguli</summary>
 
 It is certain, O handsome one, that with respect to him who regardeth not the words of the Rishis or the conduct of the virtuous as proof, neither this nor the other world existeth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौपदि! स्वर्गक्कॆ होगुववरिगॆ धर्मवॊंदे नौकॆ. बेरॆ यावुदू अल्ल. अदु सागरद इन्नॊंदु दडवन्नु सेरलु बयसुव वर्तकरिगिरुव हडगिनंतॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -744,6 +854,11 @@ It is certain, O handsome one, that with respect to him who regardeth not the wo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनिंदिते! ऒंदुवेळॆ धर्मचारिगळु अनुसरिसुव ई धर्मवु निष्फलवे आगिद्दरॆ ई वेळॆगॆ इडी प्रपंचवे गाढांधकारदल्लि मुळुगिहोगुत्तित्तु. निर्वाणद हिंदॆ यारू होगुत्तिरलिल्ल. मनुष्यरु पशुगळंतॆ जीविसुत्तिद्दरु. यागगळन्नु माडुत्तिरलिल्ल अथवा यागगळिगॆ विघ्नगळन्ने तरुत्तिद्दरु मत्तु अदरिंद याव लाभवन्नू पडॆयुत्तिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -811,6 +926,13 @@ Doubt not, O Krishna, the ancient religion that is practised by the good and fra
 If asceticism, the austerities of celibate life, sacrifices, study of the Vedas, charity, honesty,--these all were fruitless, men would not have practised virtue generation after generation. If acts were all fruitless, a dire confusion would ensue. For what then do Rishis and gods and Gandharvas and Rakshasas who are all independent of human conditions, cherish virtue with such affection? Knowing it for certain that God is the giver of fruits in respect of virtue, they practise virtue in this world. This, O Krishna, is the eternal (source of) prosperity. When the fruits of both knowledge and asceticism are seen, virtue and vice cannot be fruitless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपस्सु, ब्रह्मचर्य, यज्ञ मत्तु स्वाध्याय, अदरंतॆये दान, आर्जव मुंतादवुगळु निष्प्रयोजकवागिद्दरॆ हिंदिनवरु, अवर हिंदिनवरु मत्तु अवर हिंदिनवरु धर्मदल्लि नडॆदुकॊळ्ळुत्तिरलिल्ल. ऒंदुवेळॆ ई क्रियॆगळॆल्लवू निष्प्रयोजकवागिद्दरॆ इवुगळन्नु आचरिसिदवरु अत्यंत वंचनॆगॊळगागिद्दरु ऎंदु हेळबहुदु!
+
+ऋषिगळु, देवतॆगळु, गंधर्वरु, असुररु, राक्षसरु ऎल्लरू बलशालिगळु. याव कारणक्कागि इवरु अति नंबिकॆयिंद धर्मवन्नु आचरिसुत्तिद्दरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपश्च ब्रह्मचर्यं च यज्ञः स्वाध्याय एव च।  
@@ -847,6 +969,11 @@ If asceticism, the austerities of celibate life, sacrifices, study of the Vedas,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णे! धर्मवु खंडितवागियू फलदायक, मत्तु धर्मवन्नाचरिसिदरॆ धातारनु श्रेयस्सन्नु नीडुत्तानॆ ऎंदु तिळिदे अवरु सनातन धर्मवन्नु आचरिसुत्ता बंदिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 फलदं त्विह विज्ञाय धातारं श्रेयसि ध्रुवम्।  
@@ -877,6 +1004,11 @@ If asceticism, the austerities of celibate life, sacrifices, study of the Vedas,
 <details><summary>Ganguli</summary>
 
 Call to thy mind, O Krishna, the circumstances of thy own birth as thou that heard of them, and recall also the manner in which Dhrishtadyumna of great prowess was born!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विद्यॆ मत्तु तपस्सु फलवन्नु नीडुत्तवॆ ऎंदु प्रत्यक्षवागि कंडिद्देवॆ मत्तु तिळिदिद्देवॆ. धर्मवु फलवन्नु नीडुत्तदॆ मत्तु निष्फलवागुवुदिल्ल ऎंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -914,6 +1046,11 @@ Call to thy mind, O Krishna, the circumstances of thy own birth as thou that hea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णे! शुचिस्मिते! निन्न विषयदल्लियू इदे आगलिल्लवे? निन्न जन्मद कुरितु नीनु एनन्नु केळिकॊंडिद्दीयो अदन्ने स्मरिसिको. प्रतापि धृष्टद्युम्ननू हेगॆ हुट्टिद ऎन्नुवुदन्नु नीनु तिळिदिद्दीयॆ. इदे अदक्कॆ (तपस्सु फलवन्नु नीडुत्तदॆ ऎन्नुवुदक्कॆ) सरियाद उपमान.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावदेव पर्याप्तमुपमानं शुचिस्मिते ।  
@@ -942,6 +1079,11 @@ Call to thy mind, O Krishna, the circumstances of thy own birth as thou that hea
 <details><summary>Ganguli</summary>
 
 These, O thou of sweet smiles, are the best proofs (of the fruits of virtue)! They that have their minds under control, reap the fruits of their acts and are content with little.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्मगळिंद फलदॊरॆयुत्तदॆ ऎंदु तिळिदु स्वल्पदरल्लिये तृप्तिपडॆयुववनु विद्वांसनु. बुद्धियिल्लदवरु यावागलू ऎष्टे सिक्किदरू असंतुष्टरागिद्दुकॊंडु इल्लियू संतोषपडुवुदिल्ल मत्तु धर्माचरणॆयन्नु माडदे इद्द अवरिगॆ परलोकदल्लियू धर्मजनित सुखवु दॊरॆयुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -975,6 +1117,11 @@ These, O thou of sweet smiles, are the best proofs (of the fruits of virtue)! Th
 Ignorant fools are not content with even that much they get (here), because they have no happiness born of virtue to acquire to in the world hereafter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भामिनि! कर्मगळिगॆ पाप-पुण्यफलगळु हेगॆ प्राप्तवागुत्तवॆ मत्तु कर्मगळु हेगॆ हुट्टुत्तवॆ मत्तु नाशवागुत्तवॆ ऎन्नुवुदु देवरहस्य.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणां श्रुतपुण्यानां पापानां च फलोदयः।  
@@ -1005,6 +1152,11 @@ Ignorant fools are not content with even that much they get (here), because they
 The fruitlessness of virtuous acts ordained in the Vedas, as also of all transgressions, the origin and destruction of acts are, O beautiful one, mysterious even to the gods. These are not known to any body and everybody. Ordinary men are ignorant in respect of these.
 
 The gods keep up the mystery, for the illusion covering the conduct of the gods is unintelligible. Those regenerate ones that have destroyed all aspirations, that have built all their hopes on vows and asceticism, that have burnt all their sins and have acquired minds where quest and peace and holiness dwell, understand all these. Therefore, though you mayst not see the fruits of virtue, thou shouldst not yet doubt religion or gods. Thou must perform sacrifices with a will, and practise charity without insolence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवुगळन्नु यारू तिळिदिल्ल, प्रजॆगळु इदर कुरितु कत्तलॆयल्लिये इद्दारॆ. देवतॆगळ ई गूढ मायॆयन्नु देवतॆगळु रक्षिसुत्तिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1044,6 +1196,11 @@ The gods keep up the mystery, for the illusion covering the conduct of the gods 
 Acts in this world have their fruits, and virtue also is eternal.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पाप कर्मगळन्नु तपस्सिनिंद सुट्टुहाकिद, कृशांग सुव्रत प्रसन्न मनस्सन्नु हॊंदिद द्विजरु मात्र इवुगळन्नु कंडुकॊंडिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्ष्याण्येतानि देवानां गूढमाया हि देवताः।  
@@ -1069,6 +1226,11 @@ Acts in this world have their fruits, and virtue also is eternal.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मद फलवन्नु सद्य काणद मात्रक्कॆ धर्मवन्नू देवतॆगळन्नू शंकिसबेड. अप्रमत्तनागि यज्ञ-यागगळन्नु माडबेकु मत्तु असूयॆपडदे दानमाडबेकु. कर्मगळिगॆ फलविद्दे इदॆ. आदुदरिंदले धर्मवु शाश्वतवागिदॆ ऎंदु ब्रह्मनु कश्यपने मॊदलाद तन्न मक्कळिगॆ हेळिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1126,6 +1288,11 @@ Brahma himself told this unto his (spiritual) sons, as testified to by Kashyapa.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णे! आदुदरिंद मंजु करगुवंतॆ निन्न संशयवु नाशवागलि. ऎल्लवू हीगॆये ऎंदु निश्चयिसि निन्न मनस्सिनल्लि हुट्टिद नास्तिक्यभाववन्नु तॊरॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् ते संशयः कृष्णे नीहार इव नश्यतु।  
@@ -1154,6 +1321,11 @@ Brahma himself told this unto his (spiritual) sons, as testified to by Kashyapa.
 <details><summary>Ganguli</summary>
 
 Let thy doubt, therefore, O Krishna, be dispelled like mist. Reflecting upon all this, let thy scepticism give way to faith.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्राणिगळिगॆ धातारनागिरुव, सर्वांतर्यामियागिरुव, ऎल्लरिगू स्वामियागिरुव परम पुरुषनन्नु निंदिसबेड. अवनन्नु सेरुवुदु हेगॆंबुदन्नु तिळिदु अवनिगॆ शरणागतळागु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1186,6 +1358,11 @@ Let thy doubt, therefore, O Krishna, be dispelled like mist. Reflecting upon all
 Slander not God, who is the lord of all creatures. Learn how to know him. Bow down unto him. Let not thy mind be such. And, O Krishna, never disregard that Supreme Being through whose grace mortal man, by piety, acquireth immortality!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णे! यार प्रसाददिंद मनुष्यनु अमर्त्यनागुत्तानो अंथह परम पुरुषननन्नु याव कारणदिंदलू अनादरिसबेड.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य प्रसादात् तद्भक्तो मर्त्यो गच्छत्यमर्त्यताम्।  
@@ -1195,6 +1372,11 @@ Slander not God, who is the lord of all creatures. Learn how to know him. Bow do
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कृष्णे! जिनके कृपाप्रसादसे उनके प्रति भक्तिभाव रखनेवाला मरणधर्मा मनुष्य अमरत्वको प्राप्त हो जाता है, उन परमदेव परमेश्वरकी तुमको किसी प्रकार अवहेलना नहीं करनी चाहिये॥४२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि कैरातपर्वदल्लि युधिष्ठिरवाक्यदल्लि मूवत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

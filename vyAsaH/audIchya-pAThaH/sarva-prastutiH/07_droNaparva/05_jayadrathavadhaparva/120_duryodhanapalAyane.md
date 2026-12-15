@@ -14,6 +14,11 @@ title_full = "120 सात्यकिद्वारा दुर्योध�
 
 सात्यकिद्वारा दुर्योधनकी सेनाका संहार तथा भाइयोंसहित दुर्योधनका पलायन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सात्यकियु दुर्योधननन्नु पलायनगॊळिसिदुदु (1-45).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "120 सात्यकिद्वारा दुर्योध�
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, Having the vanquished the Yavanas and the Kamvojas that foremost of car-warriors, viz., Yuyudhana, proceeded towards Arjuna, right through the midst of thy troops.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “युयुधाननु यवनरन्नू कांबोजरन्नू गॆद्दु निन्न सेनॆय मध्यदिंदले अर्जुनन कडॆगॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विचित्र कवचवन्नू ध्वजवन्नू हॊंदिद्द आ शरदंष्ट्र नरव्याघ्रनु मूसुत्ता होगुव हुलियु जिंकॆगळन्नु हेगो हागॆ निन्न सेनॆगळिगॆ भयवन्नुंटुमाडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चारुदंष्ट्रो नरव्याघ्रो विचित्रकवचध्वजः ।  
@@ -82,6 +97,11 @@ _संजय कहते हैं—_ राजन्! रथियोंम�
 <details><summary>Ganguli</summary>
 
 Like a hunter slaying deer, that tiger among men, (Satyaki), endued with beautiful teeth, clad in excellent armour, and owning a beautiful standard, slew the Kaurava troops and inspired them with fear. Proceeding on his car, he shook his bow with great force, that bow, the back of whose staff was decked with gold, whose toughness was great, and which was adorned with many golden moons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रथद मेलॆ कुळितु बंगारद बॆन्नुळ्ळ बंगारद चंद्राकारद चिह्नॆगळन्नुळ्ळ महावेगयुक्त धनुस्सन्नु जोरागि तिरुगिसुत्त अवनु अनेक मार्गगळल्लि संचरिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +129,11 @@ Like a hunter slaying deer, that tiger among men, (Satyaki), endued with beautif
 His arms decked with golden Angadas, his head-gear adorned with gold; his body clad in golden mail, his standard and bow also was so embellished with gold, that he shone like the summit of Meru.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुवर्णमय भुजकीर्तियन्नू, सुवर्णमय किरीटवन्नू, सुवर्णमय कवचवन्नू धरिसिद्द, सुवर्णमय ध्वजवन्नू धनुस्सन्नू हॊंदिद्द आ शूरनु मेरुशृंगदंतॆये प्रकाशिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुक्माङ्गदशिरस्त्राणो रुक्मवर्मसमावृतः ।  
@@ -128,6 +153,11 @@ His arms decked with golden Angadas, his head-gear adorned with gold; his body c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि धनुस्सन्नु मंडलाकारवागि तिरुगिसुत्तिद्द सूर्यन रश्मिगॆ समान तेजस्सिनिंद कूडिद्द आ नरसूर्यनु शरत्कालद निरभ्र आकाशदल्लि उदयिसिद सूर्यनंतॆ विराजिसुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +184,11 @@ His arms decked with golden Angadas, his head-gear adorned with gold; his body c
 Himself shedding such effulgence, and bearing that circular bow in his hand, he looked like a second sun in autumn, That bull among men, possessing the shoulders and the tread and eyes of a bull, looked in the midst of thy troops, like a bull in a cow-pen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वृषभस्कंध, वृषभाक्ष, विक्रांत, नरर्षभनु निन्नवर मध्यॆ गोवुगळ नडुवॆ काणुव होरियंतॆ काणिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृषभस्कन्धविक्रान्तो वृषभाक्षो नरर्षभः ।  
@@ -178,6 +213,11 @@ Himself shedding such effulgence, and bearing that circular bow in his hand, he 
 <details><summary>Ganguli</summary>
 
 Thy warriors approached him from desire of slaughter like a tiger approaching the leader, with rent temples, of an elephant-herd, standing proudly in the midst of his herd, resembling as he did and possessed as he was of the tread of an infuriated elephant.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न सेनॆगळ मध्यॆ मदिसिद आनॆयंतिद्द, मदिसिद आनॆय नडुगॆयुळ्ळ, मदोदकवन्नु सुरिसुत्तिद्द सलगदंतिद्द सात्यकिय मेलॆ निन्नवरु कॊल्ललु बयसिद हुलिगळंतॆ ऎरगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -212,6 +252,11 @@ Thy warriors approached him from desire of slaughter like a tiger approaching th
 <details><summary>Ganguli</summary>
 
 Indeed, after he had passed through Drona's division, and the unfordable division of the Bhojas, after he had forded through the sea of Jalasandha's troops as also the host of the Kamvojas, after he had escaped the alligator constituted by Hridika's son, after he had traversed those ocean-like host, many car-warriors of thy army, excited with wrath, surrounded Satyaki.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणन सेनॆयन्नू, भोजन दुस्तर सेनॆयन्नू दाटि, जलसंधनॆन्नुव समुद्रवन्नू, कांबोजर सेनॆयन्नू दाटि, हार्दिक्यनॆंब मॊसळॆयिंदलू मुक्तनागि आ सैन्यसागरवन्ने दाटिबंद सात्यकियन्नु निन्नकडॆय महारथरु सुत्तुवरॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -251,6 +296,11 @@ Indeed, after he had passed through Drona's division, and the unfordable divisio
 And Duryodhana and Chitrasena and Duhsasana and Vivinsati, and Sakuni and Duhsaha, and the youthful Durdharshana, and Kratha, and many other brave warriors well-conversant with weapons and difficult of defeat, wrathfully followed Satyaki from behind as he proceeded onwards.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधन, चित्रसेन, दुःशासन, विविंशती, शकुनि, दुःस्सह, युवकराद दुर्मर्षण, क्रथ मत्तु इन्नू अनेक दुरासद शस्त्रवंत असहनशील शूररु होगुत्तिद्द सात्यकियन्नु बॆन्नट्टिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनश्चित्रसेनो दुःशासनविविंशती ॥ १० ॥  
@@ -286,6 +336,11 @@ And Duryodhana and Chitrasena and Duhsasana and Vivinsati, and Sakuni and Duhsah
 Then, O sire, loud was the uproar that arose among thy troops, resembling that of the ocean itself at full tide when lashed into fury by the tempest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मारिष! आग पर्वकालदल्लि भिरुगाळिय वेगक्कॆ सिलुकिद समुद्रदंतॆ निन्न सेनॆयिंद महाशब्धवु केळिबंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ शब्दो महानासीत् तव सैन्यस्य मारिष ॥ १२ ॥  
@@ -315,6 +370,11 @@ Then, O sire, loud was the uproar that arose among thy troops, resembling that o
 <details><summary>Ganguli</summary>
 
 Beholding all those warriors rushing at him, that bull among the Sinis smilingly addressed his charioteer, saying, 'Proceed slowly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्नन्नु आक्रमिसलु हिंदिनिंद वेगवागि बरुत्तिद्द अवरॆल्लरन्नु नोडि शिनिपुंगवनु नगुत्ता मॆल्लनॆ होगॆंदु तन्न सारथिगॆ हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1194,6 +1254,11 @@ Indeed, thy troops worshipped Yuyudhana, beholding him shooting arrows and prote
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सात्यकि बाणोंको ग्रहण करते हुए अपनी और सारथिकी भी रक्षा करते थे। उनके इस कार्यकी आपके सैनिकोंने भी भूरि-भूरि प्रशंसा की॥४७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि जयद्रथवध पर्वदल्लि सात्यकिप्रवेशे दुर्योधनपलायन ऎन्नुव तॊंभत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

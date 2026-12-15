@@ -14,6 +14,11 @@ title_full = "185 ब्राह्मणकी महिमाके विष
 
 ब्राह्मणकी महिमाके विषयमें अत्रिमुनि तथा राजा पृथुकी प्रशंसा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्राह्मणर महात्मॆयन्नु सूचिसुव अत्रिय कथॆयन्नु मार्कंडेयनु हेळिदुदु (1-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "185 ब्राह्मणकी महिमाके विष
 <details><summary>Ganguli</summary>
 
 "Markandeya continued, 'Do ye again hear from me the glory of the Brahmanas!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “ब्राह्मणर महात्मॆय कुरितु इन्नू हॆच्चिनदन्नु नन्निंद केळु. वैन्य ऎंब हॆसरिन राजर्षियु अश्वमेधयागद दीक्षॆयल्लिद्दनु. अल्लिगॆ अत्रियु वित्तवन्नु अरसि होगलु बयसिदनॆंदु केळिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -94,6 +104,11 @@ It is said that a royal sage of the name of Vainya was once engaged in performin
 After much thought he, of great power, became desirous of living in the woods, and, calling his wife and sons together, addressed them thus, 'Let us attain the highly tranquil and complete fruition of our desires. May it, therefore, be agreeable to you to repair quickly to the forest for a life of great merit.' His wife, arguing from motives of virtue also then said to him, 'Hie thee to the illustrious prince Vainya, and beg of him vast riches!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अवनु व्यक्तिधर्मद निदर्शनदंतॆ अल्लि होगलु तन्नॊंदिगॆ ताने ऒप्पिकॊळ्ळलिल्ल. अदर कुरितु योचिसिद आ महातेजस्वियु वनक्कॆ होगलु निर्धरिसिदनु. अवनु तन्न धर्मपत्नियन्नू मक्कळन्नू करॆदु अवरिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विचिन्त्य महातेजा वनमेवान्वरोचयत्।  
@@ -118,6 +133,11 @@ After much thought he, of great power, became desirous of living in the woods, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“अत्यंत फलवन्नू बहळ निरुपद्रववन्नू हॊंदबेकॆंदरॆ बेगनॆ अरण्यक्कॆ होगुवुदे अधिक उत्तमवादुदु ऎंदु ननगन्निसुत्तदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +169,11 @@ After much thought he, of great power, became desirous of living in the woods, a
 Asked by thee, that royal sage, engaged in sacrifice will give thee wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मवन्ने अनुसरिसुत्तिद्द अवन पत्नियु हीगॆ उत्तरिसिदळु: “महात्म वैन्यनल्लिगॆ होगि अवनिंद बहळ धनवन्नु केळु. यजमाननागिरुव आ राजर्षियु केळिदवरिगॆ धनवन्नु कॊडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं भार्या प्रत्युवाचाथ धर्ममेवानुतन्वती।  
@@ -175,6 +200,11 @@ Asked by thee, that royal sage, engaged in sacrifice will give thee wealth.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विप्रर्षे! अदन्नु तॆगॆदुको. बहुधनवन्नु स्वीकरिसि, भृत्यरु मत्तु मक्कळल्लि सरियागि विभजनॆ माडि निनगिष्टविद्दल्लिगॆ होगु. इदे धर्मविदरु हेळुव परम धर्म.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +243,11 @@ Asked by thee, that royal sage, engaged in sacrifice will give thee wealth.
 Having gone there, O regenerate Rishi, and received from him vast wealth, thou canst distribute it among thy sons and servants and then thou canst go whithersoever thou pleasest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अत्रियु हेळिदनु: “महाभागे! वैन्यनु धर्मसंयुक्त मत्तु सत्यव्रतसमन्वितनॆंदु महात्म गौतमनु ननगॆ हेळिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथितो मे महाभागे गौतमेन महात्मना।  
@@ -236,6 +271,11 @@ _अत्रि बोले—_ महाभागे! महात्मा �
 <details><summary>Ganguli</summary>
 
 This, indeed, is the higher virtue as instanced by men conversant with religion.' Atri replied, 'I am informed, O virtuous one, by the high-souled Gautama, that Vainya is a pious prince, devoted to the cause of truth; but there are Brahmanas (about his persons) who are jealous of me; and as Gautama hath told me this, I do not venture to go there, for (while) there, if I were to advise what is good and calculated to secure piety and the fulfilment of one's desires, they would contradict me with words unproductive of any good. But I approve of any counsel and will go there; Vainya will give me kine and hoards of riches.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अल्लि नन्न द्वेषवन्निट्टिरुव द्विजरिद्दारॆ ऎंदू गौतमनु हेळिद्दनु. आदुदरिंद नानु अल्लिगॆ होगबारदॆंदु निर्धरिसिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -274,6 +314,11 @@ This, indeed, is the higher virtue as instanced by men conversant with religion.
 "Markandeya continued, 'So saying, he, of great ascetic merit, hastened to Vainya's sacrifice and reaching the sacrificial altar and making his obeisance to the king and praising him with well-meaning speeches, he spoke these words, 'Blessed art thou, O king! Ruling over the earth, thou art the foremost of sovereigns!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि नानु ऎष्टे मंगळकर, धर्मकामार्थसंहितवाद मातुगळन्नाडिदरू अवरु अदन्नु अन्यथा निरर्थकवॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र स्म वाचं कल्याणीं धर्मकामार्थसंहिताम्।  
@@ -302,6 +347,11 @@ This, indeed, is the higher virtue as instanced by men conversant with religion.
 <details><summary>Ganguli</summary>
 
 The Munis praise thee, and besides thee there is none so versed in religious lore'!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ महाप्राज्ञे! निन्न मातुगळु ननगॆ हिडिसुत्तवॆ. होगुत्तेनॆ. वैन्यनु ननगॆ गोवुगळन्नू अतिदॊड्ड अर्थसंचयवन्नू कॊडुत्तानॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -335,6 +385,11 @@ The Munis praise thee, and besides thee there is none so versed in religious lor
 To him the Rishi Gautama, of great ascetic merit, then indignantly replied saying, 'Atri, do not repeat this nonsense.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “हीगॆ हेळि आ महातपस्वियु वैन्यन यज्ञक्कॆ होदनु. यज्ञायतनवन्नु तलुपि अत्रियु आ नृपनन्नु प्रशंसिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा जगामाशु वैन्ययज्ञं महातपाः।  
@@ -365,6 +420,11 @@ To him the Rishi Gautama, of great ascetic merit, then indignantly replied sayin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“राजन्! वैन्य! नीनु भूमिय ईश. नीनु नृपरल्लि प्रथम. निन्नन्नु मुनिगणवु स्तुतिसुत्तदॆ. याकॆंदरॆ निन्न हॊरताद धर्मविदुवु इल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -427,6 +487,11 @@ _अत्रि बोले—_ राजन्! तुम इस भूतल
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग अल्लिद्द ओर्व महातपस्वि ऋषियु सिट्टिनिंद अवनिगॆ हेळिदनु: “अत्रे! हागॆ पुनः मातनाडबेड! निनगॆ सरियाद प्रज्ञॆयिल्ल! नमगॆ प्रजापति महेंद्रने प्रथम स्थानदल्लिद्दानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मैवमत्रे पुनर्ब्रूया न ते प्रज्ञा समाहिता।  
@@ -456,6 +521,11 @@ _गौतम बोलें—_ अत्रे! फिर कभी ऐसी
 <details><summary>Ganguli</summary>
 
 In this world of ours, Mahendra the lord of all created beings (alone) is the foremost of all sovereigns!' Then, O, great prince, Atri said to Gautama, 'As Indra, the lord of all creatures, ruleth over our destinies, so doth this king! Thou art mistaken. It is thou who hast lost thine senses from want of spiritual perception!' Gautama replied, 'I know I am not mistaken; it is thou who art labouring under a misconception in this matter. To secure the king's countenance, thou art flattering him in (this) assembly of the people. Thou dost not know what the highest virtue, is nor dost thou feel the need for it. Thou art like a child steeped in ignorance, for what then hast thou become (so) old in years?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! आग अत्रियू कूड गौतमनिगॆ उत्तरिसिदनु: “प्रजापति इंद्रनु हेगो हागॆ इवनू नमगॆ कॊडुववनु. नीने मोहदिंद मोहितनागिरुवॆ. निन्नल्लि प्रज्ञॆये इल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -489,6 +559,11 @@ In this world of ours, Mahendra the lord of all created beings (alone) is the fo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गौतमनु हेळिदनु: “ननगॆ तिळिदिदॆ. नानु मोहितनागिल्ल. मातनाडलु मुन्नुग्गुव नीनु मोहितनागिद्दीयॆ. अवनन्नु भेटिमाडि अवनिंद अभ्युदयवन्नु पडॆयबेकॆंब ऒंदे कारणदिंद नीनु अवनन्नु स्तुतिसुत्तिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानामि नाहं मुह्यामि त्वमेवात्र विमुह्यते।  
@@ -521,6 +596,11 @@ _गौतम बोले—_ मैं नहीं मोहमें पड�
 "Markandeya continued, 'While those two men were thus disputing in the presence of the Munis, who were engaged in Vainya's sacrifice the latter enquired, 'What is the matter with them, that maketh them talk so vociferously?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निनगॆ परमधर्मवु तिळिदिल्ल मत्तु अदर प्रयोजनवू निनगॆ गॊत्तिल्ल. नीनॊब्ब मूढ बालक. नीनु हेगॆ वृद्धनादॆयो!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वेत्थ परमं धर्मं न चावैषि प्रयोजनम्।  
@@ -540,6 +620,11 @@ _गौतम बोले—_ मैं नहीं मोहमें पड�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “मुनिगळु नोडुत्तिद्दंतॆये अवरीर्वरु अल्लि निंतु वादिसुत्तिरुवाग आ यज्ञक्कॆ बंदु सेरिद्दवरु केळतॊडगिदरु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -571,6 +656,13 @@ _गौतम बोले—_ मैं नहीं मोहमें पड�
 <details><summary>Ganguli</summary>
 
 Then the very pious Kasyapa learned in all religious lore, approaching the disputants asked them what was the matter. And then Gautama, addressing that assembly of great Munis said, 'Listen, O great Brahmanas, to the point in dispute between us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“इवरिब्बरु इल्लि हेगॆ प्रवेशिसिदरु? वैन्यन ई संसदिगॆ यारु इवरिगॆ प्रवेशवन्नु कॊट्टरु? याव कारणदिंद ई ईर्वरु जोरागि कूगुत्ता वादिसुत्तिद्दारॆ?”
+
+आग परमधर्मात्म सर्वधर्मविदु काश्यपनु वादिसुत्तिरुव अवरिब्बरिगू बॆरळु तोरिसि हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -605,6 +697,15 @@ Then the very pious Kasyapa learned in all religious lore, approaching the dispu
 Atri hath said that Vainya is the ruler of our destinies; great is our doubt on this point.'
 
 "Markandeya continued, 'On hearing this, the great-mind Munis went instantly to Sanatkumara who was well versed in religion to clear their doubt. And then he of great ascetic merit, having heard the particulars from them addressed them these words full of religious meaning. And Sanatkumara said, 'As fire assisted by the wind burneth down forests, so a Brahmana's energy in union with a Kshatriya's or a Kshatriya's joined with a Brahmana's destroyeth all enemies. The sovereign is the distinguished giver of laws and the protector of his subjects.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग गौतमनु आ मुनिसत्तम सदस्यरिगॆ हेळिदनु: “द्विजपुंगवरे! ईग नम्मिब्बर नडुवॆ हुट्टिरुव प्रश्नॆय कुरितु केळि. वैन्यनु विधातनॆंदु अत्रियु हेळुत्तिद्दानॆ. आदरॆ ननगॆ अदरल्लि महा संशयविदॆ.”
+
+इदन्नु केळिद तक्षणवे आ महात्म मुनिगळु आ संशयवन्नु बिडिसलु धर्मज्ञ सतत्कुमारनल्लिगॆ धाविसिदरु.
+
+यथावत्तागि हेळिद अवर मातन्नु केळि आ महातपस्वियु धर्मार्थसंहितवाद ई मातिनिंद उत्तरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -649,6 +750,11 @@ Atri hath said that Vainya is the ruler of our destinies; great is our doubt on 
 He is (a protector of created beings) like Indra, (a propounder of morals) like Sukra, (a counsellor) like Vrihaspati and (hence he is also called) the ruler of men's destinies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सनत्कुमारनु हेळिदनु: “ब्राह्मणत्ववु क्षत्रिय सहितवागिदॆ मत्तु क्षत्रियत्ववु ब्राह्मणत्वद जॊतॆयिदॆ. राजने परम धर्म मत्तु प्रजॆगळ ऒडॆयनू हौदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्म क्षत्रेण सहितं क्षत्रं च ब्रह्मणा सह।  
@@ -685,6 +791,13 @@ _सनत्कुमार बोले—_ ब्राह्मण क्ष
 <details><summary>Ganguli</summary>
 
 Who does not think it proper to worship the individual of whom such terms as 'preserver of created beings,' 'royal,' 'emperor,' 'Kshatriya' (or saviour of the earth), 'lord of earth', 'ruler of men', are applied in praise? The king is (also) styled the prime cause (of social order, as being the promulgator of laws), 'the virtuous in wars,' (and therefore, preserver after peace), 'the watchman,' 'the contented,' 'the lord,' 'the guide to salvation,' 'the easily victorious,' 'the Vishnu like,' 'of effective wrath,' 'the winner of battles' and 'the cherisher of the true religion.' The Rishis, fearful of sin, entrusted (the temporal) power to the Kshatriyas. As among the gods in heaven the Sun dispelleth darkness by his effulgence, so doth the king completely root out sin from this earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवने शक्र, अवने शुक्र, अवने धात मत्तु अवने बृहस्पति. क्षत्रिय भूपति नृपनु प्रजापति, विराट मत्तु साम्राट. ई शब्धगळिंद करॆयल्पडुववनु स्तुतिगॆ एकॆ अर्हनल्ल?
+
+राजनन्नु पुरातन योनियॆंदू, युद्धदल्लि जयशीलनॆंदू, आक्रमणमाडुववनॆंदू, संतोषवन्नु नीडुववनॆंदू, अभिवृद्धिकारनॆंदू, स्वर्गद मार्गदर्शकनॆंदू, जयवुळ्ळवनॆंदू, विशाल प्रशासकनॆंदू, सिट्टिनल्लि सत्यनू, युद्धदल्लि उळियुववनू, मत्तु सत्यधर्मप्रवर्तकनॆंदू करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -733,6 +846,11 @@ Who does not think it proper to worship the individual of whom such terms as 'pr
 Therefore is the king's greatness reduced from the evidences of the sacred books, and we are bound to pronounce for that side which hath spoken in favour of the king.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अधर्मद भीतियिंद ऋषिगळु क्षत्रियरल्लि बलवन्नु अडविट्टिद्दारॆ. आदित्यनु दिवियल्लि देवतॆगळ कत्तलॆयन्नु तन्न तेजस्सिनिंद कळॆयुत्तानॆ. हागॆये नृपतियु ई भूमियल्लि अधर्मवन्नु क्रूरनागि कळॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदित्यो दिवि देवेषु तमो नुदति तेजसा।  
@@ -752,6 +870,11 @@ Therefore is the king's greatness reduced from the evidences of the sacred books
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद शास्त्रप्रमाणद दर्शनगळिंद राजन प्रधानत्ववन्नु तोरिसलागिदॆ. मत्तु यावपक्षवु राजन परवागि मातनाडिदॆयो अदे साधिसिदॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -789,6 +912,13 @@ Therefore is the king's greatness reduced from the evidences of the sacred books
 "Markandeya continued, 'Then that illustrious prince, highly pleased with the victorious party, joyfully said to Atri, who had praised him erewhile. 'O regenerate Rishi, thou hast made and styled me the greatest and most excellent of men here, and compared me to the gods; therefore, shall I give thee vast and various sorts of wealth. My impression is that thou art omniscient. I give thee, O well-dressed and well-adorned one, a hundred millions of gold coins and also ten bharas of gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “अनंतर महामन राजनु तन्न पक्षवे गॆद्दिदॆयॆंदु संतोषदिंद तन्न स्तुतिसिद आ अत्रिगॆ हेळिदनु:
+
+“विप्रर्षे! इदक्कॆ मॊदलु नीनु नानु सर्वमनुष्यरल्लियू हिरियवनॆंदू, सर्वदेवर समनॆंदू श्रेष्ठनॆंदू हेळिदॆ. आदुदरिंद नानु निनगॆ अधिकवाद विविध संपत्तन्नू, सहस्र सुवर्णगळिंद अलंकृतराद युवदासियरन्नू, हत्तु कोटि बंगारद नाण्यगळन्नू हत्तु भारदष्टु आभरणगळन्नू कॊडुत्तेनॆ. याकॆंदरॆ नीनु सर्वज्ञनॆंदु नन्न अभिप्राय.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स राजा संहृष्टः सिद्धे पक्षे महामनाः।  
@@ -820,6 +950,11 @@ _मार्कण्डेयजी कहते हैं—_ तदनन्
 Then Atri, of high austere virtues and great spiritual powers, thus welcomed (by the king), accepted all the gifts without any breach of propriety, and returned home. And then giving his wealth to his sons and subduing his self, he cheerfully repaired to the forest with the object of performing penances."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग महात्म अत्रियु अवॆल्लवन्नू यथाविधियागि स्वीकरिसिदनु मत्तु आ तेजस्वि महातपस्वियु तन्न मनॆगॆ हिंदिरुगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदत्रिर्न्यायतः सर्वं प्रतिगृह्याभिसत्कृतः ।  
@@ -846,6 +981,11 @@ Then Atri, of high austere virtues and great spiritual powers, thus welcomed (by
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संतोषदिंद आ प्रयतात्मनु तन्न पुत्ररिगॆ अदन्नु समवागि विंगडिसि कॊट्टु वनक्कॆ तॆरळि तपस्सिनल्लि निरतनादनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रदाय च धनं प्रीतः पुत्रेभ्यः प्रयतात्मवान्।  
@@ -855,6 +995,11 @@ Then Atri, of high austere virtues and great spiritual powers, thus welcomed (by
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 फिर मनपर संयम रखनेवाले वे महामुनि पुत्रोंको प्रसन्नतापूर्वक वह सारा धन बाँटकर तपस्याका शुभ संकल्प मनमें लेकर वनमें ही चले गये॥३७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि मार्कंडेयसमस्यापर्वदल्लि ब्राह्मणमाहात्मकथनदल्लि नूराऎंभत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

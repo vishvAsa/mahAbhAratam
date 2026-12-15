@@ -14,6 +14,11 @@ title_full = "029 श्रीकृष्णके द्वारा नार
 
 श्रीकृष्णके द्वारा नारद-सृंजय-संवादके रूपमें सोलह राजाओंका उपाख्यान संक्षेपमें सुनाकर युधिष्ठिरके शोकनिवारणका प्रयत्न
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+श्रीकृष्णनु नारद-सृंजयर संवाद रूपदल्लि हदिनारु राजर उपाख्यानवन्नु संक्षिप्तवागि हेळि युधिष्ठिरन शोकनिवारणॆगॆ प्रयत्निसिदुदु (1-141).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "029 श्रीकृष्णके द्वारा नार
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "The foremost of kings, viz., Yudhishthira the son of Dharma, still remaining speechless, Pandu's son Arjuna addressed Krishna and spoke as follows:
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कौंतेय धर्मपुत्र युधिष्ठिरनु सुम्मने कुळितुकॊंडिरलु गुडाकेश पांडवनु हृषीकेशनिगॆ इंतॆंदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Arjuna said, 'This scorcher of foes, viz., Dharma's son, is burning with grief on account of his (slaughtered) kinsfolk.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“माधव! ज्ञातिशोकदिंद संतप्तनागिरुव धर्मराज परंतपनु ई शोकसागरदल्लि मुळुगिहोगिद्दानॆ. अवनिगॆ समाधान हेळु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञातिशोकाभिसंतप्तो धर्मपुत्रः परंतपः ।  
@@ -92,6 +107,11 @@ _अर्जुन बोले—_ माधव! शत्रुओंको �
 <details><summary>Ganguli</summary>
 
 Comfort him, O Madhava I Once more, O Janardana, all of us have fallen into great danger. It behoveth thee!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! नावॆल्लरू पुनः संशयक्कॆ सिलुकिद्देवॆ. महाबाहो! ई शोकवन्नु होगलाडिसबेकु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -129,6 +149,11 @@ Comfort him, O Madhava I Once more, O Janardana, all of us have fallen into grea
 O mighty-armed one, to dispel his grief.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म विजयनु हीगॆ हेळलु अच्युत गोविंदनु तिरुगि राजनिगॆ अभिमुखनागि कुळितनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु गोविन्दो विजयेन महात्मना।  
@@ -159,6 +184,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Vaisampayana continued, "Thus addressed by the high-souled Arjuna, the lotus-eyed Govinda of unfading glory turned his face towards the king. Kesava could not by any means be disregarded by Yudhishthira. From the earliest years Govinda was dearer to Yudhishthira than Arjuna himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मराजनु केशवन मातन्नु यावागलू उल्लंघिसिदवने अल्ल. एकॆंदरॆ बाल्यदिंदलू अवनिगॆ गोविंदने अर्जुननिगिंत अधिक प्रियनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनतिक्रमणीयो हि धर्मराजस्य केशवः।  
@@ -182,6 +212,11 @@ Vaisampayana continued, "Thus addressed by the high-souled Arjuna, the lotus-eye
 <details><summary>Ganguli</summary>
 
 Taking up the king's hand adorned with sandal-paste and looking like a column of marble, the mighty-armed Saurin began to speak, gladdening (the hearts of all who listened to him). His face, adorned with teeth and eyes that were very beautiful, shone brightly like a full-blown lotus at sunrise.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महाबाहु शौरियु युधिष्ठिरन शैलस्तंभदंतिद्द चंदनभूषित भुजगळन्नु हिडिदु विनोददिंद मातनाडतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -212,6 +247,11 @@ Taking up the king's hand adorned with sandal-paste and looking like a column of
 <details><summary>Ganguli</summary>
 
 "Vasudeva said, "Do not, O tiger among men, indulge in such grief that emaciates thy body.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुंदर हल्लुगळिंदलू सुंदर कण्णुगळिंदलू कूडिद्द अवन मुखवु सूर्योदयद समयदल्लि संपूर्णवागि अरळिद कमलदंतॆ प्रकाशिसुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -249,6 +289,11 @@ Taking up the king's hand adorned with sandal-paste and looking like a column of
 They who have been slain in this battle will on no account be got back.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पुरुषव्याघ्र! शोकिसबेड! शोकवु निन्न शरीरवन्ने शोषिसुत्तिदॆ. रणरंगदल्लि हतरागिरुववरु पुनः निनगॆ सुलभदल्लि दॊरकुववरल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा कृथाः पुरुषव्याघ्र शोकं त्वं गात्रशोषणम्।  
@@ -277,6 +322,11 @@ _भगवान् श्रीकृष्ण बोले—_ पुरुष
 <details><summary>Ganguli</summary>
 
 Those Kshatriyas, O king, that have fallen in this great battle, are even, like objects that one acquires in one's dreams and that vanish when one awakes. All of them were heroes and ornaments of battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वप्नदल्लि पडॆदुकॊंड धनवु ऎच्चरवादॊडनॆये इल्लवागिबिडुवंतॆ राजन्! महारणदल्लि विनाशहॊंदिरुव क्षत्रियरु पुनः दॊरकलाररु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -309,6 +359,11 @@ Those Kshatriyas, O king, that have fallen in this great battle, are even, like 
 They were vanquished while rushing with faces towards their foes. No one amongst them was slain with wounds on the back or while flying away. All of them, having contended with heroes in great battle and having cast off their life-breaths then, have, sanctified by weapons, proceeded to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रणशोभिगळागिद्द आ ऎल्ल शूररू युद्धक्कॆ अभिमुखरागिये प्राणबिट्टिरुवरु. अवरल्लि यारू बॆन्नुहाकि अथवा पलायनमाडि कॆळगुरुळलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेऽप्यभिमुखाः शूरा विजिता रणशोभिनः।  
@@ -338,6 +393,11 @@ They were vanquished while rushing with faces towards their foes. No one amongst
 <details><summary>Ganguli</summary>
 
 It behoveth thee not to grieve for them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ वीररॆल्लरू महाहवदल्लि युद्धमाडि तम्म प्राणगळन्नु तॊरॆदिद्दारॆ. शस्त्रगळिंद पवित्ररागि स्वर्गवन्नु पडॆदिद्दारॆ. अवर कुरितु शोकिसबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -404,6 +464,11 @@ Devoted to the duties of Kshatriyas, possessed of courage, perfectly conversant 
 In this connection is cited the old discourse of Narada before Srinjaya when the latter was deeply afflicted with grief on account of the death of his son. (Narada said),--Subject to happiness and misery, myself, thyself and all creatures, O Srinjaya, shall have to die. What cause then is there for sorrow. Listen to me as I recite the great blessedness of (some) ancient king. Hear me with concentrated attention. Thou shalt then, O king, cast off thy grief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ संबंधिसिदंतॆ ई पुरातन इतिहासवॊंदन्नु उदाहरिसुत्तारॆ. पुत्रशोकार्तनाद सृंजयनिगॆ नारदनु इदन्नु हेळिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रैवोदाहरन्तीममितिहासं पुरातनम् ॥ १३ ॥  
@@ -434,6 +499,11 @@ In this connection is cited the old discourse of Narada before Srinjaya when the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“सृंजय! नानागली, नीनागली, ई ऎल्ल प्रजॆगळागली यारू सुख-दुःखगळिंद विमुक्तरागिरुवुदिल्ल. नावॆल्लरू ऒंदु दिन सायुत्तेवॆ. अदक्कागि दुःखिसुवुदेकॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -471,6 +541,11 @@ In this connection is cited the old discourse of Narada before Srinjaya when the
 Listening to the story of those high-souled lords of the earth, abate thy sorrow. O, hear me as I recite their stories to thee in detail.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु ईग वर्णिसुव राजर परम महाभाग्यद कुरितु केळु. नृपते! आगि होगिरुव इवर विषयवन्नु केळि निन्न दुःखवु दूरवागबहुदु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाभाग्यं पुरा राज्ञां कीर्त्यमानं मया शृणु ॥ १५ ॥  
@@ -505,6 +580,11 @@ Listening to the story of those high-souled lords of the earth, abate thy sorrow
 <details><summary>Ganguli</summary>
 
 By listening to the charming and delightful history of those kings of ancient times, malignant stars may be propitiated and the period of one's life be increased.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मृतरागिहोगिरुव महानुभाव महीपतिगळ कुरितु केळि संतापवन्नु कळॆदुको! विस्तारवागि इदन्नु नन्निंद केळु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -565,6 +645,11 @@ By listening to the charming and delightful history of those kings of ancient ti
 We hear, O Srinjaya, that there was a king of the name of Marutta who was the son of Avikshit. Even he fell a prey to death. The gods with Indra and Varuna and Vrihaspati at their head came to sacrifice, called Viswasrij, performed by that high-souled monarch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सृंजय! अविक्षितन मग मरुत्तनू मृतनादनॆंदु केळिद्देवॆ. आ राज महात्मन यज्ञदल्लि वरुण-बृहस्पतिगळॊंदिगॆ इंद्रनन्नु मुंदिट्टुकॊंडु देवतॆगळु मत्तु प्रजापतियू बंदिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आविक्षितं मरुत्तं च मृतं सृञ्जय शुश्रुम ॥ १८ ॥  
@@ -606,6 +691,11 @@ We hear, O Srinjaya, that there was a king of the name of Marutta who was the so
 Challenging Sakra, the chief of the gods, that king vanquished him in battle. The learned Vrihaspati, from desire of doing good unto Indra, had refused to officiate at Marutta's sacrifice. Thereupon Samvarta, the younger brother of Vrihaspati, acceded to the king's request.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु यज्ञदल्लि देवराज शतुक्रतुविनॊंदिगॆ स्पर्धिसि अवनन्नू सोलिसिद्दनु. आग शक्रप्रिय विद्वान् बृहस्पतियु यज्ञमाडिसुवुदिल्लवॆंदु निराकरिसिदाग बृहस्पतिय तम्म संवर्तनु मरुत्तनिंद यज्ञमाडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः स्पर्धयायजच्छक्रं देवराजं पुरंदरम्।  
@@ -643,6 +733,11 @@ Challenging Sakra, the chief of the gods, that king vanquished him in battle. Th
 During the rule of that king, O best of monarchs, the earth yielded crops without being tilled and was adorned with diverse kinds of ornaments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपतिगळल्लि श्रेष्ठ आ नृपसत्तमनु राज्यवाळुत्तिद्दाग चैत्यगळ मालॆगळिंद कूडिद्द भूमियल्लि कृषियिल्लदे बॆळॆगळु बॆळॆयुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मिन् प्रशासति महीं नृपतौ राजसत्तम।  
@@ -673,6 +768,11 @@ During the rule of that king, O best of monarchs, the earth yielded crops withou
 <details><summary>Ganguli</summary>
 
 In the sacrifice of that king, the Viswedevas sat as courtiers, the Maruts acted as distributors (of food and presents) and the high-souled Sadhyas were also present. In that sacrifice of Marutta, the Maruts drank Soma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आविक्षित मरुत्तन आ सत्रदल्लि विश्वेदेवरु सभासदरागिद्दरु. महात्म मरुद्गणगळु मत्तु साध्यरु यज्ञदल्लि भागवहिसिद्दवरिगॆ उणबडिसुव परिचारकरागिद्दरु49.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -707,6 +807,11 @@ In the sacrifice of that king, the Viswedevas sat as courtiers, the Maruts acted
 The sacrificial presents the king made surpassed (in value) those ever made by the gods, the Gandharvas, and men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मरुत्तन आ यज्ञदल्लि मरुद्गणगळु सोमवन्नु कुडिदवु. मरुत्तनु कॊट्ट दक्षिणॆयु देव-मनुष्य-गंधर्वरु यज्ञगळल्लि कॊडुव दक्षिणॆगळिगिंत हॆच्चागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मरुद्‌गणा मरुत्तस्य यत् सोममपिबंस्ततः।  
@@ -735,6 +840,11 @@ The sacrificial presents the king made surpassed (in value) those ever made by t
 <details><summary>Ganguli</summary>
 
 When even that king, O Srinjaya, who transcended thee in religious merit, knowledge, renunciation, and affluence, and who was purer than thy son, felt a prey to death, do not grieve for thy son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सृंजय! धर्म-ज्ञान-वैराग्य-ऐश्वर्य ई नाल्करल्लि निनगिंतलू अधिकनागिद्द, मत्तु निन्न पुत्रनिगिंतलू हॆच्चु पुण्यशालियागिद्द मरुत्तने मरणहॊंदिदनॆंदरॆ निन्न पुत्रन विषयवागि हेळुवुदेनिदॆ? आदुदरिंद निन्न मगन वियोगक्कागि दुःखिसबेड!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -773,6 +883,11 @@ When even that king, O Srinjaya, who transcended thee in religious merit, knowle
 There was another king of the name of Suhotra the son of Atithi. We hear, O Srinjaya, that even he fell a prey to death. During his rule, Maghavat showered gold for one whole year upon his kingdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सृंजय! अतिथिसत्कारदल्लि निरतनागिद्द सुहोत्रनू मृतनादनॆंदु केळिद्देवॆ. अवन देशदल्लि मगह इंद्रनु ऒंदु वर्षद काल चिन्नद मळॆयन्ने सुरिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुहोत्रं चैवातिथिनं मृतं सृंजय शुश्रुम।  
@@ -804,6 +919,11 @@ There was another king of the name of Suhotra the son of Atithi. We hear, O Srin
 Obtaining that king for her lord, the earth became in reality (and not in name only as before) Vasumati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुहोत्रनन्नु राजनन्नागि पडॆद भूमियु वसुमती ऎंब हॆसरिन सार्थकतॆयन्नु पडॆयितु. आ जनपदेश्वरदल्लि नदिगळु सुवर्णद नीरिनिंद हरियुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यनामा वसुमती यं प्राप्यासीज्जनाधिपम्।  
@@ -827,6 +947,11 @@ Obtaining that king for her lord, the earth became in reality (and not in name o
 <details><summary>Ganguli</summary>
 
 The rivers, during the sway of that king, bore golden tortoises, crabs, alligators, sharks, and porpoises, for the adorable Indra, O king, had showered these upon them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! लोकपूजित मघव इंद्रनु आ नदिगळल्लि चिन्नद आमॆ-एडि-मॊसळॆ-मीनु-कडलहंदिगळन्नु बिट्टिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -860,6 +985,11 @@ The rivers, during the sway of that king, bore golden tortoises, crabs, alligato
 Beholding those golden fishes and sharks and tortoises in hundreds and thousands, Atithi's son became filled with wonder.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नूरारु साविरारु हिरण्मय मीनु-मॊसळॆ-आमॆगळु बिद्दुदन्नु नोडि अतिथिसत्कारगळल्लिये आसक्तनागिद्द सुहोत्रनु विस्मयगॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यान् पातितान्‌ दृष्ट्वा मत्स्यान् मकरकच्छपान्।  
@@ -883,6 +1013,11 @@ Beholding those golden fishes and sharks and tortoises in hundreds and thousands
 <details><summary>Ganguli</summary>
 
 Collecting that vast wealth of gold that covered the earth, Suhotra performed a sacrifice at Kurujangala and gave it away unto the Brahmanas, When that king, O Srinjaya, who transcended thee in the four attributes of religious merit, knowledge, renunciation, and affluence, and who was purer than thy son, felt a prey to death, do not grieve for thy son (that is dead). Thy son never performed a sacrifice and never made gifts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुजांगलद ऎल्लकडॆ व्यापिसिद्द आ हिरण्यवन्नु समाहितनाद सुहोत्रनु यज्ञगळन्नु नडॆसि ब्राह्मणरिगॆ दक्षिणॆयन्नागित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -909,6 +1044,11 @@ Collecting that vast wealth of gold that covered the earth, Suhotra performed a 
 <details><summary>Ganguli</summary>
 
 Knowing this, pacify thy mind and do not give away to grief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सृंजय! धर्म-ज्ञान-वैराग्य-ऐश्वर्यगळल्लि निनगिंतलू अधिकनागिद्द, निन्न मगनिगिंतलू हॆच्चु पुण्यशालियागिद्द सुहोत्रनू मृतनादनॆंदमेलॆ निन्न पुत्रन विषयदल्लि हेळुवुदेनिदॆ? दक्षिणॆगळन्नु नीडदिद्द, यज्ञगळन्नु याजिसदिद्द अवन कुरितु शोकिसबेड. समाधान ताळु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -945,6 +1085,11 @@ Knowing this, pacify thy mind and do not give away to grief.
 We hear also, O Srinjaya, that Vrihadratha the king of the Angas, fell a prey to death. He gave away I hundred thousand steeds.
 
 A hundred thousand maidens also, adorned with golden ornaments, he gave away as presents in a sacrifice he performed. A hundred thousand elephants also of the best breed, he gave away as presents in another sacrifice performed by him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सृंजय! अंगदेशद राज बृहद्रथनू कूड मृतनादनॆंदु केळिद्देवॆ. अवनु माडिद विस्तार यज्ञदल्लि हत्तु लक्ष बिळी कुदुरॆगळन्नु सिंगरिसि, हत्तु लक्ष हेमविभूषित कन्यॆयरॊंदिगॆ दक्षिणॆयन्नागित्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1019,6 +1164,11 @@ A hundred thousand maidens also, adorned with golden ornaments, he gave away as 
 A hundred millions also of bulls, adorned with golden chains, with thousands of kine accompanying them, he gave away as sacrificial presents.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हत्तु लक्ष हेममालॆगळन्नु धरिसिद्द होरिगळन्नु मत्तु गोवुगळन्नू सहस्र अनुचररॊंदिगॆ दक्षिणॆयन्नागित्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतं शतसहस्राणि वृषाणां हेममालिनाम् ॥ ३४ ॥  
@@ -1048,6 +1198,11 @@ A hundred millions also of bulls, adorned with golden chains, with thousands of 
 <details><summary>Ganguli</summary>
 
 While the king of Anga performed his sacrifice by the hill called Vishnupada, Indra became intoxicated with the Soma he drank, and the Brahmanas with the presents they received.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विष्णुपद गिरियल्लि अंगराजनु यज्ञमाडिदाग इंद्रनु सोमदिंद मत्तु ब्राह्मणरु दक्षिणॆगळिंद मत्तरागि होदरु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1081,6 +1236,11 @@ While the king of Anga performed his sacrifice by the hill called Vishnupada, In
 In the sacrifices, O monarch, numbering by hundreds, that this king performed of old, the presents he made far surpassed those ever made by the gods, the Gandharvas, and men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! ई रीति बृहद्रथनु देव-मनुष्य-गंधर्वरु यज्ञगळल्लि नीडुव दक्षिणॆगळिगिंत हॆच्चु दक्षिणॆगळन्नित्तु नूरारु यज्ञगळन्नु माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य यज्ञेषु राजेन्द्र शतसंख्येषु वै पुरा ॥ ३६ ॥  
@@ -1110,6 +1270,11 @@ In the sacrifices, O monarch, numbering by hundreds, that this king performed of
 <details><summary>Ganguli</summary>
 
 No other man was born, or will ever be born, that gave or will give away so much wealth as was given away by the king of the Angas in the seven sacrifices he performed, each of which was characterised by the consecration of the Soma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंगराजनु एळु सोमसंस्थ51गळल्लि ऎष्टु वित्तवन्नु ब्राह्मणरिगॆ दक्षिणॆयन्नागित्तनो अष्टु वित्तवन्नु दानमाडिदवरु हिंदॆयू हुट्टलिल्ल, मुंदॆयू हुट्टुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1143,6 +1308,11 @@ No other man was born, or will ever be born, that gave or will give away so much
 <details><summary>Ganguli</summary>
 
 When, O Srinjaya, this Vrihadratha even, who was thy superior in the four attributes and who was purer than thy son, fell a prey to death, do not grieve for thy son that is dead.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सृंजय! धर्म-ज्ञान-वैराग्य-ऐश्वर्यगळल्लि निनगिंतलू अधिकनागिद्द, निन्न मगनिगिंतलू हॆच्चु पुण्यशालियागिद्द बृहद्रथनू मृतनादनॆंदमेलॆ निन्न पुत्रन विषयदल्लि शोकिसबेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1183,6 +1353,11 @@ We hear also, O Srinjaya, that Sivi, the son of Usinara, fell a prey to death. T
 Usinara's son Sivi gave away, in a sacrifice, all the kine and horses he had, both domestic and wild.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सृंजय! उशीनरन मग शिबियू कूड मृतनादनॆंदु केळिद्देवॆ. अवनु इडी पृथ्वियन्नु चर्मदंतॆ तन्न स्वाधीनदल्लिट्टुकॊंडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिबिमौशीनरं चैव मृतं सृंजय शुश्रुम ॥ ३९ ॥  
@@ -1207,6 +1382,11 @@ Usinara's son Sivi gave away, in a sacrifice, all the kine and horses he had, bo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु महा रथघोषदिंद इडी पृथ्वियल्लिये प्रतिध्वनिगॊळिसुत्ता ऒंदे ऒंदु रथयात्रॆयिंद इडी भूमियन्नु ऒंदु शासनदडिगॆ तंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1233,6 +1413,11 @@ Usinara's son Sivi gave away, in a sacrifice, all the kine and horses he had, bo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+औशीनर शिबियु इंदु ऎष्टु गोवुगळिवॆयो मत्तु अरण्यगळल्लि ऎष्टु पशुगळिवॆयो अष्टे संख्यॆय गोवुगळन्नु यज्ञगळल्लि दानवन्नागित्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1264,6 +1449,11 @@ Usinara's son Sivi gave away, in a sacrifice, all the kine and horses he had, bo
 <details><summary>Ganguli</summary>
 
 The Creator himself thought that no one amongst the kings of the past or the future had or would have the ability to bear the burthen, O Srinjaya, that Usinara's son Sivi, that foremost of kings, that hero who was possessed of prowess equal to that of Indra himself, bore. Do not, therefore, grieve or thy son who never performed any sacrifice nor made any gift.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! ऎल्ल राजरुगळिगॆ तुलनॆ माडिदरॆ, इंद्रविक्रमि राजर्षि औशीनरनंतॆ राज्यभारवन्नागली मत्तु कार्यभारवन्नागली वहिसलु समर्थराजनु बेरॆ यारू इरलिल्ल मत्तु मुंदॆ इरुवुदिल्ल ऎन्नुवुदु प्रजापतिय अभिप्रायवागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1301,6 +1491,11 @@ The Creator himself thought that no one amongst the kings of the past or the fut
 Indeed, O Srinjaya, when Sivi, who was far superior to thee in the four attributes and who was purer than thy son, fell a prey to death, do not grieve for thy son that is dead.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सृंजय! धर्म-ज्ञान-वैराग्य-ऐश्वर्यगळल्लि निनगिंतलू अधिकनागिद्द, निन्न मगनिगिंतलू हॆच्चु पुण्यशालियागिद्द शिबियू मृतनादनॆंदमेलॆ निन्न पुत्रन विषयदल्लि हेळुवुदेनिदॆ? दक्षिणॆगळन्नु नीडदिद्द, यज्ञगळन्नु याजिसदिद्द अवन कुरितु शोकिसबेड. समाधान ताळु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदक्षिणमयज्वानं मा पुत्रमनुतप्यथाः ।  
@@ -1332,6 +1527,11 @@ Indeed, O Srinjaya, when Sivi, who was far superior to thee in the four attribut
 <details><summary>Ganguli</summary>
 
 We hear, O Srinjaya, that the high-souled Bharata also, the son of Dushmanta and Sakuntala, who had a vast and well-filled treasury, fell a prey to death.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सृंजय! दुःषंत-शकुंतलॆयर मग, महेश्वास, महा धनिकनू तेजस्वियू आगिद्द भरतनू मृतनादनॆंदु केळिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1367,6 +1567,13 @@ We hear, O Srinjaya, that the high-souled Bharata also, the son of Dushmanta and
 Devoting three hundred horses unto the gods on the banks of the Yamuna, twenty on the banks of the Saraswati, and fourteen on the banks of Ganga, that king of great energy, in days of old, performed (in this order) a thousand Horse-sacrifices and a hundred Rajasuyas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु देवतॆगळ सलुवागि यमुनानदिय तटदल्लि मुन्नूरु, सरस्वती तीरदल्लि इप्पत्तु मत्तु गंगातीरदल्लि हदिनाल्कु अश्वमेध यज्ञगळन्नु नडॆसिदनु.
+
+हिंदॆ दुःषंतन मग महातेजस्वी भरतनु सहस्र अश्वमेधगळिंदलू मत्तु नूरु राजसूय यज्ञगळिंदलू देवतॆगळन्नु तृप्तिपडिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो बद्‌ध्वा त्रिशतं चाश्वान् देवेभ्यो यमुनामनु।  
@@ -1396,6 +1603,11 @@ Devoting three hundred horses unto the gods on the banks of the Yamuna, twenty o
 <details><summary>Ganguli</summary>
 
 No one amongst the kings of the earth can imitate the great deeds of Bharata, even as no man can, by the might of his arms, soar into the welkin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु तन्नॆरडु बाहुगळ मात्रदिंद आकाशवन्नेरलु हेगॆ साध्यविल्लवो हागॆ विश्वद ऎल्ल राज-पार्थिवरू भरतनंथह महाकार्यगळन्नु माडलारदे होदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1428,6 +1640,11 @@ No one amongst the kings of the earth can imitate the great deeds of Bharata, ev
 <details><summary>Ganguli</summary>
 
 Erecting numerous sacrificial altars, he gave away innumerable horses and untold wealth unto the sage Kanwa.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतनु साविरक्कू अधिक कुदुरॆगळन्नु कट्टि वेदिगळन्नु विस्तरिसि अश्वमेधयागगळन्नु माडिदनु. यज्ञगळल्लि अवनु कण्वनिगॆ सहस्र चिन्नद कमलगळन्नु दानवागि कॊट्टिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1466,6 +1683,11 @@ Erecting numerous sacrificial altars, he gave away innumerable horses and untold
 When even he, O Srinjaya, who was far superior to thee in the four attributes and who was purer than thy son, fell a prey to death, do not grieve for thy son that is dead.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सृंजय! धर्म-ज्ञान-वैराग्य-ऐश्वर्यगळल्लि निनगिंतलू अधिकनागिद्द, निन्न मगनिगिंतलू हॆच्चु पुण्यशालियागिद्द भरतनू मृतनादनॆंदमेलॆ निन्न पुत्रन कुरितु शोकिसबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चेन्ममार सृंजय चतुर्भद्रतरस्त्वया।  
@@ -1495,6 +1717,11 @@ When even he, O Srinjaya, who was far superior to thee in the four attributes an
 <details><summary>Ganguli</summary>
 
 We hear, O Srinjaya, that Rama also, the son of Dasaratha, fell a prey to death. He always cherished his subjects as if they were the sons of his own loins. In his dominions there were no widows and none that was helpless. Indeed, Rama in governing his kingdom always acted like his father Dasaratha. The clouds, yielding showers season ably, caused the crops to grow abundantly. During the period of his rule, food was always abundant in his kingdom. No death occurred by drowning or by fire. As long as Rama governed it, there was no fear in his kingdom of any disease. Every man lived for a thousand years, and every man was blessed with a thousand children. During the period of Rama's sway, all men were whole and all men attained the fruition of their wishes. The very women did not quarrel with one another, what need then be said of the men? During his rule his subjects were always devoted to virtue. Contented, crowned with fruition in respect of all the objects of their desire, fearless, free, and wedded to the vow of truth, were all the people when Rama governed the kingdom. The trees always bore flowers and fruit and were subject to no accidents. Every cow yielded milk filling a drona to the brim.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सृंजय! नित्यवू तन्न औरसपुत्ररंतॆ प्रजॆगळन्नु अनुकंपदिंद काणुत्तिद्द दाशरथि रामनू कूड मृतनादनॆंदु केळिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1528,6 +1755,11 @@ We hear, O Srinjaya, that Rama also, the son of Dasaratha, fell a prey to death.
 Having dwelt, in the observance of severe penances, for four and ten years in the woods, Rama performed ten Horse-sacrifices of great splendour and to them the freest access was given to all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रामनु राज्यवाळुत्तिद्दाग अवन राज्यदल्लि अनाथ विधवॆयर्यारू इरलिल्ल. अवनु सर्वरिगू पितृसमनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विधवा यस्य विषये नानाथाः काश्चनाभवन्।  
@@ -1547,6 +1779,11 @@ Having dwelt, in the observance of severe penances, for four and ten years in th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रामनु राज्यवाळुत्तिद्दाग पर्जन्यनु कालक्कॆ सरियागि मळॆसुरिसुत्तिद्दनु. सस्यगळु रसवत्तागिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1573,6 +1810,11 @@ Having dwelt, in the observance of severe penances, for four and ten years in th
 Possessed of youth, of a dark complexion, with red eyes, he looked like the leader of an elephantine herd.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रामनु राज्यवाळुत्तिद्दाग प्राणिगळु नीरिनल्लि मुळुगि सायुत्तिरलिल्ल. अनर्थकवागि अग्नियु यारन्नू सुडुत्तिरलिल्ल. यारिगू सर्पगळ भयविरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणिनो नाप्सु मज्जन्ति नान्यथा पावकोऽदहत्।  
@@ -1592,6 +1834,11 @@ Possessed of youth, of a dark complexion, with red eyes, he looked like the lead
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रामनु राज्यवाळुत्तिद्दाग स्त्रीयरु साविरवर्ष जीविसुत्तिद्दरु मत्तु साविर मक्कळन्नु पडॆयुत्तिद्दरु. सर्वरू सिद्धार्थरागि अरोगिगळागिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1623,6 +1870,12 @@ Possessed of youth, of a dark complexion, with red eyes, he looked like the lead
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रामनु राज्यवाळुत्तिद्दाग अन्योन्य स्त्रीयरल्लिये यावुदे विवादगळिरुत्तिरलिल्ल. इन्नु अन्योन्य पुरुषरल्लि विवादगळेनु? प्रजॆगळु नित्यवू धर्मनिरतरागिद्दरु.
+5212029052a नित्यपुष्पफलाश्चैव पादपा निरुपद्रवाः।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1669,6 +1922,11 @@ With aims stretching down to his knees and of handsome face, his shoulders were 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रामनु राज्यवाळुत्तिद्दाग मरगळु उपद्रवगळिल्लदे नित्यवू पुष्प-फलगळन्नु नीडुत्तिद्दवु. ऎल्ल हसुगळू पात्रॆगळ तुंब हालन्नु नीडुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यपुष्पफलाश्चैव पादपा निरुपद्रवाः ।  
@@ -1693,6 +1951,11 @@ With aims stretching down to his knees and of handsome face, his shoulders were 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महातपस्वि रामनु हदिनाल्कु वर्ष वनवासवन्नु मुगिसि दशाश्वमेधगळन्नु नॆरवेरिसि निरर्गल भोजनगळन्नित्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1744,6 +2007,11 @@ With aims stretching down to his knees and of handsome face, his shoulders were 
 Ascending upon the throne of Ayodhya, he ruled for ten thousand and ten hundred years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्यामवर्णद युवक, लोहिताक्ष, मदिसिद आनॆय विक्रमवुळ्ळ रामनु हत्तु साविर वर्षगळु राज्यभारवन्नु माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशवर्षसहस्राणि दशवर्षशतानि च ।  
@@ -1773,6 +2041,11 @@ Ascending upon the throne of Ayodhya, he ruled for ten thousand and ten hundred 
 <details><summary>Ganguli</summary>
 
 When, he O Srinjaya, who transcended thee in the four principal attributes and who was purer than thy son, fell a prey to death, do not grieve for thy son that is dead.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सृंजय! धर्म-ज्ञान-वैराग्य-ऐश्वर्यगळल्लि निनगिंतलू अधिकनागिद्द, निन्न मगनिगिंतलू हॆच्चु पुण्यशालियागिद्द रामनू मृतनादनॆंदमेलॆ निन्न पुत्रन कुरितु शोकिसबेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1806,6 +2079,11 @@ When, he O Srinjaya, who transcended thee in the four principal attributes and w
 <details><summary>Ganguli</summary>
 
 We hear, O Srinjaya, that king Bhagiratha also died. In one of the sacrifices of that king, intoxicated with the Soma he had drunk, Indra, the adorable chastiser of Paka and the chief of the gods, vanquished, by putting forth the might of his arms, many thousands of Asuras. King Bhagiratha, in one of the sacrifices he performed, gave away a million of maidens adorned with ornaments of gold. Each of those maidens sat upon a car and unto each car were attached four steeds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सृंजय! राजा भगीरथनू मृतनादनॆंदु केळिद्देवॆ. अवन यज्ञदल्लि भगवान् पाकशासन सुरसत्तम इंद्रनु सोमवन्नु कुडिदु मतोत्कटनागि तन्न बाहुवीर्यदिंद अनेक सहस्र असुररन्नु गॆद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1843,6 +2121,11 @@ We hear, O Srinjaya, that king Bhagiratha also died. In one of the sacrifices of
 With each car were a hundred elephants, all of the foremost breed and decked with chains of gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु यज्ञमाडुत्तिरुवाग हत्तु लक्ष हेमविभूषित कन्यॆयरन्नु दक्षिणॆयागि नीडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः सहस्रं सहस्राणां कन्या हेमविभूषिताः।  
@@ -1862,6 +2145,11 @@ With each car were a hundred elephants, all of the foremost breed and decked wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ कन्यॆयरॆल्लरू प्रत्येक रथगळल्लि कुळितिद्दरु. प्रति रथक्कू नाल्कु कुदुरॆगळन्नु कट्टिद्दरु. प्रतियॊंदु रथद हिंदू पद्मगळिंद अलंकृतगॊंड हेममाली नूरु आनॆगळु होगुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1891,6 +2179,11 @@ With each car were a hundred elephants, all of the foremost breed and decked wit
 <details><summary>Ganguli</summary>
 
 Behind each elephant were a thousand steeds, and behind each steed a thousand kine, and behind each cow a thousand goats and sheep.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदॊंदु आनॆय हिंदॆयू साविर कुदुरॆगळु अनुसरिसि होगुत्तिद्दवु. ऒंदॊंदु कुदुरॆय हिंदॆ सहस्र गोवुगळिद्दवु मत्तु ऒंदॊंदु गोविन हिंदॆयू सहस्र आडुगळिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1924,6 +2217,11 @@ Behind each elephant were a thousand steeds, and behind each steed a thousand ki
 (The river-goddess) Ganga, named (from before) Bhagirathi, sat upon the lap of this king dwelling near (her stream), and from this incident she came to be called Urvasi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ अवनु गंगातीरदल्लि वासिसुत्तिद्दाग गंगॆयु बंदु अवन तॊडॆयमेलॆ कुळितुकॊळ्ळुत्तिद्दळु. अदरिंद अवळिगॆ भागीरथी मत्तु उर्वशी ऎंब हॆसरुगळु बंदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपह्वरे निवसतो यस्याङ्के निषसाद ह।  
@@ -1954,6 +2252,11 @@ Behind each elephant were a thousand steeds, and behind each steed a thousand ki
 The triple-coursed Ganga had agreed to be the daughter of Bhagiratha of Ikshvaku's race, that monarch ever engaged in the performance of sacrifices with presents in profusion unto the Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूरिदक्षिणॆगळन्नु नीडुत्ता यज्ञमाडुत्तिद्द इक्ष्वाकु कुलद भगीरथनन्नु त्रिलोकपथगॆ गंगॆयु तंदॆयन्नागि माडिकॊंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूरिदक्षिणमिक्ष्वाकुं यजमानं भगीरथम् ।  
@@ -1977,6 +2280,11 @@ The triple-coursed Ganga had agreed to be the daughter of Bhagiratha of Ikshvaku
 <details><summary>Ganguli</summary>
 
 When he, O Srinjaya, who transcended thee in respect of the four principal attributes and who was purer than thy son, fell a prey to death, do not grieve for thy son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सृंजय! धर्म-ज्ञान-वैराग्य-ऐश्वर्यगळल्लि निनगिंतलू अधिकनागिद्द, निन्न मगनिगिंतलू हॆच्चु पुण्यशालियागिद्द भगीरथनू मृतनादनॆंदमेलॆ निन्न पुत्रन कुरितु शोकिसबेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2010,6 +2318,11 @@ When he, O Srinjaya, who transcended thee in respect of the four principal attri
 We hear, O Srinjaya, that the high-souled Dilipa also fell a prey to death. The Brahmanas love to recite his innumerable deeds. In one of his great sacrifices that king, with heart fully assenting, gave away the entire earth, abounding with wealth, unto the Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सृंजय! यार महत्कार्यगळन्नु ब्राह्मणरु ईगलू हेळिकॊळ्ळुत्तारो आ दिलीपनू कूड मृतनादनॆंदु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिलीपं च महात्मानं मृतं सृंजय शुश्रुम।  
@@ -2041,6 +2354,11 @@ We hear, O Srinjaya, that the high-souled Dilipa also fell a prey to death. The 
 In each sacrifice performed by him, the chief priest received as sacrificial fee a thousand elephants made of gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वसुधाधिपनु महायज्ञदल्लि बंदु सेरिद्द ब्राह्मणरिगॆ वसुसंपन्नवाद ई वसुधॆयन्नु दानवन्नागित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य इमां वसुसम्पूर्णां वसुधां वसुधाधिपः।  
@@ -2064,6 +2382,11 @@ In each sacrifice performed by him, the chief priest received as sacrificial fee
 <details><summary>Ganguli</summary>
 
 In one of his sacrifices, the stake (set up for slaughtering the victims) was made of gold and looked exceedingly beautiful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु यजमाननागिद्द यज्ञ-यज्ञगळल्लियू पुरोहितनु सहस्र सुवर्णद आनॆगळन्नु दक्षिणारूपवागि कॊंडॊय्युत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2091,6 +2414,11 @@ In one of his sacrifices, the stake (set up for slaughtering the victims) was ma
 Discharging the duties assigned to them, the gods having Sakra for their chief, used to seek the protection of that king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन यज्ञदल्लि श्रीमंतवाद सुवर्णमय महान् यूपवन्नु स्थापिसलागित्तु. अल्लि कर्मगळन्नु माडुत्ता इंद्रने मॊदलाद देवतॆगळु आ यूपवन्नु आश्रयिसि कुळितुकॊळ्ळुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य यज्ञे महानासीद् यूपः श्रीमान् हिरण्मयः।  
@@ -2116,6 +2444,13 @@ Discharging the duties assigned to them, the gods having Sakra for their chief, 
 <details><summary>Ganguli</summary>
 
 Upon that golden stake possessed of great effulgence and decked with a ring, six thousand Gods and Gandharvas danced in joy, and Viswavasu himself, in their midst played on his Vina the seven notes according to the rules that regulate their combinations. Such was the character of Viswavasu's music that every creature (whatever he might be) thought that the great Gandharva was playing to him alone.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ हिरण्मय यूपस्थंभद सुवर्णद बळॆय सुत्तलू अरवत्तु साविर देव-गंधर्वरु एळु रीतिय नर्तनगळन्नु माडुत्तिद्दरु.
+
+अदर मध्यॆ स्वयं विश्वावसुवु वीणॆयन्नु नुडिसुत्तिरलु ऎल्ल जीविगळू अवनु तनगागिये नुडिसुत्तिद्दानॆ ऎंदु भाविसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2156,6 +2491,13 @@ No other monarch could imitate this achievement of king Dilipa.
 The elephants of that king, intoxicated and adorned with housings of gold, used to lie down on the roads. Those men proceeded to heaven that succeeded in obtaining a sight even of the high-souled king Dilipa who was ever truthful in speech and whose bow could bear a hundred foes equal in energy to a hundred Anantas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज दिलीपनंतह कर्मगळन्नु माडलु इतर राजरु समर्थरिरलिल्ल. सुवर्णाभरणगळन्नु धरिसिद्द स्त्रीयरु मत्तरागि रस्तॆय मेलॆये मलगुत्तिद्दरु.
+
+सत्यवादियू उग्रधन्वियू आगिद्द राजा महात्मा दिलीपनन्नु संदर्शिसिदवरॆल्लरू स्वर्गक्कॆ होदरु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् राज्ञो दिलीपस्य राजानो नानुचक्रिरे।  
@@ -2188,6 +2530,11 @@ The elephants of that king, intoxicated and adorned with housings of gold, used 
 These three sounds never ceased in Dilipa's abode, viz., the voice of Vedic recitations, the twang of bows, and cries of Let it be given.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिलीपन अरमनॆयल्लि स्वाध्यायघोष, मौर्विय टेंकार शब्ध मत्तु “दानमाडिरि!” ऎन्नुव ई मूरु शब्धगळु निल्लले इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयः शब्दा न जीर्यन्ते दिलीपस्य निवेशने।  
@@ -2211,6 +2558,11 @@ These three sounds never ceased in Dilipa's abode, viz., the voice of Vedic reci
 <details><summary>Ganguli</summary>
 
 When he, O Srinjaya, who transcended thee in the four principal attributes and who was purer than thy son, fell a prey to death, do not grieve for thy son that is dead.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सृंजय! धर्म-ज्ञान-वैराग्य-ऐश्वर्यगळल्लि निनगिंतलू अधिकनागिद्द, निन्न मगनिगिंतलू हॆच्चु पुण्यशालियागिद्द दिलीपनू मृतनादनॆंदमेलॆ निन्न पुत्रन कुरितु शोकिसबेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2244,6 +2596,11 @@ When he, O Srinjaya, who transcended thee in the four principal attributes and w
 Yuvanaswa's son Mandhatri also, O Sanjaya, we have heard, fell a prey to death. The deities named Maruts extracted that child from his sire's stomach through one of its sides. Sprung from a quantity of clarified butter that had been sanctified by mantras (and that had by mistake been quaffed by his sire instead of his sire's spouse) Mandhatri was born in the stomach of the high-souled Yuvanaswa. Possessed of great prosperity, king Mandhatri conquered the three worlds. Beholding that child of celestial beauty lying on the lap of his sire, the God asked one another, 'From whom shall this child obtain suck?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सृंजय! यारन्नु मरुत्त देवतॆगळु अवन तंदॆ युवनाश्वन बॆन्निनिंद हॊरतॆगॆदरो आ मांधातनू मृतनादनॆंदु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मान्धातारं यौवनाश्वं मृतं सृंजय शुश्रुम।  
@@ -2273,6 +2630,11 @@ Yuvanaswa's son Mandhatri also, O Sanjaya, we have heard, fell a prey to death. 
 <details><summary>Ganguli</summary>
 
 Then Indra approached him, saying, 'He shall obtain stick even from me!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+त्रिलोक विजयियागिद्द आ श्रीमान् नृप महात्मनु मॊसरु बॆरॆसिद हालन्नु कुडिद युवनाश्वन जठरदल्लि बॆळॆदवनागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2306,6 +2668,11 @@ Then Indra approached him, saying, 'He shall obtain stick even from me!'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆय तॊडॆयमेलॆ मलगिद्द आ देवरूपिणी शिशुवन्नु कंडु देवतॆगळु परस्पररल्लि “इवनु यार हालन्नु कुडियुत्तानॆ?” ऎंदु चर्चिसिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं दृष्ट्वा पितुरुत्सङ्गे शयानं देवरूपिणम्।  
@@ -2329,6 +2696,11 @@ Then Indra approached him, saying, 'He shall obtain stick even from me!'
 <details><summary>Ganguli</summary>
 
 From this circumstance, the chief of the deities came to call the child by the name of Mandhatri.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नानु इवनिगॆ हालुण्णिसुत्तेनॆ!” ऎंदु इंद्रने मुंदॆबंदनु. शतक्रतुवे अवनिगॆ “मांधात” ऎंब हॆसरन्निट्टिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2362,6 +2734,11 @@ From this circumstance, the chief of the deities came to call the child by the n
 From the nourishment of that high-souled child of Yuvanaswa, the finger of Indra, placed in his mouth, began to yield a jet of milk.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महात्म यौवनाश्व मांधातन पुष्टिगागि अवन बायियल्लिट्ट इंद्रन बॆरळे हालिन धारॆयन्नु सुरिसित्तु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु पयसो धारां पुष्टिहेतोर्महात्मनः।  
@@ -2385,6 +2762,11 @@ From the nourishment of that high-souled child of Yuvanaswa, the finger of Indra
 <details><summary>Ganguli</summary>
 
 Sucking Indra's finger, he grew up into a stout youth in a hundred days, In twelve days he looked like one of twelve years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! इंद्रन बॆरळिनिंद हालन्नु कुडिद अवनु हन्नॆरडु दिनगळल्लिये हन्नॆरडु वर्षदष्टु दॊड्डदागि बॆळॆदिद्दनु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2417,6 +2799,11 @@ Sucking Indra's finger, he grew up into a stout youth in a hundred days, In twel
 The whole earth in one day came under the sway of that high-souled and virtuous and brave king who resembled Indra himself for prowess in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि इंद्रसमनागिद्द आ धर्मात्म महात्मनु इडी भूमियन्ने ऒंदु आडळितद अधीनवन्नागिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमिमं पृथिवी सर्वा एकाह्ना समपद्यत।  
@@ -2442,6 +2829,11 @@ The whole earth in one day came under the sway of that high-souled and virtuous 
 He vanquished king Angada, Marutta, Asita, Gaya, and Vrihadratha the king of the Angas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मांधातनु समरदल्लि आंगारनन्नू, मरुत्तनन्नू, असितनन्नू, गयनन्नू, अंगराज बृहद्रथनन्नू जयिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्चाङ्गारं तु नृपतिं मरुत्तमसितं गयम्।  
@@ -2465,6 +2857,11 @@ He vanquished king Angada, Marutta, Asita, Gaya, and Vrihadratha the king of the
 <details><summary>Ganguli</summary>
 
 When Yuvanaswa's son fought in battle with Angada, the Gods thought that the firmament was breaking with the twang of his how.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यौवनाश्वनु आंगारनन्नु समरदल्लि ऎदुरिसि युद्धमाडुत्तिद्दागि अवन धनुस्सिन टेंकारवन्नु केळि देवतॆगळु अवनु आकाशवन्ने सीळिबिडुत्तिद्दानो ऎंदु अंदुकॊंडिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2497,6 +2894,11 @@ When Yuvanaswa's son fought in battle with Angada, the Gods thought that the fir
 The whole earth from where the Sun rises to where he sets is said to be the field of Mandhatri.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूर्यनु उदयिसुव स्थळदिंद हिडिदु अवनु अस्तमिसुव स्थळद वरॆगिन ऎल्लवू यौवनाश्व मांधातन क्षेत्रवॆंदु परिगणिसल्पट्टित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र सूर्य उदेति स्म यत्र च प्रतितिष्ठति।  
@@ -2522,6 +2924,11 @@ The whole earth from where the Sun rises to where he sets is said to be the fiel
 <details><summary>Ganguli</summary>
 
 Having performed Horse-sacrifices and a hundred Rajasuyas, he gave unto the Brahmanas many Rohita fishes. Those fishes were each ten Yojanas in length and one in breadth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महीपतियु नूरु अश्वमेधगळन्नू नूरु राजसूयगळन्नू माडि ब्राह्मणरिगॆ हत्तु योजनगळष्टु दप्पवायियू ऒंदु योजनदष्टु ऎत्तरवागियू इरुव सुवर्णमय रोहित मत्स्यगळन्नु दानवन्नागित्तिद्दनु. उळिदुदन्नु इतर द्विजातियवरु हंचिकॊंडिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2550,6 +2957,11 @@ Having performed Horse-sacrifices and a hundred Rajasuyas, he gave unto the Brah
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सृंजय! धर्म-ज्ञान-वैराग्य-ऐश्वर्यगळल्लि निनगिंतलू अधिकनागिद्द, निन्न मगनिगिंतलू हॆच्चु पुण्यशालियागिद्द मंधातनू मृतनादनॆंदमेलॆ निन्न पुत्रन कुरितु शोकिसबेड.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2584,6 +2996,13 @@ Having performed Horse-sacrifices and a hundred Rajasuyas, he gave unto the Brah
 Those that remained after gratifying the Brahmanas were divided amongst themselves by the other classes. When he, O Srinjaya, who transcended thee in respect of the four principal attributes and who was purer than thy son, fell a prey to death, do not grieve for thy son that is dead. We hear, O Sanjaya, that Yayati, the son of Nahusha, also fell a prey to death. Having subjugated the whole world with its seas, he journeyed through it, decking it with successive sacrificial altars the intervals between which were measured by throws of a heavy piece of wood.
 
 Indeed, he reached the very shores of the sea as he proceeded performing great sacrifices (on those altars along his way).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सृंजय! सागरपर्यंतवाद ई इडी पृथ्वियन्नु गॆद्द नहुषन मग ययातियू मृतनादनॆंदु केळिद्देवॆ!
+
+शम्यापात55दिंद भूमियन्नु गुरुतिसुत्ता अवनु अल्लल्लिये यज्ञ वेदिगळन्नु प्रतिष्ठापिसि पुण्य क्रतुगळन्नु याजिसुत्ता इडी भूमियन्नु सुत्तिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2628,6 +3047,11 @@ Indeed, he reached the very shores of the sea as he proceeded performing great s
 Having performed a thousand sacrifices and a hundred Vajapeyas, he gratified the foremost of Brahmanas with three mountains of gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु मूरु कांचन पर्वतगळष्टु दानवन्नित्तु सहस्र इष्टि-क्रतुगळिंदलू नूरु अश्वमेधगळिंदलू देवेंद्रनन्नु तृप्तिगॊळिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इष्ट्वा क्रतुसहस्रेण वाजपेयशतेन च।  
@@ -2659,6 +3083,11 @@ Having performed a thousand sacrifices and a hundred Vajapeyas, he gratified the
 Having slain many Daityas and Danavas duly arrayed in battle, Nahusha's son, Yayati, divided the whole earth (among his children).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नहुषन मग ययातियु देवासुर युद्धदल्लि व्यूहदल्लिद्द दैत्य-दानवरन्नु संहरिसि इडी भूमियन्ने तन्न मक्कळल्लि विभजिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यूढेनासुरयुद्धेन हत्वा दैतेयदानवान् ।  
@@ -2687,6 +3116,11 @@ Having slain many Daityas and Danavas duly arrayed in battle, Nahusha's son, Yay
 <details><summary>Ganguli</summary>
 
 At last discarding his other sons headed by Yadu and Drahyu, he installed (his youngest son) Puru on his throne and then entered the woods accompanied by his wife, When he, O Srinjaya, who far surpassed thee in the four principal attributes and who was purer than thy son, fell a prey to death, do not grieve for thy son that is dead.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यदु-द्रुह्य मॊदलाद मक्कळन्नु अल्लल्लि संस्थापिसि, पूरुविगॆ राज्याभिषेकवन्नु माडि, पत्नियॊंदिगॆ वनवासगैदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2720,6 +3154,11 @@ At last discarding his other sons headed by Yadu and Drahyu, he installed (his y
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सृंजय! धर्म-ज्ञान-वैराग्य-ऐश्वर्यगळल्लि निनगिंतलू अधिकनागिद्द, निन्न मगनिगिंतलू हॆच्चु पुण्यशालियागिद्द ययातियू मृतनादनॆंदमेलॆ निन्न पुत्रन कुरितु शोकिसबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चेन्ममार सृंजय चतुर्भद्रतरस्त्वया।  
@@ -2751,6 +3190,11 @@ At last discarding his other sons headed by Yadu and Drahyu, he installed (his y
 We hear, O Srinjaya, that Amvarisha also, the son of Nabhaga, fell a prey to death. That protector (of the world) and foremost of kings was regarded by his subjects as the embodiment of virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपसत्तम! सृंजय! प्रजॆगळु यारन्नु पुण्य रक्षकनॆंदु तिळिदुकॊंडिद्दरो आ नभागन मग अंबरीषनू मृतनादनॆंदु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अम्बरीषं च नाभागं मृतं सृंजय शुश्रुम।  
@@ -2780,6 +3224,11 @@ We hear, O Srinjaya, that Amvarisha also, the son of Nabhaga, fell a prey to dea
 <details><summary>Ganguli</summary>
 
 That monarch, in one of his sacrifices, assigned to the Brahmanas, for waiting upon them, a million of kings who had themselves performed thousands of sacrifices each.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु यज्ञ माडुत्तिरुवाग ऒंदु लक्ष हत्तु साविर राजरन्नु ब्राह्मणर सेवॆगागि नियमिसिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2814,6 +3263,11 @@ Men of piety praised Amvarisha, the son of Nabhaga, saying that such feats had n
 Those hundreds upon hundreds and thousands upon thousands of kings (that had at the command of Amvarisha waited at his sacrifices upon the Brahmanas that came there) became (through Amvarisha's merits) crowned with the fruits of the Horse-sacrifice, and followed their lord by the Southern-path (to regions or brightness and bliss).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ई हिंदॆ इदन्नु यारू माडिरलिल्ल मत्तु मुंदॆ कूड माडुववरिल्ल!” ऎंदु जनरु नाभाग अंबरीषन दक्षिणॆगळन्नु प्रशंसिसिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतत् पूर्वे जनाश्चक्रुर्न करिष्यन्ति चापरे।  
@@ -2838,6 +3292,11 @@ Those hundreds upon hundreds and thousands upon thousands of kings (that had at 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन यज्ञदल्लि पाल्गॊंडिद्द ऒंदु लक्ष हत्तु साविर राजरॆल्लरू कूड दक्षिणायन मार्गवागि पुण्यलोकगळन्नु सेरिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2867,6 +3326,11 @@ Those hundreds upon hundreds and thousands upon thousands of kings (that had at 
 <details><summary>Ganguli</summary>
 
 When he, O Srinjaya, who far surpassed thee in the four principal attributes and who was purer than thy son, fell a prey to death, do not grieve for thy child that is dead.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सृंजय! धर्म-ज्ञान-वैराग्य-ऐश्वर्यगळल्लि निनगिंतलू अधिकनागिद्द, निन्न मगनिगिंतलू हॆच्चु पुण्यशालियागिद्द अंबरीषनू मृतनादनॆंदमेलॆ निन्न पुत्रन कुरितु शोकिसबेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2901,6 +3365,11 @@ When he, O Srinjaya, who far surpassed thee in the four principal attributes and
 We hear, O Srinjaya, that Sasavindu also, the son of Chitrasena, felt a prey to death. That high-souled king had a hundred thousand wives, and million of sorts. All of them used to wear golden armour and all of them were excellent bowmen. Each of those princes married a hundred princesses, and each princess brought a hundred elephants. With each of those elephants were a hundred cars. With each car were a hundred steeds, all of good breed and all decked with trappings of gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सृंजय! चित्ररथन मग शशबिंदुवू मृत्युवशनादनॆंदु केळिद्देवॆ. आ माहात्मनिगॆ ऒंदु लक्ष पत्नियरिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शशबिन्दुं चैत्ररथं मृतं शुश्रुम सृंजय।  
@@ -2928,6 +3397,11 @@ We hear, O Srinjaya, that Sasavindu also, the son of Chitrasena, felt a prey to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शशबिंदुविगॆ हत्तु लक्ष मक्कळिद्दरु. अवरॆल्लरू हिरण्य कवचगळन्नु धरिसिद्दरु. ऎल्लरू उत्तम धन्विगळागिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2968,6 +3442,11 @@ We hear, O Srinjaya, that Sasavindu also, the son of Chitrasena, felt a prey to 
 With each steed were a hundred kine, and with each cow were a hundred sheep and goats.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒब्बॊब्ब राजपुत्रनन्नू नूरु नूरु कन्यॆयरु अनुसरिसि होगुत्तिद्दरु. प्रतियॊब्ब कन्यॆय हिंदॆयू नूरु नूरु आनॆगळु, प्रतियॊंदु आनॆयन्नू नूरु नूरु रथगळू, प्रतियॊंदु रथवन्नू नूरु नूरु सुवर्णमालॆगळिंद अलंकृत नूरु नूरु उत्तम जातिय कुदुरॆगळू, प्रतियॊंदु कुदुरॆयन्नू नूरु नूरु गोवुगळु, मत्तु प्रतियॊंदु गोवन्नू नूरु नूरु आडु-कुरिगळु हिंबालिसि होगुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथे रथे शतं चाश्वा देशजा हेममालिनः।  
@@ -2993,6 +3472,11 @@ With each steed were a hundred kine, and with each cow were a hundred sheep and 
 This countless wealth, O monarch, Sasavindu gave away, in a Horse-sacrifice, unto the Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज शशबिंदुवु महा मख अश्वमेधदल्लि ब्राह्मणरिगॆ इष्टॊंदु अपार धनवन्नु दानवन्नागित्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् धनमपर्यन्तमश्वमेधे महामखे ।  
@@ -3016,6 +3500,11 @@ This countless wealth, O monarch, Sasavindu gave away, in a Horse-sacrifice, unt
 <details><summary>Ganguli</summary>
 
 When he, O Srinjaya, who far surpassed thee in the four principal attributes and who was purer than thy son, fell a prey to death, do not grieve for thy child that is dead.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सृंजय! धर्म-ज्ञान-वैराग्य-ऐश्वर्यगळल्लि निनगिंतलू अधिकनागिद्द, निन्न मगनिगिंतलू हॆच्चु पुण्यशालियागिद्द शशबिंदुवू मृतनादनॆंदमेलॆ निन्न पुत्रन कुरितु शोकिसबेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3051,6 +3540,11 @@ We hear, O Srinjaya, that Gaya also, the son of Amurtarayas, fell a prey to deat
 For a hundred years, that king subsisted upon the remains of sacrificial food. (Pleased with such devotion) Agni desired to give him boons. The boons solicited by Gaya were, 'Let my wealth be inexhaustible even if I give ceaselessly. Let my regard for virtue exist for ever. Let my heart ever take pleasure in Truth, through thy grace, O cater of sacrificial libations.' It hath been heard by us that king Gaya obtained all those wishes from Agni.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सृंजय! अमूर्तरयसन मग गयनू मृतनादनॆंदु केळिद्देवॆ. आ राजनु नूरु वर्षगळ काल यज्ञमाडि यज्ञावशेषवन्ने भुंजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गयं चामूर्तरयसं मृतं शुश्रुम सृंजय।  
@@ -3081,6 +3575,11 @@ For a hundred years, that king subsisted upon the remains of sacrificial food. (
 <details><summary>Ganguli</summary>
 
 On days of the new moon, on those of the full moon, and on every fourth month, for a thousand years, Gaya repeatedly performed the Horse-sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदरिंद तृप्तनाद अग्नियु अवनिगॆ वरगळन्नु नीडिदाग गयनु ई वरगळन्नु केळिद्दनु: “हुताशन! दान कॊडुत्तिद्दंतॆल्ला अक्षयवाद धनवु हागू धर्मदल्लि श्रद्धॆयु वृद्धियागुत्तिरलि. नन्न मनस्सु सत्यदल्लिये अनुरक्तवागिरुवंतॆ अनुग्रहिसु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3116,6 +3615,11 @@ On days of the new moon, on those of the full moon, and on every fourth month, f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पावकनिंद अवनु तन्न ऎल्ल कामनॆगळन्नू पडॆदुकॊंडनॆंदु केळिद्देवॆ. महातेजस्वियाद अवनु ऒंदु साविर वर्षगळ पर्यंत पुनः पुनः दर्श, पौर्णमास मत्तु चातुर्मास यज्ञगळन्नु याजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लेभे च कामांस्तान् सर्वान् पावकादिति नः श्रुतम् ॥ ११३ ॥  
@@ -3150,6 +3654,11 @@ On days of the new moon, on those of the full moon, and on every fourth month, f
 Rising (at the completion of every sacrifice) he gave away a hundred thousand kine and hundreds of mules (unto the Brahmanas) during this period.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु सहस्र वर्षगळ वरॆगॆ प्रतिदिनवू मुंजानॆ एळुत्तले ऒंदु लक्ष हसुगळन्नू मत्तु हत्तु साविर कुदुरॆगळन्नू दानवन्नागि कॊडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतं गवां सहस्राणि शतमश्वतराणि च।  
@@ -3175,6 +3684,11 @@ Rising (at the completion of every sacrifice) he gave away a hundred thousand ki
 That bull among men gratified the gods with Soma, the Brahmanas with wealth, the Pitris with Swadha, and the women with the accomplishment of all their wishes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पुरुषर्षभनु सोमद मूलक देवतॆगळन्नू, वित्तदिंद द्विजातियवरन्नू, श्राद्ध-तर्पणादिगळिंद पितृगळन्नू मत्तु तन्न स्त्रीयरन्नु कामगळिंदलू तृप्तिगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तर्पयामास सोमेन देवान् वित्तैर्द्विजानपि।  
@@ -3194,6 +3708,11 @@ That bull among men gratified the gods with Soma, the Brahmanas with wealth, the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हत्तु व्याम अगलवागियू इप्पत्तु व्याम उद्दवागियू इरुव सुवर्णभुमियन्नु कल्पिसि अश्वमेधद महामखदल्लि दक्षिणॆयन्नागि अवनु कॊट्टिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3225,6 +3744,11 @@ That bull among men gratified the gods with Soma, the Brahmanas with wealth, the
 In his great Horse-sacrifice, king Gaya caused a golden ground to be made, measuring a hundred cubits in length and fifty in breadth, and gave it away as the sacrificial fee. That foremost of men, viz., Gaya, the son of Amurtarayas, gave away as many kine as there are sand grains, O king, in the river Ganga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! गंगातीरदल्लि ऎष्टु मरळु कणगळिवॆयो अष्टे संख्यॆय गोवुगळन्नु अमूर्तरयसन मग पुरुषर्षभ गयनु दानवन्नागित्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावत्यः सिकता राजन् गङ्गायां पुरुषर्षभ।  
@@ -3248,6 +3772,11 @@ In his great Horse-sacrifice, king Gaya caused a golden ground to be made, measu
 <details><summary>Ganguli</summary>
 
 When he, O Srinjaya, who far surpassed thee in the four principal attributes and who was purer than thy son, fell a prey to death, do not grieve for thy son that is dead.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सृंजय! धर्म-ज्ञान-वैराग्य-ऐश्वर्यगळल्लि निनगिंतलू अधिकनागिद्द, निन्न मगनिगिंतलू हॆच्चु पुण्यशालियागिद्द गयनू मृतनादनॆंदमेलॆ निन्न पुत्रन कुरितु शोकिसबेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3285,6 +3814,11 @@ We hear, O Srinjaya, that Sankriti's son Rantideva also fell a prey to death.
 Having undergone the austerest of penances and adored him with great reverence, he obtained these boons from Sakra, having solicited them, saying 'Let us have abundant food and numerous guests. Let not my faith sustain any diminution, and let us not have to ask anything of any person.' The animals, both domestic and wild, slaughtered in his sacrifice, used to come to him, viz., the high-souled Rantideva of rigid vows and great fame, of their own accord. The secretions that flowed from the skins of the animals (slaughtered in his sacrifices), produced a mighty and celebrated river which to this day is known by the name of Charmanwati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुकृतिय मग महायशस्वि रंतिदेवनू मृतनादनॆंदु केळिद्देवॆ. अवनु शक्रनन्नु चॆन्नागि आराधिसि ई वरवन्नु पडॆदुकॊंडिद्दनु: “नम्मल्लिगॆ बरुव अतिथिगळिगॆ साकागुवष्टु नम्मल्लि अन्नवु वृद्धियागिरलि. नम्मिंद यावागलू धर्मश्रद्धॆयु दूरवागदिरलि. यारिंदलू याचिसदिरुवंतागलि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रन्तिदेवं च सांकृत्यं मृतं सृंजय शुश्रुम।  
@@ -3320,6 +3854,11 @@ Having undergone the austerest of penances and adored him with great reverence, 
 King Rantideva used to make gifts unto the Brahmanas in an extensive enclosure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संशितव्रतनागिद्द यशस्वी महात्म रंतिदेवन बळि ग्राम्य मत्तु अरण्य पशुगळु स्वयं तावागिये बरुत्तिद्दवु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपातिष्ठन्त पशवः स्वयं तं संशितव्रतम्।  
@@ -3344,6 +3883,11 @@ King Rantideva used to make gifts unto the Brahmanas in an extensive enclosure.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई प्राणिगळ मैतॊळॆद नीरिनिंदले हुट्टिद्दरिंद आ नदियु चर्मण्वती56 ऎंब हॆसरिनिंद प्रख्यातवायितु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3374,6 +3918,11 @@ King Rantideva used to make gifts unto the Brahmanas in an extensive enclosure.
 <details><summary>Ganguli</summary>
 
 When the king said, 'Unto thee I give a hundred nishkas! Unto thee I give a hundred,' the Brahmanas (without accepting what was offered) made a noise (expressive of refusal). When, however, the king would say, 'I give a thousand nishkas,' the gifts were all accepted.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ नृपनु यज्ञद सदस्सिनल्लि ब्राह्मणरिगॆ सुवर्णनाण्यगळन्नु यथेच्छवागि कॊट्टनु. अल्लि द्विजरु “ई निष्कगळु निनगॆ! निनगॆ!” ऎंदु कूगुत्तिरलु रंतिदेवनु आ ब्राह्मणरिगॆ “नीवे ई सहस्र निष्कगळन्नु स्वीकरिसि!” ऎंदु नीडुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3412,6 +3961,11 @@ When the king said, 'Unto thee I give a hundred nishkas! Unto thee I give a hund
 <details><summary>Ganguli</summary>
 
 All the vessels and plates, in Rantideva's palace, for holding food and other articles, all the jugs and pots, the pans and plates and cups, were of gold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धीमंत रंतिदेवन यज्ञदल्लि अन्वाहार्याग्नियल्लि होममाडलु बेकाद द्रव्य-उपकरणगळु – कॊडगळु, पात्रॆगळु, कडायिगळु, स्थालिगळु, मडकॆगळु ऎल्लवू चिन्नद्दे आगिद्दवु. सुवर्णमयवागिरद याव वस्तुवू अल्लिरुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3455,6 +4009,11 @@ All the vessels and plates, in Rantideva's palace, for holding food and other ar
 On those nights during which the guests used to live in Rantideva's abode, twenty thousand and one hundred kine had to be slaughtered. Yet even on such occasions, the cooks, decked in ear-rings, used to proclaim (amongst those that sat down to supper): 'There is abundant soup, take as much as ye wish;
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संकृतिय मग रंतिदेवन मनॆयल्लि रात्रि उळिद अतिथिगळु इप्पत्तु साविरद नूरु गोवुगळन्नु पडॆयुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सांकृते रन्तिदेवस्य यां रात्रिमवसन् गृहे।  
@@ -3478,6 +4037,11 @@ On those nights during which the guests used to live in Rantideva's abode, twent
 <details><summary>Ganguli</summary>
 
 but of flesh we have not as much today as on former occasions.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मणिकुंडलगळन्नु धरिसिद्द अवन अडुगॆयवरु “इंदिन भोजनवु हिंदिनंतिल्ल. आदुदरिंद चॆन्नागि भोजन माडि!” ऎंदु कूगि हेळुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3516,6 +4080,11 @@ but of flesh we have not as much today as on former occasions.'
 When he, O Srinjaya, who far surpassed thee in the four principal attributes and who was purer than thy son, fell a prey to death, do not grieve for thy son that is dead.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सृंजय! धर्म-ज्ञान-वैराग्य-ऐश्वर्यगळल्लि निनगिंतलू अधिकनागिद्द, निन्न मगनिगिंतलू हॆच्चु पुण्यशालियागिद्द रंतिदेवनू मृतनादनॆंदमेलॆ निन्न पुत्रन कुरितु शोकिसबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चेन्ममार सृंजय चतुर्भद्रतरस्त्वया।  
@@ -3545,6 +4114,11 @@ When he, O Srinjaya, who far surpassed thee in the four principal attributes and
 <details><summary>Ganguli</summary>
 
 We hear, O Srinjaya, that the high-souled Sagara also fell a prey to death. He was of Ikshvaku's race, a tiger among men, and of superhuman prowess. Sixty thousand sons used to walk behind him, like myriads upon myriads of stars waiting upon the Moon in the cloudless firmament of autumn. His sway extended over the whole of this earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सृंजय! इक्ष्वाकुवंशज, पुरुषव्याघ्र, अतिमानुषविक्रमि महात्म सगरनू कूड मृतनादनॆंदु केळिद्देवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3578,6 +4152,11 @@ We hear, O Srinjaya, that the high-souled Sagara also fell a prey to death. He w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मळॆगालद नंतर आकाशदल्लि नक्षत्रराज चंद्रनन्नु नक्षत्रगणगळु हेगो हागॆ सगरनन्नु अवन अरवत्तु साविर मक्कळु हिंबालिसि होगुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्टिः पुत्रसहस्राणि यं यान्तमनुजग्मिरे।  
@@ -3601,6 +4180,11 @@ We hear, O Srinjaya, that the high-souled Sagara also fell a prey to death. He w
 <details><summary>Ganguli</summary>
 
 He gratified the gods by performing a thousand Horse-sacrifices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन बाहुबलदिंद हिंदॆ इडी भूमियु ऒंदे छत्रदडियल्लि इत्तु. अवनु सहस्र अश्वमेधयज्ञगळिंद देवतॆगळन्नु तृप्तिपडिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3628,6 +4212,11 @@ He gratified the gods by performing a thousand Horse-sacrifices.
 <details><summary>Ganguli</summary>
 
 He gave away unto deserving Brahmanas palatial mansions with columns of gold and (other parts) made entirely of that precious metal, containing costly beds and bevies of beautiful ladies with eyes resembling petals of the lotus, and diverse other kinds of valuable objects. At his command, the Brahmanas divided those gifts among themselves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कांचनद कंबगळिद्द सर्ववू कांचनमयवागिद्द, पद्मदलायताक्षी स्त्रीयरिंद संपन्नवागिद्द, शयनगळिंद कूडिद्द प्रासादवन्नू विध-विधद कामोपभोग सामाग्रिगळन्नू योग्य द्विजातियवरिगॆ अवनु दानमाडिदनु. अवन आदेशदंतॆ द्विजातियवरु आ वित्तवन्नु तम्मल्लिये हंचिकॊंडिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3662,6 +4251,11 @@ He gave away unto deserving Brahmanas palatial mansions with columns of gold and
 Through anger that king caused the earth to be excavated whereupon she came to have the ocean on her bosom, and for this, the ocean has come to be called Sagara after his name.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ कुपितनाद अवनु ईग सागरवॆंदु हेळिसिकॊळ्ळुव भूभागवन्नु अगॆयिसिद्दनु. अवन हॆसरिनिंदले समुद्रवु सागरवॆंदु करॆयल्पट्टितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 खानयामास यः कोपात् पृथिवीं सागराङ्किताम्।  
@@ -3685,6 +4279,11 @@ Through anger that king caused the earth to be excavated whereupon she came to h
 <details><summary>Ganguli</summary>
 
 When he, O Srinjaya, who far surpassed thee in the four principal attributes and who was purer than thy son, fell a prey to death, do not grieve for thy son that is dead.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सृंजय! धर्म-ज्ञान-वैराग्य-ऐश्वर्यगळल्लि निनगिंतलू अधिकनागिद्द, निन्न मगनिगिंतलू हॆच्चु पुण्यशालियागिद्द सगरनू मृतनादनॆंदमेलॆ निन्न पुत्रन कुरितु शोकिसबेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3718,6 +4317,11 @@ When he, O Srinjaya, who far surpassed thee in the four principal attributes and
 We hear, O Srinjaya, that king Prithu also, the son of Vena, fell a prey to death.
 
 The great Rishis, assembling together in the great forest, installed him in the sovereignty of the earth. And because it was thought that he would advance all mankind, he was, for that reason, called Prithu (the advancer).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सृंजय! महारण्यदल्लि महर्षिगळॆल्लरू सेरि राजनॆंदु अभिषेकिसिद, वेनन मग पृथुवू कूड मृतनादनॆंदु केळिद्देवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3756,6 +4360,11 @@ The great Rishis, assembling together in the great forest, installed him in the 
 And because also he protected people from injuries (Kshata), he was, for that reason, called a Kshatriya (protector from injuries). Beholding Prithu the son of Vena, all the creatures of the earth exclaimed, 'We have been lovingly attached to him.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“धर्ममर्यादॆयन्नु लोकदल्लि स्थापिसुत्तानॆ” ऎंदु अवनन्नु पृथुवॆंदु करॆदरु. आपत्तिनिंद रक्षिसुववनादुदरिंद अवनु क्षत्रियनॆंदु करॆयल्पट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रथयिष्यति वै लोकान् पृथुरित्येव शब्दितः।  
@@ -3781,6 +4390,11 @@ And because also he protected people from injuries (Kshata), he was, for that re
 From this circumstance of the loving attachment (to him of all creatures), he came to be called a Raja (one that can inspire attachment). The earth, during his sway, yielded crops without being tilled, every leaf that the trees had bore honey; and every cow yielded a jugful of milk. All men were hale and all their wishes used to be crowned with fruition. They had no fear of any kind. They used to live, as they pleased, in fields or in (sheltered) houses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैन्य पृथुवन्नु नोडिद प्रजॆगळु “इवनल्लि नावु अनुरक्तरागिद्देवॆ!” ऎंदरु. अवर अनुरागदिंद अवनिगॆ “राज” ऎन्नुव हॆसरू हुट्टिकॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथुं वैन्यं प्रजा दृष्ट्वा रक्ताः स्मेति यदब्रुवन्।  
@@ -3800,6 +4414,11 @@ From this circumstance of the loving attachment (to him of all creatures), he ca
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पृथुविन राज्यभारदल्लि उत्तु-बित्तदे इद्दरू बॆळॆयु बॆळॆयुत्तित्तु. ऎलॆ-ऎलॆगळल्लि जेनु सुरियुत्तित्तु. हसुगळु बळ्ळ-बळ्ळदष्टु हालन्नु करॆयुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3837,6 +4456,11 @@ From this circumstance of the loving attachment (to him of all creatures), he ca
 When Prithu desired to go over the sea, the waters became solidified. The rivers also never swelled up when he had to cross them but remained perfectly calm.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यरॆल्लरू अरोगिगळागिद्दरु. बेकादुदन्नु पडॆदुकॊळ्ळुत्तिद्दरु. यारिगू भयविरलिल्ल. ऎल्लरू अवरवर इष्टदंतॆ मनॆगळल्लियो हॊरगडॆयो निश्चिंतरागि वासिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरोगाः सर्वसिद्धार्था मनुष्या अकुतोभयाः।  
@@ -3862,6 +4486,11 @@ When Prithu desired to go over the sea, the waters became solidified. The rivers
 The standard on his car moved freely everywhere (without being obstructed by any impediment).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु समुद्रवन्नु दाटलु होगुवाग अदर नीरु स्तंभवागुत्तित्तु. नदिगळ प्रवाहगळू इळिदुहोगुत्तिद्दवु. अवन ध्वजवु ऎंदू मुरियलिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आपस्तस्तम्भिरे चास्य समुद्रमभियास्यतः ।  
@@ -3881,6 +4510,11 @@ The standard on his car moved freely everywhere (without being obstructed by any
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अश्वमेध महामखदल्लि आ राजनु ब्राह्मणरिगॆ साविरद इन्नूरु मॊळगळष्टु ऎत्तरविरुव इप्पत्तॊंदु सुवर्ण पर्वतगळन्नु दानवागि कॊट्टिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3910,6 +4544,11 @@ The standard on his car moved freely everywhere (without being obstructed by any
 <details><summary>Ganguli</summary>
 
 King Prithu, in one of his grand Horse-sacrifices, gave away unto the Brahman as one and twenty mountains of gold, each measuring three nalwas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सृंजय! धर्म-ज्ञान-वैराग्य-ऐश्वर्यगळल्लि निनगिंतलू अधिकनागिद्द, निन्न मगनिगिंतलू हॆच्चु पुण्यशालियागिद्द पृथुवू मृतनादनॆंदमेलॆ निन्न पुत्रन कुरितु शोकिसबेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3945,6 +4584,11 @@ King Prithu, in one of his grand Horse-sacrifices, gave away unto the Brahman as
 When he, O Srinjaya, who far surpassed thee in the four principal attributes and who was purer than thy son, fell a prey to death, do not grieve for thy son that is dead.
 
 Upon what, O Srinjaya, dost thou reflect in silence? It seems, O king, that thou hearest not these words of mine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! सृंजय! नीनु एकॆ सुम्मने योचनामग्ननागिरुवॆ? नन्न ई मातुगळन्नु नीनु केळुत्तिल्लवे? सायुववनिगॆ चिकित्सॆयु व्यर्थवागुवंतॆ नन्न ई प्रलापवु व्यर्थवागिल्ल ताने?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3992,6 +4636,11 @@ Upon what, O Srinjaya, dost thou reflect in silence? It seems, O king, that thou
 If thou hast not heard them, then this discourse of mine has been a fruitless rhapsody, like medicine or diet, to a person on the point of death.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सृंजयनु हेळिदनु: “नारद! नन्न ई शोकवन्नु विनाशगॊळिसलोसुग पुण्यकृत महात्म राजर्षिगळ कीर्तियुक्तवागिरुव मत्तु पवित्रगंधसूसुव मालॆयंतॆ विचित्रार्थगळुळ्ळ निन्न मातुगळन्नु नानु केळुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणोमि ते नारद वाचमेनां  
@@ -4028,6 +4677,11 @@ _सृंजयने कहा—_ नारद! पवित्र गन्�
 "Srinjaya said, 'I am attending, O Narada, to this discourse of thine, of excellent import and perfumed like a garland of flowers,--this discourse upon the conduct of high-souled royal sages of meritorious deeds and great fame, that can certainly dispel grief. Thy discourse, O great sage, has not been a fruitless rhapsody. I have been freed from grief at thy very sight. Like one never satiated with drinking nectar, I am not satiated with thy words.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महर्षे! निन्न ई मातुगळु खंडितवागियु व्यर्थवागिल्ल. नारद! निन्नन्नु नोडिदाक्षणवे नानु शोकरहितनादॆनु. ब्रह्मवादिन्! अमृतसेवनॆगॆ समनागिद्द निम्म मातुगळिंद इन्नू तृप्तनागदे सुम्मने केळुत्तले इद्दॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ते मोघं विप्रलप्तं महर्षे  
@@ -4060,6 +4714,11 @@ _सृंजयने कहा—_ नारद! पवित्र गन्�
 <details><summary>Ganguli</summary>
 
 O thou of true sight, if thou, O lord, be inclined to show thy grace towards this person burning on account of the death of his son, then that son, through that grace of thine, is sure to be revived and to mingle once more with me (in this life).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमोघदर्शिये! विभो! नन्न मेलॆ प्रसन्नतॆयिद्दरॆ पुत्रशोकदिंद सुट्टुहोगिरुव नन्न मृतनाद मगनन्नु पुनः बदुकिसिकॊडबेकु! निन्न प्रसाददिंद ननगॆ नन्न मगनॊडनॆ समागमवागलि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4096,6 +4755,11 @@ O thou of true sight, if thou, O lord, be inclined to show thy grace towards thi
 "Narada said, 'I will give back to thee that son of thine, named Suvarnashthivin, whom Parvata gave thee and who has been bereft of life. Of the splendour of gold, that child shall have a thousand years.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “पर्वतनु निनगॆ अनुग्रहिसिद्द स्वर्णष्ठीवी ऎंब हॆसरिन पुत्रनु हॊरटुहोगिद्दानॆ. अवनु इन्निल्ल. आदरॆ नानु निनगॆ सहस्रवर्ष आयुस्सुळ्ळ हिरण्यनाभनॆन्नुव मगनन्नु नीडुत्तेनॆ!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्ते पुत्रो गमितोऽयं विजातः  
@@ -4107,6 +4771,11 @@ O thou of true sight, if thou, O lord, be inclined to show thy grace towards thi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _नारदजी कहते हैं—_ राजन्! तुम्हारे यहाँ जो यह सुवर्णष्ठीवी नामक पुत्र उत्पन्न हुआ था और जिसे पर्वत मुनिने तुम्हें दिया था, वह तो चला गया। अब मैं पुनः हिरण्यनाभ नामक एक पुत्र दे रहा हूँ, जिसकी आयु एक हजार वर्षोंकी होगी॥१४९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि षोडशराजोपाख्यान ऎन्नुव इप्पत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

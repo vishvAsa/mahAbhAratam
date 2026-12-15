@@ -14,6 +14,11 @@ title_full = "023 पाण्डव-सेनाके महारथियो
 
 पाण्डव-सेनाके महारथियोंके रथ, घोड़े, ध्वज तथा धनुषोंका विवरण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रोणनन्नु आक्रमणिसिद पांडव योधर रथचिह्नॆगळ वर्णनॆ (1-63).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "023 पाण्डव-सेनाके महारथियो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! भीमनन्नु मुंदिट्टुकॊंडु क्रुद्धरागि द्रोणनन्नु आक्रमणिसलु बरुत्तिरुव ऎल्लर रथचिह्नॆगळन्नु ननगॆ हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -58,6 +68,11 @@ _धृतराष्ट्रने पूछा—_ संजय! क्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “करडिय बण्णद कुदुरॆगळिंद ऎळॆयल्पट्ट रथदल्लि कुळितु बरुत्तिद्द वृकोदरनन्नु नोडि शूर शैनेयनु बॆळ्ळॆय बण्णद कुदुरॆगळन्नॊडगूडि अवनॊंदिगॆ हिंदिरुगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -178,6 +193,11 @@ _संजय कहते हैं—_ राजन्! रीछके सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुंदर गिणिय रॆक्कॆगळ बण्णद कांबोज कुदुरॆगळु शीघ्रवागि नकुलनन्नु हॊत्तु निन्न सैनिकरिद्दॆडॆगॆ ओडिबंदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दर्शनीयास्तु काम्बोजाः शुकपत्रपरिच्छदाः ।  
@@ -252,6 +272,11 @@ _संजय कहते हैं—_ राजन्! रीछके सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आयुधवन्नु ऎत्तिहिडिदिद्द नरव्याघ्र सहदेवनन्नु भीमवेगद, गाळिय वेगवुळ्ळ, मोडगळंतॆ कप्पागिद्द कुदुरॆगळु ऒय्दुतंदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दन्तवर्णास्तु राजानं कालवाला युधिष्ठिरम्।  
@@ -276,6 +301,11 @@ _संजय कहते हैं—_ राजन्! रीछके सम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुवर्णमय वस्त्रगळिंद आच्छादितवाद, वेगदल्लि वायुविगॆ समनागिद्द कुदुरॆगळ रथदल्लिद्द युधिष्ठिरनन्नु ऎल्ल सेनॆगळू अनुसरिसिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -302,6 +332,11 @@ _संजय कहते हैं—_ राजन्! रीछके सम
 These, I think, will not again come to battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन अनंतर राजा पांचाल्य द्रुपदनु बंगारद रूपमय छत्रदडियल्लि तन्नवरॆल्लरिंद रक्षिसल्पट्टु इद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञस्त्वनन्तरो राजा पाञ्चाल्यो द्रुपदोऽभवत्।  
@@ -321,6 +356,11 @@ These, I think, will not again come to battle.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ललाम ऎंब चिह्नॆयन्नु हॊंदिद्द ऎंतह मुहाशब्धवन्नू सहिसिकॊळ्ळबल्ल कुदुरॆगळिंद कूडिदवनागि युद्धदल्लि राजर मध्यॆ आ महेष्वासनु शांतनागि, भयविल्लदे होगुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -352,6 +392,11 @@ These, I think, will not again come to battle.
 They have been broken by Drona like mighty trees by the tempest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु विराटनु महारथ शूररिंदॊडगूडि अनुसरिसिदनु. केकयरु, शिखंडि मत्तु धृष्टकेतु इवरु अवरवर सैन्यगळॊंदिगॆ परिवृतरागि मत्स्यराजनन्नु हिंबालिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं विराटोऽन्वयाच्छीघ्रं सह सर्वैर्महारथैः।  
@@ -378,6 +423,11 @@ They have been broken by Drona like mighty trees by the tempest.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अमित्रघाति मत्स्यराजनु पाटल पुष्पगळ समवर्णद उत्तम कुदुरॆगळु कॊंडॊय्युत्तिद्द रथदल्लि विराजिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -415,6 +465,11 @@ They have been broken by Drona like mighty trees by the tempest.
 Afflicted by that high-souled warrior with those shafts winged with gold, they are fleeing away, no two persons are together.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चिन्नद सरदिंद अलंकृतवागिद्द, हळदी बण्णद वेगद कुदुरॆगळु विराटराजन मगनन्नु त्वरॆमाडि कॊंडॊय्युत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हरिद्रासमवर्णास्तु जवना हेममालिनः ॥ १६ ॥  
@@ -444,6 +499,11 @@ Afflicted by that high-souled warrior with those shafts winged with gold, they a
 <details><summary>Ganguli (vv. 17–39)</summary>
 
 Indeed, they seem to be dragged in eddies all over the field.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रगोपगळ (मिंचुहुळुगळ) बण्णद कुदुरॆगळिंद ऎळॆयल्पट्ट रथदल्लि कुळितिद्द ऐवरु केकय सहोदररु बंगारद बण्णदंतॆ प्रकाशिसुत्तिद्दरु. ऎल्लरू कॆंपु ध्वजगळन्नु हॊंदिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -477,6 +537,11 @@ Indeed, they seem to be dragged in eddies all over the field.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+चिन्नद मालॆगळन्नु धरिसिद्द आ ऎल्ल शूर युद्धविशारदरू कवचगळन्नु धरिसि मळॆसुरिसुव मोडगळंतॆ कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते हेममालिनः शूराः सर्वे युद्धविशारदाः ॥ १८ ॥  
@@ -502,6 +567,11 @@ Indeed, they seem to be dragged in eddies all over the field.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अमितौजस पांचाल्य शिखंडियन्नु आमपात्रद आकारद अरुणोदयद कॆंपुबण्णद नियमवुळ्ळ कुदुरॆगळु ऒय्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -534,6 +604,11 @@ Indeed, they seem to be dragged in eddies all over the field.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हन्नॆरडु साविर पांचालर महारथरल्लि आरु साविर मंदि शिखंडियन्नु अनुसरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा द्वादश साहस्राः पञ्चालानां महारथाः ॥ २० ॥  
@@ -560,6 +635,11 @@ Indeed, they seem to be dragged in eddies all over the field.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मारिष! शिशुपालन मग नरसिंहनन्नु सारंगदंतॆ चुक्कॆगळन्नु हॊंदिद कुदुरॆगळु कुणियुत्ता कॊंडॊय्युत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रं तु शिशुपालस्य नरसिंहस्य मारिष ॥ २१ ॥  
@@ -585,6 +665,11 @@ Indeed, they seem to be dragged in eddies all over the field.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चेदिगळ ऋषभ, अतिबलान्वित दुर्जय धृष्टकेतुवन्नु चुक्कॆगळन्नु हॊंदिद्द कांबोजद कुदुरॆगळु कॊंडॊय्युत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -617,6 +702,11 @@ Indeed, they seem to be dragged in eddies all over the field.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कैकेयर सुकुमार बृहत्क्षत्रनन्नु बॆंकिबिद्द हुल्लुमॆदॆयिंद हॊरडुव हॊगॆय बण्णद सिंधुदेशद उत्तम कुदुरॆगळु शीघ्रवागि कॊंडॊय्युत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहत्क्षत्रं तु कैकेयं सुकुमारं हयोत्तमाः ॥ २३ ॥  
@@ -644,6 +734,11 @@ Indeed, they seem to be dragged in eddies all over the field.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शिखंडिय शूरपुत्र क्षत्रदेवनन्नु स्वलंकृत मल्लिकाक्ष, पद्मवर्णद, बाह्लिजात कुदुरॆगळु कॊंडॊय्युत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -711,6 +806,11 @@ Indeed, they seem to be dragged in eddies all over the field.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+काशीराज अभिभुवन मग युवक सुकुमार महारथनन्नु क्रौंचवर्णद उत्तम कुदुरॆगळु युद्धक्कॆ कॊंडॊय्युत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युवानमवहन् युद्धे क्रौञ्चवर्णा हयोत्तमाः ॥ २६ ॥  
@@ -744,6 +844,11 @@ Indeed, they seem to be dragged in eddies all over the field.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! मनोवेगद कप्पु कुत्तिगॆय बिळी कुदुरॆगळु राजपुत्र प्रतिविंध्यनन्नु ऒय्युत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वेतास्तु प्रतिविन्ध्यं तं कृष्णग्रीवा मनोजवाः।  
@@ -776,6 +881,11 @@ Indeed, they seem to be dragged in eddies all over the field.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थन मग सुतसोमनन्नु उद्दिन हूविन बण्णद कुदुरॆगळु रणरंगक्कॆ कॊंडॊय्युत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुतसोमं तु यः सौम्यं पार्थः पुत्रमजीजनत्।  
@@ -802,6 +912,11 @@ Indeed, they seem to be dragged in eddies all over the field.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुगळ पुर उदयेंदु (उदयिसुत्तिरुव चंद्र – इंद्रप्रस्थ) विनल्लि जनिसिदुदरिंद , यज्ञदल्लि सोमरसवन्नु हिंडुव समयदल्लि जनिसिदुदरिंद मत्तु सहस्रसोमर समान कांतियन्नु हॊंदिद्द अवन हॆसरु सुतसोमनॆंदायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -836,6 +951,11 @@ Indeed, they seem to be dragged in eddies all over the field.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नकुलन मग शतानीकनन्नु शालपुष्प बण्णद, बालसूर्यन कांतिय, श्लाघनीय कुदुरॆगळु कॊंडॊय्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाकुलिं तु शतानीकं शालपुष्पनिभा हयाः।  
@@ -860,6 +980,11 @@ Indeed, they seem to be dragged in eddies all over the field.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कांचनद हग्गगळिंद बिगियल्पट्ट, नविलिन कुत्तिगॆय बण्णदंतिद्द कुदुरॆगळु द्रौपदेय, नरव्याघ्र, श्रुतकर्मनन्नु ऒय्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -886,6 +1011,11 @@ Indeed, they seem to be dragged in eddies all over the field.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि पार्थन समनॆंदु हेळुव, विद्यॆय निधियॆनिसिद्द, द्रौपदेय श्रुतकीर्तियन्नु कळिंगपक्षिय रॆक्कॆगळ बण्णद उत्तम कुदुरॆगळु ऒय्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतकीर्तिं श्रुतनिधिं द्रौपदेयं हयोत्तमाः।  
@@ -905,6 +1035,11 @@ Indeed, they seem to be dragged in eddies all over the field.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि कृष्ण मत्तु पार्थरिगिंतलू अर्धगुण हॆच्चिनवनॆंदु यारिगॆ हेळुत्तारो आ कुमार अभिमन्युवन्नु रणक्कॆ कपिलवर्णद कुदुरॆगळु कॊंडॊय्युत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -932,6 +1067,13 @@ Indeed, they seem to be dragged in eddies all over the field.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धार्तराष्ट्ररल्लि पांडवरन्नु आश्रयिसिद ऒब्बने ऒब्ब युयुत्सुवन्नु विशाल महाकाय कुदुरॆगळु रणक्कॆ कॊंडॊय्दवु.
+
+तरस्वि वार्धक्षेमियन्नु जोळद कड्डिय बण्णद स्वलंकृत हृष्ट कुदुरॆगळु आ तुमुल युद्धक्कॆ करॆदॊय्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -968,6 +1110,11 @@ Indeed, they seem to be dragged in eddies all over the field.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कुमार सौचित्तियन्नु रुक्मपत्रगळन्नु हॊद्दिद्द, कप्पु कालुगळुळ्ळ, सारथिय आज्ञानुसारवागि हॆज्जॆगळन्निडुत्तिद्द कुदुरॆगळु युद्धक्कॆ कॊंडॊय्युत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुमारं शितिपादास्तु रुक्मचित्रैरुरच्छदैः ।  
@@ -987,6 +1134,11 @@ Indeed, they seem to be dragged in eddies all over the field.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुवर्णपीठवन्नु हॊत्तिद्द, रेष्मॆयंतह नविराद कूदलुगळुळ्ळ, सुवर्णद मालॆगळन्नु धरिसिद, साहसशक्तियुळ्ळ कुदुरॆगळु श्रेणिमंतनन्नु कॊंडॊय्युत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1013,6 +1165,11 @@ Indeed, they seem to be dragged in eddies all over the field.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+चिन्नद मालॆयन्नु धरिसिद्द, शूर, हेमवर्णद, स्वलंकृतवागिद्द, श्लाघनीय श्रेष्ठ हयगळु काशिराजनन्नु कॊंडॊय्युत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुक्ममालाधराः शूरा हेमपृष्ठाः स्वलंकृताः।  
@@ -1037,6 +1194,11 @@ Indeed, they seem to be dragged in eddies all over the field.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अस्त्रगळल्लि, धनुर्वेददल्लि मत्तु ब्राह्मी वेददल्लि पारंगतनाद आ सत्यधृतियन्नु अरुणवर्णद (ऎण्णॆगंपिन) कुदुरॆगळु कॊंडॊय्युत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1074,6 +1236,11 @@ Indeed, they seem to be dragged in eddies all over the field.
 Checked by the Kauravas as also by the high-souled Drona, they are huddling close to one another like (a herd of) elephants in the midst of a conflagration.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव पांचालसेनानियु द्रोणनन्नु तन्न पालिगॆ कल्पिसिकॊंडिद्दनो आ धृष्टद्युम्ननन्नु पारिवाळद बण्णद कुदुरॆगळु ऒय्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः स पाञ्चालसेनानीर्द्रोणमंशमकल्पयत् ।  
@@ -1098,6 +1265,11 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु सौचित्ति युद्धदुर्मद सत्यधृति, वसुदानन पुत्र श्रेणिमान् मत्तु काशीराजन मग अभिभो इवरु अनुसरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1126,6 +1298,11 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हेममालॆगळन्नु धरिसिद्द, शत्रुगळ सेनॆयन्नु भयपडिसुत्तिद्द, वैश्रवण यमरंतिद्द, आयुधगळन्नु ऎत्ति हिडिदिद्द आरु साविर पांचालद वेगयुक्त प्रभद्रकरु नाना वर्णद श्रेष्ठ परम कांबोज कुदुरॆगळॊंदिगॆ हेमचित्ररथध्वजगळॊंदिगॆ, कार्मुकगळन्नु हिडिदु शत्रुगळन्नु शरगळ मळॆयिंद भयगॊळिसुत्त मृत्युविन समनागिद्दुकॊंडु धृष्टद्युम्ननन्नु अनुसरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1179,6 +1356,11 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौशेयवर्णद, सुवर्णवरमालॆगळन्नु धरिसिद्द उत्तम हयगळु अग्लानमनस चेकिताननन्नु कॊंडॊय्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बभ्रकौशेयवर्णास्तु सुवर्णवरमालिनः ।  
@@ -1209,6 +1391,11 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सव्यसाचिय सोदरमाव पुरुजित् कुंतीभोजनन्नु कामनबिल्लिन बण्णद उत्तम कुदुरॆगळु सुंदर रथदल्लि कॊंडॊय्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1241,6 +1428,11 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नक्षत्रगळिंद चित्रित अंतरिक्षद बण्णद कुदुरॆगळु राजा रोचमाननन्नु युद्धक्कॆ कॊंडॊय्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तरिक्षसवर्णास्तु तारकाचित्रिता इव ।  
@@ -1265,6 +1457,11 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जरासंधन मग सहदेवनन्नु बंगारद जालगळिंद अलंकृत चित्रवर्णद, कप्पु कालुगळ श्रेष्ठ हयगळु कॊंडॊय्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1291,6 +1488,11 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कमलद दंटिन बण्णद, वेगदल्लि गिडुगक्कॆ सम विचित्र उत्तम कुदुरॆगळु सुदामाननन्नु कॊंडॊय्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये तु पुष्करनालस्य समवर्णा हयोत्तमाः।  
@@ -1310,6 +1512,11 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मॊलद बण्णद मत्तु कॆंपु बण्णद, बिळी कूदलिनिंद हॊळॆयुत्तिद्द कुदुरॆगळु पांचाल्य गोपतिय मग सिंहसेननन्नु कॊंडॊय्युत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1344,6 +1551,11 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनॆंदु ख्यातनागिद्द पांचालर नरव्याघ्रनन्नु सासिवॆ हूविन बण्णद उत्तम हयगळु कॊंडॊय्युत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चालानां नरव्याघ्रो यः ख्यातो जनमेजयः।  
@@ -1363,6 +1575,11 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उद्दिन बण्णद, वेगशाली, बंगारद मालॆगळन्नु धरिसिद्द, मॊसरिनंतॆ बिळुपाद पृष्ठभागवन्नु हॊंदिद्द, मुखदल्लि चुक्कॆगळन्नु हॊंदिद्द ऎत्तर कुदुरॆगळु पांचाल्य द्रुतनन्नु कॊंडॊय्युत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1388,6 +1605,11 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बिदिरिन गिण्णिन बण्णद कमलबण्णदंतॆ कांतियुक्तवागिद्द शूर भद्रक कुदुरॆगळु दंडधारनन्नु ऒय्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1501,6 +1723,11 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कोसलाधिपतिय मग सुक्षत्रनन्नु हेममालॆगळिंद बॆळगुत्तिद्द चक्रवाकद बण्णद कुदुरॆगळु रथदल्लि कॊंडॊय्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बिभ्रतो हेममालास्तु चक्रवाकोदरा हयाः।  
@@ -1532,6 +1759,11 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनेक चुक्कॆगळिंद कूडिद्द, ऎत्तरवागिद्द, वशवर्तिगळागिद्द, बंगारद मालॆगळन्नु धरिसिद्द, शुभकरवागिद्द कुदुरॆगळु क्षेमिय मग सत्यधृतियन्नु युद्धक्कॆ कॊंडॊय्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शबलास्तु बृहन्तोऽश्वा दान्ता जाम्बूनदस्रजः।  
@@ -1557,6 +1789,11 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यार ध्वज, कवच, धनुस्सु ऎल्लवू ऒंदे बण्णदवुगळो आ शुक्लनु बिळी बण्णद कुदुरॆगळॊंदिगॆ हिंदिरुगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1584,6 +1821,11 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+समुद्रसेनन मग, रुद्रतेजस्वि, चंद्रदेवनन्नु समुद्रदल्लि जनिसिद चंद्रन सदृश कुदुरॆगळु कॊंडॊय्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुद्रसेनपुत्रं तु सामुद्रा रुद्रतेजसम्।  
@@ -1610,6 +1852,11 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बंगारद आभरणगळिंद विभूषितवाद, चित्रमालॆगळन्नु धरिसिद्द कन्नैदिलॆय बण्णद हयगळु शैब्य चित्ररथनन्नु युद्धक्कॆ कॊंडॊय्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नीलोत्पलसवर्णास्तु तपनीयविभूषिताः ।  
@@ -1629,6 +1876,11 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नॆलगडलॆ हूविन बण्णद, कॆंपु मत्तु बिळिपु कूदलिनिंद राराजिसुत्तिद्द श्रेष्ठ हयगळु युद्धदुर्मद रथसेननन्नु कॊंडॊय्युत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1661,6 +1913,11 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यारन्नु सर्वमनुष्यरिगिंतलू शूरनॆंदु हेळुत्तारो पटच्चर हंतार नृपनन्नु गिळिय बण्णद कुदुरॆगळु कॊंडॊय्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं तु सर्वमनुष्येभ्यः प्राहुः शूरतरं नृपम्।  
@@ -1686,6 +1943,11 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+चित्रमाल्य, चित्र कवच-आयुध-ध्वजगळन्नु हॊंदिद्द चित्रायुधनन्नु मुत्तुगद हूविन बण्णद उत्तम हयगळु कॊंडॊय्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चित्रायुधं चित्रमाल्यं चित्रवर्मायुधध्वजम् ।  
@@ -1708,6 +1970,11 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ध्वज-कवच-धनुस्सु-रथ-कुदुरॆगळु ऎल्लवू ऒंदे नीलि बण्णदल्लिरुव नीलनु हिंदिरुगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकवर्णेन सर्वेण ध्वजेन कवचेन च।  
@@ -1728,6 +1995,11 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यार कटांजन, रथ मत्तु धनुस्सुगळु नानारूपद रत्नगळिंद मॆत्तल्पट्टिद्दवो आ चित्रराजनु चित्रितवागि काणुत्तिद्द चित्रवर्णद कुदुरॆ, ध्वज मत्तु पताकॆगळॊंदिगॆ युद्धक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानारूपै रत्नचिह्नैर्वरूथरथकार्मुकैः ।  
@@ -1747,6 +2019,11 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कमलपत्रद समान बण्णद उत्तम हयगळु रोचमानन मग हेमवर्णनन्नु कॊंडॊय्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1773,6 +2050,11 @@ Checked by the Kauravas as also by the high-souled Drona, they are huddling clos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धप्रयोजकगळाद, मंगळदायकगळाद, लाळद कड्डिय बण्णद, बिळिय अंडगळन्नु हॊंदिद्द, कोळिय मॊट्टॆयंतॆ बिळुपागिद्द कुदुरुगळु दंडकेतुवन्नु कॊंडॊय्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1873,6 +2155,11 @@ Like a blossoming trees penetrated by flights of bees, these warriors, pierced w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अडुसोगेगिडद बण्णदंतॆ प्रकाशमानवागिद्द कुदुरॆगळु पांड्यनन्नु अनुसरिसि होगुत्तिद्द ऒंदु लक्ष नलवत्तु साविर रथमुख्यरन्नु कॊंडॊय्युत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आटरूषकवर्णाभा हयाः पाण्ड्यानुयायिनाम् ।  
@@ -1897,6 +2184,11 @@ Like a blossoming trees penetrated by flights of bees, these warriors, pierced w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानविधद रूप-बण्णगळ, नाना आकृतिय मुखगळुळ्ळ कुदुरॆगळु रथचक्रद चिह्नॆय ध्वजविद्द वीर घटोत्कचनन्नु कॊंडॊय्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1957,6 +2249,11 @@ Like a blossoming trees penetrated by flights of bees, these warriors, pierced w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुवर्णवर्णद श्रेष्ठ कुदुरॆगळु सेनॆगळ मध्यविद्द धर्मज्ञ राजश्रेष्ठ युधिष्ठिरनन्नु ऎल्ल कडॆयिंद सुत्तुवरॆदु हिंदॆ हिंदॆ होगुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुवर्णवर्णा धर्मज्ञमनीकस्थं युधिष्ठिरम् ।  
@@ -2002,6 +2299,11 @@ Like a blossoming trees penetrated by flights of bees, these warriors, pierced w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नानाविधद बण्णगळ सुंदर कुदुरॆगळिंद युक्तवाद रथगळल्लि देवरूपी अनेक प्रभद्रकरु कांचनध्वजरागि भीमसेननॊंदिगॆ इंद्रनॊडनिरुव दिवौकसरंतॆ काणुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते यत्ता भीमसेनेन सहिताः काञ्चनध्वजाः।  
@@ -2021,6 +2323,11 @@ Like a blossoming trees penetrated by flights of bees, these warriors, pierced w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि सेरिद्द अवरॆल्लरन्नू मीरिसि धृष्टद्युम्ननु राजिसिदनु. आदरॆ सर्व सेनॆगळल्लियू भारद्वाजनु अतियागि राराजिसिदनु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2406,6 +2713,11 @@ Like a blossoming trees penetrated by flights of bees, these warriors, pierced w
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! उस समय युद्धस्थलमें द्रोणाचार्यपर आक्रमण करनेवाले वीरोंके नाम और गोत्र उसी प्रकार सुनायी पड़ते थे, जैसे स्वयंवरमें सुने जाते हैं॥९८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि संशप्तकवध पर्वदल्लि हयध्वजादिकथन ऎन्नुव इप्पत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

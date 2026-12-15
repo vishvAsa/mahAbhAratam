@@ -14,6 +14,11 @@ title_full = "240 योगसे परमात्माकी प्राप
 
 योगसे परमात्माकी प्राप्तिका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+योगदिंद परमात्मप्राप्ति (1-34)
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "240 योगसे परमात्माकी प्राप
 <details><summary>Ganguli</summary>
 
 "Vyasa said, 'O excellent son, asked by thee, I have told thee truly what the answer to thy question should be according to the doctrine of knowledge as expounded in the Sankhya system.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “सत्पुत्र! नीनु केळिदंतॆ इदूवरॆगॆ नानु सांख्यन्याययुक्तवाद तत्त्ववन्नु हेळिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -67,6 +77,11 @@ _व्यासजी कहते हैं—_ सत्पुत्र श�
 Listen now to me as I expound to thee all that should be done (for the same end) according to the Yoga doctrine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग योगकृत्यवन्नु संपूर्णवागि वर्णिसुत्तेनॆ. अदन्नु केळु. मगू! इंद्रियगळु, मनस्सु मत्तु बुद्धि – इवुगळॆल्लवन्नू एकत्वगॊळिसि आत्मनन्नु ध्यानिसुववनु अनुत्तम ज्ञानवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योगकृत्यं तु ते कृत्स्नं वर्तयिष्यामि तच्छृणु।  
@@ -97,6 +112,11 @@ Listen now to me as I expound to thee all that should be done (for the same end)
 <details><summary>Ganguli</summary>
 
 The uniting together of Intellect and Mind, and all the Senses, and the all-pervading Soul is said to be Knowledge of the foremost kind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शांतनागिरुववनु, इंद्रियगळन्नु निग्रहिसिरुववनु, आध्यात्मशीलनु मत्तु आत्मनल्लिये रमिसुव शुचिकर्मियु यावुदन्नु तिळियबेको अदन्नु तिळिदुकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -130,6 +150,13 @@ The uniting together of Intellect and Mind, and all the Senses, and the all-perv
 <details><summary>Ganguli</summary>
 
 That Knowledge should be acquired (through the preceptor's aid) by one that is of a tranquil disposition, that has mastered his senses, that is capable (by meditation) of turning his gaze on the Soul, that takes a pleasure in (such) meditation, that is endued with intelligence and pure in acts. One should seek to acquire this Knowledge by abandoning those five impediments of Yoga which are known to the wise, viz., desire, wrath, cupidity, fear, and sleep. Wrath is conquered by tranquillity of disposition.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+योगक्कॆ संबंधिसिदंतॆ ऐदु दोषगळन्नु कडिदुकॊळ्ळबेकु ऎंदु विद्वांसरु तिळिदुकॊंडिद्दारॆ: काम, क्रोध, लोभ, भय, मत्तु ऐदनॆयदाद निद्रॆ.
+
+शांतियु क्रोधवन्नु जयिसुत्तदॆ. संकल्पवन्नु त्यजिसुवुदरिंद कामवन्नु जयिसबेकु. सत्त्वगुणवन्नु सेविसुवुदरिंद धीरनु निद्रॆयन्नु जयिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -168,6 +195,11 @@ That Knowledge should be acquired (through the preceptor's aid) by one that is o
 Desire is conquered by giving up all purposes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतियिंद शिश्न-उदरगळन्नु रक्षिसिकॊळ्ळबेकु. कण्णुगळिंद कैकालुगळन्नु रक्षिसिकॊळ्ळबेकु. मनस्सिनिंद कण्णु-किविगळन्नु रक्षिसिकॊळ्ळबेकु. मत्तु मातु-कर्मगळिंद मनस्सन्नु रक्षिसिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृत्या शिश्नोदरं रक्षेत् पाणिपादं च चक्षुषा ॥ ६ ॥  
@@ -204,6 +236,13 @@ By reflecting with the aid of the understanding upon topics worthy of reflection
 Subduing procrastination, one should, by these means, subdue these impediments of Yoga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अप्रमत्ततॆयिंद भयवन्नु जयिसबेकु. प्राज्ञर सेवॆयिंद लोभवन्नु जयिसबेकु. ई रीति आलस्यरहितनागि नित्यवू ई योगदोषगळन्नु जयिसुत्तिरबेकु.
+
+अग्निगळन्नू ब्राह्मणरन्नू अर्चिसबेकु. देवतॆगळिगॆ नमस्करिसबेकु. मनस्सिगॆ पीडॆयन्नुंटुमाडुव हिंसायुक्त कठोर मातुगळन्नु वर्जिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतान् योगदोषान् जयेन्नित्यमतन्द्रितः ।  
@@ -228,6 +267,11 @@ Subduing procrastination, one should, by these means, subdue these impediments o
 <details><summary>Ganguli</summary>
 
 One should pay one's adorations to fire and the Brahmanas, and one should bow one's head to the deities. One should avoid all kinds of inauspicious discourse, and speech that is fraught with malice, and words that are painful to other minds. Brahma is the effulgent seed (of everything). It is, again, the essence of that seed whence is all this. Brahma became the eye, in the form of this mobile and immobile universe, of all entities that took birth. Meditation, study, gift, truth, modesty, simplicity, forgiveness, purity of body, purity of conduct, subjugation of the senses, these enhance one's energy, which (when enhanced) destroys one's sins.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तेजोमय ब्रह्मने बीजवु मत्तु ऎल्लदर रसवु. स्थावर-जंगमगळॆरडरल्लियू इरुव ऒंदे ऒंदु तत्त्ववु अवनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -263,6 +307,11 @@ One should pay one's adorations to fire and the Brahmanas, and one should bow on
 By behaving equally towards all creatures and by living in contentment upon what is acquired easily and without effort, one attains to the fruition of all one's objects and succeeds in obtaining knowledge.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ध्यान, अध्ययन, दान, सत्य, लज्जॆ, सरळतॆ, क्षमॆ, शौच, आहारसंशुद्धि, मत्तु इंद्रियगळ निग्रह – इवु तेजस्सन्नु वर्धिसुत्तवॆ मत्तु पापगळन्नु अपकर्षिसुत्तवॆ. अवनिगॆ सर्वार्थगळू सिद्धिसुत्तवॆ मत्तु विज्ञानवू उंटागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्यानमध्ययनं दानं सत्यं ह्रीरार्जवं क्षमा ॥ १० ॥  
@@ -293,6 +342,11 @@ By behaving equally towards all creatures and by living in contentment upon what
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळल्लियू समभावदिंदिरबेकु. सिक्कलि अथवा सिक्कदिरलि संतुष्टनागिरबेकु. पापगळन्नु कळॆदुकॊंडु तेजस्वियागबेकु. लघु आहारियागियू जितेंद्रियनू आगिद्दु काम-क्रोधगळन्नु वशपडिसिकॊंडु ब्रह्मपदवियन्नु हॊंदलु इच्छिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -329,6 +383,11 @@ By behaving equally towards all creatures and by living in contentment upon what
 Cleansed of all sins, endued with energy, abstemious in diet, with senses under complete control, one should, after having subdued both desire and wrath, seek to attain to Brahma, Firmly uniting the senses and the mind (having drawn them away from all external objects) with gaze fixed inwards, one should, in the still hours of evening or in those before dawn, place one's mind upon the knowledge.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनस्सु मत्तु इंद्रियगळन्नु एकाग्रगॊळिसि रात्रिय मॊदलनॆय मत्तु कडॆय यामगळल्लि ध्यानस्थनागि मनस्सन्नु आत्मनल्लि नॆलॆगॊळिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनसश्चेन्द्रियाणां च कृत्वैकाग्र्यं समाहितः।  
@@ -360,6 +419,11 @@ Cleansed of all sins, endued with energy, abstemious in diet, with senses under 
 If even one of the five senses of a human being be kept unrestrained, all his wisdom may be seen to escape through it like water through an unstopped hole at the bottom of a leathern bag.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदे सण्ण तूतिद्दरू चर्मद चीलदिंद नीरु सोरिहोगुवंतॆ मनुष्यन पंचेंद्रियगळल्लि ऒंदे ऒंदु इंद्रियवु छिद्रवागि होदरू मनुष्यन प्रज्ञॆयु क्षीणिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जन्तोः पञ्चेन्द्रियस्यास्य यदेकं छिद्रमिन्द्रियम्।  
@@ -380,6 +444,11 @@ If even one of the five senses of a human being be kept unrestrained, all his wi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बॆस्तनु तंटॆमाडुव मीनन्नु मॊदलु हिडिदु बुट्टियल्लिट्टुकॊळ्ळुवंतॆ योगविदुवु मॊदलु मनस्सन्नु निग्रहिसि वशपडिसिकॊंडु नंतर किवि, कण्णु, नालिगॆ मत्तु मूगन्नु हतोटियल्लिट्टुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनस्तु पूर्वमादद्यात् कुमीनमिव मत्स्यहा।  
@@ -399,6 +468,11 @@ If even one of the five senses of a human being be kept unrestrained, all his wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यतियु ई इंद्रियगळन्नु वशपडिसिकॊंडु मनस्सिनल्लि इरिसबेकु. हागॆये संकल्पगळन्नु दूरीकरिसि मनस्सन्नु बुद्धियल्लि लीनगॊळिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +498,11 @@ If even one of the five senses of a human being be kept unrestrained, all his wi
 <details><summary>Ganguli</summary>
 
 The mind in the first instance should be sought to be restrained by the Yogin after the manner of a fisherman seeking at the outset to render that one among the fish powerless from which there is the greatest danger to his nets. Having first subdued the mind, the Yogin should then proceed to subdue his ears, then his eyes, then his tongue, and then his nose. Having restrained these, he should fix them on the mind. Then withdrawing the mind from all purposes, he should fix it on the knowledge. Indeed, having restrained the five senses, the Yati should fix them on the mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यतियु पंच ज्ञानेंद्रियगळन्नु नियंत्रिसि अवुगळन्नु मनस्सिनल्लि स्थापिसबेकु. यावाग आरनॆयदाद मनस्सिनॊडनॆ इवु बुद्धियल्लि सेरि प्रसन्नवागुववो आग ब्रह्मवु प्रकाशिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -458,6 +537,11 @@ The mind in the first instance should be sought to be restrained by the Yogin af
 When these the mind for their sixth become concentrated in the knowledge, and thus concentrated remain steady and untroubled, then Brahma becomes perceptible like a smokeless fire of blazing flames or the Sun of effulgent radiance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवनु तन्न अंतःकरणदल्लि हॊगॆयिल्लदे प्रज्वलिसुव अग्नियंतॆ, प्रकाशमान सूर्यनंतॆ मत्तु आकाशदल्लि हॊळॆयुव मिंचिन बॆळकिनंतॆ इरुव आत्मज्योतियन्नु काणुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विधूम इव दीप्तार्चिरादित्य इव दीप्तिमान् ॥ १९ ॥  
@@ -488,6 +572,11 @@ When these the mind for their sixth become concentrated in the knowledge, and th
 <details><summary>Ganguli</summary>
 
 Indeed, one then beholds in oneself one's soul like lightning fire in the skies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विद्वांसराद, धृतिमंतराद मत्तु सर्वभूतहितदल्लि निरतराद महाप्राज्ञ महात्म ब्राह्मणरु अदन्नु नोडुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -524,6 +613,11 @@ Indeed, one then beholds in oneself one's soul like lightning fire in the skies.
 Everything then appears in it and it appears in everything in consequence of its infinitude. Those high-souled Brahmanas that are possessed of wisdom, that are endued with fortitude, that are possessed of high knowledge, and that are engaged in the good of all creatures, succeed in beholding it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ प्रतिदिनवू नियत कालदवरॆगॆ एकांतस्थळदल्लि ऒब्बने कुळितुकॊंडु कठोरव्रतनिष्ठनागि योगाभ्यासवन्नु माडुव योगियु अक्षरब्रह्मनॊडनॆ तादात्म्यवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं परिमितं कालमाचरन् संशितव्रतः।  
@@ -547,6 +641,11 @@ Everything then appears in it and it appears in everything in consequence of its
 <details><summary>Ganguli</summary>
 
 Engaged in the observance of austere vows, the Yogin who conducts himself thus for six months, seated by himself on an isolated spot, succeeds in attaining to an equality with the Indestructible.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+योगाभ्यासवन्नु मुंदुवरिसुवाग मोह, भ्रमॆ, अवर्तगळॆंब विघ्नगळुंटागुत्तवॆ. अद्भुत रसस्पर्श, शीतोष्ण वातावरणगळ अनुभववागुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -580,6 +679,11 @@ Engaged in the observance of austere vows, the Yogin who conducts himself thus f
 Annihilation, extension, power to present varied aspects in the same person or body, celestial scents, and sounds, and sights, the most agreeable sensations of taste and touch, pleasurable sensations of coolness and warmth, equality with the wind, capability of understanding (by inward light) the meaning of scriptures and every work of genius, companionship of celestial damsels,--acquiring all these by Yoga the Yogin should disregard them and merge them all in the knowledge.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिव्य प्रतिभॆगळु उंटागुत्तवॆ. दिव्यभोगगळु तावे तावागि सन्निहितवागुत्तवॆ. ई ऎल्ल सिद्धिगळू योगबलदिंद प्राप्तवादरू इवु आत्मदर्शनक्कॆ विघ्नकारकगळॆंदु तिरस्करिसि आत्मनल्लि मनस्सन्नु स्थिरगॊळिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिभामुपसर्गांश्चाप्युपसंगृह्य योगतः ।  
@@ -599,6 +703,13 @@ Annihilation, extension, power to present varied aspects in the same person or b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मुनियु नित्यवू नियमदल्लिद्दुकॊंडु पर्वत शिखरदल्लागली, देवालयदल्लागली, अथवा मरगळ मेलागली दृष्टियन्नु एकाग्रगॊळिसि दिनक्कॆ मूरु बारि[^bmr_12_232_232_1] योगाभ्यासवन्नु माडबेकु.
+
+[^bmr_12_232_232_1]: प्रातःकालदल्लि हागू रात्रिय मॊदलने मत्तु कडॆय यामगळल्लि (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -625,6 +736,11 @@ Annihilation, extension, power to present varied aspects in the same person or b
 Restraining speech and the senses one should practise Yoga during the hours after dusk, the hours before dawn, and at dawn of day, seated on a mountain summit, or at the foot of a goodly tree, or with a tree before him. Restraining all the senses within the heart, one should, with faculties concentrated, think on the Eternal and Indestructible like a man of the world thinking of wealth and other valuable possessions. One should never, while practising Yoga, withdraw one's mind from it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हणद भंडारवन्नु तुंबिसलु इच्छिसुववनु भांडागारदल्लि द्रव्यवन्नु संग्रहिसि इडुवंतॆ योग साधकनु इंद्रिय समुदायवन्नु मनस्सिनॊडनॆ हृदयपुंडरीकदल्लिरिसिकॊंडु आत्मनन्नु एकाग्रतॆयिंद ध्यानिसबेकु. योगदिंद मनस्सन्नु उद्वेगगॊळिसबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संनियम्येन्द्रियग्रामं कोष्ठे भाण्डमना इव।  
@@ -644,6 +760,11 @@ Restraining speech and the senses one should practise Yoga during the hours afte
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चंचल मनस्सन्नु याव उपायदिंद नियंत्रिसलु साध्यवागुत्तदॆयो आ उपायवन्नु बळसबेकु. साधनॆयिंद विचलितनागबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,6 +793,11 @@ One should with devotion betake oneself to those means by which one may succeed 
 With the senses and the mind withdrawn from everything else, the Yogin (for practice) should betake himself to empty caves of mountains, to temples consecrated to the deities, and to empty houses or apartments, for living there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एकाग्रनागि निर्जन गिरिगुहॆयन्नो, देवालयवन्नो, अथवा शून्य ग्रहगळन्नो निवासक्कागि आरिसिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शून्या गिरिगुहाश्चैव देवतायतनानि च।  
@@ -697,6 +823,11 @@ With the senses and the mind withdrawn from everything else, the Yogin (for prac
 One should not associate with another in either speech, act, or thought. Disregarding all things, and eating very abstemiously, the Yogin should look with an equal eye upon objects acquired or lost. He should behave after the same manner towards one that praises and one that censures him. He should not seek the good or the evil of one or the other.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातु, मनस्सु मत्तु कर्मगळ मूलक इतररॊंदिगॆ हॆच्चाद संगवन्नु इट्टुकॊळ्ळबारदु. ऎल्लवन्नू उपेक्षिसबेकु. यताहारियागिरबेकु. सिक्किदुदु मत्तु सिक्कदे इरुववुगळल्लि समनागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाभिष्वजेत् परं वाचा कर्मणा मनसापि वा।  
@@ -716,6 +847,11 @@ One should not associate with another in either speech, act, or thought. Disrega
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अभिनंदिसुववरल्लि मत्तु निंदिसुववरल्लि समभावदिंदिरबेकु. हॊगळिदवनिगॆ शुभवन्नागली निंदिसिदवनिगॆ अशुभवन्नागली कोरबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -748,6 +884,11 @@ One should not associate with another in either speech, act, or thought. Disrega
 He should not rejoice at an acquisition or suffer anxiety when he meets with failure or loss.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लाभवादरॆ संतोषपडबारदु. नष्टवादरॆ चिंतिसबारदु. गाळियु ऎल्लरल्लियू ऒंदे समनागि नडॆदुकॊळ्ळुवंतॆ सर्वभूतगळल्लि समनागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न प्रहृष्येत लाभेषु नालाभेषु च चिन्तयेत्।  
@@ -773,6 +914,11 @@ He should not rejoice at an acquisition or suffer anxiety when he meets with fai
 Of uniform behaviour towards all beings, he should imitate the wind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ सर्वात्मनागि सर्वत्र समदर्शियागि आरु तिंगळु योगाभ्यास निरतनागिरुव साधुविगॆ शब्दब्रह्मवु चॆन्नागि प्रकाशगॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स्वस्थात्मनः साधोः सर्वत्र समदर्शिनः।  
@@ -796,6 +942,11 @@ Of uniform behaviour towards all beings, he should imitate the wind.
 <details><summary>Ganguli</summary>
 
 Unto one whose mind is thus turned to itself, who leads a life of purity, and who casts an equal eye upon all things,--indeed, unto one who is ever engaged in Yoga thus for even six months,--Brahma as represented by sound appears very vividly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदनॆगळिंद आर्तराद प्रजॆगळन्नु नोडि विरक्तनागबेकु. मण्णुहॆंटॆ-कल्लु-चिन्नगळन्नु समनागि काणबेकु. योगमार्गदिंद विरतनागबारदु मत्तु मोहगॊळ्ळबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -831,6 +982,11 @@ Beholding all men afflicted with anxiety (on account of earning wealth and comfo
 He that has subdued his mind beholds in his own self, by the aid of his own knowledge the Uncreate, Ancient, Undeteriorating, and Eternal Brahma,--That, viz., which can not be attained to except by fixed senses,--That which is subtiler than the most subtile, and grosser than the most gross, and which is Emancipation's self.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीचवर्णद पुरुषनागिद्दरू, धर्मवन्नु बयसुव स्त्रीयागिद्दरू इदे योगमार्गवन्नु आश्रयिसि परम गतियन्नु पडॆयबल्लरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि वर्णावकृष्टस्तु नारी वा धर्मकाङ्‌क्षिणी।  
@@ -860,6 +1016,11 @@ He that has subdued his mind beholds in his own self, by the aid of his own know
 [^g12_12_240_2_n1]: The anu anudrisya is explained as Guruvachanamanu. Thus seems to be the true meaning, otherwise avekshya would be pleonastic, abhutagatim is bhutasamplavaparyantam, i.e., till the destruction of all beings. Imam is sastraprasiddham.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चित्तवन्नु जयिसि योगाभ्यासदल्लि युक्तनाद योगियु तन्न निश्चल इंद्रियगळु मत्तु बुद्धिय मूलक हुट्टिल्लदवनू, सनातननू, मुप्पिल्लदवनू, अणुविगिंत अणुवू, महत्तिगिंत महत्तरनू आद परमात्मनन्नु कंडुकॊळ्ळुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजं पुराणमजरं सनातनं  
@@ -884,6 +1045,11 @@ He that has subdued his mind beholds in his own self, by the aid of his own know
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म महर्षियु यथावत्तागि हेळिद ई मातन्नु मनसा विचारिसि इदु युक्तवादुदॆंदु भाविसि अदरंतॆये यारु योगाभ्यास माडुवरो अंथह ज्ञानिगळु सामान्यजीविगळु हॊंदलु असाध्यवाद ब्रह्मसाम्यवन्नु हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं महर्षेर्वचनं महात्मनो  
@@ -895,6 +1061,11 @@ He that has subdued his mind beholds in his own self, by the aid of his own know
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महर्षि महात्मा व्यासके यथावद्‌रूपसे कहे गये इस उपदेशवाक्यपर मन-ही-मन विचार करके एवं इसको भली-भाँति समझकर जो इसके अनुसार आचरण करते हैं, वे मनीषी पुरुष ब्रह्माजीकी समानताको प्राप्त होते हैं और प्रलयकालपर्यन्त ब्रह्मलोकमें ब्रह्माजीके साथ रहकर अन्तमें उन्हींके साथ मुक्त हो जाते हैं॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि शुकानुप्रश्न ऎन्नुव इन्नूरामूवत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

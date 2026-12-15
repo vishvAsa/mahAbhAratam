@@ -22,6 +22,11 @@ title_full = "003 मयासुरका भीमसेन और अर्�
 
 मयासुरका भीमसेन और अर्जुनको गदा और शंख लाकर देना तथा उसके द्वारा अद्भुत सभाका निर्माण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मयसभॆय निर्माण (1-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,13 @@ title_full = "003 मयासुरका भीमसेन और अर्�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said,--"Then Maya Danava addressed Arjuna, that foremost of successful warriors, saying,--'I now go with thy leave, but shall come back soon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “विजयिगळल्लि श्रेष्ठ पार्थ अर्जुननिगॆ मयनु हेळिदनु: “नानु ईग हॊरडुत्तिद्देनॆ. बेगनॆ हिंदिरुगिबिडुत्तेनॆ. नन्नन्नु केळु. [^bmr_02_003_3_1]
+
+[^bmr_02_003_3_1]: गोरखपुर संपुटदल्लि ई श्लोकद नंतर ई ऎरडु श्लोकगळिवॆ: विश्रुतां त्रिषु लोकेषु पार्थं दिव्यां सभां तव। प्राणिनां विस्मयकरो तव प्रीतिविवर्धिनीं। पांडवानां च सर्वेषां करिश्यामि धनंजय।।  .
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -96,6 +108,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 On the north of the Kailasa peak near the mountains of Mainaka, while the Danavas were engaged in a sacrifice on the banks of Vindu lake, I gathered a huge quantity of delightful and variegated vanda (a kind of rough materials) composed of jewels and gems. This was placed in the mansion of Vrishaparva ever devoted to truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कैलासद उत्तरद मेरुपर्वतदल्लि ऎल्ल दानवरू यागमाडबेकॆंदिद्दाग नानु रम्य बिंदु सरोवरद बळि ऒंदु मणिमय भंडारवन्नु रचिसिद्दॆ. अदन्नु सत्यसंध वृषपर्वन सभॆयल्लि इट्टिद्दॆ. भारत! अदु इन्नू अल्लि इद्दरॆ नानु होगि तॆगॆदुकॊंडु बरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तरेण तु कैलासं मैनाकं पर्वतं प्रति।  
@@ -131,6 +148,11 @@ On the north of the Kailasa peak near the mountains of Mainaka, while the Danava
 <details><summary>Ganguli</summary>
 
 If it be yet existing, I shall come back, O Bharata, with it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदरिंद यशस्विनि पांडवनिगागि ऎल्लर मनस्सन्नू अह्लादिसुव सर्वरत्नभूषित सुंदर सभॆयन्नु निर्मिसुत्तेनॆ
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -183,6 +205,11 @@ I shall then commence the construction of the delightful palace of the Pandavas,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुद्दह! बिंदुसरोवरदल्लि राज यौवनाश्वनु रणदल्लि रिपुगळन्नु संहरिसि इट्ट श्रेष्ठ गदॆयॊंदिदॆ. अदु भारवागिदॆ, दॊड्डदागिदॆ. सुंदर, सुवर्णबिंदुगळिंद अलंकृतगॊंडु सुंदरवागिदॆ. धृडवागिद्दु शतसहस्र सेनॆयल्लि ऎल्लरन्नू संहरिसबल्लद्दु. निनगॆ गांडीववु हेगो हागॆ भीमनिगॆ अदु अनुरूपवादद्दु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -244,6 +271,11 @@ Besides being heavy and strong and variegated with golden knobs, it is capable o
 There is also (in that lake) a large conch-shell called Devadatta of loud sound, that came from Varuna. I shall no doubt give all these to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मत्तु वरुणन सुघोषदिंदॊडगूडिद देवदत्त महाशंखवू इदॆ. इवॆल्लवन्नु निनगॆ तंदु कॊडुत्तेनॆ. अदरल्लि संशयवे इल्ल!” पार्थनल्लि ई रीति मातनाडि आ असुरनु आग्नेय दिक्किनल्लि होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वारुणश्च महाशङ्खो देवदत्तः सुघोषवान्।  
@@ -302,6 +334,11 @@ On the north of Kailasa in the mountains of Mainaka, there is a huge peak of gem
 Near that peak is a delightful lake of the name of Vindu. There, on its banks, previously dwelt king Bhagiratha for many years, desiring to behold the goddess Ganga, since called Bhagirathee after that king's name.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कैलासद उत्तरदल्लि मैनाक पर्वतद कडॆ हिरण्मय शिखरवन्नु हॊंदिद ऒंदु पूजनीय मणिमय महागिरियिदॆ. अल्लिये राज भगीरथनु बहळ वर्षगळु भागीरथि गंगॆयन्नु नोडुत्ता वासिसुत्तिद्द बिंदु ऎंब हॆसरिन रम्य सरोवरविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यशृङ्गः सुमहान् महामणिमयो गिरिः।  
@@ -338,6 +375,11 @@ Near that peak is a delightful lake of the name of Vindu. There, on its banks, p
 <details><summary>Ganguli</summary>
 
 And there, on its banks, O thou best of the Bharatas, Indra the illustrious lord of every created thing, performed one hundred great sacrifices. There, for the sake of beauty, though not according to the dictates of the ordinance, were placed sacrificial stakes made of gems and altars of gold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! अल्लिये महात्म सर्वभूतेश्वरनु याग मंटपद मणिमय स्थंभगळन्नु मत्तु हिरण्मय याग कुंडवन्नु, सुंदरवागि काणलिक्कॆंदे हॊरतु दृष्टांतवन्नु नीडलिक्कल्ल, रचिसि ऒंदु नूरु मुख्य यागगळन्नु माडिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -415,6 +457,11 @@ There, after performing those sacrifices, the thousand-eyed lord of Sachi became
 There the fierce Mahadeva, the eternal lord of every creature, has taken up his abode after having created all the worlds and there he dwelleth, worshipped with reverence by thousands of spirits.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे स्थळदल्लि शचीपति सहस्राक्षनु सिद्धियन्नु पडॆदनु. अल्लिये तिग्मतेजस्वि भूतपतियु सनातन सर्वलोकगळन्नू सृष्टिसि सहस्रारु भूतगळिंद सुत्तुवरॆदु उपासितनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र भूतपतिः सृष्ट्वा सर्वान् लोकान् सनातनः।  
@@ -445,6 +492,11 @@ There the fierce Mahadeva, the eternal lord of every creature, has taken up his 
 There Nara and Narayana, Brahma and Yama and Sthanu the fifth, perform their sacrifices at the expiration of a thousand yugas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिये नर नारायणरु, ब्रह्म, यम, मत्तु ऐदनॆयदागि स्थाणुवु सहस्रयुगगळिगॊम्मॆ सत्रवन्नु नडॆसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरनारायणौ ब्रह्मा यमः स्थाणुश्च पञ्चमः।  
@@ -468,6 +520,11 @@ There Nara and Narayana, Brahma and Yama and Sthanu the fifth, perform their sac
 <details><summary>Ganguli</summary>
 
 There, for the establishment of virtue and religion, Vasudeva, with pious devotion, performed his sacrifices extending for many, many long years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदे स्थळदल्लि वासुदेवनु सहस्रवर्षगळ सत्रवन्नु श्रद्धॆयिंद सततवागि शिष्टरिगॆ कलिसलोसुग आयोजिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -500,6 +557,11 @@ There, for the establishment of virtue and religion, Vasudeva, with pious devoti
 There were placed by Keshava thousands and tens of thousands of sacrificial stakes adorned with golden garlands and altars of great splendour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि केशवनु सहस्रारु संख्यॆगळल्लि सुवर्णमालॆगळिंदलंकृत कंबगळन्नू मत्तु हॊळॆयुत्तिरुव यज्ञवेदिकॆगळन्नू कॊट्टिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुवर्णमालिनो यूपाश्चैत्याश्चाप्यतिभास्वराः ।  
@@ -529,6 +591,11 @@ There were placed by Keshava thousands and tens of thousands of sacrificial stak
 <details><summary>Ganguli</summary>
 
 Going thither, O Bharata, Maya brought back the club and the conch-shell and the various crystalline articles that had belonged to king Vrishaparva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अल्लिगॆ होगि आ राक्षसनु गदॆ, शंख, मत्तु वृषपर्वनल्लिद्द स्फटिक सभाद्रव्यगळॆल्लवन्नू किंकरर सहायदिंद ऎत्तिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -586,6 +653,11 @@ And the great Asura, Maya, having gone thither, possessed himself of the whole o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवॆल्लवन्नू तॆगॆदुकॊंडु बंदु अवनु सुररद्दो ऎंदु तोरुव, अप्रतिम, दिव्य, मणिमय, मूरू लोकगळल्लियू विश्रुत शुभ सभॆय निर्माणदल्लि तॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदाहृत्य च तां चक्रे सोऽसुरोऽप्रतिमां सभाम्।  
@@ -611,6 +683,13 @@ And the great Asura, Maya, having gone thither, possessed himself of the whole o
 He gave unto Bhimasena that best of clubs, and unto Arjuna the most excellent conch-shell at whose sound all creatures trembled in awe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु अप्रतिम गदॆयन्नु भीमसेननिगॆ कॊट्टनु मत्तु अनुत्तम देवदत्त शंखवन्नु पार्थनिगित्तनु. [^bmr_02_003_3_2]
+
+[^bmr_02_003_3_2]: गोरखपुर संपुटदल्लि ई श्लोकद नंतर ई श्लोकार्धविदॆ: यस्य शंखस्य नादेन भूतानि प्रचकंपिरे।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदां च भीमसेनाय प्रवरां प्रददौ तदा।  
@@ -630,6 +709,11 @@ He gave unto Bhimasena that best of clubs, and unto Arjuna the most excellent co
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! नूरु गट्टि स्तंभगळिंद कूडिद आ सभॆयु परिधियल्लि हत्तु साविर किष्कुगळद्दागित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -660,6 +744,11 @@ He gave unto Bhimasena that best of clubs, and unto Arjuna the most excellent co
 <details><summary>Ganguli</summary>
 
 And the palace that Maya built consisted of columns of gold, and occupied, O monarch, an area of five thousand cubits. The palace, possessing an exceedingly beautiful form, like unto that of Agni or Suryya, or Soma, shone in great splendour, and by its brilliance seemed to darken even the bright rays of the sun.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ अति दिव्य सुंदर सभॆयु अग्नि, सूर्य अथवा चंद्रनंतॆ हॊळॆयुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -693,6 +782,11 @@ And the palace that Maya built consisted of columns of gold, and occupied, O mon
 And with the effulgence it exhibited, which was a mixture of both celestial and terrestrial light, it looked as if it was on fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कांतियल्लि सूर्यन कांतियन्नू मीरुत्तिदॆयो ऎंबंतिद्द अदु देवतॆगळ वर्चस्सिनिंद उरियुत्तिदॆयो ऎंबंतॆ हॊळॆयुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिघ्नतीव प्रभया प्रभामर्कस्य भास्वराम् ॥ २४ ॥
@@ -718,6 +812,11 @@ And with the effulgence it exhibited, which was a mixture of both celestial and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अति ऎत्तरद आ विस्तार सुंदर सभॆयु पर्वत अथवा मोडगळंतॆ आकाशवन्नु मुट्टि निंतित्तु मत्तु नोडिदवर आयासवन्नॆल्ल नीगिसुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -757,6 +856,11 @@ And with the effulgence it exhibited, which was a mixture of both celestial and 
 Like unto a mass of new clouds conspicuous in the sky, the palace rose up coming into view of all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तम द्रव्यगळिंद निर्मितवागि मणियुक्त गोडॆगळिंद सुत्तुवरॆयल्पट्ट अदु विश्वकर्मन सुकृतदिंद बहु रत्न मत्तु बहु धनगळिंद भरितवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तमद्रव्यसम्पन्ना रत्नप्राकारतोरणा ।  
@@ -792,6 +896,11 @@ Like unto a mass of new clouds conspicuous in the sky, the palace rose up coming
 Indeed, the palace that the dexterous Maya built was so wide, delightful, and refreshing, and composed of such excellent materials, and furnished with such golden walls and archways, and adorned with so many varied pictures, and was withal so rich and well-built, that in beauty it far surpassed Sudharma of the Dasarha race, or the mansion of Brahma himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मयनु इदक्कॆ नीडिद्द रूप संपन्नतॆगॆ दाशार्हन सुधर्मवागली ब्रह्मन सभॆयागली सरिसाटियागुवंतिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न दाशार्ही सुधर्मा वा ब्रह्मणो वाथ तादृशी।  
@@ -820,6 +929,11 @@ Indeed, the palace that the dexterous Maya built was so wide, delightful, and re
 <details><summary>Ganguli</summary>
 
 And eight thousand Rakshasas called Kinkaras, fierce, huge-bodied and endued with great strength, of red coppery eyes and arrowy ears, well-armed and capable of ranging through the air, used to guard and protect that palace.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मयन आज्ञॆयंतॆ किंकररॆंब हॆसरिन ऎंटु सहस्र राक्षसरु आ सभॆयन्नु कायुत्तिद्दरु. अंतरिक्षचरि घोर, महाकाय, महाबलिगळू आगिद्द अवरु रक्ताक्षरू, पिंगळाक्षरू, शुक्तिकर्णरू, मत्तु प्रहारिगळू आगिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -870,6 +984,11 @@ And eight thousand Rakshasas called Kinkaras, fierce, huge-bodied and endued wit
 <details><summary>Ganguli</summary>
 
 Within that palace Maya placed a peerless tank, and in that tank were lotuses with leaves of dark-coloured gems and stalks of bright jewels, and other flowers also of golden leaves. And aquatic fowls of various species sported on its bosom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ सभॆयल्लि मयनु अप्रतिम वैडूर्यद ऎलॆगळु मत्तु मणियुक्त दंटुगळन्नुळ्ळ कमल, पद्म, सौगंधिका पुष्पगळिंद, पुष्पित नानाविधद नीरु सस्यगळिंद, पंकजगळु, कूर्म मत्स्यगळिंद तुंबि शोभनीयवाद ऒंदु सरोवरवन्नु निर्मिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -935,6 +1054,11 @@ Itself variegated with full-blown lotuses and stocked with fishes and tortoises 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदरॊळगॆ निधानवागि मॆट्टिलुगळु जारिद्दवु, नीरु कॆसरिल्लदॆ शुभ्रवागित्तु. ऎल्ल ऋतुगळल्लियू तुंबिरुत्तित्तु मत्तु अदरल्लिरुव मुक्तबिंदुगळंतिरुव पुष्पगळु मंद मारुतवु बीसलु तेलाडुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्दानिलसमुद्‌धूतां मुक्ताबिन्दुभिराचिताम् ।  
@@ -970,6 +1094,11 @@ Itself variegated with full-blown lotuses and stocked with fishes and tortoises 
 The banks of that tank were overlaid with slabs of costly marble set with pearls. And beholding that tank thus adorned all around with jewels and precious stones, many kings that came there mistook it for land and fell into it with eyes open. Many tall trees of various kinds were planted all around the palace. Of green foliage and cool shade, and ever blossoming, they were all very charming to behold. Artificial woods were laid around, always emitting a delicious fragrance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मणिरत्नगळिंद रचितगॊंड अदन्नु नोडिद कॆलवु पार्थिवरु सरोवरवॆंदु कंडरू गुरुतिसलागदॆ अज्ञानदिंद अदरॊळगॆ बिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मणिरत्नचितां तां तु केचिदभ्येत्य पार्थिवाः।  
@@ -994,6 +1123,11 @@ The banks of that tank were overlaid with slabs of costly marble set with pearls
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ सभॆय सुत्तलू नित्यवू पुष्पवंत, नानाविधद नील शीत नॆरळन्नु नीडुव मनोरम महाद्रुमगळु निंतिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1033,6 +1167,11 @@ The banks of that tank were overlaid with slabs of costly marble set with pearls
 And there were many tanks also that were adorned with swans and Karandavas and Chakravakas (Brahminy ducks) in the grounds lying about the mansion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लॆडॆयल्लियू सुंगंध काननगळु, हंस, बातुकोळि मत्तु चक्रवाक शोभितगॊंड पुष्करणिगळु इद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काननानि सुगन्धीनि पुष्करिण्यश्च सर्वशः।  
@@ -1063,6 +1202,11 @@ And there were many tanks also that were adorned with swans and Karandavas and C
 And the breeze bearing the fragrance of lotuses growing in water and (of those growing on land) ministered unto the pleasure and happiness of the Pandavas. And Maya having constructed such a palatial hall within fourteen months, reported its completion unto Yudhishthira."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मारुत गाळियु नीरु मत्तु नॆलगळल्लि बॆळॆद पुष्पगळॆल्लवुगळ सुवासनॆयन्नु हॊत्तु पांडवर बळि बीसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जलजानां च पद्मानां स्थलजानां च सर्वशः।  
@@ -1083,6 +1227,11 @@ And the breeze bearing the fragrance of lotuses growing in water and (of those g
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीतियागित्तु आ मयनिंद हदिनाल्कु तिंगळुगळल्लि निर्मित सभॆ! संपूर्णवाद नंतर मयनु राज धर्मराजनिगॆ तिळिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईदृशीं तां सभां कृत्वा मासैः परिचतुर्दशैः।  
@@ -1092,6 +1241,11 @@ And the breeze bearing the fragrance of lotuses growing in water and (of those g
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मयासुरने पूरे चौदह महीनोंमें इस प्रकारकी उस अद्‌भुत सभाभवनका निर्माण किया था। राजन्! जब वह बनकर तैयार हो गयी, तब उसने धर्मराजको इस बातकी सूचना दी॥३७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद सभापर्वदल्लि सभापर्वदल्लि सभानिर्माणवॆन्नुव मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

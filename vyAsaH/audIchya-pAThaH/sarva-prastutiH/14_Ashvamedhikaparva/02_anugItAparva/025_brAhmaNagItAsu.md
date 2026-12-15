@@ -14,6 +14,11 @@ title_full = "025 चातुर्होम यज्ञका वर्णन
 
 चातुर्होम यज्ञका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ ब्राह्मण दंपतिगळ संवादवन्नु मुंदुवरॆसि हेळिदुदु (1-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "025 चातुर्होम यज्ञका वर्णन
 <details><summary>Ganguli</summary>
 
 "The Brahmana said, 'In this connection is recited the ancient story of what the institution is of the Chaturhotra (sacrifice). The ordinances are now being duly declared of that in its entirety.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “नाल्कु होतृगळिंद संपन्नवागुव यज्ञवु याव रीतियदॆंदु तिळिसलु ई पुरातन इतिहासवन्नु उदाहरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _ब्राह्मणने कहा—_ प्रिये! इसी व�
 Listen to me, O amiable lady, as I declare this wonderful mystery. The agent, the instrument, the action and Emancipation,--these, O beautiful lady, are the four sacrificing priests by whom the universe is enveloped.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ ऎल्ल विधानगळन्नू विधिवत्तागि उपदेशिसिद्दारॆ. भद्रे! ई उत्तम रहस्यवन्नु हेळुत्तेनॆ. केळु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य सर्वस्य विधिवद् विधानमुपदिश्यते।  
@@ -88,6 +103,11 @@ Listen to me, O amiable lady, as I declare this wonderful mystery. The agent, th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भामिनी! करण, कर्म, कर्ता, मोक्ष इवु नाल्वरे ई जगत्तन्नु आवरिसिरुव चतुर्होतृगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +140,11 @@ Listen to me, O amiable lady, as I declare this wonderful mystery. The agent, th
 Hear in its entirety the assignment of causes (relating to this topic).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई होतृगळ साधनवेनॆन्नुवुदन्नु संपूर्णवागि केळु! मूगु, नालिगॆ, कण्णुगळु, चर्म मत्तु ऐदनॆयदागि किविगळु, मनस्सु मत्तु बुद्धि ई एळु गुणगळिगॆ कारणगळॆंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हेतूनां साधनं चैव शृणु सर्वमशेषतः।  
@@ -146,6 +171,11 @@ Hear in its entirety the assignment of causes (relating to this topic).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गंध, रस, रूप, शब्ध, मत्तु ऐदनॆयदागि स्पर्श हागू मनन माडिकॊळ्ळुवुदु मत्तु तिळिदुकॊळ्ळुवुदु ई एळु कर्मगळिगॆ कारणगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धो रसश्च रूपं च शब्दः स्पर्शश्च पञ्चमः।  
@@ -171,6 +201,11 @@ Hear in its entirety the assignment of causes (relating to this topic).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आघ्राणिसुववनु, तिन्नुववनु, नोडुववनु, मुट्टुववनु मत्तु ऐदनॆयदागि केळुववनु हागू मनन माडुववनु मत्तु तिळियुववनु ई एळु कर्तृविन कारणगळॆंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घ्राता भक्षयिता द्रष्टा वक्ता श्रोता च पञ्चमः।  
@@ -195,6 +230,11 @@ Hear in its entirety the assignment of causes (relating to this topic).
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तम्म तम्म गुणगळुळ्ळ ई इंद्रियगळु शुभाशुभ गुणगळुळ्ळ अनुभवगळन्नु उंटुमाडुत्तवॆ. “नानु निर्गुणनु” ऎंदु तिळिद सप्तेंद्रियगळू मोक्षक्कॆ साधकगळागुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -226,6 +266,11 @@ Hear in its entirety the assignment of causes (relating to this topic).
 The nose, the tongue, the eye, the skin, the ear numbering the fifth, the mind, and the understanding,--these seven should be understood as being caused by (the knowledge of) qualities. Smell, taste, colour, sound, touch, numbering the fifth, the objects of the mind, and the objects of the understanding, these seven are caused by action. He who smells, he who eats, he who sees, he who speaks, he who hears, numbering the fifth, he who thinks, and he who understands--these seven should be known as caused by the agent. Possessed of qualities, these enjoy their own qualities, agreeable or disagreeable. As regards the Soul, that is destitute of qualities. These seven are the causes of Emancipation. With them that are learned and possessed of sufficient understanding, the qualities, which are in the position of deities, eat the oblations, each in its proper place, and agreeably to what has been ordained. The person who is destitute of learning, eating diverse kind of food, becomes seized with the sense of mineness. Digesting food for himself, he becomes ruined through the sense of mineness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तिळिदुकॊंडिरुव विदुषर प्रकार देवतॆगळंतिरुव ई गुणगळु तम्म तम्म स्थानदल्लिद्दुकॊंडु यथाविधियागि हविस्सन्नु भुंजिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुषां बुध्यमानानां स्वं स्वं स्थानं यथाविधि।  
@@ -254,6 +299,11 @@ The nose, the tongue, the eye, the skin, the ear numbering the fifth, the mind, 
 <details><summary>Ganguli</summary>
 
 The eating of food that should not be eaten, and the drinking of wine, ruin him. He destroys the food (he takes), and having destroyed that food, he becomes destroyed himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अविद्वाननु ममत्वदिंद आहारवन्नु भुंजिसुत्तानॆ. तनगागि अडुगॆमाडिकॊळ्ळुववनू कूड ममत्वदिंद नाशहॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -287,6 +337,11 @@ The eating of food that should not be eaten, and the drinking of wine, ruin him.
 The man of learning, however, being possessed of puissance, destroys his food for reproducing it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तिन्नबारदुदन्नु तिन्नुवुदरिंद मत्तु मद्यपानदिंद अवनु नाशवागुत्तानॆ. अवनु अन्नवन्नु नाशमाडुत्तानॆ. नाशगॊंड अन्नवु अवनन्नु नाशगॊळिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभक्ष्यभक्षणं चैव मद्यपानं च हन्ति तम्।  
@@ -311,6 +366,11 @@ The man of learning, however, being possessed of puissance, destroys his food fo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विद्वाननु ईश्वरनंतॆ अन्नवन्नु नाशगॊळिसि पुनः अन्नवन्नु हुट्टिसुत्तानॆ. अवनिगॆ अन्नदिंद सूक्ष्मरूपदल्लि कूड तॊंदरॆयुंटागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +403,11 @@ The man of learning, however, being possessed of puissance, destroys his food fo
 <details><summary>Ganguli</summary>
 
 The minutest transgression does not arise in him from the food he takes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्सिनिंद यावुदन्नु मननमाडिकॊळ्ळुत्तेनो, मातिनिंद एनन्नु हेळुत्तेनो, किविगळिंद एनन्नु केळुत्तेनो, कण्णुगळिंद एनन्नु नोडुत्तेनो, स्पर्शदिंद एनन्नु मुट्टुत्तेनो, मूगिनिंद एनन्नु मूसुत्तेनो इवॆल्लवन्नू आरनॆयदाद मनस्सिन मूलक नियंत्रिसि हविस्सागि होममाडुत्तेनॆ. आग नन्नल्लि गुणवंत पावक हव्यवाहननु प्रज्वलिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -386,6 +451,11 @@ The minutest transgression does not arise in him from the food he takes.
 Whatever is thought of by the mind, whatever is uttered by speech, whatever is heard by the ear, whatever is seen by the eye, whatever is touched by the (sense of) touch, whatever is smelt by the nose, constitute oblations of clarified butter which should all, after restraining the senses with the mind numbering the sixth, be poured into that fire of high merits which burns within the body, viz., the Soul. The sacrifice constituted by Yoga is going on as regards myself. The spring whence that sacrifice proceeds is that which yields the fire of knowledge. The upward life-wind Prana is the Stotra of that sacrifice. The downward life-wind Apana is its Sastra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मज्ञानवन्नु मनस्सिनल्लि हुट्टिसुव ई नन्न योगयज्ञवु नडॆयुत्तिदॆ. ई यज्ञदल्लि प्राणवे स्तोत्रवु. अपानवे शस्त्रवु. सर्वत्यागवे दक्षिणॆयु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योगयज्ञः प्रवृत्तो मे ज्ञानवह्निप्रदोद्भवः।  
@@ -423,6 +493,13 @@ Whatever is thought of by the mind, whatever is uttered by speech, whatever is h
 The renunciation of everything is the excellent Dakshina of that sacrifice. Consciousness, Mind, and Understanding--these becoming Brahma, are its Hotri, Adhwaryyu, and Udgatri. The Prasastri, his Sastra, is truth. Cessation of separate existence (or Emancipation) is the Dakshina.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्मगळन्नु सूचिसुव मनस्से ई यज्ञदल्लि ब्रह्म, मत्तु आत्मवु होतृवु. स्तुतिमाडुववने अध्वर्यु. सत्यवे प्रशास्तन शस्त्र. अपवर्ग मोक्षवे इदर दक्षिणॆ. [^bmr_14_025_25_1]
+
+[^bmr_14_025_25_1]: कर्तानुमंता ब्रह्मात्मा होताध्वर्युः कृतस्तुतिः।   ऋतं प्रशास्ता तच्छस्त्रमपवर्गोऽस्य दक्षिणा।।   ऎंब पाठांतरविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्तानुमन्ता ब्रह्मात्मा होताध्वर्युः कृतस्तुतिः।  
@@ -447,6 +524,11 @@ The renunciation of everything is the excellent Dakshina of that sacrifice. Cons
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नारायणनन्नु तिळिदवरु इदक्कॆ संबंधिसिद ऋक्कन्नु हेळुत्तारॆ. हिंदॆ नारायणदेवनिगॆ पशुगळन्नु कट्टिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -486,6 +568,11 @@ In this connection, people conversant with Narayana recite some Richs. Unto the 
 [^g14_14_25_1_n4]: i.e., truth is the Sastra of the Prasastri.
 
 [^g14_14_25_1_n5]: Narayana is taken by Nilakantha to stand here for either the Veda or the Soul. The animals offered up to Narayana in days of old were the senses offered up as sacrifices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीरु! अदक्कॆ निदर्शनवागि सामवन्नु हाडुत्तारॆ. देव नारायणने सर्वात्मनु ऎन्नुवुदन्नु तिळिदुको!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -531,6 +618,11 @@ In this connection, people conversant with Narayana recite some Richs. Unto the 
 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अनुगीतायां ब्राह्मणगीता ऎन्नुव इप्पत्तैदने अध्यायवु.
+</details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>
 

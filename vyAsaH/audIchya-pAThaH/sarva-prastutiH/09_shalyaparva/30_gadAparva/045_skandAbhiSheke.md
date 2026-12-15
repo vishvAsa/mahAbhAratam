@@ -14,6 +14,11 @@ title_full = "045 स्कन्दका अभिषेक और उनक�
 
 स्कन्दका अभिषेक और उनके महापार्षदोंके नाम, रूप आदिका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+स्कंदनिगॆ देवसेनपत्याभिषेक (1-110).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "045 स्कन्दका अभिषेक और उनक�
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "Collecting all articles as laid down in the scriptures for the ceremony of investiture, Brihaspati duly poured libations on the blazing fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर बृहस्पतियु शास्त्रसम्मतवाद ऎल्ल अभिषेकसामाग्रिगळन्नू संग्रहिसि यथाविधियागि अग्नियल्लि समित्तु-तुप्पगळ आहुतिगळन्नित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Himavat gave a seat which was adorned with many costly gems. Kartikeya was made to sit on that auspicious and best of seats decked with excellent gems. The gods brought thither all kinds of auspicious articles, with due rites and mantras, that were necessary for a ceremony of the kind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग हिमवतनु नीडिद्द मणिप्रवरशोभित दिव्यरत्नगळिंद अलंकृत दिव्य परमासनदल्लि कुमारनन्नु कुळ्ळिरिसि देवगणगळु विधिवत्तागि मंत्रपूर्वकवागि अभिषेकक्कॆ बेकागुव सर्व मंगलद्रव्यगळन्नू हिडिदु बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो हिमवता दत्ते मणिप्रवरशोभिते।  
@@ -98,6 +113,11 @@ Himavat gave a seat which was adorned with many costly gems. Kartikeya was made 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! जनाधिप! महावीर्य इंद्र मत्तु विष्णु, सूर्य-चंद्ररु, धाता-विधातरु, अनिल-अनलरु, पूष्णा-भगार्यमरु, अंश-विवस्वतरु, धीमान् रुद्रनॊंदिगॆ मित्र-वरुणरु, रुद्र-वसु-आदित्य-अश्विनियरिंद सुत्तुवरॆयल्पट्ट प्रभु रुद्र, विश्वेदेवरु, मरुतरु, साध्यरु, पितृगळु, गंधर्वरु, अप्सरॆयरु, यक्षरु, राक्षसरु, पन्नगगळु, असंख्य देवर्षिगळु, ब्रह्मर्षि श्रेष्ठरु, वैखानसरु, वालखिल्यरु, याय्वाहाररु, मरीचिपरु, भृगुगळु, आंगीरसरु, महात्म यतिगळु, सर्व विद्याधररु, पुण्ययोगसिद्धरु, महातपस्वि पुलस्त्य-पुलह-अंगिरस-कश्यप-अत्रि-मरीचि-भृगुगळिंद आवृतनाद पितामह, क्रतु, हर, प्रचेतसरु, मनु, दक्ष, ऋतुगळु, ग्रहगळु, नक्षत्रगळु, मूर्तिमत्ताद नदिगळु मत्तु सनातन वेदगळु, समुद्र-सरोवरगळु, विविध तीर्थगळु, पृथ्वि-आकाश-दिक्कु-वृक्षगळु, देवमातॆ अदिति, ह्री, श्री, स्वाहा, सरस्वती, उपा, शची, सिनीवाली, अनुमति, कुहू, राका, दिषणा, मत्तु अन्य देवपत्नियरु, हिमवंत, विंध्य मत्तु अनेक शिखरगळ मेरु, अनुचररॊंदिगॆ ऐरावत, कला, काष्ठ, मास, पक्ष, ऋतु, रात्रि, हगलु, कुदुरॆगळल्लि श्रेष्ठ उच्छैश्रवस्, नागराज वासुकि, अरुण, गरुड, औषधियुक्त वृक्षगळु, भगवान् धर्मदेव, काल, यम, मृत्यु, यमन अनुयायिगळु - इवरॆल्लरू कुमारन अभिषेखार्थवागि अल्लि नॆरॆदिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +300,11 @@ All of them came to that ceremony for investing Kartikeya with the status of gen
 All the denizens of heaven, O king, brought there everything necessary for the ceremony and every auspicious article.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ऎल्ल दिवौकसरू अभिषेकक्कागि मंगल द्रव्यगळ पात्रॆगळन्नु हिडिदु ऎल्लॆडॆ निंतिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जगृहुस्ते तदा राजन् सर्व एव दिवौकसः।  
@@ -310,6 +335,11 @@ All the denizens of heaven, O king, brought there everything necessary for the c
 <details><summary>Ganguli</summary>
 
 Filled with joy, the denizens of heaven made that high-souled youth, that terror of the Asuras, the generalissimo of the celestial forces, after pouring upon his head the sacred and excellent water of the Sarasvati from golden jars that contained other sacred articles needed for the purpose.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! दिव्यसंभारसंयुक्त कांचन कलशगळल्लि सरस्वतिये मॊदलाद पुण्य तीर्थगळन्नु तुंबिसि संप्रहृष्ट दिवौकसरु असुररिगॆ भयंकरनाद महात्म कुमारनन्नु सेनापतियन्नागि अभिषेकिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -345,6 +375,11 @@ Filled with joy, the denizens of heaven made that high-souled youth, that terror
 The Grandsire of the worlds, Brahman, and Kasyapa of great energy, and the others (mentioned and) not mentioned, all poured water upon Skanda even as, O monarch, the gods had poured water on the head of Varuna, the lord of waters, for investing him with dominion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! हिंदॆ जलेश्वर वरुणनन्नु हेगॆ अभिषेकिसिद्दरो हागॆ लोकपितामह भगवान् ब्रह्म, महातेजस्वि कश्यप मत्तु इल्लि हॆसरिसद अन्यरु कुमारनन्नु अभिषेकिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा यथा महाराज वरुणं वै जलेश्वरम्।  
@@ -377,6 +412,11 @@ The Grandsire of the worlds, Brahman, and Kasyapa of great energy, and the other
 <details><summary>Ganguli</summary>
 
 The lord Brahman then, with a gratified heart, gave unto Skanda four companions, possessed of great might, endued with speed like that of the wind, crowned with ascetic success, and gifted with energy which they could increase at will. They were named Nandisena and Lohitaksha and Ghantakarna and Kumudamalin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन मेलॆ प्रीतनाद वातरंहस प्रभुवु कुमारनिगॆ बेकाद वीर्यसंपत्तन्नु पडॆदुकॊळ्ळबल्ल बलशाली नाल्कु सिद्धरन्नु महा पारितोषवागि कॊट्टनु. नंदिषेण, लोहिताक्ष, घंटकर्णा मत्तु कुमुदमालिनि इवरे कुमारन विख्यात नाल्वरु अनुचररु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -415,6 +455,11 @@ The lord Brahman then, with a gratified heart, gave unto Skanda four companions,
 The lord Sthanu, O monarch, gave unto Skanda a companion possessed of great impetuosity, capable of producing a hundred illusions, and endued with might and energy that he could enhance at will. And he was the great destroyer of Asuras. In the great battle between the gods and the Asuras, this companion that Sthanu gave, filled with wrath, slew, with his hands alone, fourteen millions of Daityas of fierce deeds. The gods then made over to Skanda the celestial host, invincible, abounding with celestial troops, capable of destroying the enemies of the gods, and of forms like that of Vishnu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! आग स्थाणुवु महावेगयुक्त, नूरारु मायॆगळन्नु अरितिद्द, बेकाद वीर्यबलगळन्नु पडॆयबल्ल, सुरारिगळन्नु संहरिसबल्ल कामनन्नु स्कंदनिगॆ महा पारितोषवागि नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र स्थाणुर्महातेजा महापारिषदं प्रभुः ॥ २५ ॥  
@@ -444,6 +489,11 @@ The lord Sthanu, O monarch, gave unto Skanda a companion possessed of great impe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ भीमकर्मिये देवासुर युद्धदल्लि संक्रुद्धनागि तन्न ऎरडु बाहुगळिंदले हदिनाल्कु दशलक्ष दैत्यरन्नु संहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि देवासुरे युद्धे दैत्यानां भीमकर्मणाम्।  
@@ -465,6 +515,11 @@ The lord Sthanu, O monarch, gave unto Skanda a companion possessed of great impe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये देवतॆगळु अवनिगॆ नैरृत्तरिंद कूडिद्द देवशत्रुगळन्नु नाशपडिसबल्ल, अजेयवाद विश्वरूपिणी सेनॆयन्नु ऒप्पिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +550,11 @@ The lord Sthanu, O monarch, gave unto Skanda a companion possessed of great impe
 <details><summary>Ganguli</summary>
 
 The gods then, with Vasava at their head, and the Gandharvas, the Yakshas, the Rakshasas, the Munis, and the Pitris, all shouted, 'Victory (to Skanda)!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासवनॊंदिगॆ सर्व देवतॆगळू, गंधर्व-यक्ष-राक्षसरू, मुनि-पितृगळू जयकार माडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -528,6 +588,11 @@ The gods then, with Vasava at their head, and the Gandharvas, the Yakshas, the R
 Then Yama gave him two companions, both of whom resembled Death, Unmatha and Pramatha, possessed of great energy and great splendour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यमनु स्कंदनिगॆ यम-कालरंतिद्द उन्माथ-प्रमाथरॆंब इब्बरु महावीर्य महाद्युती अनुचररन्नु कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रादादनुचरौ यमः कालोपमावुभौ।  
@@ -559,6 +624,11 @@ Then Yama gave him two companions, both of whom resembled Death, Unmatha and Pra
 Endued with great prowess, Surya, with a gratified heart, gave unto Kartikeya two of his followers named Subhraja and Bhaswara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रतापवान् सूर्यनु प्रीतियिंद कार्तिकेयनिगॆ सूर्यानुयायिगळागिद्द सुभ्राज-भास्कररन्नु ऒप्पिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुभ्राजो भास्वरश्चैव यौ तौ सूर्यानुयायिनौ।  
@@ -584,6 +654,11 @@ Endued with great prowess, Surya, with a gratified heart, gave unto Kartikeya tw
 Soma also gave him two companions, Mani and Sumani, both of whom looked like summits of the Kailasa mountain and always used white garlands and white unguents.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सोमनु कैलासशृंगदंतिद्द, श्वेतमालॆ-लेपनगळन्नु धरिसिद्द मणि-सुमणि ऎन्नुव इब्बरु अनुचररन्नु नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कैलासशृङ्गसंकाशौ श्वेतमाल्यानुलेपनौ ।  
@@ -607,6 +682,11 @@ Soma also gave him two companions, Mani and Sumani, both of whom looked like sum
 <details><summary>Ganguli</summary>
 
 Agni gave unto him two heroic companions, grinders of hostile armies, who were named Jwalajihbha and Jyoti.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हुताशननु तन्न मगनिगॆ ज्वालाजिह्व मत्तु ज्योति ऎन्नुव इब्बरु शूर परसैन्य प्रमथिगळन्नु अनुचररन्नागि कॊट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -641,6 +721,11 @@ Agni gave unto him two heroic companions, grinders of hostile armies, who were n
 Ansa gave unto Skanda of great intelligence five companions, Parigha, and Vata, and Bhima of terrible strength, and Dahati and Dahana, both of whom were exceedingly fierce and possessed of great energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंशनू कूड परिघ, वट, महाबल भीम, दहति, मत्तु दहन ऎन्नुव प्रचंड वीरसमन्वित ऐवरन्नु अनुचररन्नागि धीमत स्कंदनिगॆ नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिघं च वटं चैव भीमं च सुमहाबलम्।  
@@ -672,6 +757,11 @@ Ansa gave unto Skanda of great intelligence five companions, Parigha, and Vata, 
 <details><summary>Ganguli</summary>
 
 Vasava that slayer of hostile heroes, gave unto Agni's son two companions, Utkrosa and Panchaka, who were armed respectively with thunder-bolt and club.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परवीरह वासवनु उत्क्रोश मत्तु पंकज ऎन्नुव इब्बरु वज्र-दंडधारिगळन्नु अनलपुत्रनिगॆ नीडिदनु. अवरिब्बरू समरदल्लि अनेक महेंद्र शत्रुगळन्नु संहरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -708,6 +798,11 @@ Vasava that slayer of hostile heroes, gave unto Agni's son two companions, Utkro
 These had in battle slain innumerable enemies of Shakra. The illustrious Vishnu gave unto Skanda three companions, Chakra and Vikrama and Sankrama of great might.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महायशस्वि विष्णुवु स्कंदनिगॆ चक्र, विक्रमक मत्तु महाबल संक्रम ई मूवरु अनुचररन्नु नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्रं विक्रमकं चैव संक्रमं च महाबलम्।  
@@ -731,6 +826,11 @@ These had in battle slain innumerable enemies of Shakra. The illustrious Vishnu 
 <details><summary>Ganguli</summary>
 
 The Ashvinis, O bull of Bharata's race, with gratified hearts, gave unto Skanda two companions Vardhana and Nandana, who had mastered all the sciences.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अश्विनियरु प्रीतियिंद स्कंदनिगॆ सर्वविद्याविशारदराद वर्धन मत्तु नंदनरन्नु नीडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -758,6 +858,11 @@ The Ashvinis, O bull of Bharata's race, with gratified hearts, gave unto Skanda 
 The illustrious Dhatri gave unto that high-souled one five companions, Kunda, Kusuma, Kumuda, Damvara and Adamvara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महात्मनिगॆ धातनु कुंदन, कुसुम, कुमुद मत्तु महायशराद डंबर-आडंबररन्नु नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुन्दं च कुसुमं चैव कुमुदं च महायशाः।  
@@ -781,6 +886,11 @@ The illustrious Dhatri gave unto that high-souled one five companions, Kunda, Ku
 <details><summary>Ganguli</summary>
 
 Tvashtri gave unto Skanda two companions named Chakra and Anuchakra, both of whom were endued with great strength.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+त्वष्टनु स्कंदन अनुचररन्नागि श्रेष्ठ-बलोत्कट-मेषद मुखवुळ्ळ-बलशाली वक्र-अनुवक्ररन्नु नीडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -815,6 +925,11 @@ Tvashtri gave unto Skanda two companions named Chakra and Anuchakra, both of who
 The lord Mitra gave unto the high-souled Kumara two illustrious companions named Suvrata and Satyasandha, both of whom were endued with great learning and ascetic merit, possessed of agreeable features, capable of granting boons and celebrated over the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभु मित्रनु महात्म कुमारनिगॆ महात्मरू, तपोविद्याधररू आद सुव्रत मत्तु सत्यसंधरन्नु नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुव्रतं सत्यसंधं च ददौ मित्रो महात्मने।  
@@ -845,6 +960,11 @@ The lord Mitra gave unto the high-souled Kumara two illustrious companions named
 <details><summary>Ganguli</summary>
 
 Vidhatri gave unto Kartikeya two companions of great celebrity, the high-souled Suprabha and Subhakarman.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विधातनु कार्तिकेयनिगॆ मूरुलोकगळल्लि विश्रुतराद, नोडलु सुंदररागिद्द, लोकविश्रुत सुप्रभ मत्तु महात्म शुभकर्मरन्नु नीडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -878,6 +998,11 @@ Vidhatri gave unto Kartikeya two companions of great celebrity, the high-souled 
 Pushan gave him, O Bharata, two companions, Panitraka and Kalika, both endued with great powers of illusion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! पूषनु कार्तिकेयनिगॆ पालितक मत्तु कालिकरॆंब इब्बरु महा मायाविगळन्नु पार्षदरन्नागि नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाणीतकं कालिकं च महामायाविनायुभौ ॥ ४३ ॥  
@@ -907,6 +1032,11 @@ Pushan gave him, O Bharata, two companions, Panitraka and Kalika, both endued wi
 <details><summary>Ganguli</summary>
 
 Vayu gave him, O best of the Bharatas, two companions, Vala and Ativala, endued with great might and very large mouths.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! वायुवु कार्तिकेयनिगॆ महामुखगळुळ्ळ महाबलशाली बल मत्तु अतिबलरन्नु कॊट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -940,6 +1070,11 @@ Vayu gave him, O best of the Bharatas, two companions, Vala and Ativala, endued 
 Varuna, firmly adhering to truth, gave him Ghasa and Atighasa of great might and possessed of mouths like those of whales.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यसंगर वरुणनु तिमिंगिलगळ मुखवुळ्ळ महाबलशाली घस मत्तु अतिघसरन्नु कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमं चातियमं चैव तिमिवक्त्रौ महाबलौ ॥ ४५ ॥  
@@ -969,6 +1104,11 @@ Varuna, firmly adhering to truth, gave him Ghasa and Atighasa of great might and
 <details><summary>Ganguli</summary>
 
 Himavat gave unto Agni's son two companions, O King, Suvarchas and Ativarchas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! हिमवाननु हुताशनसुतनिगॆ महात्म सुवर्चस मत्तु हागॆये अतिवर्चसरन्नु कॊट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1002,6 +1142,11 @@ Himavat gave unto Agni's son two companions, O King, Suvarchas and Ativarchas.
 Meru, O Bharata, gave him two companions named Kanchana and Meghamalin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! मेरुवु अग्निपुत्रनिगॆ महात्म कांचन मत्तु मेघमालिनियरन्नु अनुचररन्नागि कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काञ्चनं च महात्मानं मेघमालिनमेव च ॥ ४७ ॥  
@@ -1031,6 +1176,11 @@ Meru, O Bharata, gave him two companions named Kanchana and Meghamalin.
 <details><summary>Ganguli</summary>
 
 Manu also gave unto Agni's son two others endued with great strength and prowess, Sthira and Atisthira.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवरल्लदे मेरुवु महात्म अग्निपुत्रनिगागि महाबलपराक्रमगळुळ्ळ स्थिर मत्तु अतिस्थिररिब्बरन्नू कॊट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1064,6 +1214,11 @@ Manu also gave unto Agni's son two others endued with great strength and prowess
 Vindhya gave unto Agni's son two companions named Uschrita and Agnisringa both of whom fought with large stones.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विंध्यनु अग्निपुत्रनिगॆ दॊड्ड बंडॆगळिंद युद्धमाडबल्ल उच्चित्र मत्तु जातिश्रुंगरन्नु पारिषदरन्नागि कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उच्छृङ्गं चातिशृङ्गं च महापाषाणयोधिनौ ॥ ४९ ॥  
@@ -1093,6 +1248,11 @@ Vindhya gave unto Agni's son two companions named Uschrita and Agnisringa both o
 <details><summary>Ganguli</summary>
 
 Ocean gave him two mighty companions named Sangraha and Vigraha, both armed with maces.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+समुद्रनू कूड अग्निपुत्रनिगॆ गदाधरराद संग्रह मत्तु विग्रहरन्नु महापार्षदरन्नागि कॊट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1126,6 +1286,11 @@ Ocean gave him two mighty companions named Sangraha and Vigraha, both armed with
 Parvati of beautiful features gave unto Agni's son Unmada and Pushpadanta and Sankukarna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुभदर्शनॆ पार्वतियु अग्निपुत्रनिगॆ उन्माद, पुष्पदंत मत्तु शंकुकर्णरन्नु कॊट्टळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उन्मादं शङ्कुकर्णं च पुष्पदन्तं तथैव च ॥ ५१ ॥  
@@ -1155,6 +1320,11 @@ Parvati of beautiful features gave unto Agni's son Unmada and Pushpadanta and Sa
 <details><summary>Ganguli</summary>
 
 Vasuki, the king of the snakes, O tiger among men, gave unto the son of Agni two snakes named Jaya and Mahajaya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! पन्नगेश्वर वासुकियु ज्वलनसूनुविगॆ जय मत्तु महाजयरॆंब नागरन्नु कॊट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1190,6 +1360,11 @@ Vasuki, the king of the snakes, O tiger among men, gave unto the son of Agni two
 Similarly the Saddhyas, the Rudras, the Vasus, the Pitris, the Seas, the Rivers, and the Mountains, all endued with great might, gave commanders of forces, armed with lances and battle-axes and decked with diverse kinds of ornaments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये साध्यरु, रुद्ररु, वसुगळु, पितृगळु, सागरगळु, नदिगळु, मत्तु महाबल गिरिगळु सेनागणाध्यक्षनिगॆ शूल-पट्टिशगळन्नु हिडिदिद्द, नाना वेषविभूषित दिव्य प्रहरिगळन्नु कॊट्टरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं साध्याश्च रुद्राश्च वसवः पितरस्तथा ॥ ५३ ॥  
@@ -1219,6 +1394,11 @@ Similarly the Saddhyas, the Rudras, the Vasus, the Pitris, the Seas, the Rivers,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विविध आयुधसंपन्नरू विचित्र आभरण-कवचधारिगळू आद स्कंदन अन्य सैनिकर हॆसरुगळन्नु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1292,6 +1472,11 @@ Listen now to the names of those other combatants armed with diverse weapons and
 They were Sankukarna, Nilkumbha, Padmai, Kumud, Ananta, Dwadasabhuja, Krishna, Upakrishnaka, Ghranasravas, Kapiskandha, Kanchanaksha, Jalandhama, Akshasantarjana, Kunadika, Tamobhrakrit, Ekaksha, Dwadasaksha, Ekajata, Sahasravahu, Vikata, Vyaghraksha, Kshitikampana, Punyanaman, Sunaman, Suvaktra, Priyadarsana, Parisruta, Kokonada, Priyamalyanulepana, Ajodara, Gajasiras, Skandhaksha, Satalochana, Jwalajibha, Karala, Sitakesa, Jati, Hari, Krishnakesa, Jatadhara, Chaturdanshtra, Ashtajihva, Meghananda, Prithusravas, Vidyutaksha, Dhanurvaktra, Jathara, Marutasana, Udaraksha, Rathaksha, Vajranabha, Vasurprabha, Samudravega, Sailakampin, Vrisha, Meshapravaha, Nanda, Upadanka, Dhumra, Sweta, Kalinga, Siddhartha, Varada, Priyaka, Nanda, Gonanda, Ananda, Pramoda, Swastika, Dhruvaka, Kshemavaha, Subala, Siddhapatra, Govraja, Kanakapida, Gayana, Hasana, Vana, Khadga, Vaitali, Atitali, Kathaka, Vatika, Hansaja, Pakshadigdhanga, Samudronmadana, Ranotkata, Prashasa, Swetasiddha, Nandaka, Kalakantha, Prabhasa, Kumbhandaka, Kalakaksha, Sita, Bhutalonmathana, Yajnavaha, Pravaha, Devajali, Somapa, Majjala, Kratha Tuhara Chitradeva, Madhura, Suprasada, Kiritin, Vatsala, Madhuvarna, Kalasodara, Dharmada, Manma, Thakara, Suchivaktra, Swetavaktra, Suvaktra, Charuvaktra, Pandura, Dandavahu, Suvahu, Rajas, Kokilaka, Achala, Kanakaksha, Valakarakshaka, Sancharaka, Kokanada, Gridhrapatra, Jamvuka, Lohajvaktra, Javana, Kumbhavaktra, Kumbhaka, Mundagriva, Krishnaujas, Hansavaktra, Candrabha, Panikurchas, Samvuka, Panchavaktra, Sikshaka, Chasavaktra, Jamvuka, Kharvaktra, and Kunchaka.
 
 Besides these, many other high-souled and mighty companions, devoted to ascetic austerities and regardful of Brahmanas, were given unto him by the Grandsire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शंकुकर्ण, निकुंभ, पद्म, कुमुद, अनंत, द्वादशभुज, कृष्ण, उपकृष्ण, द्रोणश्रव, कपिस्कंध, कांचनाक्ष, जलंधम, अक्ष, संतर्जन, कुनदीक, तमोभ्रकृत्, एकाक्ष, द्वादशाक्ष, एकजट, प्रभु, सहस्रबाहु, विकट, व्याघ्राक्ष, क्षितिकंपन, पुण्यनाम, सुनाम, सुवक्त्र, प्रियदर्शन, परिश्रुत, कोकनद, प्रियमाल्यानुलेपन, अजोदर, गजशिर, स्कंधाक्ष, शतलोचन, ज्वालजिह्व, कराल, सितकेश, जटी, हरि, चतुर्दंष्ट्र, अष्टजिह्व, मेघनाद, पृथुश्रव, विद्युदक्ष, धनुव्रक्त्र, जठर, मारुताशन, उदराक्ष, झुषाक्ष, वज्रनाभ, वसुप्रभ, समुद्रवेग, शैलकंपी, पुत्रमेष, प्रवाह, नंद, उपनंदक, धूम्र, श्वेत, कलिंग, सिद्धार्थ, वरद, प्रियक, नंद, प्रतापवान् गोनंद, आनंद, प्रमोद, स्वस्तिक, ध्रुवक, क्षेमवाप, सुजात, सिद्धयात्र, गोव्रज, कनकापीड, महापारिदेश्वर, गायन, हसन, बाण, वीर्यवान् खड्ग, वैताली, जातिताली, कतिक, अतिक, हंसज, पंकदिग्धांग, समुद्र, उन्मादन, रणोत्कट, प्रहास, श्वेतशीर्ष, नंदक, कालकंठ, प्रभास, कुंभांडक, अपर, कालकाक्ष, सित, भूतलोन्मथ, यज्ञवाह, प्रवाह, देवयाजी, सोमप, सजाल, महातेज क्रथ, अक्रथ, तुहन, तुहान, वीर्यवान् चित्रदेव, मधुर, सुप्रसाद, किरीटी, महाबल, मसन, मधुवर्ण, कलशोदर, धमंत, मन्मथकर, वीर्यवान् सूचीवक्त्र, श्वेतवक्त्र, सुवक्त्र, चारुवक्त्र, पांडुर, दंडबाहु, सुबाहु, रज, कोकिल, अचल, कनकाक्ष, बालानामयिक, प्रभु, संचारक, कोकनद, गृध्रवक्त्र, जंबुक, लोहाशवक्त्र, जठर, कुंभवक्त्र, कुंडक, मद्गुग्रीव, कृष्णौज, हंसवक्त्र, चंद्रभ, पाणिकूर्म, शंबूक, पंचवक्त्र, शिक्षक, चाषवक्त्र, जंबूक, शाकवक्त्र, मत्तु कुंडक.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1406,6 +1591,11 @@ Besides these, many other high-souled and mighty companions, devoted to ascetic 
 Some of them were in youth; some were old and some, O Janamejaya, were very young in years. Thousands upon thousands of such came to Kartikeya. They were possessed of diverse kinds of faces.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ ऎल्ल महात्मरू योगयुक्तरू सतत ब्राह्मणप्रियरू आगिद्दरु. महात्म पितामहनु नीडिद महा पारिषदरू बाल-युवक-वृद्ध पारिषदरू सहस्रारु संख्यॆगळल्लि कुमारन सेवॆयल्लि निरतरागिद्दरु. जनमेजय! नानाविधद मुखगळिद्द अवर कुरितु हेळुत्तेनॆ केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योगयुक्ता महात्मानः सततं ब्राह्मणप्रियाः।  
@@ -1465,6 +1655,11 @@ Listen to me, O Janamejaya, as I describe them! Some had faces like those of tor
 <details><summary>Ganguli</summary>
 
 The faces of some were very long, O Bharata.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आमॆ-कोळिय मुखदवरु, मॊल-गूबॆय मुखदवरु, कत्तॆ-ऒंटॆय मुखदवरु, हंदिय मुखदवरु, मनुष्य-आडिन मुखदवरु, मॊलद मुखदवरु, सृगालद मुखवुळ्ळवरु, भयंकर मॊसळॆय मुखवुळ्ळवरु, शिंशुमारद मुखवुळ्ळवरु, बॆक्कु-मॊलगळ मुखवुळ्ळवरु, उद्दनॆय मुखवुळ्ळवरु, मुंगसि-गूबॆय मुखवुळ्ळवरु, नायिय मुखवुळ्ळवरु, कागॆ-इलिगळ मुखवुळ्ळवरु, नविलिन मुखवुळ्ळवरु, मीनु-आडुगळ मुखवुळ्ळवरु, कुरि-ऎम्मॆगळ मुखवुळ्ळवरु, भयंकर आनॆगळ मुखवुळ्ळवरु, गरुडन मुखवुळ्ळवरु, खड्गदंतह मुखवुळ्ळवरु, तोळ-कागॆगळ मुखवुळ्ळवरु, गोवु-कत्तॆ-ऒंटॆगळ मुखवुळ्ळवरु, काडुबॆक्किन मुखदवरू इद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1546,6 +1741,11 @@ Some, again, had faces like those of dogs, and wolves, and hares, and owls, and 
 Possessed of large stomachs and large legs and limbs, some had eyes like stars. The faces of some resembled those of pigeons and bulls.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! कॆलवरिगॆ दॊड्ड दॊड्ड हॊट्टॆ-कालुगळिद्दवु. कॆलवरिगॆ नक्षत्रगळंतॆ हॊळॆयुव कण्णुगळिद्दवु. कॆलवर मुखगळु पारिवाळगळंतिद्दरॆ इन्नु कॆलवरिगॆ ऎत्तिन मुखगळिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोखरोष्ट्रमुखाश्चान्ये वृषदंशमुखास्तथा ।  
@@ -1571,6 +1771,11 @@ Possessed of large stomachs and large legs and limbs, some had eyes like stars. 
 Other had faces like those of kokilas and hawks and tittiras and lizards.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अन्यरु कोकिलवदनरू, गिडुग-अग्निपक्षिगळ मुखगळुळ्ळवरू, ओतिकेतद मुखवुळ्ळवरू आगिद्दु धूळिल्लद शुभ्र वस्त्रगळन्नु धरिसिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पारावतमुखाश्चान्ये तथा वृषमुखाः परे।  
@@ -1590,6 +1795,11 @@ Other had faces like those of kokilas and hawks and tittiras and lizards.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हाविन मुखदवरु, शूलमुखरु, चंडवक्त्ररु, शताननरु, नागरहाविन मुखदवरु मत्तु हागॆये गोविन मूगन्नु हॊंदिद्द अवरु नारुमडिगळन्नु धरिसिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1614,6 +1824,11 @@ Other had faces like those of kokilas and hawks and tittiras and lizards.
 <details><summary>Ganguli</summary>
 
 Some were clad in white robes. Some had faces like those of snakes. The faces of some resembled those of porcupines.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नाना सर्पगळिंद विभूषितराद अवरु दॊड्ड हॊट्टॆयुळ्ळवरू, बडकलु देहदवरू, दप्प अंगांगगळु मत्तु सण्ण हॊट्टॆयवरु, गिड्ड कत्तुळ्ळवरू, महाकिवियुळ्ळवरू आगिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1641,6 +1856,11 @@ Some were clad in white robes. Some had faces like those of snakes. The faces of
 Indeed, some had frightful and some very agreeable faces; some had snakes for their clothes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! गजेंद्र चर्म-कृष्णाजिनगळन्नु उडुपागि उट्टिद्दरु. कॆलवर मुखगळु भुजगळल्लिद्दरॆ इन्नु कॆलवर मुखगळु हॊट्टॆयल्लिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ह्रस्वग्रीवा महाकर्णा नानाव्यालविभूषणाः ।  
@@ -1660,6 +1880,11 @@ Indeed, some had frightful and some very agreeable faces; some had snakes for th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनेकर मुखगळु देहद नानाकडॆगळल्लिद्दवु: बॆन्निनल्लि मुखगळिद्दवु, बायिय पक्कदल्लि मुखगळिद्दवु, मॊणकालिनल्लि मुखगळिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1684,6 +1909,11 @@ Indeed, some had frightful and some very agreeable faces; some had snakes for th
 <details><summary>Ganguli</summary>
 
 The faces as also the noses of some resembled those of cows. Some had large limbs protruding stomachs but other limbs very lean; some had large limbs but lean stomachs. The necks of some were very short and the ears of some were very large. Some had diverse kinds of snakes for their ornaments.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवु गणेश्वर मुखगळु कीट-पतंगगळंतॆ इद्दवु. अन्यर मुखगळु हावुगळंतिद्दवु. अनेक बाहु-शिर-हॊट्टॆगळिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1731,6 +1961,11 @@ The faces as also the noses of some resembled those of cows. Some had large limb
 Some were clad in skins of large elephants, and some in black deer-skins. The mouths of some were on their shoulders. Some had mouths on their stomachs, some on their backs, some on their cheeks, some on their calves, and some on their flanks, and the mouths of many were placed on other parts of their bodies. The faces of many amongst those leaders of troops were like those of insects and worms. The mouths of many amongst them were like those of diverse beasts of prey.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरिगॆ वृक्षगळंतॆ नानाभुजगळिद्दवु. इन्नु कॆलवर तलॆगळु कटीप्रदेशदल्लिद्दवु. नागर हाविन हॆडॆय मुखगळिद्दवु. नाना गुल्मगळल्लि वासिसुवरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भुजङ्गभोगवदना नानागुल्मनिवासिनः ।  
@@ -1750,6 +1985,11 @@ Some were clad in skins of large elephants, and some in black deer-skins. The mo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नारुमडिगळन्नु देहक्कॆ सुत्तिकॊंडिद्दरु. हागॆये कॆलवरु चिन्नद वस्त्रगळन्नु धरिसिद्दरु. नानावेषगळन्नु दरिसिद्द कॆलवरु चर्मगळन्ने वस्त्रवागि उट्टिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1774,6 +2014,11 @@ Some were clad in skins of large elephants, and some in black deer-skins. The mo
 <details><summary>Ganguli</summary>
 
 Some had many arms and some many heads.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु मुंडासुगळन्नु धरिसिद्दरु. कॆलवरु मुकुटगळन्नु धरिसिद्दरु. कॆलवरिगॆ सुंदर कंठगळिद्दवु. सुंदर मुखगळिद्दवु. किरीटगळन्नु धरिसिद्दरु. ऐदु जुट्टुगळिद्दवु. चिन्नद कूदलिनवरिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1803,6 +2048,11 @@ The arms of some resembled trees, and the heads of some were on their loins. The
 Dressed diversely, some had skins for their robes. Some had head-gears; the brows of some were furrowed into lines; the necks of some bore marks like those on conchshells, some were possessed of great effulgence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूरु जुट्टुगळु, ऎरडु जुट्टुगळु मत्तु इतररिगॆ एळु जुट्टुगळु इद्दवु. कॆलवरु नविलुगरियन्नु धरिसिद्दरु. कॆलवरु मुकुटगळन्नु धरिसिद्दरु. कॆलवरु बोळागिद्दरु. कॆलवरु जटॆयन्नु धरिसिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिशिखा द्विशिखाश्चैव तथा सप्तशिखाः परे।  
@@ -1822,6 +2072,11 @@ Dressed diversely, some had skins for their robes. Some had head-gears; the brow
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बण्णबण्णद मालॆगळन्नु कॆलवरु धरिसिद्दरॆ इन्नु कॆलवर मुखद तुंबा कूदलुगळिद्दवु. दिव्यमालांबरगळन्नु धरिसिद्द कॆलवरु सततवू सुंदररागि काणुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1848,6 +2103,11 @@ Dressed diversely, some had skins for their robes. Some had head-gears; the brow
 Some had diadems, some had five tufts of hair on their heads, and the hair of some was very hard. Some had two tufts, some three, and some seven. Some had feathers on their heads, some had crowns, some had heads that were perfectly bald, and some had matted locks. Some were adorned with beautiful garlands, and the faces of some were very hairy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कप्पागिद्दवरु, मांसवे इल्लद मुखवुळ्ळवरु, उद्दवाद कुंडॆगळुळ्ळ, उद्दवाद देहगळुळ्ळ, दॊड्ड कुंडॆगळुळ्ळ, सण्ण कुंडॆगळुळ्ळ, उद्दवाद हॊट्टॆगळुळ्ळवरु अल्लिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णा निर्मांसवक्त्राश्च दीर्घपृष्ठास्तनूदराः ।  
@@ -1867,6 +2127,11 @@ Some had diadems, some had five tufts of hair on their heads, and the hair of so
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! महाभुजगळुळ्ळवरु, सण्ण भुजगळुळ्ळवरु, सण्णदेहदवरु, वामनरु, कुब्जरु, दीर्घ मॊणकालिनवरु, आनॆय किवि-शिरगळन्नु धरिसिदवरु, आनॆय मूगिरुव, आमॆय मूगिरुव, तोळद मूगिरुव, उद्द तुटिगळुळ्ळ, उद्द नालगॆय, विकारमुखवुळ्ळ, अधोमुखवुळ्ळ, दॊड्ड हल्लुगळिद्द, सण्ण हल्लुगळिद्द, नाल्कु हल्लुगळिद्द, मत्तु आनॆगळंतॆ भयंकररागि काणुत्तिद्द सहस्रारु पार्षदरु अल्लिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1946,6 +2211,11 @@ Thousands among them, O king, were exceedingly terrible, looking like infuriated
 O Bharata!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! सरियाद अळतॆयल्लिद्द शरीरिगळू, अलंकारगळिंद बॆळगुत्तिद्दवरू, पिंगाक्षरू, शंखुकर्णरु, वक्रमूगुळ्ळवरू, दप्प हल्लिरुववरु, महादंष्ट्रगळुळ्ळवरु, दप्प तुटिगळिद्दवरु, हसिरु कूदलिद्दवरु, नाना पाद-तुटि-हल्लुगळिद्दवरु, नाना हस्त-शिरगळिद्दवरु, नाना कवचगळन्नु धरिसिद्दवरु, नानाभाषॆगळुळ्ळवरु, देश-भाषॆगळल्लि कुशलरादवरु, अन्योन्यरॊंदिगॆ मातनाडिकॊळ्ळुत्तिद्दवरु हृष्टरागि ऎल्लकडॆगळल्लि संचरिसुत्तिद्दवरु आ महापरिषददल्लिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुविभक्तशरीराश्च दीप्तिमन्तः स्वलंकृताः ।  
@@ -2021,6 +2291,11 @@ Clad in diverse kinds of skins, they spoke diverse kinds of languages, O Bharata
 The stomachs of some were like masses of antimony.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! उद्द कंठगळुळ्ळवरु, उद्द उगुरुगळुळ्ळवरु, उद्दवाद पाद-शिर-भुजगळुळ्ळवरु, पिंगाक्षरु, नीलकंठरु, लंबकर्णरु अल्लिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हृष्टाः परिपतन्ति स्म महापारिषदास्तथा।  
@@ -2071,6 +2346,11 @@ The eyes of some were white, the necks of some were red, and some had eyes of a 
 Many were dark in colour and many, O king, were of diverse colours, O Bharata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! भारत! तोळद हॊट्टॆयवरिद्दरु. कॆलवरु काडिगॆयंतॆ कप्पागिद्दरु. कॆलवरु बिळियागिद्दरु. कॆलवर कत्तुगळु कॆंपागिद्दवु. इन्नु इतरर कण्णुगळु पिंगळ वर्णद्दागिद्दवु. अनेकरु मिश्रवाद विचित्र बण्णदवरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वेताक्षा लोहितग्रीवाः पिङ्गाक्षाश्च तथा परे।  
@@ -2090,6 +2370,11 @@ Many were dark in colour and many, O king, were of diverse colours, O Bharata.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु चामरगळंतॆ श्वेतवर्णदवरागिद्दरु इन्नु कॆलवरु बिळिपु-कॆंपुबण्णदवरागिद्दरु. कॆलवरु नविलुगळंतॆ नानावर्णगळु मत्तु सुवर्णद बण्णवन्नु हॊंदिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2114,6 +2399,11 @@ Many were dark in colour and many, O king, were of diverse colours, O Bharata.
 <details><summary>Ganguli</summary>
 
 Many had ornaments on their persons that looked like yak-tails.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उळिद पारिषदरु हेगिद्दरु मत्तु याव आयुध प्रहरणगळन्नु हिडिदिद्दरु ऎन्नुवुदन्नु हेळुत्तेनॆ. केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2142,6 +2432,11 @@ Many had ornaments on their persons that looked like yak-tails.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बायिगळन्नु तॆरॆदिद्द कॆलवरु कत्तॆगळ मुखगळुळ्ळवरु, अगल कण्णुगळुळ्ळवरु, नीलकंठरु मत्तु परिघदंतह बाहुगळुळ्ळवरु पाशगळन्नु ऎत्तिहिडिदिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाशोद्यतकराः केचिद् व्यादितास्याः खराननाः।  
@@ -2167,6 +2462,13 @@ Many had ornaments on their persons that looked like yak-tails.
 Some bore white streaks on their bodies, and some bore red streaks.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महाकाय महाबलरु शतघ्नी-चक्रगळन्नु हिडिदिद्दरु. मुसलगळन्नु हिडिदिद्दरु. शूल-खड्गगळन्नु हिडिदिद्दरु.
+
+भारत! गदॆ-भुशुंडिगळन्नु हिडिदिद्दरु. तोमरगळन्नु हिडिदिद्दरु. खड्ग-मुद्गरगळन्नु हिडिदिद्दरु. मत्तु दंडगळन्नु हिडिदिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतघ्नीचक्रहस्ताश्च तथा मुसलपाणयः ।  
@@ -2186,6 +2488,11 @@ Some bore white streaks on their bodies, and some bore red streaks.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विविध घोर आयुधगळन्नु हिडिद महात्म, महावेगवुळ्ळ महाबल महावेगरु आ महापारिषदरल्लिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2218,6 +2525,11 @@ Some bore white streaks on their bodies, and some bore red streaks.
 Some were of diversified colours and some had golden complexions, and some were endued with splendours like those of the peacock.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुमारन अभिषेकवन्नु नोडि हृष्टरागि आ रणप्रिय महौजसरु घंटॆगळ बलॆयन्नु शरीरक्कॆ सुत्तिकॊंडु नृत्यमाडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाबला महावेगा महापारिषदास्तथा ।  
@@ -2242,6 +2554,11 @@ Some were of diversified colours and some had golden complexions, and some were 
 <details><summary>Ganguli</summary>
 
 I shall describe to thee the weapons that were taken by those that came last to Kartikeya. Listen to me. Some had noses on their uplifted arms. Their faces were like those of tigers and asses. Their eyes were on their backs, their throats were blue, and their arms resembled spiked clubs. Some were armed with Sataghnis and discs, and some had heavy and short clubs. Some had swords and mallets and some were armed with bludgeons, O Bharata. Some, possessed of gigantic sizes and great strength, were armed with lances and scimitars. Some were armed with maces and Bhusundis and some had spears on their hands. Possessed of high souls and great strength and endued with great speed and great impetuosity, those mighty companions had diverse kinds of terrible weapons in their arms. Beholding the installation of Kartikeya, those beings of mighty energy, delighting in battle and wearing on their persons rows of tinkling bells, danced around him in joy. These and many other mighty companions, O king, came to the high-souled and illustrious Kartikeya. Some belonged to the celestial regions, some to the aerial, and some to the regions of the Earth. All of them were endued with speed like that of the wind. Commanded by the gods, those brave and mighty ones became the companions of Kartikeya. Thousands upon thousands, millions upon millions, of such beings came there at the installation of the high-souled Kartikeya and stood surrounding him."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! इवरु मत्तु अन्य अनेक महापारिषदरु यशस्वि महात्म कार्तिकेयन उपस्थितियल्लिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2271,6 +2588,11 @@ I shall describe to thee the weapons that were taken by those that came last to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! स्वर्ग-अंतरिक्ष-भूलोकगळ वायुसदृश परिषद्वर्गदवरु देवतॆगळ आदेशदंतॆ स्कंदन अनुचररादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्याश्चाप्यान्तरिक्षाश्च पार्थिवाश्चानिलोपमाः ॥ ११४ ॥  
@@ -2297,6 +2619,11 @@ I shall describe to thee the weapons that were taken by those that came last to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अंतह सहस्रारु लक्षोपलक्ष कोट्यानुकोटि महापार्षदरु अभिषिक्तनाद आ महात्मनन्नु सुत्तुवरॆदु निंतिद्दरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तादृशानां सहस्राणि प्रयुतान्यर्बुदानि च।  
@@ -2306,6 +2633,11 @@ I shall describe to thee the weapons that were taken by those that came last to 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ऐसे-ऐसे सहस्रों, लाखों और अरबों पार्षद अभिषेकके पश्चात् महात्मा स्कन्दको चारों ओरसे घेरकर खड़े हो गये॥११५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शल्यपर्वदल्लि सारस्वतपर्वदल्लि बलदेवतीर्थयात्रायां स्कंदाभिषेक ऎन्नुव नल्वत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

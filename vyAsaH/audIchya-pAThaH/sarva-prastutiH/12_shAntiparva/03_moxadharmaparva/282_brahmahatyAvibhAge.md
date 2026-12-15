@@ -14,6 +14,11 @@ title_full = "282 वृत्रासुरका वध और उससे �
 
 वृत्रासुरका वध और उससे प्रकट हुई ब्रह्महत्याका ब्रह्माजीके द्वारा चार स्थानोंमें विभाजन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वृत्रासुरन वधॆ मत्तु अवनिंद प्रकटगॊंड ब्रह्महत्यॆयन्नु ब्रह्मनु नाल्कु स्थानगळल्लि विभजिसिदुदु (1-63).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "282 वृत्रासुरका वध और उससे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “महाराज! ज्वरदिंद आविष्टवाद वृत्रन शरीरदल्लि याव लक्षणगळु तोरिकॊंडवु ऎन्नुवुदन्नु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -55,6 +65,11 @@ _भीष्मजी कहते हैं—_ महाराज! ज्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन मुखदल्लि घोर जलनवुंटायितु. अवनु परम विवर्णनादनु. अवन देहवु जोरागि कंपिसितु मत्तु अवन उसिराटवु जोरागतॊडगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्वलितास्योऽभवद् घोरो वैवर्ण्यं चागमत् परम्।  
@@ -75,6 +90,11 @@ _भीष्मजी कहते हैं—_ महाराज! ज्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! भारत! तीव्र रोमहर्षणवुंटायितु. सुधीर्घ निःश्वासवु हॊरहॊम्मुत्तित्तु. अवन मुखदिंद दारुण महाघोर अमंगळ नरिय रूपदल्लि अवन स्मृतियु हॊरबिद्दितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -103,6 +123,13 @@ _भीष्मजी कहते हैं—_ महाराज! ज्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन पक्कगळल्लि प्रज्वलित प्रकाशमान उल्कॆगळु बीळतॊडगिदवु. रणहद्दुगळु, कागॆगळु मत्तु बकपक्षिगळु दारुणवागि कूगिकॊळ्ळुत्तिद्दवु. वृत्रन मेलॆ अवु हर्षदिंद चक्रदंतॆ सुत्ताडुत्तिद्दवु. [^bmr_12_273_273_1]
+
+[^bmr_12_273_273_1]: संसृष्टा (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -138,6 +165,11 @@ _भीष्मजी कहते हैं—_ महाराज! ज्व�
 "Bhishma said, 'Listen, O king, to me as I tell thee the symptoms that appeared on the body of Vritra when he was overtaken by that fever (born of the energy of Mahadeva).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक युद्धदल्लि देवतॆगळिंद प्रोत्साहितनाद शक्रनु रथवन्नेरि वज्रवन्नु ऎत्ति हिडिदु दैत्यनन्नु वीक्षिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तं रथमास्थाय देवाप्यायित आहवे।  
@@ -161,6 +193,11 @@ _भीष्मजी कहते हैं—_ महाराज! ज्व�
 <details><summary>Ganguli</summary>
 
 The heroic Asura's mouth began to emit flames of fire. He became exceedingly pale. His body began to tremble all over. His breath became hard and thick. His hairs stood on end. His memory, O Bharata, issued out of his mouth in the form of a fierce, dreadful, and inauspicious jackal. Burning and blazing meteors fell on his right and left. Vultures and kanakas and cranes, gathering together, uttered fierce cries, as they wheeled over Vritra's head. Then, in that encounter, Indra, adored by the gods, and armed with the thunderbolt, looked hard at the Daitya as the latter sat on his car. Possessed by that violent fever, the mighty Asura, O monarch, yawned and uttered inhuman cries. While the Asura was yawning Indra hurled his thunderbolt at him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! तीव्र ज्वरदिंद पीडितनाद आ महासुरनु अमानुषवागि गर्जिसुत्ता आकळिसतॊडगिदनु. हागॆ आकळिसुत्तिद्द अवन मेलॆ शक्रनु वज्रवन्नु प्रयोगिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -194,6 +231,11 @@ The heroic Asura's mouth began to emit flames of fire. He became exceedingly pal
 Endued with exceedingly great energy and resembling the fire that destroys the creation at the end of the Yuga, that thunderbolt overthrew in a trice Vritra of gigantic form.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महातेजस्वी कालाग्नियंतिद्द आ वज्रवु कूडले आ महाकाय दैत्य वृत्रनन्नु कॆळगुरुळिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथास्य जृम्भतः शक्रस्ततो वज्रमवासृजत्।  
@@ -218,6 +260,11 @@ Endued with exceedingly great energy and resembling the fire that destroys the c
 <details><summary>Ganguli</summary>
 
 Loud shouts were once more uttered by the gods on all sides when they beheld Vritra slain, O bull of Bharata's race!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! वृत्रनु हतनादुदन्नु नोडि ऎल्लकडॆगळल्लि देवतॆगळ पुनः निनादगळुंटादवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -254,6 +301,11 @@ Loud shouts were once more uttered by the gods on all sides when they beheld Vri
 Having slain Vritra, Maghavat, that foe of the Danavas, possessed of great fame, entered heaven with that thunderbolt pervaded by Vishnu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवान् दानवारि महायशस्वी इंद्रनु विष्णुयुक्तवागिद्द वज्रदिंद वृत्रनन्नु संहरिसि स्वर्गवन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृत्रं तु हत्वा मघवा दानवारिर्महायशाः ॥ १० ॥  
@@ -284,6 +336,13 @@ Having slain Vritra, Maghavat, that foe of the Danavas, possessed of great fame,
 <details><summary>Ganguli</summary>
 
 Just then, O thou of Kuru's race, the sin of Brahmanicide (in her embodied form), fierce and awful and inspiring all the worlds with dread, issued out of the body of the slain Vritra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! आग वृत्रन शरीरदिंद लोकक्के भयवन्नुंटुमाडुव महाघोर, रौद्र, ब्रह्महत्यॆयु हॊरहॊम्मिदळु. [^bmr_12_273_273_2]
+
+[^bmr_12_273_273_2]: ब्रह्मवध्या (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -320,6 +379,15 @@ Just then, O thou of Kuru's race, the sin of Brahmanicide (in her embodied form)
 Of terrible teeth and awful, hideous for ugliness, and dark and tawny, with hair dishevelled, and dreadful eyes, O Bharata, with a garland of skulls round her neck, and looking like an (Atharvan) Incantation (in its embodied form), O bull of Bharata's race, covered all over with blood, and clad in rags and barks of trees, O thou of righteous soul, she came out of Vritra's body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अवळ कण्णुगळु करालवागिद्दवु. अवळु विकृतळू, कृष्णपिंगलॆयू, भयंकरळू आगिद्दळु. अवळ कूदलुगळु कॆदरिद्दवु. अवळ कण्णुगळु घोरवागिद्दवु.
+
+भरतर्षभ! धर्मज्ञ! अवळु कपालगळ मालॆयन्नु धरिसिद्दळु. कृशळागिद्दळु. रक्तदिंद तोय्दिद्दळु. हरकु नारुबट्टॆगळन्नु उट्टिद्दळु. [^bmr_12_273_273_3]
+
+[^bmr_12_273_273_3]: कृत्येव भरतर्षभ।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकीर्णमूर्धजा चैव घोरनेत्रा च भारत।  
@@ -344,6 +412,11 @@ Of terrible teeth and awful, hideous for ugliness, and dark and tawny, with hair
 <details><summary>Ganguli</summary>
 
 Of such dreadful form and mien, O monarch, she sought the wielder of the thunderbolt (for possessing him).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! भरतसत्तम! अंतह भयंकर रूपद अवळु वृत्रन मृतशरीरदिंद हॊरबंदु वज्रि इंद्रनन्नु हुडुकतॊडगिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -377,6 +450,11 @@ Of such dreadful form and mien, O monarch, she sought the wielder of the thunder
 <details><summary>Ganguli</summary>
 
 A little while after, O thou of Kuru's race, the slayer of Vritra, on some purpose connected with the good of the three worlds, was proceeding towards heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! अदे समयदल्लि वृत्रहनु लोकगळ हितवन्नु बयसि स्वर्गाभिमुखवागि होगुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -414,6 +492,17 @@ A little while after, O thou of Kuru's race, the slayer of Vritra, on some purpo
 Beholding Indra of great energy thus proceeding on his mission, she seized the chief of the deities and from that moment stuck to him. When the sin of Brahmanicide thus stuck to his person and inspired him with terror, Indra entered the fibres of a lotus-stalk and dwelt there for many long years. But the sin of Brahmanicide pursued him closely. Indeed, O son of Kuru, seized by her, Indra became deprived of all his energies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदिंद हिंदिरुगुत्तिद्द महौजस शक्रनन्नु नोडि अवळु देवेंद्रन कुत्तिगॆयन्नु हिडिदु अवन शरीरक्कॆ अंटिकॊंडळु. [^bmr_12_273_273_4] [^bmr_12_273_273_5]
+
+[^bmr_12_273_273_4]: सा विनिःसरमाणं (गीता प्रॆस्).
+
+[^bmr_12_273_273_5]: जग्राह वध्या (गीता प्रॆस्).
+
+ब्रह्महत्यॆयु माडिद आ भयवु अवनल्लि उत्पन्नवागलु इंद्रनु अनेक वर्षगळु कमलद नाळद मध्यदल्लिये अडगिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जग्राह वध्या देवेन्द्रं सुलग्ना चाभवत् तदा।  
@@ -440,6 +529,11 @@ Beholding Indra of great energy thus proceeding on his mission, she seized the c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! प्रयत्नपट्टु अवनन्ने अनुसरिसि बरुत्तिद्द ब्रह्महत्यॆयु अवनन्नु हिडिदुबिट्टळु. कूडले इंद्रनु निश्चेष्टनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -470,6 +564,11 @@ Beholding Indra of great energy thus proceeding on his mission, she seized the c
 <details><summary>Ganguli</summary>
 
 He made great efforts for driving her from him, but all those efforts proved abortive.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळन्नु कळॆदुकॊळ्ळलु शक्रनु परम यत्नवन्नु माडिदनु. आदरू देवेंद्रनु ब्रह्महत्यॆयन्नु दूरीकरिसलु अशक्तनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -503,6 +602,11 @@ He made great efforts for driving her from him, but all those efforts proved abo
 Seized by her, O bull of Bharata's race, the chief of the deities at last presented himself before the Grandsire and worshipped him by bending his head low.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! ब्रह्महत्यॆयु हिडिदुकॊंडिरुवागले देवेंद्रनु पितामहन बळिसारि शिरसा वंदिसि पूजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहीत एव तु तया देवेन्द्रो भरतर्षभ ॥ २० ॥  
@@ -534,6 +638,11 @@ Seized by her, O bull of Bharata's race, the chief of the deities at last presen
 Understanding that Sakra was possessed by the sin of Brahmanicide, Brahman began to reflect, O best of the Bharatas, (upon the means of freeing his suppliant).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! द्विजप्रवरनन्नु कॊंदुदक्कागि ब्रह्महत्यॆयु इंद्रनन्नु हिडिदुकॊंडिद्दुदन्नु तिळिद ब्रह्मनु योचिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञात्वा गृहीतं शक्रं स द्विजप्रवरवध्यया ॥ २१ ॥  
@@ -560,6 +669,11 @@ Understanding that Sakra was possessed by the sin of Brahmanicide, Brahman began
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! भारत! आग पितामहनु ब्रह्महत्यॆगॆ मधुर स्वरदिंद संतविसुत्ता हीगॆंदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामुवाच महाबाहो ब्रह्मवध्यां पितामहः ॥ २२ ॥  
@@ -585,6 +699,11 @@ Understanding that Sakra was possessed by the sin of Brahmanicide, Brahman began
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“भामिनी! ई त्रिदशेंद्रनन्नु बिट्टु ननगॆ प्रियवादुदन्नु माडु. इंदु नानु निनगॆ एनु माडबेकॆंदु हेळु. नीनु बयसिदुदन्नु माडुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -631,6 +750,11 @@ The grandsire at last, O thou of mighty arms, addressed Brahmanicide in a sweet 
 "Brahmanicide said, 'When the Creator of the three worlds, when the illustrious god adored by the universe, hath been pleased with me, I regard my wishes as already accomplished.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्महत्यॆयु हेळिदळु: “त्रिलोकपूजितनाद त्रिलोकगळन्नू माडिद देवने प्रीतनादनॆंदरॆ नानु कृतकृत्यळादॆनॆंदे भाविसुत्तेनॆ. ईग ननगॆ निवासवन्नु विधिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिलोकपूजिते देवे प्रीते त्रैलोक्यकर्तरि।  
@@ -650,6 +774,11 @@ _ब्रह्महत्या बोली—_ तीनों लोको
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोकसंरक्षणार्थवागिये नीनु ई मर्यादॆगळन्नु निर्मिसिद्दीयॆ. देव! ई महा मर्यादॆयन्नु स्थापिसिदुदल्लदे नीने इदन्नु नडॆसिकॊंडु बंदिद्दीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -674,6 +803,11 @@ _ब्रह्महत्या बोली—_ तीनों लोको
 <details><summary>Ganguli</summary>
 
 Let my residence be now appointed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वलोकेश्वर! प्रभो! धर्मज्ञ! निनगॆ इष्टवादरॆ ईगले नानु शक्रनन्नु बिट्टु होगुत्तेनॆ. आदरॆ ननगॆ निवासवन्नु कल्पिसिकॊडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -707,6 +841,11 @@ Let my residence be now appointed.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आग पितामहनु ब्रह्महत्यॆगॆ हागॆये आगलि ऎंदु हेळि उपायदिंद शक्रनल्लिद्द ब्रह्महत्यॆयु हॊरबरुवंतॆ माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेति तां प्राह तदा ब्रह्मवध्यां पितामहः।  
@@ -732,6 +871,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 Desirous of preserving the worlds, this rule had been made by thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक महात्मा स्वयंभुवनु अल्लिये अग्नियन्नु ध्यानिसिदनु. अग्नियु ब्रह्मन बळिसारि हीगॆंदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स्वयम्भुवा ध्यातस्तत्र वह्निर्महात्मना।  
@@ -751,6 +895,11 @@ Desirous of preserving the worlds, this rule had been made by thee.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! देव! अरिंदम! नानु निन्न बळि बंदिद्देनॆ. देव! नानु एनु माडबेकॆन्नुवुदन्नु हेळबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -782,6 +931,11 @@ Desirous of preserving the worlds, this rule had been made by thee.
 It was thou, O lord, that didst introduced this important ordinance. As thou hast been gratified with me, O righteous Lord, O puissant Master of all the worlds, I shall certainly leave Sakra!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “इंदु इंद्रनन्नु पापविमुक्तनन्नागिसलु ई ब्रह्महत्यॆयन्नु अनेक भागगळन्नागि विभजिसुत्तेनॆ. इवळ नाल्कनॆय ऒंदु भागवन्नु नीनु स्वीकरिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुधा विभजिष्यामि ब्रह्मवध्यामिमामहम् ।  
@@ -806,6 +960,11 @@ _ब्रह्माजीने कहा—_ अग्निदेव! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अग्नियु हेळिदनु: “ब्रह्मन्! प्रभो! लोकपूजित! इदर अंत्यवु यावाग मत्तु यावाग ननगू इदरिंद बिडुगडॆयागुत्तदॆ ऎन्नुवुदर कुरितु योचिसु. इदन्नु तत्त्वतः तिळिदुकॊळ्ळलु बयसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -841,6 +1000,11 @@ But grant me an abode to dwell in.' [^g12_12_282_2_n1]
 [^g12_12_282_2_n1]: The rules or ordinance referred to it is about the killer of a Brahmana being liable to be overtaken by the sin of Brahmanicide.
 
 "Bhishma continued, 'The Grandsire replied unto Brahmanicide, saying, 'So be it!' Indeed, the Grandsire discovered means for dispelling Brahmanicide from the person of Indra. The Self-create recollected the high-souled Agni. The latter immediately presented himself to Brahman and said these words, 'O illustrious and divine Lord, O thou that are without any defect, I have appeared before thee. It behoveth thee to say what I shall have to accomplish.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “वह्ने! प्रज्वलिसुत्तिरुव निन्न बळिबंदु तमस्सिनिंद आवृतनागि बीज-औषधिगळिंद निन्नन्नु यजिसदे इरुव मनुष्यनन्नु कूडले ई ब्रह्महत्यॆयु प्रवेशिसि अवनल्लिये वासिसुत्ताळॆ. हव्यवाह! निन्न मानस ज्वरवन्नु कळॆदुको!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -879,6 +1043,11 @@ _ब्रह्माजीने कहा—_ अग्निदेव! य�
 "Brahman said, 'I shall divide this sin of Brahmanicide into several portions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “प्रभो! पितामहनु हीगॆ हेळलु भगवान् हव्यकव्यभुक् अग्नियु अदन्नु स्वीकरिसिदनु. आग अवन मातिनंतॆये आयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः प्रतिजग्राह तद् वचो हव्यकव्यभुक्।  
@@ -902,6 +1071,11 @@ _ब्रह्माजीने कहा—_ अग्निदेव! य�
 <details><summary>Ganguli</summary>
 
 For freeing Sakra from her, do thou take a fourth portion of that sin.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! अनंतर पितामहनु वृक्ष-औषधि-तृणगळन्नु करॆदु अदे अभिप्रायवन्नु अवरिगू हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -954,6 +1128,13 @@ _ब्रह्माजी बोले—_ वृत्रासुरके 
 "Agni said, 'How shall I be rescued from her, O Brahman?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! यथावत्तागि अवनु हीगॆ हेळलु अग्नियंतॆ वृक्ष-औषधि-तृणगळू व्यथितगॊंडु ब्रह्मनिगॆ इदन्नु हेळिदवु: [^bmr_12_273_273_6]
+
+[^bmr_12_273_273_6]: इदक्कॆ मॊदलु दक्षिणात्य पाठदल्लि ई ऒंदु अधिक श्लोकविदॆ: ब्रह्मोवाच।   इयं वृत्रादनुप्राप्ता ब्रह्महत्या महाभया।   पुरुहूतं चतुर्थांशमस्या यूयं प्रतीच्छथ।।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वृक्षौषधितृणं तथैवोक्तं यथातथम्।  
@@ -983,6 +1164,11 @@ O puissant Lord, do thou appoint the way. I desire to know the means (of my own 
 "Bhishma said, 'Thus addressed by the Grandsire the eater of oblations and sacrificial offerings accepted his command. A fourth of that sin then entered his person, O king!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“लोकपितामह! नम्म ई ब्रह्महत्यॆयु यावाग कॊनॆगॊळ्ळुत्तदॆ? स्वबावतः नावु स्थावर योनियल्लि बिद्दिद्देवॆ. पुनः नम्मन्नु सायिसबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्माकं ब्रह्मवध्यायाः कोऽन्तो लोकपितामह।  
@@ -1008,6 +1194,13 @@ O puissant Lord, do thou appoint the way. I desire to know the means (of my own 
 <details><summary>Ganguli</summary>
 
 The Grandsire then summoned the trees, the herbs, and all kinds of grass to him, and solicited them to take upon themselves a fourth of that sin. Addressed by him, the trees and herbs and grasses became as much agitated as Agni had been at the request, and they replied unto Grandsire, saying, 'How shall we, O Grandsire of all the worlds, be ourselves rescued from this sin? It behoveth thee not to afflict us that have already been afflicted by the fates. O god, we have always to endure heat and cold and the showers (of the clouds) driven by the winds, in addition to the cutting and the tearing (that we have to suffer at the hands of men). We are willing, O Lord of the three worlds, to take at thy command (a portion of) this sin of Brahmanicide. Let the means, however, of our rescue be pointed out to us.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देव! नावु सततवू बेगॆ, छळि, मळॆ, भिरुगाळि, मत्तु कत्तरिसुवुदन्नु मत्तु तुंडरिसुवुदन्नु सहिसिकॊळ्ळुत्तिद्देवॆ.
+
+निन्न शासनदंतॆ इंदु नावु ई ब्रह्महत्यॆयन्नू स्वीकरिसुत्तेवॆ. त्रिलोकेश! आदरॆ इवुगळिंद नमगॆ मोक्षवु हेगागुवुदॆन्नुवुदर कुरितु नीनु योचिसबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1042,6 +1235,13 @@ The Grandsire then summoned the trees, the herbs, and all kinds of grass to him,
 "Brahman said, 'This sin that you shall take shall possess the man who through stupefaction of judgment will cut or tear any of you when Parva days come.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “पर्वकालवु बंदॊदगिदाग मोहदिंद निम्मन्नु कडिदु तुंडरिसुव नरन हिंदॆये इदु निम्मन्नु बिट्टु हॊरटुहोगुत्तदॆ[^bmr_12_273_273_7].””
+
+[^bmr_12_273_273_7]: नन्न तंदॆयवरु हुण्णिमॆ-अमवास्यॆगळल्लि कट्टिगॆ कडियलु काडिगॆ होगुत्तिरलिल्ल; आ दिनगळल्लि कॆलसगाररन्नू आ कॆलसक्कॆ हच्चुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्वकाले तु सम्प्राप्ते यो वै च्छेदनभेदनम्।  
@@ -1067,6 +1267,11 @@ _ब्रह्माजीने कहा—_ संक्रान्ति,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “महात्म ब्रह्मनु हीगॆ हेळलु वृक्ष-औषधि-तृणगळु अवनन्नु नमस्करिसि ऎल्लिंद बंदिद्दवो अल्लिगॆ हॊरटुहोदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वृक्षौषधितृणमेवमुक्तं महात्मना ।  
@@ -1087,6 +1292,11 @@ _भीष्मजी कहते हैं—_ राजन्! महात�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अनंतर लोकपितामह देवनु अप्सरॆयरन्नु करॆदु अवरन्नु मधुर मातिनिंद संतविसुत्ता हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहूयाप्सरसो देवस्ततो लोकपितामहः ।  
@@ -1106,6 +1316,11 @@ _भीष्मजी कहते हैं—_ राजन्! महात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“वरांगनॆयरे! इंद्रनु पडॆदुकॊंडिरुव ई ब्रह्महत्यॆय नाल्कने ऒंदु भागवन्नु नानु हेळिदंतॆ नीवु स्वीकरिसिरि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1137,6 +1352,11 @@ _भीष्मजी कहते हैं—_ राजन्! महात�
 "Bhishma said, 'Thus addressed by the high-souled Brahman, the trees and herbs and grasses adored the Creator and then went away without tarrying there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अप्सरॆयरु हेळिदरु: “देवेश! पितामह! निन्न शासनदंतॆ इदन्नु स्वीकरिसलु निश्चयिसिद्देवॆ. आदरॆ नमगॆ इदरिंद मोक्षदॊरॆयुव समयवन्नु योचिसु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ग्रहणे कृतबुद्धीनां देवेश तव शासनात्।  
@@ -1161,6 +1381,11 @@ _अप्सराएँ बोलीं—_ देवेश पितामह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “रजस्वलॆ नारियरॊंदिगॆ मैथुनवन्नाचरिसुववर हिंदॆये इदु क्षिप्रवागि हॊरटुहोगुत्तदॆ. निम्म मानसज्वरवन्नु कळॆदुकॊळ्ळि.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1198,6 +1423,11 @@ The Grandsire of all the worlds then summoned the Apsaras and gratifying them wi
 "Bhishma continued, 'Thus addressed by the Grandsire, O bull of Bharata's race, the diverse tribes of the Apsaras, with cheerful souls, repaired to their respective places and began to sport in delight. The illustrious Creator of the three worlds, endued with great ascetic merit, then recollected the Waters which immediately came to him. Arrived at the presence of Brahman of immeasurable energy, the Waters bowed unto him and said these words, 'We have come before thee, O chastiser of foes, at thy command. O puissant Master of all the worlds, tell us what we are to accomplish.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भरतर्षभ! हागॆये आगलॆंदु हेळि अप्सरगणगळु तम्म तम्म स्थानगळिगॆ तॆरळि रमिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेति हृष्टमनस इत्युक्त्वाप्सरसां गणाः।  
@@ -1217,6 +1447,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर त्रिलोककृत् देव महातपस्वियु जलद कुरितु योचिसिदनु. अवनु ध्यानिसिदॊडनॆये जलदेवतॆगळु अल्लिगॆ आगमिसिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1243,6 +1478,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 "Brahman said, 'This dreadful sin hath taken possession of Indra, in consequence of his having slain Vritra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग अवरॆल्लरू अमितौजस ब्रह्मन बळिबंदु पितामहनिगॆ नमस्करिसि ई मातन्नाडिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तास्तु सर्वाः समागम्य ब्रह्माणममितौजसम्।  
@@ -1262,6 +1502,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“देव! अरिंदम! देवेश! विभो! इदो नावॆल्लरू निन्न शासनदंतॆ निन्न बळि बंदिद्देवॆ. नमगॆ आज्ञापिसु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1293,6 +1538,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 Take ye a fourth part of Brahmanicide.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “इंद्रनु वृत्रनिंद ई महाभयंकर ब्रह्महत्यॆयन्नु पडॆदुकॊंडिद्दानॆ. इवळ चतुर्थांशवन्नु नीवु स्वीकरिसिरि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इयं वृत्रादनुप्राप्ता पुरुहूतं महाभया।  
@@ -1318,6 +1568,11 @@ _ब्रह्माजीने कहा—_ वृत्रासुरक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जलदेवतॆगळु हेळिदरु: “लोकेश! प्रभो! नीनु हेळिदंतॆये नमगागलि. आदरॆ इवळिंद नम्म मोक्षवागुवुदर कुरितु योचिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं भवतु लोकेश यथा वदसि नः प्रभो।  
@@ -1341,6 +1596,11 @@ _जलदेवताने कहा—_ लोकेश्वर! प्र�
 <details><summary>Ganguli</summary>
 
 "The Waters said, 'Let it be as thou commandest, O master of all the worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवेश! नीने सर्व जगत्तिन परम गुरुवु. ई कष्टदिंद नम्मन्नु उद्धरिसदे बेरॆ यावुदु नमगॆ निन्न प्रसादवागबल्लदु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1377,6 +1637,11 @@ It behoveth thee, however, O puissant Lord of ours, to think of the means by whi
 "Brahman said, 'Unto that man who stupefied by his understanding and regarding you lightly will cast into you phlegm and urine and excreta, this one shall immediately go and thenceforth reside in him. It is in this way, verily I say unto ye, that your rescue shall be accomplished.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “बुद्धिमोहितनागि नीवु अल्परॆंदु तिळिदु निम्मल्लि कफ-मल-मूत्रगळन्नु विसर्जिसुव नरनन्ने इदु क्षिप्रवागि हिंबालिसि होगि अवनल्लिये वासिसुत्तदॆ. आग इवळिंद निमगॆ बिडुगडॆयागुत्तदॆ. नानु सत्यवन्ने हेळुत्तिद्देनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अल्पा इति मतिं कृत्वा यो नरो बुद्धिमोहितः।  
@@ -1404,6 +1669,11 @@ _ब्रह्माजीने कहा—_ जो मनुष्य अ�
 "Bhishma continued, 'Then the sin of Brahmanicide, O Yudhishthira, leaving the chief of the deities, proceeded to the abodes that were ordained for her at the Grandsire's command. It was thus, O ruler of men, that Indra had become afflicted by that dreadful sin (and it was thus that he got rid of her). With the Grandsire's permission Indra then resolved to perform a Horse-sacrifice. It is heard, O monarch, that Indra having been thus possessed by the sin of Brahmanicide afterwards became cleansed of her through that Sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “युधिष्ठिर! अनंतर ब्रह्महत्यॆयु देवेंद्रनन्नु बिट्टु देवशासनदंतॆ अवनु निर्देशिसिद जागगळिगॆ हॊरटुहोदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विमुच्य देवेन्द्रं ब्रह्मवध्या युधिष्ठिर।  
@@ -1424,6 +1694,11 @@ _ब्रह्माजीने कहा—_ जो मनुष्य अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! हीगॆ इंद्रनु ब्रह्महत्यॆयन्नु पडॆदुकॊंडु, पितामहन आज्ञॆयंतॆ अश्वमेधवन्नु नॆरवेरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं शक्रेण सम्प्राप्ता ब्रह्मवध्या जनाधिप।  
@@ -1443,6 +1718,11 @@ _ब्रह्माजीने कहा—_ जो मनुष्य अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! हयमेधदिंद वासवनु ब्रह्महत्यॆयिंद शुद्धियन्नु पडॆदुकॊंडनु ऎंदु केळिद्देवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1469,6 +1749,11 @@ _ब्रह्माजीने कहा—_ जो मनुष्य अ�
 Regaining his prosperity and slaying thousands of foes, great was the joy that Vasava obtained, O lord of Earth!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! श्रीयन्नु पुनः पडॆदु देव वासवनु सहस्रारु शत्रुगळन्नु संहरिसि अतुल हर्षवन्नु पडॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समवाप्य श्रियं देवो हत्वारींश्च सहस्रशः।  
@@ -1488,6 +1773,11 @@ Regaining his prosperity and slaying thousands of foes, great was the joy that V
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! वृत्रन रक्तदिंद तलॆयल्लि कुच्चुगळिरुव नविले मॊदलाद पक्षिगळु हुट्टिकॊंडवु. द्विजातियवरिगू, दीक्षितरिगू मत्तु तपोधनरिगू अवु अभक्ष्यगळादवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1515,6 +1805,11 @@ Regaining his prosperity and slaying thousands of foes, great was the joy that V
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! नीनू कूड सर्वावस्थॆगळल्लियू ब्राह्मणरिगॆ प्रियवादुदन्ने माडु. भूतलदल्लि इवरे देवरॆंदु प्रथितरागिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वावस्थं त्वमप्येषां द्विजातीनां प्रियं कुरु।  
@@ -1534,6 +1829,11 @@ Regaining his prosperity and slaying thousands of foes, great was the joy that V
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! हीगॆ शक्रनु बुद्धिसूक्ष्मतॆय उपायदिंद अमित तेजस्वी महासुर वृत्रनन्नु संहरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1558,6 +1858,11 @@ Regaining his prosperity and slaying thousands of foes, great was the joy that V
 <details><summary>Ganguli</summary>
 
 From the blood of Vritra, O son of Pritha, were born high-crested cocks. For this reason, those fowls are unclean (as food) for the regenerate classes, and those ascetics that have undergone the rite of initiation. Under all circumstances, O king, do thou accomplish what is agreeable to the twice-born, for these, O monarch, are known as gods on earth. It was in this way, O thou of Kurds race, that the mighty Asura Vritra was slain by Sakra of immeasurable energy by the aid of subtle intelligence and through the application of means. Thou also, O son of Kunti, unvanquished on earth, wilt become another Indra and the slayer of all thy foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! अमित्रह शतक्रतु देवनु हेगो हागॆ नीनू कूड पृथ्वियल्लि अपराजितनागुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1585,6 +1890,11 @@ From the blood of Vritra, O son of Pritha, were born high-crested cocks. For thi
 Those men who, on every Parva day, will recite this sacred narrative of Vritra in the midst of Brahmanas shall never be stained by any sin. I have now recited to thee one of the greatest and most wonderful feats of Indra connected with Vritra. What else dost thou wish to hear?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पर्व-पर्वगळल्लि विप्रर मध्यदल्लि ई दिव्य शक्रकथॆयन्नु पठिसुववरु पापवन्नु हॊंदुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये तु शक्रकथां दिव्यामिमां पर्वसु पर्वसु।  
@@ -1605,6 +1915,11 @@ Those men who, on every Parva day, will recite this sacred narrative of Vritra i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! हीगॆ वृत्रन विषयदल्लि शक्रन महा अद्भुत कर्मद कुरितु हेळिद्देनॆ. इन्नू एनन्नु केळलु बयसुत्तीयॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येतद् वृत्रमाश्रित्य शक्रस्यात्यद्भुतं महत्।  
@@ -1614,6 +1929,11 @@ Those men who, on every Parva day, will recite this sacred narrative of Vritra i
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तात! इस प्रकार वृत्रासुरके प्रसंगसे मैंने तुम्हें यह इन्द्रका अत्यन्त अद्‌भुत चरित्र सुना दिया। अब तुम और क्या सुनना चाहते हो?॥६५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि ब्रह्महत्याविभाग ऎन्नुव इन्नूराऎप्पत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "344 नर-नारायणका नारदजीकी प�
 
 नर-नारायणका नारदजीकी प्रशंसा करते हुए उन्हें भगवान् वासुदेवका माहात्म्य बतलाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नरनारायणरु नारदनिगॆ वासुदेवन माहात्म्यवन्नु हेळिदुदु (1-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "344 नर-नारायणका नारदजीकी प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरनारायणरु हेळिदरु: “स्वयं प्रभुवन्नु नोडिद नीनु धन्यनु. अनुगृहीतनु. स्वयं पद्मयोनियू अवनन्नु ऎंदू नोडिरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -62,6 +72,13 @@ Janamejaya said, "After the celestial Rishi Narada had returned from White Islan
 Vaisampayana said, "Salutations unto the holy Vyasa of immeasurable energy. Through his grace I shall recite this narrative having Narayana for its topic. Arrived at White Island, Narada beheld the immutable Hari.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अव्यक्तयोनि भगवान् पुरुषोत्तमनु सुलभवागि नोडल्पडतक्कवनल्ल. नारद! निनगॆ सत्यवन्ने हेळुत्तिद्देवॆ ऎंदु तिळि.
+
+द्विजोत्तम! अवनिगॆ भक्तरिगिंतलू प्रियतमरु ई लोकदल्लि बेरॆ यावुदू इल्ल. आदुदरिंदले अवनु निनगॆ तानागिये दर्शनवन्नित्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्यक्तयोनिर्भगवान् दुर्दर्शः पुरुषोत्तमः ।  
@@ -87,6 +104,11 @@ Vaisampayana said, "Salutations unto the holy Vyasa of immeasurable energy. Thro
 <details><summary>Ganguli</summary>
 
 Leaving that spot he quickly proceeded, O king, to the mountains of Meru, bearing in his mind those weighty words that Paramatma (the Supreme Lord) had said unto him. Arrived at Meru he became filled with wonder at the thought, O king, of what he had achieved. And he said unto himself, 'How wonderful is it! The journey I have performed is a long one.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! आ परमात्मनु ऎल्लि तपस्सन्नु तपिसुत्तिद्दनो आ स्थळक्कॆ नम्मिब्बरन्नु बिट्टु बेरॆ यारू होगलाररु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -120,6 +142,11 @@ Leaving that spot he quickly proceeded, O king, to the mountains of Meru, bearin
 Having proceeded to such a distance, I have come back safe and sound.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहस्र सूर्यरु ऒट्टागि सेरिदरॆ याव प्रकाशवुंटागुत्तदॆयो अष्टे कांतियिंद स्वयं प्रकाशनाद भगवंतनु विराजिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 या हि सूर्यसहस्रस्य समस्तस्य भवेद् द्युतिः।  
@@ -139,6 +166,11 @@ Having proceeded to such a distance, I have come back safe and sound.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विप्र! क्षमावंतरल्लि श्रेष्ठ! विश्वभुवनिगू ऒडॆयनाद आ देवनिंदले क्षमॆयु हुट्टिदॆ. क्षमागुणदिंदले भूमियु संयोजितवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +192,11 @@ Having proceeded to such a distance, I have come back safe and sound.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतहितनाद आ देवनिंदले रसवु हुट्टिदॆ. अदु आपदॊंदिगॆ संयोजिसि द्रवत्ववन्नु पडॆदुकॊंडिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माच्चोत्तिष्ठते देवात् सर्वभूतहिताद् रसः।  
@@ -180,6 +217,11 @@ Having proceeded to such a distance, I have come back safe and sound.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ देवनिंदले रूपगुणात्मकवाद तेजस्सु हुट्टिकॊंडितु. अदरिंद युक्तनाद सूर्यनु लोकगळन्नु बॆळगिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादेव समुद्भूतं तेजो रूपगुणात्मकम्।  
@@ -199,6 +241,11 @@ Having proceeded to such a distance, I have come back safe and sound.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ देव पुरुषोत्तमनिंदले स्पर्शवु हुट्टिकॊंडितु. अदरिंद युक्तनाद वायुवु लोकगळल्लि बीसुत्तिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +270,11 @@ Having proceeded to such a distance, I have come back safe and sound.
 <details><summary>Ganguli</summary>
 
 From the mountains of Meru he then proceeded towards Gandhamadana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वलोकेश्वरनाद आ प्रभुविनिंद शब्दवू हुट्टिकॊंडितु. अदरिंद आकाशवु युक्तवागि यावागलू अनावृतवागिये इरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -250,6 +302,11 @@ From the mountains of Meru he then proceeded towards Gandhamadana.
 Traversing through the skies he quickly alighted upon that extensive retreat known by the name of Vadari. There he beheld those ancient deities, viz., those two foremost of Rishis, (called Nara and Narayana), engaged in the practice of penances, observing high vows, and devoted to the worship of their own selves. Both of those adorable persons bore on their chests the beautiful whirls called Sreevatsa, and both had matted locks on their heads.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिंदले ऎल्ल प्राणिगळिगू अंतर्गतवागिरुव मनस्सु हुट्टिदॆ. अदरिंद संयुक्तनाद चंद्रनु प्रकाशगुणवन्नु धरिसिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माच्चोत्तिष्ठते देवात् सर्वभूतगतं मनः।  
@@ -269,6 +326,13 @@ Traversing through the skies he quickly alighted upon that extensive retreat kno
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हव्यकव्यभुक् भगवाननु विद्याशक्रियॊडनिरुव आ स्थानवु “षड्भूतोत्पादकं” ऎंदु वेदगळल्लि संज्ञितवागिदॆ. [^bmr_12_332_332_1]
+
+[^bmr_12_332_332_1]: सद्भूतोत्पादकं (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -294,6 +358,11 @@ Traversing through the skies he quickly alighted upon that extensive retreat kno
 <details><summary>Ganguli</summary>
 
 And in consequence of the effulgence with which they illumined the world they seemed to transcend the very Sun in energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! लोकदल्लि पुण्यपापविवर्जितरागि निष्कल्मषरागि क्षेमकर मार्गदिंद अल्लिगॆ होगुववरिगॆ सर्मलोकगळ कत्तलॆयन्नू होगलाडिसुव आदित्यने द्वारवॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -328,6 +397,11 @@ And in consequence of the effulgence with which they illumined the world they se
 The palms of each bore the mark called the swan's foot. The soles of their feet bore the mark of the discus. Their chests were very broad; their arms reached down to their knees. Each of them had four 'Mushkas'. Each of them had sixty teeth and four arms. The voice of each was as deep as the roar of the clouds. Their faces were exceedingly handsome, their foreheads broad, their brows fair, their cheeks well-formed, and their noses aquiline. The heads of those two deities were large and round, resembling open umbrellas. Possessed of these marks, they were certainly very superior persons in appearance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदित्यनिंद सर्वांगगळू सुट्टु यारिगू काणिसदे परमाणुगळागि अवरु देव आदित्यनन्नु प्रवेशिसुत्तारॆ ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदित्यदग्धसर्वाङ्गा अदृश्याः केनचित् क्वचित् ॥ १४ ॥  
@@ -359,6 +433,11 @@ The palms of each bore the mark called the swan's foot. The soles of their feet 
 Beholding them, Narada became filled with joy. He saluted them with reverence and was saluted by them in return. They received the celestial Rishi, saying 'Welcome', and made the ordinary enquiries.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिंदलू निर्मुक्तरागि अनिरुद्धन शरीरदल्लि सेरुत्तारॆ. अनंतर अवरु मनोभूतरागि पुनः प्रद्युम्ननन्नु प्रवेशिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादपि च निर्मुक्ता अनिरुद्धतनौ स्थिताः ॥ १५ ॥  
@@ -388,6 +467,11 @@ Beholding them, Narada became filled with joy. He saluted them with reverence an
 <details><summary>Ganguli</summary>
 
 Beholding those two foremost of Beings, Narada began to reflect within himself,--'These two foremost of Rishis seem to be very like, in appearance, unto those Rishis respected by all, whom I have seen in White-island. Thinking in this way, he circumambulated them both and then sat down on the excellent seat made of Kusa grass that had been offered unto him. After this, those two Rishis that were the abode of penances, of famous achievements, and of energy,--and were endued with tranquillity of heart and self-restraint, went through their morning rites. They then, with controlled hearts, worshipped Narada with water to wash his feet and the usual ingredients of the Arghya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रद्युम्ननिंदलू हॊरबंदु आ विप्रप्रवररु साख्यज्ञानिगळु मत्तु भागवतरॊंदिगॆ जीव संकर्षणनन्नु प्रवेशिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -434,6 +518,11 @@ Having finished their morning rites and the observances necessary for receiving 
 "Narada said, 'I have seen that beautiful Being who is immutable and who has the universe for his form. In Him dwell all the worlds, and all the deities with the Rishis. Even now I behold that immutable Being, in beholding you two. Those marks and indications that characterise Hari himself of undisplayed form, characterise you two that are endued with forms displayed before the senses. Verily, I behold both of you by the side of that great God. Dismissed by the Supreme Soul, I have today come hither. In energy and fame and beauty, who else in the three worlds can equal Him than you two that have been born in the race of Dharma? He has told me the entire course of duties having reference to Kshetrajna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजश्रेष्ठ! अनंतर त्रिगुणगळिंद विहीनराद अवरु निर्गुणात्मक क्षेत्रज्ञनन्नु अनायासवागि प्रवेशिसुत्तारॆ. सर्वक्कू आवासस्थाननागिरुव वासुदेवने क्षेत्रज्ञनॆंदु तत्त्वतः तिळिदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्त्रैगुण्यहीनास्ते परमात्मानमञ्जसा ॥ १७ ॥  
@@ -463,6 +552,11 @@ Having finished their morning rites and the observances necessary for receiving 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+समाहित मनस्सुळ्ळवरागि नियतरागि इंद्रियगळन्नु संयमदल्लिट्टुकॊंडु एकांतभाववन्नु हॊंदिद अवरु वसुदेवनन्नु प्रवेशिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समाहितमनस्काश्च नियताः संयतेन्द्रियाः ।  
@@ -488,6 +582,11 @@ Having finished their morning rites and the observances necessary for receiving 
 He has also told me of all those incarnations which he will, in the future, have in this world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! नावादरो धर्मन मनॆयल्लि हुट्टिद्देवॆ. रम्यवाद विशाल बदरिकाश्रमदल्लि उग्रतपस्सिनल्लि निरतरागिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आवामपि च धर्मस्य गृहे जातौ द्विजोत्तम।  
@@ -507,6 +606,11 @@ He has also told me of all those incarnations which he will, in the future, have
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विज! मूरु लोकगळल्लियू आगुव आ देवन सुरप्रिय अवतारगळु मंगळकरवागिरलि ऎंबुदे नम्म ई तपस्सिन उद्देशवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -536,6 +640,15 @@ He has also told me of all those incarnations which he will, in the future, have
 <details><summary>Ganguli</summary>
 
 The inhabitants of White Island, whom I have seen, are all divested of the five senses that are owned by ordinary persons. All of them are of awakened souls, endued as they are with true knowledge. They are, again, entirely devoted to the foremost of Beings, viz., the Supreme Lord of the universe. They are always engaged in worshipping that great Deity, and the latter always sports with them. The holy and Supreme Soul is always fond of those that are devoted to him. He is fond also of the regenerate ones. Always fond of those that are devoted to Him, He sports with those worshippers of His. Enjoyer of the universe, pervading everything, the illustrious Madhava is ever affectionate towards his worshippers. He is the Actor; He is the Cause; and He is the effect. He is endued with omnipotence and immeasurable splendour. He is the Cause whence all things spring. He is the embodiment of all the scriptural ordinances. He is the embodiment of all the topics. He is possessed of great fame. Uniting Himself with penances, He has illumined Himself with a splendour that is said to represent an energy that is higher than (what occurs in) White Island. Of soul cleansed by penances, He has ordained Peace and Tranquillity in the three worlds. With such an auspicious understanding, he is engaged in the observance of a very superior vow which is the embodiment of holiness. That realm where he resides, engaged in tie austerest penances, the Sun does not warm and the Moon does not shine. There the wind does not blow. Having constructed an altar measuring eight fingers' breadth, the illustrious Creator of the universe is practising penances there, standing on one foot, with arms upraised, and with face directed towards the East, reciting the Vedas with their branches, he is engaged in practising the severest austerities. Whatever libations of clarified butter or meat are poured on the sacrificial fire according to the ordinances of Brahma, by the Rishis, by Pasupati himself, by the rest of the principal deities, by the Daityas, the Danavas, and the Rakshasas, all reach the feet of that great divinity. Whatever rites and religious acts are performed by persons whose souls are entirely devoted to him, are all received by that great Deity on his head. No one is dearer to him in the three worlds than those persons that are awakened and possessed of high souls. Dearer even than those persons is one that is entirely devoted to him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! नावु हिंदिनंतॆये नम्म विध्युक्त कर्मगळल्लि तॊडगिद्दु श्रेष्ठवाद सर्वकृच्छ्रवॆंब व्रतवन्नु आश्रयिसिद्देवॆ.
+
+तपोधन! नावू कूड निन्नन्नु श्वेतद्वीपदल्लि नोडिदॆवु. स्तॊत्रमाडुत्तिद्द निन्नॊडनॆ भगवंतनु मातनाडिदनु.
+
+मूरुलोकगळ चराचरगळल्लि भविष्यदल्लि एनु आगुत्तदॆ, हिंदॆ एनु आगित्तु मत्तु ईग एनु आगुत्तिदॆ ऎंब शुभाशुभगळॆल्लवू नमगॆ तिळिदिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -579,6 +692,11 @@ The inhabitants of White Island, whom I have seen, are all divested of the five 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवरिब्बर मातन्नु केळि नारायणपरायणनाद नारदनु अंजलीबद्धनागि उग्र तपस्सिनल्लि तॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा तयोर्वाक्यं तपस्युग्रे च वर्ततोः।  
@@ -602,6 +720,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Dismissed by him who is the Supreme Soul, I am coming here. This is what the illustrious and holy Hari has himself said unto me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारायणनिगॆ संबंधिसिद मंत्रगळन्नु विधिवत्तागि जपिसुत्ता नरनारायणर आश्रमदल्लि अवनु ऒंदु दिव्य सहस्रवर्षगळ पर्यंत इद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -631,6 +754,11 @@ I shall henceforth reside with you two, devoted to Narayana in the form of Aniru
 [^g12_12_344_6_n1]: Nara and Narayana are the displayed forms of the undisplayed Hari.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महातेजस्वी भगवान् ऋषि नारदनु आ देवनन्नू नरनारायणरन्नू अर्चिसुत्तिद्दनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवसत् स महातेजा नारदो भगवानृषिः।  
@@ -640,6 +768,11 @@ I shall henceforth reside with you two, devoted to Narayana in the form of Aniru
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महातेजस्वी भगवान् नारद मुनि प्रतिदिन उन्हीं भगवान् वासुदेवकी तथा उन दोनों नर और नारायणकी भी आराधना करते हुए वहाँ रहने लगे॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि नारायणीय ऎन्नुव मुन्नूरामूवत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

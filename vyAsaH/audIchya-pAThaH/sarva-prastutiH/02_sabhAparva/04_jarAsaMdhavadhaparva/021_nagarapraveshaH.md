@@ -30,6 +30,11 @@ title_full = "021 श्रीकृष्णद्वारा मगधकी 
 
 श्रीकृष्णद्वारा मगधकी राजधानीकी प्रशंसा, चैत्यक पर्वतशिखर और नगाड़ोंको तोड़-फोड़-कर तीनोंका नगर एवं राजभवनमें प्रवेश तथा श्रीकृष्ण और जरासंधका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मगधद वर्णनॆ (1-11). स्नातक ब्राह्मणर वेषधरिसि मगध पुरप्रवेश (12-28). मागधनिंद ब्राह्मण वेषदल्लिद्द मूवर सत्कार (29-36). अवरु वेषधरिसि बंदवरॆंदु शंकिसि जरासंधनु अवरु यारु मत्तु बंद उद्देशवेनॆंदु केळुवुदु (37-43). कृष्णनु तावु क्षत्रियरॆंदू शत्रुविन मनॆय आतिथ्यवन्नु स्वीकरिसुवुदिल्लवॆंदू हेळुवुदु (44-50).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -48,6 +53,11 @@ title_full = "021 श्रीकृष्णद्वारा मगधकी 
 <details><summary>Ganguli</summary>
 
 "Vasudeva said,--'behold, O Partha, the great capital of Magadha, standing in all its beauty. Filled with flocks and herds and its stock of water never exhausted, and adorned also with fine mansions standing in excellent array, it is free from every kind of calamity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “पार्थ! इदे सदा पशु-नीरिनिंद मत्तु निरामय सुंदर दॊड्ड निवेशनगळिंद कूडिद शुभ मगध देश!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -80,6 +90,11 @@ _श्रीकृष्ण बोले—_ कुन्तीनन्दन!
 <details><summary>Ganguli</summary>
 
 The five large hills of Vaihara, Varaha, Vrishava, Rishigiri, and the delightful Chaitya, all of high peaks and overgrown with tall trees of cool shade and connected with one another, seem to be jointly protecting the city of Girivraja.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवु वैहार, वराह, वृषभ, ऋषिगिरि मत्तु चैत्यगळॆंब ऐदु विपुल बॆट्टगळु. शीतल द्रुमगळन्नॊडगूडिद ई ऐदु महाशृंग पर्वतगळु ऒट्टागि, ऒंदक्कॊंदु हॊंदिकॊंडु, गिरिव्रजवन्नु रक्षिसुत्तिवॆयो ऎंबंतॆ तोरुत्तिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -117,6 +132,11 @@ The five large hills of Vaihara, Varaha, Vrishava, Rishigiri, and the delightful
 The breasts of the hills are concealed by forests of delightful and fragrant Lodhras having the ends of their branches covered with flowers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुष्पगळिंद तुंबिद शाखॆगळ मनोरम सुगंधवन्नु सूसुव कामिजनप्रियकर लोध्रा वनगळल्लि गिरिव्रजवु अडगिरुवंतॆ तोरुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुष्पवेष्टितशाखाग्रैर्गन्धवद्भिर्मनोहरैः ।  
@@ -142,6 +162,13 @@ The breasts of the hills are concealed by forests of delightful and fragrant Lod
 It was here that the illustrious Gautama of rigid vows begat on the Sudra woman Ausinari (the daughter of Usinara) Kakshivat and other celebrated sons. That the race sprung from Gautama doth yet live under the sway of an ordinary human race (of monarchs) is only evidence of Gautama's kindness to kings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लिये महात्म संशितव्रत गौतम ऋषियु शूद्र औशीनरि[^bmr_02_019_19_1]यल्लि काक्षीवान् मॊदलाद सुतरन्नु पडॆदनु.
+
+[^bmr_02_019_19_1]: राजा उशीनर कन्यॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूद्रायां गौतमो यत्र महात्मा संशितव्रतः।  
@@ -161,6 +188,13 @@ It was here that the illustrious Gautama of rigid vows begat on the Sudra woman 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन स्थळदल्लि वासिसुत्तिद्दुदक्कागि गौतमनु मगध राजवंशवन्नु अदर राजरु अवनिगित्त मान्यतॆगळिगागि प्रीतिसिदनु[^bmr_02_019_19_2].
+
+[^bmr_02_019_19_2]: गोरखपुरद संपुटदल्लि “गौतमः प्रणयात् तस्माद् यथासौ तत्र सद्मनि।   भजते मागधं वंशं स नृपाणामनुग्रहात्।।  ” ऎंदिदॆ. अर्थात्: इदे कारणदिंद राजर प्रेमदिंद अल्लिये वासिसिदनु मत्तु मगध देशद राजवंशवन्नु अनुग्रहिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +232,11 @@ It was here that the illustrious Gautama of rigid vows begat on the Sudra woman 
 And, O Arjuna, it was here that in olden times the mighty monarchs of Anga, and Vanga and other countries, came to the abode of Gautama, and passed their days in joy and happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुन! हिंदॆ अंग, वंग मॊदलाद सुमहाबल राजरुगळू कूड गौतमन आश्रमक्कॆ बंदु संतोषवन्नु पडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अङ्गवङ्गादयश्चैव राजानः सुमहाबलाः ।  
@@ -226,6 +265,11 @@ And, O Arjuna, it was here that in olden times the mighty monarchs of Anga, and 
 <details><summary>Ganguli</summary>
 
 Behold, O Partha, those forests of delightful Pippalas and beautiful Lodhras standing near the side of Gautama's abode.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! गौतमन आश्रमक्कॆ हॊंदिकॊंडु बॆळॆदिरुव ई मनोरम प्रियाल वनराशि मत्तु सुंदर लोध्रावृक्षगळन्नु नोडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -264,6 +308,11 @@ Behold, O Partha, those forests of delightful Pippalas and beautiful Lodhras sta
 There dwelt in old days those Nagas, Arvuda and Sakravapin, those persecutors of all enemies, as also the Naga Swastika and that other excellent Naga called Manu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लि अर्बुद मत्तु शक्रवापी ऎंब ऎरडु शत्रुतापन पन्नगगळु वासिसुत्तवॆ. अल्लिये स्वस्तिक मत्तु मणिनागन उत्तम आलयगळू इवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्बुदः शक्रवापी च पन्नगौ शत्रुतापनौ।  
@@ -287,6 +336,13 @@ There dwelt in old days those Nagas, Arvuda and Sakravapin, those persecutors of
 <details><summary>Ganguli</summary>
 
 Manu himself had ordered the country of the Magadhas to be never afflicted with drought, and Kaushika and Manimat also have favoured the country. Owning such a delightful and impregnable city, Jarasandha is ever bent on seeking the fruition of his purposes unlike other monarchs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मणिय कृपॆयिंद ई मागधवु मेघगळिंद ऎंदू वंचितवागुवुदिल्ल. कौशिक मत्तु मणिमतनू कूड इदर मेलॆ अनुग्रहवन्नु वृद्धिसिद्दारॆ[^bmr_02_019_19_3].
+
+[^bmr_02_019_19_3]: गोरखपुर संपुटदल्लि अपरिहार्या मेघानां मागधा मनुना कृतः।   कौशिको मणिमांश्चैव चक्राते चाप्यनुग्रहं।।   ऎंदिदॆ. अर्थात्: मनुवु मागधक्कॆ मोडगळ अनुग्रवन्नु नीडिद्दानॆ अंदरॆ अल्लि मोडगळु सदा यथेच्छवागि मळॆसुरिसुत्तवॆ. कौशिक मुनि मत्तु मणिमान् नागगळू कूड मगधदेशवन्नु अनुग्रहिसिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -358,6 +414,13 @@ We shall, however, by slaying him to-day humble his pride."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+[^bmr_02_019_19_4]तानु गळिसिद अर्थसिद्धियु ऎंदू कडिमॆयागुवुदिल्ल ऎंदु जरासंधनु तिळिदिद्दानॆ. आदरॆ नावु अवन बळि होगि अवन दर्पवन्नु कॆळगुरिसोण.””
+
+[^bmr_02_019_19_4]: ोरखपुर संपुटदल्लि ई श्लोक मत्तु हिंदिन श्लोकगळ मध्यॆ ई कॆळगिन श्लोकगळन्नु कॊडलागिदॆ: पांडरे विपुले चैव तथा वाराहकेऽपि च।   चैत्यके च गिरिश्रेष्ठे मातंगे च शिलोच्चये।।   एतेषु पर्वतेंद्रेषु सर्वसिद्धमहालयाः।   यतीनामाश्रमाच्चैव मुनीनां च महात्मनां।।   वृषभस्य तमालस्य महावीर्यस्य वै तथा।   गंधर्वरक्षसां चैव नागानां च तथाऽऽलयाः।।   एवं प्राप्य पुरं रम्यं दुराधर्षं समंततः।   अर्थासिद्धिं त्वनुपमां जरासंधोऽभिमन्यते।।   अर्थात्: विपुलवाद श्वेतवर्नद वाराहक, चैत्यक मत्तु गिरिश्रेष्ट मातंग ई पर्वतेंद्रर शिखरगळ मेलॆ सर्व सिद्दर महालयगळू, यतिगळ मत्तु महात्म मुनिगळ आश्रगळू तुंबिद्दवु. वृषभद मेलॆ महावीर तमालन, मत्तु गंधर्व, राक्षस, मत्तु नागगल आलयगळू इवॆ. ई रीति नाल्कू कडॆगळिंद दुर्धर्षवाद रमणीय पुरवन्नु पडॆद जरासंधनु तनगॆ अनुपम अर्थसिद्दियागुत्तडॆ ऎंदु तिळिदिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं प्राप्य पुरं रम्यं दुराधर्षं समन्ततः।  
@@ -409,6 +472,11 @@ We shall, however, by slaying him to-day humble his pride."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई रीति मातनाडुत्ता विपुलौजस अण्णतम्मंदिरॆल्लरू - वार्ष्णेय मत्तु इब्बरु पांडवरु - मगधपुर प्रवेश माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा ततः सर्वे भ्रातरो विपुलौजसः ॥ १२ ॥  
@@ -441,6 +509,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Vaisampayana said,--Thus saying those brothers of abundant energy, viz., he of the Vrishni race and the two Pandavas entered the city of Magadha. They then approached towards the impregnable city of Girivraja that was full of cheerful and well-fed inhabitants belonging to all the four orders, and where festivities were perennial. On arriving then at the gate of the city, the brothers (instead of passing through it) began to pierce (with their shafts) the heart of the high Chaityaka peak that was worshipped by the race of Vrihadratha, as also by the citizens and which delighted the hearts of all the Magadhas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तुष्टपुष्ट[^bmr_02_019_19_5]जन भरित, चातुर्वर्ण्यजन समुदायदिंद कूडिद, विजृंभणॆय उत्सवभरितवाद, भेधिसलसाद्य गिरिव्रजवन्नु अवरु प्रवेशिसिदरु[^bmr_02_019_19_6].
+
+[^bmr_02_019_19_5]: संतृप्तरू आरोग्यवंतरू आद
+
+[^bmr_02_019_19_6]: गोरखपुरद संपुटदल्लि ई श्लोकगळु ई रीति इवॆ: ततो द्वारमनासाद्य पुरस्य गिरुमुच्छ्रितं।   बार्हद्रथैः पूज्यमानं तथा नगरवासिभिः।।   मगधानां सुरुचिरं चैत्यकांतं समाद्रवन्।   यत्र मांसादमृषभमाससाद बृहद्रथः।।   तं हत्वा मासतालाभिस्तिस्रो भेरीरकारयत्।।   अर्थात्: अवरु पुरद्वारद कडॆ होगदे नगरवासिगळु मत्तु बृहद्रथरु पूजिसुत्तिद्द, मगधरिगॆ अत्यंत प्रियवाद चैत्यक ऎन्नुव ऎत्तर पर्वतद मेलॆ होदरु. अल्लि बृहद्रथनु मांसहारि ऋषभ ऎंब हॆसरिन राक्षसनन्नु कॊंदु अवन चर्मदिंद, ऒंदु सारि हॊडॆदरु तिंगळुगट्टलॆ शब्धवन्नु कॊडुत्तिद्द मूरु नगारिगळन्नु तयारिसिद्दनु. श्लोकगळ ऒंदॆरडु पदगळल्लि (इल्लि ‘माष’ मत्तु ‘मांसा’) बदलावणॆगळिंद अर्थवे बदलागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -485,6 +562,11 @@ Vaisampayana said,--Thus saying those brothers of abundant energy, viz., he of t
 There Vrihadratha had slain a cannibal called Rishava and having slain the monster made of his hide three drums which he placed in his own city.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु नगरद महाद्वारद मूलक होगदे बृहद्रथरु मत्तु नगरवासिगळु पूजिसुव गिरियन्नु एरिदरु. अल्लि बृहद्रथनु नरभक्षक वृषभरूपी राक्षसनन्नु संहरिसिद्दनु. आ नरभक्षकनन्नु संहरिसि अवन चर्मदिंद मूरु नगारिगळन्नु माडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र मांसादमृषभमाससाद बृहद्रथः ।  
@@ -513,6 +595,11 @@ There Vrihadratha had slain a cannibal called Rishava and having slain the monst
 <details><summary>Ganguli</summary>
 
 And those drums were such that once beaten their sound lasted one full month.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चर्मदिंद अवुगळन्नु मुच्चि तन्न पुरदल्लि स्थापिसिदनु. ई नगारिगळन्नु बारिसुवाग दिव्यपुष्पगळ मळॆ सुरियुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -547,6 +634,13 @@ And those drums were such that once beaten their sound lasted one full month.
 And the brothers broke down the Chaityaka peak that was delightful to all the Magadhas, at that point where those drums covered with celestial flowers used to yield their continuous sound. And desirous of slaying Jarasandha they seemed by that act of theirs to place their feet upon the head of their foe. And attacking with their mighty arms that immovable and huge and high and old and celebrated peak always worshipped with perfumes and floral wreaths, those heroes broke it down. And with joyful hearts they then entered the city. And it so happened that the learned Brahmanas residing within the city saw many evil omens which they reported to Jarasandha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जरासंधनन्नु कॊल्ललु बयसिद अवरु मागधर मॆच्चिन चैत्यक शिखरवन्नेरि अवन तलॆयन्नो ऎन्नुवंतॆ आ नगारिगळन्नु ऒडॆदुहाकिदरु[^bmr_02_019_19_7].
+
+[^bmr_02_019_19_7]: गोरखपुरद संपुटदल्लि ई श्लोकक्कू मॊदलु ऒंदु श्लोकविदॆ: भंक्त्वा भेरीत्रयं तेऽपि चैत्यप्राकारमाद्रवन्।   द्वारतोऽभिमुखाः सर्वे ययुर्नानाऽऽयुधास्तदा।।   अर्थात्: अवरु मूरु भेरिगळन्नू ऒडॆःडु, नाना आयुधगळिंद चैत्यक पर्वत शिखरद मेलॆ आक्रमण माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भङ्क्त्वा भेरीत्रयं तेऽपि चैत्यप्राकारमाद्रवन्।  
@@ -579,6 +673,15 @@ And the brothers broke down the Chaityaka peak that was delightful to all the Ma
 <details><summary>Ganguli</summary>
 
 And the priest making the king mount an elephant whirled lighted brands about him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ शृंगवु पुरातनवू, अगलवू, स्थिरवागिद्दुदू आगित्तु मत्तु मालॆगळिंद सदा अर्चिसल्पट्टु सुप्रतिष्ठवागित्तु.
+
+तम्म विपुल बाहुबलदिंद आ वीररु अदन्नु ऒडॆदु कॆळगुरुळिसिदरु. नंतर अवरु मागधवन्नु नोडि[^bmr_02_019_19_8], पुरवन्नु प्रवेशिसिदरु.
+
+[^bmr_02_019_19_8]: गोरखपुर संपुटदल्लि “दृष्ट्वा” ऎंब शब्धद बदलिगॆ “हृष्ट्वा” ऎन्नुव शब्धवन्नु बळसलागिदॆ. अंदरॆ संतोषगॊंडु ऎंदर्थ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -639,6 +742,13 @@ And king Jarasandha also, possessed of great prowess, with a view to warding of 
 Meanwhile, O Bharata, the brothers unarmed, or rather with their bare arms as their only weapons, desirous of fighting with Jarasandha, entered the capital in the guise of Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे समयदल्लि पुरोहितरु नृप जरासंधनन्नु आनॆय मेलॆ कुळ्ळिरिसि नाल्कू कडॆगळिंद अग्नियन्नु हिडिदु पूजिसुत्तिद्दरु[^bmr_02_019_19_9].
+
+[^bmr_02_019_19_9]: गोरखपुरद संपुटदल्लि ई श्लोकद मॊदलु ई रीतियिदॆ: एतस्मिन्नेव काले तु ब्राह्मणा वेदपारगाः।   दृष्ट्वा तु दुर्निमित्तानि जरासंधमदर्षयन्।।   अर्थात्: इदे समयदल्लि वेदपारंगत ब्राह्मणरु दुर्निमित्तगळन्नु (अपशकुनगळन्नु) कंडु जरासंधनिगॆ सूचिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्यग्न्यकुर्वंश्च नृपं द्विरदस्थं पुरोहिताः।  
@@ -670,6 +780,13 @@ Meanwhile, O Bharata, the brothers unarmed, or rather with their bare arms as th
 They beheld the extraordinary beauty of the shops full of various edibles and floral wreaths, and supplied with articles of every variety of various qualities that man can desire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! स्नातकव्रतिगळंतॆ वेषधरिसिद आ मूवरु तम्म बाहुगळन्नु बिट्टु बेरॆ याव आयुधगळू इल्लदे जरासंधनॊडनॆ होराडलु प्रवेशमाडिदरु[^bmr_02_019_19_10].
+
+[^bmr_02_019_19_10]: गोरखपुरद संपुटदल्लि ई श्लोकद मॊदलु ऒंदु श्लोक ई रीतियिदॆ: ततस्तच्छांतये राजा जरासंधः प्रतापवान्।   दीक्षितो नियमस्थोऽसावुपवासपरोऽभवत्।।   ऎंदिदॆ. अंदरॆ: अनिष्टगळन्नु शांतगॊळिसलु प्रतापवान् राज जरासंधनु नियमपूर्वकवागि उपवासव्रतद दीक्षॆयन्नु कैगॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्नातकव्रतिनस्ते तु बाहुशस्त्रा निरायुधाः।  
@@ -698,6 +815,13 @@ They beheld the extraordinary beauty of the shops full of various edibles and fl
 Those best of men, Krishna, Bhima, and Dhananjaya, beholding in those shops their affluence, passed along the public road. And endued with great strength they snatched forcibly from the flower-vendors the garlands they had exposed for sale.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वकाम समृद्धिगॊळिसुव सर्वगुणोपेत उत्तम वस्तुगळिंद भूषित संपद्भरित भक्ष्य मालॆगळ अंगडिगळन्नु नोडिदरु.
+
+आ समृध्ध वीधिगळन्नु नोडि आ नरोत्तम कृष्ण, भीम, धनंजयरु राजमार्गदल्लि नडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भक्ष्यमाल्यापणानां च ददृशुः श्रियमुत्तमाम्।  
@@ -724,6 +848,11 @@ Those best of men, Krishna, Bhima, and Dhananjaya, beholding in those shops thei
 <details><summary>Ganguli</summary>
 
 And attired in robes of various colours and decked in garlands and ear-rings the heroes entered the abode of Jarasandha possessed of great intelligence, like Himalayan lions eyeing cattle-folds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महाबलिगळु बलात्कारवागि मालाकारनिंद मालॆगळन्नु कसिदुकॊंडरु. ई रीति बण्णबण्णद वस्त्रगळन्नु, मालॆगळन्नु मत्तु उत्तम कुंडलगळन्नु धरिसि अवरु धीमत जरासंधन निवेशनवन्नु हिमवत्पर्वतद सिंहगळु गोविन हट्टियन्नु प्रवेशिसुवंतॆ प्रवेशिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -755,6 +884,13 @@ And attired in robes of various colours and decked in garlands and ear-rings the
 <details><summary>Ganguli</summary>
 
 And the arms of those warriors, O king, besmeared with sandal paste, looked like the trunks of sala trees.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! आ बाहुशालिगळ चंदन मत्तु अगरुगळिंद भूषित बाहुगळु शैलस्तंभगळंतॆ शोभिसुत्तिद्दवु[^bmr_02_019_19_11].
+
+[^bmr_02_019_19_11]: गोरखपुर संपुटदल्लि इदे श्लोकवन्नु स्वल्प व्यत्यासवागि कॊडलागिदॆ: शालस्तंभनिभास्तेषां चंदनागुरुरूषिताः।   अशोभंत महाराज बाहवो युद्धशालिनां।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -794,6 +930,11 @@ And the arms of those warriors, O king, besmeared with sandal paste, looked like
 The people of Magadha, beholding those heroes looking like elephants, with necks broad like those of trees and wide chests, began to wonder much.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आनॆगळंतॆ धृढकायराद, शालवृक्षदंतॆ ऎत्तरवागिद्द, विशाल ऎदॆय अवरन्नु नोडिद मागधरु विस्मितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान्‌ दृष्ट्वा द्विरदप्रख्याञ्शालस्कन्धानिवोद्‌गतान् ।  
@@ -826,6 +967,13 @@ The people of Magadha, beholding those heroes looking like elephants, with necks
 Those bull among men, passing through three gates that were crowded with men, proudly and cheerfully approached the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महाबलि नरर्षभरु जनसंदणियिंद कूडिद्द मूरु कक्षगळन्नु दाटि अहंकारदिंद[^bmr_02_019_19_12] राजन समीप बंदरु.
+
+[^bmr_02_019_19_12]: गोरखपुरद संपुटदल्लि ई श्लोकद उत्तरार्धवु ई रीतियिदॆ: अहंकारेण राजानमुपतस्थुर्गतव्यथाः।।   अंदरॆ निर्भयरागि अहंकारदिंद अवरु राजन बळि सारिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते त्वतीत्य जनाकीर्णाः कक्षास्तिस्रो नरर्षभाः।  
@@ -854,6 +1002,11 @@ Those bull among men, passing through three gates that were crowded with men, pr
 <details><summary>Ganguli</summary>
 
 And Jarasandha rising up in haste received them with water to wash their feet with, and honey and the other ingredients of the Arghya--with gifts of kine, and with other forms of respect. The great king addressing them said,--'Ye are welcome'!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जरासंधनु पाद्य-मधुपर्कगळिगर्ह मानार्ह अवरन्नु कुळ्ळिरिसि यथाविधियागि सत्करिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -951,6 +1104,13 @@ And, O Janamejaya, both Partha and Bhima remained silent at this. And addressing
 For, O King, that ever victorious monarch observed this vow which was known throughout the Worlds that as soon as he should hear of the arrival of Snataka Brahmanas at his place, should it be even at midnight, he would immediately, O Bharata, come out and grant them an audience.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! राजन्! अवरिगॆ राज प्रभुवु निमगॆ स्वागत ऎंदु हेळिदनु. एकॆंदरॆ स्नातक ब्राह्मणरु तलुपिद्दारॆ ऎंदु केळिद कूडले मध्यरात्रियल्लि कूड अवरन्नु भेटियागुवुदु आ नृपतिय भूमियल्लॆल्ल विश्रुत व्रतवागिद्दितु[^bmr_02_019_19_13].
+
+[^bmr_02_019_19_13]: गोरखपुरद संपुटदल्लि ई श्लोकगळ मध्यॆ मौनमासीत् तदा पार्थभीमयोर्जनमेजय।   ऎंदिदॆ. अर्थात्: आ समयदल्लि पार्थ भीम मत्तु अर्जुनरु मौनधरिसिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्नातकान् ब्राह्मणान् प्राप्ताञ्छ्रुत्वा स समितिंजयः।  
@@ -977,6 +1137,11 @@ For, O King, that ever victorious monarch observed this vow which was known thro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अपूर्व वेषगळल्लिद्द अवरन्नु समीपदिंद नोडिद नृपतिसत्तम जरासंधनु विस्मितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्त्वपूर्वेण वेषेण दृष्ट्वा स नृपसत्तमः।  
@@ -998,6 +1163,13 @@ For, O King, that ever victorious monarch observed this vow which was known thro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! राज जरासंधनन्नु कंडकूडले अमित्रघ्न नरर्षभरु ऎल्लरू हीगॆ हेळिदरु:
+
+“राजन्! नृपशार्दूल! स्वस्ति मत्तु कुशलवागलि!” इदन्नु हेळि हागॆये निंतुकॊंडु, नृपनन्नू मत्तु परस्पररन्नू नोडतॊडगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1025,6 +1197,11 @@ For, O King, that ever victorious monarch observed this vow which was known thro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! नंतर जरासंधनु ब्राह्मणवेषदल्लिद्द यादव- पांडवरिगॆ कुळितुकॊळ्ळि ऎंदु हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1057,6 +1234,11 @@ For, O King, that ever victorious monarch observed this vow which was known thro
 Beholding the strange attire of his guests that best of kings wondered much. For all that, however, he waited on them respectfully.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूवरु पुरुषर्षभरू कुळितुकॊंडरु. महाध्वरद अग्निगळंतॆ मूवरू कळॆयिंद बॆळगुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोपविविशुः सर्वे त्रयस्ते पुरुषर्षभाः।  
@@ -1085,6 +1267,13 @@ Beholding the strange attire of his guests that best of kings wondered much. For
 Those bulls among men, those slayers of all foes, on the other hand, O thou best of the Bharata race, beholding king Jarasandha, said,--'Let salvation be attained by thee, O king, without difficulty.' And, O tiger among kings, having said this unto the monarch, they stood looking at each other.
 
 And, O king of kings, Jarasandha then said unto those sons of Pandu and him of the Yadu race, all disguised as Brahmanas--'Take your seats.' And those bulls among men sat themselves down, and like the three priests of a great sacrifice blazed forth in their beauty. And king Jarasandha, O thou of the Kuru race, firmly devoted to truth, censuring the disguised guests, said unto them,--'It is well known to me that in the whole world Brahmanas in the observance of Snataka vow never deck their persons with garlands and fragrant paste unseasonably. Who are ye, therefore, thus decked with flowers, and with hands bearing the marks of the bow-string?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! आग अवर वेषधारणॆय कारणदिंद अवरन्नु निंदिसुत्ता सत्यसंध नराधिप जरासंधनु हेळिदनु:
+
+“ननगॆ ऎल्ल तिळिदिरुवंतॆ ई मनुष्यलोकदल्लि स्नातकव्रतदल्लिरुव ब्राह्मणरु मालॆ-लेपनगळन्नु धरिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1135,6 +1324,13 @@ And, O king of kings, Jarasandha then said unto those sons of Pandu and him of t
 Attired in coloured robes and decked unseasonably with flowers and paste, ye give me to understand that ye are Brahmanas, although ye bear Kshatriya energy. Tell me truly who ye are. Truth decks even kings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लिरुव नीवु पुष्पगळन्नु धरिसिद्दीरि मत्तु निम्म भुजगळु धनुस्सन्नु एरिसिदुदरिंदाद घायगळन्नु हॊंदिवॆ. क्षत्रियर अंगवस्त्रगळन्नु धरिसिरुव नीवु ब्राह्मणरॆंदु तोरुत्तिद्दीरि.
+
+ई रीति बण्णबण्णद वस्त्रगळन्नु धरिसि, मालॆ-लेपनगळन्नु धरिसिरुव नीवु यारु? सत्यवन्नु हेळिरि. राजनल्लि सत्यवे शोभॆयन्नु नीडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बिभ्रतः क्षात्रमोजश्च ब्राह्मण्यं प्रतिजानथ।  
@@ -1159,6 +1355,11 @@ Attired in coloured robes and decked unseasonably with flowers and paste, ye giv
 <details><summary>Ganguli</summary>
 
 Breaking down the peak of the Chaityaka hill, why have ye, in disguise, entered (the city) by an improper gate without fear of the royal wrath?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीवुगळु राजनन्नु अपमानिसुत्तिद्देवॆ ऎन्नुव भयविल्लदे चैत्यक गिरिय शिखरवन्नु ऒडॆदु, द्वारद मूलकवल्लदे प्रवेशिसिद्दुदु एकॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1186,6 +1387,11 @@ Breaking down the peak of the Chaityaka hill, why have ye, in disguise, entered 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशेषवागि मातिनल्लिये ब्राह्मणर वीरतनविरुत्तदॆ. आदरॆ नीवु माडिद्दुदु निम्म गुरुतिगॆ सरियादुदल्ल. निम्म उद्देशवेनु हेळि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1215,6 +1421,11 @@ Breaking down the peak of the Chaityaka hill, why have ye, in disguise, entered 
 <details><summary>Ganguli</summary>
 
 The energy of a Brahmana dwelleth in his speech, (not in act). This your feat is not suited to the order to which ye profess to belong.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति नन्न बळि बंदु विधिपूर्वकवागि निमगित्तिरुव सत्कारवन्नु नीवु एकॆ स्वीकरिसुत्तिल्ल? नीवु याव कार्यक्कागि नम्मल्लिगॆ बंदिद्दीरि?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1247,6 +1458,11 @@ The energy of a Brahmana dwelleth in his speech, (not in act). This your feat is
 Tell us therefore, the end ye have in view. Arrived here by such an improper way, why accept ye not the worship I offer? What is your motive for coming to me? Thus addressed by the king, the high-souled Krishna, well-skilled in speech, thus replied unto the monarch in a calm and grave voice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन ई मातिगॆ महामनस्वि, वाक्यविशारद कृष्णनु मृदु-गंभीरध्वनियल्लि ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ते ततः कृष्णः प्रत्युवाच महामनाः।  
@@ -1275,6 +1491,13 @@ Tell us therefore, the end ye have in view. Arrived here by such an improper way
 <details><summary>Ganguli</summary>
 
 "Krishna said,--'O king, know us for Snataka Brahmanas. Brahmanas and Kshatriyas and Vaishyas are all, O monarch, competent to observe the vow of Snataka. This vow, besides, hath (many) especial and general rules.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“राजन्! ब्राह्मणरु, क्षत्रियरु मत्तु वैश्यरु यारू स्नातकव्रतिगळागबहुदु. आदरॆ अदक्कॆ कॆलवु विशेषनियमगळु कॆलवु साधारण नियमगळू इवॆ[^bmr_02_019_19_14].
+
+[^bmr_02_019_19_14]: इदक्कॆ इन्नॊंदु अर्थ हीगू इरबहुदु: कॆलवरु विशेषनियमगळन्नु पालिसुत्तारॆ मत्तु इन्नु कॆलवरु विशेषनियमगळन्नु पालिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1309,6 +1532,11 @@ _श्रीकृष्णने कहा—_ राजन्! तुम ह�
 A Kshatriya observing this vow with especial rules always achieve prosperity. Therefore, have we decked ourselves with flowers. Kshatriyas again, O king, exhibit their energy by their arms and not in speech. It is, therefore, O son of Vrihadratha, that the speeches uttered by a Kshatriya are never audacious. O monarch, the creator hath planted his own energy in the aim of the Kshatriya. If thou wishest to behold it, thou shalt certainly behold it today.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशेषनियमगळन्नु परिपालिसुव क्षत्रियनु सदा संपत्तिन पात्रनागुत्तानॆ. पुष्पधारणमाडुववरल्लि श्रीयु वासिसुवुदु निश्चित. आदुदरिंद नावु पुष्पगळन्नु धरिसिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशेषनियमाश्चैषामविशेषाश्च सन्त्युत ।  
@@ -1334,6 +1562,11 @@ A Kshatriya observing this vow with especial rules always achieve prosperity. Th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियन वीर्यत्ववु अवन बाहुगळल्लिरुत्तवॆ. मातिनल्लि अवनु अष्टॊंदु वीरनिल्लदिरबहुदु. आदुदरिंद बार्हद्रथ! अवन मातु निष्टूरवागिरुवुदिल्ल ऎंदु केळिद्देवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1361,6 +1594,11 @@ A Kshatriya observing this vow with especial rules always achieve prosperity. Th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विधातनु क्षत्रियर विर्यवन्नु अवर भुजगळल्लिये इरिसिद्दानॆ. राजन्! अदन्नु नीनु नोडलु बयसुवॆयादरॆ निस्संशयवागि निनगॆ तोरिसलागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्ववीर्यं क्षत्रियाणां तु बाह्वोर्धाता न्यवेशयत्।  
@@ -1384,6 +1622,11 @@ A Kshatriya observing this vow with especial rules always achieve prosperity. Th
 <details><summary>Ganguli</summary>
 
 These are the rules of the ordinance, viz., that an enemy's abode should be entered through a wrong gate and a friend's abode through the right one.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संतरु अवर शत्रुविन गृहवन्नु द्वारदमूलक प्रवेशिसुवुदिल्ल मत्तु सुहृदयर गृहवन्नु द्वारद मूलकवे प्रवेशिसुत्तारॆ. आदुदरिंद नावु निन्न द्वारवन्नु तिरस्करिसिदॆवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1422,6 +1665,13 @@ These are the rules of the ordinance, viz., that an enemy's abode should be ente
 And know, O monarch, that this also is our eternal vow that having entered the foe's abode for the accomplishment of our purpose, we accept not the worship offered to us!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु कार्यद उद्देशवन्निट्टुकॊंडु बंद नावु शत्रुविन आतिथ्यवन्नु स्वीकरिसुवुदिल्ल. इदु नम्म शाश्वत व्रतवॆंदु तिळि[^bmr_02_019_19_15].”
+
+[^bmr_02_019_19_15]: इदक्कॆ इन्नॊंदु अर्थवॆंदरॆ: शत्रुत्वद कार्यवन्निट्टुकॊंडु बंदिरुव नावु निन्निंद आतिथ्यवन्नु स्वीकरिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्यवन्तो गृहानेत्य शत्रुतो नार्हणां वयम्।  
@@ -1431,6 +1681,11 @@ And know, O monarch, that this also is our eternal vow that having entered the f
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 हम अपने कार्यसे तुम्हारे घर आये हैं; अतः शत्रुसे पूजा नहीं ग्रहण कर सकते। इस बातको तुम अच्छी तरह समझ लो। यह हमारा सनातन व्रत है॥५४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि जरासंधवधपर्वदल्लि कृष्णजरासंधसंवादवॆन्नुव हत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

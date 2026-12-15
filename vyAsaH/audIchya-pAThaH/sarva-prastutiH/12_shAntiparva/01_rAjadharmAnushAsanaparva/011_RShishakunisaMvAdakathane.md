@@ -14,6 +14,11 @@ title_full = "011 अर्जुनका पक्षिरूपधारी 
 
 अर्जुनका पक्षिरूपधारी इन्द्र और ऋषिबालकोंके संवादका उल्लेखपूर्वक गृहस्थ-धर्मके पालनपर जोर देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननु पक्षिरूपधारी इंद्र मत्तु ऋषिबालकर संवादवन्नु उल्लेखिसुत्ता गृहस्थ धर्म पालनॆय कुरितु हेळिदुदु (1-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "011 अर्जुनका पक्षिरूपधारी 
 <details><summary>Ganguli</summary>
 
 "Arjuna said, 'In this connection an old history is cited, viz., the discourse between certain ascetics and Sakra, O bull of Bharata's race! A number of well-born Brahmana youth of little understanding, without the hirsute honours of manhood, abandoning their homes, came to the woods for leading a forest life. Regarding that to be virtue, those youths of abundant resources became desirous of living as Brahmacharins, having abandoned their brothers and sires. It so happened that Indra became compassionate towards them. Assuming the form of a golden bird, the holy Sakra addressed them, saying, 'That which is done by persons that eat the remnants of a sacrifice is the most difficult of acts that men can achieve. Such an act is highly meritorious. The lives of such men are worthy of every praise. Having attained the object of life, those men, devoted to virtue obtain the highest end.' Hearing these words, the Rishis said, 'Lo, this bird applauds those that subsist upon the remnants of sacrifices. He informs us of it, for we live upon such remnants.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “भरतर्षभ! ई विषयदल्लि तापसरु मत्तु शक्रन नडुवॆ नडॆद ई पुरातन ऐतिहासिक संवादवन्नु उदाहरिसि हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _अर्जुनने कहा—_ भरतश्रेष्ठ! इस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॊम्मॆ उत्तम कुलगळल्लि हुट्टिद्द, इन्नू गड्ड-मीसॆगळु हुट्टिरद मंदबुद्धिय द्विजरु मनॆगळन्नु तॊरॆदु वनद कडॆ नडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केचिद् गृहान् परित्यज्य वनमभ्यागमन् द्विजाः।  
@@ -83,6 +98,11 @@ _अर्जुनने कहा—_ भरतश्रेष्ठ! इस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनॆ, मत्तु तंदॆ-तायंदिरन्नु तॊरॆदु इदे धर्मवॆंदु तिळिदु अवरु ब्रह्मचर्यदल्लि निरतरागिद्दरु. इंद्रनु अवर मेलॆ कृपॆदोरिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -111,6 +131,13 @@ _अर्जुनने कहा—_ भरतश्रेष्ठ! इस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु बंगारद पक्षियागि अवरिगॆ हेळिदनु: “विघस[^bmr_12_011_11_1]वन्नु तिन्नुव मनुष्यर जीवनवन्नु नडॆसुवुदु तुंबा कष्टवादुदु. आदरॆ आवर कर्मगळु पुण्यकरवू प्रशस्त जीवनवू अल्लवे? धर्मपरायणराद अवरु सिद्धिगळन्नु पडॆदु श्रेष्ठ गतियन्नु हॊंदुत्तारॆ.”
+
+[^bmr_12_011_11_1]: विघस ऎंदरॆ यज्ञशेष अथवा भोजन शेष. यज्ञमाडि होमशेषवन्नु प्रसादरूपवागि उण्णुववरु मत्तु अतिथि-अभ्यागतरन्नु सत्करिसि भोजन नीडि नंतर उळिद अन्नवन्नु भक्षिसुववरु विघसाशिगळु. विघसवु अमृतसमान – अमृतं विघसो यज्ञ शेषभोजन शेषयोः|| (अमर कोश)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -143,6 +170,12 @@ _अर्जुनने कहा—_ भरतश्रेष्ठ! इस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु हेळिदरु: “अय्यो! ई पक्षियु विघसवन्नु
+सेविसुववरन्नु प्रशंसिसुत्तिदॆ! नावू विघसवन्नु सेविसुवरागबेकॆंदु उपदेशिसुत्तिदॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -179,6 +212,11 @@ _ऋषि बोले—_ अहो! यह पक्षी तो विघ�
 The bird then said, 'I do not applaud you.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पक्षियु हेळितु: “कॆसरिनिंदलू धूळिनिंदलू मुच्चिरुव पक्षिगळ ऎंजलन्नु तिन्नुव निम्मन्नु नानु प्रशंसिसुत्तिल्ल! मूढरे! विघसाशिगळु बेरॆये इद्दारॆ. अवरन्नु नानु प्रशंसिसुत्तिद्देनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं युष्मान् प्रशंसामि पंकदिग्धान् रजस्वलान्।  
@@ -209,6 +247,11 @@ _उस पक्षीने कहा—_ अरे! देहमें की
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु हेळिदरु: “इदे परम श्रेयस्करवॆंदु नावु ई जीवनवन्नु नडॆसुत्तिरुवॆवु. पक्षिये! इदक्किंतलू श्रेयस्करवादुदिद्दरॆ हेळु. निन्न मातिन मेलॆ नमगॆ श्रद्धॆयिदॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं श्रेयः परमिति वयमेवाभ्युपास्महे।  
@@ -238,6 +281,11 @@ _ऋषि बोले—_ पक्षी! यही श्रेष्ठ ए
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पक्षियु हेळितु: “नन्न मातन्नु नीवु शंकिसदिद्दरॆ नन्नल्लि नाने योचिसि विभजिसि निमगॆ ऒळ्ळॆयदागुवंतह हितवचनवन्नु हेळुत्तेनॆ. केळि!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +320,11 @@ _पक्षीने कहा—_ यदि आपलोग मुझपर �
 <details><summary>Ganguli</summary>
 
 Ye are stationed with mire and very impure. Living upon offals, ye are wicked.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु हेळिदरु: “अय्या! नावु निन्न मातन्नु केळुत्तेवॆ! निनगॆ सिद्धिसाधक मार्गगळु तिळिदिवॆ. धर्मात्मन्! नमगॆ उपदेशिसु. अदरंतॆये नावु नडॆदुकॊळ्ळलु बयसुत्तेवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -319,6 +372,11 @@ Ye are not persons subsisting upon the remnants of sacrifice.' [^g12_12_11_1_n1]
 "The bird said, 'Among quadrupeds the cow is the foremost.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पक्षियु हेळितु: “नाल्कु कालुगळिरुव प्राणिगळल्लि गोवु श्रेष्ठवादुदु. लोहगळल्लि चिन्नवु श्रेष्ठवादुदु. शब्धगळल्लि मंत्रवु श्रेष्ठवादुदु. मत्तु ऎरडु कालिरुव मनुष्यरल्लि ब्राह्मणरु श्रेष्ठ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुष्पदां गौः प्रवरा लोहानां काञ्चनं वरम्।  
@@ -342,6 +400,11 @@ _पक्षीने कहा—_ चौपायोंमें गौ श�
 <details><summary>Ganguli</summary>
 
 Of metals, gold is the foremost.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनिगॆ मंत्रपूर्वकवाद जातकर्मादि संस्कारगळिवॆ. अवनु जीविसिरुवाग यथाकालदल्लि मत्तु निधनद नंतर श्मशानदल्लियू विविध संस्कारगळिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -376,6 +439,13 @@ Of metals, gold is the foremost.
 <details><summary>Ganguli</summary>
 
 Of words, mantras, and of bipeds, the Brahmanas, are the foremost. These mantras regulate all the rites of a Brahmana's life beginning with those appertaining to birth and the period after it, and ending with those appertaining to death and the crematorium. These Vedic rites are his heaven, path, and foremost of sacrifices. If it were otherwise, how could I find the acts (of persons in quest of heaven) become successful through mantras? He who, in this world, adores his soul, firmly regarding it to be a deity of a particular kind, obtains success consistent with the nature of that particular deity. The seasons measured by half the months lead to the Sun, the Moon, or the Stars. These three kinds of success, depending upon action are desired by every creature.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरिगॆ वैदिक कर्मगळे स्वर्गद उत्तम मार्गवु. अवन सर्व कर्मगळू मंत्रसिद्ध ऎंदु हेळुत्तारॆ.
+
+वेदगळु इवन्नु दृढपडिसिवॆ. इवुगळिंदले सिद्धियू दॊरॆयुत्तदॆ. मास, पक्ष, ऋतु, सूर्य, चंद्र, नक्षत्रगळु सूचिसुव यज्ञगळन्नु माडलु ऎल्ल प्राणिगळू इच्छिसुत्तवॆ. आदुदरिंद कर्मसंगिगळ गृहस्थाश्रमवे सिद्धिक्षेत्रवॆंदू महा पुण्यमयवॆंदू हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -421,6 +491,11 @@ Of words, mantras, and of bipeds, the Brahmanas, are the foremost. These mantras
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कर्मवन्नु निंदिसि कॆट्टदारियल्लि होगुव मूढ मनुष्यरु अर्थहीनरागुत्तारॆ ऎंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ ये कर्म निन्दन्तो मनुष्याः कापथं गताः।  
@@ -449,6 +524,11 @@ Of words, mantras, and of bipeds, the Brahmanas, are the foremost. These mantras
 <details><summary>Ganguli</summary>
 
 The domestic mode of life is very superior and sacred and is called the field (for the cultivation) of success. By what path do those men go that censure action?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मूढरु शाश्वतराद देववंशगळन्नु, पितृवंशगळन्नु मत्तु ब्रह्मवंशगळन्नु तृप्तिपडिसुवुदन्नु बिट्टु तम्म वर्तनॆगळिंद शृतिगळिगॆ विरुद्ध मार्गदल्लि होगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -481,6 +561,11 @@ The domestic mode of life is very superior and sacred and is called the field (f
 Of little understanding and deprived of wealth, they incur sin. And since those men of little understanding live by abandoning the eternal paths of the gods, the paths of the Rishis, and the paths of Brahma, therefore, they attain to paths disapproved of by the Srutis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु हाकिकॊट्टिरुव इदे तपोयुक्तवॆनिसुत्तदॆ. अदरल्लिये निरतनागिरुववनिगॆ तपस्वि मत्तु तपस्सु ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद्वोऽस्तु तपोयुक्तं ददामीत्यृषिचोदितम् ।  
@@ -506,6 +591,13 @@ Of little understanding and deprived of wealth, they incur sin. And since those 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शाश्वत देववंशगळन्नू, पितृवंशगळन्नू मत्तु ब्रह्मवंशगळन्नू प्रत्येक प्रत्येकवागि तृप्तिपडिसुवुदु दुष्करवॆंदु गुरुगळु हेळुत्तारॆ[^bmr_12_011_11_2].
+
+[^bmr_12_011_11_2]: दिनद कालवन्नु विभजिसि यज्ञगळ मूलक देवतॆगळन्नु, स्वाध्याय-ब्रह्मयज्ञादिगळ मूलक ब्रह्मवंशीय ऋषिगळन्नू, मत्तु श्राद्ध-तर्पणादिगळ मूलक पितृगळन्नू तृप्तिपडिसुवुदु मत्तु गुरुशुश्रूषॆमाडुवुदु दुष्करवॆंदु विध्वांसरु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देववंशान् ब्रह्मवंशान् पितृवंशांश्च शाश्वतान्।  
@@ -530,6 +622,11 @@ Of little understanding and deprived of wealth, they incur sin. And since those 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंतह दुष्कर कर्मगळन्नु माडिये देवतॆगळु श्रेष्ठ वैभववन्नु पडॆदिरुत्तारॆ. आदुदरिंद दुष्करवादरू गार्हस्थ्यधर्मवु हॆच्चिनदॆंदु नानु हेळुत्तिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -561,6 +658,11 @@ Of little understanding and deprived of wealth, they incur sin. And since those 
 There is an ordinance in the mantras which says, 'Ye sacrificer, perform the sacrifice represented by gifts of valuable things. I wilt give thee happiness represented by sons, animals, and heaven!'--To live, therefore, in accordance with ordinance is said to be the highest asceticism of the ascetics. Therefore, ye should perform such sacrifices and such penances in the shape of gifts. The due performance of these eternal duties, viz., the worship of the gods, the study of the Vedas, and the gratification of the Pitris, as also regardful services unto the preceptors--these are called the austerest of penances. The gods, by performing such exceedingly difficult penances, have obtained the highest glory and power. I, therefore, tell you to bear the very heavy burthen of the duties of domesticity. Without doubt, penances are the foremost of all things and are the root of all creatures. Asceticism, however, is to be obtained by leading a life of domesticity, upon which depends everything.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंतह गृहस्थाश्रमद तपस्से श्रेष्ठवादुदु मत्तु प्रजॆगळ हितसाधनॆगॆ मूलकारण ऎन्नुवुदरल्लि संशयविल्ल. ऎल्ल कुटुंबविधिगळू ई गृहस्थाश्रमदल्लिये प्रतिष्ठितवागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपः श्रेष्ठं प्रजानां हि मूलमेतन्न संशयः।  
@@ -589,6 +691,11 @@ There is an ordinance in the mantras which says, 'Ye sacrificer, perform the sac
 <details><summary>Ganguli</summary>
 
 They that eat the remnants of feasts, after duly apportioning the food morning and evening among kinsmen, attain to ends that are exceedingly difficult of attainment.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शीतोष्ण-सुखदुःखगळॆंब द्वंद्वगळिगॆ अतीतराद मत्तु मत्सर रहितराद विप्ररु गृहस्थाश्रमवन्ने तपस्सॆंदु परिगणिसुत्तारॆ. आदुदरिंद ई मध्यमव्रतवन्ने तपस्सॆंदु लोकगळु हेळुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -627,6 +734,11 @@ They that eat the remnants of feasts, after duly apportioning the food morning a
 <details><summary>Ganguli</summary>
 
 They are called eater of the remnants of feasts who eat after having served guests and gods and Rishis and kinsmen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विघसाशिगळु सामान्यरु जयिसलु असाध्यवाद पुण्यलोकगळिगॆ होगुत्तारॆ. सायंकाल मत्तु प्रातःकालगळल्लि तम्म कुटुंबदल्लि यथाविधियागि आहारवन्नु विभागिसि, देव-पितृगळिगॆ निवेदनॆ माडि, अतिथिगळिगू मत्तु बंधुवर्गदवरिगू भोजनमाडिसि उळिदुदन्नु यारु तिन्नुत्तारॆयो अवरन्ने विघसाशिगळॆंदु करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -671,6 +783,11 @@ They are called eater of the remnants of feasts who eat after having served gues
 Therefore, those persons that are observant of their own duties, that practise excellent vows and are truthful in speech, become objects of great respect in the world, with their own faith exceedingly strengthened.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद सुव्रत सत्यवादी विघसाशिगळु स्वधर्मदल्लिये निरतरागिद्दुकॊंडु यावुदे संशयगळिल्लदे, लोकद गुरुगळागि विराजिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् स्वधर्ममास्थाय सुव्रताः सत्यवादिनः।  
@@ -709,6 +826,11 @@ Free from pride, those achievers of the most difficult feats attain to heaven an
 "Arjuna continued, 'Those ascetics then, hearing these words that were beneficial and fraught with righteousness, abandoned the religion of renunciation, saying, 'There is nothing in it,' and betook themselves to a life of domesticity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मात्सर्यविल्लदे इंतह दुष्कर ग्रहस्थाश्रमधर्मवन्नु अनुसरिसि ई विघसाशिगळु त्रिदिववन्नु सेरि शक्रन स्वर्गलोकदल्लि शाश्वतकालगळ पर्यंत वासमाडुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिदिवं प्राप्य शक्रस्य स्वर्गलोके विमत्सराः।  
@@ -739,6 +861,11 @@ Free from pride, those achievers of the most difficult feats attain to heaven an
 Therefore, O thou that are conversant with righteousness, calling to thy aid that eternal wisdom, rule the wide world, O monarch that is now destitute of foes.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पक्षिय धर्मार्थगळिंद कूडिद मातुगळन्नु केळि आ ब्राह्मणरु नास्तिकगतियन्नु बिट्टु गृहस्थधर्मवन्नु आश्रयिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते तद् वचः श्रुत्वा धर्मार्थसहितं हितम्।  
@@ -764,6 +891,11 @@ _अर्जुन कहते हैं—_ महाराज! वे ब्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नरोत्तम! दुर्धर्ष! नीनू कूड धैर्यवन्नु ताळि शत्रुगळिंद रहितवागिरुव ई इडी भूमियन्नु आळु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात्त्वमपि सर्वज्ञ धैर्यमालम्ब्य शाश्वतम्।  
@@ -773,6 +905,11 @@ _अर्जुन कहते हैं—_ महाराज! वे ब्
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सर्वज्ञ नरश्रेष्ठ! अतः आप भी सदाके लिये धैर्य धारण करके शत्रुहीन हुई इस सम्पूर्ण पृथ्वीका शासन कीजिये॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांति पर्वद राजधर्म पर्वदल्लि अर्जुनवाक्ये ऋषि-शकुनिसंवादकथन ऎन्नुव हन्नॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

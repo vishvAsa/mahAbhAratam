@@ -22,6 +22,11 @@ title_full = "201 पाण्डवोंको पराक्रमसे द
 
 पाण्डवोंको पराक्रमसे दबानेके लिये कर्णकी सम्मति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कर्णनु तनगॆ तोचिद उपायगळन्नु हेळुवुदु (1-22). धृतराष्ट्रनु इतररॊडनॆ समालोचनॆ माडुत्तेनॆ ऎंदु हेळुवुदु (23-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "201 पाण्डवोंको पराक्रमसे द
 (Viduragamana Parva continued)
 
 "Vaisampayana said, 'Thus addressed by Duryodhana, Karna said, 'It doth not seem to me, O Duryodhana, that thy reasoning is well-founded. O perpetuator of the Kuru race, no method will succeed against the Pandavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “दुर्योधन! निनगॆ प्रज्ञॆ सरियिल्ल ऎंदु नन्न अभिप्राय. कुरुनंदन! उपायगळिंद पांडवरन्नु गॆल्ललु शक्यविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -76,6 +86,13 @@ _कर्णने कहा—_ दुर्योधन! मेरे वि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! ई हिंदॆयू कूड अवरन्नु निग्रहिसलु नीनु सूक्ष्म उपायगळन्नु बळसिदॆ. आदरॆ अदु निन्निंद साध्यवागलिल्ल.
+
+पार्थिव! इन्नू रॆक्कॆबारदिद्द शिशुगळाद अवरु इल्लिये निन्न समीपदल्लिये इद्दरु. आदरू अवरन्नु बाधिसलु साध्यवागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वमेव हि ते सूक्ष्मैरुपायैर्यतितास्त्वया।  
@@ -103,6 +120,11 @@ _कर्णने कहा—_ दुर्योधन! मेरे वि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ईग अवरॆल्लरिगॆ रॆक्कॆगळु बंदिवॆ. विदेशदल्लिद्दारॆ. बॆळॆदिद्दारॆ. ईग निन्न उपायगळिंद कौंतेयरन्नु गॆल्लबहुदॆंदु ननगन्निसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातपक्षा विदेशस्था विवृद्धाः सर्वशोऽद्य ते।  
@@ -122,6 +144,11 @@ _कर्णने कहा—_ दुर्योधन! मेरे वि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ दिष्टकृतरन्नु व्यसनगळिगॆ बंधिसलिक्कू आगुवुदिल्ल. पितृपितामहर राज्यवन्नु पडॆयलु बयसुत्तिरुव अवरु शंकितरागिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +180,11 @@ _कर्णने कहा—_ दुर्योधन! मेरे वि�
 O brave prince, thou hast before, by various subtle means, striven to carry out thy wishes. But ever hast thou failed to slay thy foes. They were then living near thee, O king!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परस्पररल्लि भेदवन्नुंटुमाडलू शक्यविल्ल. ऒब्बळे पत्नियल्लि अनुरक्तराद परस्पररल्लि भेदवुंटागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परस्परेण भेदश्च नाधातुं तेषु शक्यते।  
@@ -172,6 +204,11 @@ O brave prince, thou hast before, by various subtle means, striven to carry out 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिंद कृष्णॆयन्नु बेरॆमाडलिक्कू साध्यविल्ल. ऎल्लवन्नू कळॆदुकॊंडिद्दागले अवरन्नु वरिसिद्दवळु अवरु इन्नू अभिवृद्धिपररागिद्दाग एनु हेळबहुदु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +251,11 @@ O brave prince, thou hast before, by various subtle means, striven to carry out 
 They were then unfledged and of tender years, but thou couldst not injure them then.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒब्बनिगिंथ हॆच्चु पतियन्नु हॊंदिरुवुदु ऒंदु ईप्सित गुणवॆंदु स्त्रीयरु योचिसुत्तारॆ. अदन्नु पडॆद कृष्णॆयन्नु अदरिंद दूरमाडुवुदु अष्टु सुलभवल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईप्सितश्च गुणः स्त्रीणामेकस्या बहुभर्तृता।  
@@ -233,6 +275,11 @@ They were then unfledged and of tender years, but thou couldst not injure them t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पूजनीय नडवळिकॆय राज पांचाल्यनु धनप्रियनल्ल. राज्यगळन्नु इत्तरू कूड अवनु कौंतेयरन्नु त्यजिसुवुदिल्ल ऎन्नुवुदु निश्चय.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -257,6 +304,11 @@ They were then unfledged and of tender years, but thou couldst not injure them t
 <details><summary>Ganguli</summary>
 
 They are now living at a distance, grown up, full-fledged. The sons of Kunti, O thou of firm resolution, cannot now be injured by any subtle contrivances of thine. This is my opinion. As they are aided by the very Fates, and as they are desirous of regaining their ancestral kingdom, we can never succeed in injuring them by any means in our power. It is impossible to create disunion amongst them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनंतॆये अवन पुत्रनू कूड गुणवंत मत्तु पांडवरल्लि अनुरक्त. आदुदरिंद यावुदे उपायवू अवर मेलॆ यशस्वियागुवुदिल्ल ऎन्नुवुदु नन्न अनिसिकॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -293,6 +345,13 @@ They are now living at a distance, grown up, full-fledged. The sons of Kunti, O 
 They can never be disunited who have all taken to a common wife.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! आदरॆ नावु इष्टन्नु माडबहुदु. विशांपते! ऎल्लियू नॆलॆयूरुवुदरॊळगॆ पांडवरन्नु हॊडॆदुरुळिसबहुदु. इदु निन्न विक्रमक्कॆ हिडिसबहुदु.
+
+नम्म पक्षवु दॊड्डदागिरुवाग मत्तु पांचालन पक्षवु सण्णदागिरुवागले नावु अवरन्नु हॊडॆदुरुळिसबेकु. ई विषयदल्लि विळंबमाडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं त्वद्य क्षमं कर्तुमस्माकं पुरुषर्षभ।  
@@ -326,6 +385,11 @@ They can never be disunited who have all taken to a common wife.
 Nor can we succeed in estranging Krishna from the Pandavas by any spies of ours. She chose them as her lords when they were in adversity. Will she abandon them now that they are in prosperity? Besides women always like to have many husbands, Krishna hath obtained her wish. She can never be estranged from the Pandavas. The king of Panchala is honest and virtuous; he is not avaricious. Even if we offer him our whole kingdom he will not abandon the Pandavas. Drupada's son also possesseth every accomplishment, and is attached to the Pandavas. Therefore, I do not think that the Pandavas can now be injured by any subtle means in thy power. But, O bull amongst men, this is what is good and advisable for us now, viz., to attack and smite them till they are exterminated. Let this course recommend itself to thee. As long as our party is strong and that of the king of the Panchalas is weak, so long strike them without any scruple. O son of Gandhari, as long as their innumerable vehicles and animals, friends, and friendly tribes are not mustered together, continue, O king, to exhibit thy prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गांधारे! अवर वाहनगळु हॆच्चागुवुदर मत्तु मित्ररु बहळवागुवुदर मॊदले अवर मेलॆ युद्धसारबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाहनानि प्रभूतानि मित्राणि च कुलानि च।  
@@ -349,6 +413,11 @@ Nor can we succeed in estranging Krishna from the Pandavas by any spies of ours.
 <details><summary>Ganguli</summary>
 
 As long as the king of the Panchalas together with his sons gifted with great prowess, setteth not his heart upon fighting with us, so long, O king, exhibit thy prowess.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्ररॊंदिगॆ राज पांचाल्यनु एनन्नादरू माडलु मनस्सु माडुवुदक्किंत मॊदले अवर मेलॆ आक्रमणमाडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -376,6 +445,11 @@ As long as the king of the Panchalas together with his sons gifted with great pr
 And, O king, exert thy prowess before he of the Vrishni race (Krishna) cometh with the Yadava host into the city of Drupada, carrying everything before him, to restore the Pandavas to their paternal kingdom. Wealth, every article of enjoyment, kingdom, there is nothing that Krishna may not sacrifice for the sake of the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरिगॆ राज्यवन्नु दॊरकिसलु वार्ष्णेयनु यादव सेनॆयन्नु तरुवुदर मॊदले अवर मेलॆ आक्रमणमाडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावन्नायाति वार्ष्णेयः कर्षन् यादववाहिनीम्।  
@@ -395,6 +469,11 @@ And, O king, exert thy prowess before he of the Vrishni race (Krishna) cometh wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महीपते! पांडवरिगोस्कर कृष्णनु तन्न संपत्तु, विविध भोगगळु मत्तेनु राज्यवन्नू त्यागमाडुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -419,6 +498,11 @@ And, O king, exert thy prowess before he of the Vrishni race (Krishna) cometh wi
 <details><summary>Ganguli</summary>
 
 The illustrious Bharata had acquired the whole earth by his prowess alone. Indra hath acquired sovereignty of the three worlds by prowess alone.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म भरतनु तन्न विक्रमदिंदले ई महियन्नु पडॆदनु. पाकशासननू कूड तन्न विक्रमदिंदले मूरुलोकगळन्नु गॆद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -446,6 +530,11 @@ The illustrious Bharata had acquired the whole earth by his prowess alone. Indra
 O king, prowess is always applauded by the Kshatriyas. O bull amongst Kshatriyas, prowess is the cardinal virtue of the brave.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! क्षत्रियरल्लि विक्रमवन्ने प्रशंसिसुत्तारॆ. पार्थिवर्षभ! शूररिगॆ विक्रमवे स्वधर्म.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विक्रमं च प्रशंसन्ति क्षत्रियस्य विशाम्पते।  
@@ -469,6 +558,11 @@ O king, prowess is always applauded by the Kshatriyas. O bull amongst Kshatriyas
 <details><summary>Ganguli</summary>
 
 Let us, therefore, O monarch, with our large army consisting of four kinds of forces, grind Drupada without loss of time, and bring hither the Pandavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! महा चतुरंगबलदिंद द्रुपदनन्नु सदॆबडिदु शीघ्रवागि पांडवरन्नु इल्लिगॆ करॆतरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -501,6 +595,11 @@ Let us, therefore, O monarch, with our large army consisting of four kinds of fo
 Indeed, the Pandavas are incapable of being discomfited by any policy of conciliation, of gift, of wealth and bribery, or of disunion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+साम, दान, भेद, यावुदरिंदलू पांडवरन्नु जयिसलु साध्यविल्ल. विक्रमदिंद मात्र अवरन्नु जयिसबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि साम्ना न दानेन न भेदेन च पाण्डवाः।  
@@ -530,6 +629,11 @@ Indeed, the Pandavas are incapable of being discomfited by any policy of concili
 <details><summary>Ganguli</summary>
 
 Vanquish them, therefore, by thy prowess. And vanquishing them by thy prowess, rule thou this wide earth. O monarch, I see not any other means by which we may accomplish our end.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! विक्रमदिंद अवरन्नु जयिसि अखिल मेदिनियन्नु भोगिसु. बेरॆ याव कार्योपायवू ननगॆ तोचुत्तिल्ल.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -568,6 +672,11 @@ Vanquish them, therefore, by thy prowess. And vanquishing them by thy prowess, r
 "Vaisampayana continued, 'Hearing these words of Radheya, Dhritarashtra, endued with great strength, applauded him highly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राधेयन मातुगळन्नु केळिद प्रतापि धृतराष्ट्रनु अदन्नु प्रशंसिसि नंतर ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा तु राधेयवचो धृतराष्ट्रः प्रतापवान्।  
@@ -591,6 +700,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 The monarch then addressed him and said, 'Thou, O son of a Suta, art gifted with great wisdom and accomplished in arms. This speech, therefore, favouring the exhibition of prowess suiteth thee well.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“महाप्राज्ञ कृतास्त्र सूतनंदन! ई विक्रम मातुगळु निन्नंथवरिगॆ सरियॆनिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -618,6 +732,11 @@ The monarch then addressed him and said, 'Thou, O son of a Suta, art gifted with
 But let Bhishma, and Drona, and Vidura, and you two, take counsel together and adopt that proposal which may lead to our benefit.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ भीष्म, द्रोण, विदुर मत्तु नीविब्बरू सेरि नमगॆ सुखवन्नु तरुवंतॆ एनादरू योचिसि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूय एव तु भीष्मश्च द्रोणो विदुर एव च।  
@@ -643,6 +762,11 @@ But let Bhishma, and Drona, and Vidura, and you two, take counsel together and a
 Vaisampayana continued, "'Then king Dhritarashtra called unto him, all those celebrated ministers and took counsel with them.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर आ सुमहायश महाराज धृतराष्ट्रनु आ ऎल्ल मंत्रिगळन्नू करॆयिसि, अवरॊंदिगॆ मंत्रालोचनॆ माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत आनाय्य तान् सर्वान् मन्त्रिणः सुमहायशाः।  
@@ -652,6 +776,11 @@ Vaisampayana continued, "'Then king Dhritarashtra called unto him, all those cel
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज! तदनन्तर महायशस्वी धृतराष्ट्रने भीष्म, द्रोण आदि सम्पूर्ण मन्त्रियोंको बुलवाकर उनके साथ उस समय विचार आरम्भ किया॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि विदुरागमनपर्वदल्लि धृतराष्ट्रमंत्रणदल्लि नूरातॊंभत्त्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

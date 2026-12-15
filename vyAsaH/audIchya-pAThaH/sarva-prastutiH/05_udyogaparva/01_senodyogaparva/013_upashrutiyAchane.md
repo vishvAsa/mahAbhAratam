@@ -14,6 +14,11 @@ title_full = "013 नहुषका इन्द्राणीको कुछ
 
 नहुषका इन्द्राणीको कुछ कालकी अवधि देना, इन्द्रका ब्रह्महत्यासे उद्धार तथा शचीद्वारा रात्रिदेवीकी उपासना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शचियु नहुषनिंद स्वल्पसमयवन्नु केळिकॊंडु (1-6), इंद्रनन्नु ब्रह्महत्य दोषदिंद मुक्तगॊळिसलु देवतॆगळु विष्णुविन सलहॆयंतॆ महा अश्वमेधयागगळन्नु नडॆसलु इंद्रनु आत्मवंतनादुदु (7-18). आदरॆ नहुषनन्नु नोडि तन्न तेजस्सन्नु कळॆदुकॊंडु इंद्रनु पुनः नशिसिहोगि, सर्वभूतगळिगू अदृश्यनागलु शचियु देवि रात्रियन्नु उपासिसि अवळिंद इंद्रन कुरुहन्नु काणुवुदु (19-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +38,11 @@ title_full = "013 नहुषका इन्द्राणीको कुछ
 <details><summary>Ganguli</summary>
 
 "Salya said, 'Now then Nahusha, the king of the gods, looked at her and said, 'O thou of sweet smiles, I am the Indra of all the three worlds. O thou of beautiful thighs and fair complexion, accept me as thy lord!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शल्यनु हेळिदनु: “अवळन्नु नोडि देवराज नहुषनु हेळिदनु: “शुचिस्मिते! नानु मूरू लोकगळ इंद्र. वरवर्णिनी! वरारोहे! नन्नन्नु निन्न पतियागि प्रीतिसु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -76,6 +86,13 @@ _शल्य कहते हैं—_ युधिष्ठिर! उस स
 That chaste goddess, thus addressed by Nahusha, was terrified and quaked like a plantain-stalk at a breezy spot. She bowed her head to Brahma, and joining her hands spoke to Nahusha, the king of the gods, of awful mien, said, 'O lord of the deities, I desire to obtain time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नहुषनु हीगॆ हेळलु आ पतिव्रतॆ देवियु भयोद्विग्नळागि भिरुगाळिगॆ सिलुकिद बाळॆय मरदंतॆ तत्तरिसिदळु.
+
+अवळादरो ब्रह्मनिगॆ कैमुगिदु तलॆबागि नमस्करिसि घोरदर्शन देवराज नहुषनिगॆ हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ता तु सा देवी नहुषेण पतिव्रता ॥ २ ॥  
@@ -116,6 +133,13 @@ That chaste goddess, thus addressed by Nahusha, was terrified and quaked like a 
 It is not known what hath become of Indra, or where he is. Having enquired into the truth regarding him, if, O lord, I obtain no news of him, then I shall visit thee; this tell I thee for truth.' Thus addressed by Indra's queen, Nahusha was pleased.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“सुरेश्वर! स्वल्प समयवन्नु बयसुत्तेनॆ. शक्रनिगॆ एनायितॆंदू ऎल्लि होगिद्दानॆंदू तिळियदागिदॆ.
+
+प्रभो! सत्यवेनॆंदु तिळियलु प्रयत्निसुत्तेनॆ. अवन कुरिताद विषयवु तिळियदे होदल्लि नानु निन्न उपस्थितियल्लि बरुत्तेनॆ. सत्यवन्नु निनगॆ हेळुत्तेनॆ.” इंद्राणियु हीगॆ हेळलु नहुषनु संतोषगॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि विज्ञायते शक्रः किं वा प्राप्तः क्व वा गतः।  
@@ -143,6 +167,11 @@ It is not known what hath become of Indra, or where he is. Having enquired into 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नहुषनु हेळिदनु: “सुश्रोणी! नीनु ननगॆ हेळिदंतॆये आगलि. विषयवन्नु तिळिदुकॊंडु बरुत्तीयॆ. नीनु नुडिद सत्यवु निनगॆ नॆनपिरलि.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं भवतु सुश्रोणि यथा मामिह भाषसे।  
@@ -166,6 +195,11 @@ _नहुष बोले—_ सुन्दरी! तुम मुझसे 
 <details><summary>Ganguli</summary>
 
 And Nahusha said, 'Let it be so, O lady of lovely hips, even as thou art telling me. Thou wilt come, after having ascertained the news. I hope thou wilt remember thy plighted truth.' Dismissed by Nahusha, she of auspicious looks stepped out; and that famous lady went to the abode of Vrihaspati.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शल्यनु हेळिदनु: “नहुषनिंद कळुहिसल्पट्ट आ तपस्विनी शुभॆयु हॊरबंदु बृहस्पतिय मनॆगॆ होदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -193,6 +227,11 @@ And Nahusha said, 'Let it be so, O lady of lovely hips, even as thou art telling
 And, O best of kings, the gods with Agni at their head, when they heard her words, deliberated, intent upon what would promote the interests of Indra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! अवळ मातन्नु केळि, अग्निय नेतृत्वदल्लि देवतॆगळु शक्रन ऒळितन्ने उद्देशवन्नागिट्टुकॊंडु मंत्रालोचनॆगैदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याः संश्रुत्य च वचो देवाश्चाग्निपुरोगमाः।  
@@ -212,6 +251,11 @@ And, O best of kings, the gods with Agni at their head, when they heard her word
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभविष्णु देवदेव विष्णुविन बळिसारि, आ वाक्यविशारदरु अवनिगॆ उद्विग्नरागि ई मातन्नाडिदरु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -238,6 +282,11 @@ And, O best of kings, the gods with Agni at their head, when they heard her word
 And they then joined the powerful Vishnu, the God of gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“सुरगणेश्वर शक्रनु ब्रह्महत्यॆयिंद अभिभूतनागिद्दानॆ. देवेश! पूर्वज! जगत्प्रभु! नीने नम्म गति. सर्वभूतर रक्षणार्थवागिये नीनु विष्णुत्ववन्नु धरिसिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मवध्याभिभूतो वै शक्रः सुरगणेश्वरः।  
@@ -258,6 +307,11 @@ And they then joined the powerful Vishnu, the God of gods.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न वीर्यदिंद वृत्रनु निहतनागलु वासवनु ब्रह्महत्यॆयिंद आवृतनागिद्दानॆ. सुरगणश्रेष्ठ! अवनिगॆ मोक्षवेनॆंदु निर्देशिसु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -300,6 +354,15 @@ And they then joined the powerful Vishnu, the God of gods.
 And skilled in making speeches, the uneasy gods spoke the following words to him, 'Indra, the lord of all the gods, hath been overpowered by the sin of Brahmanicide. Thou, O lord of the gods, art the first-born, the ruler of the universe, and our refuge. Thou hadst assumed the form of Vishnu for the protection of all beings. When Vritra was killed through thy energy, Indra was overwhelmed by the sin of Brahmanicide. O best of all the gods, prescribe the means of setting him free.' Having heard these words of the gods, Vishnu said, 'Let Indra. offer sacrifice to me. Even I shall purify the holder of the thunderbolt. The chastiser of Paka, having performed the holy horse-sacrifice, will fearlessly regain his dignity as lord of the gods. And the wicked-minded Nahusha will be led to destruction by his evil deeds. For a certain period, ye gods, ye must be patient, being vigilant at the same time.' Having heard these words of Vishnu, words that were true, and pleasant like ambrosia to their ears, the gods, with their preceptor, and with the Rishis proceeded to that spot where Indra was uneasy with fear. And there, O king, was performed a great horse-sacrifice, capable of removing the sin of Brahmanicide, for the purification of the high-minded and great Indra. And the lord of the gods,--O Yudhishthira, divided the sin of Brahmanicide among trees and rivers and mountains and the earth and women. And having distributed it thus among those beings and parted with it, Indra was free from fever. And rid of his sin, he came to himself. And at that place, the slayer of the Asura Vala, quaked when he looked at Nahusha, before whom all animated beings felt cowed, and who was unapproachable by virtue of the boon the Rishis had granted to him. And the divine husband of Sachi vanished from sight once again. And invisible to all beings, he wandered biding his time. And Indra having disappeared, Sachi fell into grief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळ आ मातन्नु केळि विष्णुवु हेळिदनु: “शक्रनु नन्नन्ने याजिसलि. नानु वज्रिणियन्नु पावनगॊळिसुत्तेनॆ.
+
+पुण्य हयमेधदिंद नन्नन्नु इष्टगॊळिसि, पाकशासननु, भयवन्नु कळॆदुकॊंडु, पुनः देवतॆगळ इंद्रत्ववन्नु पडॆयुत्तानॆ.
+
+तन्नदे कर्मदिंद दुर्मति नहुषनु नाशहॊंदुत्तानॆ. देवतॆगळे! कॆलवु काल नीवु ताळ्मॆयिंदिरबेकु. जागरूकरागियू इरबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तद् वचनं श्रुत्वा देवानां विष्णुरब्रवीत् ॥ १३ ॥  
@@ -335,6 +398,11 @@ And skilled in making speeches, the uneasy gods spoke the following words to him
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विष्णुविन आ शुभ सत्य अमृतोपम मातन्नु केळि सुरगणगळॆल्लवू आचार्य मत्तु ऋषिगळ जॊतॆगूडि भयोद्विग्न शक्रनिद्दल्लिगॆ हॊरटवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा विष्णोः शुभां सत्यां वाणीं ताममृतोपमाम् ॥ १६ ॥  
@@ -363,6 +431,11 @@ And skilled in making speeches, the uneasy gods spoke the following words to him
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! युधिष्ठिर! अल्लि महात्म महेंद्रन ब्रह्महत्यादोषवन्नु कळॆदु पावनगॊळिसलु सुमहा अश्वमेधवन्नु नॆरवेरिदरु. ब्रह्महत्यादोषवन्नु मरगळल्लि, नदिगळल्लि, पर्वतगळल्लि, भूमि मत्तु स्त्रीयरल्लि विभजिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +477,11 @@ And skilled in making speeches, the uneasy gods spoke the following words to him
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ भूतगळल्लि अदन्नु भागमाडि विसर्जिसिद नंतर सुरेश्वर वासवनु ज्वरवन्नु होगलाडिसिकॊंडु पापदिंद पावननागि, आत्मवंतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संविभज्य च भूतेषु विसृज्य च सुरेश्वरः।  
@@ -423,6 +501,11 @@ And skilled in making speeches, the uneasy gods spoke the following words to him
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न स्थानदल्लिद्दु सर्वभूतगळिगॆ वरदनागिद्द आ दुःसह नहुषनन्नु नोडि बलसूदननु नडुगि तेजस्सन्नु कळॆदुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -449,6 +532,11 @@ And skilled in making speeches, the uneasy gods spoke the following words to him
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग वीर शचीपतियु पुनः नशिसिहोगि, सर्वभूतगळिगू अदृश्यनागि, समयवन्नु कायुत्ता संचरिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शचीपतिर्देवः पुनरेव व्यनश्यत।  
@@ -472,6 +560,11 @@ And skilled in making speeches, the uneasy gods spoke the following words to him
 <details><summary>Ganguli</summary>
 
 And exceedingly miserable, she bewailed, 'Alas!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रनु नष्टनागलु शोकसमन्वितळाद, तुंबा दुःखितळाद शचीदेवियु विलपिसिदळु. “हा शक्र! नानु दानवन्नु माडिद्दरॆ, आहुतियन्नु नीडिद्दरॆ, गुरुगळन्नु स्तुतिसिद्दरॆ, मत्तु सत्यवु इद्दरॆ ननगॆ ऒब्बने पतियॆंदागलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -519,6 +612,11 @@ O Indra, if ever I have made a gift, or made offering to the gods, or have propi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न मनोरथवु सिद्धियागलॆंदु नानु पुण्यॆ, दिव्यॆ, उत्तरायणक्कॆ होगुत्तिरुव देवि रात्रियन्नु नमस्करिसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्यां चेमामहं दिव्यां प्रवृत्तामुत्तरायणे।  
@@ -550,6 +648,13 @@ And she asked, 'Show me the place where the king of the gods is. Let truth be ve
 [^g5_5_13_1_n2]: Divination was practised by reference to the stars in the night.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि अवळु अल्लि देवि निशॆय उपासनॆयन्नु माडिदळु. पातिव्रत्य मत्तु सत्यदिंद अवळु उपश्रुतियन्नु नडॆसिदळु.
+
+“देवराजनु ऎल्लिद्दानो आ प्रदेशवन्नु ननगॆ तोरिसु!” ऎंदु उपश्रुतिगॆ हेळलु आ देवियु सत्यवन्नु सत्यवागिये काणिसिदळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रयता च निशां देवीमुपातिष्ठत तत्र सा।  
@@ -561,6 +666,11 @@ And she asked, 'Show me the place where the king of the gods is. Let truth be ve
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ऐसा कहकर शचीने मन और इन्द्रियोंको संयममें रखकर रात्रि देवीकी उपासना की। पतिव्रता तथा सत्यपरायणा होनेके कारण उन्होंने उपश्रुति नामवाली रात्रिदेवीका आवाहन किया और उनसे कहा—‘देवि! जहाँ देवराज इन्द्र हों, वह स्थान मुझे दिखाइये। सत्यका सत्यसे ही दर्शन होता है’॥२६-२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि उद्योग पर्वदल्लि उपश्रुतियाचनॆयल्लि हदिमूरनॆय अध्यायवु।
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

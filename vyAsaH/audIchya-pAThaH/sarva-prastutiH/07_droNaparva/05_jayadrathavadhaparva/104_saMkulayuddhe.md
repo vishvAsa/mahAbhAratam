@@ -14,6 +14,11 @@ title_full = "104 अर्जुनका कौरव महाराथिय
 
 अर्जुनका कौरव महारथियोंके साथ घोर युद्ध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननॊंदिगॆ ऎंटु महारथर - भूरिश्रव, शल, कर्ण, वृषसेन, जयद्रथ, कृप, शल्य मत्तु अश्वत्थाम – युद्ध (1-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "104 अर्जुनका कौरव महाराथिय
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Thy warriors, as soon as they beheld those foremost of persons of the Vrishni-Andhaka and the Kuru races, lost no time, each striving to be first, in proceeding against them from a desire of slaughtering them. And so Vijaya also rushed against those foes of his.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “वृष्णि-अंधक-मत्तु कुरु उत्तमरन्नु नोडि निन्नवरु अवरन्नु कॊल्ललु नामुंदु तामुंदु ऎंदु मुन्नुग्गलु विजयनू शत्रुगळ मेलॆ ऎरगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +75,11 @@ _संजय कहते हैं—_ राजन्! आपके सैन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! सुवर्ण चित्रगळिंद, व्याघ्रचर्मगळिंद अलंकृतगॊंड, उत्तम शब्धमाडुत्तिरुव महारथगळल्लि, ऎल्ल दिक्कुगळन्नू प्रज्वलिसुत्तिरुव पावकनंतॆ बॆळगिसुत्ता, बंगारद हिडियन्नुळ्ळ कार्मुकगळन्नु ऎत्ति तोरिसुत्ता, सरिसाटियिल्लद कूगुगळन्नु कूगुत्ता, क्रुद्धराद कुदुरॆगळंतॆ भूरिश्रव, शल, कर्ण, वृषसेन, जयद्रथ, कृप, मद्रराज, मत्तु रथिगळल्लि श्रेष्ठ द्रौणि ई ऎंटु महारथरु इडी आकाशवन्ने कुडिदु बिडुत्तारो ऎन्नुवंतॆ वैयाघ्र-हेमचंद्रकगळिंद दश-दिशगळन्नू बॆळगिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -152,6 +167,13 @@ Bhurisravas, and Sala and Karna, and Vrishasena, and Jayadratha, and Kripa. and 
 Beautiful steeds of the best breed, endued with great speed, bearing those great car-warriors, looked resplendent as they illumined the points of the compass.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तुंबा कुपितरागिद्द आ कवचधारिगळु मोडगळ गुंपुगळंतॆ गुडुगुत्तिद्द रथगळल्लि ऎल्ल दिक्कुगळन्नू पार्थनन्नू हरित विशिखगळिंद मुच्चिबिट्टरु.
+
+आ महारथरन्नु कॊंडॊय्युत्तिद्द उत्तम थळिय सुंदर शीघ्र कुदुरॆगळु हत्तु दिक्कुगळन्नू बॆळगिसुत्तिरुवंतॆ प्रकाशिसुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते दंशिताः सुसंरब्धा रथैर्मेघौघनिःस्वनैः।  
@@ -184,6 +206,13 @@ Beautiful steeds of the best breed, endued with great speed, bearing those great
 <details><summary>Ganguli</summary>
 
 Their cars drawn by foremost steeds of great fleetness were of diverse countries and of diverse species, some bred in mountainous regions, some in rivers, and some in the country of the Sindhus, many foremost of car-warriors among the Kurus desirous, O king, of rescuing thy son quickly rushed towards Dhananjaya's car from every side.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महावेगवुळ्ळवुगळागिद्द आ उत्तम कुदुरॆगळु नाना देशगळल्लि हुट्टिद्दवु; पर्वतगळल्लि, नदिगळल्लि मत्तु सिंधुदेशगळल्लि हुट्टिद्दवु.
+
+राजन्! निन्न मगनन्नु रक्षिसुव कुरुयोध श्रेष्ठरु शीघ्रदल्लिये धनंजयन रथवन्नु ऎल्ल कडॆगळिंद सुत्तुवरॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -232,6 +261,11 @@ Their cars drawn by foremost steeds of great fleetness were of diverse countries
 Those foremost of men, taking up their conchs blew them, filling O king, the welkin and the earth with her seas (with that blare).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ पुरुषसत्तमरु महा शंखगळन्नु तॆगॆदुकॊंडु सागरगळॊंदिगॆ पृथ्वियन्नू दिववन्नू तुंबुत्ता ऊदिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते प्रगृह्य महाशङ्खान् दध्मुः पुरुषसत्तमाः।  
@@ -255,6 +289,11 @@ Those foremost of men, taking up their conchs blew them, filling O king, the wel
 <details><summary>Ganguli</summary>
 
 Then those foremost ones among the gods, viz., Vasudeva and Dhananjaya, also blew their foremost of conchs on earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये सर्वभूतगळल्लि श्रेष्ठराद वासुदेव धनंजयरु भुवियल्लिरुव ऎल्ल शंखगळल्लि श्रेष्ठवाद शंखगळन्नु – कौंतेयनु देवदत्तवन्नू केशवनु पांचजन्यवन्नू – ऊदिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -281,6 +320,11 @@ Then those foremost ones among the gods, viz., Vasudeva and Dhananjaya, also ble
 <details><summary>Ganguli</summary>
 
 The son of Kunti blew Devadatta, and Kesava blew Panchajanya. The loud blast of Devadatta, sent forth by Dhananjaya, filled the earth, the welkin, and ten points of the compass.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनंजयनु ऊदिद देवदत्तद शब्धवु पृथ्वियन्नू, अंतरिक्षवन्नू, मत्तु दिक्कुगळन्नू तुंबितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -313,6 +357,11 @@ The son of Kunti blew Devadatta, and Kesava blew Panchajanya. The loud blast of 
 <details><summary>Ganguli</summary>
 
 And so Panchajanya also blown by Vasudeva, surpassing all sounds, filled the sky and the earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये वासुदेवनु ऊदिद पांचजन्यवू कूड ऎल्ल शब्धगळन्नू मीरिसि भूमि अंतरिक्षगळन्नु तुंबितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -353,6 +402,13 @@ And so Panchajanya also blown by Vasudeva, surpassing all sounds, filled the sky
 And while that awful and fierce noise continued, a noise that inspired the timid with fear and the brave with cheers, and while drums and Jharjharas, and cymbals and Mridangas, O great king, were beat by thousands, great car-warriors invited to the Kuru side and solicitous of Dhananjaya's welfare, those great bowmen, filled with rage and unable to bear the loud blast of Arjuna's and Krishna's conchs, those kings from diverse realms supported by their respective troops, in rage blew their great conchs, desiring to answer with their own blasts the blasts of Kesava and Arjuna.
 
 The Kuru army then, urged forward by that blare of conchs, had its car-warriors, elephants, and steeds filled with anxiety and fear.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! हागॆ दारुणवाद नादसंकुलवु नडॆयुत्तिरलु - भेरिगळु, झर्झरगळु, अनकगळु, मृदंगगळु मत्तु अनेक वाद्यगळु बारिसल्पडलु - हेडिगळिगॆ भयवुंटायितु मत्तु शूररिगॆ हर्षवु हॆच्चायितु.
+
+अल्लि सेरिद्द दुर्योधनन हितैषिणिगळाद, तम्म सेनॆगळन्नू परिरक्षिसुत्तिद्द नाना देशद महीपाल महारथ वीररु आ परमधन्विय शब्धवन्नु सहिसलारदे क्रुद्धरागि असहनॆयिंद केशवार्जुनरन्नु मीरिसबेकॆंदु तम्म तम्म शंखगळन्नु ऊदिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -396,6 +452,11 @@ The Kuru army then, urged forward by that blare of conchs, had its car-warriors,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! शंखशब्धदिंद तुंबिहोद सैन्यवु - रथ, आनॆ, कुदुरॆगळु अस्वस्थरादवरंतॆ उद्विग्नगॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बभूव तव तत् सैन्यं शङ्खशब्दसमीरितम्।  
@@ -419,6 +480,11 @@ The Kuru army then, urged forward by that blare of conchs, had its car-warriors,
 <details><summary>Ganguli</summary>
 
 Indeed, O lord, that host looked as if they that comprised it were ill. The agitated Kuru host, echoing with that blare of conchs blown by brave warriors, seemed to be like the welkin resounding with the noise of thunder and fallen down (through some convulsion of nature).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शूरर आ शंखनिनादवु आकाशवे कॆळगॆ बिद्दरॆ हेगो हागॆ शब्धगॊळ्ळलु तुंबा उद्विग्नतॆयुंटायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -451,6 +517,11 @@ Indeed, O lord, that host looked as if they that comprised it were ill. The agit
 That loud uproar, O monarch, resounded through the ten points and frightened that host like critical incidents at the end of the Yuga frightening all living creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ महा शब्धवु युगवे अंत्यवागुत्तिदॆयो ऎन्नुवंतॆ ऎल्ल दिक्कुगळल्लियू मॊळगि आ सैन्यवन्नु भ्रांतगॊळिसि तत्तरिसुवंतॆ माडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स शब्दःसुमहान् राजन् दिशः सर्वा व्यनादयत्।  
@@ -476,6 +547,11 @@ That loud uproar, O monarch, resounded through the ten points and frightened tha
 Then, Duryodhana and those eight great car-warriors appointed for the protection of Jayadratha all surrounded the son of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजन्! दुर्योधन मत्तु आ ऎंटु मंदिगळु जयद्रथनन्नु रक्षिसलु पांडवनन्नु सुत्तुवरॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनोऽष्टौ च राजानस्ते महारथाः।  
@@ -499,6 +575,11 @@ Then, Duryodhana and those eight great car-warriors appointed for the protection
 <details><summary>Ganguli</summary>
 
 The son of Drona struck Vasudeva with three and seventy shafts, and Arjuna himself with three broad-headed shafts, and his standard and (four) steeds with five others.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग द्रौणियु ऎप्पत्त्मूररिंद वासुदेवनन्नु हॊडॆदनु. अर्जुननन्नु मूरु भल्लॆगळिंद मत्तु ऐदरिंद अवन ध्वज-अश्वगळन्नु हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -532,6 +613,11 @@ The son of Drona struck Vasudeva with three and seventy shafts, and Arjuna himse
 Beholding Janardana pierced, Arjuna, filled with rage, struck Aswatthaman with hundred shafts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनार्दननिगॆ हॊडॆदुदन्नु नोडि संक्रुद्धनाद अर्जुननु अवनन्नु नूरा आरु बाणगळिंद हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमर्जुनः पृषत्कानां शतैः षड्भिरताडयत्।  
@@ -557,6 +643,11 @@ Beholding Janardana pierced, Arjuna, filled with rage, struck Aswatthaman with h
 Then piercing Karna with ten arrows and Vrishasena with three, the valiant Dhananjaya cut off Salya's bow with arrows fixed on the string, at the handle. Salya then, taking up another bow, pierced the son of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनन्नु हन्नॆरडरिंद मत्तु वृषसेननन्नु मूररिंद हॊडॆदु आ वीर्यवाननु शल्यन मुष्टियल्लिद्द शरगळॊडनॆ चापवन्नु कत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णं च दशभिर्विद्ध्वा वृषसेनं त्रिभिस्तथा।  
@@ -580,6 +671,11 @@ Then piercing Karna with ten arrows and Vrishasena with three, the valiant Dhana
 <details><summary>Ganguli</summary>
 
 And Bhurisravas pierced him with three arrows whetted on stone, and equipped with golden wings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नॊंदु धनुस्सन्नु ऎत्तिकॊंडु शल्यनु पांडवनन्नु हॊडॆदनु. भूरिश्रवनु मूरु शिलाशित हेमपुंखगळ बाणगळिंद, कर्णनु मूवत्तॆरडरिंद, वृषसेननु ऐदरिंद, जयद्रथनु ऎप्पत्त्मूररिंद, कृपनु हत्तरिंद मत्तु मद्रराजनु हत्तु शरगळिंद फल्गुननन्नु रणदल्लि हॊडॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -642,6 +738,11 @@ And the ruler of the Madras also pierced Phalguna in that battle with ten arrows
 And he, once more, pierced Partha with five arrows, and Vasudeva with twenty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग द्रौणियु अरवत्तु शरगळिंद पार्थनन्नु, ऎप्पत्तरिंद वासुदेवनन्नू, पुनः पार्थनन्नु ऐदरिंद मुच्चिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शराणां षष्ट्या तु द्रौणिः पार्थमवाकिरत् ॥ २८ ॥  
@@ -671,6 +772,11 @@ And he, once more, pierced Partha with five arrows, and Vasudeva with twenty.
 <details><summary>Ganguli</summary>
 
 Then the tiger among men, viz., Arjuna owning white steeds and having Krishna for his driver, pierced each of those warriors in return, displaying the lightness of his hand.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र श्वेताश्व कृष्णसारथियु जोरागि नक्कु अवरॆल्लरन्नु तिरुगि हॊडॆदु तन्न हस्तलाघववन्नु प्रदर्शिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -704,6 +810,11 @@ Then the tiger among men, viz., Arjuna owning white steeds and having Krishna fo
 Piercing Karna with a dozen shafts and Vrishasena with three, Partha cut off Salya's bow at the handle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनन्नु हन्नॆरडु मत्तु वृषसेननन्नु मूरु शरगळिंद हॊडॆदु समरदल्लि शल्यन मुष्टिदेशदल्लि अवन चापवन्नु कत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णं द्वादशभिर्विद्‌ध्या वृषसेनं त्रिभिः शरैः ॥ ३० ॥  
@@ -735,6 +846,11 @@ Piercing Karna with a dozen shafts and Vrishasena with three, Partha cut off Sal
 And piercing the son of Somadatta with three arrows and Salya with ten, he pierced Kripa with five and twenty arrows, and the ruler of the Sindhus with a hundred, Partha struck Drona's son with seventy arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सौमदत्तियन्नु मूररिंद मत्तु शल्यनन्नु हत्तु शरगळिंद हॊडॆदु द्रौणियन्नु ऎंटु अग्निशिखॆगळंतॆ तीक्ष्णवागिरुव ऎंटरिंद हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौमदत्तिं त्रिभिर्विद्‌ध्वा शल्यं च दशभिः शरैः ॥ ३१ ॥  
@@ -760,6 +876,11 @@ And piercing the son of Somadatta with three arrows and Salya with ten, he pierc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गौतमनन्नु इप्पत्तैदरिंद, सैंधवनन्नु नूररिंद मत्तॆ पुनः द्रौणियन्नु ऎप्पत्तु शरगळिंद अवनु हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -790,6 +911,11 @@ And piercing the son of Somadatta with three arrows and Salya with ten, he pierc
 <details><summary>Ganguli</summary>
 
 Then Bhurisravas filled with rage, cut off the goad in Krishna's hand, and struck Arjuna with three and twenty shafts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूरिश्रवनादरो संक्रुद्धनागि हरिय बारिकोलन्नु तुंडरिसि अर्जुननन्नु ऎप्पत्मूरु बाणगळिंद हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -824,6 +950,11 @@ Then Bhurisravas filled with rage, cut off the goad in Krishna's hand, and struc
 Then Dhananjaya, of white steeds, filled with rage, mangled those enemies of his with hundreds upon hundreds of arrows, like a mighty tempest tearing masses of clouds.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग श्वेतवाहननु क्रुद्धनागि भिरुगाळियिंद चलिसल्पट्ट मोडगळंतॆ शत्रुगळ मेलॆ नूरारु तीक्ष्णवाद शरगळन्नु सुरिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शरशतैस्तीक्ष्णैस्तानरीन् श्वेतवाहनः ।  
@@ -833,6 +964,11 @@ Then Dhananjaya, of white steeds, filled with rage, mangled those enemies of his
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर जैसे प्रचण्ड वायु बादलोंको छिन्न-भिन्न कर देती है, उसी प्रकार श्वेतवाहन अर्जुनने कुपित हो सैकड़ों तीखे बाणोंद्वारा उन शत्रुओंको तुरंत पीछे हटा दिया॥३५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि जयद्रथवध पर्वदल्लि संकुलयुद्ध ऎन्नुव ऎप्पत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

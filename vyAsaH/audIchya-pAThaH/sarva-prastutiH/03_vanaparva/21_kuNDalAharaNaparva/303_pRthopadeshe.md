@@ -14,6 +14,11 @@ title_full = "303 कुन्तिभोजके यहाँ ब्रह्
 
 कुन्तिभोजके यहाँ ब्रह्मर्षि दुर्वासाका आगमन तथा राजाका उनकी सेवाके लिये पृथाको आवश्यक उपदेश देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सूर्यनु कर्णनिगॆ हेळदे इद्द गुट्टु यावुदु ऎंदु केळलु वैशंपायननु पुनः कर्णन जननद कुरितु हेळिदुदु (1-3). कुंतीभोजनल्लिगॆ ओर्व ऋषियु बंदुदु (4-8); तन्न साकुमगळु कुंतिगॆ अवन सेवॆयन्नु माडबेकॆंदु केळिकॊंडुदु (9-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -30,6 +35,13 @@ title_full = "303 कुन्तिभोजके यहाँ ब्रह्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “आ उष्णरश्मियु कर्णनिगॆ हेळदे इद्द गुट्टु यावुदागित्तु? अवन कुंडलगळु हेगिद्दवु? मत्तु कवचवु हेगित्तु?
+
+सत्तम! अवनिगॆ ऎल्लिंद कुंडल-कवचगळु बंदवु? तपोधन! इदन्नु केळलु बयसुत्तेनॆ. ननगॆ हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -72,6 +84,11 @@ _जनमेजयने पूछा—_ सज्जनशिरोमणे!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! विभावसुविन गुट्टन्नु मत्तु कवच-कुंडलगळु हेगिद्दवु ऎन्नुवुदन्नु नानु निनगॆ हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं राजन् ब्रवीम्येतत् तस्य गुह्यं विभावसोः।  
@@ -102,6 +119,13 @@ _वैशम्पायनजीने कहा—_ राजन्! सू�
 <details><summary>Ganguli</summary>
 
 Janamejaya said, "What was that secret which was not revealed to Karna by the deity of warm rays? Of what kind also were those ear-rings and of what sort was that coat of mail? Whence, too, was that mail and those ear-rings?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! हिंदॆ कुंतीभोजनल्लिगॆ ओर्व तिग्मतेजस्वि, महाप्रांशु, गड्ड, दंड मत्तु जटॆगळन्नु धरिसिद, सुंदर. अनवद्यांग, तेजस्सिनिंद प्रज्वलिसुत्तिरुवंतिरुव, जेनिन बण्णद मैय, मधुरवाग्मि, तपस्वि, अध्यायभूषण ब्राह्मणनु[^bmr_03_287_287_1] बंदनु.
+
+[^bmr_03_287_287_1]: ई ब्राह्मणनु दुर्वासनॆंदु आदि पर्वद अध्याय 104रल्लिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -149,6 +173,11 @@ Janamejaya said, "What was that secret which was not revealed to Karna by the de
 All this, O best of men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ तपस्वियु राज कुंतीभोजनिगॆ हेळिदनु: “निन्न मनॆयल्लि भिक्षॆयन्नु उण्णलु बयसिद्देनॆ. मत्सरिसबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजानं कुन्तिभोजमब्रवीत् सुमहातपाः।  
@@ -168,6 +197,11 @@ All this, O best of men.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनागली निन्न अनुगरागली नन्नॊडनॆ सुळ्ळागि नडॆदुकॊळ्ळबारदु. अनघ! ई रीतियल्लि नानु निन्न मनॆयल्लि निनगिष्टवादरॆ इरुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -192,6 +226,11 @@ All this, O best of men.
 <details><summary>Ganguli</summary>
 
 I wish to hear!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ननगिष्टवाद हागॆ होगुत्तेनॆ मत्तु बरुत्तेनॆ. राजन्! शय्यॆयल्लागली आसनदल्लागली यावुदे रीतिय अपराधवू आगकूडदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -221,6 +260,11 @@ O thou possessed of the wealth of asceticism, do tell me all this!"
 Vaisampayana said, "I will, O monarch, tell thee that secret which was not revealed by the deity possessed of the wealth of effulgence. I will also describe unto thee those ear-rings and that coat of mail. Once on a time, O king, there appeared before Kuntibhoja a Brahmana of fierce energy and tall stature, bearing a beard and matted locks, and carrying a staff in his hand. And, he was agreeable to the eye and of faultless limbs, and seemed to blaze forth in splendour. And he was possessed of a yellow-blue complexion like that of honey. And his speech was mellifluous, and he was adorned with ascetic merit and a knowledge of the Vedas. And that person of great ascetic merit, addressing king Kuntibhoja, said, 'O thou that are free from pride, I wish to live as a guest in thy house feeding on the food obtained as alms from thee! Neither thy followers, nor thou thyself, shall ever act in such a way as to produce my displeasure! If, O sinless one, it liketh thee, I would then live in thy house thus! I shall leave thy abode when I wish, and come back when I please. And, O king, no one shall offend me in respect of my food or bed.'--Then Kuntibhoja spake unto him these words cheerfully, 'Be it so, and more.' And he again said unto him, 'O thou of great wisdom, I have an illustrious daughter named Pritha. And she beareth an excellent character, is observant of vow, chaste, and of subdued senses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंतीभोजनु अवनिगॆ प्रीतियुक्तवाद मातुगळिंद “हागॆये आगलि!” ऎंदु पुनः हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीत् कुन्तिभोजः प्रीतियुक्तमिदं वचः।  
@@ -248,6 +292,11 @@ And she shall attend on thee and minister unto thee with reverence.
 And thou wilt be pleased with her disposition!' And having said this to that Brahmana and duly paid him homage, the king went to his daughter Pritha of large eyes, and spake thus unto her, 'O child, this eminently pious Brahmana is desirous of dwelling in my house! I have accepted his proposal, saying,--So be it, relying, O child, on thy aptitude and skill in ministering unto Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“महाब्रह्मन्! नन्न कन्यॆ पृथा ऎंब हॆसरिनवळु यशस्विनियू, शीलवृत्तान्वितळू साध्वियू, नियतळू, मानिनियू आगिद्दाळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम कन्या महाप्राज्ञ पृथा नाम यशस्विनी।  
@@ -273,6 +322,11 @@ And thou wilt be pleased with her disposition!' And having said this to that Bra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवळु निन्न बळियिद्दु कडॆगणिसदे पूजिसुत्ताळॆ. अवळ शील नडतॆगळिंद नीनु तृप्तियन्नु पडॆयुत्तीयॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -304,6 +358,11 @@ And thou wilt be pleased with her disposition!' And having said this to that Bra
 It, therefore, behoveth thee to act in such a manner that my words may not be untrue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि आ विप्रनन्नु यथाविधियागि पूजिसि पृथुललोचनॆ कन्यॆ पृथॆयन्नु करॆयिसि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तु तं विप्रमभिपूज्य यथाविधि।  
@@ -323,6 +382,11 @@ It, therefore, behoveth thee to act in such a manner that my words may not be un
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“वत्से! महाभागे! ई ब्राह्मणनु नन्न मनॆयल्लि वासिसबयसुत्तानॆ मत्तु नानु निनगॆ ब्राह्मणनन्नु आराधिसुवुदु चॆन्नागि तिळिदिदॆ ऎंदु हागॆये आगलॆंदु भरवसॆयन्नित्तिद्देनॆ. वत्से! नन्न ई मातन्नु नीनु ऎंदू सुळ्ळागिसबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +443,11 @@ Do thou give him with alacrity whatever this reverend Brahmana possessed of asce
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई भगवान् तपस्वि द्विजनु स्वाध्यायियू नियतनू आगिरुवनु. ई महातेजस्वियु एनॆल्ल केळुत्तानो अदन्नु मात्सर्यविल्लदे कॊडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं तपस्वी भगवान् स्वाध्यायनियतो द्विजः।  
@@ -402,6 +471,11 @@ Do thou give him with alacrity whatever this reverend Brahmana possessed of asce
 <details><summary>Ganguli</summary>
 
 A Brahmana is the embodiment of pre-eminent energy: he is also the embodiment of the highest ascetic merit. It is in consequence of the virtuous practices of Brahmanas that the sun shineth in the heavens.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरे परम तेजस्विगळु मत्तु ब्राह्मणरे परम तपस्विगळु. ब्राह्मणर नमस्कारगळिंदले सूर्यनु आकाशदल्लि विराजिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -429,6 +503,13 @@ A Brahmana is the embodiment of pre-eminent energy: he is also the embodiment of
 It was for their disregard of Brahmanas that were deserving of honour that the mighty Asura Vatapi, as also Talajangha, was destroyed by the curse of the Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मानार्हरन्नु मन्निसदे महासुर वातापि[^bmr_03_287_287_2]यू तालजंघनू ब्रह्मदंडदिंद हतरादरु.
+
+[^bmr_03_287_287_2]: वातापियु अगस्त्यनिंद हतनाद कथॆयु आरण्यक पर्वद अध्याय 97रल्लि बंदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमानयन् हि मानार्हान् वातापिश्च महासुरः।  
@@ -448,6 +529,11 @@ It was for their disregard of Brahmanas that were deserving of honour that the m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वत्से! ई महाभारवु निन्न मेलिदॆ. नीनु सदा नियतळागि ई ब्राह्मणनन्नु आराधिसुव कार्यवन्नु माडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -476,6 +562,11 @@ It was for their disregard of Brahmanas that were deserving of honour that the m
 For the present, O child, it is a highly virtuous one of that order that is entrusted to thy keep. Thou shouldst always tend this Brahmana with concentrated mind. O daughter, I know that, from childhood upwards, thou hast ever been attentive to Brahmanas, and superiors, and relatives, and servants, and friends, to thy mothers and myself. I know thou bearest thyself well, bestowing proper regard upon everyone.
 
 And, O thou of faultless limbs, in the city of the interior of my palace, on account of thy gentle behaviour, there is not one, even among the servants, that is dissatisfied with thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंदिनी! बाल्यदिंद नीनु ऎल्ल प्राणिगळ, ब्राह्मणर, मत्तु गुरुबंधुगळ, हागॆये सेवकर, सर्व मित्रसंबंधिगळल्लि, तायंदिरल्लि मत्तु नन्नल्लि हेगॆ ऎल्लरन्नू आदरिसि नडॆदुकॊळ्ळुत्तिद्दीयॆ ऎंदु ननगॆ तिळिदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -515,6 +606,11 @@ And, O thou of faultless limbs, in the city of the interior of my palace, on acc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई पुरदल्लि मत्तु अंतःपुरदल्लि निन्निंद संतुष्टरागदे इरुव यारू इल्ल. अनवद्यांगी! नीनु निन्न सेवक जनरल्लियू कूड चॆन्नागि वर्तिसुत्तिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्यतुष्टो जनोऽस्तीह पुरे चान्तःपुरे च ते।  
@@ -538,6 +634,11 @@ And, O thou of faultless limbs, in the city of the interior of my palace, on acc
 <details><summary>Ganguli</summary>
 
 I have, therefore, thought thee fit to wait upon all Brahmanas of wrathful temper.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद ई कुपित द्विजनन्नु निन्न काळजियल्लि इडबेकॆंदु ननगन्निसुत्तदॆ. पृथा! बालकियागिद्दागले निन्नन्नु नन्न मगळन्नागि माडिकॊंडिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -571,6 +672,11 @@ I have, therefore, thought thee fit to wait upon all Brahmanas of wrathful tempe
 Thou art, O Pritha, a girl and has been adopted as my daughter. Thou art born in the race of the Vrishnis, and art the favourite daughter of Sura. Thou wert, O girl, given to me gladly by thy father himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु वृष्णिगळ कुलदल्लि शूरन प्रीतिय मगळागि जनिसिद्दॆ. हिंदॆ निन्न तंदॆयु निन्नन्नु ननगॆ प्रीतियिंद मगळागि कॊट्टिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृष्णीनां च कुले जाता शूरस्य दयिता सुता।  
@@ -602,6 +708,11 @@ Thou art, O Pritha, a girl and has been adopted as my daughter. Thou art born in
 The sister of Vasudeva by birth, thou art (by adoption) the foremost of my children. Having promised me in these words,--I will give my first born,--thy father gladly gave thee to me while thou wert yet in thy infancy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वसुदेवन तंगियाद नीनु नन्न मक्कळल्लि हिरियवळु. ईग नीनु नन्न मगळु. एकॆंदरॆ अवनु तन्न हिरिय मगळन्नु ननगॆ कॊडुत्तेनॆंदु प्रतिज्ञॆमाडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसुदेवस्य भगिनी सुतानां प्रवरा मम।  
@@ -626,6 +737,11 @@ The sister of Vasudeva by birth, thou art (by adoption) the foremost of my child
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अंथह कुलदल्लि हुट्टिद नीनु सुखदिंद सुखवन्नु हॊंदुत्ता ऒंदु सरोवरदिंद मत्तॊंदु सरोवरक्कॆ होद कमलदंतॆ बॆळॆयुत्तिद्दीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -658,6 +774,11 @@ The sister of Vasudeva by birth, thou art (by adoption) the foremost of my child
 It is for this reason that thou art my daughter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुभे! कॆट्ट कुलदल्लि हुट्टिदवरु बाल्यदल्लि विशेषवागि नियंत्रणदल्लिद्दरू बॆळॆयुत्तिद्दंतॆ हेगो कॆट्टुहोगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दौष्कुलेया विशेषेण कथंचित् प्रग्रहं गताः।  
@@ -683,6 +804,11 @@ It is for this reason that thou art my daughter.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पृथा! भामिनी! आदरॆ राजकुलदल्लि जन्म मत्तु नोडलु अद्भुत रूपवु इवॆरडू निन्नदे आगिद्दु इवुगळिंद संपन्नळागिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथे राजकुले जन्म रूपं चापि तवाद्‌भुतम्।  
@@ -706,6 +832,11 @@ It is for this reason that thou art my daughter.
 <details><summary>Ganguli</summary>
 
 Born in such a race and reared in such a race, thou hast come from one happy state to another like a lotus transferred from one lake to another. O auspicious girl, women, specially they that are of mean extraction, although they may with difficulty be kept under restraint, become in consequence of their unripe age, generally deformed in character. But thou, O Pritha, art born in a royal race, and thy beauty also is extraordinary. And then, O girl, thou art endued with every accomplishment. Do thou, therefore, O damsel, renouncing pride and haughtiness and a sense of self-importance, wait upon and worship the boon-giving Brahmana, and thereby attain, O Pritha, to an auspicious state!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथा! भामिनी! आदुदरिंद नीनु दर्प, दंभ मत्तु मानवन्नु परित्यजिसि ई वरद विप्रनन्नु आराधिसु. श्रेयस्सन्नु हॊंदुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -733,6 +864,11 @@ Born in such a race and reared in such a race, thou hast come from one happy sta
 By acting thus, O auspicious and sinless girl, thou wilt surely attain to auspiciousness! But if on the contrary, thou stirest up the anger of this best of the twice-born ones, my entire race will be consumed by him!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कल्याणी! अनघे! ई रीति नीनु कल्याणवन्नु पडॆयुत्तीयॆ ऎन्नुवुदरल्लि संशयवे इल्ल. आदरॆ मगळे! नीनु ई द्विजश्रेष्ठनन्नु कुपितनन्नागि माडिदरॆ नन्न कुलवन्नु सुट्टुहाकुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं प्राप्स्यसि कल्याणि कल्याणमनघे ध्रुवम्।  
@@ -742,6 +878,11 @@ By acting thus, O auspicious and sinless girl, thou wilt surely attain to auspic
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘कल्याणि! तुम पापरहित हो। यदि इस प्रकार इनकी सेवा करनेमें सफल हो गयी तो तुम्हें निश्चय ही कल्याणकी प्राप्ति होगी, और यदि तुमने अपने अनुचित बर्तावसे इन श्रेष्ठ ब्राह्मणको कुपित कर दिया तो मेरा सम्पूर्ण कुल जलकर भस्म हो जायगा’॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्य कपर्वदल्लि कुंडलाहरण पर्वदल्लि पृथोपदेशदल्लि इन्नूराऎंभत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

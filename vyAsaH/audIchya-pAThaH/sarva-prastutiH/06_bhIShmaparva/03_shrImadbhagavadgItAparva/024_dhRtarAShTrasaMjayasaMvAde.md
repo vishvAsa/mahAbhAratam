@@ -36,6 +36,11 @@ Dhritarashtra said,--"There (on the field of battle) O Sanjaya, the warriors of 
 Sanjaya said,--"The combatants of both armies were cheerful then and the flowery garlands and perfumes of both troops emitted equal fragrance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! मॊदलु यार सेनॆय योधरु संतोषदिंद युद्धमाडिदरु? अल्लि यार मनस्सु स्थैर्यदिंद तुंबित्तु मत्तु यार मनस्सु दीनवागि चेतनवन्नु कळॆदुकॊंडित्तु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केषां प्रहृष्टास्तत्राग्रे योधा युध्यन्ति संजय।  
@@ -61,6 +66,11 @@ _धृतराष्ट्रने पूछा—_ संजय! उस स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! हृदयवन्नु कंपिसुव आ युद्धदल्लि मॊदलु यारु हॊडॆयलु प्रारंभिसिदरु? नन्नवरे अथवा पांडवरे? अदन्नु ननगॆ हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 के पूर्वं प्राहरंस्तत्र युद्धे हृदयकम्पने।  
@@ -80,6 +90,11 @@ _धृतराष्ट्रने पूछा—_ संजय! उस स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यार सेनॆयल्लि मालॆगळ सुगंधवु मेलॆद्दु पसरिसितु? मत्तु यार योधरु गर्जिसुत्ता, कूगुत्ता प्रदक्षिणॆ हाकिदरु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -112,6 +127,11 @@ _धृतराष्ट्रने पूछा—_ संजय! उस स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “अल्लि ऎरडू सेनॆगळल्लि योधरु संतोषगॊंडु हर्षिसिदरु. इब्बरल्लियू हूविन मालॆगळ मत्तु सुगंधगळ सुवासनॆयु हॊरबरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभयोः सेनयोस्तत्र योधा जहृषिरे तदा।  
@@ -135,6 +155,11 @@ _संजयने कहा—_ राजन्! दोनों ही से
 <details><summary>Ganguli</summary>
 
 And, O bull of Bharata's race, fierce was the collision that took place when the serried ranks arrayed for battle encountered each other.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! होराडलु सेरिद्द सेनॆगळ व्यूहगळु परस्पररन्नु ऎदुरिसि मर्दिसुवुदु तुंबा जोरागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -161,6 +186,11 @@ And, O bull of Bharata's race, fierce was the collision that took place when the
 <details><summary>Ganguli</summary>
 
 And the sound of musical instruments, mingled with the blare of conches and the noise of drums, and the shouts of brave warriors roaring fiercely at one another, became very loud.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वाद्यगळ शब्ध, शंख-भेरिगळ तुमुलगळु आनॆगळ मत्तु हर्षगॊंडिद्द सैनिकर कूगिनॊंदिगॆ सेरितु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -204,6 +234,11 @@ O bull of Bharata's race, dreadful was the collision caused by the encounter of 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतभूषण! एक-दूसरेकी ओर देखनेवाले योद्धाओं, गर्जते हुए हाथियों और हर्षमें भरी हुई सेनाओंका तुमुल नाद सर्वत्र व्याप्त हो रहा था॥७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भगवद्गीता पर्वदल्लि श्रीकृष्णार्जुनसंवादवॆंब इप्पत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "220 पांचजन्य अग्निकी उत्पत
 
 पाञ्चजन्य अग्निकी उत्पत्ति तथा उसकी संततिका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांचजन्याग्निय उत्पत्ति मत्तु अवन संतान वर्णनॆ (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,13 @@ title_full = "220 पांचजन्य अग्निकी उत्पत
 <details><summary>Ganguli</summary>
 
 "Markandeya continued, 'He (Uktha) performed a severe penance lasting for many years, with the view of having a pious son equal unto Brahma in reputation. And when the invocation was made with the vyahriti hymns and with the aid of the five sacred fires, Kasyapa, Vasistha, Prana, the son of Prana, Chyavana, the son of Angiras, and Suvarchaka--there arose a very bright energy (force) full of the animating (creative) principle, and of five different colours.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “काश्यप वसिष्ठ, प्राण, प्राणन पुत्र, अग्नि आंगिरस मत्तु च्यवन त्रिषुवर्चकरु पुत्रनिगोस्कर नमगॆ धर्मिष्ठनू यशस्सिनल्लि ब्रह्मन समनू आद मगनु दॊरकलि ऎंदु बहळ वर्षगळ तीव्र तपस्सन्नु आचरिसिदरु. [^bmr_03_210_210_1]
+
+[^bmr_03_210_210_1]: ई अध्यायद अर्थविवरणॆयु बहु क्लिष्टवागिद्दु पूर्व मीमांसा-उत्तर मीमांसॆगळॆरडन्नू अवलंबिसिदॆ. वेदगळल्लिरुव अनेकानेक याज्ञिक प्रयोगगळन्नु इल्लि श्लोकरूपदल्लि कॊडलागिदॆ. इल्लि हेळिरुव अग्निगळु शरीरदल्लियू इरुत्तवॆ. यज्ञयागादिगळल्लियू कूड ई हॆसरुगळिंदले आराधिसुत्तारॆ. अंतर्व्यापारवन्नु बहिर्व्यापारद मूलक स्मरणॆगॆ तरुव महाविद्यॆयु इदागिरुत्तदॆ. प्रतियॊंदु श्लोकक्कू वेद मत्तु श्रौत-स्मार्त-गृह्यसूत्रगळन्नु निरूपणॆ कॊट्टु व्याख्यॆ माडलु बहुविस्तरावुवुदु (भारत दर्शन प्रकाशन, संपुट 7, पुट 3504).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -85,6 +97,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ध्यानिसि आ ऐवरु महा आहुतिगळन्नु नीडलु अल्लि हॊळॆयुत्तिरुव, ऐदु बण्णगळिंद विजृंभिसुव तेजोराशियु हॊरहॊम्मितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाव्याहृतिभिर्ध्यातः पञ्चभिस्तैस्तदा त्वथ ।  
@@ -117,6 +134,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 Its head was of the colour of the blazing fire, its arms were bright like the sun and its skin and eyes were golden-coloured and its feet, O Bharata, were black. Its five colours were given to it by those five men by reason of their great penance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! चॆन्नागि उरियुत्तिरुव बॆंकियु अवन शिरवागित्तु. बाहुगळु सूर्यनंतिद्दवु. कण्णुगळु बंगारद बण्णगळद्दागिद्दवु मत्तु जंघवु कप्पागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समिद्धोऽग्निः शिरस्तस्य बाहू सूर्यनिभौ तथा।  
@@ -141,6 +163,11 @@ Its head was of the colour of the blazing fire, its arms were bright like the su
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऐदु बण्णगळ, आ ऐदु जनर तपस्सिनिंद माडल्पट्ट अवनु वेदगळल्लि पांचजन्यनॆंदु करॆयल्पट्टिद्दानॆ मत्तु अवनु ऐदु वंशगळन्नु हुट्टिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -170,6 +197,11 @@ Its head was of the colour of the blazing fire, its arms were bright like the su
 <details><summary>Ganguli</summary>
 
 This celestial being is therefore described as appertaining to five men, and he is the progenitor of five tribes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महातपस्वियु हत्तु साविर वर्षगळ तपस्सन्नु तपिसि पितृगळ घोर बॆंकियन्नु हुट्टिसिदनु मत्तु प्रजॆगळन्नु सृष्टिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -202,6 +234,11 @@ This celestial being is therefore described as appertaining to five men, and he 
 After having performed a penance for ten thousand years, that being of great ascetic merit produced the terrible fire appertaining to the Pitris (manes) in order to begin the work of creation, and from his head and mouth respectively he created Vrihat and Rathantara (day and night) who quickly steal away (life, &c.).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नॆत्ति मत्तु मुखदिंद बृहद् मत्तु रथंतरगळॆंब शीघ्रहारिगळन्नु, हॊक्कळिनिंद शिवनन्नु, बलदिंद इंद्रनन्नु, मत्तु प्राणदिंद वायु-अग्निगळन्नु सृष्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहद् रथन्तरं मूर्ध्नो वक्त्राद् वा तरसाहरौ।  
@@ -230,6 +267,11 @@ After having performed a penance for ten thousand years, that being of great asc
 <details><summary>Ganguli</summary>
 
 He also created Siva from his navel, Indra from his might and wind and fire from his soul, and from his two arms sprang the hymns Udatta and Anudatta. He also produced the mind, and the five senses, and other creatures. Having created these, he produced the five sons of the Pitris.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎरडु बाहुगळिंद विश्वेभूतगळु हुट्टिदवु. इवुगळन्नु सृष्टिसि पितृगळ ऐवरु मक्कळन्नु हुट्टिसिदनु. बृहदूर्जनल्लि प्रणिधि, काश्यपनल्लि बृहत्तर, अंगिरसन वीर पुत्र भानु, वर्चन सौभर, प्राणन अनुदत्त – ई ऐदु वंशगळु हेळल्पट्टिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -294,6 +336,11 @@ Of these Pranidhi was the son of Vrihadratha. Vrihadratha was the son of Kasyapa
 Bhanu was the godson of Chyavana, Saurabha, the son of Suvarchaka, and Anudatta, the son of Prana. These twenty-five beings are reputed (to have been created by him).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपनु यज्ञगळन्नु तडॆगट्टुवंतह हदिनैदु देवतॆगळन्नु सृष्टिसिदनु. अभीम, अतिभीम, भीम, भीमबल मत्तु अबल - ई ऐवरु यज्ञगळन्नु निल्लिसुव देवतॆगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणस्य चानुदात्तस्तु व्याख्याताः पञ्चविंशतिः।  
@@ -336,6 +383,11 @@ Bhanu was the godson of Chyavana, Saurabha, the son of Suvarchaka, and Anudatta,
 Tapa also created fifteen other gods who obstruct sacrifices. They are Subhima, Bhima, Atibhima, Bhimavala, Avala, Sumitra, Mitravana, Mitasina, Mitravardhana and Mitradharaman, and Surapravira, Vira, Suveka, Suravarchas and Surahantri.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुमित्र, मित्रवंत, मित्रज्ञ, मित्रवर्धन मत्तु मित्रधर्माण – इवरु तपनु सृष्टिसिद देवतॆगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुमित्रं मित्रवन्तं च मित्रज्ञं मित्रवर्धनम्।  
@@ -355,6 +407,11 @@ Tapa also created fifteen other gods who obstruct sacrifices. They are Subhima, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुरप्रवीर, वीर, सुकेश, सुवर्चस मत्तु सुरहंत्रि – ई ऐवरु तपनिंद सृष्टिसल्पट्टवरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -387,6 +444,11 @@ Tapa also created fifteen other gods who obstruct sacrifices. They are Subhima, 
 These gods are divided into three classes of five each. Located here in this world, they destroy the sacrifices of the gods in heaven; they frustrate their objects and spoil their oblations of clarified butter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवरु प्रत्येक प्रत्येकवागि ऐदैदरंतॆ मूरु विधगळल्लि इद्दारॆ. अवरु इल्लि इद्दुकॊंडु स्वर्गद यज्ञयाजिगळन्नु नाशमाडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिविधं संस्थिता ह्येते पञ्च पञ्च पृथक् पृथक्।  
@@ -417,6 +479,11 @@ These gods are divided into three classes of five each. Located here in this wor
 They do this only to spite the sacred fires carrying oblations to the gods. If the officiating priests are careful, they place the oblations in their honour outside of the sacrificial altar.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु भूमियल्लि इष्टवन्नु हरणगॊळिसि महा विघ्नगळन्नु तरुत्तारॆ. हविस्सुगळन्नु कॊंडॊय्युववरॊंदिगॆ स्पर्धिसि निल्लिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामिष्टं हरन्त्येते निघ्नन्ति च महद्धविः।  
@@ -440,6 +507,11 @@ They do this only to spite the sacred fires carrying oblations to the gods. If t
 <details><summary>Ganguli</summary>
 
 To that particular place where the sacred fire may be placed, they cannot go. They carry the oblation of their votaries by means of wings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि अग्नियन्नु स्थापिसिरुत्तारो अल्लिगॆ अवरु होगदंतॆ वेदगळल्लि कुशलरादवरु अवरिगॆ हविस्सन्नु यज्ञवेदिकॆय हॊरगॆ नीडुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -470,6 +542,11 @@ To that particular place where the sacred fire may be placed, they cannot go. Th
 <details><summary>Ganguli</summary>
 
 When appeased by hymns, they do not frustrate the sacrificial rites.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु यज्ञद अग्नियन्नु तम्म रॆक्कॆगळ मेलॆ ऒय्युत्तारॆ. मंत्रगळिंद शांतगॊंडरॆ अवरु यज्ञवन्नु निल्लिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -506,6 +583,11 @@ When appeased by hymns, they do not frustrate the sacrificial rites.
 <details><summary>Ganguli</summary>
 
 Vrihaduktha, another son of Tapa, belongs to the Earth. He is worshipped here in this world by pious men performing Agnihotra sacrifices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तपन इन्नॊब्ब मग बृहदुक्तनु भूमियल्लि वासिसुत्तानॆ. अवनु भूमियल्लि अग्निहोत्रवन्नु माडुव ऒळ्ळॆयवरिंद पूजिसल्पडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -549,6 +631,11 @@ Of the son of Tapa who is known as Rathantara, it is said by officiating priests
 [^g3_3_219_1_n2]: In connection with the names of these Mitra-gods, it is to be remembered that Mitra was the name of the principal god of the ancient Persians.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रथंतरनॆंदु करॆयल्पडुव तपन पुत्र अग्नियु मित्रविंदनिगॆ हविस्सन्नु कॊंडॊय्युत्तानॆ ऎंदु तिळियुत्तारॆ. तपनु तन्न महायशस्वि पुत्ररॊंदिगॆ परम प्रीतनागि मोदिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथन्तरश्च तपसः पुत्रोऽग्निः परिपठ्यते।  
@@ -559,6 +646,11 @@ Of the son of Tapa who is known as Rathantara, it is said by officiating priests
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तपके पुत्र जो रथन्तर नामक अग्नि कहे जाते हैं, उनको दी हुई हवि मित्रविन्द देवताका भाग है, ऐसा यजुर्वेदी विद्वान् मानते हैं। महायशस्वी तप (पाञ्चजन्य) अपने इन सभी पुत्रोंके सहित अत्यन्त प्रसन्न हो आनन्दमग्न रहते हैं॥१९-२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि मार्कंडेयसमस्या पर्वदल्लि अंगिरसोपाख्यानदल्लि इन्नूराहत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

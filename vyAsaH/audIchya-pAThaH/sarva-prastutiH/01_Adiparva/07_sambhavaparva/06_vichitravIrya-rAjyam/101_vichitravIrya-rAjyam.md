@@ -18,6 +18,11 @@ title_full = "101 सत्यवतीके गर्भसे चित्र
 
 सत्यवतीके गर्भसे चित्रांगद और विचित्रवीर्यकी उत्पत्ति, शान्तनु और चित्रांगदका निधन तथा विचित्रवीर्यका राज्याभिषेक
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शंतनु-सत्यवतियरल्लि चित्रांगद-विचित्रवीर्यर जनन, शंतनविन मरण, चित्रांगदन पट्टाभिषेक (1-5). तन्नदे हॆसरिन गंधर्वनॊडनॆ होराडि चित्रांगदन अकाल मरण (6-10). बालक विचित्रवीर्यनिगॆ पट्ट (11-14).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "101 सत्यवतीके गर्भसे चित्र
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'O monarch, after the nuptials were over, king Santanu established his beautiful bride in his household.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “विवाहकार्यगळु मुगिद नंतर नृप शंतनु राजनु आ रूपसंपन्न कन्यॆयॊंदिगॆ कूडि तन्न मनॆयल्लि वासिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -80,6 +90,11 @@ _वैशम्पायनजी कहते हैं—_ सत्यवत
 Soon after was born of Satyavati an intelligent and heroic son of Santanu named Chitrangada. He was endued with great energy and became an eminent man.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शंतनुविगॆ सत्यवतियु वीरतॆयल्लि मनुष्यरॆल्लरन्नू मीरिद चित्रांगद ऎन्नुव धीमंत वीर पुत्रनिगॆ जन्मवित्तळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शान्तनवो धीमान् सत्यवत्यामजायत।  
@@ -105,6 +120,11 @@ Soon after was born of Satyavati an intelligent and heroic son of Santanu named 
 The lord Santanu of great prowess also begat upon Satyavati another son named Vichitravirya, who became a mighty bowman and who became king after his father. And before that bull among men, viz., Vichitravirya, attained to majority, the wise king Santanu realised the inevitable influence of Time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर पुनः आ महेष्वास प्रभुवु सत्यवतियल्लि विचित्रवीर्यनॆन्नुव वीर्यवंत राजपुत्रनन्नु पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथापरं महेष्वासं सत्यवत्यां सुतं प्रभुः।  
@@ -128,6 +148,11 @@ The lord Santanu of great prowess also begat upon Satyavati another son named Vi
 <details><summary>Ganguli</summary>
 
 And after Santanu had ascended to heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अवरु यौवनवन्नु हॊंदुवुदरॊळगे आ धीमान् राज शंतनुवु कालधर्मक्कॊळगादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -160,6 +185,11 @@ And after Santanu had ascended to heaven.
 Bhishma, placing himself under the command of Satyavati, installed that suppressor of foes, viz., Chitrangada, on the throne, who, having soon vanquished by his prowess all monarchs, considered not any man as his equal.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शंतनुवु स्वर्गवासियाद नंतर भीष्मनु, सत्यवतिय इच्छॆयंतॆ, अरिंदम चित्रांगदनन्नु राजसिंहासनदल्लि कूरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वर्गते शान्तनौ भीष्मश्चित्राङ्गदमरिंदमम् ।  
@@ -185,6 +215,11 @@ Bhishma, placing himself under the command of Satyavati, installed that suppress
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चित्रांगदनादरू तन्न शौर्यदिंद पृथ्विय सर्व पार्थिवरन्नू मनुष्यरल्लि तन्न सदृश यारू इल्लवेनो ऎन्नुवंतॆ गॆद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -215,6 +250,11 @@ Bhishma, placing himself under the command of Satyavati, installed that suppress
 <details><summary>Ganguli</summary>
 
 And beholding that he could vanquish men, Asuras, and the very gods, his namesake, the powerful king of the Gandharvas, approached him for an encounter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति अवनु ऎल्ल सुररु, मनुष्यरु, असुररॆल्लरन्नू गॆद्दाग, अदे हॆसरन्नु पडॆदिद्द, बलवंत गंधर्वराजनु अवनन्नु ऎदुरिसिदनु. अवरीर्वर मध्यॆ कुरुक्षेत्रदल्लि महा युद्धवे नडॆयितु. आ बलवंत गंधर्व-कुरुमुख्यर नडुवॆ हिरण्वती नदीतीरदल्लि मूरु वर्षगळ काल युद्ध नडॆयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -274,6 +314,11 @@ _गन्धर्वने कहा—_ राजकुमार! तुम �
 Between that Gandharva and that foremost one of the Kurus, who were both very powerful, there occurred on the field of Kurukshetra a fierce combat which lasted full three years on the banks of the Saraswati. In that terrible encounter characterised by thick showers of weapons and in which the combatants ground each other fiercely, the Gandharva, who had greater prowess or strategic deception, slew the Kuru prince.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदे समनॆ शस्त्रवृष्टियागुत्तिद्द आ घोर युद्धदल्लि अधिक मायॆय वीर गंधर्वनु कुरुसत्तमनन्नु वधिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनास्य सुमहद् युद्धं कुरुक्षेत्रे बभूव ह।  
@@ -307,6 +352,11 @@ Between that Gandharva and that foremost one of the Kurus, who were both very po
 Having slain Chitrangada--that first of men and oppressor of foes--the Gandharva ascended to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विचित्र शरकार्मुक कुरुश्रेष्ठ चित्रांगदनन्नु कॊनॆगॊळिसि गंधर्वनु देवलोकवन्नु सेरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हत्वा तु नरश्रेष्ठं चित्राङ्गदमरिंदमम्।  
@@ -337,6 +387,11 @@ Having slain Chitrangada--that first of men and oppressor of foes--the Gandharva
 When that tiger among men endued with great prowess was slain, Bhishma, the son of Santanu, performed, O king, all his obsequies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ भूरिवर्चस नृपतिशार्दूलनु तीरिकॊंड नंतर बीष्म शांतनवनु अवन प्रेतकार्यगळन्नु नॆरवेरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् पुरुषशार्दूले निहते भूरितेजसि।  
@@ -360,6 +415,11 @@ When that tiger among men endued with great prowess was slain, Bhishma, the son 
 <details><summary>Ganguli</summary>
 
 He then installed the boy Vichitravirya of mighty arms, still in his minority, on the throne of the Kurus.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महाबाहुवु इन्नू यौवनवन्नु पडॆयदिद्द बालक विचित्रवीर्यनन्नु कुरुराजनन्नागि अभिषेकिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -387,6 +447,11 @@ He then installed the boy Vichitravirya of mighty arms, still in his minority, o
 And Vichitravirya, placing himself under the command of Bhishma, ruled the ancestral kingdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! विचित्रवीर्यनादरू भीष्मन वचनवन्नु परिपालिसुत्ता तन्न पित-पितामहर राज्यवन्नु आळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विचित्रवीर्यः स तदा भीष्मस्य वचने स्थितः।  
@@ -412,6 +477,11 @@ And Vichitravirya, placing himself under the command of Bhishma, ruled the ances
 And he adored Santanu's son Bhishma who was conversant with all the rules of religion and law; so, indeed, Bhishma also protected him that was so obedient to the dictates of duty.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ धर्मशास्त्रकुशल नृपनु भीष्म शांतनवनन्नु पूजिसुत्ता धर्मदिंद राज्यवाळिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स धर्मशास्त्रकुशलं भीष्मं शान्तनवं नृपः।  
@@ -421,6 +491,11 @@ And he adored Santanu's son Bhishma who was conversant with all the rules of rel
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 शान्तनुनन्दन भीष्म धर्म एवं राजनीति आदि शास्त्रोंमें कुशल थे; अतः राजा विचित्रवीर्य धर्मपूर्वक उनका सम्मान करते थे और भीष्मजी भी इन अल्पवयस्क नरेशकी सब प्रकारसे रक्षा करते थे॥१४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि चिंत्रांगदोपाख्यान विषयक तॊंभत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

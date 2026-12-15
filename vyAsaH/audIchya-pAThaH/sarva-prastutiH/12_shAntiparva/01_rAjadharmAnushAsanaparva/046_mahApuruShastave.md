@@ -14,6 +14,11 @@ title_full = "046 युधिष्ठिर और श्रीकृष्ण
 
 युधिष्ठिर और श्रीकृष्णका संवाद, श्रीकृष्णद्वारा भीष्मकी प्रशंसा और युधिष्ठिरको उनके पास चलनेका आदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+महापुरुषस्तव (1-35).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,13 @@ title_full = "046 युधिष्ठिर और श्रीकृष्ण
 "Janamejaya said, 'It behoveth thee, O learned Brahmana, to tell me what was next done by Yudhishthira the mighty-armed son of Dharma after he had regained his kingdom. It behoveth thee to tell me also, O Rishi, what the heroic Hrishikesa, the supreme master of the three worlds did after this.'
 
 "Vaisampayana said, 'Listen to me, O king, as I narrate in detail, O sinless one, what the Pandavas, headed by Vasudeva, did after this.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “अमितविक्रम! परमाश्चर्य! नीनु यारकुरितु ध्यानमग्ननागिरुवॆ? लोकपरायण! मूरु लोकगळू कुशलवागिवॆ तानॆ?
+
+पुरुषोत्तम! देव! नाल्कनॆय ध्यानमार्गवन्नु आश्रयिसि अपक्रांतनागिरुव नीनु नन्न मनस्सनु विस्मयगॊळिसिरुवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -67,6 +79,11 @@ _युधिष्ठिरने पूछा—_ अमितपराक्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शरीरदल्लि पंचकर्मगळन्नु माडुव वायुवन्नु नीनु निग्रहिसिरुवॆ. निन्न इंद्रियगळॆल्लवन्नू मनस्सिनल्लि स्थापिसिकॊंडिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निगृहीतो हि वायुस्ते पञ्चकर्मा शरीरगः।  
@@ -91,6 +108,11 @@ _युधिष्ठिरने पूछा—_ अमितपराक्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रिय-मनस्सुगळन्नु बुद्धियल्लि लीनगॊळिसिरुवॆ. देव! सर्वगणगळू निन्न आत्मनल्लि लीनवागिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -122,6 +144,11 @@ _युधिष्ठिरने पूछा—_ अमितपराक्�
 Having obtained his kingdom, O monarch, Kunti's son Yudhishthira appointed each of the four orders of men to their respective duties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माधव! निन्न रोमगळु निमिरिनिंतिवॆ. निन्न मनस्सु-बुद्धिगळु स्थिरवागिवॆ. कट्टिगॆ, गोडॆ मत्तु शिलॆगळंतॆ निश्चेष्टनागिरुवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेङ्गन्ति तव रोमाणि स्थिरा बुद्धिस्तथा मनः।  
@@ -146,6 +173,11 @@ Having obtained his kingdom, O monarch, Kunti's son Yudhishthira appointed each 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देव! गाळियिल्लद स्थळदल्लि दीपवू आत्तित्त अगलदे हेगॆ ऒंदे समनॆ उरियुत्तिरुत्तदॆयो हागॆ नीनु दृढनिश्चयनागि शिलामूर्तियंतॆ कुळितिरुवॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,6 +204,11 @@ Having obtained his kingdom, O monarch, Kunti's son Yudhishthira appointed each 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देव! ई रहस्यवन्नु केळलु नानु अर्हनागिद्दरॆ नमस्करिसि केळिकॊळ्ळुत्तिरुव नन्न ई संशयवन्नु दूरमाडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि श्रोतुमिहार्हामि न रहस्यं च ते यदि।  
@@ -197,6 +234,11 @@ Having obtained his kingdom, O monarch, Kunti's son Yudhishthira appointed each 
 The (eldest) son of Pandu gave unto a thousand high-souled Brahmanas of the Snataka order a thousand Nishkas each.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषोत्तम! नीने कर्त, नीने विकर्त. नाशहॊंदुववनू नीने. अविनाशियागिरुववनू नीने. आदि-अंत्यगळिल्लदवनू नीने!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं हि कर्ता विकर्ता च क्षरं चैवाक्षरं च हि।  
@@ -216,6 +258,11 @@ The (eldest) son of Pandu gave unto a thousand high-souled Brahmanas of the Snat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मभृतरल्लि श्रेष्ठने! भक्तियिंद निनगॆ शरणुबंदिरुव मत्तु शिरसा नमस्करिसुत्तिरुव ननगॆ ई ध्यानद तत्त्ववन्नु यथावत्तागि हेळु!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +287,11 @@ The (eldest) son of Pandu gave unto a thousand high-souled Brahmanas of the Snat
 <details><summary>Ganguli (vv. 10–11)</summary>
 
 He then gratified the servants that were dependant on him and the guests that came to him, including persons that were undeserving and those that held heterodox views, by fulfilling their wishes. Unto his priest Dhaumya he gave kine in thousands and much wealth and gold and silver and robes of diverse kinds. Towards Kripa, O monarch, the king behaved in the way one should towards one's preceptor. Observant of vows, the king continued to honour Vidura greatly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग भगवान् वासवानुजनु मनस्सु-बुद्धि-इंद्रियगळन्नु तम्म तम्म स्थानगळल्लि इरिसि मंदहासबीरुत्ता ई मातन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -277,6 +329,11 @@ He then gratified the servants that were dependant on him and the guests that ca
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“आरिहोगुत्तिरुव अग्नियंतिरुव, शरतल्पदल्लि मलगिरुव पुरुषव्याघ्र भीष्मनु नन्नन्नु ध्यानिसुत्तिद्दानॆ. अवनल्लिये नन्न मनस्सु होगित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरतल्पगतो भीष्मः शाम्यन्निव हुताशनः।  
@@ -307,6 +364,11 @@ _श्रीकृष्णने कहा—_ राजन्! बाण-श�
 That foremost of charitable men gratified all persons with gifts of food and drink and robes of diverse kinds and beds and seats.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मिंचिनंतॆ हॊरहॊम्मुत्तिद्द यार धनुस्सिन टेंकारवन्नु देवराजनू कूड सहिसलसाध्यवागित्तो आ भीष्मन कडॆ नन्न मनस्सु हरिदु होगित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य ज्यातलनिर्घोषं विस्फूर्जितमिवाशनेः ।  
@@ -330,6 +392,11 @@ That foremost of charitable men gratified all persons with gifts of food and dri
 <details><summary>Ganguli</summary>
 
 Having restored peace to his kingdom, the king, O best of monarchs, possessed of great fame, paid due honour unto Yuyutsu and Dhritarashtra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ समस्त राजमंडलवन्नू पराजयगॊळिसि मूवरु कन्यॆयरन्नु यारु करॆदुकॊंडु होगिद्दनो आ बीष्मन कडॆ नन्न मनस्सु हरिदु होगित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -361,6 +428,11 @@ Having restored peace to his kingdom, the king, O best of monarchs, possessed of
 <details><summary>Ganguli (vv. 14–20)</summary>
 
 Placing his kingdom, at the disposal of Dhritarashtra, of Gandhari, and of Vidura, king Yudhishthira continued to pass his days happily. Having gratified everybody, including the citizens, in this way, Yudhishthira, O bull of Bharata's race, then proceeded with joined hands to the presence of the high-souled Vasudeva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इप्पत्तु मूरु रात्रि भार्गवनॊंदिगॆ युद्धमाडि यारु रामनिंद पराजयगॊळ्ळलिल्लवो अवन कडॆ नन्न मनस्सु हरिदु होगित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -403,6 +475,11 @@ Placing his kingdom, at the disposal of Dhritarashtra, of Gandhari, and of Vidur
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! अय्या! गंगॆयु यारन्नु गर्भविधानदल्लि धरिसिद्दळो आ वसिष्ठशिष्य पार्थिव भीष्मन कडॆ नन्न मनस्सु हरिदु होगित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं गङ्गा गर्भविधिना धारयामास पार्थिव।  
@@ -422,6 +499,11 @@ Placing his kingdom, at the disposal of Dhritarashtra, of Gandhari, and of Vidur
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महातेजस्सुळ्ळ दिव्यास्त्रगळन्नू, अंगगळ सहित नाल्कु वेदगळन्नू धारणॆमाडिकॊंडिरुव आ बुद्धिमान् भीष्मन कडॆ नन्न मनस्सु हरिदु होगित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -443,6 +525,13 @@ Placing his kingdom, at the disposal of Dhritarashtra, of Gandhari, and of Vidur
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! जामदग्न्य रामन प्रिय शिष्य मत्तु सर्व विद्यॆगळ आधार भीष्मन कडॆ नन्न मनस्सु हरिदु होगित्तु.
+
+इंद्रियसमूहगळन्नु मनस्सिनल्लि एकीकरिसि, मनस्सन्नु बुद्धियल्लि लीनगॊळिसि नन्नल्लि शरणुबंदिरुव बीष्मन कडॆ नन्न मनस्सु हरिदु होगित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामस्य दयितं शिष्यं जामदग्न्यस्य पाण्डव।  
@@ -463,6 +552,11 @@ Placing his kingdom, at the disposal of Dhritarashtra, of Gandhari, and of Vidur
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! भूत-भव्य-भविष्यत्तुगळन्नु तिळिदिरुव आ धर्मभृतरल्लि श्रेष्ठ भीष्मन कडॆ नन्न मनस्सु हरिदु होगित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि भूतं भविष्यच्च भवच्च भरतर्षभ।  
@@ -482,6 +576,11 @@ Placing his kingdom, at the disposal of Dhritarashtra, of Gandhari, and of Vidur
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ पुरुषव्याघ्रनु तन्न सत्कर्मगळ फलवागि स्वर्गक्कॆ होगिबिट्टरॆ ई भूमियु चंद्रनिल्लद रात्रियंतागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -514,6 +613,11 @@ Placing his kingdom, at the disposal of Dhritarashtra, of Gandhari, and of Vidur
 He beheld Krishna, of the hue of a blue cloud, seated on a large sofa adorned with gold and gems.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! आ भीमपराक्रमि भीष्म गांगेयन बळिहोगि, अवन पादगळन्नु हिडिदु, निन्न मनस्सिनल्लिरुव संदेहगळन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् युधिष्ठिर गाङ्गेयं भीष्मं भीमपराक्रमम्।  
@@ -537,6 +641,15 @@ He beheld Krishna, of the hue of a blue cloud, seated on a large sofa adorned wi
 <details><summary>Ganguli</summary>
 
 Attired in yellow robes of silk and decked with celestial ornaments, his person blazed with splendour like a Jewel set on gold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! अवनन्नु केळि चतुर्वेदगळन्नू, चतुर्होत्रगळन्नू[^bmr_12_046_46_1], चतुराश्रमगळन्नू[^bmr_12_046_46_2], चातुर्वर्ण्यगळ धर्मगळन्नू केळि तिळिदुको!
+
+[^bmr_12_046_46_1]: होता-उद्गाता-ब्रह्मा-अध्वर्यु .
+
+[^bmr_12_046_46_2]: ब्रह्मचर्य-गृहस्थ-वानप्रस्थ-संन्यास .
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -569,6 +682,11 @@ Attired in yellow robes of silk and decked with celestial ornaments, his person 
 His bosom adorned with the Kaustubha gem, he looked like the Udaya mountain that decked the rising Sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरवर दुरंधर आ भीष्मनु अस्तंगतनागलु सकल ज्ञानगळू अवनॊडनॆ अस्तमिसिबिडुत्तवॆ. आदुदरिंद निन्नन्नु नानु ई रीति प्रचोदिसुत्तिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्नस्तमिते भीष्मे कौरवाणां धुरंधरे।  
@@ -588,6 +706,11 @@ His bosom adorned with the Kaustubha gem, he looked like the Udaya mountain that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवन आ अर्थवत्ताद उत्तम मातन्नु केळि, कण्णीरिनिंद गंटलु कट्टिद धर्मज्ञ युधिष्ठिरनु जनार्दननिगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -614,6 +737,11 @@ His bosom adorned with the Kaustubha gem, he looked like the Udaya mountain that
 So beautiful did he look that there is no simile in the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“माधव! मानद! भीष्मन प्रभावद कुरितु नीनु एनु हेळिदॆयो अदरल्लि ननगॆ स्वल्पवू संदेहविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद् भवानाह भीष्मस्य प्रभावं प्रति माधव।  
@@ -634,6 +762,11 @@ So beautiful did he look that there is no simile in the three worlds.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाभाग्य महात्म भीष्मन प्रभावद कुरितु महात्म ब्राह्मणरु हेळुत्तिद्दुदन्नु नानु केळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाभाग्यं च भीष्मस्य प्रभावश्च महाद्युते।  
@@ -653,6 +786,11 @@ So beautiful did he look that there is no simile in the three worlds.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अरिसूदन! यादवनंदन! लोकगळ कर्तृवाद नीनू कूड इदन्ने हेळुत्तिरुवॆयादरॆ अदर कुरितु पुनः योचिसबेकादुदे इल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -684,6 +822,11 @@ So beautiful did he look that there is no simile in the three worlds.
 Approaching the high-souled one who was Vishnu himself in incarnate form, king Yudhishthira addressed him sweetly and smilingly, saying, 'O foremost of intelligent men, hast thou passed the night happily? O thou of unfading glory, are all thy faculties in their full vigour? O foremost of intelligent persons, is it all right with thy understanding? We have got back our kingdom and the whole earth has come under our control, O divine lord, through thy grace, O refuge of the three worlds and, O thou of three steps, through thy grace have we won victory and obtained great fame and have not fallen away from the duties of our order!' Unto that chastiser of foes, viz., king Yudhishthira the just who addressed him in that strain the divine Krishna said not a word, for he was then rapt in meditation."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माधव! निन्नल्लि ननगॆ अनुग्रहिसुव मनस्सिद्दरॆ निन्नन्नु मुंदॆमाडिकॊंडु भीष्मनन्नु नोडबेकॆंब मनस्सागुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि त्वनुग्रहवती बुद्धिस्ते मयि माधव।  
@@ -703,6 +846,11 @@ Approaching the high-souled one who was Vishnu himself in incarnate form, king Y
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भगवान् सूर्यनु उत्तरायणक्कॆ तिरुगिदॊडनॆये अवनु लोकगळिगॆ हॊरटुहोगुत्तानॆ. आदुदरिंद महाबाहो! आ कौरवनु निन्न दर्शनक्कॆ अर्हनागिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -730,6 +878,11 @@ Approaching the high-souled one who was Vishnu himself in incarnate form, king Y
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु अवनिगॆ क्षराक्षर देव निन्न दर्शनद लाभवागलि. एकॆंदरॆ नीनु ब्रह्ममयनू ज्ञाननिधियू आगिरुवॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव चाद्यस्य देवस्य क्षरस्यैवाक्षरस्य च।  
@@ -755,6 +908,11 @@ Approaching the high-souled one who was Vishnu himself in incarnate form, king Y
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मराजन मातन्नु केळिद मधुसूदननु पक्कदल्लिये निंतिद्द सात्यकिगॆ रथवन्नु हूडलु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वैवं धर्मराजस्य वचनं मधुसूदनः।  
@@ -774,6 +932,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सात्यकियु केशवन समीपदिंद होगि दारुकनिगॆ कृष्णन रथवन्नु सिद्धगॊळिसुवंतॆ हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -805,6 +968,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजसिंह! सात्यकिय मातन्नु केळिद दारुकनु कांचनगळिंद भूषितवाद, मरकत-सूर्यकांत-चंद्रकांत मणिगळ कांतियिंद कूडिद्द, सुवर्णद पट्टिगळन्नु सुत्तिद्द चक्रगळिद्द, सूर्यकिरणगळंतॆ हॊळॆयुत्तिद्द, नाना विचित्र मणिरत्नगळिंद विभूषितवागिद्द, उदयिसुत्तिरुव सूर्यनंतॆ बॆळगुत्तिद्द, विचित्र गरुडध्वज-पताकॆगळुळ्ळ, अंगांगळल्लि सुवर्णगळिंद अलंकरिसल्पट्ट मनोवेगद सुग्रीव-सैन्यप्रमुख श्रेष्ठ अश्वगळन्नु कट्टिद्द रथवन्नु सिद्धपडिसि बंदु कैमुगिदु अच्युतनिगॆ निवेदिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सात्यकेराशु वचो निशम्य  
@@ -824,6 +992,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजसिंह! सात्यकिका यह वचन सुनकर दारुकने मरकत, चन्द्रकान्त तथा सूर्यकान्त मणियोंकी ज्योतिर्मयी तरंगोंसे विभूषित उस उत्तम रथको, जिसका एक-एक अंग सुनहरे साजोंसे सजाया गया था तथा जिसके पहियोंपर सोनेके पत्र जड़े गये थे, जोतकर तैयार किया और हाथ जोड़कर भगवान् श्रीकृष्णको इसकी सूचना दी। वह शीघ्रगामी रथ सूर्यकी किरणोंके पड़नेसे उद्भासित हो तुरंतके उगे हुए सूर्यके समान प्रकाशित होता था, उसके भीतरी भागको नाना प्रकारकी विचित्र मणियोंसे विभूषित किया गया था। वह प्रतापी रथ विचित्र गरुड़चिह्नित ध्वजा और पताकासे सुशोभित था। उसमें सोनेके साजबाजसे सजे हुए अंगोंवाले, मनके समान वेगशाली, सुग्रीव और शैब्य आदि सुन्दर घोड़े जुते हुए थे॥३३—३५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि महापुरुषस्तव ऎन्नुव नल्वत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

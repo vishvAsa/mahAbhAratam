@@ -14,6 +14,11 @@ title_full = "020 गान्धारीद्वारा श्रीकृ�
 
 गान्धारीद्वारा श्रीकृष्णके प्रति उत्तरा और विराटकुलकी स्त्रियोंके शोक एवं विलापका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+हतनागिद्द अभिमन्युवन्नु आलंगिसि परितपिसुत्तिद्द उत्तरॆयन्नु कृष्णनिगॆ तोरिसुत्ता गांधारियु विलपिसिदुदु (1-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "020 गान्धारीद्वारा श्रीकृ�
 <details><summary>Ganguli</summary>
 
 "Gandhari said, ‘He whose might and courage were regarded, O Keshava, as a one and half times superior to those of his sire and thee, he who resembled a fierce and proud lion, he who, without a follower, alone pierced the impenetrable array of my son, he who proved to be the death of many, alas, he now sleepeth there, having himself succumbed to death! I see, O Krishna, the splendour of that son of Arjuna, of that hero of immeasurable energy, Abhimanyu, hath not been dimmed even in death.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गांधारियु हेळिदळु: “माधव! दाशार्ह! बल मत्तु शौर्यगळल्लि तन्न तंदॆ मत्तु निनगिंतलू ऒंदूवरॆयुष्टु गुणवुळ्ळवनॆंदु हेळुव, सिंहद बलविद्द, दर्पनागिद्द अभिमन्युवु नन्न मगन दुरासद सेनॆयन्नु भेदिसि, अन्यर मृत्युविगॆ कारणनागि ताने मृत्युवशनागिहोदनु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -63,6 +73,11 @@ _गान्धारी बोलीं—_ दशार्हनन्दन 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! अर्जुनन मग अमित तेजस्वि अभिमन्युवु हतनागिद्दरू अवन प्रभॆयु कुंदिरदे इरुवुदन्नु नानु नोडुत्तिद्देनॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्योपलक्षये कृष्ण कार्ष्णेरमिततेजसः ।  
@@ -86,6 +101,11 @@ _गान्धारी बोलीं—_ दशार्हनन्दन 
 <details><summary>Ganguli</summary>
 
 There, the daughter of Virata, the daughter-in-law of the wielder of gandiva, that girl of faultless beauty overwhelmed with grief at sight of her heroic husband, is indulging in lamentations!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विराटन मगळु, गांडीवधन्विय सॊसॆ अनिंदितॆ बालॆयु वीर पतियन्नु नोडि आर्तळागि शोकिसुत्तिद्दाळॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -119,6 +139,11 @@ There, the daughter of Virata, the daughter-in-law of the wielder of gandiva, th
 That young wife, the daughter of Virata, approaching her lord, is gently rubbing him, O Krishna, with her hand.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! अवन भार्यॆ विराटसुतॆयु तन्न पतिय बळिसारि कैगळिंद अवनन्नु नेवरिसुत्तिद्दाळॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमेषा हि समागम्य भार्या भर्तारमन्तिके।  
@@ -144,6 +169,11 @@ That young wife, the daughter of Virata, approaching her lord, is gently rubbing
 <details><summary>Ganguli</summary>
 
 Formerly, that highly intelligent and exceedingly beautiful girl, inebriated with honeyed wines, used bashfully to embrace her lord, and kiss the face of Subhadra’s son, that face which resembled a full-blown lotus and which was supported on a neck adorned with three lines like those of a conch-shell.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरळिद कमलदंतिरुव मत्तु शंखदंतॆ दुंडागिरुव कत्तुळ्ळ सौभद्रन शिरवन्नु कमनीय रूपवति यशस्विनी भामिनी उत्तरॆयु आघ्राणिसि आलंगिसिकॊंडिद्दाळॆ. हिंदॆ अवळु मधुपानदिंद उन्मत्तळागि लज्जॆयिंद अभिमन्युवन्नु आलंगिसुत्तिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -176,6 +206,11 @@ Formerly, that highly intelligent and exceedingly beautiful girl, inebriated wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! रक्तदिंद अंटिकॊंडिद्द सुवर्णमय कवचवन्नु बिच्चि अवळु अवन शरीरवन्नु वीक्षिसुत्तिद्दाळॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य क्षतजसंदिग्धं जातरूपपरिष्कृतम् ।  
@@ -207,6 +242,11 @@ Formerly, that highly intelligent and exceedingly beautiful girl, inebriated wit
 Taking of her lord’s golden coat of mail, O hero, that damsel is gazing now on the blood-dyed body of her spouse.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! अवनन्नु नोडुत्ता आ बालॆयु निनगॆ हेळुत्तिद्दाळॆ: “पुंडरीकाक्ष! निन्नंतॆये इद्द इवनु हतनागि कॆळगुरुळिद्दानॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवेक्षमाणा तं बाला कृष्ण त्वामभिभाषते।  
@@ -232,6 +272,11 @@ Taking of her lord’s golden coat of mail, O hero, that damsel is gazing now on
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! बल-वीर्य-तेजस्सु-रूपगळल्लि निन्नंतॆये इद्द इवनु कॆळगुरुळिसल्पट्टु भूमिय मेलॆ मलगिद्दानॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -260,6 +305,11 @@ Beholding her lord, O Krishna, that girl addresses thee and says, "O lotus-eyed 
 Yet he sleeps on the ground, slain by the enemy!" Addressing her own lord, the damsel says again, "Thou wert brought up in every luxury. Thou usedst to sleep on soft skins of the ranku deer. Alas, does not thy body feel pain today by lying thus on the bare ground?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रंकुमृगद चर्मद मेलॆ मलगुत्तिद्द निन्न ई अत्यंत सुकुमार शरीरवु इंदु भूमिय मेलॆ बिद्दु परितपिसुत्तिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्यन्तं सुकुमारस्य राङ्कवाजिनशायिनः ।  
@@ -285,6 +335,11 @@ Yet he sleeps on the ground, slain by the enemy!" Addressing her own lord, the d
 Stretching thy massive arms adorned with golden angadas, resembling a couple of elephant’s trunks and covered with skin hardened by frequent use of the bow, thou sleepest, O lord, in peace, as if exhausted with the toil of too much exercise in the gymnasium.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मौर्वियन्नु सॆळॆदु जड्डुगट्टिद चर्मयुक्तवाद, कांचन अंगदगळन्नु धरिसिरुव, आनॆय सॊंडिलिनंतिरुव ऎरडू विपुल भुजगळन्नु चाचि मलगिरुवॆयल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातङ्गभुजवर्ष्माणौ ज्याक्षेपकठिनत्वचौ ।  
@@ -304,6 +359,11 @@ Stretching thy massive arms adorned with golden angadas, resembling a couple of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बहळ श्रमदिंद युद्धमाडि आयासकळॆयलॆंदु सुखवागि नीनु मलगिरुवंतिदॆ! आदुदरिंदले नीनु आर्तळागि विलपिसुत्तिरुव नन्नॊडनॆ मातनाडुत्तिल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -355,6 +415,11 @@ Alas, why dost thou not address me that am weeping so? I do not remember to have
 Formerly, thou usedst to address me even when thou wouldst see me at a distance. O reverend sir, whither wilt thou go, leaving behind thee the much-respected Subhadra, these thy sires that resemble the very celestials, and my own wretched self distracted with woe?"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आर्य! आर्यळाद सुभद्रॆयन्नू, देवोपमराद निन्न पितृगळन्नू मत्तु दुःखार्तळागिरुव नन्नन्नू तॊरॆदु नीनु ऎल्लिगॆ होगुवॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्यामार्य सुभद्रां त्वमिमांश्च त्रिदशोपमान्।  
@@ -380,6 +445,11 @@ Formerly, thou usedst to address me even when thou wouldst see me at a distance.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अभिमन्युविन तलॆयन्नु तन्न तॊडॆयमेलिरिसिकॊंडु उत्तरॆयु अवन मुखद मेलॆ रक्तदिंद तोय्दु अंटिकॊंडिरुव तलॆगूदलुगळन्नु मॆल्लगॆ बिडिसुत्ता, अवनिन्नू जीवंतनागिरुवनॆंदे भाविसि, अवनन्नु प्रश्निसुत्तिद्दाळॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -410,6 +480,11 @@ Formerly, thou usedst to address me even when thou wouldst see me at a distance.
 <details><summary>Ganguli</summary>
 
 Behold, O Krishna, gathering with her hands the blood-dyed locks of her lord and placing his head on her lap, the beautiful damsel is speaking to him as if he were alive, "How couldst those great car-warriors slay thee in the midst of battle,--thee that art the sister’s son of Vasudeva and the son of the wielder of gandiva?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“वासुदेवन अळियनू गांडीवधन्विय पुत्रनू आद निन्नन्नु रणरंगद मध्यदल्लि आ महारथरु हेगॆ ताने संहरिसिदरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -443,6 +518,11 @@ Behold, O Krishna, gathering with her hands the blood-dyed locks of her lord and
 Alas, fie on those warriors of wicked deeds, Kripa and Karna and Jayadratha and Drona and Drona’s son, by whom thou wert deprived of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्नन्नु हीगॆ विधवॆयन्नागि माडिद आ क्रूरकर्मि कृप-कर्ण-जयद्रथ-द्रोण-द्रौणिगळिगॆ धिक्कार!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धिगस्तु क्रूरकर्तॄंस्तान् कृपकर्णजयद्रथान् ।  
@@ -472,6 +552,11 @@ Alas, fie on those warriors of wicked deeds, Kripa and Karna and Jayadratha and 
 <details><summary>Ganguli</summary>
 
 What was the state of mind of those great car-warriors at that time when they surrounded thee, a warrior of tender years, and slew thee to my grief?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ननगॆ दुःखवन्नुंटुमाडुवुदक्कागिये बालकनाद निन्नन्नॊब्बनन्ने सुत्तुवरॆदाग आ ऎल्ल रथर्षभर मनस्सु हेगिद्दीतु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -505,6 +590,11 @@ What was the state of mind of those great car-warriors at that time when they su
 How couldst thou, O hero, who had so many protectors, be slain so helplessly in the very sight of the Pandavas and the Pancalas?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! पांडवरु मत्तु पांचालरु नोडुत्तिद्दंतॆये, रक्षकरन्नु पडॆदिद्द नीनु अनाथनंतॆ, हेगॆ निधन हॊंदिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं नु पाण्डवानां च पञ्चालानां तु पश्यताम्।  
@@ -534,6 +624,11 @@ How couldst thou, O hero, who had so many protectors, be slain so helplessly in 
 <details><summary>Ganguli</summary>
 
 Beholding thee, O hero, slain in battle by many persons united together, how is that tiger among men, that son of Pandu, thy sire, able to bear the burden of life?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आनेकर आक्रमणक्कॊळपट्टु अनाथनंतॆ नीनु हतनादुदन्नु नोडि वीर पुरुषशार्दूल पांडव अर्जुननु हेगॆ जीविसिरुत्तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -567,6 +662,11 @@ Beholding thee, O hero, slain in battle by many persons united together, how is 
 Neither the acquisition of a vast kingdom nor the defeat of their foes conduces to the joy of the Parthas bereft of thee, O lotus-eyed one!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुंडरीकाक्ष! नीनिल्लदे विपुल राज्यलाभवागली शत्रुगळ पराभववागली पार्थरिगॆ संतोषवन्नु कॊडुवुदिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न राज्यलाभो विपुलः शत्रूणां च पराभवः।  
@@ -598,6 +698,11 @@ Neither the acquisition of a vast kingdom nor the defeat of their foes conduces 
 By the practice of virtue and self-restraint, I shall very soon repair to those regions of bliss which thou hast acquired by the use of weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शस्त्रगळिंद नीनु जयिसिद लोकगळन्नु बेगने नानु धर्म-दमगळिंद पडॆदुकॊंडु बरुत्तेनॆ. अल्लि नन्नन्नु प्रतिपालिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव शस्त्रजिताल्ँलोकान् धर्मेण च दमेन च।  
@@ -623,6 +728,11 @@ By the practice of virtue and self-restraint, I shall very soon repair to those 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मरणकालवु सन्निहितवागदे यारिगू मरणहॊंदलु साध्यविल्ल. एकॆंदरॆ रणदल्लि हतनागिरुव निन्नन्नु नोडियू कूड दुर्भाग्यळाद नानु जीविसिरुवॆनल्ला!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -655,6 +765,11 @@ By the practice of virtue and self-restraint, I shall very soon repair to those 
 Protect me, O hero, when I repair to those regions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! इल्लि नन्नन्नु प्रीतिपूर्वकवागि मातनाडिसुत्तिद्दंतॆ पितृलोकदल्लि बेरॆ यारन्नु सुमधुरवागि स्मितपूर्वकवागि मातनाडिसुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामिदानीं नरव्याघ्र श्लक्ष्णया स्मितया गिरा।  
@@ -680,6 +795,11 @@ Protect me, O hero, when I repair to those regions.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न परम रूपदिंद मत्तु मुगुळ्नगॆय मातुगळिंद नीनु निजवागियू स्वर्गदल्लि अप्सरॆयर मनस्सन्नु कलकिबिडुत्तीयॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -710,6 +830,11 @@ Protect me, O hero, when I repair to those regions.
 <details><summary>Ganguli</summary>
 
 When one’s hour does not come, one cannot die, since, wretched that I am, I still draw breath after seeing thee slain in battle. Having repaired to the region of the pitris, whom else, like me, dost thou address now, O tiger among men, in sweet words mingled with smiles? Without doubt, thou wilt agitate the hearts of the apsaras in heaven, with thy great beauty and thy soft words mingled with smiles! Having obtained the regions reserved for persons of righteous deeds, thou art now united, O son of Subhadra, with the apsaras! While sporting with them, recollect at times my good acts towards thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सौभद्र! पुण्यकृतर लोकगळन्नू अप्सरॆयरन्नू सेरिकॊंडु विहरिसुत्तिरुवाग नीनु खंडितवागियू नन्न सुकृतगळन्नु स्मरिसिकॊळ्ळुत्तीयॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -743,6 +868,11 @@ When one’s hour does not come, one cannot die, since, wretched that I am, I st
 Thy union with me in this world had, it seems, been ordained for only six months, for in the seventh, O hero, thou hast been bereft of life!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! नन्नॊडनॆ निन्न सहवासवु केवल आरु तिंगळुगळु मात्रवे विहितवागित्तु! एळनॆय तिंगळिनल्लिये नीनु निधन हॊंदिदॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावानिह संवासो विहितस्ते मया सह।  
@@ -772,6 +902,11 @@ Thy union with me in this world had, it seems, been ordained for only six months
 <details><summary>Ganguli</summary>
 
 O Krishna, the ladies of the royal house of Matsya are dragging away the afflicted Uttara, baffled of all her purposes, while lamenting in this strain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळिकॊंडु व्यर्थमनोरथळागि शोकिसुत्तिरुव उत्तरॆयन्नु मत्स्यराजकुलद स्त्रीयरु हिंदक्कॆ ऎळॆयुत्तिद्दारॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -805,6 +940,11 @@ O Krishna, the ladies of the royal house of Matsya are dragging away the afflict
 Those ladies, dragging away the afflicted Uttara, themselves still more afflicted than that girl, are weeping and uttering loud wails at sight of the slain Virata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तरॆयन्नु हिंदक्कॆळॆद आ स्त्रीयरु स्वयं तावे अत्यंत आर्तरागिद्दारॆ. विराटनु हतनादुदन्नु नोडि विलपिसुत्ता कूगिकॊळ्ळुत्तिद्दरॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तरामपकृष्यैनामार्तामार्ततराः स्वयम् ।  
@@ -836,6 +976,11 @@ Those ladies, dragging away the afflicted Uttara, themselves still more afflicte
 Mangled with the weapons and shafts of Drona, prostrate on the ground, and covered with blood, Virata is encompassed by screaming vultures and howling jackals and crowing ravens. Those black-eyed ladies, approaching the prostrate form of the Matsya king over which carnivorous birds are uttering cries of joy, are endeavouring to turn the body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणन अस्त्र-शरगळिंद गायगॊंडु रक्तदिंद तोय्दु मलगिरुव विराटनन्नु हद्दु-नरि-कागॆगळु कित्तु तिन्नुत्तिवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणास्त्रशरसंकृत्तं शयानं रुधिरोक्षितम् ।  
@@ -861,6 +1006,11 @@ Mangled with the weapons and shafts of Drona, prostrate on the ground, and cover
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विराटनन्नु कुक्कुत्तिरुव पक्षिगळन्नु कप्पुकण्णिन आतुर विवश स्त्रीयरु ओडिसलु प्रयत्निसिदरू अशक्यरागिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -891,6 +1041,11 @@ Mangled with the weapons and shafts of Drona, prostrate on the ground, and cover
 <details><summary>Ganguli</summary>
 
 Weakened by grief and exceedingly afflicted, they are unable to do what they intend. Scorched by the Sun, and worn out with exertion and toil, their faces have become colourless and pale.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बिसिलिनिंदलू आयासदिंदलू परितप्तरागिरुव स्त्रीयरु विवर्णरागि अवर सुंदर मुखगळु बाडिहोगिवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -925,6 +1080,11 @@ Weakened by grief and exceedingly afflicted, they are unable to do what they int
 Behold also, O Madhava, those other children besides Abhimanyu--Uttara, Sudakshina the prince of the Kambhojas, and the handsome Lakshmana--all lying on the field of battle!’"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माधव! रणरंगद मध्यदल्लि हतरागि मलगिरुव बालकरागिद्द उत्तर, अभिमन्यु, कांबोजद सुदक्षिण, मत्तु सुंदर लक्ष्मण इवरन्नु नोडु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तरं चाभिमन्युं च काम्बोजं च सुदक्षिणम्।  
@@ -935,6 +1095,11 @@ Behold also, O Madhava, those other children besides Abhimanyu--Uttara, Sudakshi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 माधव! उत्तर, अभिमन्यु, काम्बोजनिवासी सुदक्षिण और सुन्दर दिखायी देनेवाले लक्ष्मण—ये सभी बालक थे। इन मारे गये बालकोंको देखो। युद्धके मुहानेपर सोये हुए परम सुन्दर कुमार लक्ष्मणपर भी दृष्टिपात करो॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि स्त्रीपर्वदल्लि गांधारीवाक्य ऎन्नुव इप्पत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

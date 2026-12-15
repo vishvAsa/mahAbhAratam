@@ -14,6 +14,11 @@ title_full = "079 गौओंको तपस्याद्वारा अभ
 
 गौओंको तपस्याद्वारा अभीष्ट वरकी प्राप्ति तथा उनके दानकी महिमा, विभिन्न प्रकारके गौओंके दानसे विभिन्न उत्तम लोकोंमें गमनका कथन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तपस्सिनिंद गोवुगळिगॆ अभीष्ट वरप्राप्ति मत्तु गोदानद महिमॆ; विभिन्न प्रकारद गोवुगळ दानदिंद विभिन्न उत्तम लोकप्राप्तिय कथन (1-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "079 गौओंको तपस्याद्वारा अभ
 <details><summary>Ganguli</summary>
 
 "Vasishtha said, 'The kine that had been created in a former age practised the austerest penances for a hundred thousand years with the desire of attaining to a position of great pre-eminence. Verily, O scorcher of foes, they said unto themselves,--We shall, in this world, become the best of all kinds of Dakshina in sacrifices, and we shall not be liable to be stained with any fault! By bathing in water mixed with our dung people shall become sanctified. The deities and men shall use our dung for the purpose of purifying all creatures mobile and immobile. They also that will give us away shall attain to those regions of happiness which will be ours. --The puissant Brahman, appearing unto them at the conclusion of their austerities, gave them the boons they sought, saying,--it shall be as ye wish! Do ye (thus) rescue all the worlds!--Crowned with fruition in respect of their wishes, they all rose up,--those mothers of both the Past and the Future. Every morning, people should bow with reverence unto kine. As the consequence of this, they are certain to win prosperity. At the conclusion of their penances O monarch, kine became the refuge of the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठनु हेळिदनु: “परंतप! मानद! हिंदॆ गोवुगळ सृष्टियादाग गोवुगळु ऒंदु लक्ष वर्षगळ पर्यंत अत्यंत कठोर तपस्सन्नाचरिसिद्दवु. अवर तपस्सिन उद्देशवु ई प्रकारवागित्तु: “नावु श्रेष्ठतॆयन्नु पडॆदुकॊळ्ळबेकु. जगत्तिनल्लि दक्षिणॆयागि नीडलु योग्यवागिरुव ऎल्लदरल्लि नावु श्रेष्ठरॆंदागबेकु. यावुदे दोषवु नमगॆ तगलबारदु. गोमयदिंद स्नानमाडुवुदरिंद ऎल्लरू पवित्ररागबेकु. देवतॆगळु मत्तु मनुष्यरु पवित्रतॆगागि सदा नम्म गोमयवन्नु उपयोगिसुवंतागबेकु. समस्त चराचर प्राणिगळू नम्म गोमयदिंद पवित्ररागलि मत्तु नम्मन्नु दानवन्नागि नीडुव मनुष्यनु नम्मदे लोकक्कॆ होगलि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -84,6 +94,11 @@ _वसिष्ठजी कहते हैं—_ मानद परंत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवर तपस्सिन अंत्यदल्लि साक्षात् प्रभु ब्रह्मनु अवरिगॆ ई वरवन्नित्तनु: “हीगॆये आगुत्तदॆ. नीवु लोकगळन्नु उद्धरिसुत्तीरि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताभ्यो वरं ददौ ब्रह्मा तपसोऽन्ते स्वयं प्रभुः।  
@@ -109,6 +124,13 @@ _वसिष्ठजी कहते हैं—_ मानद परंत�
 It is for this that kine are said to be highly blessed, sacred, and the foremost of all things.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ कामसिद्धियागलु भूतभव्यद मातरराद गोवुगळु तपस्सिनिंद मेलॆद्दवु. महाराज! तपस्सिन अंत्यदल्लि गोवुगळु लोकपरायणवादवु. [^bmr_13_078_78_1]
+
+[^bmr_13_078_78_1]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: प्रातर्नमस्यास्ता गावस्ततः पुष्टिमवाप्नुयात्।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तस्थुः सिद्धकामास्ता भूतभव्यस्य मातरः।  
@@ -132,6 +154,11 @@ It is for this that kine are said to be highly blessed, sacred, and the foremost
 <details><summary>Ganguli</summary>
 
 It is for this kine are said to stay at the very head of all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद महाभाग गोवुगळु परम पवित्रवॆनिसिकॊंडिवॆ. सर्वभूतगळ मस्तकदल्लि गोवुगळु नॆलसिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -163,6 +190,11 @@ It is for this kine are said to stay at the very head of all creatures.
 <details><summary>Ganguli</summary>
 
 By giving away a Kapila cow with a calf resembling herself, yielding a copious measure of milk, free from every vicious habit, and covered with a piece of cloth, the giver attains to great honours in the region of Brahma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हालुनीडुव सुव्रत कपिला धेनुवन्नु वस्त्रगळिंद अलंकरिसि कपिल वर्णद करुविनॊंदिगॆ दानमाडुववनु ब्रह्मलोकदल्लि मॆरॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -198,6 +230,11 @@ By giving away a Kapila cow with a calf resembling herself, yielding a copious m
 By giving away a cow of red complexion, with a calf that resembles herself, yielding milk, free from every vice, and covered with a piece of cloth, one attains to great honours in the region of Surya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हालुनीडुव सुव्रत कॆंपुबण्णद धेनुवन्नु वस्त्रगळिंद अलंकरिसि अदे वर्णद करुविनॊंदिगॆ दानमाडुववनु सूर्यलोकदल्लि मॆरॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोहितां तुल्यवत्सां तु धेनुं दत्त्वा पयस्विनीम्।  
@@ -227,6 +264,11 @@ By giving away a cow of red complexion, with a calf that resembles herself, yiel
 <details><summary>Ganguli</summary>
 
 By giving away a cow of variegated hue, with a calf similar to herself, yielding milk, free from every vice, and covered with a piece of cloth, one attains to great honours in the region of Soma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हालुनीडुव सुव्रत नाना वर्णगळिंद कूडिद धेनुवन्नु वस्त्रगळिंद अलंकरिसि अदे वर्णद करुविनॊंदिगॆ दानमाडुववनु सोमलोकदल्लि मॆरॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -260,6 +302,11 @@ By giving away a cow of variegated hue, with a calf similar to herself, yielding
 By giving away a cow of white complexion, with a calf similar to herself, yielding milk, free from every vice, and covered with a piece of cloth, one attains to great honours in the region of Indra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हालुनीडुव सुव्रत बिळी बण्णद धेनुवन्नु वस्त्रगळिंद अलंकरिसि अदे वर्णद करुविनॊंदिगॆ दानमाडुववनु इंद्रलोकदल्लि मॆरॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समानवत्सां श्वेतां तु धेनुं दत्त्वा पयस्विनीम्।  
@@ -291,6 +338,11 @@ By giving away a cow of white complexion, with a calf similar to herself, yieldi
 By giving away a cow of dark complexion, with a calf similar to herself, yielding milk, free from every vice, and covered with a piece of cloth, one attains to great honours in the region of Agni.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हालुनीडुव सुव्रत कप्पु बण्णद धेनुवन्नु वस्त्रगळिंद अलंकरिसि अदे वर्णद करुविनॊंदिगॆ दानमाडुववनु अग्निलोकदल्लि मॆरॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समानवत्सां कृष्णां तु धेनुं दत्त्वा पयस्विनीम्।  
@@ -316,6 +368,11 @@ By giving away a cow of dark complexion, with a calf similar to herself, yieldin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हालुनीडुव सुव्रत बूदु बण्णद धेनुवन्नु वस्त्रगळिंद अलंकरिसि अदे वर्णद करुविनॊंदिगॆ दानमाडुववनु यमलोकदल्लि मॆरॆयुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +400,11 @@ By giving away a cow of dark complexion, with a calf similar to herself, yieldin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीरिन नॊरॆय बण्णद धेनुवन्नु वस्त्रगळिंद अलंकरिसि कंचिन हालुकरॆयुव पात्रॆ मत्तु करुविनॊंदिगॆ दानमाडुववनु वरुणलोकदल्लि मॆरॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपां फेनसवर्णां तु सवत्सां कांस्यदोहनाम्।  
@@ -362,6 +424,11 @@ By giving away a cow of dark complexion, with a calf similar to herself, yieldin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गाळियिंद मेलॆद्द धूळिन बण्णद धेनुवन्नु वस्त्रगळिंद अलंकरिसि कंचिन हालुकरॆयुव पात्रॆ मत्तु करुविनॊंदिगॆ दानमाडुववनु वायुलोकदल्लि मॆरॆयुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -390,6 +457,11 @@ By giving away a cow of the complexion of smoke, with a calf similar to herself,
 By giving away a cow whose complexion is like that of the dust blown by the wind, with a calf, and a vessel of white brass for milking her, and covered with a piece of cloth, one attains to great honours in the region of the Wind-god. By giving a cow of the complexion of gold, having eyes of a tawny hue with a calf and a vessel of white brass for milking her and covered with a piece of cloth, one enjoys the felicity of the region of Kuvera. By giving away a cow of the complexion of the smoke of straw, with a calf and a vessel of white brass for milking her, and covered with a piece of cloth, one attains to great honours in the region of the Pitris.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पिंगल वर्णद कण्णुगळुळ्ळ हिरण्यवर्णद धेनुवन्नु वस्त्रगळिंद अलंकरिसि कंचिन हालुकरॆयुव पात्रॆ मत्तु करुविनॊंदिगॆ दानमाडुववनु कुबेरलोकवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यवर्णां पिंगाक्षीं सवत्सां कांस्यदोहनाम्।  
@@ -416,6 +488,11 @@ By giving away a cow whose complexion is like that of the dust blown by the wind
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎळ्ळिन बण्णद धेनुवन्नु वस्त्रगळिंद अलंकरिसि कंचिन हालुकरॆयुव पात्रॆ मत्तु करुविनॊंदिगॆ दानमाडुववनु पितृलोकदल्लि मॆरॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पलालधूम्रवर्णां तु सवत्सां कांस्यदोहनाम्।  
@@ -439,6 +516,11 @@ By giving away a cow whose complexion is like that of the dust blown by the wind
 <details><summary>Ganguli</summary>
 
 By giving away a fat cow with the flesh of its throat hanging down and accompanied by her calf, one attains with ease to the high region of the Viswedevas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नविलुगरिगळिंद अलंकृत दप्प हसुवन्नु करुविनॊंदिगॆ दानमाडिदवनु याव बाधॆगळू इल्लदे वैश्वदेवन श्रेष्ठ स्थानवन्नु पडॆदुकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -477,6 +559,11 @@ By giving away a fat cow with the flesh of its throat hanging down and accompani
 By giving away a Gouri cow, with calf similar to her, yielding milk, free from every vice, and covered with a piece of cloth, one attains to the region of the Vasus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हालुनीडुव सुव्रत गौर वर्णद धेनुवन्नु वस्त्रगळिंद अलंकरिसि अदे वर्णद करुविनॊंदिगॆ दानमाडुववनु वसुलोकवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समानवत्सां गौरीं तु धेनुं दत्त्वा पयस्विनीम्।  
@@ -508,6 +595,11 @@ By giving away a Gouri cow, with calf similar to her, yielding milk, free from e
 By giving away a cow of the complexion of a white blanket, with a calf and a vessel of white brass, and covered with a piece of cloth, one attains to the region of the Sadhyas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बिळीकंबळिय बण्णद धेनुवन्नु वस्त्रगळिंद अलंकरिसि करु मत्तु कंचिन हालुकरॆयुव पात्रॆगळॊंदिगॆ दानमाडुववनु साध्यर लोकवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डुकम्बलवर्णाभां सवत्सां कांस्यदोहनाम् ।  
@@ -531,6 +623,11 @@ By giving away a cow of the complexion of a white blanket, with a calf and a ves
 <details><summary>Ganguli</summary>
 
 By giving away a bull with a high hump and adorned with every jewel, the giver, O king, attains to the region of the Maruts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशाल पृष्ठविरुव होरियन्नु सर्वरत्नगळिंद अलंकरिसि दानमाडुववनु मरुत्तर अजर लोकवन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -561,6 +658,13 @@ By giving away a bull with a high hump and adorned with every jewel, the giver, 
 <details><summary>Ganguli</summary>
 
 By giving away a bull of blue complexion, that is full-grown in respect of years and adorned with every ornament, the giver attains to the regions of the Gandharvas and the Apsaras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+करुविनिंद कूडिद नीलांगी धेनुवन्नु सर्वरत्नगळिंद अलंकरिसि दानमाडिद मानवनु गंधर्वरु मत्तु अप्सरॆयर लोकवन्नु पडॆयुत्तानॆ. [^bmr_13_078_78_2]
+
+[^bmr_13_078_78_2]: वयोपपन्नं लीलांगं (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -599,6 +703,11 @@ By giving away a bull of blue complexion, that is full-grown in respect of years
 By giving away a cow with the flesh of her throat hanging down, and adorned with every ornament, the giver, freed from every grief, attains to those regions that belong to Prajapati himself. That man, O king, habitually makes gifts of kine, proceed, piercing through the clouds, on a car of solar effulgence to Heaven and shines there in splendour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारवन्नु हॊरबल्ल होरियन्नु नविलुगरि मत्तु सर्वरत्नगळिंद अलंकरिसि दानवित्तवनिगॆ शोकरहितवाद प्रजापतिय लोकवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृतिकण्ठमनड्‌वाहं सर्वरत्नैरलंकृतम् ।  
@@ -618,6 +727,11 @@ By giving away a cow with the flesh of her throat hanging down, and adorned with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! गोदानदल्लि तत्परनाद पुरुषनु सूर्यनंतह देदीप्यमान विमानदल्लि कुळितु मेघमंडलगळन्नु भेदिसुत्ता स्वर्गवन्नु सेरि सुशोभिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -644,6 +758,11 @@ By giving away a cow with the flesh of her throat hanging down, and adorned with
 That man who habitually makes gifts of kine comes to be regarded as the foremost of his species. When thus proceeding to Heaven, he is received by a thousand celestial damsels of beautiful hips and adorned with handsome robes and ornaments. These girls wait upon him there and minister to his delight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरश्रेष्ठ! गोदानरतनाद नरनन्नु सुंदर वेषद सहस्रारु सुश्रोणी श्रेष्ठ स्त्रीयरु रमिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं चारुवेषाः सुश्रोण्यः सहस्रं सुरयोषितः।  
@@ -667,6 +786,11 @@ That man who habitually makes gifts of kine comes to be regarded as the foremost
 <details><summary>Ganguli</summary>
 
 He sleeps there in peace and is awakened by the musical laughter of those gazelle-eyed damsels, the sweet notes of their Vinas, the soft strains of their Vallakis, and the melodious tinkle of their Nupuras. The men who makes gifts of kine resides in Heaven and is honoured there for as many years as there are hairs on the bodies of the kine he gives away.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंथवनन्नु वीणॆ-वल्लकिगळ मत्तु नूपुरगळ गुंजनगळिंद मत्तु नगॆगळिंद हरिणाक्षियरु निद्रॆयिंद ऎच्चरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -696,6 +820,11 @@ He sleeps there in peace and is awakened by the musical laughter of those gazell
 Falling off from Heaven (upon the exhaustion of his merit), such a man takes birth in the order of humanity and, in fact, in a superior family among men.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोविन शरीरदल्लि ऎष्टु रोमगळिवॆयो अष्टु वर्षगळ पर्यंत अवनु स्वर्गलोकदल्लि सम्मानितनागिरुत्तानॆ. नंतर पुण्यक्षीणवागलु स्वर्गदिंद कॆळगिळिदु मनुष्यलोकदल्लि पुनः बंदु संपन्न कुलदल्लिये जन्मवॆत्तुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावन्ति रोमाणि भवन्ति धेन्वा-  
@@ -707,6 +836,11 @@ Falling off from Heaven (upon the exhaustion of his merit), such a man takes bir
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 गौके शरीरमें जितने रोएँ होते हैं, उतने वर्षोंतक वह स्वर्गलोकमें सम्मानपूर्वक रहता है। फिर पुण्यक्षीण होनेपर जब स्वर्गसे नीचे उतरता है, तब इस मनुष्यलोकमें आकर सम्पन्न घरमें जन्म लेता है॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि गोप्रदानिक ऎन्नुव ऎप्पत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

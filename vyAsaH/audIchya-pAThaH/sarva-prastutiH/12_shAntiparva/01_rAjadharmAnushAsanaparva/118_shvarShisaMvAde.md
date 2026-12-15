@@ -14,6 +14,11 @@ title_full = "118 राजाके सेवक, सचिव तथा से
 
 राजाके सेवक, सचिव तथा सेनापति आदि और राजाके उत्तम गुणोंका वर्णन एवं उनसे लाभ
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राजन सेवक-सचिव-योधर वर्णनॆ (1-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "118 राजाके सेवक, सचिव तथा से
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Having once more assumed his proper form, the dog became very cheerless. The Rishi, reproving him, drove the sinful creature from his hermitage.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आ नायियु तन्न मूलप्रकृतियन्नु पडॆदुकॊंडु परम दीनगॊंडितु. ऋषियु हुंकरिसि आ पापियन्नु तपोवनदिंद बहिष्करिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -60,6 +70,13 @@ _भीष्मजी कहते हैं—_ राजन्! इस प्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ मतिवंत राजनु अवर शील, शौच, सरळति, प्रकृति, सत्त्व, कुल, नडतॆ, विद्यॆ, जितेंद्रियतॆ, अनुक्रोश, बल, वीर्य, भाव, विनयतॆ, मत्तु क्षमॆ इवुगळन्नु परीक्षिसि सेवरकरन्नु योग्य स्थानगळल्लि इरिसिकॊंडु नियंत्रिसुत्तिरबेकु. [^bmr_12_118_118_1]
+
+[^bmr_12_118_118_1]: प्रश्रयं (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -93,6 +110,11 @@ _भीष्मजी कहते हैं—_ राजन्! इस प्
 An intelligent king should, guided by this precedent, appoint servants, each fit for the office assigned to him, and exercise proper supervision over them, having first ascertained their qualifications in respect of truthfulness and purity, sincerity, general disposition, knowledge of the scripture, conduct, birth, self-restraint, compassion, strength, energy, dignity, and forgiveness. A king should never take a minister without first having examined him. If a king gathers round him persons of low birth, he can never be happy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीपालनादवनु परीक्षॆमाडदे यारन्नू सेवकनन्नागि आरिसिकॊळ्ळबारदु. कुलीनरल्लदवरिंद समाकीर्ण राजनु सुखवन्नु हॊंदुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नापरीक्ष्य महीपालः सचिवं कर्तुमर्हति।  
@@ -112,6 +134,13 @@ An intelligent king should, guided by this precedent, appoint servants, each fit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तम कुलदल्लि हुट्टिदवनु अकस्मात्तागि राजन निंदॆगॊळगादरू तन्न कुलीनतॆय कारणदिंद पापवन्नॆसगुव बुद्धियन्नु माडुवुदिल्ल. [^bmr_12_118_118_2]
+
+[^bmr_12_118_118_2]: प्राकृतो (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -141,6 +170,11 @@ An intelligent king should, guided by this precedent, appoint servants, each fit
 <details><summary>Ganguli</summary>
 
 A person of high birth, even if persecuted without any fault by his royal master, never sets his heart, in consequence of the respectability of his blood, upon injuring his master.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ कुलीननल्लद पुरुषनु सामान्यवागि साधुस्वभावद राजनन्नु आश्रयिसि दुर्लभ ऐश्वर्यवन्नु पडॆदु, राजनेनादरू निंदिसिदरॆ, अवनॊडनॆ शत्रुत्ववन्नु साधिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -191,6 +225,27 @@ he should be free from the vice of rapacity, contented with his just acquisition
 Indeed, his kingdom gradually spreads over the earth like the light of the moon. A king, again, who is conversant with the scriptures, who regards righteousness to be superior to everything, who is always engaged in protecting his subjects, and who is possessed of the following virtues, obtains the love of all. He should be patient, forgiving, pure in conduct, severe when the occasion requires it acquainted with the efficacy of exertion, respectful in his behaviour towards all his seniors, possessed of a knowledge of the scriptures, ready to listen to the instructions and counsels of those that are competent to instruct and give counsel, capable of judging correctly amid different or opposite courses of action suggested to him, intelligent, of a retentive memory, ready to do what is just, self-restrained, always sweet-speeched, forgiving even unto enemies, practising charity personally, possessed of faith, of agreeable features, ready to extend the hand of succour to persons plunged in distress, possessed of ministers that always seek his good, free from the fault of egoism, never without a wife, and undisposed to do anything with haste. He should always reward his ministers when they achieve anything signal. He should love those that are devoted to him. Avoiding idleness, he should always attract men to himself by doing good to them. His face should always be cheerful. He should always be attentive to the wants of his servants and never give way to wrath.
 
 He should, besides, be magnanimous. Without lying aside the lord of chastisement, he should wield it with propriety. He should make all men about him act righteously. Having spies for his eyes, he should always supervise the concerns of his subjects, and should be conversant in all matters connected with virtue and wealth. A king that is possessed of these hundred qualifications earns the love of all. Every ruler should strive to be such.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन सेवकनु कुलीननागिरबेकु. शिक्षितनागिरबेकु. प्राज्ञनू, ज्ञानकोविदनू, सर्वशास्त्रार्थतत्त्वज्ञनू, सहिष्णुवू, तन्न देशदल्लिये हुट्टिदवनू आगिरबेकु.
+
+अवनु कृतज्ञनू, बलवंतनू, क्षमाशीलनू, दांतनू, जितेंद्रियनू, अलुब्धनू, सिक्किदुदरल्लि संतुष्टनादवनू, स्वामिमित्रनू मत्तु श्रेष्ठवादुदन्ने बयसुववनू आगिरबेकु.
+
+अवनु सचिवनू, देशकालज्ञनू, सर्वसंग्रहदल्लि निरतनू, सत्कृतनू, युक्तमनसनू, हितैषिणियू, आलस्यरहितनू आगिरबेकु.
+
+तन्न राज्यद युक्ताचारगळन्नु तिळिदिरुववनू, संधि-विग्रह कोविदनू, राजन त्रिवर्गगळ वेत्तारनू, पौरजानपदप्रियनू आगिरबेकु.
+
+कंदक-व्यूहगळ तत्त्वज्ञनू, सेनॆयन्नु संतोषदल्लिडुवुदन्नु बल्लवनू, इंगिताकार तत्त्वज्ञनू, यात्रायान विशारदनू आगिरबेकु.
+
+अवनु आनॆयन्नु पळगिसुवुदर तत्त्वज्ञनू, अहंकारवन्नु बिट्टवनू, भयरहितनू, उदारियू, दांतनू, बलशालियू युक्तकारणियू आगिरबेकु.
+
+अवनु परिशुद्धनू, परिशुद्ध जनरिंद आवृतनादवनू, सुंदर उडुपुगळन्नु धरिसुववनू, नोडलु आनंददायकनू, नायकनू, नीति कुशलनू, आरु गुणगळिंद समन्वितनू आगिरबेकु. [^bmr_12_118_118_3]
+
+[^bmr_12_118_118_3]: गुणचेष्टा (भारत दर्शन).
+
+अवनु दक्षनू, उद्धतनविल्लदवनू, शक्तनू, मृदुभाषिणियू, धीरनू, प्रीतियुक्तनू, श्रीमंतनू, देशकालगळन्नु अरितु कार्यनिर्वहिसुववनू आगिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -260,6 +315,11 @@ He should, besides, be magnanimous. Without lying aside the lord of chastisement
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अंथवनन्नु सचिवनन्नागि माडिकॊळ्ळुव मत्तु अंथवनन्नु अपमानिसद राजन राज्यवु चंद्रन बॆळदिंगळिनंतॆ विस्तृतवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सचिवं यः प्रकुरुते न चैनमवमन्यते।  
@@ -280,6 +340,11 @@ He should, besides, be magnanimous. Without lying aside the lord of chastisement
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजनू कूड इदे गुणगळिंद कूडिरबेकु. शास्त्रविशारदनागिरबेकु. प्रजापालन तत्परनागिरबेकु. परम धार्मिकनागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतैरेव गुणैर्युक्तो राजा शास्त्रविशारदः।  
@@ -299,6 +364,11 @@ He should, besides, be magnanimous. Without lying aside the lord of chastisement
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु धीरनागिरबेकु. क्षमाशीलनागिरबेकु. शुचियू, शीघ्रनू मत्तु कालबंदाग पुरुषप्रयत्नवन्नु माडुववनू आगिरबेकु. हिरियर शुश्रूषॆयन्नु माडिदवनागिरबेकु. श्रुतवाननू, विद्यावंतनू, ऊहापोह विशारदनू आगिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +401,11 @@ He should, besides, be magnanimous. Without lying aside the lord of chastisement
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मेधावियू, धारणाशक्तियुळ्ळवनू, न्यायानुसारवागि कार्यगळन्नु माडुववनू, दांतनू, सदा प्रियभाषियू, मत्तु शत्रुगळ विषयदल्लियू क्षमावंतनागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मेधावी धारणायुक्तो यथान्यायोपपादकः ।  
@@ -355,6 +430,15 @@ He should, besides, be magnanimous. Without lying aside the lord of chastisement
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दानकॊडुवुदरल्लि अड्डियुंटादरॆ ताने दानवन्नु कॊडिसुववनागिरबेकु. सुद्वारनागिरबेकु. दर्शनमात्रदिंदले सुखवन्नुंटुमाडुववनागिरबेकु. नित्यवू आर्तरिगॆ हस्तावलंबनवन्नु नीडुववनागिरबेकु. आप्तरिंद कूडिरबेकु. कोपविल्लदवनागिरबेकु. मत्तु नीति परायणनागिरबेकु. [^bmr_12_118_118_4] [^bmr_12_118_118_5]
+
+[^bmr_12_118_118_4]: श्रद्धालुः (भारत दर्शन).
+
+[^bmr_12_118_118_5]: नित्यमाप्तामात्यो (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -387,6 +471,13 @@ He should, besides, be magnanimous. Without lying aside the lord of chastisement
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अहंकाररहितनागिरबेकु. निर्द्वंद्वनागिरबेकु. अमोघ कर्मगळन्नु माडुववनागिरबेकु. सेवकरिगॆ प्रियनागिरबेकु. [^bmr_12_118_118_6]
+
+[^bmr_12_118_118_6]: कर्मण्यमात्यानां (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहंवादी न निर्द्वन्द्वो न यत्किंचनकारकः।  
@@ -418,6 +509,13 @@ He should, besides, be magnanimous. Without lying aside the lord of chastisement
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सत्पुरुषर संग्रहशीलनागिरबेकु. जडस्वभाववन्नु त्यजिसिदवनागिरबेकु. सर्वकालदल्लियू प्रसन्नवदननागिरबेकु. सेवकरिगॆ कॊडुववनागिरबेकु. क्रोधरहितनागिरबेकु मत्तु विशालहृदयियागिरबेकु. [^bmr_12_118_118_7]
+
+[^bmr_12_118_118_7]: सदा भृत्यजनापेक्षी (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संगृहीतजनोऽस्तब्धः प्रसन्नवदनः सदा ।  
@@ -437,6 +535,15 @@ He should, besides, be magnanimous. Without lying aside the lord of chastisement
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दंडनीतियन्नु सरियागि उपयोगिसुववनागिरबेकु. दंडनीतियन्नु बिट्टिरबारदु. धर्मकार्यगळ अनुशासकनागिरबेकु. चाररन्ने कण्णागि हॊंदि, शत्रुगळन्नु गुरुतिसुत्तिरबेकु. सदा धर्मार्थकुशलनागिरबेकु. [^bmr_12_118_118_8] [^bmr_12_118_118_9]
+
+[^bmr_12_118_118_8]: धर्मकार्यानुशासनः (भारत दर्शन).
+
+[^bmr_12_118_118_9]: प्रजापेक्षी (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -459,6 +566,13 @@ He should, besides, be magnanimous. Without lying aside the lord of chastisement
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नूरारु सद्गुणगळिंद संपन्ननाद राजनु प्रजॆगळिगॆ बेकादवनागुत्तानॆ. मनुष्येंद्र! योधरू कूड हीगॆये सर्वगुणसंपन्नरागिरबेकु.
+
+राज्यद परिपालनॆगागि ऒळ्ळॆय पुरुषरन्ने हुडुकि नियमिसिकॊळ्ळबेकु. अभिवृद्धियन्नु अपेक्षिसुव राजनु योधरन्नु ऎंदू अवमानगॊळिसबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -488,6 +602,11 @@ He should, besides, be magnanimous. Without lying aside the lord of chastisement
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+योधरु युद्धदल्लि शौर्यवन्नु तोरिसुववरागिरबेकु. कृतज्ञरू, शस्त्रकोविदरु, धर्मशास्त्र समायुक्तरू आगिरबेकु मत्तु पदाति सैनिकरिंद परिवृतरागिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -550,6 +669,13 @@ He should, besides, be magnanimous. Without lying aside the lord of chastisement
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्थमानविवृद्धरागिरबेकु. रथसंचालनॆयल्लि निपुणरागिरबेकु. अस्त्रगळन्नु अभिमंत्रिसि बाणगळन्नु बिडुवुदरल्लि कुशलरागिरबेकु. इंथवरिरुव राजन अधीनदल्लि इडी भूमंडलवे इरुत्तदॆ. [^bmr_12_118_118_10]
+
+[^bmr_12_118_118_10]: अभया गजपृष्ठस्था (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -661,6 +787,11 @@ The king should also, O monarch, search for good warriors (to enlist in his army
 That king who is always employed in attaching all men to himself, who is ready for exertion, who is rich in friends and allies, becomes the foremost of rulers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव राजनु सदा प्रजासंग्रहणॆयल्लिये निरतनागिरुत्तानो, उद्योगशीलनागिरुत्तानो, मित्रसंपत्तन्नु हॊंदिरुत्तानो अंतह राजनु राजरल्लिये श्रेष्ठनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वसंग्रहणे युक्तो नृपो भवति यः सदा।  
@@ -686,6 +817,11 @@ That king who is always employed in attaching all men to himself, who is ready f
 A king who has succeeded in attaching all men unto himself, may, O Bharata, with the aid of even a thousand horsemen of courage, succeed in conquering the whole earth.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अंथह योधरन्नु संग्रहिसिट्टुकॊंडिरुव वीर राजनु ऒंदे ऒंदु साविर अश्वसैनिकर बॆंबलदिंद अखंड भूमंडलवन्नू जयिसबल्लनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्या चाश्वसहस्रेण वीरारोहेण भारत।  
@@ -695,6 +831,11 @@ A king who has succeeded in attaching all men unto himself, may, O Bharata, with
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भारत! जो उपर्युक्त मनुष्योंका संग्रह करता है, वह केवल एक सहस्र अश्वारोही वीरोंके द्वारा सारी पृथ्वीको जीत सकता है॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि शांति पर्वदल्लि राजधर्म पर्वदल्लि ऋषिर्संवाद ऎन्नुव नूराहदिनॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -20,6 +20,11 @@ title_full = "010 सहदेवका राजा विराटके स�
 
 सहदेवका राजा विराटके साथ वार्तालाप और गौओंकी देखभालके लिये उनकी नियुक्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सहदेवनु विराटनल्लि गोपालकनागि नेमकगॊंडिदुदु (1-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "010 सहदेवका राजा विराटके स�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Then clad in a cowherd's dress, and speaking the dialect of cowherds, Sahadeva came to the cowpen of Virata's city. And beholding that bull among men, who was shining in splendour, the king was struck with amazement. And he directed his men to summon Sahadeva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “सहदेवनू कूड अत्युत्तमवागि गोपालकन वेषवन्नु माडिकॊंडु अवरदे भाषॆयन्नु बळसुत्ता विराटन बळि बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -90,6 +100,11 @@ And when the latter came, the king addressed him, saying, 'To whom dost thou bel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बंदिरुव आ हॊळॆयुत्तिरुव नरर्षभ कुरुनंदननन्नु नोडि राजनु अवन हत्तिर होगि केळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमायान्तमभिप्रेक्ष्य भ्राजमानं नरर्षभम् ।  
@@ -113,6 +128,11 @@ And when the latter came, the king addressed him, saying, 'To whom dost thou bel
 <details><summary>Ganguli</summary>
 
 O bull among men, tell me truly about thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“मगू! नीनु यारवनु? ऎल्लिंद बंदॆ? एनु माडुत्तीयॆ? नरर्षभ! निन्नन्नु नानु ई हिंदॆ नोडिदंतिल्ल. सत्यवन्नु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -144,6 +164,13 @@ O bull among men, tell me truly about thee.'
 <details><summary>Ganguli</summary>
 
 'Having come before the king that afflicter of foes, Sahadeva answered in accents deep as the roar of the cloud, 'I am a Vaisya, Arishtanemi by name. I was employed as a cowherd in the service of those bulls of the Kuru race, the sons of Pandu. O foremost of men, I intend now to live beside thee, for I do not know where those lions among kings, the sons of Pritha, are. I cannot live without service, and, O king, I do not like to enter into the service of anyone else save thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ अमित्रतापननु राजन बळि बंदु महामेघद गुडुगिनंतिरुव ध्वनियल्लि नुडिदनु: “नानु अरिष्टनेमि ऎंब हॆसरिन वैश्य. गुरुपुंगवन गोशास्त्रज्ञनागिद्दॆ.
+
+वरिष्ठ! निन्नल्लि उळिदुकॊळ्ळलु बयसुत्तेनॆ. आ राजसिंह पार्थरु ऎल्लिद्दारॆंदु तिळियॆनु. बेरॆ कॆलसगळन्नु माडिकॊंडु नानु जीविसलारॆ. राज! नीनल्लदे बेरॆयवरल्लि ननगॆ इष्टविल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -191,6 +218,11 @@ O bull among men, tell me truly about thee.'
 "Hearing these words, Virata said, 'Thou must either be a Brahmana or a Kshatriya. Thou lookest as if thou wert the lord of the entire earth surrounded by the sea. Tell me truly, O thou that mowest down thy foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विराटनु हेळिदनु: “नीनु ब्राह्मण अथवा क्षत्रियनागिरुवॆ. इडी भूमिय ऒडॆयनंथ रूपवन्नु हॊंदिरुवॆ. अमित्रकर्शन! ननगॆ सत्यवेनॆंबुदन्नु हेळु. ई वैश्यर कॆलसवु निनगॆ सरियागि काणुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं ब्राह्मणो यदि वा क्षत्रियोऽसि  
@@ -214,6 +246,11 @@ _विराटने कहा—_ शत्रुतापन! मुझे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव राजन नाडिनिंद इल्लिगॆ बंदिरुवॆ? निनगॆ याव कॆलसदल्लि कुशलतॆ इदॆ? नीनु नम्मल्लि हेगॆ सदा वासिसुवॆ? निन्न संबळ एनॆंबुदन्नू हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +279,11 @@ _विराटने कहा—_ शत्रुतापन! मुझे �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सहदेवनु हेळिदनु: “ऐवरु पांडुपुत्ररल्लि राजा युधिष्ठिरनु हिरियवनु. अवनल्लि नूरुनूरर गुंपिनंतॆ ऎंटु लक्ष हसुगळिद्दवु. इन्नॊंदरल्लि ऒंदु लक्ष, मत्तॊंदरल्लि अदे रीति ऎरडु लक्ष हसुगळिद्दवु. नानु अवुगळ गोशास्त्रज्ञनागिद्दॆ. नन्नन्नु तंतिपालनॆंदु करॆयुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चानां पाण्डुपुत्राणां ज्येष्ठो भ्राता युधिष्ठिरः।  
@@ -269,6 +311,11 @@ _सहदेव बोले—_ राजन्! पाँचों पाण�
 The office of a Vaisya is not fit for thee. Tell me from the dominions of what king thou comest, and what thou knowest, and in what capacity thou wouldst remain with us, and also what pay thou wouldst accept.'
 
 "Sahadeva answered, 'Yudhishthira, the eldest of the five sons of Pandu, had one division of kine numbering eight hundred and ten thousand, and another, ten thousand, and another, again, twenty thousand, and so on. I was employed in keeping those cattle. People used to call me Tantripala. I know the present, the past, and the future of all kine living within ten Yojanas, and whose tale has been taken.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुत्त हत्तु योजनॆयॊळगॆ नडॆदद्दु, नडॆयुत्तिरुवुदु, नडॆयबहुदादद्दु मत्तु संख्यॆयागली ननगॆ तिळियदे इद्दुदु यावुदू इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -323,6 +370,15 @@ My merits were known to that illustrious one, and the Kuru king Yudhishthira was
 "Vaisampayana continued, 'Then, O king, undiscovered by that monarch, that lord of men, Sahadeva, maintained by Virata, began to live happily.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महात्मनिगॆ नन्न गुणगळु चॆन्नागि तिळिदिद्दवु. कुरुराज युधिष्ठिरनु नन्निंद संतुष्टनागिद्दनु.
+
+बहुबेग गोवुगळु हॆच्चागुवंतॆ मत्तु अवुगळिगॆ यावुदे रीतिय रोगगळु बारदंतॆ माडुव उपायगळन्नु नानु बल्लॆ. ई कौशलगळु नन्नल्लिवॆ.
+
+राजन्! यावहोरिगळ मूत्रवन्नु मूसि बंजॆहसुगळू कूड ईयुत्तवो अंथह श्रेष्ठ होरिगळन्नू कूड गुरुतिसबल्लॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणाः सुविदिता ह्यासन् मम तस्य महात्मनः।  
@@ -366,6 +422,11 @@ My merits were known to that illustrious one, and the Kuru king Yudhishthira was
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विराटनु हेळिदनु: “बेरॆ बेरॆ थळिगळ गुणगळिंदॊडगूडिद नूरु साविर गोवुगळु नन्नल्लिवॆ. आ पशुगळन्नु अवुगळ पालकरॊडनॆ निनगॊप्पिसुत्तिद्देनॆ. इन्नु नन्न हसुगळु निन्न आश्रयदल्लिरलि.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतं सहस्राणि समाहितानि  
@@ -405,6 +466,11 @@ _विराटने कहा—_ तन्तिपाल! मेरे य�
 Nor did anyone else (besides his brothers) recognise him.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “विशांपते! हागॆ आ नरेश्वरनु राजनिगॆ गुरुतु सिगदंतॆ अल्लिये सुखवागि वासिसुत्तिद्दनु. बेरॆ यारू कूड अवनन्नु यावरीतियिंदलू गुरुतिसलिल्ल. अवनु बयसिदष्टु भत्यवु अवनिगॆ दॊरॆयुत्तित्तु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा स राज्ञोऽविदितो विशाम्पते-  
@@ -416,6 +482,11 @@ Nor did anyone else (besides his brothers) recognise him.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ इस प्रकार प्रजापालक राजा विराटसे अपरिचित रहकर नरश्रेष्ठ सहदेव वहीं गोशालामें रहने लगे। दूसरे लोग भी उन्हें किसी तरह पहचान न सके। राजाने उनके लिये उनकी इच्छाके अनुसार भरण-पोषणकी व्यवस्था कर दी॥१६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद विराटपर्वदल्लि वैराटपर्वदल्लि पुरप्रवेशदल्लि सहदेवप्रवेशवॆन्नुव ऒंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

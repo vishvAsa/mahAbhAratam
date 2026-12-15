@@ -14,6 +14,11 @@ title_full = "289 श्रीराम-लक्ष्मणका सचेत
 
 श्रीराम-लक्ष्मणका सचेत होकर कुबेरके भेजे हुए अभिमन्त्रित जलसे प्रमुख वानरोंसहित अपने नेत्र धोना, लक्ष्मणद्वारा इन्द्रजित्‌का वध एवं सीताको मारनेके लिये उद्यत हुए रावणका अविन्ध्यके द्वारा निवारण करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+इंद्रजितुविन शरजालदल्लि बद्धरागिद्द राम लक्ष्मणरन्नु विभीषणनु प्रज्ञास्त्रवन्नु बळसि ऎब्बिसि, कुबेरनु कळुहिसिद नीरन्नु कण्णिगॆ हच्चिकॊळ्ळलु कॊट्टु वीररिगॆ अंतर्हितवादुदु काणुवंतॆ माडिदुदु (1-14). लक्ष्मणनु मूरु बाणगळिंद इंद्रजितुवन्नु संहरिसिद्दुदु (15-24). पुत्रवधॆयिंद दुःखितनाद रावणनु कोपदिंद सीतॆयन्नु कॊल्ललु मुंदादाग अविंध्यनु अवनन्नु तडॆदुदु (25-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "289 श्रीराम-लक्ष्मणका सचेत
 <details><summary>Ganguli</summary>
 
 "Markandeya said, 'Beholding both the brothers Rama and Lakshmana prostrate on the ground, the son of Ravana tied them in a net-work of those arrows of his which he had obtained as boons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “आ अमिततेजस्वि सहोदररिब्बरू कॆळगॆ बिद्दुदन्नु नोडि रावणियु वरगळिंद पडॆद शरगळिंद अवरन्नु बंधिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 And tied by Indrajit on the field of battle by means of that arrowy net, those heroic tigers among men resembled a couple of hawks immured in a cage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि इंद्रजितुविनिंद शरजालदल्लि बद्धरागिद्द आ पुरुषव्याघ्ररु पंजरदल्लिद्द ऎरडु पक्षिगळंतॆ कंडुबंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ वीरौ शरबन्धेन बद्धाविन्द्रजिता रणे।  
@@ -93,6 +108,11 @@ And tied by Indrajit on the field of battle by means of that arrowy net, those h
 <details><summary>Ganguli</summary>
 
 And beholding those heroes prostrate on the ground pierced with hundreds of arrows, Sugriva with all the monkeys stood surrounding them on all sides.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बरू नूरारु बाणगळिंद चुच्चल्पट्टु नॆलद मेलॆ बिद्दिरुवुदन्नु नोडि सुग्रीवनु सुषेण, मैंद, द्विविद, कुमुद, अंगद, हनूमान्, नील, तार मत्तु कपीश्वर नल मॊदलाद कपिगळॊंदिगॆ अवरन्नु सुत्तुवरॆदु निंतुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -145,6 +165,11 @@ And the king of the monkeys stood there, accompanied by Sushena and Mainda and D
 And Vibhishana, having achieved success in another part of the field, soon arrived at that spot, and roused those heroes from insensibility, awakening them by means of the weapon called, Prajna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कृतकर्मि विभीषणनु आ प्रदेशक्कॆ बंदनु मत्तु आ वीररिब्बरन्नू प्रज्ञास्त्रवन्नु प्रयोगिसि ऎब्बिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तं देशमागम्य कृतकर्मा विभीषणः।  
@@ -170,6 +195,11 @@ And Vibhishana, having achieved success in another part of the field, soon arriv
 Then Sugriva soon extracted the arrows from their bodies. And by means of that most efficacious medicine called the Visalya, applied with celestial mantras, those human heroes regained their consciousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुग्रीवनु क्षणदल्लिये अवरिंद बाणगळन्नु कित्तॊगॆदु मुळ्ळुगळिंद मुक्तिनीडुव दिव्यमंत्रद महा औषधियन्नु लेपिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशल्यौ चापि सुग्रीवः क्षणेनैतौ चकार ह।  
@@ -193,6 +223,11 @@ Then Sugriva soon extracted the arrows from their bodies. And by means of that m
 <details><summary>Ganguli</summary>
 
 And the arrow having been extracted from their bodies, those mighty warriors in a moment rose from their recumbent posture, their pains and fatigue thoroughly alleviated.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎच्चॆत्त आ नरवररु बाणगळ रहितरागि मेलॆद्दरु. आ महारथिगळु क्षणदल्लिये युद्धद आयासवन्नु कळॆदुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -226,6 +261,11 @@ And the arrow having been extracted from their bodies, those mighty warriors in 
 And beholding Rama the descendant of Ikshwaku's race, quite at his ease, Vibhishana, O son of Pritha, joining his hands; told him these words, 'O chastiser of foes, at the command of the king of the Guhyakas, a Guhyaka hath come from the White mountains, bringing with him his water!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! आग विभीषणनु इक्ष्वाकुनंदन रामनु विज्वरनादुदन्नु नोडि कैमुगिदु ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विभीषणः पार्थ राममिक्ष्वाकुनन्दनम्।  
@@ -251,6 +291,11 @@ And beholding Rama the descendant of Ikshwaku's race, quite at his ease, Vibhish
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“अरिंदम! ई गुह्यकनु राजराजन शासनदंतॆ श्वेताद्रियिंद ई नीरन्नु हिडिदु बंदिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -281,6 +326,11 @@ And beholding Rama the descendant of Ikshwaku's race, quite at his ease, Vibhish
 <details><summary>Ganguli</summary>
 
 O great king, this water is a present to thee from Kuvera, so that all creatures that are invisible may, O chastiser of foes, become visible to thee!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! महाराज कुबेरनु ई नीरन्नु अंतर्धानरादवर दर्शनक्कागि कळुहिसिकॊट्टिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -314,6 +364,11 @@ O great king, this water is a present to thee from Kuvera, so that all creatures
 This water laved over the eyes will make every invisible creature visible to thee, as also to any other person to whom thou mayst give it!'--Saying--So be it,--Rama took that sacred water, and sanctified his own eyes therewith.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु कण्णिगॆ मुट्टिसिकॊंडरॆ अंतर्हितभूतगळु निनगॆ मत्तु इदन्नु नीनु कॊट्टवरिगॆ काणिसिकॊळ्ळुत्तवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेन मृष्टनयनो भूतान्यन्तर्हितान्युत ।  
@@ -337,6 +392,11 @@ This water laved over the eyes will make every invisible creature visible to the
 <details><summary>Ganguli</summary>
 
 And the high-minded Lakshmana also did the same.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये आगलॆंदु रामनु आ सत्कृत नीरन्नु स्वीकरिसि कण्णुगळन्नु तॊळॆदुकॊळ्ळलु हागॆये महामनस्वि लक्ष्मणनू, सुग्रीव-जांबवंतरू, हनूमंत-अंगदरू, मैंद, द्विविद, नीलरू मत्तु हॆच्चागि ऎल्ल वानरसत्तमरू माडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -395,6 +455,11 @@ And thereupon it exactly happened as Vibhishana had said, for, O Yudhishthira, s
 [^g3_3_287_1_n3]: The Guhyakas occupy, in Hindu mythology, a position next only to that of the gods, and superior to that of the Gandharvas who are the celestial choristers. The White mountain is another name of Kailasa, the peak where Siva hath his abode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! आग विभीषणनु हेळिदंतॆये नडॆयितु. क्षणदल्लिये अवर कण्णुगळु अतींद्रियगळादवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा समभवच्चापि यदुवाच विभीषणः।  
@@ -431,6 +496,11 @@ And thereupon it exactly happened as Vibhishana had said, for, O Yudhishthira, s
 "Meanwhile, Indrajit, after the success he had won, went to his father. And having informed him of the feats he had achieved, he speedily returned to the field of battle and placed himself at the van of his army. The son of Sumitra then, under Vibhishana's guidance, rushed towards that wrathful son of Ravana coming back, from desire of battle, to lead the attack. And Lakshmana, excited to fury and receiving a hint from Vibhishana, and desiring to slay Indrajit who had not completed his daily sacrifice, smote with his arrows that warrior burning to achieve success. And desirous of vanquishing each other, the encounter that took place between them was exceedingly wonderful like that (in days of yore) between the Lord of celestials and Prahrada. And Indrajit pierced the son of Sumitra with arrows penetrating into his very vitals.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृतकर्मि इंद्रजितुवु माडिमुगिसिद तन्न कॆलसवन्नु तंदॆगॆ तिळिसि त्वरॆयिंद रणरंगद कडॆ पुनः धाविसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रजित् कृतकर्मा च पित्रे कर्म तदाऽऽत्मनः।  
@@ -456,6 +526,11 @@ And thereupon it exactly happened as Vibhishana had said, for, O Yudhishthira, s
 And the son of Sumitra also pierced Ravana's son with arrows of fiery energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धमाडलु पुनः बंदिद्द संकृद्धनागिद्द आ शत्रुवन्नु विभीषणन सलहॆयंतॆ सौमित्रियु ऎदुरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमापतन्तं संक्रुद्धं पुनरेव युयुत्सया।  
@@ -479,6 +554,11 @@ And the son of Sumitra also pierced Ravana's son with arrows of fiery energy.
 <details><summary>Ganguli</summary>
 
 And pierced with Lakshmana's arrows, the son of Ravana became senseless with wrath. And he shot at Lakshmana eight shafts fierce as venomous snakes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग ऎच्चरगॊंड लक्ष्मणनु जयदिंद सॊक्किद्द शत्रुवन्नु अवनु आह्नीकवन्नु माडुवुदरॊळगे कॊल्ललु बयसि कुपितनागि शरगळिंद हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -509,6 +589,11 @@ And pierced with Lakshmana's arrows, the son of Ravana became senseless with wra
 <details><summary>Ganguli</summary>
 
 Listen now, O Yudhishthira, as I tell thee how the heroic son of Sumitra then took his adversary's life by means of three winged arrows possessed of the energy and effulgence of fire!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अन्योन्यरन्नु जयिसलु बयसिद अवरीर्वर नडुवॆ, शक्र-प्रह्लादर नडुवॆ नडॆदंतह अतीववाद, विचित्रवू आश्चर्यवू आद युद्धवु नडॆयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -542,6 +627,11 @@ Listen now, O Yudhishthira, as I tell thee how the heroic son of Sumitra then to
 With one of these, he severed from Indrajit's body that arm of his enemy which had grasped the bow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रजितुवु सौमित्रियन्नु तीक्ष्णवाद मर्मभेदि शरगळिंद चुच्चलु सौमित्रियु मुट्टलु बॆंकियंतिरुव शरगळिंद रावणियन्नु हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविध्यदिन्द्रजित् तीक्ष्णैः सौमित्रिं मर्मभेदिभिः।  
@@ -567,6 +657,11 @@ With one of these, he severed from Indrajit's body that arm of his enemy which h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सौमित्रिय बाणगळु तागि क्रोधमूर्छितनाद रावणियु लक्ष्मणन मेलॆ विषपूरित सर्पगळंतिरुव बाणगळन्नु प्रयोगिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -599,6 +694,11 @@ With one of these, he severed from Indrajit's body that arm of his enemy which h
 With the second he caused that other arm which had held the arrows, to drop down on the ground.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सौमित्रियु हेगॆ पुक्कगळिरुव, मुट्टलु बॆंकियंतिरुव मूरु बाणगळिंद आ वीरनन्नु कॊंदनॆंदु नानु हेळुवुदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यासून् पावकस्पर्शैः सौमित्रिः पत्त्रिभिस्त्रिभिः।  
@@ -618,6 +718,11 @@ With the second he caused that other arm which had held the arrows, to drop down
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदरिंद धनुस्सन्नु हिडिदिद्द बाहुवन्नु देहदिंद बीळिसिदनु. ऎरडनॆयदरिंद उक्किन बाणगळन्नु हिडिदिद्द भुजवन्नु धरॆगॆ बीळिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -642,6 +747,11 @@ With the second he caused that other arm which had held the arrows, to drop down
 <details><summary>Ganguli</summary>
 
 With the third that was bright and possessed of the keenest edge, he cut off his head decked with a beautiful nose and bright with ear-rings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हॊळॆयुत्तिरुव, अगल मॊनॆयिरिव मूरनॆय बाणदिंद अवन सुंदरमूगिन, सुंदरवागिद्द कुंडलगळिंद हॊळॆयुत्तिद्द शिरवन्नु कत्तरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -669,6 +779,11 @@ With the third that was bright and possessed of the keenest edge, he cut off his
 And shorn of arms and head, the trunk became fearful to behold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भुज मत्तु तोळुगळन्नु कत्तरिसल्पट्ट अवन देहवु भीकरवागि कंडितु. अवनन्नु कॊंदनंतर आ बलिगळल्लि श्रेष्ठनु अवन सारथियन्नू कॊंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विनिकृत्तभुजस्कन्धं कबन्धं भीमदर्शनम् ।  
@@ -694,6 +809,13 @@ And shorn of arms and head, the trunk became fearful to behold.
 <details><summary>Ganguli</summary>
 
 And having slain the foe thus, that foremost of mighty men then slew with his arrows the charioteer of his adversary. And the horses then dragged away the empty chariot into the city. And Ravana then beheld that car without his son on it. And hearing that his son had been slain, Ravana suffered his heart to be overpowered with grief. And under the influence of extreme grief and affliction, the king of the Rakshasas suddenly cherished the desire of killing the princess of Mithila.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुदुरॆगळु रथवन्नु लंकॆगॆ कॊंडॊय्यलु रावणनु पुत्रनिंद बरिदागिद्द आ रथवन्नु नोडिदनु.
+
+पुत्रनु हतनादुदन्नु नोडिदाग अवन कण्णुगळु भयदिंद ओलाडिदवु. शोकमोहार्तनाद रावणनु वैदेहियन्नु कॊल्ललु मुंदुवरॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -731,6 +853,11 @@ And having slain the foe thus, that foremost of mighty men then slew with his ar
 And seizing a sword, the wicked Rakshasa hastily ran towards that lady staying within the Asoka wood longing to behold her lord.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अशोकवनदल्लि रामन दर्शनक्कागि कातरिसि निंतिद्द अवळ बळिगॆ दुष्टात्मनु खड्गवन्नु हिडिदु ओडिबंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशोकवनिकास्थां तां रामदर्शनलालसाम् ।  
@@ -754,6 +881,11 @@ And seizing a sword, the wicked Rakshasa hastily ran towards that lady staying w
 <details><summary>Ganguli</summary>
 
 Then Avindhya beholding that sinful purpose of the wicked wretch, appeased his fury. Listen, O Yudhishthira, to the reasons urged by Avindhya!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ दुर्बुद्धिय पापनिश्चयवन्नु कंड अविंध्यनु आ संकृद्धनन्नु याव कारणवन्नु हेळि तण्णगागिसिदनु ऎन्नुवुदन्नु केळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -782,6 +914,11 @@ Then Avindhya beholding that sinful purpose of the wicked wretch, appeased his f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“महाराजनागि बॆळगुव स्थितियल्लिरुववनु स्त्रीयन्नु कॊल्लबारदु. निन्न गृहदल्लि बंधियागिरुव स्त्रीयु हतळादंतॆ. देहदिंद बेरॆयागिरदिद्दरू हतळादंतॆ ऎंदु नन्न मत.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाराज्ये स्थितो दीप्ते न स्त्रियं हन्तुमर्हसि।  
@@ -801,6 +938,11 @@ Then Avindhya beholding that sinful purpose of the wicked wretch, appeased his f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवळ गंडनन्नु कॊल्लु. अदरिंद इवळु हतळागुत्ताळॆ. साक्षात् शतक्रतुवू कूड विक्रमदल्लि निन्न समनल्ल. नीनु युद्धदल्लि अनेक बारि इंद्रनन्नू त्रिदशरन्नू भयपडिसिद्दीयॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -852,6 +994,11 @@ That wise Rakshasa said, 'Placed as thou art on the blazing throne of an empire,
 With these and many other words of the same import, Avindhya succeeded in appeasing Ravana. And the latter did, indeed, listen to his counsellor's speech. And that wanderer of the night, then, resolved to give battle himself sheathed his sword, and issued orders for preparing his chariot.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति बहुविधद वाक्यगळिंद अविंध्यनु कृद्धनाद रावणनन्नु संतयिसलु अवन वचनवन्नु स्वीकरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं बहुविधैर्वाक्यैरविन्ध्यो रावणं तदा।  
@@ -872,6 +1019,11 @@ With these and many other words of the same import, Avindhya succeeded in appeas
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ निशाचरनु ताने हॊरडलु निश्चयिसिदनु. खड्गवन्नु हिडिदु “नन्न रथवन्नु सिद्धपडिसि!” ऎंदु अज्ञापिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्याणे स मतिं कृत्वा निधायासिं क्षपाचरः।  
@@ -881,6 +1033,11 @@ With these and many other words of the same import, Avindhya succeeded in appeas
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 फिर उस निशाचरने युद्धके लिये प्रस्थान करनेका निश्चय करके तलवार रख दी और आज्ञा दी—‘मेरा रथ तैयार किया जाय’॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि द्रौपदीहरण पर्वदल्लि रामोपाख्यानदल्लि इंद्रजितु वधॆयल्लि इन्नूराऎप्पत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

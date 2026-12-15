@@ -15,6 +15,11 @@ title_full = "311 ब्राह्मणकी अरणि एवं मन�
 
 ब्राह्मणकी अरणि एवं मन्थन-काष्ठका पता लगानेके लिये पाण्डवोंका मृगके पीछे दौड़ना और दुःखी होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वनवासवु अंत्यवागुत्ता बरुवाग युधिष्ठिरनु काम्यकदिंद पुनः द्वैतवनक्कॆ बंदुदु; ऒम्मॆ ब्राह्मणनोर्वनु तन्न अरणिगळन्नु जिंकॆयॊंदु कोडुगळिगॆ सिलुकिसिकॊंडु ओडिहोयितॆंदू अदन्नु हिंदॆ तन्निरॆंदू पांडवरिगॆ हेळिदुदु (1-10). जिंकॆयन्नु अरसि होद पांडवरैवरू आयासगॊंडु दट्ट काननदल्लि कुळितिरुवाग तम्म कष्टगळ कुरितु चर्चिसुवुदु (11-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -29,6 +34,11 @@ title_full = "311 ब्राह्मणकी अरणि एवं मन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “ई रीति कृष्णॆयन्नु कळॆदुकॊंडु अनुत्तम क्लेशवन्नु अनुभविसि, कृष्णॆयन्नु हिंदक्कॆ पडॆदु पांडवरु एनु माडिदरु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -71,6 +81,13 @@ Janamejaya said, "Having felt great affliction on account of the abduction of th
 Vaisampayana said, "Having felt great affliction on account of the abduction of Krishna, king Yudhishthira of unfading glory, with his brothers, left the woods of Kamyaka and returned to the delightful and picturesque Dwaitavana abounding in trees and containing delicious fruits and roots.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई रीति कृष्णॆयन्नु कळॆदुकॊंडु अनुत्तम क्लेषवन्नु हॊंदि राज अच्युतनु तम्मंदिरॊडनॆ काम्यकदल्लि विहरिसिदनु.
+
+पुनः युधिष्ठिरनु द्वैतवनक्कॆ, फलमूलगळु स्वादवागिद्द मार्कंडेयाश्रमद बळि, बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं हृतायां कृष्णायां प्राप्य क्लेशमनुत्तमम्।  
@@ -96,6 +113,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 <details><summary>Ganguli</summary>
 
 And the sons of Pandu with their wife Krishna began to reside there, living frugally on fruits and practising rigid vows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! कृष्णॆयॊंदिगॆ पांडवरु ऎल्लरू केवल फलाहारिगळागि कडिमॆ आहारवन्नु सेविसुत्ता अल्लि नॆलॆसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -128,6 +150,11 @@ And the sons of Pandu with their wife Krishna began to reside there, living frug
 <details><summary>Ganguli</summary>
 
 And while those repressers of foes, the virtuous king Yudhishthira, the son of Kunti, and Bhimasena, and Arjuna, and those other sons of Pandu born of Madri, were dwelling in Dwaitavana, practising rigid vows, they underwent, for the sake of a Brahmana, great trouble, which, however, was destined to bring about their future happiness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्वैतवनदल्लि धर्मात्म यतव्रत परंतप राज कुंतीपुत्र युधिष्ठिर, भीमसेन, अर्जुन, मत्तु माद्रीपुत्र पांडवरु ब्राह्मणनोर्वनिगॆ सहायमाडलु होगि विपुल क्लेशवन्नु पडॆदु अंत्यदल्लि सुखवन्ने हॊंदिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -268,6 +295,11 @@ And, O foremost of Kurus, seeing those articles of his thus carried away, the Br
 And approaching without loss of time Ajatasatru seated in that forest with his brothers, the Brahmana, in great distress, spake these words, 'As a deer was butting about, it happened, O king, that my fire-sticks and churning staff which had been placed against a large tree stuck fast to its antlers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अजातश्रत्रुवु तम्मंदिरॊडनॆ वनदल्लि कुळितुकॊंडिरलु ब्राह्मणनोर्वनु ओडिबंदु संतप्तनागि हीगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजातशत्रुमासीनं भ्रातृभिः सहितं वने।  
@@ -289,6 +321,13 @@ And approaching without loss of time Ajatasatru seated in that forest with his b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“मरक्कॆ नेलिसिद्द नन्न अरणिगळिद्द चीलवॊंदु आ मरक्कॆ मैतिक्कुत्तिद्द जिंकॆय कोडुगळिगॆ सिक्किकॊंडितु.
+
+राजन्! आ महामृगवु अदन्नु ऎत्तिकॊंडु, नन्न आश्रमद बळियिंदले कुप्पळिसि हारुत्ता शीघ्रवागि वेगदिंद ओडिहोयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -325,6 +364,11 @@ And approaching without loss of time Ajatasatru seated in that forest with his b
 O king, that powerful deer of exceeding fleetness hath speedily gone out of the hermitage with long bounds, taking those articles away. Tracking that powerful deer, O king, by its foot-prints, do ye, ye sons of Pandu, bring back those articles of mine, so that my Agnihotra may not be stopped!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरे! नन्न अग्निहोत्रवु लुप्तवागबारदॆंदु अदु होददारियल्लिये शीघ्रवागि आ महामृगवन्नु हिंबालिसि अदन्नु हिंदॆ तन्नि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य गत्वा पदं राजन्नासाद्य च महामृगम्।  
@@ -355,6 +399,11 @@ O king, that powerful deer of exceeding fleetness hath speedily gone out of the 
 Hearing these words of the Brahmana, Yudhishthira became exceedingly concerned.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणन मातुगळन्नु केळि युधिष्ठिरनु संतप्तनादनु. कौंतेयनु धनुस्सन्नु ऎत्ति हिडिदु तम्मंदिरॊडनॆ वेगदिंद जिंकॆयन्नु हिंबालिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणस्य वचः श्रुत्वा संतप्तोऽथ युधिष्ठिरः।  
@@ -380,6 +429,11 @@ Hearing these words of the Brahmana, Yudhishthira became exceedingly concerned.
 And the son of Kunti taking up his bow sallied out with his brothers. And putting on their corselets and equipped with their bows, those bulls among men, intent upon serving the Brahmana, swiftly sallied out in the wake of the deer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल धन्वि नरपुंगवरू सन्नद्धरागि ब्राह्मणनिगोस्कर शीघ्रवागि आ जिंकॆय बॆन्नट्टि ओडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सन्नद्धा धन्विनः सर्वे प्राद्रवन् नरपुङ्गवाः।  
@@ -399,6 +453,11 @@ And the son of Kunti taking up his bow sallied out with his brothers. And puttin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महारथि पांडवरु कर्णि, आलीक मत्तु नाराचगळन्नु बिडुत्ता हत्तिरदल्लि जिंकॆयन्नु नोडिदरू अदन्नु हॊडॆयलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -423,6 +482,11 @@ And the son of Kunti taking up his bow sallied out with his brothers. And puttin
 <details><summary>Ganguli</summary>
 
 And descrying the deer at no great distance, those mighty warriors discharged at it barbed arrows and javelins and darts, but the sons of Pandu could not pierce it by any means. And as they struggled to pursue and slay it, that powerful deer became suddenly invisible.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु हीगॆ प्रयत्निसुत्तिरुवाग आ महामृगवु मरॆयायितु. आ जिंकॆयन्नु काणदे मनस्विगळु आयासहॊंदि दुःखितरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -450,6 +514,11 @@ And descrying the deer at no great distance, those mighty warriors discharged at
 And losing sight of the deer, the noble-minded sons of Pandu, fatigued and disappointed and afflicted with hunger and thirst, approached a banian tree in that deep forest, and sat down in its cool shade.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ गहन वनदल्लि ऒंदु आलदमरद नॆरळन्नु सेरि बायारिकॆ मत्तु अंगांगळ नोविनिंद बळलिद पांडवरु विश्रांतिपडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शीतलच्छायमागम्य न्यग्रोधं गहने वने।  
@@ -473,6 +542,11 @@ And losing sight of the deer, the noble-minded sons of Pandu, fatigued and disap
 <details><summary>Ganguli</summary>
 
 And when they had sat down, Nakula stricken with sorrow and urged by impatience, addressed his eldest brother of the Kuru race, saying, 'In our race, O king, virtue hath never been sacrificed, nor hath there been loss of wealth from insolence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुसत्तम! अवरु हागॆ अल्लि कुळितिरलु दुःखितनाद नकुलनु हिरिय अण्णनिगॆ नुडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -502,6 +576,11 @@ And when they had sat down, Nakula stricken with sorrow and urged by impatience,
 And being asked, we have never said to any creature, Nay! Why then in the present case have we met with this disaster?"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! नम्म ई कुलदल्लि धर्मवु ऎंदू तप्पुवुदिल्ल. आलस्यदिंद अर्थलोपवू नडॆयुवुदिल्ल. आदरू सर्वभूतगळल्लियू अनुत्तररागिद्दरू नावु यावकारणक्कागि पुनः कष्टवन्नु हॊंदुत्तिद्देवॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्मिन् कुले जातु ममज्ज धर्मो  
@@ -513,6 +592,11 @@ And being asked, we have never said to any creature, Nay! Why then in the presen
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘राजन्! हमारे कुलमें कभी आलस्यवश धर्मका लोप नहीं हुआ; अर्थका भी कभी नाश नहीं हुआ। हमने किसी भी प्राणीके प्रार्थना करनेपर कभी उसे कोरा जवाब नहीं दिया—निराश नहीं किया। फिर भी हम धर्मसंकटमें कैसे पड़ गये?’॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि आरणेयपर्वदल्लि मृगान्वेषणदल्लि इन्नूरातॊंभत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -25,6 +25,14 @@ title_full = "183 पाण्डवोंकी पंचालयात्र�
 वैशम्पायन उवाच
 </details>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्राह्मणरॊंदिगॆ द्रौपदी स्वयंवरद कुरितु मातनाडिकॊळ्ळुत्ता ब्राह्मण वेशदल्लिद्द पांडवरु पांचाल नगरिगॆ प्रयाणिसिद्दुदु (1-20).
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततस् ते नरशार्दूला  
@@ -40,6 +48,11 @@ title_full = "183 पाण्डवोंकी पंचालयात्र�
 (Swayamvara Parva)
 
 "Vaisampayana said, 'Then those tigers among men--those brothers--the five Pandavas, set out for Panchala to behold that country and Draupadi and the festivities (in view of her marriage).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आ नर शार्दूल ऐवरु पांडव सोदररू द्रौपदियन्नु मत्तु आ देवमहोत्सववन्नु नोडलु प्रयाणिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +87,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And those tigers among men--those oppressors of all enemies--in going along with their mother, saw on the way numerous Brahmanas proceeding together.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परंतप नरव्याघ्ररु तम्म तायिय जॊतॆगूडि होगुत्तिरुवाग अदे दारियल्लि गुंपु-गुंपागि प्रयाणिसुत्तिरुव हलवारु ब्राह्मणरन्नु कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते प्रयाता नरव्याघ्राः सह मात्रा परंतपाः।  
@@ -99,6 +117,11 @@ And those tigers among men--those oppressors of all enemies--in going along with
 <details><summary>Ganguli</summary>
 
 And those Brahmanas who were all Brahmacharis beholding the Pandavas, O king, asked them, 'Where are ye going to? Whence also are ye come?' And Yudhishthira replied unto them, saying, 'Ye bulls among Brahmanas, know ye that we are uterine brothers proceeding together with our mother.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राज! ब्रह्मचारि रूपदल्लि प्रयाणिसुत्तिरुव पांडवरिगॆ आ ब्राह्मणरु केळिदरु: “नीवु ऎल्लिगॆ प्रयाण माडुत्तिरुविरि मत्तु ऎल्लिंद बंदिरि?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -139,6 +162,11 @@ And those Brahmanas who were all Brahmacharis beholding the Pandavas, O king, as
 We are coming even from Ekachakra.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “देवदर्शिगळे! नावु सहोदररॆंदु तिळियिरि. नावु एकचक्रदिंद बरुत्तिद्देवॆ मत्तु नम्म तायियॊंदिगॆ प्रयाणिसुत्तिद्देवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आगतानेकचक्रायाः सोदर्यानेकचारिणः ।  
@@ -169,6 +197,11 @@ _युधिष्ठिर बोले—_ विप्रवरो! आप�
 <details><summary>Ganguli</summary>
 
 The Brahmanas then said, 'Go ye this very day to the abode of Drupada in the country of the Panchalas. A great Swayamvara takes place there, on which a large sum of money will be spent.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरु हेळिदरु: “हागिद्दरॆ नीवु पांचाल द्रुपदन नगरिगॆ होगबेकु. अल्लि ऒंदु तुंबा धनयुक्त दॊड्ड स्वयंवरवु जरुगलिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -205,6 +238,11 @@ _ब्राह्मणोंने कहा—_ आज ही पंचा�
 We also are proceeding thither. Let us all go together.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नावॆल्लरू ऒट्टिगॆ ऒंदे दॊड्ड गुंपिनल्लि अल्लिगे होगुत्तिरुवॆवु. अल्लि अद्भुत मत्तु सुमनोहर उत्सववु नडॆयलिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकसार्थं प्रयाताः स्म वयं तत्रैव गामिनः।  
@@ -238,6 +276,11 @@ We also are proceeding thither. Let us all go together.
 Extraordinary festivities will take place (in Drupada's abode). The illustrious Yajnasena, otherwise called Drupada, had a daughter risen from the centre of the sacrificial altar.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म यज्ञसेन द्रुपदन मगळु पद्मपत्रलोचनॆयु यज्ञकुंडद मध्यदिंद जनिसिदवळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञसेनस्य दुहिता द्रुपदस्य महात्मनः।  
@@ -265,6 +308,11 @@ Extraordinary festivities will take place (in Drupada's abode). The illustrious 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनवद्यांगियू, दर्शनीयळू, सुकुमारियू, मनस्विनियू आद अवळु खड्ग मत्तु धनुर्बाणगळ सहित, कवचधरिसि द्रोणशत्रुवागि अग्नियल्लि जनिसिद अग्निप्रकाशमान, महाबाहु प्रतापि धृष्टद्युम्नन तंगि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -320,6 +368,11 @@ Of eyes like lotus-petals and of faultless features endued with youth and intell
 And the slender-waisted Draupadi of every feature perfectly faultless, and whose body emitteth a fragrance like unto that of the blue lotus for two full miles around, is the sister of the strong-armed Dhrishtadyumna gifted with great prowess--the (would-be) slayer of Drona--who was born with natural mail and sword and bow and arrows from the blazing fire, himself like unto the second Fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन तंगि अनवद्यांगि, कृशमद्यमॆ, नीलकमलदंतॆ तन्न सुगंधवन्नु कोश दूरदवरॆगू प्रसरिसुव, यज्ञसेनन मगळु द्रौपदियु तन्न स्वयंवरवन्नु इट्टुकॊंडिद्दाळॆ. अवळन्नु मत्तु आ देवमहोत्सववन्नु नोडलु नावॆल्लरू होगुत्तिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वसा तस्यानवद्याङ्गी द्रौपदी तनुमध्यमा।  
@@ -373,6 +426,11 @@ And that daughter of Yajnasena will select a husband from among the invited prin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तम्म पुरोहितरिगॆ श्रीमंत दक्षिणॆगळन्नु कॊडुव यज्वान, स्वाध्यायवंत, शुचिर्भूत, महात्म, व्रतनिरत, तरुण दर्शनीय, नाना देशगळिंद आगमिसुव, अस्त्रकोविद, महारथि भूमिप राजरु मत्तु राजपुत्ररॆल्लरू अल्लिगॆ आगमिसलिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजानो राजपुत्राश्च यज्वानो भूरिदक्षिणाः।  
@@ -408,6 +466,11 @@ And that daughter of Yajnasena will select a husband from among the invited prin
 <details><summary>Ganguli</summary>
 
 Desirous of winning (the hand of) the maiden those monarchs will all give away much wealth and kine and food and other articles of enjoyment.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिरुव ऎल्ल नरेश्वररू विजयपालनॆगागि विविधरीतिय दानगळन्नु - धन, गोवु, भक्ष्य भोज्य –मुंतादवुगळन्नु नीडलिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -455,6 +518,11 @@ And taking all they will give away and witnessing the Swayamvara, and enjoying t
 "On hearing these words of the Brahmanas, Yudhishthira replied, 'Ye Brahmanas, we will all go with you to witness that maiden's Swayamvara--that excellent jubilee.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवॆल्लवन्नू स्वीकरिसि, स्वयंवरवन्नु नोडि, उत्सववन्नु आनंदिसि, मुंदॆ नावु नमगॆ इष्टविद्दल्लिगॆ प्रयाण माडुवॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिगृह्य च तत् सर्वं दृष्ट्वा चैव स्वयंवरम्।  
@@ -476,6 +544,11 @@ And taking all they will give away and witnessing the Swayamvara, and enjoying t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बेरॆ बेरॆ देशगळिंद नटरु, वैतालिकरु (वाद्यगाररु), नर्तकरु, सूत-मागधरु, महाबल मल्लयुद्ध जट्टिगळू बरलिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -515,6 +588,11 @@ And taking all they will give away and witnessing the Swayamvara, and enjoying t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इंतह कौतूहलवन्नु नोडि, प्रतिग्रहण माडि, पुनह नम्म जॊतॆगे महात्मराद नीवु हिंदिरुगबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं कौतूहलं कृत्वा दृष्ट्वा च प्रतिगृह्य च।  
@@ -542,6 +620,11 @@ And taking all they will give away and witnessing the Swayamvara, and enjoying t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवरूपि निम्म निलुवन्नु नोडि कृष्णॆयु निम्मल्ले ऒब्बनन्नु वरनन्नागि आरिसलू बहुदु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -578,6 +661,11 @@ And taking all they will give away and witnessing the Swayamvara, and enjoying t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दर्शनीय महाभुज ई निन्न श्रीमान् तम्मनु मल्लयुद्धद आटदल्लि गॆद्दु बहळष्टु हणवन्नू गळिसबहुदु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं भ्राता तव श्रीमान् दर्शनीयो महाभुजः।  
@@ -613,6 +701,11 @@ And taking all they will give away and witnessing the Swayamvara, and enjoying t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “अत्युत्तम देवमहोत्सवदंतिरुव आ कन्यॆय स्वयंवरवन्नु नोडलु नावॆल्लरू निम्मॊडनॆ प्रयाणिसुत्तेवॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परमं भो गमिष्यामो द्रष्टुं चैव महोत्सवम्।  
@@ -622,6 +715,11 @@ And taking all they will give away and witnessing the Swayamvara, and enjoying t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _युधिष्ठिर बोले—_ ब्राह्मणो! हम भी द्रुपदकन्याके उस श्रेष्ठ स्वयंवर-महोत्सवको देखनेके लिये आपलोगोंके साथ चलेंगे॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि स्वयंवरपर्वदल्लि पांडवागमनदल्लि नूराऎप्पत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

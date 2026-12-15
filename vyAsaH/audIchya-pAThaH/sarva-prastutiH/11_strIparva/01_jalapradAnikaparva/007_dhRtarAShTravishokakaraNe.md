@@ -14,6 +14,11 @@ title_full = "007 संसारचक्रका वर्णन और र�
 
 संसारचक्रका वर्णन और रथके रूपकसे संयम और ज्ञान आदिको मुक्तिका उपाय बताना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विदुरनु धृतराष्ट्रनन्नु तत्त्वयुक्त मातुगळिंद संतविसिदुदु (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "007 संसारचक्रका वर्णन और र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “अय्या! तत्त्वदर्शियाद निन्निंद ई अद्भुत आख्यानवन्नु केळिदॆनु. निन्न वचनामृतवन्नु इन्नू केळलु ननगॆ हर्षवागुत्तदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -70,6 +80,11 @@ _धृतराष्ट्रने कहा—_ विदुर! तुम�
 "Dhritarashtra said, ‘Excellent is this parable that thou hast recited! Indeed, thou art acquainted with truth! Having listened to thy nectarlike speech, I desire to hear thee more.’
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “इदर मार्गवन्नु विस्तारवागि इन्नॊम्मॆ हेळुत्तेनॆ. केळु. इदन्नु केळिद विचक्षणरु संसारबंधनदिंद विमुक्तरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु भूयः प्रवक्ष्यामि मार्गस्यैतस्य विस्तरम्।  
@@ -95,6 +110,11 @@ _विदुरजीने कहा—_ राजन्! सुनिये�
 <details><summary>Ganguli</summary>
 
 "Vidura said, ‘Listen to me, O king, I shall once more discourse in detail on those means an acquaintance with which enable the wise to free themselves from the ties of the world. As a person, O king, who has to travel a long way is sometimes obliged to halt when fatigued with toil, even so, O Bharata, they that are of little intelligence, travelling along the extended way of life, have to make frequent halts in the shape of repeated births in the womb.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! दीर्घ यात्रॆयन्नु कैगॊंडिरुव पुरुषनु हेगॆ मध्यदल्लि स्वल्प स्वल्प समय कॆलवॆडॆगळल्लि तंगुत्तानो हागॆ ई संसारवॆंब पयणदल्लि अनेक गर्भगळल्लि जीवनु तंगुत्तानॆ. भारत! आदरॆ तिळुवळिकॆयिल्लदवरु माडुव ई विश्रांतिय वासदिंद पंडितरादवरु मुक्तरागिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -124,6 +144,11 @@ _विदुरजीने कहा—_ राजन्! सुनिये�
 They, however, that are wise are free from that obligation. Men conversant with the scriptures, for this, describe life’s course as a long way. The wise also call life’s round with all its difficulties a forest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संसारवन्नु गहन वनक्कॆ हेगॆ मनीषिणरु होलिसुत्तारो हागॆ शास्त्रगळन्नु तिळिदवरु गर्भावासवन्नु दीर्घयात्रॆय तंगुदाणवॆंदु निरूपिसिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादध्वानमेवैतमाहुः शास्त्रविदो जनाः ।  
@@ -147,6 +172,11 @@ They, however, that are wise are free from that obligation. Men conversant with 
 <details><summary>Ganguli</summary>
 
 Creatures, O bull of Bharata’s race, whether mobile or immobile, have to repeatedly return to the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! ई रीति मर्त्यर, स्थावर-चरगळ लोकचक्रवु तिरुगुत्तिरुत्तदॆ. पंडितरु इदरल्लि आसक्तरागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -180,6 +210,11 @@ Creatures, O bull of Bharata’s race, whether mobile or immobile, have to repea
 The wise alone escape. The diseases, mental and physical, to which mortals are subject, whether visible or invisible, are spoken of as beasts of prey by the wise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यर शारीरिक मत्तु मानसिक, प्रत्यक्ष मत्तु परोक्ष व्याधिगळन्नु विषसर्पगळॆंदु तिळिदवरु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शारीरा मानसाश्चैव मर्त्यानां ये तु व्याधयः।  
@@ -203,6 +238,11 @@ The wise alone escape. The diseases, mental and physical, to which mortals are s
 <details><summary>Ganguli</summary>
 
 Men are always afflicted and impeded by them, O Bharata! Then again, those fierce beasts of prey, represented by their own acts in life, never cause any anxiety to them that are of little intelligence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! स्वकर्मगळ फलगळागिरुव इवुगळिंद नित्यवू पीडिसल्पट्टु सायुत्तिद्दरू अल्पबुद्धियवरु ई विषसर्पगळिंद उद्विग्नरागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -230,6 +270,13 @@ Men are always afflicted and impeded by them, O Bharata! Then again, those fierc
 <details><summary>Ganguli</summary>
 
 If any person, O monarch, somehow escapes from diseases, Decrepitude, that destroyer of beauty, overwhelmshim afterwards.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! पुरुषनु व्याधिगळिंद बिडुगडॆ हॊंदिदरू, नंतर अवनन्नु रूपविनाशिनी मुप्पु आवरिसुवुदु निश्चित!
+
+विविध शब्ध-रूप-रस-स्पर्श-गंधगळॆंब महा कॆसरिनल्लि सुत्तलू आश्रयविल्लदे मुळुगुत्तिरुववन रूप-वयस्सुगळन्नु संवत्सर-मास-पक्ष-आहो-रात्रि-संध्याकालगळु क्रमेणवागि क्षीणिसुत्ता बरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -263,6 +310,11 @@ If any person, O monarch, somehow escapes from diseases, Decrepitude, that destr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवे कालद प्रतिनिधिगळु. दुर्बुधरु इवुगळन्नु अरितुकॊंडिरुवुदिल्ल. सर्वभूतगळ कर्मगळन्नु मॊदले बरॆदिडलागिदॆ ऎंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -308,6 +360,11 @@ Plunged in a slough by the objects of the different senses--sound and form and t
 Meanwhile, the years, the seasons, the months, the fortnights, the days, and the nights, coming one after another, gradually despoil him of beauty and lessen the period allotted to him. These all are messengers of death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूतगळ शरीरवन्नु रथवॆंदू, सारथियन्नु अदरॊळगिरुव सत्त्ववॆंदू हेळुत्तारॆ. इंद्रियगळन्नु कुदुरॆगळॆंदू कर्ममाडुव बुद्धियन्नु कडिवाणगळॆंदू हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथः शरीरं भूतानां सत्त्वमाहुस्तु सारथिम्।  
@@ -349,6 +406,11 @@ Meanwhile, the years, the seasons, the months, the fortnights, the days, and the
 <details><summary>Ganguli</summary>
 
 They, however, that are of little understanding know them not to be such. The wise say that all creatures are governed by the Ordainer through their acts. The body of a creature is called the car. The living principle is the driver of (that car). The senses are said to be steeds. Our acts and the understanding are the traces. He who followeth after those running steeds has to come repeatedly to this world in a round of rebirths. He, however, who, being self-restrained restrains them by his understanding hath not to come back. They, however, that are not stupefied while wandering in this wheel of life that is revolving like a real wheel, do not in reality wander in a round of rebirths.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ कुदुरॆगळु याव वेगदल्लि होगुत्तिरुत्तवॆयो अदे वेगदल्लि होगुत्तिरुववनु ई संसार चक्रदल्लि चक्रदंतॆ तिरुगुत्तिरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -455,6 +517,11 @@ He that is wise should certainly take care to prevent the obligation of rebirth.
 One should not be indifferent to this, for indifference may subject us to it repeatedly. The man, O king, who has restrained his senses and subdued wrath and covetousness, who is contented, and truthful in speech, succeeds in obtaining peace. This body is called the car of Yama. Then those that are of little intelligence are stupefied by it. Such a person, O king, would obtain that which thou hast obtained.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बुद्धियिंद यारु इदन्नु नियंत्रणदल्लिट्टुकॊंडिरुत्तानो अवनु संसारचक्रक्कॆ हिंदिरुगुवुदिल्ल. याम्यरथवॆंदु करॆयल्पडुव इदरिंद मूढरु व्यामोहितरागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 याम्यमाहू रथं ह्येनं मुह्यन्ते येन दुर्बुधाः।  
@@ -483,6 +550,11 @@ One should not be indifferent to this, for indifference may subject us to it rep
 <details><summary>Ganguli</summary>
 
 The loss of kingdom, of friends, and of children, O Bharata, and such as these, overtake him who is still under the influence of desire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नराधिप! भारत! नीनु पडॆदिरुव राज्यनाश, सुहृदयर नाश मत्तु मक्कळ नाश मॊदलाद अवस्थॆयन्ने अवरू पडॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -517,6 +589,11 @@ The loss of kingdom, of friends, and of children, O Bharata, and such as these, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अतिव्यामोहवे दुःखक्कॆ कारणवागुत्तदॆ. साधुवादवनु परमदुःखगळिगॆ दुःखद चिकित्सॆयन्नु माडिकॊळ्ळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -555,6 +632,11 @@ The loss of kingdom, of friends, and of children, O Bharata, and such as these, 
 He that is wise should apply the medicine of intelligence to all great griefs. Indeed, obtaining the medicine of wisdom, which is truly very efficacious and is almost unattainable, the man of restrained soul would kill that serious disease called sorrow. Neither prowess, nor wealth, nor friend, nor well-wishers can cure a man of his grief so effectually as the self-restrained soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आत्मद स्थिर-संयमगळिंद दॊरॆयुव दुःखादिगळ बिडुगडॆयु विक्रमदिंदागली, संपत्तिनिंदाली, मित्र-सुहृज्जनरिंदागली दॊरॆयुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न विक्रमो न चाप्यर्थो न मित्रं न सुहृज्जनः।  
@@ -591,6 +673,13 @@ He that is wise should apply the medicine of intelligence to all great griefs. I
 <details><summary>Ganguli</summary>
 
 Therefore, observant of the great duty of abstention from all injuries, or friendship for all creatures, be of pious behaviour, O Bharata! Self-restraint, renunciation, and heedfulness are the three steeds of Brahman.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद भारत! सर्वत्र सर्वरल्लियू मैत्रीभाववन्नु हॊंदि शीलवन्नु पडॆदुको! दम, त्याग मत्तु अप्रमाद ई मूरु ब्रह्मन स्थानक्कॊय्युव कुदुरॆगळु.
+
+राजन्! मनस्सिनल्लि शीलवॆंब कडिवाणवन्नु हिडिदु रथदल्लि कुळितिरुववनु मृत्युभयवन्नु त्यजिसि ब्रह्मलोकक्कॆ होगुत्तानॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -742,6 +831,11 @@ Endued with diverse kinds of errors entangled by the net of their own intelligen
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! महाप्राज्ञ! सूक्ष्मदर्शी ज्ञानी पुरुष सनातन ब्रह्मको प्राप्त होते हैं, ऐसा जानकर आप अपने मरे हुए सगे-सम्बन्धियोंका और्ध्वदैहिक संस्कार कीजिये। इसीसे आपको उत्तम फलकी प्राप्ति होगी॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि स्त्रीपर्वदल्लि विशोकपर्वदल्लि धृतराष्ट्रशोककरण ऎन्नुव एळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

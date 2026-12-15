@@ -34,6 +34,11 @@ title_full = "145 कबूतरीका कबूतरसे शरणाग
 "Bhishma said, 'Hearing those piteous lamentations of the pigeon on the tree, the she-pigeon seized by the fowler began to say to herself as follows.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ विलपिसुत्तिद्द पक्षिय आर्त स्वरवन्नु हक्किहिडियुव व्याधन बलॆयल्लि सिक्किबिद्दिद्द पारिवाळद पत्नियु केळिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विलपतस्तस्य श्रुत्वा तु करुणं वचः।  
@@ -92,6 +97,17 @@ _कबूतरी बोली—_ अहो! मेरा बड़ा सौ
 <details><summary>Ganguli</summary>
 
 In the case of women, if their lords be gratified with them all the deities also become so. Since the marriage union takes place in the presence of fire, the husband is the wife's highest deity. That wife with whom her husband is not pleased becomes consumed into ashes, even like a creeper adorned with bunches of flowers in a forest conflagration.' Having reflected thus, the she-pigeon, afflicted with woe, and immured by the fowler within his cage, thus spoke unto her woe-stricken lord, 'I shall say what is now beneficial for thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“यार कुरितु पतियु संतुष्टनागिल्लवो आ स्त्रीयन्नु स्त्रीयॆंदु परिगणिसबारदु. अग्नियन्नु साक्षियागिरिसिकॊंडु यारॊडनॆ स्त्रीय विवाहवागिदॆयो अवने अवळ पति मत्तु शरण्यनु.” [^bmr_12_142_142_7] [^bmr_12_142_142_8] [^bmr_12_142_142_9]
+
+[^bmr_12_142_142_7]: इदक्कॆ मॊदलु गीता प्रॆस् नल्लि ई ऒंदु अधिक श्लोकविदॆ: कपोत्युवाच। अहोऽतीव सुभाग्याहं यस्या मे दयितः पतिः। असतो वा सतो वापि गुणानेवं प्रभाषते।।
+
+[^bmr_12_142_142_8]: इदक्कॆ मॊदलु गीता प्रॆस् नल्लि ई ऒंदु अधिक श्लोकार्धविदॆ: तुष्टे भर्तरि नारीणां तुष्टाः स्युः सर्वदेवताः।।
+
+[^bmr_12_142_142_9]: इदर नंतर गीता प्रॆस् नल्लि ई ऒंदु अधिक श्लोकविदॆ: दावाग्निनेव निर्दग्धा सपुष्पस्तवका लता। भस्मीभवति सा नारी यस्या भर्ता न तुष्यति।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -154,6 +170,11 @@ In the case of women, if their lords be gratified with them all the deities also
 Hearing me follow thou my counsel, O dear lord, be thou the rescuer of a suppliant.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आलोचिसि व्याधन बलॆयल्लि सिक्किबिद्दिद्द दुःखार्त कपोतियु दुःखितनागिद्द तन्न पतिगॆ हीगॆ हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति संचिन्त्य दुःखार्ता भर्तारं दुःखितं तदा ॥ ५ ॥  
@@ -173,6 +194,11 @@ Hearing me follow thou my counsel, O dear lord, be thou the rescuer of a supplia
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“निल्लु! निनगॆ श्रेयस्करवादुदन्नु हेळुत्तेनॆ. अदन्नु केळि अदरंतॆये माडु. कांत! ईग इल्लि कष्टदल्लि सिलुकि शरणागतनागिरुव इवनन्नु विशेषवागि रक्षिसु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +225,11 @@ Hearing me follow thou my counsel, O dear lord, be thou the rescuer of a supplia
 This fowler lies here by thy abode, afflicted with cold and hunger. Do him the duties of hospitality. The sin that a person commits by slaying a Brahmana or that mother of the world, viz., a cow, is equal to that which one incurs by suffering a suppliant to perish (from want of help).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हक्कि हिडियुव व्याधनु इल्लि छळि-हसिवॆगळिंद आर्तनागि निन्न वासस्थानवन्ने आश्रयिसि मलगिद्दानॆ. नीनु इवनन्नु सत्करिसुववनागु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष शाकुनिकः शेते तव वासं समाश्रितः ॥ ७ ॥  
@@ -218,6 +249,11 @@ This fowler lies here by thy abode, afflicted with cold and hunger. Do him the d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारु द्विजनन्नु, लोकमातॆ गोवन्नु अथवा शरणागतनन्नु कॊल्लुत्तानो अवनिगॆ ऒंदे समनाद पापवु तगलुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -250,6 +286,11 @@ This fowler lies here by thy abode, afflicted with cold and hunger. Do him the d
 Thou art possessed of knowledge of self. It ever behoves one like thee, therefore, to follow that course which has been ordained for us as pigeons by the order of our birth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जातिधर्मक्कनुसारवागि नमगॆ कापोती वृत्तियु विहितवागिदॆ. निन्नंतह आत्मवंतनु नित्यवू आ वृत्तियन्नु परिपालिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्माकं विहिता वृत्तिः कापोती जातिधर्मतः ॥ ९ ॥  
@@ -273,6 +314,11 @@ Thou art possessed of knowledge of self. It ever behoves one like thee, therefor
 <details><summary>Ganguli</summary>
 
 It has been heard by us that the householder who practises virtue according to the measure of his abilities, wins hereafter inexhaustible regions of bliss. Thou hast sons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यथाशक्ति तन्न धर्मवन्नु पालिसुव गृहस्थनु मरणानंतर अक्षय लोकगळन्नु पडॆदुकॊळ्ळुत्तानॆ ऎंदु केळिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -299,6 +345,13 @@ It has been heard by us that the householder who practises virtue according to t
 <details><summary>Ganguli</summary>
 
 Thou hast progeny. O bird, casting off all kindness for thy own body, therefore, and for winning virtue and profit, offer worship to this fowler so that his heart may be pleased. Do not, O bird, indulge in any grief on my account.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विज! इंदु नीनु संतानवंतनू पुत्रवंतनू आगिद्दीयॆ. आदुदरिंद निन्न देहद मेलिन दयॆयन्नु तॊरॆदु धर्मार्थगळन्नु स्वीकरिसि इवन मनस्सु प्रसन्नगॊळ्ळुव रीतियल्लि सत्करिसु.” [^bmr_12_142_142_10]
+
+[^bmr_12_142_142_10]: इदर नंतर गीता प्रॆस् नल्लि ई ऒंदु अधिक श्लोकविदॆ: मत्कृते मा च संतापं कुर्वीथास्त्वं विहंगम। शरीरयात्राकृत्यर्थमन्यान् दारानुपैष्यसि।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -350,6 +403,13 @@ Thou hast progeny. O bird, casting off all kindness for thy own body, therefore,
 <details><summary>Ganguli</summary>
 
 The amiable she-pigeon, overcome with sorrow, and casting her eyes upon her lord from the fowler's cage within which she had been immured, said these words unto him.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ बलॆयल्लि सिक्किहाकिकॊंडिद्द तपस्विनी हॆण्णु पक्षियु अति दुःखान्वितळागि हीगॆ हेळि तन्न पतिय कडॆ नोडतॊडगिदळु. [^bmr_12_142_142_11]
+
+[^bmr_12_142_142_11]: इदर नंतर गीता प्रॆस् नल्लि इन्नॊंदु अध्यायवु प्रारंभवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

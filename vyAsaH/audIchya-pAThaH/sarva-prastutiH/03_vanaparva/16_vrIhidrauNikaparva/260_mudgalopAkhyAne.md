@@ -14,6 +14,11 @@ title_full = "260 दुर्वासाद्वारा महर्षि 
 
 दुर्वासाद्वारा महर्षि मुद्‌गलके दानधर्म एवं धैर्यकी परीक्षा तथा मुद्‌गलका देवदूतसे कुछ प्रश्न करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अक्किकुट्टुव वृत्तियल्लि निरतनाद मुद्गलनु ऒंदु पक्ष तिन्नुत्तिद्दु इन्नॊंदु पक्षदल्लि पारिवाळदंतॆ ऒंदु अळतॆ भत्तवन्नु सुलिदु तिन्नुव इष्टीकृत ऎंब व्रतवन्नु परिवारदॊंदिगॆ नडॆसुत्तिद्दुदु (1-5). अवनु अन्नवन्नु नीडुत्तिद्दंतलॆल्ल पात्रॆयल्लिन उळिद अन्नवु अतिथिगळ दर्शनदिंद हिग्गि हॆच्चागुत्तिद्दुदु (6-10). अवनन्नु परीक्षिसलु दुर्वासनु आरु ऋतुगळु पक्ष-पक्षदल्लियू बंदु मुद्गलनु सुलिद भत्तद अन्नवन्नु पूर्ण तिंदुहोदुदु (11-21). मुद्गलन मनस्सिनल्लि स्वल्पवू विकारगळन्नु काणदे अवन निर्मल मनस्सु शुद्धवागिरुवुदन्ने नोडि दुर्वासनु नीनु सशरीरनागिये स्वर्गक्कॆ होगुत्तीयॆ ऎन्नुवुदु (22-29). अवनन्नु करॆदुकॊंडु होगलु देवदूतनु बरलु स्वर्गद विशेषतॆयेनॆंदु मुद्गलनु अवनल्लि पश्निसुवुदु (30-36).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "260 दुर्वासाद्वारा महर्षि 
 <details><summary>Ganguli</summary>
 
 Yudhishthira said, "Why did that high-souled one give away a drona of corn? And, O eminently pious one, to whom and in what prescribed way did he give it? Do thou tell me this.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भगवन्! महात्मनु याव कारणक्कागि ऒंदु अळतॆ अन्नवन्नु परित्यजिसिदनु? अवनु यारिगॆ यावरीतियल्लि कॊट्टनु? हेळु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _युधिष्ठिरने पूछा—_ भगवन्! महा�
 <details><summary>Ganguli</summary>
 
 Surely, I consider the life of that virtuous person as having borne fruit with whose practices the possessor himself of the six attributes, witnessing everything, was well pleased."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रत्यक्ष भगवान् धर्मनु अवन कर्मगळिंद तुष्टनागिद्दानॆंदरॆ आ सद्धर्मचारिय जन्मवु सफलवादंतॆये!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -96,6 +111,13 @@ Surely, I consider the life of that virtuous person as having borne fruit with w
 "Vyasa said, 'There lived, O king, in Kurukshetra a virtuous man (sage), Mudgala by name. And he was truthful, and free from malice, and of subdued senses. And he used to lead the Sila and Unchha modes of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “राजन्! कुरुक्षेत्रदल्लि अक्किकुट्टुव वृत्तियल्लि निरतनाद मुद्गलनॆन्नुव धर्मात्म, संशितव्रतनिद्दनु[^bmr_03_246_246_1].
+
+[^bmr_03_246_246_1]: दानद महत्वद कुरितु इन्नॊंदु उंचवृत्तियल्लिरुव इन्नॊब्ब ब्राह्मणन कथॆयु अश्वमेधिक पर्वद 93ने अध्यायदल्लि बरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिलोञ्छवृत्तिर्धर्मात्मा मुद्‌गलः संयतेन्द्रियः ।  
@@ -130,6 +152,13 @@ _व्यासजी बोले—_ राजन्! कुरुक्ष�
 And although living like a pigeon, yet that one of mighty austerities entertained his guests, celebrated the sacrifice called Istikrita, and performed other rites.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पारिवाळदंतॆ जीविसुत्तिद्द अवनु अतिथिगळन्नु सत्करिसुत्तिद्दनु. आ महातपस्वियु इष्टीकृत ऎंब हॆसरिन सत्रवन्नु कैगॊंडनु.
+
+अवनु पत्नि पुत्ररॊंदिगॆ ऒंदु पक्ष तिन्नुत्तिद्दनु. मत्तु इन्नॊंदु पक्षदल्लि पारिवाळदंतॆ ऒंदु अळतॆ भत्तवन्नु सुलिदु तिन्नुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिथिव्रती क्रियावांश्च कापोतीं वृत्तिमास्थितः।  
@@ -162,6 +191,11 @@ And although living like a pigeon, yet that one of mighty austerities entertaine
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दर्श मत्तु पौर्णमासगळन्नु आचरिसुव आ विगतमत्सरनु देवतॆगळु मत्तु अतिथिगळु तिंदु उळिदुदरिंद देहधर्मवन्नु पालिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दर्शं च पौर्णमासं च कुर्वन् विगतमत्सरः।  
@@ -187,6 +221,11 @@ And although living like a pigeon, yet that one of mighty austerities entertaine
 And that sage together with his son and wife, ate for a fortnight, and during the other fortnight led the life of a pigeon, collecting a drona of corn.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! साक्षात् त्रिभुवनेश्वर इंद्रनु देवतॆगळ सहित पर्व पर्वगळल्लि यज्ञद भागवन्नु स्वीकरिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्येन्द्रः सहितो देवैः साक्षात् त्रिभुवनेश्वरः।  
@@ -206,6 +245,11 @@ And that sage together with his son and wife, ate for a fortnight, and during th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पर्वकालदल्लि अवनु मुनिवृत्तियन्नु अनुसरिसि अंतरात्मदल्लि प्रहृष्टनागि अतिथिगळिगॆ अन्नवन्नु नीडुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,6 +279,11 @@ And that sage together with his son and wife, ate for a fortnight, and during th
 <details><summary>Ganguli</summary>
 
 And celebrating the Darsa and Paurnamasya sacrifices, that one devoid of guile, used to pass his days by taking the food that remained after the deities and the guests had eaten. And on auspicious lunar days, that lord of the three worlds, Indra himself, accompanied by the celestials used, O mighty monarch, to partake of the food offered at his sacrifice. And that one, having adopted the life of a Muni, with a cheerful heart entertained his guests also with food on such days. And as that high-souled one distributed his food with alacrity, the remainder of the drona of corn increased as soon as a guest appeared.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महात्मनु अन्नवन्नु नीडुत्तिद्दंतलॆल्ल आ मात्सर्यहीनन पात्रॆयल्लिन उळिद अन्नवु अतिथिगळ दर्शनदिंद हिग्गि हॆच्चागुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -275,6 +324,11 @@ And by virtue of the pure spirit in which the sage gave a way, that food of his 
 [^g3_3_258_2_n1]: Picking up for support (1) ears of corn and (2) individual grains, left on the field by husbandmen after they have gathered and carried away the sheaves, are called the Sila and the Unchha modes of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशुद्धनागि त्यागभावदिंद आ अन्नवन्नु नीडिदागलॆल्ल अदु नूरारु पट्टु वृद्धियागि नूरारु पारंगत ब्राह्मणरु ऊटमाडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छतान्यपि भुञ्जन्ति ब्राह्मणानां मनीषिणाम्।  
@@ -309,6 +363,11 @@ And by virtue of the pure spirit in which the sage gave a way, that food of his 
 <details><summary>Ganguli</summary>
 
 "And, O king, it came to pass that having heard of the virtuous Mudgala observant of vows, the Muni Durvasa, having space alone for his covering, his accoutrements worn like that of maniac, and his head bare of hair, came there, uttering, O Pandava various insulting words. And having arrived there that best of Munis said unto the Brahmana. 'Know thou, O foremost of Brahmanas, that I have come hither seeking for food. Thereupon Mudgala said unto the sage, 'Thou art welcome!' And then offering to that maniac of an ascetic affected by hunger, water to wash his feet and mouth, that one observant of the vow of feeding guests, respectfully placed before him excellent fare. Affected by hunger, the frantic Rishi completely exhausted the food that had been offered unto him. Thereupon, Mudgala furnished him again with food.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! धर्मिष्ट संशितव्रत मुद्गलन कुरितु दिक्कन्ने बट्टॆयन्नागि धरिसिद दुर्वासनु केळिदनु. पांडव! आग उन्मत्तनंतॆ धरिसिद, तलॆबोळिसिकॊंड आ मुनियु विविध बैगळगळन्नु उच्छरिसुत्ता अल्लिगॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -361,6 +420,11 @@ And by virtue of the pure spirit in which the sage gave a way, that food of his 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आगमिसिद आ मुनिसत्तमनु विप्रनिगॆ हेळिदनु: “मुनिसत्तम! नानु अन्नार्थियागि बंदिद्देनॆ ऎंदु तिळि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिगम्याथ तं विप्रमुवाच मुनिसत्तमः।  
@@ -390,6 +454,15 @@ And by virtue of the pure spirit in which the sage gave a way, that food of his 
 Then having eaten up all that food, he besmeared his body with the unclean orts and went away as he had come.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“निनगॆ इदो स्वागत!” ऎंदु मुद्गलनु मुनिगॆ उत्तरिसिदनु. पाद्य आचमनीयगळॊंदिगॆ उत्तम अन्नवन्नु बडिसिदनु.
+
+आ धृतव्रत अतिथिव्रतियु हसिवॆयिंद बळलिद्द हुच्चनंतिद्द आ तपस्विगॆ परम श्रद्धॆयिंद कुळ्ळिरिसि नीडिदनु.
+
+तुंबा हसिदिद्द आ हुच्चनु रसवत्तागिद्द आ अन्नवॆल्लवन्नू तिन्नलु मुद्गलनु इन्नू हॆच्चु नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वागतं तेऽस्त्विति मुनिं मुद्‌गलः प्रत्यभाषत।  
@@ -414,6 +487,11 @@ Then having eaten up all that food, he besmeared his body with the unclean orts 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ अन्नवन्नू तिंदु ऎंजलॆल्लवन्नू तन्न देहक्कॆ बळिदुकॊंडु दुर्वासनु ऎल्लिंद बंदिद्दनो अल्लिगॆ तॆरळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भुक्त्वा चान्नं ततः सर्वमुच्छिष्टेनात्मनस्ततः।  
@@ -437,6 +515,11 @@ Then having eaten up all that food, he besmeared his body with the unclean orts 
 <details><summary>Ganguli</summary>
 
 In this manner, during the next season, he came again and ate up all the food supplied by that wise one leading the Unchha mode of life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ऎरडने पर्वकालवु बंदागलू, भत्तवन्नु कुट्टि जीविसुत्तिद्द आ मनीषणन बळि बंदु अन्नवॆल्लवन्नू तिंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -469,6 +552,11 @@ In this manner, during the next season, he came again and ate up all the food su
 Thereupon, without partaking any food himself, the sage Mudgala again became engaged in collecting corn, following the Unchha mode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग निराहारनागि आ मुनियु पुनः भत्तवन्नु कुट्टिदनु. हसिवॆयु मुद्गलन समभावनॆयन्नु कॆडिसलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निराहारस्तु स मुनिरुञ्छमार्जयते पुनः।  
@@ -492,6 +580,11 @@ Thereupon, without partaking any food himself, the sage Mudgala again became eng
 <details><summary>Ganguli</summary>
 
 Hunger could not disturb his equanimity. Nor could anger, nor guile, nor a sense of degradation, nor agitation, enter into the heart of that best of Brahmanas leading the Unchha mode of life along with his son and his wife.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मक्कळु-पत्नियॊंदिगॆ भत्त कुट्टुत्तिद्द आ द्विजोत्तमनन्नु क्रोधवागली, मात्सर्यवागली, अपमानवागली, संभ्रमवागली, हॊगलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -524,6 +617,11 @@ Hunger could not disturb his equanimity. Nor could anger, nor guile, nor a sense
 In this way, Durvasa having made up his mind, during successive seasons presented himself for six several times before that best of sages living according to the Unchha mode; yet that Muni could not perceive any agitation in Mudgala's heart; and he found the pure heart of the pure-souled ascetic always pure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्वासनु निश्चयिसि कालक्कॆ तक्कंतॆ आरु ऋतुगळल्लि भत्तकुट्टुव धर्मदल्लि निरतनाद मुनिसत्तमनल्लिगॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तमुञ्छधर्माणं दुर्वासा मुनिसत्तमम्।  
@@ -543,6 +641,11 @@ In this way, Durvasa having made up his mind, during successive seasons presente
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ मुनियु अवन मनस्सिनल्लि स्वल्पवू विकारगळन्नु काणलिल्ल. आ शुद्धसत्वन निर्मल मनस्सु शुद्धवागिरुवुदन्ने नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -580,6 +683,11 @@ In this way, Durvasa having made up his mind, during successive seasons presente
 Thereupon, well-pleased, the sage addressed Mudgala, saying, There is not another guileless and charitable being like thee on earth. The pangs of hunger drive away to a distance the sense of righteousness and deprive people of all patience.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ मुनियु संतोषगॊंडु मुद्गलनिगॆ हेळिदनु: “निन्न समनाद मात्सर्यवर्जित दानियु ई लोकदल्लि इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच ततः प्रीतः स मुनिर्मुद्‌गलं ततः।  
@@ -603,6 +711,11 @@ Thereupon, well-pleased, the sage addressed Mudgala, saying, There is not anothe
 <details><summary>Ganguli</summary>
 
 The tongue, loving delicacies, attracteth men towards them. Life is sustained by food. The mind, moreover, is fickle, and it is hard to keep it in subjection.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हसिवॆयु धर्मसंज्ञॆयन्नु मत्तु धैर्यवन्नु बहुदूर बिसाडुत्तदॆ. विषयानुसरिणी नालिगॆयु रुचियिंद आकर्शितगॊळ्ळुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -635,6 +748,11 @@ The tongue, loving delicacies, attracteth men towards them. Life is sustained by
 The concentration of the mind and of the senses surely constitutes ascetic austerities. It must be hard to renounce in a pure spirit a thing earned by pains.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्राणवु आहारवन्नु अवलंबिसिदॆ. मनस्सु चंचल मत्तु अदन्नु निग्रहिसुवुदु कष्ट. मनस्सु मत्तु इंद्रियगळन्नु एकाग्रवागि इट्टुकॊळ्ळुवुदे तपस्सॆंदु निर्धरिसल्पट्टिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहारप्रभवाः प्राणा मनो दुर्निग्रहं चलम्।  
@@ -665,6 +783,11 @@ The concentration of the mind and of the senses surely constitutes ascetic auste
 Yet, O pious one, all this hath been duly achieved by thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रमदिंद संपादिसिदुदन्नु शुद्धमनस्सिनिंद त्यजिसुवुदु कष्ट. आदरू साधो! इवॆल्लवन्नू नीनु साधिसिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रमेणोपार्जितं त्यक्तुं दुःखं शुद्धेन चेतसा।  
@@ -691,6 +814,11 @@ Yet, O pious one, all this hath been duly achieved by thee.
 <details><summary>Ganguli</summary>
 
 In thy company we feel obliged and gratified. Self-restraint, fortitude, justice, control of the senses and of faculties, mercy, and virtue, all these are established in thee. Thou hast by the deeds conquered the different worlds and have thereby obtained admission into paths of beautitude.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न जॊतॆयल्लिरुवाग नावु संतोषपडुत्तेवॆ मत्तु अनुगृहीतरागिद्देवॆ ऎंदॆनिसुत्तदॆ. इंद्रियगळ मेलिन जय, धैर्य, हंचिकॊळ्ळुविकॆ, दम, शम, दयॆ, सत्य, मत्तु धर्म ऎल्लवू निन्नल्लि नॆलसिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -731,6 +859,11 @@ Ah! even the dwellers of heaven are proclaiming thy mighty deeds of charity. O t
 [^g3_3_258_3_n1]: Naked.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु कर्मगळिंद लोकगळन्नु गॆद्दिद्दीयॆ मत्तु परम गतियन्नु पडॆदिद्दीयॆ. स्वर्गवासिगळू कूड निन्न दानवन्नु तुंबा हॊगळुत्तिद्दारॆ. सुचरितव्रत! सशरीरनागिये नीनु स्वर्गक्कॆ होगुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो दानं विघुष्टं ते सुमहत् स्वर्गवासिभिः।  
@@ -754,6 +887,11 @@ Ah! even the dwellers of heaven are proclaiming thy mighty deeds of charity. O t
 <details><summary>Ganguli</summary>
 
 "Whilst the Muni Durvasa was speaking thus, a celestial messenger appeared before Mudgala, upon a car yoked with swans and cranes, hung with a neat work of bells, scented with divine fragrance, painted picturesquely, and possessed of the power of going everywhere at will.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मुनि दुर्वासनु हीगॆ हेळुत्तिद्दंतॆये हंस सारसगळिंद कूडिद, किंकिणीजालमालॆगळिंद कूडिद, बण्णबण्णद, दिव्य सुगंधवन्नु सूसुव, बेकादल्लि होगबल्ल विमानदल्लि कुळितिद्द देवदूतनु मुद्गलन बळि बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -801,6 +939,11 @@ And he addressed the Brahmana sage, saying, 'O sage, do thou ascend into this ch
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु आ विप्रर्षिगॆ हेळिदनु: “निन्न कर्मगळिंद गळिसिरुव ई विमानवन्नेरु. मुने! परम संसिद्धियन्नु पडॆदिद्दीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवाच चैनं विप्रर्षिं विमानं कर्मभिर्जितम्।  
@@ -833,6 +976,13 @@ And he addressed the Brahmana sage, saying, 'O sage, do thou ascend into this ch
 "As the messenger of the gods was speaking thus, the sage told him, 'O divine messenger, I desire that thou mayst describe unto me the attributes of those that reside there. What are their austerities, and what their purposes?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळिद देवदूतनिगॆ ऋषियु केळिदनु: “निन्निंद स्वर्गनिवासिगळ गुणगळन्नु केळलु बयसुत्तेनॆ.
+
+देवदूतक! अल्लि वासिसुववर गुणगळेनु? अवर तपस्सेनु? अवर गुरिगळेनु? स्वर्गदल्लि स्वर्गसुखवॆंदरेनु? दोषगळेनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमेवंवादिनमृषिर्देवदूतमुवाच ह ।  
@@ -858,6 +1008,13 @@ And he addressed the Brahmana sage, saying, 'O sage, do thou ascend into this ch
 <details><summary>Ganguli</summary>
 
 And, O messenger of the gods, what constitutes happiness in heaven, and what are the disadvantages thereof? It is declared by virtuous men of good lineage that friendship with pious people is contracted by only walking with them seven paces.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! ऒळ्ळॆयवरॊंदिगॆ एळे हॆज्जॆगळन्नु जॊतॆयल्लि नडॆयुवुदरिंद मित्ररागुत्तारॆ ऎंदु कुलोचित संतरु हेळुत्तारॆ[^bmr_03_246_246_2]. मित्रत्ववन्नु गौरविसि नानु निन्नल्लि केळुत्तिद्देनॆ.
+
+[^bmr_03_246_246_2]: इदे अर्थबरुव मातु आरण्यक पर्वद अध्याय 281 रल्लि यम-सावित्री संवाददल्लि बरुत्तदॆ (प्राहुः सप्तपदं मित्रं बुधास्तत्त्वार्थदर्शिनः|)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -896,6 +1053,11 @@ And, O messenger of the gods, what constitutes happiness in heaven, and what are
 O lord, in the name of that friendship I ask thee, 'Do thou without hesitation tell me the truth, and that which is good for me now. Having heard thee, I shall, according to thy words, ascertain the course I ought to follow.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एनू विचारमाडदे अल्लि इद्दुदन्नु इद्दहागॆ ननगॆ यावुदु ऒळ्ळॆयदु ऎन्नुवुदन्नु हेळु. निन्न मातन्नु केळिद नंतर एनुमाडबेको अदन्नु माडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदत्र तथ्यं पथ्यं च तद् ब्रवीह्यविचारयन्।  
@@ -905,6 +1067,11 @@ O lord, in the name of that friendship I ask thee, 'Do thou without hesitation t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘इसके उत्तरमें जो सत्य एवं हितकर बात हो, उसे बिना किसी हिचकिचाहटके कहो। तुम्हारी बात सुनकर उसीके द्वारा मैं अपने कर्तव्यका निश्चय करूँगा’॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि व्रीहिद्रौणिकमाख्यान पर्वदल्लि मुद्गलोपाख्यानदल्लि इन्नूरानल्वत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "266 द्रौपदीका कोटिकास्यको 
 
 द्रौपदीका कोटिकास्यको उत्तर
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रौपदियु तन्न परिचय हेळिकॊंडु, बेटॆयाडलु होद पति पांडवरु हिंदिरुगुव समयवागिदॆयॆंदू, अवर आतिथ्यवन्नु स्वीकरिसि होगबेकॆंदू हेळुवुदु (1-9).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "266 द्रौपदीका कोटिकास्यको 
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, "The princess Draupadi, thus questioned by that ornament of Sivi's race, moved her eyes gently, and letting go her hold of the Kadamva blanch and arranging her silken apparel she said, I am aware, O prince, that it is not proper for a person like me to address you thus, but as there is not another man or woman here to speak with thee and as I am alone here just now, let me, therefore, speak.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग राजपुत्रि द्रौपदियु निधानवागि अवनन्नु नोडुत्ता, शाखॆयन्नु बिट्टु, तन्न कौशिकद उत्तरीयवन्नु ऒट्टुमाडिकॊंडु आ शिबिगळ प्रवरनु केळिदुदक्कॆ हेळिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नरेंद्रपुत्र! नन्नंथवळु उत्तरिसबारदॆंदु नानु बुद्धियिंद तिळिदुकॊंडिद्देनॆ. आदरॆ इल्लि निन्न प्रश्नॆगळिगॆ उत्तरिसुव - नरनागली नारियागली - बेरॆ यारू इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -97,6 +112,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Know, worthy sir, that being alone in this forest here, I should not speak unto thee, remembering the usages of my sex.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भद्र! नानॊब्बळे इल्लि इरुवुदरिंद नाने निनगॆ उत्तरवन्नु कॊडुत्तिद्देनॆ. तिळिदुको. अरण्यदल्लि नानॊब्बळे इरुवाग, स्वधर्मदल्लि निरतळागिरुव नानु निन्नॊडनॆ हेगॆ ताने संभाषिसलि?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -133,6 +153,11 @@ Know, worthy sir, that being alone in this forest here, I should not speak unto 
 I have learned, O Saivya, that thou art Suratha's son, whom people know by the name of Kotika. Therefore, on my part, I shall now tell thee of my relations and renowned race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु सुरथन पुत्रनॆंदू मत्तु जनरु निन्नन्नु कोटिकाश्यनॆंदु करॆयुत्तारॆंदू नानु बल्लॆ. शैब्य! आदुदरिंद नानु हागॆये नन्न बंधुगळ कुरितू हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानामि च त्वां सुरथस्य पुत्रं  
@@ -160,6 +185,11 @@ I have learned, O Saivya, that thou art Suratha's son, whom people know by the n
 <details><summary>Ganguli</summary>
 
 I am the daughter of king Drupada, and people know me by the name of Krishna, and I have accepted as my husbands, five persons of whom you may have heard while they were living at Kahandavaprastha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शैब्य! राज द्रुपदन मगळु नानु मत्तु कृष्णॆयॆंदु जनरु नन्नन्नु तिळिदिद्दारॆ. नानु ऐवरन्नु पतिगळन्नागि वरिसिद्देनॆ. अवरु खांडवप्रस्थदवरु. नीनु केळिरबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -196,6 +226,11 @@ I am the daughter of king Drupada, and people know me by the name of Krishna, an
 Those noble persons, viz., Yudhishthira, Bhimasena, Arjuna, and the two sons of Madri, leaving me here and having assigned unto themselves the four points of the horizon, have gone out on a hunting excursion. The king hath gone to the east, Bhimasena towards the south, Arjuna to the west, and the twin brothers towards the north! Therefore, do ye now alight and dismiss your carriages so that ye may depart after receiving a due welcome from them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर, भीमसेन, अर्जुन, मत्तु माद्रिय पुरुषप्रवीरराद इब्बरु मक्कळु. आ पार्थरु नन्नन्नु इल्लिये इरिसि नाल्कु दिक्कुगळल्लि विभजनॆगॊंडु बेटॆगॆंदु होगिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरो भीमसेनार्जुनौ च  
@@ -219,6 +254,11 @@ Those noble persons, viz., Yudhishthira, Bhimasena, Arjuna, and the two sons of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तरक्कॆ राज, दक्षिणक्कॆ भीमसेन, पूर्वक्कॆ जय मत्तु पश्चिमक्कॆ यमळरु होगिद्दारॆ. आ रथसत्तमरु हिंदिरुगि इल्लिगॆ बरुव समयवायितॆंदु ननगन्निसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +294,11 @@ Those noble persons, viz., Yudhishthira, Bhimasena, Arjuna, and the two sons of 
 The high-souled son of Dharma is fond of guests and will surely be delighted to see you!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु निम्मन्नु सम्मानिसिद नंतर निमगिष्टबंदल्लिगॆ होगि. वाहनगळन्नु बिच्चि कॆळगिळियिरि. महात्म धर्मसुतनु अतिथिगळन्नु बयसुत्तानॆ. निम्मन्नु इल्लि नोडि अवनु संतोषपडुत्तानॆ ऎन्नुवुदरल्लि संशयविल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्मानिता यास्यथ तैर्यथेष्टं  
@@ -283,6 +328,11 @@ The high-souled son of Dharma is fond of guests and will surely be delighted to 
 Having addressed Saivya's son in this way, the daughter of Drupada, with face beautiful as the moon, remembering well her husband's character for hospitality, entered her spacious cottage."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति शैभ्यात्मजनन्नु नंबि चंद्रमुखि द्रुपदात्मजॆयु हेळिदळु. ई अतिथिगळिगॆ स्वधर्मदंतॆ सत्करिसुव कुरितु योचिसुत्ता अवळु आ पुण्य पर्णकुटीरवन्नु प्रवेशिसिदळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावदुक्त्वा द्रुपदात्मजा सा  
@@ -294,6 +344,11 @@ Having addressed Saivya's son in this way, the daughter of Drupada, with face be
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 शिबिदेशके राजकुमार कोटिकास्यसे ऐसा कहकर वह चन्द्रमुखी द्रौपदी अपनी उत्तम पर्णशालाके भीतर चली गयी। ‘ये लोग हमारे अतिथि हैं’ ऐसा सोचकर उसे उनपर विश्वास हो गया था। अतः वह प्रसन्नतापूर्वक उनके आतिथ्यकी व्यवस्थामें लग गयी॥९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि द्रौपदीहरणपर्वदल्लि द्रौपदीवाक्यदल्लि इन्नूराऐवत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

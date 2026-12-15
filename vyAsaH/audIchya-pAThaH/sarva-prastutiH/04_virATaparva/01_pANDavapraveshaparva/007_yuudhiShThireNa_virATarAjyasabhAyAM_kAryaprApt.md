@@ -22,6 +22,11 @@ title_full = "007 युधिष्ठिरका राजसभामें 
 
 युधिष्ठिरका राजसभामें जाकर विराटसे मिलना और वहाँ आदरपूर्वक निवास पाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तन्न आस्थानवन्नु प्रवेशिसिद युधिष्ठिरनन्नु यारॆंदु राजा विराटनु तर्किसिदुदु (1-6). युधिष्ठिर-विराटर संभाषणॆ मत्तु युधिष्ठिरनु कंकनॆंब हॆसरिनल्लि विराटन आस्थानदल्लिरुवुदु (7-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -330,6 +335,11 @@ He approacheth me without any hesitation, even as an elephant in rut approacheth
 "And as the king was indulging in these thoughts, that bull among men, Yudhishthira, came before Virata and addressed him, saying, 'O great king, know me for a Brahmana who, having lost his all hath come to thee for the means of subsistence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर मॊदलु वैडूर्यरूपद चिन्नद दाळगळन्नु वस्त्रदल्लि कट्टि कंकुळल्लि इट्टुकॊंडु राज युधिष्ठिरनु सभॆयल्लि कुळितिद्द विराटन बळि बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विराटं प्रथमं युधिष्ठिरो  
@@ -375,6 +385,13 @@ He approacheth me without any hesitation, even as an elephant in rut approacheth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ नराधिप, राष्ट्रपति, यशस्विनि, महायश, कौरववंशवर्धन, महानुभाव, नरराजसत्कृतनु जयिसलसाध्य तीक्ष्णविषद सर्पदंतिद्दनु.
+
+अमररंतॆ बलदल्लि वीर्यवंतनू, रूपदल्लि कांतियुक्तनू आगिद्द आ महा नरर्षभनु भारि मोडगळिंद आवृत सूर्यनंतॆ मत्तु बूदिमुच्चिद कॆंडदंतिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नराधिपो राष्ट्रपतिं यशस्विनं  
@@ -414,6 +431,11 @@ He approacheth me without any hesitation, even as an elephant in rut approacheth
 <details><summary>Ganguli</summary>
 
 I desire, O sinless one, to live here beside thee acting under thy commands, O lord.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मोडमुसुकिद चंद्रनंतॆ हत्तिर बरुत्तिद्द आ पांडवनन्नु कंडु “मॊदलबारि सभॆयल्लि तोरिसिकॊंड इवनु यारु?” ऎंदु सभॆयल्लि कुळितिद्द मंत्रिद्विजरन्नु, सूतमुख्यरन्नु मत्तु इतर सभासदरन्नु केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -479,6 +501,11 @@ The king then, well-pleased, replied unto him saying, 'Thou art welcome.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“ई नरोत्तमनु द्विजनिरलार. इवनु राजनॆंदु नन्न अभिप्राय. आदरू इवनल्लि दासरिल्ल, रथविल्ल, कुंडलगळिल्ल! आदरॆ इवनु इंद्रनंतॆ हॊळॆयुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तु द्विजोऽयं भविता नरोत्तमः  
@@ -519,6 +546,11 @@ The king then, well-pleased, replied unto him saying, 'Thou art welcome.
 Do thou then accept the appointment thou seekest!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवनु मूर्धाभिषिक्तनागिद्दानॆंदु इवन शरीर लक्षणगळु नन्न मनस्सिगॆ सूचिसुत्तिवॆ. मदोत्कट आनॆयु तावरॆकॊळक्कॆ बरुवंतॆ इवनु निश्चिंतनागि नन्न कडॆ बरुत्तिद्दानॆ! ”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरीरलिङ्गैरुपसूचितो ह्ययं  
@@ -553,6 +585,11 @@ Do thou then accept the appointment thou seekest!'
 And having appointed the lion among kings in the post he had prayed for, king Virata addressed him with a glad heart, saying, 'O child, I ask thee from affection, from the dominions of what king dost thou come hither?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ नरर्षभ युदिष्ठिरनु हीगॆ तर्किसुत्तिरुव विराटनिगॆ हेळिदनु: “साम्राट! सर्ववन्नू कळॆदुकॊंडु जीवितार्थियागि बंदिरुव द्विजनॆंदु तिळि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वितर्कयन्तं तु नरर्षभस्तथा  
@@ -585,6 +622,11 @@ And having appointed the lion among kings in the post he had prayed for, king Vi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! अनघ! स्वतंत्रवागि इल्लि निन्नल्लि वासिसबयसुत्तेनॆ!” अनंतर संतोषगॊंड राजनु “स्वागत!” ऎंदु हेळि अवनन्नु परिग्रहिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -637,6 +679,11 @@ Tell me also truly what is thy name and family, and what thou hast a knowledge o
 [^g4_4_7_2_n1]: Kamachara is explained by Nilakantha thus, although in other places it bears a quite different meaning.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“मगू! प्रीतियिंद नानु निन्नन्नु केळुत्तिद्देनॆ - याव राजन नाडिनिंद नीनु इल्लिगॆ बंदिद्दीयॆ? निन्न निजवाद गोत्रवन्नू हॆसरन्नू, मत्तु नीनु माडलु याव उद्योगवन्नु बल्लॆ ऎन्नुवुदन्नू हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोत्रं च नामापि च शंस तत्त्वतः  
@@ -674,6 +721,11 @@ Tell me also truly what is thy name and family, and what thou hast a knowledge o
 Yudhishthira said, "My name is Kanka, and I am a Brahmana belonging to the family known by the name of Vaiyaghra. I am skilled in casting dice, and formerly I was a friend of Yudhishthira."
 
 Virata replied, "I will grant thee whatever boon thou mayst desire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “हिंदॆ नानु युधिष्ठिरन सखनागिद्दॆ. मत्तु वैयाघ्रपद गोत्रद ब्राह्मण. जूजिनल्लि दाळगळन्नु ऎसॆयुवुदरल्लि परिणितनागिद्देनॆ. विराट! कंक ऎंब हॆसरिनिंद करॆयल्पडुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -726,6 +778,11 @@ _युधिष्ठिरने कहा—_ महाराज विरा
 Do thou rule the Matsyas.--I shall remain in submission to thee. Even cunning gamblers are liked by me. Thou, on the other hand, art like a god, and deservest a kingdom."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विराटनु हेळिदनु: “अय्या! नीनु बयसिद वरवन्नु निनगॆ कॊडुत्तेनॆ. नानु निन्न वशनागिद्देनॆ. मत्स्यरन्नु आळु! धूर्त जूजुकोररु ननगॆ यावागलू प्रियरु. देवसदृशनाद नीनु राज्यक्कॆ अर्हनागिद्दीयॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददामि ते हन्त वरं यमिच्छसि  
@@ -765,6 +822,11 @@ _विराट बोले—_ ब्रह्मन्! मैं आपक�
 Yudhishthira said, "My first prayer, O lord of earth, is that I may not be involved in any dispute (on account of dice) with low people. Further, a person defeated by me (at dice) shall not be permitted to retain the wealth (won by me). Let this boon be granted to me through thy grace."
 
 Virata replied, "I shall certainly slay him who may happen to displease thee, and should be one of the twice-born ones, I shall banish him from my dominions. Let the assembled subjects listen!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “विशांपते! नन्निंद सोतवनु नन्नॊंदिगॆ ऎंदू जगळवाडबारदु मुत्तु गॆद्दवनु ऎंदू नन्निंद पणवन्नु केळबारदु! निन्न कृपॆयिंद ई वरवु नन्नदागलि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -809,6 +871,11 @@ _युधिष्ठिरने कहा—_ मत्स्यराज! �
 <details><summary>Ganguli</summary>
 
 Kanka is as much lord of this realm as I myself, Thou (Kanka) shalt be my friend and shalt ride the same vehicles as I. And there shall also be at thy disposal apparel in plenty, and various kinds of viands and drinks.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विराटनु हेळिदनु: निनगॆ अप्रियवागि नडॆदुकॊंडवरन्नु अवध्यरागिद्दरू कॊल्लुत्तेनॆ! अथवा अंथह द्विजरन्नु देशद हॊरहाकुत्तेनॆ! इल्लि नॆरॆदिरुव प्रजॆगळॆल्लरू केळिसिकॊळ्ळि! नानु ई देशक्कॆ हेगो हागॆ ई कंकनू प्रभु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -857,6 +924,11 @@ _विराट बोले—_ ब्रह्मन्! यदि कोई 
 And thou shalt look into my affairs, both internal and external. And for thee all my doors shall be open.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न सखनागिद्दु वाहनगळिगू, उत्तम वस्त्रगळिगू, बहळष्टु पान भोजनगळिगू नीनु नन्न सरिसमनागिरुवॆ. यावागलू नीनु नन्न ऒळगिन मत्तु हॊरगिन व्यवहारगळिगॆ साक्षियागिरुवॆ. निनगॆ नन्न द्वारवु तॆरॆदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समानयानो भवितासि मे सखा  
@@ -894,6 +966,11 @@ And thou shalt look into my affairs, both internal and external. And for thee al
 <details><summary>Ganguli</summary>
 
 When men out of employ or of strained circumstances will apply to thee, do thou at all hours bring their words unto me, and I will surely give them whatever they desire. No fear shall be thine as long as thou residest with me."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+एनू माडदॆयू तॊंदरॆगॊळगादवरु निन्नल्लि हेळिकॊंडरॆ आ मातुगळन्नु ननगॆ यावगलू नीनु हेळबेकु. आग नानु ऎल्लवन्नू कॊडुत्तेनॆ ऎन्नुवुदरल्लि संशयविल्लदिरलि. नन्न सन्निधियल्लि निनगॆ भयवॆन्नुवुदिरुवुदिल्ल.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -988,6 +1065,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Nor could any one discover him as he lived there."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ आ वीर नरर्षभनु विराटराजनन्नु सेरि वरवन्नु पडॆदु परम गौरवदिंद सुखियागि वासिसिदनु. अवन कुरितु यारिगू एनू तिळियलिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स लब्ध्वा तु वरं समागमं  
@@ -999,6 +1081,11 @@ Nor could any one discover him as he lived there."
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 धीर स्वभाववाले नरश्रेष्ठ युधिष्ठिर उस समय राजा विराटके साथ इस प्रकार अच्छे ढंगसे मिलकर और उनके द्वारा परम आदर-सत्कार पाकर वहाँ सुखपूर्वक रहने लगे। उनका वह चरित्र किसीको भी मालूम नहीं हुआ॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद विराटपर्वदल्लि वैराटपर्वदल्लि पुरप्रवेशदल्लि युधिष्ठिरप्रवेशवॆन्नुव आरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

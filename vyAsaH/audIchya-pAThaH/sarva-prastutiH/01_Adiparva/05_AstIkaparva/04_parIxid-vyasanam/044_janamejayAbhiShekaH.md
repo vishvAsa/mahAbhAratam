@@ -18,6 +18,11 @@ title_full = "044 जनमेजयका राज्याभिषेक औ
 
 जनमेजयका राज्याभिषेक और विवाह
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जनमेजयन पट्टाभिषेक मत्तु विवाह (1-10).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "044 जनमेजयका राज्याभिषेक औ
 <details><summary>Ganguli</summary>
 
 (Astika Parva continued)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “सर्पवु सुत्तिहाकिकॊंड अवनन्नु नोडिद मंत्रिगळॆल्लरू विवर्णवदनरागि दुःखपीडितरागि रोदिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 "And the mansion in which the king was living blazed up with Takshaka's poison.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन अट्टहासवन्नु केळिद मंत्रिगळु ऎल्लकडॆ पलायन माडतॊडगिदरु. शोकपरायणरागि ओडुत्तिरुवाग अवरु आ अद्भुत नाग पन्नगश्रेष्ठ तक्षकनु आकाशवन्नु सीळुत्तिरुवंतॆ पद्मवर्चस रेखॆयन्नुंटुमाडुत्ता होगुवुदन्नु कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तु नादं ततः श्रुत्वा मन्त्रिणस्ते प्रदुद्रुवुः।  
@@ -104,6 +119,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 <details><summary>Ganguli</summary>
 
 And the king's councillors, on beholding it, fled away in all directions. And the king himself fell down, as if struck by lightning.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ गृहवु सर्पद विषाग्नियिंद हत्ति उरियतॊडगितु. मिंचु हॊडॆदवनंतॆ कॆळगुरुळिद राजनन्नु अल्लिये बिट्टु भयदिंद अवरॆल्लरू दिक्कुपालादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -150,6 +170,13 @@ And the king's councillors, on beholding it, fled away in all directions. And th
 "And when the king was laid low by Takshaka's poison, his councillors with the royal priest--a holy Brahmana--performed all his last rites. All the citizens, assembling together, made the minor son of the deceased monarch their king. And the people called their new king, that slayer of all enemies, that hero of the Kuru race, by the name of Janamejaya. And that best of monarchs, Janamejaya, though a child, was wise in mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति राजनु तक्षकन तेजस्सिनिंद हतनाद नंतर आ नृपन मंत्रिगळु - पुण्य द्विजरु मत्तु राजपुरोहितरॊंदिगॆ - अवन ऎल्ल परलोकसत्क्रियॆगळन्नू नॆरवेरिसिदरु.
+
+सर्व पुरवासि जनरू सेरि अवन बालक मगनन्नु राजनन्नागि माडिदरु. शत्रुघाति कुरुप्रवीर नृपनन्नु जनरु जनमेजयनॆंदु करॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो नृपे तक्षकतेजसा हते  
@@ -191,6 +218,11 @@ And the king's councillors, on beholding it, fled away in all directions. And th
 And with his councillors and priest, the eldest son Parikshita, that bull amongst the Kurus, ruled the kingdom like his heroic great-grand-father (Yudhishthira).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बालकनागिद्दरू आ नृपोत्तमनु विवेकियू बुद्धिवंतनू आगिद्दनु. अवन मंत्रि मत्तु पुरोहितरॊडनॆ कुरुपुंगवाग्रजनु तन्न वीर प्रपितामहनंतॆ राज्यवन्नु आळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स बाल एवार्यमतिर्नृपोत्तमः  
@@ -223,6 +255,11 @@ And with his councillors and priest, the eldest son Parikshita, that bull amongs
 <details><summary>Ganguli</summary>
 
 And the ministers of the youthful monarch, beholding that he could now keep his enemies in check, went to Suvarnavarman, the king of Kasi, and asked him his daughter Vapushtama for a bride.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु तन्न शत्रुगळन्नु तडॆगट्टबल्ल ऎन्नुवुदन्नु नोडिद नृपन मंत्रिगळु काशीराज सुवर्णवर्मन मगळु वपुष्ठमॆयन्नु अवनिगॆ वधुवागि केळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -259,6 +296,11 @@ And the ministers of the youthful monarch, beholding that he could now keep his 
 And the king of Kasi, after due inquiries, bestowed with ordained rites, his daughter Vapushtama on that mighty hero of Kuru race. And the latter, receiving his bride, became exceedingly glad. And he gave not his heart at any time to any other woman. And gifted with great energy, he wandered in pursuit of pleasure, with a cheerful heart, on expanses of water and amid woods and flowery fields.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धार्मिकवागि अवनन्नु परीक्षिसि राजनु कुरुप्रवीरनिगॆ वपुष्टमॆयन्नु कॊट्टनु. अवळन्नु पडॆद अवनू कूड संतसगॊंडनु. इदक्कू मॊदलु अवनु तन्न मनस्सन्नु यारिगू कॊट्टिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स राजा प्रददौ वपुष्टमां  
@@ -286,6 +328,11 @@ And the king of Kasi, after due inquiries, bestowed with ordained rites, his dau
 <details><summary>Ganguli</summary>
 
 And that first of monarchs passed his time in pleasure as Pururavas of old did, on receiving the celestial damsel Urvasi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ वीर्यवंतनु सरोवर मत्तु पुष्पभरित वनगळल्लि प्रसन्न मनस्कनागि विहरिसिदनु. हिंदॆ पुरूरवनु ऊर्वशियन्नु हॊंदि हेगॆ आनंदवन्नु अनुभविसिदनो हागॆ अवनू सुखवन्नु अनुभविसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -323,6 +370,11 @@ And that first of monarchs passed his time in pleasure as Pururavas of old did, 
 Herself fairest of the fair, the damsel Vapushtama too, devoted to her lord and celebrated for her beauty having gained a desirable husband, pleased him by the excess of her affection during the period he spent in the pursuit of pleasure.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अतीव सुंदरि वपुष्टमॆयादरू तन्न हागॆये रूपवंतनाद भूमिप श्रेष्ठ पतियन्नु पडॆदु अधिक प्रेमदिंद अवनन्नु संतोषगॊळिसिदळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वपुष्टमा चापि वरं पतिव्रता  
@@ -334,6 +386,11 @@ Herself fairest of the fair, the damsel Vapushtama too, devoted to her lord and 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वपुष्टमा पतिव्रता थी। उसका रूपसौन्दर्य सर्वत्र विख्यात था। वह राजाके अन्तःपुरमें सबसे सुन्दरी रमणी थी। राजा जनमेजयको पतिरूपमें प्राप्त करके वह विहारकालमें बड़े अनुरागके साथ उन्हें आनन्द प्रदान करती थी॥११॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि जनमेजयराज्याभिषेक ऎन्नुव नल्वत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "206 कौशिक ब्राह्मण और पतिव�
 
 कौशिक ब्राह्मण और पतिव्रताके उपाख्यानके अन्तर्गत ब्राह्मणोंके धर्मका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मरद कॆळगॆ कुळितु वेदाध्ययन माडुवाग तन्न मेलॆ पिष्टवन्नु हाकितॆंदु कुपितनागि कौशिक ब्राह्मणनु बलाका पक्षियन्नु केवल योचनॆयन्नु प्रयोगिसि कॊंदु, आमेलॆ संतापगॊंडिदुदु (1-6). भिक्षॆबेडलु होदाग गृहिणियोर्वळु निल्लु ऎंदु कौशिकनन्नु निल्लिसि, अष्टरल्लिये हसिदु मनॆगॆ बंद गंडनन्नु उपचरिसुवाग ब्राह्मणनन्नु मरॆतद्दु (7-15). नॆनपु बंदाग भिक्षवन्नु नीडलु बंद गृहिणिय मेलॆ कौशिकनु ब्राह्मणनन्नु निर्लक्षिसिदुदक्कॆ कुपितनागुवुदु (16-22). ब्रह्मवादिगळु कोपगॊंडाग मत्तु प्रसन्नरादाग महा प्रभावशालिगळॆंदु तिळिदुकॊंडिद्दरू तनगॆ पतिशुश्रूषॆये परम धर्मवॆंदू, अदरिंद कौशिकनु पक्षियॊंदन्नु कोपदिंद सायिसिद विषयवन्नू बल्लॆ ऎंदु गृहिणियु उत्तरिसुवुदु (23-30); बाह्मणर गुणलक्षणगळन्नु वर्णिसि, मिथिलॆयल्लिरुव व्याधनॊब्बनु धर्मद मार्गवन्नु तोरिसुत्तानॆ ऎंदु हेळिदुदु (31-44).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "206 कौशिक ब्राह्मण और पतिव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “भारत! ओर्व द्विजातिप्रवर, वेदध्यायी, तपोधन, धर्मशील कौशिक ऎंब हॆसरिन तपस्वियिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,11 @@ _मार्कण्डेयजी कहते हैं—_ भरतनन
 "Markandeya said, 'There was, O Bharata, a virtuous ascetic of the name of Kausika and endued with wealth of asceticism and devoted to the study of the Vedas, he was a very superior Brahmana and that best of Brahmanas studied all the Vedas with the Angas and the Upanishadas and one day he was reciting the Vedas at the foot of a tree and at that time there sat on the top of that tree a female crane and that she-crane happened at that time to befoul the Brahmana's body and beholding that crane the Brahmana became very angry and thought of doing her an injury and as the Brahmana cast his angry glances upon the crane and thought also of doing her an injury, she fell down on the ground and beholding the crane thus fallen from the tree and insensible in death, the Brahmana was much moved by pity and the regenerate one began to lament for the dead crane saying, 'Alas, I have done a bad deed, urged by anger and malice!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ द्विजसत्तमनु उपनिषत्तुगळॊंदिगॆ वेदगळन्नु तिळिदुकॊंडिद्दनु. ऒम्मॆ अवनु ऒंदु मरद कॆळगॆ वेदगळन्नु उच्चरिसुत्ता निंतिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साङ्गोपनिषदो वेदानधीते द्विजसत्तमः ।  
@@ -78,6 +93,11 @@ _मार्कण्डेयजी कहते हैं—_ भरतनन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ वृक्षद मेलॆ ऒंदु हॆण्णु बलाका पक्षियु कुळितित्तु. अदु ब्राह्मणन मेलॆ पिष्टवन्नु हाकितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -105,6 +125,11 @@ _मार्कण्डेयजी कहते हैं—_ भरतनन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग कृद्धनाद द्विजनु अदन्नु नोडि, आ बलाकद मेलॆ क्रोधयुक्तवाद योचनॆयन्नु प्रयोगिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -137,6 +162,11 @@ _मार्कण्डेयजी कहते हैं—_ भरतनन
 <details><summary>Ganguli</summary>
 
 "Markandeya continued, 'Having repeated these words many times, that learned Brahmana entered a village for procuring alms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृपते! विप्रन आ योचनॆय पॆट्टु तिंद बलाकवु नॆलदमेलॆ बिद्दितु. सत्तु अचेतसवागि बिद्दिद्द अदन्नु नोडि द्विजनु कारुण्यदिंद संतप्तनागि शोकिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -180,6 +210,15 @@ _मार्कण्डेयजी कहते हैं—_ भरतनन
 And, O bull of the Bharata race, in course of his eleemosynary round among the houses of persons of good lineage, the Brahmana entered one such house that he knew from before. And as he entered the house, he said, 'Give'. And he was answered by a female with the word, 'Stay'.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“रागद्वेषगळ बलक्कॆ बंदु नानु अकार्यवन्नु माडिबिट्टॆ!” ऎंदु बहुबारि हेळिकॊळ्ळुत्ता आ विद्वांसि संश्रितनु ग्रामक्कॆ भिक्षॆ बेडलु होदनु.
+
+भरतर्षभ! ग्रामदल्लि शुचियाद कुलगळन्नु सुत्ताडिकॊंडु हिंदॆ भेटिकॊट्टिद्द कुलवन्नु प्रवेशिसिदनु.
+
+“देहि!” ऎंदु बेडुत्ता निंतिद्द अवनिगॆ “निल्लु!” ऎंदु स्त्रीयु हेळि, आ कुंटुंबिनियु पात्रॆयन्नु तॊळॆयतॊडगिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा बहुशो विद्वान् ग्रामं भैक्ष्याय संश्रितः।  
@@ -206,6 +245,11 @@ _मार्कण्डेयजी कहते हैं—_ भरतश्
 <details><summary>Ganguli</summary>
 
 And while the housewife was engaged, O king, in cleaning the vessel from which alms are given, her husband, O thou best of the Bharatas, suddenly entered the house, very much afflicted with hunger.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! भरतसत्तम! इदे समयदल्लि तुंबा हसिवॆयिंद बळलिद अवळ पतियु अवसरदल्लि प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -239,6 +283,11 @@ And while the housewife was engaged, O king, in cleaning the vessel from which a
 <details><summary>Ganguli</summary>
 
 The chaste housewife beheld her husband and disregarding the Brahmana, gave her lord water to wash his feet and face and also a seat and after that the black-eyed lady, placing before her lord savoury food and drink, humbly stood beside him desirous of attending to all his wants.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पतियन्नु नोडि आ साध्वियु ब्राह्मणनन्नु मरॆतुबिट्टळु. गंडनिगॆ पाद्य आचमनीयगळन्नू आसनवन्नु नीडिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -275,6 +324,11 @@ The chaste housewife beheld her husband and disregarding the Brahmana, gave her 
 And, O Yudhishthira, that obedient wife used every day to eat the orts of her husband's plate and, always conducting herself in obedience to the wishes of the lord, that lady ever regarded her husband, and all her heart's affections inclined towards her lord.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ कप्पुकण्णिनवळु विनयदिंद आहार-भक्षगळिंद मत्तु सुमधुर मातुगळिंद तन्न पतिय सेवॆगळन्नु माडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहारेणाथ भक्ष्यैश्च भोज्यैः सुमधुरैस्तथा।  
@@ -295,6 +349,11 @@ And, O Yudhishthira, that obedient wife used every day to eat the orts of her hu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! नित्यवू अवळु पतियु तिंदु बिट्टुदुदन्नु तिन्नुत्तिद्दळु. पतियु देवरॆंदु तिळिदु पतिय मनस्सिनंतॆ नडॆदुकॊळ्ळुत्तिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवतं च पतिं मेने भर्तुश्चित्तानुसारिणी।  
@@ -314,6 +373,13 @@ And, O Yudhishthira, that obedient wife used every day to eat the orts of her hu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कर्मदल्लियागली मनस्सिनल्लियागली अवळु अवन मॊदलु उण्णुत्तिरलिल्ल; अवळु ऎल्ल भावगळल्लि पतिय सेवॆमाडुवुदरल्लि आनंद हॊंदुत्तिद्दळु.
+
+ऒळ्ळॆय नडतॆय, शुचि, दक्षॆयागिद्दु, कुटुंबद हितैषिणियागिद्दु अवळु सततवू तन्न पतिय ऒळितिगागि नडॆदुकॊळ्ळुत्तिद्दळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +413,11 @@ And, O Yudhishthira, that obedient wife used every day to eat the orts of her hu
 Of various and holy behaviour and skilful in all domestic duties and attentive to all her relatives, she always did what was agreeable and beneficial to her husband and she also, with rapt senses attended to the worship of the gods and the wants of guests and servants and her mother-in-law and father-in-law.
 
 "And while the lady of handsome eyes was still engaged in waiting upon her lord, she beheld that Brahmana waiting for alms and beholding him, she remembered that she had asked him to wait. And remembering all this, she felt abashed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सततवू इंद्रियगळन्नु नियंत्रणदल्लिट्टुकॊंडु अवळु देवतॆगळ, अतिथिगळ, पतिय, अत्तॆमावंदिर सेवॆयल्लि नित्यवू निरतळागिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -383,6 +454,11 @@ And then that chaste woman possessed of great fame, took something for alms and 
 "Markandeya continued, 'O lord of men beholding that Brahmana filled with wrath and blazing with his energy, that chaste woman began to conciliate him and said, 'O learned one, it behoveth thee to forgive me. My husband is my supreme god. He came hungry and tired and was being served and waited upon by me.' Hearing this, the Brahmana said, 'With thee Brahmanas are not worthy of superior regard. Exaltest thou thy husband above them?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग पतिसेवॆयन्नु माडुत्तिद्द आ शुभेक्षणॆयु भिक्षॆयन्नु बेडि निंतिद्द आ ब्राह्मणनन्नु नोडि नॆनपिसिकॊंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा ब्राह्मणं तदा दृष्ट्वा संस्थितं भैक्ष्यकाङ्क्षिणम्।  
@@ -408,6 +484,11 @@ And then that chaste woman possessed of great fame, took something for alms and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! आग आ यशस्विनी साध्वियु नाचिकॊंडु विप्रनिगॆ भिक्षवन्नु तॆगॆदुकॊंडु हॊरबंदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -446,6 +527,11 @@ And then that chaste woman possessed of great fame, took something for alms and 
 Leading a domestic life, dost thou disregard Brahmanas?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “वरांगने! इदेनायितु? ननगॆ निल्ललु हेळि, होगु ऎंदू हेळदे, तडमाडिदॆ!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमिदं भवति त्वं मां तिष्ठेत्युक्त्वा वराङ्गने।  
@@ -476,6 +562,11 @@ _उसे देखकर ब्राह्मणने कहा—_ सु�
 Indra himself boweth down unto them, what shall I say of men on earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “मनुष्येंद्र! क्रोधसंतप्तनाद ब्राह्मणनु तेजस्सिनिंद सुट्टुबिडुवनो ऎंदु अवळन्नु नोडलु, साध्वियु सांत्वनद मातुगळन्नाडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणं क्रोधसंतप्तं ज्वलन्तमिव तेजसा।  
@@ -500,6 +591,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“विप्र! क्षमिसबेकु. ननगॆ नन्न पतियु महा देवतॆ. अवनू कूड हसिदिद्द, बळलिद्द. अवनिगॆ नानु शुश्रूषॆ माडुत्तिद्दॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -537,6 +633,11 @@ _स्त्री बोली—_ विद्वत्! क्षमा क�
 Proud woman, dost thou not know it, hast thou never heard it, that the Brahmanas are like fire and may consume the entire earth?' At these words of that Brahmana the woman answered, 'I am no she-crane, O regenerate Rishi! O thou that art endued with the wealth of asceticism, cast off this anger of thine. Engaged as thou are, what canst thou do to me with these angry glances of thine?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “ब्राह्मणरु हॆच्चिनवरल्लवे? नीनु निन्न पतियन्नु हॆच्चिनवनन्नागि माडिबिट्टॆयल्ल! गृहस्थ धर्मदल्लिद्दुकॊंडु नीनु ब्राह्मणनन्नु कीळागि माडिबिट्टॆयल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणा न गरीयांसो गरीयांस्ते पतिः कृतः।  
@@ -557,6 +658,11 @@ _तब ब्राह्मण बोला—_ क्या ब्राह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रने अवनिगॆ तलॆबागुवाग भुवियल्लिरुव मनुष्यरेनु? अवलिप्ते! निनगॆ इदु तिळिदिल्लवे? हिरियरिंद इदन्नु नीनु केळिल्लवे? अग्नियंतॆ ब्राह्मणरु इडी भूमियन्ने सुडबल्लरु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -596,6 +702,11 @@ _तब ब्राह्मण बोला—_ क्या ब्राह�
 I do not disregard Brahmanas. Endued with great energy of soul, they are like unto the gods themselves. But, O sinless one, this fault of mine it behoveth thee to forgive.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयु हेळिदळु: “विप्र! अनघ! नानु देवसमराद मनस्वि विप्ररन्नु कीळागि नोडुत्तिल्ल! ई अपराधवन्नु क्षमिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं बलाका विप्रर्षे त्यज क्रोधं तपोधन ॥ २३ ॥  
@@ -631,6 +742,11 @@ _स्त्री बोली—_ तपोधन! क्रोध न कर
 I know the energy and high dignity of Brahmanas that are possessed of wisdom. The waters of the ocean have been made brackish and undrinkable by the wrath of the Brahmanas. I know also the energy of Munis of souls under complete control and endued with blazing ascetic merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धीमंत महाभाग्य विप्रर तेजस्सन्नु तिळिदिद्देनॆ. क्रोधदिंद अवरु सागरवन्नु उप्पागि, कुडियलु अयोग्यवागि माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपराधमिमं विप्र क्षन्तुमर्हसि मेऽनघ।  
@@ -655,6 +771,11 @@ I know the energy and high dignity of Brahmanas that are possessed of wisdom. Th
 <details><summary>Ganguli</summary>
 
 The fire of their wrath to this day hath not been extinguished in the forest of Dandaka.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये दीप्ततपस्विगळ, भावितात्म मुनिगळ क्रोधाग्नियु इंदू कूड दंडकदल्लि आरदे उरियुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -687,6 +808,11 @@ The fire of their wrath to this day hath not been extinguished in the forest of 
 <details><summary>Ganguli</summary>
 
 It was for his having disregarded the Brahmanas that the great Asura--the wicked and evil-minded Vatapi was digested when he came in contact with Agastya. It hath been heard by us that the powers and merits of high-souled Brahmanas are great. But, O Brahmana, as regenerate ones of high souls are great in wrath, so are they equally great in forgiveness. Therefore, O sinless one, it behoveth thee to forgive me in the matter of this my offence. O Brahmana, my heart inclineth to that merit which springeth from the service of my husband, for I regard my husband as the highest among all the gods. O best of Brahmanas, I practise that virtue which consists in serving my husband whom I regard as the highest Deity. Behold, O regenerate one, the merit that attaches to the service of one's husband!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरन्नु पीडिसुत्तिद्द दुरात्म क्रूर महासुर वातापियू कूड अगस्त्यमुनिगळिंद जीर्णगॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -726,6 +852,11 @@ It was for his having disregarded the Brahmanas that the great Asura--the wicked
 I know that thou hast burnt a she-crane with thy wrath!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! ब्रह्मवादिगळ बहळष्टु प्रभावगळ कुरितु केळिद्देवॆ. आ महात्मर क्रोधदष्टे प्रसादवू तुंबा फलवन्नीयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुप्रभावाः श्रूयन्ते ब्राह्मणानां महात्मनाम् ॥ २८ ॥  
@@ -760,6 +891,11 @@ I know that thou hast burnt a she-crane with thy wrath!
 But, O best of regenerate ones, the anger that a person cherishes is the greatest of foes which that person hath.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! अनघ! ई अतिक्रमवन्नु क्षमिसबेकु. द्विज! पतिशुश्रूषवे नन्न धर्मवॆंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतिशुश्रूषया धर्मो यः स मे रोचते द्विज।  
@@ -779,6 +915,13 @@ But, O best of regenerate ones, the anger that a person cherishes is the greates
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल देवतॆगळल्लियू कूड पतियु नन्न परम देवतॆ. द्विजोत्तम! एनन्नू बिडदे अवन धर्मवन्नु नानु माडुत्तेनॆ.
+
+ब्राह्मण! पतिय शुश्रूषॆय फलवु ऎंथहुदॆंदु नोडु! निन्न रोषदिंद बलाक पक्षियॊंदु सुट्टुहोयितॆंदु ननगॆ तिळिदिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -810,6 +953,11 @@ But, O best of regenerate ones, the anger that a person cherishes is the greates
 The gods know him for a Brahmana who hath cast off anger and passion. The gods know him for a Brahmana who always speaketh the truth here, who always gratifieth his preceptor, and who, though injured himself, never returneth the injury. The gods know him for a Brahmana who hath his senses under control, who is virtuous and pure and devoted to the study of the Vedas, and who hath mastery over anger and lust.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! क्रोधवु मनुष्यर शरीरदल्लिरुव शत्रु. क्रोध मोहगळन्नु त्यजिसिदवनन्नु देवतॆगळु ब्राह्मणनॆंदु तिळियुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलाका हि त्वया दग्धा रोषात् तद् विदितं मया।  
@@ -839,6 +987,11 @@ The gods know him for a Brahmana who hath cast off anger and passion. The gods k
 <details><summary>Ganguli</summary>
 
 The gods know him for a Brahmana who, cognisant of morals and endued with mental energy, is catholic in religion and looketh upon all equal unto himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारु सत्यवन्ने मातनाडुत्तारो, गुरुवन्नु संतोषपडिसुत्तारो, मत्तु हिंसॆयन्नु हिंसॆयिंद उत्तरिसुवुदिल्लवो अंथवरन्नु देवतॆगळु ब्राह्मणरॆंदु तिळियुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -873,6 +1026,11 @@ The gods know him for a Brahmana who, cognisant of morals and endued with mental
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जितेंद्रियरन्नु, धर्मपररन्नु, स्वाध्यायनिरतरन्नु, शुचियागिरुववरन्नु, मत्तु कामक्रोधगळन्नु वशदल्लिट्टुकॊंडवरन्नु देवतॆगळु ब्राह्मणरॆंदु तिळिदिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जितेन्द्रियो धर्मपरः स्वाध्यायनिरतः शुचिः ॥ ३४ ॥  
@@ -904,6 +1062,11 @@ The gods know him for a Brahmana who, cognisant of morals and endued with mental
 The gods know him for a Brahmana who studieth himself and teacheth others, who performeth sacrifices himself and officiateth at the sacrifices of others, and who giveth away to the best of his means.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोकगळन्नु तन्नंतये काणुव, मनस्वि, धर्मज्ञ, सर्वधर्मगळन्नू प्रीतिसुववनन्नु देवतॆगळु ब्राह्मणनॆंदु तिळिदिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य चात्मसमो लोको धर्मज्ञस्य मनस्विनः ॥ ३५ ॥  
@@ -929,6 +1092,11 @@ The gods know him for a Brahmana who studieth himself and teacheth others, who p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कलिसुव मत्तु कलियुव, यज्ञगळन्नु माडुव मत्तु माडिसुव, शक्तियिद्दष्टु दानमाडुववनन्नु देवतॆगळु ब्राह्मणनॆंदु तिळिदिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -961,6 +1129,11 @@ The gods know him for a Brahmana who studieth himself and teacheth others, who p
 The gods know that bull among the regenerate ones for a Brahmana who, endued with liberality of soul, practiseth the Brahmacharya vow and is devoted to study,--in fact who is vigilantly devoted to the study of the Vedas. Whatever conduceth to the happiness of the Brahmanas is always recited before these.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मचारियागिद्दु कॊंडु, वेदगळन्नु अध्ययन माडुव, स्वाध्यायदल्लि अप्रमत्तनागदे इरुव द्विजोत्तमनन्नु देवतॆगळु ब्राह्मणनॆंदु तिळिदिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मचारी वदान्यो योऽधीयीत द्विजपुङ्गवः ॥ ३७ ॥  
@@ -986,6 +1159,11 @@ The gods know that bull among the regenerate ones for a Brahmana who, endued wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरिगॆ कुशलवादुदेनॆंदु अवरे हेळुत्तारॆ. सत्यदल्लिये व्यवहरिसुव अवर मनस्सु सुळ्ळिनल्लि संतोष हॊंदुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1018,6 +1196,11 @@ The gods know that bull among the regenerate ones for a Brahmana who, endued wit
 Ever taking pleasure in truth, the hearts of such men never find joy in untruth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! ब्राह्मणर संपत्तु अवर स्वाध्याय, दम, आर्जव, मत्तु शाश्वतवाद इंद्रियगळ निग्रहगळॆंदु हेळुत्तारॆ. धर्मविदरु सत्य मत्तु आर्जवगळु परम धर्मवॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मं तु ब्राह्मणस्याहुः स्वाध्यायं दममार्जवम् ॥ ३९ ॥  
@@ -1048,6 +1231,11 @@ Ever taking pleasure in truth, the hearts of such men never find joy in untruth.
 <details><summary>Ganguli</summary>
 
 O thou best of regenerate ones, it hath been said that the study of the Vedas, tranquillity of soul, simplicity of behaviour, and repression of the senses, constitute the eternal duties of the Brahmana. Those cognisant with virtue and morals have said that truth and honesty are the highest virtue. Virtue that is eternal is difficult of being understood. But whatever it is, it is based on truth. The ancients have declared that virtue dependeth on sruti. But, O foremost of regenerate ones, virtue as exposed in sruti appears to be of various kinds. It is, therefore, too subtle of comprehension. Thou, O holy one, art cognisant of virtue, pure, and devoted to the study of the Vedas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शाश्वतवाद धर्मवन्नु तिळिदुकॊळ्ळुवुदु कष्ट. अदु सत्यदल्लि प्रतिष्ठितवागिदॆ. धर्मवु श्रुतिप्रमाणवागिरबेकॆंदु वृद्धरु उपदेशिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1087,6 +1275,11 @@ O thou best of regenerate ones, it hath been said that the study of the Vedas, t
 <details><summary>Ganguli</summary>
 
 I think, however, O holy one, that thou dost not know what virtue in reality is.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! बहुबारि धर्मवु सूक्ष्मवॆंदु तोरुत्तदॆ. नीनादरो शुचियागिद्दु स्वाध्यायदल्लि निरतनागिद्दु धर्मवन्नु तिळिदुकॊंडिद्दीयॆ. भगवन्! आदरू नीनु धर्मवन्नु निजवागि तिळिदुकॊंडिल्लवॆंदु ननगन्निसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1154,6 +1347,11 @@ Repairing to the city of Mithila, enquire thou of a virtuous fowler there, if in
 There liveth in Mithila a fowler who is truthful and devoted to the service of his parents and who hath senses under complete control.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातापितृगळ सेवानिरतनाद, सत्यवादी, जितेंद्रिय व्याधनॊब्बनु मिथिलॆयल्लि वासिसुत्तानॆ. अवनु निनगॆ धर्मगळन्नु तोरिसिकॊडुत्तानॆ. द्विजोत्तम! निनगिष्टवादरॆ अल्लिगॆ होगु. निनगॆ मंगळवागलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातापितृभ्यां शुश्रूषुः सत्यवादी जितेन्द्रियः ॥ ४४ ॥  
@@ -1186,6 +1384,11 @@ There liveth in Mithila a fowler who is truthful and devoted to the service of h
 <details><summary>Ganguli</summary>
 
 Even he will discourse to thee on virtue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनिंदित! नानु हॆच्चागिये मातनाडिद्दिद्दरॆ अवॆल्लवन्नू क्षमिसबेकु. याकॆंदरॆ धर्मविदुष जनरिगॆ स्त्रीयरु अवध्यरल्लवे?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1230,6 +1433,11 @@ Blessed be thou, O best of regenerate ones, if thou likest, repair thither. O fa
 "Markandeya continued, 'Dismissed by her, Kausika, that best of regenerate ones, left her house, and, reproaching himself, returned to his own abode.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “शोभने! निनगॆ मंगळवागलि. निन्निंद संतोषगॊंडिद्देनॆ. सिट्टु हॊरटुहोगिदॆ. नीनु नीडिद टीकॆगळु ननगॆ परम श्रेयस्करवादवुगळु. शोभने! नानु होगि उत्तम पुरुषनागुवुदन्नु साधिसुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीतोऽस्मि तव भद्रं ते गतः क्रोधश्च शोभने।  
@@ -1270,6 +1478,11 @@ _ब्राह्मण बोला—_ शुभे! तुम्हार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “अवळिंद बीळ्कॊंडु आ द्विज नरसत्तम कौशिकनु तन्नन्नु ताने निंदिसिकॊळ्ळुत्ता तन्न मनॆगॆ हिंदुरिगिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तया विसृष्टो निर्गम्य स्वमेव भवनं ययौ।  
@@ -1279,6 +1492,11 @@ _ब्राह्मण बोला—_ शुभे! तुम्हार�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _मार्कण्डेयजी कहते हैं—_ युधिष्ठिर! उस साध्वी स्त्रीसे विदा लेकर वह द्विजश्रेष्ठ कौशिक अपने आत्माकी निन्दा करता हुआ अपने घरको लौट गया॥४८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि मार्कंडेयसमस्यापर्वदल्लि पतिव्रतोपाख्यानदल्लि नूरातॊंभत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

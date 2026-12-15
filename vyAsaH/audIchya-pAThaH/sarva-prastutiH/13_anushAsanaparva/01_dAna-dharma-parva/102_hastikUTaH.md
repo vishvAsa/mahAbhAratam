@@ -14,6 +14,11 @@ title_full = "102 भिन्न-भिन्न कर्मोंके अ�
 
 भिन्न-भिन्न कर्मोंके अनुसार भिन्न-भिन्न लोकोंकी प्राप्ति बतानेके लिये धृतराष्ट्ररूपधारी इन्द्र और गौतम ब्राह्मणके संवादका उल्लेख
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भिन्न भिन्न कर्मगळिंद भिन्न भिन्न लोकगळ प्राप्तिय कुरिताद इंद्र मत्तु गौतमर संवाद (1-62).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "102 भिन्न-भिन्न कर्मोंके अ�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'O grandsire, it has been said that all pious men attain to the same region after death.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! सुकृतरॆल्लरू ऒंदे लोकक्कॆ होगुत्तारो अथवा भिन्न भिन्न नाना लोकगळिगॆ होगुत्तारो? पितामह! इदर कुरितु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -63,6 +73,11 @@ _युधिष्ठिरने पूछा—_ पितामह! (मृ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “पार्थ! कर्मगळिगनुसारवागि मानवरु नाना लोकगळिगॆ होगुत्तारॆ. पुण्यकृतरु पुण्यलोकगळिगू पापकृत जनरु पापलोकगळिगू होगुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -96,6 +111,11 @@ Is it true, O Bharata, that there is difference of position or status among them
 "Bhishma said, 'By different deeds, O son of Pritha, men attain to different regions. They who are righteous in conduct attain to regions of felicity, while they who are sinful attain to regions that are fraught with misery.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! ई विषयदल्लि पुरातन इतिहासवाद गौतम मुनि मत्तु वासवर संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -121,6 +141,13 @@ Is it true, O Bharata, that there is difference of position or status among them
 <details><summary>Ganguli</summary>
 
 In this connection is cited the old narrative of the discourse, O son, between the ascetic Gautama and Vasava. A certain Brahmana of the name of Gautama, mild and self-restrained and with all his senses under complete control, beheld an infant elephant that had lost his mother and that was exceedingly cheerless on that account. Full of compassion and steady in the observance of his vows, the ascetic nursed that infant animal. After a long time the little beast grew up into a large and mighty elephant.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ जितेंद्रियनू कोमलहृदयियू आगिद्द गौतमनॆंब ब्राह्मणनु महावनदल्लि तायियिल्लदे कष्टदल्लिद्द आनॆय मरियन्नु नोडिदनु.
+
+अदन्नु नोडि अनुक्रोशदिंद आ धृतव्रतनु अदर जीववुळिसि अदन्नु बॆळॆसिदनु. दीर्घकालद नंतर आ अनॆय मरियु दॊड्डदागि बॆळॆदु बलशालियायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -158,6 +185,13 @@ In this connection is cited the old narrative of the discourse, O son, between t
 One day, Indra, assuming the form of king Dhritarashtra, seized that mighty elephant which was as huge as a hill and from whose rent temples the juice was trickling down.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंभस्थलवॊडॆदु ऎल्लकडॆ मदोदकवन्नु सुरिसुत्तिद्द आ महा आनॆयन्नु धृतराष्ट्र[^bmr_13_105_105_1]न रूपदल्लिद्द शक्रनु सॆरॆहिडिदनु.
+
+[^bmr_13_105_105_1]: इवनु धृतराष्ट्र ऎंब नागराज. दुर्योधनन तंदॆ धृतराष्ट्रनल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रभिन्नं महानागं प्रस्रुतं पर्वतोपमम्।  
@@ -185,6 +219,11 @@ Beholding the elephant dragged away, the great ascetic Gautama of rigid vows add
 [^g13_13_102_2_n1]: Literally 'friendship is seven-word.' Sometimes the same expression is understood as meaning 'seven-paced,' The sense, of course, is that if the righteous meet and exchange seven words (or, walk with each other for only seven steps), they become friends.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनॆयन्नु ऎळॆदुकॊंडु होगुत्तिद्दुदन्नु नोडि संशितव्रत महातपस्वि गौतमनु राजा धृतराष्ट्रनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ह्रियमाणं तु तं दृष्ट्वा गौतमः संशितव्रतः।  
@@ -210,6 +249,11 @@ Beholding the elephant dragged away, the great ascetic Gautama of rigid vows add
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, 'I shall give thee a thousand kine, a hundred maid-servants, and five hundred pieces of gold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कृतज्ञ धृतराष्ट्र! ई आनॆयन्नु हिडिदुकॊंडु होगबेड. इदु नन्न मग मत्तु कष्टदिंद साकिद्देनॆ. एळु हॆज्जॆ ऒट्टिगे नडॆद सत्पुरुषरु मित्ररागुत्तारॆ ऎंदु हेळुत्तारॆ. राजन्! मित्रद्रोहद पापवु निनगॆ तगलदिरलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -247,6 +291,11 @@ Beholding the elephant dragged away, the great ascetic Gautama of rigid vows add
 I shall also, O great Rishi, give thee diverse other kinds of wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चीरि हेळुत्तिद्देनॆ. समित्तु मत्तु नीरन्नु तंदुकॊडुत्तिरुव, शून्य आश्रमदल्लि नन्न रक्षकनागिरुव, आचार्यकुलदल्लिद्दु विनीतनागिरुव, गुरुकर्मगळल्लि संलग्ननागिरुव, शिष्टनू, दांतनू, कृतज्ञनू, सदा ननगॆ प्रियनागिरुव ई आनॆयन्नु अपहरिसबेड.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इध्मोदकप्रदातारं शून्यपालं ममाश्रमे ।  
@@ -279,6 +328,11 @@ I shall also, O great Rishi, give thee diverse other kinds of wealth.
 <details><summary>Ganguli</summary>
 
 What use can Brahmanas have with elephants?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “महर्षे! निनगॆ नानु सहस्र गोवुगळन्नु नीडुत्तेनॆ. नूरु दासियरन्नु मत्तु ऐदुनूरु सुवर्ण मुद्रॆगळन्नु कॊडुत्तेनॆ. अन्य विविध संपत्तन्नू कॊडुत्तेनॆ. ब्राह्मणनिगॆ इल्लि आनॆयिंद आगबेकाद्दादरू एनिदॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -315,6 +369,11 @@ _धृतराष्ट्रने कहा—_ महर्षे! मै�
 "Gautama said, Keep, O king, thy kine and maid-servants and coins of gold and various gems and diverse other kinds of wealth!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गौतमनु हेळिदनु: “राजन्! नरेंद्र! ई गोवुगळु, दासियरु, सुवर्णमुद्रॆगळु मत्तु विविध रत्नगळु हागू अन्य विविध संपत्तु निन्नल्लिये इरलि. ब्राह्मणनिगॆ इल्लि धनदिंद आगबेकागिद्दुदादरू एनिदॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तवैव गावो हि भवन्तु राजन्  
@@ -349,6 +408,11 @@ _गौतम बोले—_ राजन्! वे गौएँ, दास�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “विप्र! गौतम! आनॆयिंद ब्राह्मणरिगॆ याव प्रयोजनवू इल्ल. आनॆगळ हिंडु राजर प्रयोजनक्कॆ बरुत्तदॆ. आनॆयु नन्न वाहन. आदुदरिंद ई श्रेष्ठ आनॆयन्नु हिडिदुकॊंडु होगुवुदरल्लि याव अधर्मवू इल्ल. इदन्नु बिट्टु हिंदिरुगु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणानां हस्तिभिर्नास्ति कृत्यं  
@@ -381,6 +445,11 @@ _धृतराष्ट्रने कहा—_ विप्रवर गौ
 <details><summary>Ganguli</summary>
 
 What, O monarch, have Brahmanas to do with wealth?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गौतमनु हेळिदनु: “महात्मन्! मरणानंतर पुण्यकर्मिगळु आनंदिसुव मत्तु मरणानंतर पापकर्मिगळु शोकिसुव आ वैवस्वतन सदनदल्लि नानु निन्निंद ई आनॆयन्नु हिंदॆ तॆगॆदुकॊळ्ळुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -417,6 +486,11 @@ _गौतमने कहा—_ महात्मन्! जहाँ जा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “निष्क्रियरु, नास्तिकरु, श्रद्धाहीनरु, पापात्मरु मत्तु इंद्रिय विषयगळल्लिये आसक्तरागिरुववरु मात्र यमन सदनदल्लि यातनॆगळन्नु अनुभविसुत्तारॆ. मरणानंतर धृतराष्ट्रनु अदक्किंतलू मेलिन लोकक्कॆ होगुत्तानॆ. अल्लि होगुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये निष्क्रिया नास्तिकाश्रद्दधानाः  
@@ -452,6 +526,11 @@ _धृतराष्ट्रने कहा—_ जो निष्क्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गौतमनु हेळिदनु: “ऎल्लि यारू सुळ्ळन्नु हेळुवुदिल्लवो, ऎल्लि सदा सत्यवन्ने नुडियलागुत्तदॆयो, मत्तु ऎल्लि निर्बलरु बलशालिगळु तम्म मेलॆसगिद अन्यायक्कॆ प्रतीकारवन्नु माडबल्लरो, मनुष्यरन्नु संयमदल्लिडुव यमराजन आ पुरियु संयमनी ऎंब हॆसरिनिंद प्रसिद्धवागिदॆ. अल्लिये नानु निन्निंद नन्न आनॆयन्नु हिंतॆगॆदुकॊळ्ळुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +574,13 @@ _गौतम बोले—_ जहाँ कोई भी झूठ नही
 "Dhritarashtra said, 'Only those persons, that intoxicated with pride, conduct themselves towards their eldest sister and father and mother as towards foes, have to repair, O great ascetic, to such a region. I shall repair to a higher region. Indeed, Dhritarashtra shall not have to go thither!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “महर्षे! तन्न अक्क, तायि, तंदॆ मत्तु गुरुविनॊंदिगॆ अपमानपूर्वकवागि नडॆदुकॊळ्ळुवंथवरिगॆ मात्र आ लोकवु दॊरॆयुत्तदॆ. मरणानंतर धृतराष्ट्रनु अदक्किंतलू मेलिन लोकक्कॆ होगुत्तानॆ. अल्लि होगुवुदिल्ल.” [^bmr_13_105_105_2]
+
+[^bmr_13_105_105_2]: यथा शत्रुं (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्येष्ठां स्वसारं पितरं मातरं च  
@@ -536,6 +622,13 @@ _धृतराष्ट्रने कहा—_ महर्षे! जो �
 "Gautama said, 'The region, called Mandakini, of king Vaisravana is attained by those highly blessed persons for whom are every joy and comfort. There Gandharvas and Yakshas and Apsaras live (gladdening all the denizens with enchanting dances and music). Repairing even thither, O king, I shall force thee to yield up this elephant to me!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गौतमनु हेळिदनु: “राजा वैश्रवणन राज्यदल्लिरुव भोगिजनरिगॆ मात्र प्रवेशविरुव, महाभोगगळन्नु नीडुव, मत्तु गंधर्व-यक्ष-अप्सरॆयरिंद सेवितवाद मंदाकिनियल्लि नानु निन्निंद ई आनॆयन्नु हिंतॆगॆदुकॊळ्ळुत्तेनॆ.” [^bmr_13_105_105_3]
+
+[^bmr_13_105_105_3]: महाभाग (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्दाकिनी वैश्रवणस्य राज्ञो  
@@ -570,6 +663,11 @@ _गौतमने कहा—_ महान् सौभाग्यशाल
 "Dhritarashtra said, 'Those persons who regard hospitality to guests as a vow, who are observant of good vows (having other objects), who give shelter to Brahmanas, and who eat what remains after distribution among all those that are dependent upon them, adorn the region called Mandakini of Kuvera. (I shall not go thither, for a higher region is reserved for me)!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “अतिथिव्रत, सुव्रत, ब्राह्मणरिगॆ आश्रयनीडुव, मत्तु आश्रितरिगॆ हंचि उळिदुद्दन्नु उण्णुव जनरु मंदाकिनियन्नु भूषितगॊळिसुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिथिव्रताः सुव्रता ये जना वै  
@@ -602,6 +700,11 @@ _धृतराष्ट्र बोले—_ जो सदा अतिथ�
 <details><summary>Ganguli</summary>
 
 "Gautama said, 'If thou repairest to those delightful woods decked with flowers, that stand on the summit of Meru, that echo with melodious voice of Kinnaris, and that are graced with beautiful Jamvus of wide-spreading branches, I shall proceed even thither and force thee to yield up this elephant to me!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गौतमनु हेळिदनु: “मेरुविन मेलॆ हॊळॆयुव, विशाल जंबू वृक्षविरुव सुपुष्पित सुंदर रम्य वनदल्लि नानु निन्निंद ई आनॆयन्नु हिंतॆगॆदुकॊळ्ळुत्तेनॆ."
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -640,6 +743,11 @@ _गौतम बोले—_ मेरुपर्वतके सामने
 <details><summary>Ganguli</summary>
 
 'Dhritarashtra said, 'Those Brahmanas that are endued with mild dispositions, that are devoted to truth, that are possessed of great learning in the scriptures, that are compassionate unto all creatures, that study the Puranas with all the histories, that pour libations on the sacred fire and make gifts of honey unto the Brahmanas, repair to such regions, O great Rishi! I shall repair to a region that is higher. Indeed Dhritarashtra shall not go thither. If thou art acquainted with any other well-known region of felicity, speak unto me, for I shall repair even thither!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “महर्षे! कोमलस्वभावदवरू सत्यशीलरू बहुश्रुतरू सर्वभूतगळन्नू प्रीतिसुव इतिहास पुराणगळन्नु अध्ययनमाडिरुव मत्तु ब्राह्मणरिगॆ मधुर भोजनवन्नु नीडिद अंथवरु मात्र नीनु हेळिद लोकक्कॆ होगुत्तारॆ. मरणानंतर धृतराष्ट्रनु अदक्किंतलू मेलिन लोकक्कॆ होगुत्तानॆ. अल्लि होगुवुदिल्ल. इदक्किंतलू हॆच्चिन स्थानवु निनगॆ तिळिदिरुवुदादरॆ हेळु. नानु अल्लिगॆ त्वरॆमाडि होगुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -689,6 +797,15 @@ _धृतराष्ट्र बोले—_ महर्षे! जो ब�
 "Gautama said, 'If thou proceedest to the woods owned by Narada and held dear by him, that are adorned with flowers and that echo with the melodious songs of the prince of Kinnaras, and that are the eternal abode of Gandharvas and Apsaras, I shall follow thee thither and force thee to yield up this elephant to me!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गौतमनु हेळिदनु: “किन्नरराजरु सेविसुव[^bmr_13_105_105_5] सुपुष्पितवाद नारद, गंधर्व-अप्सरॆयरिगॆ प्रियवाद नंदन वनविदॆ. अल्लि नानु निन्निंद आनॆयन्नु हिंतॆगॆदुकॊळ्ळुत्तेनॆ.” [^bmr_13_105_105_4]
+
+[^bmr_13_105_105_5]: किन्नर राज कुबेरनिगॆ सेरिद ऎंब अनुवादविदॆ (बिबेक् दॆब्रोय्).
+
+[^bmr_13_105_105_4]: शश्वत् (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुपुष्पितं किन्नरराजजुष्टं  
@@ -717,6 +834,11 @@ _गौतमने कहा—_ सुंदर-सुंदर फूलो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “महर्षे! नृत्यगीतगळल्लि कुशलराद जनरु, यारिंदलू एनन्नू याचिसद, सज्जनरॊडनॆ नडॆयुव – इंथवरु ई लोकक्कॆ होगुत्तारॆ. मरणानंतर धृतराष्ट्रनु अदक्किंतलू मेलिन लोकक्कॆ होगुत्तानॆ. अल्लि होगुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -776,6 +898,13 @@ _धृतराष्ट्र बोले—_ महर्षे! जो ल�
 "Dhritarashtra said, 'He who lives for a hundred years, who is endued with heroism, who studies the Vedas, and who performs sacrifices with devotion, verity, such men proceed to the region of Sakra. I shall repair to a higher region. Verily, Dhritarashtra shall not go there!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गौतमनु हेळिदनु: “नरेंद्र! ऎल्लि रम्य उत्तर कुरुगळु देवतॆगळॊंदिगॆ मुदिसुत्ता प्रकाशिसुवरो, ऎल्लि अग्नियोनिगळु, पर्वतयोनिगळु मत्तु अन्ययोनि विप्ररु वासिसुत्तारो, ऎल्ल शक्रनु सर्वकामनॆगळन्नू सुरिसुत्तानो, ऎल्लि स्त्रीयरु कामचारिगळो मत्तु ऎल्लि नारी-नररल्लि ईर्ष्यॆयिल्लवो अल्लि नानु निन्निंद आनॆयन्नु हिंतॆगॆदुकॊळ्ळुत्तेनॆ.” [^bmr_13_105_105_6]
+
+[^bmr_13_105_105_6]: अब्योनयः (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्रोत्तराः कुरवो भांति रम्या  
@@ -818,6 +947,13 @@ _गौतम बोले—_ नरेन्द्र! जहाँ रमण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “अल्लिय जनरु सर्वभूतगळल्लियू निष्कामिगळु. मांसवन्नु तिन्नुवुदिल्ल. दंडवन्नु बळसुवुदिल्ल. सर्वभूतात्मभूतराद अवरु स्थावर-जंगम भूतगळन्नु हिंसिसुवुदिल्ल.
+
+महर्षे! निराशिषरू निर्ममरू वीतरागरू लाभ-अलाभ मत्तु निंदॆ-प्रशंसॆगळन्नु समनागि काणुववरू आद जनरु आ लोकदल्लि इरुत्तारॆ. मरणानंतर धृतराष्ट्रनु अदक्किंतलू मेलिन लोकक्कॆ होगुत्तानॆ. अल्लि होगुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये सर्वभूतेषु निवृत्तकामा  
@@ -851,6 +987,11 @@ _धृतराष्ट्रने कहा—_ महर्षे! जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गौतमनु हेळिदनु: “अल्लिगिंतलू आचॆ सुपुण्यगंधगळिंद कूडिद निर्मल शोकविल्लद सनातन लोकगळु प्रकाशिसुत्तवॆ. महात्म राजा सोमन आ सदनदल्लि नानु निन्निंद आनॆयन्नु हिंतॆगॆदुकॊळ्ळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽपरे भांति लोकाः सनातनाः  
@@ -883,6 +1024,13 @@ _गौतमने कहा—_ राजन्! उससे भिन्न 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “महर्षे! दानशीलराद, दानवन्नु ऎंदू स्वीकरिसद, इतरर धनवन्नु तॆगॆदुकॊळ्ळद, कॊडबारदॆन्नुवुदु यावुदू इल्लद, ऎल्ल अतिथिगळन्नू सत्करिसुव, ऎल्लरॊडनॆयू कृपाभावन्निट्टिरुव, क्षमाशील, अन्यर कुरितु एनन्नू हेळद, शक्तरागि सततवू पुण्यशीलरागिरुव – इंथहवरु आ लोकदल्लिरुत्तारॆ. मरणानंतर धृतराष्ट्रनु अदक्किंतलू मेलिन लोकक्कॆ होगुत्तानॆ. अल्लि होगुवुदिल्ल.” [^bmr_13_105_105_7]
+
+[^bmr_13_105_105_7]: सत्रीभूताः (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -931,6 +1079,13 @@ _धृतराष्ट्रने कहा—_ महर्षे! जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गौतमनु हेळिदनु: “अदक्कू आचॆ रजोगुणविल्लद, तमस्सू इल्लद, अतिदॊड्डदाद, उत्तम नडतॆयुळ्ळवरिगिरुव शोकरहितवाद आदित्यन सनातन लोकगळिवॆ. अल्लि नानु निन्निंद आनॆयन्नु हिंतॆगॆदुकॊळ्ळुत्तेनॆ.” [^bmr_13_105_105_8]
+
+[^bmr_13_105_105_8]: आदित्यदेवस्य पदं महात्मनः (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽपरे भान्ति लोकाः सनातना  
@@ -963,6 +1118,11 @@ _गौतमने कहा—_ राजन्! सोमलोकसे भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “महर्षे! स्वाध्यायशील, गुरुशुश्रूषणॆयल्लि रतराद, तपस्वी, सुव्रत, सत्यसंध, आचार्यरॊडनॆ प्रतिकूलवागि मातनाडद, नित्यवू उद्योगशीलरागि यार कोरिकॆयू इल्लदे गुरुविन सेवॆयल्लि निरतरागिरुव – अंथह जनरु आ लोकदल्लिरुत्तारॆ. विशुद्धर, मौनव्रतस्थितराद, सत्यदल्लिये नॆलॆसिरुव वेदविदु महात्मर आ लोकक्कॆ धृतराष्ट्रनु होगुवुदिल्ल. मरणानंतर अदक्किंतलू मेलिन लोकक्कॆ होगुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -997,6 +1157,11 @@ _धृतराष्ट्रने कहा—_ महर्षे! जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गौतमनु हेळिदनु: “अदक्कू आचॆ सुपुण्य गंधगळिंद कूडिद रजोगुण रहित शोकरहित महात्म राजा वरुणन सदनवु प्रकाशिसुत्तदॆ. अल्लि नानु निन्निंद आनॆयन्नु हिंतॆगॆदुकॊळ्ळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽपरे भान्ति लोकाः सनातनाः  
@@ -1029,6 +1194,13 @@ _गौतमने कहा—_ उसके सिवा दूसरे भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “याव जनरु सदा चातुर्मास्य यागवन्नु माडुत्तारो, मत्तु ऒंदु साविर इष्टिगळन्नु पूरैसिद्दारो अवरु ई लोकवन्नु पडॆयुत्तारॆ. श्रद्धापूर्वकवागि मूरु वर्षगळु यथान्यायवागि अग्निहोत्रवन्नु माडिद विप्ररु, धर्मद हॊरॆयन्नु तम्म पत्नियरॊंदिगॆ हॊरुव महात्मरु, यथोचितवाद मार्गदल्लि नॆलॆसिरुव धर्मात्मरु होगुव गतियु अदु. मरणानंतर धृतराष्ट्रनु अदक्किंतलू मेलिन लोकक्कॆ होगुत्तानॆ. अल्लि होगुवुदिल्ल.” [^bmr_13_105_105_9]
+
+[^bmr_13_105_105_9]: सुधारिणां (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1077,6 +1249,11 @@ _धृतराष्ट्रने कहा—_ जो लोग सदा �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गौतमनु हेळिदनु: “राजन्! इंद्रन लोकवु हॊळॆयुत्तदॆ. अल्लि शोकविल्ल. मानवरु बयसुव आ लोकवन्नु पडॆयुवुदु बहु कष्टवु. भूरितेजस्सिनिंद कूडिद आ भवनदल्लि नानु निन्निंद आनॆयन्नु हिंतॆगॆदुकॊळ्ळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रस्य लोका विरजा विशोका  
@@ -1105,6 +1282,11 @@ _गौतमने कहा—_ राजन्! इन्द्रके ल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “अल्लि नूरुवर्षगळु शूररागि जीविसिद मनुष्यरिरुत्तारॆ. वेदाध्ययनवन्नु माडिरुत्तारॆ मत्तु अप्रमत्तरागि यज्ञगळन्नु माडिरुत्तारॆ. इवरॆल्लरू शक्रलोकदल्लि विहरिसुत्तारॆ. मरणानंतर धृतराष्ट्रनु अदक्किंतलू मेलिन लोकक्कॆ होगुत्तानॆ. अल्लि होगुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1138,6 +1320,11 @@ _धृतराष्ट्रने कहा—_ जो सौ वर्ष�
 <details><summary>Ganguli</summary>
 
 "Gautama said, 'Above the Heavens are the regions of the Prajapatis of superior felicity abounding in every happiness, and divested of sorrow. Belonging to those puissant ones from whom the creation has sprung, they are coveted by all persons. If thou repairest thither, even thither shall I go and force thee to yield up this elephant to me!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गौतमनु हेळिदनु: “स्वर्गक्किंतलू मेलॆ, हृष्ट-पुष्टवाद, शोकगळिल्लद, प्रजापतिगळ महा लोकगळिवॆ. लोकदल्लि हुट्टिदवरॆल्लरू अल्लि होगलु बयसुत्तारॆ. अल्लि नानु निन्निंद आनॆयन्नु हिंतॆगॆदुकॊळ्ळुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1174,6 +1361,11 @@ _गौतम बोले—_ राजन्! स्वर्गके शि�
 "Dhritarashtra said, 'Those kings that have bathed upon the completion of the Rajasuya sacrifice, that are endued with righteous souls, that have protected their subjects properly, and that have washed their limbs with sanctified water upon the completion of the horse-sacrifice, repair to such regions. Verily, Dhritarashtra shall not go there!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “राजसूयाभिषिक्तराद राजरु, प्रजॆगळन्नु रक्षिसिद धर्मात्मरु मत्तु अश्वमेधद अवभृतस्नानमाडिदवरु आ लोकगळिगॆ होगुत्तारॆ. धृतराष्ट्रनु अल्लिगॆ होगुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये राजानो राजसूयाभिषिक्ता  
@@ -1202,6 +1394,11 @@ _धृतराष्ट्रने कहा—_ मुने! जो धर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गौतमनु हेळिदनु: “अदक्कू आचॆ सनातन लोकगळु हॊळॆयुत्तवॆ. सुपुण्यगंधदिंद कूडिद विरजवू वीतशोकवू दुर्लभवू दुर्धर्षवू आगिरुव आ लोकदल्लि नानु आनॆयन्नु हिंतॆगॆदुकॊळ्ळुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1241,6 +1438,15 @@ _गौतम बोले—_ उससे परे जो पवित्र 
 "Gautama said, 'Next to those, blaze in beauty those eternal regions, redolent with delicious perfumes, free from passion, and transcending all sorrow. Those are the regions of kine difficult of attainment where oppression can never be. If thou repairest thither, I shall proceed even thither and force thee to yield up this elephant to me!'
 
 "Dhritarashtra said, 'He who, owning thousand kine, gives away a hundred kine every year, or owning a hundred kine gives away ten every year to the best of his might, or owning only ten or even five kine gives away therefrom one cow, and they who attain to a mature old age practising the vows of Brahmacharya all their days, who obey the declarations of the Vedas, and who, endued with energy of mind, betake themselves to pilgrimages to sacred waters and shrines, dwell in felicity in the region of kine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “सहस्र गोवुगळ स्वामियागि प्रतिवर्षवू नूरु गोवुगळन्नु दानमाडिद, नूरु गोवुगळ स्वामियागि यथाशक्ति हत्तु गोवुगळन्नु दानमाडिद, हत्तु गोवुगळ स्वामियागिद्दु ऒंदु गोवन्नु दानमाडिद, अथवा तन्नल्लिरुव ऐदु गोवुगळल्लि ऒंदन्नु दानमाडिद दानशील पुरुष – इवरु आ लोकक्कॆ होगुत्तारॆ.
+
+ब्रह्मचर्यदल्लिद्दुकॊंडे मुप्पागुव, वेदवाणियन्नु परिरक्षिसुव, तीर्थयात्रापरायणराद मनस्विगळु गोलोकदल्लि विमानदल्लि मोदिसुत्तारॆ. [^bmr_13_105_105_10]
+
+[^bmr_13_105_105_10]: निवासे (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1287,6 +1493,19 @@ _धृतराष्ट्रने कहा—_ जो सहस्र ग�
 <details><summary>Ganguli</summary>
 
 They who repair to Prabhasa and Manasa, the lakes of Pushkara, the large lake called Mahatsara, the sacred woods of Naimisha, Vahuda, Karatoya, Ganga, Gayasiras, Vipasa, Sthulavaluka, Krishna, the five rivers (of the Punjab), the extensive lake called Mahahrada, Gomati, Kausiki, Champa, Saraswati, Drisadwati, and Yamuna,--indeed, those illustrious Brahmanas, steady in the observance of vows, who go to these sacred waters,--repair to the regions of which thou speakest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभास, मानस सरोवर, पुण्य पुष्कर महासरोवर, पुण्य नैमिष तीर्थ, बाहुदा, करतोयिनी, गय, गयशिर, विपाशा, स्थूलवालुक, तूष्णी, गंगा, दशगंगा महासरोवर, गौतमी, कौशिकी, पाका – ई तीर्थगळिगॆ होद धृतव्रत महात्मरु, हागू सरस्वती, धृषद्वती मत्तु यमुना तीर्थगळिगॆ होगिरुववरु गोलोकदल्लि दिव्य रूपगळन्नु धरिसि दिव्य मालॆगळिंद अलंकृतरागि पवित्र सुगंधपूरितरागि वासिसुत्तारॆ. अल्लियू कूड धृतराष्ट्रनु निनगॆ सिगुवुदिल्ल.” [^bmr_13_105_105_11] [^bmr_13_105_105_12] [^bmr_13_105_105_13] [^bmr_13_105_105_14]
+
+[^bmr_13_105_105_11]: तीर्थं (गीता प्रॆस्).
+
+[^bmr_13_105_105_12]: कृष्णां (गीता प्रॆस्).
+
+[^bmr_13_105_105_13]: पंचनदं (गीता प्रॆस्).
+
+[^bmr_13_105_105_14]: पंपां (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1341,6 +1560,11 @@ They who repair to Prabhasa and Manasa, the lakes of Pushkara, the large lake ca
 Endued with celestial bodies and adorned with celestial garlands those blessed individuals, always emitting the most delightful perfumes, repair to those regions of joy and gladness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गौतमनु हेळिदनु: “ऎल्लि शीतभयवू उष्णभयवू इल्लवो, ऎल्लि हसिवु, बायारिकॆ, ग्लानि, दुःख, सुख, द्वेषगळल्लिवो, ऎल्लि यारू बंधुवल्लवो शत्रुवल्लवो, ऎल्लि जरामरणवागली पुण्यपापगळागली इल्लवो रजोगुणरहित समृद्धशाली मत्तु प्रज्ञॆ-सत्त्वगुणसंपन्न पुण्य ब्रह्मभवनदल्लि नानु आनॆयन्नु हिंतॆगॆदुकॊळ्ळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र शीतभयं नास्ति न चोष्णभयमण्वपि।  
@@ -1381,6 +1605,11 @@ Verily, Dhritarashtra shall not go there!'
 "Dhritarashtra said, 'They who are freed from all attachments, who are possessed of cleansed souls, who are steady in the observance of the foremost vows, who are devoted to the Yoga that depends on tranquillising the mind, and who have (in this life) attained to the happiness of heaven,--those persons wedded to the attribute of Sattwa--attain to the sacred region of Brahman. O great ascetic, thou shalt not be able to discover Dhritarashtra there!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “सर्वसंगगळिंदलू निर्मुक्तराद, आध्यात्मयोगसंस्थानयुक्तराद, स्वर्गगतियल्लि होगिरुव कृतात्म यतव्रत सात्विकरु पुण्य ब्रह्मभवनवन्नु हॊंदुत्तारॆ. महामुने! अल्लि नीनु धृतराष्ट्रनन्नु नोडलु शक्यनागुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्मुक्ताः सर्वसंगैर्ये कृतात्मानो यतव्रताः।  
@@ -1415,6 +1644,11 @@ _धृतराष्ट्रने कहा—_ महामुने! ज�
 "Gautama said, 'There where the foremost of Rathantaras is sung, where altars are strewn with the sacred Kusa blades, for the performance of Pundarika sacrifices, there where Soma-drinking Brahmanas go on vehicles drawn by excellent steeds, proceeding even thither I shall force thee to yield up this elephant.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गौतमनु हेळिदनु: “ऎल्लि रथंतर मत्तु बृहत् सामगळ गायनवु केळिबरुत्तदॆयो, ऎल्लि यज्ञवेदियन्नु पुंडरीकपुष्पगळिंद मुच्चुत्तारो, ऎल्लि सोमपानमाडुववनु दिव्य अश्वद मेलेरि होगुत्तानो अल्लि होगि नानु निन्निंद नन्न आनॆयन्नु हिंतॆगॆदुकॊळ्ळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथन्तरं यत्र बृहच्च गीयते  
@@ -1438,6 +1672,11 @@ _गौतम बोले—_ जहाँ रथन्तर और बृह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु विश्वद भुवनगळॆल्लवन्नू सुत्ताडुव वृत्रहर शतक्रतुवॆंदु तिळिदिद्देनॆ. नानु मानसिक आवेशक्कॆ सिलुकि मातिन मूलक निनगॆ याव अपराधवन्नू माडिल्ल ताने?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1477,6 +1716,13 @@ I think, thou art the slayer of Vritra, viz., the deity that has performed a hun
 "The deity of a hundred sacrifices said, 'Yes, I am Maghavat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “निन्न आनॆयन्नु अपहरिसि मानव प्रजॆगळ दृष्टियल्लि निंदितनागिबिट्टिद्देनॆ. आदुदरिंद नानु निन्न चरणगळिगॆ नमस्करिसुत्तेनॆ. नीनु एनु हेळुत्तीयो अवॆल्लवन्नू माडुत्तेनॆ.” [^bmr_13_105_105_15]
+
+[^bmr_13_105_105_15]: मघवाहं लोकपथं प्रजानां (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मघवाहं लोकपथं प्रजाना-  
@@ -1505,6 +1751,11 @@ _शतक्रतु बोले—_ मैं इन्द्र हूँ �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गौतमनु हेळिदनु: “सुरेंद्र! ई श्वेत वर्णद आनॆयु नन्न पुत्रनु. इवनु ईग हत्तु वर्षद बालकनु. वनदल्लि इवने नन्न जॊतॆगिरुववनु. बेरॆ यारू इल्ल. नीनु ई आनॆयन्नु ननगॆ नीडु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1544,6 +1795,11 @@ I came to the world of human beings, for seizing this elephant. I bow to thee. D
 "The deity of a hundred sacrifices said, 'This elephant that has been a son to thee, O foremost of Brahmanas, cometh to thee looking wishfully at thee! Behold, it sniffs thy feet with its nostrils! My salutations to thee!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “द्विजमुख्य! इदो निन्न सुत आनॆयु निन्नन्ने नोडुत्ता बंदु निन्न चरणगळन्नु सॊंडिलिनिंद मूसुत्तिद्दानॆ. ईग नन्न श्रेयस्सिन कुरितु योचिसु. निनगॆ नमस्कारवु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं सुतस्ते द्विजमुख्य नाग  
@@ -1578,6 +1834,11 @@ _शतक्रतुने कहा—_ विप्रवर! आपका �
 Do thou pray for my welfare!'
 
 "Gautama said, 'O chief of the deities, I do always think of thy good! I always offer thee worship! Do thou also, O Sakra, bestow thy blessings on me! Given by thee, I accept this elephant!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गौतमनु हेळिदनु: “सुरेंद्र! सदा नानु निन्न कल्याणक्कागि ध्यानिसुत्तेनॆ मत्तु नन्न पूजॆगळन्नु समर्पिसुत्तेनॆ. नीनू कूड ननगॆ कल्याणवन्नुंटुमाडु. नीनु नीडिरुव ई आनॆयन्नु स्वीकरिसिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1616,6 +1877,13 @@ _गौतम बोले—_ सुरेन्द्र! मैं सदा 
 "The deity of a hundred sacrifices said, 'Amongst all those high-souled and foremost of Rishis that firmly adhere to truth and that have the Vedas planted in their heart, thou alone hast been able to recognise me. For this reason I am exceedingly pleased with thee! Do thou, therefore, O Brahmana, come with me quickly, accompanied by this thy son!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “यार हृदयगुहॆयल्लि वेदगळु नॆलसिरुववो आ सत्त्ववत महात्म मनीषिणरल्लि नीनॊब्बने महात्मनागिरुवॆ. आदुदरिंद इंदु नानु निन्न मेलॆ प्रीतनागिद्देनॆ ऎंदु तिळि.
+
+ब्राह्मण! निन्न पुत्र आनॆयॊंदिगॆ शीघ्रदल्लिये नीनु शुभलोकगळन्नु पडॆयुत्तीयॆ मत्तु अल्लि चिरकाल इरुत्तीयॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येषां वेदा निहिता वै गुहायां  
@@ -1648,6 +1916,13 @@ _शतक्रतुने कहा—_ जिन सत्यवादी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “पुत्रस्वरूप आनॆयॊडनॆ गौतमनन्नु पुरस्करिसि वज्रियु श्रेष्ठ पुरुषरॊडनॆ दुरासदवाद देवलोकक्कॆ हॊरटु होदनु.” [^bmr_13_105_105_16]
+
+[^bmr_13_105_105_16]: इदर नंतर ई ऒंदु अधिक श्लोकविदॆ: इदं यः शृणुयान्नित्यं यः पठेद्वा जितेंद्रियः।   स याति ब्रह्मणो लोकं ब्राह्मणो गौतमो यथा।।   (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1685,6 +1960,11 @@ Thou deservest to attain to diverse regions of great felicity without the delay 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो पुरुष जितेन्द्रिय होकर प्रतिदिन इस प्रसंगको सुनेगा, अथवा इसका पाठ करेगा, वह गौतम ब्राह्मणकी भाँति ब्रह्मलोकमें जायगा॥६३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि हस्तिकूट ऎन्नुव नूराऐदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

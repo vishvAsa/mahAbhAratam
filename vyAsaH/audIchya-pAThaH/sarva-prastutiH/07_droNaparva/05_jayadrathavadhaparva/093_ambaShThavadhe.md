@@ -14,6 +14,11 @@ title_full = "093 अर्जुनद्वारा श्रुतायु,
 
 अर्जुनद्वारा श्रुतायु, अच्युतायु, नियतायु, दीर्घायु, म्लेच्छ-सैनिक और अम्बष्ठ आदिका वध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननिंद श्रुतायु-अच्युतायु मत्तु अवर मक्कळाद आयुतायु-दीर्घायुगळ वधॆ (1-29). अर्जुनन पराक्रम (30-55). अंबष्ठराज श्रुतायुवन्नु अर्जुननु वधिसिदुदु (56-66).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "093 अर्जुनद्वारा श्रुतायु,
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Upon the fall of Sudakshina and of the heroic Srutayudha, O monarch, thy warriors, filled with wrath, rushed with speed at Partha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! वीरराद सुदक्षिण मत्तु श्रुतायुधरु हतरागलु कुपितराद निन्न सैनिकरु वेगदिंद पार्थनन्नु आक्रमणिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _संजय कहते हैं—_ राजन्! काम्बोज�
 The Abhishahas, the Surasenas, the Sivis, the Vasatis began, O king, to scatter their arrowy showers on Dhananjaya. The son of Pandu then consumed by means of his arrows six hundred of them at once.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अभीषाहरु, शूरसेनरु, शिबयरु मत्तु वसातयरु धनंजयन मेलॆ शरवर्षगळन्नु सुरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभीषाहाः शूरसेनाः शिबयोऽथ वसातयः।  
@@ -87,6 +102,11 @@ The Abhishahas, the Surasenas, the Sivis, the Vasatis began, O king, to scatter 
 <details><summary>Ganguli</summary>
 
 Thereupon, those warriors, terrified, fled away like smaller animals from a tiger.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ आरुसाविर आर्यरन्नु पांडवनु शरगळिंद नाशपडिसिदनु. अवरादरो व्याघ्रदिंद भीतिगॊंड क्षुद्रमृगगळंतॆ पलायनगैदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +134,11 @@ Thereupon, those warriors, terrified, fled away like smaller animals from a tige
 Rallying, they once more surrounded Partha, who was slaying his foes and vanquishing them in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदिरुगि बंदु पुनः रणयुद्धदल्लि दायादि शत्रुगळन्नु कॊल्ललु बयसिद्द पार्थनन्नु ऎल्ल कडॆगळिंद सुत्तुवरॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते निवृत्ताः पुनः पार्थं सर्वतः पर्यवारयन्।  
@@ -139,6 +164,11 @@ Rallying, they once more surrounded Partha, who was slaying his foes and vanquis
 Dhananjaya then, with shafts sped from Gandiva, speedily felled the heads and arms of the combatants thus rushing upon him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनंजयनु बेगने गांडीवदिंद बिडल्पट्ट शरगळिंद अवर बाहुगळन्नू शिरगळन्नू बीळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामापततां तूर्णं गाण्डीवप्रेषितैः शरैः।  
@@ -162,6 +192,11 @@ Dhananjaya then, with shafts sped from Gandiva, speedily felled the heads and ar
 <details><summary>Ganguli</summary>
 
 Not an inch of the field of battle was unstrewn with fallen heads, and the flights of crows and vultures and ravens that hovered over the field seemed to form a cloudy canopy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि निरंतरवागि बीळुत्तिद्द शरगळिंद भूमियु तुंबिहोगित्तु. हद्दु-कागॆ-गिडुगगळु मेलॆ हाराडिकॊंडिद्दु चप्परगळंतॆ नॆरळन्नु नीडुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -195,6 +230,11 @@ Not an inch of the field of battle was unstrewn with fallen heads, and the fligh
 Seeing their men thus exterminated, Srutayus and Achyutayus were both filled with wrath. And they continued to contend vigorously with Dhananjaya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर जनरु हागॆ नाशवागुत्तिरलु क्रोध-असहनॆयिंद कूडिद श्रुतायु मत्तु अच्युतायु इब्बरू धनंजयनन्नु ऎदुरिसि युद्ध माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषु तूत्साद्यमानेषु क्रोधामर्षसमन्वितौ ।  
@@ -214,6 +254,11 @@ Seeing their men thus exterminated, Srutayus and Achyutayus were both filled wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बलिगळाद, स्पर्धिगळाद, कुलजराद, बाहुशालिगळाद आ वीररिब्बरू अवन ऎड-बलगळल्लि शरवर्षगळन्नु सुरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -238,6 +283,11 @@ Seeing their men thus exterminated, Srutayus and Achyutayus were both filled wit
 <details><summary>Ganguli</summary>
 
 Endued with great might, proud, heroic, of noble lineage, and possessed of strength of arms, those two bowmen, O king, solicitous of winning great fame and desirous, for the sake of thy son, to compass the destruction of Arjuna, quickly showered upon the latter their arrowy downpours at once from his right and left.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! अवसरदल्लिद्द, महा यशस्सन्नु बयसिद्द, निन्न मगनिगागि अर्जुनन वधॆयन्नु बयसिद्द आ इब्बरु धन्विगळू क्रुद्धरागि ऎरडु दॊड्ड दॊड्ड मोडगळु सरोवरवॊंदर मेलॆ बिद्दु तुंबिबिडुवंतॆ सहस्रारु पत्रि नतपर्वगळन्नु अर्जुनन मेलॆ सुरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -290,6 +340,11 @@ Those angry heroes, with a thousand straight shafts, covered Arjuna like two mas
 Then that foremost of car-warriors viz., Srutayus filled with wrath, struck Dhananjaya with a well-tempered lance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग क्रुद्धनाद रथश्रेष्ठ श्रुतायुवु हरितवाद हित्ताळॆय तोमरदिंद धनंजयनन्नु हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतायुश्च ततः क्रुद्धस्तोमरेण धनंजयम्।  
@@ -313,6 +368,11 @@ Then that foremost of car-warriors viz., Srutayus filled with wrath, struck Dhan
 <details><summary>Ganguli</summary>
 
 That crusher of foes viz., Arjuna, then, deeply pierced by his mighty foe, swooned away in that battle, stupefying Kesava also (by that act).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बलशालि शत्रुविनिंद अतियाद नोवन्ननुभविसिद अर्जुननु रणदल्लि केशवनन्नू दुगुडगॊळिसुत्ता मूर्छितनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -340,6 +400,11 @@ That crusher of foes viz., Arjuna, then, deeply pierced by his mighty foe, swoon
 Meanwhile, the mighty car-warrior Achyutayus forcibly struck the son of Pandu with a keen-pointed spear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे समयदल्लि महारथ अच्युतायुवु तुंबा तीक्ष्णवागिद्द शूलदिंद अर्जुननन्नु हॊडॆयतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नेव काले तु सोऽच्युतायुर्महारथः।  
@@ -359,6 +424,11 @@ Meanwhile, the mighty car-warrior Achyutayus forcibly struck the son of Pandu wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ महात्म पांडवन गायद मेलॆ उप्पन्नु ऎरचिदनु. पार्थनादरो तुंबा गायगॊंडु ध्वजस्तंभक्कॆ ऒरगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -385,6 +455,11 @@ Meanwhile, the mighty car-warrior Achyutayus forcibly struck the son of Pandu wi
 By the act he seemed to pour an acid upon the wound of the high-souled son of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! आग निन्न सेनॆगळलॆल्ल धनंजयनु हतनादनॆंदु तिळिदु महा सिंहनादवुंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वस्य सैन्यस्य तावकस्य विशाम्पते।  
@@ -408,6 +483,11 @@ By the act he seemed to pour an acid upon the wound of the high-souled son of Pa
 <details><summary>Ganguli</summary>
 
 Deeply pierced therewith, Partha supported himself by seizing the flag-staff. Then a leonine shout was sent forth by all the troops, O monarch, in the belief that Dhananjaya was deprived of life. And Krishna also was scorched with grief upon beholding Partha senseless. Then Kesava comforted Dhananjaya with soothing words..
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णनू कूड पार्थनु मूर्छितनादुदन्नु नोडि तुंबा संतप्तनागि स्नेहित धनंजयनन्नु नीरिनिंद आरैसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -441,6 +521,13 @@ Deeply pierced therewith, Partha supported himself by seizing the flag-staff. Th
 <details><summary>Ganguli</summary>
 
 Then those foremost of car-warriors, (viz., Srutayus and Achyutayus), of true aim, pouring their arrowy showers on all sides, in that battle, made Dhananjaya and Vasudeva of Vrishni's race invisible with their car and car-wheels and Kuvaras, their steeds and flagstaff and banner. And all this seemed wonderful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ इब्बरु रथिगळल्लि श्रेष्ठरू धनंजय मत्तु वार्ष्णेय वासुदेवरन्नु गुरियागिट्टुकॊंडु ऎल्ल कडॆगळिंद शरवर्षगळन्नु सुरिसिदरु.
+
+चक्र-कूबर-रथदॊंदिगॆ मत्तु अश्व-ध्वज-पताकॆगळॊंदिगॆ अवरु युद्धदल्लि अदृश्यरागिबिट्टरु! अदॊंदु अद्भुतवागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -478,6 +565,11 @@ Then those foremost of car-warriors, (viz., Srutayus and Achyutayus), of true ai
 Meanwhile, O Bharata, Vibhatsu slowly regained his senses, like one come back from the very abode of the king of the dead.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! मॆल्लने बीभत्सुवु प्रेतराजन पुरक्कॆ होगि पुनः हिंदिरुगि बंदनो ऎन्नुवंतॆ ऎच्चॆत्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्याश्वस्तस्तु बीभत्सुः शनकैरिव भारत।  
@@ -505,6 +597,11 @@ Meanwhile, O Bharata, Vibhatsu slowly regained his senses, like one come back fr
 Beholding his car with Kesava overwhelmed with arrows and seeing also those two antagonists of his staying before him like two blazing fires, the mighty car-warriors Partha then invoked into existence the weapon named after Sakra. From that weapon flowed thousands of straight shafts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशवनॊंदिगॆ रथवु शरजालगळिंद मुच्चिहोगिरुवुदन्नु मत्तु ऎदिरु अग्नि-वायुगळंतॆ दीप्यमानरागि निंतिरुव शत्रुगळन्नू कंडु महारथ पार्थनु शक्रास्त्रवन्नु प्रयोगिस तॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संछन्नं शरजालेन रथं दृष्ट्वा सकेशवम्।  
@@ -526,6 +623,11 @@ Beholding his car with Kesava overwhelmed with arrows and seeing also those two 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदरिंद सहस्रारु नतपर्वण शरगळु उद्भविसिदवु. अवु आ इब्बरु महेष्वासरन्नू हॊडॆदवु. अवरु बिट्ट बाणगळु पार्थन बाणगळिंद तुंडागि आकाशक्कॆ हारिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -552,6 +654,11 @@ Beholding his car with Kesava overwhelmed with arrows and seeing also those two 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवर शरगळन्नु वेगद शरगळिंद तुंडरिसि पांडवनु अल्लल्लिये आ महारथरॊंदिगॆ होराडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिहत्य शरांस्तूर्णं शरवेगेन पाण्डवः।  
@@ -571,6 +678,11 @@ Beholding his car with Kesava overwhelmed with arrows and seeing also those two 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+फल्गुनन बाणगळिंद बाहु-शिरस्सुगळ्ळु कत्तरिसल्पट्टु अवरिब्बरू भिरुगाळिगॆ सिक्क मरगळंतॆ नॆलद मेलॆ बिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -597,6 +709,11 @@ Beholding his car with Kesava overwhelmed with arrows and seeing also those two 
 And those shafts struck Srutayus and Achyutayus, those mighty bowmen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नोडुववरिगॆ श्रुतायु मत्तु अच्युतायुगळ निधनवु समुद्रवन्नु ऒणगिसिदष्टे विस्मयदायकवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतायुषश्च निधनं वधश्चैवाच्युतायुषः ।  
@@ -620,6 +737,11 @@ And those shafts struck Srutayus and Achyutayus, those mighty bowmen.
 <details><summary>Ganguli</summary>
 
 And the arrows shot by the latter, pierced by those of Partha, coursed through the welkin. And the son of Pandu quickly baffling those arrows by the force of his own arrows, began to career over the field, encountering mighty car-warriors.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर पदानुगराद ऐदुनूरु रथरन्नु संहरिसि पार्थनु भारती सेनॆयन्नु हॊक्कु श्रेष्ठरल्लि श्रेष्ठरन्नू संहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -649,6 +771,13 @@ And the arrows shot by the latter, pierced by those of Partha, coursed through t
 Meanwhile Srutayus and Achyutayus were, by Arjuna's arrowy showers, deprived of their arms and heads. And they fell down on the earth, like a couple of tall trees broken by the wind. And the death of Srutayus and slaughter of Achyutayus created surprise equal to what men would feel at the sight of the ocean becoming dry. Then slaying fifty car-warriors amongst the followers of those two princes, Partha proceeded against the Bharata army, slaying many foremost of warriors. Beholding both Srutayus and Achyutayus slain, their sons, those foremost of men, viz., Niyatayus and Dirghayus, O Bharata, both filled with rage, rushed against the son of Kunti, scattering shafts of diverse kinds, and much pained by the calamity that had happened to their sires.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! श्रुतायु मत्तु अच्युतायु इवरु हतरादुदन्नु नोडि आयुतायु मत्तु दीर्घायुगळु कूड संक्रुद्धरादरु.
+
+अवरिब्बर मक्कळाद आ नरश्रेष्ठरु पितृगळ नियोगदिंद चिंतितरागि विविध बाणगळन्नु चॆल्लुत्ता कौंतेयनन्नु तिरुगि आक्रमणिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतायुषं च निहतं प्रेक्ष्य चैवाच्युतायुषम्।  
@@ -676,6 +805,11 @@ Meanwhile Srutayus and Achyutayus were, by Arjuna's arrowy showers, deprived of 
 Arjuna, excited with rage, in a moment despatched them both towards Yama's abode, by means of straight shafts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु परमक्रुद्धनागि अवरन्नु क्षणदल्लिये सन्नतपर्व शरगळिंद यमन सदनक्कॆ कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावर्जुनो मुहूर्तेन शरैः संनतपर्वभिः।  
@@ -701,6 +835,11 @@ Arjuna, excited with rage, in a moment despatched them both towards Yama's abode
 And those bulls among Kshatriyas (that were in the Kuru army) were unable to resist Partha who agitated the Dhartarashtra ranks, like an elephant agitating the waters of a lake filled with lotuses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सलगवु पद्मसरोवरन्नु हेगो हागॆ सेनॆगळन्नु कदडुत्तिद्द पार्थनन्नु तडॆयलु क्षत्रियपुंगवरिगॆ असाध्यवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोडयन्तमनीकानि द्विपं पद्मसरो यथा।  
@@ -724,6 +863,11 @@ And those bulls among Kshatriyas (that were in the Kuru army) were unable to res
 <details><summary>Ganguli</summary>
 
 Then thousands of trained elephant-riders amongst the Angas, O monarch, filled with rage, surrounded the son of Pandu with their elephant-force.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग अंगदेशक्कॆ सेरिद्द क्रुद्धराद सहस्रारु प्रशिक्षित गजारोही योधरु तम्म गजसेनॆयॊंदिगॆ मत्तु दुर्योधननु कळुहिसिद्द पर्वतोपम आनॆगळॊंदिगॆ पूर्वदवरु मत्तु दक्षिणदवरु हागू कलिंग प्रमुख नृपरु पांडवनन्नु सुत्तुवरॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -776,6 +920,11 @@ Urged by Duryodhana, many kings also of the west and the south, and many others 
 Partha however, with shafts sped from Gandiva, quickly cut off the heads and arms, decked with ornaments, of those advancing combatants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गांडीवदिंद हॊरट उग्र शरगळु मेलॆ बीळुत्तिद्द अवुगळ शिरगळन्नू मत्तु अलंकृतवागिद्द बाहुगळन्नू शीघ्रवागि कत्तरिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामापततां शीघ्रं गाण्डीवप्रेषितैः शरैः।  
@@ -799,6 +948,11 @@ Partha however, with shafts sped from Gandiva, quickly cut off the heads and arm
 <details><summary>Ganguli</summary>
 
 The field of battle, strewn with those heads and arms decked with Angadas, looked like golden stones entwined by snakes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रणभूमियल्लि हरडिहोगिद्द अवर शिरगळू अंगदगळॊंदिगिन बाहुगळू सर्पगळिंद आवृतवाद बंगारद कल्लुगळंतॆ काणुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -827,6 +981,11 @@ The field of battle, strewn with those heads and arms decked with Angadas, looke
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वृक्षगळिंद पक्षिगळु कॆळक्कॆ बीळुवंतॆ विशिखगळिंद कत्तरिसल्पट्ट बाहुगळु मत्तु शिरस्सुगळु आनॆगळ मेलिंद तॊपतॊपनॆ बीळुत्तिरुवुदु कंडुबंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाहवो विशिखैश्छिन्नाः शिरांस्युन्मथितानि च।  
@@ -852,6 +1011,11 @@ The field of battle, strewn with those heads and arms decked with Angadas, looke
 And the arms of warriors cut off therewith, while failing down, looked like birds dropping down from trees.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मळॆगालदल्लि पर्वतगळिंद गैरिकादि धातु मिश्रित कॆंपु बण्णद नीरु हरिदु बरुवंतॆ साविरारु शरगळिंद हॊडॆयल्पट्ट आनॆगळ शरीरगळिंद रक्तवु हरिदु बरुत्तिरुवुदु काणुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरैः सहस्रशो विद्धा द्विपाः प्रसृतशोणिताः।  
@@ -871,6 +1035,11 @@ And the arms of warriors cut off therewith, while failing down, looked like bird
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानारीतियल्लि विकृतरागि काणुत्तिद्द म्लेच्छरु बीभत्सुविन निशित शरगळिंद हतरागि आनॆगळ मेलॆये मलगिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -895,6 +1064,11 @@ And the arms of warriors cut off therewith, while failing down, looked like bird
 <details><summary>Ganguli</summary>
 
 And the elephants, pierced with thousands of arrows and shedding blood (from their wounds), looked like hills in the season of rains with liquefied red chalk streaming down their sides.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नाना विधद वेषगळन्नु धरिसिद्द, नाना शस्त्र समूहगळिंद कूडिद्द अवरु विचित्र शरगळिंद हतरागि रक्तदिंद तोय्द अंगगळिंद हॊळॆयुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -924,6 +1098,11 @@ Others, slain by Partha with sharp shafts, lay prostrate on the field. And many 
 And many, exceedingly frightened, trod down and crushed their own men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सवाररु मत्तु अनुचररॊंदिगॆ सहस्रारु आनॆगळु पार्थन शरगळिंद हतरागि, शरीरगळु चूरु चूरागि रक्तवन्नु कारुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोणितं निर्वमन्ति स्म द्विपाः पार्थशराहताः।  
@@ -948,6 +1127,11 @@ And many, exceedingly frightened, trod down and crushed their own men.
 <details><summary>Ganguli</summary>
 
 And many which were kept as reserves and which were fierce as snakes of virulent poison, did the same.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवु कूगिकॊळ्ळुत्तिद्दवु, कॆलवु बिद्दिद्दवु, इन्नु कॆलवु दिक्कु दिक्कुगळल्लि ओडुत्तिद्दवु. अनेक आनॆगळु तुंबा नोवन्नु अनुभविसि भयदिंद तम्मवरन्ने तुळिदु ध्वंसमाडिदवु. कॆलवु तीक्ष्ण विषवन्नु अडगिसिट्टुकॊंडिरुव सर्पगळंतॆ आयुधपाणिगळन्नु हॊट्टॆय कॆळगॆ अडगिसिकॊंडिकॊंडिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -981,6 +1165,11 @@ And many which were kept as reserves and which were fierce as snakes of virulent
 <details><summary>Ganguli</summary>
 
 And many terrible Yavanas and Paradas and Sakas and Valhikas, and Mlecchas born of the cow (belonging to Vasishtha), of fierce eyes, accomplished in smiting looking like messengers of Death, and all conversant with the deceptive powers of the Asuras and many Darvabhisaras and Daradas and Pundras numbering by thousands, of bands, and together forming a force that was countless, began to shower their sharp shafts upon the son of Pandu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+घोरराद, घोरदृष्ठियुळ्ळ यवनरु, पारदरु, शकरु, सुनिकरॊंदिगॆ गोयोनियल्लि जनिसिद म्लेच्छरु, प्रहारिगळाद कालकल्परु, दार्वाभिसाररु, दरदरु, बाह्लिकरॊंदिगॆ पौंड्ररु असुरमायॆयन्नु बळसि युद्ध माडुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1041,6 +1230,11 @@ Accomplished in various modes of warfare, those Mlecchas covered Arjuna with the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लॆख्कमाडलू साध्यवागद नूरारु सहस्रारु व्रातगळु मिडितॆगळ हिंडिनंतॆ तोरुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1124,6 +1318,11 @@ Upon them, Dhananjaya also quickly poured his arrows. And those arrows, shot fro
 Dhananjaya, having by his arrows caused a shade over the troops like that of the clouds, slew, by the force of his weapons, all the Mlecchas, with heads completely shaved or half-shaved or covered with matted locks, impure in habits, and of crooked faces.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बाणगळिंद सेनॆय मेलॆ चप्परवन्ने निर्मिसि धनंजयनु अस्त्रमायॆयिंद अर्धमुंडन माडिकॊंडिद्द, जटाधारिगळागिद्द, अशुचियरागिद्द, गड्डबिट्टुकॊंडिद्द म्लेच्छरॆल्लरन्नू ऒट्टिगे नाशपडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्रच्छायामिव शरैः सैन्ये कृत्वा धनंजयः।  
@@ -1161,6 +1360,11 @@ Dhananjaya, having by his arrows caused a shade over the troops like that of the
 Those dwellers of hills, pierced with arrows, those denizens of mountain-caves, fled away in fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नूरारु शरगळिंद गायगॊंड आ गिरिगह्वर वासिगळु भीतरागि रणदिंद गुंपु गुंपागि ओडतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरैश्च शतशो विद्धास्ते संघा गिरिचारिणः।  
@@ -1193,6 +1397,11 @@ Those dwellers of hills, pierced with arrows, those denizens of mountain-caves, 
 And ravens and Kankas and wolves, with great glee, drank the blood of those elephants and steeds and their Mleccha-riders overthrown on the field by Partha with his sharp shafts. Indeed, Arjuna caused a fierce river to flow there whose current consisted of blood.
 
 (Slain) foot-soldiers and steeds and cars and elephants constituted its embankments.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नूरारु शरगळिंद बीळिसल्पट्टिद्द आनॆ-कुदुरॆगळ सवारि म्लेच्छर रक्तवन्नु बकपक्षिगळु, कागॆगळु मत्तु तोळगळु संतोषदिंद कुडियुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1234,6 +1443,13 @@ And ravens and Kankas and wolves, with great glee, drank the blood of those elep
 <details><summary>Ganguli</summary>
 
 The showers of shafts poured constituted its rafts and the hairs of the combatants formed its moss and weeds. And the fingers cut off from the arms of warriors, formed its little fishes. And that river was as awful as Death itself at the end of the Yuga.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पदाति-अश्व-गज-रथगळ समूहगळिंद मुच्चिहोगिद्द, ऒंदे समनॆ सुरियुत्तिद्द शरवर्षगळे दोणियागुळ्ळ, केशगळे पाचिहुल्लागिरुव, रक्तवे सुरुळिगळॊंदिगॆ अलॆअलॆयागि हरियुत्तिरुव घोरवाद उग्रवाद नदियु हुट्टिकॊंडितु.
+
+शिरस्त्राणगळे सण्ण सण्ण मीनुगळागिद्दवु. युगांतदल्लि हुट्टुव कालनंतॆ इद्द आनॆगळ शरीरगळिंद तुंबिकॊंडिद्द आ रक्तद नदियु राजपुत्रर, आनॆ-कुदुरॆगळ आरोहि योधर देहगळिंद सुरियुत्तिद्द रक्तदिंद माडल्पट्टित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1278,6 +1494,11 @@ The showers of shafts poured constituted its rafts and the hairs of the combatan
 And that river of blood flowed towards the region of Yama, and the bodies of stain elephants floating on it, obstructed its current.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु मळॆगळॆयुवाग भूमिय हळ्ळ-तिट्टुगळु ऒंदे समनागि काणुवंतॆ रक्तदिंद तुंबिहोगिद्द रणभूमियॆल्लवू ऒंदे समनागि तोरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथास्थलं च निम्नं च न स्याद् वर्षति वासवे॥५२॥  
@@ -1307,6 +1528,11 @@ And that river of blood flowed towards the region of Yama, and the bodies of sta
 <details><summary>Ganguli</summary>
 
 And the earth was covered all over with the blood of Kshatriyas and of elephants and steeds and their riders, and became one bloody expanse like to what is seen when Indra showers a heavy down-pour covering uplands and lowlands alike. And that bull among Kshatriyas despatched six thousand horsemen and again a thousand foremost of Kshatriyas in that battle into the jaws of death.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ क्षत्रियर्षभनु आरु साविर वीरश्रेष्ठरन्नू, पुनः ऒंदु साविर श्रेष्ठ क्षत्रियरन्नु मृत्युलोकक्कॆ कळुहिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1345,6 +1571,11 @@ And the earth was covered all over with the blood of Kshatriyas and of elephants
 Thousands of well-equipped elephants, pierced with arrows, lay prostrate on the field, like hills struck down by thunder.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वज्रदिंद हतवाद पर्वतगळंतॆ शरगळिंद हॊडॆयल्पट्ट सहस्रारु आनॆगळु नॆलक्कुरुळि विधिवत्तागि मलगिकॊंडिवॆयो ऎंदु तोरुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरैः सहस्रशो विद्धा विधिवत्कल्पिता द्विपाः ॥ ५४ ॥  
@@ -1374,6 +1605,11 @@ Thousands of well-equipped elephants, pierced with arrows, lay prostrate on the 
 <details><summary>Ganguli</summary>
 
 And Arjuna careered over the field, slaying steeds and car-warriors and elephants, like an elephant of rent temples crushing a forest a reeds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मदिसिद सलगवु बॆंडिन वनवन्नु नाशपडिसुवंतॆ आ आनॆ-कुदुरॆ-रथगळन्नु नाशगॊळिसुत्ता अर्जुननु तिरुगुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1407,6 +1643,11 @@ And Arjuna careered over the field, slaying steeds and car-warriors and elephant
 <details><summary>Ganguli</summary>
 
 As a conflagration, urged by the wind, consumes a dense forest of trees and creepers and plants and dry wood and grass, even so did that fire, viz., Pandu's son Dhananjaya, having shafts for its flames and urged on by the Krishna-wind, angrily consume the forest of thy warriors.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हेरळवाद मर-बळ्ळि-पॊदरुगळिरुव मत्तु ऒणगिद कट्टिगॆ-हुल्लु-बळ्ळिगळिरुव अरण्यवन्नु वायुविन सहायदिंद अग्नियु हेगॆ सुडुवनो हागॆ निन्न सेनॆयॆंब अरण्यवन्नु कृष्णनॆंब अनिलन सहायदिंद क्रुद्धनाद पांडव धनंजयन रूपद अग्नियु बाणगळॆंब ज्वालॆगळिंद दहिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1444,6 +1685,11 @@ As a conflagration, urged by the wind, consumes a dense forest of trees and cree
 Making the terraces of cars empty, and causing the earth to be strewn, with human bodies, Dhananjaya seemed to dance bow in hand, in the midst of those vast masses of men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रथगळ आसनगळन्नु बरिदु माडुत्ता असुनीगिद नररिंद भूमियन्नु तुंबुत्ता चापवन्नु हिडिद धनंजयनु रणरंगदल्लि नर्तिसुत्तिरुवनो ऎंदु काणुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शून्यान्‌ कुर्वन् रथोपस्थान् मानवैः संस्तरन् महीम् ॥ ५८ ॥  
@@ -1474,6 +1720,11 @@ Making the terraces of cars empty, and causing the earth to be strewn, with huma
 <details><summary>Ganguli</summary>
 
 Deluging the earth with blood by means of his shafts, endued with the strength of the thunder, Dhananjaya, excited with wrath, penetrated into the Bharata host. While thus proceeding, Srutayus, the ruler of the Amvashthas, resisted him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वज्रदंतिद्द बाणगळिंद रणांगणवन्नु रक्तदल्लि मुळुगिसि संक्रुद्धनाद धनंजयनु भारती सेनॆयन्नु प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1510,6 +1761,11 @@ Deluging the earth with blood by means of his shafts, endued with the strength o
 Arjuna then, O sire, speedily felled with keen shafts equipped with Kanka feathers, the steeds of Srutayus struggling in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुंदुवरियुत्तिद्द अवनन्नु अंबष्ठ श्रुतायु7वु तडॆदनु. मारिष! प्रयत्निसुत्तिद्द अवन कुदुरॆगळन्नु अर्जुननु शीघ्रवागि तीक्ष्ण कंकपत्रगळिंद हॊदिसल्पट्टिद्द बाणगळिंद बीळिसिदनु. अन्य बाणगळिंद अवन धनुस्सन्नू कत्तरिसि अर्जुननु तन्न विक्रमवन्नु प्रदर्शिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यार्जुनः शरैस्तीक्ष्णैः कङ्कपत्रपरिच्छदैः ।  
@@ -1534,6 +1790,11 @@ Arjuna then, O sire, speedily felled with keen shafts equipped with Kanka feathe
 <details><summary>Ganguli</summary>
 
 And cutting off with other shafts, the bow also of his antagonist, Partha careered over the field. The ruler of the Amvashthas, then with eyes troubled in wrath, took up a mace and approached the mighty car-warrior Partha and Kesava also in that battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अंबष्ठनु गदॆयन्नु हिडिदु क्रोधदिंद कण्णुगळन्नु तिरुगिसुत्ता रणदल्लि पार्थ मत्तु महारथ केशवनन्नु समीपिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1562,6 +1823,11 @@ And cutting off with other shafts, the bow also of his antagonist, Partha career
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आग आ वीरनु जोरागि नगुत्त गदॆयन्नु ऎत्ति रथवन्नु तडॆदु गदॆयिंद केशवनन्नु हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1594,6 +1860,11 @@ And cutting off with other shafts, the bow also of his antagonist, Partha career
 Then that hero, uplifting his mace, stopped the (progress of Arjuna's) car by its strokes, and struck Kesava also therewith. Then that slayer of hostile heroes, viz., Arjuna, beholding Kesava struck with that mace, became filled with wrath. And, then, O Bharata, that hero, with his shafts, equipped with wings of gold, covered the ruler of the Amvashthas, that foremost or car-warriors, armed with mace, like clouds covering the risen sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! गदॆयिंद केशवनन्नु हॊडॆदुदन्नु नोडि परवीरह अर्जुजनु अंबष्ठन मेलॆ तुंबा क्रुद्धनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदया ताडितं दृष्ट्‌वा केशवं परवीरहा ॥ ६४ ॥  
@@ -1619,6 +1890,11 @@ Then that hero, uplifting his mace, stopped the (progress of Arjuna's) car by it
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग समरदल्लि हेमपुंखद शरगळिंद गदॆयॊंदिगॆ आ रथिगळल्लि श्रेष्ठनन्नु मेघवु उदिसुव सूर्यनन्नु हेगो हागॆ मुच्चिबिट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1649,6 +1925,11 @@ Then that hero, uplifting his mace, stopped the (progress of Arjuna's) car by it
 <details><summary>Ganguli</summary>
 
 With other shafts, Partha then cut off the mace of that high-souled warrior in fragments, reducing it almost to dust. And all this seemed highly wonderful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इतर शरगळिंद आ महात्म अर्जुननु अवन गदॆयन्नू चूरु चूरु माडिदनु. अदु अद्भुतवागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1682,6 +1963,11 @@ With other shafts, Partha then cut off the mace of that high-souled warrior in f
 Beholding that mace of his cut off in fragments, the ruler of the Amvashthas took up another huge mace, and repeatedly struck both Arjuna and Kesava therewith.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु कॆळगॆ बिद्दुदन्नु नोडि अवनु इन्नॊंदु दॊड्ड गदॆयन्नु ऎत्तिकॊंडु अर्जुन मत्तु वासुदेवरन्नु पुनः पुनः हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तां पतितां दृष्ट्‌वा गृह्यान्यां च महागदाम् ॥ ६७ ॥  
@@ -1711,6 +1997,11 @@ Beholding that mace of his cut off in fragments, the ruler of the Amvashthas too
 <details><summary>Ganguli</summary>
 
 Then, Arjuna with a couple of sharp broad-faced arrows, cut off the uplifted arms of Srutayus which held the mace, those arms that looked like a couple of Indra's standard, and with another winged arrow, he cut off the head of that warrior.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु ऎरडु क्षुरप्रगळिंद ऎत्तिद इंद्रध्वजद आकारद अवन भुजगळॆरडन्नू गदॆयॊंदिगॆ कत्तरिसिदनु. इन्नॊंदु पत्रियिंद अवन शिरवन्नु तुंडरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1744,6 +2035,11 @@ Then, Arjuna with a couple of sharp broad-faced arrows, cut off the uplifted arm
 Thus slain, Srutayus fell down, O king, filling the earth with a loud noise, like a tall standard of Indra when the strings, tying it to the engine on which it is set, are cut off.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! यंत्रद बंधनदिंद कळचिद इंद्रध्वजदंतॆ अवनु जोरागि कूगुत्ता हतनागि नॆलद मेलॆ बिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पपात हतो राजन् वसुधामनुनादयन् ॥ ६९ ॥  
@@ -1775,6 +2071,11 @@ Thus slain, Srutayus fell down, O king, filling the earth with a loud noise, lik
 Surrounded then on all sides by rounds of cars and by hundreds upon hundreds of elephants and cars, Partha became invisible like the sun covered with clouds.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गाढवाद रथगळ सेनॆ, आनॆ-कुदुरॆगळिंद आवृतनागिद्द पार्थनु आग घन मोडगळिंद आवृतनाद सूर्यनंतॆ कंडनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथानीकावगाढश्च वारणाश्वशतैर्वृतः ।  
@@ -1784,6 +2085,11 @@ Surrounded then on all sides by rounds of cars and by hundreds upon hundreds of 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उस समय रथियोंकी सेनामें घुसकर सैकड़ों हाथियों और घोड़ोंसे घिरे हुए कुन्तीकुमार अर्जुन बादलोंमें छिपे हुए सूर्यके समान दिखायी देते थे॥७०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि जयद्रथवध पर्वदल्लि अंबष्ठवध ऎन्नुव अरवत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

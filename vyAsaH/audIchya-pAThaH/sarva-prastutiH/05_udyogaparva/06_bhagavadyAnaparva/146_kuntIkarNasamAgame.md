@@ -14,6 +14,11 @@ title_full = "146 कर्णका कुन्तीको उत्तर �
 
 कर्णका कुन्तीको उत्तर तथा अर्जुनको छोड़कर शेष चारों पाण्डवोंको न मारनेकी प्रतिज्ञा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तंदॆ सूर्यनु कुंतियु सत्यवन्नु नुडियुत्तिद्दाळॆंदु हेळिदरू चंचलनागदे कर्णनु क्षत्रियनागि हुट्टियू क्षत्रियर गौरववु सिगदंतॆ माडिद अपराधियॆंदु कुंतियन्नु निंदिसि “धृतराष्ट्रन मक्कळिगागि नानु नन्न बल-शक्तिगळन्नु बळसि निन्न मक्कळॊंदिगॆ होराडुत्तेनॆ” ऎंदू आदरॆ “निनगॆ ऐवरिगिंत कडिमॆ मक्कळिरुवुदिल्ल. अर्जुनननु इल्लवादरॆ कर्णनिरुत्तानॆ अथवा नानु हतनादरॆ अर्जुननिरुत्तानॆ” ऎंदु हेळिदुदु (1-22). हागॆये आगलॆंदु हेळि कुंतियु कर्णनन्नु बिगिदप्पि अवनिंद बीळ्कॊंडिदुदु (23-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "146 कर्णका कुन्तीको उत्तर �
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said (After Kunti had said this), Karna heard an affectionate voice issued out of the solar circle. Coming from a great distance, that voice was uttered by Surya himself with paternal affection. (And it said)--The words said by Pritha are true.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग कर्णनु सूर्यमंडलदिंद ई वात्सल्यपूर्वक मातन्नु केळिदनु. दूरदिंद बंद आ वात्सल्यद मातु तंदॆ भास्करनदागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“कर्ण! पृथॆयु सत्यवन्ने हेळिद्दाळॆ. तायिय मातिनंतॆ माडु. नरव्याघ्र! अदरंतॆ नडॆदुकॊंडरॆ निनगॆ ऎल्ल श्रेयस्सागुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यमाह पृथा वाक्यं कर्ण मातृवचः कुरु।  
@@ -83,6 +98,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ तायि मत्तु तंदॆ स्वयंभानुवु हेळलु सत्यधृति कर्णन मनस्सु चंचलवागलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -112,6 +132,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 O Karna, act according to the words of thy mother. O tiger among men, great good will result to thee if thou fully followest those words.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “क्षत्रिये! निन्न नियोगदंतॆ नडॆदुकॊळ्ळुवुदे नन्न धर्मद द्वार ऎंदु नीनु हेळिदुदरल्लि ननगॆ श्रद्धॆयिल्लवॆंदल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -144,6 +169,11 @@ _कर्ण बोला—_ राजपुत्रि! तुमने ज�
 "Vaisampayana continued, 'Though, thus addressed by his mother, and by also his father Surya himself, Karna's heart did not yet waver, for he was firmly devoted to truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ नन्नन्नु बिसुटु नीनु सरिपडिसलिक्कागदंतह पापवन्नु माडि, ननगॆ दॊरकबेकागिद्द यशस्सु कीर्तिगळन्नु नाशपडिसिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकरोन्मयि यत् पापं भवती सुमहात्ययम्।  
@@ -172,6 +202,11 @@ _कर्ण बोला—_ राजपुत्रि! तुमने ज�
 <details><summary>Ganguli</summary>
 
 And he said, 'O Kshatriya lady, I cannot admit what thou hast said, viz., that obedience to thy commands constituteth (in my case) the highest of my duties. O mother, I was abandoned by thee as soon as I was born. This great injury, involving risk to life itself, that thou didst me, hath been destructive of my achievements and fame. If, indeed, I am a Kshatriya, I have, for thee, been deprived of all the rites of a Kshatriya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियनागि हुट्टियू क्षत्रियरिगॆ सल्लबेकाद गौरववन्नु पडॆयलिल्ल. नीनु ननगॆ माडिद ई अहित कार्यवन्नु याव शत्रुवु ताने माडियानु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -204,6 +239,11 @@ And he said, 'O Kshatriya lady, I cannot admit what thou hast said, viz., that o
 What enemy would have done me a greater injury?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माडबेकाद समयदल्लि ननगॆ नीनु ईग तोरिसुव अनुकंपवन्नु तोरिसलिल्ल. संस्कारगळिंद वंचिसिद निन्न ई मगनिगॆ ईग हीगॆ माडॆंदु हेळुत्तिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रियाकाले त्वनुक्रोशमकृत्वा त्वमिमं मम।  
@@ -234,6 +274,11 @@ What enemy would have done me a greater injury?
 Without showing me mercy, when thou shouldst have shown it, and having kept me divested of all the rites (that are obligatory in consequence of the order of my birth), thou wouldst however, lay thy command on me today! Thou hadst never before sought my good as a mother should. Thou addressest me today, however, desiring to do good to thyself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तायियंतॆ नीनु ऎंदू ननगॆ हितवागि नडॆदुकॊळ्ळलिल्ल. ईग नीनु केवल निन्न हितवन्नु बयसि ननगॆ तिळिसि हेळुत्तिद्दीयॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वै मम हितं पूर्वं मातृवच्चेष्टितं त्वया।  
@@ -257,6 +302,11 @@ Without showing me mercy, when thou shouldst have shown it, and having kept me d
 <details><summary>Ganguli</summary>
 
 Who is there that would not be afraid of Dhananjaya having Krishna with him (for the driver of his car)? If, therefore, I go today unto the Parthas, who is there that would not regard me as doing so from fright? Hitherto, nobody knew me to be their brother.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णन सहायपडॆदिरुव धनंजयन ऎदिरु यारु ताने नडुगुवुदिल्ल? ईग नानु पार्थरन्नु सेरिदरॆ भयदिंद हागॆ माडिदॆ ऎंदु यारु ताने तिळिदुकॊळ्ळुवुदिल्ल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -284,6 +334,11 @@ Who is there that would not be afraid of Dhananjaya having Krishna with him (for
 If, giving out on the eve of battle that I am their brother, I go to the Pandavas, what would all the Kshatriyas say?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदूवरॆगॆ अवर अण्णनॆंदु विदितनागिरद ननगॆ ईग युद्धद समयदल्लि गॊत्तागिदॆ. ईग पांडवर कडॆ होदरॆ क्षत्रियरु नन्न कुरितु एनु हेळुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्राता विदितः पूर्वं युद्धकाले प्रकाशितः।  
@@ -307,6 +362,11 @@ If, giving out on the eve of battle that I am their brother, I go to the Pandava
 <details><summary>Ganguli</summary>
 
 Furnished with every object of desire, and worshipped by them with a view to make me happy, how can I render that friendship of Dhritarashtra's sons utterly futile?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धार्तराष्ट्ररु सर्वकामगळिंद संविभक्तरागि सदा नन्नन्नु तुंबा पूजिसिद्दारॆ. ईग नानु अदन्नु हेगॆ निष्फलवन्नागि माडलि?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -334,6 +394,13 @@ Furnished with every object of desire, and worshipped by them with a view to mak
 <details><summary>Ganguli</summary>
 
 Having provoked hostilities with others, they always wait on me respectfully, and always bow down to me, as the Vasus bow down to Vasava. They think that aided by my might, they are capable of encountering the foe. How can I then frustrate that cherished hope of theirs? With me as their boat, they desire to cross the impassable ocean of battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग शत्रुगळॊंदिगॆ वैरवन्नु कट्टिकॊंडु अवरु नित्यवू नन्नन्नु वसुगळु वासवनन्नु हेगो हागॆ पूजिसुत्तारॆ, नमस्करिसुत्तारॆ.
+
+नन्न शक्तियिंद शत्रुगळ शक्तियन्नु ऎदुरिसबल्लरु ऎंदु तिळिदुकॊंडिरुव अवर मनोरथवन्नु इंदु नानु हेगॆ ऒडॆदु हाकलि?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -370,6 +437,11 @@ Having provoked hostilities with others, they always wait on me respectfully, an
 How can I then abandon them that are desirous of crossing that ocean which hath no other ferry?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+साधिसलसाध्यवाद ई संग्रामवॆंब सागरवन्नु दाटिसलु साध्यमाडबल्ल दोणियंतॆ नन्नन्नु नोडुत्तिरुव अवरन्नु नानु हेगॆ तॊरॆयबल्लॆनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया प्लवेन संग्रामं तितीर्षन्ति दुरत्ययम्।  
@@ -393,6 +465,11 @@ How can I then abandon them that are desirous of crossing that ocean which hath 
 <details><summary>Ganguli</summary>
 
 This is the time when all those have been supported by Dhritarashtra's sons should exert themselves for their masters. I shall certainly act for them, reckless of even my life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धार्तराष्ट्रनन्नु अवलंबिसि जीविसुववरिगॆ इदे कालवु बंदिदॆ. नन्न प्राणवन्नु रक्षिसिकॊळ्ळदे नन्न कर्तव्यवन्नु माडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -427,6 +504,13 @@ This is the time when all those have been supported by Dhritarashtra's sons shou
 Those sinful men of unsteady heart, who, well-fed and well-furnished (with every necessary) by their masters, undo the benefit received by them when the time cometh for paying back, are thieves of their master's cakes, have neither this nor the other world for them. I will not speak deceitfully unto thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चॆन्नागि पोषितरागि कृतार्थरागिरुववरु अवरिगॆ माडिदुदन्नु कडॆगणिसि, समय बंदाग हिंदॆ पडॆद ऎल्ल लाभगळन्नू अल्लगळॆयुववरु पापिष्टरु.
+
+राजरन्नु दुर्बलगॊळिसुव आ भर्तृपिंडापहारि पापकर्मिगळिगॆ ई लोकदल्लियागली परलोकदल्लियागली ऒळ्ळॆयदागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतार्थाः सुभृता ये हि कृत्यकाले ह्युपस्थिते।  
@@ -454,6 +538,11 @@ Those sinful men of unsteady heart, who, well-fed and well-furnished (with every
 For the sake of Dhritarashtra's son, I shall fight against thy sons to the best of my strength and might.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रन मक्कळिगागि नानु नन्न बल शक्तिगळन्नु बळसि निन्न मक्कळॊंदिगॆ होराडुत्तेनॆ. निनगॆ सुळ्ळन्नु हेळुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रस्य पुत्राणामर्थे योत्स्यामि ते सुतैः।  
@@ -477,6 +566,11 @@ For the sake of Dhritarashtra's son, I shall fight against thy sons to the best 
 <details><summary>Ganguli</summary>
 
 I must not, however, abandon kindness and the conduct that becometh the good. Thy words, therefore, however beneficial cannot be obeyed by me now. This thy solicitation to me will not yet be fruitless.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्पुरुषरिगॆ उचितवाद मानवीय नडतॆयन्नु रक्षिसि, ननगॆ ऒळ्ळॆयदागदिद्दरू इंदु निन्न मातिनंतॆ माडुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -504,6 +598,11 @@ I must not, however, abandon kindness and the conduct that becometh the good. Th
 <details><summary>Ganguli</summary>
 
 Except Arjuna, thy other sons, Yudhishthira, Bhima, and the twins, though capable of being withstood by me in tight and capable also of being slain, shall not yet be slain by me. It is with Arjuna alone, among all the combatants of Yudhishthira, that I will fight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरू नन्नॊडनॆ नीनु नडॆसिद ई प्रयत्नवु निष्फलवागुवुदिल्ल. अवरन्नु ऎदुरिसि कॊल्लबल्लॆनादरू नानु युद्धदल्लि निन्न मक्कळन्नु – अर्जुननन्नु बिट्टु, युधिष्ठिर, भीम, मत्तु यमळरन्नु – कॊल्लुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -538,6 +637,11 @@ Except Arjuna, thy other sons, Yudhishthira, Bhima, and the twins, though capabl
 Slaying Arjuna in battle, I shall achieve great merit, or slain by Savyasachin, I shall be covered with glory. O famous lady, the number of thy sons will never be less than five.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरन बलदल्लिरुव अर्जुननॊंदिगॆ नन्न युद्धवु नडॆयुत्तदॆ. अर्जुननन्नु कॊंदु ननगॆ नन्न फलवु दॊरॆयुत्तदॆ. अथवा सव्यसाचियिंद हतनादरॆ यशस्सन्नु पडॆयुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनं हि निहत्याजौ सम्प्राप्तं स्यात् फलं मया।  
@@ -561,6 +665,11 @@ Slaying Arjuna in battle, I shall achieve great merit, or slain by Savyasachin, 
 <details><summary>Ganguli</summary>
 
 Five it will always be,--either with me, or with Arjuna, and myself slain.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यशस्विनी! निनगॆ ऐवरिगिंत कडिमॆ मक्कळिरुवुदिल्ल. अर्जुनननु इल्लवादरॆ कर्णनिरुत्तानॆ अथवा नानु हतनादरॆ अर्जुननिरुत्तानॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -588,6 +697,11 @@ Five it will always be,--either with me, or with Arjuna, and myself slain.'
 "Hearing these words of Karna, Kunti who was trembling with grief, embraced her son who was unmoved in consequence of his fortitude, and said, 'Indeed, O Karna, even if what thou sayest seemeth to be possible, the Kauravas will certainly be exterminated. Destiny is all. Thou hast, however, O grinder of foes, granted to four of thy brothers the pledge of safety.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कर्णन ई मातुगळन्नु केळि कुंतियु दुःखदिंद नडुगिदळु. ओलाडदे धैयदिंदिद्द पुत्र कर्णनन्नु बिगिदप्पि हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति कर्णवचः श्रुत्वा कुन्ती दुःखात् प्रवेपती।  
@@ -607,6 +721,11 @@ Five it will always be,--either with me, or with Arjuna, and myself slain.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“कर्ण! हीगॆये आगलि! नीनु हेळिदंतॆ कौरवरु क्षय हॊंदुत्तारॆ. दैववु बलवत्तरवादुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -631,6 +750,11 @@ Five it will always be,--either with me, or with Arjuna, and myself slain.'
 <details><summary>Ganguli</summary>
 
 Let that pledge be borne in thy remembrance at the time of shooting of weapons in battle.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुकर्शन! निन्न नाल्वरु तम्मंदिरिगॆ नीनु नीडिरुव अभयवन्नु नॆनपिनल्लिट्टुकॊंडु संगरक्कॆ प्रायश्चित्तवन्नु माडिको.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -658,6 +782,11 @@ Let that pledge be borne in thy remembrance at the time of shooting of weapons i
 And having told all this, Pritha also addressed Karna, saying, 'Blessed be thou, and let health be thine.' And Karna replied unto her, saying, 'Be it so!' And they then left the spot, wending in different directions.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आरोग्यवागिरु! मंगळवागलि!” ऎंदु पृथॆयु कर्णनिगॆ हेळिदळु. प्रीतियिंद कर्णनु अवळिगॆ वंदिसिदनु. इब्बरू बेरॆ बेरॆ दारिगळल्लि होदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनामयं स्वस्ति चेति पृथाथो कर्णमब्रवीत्।  
@@ -667,6 +796,11 @@ And having told all this, Pritha also addressed Karna, saying, 'Blessed be thou,
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘तुम्हारा कल्याण हो। तुम्हें किसी प्रकारका कष्ट न हो।’ इस प्रकार जब कुन्तीने कर्णसे कहा, तब कर्णने भी ‘तथास्तु’ कहकर उसकी बात मान ली। फिर वे दोनों पृथक्-पृथक् अपने स्थानको चले गये॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि कर्णविवाद पर्वदल्लि कुंतीकर्णसमागमदल्लि नूरानल्वत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

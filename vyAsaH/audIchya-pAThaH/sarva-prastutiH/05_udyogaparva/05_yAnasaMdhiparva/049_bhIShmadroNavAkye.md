@@ -14,6 +14,11 @@ title_full = "049 भीष्मका दुर्योधनको संध
 
 भीष्मका दुर्योधनको संधिके लिये समझाते हुए श्रीकृष्ण और अर्जुनकी महिमा बताना एवं कर्णपर आक्षेप करना, कर्णकी आत्मप्रशंसा, भीष्मके द्वारा उसका पुनः उपहास एवं द्रोणाचार्यद्वारा भीष्मजीके कथनका अनुमोदन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुर्योधननिगॆ भीष्मनु कृष्णार्जुनरु नरनारायणरॆंदु तिळिसुवुदु (1-28). मध्यदल्लि कर्णनु आक्षेपिसलु भीष्मनु धृतराष्ट्रनिगॆ आत्मश्लाघी कर्णनिंदले कुरुवंशवु नाशवागबहुदॆंदु ऎच्चरिसुवुदु (29-41). आग द्रोणनु “भीष्मनु हेळिदंतॆ युद्धक्किंत मॊदलु पांडवरॊंदिगॆ कूडुवुदु साधुवॆंदु ननगन्निसुत्तदॆ” ऎन्नलु द्रोण-भीष्मर आ मातुगळन्नु अनादरिसि राजनु पांडवर कुरितु संजयनन्नु पुनः पश्निसिदुदु (42-47).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "049 भीष्मका दुर्योधनको संध
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'In the midst, O Bharata, of all those assembled kings, Bhishma, the son of Santanu, then said these words unto Duryodhana, 'Once on a time, Vrihaspati and Sakra went to Brahma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! आ राजरुगळॆल्लरू सेरिरुवाग शांतनव भीष्मनु दुर्योधननिगॆ ई मातुगळन्नु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! व�
 The Maruts also with Indra, the Vasus with Agni, the Adityas, the Sadhyas, the seven celestial Rishis, the Gandharvas, Viswavasu, and the beautiful tribes of the Apsaras, all approached the ancient Grandsire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ऒम्मॆ बृहस्पति मत्तु इंद्ररु ब्रह्मन उपस्थितियल्लि बंदरु. इंद्रनॊडनॆ मरुतरु, वसुगळु, अश्विनियरु, आदित्यरु, साध्यरु, सप्तर्षिगळु, दिवदल्लिरुव विश्वावसुगळु, गंधर्वरु, शुभ अप्सरगणगळू इद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहस्पतिश्चोशना च ब्रह्माणं पर्युपस्थितौ।  
@@ -91,6 +106,11 @@ The Maruts also with Indra, the Vasus with Agni, the Adityas, the Sadhyas, the s
 <details><summary>Ganguli</summary>
 
 And having bowed down unto the Lord of the universe, all those dwellers of heaven sat around him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिगॆ होगि लोकवृद्ध पितामहनिगॆ नमस्करिसि दिवौकसरु विश्वेशनन्नु सुत्तुवरॆदु कुळितुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -123,6 +143,11 @@ And having bowed down unto the Lord of the universe, all those dwellers of heave
 Just then, the two ancient deities, the Rishis Nara and Narayana, as if drawing unto themselves by their own energy the minds and energies of all who were present there, left the place.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदे समयदल्लि तम्म मनस्सिनिंदले दिवौकसर तेजस्सन्नु सॆळॆयुत्ता पूर्वदेवराद नर-नारायण ऋषिगळु अल्लिंद हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां मनश्च तेजश्चाप्याददानाविवौजसा ।  
@@ -146,6 +171,11 @@ Just then, the two ancient deities, the Rishis Nara and Narayana, as if drawing 
 <details><summary>Ganguli</summary>
 
 Thereupon, Vrihaspati asked Brahma, saying,--Who are these two that leave the place without worshipping thee? Tell us, O Grandsire, who are they?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृहस्पतियु ब्रह्मनन्नु इवरु यारॆंदु प्रश्निसिदनु. “अवरिब्बरू निन्नन्नु पूजिसदे होदरु. पितामह! अवर कुरितु हेळु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -178,6 +208,11 @@ Thereupon, Vrihaspati asked Brahma, saying,--Who are these two that leave the pl
 <details><summary>Ganguli</summary>
 
 Thus asked, Brahma said, 'These two, endued with ascetic merit, blazing with effulgence and beauty, illuminating both the earth and the heaven, possessed of great might, and pervading and surpassing all, are Nara and Narayana, dwelling now in the region of Brahman having arrived from the other world. Endued with great might and prowess, they shine in consequence of their own asceticism. By their acts they always contribute to the joy of the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “पृथ्वि-आकाशगळन्नु बॆळगिसुवंतॆ प्रज्वलिसुत्तिरुव, ऎल्लवन्नु व्यापिसि, ऎल्लवक्कू आधाररागिरुव, महाबलशालिगळाद ई इब्बरु तपस्विगळु नर-नारायणरु. लोकलोकगळल्लि इरुत्तारॆ. अवर तपस्सिनिंद ऊर्जितरागिद्दारॆ. महासत्वपराक्रमिगळागिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -213,6 +248,11 @@ _ब्रह्माजी बोले—_ बृहस्पते! ये �
 Worshipped by the gods and the Gandharvas, they exist only for the destruction of Asuras.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इब्बरू तम्म कर्मगळिंदले लोकगळिगॆ आनंदवन्नु तरुत्तारॆ. देवगंधर्व पूजितराद अवरु असुर वधॆगागिये इद्दारॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतौ हि कर्मणा लोकं नन्दयामासतुर्ध्रुवम्।  
@@ -244,6 +284,11 @@ Worshipped by the gods and the Gandharvas, they exist only for the destruction o
 "Bhishma continued, 'Having heard these words, Sakra went to the spot where those two were practising ascetic austerities, accompanied by all the celestials and having Vrihaspati at their head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अदन्नु केळि शक्रनु बृहस्पतियुन्नु मुंदिट्टुकॊंडु देवगणगळॊंदिगॆ अवरिब्बरू तपस्सन्नु तपिसुत्तिद्दल्लिगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जगाम शक्रस्तच्छ्रुत्वा यत्र तौ तेपतुस्तपः।  
@@ -267,6 +312,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 At that time, the dwellers of heaven had been very much alarmed in consequence of a war raging between themselves and the Asuras. And Indra asked that illustrious couple to grant him a boon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग देवतॆगळिगॆ असुररिंद हुट्टिद घोर भयदिंद दिवौकसरु महात्म नर-नारायणरल्लि वरवन्नु बेडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -297,6 +347,11 @@ At that time, the dwellers of heaven had been very much alarmed in consequence o
 <details><summary>Ganguli</summary>
 
 Thus solicited, O best of the Bharata race, those two said,--Name thou the boon.--Upon this Sakra said unto them,--Give us your aid.--They then said unto Sakra,--We will do what thou wishest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! अवरु केळु ऎंदु हेळलु शक्रनु सहाय माडबेकु ऎंदु अवरल्लि केळिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -335,6 +390,11 @@ Thus solicited, O best of the Bharata race, those two said,--Name thou the boon.
 And then it was with their aid that Sakra subsequently vanquished the Daityas and the Danavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवरिब्बरू शक्रनिगॆ नीनु बयसिदुदन्नु माडुत्तेवॆ ऎंदरु. अवरिब्बर सहायदिंद शक्रनु दैत्यदानवरन्नु जयिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तौ शक्रमब्रूतां करिष्यावो यदिच्छसि।  
@@ -358,6 +418,11 @@ And then it was with their aid that Sakra subsequently vanquished the Daityas an
 <details><summary>Ganguli</summary>
 
 The chastiser of foes, Nara, slew in battle hundreds and thousands of Indra's foes among the Paulomas and the Kalakhanjas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप नरनु संग्रामदल्लि इंद्रन शत्रुगळाद पौलोमरन्नू कालखंजरन्नू नूरारु साविरारु संख्यॆगळल्लि संहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -391,6 +456,11 @@ The chastiser of foes, Nara, slew in battle hundreds and thousands of Indra's fo
 It was this Arjuna, who, riding on a whirling car, severed in battle, with a broad-headed arrow, the head of the Asura Jambha while the latter was about to swallow him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे अर्जुननु रणदल्लि तिरुगुत्तिरुव रथदल्लि निंतु नुंगलु बरुत्तिद्द जंभन शिरवन्नु भल्लॆयिंद कत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष भ्रान्ते रथे तिष्ठन् भल्लेनापाहरच्छिरः।  
@@ -419,6 +489,11 @@ It was this Arjuna, who, riding on a whirling car, severed in battle, with a bro
 <details><summary>Ganguli</summary>
 
 It was he who afflicted (the Daitya city of Hiranyapura) on the other side of the ocean, having vanquished in battle sixty thousands of Nivatakavachas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवने समुद्रद आचॆयिरुव हिरण्यपुरदल्लि वासिसुत्तिरुव अरवत्तु साविर निवातकवचरन्नु रणदल्लि संहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -457,6 +532,11 @@ It was he who afflicted (the Daitya city of Hiranyapura) on the other side of th
 It was this conqueror of hostile towns, this Arjuna of mighty arms, that gratified Agni, having vanquished the very gods with Indra at their head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई परपुरंजय महाबाहु अर्जुनने इंद्रनॊडनॆ देवतॆगळन्नु गॆद्दु जातवेदसनन्नु तृप्तिगॊळिसिदनु. नारायणनू कूड अल्लि इन्नू हॆच्चिन अन्यरन्नु संहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष देवान् सहेन्द्रेण जित्वा परपुरञ्जयः।  
@@ -476,6 +556,11 @@ It was this conqueror of hostile towns, this Arjuna of mighty arms, that gratifi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ ईर्वरु महावीर्यरु ऒंदागिद्दुदन्नु नोडु. महारथि वीर वासुदेव-अर्जुनरु ऒंदागिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -507,6 +592,11 @@ It was this conqueror of hostile towns, this Arjuna of mighty arms, that gratifi
 And Narayana also hath, in this world, destroyed in the same way numberless other Daityas and Danavas. Even such are those two of mighty energy that are now seen united with each other. It hath been heard by us that the two heroic and mighty car-warriors, Vasudeva and Arjuna, that are now united with each other, are those same ancient gods, the divine Nara and Narayana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरे पूर्वदेवराद नर-नारायणदेवरॆंदु केळिद्देवॆ. मानुषलोकदल्लि अवरु इंद्रनू सेरि सुरासुररिगॆ अजेयरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवार्जुनौ वीरौ समवेतौ महारथौ।  
@@ -531,6 +621,11 @@ And Narayana also hath, in this world, destroyed in the same way numberless othe
 <details><summary>Ganguli</summary>
 
 Amongst all on earth they are incapable of being vanquished by the Asuras and the gods headed by Indra himself. That Narayana is Krishna, and that Nara is Falguna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ नारायणने कृष्ण. फल्गुनननु नरनॆंदु हेळुत्तारॆ. नारायण मत्तु नरर सत्व ऒंदे. आकृति मात्र ऎरडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -558,6 +653,11 @@ Amongst all on earth they are incapable of being vanquished by the Asuras and th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवर कर्मगळिंद इब्बरू अक्षय लोकगळन्नु पडॆदिद्दारॆ. युद्धद कालवु बंदागलॆल्ला पुनः पुनः जन्म ताळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -595,6 +695,11 @@ Amongst all on earth they are incapable of being vanquished by the Asuras and th
 Indeed, they are one Soul born in twain. These two, by their acts, enjoy numerous eternal and inexhaustible regions, and are repeatedly born in those worlds when destructive wars are necessary. For this reason their mission is to fight. Just this is what Narada, conversant with the Vedas, had said unto the Vrishnis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद अवर कर्मवे होराडुवुदु. इदन्नु वेदविदु नारदनु वृष्णिगळॆल्लरिगॆ हेळि तिळिसिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् कर्मैव कर्तव्यमिति होवाच नारदः।  
@@ -627,6 +732,11 @@ Indeed, they are one Soul born in twain. These two, by their acts, enjoy numerou
 When thou, O Duryodhana, wilt see Kesava with conch-shell and discus, and mace in hand, and that terrible wielder of the bow, Arjuna, armed with weapons, when thou wilt behold those eternal and illustrious ones, the two Krishnas seated on the same car, then wilt thou, O child, remember these my words.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! दुर्योधन! ऎंदु नीनु शंख-चक्र-गदापाणियाद केशवनन्नु, मत्तु अस्त्रगळन्नु हिडिदिरुव भीमधन्वि अर्जुननन्नु, आ सनातन महावीर कृष्णरिब्बरू ऒंदे रथदल्लि नोडुत्तीयो अंदु नीनु नन्न मातन्नु नॆनपिसिकॊळ्ळुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शङ्खचक्रगदाहस्तं यदा द्रक्ष्यसि केशवम्।  
@@ -654,6 +764,11 @@ When thou, O Duryodhana, wilt see Kesava with conch-shell and discus, and mace i
 Why should not such danger threaten the Kurus when thy intellect, O child, hath fallen off from both profit and virtue?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बहुषः कुरुगळ विनाशवु इन्नू बंदिल्ल; आदरॆ मगू! निन्न बुद्धियु धर्म-अर्थगळिंद तप्पिरबहुदे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नोचेदयमभावः स्यात् कुरूणां प्रत्युपस्थितः।  
@@ -677,6 +792,11 @@ Why should not such danger threaten the Kurus when thy intellect, O child, hath 
 <details><summary>Ganguli</summary>
 
 If thou heedest not my words, thou shalt then have to hear of the slaughter of many, for all the Kauravas accept thy opinion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग नन्न मातुगळन्नु नीनु तिळिदुकॊळ्ळदे इद्दरॆ इदन्ने बहळष्टु जनरु हतराद मेलॆ केळुत्तीयॆ. ऎल्ल कुरुगळू निन्न मातुगळन्ने मन्निसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -704,6 +824,13 @@ If thou heedest not my words, thou shalt then have to hear of the slaughter of m
 <details><summary>Ganguli</summary>
 
 Thou art alone in holding as true the opinion, O bull of the Bharata race, only three persons, viz., Karna, a low-born Suta's son cursed by Rama, Sakuni, the son of Suvala, and thy mean and sinful brother Dussasana.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! केवल मूरु मंदिगळ अभिप्रायगळन्नु नीनु स्वीकरिसुत्तीयॆ - रामनिंद शपितनाद[^bmr_05_048_48_1] आ दुर्जात सूतपुत्र कर्ण, सौबल शकुनि मत्तु आ निन्न नीच पापि तम्म दुःशासन.”
+
+[^bmr_05_048_48_1]: मुंदॆ शांति पर्वद 2ने अध्यायदल्लि कर्णनु परशुरामनिंद शपितनाद कथॆयन्नु नारदनु युधिष्ठिरनिगॆ हेळुव प्रसंगवु बरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -738,6 +865,11 @@ Thou art alone in holding as true the opinion, O bull of the Bharata race, only 
 'Karna said. 'It behoveth thee not, O blessed grandsire, to use such words towards me, for I have adopted the duties of the Kshatriya order without falling off from those of my own.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “बहुवर्ष बाळिद पितामह! नन्न कुरितु आ रीति मातनाडबेड! स्वधर्मवन्नु त्यजिसदे क्षत्रधर्मवन्नु नानु पालिसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैवमायुष्मता वाच्यं यन्मामात्थ पितामह।  
@@ -758,6 +890,11 @@ _कर्ण बोला—_ पितामह! आपने मेरे प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि नानु कॆट्टदागि नडॆदुकॊंडिद्देनॆंदु नीनु नन्नन्नु ई रीति हीयाळिसुत्तिद्दीयॆ? नानु ऎंदादरू तप्पु माडिद्दुदु धार्तराष्ट्रनिगॆ तिळिदिल्लवल्ल?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -822,6 +959,11 @@ Besides, what wickedness is there in me?
 I have no sin known to any one of Dhritarashtra's people. I have never done any injury to Dhritarashtra's son; on the other hand, I will slay all the Pandavas in battle. How can they that are wise make peace again with those that have before been injured? It is always my duty to do all that is agreeable to king Dhritarashtra, and especially to Duryodhana, for he is in possession of the kingdom.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न ऎल्ल कार्यगळू राज धृतराष्ट्रनिगॆ मत्तु हागॆये दुर्योधननिगॆ कूड ऒळ्ळॆयदागलॆंदे. अवने राज्यवन्नु नडॆसुत्तिद्दानल्ल!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञो हि धृतराष्ट्रस्य सर्वं कार्यं प्रियं मया।  
@@ -864,6 +1006,11 @@ I have no sin known to any one of Dhritarashtra's people. I have never done any 
 "Vaisampayana continued, 'Having listened to these words of Karna, Bhishma the son of Santanu, addressing king Dhritarashtra, again said, 'Although this one often boasteth saying,--I shall slay the Pandavas,--yet he is not equal to even a sixteenth part of high-souled Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कर्णन आ मातुगळन्नु केळि शांतनव भीष्मनु महाराज धृतराष्ट्रनिगॆ पुनः ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णस्य तु वचः श्रुत्वा भीष्मः शान्तनवः पुनः।  
@@ -883,6 +1030,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“पांडवरन्नु नानु कॊल्लुत्तेनॆ ऎंदु नित्यवू कॊच्चिकॊळ्ळुव इवनु महात्म पांडवर ऒंदु कालु भागक्कू समनल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -914,6 +1066,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 Know that the great calamity that is about to overtake thy sons of wicked souls, is the act of this wretched son of a Suta!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न दुरात्म मक्कळिगॆ बरलिरुव गंडांतरवु ई दुर्मति सूतपुत्रन कॆलस ऎन्नुवुदन्नु तिळिदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनयो योऽयमागन्ता पुत्राणां ते दुरात्मनाम्।  
@@ -939,6 +1096,11 @@ Know that the great calamity that is about to overtake thy sons of wicked souls,
 Relying upon him, thy foolish son Suyodhana hath insulted those heroes of celestial descent, those chastiser of all foes. What, however, is that difficult feat achieved by this wretch before that is equal to any of those achieved of old by every one of the Pandavas?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवनन्नु आश्रयिसि निन्न मग मंदबुद्धि सुयोधननु आ वीर अरिंदम देवपुत्ररन्नु अपमानिसुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतमाश्रित्य पुत्रस्ते मन्दबुद्धिः सुयोधनः।  
@@ -958,6 +1120,11 @@ Relying upon him, thy foolish son Suyodhana hath insulted those heroes of celest
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒब्बॊब्बरागि पांडवरॆल्लरू ई हिंदॆ माडिदंतह याव दुष्कर कर्मवन्नु इवनु ई हिंदॆ माडिद्दानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -982,6 +1149,13 @@ Relying upon him, thy foolish son Suyodhana hath insulted those heroes of celest
 <details><summary>Ganguli</summary>
 
 Beholding in the city of Virata his beloved brother slain by Dhananjaya who displayed such prowess, what did this one then do?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विराटनगरदल्लि तन्न प्रिय तम्मने विक्रमि धनंजयनिंद हतनागलु इवनेनु माडिद[^bmr_05_048_48_2]?
+
+[^bmr_05_048_48_2]: कर्णन सोदर संग्रामजितुवन्नु अर्जुननु संहरिसिद विषयवु विराटपर्वद अध्याय 49 र श्लोक 18रल्लि बंदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1009,6 +1183,11 @@ Beholding in the city of Virata his beloved brother slain by Dhananjaya who disp
 When Dhananjaya, rushing against all the assembled Kurus, crushed them and took away their robes, was this one not there then?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुगळॆल्लरन्नू ऒट्टिगे धनंजयनु आक्रमणिसि, सोलिसि गोवुगळन्नु कसिदुकॊंडु होदनु. आग इवनु प्रवासदल्लिद्दने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहितान् हि कुरून् सर्वानभियातो धनंजयः।  
@@ -1032,6 +1211,13 @@ When Dhananjaya, rushing against all the assembled Kurus, crushed them and took 
 <details><summary>Ganguli</summary>
 
 When thy son was being led away as a captive by the Gandharvas on the occasion of the tale of the cattle, where was this son of a Suta then who now belloweth like a bull?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+घोषयात्रॆयल्लि निन्न मगनन्नु गंधर्वरु ऎत्तिकॊंडु होदाग ईग गूळियंतॆ सॊक्कि उरियुत्तिरुव ई सूतपुत्रनु ऎल्लिद्द[^bmr_05_048_48_3]?
+
+[^bmr_05_048_48_3]: घोषयात्रॆय समयदल्लि गंधर्वराज चित्रसेननिगॆ सोतु कर्णनु पलायन माडिद विषयवु आरण्यक पर्वद अध्याय 230रल्लि बंदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1064,6 +1250,11 @@ When thy son was being led away as a captive by the Gandharvas on the occasion o
 Even there, it was Bhima, and the illustrious Partha, and the twins, that encountered the Gandharvas and vanquished them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि कूड महात्म पार्थ-भीमरु मत्तु यमळरीर्वरु बंदु गंधर्वरन्नु पराजितगॊळिसलिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ननु तत्रापि भीमेन पार्थेन च महात्मना।  
@@ -1087,6 +1278,11 @@ Even there, it was Bhima, and the illustrious Partha, and the twins, that encoun
 <details><summary>Ganguli</summary>
 
 Ever beautiful, and always unmindful of both virtue and profit, these, O bull of the Bharata race, are the many false things, blessed be thou, that this one uttereth.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! ई धर्मार्थलोपि आत्मश्लाघियु हेळुव सुळ्ळुगळु बहळष्टिवॆ. निनगॆ मंगळवागलि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1114,6 +1310,11 @@ Ever beautiful, and always unmindful of both virtue and profit, these, O bull of
 'Having heard these words of Bhishma, the high-souled son of Bharadwaja, having paid due homage unto Dhritarashtra and the assembled kings, spoke unto him these words, 'Do that, O king, which the best of the Bharatas, Bhishma, hath said.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मन आ मातुगळन्नु केळि महामनस्वि भारद्वाजनु राजर मध्यदल्लि धृतराष्ट्रनन्नु गौरविसि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मस्य तु वचः श्रुत्वा भारद्वाजो महामनाः।  
@@ -1137,6 +1338,11 @@ Ever beautiful, and always unmindful of both virtue and profit, these, O bull of
 <details><summary>Ganguli</summary>
 
 It behoveth thee not to act according to the words of those that are covetous of wealth. Peace with the Pandavas, before the war breaks out, seems to be the best.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भरतश्रेष्ठ! नृप! भीष्मनु एनु हेळुत्तिद्दानो अदन्नु माडुवंथवनागु. तम्मदे बयकॆगळन्नु पूरैसिकॊळ्ळुवुदक्कॆ आडुववर मातुगळन्नु केळबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1163,6 +1369,11 @@ It behoveth thee not to act according to the words of those that are covetous of
 <details><summary>Ganguli</summary>
 
 Everything said by Arjuna and repeated here by Sanjaya, will, I know, be accomplished by that son of Pandu, for there is no bowman equal unto him in the three world!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धक्किंत मॊदलु पांडवरॊंदिगॆ कूडुवुदु साधुवॆंदु ननगन्निसुत्तदॆ. संजयनु अर्जुनन याव मातुगळन्नु बंदु तिळिसिदनो अवॆल्लवन्नू आ पांडवनु माडुत्तानॆंदु नानु बल्लॆ. ई मूरु लोकगळल्लियू अवनंतह धनुर्धरनिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1221,6 +1432,11 @@ Everything said by Arjuna and repeated here by Sanjaya, will, I know, be accompl
 Without regarding, however, these words spoken by both Drona and Bhishma, the king again asked Sanjaya about the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ द्रोण-भीष्मर आ मातुगळन्नु अनादरिसि राजनु पांडवर कुरितु संजयनन्नु पुनः पश्निसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनादृत्य तु तद् वाक्यमर्थवद् द्रोणभीष्मयोः।  
@@ -1246,6 +1462,11 @@ Without regarding, however, these words spoken by both Drona and Bhishma, the ki
 From that moment, when the king returned not a proper answer to Bhishma and Drona, the Kauravas gave up all hopes of life.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावाग राजनु भीष्म-द्रोणरिगॆ उत्तरवागि मातनाडलिल्लवो आगले ऎल्ल कुरुगळू जीवितद निराशरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदैव कुरवः सर्वे निराशा जीवितेऽभवन्।  
@@ -1255,6 +1476,11 @@ From that moment, when the king returned not a proper answer to Bhishma and Dron
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जब राजा धृतराष्ट्रने भीष्म और द्रोणाचार्यसे भी अच्छी तरह वार्तालाप नहीं किया, तभी समस्त कौरव अपने जीवनसे निराश हो गये॥४८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि यानसंधि पर्वदल्लि भीष्मद्रोणवाक्यदल्लि नल्वत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

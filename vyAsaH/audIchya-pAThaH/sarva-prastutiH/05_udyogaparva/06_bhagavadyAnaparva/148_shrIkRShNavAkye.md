@@ -14,6 +14,11 @@ title_full = "148 द्रोणाचार्य, विदुर तथा �
 
 द्रोणाचार्य, विदुर तथा गान्धारीके युक्तियुक्त एवं महत्त्वपूर्ण वचनोंका भगवान् श्रीकृष्णके द्वारा कथन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु कुरुसंसदियल्लि दुर्योधननिगॆ द्रोण (1-16), विदुर (17-25) मत्तु गांधारियरु हेळिद हितवचनगळन्नु वरदिमाडिदुदु (26-35).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "148 द्रोणाचार्य, विदुर तथा �
 <details><summary>Ganguli</summary>
 
 "Vasudeva said, 'After Bhishma had said these words, Drona, always competent to speak, then addressed Duryodhana in the midst of the (assembled) monarchs and said these words that are beneficial to thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “भीष्मनु हीगॆ हेळलु वचनक्षमनाद द्रोणनु नृपर मध्यॆ आ दुर्योधननिगॆ, निनगॆ हितवागुव ई मातन्नाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,13 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 And he said, 'O sire, as Pratipa's son, Santanu, was devoted to the welfare of his race, and as Devavrata, otherwise called Bhishma was devoted to the welfare of his race, so was the royal Pandu, that king of the Kurus, who was firmly devoted to truth, who had his passions under control, who was virtuous, of excellent vows, and attentive to all duties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अय्या! हेगॆ प्रातीप शंतनुवु कुलक्कागि नडॆदुकॊंडनो हागॆ देवव्रत भीष्मनु कुलक्कागि निंतिद्दानॆ.
+
+नरपति, सत्यसंध, जितेंद्रिय, कुरुगळ राज, धर्मात्म, समाहित पांडुवू हागॆये इद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रातीपः शान्तनुस्तात कुलस्यार्थे यथा स्थितः।  
@@ -91,6 +108,11 @@ And he said, 'O sire, as Pratipa's son, Santanu, was devoted to the welfare of h
 <details><summary>Ganguli</summary>
 
 (Though king by right) that perpetuator of Kuru's race yet made over the sovereignty to his elder brother, Dhritarashtra, endued with great wisdom, and to his younger brother Kshattri (Vidura). And placing this Dhritarashtra of unfading glory on the throne, that royal son of Kuru's race went to the woods with his two wives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ कुरुवंश विवर्धननु राज्यवन्नु हिरियण्ण धृतराष्ट्रनिगॆ मत्तु किरिय तम्म क्षत्तनिगॆ ऒप्पिसिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -124,6 +146,11 @@ And he said, 'O sire, as Pratipa's son, Santanu, was devoted to the welfare of h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अनंतर सिंहासनदल्लि ई अच्युतनन्नु स्थापिसि आ अनघ कौरव्यनु भार्यॆयरॊडनॆ वनक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सिंहासने राजन् स्थापयित्वैनमच्युतम्।  
@@ -143,6 +170,11 @@ And he said, 'O sire, as Pratipa's son, Santanu, was devoted to the welfare of h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई पुरुषव्याघ्र विदुरनादरो विनीतनागि ताळॆय मरद गरियन्नु बीसुत्ता कॆळगॆ निंतु दासनंतॆ अवन सेवॆगैदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -170,6 +202,11 @@ And he said, 'O sire, as Pratipa's son, Santanu, was devoted to the welfare of h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! आग प्रजॆगळॆल्लरू नराधिप पांडुवन्नु हेगो हागॆ जनेश्वर धृतराष्ट्रनन्नु अनुसरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वाः प्रजास्तात धृतराष्ट्रं जनेश्वरम्।  
@@ -193,6 +230,11 @@ And he said, 'O sire, as Pratipa's son, Santanu, was devoted to the welfare of h
 <details><summary>Ganguli</summary>
 
 And that tiger among men, Vidura, with great humility, placing himself in subjection to Dhritarashtra, began to wait on him like a slave, fanning him with the branch of a tender palm. And all the subjects then, O sire, duly tendered their submission to king Dhritarashtra just as they had done to king Pandu himself. And having made over the kingdom to Dhritarashtra and Vidura, that conqueror of hostile cities, Pandu, wandered over the whole earth. Always devoted to truth, Vidura then took charge of the finances, gifts, superintendence of the servants (of the state), and the feeding of all, while that conqueror of hostile cities, Bhishma, of mighty energy, supervised the making of war and peace and the necessity of making or withholding gifts to kings. When king Dhritarashtra of great strength was on the throne, the high-souled Vidura was near him. Born in Dhritarashtra's race how dost thou venture to bring about a disunion in the family? Uniting with thy brothers (the Pandavas) enjoy all objects of enjoyment. O king, I do not say this to you from cowardice, nor for the sake of wealth. I am enjoying the wealth that Bhishma gave me, and not thou, O best of kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्र मत्तु विदुररिगॆ राज्यवन्नु बिट्टु परपुरंजय पांडुवु भूमियन्नॆल्ला संचरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -220,6 +262,11 @@ And that tiger among men, Vidura, with great humility, placing himself in subjec
 I do not desire, O king, to have from thee my means of sustenance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यसंगर विदुरनु कोश, दान, सेवकर मेल्विचारणॆ, मत्तु ऎल्लरिगू ऊटहाकिसुवुदु इवुगळन्नु नोडिकॊळ्ळुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कोशसंवनने दाने भृत्यानां चान्ववेक्षणे।  
@@ -244,6 +291,11 @@ I do not desire, O king, to have from thee my means of sustenance.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परपुरंजय महातेजस्वि भीष्मनु राजरॊंदिगॆ संधि-युद्धगळु, मत्तु कप्प-काणिकॆगळ विषयगळन्नु नोडिकॊळ्ळुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -275,6 +327,11 @@ I do not desire, O king, to have from thee my means of sustenance.
 Where Bhishma is, there Drona must be.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सिंहासनस्थनागिद्द नृपति महाबलि धृतराष्ट्रनु महात्म विदुरनिंद सततवागि सलहॆगळन्नु पडॆयुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिंहासनस्थो नृपतिर्धृतराष्ट्रो महाबलः ।  
@@ -294,6 +351,11 @@ Where Bhishma is, there Drona must be.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! अवन कुलदल्लि हुट्टि एकॆ कुलवन्नु ऒडॆयलु तॊडगिद्दीयॆ? सहोदररॊंदिगॆ ऒंदागु. ऒट्टिगे भोगगळन्नु भुंजिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -318,6 +380,11 @@ Where Bhishma is, there Drona must be.
 <details><summary>Ganguli</summary>
 
 Do what Bhishma hath told thee. O grinder of foes, give unto the sons of Pandu half the kingdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु इदन्नु हेडितनदिंद हेळुत्तिल्ल. हणद कारणक्कंतू अल्लवे अल्ल. भीष्मनु कॊट्टिद्दुदन्नु तिन्नुत्तिद्देनॆ. राजसत्तम! निन्निंदल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -345,6 +412,11 @@ Do what Bhishma hath told thee. O grinder of foes, give unto the sons of Pandu h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! निन्निंद वृत्ति वेतनवन्नु पडॆयलु बयसुत्तिल्ल. भीष्मनु ऎल्लिद्दानो अल्लि द्रोणनु इरलेबेकु. भीष्मनु हेळिदंतॆ माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं त्वत्तोऽभिकाङ्क्षिष्ये वृत्त्युपायं जनाधिप।  
@@ -370,6 +442,11 @@ Do what Bhishma hath told thee. O grinder of foes, give unto the sons of Pandu h
 O sire, I acted as their preceptor as much as thine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरिकर्शन! मगू! पांडुपुत्ररिगॆ अर्धराज्यवन्नु कॊडु. अवरिगॆ हेगॆ आचार्यनो हागॆ नानु निनगू कूड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीयतां पाण्डुपुत्रेभ्यो राज्यार्धमरिकर्शन ।  
@@ -393,6 +470,11 @@ O sire, I acted as their preceptor as much as thine.
 <details><summary>Ganguli</summary>
 
 Indeed, even as Aswatthaman is to me, so is Arjuna of white steeds. What use is there of much declamation? Victory is there where righteousness is.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ननगॆ अश्वत्थामनु हेगो हागॆ आ श्वेतहयनू नन्नवने. बहळष्टु एकॆ प्रलपिसबेकु? ऎल्लि धर्मविदॆयो अल्लि जयविदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -424,6 +506,11 @@ Indeed, even as Aswatthaman is to me, so is Arjuna of white steeds. What use is 
 <details><summary>Ganguli</summary>
 
 "Vasudeva continued, 'After Drona, of immeasurable energy, had said this, the virtuous Vidura then, O king, who is devoted to truth, said these words, turning towards his uncle (Bhishma) and looking at his face.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! अमिततेजस्वि द्रोणनु हीगॆ हेळलु सत्यसंगर धर्मविदु विदुरनु चिक्कप्प भीष्मन कडॆ तिरुगि अवन मुखवन्नु नोडुत्ता हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -462,6 +549,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ म�
 And Vidura said, 'O Devavrata, attend to the words I speak. This race of Kuru, when it became extinct, was revived by thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“देवव्रत! नानु हेळुव मातन्नु केळु. ई कुरुवंशवु प्रनष्टवागुत्तिद्दाग नीनु पुनः चेतरिसुवंतॆ माडिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवव्रत निबोधेदं वचनं मम भाषतः।  
@@ -489,6 +581,11 @@ _विदुर बोले—_ देवव्रतजी! मेरी य�
 It is for this that thou art indifferent to my lamentations now.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदरिंद विलपिसुत्तिरुव नन्न मातन्नु नीनु कडॆगाणुत्तिद्दीयॆ. ई कुलदल्लि कुलपांसननागिरुव दुर्योधन ऎंब हॆसरिनवनु यारु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तन्मे विलपमानस्य वचनं समुपेक्षसे।  
@@ -514,6 +611,11 @@ It is for this that thou art indifferent to my lamentations now.
 <details><summary>Ganguli</summary>
 
 In this our race, its stain is this Duryodhana, whose inclinations are followed by thee, although he is enslaved by avarice, and is wicked and ungrateful and deprived of his senses by lust. The Kurus will certainly bear consequence of the acts of that Duryodhana who transgresseth the command of his father, observant of virtue and profit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोभदल्लि नॆलॆसिद, अनार्यनाद, अकृतज्ञनाद, लोभदिंद चेतनवन्नु कळॆदुकॊंड, तंदॆय धर्मार्थदर्शिनि शास्त्रगळन्नु अतिक्रमिसुव अवन बुद्धियन्नु अनुसरिसुत्तिरुवॆयल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -553,6 +655,11 @@ In this our race, its stain is this Duryodhana, whose inclinations are followed 
 O great king, act thou so that the Kurus may not perish. Like a painter producing a picture, it was thou, O king, who hadst caused me and Dhritarashtra to spring into life. The Creator, having created creatures, destroys them again.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु कुरुगळु नशिसुवंतॆ माडुत्तानॆ! महाराज! अवनिंद नाशहॊंददंतॆ माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा ते न प्रणश्येयुर्महाराज तथा कुरु।  
@@ -583,6 +690,11 @@ O great king, act thou so that the Kurus may not perish. Like a painter producin
 <details><summary>Ganguli</summary>
 
 Do not act like him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाद्युते! हिंदॆ नन्नन्नू धृतराष्ट्रनन्नू ओर्व चित्रकारनु बरॆदंतॆ रूपिसिद्दॆ. प्रजापतियु प्रजॆगळन्नु सृष्टिसि संहरिसुवंतॆ नीनु नम्मन्नु नाशगॊळिसबेड!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -616,6 +728,11 @@ Do not act like him.
 Seeing before thy very eyes this extinction of thy race, be not indifferent to it. If, however, thy understanding is gone in consequence of the universal slaughter that is at hand, go then to the woods, taking me and Dhritarashtra with thee. Otherwise, binding this very day wicked Duryodhana that hath deceit for his wisdom, rule this kingdom with the sons of Pandu guarding it around. Relent, O tiger among kings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! निन्न कण्णॆदुरिगे नडॆयुव ई कुलक्षयवन्नु उपेक्षिसबेड! ऒदगिरुव विनाशदिंद इंदु निन्न बुद्धियु नष्टवागिदॆयॆंदादरॆ धृतराष्ट्र मत्तु नन्नॊंदिगॆ वनक्कॆ हॊरडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तेऽद्य मतिर्नष्टा विनाशे प्रत्युपस्थिते ॥ २४ ॥  
@@ -645,6 +762,11 @@ Seeing before thy very eyes this extinction of thy race, be not indifferent to i
 <details><summary>Ganguli</summary>
 
 A great slaughter of the Pandavas, the Kurus, and of other kings of immeasurable energy is before us.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुदुर्मति धार्तराष्ट्रनन्नु बंधिसि अथवा मूर्छॆगॊळिसि ई राज्यवु पांडवरिंद अभिरक्षितगॊळ्ळुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -685,6 +807,13 @@ A great slaughter of the Pandavas, the Kurus, and of other kings of immeasurable
 'Having said this, Vidura ceased, his heart overflowing with sorrow. And reflecting on the matter, he began to draw repeated sighs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजशार्दूल! प्रसीदनागु! अमित तेजस्वि पांडवर, कुरुगळ मत्तु राजर महा विनाशवु काणुत्तिदॆ.”
+
+हीगॆ हेळि दीनमानस विदुरनु सुम्मनादनु. चिंतॆगॊळगागि पुनः पुनः सिट्टुसिरुबिडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसीद राजशार्दूल विनाशो दृश्यते महान् ॥ २६ ॥  
@@ -723,6 +852,11 @@ A great slaughter of the Pandavas, the Kurus, and of other kings of immeasurable
 Then the daughter of king Suvala, alarmed at the prospect of the destruction of a whole race, said, from wrath, these words fraught with virtue and profit, to cruel Duryodhana of wicked heart, in the presence of the assembled monarchs, 'Let all the kings present in this royal assembly and let the regenerate Rishis that form the other members of this conclave, listen (to me) as I proclaim the guilt of thy sinful self backed by all thy counsellors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राज सुबलन पुत्रियु कुलनाशनद भीतियिंद राजर समक्षमदल्लि क्रूरि पापमति दुर्योधननिगॆ कोपदिंद धर्मात्मयुक्तवाद ई मातन्नु हेळिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽथ राज्ञः सुबलस्य पुत्री  
@@ -746,6 +880,11 @@ Then the daughter of king Suvala, alarmed at the prospect of the destruction of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ई राजसभॆयन्नु प्रवेशिसिद पार्थिवरे! ब्रह्मर्षिगळे! अन्य सभासदरे! केळिरि! अमात्य, सेवकरॊंदिगॆ नीवु माडिद पाप मत्तु निम्म अपराधवन्नु हेळुत्तेनॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -774,6 +913,11 @@ Then the daughter of king Suvala, alarmed at the prospect of the destruction of 
 <details><summary>Ganguli</summary>
 
 The kingdom of the Kurus is enjoyable in due order of succession. Even this hath always been the custom of our race. Of sinful soul and exceedingly wicked in acts, thou seekest the destruction of the Kuru kingdom by thy unrighteousness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुगळ ई राज्यवु वंशपारंपरिकवागि भोगिसल्पट्टु बंदिदॆ. इदे क्रमागतवागि बंदिरुव कुलधर्म. क्रूरकर्मिगळे! नीवु पापबुद्धियिंद कुरुगळ राज्यवन्नु ध्वंसिसुत्तिद्दीरि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -805,6 +949,11 @@ The kingdom of the Kurus is enjoyable in due order of succession. Even this hath
 Wise Dhritarashtra is in possession of the kingdom, having Vidura of great foresight under him (as his adviser). Passing over these two, why, O Duryodhana, dost thou, from delusion, covet the sovereignty now?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज्यदल्लि नॆलॆसिरुव मनीषी धृतराष्ट्र मत्तु अवन तम्म दीर्घदर्शि विदुरनन्नु अतिक्रमिसि दुर्योधन! नीनु हेगॆ मोहदिंद इंदु नृपत्ववन्नु केळुत्तिद्दीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ये स्थितो धृतराष्ट्रो मनीषी  
@@ -834,6 +983,11 @@ Wise Dhritarashtra is in possession of the kingdom, having Vidura of great fores
 Even the high-souled king and Kshattri, when Bhishma is alive, should both be subordinate to him. Indeed, this foremost of men, this offspring of Ganga, the high-souled Bhishma, in consequence of his righteousness, doth not desire the sovereignty. It is for this reason that this invincible kingdom became Pandu's.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनिरुवाग राज मत्तु क्षत्तरु इब्बरु महानुभावरू अवन अधिकारदल्लिद्दारॆ. आदरॆ धर्मवन्नु तिळिदिरुव महात्म नदीजनु राज्यवन्नु बयसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा च क्षत्ता च महानुभावौ  
@@ -857,6 +1011,11 @@ Even the high-souled king and Kshattri, when Bhishma is alive, should both be su
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई राज्यवु अप्रधृष्यवागि पांडुविनदागित्तु. इंदु अवन पुत्ररद्दल्लदे इतररिगागुवुदिल्ल. ई अखिल राज्यवु पांडवरद्दु. अवर पितामहनिंद बंदिरुवुदु मत्तु मक्कळु मॊम्मक्कळिगॆ होगुवंथहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -885,6 +1044,11 @@ Even the high-souled king and Kshattri, when Bhishma is alive, should both be su
 <details><summary>Ganguli</summary>
 
 His sons, therefore, are masters today and no other.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुमुख्य, महात्म, सत्यसंध, मनीषी देवव्रतनु एनु हेळुत्तानो अदन्नु नावॆल्लरू नाशगॊळ्ळद धर्मवॆंदु स्वीकरिसि, स्वधर्मवॆंदु परिपालिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -916,6 +1080,11 @@ His sons, therefore, are masters today and no other.
 The extensive kingdom, then by paternal right, belongeth to the Pandavas, and their sons and grandsons in due order. Observing the customs of our race and the rule with respect to our kingdom, we all fully accomplish that which this high-souled and wise chief of the Kurus, Devavrata, firmly adhering to truth, sayeth, 'Let this king (Dhritarashtra) and Vidura also, at the command of Bhishma of great vows, proclaim the same thing. Even that is an act that should be done by those that are well-wishers (of this race).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई महाव्रतन अनुज्ञॆयंतॆ नृप मत्तु विदुररु हेळलि. नम्म सुहृदयिगळु धर्मवन्नु मुंदिट्टुकॊंडु दीर्घकालदवरॆगॆ अदरंतॆये माडलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुज्ञया चाथ महाव्रतस्य  
@@ -945,6 +1114,11 @@ The extensive kingdom, then by paternal right, belongeth to the Pandavas, and th
 Keeping virtue in front, let Yudhishthira, the son of Dharma, guided by king Dhritarashtra and urged by Santanu's son, rule for many long years this kingdom of the Kurus lawfully obtainable by him.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+न्यायगतवागिरुव कुरुगळ ई राज्यवन्नु धर्मपुत्र युधिष्ठिरनु, राजा धृतराष्ट्रनिंद प्रचोदितनागि, शांतनवनन्नु मुंदिट्टुकॊंडु आळलि.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न्यायागतं राज्यमिदं कुरूणां  
@@ -956,6 +1130,11 @@ Keeping virtue in front, let Yudhishthira, the son of Dharma, guided by king Dhr
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘कौरवोंके इस न्यायतः प्राप्त राज्यका धर्मपुत्र युधिष्ठिर ही शासन करें और वे राजा धृतराष्ट्र तथा शान्तनुनन्दन भीष्मसे कर्तव्यकी शिक्षा लेते रहें’॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि कर्णविवाद पर्वदल्लि कृष्णवाक्यदल्लि नूरानल्वत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

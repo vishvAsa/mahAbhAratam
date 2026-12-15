@@ -14,6 +14,11 @@ title_full = "068 श्रीकृष्णका प्रसूतिका�
 
 श्रीकृष्णका प्रसूतिकागृहमें प्रवेश, उत्तराका विलाप और अपने पुत्रको जीवित करनेके लिये प्रार्थना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु परिक्षितन जन्मगृहवन्नु प्रवेशिसिदुदु (1-7). कृष्णनन्नु नोडि उत्तरॆयु रोदिसिदुदु (8-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "068 श्रीकृष्णका प्रसूतिका�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Thus addressed, O king, (by his sister and others), the slayer of Kesin, exceedingly afflicted by grief, answered,--'So be it!'--These words were uttered with sufficient loudness and they gladdened all the inmates of the inner apartments of the palace.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजेंद्र! इदन्नु केळि दुःखमूर्चितनाद केशवनु अल्लिद्द जनरन्नु हर्षगॊळिसुवनो ऎंबंतॆ गट्टियागि “हागॆये आगलि!” ऎंदु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बिसिलिनिंद बळलिदवनिगॆ नीरन्नु कॊट्टु संतसगॊळिसुवंतॆ आ विभु पुरुषर्षभनु तन्न आ वाक्यदिंद अल्लिद्द जनरन्नु संतसगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाक्येनैतेन हि तदा तं जनं पुरुषर्षभः।  
@@ -92,6 +107,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! तक्षणवे अवनु यथाविधियागि बिळिय हूगळिंद पूजिसि अलंकरिसिद्द निन्न तंदॆय जन्मगृहवन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स प्राविशत् तूर्णं जन्मवेश्म पितुस्तव।  
@@ -115,6 +135,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 <details><summary>Ganguli</summary>
 
 The puissant Krishna, that foremost of men, by uttering these words, gladdened all the people assembled there, like one pouring cold water on a person afflicted with sweat. He then quickly entered the lying-in room in which thy sire was born. It was duly sanctified, O chief of men, with many garlands of white flowers, with many well-filled water pots arranged on every side; with charcoal, soaked in ghee, of Tinduka wood, and mustard seeds, O thou of mighty arms; with shining weapons properly arrayed, and several fires on every side.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाभुज! अल्लि ऎल्लकडॆगळल्लि जलपूर्ण कुंभगळिद्दवु. तुप्पदल्लि नॆनॆद तुंबेगिडद पंजुगळु बॆळगुत्तिद्दवु. सुत्तलू बिळीसासिवॆयन्नु चॆल्लिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -146,6 +171,11 @@ The puissant Krishna, that foremost of men, by uttering these words, gladdened a
 <details><summary>Ganguli</summary>
 
 And it was peopled by many agreeable and aged dames summoned for waiting (upon thy grandmother). It was also surrounded by many well-skilled and clever physicians, O thou of great intelligence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+थळथळिसुत्तिरुव शुभ्र शस्त्रगळन्नु इट्टिद्दरु. सुत्तलू अग्निगळु प्रज्वलिसुत्तिद्दवु. परिचारक्कॆंदिद्द वृद्धस्त्रीयरु अल्लि सेरिद्दरु. वीर! अल्लि दक्षरू कुशलरू आगिद्द चिकित्सकरिद्दरु. अल्लि सुत्तलू राक्षसरन्नु नाशगॊळिसुव विधियन्नु तिळिदिद्द कुशल जनरन्नू, इरिसिद्द द्रव्यगळन्नू आ अच्युत तेजस्वियु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -211,6 +241,11 @@ Endued with great energy, he also saw there all articles that are destructive of
 Beholding the lying-in room in which thy sire was born thus equipt, Hrishikesa became very glad and said,--'Excellent, Excellent!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यथायुक्तवागिद्द निन्न तंदॆय जन्मगृहवन्नु नोडि हर्षगॊंड हृषीकेशनु “साधु! साधु!” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथायुक्तं च तद् दृष्ट्वा जन्मवेश्म पितुस्तव ॥ ७ ॥  
@@ -240,6 +275,11 @@ Beholding the lying-in room in which thy sire was born thus equipt, Hrishikesa b
 <details><summary>Ganguli</summary>
 
 When he of Vrishni's race said so and presented such a cheerful countenance, Draupadi, repairing thither with great speed, addressed the daughter of Virata, saying,--'O blessed lady, here comes to thee thy father-in-law, the slayer of Madhu, that ancient Rishi of inconceivable soul, that unvanquished one.'--Virata's daughter, checking her tears, said these words in a voice suffocated with grief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रहृष्टवदननागि वार्ष्णेयनु हागॆ हेळुत्तिरलु द्रौपदियु अवसरदल्लि वैराटियल्लिगॆ होगि अवळिगॆ ई मातुगळन्नाडिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -273,6 +313,11 @@ When he of Vrishni's race said so and presented such a cheerful countenance, Dra
 Covering herself properly, the princess waited for Krishna like the deities reverentially waiting for him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भद्रे! इदो इल्लि नोडु! निन्न माव अचिंत्यात्म अपराजित पुराणऋषि मधुसूदननु बरुत्तिद्दानॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयमायाति ते भद्रे श्वशुरो मधुसूदनः ॥ ९ ॥  
@@ -304,6 +349,13 @@ Covering herself properly, the princess waited for Krishna like the deities reve
 <details><summary>Ganguli</summary>
 
 The helpless lady, with heart agitated by grief, beholding Govinda coming, indulged in these lamentations; O lotus-eyed one, behold us two deprived of our child.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळ मातन्नु केळि कृष्णनन्नु देवनॆंदे काणुत्तिद्द देवी उत्तरॆयादरो अळुवुदन्नु निल्लिसि, कण्णीरन्नु ऒरॆसिकॊळ्ळुत्ता सीरॆयन्नु सरिपडिसिकॊंडळु.
+
+बरुत्तिद्द गोविंदनन्नु नोडि आ तपस्विनियु दुःखदिंद पीडितवागिद्द हृदयदिंद दीनळागि रोदिसिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -341,6 +393,11 @@ The helpless lady, with heart agitated by grief, beholding Govinda coming, indul
 O Janarddana, both Abhimanyu and myself have been equally slain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पुंडरीकाक्ष! जनार्दन! अभिमन्यु मत्तु नाविब्बरू संतानहीनरागिद्दुदन्नु नोडु! नाविब्बरू हतरादरंतॆये!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्डरीकाक्ष पश्यावां बालेन हि विनाकृतौ।  
@@ -373,6 +430,11 @@ O Janarddana, both Abhimanyu and myself have been equally slain.
 O thou of Vrishni's race, O slayer of Madhu, I seek to gratify thee by bending my head, O hero, unto thee. Do thou revive this child of mine that has been consumed by the weapon of Drona's son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वार्ष्णेय! मधुहन्! वीर! शिरसा निनगॆ नमस्करिसुत्तिद्देनॆ. द्रोणपुत्रन अस्त्रदिंद सुट्टुहोगिरुव नन्न ई मगनन्नु बदुकिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वार्ष्णेय मधुहन् वीर शिरसा त्वां प्रसादये।  
@@ -402,6 +464,11 @@ If king Yudhishthira the just, or Bhimasena, or thyself, O lotus-eyed one, had, 
 would not have happened.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुंडरीकाक्ष! प्रभो! धर्मराजनागली, भीमसेननागली अथवा नीनागली “ई इषीकवु अरिविल्लद तायियन्ने कॊल्ललि!” ऎंदु हेळिबिट्टिद्दरॆ नाने मरण हॊंदुत्तिद्दॆ. ई दुःस्थितियु बरुत्तिरलिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि स्म धर्मराज्ञा वा भीमसेनेन वा पुनः।  
@@ -429,6 +496,11 @@ would not have happened.
 Alas, what benefit has been reaped by Drona's son by accomplishing this cruel deed, viz., the destruction of the child in the womb by his Brahma-weapon. The self-same mother now seeks to gratify thee, O slayer of foes, by bending her head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गर्भस्थनागिद्द ई बालकनन्नु ब्रह्मास्त्रदिंद कॊंदु हिंसॆयन्नॆसगिद आ दुर्बुद्धि द्रौणिगाद लाभवादरू एनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गर्भस्थस्यास्य बालस्य ब्रह्मास्त्रेण निपातनम्।  
@@ -452,6 +524,11 @@ Alas, what benefit has been reaped by Drona's son by accomplishing this cruel de
 <details><summary>Ganguli</summary>
 
 Surely, O Govinda, I shall cast off my life-breaths if this child does not revive. In him, O righteous one, were placed many expectations by me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुनिबर्हण! निनगॆ शिरसा वंदिसि बेडिकॊळ्ळुत्तिद्देनॆ. करुणिसु. गोविंद! ऒंदु वेळॆ इवनु बदुकदे इद्दरॆ नानु प्राणगळन्नु त्यजिसुत्तेनॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -479,6 +556,11 @@ Surely, O Govinda, I shall cast off my life-breaths if this child does not reviv
 Alas, when these have been frustrated by Drona's son, what need have I, O Kesava, to bear, the burden of life?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशव! इवनल्लिये नन्न अनेक उत्तम मनोरथगळन्नु इट्टुकॊंडिद्दॆनु. द्रोणपुत्रनिंद इवनु हतनाद मेलॆ नानेकॆ जीविसिरलि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन्‌ हि बहवः साधो ये ममासन् मनोरथाः।  
@@ -504,6 +586,11 @@ Alas, when these have been frustrated by Drona's son, what need have I, O Kesava
 The hope, O Krishna, was cherished by me that with my child on my lap, O Janarddana, I would salute thee with reverence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! जनार्दन! इवनन्नु नन्न कंकुळिनल्लॆत्तिकॊंडु संतोषदिंद निनगॆ नमस्करिसबेकॆंदु नन्न आसॆयागित्तु. आदरॆ अदु ईग मण्णुपालायितु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसीन्मम मतिः कृष्ण पुत्रोत्सङ्गा जनार्दन।  
@@ -523,6 +610,11 @@ The hope, O Krishna, was cherished by me that with my child on my lap, O Janardd
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! कृष्ण! चपलाक्षन मगनु मृतनागिद्दानॆ. इदरिंदागि नन्न हृदयदल्लिद्द सर्वमनोरथगळू विफलवागि होदवु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -544,6 +636,11 @@ The hope, O Krishna, was cherished by me that with my child on my lap, O Janardd
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! आ चपलाक्षनु निनगॆ प्रियनागिद्द ताने? अवन पुत्रनु ब्रह्मास्त्रदिंद हतनागिरुवुदन्नु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चपलाक्षः किलातीव प्रियस्ते मधुसूदन।  
@@ -563,6 +660,11 @@ The hope, O Krishna, was cherished by me that with my child on my lap, O Janardd
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवर संपत्तन्नु तॊरॆदु इंदु यमसादनक्कॆ होद इवनू कूड अवन तंदॆयंतॆ कृतघ्ननू क्रूरियू आगिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -595,6 +697,11 @@ The hope, O Krishna, was cherished by me that with my child on my lap, O Janardd
 Alas, O Kesava, that hope has been destroyed. O foremost of all beings, at the death of this heir of Abhimanyu of restless eyes, all the hopes in my breast have been destroyed. Abhimanyu of restless eyes, O slayer of Madhu, was exceedingly dear to thee. Behold this child of his slain by the Brahma-weapon. This child is very ungrateful and very heartless, like his sire, for, behold, disregarding the prosperity and affluence of the Pandavas, he has gone to Yama's abode. I had, before this, vowed, O Kesava, that if Abhimanyu fell on the field of battle, O hero, I would follow him without any loss of time. I did not, however, keep my vow, cruel that I am and fond of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशव! “वीर! अभिमन्यु! नीनेदरू रणांगणदल्लि हतनादरॆ बेगनॆ नानू कूड निन्नन्नु हिंबालिसि बरुत्तेनॆ!” ऎंदु प्रतिज्ञॆमाडिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया चैतत् प्रतिज्ञातं रणमूर्धनि केशव।  
@@ -620,6 +727,11 @@ Alas, O Kesava, that hope has been destroyed. O foremost of all beings, at the d
 If I repair to him now, what, indeed, will Phalguna's son say?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! नन्न जीवनद मेलिन आसॆयिंद निर्दयळाद नानु आ रीति माडलिल्ल. ईग नानु अल्लिगॆ होदरॆ फाल्गुनि अभिमन्युवु एनु हेळियानु?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्च नाकरवं कृष्ण नृशंसा जीवितप्रिया।  
@@ -629,6 +741,11 @@ If I repair to him now, what, indeed, will Phalguna's son say?'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘परंतु श्रीकृष्ण! मैंने उस प्रतिज्ञाका पालन नहीं किया। मैं बड़ी कठोरहृदया हूँ। मुझे पतिदेव नहीं, ये प्राण ही प्यारे हैं। यदि इस समय मैं परलोकमें जाऊँ तो वहाँ अर्जुनकुमार मुझसे क्या कहेंगे?’॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि उत्तरावाक्य ऎन्नुव अरवत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

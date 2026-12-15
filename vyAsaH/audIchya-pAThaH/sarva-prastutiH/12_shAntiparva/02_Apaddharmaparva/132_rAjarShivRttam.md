@@ -14,6 +14,11 @@ title_full = "132 ब्राह्मणों और श्रेष्ठ �
 
 ब्राह्मणों और श्रेष्ठ राजाओंके धर्मका वर्णन तथा धर्मकी गतिको सूक्ष्म बताना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राजर्षिगळ सदाचार वर्णनॆ (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "132 ब्राह्मणों और श्रेष्ठ �
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'When practices fraught with high morality and beneficial to the world, (viz., those that appertain to righteous rule) disappear, when all the means and resources for the support of life fall into the hands of robbers, when, indeed, such a calamitous time sets in, by what means should a Brahmana, O grandsire, who from affection is unable to desert his sons and grandsons, subsist?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! सर्वलोकगळिगू हितकरवाद परम राजधर्मवु हीनवगि भूमिय मेलिन उपजीवन साधनगळॆल्लवू दस्युगळ अधिकारक्कॆ बंदु अत्यंत संकटवाद जीवक्के तॊंदरॆयागुवंतह कालवु बंदाग मक्कळु मॊम्मक्कळन्नु तॊरॆयदे दयापरनागिरुव ब्राह्मणनु याव वृत्तियिंद जीवनवन्नु नडॆसबेकु?” [^bmr_12_130_130_1]
+
+[^bmr_12_130_130_1]: सर्वलोकाभिसंहिते।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +82,11 @@ _युधिष्ठिरने पूछा—_ पितामह! यद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अंथह कालवु बंदाग ब्राह्मणनु तन्न विज्ञानबलवन्नु आश्रयिसि जीविसबेकु. ई लोकदल्लि ऎल्लवू साधुगळ सलुवागि इरुववे हॊरतु यावुदू असाधुगळिगॆ इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विज्ञानबलमास्थाय जीवितव्यं तथागते ।  
@@ -98,6 +115,13 @@ _भीष्मजीने कहा—_ युधिष्ठिर! ऐस�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'When such a time sets in, the Brahmana should live by the aid of knowledge. Everything in this world is for them that are good. Nothing here is for them that are wicked.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्नन्ने सेतुवॆयन्नागि माडिकॊंडु असाधुगळिंद धनवन्नु तॆगॆदुकॊंडु साधुगळिगॆ कॊंडुववने धर्मवन्नु संपूर्णवागि तिळिदुकॊंडवनु. [^bmr_12_130_130_2]
+
+[^bmr_12_130_130_2]: कृच्छ्रधर्मविदेव (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -130,6 +154,13 @@ _भीष्मजीने कहा—_ युधिष्ठिर! ऐस�
 He who making himself an instrument of acquisition, takes wealth from the wicked and gives it unto them that are good, is said to be conversant with the morality of adversity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! राज्यभ्रष्टनाद राजनु तन्न राज्यवन्नु पुनः पडॆदुकॊळ्ळलु राज्यद परिस्थितियन्नु हदगॆडिसदे धनिकरल्लिरुव धनवु तन्नदे ऎंदु भाविसि अवरिंद बलात्कारवागि धनवन्नु तॆगॆदुकॊळ्ळबेकु. [^bmr_12_130_130_3]
+
+[^bmr_12_130_130_3]: आकांक्षन्नात्मनो (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आकाङ्‌क्षन्नात्मनो राज्यं राज्ये स्थितिमकोपयन्।  
@@ -158,6 +189,11 @@ He who making himself an instrument of acquisition, takes wealth from the wicked
 <details><summary>Ganguli</summary>
 
 Desirous of maintaining his rule, the king, O monarch, without driving his subjects to indignation and rebellion, may take what is not freely given by the owner, saying, 'This is mine!' That wise man who, cleansed by the possession of knowledge and might and of righteous conduct at other times, acts censurably in such season, does not really deserve to be censured. They who always support themselves by putting forth their might never like any other method of living.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विज्ञानबलदिंद ववित्रनाद, यावुदरिंद यावुदु निर्वहिसुवुदॆंदु तिळिद धीरनु आपत्कालदल्लि निंदितवागि नडॆदुकॊंडरू अवन कुरितु यारु एनु हेळियारु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -190,6 +226,15 @@ Desirous of maintaining his rule, the king, O monarch, without driving his subje
 They that are endued with might, O Yudhishthira, always live by the aid of prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! बलकृत वृत्तिगळल्लिरुववरिगॆ अन्य वृत्तिगळु हिडिसुवुदिल्ल. बलवंतरु तेजस्सिनिंद इन्नू वर्धिसुत्तारॆ. [^bmr_12_130_130_4] [^bmr_12_130_130_5]
+
+[^bmr_12_130_130_4]: तेषामन्या न रोचते (भारत दर्शन).
+
+[^bmr_12_130_130_5]: प्रवर्तंते (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येषां बलकृता वृत्तिस्तेषामन्या न रोचते।  
@@ -215,6 +260,15 @@ They that are endued with might, O Yudhishthira, always live by the aid of prowe
 The ordinary scriptures, that exist (for seasons of distress)
 
 without exceptions of any kind, should be practised by a king (at such times). A king, however, that is endued with intelligence, while following those scriptures, would do something more.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मध्यम वर्गद राजरु संदर्भक्कॆ यावुदु हॊळॆयुत्तदॆयो अदरंतॆ माडुत्तारॆ. विशेषवादवुगळन्नेनू माडुवुदिल्ल. आदरॆ मेधावी राजरु अदक्किंतलू उत्तम मार्गवन्नु बळसुत्तारॆ. [^bmr_12_130_130_6] [^bmr_12_130_130_7]
+
+[^bmr_12_130_130_6]: यदैव प्राकृतं शास्त्रमविशेषेण वर्तते।   (भारत दर्शन).
+
+[^bmr_12_130_130_7]: तदैवमभ्यसेदेवं मेधावी वाप्यतोत्तरम्।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -247,6 +301,11 @@ without exceptions of any kind, should be practised by a king (at such times). A
 At such times, however, the king should not oppress, Ritwijas, and Purohitas and preceptors and Brahmanas, all of whom are honoured and held in high esteem.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎंतह आपत्कालदल्लिये आदरू सत्कृतराद ऋत्विजरन्नू, पूजनीय आचार्यरन्नू, पुरोहितरन्नू मत्तु ब्राह्मणरन्नू, नोयिसबारदु. अवरन्नु नोयिसिदरॆ अवनिगॆ दोषगळुंटागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋत्विक्‌पुरोहिताचार्यान् सत्कृतानभिसत्कृतान् ।  
@@ -271,6 +330,11 @@ At such times, however, the king should not oppress, Ritwijas, and Purohitas and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई आपद्धर्मवु लोकक्के प्रमाणभूतवागिदॆ. इदु सनातन दृष्टिकोण. राजनु इदन्ने प्रमाणवागिट्टुकॊंडु साधु-असाधु कार्यगळन्नु निर्णयिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -297,6 +361,11 @@ At such times, however, the king should not oppress, Ritwijas, and Purohitas and
 By oppressing them, even at such times, he incurs reproach and sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनेक ग्रामवासिगळु रोषदिंद परस्पररर कुरितु हेळिकॊळ्ळुत्तिरुत्तारॆ. राजनु अवर मातिन आधारद मेलॆ यारन्नू सत्करिसलू बारदु, शिक्षिसलू बारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहवो ग्रामवास्तव्या रोषाद् ब्रूयुः परस्परम्।  
@@ -321,6 +390,11 @@ By oppressing them, even at such times, he incurs reproach and sin.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परनिंदॆयन्नु माडलू बारदु; परनिंदॆयन्नु यावुदे कारणक्कू केळलू बारदु. परनिंदॆयु नडॆयुत्तिरुवाग किविगळन्नादरू मुच्चिकॊळ्ळबेकु अथवा बेरॆ कडॆ हॊरटुहोगबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +427,11 @@ By oppressing them, even at such times, he incurs reproach and sin.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! परनिंदनॆ मत्तु चाडिहेळुवुदु सत्पुरुषर नडतॆगळल्ल. सत्पुरुषरादरो सत्पुरुषर सभॆगळल्लि इतरर गुणगळ कुरिते मातनाडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असतां शीलमेतद् वै परिवादोऽथ पैशुनम्।  
@@ -372,6 +451,13 @@ By oppressing them, even at such times, he incurs reproach and sin.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुमधुर, सुशिक्षित, नियंत्रणदल्लिरुव, भारवन्नु हॊरबल्ल ऎरडु ऎत्तुगळंतॆ नृपनु राज्यभारवन्नु चॆन्नागि निर्वहिसबेकु. [^bmr_12_130_130_8]
+
+[^bmr_12_130_130_8]: सुदंतौ (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +490,11 @@ By oppressing them, even at such times, he incurs reproach and sin.
 This that I tell thee is regarded as an authority in the world. Indeed, this is the eternal eye (by which practices in seasons of distress are to be viewed). One should be guided by his authority. By this is to be judged whether a king is to be called good or wicked. It is seen that many persons residing in villages and towns, actuated by jealousy and wrath, accuse one another. The king should never, at their words, honour or punish anybody. Slander should never be spoken. If spoken, it should never be heard. When slanderous converse goes on, one should close one's ears or leave the place outright. Slanderous converse is the characteristic of wicked men. It is an indication of depravity. They, on the other hand, O king, who speak of the virtues of others in assemblies of the good, are good men. As a pair of sweet-tempered bulls governable and well-broken and used to bear burthens, put their necks to the yoke and drag the cart willingly, even so should the king bear his burthens (in seasons of distress). Others say that a king (at such times) should conduct himself in such a way that he may succeed in gaining a large number of allies. Some regard ancient usage as the highest indication of righteousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनेक सहायकरन्नु पडॆदुकॊळ्ळलु शक्यवाद आचारगळन्निट्टुकॊंडिरबेकु. सदाचारवे अति दॊड्ड धर्मलक्षणवॆंदु मन्निसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा यथास्य बहवः सहायाः स्युस्तथा परे।  
@@ -427,6 +518,13 @@ This that I tell thee is regarded as an authority in the world. Indeed, this is 
 <details><summary>Ganguli</summary>
 
 Others, viz., they that are in favour of the conduct pursued by Sankha, towards Likhita, do not hold this opinion. They do not advance such an opinion through either malice or covetousness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ शंखलिखित प्रियरु इदन्नु ऒप्पिकॊळ्ळुवुदिल्ल. मार्दवदिंद मत्तु लोभदिंद अवरु हीगॆ हेळुत्तारॆ. [^bmr_12_130_130_9]
+
+[^bmr_12_130_130_9]: मात्सर्यादथवा लोभान्न ब्रूयुर्वाक्यमीदृशं।   (भारत दर्शन)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -453,6 +551,15 @@ Others, viz., they that are in favour of the conduct pursued by Sankha, towards 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विकर्मियु गुरुवे आगिद्दरू शिक्षार्हनॆंदु हेळुत्तारॆ. ऋषिगळ सदृशवाद प्रमाणवु बेरॆ यावुदू इल्ल. [^bmr_12_130_130_10] [^bmr_12_130_130_11]
+
+[^bmr_12_130_130_10]: पातनम्।   (भारत दर्शन).
+
+[^bmr_12_130_130_11]: दृश्यते (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -489,6 +596,11 @@ Others, viz., they that are in favour of the conduct pursued by Sankha, towards 
 Examples are seen of even great Rishis who have laid down that even preceptors, if addicted to evil practices, should be punished. But approvable authority there is none for such a proposition. The gods may be left to punish such men when they happen to be vile and guilty of wicked practices. The king who fills his treasury by having recourse to fraudulent devices, certainly falls away from righteousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळू कूड विकर्मि नराधमनन्नु पीनरकक्कॆ कॊंडॊय्युत्तारॆ. व्याज्यदिंद वित्तवन्नु पडॆदुकॊळ्ळुववनु धर्मभ्रष्टनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवताश्च विकर्मस्थं पातयन्ति नराधमम्।  
@@ -517,6 +629,11 @@ Examples are seen of even great Rishis who have laid down that even preceptors, 
 <details><summary>Ganguli</summary>
 
 The code of morality which is honoured in every respect by those that are good and in affluent circumstances, and which is approved by every honest heart, should be followed. He is said to be conversant with duty who knows duty as depending on all the four foundations. It is difficult to find out the reasons on which duties stand even as it is difficult to find out the legs of the snake.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अभिवृद्धिगॆ कारणराद साधुपुरुषरिंद सर्वतः सत्कृतवाद मत्तु तन्न हृदयदिंदलू अनुज्ञात धर्मवन्ने राजनू अनुसरिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -549,6 +666,15 @@ The code of morality which is honoured in every respect by those that are good a
 <details><summary>Ganguli</summary>
 
 As a hunter of beasts discovers the track of a shaft-struck deer by observing spots of blood on the ground, even so should one seek to discover the reasons of duties. This should a man tread with humility along the path trod by the good.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चतुर्गुण[^bmr_12_130_130_12]संपन्नवादुदन्ने धर्मवॆंदु धर्मविदरु तिळिदिरुत्तारॆ. सर्पद पदचिह्नॆगळन्नु तिळियुवुदु ऎष्टु कष्टवो अष्टे कष्टकरवादुदु धर्मवन्नु तिळिदुकॊळ्ळुवुदु.
+
+[^bmr_12_130_130_12]: वेदविहितवाद, स्मृतिगळिंद अनुमोदितवाद, सज्जन सेवित मत्तु तनकू प्रियवागिरुववे चतुर्गुणसंपन्नवादवुगळु (भारत दर्शन).
+
+बाणवु चुच्चि सोरुत्तिरुव रक्तवु हेगॆ व्याधनिगॆ मृगवु होद मार्गवन्नु सूचिसुत्तदॆयो हागॆ चतुर्गुणसंपन्न आचरणॆगळु धर्मद मार्गवन्नु सूचिसुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -599,6 +725,11 @@ Such, indeed, was the conduct of the great royal sages of old, O Yudhishthira!'"
 [^g12_12_132_3_n3]: Duty depending on all the four foundations, i.e., as laid down in the Vedas; as laid down in the Smritis; as sanctioned by ancient usages and customs; and as approved by the heart or one's own conscience.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! हीगॆ सत्पुरुषरु होद मार्गवन्नु अनुसरिसुवुदु युक्तवु. राजर्षिगळ सदाचारगळन्नु नीनू मननमाडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सद्भिर्विनीतेन पथा गन्तव्यमित्युत।  
@@ -608,6 +739,11 @@ Such, indeed, was the conduct of the great royal sages of old, O Yudhishthira!'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिर! इस प्रकार श्रेष्ठ पुरुष जिस मार्गसे गये हैं, उसीपर तुम्हें भी चलना चाहिये। इसीको तुम राजर्षियोंका सदाचार समझो॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि आपद्धर्मपर्वदल्लि राजर्षिवृत्त ऎन्नुव नूरामूवत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

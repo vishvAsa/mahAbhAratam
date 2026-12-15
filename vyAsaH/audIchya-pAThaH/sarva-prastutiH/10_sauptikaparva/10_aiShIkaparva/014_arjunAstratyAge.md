@@ -14,6 +14,11 @@ title_full = "014 अश्वत्थामाके अस्त्रका 
 
 अश्वत्थामाके अस्त्रका निवारण करनेके लिये अर्जुनके द्वारा ब्रह्मास्त्रका प्रयोग एवं वेदव्यासजी और देवर्षि नारदका प्रकट होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णन सूचनॆयंतॆ अर्जुननु ब्रह्मास्त्रवन्नु प्रयोगिसिदुदु (1-10). नारद मत्तु व्यासरु अश्वत्थाम मत्तु अर्जुनरु प्रयोगिसिद अस्त्रगळ मध्यॆ काणिसिकॊंडिदुदु (11-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "014 अश्वत्थामाके अस्त्रका 
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "At the very outset the mighty-armed hero of Dasharha's race understood from signs the intention of Drona's son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इंगितदिंदले द्रौणिय अभिप्रायवन्नु तिळिदुकॊंड महाबाहु दाशार्हनु अर्जुननिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Addressing Arjuna, he said, ‘O Arjuna, O son of Pandu, the time is come for the use of that celestial weapon which is in thy memory, knowledge of which was imparted to thee by Drona.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अर्जुन! अर्जुन! पांडव! द्रोणनिंद उपदेशिसल्पट्ट निन्न हृदयदल्लि नॆलॆसिरुव दिव्यास्त्रद समयवु बंदॊदगिदॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनार्जुन यद्दिव्यमस्त्रं ते हृदि वर्तते।  
@@ -87,6 +102,11 @@ Addressing Arjuna, he said, ‘O Arjuna, O son of Pandu, the time is come for th
 <details><summary>Ganguli</summary>
 
 For protecting thyself as also thy brothers, O Bharata, shoot in this battle that weapon which is capable of neutralising all weapons.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! सहोदररन्नु मत्तु निन्नन्नु रक्षिसिकॊळ्ळलु मत्तु ई अस्त्रवन्नु निवारिसलु ब्रह्मास्त्रवन्नु प्रयोगिसु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +134,11 @@ For protecting thyself as also thy brothers, O Bharata, shoot in this battle tha
 Thus addressed by Keshava, Arjuna, that slayer of hostile heroes, quickly alighted from the car, taking with him his bow with shaft fixed on the string.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशवनु हीगॆ हेळलु तक्षणवे परवीरह पांडवनु शरदॊंदिगॆ धनुस्सन्नु हिडिदु रथदिंदिळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केशवेनैवमुक्तोऽथ पाण्डवः परवीरहा ।  
@@ -139,6 +164,11 @@ Thus addressed by Keshava, Arjuna, that slayer of hostile heroes, quickly alight
 <details><summary>Ganguli</summary>
 
 Softly wishing good unto the preceptor's son and then unto himself, and unto all his brothers, that scorcher of foes then bowed unto all the gods and all his superiors and let off his weapon, thinking of the welfare of all the worlds and uttering the words, ‘Let Ashvatthama's weapon be neutralised by this weapon!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलु आचार्यपुत्रनिगॆ तदनंतर तनगॆ, सहोदररिब्बरिगॆ मत्तु सर्वरिगू स्वस्ति ऎंदु हेळि परंतपनु देवतॆगळिगू गुरुगळॆल्लरिगू नमस्करिसि शिवनन्नु ध्यानिसि अस्त्रवन्नु शाम्यगॊळिसुव अस्त्रवन्नु प्रयोगिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -176,6 +206,11 @@ Softly wishing good unto the preceptor's son and then unto himself, and unto all
 That weapon, quickly let off by the wielder of gandiva, blazed up with fierce flames like the all-destroying fire that appears at the end of the yuga. Similarly, the weapon that had been shot by Drona's son of fierce energy blazed up with terrible flames within a huge sphere of fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गांडीवधन्वियु सृष्टिसिद आ अस्त्रवु कूडले युगांतद अग्नियोपादियल्लि महाज्वालॆगळिंद प्रज्वलिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तदस्त्रं सहसा सृष्टं गाण्डीवधन्वना।  
@@ -195,6 +230,11 @@ That weapon, quickly let off by the wielder of gandiva, blazed up with fierce fl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये तिग्मतेजस्सिद्द द्रोणपुत्रन अस्त्रवू तेजोमंडलदॊडनॆ महाज्वालॆयॊंदिगॆ प्रज्वलिसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -221,6 +261,11 @@ That weapon, quickly let off by the wielder of gandiva, blazed up with fierce fl
 Numerous peals of thunder were heard; thousands of meteors fell; and all living creatures became inspired with great dread. The entire welkin seemed to be filled with noise and assumed a terrible aspect with those flames of fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनेक निर्घातगळादवु. सहस्रारु उल्कॆगळु बिद्दवु. सर्वभूतगळल्लि महाभयवु हुट्टिकॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्घाता बहवश्चासन् पेतुरुल्काः सहस्रशः।  
@@ -244,6 +289,11 @@ Numerous peals of thunder were heard; thousands of meteors fell; and all living 
 <details><summary>Ganguli</summary>
 
 The whole earth with her mountains and waters and trees, trembled.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भयंकर शब्धगळिंद तुंबिहोगिद्द आकाशवु ज्वालॆगळ पंक्तिगळिंद आवृतवायितु. पर्वत-वन-वृक्षगळॊंदिगॆ इडी भूमियु नडुगितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -278,6 +328,11 @@ The whole earth with her mountains and waters and trees, trembled.
 Then the two great rishis, Narada, who is the soul of every creature, and the grandsire of all the Bharata princes (Vyasa), beholding those two weapons scorching the three worlds, showed themselves there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अस्त्रगळ तेजस्सिनिंद लोकगळु सुडुत्तिरलु इब्बरु महर्षिगळु ऒट्टिगे अल्लि काणिसिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते त्वस्त्रतेजसी लोकांस्तापयन्ती व्यवस्थिते।  
@@ -309,6 +364,13 @@ Then the two great rishis, Narada, who is the soul of every creature, and the gr
 <details><summary>Ganguli</summary>
 
 The two rishis sought to pacify the two heroes Ashvatthama and Dhananjaya. Conversant with all duties and desirous of the welfare of all creatures, the two sages, possessed of great energy, stood in the midst of those two blazing weapons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारद मत्तु भरतर पितामह धर्मात्मा व्यास ई इब्बरू भारद्वाज मत्तु धनंजयरन्नु शांतगॊळिसलु काणिसिकॊंडरु.
+
+सर्वभूतहितैषिणियराद सर्वधर्मज्ञराद अवरिब्बरु मुनिगळू परमतेजस्सिनिंद उरियुत्तिद्द आ ऎरडु अस्त्रगळ मध्यॆ निंतुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -345,6 +407,11 @@ The two rishis sought to pacify the two heroes Ashvatthama and Dhananjaya. Conve
 Incapable of being overwhelmed by any force, those two illustrious rishis, placing themselves between the two weapons, stood like two blazing fires.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ इब्बरु यशस्वी ऋषिवररू आ ऎरडु महास्त्रगळ नडुवॆ प्रज्वलिसुत्तिरुव अग्निगळंतॆ कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदन्तरमथाधृष्यावुपगम्य यशस्विनौ ।  
@@ -368,6 +435,11 @@ Incapable of being overwhelmed by any force, those two illustrious rishis, placi
 <details><summary>Ganguli</summary>
 
 Incapable of being checked by any creature endued with life, and adorned by the gods and danavas, they two acted in this way, neutralising the energy of the two weapons and doing good to all the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदे प्राणिगळिंदलु कॆणकलु असाध्यरागिद्द, देवदानवरिंद गौरविसल्पट्टिद्द अवरिब्बरू लोकगळ हितवन्नु बयसि आ अस्त्रगळ तेजस्सन्नु तणिसलु बंदिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -407,6 +479,11 @@ Incapable of being checked by any creature endued with life, and adorned by the 
 The two rishis said, "Those great car-warriors who have fallen in this battle were acquainted with diverse kinds of weapons. They, however, never shot such a weapon upon human beings. What act of rashness is this, ye heroes, that ye have done?"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु हेळिदरु: “ई हिंदॆ आगिहोगिद्द नानाशस्त्रगळन्नु तिळिदुकॊंडिद्द महारथरु ई अस्त्रवन्नु मनुष्यर मेलॆ ऎंदू प्रयोगिसिरलिल्ल!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानाशस्त्रविदः पूर्वे येऽप्यतीता महारथाः।  
@@ -417,6 +494,11 @@ The two rishis said, "Those great car-warriors who have fallen in this battle we
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _उन दोनों ऋषियोंने उन दोनों वीरोंसे कहा—_ ‘वीरो! पूर्वकालमें भी जो बहुत-से महारथी हो चुके हैं, वे नाना प्रकारके शस्त्रोंके जानकार थे, परंतु उन्होंने किसी प्रकार भी मनुष्योंपर इस अस्त्रका प्रयोग नहीं किया था। तुम दोनोंने यह महान् विनाशकारी दुःसाहस क्यों किया है?॥१६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि सौप्तिकपर्वदल्लि ऐषीकपर्वदल्लि अर्जुनास्त्रत्याग ऎन्नुव हदिनाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

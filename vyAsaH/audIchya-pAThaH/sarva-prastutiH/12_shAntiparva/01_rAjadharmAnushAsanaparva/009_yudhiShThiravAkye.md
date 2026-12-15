@@ -14,6 +14,11 @@ title_full = "009 युधिष्ठिरका वानप्रस्थ 
 
 युधिष्ठिरका वानप्रस्थ एवं संन्यासीके अनुसार जीवन व्यतीत करनेका निश्चय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनु तानु वानप्रस्थ मत्तु संन्यासवन्ननुसरिसि जीविसुत्तेनॆ ऎंदु निश्चयिसुवुदु (1-37).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "009 युधिष्ठिरका वानप्रस्थ 
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'For a little while, O Arjuna, concentrate thy attention and fix thy mind and hearing on thy inner soul. If thou listenest to my words in such a frame of mind, they will meet with thy approbation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “नन्न ई मातन्नु एकाग्रचित्तनागि केळि मुहूर्तकाल मनस्सु-किविगळन्नु अंतरात्मनल्लि स्थापिसि ध्यानमाडु. आग नानु हेळुवुदु निनगॆ हितकरवॆनिसबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! तुम �
 Abandoning all worldly pleasures, I shall betake myself to that path which is trod by the righteous.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु आग्रहिसुत्तिरुव धनविरुव मार्गदल्लि नानु पुनः होगुवुदिल्ल. ग्राम्यसुखगळन्नु तॊरॆदु होगुवंतह मार्गदल्लि होगुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साधुगम्यमहं मार्गं न जातु त्वत्कृते पुनः।  
@@ -88,6 +103,11 @@ Abandoning all worldly pleasures, I shall betake myself to that path which is tr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+एकाकियागि होगुव क्षेममार्गवु यावुदु ऎंदु नन्नन्नु केळु. अथवा नन्नन्नु केळलु इच्छिसदिद्दरू नानु हेळुवुदन्नु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -125,6 +145,11 @@ Abandoning all worldly pleasures, I shall betake myself to that path which is tr
 I shall not, for thy sake, tread along the path thou recommendest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ग्राम्य सुखाचारवन्नु तॊरॆदु महातपस्सन्नु तपिसुत्ता, अरण्यदल्लि फलमूलगळन्नु तिंदुकॊंडु मृगगळॊंदिगॆ संचरिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हित्वा ग्राम्यसुखाचारं तप्यमानो महत् तपः।  
@@ -149,6 +174,11 @@ I shall not, for thy sake, tread along the path thou recommendest.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎरडू कालगळल्लि शुचियागि कालक्कॆ तक्कंतॆ अग्नियल्लि आहुतिगळन्नु नीडुत्तेनॆ. मित आहारवन्नु सेविसिकॊंडु नन्न शरीरवन्नु कृशगॊळिसुत्तेनॆ. वल्कलगळन्नु धरिसुत्तेनॆ. जटॆयन्नु धरिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -175,6 +205,11 @@ I shall not, for thy sake, tread along the path thou recommendest.
 If thou askest me what path is auspicious that one should tread alone, I shall tell thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+छळि-गाळि-बिसिलुगळन्नु सहिसिकॊळ्ळुत्तेनॆ. हसिवु-बायारिकॆ-आयासगळन्नु सहिसिकॊळ्ळुत्तेनॆ. विधिदृष्ट तपस्सिनिंद शरीरवन्नु शोषिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शीतवातातपसहः क्षुत्पिपासाश्रमक्षमः ।  
@@ -198,6 +233,11 @@ If thou askest me what path is auspicious that one should tread alone, I shall t
 <details><summary>Ganguli</summary>
 
 If thou dost not desire to ask me, I shall yet, unasked by thee, tell thee of it. Abandoning the pleasures and observance of men of the world, engaged in performing the austerest of penances, I shall wander in the forest, with the animals that have their home there, living on fruit and roots.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरण्यदल्लि वासिसुव मुदित मृग-पक्षिगळ जोराद ध्वनिगळन्नु केळि मनस्सु-किविगळिगॆ सुखवन्नु हॊंदुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -230,6 +270,11 @@ If thou dost not desire to ask me, I shall yet, unasked by thee, tell thee of it
 Pouring libations on the: fire at due hours, and performing ablutions at morn and eve, I shall thin myself by reduced diet, and covering myself with skins, bear matted locks on my head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हूबिट्टिरुव मर-गिड-बळ्ळिगळ सुगंधगळन्नु सेविसुत्ता, नानारूपगळ रमणीय वनवासिगळन्नु नोडुत्ता इरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आजिघ्रन्‌ पेशलान्‌ गन्धान् फुल्लानां वृक्षवीरुधाम्।  
@@ -257,6 +302,11 @@ Enduring cold, wind, and heat as also hunger and thirst and toil, I shall emacia
 I shall not do the slightest injury to any creature, what need be said then of those that dwell in villages and towns? Leading a retired life and devoting myself to contemplation, I shall live upon ripe and unripe fruits and gratify the Pitris and the deities with offerings of wild fruits and spring water and grateful hymns. Observing in this way the austere regulations of a forest life, I shall pass my days, calmly awaiting the dissolution of my body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वानप्रस्थदल्लिरुववरन्नू, गुरुकुल वासिगळन्नू संदर्शिसुत्तेनॆ. अवरिगॆ अप्रियवागदंतॆ नडॆदुकॊळ्ळुत्तेनॆ. इन्नु पुनः ग्रामवासिगळ कुरितेनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वानप्रस्थजनस्यापि दर्शनं कुलवासिनाम् ।  
@@ -280,6 +330,11 @@ I shall not do the slightest injury to any creature, what need be said then of t
 <details><summary>Ganguli</summary>
 
 Or, living alone and observing the vow of taciturnity, with my head shaved clean, I shall derive my sustenance by begging each day of only one tree. Smearing my body with ashes, and availing of the shelter of abandoned houses, or lying at the foot of trees, I shall live, casting off all things dear or hateful. Without indulging in grief or joy, and regarding censure and applause, hope and affliction, equally, and prevailing over every couple of opposites, I shall live casting off all the things of the world. Without conversing with anybody, I shall assume the outward form of a blind and deaf idiot, while living in contentment and deriving happiness from my own soul. Without doing the least injury to the four kinds of movable and immovable creatures, I shall behave equally towards all creatures whether mindful of their duties or following only the dictates of the senses. I shall not jeer at any one, nor shall I frown at anybody.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+एकांतदल्लिद्दुकॊंडु विमर्शिसुत्तेनॆ. पक्ववागिरलि पक्ववागदिरलि, दॊरकिद आहारवन्नु सेविसिकॊंडिरुत्तेनॆ. वनदल्लि दॊरकुव कंदमूल-फलगळिंद, नीरिनिंद मत्तु उत्तम मातुगळिंद पितृगळन्नू देवतॆगळन्नू तृप्तिपडिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -313,6 +368,11 @@ Or, living alone and observing the vow of taciturnity, with my head shaved clean
 Restraining all my senses, I shall always be of a cheerful face.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति अरण्यवासिगळिगॆ शास्त्रगळल्लि हेळिरुव उग्रवू अति उग्रवू आद विधिगळन्नु आचरिसुत्ता ई देहद समापनवन्नु प्रतीक्षिसुत्तिरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमारण्यशास्त्राणामुग्रमुग्रतरं विधिम् ।  
@@ -332,6 +392,11 @@ Restraining all my senses, I shall always be of a cheerful face.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा मुंडन माडिकॊंडु मुनियागि प्रतिदिनवू ऒंदॊंदे वृक्षदिंद आ दिन बिद्द हण्णन्नु मात्र सेविसुत्ता ई शरीरवन्नु क्षयिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -363,6 +428,11 @@ Restraining all my senses, I shall always be of a cheerful face.
 Without asking anybody about the way, proceeding along any route that I may happen to meet with, I shall go on, without taking note of the country or the point of the compass to which or towards which I may go.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धूळिनिंद तुंबिकॊंडिद्दु, शून्य गृहदल्लि अथवा मरद बुडदल्लि वासिसुत्तेनॆ. मत्तु प्रिय-अप्रिय ऎल्लवन्नू परित्यजिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पांसुभिः समभिच्छन्नः शून्यागारप्रतिश्रयः ।  
@@ -382,6 +452,11 @@ Without asking anybody about the way, proceeding along any route that I may happ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निंदनॆ-संस्तुतिगळन्नु समनागि काणुत्ता शोकिसुवुदू इल्ल मत्तु हर्षितनागुवुदू इल्ल. एनन्नू बयसदे, यावुदन्नू अतियागि प्रीतिसदे निर्द्वंद्वनागियू यावुदन्नू तॆगॆदुकॊळ्ळदॆयू इरुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +481,11 @@ Without asking anybody about the way, proceeding along any route that I may happ
 <details><summary>Ganguli</summary>
 
 Regardless of whither I may proceed, I shall not look behind. Divesting myself of desire and wrath, and turning my gaze inwards, I shall go on, casting off pride of soul and body.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आत्मारामनागिद्दुकॊंडु प्रसन्नात्मनागिरुत्तेनॆ. जड-अंध-किवुडनंतिरुत्तेनॆ. इन्नॊब्बरिंद एनन्नू माडिसिकॊळ्ळुवुदिल्ल. यारॊंदिगू मातन्नू आडुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -444,6 +524,11 @@ Regardless of whither I may proceed, I shall not look behind. Divesting myself o
 Nature always walks ahead; hence, food and drink will somehow be accomplished.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नाल्कु विधद चराचर प्राणिगळल्लि यारन्नू हिंसिसुवुदिल्ल. स्वधर्मनिरतरागिरुव ऎल्ल प्रजॆगळन्नू प्राणविरुववन्नू समनागि काणुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जङ्गमाजङ्गमान् सर्वानविहिंसंश्चतुर्विधान् ।  
@@ -475,6 +560,11 @@ Nature always walks ahead; hence, food and drink will somehow be accomplished.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यारन्नू हास्यमाडुवुदिल्ल. यार मेलू कुपितनागुवुदिल्ल. नित्यवू सर्व इंद्रियगळन्नू नियंत्रिसिकॊंडु प्रसन्नवदननागिरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चाप्यवहसन् कञ्चिन्न कुर्वन् भ्रुकुटीः क्वचित्।  
@@ -498,6 +588,11 @@ Nature always walks ahead; hence, food and drink will somehow be accomplished.
 <details><summary>Ganguli</summary>
 
 I shall not think of those pairs of opposites that stand in the way of such a life. If pure food in even a small measure be not obtainable in the first house (to which I may go), I shalt get it by going to other houses. If I fail to procure it by even such a round, I shall proceed to seven houses in succession and fill my craving. When the smoke of houses will cease, their hearth-fires having been extinguished, when husking-rods will be kept aside, and all the inmates will have taken their food, when mendicants and guests Will cease to wander, I shall select a moment for my round of mendicancy and solicit alms at two, three, or five houses at the most.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई दारियु ऎल्लिगॆ होगुत्तदॆ ऎंदु यारन्नू केळदे, यावुदो ऒंदु दारियन्नु हिडिदुकॊंडु होगुत्तेनॆ. विशेषवागि यावुदे देश-दिक्कुगळिगॆ होगलु बयसदे होगुत्तिरुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -524,6 +619,11 @@ I shall not think of those pairs of opposites that stand in the way of such a li
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+होगुवाग एनन्नू अपेक्षिसुवुदिल्ल. हिंदिरुगि नोडुवुदिल्ल. सरळ भावदिंदिद्दु, यावागलू अंतर्मुखियागिरुत्तेनॆ. स्थावर-जंगमगळन्नु तॊरॆदु मुंदॆ होगुत्तिरुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -561,6 +661,11 @@ I shall not think of those pairs of opposites that stand in the way of such a li
 I shall wander over the earth, after breaking the bonds of desire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वाभाविकवागिये मुंदॆ एनागुत्तदॆयो एनु दॊरॆयुत्तदॆयो अदन्ने तिन्नुत्तेनॆ. द्वंद्वगळन्नू विरुद्धगळन्नू योचिसदे मुंदुवरॆयुत्तिरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वभावस्तु प्रयात्यग्रे प्रभवन्त्यशनान्यपि ।  
@@ -585,6 +690,11 @@ I shall wander over the earth, after breaking the bonds of desire.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्पवागिरली अथवा रुचियागिरदे इरलि मॊदलु सिक्किदुदन्नु तिन्नुत्तेनॆ. मॊदल मनॆयल्लि भिक्षॆयु सिगदिद्दरॆ अन्य एळु मनॆगळिगॆ होगुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -624,6 +734,11 @@ I shall wander over the earth, after breaking the bonds of desire.
 Preserving equability in success and failure, I shall earn great ascetic merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हॊगॆयाडदे इरुव मनॆगॆ, ऒनकॆयन्नु तॆगॆदिट्टिरुव मनॆगॆ, ऒलॆय बॆंकियन्नु आरिसिद मनॆगॆ, मनॆयवरॆल्लरू ऊटमाडियागिरुव मनॆगॆ, अडिगॆ पात्रॆगळन्नु तॊळॆदु तॆगॆदिट्ट मनॆगॆ, भिक्षुकरु बंदु होगुव समयवु कळॆदुहोद नंतर नानु भिक्षॆगॆ होगुवुदिल्ल. ऎरडु अथवा मूरु अथवा ऐदु मनॆगळिगॆ दिनदल्लि ऒंदे सारि भिक्षॆगॆ होगुत्तेनॆ. स्नेहपाशगळन्नु तॊरॆदु ई भूमियल्लि संचरिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विधूमे न्यस्तमुसले व्यङ्गारे भुक्तवज्जने।  
@@ -658,6 +773,11 @@ Preserving equability in success and failure, I shall earn great ascetic merit.
 I shall behave neither like one that is fond of life nor like one that is about to die. I shall not manifest any liking for life or dislike for death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जीविसलु इच्छिसुववनंतॆ अथवा सायलु इच्छिसुववनंतॆ वर्तिसदे जीव-मरणगळन्नु श्लाघिसुवुदू इल्ल, द्वेषिसुवुदू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलाभे सति वा लाभे समदर्शी महातपाः।  
@@ -687,6 +807,11 @@ I shall behave neither like one that is fond of life nor like one that is about 
 <details><summary>Ganguli</summary>
 
 If one strikes off one arm of mine and another smears the other arm with sandal-paste, I shall not wish evil to the one or good to the other. Discarding all those acts conducive to prosperity that one can do in life, the only acts I shall perform will be to open and shut my eyes and take as much food and drink as will barely keep up life. Without ever being attached to action, and always restraining the functions of the senses, I shall give up all desires and purify the soul of all impurities. Freed from all attachments and tearing off all bonds and ties, I shall live free as the wind. Living in such freedom from affections, everlasting contentment will be mine. Through desire, I have, from ignorance, committed great sins. A certain class of men, doing both auspicious and inauspicious acts here, maintain their wives, children, and kinsmen, all bound to them in relations of cause and effect.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न ऒंदु बाहुवन्नु खड्गदिंद गायगॊळिसिदव मत्तु इन्नॊंदक्कॆ चंदनवन्नु लेपिसुवव ई इब्बर कुरितू मंगळवादद्दन्नागली अमंगळवादद्दन्नागली योचिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -721,6 +846,11 @@ If one strikes off one arm of mine and another smears the other arm with sandal-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जीविसिरुववनिगॆ शक्यवाद अभ्युदयक्रियॆगळन्नॆल्ला त्यजिसि केवल कण्णु रॆप्पॆ बडियुवुदु मुंताद कार्यगळन्ने माडुत्तिरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 याः काश्चिज्जीवता शक्याः कर्तुमभ्युदयक्रियाः।  
@@ -753,6 +883,11 @@ If one strikes off one arm of mine and another smears the other arm with sandal-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रियक्रियॆगळॆल्लवन्नू त्यजिसि संकल्पशून्यनागिरुत्तेनॆ. आत्मक्कॆ अंटिकॊंडिरुव कल्मषगळन्नु संपूर्णवागि तॆगॆदुहाकुत्तेनॆ. नित्यवू इवुगळल्लि आसक्तनागिरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषु नित्यमसक्तश्च त्यक्तसर्वेन्द्रियक्रियः ।  
@@ -784,6 +919,11 @@ If one strikes off one arm of mine and another smears the other arm with sandal-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वसंगगळिंद विमुक्तनागि, सर्व स्नेहबंधनगळिंद अतीतनागि यार वशदल्लियू बारदे वायुविन धर्मदंतॆ ऎल्लकडॆ संचरिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमुक्तः सर्वसंगेभ्यो व्यतीतः सर्ववागुराः।  
@@ -814,6 +954,11 @@ If one strikes off one arm of mine and another smears the other arm with sandal-
 When the period of their life runs out, casting off their weakened bodies, they take upon themselves all the effects of their sinful acts, for none but the actor is burdened with the consequences of his acts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति वीतरागनागि संचरिसुत्ता शाश्वत तृप्तियन्नु पडॆयुत्तेनॆ. अज्ञानद तृष्णॆयिंदागि नानु महा पापवन्नु माडिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वीतरागश्चरन्नेवं तुष्टिं प्राप्स्यामि शाश्वतीम्।  
@@ -838,6 +983,11 @@ When the period of their life runs out, casting off their weakened bodies, they 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवु मानवरु कुशल-अकुशल कर्मगळन्नु माडि, कार्य-कारण निमित्तदिंद स्वजनरन्नु पालिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -869,6 +1019,11 @@ When the period of their life runs out, casting off their weakened bodies, they 
 Even thus, endued with actions, creatures come into this wheel of life that is continually turning like the wheel of a car, and even thus, coming thither, they meet with their fellow-creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आयुष्यवु कळॆयलु क्षीणशरीरवन्नु बिट्टु आ पापवन्नु स्वीकरिसुत्तारॆ. एकॆंदरॆ कर्मफलवु कर्ममाडुववनिगे सेरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आयुषोऽन्ते प्रहायेदं क्षीणप्राणं कलेवरम्।  
@@ -893,6 +1048,11 @@ Even thus, endued with actions, creatures come into this wheel of life that is c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रथद चक्रदंतॆ निरंतरवागि तिरुगुत्तिरुव ई संसारचक्रदल्लि भूतग्रामगळु ऒंदुसेरुत्तवॆ मत्तु भूतग्रामगळिंद कार्यनिरतवागुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -922,6 +1082,11 @@ Even thus, endued with actions, creatures come into this wheel of life that is c
 <details><summary>Ganguli</summary>
 
 He, however, who abandons the worldly course of life, which is really a fleeting illusion although it looks eternal, and which is afflicted by birth, death, decrepitude, disease, and pain, is sure to obtain happiness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जन्म-मृत्यु-मुप्पु-व्याधि-वेदनॆगळिंद आक्रमिसल्पट्टिरुव, सारविल्लद अस्वास्थ्य संसारवन्नु त्यजिसिदवने सुखियु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -954,6 +1119,11 @@ He, however, who abandons the worldly course of life, which is really a fleeting
 When again, the very gods fall down from heaven and great Rishis from their respective positions of eminence who, that is acquainted with truths of causes (and effects) would wish to have even heavenly prosperity?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळू दिवदिंद मत्तु महर्षिगळू तम्म स्थानगळिंद कॆळक्कॆ बीळुत्तारॆ. हीगिरुवाग कारणतत्त्ववन्नु तिळिदिरुव यारु ताने ई संसारवन्नु बयसुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिवः पतत्सु देवेषु स्थानेभ्यश्च महर्षिषु।  
@@ -982,6 +1152,11 @@ When again, the very gods fall down from heaven and great Rishis from their resp
 <details><summary>Ganguli</summary>
 
 Insignificant kings, having performed diverse acts relating to the diverse means of kingcraft (known by the means of conciliation, gift, &c.) often slay a king through some contrivance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विविध लक्षणगळुळ्ळ विविध कर्मगळन्नु माडिद राजनन्नु स्वल्पवे कारणक्कागि अनेक राजरु बंधिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1014,6 +1189,11 @@ Insignificant kings, having performed diverse acts relating to the diverse means
 Reflecting on these circumstances, this nectar of wisdom hath come to me. Having attained it, I desire to get a permanent, eternal, and unchangeable place (for myself). Always (conducting myself) with such wisdom and acting in this way, I shall, by betaking myself to that fearless path of life, terminate this physical frame that is subject to birth, death, decrepitude, disease, and pain.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद ई ज्ञानामृतवु बहुकालदिंद नन्नल्लि मनॆमाडिकॊंडिदॆ. इदर मूलकवे नानु अव्ययवू शाश्वतवू स्थिरवू आद स्थानवन्नु बयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् प्रज्ञामृतमिदं चिरान्मां प्रत्युपस्थितम्।  
@@ -1040,6 +1220,11 @@ Reflecting on these circumstances, this nectar of wisdom hath come to me. Having
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई निर्भय मार्गवन्ननुसरिसि, सततवू अदरंतॆये नडॆदुकॊंडु इदेप्रकारवागि संचरिसुत्ता देहवन्नु समापनगॊळिसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतया संततं धृत्या चरन्नेवंप्रकारया।  
@@ -1050,6 +1235,11 @@ Reflecting on these circumstances, this nectar of wisdom hath come to me. Having
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अतः इस पूर्वोक्त धारणाके द्वारा निरन्तर विचरता हुआ मैं निर्भय मार्गका आश्रय ले जन्म, मृत्यु, जरा, व्याधि और वेदनाओंसे आक्रान्त हुए इस शरीरको अलग रख दूँगा॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि युधिष्ठिरवाक्य ऎन्नुव ऒंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

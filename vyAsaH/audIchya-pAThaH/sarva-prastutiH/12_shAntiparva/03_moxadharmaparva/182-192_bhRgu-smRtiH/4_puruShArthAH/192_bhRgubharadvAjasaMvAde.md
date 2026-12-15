@@ -14,6 +14,11 @@ title_full = "192 वानप्रस्थ और संन्यास ध�
 
 वानप्रस्थ और संन्यास धर्मोंका वर्णन तथा हिमालयके उत्तर पार्श्वमें स्थित उत्कृष्ट लोककी विलक्षणता एवं महत्ताका प्रतिपादन, भृगु-भरद्वाज-संवादका उपसंहार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वानप्रस्थ मत्तु संन्यासाश्रम धर्मगळ वर्णनॆ, हिमालयद उत्तर पार्श्वदल्लिरुव उत्कृष्ठ लोकद विलक्षणतॆ मत्तु महत्त्वद प्रतिपादनॆ, भृगु-भरद्वाजसंवादद उपसंहार (1-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -31,6 +36,11 @@ title_full = "192 वानप्रस्थ और संन्यास ध�
 <details><summary>Ganguli</summary>
 
 "Bhrigu said, 'Forest recluses seeking the acquisition of virtue go to sacred waters and rivers and springs, and undergo penances in lone and secluded woods abounding with deer and buffaloes and boars and tigers and wild elephants. They forsake all kinds of robes and food and enjoyments for which people living in society have a taste.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भृगुवु हेळिदनु: “मूरने आश्रम वानप्रस्थवन्नु पालिसुव मनुष्यरु धर्मानुसरणॆयन्नु माडुत्ता पवित्र तीर्थगळल्लि, नदीतीरगळल्लि, चिलुमॆगळ बळि हागू जिंकॆ, ऎम्मॆ, हंदि, सिंह मत्तु काडानॆगळिंद तुंबिरुव एकांत वनगळल्लि तपस्सन्नाचरिसुत्ता तिरुगाडुत्तिरुत्तारॆ. गृहस्थर उपभोगक्कागुव ग्रामजनोचित सुंदर वस्त्र, स्वादिष्ट भोजन मत्तु विषयभोगगळन्नु परित्यजिसि अवरु वनगळल्लि तम्मष्टक्कॆ तावे दॊरॆयुव अन्न, फल, मूल हागू ऎलॆगळ परिमित, विचित्र मत्तु नियत आहारवन्नु सेविसुत्तारॆ. नॆलद मेलॆये कुळितुकॊळ्ळुत्तारॆ. नॆल, कल्लु, मरळु, नुरुजुगल्लु, बूदि – इवुगळ मेलॆये मलगुत्तारॆ. काश, कुश, मृगचर्म मत्तु वल्कलगळिंद माडिद वस्त्रगळन्ने उडुत्तारॆ. गड्ड-मीसॆ-उगुरु-जटॆगळन्नु यथेच्चवागि बॆळॆयलु बिडुत्तारॆ. नियत समयगळल्लि स्नानमाडुत्ता निश्चित कालगळन्नु उल्लंघिसदे बलि, वैश्वदेव, अग्निहोत्रादि कर्मगळन्नु अनुष्ठानमाडुत्तारॆ. बॆळिग्गॆ अग्निहोत्र-पूजादिगळिगॆ समित्तु-दर्भॆ-फल-पुष्पादिगळन्नु तंदु आश्रमवन्नु स्वच्छगॊळिसिद नंतर अवरिगॆ स्वल्प विश्रांतियु सिगुत्तदॆ. शीतोष्ण-वृष्टि-वातगळ प्रखरतॆयन्नु सदा सहिसिकॊळ्ळुव वानप्रस्थाश्रमिगळ चर्मवु ऒडॆदुहोगिरुत्तदॆ. नाना विधद कठोर नियमगळन्नु पालिसुत्ता सत्कर्मगळन्नु अनुष्ठानमाडुव अवर रक्त-मांसगळु ऒणगि होगिरुत्तवॆ. चर्म-मूळॆगळु मात्रवे उळिदुकॊंडिरुत्तवॆ. आदरू अवरु धैर्यशालिगळागि केवल सत्त्वयोगदिंद शरीरधारणॆ माडिकॊंडिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -67,6 +77,11 @@ _भृगुजी कहते हैं—_ मुने! तीसरे आ
 They subsist abstemiously upon wild herbs and fruits and roots and leaves of diverse kinds. The bare ground is their seat. They lie down on the bare earth or rocks or pebbles or gravel or sand or ashes. They cover their limbs with grass and animal skins and barks of trees.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मर्षिगळिंदले विहितवागिरुव ई वानप्रस्थाश्रमवन्नु नियमपूर्वकवागि यथावत्तागि अनुष्ठानमाडुववनु अग्नियंतॆ तन्नल्लिरुव पापगळॆल्लवन्नू भस्ममाडि दुर्लभ लोकगळन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्त्वेतां नियतश्चर्यां ब्रह्मर्षिविहितां चरेत् स दहेदग्निवद्दोषान् जयेल्लोकांश्च दुर्जयान्॥२॥
@@ -98,6 +113,11 @@ They never shave their heads and beards or pare their nails. They perform their 
 [^g12_12_192_1_n1]: Niyama is explained by the commentator as a rite; upayoga as a vow about food; charyya as an act like visiting sacred waters; vihita is vidhana.
 
 "I shall now describe the conduct of those called Parivrajakas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग नानु संन्यासिगळ आचार-व्यवहारगळन्नु हेळुत्तेनॆ. संन्यासाश्रमवन्नु स्वीकरिसिदवरु अग्निहोत्र, धन, कळत्र मॊदलादवुगळॆल्लवन्नू परित्यजिसि, भोगगळन्नु तॊरॆदु, स्नेहपाशगळन्नु कित्तॊगॆदु मनॆयन्नु बिट्टु होगुत्तारॆ. मण्णुहॆंटॆ, कल्लु मत्तु चिन्नगळु समवॆंदु अवरु भाविसुत्तारॆ. अवर बुद्धियु त्रिवर्गदल्लि निरासक्तवागिरुत्तदॆ. शत्रु-मित्र-उदासीनरल्लि अवरु समानदृष्टियुळ्ळवरागिरुत्तारॆ. स्थावर, जरायुज, अंडज, स्वेदज मत्तु उद्भुज्ज प्राणिगळ विषयदल्लि मातु-मनस्सु मत्तु कर्मगळ मूलक यावुदे विधवाद द्रोहवन्नु माडुवुदिल्ल. आश्रम मठादिगळल्लि वासिसुवुदिल्ल. संन्यासिगळु यावागलू संचरिसुत्तले इरुत्तारॆ. रात्रिय कालदल्लि पर्वतगुहॆगळल्लागली, नदी तीरगळल्लागली, वृक्षद बुडदल्लागली, देवमंदिरगळल्लागली, नगरगळल्लागली तंगुत्तारॆ. नगरगळल्लि ऐदु रात्रिगिंतलू हॆच्चु मत्तु ग्रामगळल्लि ऒंदु रात्रिगिंतलू हॆच्चु तंगुवुदिल्ल. विशुद्ध धर्मवन्नु आचरिसुव मत्तु तम्म वर्णाश्रमधर्मगळिगॆ विरोधकर्मगळन्नु माडद ब्राह्मण-क्षत्रिय-वैश्यर मनॆगळ मुंदॆ निंतु तम्म प्राणधारणॆगॆ भिक्षॆयन्नु केळदे भिक्षापात्रॆयल्लि ऎष्टु संग्रहवागुवुदो अष्टन्ने तिंदु तृप्तरागुत्तारॆ. काम-क्रोध-लोभ-मोह-कृपणतॆ-दंभ-निंदॆ-अपमान-हिंसॆगळन्नु संपूर्णवागि त्यजिसिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -136,6 +156,11 @@ They never shave their heads and beards or pare their nails. They perform their 
 That is as follows: freeing themselves from attachment to the sacred fire, wealth, spouse and children, and robes, seats, beds, and such other objects of enjoyment, and breaking the bonds of affection, they roam about, regarding with an equal eye a clump of earth or rock and gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई विषयद कुरितु ऒंदु श्लोकविदॆ: सर्वप्राणिगळिगू अभयप्रदानमाडुत्ता संचरिसुत्तिरुव मुनिगॆ प्रपंचदल्लिरुव याव प्राणिगळिंदलू यावविधद भयवू उंटागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवन्ति चात्र श्लोकाः—  
@@ -169,6 +194,11 @@ That is as follows: freeing themselves from attachment to the sacred fire, wealt
 <details><summary>Ganguli</summary>
 
 They never set their hearts on the acquisition or enjoyment of the triple aggregate. They cast an equal eye on foes and friends and neutrals or strangers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अग्निहोत्रवन्नु तन्न शरीरदल्लि आरोपिसिकॊंडु शरीरवन्ने इष्टकाचितियन्नागि माडिकॊंडु तन्न बायिय मूलक भिक्षारूपद हविस्सन्नु होममाडुव संन्यासियु अग्निचयनवन्नु माडुव अग्निहोत्रियु होगुव लोकक्कॆ होगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -209,6 +239,15 @@ They never set their hearts on the acquisition or enjoyment of the triple aggreg
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुसंकल्पित बुद्धियुक्तनागि शुचियागि यथोक्तवाद मोक्षाश्रम कर्मगळन्नु माडुव द्विजातियवनु इंधन रहितवाद अग्नियंतॆ परमशांत ज्योतिर्मय ब्रह्मलोकवन्नु हॊंदुत्तानॆ.” [^bmr_12_185_185_1] [^bmr_12_185_185_2]
+
+[^bmr_12_185_185_1]: सुसंकल्पितमुक्तबुद्धिः।   (गीता प्रॆस्/भारत दर्शन).
+
+[^bmr_12_185_185_2]: मनुष्यः (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मोक्षाश्रमं यश्चरते यथोक्तं  
@@ -246,6 +285,11 @@ They never set their hearts on the acquisition or enjoyment of the triple aggreg
 They never injure, in thought, word, or deed, immobile things or creatures that are viviparous, or oviparous or born of filth, or called vegetables. They have no homes. They roam over hills and mountains, upon shores of rivers or seas, under shades of trees, and among temples of deities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरद्वाजनु हेळिदनु: “ई लोकक्किंतलू श्रेष्ठवाद लोकविदॆयॆंदु केळिद्देनॆ. आदरॆ अदु नोडलु सिगुवुदिल्ल. अदर कुरितु तिळिय बयसुत्तेनॆ. अदन्नु हेळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्माल्लोकात् परो लोकः श्रूयते नोपलभ्यते।  
@@ -279,6 +323,13 @@ _भरद्वाजने पूछा—_ ब्रह्मन्! इस �
 <details><summary>Ganguli</summary>
 
 They may go to towns or villages for residence. In a town, however, they should not live for more than five nights, while in a village their residence should never exceed one night.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भृगुवु हेळिदनु: “उत्तर दिक्किनल्लि हिमवत्पर्वतद पक्कदल्लि सर्वगुणसंपन्न पुण्यमय प्रदेशविदॆ. अदन्नु लोकगळल्लिये परम श्रेष्ठ लोकवॆन्नुत्तारॆ. अदु पवित्रवू, क्षेम्यवू मत्तु काम्यवू आगिदॆ[^bmr_12_185_185_3].
+
+[^bmr_12_185_185_3]: आचार्य नीलकंठनु श्लोक मत्तु मुंदिन ऐदु श्लोकगळन्नु आध्यात्मिकवागि अर्थैसिद्दानॆ. अवनु परलोक अथवा उत्कृष्ठ लोकद अर्थवु परमात्म ऎंदु तिळिदु अदे दृष्टियल्लि श्रुति मत्तु युक्तियन्नाश्रयिसि संपूर्णप्रकरणवन्नु अर्थैसिद्दानॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -318,6 +369,11 @@ _भृगुजीने कहा—_ मुने! उत्तरदिश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि पापकर्मरहित, पवित्र, अत्यंत निर्मल, लोभ-मोहशून्य मत्तु ऎल्ल प्रकारद उपद्रवरहित मानवरु वासिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र ह्यपापकर्माणः शुचयोऽत्यन्तनिर्मलाः ।  
@@ -346,6 +402,11 @@ _भृगुजीने कहा—_ मुने! उत्तरदिश�
 <details><summary>Ganguli</summary>
 
 Entering a town or a village, they should, for the support of life, repair to the abodes of only Brahmanas of liberal deeds. They should never ask for any alms except what is thrown into the (wooden) bowls they carry.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वर्गसदृशवाद आ देशदल्लि सर्व शुभगुणगळू इवॆ ऎंदु हेळुत्तारॆ. अल्लि कालदल्लिये मृत्युवागुत्तदॆ. रोग-व्याधिगळु यारन्नू स्पर्शिसुवुदू इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -377,6 +438,15 @@ Entering a town or a village, they should, for the support of life, repair to th
 <details><summary>Ganguli</summary>
 
 They should free themselves from lust, wrath, pride, cupidity, delusion, miserliness, deceit, slander, vanity, and injury to living creatures. On this subject there are some verses: that person, who, observing the vow of taciturnity, roveth without giving any creature cause of fear, is never inspired with any fear himself by any creature. That learned person who performs the Agnihotra (not by kindling of, external fire but) with the aid of the fire that is his own body, indeed, who poureth libations into his own mouth and upon the fire that exists in his own body, succeeds in attaining to numerous regions of felicity in consequence of that fire being fed with such libations obtained by a life of eleemosynation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तम्म तम्म पत्नियरॊडनॆ इरुव आ जनरल्लि परस्त्रीयर कुरितु लोभविल्ल. अल्लि धनक्कागि अन्योन्यरन्नु कॊल्लुवुदिल्ल. यारू विस्मितरागुवुदिल्ल. परोक्षवागियू अधर्मवु नडॆयुवुदिल्ल. अल्लि यारल्लियू संदेहवू उंटागुवुदिल्ल. [^bmr_12_185_185_4] [^bmr_12_185_185_5]
+
+[^bmr_12_185_185_4]: नान्योन्यं वध्यते तत्र।   (गीता प्रॆस्/भारत दर्शन).
+
+[^bmr_12_185_185_5]: परो ह्यधर्मो (गीता प्रॆस्/भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -415,6 +485,11 @@ That person of regenerate birth who observes in the aforesaid way this mode of l
 [^g12_12_192_2_n1]: The Hindus had no poor laws. The injunctions of their scriptures have always sufficed to maintain the poor, particularly their religious mendicants. The mendicants themselves are restrained from disturbing the householders often. None again save the well-to-do were to be visited by the mendicants, so that men of scanty means might not be compelled to support the recluses.
 
 "Bharadwaja said, 'Beyond this region (that we inhabit) there is a region that we have heard of but never seen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि माडिद कर्मगळ फलगळु प्रत्यक्षवागि उपलब्धवागुत्तवॆ. अल्लिय कॆलवु जनरु दॊड्ड दॊड्ड भवनगळल्लि वासिसुत्तारॆ. उत्तम आसनगळल्लि कुळितुकॊळ्ळुत्तारॆ मत्तु उत्तमोत्तम पदार्थगळन्नु तिन्नुत्तारॆ मत्तु कुडियुत्तारॆ. समस्त कामनासंपन्नरागि सुवर्णमय आभूषणगळिंद विभूषितरागिरुत्तारॆ. इन्नु कॆलवु जनरिगॆ प्राणधारणॆगॆ मात्र साकागुवष्टु भोजनवु दॊरॆयुत्तदॆ. इन्नु कॆलवु जनरु बहळ परिश्रमयुक्त तपोमय जीवनवन्नु नडॆसुत्ता प्राणवन्नु हिडिदुकॊंडिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -462,6 +537,11 @@ That person of regenerate birth who observes in the aforesaid way this mode of l
 I desire to know all about it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ ई मनुष्यलोकदल्लि कॆलवरु धर्मपरायणरागिरुत्तारॆ. कॆलवरु वंचकरागिरुत्तारॆ. कॆलवरु सुखिगळागिरुत्तारॆ. कॆलवरु धनिकरागिरुत्तारॆ. मत्तु इन्नु कॆलवरु दरिद्ररागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इह धर्मपराः केचित् केचिन्नैकृतिका नराः।  
@@ -494,6 +574,11 @@ I desire to know all about it.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लि श्रमविदॆ. भयविदॆ. मोहविदॆ. तीव्रवाद हसिवॆयागुत्तदॆ. धनद विषयदल्लि अत्यंत लोभिगळागुत्तारॆ. इदरिंदले पंडितरू मोहितरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इह श्रमो भयं मोहः क्षुधा तीव्रा च जायते।  
@@ -522,6 +607,13 @@ I desire to know all about it.
 <details><summary>Ganguli</summary>
 
 It behoveth thee to describe it to me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लि धर्माधर्म कर्मगळ कुरितु बहुविधद चिंतनॆगळु नडॆयुत्तवॆ. इवॆरडर स्वरूप-परिणामगळन्नु तिळिदिरुववनु पापदिंद लिप्तनागुवुदिल्ल. [^bmr_12_185_185_6]
+
+[^bmr_12_185_185_6]: वार्ता (गीता प्रॆस्/भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -554,6 +646,11 @@ It behoveth thee to describe it to me.'
 <details><summary>Ganguli</summary>
 
 "Bhrigu said, 'Towards the north, on the other side of Himavat, which is sacred and possessed of every merit, there is a region that is sacred, blessed, and highly desirable. That is called the other world. The men that inhabit that region are righteous in act, pious, of pure hearts, freed from cupidity and errors of judgment, and not subject to afflictions of any kind. That region is, indeed, equal to heaven, possessed as it is of such excellent attributes. Death comes there at the proper season. Diseases never touch the inhabitants. Nobody cherishes any desire for the wives of other people. Every one is devoted to his own wife. These people do not afflict or kill one another, or covet one another's things. There no sin occurs, no doubt arises. There the fruits of all (religious) acts are visible. There some enjoy seats and drinks and viands of the best kind, and live within palaces and mansions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कपट, वंचनॆ, चौर्य, परनिंदॆ, असूयॆ, मत्तॊब्बरिगॆ हानियन्नुंटुमाडुवुदु, प्राणिहिंसॆ, चाडिहेळुवुदु, सुळ्ळु हेळुवुदु – ई दुर्गुणगळन्नु सेविसुववनु माडिद तपस्सॆल्लवू हाळागुत्तदॆ. ई दुर्गुणगळन्नु आचरिसदे इरुव विद्वांसन तपस्सु वृद्धियागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -599,6 +696,13 @@ It behoveth thee to describe it to me.'
 There some, adorned with ornaments of gold, surround themselves with every article of enjoyment. There are, again, some that eat very abstemiously, for only keeping body and soul together. There some, with great toil, seek to hold the life-breaths. Here (in this region that is inhabited by us), some men are devoted to righteousness and some to deceit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई लोकवु कर्मभूमियु. इल्लि शुभाशुभ कर्मगळन्नु माडि शुभकर्मगळिंद शुभवन्नू अशुभकर्मगळिंद अशुभवन्नू पडॆयुत्तारॆ. [^bmr_12_185_185_7]
+
+[^bmr_12_185_185_7]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: इह चिंता बहुविधा धर्माधर्मस्य कर्मणः।   (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इह चिन्ता बहुविधा धर्माधर्मस्य कर्मणः।  
@@ -630,6 +734,11 @@ There some, adorned with ornaments of gold, surround themselves with every artic
 Some are happy and some miserable; some are poor and some rich. Here toil, and fear and delusion, and painful hunger make their appearance. Here cupidity for wealth is also seen, a passion that stupefies even those that are learned amongst men. Here diverse opinions prevail, broached by those that do deeds which are righteous or sinful. That man possessed of wisdom who knows all those opinions which may be divided into two kinds, is never stained by sin. Deceit With fraud, theft, slander, malice, oppression, injury, treachery, and untruth, and vices that detract from the merit of his penances who practises them. He, on the other hand, possessed of learning, who avoids them, finds the merit of his penances increased. Here there is much reflection about acts that are righteous and those that are unrighteous. This region that we inhabit is the field of action. Having done good and evil here, one obtains good for his good acts and evil for acts that are evil. Here the very Creator in days of yore, and all the gods with the Rishis, having performed proper penances, become cleansed and attain to Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ इल्लिये प्रजापति, देवतॆगळु मत्तु ऋषिगणगळु यज्ञवन्नू अभीष्ट तपस्सन्नू माडि पवित्रात्मरागि ब्रह्मलोकवन्नु सेरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इह प्रजापतिः पूर्वं देवाः सर्षिगणास्तथा।  
@@ -654,6 +763,11 @@ Some are happy and some miserable; some are poor and some rich. Here toil, and f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पृथ्विय उत्तरभागवु ऎल्लक्किंतलू पुण्यतम मत्तु शुभवादुदु. इल्लि पुण्यवन्नु माडिदवरु अल्लिगॆ होगुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -683,6 +797,11 @@ Some are happy and some miserable; some are poor and some rich. Here toil, and f
 <details><summary>Ganguli</summary>
 
 The northern portion of the earth is highly auspicious and sacred.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पापकर्मिगळु पशु-पक्षिगळ योनिगळल्लि हुट्टुत्तारॆ. इन्नु कॆलवरु आयुष्य कळॆदनंतर भूमियल्लि बिद्दु नाशहॊंदुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -716,6 +835,11 @@ The northern portion of the earth is highly auspicious and sacred.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोभ-मोहवशरागि अन्योन्यरन्नु तिन्नलु आसक्तरागिरुववरु इल्लिये हुट्टि इल्लिये सायुत्तिरुत्तारॆ. अवरॆंदिगू उत्कृष्टवाद उत्तरदिक्किन लोकक्कॆ होगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यभक्षणासक्ता लोभमोहसमन्विताः ।  
@@ -746,6 +870,11 @@ The northern portion of the earth is highly auspicious and sacred.
 Those belonging to this region (that we inhabit) that are doers of righteous deeds or that show regard for yoga, become born in that region. Others (that are of a different disposition) take their births in the intermediate species. Some again, when their allotted periods run out, become lost on earth. Employed in feeding upon one another and stained by cupidity and delusion, these mea return to this very region without being able to go (after death) to that northern region. Those men of wisdom who with vows and observant of Brahmacharyya listen with veneration to the instructions of preceptors, succeed in knowing the ends reserved for all classes of men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुवन्नु सेविसुव नियत ब्रह्मचारी मनीषिणरु सर्वलोकगळ मार्गगळन्नू तिळिदुकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये गुरून् पर्युपासन्ते नियता ब्रह्मचारिणः।  
@@ -770,6 +899,11 @@ Those belonging to this region (that we inhabit) that are doers of righteous dee
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नानु ब्रह्मनिंदले निर्मितवाद धर्मवन्नु संक्षेपवागि हेळिद्देनॆ. ई लोकदल्लि धर्म-अधर्मगळन्नु तिळिदिरुववने बुद्धिवंतनु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -822,6 +956,11 @@ I have now told thee in brief the course of duties ordained by Brahman. He, inde
 "Bhishma continued, 'Thus, O king, did Bhrigu speak unto Bharadwaja of great energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजन्! भृगुवु हीगॆ हेळलु प्रतापवान् परमधर्मात्मा भरद्वाजनु विस्मितनागि भृगुवन्नु प्रतिपूजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तो भृगुणा राजन् भरद्वाजः प्रतापवान्।  
@@ -852,6 +991,11 @@ _भीष्मजी कहते हैं—_ राजन्! भृगु�
 Of soul highly virtuous, the latter became filled with wonder and worshipped the great sage with veneration. Thus, O monarch, the origin of the universe has been narrated to thee in detail. What, O thou of great wisdom, dost thou wish to hear after this?"'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इदो जगत्तिन सृष्टिय कुरितु संपूर्णवागि हेळियायितु. महाप्राज्ञ! इन्नू एनन्नु केळबयसुत्तीयॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष ते प्रसवो राजन् जगतः सम्प्रकीर्तितः।  
@@ -861,6 +1005,11 @@ Of soul highly virtuous, the latter became filled with wonder and worshipped the
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 परम बुद्धिमान् नरेश! इस प्रकार मैंने तुमसे जगत्‌की उत्पत्तिके सम्बन्धमें ये सारी बातें बतायी हैं। अब और क्या सुनना चाहते हो?॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि भृगुभरद्वाजसंवाद ऎन्नुव नूराऎंभत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

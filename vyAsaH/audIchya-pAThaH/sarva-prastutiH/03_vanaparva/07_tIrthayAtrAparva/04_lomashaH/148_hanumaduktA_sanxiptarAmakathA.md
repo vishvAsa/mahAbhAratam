@@ -34,6 +34,11 @@ title_full = "148 हनुमान्\u200cजीका भीमसेनक�
 Hanuman said, 'And after his wife was carried away, that descendant of Raghu, while searching with his brother for his queen, met, on the summit of that mountain, with Sugriva, chief of the monkeys.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पत्नियन्नु कळॆदुकॊंड राघवनु अवळन्नु हुडुकुत्ता पर्वतशिखरदल्लिद्द वानरर्षभ सुग्रीवनन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हृतदारः सह भ्रात्रा पत्नीं मार्गन् स राघवः।  
@@ -62,6 +67,11 @@ _हनुमान्‌जी कहते हैं—_ भीमसेन! �
 <details><summary>Ganguli</summary>
 
 Then a friendship was contracted between him and the high-souled Raghava. And the latter, having slain Vali installed Sugriva in the kingdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि महात्म राघवनिगॆ अवनॊंदिगॆ सख्यवायितु. अवनु वालियन्नु कॊंदु राज्यवन्नु सुग्रीवनिगित्तनु. अनंतर अवनु सीतॆयन्नु हुडुकलु कपिगळन्नु कळुहिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +124,11 @@ And having obtained the kingdom, Sugriva sent forth monkeys by hundreds and by t
 And, O best of men, I too with innumerable monkeys set out towards the south in quest of Sita, O mighty-armed one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कोटिगट्टलॆ वानररॊंदिगॆ कळुहिसल्पट्ट नावू कूड ऒंदु दिक्किनल्लि हॊरटिद्दॆवु. अल्लि ऒंदु हद्दु नमगॆ सीतॆय कुरितु विषयवन्नु तिळिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वानरकोटीभिः सहितोऽहं नरर्षभ।  
@@ -164,6 +179,11 @@ Then a mighty vulture Sampati by name, communicated the tidings that Sita was in
 Thereupon with the object of securing success unto Rama, I all of a sudden bounded over the main, extending for a hundred yojanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अक्लिष्टकर्मि रामन सिद्दिगोस्करवागि नानु नूरु योजन विस्तीर्णद महासागरवन्नु ऒंदे सारि हारि दाटिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं कार्यसिद्ध्यर्थं रामस्याक्लिष्टकर्मणः ।  
@@ -197,6 +217,13 @@ Thereupon with the object of securing success unto Rama, I all of a sudden bound
 <details><summary>Ganguli</summary>
 
 And, O chief of the Bharatas, having by my own prowess crossed the ocean, that abode of sharks and crocodiles, I saw in Ravana's residence, the daughter of king Janaka, Sita, like unto the daughter of a celestial. And having interviewed that lady, Vaidehi, Rama's beloved, and burnt the whole of Lanka with its towers and ramparts and gates, and proclaimed my name there, I returned. Hearing everything from me the lotus-eyed Rama at once ascertained his course of action, and having for the passage of his army constructed a bridge across the deep, crossed it followed by myriads of monkeys.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि रावणन राज्यदल्लि आ देवियन्नु नोडिदॆनु मत्तु नन्न हॆसरन्नु अल्लि पुनः प्रकटिसि हिंदिरुगिदॆनु[^bmr_03_147_147_2].
+
+[^bmr_03_147_147_2]: रावणस्य निवेशन ऎन्नुवुदन्नु रावणन अरमनॆ ऎंदु अर्थैसिकॊळ्ळदे अवन राज्य ऎंदु अर्थैसिकॊळ्ळबेकु. एकॆंदरॆ, सीतॆयु रावणन अरमनॆयन्नु प्रवेशिसिये इरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -237,6 +264,11 @@ And, O chief of the Bharatas, having by my own prowess crossed the ocean, that a
 <details><summary>Ganguli</summary>
 
 Then by prowess Rama slew those Rakshasas in battle, and also Ravana, the oppressor of the worlds together with his Rakshasa followers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर वीर रामनु आ ऎल्ल राक्षसरन्नु संहरिसि, वेदश्रुतिगळंतॆ कळॆदुहोगिद्द तन्न भार्यॆयन्नु पुनः स्वीकरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -291,6 +323,11 @@ Then by prowess Rama slew those Rakshasas in battle, and also Ravana, the oppres
 <details><summary>Ganguli</summary>
 
 And having slain the king of the Rakshasas, with his brother, and sons and kindred, he installed in the kingdom in Lanka the Rakshasa chief, Vibhishana, pious, and reverent, and kind to devoted dependants. Then Rama recovered his wife even like the lost Vaidic revelation. Then Raghu's son, Rama, with his devoted wife, returned to his own city, Ayodhya, inaccessible to enemies; and that lord of men began to dwell there. Then that foremost of kings, Rama was established in the kingdom. Thereafter, I asked a boon of the lotus-eyed Rama, saying, 'O slayer of foes, Rama, may I live as long as the history of thy deeds remaineth extant on earth!" Thereupon he said, 'So be it. O represser of foes, O Bhima, through the grace of Sita also, here all excellent objects of entertainment are supplied to me, whoever abide at this place. Rama reigned for the thousand and ten hundred years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वीर रामनु हिंदिरुगिद नंतर नानु अवनल्लि केळिकॊंडिद्दॆनु: “वीर! शत्रुहर! ऎल्लियवरॆगॆ रामकथॆयु लोकगळल्लिरुवुदो अल्लिय वरॆगॆ नावु जीविसिरलि!” ऎंदु. अदक्कॆ अवनु हागॆये आगलि ऎंदिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -351,6 +388,11 @@ And having slain the king of the Rakshasas, with his brother, and sons and kindr
 Then he ascended to his own abode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हन्नॊंदु साविर वर्षगळु राज्यभारवन्नु माडि रामनु देवलोकवन्नु सेरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशवर्षसहस्राणि दशवर्षशतानि च ।  
@@ -387,6 +429,11 @@ Then he ascended to his own abode.
 Ever since, here Apsaras and Gandharvas delight me, singing for aye the deeds of that hero, O sinless one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! मगू! ईग इल्लि अप्सरॆयरू गंधर्वरू आ वीरन चरित्रॆयन्नु हाडुत्ता नन्नन्नु रंजिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदिहाप्सरसस्तात गन्धर्वाश्च सदानघ ।  
@@ -415,6 +462,13 @@ Ever since, here Apsaras and Gandharvas delight me, singing for aye the deeds of
 O son of the Kurus, this path is impassable to mortals. For this, O Bharata, as also with the view that none might defeat or curse thee, have I obstructed thy passage to this path trod by the immortals. This is one of the paths to heaven, for the celestials; mortals cannot pass this way. But the lake in search of which thou hast come, lieth even in that direction."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! ई मार्गवादरो मनुष्यरु होगुवंथहुदल्ल. अदक्कागिये नानु ई मार्गदल्लि होगुवुदन्नु तडॆहिडिदिद्देनॆ. भारत! देवसेवितवाद ई मार्गदल्लि यारू निन्नन्नु घातिगॊळिसबारदु अथवा शपिसबारदु.
+
+इदु देवतॆगळु बळसुव दिव्य मार्ग. अल्लि मनुष्यरु होगुवुदिल्ल. आदरॆ नीनु याव सरोवरक्कागि बंदिरुवॆयो अदु हत्तिरदल्लिये इदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं च मार्गो मर्त्यानामगम्यः कुरुनन्दन।  
@@ -427,6 +481,11 @@ O son of the Kurus, this path is impassable to mortals. For this, O Bharata, as 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कुरुनन्दन! यह मार्ग मनुष्योंके लिये अगम्य है। अतः इस देवसेवित पथको मैंने इसीलिये तुम्हारे लिये रोक दिया था कि इस मार्गसे जानेपर कोई तुम्हारा तिरस्कार न कर दे या शाप न दे दे; क्योंकि यह दिव्य देवमार्ग है। इसपर मनुष्य नहीं जाते हैं। भारत! तुम जहाँ जानेके लिये आये हो वह सरोवर तो यहीं है॥२१-२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि हनुमद्भीमसंवादवॆंब नूरानल्वत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

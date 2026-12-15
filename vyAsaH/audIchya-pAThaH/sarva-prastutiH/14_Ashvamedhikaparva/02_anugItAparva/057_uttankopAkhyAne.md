@@ -14,6 +14,11 @@ title_full = "057 उत्तंकका सौदाससे उनकी �
 
 उत्तंकका सौदाससे उनकी रानीके कुण्डल माँगना और सौदासके कहनेसे रानी मदयन्तीके पास जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गुरुदक्षिणॆयन्नु कॊट्टु हिंदिरुगि बरुत्तेनॆंदु सौदासनिगॆ हेळि उत्तंकनु सौदासन पत्नि मदयंतिय बळि होदुदु (1-18). मदयंतियु कुंडलगळ महात्मॆयन्नु वर्णिसि, सौदासनिंद एनादरू कुरुहन्नु ता ऎंदु उत्तंकनिगॆ हेळिदुदु (19-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "057 उत्तंकका सौदाससे उनकी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महाभयंकरनागि काणुत्तिद्द, दीर्घवाद गड्ड-मीसॆगळन्नु बॆळॆसिद्द, मनुष्यर रक्तदिंद तोय्दुयोगिद्द आ राजनन्नु कंडु विप्र उत्तंकनु व्यथॆपडलिल्ल.  यमनंतॆ भयंकरनागिद्द राजनु महातेजस्वि उत्तंकन ऎदिरुबंदु हीगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +89,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“कल्याण! द्विजसत्तम! दिनद आरनॆय भागदल्लि सौभाग्यवशदिंदले नीनु नन्न बळि बंदिद्दीयॆ! नानु आहारवन्नु हुडुकुत्तिरुवागले नीनु ननगॆ दॊरकिरुवॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्‌या त्वमसि कल्याण षष्ठे काले ममान्तिकम्।  
@@ -103,6 +118,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तंकनु हेळिदनु: “राजन्! गुरुदक्षिणॆगागि तिरुगाडुत्ता नानु इल्लिगॆ बंदिरुवॆनॆंदु तिळि! गुरुदक्षिणॆयन्नु संग्रहिसलु तॊडगिरुववरन्नु हिंसिसबारदु ऎंदु तिळिदवरु हेळुत्तारॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +149,11 @@ _उत्तंक बोले—_ राजन्! आपको मालू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “द्विजसत्तम! दिनद आरनॆय प्रहरदल्लि ननगॆ आहारवु विहितवागिदॆ. इंदु नन्न हसिवॆयन्नु तडॆदुकॊळ्ळलु साध्यवागुत्तिल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्ठे काले ममाहारो विहितो द्विजसत्तम।  
@@ -153,6 +178,11 @@ _राजाने कहा—_ द्विजश्रेष्ठ! दि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तंकनु हेळिदनु: “महाराज! हागिद्दरॆ नाविब्बरू ऒंदु ऒप्पंदवन्नु माडिकॊळ्ळोण! गुरुदक्षिणॆयन्नु कॊट्टु पुनः निन्न वशदल्लि बरुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +211,11 @@ _उत्तंकने कहा—_ महाराज! ऐसा ही स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! नरेश्वर! गुरुदक्षिणॆयागि एनन्नु तरुवॆनॆंदु हेळिकॊंडिद्दॆनो अदु निन्न अधीनदल्लिये इदॆ. राजेंद्र! अदन्नु ननगॆ भिक्षॆयागि नीडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संश्रुतश्च मया योऽर्थो गुरवे राजसत्तम।  
@@ -202,6 +237,11 @@ _उत्तंकने कहा—_ महाराज! ऐसा ही स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु विप्रमुख्यरिगॆ ऎल्ल रत्नगळन्नू दानमाडिरुवॆ! नरव्याघ्र! नीनॊब्ब दानियॆंदु भूमियल्लि ख्यातनागिरुवॆ. नृपसत्तम! नानू कूड दानक्कॆ पात्रनॆंदु तिळिदुको!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददासि विप्रमुख्येभ्यस्त्वं हि रत्नानि नित्यदा।  
@@ -222,6 +262,11 @@ _उत्तंकने कहा—_ महाराज! ऐसा ही स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! राजेंद्र! निन्नल्लिरुव गुरुदक्षिणॆयन्नु कॊट्टु ऒप्पंददंतॆ पुनः निन्न वशदल्लि बरुत्तेनॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -249,6 +294,11 @@ _उत्तंकने कहा—_ महाराज! ऐसा ही स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नानु निनगॆ सत्यवन्ने हेळुत्तिद्देनॆ. इदरल्लि स्वल्पवू सुळ्ळिल्ल. विनोदक्कागियू नानु ई हिंदॆ सुळ्ळन्नु हेळिल्ल. ईग हेगॆ अन्यथा नडॆदुकॊळ्ळुत्तेनॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं ते प्रतिजानामि नात्र मिथ्या कथंचन।  
@@ -273,6 +323,11 @@ _उत्तंकने कहा—_ महाराज! ऐसा ही स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सौदासनु हेळिदनु: “गुरुदक्षिणॆगागि बेकागिद्दुदु नन्न स्वत्ते आगिद्दरॆ अदु निनगॆ दॊरकिदंतॆये ऎंदु तिळि. आदरॆ ईग नानु दाननीडलु अर्हनागिद्देनॆये ऎन्नुवुदन्नु मॊदलु हेळु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +354,11 @@ _सौदासने कहा—_ ब्रह्मन्! यदि आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तंकनु हेळिदनु: “पुरुषर्षभ! नीनु सदैव दानियॆंदु ऎनिसिकॊळ्ळलु योग्यनागिद्दीयॆ ऎंदु ननगन्निसुत्तदॆ. अदक्कागिये नानु आ मणिकुंडलगळन्नु याचिसलु निन्न बळि बंदिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिग्राह्यो मतो मे त्वं सदैव पुरुषर्षभ।  
@@ -324,6 +384,11 @@ _उत्तंकने कहा—_ पुरुषप्रवर! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सौदासनु हेळिदनु: “विप्रर्षे! सुव्रत! आ मणिकुंडलगळु नन्न पत्नियल्लिये सुंदरवागि काणुत्तिवॆ. नीनु वरवागि बेरॆ एनन्नादरू केळु. कॊडुत्तेनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पत्न्यास्ते मम विप्रर्षे उचिते मणिकुण्डले।  
@@ -348,6 +413,11 @@ _सौदासने कहा—_ ब्रह्मर्षे! वे म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तंकनु हेळिदनु: “पार्थिव! नॆपगळन्नु साकुमाडु! नन्न मेलॆ निनगॆ नंबिकॆयिद्दरॆ नानु केळुव कुंडलगळन्नु ननगित्तु सत्यवादियागु!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -393,6 +463,11 @@ That monarch of great energy, inspiring terror in every breast and looking like 
 "Utanka said, 'If we be regarded as any authority, do thou cease then to urge this pretext. Do thou give those jewelled ear-rings to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु केळि राजनु पुनः उत्तंकनिगॆ हेळिदनु: “सत्तम! होगु! नन्न वचनदंतॆ होगि देविगॆ कॊडु ऎंदु हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तस्त्वब्रवीद् राजा तमुत्तङ्कं पुनर्वचः।  
@@ -412,6 +487,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजश्रेष्ठ! नीनु हागॆ हेळिदरॆ नन्न मातिनंतॆ आ शुचिस्मितॆयु निनगॆ कुंडलगळन्नु कॊडुवळु. अदरल्लि संशयविल्ल!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -443,6 +523,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Be thou truthful in speech, O king.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तंकनु हेळिदनु: “नरेश्वर! निन्न पत्नियन्नु नानु ऎल्लि नोडलु साध्य? स्वयं नीने निन्न पत्निय बळि एकॆ होगुवुदिल्ल?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्व पत्नी भवतः शक्या मया द्रष्टुं नरेश्वर।  
@@ -467,6 +552,11 @@ _उत्तंक बोले—_ नरेश्वर! मैं कहा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सौदासनु हेळिदनु: “नीनु इंदु अवळन्नु वनदल्लि ऒंदु चिलुमॆय बळि नोडबल्लॆ. दिनद आरनॆय घळिगॆयादुदरिंद ईग नानु अवळन्नु नोडलु शक्यविल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -504,6 +594,11 @@ _सौदासने कहा—_ ब्रह्मन्! उन्हे�
 "Vaisampayana continued, 'Thus addressed, Utanka, O chief of Bharata's race, then left that spot. Beholding Madayanti, he informed her of his object.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! उत्तंकनादरो हागॆये आगलॆंदु हेळि होदनु. मदयंतियन्नु नोडि अवळिगॆ तन्न आगमनद कारणवन्नु तिळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तङ्कस्तु तथोक्तः स जगाम भरतर्षभ।  
@@ -529,6 +624,11 @@ _वैशम्पायनजी कहते हैं—_ भरतभूष
 Hearing the command of Saudasa, that lady of large eyes replied unto the highly intelligent Utanka, O Janamejaya, in these words: 'It is even so, O regenerate one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! सौदासन वचनवन्नु केळि आ पृथुलोचनॆयु महाबुद्धि उत्तंकनिगॆ उत्तरिसिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौदासवचनं श्रुत्वा ततः सा पृथुलोचना।  
@@ -552,6 +652,11 @@ Hearing the command of Saudasa, that lady of large eyes replied unto the highly 
 <details><summary>Ganguli</summary>
 
 Thou shouldst, however, O sinless one, assure me that thou dost not say what is untrue. It behoves thee to bring me some sign from my husband.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“महाब्रह्मन्! नीनु हेळिदंतॆये आगलि! अनघ! नीनु सुळ्ळन्नाडुत्तिल्ल. आदरू अवनिंद एनादरू ऒंदु गुरुतन्नु तरबेकु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -587,6 +692,11 @@ Thou shouldst, however, O sinless one, assure me that thou dost not say what is 
 These celestial ear-rings of mine, made of costly gems, are such that the deities and Yakshas and great Rishis always watch for opportunities for bearing them away.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई नन्न दिव्य मणिकुंडलगळन्नु अपहरिसलु बयसि देवतॆगळु, यक्षरु, मत्तु महा उरगरु प्रयत्निसुत्तले इरुत्तारॆ. नित्यवू नन्नल्लि दोषवन्नु कंडुहिडियुवुदरल्लि निरतरागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमे हि दिव्ये मणिकुण्डले मे  
@@ -614,6 +724,11 @@ These celestial ear-rings of mine, made of costly gems, are such that the deitie
 <details><summary>Ganguli</summary>
 
 If placed at any time on the Earth, this costly article would then be stolen by the Nagas. If worn by one who is impure in consequence of eating, it would then be taken away by the Yakshas. If the wearer falls asleep (without taking care of these precious ear-rings) the deities would then take them away. O best of Brahmanas, these ear-rings are capable of being taken away, when such opportunities present themselves, by deities and Rakshasas and Nagas, if worn by a heedless person. O best of regenerate ones, these ear-rings, day and night, always produce gold. At night, they shine brightly, attracting the rays of stars and constellations. O holy one, if worn by any one, he would be freed from hunger and thirst and fear of every kind. The wearer of these ear-rings is freed also from the fear of poison and fire and every kind of danger. If worn by one of short stature, these become short. If worn by one of tall stature, these grow in size.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रत्नवन्नु भूमिय मेलॆ इट्टुबिट्टरॆ पन्नगगळु इवन्नु अपहरिसिबिडुत्तवॆ. अशुचियागि इवुगळन्नु धरिसिदरॆ अथवा इवन्नु धरिसि निद्रॆमाडिदरॆ देवतॆगळू यक्षरू बलात्कारवागि इवन्नु ऎत्तिकॊंडु होगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -644,6 +759,11 @@ If placed at any time on the Earth, this costly article would then be stolen by 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजर्षभ! ई दोषगळादरॆ इवुगळन्नु सदा देव-राक्षस-नागरु अपहरिसिकॊंडु होगुत्तारॆ. आदुदरिंद इदन्नु जागरूकतॆयिंद धरिसिकॊंडिरबेकागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 छिद्रेष्वेतेष्विमे नित्यं ह्रियेते द्विजसत्तम।  
@@ -668,6 +788,11 @@ If placed at any time on the Earth, this costly article would then be stolen by 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! इवु हगलु-रात्रि चिन्नवन्नु सुरिसुत्तवॆ. रात्रि इवु नक्षत्र-तारॆगळ प्रभॆयन्नू मुसुकुगॊळिसुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -694,6 +819,11 @@ If placed at any time on the Earth, this costly article would then be stolen by 
 Even of such virtues are these ear-rings of mine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवन्! इवुगळन्नु धरिसिदवरिगॆ हसिवु-बायारिकॆगळु ऎल्लिंद? इदन्नु धरिसिदवरिगॆ विष-अग्नि-क्रूर मृगगळिंद भयवे इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते ह्यामुच्य भगवन् क्षुत्पिपासाभयं कुतः।  
@@ -713,6 +843,11 @@ Even of such virtues are these ear-rings of mine.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सण्ण देहदवरु इदन्नु धरिसिदरॆ इदु सण्णदागुत्तदॆ. देहद गात्रक्कॆ अनुगुणवागि ई कुंडलगळु हिग्गुत्तवॆ अथवा कुग्गुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -739,6 +874,11 @@ Even of such virtues are these ear-rings of mine.
 They are praised and honoured everywhere. Indeed, they are known over the three worlds. Do thou, therefore, bring me some sign (from my husband).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूरु लोकगळल्लियू विख्यातवागिरुव मत्तु नन्निंद परम पूजॆगॊंडिरुव ई कुंडलगळु ई रीति इवॆ. ईग नीनु सौदासनिंद एनादरू गुरुतन्नु तॆगॆदुकॊंडु बा!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवंविधे ममैते वै कुण्डले परमार्चिते।  
@@ -748,6 +888,11 @@ They are praised and honoured everywhere. Indeed, they are known over the three 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘ऐसे गुणोंसे युक्त होनेके कारण मेरे ये दोनों कुण्डल तीनों लोकोंमें परम प्रशंसित एवं प्रसिद्ध हैं। अतः आप महाराजकी आज्ञासे इन्हें लेने आये हैं, इसका कोई पहचान या प्रमाण लाइये’॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि उत्तंकोपाख्यान ऎन्नुव ऐवत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "360 पत्नीके धर्मयुक्त वचनो
 
 पत्नीके धर्मयुक्त वचनोंसे नागराजके अभिमान एवं रोषका नाश और उनका ब्राह्मणको दर्शन देनेके लिये उद्यत होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पत्निय धर्मयुक्त मातुगळन्नु केळि अभिमान-रोषगळन्नु तॊरॆद नागराजनु ब्राह्मणन दर्शनमाडलु हॊरटिदुदु (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "360 पत्नीके धर्मयुक्त वचनो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नागनु हेळिदनु: “शुचिस्मिते! ब्राह्मणरूपदल्लिद्द यारन्नु नीनु नोडिदॆ? आ विप्रनु केवल मनुष्यने अथवा देवतॆये?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -48,6 +58,11 @@ _नागने पूछा—_ पवित्र मुसकानवाल
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यशस्विनी! मनुष्यरल्लि यारु ताने नन्नन्नु नोडलु शक्तनागिद्दानॆ? संदर्शनवन्नु अपेक्षिसिद्दरू यारु ताने तन्नल्लिगे बंदु दर्शनवन्नीयबेकॆंदु आज्ञापूर्वकवागि हेळबल्लनु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -78,6 +93,13 @@ _नागने पूछा—_ पवित्र मुसकानवाल
 [^g12_12_360_1_n1]: The meaning of annyayinah is that we should be followed by others, i.e., we deserve to walk at the head of others.
 
 "The spouse of the Naga chief said, 'Judging by his simplicity and candour I know that that Brahmana is not any deity who subsists on air.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भामिनि! सुरसॆय वंशजराद मत्तु अत्यंतवेगशालिगळाद महावीर्य नागगळु नावु सुरासुरगणगळिगू मत्तु देवर्षिगळिगू अधिकरल्लवे? नावु वंदनीयरु मत्तु वरगळन्नू नीडुववरु. विशेषवागि नम्मन्नु अनुसरिसुव मनुष्यरिगॆ नावु धनाध्यक्षरॆंदु विश्रुतरागिद्देवॆ.” [^bmr_12_348_348_1]
+
+[^bmr_12_348_348_1]: नावेक्ष्या इति मे मतिः।   (भारतदर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -115,6 +137,11 @@ _नागने पूछा—_ पवित्र मुसकानवाल
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नागभार्यॆयु हेळिदळु: “अतिरोषण! अनिलाशन! अवनल्लिरुव सरळतॆयिंद अवनु देवनल्लवॆंदु तिळिदिद्देनॆ. अवनु निन्न अत्यंत भक्तनु ऎंब ऒंदु विषयवन्नु तिळिदुकॊंडिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्जवेन विजानामि नासौ देवोऽनिलाशन।  
@@ -140,6 +167,11 @@ _नागपत्नी बोली—_ अत्यन्त क्रोध
 O thou of great wrath, I also know this, viz., that he reveres thee with all his heart. His heart is set upon the accomplishment of some object that depends upon thy aid.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मळॆयन्नु प्रीतिसुव पक्षियु मळॆगागिये कायुवंतॆ यावुदो कार्यसिद्धिगागि अवनु निन्न दर्शनवन्ने प्रतीक्षिसुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि कार्यान्तराकाङ्क्षी जलेप्सुः स्तोकको यथा।  
@@ -159,6 +191,13 @@ O thou of great wrath, I also know this, viz., that he reveres thee with all his
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु निन्न दैवत्ववन्नु तॊरॆदु याव विविग्नतॆयू इल्लदे इदन्नु परिपालिसबेकु. उत्तम कुलदल्लि हुट्टिद निन्न समनादवनु बेरॆ यारू अतिथियन्नु उपेक्षिसुवुदिल्ल. [^bmr_12_348_348_2]
+
+[^bmr_12_348_348_2]: हित्वा त्वद्दर्शनं कंचिद्विघ्नं न प्रतिपालयेत्।   तुलोऽप्यभिजने जातो न कश्चित्पर्युपासते।।   (भारतदर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +230,11 @@ O thou of great wrath, I also know this, viz., that he reveres thee with all his
 As the bird called Chataka, which is fond of rain, waits in earnest expectation of a shower (for slaking its thirst), even so is that Brahmana waiting in expectation of a meeting with thee. Let no calamity betake him in consequence of his inability to obtain a sight of thee. No person born like thee in a respectable family can be regarded to remain respectable by neglecting a guest arrived at his house.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहजवागिरुव रोषवन्नु त्यजिसि नीनु अवनन्नु काणबेकु. इंदु अवन आसॆयन्नु भंगगॊळिसि निन्नन्नु नीनु सुट्टुकॊळ्ळबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद्रोषं सहजं त्यक्त्वा त्वमेनं द्रष्टुमर्हसि।  
@@ -210,6 +254,11 @@ As the bird called Chataka, which is fond of rain, waits in earnest expectation 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदो आसॆयन्निट्टुकॊंडु मॊरॆहॊक्कवर कण्णीरन्नॊरॆसि संतैसिददिद्दरॆ अवनु राजने आगिरलि अथवा राजपुत्रने आगिरलि अवनिगॆ भ्रूणहत्यादोषवु तगलुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +285,11 @@ As the bird called Chataka, which is fond of rain, waits in earnest expectation 
 Casting off that wrath which is natural to thee, it behoveth thee to go and see that Brahmana. It behoveth thee not to suffer thyself to be consumed by disappointing that Brahmana. The king or the prince, by refusing to wipe the tears of persons that come to him from hopes of relief, incurs the sin of foeticide. By abstaining from speech one attains to wisdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मौनदिंद ज्ञानप्राप्तियागुत्तदॆ. दानदिंद महा यशस्सु दॊरॆयुत्तदॆ. सत्यवाक्यदिंद वाग्मित्ववु दॊरॆयुत्तदॆ मत्तु अवनु परलोकदल्लियू ख्यातनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मौने ज्ञानफलावाप्तिर्दानेन च यशो महत्।  
@@ -255,6 +309,13 @@ Casting off that wrath which is natural to thee, it behoveth thee to go and see 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भूदानवन्नु माडुवुदरिंद आश्रमसंमितर गतियु दॊरॆयुत्तदॆ. धनवन्नु कळॆदुकॊंडवनिगॆ धनवन्नु ऒदगिसुवुदरिंद महाफलवन्नु हॊंदुत्तानॆ. [^bmr_12_348_348_3]
+
+[^bmr_12_348_348_3]: न्याय्यस्यार्थस्य (भारतदर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -279,6 +340,13 @@ Casting off that wrath which is natural to thee, it behoveth thee to go and see 
 <details><summary>Ganguli</summary>
 
 By practising gifts one acquires great fame.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तनगिष्टवाद पापद सोंकिल्लद अकामकार्यवन्नु माडिदवनु यारे आगिरलि नरकक्कॆ होगुवुदिल्लवॆंदु धर्मविदुगळु तिळिदिद्दारॆ.” [^bmr_12_348_348_4]
+
+[^bmr_12_348_348_4]: अभिप्रेतामसंश्लिष्टां कृत्वा चात्महितं क्रियाम्।   न याति निरयं कश्चिदिति धर्मविदो विदुः।।   (भारतदर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -317,6 +385,11 @@ By adhering to truthfulness of speech, one acquires the gift of eloquence and co
 "The Naga said, 'I had no arrogance due to pride. In consequence, however, of my birth, the measure of my arrogance was considerable. Of wrath, which is born of desire, O blessed lady, I have none.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नागनु हेळिदनु: “साध्वि! नानु अभिमानियॆंदु तिळिदुकॊळ्ळबेड. जातिदोषदिंदागि नन्नल्लि अतियाद कोपविदॆ. संकल्पदिंद हुट्टिद अदू कूड निन्न मातिन अग्नियिंद सुट्टुहोयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिमानैर्न मानो मे जातिदोषेण वै महान्।  
@@ -340,6 +413,11 @@ _नागने कहा—_ साध्वि! मुझमें अहं�
 <details><summary>Ganguli</summary>
 
 It has all been consumed by the fire of thy excellent instructions. I do not behold, O blessed dame, any darkness that is thicker than wrath. In consequence, however, of the Naga having excess of wrath, they have become object of reproach with all persons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+साध्वि! रोषक्किंतलू अधिक तमवन्नु नानु नोडिये इल्ल. अदरल्लियू विशेषवागि भुजंगमरु रोषयुक्तरु ऎंब अपवादवन्नु हॊंदिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -367,6 +445,13 @@ It has all been consumed by the fire of thy excellent instructions. I do not beh
 By succumbing to the influence of wrath, the ten-headed Ravana of great prowess, became the rival of Sakra and was for that reason slain by Rama in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे दोषक्कॆ वशनागि शक्रनॊडनॆ स्पर्धिसुत्तिद्द प्रतापवान् दशग्रीवनु युद्धदल्लि रामनिंद हतनादनु. [^bmr_12_348_348_5]
+
+[^bmr_12_348_348_5]: रोषस्य (भारतदर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रोषस्य हि वशं गत्वा दशग्रीवः प्रतापवान्।  
@@ -390,6 +475,11 @@ By succumbing to the influence of wrath, the ten-headed Ravana of great prowess,
 <details><summary>Ganguli</summary>
 
 Hearing that the Rishi Rama of Bhrigu's race had entered the inner apartments of their palace for bringing away the calf of the Homa cow of their sire, the sons of Karttaviryya, yielding to wrath, took such entry as an insult to their royal house, and as the consequence thereof, they met with destruction at the hands of Rama.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंतःपुरदल्लिरिसिद्द करुवन्नु रामनु अपहरिसिकॊंडु होदनॆंदु केळि रोषसंविंग्नरागि आक्रमणिसिद कार्तवीर्यसुतरु हतरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -417,6 +507,11 @@ Hearing that the Rishi Rama of Bhrigu's race had entered the inner apartments of
 Indeed, Karttaviryya of great strength, resembling the Thousand-eyed Indra himself, in consequence of his having yielded to wrath, was slain in battle by Rama of Jamadagni's race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहस्रनयन इंद्रनिगॆ समनागिद्द जामदग्नि रामन रोषदिंद महाबल महावीर्यनु युद्धदल्लि हतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जामदग्न्येन रामेण सहस्रनयनोपमः ।  
@@ -436,6 +531,11 @@ Indeed, Karttaviryya of great strength, resembling the Thousand-eyed Indra himse
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अंतह रोषवु तपस्सिन शत्रुवु. श्रेयस्सिनिंद भ्रष्टगॊळिसुत्तदॆ. निन्न मातन्नु केळि नानु नन्न रोषवन्नु नियंत्रिसिकॊंडिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -460,6 +560,11 @@ Indeed, Karttaviryya of great strength, resembling the Thousand-eyed Indra himse
 <details><summary>Ganguli</summary>
 
 Verily, O amiable lady at thy words I have restrained my wrath, that foe of penances that destroyer of all that is beneficial for myself. I praise my own self greatly since, O large-eyed one, I am fortunate enough to own thee for my wife,--thee that are possessed of every virtue and that hast inexhaustible merits. I shall now proceed to that spot where the Brahmana is staying. I shall certainly address that Brahmana in proper words and he shall certainly go hence, his wishes being accomplished."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सहभागिणि! विशालाक्षि! सर्वगुणान्वितळाद निन्नन्नु भार्यॆयन्नागि पडॆदिरुव नन्नन्ने नानु विशेषवागि प्रशंसिसिकॊळ्ळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -489,6 +594,11 @@ Verily, O amiable lady at thy words I have restrained my wrath, that foe of pena
 [^g12_12_360_3_n1]: It is a pity that even such verses have not been rendered correctly by the Burdwan translator. K. P. Singha gives the sense correctly, but the translation is not accurate.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इगो! आ द्विजनु ऎल्लि इरुवनो अल्लिगे होगुत्तेनॆ. अवनु सर्वथा कृतार्थनागिये इल्लिंद होगुत्तानॆंदु हेळुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष तत्रैव गच्छामि यत्र तिष्ठत्यसौ द्विजः।  
@@ -498,6 +608,11 @@ Verily, O amiable lady at thy words I have restrained my wrath, that foe of pena
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यह लो, अब मैं वहीं जाता हूँ, जहाँ वे ब्राह्मण देवता विराजमान हैं। वे जो कहेंगे वही करूँगा। वे सर्वथा कृतार्थ होकर यहाँसे जायँगे॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि उंचवृत्युपाख्यान ऎन्नुव मुन्नूरानल्वत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

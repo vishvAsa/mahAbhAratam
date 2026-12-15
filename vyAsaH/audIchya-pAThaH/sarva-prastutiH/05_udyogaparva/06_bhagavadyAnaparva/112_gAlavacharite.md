@@ -14,6 +14,11 @@ title_full = "112 गरुडकी पीठपर बैठकर पूर�
 
 गरुड़की पीठपर बैठकर पूर्व दिशाकी ओर जाते हुए गालवका उनके वेगसे व्याकुल होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ऎल्लिगॆ होगलु बयसुवॆयॆंदु गरुडनु गालवनिगॆ केळलु, अवनु पूर्वदिक्किगॆ कॊंडॊय्यि ऎंदु हेळुवुदु (1-4). गरुडनन्नेरि होगुत्तिरुवाग अवन वेगक्कॆ भयपट्ट गालवनु तानु कॊडबेकागिद्द गुरुदक्षिणॆय कुरितू, तानु योचिसुत्तिद्द आत्महत्यॆय कुरितू हेळलु गरुडनु कुदुरॆगळन्नु पडॆयुव मॊदलु ऋषभ पर्वतद मेलॆ इळिदु विश्रमिसोण ऎंदुदु (5-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "112 गरुडकी पीठपर बैठकर पूर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गालवनु हेळिदनु: “गुरुत्मन्! भुजगेंद्रारे! सुपर्ण! विनतात्मज! तार्क्ष्य! ऎल्लि धर्मन ऎरडु कण्णुगळु मॊदलु तॆरॆदवो आ पूर्वक्कॆ नन्नन्नु करॆदुकॊंडु होगु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -56,6 +66,13 @@ _गालवने कहा—_ गरुत्मन्! भुजगरा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु मॊदलु वर्णिसिद पूर्वदिक्किगॆ होगु. अल्लि दैवतर सान्निध्यविदॆयॆंदु नीनु हेळिद्दीयॆ.
+
+अल्लि सत्य-धर्मगळु नॆलसिवॆयॆंदु नीनु हेळिद्दीयॆ. नानु समस्त देवतॆगळन्नू भेटियागलु बयसुत्तेनॆ. अरुणानुज! आ सुररन्नू नोडलु बयसुत्तेनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -97,6 +114,11 @@ _गालवने कहा—_ गरुत्मन्! भुजगरा�
 "Narada continued, 'Thus addressed, the son of Vinata replied unto that Brahmana saying, 'Mount thou on my back.' And thereupon, the Muni Galava rode on the back of Garuda. And Galava said, 'Thy beauty, O devourer of snakes, as thou proceedest, seemeth to be like that of the sun himself in the morning, that maker of the day endued with a thousand rays.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “विनतासूनुवु “एरु” ऎंदु द्विजनिगॆ हेळिदनु. आग मुनि गालवनु गरुडनन्नेरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमाह विनतासूनुरारोहस्वेति वै द्विजम्।  
@@ -121,6 +143,11 @@ _नारदजी कहते हैं—_ तब विनतानन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गालवनु हेळिदनु: “पन्नगाशन! होगुत्तिरुव निन्न रूपवु पूर्वाह्णद सहस्रांश, विवस्वत भास्करनंतॆ काणुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -152,6 +179,11 @@ _गालवने कहा—_ सर्वभोजी गरुड़! प�
 And, O ranger of the skies, thy speed is so great that the very trees, broken by the storm caused by the flapping of thy wings, seem to pursue thee in the course.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+खग! नीनु ऎष्टु वेगदिंद होगुत्तिद्दीयॆंदरॆ निन्न रॆक्कॆगळ रभसक्कॆ सिक्कि उरुळिद मरगळु निन्नन्ने अनुसरिसि बरुत्तिरुवुदन्नु नोडुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पक्षवातप्रणुन्नानां वृक्षाणामनुगामिनाम् ।  
@@ -177,6 +209,11 @@ And, O ranger of the skies, thy speed is so great that the very trees, broken by
 Thou seemest, O tenant of the welkin, to drag by the storm caused by the wings, the very Earth with all the waters of her oceans, and with all her mountains, woods and forests.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+खेचर! निन्न रॆक्कॆगळ वेगदॊंदिगॆ ई सागर, वन, शैल, काननगळॊंदिगॆ इडी भूमियन्ने ऎळॆदुकॊंडु होगुत्तिरुवॆयो ऎंदु अन्निसुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ससागरवनामुर्वीं सशैलवनकाननाम् ।  
@@ -200,6 +237,11 @@ Thou seemest, O tenant of the welkin, to drag by the storm caused by the wings, 
 <details><summary>Ganguli</summary>
 
 Indeed, the tempest caused by the motion of thy wings seems to continually raise into mid air the waters of the sea, with all their fishes and snakes and crocodiles.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न रॆक्कॆगळ हॊडॆतदिंद उंटाद भिरुगाळियु मीनु, नाग मत्तु मॊसळॆगळॊंदिगॆ सागरवु मेलुब्बुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -232,6 +274,11 @@ Indeed, the tempest caused by the motion of thy wings seems to continually raise
 I see fishes possessed of similar faces, and Timis and Timingilas and snakes endued with human faces, all crushed by the tempest raised by thy wings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदे रीतिय रूपवुळ्ळ, मत्स्यगळू, तिमिंगिलगळू, सर्पगळू, मनुष्यर रूपवुळ्ळवुगळू निन्न रभसक्कॆ सिलुकि नाशवागुत्तिरुवुदन्नु नोडुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुल्यरूपाननान् मत्स्यांस्तथा तिमितिमिंगिलान् ।  
@@ -251,6 +298,11 @@ I see fishes possessed of similar faces, and Timis and Timingilas and snakes end
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+केळिबरुत्तिरुव सागरद भोर्गरॆतवु नन्नन्नु किवुडुमाडुत्तिदॆ. केळलिक्कागुत्तिल्ल. नोडलिक्कागुत्तिल्ल. कारणवु ननगॆ तिळियुत्तिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +334,11 @@ I see fishes possessed of similar faces, and Timis and Timingilas and snakes end
 My ears are deafened by the roar of the deep. So stunned am I that I can neither hear nor see anything. Indeed, I have forgotten my own purpose.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्महत्यॆयन्नु स्मरिसिकॊंडु नीनु निधानवागि होगुवुदु ऒळ्ळॆयदु. अय्या खग! सूर्य, दिक्कु, आकाशवु काणुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शनैः स तु भवान् यातु ब्रह्मवध्यामनुस्मरन्।  
@@ -301,6 +358,11 @@ My ears are deafened by the roar of the deep. So stunned am I that I can neither
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कत्तलॆये काणुत्तिदॆ. निन्न शरीरवू काणुत्तिल्ल. अंडज! मणिगळंतॆ तोरुव निन्न ऎरडु कण्णुगळु मात्र काणुत्तिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -332,6 +394,11 @@ My ears are deafened by the roar of the deep. So stunned am I that I can neither
 Slacken thy speed, O ranger of the sky, remembering the risk to a Brahmana's life. O sire, neither the sun, nor the cardinal points, nor the welkin itself, is any longer perceptible to me. I see only a thick gloom around me. The body is no longer visible to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न अथवा निन्न शरीरगळन्नु नानु काणुत्तिल्ल. पदे पदे निन्न सलिलदिंद ऎद्दु बरुव बॆंकिय किडिगळन्नु काणुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरीरं तु न पश्यामि तव चैवात्मनश्च ह।  
@@ -355,6 +422,11 @@ Slacken thy speed, O ranger of the sky, remembering the risk to a Brahmana's lif
 <details><summary>Ganguli</summary>
 
 I see only thy two eyes, O oviparous being, resembling two radiant gems. I cannot see either thy body or my own. At every step, I behold sparks of fire emitted from thy frame. Stop without delay these sparks of fire and extinguish the dazzling radiance of thy eyes. O son of Vinata, slacken this exceeding speed of thy course.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विनतात्मज! तक्षणवे निन्न ई कण्णुगळ बॆळकन्नु कडिमॆमाडु. निन्न होगुव ई वेगवन्नु कडिमॆमाडु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -381,6 +453,11 @@ I see only thy two eyes, O oviparous being, resembling two radiant gems. I canno
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पन्नगाशन! निन्नॊडनॆ होगुवुदर प्रयोजनवादरू एनु? निन्न ई महावेगवन्नु कडिमॆमाडु. निन्न वेगवन्नु सहिसलारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -412,6 +489,11 @@ I see only thy two eyes, O oviparous being, resembling two radiant gems. I canno
 O devourer of snakes, I have no business to go with thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न गुरुविगॆ चंद्रन मुखदंतॆ बिळियागिरुव आदरॆ ऒंदे किवियु कप्पागिरुव ऎंटुनूरु कुदुरॆगळन्नु तंदु कॊडुत्तेनॆंदु भरवसॆयन्नित्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरवे संश्रुतानीह शतान्यष्टौ हि वाजिनाम्।  
@@ -437,6 +519,11 @@ O devourer of snakes, I have no business to go with thee.
 Desist, O blessed one, I am unable to bear this speed of thine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंडज! अवुगळन्नु ऒंदुगूडिसुव मार्गवन्नु काणुत्तिल्ल. आदुदरिंदले नानु जीववन्नु त्यजिसुव मार्गवन्नु कंडुकॊंडिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां चैवापवर्गाय मार्गं पश्यामि नाण्डज।  
@@ -460,6 +547,11 @@ Desist, O blessed one, I am unable to bear this speed of thine.
 <details><summary>Ganguli</summary>
 
 I have promised to give my preceptor eight hundred white steeds of lunar effulgence, each having one ear black in hue. I see no way, O oviparous being, of fulfilling my pledge. There is but one way that I can see, and that is to lay down my own life. I have no wealth of my own, nor any wealthy friend, nor can wealth, however immense, procure the accomplishment of my object.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्नल्लि धनविल्ल. धनिकनाद स्नेहितनू इल्ल. ऎष्टे धनविद्दरू ननगॆ बेकादुदन्नु कॊडलिक्कागुवुदिल्ल.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -492,6 +584,11 @@ I have promised to give my preceptor eight hundred white steeds of lunar effulge
 "Narada continued, 'Unto Galava uttering these and many other words of entreaty and sorrow, the son of Vinata, without slackening his speed, laughingly replied, saying, 'Thou hast little wisdom, O regenerate Rishi, since thou wishest to put an end to thy own life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “ई रीति दीननागि बहुविधदल्लि हेळुत्तिरुव गालवनिगॆ विनतात्मजनु तन्न वेगवन्नु कडिमॆगॊळिसदे नगुत्ता उत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं बहु च दीनं च ब्रुवाणं गालवं तदा।  
@@ -511,6 +608,11 @@ _नारदजी कहते हैं—_ इस प्रकार बह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“विप्रर्षे! जीववन्नु तॊरॆयलु बयसुव निनगॆ तिळुवळिकॆयिल्ल. मृत्युवु कृत्रिमवादुदल्ल. कालने परमेश्वर.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -542,6 +644,11 @@ _नारदजी कहते हैं—_ इस प्रकार बह�
 Death can never be brought about by one's effort. Indeed, Death is God himself. Why didst thou not, before this, inform me of thy purpose? There are excellent means by which all this may be accomplished. Here is this mountain called Rishabha on the seaside.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदले ननगॆ एकॆ निन्न उद्देशवन्नु हेळलिल्ल? इवॆल्लवुगळन्नू पडॆयुवुदक्कॆ ऒंदु महा उपायविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमहं पूर्वमेवेह भवता नाभिचोदितः।  
@@ -567,6 +674,11 @@ Death can never be brought about by one's effort. Indeed, Death is God himself. 
 Resting here for some time and refreshing ourselves with food, I will, O Galava, return.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गालव! इल्लि सागरद बळि ऋषभ ऎंब हॆसरिन पर्वतविदॆ. इल्लि तिंदु विश्रमिसि नंतर हिंदिरुगुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदेष ऋषभो नाम पर्वतः सागरान्तिके।  
@@ -576,6 +688,11 @@ Resting here for some time and refreshing ourselves with food, I will, O Galava,
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘गालव! समुद्रके निकट यह ऋषभ नामक पर्वत है, जहाँ विश्राम और भोजन करके हम दोनों लौट चलेंगे’॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि गालवचरितॆयल्लि नूराहत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

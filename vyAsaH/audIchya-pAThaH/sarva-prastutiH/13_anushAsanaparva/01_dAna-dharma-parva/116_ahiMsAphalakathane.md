@@ -14,6 +14,11 @@ title_full = "116 मांस न खानेसे लाभ और अहि
 
 मांस न खानेसे लाभ और अहिंसाधर्मकी प्रशंसा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मांसवन्नु तिन्नदे इरुवुदरिंदागुव लाभ मत्तु अहिंसाधर्मद प्रशंसॆ (1-41).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,13 @@ title_full = "116 मांस न खानेसे लाभ और अहि
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Alas, those cruel men, who, discarding diverse kinds of food, covet only flesh, are really like great Rakshasas!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “ई लोकदल्लि मानवरु विविध भक्ष्यगळन्नु तिन्नुवुदन्नु बिट्टु राक्षसरंतॆ मांसवन्नु तिन्नलु अत्यंत आसॆपडुत्तारॆ. [^bmr_13_117_117_1]
+
+[^bmr_13_117_117_1]: नृशंसा मांसगृद्धिनः।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +76,11 @@ _युधिष्ठिर कहते हैं—_ पितामह! ब�
 Alas, they do not relish diverse kinds of cakes and diverse sorts of potherbs and various species of Khanda with juicy flavour so much as they do flesh!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मांसवन्नु तिन्नलु बयसुवष्टु विविधाकारद अपूपगळन्नू, विविध तरकारिगळन्नू मत्तु षड्रसयुक्त मोदकगळन्नू तिन्नलु बयसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपूपान् विविधाकाराञ्शाकानि विविधानि च।  
@@ -83,6 +100,11 @@ Alas, they do not relish diverse kinds of cakes and diverse sorts of potherbs an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई विषयदल्लि नन्न बुद्धियु मोहगॊंडिदॆ. मांसदल्लिरुव रुचियु अन्य आहारगळिगिंत अधिकवागिरबहुदु.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -104,6 +126,11 @@ Alas, they do not relish diverse kinds of cakes and diverse sorts of potherbs an
 My understanding, for this reason, becomes stupefied in this matter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! आदुदरिंद मांसद अभक्षणद गुणगळन्नू मांसभक्षणद दोषगळन्नू केळबयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदिच्छामि गुणान् श्रोतुं मांसस्याभक्षणे प्रभो।  
@@ -123,6 +150,11 @@ My understanding, for this reason, becomes stupefied in this matter.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मज्ञ! तिन्नबहुदादुदु यावुदु मत्तु अभक्षवादुदु यावुदु ऎल्लवन्नू ननगॆ धर्मतः सर्व तत्त्वगळॊंदिगॆ हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +213,11 @@ My understanding, for this reason, becomes stupefied in this matter.
 I think, when such is the case, that, there is nothing which can compare with flesh in the matter of taste, I desire, therefore, O puissant one, to hear what the merits are of abstention from flesh, and the demerits that attach to the eating of flesh, O chief of Bharata's race. Thou art conversant with every duty. Do thou discourse to me in full agreeably to the ordinances on duty, on this subject. Do tell me what, indeed, is edible and what inedible.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भारत! महाबाहो! नीनु हेळिदुदु सरि. भुवियल्लि अपूपादिगळन्नु अपेक्षिसुववरिगिंत मांसापेक्षिगळे हॆच्चागिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतन्महाबाहो यथा वदसि भारत।  
@@ -210,6 +247,11 @@ _भीष्मजीने कहा—_ महाबाहो! भरतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि गायगॊंडिरुववरिगू, रोगगळिंद क्षीणिसिदवरिगू, ग्राम्यधर्मगळल्लिये हॆच्चिन आसक्तियिरुववरिगू, नडॆदु आयासगॊंडिरुववरिगू मांसवे परम आहारवॆंदु तिळिदिदॆ.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 क्षतक्षीणाभितप्तानां ग्राम्यधर्मरतात्मनाम्।  
@@ -224,6 +266,13 @@ _भीष्मजीने कहा—_ महाबाहो! भरतन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! मांसवु बहुबेग बलवन्नु हॆच्चिसुत्तदॆ. हॆच्चिन पुष्टियन्नु नीडुत्तदॆ. इदरिंदले मांसक्किंत अधिक श्रेष्ठ आहारविल्ल.
+
+कौरवनंदन! आदरॆ मांसवन्नु वर्जिसुवुदरल्लि अनेक गुणगळिवॆ. मांसवन्नु तिन्नदे इरुवुदरिंद मनुष्यरिगागुव लाभगळ कुरितु हेळुत्तेनॆ. केळु.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -245,6 +294,11 @@ _भीष्मजीने कहा—_ महाबाहो! भरतन�
 Tell me, O grandsire, what is flesh, of what substances it is, the merits that attach to abstention from it, and what the demerits are that attach to the eating of flesh.'
 
 "Bhishma said, 'It is even so, O mighty-armed one, as thou sayest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नॊब्बर मांसदिंद तन्न मांसवन्नु वर्धिसलु बयसुववनष्टु नीच मत्तु निर्दयि मनुष्यनिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -272,6 +326,11 @@ Tell me, O grandsire, what is flesh, of what substances it is, the merits that a
 There is nothing on earth that is superior to flesh in point of taste. There is nothing that is more beneficial then flesh to persons that are lean, or weak, or afflicted with disease, or addicted to sexual congress or exhausted with travel. Flesh speedily increases strength. It produces great development. There is no food, O scorcher of foes, that is superior to flesh. But, O delighter of the Kurus, the merits are great that attach to men that abstain from it. Listen to me as I discourse to thee on it. That man who wished to increase his own flesh by the flesh of another living creature is such that there is none meaner and more cruel than he. In this world there is nothing that is dearer to a creature than his life. Hence (instead of taking that valuable possession), one should show compassion to the lives of others as one does to one's own life. Without doubt, O son, flesh has its origin in the vital seed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि प्राणक्किंत प्रियतरवादुदु यावुदू इल्ल. आदुदरिंद मनुष्यनु तन्न कुरितु इतररु हेगॆ दयावंतरागिरबेकॆंदु बयसुत्तानो हागॆ तानू इतर प्राणिगळ मेलॆ दयॆयन्नु तोरिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि प्राणात् प्रियतरं लोके किंचन विद्यते।  
@@ -291,6 +350,13 @@ There is nothing on earth that is superior to flesh in point of taste. There is 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! शुक्रदिंदले मांसद उत्पत्तियागुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल. आदुदरिंद अदन्नु कॊल्लुवुदरिंद मत्तु तिन्नुवुदरिंद महादोषवॆंदु कल्पिसिद्दारॆ.
+
+अहिंसॆयु धर्मद लक्षणवॆंदु वेदविदरु तिळिदिद्दारॆ. आदुदरिंद हिंसॆयन्नु माडबारदु. तन्नॊडनॆ तानु हेगॆ व्यवहरिसुत्तानो हागॆ इतररॊंदिगू व्यवहरिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -312,6 +378,13 @@ There is nothing on earth that is superior to flesh in point of taste. There is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पितृ-देव यज्ञगळल्लि प्रोक्षितगॊंड मांसवन्नु हविस्सॆंदु हेळुत्तारॆ. वेददृष्ट विधियिंद अदन्नु तिंदरॆ दोषवुंटागुवुदिल्ल.
+
+पशुगळु यज्ञक्कागिये सृष्टिसल्पट्टिवॆ ऎंब श्रुतियन्नू केळुत्तेवॆ. इदक्किंत हॊरतागि मांसभक्षण प्रवृत्तियन्नु राक्षस विधि ऎन्नुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 विधिना वेददृष्टेन तद्भुक्त्वेह न दुष्यति।  
@@ -327,6 +400,11 @@ There is nothing on earth that is superior to flesh in point of taste. There is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियरिगॆ तोरिसिकॊट्ट विधिय कुरितू नन्निंद केळु. वीर्य-पराक्रमदिंद संपादिसिद मांसवन्नु तिन्नुवुदरिंद क्षत्रियरिगॆ दोषवुंटागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 अतोऽन्यथा प्रवृत्तानां राक्षसो विधिरुच्यते।  
@@ -341,6 +419,11 @@ There is nothing on earth that is superior to flesh in point of taste. There is 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अरण्यदल्लिरुव सर्व मृगगळू देवतॆगळिगॆंदु हिंदॆ अगस्त्यनु प्रोक्षणॆ माडिद्दनु. आदुदरिंदले क्षत्रियरु बेटॆयन्नु गौरविसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -362,6 +445,15 @@ There is nothing on earth that is superior to flesh in point of taste. There is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! तन्न प्राणवन्नू तॊरॆयलु सिद्धनिल्लदिद्दरॆ बेटॆयॆन्नुवुदे इरुवुदिल्ल. आदुदरिंद बेटॆयल्लि कॊल्लुववनिगू कॊल्लल्पडुववनिगू याव व्यत्यासवू इल्ल[^bmr_13_117_117_3]. [^bmr_13_117_117_2]
+
+[^bmr_13_117_117_3]: मृगवू बेटॆगारनन्नु कॊल्लबहुदु मत्तु बेटॆगारनू मृगवन्नु कॊल्लबहुदु.
+
+[^bmr_13_117_117_2]: भूतं हन्यति हंति वा।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 अगस्त्येन पुरा राजन् मृगया येन पूज्यते।  
@@ -381,6 +473,11 @@ There is nothing on earth that is superior to flesh in point of taste. There is 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आदुदरिंद राजर्षिगळॆल्लरू बेटॆगॆ होगुत्तिद्दरु. इदरिंद दोषवु तगलुवुदिल्ल मत्तु इदु पापकरवल्ल ऎंदु तिळिदिद्दरु.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -405,6 +502,13 @@ There is nothing on earth that is superior to flesh in point of taste. There is 
 <details><summary>Ganguli</summary>
 
 There is great demerit attaching to its eating, as, indeed, there is merit in abstaining from it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरवनंदन! आदरॆ सर्वजीविगळ मेलिन दयॆय हॊरताद श्रेष्ठ धर्मवु ई लोकदल्लागली परलोकदल्लागली बेरॆ यावुदू इल्ल. [^bmr_13_117_117_4]
+
+[^bmr_13_117_117_4]: भूतेषु (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -441,6 +545,11 @@ There is great demerit attaching to its eating, as, indeed, there is merit in ab
 <details><summary>Ganguli</summary>
 
 One does not, however, incur any fault by eating flesh sanctified according to the ordinances of the Vedas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दयावंत मनुष्यनिगॆ यावुदे भयवॆंबुदिरुवुदिल्ल. दयावंतरु इह-पर लोकगळल्लियू तपस्विगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -502,6 +611,11 @@ One does not, however, incur any fault by eating flesh sanctified according to t
 The audition is heard that animals were created for sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळिगू अभयवन्नीडुव दयापरनिगॆ सर्वभूतगळू अभयवन्नु नीडुत्तवॆ ऎंदु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभयं सर्वभूतेभ्यो यो ददाति दयापरः।  
@@ -531,6 +645,13 @@ They do not incur any fault by eating flesh that has been acquired by expenditur
 Whether he is wounded or fallen down or prostrated or weakened or bruised, in whatever state he may be, all creatures protect him. Indeed, they do so, under all circumstances, whether he is on even or uneven ground.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दयावंतनु गायगॊंडिरलि, जारिबिद्दिरलि, कॆळक्कॆ बिद्दिरलि, कष्टदल्लिरलि अथवा पॆट्टुतिंदिरलि, अथवा सम-विषम प्रदेशगळल्लिरलि, सर्वभूतगळू अवनन्नु रक्षिसुत्तवॆ. [^bmr_13_117_117_5]
+
+[^bmr_13_117_117_5]: कृष्टमाहतम्।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षतं च स्खलितं चैव पतितं कृष्टमाहतम्।  
@@ -554,6 +675,11 @@ Whether he is wounded or fallen down or prostrated or weakened or bruised, in wh
 <details><summary>Ganguli</summary>
 
 Neither snakes nor wild animals, neither Pisachas nor Rakshasas, ever slay him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दयावंतनन्नु व्याल-मृगगळु अथवा पिशाचि-राक्षसरु कॊल्लुवुदिल्ल. भयद समयदल्लियू भयदिंद बिडुगडॆहॊंदुत्तानॆ मत्तु इतररन्नू भयदिंद बिडुगडॆगॊळिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -582,6 +708,11 @@ Neither snakes nor wild animals, neither Pisachas nor Rakshasas, ever slay him.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्राणदानक्किंत श्रेष्ठ दानवु हिंदॆयू इरलिल्ल मत्तु मुंदॆयू इरुवुदिल्ल. तन्न जीवक्किंतलू प्रियतरवादुदु बेरॆ यावुदू इल्ल ऎन्नुवुदु निश्चित.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणदानात् परं दानं न भूतं न भविष्यति।  
@@ -607,6 +738,11 @@ Neither snakes nor wild animals, neither Pisachas nor Rakshasas, ever slay him.
 When circumstances of fear arise, he becomes freed from fear who frees others from situations of fear. There has never been, nor will there ever be, a gift that is superior to the gift of life. It is certain that there is nothing dearer to oneself than one's life. Death, O Bharata, is a calamity or evil unto all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! सर्वभूतगळिगू मरणवॆंबुदु इष्टवागुवुदिल्ल. आदुदरिंद मृत्युकालदल्लि ऎल्ल प्राणिगळिगू नडुकवुंटागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिष्टं सर्वभूतानां मरणं नाम भारत।  
@@ -626,6 +762,11 @@ When circumstances of fear arise, he becomes freed from fear who frees others fr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू गर्भवास, हुट्टु, मुप्पु मत्तु दुःखगळिरुव ई संसार सागरल्लि जंतुगळु सुत्तुत्तिरुत्तवॆ. मरणवन्नु नॆनॆदॊडनॆये उद्वेगगॊळ्ळुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -657,6 +798,13 @@ When circumstances of fear arise, he becomes freed from fear who frees others fr
 When the time comes for Death, a trembling of the whole frame is seen in all creatures. Enduring birth in the uterus, decrepitude and afflictions of diverse kinds, in this ocean of the world, living creatures may be seen to be continually going forward and coming back. Every creature is afflicted by death. While dwelling in the uterus, all creatures are cooked in the fluid juices, that are alkaline and sour and bitter, of urine and phlegm and faeces,--juices that produce painful sensations and are difficult to bear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गर्भवासदल्लि जंतुगळु मल-मूत्र-बॆवरुगळ मध्यदल्लिद्दुकॊंडु अत्यंत दारुण स्पर्शगळिंद मत्तु उप्पु-हुळि-खार मॊदलाद रसगळिंद बेयिसल्पडुत्तवॆ. [^bmr_13_117_117_6]
+
+[^bmr_13_117_117_6]: परुषैर्भृशदारुणैः।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गर्भवासेषु पच्यन्ते क्षाराम्लकटुकै रसैः।  
@@ -680,6 +828,11 @@ When the time comes for Death, a trembling of the whole frame is seen in all cre
 <details><summary>Ganguli</summary>
 
 There in the uterus, they have to dwell in a state of helplessness and are even repeatedly torn and pierced. They that are covetous of meat are seen to be repeatedly cooked in the uterus in such a state of helplessness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मांसलोलुपरु जीवितवागिरुवाग याव प्राणिगळ मांसवन्नु तिन्नुत्तारो आया प्राणिगळागिये जन्मताळुत्तारॆ. हागॆ प्राणिगळागि पुनः पुनः तुंडरिसल्पट्टु बेयिसल्पडुवुदु काणुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -715,6 +868,11 @@ Attaining to diverse kinds of birth, they are cooked in the hell called Kumbhipa
 They are assailed and slain, and in this way have to travel repeatedly. There is nothing so dear to one as one's life when one comes to this world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंभिपाकवॆंब नरकदल्लि अवरु बेयिसल्पडुत्तारॆ. आया प्राणिगळ योनिगळल्लि हुट्टि, मांसभक्षिगळिंद आक्रमिसल्पट्टु कॊल्लल्पडुत्ता पुनः पुनः संसारचक्रदल्लि सुत्तुत्तले इरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुम्भीपाके च पच्यन्ते तां तां योनिमुपागताः।  
@@ -738,6 +896,11 @@ They are assailed and slain, and in this way have to travel repeatedly. There is
 <details><summary>Ganguli</summary>
 
 Hence, a person of cleansed soul should be compassionate to all living creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आत्मनिगिंत प्रियतरवादुदु ई भूमियल्लि बेरॆ यावुदू इल्ल. आदुदरिंद सर्वप्राणिगळल्लियू दयावंतनागिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -765,6 +928,11 @@ Hence, a person of cleansed soul should be compassionate to all living creatures
 That man, O king, who abstains from every kind of meat from his birth, without doubt, acquires a large space in Heaven, They who eat the flesh of animals who are desirous of life, are themselves eaten by the animals they eat, without doubt.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आजीवन पर्यंत याव मांसगळन्नू तिन्नदिरुववनु स्वर्गदल्लि विपुल स्थानवन्नु पडॆयुत्तानॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वमांसानि यो राजन् यावज्जीवं न भक्षयेत्।  
@@ -790,6 +958,11 @@ That man, O king, who abstains from every kind of meat from his birth, without d
 Even this is my opinion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जीवितवागिरबेकॆंदु बयसुव प्राणिय मांसवन्नु तिन्नुववनन्नु इन्नॊंदु जन्मदल्लि आ प्राणिगळू हागॆये तिन्नुत्तवॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये भक्षयन्ति मांसानि भूतानां जीवितैषिणाम्।  
@@ -813,6 +986,13 @@ Even this is my opinion.
 <details><summary>Ganguli</summary>
 
 Since he hath eaten me, I shall eat him in return,--even this, O Bharata, constitutes the character as Mansa of Mansa. The slayer is always slain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! “नन्नन्नु यावकारणदिंद इवनु भक्षिसुत्तिरुवनो अदे कारणदिंद नानू कूड इवनन्नु भक्षिसुत्तेनॆ”[^bmr_13_117_117_7] – इदे मांस शब्दद मांसत्व ऎंदु तिळि.
+
+[^bmr_13_117_117_7]: हीगॆ संकल्पिसि सायुव प्राणियु जन्मांतरदल्लि तन्न संकल्पवन्नु ईडेरिसिकॊळ्ळुत्तदॆ. (भारत दर्शन)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -851,6 +1031,13 @@ Since he hath eaten me, I shall eat him in return,--even this, O Bharata, consti
 After him the eater meets with the same fate. He who acts with hostility towards another (in this life) becomes the victim of similar acts done by that other. Whatever acts one does in whatever bodies, one has to suffer the consequences thereof in those bodies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! निंदिसुववनु निंदॆगॊळगागुवंतॆ मत्तु द्वेषिसुववनु द्वेषक्कॆ गुरियागुवंतॆ नित्यवू हिंसिसि कॊल्लुववनु बंधनक्कॊळगागि कॊल्लल्पडुत्तानॆ. [^bmr_13_117_117_8]
+
+[^bmr_13_117_117_8]: घातको वध्यते नित्यं तथा वध्यति भक्षिता।   अक्रोष्टा क्रुध्यते राजन् तथा द्वेषत्वमाप्नुते।।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घातको वध्यते नित्यं तथा वध्यति भक्षिता।  
@@ -884,6 +1071,11 @@ Abstention from cruelty is the highest Religion. Abstention from cruelty is the 
 Gifts made in all sacrifices, ablutions performed in all sacred waters, and the merit that one acquires from making all kinds of gifts mentioned in the scriptures,--all these do not come up to abstention from cruelty (in point of the merit that attaches to it).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव याव शरीरदल्लि याव कर्मगळन्नु माडुत्तानो आया शरीरगळल्लिये अवुगळ फलवन्नु अनुभविसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन येन शरीरेण यद् यत् कर्म करोति यः।  
@@ -903,6 +1095,11 @@ Gifts made in all sacrifices, ablutions performed in all sacred waters, and the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अहिंसॆये परम धर्म. अहिंसॆये परम इंद्रिय निग्रहवु. अहिंसॆये परम दान मत्तु अहिंसॆये परम तपस्सु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -929,6 +1126,11 @@ Gifts made in all sacrifices, ablutions performed in all sacred waters, and the 
 The penances of a man that abstains from cruelty are inexhaustible.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अहिंसॆये परम यज्ञ मत्तु अहिंसॆये परम बलवु. अहिंसॆये परम मित्रनु मत्तु अहिंसॆये परम सुखवु. अहिंसॆये परम सत्य मत्तु अहिंसॆये परम विद्यॆयु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहिंसा परमो यज्ञस्तथाहिंसा परं फलम्।  
@@ -948,6 +1150,11 @@ The penances of a man that abstains from cruelty are inexhaustible.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वयज्ञगळू, दानगळू, सर्वतीर्थस्नानगळू, सर्वदानफलगळू अहिंसॆगॆ समनागलारवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -972,6 +1179,11 @@ The penances of a man that abstains from cruelty are inexhaustible.
 <details><summary>Ganguli</summary>
 
 The man that abstains from cruelty is regarded as always performing sacrifices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अहिंसकन तपस्सु अक्षयवागुत्तदॆ. अहिंसकनु सदा यज्ञमाडिद फलवन्नु पडॆयुत्तानॆ. अहिंसकनु ऎल्लभूतगळिगू तंदॆ-तायियरंतॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1005,6 +1217,11 @@ The man that abstains from cruelty is regarded as always performing sacrifices.
 The man that abstains from cruelty is the father and mother of all creatures. Even these, O chief of Kuru's race, are some of the merits of abstention from cruelty. Altogether, the merits that attach to it are so many that they are incapable of being exhausted even if one were to speak for a hundred years."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुपुंगव! इदु मत्तु इन्नू बहळष्टु अहिंसॆय फलगळागिवॆ. इदर गुणगळन्नु नूरुवर्ष हेळिदरू मुगिसलु साध्यविल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् फलमहिंसाया भूयश्च कुरुपुंगव।  
@@ -1014,6 +1231,11 @@ The man that abstains from cruelty is the father and mother of all creatures. Ev
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कुरुश्रेष्ठ! यह अहिंसाका फल है। यही क्या, अहिंसाका तो इससे भी अधिक फल है। अहिंसासे होनेवाले लाभोंका सौ वर्षोंमें भी वर्णन नहीं किया जा सकता॥३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि अहिंसाफलकथन ऎन्नुव नूराहदिनेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

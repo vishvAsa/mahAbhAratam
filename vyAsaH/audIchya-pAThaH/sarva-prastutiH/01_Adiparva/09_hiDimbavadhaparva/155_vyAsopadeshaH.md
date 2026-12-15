@@ -20,6 +20,11 @@ title_full = "155 पाण्डवोंको व्यासजीका द
 
 पाण्डवोंको व्यासजीका दर्शन और उनका एकचक्रा नगरीमें प्रवेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवरु तापसि वेषगळन्नु धरिसि अलॆदाडुत्तिरुवाग व्यासनन्नु भेटियादुदु (1-6). अवरन्नु एकचक्रनगरदल्लि ब्राह्मणनोर्वन मनॆयल्लिरिसि व्यासनु मरळिदुदु (7-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "155 पाण्डवोंको व्यासजीका द
 (Hidimva-vadha Parva continued)
 
 "Vaisampayana said, 'Those mighty car-warriors, the heroic Pandavas, then went, O king, from forest to forest killing deer and many animals (for their food).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! आ महारथि वीररु बहळष्टु मृगगणगळन्नु संहरिसुत्ता वनदिंद वनक्कॆ अतिवेगदल्लि प्रयाण माडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 And in the course of their wanderings they saw the countries of the Matsyas, the Trigartas, the Panchalas and then of the Kichakas, and also many beautiful woods and lakes therein. And they all had matted locks on their heads and were attired in barks of trees and the skins of animals.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु मत्स्य, त्रिगर्त, पांचाल, कीचक देशगळन्नु अतिक्रमिसि रमणीय सरोवरगळन्नू मनोद्देशगळन्नू नोडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -105,6 +120,13 @@ And in the course of their wanderings they saw the countries of the Matsyas, the
 Indeed, with Kunti in their company those illustrious heroes were attired in the garbs of ascetics. And those mighty car-warriors sometimes proceeded in haste, carrying their mother on their backs; and sometimes they proceeded in disguise, and sometimes again with great celerity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंतियू सेरि आ महात्मरॆल्लरू जटॆयन्नु धरिसि वल्कल जिन वस्त्रगळन्नु धरिसि, तापसिगळ वेषवन्नु ताळिदरु.
+
+कॆलवॊम्मॆ आ महारथिगळु तायियन्नु ऎत्तिकॊंडु ओडुत्तिद्दरु. कॆलवॊम्मॆ अवसर माडदे बहिरंगवागि होगुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जटाः कृत्वाऽऽत्मनः सर्वे वल्कलाजिनवाससः।  
@@ -130,6 +152,11 @@ Indeed, with Kunti in their company those illustrious heroes were attired in the
 <details><summary>Ganguli</summary>
 
 And they used to study the Rik and the other Vedas and also all the Vedangas as well as the sciences of morals and politics.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणर ऎल्ल वेदगळन्नू वेदांगगळन्नू, नीति शास्त्रवन्नू कलितुकॊंडिद्द आ धर्मज्ञरु अवर पितामहनन्नु कंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -168,6 +195,11 @@ And they used to study the Rik and the other Vedas and also all the Vedangas as 
 And the Pandavas, conversant with the science of morals, met, in course of their wanderings their grandfather (Vyasa). And saluting the illustrious Krishna-Dwaipayana, those chastisers of enemies, with their mother, stood before him with joined hands.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ परंतपरु तम्म तायिय सहित महात्म कृष्णद्वैपायननन्नु अभिवंदिसि, अंजली बद्धरागि निंतुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽभिवाद्य महात्मानं कृष्णद्वैपायनं तदा।  
@@ -200,6 +232,13 @@ And the Pandavas, conversant with the science of morals, met, in course of their
 "Vyasa then said, 'Ye bulls of Bharata's race, I knew beforehand of this affliction of yours consisting in your deceitful exile by the son of Dhritarashtra. Knowing this, I have come to you, desirous of doing you some great good. Do not grieve for what hath befallen you. Know that all this is for your happiness. Undoubtedly, the sons of Dhritarashtra and you are all equal in my eye.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “भरतर्षभरे! अधर्म निरत धार्तराष्ट्ररिंद नीवु विवासितरागुत्तीरि ऎन्नुवुदन्नु पूर्वदल्लिये नानु नन्न मनस्सिनल्लि तिळिदुकॊंडिद्दॆ.
+
+अदन्नु तिळिद नानु निमगॆ परम हितवन्नु माडुव बयकॆयिंद निम्मल्लिगॆ बंदिद्देनॆ. इदर कुरितु विषादिसबेडि. सर्ववू सुखवन्ने तरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयेदं व्यसनं पूर्वं विदितं भरतर्षभाः।  
@@ -227,6 +266,13 @@ _तब व्यासजीने कहा—_ भरतश्रेष्ठ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीवु मत्तु अवरु ऎल्लरू ननगॆ समानरे ऎन्नुवुदरल्लि संशयविल्ल. आदरॆ बांधवरु दीन मत्तु बालिशरल्लि स्नेहवन्नु माडुत्तारॆ.
+
+आदुदरिंद ननगॆ निम्ममेलॆ हॆच्चिन स्नेहविदॆ. स्नेहपूर्वकवागि निमगॆ सहायवन्नु नीडलु बयसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -260,6 +306,11 @@ _तब व्यासजीने कहा—_ भरतश्रेष्ठ
 <details><summary>Ganguli</summary>
 
 But men are always partial to those who are in misfortune or of tender years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लिये हत्तिरदल्लि रमणीयवू निरामयवू आद नगरवॊंदिदॆ. वेषमरॆसिकॊंडु अल्लिये वासिसिरि मत्तु नानु मरळि बरुवुदन्नु प्रतीक्षिसुत्तिरि.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -300,6 +351,11 @@ It is therefore, that my affection for you is greater now. And in consequence of
 'Vaisampayana continued, 'Vyasa, the son of Satyavati, thus comforting the Pandavas, led them into the town of Ekachakra. And the master also comforted Kunti, saying, 'Live, O daughter!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अरिंदम पार्थरिगॆ ई रीति समाश्वासनॆयन्नु नीडिद प्रभु व्यासनु अवरॊंदिगॆ एकचक्र नगरक्कॆ बंदु कुंतिगॆ आश्वासनॆयन्नित्तनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स तान् समाश्वास्य व्यासः सत्यवतीसुतः।  
@@ -336,6 +392,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 This son of thine, Yudhishthira, ever devoted to truth, this illustrious bull among men, having by his justice conquered the whole world, will rule over all the other monarchs of the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पुत्रि! जीविसु. निन्न ई मग धर्मपुत्र युधिष्ठिरनु धर्मराजनागि पृथ्विय सर्व पार्थिवरन्नू आळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जीवत्पुत्रि सुतस्तेऽयं धर्मनित्यो युधिष्ठिरः।  
@@ -362,6 +423,11 @@ _व्यासजी बोले—_ जीवित पुत्रोंव
 There is little doubt that, having by means of Bhima's and Arjuna's prowess conquered the whole earth with her belt of seas, he will enjoy the sovereignty thereof.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई धर्मविदनु अखिल पृथ्वियन्नू भीमसेन-अर्जुनर बलदिंद धर्मपूर्वकवागि गॆद्दु भोगिसुत्तानॆ ऎन्नुवुदरल्लि संशयवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथिवीमखिलां जित्वा सर्वां सागरमेखलाम्।  
@@ -381,6 +447,11 @@ There is little doubt that, having by means of Bhima's and Arjuna's prowess conq
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न मत्तु माद्रिय ई मक्कळु ऎल्लरू महारथिगळु मत्तु अवरु स्वराष्ट्रदल्लि सुखवागि सुमनस्करागि विहरिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +478,11 @@ There is little doubt that, having by means of Bhima's and Arjuna's prowess conq
 Thy sons as well as those of Madri--mighty car-warriors all--will cheerfully sport as pleaseth them in their dominions. These tigers among men will also perform various sacrifices, such as the Rajasuya and the horse-sacrifice, in which the presents unto the Brahmanas are very large.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई पृथ्वियन्नु जयिसि नरव्याघ्ररु अधिक भूरिदक्षिणॆगळन्नॊडगूडिद राजसूय, अश्वमेध मॊदलाद क्रतुगळन्नु याजिसित्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यक्ष्यन्ति च नरव्याघ्रा निर्जित्य पृथिवीमिमाम्।  
@@ -430,6 +506,11 @@ Thy sons as well as those of Madri--mighty car-warriors all--will cheerfully spo
 <details><summary>Ganguli</summary>
 
 And these thy sons will rule their ancestral kingdom, maintaining their friends and relatives in luxury and affluence and happiness.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न मक्कळु धन मत्तु सुखदिंद तम्म सुहृदयरन्नु अनुग्रहिसुत्ता पितृपितामहर ई राज्यवन्नु भोगिसुत्तारॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -468,6 +549,11 @@ And these thy sons will rule their ancestral kingdom, maintaining their friends 
 "Vaisampayana continued, 'With these words Vyasa introduced them into the dwelling of a Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि ऋषि द्वैपायननु अवरन्नु ब्राह्मणनोर्वन मनॆगॆ करॆदु तंदु पार्थिवश्रेष्ठनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा निवेश्यैनान् ब्राह्मणस्य निवेशने।  
@@ -493,6 +579,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And the island-born Rishi, addressing the eldest of the Pandavas, said, 'Wait here for me! I will come back to you! By adapting yourselves to the country and the occasion you will succeed in becoming very happy.'
 
 "Then, O king, the Pandavas with joined hands said unto the Rishi, 'So be it.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“पुनः नानु बरुवुदन्नु प्रतीक्षिसु. देशकालगळ कुरितु तिळिदनंतर नीवु परम संतोषवन्नु हॊंदुत्तीरि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -527,6 +618,11 @@ And the island-born Rishi, addressing the eldest of the Pandavas, said, 'Wait he
 And the illustrious master, the Rishi Vyasa, then went away to the region whence he had come.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! हागॆये आगलॆंदु प्रांजलीबद्धरागि अवरु वचनवन्नित्त नंतर ऋषि भगवान् व्यासप्रभुवु तनगिष्टवादल्लिगॆ होदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तैः प्राञ्जलिभिः सर्वैस्तथेत्युक्तो नराधिप।  
@@ -536,6 +632,13 @@ And the illustrious master, the Rishi Vyasa, then went away to the region whence
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! उस समय सबने हाथ जोड़कर उनकी आज्ञा स्वीकार की। तदनन्तर शक्तिशाली महर्षि भगवान् व्यास जैसे आये थे, वैसे ही चले गये॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि हिडिंबवधपर्वदल्लि एकचक्रप्रवेशदल्लि व्यासदर्शन ऎन्नुव नूरानल्वत्त्नाल्कनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि हिडिंबवधपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-0/18, उपपर्वगळु-9/100, अध्यायगळु-144/1995, श्लोकगळु-5016/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "047 ब्राह्मण आदि वर्णोंकी �
 
 ब्राह्मण आदि वर्णोंकी दायभाग-विधिका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्राह्मण मत्तु अन्य जातिगळल्लि दायाभाग विधिय वर्णनॆ (1-61).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "047 ब्राह्मण आदि वर्णोंकी �
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Thou art fully conversant with the ordinances of all the scriptures. Thou art the foremost of those that are acquainted with the duties of kings. Thou art celebrated over the whole world as a great dispeller of doubts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “सर्वशास्त्रविधानज्ञ! राजधर्मार्थवित्तम! पितामह! ई भूमंडलदल्लि संपूर्णसंशयगळिगॆ सर्वथा निवारणॆयन्नु नीडुवुदरल्लि नीनु प्रसिद्धनागिद्दीयॆ. नन्नल्लि ऒंदु संशयविदॆ. अदन्नु बगॆहरिसु. ईग ऒदगिरुव ई संशयद कुरितु बेरॆ यारन्नू केळुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _युधिष्ठिरने पूछा—_ सम्पूर्ण श
 I have a doubt, do thou explain it to me, O grandsire! As regards this doubt that has arisen in my mind, I shall not ask any other person for its solution. It behoveth thee, O thou of mighty arms, to expound as to how a man should conduct himself who is desirous of treading along the path of duty and righteousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! सनातन धर्मदंतॆ नरनु माडबेकाद कर्त्यव्यवु यावुदु? इवॆल्लवन्नू नीनु विस्तरिसि हेळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा नरेण कर्तव्यं धर्ममार्गानुवर्तिना।  
@@ -98,6 +113,11 @@ I have a doubt, do thou explain it to me, O grandsire! As regards this doubt tha
 It has been laid down, O grandsire, that a Brahmana can take four wives, viz., one that belongs to his own order, one that is a Kshatriya, one that is a Vaisya, and one that is a Sudra, if the Brahmana wishes to indulge in the desire of sexual intercourse.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पितामह! ब्राह्मणनिगॆ नाल्कू जातिय पत्नियरु विहितरागिद्दारॆ – ब्राह्मणी, क्षत्रिया, वैश्या मत्तु शूद्रा. इवरल्लि शूद्र पत्नियु केवल रतिसुखक्कॆंदु विहितळागिद्दाळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतस्रो विहिता भार्या ब्राह्मणस्य पितामह।  
@@ -121,6 +141,11 @@ It has been laid down, O grandsire, that a Brahmana can take four wives, viz., o
 <details><summary>Ganguli</summary>
 
 Tell me, O best of the Kurus, which amongst those sons deserves to inherit the father's wealth one after another?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुसत्तम! इवरल्लि हुट्टुव ऎल्ल पुत्ररल्लि यारु क्रमशः पितृधनवन्नु पडॆदुकॊळ्ळुव अधिकारवन्नु हॊंदिरुत्तारॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -156,6 +181,11 @@ Tell me, O best of the Kurus, which amongst those sons deserves to inherit the f
 Who amongst them, O grandsire, shall take what share of the paternal wealth? I desire to hear this, viz., how the distribution has been ordained amongst them of the paternal property.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पितामह! याव पुत्रनिगॆ पितन धनदल्लि याव भागवु दॊरॆयबेकु? अवरिगॆ यावरीतियल्लि विभागवन्नु माडलागिदॆयो अदन्नु केळलु बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केन वा किं ततो हार्यं पितृवित्तात् पितामह।  
@@ -184,6 +214,11 @@ Who amongst them, O grandsire, shall take what share of the paternal wealth? I d
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'The Brahmana, the Kshatriya, and the Vaisya are regarded as the three regenerate orders. To wed in these three orders has been ordained to be the duty of the Brahmana, O Yudhishthira.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “युधिष्ठिर! ब्राह्मण, क्षत्रिय मत्तु वैश्य ई मूरु वर्णदवरु द्विजातिगळु. आदुदरिंद ई मूरु वर्णदवरॊडनॆ मात्र ब्राह्मणनिगॆ विवाहवु धर्मतः विहितवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -217,6 +252,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! ब्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+परंतप! अन्यायदल्लि अथवा लोभदिंद अथवा कामदिंद शूद्रळु ब्राह्मणन पत्नियागबहुदेनो. आदरॆ स्मृतिगळल्लि अदर दृष्टांतविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैषम्यादथवा लोभात् कामाद् वापि परंतप।  
@@ -246,6 +286,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! ब्�
 <details><summary>Ganguli</summary>
 
 Through erroneous judgment or cupidity or lust, O scorcher of foes, a Brahmana takes a Sudra wife. Such a wife, however, he is not competent to take according to the scriptures. A Brahmana, by taking a Sudra woman to his bed, attains to a low end in the next world. He should, having done such an act, undergo expiation according to the rites laid down in the scriptures. That expiation must be twice heavier or severer if in consequence of such an act, O Yudhishthira, the Brahmana gets offspring. I shall now tell thee, O Bharata, how the (paternal) wealth is to be distributed (among the children of the different spouses.) The son born of the Brahmana wife shall, in the first place, appropriate from his father's wealth a bull of good marks, and the best car or vehicle. What remains of the Brahmana's property, O Yudhishthira, after this should be divided into ten equal portions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शूद्रळन्नु शयनक्केरिसिकॊंड ब्राह्मणनु पीडितनागुत्तानॆ. विधिदृष्टियल्लि अवनु प्रायश्चित्तवन्नु माडिकॊळ्ळबेकागुत्तदॆ. अवळल्लि संतानवन्नु पडॆदरॆ अवन पापवु द्विगुणवागुत्तदॆ मत्तु अवनु प्रायश्चित्तवन्नू ऎरडुपट्टु माडबेकागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -286,6 +331,11 @@ Through erroneous judgment or cupidity or lust, O scorcher of foes, a Brahmana t
 <details><summary>Ganguli</summary>
 
 The son by the Brahmana wife shall take four of such portions of the paternal wealth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! ईग वित्त विभागद कुरिताद नियमवन्नु हेळुत्तेनॆ. ब्राह्मण पत्नियल्लि हुट्टिद पुत्रनु पितुर्धनद अत्यंत प्रधानवाद लक्षणयुक्त होरि, यान, मनॆ मॊदलादवुगळन्नु पडॆदुकॊळ्ळुत्तानॆ. युधिष्ठिर! ब्राह्मणन उळिद वित्तवन्नु हत्तु भागगळन्नागि माडबेकु. अ पितुर्धनद पुनः नाल्कु भागगळू ब्राह्मणियल्लि हुट्टिद पुत्रनिगे सेरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -335,6 +385,11 @@ The son by the Brahmana wife shall take four of such portions of the paternal we
 The son that is born of the Kshatriya wife is, without doubt, possessed of the status of a Brahmana. In consequence, however, of the distinction attaching to his mother, he shall take three of the ten shares into which the property has been divided.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रिणिय पुत्रनू ब्राह्मणने ऎन्नुवुदरल्लि संशयविल्ल. तायिय विशेषदिंद अवनु पितृधनद मूरु भागगळिगॆ अधिकारियागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियायास्तु यः पुत्रो ब्राह्मणः सोऽप्यसंशयः।  
@@ -360,6 +415,11 @@ The son that is born of the Kshatriya wife is, without doubt, possessed of the s
 The son that has been born of the wife belonging to the third order, viz., the woman of the Vaisya caste, by the Brahmana sire, shall take, O Yudhishthira, two of the three remaining shares of the father's property.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! मूरनॆ वर्णदवळाद वैश्यॆयल्लि हुट्टिदवनू कूड ब्राह्मणने आदरू अवनिगॆ ब्राह्मण पितृधनद ऎरडु अंशगळु मात्र दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्णे तृतीये जातस्तु वैश्यायां ब्राह्मणादपि।  
@@ -379,6 +439,11 @@ The son that has been born of the wife belonging to the third order, viz., the w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! ब्राह्मणनिगॆ शूद्रळल्लि हुट्टिदवनिगॆ धनवन्नु कॊडबेकागिल्ल ऎंब विधानविद्दरू शूद्रपुत्रनिगॆ अल्पवन्नादरू अथवा ऒंदंशवन्नादरू कॊडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -405,6 +470,11 @@ The son that has been born of the wife belonging to the third order, viz., the w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हत्तु भागगळन्नागि विभजिसिदुदन्नु हंचुव क्रमवु इदु. आदरॆ समान वर्णद स्त्रीयल्लि जनिसिद पुत्ररॆल्लरिगॆ समनागि हंचबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशधा प्रविभक्तस्य धनस्यैष भवेत् क्रमः।  
@@ -424,6 +494,11 @@ The son that has been born of the wife belonging to the third order, viz., the w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनिगॆ शूद्रळल्लि हुट्टिद मगनन्नु नैपुण्यतॆयिल्लद कारण अब्राह्मणनॆंदु हेळुत्तारॆ. उळिद मूरु वर्णदवरल्लि ब्राह्मणनिंद हुट्टिद मक्कळु ब्राह्मणरे आगिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -449,6 +524,11 @@ The son that has been born of the wife belonging to the third order, viz., the w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नाल्के वर्णगळिवॆ. ऐदनॆयदु इल्ल. श्रूदळ मगनु ब्राह्मण पितन धनद हत्तने ऒंदु भागवन्नु पडॆदुकॊळ्ळबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -477,6 +557,11 @@ It has been said that the son that has been begotten by the Brahmana sire upon t
 He shall not take it if his sire does not give it unto him. Some portion of the sire's wealth should without doubt, be given, O Bharata, to the son of the Sudra wife. Compassion is one of the highest virtues. It is through compassion that something is given to the son of the Sudra wife. Whatever be the object in respect of which compassion arises, as a cardinal virtue it is always productive of merit. Whether the sire happens to have children (by his spouses belonging to the other orders) or to have no children (by such spouses), unto the son by the Sudra wife, O Bharata, nothing more than a tenth part of the sire's wealth should be given.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरू पितनु कॊट्टरॆ मात्र तॆगॆदुकॊळ्ळबेकु. कॊडदिद्दरॆ तॆगॆदुकॊळ्ळबारदु. भारत! शूद्रपुत्रनिगॆ अवश्यवागियू धनवन्नु नीडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्तु दत्तं हरेत् पित्रा नादत्तं हर्तुमर्हति।  
@@ -496,6 +581,11 @@ He shall not take it if his sire does not give it unto him. Some portion of the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दयॆयु परम धर्म ऎंदु तिळिदु अवनिगॆ कॊडलागुत्तदॆ. दयॆयु ऎल्लॆल्लि उत्पन्नवागुत्तदॆयो अदु गुणकारकवे आगुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -527,6 +617,11 @@ He shall not take it if his sire does not give it unto him. Some portion of the 
 If a Brahmana happens to have more wealth than what is necessary for maintaining himself and his family for three years, he should with that wealth perform sacrifices. A Brahmana should never acquire wealth for nothing.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ब्राह्मणनिगॆ अन्य वर्णद स्त्रीयल्लि पुत्रनिरलि अथवा इल्लदिरलि, शूद्रपुत्रनिगॆ हत्तरल्लि ऒंदु भागक्किंत हॆच्चन्नु कॊडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यप्येष सपुत्रः स्यादपुत्रो यदि वा भवेत्।  
@@ -555,6 +650,11 @@ If a Brahmana happens to have more wealth than what is necessary for maintaining
 <details><summary>Ganguli</summary>
 
 The highest sum that the husband should give unto the wife is three thousand coins (of the prevailing currency).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ द्विजनल्लि मूरुवर्ष जीवन निर्वाहमाडुवुदक्कॆ बेकागुवुदक्किंतलू हॆच्चिन धनवु इद्दरॆ आ द्रव्यदिंद यज्ञवन्नु माडबेकु. वृथा धनवन्नु कूडिट्टुकॊंडिरबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -588,6 +688,11 @@ The highest sum that the husband should give unto the wife is three thousand coi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मूरुसाविरक्किंत हॆच्चु धनवन्नु स्त्रीगॆ कॊडबारदु. पतियु कॊट्टरू अथवा कॊडदिद्दरू अवळु अष्टु धनवन्नु भोगिसबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिसहस्रपरो दायः स्त्रियै देयो धनस्य वै।  
@@ -618,6 +723,11 @@ The highest sum that the husband should give unto the wife is three thousand coi
 The wealth that the husband gives unto the wife, the latter may spend or dispose of as she likes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीगॆ दॊरॆयुव पतिय धनद हिसॆयु अवळ उपभोगक्कॆंदे हेळलागिदॆ. स्त्रीधनद रूपदल्लि अवळ पालिगाद पतिय धनवन्नु बेरॆ यारू, मक्कळू कूड, तॆगॆदुकॊळ्ळबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रीणां तु पतिदायाद्यमुपभोगफलं स्मृतम्।  
@@ -646,6 +756,11 @@ The wealth that the husband gives unto the wife, the latter may spend or dispose
 <details><summary>Ganguli</summary>
 
 Upon the death of the childless husband, the wife shall enjoy all his wealth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! ऒंदु वेळॆ आ स्त्रीगॆ अवळ तंदॆयु कॊट्ट धनविद्दरॆ अदु आ ब्राह्मणिय मगळिगॆ होगुत्तदॆ. एकॆंदरॆ मगनु हेगिद्दानो हागॆ मगळू कूड. राजन्! कुरुनंदन! पुत्रियु पुत्रन समानळु ऎन्नुवुदु शास्त्रोक्त विधानवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -680,6 +795,11 @@ Upon the death of the childless husband, the wife shall enjoy all his wealth.
 (She shall not, however, sell or otherwise dispose of any portion of it). The wife should never take (without her husband's knowledge) any portion of her husband's wealth.
 
 Whatever wealth, O Yudhishthira, the Brahmana wife may acquire by gift from her father, should be taken (after her death) by her daughter, for the daughter is like the son. The daughter, O king, has been ordained in the scriptures, to be equal to the son, O delighter of the Kurus. Even thus hath the law of inheritance been ordained, O bull of Bharata's race. Remembering these ordinances about the distribution and disposal of wealth, one should never acquire wealth uselessly.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! हीगॆ इदे धनद विभजनद धर्मयुक्त प्रणाली ऎंदु हेळलागिदॆ. ई धर्मद चिंतन मत्तु अनुस्मरणमाडुत्तले धनद संपादनॆ मत्तु उळितायगळन्नु माडबेकु. वृथा धनवन्नु संग्रहिसबारदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -718,6 +838,11 @@ Whatever wealth, O Yudhishthira, the Brahmana wife may acquire by gift from her 
 "Yudhishthira said, 'If the son born of a Sudra woman by a Brahmana father has been declared in the scriptures to be disentitled to any wealth, by what exceptional rule then is a tenth part of the paternal property to be given to him? A son born of a Brahmana wife by a Brahmana is unquestionably a Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “ब्राह्मणनिगॆ शूद्रळल्लि हुट्टिदवनिगॆ धनवन्नु कॊडबारदॆंदु तिळिदिद्दरू याव विशेष कारणदिंद अवनिगॆ पितृधनद हत्तने ऒंदु भागवन्नु नीडुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूद्रायां ब्राह्मणाज्जातो यद्यदेयधनः स्मृतः।  
@@ -748,6 +873,11 @@ _युधिष्ठिरने पूछा—_ दादाजी! यद�
 One born of a Kshatriya wife or of a Vaisya wife, by a Brahmana husband, is similarly invested with the status of a Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणियल्लि ब्राह्मणनिगॆ हुट्टिद मगनु ब्राह्मणने ऎन्नुवुदरल्लि संशयविल्ल. हागॆये क्षत्रियॆयल्लि मत्तु वैश्यॆयल्लि हुट्टिद मक्कळू ब्राह्मणरे आगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मण्यां ब्राह्मणाज्जातो ब्राह्मणः स्यान्न संशयः।  
@@ -772,6 +902,11 @@ One born of a Kshatriya wife or of a Vaisya wife, by a Brahmana husband, is simi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृपसत्तम! आ मूरु वर्णद स्त्रीयरल्लि हुट्टिद ऎल्लरू ब्राह्मणरे ऎंदु हेळिद मेलॆ, अवरिगॆ समभागवु एकॆ दॊरॆयुवुदिल्ल?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -811,6 +946,13 @@ Why then, O best of kings, are such sons to share the paternal wealth unequally?
 "Bhishma said, 'O scorcher of foes, all spouses in this world are called by the name of Data. Although that name is applied to all, yet there is this great distinction to be observed. If, having married three wives belonging to the three other orders, a Brahmana takes a Brahmana wife the very last of all yet shall she be regarded as the first in rank among all the wives, and as deserving of the greatest respect. Indeed, among all the co-wives, she shall be the foremost in consideration. In her apartments should be kept all those articles that are necessary in view of the husband's baths, personal decorations, washing of teeth, and application of collyrium to the eyes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “परंतप! लोकदल्लि स्त्रीयन्नु दारा[^bmr_13_047_47_1] ऎंब इन्नॊंदु हॆसरिनिंदलू करॆयुत्तारॆ. हीगॆ करॆयल्पडुव हॆसरिनिंदले अवरल्लि हुट्टुव मक्कळल्लि महा व्यत्यासगळु ऒंटागुत्तवॆ.
+
+[^bmr_13_047_47_1]: “दारा” शब्धद उत्पत्तियु ई प्रकारदल्लिदॆ: ’आद्रियंते त्रिवर्गार्थिभिः इति दारा’ अर्थात् धर्म-अर्थ-कामगळन्नु बयसुववरु यारन्नु आदरिसुत्तारो अवळे दारा. कामविषयक आदरणॆयादरो अदु ऎल्ल स्त्रीयरिगू समनागिरुत्तदॆ. आदरॆ ई व्यावहारिक जगत्तिनल्लि पतियिंद दॊरॆयुव आदरवु वर्णानुक्रमवागि हॆच्चु-कडिमॆ उपलब्दवात्तदॆ. इदे व्यत्यासवु अवरल्लि हुट्टिद मक्कळल्लियू काणिसिकॊळ्ळुत्तदॆ. ई कारणदिंदले अवरल्लि हुट्टुव मक्कळल्लि पितृधनद विभजनॆयल्लि अल्प मत्तु अधिक भागगळन्नु स्वीकरिसुव अधिकारविरुत्तदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दारा इत्युच्यते लोके नाम्नैकेन परंतप।  
@@ -837,6 +979,15 @@ _भीष्मजीने कहा—_ शत्रुओंको संत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ आ ब्राह्मणनु मॊदलु मूरुवर्णदवरन्नु भार्यॆयरन्नागि माडिकॊंडु नंतर ब्राह्मणियन्नु मदुवॆयादरू कूड आ ब्राह्मणिये उळिद भार्यॆयरिगिंत हिरियळू, पूज्यळू[^bmr_13_047_47_2] मत्तु हॆच्चिनवळु[^bmr_13_047_47_3] आगुत्ताळॆ.
+
+[^bmr_13_047_47_2]: अधिक आदर-सत्कारगळिगॆ योग्यळु (भारत दर्शन).
+
+[^bmr_13_047_47_3]: विशेष गौरवद अधिकारिणियु (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -870,6 +1021,11 @@ _भीष्मजीने कहा—_ शत्रुओंको संत
 In her apartments should be kept the Havya and the Kavya and all else that the husband may require for the performance of his religious acts. If the Brahmana wife is in the house, no other wife is entitled to attend to these needs of the husband. Only the Brahmana wife, O Yudhishthira, should assist in these acts of the husband.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! पतिगॆ स्नानमाडिसुवुदु, वस्त्रालंकारगळन्नु कॊडुवुदु, हल्लुउज्जलु साधनगळन्नु माडिकॊडुवुदु, हव्य (देवतापूजॆ) -कव्य (श्राद्धादि पितृकार्यगळु) गळल्लि मत्तु मनॆयल्लि नडॆयुव अन्य ब्राह्मण धर्मकर्मगळल्लि ब्राह्मणिये अवनिगॆ योगदानमाडबेकु. अवळु जीवितवागिरुवागले बेरॆ याव वर्णदवरिगू इवुगळन्नु माडुव अधिकारविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्नानं प्रसाधनं भर्तुर्दन्तधावनमञ्जनम् ।  
@@ -895,6 +1051,11 @@ In her apartments should be kept the Havya and the Kavya and all else that the h
 <details><summary>Ganguli</summary>
 
 The husband's food and drink and garlands and robes and ornaments, all these should be given by the Brahmana wife to the husband, for she is the foremost in rank and consideration among all the spouses of the husband.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पतिगॆ अन्न, पान, मालॆ, वस्त्र-आभरणगळु इवुगळन्नु कॊडुवुदक्कॆ ब्राह्मणिये अधिकारियागुत्ताळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -928,6 +1089,11 @@ The husband's food and drink and garlands and robes and ornaments, all these sho
 These are the ordinances of the scriptures as laid down by Manu, O delighter of the Kurus!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! महाराज! प्रतिपादितवागिरुव मनुविन शास्त्रदल्लियू इदे सनातन धर्मवॆंदु हेळलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनुनाभिहितं शास्त्रं यच्चापि कुरुनन्दन।  
@@ -953,6 +1119,11 @@ These are the ordinances of the scriptures as laid down by Manu, O delighter of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! कामदिंदागि इदर हागॆ माडदे इद्दरॆ अंथह ब्राह्मणनन्नु मॊदले हेळिदंतॆ चंडालनॆंदु तिळियलागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -984,6 +1155,11 @@ These are the ordinances of the scriptures as laid down by Manu, O delighter of 
 Even this, O monarch, is seen to be the course of eternal usage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ब्राह्मणिय पुत्रन समान पुत्रने क्षत्रिणियल्लि हुट्टिदरॆ आ ऎरडू वर्णदवरल्लियू व्यत्यासवुंटागिये आगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मण्याः सदृशः पुत्रः क्षत्रियायाश्च यो भवेत्।  
@@ -1008,6 +1184,11 @@ Even this, O monarch, is seen to be the course of eternal usage.
 <details><summary>Ganguli</summary>
 
 If a Brahmana, O Yudhishthira, led by lust, acts in a different way, he shall come to be regarded as a Chandala among Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! युधिष्ठिर! लोकदल्लि जातियल्लि क्षत्रिणियु ब्राह्मणिय समनागलारळु. ई कारणदिंदले ब्राह्मणियल्लि हुट्टिद पुत्रनु क्षत्रिणियल्लि हुट्टिदवनिगिंत प्रथमनू ज्येष्ठनू ऎंदॆनिसिकॊळ्ळुत्तानॆ. आदुदरिंद पितृवित्तद विभजनॆयल्लि ब्राह्मणिय पुत्रनिगे अधिक-अधिक भागवु दॊरॆयबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1040,6 +1221,11 @@ If a Brahmana, O Yudhishthira, led by lust, acts in a different way, he shall co
 <details><summary>Ganguli</summary>
 
 The son born of the Kshatriya wife has been said to be equal in status to the son born of the Brahmana wife. For all that, a distinction attaches to the son of the Brahmana wife in consequence of the superiority of the Brahmana to the Kshatriya in respect of the order of birth. The Kshatriya cannot be regarded as equal to the Brahmana woman in point of birth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हेगॆ क्षत्रिणियु ब्राह्मणिय समजातियवळागुदिल्लवो हागॆ वैश्यॆयू क्षत्रिणिय समजातियवळागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1080,6 +1266,11 @@ The son born of the Kshatriya wife has been said to be equal in status to the so
 Hence, O best of kings, the son born of the Brahmana wife must be regarded as the first in rank and superior to the son born of the Kshatriya wife. Because, again the Kshatriya is not equal in point of birth to the Brahmana wife, hence the son of the Brahmana wife takes one after another, all the best things, O Yudhishthira, among his father's possessions. Similarly, the Vaisya cannot be regarded as the equal of the Kshatriya in point of birth. Prosperity, kingdom, and treasury, O Yudhishthira, belong to the Kshatriya. All these have been ordained for the Kshatriya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! संपत्तु, राज्य मत्तु कोश इवुगळु क्षत्रियरद्दॆंदे विहितवागिदॆ. राजन्! क्षत्रियनु तन्न धर्मानुसारवागि सागर पर्यंतद ई मेदिनियन्ने तन्नदागिसिकॊळ्ळबहुदु, मत्तु हॆच्चिन संपत्तन्नु पडॆदुकॊळ्ळबहुदु. राजन्! क्षत्रिय राजनिगे दंडधारणॆय अधिकारविदॆ. क्षत्रियरल्लदे बेरॆ यारिंदलू रक्षणॆयु दॊरॆयुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रीश्च राज्यं च कोशश्च क्षत्रियाणां युधिष्ठिर ॥ ४० ॥  
@@ -1109,6 +1300,11 @@ Hence, O best of kings, the son born of the Brahmana wife must be regarded as th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाभाग! ब्राह्मणरु देवतॆगळिगू देवरु. राजा! विधिपूर्वकवागि अवरॊडनॆ ऎल्लरू पूज्यभावदिंदले नडॆदुकॊळ्ळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1142,6 +1338,11 @@ Hence, O best of kings, the son born of the Brahmana wife must be regarded as th
 The whole earth, O king, with her belt of seas, is seen to belong to him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळिंद प्रतिपादित ई अविनाशी शाश्वत धर्मवु लुप्तवागबारदॆंदु क्षत्रियरु स्वधर्मद प्रकार प्रजॆगळन्नु रक्षिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रणीतमृषिभिर्ज्ञात्वा धर्मं शाश्वतमव्ययम् ।  
@@ -1161,6 +1362,11 @@ The whole earth, O king, with her belt of seas, is seen to belong to him.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दस्युगळु अपहरिसबल्ल ऎल्ल वर्णदवर ऎल्ल धन मत्तु दारॆयर रक्षकनु पार्थिवने आगिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1191,6 +1397,11 @@ By following the duties of his own order, the Kshatriya acquires an extensive af
 "Yudhishthira said, 'Thou hast duly said what the rules are that apply to Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! वैश्यॆय पुत्रनिगिंत क्षत्रिणिय पुत्रनु अधिक ऎन्नुवुदरल्लि संशयविल्ल. पितृवित्तदल्लि अवनिगॆ अधिक भागद अधिकारविदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयान् स्यात् क्षत्रियापुत्रो वैश्यापुत्रान्न संशयः।  
@@ -1219,6 +1430,11 @@ By following the duties of his own order, the Kshatriya acquires an extensive af
 <details><summary>Ganguli</summary>
 
 What, however, are the rules that apply to the others?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “राजन्! पितामह! ब्राह्मणन कुरितु विधिवत्तागि नीनु हेळिदॆ. इतर वर्णदवल्लि ई विभजनॆयु हेगॆ आगबेकु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1256,6 +1472,13 @@ _युधिष्ठिरने पूछा—_ पितामह! आप�
 "Bhishma said, 'For the Kshatriya, O delighter of the Kurus, two wives have been ordained. The Kshatriya may take a third wife from the Sudra order. Such practice prevails, it is true, but it is not sanctioned by the scriptures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “कुरुनंदन! क्षत्रियनिगू कूड ऎरडे[^bmr_13_047_47_4] वर्णद भार्यॆयरन्नु हेळलागिदॆ. मूरनॆय शूद्रळू भार्यॆयागबहुदु. आदरॆ शास्त्रगळल्लि अदर दृष्टांतवु इल्ल.
+
+[^bmr_13_047_47_4]: क्षत्रिय मत्तु वैश्य वर्णदवरु. क्षत्रियनु ब्राह्मणियन्नु भार्यॆयन्नागि माडिकॊळ्ळुत्तिरलिल्ल (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियस्यापि भार्ये द्वे विहिते कुरुनन्दन।  
@@ -1279,6 +1502,11 @@ _भीष्मजीने कहा—_ कुरुनन्दन! क्�
 <details><summary>Ganguli</summary>
 
 Even this should be the order, O Yudhisthira, of the spouses of a Kshatriya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! क्षत्रियरिगू इदे क्रमवन्नु हेळलागिदॆ. युधिष्ठिर! क्षत्रियन धनवन्नु ऎंटु भागगळन्नागि विंगडिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1311,6 +1539,11 @@ Even this should be the order, O Yudhisthira, of the spouses of a Kshatriya.
 The property of a Kshatriya should, O king, be divided into eight shares. The son of the Kshatriya wife shall take four of such shares of the paternal property.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रिणियल्लि हुट्टिद मगनु पितुर्धनद नाल्कु भागगळन्नु पडॆयबेकु मत्तु तंदॆयदागिद्द युद्ध सामग्रिगळू कूड अवनिगे सेरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियाया हरेत् पुत्रश्चतुरोंऽशान् पितुर्धनात्।  
@@ -1341,6 +1574,11 @@ The property of a Kshatriya should, O king, be divided into eight shares. The so
 The son of the Vaisya wife shall take three of such shares. The remaining one or the eighth share shall be taken by the son of the Sudra wife. The son of the Sudra wife, however, shall take only when the father gives but not otherwise. For the Vaisya only one wife has been ordained. A second wife is taken from the Sudra order. The practice prevails, it is true, but it is not sanctioned by the scriptures. If a Vaisya has two wives, one of whom is a Vaisya and the other a Sudra, there is a difference between them in respect of status.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैश्यॆय पुत्रनु मूरुभागगळन्नु स्वीकरिसबेकु. ऎंटनॆय भागवु शूद्रनिगॆ. अदूकूड शूद्रपुत्रनु तंदॆयु कॊट्टरॆ मात्र तॆगॆदुकॊळ्ळबेकु. इल्लदिद्दरॆ तॆगॆदुकॊळ्ळबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैश्यापुत्रस्तु भागांस्त्रीन् शूद्रापुत्रस्तथाष्टमम् ।  
@@ -1360,6 +1598,11 @@ The son of the Vaisya wife shall take three of such shares. The remaining one or
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! वैश्यनिगॆ ऒंदे वर्णदवरु भार्यॆयागबल्लरु. ऎरडनॆयदागि शूद्रवर्णदवळू भार्यॆयागबहुदु. आदरॆ शास्त्रगळल्लि अदर दृष्टांतविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1392,6 +1635,11 @@ The son of the Vaisya wife shall take three of such shares. The remaining one or
 The wealth of a Vaisya, O chief of Bharata's race, should be divided Into five portions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! कौंतेय! वैश्यनिगॆ वैश्यॆ मत्तु शूद्रॆयल्लि मक्कळादरॆ अवरॊडनॆ पितुधनद विभजनॆयल्लि इदे नियमविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैश्यस्य वर्तमानस्य वैश्यायां भरतर्षभ।  
@@ -1415,6 +1663,11 @@ The wealth of a Vaisya, O chief of Bharata's race, should be divided Into five p
 <details><summary>Ganguli</summary>
 
 I shall now speak of the sons of a Vaisya by a wife of his own order and by one belonging to the inferior order, as also of the manner in which, O king his wealth is to be distributed among those children. The son born of the Vaisya wife shall take four of such shares of his father's wealth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! जनाधिप! वैश्यन धनवन्नु ऐदु भागगळागि विभजिसबेकु. इन्नु वैश्यॆ मत्तु शूद्रपुत्ररल्लि विभागवन्नु हेगॆ माडबेकॆंदु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1442,6 +1695,11 @@ I shall now speak of the sons of a Vaisya by a wife of his own order and by one 
 The fifth share, O Bharata, has been said to belong to the son born of the Sudra wife. Such a son, however, shall take when the father gives. He should not take anything unless the father gives it to him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! पितृधनद नाल्कु भागगळु वैश्यॆय पुत्रनिगॆ होगबेकु. ऐदनॆय भागवु शूद्रपुत्रनिगागबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैश्यापुत्रेण हर्तव्याश्चत्वारोंऽशाः पितुर्धनात् ।  
@@ -1465,6 +1723,11 @@ The fifth share, O Bharata, has been said to belong to the son born of the Sudra
 <details><summary>Ganguli</summary>
 
 The son that is begotten on a Sudra wife by persons of the three higher orders should always be regarded as disentitled to any share of the sire's wealth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदन्नू तंदॆयु कॊट्टरॆ मात्र शूद्रपुत्रनु तॆगॆदुकॊळ्ळबेकु. कॊडदिद्दरॆ तॆगॆदुकॊळ्ळबारदु. मूरु वर्णदवरल्लि हुट्टिद शूद्रनु धनवन्नु कॊडबारदवने आगिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1497,6 +1760,11 @@ The son that is begotten on a Sudra wife by persons of the three higher orders s
 The Sudra should have only one wife taken from his own order. He can under no circumstances, take any other spouse.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शूद्र स्त्रीयल्लि हुट्टिदवनिगॆ शूद्रतंदॆयिंद हुट्टिदवनिगॆ मात्र पितृधनद अधिकारविदॆ. अवनिगॆ नूरु मक्कळादरू शूद्रन धनद समभागवु अवरिगॆ दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूद्रस्य स्यात् सवर्णैव भार्या नान्या कथंचन।  
@@ -1516,6 +1784,11 @@ The Sudra should have only one wife taken from his own order. He can under no ci
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+समान वर्णद स्त्रीयिंद हुट्टिद ऎल्ल वर्णद ऎल्ल पुत्ररू पितृवित्तद समान भागिगळागुत्तारॆंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1537,6 +1810,11 @@ The Sudra should have only one wife taken from his own order. He can under no ci
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ज्येष्ठन भागवे अधिकवागिरुत्तदॆ. प्रधानतः अवनिगॆ ऒंदु भाग हॆच्चे दॊरॆयुत्तदॆ. पार्थ! इदे हिंदॆ स्वयंभुव मनुवु हेळिद पितृधनवन्नु विभजिसि कॊडुव विधि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्येष्ठस्य भागो ज्येष्ठः स्यादेकांशो यः प्रधानतः।  
@@ -1556,6 +1834,13 @@ The Sudra should have only one wife taken from his own order. He can under no ci
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! समवर्णदवरल्लि हुट्टिदवरल्लि ई इन्नॊंदु व्यत्यासविदॆ. विवाहद विशेषतॆय कारणदिंद हिरियवनु किरियवनु ऎंब व्यत्यासवुंटागुत्तदॆ[^bmr_13_047_47_5].
+
+[^bmr_13_047_47_5]: मॊदलु मदुवॆयाद स्त्रीयल्लि हुट्टिदवनु ज्येष्ठ मत्तु नंतर मदुवॆयाद स्त्रीयल्लि हुट्टिदवनु कनिष्ठनागुत्तानॆ (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1580,6 +1865,11 @@ The Sudra should have only one wife taken from his own order. He can under no ci
 <details><summary>Ganguli</summary>
 
 Even if he happens to have a century of sons by such a spouse, all of them share equally the wealth that he may leave behind. As regards all the orders, the children born of the spouse taken from the husband's own order shall, it has been laid down, share equally the father's wealth. The eldest son's share shall be greater than that of every other son, for he shall take one share more than each of his brothers, consisting of the best things of his father. Even this is the law of inheritance, O son of Pritha, as declared by the Self-born himself. Amongst children all born of the spouse taken from the husband's own order, there is another distinction, O king! In marrying, the elder ones should always precede the younger ones. The spouses being all equal in respect of their order of birth, and the children also being all equal in respect of the status of their mothers, the son that is first-born shall take one share more than each of his other brothers. The son that comes next in point of age shall take a share that is next in value, while the son that is youngest shall take the share that belongs to the youngest. Thus among spouses of all orders, they that belong to the same order with the husband are regarded as the first.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+समवर्णदवळल्लि हुट्टिद ज्येष्ठपुत्रनु प्रधानवागि ऒंदु भागवन्नु हॆच्चागि पडॆदुकॊळ्ळबहुदु. हागॆये मध्यमनिगॆ मध्यम भाग मत्तु कनिष्ठनिगॆ कनिष्ठभागवु दॊरॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1609,6 +1899,11 @@ Even this is what was declared by the great Rishi Kasyapa the son of Marichi.' [
 [^g13_13_47_6_n1]: The sense of this verse seems to be this: If a Brahmana takes in succession three spouses all belonging to his own order, the son born of his first wife shall take the share that is allotted to the eldest; that born of the second wife shall take a share next in value; and that born of the youngest wife shall take the share allotted to the youngest. After such especial shares are taken, the residue of the property is to be distributed unto equal shares each of which shall be taken by each of the children. If this interpretation be correct, it would appear that the contention waged some years ago in Bengal, that the scriptures do not allow a person the liberty of taking more than one spouse from his own order, falls to the ground. Upon other grounds also, that contention was absurd, for Kshatriya kings often took more than one Kshatriya spouse.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ऎल्ल जातिगळल्लि सवर्णियल्लि हुट्टिद मगने श्रेष्ठतॆयन्नु पडॆदुकॊळ्ळुत्तानॆ. मरीचन मग काश्यप महर्षियू इदन्ने हेळिद्दानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं जातिषु सर्वासु सवर्णः श्रेष्ठतां गतः।  
@@ -1618,6 +1913,11 @@ Even this is what was declared by the great Rishi Kasyapa the son of Marichi.' [
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार सभी जातियोंमें समान वर्णकी स्त्रीसे उत्पन्न हुआ पुत्र ही श्रेष्ठ होता है। मरीचि-पुत्र महर्षि काश्यपने भी यही बात बतायी है॥६१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि विवाहधर्मे रिक्थविभाग ऎन्नुव नल्वत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

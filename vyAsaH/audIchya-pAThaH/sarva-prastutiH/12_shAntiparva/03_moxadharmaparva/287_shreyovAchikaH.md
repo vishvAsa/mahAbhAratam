@@ -14,6 +14,11 @@ title_full = "287 नारदजीका गालव मुनिको श�
 
 नारदजीका गालव मुनिको श्रेयका उपदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मनुष्यनिगॆ श्रेयस्करवादुदु यावुदु ऎन्नुवुदर कुरितु गालवन प्रश्नॆगॆ नारदनु उत्तरिसिदुदु (1-58).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "287 नारदजीका गालव मुनिको श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! शास्त्रगळ तत्त्वगळन्नु तिळियद, सततवू संशयात्मक मनस्सिनिंद कूडिद मत्तु परमार्थसाधनॆगॆ प्रयत्नवन्ने माडद मनुष्यनिगॆ श्रेयस्सु हेगॆ उंटागुत्तदॆ ऎन्नुवुदन्नु हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,13 @@ _युधिष्ठिरने पूछा—_ पितामह! जो �
 "Yudhishthira said, 'Living creatures always stand in fear of sorrow and death. Tell me, O grandsire, how the occurrence of these two may be prevented.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “सततवू गुरुपूजॆ, वृद्धर सेवॆ, वेदगळ श्रवण मत्तु कूटस्थनागिरुवुदु – इवु श्रेयस्करवॆंदु हेळिद्दारॆ. [^bmr_12_276_276_1]
+
+[^bmr_12_276_276_1]: शास्त्राणां (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरुपूजा च सततं वृद्धानां पर्युपासनम्।  
@@ -82,6 +99,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! सद�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'In this connection, O Bharata, is cited the old narrative of the discourse between Narada and Samanga.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई विषयदल्लि पुरातन इतिहासवाद गालव मत्तु देवर्षि नारदर संवादवन्नु उदाहरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -108,6 +130,13 @@ _भीष्मजीने कहा—_ युधिष्ठिर! सद�
 <details><summary>Ganguli</summary>
 
 "Narada said, '(While others salute their superiors by only a bend of the head) thou salutest thy superiors by prostrating thyself on the ground till thy chest comes into contact with the ground.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मोह-आयासगळन्नु कळॆदुकॊंडिद्द, श्रेयस्सन्ने बयसुत्तिद्द, ज्ञानतृप्त, जितेंद्रिय, जितात्म नारदनिगॆ गालवनु हेळिदनु: [^bmr_12_276_276_2]
+
+[^bmr_12_276_276_2]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: स्वाश्रमं समनुप्राप्तं नारदं देववर्चसम्।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -137,6 +166,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! सद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“मनुष्यरल्लि पुरुषनु याव गुणगळिंद सन्मानितनागुवनो अंतह गुणगळॆल्लवन्नू निन्नल्लि स्थिरवागिरुवुदन्नु नोडुत्तिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यैः कश्चित् सम्मतो लोके गुणैश्च पुरुषो मुने।  
@@ -162,6 +196,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! सद�
 Thou seemest to be engaged in crossing (the river of life) with thy hands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति ज्ञानसंपन्ननागिरुव नीनु लोकतत्त्ववन्नु तिळियद, बहुकालदवरॆगॆ अज्ञानदल्लिये इरुव नम्मंथवर संशयगळन्नु निवारिसलु समर्थनागिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवानेवंविधोऽस्माकं संशयं छेत्तुमर्हति ।  
@@ -181,6 +220,13 @@ Thou seemest to be engaged in crossing (the river of life) with thy hands.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव कर्मवन्नु माडुवुदरिंद अथवा माडदे इरुवुदरिंद ज्ञान मार्गदल्लि प्रवृत्तनागबहुदु ऎंदु तिळिदिल्ल. आदुदरिंद याव कार्यवन्नु माडबेकॆंदु निश्चयिसलारदागिद्देवॆ. नीनु अदर कुरितु हेळबेकु. [^bmr_12_276_276_3]
+
+[^bmr_12_276_276_3]: स्यात्कार्याणामविशेषतः (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +251,11 @@ Thou seemest to be engaged in crossing (the river of life) with thy hands.
 <details><summary>Ganguli</summary>
 
 Thou seemest to be always free from sorrow and exceedingly cheerful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन्! सर्व आश्रमगळू प्रत्येक प्रत्येक आचारगळन्नु तोरिसुत्तवॆ. इदु श्रेयस्करवादुदु इदु श्रेयस्करवादुदु ऎंदु नाना प्रकारवागि बोधिसुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -232,6 +283,11 @@ Thou seemest to be always free from sorrow and exceedingly cheerful.
 I do not see that thou hast the least anxiety.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरू ताविरुव आश्रमवे श्रेष्ठवॆंदु तिळिदिरुत्तारॆ. मत्तु शास्त्रगळू कूड ऎल्ल आश्रमगळू श्रेष्ठवॆंदे हेळुत्तवॆ. आदरॆ निजवाद श्रेयस्कर मार्गवु यावुदु ऎन्नुवुदन्नु तिळियलारदागिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्तु विप्रस्थितान्‌ दृष्ट्वा शास्त्रैः शास्त्राभिनन्दिनः।  
@@ -251,6 +307,11 @@ I do not see that thou hast the least anxiety.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शास्त्रवु ऒंदे आगिद्दरॆ श्रेयस्सन्नु हॊंदुव उपायवू अदरिंद व्यक्तवागुत्तित्तु. शास्त्रगळु अनेकवागिरुवुदरिंद श्रेयस्सिन मार्गवु रहस्यवागिये उळिदुबिट्टिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -275,6 +336,11 @@ I do not see that thou hast the least anxiety.
 <details><summary>Ganguli</summary>
 
 Thou art always content and happy and thou seemest to sport (in felicity) like a child.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भो! आदुदरिंद श्रेयस्सिन मार्गवु ऎल्लियो बॆरॆतुहोगिदॆयॆंदु ननगन्निसुत्तदॆ. नीनु ननगॆ दयमाडि श्रेयस्साधनॆय उपायवन्नु हेळु. नानु निन्न शिष्यनागिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -302,6 +368,11 @@ Thou art always content and happy and thou seemest to sport (in felicity) like a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “अय्या गालव! आश्रमगळु नाल्कु मत्तु अवुगळु बेरॆ बेरॆयॆंदु संकल्पिसिद्दारॆ. नीनु ज्ञानवन्नाश्रयिसि आ ऎल्ल आश्रमगळन्नू यथार्थरूपदल्लि परिशीलिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्रमास्तात चत्वारो यथासंकल्पिताः पृथक्।  
@@ -327,6 +398,11 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 [^g12_12_287_3_n1]
 
 [^g12_12_287_3_n1]: i.e., in even thy direst distress thou dependest on thyself. To cross the fearful river of life without a raft and with the aid of only one's bare arms implies great self-dependence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आया आश्रमगळिगॆ गुणयुक्तवाद याव धर्मगळन्नु हेळिद्दारो अवॆल्लक्कू प्रत्येक प्रत्येक अस्तित्वविदॆ. ई विषयवन्नु नीनु मनगाणु. साधारणवागि आश्रमधर्मगळल्लिरुव निजतत्त्ववन्नु तिळिदुकॊंडिरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -360,6 +436,13 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 "Samanga said, 'O giver of honours, I know the truth about the Past, the Present, and the Future. Hence I never become cheerless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ तत्त्वज्ञरु आश्रमधर्मगळ परमतत्त्ववन्नु चॆन्नागि तिळिदुकॊंडिरुत्तारॆ. श्रेयस्करवादुदु यावुदो अदु यावागलू संशयरहितवागिये इरुत्तदॆ. [^bmr_12_276_276_4]
+
+[^bmr_12_276_276_4]: अन्येऽपश्यंस्तथा (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न यान्ति चैव ते सम्यगभिप्रेतमसंशयम्।  
@@ -384,6 +467,11 @@ _नारदजीने कहा—_ तात! आश्रम चार ह
 <details><summary>Ganguli</summary>
 
 I know also what the beginning of acts is in this world, what the accession of their fruits, and how varied are those fruits.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मित्ररिगॆ अनुग्रहवन्नु तोरुवुदु, शत्रुगळन्नु निग्रहिसुवुदु, धर्म-अर्थ-कामगळन्नु संग्रहिसुवुदु – इवु श्रेयस्करवॆंदु मनीषिणरु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -415,6 +503,11 @@ I know also what the beginning of acts is in this world, what the accession of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पापकर्मगळिंद निवृत्तिहॊंदुवुदु, सततवू पुण्यशीलनागिरुवुदु, सत्पुरुषर सहवासदल्लिरुवुदु मत्तु सदाचारगळन्नु पालिसुवुदु – इवु निस्संशयवागियू श्रेयवादवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवृत्तिः कर्मणः पापात् सततं पुण्यशीलता।  
@@ -444,6 +537,11 @@ I know also what the beginning of acts is in this world, what the accession of t
 <details><summary>Ganguli</summary>
 
 Hence I never yield to sorrow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळल्लि मृदुत्व, व्यवहारगळल्लि सरळतॆ, मधुर मातुगळन्नाडुवुदु – इवॆल्लवू श्रेयस्करवॆन्नुवुदरल्लि संशयवे इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -477,6 +575,11 @@ Hence I never yield to sorrow.
 Behold, the illiterate, the destitute, the prosperous, O Narada, the blind, idiots and madmen, and ourselves also, all live.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळिगॆ, पितृगळिगॆ मत्तु अतिथिगळिगॆ सल्लबेकादुदन्नु नीडुवुदु, भृत्यरन्नु त्यजिसदे इरुवुदु – इवु श्रेयस्करवादवुगळु ऎन्नुवुदरल्लि संशयवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवतेभ्यः पितृभ्यश्च संविभागोऽतिथिष्वपि ।  
@@ -502,6 +605,11 @@ Behold, the illiterate, the destitute, the prosperous, O Narada, the blind, idio
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्यवचनवु श्रेयस्करवु. आदरॆ सत्यवन्नु तिळियुवुदु दुष्करवु. प्राणिगळिगॆ अत्यंत हितवादुदु यावुदो अदे सत्यवॆंदु नानु हेळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -532,6 +640,13 @@ Behold, the illiterate, the destitute, the prosperous, O Narada, the blind, idio
 <details><summary>Ganguli</summary>
 
 These live by virtue of their acts of past lives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अहंकारद त्याग, इच्छॆ-अनुरागगळ निग्रह, संतोष मत्तु एकांतवास – इवु निश्चित श्रेयकारकगळॆंदु हेळुत्तारॆ. [^bmr_12_276_276_5]
+
+[^bmr_12_276_276_5]: प्रमादस्य (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -565,6 +680,13 @@ These live by virtue of their acts of past lives.
 The very deities, who exist freed from diseases, exist (in that state) by virtue of their past acts. The strong and the weak, all, live by virtue of past acts. It is fitting, therefore, that thou shouldst hold us in esteem.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मपूर्वकवागि वेद-वेदांगगळ अध्ययन, विद्यॆगागि जिज्ञासॆ – इवु निःसंशयवागियू श्रेयस्करवादवु. [^bmr_12_276_276_6]
+
+[^bmr_12_276_276_6]: ज्ञानार्थानां (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मेण वेदाध्ययनं वेदान्तानां तथैव च।  
@@ -588,6 +710,11 @@ The very deities, who exist freed from diseases, exist (in that state) by virtue
 <details><summary>Ganguli</summary>
 
 The owners of thousands live.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! श्रेयस्सन्नु बयसुववनु केवल शब्द-रूप-रस-स्पर्श-गंधगळन्नु मितिमीरि सेविसबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -617,6 +744,11 @@ The owners of thousands live.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+श्रेयस्सन्नु बयसुववनु रात्रि संचरिसुवुदन्नु, हगलिनल्लि निद्दॆमाडुवुदन्नु, आलस्य, चाडिकोरतन, मद, अतियोग मत्तु अयोग इवुगळन्नु परित्यजिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नक्तंचर्यां दिवास्वप्नमालस्यं पैशुनं मदम्।  
@@ -644,6 +776,15 @@ The owners of thousands live.
 The owners of hundreds also live.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पररन्नु निंदिसि तन्न श्रेष्ठतॆयन्नु ऊर्जित गॊळिसिकॊळ्ळबारदु. इतररिगिंत तन्नल्लिरुव उत्कर्षतॆयन्नु स्वगुणगळिंदले तोरिसिकॊडबेकु. [^bmr_12_276_276_7]
+
+[^bmr_12_276_276_7]: आत्मोत्कर्षं (भारत दर्शन).
+
+निर्गुणिगळे हॆच्चागि तम्मन्नु  संभावितरॆंदु प्रशंसॆमाडिकॊळ्ळुत्तारॆ मत्तु अन्य गुणवंतरन्नु दोषारोपणॆगळिंद कॆळक्कॆ तळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मोत्कर्षं न मार्गेत परेषां परिनिन्दया।  
@@ -665,6 +806,11 @@ The owners of hundreds also live.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाजनरु तम्मन्नु निंदिसदे इरुवुदरिंद स्वाभिमानदिंद दर्पितराद गुणहीनरु महाजनरिगिंतलू तावु अधिकरॆंदु भाविसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -689,6 +835,11 @@ The owners of hundreds also live.
 <details><summary>Ganguli</summary>
 
 They that are overwhelmed with sorrow live.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ यार निंदॆयन्नू माडदे आत्मप्रशंसॆयन्नू माडिकॊळ्ळदे उत्तमगुणसंपन्ननागिरुव विद्वांसनु महा यशस्सन्नु हॊंदिये हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -716,6 +867,11 @@ They that are overwhelmed with sorrow live.
 Behold, we too are living! When we, O Narada, do not give way to grief, what can the practice of the duties (of religion) or the observance of (religious) acts do to us? And since all joys and sorrows also are not unending, they are, therefore, unable to agitate us at all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पवित्रवाद मत्तु सुमनोहर हूवुगळु याव मातन्नू आडदे सुंगधवन्नु बीरुत्तवॆ. निर्मल भानुवू हागॆये अंबरदल्लिद्दुकॊंडु प्रकाशवन्नीयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अब्रुवन् वाति सुरभिर्गन्धः सुमनसां शुचिः।  
@@ -735,6 +891,11 @@ Behold, we too are living! When we, O Narada, do not give way to grief, what can
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवे मॊदलाद बुद्धियिल्लद अनेक वस्तुगळू लोकदल्लि यशस्सिनिंद प्रज्वलिसुत्तवॆ. आदरॆ अवुगळु तम्मल्लिरुव गुणगळ विषयवागि एनन्नू हेळिकॊळ्ळुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -756,6 +917,11 @@ Behold, we too are living! When we, O Narada, do not give way to grief, what can
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+केवल आत्मप्रशंसॆयिंद मूर्खनु लोकदल्लि बॆळगुवुदिल्ल. अदे विद्वांसनु गुहॆयल्लि अडगिकॊंडिद्दरू लोकविख्यातनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न लोके दीप्यते मूर्खः केवलात्मप्रशंसया।  
@@ -775,6 +941,11 @@ Behold, we too are living! When we, O Narada, do not give way to grief, what can
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆट्ट मातन्नु ऎष्टे गट्टियागि हेळिदरू अदु करगिहोगुत्तदॆ. ऒळ्ळॆय मातन्नु मॆल्लगॆ हेळिदरू अदु लोकगळल्लि बॆळगुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -796,6 +967,13 @@ Behold, we too are living! When we, O Narada, do not give way to grief, what can
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सूर्यनु सूर्यकांत मणिय मूलक तन्न दिव्य रूपवन्नु हेगॆ प्रकटपडिसुत्तानो हागॆ गर्विष्ठ मूढराडुव अनेक मातुगळु अवर अंतःकरणवन्नु हॊरपडिसुत्तवॆ. [^bmr_12_276_276_8]
+
+[^bmr_12_276_276_8]: दर्शयत्यंतरात्मानमग्निरूपमिवांशुमान्।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मूढानामवलिप्तानामसारं भाषितं बहु ।  
@@ -815,6 +993,11 @@ Behold, we too are living! When we, O Narada, do not give way to grief, what can
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई ऎल्ल कारणगळिंदले बेरॆ बेरॆ विधगळल्लि प्रज्ञॆयन्नु हुडुकुत्तिरुत्तारॆ. प्रज्ञालाभवे भूतगळिगॆ उत्तमवॆंदु ननगन्निसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -839,6 +1022,11 @@ Behold, we too are living! When we, O Narada, do not give way to grief, what can
 <details><summary>Ganguli</summary>
 
 That for which men are said to be wise, indeed, the very root of wisdom, is the freedom of the senses from error. It is the senses that yield to error and grief. One whose senses are subject to error can never be said to have attained wisdom. That pride which is indulged in by a man subject to error is only a form of the error to which he is subject. As regards the man of error, he has neither this world nor the next. It should be remembered that griefs do not last for ever and that happiness cannot be had always. Worldly life with all its vicissitudes and painful incidents, one like me would never adopt. Such a one would not care for desirable objects of enjoyments, and would not think at all of the happiness their possession may bring about, or, indeed, of the griefs that present themselves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मेधावियु ज्ञानवंतनागिद्दरू प्रश्नॆमाडद यारिगू उपदेशिसबारदु. न्याय सम्मतवल्लद रीतियल्लि अथवा अपहास्यक्कागि प्रश्निसिदरू जडनंतॆ सुम्मनॆ कुळितुकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -866,6 +1054,11 @@ That for which men are said to be wise, indeed, the very root of wisdom, is the 
 One capable of resting on one's own self would never covet the possessions of others; would not think of gains unacquired, would not feel delighted at the acquisition of even immense wealth; and would not yield to sorrow at the loss of wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु यावागलू धर्मनित्य साधुगळ मध्यॆ, स्वधर्म निरतराद उदारिगळ मध्यॆ वासिसलु बयसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वासं परीक्षेत धर्मनित्येषु साधुषु।  
@@ -891,6 +1084,11 @@ One capable of resting on one's own self would never covet the possessions of ot
 Neither friends, nor wealth, nor high birth, nor scriptural learning, nor mantras, nor energy, can succeed in rescuing one from sorrow in the next world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नाल्कु वर्णगळ धर्मगळु संकरवागुवल्लि श्रेयोर्थियु ऎंदू वासिसबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्णां यत्र वर्णानां धर्मव्यतिकरो भवेत्।  
@@ -910,6 +1108,11 @@ Neither friends, nor wealth, nor high birth, nor scriptural learning, nor mantra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लि यावुदे काम्यकर्मवन्नु आरंभिसद मत्तु दॊरकिद्दुदरल्लिये जीवनवन्नु निर्वहिसुववनू कूड पुण्यपुरुषर जॊतॆ वासिसुत्तिद्दरॆ पुण्यवन्नू पापिष्ठर जॊतॆ वासिसुत्तिद्दरॆ पापवन्नू हॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -931,6 +1134,11 @@ Neither friends, nor wealth, nor high birth, nor scriptural learning, nor mantra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीरु, अग्नि मत्तु चंद्रर संसर्गदिंद हेगॆ शीत, उष्ण मत्तु सुखस्पर्शगळ अनुभववागुत्तवॆयो हागॆ पुण्यवंतर संसर्गदिंद पुण्यवू पापिष्ठर संसर्गदिंद पापवू उंटागुवुदन्नु नोडुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपामग्नेस्तथेन्दोश्च स्पर्शं वेदयते यथा।  
@@ -950,6 +1158,11 @@ Neither friends, nor wealth, nor high birth, nor scriptural learning, nor mantra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यज्ञशेषवन्नु भुंजिसुववरु अन्नवन्नु इंद्रियविषयवन्नागि काणदे प्रसादबुद्धियिंद निर्लिप्तरागि सेविसुत्तारॆ. आदरॆ अन्नवन्नु इंद्रियविषयवन्नागि सेविसुववरु कर्मगळिगॆ गुरियागुत्तारॆंदु तिळि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -977,6 +1190,11 @@ Neither friends, nor wealth, nor high birth, nor scriptural learning, nor mantra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनादर मत्तु अन्यायपूर्वकवागि प्रश्निसुत्तिरुववरिगॆ ब्राह्मणनु धर्मवन्नु उपदेशिसुत्तिद्दरॆ बुद्धिवंतनादवनु ऒडनॆये आ स्थळवन्नु त्यजिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्रागमयमानानामसत्कारेण पृच्छताम् ।  
@@ -996,6 +1214,11 @@ Neither friends, nor wealth, nor high birth, nor scriptural learning, nor mantra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गुरुशिष्यर व्यवहारवु सुव्यवस्थितवागिरुव मत्तु शास्त्रसम्मतवागिरुव स्थळवन्नु यारु ताने परित्यजिसुत्तारॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1020,6 +1243,11 @@ Neither friends, nor wealth, nor high birth, nor scriptural learning, nor mantra
 <details><summary>Ganguli</summary>
 
 It is only by conduct that one can attain to felicity there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याव आधारवू इल्लदे विद्वांसर मेलॆ निश्चित रूपदल्लि दोषारोपगळन्नु माडुव देशदल्लि आत्मगौरववन्नुळिसिकॊंडिरलु इच्छिसुव याव पंडितनु ताने वासमाडिकॊंडिरुत्तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1047,6 +1275,11 @@ It is only by conduct that one can attain to felicity there.
 The Understanding of the man unconversant with Yoga can never be directed towards Emancipation. One unconversant with Yoga can never have happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्ममार्गवन्नु बयसुव यारुताने - लुब्धरु प्रायशः धर्मद ऎल्ल कट्टुपाडुगळन्नू मुरिदिरुव देशवन्नु – सॆरगिगॆ बॆंकि तागिदॊडने उट्टिरुव वस्त्रवन्ने कित्तु बिसाडुवंतॆ –परित्यजिसदे इरुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र संलोडिता लुब्धैः प्रायशो धर्मसेतवः।  
@@ -1066,6 +1299,11 @@ The Understanding of the man unconversant with Yoga can never be directed toward
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ शंकॆयिल्लदे मत्सररहितरागि धर्मवन्नु पालिसुत्तिरुव पुण्यशील साधुजनर समीप वासिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1087,6 +1325,11 @@ The Understanding of the man unconversant with Yoga can never be directed toward
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हणद सलुवागि धर्माचरणॆयन्नु माडुववरु इरुवल्लि यावागलू यावुदे कारणक्कू वासिसबारदु. एकॆंदरॆ अंथवरु पापकृतजनरागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्ममर्थनिमित्तं च चरेयुर्यत्र मानवाः।  
@@ -1106,6 +1349,11 @@ The Understanding of the man unconversant with Yoga can never be directed toward
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पापकर्मदिंदले जनरु जीवन नडॆसुत्तिरुव स्थळवन्नु – हावु हॊक्किरुव मनॆयन्नु बिट्टोडुवंतॆ – बेग दूर होगिबिडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1132,6 +1380,11 @@ The Understanding of the man unconversant with Yoga can never be directed toward
 Patience and the resolution to cast off sorrow, these two indicate the advent of happiness. Anything agreeable leads to pleasure. Pleasure induces pride. Pride, again, is productive of sorrow. For these reasons, I avoid all these.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न कल्याणवन्नु बयसुववनु - याव पापकर्मद फलदिंद मंचद मेलॆ मलगि दुःख पडबेकागुवुदो अंथह पापकर्मवन्नु - मॊदलिनिंदलू माडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन खट्‌वां समारूढः कर्मणानुशयी भवेत्।  
@@ -1151,6 +1404,11 @@ Patience and the resolution to cast off sorrow, these two indicate the advent of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि राज मत्तु राजपुरुषरु - कुटुंबदवरु मत्तु ब्राह्मणरु ऊट माडुव मॊदले - ऊटमाडुत्तारो आ राज्यवन्नु बुद्धिवंतनादवनु अवश्यवागि त्यजिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1177,6 +1435,11 @@ Patience and the resolution to cast off sorrow, these two indicate the advent of
 Grief, Fear, Pride,--these that stupefy the heart,--and also Pleasure and Pain, I behold as (an unconcerned) witness since my body is endued with life and moves about.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि याजन-अध्यापनगळल्लि तॊडगिरुव धर्मनित्य सनातन श्रोत्रीयरु मॊदलु ऊटमाडुत्तारो आ राष्ट्रदल्लि अवश्यवागि वासिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रोत्रियास्त्वग्रभोक्तारो धर्मनित्याः सनातनाः ।  
@@ -1196,6 +1459,11 @@ Grief, Fear, Pride,--these that stupefy the heart,--and also Pleasure and Pain, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि स्वाहाकार (अग्निहोत्र), स्वधाकार (श्राद्धकर्म), मत्तु वषट्कार (यज्ञकर्म)गळु चॆन्नागि अनुष्ठानगॊळ्ळुत्तवॆयो मत्तु निरंतरवागि नडॆयुत्तवॆयो आ देशदल्लि एनू विचार माडदे वासिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1222,6 +1490,11 @@ Grief, Fear, Pride,--these that stupefy the heart,--and also Pleasure and Pain, 
 Casting off both wealth and pleasure, and thirst and error, I wander over the earth, freed from grief and every kind of anxiety of heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि ब्राह्मणरु वृत्तियन्नु कळॆदुकॊंडु अशुचियागि कंडुबरुत्तारो आ राष्ट्रवन्नु – अदु हत्तिरदल्ले इद्दरू - विषवन्नु त्यजिसुवंतॆ त्यजिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशुचीन्‌ यत्र पश्येत ब्राह्मणान् वृत्तिकर्शितान्।  
@@ -1241,6 +1514,11 @@ Casting off both wealth and pleasure, and thirst and error, I wander over the ea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि स्वस्थचित्त जनरु सत्पुरुषरन्नु प्रीतियिंद करॆदु अवरु याचिसदे इद्दरू पुरस्करिसि नीडुत्तारो आ देशदल्लि जितेंद्रिय साधकनु कृतकृत्यनागि वासिसबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1265,6 +1543,11 @@ Casting off both wealth and pleasure, and thirst and error, I wander over the ea
 <details><summary>Ganguli</summary>
 
 Like one that has drunk nectar I have no fear, here or hereafter, of death, or iniquity, or cupidity, or anything of that kind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि उद्धतरिगॆ शिक्षॆयागुत्तदॆयो मत्तु कृतात्मरिगॆ सत्कारवागुत्तदॆयो अल्लि पुण्यशील साधुगळ मध्यॆ वासिसि संचरिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1298,6 +1581,11 @@ Like one that has drunk nectar I have no fear, here or hereafter, of death, or i
 I have acquired this knowledge, O Brahmana, as the result of my severe and indestructible penances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जितेंद्रियर मेलॆ कोपगॊळ्ळुव, साधुजनर मेलॆ दुराचारवन्नॆसगुव, उद्धत लुब्धजनरिगॆ कठिण शिक्षॆयन्नु विधिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपसृष्टेषु दान्तेषु दुराचारेषु साधुषु।  
@@ -1318,6 +1606,13 @@ I have acquired this knowledge, O Brahmana, as the result of my severe and indes
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि राजनु धर्मनित्यनागिद्दु राज्यद पर्युपासनॆयन्नु माडुत्तानो मत्तु समस्तकामनॆगळिगॆ अधिपतियागिद्दू विषयभोगगळिंद विमुक्तनागिद्दानो अल्लि एनन्नू विचारमाडदे वासिसबेकु. [^bmr_12_276_276_9]
+
+[^bmr_12_276_276_9]: राज्यं धर्मेण पालयेत्।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र राजा धर्मनित्यो राज्यं धर्मेण पालयेत्।  
@@ -1337,6 +1632,13 @@ I have acquired this knowledge, O Brahmana, as the result of my severe and indes
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ राजन शीलवु हेगिरुत्तदॆयो राष्ट्रद सर्वनिवासिगळ शीलवू हागॆये इरुत्तदॆ. अंतह राजनु तानु मात्र श्रेयस्सन्नु पडॆयदे प्रजॆगळन्नू श्रेयस्सिगॆ भागिगळन्नागि माडुत्तानॆ. [^bmr_12_276_276_10]
+
+[^bmr_12_276_276_10]: यथाशीला (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1375,6 +1677,11 @@ It is for this reason, O Narada, that grief, even when it comes to me, does not 
 [^g12_12_287_4_n6]: The first word is read either as bhavatmakam or bhavatmakam. The first means samsararupam; the second, drisyatmakam.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! नीनु केळिदंतॆ श्रेयवादुदन्नु उदाहरिसिद्देनॆ. आत्मद श्रेयस्सिगॆ प्रधानवाद ऎल्लवन्नू वर्णिसलु शक्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृच्छतस्ते मया तात श्रेय एतदुदाहृतम्।  
@@ -1402,6 +1709,11 @@ It is for this reason, O Narada, that grief, even when it comes to me, does not 
 [^g12_12_287_4_n7]: I am obliged to behold them because I am a living being having a body, but then I behold them as an unconcerned witness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नडॆदुकॊंडु प्राणिगळ हितदल्लिये आसक्तनागिरुववनिगॆ अदरिंदले विपुल श्रेयस्सु प्रत्यक्षवागि उंटागुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं प्रवर्तमानस्य वृत्तिं प्राणिहितात्मनः।  
@@ -1411,6 +1723,11 @@ It is for this reason, O Narada, that grief, even when it comes to me, does not 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो इस प्रकारकी वृत्तिसे रहकर जीविका चलाता है और प्राणियोंके हितमें मन लगाये रहता है, उस पुरुषको स्वधर्मरूप तपके अनुष्ठानसे इस लोकमें ही परम कल्याणकी प्रत्यक्ष उपलब्धि हो जायगी॥५९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि श्रेयोवाचिक ऎन्नुव इन्नूराऎप्पत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

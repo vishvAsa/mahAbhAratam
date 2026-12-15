@@ -14,6 +14,11 @@ title_full = "341 भगवान् श्रीकृष्णका अर्
 
 भगवान् श्रीकृष्णका अर्जुनको अपने प्रभावका वर्णन करते हुए अपने नामोंकी व्युत्पत्ति एवं माहात्म्य बताना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ तन्न नामगळ अर्थवन्नु तिळिसिदुदु (1-53).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "341 भगवान् श्रीकृष्णका अर्
 <details><summary>Ganguli</summary>
 
 Saunaka said, How is that illustrious god, viz., the puissant Narayana who is fully conversant with the Vedas and their branches, at once the doer and the enjoyer of sacrifices? Endued with forgiveness, he has adopted, again, the religion of Nivritti (abstention). Indeed, it is that holy and puissant one who has himself ordained the duties of Nivritti. Why then has he made many of the deities the takers of shares in sacrifices which, of course, are all due to the disposition of Pravritti? Why has he again created some with a contrary disposition, for they follow the ordinances of the religion of abstention? Do thou O Suta, dispel this doubt, of ours.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “भगवन्! शिष्यसहित व्यासनु मधुसूदननन्नु विविध नामगळिंद स्तोत्रमाडिदनु. आ प्रजापतिपति हरिय नामगळ शब्धार्थगळन्नु ननगॆ हेळबेकु. अदन्नु केळि शरत्कालद चंद्रनंतॆ निर्मलनागुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -63,6 +73,11 @@ _जनमेजयने कहा—_ भगवन्! शिष्यों�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! हरि विभुवु प्रसन्नात्मनागि फल्गुननिगॆ तन्न गुण-कर्मगळिंद हुट्टिद नामगळ निरुक्तवन्नु हेगॆ तिळिसिद्दनो अदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन् यथाऽऽचष्ट फाल्गुनस्य हरिः प्रभुः।  
@@ -86,6 +101,11 @@ _वैशम्पायनजीने कहा—_ राजन्! भग�
 <details><summary>Ganguli</summary>
 
 This doubt seems to be eternal and is connected with a great mystery.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! महात्म केशवन नामकीर्तनॆगळ कुरितु परवीरह फल्गुननु केळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -128,6 +148,11 @@ Sauti said, O excellent Saunaka, I shall recite to thee what Vaisampayana, the d
 Janamejaya said, "The whole world of Beings, with Brahma, the deities, the Asuras and human beings, are seen to be deeply attached to actions which have been said to be productive of prosperity. Emancipation has, O regenerate one, been said by thee to be the highest felicity and to consist of the cessation of existence. They who, being divested of both merit and demerit, become emancipate, succeed, we hear, in entering the great God of a thousand rays. It seems to be, O Brahmana, that the eternal religion of Emancipation is exceedingly difficult of observance. Turning away from it, all the deities have become enjoyers of the libations of clarified butter poured with mantras on sacrificial fires and other offerings presented to them by the same or similar means. Then, again, Brahman, and Rudra, the puissant Sakra the slayer of Vala, Surya, Chandramas (the Lord of the stars), the Wind-god, the Deity of fire, the Deity of the Waters, Infinite Space (as living Being), the Universe too (as a conscious agent), and the rest of the denizens of heaven,--they, it seems, are ignorant of the way of securing annihilation of conscious existence, that is capable of being brought about by self-realisation. Hence, perhaps, they have not be taken themselves to the path that is certain, indestructible, and immutable. Hence perhaps, turning away from that path they have adopted the religion of Pravritti which leads to conscious existence that is measured by time. This, indeed, is one great fault that attaches to those that are wedded to actions, for all their rewards are terminable. This doubt, O regenerate one, is planted in my heart like a dagger. Remove it out by reciting to me some discourses of old on this topic. Great is my curiosity to listen to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “भगवन्! भूतभव्येश! सर्वभूतगळ सृष्टिकर्त! अव्यय! लोकधाम! जगन्नाथ! लोकगळिगॆ अभयप्रद! देव! महर्षिगळु निन्नन्नु याव याव नामगळिंद संकीर्तन माडुत्तारो मत्तु पुराण मत्तु वेदगळल्लि निन्न कर्मानुसारवागि याव गुह्य नामगळिवॆयो अवुगळ शब्धार्थगळन्नु निन्निंद केळबयसुत्तेनॆ. केशव! प्रभो! निन्नन्नु बिट्टरॆ निन्न दिव्यनामगळ व्याख्यानवन्नु बेरॆ यारू माडलाररु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् भूतभव्येश सर्वभूतसृगव्यय ।  
@@ -159,6 +184,11 @@ _अर्जुन बोले—_ भूत, वर्तमान और भ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+श्रीभगवंतनु हेळिदनु: “अर्जुन! ऋग्यजुस्सामाथर्वणवेदगळल्लियू, पुराणगळल्लियू, उपनिषत्तुगळल्लियू, ज्योतिःशास्त्रदल्लियू, सांख्ययोगशास्त्रगळल्लियू मत्तु हागॆये आयुर्वेददल्लियू महर्षिगळु नन्नन्नु अनेक नामगळिंद स्तुतिसिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋग्वेदे सयजुर्वेदे तथैवाथर्वसामसु ।  
@@ -188,6 +218,11 @@ For what reason, O regenerate one, have the deities been said to be takers of th
 [^g12_12_341_3_n1]: Atmanah parinirmitam pralayam means that destruction or cessation of existences which is brought about by self-realization. What the king says here is,--If the religion of Nivritti be so superior in consequence of its superior end, why is it that the deities who are all superior to us did not pursue it? Were they ignorant of the method by which Emancipation is attainable? Were they ignorant of the means by which to win cessation of existence? K. P. Singha renders the verse correctly. The Burdwan translator misunderstands it although he repeats the exact words of the second foot of the second line.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! अवुगळल्लि कॆलवु नामगळु नन्न गुणगळिंदागि हुट्टिकॊंडिवॆ. इन्नु कॆलवु नन्न कर्मगळिंदागि हुट्टिकॊंडिवॆ. नन्न कर्मगळिगॆ संबंधिसिदंतॆ ननगॆ ऒदगिद नामगळ शब्दार्थवन्नु हेळुव नन्नन्नु एकाग्रचित्तनागि केळु. अय्या! हिंदिनिंदलू नीनु नन्न अर्धशरीरियॆंदे प्रसिद्धनागिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गौणानि तत्र नामानि कर्मजानि च कानिचित्।  
@@ -212,6 +247,11 @@ For what reason, O regenerate one, have the deities been said to be takers of th
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "The question thou has asked me, O ruler of men, relates to a deep mystery. No man that has not undergone penances, and that is not acquainted with the Puranas, can speedily answer it. I shall, however, answer thee by reciting to thee what my preceptor the Island-born Krishna, otherwise called Vyasa, the great Rishi who has classified the Vedas, had said unto us on a former occasion when questioned by us. Sumanta, and Jaimini, and Paila of firm vows, and myself numbering the fourth, and Suka forming the fifth, were disciples of the illustrious Vyasa. We numbering five in all, endued with self-restraint and purity of observances, had completely subjugated wrath and controlled our senses. Our preceptor used to teach us the Vedas, having the Mahabharata for their fifth. Once on a time, while we were engaged in studying the Vedas on the breast of that foremost of mountains, viz., the delightful Meru, inhabited by Siddhas and Charanas, this very doubt arose in our minds that has been expressed by thee today. We, therefore, questioned our preceptor about It. It heard the answer that our preceptor made. I shall now recite that answer to thee, O Bharata. Hearing these words that were addressed to him by his disciples that dispeller of all kinds of darkness represented by ignorance, viz., the blessed Vyasa, the son of Parasara, said these words: have undergone very severe, in fact, the austerest of penances. Ye best of men, I am fully conversant with the Past, the Present, and the Future. In consequence of those penances of mine and of the restraint under which I kept my senses while I dwelt on the shores of the Ocean of milk, Narayana became gratified with me. As the result of the great God's gratification, this omniscience with respect to the Past, the Present, and the Future, that was desired by me, arose in my mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महायशोवंतनू, देहिगळ परमात्मनू, विश्वनू, निर्गुणनू, गुणात्मनू आद नारायणनिगॆ नमस्करिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -240,6 +280,11 @@ Vaisampayana said, "The question thou has asked me, O ruler of men, relates to a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यार प्रसन्नतॆयिंद ब्रह्मनु हुट्टिदनो मत्तु यार क्रोधदिंद रुद्रनु जनिसिदनो अवने सर्व स्थावर चरगळ योनि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -271,6 +316,11 @@ Vaisampayana said, "The question thou has asked me, O ruler of men, relates to a
 <details><summary>Ganguli</summary>
 
 Listen now to me as I discourse to you, in due order, on this great doubt that has disturbed your minds. I have, with the eye of knowledge, beheld all that occurred in the beginning of the Kalpa.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्त्ववतरल्लि श्रेष्ठ! यार सत्त्ववु अष्टादशगुणगळिंद परिपूर्णवागिरुवुदो अवनु परा प्रकृतियु. योगधारिणियागि ई महियन्नु धरिसिद्दानॆ. ऋत, सत्य, अमर, अजयनाद इवनु लोकगळ आत्मनॆंदु तिळियल्पट्टिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -312,6 +362,11 @@ He whom both the Sankhyas and those conversant with Yoga call by the name of Par
 that have sprung from Ahankara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिंदले सृष्टि-प्रलय कारर्यगळु नडॆयुत्तवॆ. अवने यज्ञ, यज्ञवु यारिगिदॆयोअ वनु. अवने पुराण पुरुष विराट्. लोकगळ उत्पत्ति-लयगळिगॆ कारणनाद अवनन्नु अनिरुद्ध ऎंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् सर्वाः प्रवर्तन्ते सर्गप्रलयविक्रियाः।  
@@ -343,6 +398,11 @@ that have sprung from Ahankara.
 <details><summary>Ganguli</summary>
 
 Having created the Mahabhutas (five in number), he then created their attributes. Combining the Mahabhutas, he then created diverse embodied Being. Listen to me as I recount them to you. Marichi, Angiras, Atri, Pulastya, Pulaha, Kratu, the high-souled Vasishtha, and the Self-born Mann, these should be known as the eight Prakritis. Upon these rest all the worlds. Then the Grandsire of all the world, viz., Brahman, created, for the fulfilment of all creatures, the Vedas with all their branches, as also the Sacrifices with their limbs. From these eight Prakritis have sprung this vast universe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पद्मनिभेक्षण! ब्रह्मन रात्रियु कळॆदु हगलु प्राप्तवादाग अनिरुद्धन प्रसाददिंद पद्मवॊंदु प्रादुर्भविसितु. अवन प्रसाददिंदले आ ब्रह्मनु अल्लि समुद्भविसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -379,6 +439,11 @@ Having created the Mahabhutas (five in number), he then created their attributes
 Then sprang Rudra from the principle of wrath, starting into life, he created ten others that were like him. These eleven Rudras are called by name of Vikara-Purushas. The Rudras, the (eight) Prakritis, and the several celestial Rishis, having started into life, approached Brahman with the object of upholding the universe and its operations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हगलु कळॆदॊडनॆये क्रोधाविष्टनाद ब्रह्म देवन हणॆयिंद लोसंहारकारक रुद्रनु हुट्टिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अह्नः क्षये ललाटाच्च सुतो देवस्य वै तथा।  
@@ -404,6 +469,11 @@ Then sprang Rudra from the principle of wrath, starting into life, he created te
 <details><summary>Ganguli</summary>
 
 Addressing the Grandsire, they said, We have been created, O holy one, by thee, O thou of great puissance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवरिब्बरू विबुधरल्लि श्रेष्ठरु. ऒब्बनु प्रसाददिंद मत्तु इन्नॊब्बनु क्रोधदिंद हुट्टिदवरु. अवन आदेशदंतॆ नडॆयुव अवरिब्बरू सृष्टि-संहारकारकरु. आदरॆ अदरल्लि सर्वप्राणिगळिगॆ वरवन्नु नीडुव अवरु निमित्रमात्र.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -435,6 +505,11 @@ Addressing the Grandsire, they said, We have been created, O holy one, by thee, 
 <details><summary>Ganguli</summary>
 
 Tell each of us, O Grandsire, the respective jurisdiction we shall be vested with.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवेय! कपर्दी, जटिल, मुंड, श्मशानगृहसेवक, उग्रव्रतधर, रुद्र, योगी, त्रिपुरदारुण, दक्षक्रतुहर, भगनेत्र, हरनु युग युगदल्लियू नारायणात्मकनु ऎंदु तिळियबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -482,6 +557,11 @@ What particular jurisdictions have been created by thee for supervising the diff
 "'The blessed and holy one said, Ye deities and Rishis possessed of wealth of asceticism, with Brahman in your company, after according you all welcome, I say unto you these words. I know that is in your hearts. Verily, the thoughts that engage you are for the good of the three worlds. I shall increase your energy and strength investing the same with Pravritti (predilection for acts).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! अदे देवदेव महेश्वरनन्नु पूजिसिदरॆ देव प्रभु नारायणनन्नु पूजिसिदंतॆये आगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारायणात्मको ज्ञेयः पाण्डवेय युगे युगे।  
@@ -514,6 +594,11 @@ What particular jurisdictions have been created by thee for supervising the diff
 <details><summary>Ganguli</summary>
 
 Ye gods, well have you undergone these penances from desire of adoring me. Ye foremost of Beings, enjoy now the excellent fruits of austerities which ye have gone through. This Brahman is the Lord of all the worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडुनंदन! नानु लोकगळ मत्तु विश्वद आत्मनु. आदुदरिंद नन्न आत्मने आगिरुव रुद्रनन्नु नानु पूजिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -549,6 +634,11 @@ Ye gods, well have you undergone these penances from desire of adoring me. Ye fo
 Endued with puissance, he is the Grandsire of all creatures. Ye also are foremost of deities. Do ye all, with concentrated minds perform sacrifices for my glory. In the sacrifices which you will perform, do ye always give me a portion of the sacrificial offerings. I shall then, ye lord of creation, assign to each of you your respective jurisdictions and ordain what will be for your good!"'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ नानु नन्न आत्म ईशान वरद शिवनन्नु अर्चिसदे इद्दरॆ नन्नन्नु यारू पूजिसुवुदिल्ल ऎंदु नन्न भावनॆयागिदॆ. नानु प्रमाणवागि माडुव इदन्नु लोकवु अनुसरिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यहं नार्चयेयं वै ईशानं वरदं शिवम् ॥ २४ ॥  
@@ -582,6 +672,11 @@ Endued with puissance, he is the Grandsire of all creatures. Ye also are foremos
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, "Hearing these words of that God of gods, all those deities and great Rishis and Brahman became filled with such delight that the hair on their bodies stood on its end. They forthwith made arrangements for a sacrifice in honour of Vishnu according to the ordinances laid down in the Vedas. In that sacrifice, Brahman himself dedicated a portion of the offerings to Vishnu. The deities and the celestial Rishis also, after the manner of Brahman, dedicated similar portions each unto the great God. The portions, thus offered with great reverence unto Vishnu, were, in respect of both the measure and the quality of the articles used, according to the ordinances laid down for the Krita age. The deities and the Rishis and Brahman, in that sacrifice, adored the great God as one endued with the complexion of the Sun, as the foremost of Beings, situate beyond the reach of Tamas, vast, pervading all things, the Supreme Lord of all, the giver of boons, and possessed of puissance. Thus adored by them, the boon-giving and great God, invisible and bodiless, addressed those assembled celestials from heaven and said unto them:--"The offerings dedicated by you in this sacrifice have all reached me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रमाणवागिरुवुदन्नु ताने ऎल्लरू पूजिसबेकु. अदक्कागि नानु अवनन्नु पूजिसुत्तेनॆ. अवनन्नु तिळिदवनु नन्नन्नु तिळियुत्तानॆ. अवनन्नु अनुसरिसुववरु नन्नन्नू अनुसरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -624,6 +719,11 @@ Performing sacrifices in every Yuga, with large presents, ye will become enjoyer
 Marichi, Angiras, Atri, Pulastya, Pulaha, Kratu, and Vasishtha,--these seven Rishis have been created by a fiat of the will. These will become the foremost of persons conversant with the Vedas. In fact, they will become the preceptors of the Vedas. They will be wedded to the religion of Pravritti, for they have been intended to devote themselves to the act of procreating offspring. This is the eternal path that I disclose of creatures engaged in acts and observances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! रुद्र मत्तु नारायणरु ऎरडु भागगळागि विभजिसल्पट्टिरुव ऒंदे सत्त्व. इवरु सर्वकर्मगळल्लि व्यक्तिशः नॆलॆसिकॊंडु लोकदल्लि संचरिसुत्तिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुद्रो नारायणश्चैव सत्त्वमेकं द्विधाकृतम्।  
@@ -655,6 +755,11 @@ Marichi, Angiras, Atri, Pulastya, Pulaha, Kratu, and Vasishtha,--these seven Ris
 The puissant Lord who is charged with the creation of all the worlds is called Aniruddha, Sana, Sanatsujata, Sanaka, Sanandana, Sanatkumara, Kapila, and Sanatana numbering the seventh,--these seven Rishis are known as the spiritual sons of Brahman. Their knowledge comes to them of itself (without being dependant on study or exertion).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवनंदन! ननगॆ बेरॆ यारू वरवन्नु कॊडबेकागदिरलि ऎंदु मनसारि योचिसिये नानु पुत्रनिगोस्करवागि अन्न आत्मनाद आ पुराण विश्व ईश्वरनन्नु आराधिसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि मे केनचिद् देयो वरः पाण्डवनन्दन।  
@@ -683,6 +788,11 @@ The puissant Lord who is charged with the creation of all the worlds is called A
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विष्णुवु तन्न आत्मनाद रुद्रन हॊरतागि बेरॆ याव देवतॆगळिगू नमिसुवुदिल्ल. आदुदरिंद अवनन्नु नानु भजिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -717,6 +827,11 @@ The puissant Lord who is charged with the creation of all the worlds is called A
 These seven are wedded to the religion of Nivritti. They are the foremost of all persons conversant with Yoga. They are possessed also of deep knowledge of the Sankhya philosophy. They are preceptors of the scriptures on duty and it is they that introduce the duties of the religion of Nivritti and cause them to flow in the worlds. From Unmanifest (Prakriti) has flowed Consciousness and the three great attributes (of Sattwa, Rajas, and Tamas). Transcending Prakriti is he called Kshetrajna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्म-रुद्ररू, इंद्रनॊंदिगॆ देवतॆगळू ऋषिगळू सुरश्रेष्ठ देव नारायण हरियन्नु अर्चिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सब्रह्मकाः सरुद्राश्च सेन्द्रा देवाः सहर्षिभिः ॥ ३० ॥  
@@ -744,6 +859,11 @@ These seven are wedded to the religion of Nivritti. They are the foremost of all
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! मुंदिन, ईगिरुव मत्तु हिंदिद्द सर्वरिगू विष्णुवु अग्रणियु. नित्य सेव्यनु मत्तु पूज्यनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -776,6 +896,11 @@ These seven are wedded to the religion of Nivritti. They are the foremost of all
 <details><summary>Ganguli</summary>
 
 That Kshetrajna is myself. The path of those that are wedded to Karma emerging out of Ahankara is fraught with return. One cannot, by that path, reach the spot whence there is no return.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! हव्यद शरणद विष्णुविगॆ नमस्करिसु. वरदनिगॆ नमस्करिसु. हव्यकव्यभुजनिगॆ नमस्करिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -813,6 +938,11 @@ That Kshetrajna is myself. The path of those that are wedded to Karma emerging o
 Different creatures have been created with different ends.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न भक्तजनरु चतुर्विधरु ऎंदु निनगॆ तिळिदे इदॆ. अवरल्लि अन्य देवतॆगळल्लदे नन्नन्नोर्वनन्ने भजिसुव एकांतिगळु श्रेष्ठरु. निष्काम कर्मगळन्नु माडुव अवरिगॆ नाने गतियु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्विधा मम जना भक्ता एव हि मे श्रुतम्॥३३॥  
@@ -844,6 +974,11 @@ Different creatures have been created with different ends.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उळिद मूरु बगॆय भक्तरू फलकामिगळु ऎंदे नन्न मत. अवरॆल्लरू स्वर्गदिंद कॆळगॆ बीळुव धर्मवुळ्ळवरागिरुत्तारॆ. आदरॆ ज्ञानियु मात्र श्रेष्ठफलवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये च शिष्टास्त्रयो भक्ताः फलकामा हि ते मताः।  
@@ -869,6 +1004,11 @@ Different creatures have been created with different ends.
 <details><summary>Ganguli</summary>
 
 Some are intended for the path of Pravritti and some for that of Nivritti. According to the path that a creature follows is the reward that he enjoys.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ज्ञानिगळु ब्रह्मनन्नागली, शिवनन्नागली, अन्य याव देवतॆयन्ने सेविसुत्तिद्दरू कडॆयल्लि श्रेष्ठनाद नन्नन्ने सेरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -902,6 +1042,11 @@ This Brahman is the master of all the worlds. Endued with puissance it is he tha
 In the sacrifice that will be performed in that age, animals, after dedication with the aid of sacred mantras, will be slain. As regards Righteousness again, it will lose one quarter; only three quarters thereof will flourish. On the expiration of the Treta will come the mixed Yuga known by the name of Dwapara. In that Yuga, Righteousness will lose two quarters and only two quarters thereof will flourish. Upon the expiration of Dwapara the Yuga that will set in will be called Kali yuga which will come under the influence of Tisya constellation. Righteousness will lose full three quarters. Only a quarter thereof will exist in all places.
 
 "'When the great God said these words, the deities and the celestial Rishis addressed him and said, If only a fourth part of Righteousness is to exist in that age in every place, tell us O holy one, whither shall we then go and what shall we do!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! नीनु मत्तु नानु नर-नारायणरॆंदु विख्यातरागिद्दॆवु. भूभारहरणार्थवागि नावु मनुष्य शरीरवन्नु प्रवेशिसिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -940,6 +1085,11 @@ In the sacrifice that will be performed in that age, animals, after dedication w
 "'The blessed and holy one said, Ye foremost of celestials, ye should, in that age, repair to such places where the Vedas and sacrifices and Penances and Truth and Self-restraint, accompanied by duties fraught with compassion for all creatures, will still continue to flourish. Sin will never be able to touch you at all!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आध्यात्मयोगवन्नु तिळिदिद्देनॆ. नानु यारु मत्तु ऎल्लिंद बंदवनु ऎन्नुवुदन्नू तिळिदिद्देनॆ. निवृत्तिलक्षणनू अभ्युदय धर्मदवनू आगिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानाम्यध्यात्मयोगांश्च योऽहं यस्माच्च भारत ॥ ३८ ॥  
@@ -976,6 +1126,11 @@ In the sacrifice that will be performed in that age, animals, after dedication w
 "'Vyasa continued, 'Thus commanded by the great God, the deities with all the Rishis bowed their heads unto him and then proceeded to the places they desired. After the Rishis and denizens of heaven had left that place, Brahman remained there, desirous of beholding the great Deity eminent in the form of Aniruddha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरर आश्रयभूतनाद नानु ख्यात. एक. मत्तु सनातन. नरनिंद हुट्टिद नीरिगॆ नारा ऎंदु हॆसरु. नीरिन मेलॆ हिंदॆ मलगिकॊंडिद्दुदरिंद नानु नारायणनादॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आपो नारा इति प्रोक्ता आपो वै नरसूनवः।  
@@ -1003,6 +1158,11 @@ In the sacrifice that will be performed in that age, animals, after dedication w
 The foremost of deities then manifested himself to Brahmana, having assumed a form that had a vast equine head. Bearing a bowl (Kamandalu) and the triple stick, he manifested himself before Brahman, reciting the while the Vedas with all their branches. Beholding the great Deity of immeasurable energy in that form crowned with an equine head, the puissant Brahman, the Creator of all the worlds.. moved by the desire of doing good to his Creation, worshipped that boon-giving Lord with a bend of his head, and stood before him with hands joined in reverence. The great Deity embraced Brahman and then told him these words.
 
 "'The holy one said, Do thou, O Brahman, duly think of the courses of acts which creatures are to follow. Thou art the great ordainer of all created Beings. Thou art the master and the lord of the universe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यनागि नन्न किरणगळिंद ई विश्व जगत्तन्नु तुंबिबिडुत्तेनॆ. सर्वभूतगळिगू नानु वासस्थाननागिद्देनॆ. आदुदरिंद नानु वासुदेव.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1036,6 +1196,13 @@ The foremost of deities then manifested himself to Brahmana, having assumed a fo
 Placing this burthen on thee I shall soon be free from anxiety.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! सर्वभूतगळ मत्तु प्रजॆगळ गतियु नानु. मेलॆ मत्तु कॆळगॆ नानु व्यापिसिद्देनॆ. पार्थ! नन्न कांतियु अधिकवागिदॆ.
+
+भारत! ऎल्ल भूतगळू अंत्यदल्लि यारन्नु सेरलु बयसुत्तवॆयो अदु नाने आगिद्देनॆ. मत्तु ऎल्लकडॆयू पादगळन्नु चाचिरुवुदरिंद नानु विष्णुवॆंब संज्ञॆयन्नु पडॆदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गतिश्च सर्वभूतानां प्रजनश्चापि भारत।  
@@ -1067,6 +1234,13 @@ Placing this burthen on thee I shall soon be free from anxiety.
 At such times, how-ever, when it will be difficult for thee to accomplish the purposes of the deities I shall then appear in incarnate forms according to my self-knowledge. Having said these words, that grand form with the equine head disappeared then and there. Having received his command, Brahman too proceeded quickly to his own region. It is for this, O blessed one, that the eternal Deity, with the lotus in his navel, became the acceptor of the first share offered in sacrifices and hence it is that He came to be called as the eternal upholder of all Sacrifices. He himself adopted the religion of Nivritti, the end after which those creatures strive that are desirous of indestructible fruits. He ordained at the same time the religion of Pravritti for others, with the view to giving variety to the universe. He is the beginning, He is the middle, and He is the end of all created Beings. He is their Creator and He is their one object of meditation. He is the actor and He is the act. Having withdrawn the universe into Himself at the end of the Yuga, He goes to sleep, and awakening at the commencement of another Yuga, He once more creates the universe, Do you all bow unto that illustrious one who is possessed of high soul and who transcends the three attributes, who is unborn, whose form is the universe, and who is the abode or refuge of all the denizens of heaven, Do you bow unto Him who is the Supreme Lord of all creatures, who is the Lord of the Adityas, and of the Vasus as well.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दम (इंद्रिय निग्रह) दिंद सिद्धियन्नु बयसुव जनरु नन्नन्ने बयसुत्तारॆ. दिव, उर्वि मत्तु मध्यगळन्नु नन्न उदरदल्लि अडगिसिकॊंडिरुवुदरिंद नानु दामोदर[^bmr_12_328_328_1]नु.
+
+[^bmr_12_328_328_1]: दम एव दामः।   तेन उदीर्यति उन्नतिं प्राप्नोति यस्मात् सः दामोदरः।।   दमवे दाम. आ दमदिंद यावन मूलक उन्नतियन्नु ऋषिगळु हॊंदुव्वरो अवनु दामोदर.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमात् सिद्धिं परीप्सन्तो मां जनाःकामयन्ति ह।  
@@ -1090,6 +1264,11 @@ At such times, how-ever, when it will be difficult for thee to accomplish the pu
 <details><summary>Ganguli</summary>
 
 Do you bow unto Him who is the Lord of the Aswins, and the Lord of the Maruts, who is the lord of all the Sacrifices ordained in the Vedas, and the Lord of the Vedangas. Bow unto Him who always resides in the Ocean, and who is called Hari, and whose hair is like the blades of the Munja grass.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अन्न, वेद, आप मत्तु अमृत इवुगळन्नु पृश्नि ऎंदु करॆयुत्तारॆ. इवुगळु सदा नन्न गर्भदल्लिये इरुवुदरिंद नानु पृश्निगर्भनागिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1117,6 +1296,11 @@ Do you bow unto Him who is the Lord of the Aswins, and the Lord of the Maruts, w
 <details><summary>Ganguli</summary>
 
 Bow unto Him who is Peace and Tranquillity, and who imparts the religion of Moksha unto all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+त्रितनु बाविगॆ तळ्ळल्पट्टाग ऋषिगळु नन्नल्लि “पृश्निगर्भ! एकत-द्वितरिंद तळ्लल्पट्ट त्रितनन्नु कापाडु!” ऎंदु हेळिदरु. आग पृश्निगर्भ ऎंदु अवरु नन्नन्नु करॆदुदरिंद आ ब्रह्मपुत्र ऋषिवर त्रितनु आ बावियिंद मेलॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1155,6 +1339,11 @@ Bow unto Him who is Peace and Tranquillity, and who imparts the religion of Moks
 Bow unto Him who is the Lord of Penances, of all kinds of energy, and of Fame, who is ever the Lord of Speech and the Lord of all the Rivers also. Bow unto Him who is called Kaparddin (Rudra), who is the Great Boar, who is Unicorn, and who is possessed of great intelligence: who is the Sun, who assumed the well-known form with the equine head; and who is always displayed in a four-fold form. Bow unto Him who is unrevealed, who is capable of being apprehended by knowledge only, who is both indestructible and destructible. The supreme Deity, who is immutable, pervadeth all things. He is the Supreme Lord who can be known with the aid of the eye of knowledge alone. It was thus that, aided by the eye of Knowledge, I beheld in days of yore that foremost of deities. Asked by you, I have told you everything in detail, ye disciples, and do you act according to my words and dutifully serve the Supreme Lord called Hari.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोकगळन्नु प्रकाशगॊळिसुव सूर्य, अग्नि मत्तु चंद्रर किरणगळे नन्न केशगळॆंब संज्ञॆयन्नु पडॆदिवॆ. अंतह केशयुक्तनागिद्दुदरिंद सर्वज्ञ द्विजसत्तमरु नन्नन्नु केशव ऎंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूर्यस्य तपतो लोकानग्नेः सोमस्य चाप्युत।  
@@ -1184,6 +1373,11 @@ Bow unto Him who is the Lord of Penances, of all kinds of energy, and of Fame, w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! महात्म उतथ्यनिगॆ तन्न पत्नियल्लि गर्भवु बॆळॆयुत्तित्तु. उतथ्यन गर्भवु ऒळगिरुवाग ऒम्मॆ देवमायॆयिंदागि बृहस्पतियु अवन पत्नियन्नु बयसिदनु.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 उतथ्येऽन्तर्हिते चैव कदाचिद्देवमायया।  
@@ -1198,6 +1392,11 @@ Bow unto Him who is the Lord of Penances, of all kinds of energy, and of Fame, w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! संभोगमाडुत्तिद्द आ ऋषिश्रेष्ठनिगॆ पंचभूतसमन्वित गर्भवु हेळितु:
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -1214,6 +1413,11 @@ Bow unto Him who is the Lord of Penances, of all kinds of energy, and of Fame, w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“वरद! इल्लि नानु मॊदले बंदिद्देनॆ. तायियन्नु बाधिसबेड!” इदन्नु केळिद बृहस्पतियु कुपितनादनु मत्तु शपिसिदनु कूड.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 पूर्वागतोऽहं नरद नार्हस्यम्बां प्रबाधितुम्।  
@@ -1228,6 +1432,11 @@ Bow unto Him who is the Lord of Penances, of all kinds of energy, and of Fame, w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“संभोगदल्लि तॊडगिद्दाग नन्नन्नु नीनु तडॆदॆ. आदुदरिंद नीनु अंधनागुत्तीयॆ. इदु नन्न शाप. इदरल्लि संशयवे इल्ल.”
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -1244,6 +1453,11 @@ Bow unto Him who is the Lord of Penances, of all kinds of energy, and of Fame, w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिमुख्यन शापदिंद अवनु दिर्घ कत्तलॆयन्ने अनुभविसिदनु. अवने हिंदॆ दीर्घतमा ऎंब हॆसरिन ऋषियागिद्दनु.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 स शापदृषिमुख्यस्य दीर्घं तम उपेयिवान्।  
@@ -1258,6 +1472,11 @@ Bow unto Him who is the Lord of Penances, of all kinds of energy, and of Fame, w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ चतुरनु सांगोपांग सनातन वेदगळन्नु पडॆदु केशव ऎंब नन्न ई गुह्य नामवन्नु विधिवत्तागि पुनः पुनः जपिसतॊडगिदनु. अवनु दृष्टिवंतनादनु मत्तु पुनः गौतमनॆंदू आदनु.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -1294,6 +1513,11 @@ Bow unto Him who is the Lord of Penances, of all kinds of energy, and of Fame, w
 Do you hymn His praises in Vedic words and adore and worship Him also according to due rites!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुन! हीगॆ केशव ऎंब नन्न हॆसरु देवतॆगळिगू सर्व महात्म ऋषिगळिगू वरदायकवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं हि वरदं नाम केशवेति ममार्जुन।  
@@ -1317,6 +1541,11 @@ Do you hymn His praises in Vedic words and adore and worship Him also according 
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, "It was thus that the arranger of the Vedas, endued with great intelligence, discoursed to us, questioned by us on that occasion. His son, the highly righteous Suka, and all his disciples (viz., ourselves) listened to him while he delivered that discourse. Our preceptor, with ourselves, O king, then adored the great Deity with Richs extracted from the four Vedas. I have thus told thee everything about what thou hadst asked me. It was thus, O king, that our Island-born preceptor discoursed to us. He who, having uttered the words--I bow unto the holy Lord,--frequently listens, with concentrated attention, to this discourse or reads or recites it to others, becomes endued with intelligence and health, and possessed of beauty and strength. If ill, he becomes freed from that illness, bound, freed from his bonds. The man who cherishes desires obtains (be this) the fruition of all his desires, and easily attains to a long life also.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अग्नियु सोमनॊडनॆ सेरि एकयोनित्ववन्नु हॊंदिरुवनु. आदिदरिंद चराचरात्मकवाद सकलजगत्तू अग्नीषोममयवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1349,6 +1578,13 @@ Vaisampayana continued, "It was thus that the arranger of the Vedas, endued with
 A Brahmana, by doing this, becomes conversant with all the Vedas, and a Kshatriya becomes crowned with success. A Vaisya, by doing it, makes considerable profits, and a Sudra attains to great felicity. A sonless man obtains a son. A maiden obtains a desirable husband. A woman that has conceived brings forth a son. A barren woman conceives and attains to wealth of sons and grandsons. He who recites this discourse on the way succeeds in passing happily and without impediments of any kind along his way. In fact, one attains to whatever objects one cherishes, if one reads or recites this narrative. Hearing these words of the great Rishi, fraught with certainty of conclusion, and embodying a recital of the attributes of that high-souled one who is the foremost of all beings, hearing this narrative of the great conclave of Rishis and other denizens of heaven,--men who are devoted to the supreme Deity derive great happiness.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुराणदल्लियू अग्नीषोमरु एकयोनात्मकरु मत्तु देवतॆगळॆल्लरिगू अग्निये मुख ऎंदु हेळल्पट्टिदॆ.
+
+एकयोनित्वदिंद अग्नीषोमरु परस्पर  भोक्तृ-भोज्यत्वभावदिंद इरुवरु मत्तु लोकगळन्नु धरिसिरुवरु ऎंदू पुराणवु हेळुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि हि पुराणे भवति एकयोन्यात्मकावग्नीषोमौ देवाश्चाग्निमुखा इति एकयोनित्वाच्च परस्परमर्हन्तो लोकान् धारयन्त इति॥५१॥
@@ -1357,6 +1593,11 @@ A Brahmana, by doing this, becomes conversant with all the Vedas, and a Kshatriy
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पुराणमें यह कहा गया है कि अग्नि और सोम एकयोनि हैं तथा सम्पूर्ण देवताओंके मुख अग्नि हैं। एकयोनि होनेके कारण ये एक-दूसरेको आनन्द प्रदान करते और समस्त लोकोंको धारण करते हैं॥५१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि नारायणीय ऎन्नुव मुन्नूराइप्पत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

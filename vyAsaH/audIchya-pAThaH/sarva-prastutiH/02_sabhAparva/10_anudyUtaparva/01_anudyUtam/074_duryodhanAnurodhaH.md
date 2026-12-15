@@ -37,6 +37,11 @@ title_full = "074 दुर्योधनका धृतराष्ट्र�
 
 दुर्योधनका धृतराष्ट्रसे अर्जुनकी वीरता बतलाकर पुनः द्यूतक्रीड़ाके लिये पाण्डवोंको बुलानेका अनुरोध और उनकी स्वीकृति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धृतराष्ट्रनु पांडवरिगॆ गॆद्द राज्यवन्नु हिंदिरुगिसिदुदन्नु दुःशासननु अण्णनिगॆ हेळुवुदु (1-4). दुर्योधननु मित्ररॊंदिगॆ समालोचिसि, धृतराष्ट्रनिगॆ पांडवरन्नु पुनः द्यूतक्कॆ करॆयिसलु हेळुवुदु (5-23). धृतराष्ट्रनु मरुद्यूतक्कॆ अप्पणॆयन्नु नीडुवुदु (24). सभासदरु मरुद्यूतवु बेडवॆन्नुवुदु (25-27). गांधारियु धृतराष्ट्रनिगॆ मरुद्यूतद विरुद्ध सलहॆ नीडुवुदु (28-35). ऎल्लर सलहॆगळन्नू तिरस्करिसि राजनु मरुद्यूतक्कॆ आज्ञॆयन्नु माडुवुदु (36-37).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -55,6 +60,11 @@ title_full = "074 दुर्योधनका धृतराष्ट्र�
 <details><summary>Ganguli</summary>
 
 Janamejaya said,--"How did the sons of Dhritarashtra feel, when they came to know that the Pandavas had, with Dhritarashtra's leave, left Hastinapore with all their wealth and jewels?"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “पांडवरिगॆ रत्नधनसंचयद जॊतॆगॆ होगलु अप्पणॆ सिक्कितु ऎंदु तिळिद नंतर धार्तराष्ट्ररिगॆ हेगन्निसितु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -92,6 +102,13 @@ _जनमेजयने पूछा—_ ब्रह्मन्! जब क�
 <details><summary>Ganguli (vv. 2–4)</summary>
 
 Vaisampayana said,--"O king, learning that the Pandavas had been commanded by the wise Dhritarashtra to return to their capital, Dussasana went without loss of time unto his brother. And, O bull of the Bharata race, having arrived before Duryodhana with his counsellor, the prince, afflicted with grief, began to say,--'Ye mighty warriors, that which we had won after so much trouble, the old man (our father) hath thrown away.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! धीमत धृतराष्ट्रनु अवरिगॆ होगलु अनुमतियन्नु कॊट्ट ऎंदु तिळिदाक्षणवे दुःशासननु अण्णन बळि होदनु.
+
+भरतर्षभ! भरतश्रेष्ठ! अल्लि अमात्यर जॊतॆगिद्द दुर्योधनन्नु भॆट्टियागि दुःखार्तनागि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -137,6 +154,11 @@ _वैशम्पायनजीने कहा—_ भरतकुलभू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“कष्टपट्टु गळिसिद ऎल्लवन्नू आ मुदुकनु नाशमाडिबिट्टनल्ल! ऎल्ल संपत्तन्नू शत्रुगळिगॆ होगुव हागॆ माडिद्दानॆ. महारथिगळे! इदन्नु योचिसि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःखेनैतत् समानीतं स्थविरो नाशयत्यसौ।  
@@ -167,6 +189,11 @@ _दुःशासनने कहा—_ महारथियो! आपल�
 <details><summary>Ganguli (vv. 5–14)</summary>
 
 Know ye that he hath made over the whole of that wealth to the foes. At these words, Duryodhana and Karna and Sakuni, the son of Suvala, all of whom were guided by vanity, united together, and desirous of counteracting the sons of Pandu, approaching in haste saw privately the wise king Dhritarashtra--the son of Vichitravirya and spake unto him these pleasing and artful words. Duryodhana said,--
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग मानिन दुर्योधननु कर्ण मत्तु सौबल शकुनियरॊडगूडि ऒट्टिगे पांडवर प्रति संचु हूडिदनु. अवरु अवसर माडि वैचित्रवीर्य मनीषिणि राज धृतराष्ट्रनल्लिगॆ होगि मृदु मातुगळिंद हेळिदरु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1202,6 +1229,11 @@ _वैशम्पायनजी कहते हैं—_ धृतराष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “राजन्! देवपुरोहित विद्वान् बृहस्पतियु शक्र नीतियन्नु प्रतिपादिसुत्ता एनु हेळिदनॆंदु नीनु केळिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वयेदं श्रुतं राजन् यज्जगाद बृहस्पतिः।  
@@ -1226,6 +1258,11 @@ _दुर्योधन बोला—_ राजन्! देवगुर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुकर्षण! शत्रुगळु युद्ध अथवा बलवन्नुपयोगिसि निनगॆ हानियन्नुंटुमाडुव मॊदले ऎल्ल उपायगळन्नू बळसि अवरन्नु बग्गिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1255,6 +1292,11 @@ _दुर्योधन बोला—_ राजन्! देवगुर�
 <details><summary>Ganguli (vv. 9–10)</summary>
 
 Dressed in skins, either we or they defeated at dice, shall repair to the woods for twelve years. The thirteenth year shall have to be spent in some inhabited country unrecognised; and, if recognised, an exile for another twelve years shall be the consequence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवर धनदिंद नावु सर्व पार्थिवरन्नू मॆच्चिसि नंतर नावु अवर मेलॆ आक्रमण माडिदरॆ नावु सोलुवुदे इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1288,6 +1330,11 @@ Dressed in skins, either we or they defeated at dice, shall repair to the woods 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ सिट्टिगॆद्दु कच्चलु सिद्धवाद विषभरित सर्पवन्नु तन्न बॆन्नमेलॆ हाकिकॊंडु कुत्तिगॆगॆ सुत्तिकॊंडरॆ अदरिंद बिडुगडॆ हॊंदुवुदादरू हेगॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहीनाशीविषान्‌ क्रुद्धान्‌ नाशाय समुपस्थितान्।  
@@ -1313,6 +1360,11 @@ Dressed in skins, either we or they defeated at dice, shall repair to the woods 
 Either we or they shall live so.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तात! कुपित पांडवरु शस्त्रगळन्नु पडॆदु रथवन्नेरिद्दारॆ. कृद्ध विषसर्पदंतॆ अवरु नम्मन्नु निश्येष नाशपडिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्तशस्त्रा रथगताः कुपितास्तात पाण्डवाः।  
@@ -1334,6 +1386,13 @@ Either we or they shall live so.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु तन्न ऎरडु बत्तळिकॆगळन्नु तॆरॆदु मत्तॆ मत्तॆ गांडीववन्नॆत्तिकॊंडु निट्टिसुरु बिडुत्ता सुत्तलू नोडुत्तिद्दानॆ.
+
+वृकोदरनु भारी गदॆयन्नु वेगवागि मेलॆत्ति कट्टिद स्वरथदल्लि हॊरडुत्तिद्दानॆ ऎंदु केळिदॆवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1375,6 +1434,11 @@ Either we or they shall live so.
 Let the play begin, casting the dice, let the sons of Pandu once more play.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नकुलनु अष्टचंद्रक गुराणि मत्तु खड्गवन्नु हिडिदिद्दानॆ. राज मत्तु सहदेवरु तम्म इंगितगळन्नु बहिरंगपडिसुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलः खड्‌गमादाय चर्म चाप्यर्धचन्द्रवत्।  
@@ -1411,6 +1475,11 @@ Let the play begin, casting the dice, let the sons of Pandu once more play.
 O bull of the Bharata race, O king, even this is our highest duty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बहळष्टु शस्त्रसमेतरागि अवरॆल्लरू रथगळन्नेरि रथगळिगॆ कट्टिद कुदुरॆगळन्नु हॊडॆयुत्ता सेनॆगळन्नु ऒट्टुगूडिसलु हॊरटिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते त्वास्थाय रथान् सर्वे बहुशस्त्रपरिच्छदान्।  
@@ -1442,6 +1511,11 @@ O bull of the Bharata race, O king, even this is our highest duty.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नावु अवरन्नु अवमानिसिद्देवॆ. अवरु नम्मन्नु ऎंदू क्षमिसुवुदिल्ल. अवरल्लि यारुतानॆ द्रौपदिय अपमानवन्नु क्षमिसियारु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न क्षंस्यन्ते तथास्माभिर्जातु विप्रकृता हि ते।  
@@ -1466,6 +1540,11 @@ O bull of the Bharata race, O king, even this is our highest duty.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! निनगॆ मंगळवागलि! पांडवर वनवासक्कागि इन्नॊम्मॆ जूजाडबेकु. हीगॆ मात्र नावु अवरन्नु वशपडिसिकॊळ्ळलु साध्य.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1493,6 +1572,11 @@ O bull of the Bharata race, O king, even this is our highest duty.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरागली नावागली यारु द्यूतदल्लि सोलुत्तारो अवरु हन्नॆरडु वर्षगळु महारण्यवन्नु प्रवेशिसि जिनधारिगळागि वासिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वा द्वादश वर्षाणि वयं वा द्यूतनिर्जिताः।  
@@ -1514,6 +1598,13 @@ O bull of the Bharata race, O king, even this is our highest duty.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हदिमूरनॆय वर्ष जनमद्यदल्लि अज्ञातरागि इरबेकु. ऒंदुवेळॆ कंडुहिडियल्पट्टरॆ, वनदल्लि पुनः हन्नॆरडु वर्षगळन्नु कळॆयबेकु.
+
+नावु अथवा अवरु उळिदुकॊळ्ळबेकु. हागॆ द्यूतवु नडॆयलि. इदन्नु पणवागिट्टु पांडवरु दाळगळन्नु ऎसॆदु जूजाडलि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1555,6 +1646,11 @@ O bull of the Bharata race, O king, even this is our highest duty.
 This Sakuni knoweth well the whole science of dice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! राजन्! इदु नावु मुख्यवागि माडबेकागिरुव कॆलस. अक्षविद्यॆयन्नु तिळिदिरुव ई शकुनियु नम्म संपन्मूल व्यक्ति.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् कृत्यतमं राजन्नस्माकं भरतर्षभ।  
@@ -1579,6 +1675,11 @@ This Sakuni knoweth well the whole science of dice.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मित्ररन्नु संपादिसि, दुरासद, शक्तियुत सैन्यवन्नु बॆळॆसि नावु नम्म राज्यदल्लि दृढ नॆलॆयन्नु साधिसबल्लॆवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1608,6 +1709,11 @@ This Sakuni knoweth well the whole science of dice.
 <details><summary>Ganguli (vv. 23–24)</summary>
 
 Even if they succeed in observing this vow for thirteen years, we shall be in the meantime firmly rooted in the kingdom and making alliances, assemble a vast invincible host and keep them content, so that we shall, O king, defeat the sons of Pandu if they reappear. Let this plan recommend itself to thee, O slayer of foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! परंतप! ऒंदुवेळॆ अवरु ई हदिमूरु वर्षगळ व्रतवन्नु माडि जीवंत उळिदरॆ अवरन्नु नावु जयिसबहुदु. इदक्कॆ अनुमतियन्नु नीडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1640,6 +1746,11 @@ Even if they succeed in observing this vow for thirteen years, we shall be in th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “अवरु तम्म दारियल्लि दूर होगिद्दरू कूड अवरन्नु कूडलॆ हिंदक्कॆ करॆयिरि. पांडवरु हिंदुरिगि बंदु इन्नॊम्मॆ द्यूतवन्नु आडबेकु!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1680,6 +1791,11 @@ _धृतराष्ट्रने कहा—_ बेटा! पाण्�
 Vaisampayana continued,--"Then Drona, Somadatta and Valhika, Gautama, Vidura, the son of Drona, and the mighty son of Dhritarashtra by his Vaisya wife, Bhurisravas, and Bhishma, and that mighty warrior Vikarna,--all said, 'Let not the play commence. Let there be peace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग द्रोण, सोमदत्त, महारथि बाह्लीक, विदुर, द्रोणपुत्र, वैश्यापुत्र, वीर्यवान् भूरिश्रव, शांतनव, महारथि विकर्ण ऎल्लरू “द्यूतवु बेड! शांततॆयन्नु कापाडिरि!” ऎंदु हेळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रोणः सोमदत्तो बाह्लीकश्चैव गौतमः।  
@@ -1710,6 +1826,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 But Dhritarashtra, partial to his sons, disregarding the counsels of all his wise friends and relatives, summoned the sons of Pandu."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदर परिणामगळन्नु कंड सर्व सुहृदयरू इष्टपडदे इद्दरू सुतप्रिय धृतराष्ट्रनु पांडवरिगॆ आह्वानवन्नु कळुहिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

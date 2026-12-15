@@ -15,6 +15,11 @@ title_full = "016 वेदव्यासजीके वरदानसे द
 
 वेदव्यासजीके वरदानसे दिव्य दृष्टिसम्पन्न हुई गान्धारीका युद्धस्थलमें मारे गये योद्धाओं तथा रोती हुई बहुओंको देखकर श्रीकृष्णके सम्मुख विलाप
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गांधारियु व्यासनु दयपालिसिद दिव्य दृष्टियिंद रणरंगवन्नु नोडिदुदु (1-17). गांधारियु रणरंगवन्नु कृष्णनिगॆ तोरिसि रोदिसिदुदु (18-59).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -35,6 +40,11 @@ title_full = "016 वेदव्यासजीके वरदानसे द
 (Stri-vilapa-parva)
 
 Vaishampayana said, "Having said these words, Gandhari, though staying on that spot which was distant from the field of battle, beheld, with her spiritual eye, the slaughter of the Kurus. Devoted to her lord, that highly blessed lady had always practised high vows. Undergoing the severest penances, she was always truthful in her speech. In consequence of the gift of the boon by the great rishi Vyasa of sanctified deeds, she became possessed of spiritual knowledge and power. Piteous were the lamentations in which that dame then indulged. Endued with great intelligence, the Kuru dame saw, from a distance, but as if from a near point, that field of battle, terrible to behold and full of wonderful sights, of those foremost of fighters.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ हेळि गांधारियु निंतल्लिंदले तन्न दिव्य दृष्टियिंद कुरुगळ विनाशस्थळवॆल्लवन्नू नोडिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -61,6 +71,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ समानव्रतचारिणी, प्रतिव्रतॆ, महाभागॆ सत्यवादिनियु सततवू उग्र तपोनिरतळागिद्दु, पुण्यकर्मि महर्षि कृष्णन वरदानदिंद पडॆद दिव्यज्ञानद बलवन्नु पडॆदु विविध रीतिगळल्लि शोकिसिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -112,6 +127,11 @@ Scattered all over with bones and hair, and covered with streams of blood, that 
 Covered with the blood of elephants and horses and car-warriors and combatants of other kinds, it teemed with headless trunks and trunkless heads.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टु दूरदिंद कूड आ बुद्धिमतियु अति हत्तिरदिंदलो ऎंबंतॆ नरवीरर लोमहर्षण रणभूमियन्नु नोडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददर्श सा बुद्धिमती दूरादपि यथान्तिके।  
@@ -138,6 +158,11 @@ Covered with the blood of elephants and horses and car-warriors and combatants o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रणभूमियु मूळॆगळिंदलू, तलॆगूदलुगळिंदलू व्याप्तवागित्तु. रक्तदिंद तुंबिहोगित्तु. अनेक साविर शरीरगळु ऎल्लकडॆ चदुरिहोगिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्थिकेशवसाकीर्णं शोणितौघपरिप्लुतम् ।  
@@ -157,6 +182,11 @@ Covered with the blood of elephants and horses and car-warriors and combatants o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रक्तसिक्तवागिद्द आनॆ-कुदुरॆ-रथ मत्तु योधर तलॆगळिल्लद शरीरगळिंदलू, शरीरगळिल्लद तलॆगळिंदलू रणभूमियु मुच्चिहोगित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +211,11 @@ Covered with the blood of elephants and horses and car-warriors and combatants o
 <details><summary>Ganguli</summary>
 
 And it resounded with the cries of elephants and steeds and men and women and abounded with jackals and cranes and ravens and kankas and crows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आनॆ, कुदुरॆ मत्तु नरवीरर हॆणगळिंद तुंबिहोगिद्द आ रणरंगदल्लि नरि-बकपक्षि-कागॆ-गूबॆ मत्तु रणहद्दुगळु संचरिसुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -214,6 +249,11 @@ And it resounded with the cries of elephants and steeds and men and women and ab
 And it was the sporting ground of rakshasas subsisting on human flesh.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरभक्षक राक्षसरु अल्लि विनोदिसुत्तिद्दरु. अमंगळकरवागि कूगुत्तिद्द नरिगळु, कडलहद्दुगळु मत्तु रणहद्दुगळिंद अदु तुंबिहोगित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्षसां पुरुषादानां मोदनं कुरराकुलम्।  
@@ -237,6 +277,11 @@ And it was the sporting ground of rakshasas subsisting on human flesh.
 <details><summary>Ganguli</summary>
 
 And it swarmed with ospreys and vultures and resounded with the inauspicious howls of jackals.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर महीपति धृतराष्ट्रनु व्यासन अनुज्ञॆयन्नु पडॆदनु. युधिष्ठिरनने मॊदलाद पांडुपुत्ररॆल्लरू बंधुगळन्नु कळॆदुकॊंड राज मत्तु वासुदेवनन्नु मुंदॆमाडिकॊंडु, कुरुस्त्रीयरन्नु जॊतॆयल्लि करॆदुकॊंडु, रणरंगद कडॆ हॊरटरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -297,6 +342,11 @@ Then king Dhritarashtra, at the command of Vyasa, and all the sons of Pandu with
 Those ladies, bereaved of their lords, having reached Kurukshetra, beheld their slain brothers and sons and sires and husbands lying on the ground, and in course of being devoured by beasts of prey and wolves and ravens and crows and ghosts and pishacas and rakshasas and diverse other wanderers of the night.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुक्षेत्रवन्नु तलुपि पतिगळन्नु कळॆदुकॊंडिद्द आ स्त्रीयरु अल्लि हतरागिद्द पुत्ररन्नू, सहोदररन्नू, पितृगळन्नू, पतिगळन्नू कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समासाद्य कुरुक्षेत्रं ताः स्त्रियो निहतेश्वराः।  
@@ -324,6 +374,11 @@ Those ladies, bereaved of their lords, having reached Kurukshetra, beheld their 
 Beholding that carnage which resembled the sights seen on the sporting ground of Rudra, the ladies uttered loud shrieks and quickly alighted from their costly vehicles.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मांसाहारि नरि, कागॆ, भूत, पिशाचि, राक्षसरे मॊदलाद विविध निशाचररु भक्षिसुत्तिद्द, रुद्रन क्रीडांगणदंतॆ तोरुत्तिद्द आ रणभूमियन्नु नोडि दुःखितराद स्त्रीयरु कूगुत्ता अत्यमूल्य रथगळिंद कॆळगॆ बिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुद्राक्रीडनिभं दृष्ट्वा तदा विशसनं स्त्रियः।  
@@ -347,6 +402,11 @@ Beholding that carnage which resembled the sights seen on the sporting ground of
 <details><summary>Ganguli</summary>
 
 Witnessing sights the like of which they had never before witnessed, the Bharata ladies felt their limbs to be deprived of strength and fell down on the ground. Others became so stupefied that they lost all their senses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆंदू इंथद्दन्नु नोडिरद दुःखार्त भरतस्त्रीयरु अल्लिद्द शरीरगळ मेलॆये बिद्दरु. अन्यरु नॆलदमेलॆ बिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -380,6 +440,11 @@ Witnessing sights the like of which they had never before witnessed, the Bharata
 Indeed, the Pancala and the Kuru ladies were plunged into unutterable distress.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनाथरागि बळलिद्द अवरल्लि चेतनवे इरलिल्ल. पांचाल-कुरुस्त्रीयरु आग अत्यंत दीनरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रान्तानां चाप्यनाथानां नासीत् काचन चेतना।  
@@ -401,6 +466,11 @@ Indeed, the Pancala and the Kuru ladies were plunged into unutterable distress.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुःखदिंद बुद्धिकळॆदुकॊंडु कूगुत्तिरुववर ध्वनियु सुत्तलू केळिबरुत्तिरलु, अति उग्रवागिद्द आ रणभूमियन्नु नोडि, कुरुगळ आ महासंहारवन्नु कंडु धर्मज्ञॆ सुबलात्मजॆयु पुरुषोत्तम पुंडरीकाक्षनन्नु करॆदु दुःखदिंद हीगॆ हेळिदळु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -437,6 +507,11 @@ Indeed, the Pancala and the Kuru ladies were plunged into unutterable distress.
 Beholding that dreadful field of battle resounding on every direction with the cries of those grief-stricken ladies, the daughter of Subala, acquainted with every duty, addressed the lotus-eyed Keshava, that foremost of all men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पुंडरीकाक्ष! माधव! पतिगळन्नु कळॆदुकॊंड नन्न सॊसॆयंदिरु तलॆगूदलुगळन्नु कॆदरिकॊंडु कडलहद्दुगळंतॆ चीरुत्तिरुवुदन्नु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यैताः पुण्डरीकाक्ष स्नुषा मे निहतेश्वराः।  
@@ -470,6 +545,11 @@ Witnessing that universal slaughter of the Kurus and filled with grief at the si
 Meeting with those dead bodies, they are calling back to their memories the great Bharata chiefs. They are running hither and thither in large bands towards their sons and brothers and sires and husbands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवरु आ भरतर्षभरन्नु स्मरिसिकॊळ्ळुत्ता अवर पुत्ररु, सहोदररु, पितृगळु मत्तु पतिगळन्नु हुडुकुत्ता ऒब्बॊब्बरु ऒंदॊंदु कडॆ ओडिहोगुत्तिद्दारॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमूस्त्वभिसमागम्य स्मरन्त्यो भर्तृजान् गुणान्।  
@@ -493,6 +573,11 @@ Meeting with those dead bodies, they are calling back to their memories the grea
 <details><summary>Ganguli</summary>
 
 Behold, O mighty-armed one, the field is covered with mothers of heroes, all of whom, however, have been bereaved of children. There, those portions again are covered with spouses of heroes, who have, however, been bereaved of their spouses!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! पुत्ररन्नु कळॆदुकॊंड वीरमातॆयरिंदलू वीरपतियरन्नु कळॆदुकॊंड वीरपत्नियरिंदलू ई रणभूमियु तुंबिहोगिदॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -526,6 +611,11 @@ Behold, O mighty-armed one, the field is covered with mothers of heroes, all of 
 Behold, the field of battle is adorned with those tigers among men, Bhishma and Karna and Abhimanyu and Drona and Drupada and Shalya, as if with blazing fires.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रज्वलिसुव पावकरंतिरुव भीष्म-कर्ण-अभिमन्यु-द्रोण-द्रुपद-शल मॊदलाद पुरुषव्याघ्ररिंद रणभूमियु शोभिसुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोभितं पुरुषव्याघ्रैः कर्णभीष्माभिमन्युभिः ।  
@@ -549,6 +639,11 @@ Behold, the field of battle is adorned with those tigers among men, Bhishma and 
 <details><summary>Ganguli</summary>
 
 Behold, it is adorned also with the golden coats of mail, and with the costly gems, of high-souled warriors, and with their angadas, and keyuras and garlands. Behold, it is strewn with darts and spiked clubs hurled by heroic hands, and swords and diverse kinds of keen shafts and bows. Beasts of prey, assembled together, are standing or sporting or lying down as it likes them! Behold, O puissant hero, the field of battle is even such.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महात्मर कांचन कवचगळिंदलू, मणिगळ हारगळिंदलू, अंगद-हस्त केयूरगळिंदलू, मालॆगळिंदलू रणभूमियु समलंकृतवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -584,6 +679,15 @@ Behold, it is adorned also with the golden coats of mail, and with the costly ge
 <details><summary>Ganguli</summary>
 
 At this sight, O Janardana, I am burning with grief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वीरर बाहुगळिंद प्रयोगिसल्पट्ट शक्ति, परिघ, विमल तीक्ष्ण खड्ग, शरगळु मत्तु भत्तळिकॆगळिंद ई रणभूमियु तुंबिहोगिदॆ.
+
+संतोषभरित मांसाशी पक्षिगळु कॆलवॆडॆ गुंपुगुंपागि निंतुकॊंडिवॆ. कॆलवॆडॆ आटवाडुत्तिवॆ. मत्तु इन्नु कॆलवॆडॆ मलगिकॊंडिवॆ!
+
+विभो! जनार्दन! वीर! ई विधद भयंकर रणभूमियन्नु नोडि शोकदिंद नानु सुडुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -625,6 +729,11 @@ At this sight, O Janardana, I am burning with grief.
 In the destruction of the Pancalas and the Kurus, O slayer of Madhu, I think, the five elements (of which everything is made) have been destroyed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पंचभूतगळु नाशवागदंतॆ पांचल-कुरुगळु हीगॆ नाशवागुत्तारॆंदु नानु योचिसिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चालानां कुरूणां च विनाशे मधुसूदन।  
@@ -661,6 +770,11 @@ In the destruction of the Pancalas and the Kurus, O slayer of Madhu, I think, th
 Fierce vultures and other birds, in thousands, are dragging those blood-dyed bodies, and seizing them by their armour, are devouring them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ हद्दुगळु मत्तु इतर पक्षिगळु सहस्रारु संख्यॆगळल्लि कुक्कि कवचगळ संधिनिंद ऎळॆदु मांसवन्नु भक्षिसुत्तिवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् सुपर्णाश्च गृध्राश्च कर्षयन्त्यसृगुक्षिताः।  
@@ -686,6 +800,11 @@ Fierce vultures and other birds, in thousands, are dragging those blood-dyed bod
 Who is there that could think of the death of such heroes as Jayadratha and Karna and Drona and Bhishma and Abhimanyu? Alas, though incapable of being slain, they have yet been slain, O destroyer of Madhu!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जयद्रथ, कर्ण, द्रोण, भीष्म मत्तु अभिमन्युविन विनाशवन्नु यारुताने आलोचिसिद्दरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जयद्रथस्य कर्णस्य तथैव द्रोणभीष्मयोः।  
@@ -709,6 +828,11 @@ Who is there that could think of the death of such heroes as Jayadratha and Karn
 <details><summary>Ganguli</summary>
 
 Behold, vultures and kankas and ravens and hawks and dogs and jackals are feasting upon them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नावु यारन्नु अवध्यरॆंदु तिळिदुकॊंडिद्दॆवो अवरे हतरागि हद्दु-गिडुग-नरि-नायि-तोळगळिगॆ आहारवागुत्तिद्दुदन्नु नानु नोडुत्तिद्देनॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -742,6 +866,11 @@ Behold, vultures and kankas and ravens and hawks and dogs and jackals are feasti
 There, those tigers among men, that fought on Duryodhana’s side, and took the field in wrath, are now lying like extinguished fires.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधनन वशदल्लि बंदु कोपपरवशरागिद्द पुरुषव्याघ्ररु आरिहोद अग्नियंतॆ तण्णगागिरुवुदन्नु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमर्षवशमापन्नान् दुर्योधनवशे स्थितान् ।  
@@ -761,6 +890,11 @@ There, those tigers among men, that fought on Duryodhana’s side, and took the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मृदु-शुभ्र हासिगॆगळ मेलॆ मलगलु योग्यराद ऎल्लरू इंदु हतरागि नॆलद मेलॆ मलगिद्दारॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -798,6 +932,11 @@ There, those tigers among men, that fought on Duryodhana’s side, and took the 
 All of them are worthy of sleeping on soft and clean beds. But, alas, plunged into distress, they are sleeping today on the bare ground. Bards reciting their praises used to delight them before at proper times. They are now listening to the fierce and inauspicious cries of jackals.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ सततवू वंदि-मागधरिंद स्तुतिसल्पडुत्तिद्द अनिंदितरु ईग नरिगळ विविध अमंगळकर, घोर शब्धगळन्नु केळुत्तिद्दारॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बन्दिभिः सततं काले स्तुवद्भिरभिनन्दिताः।  
@@ -823,6 +962,11 @@ All of them are worthy of sleeping on soft and clean beds. But, alas, plunged in
 Those illustrious heroes who used formerly to sleep on costly beds with their limbs smeared with sandal paste and powdered aloe, alas, now sleep on the dust! These vultures and wolves and ravens have now become their ornaments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ चंदन-अगरु मुंतादवुगळन्नु लेपिसिकॊंडु हासिगॆय मेलॆ मलगुत्तिद्द ई यशस्वी वीररु इंदु कॆसरिनल्लि मलगिद्दारॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये पुरा शेरते वीराः शयनेषु यशस्विनः।  
@@ -846,6 +990,11 @@ Those illustrious heroes who used formerly to sleep on costly beds with their li
 <details><summary>Ganguli</summary>
 
 Repeatedly uttering inauspicious and fierce cries those creatures are now dragging their bodies. Delighting in battle, those heroes, looking cheerful, have still beside them their keen shafts, well-tempered swords, and bright maces, as if life has not yet departed from them. Many foremost of heroes, possessed of beauty and fair complexions and adorned with garlands of gold, are sleeping on the ground. Behold, beasts of prey are dragging and tearing them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हद्दु-नरि-कागॆगळु अवर आभरणगळन्नु कित्तु ऎसॆयुत्ता अशुभवागि मत्तु घोरवागि पुनः पुनः कूगुत्तिवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -879,6 +1028,11 @@ Repeatedly uttering inauspicious and fierce cries those creatures are now draggi
 Others, with massive arms, are sleeping with maces in their embrace, as if those were beloved wives.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ युद्धाभिमानिगळु प्रीतियिंद हिडिदिरुव बिल्लुगळु, पीतल निशित विशिखगळु, मत्तु विमल गदॆगळु इन्नू जीवंतवागियॆवो ऎंबंतॆ हॊळॆयुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाणान् विनिशितान् पीतान् निस्त्रिंशान् विमला गदाः।  
@@ -902,6 +1056,11 @@ Others, with massive arms, are sleeping with maces in their embrace, as if those
 <details><summary>Ganguli</summary>
 
 Others, still cased in armour, are holding in their hands their bright weapons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुंदर रूप वर्णगळ इन्नू मासिरद मालॆगळन्नु तॊट्ट गूळिगळ कण्णुगळंथह कण्णुगळिद्द अनेकरन्नु क्रव्यादगळु छिद्र-विछिद्र माडुत्तिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -930,6 +1089,11 @@ Others, still cased in armour, are holding in their hands their bright weapons.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+परिघदंथह बाहुगळुळ्ळ इतररु प्रेयसियन्नु तब्बिकॊंडिरुववरंतॆ गदॆयन्ने तब्बिकॊंडु मुखवन्नु कॆळगॆमाडिकॊंडु मलगिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपरे पुनरालिङ्ग्य गदाः परिघबाहवः।  
@@ -955,6 +1119,11 @@ Others, still cased in armour, are holding in their hands their bright weapons.
 Beasts of prey are not mangling them, O Janardana, regarding them to be still alive.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! अन्यरु विमल आयुध-कवचगळिंद हॊळॆयुत्तिरुवुदरिंद अवरु जीवंतवागिरुवरॆंदु भाविसि क्रव्यादगळु अवरन्नु तिन्नुत्तिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बिभ्रतः कवचान्यन्ये विमलान्यायुधानि च।  
@@ -975,6 +1144,11 @@ Beasts of prey are not mangling them, O Janardana, regarding them to be still al
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्रव्यादगळिंद ऎळॆयल्पडुत्तिरुव इतर महात्मर सुवर्णमय चित्रित मालॆगळु चॆल्लापिल्लियागि सुत्तलू हरडिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रव्यादैः कृष्यमाणानामपरेषां महात्मनाम् ।  
@@ -994,6 +1168,11 @@ Beasts of prey are not mangling them, O Janardana, regarding them to be still al
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हतरागिरुव यशस्विगळ कंठगळल्लिरुव हारगळन्नु सहस्रारु भयंकर नरिगळु ऎळॆदाडुत्तिवॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1016,6 +1195,11 @@ Beasts of prey are not mangling them, O Janardana, regarding them to be still al
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वृष्णिशार्दूल! अपररात्रिगळल्लियू यारन्नु प्रशिक्षित बंदिगळु स्तुतिगळिंदलू उत्तम उपचारगळिंदलू सेविसुत्तिद्दरो अवरन्नु इंदु दुःखार्त परमांगनॆयरु करुणाजनक विलापगळिंद संसेविसुत्तिद्दारॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1052,6 +1236,11 @@ Beasts of prey are not mangling them, O Janardana, regarding them to be still al
 The beautiful garlands of pure gold on the necks of other illustrious heroes, as the latter are being dragged by carnivorous creatures, are scattered about on every side. There, those fierce wolves, numbering in thousands, are dragging the golden chains round the necks of many illustrious heroes stilled by death. Many, whom bards well-trained to their work formerly used, with their hymns and eulogies of grave import, to delight every morning, are now surrounded by fair ladies stricken with grief and weeping and crying around them in woe, O tiger of Vrishni’s race! The faces of those beautiful ladies, O Keshava, though pale, look resplendent still, like an assemblage of red lotuses!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशव! बाडिहोगिरुव ई परमस्त्रीयर मुखगळु कॆंपु कमलद वनगळंतॆ बहळ सुंदरवागि काणुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्तोत्पलवनानीव विभान्ति रुचिराणि च।  
@@ -1071,6 +1260,11 @@ The beautiful garlands of pure gold on the necks of other illustrious heroes, as
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवु कुरुस्त्रीयरु अळुवुदन्नु निल्लिसि तम्मवरु ऎल्लिरुवरॆंदु चिंतिसि हुडुकुत्ता अवरु सिक्किदाग पुनः दुःखितरागुत्तिद्दारॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1101,6 +1295,11 @@ The beautiful garlands of pure gold on the necks of other illustrious heroes, as
 <details><summary>Ganguli</summary>
 
 Those Kuru ladies have ceased to weep, with their respective followers and companions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यन कांतियन्नू चिन्नद हॊळपन्नू हॊंदिद्द कुरुस्त्रीयर मुखगळु रोष-रोदनगळिंदागि कॆंपागिवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1154,6 +1353,11 @@ Those Kuru ladies have ceased to weep, with their respective followers and compa
 They are all filled with anxiety.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इतरेतर स्त्रीयर रोदनगळु ऎल्ल ऒंदागि यारु हेगॆ रोदिसुत्तिद्दारॆन्नुवुदू तिळियुत्तिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसामपरिपूर्णार्थं निशम्य परिदेवितम् ।  
@@ -1180,6 +1384,11 @@ They are all filled with anxiety.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ईर वीरस्त्रीयरु दीर्घवागि निट्टुसिरु बिडुत्ता, जोरागि विलपिसुत्ता, दुःखदिंद चडपडिसुत्ता कॊनॆयल्लि जीववन्ने तॊरॆयुत्तारॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एता दीर्घमिवोच्छ‌्वस्य विक्रुश्य च विलप्य च।  
@@ -1205,6 +1414,11 @@ They are all filled with anxiety.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनेक स्त्रीयरु शरीरगळन्नु नोडि जोरागि कूगि विलपिसुत्तिद्दरॆ इतररु तम्म मृदु कैगळिंद तलॆयन्नु हॊडॆदुकॊळ्ळुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बह्व्यो दृष्ट्वा शरीराणि क्रोशन्ति विलपन्ति च।  
@@ -1228,6 +1442,11 @@ They are all filled with anxiety.
 <details><summary>Ganguli</summary>
 
 Overwhelmed with sorrow, they are running hither and thither. The faces of those fair ones have, with weeping and anger, become resplendent as the morning sun or gold or burnished copper.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बिद्दिरुव शिरगळिंदलू, कैगळिंदलू, गुंपु गुंपागि बिद्दिरुव सर्वांगगळिंदलू रणभूमियु इतरेतरर अवयवगळिंद तुंबिहोगिरुवंतॆ काणुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1256,6 +1475,11 @@ Overwhelmed with sorrow, they are running hither and thither. The faces of those
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शिरगळिल्लद कायगळन्नू शरीरगळिल्लद शिरगळन्नू नोडि घोरदृश्यवन्नु नोडिदवरंतॆ नारियरु मूर्छॆहोगुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशिरस्कानथो कायान् दृष्ट्वा ह्येताननिन्दितान्।  
@@ -1283,6 +1507,11 @@ Hearing each other’s lamentations of incomplete sense, those ladies, in conseq
 Some amongst them, drawing long sighs and indulging in repeated lamentations, are stupefied by grief and are abondoning their life-breaths. Many of them, beholding the bodies (of their sons, husbands, or sires), are weeping and setting up loud wails. Others are striking their heads with their own soft hands. The earth, strewn with severed heads and hands and other limbs mingled together and gathered in large heaps, looks resplendent with these signs of havoc!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिरवन्नु शरीरक्कॆ जोडिसि अदु सरियागदे तक्क शिरवु इल्लि काणुत्तिल्लवॆंदु हेळुत्ता बुद्धिकळॆदुकॊंडु दुःखिसुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिरः कायेन संधाय प्रेक्षमाणा विचेतसः।  
@@ -1306,6 +1535,11 @@ Some amongst them, drawing long sighs and indulging in repeated lamentations, ar
 <details><summary>Ganguli</summary>
 
 Beholding many headless trunks of great beauty, and many heads without trunks, those fair ones have been lying senseless on the ground for a long while.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कत्तरिसिद बाहुगळन्नू, कालुगळन्नू मत्तु अन्य अवयवगळन्नु कष्टपट्टु जोडिसुत्ता तम्म व्यर्थप्रयत्नक्कागि पुनः पुनः मूर्छॆहोगुत्तिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1333,6 +1567,11 @@ Beholding many headless trunks of great beauty, and many heads without trunks, t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शिरगळु कत्तरिसल्पट्टिरुवुदरिंद मत्तु मृग-पक्षिगळु कित्तु तिंदिरुवुदरिंद ई भरतस्त्रीयरु तम्म पतियंदिरु यारॆंदू गुरुतिसलागुत्तिल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1370,6 +1609,11 @@ Beholding many headless trunks of great beauty, and many heads without trunks, t
 Uniting particular heads with particular trunks, those ladies, senseless with grief, are again discovering their mistakes and saying, "This is not this one’s," and are weeping more bitterly!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! अन्यरु शत्रुगळिंद हतरागिरुव सहोदररन्नू, तंदॆयरन्नू, पुत्ररन्नू, पतिगळन्नू नोडि कैगळिंद तम्म तलॆगळन्नु बडिदुकॊळ्ळुत्तिद्दारॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाणिभिश्चापरा घ्नन्ति शिरांसि मधुसूदन।  
@@ -1393,6 +1637,11 @@ Uniting particular heads with particular trunks, those ladies, senseless with gr
 <details><summary>Ganguli</summary>
 
 Others, uniting arms and thighs and feet, cut off with shafts, are giving way to grief and losing their senses repeatedly (at the sight of the restored forms).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+खड्गगळन्नु हिडिदिरुव बाहुगळिंदलू, कुंडलगळन्नु धरिसिद्द शिरगळिंदलू, मांस-रक्तगळ कॆसरिनिंद तुंबिहोगिरुव ई रणभूमियल्लि ओडाडलू कष्टवागुत्तिदॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1420,6 +1669,11 @@ Others, uniting arms and thighs and feet, cut off with shafts, are giving way to
 Some amongst the Bharata ladies, beholding the bodies of their lords,--bodies that have been mangled by animals and birds and severed of their heads,--are not succeeding in recognising them. Others, beholding their brothers, sires, sons, and husbands slain by foes, are, O destroyer of Madhu, striking their heads with their own hands. Miry with flesh and blood, the Earth has become impassable with arms still holding swords in their grasp, and with heads adorned with earrings.
 
 Beholding the field strewn with their brothers and sires, and sons, those faultless ladies, who had never before suffered the least distress, are now plunged into unutterable woe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆंदू ई विधवाद दुःखवन्नु अनुभविसिरदिद्द ई अनिंदितॆयरु सहोदररु, तंदॆयरु मत्तु पुत्ररिंद तुंबिहोगिरुव ई वसुंधरॆयन्नु नोडि दुःखदल्लि मुळुगिहोगिद्दारॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1453,6 +1707,11 @@ Beholding the field strewn with their brothers and sires, and sons, those faultl
 Behold, O Janardana, those numerous bevies of Dhritarashtra’s daughters-in-law, resembling successive multitudes of handsome fillies adorned with excellent manes!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! सुंदर केशराशिगळ धृतराष्ट्रन ई किशोरी सॊसॆयरु हॆण्णु कुदुरॆ मरिगळ हिंडिनंतॆ गोळिडुत्तिरुवुदन्नु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यूथानीव किशोरीणां सुकेशीनां जनार्दन।  
@@ -1484,6 +1743,11 @@ Behold, O Janardana, those numerous bevies of Dhritarashtra’s daughters-in-law
 What, O Keshava, can be a sadder spectacle for me to behold than that presented by those ladies of fair forms who have assumed such an aspect? Without doubt, I must have perpetrated great sins in my former lives, since I am beholding, O Keshava, my sons and grandsons and brothers all slain by foes.’
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल स्त्रीयरु इल्लिगॆ बंदु जोरागि कूगिकॊळ्ळुत्तिरुवुदन्नु नानु नोडुत्तिद्देनॆ. केशव! इदक्किंतलू हॆच्चिन दुःखवु नन्न नॆनपिगॆ बरुत्तिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतो दुःखतरं किं नु केशव प्रतिभाति मे।  
@@ -1509,6 +1773,11 @@ What, O Keshava, can be a sadder spectacle for me to behold than that presented 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+केशव! हतराद पुत्ररन्नू, पौत्ररन्नू, सहोदररन्नू नानु नोडुत्तिद्देनॆंदरॆ नन्न पूर्व जन्मदल्लि निश्चयवागियू नानु पापवन्नॆसगिरबेकु!” हीगॆ विलपिसुत्ता आर्तळागिद्द गांधारियु हतनागिद्द तन्न मगनन्नु नोडिदळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1550,6 +1819,11 @@ While indulging in such lamentations in grief, Gandhari’s eyes fell upon her s
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भगवान् श्रीकृष्णको सम्बोधित करके पुत्रशोकसे व्याकुल हो इस प्रकार आर्तविलाप करती हुई गान्धारीने युद्धमें मारे गये अपने पुत्र दुर्योधनको देखा॥६१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि स्त्रीपर्वदल्लि आयोधनदर्शन ऎन्नुव हदिनारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

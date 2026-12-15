@@ -14,6 +14,11 @@ title_full = "164 नृशंस अर्थात् अत्यन्त �
 
 नृशंस अर्थात् अत्यन्त नीच पुरुषके लक्षण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नृशंस अथवा क्रूरिय लक्षणगळु (1-13).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "164 नृशंस अर्थात् अत्यन्त �
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'I know what benevolence is, in consequence of my observation of persons that are good. I do not, however, know them that are malevolent, nor the nature of their acts, O Bharata.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भारत! सदा सत्पुरुषर दर्शनदिंद कोमलवागि वर्तिसुववर कुरितु तिळिदिद्देनॆ. आदरॆ क्रूरियागिरुववर मत्तु अवर कर्मगळ कुरितु ननगॆ तिळिदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _युधिष्ठिरने पूछा—_ भरतनन्दन! �
 Indeed, people avoid malevolent persons of cruel deeds even as they avoid thorns and pitfalls and fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुळ्ळु, बावि मत्तु अग्नियन्नु हेगॆ वर्जिसुत्तारो हागॆ नररु क्रूर कर्मगळन्नॆसगुव मनुष्यरन्नू वर्जिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कण्टकान् कूपमग्निं च वर्जयन्ति यथा नराः।  
@@ -89,6 +104,11 @@ Indeed, people avoid malevolent persons of cruel deeds even as they avoid thorns
 It is evident, O Bharata, that he who is malevolent is sure to burn (with misery) both here and hereafter. Therefore, O thou of Kuru's race, tell me what, in truth, the acts of such a person are.'
 
 "Bhishma said, 'Malevolent persons always do wicked acts and feel an irresistible inclination for doing them. They slander others and incur obloquy themselves. They always regard themselves as cheated of what is their due. A malevolent person brags of his own acts of charity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! कौरव्य! क्रूरिगळु नित्यवू इल्लि मत्तु मरणानंतरवू अधमरागिये इरुत्तारॆ. आदुदरिंद अंथवर धर्मविनिश्चयवन्नु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -133,6 +153,19 @@ It is evident, O Bharata, that he who is malevolent is sure to burn (with misery
 He sees others with malicious eyes. He is very mean. He is deceitful, and full of cunning. He never gives others their dues. He is arrogant. He keeps evil company and is always boastful. He fears and suspects all with whom he comes into contact.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “मनस्सिनल्लि अत्यंत गाढ आसॆगळन्निट्टुकॊंडिरुव, कुत्सित कॆलसगळन्नु माडबयसुव, इतररन्नु निंदिसुव मत्तु इतरर निंदनॆगॊळगागुव, इतररिंद बंधितनागिरुव मत्तु इतररन्नु बंधिसुव, तानु माडिद दानगळ कुरितु मत्तॆ मत्तॆ हेळिकॊळ्ळुव, क्षुद्र, नीचकर्मगळन्नॆसगुव, शठ, असंभोगी, अतिमानवंत, विषयासक्त, जंबकॊच्चिकॊळ्ळुव, ऎल्लरन्नू अतियागि शंकिसुव, क्रूरवागि मातनाडुव, मूढ, कृपण, तन्नदे वर्गदवरन्नु प्रशंसिसुव, आश्रमद्वेषियागि सततवू वर्णसंकरगळन्नुंटुमाडुव, हिंसाविहारी, सततवू गुण-अवगुणगळन्नु समानवॆंदु तिळिदुकॊळ्ळुव, अतियागि सुळ्ळुहेळुव, उदार मनस्सिल्लद, लुब्ध – मनुष्यनु क्रूर कर्मियॆंदु हेळिद्दारॆ. [^bmr_12_158_158_1] [^bmr_12_158_158_2] [^bmr_12_158_158_3] [^bmr_12_158_158_4]
+
+[^bmr_12_158_158_1]: स्पृहा स्याद् गर्हिता चैव विधित्सा चैव कर्मणाम्। ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+
+[^bmr_12_158_158_2]: वंचितो बुध्यते स च। ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+
+[^bmr_12_158_158_3]: असंविभागी ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+
+[^bmr_12_158_158_4]: पुरुषो ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्पृहा स्याद् गर्हिता चैव विधित्सा चैव कर्मणाम्।  
@@ -173,6 +206,13 @@ _भीष्मजीने कहा—_ राजन्! जिसके म�
 He is of foolish understanding. He practises miserliness. He praises his associates. He cherishes an inordinate aversion and hatred for all recluses who have retired into the woods. He takes delight in injuring others. He is utterly regardless of distinguishing the merits and faults of others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु धर्मशील गुणोपेतरन्ने पापिगळॆंदु अपमानिसुत्तानॆ. तन्न स्वभाववन्ने आदर्शवॆंदु तिळिदु यार मेलू विश्वासनवन्निट्टिरुवुदिल्ल. [^bmr_12_158_158_5]
+
+[^bmr_12_158_158_5]: आत्मशीलप्रमाणेन ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मशीलं गुणोपेतं पापमित्यवगच्छति ।  
@@ -196,6 +236,11 @@ He is of foolish understanding. He practises miserliness. He praises his associa
 <details><summary>Ganguli</summary>
 
 He is full of lies. He is discontented. He is exceedingly covetous, and always acts cruelly. Such a person regards a virtuous and accomplished man as a pest, and thinking everybody else to be like himself never trusts any one.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इतरर अवहेळनवागुत्तदॆयॆंदरॆ अवर गुप्त दोषगळन्नू बहिरंगगॊळिसिबिडुत्तानॆ. अवन मत्तु इतरर अपराधगळु ऒंदे आगिद्दरू तन्न वृत्तिगागि इतररन्नु नाशपडिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -223,6 +268,11 @@ He is full of lies. He is discontented. He is exceedingly covetous, and always a
 Such a person proclaims the faults of other people however unsuspected those faults might viz. With regard to such faults, however, as similar to those that stain his own self, he does not refer to them even remotely, for the sake of the advantage he reaps from them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तनगॆ उपकारमाडिदवरन्नू तन्न परम वंचनॆय जालदल्लि इरिसिकॊळ्ळुत्तानॆ. अवरिगॆ धनवन्नित्तिद्दरू बहुकालद वरॆगॆ पश्चात्तापपडुत्तिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथोपकारिणं चैव मन्यते वञ्चितं परम्।  
@@ -246,6 +296,11 @@ Such a person proclaims the faults of other people however unsuspected those fau
 <details><summary>Ganguli</summary>
 
 He regards the person that does him good as a simpleton whom he has cleverly deceived. He is filled with regret for having at any time made any gift of wealth even unto a benefactor.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भक्ष्य, भोज्य, लेहगळु, मत्तु अन्य उत्तम भोजनवन्नु इन्नॊब्बरु नोडुत्तिद्दरू अवरिगॆ कॊडदे तानॊब्बने तिन्नुववनन्नु क्रूरि ऎंदु तिळियबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -273,6 +328,11 @@ He regards the person that does him good as a simpleton whom he has cleverly dec
 Know him for a malevolent and wicked person who quietly and alone takes comestibles and drinks and other kinds of food that are regarded choice, even when persons are standing by with wishful eyes. He on the other hand, who dedicates the first portion to Brahmanas and takes what remains, dividing it with friends and kinsmen, attains to great felicity in the next world and infinite happiness here.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु ब्राह्मणरिगॆ कॊट्टु नंतर सुहृदयरॊंदिगॆ ऊट माडुववनु इल्लि अनंत सुखवन्नु भोगिसुत्तानॆ मत्तु मरणानंतर स्वर्गलोकवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणेभ्यः प्रदायाग्रं यः सुहृद्भिः सहाश्नुते।  
@@ -298,6 +358,11 @@ Know him for a malevolent and wicked person who quietly and alone takes comestib
 I have now, O chief of the Bharatas, said unto thee what the indications are of the wicked and malevolent man. Such a person should always be avoided by a man of wisdom.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ!  हीगॆ निनगॆ नृशंसन कुरितु हेळिद्देनॆ.  कल्याणवन्नु बयसुव पुरुषनु सदा नृशंसरन्नु वर्जिसबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष ते भरतश्रेष्ठ नृशंसः परिकीर्तितः।  
@@ -307,6 +372,11 @@ I have now, O chief of the Bharatas, said unto thee what the indications are of 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतश्रेष्ठ! इस प्रकार तुम्हारे प्रश्नके अनुसार यहाँ नृशंस मनुष्यका परिचय दिया गया है। विज्ञ पुरुषको चाहिये कि वह सदा उससे बचकर रहे॥१३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि आपद्धर्म पर्वदल्लि नृशंसाख्यान ऎन्नुव नूराऐवत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

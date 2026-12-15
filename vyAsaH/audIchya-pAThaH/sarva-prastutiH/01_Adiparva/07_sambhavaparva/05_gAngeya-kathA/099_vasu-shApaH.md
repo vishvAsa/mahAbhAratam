@@ -18,6 +18,11 @@ title_full = "099 महर्षि वसिष्ठद्वारा वस
 
 महर्षि वसिष्ठद्वारा वसुओंको शाप प्राप्त होनेकी कथा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गंगॆयु शंतनुविगॆ वसुगळिगॆ वसिष्ठनिंद दॊरॆत शाप मत्तु तानु अवरिगॆ नीडिद वरद कुरितु विवरिसुवुदु (1-46).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "099 महर्षि वसिष्ठद्वारा वस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शंतनुवु हेळिदनु: “ई आपवनॆंब हॆसरिनवनु यारु? वसुगळु माडिद दुष्कृतवादरू एनित्तु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -58,6 +68,11 @@ _शान्तनुने पूछा—_ देवि! ये आपव न
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मत्तु ई कुमार गंगादत्तनु एनु माडिद्दानॆंदु ईग मनुष्यरल्लि बदुकबेकु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेन च कुमारेण त्वया दत्तेन किं कृतम्।  
@@ -81,6 +96,11 @@ _शान्तनुने पूछा—_ देवि! ये आपव न
 <details><summary>Ganguli</summary>
 
 (Sambhava Parva continued)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वसुगळु सर्वलोकगळ ऒडॆयरु. अंथवरु एकॆ मनुष्यरागि हुट्टिदरु ऎन्नुवुदन्नु ननगॆ हेळु जाह्नवि!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -113,6 +133,11 @@ _शान्तनुने पूछा—_ देवि! ये आपव न
 "Santanu asked, 'What was the fault of the Vasus and who was Apava, through whose curse the Vasus had to be born among men? What also hath this child of thine, Gangadatta, done for which he shall have to live among men? Why also were the Vasus, the lords of the three worlds, condemned to be born amongst men? O daughter of Jahnu, tell me all.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन ई मातुगळिगॆ उत्तरवागि देवि जह्नुपुत्रि गंगॆयु पति पुरुषर्षभ शंतनुवन्नुद्देशिसि हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ता तदा गङ्गा राजानमिदमब्रवीत्।  
@@ -143,6 +168,11 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 "Vaisampayana continued, 'Thus addressed, the celestial daughter of Jahnu, Ganga, then replied unto the monarch, her husband, that bull amongst men, saying, 'O best of Bharata's race, he who was obtained as son by Varuna was called Vasishtha, the Muni who afterwards came to be known as Apava. He had his asylum on the breast of the king of mountains called Meru. The spot was sacred and abounded with birds and beasts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भरतसत्तम! हिंदॆ वरुणनु पुत्रनोर्वनन्नु पडॆदनु. अवनु वसिष्ठनॆंब हॆसरिन मुनि. अवनु आपवनॆंदू ख्यात.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं लेभे वरुणः पुत्रं पुरा भरतसत्तम।  
@@ -166,6 +196,11 @@ _गंगा बोलीं—_ भरतश्रेष्ठ! पूर्�
 <details><summary>Ganguli</summary>
 
 And there bloomed at all times of the year flowers of every season.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन पुण्य आश्रम संकुलवु नगेंद्र मेरुविन पार्श्वदल्लित्तु मत्तु अदु मृगपक्षिगणगळिंद हागू सदाकाल कुसुमगळिंद तुंबिकॊंडित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -193,6 +228,11 @@ And there bloomed at all times of the year flowers of every season.
 And, O best of Bharata's race, that foremost of virtuous men, the son of Varuna, practised his ascetic penances in those woods abounding with sweet roots and water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! स्वादिष्टवाद फल-मूल-जलगळिंदॊडगूडिद आ वनदल्लि पुण्यकृतरल्लि श्रेष्ठ वारुणियु तपस्सिनल्लि निरतनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वारुणिस्तपस्तेपे तस्मिन् भरतसत्तम।  
@@ -216,6 +256,11 @@ And, O best of Bharata's race, that foremost of virtuous men, the son of Varuna,
 <details><summary>Ganguli</summary>
 
 "Daksha had a daughter known by the name of Surabhi, who, O bull of Bharata's race, for benefiting the world, brought forth, by her connection with Kasyapa, a daughter (Nandini) in the form of a cow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दक्षनिगॆ सुरभि ऎन्नुव अतिगर्वितॆ मगळॊब्बळिद्दळु. भरतर्षभ! ई देवियु जगत्तिन अनुग्रहार्थक्कागि कश्यपनिंद सर्वकामगळन्नू पूरैसुव हालुळ्ळ श्रेष्ठ गोवॊंदक्कॆ जन्मवित्तळु. आ हसुवन्नु तन्न होमधेनुवागि धर्मात्म वारुणियु पडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -274,6 +319,11 @@ And, O best of Bharata's race, that foremost of virtuous men, the son of Varuna,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ हसुवु तपस्विगळ आ अरण्यदल्लि मुनिगळिंद सेविसल्पडुत्ता, रम्य हुल्लुगावलिनल्लि निर्भयळागि मेयुत्ता वासिसुत्तिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तस्मिंस्तापसारण्ये वसन्ती मुनिसेविते।  
@@ -293,6 +343,11 @@ And, O best of Bharata's race, that foremost of virtuous men, the son of Varuna,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! ऒम्मॆ देवदेवर्षिसेवित सर्व वसुगळू पृथुविन नायकत्वदल्लि आ वनक्कॆ आगमिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -314,6 +369,11 @@ And, O best of Bharata's race, that foremost of virtuous men, the son of Varuna,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तम्म तम्म पत्निगळॊंदिगॆ आ वनवन्नॆल्ला सुत्तिदरु मत्तु आ रमणीय पर्वत-वनगळल्लि रमिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते सदारा वनं तच्च व्यचरन्त समन्ततः।  
@@ -333,6 +393,11 @@ And, O best of Bharata's race, that foremost of virtuous men, the son of Varuna,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वासवविक्रम! अवरल्लि ओर्व वसुविन पत्नियु वनदल्लि संचरिसुत्तिद्दाग मुनि वसिष्ठन सर्वकामगळन्नु पूरैसबल्ल, आ उत्तम सुंदर गोवन्नु कंडळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -357,6 +422,11 @@ And, O best of Bharata's race, that foremost of virtuous men, the son of Varuna,
 <details><summary>Ganguli</summary>
 
 That foremost of all kine, Nandini, was the cow of plenty (capable of granting every desire).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गोवृषभेक्षण! आ गोविन शीलतॆ मत्तु द्रविणसंपत्तन्नु नोडि विस्मितळाद अवळु आ उत्तम, शीलवंत, सर्वगुणोपेत, सुंदर, सुंदर बाल मत्तु मुखगळन्नु हॊंदिद, ऒळ्ळॆय हालन्नु नीडुव हसुवन्नु द्यौविगॆ तोरिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -396,6 +466,21 @@ That foremost of all kine, Nandini, was the cow of plenty (capable of granting e
 The virtuous son of Varuna obtained Nandini for his Homa rites. And Nandini, dwelling in that hermitage which was adored by Munis, roamed about fearlessly in those sacred and delightful woods.
 
 "One day, O bull of Bharata's race, there came into those woods adored by the gods and celestial Rishis, the Vasus with Prithu at their head. And wandering there with their wives, they enjoyed themselves in those delightful woods and mountains. And as they wandered there, the slender-waisted wife of one of the Vasus, O thou of the prowess of Indra, saw in those woods Nandini, the cow of plenty. And seeing that cow possessing the wealth of all accomplishments, large eyes, full udders, fine tail, beautiful hoofs, and every other auspicious sign, and yielding much milk, she showed the animal to her husband Dyu. O thou of the prowess of the first of elephants, when Dyu was shown that cow, he began to admire her several qualities and addressing his wife, said, 'O black-eyed girl of fair thighs, this excellent cow belongeth to that Rishi whose is this delightful asylum. O slender-waisted one, that mortal who drinketh the sweet milk of this cow remaineth in unchanged youth for ten thousand years.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! पौरवनंदन! ई रीति गुणसमायुक्त हसुवन्नु वसुनंदिनियु वसुविगॆ तोरिसिदळु.
+
+राज! गजेंद्र! इंद्रविक्रम! आ हसुवन्नु नोडिदॊडनॆये द्यौ अदर रूपगुणगळन्नु हॊगळुत्ता तन्न देविगॆ हेळिदनु:
+
+“वरारोहे! ई कप्पु कण्णुगळुळ्ळ उत्तम गोवु ई उत्तम वनगळ ऒडॆय वारुणिगॆ सेरिद्दुदु.
+
+सुमध्यमे! इदर स्वादिष्ट हालन्नु कुडिद मर्त्यनु हत्तु साविर वर्षगळ पर्यंत स्थिरयौवनियागि जीविसबल्ल.”
+
+नृपोत्तम! आ सुमध्यमॆ अनवद्यांगियु ई मातन्नु केळि तन्न दीप्ततेजस पतियन्नुद्देशिसि हेळिदळु:
+
+“ननगॆ मनुष्यलोकदल्लि रूपयौवनशालि नरदेवात्मजॆ जिनवति ऎंब हॆसरिन सखियॊब्बळिद्दाळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -449,6 +534,11 @@ The virtuous son of Varuna obtained Nandini for his Homa rites. And Nandini, dwe
 O best of monarchs, hearing this, the slender-waisted goddess of faultless features then addressed her lord of blazing splendour and said, 'There is on earth a friend of mine, Jitavati by name, possessed of great beauty and youth. She is the daughter of that god among men, the royal sage Usinara, endued with intelligence and devoted to truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धीमंत, सत्यसंध, राजर्षि उशीनरन मगळाद अवळु तन्न रूप संपत्तिनिंद मानुष लोकदल्लिये प्रसिद्धळागिद्दाळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाम्ना जितवती नाम रूपयौवनशालिनी।  
@@ -476,6 +566,13 @@ O best of monarchs, hearing this, the slender-waisted goddess of faultless featu
 <details><summary>Ganguli</summary>
 
 I desire to have this cow, O illustrious one, with her calf for that friend of mine. Therefore, O best of celestials, bring that cow so that my friend drinking of her milk may alone become on earth free from disease and decrepitude. O illustrious and blameless one, it behoveth thee to grant me this desire of mine. There is nothing that would be more agreeable to me.' On hearing these words of his wife, Dyu, moved by the desire of humouring her, stole that cow, aided by his brothers Prithu and the others. Indeed, Dyu, commanded by his lotus-eyed wife, did her bidding, forgetting at the moment the high ascetic merits of the Rishi who owned her.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाभाग! अवळिगोस्कर ई गोवु मत्तु अदर करु ननगॆ बेकु. पुण्यवर्धन! अमरश्रेष्ठ! बेगनॆ अदन्नु तॆगॆदुकॊंडु बा. मानद! अदर हालन्नु कुडिदु नन्न सखियु मनुष्यलोकदल्लि वृद्धाप्य मत्तु रोग वर्जितळाद ऒब्बळे ऒब्बळॆंदु ऎनिसिकॊळ्ळुत्ताळॆ.
+
+महाभाग! अनिंदित! ननगागि इदन्नॊंदन्नु नीनु माडबेकु. इदन्नु बिट्टु बेरॆ एनू ननगॆ संतोषवन्नु कॊडुवुदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -507,6 +604,13 @@ I desire to have this cow, O illustrious one, with her calf for that friend of m
 <details><summary>Ganguli</summary>
 
 He did not think at the time that he was going to fall by committing the sin of stealing the cow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देविय ई वचनगळन्नु केळिद द्यौ अवळिगॆ प्रियवादद्दन्नु माडलोसुग पृथुविन नायकत्वदल्लि तन्न सहोदररन्नु सेरि आ हसुवन्नु अपहरिसि तंदनु.
+
+नृप! आ कमलपत्राक्षियिंद नियुक्तगॊंड द्यौ आ ऋषिय तीव्र तपस्सन्नु निरीक्षिसलु असमर्थनादनु मत्तु आ हसुवन्नु अपहरिसुवुदरिंदागबहुदाद तन्न अधोगतिय कुरितु योचिसलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -559,6 +663,11 @@ He did not think at the time that he was going to fall by committing the sin of 
 "When the son of Varuna returned to his asylum in the evening with fruits he had collected, he beheld not the cow with her calf there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+फलगळन्नु तॆगॆदुकॊंडु आश्रमपदवन्नु सेरिद वारुणियु आ उत्तम काननदल्लि करुविन सहित गोवन्नु काणलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाश्रमपदं प्राप्तः फलान्यादाय वारुणिः।  
@@ -578,6 +687,11 @@ He did not think at the time that he was going to fall by committing the sin of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ तपोधननु आग वनविडी अदन्नु हुडुकिदनु. ऎष्टु हुडुकिदरू आ उदार मनस्सिन मुनिगॆ गो काणलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -610,6 +724,11 @@ He did not think at the time that he was going to fall by committing the sin of 
 He began to search for them in the woods, but when the great ascetic of superior intelligence found not his cow on search, he saw by his ascetic vision that she had been stolen by the Vasus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न दिव्य दृष्ठियिंद हसुवु वसुगळिंद अपहरणवागिदॆ ऎंदु तिळिद अवनु तक्षणवे क्रोधवशनागि वसुगळिगॆ शापवन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञात्वा तथापनीतां तां वसुभिर्दिव्यदर्शनः।  
@@ -629,6 +748,11 @@ He began to search for them in the woods, but when the great ascetic of superior
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“वसुगळु नन्न सुंदर बालवन्नुळ्ळ हालन्नीयुव हसुवन्नु कद्दिरुवुदरिंद अवरॆल्लरू निस्संशयवागि मानुषरल्लि जनिसुत्तारॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -668,6 +792,11 @@ His wrath was instantly kindled and he cursed the Vasus, saying, 'Because the Va
 "O thou bull of Bharata's race, the illustrious Rishi Apava thus cursed the Vasus in wrath. And having cursed them, the illustrious one set his heart once more on ascetic meditation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! ई रीति मुनिसत्तम भगवान् आपवनु कोपवशनागि वसुगळन्नु शपिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं शशाप भगवान् वसूंस्तान् भरतर्षभ।  
@@ -697,6 +826,15 @@ His wrath was instantly kindled and he cursed the Vasus, saying, 'Because the Va
 <details><summary>Ganguli</summary>
 
 And after that Brahmarshi of great power and ascetic wealth had thus in wrath cursed the Vasus, the latter, O king, coming to know of it, speedily came into his asylum. And addressing the Rishi, O bull among kings, they endeavoured to pacify him. But they failed, O tiger among men, to obtain grace from Apava--that Rishi conversant, with all rules of virtue. The virtuous Apava, however, said, 'Ye Vasus, with Dhava and others, ye have been cursed by me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरन्नु शपिसि आ महाभागनु तपस्सिनल्लिये तन्न मनवन्नित्तनु. राजन्! ई रीति आ ऎंटु वसुगळु रोषसमन्वित तपोधन, महाप्रभावी, ब्रह्मर्षि देवनिंद शपिसल्पट्टरु.
+
+शपिसल्पट्टिद्देवॆ ऎंदु तिळिद आ महात्मरु आश्रमपदवन्नु तलुपि ऋषिय बळि बंदरु.
+
+पार्थिवर्षभ! पुरुषव्याघ्र! वसुगळु आ ऋषियन्नु शांतगॊळिसलु प्रयत्निसिदरु. आदरू सर्वधर्म विशारद ऋषिसत्तम आपवनिंद आशीर्वादवु दॊरॆयलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -731,6 +869,11 @@ And after that Brahmarshi of great power and ascetic wealth had thus in wrath cu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मात्मनु हेळिदनु: “निम्मल्लि धर मॊदलाद एळु जनरु इंदिनिंद ऒंदु वर्षदॊळगॆ शापदिंद विमुक्तरागुत्तीरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवाच च स धर्मात्मा शप्ता यूयं धरादयः।  
@@ -754,6 +897,11 @@ And after that Brahmarshi of great power and ascetic wealth had thus in wrath cu
 <details><summary>Ganguli</summary>
 
 But ye shall be freed from my curse within a year of your birth among men. But he for whose deed ye have been cursed by me he, viz., Dyu, shall for his sinful act, have to dwell on earth for a length of time. I shall not make futile the words I have uttered in wrath. Dyu, though dwelling on Earth, shall not beget children.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यार कॆलसदिंद नीवॆल्लरू नन्निंद शपिसल्पट्टिद्दीरो आ द्यौ मात्र तन्न कर्मदिंदागि मनुष्य लोकदल्लि दीर्घकाल वासिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -785,6 +933,11 @@ But ye shall be freed from my curse within a year of your birth among men. But h
 <details><summary>Ganguli</summary>
 
 He shall, however, be virtuous and conversant with the scriptures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निम्म मेलिन क्रोधदिंदागली अथवा सुळ्ळन्नु हेळलोसुग ई मातन्नु हेळुत्तिल्ल. आ महात्मनु मनुष्य लोकदल्लि संततियन्नु पडॆयुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -820,6 +973,11 @@ He shall, however, be virtuous and conversant with the scriptures.
 <details><summary>Ganguli</summary>
 
 He shall be an obedient son to his father, but he shall have to abstain from the pleasure of female companionship.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनॊब्ब धर्मात्मनू, सर्वशास्त्रविशारदनू, पितन प्रियकार्य निरतनू, आगि स्त्रीभोगवन्नु वर्जिसुत्तानॆ.” ऎल्ल वसुगळिगू ई रीति हेळिद भगवान् ऋषियु तॆरळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -872,6 +1030,11 @@ He shall be an obedient son to his father, but he shall have to abstain from the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आनंतर, समस्त वसुगळू नन्न बळि बंदाग नानु अवरिगॆ ऒंदु वरवन्नु इत्तॆ. आग अवरु “गंगे! नावु हुट्टिदाक्षणवे स्वयं नीनु नीरिनल्लि हाकिबिडु!” ऎंदु याचिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयाचन्त च मां राजन् वरं तच्च मया कृतम्।  
@@ -897,6 +1060,11 @@ He shall be an obedient son to his father, but he shall have to abstain from the
 And, O king, the begged of me the boon that as soon as they would be born, I should throw them into the water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! शपित आ देवतॆगळन्नु मनुष्य लोकदिंद मुक्ति नीडलोसुगवे नानु इदन्नॆल्ल माडिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तेषामहं सम्यक् शप्तानां राजसत्तम।  
@@ -916,6 +1084,11 @@ And, O king, the begged of me the boon that as soon as they would be born, I sho
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ, नृपोत्तम! राजन्! भारत! ई द्यौ ऒब्बनु मात्र ऋषिय शापदंतॆ मनुष्य लोकदल्लि दीर्घकाल वासिसुत्तानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -978,6 +1151,11 @@ And, O best of kings, I did as they desired, in order to free them from their ea
 And taking with her the child, she went away to the region she chose.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति कथॆयन्नु हेळिद देवियु अल्लिये अंतर्धानळादळु. होगुवाग आ कुमारनन्नू करॆदुकॊंडु होदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदाख्याय सा देवी तत्रैवान्तरधीयत।  
@@ -1001,6 +1179,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And that child of Santanu was named both Gangeya and Devavrata and excelled his father in all accomplishments.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गुणगळल्लि शंतनुवन्नू मीरिद शंतनु पुत्रनु ऎरडु हॆसरुगळिंद करॆयल्पट्टनु: देवव्रत मत्तु गांगेय.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1028,6 +1211,11 @@ And that child of Santanu was named both Gangeya and Devavrata and excelled his 
 <details><summary>Ganguli</summary>
 
 "Santanu, after the disappearance of his wife, returned to his capital with a sorrowful heart. I shall now recount to thee the many virtues and the great good fortune of the illustrious king Santanu of the Bharata race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शंतनवु शोकार्तनागि तन्न पुरक्कॆ तॆरळिदनु. महाभाग्यवंतनू, यशस्वियू, याव द्युतिवंतन इतिहासवन्नु महाभारतदल्लि हेळल्पडुत्तिदॆयो आ भारत नृप, शंतनुविन अमित गुणगळन्नु संकीर्तिसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1064,6 +1252,11 @@ Indeed, it is this splendid history that is called the Mahabharata.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उन भरतवंशी महात्मा नरेशके महान् सौभाग्यका भी मैं वर्णन करूँगा, जिनका उज्ज्वल इतिहास ‘महाभारत’ नामसे विख्यात है॥४९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि आपवोपाख्यानदल्लि तॊंभत्त्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

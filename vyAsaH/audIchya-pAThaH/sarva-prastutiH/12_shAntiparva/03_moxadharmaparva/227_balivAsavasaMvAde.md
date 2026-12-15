@@ -14,6 +14,11 @@ title_full = "227 इन्द्र और बलिका संवाद—�
 
 इन्द्र और बलिका संवाद—काल और प्रारब्धकी महिमाका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+काल मत्तु प्रारब्धगळ महिमॆयन्नु वर्णिसुव बलि-वासवर संवाद (1-118).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "227 इन्द्र और बलिका संवाद—�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'What, indeed, is good for a man that is sunk in dire distress, when loss of friends or loss of kingdom, O monarch has occurred? In this world, O bull of Bharata's race, thou art the foremost of our instructors. I ask thee this. It behoveth thee to tell me what I ask.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “महीपाल! बंधुनाश मत्तु पुनः राज्यनाशद कष्टकर व्यसनदल्लि मुळुगिरुव पुरुषनिगॆ यावुदु श्रेयस्करवु?
+
+भरतर्षभ! ई लोकदल्लि नीने नमगॆ श्रेष्ठ बोधकनागिरुवॆ. नानु निन्नल्लि इदन्नु केळुत्तिद्देनॆ. अदन्नु ननगॆ हेळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -63,6 +75,11 @@ _युधिष्ठिरने पूछा—_ भूपाल! जो म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “नृप! पत्नि-पुत्ररिंदलू, धनदिंदलू, सुखदिंदलू वियुक्तनागि कष्टकर व्यसदल्लि मुळुगिरुववनिगॆ धैर्यवे श्रेयस्करवादुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -97,6 +114,13 @@ _भीष्मजीने कहा—_ राजा युधिष्ठि
 "Bhishma said, 'For one that has been deprived of sons and wives and pleasures of every kind and wealth, and that has been plunged into dire distress, fortitude is of the highest good, O king! The body is never emaciated of one that is always possessed of fortitude. Grieflessness bears happiness within it, and also health that is a superior possession. In consequence again of this health of body, once may again acquire prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धैर्यदिंद युक्तनादवन शरीरवु क्षीणिसुवुदिल्ल. धैर्यविद्दवनु शरीरद आरोग्यवन्नु हॊंदि पुनः श्रीयन्नु पडॆदुकॊळ्ळुत्तानॆ. [^bmr_12_220_220_1]
+
+[^bmr_12_220_220_1]: विशोकता सुखं धत्ते धत्ते चारोग्यमुत्तमम्।   (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशोकता सुखं धत्ते धत्ते चारोग्यमुत्तमम् ॥ ४ ॥  
@@ -126,6 +150,13 @@ _भीष्मजीने कहा—_ राजा युधिष्ठि
 <details><summary>Ganguli</summary>
 
 That wise man, O sire, who adheres to a course of righteous conduct (while afflicted by distress) succeeds in acquiring prosperity, patience, and perseverance in the accomplishment of all his objects.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सात्त्विक वृत्तियन्नु आश्रयिसिद मनुष्य राजरु कर्मगळल्लि निष्ठॆयन्नू, स्थैर्य-धैर्यगळन्नू हॊंदिरुत्तारॆ. [^bmr_12_220_220_2]
+
+[^bmr_12_220_220_2]: प्राज्ञो (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -159,6 +190,11 @@ That wise man, O sire, who adheres to a course of righteous conduct (while affli
 In this connection is once more cited the old narrative of the discourse between Vali and Vasava, O Yudhishthira!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! ई विषयदल्लि पुरातन इतिहासवाद बलि-वासवर संवादवन्नु पुनः उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रैवोदाहरन्तीममितिहासं पुरातनम् ॥ ६ ॥  
@@ -190,6 +226,13 @@ In this connection is once more cited the old narrative of the discourse between
 <details><summary>Ganguli</summary>
 
 After the battle between the gods and the Asuras, in which a large number of Daityas and Danavas fell, had come to an end. Vali became king. He was deceived by Vishnu who once more established his sway over all the worlds. He, of a hundred sacrifices was once more invested with the sovereignty of the deities. After the rule of the deities had thus been re-established, and the four orders of men had been re-established in the practice of their respective courses of duty, the three worlds once more swelled with prosperity, and the Self-born became glad at heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवासुरर युद्धवु नडॆयुत्तिरलु विष्णुवु तन्न विक्रमदिंद लोकगळन्नु पडॆदुकॊंडु दैत्य-दानवर नाशवागलु शतक्रतुवु देवराजनादनु.
+
+देवतॆगळिगागि यज्ञगळु नडॆदवु. चातुर्वर्ण्यगळु व्यवस्थितगॊंडवु. मूरु लोकगळु समृद्धिगॊळ्ळुत्तिरलु स्वयंभुवु संतोषगॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -229,6 +272,11 @@ After the battle between the gods and the Asuras, in which a large number of Dai
 At that time, accompanied by the Rudras, the Vasus, the Adityas, the Aswins, the celestial Rishis, the Gandharvas, the Siddhas, and other superior orders of beings, the puissant Sakra, seated in splendour on his four-tusked prince of elephants, called Airavata, made a progress through all the worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग प्रभु शक्रनु नाल्कु दंतगळिद्द, चॆन्नागि पळगिद्द, वारणेंद्र ऐरावतवन्नेरि रुद्ररु-वसुगळु-आदित्यरु-अश्विनियरु-ऋषिगळु-गंधर्वरु-भुजगेंद्ररु-सिद्धरिंद परिवृतनागि श्रीयिंद आवृतनागि लोकसंचारक्कॆ हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुद्रैर्वसुभिरादित्यैरश्विभ्यामपि चर्षिभिः ॥ ९ ॥  
@@ -265,6 +313,11 @@ At that time, accompanied by the Rudras, the Vasus, the Adityas, the Aswins, the
 One day, while thus engaged, the wielder of the thunderbolt beheld Virochana's son Vali within a certain mountain cave on the sea-shore.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ वज्रियु समुद्रतीरद यावुदो ऒंदु गिरिय गुहॆयॊळगॆ विरोचनन मग बलियन्नु कंडु अवन बळिसारिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कदाचित् समुद्रान्ते कस्मिंश्चिद् गिरिगह्वरे।  
@@ -288,6 +341,11 @@ One day, while thus engaged, the wielder of the thunderbolt beheld Virochana's s
 <details><summary>Ganguli</summary>
 
 Seeing the prince of Danavas, he approached him. Beholding the chief of the deities, viz., Indra, thus seated on the back of Airavata and surrounded by the several orders of the celestials, the prince of the Daityas showed no signs of sorrow or agitation. Indra also, seeing Vali staying unmoved and fearless, addressed him from the back of his foremost of elephants, saying, 'How is it, O Daitya, that thou art so unmoved?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवगणगळिंद आवृतनागि ऐरावतन मेलेरिद्द सुरेंद्र इंद्रनन्नु नोडि दैत्येंद्र बलियु शोकिसलू इल्ल मत्तु व्यथितनू आगलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -315,6 +373,11 @@ Seeing the prince of Danavas, he approached him. Beholding the chief of the deit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बलियु अविकारनागियू निर्भयनागियू निंतिरुवुदन्नु नोडि गजश्रेष्ठनन्नु एरिद्द शतक्रतुवु हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +410,11 @@ Seeing the prince of Danavas, he approached him. Beholding the chief of the deit
 Is it due to thy heroism or thy having waited with reverence upon aged persons? Is it due to thy mind having been cleansed by penances? To whatever cause it may be due, this frame of mind is certainly very difficult of attainment. Hurled from a position that was certainly the highest, thou art now divested of all thy possessions, and thou hast been brought under the sway of thy foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“दैत्य! शौर्यदिंदलो अथवा वृद्धर सेवॆयिंदलो अथवा तपस्सिनिंद पडॆदुकॊंड तत्त्वज्ञानदिंदलो – यावुदर कारणदिंद नीनु व्यथितनागिल्ल? साधारण पुरुषरिगॆ इंथह परिस्थितियल्लियू व्यथितनागदे इरुवुदु अत्यंत दुष्करवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैत्य न व्यथसे शौर्यादथवा वृद्धसेवया।  
@@ -370,6 +438,11 @@ Is it due to thy heroism or thy having waited with reverence upon aged persons? 
 <details><summary>Ganguli</summary>
 
 O son of Virochana, what is that by having recourse to which thou dost not grieve although the occasion is for grief?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैरोचनी! नीनु शत्रुगळ वशनागियू मत्तु अनुत्तम स्थानदिंद हीननागियू कूड यावुदन्नु आश्रयिसि शोकिसबेकागिद्दरू शोकिसुत्तिल्ल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -397,6 +470,11 @@ O son of Virochana, what is that by having recourse to which thou dost not griev
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वजातियवरल्लि श्रेष्ठतॆयन्नु पडॆदुकॊंडु, अनुत्तम भोगगळन्नु भोगिसि, ईग निन्न बल-राज्यगळन्नु कळॆदुकॊंडु हेगॆ ताने शोकिसुत्तिल्ल? हेळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +507,11 @@ O son of Virochana, what is that by having recourse to which thou dost not griev
 Formerly, when thou wert invested with the sovereignty of thy own order, unrivalled pleasures were thine. Now, however, thou art divested of thy wealth and jewels and sovereignty. Tell us why thou art so unmoved. Thou wert before this a god, seated on the throne of thy sire and grandsires. Beholding thyself stripped today by thy foes, why dost thou not grieve?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ पितृ-पितामहर पददल्लि ईश्वरनागिद्द नीनु इंदु अदन्नु शत्रुगळिगॆ कळॆदुकॊंडिद्दुदन्नु नोडियू नीनु एकॆ शोकिसुत्तिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईश्वरो हि पुरा भूत्वा पितृपैतामहे पदे।  
@@ -452,6 +535,11 @@ Formerly, when thou wert invested with the sovereignty of thy own order, unrival
 <details><summary>Ganguli</summary>
 
 Thou art bound in Varuna's noose and hast been struck with my thunderbolt.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वरुणन पाशगळल्लि बंधितनागिद्दरू, वज्रदिंद हॊडॆयल्पट्टिद्दरू, पत्नियरन्नु कळॆदुकॊंडु मत्तु धनवन्नु कळॆदुकॊंडु नीनु एकॆ शोकिसुत्तिल्ल? हेळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -485,6 +573,11 @@ Thou art bound in Varuna's noose and hast been struck with my thunderbolt.
 Thy wives have been taken away and thy wealth also. Tell us why thou dost not indulge in grief. Divested of prosperity and fallen away from affluence, thou indulgest not in grief. This, indeed, is something that is very remarkable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रीयिंद भ्रष्टनागिरुवॆ. वैभव भ्रष्टनागिरुवॆ. आदरू नीनु शोकिसुत्तिल्ल ऎन्नुवुदु दुष्करवे सरि. त्रैलोक्यराज्यवु नाशगॊळ्ळलु अन्य यारु ताने जीवितवागिरलु उत्साहितरागिरुत्तारॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नष्टश्रीर्विभवभ्रष्टो यन्न शोचसि दुष्करम्।  
@@ -508,6 +601,11 @@ Thy wives have been taken away and thy wealth also. Tell us why thou dost not in
 <details><summary>Ganguli</summary>
 
 Who else, O Vali, than one like thee, could venture to bear the burthen of existence after being shorn of the sovereignty of the three worlds?' Hearing without any pain these and other cutting speeches that Indra addressed to him, asserting the while his own superiority over him, Vali, the son of Virochana, fearlessly answered his interrogator, saying the following words.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदु मत्तु अन्य कठोर मातुगळन्नु हेळि इंद्रनु अवनन्नु तिरस्करिसिदनु. अवन मातुगळन्नु सुखवागि स्वल्पवू गाभरिगॊळ्ळदे केळिद वैरोचन बलियु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -540,6 +638,11 @@ Who else, O Vali, than one like thee, could venture to bear the burthen of exist
 "Vali said, 'When calamities have oppressed me, O Sakra, what dost thou gain by such brag now? Today I behold thee, O Purandara, stand before me with the thunderbolt upraised in thy hand!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“शक्र! पुरंदर! चॆन्नागि बंधितनागिरुव नन्नॊडनॆ एकॆ नीनु ई रीति कॊच्चिकॊळ्ळुत्तिरुवॆ? वज्रवन्नु ऎत्ति हिडिदु निंतिरुवुदन्नु नानु नोडुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निगृहीते मयि भृशं शक्र किं कत्थितेन ते।  
@@ -559,6 +662,11 @@ _बलिने कहा—_ इन्द्र! जब मैं शत्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलु नीनु अशक्तनागिद्दॆ. ईग हेगॆ शक्तनागिबिट्टिद्दीयॆ? नीनल्लदे बेरॆ यारु ताने इंतह क्रूर मातुगळन्नाडबल्लरु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -583,6 +691,11 @@ _बलिने कहा—_ इन्द्र! जब मैं शत्र
 <details><summary>Ganguli</summary>
 
 Formerly, however, thou couldst not bear thyself so. Now thou hast by some means gained that power.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्तिशालियागिद्दरू तन्न वशदल्लिरुव मत्तु तन्न कैगॆ सिक्किरुव वीर शत्रुविन मेलॆ दयॆयन्नु तोरिसुववनु पुरुषनॆंदु तिळियुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -610,6 +723,11 @@ Formerly, however, thou couldst not bear thyself so. Now thou hast by some means
 Indeed, who else than thou could utter such cruel speeches?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इब्बरल्लि विवाद अथवा युद्धवु उंटादाग यारिगॆ गॆलुवागुत्तदॆ ऎन्नुवुदु अनिश्चयवादुदु. ऒब्बनिगॆ विजयवागुत्तदॆ मत्तु इन्नॊब्बनु पराभवनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिश्चयो हि युद्धेषु द्वयोर्विवदमानयोः।  
@@ -633,6 +751,13 @@ Indeed, who else than thou could utter such cruel speeches?
 <details><summary>Ganguli</summary>
 
 That person who, though able to punish, shows compassion towards a heroic foe vanquished and brought under his sway, is truly a very superior individual. When two persons fight, victory in the battle is certainly dubious. One of the two certainly becomes victorious, and the other becomes vanquished. O chief of the deities, let not thy disposition be such! Do not imagine that thou hast become the sovereign of all creatures after having conquered all with thy might and prowess!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दैवतपुंगव! स्वतः नीनु सर्वभूतगळ ईश्वरनागिद्द नन्नन्नु विक्रम मत्तु बलदिंद गॆद्दिद्दीयॆ ऎन्नुव भावनॆयु निनगुंटागदिरलि! [^bmr_12_220_220_3]
+
+[^bmr_12_220_220_3]: मा च तेऽभूत् स्वभावोऽयमिति ते देवपुंगव।   (गीता प्रॆस्/भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -660,6 +785,11 @@ That person who, though able to punish, shows compassion towards a heroic foe va
 That we have become so is not, O Sakra, the result of any act of ours. That thou hast become so, O wielder of the thunderbolt, is not the result of any act of thine. What I am now thou wilt be in the future.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्र! वज्रधारी शक्र! इंदु नीनेनु ई प्रकार राजवैभवदिंद मॆरॆयुत्तिरुवॆयो अथवा नावु ई दीन दशॆयन्नु हॊंदिद्देवो इदरल्लि नीनु माडिदुदेनू इल्ल मत्तु नावु माडिदुदेनू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतदस्मत्कृतं शक्र नैतच्छक्र कृतं त्वया।  
@@ -683,6 +813,11 @@ That we have become so is not, O Sakra, the result of any act of ours. That thou
 <details><summary>Ganguli</summary>
 
 Do not disregard me, thinking that thou hast done an exceedingly difficult feat. A person obtains happiness and misery one after another in course of Time.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग नीनु हेगिद्दीयो हागॆ नानू इरुत्तिद्दॆ. मत्तु इंदु नावु याव दशॆयल्लिरुवॆवो आ दशॆयु मुंदॆ निनगू उंटागुत्तदॆ. नीनेनो महा दुष्कृत कर्मवन्नॆसगिद्दीयॆ ऎंदु हेळिकॊंडु नन्नन्नु अपमानिसबेड!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -710,6 +845,11 @@ Do not disregard me, thinking that thou hast done an exceedingly difficult feat.
 Thou hast, O Sakra, obtained the sovereignty of the universe in course of Time but not in consequence of any especial merit in thee. It is Time that leads me on in his course. That same Time leads thee also onward. It is for this that I am not what thou art today, and thou also art not what we are!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्र! प्रतियॊब्ब पुरुषनू ऒंदाद मेलॆ ऒंदरंतॆ सुख-दुःखगळन्नु पडॆयुत्तिरुत्तानॆ. नीनू कूड कालपल्लटदिंद शक्रत्ववन्नु पडॆदिद्दीयॆ. निन्न कर्मगळिंदल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखदुःखे हि पुरुषः पर्यायेणाधिगच्छति।  
@@ -733,6 +873,11 @@ Thou hast, O Sakra, obtained the sovereignty of the universe in course of Time b
 <details><summary>Ganguli</summary>
 
 Dutiful services done to parents, reverential worship of deities, due practice of any good quality,--none of these can bestow happiness on any one. Neither knowledge, nor penances, nor gifts, nor friends, nor kinsmen can rescue one that is afflicted by Time.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कालवे नन्नन्नु कॆट्टसमयक्कॆ ऒय्युत्तिदॆ मत्तु कालवे निन्नन्नु ऒळ्ळॆय समयक्कॆ ऒय्युत्तिदॆ. आदुदरिंद इंदु नीनु हेगिद्दीयो हागॆ नानिल्ल. नावु हेगिद्देवो हागॆ नीनिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -766,6 +911,13 @@ Dutiful services done to parents, reverential worship of deities, due practice o
 Men are incapable of averting, by even a thousand means, an impending calamity. Intelligence and strength go for nothing in such cases.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माता-पितृगळ शुश्रूषॆ, देवपूजन, मत्तु अन्य सद्गुण सदाचारगळु पुरुषनिगॆ सुखवन्नीयुवुदिल्ल[^bmr_12_220_220_4].
+
+[^bmr_12_220_220_4]: कॆट्ट कालबंदाग अथवा कालनिंद पीडितनादवनिगॆ (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मातृपितृशुश्रूषा न च दैवतपूजनम्।  
@@ -785,6 +937,11 @@ Men are incapable of averting, by even a thousand means, an impending calamity. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विद्यॆयागली, तपस्सागली, दानवागली, मित्ररागली, बांधवरागली कालपीडित नरनन्नु रक्षिसलु शक्तवागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -809,6 +966,11 @@ Men are incapable of averting, by even a thousand means, an impending calamity. 
 <details><summary>Ganguli</summary>
 
 There is no rescuer of men that are afflicted by Time's course.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धिबलदिंदल्लदे बेरॆ यावुदरिंदलू – नूरारु प्रतिघातगळिंदलू – बरुव अनर्थवन्नु नररु सहिसलु शक्यरागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -836,6 +998,11 @@ There is no rescuer of men that are afflicted by Time's course.
 That thou, O Sakra, regarded thyself as the actor lies at the root of all sorrow. If the ostensible doer of an act is the real actor thereof, that doer then would not himself be the work of some one else (viz., the Supreme Being). Hence, because the ostensible doer is himself the product of another, that another is the Supreme Being above whom there is nothing higher. Aided by Time I had vanquished thee. Aided by Time thou hast vanquished me. It is Time that is the mover of all beings that move.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सरदिगॆ तक्कंतॆ नाशहॊंदुववरन्नु यारू रक्षिसलाररु. शक्र! इदु नीनु माडिद कॆलस ऎंदु तिळियुत्तिरुवॆयल्ला अदे दुःखद विषयवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्यायैर्हन्यमानानां परित्राता न विद्यते।  
@@ -855,6 +1022,13 @@ That thou, O Sakra, regarded thyself as the actor lies at the root of all sorrow
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ कार्यमाडुववने निजवाद कर्तृवागिद्दरॆ अवनन्नु सृष्टिसुववनु बेरॆ यारू इरुत्तिरलिल्ल. कर्तृविगॆ कर्तने बेरॆयवनागिवुदरिंद कर्तृवु ऎंदू ईश्वरनागुवुदिल्ल.[^bmr_12_220_220_5]
+
+[^bmr_12_220_220_5]: कर्तृशब्दवु कालवाचियाद परमात्मनॊब्बनिगॆ हॊरतागि बेरॆ यारिगू अन्वयिसुवुदिल्ल. उळिद कर्तृगळिगू कारणनु बेरॊब्बनिरुत्तानॆ. आदुदरिंद “नानु ई कार्यवन्नु माडिदवनु, नाने कर्तृ” ऎंदु हेळिकॊळ्ळुवुदु मौढ्यवे सरि. उत्पत्ति-लयरहितनादवनॊब्बने कर्तृ. जनन-मरणादिगळ सुळियल्लि सिक्किरुववनॆंदिगू कर्तृवागुवुदिल्ल. (भारत दर्शन)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -881,6 +1055,11 @@ That thou, O Sakra, regarded thyself as the actor lies at the root of all sorrow
 It is Time that destroys all beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालयोगदिंदले नानु निन्नन्नु गॆद्दिद्दॆनु. कालयोगदिंदले नीनु नन्नन्नु गॆद्दिद्दीयॆ. प्राणिगळु मुन्नडॆयुवाग कालवू मुन्नडॆयुत्तिरुत्तदॆ. प्राणिगळिगॆ मुन्नडॆयुव शक्तियन्नु कालवे नीडुत्तदॆ. अदे कालवे प्रजॆगळ संहारवन्नू माडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालेनाहं त्वामजयं कालेनाहं जितस्त्वया।  
@@ -904,6 +1083,13 @@ It is Time that destroys all beings.
 <details><summary>Ganguli</summary>
 
 O Indra, in consequence of thy intelligence being of the vulgar species thou seest not that destruction awaits all things. Some, indeed, regard thee highly as one that has acquired by his own acts the sovereignty of the universe. For all that, how can one like us that know the course of the world, indulge in grief in consequence of having been afflicted by Time, or suffer our understanding to be stupefied, or yield to the influence of error?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्र! नीनु साधारणबुद्धियुळ्ळवनागिरुवुदरिंद तिळियदे मातनाडुत्तिरुवॆ! निन्न स्वकर्मगळिंदले नीनु श्रेष्ठत्ववन्नु पडॆदिरुवॆयॆंदु कॆलवरु निन्नन्नु बहळवागि गौरविसुत्तारॆ. [^bmr_12_220_220_6]
+
+[^bmr_12_220_220_6]: प्रलयं नावबुद्ध्यसे।   (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -932,6 +1118,11 @@ O Indra, in consequence of thy intelligence being of the vulgar species thou see
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोकवु हेगॆ नडॆयुत्तदॆ ऎन्नुवुदन्नु चॆन्नागि तिळिदिरुव नन्नंथवनु कालपीडितनादाग एकॆ शोकिसुत्तानॆ? अथवा अर्थसंभ्रमदिंद एकॆ मोहितनागुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथमस्मद्विधो नाम जानन् लोकप्रवृत्तयः।  
@@ -957,6 +1148,11 @@ O Indra, in consequence of thy intelligence being of the vulgar species thou see
 Shall my understanding or that of one like me, even when we are overwhelmed by Time, coming in contact with a calamity, suffer itself to be destroyed like a wrecked vessel at sea?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ननगागली अथवा नन्नंथवरिगागली कॆट्ट कालवु बंदॊदगिदाग नित्यवू बुद्धियु व्यसनवन्नु हॊंदि ऒडॆदु होद नौकॆयंतॆ कुसियुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यं कालपरीतस्य मम वा मद्विधस्य वा।  
@@ -980,6 +1176,11 @@ Shall my understanding or that of one like me, even when we are overwhelmed by T
 <details><summary>Ganguli</summary>
 
 Myself, thyself, and all those who will in future become the chiefs of the deities, shall have, O Sakra, to go the way along which hundreds of Indras have gone before thee. When thy hour matures itself, Time will surely destroy thee like me,--thee that art now so invincible and that now blazest with unrivalled splendour. In Time's course many thousands of Indras and of deities have been swept off yuga after yuga. Time, indeed, is irresistible. Having attained to thy present position, thou regardest thyself very highly, even as the Creator of all beings, the divine and eternal Brahman. This position of thine had been attained by many before thee. With none did it prove stable or unending. In consequence, however, of a foolish understanding, thou alone regardest it to be immutable and eternal. Thou trustest in that which is not deserving of trust.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नाने आगलि, नीने आगलि, अथवा बेरॆ यारे आगलि सुराधिपरागबहुदु. शक्र! आदरॆ अवरॆल्लरू हिंदॆ आगिहोगिरुव नूरारु इंद्रर मार्गदल्लिये हॊरटु होगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1008,6 +1209,11 @@ Myself, thyself, and all those who will in future become the chiefs of the deiti
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनू कूड इंदु दुर्धर्षनागिरुवॆ. परम श्रीयिंद बॆळगुत्तिद्दीयॆ. कालवु पक्ववादाग कालपुरुषनु नन्नन्नु हेगो हागॆ निन्नन्नू विनाशगॊळिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वामप्येवं सुदुर्धर्षं ज्वलन्तं परया श्रिया।  
@@ -1033,6 +1239,13 @@ Myself, thyself, and all those who will in future become the chiefs of the deiti
 Thou deemest that to be eternal which is not eternal. O chief of the deities, one that is overwhelmed and stupefied by Time really regards oneself after this manner. Led by folly thou regardest thy present regal prosperity to be thine. Know, however, that it is never stable in respect of either thee or me or others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युग युगदल्लि दैत्यर अनेक सहस्रारु इंद्ररु आगि होगिद्दारॆ. अवरॆल्लरू कालवशरागि होगिद्दारॆ. कालवन्नु अतिक्रमिसलु साध्यविल्ल. [^bmr_12_220_220_7]
+
+[^bmr_12_220_220_7]: दैवतानां (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहूनीन्द्रसहस्राणि दैवतानां युगे युगे।  
@@ -1054,6 +1267,13 @@ Thou deemest that to be eternal which is not eternal. O chief of the deities, on
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंतह अशाश्वत स्थानवन्नु पडॆदुकॊंडु नीनु सर्वभूतगळ सृष्टिकर्त शाश्वत देव ब्रह्मनिगॆ समान अति दॊड्डवनॆंदु तिळिदुकॊंडिरुवॆ.
+
+आदरॆ ई स्थानवादरो यारिगू अचलवागियू अनंतवागियू इरुवुदिल्ल. नीनु निन्न बालिश बुद्धियिंद इदु निन्नदे आगिरुत्तदॆ ऎंदु तिळिदुकॊंडिरुवॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1082,6 +1302,13 @@ Thou deemest that to be eternal which is not eternal. O chief of the deities, on
 It had belonged to innumerable persons before thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदर मेलॆ विश्वासवन्निडबारदो अदर मेलॆ नीनु विश्वासवन्निडुत्तिद्दीयॆ. यावुदु अनित्यवो अदन्नु नित्यवॆंदु तिळिदिद्दीयॆ. मोहवशनागि नीनु “ई राजश्रीयु नन्नदु” ऎंदु अदन्नु बयसुत्तिरुवॆ! [^bmr_12_220_220_8]
+
+[^bmr_12_220_220_8]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: नित्यं कालपरीतात्मा भवत्येवं सुरेश्वर।   (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविश्वस्ते विश्वसिषि मन्यसे वाध्रुवे ध्रुवम्।  
@@ -1105,6 +1332,11 @@ It had belonged to innumerable persons before thee.
 <details><summary>Ganguli</summary>
 
 Passing over them, it has now become thine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ ई श्रीयु निन्नल्लियागली, नन्नल्लियागली, बेरॆ यारल्लिये आगली स्थिरवागि निल्लुववळल्ल. अनेकरन्नु दाटि इवळु ईग निन्न बळि बंदिद्दाळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1131,6 +1363,11 @@ Passing over them, it has now become thine.
 <details><summary>Ganguli</summary>
 
 It will stay with thee, O Vasava, for some time and then prove its instability. Like a cow abandoning one drinking ditch for another, it will surely desert thee for somebody else. So many sovereigns have gone before thee that I venture not to make an enumeration.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासव! स्वल्प काल निन्नॊडनिद्दु ई चंचलॆयु, गोवु नीरुकुडिद नंतर जलाशयवन्नु बिट्टु हॊरटु होगुवंतॆ, पुनः अन्यरल्लिगॆ होगुत्ताळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1165,6 +1402,11 @@ It will stay with thee, O Vasava, for some time and then prove its instability. 
 In the future also, O Purandara, innumerable sovereigns will rise after thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरंदर! इदूवरॆगॆ इवळु लोकद ऎष्टु राजरन्नु अतिक्रमिसिद्दाळॆ ऎन्नुवुदन्नु नानु ऎणिसलारॆ! निन्न नंतरवू अन्य अनेकरु इंद्ररागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजलोका ह्यतिक्रान्ता यान्न संख्यातुमुत्सहे ॥ ४७ ॥  
@@ -1190,6 +1432,11 @@ In the future also, O Purandara, innumerable sovereigns will rise after thee.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वृक्ष, औषधि, रत्न, जीव जंतु, वन मत्तु गणिगळिंद कूडिरुव ई पृथ्वियन्नु इदक्कू मॊदलु ऎष्टो राजरु भोगिसिद्दारॆ. आदरॆ अवरन्नु इंदु नानु काणुत्तिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1234,6 +1481,13 @@ In the future also, O Purandara, innumerable sovereigns will rise after thee.
 I do not behold those rulers now that had formerly enjoyed this earth with her trees and plants and gems and living creatures and waters and mines. Prithu, Aila, Maya, Bhima, Naraka, Samvara, Aswagriva, Puloman, Swarbhanu, whose standard was of immeasurable height, Prahlada, Namuchi, Daksha, Vipprachitti, Virochana, Hrinisheva, Suhotra, Bhurihan, Pushavat, Vrisha, Satyepsu, Rishava, Vahu, Kapilaswa, Virupaka, Vana, Kartaswara, Vahni, Viswadanshtra, Nairiti, Sankocha, Varitaksha, Varaha, Aswa, Ruchiprabha, Viswajit, Pratirupa, Vrishanda, Vishkara, Madhu, Hiranyakasipu, the Danava Kaitabha, and many others that were Daityas and Danavas and Rakshasas, these and many more unnamed, belonging to remote and remoter ages, great Daityas and foremost of Danavas, whose names we have heard,--indeed, many foremost of Daityas of former times,--having gone away, leaving the Earth. All of them were afflicted by Time. Time proved stronger than all of them. All of them had worshipped the Creator in hundreds of sacrifices. Thou art not the one person that hast done so.
 
 All of them were devoted to righteousness and all of them always performed great sacrifices. All of them were capable of roaming through the skies, and all were heroes that never showed their backs in battle. All of them had very strong frames and all had arms that resembled heavy bludgeons. All of them were masters of hundreds of illusions, and all could assume any form they wished. We have never heard that having engaged themselves in battle any of them had ever sustained a defeat. All were firm observers of the vow of truth, and all of them sported as they wished. Devoted to the Vedas and Vedic rites, all of them were possessors of great learning. Possessed of great might, all of them had acquired the highest prosperity and affluence. But none of those high-souled sovereigns had the least tincture of pride in consequence of sovereignty. All of them were liberal, giving unto each what each deserved. All of them behaved properly and duly towards all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथु, ऐल, मय, भौम, नरक, शंबर, अश्वग्रीव, पुलोम, स्वर्भानु, अमितध्वज, प्रह्राद, नमुचि, दक्ष, विप्रचित्ति, विरोचन, ह्रीनिषेध, सुहोत्र, भूरिहा, पुष्पवान्, वृष, सत्येषु, ऋषभ, राहु, कपिलाश्व, विरूपक, बाण, कार्तस्वर, वह्नि, विश्वदंष्ट्र, नैरृत, रित्थाहुत्थ, वीरताम्र, वराहास्व, रुचि, प्रभु, विश्वजित्, प्रतिशौरि, वृषांड, विष्कर, मधु, हिरण्यकशिपु, कैटभ मॊदलाद दानव, दैत्य, कालखंजरॆल्लरू नैरृत्तरॊंदिगॆ हागू हॆसरुगळन्नु तिळियदिरुव इन्नू अनेक अन्य प्राचीन दैत्येंद्र दानवेंद्ररु – हीगॆ अनेक हिंदिन दैत्येंद्ररु  कालपीडितरागि पृथ्वियन्नु तॊरॆदु होगिद्दारॆ. एकॆंदरॆ कालवे बलशालियु. [^bmr_12_220_220_9]
+
+[^bmr_12_220_220_9]: संकोचोऽथ वरीताक्षो वराहाश्चो रुचिप्रभः।   (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1287,6 +1541,11 @@ All of them were devoted to righteousness and all of them always performed great
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनॊब्बने शतक्रतुवल्ल. इवरॆल्लरू नूरु नूरु क्रतुगळन्नु पूरैसिद्दरु. ऎल्लरू धर्मपरायणरागिद्दरु. ऎल्लरू सततवू सत्रगळन्नु नडॆसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वैः क्रतुशतैरिष्टं न त्वमेकः शतक्रतुः ॥ ५६ ॥  
@@ -1316,6 +1575,11 @@ All of them were devoted to righteousness and all of them always performed great
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरू अंतरिक्षचररागिद्दरु. सर्वरू शत्रुगळन्नु ऎदुरिसुव योधरागिद्दरु. ऎल्लरू सदृढकायरागिद्दरु. ऎल्लरू परिघगळंतह बाहुगळन्नु हॊंदिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे संहननोपेताः सर्वे परिघबाहवः।  
@@ -1335,6 +1599,11 @@ All of them were devoted to righteousness and all of them always performed great
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरू नूरारु मायॆगळन्नु हॊंदिद्दरु. अवरॆल्लरू बेकादल्लि होगबल्लवरागिद्दरु. अवरल्लि यारू समरवन्नु सेरि पराजितरादरॆंदु केळिबरुत्तिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1356,6 +1625,11 @@ All of them were devoted to righteousness and all of them always performed great
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरू सत्यव्रत परायणरागिद्दरु. ऎल्लरू बेकादल्लि विहरिसुत्तिद्दरु. सर्वरू वेदव्रतपरायणरागिद्दरु. ऎल्लरू विद्यावंतरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे वेदव्रतपराः सर्वे चैव बहुश्रुताः।  
@@ -1375,6 +1649,11 @@ All of them were devoted to righteousness and all of them always performed great
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरू राजेश्वररागि संपूर्ण ऐश्वर्यवन्नु पडॆदुकॊंडिद्दरु. आदरू आ महात्मरिगॆ मॊदलॆंदू ऐश्वरमदविरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1401,6 +1680,15 @@ All of them were devoted to righteousness and all of them always performed great
 All of them were the offspring of Daksha's daughters. Endued with great strength, all were lords of the creation. Scorching all things with the energy all of them blazed with splendour. Yet all of them were swept off by time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरू यथार्थरिगॆ दानमाडुत्तिद्दरु. ऎल्लरू मात्सर्यवन्नु कळॆदुकॊंडिद्दरु. अवरॆल्लरू सर्वभूतगळल्लियू यथावत्तागि नडॆदुकॊळ्ळुत्तिद्दरु.
+
+आ ऎल्ल महाबलरू दाक्षायणिय मत्तु प्रजापतिय पुत्ररागिद्दरु[^bmr_12_220_220_10]. तेजस्सु मत्तु प्रतापगळिंद बॆळगुत्तिद्दरू कालनु अवरॆल्लरन्नू संहरिसिबिट्टनु.
+
+[^bmr_12_220_220_10]: अवरॆल्लरू दक्षपुत्रियराद दिति मत्तु दनुविनल्लि प्रजापति कश्यपनिगॆ हुट्टिदवरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे सर्वेषु भूतेषु यथावत् प्रतिपेदिरे।  
@@ -1425,6 +1713,11 @@ All of them were the offspring of Daksha's daughters. Endued with great strength
 <details><summary>Ganguli</summary>
 
 As regards thee, O Sakra, it is evident that when thou shalt have, after enjoying the earth, to leave her, thou wilt not be able to control thy grief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्र! यावाग नीनु ई पृथ्वियन्नु भोगिसि पुनः परित्यजिसुत्तीयो आग निन्न शोकवन्नु नियंत्रिसिकॊळ्ळलु शक्यनागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1459,6 +1752,11 @@ As regards thee, O Sakra, it is evident that when thou shalt have, after enjoyin
 Cast off this desire that thou cherishest for objects of affection and enjoyment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद ईगलिंदले कामभोगगळन्नु त्यजिसु. ई ऐश्वर्यमदवन्नु बिडु. हीगॆ माडुवुदरिंद नीनु स्वराज्यवु नाशवादाग शोकवन्नु सहिसिकॊळ्ळबल्लॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुञ्चेच्छां कामभोगेषु मुञ्चेमं श्रीभवं मदम् ॥ ६४ ॥  
@@ -1484,6 +1782,11 @@ Cast off this desire that thou cherishest for objects of affection and enjoyment
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शोककालदल्लि शोकिसबेड. हर्षकालदल्लि हर्षितनागबेड. अतीत मत्तु अनागत विषयगळन्नु तॊरॆदु ईग दॊरकिरुवुदरॊंदिगॆ जीविसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1514,6 +1817,11 @@ Cast off this desire that thou cherishest for objects of affection and enjoyment
 <details><summary>Ganguli</summary>
 
 Cast off this pride that is born of prosperity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सदा सावधान मत्तु आलस्यरहितनागिरुव नन्न बळियू कालवु बंदिदॆयॆंदरॆ स्वल्पवे समयदल्लि अदु निन्न बळियू बरुत्तदॆ. निजवन्नु हेळिदुदक्कॆ नन्नन्नु क्षमिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1547,6 +1855,11 @@ Cast off this pride that is born of prosperity.
 If thou actest in this manner, thou wilt then be able to bear the grief that attends the loss of sovereignty. When the hour of sorrow comes, do not yield to sorrow. Similarly, when the hour of joy comes, do not rejoice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवेंद्र! बॆदरिकॆय मातुगळिंद नीनु नन्नन्नु आक्रमणिसुत्तिद्दीयॆ. नानु सुम्मनिद्देनॆंदु निन्नन्नु नीनु इन्नू हॆच्चिनवनॆंदु तिळिदुकॊंडिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रासयन्निव देवेन्द्र वाग्भिस्तक्षसि मामिह ॥ ६७ ॥  
@@ -1572,6 +1885,11 @@ If thou actest in this manner, thou wilt then be able to bear the grief that att
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवेंद्र! कालवु मॊदलु नन्नन्नु आक्रमणिसि नंतर निन्न हिंदॆ ओडि बरुत्तिदॆ. कालनिंद मॊदलु नानु हतनागिरुवुदरिंद नीनु नन्न मेलॆ गर्जिसुत्तिद्दीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1602,6 +1920,11 @@ If thou actest in this manner, thou wilt then be able to bear the grief that att
 <details><summary>Ganguli</summary>
 
 Disregarding both the past and the future, live contentedly with the present.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासव! युद्धदल्लि क्रुद्धनागिरुव नन्न ऎदिरु लोकद यारुताने निल्ललु समर्थरागिद्दारॆ? बलवान् कालनु नन्नन्नु आक्रमणिसिरुवुदरिंदले नीनु नन्न ऎदिरु निंतिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1636,6 +1959,11 @@ Disregarding both the past and the future, live contentedly with the present.
 When Time that never sleeps came upon me that had always been heedful of my duties, turn thy heart to the ways of peace, O Indra, for that same Time will very soon come over thee! Thou piercest me with thy words, and thou seemest to be bent upon inspiring dread in me. Indeed, finding me collected, thou regardest thy own self very highly. Time had first assailed me. It is even now behind thee. I was at first vanquished by Time. It was for that reason that thou didst afterwards succeed in vanquishing me for which thou roarest in pride thus. Formerly, when I happened to become angry, what person was there on earth that could stand before me in battle? Time, however, is stronger.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहस्रवर्षगळु पूर्णवागुव वरॆगॆ नीनु इंद्रपदवियल्लि इरुत्तीयॆ. आ समयदल्लि नन्न सर्व शरीरगळू ओजस्सन्नु कळॆदुकॊंडु अस्वस्थवागिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् तद् वर्षसहस्रान्तं पूर्णं भवितुमर्हति ॥ ७० ॥  
@@ -1665,6 +1993,11 @@ When Time that never sleeps came upon me that had always been heedful of my duti
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नानु इंद्रस्थानदिंद च्युतनागिरुत्तेनॆ मत्तु नीनु दिवियल्लि इंद्रनागिरुत्तीयॆ. कालद पल्लटनॆयिंदागि ईग नीनु ई विचित्र जीवलोकदल्लि उपास्यनागिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुचित्रे जीवलोकेऽस्मिन्नुपास्यः कालपर्ययात् ।  
@@ -1689,6 +2022,13 @@ When Time that never sleeps came upon me that had always been heedful of my duti
 <details><summary>Ganguli</summary>
 
 He has overwhelmed me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+एनन्नु माडि नीनु इंदु इंद्रनागिद्दीयॆ मत्तु एनन्नु माडि नानु इंद्रपदवियिंद च्युतनागिद्देनॆ? कालवे कर्त मत्तु विकर्तनु. बेरॆ यावुदू इदक्कॆ कारणवल्ल.
+
+नाश, विनाश, ऐश्वर्य सुख-दुःख, वृद्धि-पराभव – इवुगळन्नु पडॆदु विद्वांसरु अत्यंत हर्षितरागुवुदिल्ल मत्तु व्यथितरू आगुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1725,6 +2065,11 @@ It is for this reason, O Vasava, that thou art able to stand before me! Those th
 In this delightful world of living beings, thou art now, in consequence of Time's course, an object of universal adoration. Canst thou say what is that by having done which thou hast become Indra today and what also is that by having done which we have fallen off from the position we had? Time is the one creator and destroyer. Nothing else is cause (in the universe for the production of any effect). Decline, fall, sovereignty, happiness, misery, birth and death,--a learned person by encountering any of these neither rejoices nor indulges in sorrow. Thou, O Indra, knowest us. We also, O Vasava, know thee. Why then dost thou brag in this fashion before me, forgetting, O shameless one, that it is Time that hath made thee what thou art? Thou didst thyself witness what my prowess was in those days.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्र! नीनु नन्नन्नु तिळिदिद्दीयॆ. वासव! नानू निन्नन्नु तिळिदिद्देनॆ. कालनिंद बद्धनाद नीनु एकॆ नन्न ऎदिरु आत्मश्लाघनॆयन्नु माडिकॊळ्ळुत्तिद्दीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमेव हीन्द्र वेत्थास्मान् वेदाहं त्वां च वासव ॥ ७४ ॥  
@@ -1754,6 +2099,11 @@ In this delightful world of living beings, thou art now, in consequence of Time'
 <details><summary>Ganguli</summary>
 
 The energy and might I used to display in all my battles, furnish sufficient evidence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नन्न पौरुषवेनित्तॆंदु निनगॆ तिळिदिदॆ. समरदल्लि नन्न विक्रांतवे अदक्कॆ पर्याप्त निदर्शनवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1790,6 +2140,13 @@ The Adityas, the Rudras, the Sadhyas, the Vasus, and the Maruts, O lord of Sachi
 If it were not so, do not think that I would not have ventured to kill thee with that thunderbolt of thine with even a blow of my fist. The present, however, is not the hour with me for the display of prowess. The hour that hath come is such that I should adopt tranquillity now and tolerate everything. It is for this reason, O Sakra, that I put up with all this insolence of thine. Know, however, that I am less able to bear insolence than even thou. Thou braggest before one who, upon his time having matured, is surrounded on all sides by Time's conflagration and bound strongly in Time's cords. Yonder stands that dark individual who is incapable of being resisted by the world. Of fierce form, he stands there, having bound me like an inferior animal bound with cords. Gain and loss, happiness and misery, lust and wrath, birth and death, captivity and release,--these all one encounters in Time's course. I am not the actor. Thou art not the actor. He is the actor who, indeed, is omnipotent. That Time ripens me (for throwing me down) like a fruit that has appeared on a tree. There are certain acts by doing which one person obtains happiness in Time's course. By doing those very acts another obtains misery in the course of Time. Versed as I am with the virtues of Time, it behoves me not to indulge in grief when it is Time that has assailed me. It is for this reason, O Sakra, that I do not grieve.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शचीपते! आदित्यरु, रुद्ररु, वसुगळॊंदिगॆ साध्यरु, मरुतरु ऎल्लरू ननगॆ सोतिद्दरु.
+
+शक्र! देवासुरसमागमदल्लि सेरिद्द देवतॆगळॆल्लरू नन्निंद भग्नरागि समरदिंद ओडिहोगिद्दुदु निनगॆ तिळिदे इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदित्याश्चैव रुद्राश्च साध्याश्च वसुभिः सह ॥ ७६ ॥  
@@ -1820,6 +2177,11 @@ If it were not so, do not think that I would not have ventured to kill thee with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु वनगळु मत्तु वनौकसरॊंदिगॆ पर्वतगळन्नु कित्तु ऎसॆयुत्तिद्दॆ. समरदल्लि कल्लिन घोर शिखरगळन्नु निन्न तलॆय मेलॆ ऎसॆदिद्दॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1856,6 +2218,13 @@ If it were not so, do not think that I would not have ventured to kill thee with
 Grief cannot do us any good.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालवु अत्यंत दुरतिक्रमवागिरुवाग ईग नानु एनु माडलु शक्य? वज्रदिंद हॊडॆयलु उद्युक्तनागिरुव निन्नन्नु नन्न मुष्टियिंदलू हॊडॆयलु शक्यनागिल्ल.
+
+इदु विक्रमवन्नु प्रदर्शिसुव कालवल्ल. क्षमॆय कालवु बंदिदॆ. शुक्र! ई कारणदिंदले नानु निन्नन्नु सहिसिकॊळ्ळुत्तिद्देनॆ. ईगलू नानु निनगॆ अत्यंत दुःस्सहने आगिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि त्वां नोत्सहे हन्तुं सवज्रमपि मुष्टिना।  
@@ -1882,6 +2251,11 @@ Grief cannot do us any good.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कालवु परिणतवागिरुवुदरिंद नानु कालाग्नियल्लि बिद्दिद्देनॆ मत्तु सदा कालपाशदिंद बद्धनागिद्देनॆ. शक्र! आदुदरिंदले नीनु हीगॆ आत्मश्लाघनॆयन्नु माडिकॊळ्ळुत्तिरुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1915,6 +2289,11 @@ Grief cannot do us any good.
 The grief of one that indulges in grief never dispels one's calamity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यज्ञपशुवन्नु हग्गदिंद कट्टुवंतॆ लोकद जनरिंद अतिक्रमिसलु असाध्यनाद श्यामलवर्णद रौद्र कालपुरुषनु नन्नन्नु कट्टिहाकि निंतिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं स पुरुषः श्यामो लोकस्य दुरतिक्रमः ॥ ८२ ॥  
@@ -1940,6 +2319,11 @@ The grief of one that indulges in grief never dispels one's calamity.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लाभ-नष्टगळु, सुख-दुःखगळु, काम-क्रोधगळु, एळ्गॆ-अधोगतिगळु, वधॆ-बंधन-बिडुगडॆ – इवॆल्लवू कालनिंदले दॊरॆयुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1972,6 +2356,11 @@ The grief of one that indulges in grief never dispels one's calamity.
 On the other hand, grief destroys one's power.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानू कर्तनल्ल. नीनू कर्तनल्ल. सदा आ प्रभुवॊब्बने कर्तनु. अदे कालरूपि कर्तनु मरदल्लिरुव हण्णिनंतॆ नन्नन्नु पक्वगॊळिसुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं कर्ता न कर्ता त्वं कर्ता यस्तु सदा प्रभुः॥८४॥  
@@ -1997,6 +2386,13 @@ On the other hand, grief destroys one's power.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव कर्मगळन्नु माडि पुरुषनु कालवशात् सुखवन्नु हॊंदुत्तानो पुनः अदे कर्मगळन्नु माडि कालवशात् दुःखगळन्नु अनुभविसुत्तानॆ[^bmr_12_220_220_11].
+
+[^bmr_12_220_220_11]: माडिद कार्यदल्लि याव व्यत्यासविल्लदिद्दरू फलगळु कालानुगुणवागिरुत्तवॆ. (भारत दर्शन)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2027,6 +2423,11 @@ On the other hand, grief destroys one's power.
 <details><summary>Ganguli</summary>
 
 It is for this that I do not indulge in grief.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कालवन्नु तिळिदिरुववनु कालनिंद हॊडॆदुरुळिसल्पट्टाग शोकिसुवुदिल्ल. शक्र! आदुदरिंद नानु शोकिसुत्तिल्ल. शोकदिंद याव सहायवू दॊरॆयुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2060,6 +2461,11 @@ It is for this that I do not indulge in grief.'
 "Thus addressed by the chief of the Daityas, he of a hundred sacrifices, viz., the puissant and thousand-eyed chastiser of Paka, restrained his wrath and said these words.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शोकिसुवुदरिंद शोक-व्यसनगळु दूरवागुवुदिल्ल. शोकिसुववन सामर्थ्यवु क्षीणिसुत्तदॆ. आदुदरिंद इंदु नानु शोकिसुत्तिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा हि शोचतः शोको व्यसनं नापकर्षति ॥ ८७ ॥  
@@ -2085,6 +2491,11 @@ It is for this that I do not indulge in grief.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हीगॆ हेळलु भगवान् सहस्राक्ष पाकशासन शतक्रतुवु तन्न कोपवन्नु हिडिदिट्टुकॊंडु हीगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2112,6 +2523,15 @@ It is for this that I do not indulge in grief.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“वज्रवन्नु ऎत्तिहिडिद नन्न ई बाहुवन्नू, वरुणन पाशगळन्नू नोडिद यार बुद्धियु ताने – अवनु प्राणगळन्नु अपहरिसलु बंदिरुव मृत्युवे आगिद्दरू – व्यथितगॊळ्ळुवुदिल्ल?
+
+सत्यपराक्रमि! तत्त्वदर्शिनियाद निन्न बुद्धियु अचलवागिरुवुदरिंद नीनु व्यथितनागुत्तिल्ल. धैर्यद कारणदिंद नीनु व्यथितनागुत्तिल्ल ऎन्नुवुदु स्पष्टवागिदॆ. [^bmr_12_220_220_12]
+
+[^bmr_12_220_220_12]: धैर्यात्सत्यपराकम।   (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2148,6 +2568,11 @@ It is for this that I do not indulge in grief.'
 "Sakra said, 'Beholding this upraised arm of mine, equipped with the thunderbolt, and those nooses of Varuna, who is there whose understanding would not be agitated, including the very Destroyer himself that compasses the death of all beings? Thy understanding, however, so firm and so endued with vision of the truth, hath not been agitated.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जगत्तु विनाशद कडॆ होगुत्तिरुवुदन्नु नोडि लोकदल्लि शरीरधारियाद यारु ताने शरीर अथवा धन-वैभवगळल्लि विश्वासवन्निड बयसुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्रुवं न व्यथसेऽद्य त्वं धैर्यात् सत्यपराक्रम।  
@@ -2174,6 +2599,11 @@ It is for this that I do not indulge in grief.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सततवू गौप्यनागि चलिसुत्तिरुव घोर अक्षर कालाग्नियल्लि बिद्दिरुव ई लोकवु अशाश्वतवॆंदु नानू कूड तिळिदिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2206,6 +2636,11 @@ It is for this that I do not indulge in grief.'
 O thou of invincible prowess, verily, thou art unmoved today in consequence of thy fortitude.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालनिगॆ सिलुकिद यारिगू इल्लि परिहारविल्ल. कालवु अति सूक्ष्मवाद मत्तु अति महत्तरवाद भूतगळन्नू बेयिसुत्तिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चात्र परिहारोऽस्ति कालस्पृष्टस्य कस्यचित् ॥ ९३ ॥  
@@ -2231,6 +2666,11 @@ O thou of invincible prowess, verily, thou art unmoved today in consequence of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तनगॆ बेरॆ यारन्नू ईश्वरनन्नागि हॊंदिरद, अप्रमत्तनागि भूतगळन्नु सदा बेयिसुत्तिरुव, हिंदिरुगि बारद कालद वशदल्लि सिलुकिदवरिगॆ अदरिंद मुक्तियॆन्नुवुदे इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2265,6 +2705,11 @@ Beholding all things in this universe to be fleeting, who is there in it, endued
 Time cannot be avoided, and there is no retrogression in its course.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अप्रमत्त कालवु प्रमत्त देहिगळल्लि जागृतवागिरुत्तदॆ. ऎष्टे प्रयत्निसिदरू कालनन्नु अतिक्रमिसिदववनन्नु हिंदॆ यारू कंडिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्रमत्तः प्रमत्तेषु कालो जागर्ति देहिषु ॥ ९५ ॥  
@@ -2294,6 +2739,11 @@ Time cannot be avoided, and there is no retrogression in its course.
 <details><summary>Ganguli</summary>
 
 Like a usurer adding up his interest, Time adds up its subtile portions represented by kalas, and lavas, and kashthas, and kshanas, and months, and days and nights. Like the current of a river washing away a tree whose roots are reached by it, Time, getting at him who says, 'This I will do today but this other act I will do tomorrow' sweeps him away. Time sweeps away one and men exclaim, 'I saw him a little while ago. How has he died?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुराणनू, शाश्वतनू, सर्वप्राणिगळल्लि समनागिरुव काल धर्मनन्नु यारू दूरीकरिसलाररु. मीरलाररु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2327,6 +2777,13 @@ Like a usurer adding up his interest, Time adds up its subtile portions represen
 Wealth, comforts, rank, prosperity, all fall a prey to Time. Approaching every living creature, Time snatches away his life. All things that proudly raise their heads high are destined to fall down. That which is existent is only another form of the non-existent. Everything is transitory and unstable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बड्डि तॆगॆदुकॊंडु सालकॊडुववनु बड्डियन्नु कूडिसुत्ता सालतॆगॆदुकॊंडवनिगॆ हेगॆ कष्टकॊडुत्तानो हागॆ कालनु हगलु-रात्रि, मास, क्षण, काष्ठा, कला मत्तु लवगळन्नु[^bmr_12_220_220_13] लॆक्कहाकि प्राणिगळन्नु पीडिसुत्तानॆ.
+
+[^bmr_12_220_220_13]: ऒंदु ह्रस्वाक्षरवन्नु उच्चरिसलु बेकागुवष्टु समयवु काल. ऒंदु अक्षि अथवा निमेष ऎंदरॆ ऒंदु रॆप्पॆहॊडॆयुवष्टु समय. हदिनैदु निमेषगळु अथवा हदिनॆंटु बारि रॆप्पॆ हॊडॆयुवष्टु समयवु 1 काष्ठा. 30 काष्ठगळु ऒंदु कलॆ. क्षणद 1/30ने भागवु 1 कलॆ. कलॆय 1/10ने भागवु ऒंदु काष्ठा. काष्ठद 1/18ने भागवु 1 निमेष. निमेषद अर्ध भागवु 1 लव. लवद अर्धभागवु ऒंदु क्षण. (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहोरात्रांश्च मासांश्च क्षणान् काष्ठा लवान् कलाः ॥ ९७ ॥  
@@ -2352,6 +2809,11 @@ Wealth, comforts, rank, prosperity, all fall a prey to Time. Approaching every l
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“इंदु इदन्नु माडुत्तेनॆ; नाळॆ इदन्नु माडुत्तेनॆ” ऎंदु मातनाडुववरन्नु वेगवागि हरियुव नदियु दडदल्लिरुवुदन्नु कॊच्चिकॊंडु होगुवंतॆ कालवु अपहरिसिकॊंडु होगुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2384,6 +2846,11 @@ Wealth, comforts, rank, prosperity, all fall a prey to Time. Approaching every l
 Such a conviction is, however, difficult to come at.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“इदागले इवनन्नु नोडिद्दॆनु; ईग अवनु हेगॆ मृतनागि बिट्टनु?” ऎंदु कालदिंद अपहरिसल्पट्टवर कुरितु नररु गोळिडुवुदु केळिबरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदानीं तावदेवासौ मया दृष्टः कथं मृतः ॥ ९९ ॥  
@@ -2413,6 +2880,13 @@ Such a conviction is, however, difficult to come at.
 <details><summary>Ganguli</summary>
 
 Thy understanding, so firm and endued with true vision, is unmoved. Thou dost not, even mentally, realise what thou wert some time ago. Time that is strong, assailing the universe, cooks it within itself and sweeps away everything without consideration of seniority of years or the reverse. For all that, one that is being dragged by Time is unconscious of the noose thrown round one's neck.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संपत्तु, भोगगळु, स्थान-ऐश्वर्यगळू कूड नशिसिहोगुत्तवॆ. सर्ववू अनित्यवु मत्तु अस्थिरवु. उच्छ्रायस्थितियु अधःपतनदल्लि कॊनॆगॊळ्ळुत्तदॆ. हुट्टु साविनल्लि कॊनॆगॊळ्ळुत्तदॆ. हीगिरुवाग व्यवहरिसुवुदे कष्टकरवु. [^bmr_12_220_220_14]
+
+[^bmr_12_220_220_14]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: जीवितं जीवलोकस्य कालेनागम्य नीयते।   (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2477,6 +2951,11 @@ People, given to jealousy and vanity and cupidity to lust, wrath, and fear, to d
 Thou, however, art acquainted with the truth of existence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न तत्त्वदर्शिनी बुद्धियु अचलवागिरुवुदरिंद नीनु व्यथिसुत्तिल्ल. “हिंदॆ नानू कूड हीगॆ इद्दॆ” ऎंदु मनस्सिनल्लियू नीनु स्मरिसिकॊळ्ळुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा ते न व्यथते बुद्धिरचला तत्त्वदर्शिनी ॥ १०२ ॥  
@@ -2502,6 +2981,11 @@ Thou, however, art acquainted with the truth of existence.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बलिष्ठ कालवु ई लोकवन्ने आक्रमिसि ज्येष्ठ-कनिष्ठ ऎंब भेदविल्लदे तन्नॊळगॆ हाकिकॊंडु बेयिसुत्तिद्दरू – कालद आघातक्कॊळगादवनु इदन्नु तिळियुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2532,6 +3016,11 @@ Thou, however, art acquainted with the truth of existence.
 <details><summary>Ganguli</summary>
 
 Thou art possessed of learning and endued with wisdom and penance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईर्ष्यॆ, अभिमान, लोभ, काम, क्रोध, भय, आसॆ, मोह मत्तु अभिमानगळल्लि आसक्तवाद लोकवु भ्रांतवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2568,6 +3057,13 @@ Thou art possessed of learning and endued with wisdom and penance.
 Thou beholdest Time as clearly as if it were an emblic myrobalan on the palm of thy hand.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनादरो बावतत्त्वज्ञनागिद्दीयॆ. विद्वांसनू ज्ञानतपोन्वितनू आगिद्दीयॆ. अंगैयल्लिरुव नॆल्लिकायियंतॆ कालवन्नु नीनु अत्यंत स्पष्टवागि काणुत्तिरुवॆ.
+
+कालद नडुगॆयन्नु नीनु तत्त्वतः तिळिदुकॊंडिद्दीयॆ. सर्वशास्त्रविशारदनागिद्दीयॆ. वैरोचन! नीनु कृतात्मनु. मत्तु ज्ञानिगळ मॆच्चुगॆगॆ पात्रनागिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवांस्तु भावतत्त्वज्ञो विद्वान् ज्ञानतपोऽन्वितः ॥ १०५ ॥  
@@ -2601,6 +3097,11 @@ Thou beholdest Time as clearly as if it were an emblic myrobalan on the palm of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु निन्न बुद्धियिंद सर्वलोकगळ तत्त्वगळन्नू तिळिदिरुवॆयॆंदु नानु भाविसुत्तेनॆ. ऎल्लदरिंद मुक्तनागि विहरिसुव नीनु यावुदरल्लियू आसक्तनागिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विहरन् सर्वतो मुक्तो न क्वचित् परिषज्जते।  
@@ -2626,6 +3127,13 @@ Thou beholdest Time as clearly as if it were an emblic myrobalan on the palm of 
 O son of Virochana, fully conversant art thou with the topic of Time's conduct.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जितेंद्रियनाद निन्नन्नु रजवागली तमवागली स्पर्शिसुत्तलू इल्ल. प्रीतिरहित-संतापरहित आत्मनन्नु नीनु उपासिसुत्तिद्दीयॆ.
+
+सर्वभूतगळ सुहृदयनू, निर्वैरनू, शांतमानसनू आगिद्दीयॆ. निन्नन्नु नोडि निन्न कुरितु नन्न बुद्धियल्लि अनुक्रोशवु हुट्टिकॊंडिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निष्प्रीतिं नष्टसंतापमात्मानं त्वमुपाससे ।  
@@ -2645,6 +3153,11 @@ O son of Virochana, fully conversant art thou with the topic of Time's conduct.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु इंतह बुद्धनन्नु बंधनदल्लिरिसि कॊल्ललु बयसुवुदिल्ल. क्रूरवागि नडॆदुकॊळ्ळदे इरुवुदे परम धर्मवु. निन्न मेलॆ ननगॆ करुणॆयुंटागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2669,6 +3182,11 @@ O son of Virochana, fully conversant art thou with the topic of Time's conduct.
 <details><summary>Ganguli</summary>
 
 Thou art well-versed in all branches of knowledge.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महासुर! कालवु कळॆदंतॆ नीनु ई वरुण पाशगळिंद मुक्तनागुत्तीयॆ. प्रजॆगळ अपचारवु हॆच्चादाग निनगॆ मंगळवुंटागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2703,6 +3221,11 @@ Thou art well-versed in all branches of knowledge.
 Thou art of cleansed Soul and a thorough master of thy persons. Thou art, for this, an object of affection with all persons endued with wisdom. Thou hast, with thy understanding, fully comprehended the whole universe. Though thou hast enjoyed every kind of happiness, thou art never attached to anything, and hence thou hast not been stained by anything. The qualities of Passion and Darkness do not soil thee for thou hast conquered thy senses. Thou waitest only upon thy Soul which is divested of both joy and sorrow. The friend of all creatures, without animosity, with thy heart set upon tranquillity, beholding thee thus, my heart is inclined to compassion towards thee. I do not desire to afflict an enlightened person like thee by keeping him in an enchained condition. Abstention from injury is the highest religion. I feel compassion towards thee. These nooses of Varuna, with which thou hast been bound, will loosen Time's course in consequence of the misconduct of men. Blessed be thou, O great Asura!
 
 When the daughter-in-law will set the aged mother-in-law to work, when the son, through delusion, will command the sire to work for him, when Sudras will have their feet washed by Brahmanas and have sexual congress fearlessly with women of regenerate families, when men will discharge the vital seed into forbidden wombs, when the refuse of houses will begin to be carried upon plates and vessels made of white brass, and when sacrificial offerings intended for the deities will begin to be borne upon forbidden vessels, when all the four orders will transgress all restraints, then these bonds of thine will begin one by one, to loosen. From us thou hast no fear. Wait quietly. Be happy. Be divested of all sorrow. Let thy heart be cheerful. Let no illness be thine.' Having said these words unto him, the divine Indra, having the prince of elephants for his vehicle, left that spot. Having vanquished all the Asuras, the chief of the deities rejoiced in gladness and became the one sole lord of all the worlds. The great Rishis hymned the praises of that lord of all mobile and immobile creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सॊसॆयु वृद्ध अत्तॆयन्नु सेवॆगैयलु तॊडगिसिकॊंडाग, पुत्रनु मोहदिंद तंदॆयन्नु दुडिमॆगॆ तॊडगिसिकॊंडाग, शूद्ररु ब्राह्मणरिंद तम्म पादगळन्नु तॊळॆयिसिकॊळ्ळुवाग, शूद्ररु निर्भयरागि ब्राह्मणियन्नु पत्नियन्नागि पडॆदुकॊळ्ळुवाग, पुरुषरु विरुद्धयोनिगळल्लि तम्म वीर्यवन्नु बिडुवाग, कंचिन पात्रॆगळल्लि ऒट्टागि ऊटमाडुवाग, अपवित्र पात्रॆगळल्लि नैवेद्यवन्नु नीडुवाग, नाल्कु वर्णगळू तम्म मर्यादॆगळन्नु मीरिदाग – निन्नन्नु बंधिसिरुव ई वरुणपाशगळु ऒंदॊंदागि कळचि बीळुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2744,6 +3267,11 @@ When the daughter-in-law will set the aged mother-in-law to work, when the son, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नम्मिंद निनगॆ याव भयवू इल्ल. समयवन्ने कायुत्तिरुव. बाधॆगळिल्लदे, स्वस्थचेतसनागि, निरामयनागि सुखियागिरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मत्तस्ते भयं नास्ति समयं प्रतिपालय।  
@@ -2772,6 +3300,11 @@ When the daughter-in-law will set the aged mother-in-law to work, when the son, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि गजराजवाहन भगवान् शतक्रतुवु हिंदिरुगि प्रयाणिसिदनु. सर्व असुररन्नू गॆद्दु अद्वितीय अधीश्वरनागि सुराधिपनु हर्षितनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2804,6 +3337,11 @@ The deity of fire once more began to bear the libations of clarified butter that
 His praises hymned by the foremost of Brahmanas engaged in sacrifices, the lord Indra, blazing with splendour, his wrath pacified, and his heart tranquillised, became gladdened, and returning to his own abode in heaven, began to pass his days in great happiness.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महर्षिगळु सर्वचराचरेश्वर वृषाकपि इंद्रनन्नु स्तुतिगळिंद रंजिसिदरु. अग्निदेवनु यज्ञमंडलगळिंद देवतॆगळिगॆ हविस्सन्नु कॊंडॊय्यतॊडगिदनु मत्तु देवेश्वर इंद्रनु अर्पिसिद अमृतवन्नु कुडियतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महर्षयस्तुष्टुवुरञ्जसा च तं  
@@ -2828,6 +3366,11 @@ His praises hymned by the foremost of Brahmanas engaged in sacrifices, the lord 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उपस्थित सर्व द्विजोत्तमरिंद प्रशंसितनाद दीप्ततेजस्वी ईश्वर इंद्रनु आग प्रशांतचेतसनू, हर्षितनू आगि निजलोक सुरलोकवन्नु तलुपि मोदिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विजोत्तमैः सर्वगतैरभिष्टुतो  
@@ -2839,6 +3382,11 @@ His praises hymned by the foremost of Brahmanas engaged in sacrifices, the lord 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सर्वत्र पहुँचनेकी शक्ति रखनेवाले श्रेष्ठ ब्राह्मणोंने उद्दीप्त तेजस्वी और क्रोधशून्य हुए देवेश्वर इन्द्रकी स्तुति की; फिर वे इन्द्र शान्तचित्त एवं प्रसन्न हो अपने निवासस्थान स्वर्गलोकमें जाकर आनन्दका अनुभव करने लगे॥११९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि बलिवासवसंवाद ऎन्नुव इन्नूराइप्पत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

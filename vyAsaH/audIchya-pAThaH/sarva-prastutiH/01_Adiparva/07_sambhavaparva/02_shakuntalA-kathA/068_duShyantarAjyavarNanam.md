@@ -18,6 +18,11 @@ title_full = "068 राजा दुष्यन्तकी अद्भुत
 
 राजा दुष्यन्तकी अद्‌भुत शक्ति तथा राज्यशासनकी क्षमताका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुःषंतन राज्यभार (1-10).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "068 राजा दुष्यन्तकी अद्भुत
 (Sambhava Parva continued)
 
 "Janamejaya said, 'O Brahmana, I have, indeed, heard from thee this account of the incarnation, according to their portions, of the gods, the Danavas, the Rakshasas, and also of the Gandharvas and the Apsaras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “ब्रह्मन्! निन्निंद ई देव-दानव-राक्षस मत्तु गंधर्व-अप्सरॆयर अंशावतरणवन्नु संपूर्ण केळिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +87,11 @@ _जनमेजय बोले—_ ब्रह्मन्! मैंने �
 I however, again desire to hear of the dynasty of the Kurus from the very beginning. Therefore, O Brahmana, speak of this in the presence of all these regenerate Rishis.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग नानु कुरु वंशद प्रारंभद कुरितु केळबयसुत्तेनॆ. विप्र! विप्रर्षिगणगळ ई सन्निधियल्लि अदन्नु कथारूपदल्लि हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमं तु भूय इच्छामि कुरूणां वंशमादितः।  
@@ -107,6 +122,11 @@ I however, again desire to hear of the dynasty of the Kurus from the very beginn
 "Vaisampayana said, 'O exalted one of Bharata's race, the founder of the Paurava line was Dushmanta gifted with great energy. And he was the protector of the earth bounded by the four seas. And that king had full sway over four quarters of this world. And he was the lord also of various regions in the midst of the sea. And that great oppressor of all foes had sway over the countries even of the Mlechchhas.
 
 "And during his rule there were no men of mixed castes, no tillers of the soil (for the land, of itself, yielded produce), no workers of mines (for the surface of the earth yielded in abundance), and no sinful men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भरतसत्तम! नाल्कू कडॆगळल्लि समुद्रवु आवरिसिरुव ई पृथ्वियन्नु पालिसुत्तिद्द दुःषंत ऎंब हॆसरिन वीरने पौरवर वंशकरनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -143,6 +163,13 @@ _वैशम्पायनजीने कहा—_ भरतवंशशि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ मनुजेश्वरनु भोगिसिद देशवु समुद्रदिंद आवरिसल्पट्ट भूमिय नाल्कू भागगळन्नु ऒळगॊंडिद्दितु.
+
+आ रिपुमर्दनन राज्यवु म्लेच्छर राज्यगळॆल्लवन्नू सेरि रत्नाकर समुद्रद अंत्यदवरॆगू कूडिद्दु चातुर्वण्यदवरन्नू ऒळगॊंडित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्भागं भुवः कृत्स्नं यो भुङ्क्ते मनुजेश्वरः।  
@@ -175,6 +202,11 @@ _वैशम्पायनजीने कहा—_ भरतवंशशि�
 All were virtuous, and did everything from virtuous motives, O tiger among men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ राजन शासनदल्लि वर्णसंकरविरलिल्ल, बेसाय माडबेकागिरलिल्ल, गणिगळन्नु तोडबेकागिरलिल्ल, पापकृत्यगळन्नु माडुववरु यारू इरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वर्णसंकरकरो न कृष्याकरकृज्जनः।  
@@ -205,6 +237,13 @@ All were virtuous, and did everything from virtuous motives, O tiger among men.
 <details><summary>Ganguli</summary>
 
 There was no fear of thieves, O dear one, no fear of famine, no fear off disease. And all four orders took pleasure in doing their respective duties and never performed religious acts for obtaining fruition of desires.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! अवन राज्यभारदल्लि ऎल्लरू धर्मनिरतरागिद्दु अवरु माडुव ऎल्ल कार्यगळू धर्मद सेवॆयल्लिये नडॆयुत्तित्तु.
+
+अय्या! अवन राज्यभारदल्लि यावुदे रीतिय चोर भयवागली, बरगालद भयवागली, अथवा व्याधि भयवागली इरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -242,6 +281,11 @@ There was no fear of thieves, O dear one, no fear of famine, no fear off disease
 And his subjects, depending upon him, never entertained any fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल वर्णदवरू अवरवर धर्मगळल्लि निरतरागिद्दु यावुदे फलवन्नू बयसदे देवकार्यगळल्लि तॊडगिद्दरु. महीपाल! अवनल्लि आश्रय हॊंदिद प्रजॆगळ्यारिगू यावुदे रीतिय भयविरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वधर्मे रेमिरे वर्णा दैवे कर्मणि निःस्पृहाः।  
@@ -272,6 +316,11 @@ And his subjects, depending upon him, never entertained any fear.
 And Parjanya (Indra) poured showers at the proper time, and the produce of the fields was always pulpy and juicy. And the earth was full of all kinds of wealth and all kinds of animals. And the Brahmanas were always engaged in their duties and they were always truthful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पर्जन्यनु कालक्कॆ सरियागि मळॆ सुरिसुत्तिद्दनु मत्तु सस्यगळु फलभरितवागिरुत्तिद्दवु. आ कालदल्लि वसुमति भूमियु सर्वरत्न समृद्धळागिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालवर्षी च पर्जन्यः सस्यानि रसवन्ति च।  
@@ -296,6 +345,11 @@ And Parjanya (Indra) poured showers at the proper time, and the produce of the f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ युवकनादरो अद्भुतमहावीर्यनू, वज्रकायनू आगिद्दु वनकाननगळ समेत मंदर पर्वतवन्नु ऎत्तिहिडियबल्लंथ भुजयुक्तनागिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -333,6 +387,13 @@ And Parjanya (Indra) poured showers at the proper time, and the produce of the f
 <details><summary>Ganguli</summary>
 
 And the youthful monarch was endued with wonderful prowess and a physical frame hard as the thunderbolt, so that he could, taking up the mountain Mandara with its forests and bushes, support it on his arms. And he was well-skilled in four kinds of encounters with the mace (hurling it at foes at a distance, striking at those that are near, whirling it in the midst of many, and driving the foe before). And he was skilled also in the use of all kinds of weapons and in riding elephants and horses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु धनुर्युद्ध, गदायुद्ध, खड्ग प्रहार, आनॆ सवारि मत्तु कुदुरॆ सवारि ऎल्लदरल्लियू परिणितनागिद्दनु.
+
+अवनु बलदल्लि विष्णुसमाननू, तेजस्सिनल्लि भास्करनंतॆयू, शांततॆयल्लि सागर समनू, मत्तु सहिष्णुतॆयल्लि भूमिय समनू आगिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -384,6 +445,11 @@ And the youthful monarch was endued with wonderful prowess and a physical frame 
 And in strength he was like unto Vishnu, in splendour like unto the maker of day, in gravity like unto the ocean, and in patience, like unto the earth. And the monarch was loved by all his subjects, and he ruled his contented people virtuously.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ सम्मत महीपालनु प्रसन्नतॆयिंद तन्न पुरराष्ट्रगळन्नु आळुत्तिरलु अल्लिय जनरॆल्लरू धर्म निरतरागिद्दरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षोभ्यत्वेऽर्णवसमः सहिष्णुत्वे धरासमः ।  
@@ -394,6 +460,11 @@ And in strength he was like unto Vishnu, in splendour like unto the maker of day
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वे समुद्रके समान अक्षोभ्य और पृथ्वीके समान सहनशील थे। महाराज दुष्यन्तका सर्वत्र सम्मान था। उनके नगर तथा राष्ट्रके लोग सदा प्रसन्न रहते थे। वे अत्यन्त धर्मयुक्त भावनासे सदा प्रसन्न रहनेवाली प्रजाका शासन करते थे॥१४-१५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि शकुंतलोपाख्यानदल्लि अरवत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

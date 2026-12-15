@@ -14,6 +14,11 @@ title_full = "088 प्रजासे कर लेने तथा कोश-
 
 प्रजासे कर लेने तथा कोश-संग्रह करनेका प्रकार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+प्रजॆगळिंद तॆरिगॆयन्नु पडॆदुकॊळ्ळुव विधानगळु (1-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "088 प्रजासे कर लेने तथा कोश-
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said: 'Tell me, O grandsire, how should the king should behave if, notwithstanding his great wealth, he desires for more.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! महामते! समर्थनागिद्दरू कोशार्थियाद राजनु हेगॆ तन्न कोशवन्नु वृद्धिगॊळिसिकॊळ्ळबल्लनु ऎन्नुवुदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _युधिष्ठिरने पूछा—_ परम बुद्धि
 "Bhishma said, 'A king, desirous of earning religious merit, should devote himself to the good of his subjects and protect them according to considerations of place and time and to the best of his intelligence and power. He should, in his dominions, adopt all such measures as would in his estimation secure their good as also his own.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “धर्मार्थियाद राजनु देश-कालगळिगनुगुणवागि यथाशक्तियागि अवर हितदल्लिये निरतनागि प्रजॆगळ अनुशासनवन्नु माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथादेशं यथाकालं यथाबुद्धि यथाबलम्।  
@@ -83,6 +98,11 @@ _भीष्मजीने कहा—_ राजन्! धर्मकी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रजॆगळ श्रेयस्से तन्न श्रेयस्सॆंदु तिळिदु राजनु राष्ट्रद ऎल्ल विषयगळल्लि धर्मदिंदले नडॆदुकॊळ्ळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -109,6 +129,11 @@ _भीष्मजीने कहा—_ राजन्! धर्मकी �
 A king should milk his kingdom like a bee gathering honey from plants. He should act like the keeper of a cow who draws milk from her without boring her udders and without starving the calf.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हूविगॆ हानियन्नुंटुमाडदे दुंबिगळु मधुवन्नु हेगॆ हीरिकॊळ्ळुत्तवॆयो हागॆ राष्ट्रदवरिगॆ स्वल्पवू तॊंदरॆयागदंतॆ करवन्नु तॆगॆदुकॊळ्ळबेकु. करुविगॆ हालन्नु बिट्टु मत्तु कॆच्चलिगॆ घासियागदंतॆ हालन्नु करॆयुवंतॆ राजनु तॆरिगॆयन्नु पडॆदुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मधुदोहं दुहेद् राष्ट्रं भ्रमरा इव पादपम्।  
@@ -128,6 +153,11 @@ A king should milk his kingdom like a bee gathering honey from plants. He should
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीरिनल्लिरुव जिगणॆयु मनुष्यनिगॆ तिळियदंतॆये अवन रक्तवन्नु हीरिकॊळ्ळुवंतॆ नराधिपनु मृदुवागिये राष्ट्रद ऐश्वर्यवन्नु संग्रहिसबेकु. हेगॆ तायि हुलियु तन्न मरियन्नु अदक्कॆ गायवागद रीतियल्लि तन्न हल्लिनिंदले कच्चिकॊंडु होगुत्तदॆयो हागॆ राजनु प्रजॆगळिगॆ पीडॆयागद रीतियल्लि करवन्नु पडॆदुकॊळ्ळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -186,6 +216,11 @@ He should conduct himself towards his subjects like a tigress in the matter of c
 Mere entreaties to reduce them to subjection would not do.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु अल्प तॆरिगॆयन्नु हाकि नंतर स्वल्व स्वल्पवे अदन्नु हॆच्चिसि पडॆदुकॊळ्ळबेकु. हीगॆ आगॊम्मॆ-ईगॊम्मॆ तॆरिगॆयन्नु हॆच्चिसि क्रमेणवागि कोशवन्नु हॆच्चिसबेकु. आदरॆ करवु हॆच्चायितॆंदु प्रजॆगळु भाविसदंतॆ नोडिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अल्पेनाल्पेन देयेन वर्धमानं प्रदापयेत्।  
@@ -214,6 +249,11 @@ Mere entreaties to reduce them to subjection would not do.
 <details><summary>Ganguli</summary>
 
 It is impossible to behave equally towards all men. Conciliating those that are foremost, the common people should be reduced to obedience.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वल्प स्वल्पवागिये हॊरॆयन्नु हॆच्चिसि होरिगॆ भारहॊरुवुदन्नु अभ्यासमाडिसुवंतॆ तॆरिगॆय पाशवन्नु प्रजॆगळ कॊरळिगॆ हाकि अनंतर कणिकॆयन्नु स्वल्प-स्वल्पवागि बिगियुत्ता होगबेकु. आदरॆ संपूर्णवागि बिगिदु जीवक्के घातियन्नुंटुमाडबारदु. अतियागि बिगियबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -246,6 +286,11 @@ It is impossible to behave equally towards all men. Conciliating those that are 
 Producing disunion (through the agency of their leaders) among the common people who are to bear the burthens, the king should himself come forward to conciliate them and then enjoy in happiness what he will succeed in drawing from them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदे बारि अधिक तॆरिगॆय पाशवन्नु कुत्तिगॆगॆ बिगिदु बिट्टरॆ प्रजॆगळु उळियुवुदे इल्ल. अवरन्नु ऒंदे बारि बग्गिसलू आगुवुदिल्ल. आदुदरिंद उचित रीतियल्लि स्वल्प-स्वल्पवागि तॆरिगॆयन्नु हाकि प्रयत्नपूर्वकवागि प्रजॆगळन्नु उपभुंजिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सकृत्पाशावकीर्णास्ते न भविष्यन्ति दुर्दमाः।  
@@ -270,6 +315,11 @@ Producing disunion (through the agency of their leaders) among the common people
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु प्रतिपुरुषनन्नू ऒंदे बारिगॆ तॆरिगॆगॆ ऒळपडिसलु साध्यवागुवुदिल्ल. आदुदरिंद प्रजॆगळल्लि मुख्य-मुख्यरादवरन्नु करॆयिसि सांत्वनवचनगळिंद अवरन्नु तन्नवरन्नागि माडिकॊळ्ळबेकु. अवरिंद स्वल्प-स्वल्पवे करवन्नु तॆगॆदुकॊळ्ळलु प्रारंभिसबेकु. मुख्यस्थरु करकॊडलु प्रारंभिसिदरॆ इतर जनरू करकॊडलु प्रारंभिसुत्तारॆ. हीगॆ राजनु इतर जनरन्नू भुंजिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -301,6 +351,11 @@ Producing disunion (through the agency of their leaders) among the common people
 The king should never impose taxes unseasonably and on persons unable to bear them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परस्पर विचारमाडुववरल्लि भेदवन्नुंटुमाडि इब्बरू तन्नन्ने अवलंबिसिरुववंतॆ माडिकॊंडु इब्बरन्नू समाधानगॊळिसुत्ता याव प्रयत्नवू इल्लदे सुलभदिंद उपभोगिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तान् भेदयित्वा तु परस्परविवक्षितान्।  
@@ -326,6 +381,11 @@ The king should never impose taxes unseasonably and on persons unable to bear th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कारणविल्लदे अकालदल्लि तॆरिगॆयन्नु हेरबारदु. तॆरिगॆय कारणवन्नु मॊदले तिळिसि यथाकालदल्लि यथाविधियल्लि करवन्नु पडॆदुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चास्थाने न चाकाले करांस्तेभ्यो निपातयेत्।  
@@ -349,6 +409,11 @@ The king should never impose taxes unseasonably and on persons unable to bear th
 <details><summary>Ganguli</summary>
 
 He should impose them gradually and with conciliation, in proper season and according to due forms. These contrivances that I declare unto thee are legitimate means of king-craft. They are not reckoned as methods fraught with deceit. One who seeks to govern steeds by improper methods only makes them furious.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई उत्तम उपायगळन्नु नानु निनगॆ हेळुत्तिद्देनॆ. एकॆंदरॆ उपायविल्लदे कुदुरॆयन्नु हत्तलु होदरॆ अदु कोपगॊळ्ळुत्तदॆ. आदुदरिंद उपायदिंद कुदुरॆयन्नु हेगो हागॆ प्रजॆगळन्नू पळगिसि नंतर करवन्नु हेरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -383,6 +448,11 @@ He should impose them gradually and with conciliation, in proper season and acco
 Drinking-shops, public women, pimps, actors, gamblers and keepers of gaining houses, and other persons of this kind, who are sources of disorder to the state, should all be checked. Residing within the realm, these afflict and injure the better classes of the subjects.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मद्यद अंगडिगळन्निट्टिरुववरु, वेश्यॆयरु, वेश्यॆयर व्यापारदल्लि तॊडगिरुववरु, विटरु, गायकरु, जूजुकोररु – इवे मॊदलाद अनेकरु राष्ट्रक्कॆ हानियन्नुमाडुवरु. अवरॆल्लरन्नू निग्रहिसबेकु. अवरु राष्ट्रदल्लि सन्मार्गदल्लिरुव प्रजॆगळन्नु बाधिसुत्तिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पानागारनिवेशाश्च वेश्याः प्रापणिकास्तथा ।  
@@ -412,6 +482,11 @@ Drinking-shops, public women, pimps, actors, gamblers and keepers of gaining hou
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आपत्कालवॊंदन्नु बिट्टु बेरॆ संदर्भगळल्लि यारु यारिंदलू एनन्नू याजिसबारदॆंदु हिंदॆये मनुवु प्राणिगळिगॆ व्यवस्थॆमाडिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न केनचिद् याचितव्यः कश्चित्किञ्चिदनापदि।  
@@ -437,6 +512,11 @@ Drinking-shops, public women, pimps, actors, gamblers and keepers of gaining hou
 Nobody should ask anything of anyone when there is no distress. Manu himself in days of old has laid down this injunction in respect of all men. If all men were to live by asking or begging and abstain from work, the world would doubtless come to an end. The king alone is competent to restrain and check.
 
 That king who does not restrain his subjects (from sin) earns a fourth part of the sins committed by his people (in consequence of the absence of royal protection).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लवादरॆ ऎल्ल जनरू भिक्षॆयिंदले जीवनवन्नु नडॆसुत्तिद्दरु. यारू कर्मगळन्नु माडुत्तिरलिल्ल. ई मूरुलोकगळॆल्लवू निस्संशयवागि विनाशहॊंदुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -467,6 +547,13 @@ That king who does not restrain his subjects (from sin) earns a fourth part of t
 <details><summary>Ganguli</summary>
 
 This is the declaration of the Srutis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मद्यदंगडि इट्टवरु मॊदलादवरन्नु नियंत्रिसलु समर्थनागिद्दरू नियंतिसदे इरुव राजनु अवरु माडुव पापद नाल्कनॆय ऒंदु भागवन्नु पडॆदुकॊळ्ळुत्तानॆंदु श्रुतिगळु हेळुत्तवॆ. अवरन्नु नियंत्रणदल्लिट्टुकॊळ्ळुव राजनु अवर धर्मद नाल्कनॆय ऒंदु भागवन्नु पडॆदुकॊळ्ळुत्तानॆ. [^bmr_12_089_89_1]
+
+[^bmr_12_089_89_1]: भारत दर्शनदल्लि इदर मॊदलु ई ऒंदु अधिक श्लोकविदॆ: भोक्ता तस्य तु पापस्य सुकृतस्य यथा तथा। नियंतव्याः सदा राज्ञा पापा ये स्युर्नराधिप। कृतपापस्त्वसौ राजा य एतान्न नियच्छति।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -534,6 +621,11 @@ This is the declaration of the Srutis.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मद्यदंगडि, वेश्यावाटिगळु, जूजुकट्टॆगळु – इवु दिन-दिनक्कू हॆच्चदंतॆ मत्तु कडिमॆयागुवंतॆ राजनु नोडिकॊळ्ळबेकु. स्त्रीप्रसंगगळु, जूजु इवॆल्ला ऐश्वर्यय-कीर्तिगळन्नु नाशमाडुत्तवॆ. कामप्रसक्तनाद पुरुषनु हेगॆताने माडबारदवुगळन्नु त्यजिसियानु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थानान्येतानि संयम्य प्रसंगो भूतिनाशनः।  
@@ -589,6 +681,13 @@ Since the king shares the sins of his subjects like their merits, he should, the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+परिग्रहिसलु अधिकारविल्लदिरुववरु आपत्तिनल्लि याचिसुत्तारॆ. दयार्थिगळाद अंथवरिगॆ अनुक्रोशदिंद धर्मतः नीडबेकु. [^bmr_12_089_89_2]
+
+[^bmr_12_089_89_2]: भारतदर्शनदल्लि इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: मद्यमांसपरस्वानि तथा दारा धनानि च। आहरेद्रागवशगस्तथा शास्त्रं प्रदर्शयेत्।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आपद्येव तु याचन्ते येषां नास्ति परिग्रहः।  
@@ -619,6 +718,11 @@ Since the king shares the sins of his subjects like their merits, he should, the
 They that do not live upon alms may beg in seasons of distress. The king should, observant of righteousness, make gifts unto them from compassion but not from fear. Let there be no beggars in thy kingdom, nor robbers. It is the robbers (and not virtuous men) that give unto beggars. Such givers are not real benefactors of men. Let such men reside in thy dominions as advance the interests of others and do them good, but not such as exterminate others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न राष्ट्रदल्लि याचकरिल्लदिरलि. कळ्ळरू इल्लदिरलि. इवरु प्रजॆगळ धनवन्नु अपहरिसुवरे हॊरतु प्रजॆगळ ऐश्वर्यवन्नु वृद्धिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा ते राष्ट्रे याचनका भूवन्मा चापि दस्यवः।  
@@ -644,6 +748,11 @@ They that do not live upon alms may beg in seasons of distress. The king should,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इरुववुगळिगॆ अनुग्रहिसुव मत्तु प्रजॆगळ अभिवृद्धियन्नु माडुववरु निन्न राष्ट्रदल्लिरलि. इरुववुगळु नाशगॊळिसुववरु निन्न राष्ट्रदल्लि इल्लदिरलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये भूतान्यनुगृह्णन्ति वर्धयन्ति च ये प्रजाः।  
@@ -667,6 +776,11 @@ They that do not live upon alms may beg in seasons of distress. The king should,
 <details><summary>Ganguli</summary>
 
 Those officers, O king, that take from the subjects more than what is due should be punished. Thou shouldst then appoint others so that these will take only what is due.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! उचितवादुदक्किंतलू अधिक तॆरिगॆयन्नु तॆगॆदुकॊळ्ळुव अधिकारिगळन्नु नीनु शिक्षिसबेकु. हागॆ माडदिद्दरॆ इतर अधिकारिगळू अधिक तॆरिगॆगळन्नु पडॆदुकॊळ्ळलु प्रयत्निसबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -699,6 +813,11 @@ Those officers, O king, that take from the subjects more than what is due should
 Agriculture, rearing of cattle, trade and other acts of a similar nature, should be caused to be carried on by many persons on the principle of division of labour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृषि, गोरक्षणॆ, वाणिज्य इवे मॊदलादवुगळन्नु अनेक कुशल पुरुषरिंद माडिसिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृषिगोरक्ष्यवाणिज्यं यच्चान्यत्‌ किंचिदीदृशम् ।  
@@ -727,6 +846,11 @@ Agriculture, rearing of cattle, trade and other acts of a similar nature, should
 <details><summary>Ganguli</summary>
 
 If a person engaged in agriculture, cattle-rearing, or trade, becomes inspired with a sense of insecurity (in consequence of thieves and tyrannical officers), the king, as a consequence, incurs infamy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृषि, गोपालनॆ मत्तु वाणिज्यगळल्लि तॊडगिरुववरु कळ्ळकाकर पीडॆगॆ ऒळगादाग अवरिगॆ सरियाद रक्षणॆयन्नु नीडद राजने निंदनॆगॊळगागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -759,6 +883,11 @@ If a person engaged in agriculture, cattle-rearing, or trade, becomes inspired w
 The king should always honour those subjects of his that are rich and should say unto them, 'Do ye, with me, advance the interest of the people.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनिकरन्नु नित्यवू वाहन, तॊडुगॆ, मत्तु भोजनगळॊंदिगॆ सत्करिसबेकु. नन्नॊडनॆ नन्न प्रजॆगळन्नु कृपादृष्टियिंद काणिरि ऎंदु अवरिगॆ हेळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनिनः पूजयेन्नित्यं पानाच्छादनभोजनैः ।  
@@ -786,6 +915,11 @@ In every kingdom, they that are wealthy constitute an estate in the realm. Witho
 For these reasons, O monarch, do thou love all creatures, and display the qualities of truth, sincerity, absence of wrath, and abstention from injury!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! धनिकरु राज्यद ऒंदु महा अंगवागिरुत्तारॆ. धनिकनु सर्वभूतगळिगू शिखरप्राय ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अङ्गमेतन्महद् राज्ये धनिनो नाम भारत।  
@@ -811,6 +945,11 @@ For these reasons, O monarch, do thou love all creatures, and display the qualit
 Thou shouldst thus wield the rod of chastisement, and enhance thy treasury and support thy friends and consolidate thy kingdom thus, practising the qualities of truthfulness and sincerity and supported by thy friends, treasury and forces!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्राज्ञ, शूर, धनिक, राज, धार्मिक, तपस्वी, सत्यवादी मत्तु बुद्धिवंत – इवरॆल्लरू सेरि प्रजॆगळन्नु रक्षिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राज्ञः शूरो धनस्थश्च स्वामी धार्मिक एव च।  
@@ -830,6 +969,11 @@ Thou shouldst thus wield the rod of chastisement, and enhance thy treasury and s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! आदुदरिंद इवरॆल्लर मेलॆ प्रीतिवंतनागिरु. सत्य, सरळतॆ, अक्रोध, अहिंसॆ इवुगळन्नु पालिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -857,6 +1001,11 @@ Thou shouldst thus wield the rod of chastisement, and enhance thy treasury and s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नीनु दंडाधिकार, कोश, मित्ररु, मत्तु भूमियन्नु पडॆदुकॊळ्ळुत्तीयॆ. राजन्! सत्यपर मत्तु सरळनागिद्दरॆ मित्र-कोशगळिंद संपन्ननागुवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं दण्डं च कोशं च मित्रं भूमिं च लप्स्यसि।  
@@ -866,6 +1015,11 @@ Thou shouldst thus wield the rod of chastisement, and enhance thy treasury and s
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरेश्वर! ऐसा करनेसे तुम्हें दण्डधारणकी शक्ति, खजाना, मित्र तथा राज्यकी भी प्राप्ति होगी। तुम सत्य और सरलतामें तत्पर रहकर मित्र, कोश और बलसे सम्पन्न हो जाओगे॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांति पर्वद राजधर्म पर्वदल्लि कोशसंचयप्रकारकथन ऎन्नुव ऎंभत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

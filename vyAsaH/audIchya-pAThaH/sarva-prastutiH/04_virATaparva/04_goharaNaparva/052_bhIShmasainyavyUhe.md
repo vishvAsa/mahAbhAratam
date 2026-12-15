@@ -14,6 +14,11 @@ title_full = "052 पितामह भीष्मकी सम्मति"
 
 पितामह भीष्मकी सम्मति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+लॆक्क हाकिदरॆ हदिमूरुवर्षगळल्लि ऐदु तिंगळुगळू हन्नॆरडु रात्रिगळू अधिकवागि बंदिवॆयॆंदू, पांडवरु तम्म प्रतिज्ञॆयन्नु यथावत्तागि माडि मुगिसिद्दारॆंदू (1-5), अर्जुननन्नु ऎदुरिसलु युद्ध योजनॆयन्नु रूपिसिकॊळ्ळबेकॆंदु भीष्मनु हेळिदुदु (6-14). पांडवरिगॆ तानु राज्यवन्नु कॊडुवुदिल्लवादुदरिंद युद्धोचित क्रमगळन्नु बेगने कैगॊळ्ळि ऎंदु दुर्योधननु केळिकॊळ्ळलु भीष्मनु युद्धक्कॆ योजनॆयन्नु सूचिसुवुदु (15-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "052 पितामह भीष्मकी सम्मति"
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'The wheel of time revolves with its divisions, viz., with Kalas and Kasthas and Muhurtas and days and fortnights and months and constellations and planets and seasons and years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अय्या! कलॆगळु, मुहूर्तगळु, दिनगळु, अर्धमासगळु, मासगळु, नक्षत्रगळु, ग्रहगळु, ऋतुगळु, संवत्सरगळु - ई कालविभागगळिंद कूडि कालचक्रवु उरुळुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _भीष्मजीने कहा—_ कला, काष्ठा, मु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवुगळ कालातिरेकदिंदलू ग्रहनक्षत्रगळ व्यतिक्रमदिंदलू ऐदैदु वर्षक्कॊम्मॆ ऎरडु मासगळु हॆच्चागि बरुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -92,6 +107,11 @@ _भीष्मजीने कहा—_ कला, काष्ठा, मु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ लॆक्क हाकिदरॆ हदिमूरुवर्षगळल्लि ऐदु तिंगळुगळू हन्नॆरडु रात्रिगळू अधिकवागि बंदिवॆयॆंदु नन्न बुद्धिगॆ तोरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -125,6 +145,11 @@ _भीष्मजीने कहा—_ कला, काष्ठा, मु
 In consequence of their fractional excesses and the deviations of also of the heavenly bodies, there is an increase of two months in every five years. It seems to me that calculating this wise, there would be an excess of five months and twelve nights in thirteen years. Everything, therefore, that the sons of Pandu had promised, hath been exactly fulfilled by them. Knowing this to be certain, Vibhatsu hath made his appearance. All of them are high-souled and fully conversant with the meanings of the scriptures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई पांडवरु माडिद प्रतिज्ञॆयन्नॆल्ला यथावत्तागि नॆरवेरिसिद्दारॆ. इदु हीगॆये सरि ऎंदु निश्चितवागि तिळिदुकॊंडे अर्जुननु बंदिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वं यथावच्चरितं यद् यदेभिः प्रतिश्रुतम्।  
@@ -148,6 +173,11 @@ In consequence of their fractional excesses and the deviations of also of the he
 <details><summary>Ganguli</summary>
 
 How would they deviate from virtue that have Yudhishthira for their guide?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू महात्मरु; ऎल्लरू धर्मार्थकोविदरु. अवरिगॆ युधिष्ठिरने राजनागिरुवाग, अवरु धर्मद विषयदल्लि तप्पु माडुवुदादरू हेगॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -180,6 +210,11 @@ How would they deviate from virtue that have Yudhishthira for their guide?
 The sons of Kunti do not yield to temptation. They have achieved a difficult feat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरु लोभरहितरु; दुष्करवादुदन्नु साधिसिदवरु. मार्गविल्लदॆ अवरु सुम्मनॆ राज्यवन्नु बयसुववरल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलुब्धाश्चैव कौन्तेयाः कृतवन्तश्च दुष्करम्।  
@@ -205,6 +240,13 @@ The sons of Kunti do not yield to temptation. They have achieved a difficult fea
 <details><summary>Ganguli</summary>
 
 If they had coveted the possession of their kingdom by unfair means, then those descendants of the Kuru race would have sought to display their prowess at the time of the match at dice. Bound in bonds of virtue, they did not deviate from the duties of the Kshatriya order. He that will regard them to have behaved falsely will surely meet with defeat. The sons of Pritha would prefer death to falsehood. When the time, however, comes, those bulls among men--the Pandava's--endued with energy like that of Sikra, would not give up what is theirs even if it is defended by the wielder himself of the thunderbolt. We shall have to oppose in battle the foremost of all wielders of weapons. Therefore, let such advantageous arrangements as have the sanction of the good and the honest be now made without loss of time so that our possessions may not be appropriated by the foe. O king of kings, O Kaurava, I have never seen a battle in which one of the parties could say,--we are sure to win. When a battle occurs, there must be victory or defeat, prosperity or adversity. Without doubt, a party to a battle must have either of the two.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ कौरवनंदनरु आगले मेलॆरगबयसिद्दरु. आदरॆ धर्मपाशबद्धरागि क्षत्रिय व्रतदिंद कदललिल्ल.
+
+सुळ्ळुगारनॆनिसिकॊळ्ळुवुदु, पराभवगॊळ्ळुवुदु इवुगळल्लॊंदन्नु निर्धरिसबेकादल्लि पांडवरु मरणवन्नादरू अप्पियारु, आदरॆ यावरीतियल्लू सुळ्ळुगारिकॆयन्नप्पुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -242,6 +284,11 @@ If they had coveted the possession of their kingdom by unfair means, then those 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तक्क काल बंदिरुवाग अंतह वीर्यशालिगळू नरश्रेष्ठरू आद पांडवरु तमगॆ बरबेकादुदन्नु – इंद्रने अदन्नु रक्षिसुत्तिद्दरू कूड - बिडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्तकाले तु प्राप्तव्यं नोत्सृजेयुर्नरर्षभाः।  
@@ -263,6 +310,11 @@ If they had coveted the possession of their kingdom by unfair means, then those 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल शस्त्रधररल्लि श्रेष्ठ अर्जुननन्नु नावु युद्धदल्लि ऎदुरिसबेकागिदॆ. आद्दरिंद लोकदल्लि सज्जनरु अनुसरिसुव शुभकर क्रमवन्नु बेग कैगॊळ्ळोण. नम्म गोधनवु शत्रुगळिगॆ सेरदिरलि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -293,6 +345,11 @@ Therefore, O king of kings, whether a battle be now proper or not consistent wit
 "Duryodhana said, 'I will not, O grandsire, give back the Pandavas their kingdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव! युद्धदल्लि संपूर्ण गॆलुविन भरवसॆयिरुवुदन्नु ऎंदू नानु कंडिल्ल. अदरल्लू ईग बंदिरुववनु धनंजय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि पश्यामि संग्रामे कदाचिदपि कौरव।  
@@ -318,6 +375,11 @@ Therefore, O king of kings, whether a battle be now proper or not consistent wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धवॊदगिदाग लाभ-नष्टगळु, जयापजयगळु ऒंदु पक्षक्कॆ अवश्यवागि तट्टलेबेकु. इदु निस्संदेहवागि कंडद्दु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रवृत्ते तु संग्रामे भावाभावौ जयाजयौ।  
@@ -337,6 +399,11 @@ Therefore, O king of kings, whether a battle be now proper or not consistent wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आद्दरिंद, राजेंद्र! ईग नावु युद्धोचितवाद अथवा धर्मसम्मतवाद कार्यवन्नु बेग माडबेकु. धनंजयनु बंदुबिट्टिद्दानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -402,6 +469,11 @@ Let every preparation, therefore, for battle be made without delay.'
 And let another fourth march, escorting the kine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “अज्ज! पांडवरिगॆ नानु राज्यवन्नु कॊडुवुदिल्ल. अद्दरिंद युद्धोचितवादुदन्नु शीघ्रवागि कैकॊळ्ळि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं राज्यं प्रदास्यामि पाण्डवानां पितामह।  
@@ -457,6 +529,11 @@ _भीष्मने कहा—_ कुरुनन्दन! यदि त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “निनगॆ रुचिसुवुदादरॆ ईग नानु हेळुव बुद्धिवचनवन्नु केळु. सैन्यद नाल्कनॆय ऒंदु भागवन्नु तॆगॆदुकॊंडु बेग नगरक्कॆ होगु. अनंतर इन्नॊंदु नाल्कनॆय ऒंदु भाग गोवुगळन्नट्टिकॊंडु होगलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षिप्रं बलचतुर्भागं गृह्य गच्छ पुरं प्रति।  
@@ -483,6 +560,11 @@ _भीष्मने कहा—_ कुरुनन्दन! यदि त�
 Myself and Drona, and Karna and Aswatthaman and Kripa will resolutely withstand Vibhatsu, or the king of the Matsyas, or Indra himself, if he approaches. Indeed, we will withstand any of these like the bank withstanding the surging sea.'
 
 "Vaisampayana continued, 'These words spoken by the high-souled Bhishma were acceptable to them, and the king of the Kauravas acted accordingly without delay.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्ध सैन्य सहित नावु अर्जुननॊडनॆ युद्धमाडुत्तेवॆ. मत्तॆ मत्स्यने बरलि अथवा देवेंद्रने बरलि अवनॊडनॆ युद्धमाडुत्तेवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -589,6 +671,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And addressing the preceptor, he said, 'O preceptor, stand thou in the centre, and let Aswatthaman stand on the left, and let the wise Kripa, son of Saradwata, defend the right wing, and let Karna of the Suta caste, clad in mail, stand in the van.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आचार्यनु नडुवॆ निल्ललि, अश्वत्थामनु ऎडगडॆ निल्ललि. शारद्वत धीमंत कृपनु बलगडॆयल्लि रक्षिसलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचार्य मध्ये तिष्ठ त्वमश्वत्थामा तु सव्यतः।  
@@ -608,6 +695,11 @@ _भीष्मजी बोले—_ आचार्य! आप बीचम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूतपुत्र कर्णनु कवचधारियागि मुंदुगडॆ निल्ललि. नानु ऎल्ल सैन्यद हिंदॆ अदन्नु रक्षिसुत्त निल्लुत्तेनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,6 +764,11 @@ I will stand in the rear of the whole army, protecting it from that point.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! तदनन्तर कुरुश्रेष्ठ भीष्मने समस्त सेनाओंका दुर्भेद्य व्यूह रचकर उसे वज्रगर्भ, व्रीहिमुख तथा अर्धचक्रान्तमण्डल आदिके रूपमें खड़ा किया और उसके पिछले भागमें भीष्मजी भी सुवर्णमय तालध्वज फहराकर हाथमें हथियार लिये खड़े हो गये। उस समय उनकी बड़ी शोभा हो रही थी।
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि उत्तरगोग्रहदल्लि भीष्मसैन्यव्यूहदल्लि नल्वत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -21,6 +21,11 @@ title_full = "013 भीमसेनके द्वारा जीमूत �
 
 भीमसेनके द्वारा जीमूत नामक विश्वविख्यात मल्लका वध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विराटनगरियल्लि युधिष्ठिरन समयपालनॆ (1-5). भीमन समयपालनॆ (6-29). इतर पांडवर समयपालनॆ (30-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -39,6 +44,11 @@ title_full = "013 भीमसेनके द्वारा जीमूत �
 <details><summary>Ganguli</summary>
 
 (Samayapalana Parva)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “द्विज! हीगॆ मत्स्यन नगरियल्लि वासिसुत्तिद्द महाविक्रमि पांडवरु मुंदॆ एनु माडिदरु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! इस प�
 "Vaisampayana said, 'Hear, O king, what those descendants of Kuru did while they dwelt thus in disguise in the city of the Matsyas, worshipping the king thereof.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ वेषमरॆसिकॊंडु अल्लि वासिसुत्तिद्द कुरुनंदनरु राजन सेवॆ माडुत्ता एनु माडिदरॆंदु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं मत्स्यस्य नगरे प्रच्छन्नाः कुरुनन्दनाः।  
@@ -100,6 +115,13 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 <details><summary>Ganguli</summary>
 
 By the grace of the sage Trinavindu and of the high-souled lord of justice, the Pandavas continued to live unrecognised by others in the city of Virata. O lord of men, Yudhishthira, as courtier made himself agreeable to Virata and his sons as also to all the Matsyas. An adept in the mysteries of dice, the son of Pandu caused them to play at dice according to his pleasure and made them sit together in the dice-hall like a row of birds bound in a string. And that tiger among men, king Yudhishthira the Just, unknown to the monarch, distributed among his brothers, in due proportion, the wealth he won from Virata.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! सभासदनागिद्द युधिष्ठिरनु सभाजनरिगू अंतॆये विराटनिगू आतन पुत्ररिगू प्रियनादनु.
+
+पगडॆयाटद रहस्यवन्नु तिळिदिद्द आ पांडवनु दारदिंद कट्टिद हक्कियन्नु आडिसुवंतॆ अवरन्नु पगडॆयाटदल्लि आटवाडिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -131,6 +153,11 @@ By the grace of the sage Trinavindu and of the high-souled lord of justice, the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ पुरुषव्याघ्र धर्मराजनु विराटन संपत्तन्नु गॆद्दु यारिगू तिळियद हागॆ तन्न तम्मंदिरिगॆ बेकादष्टन्नु कॊडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अज्ञातं च विराटस्य विजित्य वसु धर्मराट्।  
@@ -154,6 +181,11 @@ By the grace of the sage Trinavindu and of the high-souled lord of justice, the 
 <details><summary>Ganguli</summary>
 
 And Bhimasena on his part, sold to Yudhishthira for price, meat and viands of various kinds which he obtained from the king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेननू मत्स्यराजनिंद दॊरकिद मांस मत्तु विविध भक्ष्यगळन्नु युधिष्ठिरनिगॆ मारुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -186,6 +218,11 @@ And Bhimasena on his part, sold to Yudhishthira for price, meat and viands of va
 And Arjuna distributed among all his brothers the proceeds of worn-out cloths which he earned in the inner apartments of the palace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु अंतःपुरदल्लि दॊरॆत हळॆय बट्टॆगळन्नु पांडवरॆल्लरिगू मारुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासांसि परिजीर्णानि लब्धान्यन्तःपुरेऽर्जुनः ।  
@@ -209,6 +246,11 @@ And Arjuna distributed among all his brothers the proceeds of worn-out cloths wh
 <details><summary>Ganguli</summary>
 
 And Sahadeva, too, who was disguised as a cowherd gave milk, curds and clarified butter to his brothers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गॊल्लन वेषदल्लिद्द पांडव सहदेवनु इतर पांडवरिगॆ हालु तुप्पगळन्नु कॊडुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -236,6 +278,11 @@ And Sahadeva, too, who was disguised as a cowherd gave milk, curds and clarified
 And Nakula also shared with his brothers the wealth the king gave him, satisfied with his management of the horses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नकुलनु अश्वनिर्वहणॆयिंद संतुष्टनाद राजनिंद धनवन्नु पडॆदु पांडवरिगॆ कॊडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलोऽपि धनं लब्ध्वा कृते कर्मणि वाजिनाम्।  
@@ -261,6 +308,11 @@ And Nakula also shared with his brothers the wealth the king gave him, satisfied
 And Draupadi, herself in a pitiable condition, looked after all those brothers and behaved in such a way as to remain unrecognized.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ तपस्विनि भामिनि द्रौपदियादरो आ सहोदररन्नु नोडुत्ता तन्न गुरुतु सिगदंतॆ नडॆदुकॊळ्ळुत्तिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णा तु सर्वान् भर्तॄंस्तान् निरीक्षन्ती तपस्विनी।  
@@ -284,6 +336,11 @@ And Draupadi, herself in a pitiable condition, looked after all those brothers a
 <details><summary>Ganguli</summary>
 
 And thus ministering unto one another's wants, those mighty warriors lived in the capital of Virata as hidden from view, as if they were once more in their mother's womb.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! हीगॆ आ महारथिगळु अन्योन्यर बेकुबेडगळन्नु पूरैसुत्ता द्रौपदियन्नु नोडिकॊळ्ळुत्ता वेषमरॆसिकॊंडिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -343,6 +400,11 @@ And those lords of men, the sons of Pandu, apprehensive of danger from the son o
 And there came athletes from all quarters by thousands, like hosts of celestials to the abode of Brahma or of Siva to witness that festival.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नाल्कनॆय तिंगळिनल्लि समृद्ध मत्स्यद जनरिगॆ संतोषवन्नु तरुव ब्रह्ममहोत्सववु बंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ मासे चतुर्थे तु ब्रह्मणः सुमहोत्सवः।  
@@ -382,6 +444,11 @@ And there came athletes from all quarters by thousands, like hosts of celestials
 And they were endued with huge bodies and great prowess, like the demons called Kalakhanjas. And elated with their prowess and proud of their strength, they were highly honoured by the king. And their shoulders and waists and necks were like those of lions, and their bodies were very clean, and their hearts were quite at ease. And they had many a time won success in the lists in the presence of kings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कालखंज राक्षसरंतिरुव महाकाय, महावीर मल्लरु सहस्रारु संख्यॆगळल्लि दिक्कुदिक्कुगळिंद अल्लिगॆ आगमिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाकाया महावीर्याः कालखञ्जा इवासुराः।  
@@ -407,6 +474,11 @@ And they were endued with huge bodies and great prowess, like the demons called 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वीर्योन्मत्तरू, बलदल्लि मेलादवरू, राजनिंद पुरस्करिसल्पट्टवरू, सिंहदंथह हॆगलु, सॊंट मत्तु कॊरळुगळुळ्ळवरू, स्वच्छ शरीरिगळू, दृढमनस्करू आद अवरु राजन सम्मुखदल्लि कणदल्लि मल्लयुद्धमाडि गॆल्लुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -443,6 +515,11 @@ And they were endued with huge bodies and great prowess, like the demons called 
 And amongst them there was one who towered above the rest and challenged them all to a combat. And there was none that dared to approach him as he proudly stalked in the arena.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरल्लिये ऒब्ब महामल्लनु इतर मल्लरॆल्लरन्नू कूगि करॆदु कणदल्लि सुत्तुवरॆयुत्तिद्द. आदरॆ अवनन्नु ऎदुरिसलु यारू मुंदॆबरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामेको महानासीत् सर्वमल्लानथाह्वयत् ।  
@@ -466,6 +543,11 @@ And amongst them there was one who towered above the rest and challenged them al
 <details><summary>Ganguli</summary>
 
 And when all the athletes stood sad and dispirited, the king of the Matsyas made him fight with his cook.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ जट्टिगळॆल्ल निरुत्साहगॊंडु हतचेतसरादाग मत्स्यराजनु तन्न अडुगॆयव आ मल्लनॊडनॆ होराडलु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -493,6 +575,11 @@ And when all the athletes stood sad and dispirited, the king of the Matsyas made
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति राजनिंद प्रचोदितनाद बीमनु ई राजनॆदुरु बहिरंगवागि होराडलु अवकाशविल्लवल्ला ऎंदु दुःखिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नोद्यमानस्तदा भीमो दुःखेनैवाकरोन्मतिम् ।  
@@ -517,6 +604,11 @@ And when all the athletes stood sad and dispirited, the king of the Matsyas made
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ पुरुषव्याघ्रनु शार्दूलदंतॆ सलीसागि हॆज्जॆगळन्निडुत्ता महारंगवन्नु प्रवेशिसि विराटनिगॆ संतोषवन्नित्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -544,6 +636,11 @@ And when all the athletes stood sad and dispirited, the king of the Matsyas made
 And urged by the king, Bhima made up his mind reluctantly, for he could not openly disobey the royal behest.
 
 And that tiger among men then having worshipped the king, entered the spacious arena, pacing with the careless steps of a tiger. And the son of Kunti then girded up his loins to the great delight of the spectators. And Bhima then summoned to the combat that athlete known by the name of Jimuta who was like unto the Asura Vritra whose prowess was widely known. And both of them were possessed of great courage, and both were endued with terrible prowess.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिद्द जनरिगॆ हर्षवन्नीयुत्ता कौंतेय भीमनु सॊंटक्कॆ कट्टन्नु कट्टि आ वृत्रासुरनंतिद्द मल्लनन्नु ऎदुरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -581,6 +678,11 @@ And that tiger among men then having worshipped the king, entered the spacious a
 <details><summary>Ganguli</summary>
 
 And they were like a couple of infuriate and huge-bodied elephants, each sixty years old.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महोत्साहिगळाद तीव्रपराक्रमिगळागिद्द अवरीर्वरू मत्तेरिद अरवत्तु वर्षद अतीदॊड्ड आनॆगळंतॆ काणुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -836,6 +938,13 @@ And in this manner that furious combat between those warriors raged on without w
 And at last the powerful and mighty-armed Bhima, the slayer of his foes, shouting aloud seized the vociferous athlete by the arms even as the lion seizes the elephant, and taking him up from the ground and holding him aloft, began to whirl him round, to the great astonishment of the assembled athletes and the people of Matsya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुहंतक भीमनु घीळिडुत्तिरुव आनॆयन्नु शार्दूलवु ऎत्ति हिडियुवंतॆ आ मल्लन तोळुगळिंद मेलॆत्ति हिडिदु गर्जिसिदनु.
+
+आ वीर्यवंतनु अवनन्नु मेलॆत्ति तिरुगिसुत्तिद्दन्नुनोडि मल्लरू मत्स्य जनरू परम विस्मितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शब्देन महता भर्त्सयन्तौ परस्परम्।  
@@ -888,6 +997,11 @@ And at last the powerful and mighty-armed Bhima, the slayer of his foes, shoutin
 And having whirled him round and round a hundred times till he was insensible, the strong-armed Vrikodara dashed him to death on the ground.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहु वृकोदरनु आ मल्लनन्नु नूरुसल तिरुगिसि सत्ववन्नु कळॆदुकॊंडु मूर्छॆ होगिद्द अवनन्नु नॆलक्किक्कि हुडिगुट्टिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रामयित्वा शतगुणं गतसत्त्वमचेतनम् ।  
@@ -929,6 +1043,11 @@ And having whirled him round and round a hundred times till he was insensible, t
 And when the brave and renowned Jimuta was thus killed, Virata and his friends were filled with great delight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोकविश्रुत मल्ल जीमूतनु ई रीति हतनागलु विराटनु तन्न बांधवरॊंदिगॆ अतीव संतोषगॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् विनिहते वीरे जीमूते लोकविश्रुते।  
@@ -954,6 +1073,11 @@ And when the brave and renowned Jimuta was thus killed, Virata and his friends w
 And in the exuberance of his joy, the noble-minded king rewarded Vallava then and there with the liberality of Kuvera. And killing numerous athletes and many other men possessed of great bodily strength, he pleased the king very much. And when no one could be found there to encounter him in the lists, the king made him fight with tigers and lions and elephants. And the king also made him battle with furious and powerful lions in the harem for the pleasure of the ladies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ दॊड्डमनस्सिन राजनु संतोषदिंद आ महारंगदल्लिये बल्लवनिगॆ कुबेरनंतॆ बहळष्टु हणवन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रहर्षात् प्रददौ वित्तं बहु राजा महामनाः।  
@@ -973,6 +1097,11 @@ And in the exuberance of his joy, the noble-minded king rewarded Vallava then an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आ भीमनु बहुमंदि मल्लरन्नू महाबलशालि पुरुषरन्नू कॊंदु मत्य्सराजनिगॆ अतिशय आनंदवन्नु तंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -994,6 +1123,11 @@ And in the exuberance of his joy, the noble-minded king rewarded Vallava then an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ सरिसमान व्यक्तिगळु यारू अल्लि इल्लदिद्दाग अवनन्नु हुलि, सिंह अथवा आनॆगळॊडनॆ कादाडिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदास्य तुल्यः पुरुषो न कश्चित् तत्र विद्यते।  
@@ -1013,6 +1147,11 @@ And in the exuberance of his joy, the noble-minded king rewarded Vallava then an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मत्तु विराटनु तन्न अंतःपुरद स्त्रीयर नडुवॆ, मदिसिद महाबलशालि सिंहगळॊडनॆ वृकोदरनु कादुवंतॆ माडुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1037,6 +1176,11 @@ And in the exuberance of his joy, the noble-minded king rewarded Vallava then an
 <details><summary>Ganguli</summary>
 
 And Arjuna, too, pleased the king and all the ladies of the inner apartments by singing and dancing.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव अर्जुननू कूड तन्न गीत नृत्यगळिंद अंतःपुरद स्त्रीयरॊंदिगॆ विराटनन्नु संतोषगॊळिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1067,6 +1211,13 @@ And Arjuna, too, pleased the king and all the ladies of the inner apartments by 
 And Nakula pleased Virata, that best of kings, by showing him fleet and well-trained steeds that followed him wherever he went. And the king, gratified with him, rewarded him with ample presents. And beholding around Sahadeva a herd of well-trained bullocks, Virata that bull among men, bestowed upon him also wealth of diverse kinds.
 
 And, O king, Draupadi distressed to see all those warriors suffer pain, sighed incessantly. And it was in this way that those eminent persons lived there in disguise, rendering services unto king Virata.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! नानाकडॆगळिंद बंद वेगगामि कुदुरॆगळिगॆ तरबेतियन्नित्तु नकुलनु राजनन्नु संतोषपडिसुत्तिद्दनु.
+
+प्रभु! सहदेवनिंद सुरक्षितवागिद्द गूळिगळन्नु नोडि राजनु प्रीतनागि अवनिगॆ कॊडबेकादष्टु बहुधनवन्नु नीडुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1130,6 +1281,11 @@ And, O king, Draupadi distressed to see all those warriors suffer pain, sighed i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आ पुरुषश्रेष्ठरु विराटराजन कॆलस माडुत्ता अल्लि वेषमरॆसिकॊंडु वासिसुत्तिद्दरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ते न्यवसंस्तत्र प्रच्छन्नाः पुरुषर्षभाः।  
@@ -1139,6 +1295,13 @@ And, O king, Draupadi distressed to see all those warriors suffer pain, sighed i
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार वे पुरुषशिरोमणि पाण्डव उस समय राजा विराटके भिन्न-भिन्न कार्य सँभालते हुए वहाँ छिपकर रहते थे॥४६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद विराटपर्वदल्लि वैराटपर्वदल्लि समयपालनदल्लि जीमूतवधॆ ऎन्नुव हन्नॆरडनॆय अध्यायवु.  
+इदु श्री महाभारतद विराटपर्वदल्लि वैराटपर्व समाप्ति.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-3/18, उपपर्वगळु-45/100, अध्यायगळु-608/1995, श्लोकगळु-20176/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

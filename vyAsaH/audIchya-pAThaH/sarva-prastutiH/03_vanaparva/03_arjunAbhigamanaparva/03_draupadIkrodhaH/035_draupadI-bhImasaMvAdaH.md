@@ -28,6 +28,11 @@ title_full = "035 दुःखित भीमसेनका युधिष्
 
 दुःखित भीमसेनका युधिष्ठिरको युद्धके लिये उत्साहित करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शरीरविद्दवरिगॆ शरीरद मरणवु नित्य मत्तु निश्चय. आदुदरिंद समयक्कॆ कायुव बदलु ईगले प्रयत्न माडि राज्यवन्नु हिंदॆ तॆगॆदुकॊळ्ळोण! ऎंदु भीमनु युधिष्ठिरनन्नु ऒत्तायिसिदुदु (1-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -48,6 +53,13 @@ title_full = "035 दुःखित भीमसेनका युधिष्
 <details><summary>Ganguli</summary>
 
 Bhima said, 'O king, unsubstantial as thou art like froth, unstable like a fruit (falling when ripe), dependent on time, and mortal, having entered into an agreement in respect of time, which is infinite and immeasurable, quick like a shaft or flowing like a stream, and carrying everything before it like death itself, how canst regard it as available by thee? How can he, O son of Kunti, wait whose life is shortened every moment, even like a quantity of collyrium that is lessened each time a grain is taken up by the needle? He only whose life is unlimited or who knoweth with certitude what the period of his life is, and who knoweth the future as if it were before his eyes, can indeed wait for the arrival of (an expected) time. If we wait, O king, for thirteen years, that period, shortening our lives, will bring us nearer to death. Death is sure to overtake every creature having a corporeal existence. Therefore, we should strive for the possession of our kingdom before we die. He that faileth to achieve fame, by failing to chastise his foes, is like an unclean thing.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेननु हेळिदनु: “महाराज! नीनु अवरॊंदिगॆ ऒप्पंद माडिकॊंडिद्दुदेनो सरि! आदरॆ कालबंधनक्कॊळगाद, नॊरॆय गुळ्ळॆयंतिरुव मत्तु गळित हण्णु मरदिंद हेगॆ यावागलादरू बीळबहुदो हागिरुव मनुष्यनिगॆ रॆक्कॆगळन्नु हॊंदिरुव, अनंत, अप्रमेय, सर्वरन्नू तॆगॆदुकॊंडु होगुव, ऎल्लियादरू क्षिप्रवागि होगबल्ल काल अंतकनु यावागबेकादरू प्रत्यक्षनागबहुदु[^bmr_03_036_36_1].
+
+[^bmr_03_036_36_1]: कालद उडियल्लि सिलुकिरुव नावु हदिमूरु वर्षगळ पर्यंतवू जीवंतरागि उळीयुवॆवॆंब भरवसॆयादरू ऎल्लिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -100,6 +112,11 @@ _भीमसेन बोले—_ महाराज! आप फेनके 
 He is a useless burden on the earth like an incapacitated bull and perisheth ingloriously.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! सूजिय मॊनॆयिंद तॆगॆदु कण्णिगॆ हच्चिकॊंडरू डब्बदल्लिरुव काडिगॆयु कॆलवे समयद नंतर मुगिदुहोगुवुदिल्लवे? अदे रीति नम्म आयस्सू कूड कण्णु रॆप्पॆ बडियुविकॆयल्लिये मुगिदुहोगि बिडुत्तदॆ. हीगिद्दरू नीनु कालवन्नु नंबि कुळितिरुवॆयल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निमेषादपि कौन्तेय यस्यायुरपचीयते ।  
@@ -129,6 +146,11 @@ He is a useless burden on the earth like an incapacitated bull and perisheth ing
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! यारिगॆ चिरायुष्यविरुवुदो, यारु तम्म जीवनद मुंदिन दिनगळु इदे रीति इरुत्तदॆ ऎंदु तिळिदिरुववरो, यारिगॆ मुंदिन दिनगळल्लि नडॆयलिरुव विषयगळ अरिवु इंदे इरुवुदो अंथह कालज्ञरु मात्र समयद निरीक्षणॆ माडुत्ता कुळितुकॊळ्ळबहुदु. आदरॆ मुंदिन हदिमूरु वर्षगळल्लि नावु इरुत्तीवो अथवा सायुत्तीवो ऎन्नुवुदर अरिवे इल्लद नावु निष्कारणवागि ई हदिमूरु वर्षगळन्नू काडिनल्लि कळॆदॆवॆंदादरॆ याव विधद प्रयोजनवू इल्लदे नम्म आयष्यवु क्षयिसिहोगुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +213,11 @@ He is a useless burden on the earth like an incapacitated bull and perisheth ing
 The man who, destitute of strength, and courage, chastiseth not his foes, liveth in vain, I regard such a one as low-born.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शरीरविद्दवरिगॆ शरीरद मरणवु नित्य मत्तु निश्चय. आदुदरिंद समयक्कॆ कायुव बदलु ईगले प्रयत्न माडि राज्यवन्नु हिंदॆ तॆगॆदुकॊळ्ळोण!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरीरिणां हि मरणं शरीरे नित्यमाश्रितम्।  
@@ -210,6 +237,11 @@ The man who, destitute of strength, and courage, chastiseth not his foes, liveth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारु वैरिगळन्नु ध्वंसमाडुवुदरिंद प्राप्तवागुव कीर्ति-प्रतिष्ठॆगळन्नु पडॆयदे लोकदल्लि अगण्यनागिरुवनो अवनु बंजॆ हसुविनंतॆ कॆल समय भूमिगॆ भारनागिद्दु सायुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -252,6 +284,13 @@ The man who, destitute of strength, and courage, chastiseth not his foes, liveth
 Thy hand can rain gold; thy fame spreadeth over the whole earth; slaying thy foes, therefore, in battle, enjoy thou the wealth acquired by the might of thy arms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारु दौर्बल्य मत्तु हेडितनदिंद शत्रुगळन्नु विनाशगॊळिसलु यत्निसदे आलसिकॆयिंद इरुवनो अवन जन्मवे व्यर्थ मत्तु अवन हुट्टू अत्यंत कुत्सितवादुदु ऎंदु तिळियुत्तेनॆ[^bmr_03_036_36_2].
+
+[^bmr_03_036_36_2]: आदुदरिंद इंथह अपयशस्सिगॆ ऎडॆकॊडबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो न यातयते वैरमल्पसत्त्वोद्यमः पुमान्।  
@@ -281,6 +320,13 @@ Thy hand can rain gold; thy fame spreadeth over the whole earth; slaying thy foe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! निन्न बाहुगळु चिन्नदवु. संग्रामदल्लि निन्न बाहुगळिंद द्वेषिगळन्नु कॊंदु संपत्तन्नु गळिसि प्रख्यातनागुवॆ[^bmr_03_036_36_3].
+
+[^bmr_03_036_36_3]: संग्रामदल्लि शत्रुगळन्नु संहरिसि निन्न कैगळु हिरण्मयवागुवंतॆ माडिको. कनकांगद केयूरगळिंद निन्न कैगळु अलंकृतवागुत्तवॆ. अथवा दान नीडलु सदा निन्न कैयल्लि हिरण्यविरुत्तदॆ. कीर्तिवंतनागुत्तीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +361,13 @@ Thy hand can rain gold; thy fame spreadeth over the whole earth; slaying thy foe
 <details><summary>Ganguli</summary>
 
 O repressor of all foes, O king, if a man slaying his injurer, goeth the very day into hell, that hell becometh heaven to him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अरिंदम! मोसमाडुववनन्नु कॊंदरॆ आ पुरुषनु नरकक्कॆ होदरू अदु अवनिगॆ स्वर्गवागि अनुभववागुत्तदॆ[^bmr_03_036_36_4].
+
+[^bmr_03_036_36_4]: ‘धर्म! दर्म!’ऎंदु हेळिकॊंडु अवसानकालद वरॆगू काडिनल्लि कष्टवन्ननुभविसि अनंतर धर्ममूलवागि प्राप्तवागुव स्वर्गक्किंतलू नम्मन्नु वंचिसिद शत्रुगळन्नु रणरंगदल्लि ईगले संहरिसि प्रतिज्ञा भंगदिंद प्राप्तवागुव नरकवे लेसु ऎंदु नन्न अभिप्राय.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -352,6 +405,11 @@ O repressor of all foes, O king, if a man slaying his injurer, goeth the very da
 O king, the pain one feeleth in having to suppress one's wrath is more burning than fire itself. Even now I burn with it and cannot sleep in the day or the night.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमर्षदिंद हुट्टिद संतापवु उरियुत्तिरुव पावकनिगिंतलू हॆच्चु; मत्तु अदरिंद बेयुत्तिरुव ननगॆ हगलागली रात्रियागली निद्दॆयिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमर्षजो हि संतापः पावकाद् दीप्तिमत्तरः।  
@@ -375,6 +433,11 @@ O king, the pain one feeleth in having to suppress one's wrath is more burning t
 <details><summary>Ganguli</summary>
 
 This son of Pritha, called Vibhatsu, is foremost in drawing the bow-string. He certainly burneth with grief, though he liveth here like a lion in his den. This one that desireth to slay without aid all wielders of the bow on earth, represseth the wrath that riseth in his breast, like a mighty elephant.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लि बिल्लुगारिकॆयल्लि प्रवीण, पार्थ बीभत्सुवु गुहॆयॊळगिन सिंहदंतॆ परिसंतप्तनागिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -406,6 +469,13 @@ This son of Pritha, called Vibhatsu, is foremost in drawing the bow-string. He c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई धनुर्धारियॊब्बने सर्वलोकवन्नु ऎदुरिसलु कातरिसुत्तिद्दानॆ. मत्तु महा आनॆयंतॆ[^bmr_03_036_36_5] तन्नल्लिरुव कोपवन्नु तडॆहिडिदुकॊळ्ळुत्तिद्दानॆ.
+
+[^bmr_03_036_36_5]: मदिसिद आनॆयु बिसिलिन तापवन्नु अतिकष्टदिंद तडॆदुकॊळ्ळुवंतॆ
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -448,6 +518,15 @@ This son of Pritha, called Vibhatsu, is foremost in drawing the bow-string. He c
 Nakula, Sahadeva, and old Kunti--that mother of heroes, are all dumb, desiring to please thee. And all our friends along with the Srinjayas equally desire to please thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्नदे ऒळितन्नु इच्छिसुव[^bmr_03_036_36_6] नकुल, सहदेव, मत्तु प्रौढ वीरर तायि[^bmr_03_036_36_7] मूकरंतॆ जडवागि कुळितिद्दारॆ.
+
+[^bmr_03_036_36_6]: आदरॆ ई वनवासवन्नु सहिसद
+
+[^bmr_03_036_36_7]: कुंति .
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलः सहदेवश्च वृद्धा माता च वीरसूः।  
@@ -471,6 +550,17 @@ Nakula, Sahadeva, and old Kunti--that mother of heroes, are all dumb, desiring t
 <details><summary>Ganguli</summary>
 
 I alone, and Prativindhya's mother speak unto thee burning with grief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न ऎल्ल बांधवरॊंदिगॆ सृंजयरु निनगॆ ऒळ्ळॆयदन्ने बयसुत्तारॆ[^bmr_03_036_36_8]. नानु मत्तु प्रतिविंध्यन तायि[^bmr_03_036_36_9] मात्र कोपदिंद संतप्तरागि मातनाडुत्तिद्देवॆ[^bmr_03_036_36_10]. आदरू नानु हेळुवुदॆल्ल अवरिगू सरियॆनिसुत्तदॆ. याकॆंदरॆ अवरू कूड व्यसनवन्नु हॊंदिद्दारॆ मत्तु ऎल्लरू युद्धवन्नु स्वागतिसुत्तारॆ.
+
+[^bmr_03_036_36_8]: नम्म बंधु-मित्ररू सृंजयरू निनगॆ बेसर माडबारदॆंब भावनॆयिंद निन्न अभिप्रायक्कॆ विरोधवागि मातनाडुत्तिल्लवे हॊरतु अवरु निन्न अभिप्रायवन्नु ऒप्पिकॊळ्ळुत्तिद्दारॆंदु तिळियबेड!
+
+[^bmr_03_036_36_9]: द्रौपदि .
+
+[^bmr_03_036_36_10]: नम्मिब्बर हृदयवेदनॆयन्नु निरोधिसलु साध्यवागदे नम्म अभिप्रायवन्नु निनगॆ स्पष्टवागि हेळुत्तिद्देवॆ. नाविब्बरू हेळिरुव मातुगळिगॆ ऎल्लर ऒप्पिगॆयो इदॆ. एकॆंदरॆ ऎल्लरू दुःखदल्लि निमग्नरागिद्दारॆ मत्तु युद्धाकांक्षिगळागिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -528,6 +618,13 @@ I alone, and Prativindhya's mother speak unto thee burning with grief.
 Whatever I speak unto thee is agreeable to all of them, for all of them plunged in distress, eagerly wish for battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नमगिंतलू नीच मत्तु अल्पबलरादवरु नम्म राज्यवन्नु कसिदुकॊंडु भोगिसुत्तिद्दारॆ ऎंदरॆ इदक्किंतलू दॊड्ड पापवु नडॆयलु साध्यविल्ल[^bmr_03_036_36_11].
+
+[^bmr_03_036_36_11]: इदक्किंतलू हॆच्चिन दुर्गतियन्नु नावु इन्नू अनुभविसबेकॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नातः पापीयसी काचिदापद् राजन् भविष्यति।  
@@ -547,6 +644,11 @@ Whatever I speak unto thee is agreeable to all of them, for all of them plunged 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! राजन्! शीलवन्नु कळॆदुकॊळ्ळुव भयदिंद मृदुत्व-कोमलतॆगळन्नु बळसि कष्टगळन्नु सहिसिकॊळ्ळुत्तिद्दरॆ बेरॆ यारू निन्नन्नु हॊगळुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -621,6 +723,11 @@ O king, from the weakness of thy disposition thou feelest shame in violating thy
 Thy intellect, O king, seeth not the truth, like that of a foolish and ignorant person of high birth who hath committed the words of the Vedas to memory without understanding their sense. Thou art kind like a Brahmana. How hast thou been born in the Kshatriya order? They that are born in the Kshatriya order are generally of crooked hearts. Thou hast heard (recited) the duties of kings, as promulgated by Manu, fraught with crookedness and unfairness and precepts opposed to tranquillity and virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मृदुवाद ब्राह्मणनंतिरुव नीनु क्षत्रियकुलदल्लि हेगॆ हुट्टिदॆ? प्रायशः क्रूर बुद्धिगळे क्षत्रिय योनियल्लि जनिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घृणी ब्राह्मणरूपोऽसि कथं क्षत्रेऽभ्यजायथाः।  
@@ -663,6 +770,15 @@ Thy intellect, O king, seeth not the truth, like that of a foolish and ignorant 
 <details><summary>Ganguli</summary>
 
 Why dost thou then, O king, forgive the wicked sons of Dhritarashtra? Thou hast intelligence, prowess, learning and high birth. Why dost thou then, O tiger among men, act in respect of thy duties, like a huge snake that is destitute of motion? O son of Kunti, he that desireth to conceal us, only wisheth to conceal the mountains of Himavat by means of a handful of grass.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुवु हेळिरुव राजधर्मवन्नु नीनु केळिद्दीयॆ - क्रौर्य, मोसगळिंद कूडि वैरिगळन्नु संहरिसबेकु.
+
+पुरुषव्याघ्र! कॆलस बहळष्टिदॆ. आलस्यदिंद मलगिरुव हॆब्बाविनंतॆ एकॆ इरुवॆ. निन्नल्लि बुद्धि, वीर्य, विद्यॆ मत्तु उत्तम कुलविदॆ[^bmr_03_036_36_12].
+
+[^bmr_03_036_36_12]: नीनु बलशालि, बुद्धिशालि, शास्त्रगळन्नु अध्ययन माडिरुवॆ, मत्तु ऒळ्ळॆय वंशदल्लि जन्मताळिरुवॆ. इष्टिद्दरू विषविल्लद सर्पदंतॆ अथवा सिंहासनदल्लि कॆत्तिरुव हाविनंतॆ पौरुषविल्लदवनागिरुवॆ. कर्त्यव्य परिपालनॆयल्लि विमुखनागिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -708,6 +824,11 @@ Why dost thou then, O king, forgive the wicked sons of Dhritarashtra? Thou hast 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! नम्मन्नु अडगिसि इडलु नीनु एनन्नु बयसुत्तिद्दीयो अदु ऒंदु मुष्टि हुल्लिनिंद हिमालय पर्वतवन्ने मुच्चिबिडलु प्रयत्निसुवंतॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तृणानां मुष्टिनैकेन हिमवन्तं च पर्वतम् ॥ २३ ॥  
@@ -747,6 +868,11 @@ Why dost thou then, O king, forgive the wicked sons of Dhritarashtra? Thou hast 
 <details><summary>Ganguli</summary>
 
 O son of Pritha, known as thou art over whole earth, thou wilt not be able to live unknown, like the sun that can never course through the sky unknown to men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! सूर्यनु हेगॆ आकाशदल्लि अडगिकॊळ्ळलु साध्यवागुवुदिल्लवो हागॆ इडी पृथ्वियल्लिये विश्रुतनाद निनगॆ गुप्तवागि अज्ञातवासवन्नु माडलु साध्यविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -790,6 +916,13 @@ O son of Pritha, known as thou art over whole earth, thou wilt not be able to li
 Like a large tree in a well-watered region with spreading branches and flowers and leaves, or like Indra's elephant, how will Jishnu live unknown?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दॊड्ड शालवृक्ष मत्तु पुष्पभरित रॆंबॆगळिंद कूडिद पलाशवृक्षदंतिरुव, बिळिय आनॆयंतिरुव[^bmr_03_036_36_13] जिष्णुवादरू अज्ञातनागि हेगॆ वासिसबल्लनु?
+
+[^bmr_03_036_36_13]: इंद्रन ऐरावतवॆंब बिळिय आनॆयन्नु यारिगू काणदंतॆ मुच्चिडलु साध्यवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहच्छाल इवानूपे शाखापुष्पपलाशवान् ॥ २५ ॥  
@@ -831,6 +964,11 @@ Like a large tree in a well-watered region with spreading branches and flowers a
 How also will these children, the brothers, Nakula and Sahadeva, equal unto a couple of young lions, both live in secret?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! सिंहसंकाशराद ई इब्बरु किरिय सहोदर नकुल-सहदेवरु हेगॆ अज्ञातरागि इरबल्लरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमौ च सिंहसंकाशौ भ्रातरौ सहितौ शिशू ॥ २६ ॥  
@@ -856,6 +994,11 @@ How also will these children, the brothers, Nakula and Sahadeva, equal unto a co
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! पुण्यकीर्ति, राजपुत्रि, वीरर तायि, प्रसिद्ध कृष्णॆ द्रौपदियु हेगॆ ताने यारिगू तिळियदंतॆ वासिसबल्लळु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -890,6 +1033,11 @@ How, O son of Pritha, will Krishna--the daughter of Drupada--a princess and moth
 Me also, everybody knoweth from my boyhood. I do not see how I can live unknown. As well mighty mountains of Meru be sought to be concealed. Then, again, many kings had been expelled by us from their kingdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! मेरु पर्वतदंतॆ काणुव नन्नन्नु अज्ञातवासदल्लि अडगि वासिसुवाग मक्कळन्नू सेरि जनरु गुरुतिसबल्लरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मां चापि राजञ्जानन्ति ह्याकुमारमिमाः प्रजाः ॥ २८ ॥  
@@ -920,6 +1068,11 @@ Me also, everybody knoweth from my boyhood. I do not see how I can live unknown.
 <details><summary>Ganguli</summary>
 
 These kings and princes will all follow the bad son of Dhritarashtra, for robbed and exiled by us, they have not still become friendly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लदे नावु बहळष्टु राष्ट्रगळिंद राजरन्नु मत्तु राजपुत्ररन्नु तॆगॆदु हाकिद्देवॆ. अवरु ईग धृतराष्ट्रनन्नु अनुसरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -956,6 +1109,13 @@ These kings and princes will all follow the bad son of Dhritarashtra, for robbed
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पदच्युतराद अवरु अवरिगाद अपमानवन्नु निजवागियू इन्नू मरॆतिल्ल मत्तु अवनिगॆ संतोषवन्नु तरलु नम्मन्नु सदॆबडियलु प्रयत्निसुत्तारॆ.
+
+अवरु नम्म मेलॆ बहळष्टु गूढचररन्नु बिडुत्तारॆ, अवरु नम्मन्नु हुडुकि अवरिगॆ नम्म कुरितु वरदि माडुत्तारॆ. अदु नमगॆ महा भयवन्नु तंदॊड्डुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -995,6 +1155,11 @@ These kings and princes will all follow the bad son of Dhritarashtra, for robbed
 Desiring to do good unto Dhritarashtra, they will certainly seek to injure us. They will certainly set against us numerous spies in disguise. If these discover us and report their discovery, a great danger will overtake us. We have already lived in the woods full thirteen months. Regard them, O king, for their length as thirteen years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नावु ईगागले हदिमूरु तिंगळु पूर्ति वनदल्लि वासिसिद्देवॆ. अवुगळन्नु अष्टे संख्यॆय वर्षगळॆंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्माभिरुषिताः सम्यग्‌वने मासास्त्रयोदश ।  
@@ -1014,6 +1179,13 @@ Desiring to do good unto Dhritarashtra, they will certainly seek to injure us. T
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पूतिकगळु सोमवन्नु प्रतिनिधिसुवंतॆ ऒंदु तिंगळन्नु ऒंदु वर्षवॆंदु तॆगॆदुकॊळ्ळबहुदु ऎंदु तिळिदवरु हेळुत्तारॆ[^bmr_03_036_36_14].
+
+[^bmr_03_036_36_14]: आपत्कालदल्लि मासगळन्ने वर्षगळन्नागि परिगणिसबहुदॆंदु धर्मज्ञरु हेळुत्तारॆ. यो मासः स संवत्सरः ऎंदु श्रुतिगळू हेळुत्तवॆ. यागगळल्लियू सोमलतॆयु सिक्कदिद्दरॆ अदक्कॆ बदलागि पूतिका ऎंब लतॆयन्नु उपयोगिसुत्तारॆ. प्रपंचदल्लि प्रतियॊंदक्कू आपद्धर्मवॆंब प्रतिनियमवु इद्दे इरुवुदु. अदन्नु ऋषि-महर्षिगळू ऒप्पुत्तारॆ. आदुदरिंद हदिमूरु तिंगळुगळन्ने हदिमूरु वर्षगळॆंदु तिळिदु कार्यपररागोण!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1043,6 +1215,13 @@ Desiring to do good unto Dhritarashtra, they will certainly seek to injure us. T
 <details><summary>Ganguli</summary>
 
 The wise have said that a month is a substitute for a year, like the pot-herb that is regarded as a substitute for the Soma. Or, (if thou breakest thy pledge), O king, thou mayst free thyself from this sin by offering good savoury food to a quiet bull carrying sacred burdens. Therefore, O king resolve thou to slay thy enemies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अथवा नीनु ऒंदु हॆच्चु भारवन्नु हॊत्तु होगुव ऒळ्ळॆय ऎत्तिगॆ तृप्तियागुववरॆगॆ तिन्निसुवुदरिंद ई पापदिंद विमुक्तनागबल्लॆ![^bmr_03_036_36_15]
+
+[^bmr_03_036_36_15]: इष्टादरू निनगॆ सत्यभ्रष्टनागुवॆनॆंब मनःक्लेशविरुवुदादरॆ अनडुहे पूर्णं घासमुपाहृत्यानृतान्मुच्यतॆ ऎंब धर्मशास्त्रोक्तियंतॆ साधु सत्पुरुषरन्नु हॊरुव ऎत्तुगळिगॆ हुल्लु-नीरु कॊट्टु पापविमोचनॆयन्नु माडकॊळ्ळबहुदु. आदुदरिंद शत्रु संहारक्कॆ इंदे संकल्पिसु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1075,6 +1254,11 @@ The wise have said that a month is a substitute for a year, like the pot-herb th
 There is no virtue higher than fighting, for every Kshatriya!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आदुदरिंद नीनु शत्रुगळन्नु वधिसुव निर्धार माडबेकु. याकॆंदरॆ, ऎल्ल क्षत्रियरिगॆ युद्धमाडुवुदर हॊरतागि बेरॆ यावुदू धर्मवल्ल.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माच्छत्रुवधे राजन् क्रियतां निश्चयस्त्वया।  
@@ -1084,6 +1268,11 @@ There is no virtue higher than fighting, for every Kshatriya!"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अतः महाराज! आप शत्रुओंका वध करनेका निश्चय कीजिये; क्योंकि समस्त क्षत्रियोंके लिये युद्धसे बढ़कर दूसरा कोई धर्म नहीं है॥३५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि कैरातपर्वदल्लि भीमवाक्यदल्लि मूवत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

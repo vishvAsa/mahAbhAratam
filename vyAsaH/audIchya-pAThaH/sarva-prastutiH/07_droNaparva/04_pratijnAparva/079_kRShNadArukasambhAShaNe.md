@@ -14,6 +14,11 @@ title_full = "079 श्रीकृष्णका अर्जुनकी व
 
 श्रीकृष्णका अर्जुनकी विजयके लिये रात्रिमें भगवान् शिवका पूजन करवाना, जागते हुए पाण्डव-सैनिकोंकी अर्जुनके लिये शुभाशंसा तथा अर्जुनकी सफलताके लिये श्रीकृष्णके दारुकके प्रति उत्साहभरे वचन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडव योधरु चिंतॆयल्लिये रात्रियन्नु कळॆदुदु (1-16). कृष्णनु आयुधगळॊंदिगॆ तन्न रथवन्नु सिद्धपडिसि इट्टिरबेकॆंदु सारथि दारुकनिगॆ हेळिदुदु (17-41).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -37,6 +42,15 @@ title_full = "079 श्रीकृष्णका अर्जुनकी व
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Then lord Kesava, of eyes like lotus-petals, having entered the unrivalled mansion of Arjuna, touched water, and spread (for Arjuna) on the auspicious and even floor an excellent bed of Kusa blades that were of the hue of the lapis lazuli. And keeping excellent weapons around that bed, he adorned it duly with garlands of flowers and fried paddy, perfumes and other auspicious articles.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “अनंतर विभु पुंडरीकाक्षनु अर्जुनन अप्रतिम भवनवन्नु प्रवेशिसि आचमन माडि शुभलक्षण वेदिय मेलॆ वैडूर्यसन्निभ शुभ दर्भॆगळन्नु हासिदनु.
+
+अनंतर मालॆगळिंद, सुमंगल अरळु मत्तु गंधगळिंद आ दर्भॆय हासिगॆयन्नु विधिवत्तागि अलंकरिसि, सुत्तलू उत्तम आयुधगळन्निट्टनु.
+
+अनंतर आचमन माडिद पार्थनिगॆ विनीतराद परिचारकरु अदर बळिये रात्रि त्र्यंबकनिगॆ बलियन्नु कॊडुवुदर कुरितु माडि तोरिसिकॊट्टरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -88,6 +102,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 And after Partha (also) had touched water, meek and submissive attendants brought the usual nightly sacrifice to the Three-eyed (Mahadeva). Then Partha, with a cheerful soul, having smeared Madhava with perfumes and adorned with floral garlands, presented unto Mahadeva the nightly offering. Then Govinda, with a faint smile, addressed Partha, saying, 'Blessed be thou, O Partha, lay thyself down, I leave thee.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग प्रीतमनस्क पार्थनु गंधमालॆगळिंद माधवनन्नु अलंकरिसि रात्रिय उपहारवन्नु अवनिगॆ निवेदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रीतमनाः पार्थो गन्धमाल्यैश्च माधवम् ॥ ४ ॥  
@@ -128,6 +147,11 @@ And after Partha (also) had touched water, meek and submissive attendants brough
 Placing door-keepers then, and also sentinels well-armed, blessed Kesava, followed by (his charioteer) Daruka, repaired to his own tent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नसुनगुत्ता गोविंदनु फल्गुननिगॆ उत्तरिसिदनु: “पार्थ! मलगिको! निनगॆ मंगळवागलि. निन्न कल्याणक्कॆ नानू तॆरळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुप्यतां पार्थ भद्रं ते कल्याणाय व्रजाम्यहम्।  
@@ -157,6 +181,11 @@ Placing door-keepers then, and also sentinels well-armed, blessed Kesava, follow
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग श्रीमाननु द्वारदल्लि आयुधपाणि अंगरक्षकरन्नु निल्लिसि, दारुकनॊंदिगॆ तन्न शिबिरवन्नु प्रवेशिसिदनु. बहळष्टु चिंतिसुत्ता अवनु शुभ्र हासिगॆय मेलॆ पवडिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +225,11 @@ Placing door-keepers then, and also sentinels well-armed, blessed Kesava, follow
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ रात्रि पांडवर शिबिरदल्लि यारू निद्रिसलिल्ल. विशांपते! ऎल्लरन्नू जागरणॆये आवरिसिबिट्टित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न पाण्डवानां शिबिरे कश्चित् सुष्वाप तां निशाम्।  
@@ -221,6 +255,11 @@ Placing door-keepers then, and also sentinels well-armed, blessed Kesava, follow
 <details><summary>Ganguli</summary>
 
 He then laid himself down on his white bed, and thought of diverse measures to be adopted. And the illustrious one (Kesava) of eyes like lotus petals, began for Partha's sake, to think of various means that would dispel (Partha's) grief and anxiety and enhance his prowess and splendour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“पुत्रशोकदिंद आवेशगॊंडु महात्म गांडीवधन्वियु दुडुकि सिंधुराजन वधॆय प्रतिज्ञॆयन्नु माडिबिट्टनु! आदरॆ महाबाहु, वासवि परवीरहनु तन्न प्रतिज्ञॆयन्नु हेगॆ सफलगॊळिसबल्लनु?” ऎंदु अवरु तुंबा चिंतिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -250,6 +289,11 @@ He then laid himself down on his white bed, and thought of diverse measures to b
 <details><summary>Ganguli</summary>
 
 Of soul wrapt in yoga, that Supreme Lord of all, viz., Vishnu of wide-spread fame, who always did what was agreeable to Jishnu, desirous of benefiting (Arjuna), lapsed into yoga, and meditation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“महात्म पांडवनु पुत्रशोकदिंद तप्तनागि महा प्रतिज्ञॆयन्नु माडि अतिदॊड्ड कष्टद कॆलसवन्ने कैगॊंडिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -289,6 +333,13 @@ There was none in the Pandava camp who slept that night.
 Wakefulness possessed every one, O monarch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सैंधवन सहोदररू विक्रांतरु. मत्तु धृतराष्ट्रन मगनु बहळ सेनॆ सर्ववन्नू अवन रक्षणॆगागि नियोजिसिद्दानॆ.
+
+युद्धदल्लि सैंधवनन्नु संहरिसि धनंजयनु हिंदिरुगुवंतागलि. शत्रुगणगळन्नु गॆद्दु अर्जुननु तन्न प्रतिज्ञॆयन्नु पूरैसलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रस्य पुत्रेण सर्वं तस्मै निवेदितम्।  
@@ -314,6 +365,11 @@ Wakefulness possessed every one, O monarch.
 <details><summary>Ganguli</summary>
 
 And everybody (in the Pandava camp) thought of this, viz.,--The high-souled wielder of Gandiva, burning with grief for the death of his son, hath suddenly vowed the slaughter of the Sindhus. How, indeed, will that slayer of hostile heroes, that son of Vasava, that mighty-armed warrior, accomplish his vow? The high-souled son of Pandu hath, indeed made a most difficult resolve. King Jayadratha is endued with mighty energy. Oh, let Arjuna succeed in fulfilling his vow. Difficult is that vow which he, afflicted with grief on account of his son, hath made. Duryodhana's brothers are all possessed of great prowess. His forces also are countless. The son of Dhritarashtra hath assigned all these to Jayadratha (as his protectors). Oh, let Dhananjaya come back (to the camp), having slain the ruler of the Sindhus in battle. Vanquishing his foes, let Arjuna accomplish his vow. If he fails to slay the ruler of the Sindhus tomorrow, he will certainly enter into blazing fire. Dhananjaya, the son of Pritha, will not falsify his oath. If Arjuna dies, how will the son of Dharma succeed in recovering his kingdom? Indeed, (Yudhishthira) the son of Pandu hath reposed (all his hopes of) victory of Arjuna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सिंधुराजनन्नु संहरिसदे इद्दरॆ अवनु अग्नियन्नु प्रवेशिसुत्तानॆ. एकॆंदरॆ पार्थ धनंजयनु यावुदे कारणदिंद तन्न मातन्नु सुळ्ळागिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -352,6 +408,13 @@ And everybody (in the Pandava camp) thought of this, viz.,--The high-souled wiel
 If we have achieved any (religious) merit, if we have ever poured libations of clarified butter into fire, let Savyasachin, aided by the fruits thereof, vanquish all his foes.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु मृतनागलु धर्मपुत्रनु हेगॆ राजनागुत्तानॆ? एकॆंदरॆ अवनु विजयवन्नु संपूर्णवागि पांडव अर्जुननिगॆ हॊरिसिबिट्टिद्दानॆ.
+
+ऒंदुवेळॆ नावु एनादरू ऒळ्ळॆयदन्नु माडिद्दरॆ, दानमाडिद्दरॆ मत्तु आहुतिगळन्नित्तिद्दरॆ अवुगळॆल्लवुगळ फलदिंद सव्यसाचियु अरिगळन्नु जयिसुवंथवनागलि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् हि विजयः कृत्स्नः पाण्डवेन समाहितः।  
@@ -382,6 +445,11 @@ If we have achieved any (religious) merit, if we have ever poured libations of c
 <details><summary>Ganguli</summary>
 
 Thus talking, O lord, with one another about the victory (of the morrow), that long night, O king, of theirs, at last, passed away.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! राजन्! हीगॆ परस्पररल्लि मातनाडिकॊळ्ळुत्ता, अवनिगॆ जयवन्नु आशिसुत्ता महा कष्टदिंद अवरु रात्रियन्नु कळॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -415,6 +483,11 @@ Thus talking, O lord, with one another about the victory (of the morrow), that l
 In the middle of the night, Janardana, having awaked, remembered Partha's vow, and addressing (his charioteer) Daruka, said, 'Arjuna, in grief for the death of his son, hath vowed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ रात्रिय मध्यॆ ऎच्चॆत्तिद्द जनार्दननु पार्थन प्रतिज्ञॆयन्नु स्मरिसिकॊंडु दारुकनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां रजन्यां मध्ये तु प्रतिबुद्धो जनार्दनः ॥ २० ॥  
@@ -444,6 +517,11 @@ In the middle of the night, Janardana, having awaked, remembered Partha's vow, a
 <details><summary>Ganguli</summary>
 
 O Daruka, that before tomorrow's sun goes down he will slay Jayadratha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“दारुक! बंधुवु हतनादुदरिंद दुःखितनागि अर्जुननु नाळॆ जयद्रथनन्नु संहरिसुत्तेनॆ ऎंदु प्रतिज्ञॆयन्नु माडिबिट्टिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -477,6 +555,11 @@ O Daruka, that before tomorrow's sun goes down he will slay Jayadratha.
 Hearing of this, Duryodhana will assuredly take counsel with his counsellors, about how Partha may fail to achieve his object.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अत्त दुर्योधननु इदन्नु केळि संयुगदल्लि पार्थनु जयद्रथनन्नु संहरिसबारद हागॆ मंत्रालोचनॆयन्नु नडॆसिरुवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्तु दुर्योधनः श्रुत्वा मन्त्रिभिर्मन्त्रयिष्यति ॥ २२ ॥  
@@ -506,6 +589,11 @@ Hearing of this, Duryodhana will assuredly take counsel with his counsellors, ab
 <details><summary>Ganguli</summary>
 
 His several Akshauhinis of troops will protect Jayadratha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन ऎल्ल अक्षौहिणिगळू, सर्वास्त्रविधिपारंगत द्रोणनू मगनॊंदिगॆ जयद्रथनन्नु रक्षिसलिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -539,6 +627,11 @@ His several Akshauhinis of troops will protect Jayadratha.
 Fully conversant with the ways of applying all weapons, Drona also, with his son, will protect him. That matchless hero, the Thousand-eyed (Indra himself), that crusher of the pride of Daityas and Danavas cannot venture to slay him in battle who is protected by Drona.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एकमात्र वीरनाद, दैत्यदानवर दर्पवन्नडगिसिद सहस्राक्षनू कूड द्रोणनिंद रक्षितनादवनन्नु संहरिसलु उत्साहितनागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एको वीरः सहस्राक्षो दैत्यदानवदर्पहा ॥ २४ ॥  
@@ -568,6 +661,11 @@ Fully conversant with the ways of applying all weapons, Drona also, with his son
 <details><summary>Ganguli</summary>
 
 I, therefore, will do that tomorrow by which Arjuna, the son of Kunti, may slay Jayadratha before the sun sets.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नाळॆ नानु सूर्यनु अस्तनागुव मॊदले कुंतीसुत अर्जुननु जयद्रथनन्नु कॊल्लुव हागॆ माडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -601,6 +699,11 @@ I, therefore, will do that tomorrow by which Arjuna, the son of Kunti, may slay 
 My wives, my kinsmen, my relatives, non amongst these is dearer to me than Arjuna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पत्नियरागली मित्ररागली ज्ञाति-बांधवरागली कुंतीपुत्र अर्जुननिगिंत हॆच्चु प्रियरु ननगॆ बेरॆ यारू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि दारा न मित्राणि ज्ञातयो न च बान्धवाः॥२६॥  
@@ -630,6 +733,11 @@ My wives, my kinsmen, my relatives, non amongst these is dearer to me than Arjun
 <details><summary>Ganguli</summary>
 
 O Daruka, I shall not be able to cast my eyes, even for a single moment, on the earth bereft of Arjuna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दारुक! अर्जुननिल्लद ई लोकवन्नु मुहूर्तकालवू नोडलु नानु शक्यनिल्ल. आदरॆ हागॆ आगुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -663,6 +771,11 @@ O Daruka, I shall not be able to cast my eyes, even for a single moment, on the 
 I tell thee, the earth shall not be reft to Arjuna.
 
 Myself vanquishing them all with their steeds and elephants by putting forth my strength for the sake of Arjuna, I will slay them with Karna and Suyodhana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननिगागि नानु नाळॆ रथ-आनॆगळॊंदिगॆ ध्वजिगळाद शत्रुगळन्नु कर्ण-सुयोधनरॊडनॆ, संहरिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -701,6 +814,11 @@ Myself vanquishing them all with their steeds and elephants by putting forth my 
 Let the three worlds tomorrow behold my prowess in great battle, when I put forth my valour, O Daruka, for Dhananjaya's sake.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दारुक! नाळिन महायुद्धदल्लि धनंजयनिगागि नानु तोरिसुव पराक्रमवन्नू वीर्यवन्नू मूरु लोकगळू नोडलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वो निरीक्षन्तु मे वीर्यं त्रयो लोका महाहवे ॥ २९ ॥  
@@ -732,6 +850,11 @@ Let the three worlds tomorrow behold my prowess in great battle, when I put fort
 Tomorrow thousands of kings and hundreds of princes, with their steeds and cars and elephants, will, O Daruka, fly away from battle. Thou shalt tomorrow, O Daruka, behold that army of kings overthrown and crushed with my discus, by myself in wrath for the sake of the son of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दारुक! नाळॆ सहस्रारु नरेंद्ररू, नूरारु राजपुत्ररू गज-अश्व-रथ-पदाति सैन्यगळॊंदिगॆ ओडि होगुवंतॆ माडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वो नरेन्द्रसहस्राणि राजपुत्रशतानि च ॥ ३० ॥  
@@ -757,6 +880,11 @@ Tomorrow thousands of kings and hundreds of princes, with their steeds and cars 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नाळॆ नानु समरदल्लि पांडवनिगागि क्रुद्धनागि चक्रदिंद नृपवाहिनियन्नु कत्तरिसि बीळिसुवुदन्नु नीनु नोडुवॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -787,6 +915,11 @@ Tomorrow thousands of kings and hundreds of princes, with their steeds and cars 
 <details><summary>Ganguli</summary>
 
 Tomorrow the (three) worlds with the gods, the Gandharvas, the Pisachas, the Snakes, and the Rakshasas, will know me as a (true) friend of Savyasachin. He that hateth him, hateth me. He that followeth him, followeth me. Thou hast intelligence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नाळॆ देव-गंधर्व-पिशाच-उरग-राक्षस लोकगळॆल्लवू नानु सव्यसाचिय सुहृदनॆन्नुवुदन्नु अर्थमाडिकॊळ्ळुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -820,6 +953,11 @@ Tomorrow the (three) worlds with the gods, the Gandharvas, the Pisachas, the Sna
 Know that Arjuna is half of myself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु यारु द्वेषिसुत्तारो अवरु नन्नन्नू द्वेषिसुत्तारॆ. अवनन्नु यारु अनुसरिसुत्तारो अवरु नन्नन्नू अनुसरिसुत्तारॆ. अर्जुननु नन्न शरीरद अर्धभागवॆंदे नीनु योचिसि तिळिदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तं द्वेष्टि स मां द्वेष्टि यस्तं चानु स मामनु॥३३॥  
@@ -851,6 +989,11 @@ Know that Arjuna is half of myself.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु ई रात्रि कळॆदु बॆळगागुवुदरॊळगॆ नन्न उत्तम रथवन्नु यथाशास्त्रवागि व्रतसम्यतनागि सिद्धगॊळिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा त्वं मे प्रभातायामस्यां निशि रथोत्तमम् ॥ ३४ ॥  
@@ -878,6 +1021,11 @@ Know that Arjuna is half of myself.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूत! कौमोदकी गदॆयन्नू, दिव्य शक्ति, चक्र, धनुस्सु, शरगळन्नू सर्व उपकरणगळन्नु रथदल्लि एरिसि, रथदल्लिरुव नन्न ध्वजदल्लि समरदल्लि रथशोभिनियाद वीर वैनतेयनिगॆ स्थळवन्नु कल्पिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -916,6 +1064,11 @@ Know that Arjuna is half of myself.
 When morning comes after the expiry of this night, thou, O Daruka, equipping my excellent car according to the rules of military science, must bring it and follow me with it carefully, placing on it my celestial mace called Kaumodaki, my dart and discus, bow and arrows, and every other thing necessary. O Suta, making room on the terrace of my car for my standard and for the heroic Garuda thereon, that adorns my umbrella, and yoking thereto my foremost of steeds named Valahaka and Meghapushpa and Saivya and Sugriva, having cased them in golden mail of the splendour of the sun and fire, and thyself putting on thy armour, stay on it carefully.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दारुक! चत्रवन्नू, बंगारद जालगळिंद कूडिद सूर्यन ज्वलनदंतिरुव विश्वकर्मनिंद निर्मित भूषणगळिंद अलंकृतवाद बलाहक, मेघपुष्प, सैन्य मत्तु सुग्रीवगळॆंब दिव्य श्रेष्ठ अश्वगळन्नु कट्टि कवचवन्नु धरिसि निंतिरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 छत्रं जाम्बूनदैर्जालैरर्कज्वलनसप्रभैः ॥ ३७ ॥  
@@ -949,6 +1102,11 @@ When morning comes after the expiry of this night, thou, O Daruka, equipping my 
 <details><summary>Ganguli</summary>
 
 Upon hearing the loud and terrible blast of my conch Panchajanya emitting the shrill Rishava note, thou wilt come quickly to me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋषभस्वरदिंदले ऊदल्पडुव पांचजन्यद निर्घोषवन्नू भैरव नादवन्नू केळिदॊडनॆये नीनु वेगदिंद नन्न बळि बरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -987,6 +1145,11 @@ Upon hearing the loud and terrible blast of my conch Panchajanya emitting the sh
 In course of a single day, O Daruka, I shall dispel the wrath and the diverse woes of my cousin, the son of my paternal aunt.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दारुक! तंदॆय तंगिय मगन तम्मनाद अवन सर्वदुःखगळन्नू ऒंदे दिनदल्लि कोपगॊंडु कळॆदुबिडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकाह्नाहममर्षं च सर्वदुःखानि चैव ह ॥ ४० ॥  
@@ -1018,6 +1181,11 @@ In course of a single day, O Daruka, I shall dispel the wrath and the diverse wo
 By every means shall I strive so that Vibhatsu in battle may slay Jayadratha in the very sight of the Dhartarashtras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आहवदल्लि धार्तराष्ट्ररु नोडुत्तिरुवंतॆये बीभत्सुवु जयद्रथनन्नु कॊल्लुवंतॆ सर्व उपायगळिंदलू प्रयत्निसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वोपायैर्यतिष्यामि यथा बीभत्सुराहवे ॥ ४१ ॥  
@@ -1047,6 +1215,11 @@ By every means shall I strive so that Vibhatsu in battle may slay Jayadratha in 
 <details><summary>Ganguli</summary>
 
 O charioteer, I tell thee that Vibhatsu will certainly succeed in slaying all these for whose slaughter he will strive.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सारथे! बीभत्सुवु यार्यारन्नु वधिसलु प्रयत्निसुत्तानो अल्लि अवनिगॆ निश्चयवाद जयवुंटागबेकॆंदु आशिसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1081,6 +1254,11 @@ O charioteer, I tell thee that Vibhatsu will certainly succeed in slaying all th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दारुकनु हेळिदनु: “पुरुषव्याघ्र! नीनु यार सारथ्यवन्नु वहिसिकॊंडिरुवॆयो अवन जयवु निश्चितवादुदु. ऎल्लिय पराजय?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जय एव ध्रुवस्तस्य कुत एव पराजयः।  
@@ -1106,6 +1284,11 @@ _दारुक बोला—_ पुरुषसिंह! आप जिन�
 "Daruka said, 'He is certain to have victory whose charioteership, O tiger among men, hath been taken by thee. Whence, indeed, can defeat come to him? As regards myself, I will do that which thou hast commanded me to do. This night will bring (on its train) the auspicious morn for Arjuna's victory.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु ननगॆ आज्ञॆयित्तिरुवंतॆये विजयन जयक्कागि ई रात्रि बॆळगागुवुदरॊळगॆ ऎल्लवन्नू माडुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं चैतत् करिष्यामि यथा मामनुशाससि।  
@@ -1115,6 +1298,11 @@ _दारुक बोला—_ पुरुषसिंह! आप जिन�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनकी विजयके लिये कल सबेरे जो कुछ करनेकी आप मुझे आज्ञा देते हैं, उसे उसी रूपमें मैं अवश्य पूर्ण करूँगा॥४४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि प्रतिज्ञा पर्वदल्लि कृष्णदारुकसंभाषणॆ ऎन्नुव ऐवत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "046 स्त्रियोंके वस्त्राभू�
 
 स्त्रियोंके वस्त्राभूषणोंसे सत्कार करनेकी आवश्यकताका प्रतिपादन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+स्त्रीयरन्नु वस्त्राभरणगळिंद सत्कार माडुवुदर अवश्यकतॆय प्रतिपादन (1-14).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "046 स्त्रियोंके वस्त्राभू�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, They that are conversant with ancient history recite the following verse of Daksha, the son of Prachetas: That maiden, in respect of whom nothing is taken by her kinsmen in the form of dowry cannot be said to be sold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हिंदिनदन्नु तिळिदवरु प्राचेतस प्रजापति दक्षन वचनवन्नु कीर्तनमाडुत्तारॆ. यार एनन्नू तॆगॆदुकॊळ्ळदे इद्दरॆ अदु विक्रयवायितॆंदागुवुदिल्ल. उदाहरणॆगॆ कन्यॆय सहोदर अथवा बंधुवु अवळ वस्त्रालंकारगळिगॆ धनवन्नु स्वीकरिसि अदरिंद स्वंतक्कागि एनन्नू बळसदे इद्दरॆ आग कन्यॆय विक्रयवु नडॆयलिल्ल. अदु आ कन्यॆय सत्कारवॆंदु तिळियलागुत्तदॆ. अदु परम दयालुत्वपूर्ण कार्य. कन्यॆगागि प्राप्तगॊळिसिद्द धनवन्नु संपूर्णवागि अवळिगे अर्पिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -76,6 +86,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 Respect, kind treatment, and everything else that is agreeable, should all be given unto the maiden whose hand is taken in marriage. Her sire and brothers and father-in-law and husband's brothers should show her every respect and adorn her with ornaments, if they be desirous of reaping benefits, for such conduct on their part always leads to considerable happiness and advantage. If the wife does not like her husband or fails to gladden him, from such dislike and absence of joy, the husband can never have issue for increasing his race. Women, O king, should always be worshipped and treated with affection. There where women are treated with respect, the very deities are said to be filled with joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कल्याणवु विजृंभणॆयिंद आगलि ऎंदु इच्छिसुव तंदॆ, सहोदर, माव मत्तु गंडन सहोदर – इवरु नववधुविन पूजनॆयन्नु वस्त्राभरण-सत्कारगळॊंदिगॆ माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितृभिर्भ्रातृभिश्चापि श्वशुरैरथ देवरैः ।  
@@ -96,6 +111,11 @@ Respect, kind treatment, and everything else that is agreeable, should all be gi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! ऒंदुवेळॆ स्त्रीयन्नु संपूर्णवागि रंजिसदे इद्दरॆ अवळु तन्न पतियन्नु प्रसन्नगॊळिसलारळु मत्तु अवन संतानवु वृद्धियागुवुदिल्ल. आदुदरिंद नित्यवू स्त्रीयरन्नु पूजिसबेकु मत्तु प्रीतिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +154,13 @@ Respect, kind treatment, and everything else that is agreeable, should all be gi
 There where women are not worshipped, all acts become fruitless. If the women of a family, in consequence of the treatment they receive, grieve and shed tears, that family soon becomes extinct. Those houses that are cursed by women meet with destruction and ruin as if scorched by some Atharvan rite.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि अवर अनादरणॆयु नडॆयुत्तदॆयो अल्लि सर्व क्रियॆगळू निष्पलवागुत्तवॆ. हॆण्णुमक्कळु शोकिसुव कुलवु उळियुवुदिल्ल. [^bmr_13_046_46_1]
+
+[^bmr_13_046_46_1]: इदक्कॆ मॊदलु स्त्रियो यत्र च पूज्यंते रमंते तत्र देवताः।   ऎंब अधिक श्लोकार्धविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रियो यत्र च पूज्यन्ते रमन्ते तत्र देवताः ॥ ५ ॥  
@@ -160,6 +187,11 @@ There where women are not worshipped, all acts become fruitless. If the women of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! याव कुलवन्नु खिन्नराद स्त्रीयरु शपिसुत्तारो आ कुलवु खड्गदिंद तुंडादंतॆ कत्तरिसिहोगुत्तदॆ. अंथह श्रीहीन गृहवु शोभॆयन्नु हॊंदुवुदिल्ल मत्तु वृद्धियू आगुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +231,11 @@ There where women are not worshipped, all acts become fruitless. If the women of
 Such houses lose their splendour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज मनुवु स्वर्गक्कॆ होगुवाग अवनु स्त्रीयरन्नु पुरुषर कैयल्लि सोंपिसि हेळिद्दनु: “मनुष्यरे! स्त्रीयरु अबलॆयरू, स्वल्पवे वस्त्रगळल्लि जीवन नडॆसुववरू, सुहृदरू, सत्यवन्नु गॆल्लुववरू, कुपितरू, असुहृदरू, मुग्धरू आगिरुवरु. स्त्रीयरु सम्मानक्कॆ योग्यरु. नीवॆल्लरू अवरन्नु सम्मानिसिरि. एकॆंदरॆ स्त्रीये धर्मसिद्धिय मूलकारणळु. निम्म रतिभोग, परिचर्यॆ मत्तु अन्नसंस्कारवु अवळद्दे अधीनदल्लिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रियः पुंसां परिददे मनुर्जिगमिषुर्दिवम्।  
@@ -236,6 +273,11 @@ Such houses lose their splendour.
 Their growth and prosperity cease. O king, Mann, on the eve of his departure for Heaven, made over women to the care and protection of men, saying that they are weak, that they fall an easy prey to the seductive wiles of men, disposed to accept the love that is offered them, and devoted to truth. There are others among them that are full of malice, covetous of honours, fierce in disposition, unlovable, and impervious to reason. Women, however, deserve to be honoured. Do ye men show them honour. The righteousness of men depends upon women. All pleasures and enjoyments also completely depend upon them. Do ye serve them and worship them. Do ye bend your wills before them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संतानद उत्पादनॆ, हुट्टिदवर परिपालनॆ, संतोषद लोकयात्रॆ – इवु स्त्रीयरन्नु अवलंबिसिवॆ. अवरन्नु सम्मानिसिदरॆ निम्म सर्वकार्यगळू सिद्धियागुत्तवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पादनमपत्यस्य जातस्य परिपालनम् ।  
@@ -271,6 +313,11 @@ Their growth and prosperity cease. O king, Mann, on the eve of his departure for
 The begetting of offspring, the nursing of children already born, and the accomplishment of all acts necessary for the needs of society, behold, all these have women for their cause. By honouring women, ye are sure to attain to the fruition of all objects. In this connection a princess of the house of Janaka the ruler of the Videhas, sang a verse. It is this: Women have no sacrifices ordained for them. There are no Sraddhas which they are called upon to perform. They are not required to observe any facts. To serve their husbands with reverence and willing obedience is their only duty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ संबंधिसिदंतॆ विदेहराजकुमारियु ई श्लोकवन्नु हाडिद्दळु: “स्त्रीगॆ यावुदे यज्ञ, श्राद्ध अथवा उपवासवन्नु माडबेकागिल्ल. अवळ धर्मवादरो पतिशुश्रूषॆयु. अदरिंदले अवळु स्वर्गवन्नु जयिसुत्ताळॆ ऎंदु हेळुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदेहराजदुहिता चात्र श्लोकमगायत ॥ १२ ॥  
@@ -303,6 +350,11 @@ The begetting of offspring, the nursing of children already born, and the accomp
 Through the discharge of that duty they succeed in conquering heaven. In childhood, the sire protects her. The husband protects her in youth. When she becomes old, her sons, protect her. At no period of her life does woman deserve to be free. Deities of prosperity are women. The person that desire affluence and prosperity should honour them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुमारावस्थॆयल्लि अवळन्नु तंदॆयु रक्षिसुत्तानॆ. यौवनदल्लि पतियु रक्षिसुत्तानॆ. वृद्धाप्यदल्लि पुत्रनु रक्षिसुत्तानॆ. स्त्रीयु सातंत्र्यक्कॆ अर्हळल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिता रक्षति कौमारे भर्ता रक्षति यौवने।  
@@ -332,6 +384,11 @@ By cherishing women, O Bharata, one cherishes the goddess of prosperity herself,
 [^g13_13_46_1_n2]: Swalpa-kaupinah literally is covered with a small piece of cloth, hence, capable of being easily seduced.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवरु मनॆय लक्ष्मियरु. उन्नतियन्नु बयसुववरु अवरन्नु सत्करिसबेकु. भारत! तन्न वशदल्लि इट्टुकॊंडु पालनॆ माडुवुदरिंद स्त्रीयु श्रीय स्वरूपळागुत्ताळॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रिय एताः स्त्रियो नाम सत्कार्या भूतिमिच्छता।  
@@ -341,6 +398,11 @@ By cherishing women, O Bharata, one cherishes the goddess of prosperity herself,
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतनन्दन! स्त्रियाँ ही घरकी लक्ष्मी होती हैं। उन्नति चाहनेवाले पुरुषको उनका भलीभाँति सत्कार करना चाहिये। अपने वशमें रखकर उनका पालन करनेसे स्त्री श्री (लक्ष्मी)-का स्वरूप बन जाती है॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि विवाहधर्मे स्त्रीप्रशंसा ऎन्नुव नल्वत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

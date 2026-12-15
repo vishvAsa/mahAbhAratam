@@ -20,6 +20,11 @@ title_full = "039 सहदेवकी राजाओंको चुनौत
 
 सहदेवकी राजाओंको चुनौती तथा क्षुब्ध हुए शिशुपाल आदि नरेशोंका युद्धके लिये उद्यत होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सहदेवनु कोपदिंद शिशुपालनिगॆ तन्न कालन्नु तोरिसिदुदु (1-6). शिशुपालनु युद्धक्कॆ सन्नद्धनादुदु (7-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "039 सहदेवकी राजाओंको चुनौत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ हेळिद महायशस्वि भीष्मनु सुम्मनादनु. अदक्कॆ उत्तरवागि सहदेवनु अर्थवत्ताद मातुगळन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -66,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said,--The mighty Bhishma ceased, having said this. Sahadeva then answered (Sisupala) in words of grave import, saying,--'If amongst ye there be any king that cannot bear to see Kesava of dark hue, the slayer of Kesi, the possessor of immeasurable energy, worshipped by me, this my foot is placed on the heads of all mighty ones (like him). When I say this, let that one give me an adequate reply.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“अप्रमेय पराक्रमि केशिहंतार केशव कृष्णनन्नु नानु पूजिसिद्दुदन्नु यारिगॆ सहिसलिक्कागलिल्लवो अवरॆल्ल बलिगळ शिरगळन्नु नन्न ई पाददिंद तुळियुत्तेनॆ. नन्न ई मातिगॆ अवनु सरियाद उत्तरवन्नु नीडलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +124,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And let those kings that possess intelligence approve the worship of Krishna who is the preceptor, the father, the guru, and deserveth the Arghya and the worship (already offered unto him).'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ मतिवंत नृपरु अवनु आचार्य, पित, गुरु, अर्चितनु, अर्चनॆगर्ह, मत्तु अर्चिसबेकादवनु ऎंदु तिळिदिद्दारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मतिमन्तश्च ये केचिदाचार्यं पितरं गुरुम् ॥ ४ ॥  
@@ -134,6 +154,11 @@ And let those kings that possess intelligence approve the worship of Krishna who
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अवनु तन्न पादवन्नु तोरिसिदाग अल्लिद्द बुद्धिवंत, संत, गौरवान्वित, बलशालि राजरु यारू मातनाडलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -166,6 +191,11 @@ And let those kings that possess intelligence approve the worship of Krishna who
 "When Sahadeva thus showed his foot, no one among those intelligent and wise and proud and mighty monarchs said anything. And a shower of flowers fell on Sahadeva's head, and an incorporeal voice said--'Excellent, excellent.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग सहदेवन तलॆयमेलॆ पुष्पवृष्ठियु बिद्दितु मत्तु “साधु! साधु!” ऎंब अदृश्य रूपी मातुगळु केळिबंदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽपतत् पुष्पवृष्टिः सहदेवस्य मूर्धनि ॥ ६ ॥  
@@ -196,6 +226,21 @@ And let those kings that possess intelligence approve the worship of Krishna who
 <details><summary>Ganguli</summary>
 
 Then Narada clad in black deer-skin, speaking of both the future and the past, that dispeller of all doubts, fully acquainted with all the worlds, said in the midst of innumerable creatures, these words of the clearest import,--'Those men that will not worship the lotus-eyed Krishna should be regarded as dead though moving, and should never be talked to on any occasion.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग भूतभविष्यगळन्नु तिळिदिरुव, सर्वसंशय निर्मोक्त, सर्वलोकविदु नारदनु तन्न कृष्णाजिनवन्नु मुट्टिदनु.
+
+सुनीथ[^bmr_02_036_36_1]न नायकत्वदल्लि आगमिसिद्द अतिथि गणगळल्लिद्द ऎल्लरू संकृद्धरागि विवर्णवदनरागि कंडु बंदरु.
+
+[^bmr_02_036_36_1]: शिशुपाल .
+
+युधिष्ठिरन अभिषेक मत्तु वासुदेवनिगित्त पूजॆय कुरितु इवक्कॆल्ल तावे अर्हरागिद्दरॆंदु तिळिद राजरु मातनाडिकॊंडरु.
+
+मित्ररु अवरन्नु तडॆयलु हसिमांसद तुंडिनिंद दूरक्कॆ ऎळॆयल्पडुत्तिरुव सिंहगळु गर्जिसुवंतॆ कंडुबरुत्तिद्दरु.
+
+आग आ अक्षय राजसागरवु तम्म सेनॆगळन्नु ऒट्टुमाडिकॊंडु युद्धक्कॆ तयारि नडॆसुत्तिदॆ ऎन्नुवुदन्नु कृष्णनु अर्थमाडिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -268,6 +313,11 @@ Then Narada clad in black deer-skin, speaking of both the future and the past, t
 "Vaisampayana continued,--Then that god among men, Sahadeva cognisant of the distinction between a Brahmana and a Kshatriya, having worshipped those that deserved worship, completed that ceremony.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यरल्लि देवनंतिद्द सहदेवनु पूजार्ह ब्राह्मण-क्षत्रियरन्नु विशेषवागि पूजिसि आ कर्मवन्नु पूरैसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूजयित्वा च पूजार्हान् ब्रह्मक्षत्रविशेषवित्।  
@@ -300,6 +350,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 But upon Krishna having received the first worship, Sunitha (Sisupala) that mower of foes--with eyes red as copper from anger, addressed those rulers of men and said,--'When I am here to head ye all, what are ye thinking of now?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णनन्नु अर्चिसिद नंतर शत्रुकर्षण सुनीथनु कोपदिंद तन्न कण्णुगळन्नु अतीव कॆंपागिसिकॊंडु मनुजाधिपरन्नुद्देशिसि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्नभ्यर्चिते कृष्णे सुनीथः शत्रुकर्षणः।  
@@ -319,6 +374,11 @@ But upon Krishna having received the first worship, Sunitha (Sisupala) that mowe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नानु निम्म सेनापतियागि निंतिद्देनॆ. निमगॆल्लरिगू स्वीकारविदॆ तानॆ? इल्लि ऒंदागिरुव वृष्णि पांडवरॊंदिगॆ युद्धक्कॆ सन्नद्धनागि निंतिद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -351,6 +411,11 @@ But upon Krishna having received the first worship, Sunitha (Sisupala) that mowe
 <details><summary>Ganguli</summary>
 
 Arrayed let us stand in battle against the assembled Vrishnis and the Pandavas?' And the bull of the Chedis, having thus stirred the kings up, began to consult with them how to obstruct the completion of the sacrifice. All the invited monarchs who had come to the sacrifice, with Sunitha as their chief, looked angry and their faces became pale.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ राजरॆल्लरू उत्साहदिंद मेलेळलु, चेदिपुंगवनु राजरॊंदिगॆ ई यज्ञवन्नु भंगपडिसुव कुरितु योचिसिदनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -477,6 +542,13 @@ Though their friends sought to appease them, their faces glowed with anger like 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजाओंका वह समुदाय अक्षय समुद्रकी भाँति उमड़ रहा था। उसका कहीं अन्त नहीं दिखायी देता था। सेनाएँ ही उसकी अपार जलराशि थीं। उसे इस प्रकार शपथ करते देख भगवान् श्रीकृष्णने यह समझ लिया कि अब ये नरेश युद्धके लिये तैयार हैं॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि अर्घाभिहरणपर्वदल्लि राजमंत्रण ऎन्नुव मूवत्तारनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि सभापर्वदल्लि अर्घ्याभिहरणपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-1/18, उपपर्वगळु-25/100, अध्यायगळु-261/1995, श्लोकगळु-8423/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

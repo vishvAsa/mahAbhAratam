@@ -18,6 +18,11 @@ title_full = "009 रुरुकी आधी आयुसे प्रमद�
 
 रुरुकी आधी आयुसे प्रमद्वराका जीवित होना, रुरुके साथ उसका विवाह, रुरुका सर्पोंको मारनेका निश्चय तथा रुरु-डुण्डुभ-संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+रुरुविन अर्ध आयुष्यदिंद प्रमद्वतिगॆ पुनर्जीवन, रुरुवु कंडल्लि हावुगळन्नु कॊल्लुव प्रतिज्ञॆ कैगॊळ्ळुवुदु (1-15). ऒम्मॆ हावॆंदु हॊडॆदाग डुंडुभवु विरोधिसुवुदु (16-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,15 @@ title_full = "009 रुरुकी आधी आयुसे प्रमद�
 (Pauloma Parva continued)
 
 "Sauti said, 'While those illustrious Brahmanas were sitting around the dead body of Pramadvara, Ruru, sorely afflicted, retired into a deep wood and wept aloud. And overwhelmed with grief he indulged in much piteous lamentation. And, remembering his beloved Pramadvara, he gave vent to his sorrow in the following words, 'Alas! The delicate fair one that increaseth my affliction lieth upon the bare ground. What can be more deplorable to us, her friends? If I have been charitable, if I have performed acts of penance, if I have ever revered my superiors, let the merit of these arts restore to life my beloved one!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “अल्लि ऎल्ल ब्राह्मणरू सेरिरुवाग दुःखित रुरुवु दट्ट वनवन्नु सेरि जोरागि रोदिसिदनु.
+
+शोकपीडितनाद अवनु अत्यंत करुणॆयिंद बहळष्टु विलपिसिदनु. प्रियॆ प्रमद्वरॆय कुरितु चिंतिसुत्ता शोकभरितनागि हेळिदनु:
+
+“भूमिय मेलॆ मलगिरुव आ तन्वंगियु नन्न शोकवन्नु हॆच्चिसुत्तिद्दाळॆ. सर्व बांधवरिगॆ इदक्किंत हॆच्चिन दुःखवु यावुदिरबहुदु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +87,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नानु ऎंदादरू दानवन्नित्तिद्दरॆ, तपस्सन्नु तपिसिद्दरॆ, गुरुगळन्नु आराधिसिद्दरॆ, इवॆल्लवुगळ पुण्यवु नन्न प्रियॆयन्नु पुनः बदुकिसलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि दत्तं तपस्तप्तं गुरवो वा मया यदि।  
@@ -96,6 +115,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 <details><summary>Ganguli</summary>
 
 If from my birth I have been controlling my passions, adhered to my vows, let the fair Pramadvara rise from the ground.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जन्म प्रभृति नानु नन्नन्नु धृढव्रतनन्नागिरिसि कॊंडिद्दरॆ भामिनि प्रमद्वरॆयु ईगले ऎद्दु निल्ललि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -175,6 +199,15 @@ If from my birth I have been controlling my passions, adhered to my vows, let th
 This poor child of a Gandharva and Apsara has had her days run out!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवदूतनु हेळिदनु: “रुरु! दुःखदिंद हेळुत्तिरुव निन्न ई मातुगळु ऎंदू सत्यवागलारवु. धर्मात्म! आयुष्य कळॆद मर्त्यर्यारू पुनः जीवितरागुवुदिल्ल. [^bmr_01_009_9_1]
+
+[^bmr_01_009_9_1]: नीलकंठीयदल्लि इदक्कॆ मॊदलु ई श्लोकगळिवॆ: कृष्णे विष्णौ हृषीकेशे लोकेशेऽसुरविद्धिषि। यदि मे निश्चला भक्तिर्मम जीवतु सा प्रिया।।   अर्थात्: ऒंदु वेळॆ लोकेश असुरविनाशि विष्णु हृषीकेश कृष्णनल्लि नन्न भक्तियु निश्चलवागिदॆयॆंदादरॆ नन्न प्रियॆयु जीविसलि! एवं लालप्यतस्तस्य भार्यार्थे दुःखितस्य च।   देवदूतस्तदाभ्येत्य वाक्यमाह रुरुं वने।।   अर्थात्: हीगॆ अवनु भार्यॆय सलुवागि दुःखिसुत्तिरलु देवतॆगळिंद कळुहिसल्पट्ट देवदूतनु वनदल्लिद्द रुरुविन बळिबंदु हेळिदनु.
+
+गंधर्व-अप्सरॆयर ई मगळ आयुष्यरेखॆयु मुगिदुहोगिदॆ. आदुदरिंद मगु! निन्न मनस्सन्नु शोकसागरदल्लि मुळुगिसबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिधत्से ह यद् वाचा रुरो दुःखेन तन्मृषा।  
@@ -207,6 +240,11 @@ _देवदूतने कहा—_ धर्मात्मा रुरु
 Therefore, O child, thou shouldst not consign thy heart to sorrow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ हिंदॆ महात्म देवतॆगळु विहिसिद्द उपायवॊंदिदॆ. अदन्नु माडलु निनगॆ इष्टविद्दरॆ नीनु प्रमद्वरॆयन्नु मरळि पडॆयबहुदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपायश्चात्र विहितः पूर्वं देवैर्महात्मभिः।  
@@ -235,6 +273,11 @@ Therefore, O child, thou shouldst not consign thy heart to sorrow.
 <details><summary>Ganguli</summary>
 
 The great gods, however, have provided beforehand a means of her restoration to life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रुरुवु हेळिदनु: “खेचर! देवरु माडिट्टिरुव उपायवु यावुदु हेळु. निन्निंद केळि अदन्ने माडुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -276,6 +319,11 @@ And if thou compliest with it, thou mayest receive back thy Pramadvara.'
 "And Ruru replied, O messenger of heaven! What is that which the gods have ordained. Tell me in full so that (on hearing) I may comply with it. It behoveth thee to deliver me from grief!' And the celestial messenger said unto Ruru, 'Resign half of thy own life to thy bride, and then, O Ruru of the race of Bhrigu, thy Pramadvara shall rise from the ground.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवदूतनु हेळिदनु: “भृगुनंदन रुरु! निन्न आयुष्यद अर्धवन्नु ई कन्यॆगॆ नीडिदरॆ निन्न भार्यॆ प्रमद्वरॆयु ऎद्दु निल्लुवळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आयुषोउर्धं प्रयच्छ त्वं कन्यायै भृगुनन्दन।  
@@ -313,6 +361,11 @@ _देवदूतने कहा—_ भृगुनन्दन रुरु
 'O best of celestial messengers, I most willingly offer a moiety of my own life in favour of my bride. Then let my beloved one rise up once more in her dress and lovable form.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रुरुवु हेळिदनु: “खेचरोत्तम! नन्न आयस्सिनल्लि अर्धवन्नु ई कन्यॆगॆ कॊडुत्तेनॆ. शृंगाररूपाभरणॆ नन्न प्रियॆयु एळलि.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आयुषोऽर्धं प्रयच्छामि कन्यायै खेचरोत्तम।  
@@ -343,6 +396,11 @@ _रुरु बोला—_ देवश्रेष्ठ! मैं उस 
 "Sauti said, 'Then the king of Gandharvas (the father of Pramadvara) and the celestial messenger, both of excellent qualities, went to the god Dharma (the Judge of the dead) and addressed him, saying, 'If it be thy will, O Dharmaraja, let the amiable Pramadvara, the betrothed wife of Ruru, now lying dead, rise up with a moiety of Ruru's life.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “नंतर गंधर्व राज मत्तु देवदूत सत्तमरीर्वरू धर्मराजन बळि होगि हेळिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गन्धर्वराजश्च देवदूतश्च सत्तमौ।  
@@ -368,6 +426,11 @@ _उग्रश्रवाजी कहते हैं—_ तब गन्�
 And Dharmaraja answered, 'O messenger of the gods, if it be thy wish, let Pramadvara, the betrothed wife of Ruru, rise up endued with a moiety of Ruru's life.'
 
 "Sauti continued, 'And when Dharmaraja had said so, that maiden of superior complexion, Pramadvara, endued with a moiety of Ruru's life, rose as from her slumber.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“धर्मराज! नीनु बयसिदरॆ मृतळाद रुरुविन भार्यॆ कल्याणि प्रमद्वरॆयु अवन अर्ध आयुस्सन्नु पडॆदु ऎद्दु निल्ललि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -400,6 +463,11 @@ And Dharmaraja answered, 'O messenger of the gods, if it be thy wish, let Pramad
 This bestowal by Ruru of a moiety of his own span of life to resuscitate his bride afterwards led, as it would be seen, to a curtailment of Ruru's life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मराजनु हेळिदनु: “देवदूत! निन्न इच्छॆयंतॆ रुरुविन अर्ध आयुस्सन्नु पडॆदु रुरु भार्यॆ प्रमद्वरॆयु ऎद्दु निल्ललि.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रमद्वरां रुरोर्भार्यां देवदूत यदीच्छसि।  
@@ -430,6 +498,11 @@ _धर्मराज बोले—_ देवदूत! यदि तुम 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “हीगॆ हेळिद नंतर वरवर्णिनि कन्यॆ प्रमद्वरॆयु रुरुविन अर्ध आयुस्सन्नु पडॆदु निद्दॆयिंद ऎद्दवळंतॆ ऎच्चॆत्तळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ते ततः कन्या सोदतिष्ठत् प्रमद्वरा।  
@@ -455,6 +528,13 @@ _उग्रश्रवाजी कहते हैं—_ धर्मरा
 <details><summary>Ganguli</summary>
 
 "And on an auspicious day their fathers gladly married them with due rites. And the couple passed their days, devoted to each other. And Ruru having obtained such a wife, as is hard to be found, beautiful and bright as the filaments of the lotus, made a vow for the destruction of the serpent-race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तमतेजस्वी रुरुवु अर्धवन्नु भार्यॆगॆ कॊट्टु तन्न दीर्घ आयुस्सन्नु कडिमॆमाडिकॊंडिद्दुदु मुंदॆ काणिसिकॊंडितु.
+
+नंतर ऒळ्ळॆय दिनदल्लि अवरीर्वर तंदॆयंदिरु संतोषदिंद अवर विवाहवन्नु नॆरवेरिसिदरु. अवरीर्वरू परस्परर हितैषिगळागि रमिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -489,6 +569,11 @@ _उग्रश्रवाजी कहते हैं—_ धर्मरा
 And whenever he saw a serpent he became filled with great wrath and always killed it with a weapon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पद्मद ऎसळुगळंतॆ हॊळॆयुत्तिद्द भार्यॆयन्नु बहळ कष्टदिंद पडॆद धृतव्रत रुरुवु सर्पगळ विनाशद व्रतवन्नु कैगॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स लब्ध्वा दुर्लभां भार्यां पद्मकिञ्जल्कसुप्रभाम्।  
@@ -513,6 +598,11 @@ And whenever he saw a serpent he became filled with great wrath and always kille
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि यावाग सर्पगळन्नु नोडिदरू अतीव कोपसमन्वितनागि अवनु कैगॆ दॊरकिद आयुधवन्नु हिडिदु कॊल्ल तॊडगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -542,6 +632,11 @@ And whenever he saw a serpent he became filled with great wrath and always kille
 <details><summary>Ganguli</summary>
 
 "One day, O Brahmana, Ruru entered an extensive forest. And there he saw an old serpent of the Dundubha species lying stretched on the ground. And Ruru thereupon lifted up in anger his staff, even like to the staff of Death, for the purpose of killing it. Then the Dundubha, addressing Ruru, said, 'I have done thee no harm, O Brahmana!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ विप्र रुरुवु ऒंदु महारण्यक्कॆ बंदाग अल्लि मलगिरुव वृद्ध डुंडुभवॊंदन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -575,6 +670,11 @@ And whenever he saw a serpent he became filled with great wrath and always kille
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रोषगॊंड विप्रनु अदन्नु कॊल्ललु कालदंडदंतिरुव तन्न दंडवन्नु मेलॆत्तिदाग, डुंडुभवु हेळितु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत उद्यम्य दण्डं स कालदण्डोपमं तदा।  
@@ -602,6 +702,11 @@ Then wherefore wilt thou slay me in anger?'"
 So ends the ninth section of the Pauloma Parva of the Adi Parva of the blessed Mahabharata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“तपोधन! नानु निनगॆ याव अपराधवन्नू ऎसगिल्ल. सिट्टिनिंद एकॆ नन्नन्नु कॊल्ललु तॊडगिरुवॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नापराध्यामि ते किञ्चिदहमद्य तपोधन।  
@@ -611,6 +716,11 @@ So ends the ninth section of the Pauloma Parva of the Adi Parva of the blessed M
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘तपोधन! आज मैंने तुम्हारा कोई अपराध तो नहीं किया है? फिर किसलिये क्रोधके आवेशमें आकर तुम मुझे मार रहे हो’॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि पौलोमपर्वदल्लि प्रमद्वराजीव ऎन्नुव ऒंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

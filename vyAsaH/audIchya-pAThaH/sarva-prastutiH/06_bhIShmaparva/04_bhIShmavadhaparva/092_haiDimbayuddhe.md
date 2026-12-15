@@ -14,6 +14,11 @@ title_full = "092 घटोत्कचका दुर्योधन एवं
 
 घटोत्कचका दुर्योधन एवं द्रोण आदि प्रमुख वीरोंके साथ भयंकर युद्ध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+घटोत्कचन युद्धपराक्रम (1-38).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "092 घटोत्कचका दुर्योधन एवं
 <details><summary>Ganguli</summary>
 
 Sanjaya said,--"That arrowy shower, difficult of being borne by even the Danavas, king Duryodhana, however, (quietly) bore in that battle, like a gigantic elephant bearing a shower (from the blue).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजेंद्रनु दानवरिगू सहिसलसाध्यवाद अवन आ बाणगळ मळॆयन्नु आनॆयु हेगॆ मळॆयन्नु सहिसिकॊळ्ळुत्तदॆयो हागॆ सहिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _संजय कहते हैं—_ राजन्! दानवोंक�
 Then filled with anger and sighing like a snake, thy son, O bull of Bharata's race, was placed in a position of great danger. He then shot five and twenty sharp arrows of keen points.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आग क्रोधसमाविष्टनागि, हाविनंतॆ निट्टुसिरुबिडुत्ता निन्न मगनु परम संशयवन्नु ताळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः क्रोधसमाविष्टो निःश्वसन्निव पन्नगः।  
@@ -88,6 +103,11 @@ Then filled with anger and sighing like a snake, thy son, O bull of Bharata's ra
 <details><summary>Ganguli</summary>
 
 These, O king, fell with great force on that bull among Rakshasas, like angry snakes of virulent poison on the breast of Gandhamadana. Pierced with those shafts, blood trickled down the Rakshasa's body and he looked like an elephant with rent temples. Thereupon that cannibal set his heart upon the destruction of the (Kuru) king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवनु इप्पत्तैदु निशित तीक्ष्ण नाराचगळन्नु प्रयोगिसिदनु. तक्षणवे अवु कोपगॊंड सर्पगळु गंधमादन पर्वतवन्नु हेगो हागॆ आ राक्षस पुंगवन मेलॆ बिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -122,6 +142,11 @@ These, O king, fell with great force on that bull among Rakshasas, like angry sn
 And he took up a huge dart that was capable of piercing even a mountain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवुगळिंद गायगॊंडु कुंभस्थळवु ऒडॆदु आनॆयंतॆ रक्तवन्नु सुरिसुत्ता अवनु राजन विनाशवन्नु निश्चयिसिदनु. आग पर्वतवन्नू सीळबल्ल, रक्तवन्नु कुडियुव महा शक्तियन्नु हिडिदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तैर्विद्धः स्रवन् रक्तं प्रभिन्न इव कुञ्जरः ॥ ४ ॥  
@@ -151,6 +176,11 @@ And he took up a huge dart that was capable of piercing even a mountain.
 <details><summary>Ganguli</summary>
 
 Blazing with light, effulgent as a large meteor, it flamed with radiance like the lightning itself. And the mighty-armed Ghatotkacha, desirous of slaying thy son, raised that dart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाउल्कॆयंतॆ उरियुत्तिद्द, मघवतन वज्रदंतिद्द अदन्नु महाबाहुवु निन्न मगनन्नु कॊल्ललोसुग प्रयोगिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -183,6 +213,11 @@ Blazing with light, effulgent as a large meteor, it flamed with radiance like th
 <details><summary>Ganguli</summary>
 
 Beholding that dart upraised, the ruler of the Vangas mounting upon an elephant huge as a hill, drove towards the Rakshasa.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदु बीळुत्तिरुवुदन्नु नोडि वंगद अधिपतियु त्वरॆमाडि पर्वतदंतिरुव आनॆयॊंदन्नु राक्षसन कडॆ ओडिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -219,6 +254,11 @@ Beholding that dart upraised, the ruler of the Vangas mounting upon an elephant 
 On the field of battle, with the mighty elephant of great speed, Bhagadatta placed himself in the very front of Duryodhana's car. And with that elephant he completely shrouded the car of thy son. Beholding then the way (to Duryodhana's car) thus covered by the intelligent king of the Vangas, the eyes of Ghatotkacha, O king, became red in anger.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु वेगवागि होगबल्ल श्रेष्ठ बलशालि आनॆय मेलॆ कुळितु दुर्योधनन रथद मार्गक्कॆ अड्डबंदु आ आनॆयिंद निन्न मगन रथवन्नु तडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स नागप्रवरेणाजौ बलिना शीघ्रगामिना।  
@@ -239,6 +279,11 @@ On the field of battle, with the mighty elephant of great speed, Bhagadatta plac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! धीमत वंगराजनु मार्गवन्नु तडॆदुदन्नु नोडि क्रोधदिंद कण्णुगळन्नु कॆंपागिसिकॊंडु घटोत्कचनु ऎत्ति हिडिदिद्द आ महाशक्तियन्नु आ आनॆय मेलॆ ऎसॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -271,6 +316,11 @@ On the field of battle, with the mighty elephant of great speed, Bhagadatta plac
 <details><summary>Ganguli</summary>
 
 And he ruled that huge dart, before upraised, at that elephant. Struck, O king, with that dart hurled from the arms of Ghatotkacha, that elephant, covered with blood and in great agony, fell down and died.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवन बाहुगळिंद हॊरट अदरिंद हतवाद आनॆयु रक्तवन्नु सुरिसि नोविनिंद बिद्दु सत्तुहोयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -307,6 +357,11 @@ And he ruled that huge dart, before upraised, at that elephant. Struck, O king, 
 The mighty king of the Vangas, however, quickly jumping down from that elephant, alighted on the ground.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आनॆयु कॆळगॆ बीळुत्तिद्दरू बलशाली वंगराजनु वेगदिंद भूमिय मेलॆ हारि इळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतत्यथ गजे चापि वङ्गानामीश्वरो बली।  
@@ -330,6 +385,11 @@ The mighty king of the Vangas, however, quickly jumping down from that elephant,
 <details><summary>Ganguli</summary>
 
 Duryodhana then beholding the prince of elephants slain, and seeing also his troops broken and giving way, was filled with anguish.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननू कूड श्रेष्ठ आनॆयु बिद्दुदन्नु नोडि मत्तु तन्न सेनॆयु भग्नवादुदन्नु नोडि परम व्यथितनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -356,6 +416,11 @@ Duryodhana then beholding the prince of elephants slain, and seeing also his tro
 <details><summary>Ganguli</summary>
 
 From regard, however, for a Kshatriya's duty as also his own pride, the king, though defeated, stood firm like a hill.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षत्रधर्मवन्नु गौरविसि, आत्माभिमानदिंद पलायनक्कॆ संदर्भवागिद्दरू राजनु पर्वतदंतॆ अचलवागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -390,6 +455,11 @@ From regard, however, for a Kshatriya's duty as also his own pride, the king, th
 Filled with wrath and aiming a sharp arrow that resembled the Yuga fire in energy, he sped it at that fierce wanderer of the night.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परम क्रुद्धनागि कालाग्नितेजस्सिनिंद कूडिद्द हरित बाणवन्नु हूडि अदन्नु घोर निशाचरन मेलॆ प्रयोगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संधाय च शितं बाणं कालाग्निसमतेजसम्।  
@@ -413,6 +483,11 @@ Filled with wrath and aiming a sharp arrow that resembled the Yuga fire in energ
 <details><summary>Ganguli</summary>
 
 Beholding that arrow, blazing as Indra's bolt, thus coursing towards him, the high-souled Ghatotkacha baffled it by the celerity of his movements.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रन वज्रद प्रभॆयुळ्ळ आ बाणवु बीळुत्तिरुवुदन्नु नोडि महाकाय घटोत्कचनु लाघवदिंद अदन्नु तप्पिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -440,6 +515,11 @@ Beholding that arrow, blazing as Indra's bolt, thus coursing towards him, the hi
 With eyes red in wrath, he once more shouted fiercely, frightening all thy troops, like the clouds that appear at the end of the Yuga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नॊम्मॆ अवनु क्रोधसंरक्तलोचननागि युगांतदल्लि मोडगळु हेगो हागॆ सर्वभूतगळन्नू नडुगिसुत्ता जोरागि गर्जिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयश्च विननादोग्रं क्रोधसंरक्तलोचनः ।  
@@ -465,6 +545,13 @@ With eyes red in wrath, he once more shouted fiercely, frightening all thy troop
 <details><summary>Ganguli</summary>
 
 Hearing those fierce roars of the terrible Rakshasa, Bhishma the son of Santanu, approaching the preceptor, said these words, 'These fierce roars that are heard, uttered by Rakshasas, without doubt indicate that Hidimva's son is battling with king Duryodhana. That Rakshasa is incapable of being vanquished in battle by any creature. Therefore, blessed be ye, go thither and protect the king. The blessed Duryodhana hath been attacked by the high-souled Rakshasa.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राक्षसन आ भयंकर घोर कूगन्नु केळि भीष्म शांतनवनु आचार्यन बळिबंदु हेळिदनु:
+
+“राक्षसन ई घोर गर्जनॆयु केळिबरुत्तिदॆयल्लवे? हैडिंबियु राजा दुर्योधननॊडनॆ नेर युद्धवन्नु माडुत्तिरुवंतिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -502,6 +589,11 @@ Hearing those fierce roars of the terrible Rakshasa, Bhishma the son of Santanu,
 Therefore, ye chastisers of foes, even this is our highest duty. ' Hearing those words of the grandsire, those mighty car-warriors without loss of time and with the utmost speed, proceeded to the spot when the king of the Kurus was.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवनन्नु संग्रामदल्लि याव जीवियू गॆल्ललु शक्यविल्ल. नीवु अल्लिगॆ होगि राजनन्नु रक्षिसिरि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैष शक्यो हि संग्रामे जेतुं भूतेन केनचित्।  
@@ -522,6 +614,11 @@ Therefore, ye chastisers of foes, even this is our highest duty. ' Hearing those
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दुरात्म राक्षसनु महाभागनन्नु आक्रमणिसिद्दानॆ. परंतपरे! अवनन्नु रक्षिसुवुदु नम्मॆल्लर कर्तव्यवागिदॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिद्रुतो महाभागो राक्षसेन महात्मना।  
@@ -541,6 +638,11 @@ Therefore, ye chastisers of foes, even this is our highest duty. ' Hearing those
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पितामहन मातन्नु केळि महारथरु त्वरॆमाडि उत्तम वेगदिंद कौरवनिद्दल्लिगॆ हॊरटरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -569,6 +671,11 @@ Therefore, ye chastisers of foes, even this is our highest duty. ' Hearing those
 <details><summary>Ganguli</summary>
 
 They met Duryodhana and Somadatta and Valhika and Jayadratha; and Kripa and Bhurisravas and Salya, and the two princes of Avanti along with Vrihadvala, and Aswatthaman and Vikarna, and Chitrasena and Vivinsati. And many thousands of other car-warriors, including all those that followed them, proceeded, desirous of rescuing thy son Duryodhana who had been hotly pressed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोण, सोमदत्त, बाह्लिक, जयद्रथ, कृप, भूरिश्रव, शल्य, चित्रसेन, विविंशति, अश्वत्थाम, विकर्ण, अवंतियवरु, बृहद्बल, मत्तु अवरन्नु हिंबालिसि अनेक सहस्र रथगळु निन्न मग दुर्योधननन्नु रक्षिसलु धाविसि बंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -600,6 +707,11 @@ They met Duryodhana and Somadatta and Valhika and Jayadratha; and Kripa and Bhur
 Beholding that invincible division protected by those mighty car-warriors, coming towards him with hostile intentions, that best of Rakshasas, viz., the mighty-armed Ghatotkacha, stood firm like the Mainaka mountain, with a huge bow in hand, and surrounded by his kinsmen armed with clubs and mallets and diverse other kinds of weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोक सत्तमरिंद पालितवाद आ अनाधृष्ठ सेनॆयॊंदिगॆ बरुत्तिद्द आ आततायियन्नु नोडि राक्षस सत्तम महाबाहुवु मैनाक पर्वतदंतॆ अलुगाडलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आततायिनमायान्तं प्रेक्ष्य राक्षससत्तमः ।  
@@ -619,6 +731,11 @@ Beholding that invincible division protected by those mighty car-warriors, comin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शूल-मुद्गरगळन्नू नाना प्रहरणगळन्नू हिडिद ज्ञातिगळिंद सुत्तुवरॆयल्पट्टिद्द अवनु विपुल धनुस्सन्नु ऎत्तिकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -643,6 +760,11 @@ Beholding that invincible division protected by those mighty car-warriors, comin
 <details><summary>Ganguli</summary>
 
 Then commenced a fierce battle, making the hair stand on end, between those Rakshasas on the one side and that foremost of Duryodhana's divisions on the other.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग राक्षस मुख्य मत्तु दुर्योधनन सेनॆय नडुवॆ रोमांचकारियाद तुमुल युद्धवु नडॆयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -670,6 +792,11 @@ Then commenced a fierce battle, making the hair stand on end, between those Raks
 And the loud noise of twanging bows in that battle was heard, O king, on all sides resembling the noise made by burning bamboos.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! धनुस्सुगळ टेंकारद शब्धवु ऎल्लकडॆ जोरागि बिदिरु मॆळॆगळु सुडुत्तिरुवंतॆ केळि बरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनुषां कूजतां शब्दः सर्वतस्तुमुलो रणे।  
@@ -695,6 +822,11 @@ And the loud noise of twanging bows in that battle was heard, O king, on all sid
 And the din produced by the weapons falling upon the coats of mail of the combatants resembled, O king, the noise of splitting hills.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! शरीरगळ कवचगळ मेलॆ बीळुत्तिद्द शस्त्रगळ शब्धवु पर्वतगळु सीळुत्तिवॆयो ऎंबंतॆ केळिबरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्राणां पात्यमानानां कवचेषु शरीरिणाम्।  
@@ -718,6 +850,11 @@ And the din produced by the weapons falling upon the coats of mail of the combat
 <details><summary>Ganguli</summary>
 
 And the lances, O monarch, hurled by heroic arms, while coursing through the welkin, looked like darting snakes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! वीरबाहुगळु प्रयोगिसिद तोमरगळु आकाशदल्लि तीव्रगतियल्लि चलिसुव सर्पगळंतिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -747,6 +884,13 @@ And the lances, O monarch, hurled by heroic arms, while coursing through the wel
 Then, excited with great wrath and drawing his gigantic bow, the mighty-armed prince of the Rakshasas, uttering a loud roar, cut off, with a crescent-shaped arrow, the preceptor's bow in a rage. And overthrowing, with another broad-headed arrow, the standard of Somadatta, he uttered a loud yell. And he pierced Valhika with three shafts in the centre of the chest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग महाबाहु राक्षसेंद्रनु महा धनुस्सन्नु टेंकरिसि भैरव कूगन्नु कूगिदनु.
+
+अवनु क्रुद्धनागि आचार्यन धनुस्सन्नु अर्धचंद्र बाणदिंद कत्तरिसिदनु. भल्लदिंद सोमदत्तन ध्वजवन्नु हारिसि गर्जिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः परमसंक्रुद्धो विस्फार्य सुमहद् धनुः।  
@@ -774,6 +918,11 @@ Then, excited with great wrath and drawing his gigantic bow, the mighty-armed pr
 And he pierced Kripa with one arrow, and Chitrasena with three.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूरु बाणगळिंद बाह्लिकन ऎदॆगॆ हॊडॆदनु. ऒंदरिंद कृपनन्नू मूरु शरगळिंद चित्रसेननन्नू हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाह्लीकं च त्रिभिर्बाणैः प्रत्यविध्यत् स्तनान्तरे।  
@@ -797,6 +946,11 @@ And he pierced Kripa with one arrow, and Chitrasena with three.
 <details><summary>Ganguli</summary>
 
 And with another arrow, well-armed and well-sped from his bow drawn to its fullest stretch, he struck Vikarna at the shoulder-joint. Thereupon the latter, covered with gore, sat down on the terrace of his car.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चॆन्नागि संपूर्णवागि धनुस्सन्नु ऎळॆदु विकर्णन जत्रुदेशक्कॆ गुरियिट्टु हॊडॆदनु. अवनु रक्तदिंद रथदल्लिये कुसिदु बिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -823,6 +977,11 @@ And with another arrow, well-armed and well-sped from his bow drawn to its fulle
 <details><summary>Ganguli</summary>
 
 Then that Rakshasa of immeasurable soul, excited With rage, O bull of Bharata's race, sped at Bhurisravas five and ten shafts. These, penetrating through the latter's armour, entered the earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! पुनः आ अमेयात्मनु संक्रुद्धनागि हदिनैदु बाणगळन्नु भूरिश्रवन मेलॆ प्रयोगिसिदनु. अवु अवन कवचवन्नु भेदिसि शीघ्रवागि भूमिय ऒळहॊक्कवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -856,6 +1015,11 @@ Then that Rakshasa of immeasurable soul, excited With rage, O bull of Bharata's 
 <details><summary>Ganguli</summary>
 
 He then struck the chariot of Vivingsati and Aswatthaman.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विविंशति मत्तु द्रौणियर सारथिगळन्नु हॊडॆयलु अवरिब्बरू कुदुरॆगळ कडिवाणगळन्नु बिट्टु रथदिंद कॆळक्कॆ बिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -892,6 +1056,11 @@ He then struck the chariot of Vivingsati and Aswatthaman.
 These fell down on the front of their cars, relinquishing the reins of the steeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! अर्धचंद्र बाणदिंद सिंधुराजन वाराह चिह्नॆय स्वर्णभूषित ध्वजवन्नु कत्तरिसि कॆडविदनु. ऎरडनॆयदरिंद अवन बिल्लन्नु तुंडरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिंधुराज्ञोऽर्धचन्द्रेण वाराहं स्वर्णभूषितम् ।  
@@ -915,6 +1084,11 @@ These fell down on the front of their cars, relinquishing the reins of the steed
 <details><summary>Ganguli</summary>
 
 With another crescent-shaped shaft he overthrew the standard of Jayadratha bearing the device of a boar and decked with gold. And with a second arrow he cut off the latter's bow. And with eyes red in wrath, he slew with four shafts the four steeds of the high-souled king of Avanti.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग क्रोधसंरक्तलोचननाद आ महात्मनु अवंतियवन नाल्कु कुदुरॆगळन्नु नाल्कु नाराचगळिंद संहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -942,6 +1116,11 @@ With another crescent-shaped shaft he overthrew the standard of Jayadratha beari
 And with another arrow, O king, well-tempered and sharp, and shot from his bow drawn to its fullest stretch, he pierced king Vrihadvala. Deeply pierced and exceedingly pained, the latter sat down on the terrace of his car.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! संपूर्णवागि ऎळॆदु बिट्ट निशित बाणदिंद राजपुत्र बृहद्बलनन्नु हॊडॆदनु. आळवागि गायगॊंड अवनु व्यथितनागि रथदल्लिये कुळितुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्णायतविसृष्टेन पीतेन निशितेन च।  
@@ -965,6 +1144,11 @@ And with another arrow, O king, well-tempered and sharp, and shot from his bow d
 <details><summary>Ganguli</summary>
 
 Filled with great wrath and seated on his car, the prince of the Rakshasas then shot many bright arrows of keen points that resembled snakes of virulent poison.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बहळ कोपदिंद आविष्टनागि रथदल्लि निंतिद्द राक्षसाधिपनु सर्पगळ विषक्कॆ समानवाद निशित तीक्ष्ण शरगळन्नु युद्धविशारद शल्यन मेलॆ ऎसॆयलु अवु अवन शरीरवन्नु भेदिसिदवु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1001,6 +1185,11 @@ These, O king, succeeded in piercing Salya accomplished in battle."
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज! रथपर बैठे-ही-बैठे उसने विषधर सर्पोंके समान अत्यन्त तीखे बाण चलाये। उन बाणोंने युद्धविशारद राजा शल्यको पूर्णरूपसे घायल कर दिया॥४३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्मपर्वदल्लि भीष्मवधपर्वदल्लि हैडिंबयुद्ध ऎन्नुव ऎंभत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

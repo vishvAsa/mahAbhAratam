@@ -14,6 +14,11 @@ title_full = "043 चराचर प्राणियोंके अधिप
 
 चराचर प्राणियोंके अधिपतियोंका, धर्म आदिके लक्षणोंका और विषयोंकी अनुभूतिके साधनोंका वर्णन तथा क्षेत्रज्ञकी विलक्षणता
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ मोक्ष विषयक गुरु-शिष्यर संवादवन्नु मुंदुवरिसि हेळिदुदु (1-40).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "043 चराचर प्राणियोंके अधिप
 <details><summary>Ganguli</summary>
 
 "Brahmana said, 'Among men, the royal Kshatriya is (endued with) the middle quality. Among vehicles, the elephant (is so); and among denizens of the forest the lion; among all (sacrificial) animals, the sheep; among all those that live in holes, is the snake; among cattle, the bovine bull; among females, the mule.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “मनुष्यरल्लि क्षत्रिय राजनु गुणगळल्लि श्रेष्ठ. हागॆये वाहनगळल्लि आनॆ, अरण्यवासिगळल्लि सिंह, सर्व पशुगळल्लि टगरु, बिलवासिगळल्लि सर्प, गोवुगळल्लि ऎत्तु मत्तु स्त्रीपुरुषरल्लि पुरुषनु श्रेष्ठनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! म�
 There is no doubt in this that in this world, the Nyagrodha, the Jamvu, the Pippala, the Salmali, and Sinsapa, the Meshasringa, and the Kichaka, are the foremost ones among trees.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आल, नेरळॆ, अरळि, बूरुग, अगुरु, कुरुटिग, ऒळगॆ टॊळ्ळागिरुव बिदिरु  - ई वृक्षगळु लोकदल्लिरुव वृक्षगळलॆल्ला श्रेष्ठवादवुगळु ऎन्नुवुदरल्लि संशयवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न्यग्रोधो जम्बुवृक्षश्च पिप्पलः शाल्मलिस्तथा।  
@@ -102,6 +117,11 @@ There is no doubt in this that in this world, the Nyagrodha, the Jamvu, the Pipp
 <details><summary>Ganguli</summary>
 
 Himavat, Patipatra, Sahya, Vindhya, Trikutavat, Sweta, Nila, Bhasa, Koshthavat, Guruskandha, Mahendra and Malayavat,--these are the foremost of mountains. Likewise the Maruts are the foremost of the Ganas. Surya is the lord of all the planets, and Chandramas of all the constellations. Yama is the lord of the Pitris; Ocean is the lord of all rivers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिमवंत, पारियात्र, सह्य, त्रिकूट, विंध्य, श्वेत, नील, भास, काष्ठवान्, शुभस्कंध, महेंद्र मत्तु माल्यवान् – ई पर्वतगळु ऎल्ल पर्वतगळिंत श्रेष्ठ. गणगळल्लि मरुद्गणवु श्रेष्ठवादुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -142,6 +162,11 @@ Himavat, Patipatra, Sahya, Vindhya, Trikutavat, Sweta, Nila, Bhasa, Koshthavat, 
 Varuna is the king of the waters. Indra is said to be the king of the Maruts. Arka is the king of all hot bodies, and Indra of all luminous bodies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूर्यनु ग्रहगळ अधिप मत्तु चंद्रमनु नक्षत्रगळ ऒडॆय. यमनु पितृगळ अधिप मत्तु सागरनु सरित्तुगळ ऒडॆय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमः पितॄणामधिपः सरितामथ सागरः।  
@@ -165,6 +190,13 @@ Varuna is the king of the waters. Indra is said to be the king of the Maruts. Ar
 <details><summary>Ganguli</summary>
 
 Agni is the eternal lord of the elements, and Vrihaspati of the Brahmanas. Soma is the lord of (deciduous) herbs, and Vishnu is the foremost of all that are endued with might.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वरुणनु नीरुगळ राज मत्तु मित्रनु सत्त्वगळ मित्र ऎंदु हेळुत्तारॆ. उष्णपदार्थगळिगॆ सूर्यनु अधिपति. ज्योतिगळिगॆ इंदुवु राज. [^bmr_14_043_43_1]
+
+[^bmr_14_043_43_1]: अंभसां वरुणो राज मरुतामिंद्र उच्यते।   ऎंब पाठांतरविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -192,6 +224,11 @@ Agni is the eternal lord of the elements, and Vrihaspati of the Brahmanas. Soma 
 Tashtri is the king of Rudras, and Siva of all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नियु ऎल्ल भूतगळ ऒडॆय मत्तु बृहस्पतियु ब्राह्मणर अधिपति. औषधिगळ पति सोम मत्तु विष्णुवु बलवंतरल्लि श्रेष्ठनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ओषधीनां पतिः सोमो विष्णुर्बलवतां वरः।  
@@ -215,6 +252,11 @@ Tashtri is the king of Rudras, and Siva of all creatures.
 <details><summary>Ganguli</summary>
 
 Sacrifice is the foremost of all initiatory rites, and Maghavat of the deities. The North is the lord of all the points of the compass; Soma of great energy is the lord of all learned Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रूपगळिगॆ त्वष्टने अधिराज. पशुगळ अधिराजनु ईश्वर शिव. हागॆये दक्षिणॆगळिगॆ यज्ञ मत्तु वेदगळिगॆ ऋषिगळु अधिपतिगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -250,6 +292,11 @@ Kuvera is the lord of all precious gems, and Purandara of all the deities.
 Such is the highest creation among all entities. Prajapati is the lord of all creatures. Of all entities whatever, I, who am full of Brahman, am the foremost.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिक्कुगळल्लि उत्तरवु श्रेष्ठ, विप्ररिगॆ प्रतापवान् सोमनु राज. सर्व यक्षरल्लि कुबेरनु श्रेष्ठ मत्तु देवतॆगळल्लि पुरंदरनु श्रेष्ठ. प्रजॆगळिगॆ प्रजापतियु अधिपनु. इदु भूतगळ अधिपति सर्गवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुबेरः सर्वरत्नानां देवतानां पुरंदरः।  
@@ -276,6 +323,11 @@ Such is the highest creation among all entities. Prajapati is the lord of all cr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नाने ऎल्ल प्राणिगळिगू अधीश्वर मत्तु महान् ब्रह्ममयनु. नानु मत्तु विष्णुविगिंतलू श्रेष्ठरादवरु यारू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषामेव भूतानामहं ब्रह्ममयो महान्।  
@@ -299,6 +351,11 @@ Such is the highest creation among all entities. Prajapati is the lord of all cr
 <details><summary>Ganguli</summary>
 
 There is no entity that is higher than myself or Vishnu. The great Vishnu, who is full of Brahman, is the king of kings over all. Know him to be the ruler, the creator, the uncreated Hari.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महान् ब्रह्ममयनाद विष्णुवे सर्वर राजाधिराज. अवने ईश्वर, अवने विभु मत्तु अवने प्रजापतियॆंदु तिळिदुकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -337,6 +394,11 @@ There is no entity that is higher than myself or Vishnu. The great Vishnu, who i
 He is the ruler of men and Kinnaras and Yakshas and Gandharvas, and Snakes and Rakshasas, and deities and Danavas and Nagas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नर, किन्नर, यक्ष, गंधर्व, उरग, राक्षस, देव, दानव, नाग ऎल्लर ईश्वरनू अवने.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरकिन्नरयक्षाणां गन्धर्वोरगरक्षसाम् ।  
@@ -362,6 +424,11 @@ He is the ruler of men and Kinnaras and Yakshas and Gandharvas, and Snakes and R
 <details><summary>Ganguli</summary>
 
 Among those that are followed by persons full of desire is the great goddess Maheswari of beautiful eyes. She is otherwise called by the name of Parvati. Know that the goddess Uma is the foremost and the most auspicious of women. Among women that are a source of pleasure, the foremost are the Apsaras who are possessed of great splendour. Kings are desirous of acquiring piety, and Brahmanas are causeways of piety. Therefore, the king should always strive to protect the twice-born ones. Those kings in whose dominions good men languish are regarded as bereft of the virtues of their order. Hereafter they have to go into wrong paths. Those kings in whose dominions good men are protected, rejoice in this world and enjoy happiness hereafter. Verily, those high-souled ones attain to the highest seat. Understand this, ye foremost of regenerate ones. I shall after this state the everlasting indications of duties.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगदेव सूर्यनु अनुसरिसुव सर्वस्त्रीयरल्लियू सुंदर कण्णुगळन्नु हॊंदिरुव माहेश्वरि महादेवी पार्वतिये श्रेष्ठळादवळु. नारिगळल्लि उमादेवियु उत्तमळू शुभळू ऎंदु तिळियिरि. रमिसलु योग्य स्त्रीयरल्लि सर्वाभरणभूषित अप्सरॆयरे श्रेष्ठरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -400,6 +467,13 @@ Abstention from injury is the highest duty. Injury is an indication of unrighteo
 Splendour is the indication of the deities. Men have acts for their indications. Ether (or space) has sound for its characteristic. Wind has touch for its characteristic. The characteristic of lighted bodies is colour, and water has taste for its characteristic. Earth, which holds all entities, has smell for its characteristic. Speech has words for its characteristic, refined into vowels and consonants. Mind has thought for its characteristic. Thought has, again, been said to be the characteristic of the understanding. The things thought of by the mind are ascertained with accuracy by the understanding. There is no doubt in this, viz., that the understanding, by perseverance, perceives all things. The characteristic of mind is meditation. The characteristic of the good man is to live unperceived. Devotion has acts for its characteristic. Knowledge is the characteristic of renunciation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजरु धर्मकामिगळु मत्तु ब्राह्मणरु धर्मलक्षणरु. आदुदरिंद राजनादवनु द्विजातियवर रक्षणॆगागि प्रयत्निसुत्तिरबेकु. [^bmr_14_043_43_2]
+
+[^bmr_14_043_43_2]: धर्मकामाश्च राजानो ब्राह्मणा धर्मसेतवः।   ऎंब पाठांतरविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मकामाश्च राजानो ब्राह्मणा धर्मसेतवः।  
@@ -419,6 +493,11 @@ Splendour is the indication of the deities. Men have acts for their indications.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव राजन राज्यदल्लि साधुगळु विनाशहॊंदुवरो अवनु सर्व स्वगुणगळिंद हीननागि मरणानंतर दुर्गतियन्नु हॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -448,6 +527,11 @@ Therefore keeping knowledge, before his view, the man of understanding should pr
 Taste is the essence of water. That is seized by the tongue. Soma, who resides in the tongue, is appointed likewise in the perception of taste.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजर्षभरे! याव राजर राज्यदल्लि साधुगळु परिरक्षितरागिरुवरो अवरु ई लोकदल्लि संतोषदिंदिरुत्तारॆ मत्तु मरणानंतरवू अनंतकालदवरॆगॆ सद्गतियन्नु हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञां हि विषये येषां साधवः परिरक्षिताः।  
@@ -475,6 +559,11 @@ Taste is the essence of water. That is seized by the tongue. Soma, who resides i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नु मुंदॆ नानु धर्मद नियत लक्षणगळन्नु हेळुत्तेनॆ. अहिंसॆयु धर्मद लक्षण. हिंसॆयु अधर्मद लक्षण.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -510,6 +599,11 @@ Taste is the essence of water. That is seized by the tongue. Soma, who resides i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळ लक्षणवु प्रकाश. मनुष्यर लक्षणवु कर्म. आकाशद लक्षणवु शब्ध. वायुविन लक्षणवु स्पर्श.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शब्दलक्षणमाकाशं वायुस्तु स्पर्शलक्षणः ।  
@@ -534,6 +628,15 @@ Taste is the essence of water. That is seized by the tongue. Soma, who resides i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बॆळगुत्तिरुववुगळ लक्षण रूप मत्तु रसवु नीरिन लक्षण. सर्वभूतगळन्नु हॊत्तिरुव पृथ्विय लक्षणवु गंध.
+
+स्वरव्यंजनगळिंद कूडिद संस्कारयुक्त माते सत्यद लक्षण. मनस्सिन लक्षण चिंतॆ मत्तु निश्चयवु बुद्धिय लक्षण. [^bmr_14_043_43_3]
+
+[^bmr_14_043_43_3]: स्वरव्यंजनसंस्कारा भारती शब्धलक्षणा।   मनसो लक्षणं चिंता चिंतोक्ता बुद्धिलक्षणा।।   ऎंब पाठांतरविदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -560,6 +663,11 @@ Taste is the essence of water. That is seized by the tongue. Soma, who resides i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्सिनिंद आलोचिसुव विषयगळन्नु बुद्धियु इत्यर्थगॊळिसुत्तदॆ. बुद्धियु यावागलू निश्चयात्मकवादुदु मत्तु कार्यनिरतवादुदु ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -593,6 +701,13 @@ Taste is the essence of water. That is seized by the tongue. Soma, who resides i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ध्यान मत्तु अव्यक्ततॆ इवु साधुगळ महा लक्षणगळु. प्रवृत्तियु योगद मत्तु ज्ञानवु संन्यासद लक्षणगळु. [^bmr_14_043_43_4]
+
+[^bmr_14_043_43_4]: लक्षणं मनसो ध्यानमव्यक्तं साधुलक्षणम्।   अर्थात् मनस्सिन लक्षण ध्यान मत्तु बहिःप्रपंचक्कॆ तोरिसिकॊळ्ळदे इरुवुदे साधुपुरुषर लक्षण ऎंब पाठांतरविदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -633,6 +748,11 @@ Taste is the essence of water. That is seized by the tongue. Soma, who resides i
 The quality of a lighted body is colour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदुदरिंद बुद्धिवंतनु ज्ञानवन्नु पुरस्करिसि संन्यासग्रहण माडबेकु. ज्ञानसंयुक्त संन्यासियु द्वंद्वगळिंद अतीतनागि अज्ञान-मुप्पु-सावुगळन्नु दाटि परमसद्गतियन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संन्यासी ज्ञानसंयुक्तः प्राप्नोति परमां गतिम्।  
@@ -657,6 +777,11 @@ The quality of a lighted body is colour.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदूवरॆगॆ नानु लक्षणगळिंद कूडिद धर्मद कुरितु विधिवत्तागि हेळिदॆनु. इन्नु मुंदॆ याव याव गुणगळन्नु याव याव इंद्रियगळु ग्रहिसुत्तवॆ ऎन्नुवुदन्नु हेळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -694,6 +819,11 @@ The quality of a lighted body is colour.
 That is seized by the eye.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथ्वियल्लिरुव गंधवॆंब गुणवन्नु मूगु ग्रहिसुत्तदॆ. मूगिनल्लिरुव वायुवु गंधवन्नु तिळियलु सहायमाडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थिवो यस्तु गन्धो वै घ्राणेन हि स गृह्यते।  
@@ -724,6 +854,11 @@ That is seized by the eye.
 Aditya who always resides in the eye has been appointed in the perception of colour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आपद स्वाभाविक गुण रसवन्नु नालिगॆयु ग्रहिसुत्तदॆ. नालिगॆयल्लिरुव सोमनु रसज्ञानक्कॆ सहायमाडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपां धातू रसो नित्यं जिह्वया स तु गृह्यते।  
@@ -749,6 +884,11 @@ Aditya who always resides in the eye has been appointed in the perception of col
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ज्योतिय गुणवाद रूपवन्नु कण्णुगळु ग्रहिसुत्तवॆ. कण्णुगळल्लिरुव आदित्यनु रूपज्ञानदल्लि सहायमाडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्योतिषश्च गुणो रूपं चक्षुषा तच्च गृह्यते।  
@@ -772,6 +912,11 @@ Aditya who always resides in the eye has been appointed in the perception of col
 <details><summary>Ganguli</summary>
 
 Touch always appertains to the wind (as its quality). That is perceived by the skin. The wind that always resides in the skin has been appointed in apprehending touch. The quality of ether is sound. That is seized by the ear. All the quarters, which reside in the ear, have been appointed in apprehending sound. The quality of the mind is thought. That is seized by the understanding. The upholder of consciousness, residing in the heart, has been appointed in apprehending the mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये वायुविन गुण स्पर्शवन्नु चर्मवु तिळिदुकॊळ्ळुत्तदॆ. चर्मदल्लिरुव वायुवु स्पर्शज्ञानक्कॆ सहायमाडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -805,6 +950,11 @@ Touch always appertains to the wind (as its quality). That is perceived by the s
 The understanding is apprehended in the form of determination or certitude, and Mahat in the form of knowledge. The unperceived (Prakriti) has been, it is evident, appointed for the seizure of all things after certitude.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आकाशद गुण घोषवन्नु किविगळु ग्रहिसुत्तवॆ. किविगळल्लिरुव ऎल्ल दिग्देवतॆगळू शब्धज्ञानक्कॆ सहायमाडुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आकाशस्य गुणो ह्येष श्रोत्रेण च स गृह्यते।  
@@ -824,6 +974,11 @@ The understanding is apprehended in the form of determination or certitude, and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्सिन गुणवाद चिंतॆयन्नु प्रज्ञॆयु ग्रहिसुत्तदॆ. हृदयदल्लिरुव चेतनवु मनोज्ञानक्कॆ सहायमाडुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -853,6 +1008,13 @@ The understanding is apprehended in the form of determination or certitude, and 
 <details><summary>Ganguli</summary>
 
 There is no doubt in this.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निश्चयदिंद बुद्धि मत्तु ध्यानदिंद महत्तु ग्रहिसल्पडुत्तवॆ. ई निश्चय ग्रहणवु नित्यवू अव्यक्तवागिरुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल. [^bmr_14_043_43_5]
+
+[^bmr_14_043_43_5]: बुद्धिरध्यवसायेन ज्ञानेन च महांस्तथा।   अर्थात् निश्चयदिंद बुद्धि मत्तु ज्ञानदिंद महत्तु ग्रहिसल्पडुत्तवॆ ऎंब पाठांतरविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -885,6 +1047,11 @@ There is no doubt in this.
 The Kshetrajna which is eternal and is destitute of qualities as regards its essence, is incapable of being seized by symbols. Hence, the characteristic of the Kshetrajna, which is without symbols, is purely knowledge.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू निर्गुणात्मकनाद क्षेत्रज्ञनन्नु यावुदे रीतिय चिह्नॆ-लक्षणगळ मूलक तिळिदुकॊळ्ळलु साध्यविल्ल. आदुदरिंद केवल ज्ञानवे चिह्नारहितनाद क्षेत्रज्ञन लक्षणवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलिङ्गग्रहणो नित्यः क्षेत्रज्ञो निर्गुणात्मकः।  
@@ -913,6 +1080,11 @@ The Kshetrajna which is eternal and is destitute of qualities as regards its ess
 <details><summary>Ganguli</summary>
 
 The unmanifest resides in the symbol called Kshetra, and is that in which the qualities are produced and absorbed. I always see, know, and hear it (though) it is hidden.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गुणगळु हुट्टुव मत्तु लीनगॊळ्ळुव अव्यक्तवादुदन्ने क्षेत्रवॆंदु हेळुत्तारॆ. सदा नानु अदरल्लिये लीननागिद्दुकॊंडु अदन्नु नोडुत्तेनॆ, केळुत्तेनॆ मत्तु अरितुकॊळ्ळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -947,6 +1119,13 @@ The unmanifest resides in the symbol called Kshetra, and is that in which the qu
 Purusha knows it: therefore is he called Kshetrajna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषनु अदन्नु अरितुकॊंडिद्दानॆ. आदुदरिंद अवनिगॆ क्षेत्रज्ञनॆंदु हेळुत्तारॆ. हागॆये क्षेत्रज्ञनु गुणगळ ऎल्ल क्रियॆगळन्नू नोडुत्तिरुत्तानॆ.
+
+पुनः पुनः सृष्टिसल्पट्टु आदि-मध्य-अंत्यगळॆंब कट्टुगळिगॆ बंधितगॊंडिरुव आ अचेतन गुणगळिगॆ तम्म अरिवु इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरुषस्तद् विजानीते तस्मात् क्षेत्रज्ञ उच्यते।  
@@ -976,6 +1155,11 @@ Purusha knows it: therefore is he called Kshetrajna.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्षेत्रज्ञनल्लदे बेरॆ यावुदक्कू गुणगळ मत्तु गुणगळु हुट्टिसुव मत्तु अवुगळिगिंतलू अतीतवागिरुव परम महा सत्यवु तिळियुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न सत्यं विन्दते कश्चित् क्षेत्रज्ञस्त्वेव विन्दति।  
@@ -1004,6 +1188,13 @@ Purusha knows it: therefore is he called Kshetrajna.
 <details><summary>Ganguli</summary>
 
 The Kshetrajna perceives also the operations of the qualities and absence of their operations. The qualities, which are created repeatedly, do not know themselves, being unintelligent, as entities to be created and endued with a beginning, middle, and end. No one else attains, only the Kshetrajna attains, to that which is the highest and great and which transcend the qualities and those entities which are born of the qualities. Hence one who understands duties, casting off qualities and the understanding, and having his sins destroyed, and transcending the qualities, enters the Kshetrajna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद तत्त्ववन्नु तिळिदुकॊंडिरुववनु गुणगळन्नू अवुगळ क्रियॆगळन्नू परित्यजिसि दोषगळन्नु कळॆदुकॊंडु क्षेत्रज्ञनन्नु प्रवेशिसुत्तानॆ. [^bmr_14_043_43_6]
+
+[^bmr_14_043_43_6]: तस्माद्गुणांश्च सत्त्वं च परित्यज्येह धर्मवित्।   क्षीणदोषो गुणातीतः क्षेत्रज्ञं प्रविशत्यथ।।   अर्थात् आदुदरिंद पापगळन्नु कळॆदुकॊंड गुणातीत धर्मज्ञनु सत्त्ववन्नू मत्तु गुणगळन्नू परित्यजिसि शुद्धरूपनाद क्षेत्रज्ञनन्नु प्रवेशिसुत्तानॆ ऎंब पाठांतरविदॆ. [^bmr_14_043_43_7] यारिगू नमस्करिसदवनु मत्तु यार नमस्कारगळू बेकिल्लदवनु. [^bmr_14_043_43_8] स्वाहाकाररूपद यज्ञगळन्नु माडदे इरुववनु अथवा कर्मरहितनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1042,6 +1233,11 @@ The Kshetrajna perceives also the operations of the qualities and absence of the
 One that is free from all pairs of opposites, that never bends his head to any one, that is divested of Swaha, that is immovable, and homeless, is the Kshetrajna. He is the Supreme Lord."'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निर्द्वंद्वनू, निर्नमस्कारनू[^bmr_14_043_43_7], निःस्वधाकारनू[^bmr_14_043_43_8], अचलनू, मनॆयिल्लदवनू आद क्षेत्रज्ञने परम विभुवु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्द्वन्द्वो निर्नमस्कारो निःस्वाहाकार एव च।  
@@ -1051,6 +1247,11 @@ One that is free from all pairs of opposites, that never bends his head to any o
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 क्षेत्रज्ञ सुख-दुखादि द्वन्द्वोंसे रहित, किसीको नमस्कार न करनेवाला, स्वाहाकाररूप यज्ञादि कर्म न करनेवाला, अचल और अनिकेत है। वही महान् विभु है॥४२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अनुगीतायां गुरुशिष्यसंवाद ऎन्नुव नल्वत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "021 भीष्मके द्वारा द्रुपदक
 
 भीष्मके द्वारा द्रुपदके पुरोहितकी बातका समर्थन करते हुए अर्जुनकी प्रशंसा करना, इसके विरुद्ध कर्णके आक्षेपपूर्ण वचन तथा धृतराष्ट्रद्वारा भीष्मकी बातका समर्थन करते हुए दूतको सम्मानित करके विदा करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दूतनु हेळिदुदॆल्लवू सत्यवागिद्दरू अवनु ब्राह्मणनागिरुवुदरिंद मातु तीक्ष्णवागिदॆयॆंदू, अर्जुननन्नु ऎदुरिसुव समर्थरु यारू इल्लवॆंदु भीष्मनु सभॆयल्लि नुडिदुदु (1-7). अष्टरल्लिये कर्णनु मध्य मातनाडुत्ता ऒप्पंदवन्नु आदरिसदे पांडवरु बलवन्नु ऒट्टुगूडिसि राज्यवन्नु केळुत्तिद्दारॆंदू, आदरॆ दुर्योधननु बॆदरिकॆगॆ ऒळगागि ऒंदडि भूमियन्नू कॊडुवुदिल्लवॆंदू हेळुवुदु (8-15). भीष्मनु राधेयनन्नु अल्लगळॆदु दूतनु हेळिदुदन्नु समर्थिसलु धृतराष्ट्रनु आलोचिसि संजयनन्नु पांडवर बळि कळुहिसुत्तेनॆंदु हेळि दूतनन्नु सत्करिसि कळुहिसिदुदु (16-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "021 भीष्मके द्वारा द्रुपदक
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Having heard his words, Bhishma, senior in wisdom, and endued with great effulgence, paid honours to him, and then spoke words suitable to the occasion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवन आ मातन्नु केळि प्रज्ञावृद्ध, महाद्युति भीष्मनु अवनन्नु गौरविसि कालक्कॆ तक्कंतह ई मातुगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And he said, 'How fortunate that they are all well, with Krishna! How fortunate that they have procured aid, and that they are inclined to a virtuous course!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पांडवरॆल्लरू बांधवरॊंदिगॆ कुशलरागिद्दारॆंदरॆ ऒळ्ळॆयदे आयितु. ऒळ्ळॆयदायितु अवरिगॆ सहायवु दॊरकिदॆ. मत्तु अवरु धर्मनिरतरागिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या कुशलिनः सर्वे सह दामोदरेण ते।  
@@ -89,6 +104,11 @@ And he said, 'How fortunate that they are all well, with Krishna! How fortunate 
 How fortunate that those scions of Kuru's race desire peace with their cousins! There is no doubt that what thou hast said is true. Thy words, however, are exceedingly sharp,--the reason, I suppose, being that thou art a Brahmana. No doubt, the sons of Pandu were much harassed both here and in woods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒळ्ळॆयदायितु आ कुरुनंदरु तम्म भ्रातृगळॊंदिगॆ संधियन्नु बयसुत्तिद्दारॆ. ऒळ्ळॆयदायितु दामोदरनन्नू सेरि अवरु युद्धद मनस्सु माडुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या च संधिकामास्ते भ्रातरः कुरुनन्दनाः।  
@@ -108,6 +128,11 @@ How fortunate that those scions of Kuru's race desire peace with their cousins! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु हेळिदुदॆल्लवू सत्य ऎन्नुवुदरल्लि संशयविल्ल. आदरॆ निन्न मातुगळु अति तीक्ष्णवागिवॆ. नीनु ब्राह्मणनागिरुवुदे इदक्कॆ कारणवागिरबहुदॆंदु ननगन्निसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +159,11 @@ How fortunate that those scions of Kuru's race desire peace with their cousins! 
 No doubt, by law they are entitled to get all the property of their father. Arjuna, the son of Pritha, is strong trained in weapons, and is a great car-warrior.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरु इल्लि मत्तु वनदल्लि कष्टगळन्ननुभविसिदरु ऎन्नुवुदरल्लि संशयविल्ल. धर्मतः अवरु सर्व पितुर्धनवन्नू पडॆयबेकु ऎन्नुवुदरल्लू संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंशयं क्लेशितास्ते वने चेह च पाण्डवाः।  
@@ -157,6 +187,11 @@ No doubt, by law they are entitled to get all the property of their father. Arju
 <details><summary>Ganguli</summary>
 
 Who, in sooth, can withstand in battle Dhananjaya the son of Pandu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+किरीटी पार्थनु महाबलशालि, बलवंत मत्तु कृतास्त्र. यारुताने पांडुसुत धनंजयनन्नु युद्धदल्लि ऎदुरिसियारु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -190,6 +225,11 @@ Who, in sooth, can withstand in battle Dhananjaya the son of Pandu.
 Even the wielder himself of the thunderbolt cannot,--other bowmen are hardly worth mention. My belief is that he is a match for all the three worlds!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+साक्षात् वज्रधरनिगे साध्यविल्लदिरुवाग इन्नु इतर धनुष्पाणिगळेनु? मूरु लोकगळल्लियू समर्थरिल्ल ऎंदु नन्न अभिप्राय.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि वज्रधरः साक्षात् किमुतान्ये धनुर्भृतः।  
@@ -213,6 +253,11 @@ Even the wielder himself of the thunderbolt cannot,--other bowmen are hardly wor
 <details><summary>Ganguli</summary>
 
 And while Bhishma was thus speaking, Karna wrathfully and insolently interrupted his words, and looking at Duryodhana said, 'There is no creature in the world, O Brahmana, who is not informed of all these facts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हीगॆ मातन्नाडुत्तिरुवागले सिट्टिगॆद्द कर्णनु दुर्योधननन्नु नोडुत्ता मध्य मातनाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -243,6 +288,11 @@ And while Bhishma was thus speaking, Karna wrathfully and insolently interrupted
 <details><summary>Ganguli</summary>
 
 What is the good of repeating them again and again?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ब्रह्मन्! ई लोकदल्लि इदन्नु तिळियदे इरुववरु यारू इल्ल. पुनः पुनः नीनु अदन्ने एकॆ हेळुत्तिरुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -281,6 +331,11 @@ What is the good of repeating them again and again?
 On behalf of Duryodhana, Sakuni formerly won in game of dice. Yudhishthira, the son of Pandu went to the woods according to a stipulation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ दुर्योधननिगागि शकुनियु द्यूतदल्लि गॆद्दनु. ऒप्पंददंतॆ पांडुपुत्र युधिष्ठिरनु अरण्यक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनार्थे शकुनिर्द्यूते निर्जितवान् पुरा।  
@@ -304,6 +359,13 @@ On behalf of Duryodhana, Sakuni formerly won in game of dice. Yudhishthira, the 
 <details><summary>Ganguli</summary>
 
 He is now paying no regard to that stipulation, but confident of aid from the Matsyas and Panchalas, he wisheth to get back his ancestral throne.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ पार्थिवनु ईग आ ऒप्पंदवन्नु आदरिसदे[^bmr_05_021_21_1], मत्स्य मत्तु पांचालर बलवन्नु आश्रयिसि पित्रार्जित राज्यवन्नु इच्छिसुत्तानॆ.
+
+[^bmr_05_021_21_1]: अज्ञातवासवु मुगियुवुदरॊळगे अर्जुननन्नु कौरवरु गुरुतिसिदुदरिंद पांडवरु पुनः 12 वर्ष वनवास मत्तु 1 वर्ष अज्ञातवासवन्नु माडबेकॆंब ऒप्पंदवन्नु अवरु मुरिदरॆंब कर्णन वादवे इदु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -344,6 +406,11 @@ O learned man, Duryodhana would not yield even a single foot of land if thou app
 "Bhishma said, 'What is the use of thy talking, O Radha's son?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु बॆदरिकॆगॊळगागि ऒंदडि भूमियन्नू कॊडुवुदिल्ल. आदरॆ धर्मदंतादरॆ अवनु शत्रुविगॆ कूड इडी महियन्नु कॊट्टानु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनो भयाद् विद्वन् न दद्यात् पादमन्ततः।  
@@ -374,6 +441,11 @@ O learned man, Duryodhana would not yield even a single foot of land if thou app
 Thou shouldst remember that occasion when Pritha's son, single-handed, over-powered in battle six car-warriors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ अवरु पितृपितामहर राज्यवन्नु बयसुवरादरॆ, प्रतिज्ञॆमाडिदष्टु समय पुनः वनवासवन्नु नडॆसलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि काङ्क्षन्ति ते राज्यं पितृपैतामहं पुनः।  
@@ -394,6 +466,11 @@ Thou shouldst remember that occasion when Pritha's son, single-handed, over-powe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग दुर्योधनन आळ्विकॆयल्लि निर्भयरागि वासिसलि. केवल मूर्खतनदिंद अधर्मकार्यवन्नॆसगुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनस्याङ्के वर्तन्तामकुतोभयाः ।  
@@ -413,6 +490,11 @@ Thou shouldst remember that occasion when Pritha's son, single-handed, over-powe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ईग आ पांडवरु धर्मवन्नु तॊरॆदु युद्धवन्नु बयसुत्तिद्दारॆ. ई कुरुश्रेष्ठरन्नु ऎदुरिसुवाग नन्न ई मातन्नु स्मरिसिकॊळ्ळुत्तारॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -439,6 +521,11 @@ Thou shouldst remember that occasion when Pritha's son, single-handed, over-powe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राधेय! निन्न मातिन प्रयोजनवेनु? युद्धदल्लि पार्थनु ऒब्बने नम्म षड्रथरन्नु गॆद्दुदन्नु नीनु स्मरिसिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नु राधेय वाचा ते कर्म तत् स्मर्तुमर्हसि।  
@@ -463,6 +550,11 @@ _भीष्मजी बोले—_ राधानन्दन! तू ज�
 <details><summary>Ganguli</summary>
 
 If we do not act as this Brahmana hath said, to be sure, we shall be all slain by him in battle!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई ब्राह्मणनु हेळिदंतॆ नावु माडदे इद्दरॆ युद्धदल्लि अवनिंद हतरागुत्तेवॆ ऎन्नुवुदु निश्चित.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -496,6 +588,11 @@ If we do not act as this Brahmana hath said, to be sure, we shall be all slain b
 "Vaisampayana continued, 'Then Dhritarashtra pacified Bhishma with words of entreaty, rebuked the son of Radha, and spoke the following words, What Bhishma, Santanu's son, hath said is salutary for us, as also for the Pandavas, and likewise for the whole universe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग धृतराष्ट्रनु भीष्मनन्नु मॆच्चिसि राधेयनन्नु हळिदु संधिय ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रस्ततो भीष्ममनुमान्य प्रसाद्य च।  
@@ -515,6 +612,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“शांतनव भीष्मनु हेळिद मातु नमगॆ मत्तु पांडवरिगॆ नमस्कृत्यवादुदु. सर्व जगत्तिगू कूड इदु हितवादुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -539,6 +641,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 I shall, however, after deliberation, send Sanjaya to the sons of Pandu. So thou needst not wait. Go thou to the son of Pandu this very day.' The Kaurava chief then honoured Drupada's priest and sent him back to the Pandavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ आलोचिसि नानु संजयनन्नु पांडवर बळि कळुहिसुत्तेनॆ. नीनु इंदे तडमाडदे पांडवरल्लिगॆ हिंदिरुगु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -566,6 +673,11 @@ I shall, however, after deliberation, send Sanjaya to the sons of Pandu. So thou
 And summoning Sanjaya to the council-hall, he addressed him in the following words."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्यनु अवनन्नु सत्करिसि पांडवरल्लिगॆ कळुहिसिदनु. सभामध्यदल्लि संजयनन्नु करॆयिसि ई मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तं सत्कृत्य कौरव्यः प्रेषयामास पाण्डवान्।  
@@ -575,6 +687,13 @@ And summoning Sanjaya to the council-hall, he addressed him in the following wor
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर राजा धृतराष्ट्रने उन ब्राह्मणका सत्कार करके उन्हें पाण्डवोंके पास वापस भेजा और सभामें संजयको बुलाकर यह बात कही॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि उद्योग पर्वदल्लि पुरोहितयानदल्लि इप्पत्तॊंदनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि उद्योग पर्ववु।  
+इदूवरॆगिन ऒट्टु महापर्वगळु-4/18, उपपर्वगळु-49/100, अध्यायगळु-684/1995, श्लोकगळु-22286/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

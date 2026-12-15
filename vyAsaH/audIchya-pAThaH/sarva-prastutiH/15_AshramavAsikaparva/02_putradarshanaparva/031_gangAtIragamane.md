@@ -14,6 +14,11 @@ title_full = "031 व्यासजीके द्वारा धृतरा
 
 व्यासजीके द्वारा धृतराष्ट्र आदिके पूर्वजन्मका परिचय तथा उनके कहनेसे सब लोगोंका गङ्गा-तटपर जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युद्धदल्लि मडिदवरन्नु तोरिसुत्तेनॆंदु व्यासनु हेळिदुदु (1-18). जनस्तोमवु गंगातीरवन्नु सेरिदुदु (19-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "031 व्यासजीके द्वारा धृतरा
 <details><summary>Ganguli</summary>
 
 "Vyasa said, 'Blessed be thou, O Gandhari, thou shalt behold thy sons and brothers and friends and kinsmen along with thy sires this night like men risen from sleep.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: "भद्रे गांधारी! इंदु रात्रि नीनु निन्न मक्कळन्नू, सहोदररन्नू, मित्ररन्नू नोडुत्तीयॆ! निन्न सॊसॆयंदिरू कूड तम्म पतिगळॊंदिगॆ मलगि ऎद्दु बंदवरंतॆ काणुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _व्यासजीने कहा—_ भद्रे गान्धार
 Kunti also shall behold Karna, and she of Yadu's race shall behold her son Abhimanyu. Draupadi shall behold her five sons, her sires, and her brothers also. Even before ye had asked me, this was the thought in my mind. I entertained this purpose when I was urged to that effect by the king, by thee, O Gandhari, and by Kunti.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंतियु कर्णनन्नु नोडुत्ताळॆ. यादवी सुभद्रॆयु अभिमन्युवन्नु नोडुत्ताळॆ. द्रौपदियु ऐवरु पुत्ररन्नू, तंदॆयन्नू मत्तु सहोदररन्नू नोडुत्ताळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णं द्रक्ष्यति कुन्ती च सौभद्रं चापि यादवी।  
@@ -82,6 +97,11 @@ Kunti also shall behold Karna, and she of Yadu's race shall behold her son Abhim
 <details><summary>Ganguli</summary>
 
 Thou shouldst not grieve for those foremost of men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राज धृतराष्ट्र, नीनु मत्तु पृथॆयु नन्नन्नु केळुव मॊदले इदन्नु माडि तोरिसबेकॆंदु नन्न मनस्सिनल्लिद्दित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +129,11 @@ Thou shouldst not grieve for those foremost of men.
 They met with death in consequence of their devotion to the established practices of Kshatriyas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महात्मर कुरितागि नीनु शोकिसबारदु. आ ऎल्ल नरर्षभरू क्षत्रधर्मपरायणरागिद्दरु, मत्तु अवर धर्मक्कनुसारवागिये निधन हॊंदिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ते शोच्या महात्मानः सर्व एव नरर्षभाः।  
@@ -132,6 +157,11 @@ They met with death in consequence of their devotion to the established practice
 <details><summary>Ganguli</summary>
 
 O faultless one, the work of the gods could not but be accomplished. It was for accomplishing that object that those heroes came down on Earth. They were all portions of the deities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनिंदिते! सुरर कार्यवाद अदु अवश्यवागियू हागॆये आगबेकित्तु. अवरॆल्लरू देवतॆगळ अंशगळिंद भूमियमेलॆ अवतरिसिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -161,6 +191,11 @@ O faultless one, the work of the gods could not but be accomplished. It was for 
 Gandharvas and Apsaras, and Pisachas and Guhyakas and Rakshasas, many persons of great sanctity, many individuals crowned with success (of penances), celestial Rishis, deities and Danavas and heavenly Rishis of spotless character, met with death on the battle-field of Kurukshetra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुक्षेत्रद रणभूमियल्लि निधन हॊंदिद इवरु गंधर्वरू, अप्सरॆयरू, पिशाचरू, गुह्यरू, राक्षसरू, हागॆये पुण्यजनराद सिद्धरू, देवर्षिगळू, देवतॆगळू, दानवरू, मत्तु हागॆये अमल ब्रह्मर्षिगळू आगिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धर्वाप्सरसश्चैव पिशाचा गुह्यराक्षसाः ।  
@@ -188,6 +223,11 @@ Gandharvas and Apsaras, and Pisachas and Guhyakas and Rakshasas, many persons of
 It is heard that he that was the intelligent king of the Gandharvas, and named Dhritarashtra, took birth in the world of men as thy lord Dhritarashtra. Know that Pandu of unfading glory and distinguished above all others, sprung from the Maruts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनॆंदु ख्यातिहॊंदिद्द याव धीमान् गंधर्वराजनिद्दनो अवने मनुष्यलोकदल्लि निन्न पति धृतराष्ट्रनागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धर्वराजो यो धीमान् धृतराष्ट्र इति श्रुतः।  
@@ -211,6 +251,11 @@ It is heard that he that was the intelligent king of the Gandharvas, and named D
 <details><summary>Ganguli</summary>
 
 Kshattri and Yudhishthira are both portions of the deity of Righteousness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडुवु अत्यंत विशिष्ठवाद च्युतियिल्लद मरुद्गणवॆंदु तिळि. क्षत्त विदुर मत्तु ई राजा युधिष्ठिरनु धर्मन अंशगळागिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -238,6 +283,11 @@ Kshattri and Yudhishthira are both portions of the deity of Righteousness.
 Know that Duryodhana was Kali, and Sakuni was Dwapara. O thou of good features, know that Dussasana and others were all Rakshasas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु कलियॆंदू शकुनियु द्वापरनॆंदू तिळि. शुभदर्शनॆये! दुःशासनादिगळु राक्षसरॆंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कलिं दुर्योधनं विद्धि शकुनिं द्वापरं तथा।  
@@ -261,6 +311,11 @@ Know that Duryodhana was Kali, and Sakuni was Dwapara. O thou of good features, 
 <details><summary>Ganguli</summary>
 
 Bhimasena of great might, that chastiser of foes, is from the Maruts. Know that this Dhananjaya, the son of Pritha, is the ancient Rishi Nara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बलवंत अरिंदम भीमसेननु मरुद्गणगळिंद, ई पार्थ धनंजयनु ऋषि नरनॆंदू, हृषीकेशनु नारयणनॆंदू, मत्तु ई इब्बरु अवळिमक्कळु अश्विनियर अंशजरॆंदू तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -314,6 +369,13 @@ Hrishikesa is Narayana, and the twins are the Aswins. The foremost of heat-givin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शोभने! वैरवन्नु हुट्टिसलु मत्तु संघर्षवन्नुंटुमाडलु जनिसिद्द कर्णनु तन्न देहवन्ने ऎरडन्नागिसिकॊंड, सुडुववरल्लि श्रेष्ठनाद, लोकगळन्नु सुडुत्तिरुव आदित्यनॆंदु तिळि.
+
+षड्महारथरिंद हतनाद पांडवर मग सौभद्रनु योगदिंद ऎरडागि इल्लिगॆ बंद सोमनॆंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विधा कृत्वाऽऽत्मनो देहमादित्यं तपतां वरम्।  
@@ -337,6 +399,11 @@ Hrishikesa is Narayana, and the twins are the Aswins. The foremost of heat-givin
 <details><summary>Ganguli</summary>
 
 Dhrishtadyumna who sprung with Draupadi from the sacrificial fire, was an auspicious portion of the deity of fire. Sikhandin was a Rakshasa.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियॊडनॆ अग्नियिंद हुट्टिद धृष्टद्युम्ननु अग्निय शुभ अंशदवनु मत्तु शिखंडियु राक्षसनागिद्दनॆंदु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -364,6 +431,11 @@ Dhrishtadyumna who sprung with Draupadi from the sacrificial fire, was an auspic
 Know that Drona was a portion of Vrihaspati, and that Drona's son is born of a portion of Rudra. Know that Ganga's son Bhishma was one of the Vasus that became born as a human being.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु बृहस्पतिय अंशवॆंदू द्रौणि अश्वत्थामनु रुद्रजनॆंदू तिळि. गांगेय भीष्मनु मानुषत्ववन्नु पडॆद वसुवॆंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणं बृहस्पतेर्भागं विद्धि द्रौणिं च रुद्रजम्।  
@@ -383,6 +455,11 @@ Know that Drona was a portion of Vrihaspati, and that Drona's son is born of a p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञे! शोभने! हीगॆ ई देवतॆगळु मानुषत्ववन्नु पडॆदु कार्यगळु मुगिदनंतर पुनः स्वर्गक्कॆ तॆरळिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +484,11 @@ Know that Drona was a portion of Vrihaspati, and that Drona's son is born of a p
 <details><summary>Ganguli</summary>
 
 Thus, O thou of great wisdom, the deities had taken birth as human beings, and after having accomplished their purposes have gone back to Heaven. That sorrow which is in the hearts of you all, relating to the return of these to the other world, I shall today dispel.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परलोकद भयदिंदागि निम्मॆल्लर हृदयदल्लि बहुकाल नॆलॆसिरुव दुःखवन्नु इंदु नानु दूरीकरिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -438,6 +520,11 @@ Do you all go towards the Bhagirathi.--You will then behold all those that have 
 "Vaisampayana continued, 'All the persons there present, having heard the words of Vyasa, raised a loud leonine shout and then proceeded towards the Bhagirathi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीवॆल्लरू भागीरथी नदिय कडॆ हॊरडबेकु. अल्लि नानु रणांगणदल्लि मडिद अवरॆल्लरन्नू अन्यरन्नू तोरिसुत्तेनॆ.""
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे भवन्तो गच्छन्तु नदीं भागीरथीं प्रति।  
@@ -463,6 +550,11 @@ Do you all go towards the Bhagirathi.--You will then behold all those that have 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: "व्यासन ई मातन्नु केळि सर्व जनस्तोमवू महा सिंहनाददॊडनॆ गंगाभिमुखवागि हॊरटितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति व्यासस्य वचनं श्रुत्वा सर्वो जनस्तदा।  
@@ -486,6 +578,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 Dhritarashtra with all his ministers and the Pandavas, as also with all those foremost of Rishis and Gandharvas that had come there, set out as directed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवरॊंदिगॆ मत्तु अमात्यरॊंदिगॆ धृतराष्ट्रनू, अल्लि सेरिद्द मुनिशार्दूलरु मत्तु गंधर्वरन्नु कूडिकॊंडु हॊरटरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -513,6 +610,11 @@ Dhritarashtra with all his ministers and the Pandavas, as also with all those fo
 Arrived at the banks of Ganga, that sea of men took up their abode as pleased them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रमेण आ जनसागरवु गंगॆयन्नु सेरि अल्लि यथाप्रीतियागि यथासुखवागि बीडुबिट्टितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गङ्गां समासाद्य क्रमेण स जनार्णवः।  
@@ -532,6 +634,11 @@ Arrived at the banks of Ganga, that sea of men took up their abode as pleased th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धीमंत राजा युधिष्ठिरनु पांडवरॊडनॆ, तन्न अनुयायिगळिंदॊडगूडि, स्त्रीयरु मत्तु वृद्धरन्नु मुंदिरिसिकॊंडु इष्ट प्रदेशदल्लि बीडुबिट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -556,6 +663,11 @@ Arrived at the banks of Ganga, that sea of men took up their abode as pleased th
 <details><summary>Ganguli</summary>
 
 The king possessed of great intelligence, with the Pandavas, took up his abode in a desirable spot, along with the ladies and the aged ones of his household. They passed that day as if it were a whole year, waiting for the advent of the night when they would behold the deceased princes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मृतरागिद्द नृपरन्नु नोडलु रात्रियन्ने कायुत्तिद्द अवरिगॆ आ ऒंदु हगलू कूड नूरु वर्षगळंतॆ कळॆदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -583,6 +695,11 @@ The king possessed of great intelligence, with the Pandavas, took up his abode i
 The Sun then reached the sacred mountain in the west and all those persons, having bathed in the sacred stream, finished their evening rites."'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक रवियु पुण्यगिरिश्रेष्ठनन्नु सेरिद नंतर अवरॆल्लरू स्नानमाडि संध्यावंदनादि कर्मगळन्नॆसगिदरु."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ पुण्यं गिरिवरमस्तमभ्यगमद् रविः।  
@@ -592,6 +709,11 @@ The Sun then reached the sacred mountain in the west and all those persons, havi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर सूर्यदेव परम पवित्र अस्ताचलको जा पहुँचे। उस समय सब लोग स्नान करके सायंकालोचित संध्यावन्दन आदि कर्म करने लगे॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि आश्रमवासिकपर्वदल्लि पुत्रदर्शनपर्वदल्लि गंगातीरगमन ऎन्नुव मूवत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "223 इन्द्र और बलिका संवाद—�
 
 इन्द्र और बलिका संवाद—इन्द्रके आक्षेपयुक्त वचनोंका बलिके द्वारा कठोर प्रत्युत्तर
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राज्यवन्नु कळॆदुकॊंडु कत्तॆय रूपदल्लि शून्यगृहदल्लि वासिसुत्तिद्द बलिचक्रवर्तियन्नु इंद्रनु मूदलिसि मातनाडिसिदुदु (1-37).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "223 इन्द्र और बलिका संवाद—�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Tell me, O grandsire, by adopting what sort of intelligence may a monarch, who has been divested of prosperity and crushed by Time's heavy bludgeon, still live on this earth.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! कालदंडद हुडितक्कॆ पुडिपुडियागि राज्यवन्नु कळॆदुकॊंड महीपालनु याव बुद्धियिंद महियल्लि विचरिसबहुदु ऎन्नुवुदन्नु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _युधिष्ठिरने पूछा—_ पितामह! जो �
 "Bhishma said, 'In this connection is cited the old narrative of the discourse between Vasava and Virochana's son, Vali.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ई विषयदल्लि पुरातन इतिहासवाद वासव मत्तु बलि वैरोचनर संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -89,6 +104,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 One day Vasava, after having subjugated all the Asuras, repaired to the Grandsire and joining his hands bowed to him and enquired after the whereabouts of Vali.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व असुररन्नू बलियन्नू गॆद्दु वासवनु पितामहन बळिबंदु नमस्करिसि कृतांजलियागि केळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहमुपागम्य प्रणिपत्य कृताञ्जलिः ।  
@@ -108,6 +128,11 @@ One day Vasava, after having subjugated all the Asuras, repaired to the Grandsir
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ब्रह्मन्! ऎष्टु दानवन्नित्तरू यार बॊक्कसवु बरिदागुत्तिरलिल्लवो आ बलियन्नु नानु काणुत्तिल्ल. बलियु ऎल्लिरुवनॆंदु हेळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +158,11 @@ One day Vasava, after having subjugated all the Asuras, repaired to the Grandsir
 <details><summary>Ganguli</summary>
 
 Tell me, O Brahman, where I may now find that Vali whose wealth continued undiminished even though he used to give it away as lavishly as he wished. He was the god of wind. He was Varuna. He was Surya. He was Soma. He was Agni that used to warm all creatures. He became water (for the use of all). I do not find where he now is.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवने अस्तनागुत्तिद्दनु. अवने दिक्कुगळन्नु बॆळगिसुत्तिद्दनु. आलस्यरहितनागि अवनु यथाकालदल्लि मळॆगळन्नु सुरिसुत्तिद्दनु. आ बलियन्नु नानु काणदंतागिद्देनॆ. ब्रह्मन्! बलियु ऎल्लिरुवनॆंदु हेळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -166,6 +196,11 @@ Tell me, O Brahman, where I may now find that Vali whose wealth continued undimi
 <details><summary>Ganguli</summary>
 
 Indeed, O Brahman, tell me where I may find Vali now. Formerly, it was he who used to illumine all the points of the compass (as Surya) and to set (when evening came). Casting off idleness, it was he who used to pour rain upon all creatures at the proper season.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवने वायुवागिद्दनु. वरुणनू अवने आगिद्दनु. रवि मत्तु चंद्रमरू अवने आगिद्दनु. अवने अग्नियागि भूतगळन्नु सुडुत्तिद्दनु मत्तु पृथ्वियू अवने आगिद्दनु. आ बलियन्नु नानु काणुत्तिल्ल. ब्रह्मन्! बलियु ऎल्लिरुवनॆंदु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -209,6 +244,11 @@ I do not now see that Vali. Indeed, tell me, O Brahmana, where I may find that c
 "Brahman said, 'It is not becoming in thee, O Maghavat, to thus enquire after Vali now.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “मघवन्! नीनु हीगॆ केळुवुदु सरियल्ल. आदरू केळिदाग सुळ्ळन्नु हेळबारदु. आदुदरिंद निनगॆ बलियल्लिरुवनॆंदु हेळिबिडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतत् ते साधु मघवन् यदेनमनुपृच्छसि।  
@@ -232,6 +272,11 @@ _ब्रह्माजीने कहा—_ मघवन्! यह तु�
 <details><summary>Ganguli</summary>
 
 One should not, however, speak an untruth when one is questioned by another.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शचीपते! यावुदादरू ऒंदु शून्यगृहदल्लिरुव ऒंटॆ, हसु, कत्तॆ अथवा कुदुरॆ ई जातिय प्राणिगळल्लि श्रेष्ठवाद यावुदादरू ऒंदु बलि ऎंदु तिळि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -270,6 +315,11 @@ One should not, however, speak an untruth when one is questioned by another.
 For this reason, I shall tell thee the whereabouts of Vali. O lord of Sachi, Vali may now have taken his birth among camels or bulls or asses or horses, and having become the foremost of his species may now be staying in an empty apartment.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “ब्रह्मन्! शून्यागारदल्लिरुव बलियन्नु नानु भेटिमाडिदाग अवनन्नु नानु कॊल्लबेके अथवा कॊल्लबारदे ऎन्नुवुदन्नु ननगॆ उपदेशिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि स्म बलिना ब्रह्मन् शून्यागारे समेयिवान्।  
@@ -302,6 +352,11 @@ _इन्द्रने पूछा—_ ब्रह्मन्! यदि �
 "Brahman said, 'Do not, O Sakra, injure Vali, Vali does not deserve death. Thou shouldst, on the other hand, O Vasava, solicit instruction from him about morality, O Sakra, as thou pleasest.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “शक्र! बलियन्नु नीनु हिंसिसबारदु. बलियु वधार्हनल्ल. शक्र! वासव! नीनु अवनल्लि तत्त्वगळ कुरितु बेकाद्दन्नु केळबहुदु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा स्म शक्र बलिं हिंसीर्न बलिर्वधमर्हति।  
@@ -330,6 +385,11 @@ _ब्रह्माजीने कहा—_ इन्द्र! तुम �
 <details><summary>Ganguli</summary>
 
 "Bhishma continued, 'Thus addressed by the divine Creator, Indra roamed over the earth, seated on the back of Airavata and attended by circumstances of great splendour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भगवंतनु हीगॆ हेळलु महेंद्रनु ऐरावतद हॆगलन्नेरि श्रीयिंद आवृतनागि बलियन्नु हुडुकुत्ता संचरिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -364,6 +424,11 @@ _भीष्मजी कहते हैं—_ राजन्! भगवा�
 He succeeded in meeting with Vali, who, as the Creator had said, was living in an empty apartment clothed in the form of an ass.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवनु भगवंतनु हेळिद्दंतॆ शून्यागारवॊंदरल्लि वासिसुत्तिद्द कत्तॆय वेषदल्लिद्द बलियन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो ददर्श स बलिं खरवेषेण संवृतम्।  
@@ -394,6 +459,11 @@ He succeeded in meeting with Vali, who, as the Creator had said, was living in a
 "Sakra said, 'Thou art now, O Danava, born as an ass subsisting on chaff as thy food. This thy order of birth is certainly a low one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “दानव! नीनु कत्तॆय योनियन्नु पडॆदु धान्यद हॊट्टन्नु तिन्नुत्तिरुवॆ! इंतह अधम योनियल्लिद्दुकॊंडू नीनु शोकिसुत्तिरुवॆयो अथवा शोकिसुवुदिल्लवो?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 खरयोनिमनुप्राप्तस्तुषभक्षोऽसि दानव ।  
@@ -413,6 +483,13 @@ _इन्द्र बोले—_ दानव! तुम गदहेकी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलॆंदू नोडिरद निन्न ई अवस्थॆयन्नु नानु नोडुत्तिद्देनॆ[^bmr_12_216_216_1]. शत्रुगळ वशनागिद्दीयॆ. संपत्तु मत्तु मित्ररिंद विहीननागिद्दीयॆ. वीर्य-पराक्रमगळन्नु कळॆदुकॊंडिद्दीयॆ.
+
+[^bmr_12_216_216_1]: इदूवरॆगॆ नीनु नन्न कण्णिगे बिद्दिरलिल्ल (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -445,6 +522,11 @@ _इन्द्र बोले—_ दानव! तुम गदहेकी 
 Dost thou or dost thou not grieve for it? I see what I had never seen before, viz., thyself brought under the sway of thy enemies, divested of prosperity and friends, and shorn of energy and prowess. Formerly, thou used to make progress through the worlds with thy train consisting of thousands of vehicles and thousands of kinsmen, and to move along, scorching everybody with thy splendour and counting us as nought.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु नीनु निन्न सहस्र वाहनगळु मत्तु सजातीय बंधुगळिंद परिवृतनागि लोकगळन्नु तापगॊळिसुत्ता नम्मन्नु कडॆगाणिसि संचरिसुत्तिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् तद् यानसहस्रैस्त्वं ज्ञातिभिः परिवारितः।  
@@ -465,6 +547,11 @@ Dost thou or dost thou not grieve for it? I see what I had never seen before, vi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दैत्यरॆल्लरू निन्न मुखवन्ने नोडुत्ता निन्नदे शासदडियल्लिरुत्तिद्दरु. निन्न शासनदल्लि भूमियु कृषियिल्लदे पैरन्नु कॊडुत्तित्तु. आदरॆ इंदु नीनु व्यसनदल्लि सिलुकिद्दीयॆ. इदर कुरितु नीनु शोकिसुत्तिरुवॆयो अथवा शोकिसुत्तिल्लवो?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -498,6 +585,11 @@ Dost thou or dost thou not grieve for it? I see what I had never seen before, vi
 The Daityas, looking up to thee as their protector, lived under thy sway. Through thy power, the earth used to yield crops without waiting for tillage. Today, however, I behold thee overtaken by this dire calamity. Dost thou or dost thou not indulge in grief for this?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावाग नीनु समुद्रद पूर्वतीरदल्लि विविध भोगगळन्नु आस्वादिसुत्ता, निन्न कुटुंबदवरिगॆ ऐश्वर्यवन्नु हंचिकॊडुत्तिद्दॆयो आग निन्न मनस्सु हेगिद्दिरबहुदु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाऽऽतिष्ठः समुद्रस्य पूर्वकूले विलेलिहन् ॥ १८ ॥  
@@ -529,6 +621,11 @@ The Daityas, looking up to thee as their protector, lived under thy sway. Throug
 <details><summary>Ganguli</summary>
 
 When formerly thou usedst, with pride reflected in thy face, to divide on the eastern shores of the ocean thy vast wealth among thy kinsmen, what was the state of thy mind then? Formerly, for many years, when blazing with splendour, thou usedst to sport, thousands of celestial damsels used to dance before thee. All of them were adorned with garlands of lotuses and all had companions bright as gold. What, O lord of Danavas, was the state of thy mind then and what is it now? Thou hadst a very large umbrella made of gold and adorned with jewels and gems.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दानवेश्वर! नीनु अनेक वर्षगळ काल राज्यलक्ष्मियिंद सुशोभितनागि विहरिसुत्तिद्दॆ. आग कांचनप्रभॆय सहस्रारु देवांगनॆयरु – ऎल्लरू पद्ममालॆगळन्नु धरिसि – निन्न ऎदिरु नर्तिसुत्तिद्दरु. आग मत्तु ईग निन्न मनःस्थितियु हेगिरबहुदु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -566,6 +663,11 @@ When formerly thou usedst, with pride reflected in thy face, to divide on the ea
 Full two and forty thousand Gandharvas used in those days to dance before thee. In thy sacrifices thou hadst a stake that was very large and made entirely of gold. On such occasions thou wert to give away millions upon millions of kine. What, O Daitya, was the state of thy mind then? Formerly, engaged in sacrifice, thou hadst gone round the whole earth, following the rule of the hurling of the Samya: What was the state of thy mind then?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग महा सुवर्ण-मणिभूषित चत्रवु निन्न तलॆय मेलॆ कंगॊळिसुत्तित्तु. आरु साविर गंधर्वरु सप्तस्वरगळल्लि हाडुत्ता नर्तिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 छत्रं तवासीत् सुमहत् सौवर्णं रत्नभूषितम् ॥ २१ ॥  
@@ -592,6 +694,13 @@ Full two and forty thousand Gandharvas used in those days to dance before thee. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु यज्ञमाडुत्तिद्दाग दॊड्ड दॊड्ड सर्वकांचनमय यूपस्तंभविरुत्तित्तु. आग नीनु हत्तु-हत्तु कोटि हसुगळन्नु दानमाडुत्तिद्दॆ. [^bmr_12_216_216_2]
+
+[^bmr_12_216_216_2]: इदर नंतर ई ऒंदु अधिक श्लोकार्धविदॆ: अनंतरं सहस्रेण तदाऽऽसिद्दैत्य का मतिः।   (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +736,11 @@ Full two and forty thousand Gandharvas used in those days to dance before thee. 
 I do not now behold that golden jar of thine, nor that umbrella of thine, nor those fans.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नीनु शम्याक्षेपविधियिंद यज्ञमाडलु संकल्पिसि यज्ञद यजमाननागि अखंड भूमंडलवन्ने संचरिसिदॆ. आग निन्न हृदयदल्लि ऎंतह उत्साहविद्दित्तु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा च पृथिवीं सर्वां यजमानोऽनुपर्यगाः।  
@@ -656,6 +770,11 @@ I behold not also, O king of the Asuras, that garland of thine which was given t
 [^g12_12_223_7_n1]: The Burdwan translator renders the second line as "six thousand Gandharvas used to dance before thee seven kinds of dance."
 
 [^g12_12_223_7_n2]: Both the vernacular translators have misunderstood this verse. A samya is explained as a little wooden cane measuring about six and thirty fingers breadth in altitude. What Vali did was to go round the Earth (anuparyagah, i.e., parihrityagatavan) throwing or hurling a samya. When thrown from a particular point by a strong man, the samya clears a certain distance. This space is called a Devayajana. Vali went round the globe, performing sacrifices upon each such Devayajana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+असुराधिप! ईग निन्न बळि चिन्नद गिंडियन्नागली, चत्र-चामरगळन्नागली, ब्रह्मनु कॊट्टिद्द मालॆयन्नागली नानु काणुत्तिल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -733,6 +852,13 @@ _बलिने कहा—_ देवेश्वर! यहाँ तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बलियु हेळिदनु: “वासव! नीनु इंदु नन्नल्लि चिन्नद गिंडियन्नागली, चत्र-चामरगळन्नागली, ब्रह्मनु कॊट्टिद्द मालॆयन्नागली काणुत्तिल्ल. [^bmr_12_216_216_3]
+
+[^bmr_12_216_216_3]: दक्षिणात्यपाठदल्लि इदक्कॆ मॊदलु ई ऎरडु अधिक श्लोकगळिवॆ: भीष्म उवाच।   ततः प्रहस्य स बलिर्वासवेन समीरितम्।   निशम्य भावगंभीरं सुरराजमथाब्रवीत्।।   बलिरुवाच।   अहो हि तव बालिश्यमिह देवगणाधिप।   अयुक्तं देवराजस्य तव कष्टमिदं वचः।।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वं पश्यसि भृङ्गारं न च्छत्रं व्यजने न च।  
@@ -765,6 +891,11 @@ _बलिने कहा—_ देवेश्वर! यहाँ तुम�
 Thou seest not also my garland, that gift of the Grandsire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु केळिद ऎल्ल रत्नगळू गुहॆयल्लि सुरक्षितवागिवॆ. ननगॆ कालबंदॊदगिदाग नीनु अवुगळन्नु नोडुवॆयंतॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुहायां निहितानि त्वं मम रत्नानि पृच्छसि।  
@@ -791,6 +922,11 @@ Thou seest not also my garland, that gift of the Grandsire.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+समृद्धशालियागिरुव नीनु समृद्धियन्नु कळॆदुकॊंडिरुव नन्न ऎदिरु हीगॆ कॊच्चिकॊळ्ळुवुदु निन्न यशस्सु मत्तु कुलक्कॆ अनुरूपवागिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वेतदनुरूपं ते यशसो वा कुलस्य च।  
@@ -814,6 +950,11 @@ Thou seest not also my garland, that gift of the Grandsire.
 <details><summary>Ganguli</summary>
 
 Those precious possessions of mine about which thou askest are now buried in the darkness of a cave. When my time comes again, thou wilt surely behold them again. This conduct of thine, however, does not become thy fame or birth. Thyself in prosperity, thou desirest to mock me that am sunk in adversity. They that have acquired wisdom, and have won contentment therefrom, they that are of tranquil souls, that are virtuous and good among creatures, never grieve in misery nor rejoice in happiness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृतप्रज्ञ मत्तु ज्ञानतृप्त क्षमाशील संत मनीषिणरु दुःखबंदाग शोकिसुवुदिल्ल मत्तु वृद्धियागुत्तिरुवाग हर्षिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -841,6 +982,11 @@ Those precious possessions of mine about which thou askest are now buried in the
 Led, however, by a vulgar intelligence, thou indulgest in brag, O Purandara! When thou shalt become like me thou shalt not then indulge in speeches like these.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरंदर! नीनादरो अशुद्ध बुद्धियिंद आत्मप्रशंसॆमाडिकॊळ्ळुत्तिरुवॆ. नन्नदंतह स्थितियु निन्नदू आदाग नीनु ई रीति मातनाडुवुदिल्ल.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं तु प्राकृतया बुद्ध्या पुरन्दर विकत्थसे।  
@@ -850,6 +996,11 @@ Led, however, by a vulgar intelligence, thou indulgest in brag, O Purandara! Whe
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पुरन्दर! तुम अपनी अशुद्ध बुद्धिके कारण मेरे सामने आत्मप्रशंसा कर रहे हो। जब मेरी-जैसी स्थिति तुम्हारी भी हो जायगी, तब ऐसी बात नहीं बोल सकोगे॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि बलिवासवसंवाद ऎन्नुव इन्नूराहदिनारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

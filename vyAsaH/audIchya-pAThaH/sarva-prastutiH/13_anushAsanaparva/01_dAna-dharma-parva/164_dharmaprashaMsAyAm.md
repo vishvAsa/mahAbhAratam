@@ -14,6 +14,11 @@ title_full = "164 भीष्मका शुभाशुभ कर्मों
 
 भीष्मका शुभाशुभ कर्मोंको ही सुख-दुःखकी प्राप्तिमें कारण बताते हुए धर्मके अनुष्ठानपर जोर देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीष्मनु धर्मवन्नु प्रशंसिसिदुदु (1-9).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "164 भीष्मका शुभाशुभ कर्मों
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'If one does acts oneself that are good or causes others to accomplish them, one should then expect to attain to the merits of righteousness. Similarly, if one does acts oneself that are evil, and causes others to accomplish them, one should never expect to attain to the merits of righteousness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “सत्कार्य अथवा असत्कार्यवन्नु माडलि अथवा माडिसलि, सत्कृतियिंद ऒळ्ळॆयदागुवुदॆंब विश्वासवन्निट्टुकॊळ्ळबेकु मत्तु कॆट्ट कॆलसदिंद केडागुवुदिल्ल ऎंब विश्वासवन्निट्टुकॊळ्ळबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _भीष्मजीने कहा—_ बेटा! मनुष्य ज�
 At all times, it is Time that, entering the understandings of all creatures, sets them to acts of righteousness or unrighteousness, and then confer felicity or misery upon them. When a person, beholding the fruits of Righteousness, understands Righteousness to be superior, it is then that he inclines towards Righteousness and puts faith in it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समयवु प्राप्तवादाग कालवे निग्रह-अनुग्रहगळन्नु नीडि जीविगळ बुद्धियन्नु प्रवेशिसि धर्मार्थसाधनॆगळल्लि तॊडगिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काल एव सर्वकाले निग्रहानुग्रहौ ददत्।  
@@ -92,6 +107,11 @@ At all times, it is Time that, entering the understandings of all creatures, set
 <details><summary>Ganguli</summary>
 
 One, however, whose understanding is not firm, fails to put faith in it, As regards faith in Righteousness, it is this (and nothing else). To put faith in Righteousness is the indication of the wisdom of all persons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मार्थसारवाद बुद्धियिरुववनु धर्मात्मनॆंदु तोरिसिकॊडुत्तदॆ मत्तु अवनल्लि विश्वासवन्निडबेकु. दृढबुद्धियिल्लदिरुववन मेलॆ विश्वासवन्निडबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -130,6 +150,11 @@ One, however, whose understanding is not firm, fails to put faith in it, As rega
 One that is acquainted with both (i.e., what should be done and what should not be done), with a view to opportuneness, should, with care and devotion, achieve what is right. Those Righteous men who have in this life been blessed with affluence, acting of their own motion, take particular care of their souls so that they may not, in their next lives, have to take birth as persons with the attribute of Passion predominating in them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे जीविगळ प्राज्ञलक्षणवॆंदु तिळि. कालयुक्तनादवनु धर्म-अर्थ ऎरडक्कू योग्यवाद रीतियल्लि नडॆदुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावन्मात्रमेतद्धि भूतानां प्राज्ञलक्षणम् ।  
@@ -162,6 +187,13 @@ Time (which is the supreme disposer of all things) can never make Righteousness 
 One should, therefore, know that the soul which is righteous is certainly pure (i.e., freed from the element of evil and misery).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऐश्वर्यदिंद कूडिरुव नररन्नु नररु पूजिसुवंतॆ धार्मिकरु तम्मन्नु तावे पूजिसिकॊळ्ळुत्तारॆ. [^bmr_13_150_150_1]
+
+[^bmr_13_150_150_1]: प्रजायंते न राजसाः।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा ह्युपस्थितैश्वर्याः प्रजायन्ते न राजसाः।  
@@ -192,6 +224,11 @@ One should, therefore, know that the soul which is righteous is certainly pure (
 As regards Unrighteousness, it may be said that, even when of large proportions, it is incapable of even touching Righteousness which is always protected by Time and which shines like a blazing fire. These are the two results achieved by Righteousness, viz., the stainlessness of the soul and unsusceptibility of being touched by Unrighteousness. Verily, Righteousness is fraught with victory. Its effulgence is so great that it illumines the three worlds. A man of wisdom cannot catch hold of a sinful person and forcibly cause him to become righteous. When seriously urged to act righteously, the sinful only act with hypocrisy, impelled by fear. They that are righteous among the Sudras never betake themselves to such hypocrisy under the plea that persons of the Sudra order are not permitted to live according to any of the four prescribed modes. I shall tell thee particularly what the duties truly are of the four orders. So far as their bodies are concerned, the individuals belonging to all the four orders have the five primal elements for the constituent ingredients. Indeed, in this respect, they are all of the same substance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालवु ऎंदू अधर्मिगॆ धर्मद फलवन्नु कॊडुवुदिल्ल. आदुदरिंद धर्मचारिणियु विशुद्धात्मनॆंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्यधर्मतयाधर्मं दद्यात् कालः कथंचन।  
@@ -216,6 +253,11 @@ As regards Unrighteousness, it may be said that, even when of large proportions,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ अग्नियंतॆ प्रज्वलिसुत्तिरुव मत्तु सततवू कालनिंद परिरक्षितवागिरुव धर्मवन्नु अधर्मवु मुट्टलू कूड असमर्थवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +284,13 @@ As regards Unrighteousness, it may be said that, even when of large proportions,
 For all that, distinctions exist between them in respect of both practices relating to life or the world and the duties of righteousness.
 
 Notwithstanding these distinctions, sufficient liberty of action is left to them in consequence of which all individuals may attain to an equality of condition.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कालवु ई ऎरडन्नू माडुत्तदॆ. धर्मवु विजयप्रदवादुदु. मूरु लोकगळल्लियू धर्मवे बॆळकागिरुवुदु. [^bmr_13_150_150_2]
+
+[^bmr_13_150_150_2]: लोकानामालोकः कारणं (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -272,6 +321,15 @@ Notwithstanding these distinctions, sufficient liberty of action is left to them
 <details><summary>Ganguli</summary>
 
 The regions of felicity which represent the consequences or rewards of Righteousness are not eternal, for they are destined to come to an end. Righteousness, however, is eternal. When the cause is eternal, why is the effect not so? The answer to this is as follows. Only that Righteousness is eternal which is not promoted by the desire of fruit or reward. (That Righteous, however, which is prompted by the desire of reward, not eternal. Hence, the reward though undesired that attaches to the first kind of Righteousness, viz., attainment of identity with Brahman, is eternal. The reward, however, that attaches to that Righteousness prompted by desire of fruit. Heaven is not eternal). All men are equal in respect of their physical organism. All of them, again, are possessed of souls that are equal in respect of their nature. When dissolution comes, all else dissolve away.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि यारादरू प्राज्ञनु मनुष्यनन्नु कैहिडिदु धर्ममार्गक्कॆ कॊंडॊय्यबहुदु. अधर्मदिंदागुव भयवन्नु ऊहिसिकॊंडु अवनु धर्ममार्गक्कॆ बरबहुदु.” [^bmr_13_150_150_3] [^bmr_13_150_150_4]
+
+[^bmr_13_150_150_3]: न तु कश्चिन्नयेत्प्राज्ञो (भारत दर्शन).
+
+[^bmr_13_150_150_4]: उच्यमानस्तु धर्मेण धर्मलोकभयच्छले।।   (भारत दर्शन). भारत दर्शनदल्लि ई श्लोकद नंतर ई अध्यायदल्लि ७ अधिक श्लोकगळिवॆ: शूद्रोहं नाधिकारो मे चातुराश्रम्यसेवने।   इति विज्ञानमपरे नात्मन्युपदधत्युत।।  १०।।   पंचभूतशरीरणां सर्वेषां सदृशात्मानाम्।।  ।   ।  ११।।   लोकधर्मे च धर्मे च विशेषकरणं कृतम्।   यथैकत्वं पुनर्यांति प्राणिनस्तत्र विस्तरः।।  १२।।   अध्रुवो हि कथं लोकः स्मृतो धर्मः कथं ध्रुवः।   यत्रका लो ध्रुवस्तात तत्र धर्मः सनातनः।।   १३।।   सर्वेषां तुल्यदेहानां सर्वेषां सदृशात्मनाम्।   कालो धर्मेण संयुक्तः शेष एव स्वयं गुरुः।।   १४।।   एवं सति न दोषोऽस्ति भूतानां धर्मसेवने।   तिर्यग्योनावपि सतां लोक एव मतो गुरुः।।  १५ ।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -429,6 +487,11 @@ So also, it is seen that those creatures that belong to the intermediate orders 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ऐसी दशामें समस्त प्राणियोंके लिये पृथक्-पृथक् धर्म-सेवनमें कोई दोष नहीं है। तिर्यग्योनिमें पड़े हुए पशु-पक्षी आदि योनियोंके लिये भी यह लोक ही गुरु (कर्तव्याकर्तव्यका निर्देशक) है॥१५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि धर्मप्रशंसा ऎन्नुव नूराऐवत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

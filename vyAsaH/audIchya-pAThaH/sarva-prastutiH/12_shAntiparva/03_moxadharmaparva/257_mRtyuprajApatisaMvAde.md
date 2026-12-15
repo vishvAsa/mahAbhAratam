@@ -14,6 +14,11 @@ title_full = "257 महादेवजीकी प्रार्थनास�
 
 महादेवजीकी प्रार्थनासे ब्रह्माजीके द्वारा अपनी रोषाग्निका उपसंहार तथा मृत्युकी उत्पत्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+महादेवन प्रार्थनॆयंतॆ ब्रह्मन रोषाग्निय उपसंहार; मृत्युविन उत्पत्ति (1-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "257 महादेवजीकी प्रार्थनास�
 <details><summary>Ganguli</summary>
 
 "Sthanu said, 'Know, O lord, that my solicitations to thee are on behalf of the created beings of the universe. These beings have been created by thee. Do not be angry with them, O grandsire! By the fire born of thy energy, O illustrious one, all the created beings are being consumed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्थाणुवु हेळिदनु: “प्रभो! पितामह! नन्न ई कार्यवु प्रजॆगळ सृष्टिय कुरितागिये इदॆ. नीने सृष्टिसिरुव इवर मेलॆ कुपितनागबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -60,6 +70,11 @@ _महादेवजीने कहा—_ प्रभो! पिताम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देव! जगत्प्रभो! निन्न तेजोग्नियिंद प्रजॆगळु ऎल्लॆल्लियू सुट्टुहोगुत्तिद्दारॆ. अवरन्नु नोडि नन्नल्लि कारुण्यवुंटागिदॆ. अवर मेलॆ कुपितनागबेड.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +114,11 @@ Beholding them placed in such a plight, I am penetrated with compassion. Do not 
 "The lord of all created beings said, 'I am not angry, nor it is my wish that all the created beings should cease to exist. It is only for lightening the burthen of the earth that destruction is desirable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजापतियु हेळिदनु: “नानु अवर मेलॆ कुपितनागिल्ल. अवरॆल्लरू इरबारदॆंब बयकॆयू नन्नदल्ल. भूमिय भारवन्नु हगुरगॊळिसलु अवर संहारवन्नु बयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कुप्ये न च मे कामो न भवेयुः प्रजा इति।  
@@ -124,6 +144,11 @@ _प्रजापति ब्रह्माजी बोले—_ शिव
 The goddess Earth, afflicted with the weight of creatures, solicited me, O Mahadeva, for destroying them, especially as She seemed to sink under their burthen into the water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारदिंद आर्तळागिद्द ई देविये प्रजॆगळ संहारक्कागि नन्नन्नु प्रचोदिसिदळु. महादेव! भारदिंद इवळु नीरिनल्लि मुळुगिहोगुवुदरल्लिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इयं हि मां सदा देवी भारार्ता समचोदयत्।  
@@ -143,6 +168,11 @@ The goddess Earth, afflicted with the weight of creatures, solicited me, O Mahad
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बहुप्रकारवागि विचारिसिदरू नन्न बुद्धिगॆ वृद्धियागुत्तिरुव इवरन्नु संहरिसुव उपायवु हॊळॆयलिल्ल. आग क्रोधवु नन्नन्नु आवरिसितु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +204,11 @@ The goddess Earth, afflicted with the weight of creatures, solicited me, O Mahad
 When after exercising my intelligence for even a long while I could not hit upon the means by which to accomplish the destruction of this overgrown population, it was then that wrath took possession of my breast.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्थाणुवु हेळिदनु: “त्रिदशेश्वर! ई संहारदिंद प्रसीदनागु. क्रोधितनागबेड. ई स्थावर-जंगम प्रजॆगळन्नु विनाशगॊळिसबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संहारार्थं प्रसीदस्व मा क्रुधो विबुधेश्वर।  
@@ -199,6 +234,13 @@ _महादेवजीने कहा—_ देवेश्वर! सं�
 <details><summary>Ganguli</summary>
 
 "Sthanu said, 'Do not give way to wrath, O lord of the deities, with respect to this matter about the destruction of living creatures. Be gratified. Let not these mobile and immobile beings be destroyed. All tanks, all kinds of grass and herbs, all immobile beings, and all mobile creatures also of the four varieties, are being consumed. The whole universe is about to be denuded of beings. Be gratified, O divine lord! O thou of righteous heart, even this is the boon that I solicit at thy hands. If destroyed, these creatures would not come back. Therefore, let this energy of thine be neutralised by thy own energy. Actuated by compassion for all created beings find some means so that, O Grandsire, these living creatures may not burn. Oh, let not these living creatures perish with even their descendants thus destroyed. Thou hast appointed me as the presider over the consciousness of all living creatures, O lord of all the lords of the universe. All this mobile and immobile universe of life, O lord of the universe, hath sprung from thee. Pacifying thee, O god of gods, I beg of thee that living creatures may repeatedly come back into the world, undergoing repeated deaths.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जलाशयगळु, हुल्लिन मॆदॆगळु, स्थावरगळु मत्तु जंगमगळॆंब नाल्कु विधद भूतग्रामगळिवॆ.
+
+अवॆल्लवू भस्मीभूतवागुत्तिवॆ. जगत्तॆल्लवू मुळुगिहोगुत्तिदॆ. भगवन्! प्रसीदनागु. इदे नानु केळुव वरवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -231,6 +273,11 @@ _महादेवजीने कहा—_ देवेश्वर! सं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नष्टवाद ई प्रजॆगळु पुनः यावकारणक्कू हुट्टुवुदिल्ल. आदुदरिंद ई तेजस्सन्नु निन्नदे तेजस्सिनिंद हिंतॆगॆदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नष्टा न पुनरेष्यन्ति प्रजा ह्येताः कथंचन।  
@@ -250,6 +297,11 @@ _महादेवजीने कहा—_ देवेश्वर! सं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! प्रजॆगळ हितवन्नु बयसि, पुनः इवरु नाशवागदंतॆ मत्तु इवर संहार कार्यवु व्यवस्थितरीतियल्लि नडॆयुवंतॆ अन्य उपायवन्नु नीने योचिसु. लोकेश्वरेश्वर! अधिदैवनागि निन्निंद नियुक्तगॊळिसल्पट्टिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +348,11 @@ _महादेवजीने कहा—_ देवेश्वर! सं�
 "Narada continued, 'Hearing these words of Sthanu, the divine Brahman of restrained speech and mind himself suppressed that energy of his within his own heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जगन्नाथ! महादेव! स्थावर-जंगम जगत्तॆल्लवू निन्निंदले हुट्टिदॆ. निन्न प्रसाददिंद प्रजॆगळु सत्तु पुनः हुट्टुवंतागलि.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वद्भवं हि जगन्नाथ एतत् स्थावरजङ्गमम्।  
@@ -326,6 +383,11 @@ _महादेवजीने कहा—_ देवेश्वर! सं�
 Suppressing that fire that had been devastating the universe, the illustrious Brahman, adored of all, and possessed of illimitable puissance, then arranged for both birth and death in respect of all living creatures. After the Selfborn had withdrawn and suppressed that fire, there came out, from all the outlets of his body, a lady attired in robes of black and red, with black eyes, black palms, wearing a pair of excellent ear-rings, and adorned with celestial ornaments. Having sprung from Brahman's body, the lady took her station on his right.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “नियत मातु-मनस्सुगळुळ्ळ ब्रह्मदेवनु स्थाणुविन मातन्नु केळि तेजस्सन्नु हिंतॆगॆदुकॊंडु पुनः अदन्नु तन्नल्लिये लीनगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा तु वचनं देवः स्थाणोर्नियतवाङ्‌मनाः।  
@@ -345,6 +407,11 @@ _नारदजी कहते हैं—_ राजन्! महादे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग लोकपूजित प्रभु भगवाननु अग्नियन्नु उपसंहरिसि प्रवृत्ति-निवृत्तिगळन्नु कल्पिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -372,6 +439,11 @@ _नारदजी कहते हैं—_ राजन्! महादे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रोषदिंद उंटाद आ अग्नियन्नु अवनु उपसंहरिसलु आ महात्मन ऎल्ल अवयवगळिंद ऒंदु शक्तियु हॊरटु नारियागि प्रादुर्भविसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपसंहरतस्तस्य तमग्निं रोषजं तदा।  
@@ -395,6 +467,11 @@ _नारदजी कहते हैं—_ राजन्! महादे�
 <details><summary>Ganguli</summary>
 
 The two foremost of deities thereupon looked at her.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कप्पु मत्तु कॆंपु वस्त्रगळन्नुट्टिद्द, गुळिबिद्द रक्तनेत्रळागिद्द अवळु दिव्यकुंडलसंपन्नळागि दिव्याभरणभूषितळागिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -422,6 +499,11 @@ The two foremost of deities thereupon looked at her.
 Then, O king, the puissant Selfborn, the original cause of all the worlds, saluted her and said, 'O Death, slay these creatures of the universe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन अवयवगळिंद हॊरटु दक्षिण दिक्किनल्लि होगुत्तिद्द आ कन्यॆयन्नु इब्बरु विश्वेश्वर देवरू नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा विनिःसृत्य वै खेभ्यो दक्षिणामाश्रिता दिशम्।  
@@ -441,6 +523,11 @@ Then, O king, the puissant Selfborn, the original cause of all the worlds, salut
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महीपाल! आग लोकगळ आदि ईश्वरनु अवळन्नु मृत्युवॆंदु करॆदु ई प्रजॆगळन्नु संहरिसु ऎंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -465,6 +552,11 @@ Then, O king, the puissant Selfborn, the original cause of all the worlds, salut
 <details><summary>Ganguli</summary>
 
 Filled with anger and resolved to bring about the destruction of created beings, I have called thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“संहारबुद्धियिंद रोषगॊंडु निन्नन्नु चिंतिसिदॆनु. आदुदरिंद नीनु पंडितरु-मूर्खरु ऎन्नुव भेदभावविल्लदे ऎल्लरन्नू संहरिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -492,6 +584,11 @@ Filled with anger and resolved to bring about the destruction of created beings,
 Do thou, therefore, commence to destroy all creatures foolish or learned. O lady, slay all created beings without making exception in anybody's favour. At my command thou wilt win great prosperity.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भामिनि! नीनु यारन्नू बिडदे प्रजॆगळन्नु संहरिसु. नन्न नियोगदिंद नीनु परम श्रेयस्सन्नु पडॆयुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविशेषेण चैव त्वं प्रजाः संहर कामिनि।  
@@ -511,6 +608,11 @@ Do thou, therefore, commence to destroy all creatures foolish or learned. O lady
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हीगॆ हेळलु कमलमालिनी बालकि देवी मृत्युवु कण्णीरु सुरिसुत्ता दुःखितळागि चिंतामग्नळादळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -539,6 +641,11 @@ Thus addressed, the goddess, Death, adorned with a garland of lotuses, began to 
 [^g12_12_257_4_n1]: In the case of gods and Rishis, thinking and summoning are the same.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मानवर हितार्थक्कागि जनेश्वर ब्रह्मनु अवळ कण्णुगळिंद उदुरुत्तिद्द अश्रुबिंदुगळन्नु कॆळक्कॆ बीळलु बिडदे तन्न अंजलियल्लिये हिडिदुकॊंडनु. आग अवळु पुनः प्रार्थिसिदळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाणिभ्यां चैव जग्राह तान्यश्रूणि जनेश्वरः।  
@@ -548,6 +655,11 @@ Thus addressed, the goddess, Death, adorned with a garland of lotuses, began to 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब जनेश्वर ब्रह्माजीने मानवोंके हितके लिये अपने दोनों हाथोंमें मृत्युके आँसू ले लिये। फिर मृत्युने उनसे इस प्रकार प्रार्थना की॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि मृत्युप्रजापतिसंवाद ऎन्नुव इन्नूरानल्वत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

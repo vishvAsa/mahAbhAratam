@@ -25,6 +25,11 @@ title_full = "001 स्वर्गमें नारद और युधि�
 
 स्वर्गमें नारद और युधिष्ठिरकी बातचीत
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+स्वर्गदल्लि दुर्योधननन्नु कंडु सिट्टाद युधिष्ठिरनॊडनॆ नारदन संवाद (1-26).
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -67,6 +72,11 @@ Janamejaya said, "Having attained to Heaven, what regions were respectively atta
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “त्रिविष्टप स्वर्गवन्नु तलुपि नन्न पूर्वपितामह पांडवरु मत्तु धार्तराष्ट्ररु याव याव स्थानगळन्नु पडॆदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वर्गं त्रिविष्टपं प्राप्य मम पूर्वपितामहाः।  
@@ -91,6 +101,11 @@ _जनमेजयने पूछा—_ मुने! मेरे पूर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळलु बयसुत्तेनॆ. अद्भुतकर्मि व्यास महर्षिय प्रसाददिंद नीनु ऎल्लवन्नू तिळिदिद्दीयॆ ऎंदु ननगन्निसुत्तदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -122,6 +137,11 @@ _जनमेजयने पूछा—_ मुने! मेरे पूर�
 Vaishampayana said, "Listen now to what thy grandsires, Yudhishthira and others, did after having attained to Heaven, that place of the deities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “त्रिविष्टप स्वर्गवन्नु तलुपि निन्न पूर्वपितामह युधिष्ठिरने मॊदलादवरु एनु माडिदरॆन्नुवुदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वर्गं त्रिविष्टपं प्राप्य तव पूर्वपितामहाः।  
@@ -151,6 +171,11 @@ Arrived at Heaven, king Yudhishthira the just, beheld Duryodhana endued with pro
 "He loudly addressed his companions, saying, ‘I do not desire to share regions of felicity with Duryodhana who was stained by cupidity and possessed of little foresight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मराज युधिष्ठिरनु त्रिविष्टप स्वर्गवन्नु तलुपि अल्लि दुर्योधननु राजकळॆयिंद, आदित्यनंतॆ प्रकाशिसुत्ता वीरन विजृंभणॆयिंद, पुण्यकर्मि साध्यरु मत्तु देवतॆगळॊंदिगॆ आसनदल्लि कुळितिरुवुदन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वर्गं त्रिविष्टपं प्राप्य धर्मराजो युधिष्ठिरः।  
@@ -176,6 +201,11 @@ Arrived at Heaven, king Yudhishthira the just, beheld Duryodhana endued with pro
 <details><summary>Ganguli</summary>
 
 It was for him that friends, and kinsmen, over the whole Earth were slaughtered by us whom he had afflicted greatly in the deep forest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि दुर्योधननन्नु नोडि सहिसिकॊळ्ळलारदे युधिष्ठिरनु सुयोधननु कंडॊडनॆये तिरुगि जोराद ध्वनियल्लि कूगि हेळिदनु: “नानु दुर्योधननॊंदिगॆ ई लोकगळन्नु अनुभविसलु बयसुवुदिल्ल. मुंदालोचनॆयिल्लद ई लुब्धनु माडिद कर्मगळिंदागि भूमिय सर्व सुहृदयरू बांधवरू नम्मिंद हिंसॆगॊळपट्टु हतरादरु. इवनिंदागिये हिंदॆ नावु महावनदल्लि अनेक कष्टगळन्नु अनुभविसिदॆवु. इवनिंदागि नम्म सुंदर पत्नि धर्मचारिणी पांचालि द्रौपदियू कूड सभामध्यदल्लि गुरुसन्निधियल्लि कष्टगळिगीडादळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -262,6 +292,11 @@ It was for him that the virtuous princess of Pancala, Draupadi of faultless feat
 Ye gods, I have no desire to even behold Suyodhana. I wish to go there where my brothers are.’
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळे! निमगॆ मंगळवागलि! नानु सुयोधननन्नु नोडलु बयसुवुदिल्ल. नन्न सहोदररिरुवल्लिगॆ होगलु बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्ति देवा न मे कामः सुयोधनमुदीक्षितुम्।  
@@ -285,6 +320,11 @@ Ye gods, I have no desire to even behold Suyodhana. I wish to go there where my 
 <details><summary>Ganguli</summary>
 
 "Narada, smiling, told him, ‘It should not be so, O king of kings. While residing in Heaven, all enmities cease.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“हागॆ हेळबेड!” ऎंदु नारदनु नगुत्ता हेळिदनु. “राजेंद्र! ईग निन्न निवासस्थानवाद ई स्वर्गदल्लि विरुद्धवु नाशवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -317,6 +357,11 @@ Ye gods, I have no desire to even behold Suyodhana. I wish to go there where my 
 O mighty-armed Yudhishthira, do not say so about king Duryodhana. Hear my words. Here is king Duryodhana. He is worshipped with the gods by those righteous men and those foremost of kings who are now denizens of Heaven. By causing his body to be poured as a libation on the fire of battle, he has obtained the end that consists in attainment of the region for heroes. You and your brothers, who were veritable gods on Earth, were always persecuted by this one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! युधिष्ठिर! नीनु दुर्योधनन कुरितु अंथह मातुगळन्नाडबारदु. नन्न मातन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिर महाबाहो मैवं वोचः कथंचन।  
@@ -336,6 +381,11 @@ O mighty-armed Yudhishthira, do not say so about king Duryodhana. Hear my words.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लि राजा दुर्योधननु त्रिदशरॊंदिगॆ मत्तु स्वर्गवासी इतर साधु राजप्रवररॊंदिगॆ गौरविसल्पडुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -372,6 +422,13 @@ Yet through his observance of Kshatriya practices he has attained to this region
 "‘O son, thou shouldst not bear in mind the woes inflicted on thee on account of the match at dice. It behoveth thee not to remember the afflictions of Draupadi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि तन्न देहवन्नु आहुतियन्नागित्तु अवनु वीरलोकगतियन्नु पडॆदनु. हागॆये युद्धदल्लि समाहितरागिद्द ऎल्लरू सुरसमरागिद्दारॆ.
+
+महाभयवॊदगिदागलू निर्भयनागि क्षत्रधर्मवन्नु पालिसिद आ पृथिवीपतियु ई स्थानवन्नु पडॆदिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वीरलोकगतिः प्राप्ता युद्धे हुत्वाऽऽत्मनस्तनुम्।  
@@ -406,6 +463,11 @@ Yet through his observance of Kshatriya practices he has attained to this region
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मगने! द्यूतदिंदुंटादवुगळन्नु निन्न मनस्सिगॆ तॆगॆदुकॊळ्ळबारदु. द्रौपदिगुंटाद परिक्लेशगळ कुरितू नीनु चिंतिसबारदु. द्यूतद कारणदिंदागि संग्रामदल्लि मत्तु इतर संदर्भगळल्लि आद परिक्लेशगळन्नु इल्लि नीनु मरॆतुबिडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +514,11 @@ It behoveth thee not to remember the other woes which were yours in consequence 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनुजाधिप! यथान्यायवागि राजा दुर्योधननन्नु भेटिमाडु. इदु स्वर्ग; इल्लि वैरिगळ्यारू इल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समागच्छ यथान्यायं राज्ञा दुर्योधनेन वै।  
@@ -477,6 +544,11 @@ It behoveth thee not to remember the other woes which were yours in consequence 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हीगॆ हेळलु मेधावी कुरुराज युधिष्ठिरनु तन्न तम्मंदिर कुरितु प्रश्निसुत्ता इंतॆंदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -509,6 +581,11 @@ It behoveth thee not to remember the other woes which were yours in consequence 
 Do thou meet Duryodhana now according to the ordinances of polite intercourse. This is Heaven, O lord of men. There can be no enmities here.’
 
 "Though thus addressed by Narada, the Kuru king Yudhishthira, endued with great intelligence, enquired about his brothers and said, ‘If these eternal regions reserved for heroes be Duryodhana’s, that unrighteous and sinful wight, that man who was the destroyer of friends and of the whole world, that man for whose sake the entire Earth was devastated with all her horses and elephants and human beings, that wight for whose sake we were burnt with wrath in thinking of how best we might remedy our wrongs, I desire to see what regions have been attained by those high-souled heroes, my brothers of high vows, steady achievers of promises, truthful in speech, and distinguished for courage.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“यार कृत्यदिंदागि  भूमिय राजरॆल्लरू तम्म आनॆ-रथगळॊंदिगॆ नष्टरागि होदरो मत्तु नावु वैर-सेडुगळ सिट्टिनिंद सुडुत्तिद्दॆवो आ अधर्मि, पापि मत्तु तन्न सुहृदयरन्नु नोयिसिद दुर्योधनने सनातन वीरलोकगळिगॆ बंदिद्दानॆंदरॆ वीर-महात्म-महाव्रत-सत्यप्रतिज्ञ-सत्यवादि-लोकशूरराद नन्न तम्मंदिरु ऎल्लिद्दारॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -563,6 +640,13 @@ Do thou meet Duryodhana now according to the ordinances of polite intercourse. T
 The high-souled Karna, the son of Kunti, incapable of being baffled in battle, Dhrishtadyumna, Satyaki, the sons of Dhrishtadyumna and those other Kshatriyas who met with death in the observance of Kshatriya practices, where are those lords of Earth, O Brahmana? I do not see them here, O Narada. I desire to see, O Narada, Virata and Drupada and the other great Kshatriyas headed by Dhrishtaketu, as also Shikhandi, the Pancala prince, the sons of Draupadi, and Abhimanyu, irresistible in battle.’
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग अवरिगॆ याव लोकगळु दॊरकिवॆ? अवुगळन्नु नोडलु बयसुत्तेनॆ. क्षत्रधर्मदंतॆ शस्त्रगळिंद मृत्युवन्नु पडॆद महात्म कौंतेय सत्यसंगर कर्ण, धृष्टद्युम्न, सात्यकि मत्तु धृष्टद्युम्नन मक्कळन्नु नोडलु बयसुत्तेनॆ.
+
+ब्रह्मन्! नारद! अवरु ऎल्लिद्दारॆ? इल्लि काणुत्तिल्लवल्ल! नारद! विराट, द्रुपद, धृष्टकेतु, पांचल्य शिखंडि, ऎल्ल द्रौपदेयरु, मत्तु दुर्धर्ष अभिमन्यु इवरन्नु नोडलु बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नं सात्यकिं च धृष्टद्युम्नस्य चात्मजान्।  
@@ -576,6 +660,11 @@ The high-souled Karna, the son of Kunti, incapable of being baffled in battle, D
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘धृष्टद्युम्न, सात्यकि तथा धृष्टद्युम्नके पुत्रोंको भी देखना चाहता हूँ। ब्रह्मन्! नारदजी! जो भूपाल क्षत्रियधर्मके अनुसार शस्त्रोंद्वारा वधको प्राप्त हुए हैं, वे कहाँ हैं? मैं इन राजाओंको यहाँ नहीं देखता हूँ। मैं इन समस्त राजाओंसे मिलना चाहता हूँ। विराट, द्रुपद, धृष्टकेतु आदि पाञ्चालराजकुमार शिखण्डी, द्रौपदीके सभी पुत्रों तथा दुर्धर्ष वीर अभिमन्युको भी मैं देखना चाहता हूँ”॥२४—२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि स्वर्गारोहणपर्वदल्लि स्वर्गे नारदयुधिष्ठिरसंवाद ऎन्नुव मॊदलने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

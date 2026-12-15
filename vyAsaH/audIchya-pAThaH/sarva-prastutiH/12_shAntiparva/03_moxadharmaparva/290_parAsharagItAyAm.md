@@ -14,6 +14,11 @@ title_full = "290 पराशरगीताका आरम्भ—परा�
 
 पराशरगीताका आरम्भ—पराशर मुनिका राजा जनकको कल्याणकी प्राप्तिके साधनका उपदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पराशरगीतॆय प्रारंभ: पराशर मुनियु जनकराजनिगॆ श्रेयःप्राप्तिय साधनगळन्नु उपदेशिसिदुदु (1-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "290 पराशरगीताका आरम्भ—परा�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'This curiosity, O sire, is always dwelling in my mind. O grandsire of the Kurus, I desire to hear everything about it from thee. Why was the celestial Rishi, the high-souled Usanas, called also Kavi engaged in doing what was agreeable to the Asuras and disagreeable to the deities? Why was he engaged in diminishing the energy of the deities?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “महाबाहो! पितामह! इन्नु मुंदॆ ननगॆ यावुदु श्रेयस्करवो अदर कुरितु हेळु. निन्न अमृतसमान मातुगळिंद नानिन्नू तृप्तनागिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _युधिष्ठिरने कहा—_ महाबाहु पित
 <details><summary>Ganguli</summary>
 
 Why were the Danavas always engaged in hostilities with the foremost of the deities? Possessed of the splendour of an immortal, for what reason did Usanas obtain the name of Sukra? How also did he acquire such superior excellence?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषसत्तम! पुरुषनु याव शुभकर्मवन्नु माडि इहदल्लि मत्तु परदल्लि परम श्रेयस्सन्नु पडॆदुकॊळ्ळुत्तानॆ? अदर कुरितु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -100,6 +115,11 @@ Tell me all about these things. Though possessed of great energy, why does he no
 "Bhishma said, 'Listen, O king, with attention to all this as it occurred actually.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ई विषयदल्लि हिंदॆ महायशस्वि नृप जनकनु महात्म पराशरनु प्रश्निसिदुदन्नु निनगॆ हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ते वर्तयिष्यामि यथापूर्वं महायशाः।  
@@ -125,6 +145,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 O sinless one, I shall narrate these matters to thee as I have heard and understood them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ई लोकदल्लियू परलोकदल्लियू सकलभूतगळिगू श्रेयस्करवादुदु यावुदु? याव मार्गवु स्वीकरिसलु योग्यवु? ई विषयवन्नु ननगॆ हेळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं श्रेयः सर्वभूतानामस्मिंल्लोके परत्र च।  
@@ -148,6 +173,11 @@ O sinless one, I shall narrate these matters to thee as I have heard and underst
 <details><summary>Ganguli</summary>
 
 Of firm vows and honoured by all, Usanas, that descendant of Bhrigu's race, became engaged in doing what was disagreeable to the deities for an adequate cause.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग नृपतिगॆ अनुग्रहिसबेकॆंब मनस्सिनिंद तपोयुक्त सर्वधर्मविधानविदु मुनि पराशरनु इंतॆंदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -180,6 +210,11 @@ Of firm vows and honoured by all, Usanas, that descendant of Bhrigu's race, beca
 The royal Kuvera, the chief of the Yakshas and the Rakshasas, is the lord of the treasury of Indra, that master of the universe. The great ascetic Usanas, crowned with Yoga-success, entered the person of Kuvera, and depriving the lord of treasures of his liberty by means of Yoga, robbed him of all his wealth. Seeing his wealth taken away from him, the lord of treasures became highly displeased. Filled with anxiety, and his wrath also being excited, he went to that foremost of gods, viz., Mahadeva. Kuvera, represented the matter unto Siva of immeasurable energy, that first of gods, fierce and amiable, and possessed of various forms. And he said, 'Usanas, having spiritualised himself by Yoga entered my form and depriving myself of liberty, has taken away all my wealth. Having by Yoga entered my body he has again left it.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“मनीषिणरु हेळुवंतॆ धर्मदंतॆ नडॆदुकॊळ्ळुवुदे इह मत्तु पर लोकगळल्लि श्रेयस्करवु. अदक्किंतलू श्रेयस्करवादुदु बेरॆ इल्ल ऎंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्म एव कृतः श्रेयानिह लोके परत्र च।  
@@ -203,6 +238,11 @@ _पराशरजीने कहा—_ राजन्! जैसा कि 
 <details><summary>Ganguli</summary>
 
 Hearing these words, Maheswara of supreme Yoga-powers became filled with rage. His eyes, O king, became blood-red, and taking up his lance he waited (ready to strike down Usanas).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृपसत्तम! धर्मवन्नु आश्रयिसिद मनुष्यनु स्वर्गलोकदल्लियू मॆरॆयुत्तानॆ. वेदगळु देहिगळिगॆ धर्मात्मक कर्मगळन्नु विहिसिवॆ. ऎल्ल आश्रमिगळू वेदोक्त कर्मविधिगळन्ने अनुसरिसि स्वकर्मगळल्लि निरतरागिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -248,6 +288,15 @@ Hearing these words, Maheswara of supreme Yoga-powers became filled with rage. H
 Indeed, having taken up that foremost of weapons, the great god began to say, 'Where is he?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! लोकयात्रॆगागि नाल्कु विधगळन्नु विधिसिद्दारॆ[^bmr_12_279_279_1]. इदन्नु अनुसरिसिकॊंडु होदरॆ मनुष्यरु तम्म कामगळन्नु पूरैसिकॊळ्ळुत्तारॆ[^bmr_12_279_279_2].
+
+[^bmr_12_279_279_1]: इवु नाल्कु वर्णगळिगॆ संबधिसिद जीविकॆय नाल्कु विधानगळु: ब्राह्मणनिगॆ प्रतिग्रह, राजनिगॆ करादान, वैश्यनिगॆ कृष्यादिगळु मत्तु शूद्रनिगॆ सेवॆ. (भारत दर्शन)
+
+[^bmr_12_279_279_2]: मनुष्यरु इवे नाल्कु जीवॆकॆगळन्नु आश्रयिसिरुत्तारॆ. आ जीविकॆयु दैवेच्छॆयिंद नडॆयुत्तदॆ. (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्विधा हि लोकेऽस्मिन् यात्रा तात विधीयते।  
@@ -267,6 +316,13 @@ Indeed, having taken up that foremost of weapons, the great god began to say, 'W
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुकृत मत्तु असुकृत कर्मगळन्नॆसगि विविध क्रमगळिंद अवरु तम्म तम्म फलगळन्नु पडॆदुकॊळ्ळुतारॆ. अनेक रीतिगळल्लि भूतगळन्नु ऐदु विधगळल्लि विंगडिसिद्दारॆ[^bmr_12_279_279_3].
+
+[^bmr_12_279_279_3]: लोकदल्लि पंचभूतगळिंद निर्मितवागिरुव मनुष्यनु नानाप्रकारद क्रमगळिंद पुण्यापुण्यकर्मगळन्नु माडुत्ता अवुगळिगॆ तक्कंतॆ नानागतिगळन्नु हॊंदुत्तानॆ. (भारत दर्शन) नाना प्रकारद क्रमगळिंद पुण्य मत्तु पापकर्मगळन्नु माडि पंचत्ववन्नु पडॆद अर्थात् स्थूलशरीरवन्नु त्यागमाडिद प्राणिगॆ दॊरॆयुव गतियु नानाप्रकारद्दु ऎंदु हेळिद्दारॆ. (गीता प्रॆस्) They perform good and bad deeds and attain their respective ends. In different ways, creatrues are divided into five elements. (Bibek Debroy)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -291,6 +347,13 @@ Indeed, having taken up that foremost of weapons, the great god began to say, 'W
 <details><summary>Ganguli</summary>
 
 Where is he?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चिन्नद अथवा बॆळ्ळिय पात्रॆयु हॊळॆयुवंतॆ पूर्वकर्मवशनाद जंतुवु अदक्कॆष्टु हॊळपिदॆयो अष्टे हॊळॆयुत्तदॆ[^bmr_12_279_279_4].
+
+[^bmr_12_279_279_4]: ताम्रवे मॊदलाद पात्रॆगळ मेलॆ बॆळ्ळिय अथवा चिन्नद गिलावन्नु हाकिदरॆ अवु बॆळ्ळि अथवा चिन्नद पात्रॆगळंतॆये हेगॆ काणुववो हागॆ पूर्वजन्मदल्लि माडिद शुभाशुभकर्मगळ फलगळिगॆ वशीभूत प्राणियु आ कर्मफलदिंद आवरिसल्पट्टवनागि पुण्यवंतनागि अथवा पापिष्ठनागि काणिसिकॊळ्ळुत्तानॆ. (भारत दर्शन/गीता प्रॆस्) Just as a golden or sliver vessel reflects the sheen of the metal, creatures are bound down by the acts that they have performed earlier. (Bibek Debroy)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -319,6 +382,11 @@ Where is he?'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बीजविल्लदे यावुदू अंकुरिसुवुदिल्ल. एनन्नू माडदे सुखवु दॊरॆयुवुदिल्ल. सुकृत नररु मरणानंतर सुखवन्नु पडॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाबीजाज्जायते किंचिन्नाकृत्वा सुखमेधते ।  
@@ -344,6 +412,13 @@ Where is he?'
 Meanwhile, Usanas, having ascertained the purpose of Mahadeva (through Yoga-power) from a distance, waited in silence. Indeed, having ascertained the fact of the wrath of the high-souled Maheswara of superior Yoga-power, the puissant Usanas began to reflect as to whether he should go to Maheswara or fly away or remain where he was. Thinking, with the aid of his severe penances, of the high-souled Mahadeva, Usanas of soul crowned with Yoga-success, placed himself on the point of Mahadeva's lance. The bow-armed Rudra, understanding that Usanas, whose penances had become successful and who had converted himself into the form of pure Knowledge, was staying at the point of his lance (and finding that he was unable to hurl the lance at one who was upon it), bent that weapon with hand. When the fierce-armed and puissant Mahadeva of immeasurable energy had thus bent his lance (into the form of a bow), that weapon came to be called from that time by the name of Pinaka. The lord of Uma, beholding Bhargava thus brought upon the palm of his hand, opened his mouth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! इदरल्लि नानु याव दैववन्नू दैवद साधनवन्नू काणुत्तिल्ल. देव-गंधर्व-दानवरु स्वभावतः संसिद्धरु[^bmr_12_279_279_5].
+
+[^bmr_12_279_279_5]: भारत दर्शन/गीता प्रॆस् गळल्लि इदु नास्तिकर मतवॆंदु अनुवादिसिद्दारॆ. I do not see any destiny in this, nor any action on the part of the gods. Gods, gandharvas and danavas become what they are because of their natures. (Bibek Debroy)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवं तात न पश्यामि नास्ति दैवस्य साधनम्।  
@@ -367,6 +442,13 @@ Meanwhile, Usanas, having ascertained the purpose of Mahadeva (through Yoga-powe
 <details><summary>Ganguli</summary>
 
 The chief of the gods then threw Bhargava into his mouth and swallowed him at once.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मरणानंतर जनरु हिंदिन जन्मदल्लि तावु माडिद कर्मगळन्नु ऎंदू नॆनपिनल्लिट्टुकॊंडिरुवुदिल्ल. आदरू अवरु माडिद्द नाल्कु विधद कर्मगळिगॆ[^bmr_12_279_279_6] फलगळन्नु पडॆदुकॊळ्ळुत्तारॆ.
+
+[^bmr_12_279_279_6]: मनस्सु, मातु, कण्णु मत्तु क्रियॆगळ मूलक माडिद कर्मगळु (भारत दर्शन). नाल्कु विधद कर्मगळु: नित्य, नैमित्तिक, काम्य मत्तु निषिद्ध (बिबेक् दॆब्रोय्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -408,6 +490,13 @@ The puissant and high-souled Usanas of Bhrigu's race, entering the stomach of Ma
 [^g12_12_290_2_n4]: The etymology of Pinaka is panina anamayat. The initial and final letter of pani (pi) and the middle letter of anamayat (na), with the suffix ka make Pinaka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदगळन्नु आश्रयिसिरुव वचनगळु लोकयात्रॆयन्नु निर्वहिसिकॊळ्ळलु इरुव उपायगळु; मनस्सिन शांतिगागि इरुववुगळु. अय्या! आदरॆ इदु वृद्धर अभिप्रायवल्ल[^bmr_12_279_279_7].
+
+[^bmr_12_279_279_7]: जीवन निर्वहणॆगागि मत्तु मनःशांतिगागि वेदोक्तशब्दगळ प्रमाणवु हेळल्पट्टिदॆ. आदरॆ वेदगळल्लि जीवन निर्वहणॆगागि याव कर्मगळु विधिसल्पट्टिवॆयो अवुगळॆल्लवू केवल समर्थरिगॆ मात्रवे हेळल्पट्टिवॆ. दुःखगॊंड मनुष्यनिगॆ धैर्यहेळलु अथवा अवन मनःशांतिगॆ पूर्वजन्मद पापवॆन्नुत्तारॆ. इदु नास्तिकर मत. इदु वृद्धर अभिप्रायवागिरुवुदिल्ल. (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकयात्राश्रयश्चैव शब्दो वेदाश्रयः कृतः।  
@@ -437,6 +526,11 @@ The puissant and high-souled Usanas of Bhrigu's race, entering the stomach of Ma
 "Bhishma said, 'In days of yore (having swallowed up Usanas), Mahadeva of severe vows entered the waters and remained there like an immovable stake of wood, O king, for millions of years (engaged in Yoga-meditation). His Yoga penances of the austerest type having been over, he rose from the mighty lake. Then that primeval god of the gods, viz., the eternal Brahman, approached him, and enquired after the progress of his penances and after his welfare. The deity having the bull for his emblem answered, saying, 'My penances have been well-practised.' Of inconceivable soul, possessed of great intelligence, and ever devoted to the religion of truth, Sankara saw that Usanas within his stomach had become greater in consequence of those penances of his. That foremost of Yogins (viz., Usanas), rich with that wealth of penances and the wealth (he had appropriated from Kuvera), shone brightly in the three worlds, endued with great energy. After this, Mahadeva armed with Pinaka, that soul of Yoga, once more betook himself to Yoga-meditation. Usanas, however, filled with anxiety, began to wander within the stomach of the great god.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कण्णुगळु, मनस्सु, मातु मत्तु कर्म – ई नाल्कु विधद कर्मगळन्नु मनुष्यनु याव भावदिंद माडुत्तानो अदे भावदल्लि अवनिगॆ फलप्राप्तियागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्षुषा मनसा वाचा कर्मणा च चतुर्विधम्।  
@@ -456,6 +550,11 @@ The puissant and high-souled Usanas of Bhrigu's race, entering the stomach of Ma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! मनुष्यनु कर्मफलानुरूपवागि कॆलवॊम्मॆ कल्याणवन्नू, कॆलवॊम्मॆ दुःखवन्नू, कॆलवॊम्मॆ सुख-दुःखगळ मिश्रफलवन्नु निरंतरवागि हॊंदुत्तले इरुत्तानॆ. पुण्यफलवागली पापफलवागली अदन्नु अनुभविसद हॊरतु नाशवागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +577,13 @@ The puissant and high-souled Usanas of Bhrigu's race, entering the stomach of Ma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! संसारदल्लि मुळुगिरुववन सुकृतवु कॆलवॊम्मॆ दुःखवु कळॆदुहोगुववरॆगू कूटस्थवागि निंतिरुत्तदॆ.
+
+मनुजाधिप! पापकर्मद दुःखफलवन्नु अनुभविसियाद नंतर अवनु आ पुण्यकर्मगळ सुखफलवन्नु अनुभविसुत्तानॆ. पुण्यफलगळॆल्लवू मुगिदनंतर पुनः पापफलगळन्नु अनुभविसबेकागुत्तदॆ. इदन्नु तिळिदुको.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -508,6 +614,11 @@ The great ascetic began to hymn the praises of the god from where he was, desiro
 [^g12_12_290_4_n1]: The vriddhim that Mahadeva saw could not be his own, for the greatest cannot be greater. The commentator, therefore, is right in holding that vriddhim refers to the greatness of Usanas within Mahadeva's stomach.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रियनिग्रह, क्षमॆ, धैर्य, तेजस्सु, संतोष, सत्यवचन, लज्जॆ, अहिंसॆ, व्यसनगळिल्लदिरुवुदु, दक्षतॆ – इवु सुखवन्नुंटुमाडुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमः क्षमा धृतिस्तेजः संतोषः सत्यवादिता।  
@@ -527,6 +638,11 @@ The great ascetic began to hymn the praises of the god from where he was, desiro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विद्वांसनु नित्यवू पाप अथवा पुण्यकार्यगळल्लि आसक्तनागिरदे तन्न मनस्सन्नु परमात्मन ध्यानसमाधियल्लि तॊडगिसलु प्रयत्निसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -553,6 +669,11 @@ The great ascetic began to hymn the praises of the god from where he was, desiro
 [^g12_12_290_4_n2]
 
 [^g12_12_290_4_n2]: The sa refers to Usanas and not to Mahadeva, as the commentator rightly points out.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु इतरर सुकृत दुष्कृतगळ फलगळन्नु अनुभविसुवुदिल्ल. ताने ऎंथह कर्मगळन्नु माडुत्तानो अंथह फलगळन्ने अनुभविसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -582,6 +703,11 @@ The great ascetic began to hymn the praises of the god from where he was, desiro
 "Bhishma continued, 'Pacified by these words of his spouse, Bhava smiled and said repeatedly these words, O king, 'Let this one go whithersoever he likes.' Bowing unto the boon-giving Mahadeva and to also his spouse the goddess Uma, the great ascetic Usanas, endued with superior intelligence, proceeded to the place he chose.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! तत्त्वज्ञानी पुरुषनु सुख-दुःखगळन्नुंटुमाडुव पुण्य-पाप कर्मगळन्नु आत्मनल्लि लीनगॊळिसि ज्ञान मार्गदल्लि होगि मोक्षवन्नु हॊंदुत्तानॆ. स्त्री-पुत्र-धनादिगळल्लिये आसक्तरागिरुव जनरु कर्ममार्गदल्लि होगि हुट्टु-सावुगळ चक्रदल्लि तिरुगुत्तिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखदुःखे समाधाय पुमानन्येन गच्छति।  
@@ -605,6 +731,11 @@ The great ascetic began to hymn the praises of the god from where he was, desiro
 <details><summary>Ganguli</summary>
 
 I have thus narrated to thee, O chief of the Bharatas, the story of the high-souled Bhargava about which thou didst ask me.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इतररन्नु निंदिसुववनु तानू आ कर्मगळन्नु माडबारदु. इतररन्नु निंदिसि ताने आ कर्मगळन्नु माडुववनु अपहास्यक्कॊळगागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -633,6 +764,11 @@ I have thus narrated to thee, O chief of the Bharatas, the story of the high-sou
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हेडियाद क्षत्रिय, ऎल्लवन्नू तिन्नुव ब्राह्मण, धनसंग्रहदल्लि आसक्तियिल्लद वैश्य, सोमारियाद शूद्र, उत्तम शीलविल्लद विद्वांस, सदाचारियागिरद कुलीन, सत्यभ्रष्टनागिरुव धार्मिक, दुराचारिणी स्त्री, विषयासक्त योगि, तनगॊब्बनिगागिये अडुगॆमाडिकॊळ्ळुव गृहस्थ, मूर्खनाद वाग्मि, राजनिल्लद राष्ट्र, जितेंद्रियनल्लद मत्तु प्रजॆगळल्लि स्नेहविरद राज – इवरॆल्लरू शोकवन्ने हॊंदुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीरू राजन्यो ब्राह्मणः सर्वभक्ष्यो  
@@ -648,6 +784,11 @@ I have thus narrated to thee, O chief of the Bharatas, the story of the high-sou
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! डरपोक क्षत्रिय, (भक्ष्याभक्ष्यका विचार न करके) सब कुछ खानेवाला ब्राह्मण, धनोपार्जनकी चेष्टासे रहित या अकर्मण्य वैश्य, आलसी शूद्र, उत्तम गुणोंसे रहित विद्वान्, सदाचारका पालन न करनेवाला कुलीन पुरुष, सत्यसे भ्रष्ट हुआ धार्मिक पुरुष, दुराचारिणी स्त्री, विषयासक्त योगी, केवल अपने लिये भोजन बनानेवाला मनुष्य, मूर्ख वक्ता, राजासे रहित राष्ट्र तथा अजितेन्द्रिय होकर प्रजाके प्रति स्नेह न रखनेवाला राजा—ये सब-के-सब शोकके योग्य हैं, अर्थात् निन्दनीय हैं॥२५-२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि पराशरगीता ऎन्नुव इन्नूराऎप्पत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

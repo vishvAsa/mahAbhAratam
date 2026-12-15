@@ -26,6 +26,11 @@ title_full = "067 प्रातिकामीके बुलानेसे 
 
 प्रातिकामीके बुलानेसे न आनेपर दुःशासनका सभामें द्रौपदीको केश पकड़कर घसीटकर लाना एवं सभासदोंसे द्रौपदीका प्रश्न
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुर्योधननु द्रौपदियन्नु करॆतरलु प्रतिकामियन्नु कळुहिसुवुदु (1-3). प्रतिकामिय मूलक प्रश्नॆगळन्नु कळुहिसिद द्रौपदियु बारदिरलु दुर्योधननु दुःशासननन्नु कळुहिसिदुदु (4-18). तानु रजस्वलॆयागिद्दु एकवस्त्रदल्लिद्देनॆंदु केळिकॊंडरू दुःशासननु द्रौपदिय मुडिगॆ कैहाकि, बलवंतवागि कुरुसभॆगॆ ऎळॆदु तरुवुदु (19-27). सभॆगॆ ऎळॆतंद द्रौपदियन्नु नोडि कर्ण, शकुनि, दुर्योधन मत्तु दुःशासनरन्नु बिट्टु ऎल्लरू दुःखितरादुदु (28-39). अवळ प्रश्नॆगॆ उत्तरिसुवुदु कष्टवॆंदु भीष्मनु नुडियलु, द्रौपदियु पुनः पश्निसिदुदु (40-47).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -46,6 +51,11 @@ title_full = "067 प्रातिकामीके बुलानेसे 
 <details><summary>Ganguli</summary>
 
 Vaisampayana said,--"Intoxicated with pride, the son of Dhritarashtra spake,--'Fie on Kshatta! and casting his eyes upon the Pratikamin in attendance, commanded him, in the midst of all those reverend seniors, saying,--'Go Pratikamin, and bring thou Draupadi hither.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: ““क्षत्तनिगॆ धिक्कार!” ऎंदु हेळि, दर्पमत्त धृतराष्ट्र पुत्रनु सभॆयल्लिरुव प्रतिकामियन्नु नोडि, आ परम आर्यर मध्यदल्लि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -87,6 +97,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Thou hast no fear from the sons of Pandu. It is Vidura alone that raveth in fear. Besides, he never wisheth our prosperity!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“प्रतिकामि! नीनु होगि द्रौपदियन्नु करॆदु ता. पांडवरिंद निनगॆ एनू भयविल्ल. ई क्षत्तनु तुंबा मृदु मत्तु इदर विरुद्ध मातनाडुत्तानॆ. नम्म वृद्धियन्नु इवनु ऎंदू बयसलिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रातिकामिन् द्रौपदीमानयस्व  
@@ -124,6 +139,11 @@ _दुर्योधन बोला—_ प्रातिकामिन्!
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued,--"Thus commanded, the Pratikamin, who was of the Suta caste, hearing the words of the king, proceeded with haste, and entering the abode of the Pandavas, like a dog in a lion's den, approached the queen of the sons of Pandu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजवचनवन्नु केळिद शीघ्रवे आ सूत प्रतिकामियु हॊरगॆ होदनु. अवनु सिंहद गुहॆयन्नु ऒंदु नायियु हॊगुवंतॆ पांडवर महिषिय मनॆयन्नु प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -172,6 +192,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And he said,--'Yudhishthira having been intoxicated with dice, Duryodhana, O Draupadi, hath won thee. Come now, therefore, to the abode of Dhritarashtra. I will take thee, O Yajnaseni, and put thee in some menial work.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रतिकामियु हेळिदनु: “द्रौपदी! द्यूतमदमत्त युधिष्ठिरनु निन्नन्नु दुर्योधननिगॆ सोतनु. याज्ञसेनि! बंदु धृतराष्ट्रन मनॆयन्नु प्रवेशिसु. अल्लि निनगॆ निन्न कॆलसगळ कुरितु हेळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरो द्यूतमदेन मत्तो  
@@ -211,6 +236,11 @@ _प्रातिकामी बोला—_ द्रुपदकुमा�
 <details><summary>Ganguli</summary>
 
 Draupadi said,--'Why, O Pratikamin, dost thou say so? What prince is there who playeth staking his wife? The king was certainly intoxicated with dice. Else, could he not find any other object to stake?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “प्रतिकामि! नन्नल्लि ई रीति हेगॆ मातनाडुत्तिद्दीयॆ? याव राजपुत्रनु तन्न पत्नियन्नु पणवागि इडुत्तानॆ? मूढ राजनु द्यूतमददल्लि मत्तनागिद्दिरबहुदु. अवनिगॆ पणविडलु बेरॆ एनू उळिदिरलिल्लवे?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -259,6 +289,11 @@ _द्रौपदीने कहा—_ प्रातिकामिन्!
 "The Pratikamin said,--'When he had nothing else to stake, it was then that Ajatasatru, the son of Pandu, staked thee. The king had first staked his brothers, then himself, and then thee, O princess.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रतिकामियु हेळिदनु: “बेरॆ एनू पणवन्नागिडलु इल्लदिद्दागले अजातशत्रु पांडवनु निन्नन्नु पणवागिट्टनु. इदक्कॆ मॊदलु राजनु तन्न सहोदररन्नु मत्तु नंतर स्वयं तन्नन्ने कळॆदुकॊंडु राजपुत्रि निन्नन्नु पणवन्नागिट्टनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा नाभूत् कैतवमन्यदस्य  
@@ -291,6 +326,11 @@ _प्रातिकामी बोला—_ राजकुमारी! �
 "Draupadi said,--'O son of the Suta race, go, and ask that gambler present in the assembly, whom he hath lost first, himself, or me. Ascertaining this, come hither, and then take me with thee, O son of the Suta race.'
 
 Vaisampayana continued,--"The messenger coming back to the assembly told all present the words of Draupadi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “सूतज! हागादरॆ नीनु जूजाडुव सभॆगॆ होगि केळु: “भारत! मॊदलु नीनु यारन्नु सोतॆ? निन्नन्नु अथवा नन्नन्नु?” सूतज! इदन्नु तिळिदु नंतर बंदु नन्नन्नु करॆदुकॊंडु होगु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -358,6 +398,11 @@ _द्रौपदीने कहा—_ सूतपुत्र! तुम �
 And he spoke unto Yudhishthira sitting in the midst of the kings, these words,--Draupadi hath asked thee, Whose lord wert thou at the time thou lost me in play? Didst thou lose thyself first or me?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “सभॆगॆ होगि अवनु द्रौपदिय प्रश्नॆयन्नु केळिदनु: ““यार ऒडॆयनॆंदु नीनु नन्नन्नु सोतॆ?” ऎंदु द्रौपदियु केळुत्ताळॆ. “मॊदलु यारन्नु सोतॆ? निन्नन्नो अथवा नन्नन्नो?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सभां गत्वा स चोवाच द्रौपद्यास्तद् वचस्तदा।  
@@ -383,6 +428,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Yudhishthira, however sat there like one demented and deprived of reason and gave no answer good or ill to the Suta.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ युधिष्ठिरनु जीवहोदवनंतॆ हंदाडदे कुळितिद्दनु. अवनु सूतनिगॆ ऒळ्ळॆय अथवा कॆट्ट यावुदे मातन्नू हेळलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -416,6 +466,11 @@ Yudhishthira, however sat there like one demented and deprived of reason and gav
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “कृष्णॆ पांचालियु इल्लिगे बंदु अवळे ई प्रश्नॆयन्नु केळलि. अवळु एनु हेळुववळिद्दाळॆ मत्तु इवनु एनु हेळुववनिद्दानॆ ऎन्नुवुदन्नु इडी सभॆये केळलि.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इहैवागत्य पाञ्चाली प्रश्नमेनं प्रभाषताम्।  
@@ -448,6 +503,11 @@ _तब दुर्योधन बोला—_ सूतपुत्र! ज�
 Vaisampayana continued,--"The messenger, obedient to the command of Duryodhana, going once again to the palace, himself much distressed, said unto Draupadi,--'O princess, they that are in the assembly are summoning thee. It seemeth that the end of the Kauravas is at hand. When Duryodhana, O princess, is for taking thee before the assembly, this weak-brained king will no longer be able to protect his prosperity.'
 
 "Draupadi said,--'The great ordainer of the world hath, indeed, ordained so.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “दुर्योधनन वशानुग आ सूत प्रतिकामियु राजभवनक्कॆ होगि नडुगुत्ता द्रौपदिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -488,6 +548,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“राजपुत्रि! सभॆयल्लिरुववरु निन्नन्नु करॆयुत्तिद्दारॆ. कौरवर नाशवु प्राप्तवागिदॆ ऎंदु ननगन्निसुत्तदॆ. राजपुत्रि! नीनु सभॆगॆ बरबेकु ऎन्नुव अवनु नम्म समृद्धियन्नु पालिसुववनल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -533,6 +598,11 @@ _प्रातिकामीने कहा—_ राजकुमारी!
 <details><summary>Ganguli</summary>
 
 Happiness and misery pay their court to both the wise and unwise. Morality, however, it hath been said, is the one highest object in the world. If cherished, that will certainly dispense blessings to us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “इदु संविधातनु निश्चयिसिदुदल्लवे! ऎरडू स्पर्षगळु धीर-बालकरिब्बरन्नू मुट्टुत्तवॆ. अवनु हेळिदंतॆ लोकदल्लि धर्मवॊंदे श्रेष्ठवादुदु. धर्मवन्नु कापाडिदरॆ मात्र नमगॆ शांतियु दॊरॆयुत्तदॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -632,6 +702,13 @@ Vaisampayana continued,--"The Suta, hearing these words of Yajnaseni, came back 
 But all sat with faces downwards, uttering not a word, knowing the eagerness and resolution of Dhritarashtra's son.
 
 "Yudhishthira, however, O bull of the Bharata race, hearing of Duryodhana's intentions, sent a trusted messenger unto Draupadi, directing that although she was attired in one piece of cloth with her navel itself exposed, in consequence of her season having come, she should come before her father-in-law weeping bitterly. And that intelligent messenger, O king, having gone to Draupadi's abode with speed, informed her of the intentions of Yudhishthira.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भरतर्षभ! युधिष्ठिरनादरो दुर्योदननु एनु माडबेकॆंदिद्दानॆ ऎन्नुवुदन्नु केळि, ओर्व सम्मत दूतनन्नु द्रौपदिय कडॆ कळुहिसिदनु.
+
+रजस्वलॆयाद एकवस्त्रदल्लिद्द पांचालियु रोदिसुत्ता सभॆगॆ आगमिसि तन्न मावन ऎदुरु निंतुकॊंडळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -748,6 +825,11 @@ The illustrious Pandavas, meanwhile, distressed and sorrowful, and bound by prom
 And casting his eyes upon them, king Duryodhana, glad at heart, addressed the Suta and said,--'O Pratikamin, bring her hither. Let the Kauravas answer her question before her face.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर मुखवन्नु नोडिद राज दुर्योधननु हृष्टनागि सूतनिगॆ हेळिदनु: “प्रतिकामि! अवळन्नु इल्लिगॆ करॆदुकॊंडु बा. कुरुगळु अवळॊडनॆ प्रत्यक्षवागि मातनाडुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्त्वेषां मुखमालोक्य राजा  
@@ -775,6 +857,11 @@ And casting his eyes upon them, king Duryodhana, glad at heart, addressed the Su
 <details><summary>Ganguli</summary>
 
 The Suta, then, obedient to his commands, but terrified at the (possible) wrath of the daughter of Drupada, disregarding his reputation for intelligence, once again said to those that were in the assembly,--what shall I say unto Krishna?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन वशानुगामि सूतनु द्रुपदात्मजर कोपदिंद भयभीतनागि तन्न मानवन्नु तॊरॆदु पुनः सभॆगॆ हेळिदनु: “कृष्णॆयॊंदिगॆ मातनाडलु नानु यारु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -821,6 +908,11 @@ The Suta, then, obedient to his commands, but terrified at the (possible) wrath 
 "Duryodhana, hearing this, said,--'O Dussasana, this son of my Suta, of little intelligence, feareth Vrikodara. Therefore, go thou thyself and forcibly bring hither the daughter of Yajnasena, Our enemies at present are dependent on our will. What can they do thee?' Hearing the command of his brother, prince Dussasana rose with blood-red eyes, and entering the abode of those great warriors, spake these words unto the princess, 'Come, come, O Krishna, princess of Panchala, thou hast been won by us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “दुःशासन! ई दड्ड सूतपुत्रनु वृकोदरनिगॆ हॆदरिद्दानॆ. नीने होगि याज्ञसेनियन्नु ऎळॆदु ता. अधिकारवन्नु कळॆदुकॊंडवरु निन्नन्नु हेगॆ तडॆदारु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनैष मम सूतपुत्रो  
@@ -857,6 +949,11 @@ _दुर्योधन बोला—_ दुःशासन! यह मे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अण्णनन्नु केळिद राजपुत्रनु मेलॆद्दु कोपदिंद कण्णुकॆंपु माडिकॊंडु आ महारथिगळ अरमनॆयन्नु प्रवेशिसि राजपुत्रि द्रौपदिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समुत्थाय स राजपुत्रः  
@@ -884,6 +981,11 @@ _दुर्योधन बोला—_ दुःशासन! यह मे�
 <details><summary>Ganguli</summary>
 
 And O thou of eyes large as lotus leaves, come now and accept the Kurus for thy lords. Thou hast been won virtuously, come to the assembly.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“पांचालि कृष्णे! निन्नन्नु गॆद्दागिदॆ. बा. लज्जॆयन्नु तॊरॆदु दुर्योधनन्नु नोडु. आयतपद्मनेत्रे! इन्नु नीनु कुरुगळ सेवॆ माडुवॆ. निन्नन्नु धर्मपूर्वकवागिये पडॆदिद्दागिदॆ. नन्नॊंदिगॆ सभॆगॆ बा.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -918,6 +1020,11 @@ And O thou of eyes large as lotus leaves, come now and accept the Kurus for thy 
 <details><summary>Ganguli</summary>
 
 At these words, Draupadi, rising up in great affliction, rubbed her pale face with her hands, and distressed she ran to the place where the ladies of Dhritarashtra's household were.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळु मनस्सिल्लदे ऎद्दु कैगळिंद विवर्ण मुखवन्नु उज्जिकॊंडु आर्तळागि रोदिसुत्ता कुरुपुंगव वृद्ध राजन स्त्रीयरु इरुव कडॆ ओडिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -955,6 +1062,11 @@ At these words, Draupadi, rising up in great affliction, rubbed her pale face wi
 At this, Dussasana roaring in anger, ran after her and seized the queen by her locks, so long and blue and wavy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग तक्षणवे रोषदिंद गर्जिसुत्ता दुःशासननु अवळ बिच्चिद दीर्घ नील केशद मूलक आ नरेंद्रपत्नियन्नु हिडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो जवेनाभिससार रोषाद्  
@@ -989,6 +1101,11 @@ At this, Dussasana roaring in anger, ran after her and seized the queen by her l
 Alas! those locks that had been sprinkled with water sanctified with mantras in the great Rajasuya sacrifice, were now forcibly seized by the son of Dhritarashtra disregarding the prowess of the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाक्रतु राजसूयद अवभृथ जलदिंद मंत्रोक्तवागि तॊळॆयल्पट्ट केशवन्नु धृतराष्ट्रजनु बलवंतवागि ऎळॆदु पांडवर वीर्यवन्नु अल्लगळॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये राजसूयावभृथे जलेन  
@@ -1016,6 +1133,11 @@ Alas! those locks that had been sprinkled with water sanctified with mantras in 
 <details><summary>Ganguli</summary>
 
 And Dussasana dragging Krishna of long long locks unto the presence of the assembly--as if she were helpless though having powerful protectors--and pulling at her, made her tremble like the banana plant in a storm. And dragged by him, with body bent, she faintly cried--'Wretch! it ill behoveth thee to take me before the assembly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुःशासननु अतिकृष्णकेशिनि कृष्णॆयन्नु ऎळॆदु सभासमीपक्कॆ तंदु नाथवतियागिद्दरू अनाथॆयंतॆ अवळन्नु वायुवु बाळॆय मरवन्नु तळ्ळि उरुळिसुवंतॆ तळ्ळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1047,6 +1169,11 @@ And Dussasana dragging Krishna of long long locks unto the presence of the assem
 My season hath come, and I am now clad in one piece of attire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळन्नु ऎळॆदुकॊंडु होगुत्तिरुवाग अवळु तन्न देहवन्नु बग्गिसिकॊंडु सण्ण स्वरदल्लि हेळिदळु: “इंदु नानु रजस्वलॆयागिद्देनॆ. मूढ! ऒंदे ऒंदु वस्त्रदल्लिद्देनॆ. अनार्य! नन्नन्नु अल्लिगॆ करॆदुकॊंडु होगबेड.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा कृष्यमाणा नमिताङ्गयष्टिः  
@@ -1070,6 +1197,11 @@ My season hath come, and I am now clad in one piece of attire.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ तन्न शक्तियिंद कप्पु केशवन्नु हिडिदु कृष्णॆयन्नु कॆळगॆ तळ्ळिद अवनु “पारुमाडलु कृष्ण, जिष्णु, हरि मत्तु नर यारन्नादरू कूगि करॆ. आदरू नानु निन्नन्नु ऎळॆदॊय्युत्तेनॆ” ऎंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1104,6 +1236,11 @@ My season hath come, and I am now clad in one piece of attire.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“याज्ञसेनि! नीनु रजस्वलॆयागिरबहुदु, एकांबरियागिरबदुदु अथवा विवस्त्रळागिरबहुदु. द्यूतदल्लि निन्नन्नु गॆद्दु दासियनागि माडिद्देवॆ. मत्तु दासियरॊंदिगॆ नमगिष्टबंदंतॆ वर्तिसुत्तेवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1151,6 +1288,11 @@ But Dussasana dragging Draupadi forcibly by her black locks while she was prayin
 Vaisampayana continued,--"With hair dishevelled and half her attire loosened, all the while dragged by Dussasana, the modest Krishna consumed with anger, faintly said--"In this assembly are persons conversant with all the branches of learning devoted to the performance of sacrifices and other rites, and all equal unto Indra, persons some of whom are really my superiors and others who deserve to be respected as such.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कूदलु कॆदरिहोगिरलु वस्त्रवु बीळुत्तिरलु दुःशासननिंद ऎळॆदुकॊंडु होगल्पट्ट कृष्णॆयु नाचिकॆ मत्तु सिट्टिनिंद सण्णध्वनियल्लि पुनः हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकीर्णकेशी पतितार्धवस्त्रा  
@@ -1183,6 +1325,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 I can not stay before them in this state. O wretch! O thou of cruel deeds, drag me not so. Uncover me not so. The princes (my lords) will not pardon thee, even if thou hast the gods themselves with Indra as thy allies. The illustrious son of Dharma is now bound by the obligations of morality. Morality, however, is subtle. Those only that are possessed of great clearness of vision can ascertain it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“सभॆयल्लि सर्वरू इंद्र समानरु, शास्त्रगळन्नु ओदिदवरु मत्तु क्रियावंतरिद्दारॆ. सर्वरू हिरियरागिद्दु नन्न गुरुस्थानदल्लिद्दारॆ. अवर कण्णॆदुरु नानु ई रीति निल्ललारॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1221,6 +1368,11 @@ _द्रौपदीने कहा—_ अरे दुष्ट! ये स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनार्यनंतॆ नडॆदुकॊळ्ळुत्तिरुववने! नृषंसक! नन्नन्नु ई रीति विवस्त्रळन्नागि माडि अपमानगॊळिसबेड! निन्न सहायक्कॆंदु इंद्रनॊंदिगॆ देवतॆगळु बंदरू ई राजपुत्ररु निन्नन्नु बिडलाररु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नृशंसकर्मंस्त्वमनार्यवृत्त  
@@ -1254,6 +1406,11 @@ _द्रौपदीने कहा—_ अरे दुष्ट! ये स
 <details><summary>Ganguli</summary>
 
 In speech even I am unwilling to admit an atom of fault in my lord forgetting his virtues.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राज धर्मसुतनु धर्मदल्लि निरतनादवनु मत्तु धर्मवु निपुणरिगू तिळियदे सूक्ष्मवादद्दु. नन्न पतिय मातू कूड नन्न स्वगुणगळन्नु तॊरॆदु परमाणुमात्रद दोषवन्नू कूड बयसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1293,6 +1450,11 @@ In speech even I am unwilling to admit an atom of fault in my lord forgetting hi
 <details><summary>Ganguli</summary>
 
 Thou draggest me who am in my season before these Kuru heroes. This is truly an unworthy act. But no one here rebuketh thee. Assuredly, all these are of the same mind with thee. O fie!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रजस्वलॆयागिरुव नन्नन्नु कुरुवीरर मध्यदल्लि नीनु ई रीति ऎळॆदुकॊंडु होगुवुदु अनार्यवादुदु. इदक्कागि निन्नन्नु इल्लिरुव यारू गौरविसुवुदिल्ल. निश्चयवागियू निन्न मनस्सिनल्लिरुवुदु अवरिगॆ तिळिदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1335,6 +1497,11 @@ Thou draggest me who am in my season before these Kuru heroes. This is truly an 
 Truly hath the virtue of the Bharata gone! Truly also hath the usage of those acquainted with the Kshatriya practice disappeared!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निनगॆ धिक्कार! सभॆयल्लिरुव सर्व कुरुगळू कुरुधर्मवन्नु उल्लंघिसुत्तिरुवुदन्नु नोडुत्तिरुवरल्ला! भारतर धर्म मत्तु क्षत्रियरिगिरुव नडवळिकॆ नष्टवागि होयिते!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धिगस्तु नष्टः खलु भारतानां  
@@ -1367,6 +1534,11 @@ Truly hath the virtue of the Bharata gone! Truly also hath the usage of those ac
 <details><summary>Ganguli</summary>
 
 Else these Kurus in this assembly would never have looked silently on this act that transgresseth the limits of their practices. Oh! both Drona and Bhishma have lost their energy, and so also hath the high-souled Kshatta, and so also this king. Else, why do these foremost of the Kuru elders look silently on this great crime?"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोण मत्तु भीष्मरल्लि सत्ववु उळिदिल्ल ऎन्नुवुदु निश्चय. हागॆये महात्म राजनन्नू सेरि कुरुवृद्धमुख्यरु ई उग्र अधर्मवन्नु गमनिसुत्तिल्लवल्ला!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1434,6 +1606,11 @@ Else these Kurus in this assembly would never have looked silently on this act t
 Vaisampayana continued,--"Thus did Krishna of slender waist cry in distress in that assembly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ करुणाजनकवागि मातनाडुत्तिद्द आ सुमध्यमॆयु तन्न पतियरन्नु हीन कोप दृष्टियिंद नोडिदळु मत्तु अवळ तुदिगण्णिन कुपित दृष्टियु अवर मेलॆ बीळलु पांडवर अंगांगगळु कोपपरिवृतवादवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा ब्रुवन्ती करुणं सुमध्यमा  
@@ -1463,6 +1640,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णॆय आर्त मत्तु कोपगळिंद कूडिद तुदिगण्णिन दृष्टियष्टु अवरिगॆ राज्य, धन अथवा प्रमुख रत्नगळन्नागली कळॆदुकॊंडिद्दुदु दुःखवन्नु कॊट्टिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हृतेन राज्येन तथा धनेन  
@@ -1486,6 +1668,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृपणराद तन्न आ पतिगळ मेलॆ दृष्टिहायिसुत्तिद्द कृष्णॆयन्नु नोडिद दुःशासननु अवळु मूर्छॆहोगुवष्टु वेगदिंद अवळन्नु हिडिदु अल्लाडिसुत्ता उग्रवागि नगुत्ता दासि ऎंदु करॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1521,6 +1708,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And casting a glance upon her enraged lords--the Pandavas--who were filled with terrible wrath, she inflamed them further with that glance of hers. And they were not so distressed at having been robbed of their kingdom, of their wealth, of their costliest gems, as with that glance of Krishna moved by modesty and anger. And Dussasana, beholding Krishna looking at her helpless lords, dragging her still more forcibly, and addressed her, 'Slave, Slave' and laughed aloud. And at those words Karna became very glad and approved of them by laughing aloud. And Sakuni, the son of Suvala, the Gandhara king, similarly applauded Dussasana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अतीव हृष्टनाद कर्णनु नगुत्ता अदे शब्धवन्नु बळसि अवन आ मातन्नु गौरविसिदनु. गांधारराज सुबलन पुत्रनू कूड हागॆये दुःशासननन्नु अभिनंदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णस्तु तद्वाक्यमतीव हृष्टः  
@@ -1548,6 +1740,11 @@ And casting a glance upon her enraged lords--the Pandavas--who were filled with 
 <details><summary>Ganguli</summary>
 
 And amongst all those that were in the assembly except these three and Duryodhana, every one was filled with sorrow at beholding Krishna thus dragged in sight of that assembly. And beholding it all, Bhishma said, 'O blessed one, morality is subtle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवरिब्बरु मत्तु धार्तराष्ट्रनन्नु बिट्टु सभॆयल्लि कुळितिद्द ऎल्लरू कृष्णॆयन्नु ई रीति सभॆगॆ ऎळॆदु तंदिद्दन्नु नोडि अतीव दुःखितरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1582,6 +1779,11 @@ And amongst all those that were in the assembly except these three and Duryodhan
 <details><summary>Ganguli</summary>
 
 I therefore am unable to duly decide this point that thou hast put, beholding that on the one hand one that hath no wealth cannot stake the wealth belonging to others, while on the other hand wives are always under the orders and at the disposal of their lords.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “सुभगे! धर्मवु सूक्ष्मवादुदु. निन्न ई प्रश्नॆगॆ सरियाद उत्तरवन्नु हेळलु नानु असमर्थनागिद्देनॆ. तन्नदल्लद इन्नॊब्बरन्नु पणवागिडुवुदु सरियल्ल. आदरॆ स्त्रीयु भर्तृविन वशवॆंदु काणुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1630,6 +1832,11 @@ _उस समय भीष्मने कहा—_ सौभाग्यश�
 Yudhishthira can abandon the whole world full of wealth, but he will never sacrifice morality. The son of Pandu hath said--'I am won.' Therefore, I am unable to decide this matter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु सत्यवन्नु त्यजिसुव मॊदलु सर्व समृद्ध पृथिवियन्ने त्यजिसुववनु. आ पांडवनु नन्नन्नु गॆद्दिद्दारॆ ऎंदु हेळिद. आदुदरिंद नानु ई गॊंदलवन्नु बिडिसलारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्यजेत सर्वां पृथिवीं समृद्धां  
@@ -1662,6 +1869,11 @@ Yudhishthira can abandon the whole world full of wealth, but he will never sacri
 <details><summary>Ganguli</summary>
 
 Sakuni hath not his equal among men at dice-play. The son of Kunti still voluntarily staked with him. The illustrious Yudhishthira doth not himself regard that Sakuni hath played with him deceitfully.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्यूतदल्लि शकुनिय अद्वितीयरादवरु यारू इल्ल. अवनु कुंतीसुतनिगॆ अवनिगिष्टबंदहागॆ माडलु अवकाशकॊट्टिद्दानॆ. आ महात्मनु तनगॆ मोसवागिदॆ ऎंदु तिळिदिल्ल. आदुदरिंद नानु निन्न ई प्रश्नॆगॆ उत्तरिसलारॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1711,6 +1923,11 @@ Therefore, I can not decide this point."
 "Draupadi said,--"The king was summoned to this assembly and though possessing no skill at dice, he was made to play with skilful, wicked, deceitful and desperate gamblers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “अनार्य दुष्टात्म मोसगार कुशल द्यूतप्रियरु इदरल्लि पळगिल्लद राजनन्नु सभॆगॆ आह्वानिसिदरु. हागिद्दाग अवनिगॆ इष्टबंदहागॆ माडलु अवकाशवित्तु ऎंदु हेगॆ हेळबहुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहूय राजा कुशलैरनार्यै-  
@@ -1752,6 +1969,11 @@ _द्रौपदीने कहा—_ जूआ खेलनेमें �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई शुद्धभाव कुरुपांडवाग्रनु मोसप्रवृत्तियन्नु तिळियलिल्ल. आटवाडलु तॊडगिद अवनु सर्ववन्नू कळॆदुकॊंड नंतरवे नन्नन्नु पणवन्नागिडलु ऒप्पिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशुद्धभावैर्निकृतिप्रवृत्तै-  
@@ -1789,6 +2011,11 @@ _द्रौपदीने कहा—_ जूआ खेलनेमें �
 <details><summary>Ganguli</summary>
 
 How can he be said then to have staked voluntarily?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मक्कळु मत्तु सॊसॆयंदिर ईशराद कुरुगळु इल्लि ई सभॆयल्लि इद्दारॆ. ऎल्लरू नन्न ई मातन्नु समीक्षिसि मत्तु नन्न ई प्रश्नॆगॆ यथावत्तागि उत्तरिसि.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1866,6 +2093,11 @@ He could not understand their tricks, but he hath now done so. Here, in this ass
 Vaisampayana continued,--'Unto Krishna who was thus weeping and crying piteously, looking at times upon her helpless lord, Dussasana spake many disagreeable and harsh words.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई रीति करुणाजनकवागि रोदिसुत्ता हेळिद अवळु तन्न आ पतियंदिरन्नु नोडुत्तिरलु दुःशासननु पौरुषदिंद अप्रिय अमधुर मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा ब्रुवन्तीं करुणं रुदन्ती-  
@@ -1900,6 +2132,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And beholding her who was then in her season thus dragged, and her upper garments loosened, beholding her in that condition which she little deserved, Vrikodara afflicted beyond endurance, his eyes fixed upon Yudhishthira, gave way to wrath."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तरीयवन्नु हिडिदॆळॆयुवंतॆ आ अनर्ह रजस्वलॆयन्नु ऎळॆदु तंदुद्दन्नु नोडिद वृकोदरनु कोपदिंद युधिष्ठिरनन्नु नोडि परमार्तरूपनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां कृष्यमाणां च रजस्वलां च  
@@ -1911,6 +2148,11 @@ And beholding her who was then in her season thus dragged, and her upper garment
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कृष्णा रजस्वलावस्थामें घसीटी जा रही थी, उसके सिरका कपड़ा सरक गया था, वह इस तिरस्कारके योग्य कदापि नहीं थी। उसकी यह दुरवस्था देखकर भीमसेनको बड़ी पीड़ा हुई। वे युधिष्ठिरकी ओर देखकर अत्यन्त कुपित हो उठे॥५४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि द्यूतपर्वदल्लि द्रौपदीप्रश्नविषयक अरवत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

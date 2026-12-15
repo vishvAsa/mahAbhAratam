@@ -14,6 +14,11 @@ title_full = "005 कर्णका दुर्योधनके समक्
 
 कर्णका दुर्योधनके समक्ष सेनापति-पदके लिये द्रोणाचार्यका नाम प्रस्तावित करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीष्मन नंतर कौरव सेनापतियु यारागबेकॆंदु दुर्योधननु कर्णनन्नु केळलु, कर्णनु द्रोणन हॆसरन्नु सूचिसुवुदु (1-20). दुर्योधननु द्रोणनन्नु सेनापतियन्नागि अभिषेकिसिदुदु (21-40).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "005 कर्णका दुर्योधनके समक्
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Beholding that tiger among men, viz., Karna, mounted on his car, Duryodhana, O king, filled with joy, said these words, 'This host, protected by thee, hath now, I think, got a proper leader.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! रथदल्लि निंतिद्द पुरुषव्याघ्र कर्णनन्नु नोडि हृष्टनाद दुर्योधननु ई मातन्नाडिनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _संजय कहते हैं—_ राजन्! पुरुषसि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“निन्निंद पालितवाद ई सेनॆयु ईग नायकनन्नु पडॆदिदॆ. ईग नीनु एनु माडुवुदु ऒळ्ळॆयदॆंदु अभिप्राय पडुत्तीयो अदरंतॆये आगलि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सनाथमिव मन्येऽहं भवता पालितं बलम्।  
@@ -90,6 +105,11 @@ _संजय कहते हैं—_ राजन्! पुरुषसि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “पुरुषव्याघ्र! नृप! निनगॆ ऎल्लरिगिंत हॆच्चु तिळिदिदॆ. नीने हेळु. राजनु एनु माडबेकॆंदु योचिसिरुत्तानो अदन्नु इन्नॊब्बरु योचिसि हेळलिक्कागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -119,6 +139,11 @@ _कर्णने कहा—_ पुरुषसिंह नरेश्व
 <details><summary>Ganguli</summary>
 
 Let that, however, be settled now which is proper and within our power.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरेश्वर! इल्लि नावॆल्लरू निन्न मातुगळन्नु केळलु बयसिद्देवॆ. नीनु अन्यायद मातुगळन्नु हेळुवुदे इल्लवॆंदु नन्न अभिप्राय.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -154,6 +179,13 @@ Let that, however, be settled now which is proper and within our power.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “वयस्सु, विक्रम, विद्यॆ मत्तु योधनल्लिरबेकाद ऎल्ल गुणगळिंद सुसंपन्ननागिद्द भीष्मनु नम्म सेनापतियागिद्दनु.
+
+कर्ण! अति यशस्वियागिद्द आ महात्मनु नन्न शत्रुगणगळन्नु संहरिसुत्त उत्तमवागि युद्धमाडि हत्तु दिनगळु नम्मन्नु पालिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मः सेनाप्रणेताऽऽसीद् वयसा विक्रमेण च।  
@@ -183,6 +215,11 @@ _दुर्योधनने कहा—_ कर्ण! पहले आय�
 "Duryodhana, said, 'Bhishma was our commander possessed (as he was) of years, prowess, and learning and supported by all our warriors. That high-souled one, O Karna, achieving great glory and slaying large numbers of my enemies protected us by fair fight for ten days. He achieved the most difficult of feats. But now that he is about to ascend to heaven, whom, O Karna, dost thou think fit to our commander after him?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु साधिसलसाद्यवादुदन्नु साधिसि स्वर्गद दारियन्नु हिडिदिद्दानॆ. अवन नंतर यारन्नु सेनापतियन्नागि माडबेकॆंदु निन्न अभिप्राय?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्नसुकरं कर्म कृतवत्यास्थिते दिवम्।  
@@ -206,6 +243,11 @@ _दुर्योधनने कहा—_ कर्ण! पहले आय�
 <details><summary>Ganguli</summary>
 
 Without a leader, an army cannot stay in battle for even a short while. Thou art foremost in battle, like a boat without a helmsman in the waters. Indeed, as a boat without a helmsman, or a car without a driver, would go anywhere, so would the plight be of a host that is without a leader.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आहवश्रेष्ठ! नायकनिल्लदे युद्धदल्लि सेनॆयु नीरिनल्लि नायकनिल्लद दोणियंतॆ मुहूर्तकालवू निल्ललारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -232,6 +274,11 @@ Without a leader, an army cannot stay in battle for even a short while. Thou art
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नडॆसुववनिल्लद दोणियंतॆ, सारथियिल्लद रथदंतॆ सेनापतियिल्लद सेनॆयु इष्टबंदल्लि ओडि होगुवुदिल्लवे?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -288,6 +335,11 @@ Like a merchant who falleth into every kind of distress when he is unacquainted 
 Look thou, therefore, among all the high-souled warriors of our army and find out a proper leader who may succeed the son of Santanu. Him whom thou wouldst regard as a fit leader in battle, him, all of us, without doubt, will together make our leader.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग नीनु नन्नवराद महात्मरल्लि शांतनवनंतॆ सेनापतियागलु युक्तनारॆंदु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भवान् वीक्ष्य सर्वेषु मामकेषु महात्मसु।  
@@ -311,6 +363,11 @@ Look thou, therefore, among all the high-souled warriors of our army and find ou
 <details><summary>Ganguli</summary>
 
 "Karna said, 'All these foremost of men are high-souled persons. Every one of them deserveth to be our leader. There is no need of any minute examination.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मारिष! यारन्नु नीनु संयुगदल्लि सेनापतियॆंदु आरिसुत्तीयो अवनन्ने नावॆल्लरू सेरि सेनापतियॆंदु माडोण!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -343,6 +400,11 @@ Look thou, therefore, among all the high-souled warriors of our army and find ou
 All of them are conversant with noble genealogies and with the art of smiting; all of them are endued with prowess and intelligence, all of them are attentive and acquainted with the scriptures, possessed of wisdom, and unretreating from battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “ई ऎल्ल महात्म पुरुषसत्तमरू सेनापतियागलु अर्हरागिद्दारॆ. अदरल्लि विचारणॆ माडुवुदेनू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्व एव महात्मान इमे पुरुषसत्तमाः।  
@@ -362,6 +424,11 @@ _कर्णने कहा—_ राजन्! ये सभी महाम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरू कुलीनरु. युद्धद ज्ञानवुळ्ळवरु. विक्रम बुद्धियुळ्ळवरु. कृतज्ञरु. नाचिकॆयिद्दवरु. मत्तु युद्धदिंद पलायन माडदवरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -393,6 +460,11 @@ _कर्णने कहा—_ राजन्! ये सभी महाम
 All, however, cannot be leaders at the same time. Only one should be selected as leader, in whom are special merits.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अवरॆल्लरू एक कालदल्लि नायकरागलाररु. विशेष गुणगळिरुव ऒब्बनन्ने नायकनन्नागि माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युगपन्न तु ते शक्याः कर्तुं सर्वे पुरःसराः।  
@@ -416,6 +488,11 @@ All, however, cannot be leaders at the same time. Only one should be selected as
 <details><summary>Ganguli</summary>
 
 All of these regard one another as equals.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अन्योन्यरॊडनॆ स्पर्धिसुव अवरल्लि यारॊब्बनन्नु नीनु सत्करिसिदरू उळिदवरु बेसर पट्टुकॊंडु युद्धमाडदे इरबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -443,6 +520,11 @@ All of these regard one another as equals.
 If one amongst them, therefore, be honoured, others will be dissatisfied, and, it is evident, will no longer fight for thee from a desire of benefiting thee. This one, however, is the Preceptor (in arms) of all these warriors; is venerable in years, and worthy of respect. Therefore, Drona, this foremost of all wielders of weapons, should be made the leader.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई सर्वयोधर आचार्य, वृद्ध गुरु, शस्त्रभृतरल्लि श्रेष्ठ द्रोणनन्नु सेनापतियन्नागि माडुवुदु युक्तवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं च सर्वयोधानामाचार्यः स्थविरो गुरुः।  
@@ -466,6 +548,11 @@ If one amongst them, therefore, be honoured, others will be dissatisfied, and, i
 <details><summary>Ganguli</summary>
 
 Who is there worthy of becoming a leader, when the invincible Drona, that foremost of persons conversant with Brahma, is here, that one who is equal to Sukra or Vrihaspati himself?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुक्र मत्तु अंगिरसरंतॆ तोरुव ई ब्रह्मविदुत्तम दुर्धर्ष द्रोणनन्नु बिट्टु बेरॆ यारुताने सेनापतियागलु निल्लुत्तारॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -496,6 +583,11 @@ Who is there worthy of becoming a leader, when the invincible Drona, that foremo
 <details><summary>Ganguli</summary>
 
 Amongst all the kings in thy army, O Bharata, there is not a single warrior who will not follow Drona when the latter goeth to battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! ई सर्व राजरल्लि समरदल्लि होगुत्तिरुव द्रोणनन्नु अनुसरिसदे इरुववरु यारू इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -529,6 +621,11 @@ Amongst all the kings in thy army, O Bharata, there is not a single warrior who 
 This Drona is the foremost of all leaders of forces, the foremost of all wielders of weapons, and the foremost of all intelligent persons. He is, besides, O king, thy preceptor (in arms).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इवनु सेना प्रणेतार. इवनु शस्त्रभृतरल्लि श्रेष्ठनू कूड. इवनु बुद्धिवंतरल्लि कूड श्रेष्ठ. मत्तु इवनु निन्न गुरुवू हौदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष सेनाप्रणेतॄणामेष शस्त्रभृतामपि ।  
@@ -556,6 +653,11 @@ Therefore, O Duryodhana, make this one the leader of thy forces without delay, a
 [^g7_7_5_4_n1]: Kula-samhanana-jnana, i.e., 'knowledge of Kula, as also of samhanana, which latter, as Nilakantha explains, means the body. A knowledge of the body, of vital and other limbs, was possessed by every accomplished warrior who wanted to smite effectually.
 
 [^g7_7_5_4_n2]: i.e., who will feel it humiliating for him to walk behind Drona?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधन! हीगिरुव आचार्यनन्नु सेनापतियन्नागि माडु. अवनु कार्तिकेयनु अमररिगॆ असुररन्नु गॆद्दुकॊट्टंतॆ निनगॆ जयवन्नु नीडुत्तानॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

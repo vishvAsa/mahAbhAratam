@@ -14,6 +14,11 @@ title_full = "098 मातलिका अपनी पुत्रीके �
 
 मातलिका अपनी पुत्रीके लिये वर खोजनेके निमित्त नारदजीके साथ वरुणलोकमें भ्रमण करते हुए अनेक आश्चर्यजनक वस्तुएँ देखना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मार्गदल्लि मातलियु वरुणनन्नु काणलु होगुत्तिद्द नारदनन्नु भेटियागि, इब्बरू ऒट्टिगे वरुणनन्नु कंडिदुदु; नारदनिंद वरुण सभॆय वर्णनॆ (1-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "098 मातलिका अपनी पुत्रीके �
 <details><summary>Ganguli</summary>
 
 "Kanwa said, 'When Matali was wending his way, he saw the great Rishi Narada proceeding at his pleasure to pay a visit to Varuna (the god of the waters). And beholding Matali, Narada asked him, saying, 'Whither dost thou go?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कण्वनु हेळिदनु: “मार्गदल्लि मुंदुवरॆयुत्तिरुवाग मातलियु वरुणनन्नु काणलु बयसि होगुत्तिरुव महर्षि नारदनन्नु भेटि माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _कण्व मुनि कहते हैं—_ राजन्! उसी
 Is it, O charioteer, on any mission of thy own, or is it at Satakratu's command, that this journey of thine is undertaken?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग नारदनु अवनन्नु केळिदनु: “सूत! नीनु ऎल्लिगॆ होगुत्तिरुवॆ? निन्नदे कारणक्कॆ अथवा शतक्रतुविन शासनदंतॆ होगुत्तिद्दीयो?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदोऽथाब्रवीदेनं क्व भवान् गन्तुमुद्यतः।  
@@ -89,6 +104,11 @@ Is it, O charioteer, on any mission of thy own, or is it at Satakratu's command,
 Thus addressed on the way by Narada who was proceeding towards his destination, Matali duly informed Narada, of his mission. And the Rishi, informed of everything, then said unto Matali, 'We shall go together.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दारियल्लि होगुत्तिरुवाग नारदनिंद हीगॆ प्रश्निसल्पट्ट मातलियु अवनिगॆ वरुणनल्लि तनगिरुव कॆलसद कुरितु ऎल्लवन्नू हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातलिर्नारदेनैवं सम्पृष्टः पथि गच्छता।  
@@ -108,6 +128,11 @@ Thus addressed on the way by Narada who was proceeding towards his destination, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ मनियु अवनिगॆ “इब्बरू ऒट्टिगे होगोण! नानू कूड सलिलेशनन्नु काणलु दिवदिंद इळिदु बंदिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +159,11 @@ Thus addressed on the way by Narada who was proceeding towards his destination, 
 As regards myself, it is to see the Lord of the waters that I am proceeding, having left the heavens, searching the nether regions, I shall tell you everything.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वसुधातलवन्नु नोडुत्ता नानु निनगॆ ऎल्लवन्नू हेळुत्तेनॆ. मातलि! अल्लि नोडि यारादरू वरनन्नु आरिसोण!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं ते सर्वमाख्यास्ये दर्शयन् वसुधातलम्।  
@@ -157,6 +187,11 @@ As regards myself, it is to see the Lord of the waters that I am proceeding, hav
 <details><summary>Ganguli</summary>
 
 After a good search there, we shall select a bridegroom, O Matali!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग मातलि-नारदरिब्बरू भूमियन्नु हॊक्कु लोकपालक अपांपतियन्नु कंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -190,6 +225,11 @@ After a good search there, we shall select a bridegroom, O Matali!
 And penetrating then into nether regions, that illustrious couple, Matali and Narada, beheld that Regent of the world--the Lord of the waters. And there Narada received worship due to a celestial Rishi, and Matali received that equal to what is offered to the great Indra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि नारदनु देवर्षिगॆ तक्कुदाद पूजॆयन्नू, मातलियु महेंद्रनिगॆ तक्कुदाद पूजॆयन्नू पडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र देवर्षिसदृशीं पूजां स प्राप नारदः।  
@@ -213,6 +253,11 @@ And penetrating then into nether regions, that illustrious couple, Matali and Na
 <details><summary>Ganguli</summary>
 
 And both of them skilful in business, informed Varuna of their purpose, and obtaining his leave they began to wander in that region of the Nagas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बरू संतोषगॊंडु तम्म कार्यद कुरितु निवेदिसिदरु. नंतर वरुणन अप्पणॆयन्नु पडॆदु नागलोकदल्लि संचरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -248,6 +293,11 @@ And Narada who knew all the residents of the nether regions then began to descri
 "And Narada said, 'Thou hast, O charioteer, seen Varuna surrounded by his sons and grandsons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमिय ऒळगॆ निवासिसुत्तिरुव ऎल्लरन्नू तिळिदिद्द नारदनु ऎल्लर कुरितू विवरिसुत्ता होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदः सर्वभूतानामन्तर्भूमिनिवासिनाम् ।  
@@ -276,6 +326,11 @@ And Narada who knew all the residents of the nether regions then began to descri
 <details><summary>Ganguli</summary>
 
 Behold the dominions of the Lord of the waters. It is delightful all round, and full of riches.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “अय्या! नीनु पुत्रपौत्ररिंद आवृतनागिरुव वरुणनन्नु नोडिदॆ. सर्वतोभद्रवागिरुव समृद्धवागिरुव उदकपतिय स्थानवन्नु नोडु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -308,6 +363,11 @@ _नारदजीने कहा—_ सूत! तुमने पुत्�
 <details><summary>Ganguli</summary>
 
 The son, endued with great wisdom, of Varuna, the Lord of the Ocean, is even much distinguished for his conduct and disposition and for his holiness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवनु गोपति वरुणन महाप्राज्ञ मग. अवनु शीलदल्लि, शौचदल्लि विशिष्टनागिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -346,6 +406,11 @@ The son, endued with great wisdom, of Varuna, the Lord of the Ocean, is even muc
 Possessed of eyes like lotus leaves, this Pushkara is, indeed, Varuna's much-loved son, endued with great beauty and delightful to behold. He has been chosen by Soma's daughter as her husband.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुष्करेक्षण ई पुष्करनु अवन प्रीतिपात्र मग - रूपवंत, सुंदर. इवनन्नु सोमन पुत्रियु पतियन्नागि वरिसिद्दाळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषोऽस्य पुत्रोऽभिमतः पुष्करः पुष्करेक्षणः।  
@@ -369,6 +434,11 @@ Possessed of eyes like lotus leaves, this Pushkara is, indeed, Varuna's much-lov
 <details><summary>Ganguli</summary>
 
 That daughter of Soma, equal in beauty unto a second Sree, is known by the name of Jyotsnakali. Indeed, it is said, that she had once before chosen the eldest and foremost of Aditi's son as her lord.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रूपदल्लि लक्ष्मिगॆ ऎरडनॆयवळागिरुव अवळन्नु ज्योत्स्नाकाली ऎंदु करॆयुत्तारॆ. हिंदॆ अवळु अदितिय शेष्ठ पुत्रनन्नु पतियन्नागि वरिसिद्दळॆंदु केळिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -399,6 +469,11 @@ That daughter of Soma, equal in beauty unto a second Sree, is known by the name 
 <details><summary>Ganguli</summary>
 
 Behold now, O companion of the Lord of the celestials, that abode, made entirely of gold, and full of the wine called Varuni. Indeed, having obtained that wine, the gods acquired their god-heads.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लॆडॆयू कांचनदिंद कूडिद वरुणन भवनवन्नु नोडु! सुरपतिय सखनल्लिरुव सुरॆयन्नु कुडिदु सुररु सुरत्ववन्नु पडॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -437,6 +512,11 @@ Behold now, O companion of the Lord of the celestials, that abode, made entirely
 These blazing weapons also of every kind that thou seest, belonged, O Matali, to the Daityas who have been deprived of their sovereignty. These weapons are incapable of deterioration, and when hurled at the foe always return into the hand that hurleth them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातलि! नीनु नोडुत्तिरुव ई दीप्यमान आयुधगळॆल्लवू राज्यवन्नु कळॆदुकॊंड दैत्यरिगॆ सेरिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतानि हृतराज्यानां दैतेयानां स्म मातले।  
@@ -460,6 +540,11 @@ These blazing weapons also of every kind that thou seest, belonged, O Matali, to
 <details><summary>Ganguli</summary>
 
 Obtained by the gods as the booty of war, they require considerable mental energy to be used against foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मातलि! ई आयुधगळु अक्षयवादवुगळु: शत्रुगळ मेलॆ प्रयोगिसुववन कैगे हिंदिरुगि बंदु सेरुत्तवॆ. सुररु गॆद्दिरुव ई आयुधवन्नु प्रयोगिसलु अनुभवविरबेकागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -492,6 +577,11 @@ Obtained by the gods as the booty of war, they require considerable mental energ
 Here dwelt in days of yore many tribes of Rakshasas and Daityas, possessed of many kinds of celestial weapons, but they were all vanquished by the gods. Behold, there, in Varuna's lake is that fire of blazing flames, and that discus of Vishnu surrounded by the lustrous splendour of mighty caloric. Behold, there lieth that knotty bow that was created for the destruction of the world. It is always protected with great vigilance by the gods, and it is from this bow that the one wielded by Arjuna hath taken its name. Endued with the strength of hundred thousand bows, the power it assumes at the hour of battle is indescribably great. It punishes all punishable wicked kings endued with the nature of Rakshasas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातलि! हिंदॆ इल्लि दिव्यप्रहरण माडुव हलवारु राक्षस जातिय मत्तु भूतजातियवरु वासिसुत्तिद्दरु. अवरु देवतॆगळिंद जयिसल्पट्टरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र राक्षसजात्यश्च दैत्यजात्यश्च मातले।  
@@ -516,6 +606,11 @@ Here dwelt in days of yore many tribes of Rakshasas and Daityas, possessed of ma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि वरुण सरोवरदल्लि चॆन्नागि उरियुत्तिरुव अग्नियिदॆ. हॊगॆयिल्लद बॆंकियिंद आवृतवागिरुव इदु विष्णुविन चक्र.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -547,6 +642,11 @@ Here dwelt in days of yore many tribes of Rakshasas and Daityas, possessed of ma
 This fierce weapon was first created by Brahman, the utterer of the Vedas. The great preceptor Sukra hath said that this weapon is a terrible one in respect of all kings. Endued with great energy, it is held by the sons of the Lord of waters. Behold, there in the umbrella-room is the umbrella of the Lord of the waters. It droppeth refreshing showers like the clouds. The water dropped from this umbrella, though pure as the moon, is yet enveloped by such darkness that it cannot be seen by anybody.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई चापवु लोकसंहारसंभृत गांडीववु. ई गांडीव धनुस्सन्नु देवतॆगळु नित्यवू रक्षिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष गाण्डीमयश्चापो लोकसंहारसम्भृतः ।  
@@ -571,6 +671,11 @@ This fierce weapon was first created by Brahman, the utterer of the Vedas. The g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कालवु बंदाग इदु सहस्रशत संख्यॆगळल्लि प्राणगळन्नु हुट्टिसुत्तदॆ मत्तु धरिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -603,6 +708,11 @@ This fierce weapon was first created by Brahman, the utterer of the Vedas. The g
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदु राक्षसर पक्षवन्नु सेरिद अशासनीय राजरन्नु नियंत्रिसलु इरुव, ब्रह्मवादिनि ब्रह्मनु सृष्टिसिद प्रथम दंड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशास्यानपि शास्त्येष रक्षोबन्धुषु राजसु।  
@@ -627,6 +737,11 @@ This fierce weapon was first created by Brahman, the utterer of the Vedas. The g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदु शक्रनिंद भाषितवाद, नरेंद्रर महा शस्त्र. इदु महोदय सलिलराजन पुत्ररन्नु धरिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -653,6 +768,11 @@ This fierce weapon was first created by Brahman, the utterer of the Vedas. The g
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सलिलराजन छत्रगृहदल्लिरुव ई छत्रवु मोडदंतॆ ऎल्ल कडॆयिंदलू शीतल मळॆयन्नु सुरिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् सलिलराजस्यच्छत्रं छत्रगृहे स्थितम्।  
@@ -678,6 +798,11 @@ This fierce weapon was first created by Brahman, the utterer of the Vedas. The g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई छत्रदिंद बीळुव नीरु चंद्रनंतॆ निर्मलवागिरुत्तदॆ. आदरॆ कत्तलॆयिंद तुंबिद इदु यारिगू काणिसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -715,6 +840,11 @@ This fierce weapon was first created by Brahman, the utterer of the Vedas. The g
 There, in these regions, O Matali, innumerable are the wonders to be seen. Your business, however, will suffer if we spend more time here. We will, therefore, leave this region soon.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातलि! इल्लि इन्नू इतर अद्भुत रूपगळन्नु नोडबहुदु. आदरॆ अदु निन्न कार्यदल्लि अड्डियन्नु तरुत्तवॆ. आदुदरिंद बेगने मुंदुवरॆयोण!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहून्यद्भुतरूपाणि द्रष्टव्यानीह मातले ।  
@@ -724,6 +854,11 @@ There, in these regions, O Matali, innumerable are the wonders to be seen. Your 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मातले! इस वरुणलोकमें देखनेयोग्य बहुत-सी अद्भुत वस्तुएँ हैं; परंतु सबको देखनेसे तुम्हारे कार्यमें रुकावट पड़ेगी, इसलिये हमलोग शीघ्र ही यहाँसे नागलोकमें चलें॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि मातलिवरान्वेषणॆयल्लि तॊंभत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

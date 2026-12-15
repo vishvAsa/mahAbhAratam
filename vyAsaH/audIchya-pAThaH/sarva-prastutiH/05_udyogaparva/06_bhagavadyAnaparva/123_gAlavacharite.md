@@ -14,6 +14,11 @@ title_full = "123 स्वर्गलोकमें ययातिका स
 
 स्वर्गलोकमें ययातिका स्वागत, ययातिके पूछनेपर ब्रह्माजीका अभिमानको ही पतनका कारण बताना तथा नारदजीका दुर्योधनको समझाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+स्वर्गवन्नु सेरिद ययातियु पितामहनल्लि प्रश्निसलु अभिमानवे अवनु संग्रहिसिद्द महा पुण्यगळन्नु नाशपडिसितु ऎंदु तिळिदुकॊळ्ळुवुदु (1-17). हीगॆ गालवन हठद मत्तु ययातिय अभिमानद दुष्परिणामगळन्नु उदाहरिसि नारदनु दुर्योधननिगॆ उपदेशिसिदुदु (18-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "123 स्वर्गलोकमें ययातिका स
 <details><summary>Ganguli</summary>
 
 "Narada said, 'Sent back to heaven by those righteous kings, distinguished by the liberality of their sacrificial presents, Yayati possessed of daughter's sons, dismissed them and reached the celestial regions. Attaining to the eternal region obtained through the merit of his daughter's sons, and adorned by his own deeds, Yayati, bathed in shower of fragrant flowers and hugged by perfumed and delicious breezes, blazed forth with great beauty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “आ भूरिदक्षिण ऒळ्ळॆय पार्थिवरिंद स्वर्गक्कॆ एरिसल्पट्ट ययातियु मगळ मक्कळन्नु बीळ्कॊंडु स्वर्गवन्नु सेरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _नारदजी कहते हैं—_ प्रचुर दक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नाना सुगंधित पुष्पगळ मळॆयल्लि मिंदु, पुण्यसुगंधयुक्त पुण्यगाळिगॆ सिलुकि, मगळ मक्कळ फलवन्नु पडॆदु अचल स्थानवन्नेरि, तन्नदे उपचित कर्मगळिंद परम श्रीयन्नु पडॆदु प्रज्वलिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -109,6 +124,11 @@ _नारदजी कहते हैं—_ प्रचुर दक्ष�
 And cheerfully, received back into heaven with sounds of cymbals, he was entertained with songs and dances by various tribes of Gandharvas and Asuras. And diverse celestial and royal Rishis and Charanas began to pay their adorations to him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वाप्सर गणगळ उपगीत उपनृत्यगळिंद, दुंदुभि निस्वनगळिंद अवनु स्वर्गदल्लि प्रीतियिंद स्वागतिसल्पट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपगीतोपनृत्तश्च गन्धर्वाप्सरसां गणैः ।  
@@ -132,6 +152,11 @@ And cheerfully, received back into heaven with sounds of cymbals, he was enterta
 <details><summary>Ganguli</summary>
 
 And deities worshipped him with an excellent Arghya and delighted him with other honours.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विविध देव-राजर्षि चारणर अर्चनॆगळिंद संतोषगॊंडु, देवतॆगळिंद अभिनंदितनागि, अवनु स्वर्गफलवन्नु हॊंदिदनु. आग पितामहनु शांतमनस्कनागि हिंदिरुगिद अवनन्नु तृप्तिगॊळिसलो ऎन्नुवंतॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -185,6 +210,11 @@ And deities worshipped him with an excellent Arghya and delighted him with other
 And after he had thus regained heaven and tranquillity of heart, and had once more become freed from anxiety, the Grandsire, gratifying him by his words said, 'Thou hadst earned the full measure I of virtue by thy earthly deeds, and this region (that thou hadst won) is eternal, as thy deeds are in heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“लोकदल्लि कर्मगळ मूलक नाल्कु भाग धर्मगळन्नु संचयिसिद्दीयॆ. ई लोकवु निनगॆ अक्षयवागुत्तदॆ. राजर्षे! निन्न सुकृत कर्मगळिंद पुनः दिवियल्लि निन्न कीर्तियू अक्षयवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुष्पादस्त्वया धर्मश्चितो लोक्येन कर्मणा।  
@@ -217,6 +247,11 @@ And after he had thus regained heaven and tranquillity of heart, and had once mo
 Thou hadst, however, O royal sage, destroyed thy acquisition by thy vanity alone, and thereby covered the hearts of all the denizens of heaven with darkness in consequence of which none of them could recognise thee. And since thou couldst not be recognised, thou wert hurled hence!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वर्गवासिगळॆल्लर चेतनगळू तमस्सिनिंद आवृतवागिद्दवु. आदुदरिंद अवरु निन्नन्नु गुरुतिसलारदादरु. गुरुतिगॆ सिगदे नीनु कॆळगॆ बिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनस्त्वयैव राजर्षे सुकृतेन विघातितम्।  
@@ -245,6 +280,11 @@ Thou hadst, however, O royal sage, destroyed thy acquisition by thy vanity alone
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न मगळ मक्कळु प्रीतियिंद निन्नन्नु उद्धरिसिदुदरिंद नीनु इल्लिगॆ बंदिरुवॆ. मत्तु निन्न कर्मगळिंद गळिसिद ई अचलवू, शाश्वतवू, पुण्यवू, उत्तमवू, निश्चितवू, अव्ययवू आगिरुव स्थानवन्नु गळिसिरुवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +316,11 @@ Thou hadst, however, O royal sage, destroyed thy acquisition by thy vanity alone
 Saved once more by the love and affection of thy daughter's sons, thou hast once more arrived here, and regained this unchangeable, eternal, sacred, excellent, stable, and indestructible region won before by thy own deeds.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ययातियु हेळिदनु: “भगवन्! लोकपितामह! ननगॊंदु संशयविदॆ. अदन्नु होगलाडिसबेकु. एकॆंदरॆ बेरॆ यारल्लियू इदन्नु केळलारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् संशयो मेऽस्ति कश्चित् तं छेत्तुमर्हसि।  
@@ -298,6 +343,13 @@ _ययाति बोले—_ भगवन्! मेरे मनमें 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बहळ सहस्रारु वर्षगळ काल प्रजापालनॆयिंद बॆळॆद, अनेक क्रतु-दानादिगळिंद नानु महा फलवन्नु गळिसिद्दॆनु.
+
+आदरॆ, अदु स्वल्पवे समयदल्लि क्षीणवागि नानु हेगॆ बिद्दॆ? भगवन्! नानु गळिसिद शाश्वत लोकगळु निनगॆ तिळिदे इवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -328,6 +380,13 @@ _ययाति बोले—_ भगवन्! मेरे मनमें 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पितामहनु हेळिदनु: “बहळ सहस्रारु वर्षगळ काल प्रजापालनॆयिंद बॆळॆद, अनेक क्रतु-दानादिगळिंद नीनु महा फलगळन्नु गळिसिद्दॆ.
+
+आदरॆ अवन्नु ऒंदे ऒंदु दोषदिंद अवुगळन्नु कळॆदुकॊंडु इल्लिंद कॆळगुरुळिदॆ. राजेंद्र! अभिमानदिंद नीनु स्वर्गवासिगळिंद धिक्करिसल्पट्टॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -360,6 +419,11 @@ _ब्रह्माजी बोले—_ राजेन्द्र! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजर्षे! ई लोकवु मानदिंद, बलदिंद, हिंसॆयिंद, मोसदिंद मत्तु मायॆयिंद शाश्वतवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नायं मानेन राजर्षे न बलेन न हिंसया।  
@@ -380,6 +444,11 @@ _ब्रह्माजी बोले—_ राजेन्द्र! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नीनु मेलिरुववरन्नागली, कॆळगिरुववरन्नागली, मुध्यमरन्नागली अवमानिसकूडदु. अभिमानद किच्चिगॆ सिलुकिदवरिगॆ ऎंदू यारू समरॆनिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नावमान्यास्त्वया राजन्नधमोत्कृष्टमध्यमाः ।  
@@ -399,6 +468,11 @@ _ब्रह्माजी बोले—_ राजेन्द्र! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न ई पतन मत्तु आरोहणवन्नु याव नररु हेळुत्तारो अवरु ऎल्ल कष्टगळन्नु दाटुत्तारॆ ऎन्नुवुदरल्लि संशयविल्ल!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -443,6 +517,11 @@ Thus addressed, Yayati said, 'O holy one, I have a doubt, which, it behoveth the
 "Narada continued, 'O monarch, even such was the distress into which Yayati fell in consequence of vanity, and such was the distress into which Galava fell owing to his obstinacy. They that desire their own good should listen to friends that wish them well. Obstinacy should never be entertained, for obstinacy is always the root of ruin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “महीपते! ई रीति अभिमानदिंद हिंदॆ ययाति मत्तु गालवरु अति निर्बंधक्कागि दोषगळन्नु हॊंदिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष दोषोऽभिमानेन पुरा प्राप्तो ययातिना।  
@@ -462,6 +541,11 @@ _नारदजी कहते हैं—_ राजन्! इस प्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तम्म एळिगॆयन्नु बयसुववरु सुहृदयर हितकामनॆगळन्नु केळबेकु. हठवन्नु माडबारदु. एकॆंदरॆ हठवु क्षयवन्नु तरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -486,6 +570,11 @@ _नारदजी कहते हैं—_ राजन्! इस प्र
 <details><summary>Ganguli</summary>
 
 For this reason, O son of Gandhari, forsake vanity and wrath, O hero, make peace with the sons of Pandu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद गांधारे! नीनू कूड मानक्रोधगळन्नु तॊरॆदु वीर पांडवरॊंदिगॆ संधि माडिको! पार्थिव! ई रंपाटवन्नु त्यजिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -540,6 +629,11 @@ Avoid anger, O king, that which is given away, that which is done, the austeriti
 He that succeedeth in understanding this truly superior and excellent history, that is approved by persons of great learning as well as by those that are freed from anger and lust, and that is enforced by various references to scriptures and reason, obtaineth a knowledge of virtue and profit and desire, and enjoyeth the sovereignty of the whole world!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! एनन्नु कॊडुत्तीवो, एनन्नु माडुत्तेवो, एनु तपस्सन्नु तपिसुत्तेवो, एनु यज्ञगळन्नु माडुत्तेवो अवुगळु नाशवागुवुदिल्ल. बेरॆ यारू तॆगॆदुकॊळ्ळुवुदिल्ल. माडुववनल्लदे बेरॆ यारिगू अवु तलुपुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददाति यत् पार्थिव यत् करोति  
@@ -569,6 +663,11 @@ He that succeedeth in understanding this truly superior and excellent history, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई उत्तम महाख्यानवन्नु बहुश्रुतरु रोषरागगळन्नु कळॆदुकॊंडवरु लोकक्कॆ बहुरीतिगळल्लि मूरूवर्गद दृष्टिगळिंद तोरिसि कॊट्टरॆ अवरु भूमियन्नु पडॆयुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं महाख्यानमनुत्तमं हितं  
@@ -580,6 +679,11 @@ He that succeedeth in understanding this truly superior and excellent history, t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यह महत्त्वपूर्ण उपाख्यान उन महापुरुषोंका है, जो अनेक शास्त्रोंके ज्ञाता तथा रोष और रागसे रहित थे। यह सबके लिये परम उत्तम और हितकर है। लोकमें इसपर नाना प्रकारसे विचार करके निश्चित किये हुए सिद्धान्तको अपनाकर धर्म, अर्थ और कामपर दृष्टि रखनेवाला पुरुष इस पृथ्वीका उपभोग करता है॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि गालवचरितॆयल्लि नूराइप्पत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

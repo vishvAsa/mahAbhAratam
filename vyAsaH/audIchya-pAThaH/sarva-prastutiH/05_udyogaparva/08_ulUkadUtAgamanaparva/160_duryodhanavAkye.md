@@ -15,6 +15,11 @@ title_full = "160 दुर्योधनका उलूकको दूत �
 
 दुर्योधनका उलूकको दूत बनाकर पाण्डवोंके पास भेजना और उनसे कहनेके लिये संदेश देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुर्योधननु शकुनिय मग उलूकन मूलक पांडवरिगॆ अपमानकारक संदेशवन्नु हेळि कळुहिसिदुदु (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -128,6 +133,11 @@ _संजय कहते हैं—_ महाराज! महात्म�
 "Sanjaya said, 'After the high-souled Pandavas, O king, had encamped by the side of the Hiranwati, the Kauravas also fixed their camps. And king Duryodhana having strongly posted his troops and paid homage to all the kings (on his side) and planted outposts and bodies of soldiers for the protection of warriors, summoned those rulers of men, viz., Karna and Dussasana and Sakuni, the son of Suvala, and began O Bharata, to consult with them. And king Duryodhana, O Bharata, having (first) consulted with Karna, and (next), O monarch, with Karna and his (own) brother Dussasana, and Suvala's son all together, then summoned, O bull among men, Uluka and bringing him into his presence in private, told him, O king, these words, 'O Uluka, O son of an adept at dice, repair thou unto the Pandavas and the Somakas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “भारत! राजन्! हिरण्वती तीरदल्लि महात्म पांडवरु बीडु बिट्टिरलु महाराज दुर्योधननु कर्णनॊंदिगॆ, राजेंद्र सौबलनॊंदिगॆ मत्तु दुःशासननॊंदिगॆ इरुवाग उलूकनन्नु करॆयिसि हीगॆंदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र दुर्योधनो राजा कर्णेन सह भारत ॥ ४ ॥  
@@ -163,6 +173,13 @@ _संजय कहते हैं—_ महाराज! महात्म�
 <details><summary>Ganguli</summary>
 
 And repairing thither, repeat these my words (unto Yudhishthira) in the hearing of Vasudeva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“उलूक! कैतव्य[^bmr_05_157_157_1]! सोमकरॊंदिगिरुव पांडवरल्लिगॆ होगु!  होगि वासुदेवनु केळुवंतॆ नन्न मातुगळन्नु हेळु.
+
+[^bmr_05_157_157_1]: जूजाडुवुदरल्लि कुशलनादवन मग
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -202,6 +219,11 @@ And repairing thither, repeat these my words (unto Yudhishthira) in the hearing 
 That terrible battle between the Kurus and the Pandavas which had been expected from a long time back has, at last come. Those boastful words which Sanjaya brought to me, in the midst of the Kurus and which thou hadst, with Vasudeva and thy younger brothers, uttered in deep roar,--the time, O son of Kunti, hath at last come for making them good.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“बहळ वर्षगळिंद कादुकॊंडिरुव लोकभयंकरवाद, पांडवर मत्तु कुरुगळ नडुविन युद्धवु बंदॊदगिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदेतत् कत्थनावाक्यं संजयो महदब्रवीत् ॥ ८ ॥  
@@ -239,6 +261,11 @@ That terrible battle between the Kurus and the Pandavas which had been expected 
 <details><summary>Ganguli</summary>
 
 Do ye achieve, therefore, all which ye have pledged yourselves to achieve.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! कुरुगळ मध्यॆ संजयनु हेळिद नीवु जोरागि कॊच्चिकॊंडिरुववुगळन्नु तोरिसुव कालवु बंदॊदगिदॆ. नीवु हेगॆ प्रतिज्ञॆ माडिद्दिरो अवॆल्लवन्नू माडितोरिसि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1958,6 +1985,11 @@ And addressing Uluka again, he said, 'Say once more unto Dhananjaya in the beari
 Recalling to thy mind the sufferings occasioned by your banishment from the kingdom, the woes of your sojourn in the woods, and 'he affliction of Krishna, be a man, O son of Pandu!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! क्रूरवाद राज्यहरण, वनवास, मत्तु द्रौपदिय परिक्लेशगळन्नु स्मरिसिकॊंडु पुरुषरागिरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राष्ट्रान्निर्वासनक्लेशं वनवासं च पाण्डव।  
@@ -1990,6 +2022,11 @@ Recalling to thy mind the sufferings occasioned by your banishment from the king
 That for which a Kshatriya lady bringeth forth a son is now arrived! Displaying, therefore, in battle, thy might, energy, courage, manliness, and great dexterity and speed in the use of weapons, appease thy wrath! Afflicted with woe, and dispirited and exiled (from home) for a long time, and driven from his kingdom, who is there whose heart would not break? Who is there, well-born, and brave, and uncovetous of other's wealth, that would not have his wrath excited when his kingdom descending from generation to generation is attacked?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ क्षत्रिय गर्भदिंद हुट्टि बंदिरुवुदे आगिद्दरॆ बलवन्नू, शौर्यवन्नू, उत्तम अस्त्रलाघववन्नू, पौरुषवन्नू प्रदर्शिसि कोपक्कॆ मुक्तायवन्नु माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदर्थं क्षत्रिया सूते सर्वं तदिदमागतम्।  
@@ -2016,6 +2053,11 @@ That for which a Kshatriya lady bringeth forth a son is now arrived! Displaying,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऐश्वर्यदिंद भ्रंशितनागि दीर्घकालदवरॆगॆ दीननागि, परिक्लिष्टगळन्नु अनुभविसिरुव यार हृदयवु ताने ऒडॆयुवुदिल्ल?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2049,6 +2091,11 @@ That for which a Kshatriya lady bringeth forth a son is now arrived! Displaying,
 Realise in deeds those high words that thou hadst said! One that only boasts without being able to do anything is regarded as a worthless man by those that are good.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तम कुलदल्लि जनिसि, परर वित्तवन्नु बयसुववनु राज्यवन्ने चूरुमाडि आक्रमिसिरुवाग यारु ताने कोपदिंद उरियुवुदिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुले जातस्य शूरस्य परवित्तेष्वगृध्यतः।  
@@ -2073,6 +2120,11 @@ Realise in deeds those high words that thou hadst said! One that only boasts wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु हेळुव महावाक्यवन्नु कर्मद मूलक माडि तोरिसु! कॆलसमाडदे जंबकॊच्चिकॊळ्ळुववनन्नु संतरु कुपुरुषनॆंदु तिळियुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2102,6 +2154,13 @@ Realise in deeds those high words that thou hadst said! One that only boasts wit
 <details><summary>Ganguli</summary>
 
 Recover thy kingdom and those possessions that are now owned by thy foes!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्दमाडुववरु ई ऎरडक्कागि युद्धमाडुत्तारॆ - शत्रुगळिंद स्थानवन्नु पशपडिसिकॊळ्ळलु मत्तु राज्यवन्नु पुनः पडॆदुकॊळ्ळलु. आदुदरंतॆ पुरुषनंतॆ नडॆदुको.
+
+नावु अथवा नीनु गॆद्दु ई पृथ्वियन्नु आळोण. अथवा नम्मिंद कॊल्लल्पट्टु वीरस्वर्गक्कॆ होगुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2186,6 +2245,11 @@ For twelve long years hadst thou been exiled from home into the woods, and one w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! राष्ट्रदिंद हॊरगट्टिदुदन्नु, वनवासद क्लेशवन्नु, कृष्णॆय परिक्लेशवन्नु नॆनपिसिकॊंडु पुरुषनागु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राष्ट्रान्निर्वासनक्लेशं वनवासं च पाण्डव।  
@@ -2205,6 +2269,11 @@ For twelve long years hadst thou been exiled from home into the woods, and one w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुनः पुनः बंदु चुच्चुव अप्रियर वचनगळिगॆ सिट्टन्नु तोरिसु. एकॆंदरॆ सिट्टे पौरुषद लक्षण.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2236,6 +2305,15 @@ For twelve long years hadst thou been exiled from home into the woods, and one w
 Remembering the pangs of banishment from the kingdom and of thy sojourn in the woods, as also those which Krishna had suffered, be thou a man! Display thy wrath towards those that repeatedly utter harsh words at thee and thy brothers! indeed, wrath (such as that) would consist in manliness! Let thy anger, thy might and prowess, and knowledge, and thy lightness of hand in the use of weapons, be exhibited? Fight, O son of Pritha, and prove to be a man! The incantations in respect of all thy weapons have been performed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! संग्रामदल्लि निन्न क्रोध, बल, वीर्य, ज्ञानयोग मत्तु अस्त्रलाघववन्नु तोरिसु. पुरुषनागु.”
+
+उलूक! आ शंड, मूढ, तुंबा तिन्नुव, अविद्यक भीमसेननिगॆ नन्न मातुगळन्नु मत्तॊम्मॆ हेळु.
+
+“वृकोदर! अशक्तनंतॆ सभामध्यदल्लि शपिसिरुवंतॆ, ऒंदुवेळॆ शक्यनादरॆ दुःशासनन रक्तवन्नु कुडि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोधो बलं तथा वीर्यं ज्ञानयोगोऽस्त्रलाघवम्।  
@@ -2259,6 +2337,11 @@ Remembering the pangs of banishment from the kingdom and of thy sojourn in the w
 <details><summary>Ganguli</summary>
 
 The field of Kurukshetra is free from mire. Thy steeds are hale and strong. Thy soldiers have received their pay. With Kesava, therefore, as (thy) second, fight (with us)! Without encountering Bhishma as yet, why dost thou indulge in such boasts?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आयुधगळिगॆ अरकविट्टागिदॆ, निन्न सैनिकरु मत्तु कुदुरॆगळु दष्टपुष्टवागिवॆ. केशवनॊंदिगॆ कुरुक्षेत्रक्कॆ बंदु युद्धमाडु!”””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3122,6 +3205,11 @@ Then also will thy heart turn away from the thought of ruling the earth, like th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘पार्थ! जैसे अपवित्र मनुष्यका मन स्वर्गकी ओरसे निवृत्त हो जाता है (क्योंकि उसके लिये स्वर्गकी प्राप्ति असम्भव है), उसी प्रकार तुम्हारा मन भी उस समय इस पृथ्वीपर राज्यशासन करनेसे निराश होकर निवृत्त हो जायगा। अर्जुन! शान्त होकर बैठ जाओ। राज्य तुम्हारे लिये अत्यन्त दुर्लभ है। जिसने तपस्या नहीं की है, वह जैसे स्वर्ग पाना चाहे, उसी प्रकार तुमने भी राज्यकी अभिलाषा की है॥१२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि उलूकदूतागमन पर्वदल्लि दुर्योधनवाक्यदल्लि नूराऐवत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

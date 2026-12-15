@@ -14,6 +14,11 @@ title_full = "113 ऋष्यशृंगका अंगराज लोमप
 
 ऋष्यशृंगका अंगराज लोमपादके यहाँ जाना, राजाका उन्हें अपनी कन्या देना, राजाद्वारा विभाण्डक मुनिका सत्कार तथा उनपर मुनिका प्रसन्न होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अवरु राक्षसरॆंदु मगनन्नु तडॆदरू, इन्नॊम्मॆ विभांडकनिल्लदिरुवाग वैश्यॆयु बंदु अवनन्नु लोमपादन बळि करॆदुकॊंडु होदुदु; मळॆसुरिदु भूमियु समृद्धवादुदु; राजकुमारि शांति मत्तु ऋष्यशृंगर विवाह (1-11). विभांडकनु नडॆदुदॆल्लवन्नू स्वीकरिसि आशीर्वदिसिदुदु (12-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -30,6 +35,11 @@ title_full = "113 ऋष्यशृंगका अंगराज लोमप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विभांडकनु हेळिदनु: “मगने! अवरु नोडलु अद्भुत रूपधरिसि तिरुगाडुव राक्षसरु. अतुल्य रूपवंतराद आदरॆ घोरराद अवरु सदा तपस्सिगॆ विघ्नवन्नु तंदु निल्लिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -60,6 +70,11 @@ _विभाण्डकने कहा—_ बेटा! इस प्रक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! अवर सुंदर देहगळन्नु तोरिसि विविध तरहगळल्लि अवरु प्रलोभगॊळिसलु नोडुत्तिरुत्तारॆ. तम्म उग्र कर्मगळिंद वनगळल्लिद्द मुनिगळन्नु सुख मत्तु लोकगळिंद बीळिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुरूपरूपाणि च तानि तात  
@@ -83,6 +98,11 @@ _विभाण्डकने कहा—_ बेटा! इस प्रक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अत्मवन्नु नियंत्रणदल्लिट्टुकॊंडिरुव मुनियु, सत्यवंतर लोकगळन्नु प्रार्थिसुत्तिद्दरॆ, अवरन्नु दूरविडबेकु. पापवन्नु तिळियद मगने! तापसरिगॆ विघ्नवन्नु तंदु आ पापचारिगळु संतोषपडुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -113,6 +133,11 @@ _विभाण्डकने कहा—_ बेटा! इस प्रक�
 "Vibhandaka said, 'Those are, O son!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगने! आ मद्य पानीयगळु पापगळु, असच्च जनरु तॆगॆदुकॊळ्ळुववु. ई बण्ण बण्णद, कांतियुक्त सुगंधित मालॆगळु मुनिगळिगल्ल. अवु राक्षसरिगॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असज्जनेनाचरितानि पुत्र  
@@ -140,6 +165,11 @@ _विभाण्डकने कहा—_ बेटा! इस प्रक�
 <details><summary>Ganguli</summary>
 
 Rakshasas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “अवरु राक्षसरॆंदु मगनन्नु तडॆदु विभांडकनु अवळन्नु हुडुकलु होदनु. मूरु दिनगळु हुडुकि अवळन्नु काणदे, तन्न आश्रमक्कॆ हिंदिरुगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -174,6 +204,11 @@ Rakshasas.
 <details><summary>Ganguli</summary>
 
 They walk about in that wonderfully beautiful form.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ पुनः काश्यपनु श्रामणदिंद हण्णुगळु हुडुकलु होदाग, आ वैश्यॆयु मुनि ऋष्यशृंगनन्नु पुनः लोभगॊळिसलु बंदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -216,6 +251,11 @@ They walk about in that wonderfully beautiful form.
 Their strength is unrivalled and their beauty great And they always meditate obstruction to the practice of penances. And, O my boy, they assume lovely forms and try to allure by diverse means. And those fierce beings hurled the saints, the dwellers of the woods, from blessed regions (won by their pious deeds) And the saint who hath control over his soul, and who is desirous of obtaining the regions where go the righteous, ought to have nothing to do with them. And their acts are vile and their delight is in causing obstruction to those who practise penance; (therefore) a pious man should never look at them. And, O son! those were drinks unworthy to be drunk, being as they were spirituous liquors consumed by unrighteous men. And these garlands, also, bright and fragrant and of various hues, are not intended for saints.' Having thus forbidden his son by saying that those were wicked demons, Vibhandaka went in quest of her. And when by three day's search he was unable to trace where she was he then came back to his own hermitage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळन्नु नोडिदॊडनॆये प्रहृष्टनाद ऋष्यशृंगनु संभ्रांतगॊंडवनंतॆ अवळन्नु भेटिमाडिदनु. मत्तु हेळिदनु: “बेगनॆ नन्न तंदॆयु बरुवुदरॊळगॆ निन्न आश्रमक्कॆ होगोण!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वैव तामृष्यशृङ्गः प्रहृष्टः  
@@ -251,6 +291,11 @@ Their strength is unrivalled and their beauty great And they always meditate obs
 In the meanwhile, when the son of Kasyapa had gone out to gather fruits, then that very courtesan came again to tempt Rishyasringa in the manner described above. And as soon as Rishyasringa had her in sight, he was glad and hurriedly rushing towards him said, 'Let us go to thy hermitage before the return of my father.' Then, O king! those same courtesans by contrivances made the only son of Kasyapa enter their bark, and unmoored the vessel. And by various means they went on delighting him and at length came to the side of Anga's king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग अवळु काश्यपन ऒब्बने मगनन्नु विविधरीतिगळल्लि प्रलोभगॊळिसुत्ता दोणिय मेलॆ कूरिसि, अंगराजन बळिगॆ करॆदॊय्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राजन् काश्यपस्यैकपुत्रं  
@@ -278,6 +323,11 @@ In the meanwhile, when the son of Kasyapa had gone out to gather fruits, then th
 <details><summary>Ganguli</summary>
 
 And leaving then that floating vessel of an exceedingly white tint upon the water, and having placed it within sight of the hermitage, he similarly prepared a beautiful forest known by the name of the Floating Hermitage.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आश्रमदंतॆ काणुत्तिद्द अतीव शुभ्रवागिद्द आ नावॆयन्नु अदरंतॆये तोरुत्तिद्द राजाश्रम ऎंब हॆसरिन बण्ण बण्णद वनद हत्तिर निल्लिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -314,6 +364,11 @@ And leaving then that floating vessel of an exceedingly white tint upon the wate
 The king, however, kept that only son of Vibhandaka within that part of the palace destined for the females when of a sudden he beheld that rain was poured by the heavens and that the world began to be flooded with water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु विभांडकन ऒब्बने मगनन्नु अंतःपुरदल्लि इरिसिदनु. तक्षणवे देवतॆगळु मळॆसुरिसिदुदन्नु नोडिदनु. भूमियु नीरिनिंद तुंबिकॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तःपुरे तं तु निवेश्य राजा  
@@ -347,6 +402,11 @@ The king, however, kept that only son of Vibhandaka within that part of the pala
 <details><summary>Ganguli</summary>
 
 And Lomapada, the desire of his heart fulfilled, bestowed his daughter Santa on Rishyasringa in marriage. And with a view to appease the wrath of his father, he ordered kine to be placed, and fields to be ploughed, by the road that Vibhandaka was to take, in order to come to his son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न आसॆयु परिपूर्णवागलु लोमपादनु तन्न मगळु शांतियन्नु ऋष्यशृंगनिगॆ कॊट्टनु. क्रोधक्कॆ प्रतीकारवागि अवनु मार्गवन्नु रचिसि अल्लल्लि गोवुगळन्नू गोपालकरन्नू इरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -388,6 +448,11 @@ And Lomapada, the desire of his heart fulfilled, bestowed his daughter Santa on 
 And the king also placed plentiful cattle and stout cowherds, and gave the latter the following order:
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभांडकनु बरुत्तानॆ ऎंदु राजनु वीर गोपालकरिगॆ हेळिदनु: “महर्षि विभांडकनु तन्न मगनन्नु हुडुकिकॊंडु बंदु निम्मन्नु प्रश्निसिदरॆ अवनिगॆ प्रांजलि बद्धरागि हेळबेकु: “ई पशुगळु निन्न मगनिगॆ सेरिद्दु, ई बॆळॆगळू कूड. महर्षे! निनगॆ प्रियवागुव एनु कॆलसवन्नु माडबेकु? नावॆल्लरू निन्न दासरु मत्तु मातिगॆ बद्धरु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विभाण्डकस्याव्रजतः स राजा  
@@ -421,6 +486,11 @@ And the king also placed plentiful cattle and stout cowherds, and gave the latte
 "When the great saint Vibhandaka should enquire of you about his son, ye must join your palms and say to him that these cattle, and these ploughed fields belong to his son and that ye are his slaves, and that ye are ready to obey him in all that he might bid.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+फलमूलगळन्नु हिडिदु तन्न आश्रमक्कॆ हिंदिरुगिद मुनियु चंडकोपिष्टनादनु. अल्लि तन्न पुत्रनन्नु हुडुकिदरू अल्लि इल्लदिरुवुदन्नु नोडिद अवनु इन्नू हॆच्चु कुपितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोपायात् स मुनिश्चण्डकोपः  
@@ -450,6 +520,11 @@ And the king also placed plentiful cattle and stout cowherds, and gave the latte
 Now the saint, whose wrath was fierce, came to his hermitage, having gathered fruits and roots and searched for his son. But not finding him he became exceedingly wroth. And he was tortured with anger and suspected it to be the doing of the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु कोपक्कॆ सिलुकि, इदु राजन कॆलस ऎंदु शंकिसि अंगराज मत्तु अवन राज्यवन्नु सुट्टुबिडलु चंपानगरिगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स कोपेन विदीर्यमाण  
@@ -473,6 +548,11 @@ Now the saint, whose wrath was fierce, came to his hermitage, having gathered fr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आयासगॊंडु हसिवॆयिंद बळलिद काश्यपनु मार्गदल्लि समृद्धवागिद्द गोवुगळ हिंडन्नु नोडिदनु. गोपरु अवनिगॆ अवने राजनो ऎंबंतॆ विधिवत्तागि पूजिसिदरु मत्तु रात्रि अल्लिये तंगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -503,6 +583,11 @@ Now the saint, whose wrath was fierce, came to his hermitage, having gathered fr
 And therefore, he directed his course towards the city of Champa having made up his mind to burn the king, his city, and his whole territory. And on the way he was fatigued and hungry, when he reached those same settlements of cowherds, rich with cattle. And he was honoured in a suitable way by those cowherds and then spent the night in a manner befitting a king. And having received very great hospitality from them, he asked them, saying, 'To whom, O cowherds, do ye belong?' Then they all came up to him and said, 'All this wealth hath been provided for thy son.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरिंद अतीव सत्कारवन्नु पडॆदु “सौम्यरे! इदु यारद्दु?” ऎंदु केळिदनु. आग ऎल्लरू अवन बळिबंदु “ई धनवॆल्लवू निन्न मगनद्दु!” ऎंदु हेळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवाप्य सत्कारमतीव तेभ्यः  
@@ -526,6 +611,11 @@ And therefore, he directed his course towards the city of Champa having made up 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्थळ स्थळगळल्लि अवनिगॆ पूजॆ दॊरॆयितु मत्तु अवरिंद अदे मधुर प्रलापगळन्नु केळि सिट्टन्नु कळॆदु प्रशांतनागि संतोषगॊंडे अंगपतिय पुरवन्नु प्रवेशिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -554,6 +644,11 @@ And therefore, he directed his course towards the city of Champa having made up 
 <details><summary>Ganguli</summary>
 
 At different places he was thus honoured by that best of men, and saw his son who looked like the god Indra in heaven. And he also beheld there his daughter-in-law, Santa, looking like lightning issuing from a (cloud).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ नरर्षभनु अवनन्नु संपूजिसिदनु. मत्तु अल्लि अवनु दिवियल्लि इंद्रदेवनंतिरुव मगनन्नु मत्तु मिंचिनंतॆ ओडाडुत्तिरुव सॊसॆ शांतियन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -585,6 +680,11 @@ At different places he was thus honoured by that best of men, and saw his son wh
 And having seen the hamlets and the cowpens provided for his son and having also beheld Santa, his great resentment was appeased. And O king of men! Vibhandaka expressed great satisfaction with the very ruler of the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ग्रामगळन्नू, गो हिंडुगळन्नू, मग मत्तु शांतियन्नू नोडिद अवन तीव्र कोपवु शांतवायितु. नरेंद्र! आग विभांडकनु भूमिपतिगॆ परम करुणॆयन्नु तोरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ग्रामांश्च घोषांश्च सुतस्य दृष्ट्‌वा  
@@ -614,6 +714,11 @@ And having seen the hamlets and the cowpens provided for his son and having also
 And the great saint, whose power rivalled that of the sun and the god of fire, placed there his son, and thus spake, 'As soon as a son is born to thee, and having performed all that is agreeable to the king, to the forest must thou come without fail.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिये मगनन्नु इरिसि सूर्याग्निसमप्रभावि महर्षियु हेळिदनु: “मगनु जनिसिद कूडले, राजनिगॆ प्रियवादुदॆल्लवन्नू माडि वनक्कॆ मरळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तत्र निक्षिप्य सुतं महर्षि-  
@@ -641,6 +746,11 @@ And the great saint, whose power rivalled that of the sun and the god of fire, p
 <details><summary>Ganguli</summary>
 
 And Rishyasringa did exactly as his father said, and went back to the place where his father was. And, O king of men!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन मातुगळन्नु नॆरवेरिसि ऋष्यशृंगनु तन्न तंदॆयिरुवल्लिगॆ होदनु. शांतियादरो अवनन्नु अनुसरिसि होदळु. नरेंद्र! अजमीढ! आकाशदल्लि रोहिणियु चंद्रनन्नु हिंबालिसुवंतॆ, सुभगॆ अरुंधतियु वसिष्ठनन्नु, लोपामुद्रॆयु अगस्त्यनन्नु, दमयंतियु नलनन्नु, शचियु वज्रधरनन्नु, नाडायनियु चंद्रसेननन्नु, मत्तु वश्यॆयु नित्यवू मुद्गलनन्नु सेवॆगैयुवंतॆ वनस्थनाद ऋष्यशृंगनिगॆ प्रीतियिंद अवळु परिचरियन्नु माडिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -746,6 +856,11 @@ And as Damayanti was an obedient wife to Nala, or as Sachi is to the god who hol
 This is the holy hermitage which belonged to him. Beautifying the great lake here, it bears holy fame. Here perform thy ablutions and have thy desire fulfilled. And having purified thyself, direct thy course towards other holy spots,'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन कांतिसूसुव आश्रमवे इदु मत्तु शोभिसुव पुण्य महा सरोवर. राजन्! इल्लि स्नानमाडि कृतकृत्यनागु, विशुद्धनागु. अनंतर इतर तीर्थगळिगॆ होगोण.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याश्रमः पुण्य एषोऽवभाति  
@@ -757,6 +872,11 @@ This is the holy hermitage which belonged to him. Beautifying the great lake her
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उनका यह पुण्यमय आश्रम, जो पवित्र कीर्तिसे युक्त है, इस महान् कुण्डकी शोभा बढ़ाता हुआ प्रकाशित हो रहा है, राजन्! यहाँ स्नान करके शुद्ध एवं कृतकृत्य होकर अन्य तीर्थोंकी यात्रा करो॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि ऋष्यशृंगोपाख्यानदल्लि नूराहदिमूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

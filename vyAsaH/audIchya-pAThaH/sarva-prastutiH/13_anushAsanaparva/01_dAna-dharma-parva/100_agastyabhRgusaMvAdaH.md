@@ -14,6 +14,11 @@ title_full = "100 नहुषका पतन, शतक्रतुका इ�
 
 नहुषका पतन, शतक्रतुका इन्द्रपदपर पुनः अभिषेक तथा दीपदानकी महिमा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नहुषन पतन, शतक्रतुवन्नु इंद्रपदवियल्लि पुनः अभिषेकिसिदुदु; दीपदानद महिमॆ (1-37).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "100 नहुषका पतन, शतक्रतुका इ�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'How was Nahusha plunged into distress? How was he hurled down on the earth? How, indeed, was he deprived of the sovereignty of the gods? It behoveth thee to recite everything to me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “नहुषनु हेगॆ विपत्तिगॊळगादनु? अवनु हेगॆ भूमिय मेलॆ बिद्दनु मत्तु अनिंद्रत्ववन्नु हॊंदिदनु? इदर कुरितु हेळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _युधिष्ठिरने पूछा—_ पितामह! रा�
 "Bhishma said, 'Even thus did those two Rishis, viz., Bhrigu and Agastya, converse with each other. I have already told thee how Nahusha, when he first became the chief of the gods, acted in a becoming way. Verily, all acts of human and celestial nature flowed from that high souled royal sage!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हीगॆ भृगु मत्तु अगस्त्यरु मातनाडिकॊळ्ळुत्तिरुवाग आ महात्मा नहुषन मनॆयल्लि दिव्य मत्तु मानुष क्रियॆगळॆल्लवू नडॆयुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तयोः संवदतोः क्रियास्तस्य महात्मनः।  
@@ -94,6 +109,11 @@ _भीष्मजीने कहा—_ राजन्! जब महर्�
 <details><summary>Ganguli</summary>
 
 The offering of light, and all other rites of a similar kind, the due presentation of Valis, and all rites as are performed on especially sacred days,--all these were properly observed by the high-souled Nahusha who had become the sovereign of the deities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दीपदान, सर्वोपकरणगळ सहित बलिकर्म, मत्तु विविध प्रकारद स्नान-अभिषेक मॊदलादवुगळु हिंदिनंतॆये प्रारंभगॊंडिद्दवु. देवलोक मत्तु नरलोकगळल्लि विद्वांसरु सदाचारगळॆंदु हेळिद्द ऎल्लवू आ महात्म देवराज नहुषनल्लि नडॆयुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -131,6 +151,11 @@ The offering of light, and all other rites of a similar kind, the due presentati
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! गृहस्थन मनॆयल्लि धूपदान, दीपदान मत्तु नमस्कारगळे मॊदलाद सदाचारगळ पालनॆयागुत्तिद्दरॆ आ गृहस्थनु सर्वथा उन्नतियन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते चेद् भवन्ति राजेन्द्र ऋद्‌ध्यन्ते गृहमेधिनः।  
@@ -154,6 +179,13 @@ The offering of light, and all other rites of a similar kind, the due presentati
 <details><summary>Ganguli</summary>
 
 Pious acts are always observed by those that are possessed of wisdom, in both the world of men and that of the deities. Verily, O foremost of kings, if such acts are observed, householders always succeed in acquiring prosperity and advancement. Even such is the effect of the gift of lamps and of incense, as also of bows and prostrations, to the deities. When food is cooked, the first portion thereof should be offered to a Brahmana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तयाराद अडुगॆयन्नु हेगॆ मॊदलु ब्राह्मणरिगॆ बडिसुत्तारो हागॆ मनॆयल्लि देवतॆगळिगॆ अन्नद बलियन्नु कॊडुत्तारॆ. अदरिंद देवतॆगळु प्रीतरागुत्तारॆ. [^bmr_13_103_103_1]
+
+[^bmr_13_103_103_1]: ग्रहायाग्रं (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -186,6 +218,11 @@ Pious acts are always observed by those that are possessed of wisdom, in both th
 The particular offerings called Vali should also be presented to the household deities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलिकर्मगळन्नु माडुवुदरिंद गृहस्थनिगॆ ऎष्टु संतोषवागुत्तदॆयो अदक्कू नूरु पट्टु संतोषवु देवतॆगळिगागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा च गृहिणस्तोषो भवेद् वै बलिकर्मणि।  
@@ -205,6 +242,11 @@ The particular offerings called Vali should also be presented to the household d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ साधुजनरु तमगॆ गुणदायकवाद देवतॆगळिगॆ नमस्कार मत्तु अवरिगॆ धूप-दीपगळन्नु नीडुवुदन्नु प्रशंसिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +273,13 @@ The particular offerings called Vali should also be presented to the household d
 <details><summary>Ganguli</summary>
 
 The deities become gratified with such gifts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विद्वांसरु नीरिनिंद स्नान माडि देवतॆगळिगॆ माडुव नमस्कार पूर्वक तर्पणादि कर्मगळिंद देवतॆगळु संतुष्टरागुत्तारॆ. मनॆयल्लि विधिपूर्वक अर्चितराद देवतॆगळॆल्लरू प्रीतरागुत्तारॆ. [^bmr_13_103_103_2]
+
+[^bmr_13_103_103_2]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: पितरश्च महाभागा ऋषयश्च तपोधनाः।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -260,6 +309,11 @@ The deities become gratified with such gifts.
 It is also well-known that the measure of gratification which the deities derive from such offerings is a hundred times as great as that which the householder himself derives from making them. Persons endued with piety and wisdom make offerings of incense and lights, accompanying them with bows and prostrations.
 
 Such acts are always fraught with advancement and prosperity to those that do them. Those rites which the learned go through in course of their ablutions, and with the aid of waters, accompanied with bows unto the gods, always contribute to the gratification of the gods. When worshipped with proper rites, the highly blessed Pitris, Rishis possessed of wealth of asceticism, and the household deities, all become gratified. Filled with such ideas, Nahusha, that great king, when he obtained the sovereignty of the deities, observed all these rites and duties fraught with great glory.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदे विचारवन्नु ताळि नरेश्वर नहुषनु महा सुरेंद्रत्ववन्नु पडॆदुकॊंडु आ अद्भुतकर्मवन्नु नडॆसिकॊंडु होगुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -293,6 +347,11 @@ Such acts are always fraught with advancement and prosperity to those that do th
 Some time after the good fortune of Nahusha waned, and as the consequence thereof, he disregarded all these observances and began to act in defiance of all restraints in the manner I have already adverted to.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ स्वल्प समयद नंतर अवन भाग्यक्षयद कालवु बरलु इवॆल्लवन्नू अल्लगळॆदु ई तरहद पापकर्मवन्नु माडतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्यचित् त्वथ कालस्य भाग्यक्षय उपस्थिते।  
@@ -316,6 +375,13 @@ Some time after the good fortune of Nahusha waned, and as the consequence thereo
 <details><summary>Ganguli</summary>
 
 The chief of the deities, in consequence of his abstention from observing the ordinances about the offers of incense and light, began to decline in energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ सुरेंद्रनु बलिकर्मगळिंद, धूपदीपोदकविधिगळन्नु माडदे सत्कर्मगळिंद विहीननादनु. आग अवन यज्ञशालॆगळिगॆ राक्षसरू बंदु बाधिसतॊडगिदरु. [^bmr_13_103_103_3]
+
+[^bmr_13_103_103_3]: बलदर्पतः (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -347,6 +413,11 @@ His sacrificial rites and presents were obstructed by Rakshasas. It was at this 
 At this time, Bhrigu, endued with great energy, addressed the son of Mitravaruna, saying, 'Do thou close thy eyes till I enter into the matted locks on thy head.' Having said this, Bhrigu of unfading glory and mighty energy entered into the matted locks of Agastya who stood still like a wooden post for hurling king Nahusha from the throne of Heaven. Soon after Nahusha saw Agastya approach him for bearing his vehicle. Beholding the lord of the deities Agastya addressed him, saying, 'Do thou yoke me to thy vehicle without delay.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ महाबलनु नसुनगुत्ता ऋषिश्रेष्ठ अगस्त्यनन्नु तन्न रथक्कॆ कट्टि सरस्वती तटक्कॆ तन्नन्नु कॊंडॊय्यलु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽस्य यज्ञविषयो रक्षोभिः पर्यबध्यत।  
@@ -370,6 +441,15 @@ At this time, Bhrigu, endued with great energy, addressed the son of Mitravaruna
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग महातेजस्वी भृगुवु मैत्रावरुणी अगस्त्यनिगॆ हेळिदनु: “नानु निन्न जटॆयन्नु प्रवेशिसुव वरॆगॆ निन्न कण्णुगळन्नु मुच्चबेड!”
+
+स्थाणुविनंतॆ निंतिद्द अवन जटॆयन्नु अच्युत सुमहातेजस्वी भृगुवु नृपनन्नु कॆळगुरुळिसुव सलुवागि प्रवेशिसिदनु.
+
+देवराजनु वाहनवन्नागि माडिकॊळ्ळलु आ ऋषिय समीप बंदनु. विशांपते! आग अगस्त्यनु सुरपतिगॆ ई मातन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +480,11 @@ At this time, Bhrigu, endued with great energy, addressed the son of Mitravaruna
 To what region shall I bear thee?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“इंद्र! शीघ्रवागि नन्नन्नु हूडु मत्तु ऎल्लिगॆ ऒय्यबेकु ऎन्नुवुदन्नू हेळु. सुराधिप! नीनु ऎल्लिगॆ होगबेकॆंदु हेळुत्तीयो अल्लिगॆ निन्नन्नु कॊंडॊय्युत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽगस्त्यः सुरपतिं वाक्यमाह विशाम्पते।  
@@ -421,6 +506,11 @@ To what region shall I bear thee?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हीगॆ हेळलु नहुषनु आ मुनियन्नु रथक्कॆ हूडिदनु. आग अगस्त्यन जटॆयल्लिद्द भृगुवु अत्यंत हर्षितनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -445,6 +535,11 @@ To what region shall I bear thee?
 <details><summary>Ganguli</summary>
 
 O lord of the deities, I shall bear thee to the spot which thou mayst be pleased to direct.' Thus addressed by him, Nahusha caused the ascetic to be yoked to his vehicle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म नहुषन वरदानद प्रभाववन्नु अरितिद्द भृगुवु आग अवनिगॆ तन्नन्नु काणिसिकॊळ्ळलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -473,6 +568,13 @@ O lord of the deities, I shall bear thee to the spot which thou mayst be pleased
 Bhrigu, who was staying within the matted locks of Agastya, became highly pleased at this act of Nahusha. He took care not to cast his eyes upon Nahusha. Fully acquainted with the energy which the illustrious Nahusha had acquired in consequence of the boon which Brahman had granted him, Bhrigu conducted himself in this way. Agastya also, though treated by Nahusha in this way, did not give way to wrath. Then, O Bharata, king Nahusha urged Agastya on with, his goad. The righteous-souled Rishi did not still give way to anger. The lord of the deities, himself giving way to anger, then struck Agastya on the head with his left foot.
 
 When the Rishi was thus struck on the head, Bhrigu, who was staying within Agastya's matted locks, became incensed and cursed Nahusha of sinful soul, saying, 'Since thou hast struck with thy foot on the head of this great Rishi, do thou, therefore, fall down on the earth, transformed into a snake, O wretch of wicked understanding!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! नहुषनु रथक्कॆ हूडिदरू अगस्त्यनु कुपितनागलिल्ल. राजनादरो अवनन्नु बारिकोलिनिंद हॊडॆदु ओडिसिदनु.
+
+आगलू आ धर्मात्मनु कुपितनागलिल्ल. आग कुपितनागि देवराजनु तन्न ऎडगालिनिंद अगस्त्यन शिरवन्नु ऒदॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -507,6 +609,13 @@ When the Rishi was thus struck on the head, Bhrigu, who was staying within Agast
 <details><summary>Ganguli</summary>
 
 Thus cursed by Bhrigu who had not been seen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन शिरद जटॆयल्लि अडगिद्द भृगुवु अत्यंत कृद्धनागि पापचेतस नहुषनन्नु शपिसिदनु.
+
+भृगुवु हेळिदनु: “दुर्मते! नीनु क्रोधदिंद ई महामुनिय शिरवन्नु कालिनिंद ऒदॆदिद्दीयॆ. आदुदरिंद शीघ्रदल्लिये नीनु सर्पवागि भूमिगॆ हॊरटु होगु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -544,6 +653,11 @@ Thus cursed by Bhrigu who had not been seen.
 Nahusha immediately became transformed into a snake and fell down on the earth, O chief of Bharata's race!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अदृष्टनागिद्द भृगुवु हीगॆ हेळलु अदरिंदागि नहुषनु सर्पवागि भूमिय मेलॆ बिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स तदा तेन सर्पो भूत्वा पपात ह॥२५॥  
@@ -569,6 +683,11 @@ Nahusha immediately became transformed into a snake and fell down on the earth, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! ऒंदु वेळॆ नहुषनु भृगुवन्नु नोडिद्दरॆ भृगुविगॆ तन्न तेजस्सिनिंद अवनन्नु कॆळगुरुळिसलु शक्यवागुत्तिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -600,6 +719,11 @@ Nahusha immediately became transformed into a snake and fell down on the earth, 
 <details><summary>Ganguli</summary>
 
 If O monarch, Nahusha had seen Bhrigu, the latter would not then have succeeded, by his energy, in hurling the former down on the earth. In consequence of the various gifts that Nahusha had made, as also his penances and religious observances though hurled down on the earth, O king, he succeeded in retaining his memory. He then began to propitiate Bhrigu with a view to the working out of the course.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! नहुषनु अनेक प्रकारद दानगळन्नु माडिद्दनु मत्तु तप-नियमगळ अनुष्ठानवन्नु माडिद्दनु. अदर प्रभावदिंद अवनु भूमिय मेलॆ बिद्दरू पूर्वजन्मद स्मृतियु अवनल्लित्तु. अवनु “नन्न शापवु अंत्यवागलि” ऎंदु भृगुवन्नु प्रसन्नगॊळिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -636,6 +760,11 @@ If O monarch, Nahusha had seen Bhrigu, the latter would not then have succeeded,
 Agastya also, filled with compassion, joined Nahusha in pacifying Bhrigu for bringing about an end of the course. At last Bhrigu felt compassion for Nahusha and provided' for the working out of the course.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आग कृपाविष्टनाद अगस्त्यनु अवन शापवन्नु अंत्यगॊळिसलु भृगुवन्नु प्रसन्नगॊळिसिदनु. आग कृपान्वितनाद भृगुवु अवनिगॆ अदन्नु नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽगस्त्यः कृपाविष्टः प्रासादयत तं भृगुम्।  
@@ -666,6 +795,13 @@ Agastya also, filled with compassion, joined Nahusha in pacifying Bhrigu for bri
 'Bhrigu said, 'There will appear a king (on earth) of the name of Yudhishthira, the foremost of his race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुवु हेळिदनु: “कुरूद्वह युधिष्ठिरनॆंब हॆसरिन राजनागुत्तानॆ. अवनु निन्नन्नु शापदिंद मोक्षगॊळिसुत्तानॆ.” हीगॆ हेळि अवनु अंतर्धाननादनु. [^bmr_13_103_103_4]
+
+[^bmr_13_103_103_4]: कुलोद्वहः (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा युधिष्ठिरो नाम भविष्यति कुलोद्वहः।  
@@ -685,6 +821,11 @@ _भृगुने कहा—_ राजन्! तुम्हारे क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महातेजस्वी अगस्त्यनू कूड शतक्रतुविन कार्यवन्नु माडि तन्न आश्रमपदवन्नु सेरि द्विजातियवरिंद पूजितनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -711,6 +852,11 @@ _भृगुने कहा—_ राजन्! तुम्हारे क�
 He will rescue thee from this curse.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! जनाधिप! नीनू कूड नहुषनन्नु शापदिंद मुक्तगॊळिसिदॆ. नीनु नोडुत्तिद्दंतॆये अवनु ब्रह्मसदनक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नहुषोऽपि त्वया राजंस्तस्माच्छापात्‌ समुद्‌धृतः।  
@@ -734,6 +880,11 @@ He will rescue thee from this curse.'
 <details><summary>Ganguli</summary>
 
 Having said this, the Rishi vanished in the very sight of Nahusha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नहुषनन्नु भूतलक्कॆ उरुळिसि भृगुवु ब्रह्मसदनक्कॆ होगि ब्रह्मनिगॆ इदन्नु निवेदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -762,6 +913,11 @@ Having said this, the Rishi vanished in the very sight of Nahusha.
 Agastya also, of mighty energy, having thus accomplished the business of the true Indra, that performer of a hundred sacrifices, returned to his own asylum, worshipped by all members of the regenerate order. Thou hast, O king, rescued Nahusha from Bhrigu's curse. Verily, rescued by thee, he ascended to the region of Brahman in thy sight. As regards Bhrigu, having hurled Nahusha on the earth, he went to the region of Brahman and informed the Grandsire of it. The Grandsire, having called Indra back, addressed the deities, saying. 'Ye deities, through the boon I had granted him, Nahusha had obtained the sovereignty of heaven. Deprived, however, of that sovereignty by the enraged Agastya, he has been hurled on the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग पितामहनु शक्र मत्तु देवतॆगळन्नु करॆदु हेळिदनु: “सुररे! नन्न वरदानदिंद नहुषनु देवराज्यवन्नु पडॆदुकॊंडनु. आदरॆ कुपितनाद अगस्त्यनिंद अवनु स्वर्गदिंद भ्रष्टनागि भूतलक्कॆ हॊरटुहोदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शक्रं समानाय्य देवानाह पितामहः।  
@@ -788,6 +944,11 @@ Agastya also, of mighty energy, having thus accomplished the business of the tru
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुररे! राजनिल्लदे इरुवुदु शक्यविल्ल. आदुदरिंद पुनः ई शक्रनन्नु देवराज्यदल्लि अभिषेकिसिरि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -818,6 +979,11 @@ Agastya also, of mighty energy, having thus accomplished the business of the tru
 <details><summary>Ganguli</summary>
 
 Ye deities, ye will not succeed in living without a chief. Do ye, therefore, once more install Indra in the sovereignty of Heaven.' Unto the Grandsire, O son of Pritha, who said so unto them, the deities filled with joy, replied, saying, 'So be it!' The divine Brahman then, O best of monarchs, installed Indra in the sovereignty of heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! पितामहन ई मातन्नु केळि देवतॆगळु संहृष्टरागि हागॆये आगलॆंदु पितामहनिगॆ हेळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -851,6 +1017,11 @@ Ye deities, ye will not succeed in living without a chief. Do ye, therefore, onc
 Made once more the chief' of the deities, Vasava began to shine in beauty and resplendence. Even this is what occurred in days of yore through the transgression of Nahusha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजशार्दूल! भगवंत ब्रह्मनिंद देवराज्यदल्लि अभिषिक्तनाद वासवनु मॊदलिनंतॆये विराजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽभिषिक्तो भगवता देवराज्ये च वासवः ॥ ३७ ॥  
@@ -876,6 +1047,11 @@ Made once more the chief' of the deities, Vasava began to shine in beauty and re
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ पूर्वकालदल्लि नहुषन अपराधदिंद ई घटनॆयु नडॆयितु मत्तु नहुषनु पुनः पुनः माडिद्द दीपदानादि पुण्यकर्मगळिंद सिद्धियन्नु पडॆदुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -906,6 +1082,11 @@ Made once more the chief' of the deities, Vasava began to shine in beauty and re
 <details><summary>Ganguli</summary>
 
 In consequence, however, of the merits he had acquired through acts of the kind I have mentioned Nahusha succeeded in once more regaining his lost position. Hence, when evening comes, persons leading the domestic mode of life should give lights. The giver of lights is sure to acquire celestial sight after death. Verily, givers of light become as resplendent as the full moon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद गृहस्थनु सायंकाल अवश्यवागि दीपदानवन्नु माडबेकु. दीपदानमाडुववनु मरणानंतर दिव्यचक्षुगळन्नु पडॆदुकॊळ्ळुत्तानॆ. दीपदानियु पूर्णचंद्रन प्रकाशदंतॆ कांतिमतनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -942,6 +1123,13 @@ The giver of lights becomes endued with beauty of form and strength for as many 
 [^g13_13_100_3_n1]: 'Jwalante' has 'dwipah' for its nominative understood. A twinkle occupies an instant of time. What is said here is that the giver of lights becomes endued with beauty and strength for as many years as the number of instants for which the lights given by him are seen to burn.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎष्टु कण्णुरॆप्पॆगळु बडियुववरॆगॆ दीपवु उरियुत्तिरुवुदो अष्टु वर्षगळ वरॆगॆ दीपदान माडिद मनुष्यनु रूपवंतनू धनवाननू आगिरुत्तानॆ.” [^bmr_13_103_103_5]
+
+[^bmr_13_103_103_5]: बलवांश्चापि (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्णचन्द्रप्रतीकाशा दीपदाश्च भवन्त्युत ॥ ४० ॥  
@@ -952,6 +1140,11 @@ The giver of lights becomes endued with beauty of form and strength for as many 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 दीपदान करनेवाले मनुष्य निश्चय ही पूर्ण चन्द्रमाके समान कान्तिमान् होते हैं। जितने पलकोंके गिरनेतक दीपक जलते हैं, उतने वर्षोंतक दीपदान करनेवाला मनुष्य रूपवान् और बलवान् होता है॥४०-४१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि अगस्त्यभृगुसंवाद ऎन्नुव नूरामूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

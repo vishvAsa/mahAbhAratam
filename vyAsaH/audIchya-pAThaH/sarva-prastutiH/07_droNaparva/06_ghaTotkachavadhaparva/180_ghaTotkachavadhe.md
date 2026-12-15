@@ -14,6 +14,11 @@ title_full = "180 घटोत्कचके वधसे पाण्डवो
 
 घटोत्कचके वधसे पाण्डवोंका शोक तथा श्रीकृष्णकी प्रसन्नता और उसका कारण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+घटोत्कचन वधॆयिंद कृष्णनिगाद हर्ष (1-4). हर्षक्कॆ कारणवन्नु केळलु अर्जुननिगॆ कृष्णनु उत्तरिसिदुदु (5-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "180 घटोत्कचके वधसे पाण्डवो
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Beholding Hidimva's son slain and lying like a riven mountain, all the Pandavas became filled with grief and began to shed copious tears.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “कुसिदुबिद्दिरुव पर्वतदंतॆ हतनागि बिद्दिरुव हैडिंबनन्नु नोडि पांडवरॆल्लरू कण्णीरुतुंबिदवरागि दीनमनस्करादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _संजय कहते हैं—_ राजन्! जैसे पर्
 Only Vasudeva filled with transports of delight, began to utter leonine shouts, grieving the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! वासुदेवनादरो महा हर्षदिंद कुणिदाडिदनु. गॆद्दनो ऎन्नुवंतॆ सिंहनादवन्नु माडिदनु. फल्गुननन्नु बिगिदप्पि गट्टियागि कूगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवस्तु हर्षेण महताभिपरिप्लुतः ।  
@@ -91,6 +106,11 @@ Only Vasudeva filled with transports of delight, began to utter leonine shouts, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदल्लदे अवनु कुदुरॆगळ कडिवाणगळन्नॆळॆदु निल्लिसि जोरागि गर्जिसुत्ता चंडमारुतदिंद बुडमेलाद वृक्षवु गाळियल्लि तूरिकॊंडु ओलाडुवंतॆ हर्षोद्वेगदिंद तूराडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विनद्य महानादमभीषून् संनियम्य च।  
@@ -110,6 +130,11 @@ Only Vasudeva filled with transports of delight, began to utter leonine shouts, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग पुनः पार्थनन्नु बिगिदप्पि जोरागि अवन बॆन्नु तट्टिदनु. पुनः अच्युतनु रथवन्नेरि जोरागि गर्जिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +159,11 @@ Only Vasudeva filled with transports of delight, began to utter leonine shouts, 
 <details><summary>Ganguli</summary>
 
 Indeed, uttering loud shouts he embraced Arjuna. Tying the steeds and uttering loud roars, he began to dance in a transport of joy, like a tree shaken by a tempest. Then embracing Arjuna once more, and repeatedly slapping his own armpits, Achyuta endued with great intelligence once more began to shout, standing on the terrace of the car. Beholding those tokens of delight that Kesava manifested, Dhananjaya, O king, with heart in grief, addressed him, saying, 'O slayer of Madhu, thou showest great joy at a time scarcely fit for it, indeed on an occasion for sorrow caused by the death of Hidimva's son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! महाबल वासुदेवनु अत्यंत संतोषगॊंडिद्दानॆ ऎंदु तिळिद अर्जुननु असमाधान मनस्कनागि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -162,6 +192,11 @@ Indeed, uttering loud shouts he embraced Arjuna. Tying the steeds and uttering l
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“मधुसूदन! इंदु हैडिंबिय वधॆयिंदागि अतीव शोकस्थानदल्लिरबेकागिद्द नीनु ई रीति अतीव हर्षितनागिरुवुदु समयोचितवागिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिहर्षोऽयमस्थाने तवाद्य मधुसूदन ।  
@@ -185,6 +220,11 @@ Indeed, uttering loud shouts he embraced Arjuna. Tying the steeds and uttering l
 <details><summary>Ganguli</summary>
 
 Our troops are flying away, beholding Ghatotkacha slain. We also are filled with anxiety in consequence of the fall of Hidimva's son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+घटोत्कचनु हतनादुदन्नु कंडु नम्म सेनॆगळु पलायनमाडुत्तिद्दारॆ. हैडिंबिय पतनदिंदागि नावू कूड अत्यंत दुःखितरागिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -212,6 +252,11 @@ Our troops are flying away, beholding Ghatotkacha slain. We also are filled with
 O Janardana, the cause must be very grave when at such a time thou feelest such joy. Therefore, O foremost of truthful men, asked by me, tell me truly (what that cause is). Indeed, if it be not a secret, it behoveth thee, O chastiser of foes, to say it unto me. O slayer of Madhu, tell me what has removed thy gravity today. This act of thine, O Janardana, this lightness of heart, seems to me like the drying up of the ocean or the locomotion of Meru.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ जनार्दन! नीनु हीगॆ संतोषपडुत्तिरुवुदक्कॆ अत्यल्प कारणवु इद्दिरलारदु. सत्यवतरल्लि श्रेष्ठ! केळुत्तिरुव ननगॆ सत्यवन्नु विवरिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतत्कारणमल्पं हि भविष्यति जनार्दन।  
@@ -231,6 +276,11 @@ O Janardana, the cause must be very grave when at such a time thou feelest such 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! इदु अति रहस्यवल्लदिद्दरॆ ननगॆ हेळु. मधुसूदन! इंदु निन्न धैर्यद विकार रूपक्कॆ कारणवेनॆंदु हेळु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -260,6 +310,11 @@ O Janardana, the cause must be very grave when at such a time thou feelest such 
 <details><summary>Ganguli</summary>
 
 "Vasudeva said, Great is the joy I feel.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! समुद्रवु बत्तिहोदरॆ अथवा मेरु पर्वतवु सरिदरॆ ऎष्टु आश्चर्यवागुवुदो अष्टे आश्चर्यवु निन्न ई कृत्यवन्नु कंडु ननगागुत्तिदॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -292,6 +347,11 @@ O Janardana, the cause must be very grave when at such a time thou feelest such 
 Listen to me, Dhananjaya! This that I will tell thee will immediately dispel thy sorrow and infuse delight into thy heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “धनंजय! ननगॆ अत्यंत हर्षवुंटागिरुवुदु एकॆन्नुवुदन्नु नीनु केळु. सद्य नन्न मनस्सिगॆ उत्तम अतीव समाधानवुंटागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिहर्षमिमं प्राप्तं शृणु मे त्वं धनंजय।  
@@ -315,6 +375,11 @@ _भगवान् श्रीकृष्णने कहा—_ धनंज
 <details><summary>Ganguli</summary>
 
 O thou of great splendour, know, O Dhananjaya, that Karna, his dart being baffled through Ghatotkacha, is already slain in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाद्युते! धनंजय! घटोत्कचन मेलॆ ई शक्तियन्नु प्रयोगिसिद कर्णनु सद्य हतनादनॆंदे नीनु भाविसबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -342,6 +407,11 @@ O thou of great splendour, know, O Dhananjaya, that Karna, his dart being baffle
 The man does not exist in this world that could not stay before Karna armed with that dart and looking like Kartikeya in battle. By good luck, his (natural) armour had been taken away. By good luck, his earrings also had been taken away.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कार्तिकेयनिगॆ समाननागि शक्तियन्नु कैयल्लि हिडिदु युद्धक्कॆ बरुव कर्णनन्नु ऎदुरिसि निल्लुव पुरुषनु ई लोकदल्लि यावनिद्दानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्तिहस्तं पुनः कर्णं को लोकेऽस्ति पुमानिह।  
@@ -365,6 +435,11 @@ The man does not exist in this world that could not stay before Karna armed with
 <details><summary>Ganguli</summary>
 
 By good luck, his infallible dart also is now baffled, through Ghatotkacha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒळ्ळॆयदायितु अवनु कवचवन्नु कळॆदुकॊंडनु. ऒळ्ळॆयदायितु अवनु कुंडलगळन्नु कळॆदुकॊंडनु. ऒळ्ळॆयदायितु अवनु घटोत्कचन मेलॆ प्रयोगिसि तन्न शक्तियन्नू विरसनगॊळिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -392,6 +467,11 @@ By good luck, his infallible dart also is now baffled, through Ghatotkacha.
 Clad in (natural) coat of mail and decked with his (natural) ear-rings, Karna, who had his senses under control, could singly vanquish the three worlds with the very gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ अवनु कवच मत्तु कुंडलगळ सहितनागिये इद्दिद्दरॆ देवतॆगळॊंदिगॆ मूरु लोकगळन्नू बलशालि कर्णनु जयिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि हि स्यात् सकवचस्तथैव स्यात् सकुण्डलः।  
@@ -415,6 +495,11 @@ Clad in (natural) coat of mail and decked with his (natural) ear-rings, Karna, w
 <details><summary>Ganguli</summary>
 
 Neither Vasava, nor Varuna the lord of the waters, nor Yama, could venture to approach him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासवनागली, कुबेरनागली, जलेश्वर वरुणनागली, यमनागली अंतह कर्णनन्नु रणदल्लि ऎदुरिसलु शक्तरागुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -442,6 +527,11 @@ Neither Vasava, nor Varuna the lord of the waters, nor Yama, could venture to ap
 Indeed, if that bull among men had his armour and ear-rings, neither thyself, bending the Gandiva, nor myself, uplifting my discus, called Sudarsana, could vanquish him in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवुगळिंद युक्तनागिद्द आ नरर्षभनन्नु गांडिववन्नु धरिसिद नीनादरो अथवा सुदर्शन चक्रवन्नु हिडिद नानादरो रणदल्लि जयिसलु शक्तरागिद्दिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गाण्डीवमुद्यम्य भवांश्चक्रं चाहं सुदर्शनम्।  
@@ -465,6 +555,11 @@ Indeed, if that bull among men had his armour and ear-rings, neither thyself, be
 <details><summary>Ganguli</summary>
 
 For thy good, Karna was divested of his ear-rings by Sakra with the help of an illusion. Similarly was that subjugator of hostile towns deprived of his (natural) armour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न हितक्कागिये परपुरंजय शक्रनु मायॆयिंद अवन कवचगळन्नु अपहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -492,6 +587,11 @@ For thy good, Karna was divested of his ear-rings by Sakra with the help of an i
 Indeed, because Karna, cutting off his (natural) armour and his brilliant car-rings, gave them unto Sakra, it is for that he came to be called Vaikartana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनु कवचवन्नू शुभ्र कुंडलगळन्नू कत्तरिसि तॆगॆदु इंद्रनिगॆ कॊट्टिदुदरिंदले वैकर्तननॆनिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्कृत्य कवचं यस्मात् कुण्डले विमले च ते।  
@@ -515,6 +615,11 @@ Indeed, because Karna, cutting off his (natural) armour and his brilliant car-ri
 <details><summary>Ganguli</summary>
 
 Karna now seems to me to be like an angry snake of virulent poison stupefied by power of incantation, or like a fire of mild flames.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कोपगॊंड विषसर्पवु मंत्रतेजस्सिनिंद स्तभ्दवागुवंतॆ, ज्वालॆगळु आरिहोद अग्नियंतॆ इंदु कर्णनु निस्तेजनागि काणुत्तिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -548,6 +653,11 @@ Karna now seems to me to be like an angry snake of virulent poison stupefied by 
 <details><summary>Ganguli</summary>
 
 From that time, O mighty-armed one, when the high-souled Sakra gave that dart unto Karna in exchange for the latter's ear-rings, and celestial armour, that dart, viz., which has slain Ghatotkacha, from that time, Vrisha, having obtained it, had always regarded thee as slain in battle! But though deprived of that dart, O sinless one, I swear to thee that hero is still incapable of being slain by anybody else save thee. Devoted to Brahmanas, truthful in speech, engaged in penances, observant of vows, kind even unto foes, for these reasons Karna is called Vrisha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! ऎंदिनिंद दिव्य कुंडल मत्तु कवचगळ विनिमयवागि घटोत्कचन मेलॆ प्रयोगिसिद ई शक्तियन्नु महात्म वासवनिंद पडॆदनो अंदिनिंद सततवागि नीनु रणदल्लि हतनादंतॆये ऎंदु कर्णनु योचिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -590,6 +700,11 @@ From that time, O mighty-armed one, when the high-souled Sakra gave that dart un
 Heroic in battle, possessed of mighty arms and with bow always uplifted, like the lion in the forest depriving leaders of elephantine herds of their pride, Karna always deprives the greatest car-warriors of their pride on the field of battle, and resembles the mid-day sun at whom none can gaze.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! अनघ! हीगॆ आ शक्तियन्नु कळॆदुकॊंडरू निन्नन्नु बिट्टु बेरॆ यारू अवनन्नु संहरिसलु शक्यरल्ल. सत्यद मेलॆ आणॆयिट्टु हेळुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवंगतोऽपि शक्योऽयं हन्तुं नान्येन केनचित्।  
@@ -613,6 +728,11 @@ Heroic in battle, possessed of mighty arms and with bow always uplifted, like th
 <details><summary>Ganguli</summary>
 
 Contending with all the illustrious and foremost of warriors of thy army, O tiger among men, Karna, while shooting his arrowy showers, looked like the autumnal sun with his thousand rays. Indeed, incessantly shooting showers of shafts like the clouds pouring torrents of rain at the end of summer, Karna is like a pouring cloud charged with celestial weapons. He is incapable of being vanquished in battle by the gods, he would mangle them in such a way that their flesh and blood would fall copiously on the field.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मण्यनू, सत्यवादियू, तपस्वियू, नियतव्रतनू, शत्रुगळ मेलू दयावंतनू आद कर्णनु वृष (धर्मात्म) ऎंदू प्रसिद्धनागिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -644,6 +764,11 @@ Contending with all the illustrious and foremost of warriors of thy army, O tige
 <details><summary>Ganguli</summary>
 
 Deprived, however, of his armour as also of his car-rings, O son of Pandu, and divested also of the dart given him by Vasava, Karna is now like a man (and no longer like a god). There win occur one opportunity for his slaughter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु युद्धकुशलनु. नित्यवू धनुस्सन्नु मेलित्तिकॊंडे इरतक्कवनु. वनदल्लिरुव सिंहदंतॆ गर्जिसुत्तानॆ. मदिसिद सलगवु तन्न हिंडन्नु मदरहितवन्नागिसुवंतॆ कर्णनु रणदल्लि रथशार्दूलरन्नु मदरहितरन्नागिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -679,6 +804,11 @@ Deprived, however, of his armour as also of his car-rings, O son of Pandu, and d
 When his car-wheels will sink in the earth, availing thyself of that opportunity, thou shouldst slay him in that distressful situation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! नडुनॆत्तिय सूर्यनन्नु निरीक्षिसलु हेगॆ शक्यवागुवुदिल्लवो हागॆ शरत्कालद अंत्यदल्लि दिवाकरन सहस्र किरणगळंतॆ रणदल्लि शरजालगळन्नु प्रयोगिसुव कर्णनन्नु निन्न कडॆय महात्म योधमुख्यरु निरीक्षिसलु शक्यरागिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मध्यं गत इवादित्यो यो न शक्यो निरीक्षितुम् ॥ २६ ॥  
@@ -707,6 +837,11 @@ When his car-wheels will sink in the earth, availing thyself of that opportunity
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बेसगॆय कॊनॆयल्लि मोडगळु मळॆगरॆयुवंतॆ बाणगळ मळॆयन्नु मत्तॆ मत्तॆ सुरिसुव, मोडगळंतॆ दिव्य अस्त्रगळ मळॆयन्नु सुरिसुव मोडरूपी कर्णनु इंदु शक्रनिंद पडॆद शक्तियन्नु कळॆदुकॊंडु केवल मनुष्यत्ववन्नु उळिसिकॊंडिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -786,6 +921,11 @@ The vanquisher of Vala himself, that foremost of heroes, wielding his thunder, i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इवनन्नु वधिसलु ऒंदे ऒंदु अवकाशविदॆ. इवनु अप्रमत्तनागिरुव अवकाशवन्नु बळसि प्रमत्तनागिद्दुकॊंडु ई कॆलसवन्नु माडबेकु. रथचक्रवु हुगिदुहोगि कष्टदल्लिरुवाग, मॊदले नानु नीडुव सूचनॆयन्नु गमनिसि, नीनु इवनन्नु संहरिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एको हि योगोऽस्य भवेद् वधाय  
@@ -815,6 +955,11 @@ The vanquisher of Vala himself, that foremost of heroes, wielding his thunder, i
 <details><summary>Ganguli</summary>
 
 Indeed, O Arjuna, for thy good, with the aid of diverse contrivances I have slain, one after another, Jarasandha and the illustrious ruler of the Chedis and the mighty-armed Nishada of the name of Ekalavya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जरासंध, महात्म चेदिराज, महाबल निषाद एकलव्य ऒब्बॊब्बरागि ई ऎल्लरन्नू ऒंदॊंदु समयदल्लि ऒंदॊंदु उपायवन्नु प्रयोगिसि, निनगोस्करवागि नाने संहरिसिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -854,6 +999,11 @@ Indeed, O Arjuna, for thy good, with the aid of diverse contrivances I have slai
 Other great Rakshasas having Hidimva and Kirmira and Vaka for their foremost, as also Alayudha, that grinder of hostile troops, and Ghatotkacha, that crusher of foes and warrior of fierce deeds, have all been slain.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नु हिडिंब, किर्मीर, बकरे मॊदलाद राक्षसेंद्ररु शत्रुसेनॆयन्नु मर्दिसुव अलायुध, मत्तु उग्रकर्मि तरस्वी घटोत्कचरू कूड बेरॆ बेरॆ उपायगळिंद प्रत्येक समयगळल्लि हतरागिद्दारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथापरे निहता राक्षसेन्द्रा  
@@ -865,6 +1015,11 @@ Other great Rakshasas having Hidimva and Kirmira and Vaka for their foremost, as
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इनके सिवा हिडिम्ब, किर्मीर और बक आदि दूसरे-दूसरे राक्षसराज, शत्रुदलका संहार करनेवाला अलायुध और भयंकर कर्म करनेवाला वेगशाली घटोत्कच भी तुम्हारे हितके लिये ही मारे और मरवाये गये हैं॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि घटोत्कचवध पर्वदल्लि रात्रियुद्धे घटोत्कचवधे श्रीकृष्णहर्ष ऎन्नुव नूराऐवत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "119 सेवकोंको उनके योग्य स्�
 
 सेवकोंको उनके योग्य स्थानपर नियुक्त करने, कुलीन और सत्पुरुषोंका संग्रह करने, कोष बढ़ाने तथा सबकी देखभाल करनेके लिये राजाको प्रेरणा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राजनादवनु यारन्नु तन्न सेवकरन्नागि आरिसिकॊळ्ळबेकु ऎन्नुवुदन्नु युधिष्ठिरनिगॆ भीष्मनु उपदेशिसिदुदु (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,13 @@ title_full = "119 सेवकोंको उनके योग्य स्�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'That king who, guided by the lesson to be drawn from the story of the dog, appoints his servants to offices for which each is fit, succeeds in enjoying the happiness that is attached to sovereignty. A dog should not, with honours, be placed in a position above that for which he is fit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हीगॆ गुणसंपन्न सेवकरन्नु योग्य स्थानगळल्लि नियमिसि अवरवर कार्यगळल्लि नियोजिसुव नराधिपनु राज्यद फलवन्नु पडॆदुकॊळ्ळुत्तानॆ. [^bmr_12_119_119_1]
+
+[^bmr_12_119_119_1]: एवं गुणयुतान् भृत्यान् स्वे स्वे स्थाने नराधिपः। (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +70,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नायियन्नु अधिकवागि सत्करिसि अदक्कॆ अदर योग्यतॆयन्नु मीरिस उत्तम स्थानक्कॆ एरिसबारदु. हागॆ मेलक्केरिसिदरॆ अदु प्रमादवन्ने उंटुमाडुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -95,6 +112,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 If a dog be placed above the situation which is fit for him, he becomes intoxicated with pride.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वजातिय कुलसंपन्न वर्णोचित कर्मगळल्लि निष्ठरादवरन्नु सेवकरन्नागि नियमिसिकॊळ्ळबेकु. यारन्नू अवर योग्यतॆगॆ तक्कुदल्लद कार्यगळल्लि नियोजिसबारदु. [^bmr_12_119_119_2]
+
+[^bmr_12_119_119_2]: ह्यमात्यास्तु (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वजातिगुणसम्पन्नाः स्वेषु कर्मसु संस्थिताः।  
@@ -120,6 +144,11 @@ If a dog be placed above the situation which is fit for him, he becomes intoxica
 Ministers should be appointed to offices for which they are fit and should possess such qualifications as are needed for their respective occupations. Appointments on unfit persons are not at all approved.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सेवकरिगॆ अवरिगॆ अनुरूपद कर्मगळन्नु कॊडुव भृत्यगुणसंपन्न राजनु फलवन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुरूपाणि कर्माणि भृत्येभ्यो यः प्रयच्छति।  
@@ -139,6 +168,11 @@ Ministers should be appointed to offices for which they are fit and should posse
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शरभवु शरभद स्थानदल्लि, बलिष्ठ सिंहवु सिंहद स्थानदल्लि, हुलियु हुलिय स्थानदल्लि मत्तु चिरतॆयु चिरतॆय स्थानदल्लि हीगॆ अवरवरु अवरवर स्थानगळल्लि इरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -165,6 +199,11 @@ Ministers should be appointed to offices for which they are fit and should posse
 That king who confers on his servants offices for which each is fit, succeeds, in consequence of such merit, to enjoy the happiness attaching to sovereignty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सेवकरन्नु अवरवर योग्यतॆगॆ तक्कंतॆ कार्यगळल्लि यथाविधियागि नियमिसबेकु. कर्मफलगळन्नु बयसुववरु योग्यतॆगॆ विरुद्धवाद रीतियल्लि सेवकरन्नु नियमिसिकॊळ्ळबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मस्विहानुरूपेषु न्यस्या भृत्या यथाविधि।  
@@ -188,6 +227,11 @@ That king who confers on his servants offices for which each is fit, succeeds, i
 <details><summary>Ganguli</summary>
 
 A Sarabha should occupy the position of a Sarabha; a lion should swell with the might of a lion; a tiger should be placed in the position of a tiger; and a leopard should be placed as a leopard.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मर्यादॆयन्नु उल्लंघिसि भृत्यरन्नु नीतिगॆ विरुद्ध रीतियल्लि नियमिसिकॊळ्ळुव अबुद्धि राजनिगॆ प्रजॆगळन्नु रंजिसलु साध्यवागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -220,6 +264,15 @@ A Sarabha should occupy the position of a Sarabha; a lion should swell with the 
 Servants should, according to the ordinance, be appointed to offices for which each is fit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन हितैषिगळागि बालिशरन्नू, क्षुद्ररन्नू, इंद्रियगळन्नु निग्रहिसदिरुववरन्नू, कुलीनरल्लद नररन्नू हत्तिर इरिसिकॊळ्ळबारदु. [^bmr_12_119_119_3] [^bmr_12_119_119_4]
+
+[^bmr_12_119_119_3]: नाप्राज्ञानाजितेंद्रियाः। (भारत दर्शन).
+
+[^bmr_12_119_119_4]: नाकुलीना नराः सर्वे स्थाप्या गुणगणैषिणा।। (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न बालिशा न च क्षुद्रा नाप्राज्ञा नाजितेन्द्रियाः।  
@@ -243,6 +296,13 @@ Servants should, according to the ordinance, be appointed to offices for which e
 <details><summary>Ganguli</summary>
 
 If thou wishest to achieve success, thou shouldst never appoint servants in situations higher than what they deserve. That foolish king who, transgressing precedent, appoints servants to offices for which they are not fit, fails to gratify his people. A king that desires to possess accomplished servants should never appoint persons that are destitute of intelligence, that are low-minded, that are without wisdom, that are not masters of their senses, and that are not of high birth. Men that are honest, possessed of high birth, brave, learned, destitute of malice and envy, high-minded, pure in behaviour, and clever in the transaction of business, deserve to be appointed as ministers. Persons that are possessed of humility, ready in the performance of their duties, tranquil in disposition, pure in mind, adorned with diverse other gifts of nature and are never the objects of calumny in respect of the offices they hold should be the intimate associates of the king. A lion should always make a companion of a lion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+साधुगळू, कुशलरू, शूररू, ज्ञानवंतरू, अनसूयकरू, अक्षुद्ररू, शुचिगळू मत्तु दक्षराद नररे राजन पार्श्ववर्ती सेवकरागि नेमकगॊंडिरबेकु. [^bmr_12_119_119_5]
+
+[^bmr_12_119_119_5]: कुलजाः (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -276,6 +336,15 @@ If thou wishest to achieve success, thou shouldst never appoint servants in situ
 If one that is not a lion becomes the companion of a lion, one earns all the advantages that belong to a lion. That lion, however who, while engaged in discharging the duties of a lion, has a pack of dogs only for his associates, never succeeds in consequence of such companionship, in accomplishing those duties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विनीतरू, कार्यतत्पररू, शांतस्वभाववदवरू, चतुररू, स्वाभाविकवागिये शुभवागिरुववरु तम्म तम्म स्थानगळल्लि अनिंदितरागि राजन बाह्य सेवकरागिरलु योग्यरागिरुत्तारॆ. [^bmr_12_119_119_6] [^bmr_12_119_119_7]
+
+[^bmr_12_119_119_6]: प्रकृतिजैः (भारत दर्शन).
+
+[^bmr_12_119_119_7]: स्वस्थानादपक्रुष्टा ये ते स्यू राज्ञां बहिश्चराः।। (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न्यग्भूतास्तत्पराः शान्ताश्चौक्षाः प्रकृतिजैः शुभाः।  
@@ -301,6 +370,13 @@ If one that is not a lion becomes the companion of a lion, one earns all the adv
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सिंहद पक्कदल्लि सततवू सिंहवे इरबेकु. सिंहद सहित सिंहवल्लद प्राणियिद्दरॆ अदक्कू सिंहक्कॆ सिगुव गौरववे दॊरकुत्तदॆ. [^bmr_12_119_119_8]
+
+[^bmr_12_119_119_8]: एवानुगो (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिंहस्य सततं पार्श्वे सिंह एवानुगो भवेत्।  
@@ -324,6 +400,13 @@ If one that is not a lion becomes the companion of a lion, one earns all the adv
 <details><summary>Ganguli</summary>
 
 Even thus, O ruler of men, may a king succeed in subjugating the whole earth if he has for his ministers men possessed of courage, wisdom, great learning, and high birth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नायिगळिंद परिवृतवागिद्द सिंहवु सिंहोचितवाद कर्मफलगळल्लि अनुरक्तनागिद्दरू नायिगळिंद संसेविसल्पडुवुदरिंद सिंहक्कॆ दॊरकबेकाद कर्मफलवन्नु भोगिसलु शक्तनागुवुदिल्ल[^bmr_12_119_119_9].
+
+[^bmr_12_119_119_9]: हीगॆ नीचपुरुषरिंद परिवृतनाद राजनु तानु श्रेष्ठनागिद्दरू श्रेष्ठतॆय फलवन्नु पडॆयुवुदिल्ल (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -357,6 +440,11 @@ Even thus, O ruler of men, may a king succeed in subjugating the whole earth if 
 O foremost of royal masters, kings should never entertain a servant that is destitute of learning and sincerity and wisdom and great wealth. These men that are devoted to the services of their master are never slopped by any impediments. Kings should always speak in soothing terms unto those servants that are always engaged in doing good to their masters. Kings should always, with great care, look after their treasuries. Indeed, kings have their roots in their treasuries. A king should always seek to swell his treasury.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्येंद्र! शूररिंद, प्राज्ञरिंद, बहुश्रुतरिंद, सत्कुलप्रसूतरिंद संवृतनाद राजनु अखंड भूमंडलवन्नू जयिसलु समर्थनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतन्मनुष्येन्द्र शूरैः प्राज्ञैर्बहुश्रुतैः ।  
@@ -377,6 +465,15 @@ O foremost of royal masters, kings should never entertain a servant that is dest
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भृत्यवंतरल्लि श्रेष्ठने! विद्यावंतनल्लदवनन्नू, सरळतॆयिल्लदवनन्नू, मूर्खरन्नू, दरिद्ररन्नू राजनु समीपदल्लि इट्टुकॊळ्ळबारदु. अंथवरन्नु भृत्यरन्नागि संग्रहिसिकॊळ्ळबारदु. [^bmr_12_119_119_10] [^bmr_12_119_119_11]
+
+[^bmr_12_119_119_10]: नाविद्यो (भारत दर्शन).
+
+[^bmr_12_119_119_11]: नाप्राज्ञो (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाविद्यो नानृजुः पार्श्वे नाप्राज्ञो नामहाधनः।  
@@ -396,6 +493,11 @@ O foremost of royal masters, kings should never entertain a servant that is dest
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वामिकार्यदल्लि तत्पररागिरुव जनरु प्रयोगिस बाणदंतॆ नेरवागि कार्यसाधनॆयन्नु माडुत्तारॆ. पार्थिवन हितसाधनॆयल्लिये निरतरागिरुव सेवकरल्लि राजनु समाधानकर मातुगळन्नाडुत्ता अवरन्नु प्रोत्साहिसुत्तिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -422,6 +524,13 @@ O foremost of royal masters, kings should never entertain a servant that is dest
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजरु सततवू प्रयत्नपट्टु कोशवन्नु रक्षिसबेकु. राजरिगॆ कोशवे मूलवु. कोशद मूलकरनागु. [^bmr_12_119_119_12]
+
+[^bmr_12_119_119_12]: कोशो वृद्धिकरो भवेत्। (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कोशश्च सततं रक्ष्यो यत्नमास्थाय राजभिः।  
@@ -445,6 +554,11 @@ O foremost of royal masters, kings should never entertain a servant that is dest
 <details><summary>Ganguli</summary>
 
 Let thy barns, O king, be fitted with corn.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न उग्राणगळु नित्यवू ऒळ्ळॆय रीतियिंद संग्रहिसिद धान्यगळिंद तुंबिरलि. सदा अदु सत्पुरुषर रक्षणॆयल्लिरलि. धनधान्यपरनागु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -472,6 +586,11 @@ Let thy barns, O king, be fitted with corn.
 And let their keep be entrusted to honest servants. Do thou seek to increase thy wealth and corn. Let thy servants, skilled in battle, be always attentive to their duties. It is desirable that they should be skilful in the management of steeds. O delighter of the Kurus, attend to the wants of thy kinsmen and friends.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न सेवकरु यावागलू उद्योगशीलरागिरलि. रणकोविदरागिरलि. कुदुरॆगळ सवारियल्लियू कुदुरॆगळन्नु पळगिसुवुदरल्लियू विशेषरूपदल्लि चतुररागिरलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्ययुक्ताश्च ते भृत्या भवन्तु रणकोविदाः।  
@@ -495,6 +614,11 @@ And let their keep be entrusted to honest servants. Do thou seek to increase thy
 <details><summary>Ganguli</summary>
 
 Be thou surrounded with friends and relatives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरवनंदन! ज्ञातिबंधुगळ योग-क्षेमगळ कडॆगॆ गमनवन्नु कॊडु. मित्ररिंदलू संबंधिकरिंदलू कूडिकॊंडिरु. पौरकार्यहितान्वेषियागिरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -522,6 +646,11 @@ Be thou surrounded with friends and relatives.
 Seek thou the good of thy city. By citing the precedent of the dog I have instructed thee about the duties thou shouldst adopt towards thy subjects. What further dost thou wish to hear?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! प्रजापालनॆयल्लि निन्न बुद्धियु इष्टु निष्ठॆयिंदरबेकु. नायिय निदर्शनवन्नु कॊट्टु नानु ई विषयवन्नु निनगॆ हेळिरुत्तेनॆ. इन्नू एनन्नु केळलु बयसुत्तीयॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा ते नैष्ठिकी बुद्धिः प्रजास्वभिहिता मया।  
@@ -531,6 +660,11 @@ Seek thou the good of thy city. By citing the precedent of the dog I have instru
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तात! यह मैंने तुम्हारे निकट प्रजापालन-विषयक स्थिर बुद्धिका प्रतिपादन किया है और कुत्तेका दृष्टान्त सामने रखा है, अब और क्या सुनना चाहते हो?॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि शांति पर्वदल्लि राजधर्म पर्वदल्लि ऋषिर्संवाद ऎन्नुव नूराहत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

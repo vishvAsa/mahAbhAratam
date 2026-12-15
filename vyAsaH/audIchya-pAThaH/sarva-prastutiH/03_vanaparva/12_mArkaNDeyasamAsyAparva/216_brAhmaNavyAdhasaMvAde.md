@@ -14,6 +14,11 @@ title_full = "216 कौशिक-धर्मव्याध-संवादक
 
 कौशिक-धर्मव्याध-संवादका उपसंहार तथा कौशिकका अपने घरको प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नडतॆयिंदले द्विजनागुत्तानॆंदु ब्राह्मणनु हेळलु (1-14) जीविगळल्लि यावुदो ऒंदक्कॆ मात्र शोकविरुत्तदॆ ऎन्नुवुदिल्ल; आदरॆ ज्ञानदिंद अदन्नु अर्थमाडिकॊंडु कालाकांक्षियागिद्दरॆ गॊंदलक्कॊळगागुवुदिल्लवॆंदु व्याधनु हेळिदुदु (15-26). कौशिकनु हिंदिरुगि तन्न तंदॆ-तायियर शुश्रूषॆयल्लि निरतनादुदु (27-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "216 कौशिक-धर्मव्याध-संवादक
 <details><summary>Ganguli</summary>
 
 "The fowler continued, 'Thus cursed by that rishi, I sought to propitiate him with these words: 'Pardon me, O muni, I have done this wicked deed unwittingly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्याधनु हेळिदनु: “द्विजवरोत्तम! ई रीति आ ऋषियिंद शपितनाद नानु अवनन्नु प्रसीदगॊळिसलु ई वाक्यविशारद मातुगळन्नु आ ऋषिगॆ हेळिदॆनु: “मुने! तिळियदे इंदु नन्निंद ई कार्यवु नडॆदुहोयितु. अवॆल्लवन्नू नीनु क्षमिसबेकु. भगवन्! करुणॆतोरु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ _धर्मव्याध कहता है—_ विप्रवर! ज�
 It behooves thee to pardon all that. Do thou, worshipful sir, soothe yourself.' The rishi replied, 'The curse that I have pronounced can never be falsified, this is certain. But from kindness towards thee, I shall do thee a favour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषियु हेळिदनु: “शापवु अन्यथा आगुवुदिल्ल. इदरल्लि संशयवे इल्ल. आदरॆ निनगॆ अनुग्रहिसलु नानु कॊंच सुळ्ळागिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नान्यथा भविता शाप एवमेतदसंशयम्।  
@@ -98,6 +113,11 @@ _ऋषिने कहा—_ यह शाप टल नहीं सकता
 Though born in the Sudra class thou shalt remain a pious man and thou shalt undoubtedly honour thy parents; and by honouring them thou shalt attain great spiritual perfection; thou shalt also remember the events of thy past life and shalt go to heaven; and on the expiation of this curse, thou shalt again become a Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शूद्रयोनियल्लि हुट्टिदरू धर्मज्ञनागि नडॆयुत्तीयॆ. मातापितृगळ शुश्रूषॆयन्नू माडुत्तीयॆ. संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूद्रयोन्यां वर्तमानो धर्मज्ञो हि भविष्यसि।  
@@ -117,6 +137,11 @@ Though born in the Sudra class thou shalt remain a pious man and thou shalt undo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न शुश्रूषॆयिंद महा सिद्धियन्नु पडॆयुत्तीयॆ. निन्न हिंदिन जन्मगळन्नु नॆनपिसिकॊळ्ळुत्तीयॆ मत्तु स्वर्गक्कॆ होगुत्तीयॆ. शापवु मुगिदनंतर पुनः द्विजनागि हुट्टुत्तीयॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -141,6 +166,11 @@ Though born in the Sudra class thou shalt remain a pious man and thou shalt undo
 <details><summary>Ganguli</summary>
 
 O best of men, thus, of old was I cursed by that rishi of severe power, and thus was he propitiated by me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्याधनु हेळिदनु: “द्विपदरल्लि श्रेष्ठने! हिंदॆ हीगॆ आ उग्रतेजस्वि ऋषियिंद शपितनागि, अवनिंद करुणॆयन्नू पडॆदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -169,6 +199,11 @@ O best of men, thus, of old was I cursed by that rishi of severe power, and thus
 Then, O good Brahmana, I extricated the arrow from his body, and took him into the hermitage, but he was not deprived of his life (recovered). O good Brahmana, I have thus described to thee what happened to me of old, and also how I can go to heaven hereafter.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! अवन शरीरदिंद आ बाणवन्नु कित्तॆ, अवनन्नु आश्रमक्कॆ करॆदॊय्दॆ. आदरॆ अवनु प्राणदिंद वंचितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसादश्च कृतस्तेन ममैव द्विपदां वर।  
@@ -195,6 +230,11 @@ Then, O good Brahmana, I extricated the arrow from his body, and took him into t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! ननगॆ हिंदॆ एनॆल्ल आयितो अवॆल्लवन्नू मत्तु इल्लिंद नानु स्वर्गक्कॆ होगुववनिद्देनॆ ऎन्नुवुदन्नू निनगॆ हेळिद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +271,11 @@ Then, O good Brahmana, I extricated the arrow from his body, and took him into t
 <details><summary>Ganguli</summary>
 
 The Brahmana said, 'O thou of great intelligence, all men are thus subject to happiness or misery, thou shouldst not therefore grieve for that. In obedience to the customs of thy (present) race, thou hast pursued these wicked ways, but thou art always devoted to virtue and versed in the ways and mysteries of the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “महाबुद्धे! हीगॆ पुरुषरु दुःख मत्तु सखगळन्नु पडॆयुत्तारॆ. अदरल्लि शंकॆयन्नु माडबारदु. मित्र! निन्न हुट्टिन कुरितु तिळिदु नीनु दुष्करवादुदन्ने माडिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -284,6 +329,11 @@ _ब्राह्मण बोला—_ महामते! मनुष्�
 And, O learned man, these being the duties of thy profession, the stain of evil karma will not attach to thee. And after dwelling here for some little time, thou shalt again become a Brahmana; and even now, I consider thee to be a Brahmana, there is no doubt about this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विद्वन्! निन्न जातिय कॆलसवन्नु माडुत्तिरुवुदरिंद निन्नल्लि कर्मदोषवुंटागुवुदिल्ल. कॆलवु काल हीगिद्दुकॊंडु नंतर नीनु द्विजनागुत्तीयॆ. ईगलू नीनु नन्न अभिप्रायदल्लि ब्राह्मणने! अदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मदोषश्च वै विद्वन्नात्मजातिकृतेन ते।  
@@ -314,6 +364,11 @@ And, O learned man, these being the duties of thy profession, the stain of evil 
 <details><summary>Ganguli</summary>
 
 For the Brahmana who is vain and haughty, who is addicted to vices and wedded to evil and degrading practices, is like a Sudra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कीळुरीतियल्लि नडॆदुकॊळ्ळुव, कॆट्टकॆलसगळल्लि निरतनागिरुव, ढांबिक, दुष्कृतप्राय ब्राह्मणनु शूद्रनंतॆये.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -348,6 +403,11 @@ For the Brahmana who is vain and haughty, who is addicted to vices and wedded to
 On the other hand, I consider a Sudra who is always adorned with these virtues,--righteousness, self-restraint, and truthfulness,--as a Brahmana. A man becomes a Brahmana by his character; by his own evil karma a man attains an evil and terrible doom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव शूद्रनु दम, सत्य, मत्तु धर्मगळल्लि सततवू निरतनागिरुत्तानो अवनन्नु नानु ब्राह्मणनॆंदु मन्निसुत्तेनॆ. नडतॆयिंदले द्विजनागुत्तानॆ ताने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु शूद्रो दमे सत्ये धर्मे च सततोत्थितः ॥ १४ ॥  
@@ -373,6 +433,11 @@ On the other hand, I consider a Sudra who is always adorned with these virtues,-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्नदे कर्मदोषगळिंद विषम दारुण गतियन्नु हॊंदुत्तानॆ. नरोत्तम! निन्न दोषगळु कडिमॆयागिवॆ ऎंदु ननगन्निसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +472,11 @@ O good man. I believe that sin in thee has now died out. Thou must not grieve fo
 "The fowler replied, 'The bodily afflictions should be cured with medicines, and the mental ones with spiritual wisdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ नीनु शोकिसबेकादुदिल्ल. लोकद आगुहोगुगळ, नडवळिकॆगळ ज्ञानविरुव मत्तु नित्यवू धर्म परायणनागिरुव नीनु शोकिसलु कारणविल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्तुमर्हसि नोत्कण्ठां त्वद्विधा ह्यविषादिनः।  
@@ -439,6 +509,11 @@ O good man. I believe that sin in thee has now died out. Thou must not grieve fo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+व्याधनु हेळिदनु: “प्रज्ञॆयिंद मनस्सिन दुःखवन्नु, औषधगळिंद शारीरिक दुःखवन्नु हननमाडिकॊळ्ळबेकु. इदु विज्ञानद सामर्थ्य. इदन्नु तिळिदवनु बालकनंतॆ नडॆदुकॊळ्ळुवुदन्नु बिट्टुबिडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रज्ञया मानसं दुःखं हन्याच्छारीरमौषधैः।  
@@ -464,6 +539,11 @@ _धर्मव्याधने कहा—_ ज्ञानी पुरु
 This is the power of knowledge. Knowing this, the wise should not behave like boys. Man of low intelligence are overpowered with grief at the occurrence of something which is not agreeable to them, or non-occurrence of something which is good or much desired.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्पबुद्धिय मनुष्यरु तमगॆ प्रियवागदे इद्द अनिष्ट संगतिगळादाग मानसिक दुःखगळिंद बळलुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिष्टसम्प्रयोगाच्च विप्रयोगात् प्रियस्य च।  
@@ -483,6 +563,11 @@ This is the power of knowledge. Knowing this, the wise should not behave like bo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल भूतगळू ई गुणवन्नु हॊंदिरुत्तवॆ. यावुदो ऒंदे ई शोकवन्नु पडॆयुत्तदॆ ऎन्नुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -514,6 +599,11 @@ This is the power of knowledge. Knowing this, the wise should not behave like bo
 Indeed, all creatures are subject to this characteristic (of grief or happiness). It is not merely a single creature or class that is subject to misery.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई अनिष्टवन्नु नोडि, जनरु बेगने तम्म रीतिगळन्नु बदलायिसिकॊळ्ळुत्तारॆ. अदु बरुत्तिरुवुदन्नु मॊदले तिळिदुकॊंडिद्दरॆ अदन्नु निवारिसलु सुलभवागुत्तदॆ. इदर कुरितु शोकिसुववनु तन्नन्नु केवल परितपिसिकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिष्टं चान्वितं पश्यंस्तथा क्षिप्रं विरज्यते।  
@@ -539,6 +629,11 @@ Indeed, all creatures are subject to this characteristic (of grief or happiness)
 <details><summary>Ganguli</summary>
 
 Cognisant of this evil, people quickly mend their ways, and if they perceive it at the very outset they succeed in curing it altogether. Whoever grieves for it, only makes himself uneasy. Those wise men whose knowledge has made them happy and contented, and who are indifferent to happiness and misery alike, are really happy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ज्ञानदिंद तृप्तराद मत्तु सुखवन्नु हॊंदिद तिळुवळिकॆयिद्द नररु मात्र ई सुख दुःखगळॆरडन्नू तॊरॆदु निजवागियू सुखिगळागिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -568,6 +663,11 @@ Cognisant of this evil, people quickly mend their ways, and if they perceive it 
 The wise are always contented and the foolish always discontented. There is no end to discontentment, and contentment is the highest happiness. People who have reached the perfect way, do not grieve, they are always conscious of the final destiny of all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूढरु यावागलू असंतोषदल्लिरुत्तारॆ मत्तु पंडितरु संतोषवन्नु हॊंदिरुत्तारॆ. असंतोषक्कॆ अंत्यवे इल्ल. तुष्टिये परम सुख. सरियाद गतियन्नु हॊंदिदवरु परम गतियन्नु कंडुकॊंडु दुःखिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंतोषस्य नास्त्यन्तस्तुष्टिस्तु परमं सुखम्।  
@@ -592,6 +692,11 @@ The wise are always contented and the foolish always discontented. There is no e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्सन्नु विषादक्कॆ ऒळपडिसबारदु. विषादवु उत्तम विषदंतॆ. प्रज्ञॆयु बॆळॆदिरुववनन्नु अदु बालकनन्नु ऒंदु कृद्ध सर्पदंतॆ कॊल्लुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -618,6 +723,11 @@ The wise are always contented and the foolish always discontented. There is no e
 One must not give way to discontent for it is like a virulent poison. It kills persons of undeveloped intelligence, just as child is killed by an enraged snake. That man has no manliness whose energies have left him and who is overpowered with perplexity when an occasion for the exercise of vigour presents itself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विषम परिस्थितियल्लि विषादपडुववनल्लि, तन्न तेजस्सन्नु कळॆदुकॊंडवनल्लि पुरुषार्थवे इल्ल ऎंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं विषादोऽभिभवति विक्रमे समुपस्थिते।  
@@ -637,6 +747,11 @@ One must not give way to discontent for it is like a virulent poison. It kills p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नावु माडुव कर्मगळिगॆ अवश्यवागियू फलवन्नु काणुत्तेवॆ. एनन्नू अरियदे माडुवुदरिंद ऒळ्ळॆयदेनू दॊरकुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -663,6 +778,11 @@ One must not give way to discontent for it is like a virulent poison. It kills p
 Our actions are surely followed by their consequences. Whoever merely gives himself up to passive indifference (to worldly affairs) accomplishes no good. Instead of murmuring one must try to find out the way by which he can secure exemption from (spiritual) misery; and the means of salvation found, he must then free himself from sensuality. The man who has attained a high state of spiritual knowledge is always conscious of the great deficiency (instability) of all matter. Such a person keeping in view the final doom (of all), never grieves, I too, O learned man, do not grieve; I stay here (in this life) biding my time. For this reason, O best of men, I am not perplexed (with doubts)'.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शोकिसुवुदर बदलागि दुःखद परिमोक्षणद उपायवन्नु नोडबेकु मत्तु अव्यसनियागबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाप्युपायं पश्येत दुःखस्य परिमोक्षणे।  
@@ -682,6 +802,11 @@ Our actions are surely followed by their consequences. Whoever merely gives hims
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परम बुद्धियन्नु पडॆदवनु ऎल्ल भूतगळ अभावद कुरितु यावागलू चिंतिसुत्तिरुत्तानॆ. कृतप्रज्ञनु शोकिसुवुदिल्ल. परम गतियन्ने काणुत्तिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -707,6 +832,11 @@ Our actions are surely followed by their consequences. Whoever merely gives hims
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विद्वन्! नानू कूड शोकिसुवुदिल्ल. कालाकांक्षियागि इल्लिये निंतिरुत्तेनॆ. आदुदरिंद ब्रह्मन्! सत्तम! नानु गॊंदलक्कॊळगागुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -739,6 +869,11 @@ Our actions are surely followed by their consequences. Whoever merely gives hims
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “मेधावी! नीनु कृतप्रज्ञनागिरुवॆ. निन्न बुद्धियु विपुलवादुदु. धर्मविदनाद नीनु ज्ञानतृप्तनागिद्दीयॆ. निनगागि नानु चिंतिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतप्रज्ञोऽसि मेधावी बुद्धिर्हि विपुला तव।  
@@ -762,6 +897,11 @@ _ब्राह्मण बोला—_ धर्मव्याध! आप �
 <details><summary>Ganguli</summary>
 
 The Brahmana said, 'Thou art wise and high in spiritual knowledge and vast is thy intelligence. Thou who art versed in holy writ, art content with thy spiritual wisdom. I have no cause to find fault with thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मभृतरल्लि श्रेष्ठने! निनगॆ मंगळवागलि. निन्नल्लि अप्पणॆयन्नु केळुत्तेनॆ. धर्मवु निन्नन्नु परिरक्षिसलि. धर्मद कर्तव्यगळल्लि नीनु तप्पदिरुवंतागलि.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -788,6 +928,11 @@ The Brahmana said, 'Thou art wise and high in spiritual knowledge and vast is th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “हागॆये आगलि ऎंदु व्याधनु कैमुगिदु हेळिदनु. आ द्विजसत्तमनु प्रदक्षिणॆयन्नु हाकि हॊरटनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -821,6 +966,11 @@ Adieu, O best of pious men, mayst thou be prosperous, and may righteousness shie
 [^g3_3_215_2_n1]: Vishada is the original. It means discontent, but here it means more a mixture of discontent, perplexity and confusion than mere discontent.
 
 "Markandeya continued, The fowler said to him, 'Be it so'. And the good Brahmana walked round him and then departed. And the Brahmana returning home was duly assiduous in his attention to his old parents.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ द्विजनादरो होगि यथान्यायवागि वृद्धरागिद्द मातापितृगळ ऎल्ल शुश्रूषॆगळन्नु माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -858,6 +1008,11 @@ I have thus, O pious Yudhishthira, narrated in detail to thee this history full 
 [^g3_3_215_3_n2]: It is so very difficult to translate the word Karma,--religion and morals were invariably associated with each other in ancient Hindu mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! मगू! धर्मभृतरल्लि श्रेष्ठ! नीनु धर्मद कुरितु केळिदुदॆल्लवन्नू संपूर्णवागि निनगॆ हेळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते सर्वमाख्यातं निखिलेन युधिष्ठिर।  
@@ -883,6 +1038,11 @@ I have thus, O pious Yudhishthira, narrated in detail to thee this history full 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पतिव्रतॆय, सत्तम ब्राह्मणन मत्तु मातापितृगळ शुश्रूषणॆयल्लिद्द व्याधन धर्मद महात्मॆगळन्नु हेळिद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -915,6 +1075,11 @@ I have thus, O pious Yudhishthira, narrated in detail to thee this history full 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “सर्वधर्मभृतरल्लि श्रेष्ठ! द्विजसत्तम! ब्रह्मन्! नीनु हेळिद ई धर्माख्यानवु अनुत्तमवादुदु! अद्भुतवादुदु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्यद्भुतमिदं ब्रह्मन् धर्माख्यानमनुत्तमम् ।  
@@ -935,6 +1100,11 @@ _युधिष्ठिर बोले—_ ब्रह्मन्! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विद्वन्! भगवन्! निन्नन्नु केळुत्ता समयवु सुखवागि मुहूर्तदंतॆ कळॆदुहोयितु. उत्तम धर्मद कुरितु केळि इन्नू तृप्तनागिल्ल.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखश्रव्यतया विद्वन् मुहूर्त इव मे गतः।  
@@ -944,6 +1114,11 @@ _युधिष्ठिर बोले—_ ब्रह्मन्! आप�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 विद्वन! यह कथा सुननेमें इतनी सुखद थी कि मेरा बहुत-सा समय भी दो घड़ीके समान बीत गया। भगवन्! आपके मुखसे यह धर्मकी उत्तम कथा सुनते-सुनते मुझे तृप्ति ही नहीं हो रही है॥३७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि मार्कंडेयसमस्या पर्वदल्लि ब्राह्मणव्याधसंवाददल्लि इन्नूराआरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

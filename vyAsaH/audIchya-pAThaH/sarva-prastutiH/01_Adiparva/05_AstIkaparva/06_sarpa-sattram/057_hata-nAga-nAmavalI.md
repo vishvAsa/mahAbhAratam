@@ -18,6 +18,11 @@ title_full = "057 सर्पयज्ञमें दग्ध हुए प�
 
 सर्पयज्ञमें दग्ध हुए प्रधान-प्रधान सर्पोंके नाम
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+यागदल्लि नाशवाद सर्पगळ हॆसरुगळु (1-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "057 सर्पयज्ञमें दग्ध हुए प�
 "Saunaka said, 'O son of a Suta, I desire to hear the names of all those snakes that fell into the fire of this snake-sacrifice!'
 
 "Sauti replied, 'Many thousands and tens of thousands and billions of snakes fell into the fire. O most excellent Brahmana, so great is the number that I am unable to count them all.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शौनकनु हेळिदनु: “सूतज! आ सर्पसत्रद हव्यवाहननल्लि बिद्द सर्पगळॆल्लवुगळ हॆसरुगळन्नु केळलु बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ _शौनकजीने पूछा—_ सूतनन्दन! इस स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “वेदवित्तम! अवु बहळ - सहस्र लक्षगट्टलॆ. अवु ऎष्टिद्दवॆंदरॆ अवुगळन्नु लॆक्कमाडलु साध्यवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्राणि बहून्यस्मिन् प्रयुतान्यर्बुदानि च।  
@@ -95,6 +110,11 @@ _उग्रश्रवाजीने कहा—_ द्विजश्र�
 <details><summary>Ganguli</summary>
 
 So far, however, as I remember, hear the names I mention of the principal snakes cast into the fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ जातवेदसदल्लि सुट्टुहोद मुख्यवाद ऎष्टु पन्नगगळ हॆसरुगळन्नु केळिद्दिदु नॆनपिदॆयो अवुगळन्नु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -122,6 +142,11 @@ So far, however, as I remember, hear the names I mention of the principal snakes
 Hear first the names of the principal ones of Vasuki's race alone, of colour blue, red and white of terrible form and huge body and deadly poison. Helpless and miserable and afflicted with their mother's curse, they fell into the sacrificial fire like libations of butter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ननगॆ तिळिदंतॆ वासुकिय कुलदल्लि जनिसिद प्रधान सर्पगळु नीलरक्तवन्नु हॊंदि घोरवू, महाकायगळू, अत्यंत विषकारिगळू आगिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुकेः कुलजातांस्तु प्राधान्येन निबोध मे।  
@@ -147,6 +172,19 @@ Hear first the names of the principal ones of Vasuki's race alone, of colour blu
 <details><summary>Ganguli</summary>
 
 "Kotisa, Manasa, Purna, Cala, Pala Halmaka, Pichchala, Kaunapa, Cakra, Kalavega, Prakalana, Hiranyavahu, Carana, Kakshaka, Kaladantaka--these snakes born of Vasuki, fell into the fire. And, O Brahmana, numerous other snakes well-born, and of terrible form and great strength, were burnt in the blazing fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कोटिक, मानस, पूर्ण, पैल, हलीसक, पिच्छिल, कोणपश्चक, कोणवेग, प्रकालन, हिरण्यवाह, शरण, कक्षक, कालदंतक इवरॆल्लरू हव्यवाहननल्लि बिद्द वासुकिय मक्कळु. [^bmr_01_052_52_1] [^bmr_01_052_52_2] [^bmr_01_052_52_3] [^bmr_01_052_52_4]
+
+[^bmr_01_052_52_1]: इदक्कॆ मॊदलु नीलकंठीयदल्लि अवशान्मातृवाग्दंडपीडितान् कृपणान् हुतान्| ऎंब श्लोकार्धविदॆ.
+
+[^bmr_01_052_52_2]: कोटिशो मानसः पूर्णः शलः पालो हलीमकः| ऎंब पाठांतरविदॆ (नीलकंठ).
+
+[^bmr_01_052_52_3]: कालवेगः ऎंब पाठांतरविदॆ (नीलकंठ).
+
+[^bmr_01_052_52_4]: हिरण्यबाहुः ऎंब पाठांतरविदॆ (नीलकंठ).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -210,6 +248,19 @@ Hear first the names of the principal ones of Vasuki's race alone, of colour blu
 I shall now mention those born in the race of Takshaka. Hear thou their names. Puchchandaka, Mandalaka, Pindasektri, Ravenaka; Uchochikha, Carava, Bhangas, Vilwatejas, Virohana; Sili, Salakara, Muka, Sukumara, Pravepana, Mudgara and Sisuroman, Suroman and Mahahanu. These snakes born of Takshaka fell into the fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तक्षकन कुलदल्लि हुट्टिदवर कुरितु हेळुत्तेनॆ, केळु. पुच्छांडक, मंडलक, पिंडभेत्त, रभेणक, उच्छिख, सुरस, द्रंग, बलहेड, विरोहण, शिलीशलकर, मूक, सुकुमार, प्रवेपन, मुद्गर, शशरोम, सुमन, वेगवाहन, इवरॆल्लरु हव्यवाहननल्लि बॆंदुहोद तक्षकनल्लि जनिसिद नागगळु. [^bmr_01_052_52_5] [^bmr_01_052_52_6] [^bmr_01_052_52_7] [^bmr_01_052_52_8]
+
+[^bmr_01_052_52_5]: इदक्कॆ मॊदलु नीलकंठीयदल्लि ई अधिक श्लोकविदॆ: अन्ये च बहवो विप्र तथा वै कुलसंभवाः| प्रदीप्ताग्नौ हुताः सर्वे घोररूपा महाबलाः||
+
+[^bmr_01_052_52_6]: पिंडसेक्ता ऎंब पाठांतरविदॆ (नीलकंठीय).
+
+[^bmr_01_052_52_7]: उच्छिकः शरभो भंगो बिल्वतेजा विरोहणः| ऎंब पाठांतरविदॆ (नीलकंठ).
+
+[^bmr_01_052_52_8]: मुद्गरः शिशुरोमा च सुरोमा च महाहनुः| ऎंब पाठांतरविदॆ (नीलकंठ).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तक्षकस्य कुले जातान् प्रवक्ष्यामि निबोध तान्।  
@@ -240,6 +291,17 @@ I shall now mention those born in the race of Takshaka. Hear thou their names. P
 And Paravata, Parijata, Pandara, Harina, Krisa, Vihanga, Sarabha, Meda, Pramoda, Sauhatapana--these born in the race of Airavata fell into the fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पारावत, पारियात्र, पांडर, हरिण, कृश, विहंग, शरभ, मोद, प्रमोद, संहतांगद, इवरॆल्लरू हव्यवाहननल्लि बिद्द ऐरावत कुलदवरु. [^bmr_01_052_52_9] [^bmr_01_052_52_10] [^bmr_01_052_52_11]
+
+[^bmr_01_052_52_9]: पारिजातः ऎंब पाठांतरविदॆ (नीलकंठ).
+
+[^bmr_01_052_52_10]: मेदः ऎंब पाठांतरविदॆ (नीलकंठ).
+
+[^bmr_01_052_52_11]: संहतापनः ऎंब पाठांतरविदॆ (नीलकंठ).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पारावतः पारिजातः पाण्डरो हरिणः कृशः।  
@@ -265,6 +327,15 @@ And Paravata, Parijata, Pandara, Harina, Krisa, Vihanga, Sarabha, Meda, Pramoda,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! कौरव्यन कुलदल्लि हुट्टिद नागगळ हॆसरुगळन्नु केळु. ऐंड्ढिल, कुंडल, मुंड, वेणिस्कंध, कुमारक, बाहुक, शृंगवेग, धूर्तक, मत्तु पातपातर. [^bmr_01_052_52_12] [^bmr_01_052_52_13]
+
+[^bmr_01_052_52_12]: ऎरकः ऎंब पाठांतरविदॆ (नीलकंठ).
+
+[^bmr_01_052_52_13]: वेणी ऎंब पाठांतरविदॆ (नीलकंठ).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +415,25 @@ Now hear the names I mention, in order, of those snakes endued with the speed of
 "O Brahmana, thus I have recited the names of the principal snakes known widely for their achievements--I have not been able to name all, the number being countless. The sons of these snakes, the sons of those sons, that were burnt having fallen into the fire, I am unable to mention. They are so many!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण! नानु ईग धृतराष्ट्रन कुलदल्लि जनिसिद वायुवेगि विषोल्बण नागगळ कुरितु हेळुत्तेनॆ, केळु. शंकुकर्ण, पिंकलक, कुठारमुख, मेचक, पूर्णांगद, पूर्णमुख, प्रहस, शकुनि, हरि, आमहठ, कोमठक, श्वसन, मानव, वट, भैरव, मुंडवेदांग, पिशंग, उद्रपारग, वेगवंत ऋषभ, महाहनु पिंडारक, रक्तांग, सर्वसारंग, समृद्ध, पाटराक्षस, वराहक, वारणक, सुमित्र, चित्रवेदिक, पराशर, तरुणक, मणिस्कंध मत्तु अरुणि. [^bmr_01_052_52_14] [^bmr_01_052_52_15] [^bmr_01_052_52_16] [^bmr_01_052_52_17] [^bmr_01_052_52_18]
+
+[^bmr_01_052_52_14]: पिठरकः कुठारमुखसेचकौ ऎंब पाठांतरविदॆ (नीलकंठ).
+
+[^bmr_01_052_52_15]: शकुनिर्दरिः ऎंब पाठांतरविदॆ (नीलकंठ).
+
+[^bmr_01_052_52_16]: अमाहठः कामठकः सुषेणो मानसोऽव्ययः| ऎंब पाठांतरविदॆ (नीलकंठ).
+
+[^bmr_01_052_52_17]: समृद्धपटवासकौ ऎंब पाठांतरविदॆ (नीलकंठ).
+
+[^bmr_01_052_52_18]: वराहको वीरणकः सुचित्रश्चित्रवेगिकः| ऎंब पाठांतरविदॆ (नीलकंठ).
+
+ब्राह्मण! प्रधान प्रसिद्ध नागगळ हॆसरुगळन्नु हेळिद्देनॆ. तुंबा इरुवुदरिंद ऎल्लर हॆसरुगळन्नू हेळलिल्ल.
+
+उरियुत्तिरुव बॆंकियल्लि होद इवुगळ पुत्र पौत्ररन्नु मत्तु अवर संततिगळन्नु ऎणिसलू साध्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रकुले जाताञ्छृणु नागान् यथातथम् ॥ १४ ॥  
@@ -402,6 +492,13 @@ Now hear the names I mention, in order, of those snakes endued with the speed of
 Some of three heads, some of seven, others of ten, of poison like unto the fire at the end of the yuga and terrible in form,--they were burnt by thousands!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एळु हॆडॆगळिद्द, ऎरडु हॆडॆगळिद्द, मत्तु इन्नु ऐदु हॆडॆगळन्नु हॊंदिद्द कालानलदंथ घोर विषवन्नु हॊंदिद्द नूरारु सहस्रारु सर्पगळु हुतरादरु.
+
+महाकाय, महावीर्य, शैलशृंगदंतॆ तोरुत्तिद्द अवुगळु विस्तारदल्लि ऒंदु योजन अगल मत्तु ऎरडु योजन उद्दविद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालानलविषा घोरा हुताः शतसहस्रशः।  
@@ -428,6 +525,11 @@ Some of three heads, some of seven, others of ten, of poison like unto the fire 
 "Many others, of huge bodies, of great speed, tall as mountain summits, of the length of a yama, of a yojana, and of two yojanas, capable of assuming at will any form and of mastering at will any degree of strength, of poison like unto blazing fire, afflicted by the curse of a mother, were burnt in that great 'sacrifice.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कामरूपिगळू, बेकाद्दल्लि होगुवंथहवू, उरियुत्तिरुव बॆंकियंतॆ विषवन्नु हॊंदिरुववू आद हलवारु नागगळु ब्रह्मदंडपीडितरागि आ महासत्रदल्लि भस्मवादवु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योजनायामविस्तारा द्वियोजनसमायताः ।  
@@ -438,6 +540,11 @@ Some of three heads, some of seven, others of ten, of poison like unto the fire 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उनकी लम्बाई-चौड़ाई एक-एक, दो-दो योजनतककी थी। वे इच्छानुसार रूप धारण करनेवाले तथा इच्छानुरूप बल-पराक्रमसे सम्पन्न थे। वे सब-के-सब धधकती हुई आगके समान भयंकर विषसे भरे थे। माताके शापरूपी ब्रह्मदण्डसे पीड़ित होनेके कारण वे उस महासत्रमें जलकर भस्म हो गये॥२३-२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि सर्पनामकथनदल्लि ऐवत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

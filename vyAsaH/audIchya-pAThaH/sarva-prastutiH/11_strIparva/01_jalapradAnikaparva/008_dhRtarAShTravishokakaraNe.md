@@ -14,6 +14,11 @@ title_full = "008 व्यासजीका संहारको अवश्
 
 व्यासजीका संहारको अवश्यम्भावी बताकर धृतराष्ट्रको समझाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मूर्छॆयिंद ऎद्द धृतराष्ट्रनु प्राणत्यागमाडुत्तेनॆंदु हेळलु व्यासनु अवनिगॆ देवरहस्यद कुरितु हेळि संतविसिदुदु (1-48).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "008 व्यासजीका संहारको अवश्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “विदुरन आ मातन्नु केळि कुरुसत्तमनु पुत्रशोकदिंद संतप्तनागि मूर्छितनागि नॆलद मेलॆ बिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -69,6 +79,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Vaishampayana said, "Even after hearing the words of Vidura, the chief of the Kurus, afflicted with grief on account of the death of his sons, fell down senseless on the Earth. Beholding him fall down in that state, his friends, as also the island-born Vyasa, and Vidura, and Sanjaya, and other well-wishers, and the attendants who used to wait at the gates and who enjoyed his confidence, sprinkled cool water over his body, and fanned him with palm leaves, and gently rubbed him with their hands. For a long while they comforted the king while in that condition. The monarch, recovering his senses after a long time, wept for a long while, overwhelmed with grief on account of the death of his sons. He said, ‘Fie on the state of humanity! Fie on the human body! The woes that are suffered in this life frequently arise from the very state of humanity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! हागॆ निःसंज्ञनागि अवनु नॆलद मेलॆ बिद्दुदन्नु नोडि अल्लिद्द बांधवरु – कृष्णद्वैपायन, क्षत्त विदुर - मत्तु अन्य विश्वसनीय सुहृदयरु – संजय मत्तु द्वारपालकरु – सुखशीतल नीरन्नु चुमिकिसि बीसणिगॆयन्नु बीसिदरु.
+
+कैगळिंद अवन शरीरवन्नु मुट्टुत्ता ऎब्बिसलु प्रयत्निसुत्तिद्द अवरु हागॆये बहळ हॊत्तिनवरॆगॆ धृतराष्ट्रन बळिये इद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तथा पतितं भूमौ निःसंज्ञं प्रेक्ष्य बान्धवाः।  
@@ -108,6 +125,11 @@ Vaishampayana said, "Even after hearing the words of Vidura, the chief of the Ku
 Alas, O lord, great is the grief, like poison or fire, that one suffers at the loss of sons, of wealth, of kinsmen, and relatives.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दीर्घकालद नंतर ऎच्चरगॊंड महीपतियु पुत्रव्यसनदिंद मुळुगिहोगि बहळ हॊत्तु विलपिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ दीर्घस्य कालस्य लब्धसंज्ञो महीपतिः।  
@@ -127,6 +149,11 @@ Alas, O lord, great is the grief, like poison or fire, that one suffers at the l
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“मनुष्यजन्मक्के धिक्कार! मनुष्यनागि हुट्टिदागिनिंद पुनः पुनः दुःखगळु बरुत्तले इरुत्तवॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +186,11 @@ Alas, O lord, great is the grief, like poison or fire, that one suffers at the l
 That grief causes the limbs to burn and our wisdom to be destroyed. Overwhelmed with that grief, a person regards death to be preferable. This calamity that has overtaken me through ill-luck is even like that. It will not, I see, end except with life itself. O best of regenerate ones, I shall, therefore, put an end to my life this very day.’ Having said these words unto his high-souled sire, that foremost of all persons conversant with Brahman, Dhritarashtra, overwhelmed with grief, became stupefied.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! पुत्रनाश, अर्थनाश, ज्ञाति-संबंधिगळ नाशगळिंद विष मत्तु अग्निगळिगॆ समान महादुःखवु प्राप्तवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रनाशेऽर्थनाशे च ज्ञातिसम्बन्धिनामथ ।  
@@ -182,6 +214,11 @@ That grief causes the limbs to burn and our wisdom to be destroyed. Overwhelmed 
 <details><summary>Ganguli</summary>
 
 The king, O monarch reflecting on his woes, became speechless.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवुगळिंद देहवु सुडुत्तिदॆ. प्रज्ञॆयु नाशवागुत्तिदॆ. इदन्नु अनुभविसुत्तिरुव मनुष्यनिगॆ मरणवे लेसॆनिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -215,6 +252,11 @@ The king, O monarch reflecting on his woes, became speechless.
 Hearing these words of his, the puissant Vyasa thus spoke unto his son afflicted with grief on account of the death of his children.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! भाग्यविपर्यासदिंद ननगॆ ई व्यसनवु प्राप्तवागिदॆ. इंदे नानु प्राणत्यागमाडुत्तेनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदिदं व्यसनं प्राप्तं मया भाग्यविपर्ययात्।  
@@ -240,6 +282,11 @@ Hearing these words of his, the puissant Vyasa thus spoke unto his son afflicted
 <details><summary>Ganguli</summary>
 
 "Vyasa said, ‘O mighty-armed Dhritarashtra, listen to what I say.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अवनु महात्म ब्रह्मवित्तम तंदॆगॆ हेळि मूढनागि परम शोकान्वितनादनु. योचनामग्ननागिद्द राज महीपतियु सुम्मनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -277,6 +324,11 @@ Hearing these words of his, the puissant Vyasa thus spoke unto his son afflicted
 Thou art possessed of learning, thou hast great intelligence, and thou, O puissant one, art skilled in understanding duties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन आ मातन्नु केळि प्रभु कृष्णद्वैपायननु पुत्रशोकदिंद संतप्तनागिद्द पुत्रनिगॆ ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा कृष्णद्वैपायनः प्रभुः।  
@@ -302,6 +354,11 @@ Thou art possessed of learning, thou hast great intelligence, and thou, O puissa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“धृतराष्ट्र! महाबाहो! नानु निनगॆ हेळुवुदन्नु केळु. नीनु वेदाध्ययन माडिरुवॆ. मेधावियू धर्मार्थकुशलनू आगिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्र महाबाहो यत् त्वां वक्ष्यामि तच्छृणु।  
@@ -325,6 +382,11 @@ _व्यासजीने कहा—_ महाबाहु धृतरा
 <details><summary>Ganguli</summary>
 
 Nothing of that which should be known is unknown to thee, O scorcher of foes! Without doubt, thou knowest the instability of all things doomed to death.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! निनगॆ तिळियदे इरुवुदु यावुदू इल्ल. तिळियबेकागिरुवुदू यावुदू इल्ल. मनुष्यर अनित्यतॆयन्नु नीनु अरितुकॊंडिद्देयॆ. अदरल्लि संशयविल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -352,6 +414,11 @@ Nothing of that which should be known is unknown to thee, O scorcher of foes! Wi
 When the world of life is unstable when this world itself is not eternal, when life is sure to end in death, why then, O Bharata, dost thou grieve?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! जीवलोकवे अशाश्वतवादुदु. सत्यर स्थानवे शाश्वतवादुदु. जीविसिरुववनिगॆ मरणवे अंत्यवादुदु. अदक्कागि एकॆ दुःखिसुत्तिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अध्रुवे जीवलोके च स्थाने वा शाश्वते सति।  
@@ -375,6 +442,11 @@ When the world of life is unstable when this world itself is not eternal, when l
 <details><summary>Ganguli</summary>
 
 Before thy very eyes, O king, the concatenation of facts brought about by Time making thy son the cause, produced this hostility.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! निन्न पुत्रनन्ने कारणवन्नागिसिकॊंडु कालयोगदिंद निन्न प्रत्यक्षदल्लिये ई वैरवु हुट्टिकॊंडितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -402,6 +474,11 @@ Before thy very eyes, O king, the concatenation of facts brought about by Time m
 This destruction of the Kurus, O king, was inevitable. Why then dost thou grieve for those heroes that have attained to the highest end?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! अवश्यवागिद्द कुरुगळ विनाशवु नडॆदुहोयितु.  परम गतियन्नु सेरिद आ शूररिगागि एकॆ नीनु शोकिसुत्तिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवश्यं भवितव्ये च कुरूणां वैशसे नृप।  
@@ -425,6 +502,11 @@ This destruction of the Kurus, O king, was inevitable. Why then dost thou grieve
 <details><summary>Ganguli</summary>
 
 O thou of mighty arms, the high-souled Vidura knew everything. With all his might he had endeavoured, O king, to bring about peace. It is my opinion that the course marked out by Destiny cannot be controlled by anyone, even if one struggles for eternity. The course that was settled by the gods was heard directly by me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनेश्वर! इदन्नु तिळिदिद्द महाबाहु महात्म विदुरनु सर्वशक्तिगळिंद शांतिगागि प्रयत्निसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -452,6 +534,11 @@ O thou of mighty arms, the high-souled Vidura knew everything. With all his migh
 I will recite it to thee, so that tranquillity of mind may be thine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बहुकाल प्रयत्निसिदरू दैववु माडिद मार्गवन्नु इरुव यावुदू तडॆयलारदॆन्नुवुदु नन्न अभिप्राय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च दैवकृतो मार्गः शक्यो भूतेन केनचित्।  
@@ -471,6 +558,11 @@ I will recite it to thee, so that tranquillity of mind may be thine.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळ कार्यवन्नु नानु प्रत्यक्ष नोडिद्देनॆ मत्तु केळिद्देनॆ. अदन्नु निनगॆ हेळुत्तेनॆ. अदरिंद निनगॆ स्थैर्यवुंटागबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +587,11 @@ I will recite it to thee, so that tranquillity of mind may be thine.
 <details><summary>Ganguli</summary>
 
 Once before, without any fatigue, I repaired very quickly to the court of Indra. There I beheld all the denizens of heaven assembled together.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+श्रमवन्नु जयिसिरुव नानु हिंदॆ त्वरॆमाडि इंद्रन सभॆगॆ होगिद्दॆनु. अल्लि दिवौकसरु, मत्तु नारदने मॊदलाद सर्व देवऋषिगळु नॆरॆदिरुवुदन्नु नोडिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -523,6 +620,11 @@ Once before, without any fatigue, I repaired very quickly to the court of Indra.
 There were, O sinless one, all the celestial rishis also, headed by Narada. There, O monarch, I saw also the Earth (in her embodied form).
 
 The latter had repaired to the gods for the accomplishment of a particular mission.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! अल्लि कार्यार्थवागि देवतॆगळ समीप बंदिद्द पृथ्वियन्नू नोडिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -556,6 +658,11 @@ The latter had repaired to the gods for the accomplishment of a particular missi
 <details><summary>Ganguli</summary>
 
 Approaching the gods, she said, "That which ye all should do for me hath, ye blessed ones, been already promised by you while you were in Brahma’s abode. Let that be accomplished soon."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग धरित्रियु बळिसारि नॆरॆदिद्द देवतॆगळिगॆ हेळिदळु: “महाभागरे! ब्रह्मसदनदल्लि नीवु प्रतिज्ञॆमाडिद्द नन्न कार्यवन्नु शीघ्रवागि नडॆसिकॊडिरि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -595,6 +702,13 @@ Approaching the gods, she said, "That which ye all should do for me hath, ye ble
 Hearing these words of hers, Vishnu, the adored of all the worlds, smilingly addressed her in the midst of the celestial conclave, saying, "The eldest of the hundred sons of Dhritarashtra, who is known by the name of Duryodhana, will accomplish thy business. Through that king, thy purpose will be achieved.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळ आ मातन्नु केळि लोकनमस्कृत विष्णुवु नगुत्ता देवसंसदियल्लि पृथ्विगॆ ई मातन्नाडिदनु:
+
+“धृतराष्ट्रन नूरु पुत्ररल्लि ज्येष्ठनाद दुर्योधननॆंदु ख्यातनागिरुव अवनु निन्न कार्यवन्नु माडिकॊडुत्तानॆ. आ महीपालनन्नु हॊंदिद नीनु कृतकृत्यळागुवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यास्तद् वचनं श्रुत्वा विष्णुर्लोकनमस्कृतः।  
@@ -631,6 +745,11 @@ Hearing these words of hers, Vishnu, the adored of all the worlds, smilingly add
 For his sake, many kings will assemble together on the field of Kuru.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिगोस्करवागि पृथ्वीपालरु कुरुक्षेत्रदल्लि सेरि दृढ शस्त्र प्रहारगळिंद अन्योन्यरन्नु संहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यार्थे पृथिवीपालाः कुरुक्षेत्रं समागताः ॥ २७ ॥  
@@ -656,6 +775,11 @@ For his sake, many kings will assemble together on the field of Kuru.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवी! आ युद्धदल्लि नीनु हॊत्तिरुव भारवु नाशवागुत्तदॆ. शोभने! शीघ्रवागि निन्न स्वस्थानक्कॆ तॆरळि लोकगळन्नु धरिसु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -687,6 +811,11 @@ For his sake, many kings will assemble together on the field of Kuru.
 <details><summary>Ganguli</summary>
 
 Capable of smiting, they will cause one another to be slain through the instrumentality of hard weapons. It is evident, O goddess, that thy burthen will then be lightened in battle. Go quickly to thy own place and continue to bear the weight of creatures, O beauteous one!" From this thou wilt understand, O king, that thy son Duryodhana, born in Gandhari’s womb, was a portion of Kali, sprung for the object of causing a universal slaughter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नृप! लोकसंहारद कारणार्थवागि कलिय अंशदिंद अवनु गांधारिय जठरदल्लि निन्न सुतनागि हुट्टिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -723,6 +852,11 @@ Capable of smiting, they will cause one another to be slain through the instrume
 He was vindictive, restless, wrathful, and difficult of being gratified. Through the influence of Destiny his brothers also became like him. Shakuni became his maternal uncle and Karna his great friend.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दैवयोगदिंद असहनशीलनू, चपलनू, कोपिष्ठनू, असंतुष्टनू आगिद्द अवनंतॆये अवन सहोदररू हुट्टिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवयोगात् समुत्पन्ना भ्रातरश्चास्य तादृशाः।  
@@ -748,6 +882,11 @@ He was vindictive, restless, wrathful, and difficult of being gratified. Through
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पृथ्विय नृपरन्नु ऒट्टागि विनाशगॊळिसलिक्कागिये अवन माव शकुनियू परम सख कर्णनू हुट्टिद्दरु. महाबाहो! इदर अर्थवन्नु नारदनु तत्त्वतः तिळिदुकॊंडिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -826,6 +965,11 @@ Servants, without doubt, are affected by the merits and defects of their masters
 There is no cause for grief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! तावे माडिद अपराधगळिंद निन्न पुत्ररु विनाशहॊंदिद्दारॆ. राजेंद्र! अवर कुरितु शोकिसबेड! इदरल्लि शोकिसुव कारणवे इल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मापराधात् पुत्रास्ते विनष्टाः पृथिवीपते।  
@@ -849,6 +993,11 @@ There is no cause for grief.
 <details><summary>Ganguli</summary>
 
 The Pandavas have not, O Bharata, the least fault in what has happened. Thy sons were all of wicked souls. It is they that caused this destruction on earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! पांडवरू कूड निन्नन्नु अपराधियॆंदु स्वल्पवू तिळिदुकॊळ्ळुवुदिल्ल. दुरात्मराद निन्न मक्कळे ई महियन्नु विनाशमाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -876,6 +1025,13 @@ The Pandavas have not, O Bharata, the least fault in what has happened. Thy sons
 <details><summary>Ganguli</summary>
 
 Blessed be thou; Narada had truly informed Yudhishthira of all this in his court on the occasion of the rajasuya sacrifice, saying, "The Pandavas and the Kauravas, encountering each other, will meet with destruction. Do that, O son of Kunti, which thou shouldst!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निनगॆ मंगळवागलि! नारदनु हिंदॆये युधिष्ठिरन राजसूयद सभॆयल्लि इदन्नु हेळिद्दनु. अदरल्लि संशयवे इल्ल.
+
+“कौंतेय! पांडवरु मत्तु कौरवरु परस्पररन्नु ऎदुरिसि इल्लवागुत्तारॆ. नीनु माडबेकाद कर्तव्यवन्नु माडु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -907,6 +1063,13 @@ Blessed be thou; Narada had truly informed Yudhishthira of all this in his court
 Upon these words of Narada, the Pandavas became filled with grief. I have thus told thee that which is an eternal secret of the gods. This will destroy thy grief and restore to thee a love of thy life-breath, and cause thee to cherish affection for the Pandavas, for all that has happened has been due to what had been ordained by the gods. O thou of mighty arms, I had learnt all this sometime before.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदन मातन्नु केळि पांडवरु व्यथॆपट्टिद्दरु. इगो सनातनवागिरुव ई देवरहस्यवॆल्लवन्नू हेळिद्देनॆ.
+
+प्रभो! इदन्नु केळिद नंतरवादरू दैववु नडॆसिद विधियन्नु तिळिदु निन्न शोकवु नाशवागलि. प्राणगळ मेलॆ दयॆवुंटागलि. मत्तु पांडुपुत्ररॊडनॆ स्नेहवु बॆळॆयलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदस्य वचः श्रुत्वा तदाशोचन्त पाण्डवाः।  
@@ -932,6 +1095,11 @@ Upon these words of Narada, the Pandavas became filled with grief. I have thus t
 <details><summary>Ganguli</summary>
 
 I also spoke of it to king Yudhishthira the just on the occasion of his foremost of sacrifices, the rajasuya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! इदर अर्थवन्नु नानु बहळ हिंदॆये केळिद्दॆ. उत्तम क्रतु राजसूयदल्लि धर्मराजनिगू इदन्नु हेळिद्दॆ. ई गुट्टन्नु नन्निंद केळिद धर्मपुत्रनू कौरवरॊंदिगॆ कलहवागदंतॆ बहळवागि प्रयत्निसिदनु. आदरॆ दैववे बलवत्तरवादुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -990,6 +1158,11 @@ When I secretly informed him of all this, Dharma’s son endeavoured his best fo
 That, however, which is ordained by the gods proved too powerful (to be frustrated by him).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कृतांतन ई विधियन्नु चराचर प्राणिगळल्लि यारिगू ऎंदू अतिक्रमिसलागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनतिक्रमणीयो हि विधी राजन् कथंचन।  
@@ -1013,6 +1186,11 @@ That, however, which is ordained by the gods proved too powerful (to be frustrat
 <details><summary>Ganguli</summary>
 
 The fiat, O king of the Destroyer, is incapable of being baffled anyhow by mobile and immobile creatures. Thou art devoted to virtue and possessed of superior intelligence, O Bharata! Thou knowest also that which is the way and that which is not the way of all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु कर्मपरनागिरुवॆ! भारत! बुद्धिश्रेष्ठनू आगिरुवॆ. प्राणिगळ आगमन-निर्गमनगळ कुरितु तिळिदिरुव नीनु एकॆ मोहितनागुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1040,6 +1218,11 @@ The fiat, O king of the Destroyer, is incapable of being baffled anyhow by mobil
 If king Yudhishthira learns that thou art burning with grief and losing thy senses frequently, he will cast off his very life-breath.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु शोकसंतप्तनागि पुनः पुनः मूर्छितनागुत्तिरुवॆ ऎंदु तिळिदु राजा युधिष्ठिरनु प्राणगळन्नू त्यजिसियानु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वां तु शोकेन संतप्तं मुह्यमानं मुहुर्मुहुः।  
@@ -1065,6 +1248,11 @@ If king Yudhishthira learns that thou art burning with grief and losing thy sens
 He is always compassionate and possessed of wisdom. His kindness extends even to all the inferior creatures. How is it possible, O king, that he will not show compassion to thee, O monarch?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! तिर्यग्योनिगळल्लि जनिसिरुव पशु-पक्षिगळ मेलू कृपालुवागिरुव आ वीरनु निन्न मेलॆ एकॆ कृपॆयिंद नडॆदुकॊळ्ळुवुदिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृपालुर्नित्यशो वीरस्तिर्यग्योनिगतेष्वपि ।  
@@ -1088,6 +1276,11 @@ He is always compassionate and possessed of wisdom. His kindness extends even to
 <details><summary>Ganguli</summary>
 
 At my command, and knowing that what is ordained is inevitable, as also from kindness to the Pandavas, continue to bear thy life, O Bharata!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! नन्न नियोगदिंद विधियु अनतिक्रमणीयवॆंदु तिळिदु पांडवर मेलिन कारुण्यदिंद प्राणधारणॆयन्नु माडिकॊंडिरु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1116,6 +1309,11 @@ At my command, and knowing that what is ordained is inevitable, as also from kin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नडॆदुकॊंडरॆ लोकदल्लि कीर्तियुंटागुत्तदॆ. मगू! महा धर्मवन्नू दीर्घकालद तपस्सन्नू पडॆदुकॊळ्ळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ते वर्तमानस्य लोके कीर्तिर्भविष्यति।  
@@ -1139,6 +1337,11 @@ At my command, and knowing that what is ordained is inevitable, as also from kin
 <details><summary>Ganguli</summary>
 
 If thou livest thus, thy fame will spread in the world. Thou shalt then be able to acquire a knowledge of all duties and find many years for obtaining ascetic merit. This grief for the death of thy sons that has arisen in thy heart, like a blazing fire, should always be extinguished, O king, by the water of wisdom!"’"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! पुत्रशोकदिंद हुट्टि प्रज्वलिसुत्तिरुव अग्नियन्नु प्रज्ञॆयॆंब नीरिनिंद सदाकालक्कागि आरिसु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1177,6 +1380,11 @@ If thou livest thus, thy fame will spread in the world. Thou shalt then be able 
 Vaishampayana continued, "Hearing these words of Vyasa of immeasurable energy and reflecting upon them for a little while, Dhritarashtra said, ‘O best of regenerate ones, I am exceedingly afflicted by a heavy load of grief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमिततेजस्वि व्यासन ई मातन्नु केळि मुहूर्तकाल योचिसि धृतराष्ट्रनु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा तस्य वचनं व्यासस्यामिततेजसः।  
@@ -1196,6 +1404,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“द्विजोत्तम! महा शोकजालदल्लि सिलुकिबिट्टिद्देनॆ! पुनःपुनः मूर्छितनागि नन्नन्नु नाने तिळियदंतागिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1220,6 +1433,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 My senses are repeatedly forsaking me and I am unable to bear up my own self. Hearing, however, these words of thine about what had been ordained by the gods, I shall not think of casting off my life-breath and shall live and act without indulging in grief!’
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दैववु निश्चयिसिदुदु ऎंब निन्न मातन्नु केळि प्राणगळन्नु हिडिदुकॊळ्ळुत्तेनॆ मत्तु शोकिसदिरलु प्रयत्निसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1247,6 +1465,11 @@ My senses are repeatedly forsaking me and I am unable to bear up my own self. He
 Hearing these words of Dhritarashtra, O monarch, Satyavati’s son, Vyasa, disappeared then and there."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र धृतराष्ट्रन आ मातन्नु केळि सत्यवतीसुत व्यासनु अल्लिते अंतर्धाननादनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा तु वचनं व्यासः सत्यवतीसुतः।  
@@ -1256,6 +1479,13 @@ Hearing these words of Dhritarashtra, O monarch, Satyavati’s son, Vyasa, disap
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजेन्द्र! धृतराष्ट्रका यह वचन सुनकर सत्यवतीनन्दन व्यास वहीं अन्तर्धान हो गये॥५३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि स्त्रीपर्वदल्लि विशोकपर्वदल्लि धृतराष्ट्रशोककरण ऎन्नुव ऎंटने अध्यायवु.  
+इदु श्री महाभारतदल्लि स्त्रीपर्वदल्लि विशोकपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळू – 10/18, उपपर्वगळु-80/100, अध्यायगळु-1309/1995, श्लोकगळु-49474/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

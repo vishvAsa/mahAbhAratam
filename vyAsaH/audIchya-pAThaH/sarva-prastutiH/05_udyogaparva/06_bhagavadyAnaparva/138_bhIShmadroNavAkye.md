@@ -14,6 +14,11 @@ title_full = "138 भीष्म और द्रोणका दुर्य�
 
 भीष्म और द्रोणका दुर्योधनको समझाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुंतिय मातुगळन्नु केळि भीष्म-द्रोणरिब्बरू राज्यवन्नु पडॆयदे पांडवरु शांतिमार्गदल्लि होगुवुदिल्लवॆंदू, युद्धदिंद क्षत्रियर विनाशवु खंडितवॆंदु निमित्तगळु तोरिसुत्तिवॆयॆंदू दुर्योधननिगॆ हेळिदुदु (1-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "138 भीष्म और द्रोणका दुर्य�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Hearing the words of Kunti, the mighty car-warriors, Bhishma and Drona, then spoke these words unto the disobedient Duryodhana, 'Hast thou, O tiger among men, heard the fierce words of grave import, excellent and consistent with virtue, that Kunti had spoken in the presence of Krishna?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कुंतिय मातुगळन्नु केळि महारथिगळाद भीष्म-द्रोणरिब्बरू नियंत्रिसलु असाध्यनाद दुर्योधननिगॆ हेळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“पुरुषव्याघ्र! कृष्णन सन्निधियल्लि कुंतियु हेळिद अर्थवत्ताद, धर्मदिंद कूडिद, उत्तमवाद, अव्यग्र मातुगळन्नु केळिदॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतं ते पुरुषव्याघ्र कुन्त्याः कृष्णस्य संनिधौ।  
@@ -84,6 +99,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Her sons will act according to them, especially as they are approved by Vasudeva. O Kaurava, they will not assuredly desist, without their share of the kingdom (being given to them). Thou hast inflicted much pain on the sons of Pritha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव! वासुदेवनिगॆ सम्मतियिद्दंतॆ कौंतेयरु माडुत्तारॆ. राज्यवन्नु पडॆयदे अवरु शांतिमार्गदल्लि होगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् करिष्यन्ति कौन्तेया वासुदेवस्य सम्मतम्।  
@@ -107,6 +127,11 @@ Her sons will act according to them, especially as they are approved by Vasudeva
 <details><summary>Ganguli</summary>
 
 And Draupadi also was afflicted by thee in the assembly. They were, however, bound then by the bounds of truth and it was for this that, they tolerated that treatment.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु पार्थरिगॆ साकष्टु क्लेशगळन्नु कॊट्टिद्दीयॆ. सभॆयल्लि द्रौपदियन्नू काडिसिदॆ. धर्मपाशक्कॆ बद्धरागिद्द अवरु निन्न अवॆल्लवन्नू सहिसिकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -136,6 +161,11 @@ And Draupadi also was afflicted by thee in the assembly. They were, however, bou
 Obtaining Arjuna now, who is skilled in every weapon, and Bhima of firm resolution, and Gandiva and the couple of (inexhaustible) quivers, and that car (of Arjuna) and that banner (bearing the device of the ape), and Nakula and Sahadeva, both endued with great might and energy, and Vasudeva also, as his allies, Yudhishthira will not forgive (thee). O mighty-armed one, thou hast witnessed with thy own eyes how intelligent Arjuna vanquished us all in battle before, in the city of Virata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अस्त्रगळन्नु संपादिसिद अर्जुन, धृढनिश्चयि भीम, गांडीव, ऎरडु अक्षय भत्तळिकॆगळु, रथ-ध्वजगळु मत्तु वासुदेवन सहायवन्नु पडॆदिरुव युधिष्ठिर – इवरु ईग निन्नन्नु क्षमिसलाररु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतास्त्रं ह्यर्जुनं प्राप्य भीमं च कृतनिश्चयम्।  
@@ -157,6 +187,11 @@ Obtaining Arjuna now, who is skilled in every weapon, and Bhima of firm resoluti
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! हिंदॆ विराटनगरद युद्धदल्लि धीमत पार्थनु नम्मॆल्लरन्नू सोलिसिदुदन्नु नीनु प्रत्यक्षवागि नोडिद्दीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +220,11 @@ Indeed, after this, that Ape-bannered (warrior) consumed in battle, taking up hi
 On the occasion also of the tale of cattle, when captured by the Gandharvas, this Karna and all these thy counsellors and thyself accoutred in mail and on thy car, were all liberated from the grasp of the Gandharvas by that Arjuna. That is a sufficient proof.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु युद्धदल्लि घोरकर्मि दानव निवातकवचरन्नु रौद्रास्त्रवन्नु बळसि आ अस्त्रद बॆंकियल्लि अवरन्नु सुट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानवा घोरकर्माणो निवातकवचा युधि।  
@@ -209,6 +249,11 @@ On the occasion also of the tale of cattle, when captured by the Gandharvas, thi
 <details><summary>Ganguli</summary>
 
 Therefore, O foremost of the Bharatas, with all thy brothers make peace with the sons of Pandu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+घोषयात्रॆय वेळॆयल्लि कवचगळन्नु धरिसि रथवन्नेरिद्द अवनु निन्नन्नु मत्तु कर्णने मॊदलादवरन्नु बिडुगडॆ माडिदुदू अदर निदर्शनवे.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -237,6 +282,13 @@ Therefore, O foremost of the Bharatas, with all thy brothers make peace with the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! सहोदर पांडवरॊंदिगॆ शांतनागु. मृत्युविन हल्लिगॆ होगुत्तिरुव ई पृथ्विय ऎल्लरन्नू रक्षिसु.
+
+ई दोषवन्नु कळॆदुकॊंडु आ पुरुषव्याघ्र, शुचि, मृदुवादि, वत्सल, धर्मशील हिरियण्णन बळि होगु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +319,11 @@ Therefore, O foremost of the Bharatas, with all thy brothers make peace with the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धनुस्सन्नु तॊरॆदु हुब्बु गंटिक्कदे प्रसन्ननागिरुव निन्नन्नु आ श्रीमाननु नोडिदरू अदु कुलक्कॆ शांतियन्नु तरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्टश्च त्वं पाण्डवेन व्यपनीतशरासनः।  
@@ -296,6 +353,11 @@ Therefore, O foremost of the Bharatas, with all thy brothers make peace with the
 <details><summary>Ganguli</summary>
 
 Save this whole earth from the Destruction's jaws.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! अमात्यरॊंदिगॆ आ राज नृपात्मजन बळिहोगि भ्रातृत्वदिंद अवनन्नु अप्पिको.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -329,6 +391,11 @@ Save this whole earth from the Destruction's jaws.
 Yudhishthira is thy elder brother, virtuous in behaviour, affectionate towards thee, sweet-speeched and learned. Abandoning thy sinful intentions, unite thyself with that tiger among men. If Pandu's son beholdeth thee divested of thy bow, and without the wrinkles of rage on thy brow, and cheerful, even that would be for the good of our race. Approaching with all thy counsellors embrace him fraternally. O repressor of foes, salute the king respectfully as before. And let Yudhishthira, the son of Kunti, the elder brother of Bhima, hold from affection, thy saluting self with his arms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमन अण्ण कुंतीपुत्र युधिष्ठिरनु अभिवादिसुव निन्नन्नु सौहार्दतॆयिंद तन्नॆरडू कैगळिंद बरमाडिकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवादयमानं त्वां पाणिभ्यां भीमपूर्वजः।  
@@ -358,6 +425,11 @@ Yudhishthira is thy elder brother, virtuous in behaviour, affectionate towards t
 <details><summary>Ganguli</summary>
 
 And let that foremost of smiters, Bhima, possessed of leonine shoulders and thighs round, and long, and mighty arms, embrace thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रहरिगळल्लि श्रेष्ठ भीमनु तन्न ऎरडू कैगळिंद सिंहदंतिरुव निन्न तॊडॆ बाहुगळन्नु सुत्तुवरॆसि बळसि आलंगिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -391,6 +463,11 @@ And let that foremost of smiters, Bhima, possessed of leonine shoulders and thig
 And then let that son of Kunti, Dhananjaya, called also Partha, of eyes like lotus-petals, and curly hair and conch-like neck salute thee respectfully.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सिंहग्रीव गुडाकेश पार्थ कुंतीपुत्र धनंजयनु पुष्करेक्षण निन्नन्नु नमस्करिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कम्बुग्रीवो गुडाकेशस्ततस्त्वां पुष्करेक्षणः ।  
@@ -419,6 +496,11 @@ And then let that son of Kunti, Dhananjaya, called also Partha, of eyes like lot
 <details><summary>Ganguli</summary>
 
 Then let those tigers among men, the twin Aswins, unrivalled on earth for beauty, wait on thee with affection and reverence as on their preceptor.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूमियल्लिये रूपदल्लि अप्रतिमरागिरुव आ अश्विनीपुत्ररु निन्नन्नु गुरुवंतॆ प्रेमद पूजॆयिंद निन्नन्नु गौरविसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -457,6 +539,11 @@ Then let those tigers among men, the twin Aswins, unrivalled on earth for beauty
 And let all the kings with him of Dasarha's race at their head, shed tears of joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! अभिमानवन्नु तॊरॆदु भ्रातृगळ बळिसारि अवरन्नु सेरिको. आग दाशार्हप्रमुख नृपरु आनंददिंद कण्णीरु सुरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुञ्चन्त्वानन्दजाश्रूणि दाशार्हप्रमुखा नृपाः ।  
@@ -483,6 +570,11 @@ And let all the kings with him of Dasarha's race at their head, shed tears of jo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग नीनु सहोदररॊंदिगॆ इडी पृथ्वियन्ने आळु. हर्षदिंद ई नृपरु परस्पररन्नु आलंगिसि हिंदिरुगलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रशाधि पृथिवीं कृत्स्नां ततस्त्वं भ्रातृभिः सह।  
@@ -506,6 +598,11 @@ And let all the kings with him of Dasarha's race at their head, shed tears of jo
 <details><summary>Ganguli</summary>
 
 Abandoning thy pride, unite thyself with thy brothers. Rule thou the whole earth, with thy brothers. Let all the kings joyfully return to their respective homes, having embraced one another. There is no need of battle, O king of kings. Listen to the dissuasions of thy friends. In the battle that will ensue a great destruction of the Kshatriyas is certainly indicated. The stars are all hostile. The animals and birds have all assumed fearful aspects. Diverse portents, O hero, are visible, all indicating the slaughters of the Kshatriyas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! ई युद्धवु बेडवॆन्नुव स्नेहितर कारणवन्नु केळु. ई युद्धदिंद क्षत्रियर विनाशवु खंडितवॆंदु काणुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -544,6 +641,11 @@ Abandoning thy pride, unite thyself with thy brothers. Rule thou the whole earth
 All these portents, again, are particularly visible in our abodes. Blazing meteors are afflicting thy host. Our animals are all cheerless and seem, O king, to be crying. Vultures are wheeling around thy troops. Neither the city nor the palace looks as before. Jackals, setting forth ominous yells, are running about the four quarters which are ablaze with conflagrations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! क्षत्रियर नाशवन्नु सूचिसुव ज्योतिष्य, मृगपक्षिगळ दारुण संकेतगळु, विविध उत्पातगळु काणुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्योतींषि प्रतिकूलानि दारुणा मृगपक्षिणः।  
@@ -569,6 +671,11 @@ All these portents, again, are particularly visible in our abodes. Blazing meteo
 Obey thou the counsels of thy father and mother as also of ourselves who are thy well-wishers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई विनाशद निमित्तगळु विशेषतः नम्मल्लि कंडुबरुत्तिवॆ. उरियुत्तिरुव उल्कॆगळु निन्न प्रदेशदल्लि बिद्दु काडुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशेषत इहास्माकं निमित्तानि निवेशने।  
@@ -589,6 +696,11 @@ Obey thou the counsels of thy father and mother as also of ourselves who are thy
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! नम्म वाहनगळु हर्षदिंदिल्ल. रोदिसुत्तिरुवंतिवॆ. निन्न सेनॆय सुत्तलू हद्दुगळु हाराडुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाहनान्यप्रहृष्टानि रुदन्तीव विशाम्पते ।  
@@ -608,6 +720,11 @@ Obey thou the counsels of thy father and mother as also of ourselves who are thy
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नगरवागली अरमनॆयागली मॊदलिनंतिल्ल. कॆंपागिरुव नाल्कू कडॆगळल्लि नरिगळु अमंगळकरवागि कूगुत्ता ओडाडुत्तिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -639,6 +756,11 @@ Obey thou the counsels of thy father and mother as also of ourselves who are thy
 War and peace, O thou of mighty arms, are within thy control.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! तंदॆ तायियर मत्तु हितैषिगळाद नम्म मातिनंतॆ माडु. युद्ध मत्तु शांति ऎरडू निन्न कैयल्लिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरु वाक्यं पितुर्मातुरस्माकं च हितैषिणाम्।  
@@ -666,6 +788,11 @@ If, O grinder of foes, thou dost not act according to the words of thy friends, 
 Indeed, if what we say appears unacceptable to thee, then it will be as we say.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरिकर्शन! ऒंदुवेळॆ सुहृदयर मातिनंतॆ माडदे इद्दरॆ पार्थन बाणगळिंद पीडितवाद सेनॆयन्नु नोडि परितपिसुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चेत् करिष्यसि वचः सुहृदामरिकर्शन।  
@@ -687,6 +814,11 @@ Indeed, if what we say appears unacceptable to thee, then it will be as we say.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि भीमन अट्टहासवन्नु, गांडीवद निस्वनवन्नू केळि नम्म ई मातन्नु नॆनपिसिकॊळ्ळुत्तीयॆ. ईग निनगॆ नावु हेळुवुदु अस्वीकृतवादरू आग नावु हेळिदंतॆये आगुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमस्य च महानादं नदतः शुष्मिणो रणे।  
@@ -697,6 +829,11 @@ Indeed, if what we say appears unacceptable to thee, then it will be as we say.'
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘यदि हमारी ये बातें तुम्हें विपरीत जान पड़ती हैं तो जिस समय युद्धमें गर्जना करनेवाले महाबली भीमसेनका विकट सिंहनाद और अर्जुनके गाण्डीव धनुषकी टंकार सुनोगे, उस समय तुम्हें ये बातें याद आयेंगी’॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि भीष्मद्रोणवाक्यदल्लि नूरामूवत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

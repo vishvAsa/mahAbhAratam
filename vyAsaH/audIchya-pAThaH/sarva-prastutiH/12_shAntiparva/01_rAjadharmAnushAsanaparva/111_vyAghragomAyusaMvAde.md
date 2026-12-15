@@ -14,6 +14,11 @@ title_full = "111 मनुष्यके स्वभावकी पहचा
 
 मनुष्यके स्वभावकी पहचान बतानेवाली बाघ और सियारकी कथा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मनुष्यर स्वभाववन्नु तिळियुव बगॆगिन व्याघ्र-गुळ्ळेनरिय संवादकथन (1-86).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "111 मनुष्यके स्वभावकी पहचा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “असौम्य पुरुषरु सौम्यरागियू सौम्य पुरुषरु असौम्यरागियू काणसिगुत्तारॆ. हीगिरुवाग इवरु इंथवरे ऎंदु नावु हेगॆ तिळिदुकॊळ्ळबहुदु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -66,6 +76,11 @@ _युधिष्ठिरने पूछा—_ तात! बहुत-स�
 "Bhishma said, 'In this connection is recited the old story of the discourse between a tiger and a jackal. Listen to it, O Yudhishthira!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “युधिष्ठिर! इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद व्याघ्र-गोमायुगळ संवादवन्नु उदाहरिसुत्तारॆ. अदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -91,6 +106,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! इस व�
 In ancient times, in a city called Purika, full of affluence, there was a king named Paurika. That worst of beings was exceedingly cruel and took delight in injuring others. On the expiry of the period of his life he obtained an undesirable end. In fact, stained by the evil acts of his human life, he was reborn as a jackal. Remembering his former prosperity, he became filled with grief and abstained from meat even when brought before him by others. And he became compassionate unto all creatures, and truthful in speech, and firm in the observance of austere vows. At the appointed time he took food which consisted of fruit that had dropped from the trees. That jackal dwelt in a vast crematorium and liked to dwell there. And as it was his birth place, he never wished to change it for a finer locality. Unable to endure the purity of his behaviour, the other members of his species, endeavoured to make him alter his resolve by addressing him in the following words fraught with humility: 'Though residing in this terrible crematorium, thou desirest yet to live in such purity of behaviour. Is not this a perversity of understanding on thy part, since thou art by nature an cater of carrion? Be thou our like. All of us will give thee food. Eat that which ought always to be thy food, abandoning such purity of conduct. Hearing these words of theirs, the jackal replied unto them, with rapt attention, in these sweet words fraught with reason and inculcating harmlessness to all: 'My birth has been low. It is conduct, however, that determines the race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ पुरिका ऎंब श्रीमंत नगरदल्लि पौरिक ऎंब नृपनिद्दनु. पररन्नु हिंसिसुवुदरल्लिये अभिरुचियन्निट्टुकॊंडिद्द आ पुरुषाधमनु क्रूरनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरिकायां पुरि पुरा श्रीमत्यां पौरिको नृपः।  
@@ -114,6 +134,11 @@ In ancient times, in a city called Purika, full of affluence, there was a king n
 <details><summary>Ganguli</summary>
 
 I desire to behave in such a way that my fame may spread. Although my habitation is this crematorium, yet listen to my vows in respect of behaviour. One's own self is the cause of one's acts. The mode of life to which one may betake oneself is not the cause of one's religious acts. If one, while in the observance of a particular mode of life, slays a Brahmana, will not the sin of Brahmanicide attach to him? If, on the other hand, one gives away a cow while one is not in the observance of any particular mode of life, will that pious gift produce no merit? Moved by the desire of getting what is agreeable, ye are engaged in only filling your stomachs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन आयस्सु मुगियलु अवनु यारू बयसद गतियन्नु हॊंदिदनु. तन्न पूर्वकर्मगळिंद दूषितनाद अवनु गुळ्ळेनरिय जन्मवन्नु पडॆदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -142,6 +167,11 @@ I desire to behave in such a way that my fame may spread. Although my habitation
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न पूर्वजन्मद कृत्यगळन्नु नॆनपिसिकॊंडु अदु परम पश्चात्तापवन्नु हॊंदितु. “इन्नॊब्बरु तंदुकॊट्टरू मांसवन्नु नानु तिन्नुवुदिल्ल” ऎंदु आ नरियु घोर प्रतिज्ञॆयन्नु माडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संस्मृत्य पूर्वभूतिं च निर्वेदं परमं गतः।  
@@ -165,6 +195,11 @@ I desire to behave in such a way that my fame may spread. Although my habitation
 <details><summary>Ganguli</summary>
 
 Stupefied by folly ye do not see the three faults that are in the end.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळल्लि अहिंसॆयिंद वर्तिसतॊडगितु. सत्यवन्ने नुडियुत्ता दृढव्रतवागिद्द आ गुळ्ळेनरियु तावागिये कॆळक्कॆ बिद्द फलगळन्नु मात्रवे तिंदु जीविसतॊडगितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -216,6 +251,11 @@ I do not like to adopt the life led by you, fraught as it is with evil both here
 "The tiger said, 'O righteous personage, I know what thou art. Do thou attend to the duties of government with myself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्मशानदल्लि हुट्टिद्द आ गुळ्ळेनरिगॆ अदे वासस्थानवू आगिद्दितु. तन्न जन्मभूमियन्नु बिट्टु बेरॆ ऎल्लियू होगि वासिसलु अदक्कॆ इष्टवागिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्मशाने तस्य चावासो गोमायोः सम्मतोऽभवत्।  
@@ -241,6 +281,11 @@ I do not like to adopt the life led by you, fraught as it is with evil both here
 Enjoy whatever articles may be desired by thee, abandoning whatever may not suit thy taste.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अदर शौचत्ववन्नु सजातीय नरिगळु सहिसिकॊळ्ळलिल्ल. अवु प्रेमपूर्वक मातुगळिंद अदर बुद्धियन्नु बदलायिसलु प्रयत्निसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य शौचममृष्यन्तस्ते सर्वे सहजातयः।  
@@ -260,6 +305,11 @@ Enjoy whatever articles may be desired by thee, abandoning whatever may not suit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ई रौद्र श्मशानदल्लि वासिसुत्तिरुव मत्तु मांसाहारियाद नीनु ई मडिवंतिकॆयन्नु नडॆसलु बयसुत्तिरुवॆ. इदु निन्न गुणक्कू धर्मक्कू विरुद्धवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -286,6 +336,13 @@ Enjoy whatever articles may be desired by thee, abandoning whatever may not suit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनू नम्मंतॆये इरु. नावु निनगॆ तिन्नुवुदक्कॆ तंदु कॊडुत्तेवॆ. ई मडिवंतिकॆयन्नु त्यजिसि नावु तंदिद्दुदन्नु तिन्नु. नमगॆ आहारवागिद्दुदे निनगू आगलि.” [^bmr_12_112_112_1]
+
+[^bmr_12_112_112_1]: तदास्तु ते। ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्समानो भवास्माभिर्भोज्यं दास्यामहे वयम्।  
@@ -305,6 +362,11 @@ Enjoy whatever articles may be desired by thee, abandoning whatever may not suit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवर ई मातन्नु केळि समाहितवागिद्द आ नरियु विनयभरित युक्तियुक्त मत्तु निष्ठुरवल्लद ई मधुर मातुगळन्नाडितु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +393,11 @@ Enjoy whatever articles may be desired by thee, abandoning whatever may not suit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नानु नरियागि हुट्टिद मात्रक्कॆ कॆट्ट कर्मगळन्नु माडबेकु ऎन्नुवुदक्कॆ प्रमाणवेनू इल्ल. उत्तम शीलदिंद कुलद प्रतिष्ठॆयु हॆच्चुत्तदॆ. नानू कूड वंशद यशस्सन्नु हॆच्चिसुव कर्मवन्नु माडबयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्रमाणा प्रसूतिर्मे शीलतः क्रियते कुलम्।  
@@ -351,6 +418,13 @@ Enjoy whatever articles may be desired by thee, abandoning whatever may not suit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+श्मशानदल्लिद्दुकॊंडु नानु ई मडिवंतिकॆयन्नु एकॆ आचरिसुत्तिद्देनॆ ऎन्नुवुदक्कॆ ई समाधानवन्नु केळि. आत्मवे शुभकर्मगळन्नु माडलु प्रेरेपिसुत्तदॆ. केवल आश्रमवासवे धर्मक्कॆ कारणवागुवुदिल्ल[^bmr_12_112_112_2].
+
+[^bmr_12_112_112_2]: शुभकर्मगळन्नु माडलु स्थळवु मुख्यवल्ल, ऎल्लि बेकादरू शुभकर्मगळन्नु माडबहुदु. शुभकर्मगळिगॆ प्रेरकवु आत्मवे हॊरतु वासभूमियल्ल (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्मशाने यदि मे वासः समाधिर्मे निशम्यताम्।  
@@ -370,6 +444,11 @@ Enjoy whatever articles may be desired by thee, abandoning whatever may not suit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आश्रमदल्लि द्विजनन्नु कॊंदरॆ अदु पातकवागुवुदिल्लवे? मत्तु आश्रमद हॊरगॆ गोवन्नु दानमाडिदरॆ अदु व्यर्थवागुत्तदॆये?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +479,15 @@ As regards ourselves, we are known to be of a fierce disposition. We inform thee
 "The jackal said, 'O king of beasts, these words of thine with reference to myself are such as befit thee. It is also worthy of thee that thou shouldst seek for ministers of pure behaviour and conversant with duties and worldly affairs. Thou canst not maintain thy greatness without a pious minister, O hero, or with a wicked minister that is on the look-out for putting an end to the very life. Thou shouldst, O highly blessed one, regard those amongst thy ministers that are devoted to thee, that are conversant with policy, that are independent of one another, desirous of crowning thee with victory, unstained by covetousness, free from deceit, possessed of wisdom ever engaged in thy good, and endued with great mental vigour, even as thou regardest thy preceptors or parents. But, O king of beasts, as I am perfectly contented with my present position, I do not desire to change it for anything else.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीवॆल्लरू केवल लोभदिंद तिन्नुवुदरल्लिये निरतरागिद्दीरि. मोहितराद नीवु इदरिंदागि उंटागुव दोषगळन्नु काणुत्तिल्ल. [^bmr_12_112_112_3] [^bmr_12_112_112_4]
+
+[^bmr_12_112_112_3]: स्वार्थलोभेन ऎंब पाठांतरविदॆ (भारत दर्शन).
+
+[^bmr_12_112_112_4]: त्रयो ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवन्तः स्वार्थलोभेन केवलं भक्षणे रताः।  
@@ -424,6 +512,11 @@ As regards ourselves, we are known to be of a fierce disposition. We inform thee
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निम्म जीवनवु दुःखमयवागिदॆ. अज्ञानकृतवागिदॆ. निंदनीयवू आगिदॆ. धर्महानिगॆ कारणवागिदॆ मत्तु दूषितवागिदॆ. इहलोक-परलोकगळॆरडरल्लू अनिष्टवन्ने नीडुवंथहदागिदॆ. आदुदरिंद निम्म वृत्तियु ननगॆ रुचिसुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +549,11 @@ As regards ourselves, we are known to be of a fierce disposition. We inform thee
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ नरियु मडि पंडितनॆंदु भाविसि ख्यातविक्रम शार्दूलवॊंदु तनगॆ तक्कुदाद पूजॆयन्नु सल्लिसि आ नरियन्नु तन्न सचिवनन्नागि नियमिसिकॊंडु हेळितु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं शुचिं पण्डितं मत्वा शार्दूलः ख्यातविक्रमः।  
@@ -484,6 +582,11 @@ As regards ourselves, we are known to be of a fierce disposition. We inform thee
 <details><summary>Ganguli</summary>
 
 I do not covet luxurious enjoyments or the happiness that arises from them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“सौम्य! निन्न रूपवन्नु तिळिदुकॊंडिद्देनॆ. नन्नॊडनॆ बा. निनगॆ इष्टवादंतॆ यथेच्छ भोगगळन्नु अनुभविसु. निनगॆ इष्टवागिरदे इद्दुदन्नु बिट्टु बिडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -516,6 +619,13 @@ _व्याघ्र बोला—_ सौम्य! मैं तुम्�
 My conduct, again, may not agree with that of thy old servants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु महाक्रूरि ऎंदु ख्यातनागिद्देनॆ. इदन्नु निन्न ज्ञापकक्कॆ तरुत्तिद्देनॆ. घातियन्नुंटुमाडदे मृदुपूर्वकवागिद्दरॆ नीनु श्रेयस्सन्नु पडॆयुत्तीयॆ.” [^bmr_12_112_112_5]
+
+[^bmr_12_112_112_5]: हितं चैव ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तीक्ष्णा इति वयं ख्याता भवन्तं ज्ञापयामहे।  
@@ -540,6 +650,11 @@ My conduct, again, may not agree with that of thy old servants.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म मृगेंद्रन आ मातन्नु गौरविसि गुळ्ळेनरियु तलॆयन्नु तग्गिसिकॊंडु विनययुक्तवाद ई मातन्नाडितु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -566,6 +681,11 @@ My conduct, again, may not agree with that of thy old servants.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“मृगराज! नन्न कुरितु नीनाडिद मातु निनगॆ तक्कुदागिये इदॆ. धर्मार्थकुशलराद मत्तु शुचराद मंत्रिगळन्नु हुडुकुवुदु उचितवागिये इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदृशं मृगराजैतत् तव वाक्यं मदन्तरे।  
@@ -590,6 +710,11 @@ _सियार बोला—_ मृगराज! आपने मेरे 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वीर! महत्तरवाद ई काडन्नु मंत्रियिल्लदे शासनमाडलु शक्यविल्ल. राजनिगे शत्रुविनंतिरुव दुष्ट अमात्यनिंदलू इदु साध्यवागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -623,6 +748,13 @@ _सियार बोला—_ मृगराज! आपने मेरे 
 If they happen to be of wicked conduct, they will produce disunion between thee and me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाभाग! निन्नल्लि अनुरक्तरागिरुव, प्रयत्नशीलराद, एकाग्रचित्तराद, पक्ष-प्रतिपक्षगळ परस्पर संपर्कविल्लदिरुव, निन्न विजयाभिलाषिगळागिरुव, लोलुपरल्लद, वंचनारहितरागिरुव, निन्न हितदल्लिये निरतरागिरुव प्राज्ञ, मनस्वी सचिवरन्नु नीनु आचार्यरन्नु अथवा पितृगळन्नु पूजिसुवंतॆ पूजिसबेकु. [^bmr_12_112_112_6]
+
+[^bmr_12_112_112_6]: नयज्ञानुपसंहितान्। ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहायाननुरक्तांश्च नयज्ञानुपसंहितान् ।  
@@ -648,6 +780,11 @@ If they happen to be of wicked conduct, they will produce disunion between thee 
 <details><summary>Ganguli</summary>
 
 Dependence upon another, even if that other happens to be possessed of splendour, is not desirable or praiseworthy. I am of cleansed soul, I am highly blessed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मृगाधिप! संतोषवन्नल्लदे बेरॆ यावुदन्नू नन्न मनस्सु बयसुवुदिल्ल. सुखगळन्नागली, अवुगळ आश्रयगळाद भोग-ऐश्वर्यगळन्नागली आशिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -677,6 +814,13 @@ I am incapable of showing severity to even sinners. I am of great foresight. I h
 I never act fruitlessly. I am adorned with every object of enjoyment. I am never satisfied with a little.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न हिंदिन सेवकरॊडनॆ नन्न शीलवु हॊंदिकॊळ्ळुवुदिल्ल. दुःखशीलराद अवरु नन्न मत्तु निन्न विषयदल्लि भेदवन्नुंटुमाडुत्तारॆ. [^bmr_12_112_112_7]
+
+[^bmr_12_112_112_7]: दुःशीलाश्च ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न योक्ष्यति हि मे शीलं तव भृत्यैः पुरातनैः।  
@@ -701,6 +845,11 @@ I never act fruitlessly. I am adorned with every object of enjoyment. I am never
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृतात्मनू, महाभागनू, पापिगळिगू दयापरनू आगिरुव नीनु निन्नन्नु श्लाघिसुव बलिष्ठ प्राणिगळिगू आश्रयदातनागिरुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -736,6 +885,13 @@ I never act fruitlessly. I am adorned with every object of enjoyment. I am never
 <details><summary>Ganguli</summary>
 
 I have never served another. I am, besides, unskilled in serving. I live according to my pleasure in the woods. All who live by the side of kings have to endure great pain in consequence of evil speeches against themselves. Those, however, that reside in the woods pass their days, fearlessly and without anxiety, in the observance of vows. The fear that arises in the heart of a person who is summoned by the king is unknown to persons passing their days contentedly in the woods, supporting life upon fruits and roots. Simple food and drink obtained without effort, and luxurious food procured with fear, widely differ from each other.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु दीर्घदर्शी. महा उत्साहवुळ्ळवनु. स्पष्ट उद्देशवन्निट्टुकॊंडिरुवॆ. महाबलशालियागिरुवॆ. अमोघ कार्यगळन्नु माडुववनु. उत्तम भावगळिंद समलंकृतनागिरुवॆ. [^bmr_12_112_112_8]
+
+[^bmr_12_112_112_8]: भाग्यैश्च ऎंब पाठांतरविदॆ (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -774,6 +930,11 @@ I have never served another. I am, besides, unskilled in serving. I live accordi
 Reflecting upon these two, I am of opinion that there is happiness where there is no anxiety.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानादरो संतुष्टनागिरुवॆनु. दुःखकर वृत्तियन्नु कैगॊंडिद्देनॆ. सेवॆमाडुवुदन्नू नानु तिळिदिल्ल. स्वच्चंद वनचरनु नानु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं तु स्वेनास्मि संतुष्टो दुःखवृत्तिरनुष्ठिता।  
@@ -810,6 +971,13 @@ Reflecting upon these two, I am of opinion that there is happiness where there i
 A few only amongst those that serve kings are justly punished for their offences.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजाश्रयदल्लिरुववरिगॆ राजन कोपक्कॆ ऒळगागुव सर्व दोषगळू इरुत्तवॆ. नानादरो निःसंग, निर्भय मत्तु निरवग्रह वनचरनु. [^bmr_12_112_112_9]
+
+[^bmr_12_112_112_9]: व्रतचर्या ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजोपक्रोशदोषाश्च सर्वे संश्रयवासिनाम् ।  
@@ -841,6 +1009,11 @@ A few only amongst those that serve kings are justly punished for their offences
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृपनु करॆदाग हृदयदल्लि याव भयविरुवुदो आ भयवु वनदल्लिय फल-मूलगळन्नु तिंदु तृप्तरागिरुववरिगॆ इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नृपेणाहूयमानस्य यत् तिष्ठति भयं हृदि।  
@@ -864,6 +1037,11 @@ A few only amongst those that serve kings are justly punished for their offences
 <details><summary>Ganguli</summary>
 
 A large number of them, however, suffer death under false accusations.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निरायासवागि दॊरॆयुव नीरु अथवा भयवन्नुंटुमडुव स्वादिष्ट भोजन इवॆरडर कुरितु विचारिसिदरॆ यावुदे विधवाद भयविल्लदिरुवुदरल्लि योग्य सुखवॆंदु नानु तिळिदिरुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -890,6 +1068,11 @@ A large number of them, however, suffer death under false accusations.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिपरु अपराधद कारणदिंद तम्म सेवकरन्नु दंडिसुवुदिल्ल. कार्यदल्लि असमर्थरागिरुवुदरिंद सेवकरु निधनहॊंदुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -921,6 +1104,11 @@ A large number of them, however, suffer death under false accusations.
 If, notwithstanding all this, thou appointest me, O king of beasts, as thy minister, I wish to make a compact with thee in respect of the behaviour thou shouldst always adopt towards me. Those words that I shall speak for thy good should be listened to and regarded by thee. The provision which thou wilt make for me shall not be interfered with by thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मृगेंद्र! नानु निन्न ई कार्यवन्नु माडबेकॆंदु नीनु इच्छिसुवॆयादरॆ निन्नॊंदिगॆ ऒंदु ऒप्पंदवन्नु माडिकॊळ्ळलु बयसुत्तेनॆ. अदरंतॆ नीनु नन्नॊडनॆ व्यवहरिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि त्वेतन्मया कार्यं मृगेन्द्र यदि मन्यसे।  
@@ -944,6 +1132,11 @@ If, notwithstanding all this, thou appointest me, O king of beasts, as thy minis
 <details><summary>Ganguli</summary>
 
 I shall never consult with thy other ministers. If I do, desirous of superiority as they are they will then impute diverse kinds of faults to me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु नन्नवरन्नु गौरविसबेकु. हितवचनगळन्नु केळबेकु. नीनु ननगॆ याव वृत्तियन्नु कल्पिसुत्तिरुवॆयो अदु निन्नल्लि सुस्थिरवागिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -977,6 +1170,11 @@ I shall never consult with thy other ministers. If I do, desirous of superiority
 Meeting with thee alone and in secret I shall say what is for thy good. In all matters connected with thy kinsmen, thou shalt not ask me what is for thy good or what is otherwise. Having consulted with me thou shalt not punish thy other ministers afterwards, yielding to rage thou shalt not punish my followers and dependants.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न इतर मंत्रिगळॊंदिगॆ नानु यावुदे विषयदल्लियू ऎंदू परामर्शिसुवुदिल्ल. नीतिमंतराद अवरु असूयॆयिंद नन्न मेलॆ व्यर्थ आपादनॆगळन्नु हॊरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मन्त्रयेयमन्यैस्ते सचिवैः सह कर्हिचित्।  
@@ -996,6 +1194,11 @@ Meeting with thee alone and in secret I shall say what is for thy good. In all m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु एकाकियागि नीनु ऒब्बने इरुवाग रहस्यदल्लि निन्न बळिबंदु निनगॆ हितमातुगळन्नु हेळुत्तेनॆ. नीनू कूड निन्न ज्ञातिबांधवर हिताहितगळ कुरितु नन्नन्नु केळबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1022,6 +1225,11 @@ Meeting with thee alone and in secret I shall say what is for thy good. In all m
 Thus addressed by the jackal, the king of beasts answered him, saying, 'Let it be so,' and showed him every honour. The jackal then accepted the ministership of the tiger. Beholding the jackal treated with respect and honoured in all his acts, the old servants of the king, conspiring together, began ceaselessly to display their hatred towards him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्निंद सलहॆगळन्नु पडॆदनंतर निन्न इतर मंत्रिगळु अपराधिगळॆंदु कंडुबंदरू अवरन्नु हिंसिसबारदु. हागॆये कुपितनागि नन्नवरन्नू दंडिसबारदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया सम्मन्त्र्य पश्चाच्च न हिंस्याः सचिवास्त्वया।  
@@ -1041,6 +1249,11 @@ Thus addressed by the jackal, the king of beasts answered him, saying, 'Let it b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये आगलॆंदु मृगेंद्रनु नरियन्नु गौरविसिदनु. हुलियु आ नरियन्नु बुद्धिसचिवनागि पडॆदुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1070,6 +1283,11 @@ Thus addressed by the jackal, the king of beasts answered him, saying, 'Let it b
 <details><summary>Ganguli</summary>
 
 Those wicked persons at first strove to gratify and win him over with friendly behaviour and make him tolerate the diverse abuses that existed in the taste. Despoilers of other people's property, they had long lived in the enjoyment of their perquisites. Now, however, being ruled by the jackal, they were unable to appropriate anything belonging to others. Desirous of advancement and prosperity, they began to tempt him with sweet speeches. Indeed, large bribes even were offered to allure his heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हागॆ सत्कृतनागि मंत्रियागि नियुक्तनादुदन्नु नोडि राजन मॊदलिद्द सेवकरु ऒट्टागि नरियन्नु द्वेषिसतॊडगिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1103,6 +1321,11 @@ Those wicked persons at first strove to gratify and win him over with friendly b
 Possessed of great wisdom, the jackal showed no signs of yielding to those temptations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अशुभबुद्धिगळु नरियॊंदिगॆ मित्रत्ववन्नु तोरिसुत्ता संतविसि प्रसन्नगॊळिसि अदन्नू दोषगळल्लि तम्म समनागि माडुवंतॆ प्रयत्निसुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मित्रबुद्ध्या च गोमायुं सान्त्वयित्वा प्रसाद्य च।  
@@ -1128,6 +1351,11 @@ Possessed of great wisdom, the jackal showed no signs of yielding to those tempt
 Then some amongst them, making a compact amongst themselves for effecting his destruction, took away the well-dressed meat that was intended for and much desired by the king of beasts, and placed it secretly in the house of the jackal.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ इतरर द्रव्यगळन्नु अपहरिसि बदुकुत्तिद्द अवु नरियु बुद्धिमंत्रियाद नंतर अदर नियंत्रणक्कॊळगागि एनन्नू अपहरिसलु शक्तरागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यथा ह्युषिताः पूर्वं परद्रव्याभिहारिणः।  
@@ -1147,6 +1375,11 @@ Then some amongst them, making a compact amongst themselves for effecting his de
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हेगादरू माडि आ नरियन्नु प्रलोभगॊळिसबेकॆंदे अवु बयसुत्तिद्दवु. अपार धनद आसॆयन्नु तोरिसि अदर बुद्धियन्नु प्रलोभनगॊळिसलु प्रयत्निसुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1173,6 +1406,11 @@ Then some amongst them, making a compact amongst themselves for effecting his de
 The jackal knew who had stolen the meat and who had conspired to do it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ महाप्राज्ञ नरियु प्रलोभनॆगॊळगागदे धैर्यदिंद मनस्सन्नु स्थिरगॊळिसितु. आग आ पूर्वमंत्रिगळु नरियन्नु विनाशगॊळिसुव शपथवन्नु माडिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चापि स महाप्राज्ञस्तस्माद् धैर्याच्चचाल ह।  
@@ -1192,6 +1430,11 @@ The jackal knew who had stolen the meat and who had conspired to do it.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ अवरु मृगेंद्रन इष्टवाद संस्कृत मांसवन्नु अदर मनॆयिंद अपहरिसिकॊंडु होगि नरिय मनॆयल्लिट्टवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1229,6 +1472,11 @@ The jackal knew who had stolen the meat and who had conspired to do it.
 But though he knew everything, he tolerated it for a particular object.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यार सलहॆयंतॆ याव कारणक्कागि अदन्नु अपहरिसलायितु ऎन्नुवुदॆल्लवू अवुगळिगॆ तिळिदिद्दवु. अदरू अवु सुम्मनिद्दुबिट्टवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदर्थं चाप्यपहृतं येन तच्चैव मन्त्रितम्।  
@@ -1261,6 +1509,11 @@ He had made a compact with the king at the time of his accepting the ministershi
 "Bhishma continued, 'When the king of beasts, feeling hungry, came to eat, he saw not the meat that was to have been kept ready for his dinner. The king then ordered, 'Let the thief be found out.' His deceitful ministers represented unto him that the meat kept for him had been stolen away by his learned minister, the jackal, that was so proud of his own wisdom. Rearing Of this injudicious act on the part of the jackal, the tiger became filled with rage. Indeed, the king, giving way to his wrath, ordered his minister to be slain. Beholding the opportunity, the former ministers addressed the king, saying, 'The jackal is ever ready to take away from all of us the means of sustenance.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मंत्रित्ववन्नु स्वीकरिसुवाग नरियु हुलियॊंदिगॆ “राजन्! नन्न मैत्रियन्नु इच्छिसुवॆयादरॆ बेरॆयवर मातन्नु केळि नन्नन्नु हिंससबारदु” ऎंब ऒप्पंदवन्नु माडिकॊंडित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समयोऽयं कृतस्तेन साचिव्यमुपगच्छता ।  
@@ -1286,6 +1539,11 @@ He had made a compact with the king at the time of his accepting the ministershi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न भोजनवु अपहरिसल्पट्टु मांसवु काणदिरलु मृगराजनु सेवकरिगॆ कळ्ळनन्नु हुडुकुवंतॆ आज्ञापिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षुधितस्य मृगेन्द्रस्य भोक्तुमभ्युत्थितस्य च।  
@@ -1310,6 +1568,11 @@ _भीष्मजी कहते हैं—_ राजन्! उधर श
 <details><summary>Ganguli</summary>
 
 Having represented this they once more spoke of the jackal's act of robbing the king of his food. And they said, 'Such then is his act! What is there that he would not venture to do? He is not as thou hadst heard. He is righteous in speech but his real disposition is sinful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मोसदिंद आ मांसवन्नु कद्दिद्द प्राणिगळु मृगेंद्रनिगॆ “ताने महाप्राज्ञनॆंदु तिळिदुकॊंडिरुव निन्न विदुष सचिवनु मांसवन्नु तॆगॆदुकॊंडु होगिद्दानॆ” ऎंदु हेळिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1344,6 +1607,11 @@ Having represented this they once more spoke of the jackal's act of robbing the 
 A wretch in reality, he has disguised himself by putting on a garb of virtue. His behaviour is really sinful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरिय चपलतॆय कुरितु केळि हुलियु अत्यंत रोषगॊंडितु. कुपितनाद राजनु नरिय वधॆयन्नु बयसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरोषस्त्वथ शार्दूलः श्रुत्वा गोमायुचापलम् ॥ ५० ॥  
@@ -1374,6 +1642,11 @@ A wretch in reality, he has disguised himself by putting on a garb of virtue. Hi
 <details><summary>Ganguli</summary>
 
 For serving his own ends he had practised austerities in the matter of diet and of vows. If thou disbelievest this, we will give thee ocular proof.' Having said this, they immediately caused that meat to be discovered by entering the jackal's abode.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनल्लिद्द आ कोपद अवकाशवन्नु कंड पूर्वमंत्रिगळु ई अवकाशवन्नु बिट्टरॆ तम्म मंत्रिपदविये होगिबिडबहुदॆंदु पुनः हेळिदवु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1415,6 +1688,11 @@ For serving his own ends he had practised austerities in the matter of diet and 
 Ascertaining that the meat was brought back from the jackal's house and hearing all those representations of his old servants, the king ordered, saying, 'Let the jackal be slain.' Hearing these words of the tiger, his mother came to that spot for awakening son's good sense with beneficial counsels. The venerable dame said, 'O son, thou shouldst not accept this accusation fraught with deceit. Wicked individuals impute faults to even an honest person, moved by envy and rivalry. Enemies desirous of a quarrel cannot endure the elevation of an enemy brought about by his high feats. Faults are ascribed to even a person of pure soul engaged in penances. With respect to even an ascetic living in the woods and employed in his own (harmless) acts, are raised three parties, viz., friends, neutrals, and foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“इंतह कर्मवन्नॆसगिरुववनन्नु नीनु याव कारणदिंद रक्षिसुत्तिरुवॆ? स्वामियु केळिदंथह याव सद्गुणगळू आ नरियल्लिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं तस्येदृशं कर्म किं तेन न कृतं भवेत्।  
@@ -1438,6 +1716,11 @@ Ascertaining that the meat was brought back from the jackal's house and hearing 
 <details><summary>Ganguli</summary>
 
 They that are rapacious hate them that are pure.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु केवल मातिनल्लि धर्मिष्ठनागिद्दानॆये हॊरतु स्वभावतः अत्यंत दारुणनागिद्दानॆ. ई पापियु धर्मद सोगन्नु हाकिकॊंडिदॆ. आदरॆ वृथाचारगळन्नु नडॆसुत्तिद्दॆ. तन्न कॆलसवन्नु माडिकॊळ्ळुव सलुवागि मत्तु हॊट्टॆयन्नु तुंबिसिकॊळ्ळुव सलुवागि आ नरियु व्रतादिगळल्लि तॊडगिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1491,6 +1774,11 @@ They that are rapacious hate them that are pure.
 The idle hate the active. The unlearned hate the learned.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर मातिनिंद मांसवु अपहृतवागिदॆयॆंदु तिळिदु हुलियु गुळ्ळेनरियन्नु कॊल्लि ऎंदु अज्ञापिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तन्मांसं चैव गोमायोस्तैः क्षणादाशु ढौकितम्।  
@@ -1523,6 +1811,11 @@ The idle hate the active. The unlearned hate the learned.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हुलिय आ मातन्नु केळि तायिहुलियु मृगराजनिगॆ हितवाक्यगळन्नु उपदेशिसलु अल्लिगॆ बंदितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1563,6 +1856,11 @@ The idle hate the active. The unlearned hate the learned.
 The poor hate the rich. The unrighteous hate the righteous.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“मगने! अवर कपटयुक्त मातुगळन्नु अंगीकरिसुवुदु युक्तवल्ल. कर्मसंघर्षद दोषदिंद अशुचिगळु शुचिगळन्नु दूषिसुवुदु स्वाभाविक.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मसंघर्षजैर्दोषैर्दुष्येताशुचिभिः शुचिः ।  
@@ -1588,6 +1886,11 @@ The poor hate the rich. The unrighteous hate the righteous.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नॊब्बर श्रेयस्सन्नु यारू सहिसिकॊळ्ळुवुदिल्ल. इदु वैरत्वदिंद माडिद प्रक्रियॆयागिदॆ. यारु ऎष्टे शुचियागिरलि अथवा उद्योगशीलनागिरलि अवन मेलॆ दोषारोपणॆयु नडॆयुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1620,6 +1923,13 @@ The poor hate the rich. The unrighteous hate the righteous.
 <details><summary>Ganguli</summary>
 
 The ugly hate the beautiful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लुब्धरिगॆ शुचरु  द्वेषिगळु. हेडिगळिगॆ वीररु द्वेषिगळु. मूर्खरिगॆ पंडितरु द्वेषिगळु. दरिद्ररिगॆ श्रीमंतरु द्वेषिगळु. अधार्मिकरिगॆ धर्मिष्ठरू विरूपरिगॆ सुरूपकरू द्वेष्यरु. [^bmr_12_112_112_10]
+
+[^bmr_12_112_112_10]: भारत दर्शनदल्लि इदक्कॆ मॊदलु ई श्लोकविदॆ: मुनेरपि वनस्थस्य स्वानि कर्माणि कुर्वतः। उत्पाद्यंते त्रयः पक्षा मित्रोदासीनशत्रवः।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1658,6 +1968,13 @@ Many amongst the learned, the unlearned, the rapacious, and the deceitful, would
 Wicked persons sometimes put on the semblance of the good, and they that are good sometimes wear the semblance of the wicked. Diverse kinds of aspect are noticeable in creatures. It is, therefore, necessary to examine which is which. The firmament seems to be like the solid base of a vessel. The fire-fly seems to be like the actual spark of fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनेक पंडितरु लुब्धरू मोस जीविगळू आगिरुत्तारॆ. बृहस्पतियंतह मतियुळ्ळ दोषरहितरन्नू दोषिगळन्नागि माडुत्तारॆ. [^bmr_12_112_112_11]
+
+[^bmr_12_112_112_11]: मूर्खा लुब्धा ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहवः पण्डिता मूर्खा लुब्धा मायोपजीविनः।  
@@ -1681,6 +1998,11 @@ Wicked persons sometimes put on the semblance of the good, and they that are goo
 <details><summary>Ganguli</summary>
 
 In reality, however, the sky has no base and there is no fire in the fire-fly. You see, there is necessity. therefore, for scrutiny in respect of even such things as are addressed to the eye. If a person ascertains everything after scrutiny, he is never called upon to indulge in any kind of regret afterwards.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु कडॆ निन्न शून्य ग्रहदिंद मांसद अपहरणवागिदॆ. इन्नॊंदॆडॆ इरुव साधुव नीनु मांसवन्नु कॊट्टरू तॆगॆदुकॊळ्ळलु इच्छिसदवनिद्दानॆ. इवॆरडन्नू चॆन्नागि परिशीलिसि नोडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1708,6 +2030,13 @@ In reality, however, the sky has no base and there is no fire in the fire-fly. Y
 It is not at all difficult, O son, for a master to put his servant to death. Forgiveness, however, in persons possessed of power, is always praiseworthy and productive of renown. Thou hadst made the jackal thy first minister. In consequence of that act, thou hadst earned great fame among all neighbouring chiefs. A good minister cannot be obtained easily. The jackal is thy well-wisher. Let him, therefore, be supported. The king who regards a really innocent person falsely accused by his enemies to be guilty, soon meets the destruction in consequence of the wicked ministers that lead him to that conviction.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+असत्यरु सत्यसंकाशरागियू सत्यवंतरु असत्यदर्शिगळंतॆयू काणुत्तारॆ. अवर विविध भावगळन्नु परीक्षिसुवुदु युक्तवागिदॆ. [^bmr_12_112_112_12]
+
+[^bmr_12_112_112_12]: असभ्याः सभ्यसंकाशाः सभ्याश्चासभ्यदर्शनाः। ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असभ्याः सभ्यसंकाशाः सभ्याश्चासभ्यदर्शनाः ।  
@@ -1731,6 +2060,11 @@ It is not at all difficult, O son, for a master to put his servant to death. For
 <details><summary>Ganguli</summary>
 
 After the tiger's mother had concluded her speech, a righteous agent of the jackal, stepping out of that phalanx of his foes, discovered everything about the manner in which that false accusation had been made.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आकाशवु मॊगचि हाकिद कडायिय तळभागदंतॆ तोरुत्तदॆ. मिंचुहुळुवु बॆंकिय किडियंतॆ काणुत्तदॆ. आदरॆ आकाशदल्लि कडायिय तळभागवू इल्ल. मिंचिन हुळुविनल्लि बॆंकिय किडियू इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1758,6 +2092,11 @@ After the tiger's mother had concluded her speech, a righteous agent of the jack
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद प्रत्यक्षवागि कंडरू परीक्षिसि नोडबेकु. चॆन्नागि परीक्षिसि तिळिदुकॊंडु कार्यमाडुववनु पश्चात्तापपडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् प्रत्यक्षदृष्टोऽपि युक्तो ह्यर्थः परीक्षितुम्।  
@@ -1777,6 +2116,13 @@ After the tiger's mother had concluded her speech, a righteous agent of the jack
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्र! राजनिगॆ इतररन्नु संहरिसुवुदु अष्टॊंदु दुष्करवादुदेनू अल्ल. प्रभावशालिगळ क्षमॆयु लोकदल्लि श्लाघनीयवू वरिष्ठवू ऎन्निसिकॊळ्ळुत्तदॆ. [^bmr_12_112_112_13]
+
+[^bmr_12_112_112_13]: यशस्या च ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1808,6 +2154,11 @@ After the tiger's mother had concluded her speech, a righteous agent of the jack
 The jackal's innocence being made manifest, he was acquitted and honoured by his master.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र! नीनु ई नरियन्नु मंत्रियन्नागि स्थापिसिरुवॆ. अवनु निन्न सामंतरल्लियू विश्रुतनागिद्दानॆ. सत्पात्ररु दॊरॆयुवुदु कष्ट. निन्न सुहृदनागिरुव ई नरियन्नु रक्षिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थापितोऽयं त्वया पुत्र सामन्तेष्वपि विश्रुतः।  
@@ -1827,6 +2178,11 @@ The jackal's innocence being made manifest, he was acquitted and honoured by his
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इतरर दोषदिंद आपादितनागिरुव शुद्धचरितनन्नु दंडिसिदरॆ दुष्टमंत्रिगळॊंदिगॆ राजनु बहळ बेग विनाशवन्नु हॊंदुत्तानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1851,6 +2207,11 @@ The jackal's innocence being made manifest, he was acquitted and honoured by his
 <details><summary>Ganguli</summary>
 
 The king of beasts affectionately embraced him again and again.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ समयक्कॆ सरियागि नरिय शत्रुगळ गुंपिनिंद धर्मात्मनोर्व प्राणियॊंदु मुंदॆबंदु कपटवु हेगॆ नडॆयितॆन्नुवुदन्नु हेळितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1878,6 +2239,11 @@ The king of beasts affectionately embraced him again and again.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर नरिय चारित्र्यवन्नु तिळिद मृगेंद्रनु अदन्नु अपवाददिंद मुक्तगॊळिसि सत्करिसि स्नेहदिंद पुनः पुनः आलंगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विज्ञातचरितः सत्कृत्य स विमोक्षितः।  
@@ -1901,6 +2267,11 @@ The king of beasts affectionately embraced him again and again.
 <details><summary>Ganguli</summary>
 
 The jackal, however, who was conversant with the science of policy, burning with grief, saluted the king of beasts and solicited his permission for throwing away his life by observing the Praya vow. The tiger, casting upon the virtuous jackal his eyes expanded with affection and honouring hit' with reverential worship, sought to dissuade him from the accomplishment of his wishes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीतिशास्त्रवन्नु अरितिद्द नरियादरो मृगेंद्रन अनुमतियन्नु पडॆदु अवनु कुपितनागिद्दुदक्कॆ संतप्तनागि प्रायोपवेशवन्नु माडलु इच्छिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1928,6 +2299,11 @@ The jackal, however, who was conversant with the science of policy, burning with
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग स्नेहदिंद प्रफुल्लवागिद्द कण्णुगळिंद हुलियु धर्मिष्ठ नरियन्नु प्रायोपवेशदिंद तडॆयितु मत्तु सत्कारगळिंद पूजिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शार्दूलस्तं तु गोमायुं स्नेहात् प्रोत्फुल्ललोचनः।  
@@ -1953,6 +2329,11 @@ The jackal, however, who was conversant with the science of policy, burning with
 The jackal, beholding his master agitated with affection, bowed down to him and in a voice choked with tears said these words: 'Honoured by thee first, I have afterwards been insulted by thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हुलियन्नु नोडि नरियु स्नेहदिंद संभ्रमगॊंडु कण्णीरिनिंद कट्टिद दनियल्लि ई प्रीतिय मातुगळन्नाडितु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं स गोमायुरालोक्य स्नेहादागतसम्भ्रमम्।  
@@ -1976,6 +2357,11 @@ The jackal, beholding his master agitated with affection, bowed down to him and 
 <details><summary>Ganguli</summary>
 
 Thy behaviour towards me is calculated to make me an enemy of thine. It is not proper therefore, that I should any longer dwell with thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“मॊदलु नन्नन्नु नीनु पूजिसिदॆ. अनंतर अवमानिसिदॆ. बेरॆयवर मोसक्कॆ गुरियागुव अवकाशवन्नु कल्पिसिदॆ. इन्नु मुंदॆ नानु निन्नॊडनॆ इरलु योग्यनिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2007,6 +2393,11 @@ Thy behaviour towards me is calculated to make me an enemy of thine. It is not p
 Servants that are discontented, that have been driven from their offices, or degraded from the honours that were theirs, that have brought destitution upon themselves, or have been ruined by their enemies (through the wrath of their master). that have been weakened, that are rapacious, or enraged, or alarmed, or deceived (in respect of their employers), that have suffered confiscation, that are proud and desirous of achieving great feats but deprived of the means or earning wealth, and that burn with grief or rage in consequence of any injury done to them, always wait for calamities to overtake their masters.
 
 Deceived, 'they leave their masters and become effective instruments in the hands of foes. I have been insulted by thee and pulled down from my place.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तम्म स्थानदिंद च्युतरादवरु, असंतुष्टरागिरुवरु, अपमानितरागिरुववरु, मॊदलु पुरस्कृतरागिद्दु नंतर बेरॆयवर कारणदिंद वंचितरादवरु, तम्म स्थानवन्नु कळॆदुकॊंडु क्षीणरादवरु, लोभिगळु, क्रोधाभिभूतरु, भयभीतरु, वंचिसल्पट्टवरु, सर्वस्ववन्नू कळॆदुकॊंडिरुववरु, मानिष्ठरु, आदायवु कडिमॆयादवरु, महत्तर स्थानवन्नु बयसुववरु, संतापगॊंडवरु, राजनिगॆ कष्टगळु बरुवुदन्ने प्रतीक्षिसुववरु, निगूढरागिरुववरु, मत्तु कपटभावदिंदिरुव सेवकरॆल्लरू शत्रुविन कार्यवन्नु माडुववरे आगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2057,6 +2448,15 @@ Deceived, 'they leave their masters and become effective instruments in the hand
 How wilt thou trust me again? How shall I (on my part) continue to dwell with thee? Thinking me to be competent thou tookest me, and having examined me thou hadst placed me in office. Violating the compact then made (between us) thou hast insulted me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवमानितनागि मत्तु पुनः स्थापिसनाद नन्नमेलॆ निनगॆ अथवा निन्न मेलॆ ननगॆ पुनः विश्वासवु हेगॆ उंटागुत्तदॆ? [^bmr_12_112_112_14] [^bmr_12_112_112_15]
+
+[^bmr_12_112_112_14]: स्थानभ्रष्टश्य वा पुनः। ऎंब पाठांतरविदॆ (भारत दर्शन).
+
+[^bmr_12_112_112_15]: तिष्ठामि वा कथम्। ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवमानेन युक्तस्य स्थानभ्रष्टस्य वा पुनः।  
@@ -2080,6 +2480,11 @@ How wilt thou trust me again? How shall I (on my part) continue to dwell with th
 <details><summary>Ganguli</summary>
 
 If one speaks of a certain person before others as possessed of righteous behaviour, one should not, if desirous of maintaining one's consistency. afterwards describe the same person as wicked. I who have thus been disregarded by thee cannot any longer enjoy thy confidence. On my part, when I shall see thee withdraw thy confidence from me, I shalt be filled with alarm and anxiety.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+समर्थनिद्देनॆंदु नन्नन्नु करॆदुकॊंडु मंत्रिस्थानवन्नु कॊट्टॆ मत्तु परीक्षिसिदॆ कूड. माडिद ऒप्पंदवन्नु मुरिदु नन्नन्नु अपमानिसिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2107,6 +2512,11 @@ If one speaks of a certain person before others as possessed of righteous behavi
 Thyself suspicious and myself in alarm, our enemies will be on the look-out for opportunities for injuring us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु संसदियल्लि इवनु शीलवंतनु ऎंदु हॊगळि ईग प्रतिज्ञारक्षकनाद नीनु हीगॆ दोषारोपणॆयन्नु माडबारदागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रथमं यः समाख्यातः शीलवानिति संसदि।  
@@ -2126,6 +2536,13 @@ Thyself suspicious and myself in alarm, our enemies will be on the look-out for 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ इल्लि  अपमानितनाद ननगॆ निन्न मेलिन विश्वासवु एकॆ हिंदिरुगुत्तदॆ? निनगॆ कूड नन्न मेलॆ विश्वासवु बरुवुदिल्ल. हीगिरुवाग ननगॆ उद्वेगवुंटागुत्तदॆ. [^bmr_12_112_112_16]
+
+[^bmr_12_112_112_16]: विश्वासं मे न यास्यसि।   ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2158,6 +2575,11 @@ Thyself suspicious and myself in alarm, our enemies will be on the look-out for 
 Thy subjects will, as a consequence, become anxious and discontented.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु शंकितनागिद्दीयॆ. नानु भीतनागिद्देनॆ. इतररु नम्म संबंधदल्लि रंध्रगळन्ने हुडुकुत्तिरुत्तारॆ. अवरिगॆ नन्नल्लि स्नेहविल्ल. अवरन्नु संतुष्टिगॊळिसुवुदु ननगू कष्टवे आगिदॆ. मंत्रिय कार्यवे इंतह कपटगळिंद तुंबिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शंकितस्त्वमहं भीतः परच्छिद्रानुदर्शिनः ।  
@@ -2181,6 +2603,11 @@ Thy subjects will, as a consequence, become anxious and discontented.
 <details><summary>Ganguli</summary>
 
 Such a state of things has many faults. The wise do not regard that situation happy in which there is honour first and dishonour afterwards.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒडॆदुहोदुदन्नु पुनः ऒंदागिसुवुदु कष्ट. स्नेहबंधनवू बहळ कष्टदिंद ऒडॆयुत्तदॆ. परस्परर प्रीतियु पदे पदे ऒडॆयुत्तिद्दरॆ मत्तु सेरुत्तिद्दरॆ अल्लि स्नेहबंधनविरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2208,6 +2635,15 @@ Such a state of things has many faults. The wise do not regard that situation ha
 It is difficult to reunite the two that have been separated, as, indeed, it is difficult to separate the two that are united.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीतनागिरुववनु इन्नॊब्बन सेवॆगैयुवुदु बहळ विरळ. अंथवरु तम्म कार्यसिद्धिगागिये नडॆदुकॊळ्ळुत्तारॆ. भावदल्लि स्नेहदिंदिरुव सेवकरु दुर्लभरु. [^bmr_12_112_112_17] [^bmr_12_112_112_18]
+
+[^bmr_12_112_112_17]: कश्चिदेव हिते भर्तुः ऎंब पाठांतरविदॆ (भारत दर्शन).
+
+[^bmr_12_112_112_18]: भावस्निग्धाः सुदुर्लभाः। ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कश्चिदेव हिते भर्तुर्दृश्यते न परात्मनोः।  
@@ -2232,6 +2668,13 @@ It is difficult to reunite the two that have been separated, as, indeed, it is d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+योग्य पुरुषनन्नु हुडुकुवुदु कष्ट. एकॆंदरॆ मनुष्यर चित्तवु चंचलवू निश्चलवू आगिरुत्तदॆ. समर्थनू सशक्तनू आगिरुववनु नूररल्लि ऒब्बनिरुत्तानॆ. [^bmr_12_112_112_19]
+
+[^bmr_12_112_112_19]: वाप्यशंको ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2267,6 +2710,11 @@ It is difficult to reunite the two that have been separated, as, indeed, it is d
 <details><summary>Ganguli</summary>
 
 If persons reunited after separation approach one another again, their behaviour cannot be affectionate.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्राणिगळिगॆ उन्नति-अवनतिगळु अकस्मात्तागि संभविसुत्तवॆ. अल्पबुद्धिय कारणदिंद इतररिगॆ ऒळ्ळॆयदन्नु अथवा कॆट्टद्दन्नु माडुत्तेनॆ ऎंदु भाविसुत्तेवॆ अथवा उत्तम स्थानवन्नु नीडुत्तेवॆ अथवा कॆळक्कॆ इळिसुत्तेवॆ ऎंदु भाविसुत्तेवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2309,6 +2757,11 @@ Service proceeds from the motive of doing good to the master as also one's own s
 "Bhishma continued, 'Having said these conciliatory words fraught with virtue, pleasure, and profit, and having gratified the king, the jackal retired to the forest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ बहुविधावागि धर्मार्थकारक सांत्वनद मातुगळन्नाडि राजनन्नु संतविसि नरियु वनक्कॆ तॆरळितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवंविधं सान्त्वमुक्त्वा धर्मकामार्थहेतुमत् ।  
@@ -2339,6 +2792,11 @@ Service proceeds from the motive of doing good to the master as also one's own s
 Without listening to the entreaties of the king of beasts, the intelligent jackal cast off his body by sitting in praya and proceeded to heaven (as the reward of his good deeds on earth).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ बुद्धिवंत नरियु मृगेंद्रन अनुनय मातुगळन्नु स्वीकरिसदे प्रायोपवेशवन्नु माडि देहवन्नु त्यजिसि दिवक्कॆ होयितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अगृह्यानुनयं तस्य मृगेन्द्रस्य च बुद्धिमान्।  
@@ -2348,6 +2806,11 @@ Without listening to the entreaties of the king of beasts, the intelligent jacka
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वह बड़ा बुद्धिमान् था; अतः शेरकी अनुनय-विनय न मानकर मृत्युपर्यन्त निराहार रहनेका व्रत ले एक स्थानपर बैठ गया और अन्तमें शरीर त्यागकर स्वर्गधाममें जा पहुँचा॥९०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि शांति पर्वदल्लि राजधर्म पर्वदल्लि व्याघ्रगोमयसंवाद ऎन्नुव नूराहन्नॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

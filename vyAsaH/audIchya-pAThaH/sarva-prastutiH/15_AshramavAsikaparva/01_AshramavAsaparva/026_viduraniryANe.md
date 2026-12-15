@@ -14,6 +14,11 @@ title_full = "026 धृतराष्ट्र और युधिष्ठि
 
 धृतराष्ट्र और युधिष्ठिरकी बातचीत तथा विदुरजीका युधिष्ठिरके शरीरमें प्रवेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धृतराष्ट्रनु युधिष्ठिरनल्लि कुशलप्रश्नॆगळन्नु केळिदुदु (1-9). विदुरन कुरितु युधिष्ठिर-धृतराष्ट्रर संवाद (10-16). विदुरनन्नु हिंबालिसि होद युधिष्ठिरन शरीरवन्नु विदुरन प्राणवु प्रवेशिसिदुदु; विदुरन सायुज्य (17-32). युधिष्ठिरादिगळु धृतराष्ट्रन आतिथ्यवन्नु स्वीकरिसि रात्रि अल्लिये तंगिदुदु (33-37).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "026 धृतराष्ट्र और युधिष्ठि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “महाबाहो! युधिष्ठिर! मगू! पुरजनपदरॊडनॆयू, ऎल्ल तम्मंदिरॊडनॆयू नीनु कुशलनागिद्दीयॆ ताने?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -49,6 +59,11 @@ _धृतराष्ट्रने पूछा—_ महाबाहो य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! निन्नन्ने आश्रयिसिरुव सचिवरू, सेवक वर्गदवरू, गुरुगळू निरामयरागिरुवरु ताने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये च त्वामनुजीवन्ति कच्चित् तेऽपि निरामयाः।  
@@ -69,6 +84,11 @@ _धृतराष्ट्रने पूछा—_ महाबाहो य
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजर्षिगळु नडॆदुकॊंडु बंदिरुव पुरातन वृत्तियंतॆये नडॆदुकॊळ्ळुत्तिद्दीयॆ तानॆ? न्यायमार्गवन्नु उल्लंघिसदे निन्न कोशवु तुंबुत्तिदॆ ताने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् तेऽपि निरातङ्का वसन्ति विषये तव।  
@@ -88,6 +108,11 @@ _धृतराष्ट्रने पूछा—_ महाबाहो य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुगळु, मित्ररु मत्तु मध्यस्थरॊडनॆ यथायोग्यवागि व्यवहरिसुत्तिरुवॆ ताने? अग्रहारादिगळिंद ब्राह्मणरन्नु यथोचितवागि नोडिकॊळ्ळुत्तिरुवॆ ताने?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +139,11 @@ _धृतराष्ट्रने पूछा—_ महाबाहो य
 What need I say of the citizens, and thy servants, and kinsmen,--are they foes, O chief of Bharata's race, gratified with thy behaviour?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! निन्न शीलदिंद शत्रुगळु, गुरुगळु, पौररु, सेवकरु मत्तु स्वजनरू तृप्तियिंदिरुवरु ताने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणानग्रहारैर्वा यथावदनुपश्यसि ।  
@@ -137,6 +167,11 @@ What need I say of the citizens, and thy servants, and kinsmen,--are they foes, 
 <details><summary>Ganguli</summary>
 
 Dost thou, O king of kings, adore with devotion the Pitris and the deities?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! भारत! श्रद्धावंतनागि पितृदेवतॆगळन्नु याजिसुत्तिद्दीयॆ ताने? अतिथिगळन्नु अन्न-पानगळिंद अर्चिसुत्तिद्दीयॆ ताने?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -165,6 +200,11 @@ Dost thou, O king of kings, adore with devotion the Pitris and the deities?
 Dost thou worship guests with food and drink, O Bharata? Do the Brahmanas in thy dominions, devoted to the duties of their order, walk along the path of righteousness? Do the Kshatriyas and Vaisyas and Sudras also within thy kingdom, and all thy relatives, observe their respective duties?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न राज्यदल्लि विप्ररू, क्षत्रियरू, वैश्यवर्गदवरू, शूद्ररू मत्तु कुटुंबिगळू तम्म तम्म कर्मगळल्लि निरतरागिद्दारॆ ताने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिथीनन्नपानेन कच्चिदर्चसि भारत ।  
@@ -191,6 +231,13 @@ Dost thou worship guests with food and drink, O Bharata? Do the Brahmanas in thy
 I hope the women, the children, and the old, among thy subjects, do not grieve (under distress) and do not beg (the necessaries of life).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरर्षभ! निन्न राज्यदल्लि स्त्रीयरु, बालकरु, मत्तु वृद्धरु शोकिसुत्तिल्ल मत्तु बेडि जीविसुत्तिल्ल ताने? निन्न मनॆयल्लि सॊसॆ, पत्नी, तंगि, मगळु – इवरॆल्लरू पूजिसल्पडुत्तिद्दारॆ ताने[^bmr_15_033_33_1]?
+
+[^bmr_15_033_33_1]: जामयः भगिनी पत्नी दुहित्यस्नुषाद्याः अर्थात् अक्क, तंगि, मगळु, सॊसॆ, पत्नि इवरुगळन्नु जामयः ऎन्नबहुदु. जामयो यत्र शोचंति विनश्यंताशु तत्कुलम्।   न शोचंति तु यत्रैता वर्धते तद्धि सर्वदा।।   अर्थात् – ई जामयरु यार मनॆयल्लि दुःखपडुत्तारो आ मनॆयवर कुलवे नाशहॊंदुत्तदॆ. इवरुगळु ऎल्लि दुःखपडुवुदिल्लवो आ मनॆयु अभिवृद्धियन्नु हॊंदुत्तदॆ (मनुस्मृति).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् स्त्रीबालवृद्धं ते न शोचति न याचते ॥ ८ ॥  
@@ -210,6 +257,11 @@ I hope the women, the children, and the old, among thy subjects, do not grieve (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! नम्म ई राजर्षिवंशवु निन्नन्नु महीपतियन्नागि पडॆदु यथोचितवागि यशस्सन्नु कळॆदुकॊळ्ळुत्तिल्ल ताने?””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -241,6 +293,11 @@ I hope the women, the children, and the old, among thy subjects, do not grieve (
 Are the ladies of thy household duly honoured in thy house, O best of men?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई कुशलप्रश्नॆसंयुक्तवाद कुशल वाक्यगळिगॆ न्यायविदु युधिष्ठिरनु उत्तरिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवंवादिनं तं स न्यायवित् प्रत्यभाषत ॥ १० ॥  
@@ -266,6 +323,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“राजन्! निन्न तपस्सु वृद्धियागुत्तिदॆये? निनगॆ बेगने आयासवागुत्तिल्ल ताने? नम्म जननियु आयासविल्लदे शुश्रूषॆमाडुत्तिद्दाळॆ ताने? राजन्! हागिद्दरॆ अवळ वनवासवु सफलवादंतॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +357,13 @@ _युधिष्ठिर बोले—_ राजन्! (मेरे य
 I hope, O monarch, that this race of royal sages, having obtained thee for their king, have not fallen away from fame and glory.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+घोरतपस्सिनल्लि निरतळागिरुव ई नन्न दॊड्डम्म देवी गांधारियु छळिगाळियिंदलू, नडॆद आयासदिंदलू पीडितळागि दुःखिसुत्तिल्ल ताने?
+
+क्षत्रधर्मपरायणरागि हतराद महावीर्य पुत्ररन्नु स्मरिसिकॊंडु अपराधिगळाद नम्म विषयदल्लि सदा अनिष्टवन्नु चिंतिसुत्तिल्ल ताने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इयं च माता ज्येष्ठा मे शीतवाताध्वकर्शिता।  
@@ -322,6 +391,11 @@ I hope, O monarch, that this race of royal sages, having obtained thee for their
 "Vaisampayana continued, 'Unto the old king who said so, Yudhishthira, conversant with morality and justice, and well-skilled in acts and speech, spoke as follows, putting some questions about his welfare.'
 
 "Yudhishthira said, 'Doth thy peace, O king, thy self-restraint, thy tranquillity of heart, grow? Is this my mother able to serve thee without fatigue and trouble? Will, O king, her residence in the woods be productive of fruits? I hope this queen, who is my eldest mother, who is emaciated with (exposure to) cold and wind and the toil of walking, and who is now devoted to the practice of severe austerities, no longer gives way, to grief for her children of mighty energy, all of whom, devoted to the duties of the Kshatriya order, have been slain on the field of battle. Does she accuse us, sinful wretches, that are responsible for their slaughter?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! विदुरनु ऎल्लिद्दानॆ? अवनन्नु नावु इल्लि काणुत्तिल्लवल्ल! ई संजयनु कुशलियागि तपोनिरतनागिद्दानॆ ताने?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -356,6 +430,11 @@ Where is Vidura, O king? We do not see him here. I hope this Sanjaya, observant 
 "Vaisampayana continued, 'Thus addressed, Dhritarashtra answered king Yudhishthira, saying,--'O son. Vidura is well. He is performing austere penances, subsisting on air alone, for he abstains from all other food. He is emaciated and his arteries and nerves have become visible. Sometimes he is seen in this empty forest by Brahmanas.' While Dhritarashtra was saying this Vidura was seen at a distance. He had matted locks on his head, and gravels in his mouth, and was exceedingly emaciated. He was perfectly naked.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु धृतराष्ट्रनु जनाधिप युधिष्ठिरनिगॆ उत्तरिसिदनु: “पुत्र! घोर तपस्सिनल्लि निरतनागिरुव विदुरनु कुशलियागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः प्रत्युवाचेदं धृतराष्ट्रो जनाधिपम्।  
@@ -375,6 +454,11 @@ _वैशम्पायनजी कहते हैं—_ राजा य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निराहारनागि, केवल गाळियन्ने सेविसुत्ता अवनु कृशनागिद्दानॆ. अवन नर-नाडिगळु काणुत्तिवॆ. ई शून्य काननदल्लि अवनु यावागलादरॊम्मॆ कॆलवु विप्ररिगॆ काणिसिकॊळ्ळुत्तानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -401,6 +485,11 @@ _वैशम्पायनजी कहते हैं—_ राजा य�
 <details><summary>Ganguli</summary>
 
 His body was besmeared all over with filth, and with the dust of various wild flowers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हीगॆ हेळुत्तिरुवागले जटाधारियागिद्द, मुखवु सुक्किहोगिद्द, कृशनागिद्द, दिगंबरनागिद्द, कॊळकाद अंगांगगळिंद कूडिद्द क्षत्त विदुरनु दूरदल्लि निंतिरुवुदन्नु महीपति युधिष्ठिरनिगॆ तिळिसलायितु. आदरॆ विदुरनु आश्रमद कडॆ ऒम्मॆ तिरुगि नोडि ऒडनॆये हिंदक्कॆ हॊरटुबिट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -432,6 +521,14 @@ His body was besmeared all over with filth, and with the dust of various wild fl
 When Kshattri was beheld from a distance, the fact was reported to Yudhishthira. Vidura suddenly stopped, O king, casting his eyes towards the retreat (and seeing it peopled by so many individuals). King Yudhishthira pursued him alone, as he ran and entered the deep forest, sometimes not seen by the pursuer. He said aloud, 'O Vidura, O Vidura, I am king Yudhishthira, thy favourite!'--Exclaiming thus, Yudhishthira, with great exertion, followed Vidura. That foremost of intelligent men, viz., Vidura, having reached a solitary spot in the forest, stood still, leaning against a tree. He was exceedingly emaciated. He retained only the shape of a human being (all his characteristic features having totally disappeared). Yudhishthira of great intelligence recognised him, however, (in spite of such change). Standing before him, Yudhishthira addressed him, saying, 'I am Yudhishthira!' Indeed, worshipping Vidura properly, Yudhishthira said these words in the hearing of Vidura. Meanwhile Vidura eyed the king with a steadfast gaze. Casting his gaze thus on the king, he stood motionless in Yoga. Possessed of great intelligence, he then (by his Yoga-power) entered the body of Yudhishthira, limb by limb. He united his life-breaths with the king's life-breaths, and his senses with the king's senses. Verify, with the aid of Yoga-power, Vidura, blazing with energy, thus entered the body of king Yudhishthira the just. Meanwhile, the body of Vidura continued to lean against the tree, with eyes fixed in a steadfast gaze. The king soon saw that life had fled out of it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कूडले नृपति युधिष्ठिरनु एकाकियागि अवनन्नु हिंबालिसि होदनु. घोर वनवन्नु हॊक्किद्द विदुरनु अवनिगॆ ऒम्मॆ काणुत्तिद्दरॆ इन्नॊम्मॆ काणुत्तिरलिल्ल.
+
+“भो भो विदुर! नानु निन्न प्रिय राज युधिष्ठिर!” ऎंदु
+कूगिकॊळ्ळुत्ता प्रयत्नपट्टु आ नरपतियु विदुरन हिंदॆ ओडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमन्वधावन्नृपतिरेक एव युधिष्ठिरः ।  
@@ -453,6 +550,11 @@ When Kshattri was beheld from a distance, the fact was reported to Yudhishthira.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हिंबालिसल्पट्ट बुद्धिवंतरल्लि श्रेष्ठ विदुरनु काडिन एकांत स्थळवॊंदरल्लि ऒंदु मरक्कॆ ऒरगि निंतुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -477,6 +579,11 @@ When Kshattri was beheld from a distance, the fact was reported to Yudhishthira.
 <details><summary>Ganguli</summary>
 
 At the same time, he felt that he himself had become stronger than before and that he had acquired many additional virtues and accomplishments.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अत्यंत क्षीणनागि होगिद्द, आकृतियल्लि मात्र विदुरनंतिद्द आ महाबुद्धियन्नु महाबुद्धि राजा युधिष्ठिरनु गुरुतिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -504,6 +611,11 @@ At the same time, he felt that he himself had become stronger than before and th
 Possessed of great learning and energy, O monarch, Pandu's son, king Yudhishthira the just, then recollected his own state before his birth among men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरनिगॆ केळुवष्टु दूरदल्लि अवन ऎदुरिगे निंतु राजनु संज्ञॆमाडुत्ता “नानु युधिष्ठिर!” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरोऽहमस्मीति वाक्यमुक्त्वाग्रतः स्थितः ।  
@@ -523,6 +635,11 @@ Possessed of great learning and energy, O monarch, Pandu's son, king Yudhishthir
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर विदुरनु ऎवॆयिक्कदे राजनन्ने नोडुत्ता अवन दृष्टियल्लि तन्न दृष्टियन्नु सेरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -544,6 +661,11 @@ Possessed of great learning and energy, O monarch, Pandu's son, king Yudhishthir
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धीमान् विदुरनु युधिष्ठिरन शरीरदल्लि तन्न शरीरवन्नु, प्राणदल्लि तन्न प्राणगळन्नु मत्तु इंद्रियगळल्लि इंद्रियगळन्नु इरिसि प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विवेश विदुरो धीमान् गात्रैर्गात्राणि चैव ह।  
@@ -564,6 +686,11 @@ Possessed of great learning and energy, O monarch, Pandu's son, king Yudhishthir
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरनु योगबलवन्नाश्रयिसि धर्मराजन तेजस्सिनंतॆ प्रज्वलिसुत्तिरुवनो ऎन्नुवंतॆ नृपतिय देहवन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स योगबलमास्थाय विवेश नृपतेस्तनुम्।  
@@ -583,6 +710,11 @@ Possessed of great learning and energy, O monarch, Pandu's son, king Yudhishthir
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विदुरन शरीरवु मात्र अल्लिये मरवन्नु ऎरगि निंतिरुवुदन्नु, कण्णुगळु स्तब्धवागिरुवुदन्नु आदरॆ चेतनवु हॊरटुहोगिरुवुदन्नु राजनु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -609,6 +741,11 @@ Possessed of great learning and energy, O monarch, Pandu's son, king Yudhishthir
 <details><summary>Ganguli</summary>
 
 Endued with mighty energy, he had heard of Yoga practice from Vyasa.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! आग तन्नन्नु ताने अधिक बलवंतनादंतॆयू बहुगुणवंतनादंतॆयू भाविसिकॊंडनु. विद्यावान् पांडव धर्मराजनु तन्न पुरातन आत्मवन्नू, महातेजस्सन्नू, योगधर्मवन्नू मत्तु महातेजस्वि व्यासनु हेळिदुदन्नू स्मरिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -642,6 +779,13 @@ Endued with mighty energy, he had heard of Yoga practice from Vyasa.
 King Yudhishthira the just, possessed of great learning, became desirous of doing the last rites to the body of Vidura, and wished to cremate it duly. An invisible voice was then heard,--saying,--'O king, this body that belonged to him called Vidura should not be cremated. In him is thy body also. He is the eternal deity of Righteousness. Those regions of felicity which are known by the name of Santanika will be his, O Bharata. He was an observer of the duties of Yatis. Thou shouldst not, O scorcher of foes, grieve for him at all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग धर्मराजनादरो अल्लिये अवन दहन संस्कारवन्नु माडलु विचारिसुत्तिरुवाग अशरीर वाणियॊंदु नुडियितु:
+
+“भो भो राजन्! विदुरन शरीरवन्नु सुडबेड! पार्थिव! यतिधर्मवन्नु पालिसुत्तिद्दवन कलेवरवन्नु सुडदिरुवुदु सनातन धर्मवागिदॆ. भविष्यदल्लि इवनु संतानक ऎंब हॆसरिन लोकगळन्नु पडॆयुत्तानॆ. परंतप! इवनिगागि शोकिसलू कूडदु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मराजश्च तत्रैव संचस्कारयिषुस्तदा ।  
@@ -669,6 +813,11 @@ King Yudhishthira the just, possessed of great learning, became desirous of doin
 <details><summary>Ganguli</summary>
 
 Thus addressed, king Yudhishthira the just, returned from that spot, and represented everything unto the royal son of Vichitraviryya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद धर्मराजनु पुनः हिंदिरुगि बंदु राज वैचित्रवीर्यनिगॆ नडॆदुदॆल्लवन्नू निवेदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -700,6 +849,13 @@ At this, that king of great splendour, all these men, and Bhimasena and others, 
 [^g15_15_26_4_n1]: Yudhishthira was Dharma's self, Vidura also was Dharma born as a Sudra through the curse of the Rishi Animandavya. Both, therefore, were of the same essence. When Vidura left his human body, he entered the body of Yudhishthira and thus the latter felt himself strengthened greatly by the accession.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राज द्युतिमान् धृतराष्ट्र, सर्व जनरू, भीमसेनादिगळू परम विस्मितरादरु.
+
+अदन्नु केळि प्रीतनाद राजनु धर्मजनिगॆ “जल-मूल-फलगळन्नु नन्निंद नीनु स्वीकरिसबेकु! राजन्! तानु एनन्नु तिन्नुत्तानो अदरिंदले मनुष्यनु अतिथियन्नु सत्करिसबेकु ऎंदु हेळुत्तारॆ” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स राजा द्युतिमान् स च सर्वो जनस्तदा।  
@@ -725,6 +881,13 @@ At this, that king of great splendour, all these men, and Bhimasena and others, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ हागॆये आगलॆंदु नृपनिगॆ हेळि धर्मात्मजनु राजनु कॊट्ट फलमूलगळन्नु अनुजरॊंदिगॆ भुंजिसिदनु.
+
+फल-मूल-जलगळन्नु सेविसि अवरु ऎल्लरू मरद बुडदल्लिये आ रात्रियन्नु कळॆदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदर्थो हि नरो राजंस्तदर्थोऽस्यातिथिः स्मृतः।  
@@ -737,6 +900,11 @@ At this, that king of great splendour, all these men, and Bhimasena and others, 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘राजन्! मनुष्य जिन वस्तुओंका स्वयं उपयोग करता है, उन्हीं वस्तुओंसे वह अतिथिका भी सत्कार करे—ऐसी शास्त्रकी आज्ञा है।’ उनके ऐसा कहनेपर धर्मराज युधिष्ठिरने ‘बहुत अच्छा’ कहकर उनकी आज्ञा स्वीकार की और उनके दिये हुए फल-मूलका भाइयोंसहित भोजन किया। तदनन्तर उन सब लोगोंने फल-मूल और जलका ही आहार करके वृक्षोंके नीचे ही रहनेका निश्चय कर वहीं वह रात्रि व्यतीत की॥३७-३८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि आश्रमवासिकपर्वदल्लि आश्रमवासपर्वदल्लि विदुरनिर्याण ऎन्नुव मूवत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

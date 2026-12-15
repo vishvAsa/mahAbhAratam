@@ -14,6 +14,11 @@ title_full = "059 ब्रह्माजीके नीतिशास्त�
 
 ब्रह्माजीके नीतिशास्त्रका तथा राजा पृथुके चरित्रका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सूत्राध्याय (1-141).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "059 ब्रह्माजीके नीतिशास्त�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Rising from their beds the next day and performing the morning rites laid down in the scriptures, the Pandavas and the Yadavas set out (for the spot where Bhishma lay) on their cars resembling fortified towns.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर बॆळगागुत्तले ऎद्दु पूर्वाह्णिकक्रियॆगळन्नु माडि पांडव-यादवरु नगराकारद रथगळल्लि कुळितु हॊरटरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Proceeding to the field of Kuru and approaching the sinless Bhishma, they enquired of that foremost of car-warriors if he had passed the night happily. Saluting all the Rishis, and blessed by them in return, the princes took their seats around Bhishma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुक्षेत्रवन्नु तलुपि अनघ भीष्मन बळिसारि रथिगळल्लि श्रेष्ठ गांगेयनन्नु “रात्रियु सुखवागित्ते?” ऎंदु प्रश्निसिदरु.
+
+व्यासादि ऋषिगळिगॆ नमस्करिसि, अवरॆल्लरिंदलू अभिनंदितरागि भीष्मन सुत्तलू कुळितुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -101,6 +118,11 @@ Proceeding to the field of Kuru and approaching the sinless Bhishma, they enquir
 Then king Yudhishthira the just possessed of great energy, having worshipped Bhishma duly, said these words with joined hands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग महातेजस्वी राजा धर्मराज युधिष्ठिरनु कैमुगिदु भीष्मनन्नु प्रश्निसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राजा महातेजा धर्मराजो युधिष्ठिरः।  
@@ -129,6 +151,11 @@ Then king Yudhishthira the just possessed of great energy, having worshipped Bhi
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Whence arose the word Rajan (King), that is used, O Bharata, on earth? Tell me this, O scorcher of foes! Possessed of hands and arms and neck like others, having understanding and senses like those of others, subject like others to the same kinds of joy and grief, endued with back, mouth, and stomach similar to those of the rest of the world, having vital fluids and bones and marrow and flesh and blood similar to those of, the rest of the world, inhaling and exhaling breaths like others, possessed of life-breaths and bodies like other men, resembling others in birth and death, in fact, similar to others in respect of all attributes of humanity, for what reason does one man, viz., the king, govern the rest of the world numbering many men possessed of great intelligence and bravery?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भारत! पितामह! ई राजा-राजा ऎन्नुव शब्धवु बळकॆयल्लिदॆयल्ला आ शब्धवु हेगॆ हुट्टिकॊंडितु ऎन्नुवुदन्नु ननगॆ हेळु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -160,6 +187,11 @@ _युधिष्ठिर बोले—_ शत्रुओंको सं
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒब्बने हेगॆ बुद्धियल्लि विशिष्ठरागिरुव, शूररागिरुव, तन्नंतॆये कैगळु, तलॆ, कुत्तिगॆगळिरुव, तन्नदंथह बुद्धि-इंद्रियगळू इरुव, तन्नंतॆये दुःख-सुखगळन्नु अनुभविसुव, तन्नंतॆये बॆन्नु-भुज-उदरगळन्नु हॊंदिरुव; तन्नंतॆये वीर्य-मूळॆ-मज्जॆगळन्नु हॊंदिरुव, तन्नंतॆये मांस-रक्तगळिरुव, तन्नंतॆये उच्छास-निःश्वासगळिरुव, तन्नंतॆये प्राण-शरीरगळन्नु पडॆदिरुव, जन्म-मरणगळल्लियू तनगॆ समानरागिरुव, सर्वगुणगळल्लियू तन्नंतॆये इरुव ऎल्ल मनुष्यरन्नू आळुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुल्यपाणिभुजग्रीवस्तुल्यबुद्धीन्द्रियात्मकः ।  
@@ -183,6 +215,11 @@ _युधिष्ठिर बोले—_ शत्रुओंको सं
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒब्बने वीर-शूर-आर्य संकुलगळिंद कूडिरुव ई इडी महियन्नु रक्षिसुववनादरू ई लोकद जनर मॆच्चुगॆयन्नु एकॆ बयसुत्तिरुत्तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +246,11 @@ _युधिष्ठिर बोले—_ शत्रुओंको सं
 Whence is it that one man rules the wide world teeming with brave and energetic and high-born men of good behaviour?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनॊब्बनु प्रसन्ननागिद्दरॆ लोकवॆल्लवू प्रसन्नवागिरुत्तदॆ. अवनेनादरू व्याकुलगॊंडरॆ सर्ववू व्याकुलगॊळ्ळुत्तदॆ. इदु हीगॆये निश्चितवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकस्य तु प्रसादेन कृत्स्नो लोकः प्रसीदति।  
@@ -228,6 +270,11 @@ Whence is it that one man rules the wide world teeming with brave and energetic 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! मातनाडुववरल्लि श्रेष्ठ! ई विषयवन्नु यथावत्तागि निन्निंद केळ बयसुत्तेनॆ. इदन्नु संपूर्णवागि यथातत्त्ववागि हेळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -252,6 +299,11 @@ Whence is it that one man rules the wide world teeming with brave and energetic 
 <details><summary>Ganguli</summary>
 
 Why do all men seek to obtain his favour?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! ऒब्बनन्ने ई सर्व जगत्तू देवरिगॆ समाननागि कंडुकॊंडु तलॆतग्गिसुत्तदॆयॆंदरॆ इदक्कॆ कारण अल्पवागिरलारदु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -279,6 +331,11 @@ Why do all men seek to obtain his favour?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “नरश्रेष्ठ! कृतयुगदल्लि मॊट्टमॊदलनॆयदागि राज मत्तु राज्यवु हेगॆ हुट्टिकॊंडवॆन्नुवुदन्नु ऎल्लवन्नू संपूर्णवागि, नियतनागि केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नियतस्त्वं नरव्याघ्र शृणु सर्वमशेषतः।  
@@ -302,6 +359,11 @@ _भीष्मजीने कहा—_ पुरुषसिंह! आद�
 <details><summary>Ganguli</summary>
 
 Why is it that if one man becomes delighted, the whole world becomes delighted, and if that one man is troubled, the whole world becomes troubled?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग राज्यवॆंबुदू इरलिल्ल; राजनॆन्नुववनू इरलिल्ल. दंडवू इरलिल्ल; दंडिसुववनू इरलिल्ल. ऎल्ल प्रजॆगळू धर्मदिंद परस्पररन्नु रक्षिसिकॊंडिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -334,6 +396,11 @@ Why is it that if one man becomes delighted, the whole world becomes delighted, 
 I desire to hear this in detail, O bull of Bharata's race!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! हीगॆ नरधर्मद प्रकार अन्योन्यरन्नु पालिसुत्तिरलु, अवरल्लि परम खेदवुंटायितु मत्तु मोहवु आवरिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाल्यमानास्तथान्योन्यं नरा धर्मेण भारत।  
@@ -362,6 +429,11 @@ I desire to hear this in detail, O bull of Bharata's race!
 <details><summary>Ganguli</summary>
 
 O foremost of speakers, discourse to me on this fully.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुजर्षभ! मोहवशक्कॆ सिलुकिद आ मानवरल्लि कर्तव्यप्रज्ञॆये दूरवायितु मत्तु धर्माचरणॆयु अळिदुहोयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -396,6 +468,11 @@ O king, there cannot but be a grave reason for all this since it is seen that th
 "Bhishma said, 'With concentrated attention, O tiger among kings, listen to it in detail as to how in the Krita age sovereignty first began. At first there was no sovereignty, no king, no chastisement, and no chastiser. All men used to protect one another righteously. As they thus lived, O Bharata, righteously protecting one another, they found the task (after some time) to be painful. Error then began to assail their hearts. Having become subject to error, the perceptions of men, O prince, came to be clouded, and thence their virtue began to decline. When their perceptions were dimmed and when men became subject to error, all of them became covetous. O chief of the Bharatas!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारतसत्तम! मोहवशरागि कर्त्यव्यविवेकवन्ने कळॆदुकॊंडिद्द मनुष्यरु ऎल्लरू लोभद वशरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नष्टायां प्रतिपत्तौ च मोहवश्या नरास्तदा।  
@@ -421,6 +498,11 @@ O king, there cannot but be a grave reason for all this since it is seen that th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! दॊरकदे इरुव वस्तुगळन्नु पडॆयलु प्रयत्निसुत्तिरुव आ मनुष्यरन्नु आग काम ऎंब हॆसरिन इन्नॊंदु शत्रुवु आक्रमिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्राप्तस्याभिमर्शं तु कुर्वन्तो मनुजास्ततः।  
@@ -444,6 +526,11 @@ O king, there cannot but be a grave reason for all this since it is seen that th
 <details><summary>Ganguli</summary>
 
 And because men sought to obtain objects, which they did not possess, another passion called lust (of acquisition) got hold of them. When they became subject to lust, another passion, named anger, soon soiled them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कामवशराद अवरन्नु राग ऎन्नुव इन्नॊंदु भूतवू आवरिसिकॊंडितु. युधिष्ठिर! रागवशराद अवरु कार्य-अकार्यगळन्नु तिळियुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -471,6 +558,11 @@ And because men sought to obtain objects, which they did not possess, another pa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! यारॊडनॆ सेरबारदो अवरॊडनॆ सेरुत्तिद्दरु; एनन्नु मातनाडबारदो अदन्ने मातनाडुत्तिद्दरु, मत्तु दोष-अदोषगळु, भक्ष्य-अभक्ष्यगळु यावुदन्नू तिरस्करिसुत्तिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -500,6 +592,11 @@ And because men sought to obtain objects, which they did not possess, another pa
 <details><summary>Ganguli</summary>
 
 Once subject to wrath, they lost all consideration of what should be done and what should not.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नरलोकदल्लि क्षोभॆयुंटागलु, ब्रह्मज्ञानवु नाशवायितु. राजन्! ब्रह्मज्ञानवु नाशवागलु धर्मनाशवू प्रारंभवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -532,6 +629,11 @@ Once subject to wrath, they lost all consideration of what should be done and wh
 Unrestrained sexual indulgence set in. Men began to utter what they chose. All distinctions between food that is clean and unclean and between virtue and vice disappeared. When this confusion set in amongst men, the Vedas disappeared. Upon the disappearance of the Vedas, Righteousness was lost. When both the Vedas and righteousness were lost, the gods were possessed by fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्म विद्यॆ मत्तु धर्मवु नशिसलु, देवतॆगळल्लि भयवुंटायितु. नरशार्दूल! भयभीतराद अवरु ब्रह्मन शरणु होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नष्टे ब्रह्मणि धर्मे च देवांस्त्रासः समाविशत्।  
@@ -555,6 +657,11 @@ Unrestrained sexual indulgence set in. Men began to utter what they chose. All d
 <details><summary>Ganguli</summary>
 
 Overcome with fear, O tiger among men, they sought the protection of Brahmana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुःख-शोक-भयार्दितराद आ ऎल्ल देवतॆगळू कैमुगिदु लोकपितामह भगवंतनन्नु प्रार्थिसुत्ता केळिकॊंडरु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -582,6 +689,11 @@ Overcome with fear, O tiger among men, they sought the protection of Brahmana.
 Having gratified the divine Grandsire of the universe, the gods, afflicted with grief, said unto him, with joined hands, 'O god, the eternal Vedas have been afflicted in the world of men by covetousness and error. For this, we have been struck with fear. Through loss of the Vedas, O Supreme Lord, righteousness also has been lost. For this, O Lord of the three worlds, we are about to descend to the level of human beings. Men used to pour libations upwards while we used to pour rain downwards. In consequence, however, of the cessation of all pious rites among men, great distress will be our lot. Do thou then, O Grandsire, think of that which would benefit us, so that the universe, created by thy power, may not meet with destruction.' Thus addressed, the Self-born and divine Lord said unto them, 'I shall think of what will do good to all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! नरलोकदल्लिद्द सनातन ब्रह्मविद्यॆयु नष्टवागि होगिदॆ. मनुष्यरु लोभ-मोहादि भावगळिगॆ सिलुकिदुदरिंद नम्मन्नु भयवु आवरिसिबिट्टिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् नरलोकस्थं ग्रस्तं ब्रह्म सनातनम्।  
@@ -601,6 +713,11 @@ Having gratified the divine Grandsire of the universe, the gods, afflicted with 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ईश्वर! त्रिभुवनेश्वर! ब्रह्मज्ञानद नाशदिंदागि धर्मवू कूड नशिसि होगुत्तिदॆ. इदरिंदागि नावू कूड मनुष्यरिगॆ समनागिबिट्टिद्देवॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -630,6 +747,11 @@ Having gratified the divine Grandsire of the universe, the gods, afflicted with 
 <details><summary>Ganguli</summary>
 
 Ye foremost of gods, let your fears be dispelled!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मळॆ-बॆळॆगळन्नु कॆळगॆ सुरिसुत्तिरुव नमगॆ मर्त्यरु यज्ञादिगळ मूलक हविस्सन्नु मेल्मुखवागि सुरिसुत्तिद्दरु. ईग अवरु यज्ञादि कार्यगळन्ने निल्लिसिदुदरिंद नमगॆ संशयवाग तॊडगिदॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -662,6 +784,11 @@ Ye foremost of gods, let your fears be dispelled!'
 The Grandsire then composed by his own intelligence a treatise consisting of a hundred thousand chapters.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पितामह! ईग नमगॆ श्रेयस्सु यावुदरिंदागुवुदो अदर कुरितु नीने चिंतिसु! निन्न प्रभावदिंदले प्राप्तवागिरुव नम्म ई दैवप्रभाववु यावुदे कारणदिंदलू विनाशहॊंदबारदु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र निःश्रेयसं यन्नस्तद् ध्यायस्व पितामह।  
@@ -692,6 +819,11 @@ The Grandsire then composed by his own intelligence a treatise consisting of a h
 In it were treated the subject of Virtue, Profit, and Pleasure. Which the Self-born designated as the triple aggregate. He treated of a fourth subject called Emancipation with opposite meaning and attributes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग भगवान् स्वयंभुवु आ सर्व सुररिगॆ उत्तरिसिदनु: “सुरर्षभरे! निम्म श्रेयस्सिगागि नानु योचिसुत्तेनॆ. निम्म भयवन्नु दूरमाडिकॊळ्ळि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानुवाच सुरान् सर्वान् स्वयम्भूर्भगवांस्ततः।  
@@ -716,6 +848,11 @@ In it were treated the subject of Virtue, Profit, and Pleasure. Which the Self-b
 <details><summary>Ganguli</summary>
 
 The triple aggregate in respect of emancipation, viz., to the attributes of Goodness, Passion, and Darkness, and another, (a fourth, viz., the practice of duty without hope of bliss or reward in this or the other world), were treated in it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग ब्रह्मनु तन्न बुद्धिगॆ तोचिदंतॆ, धर्म-अर्थ-कामगळन्नु वर्णिसुव ऒंदु लक्ष अध्यायगळन्नु रचिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -743,6 +880,11 @@ The triple aggregate in respect of emancipation, viz., to the attributes of Good
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वयंभुविन ई समूहग्रंथवु त्रिवर्ग ऎंदु विख्यातवायितु. बेरॆयदे अर्थवुळ्ळ नाल्कनॆय मोक्ष ऎन्नुव प्रकरणवु इन्नॊंदु प्रत्येक संहितवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -779,6 +921,13 @@ The triple aggregate in respect of emancipation, viz., to the attributes of Good
 Another triple aggregate connected with Chastisement, viz., Conversation, Growth, and Destruction, was treated in it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मोक्षदल्लियू सत्त्व-रज-तमगळॆंब मूरु वर्गगळिवॆयॆंदु हेळुत्तारॆ. दंडदिंद हुट्टिद त्रिवर्गगळु स्थान, वृद्धि मत्तु क्षयगळु[^bmr_12_059_59_1].
+
+[^bmr_12_059_59_1]: दंडात् स्थानं-साम्यं वणिजां अर्थात् वर्तकरु ऒंदे स्थितियल्लिरुवंतॆ माडुवुदु, हॆच्चिन लाभवन्नु पडॆयदंतॆ तॆरिगॆ मॊदलादुवुगळन्नु हाकि स्तिमितदल्लिडुवुदु; वृद्धि तपस्विनां अर्थात् तपस्विगळ वृद्धि मत्तु क्षयश्चोराणां अर्थात् कळ्ळकाकर विनाश – इवु दंडजन्यवाद त्रिवर्गगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मोक्षस्यास्ति त्रिवर्गोऽन्यः प्रोक्तः सत्त्वं रजस्तमः।  
@@ -807,6 +956,11 @@ Another triple aggregate connected with Chastisement, viz., Conversation, Growth
 <details><summary>Ganguli</summary>
 
 Another aggregate of six consisting of the hearts of men, place, time, means, overt acts, and alliances, and causes, were treated in it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदरल्लिरुव आत्म, देश, काल, उपाय, कर्तव्य मत्तु सहाय – ई षड्वर्गगळ नीतिये सर्वोन्नतिगॆ कारणवागुत्तदॆयॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -839,6 +993,17 @@ Another aggregate of six consisting of the hearts of men, place, time, means, ov
 The religious rites laid down in the three Vedas, knowledge, and the acts necessary for the support of life, (viz., agriculture, trade, &c.), O bull of Bharata's race, and the very extensive branch of learning called punitive legislation, were laid down in it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! इदरल्लि त्रयी[^bmr_12_059_59_2], अन्वीक्षिकी[^bmr_12_059_59_3], वार्तॆ[^bmr_12_059_59_4] मत्तु दंडनीति – ई विपुल विद्यॆगळ निरूपणॆयिदॆ.
+
+[^bmr_12_059_59_2]: कर्मकांड .
+
+[^bmr_12_059_59_3]: ज्ञानकांड .
+
+[^bmr_12_059_59_4]: कृषि, गोरक्षणॆ मत्तु वाणिज्य
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयी चान्वीक्षिकी चैव वार्ता च भरतर्षभ।  
@@ -869,6 +1034,11 @@ The religious rites laid down in the three Vedas, knowledge, and the acts necess
 <details><summary>Ganguli</summary>
 
 The subjects also of behaviour towards counsellors, of spies, the indications of princes, of secret agents possessed of diverse means, of envoys and agents of other kinds, conciliation, fomenting discord, gifts, and chastisement, O king, with toleration as the fifth, were fully treated therein. Deliberation of all kinds, counsels for producing disunion, the errors of deliberation, the results of the success or failure of counsels, treaties of three kinds, viz., bad, middling, and good, made through fear, good offices, and gifts of wealth, were described in detail.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! इदरल्लि मंत्रिगळ रक्षणॆ, राजदूतरु मत्तु राजपुत्रर रक्षणॆ. चारर विविध उपायगळु, बेरॆ बेरॆ विधद गुप्तचररु, साम, दान, भेद, दंड मत्तु उपेक्षॆ ई ऐदु उपायगळु इवॆल्लवू विस्तारवागि वर्णितवागिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -908,6 +1078,11 @@ The subjects also of behaviour towards counsellors, of spies, the indications of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदरल्लि मंत्रालोचनॆ मत्तु भेदगळ अर्थवन्नु संपूर्णवागि – मंत्रालोचनॆयु बहिरंगवादरॆ मत्तु भेदवु सिद्धियादरॆ दॊरॆयुव फलगळू – वर्णितवागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्त्रश्च वर्णितः कृत्स्नस्तथा भेदार्थ एव च।  
@@ -944,6 +1119,11 @@ The subjects also of behaviour towards counsellors, of spies, the indications of
 The four kinds of time for making journeys, the details of the aggregate of three, the three kinds of victory, viz., that secured righteously, that won by wealth, and that obtained by deceitful ways, were described in detail.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदरल्लि संधिय विविध प्रकारगळु – भयदिंद माडिकॊंड हीन संधि, सत्कारवन्नु पडॆदु माडिकॊंड मध्यम संधि, मत्तु वित्तवन्नु पडॆदु माडिकॊंड उत्तम संधि – ई मॊदलाद हीन, मध्यम मत्तु उत्तम संधिगळ कुरितु संपूर्ण वर्णनॆयिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संधिश्च त्रिविधाभिख्यो हीनो मध्यस्तथोत्तमः।  
@@ -974,6 +1154,17 @@ The four kinds of time for making journeys, the details of the aggregate of thre
 <details><summary>Ganguli</summary>
 
 The three kinds of attributes, viz., bad, middling, and good, of the aggregate of five (viz., counsellors, kingdom, fort, army, and treasury,) were also treated in it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदरल्लि दंड यात्रॆय नाल्कु कालगळू[^bmr_12_059_59_5], विजयद नाल्कु वर्गगळू – धर्म विजय, अर्थ विजय मत्तु आसुर विजय – विस्तारवागि वर्णितगॊंडिवॆ. मत्तु पंचवर्गगळ[^bmr_12_059_59_6] लक्षणगळू, मूरु विधगळू[^bmr_12_059_59_7] वर्णितवागिवॆ.
+
+[^bmr_12_059_59_5]: शत्रुविन मेलॆ युद्धक्कॆ हॊरडलु इरुव नाल्कु कालविशेषगळु: (१) तन्न मित्रन वृद्धि (२) तन्न राज्यद धनकोशवन्नु तुंबिसुवुदु (३) शत्रुविन मित्रन नाश (४) शत्रुविन धनकोशद नाश.
+
+[^bmr_12_059_59_6]: मंत्रि, राष्ट्र, दुर्ग, सैन्य मत्तु कोश  - इवु पंचवर्गगळु.
+
+[^bmr_12_059_59_7]: पंचवर्गगळ प्रतियॊंदरल्लियू इरुव उत्तम, मध्यम मत्तु अधमगळॆंब विधगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1012,6 +1203,11 @@ The three kinds of attributes, viz., bad, middling, and good, of the aggregate o
 Chastisements of two kinds, viz., open and secret, were indicated. The eight kinds of open chastisement, as also the eight kinds of secret chastisement, were dealt with in detail.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदरल्लि प्रकाश मत्तु अप्रकाश ई ऎरडू सेनादंडगळ कुरितु, ऎंटु विधद प्रकाश सेनादंडगळु मत्तु गुप्त सेनादंडद कुरितु बहळ विस्तारवागि विवरिसल्पट्टिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकाशश्चाप्रकाशश्च दण्डोऽथ परिशब्दितः ।  
@@ -1047,6 +1243,11 @@ Chastisements of two kinds, viz., open and secret, were indicated. The eight kin
 <details><summary>Ganguli</summary>
 
 Cars, elephants, horses, and foot-soldiers, O son of Pandu, impressed labourers, crews, and paid attendants (of armies), and guides taken from the country which is the seat of war, these are the eight instruments, O Kauravya, of open chastisement or forces acting openly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! कौरव्य! रथगळु, आनॆगळु, कुदुरॆगळु, पदातिगळु, भारवन्नु हॊरुववरु, नाविकरु, गूढचाररु मत्तु देशिकाचार्यरु – इवे प्रकाश सेनादंडद ऎंटु अंगगळु. चलिसुव सर्पादिगळिंद तयाराद मत्तु चलिसद मर-गिड-बळ्ळिगळिंद तयाराद विष इवे मॊदलादवुगळु गुप्त सेनॆय अंगगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1110,6 +1311,11 @@ Cars, elephants, horses, and foot-soldiers, O son of Pandu, impressed labourers,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विषादि गुप्त सेनांगविषयगळन्नु आयुध अथवा वस्त्रद मूलक शत्रुविगॆ स्पर्शवागुवंतॆ माडबेकु अथवा शत्रुविन भोजनादिगळल्लि बॆरॆसबेकु ऎंदु हेळिद्दारॆ. अल्लदे ई नीति शास्त्रदल्लि अरि, मित्र मत्तु उदासीन इवर बग्गॆय वर्णनॆयू इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्पर्शे चाभ्यवहार्ये चाप्युपांशुर्विविधः स्मृतः।  
@@ -1134,6 +1340,15 @@ Cars, elephants, horses, and foot-soldiers, O son of Pandu, impressed labourers,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदरल्लि ग्रह-नक्षत्रगळ समस्त मार्गगुणगळु[^bmr_12_059_59_8] मत्तु भूमिय गुणगळु[^bmr_12_059_59_9], आत्मरक्षणॆय विधानगळु, आश्वासनॆ, रथादिगळ निर्माण मत्तु इवुगळ निरीक्षॆ इवुगळ कुरितु वर्णनॆयिदॆ.
+
+[^bmr_12_059_59_8]: ग्रहगळु ऒंदु राशियिंद मत्तॊंदु राशिगॆ होगुवुदरिंद उंटागुव मार्पाडुगळु
+
+[^bmr_12_059_59_9]: भूमिय ८४ गुणगळु अथवा बलगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1173,6 +1388,11 @@ Cars, elephants, horses, and foot-soldiers, O son of Pandu, impressed labourers,
 The use and administration of movable and immovable poison were also mentioned in respect of the three kinds of things, viz., wearing apparel, food, and incantations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अदरल्लि नर-नाग-रथ-वाजिगळ विविध व्यूहगळ कल्पनॆगळु मत्तु विविध विचित्र युद्धकौशलगळु हेळल्पट्टिवॆ. हागॆये मेलक्कॆ हारुवुदु, कॆळक्कॆ बीळुवुदु, ऎदुरिसि युद्धमाडुवुदु, उत्तमवागि पलायन माडुवुदु, शस्त्रगळन्नु हरितहॊळिसुव विधान इवुगळ वर्णनॆयू इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कल्पना विविधाश्चापि नृनागरथवाजिनाम् ।  
@@ -1201,6 +1421,11 @@ The use and administration of movable and immovable poison were also mentioned i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! सेनॆगॆ बंदॊदगुव व्यसनगळु, सेनॆयन्नु हर्षगॊळिसुवुदु, पीडॆगॊळगादाग बेरॆ वासिसुव समय, भयद काल इवुगळ वर्णनॆयू इदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1238,6 +1463,11 @@ Enemies, allies, and neutrals,--these also were described.
 The diverse characteristics of roads (to be taken, as dependent on stars and planets, etc.), the attributes of the soil (on which to encamp), protection of self, superintendence of the construction of cars and other utensils of war and use, the diverse means for protecting and improving men, elephants, cars, and steeds, the diverse kinds of battle array, strategies, and manoeuvres in war, planetary conjunctions foreboding evil, calamitous visitations (such as earthquakes), skilful methods of warfare and retreat, knowledge of weapons and their proper keep, the disorders of troops and how to get rid of them, the means of inspiring the army with joy and confidence, diseases, times of distress and danger, knowledge of guiding foot-soldiers in battle, the methods of sounding alarms and notifying orders, inspiring the enemy with fear by display of standards, the diverse methods of afflicting the enemy's kingdom by means of robbers and fierce wild-tribes, and fire-raisers and poisoners and forgers by producing disunion among the chief officers of hostile armies, by cutting down crops and plants, by destroying the efficiency of the enemy's elephants, by producing alarms, by honouring those among the enemy's subjects that are well disposed towards the invader, and by inspiring the enemy with confidence, the waste, growth, and harmony of the seven essential requisites of sovereignty, capacity for (projected) works, the means for accomplishing them, the methods of extending the kingdom, the means of winning over persons residing in the enemy's territory, the chastisement and destruction of those that are strong, the exact administration of justice, the extermination of the wicked, wrestling, shooting and throwing and hurling of weapons, the methods of making presents and of storing requisite things, feeding the unfed and supervision over those that have been fed, gifts of wealth in season, freedom from the vices called Vyasanas, the attributes of kings, the qualifications of military officers, the sources of the aggregate of three and its merits and faults, the diverse kinds of evil intents, the behaviour of dependents, suspicion against every one, the avoidance of heedlessness, the acquisition of objects unattained, the improving of objects already acquired, gifts to deserving persons of what has thus been improved, expenditure of wealth for pious purposes, for acquiring objects of desire, and for dispelling danger and distress, were all treated in that work.
 
 The fierce vices, O chief of the Kurus, born of temper, and those born of lust, in all of ten kinds, were mentioned in that treatise. The four kinds of vices which the learned say are born of lust, viz., hunting, gambling, drinking, and sexual indulgence, were mentioned by the Self-born in that work. Rudeness of speech, fierceness, severity of chastisement, infliction of pain on the body, suicide, and frustrating one's own objects, these are the six kinds of faults born of wrath, that have also been mentioned. Diverse kinds of machines and their actions have been described there. Devastation of the enemy's territories, attacks upon foes, the destruction and removal of landmarks and other indications, the cutting down of large trees (for depriving the enemy and the enemy's subjects of their refreshing shade), siege of forts, supervision of agriculture and other useful operations, the storage of necessaries, robes and attire (of troops), and the best means of manufacturing them, were all described.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कंदकगळन्नु तोडुव क्रम, सज्जाद सेनॆय प्रयाणक्रम, काडुजनरु मत्तु कळ्ळकाकर मूलक शत्रुराज्यक्कॆ पीडॆयन्नुंटुमाडुवुदु, बॆंकि-विष-कृत्रिम दूतरिंद शत्रुगळिगॆ हानियन्नुंटुमाडुवुदु, मंत्रिमुख्यर वेषधारिगळन्नु कळुहिसि शत्रुगळन्नु मोसगॊळिसुवुदु, शत्रुसेनॆगळ मुख्यरॊळगॆ भिन्नाभिप्रायगळन्नुंटुमाडुवुदु, बॆळॆदुनिंतिरुव फसलन्नु कत्तरिसुवुदु, शत्रुपक्षद आनॆगळन्नु रेगिसुवुदु, शत्रुराज्यद प्रजॆगळिगॆ आतंकवन्नुंटुमाडुवुदु, शत्रुपक्षद मुख्यनन्नु विशेषवागि पुरस्करिसि तन्न कडॆगॆ ऒलिसिकॊळ्ळुवुदु – ई विषयगळू ब्रह्मन नीतिशास्त्रदल्लि विवरिसलागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1290,6 +1520,11 @@ The fierce vices, O chief of the Kurus, born of temper, and those born of lust, 
 The characteristics and uses of Panavas, Anakas, conchs, and drums.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज्यद एळु अंगगळ क्षय, वृद्धि मत्तु समत्वगळु; दूतन सामर्थ्य-सहयोगगळिंद राष्ट्रद वृद्धि; शत्रु-मध्यस्थ-मित्रर विस्तार विवेचनॆ; बलशालि शत्रुगळ उपायगळन्नु भंगगॊळिसि सोलिसुवुदु इवॆल्लवुगळ कुरितु ब्रह्मन नीतिशास्त्रदल्लि विवरिसलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्ताङ्गस्य च राज्यस्य ह्रासवृद्धिसमञ्जसम्।  
@@ -1316,6 +1551,11 @@ The characteristics and uses of Panavas, Anakas, conchs, and drums.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शासन संबंधद अतिसूक्ष्म व्यवहार; राष्ट्रकंटकरन्नु शोधिसि शांतगॊळिसुवुदु; व्यायमयोग, द्रव्यगळ संग्रह योग; निर्गतिकर भरण-पोषणॆगळु; भरण-पोषणाकार्यगळ मेल्विचारणॆ; कालकालक्कॆ संपत्तिन दान; मत्तु व्यसनगळ कुरितु ब्रह्मन नीतिशास्त्रदल्लि विवरिसलागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1367,6 +1607,11 @@ The characteristics and uses of Panavas, Anakas, conchs, and drums.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये राजन गुणगळु, सेनापतिय गुणगळु, कर्तव्यगळ कारण-गुण-दोषगळन्नू ब्रह्मन नीतिशास्त्रदल्लि विवरिसलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा राजगुणाश्चैव सेनापतिगुणाश्च ह।  
@@ -1401,6 +1646,11 @@ The characteristics and uses of Panavas, Anakas, conchs, and drums.
 O Yudhishthira, the six kinds of articles (viz., gems, animals, lands, robes, female slaves, and gold) and the means of acquiring them (for one's one self) and of destroying them (for injuring the foe), pacification of newly acquired territories, honouring the good, cultivating friendship with the learned, knowledge of the rules in respect of gifts and religious rites such as homa, the touch of auspicious articles, attention to the adornment of the body, the manner of preparing and using food, piety of behaviour, the attainment of prosperity by following in one path, truthfulness of speech, sweetness of speech, observance of acts done on occasions of festivity and social gatherings and those done within the household, the open and secret acts of persons in all places of meeting, the constant supervision of the behaviour of men, the immunity of Brahmanas from punishment, the reasonable infliction of punishment, honours paid to dependants in consideration of kinship and merit, the protection of subjects and the means of extending the kingdom, the counsels that a king who lives in the midst of a dozen of kings, should pursue in respect of the four kinds of foes, the four kinds of allies, and the four kinds of neutrals, the two and seventy acts laid down in medical works about the protection, exercise, and improvements of the body, and the practices of particular countries, tribes, and families, were all duty treated in that work.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विविध दुष्ट आसॆगळु; तन्नन्ने अवलंबिसिरुववरिगॆ वहिसिकॊडबहुदाद कार्यभारगळु; ऎल्लवन्नू शंकिसुवुदु; प्रमादद वर्जनॆ; लभिसदे इरुवुदन्नु पडॆदुकॊळ्ळुवुदु मत्तु अदन्नु वृद्धिगॊळिसुवुदु; वृद्धियादुदन्नु पात्ररिगॆ विधिवत्तागि दानमाडुवुदु; धर्म-अर्थ-कामगळिगॆ मत्तु नाल्कनॆयदागि व्यसनवॊदगिदाग अदन्नु परिहरिसलु संपत्तन्नु विनियोगिसुवुदु इवॆल्लवू ब्रह्मन नीतिशास्त्रदल्लि वर्णितवागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुश्चेष्टितं च विविधं वृत्तिश्चैवानुवर्तिनाम्।  
@@ -1432,6 +1682,11 @@ O Yudhishthira, the six kinds of articles (viz., gems, animals, lands, robes, fe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुश्रेष्ठ! काम-क्रोधगळिंद हुट्टुव हत्तु उग्र व्यसनगळ कुरितु इदरल्लि वर्णिसलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोधजानि तथोग्राणि कामजानि तथैव च।  
@@ -1455,6 +1710,11 @@ O Yudhishthira, the six kinds of articles (viz., gems, animals, lands, robes, fe
 <details><summary>Ganguli</summary>
 
 Virtue, Profit, and Pleasure, and Emancipation, were also described in it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वयंभुवु इदरल्लि आचार्यरु हेळुव बेटॆ, जूजु, मद्यपान, स्त्रीसंग ई नाल्कु कामजन्य व्यसनगळन्नु वर्णिसिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1482,6 +1742,11 @@ Virtue, Profit, and Pleasure, and Emancipation, were also described in it.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये क्रूरवाद मातु, उग्रतॆ, कठिणवागि दंडिसुवुदु, तन्नन्ने दंडिसिकॊळ्ळुवुदु, बंधु-बळगदवरन्नु त्यजिसुवुदु, संपत्तन्नु दूषिसुवुदु – ई आरु क्रोधजन्य व्यसनगळ वर्णनॆयू ब्रह्मन नीतिशास्त्रदल्लिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1511,6 +1776,11 @@ Virtue, Profit, and Pleasure, and Emancipation, were also described in it.
 <details><summary>Ganguli</summary>
 
 The diverse means of acquisition, the desire for diverse kinds of wealth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विविध यंत्रगळू मत्तु अवुगळ क्रियॆगळू इल्लि वर्णितवागिवॆ. शत्रुराष्ट्रवन्नु ध्वंसगॊळिसुवुदु; शत्रुविगॆ आघातवन्नुंटुमाडुवुदु; कट्टडगळ नाश; चैत्य-वृक्षगळन्नु ध्वंसगॊळिसुवुदु; राजभवनवन्नु नाल्कू कडॆगळिंद मुत्तिगॆ हाकुवुदु इवुगळ उपाय-विधानगळ कुरिताद वर्णनॆगळिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1568,6 +1838,13 @@ O giver of profuse presents, the methods of agriculture and other operations tha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+योद्धरल्लि श्रेष्ठ! इदरल्लि मद्दळॆ, नगारि, शंख, भेरि इवुगळन्नु बारिसुव क्रम; आरु द्रव्यगळन्नु[^bmr_12_059_59_10] संपादिसुव मत्तु शत्रुविन ई आरु द्रव्यगळन्नु नाशपडिसुव विधानगळ वर्णनॆयू इदॆ.
+
+[^bmr_12_059_59_10]: मणि, पशु, भूमि, वस्त्र, दास-दासियरु मत्तु सुवर्ण इवुगळे षट् द्रव्यगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पणवानकशङ्खानां भेरीणां च युधिष्ठिर।  
@@ -1594,6 +1871,13 @@ O giver of profuse presents, the methods of agriculture and other operations tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पडॆदुकॊंड राष्ट्रदल्लि शांतिय स्थापनॆ; सत्पुरुषर पूजन; विद्वांसरॊडनॆ एकीभावदिंदिरुवुदु; प्रातःकालदल्लि माडुव होम, मंगल वस्तुगळन्नु मुट्टुवुदु; शरीरद सिंगार; आहारयोजनॆ मत्तु नित्यवू आस्तिक्यभावदिंदिरुवुदु इवुगळ कुरित ज्ञानवू ब्रह्मन नीतिशास्त्रदल्लि दॊरॆयुत्तदॆ. [^bmr_12_059_59_11]
+
+[^bmr_12_059_59_11]: विद्वद्भिरेकीभावश्च दानहोमविधिज्ञता। ऎंब पाठांतरविदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1622,6 +1906,11 @@ O giver of profuse presents, the methods of agriculture and other operations tha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+एकांगियागिद्दरू उन्नतनागुवुदु; उत्सव मत्तु समाजदल्लि आडबेकाद सत्य-मधुर मातु-क्रियॆ इवुगळ उल्लेखवू ब्रह्मन नीतिशास्त्रदल्लिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकेन च यथोत्थेयं सत्यत्वं मधुरा गिरः।  
@@ -1646,6 +1935,11 @@ O giver of profuse presents, the methods of agriculture and other operations tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतशार्दूल! ऎल्ल अधिकारिगळ वृत्तिगळ कुरितु प्रत्यक्षवागली अथवा परोक्षवागली नित्यवू तिळिदुकॊंडु मेल्विचारणॆ माडुवुदर कुरितू ब्रह्मन नीतिशास्त्रदल्लि वर्णनॆयिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1677,6 +1971,11 @@ O giver of profuse presents, the methods of agriculture and other operations tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विप्ररन्नु दंडिसदे इरुवुदु; युक्तिपूर्वकवागि दंडनॆयन्नु नीडुवुदु; अनुयायिगळु, स्वजातियवरु मत्तु गुणवंतर रक्षणॆ इवुगळ कुरितू ब्रह्मन नीतिशास्त्रदल्लि वर्णनॆयिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1712,6 +2011,13 @@ O giver of profuse presents, the methods of agriculture and other operations tha
 <details><summary>Ganguli</summary>
 
 All those means, O tiger among kings, by which men might be prevented from deviating from the path of righteousness and honesty, were all described in it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! पौरर रक्षणॆ; स्वराष्ट्रद अभिवृद्धि; मंडलस्थरागिरुव द्वादशराजिकर[^bmr_12_059_59_12] कुरिताद चिंतॆ; शरीरक्किरुव ऎप्पत्तॆरडु चिकित्सॆगळु; मत्तु देश-जाति-कुलगळ धर्मगळु इवॆल्लवुगळन्नू स्वयंभुवु वर्णिसिद्दानॆ.
+
+[^bmr_12_059_59_12]: हन्नॆरडु राजर समूह. नाल्कु दिक्कुगळल्लियू इरुव नाल्वरु शत्रुराजरु, नाल्वरु मित्रराजरु मत्तु नाल्वरु उदासीनराजरु – ऒट्टु हन्नॆरडु राजरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1771,6 +2077,11 @@ All those means, O tiger among kings, by which men might be prevented from devia
 Having composed that highly beneficial treatise, the divine Lord cheerfully said unto the deities having Indra for their head, those words: 'For the good of the world and for establishing the triple aggregate (viz., Virtue, Profit, and Pleasure), I have composed this science representing the very cheese of speech.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूरिदक्षिण! ई ग्रंथदल्लि धर्म-अर्थ-काम-मोक्षगळन्नु पडॆयुव विविध उपायगळू वर्णितवागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मश्चार्थश्च कामश्च मोक्षश्चात्रानुवर्णिताः ।  
@@ -1799,6 +2110,11 @@ Having composed that highly beneficial treatise, the divine Lord cheerfully said
 <details><summary>Ganguli</summary>
 
 Assisted by chastisement, this science will protect the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदरल्लि मूलकर्मक्रियॆगळु, मायॆयन्नु बळसुवुदु, हरियुव मत्तु निंतनीरिन दूषणॆ इवुगळ कुरिताद वर्णनॆयू इदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1832,6 +2148,11 @@ Assisted by chastisement, this science will protect the world.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजशार्दूल! याव याव उपायगळिंद ई लोकवु सन्मार्गदिंद विचलितवागुवुदिल्लवो आ ऎल्लवन्नू ई नीतिशास्त्रदल्लि वर्णिसलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यैर्यैरुपायैर्लोकस्तु न चलेदार्यवर्त्मनः ।  
@@ -1851,6 +2172,11 @@ Assisted by chastisement, this science will protect the world.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई शुभ शास्त्रवन्नु रचिसि भगवान् प्रभुवु संहृष्टनागि शक्रनन्ने मुंदिट्टुकॊंडिद्द सर्व देवतॆगळिगू हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1878,6 +2204,11 @@ Assisted by chastisement, this science will protect the world.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“लोकद उपकारक्कागि मत्तु त्रिवर्गगळ स्थापनॆगागि सरस्वतियिंद नन्न बुद्धियल्लि ई नवनीतवु प्रकाशगॊंडिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपकाराय लोकस्य त्रिवर्गस्थापनाय च।  
@@ -1903,6 +2234,11 @@ Assisted by chastisement, this science will protect the world.
 Dealing rewards and punishments, this science will operate among men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दंडशास्त्रवन्नु हॊंदिरुव इदु लोकरक्षणॆगॆ कारणवागुत्तदॆ. निग्रह-अनुग्रहगळन्नु वर्णिसुव इदु लोकगळल्लि प्रचलितवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दण्डेन सहिता ह्येषा लोकरक्षणकारिका।  
@@ -1926,6 +2262,11 @@ Dealing rewards and punishments, this science will operate among men.
 <details><summary>Ganguli</summary>
 
 And because men are led (to the acquisition of the objects of their existence) by chastisement, or, in other words, chastisement leads or governs everything, therefore will this science be known in the three worlds as Dandaniti (science of chastisement).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दंडद मूलक लोकवन्नु सन्मार्गदल्लि कॊंडॊय्यबहुदु. मत्तु दंडवे लोकवन्नु सन्मार्गदल्लि कॊंडॊय्युत्तदॆ. दंडनीतियॆंदु करॆयल्पडुव ई नीतिशास्त्रवु मूरु लोकगळन्नू व्यापिसिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1964,6 +2305,17 @@ And because men are led (to the acquisition of the objects of their existence) b
 Containing the essence of all the attributes of the aggregate of six, this science will always be much regarded by all high-souled persons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आरुगुणगळ सारवु इदरल्लिदॆ. महात्मर प्रकार इदर स्थानवु अत्युन्नतवागिदॆ. दंडनीतिय स्पष्टलक्षणगळे इदर महत्त्व.”
+
+युधिष्ठिर! संपूर्ण शिष्टाचारगळॆल्लवू; आगम-पुराण मत्तु महर्षिगळ हुट्टु; तीर्थक्षेत्रगळ वंश, नक्षत्रगळ वंश, चतुराश्रमगळ सकलवू; नाल्कु होत्रगळू, इतिहास-उपवेदगळु मत्तु न्याय इवॆल्लवू इदरल्लि संपूर्णवागि वर्णितगॊंडिवॆ.
+
+तपस्सु, ज्ञान, अहिंसॆ, सत्य, असत्य मत्तु न्याय, वृद्धर सेवॆ, दान, शौच, उत्थान, सर्वभूतानुकंप, इवॆल्लवू इदरल्लि वर्णितवागिवॆ. भुवियल्लि मातनाडलु एनॆल्ल इवॆयो अवॆल्लवू इदरल्लिवॆ.
+
+पांडव! पितामहन ई शास्त्रदल्लि निस्संशयवागियु धर्म-अर्थ-काम-मोक्षगळ कुरिताद ऎल्लवू वर्णितवागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षाड्‌गुण्यगुणसारैषा स्थास्यत्यग्रे महात्मसु ।  
@@ -1987,6 +2339,11 @@ Containing the essence of all the attributes of the aggregate of six, this scien
 <details><summary>Ganguli</summary>
 
 Virtue, Profit, Pleasure, and Salvation have all been treated in it.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलु आ नीतिशास्त्रवन्नु भगवान् शंकर बहुरूप विशालाक्ष शिव स्थाणु उमापतियु प्रतिग्रहिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2013,6 +2370,11 @@ Virtue, Profit, Pleasure, and Salvation have all been treated in it.'
 <details><summary>Ganguli</summary>
 
 After this, the lord of Uma,--the divine and multiform Siva of large eyes, the Source of all blessings, first studied and mastered it. In view, however, of the gradual decrease of the period of life of human beings, the divine Siva abridged that science of grave import compiled by Brahman. The abridgment, called Vaisalakasha, consisting of ten thousand lessons, was then received by Indra devoted to Brahman and endued with great ascetic merit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युगगळ आयस्सु कडिमॆयागुत्तदॆयॆंदु तिळिद भगवान् शिवनु महार्थवुळ्ळ ब्रह्मकृत आ शास्त्रवन्नु संक्षिप्तगॊळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2051,6 +2413,13 @@ After this, the lord of Uma,--the divine and multiform Siva of large eyes, the S
 <details><summary>Ganguli</summary>
 
 The divine Indra also abridged it into a treatise consisting of five thousand lessons and called it Vahudantaka.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशालाक्षवॆंदु करॆयल्पट्ट हत्तु साविर अध्यायगळुळ्ळ अदन्नु महातपस्वि सुब्रह्मण्य इंद्रनु पडॆदुकॊंडनु.
+
+भगवान् पुरंदरनु अदन्नु इन्नू संक्षेपगॊळिसिदनु. अय्या! ऐदु साविर अध्यायगळिद्द अदु बाहुदंतक ऎंदायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2092,6 +2461,11 @@ The divine Indra also abridged it into a treatise consisting of five thousand le
 Afterwards the puissant Vrihaspati, by his intelligence, further abridged the work into a treatise consisting of three thousand lessons and called it Varhaspatya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईश्वर बृहस्पतियु तन्न बुद्धियिंद अदन्नु मूरु साविर अध्यायगळिद्दुदन्नु माडि इन्नू संक्षेपिसिदनु. अदन्नु बार्हस्पत्य ऎंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अध्यायानां सहस्रैस्तु त्रिभिरेव बृहस्पतिः।  
@@ -2117,6 +2491,11 @@ Afterwards the puissant Vrihaspati, by his intelligence, further abridged the wo
 Next, that preceptor of Yoga, of great celebrity, viz., Kavi of immeasurable wisdom, reduced it further into a work of a thousand lessons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ शास्त्रवन्नु योगाचार्य महातपस्वि अमितप्रज्ञ काव्यनु ऒंदु साविर अध्यायगळागि संक्षेपिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अध्यायानां सहस्रेण काव्यः संक्षेपमब्रवीत्।  
@@ -2136,6 +2515,11 @@ Next, that preceptor of Yoga, of great celebrity, viz., Kavi of immeasurable wis
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! हीगॆ लोकदल्लि मनुष्यर आयुः प्रमाणवु कडिमॆयागुत्तिरुवुदन्नु मनगंड महर्षिगळु ब्रह्मरचित नीतिशास्त्रवन्नु लोकहितक्कागि संक्षिप्तगॊळिसुत्ता बंदिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2160,6 +2544,11 @@ Next, that preceptor of Yoga, of great celebrity, viz., Kavi of immeasurable wis
 <details><summary>Ganguli</summary>
 
 In view of the period of men's lives and the general decrease (of everything), great Rishis did thus, for benefiting the world, abridge that science. The gods then, approaching that lord of creatures, viz., Vishnu, said unto him, 'Indicate, O god, that one among mortals who deserves to have superiority over the rest.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ देवतॆगळु प्रजापति विष्णुविन बळिसारि “मनुष्यरल्लि श्रेष्ठनॆनिसिकॊळ्ळलु अर्हनादवनु यारु ऎन्नुवुदन्नु तिळिसिकॊडु!” ऎंदु केळिकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2198,6 +2587,11 @@ In view of the period of men's lives and the general decrease (of everything), g
 The divine and puissant Narayana, reflecting a little, created, by a fiat of his will, a son born of his energy, named Virajas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग भगवान् देव नारायण प्रभुवु स्वल्प हॊत्तु योचिसि तन्न तेजस्सिनिंद विरजसनॆंब मानस पुत्रनन्नु सृष्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः संचिन्त्य भगवान् देवो नारायणः प्रभुः।  
@@ -2225,6 +2619,11 @@ The highly blessed Virajas, however, did not desire sovereignty on earth.
 His mind, O son of Pandu, inclined to a life of renunciation. Virajas had a son named Krittimat. He too renounced pleasure and enjoyment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाभाग! पांडव! आदरॆ विरजसनु भुविय विभुत्ववन्नु बयसलिल्ल. अवन बुद्धियु संन्यासदल्लिये तॊडगिकॊंडित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विरजास्तु महाभागः प्रभुत्वं भुवि नैच्छत।  
@@ -2248,6 +2647,11 @@ His mind, O son of Pandu, inclined to a life of renunciation. Virajas had a son 
 <details><summary>Ganguli</summary>
 
 Krittimat had a son named Kardama.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ कीर्तिमाननॆंब मगनु हुट्टिदनु. आदरॆ अवनू पंचतत्त्वगळिगू अतीतवाद अध्यात्मवन्ने अनुसरिसिदनु. अवन मग कर्दमनू कूड महातपस्सिनल्लिये निरतनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2280,6 +2684,11 @@ Krittimat had a son named Kardama.
 Kardama also practised severe austerities. The lord of creatures, Kardama, begot a son named Ananga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजापति कर्दमन मगन हॆसरु अनंग. अवनु प्रजॆगळ रक्षकनू, साधुवू, दंडनीति विशारदनू आगिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजापतेः कर्दमस्य त्वनङ्गो नाम वै सुतः।  
@@ -2310,6 +2719,11 @@ Kardama also practised severe austerities. The lord of creatures, Kardama, begot
 Ananga became a protector of creatures, pious in behaviour, and fully conversant with the science of chastisement. Ananga begot a son named Ativala, well versed in policy. Obtaining extensive empire after the demise of his sire, he became a slave of his passions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंगन मगनु अतिबलनु. अवनु नीतिशास्त्रदल्लि पारंगतनागिद्दनु. अवनु महीराज्यवन्नु आळिदनु. आदरॆ अवनु इंद्रियगळिगॆ वशनागिबिट्टिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनङ्गपुत्रोऽतिबलो नीतिमानभिगम्य वै ।  
@@ -2333,6 +2747,11 @@ Ananga became a protector of creatures, pious in behaviour, and fully conversant
 <details><summary>Ganguli</summary>
 
 Mrityu, O king, had a daughter born of his mind, named Sunita and celebrated over the three worlds. She was married to Ativala and gave birth to a son named Vena. Vena, a slave of wrath and malice, became unrighteous in his conduct towards all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! मृत्युविगॆ सुनीथा ऎंब हॆसरिन मानस पुत्रियिद्दळु. मूरु लोकगळल्लियू विख्यातळागिद्द अवळु अतिबलन मग वेननिगॆ जन्मवित्तळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2360,6 +2779,11 @@ Mrityu, O king, had a daughter born of his mind, named Sunita and celebrated ove
 The Rishis, those utterers of Brahma, slew him with Kusa blades (as their weapon) inspired with mantras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राग-द्वेषगळ वशक्कॆ सिलुकि, प्रजॆगळल्लि अधर्मवन्नॆसगुत्तिद्द अवनन्नु ब्रह्मवादि ऋषिगळु मंत्रपूत दर्भॆगळिंद संहरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रजासु विधर्माणं रागद्वेषवशानुगम्।  
@@ -2383,6 +2807,11 @@ The Rishis, those utterers of Brahma, slew him with Kusa blades (as their weapon
 <details><summary>Ganguli</summary>
 
 Uttering mantras the while, those Rishis pierced the right thigh of Vena. Thereupon, from that thigh, came out a short-limbed person on earth, resembling a charred brand, with blood-red eyes and black hair.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर ऋषिगळु मंत्रपूर्वकवागि अवन ऎडतॊडॆयन्नु मथिसिदरु. अदरिंद आग भुवियल्लि विकृतनागिद्द कुब्ज पुरुषनॊब्बनु जनिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2410,6 +2839,11 @@ Uttering mantras the while, those Rishis pierced the right thigh of Vena. Thereu
 Those utterers of Brahma said unto him, 'Nishida (sit) here!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुट्ट कल्लिनंतॆ तोरुत्तिद्द, कॆंपुकण्णिन मत्तु कप्पु तलॆगूदलिन अवनिगॆ ब्रह्मवादि ऋषिगळु “कुळितुको!” ऎंदु हेळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दग्धस्थूणाप्रतीकाशो रक्ताक्षः कृष्णमूर्धजः ।  
@@ -2433,6 +2867,11 @@ Those utterers of Brahma said unto him, 'Nishida (sit) here!'
 <details><summary>Ganguli</summary>
 
 From him have sprung the Nishadas, viz., those wicked tribes that have the hills and the forests for their abode, as also those hundreds and thousands of others called Mlechchhas, residing on the Vindhya mountains. The great Rishis then pierced the right arm of Vena.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिंदले पर्वत-वनगळन्नु आश्रयिसिद क्रूर निषादरु मत्तु विंध्याचल निवासिगळाद अन्य नूरारु सहस्रारु म्लेच्छरू हुट्टिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2462,6 +2901,11 @@ Thence sprang a person who was a second Indra in form.
 Clad in mail, armed with scimitars, bows, and arrows, and well-versed in the science of weapons, he was fully acquainted with the Vedas and their branches. All the ordinances of the science of chastisement, O king, (in their embodied forms) came to that best of men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महर्षिगळु पुनः वेनन बलगैयन्नु कडॆदरु. आग अदरिंद इंद्रन रूपवुळ्ळ इन्नॊब्ब पुरुषनु उत्पन्ननादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयोऽस्य दक्षिणं पाणिं ममन्थुस्ते महर्षयः।  
@@ -2481,6 +2925,11 @@ Clad in mail, armed with scimitars, bows, and arrows, and well-versed in the sci
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कवचवन्नु धरिसि, खड्गवन्नु सॊंटक्कॆ कट्टिकॊंडु, धनुस्सु-बाणगळन्नु हिडिदिद्द अवनु वेदवेदांगविदुवू धनुर्वेद पारंगतनू आगिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2507,6 +2956,11 @@ Clad in mail, armed with scimitars, bows, and arrows, and well-versed in the sci
 The son of Vena then, with joined hands, said unto those great Rishis, 'I have attained an understanding that is very keen and that is observant of righteousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ नरोत्तमनन्नु सकल दंडनीतिगळू आश्रयिसिदवु. अनंतर आ वैन्यनु महर्षिगळिगॆ कैमुगिदु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दण्डनीतिः सकला श्रिता राजन् नरोत्तमम्।  
@@ -2526,6 +2980,11 @@ The son of Vena then, with joined hands, said unto those great Rishis, 'I have a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“धर्मार्थगळन्नु काणुव सूक्ष्म बुद्धियु नन्नल्लि प्रादुर्भविसिदॆ. इदरिंद नानु एनु कार्यवन्नु माडबेकु ऎन्नुवुदन्नु यथावत्तागि हेळिरि!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2550,6 +3009,11 @@ The son of Vena then, with joined hands, said unto those great Rishis, 'I have a
 <details><summary>Ganguli</summary>
 
 Tell me in detail what I shall do with it. That useful task which you will be pleased to indicate, I shall accomplish without hesitation.' Thus addressed, the gods that were present there, as also the Rishis, said unto him. 'Do thou fearlessly accomplish all those tasks in which righteousness even resides. Disregarding what is dear and what not so, look upon all creatures with an equal eye.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीवु ननगॆ अर्थसमन्वितवाद याव कार्यद कुरितु हेळुत्तीरो अदन्ने नानु माडुत्तेनॆ. अदर कुरितु विचारिसबेकागिल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2577,6 +3041,11 @@ Tell me in detail what I shall do with it. That useful task which you will be pl
 Castoff at a distance Just and wrath and covetousness and honour, and, always observing the dictates of righteousness, do thou punish with thy own hands the man, whoever he may be, that deviates from the path of duty. Do thou also swear that thou wouldst, in thought, word, and deed, always maintain the religion inculcated on earth by the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग देवतॆगळू परमऋषिगळू अवनिगॆ हेळिदरु: “यावुदरल्लि धर्मवु नियतवागिदॆयो शंकॆयिल्लदे अदरंतॆ नडॆदुको!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमूचुस्तत्र देवास्ते ते चैव परमर्षयः।  
@@ -2602,6 +3071,11 @@ Castoff at a distance Just and wrath and covetousness and honour, and, always ob
 Do thou further swear that thou wouldst fearlessly maintain the duties laid down in the Vedas with the aid of the science of chastisement, and that thou wouldst never act with caprice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रिय-अप्रियवॆंब विचारवन्नु परित्यजिसि, काम-क्रोध मत्तु लोभ-मानगळन्नु दूर बिसुटु सर्व जंतुगळ कुरितू समभावदिंदिरु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रियाप्रिये परित्यज्य समः सर्वेषु जन्तुषु।  
@@ -2622,6 +3096,11 @@ Do thou further swear that thou wouldst fearlessly maintain the duties laid down
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यावागलू धर्मवन्ने काणुव नीनु लोकदल्लि यावुदे मानवनु ई धर्मवन्नु उल्लंघिसि नडॆदुकॊंडरॆ अवनन्नु निन्न बाहुगळिंद निग्रहिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्च धर्मात् प्रविचलेल्लोके कश्चन मानवः।  
@@ -2641,6 +3120,11 @@ Do thou further swear that thou wouldst fearlessly maintain the duties laid down
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लदे ई प्रतिज्ञॆयन्नू कैगॊळ्ळु: “मनस्सु, मातु मत्तु कर्मगळिंद नानु ई भूमियल्लि ब्रह्मविद्यॆयन्नु पालिसुत्तेनॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2673,6 +3157,11 @@ Do thou further swear that thou wouldst fearlessly maintain the duties laid down
 O puissant one, know that Brahmanas are exempt from chastisement, and pledge further that thou wouldst protect the world from an intermixture of castes.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दंडनीतियल्लि धर्मवॆंदु एनु हेळल्पट्टिदॆयो अदन्नु शंकिसदे पालिसुत्तेनॆ. नानु ऎंदू स्व-वशनागुवुदिल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्चात्र धर्मो नित्योक्तो दण्डनीतिव्यपाश्रयः।  
@@ -2697,6 +3186,11 @@ O puissant one, know that Brahmanas are exempt from chastisement, and pledge fur
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! परंतप! “द्विजरन्नु दंडिसुवुदिल्ल मत्तु लोकवन्नु संकरदिंद कापाडुत्तेनॆ!” ऎंदू प्रतिज्ञॆमाडु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2727,6 +3221,11 @@ O puissant one, know that Brahmanas are exempt from chastisement, and pledge fur
 <details><summary>Ganguli</summary>
 
 Thus addressed, Vena's son replied unto the deities headed by the Rishis, saying, 'Those bulls among men, viz., the highly blessed Brahmanas, shall ever be worshipped by me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग वैन्यनु ऋषिगळन्नु मुंदिरिसिकॊंडु इद्द देवतॆगळिगॆ “ब्राह्मणरु मत्तु सुरर्षभ देवतॆगळु नन्न सहायकरागिरबेकु!” ऎंदु केळिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2760,6 +3259,11 @@ Thus addressed, Vena's son replied unto the deities headed by the Rishis, saying
 Those utterers of Brahma then said unto him, 'Let it be so!' Then Sukra, that vast receptacle of Brahma, became his priest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ ब्रह्मवादिगळु वैन्यनिगॆ हागॆये आगलॆंदु हेळलु, ब्रह्ममय निधि शुक्रनु अवन पुरोहितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमस्त्विति वैन्यस्तु तैरुक्तो ब्रह्मवादिभिः।  
@@ -2783,6 +3287,11 @@ Those utterers of Brahma then said unto him, 'Let it be so!' Then Sukra, that va
 <details><summary>Ganguli</summary>
 
 The Valakhilyas became his counsellors, and the Saraswatas his companions. The great and illustrious Rishi Garga became his astrologer.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वालखिल्यरू सारस्वत गणगळू मंत्रिगळादरु. महर्षि भगवान् गर्गनु अवनु ज्योतिषियादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2813,6 +3322,11 @@ The Valakhilyas became his counsellors, and the Saraswatas his companions. The g
 <details><summary>Ganguli</summary>
 
 This high declaration of the Srutis is current among men that Prithu is the eighth from Vishnu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवनु आत्मरल्लि अष्टमनॆंदु नररल्लि प्रख्यातनादनु. अवन मॊदले सूत-मागधरॆंब स्तुतिपाठकरु हुट्टिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2864,6 +3378,11 @@ A little before, the two persons named Suta and Magadha had come into existence.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैन्यनु हळ्ळ-तिट्टुगळिंद कूडिद्द भूमियन्नु समतट्टागि माडिदनॆंदु केळिद्देवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2925,6 +3444,11 @@ Vena's son removed the rocks and rocky masses lying all around, O monarch, with 
 The earth herself, O son of Pandu, in her embodied form, came to him, with a tribute of gems and jewels.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विष्णु, ऋषिगळु, प्रजापतिगळु, ब्राह्मणरु मत्तु विबुधरॊंदिगॆ देव शक्रनु अवनन्नु अभिषेकिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विष्णुना च देवेन शक्रेण विबुधैः सह ॥ ११६ ॥  
@@ -2955,6 +3479,11 @@ The earth herself, O son of Pandu, in her embodied form, came to him, with a tri
 <details><summary>Ganguli</summary>
 
 Ocean, that lord of rivers, and Himavat, the king of mountains, and Sakra, O Yudhishthira, bestowed upon him inexhaustible wealth. The great Meru, that mountain of gold, gave unto him heaps of that precious metal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! साक्षात् पृथ्वि, सरितापति सागर मत्तु अचलोत्तम हिमवानरु अवनिगॆ रत्नगळन्नित्तु सेवॆसल्लिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2992,6 +3521,13 @@ Ocean, that lord of rivers, and Himavat, the king of mountains, and Sakra, O Yud
 The divine Kuvera, borne on the shoulders of human beings, that lord of Yakshas and Rakshasas, gave him wealth enough for gratifying the needs of religion, profit, and pleasure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! शक्रनु अक्षय धनवन्नू, कनक पर्वत स्वयं महामेरुवु चिन्नवन्नू अवनिगॆ नीडिदरु.
+
+यक्ष-राक्षसर ऒडॆय, नरवाहन कुबेरनू कूड अवन धर्म-अर्थ-कामगळन्नु पूरैसुवष्टु धनवन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुक्मं चापि महामेरुः स्वयं कनकपर्वतः।  
@@ -3018,6 +3554,11 @@ The divine Kuvera, borne on the shoulders of human beings, that lord of Yakshas 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! वैन्यनु योचिसिदंतष्टु कुदुरॆगळु, रथगळु, आनॆगळु, मत्तु कोटिगट्टलॆ सैनिकरु आविर्भविसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3049,6 +3590,11 @@ The divine Kuvera, borne on the shoulders of human beings, that lord of Yakshas 
 <details><summary>Ganguli</summary>
 
 Steeds, cars, elephants, and men, by millions, O son of Pandu, started into life as soon as Vena's son thought of them. At that time there was neither decrepitude, nor famine, nor calamity, nor disease (on earth). In consequence of the protection afforded by that king, nobody had any fear from reptiles and thieves or from any other source. When he proceeded to the sea, the waters used to be solidified.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन राज्यभारद रक्षणॆयल्लि यारिगू मुप्पिरलिल्ल. दुर्भिक्षविरलिल्ल. मानसिक मत्तु शारीरिक व्याधिगळिरलिल्ल. सर्पगळिंदागली कळ्ळकाकरिंदागली, मत्तु अन्योन्यरिंदागली यारिगू भयवॆन्नुवुदे इरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3110,6 +3656,11 @@ The mountains gave him way, and his standard was never obstructed anywhere.
 He drew from the earth, as a milcher from a cow, seven and ten kinds of crops for the food of Yakshas, and Rakshasas, and Nagas, and other creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु पृथ्वियिंद हदिनेळु सस्यगळन्नु करॆदनु. यक्ष-राक्षस-नागरिगॆ, अवरवरु बयसिदंथह वस्तुगळन्नु कूड भूमियिंद करॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनेयं पृथिवी दुग्धा सस्यानि दश सप्त च।  
@@ -3133,6 +3684,11 @@ He drew from the earth, as a milcher from a cow, seven and ten kinds of crops fo
 <details><summary>Ganguli</summary>
 
 That high-souled king caused all creatures to regard righteousness as the foremost of all things; and because he gratified all the people, therefore, was he called Rajan (king).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महात्मनु लोकदल्लि धर्मद प्राधान्यतॆयन्नु प्रतिष्ठापिसिदनु. यारु सर्व प्रजॆगळन्नू रंजिसुत्तानॆयो अवनन्ने राजनॆंदु करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3168,6 +3724,13 @@ And because he also healed the wounds of Brahmanas, therefore, he earned the nam
 And because the earth (in his region) became celebrated for the practice of virtue, therefore, she came to be called by many as Prithvi. The eternal Vishnu himself, O Bharata, confirmed his power, telling him, 'No one, O king, shall transcend thee.' The divine Vishnu entered the body of that monarch in consequence of his penances. For this reason, the entire universe offered divine worship unto Prithu, numbered among human gods. O king, thy kingdom should always be protected by the aid of the science of chastisement. Thou shouldst also, by careful observation made through the movements of thy spies, protect it in such a way that no one may be able to injure it. All good acts, O king, lead to the good (of the monarch). The conduct of a king should be regulated by his own intelligence, as also by the opportunities and means that may offer themselves. What other cause is there in consequence of which the multitude live in obedience to one, save the divinity of the monarch? At that time a golden lotus was born from Vishnu's brow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरु नाशगॊळ्ळदंतॆ रक्षिसुववनिगॆ क्षत्रिय ऎंदु हेळुत्तारॆ. इवनिंद धनवुळ्ळंतादुदरिंद साधुगळु इदन्नु पृथ्वि ऎंदु करॆयतॊडगिदरु. [^bmr_12_059_59_13]
+
+[^bmr_12_059_59_13]: धर्मतश्चेयं अर्थात् धर्मद मूलकवागिये ई भूमियन्नु ख्यातिगॊळिसिदुदरिंद ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणानां क्षतत्राणात् ततः क्षत्रिय उच्यते।  
@@ -3192,6 +3755,11 @@ And because the earth (in his region) became celebrated for the practice of virt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“पार्थिव! निन्नन्नु अतिक्रमिसि यारू नडॆदुकॊळ्ळुवुदिल्ल!” ऎंदु स्वयं सनातन विष्णुवे अवनन्नु स्थापिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3223,6 +3791,11 @@ And because the earth (in his region) became celebrated for the practice of virt
 The goddess Sree was born of that lotus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपस्सिनिंद विष्णुवु आ भूमिपनन्नु प्रवेशिसिदनु. नृप! आग इडी जगत्तु देवतॆयो ऎन्नुवंतॆ आ नरदेवनन्नु समस्करिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसा भगवान् विष्णुराविवेश च भूमिपम्।  
@@ -3246,6 +3819,11 @@ The goddess Sree was born of that lotus.
 <details><summary>Ganguli</summary>
 
 She became the spouse of Dharma of great intelligence upon Sree, O son of Pandu, Dharma begot Artha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरेश्वर! नित्यवू चाररन्नु काणुत्ता दंडनीतियिंद सततवू रक्षितवाद अवन आ राज्यवन्नु यारू उल्लंघिसलागुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3274,6 +3852,11 @@ She became the spouse of Dharma of great intelligence upon Sree, O son of Pandu,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महीक्षितनु आत्म मत्तु कर्मगळ मूलक सर्वसमभावदिंद इरबेकु. लोकवु ऒब्बन अधीनदल्लिरबेकादरॆ अवनल्लिरुव दैवगुणगळल्लदे बेरॆ याव कारणविरलु साध्य?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुभं हि कर्म राजेन्द्र शुभत्वायोपकल्पते।  
@@ -3300,6 +3883,11 @@ She became the spouse of Dharma of great intelligence upon Sree, O son of Pandu,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग विष्णुविन ललाटदिंद सुवर्णमय कमलवु उद्भविसितु. अदरिंद धीमत धर्मन पत्नि श्रीयु हुट्टिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3337,6 +3925,11 @@ She became the spouse of Dharma of great intelligence upon Sree, O son of Pandu,
 All the three, viz., Dharma, and Artha and Sree, were established in sovereignty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! धर्मदिंद श्रीयल्लि अर्थवु हुट्टिकॊंडितु. हागॆ राज्यदल्लि धर्म, अर्थ मत्तु श्रीगळु प्रतिष्ठितगॊंडवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रियः सकाशादर्शश्च जातो धर्मेण पाण्डव ॥ १३२ ॥  
@@ -3367,6 +3960,11 @@ All the three, viz., Dharma, and Artha and Sree, were established in sovereignty
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! स्वर्लोकदल्लिद्दवन सुकृतगळु क्षयिसिद नंतर अवनु मेदिनिय मेलॆ दंडनीतिय वशानुगनाद पार्थिवनागि हुट्टुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3399,6 +3997,11 @@ All the three, viz., Dharma, and Artha and Sree, were established in sovereignty
 A person upon the exhaustion of his merit, comes down from heaven to earth, and takes birth as a king conversant with the science of chastisement.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ नरनु भुवियल्लि वैष्णव महत्त्वदिंद संयुक्तनागि बुद्धिसंपन्ननागि विशेष हिरिमॆयन्नू हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महत्त्वेन च संयुक्तो वैष्णवेन नरो भुवि ॥ १३४ ॥  
@@ -3424,6 +4027,11 @@ A person upon the exhaustion of his merit, comes down from heaven to earth, and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळिंद स्थापितनाद राजनन्नु यारू अतिक्रमिसुवुदिल्ल. ऒब्बने वशदल्लि ऎल्लरू इरुत्तारॆ. यारू अवनिगॆ आज्ञॆमाडुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3462,6 +4070,11 @@ A person upon the exhaustion of his merit, comes down from heaven to earth, and 
 Such a person becomes endued with greatness and is really a portion of Vishnu on earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! शुभकर्मगळु शुभपलगळिंदले कूडिरुत्तवॆ. ऎल्लरंतॆ इवन अवयवगळिद्दरू लोकवु अवन मातिनंतॆ नडॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुभं हि कर्म राजेन्द्र शुभत्वायोपकल्पते।  
@@ -3486,6 +4099,11 @@ Such a person becomes endued with greatness and is really a portion of Vishnu on
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन सौम्य मुखवन्नु नोडि, अवनु सौभाग्यशालियू, धनवंतनागियू, रूपवंतनागियू इरुवुदरिंद जनरु अवन वशवर्तियागिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3632,6 +4250,11 @@ Histories and the Vedas and the science of Nyaya were all treated in it, as also
 Worship of persons old in years, gifts, purity of behaviour, readiness for exertion, and compassion towards all creatures, were very fully described in it. There is no doubt in this. Since that time, O monarch, the learned have begun to say that there is no difference between a god and a king. I have now told thee everything about the greatness of kings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! विशांपते! अनंतर जगत्तिनल्लि तिळिदवरु देवतॆगळू मत्तु राजरू समानरु ऎंदु हेळतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो जगति राजेन्द्र सततं शब्दितं बुधैः।  
@@ -3657,6 +4280,11 @@ Worship of persons old in years, gifts, purity of behaviour, readiness for exert
 What other subject is there, O chief of the Bharatas, upon which I shall next have to discourse?"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! राजर महत्वद कुरितु निनगॆ ऎल्लवन्नू अमूलाग्रवागि हेळिद्देनॆ. इदर कुरितु इन्नु एनन्नु हेळबेकु?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते सर्वमाख्यातं महत्त्वं प्रति राजसु।  
@@ -3666,6 +4294,11 @@ What other subject is there, O chief of the Bharatas, upon which I shall next ha
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतश्रेष्ठ! इस प्रकार राजाओंका जो कुछ महत्त्व है, वह सब मैंने सम्पूर्ण रूपसे तुम्हें बता दिया। अब इस विषयमें तुम्हारे लिये और क्या जानना शेष रह गया है?॥१४५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि सूत्राध्याय ऎन्नुव ऐवत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

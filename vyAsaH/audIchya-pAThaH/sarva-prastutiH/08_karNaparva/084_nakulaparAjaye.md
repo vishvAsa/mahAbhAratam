@@ -14,6 +14,11 @@ title_full = "084 धृतराष्ट्रके दस पुत्रो
 
 धृतराष्ट्रके दस पुत्रोंका वध, कर्णका भय और शल्यका समझाना तथा नकुल और वृषसेनका युद्ध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तन्नन्नु आक्रमणिसिद धृतराष्ट्रन १० मक्कळन्नु भीमसेननु संहरिसिदुदु (1-8). धनंजयनन्नु ऎदुरिसॆंदु शल्यनु कर्णनिगॆ सूचिसुवुदु (9-15). वृषसेननु भीमसेननन्नु आक्रमणिसलु नकुलनु अवनन्नु ऎदुरिसिदुदु (16-32). नकुलनु पीडॆगॊळगादुदन्नु नोडि अर्जुननु अवन बॆंबलक्कॆ बंदु वृषसेननन्नु संहरिसिदुदु (33-62).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -29,6 +34,11 @@ title_full = "084 धृतराष्ट्रके दस पुत्रो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! दुःशासननु हतनागलु निन्न हत्तु समरदल्लि पलायनगैयद महाक्रोधविष वीर महारथ मक्कळु महावीर्यदिंद भीमसेननन्नु शरगळिंद मुच्चिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -70,6 +80,11 @@ _संजय कहते हैं—_ राजन्! दुःशासन�
 "Sanjaya said, 'After the slaughter of Duhshasana, O king, ten of thy sons, heroes that never retreated from battle, all of whom were great car-warriors, endued with mighty energy, and filled with the poison of wrath, shrouded Bhima with their shafts. Nishangin, and Kavachin, and Pasin and Dundadhara and Dhanurgraha, and Alolupa, and Saha, and Shanda, and Vatavega and Suvarchasas, these ten, afflicted at the slaughter of their brother, united together and checked the mighty-armed Bhimasena with their shafts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भ्रातृव्यसनदिंद पीडितरागिद्द कवचि, निषंगि, पाशी, दंडधार, धनुर्धर, अलोलुप, शल, संध, वातवेग मत्तु सुवर्चस इवरु ऒट्टागि महाबाहु भीमसेननन्नु मार्गणगळिंद मुत्तिगॆ हाकिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निषङ्गी कवची पाशी दण्डधारो धनुर्ग्रहः ॥ २ ॥  
@@ -105,6 +120,11 @@ _संजय कहते हैं—_ राजन्! दुःशासन�
 Resisted on all sides with their shafts by those great car-warriors, Bhima, with eyes red as fire with fury, looked resplendent like the Destroyer himself in rage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महारथर विशिखगळिंद हीगॆ ऎल्ल कडॆगळिंद तडॆयल्पट्ट भीमनु क्रोधदिंद रक्ताक्षनागि क्रुद्धनाद कालनंतॆये आदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वार्यमाणो विशिखैः समन्तात् तैर्महारथैः ॥ ४ ॥  
@@ -134,6 +154,11 @@ Resisted on all sides with their shafts by those great car-warriors, Bhima, with
 <details><summary>Ganguli</summary>
 
 Partha, however, with ten broad-headed shafts of great impetuosity, equipped with golden wings, despatched to Yama's abode those ten Bharata princes decked with golden bracelets.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रुक्मांगद रुक्मपुंखगळुळ्ळ हत्तु हत्तु महावेगगळुळ्ळ निशित भल्लगळिंद अवरन्नु पार्थनु यमक्षयक्कॆ कळुहिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -167,6 +192,11 @@ Partha, however, with ten broad-headed shafts of great impetuosity, equipped wit
 Upon the fall of those ten heroes, thy army fled away in the very sight of the Suta's son, overwhelmed with the fear of the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वीररु हतरागलु सूतपुत्र मत्तु पांडवरु नोडुत्तिद्दंतॆये भयार्दितवाद निन्न सेनॆयु पलायनगैयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतेषु तेषु वीरेषु प्रदुद्राव बलं तव ॥ ६ ॥  
@@ -196,6 +226,11 @@ Upon the fall of those ten heroes, thy army fled away in the very sight of the S
 <details><summary>Ganguli</summary>
 
 Then, O king, great fear entered the heart of Karna at sight of Bhima's prowess which resembled that of the Destroyer himself unto living creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! आग प्रजॆगळ अंतकनंतिद्द भीमन विक्रांतवन्नु नोडि कर्णनु महारणवन्नु प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -229,6 +264,11 @@ Then, O king, great fear entered the heart of Karna at sight of Bhima's prowess 
 Then Shalya, that ornament of assemblies, understanding the state of Karna's mind from a survey of his features, addressed that chastiser of foes in words suited to the hour, "Do not be grieved, O son of Radha! This deed does not become thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! अवन आकारभाववन्नु तिळिद समितिशोभन शल्यनु इदु सरियाद कालवॆंदु तिळिदु कर्णनिगॆ हेळिदनु: “राधेय! व्यथॆपडबेड! इदु निनगॆ सरिगाणुवुदिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य त्वाकारभावज्ञः शल्यः समितिशोभनः ॥ ८ ॥  
@@ -259,6 +299,11 @@ Then Shalya, that ornament of assemblies, understanding the state of Karna's min
 <details><summary>Ganguli</summary>
 
 Afflicted with the fear of Bhimasena, these kings are all flying away.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेननिंद भयार्दित राजरु इगो ओडिहोगुत्तिद्दारॆ! भ्रातृव्यसनदिंद दुःखितनागि दुर्योधननादरो सम्मूढनागिद्दानॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -297,6 +342,11 @@ Afflicted with the fear of Bhimasena, these kings are all flying away.
 Exceedingly pained by the calamity that has befallen his brother Duhshasana in consequence of his blood having been quaffed by the high-souled Bhima, Duryodhana is stupefied! Kripa and others, and those of the king's brothers that are still alive, with afflicted hearts, their rage quelled by sorrow, are tending Duryodhana, sitting around him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्ण! आ महात्मनु दुःशासनन रक्तवन्नु कुडियलु शोक-कोपगळिंद पीडितनागि, चेतनवन्नु कळॆदुकॊंडु नडुगुत्तिरुव दुर्योधननन्नु कृपने मॊदलादवरु मत्तु अळिदुळिद सहोदररु ऎल्लकडॆगळिंद सुत्तुवरॆदु उपचरिसुत्तिद्दारॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनस्य रुधिरे पीयमाने महात्मना।  
@@ -322,6 +372,11 @@ Exceedingly pained by the calamity that has befallen his brother Duhshasana in c
 <details><summary>Ganguli</summary>
 
 Those heroes, the Pandavas of sure aim, headed by Dhananjaya, are advancing against thee for battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनंजयने मॊदलाद लब्धलक्ष्य शूर पांडवरु निन्नन्ने ऎदुरिसि युद्धमाडलु सिद्धरागिद्दारॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -355,6 +410,11 @@ Those heroes, the Pandavas of sure aim, headed by Dhananjaya, are advancing agai
 For these reasons, O tiger among men, mustering all thy prowess and keeping the duties of a Kshatriya before thy eyes, proceed against Dhananjaya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषशार्दूल! क्षत्रधर्मवन्नु पालिसि महापौरुषविरुव नीनु धनंजयनन्नु ऎदुरिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वं पुरुषशार्दूल पौरुषेण समास्थितः।  
@@ -378,6 +438,11 @@ For these reasons, O tiger among men, mustering all thy prowess and keeping the 
 <details><summary>Ganguli</summary>
 
 The entire burthen (of this battle) has been placed upon thee by the son of Dhritarashtra. O thou of mighty arms, bear that burthen to the best of thy power and might. In victory there will be great fame. In defeat, heaven is certain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धार्तराष्ट्रर सर्व भारवू निन्न मेलॆ समर्पितगॊंडिदॆ! महाबाहो! नीनु यथाशक्तियागि यथाबलवन्नुपयोगिसि युद्धमाडु! जयवादरॆ विपुल कीर्तियु मत्तु पराजितनादरॆ स्वर्गवु निश्चयवागिदॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -412,6 +477,11 @@ The entire burthen (of this battle) has been placed upon thee by the son of Dhri
 There, O son of Radha, thy son, Vrishasena, filled with wrath at sight of the stupefaction that has overwhelmed thee, is rushing towards the Pandavas."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राधेय! संक्रुद्धनाद निन्न मग वृषसेननादरो नीनु मोहसंपन्ननागिरुवुदन्नु नोडि पांडवरन्नु ऎदुरिसि युद्धमाडुत्तिद्दानॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जये स्याद् विपुला कीर्तिर्ध्रुवः स्वर्गः पराजये।  
@@ -442,6 +512,11 @@ There, O son of Radha, thy son, Vrishasena, filled with wrath at sight of the st
 <details><summary>Ganguli</summary>
 
 Hearing these words of Shalya of immeasurable energy, Karna, reflecting, concluded unalterably that fighting had become unavoidable.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमिततेजस्वि शल्यन ई मातन्नु केळि कर्णन हृदयदल्लि युद्धदल्लि सुस्थिरवाद मानुष्यक भाववुंटायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -478,6 +553,11 @@ Hearing these words of Shalya of immeasurable energy, Karna, reflecting, conclud
 Then Vrishasena, filled with wrath, and riding upon his own car, rushed towards that son of Pandu, viz., Vrikodara, who, armed with his mace, resembled the Destroyer himself with his fatal rod and was employed in slaughtering thy troops.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग क्रुद्धनाद वृषसेननु स्वरथदल्लि कुळितु शत्रुगळन्नु कॊल्लुत्तिद्द, दंडवन्नु हिडिद कालनंतॆ कैयल्लि गदॆयन्नु हिडिदु निन्नवरन्नु सदॆबडियुत्तिद्द वृकोदरनन्नु आक्रमणिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः क्रुद्धो वृषसेनोऽभ्यधाव-  
@@ -505,6 +585,11 @@ Then Vrishasena, filled with wrath, and riding upon his own car, rushed towards 
 <details><summary>Ganguli</summary>
 
 That foremost of heroes, Nakula, filled with wrath, rushed at that enemy of theirs, Karna's son, striking him with arrows, like the victorious Maghavat with joyous heart rushing against (the Asura) Jambha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+समरदल्लि प्रहृष्टनागि मुन्नुग्गि बरुत्तिरुव आ अमित्र कर्णन पुत्रनन्नु प्रवीर नकुलनु रोषदिंद कॊंदु गॆल्ललु मघवतनु जंभनन्नु हेगो हागॆ हरित बाणगळिंद तडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -542,6 +627,11 @@ That foremost of heroes, Nakula, filled with wrath, rushed at that enemy of thei
 Then the brave Nakula, with a razor-headed shaft, cut off his enemy's standard decked with gems.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग वीर नकुलनु क्षुरगळिंद अवन बण्णद स्पटिकद ध्वजकंबवन्नु तुंडरिसिदनु. हागेये कर्णात्मजन बण्णद बंगारद पट्टियिंद अलंकृतवागिद्द धनुस्सन्नू तुंडरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो ध्वजं स्फाटिकचित्रकञ्चुकं  
@@ -565,6 +655,13 @@ Then the brave Nakula, with a razor-headed shaft, cut off his enemy's standard d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कूडले कर्णात्मजनु सुशीघ्रवागि इन्नॊंदु धनुस्सन्नु तॆगॆदुकॊंडु पांडवनन्नु आक्रमणिसिदनु. दुःशासनन सेडन्नु तीरिसिकॊळ्ळलु महास्त्रगळन्नु तिळिदिद्द अवनु नकुलनन्नु दिव्य महास्त्रगळिंद प्रहरिसिदनु.
+
+आग क्रुद्धनाद महात्म नकुलनु महा उल्कॆगळसमान शरगळिंद अवनन्नु प्रतियागि हॊडॆदनु. कृतास्त्रनाद कर्णन मगनू कूड अवनन्नु दिवास्त्रगळिंद प्रतियागि प्रहरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -599,6 +696,11 @@ Then the brave Nakula, with a razor-headed shaft, cut off his enemy's standard d
 With a broad-headed arrow, he next cut off the bow also of Karna's son, with a golden belt attached to it. Possessed of mighty weapons, Karna's son then, desirous of showing his regard for Duhshasana, quickly took up another bow, and pierced Nakula, the son of Pandu with many mighty celestial weapons. The high-souled Nakula, then, filled with rage, pierced his antagonist with shafts that resembled large blazing brands. At this Karna's son also, accomplished in weapons, showered celestial weapon upon Nakula. From rage engendered by the strokes of his enemy's weapon, as also from his own resplendence and the energy of his weapons, the son of Karna blazed up like a fire with libations of clarified butter. Indeed, O king, Karna's son then slew with his excellent weapons the beautiful steeds of the delicate Nakula, that were of the Vanayu breed, white in hue, and decked with trappings of gold. Alighting then from his steedless vehicle, and taking up a bright shield decked with golden moons, and armed also with a sword that was blue as the sky, Nakula, frequently jumping up, careered there like a bird.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कर्णन पुत्रनु शीघ्रवागि उत्तम अस्त्रगळिंद वनायुविनल्लि हुट्टिद्द, सुवर्णद बलॆगळिंद अलंकृतगॊंडिद्द सुकुमार नकुलन शुभ्र कुदुरॆगळॆल्लवन्नू संहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शराभिघाताच्च रुषा च राजन्  
@@ -626,6 +728,11 @@ With a broad-headed arrow, he next cut off the bow also of Karna's son, with a g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग नकुलनु अश्वगळु हतगॊंड रथदिंद इळिदु सुंदरवाद ऎंटु चंद्रगळुळ्ळ गुराणियन्नू आकाशसंकाशद खड्गवन्नू हिडिदु पक्षियंतॆ रणरंगदल्लि हाराडतॊडगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -662,6 +769,11 @@ With a broad-headed arrow, he next cut off the bow also of Karna's son, with a g
 Performing diverse beautiful evolutions in the air, the son of Pandu cut off many foremost of men and steeds and elephants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंतरिक्षद विचित्र मार्गगळल्लि संचरिसुत्ता अवनु अनेक कुदुरॆ आनॆगळन्नु तुंडरिसिदनु. अश्वमेधदल्लि शमित्रन प्रहारदिंद पशुगळु हेगो हागॆ अवन खड्गक्कॆ सिलुकिद प्राणिगळु तॊपतॊपनॆ कॆळगॆ बिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽन्तरिक्षे च रथाश्वनागं  
@@ -689,6 +801,11 @@ Performing diverse beautiful evolutions in the air, the son of Pandu cut off man
 <details><summary>Ganguli</summary>
 
 Cut off with that sword, they fell down on the earth like animals cut off in a horse-sacrifice by the person appointed to that duty. 2,000 well-trained heroes, delighting in battle, hailing from diverse realms, well-paid, of sure aim, and their limbs smeared with excellent sandal-paste, were quickly cut off by the single-handed Nakula inspired with desire of victory.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नकुलनॊब्बनिंदले आग शीघ्रवागि विजयेच्छुगळागि उत्तम चंदनगळन्नु लेपिसिकॊंडिद्द ऎरडुसाविर नानादेशद दष्टपुष्ट सत्यसंध युद्धशौंडरु कत्तरिसल्पट्टु कॆळगुरुळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -720,6 +837,11 @@ Cut off with that sword, they fell down on the earth like animals cut off in a h
 Then Karna's son, suddenly advancing with great speed against the rushing Nakula in that battle pierced him from every side with many keen arrows from desire of slaying him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ सेनॆयन्नु कॆळगुरुळिसुत्तिद्द नकुलनन्नु वृषसेननु ऎल्लकडॆगळिंदलू सायकगळिंद हॊडॆदु आक्रमणिसिदनु. हागॆ गायगॊंड नकुलनु कोपदिंद आ वीरनन्नु पृषत्कगळिंद हॊडॆदु गायगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमापतन्तं नकुलं सोऽभिपत्य  
@@ -745,6 +867,11 @@ Then Karna's son, suddenly advancing with great speed against the rushing Nakula
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒब्बने आटवाडुववनंतॆ नकुलनु अनेक पदाति, कुदुरॆ, आनॆ मत्तु रथगळन्नु ध्वंसमाडुत्तिरुवुदन्नु नोडि कर्णपुत्रनु कोपगॊंडु वीर नकुलनन्नु हदिनॆंटु पृषत्कगळिंद प्रहरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -777,6 +904,11 @@ Then Karna's son, suddenly advancing with great speed against the rushing Nakula
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग समरदल्लि कर्णात्मजनन्नु संहरिसलु नरवीर पांडुसुतनु आक्रमणिसलु कर्णपुत्रनु महारणदल्लि नकुलन सहस्रतारॆगळुळ्ळ गुराणियन्नु बाणगळिंद हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -890,6 +1022,11 @@ Then Vrishasena poured showers of keen shafts upon Nakula of great energy as the
 The steedless son of Madri, thus afflicted by Karna's son, sprang upon Bhima's car like a lion springing upon a mountain summit, in the sight of Dhananjaya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग वृषसेननु क्षिप्रवागि ऒंदे धारॆयंतॆ होगुत्तिद्द आरु निशित क्षिप्र शरगळिंद नकुलन अतियाद भारवन्नू हॊरबल्ल, उत्तम कोशदॊळगिद्द शत्रुगळ शरीरवन्नु अपहरिसबल्ल निशित, तीक्ष्ण अलगुळ्ळ घोर सर्पदंतॆ उग्ररूपद खड्गवन्नु तुंडरिसिदनु. पुनः हित्ताळॆय निशित पृषत्कगळिंद अवन ऎदॆगॆ गाढवागि प्रहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं चायसं निशितं तीक्ष्णधारं  
@@ -946,6 +1083,11 @@ The high-souled and heroic Vrishasena then, filled with wrath, poured his arrowy
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णसुतनिंद पीडितनाद, अश्वगळन्नु कळॆदुकॊंडिद्द माद्रीसुत नकुलनु, धनंजयनु नोडुत्तिद्दंतॆये, भीमसेनन रथक्कॆ सिंहवु गिरिशिखरवन्नु एरुवंतॆ हारि एरिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -20,6 +20,11 @@ title_full = "037 माताके शापसे बचनेके लि�
 
 माताके शापसे बचनेके लिये वासुकि आदि नागोंका परस्पर परामर्श
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कद्रुविन शापदिंद तप्पिसिकॊळ्ळलु वासुकियु इतर नागगळॊंदिगॆ समालोचनॆ माडुवुदु (1-5). नागगळ सलहॆगळु (6-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "037 माताके शापसे बचनेके लि�
 "Sauti said, 'That best of snakes, viz., Vasuki, hearing the curse of his mother, reflected how to render it abortive. He held a consultation with all his brothers, Airavata and others, intent upon doing what they deemed best for themselves.'
 
 "And Vasuki said, 'O ye sinless ones, the object of this curse is known to you.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “तायिय शापवन्नु केळिद तक्षणवे पन्नग सत्तम वासुकियु ई शापवु घटिसद हागॆ एनु माडबेकु ऎंदु चिंतिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवनु धर्मपरायण ऐरावतने मॊदलाद तन्न सर्व सहोदररॊडनॆ मंत्रालोचनॆ माडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -112,6 +127,13 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! म�
 It behoveth us to strive to neutralise it. Remedies certainly exist for all curses, but no remedy can avail those cursed by their mother.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुकियु हेळिदनु: “अनघरे! नम्म मेलिरुव शापद कुरितु निमगॆल्ल तिळिदे इदॆ. ई शापदिंद मोक्षवन्नु हॊंदलु प्रयत्नवन्नेनादरू माडबेकु.
+
+ऎल्ल रीतिय शापगळिगॆ विमोचनॆ ऎन्नुवुदु इदॆ ऎंदु तिळिदिद्देवॆ. आदरॆ नागगळे! तायिय अभिशापक्कॆ मोक्षवे इल्लवॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं शापो यथोद्दिष्टो विदितं वस्तथानघाः।  
@@ -142,6 +164,11 @@ _वासुकि बोले—_ निष्पाप नागगण! म�
 <details><summary>Ganguli</summary>
 
 Hearing that this curse hath been uttered in the presence of the Immutable, the Infinite, and the True one, my heart trembleth. Surely, our annihilation hath come. Otherwise why should not the Immutable Lord prevent our mother while uttering the curse?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अव्यय, अप्रमेय, मत्तु सत्यन मुंदॆये ई शापवन्नु उच्छरिसलायितु ऎंदु तिळिदु नन्न हृदयवु नडुगुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -179,6 +206,11 @@ Hearing that this curse hath been uttered in the presence of the Immutable, the 
 Therefore, let us consult today how we may secure the safety of the snakes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नम्मॆल्लर विनाशवु हत्तिरवागुत्तिरबेकु. इल्लवादरॆ आ अव्यय देवनु ई रीति शपिसुवुववळन्नु तडॆयुत्तिद्द.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नूनं सर्वविनाशोऽयमस्माकं समुपागतः ।  
@@ -212,6 +244,11 @@ Therefore, let us consult today how we may secure the safety of the snakes.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आद्दरिंद हॆच्चु काल हरण माडदे सर्व नागगळ ऒळितिन कुरितु मंत्रालोचनॆ माडोण.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -257,6 +294,11 @@ Therefore, let us consult today how we may secure the safety of the snakes.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्पगळ विनाशहेतुवागुव जनमेजयन आ यज्ञवे नडॆयदंतॆ एनन्नादरू माडबेकु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा स यज्ञो न भवेद् यथा वापि पराभवः।  
@@ -294,6 +336,11 @@ Therefore, let us consult today how we may secure the safety of the snakes.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “ई मातुगळन्नु केळि अल्लि नॆरॆदिद्द कद्रुविन मंत्रबुद्धिविशारद मक्कळु तम्म तम्म सूचनॆगळन्नित्तरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्युक्त्वा ततः सर्वे काद्रवेयाः समागताः।  
@@ -326,6 +373,11 @@ Let us not waste time. All of you are wise and discerning. We will consult toget
 "Sauti continued, 'Thus addressed all the offspring of Kadru assembled together, and, wise in counsels, submitted their opinions to one another. One party of the serpents said, 'We should assume the guise of superior Brahmanas, and beseech Janamejaya, saying, 'This (intended) sacrifice of yours ought not to take place.' Other snakes thinking themselves wise, said, 'We should all become his favourite counsellors. He will then certainly ask for our advice in all projects. And we will then give him such advice that the sacrifice may be obstructed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरल्लि ऒब्ब नागनु हेळिदनु: “नावु ब्राह्मण वेष धरिसि जनमेजयनल्लि होगि ई यज्ञवन्नु कैगॊळ्ळबेड ऎंदु बेडिकॊळ्ळोण.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एके तत्राब्रुवन् नागा वयं भूत्वा द्विजर्षभाः।  
@@ -350,6 +402,11 @@ Let us not waste time. All of you are wise and discerning. We will consult toget
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इतर नागगळु, तम्मन्नु तावे पंडितरॆंदु परिगणिसि हेळिदवु: “नावॆल्लरू अवन सुसम्मतिगळन्नीयुव मंत्रिगळागोण.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -382,6 +439,11 @@ Let us not waste time. All of you are wise and discerning. We will consult toget
 The king, the foremost of wise men, thinking us of sterling worth will certainly ask us about his sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवनु सर्व कार्य विषयगळल्लि नम्म सलहॆगळन्नु केळुत्तानॆ. आग बुद्धियन्नु बळसि ई यज्ञवु नडॆयदंतॆ नोडिकॊळ्ळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स नः प्रक्ष्यति सर्वेषु कार्येष्वर्थविनिश्चयम्।  
@@ -406,6 +468,11 @@ The king, the foremost of wise men, thinking us of sterling worth will certainly
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धिवंतरल्लि श्रेष्ठ आ राजनु यज्ञद विषयदल्लि नम्म अभिप्रायगळन्नु केळिये केळुत्तानॆ. आग अदन्नु माडबेड ऎंदु हेळोण.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -435,6 +502,11 @@ The king, the foremost of wise men, thinking us of sterling worth will certainly
 <details><summary>Ganguli</summary>
 
 We will say, 'It must not be!' And pointing to many serious evils in this and the next worlds, we will take care that the sacrifice may not take place.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इहदल्लियू परदल्लियू अदरिंदुंटागुव दारुण दोषगळन्नु तोरिसिकॊडोण. इदर कारण-परिणामगळॆरडन्नू तिळिसि हेळि यज्ञवु नडॆयदंतॆ माडोण.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -468,6 +540,11 @@ We will say, 'It must not be!' And pointing to many serious evils in this and th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा नम्मल्लॊब्ब नागनु राजकार्यहितरत सर्पसत्रद विधानवन्नु तिळिदिरुव, क्रतुविन उपाध्यायनॊब्बनन्नु कच्चि सायिसलि. यज्ञकर्तृवाद अवनु तीरिकॊंडाग यज्ञवु मुंदुवरॆयलारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -504,6 +581,11 @@ We will say, 'It must not be!' And pointing to many serious evils in this and th
 Or, let one of the snakes, approaching, bite the person who, intending the monarch's good, and well-acquainted with the rites of the snake-sacrifice, may be appointed as the sacrificial priest, so that he will die. The sacrificial priest dying, the sacrifice will not be completed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लवादरॆ सर्पसत्रवन्नु तिळिदिरुव मत्तु मुंदॆ अदर ऋत्विजरागबल्ल ऎल्लरन्नू कच्चि सायिसोण. ई रीति नम्म उद्देशवन्नु पूरैसिकॊळ्ळबहुदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये चान्ये सर्पसत्रज्ञा भविष्यन्त्यस्य चर्त्विजः।  
@@ -523,6 +605,11 @@ Or, let one of the snakes, approaching, bite the person who, intending the monar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिये मंत्रालोचनॆयल्लि कुळितिद्द ऒब्ब धर्मात्म नागनु हेळिदनु: “निन्न ई मातुगळु अबुद्धियवु. ब्रह्म हत्यॆ ऒळ्ळॆयदल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -547,6 +634,11 @@ Or, let one of the snakes, approaching, bite the person who, intending the monar
 <details><summary>Ganguli</summary>
 
 We will also bite all those who, acquainted with the rites of the snake-sacrifice, may be appointed Ritwiks of the sacrifice, and by that means attain our object.' Other snakes, more virtuous and kind, said, 'O, this counsel of yours is evil. It is not meet to kill Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सम्यक् सद्धर्मवे व्यसनदल्लिरुववरिगॆ उत्तम शांतिय मूल. अधर्मवु इडी जगत्तन्ने नाशपडिसुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -585,6 +677,11 @@ We will also bite all those who, acquainted with the rites of the snake-sacrific
 In danger, that remedy is proper, which is blessed on the practices of the righteous. Unrighteousness finally destroyeth the world.' Other serpents said, 'We will extinguish the blazing sacrificial fire by ourselves becoming clouds luminous with lightning and pouring down showers.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इतर नागगळु हेळिदवु: “नावॆल्लरू मिंचिनिंद कूडिद कप्पु मोडगळागि जोरागि मळॆसुरिसि यज्ञेश्वरनन्नु आरिसिबिडोण.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपरे त्वब्रुवन् नागाः समिद्धं जातवेदसम्।  
@@ -604,6 +701,11 @@ In danger, that remedy is proper, which is blessed on the practices of the right
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नॊब्ब भुजगोत्तमनु हेळिदनु: “रात्रियल्लि होगि यज्ञद आहुतिगळन्नु तुंबिट्टिद्द पात्रॆगळन्नु कद्दु तरोण. ई रीति अदक्कॆ विघ्नवुंटागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -635,6 +737,11 @@ In danger, that remedy is proper, which is blessed on the practices of the right
 Other snakes, the best of their kind, proposed, 'Going, by night, let us steal away the vessel of Soma juice. That will disturb the rite. Or, at that sacrifice, let the snakes, by hundreds and thousands, bite the people, and spread terror around.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा, नूरारु सहस्रारु नागगळु अल्लिगॆ होगि नॆरॆदिद्द जनरॆल्लरन्नू कच्चि भयोत्पादनॆ माडोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञे वा भुजगास्तस्मिञ्छतशोऽथ सहस्रशः।  
@@ -661,6 +768,11 @@ Other snakes, the best of their kind, proposed, 'Going, by night, let us steal a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा मडियागिद्द आहारवन्नु नागगळ मूत्र मलगळिंद मैलिगॆ माडि आहारवॆल्लवन्नू नाशमाडोण.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा संस्कृतं भोज्यं दूषयन्तु भुजङ्गमाः।  
@@ -685,6 +797,11 @@ Other snakes, the best of their kind, proposed, 'Going, by night, let us steal a
 <details><summary>Ganguli</summary>
 
 Or, let the serpents defile the pure food with their food-defiling urine and dung.' Others said, 'Let us become the king's Ritwiks, and obstruct his sacrifice by saying at the outset, 'Give us the sacrificial fee.' He (the king), being placed in our power, will do whatever we like.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नु कॆलवरु हेळिदरु: “नावॆल्लरू ऋत्विजरागि अवन बळि होगोण. दक्षिणॆयन्नु कॊडु ऎंदु यज्ञदल्लि विघ्नवन्नु उंटुमाडोण. अवनु नम्म वशदल्लिरुवुदरिंद नावु केळिदुदॆल्लवन्नू अवनु माडुवनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -713,6 +830,11 @@ Or, let the serpents defile the pure food with their food-defiling urine and dun
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिद्डवरल्लि इन्नॊब्बनु हेळिदनु: “जलक्रीडॆयल्लि तॊडगिरुवाग राजनन्नु नम्म मनॆगॆ करॆदुकॊंडु होगि बंधनदल्लि इडोण. हीगॆ यज्ञवे नडॆयुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -744,6 +866,11 @@ Or, let the serpents defile the pure food with their food-defiling urine and dun
 <details><summary>Ganguli</summary>
 
 Others there said, 'When the king will sport in the waters, we will carry him to our home and bind him, so that that sacrifice will not take place!' Other serpents who deemed themselves wise, said, 'Approaching the king, let us bite him, so that our object will be accomplished.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि कॆलवु सुकृतकारि नागगळिद्दरु. अवरु हेळिदरु: “तक्षणवे होगि अवनन्नु हिडिदु कच्चिबिडुवुदरिंद ऎल्लवू मुक्तायवागुत्तदॆ. ऒम्मॆ अवनु सत्तनॆंदादरॆ नम्मॆल्लर कष्टगळ मूलवे कडिदु होदंतॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -780,6 +907,11 @@ Others there said, 'When the king will sport in the waters, we will carry him to
 By his death the root of all evil will be torn up. This is the final deliberation of us all, O thou who hearest with thy eyes! Then, do speedily what thou deemest proper.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे नम्म अंतिम सूचनॆ मत्तु इदक्कॆ नम्मॆल्लर सम्मतियिदॆ. राजन्! निन्न ऒप्पिगॆयिद्दरॆ कूडले इदन्नु कार्यगतगॊळिसोण.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा नो नैष्ठिकी बुद्धिः सर्वेषामीक्षणश्रवः।  
@@ -810,6 +942,11 @@ By his death the root of all evil will be torn up. This is the final deliberatio
 Having said this, they looked intently at Vasuki, that best of snakes. And Vasuki also, after reflecting, answered saying, 'Ye snakes, this final determination of you doth not seem worthy of adoption.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि अवरॆल्लरू पन्नगेश्वर वासुकियत्त नोडिदरु. वासुकियादरू स्वल्प हॊत्तु योचिसि आ भुजंगरिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा समुदैक्षन्त वासुकिं पन्नगोत्तमम्।  
@@ -833,6 +970,11 @@ Having said this, they looked intently at Vasuki, that best of snakes. And Vasuk
 <details><summary>Ganguli</summary>
 
 The advice of you all is not to my liking. What shall I say which would be for your good?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भुजंगमरे! निम्म अंतिम सलहॆयु कार्यगतगॊळिसलु योग्यवादुदल्ल. पन्नगगळल्लि यार उपायवू ननगॆ इष्टवागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -923,6 +1065,11 @@ That must be done by me which would be to your weal. It is this that makes me so
 So ends the thirty-seventh section in the Astika Parva of the Adi Parva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निम्मॆल्लर ऒळितिगागि ईग माडलिक्कादरू एनिदॆ? इदे नन्नन्नु चिंतॆगॊळपडिसुत्तिदॆ. उळ्ळॆयदादरू नन्नदे कॆट्टद्दादरू नन्नदे.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया हीदं विधातव्यं भवतां यद्धितं भवेत्।  
@@ -932,6 +1079,11 @@ So ends the thirty-seventh section in the Astika Parva of the Adi Parva.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘मुझे वही काम करना है, जिसमें तुम-लोगोंका वास्तविक हित हो। इसीलिये मैं अधिक चिन्तित हूँ; क्योंकि तुम सबमें बड़ा होनेके कारण गुण और दोषका सारा उत्तरदायित्व मुझपर ही है’॥३४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि वासुक्यादिमंत्रण ऎन्नुव मूवत्त्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

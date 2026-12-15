@@ -22,6 +22,11 @@ title_full = "027 अर्जुनका अनेक पर्वतीय �
 
 अर्जुनका अनेक पर्वतीय देशोंपर विजय पाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननु उत्तरदल्लिद्द इतर राजरन्नु सोलिसिद्दु (1-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +79,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And having conquered all the mountains and the kings that reigned there, and bringing them under his sway, he exacted tributes from all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवनन्नु जयिसिद महाबाहु कुंतीपुत्र धनंजयनु धनदनु पालिसुव उत्तर दिशॆयल्लि हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं विजित्य महाबाहुः कुन्तीपुत्रो धनंजयः।  
@@ -93,6 +103,11 @@ And having conquered all the mountains and the kings that reigned there, and bri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ कौंतेयनु ऒळगिन पर्वतगळन्नु, हॊरगिन पर्वतप्रदेशगळन्नु मत्तु मेलिन पर्वतगळन्नु जयिसिदनु. आ ऎल्ल पर्वतगळन्नू गॆद्दु अल्लिय नराधिपरॆल्लरन्नू तन्न वशदल्लि पडॆदुकॊंडु अवर संपत्तुगळन्नॆल्लवन्नू तन्नदागिसिकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +160,11 @@ And having conquered all the mountains and the kings that reigned there, and bri
 And winning the affections of those kings and uniting himself with them, he next marched, O king, against Vrihanta, the king of Uluka, making this earth tremble with the sound of his drums, the clatter of his chariot-wheels, and the roar of the elephants in his train.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ ऎल्ल नृपरन्नॊडगूडि कुलूतवासि राज बृहंतन मेलॆ भूमियन्नु नडुगिसुव मृदंग वाद्यगळिंद, रथगळ ध्वनियिंद, अनॆगळ निनाददिंद कूडि आक्रमण माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैरेव सहितः सर्वैरनुरज्य च तान् नृपान्।  
@@ -190,6 +210,11 @@ And winning the affections of those kings and uniting himself with them, he next
 Vrihanta, however, quickly coming out of his city followed by his army consisting of four kinds of troops, gave battle to Falguna (Arjuna).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग तरुण बृहंतनु चतुरंग बलदॊंदिगॆ नगरद हॊरबंदु पांडवनॊंदिगॆ युद्ध माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो बृहन्तस्त्वरितो बलेन चतुरङ्गिणा।  
@@ -213,6 +238,11 @@ Vrihanta, however, quickly coming out of his city followed by his army consistin
 <details><summary>Ganguli (vv. 8–9)</summary>
 
 And the fight that took place between Vrihanta and Dhananjaya was terrible. It so happened that Vrihanta was unable to bear the prowess of the son of Pandu. Then that invincible king of the mountainous region regarding the son of Kunti irresistible, approached him with all his wealth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनंजय बृहंतर मध्यॆ महा काळगवे नडॆयितु. आदरॆ बृहंतनु पांडवन विक्रमवन्नु ऎदुरिसलु अशक्तनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -240,6 +270,11 @@ And the fight that took place between Vrihanta and Dhananjaya was terrible. It s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेयनन्नु सोलिसलिक्कागुवुदिल्ल ऎंदु तिळिद आ पर्वतेश्वरनु तन्न सर्व संपत्तन्नू तंदॊप्पिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽविषह्यतमं मत्वा कौन्तेयं पर्वतेश्वरः।  
@@ -265,6 +300,11 @@ And the fight that took place between Vrihanta and Dhananjaya was terrible. It s
 Arjuna snatched out the kingdom from Vrihanta, but having made peace with him marched, accompanied by that king, against Senavindu whom he soon expelled from his kingdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ राज्यवन्नु पडॆदु कुलूतनॊंदिगॆ हॊरटु, सेनाबिंदुवन्नु अवन राज्यभ्रष्टनन्नागि माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तद्राज्यमवस्थाप्य उलूकसहितो ययौ।  
@@ -288,6 +328,11 @@ Arjuna snatched out the kingdom from Vrihanta, but having made peace with him ma
 <details><summary>Ganguli (vv. 11–12)</summary>
 
 After this he subjugated Modapura, Vamadeva, Sudaman, Susankula, the Northern Ulukas, and the kings of those countries and peoples.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु मोदापुर, वामदेव, सुदामरॊडनॆ उत्तर कुलूतद सर्व राजकुलगळन्नु तन्नदागिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -316,6 +361,11 @@ After this he subjugated Modapura, Vamadeva, Sudaman, Susankula, the Northern Ul
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! धर्मराजन शासनदंतॆ अल्लिये तंगि धनंजयनु तन्न सेनॆयिंद ऐदु देशगळन्नु गॆद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रस्थः पुरुषैरेव धर्मराजस्य शासनात्।  
@@ -341,6 +391,11 @@ After this he subjugated Modapura, Vamadeva, Sudaman, Susankula, the Northern Ul
 Hereafter at the command of Yudhishthira, O monarch, Arjuna, did not move from the city of Senavindu but sent his troops only and brought under his sway those five countries and peoples. For Arjuna, having arrived at Devaprastha, the city of Senavindu, took up his quarters there with his army consisting of four kinds of forces.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सेनबिंदुविन महा पुर दिवःप्रस्थवन्नु तलुपि आ प्रभुवु अदन्ने तन्न चतुरंगबलद तंगुदाणवन्नागि माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स देवप्रस्थमासाद्य सेनाबिन्दोः पुरं प्रति।  
@@ -364,6 +419,11 @@ Hereafter at the command of Yudhishthira, O monarch, Arjuna, did not move from t
 <details><summary>Ganguli (vv. 14–15)</summary>
 
 Thence, surrounded by the kings and the peoples he had subjugated, the hero marched against king Viswagaswa--that bull of Puru's race. Having vanquished in battle the brave mountaineers, who were all great warriors, the son of Pandu, O king, then occupied with the help of his troops, the town protected by the Puru king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवरॆल्लरिंद परिवृतनागि  आ महातेजस्वि पुरुषर्षभनु नराधिप पौरव विश्वगश्वनल्लिगॆ होगि शूर महारथि पर्वत जनरन्नु तन्न ध्वजयुक्त सेनॆयिंद गॆद्दु पौरवरक्षित पुरवन्नु गॆद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -417,6 +477,11 @@ Thence, surrounded by the kings and the peoples he had subjugated, the hero marc
 Having vanquished in battle the Puru king, as also the robber tribes, of the mountains, the son of Pandu brought under his sway the seven tribes called Utsava-sanketa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पौरवनन्नु सोलिसिद नंतर पांडवनु पर्वतवासि एळु दस्युगण उत्सवसंकेतकरन्नु गॆद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौरवं युधि निर्जित्य दस्यून् पर्वतवासिनः।  
@@ -445,6 +510,11 @@ Having vanquished in battle the Puru king, as also the robber tribes, of the mou
 <details><summary>Ganguli</summary>
 
 That bull of the Kshatriya race then defeated the brave Kshatriyas of Kashmira and also king Lohita along with ten minor chiefs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर क्षत्रियर्षभनु अवर हत्तु मंडलगळॊंदिगॆ वीर काश्मीरक मत्तु लोहित क्षत्रियरन्नु जयिसिदनु. राजन्! हागॆये त्रिगर्तरन्नु, दार्वरन्नु, कोकनदरन्नु मत्तु इन्नू अवनॊंदिगॆ होराडिद बहळ क्षत्रियरॆल्लरन्नू कौंतेयनु गॆद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -502,6 +572,11 @@ Then the Trigartas, the Daravas, the Kokonadas, and various other Kshatriyas, O 
 That Prince of the Kuru race then took the delightful town of Avisari, and then brought under his sway Rochamana ruling in Uraga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदननु रम्य नगरि अभिसारियन्नु मुत्ति, उरशवासि रोचमाननन्नु रणदल्लि गॆद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिसारीं ततो रम्यां विजिग्ये कुरुनन्दनः।  
@@ -532,6 +607,11 @@ That Prince of the Kuru race then took the delightful town of Avisari, and then 
 Then the son of Indra (Arjuna), putting forth his might, pressed the delightful town of Singhapura that was well-protected with various weapons.
 
 Then Arjuna, that bull amongst the son of Pandu, at the head of all his troops, fiercely attacked the regions called Suhma and Sumala.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर पाकशासनियु चित्रायुधनिंद सुरक्षित रम्य सिंहपुरवन्नु तन्न अति दॊड्ड बलदिंद गॆद्दनु. नंतर किरीटी पांडवर्षभ कुरुनंदननु तन्न सर्व सैन्यदिंद सुह्मरु मत्तु चोलरन्नु गॆद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -591,6 +671,11 @@ Then Arjuna, that bull amongst the son of Pandu, at the head of all his troops, 
 Then the son of Indra, endued with great prowess, after pressing them with great force, brought the Valhikas always difficult of being vanquished, under his sway.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर परमविक्रांत कुरुनंदननु दुरासद बाह्लीकरन्नु तन्न महा शक्तियॊंदिगॆ वशमाडिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः परमविक्रान्तो बाह्लीकान् पाकशासनिः।  
@@ -614,6 +699,11 @@ Then the son of Indra, endued with great prowess, after pressing them with great
 <details><summary>Ganguli (vv. 23–24)</summary>
 
 Then Falguna, the son of Pandu, taking with him a select force, defeated the Daradas along with the Kambojas. Then the exalted son of Indra vanquished the robber tribes that dwelt in the north-eastern frontier and those also that dwelt in the woods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पाकशासनि पांडवनु अवर बलवन्नु कित्तुकॊंडु कडिमॆयिद्दिद्द संपन्मूलगळन्नु अल्लिये बिट्टु दरदरॊंदिगॆ कांबोजरन्नु जयिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -641,6 +731,11 @@ Then Falguna, the son of Pandu, taking with him a select force, defeated the Dar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रन मग प्रभुवु पूर्वोत्तर दिक्किनल्लि वासिसुव दस्युगळन्नु मत्तु वनगळल्लि वासिसुत्तिरुववरन्नु सोलिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -678,6 +773,11 @@ Then Falguna, the son of Pandu, taking with him a select force, defeated the Dar
 And, O great king, the son of Indra also subjugated the allied tribes of the Lohas, the eastern Kambojas, and northern Rishikas. And the battle with the Rishikas was fierce in the extreme.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! अनंतर पाकशासनियु लोहरन्नु, मेलिन कांबोजरन्नु, मत्तु उत्तरद ऋषिकरन्नु ऒट्टिगे गॆद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोहान् परमकाम्बोजानृषिकानुत्तरानपि ।  
@@ -709,6 +809,11 @@ And, O great king, the son of Indra also subjugated the allied tribes of the Loh
 Indeed, the fight that took place between them and the son of Pritha was equal to that between the gods and the Asuras in which Taraka (the wife of Vrihaspati) had become the cause of so much slaughter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिकदल्लि मेलिन ऋषिकरु मत्तु पार्थन नडुवॆ नडॆद युद्धवु तारकनॊंदिगॆ नडॆद युद्धदंतॆ अति भयंकरवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिकेष्वपि संग्रामो बभूवातिभयंकरः ।  
@@ -738,6 +843,11 @@ Indeed, the fight that took place between them and the son of Pritha was equal t
 <details><summary>Ganguli (vv. 27–28)</summary>
 
 And defeating, O king, the Rishikas in the field of battle, Arjuna took from them as tribute eight horses that were of the colour of the parrot's breast, as also other horses of the hues of the peacock, born in northern and other climes and endued with high speed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! रणदल्लि ऋषिकरन्नु जयिसिद नंतर अवनु गिळिय हॊट्टॆय बण्णद ऎंटु मत्तु नविलिन बण्णद इन्नू इतर कुदुरॆगळन्नु वशपडिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -790,6 +900,11 @@ And defeating, O king, the Rishikas in the field of battle, Arjuna took from the
 At last having conquered all the Himalayas and the Nishkuta mountains, that bull among men, arriving at the White mountains, encamped on its breast."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निष्कुटदॊंदिगॆ हिमवत्पर्वतवन्नु संग्रामदल्लि गॆद्दु पुरुषर्षभनु श्वेतपर्ववन्नु सेरि अल्लि बीडु बिट्टनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विनिर्जित्य संग्रामे हिमवन्तं सनिष्कुटम्।  
@@ -799,6 +914,11 @@ At last having conquered all the Himalayas and the Nishkuta mountains, that bull
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इसके बाद पुरुषोत्तम अर्जुन संग्राममें हिमवान् और निष्कुट प्रदेशके अधिपतियोंको जीतकर धवलगिरिपर आये और वहीं सेनाका पड़ाव डाला॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि दिग्विजयपर्वदल्लि अर्जुनदिग्विजयदल्लि नानादेशजय ऎन्नुव इप्पत्त्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

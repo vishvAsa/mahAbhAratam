@@ -14,6 +14,11 @@ title_full = "219 बृहस्पतिकी संततिका वर्
 
 बृहस्पतिकी संततिका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अग्निगळ वर्णनॆयु मुंदुवरॆदुदु (1-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,13 @@ title_full = "219 बृहस्पतिकी संततिका वर्
 <details><summary>Ganguli</summary>
 
 "Markandeya continued, 'Vrishaspati had a wife (called Tara) belonging to the lunar world. By her, he had six sons partaking of the energy of fire, and one daughter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “बृहस्पतिय भार्यॆ यशस्विनी चंद्रमसी[^bmr_03_209_209_1]. अवळु आरु पुण्य अग्निगळिगू मत्तु ओर्व पुत्रिगू जन्मवित्तळु.
+
+[^bmr_03_209_209_1]: चंद्रन कांतियिंद कूडिद्द तारा.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +76,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 The fire in whose honour oblations of clarified butter are offered at the Paurnamasya and other sacrifices, was a son of Vrishaspati called Sanju; he was of great ascetic merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तुप्पद हविस्सिन मॊदल आहुतियन्नागि याव अग्नियल्लि हाकुत्तारो आ अग्नियु बृहस्पतिय महाप्रभॆयुळ्ळ शम्यु ऎंब हॆसरिन पुत्र.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहुतिष्वेव यस्याग्नेर्हविषाद्यं विधीयते ।  
@@ -92,6 +109,13 @@ The fire in whose honour oblations of clarified butter are offered at the Paurna
 <details><summary>Ganguli</summary>
 
 At the Chaturmasya (four-monthly) and Aswamedha (horse) sacrifices, animals are offered first in his honour, and this powerful fire is indicated by numerous flames.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चातुर्मासद[^bmr_03_209_209_2] इष्टियल्लि मत्तु अश्वमेधदल्लि मॊदल पशुवन्नु अनेक ज्वालॆगळागि उरियुव ई महावीर्यनल्लि मात्र आहुतियन्नागि हाकुत्तारॆ.
+
+[^bmr_03_209_209_2]: वैश्वदेव-वरुणप्रघास-साकमेध-शुनासीरियगळॆंब चातुर्मास्यज्ञ
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -125,6 +149,11 @@ At the Chaturmasya (four-monthly) and Aswamedha (horse) sacrifices, animals are 
 Sanju's wife was called Satya, she was of matchless beauty and she sprang from Dharma (righteousness) for the sake of truth. The blazing fire was his son, and he had three daughters of great religious merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शम्यन अप्रतिम भार्यॆयु सत्य. सत्यॆयु धर्मन मगळु. आ अग्निगॆ उरियुत्तिरुव ओर्व मग मत्तु मूरु सुव्रत कन्यॆयरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शंयोरप्रतिमा भार्या सत्या सत्याथ धर्मजा।  
@@ -155,6 +184,11 @@ Sanju's wife was called Satya, she was of matchless beauty and she sprang from D
 The fire which is honoured with the first oblations at sacrifices is his first son called Bharadwaja.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अध्वरदल्लि प्रथम आज्यभागदल्लि पूजितनागुव अग्नि भरद्वाजनन्नु अवन प्रथम पुत्रनॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रथमेनाज्यभागेन पूज्यते योऽग्निरध्वरे ।  
@@ -179,6 +213,11 @@ The fire which is honoured with the first oblations at sacrifices is his first s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल पूर्णिमॆगळल्लि स्रुवद मूलक तुप्पद हविस्सन्नु हाकुव भरत ऎंब हॆसरिन अग्नियु शम्युविन ऎरडनॆय मग.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -208,6 +247,13 @@ The fire which is honoured with the first oblations at sacrifices is his first s
 <details><summary>Ganguli</summary>
 
 The second son of Sanju is called Bharata in whose honour oblations of clarified butter are offered with the sacrificial ladle (called Sruk) at all the full moon (Paurnamasaya) sacrifices. Beside these, three sons of whom Bharata is the senior, he had a son named Bharata and a daughter called Bharati.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतनिगॆ मूरुकन्यॆयरिद्दरु[^bmr_03_209_209_3], अवरन्नु मदुवॆमाडिकॊट्टनु. अवनिगॆ भरतनॆंब मगनू भरती ऎन्नुव मगळू इद्दरु.
+
+[^bmr_03_209_209_3]: भरतनिगॆ मूवरु पत्नियरिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -240,6 +286,13 @@ The second son of Sanju is called Bharata in whose honour oblations of clarified
 The Bharata fire is the son of Prajapati Bharata Agni (fire). And, O ornament of Bharata's race, because he is greatly honoured, he is also called the great.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! पावक भरतनु अग्नि प्रजापतिय मगनु. जोरागि उरियुत्तिरुवाग अवनु तुंबा अहितनागिरुत्तानॆ[^bmr_03_209_209_4].
+
+[^bmr_03_209_209_4]: यज्ञदल्लि ई भरताग्नियन्नु हॊत्तिरुवुदे प्राजापताग्नि. ई अग्नियु महाफलवन्नु कॊडुववनाद्दरिंद इवनन्नु ‘महान्’ ऎंदू करॆयुवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भरतो भरतस्याग्नेः पावकस्तु प्रजापतेः।  
@@ -268,6 +321,11 @@ The Bharata fire is the son of Prajapati Bharata Agni (fire). And, O ornament of
 <details><summary>Ganguli</summary>
 
 Vira is Bharadwaja's wife; she gave birth to Vira. It is said by the Brahmanas that he is worshipped like Soma (with the same hymns) with offerings of clarified butter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरद्वाजन पत्नियु वीरा मत्तु मगनु वीर. इवनिगॆ आज्यदल्लि सोमनष्टे पूजॆयागुत्तदॆ ऎंदु ब्राह्मणरु हेळुत्तारॆ, आदरॆ मॆल्लगॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -300,6 +358,11 @@ Vira is Bharadwaja's wife; she gave birth to Vira. It is said by the Brahmanas t
 <details><summary>Ganguli</summary>
 
 He is joined with Soma in the secondary oblation of clarified butter and is also called Rathaprabhu, Rathadhwana and Kumbhareta.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सोमदॊंदिगॆ यजिसुव ई ऎरडनॆय हविस्सन्नु रथप्रभु, रथध्वान मत्तु कुंभरेता ऎंदू करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -338,6 +401,11 @@ He is joined with Soma in the secondary oblation of clarified butter and is also
 He begot a son named Siddhi by his wife Sarayu, and enveloped the sun with his splendour and from being the presiding genius of the fire sacrifice he is ever mentioned in the hymns in praise of fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु सरयूविनल्लि सिद्धियन्नु हुट्टिसिदनु मत्तु तन्न प्रभॆयिंद सूर्यन प्रभॆयन्नु कुंदिसिदनु. अवने अग्नियन्नु तंद ऎंदु नित्यवू आवाहनगळल्लि हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरय्वां जनयत् सिद्धिं भानुं भाभिः समावृणोत्।  
@@ -374,6 +442,13 @@ He begot a son named Siddhi by his wife Sarayu, and enveloped the sun with his s
 And the fire Nischyavana praises the earth only; he never suffers in reputation, splendour and prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यशस्सु, वर्चस्सु मत्तु श्रियल्लि नित्यवू कडिमॆयागद निश्च्यवन ऎंब हॆसरिन अग्नियु सदा पृथ्वियन्नु स्तुतिसुत्तिरुत्तानॆ[^bmr_03_209_209_5].
+
+[^bmr_03_209_209_5]: भूदेविगॆ अर्पिसबेकाद आहुतियन्नु निश्च्यवनाग्निय मूलक अर्पिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु न च्यवते नित्यं यशसा वर्चसा श्रिया।  
@@ -406,6 +481,11 @@ And the fire Nischyavana praises the earth only; he never suffers in reputation,
 The sinless fire Satya blazing with pure flame is his son. He is free from all taint and is not defiled by sin, and is the regulator of time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पापविल्लद, कल्मषगळिंद मुक्तनाद, विशुद्धनाद, ज्वालॆगळल्लि उरियुत्तिरुव विपाप अग्नियु अवन मग. समयकर्मगळल्लि सत्यनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विपाप्मा कलुषैर्मुक्तो विशुद्धश्चार्चिषा ज्वलन्।  
@@ -434,6 +514,11 @@ The sinless fire Satya blazing with pure flame is his son. He is free from all t
 <details><summary>Ganguli</summary>
 
 That fire has another name Nishkriti, because he accomplished the Nishkriti (relief) of all blatant creatures here. When properly worshipped he vouchsafes good fortune.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आक्रोशपडुत्तिरुव भूतगळन्नु यारु निष्कृतिगॊळिसुत्तानो अवने निष्कृति ऎंब हॆसरिन अग्नि. अवनन्नु सेविसिदरॆ शोभिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -466,6 +551,11 @@ That fire has another name Nishkriti, because he accomplished the Nishkriti (rel
 His son is called Swana, who is the generator of all diseases; he inflicts severe sufferings on people for which they cry aloud, and moves in the intelligence of the whole universe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदनॆयिंद आर्तराद जनरु यावुदरिंद स्वयं परितपिसुत्तारो अदे स्वन ऎंब हॆसरिन अवन पुत्र. अवनु नोवन्नुंटुमाडुववनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुकूजन्ति येनेह वेदनार्ताः स्वयं जनाः।  
@@ -496,6 +586,11 @@ His son is called Swana, who is the generator of all diseases; he inflicts sever
 And the other fire (Vrihaspati's third son) is called Viswajit by men of spiritual wisdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदु विश्वद जगत्तिन बुद्धियन्नु आक्रमिसि निंतिदॆयो आ पावकनन्नु आध्यात्मवन्नु तिळिदवरु विश्वजित ऎंब हॆसरिनिंद करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु विश्वस्य जगतो बुद्धिमाक्रम्य तिष्ठति।  
@@ -524,6 +619,11 @@ And the other fire (Vrihaspati's third son) is called Viswajit by men of spiritu
 <details><summary>Ganguli</summary>
 
 The fire, which is known as the internal heat by which the food of all creatures is digested, is the fourth son of Vrihaspati known through all the worlds, O Bharata, by the name of Viswabhuk.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! देहद करुळुगळल्लिद्दुकॊंडु तिन्नुव आहारवन्नु पचनमाडुव, सर्वलोकद यज्ञगळल्लिरुव अंतराग्निय हॆसरु विश्वभुक्.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -560,6 +660,11 @@ The fire, which is known as the internal heat by which the food of all creatures
 <details><summary>Ganguli</summary>
 
 He is self-restrained, of great religious merit, and is a Brahmacharin and he is worshipped by Brahmanas at the Paka-sacrifices. The sacred river Gomati was his wife and by her all religious-minded men perform their rites.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पाकयज्ञगळल्लि ब्राह्मणरु पूजिसुव ई ब्रह्मचारी, नियतात्म, सततवू विपुलव्रतनागिरुव पावकनु गोपति ऎंब हॆसरिनिंद प्रख्यातनागिद्दानॆ. इवनिगॆ नदियॊंदिगॆ प्रीतियायितु. अवनिंद कर्म कर्तृगळ ऎल्ल कर्मगळू नडॆयुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -622,6 +727,11 @@ And that terrible water-drinking sea fire called Vadava is the fifth son of Vrih
 This Brahmic fire has a tendency to move upwards and hence it is called Urdhvabhag, and is seated in the vital air called Prana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परमदारुणवाद, वडवामुखनाद, नीरन्नु कुडियुव, मेल्मुखवागिरुववन हॆसरु ऊर्ध्वभाम. ई ऋषियु प्राणदल्लिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वडवाग्निः पिबत्यम्भो योऽसौ परमदारुणः।  
@@ -650,6 +760,11 @@ This Brahmic fire has a tendency to move upwards and hence it is called Urdhvabh
 <details><summary>Ganguli</summary>
 
 The sixth son is called the great Swishtakrit; for by him oblations became swishta (su, excellently, and ishta, offered) and the udagdhara oblation is always made in his honour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनॆय उत्तर द्वारदल्लि नित्यवू उरियुत्तिरुव, यावुदरिंद बॆण्णॆयु तुप्पवागुत्तदॆयो अदन्नु स्विष्टकृत् ऎंदु करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -681,6 +796,11 @@ The sixth son is called the great Swishtakrit; for by him oblations became swish
 <details><summary>Ganguli</summary>
 
 And when all creatures are claimed, the fire called Manyauti becomes filled with fury. This inexorably terrible and highly irascible fire is the daughter of Vrihaspati, and is known as Swaha and is present in all matter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रशांतरागिरुववरल्लि सिट्टिन अग्नियागुववळु, क्रोधद रसवन्नु हुट्टिसुववळु इवन मगळु स्वाहा ऎन्नुववळु. दारुणळू, क्रूरळू आद इवळु सर्वभूतगळल्लि नॆलॆमाडिरुत्ताळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -720,6 +840,11 @@ And when all creatures are claimed, the fire called Manyauti becomes filled with
 (By the respective influence of the three qualities of sattwa, rajas and tamas, Swaha had three sons). By reason of the first she had a son who was equalled by none in heaven in personal beauty, and from this fact he was surnamed by the gods as the Kama-fire. (By reason of the second) she had a son called the Amogha or invincible fire, the destroyer of his enemies in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूरु लोकगळल्लियू रूपदल्लि यार सदृशनादवनु यारू इल्लवो, अतुल्यनादुदरिंद अवनिगॆ कामाग्नि ऎंदु देवतॆगळु हॆसरन्निट्टरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिदिवे यस्य सदृशो नास्ति रूपेण कश्चन।  
@@ -757,6 +882,11 @@ And when all creatures are claimed, the fire called Manyauti becomes filled with
 Assured of success he curbs his anger and is armed with a bow and seated on a chariot and adorned with wreaths of flowers. (From the action of the third quality) she had a son, the great Uktha (the means of salvation) praised by (akin to) three Ukthas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संहर्षदिंद क्रोधवन्नु धरिसि, धनुस्सन्नु हिडिदु, मालॆयन्नु धरिसि रथदल्लि निंतु समरदल्लि शत्रुगळन्नु नाशपडिसुव अग्निय हॆसरु अमोघ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संहर्षाद् धारयन् क्रोधं धन्वी स्रग्वी रथे स्थितः।  
@@ -787,6 +917,11 @@ Assured of success he curbs his anger and is armed with a bow and seated on a ch
 He is the originator of the great word and is therefore known as the Samaswasa or the means of rest (salvation).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाभाग! मूरु उक्तगळन्नु बळसि हेळुव उक्थ ऎंब हॆसरिन महावाक्यवन्नु सकामाश्व ऎंदु तिळिदवरु हेळुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्थो नाम महाभाग त्रिभिरुक्थैरभिष्टुतः।  
@@ -796,6 +931,11 @@ He is the originator of the great word and is therefore known as the Samaswasa o
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाभाग! ब्राह्मणलोग त्रिविध उक्थ मन्त्रोंद्वारा जिसकी स्तुति करते हैं, जिसने महावाणी (परा)-का आविष्कार किया है तथा ज्ञानी पुरुष जिसे आश्वासन देनेवाला समझते हैं; उस अग्निका नाम ‘उक्थ’ है॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि मार्कंडेयसमस्या पर्वदल्लि अंगिरसोपाख्यानदल्लि इन्नूराऒंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

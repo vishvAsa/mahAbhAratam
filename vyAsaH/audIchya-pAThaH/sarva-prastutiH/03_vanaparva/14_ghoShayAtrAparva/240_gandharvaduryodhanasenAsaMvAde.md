@@ -14,6 +14,11 @@ title_full = "240 दुर्योधनका सेनासहित वन
 
 दुर्योधनका सेनासहित वनमें जाकर गौओंकी देखभाल करना और उसके सैनिकों एवं गन्धर्वोंमें परस्पर कटु संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुर्योधननु परम विजृंभणॆयिंद द्वैतवनद सरोवरद बळि बंदु, क्रीडाभवनवन्नु निर्मिसलु सैनिकरिगॆ आज्ञापिसिदुदु (1-16). अल्लिगॆ मॊदले क्रीडॆयाडलु अप्सरॆयरु मत्तु देवपुत्ररॊडनॆ बंदिद्द गंधर्वराजन सैनिकरु दुर्योधनन सैनिकरन्नु तडॆदुदु (17-20). गंधर्वर बॆदरिकॆगॆ हॆदरि दुर्योधनन सेनॆयु पलायन माडिदुदु (21-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "240 दुर्योधनका सेनासहित वन
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "King Duryodhana then moving from forest to forest, at last approached the cattle-stations, and encamped his troops.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “वनदल्लि अल्लल्लि वासिसुत्ता राज दुर्योधननु घोषगळल्लिगॆ बंदु अल्लि बीडु बिट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And his attendants, selecting a well-known and delightful spot that abounded in water and trees and that possessed every convenience constructed an abode for him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सेवकरु अवनिगॆ रमणीयवाद विशाल प्रदेशदल्लि, मरगिडगळिरुवल्लि, नीरिन सौलभ्यविरुवल्लि, मत्तु अवर ऎल्ल बयकॆगळन्नू पूरैसबल्लल्लि बिडदियन्नु निर्मिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रमणीये समाज्ञाते सोदके समहीरुहे।  
@@ -100,6 +115,11 @@ And his attendants, selecting a well-known and delightful spot that abounded in 
 And near enough to the royal residence they also erected separate abodes for Kama and Sakuni and the brothers of the king. And the king beheld his cattle by hundreds and thousands and examining their limbs and marks supervised their tale. And he caused the calves to be marked and took note of those that required to be tamed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये अदर हत्तिरदल्लिये कर्णनिगॆ, शकुनिगॆ मत्तु ऎल्ल सहोदररिगॆ बेरॆ बेरॆयाद बहळष्टु निवेशनगळन्नु निर्मिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव तत्समीपस्थान् पृथगावसथान् बहुन्।  
@@ -119,6 +139,11 @@ And near enough to the royal residence they also erected separate abodes for Kam
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ राजनु नूरारु सहस्रारु गोवुगळन्नु नोडि परीक्षिसि अंकॆ मत्तु गुरुतुगळन्नु हाकिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +175,11 @@ And near enough to the royal residence they also erected separate abodes for Kam
 And he also counted those kine whose calves had not yet been weaned.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+करुगळिगॆ गुरुतु हाकिसिदनु; याव गोवुगळिगॆ होरि हारिसियागिदॆ मत्तु यावुदक्कॆ हालुकुडियुव करुगळिवॆयॆंदु गुरुतिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अङ्कयामास वत्सांश्च जज्ञे चोपसृतांस्त्वपि।  
@@ -178,6 +208,11 @@ And he also counted those kine whose calves had not yet been weaned.
 <details><summary>Ganguli</summary>
 
 And completing the task of tale by marking and counting every calf that was three years old, the Kuru prince, surrounded by the cowherds, began to sport and wander cheerfully.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मूरुवर्षद करुगळन्नु ऎणिसि गुरुतुहाकिदनंतर, कुरुनंदननु गोपालकरॊडनॆ संतोषदिंद आडि विहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -216,6 +251,11 @@ And completing the task of tale by marking and counting every calf that was thre
 And the citizens also and the soldiers by thousands began to sport, as best pleased them, in those woods, like the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल पौरजनरू सहस्रारु सैनिकरू अमररंतॆ तमगिष्टबंद हागॆ आ वनदल्लि आडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च पौरजनः सर्वः सैनिकाश्च सहस्रशः।  
@@ -246,6 +286,11 @@ And the citizens also and the soldiers by thousands began to sport, as best plea
 And the herdsmen, well skilled in singing and dancing and instrumental music, and virgins decked in ornaments, began to minister to the pleasures of Dhritarashtra's son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग नृत्य वाद्यगळल्लि कुशलराद गायक गोपरु मत्तु स्वलंकृतराद अवर कन्यॆयरू कूड धार्तराष्ट्ररन्नु सेविसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गोपाः प्रगातारः कुशला नृत्यवादने।  
@@ -273,6 +318,11 @@ And the king surrounded by the ladies of the royal household began cheerfully to
 "And the king, attended by all his followers, began also to slay hyenas and buffaloes and deer and gayals and bears and boars all around.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ स्त्रीयर गुंपिनिंद सुत्तुवरॆयल्पट्ट राजनु संतोषगॊंडु अवरिगॆ तक्कुदाद विविध आहार-पानीयगळन्नू हणवन्नू कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स स्त्रीगणावृतो राजा प्रहृष्टः प्रददौ वसु।  
@@ -292,6 +342,11 @@ And the king surrounded by the ladies of the royal household began cheerfully to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवरॆल्लरू ऒट्टिगे हयीन, काडॆम्मॆ, जिंकॆ, गायल्, करडि, हंदिगळन्नु ऎल्लकडॆयिंद सुत्तुवरॆदु बॆन्नट्टिदरु. बाणगळिंद बेटॆयन्नु हॊडॆयुत्ता मत्तु वनदल्लि आनॆगळन्नु सॆरॆहिडियुत्ता अवनु आ मृगगळन्नु रमणीय प्रदेशदल्लि हिडिदिट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +398,11 @@ And the king, piercing by his shafts those animals by thousands in deep forest, 
 <details><summary>Ganguli</summary>
 
 Drinking milk and enjoying, O Bharata, various other delicious articles and beholding, as he proceeded, many delightful forests and woods swarming with bees inebriate with floral honey and resounding with the notes of the peacock, the king at last reached the sacred lake of Dwaitavana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! सुरमणीयवाद हूबिट्ट वनगळन्नु, मत्तेरिद दुंबिगळ गुंपुगळन्नु, मत्तु कूगुत्तिरुव नविलुगळन्नु नोडुत्ता, आकळ हालन्नु कुडिदनु मत्तु रुचियाद अडुगॆयन्नु ऊटमाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -402,6 +462,15 @@ And the spot which the king reached swarmed with bees inebriate with floral hone
 And, O thou best of the Kuru race, King Yudhishthira the just, endued with high intelligence, was then, O monarch, residing in the vicinity of that lake at will and celebrating with his wedded wife, the daughter of Drupada, the diurnal sacrifice called Rajarshi, according to the ordinance sanctioned for the celestials and persons living in the wilderness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रमेणवागि वज्रधारि महेंद्रनंतॆ परम विजृंभणॆयिंद पुण्य द्वैतवनद सरोवरद बळि बंदनु.
+
+विशांपते! अदे दिवस राजा कुरुसत्तम धर्मपुत्र युधिष्ठिरनु राजर्षिगळु माडुव सद्यस्क यज्ञवन्नु दिव्य विधिगळॊंदिगॆ वन्य वस्तुगळिंद नॆरवेरिसिद्दनु.
+
+अदन्नु पूरैसि धीमान् नराधिप कौरवनु धर्मपत्नि द्रौपदिय सहित सरोवरद हत्तिरद तन्न बिडारक्कॆ बंदिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋद्ध्या परमया युक्तो महेन्द्र इव वज्रभृत्।  
@@ -456,6 +525,11 @@ And, O thou best of the Kuru race, King Yudhishthira the just, endued with high 
 And, O monarch, having reached that spot, Duryodhana commanded his men by thousands, saying, 'Let pleasure-houses be constructed soon.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आग अनुजरॊंदिगॆ दुर्योधननु सेवकरिगॆ बेगने क्रीडाभवनगळन्नु निर्मिसि ऎंदु आदेशवन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनः प्रेष्यानादिदेश सहस्रशः।  
@@ -481,6 +555,11 @@ And, O monarch, having reached that spot, Duryodhana commanded his men by thousa
 Thus commanded, those doers of the king's behests replying to the Kruru chief with the words, 'So be it,' went towards the banks of the lake for constructing pleasure-houses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये आगलॆंदु कौरवनिगॆ हेळि आ वचनपालकरु क्रीडाभवनगळन्नु निर्मिसलु द्वैतवन सरोवरक्कॆ होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तथेत्येव कौरव्यमुक्त्वा वचनकारिणः।  
@@ -504,6 +583,11 @@ Thus commanded, those doers of the king's behests replying to the Kruru chief wi
 <details><summary>Ganguli</summary>
 
 And as the picked soldiers of Dhritarashtra's son, having reached the region of the lake, were about to enter the gates of the wood, a number of Gandharvas appeared and forbade them to enter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धार्तराष्ट्रन सेनॆयु द्वैतवनद सरोवरवन्नु प्रवेशिसुवाग वनद द्वारदल्लिये अवरन्नु गंधर्वरु तडॆदु निल्लिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -537,6 +621,11 @@ And as the picked soldiers of Dhritarashtra's son, having reached the region of 
 For, O monarch, the king of the Gandharvas accompanied by his followers, had come thither beforehand, from the abode of Kuvera. And the king of the Gandharvas had also been accompanied by the several tribes of Apsaras, as also by the sons of the celestials And intent upon sport, he had come to that place for merriment, and occupying it, had closed it against all comers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! राजन्! अदक्कॆ मॊदले कुबेर भवनदिंद गंधर्वराजनु तन्न गणगळॊंदिगॆ अल्लिगॆ आगमिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र गन्धर्वराजो वै पूर्वमेव विशाम्पते।  
@@ -556,6 +645,11 @@ For, O monarch, the king of the Gandharvas accompanied by his followers, had com
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अप्सरॆयर गणगळॊंदिगॆ मत्तु देवतॆगळ मक्कळॊंदिगॆ विहरिसुत्तिद्द अवनु क्रीडॆगागि आ सरोवरवन्नु सुत्तुवरॆदिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -584,6 +678,13 @@ For, O monarch, the king of the Gandharvas accompanied by his followers, had com
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवनिंद आवृतवादुदन्नु नोडिद राज परिचारकरु नृप दुर्योधननिद्दल्लिगॆ हिंदिरुगिदरु.
+
+अवर वरदियन्नु केळि कौरवनु युद्ध दुर्मदराद सैनिकररिगॆ “अवरन्नु हॊडॆदोडिसि!” ऎंदु हेळि कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन तत् संवृतं दृष्ट्वा ते राजपरिचारकाः।  
@@ -611,6 +712,11 @@ For, O monarch, the king of the Gandharvas accompanied by his followers, had com
 And the attendants of the (Kuru) king, finding the lake closed by the king of the Gandharvas, went back, O monarch, to where the royal Duryodhana was. And Duryodhana having heard these words, despatched a number of his warriors difficult of being subjugated in battle, commanding them to drive away the Gandharvas. And those warriors who formed the vanguard of the Kuru army, hearing these words of the king, went back to the lake of Dwaitavana and addressing the Gandharvas, said, 'The mighty king Duryodhana--the son of Dhritarashtra--is coming, hither for sport.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन आ मातुगळन्नु केळि सेनॆयु शीघ्रदल्लि द्वैतवन सरोवरक्कॆ होगि गंदर्वरिगॆ हेळितु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा राज्ञः सेनाग्रयायिनः।  
@@ -630,6 +736,11 @@ And the attendants of the (Kuru) king, finding the lake closed by the king of th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“राजा दुर्योधननॆंब हॆसरिन धृतराष्ट्रन बलशाली पुत्रनु तन्न विनोदक्कागि इल्लिगॆ बंदिद्दानॆ. आदुदरिंद ई स्थळवन्नु खालिमाडि!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,6 +783,11 @@ And the attendants of the (Kuru) king, finding the lake closed by the king of th
 Stand ye aside, therefore!' Thus addressed by them, O king, the Gandharvas laughed and replied unto those men in these harsh words: 'Your wicked king Duryodhana must be destitute of sense.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! इदन्नु केळिद गंधर्वरु नक्करु मत्तु आ पुरुषरिगॆ पौरुषद ई मातुगळन्नाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तास्तु गन्धर्वाः प्रहसन्तो विशाम्पते।  
@@ -692,6 +808,11 @@ Stand ye aside, therefore!' Thus addressed by them, O king, the Gandharvas laugh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“तन्न वशदल्लिरुववरो ऎंबंतॆ दिवौकसराद नम्मंथवरिगॆ ई रीति आज्ञापिसुत्तिरुव निम्म राज सुयोधननु मूढने सरि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चेतयति वो राजा मन्दबुद्धिः सुयोधनः।  
@@ -711,6 +832,11 @@ Stand ye aside, therefore!' Thus addressed by them, O king, the Gandharvas laugh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन आज्ञॆयंतॆ नम्मॊंदिगॆ ई रीति बुद्धियिल्लदे मातनाडुव नीवु सायुत्तीरि ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -735,6 +861,11 @@ Stand ye aside, therefore!' Thus addressed by them, O king, the Gandharvas laugh
 <details><summary>Ganguli</summary>
 
 How else could he have thus commanded us that are dwellers of heaven, as if indeed, we were his servants? Without forethought, ye also are doubtless on the point of death; for senseless idiots as ye are, ye have dared to bring us his message! Return ye soon to where that king of the Kurus is, or else go this very day to the abode of Yama.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारिगू इष्टविल्लद धर्मराजन मनॆगॆ होगुव मॊदलु कौरव राजन बळि ईगले हिंदिरुगि! तडमाडबेडि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -773,6 +904,11 @@ How else could he have thus commanded us that are dwellers of heaven, as if inde
 Thus addressed by the Gandharvas, the advanced guard of the king's army ran back to the place where the royal son of Dhritarashtra was."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वरु हीगॆ हेळलु राजन सेनॆयु राज धृतराष्ट्रन मगनिद्दल्लिगॆ पलायन माडितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तास्तु गन्धर्वै राज्ञः सेनाग्रयायिनः।  
@@ -782,6 +918,11 @@ Thus addressed by the Gandharvas, the advanced guard of the king's army ran back
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 गन्धर्वोंके ऐसा कहनेपर राजाके सेनानायक योद्धा वहीं भाग गये, जहाँ धृतराष्ट्रपुत्र राजा दुर्योधन स्वयं विराजमान था॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि घोषयात्रा पर्वदल्लि गंधर्वदुर्योधनसेनासंवाददल्लि इन्नूराइप्पत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

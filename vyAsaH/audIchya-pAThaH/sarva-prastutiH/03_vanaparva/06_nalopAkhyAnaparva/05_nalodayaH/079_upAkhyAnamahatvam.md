@@ -14,6 +14,11 @@ title_full = "079 राजा नलके आख्यानके कीर�
 
 राजा नलके आख्यानके कीर्तनका महत्त्व, बृहदश्व मुनिका युधिष्ठिरको आश्वासन देना तथा द्यूतविद्या और अश्वविद्याका रहस्य बताकर जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नल-दमयंतियर सुखदिनगळु (1-7). नलचरितॆय फलश्रुति (8-13). अक्षहृदय विद्यॆयन्नु युधिष्ठिरनिगित्तु बृहदश्वनु निर्गमिसिदुदु (14-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "079 राजा नलके आख्यानके कीर�
 <details><summary>Ganguli</summary>
 
 "Vrihadaswa said, 'After the festivities had commenced in the city that was full of joy and without anxiety of any kind, the king with a large force brought Damayanti (from her father's home).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “हृष्ट पुरजनरु प्रशांतरादंतॆ महा उत्सववु प्रारंभवागित्तु. राजनु महत्तर सेनॆयॊंदिगॆ दमयंतियन्नु करॆतंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 And her father, too, that slayer of hostile heroes, Bhima of terrible prowess and immeasurable soul, sent his daughter, having honoured her duly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दमयंतियन्नु तंदॆ परम वीर अदमेयात्म भीमपराक्रमि भीमनु सत्करिसि कळुहिसिकॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमयन्तीमपि पिता सत्कृत्य परवीरहा।  
@@ -89,6 +104,13 @@ And her father, too, that slayer of hostile heroes, Bhima of terrible prowess an
 <details><summary>Ganguli</summary>
 
 And upon the arrival of the princess of Vidarbha accompanied by her son and daughter, king Nala began to pass his days in joy like the chief of the celestials in the gardens of Nandana. And the king of undying fame, having regained his kingdom and becoming illustrious among monarchs of the island of Jamvu, began once more to rule it. And he duly performed numerous sacrifices with abundant gifts to Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्ररॊडनॆ आगमिसिद वैदर्भियॊडनॆ नृप नलनु नंदनवनदल्लि देवतॆगळंतॆ संतोषदिंद इद्दनु.
+
+जंबूद्वीपदल्लिरुव राजरुगळल्ले प्रकाशिसुत्ता आ महायशनु मरळि गळिसिद राज्यदल्लि पुनः वासिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -124,6 +146,11 @@ And upon the arrival of the princess of Vidarbha accompanied by her son and daug
 <details><summary>Ganguli</summary>
 
 O great king, thou also wilt with thy kindred and relatives, so blaze forth in effulgence soon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु साकष्टु दक्षिणॆगळिंद विविध यज्ञगळन्नु विधिवत्तागि नॆरवेरिसिदनु. राजेंद्र! नीनू कूड सुहृदयरॊडगूडि शीघ्रदल्लिये इदरिंद हॊरबरुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -162,6 +189,11 @@ O great king, thou also wilt with thy kindred and relatives, so blaze forth in e
 For, O foremost of men, it was thus that subjugator of hostile cities, king Nala, had fallen into distress along with his wife, in consequence, O bull of Bharata race of dice. And, O lord of the earth, Nala suffered such dire woe all alone and recovered his prosperity, whereas thou, O son of Pandu, with heart fixed on virtue, art sporting in joy in this great forest, accompanied by thy brothers and Krishna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरश्रेष्ठ! भरतर्षभ! परपुरंजय नलनु ई रीति द्यूतदिंद पत्नियॊडनॆ दुःखगळन्नु अनुभविसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःखमेतादृशं प्राप्तो नलः परपुरंजयः।  
@@ -182,6 +214,11 @@ For, O foremost of men, it was thus that subjugator of hostile cities, king Nala
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पृथवीपते! एकाकियागिद्दरू नलनु घोर दुःखवन्नु अनुभविसि पुनः अभ्युदयवन्नु हॊंदिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकाकिनैव सुमहन्नलेन पृथिवीपते ।  
@@ -201,6 +238,11 @@ For, O foremost of men, it was thus that subjugator of hostile cities, king Nala
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! नीनादरू ब्रातृ मत्तु कृष्णॆय सहित इद्दीयॆ. ई महारण्यदल्लि धर्मद कुरितु मात्र चिंतिसुत्ता आनंदवागिरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +267,11 @@ For, O foremost of men, it was thus that subjugator of hostile cities, king Nala
 <details><summary>Ganguli</summary>
 
 When thou art also, O monarch, mixing daily with blessed Brahmanas versed in the Vedas and their branches, thou hast little cause for sorrow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेद-वेदांग पारगराद ई महाभाग ब्राह्मणरॊडनॆ नित्यवू वासिसुत्तिरुव राजनिगॆ परिवेदनॆ एनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -277,6 +324,11 @@ This history, besides, of the Naga Karkotaka, of Damayanti, of Nala and of that 
 And, O thou of unfading glory, this history, destructive of the influence of Kali, is capable, O king, of comforting persons like thee when they listen to it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई इतिहासवु कलियन्नु नाशमाडुत्तदॆ ऎन्नुत्तारॆ. विशांपते! इदन्नु केळिद निन्नंथवरिगॆ अश्वासनॆयन्नु नीडलू शक्यविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतिहासमिमं चापि कलिनाशनमच्युत ।  
@@ -300,6 +352,11 @@ And, O thou of unfading glory, this history, destructive of the influence of Kal
 <details><summary>Ganguli</summary>
 
 And reflecting upon the uncertainty (of success) of human exertion, it behoveth thee not to joy or grieve at prosperity or adversity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यन भाग्यद अस्थिरतॆयन्नु नित्यवू स्मरिसुत्ता अदर आगु-होगुगळन्नु समनागि काणु. दुःखिसबेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -373,6 +430,11 @@ Having listened to this history, be comforted, O king, and yield not to grief. I
 They that will repeatedly recite this noble history of Nala, and that will hear it recited, will never be touched by adversity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नलन ई महत् चरितॆयन्नु यारु कथन मत्तु सदा श्रवण माडुत्तानो अवनिगॆ अलक्ष्मियागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये चेदं कथयिष्यन्ति नलस्य चरितं महत्।  
@@ -400,6 +462,11 @@ They that will repeatedly recite this noble history of Nala, and that will hear 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संपत्तु अवन बळिगॆ हरिदु बरुत्तदॆ मत्तु अवनु धनवंतनागुत्तानॆ. पुरातन ई उत्तम इतिहासवन्नु केळिदरॆ, पुत्ररु, पौत्ररु, पशुगळु मत्तु नररल्लि अग्रस्थानवन्नु हॊंदुत्तारॆ मत्तु आरोग्य-प्रीतिगळन्नु हॊंदुत्तारॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +496,11 @@ They that will repeatedly recite this noble history of Nala, and that will hear 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! अक्षज्ञनिंद पुनः नीनु पराजयगॊळ्ळुवॆ ऎन्नुव निन्न ई भयवन्नु नानु निवारिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -461,6 +533,11 @@ They that will repeatedly recite this noble history of Nala, and that will hear 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यपराक्रमि! नानु अक्षहृदयवन्नु परिपूर्णवागि तिळिदिद्देनॆ. नन्निंद तिळिदुकॊ. निनगॆ हेळलु ननगॆ संतोषवागुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदाक्षहृदयं कृत्स्नमहं सत्यपराक्रम ।  
@@ -491,6 +568,11 @@ They that will repeatedly recite this noble history of Nala, and that will hear 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नंतर हृष्टमनस्क राजनु बृहदश्वनिगॆ हेळिदनु: “भगवन्! निन्निंद अक्षहृदयवन्नु तिळियलु इच्छिसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो हृष्टमना राजा बृहदश्वमुवाच ह।  
@@ -510,6 +592,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर बृहदश्वनु महात्म पांडवनिगॆ अक्षहृदयवन्नु कॊट्टनु. हीगॆ कॊट्टु आ महातपनु स्नानक्कॆंदु अश्वशिरक्कॆ तॆरळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -543,6 +630,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 He that listeneth to this old and excellent history hath all his purposes crowned with success and, without doubt, obtaineth fame, besides sons and grandsons and animals, a high position among men, and health, and joy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृददश्वनु होद नंतर दृढवृत पार्थनु अल्लल्लि तीर्थ-शैलगळिंद बंदु सेरिद्द तपस्वि ब्राह्मणरिंद सव्यसाचियु वर्तमानदल्लि केवल वायुवन्नु सेविसुत्ता उग्र तपस्सिनल्लि निरतनागिद्दानॆ; महाबाहु पार्थनु पूर्वदल्लि यारू नोडिदरदंथ उग्रतपस्सन्नु तपिसुत्तिद्दानॆ; श्रिमान् धर्म विग्रहनंतॆ पार्थ धनंजयनु नियतव्रत तपस्वि मत्तु ऒंटि मुनियागिद्दानॆ ऎंदु केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -604,6 +696,11 @@ He that listeneth to this old and excellent history hath all his purposes crowne
 And, O king, the fear also that thou entertainest, viz., (Some one skilled in dice will summon me), I will for once dispel.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज! महारण्यदल्लि पांडवनु तपस्सुमाडुत्तिरुवुदन्नु केळि कौंतेयनु तन्न प्रिय भ्राता जयनन्नु कुरितु शोकिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं श्रुत्वा पाण्डवो राजंस्तप्यमानं महावने।  
@@ -628,6 +725,11 @@ And, O king, the fear also that thou entertainest, viz., (Some one skilled in di
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महावनदल्लि दहिसुत्तिद्द हृदयवंत शरणार्थि युधिष्ठिरनु विविधज्ञानि ब्राह्मणरन्नु ई रीति प्रश्निसिदनु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -744,6 +846,11 @@ And with a heart burning in grief, the eldest son of Pandu, seeking consolation 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मैं उन्हें अक्षहृदय (द्यूतविद्याके रहस्य)-का ज्ञान कब कराऊँगा। भीम! मेरे द्वारा ग्रहण किये हुए अक्षहृदयको सुनकर पुरुषसिंह अर्जुन बहुत प्रसन्न होंगे, इसमें संशय नहीं है।
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि नलोपाख्यानदल्लि बृहदश्वगमन ऎन्नुव ऎप्पत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -15,6 +15,11 @@ title_full = "107 गणतन्त्र राज्यका वर्णन
 
 गणतन्त्र राज्यका वर्णन और उसकी नीति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गणतंत्रद वर्णनॆ मत्तु अदर रीति-नीतिगळु (1-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -41,6 +46,11 @@ title_full = "107 गणतन्त्र राज्यका वर्णन
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Thou hast, O scorcher of foes, described the course of duties, the general conduct, the means of livelihood, with their results, of Brahmanas and Kshatriyas and Vaisyas and Sudras. Thou hast discoursed also on the duties of kings, the subject of their treasuries, the means of filling them, and the topic of conquest and victory. Thou hast spoken also of the characteristics of ministers, the measures, that lead to the advancement of the subjects, the characteristics of the sixfold limbs of a kingdom, the qualities of armies, the means of distinguishing the wicked, and the marks of those that are good, the attributes of those that are equal, those that are inferior, and those that are superior, the behaviour which a king desirous of advancement should adopt towards the masses, and the manner in which the weak should be protected and cherished.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “परंतप! भारत! इदूवरॆगॆ नीनु ब्राह्मण-क्षत्रिय-वैश्य-शूद्रर धर्म, आचरणॆ, वृत्ति, अवर वृत्ति उपाय-फलगळ कुरितु, राजर आचरणॆ, कोश, कोशवन्नु हॆच्चिसुवुदर कुरितु, अमात्यगुणगळ वृद्धि, प्रकृतिगळ वृद्धि, षड्गुणगळ अर्थ, सेनानीति, दुष्टर परिज्ञान, दुष्टर लक्षण, समानरु-हीनरु-अधिकर लक्षणगळु, मध्यमरन्नु तृप्तिगॊळिसुव बगॆ, दुर्बलरन्नु रक्षिसुव बगॆ, इवुगळ कुरितु लघुवागि देश-ग्रंथगळ अनुसारवागि हेळिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -76,6 +86,11 @@ _युधिष्ठिरने कहा—_ परंतप भरतनन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बुद्धिवंतरल्लि श्रेष्ठ! विजयाभिलाषिगळ व्यवहारगळ कुरितू नीनु हेळिद्दीयॆ. ईग नानु गणगळ आचरणॆय कुरितु केळलु बयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विजिगीषोस्तथा वृत्तमुक्तं चैव तथैव ते।  
@@ -101,6 +116,11 @@ _युधिष्ठिरने कहा—_ परंतप भरतनन
 Thou hast discoursed on all these subjects, O Bharata, laying down instructions that are plain according to what has been inculcated hi sacred treatise. Thou hast spoken also of the behaviour that should be adopted by kings desirous of conquering their foes. I desire now, O foremost of intelligent men, to listen to the behaviour that one should observe towards the multitude of courageous men that assemble round a king! I desire to hear how these may grow, how they may be attached to the king, O Bharata, how may they succeed in subjugating their foes and in acquiring friends.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! गणगळु हेगॆ वृद्धिसुत्तवॆ? हेगॆ ऒडॆयुवुदिल्ल? शत्रुगळन्नु अवु हेगॆ जयिसुत्तवॆ? मत्तु सुहृदरन्नु हेगॆ पडॆदुकॊळ्ळुत्तवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा गणाः प्रवर्धन्ते न भिद्यन्ते च भारत।  
@@ -120,6 +140,11 @@ Thou hast discoursed on all these subjects, O Bharata, laying down instructions 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गणगळ विनाशक्कॆ भेदवे मूलवॆंदु कंडुबरुत्तदॆ. अनेकरिरुवाग मंत्रालोचनॆगळन्नु गुप्तवागिडुवुदु कष्टवॆंदु नन्न अभिप्रायवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +175,11 @@ It seems to me that disunion alone can bring about their destruction. I think it
 "Bhishma said, 'Between the aristocracy on the one side and the kings on the other, avarice and wrath, O monarch, are the causes that produce enmity. One of these parties (viz., the king,) yields to avarice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परंतप! पार्थिव! इदन्नु संपूर्णवागि केळलु बयसुत्तेनॆ. गणगळु ऒडॆदुहोगदंतॆ एनु माडबेकॆन्नुवुदन्नु ननगॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदिच्छाम्यहं श्रोतुं निखिलेन परंतप।  
@@ -175,6 +205,11 @@ It seems to me that disunion alone can bring about their destruction. I think it
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भरतर्षभ! जनाधिप! लोभ मत्तु असहनॆ इवॆरडू गणगळ, कुलगळ मत्तु राजर नडुवॆ वैराग्नियन्नु प्रज्वलिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गणानां च कुलानां च राज्ञां भरतसत्तम।  
@@ -198,6 +233,13 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! न�
 <details><summary>Ganguli</summary>
 
 As a consequence, wrath takes possession of the other (the aristocracy).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒब्बनल्लि लोभवुंटागलु इन्नॊब्बनल्लि असहनॆयु हुट्टुत्तदॆ. अन्योन्यरल्लि हुट्टिद इवॆरडू सेरि इब्बरल्लियू क्षय-व्ययगळन्नुंटुमाडुत्तदॆ[^bmr_12_108_108_1].
+
+[^bmr_12_108_108_1]: ई श्लोकक्कॆ ई रीतिय व्याख्यानविदॆ: “एको राजा लोभं वृणते।   गणस्तदा अस्मभ्यं न ददातीति आमर्षं वृणुते।।” अर्थात्: राजनु लोभियागि प्रजॆगळिगॆ तन्न ऐश्वर्यवन्नु कॊडुवुदिल्ल. जनसमूहवु अदन्नु सहिसुवुदिल्ल. परस्पर घर्षणॆयागुत्तदॆ. जन-धनगळॆरडू विनाशहॊंदुत्तवॆ. कडॆगॆ राजनू विनाशहॊंदुत्तानॆ. प्रजॆगळू विनाशहॊंदुत्तारॆ. (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -230,6 +272,11 @@ As a consequence, wrath takes possession of the other (the aristocracy).
 Each intent upon weakening and wasting the other, they both meet with destruction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु परस्पररन्नु चाररु, गुट्टु, सैन्य, साम-दान-विभेदन मत्तु क्षय-व्ययगळ उपायगळिंद पीडिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चारमन्त्रबलादानैः सामदानविभेदनैः ।  
@@ -260,6 +307,13 @@ Each intent upon weakening and wasting the other, they both meet with destructio
 By employing spies, contrivances of policy, and physical force, and adopting the arts of conciliation, gifts, and disunion and applying other methods for producing weakness, waste, and fear, the parties assail each other.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सांघिक जीवनवन्नु नडॆसुव गणगळु दानदिंद ऒडॆयुत्तवॆ. ऒडॆदु विमनस्करागि भयदिंद ऎल्लरू शत्रुगळ वशरागुत्तारॆ. [^bmr_12_108_108_2]
+
+[^bmr_12_108_108_2]: तत्रादानेन (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रादानेन भिद्यन्ते गणाः संघातवृत्तयः।  
@@ -283,6 +337,13 @@ By employing spies, contrivances of policy, and physical force, and adopting the
 <details><summary>Ganguli</summary>
 
 The aristocracy of a kingdom, having the characteristics of a compact body, become dissociated from the king if the latter seeks to take too much from them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भेददिंदले गणगळु विनाशवागुत्तवॆ. ऒडॆदुहोद गणगळन्नु शत्रुगळु बहुबेग आक्रमणिसुत्तारॆ. आदुदरिंद गणगळु सदा संघटितरागिरलु प्रयत्निसबेकु. [^bmr_12_108_108_3]
+
+[^bmr_12_108_108_3]: भेदे गणा विनेशुर्हि भिन्नास्तु सुजयाः परैः। (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -316,6 +377,11 @@ The aristocracy of a kingdom, having the characteristics of a compact body, beco
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संघद बल-पौरुषगळिरुववरु अनायासवागि उद्देशगळन्नु साधिसुत्तारॆ. ऒग्गट्टागि इरुववरॊडनॆ हॊरगिनवरू मैत्रियन्नु माडिकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थाश्चैवाधिगम्यन्ते संघातबलपौरुषैः ।  
@@ -339,6 +405,11 @@ The aristocracy of a kingdom, having the characteristics of a compact body, beco
 <details><summary>Ganguli</summary>
 
 Dissociated from the king, all of them become dissatisfied, and acting from fear, side with the enemies of their ruler. If again the aristocracy of a kingdom be disunited amongst themselves, they meet with destruction. Disunited, they fall an easy prey to foes. The nobles, therefore, should always act in concert. If they be united together, they may earn acquisitions of value by means of their strength and prowess.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परस्पर शुश्रूषॆमाडुव संघजीवनवन्नु ज्ञानवृद्धरु प्रशंसिसुत्तारॆ. अवरु परस्पररॊडनॆ विनीतरागिद्दुकॊंडु सर्वशः सुखदिंद इरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -366,6 +437,13 @@ Dissociated from the king, all of them become dissatisfied, and acting from fear
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तम गणगळु शास्त्रतः धर्मिष्ठ व्यवहारगळन्नु स्थापिसिकॊळ्ळुत्तवॆ. यथोचितवागि नडॆदुकॊंडु अभिवृद्धि हॊंदुत्तारॆ. [^bmr_12_108_108_4]
+
+[^bmr_12_108_108_4]: यथावत् प्रतिपश्यंतो (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मिष्ठान् व्यवहारांश्च स्थापयन्तश्च शास्त्रतः।  
@@ -389,6 +467,11 @@ Dissociated from the king, all of them become dissatisfied, and acting from fear
 <details><summary>Ganguli</summary>
 
 Indeed, when they are thus united, many outsiders seek their alliance. Men of knowledge applaud those nobles that art united with one another in bonds of love. If united in purpose, all of them can be happy. They can (by their example) establish righteous courses of conduct. By behaving properly, they advance in prosperity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तम गणगळु पुत्ररन्नू-तम्मंदिरन्नू सदा विनयदिंदिरुवंतॆ नियंत्रिसि तिद्दुत्तिरुत्तारॆ. विनीतरादवरन्नु स्वीकरिसुत्तारॆ मत्तु अभिवृद्धिहॊंदुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -416,6 +499,11 @@ Indeed, when they are thus united, many outsiders seek their alliance. Men of kn
 By restraining their sons and brothers and teaching them their duties, and by behaving kindly towards all persons whose pride has been quelled by knowledge, the aristocracy advance in prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! गणगळु चारमंत्रविधानगळल्लि मत्तु कोश संग्रहदल्लि नित्यवू युक्तवागिद्दुकॊंडु सर्वतोमुखवागि वर्धिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चारमन्त्रविधानेषु कोशसंनिचयेषु च ।  
@@ -435,6 +523,11 @@ By restraining their sons and brothers and teaching them their duties, and by be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! प्राज्ञरन्नू, शूररन्नू, महेष्वासरन्नू, कर्मगळल्लि निरतरादवरन्नू, स्थिरपौरुषरन्नू सदा गौरविसुत्ता गणगळु अभिवृद्धिहॊंदुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -459,6 +552,11 @@ By restraining their sons and brothers and teaching them their duties, and by be
 <details><summary>Ganguli</summary>
 
 By always attending to the duties of setting spies and devising means of policy, as also to the matter of filling their treasuries, the aristocracy, O thou of mighty arms, advance in prosperity. By showing proper reverence for them that are possessed of wisdom and courage and perseverance and that display steady prowess in all kinds of work, the aristocracy advance in prosperity. Possessed of wealth and resources, of knowledge of the scriptures and all arts and sciences, the aristocracy rescue the ignorant masses from every kind of distress and danger.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रव्यवंतरू, शूररू, शस्त्रज्ञरू, शास्त्रपारगरू आद गणद सदस्यरु कष्टकर आपत्तन्नु हॊंदि सम्मूढरागुववरन्नु उद्धरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -486,6 +584,11 @@ By always attending to the duties of setting spies and devising means of policy,
 Wrath (on the of part the king), rupture, terror, chastisement, persecution, oppression, and executions, O chief of the Bharatas, speedily cause the aristocracy to fall away from the king and side with the king's enemies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! गणदल्लि क्रोध, भेद, भय, दंड, कर्शन, निग्रह मत्तु वधॆगळादरॆ अवु सद्यदल्लिये गणवन्नु वैरिवशवन्नागि माडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोधो भेदो भयं दण्डः कर्षणं निग्रहो वधः।  
@@ -509,6 +612,11 @@ Wrath (on the of part the king), rupture, terror, chastisement, persecution, opp
 <details><summary>Ganguli</summary>
 
 They, therefore, that are the leaders of the aristocracy should be honoured by the king. The affairs of the kingdom, O king, depend to a great extent upon them. Consultations should be held with only those that are the leaders of the aristocracy, and secret agents should be placed, O crusher of foes, with them only.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! आदुदरिंद गणदल्लि मुख्यरादवरन्नु प्रधानकॊट्टु सम्मानिसुत्तिरबेकु. एकॆंदरॆ लोकव्यवहारगळु ऒट्टिगे अवर मेलॆ निंतिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -538,6 +646,11 @@ The king should not, O Bharata, consult with every member of the aristocracy. Th
 When, however, the aristocracy becomes separated and disunited and destitute of leaders, other courses of action should be followed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अमित्रकर्शन! मंत्रालोचनॆ मत्तु चारर विषयगळु प्रधानरल्लि मात्र इरुत्तवॆ. गणद ऎल्लरू मंत्रालोचनॆगळन्नु केळलु अर्हरिरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्त्रगुप्तिः प्रधानेषु चारश्चामित्रकर्षण ।  
@@ -558,6 +671,11 @@ When, however, the aristocracy becomes separated and disunited and destitute of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गणद हितक्कागि गणमुख्यरु कलॆतु कार्यगळन्नु माडबेकु. हागॆ माडदे प्रत्येक प्रत्येकवागि कार्यमाडुत्तिद्दरॆ मत्तु भिन्न मतगळिद्दरॆ कार्यगळु कॆट्टुहोगुत्तवॆ मत्तु अनर्थगळागुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -591,6 +709,11 @@ When, however, the aristocracy becomes separated and disunited and destitute of 
 If the members of the aristocracy quarrel with one another and act, each according to his own resources, without combination, their prosperity dwindles away and diverse kinds of evil occur. Those amongst them that are possessed of learning and wisdom should tread down a dispute as soon as it happens. Indeed, if the seniors of a race look on with indifference, quarrels break out amongst the members.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अन्योन्य भिन्नाभिप्रायगळिद्दु गणदिंद हॊरबंदु स्वशक्तियिंद निल्लुवववरन्नु पंडितरु बेगने निग्रहिसबेकु. इदु प्रधान कार्यवागिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामन्योन्यभिन्नानां स्वशक्तिमनुतिष्ठताम् ॥ २६ ॥  
@@ -616,6 +739,13 @@ If the members of the aristocracy quarrel with one another and act, each accordi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! कुलदल्लि हुट्टिद कलहगळन्नु कुलवृद्धरु उपेक्षिसिदरॆ अदु गोत्रद मत्तु गणद भेदक्कॆ कारणवागुत्तदॆ. [^bmr_12_108_108_5]
+
+[^bmr_12_108_108_5]: नाशं कुर्वंति (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -648,6 +778,13 @@ If the members of the aristocracy quarrel with one another and act, each accordi
 Such quarrels bring about the destruction of a race and produce disunion among the (entire order of the) nobles. Protect thyself, O king, from all fears that arise from within. Fears, however, that arise from outside are of little consequence. The first kind of fear, O king, may cut thy roots in a single day. Persons that are equal to one another in family and blood, influenced by wrath or folly or covetousness arising from their very natures, cease to speak with one another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गणवन्नु आंतरिक भयदिंद रक्षिसिदरॆ अदु बाह्य भयदिंद सुरक्षितवागिरुत्तदॆ. आंतरिक भयवु गणद मूलवन्ने कत्तरिसिहाकुत्तदॆ. [^bmr_12_108_108_6]
+
+[^bmr_12_108_108_6]: राजन् (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आभ्यन्तरं भयं रक्ष्यमसारं बाह्यतो भयम् ॥ २८ ॥  
@@ -673,6 +810,11 @@ Such quarrels bring about the destruction of a race and produce disunion among t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अकास्मात्ताद क्रोध-लोभगळिंद मत्तु स्वभावज मोहद कारणगळिंद अन्योन्यरु मातनाडदे इद्दरॆ अदु गणद पराभववन्नु सूचिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -707,6 +849,13 @@ Such quarrels bring about the destruction of a race and produce disunion among t
 This is an indication of defeat. It is not by courage, nor by intelligence, nor by beauty, nor by wealth, that enemies succeed in destroying the aristocracy. It is only by disunion and gifts that it can be reduced to subjugation. For this reason, combination has been said to be the great refuge of the aristocracy.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समानजातियवरॆल्लरू मत्तु ऒंदे कुलदवरॆल्लरू संघटितरागिरलु साध्यविदॆ. आदरॆ शौर्य, बुद्धि, रूप मत्तु संपत्तिनल्लि समानरागिरुवुदु साध्यविल्ल. ई भेदगळ कारणदिंदले शत्रुगळु प्रमादगॊळिसि संघटनॆयन्नु मुरियलु प्रयत्निसुत्तारॆ. आदुदरिंद गणगळु महा  संघजीवनवन्ने आश्रयिसबेकु.” [^bmr_12_108_108_7]
+
+[^bmr_12_108_108_7]: प्रदानाच्च (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जात्या च सदृशाः सर्वे कुलेन सदृशास्तथा ॥ ३० ॥  
@@ -718,6 +867,11 @@ This is an indication of defeat. It is not by courage, nor by intelligence, nor 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जाति और कुलमें सभी एक समान हो सकते हैं; परंतु उद्योग, बुद्धि और रूप-सम्पत्तिमें सबका एक-सा होना सम्भव नहीं है। शत्रुलोग गणराज्यके लोगोंमें भेदबुद्धि पैदा करके तथा उनमेंसे कुछ लोगोंको धन देकर भी समूचे संघमें फूट डाल देते हैं; अतः संघबद्ध रहना ही गणराज्यके नागरिकोंका महान् आश्रय है॥३०-३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि शांति पर्वदल्लि राजधर्म पर्वदल्लि गणवृत्त ऎन्नुव नूराऎंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

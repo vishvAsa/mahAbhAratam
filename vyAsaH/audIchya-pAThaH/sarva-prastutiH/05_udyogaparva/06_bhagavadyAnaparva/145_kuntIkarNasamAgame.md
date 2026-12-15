@@ -14,6 +14,11 @@ title_full = "145 कुन्तीका कर्णको अपना प�
 
 कुन्तीका कर्णको अपना प्रथम पुत्र बताकर उससे पाण्डवपक्षमें मिल जानेका अनुरोध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुंतियु कर्णनिगॆ अवनु तन्न मत्तु सूर्यन मगनॆंदू पांडवरॊंदिगॆ सेरॆंदू, “सूतपुत्र ऎन्नुव शब्धवु निनगॆ बेड. पार्थनॆंदॆनिसिको!” ऎन्नुवुदु (1-12).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "145 कुन्तीका कर्णको अपना प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “राधेय, आदिरथि, नानु कर्णनु निनगॆ नमस्करिसुत्तेनॆ. इल्लिगॆ नीनु एकॆ बंदिद्दीयॆ मत्तु नानु एनु माडलि?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -66,6 +76,11 @@ _कर्ण बोला—_ देवि! मैं राधा तथा �
 "Kunti said, 'Thou art Kunti's son, and not Radha's. Nor is Adhiratha thy father. Thou, O Karna, art not born in the Suta order. Believe what I say. Thou wert brought forth by me while a maiden. I held thee first in my womb.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंतियु हेळिदळु: “नीनु कौंतेय! राधेयनल्ल. अधिरथनु निन्न पितनल्ल. कर्ण! नीनु सूतकुलदल्लि जनिसिदवनल्ल. नन्न मातन्नु तिळिदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कौन्तेयस्त्वं न राधेयो न तवाधिरथः पिता।  
@@ -89,6 +104,11 @@ _कुन्तीने कहा—_ कर्ण! तुम राधाक�
 <details><summary>Ganguli</summary>
 
 O son, thou wert born in the palace of Kuntiraja.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कन्यॆयागिद्दाग ननगॆ नीनु ज्येष्ठनागि हुट्टिदॆ. कुंतीभोजन भवनदल्लि हॊट्टॆयल्लि निन्नन्नु हॊत्तिद्दॆ. पुत्रक! नीनु पार्थनागिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -116,6 +136,11 @@ O son, thou wert born in the palace of Kuntiraja.
 O Karna, that divine Surya who blazeth forth in light and maketh everything visible, O foremost of all wielders of weapons, begat thee upon me. O irresistible one, thou, O son, wert brought forth by me in my father's abode, decked with (natural) ear-rings and accoutred in a (natural) coat of mail, and blazing forth in beauty. That thou, without knowing thy brothers, shouldst, therefore, from ignorance, wait upon Dhritarashtra's son, is not proper.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्ण! देव विरोचन, ऎल्लवन्नू प्रकाशगॊळिसुव शस्त्रभृतरल्लि शेष्ठ तपननु नन्नल्लि निन्नन्नु हुट्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकाशकर्मा तपनो योऽयं देवो विरोचनः।  
@@ -135,6 +160,11 @@ O Karna, that divine Surya who blazeth forth in light and maketh everything visi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्र! कुंडल-कवचगळिंदॊडगूडि, दुर्धर्ष देवगर्भनाद नीनु श्रीयिंद आवृतनागि तंदॆय मनॆयल्लि नन्न मगनागि हुट्टिद्दॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -161,6 +191,11 @@ O Karna, that divine Surya who blazeth forth in light and maketh everything visi
 It is improper in thee especially, O son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र! निन्न सहोदररन्नु तिळियदे अज्ञानदिंद ई रीति धार्तराष्ट्रन सेवॆ माडुवुदु निनगॆ सरियल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वं भ्रातॄनसम्बुद्ध्य मोहाद् यदुपसेवसे।  
@@ -184,6 +219,11 @@ It is improper in thee especially, O son.
 <details><summary>Ganguli</summary>
 
 The gratification of one's father and one's mother, who is the sole displayer of affection (for her child), hath, O son, in the matter of ascertaining the duties of men, been declared to be the highest of all duties.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्र! तंदॆ-तायियर उद्देशगळन्नु पूरैसुवुदु नरर धर्मफलवॆंदु धर्मनिश्चयवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -216,6 +256,11 @@ The gratification of one's father and one's mother, who is the sole displayer of
 Acquired formerly by Arjuna, the prosperity of Yudhishthira hath, from avarice, been wrested by wicked persons. Snatching it back from Dhritarashtra's sons, do thou enjoy that prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ अर्जुननु संपादिसिद, नंतर कॆट्ट धार्तराष्ट्ररिंद मोसदिंद अपहरिसल्पट्ट युधिष्ठिरन संपत्तन्नु भोगिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनेनार्जितां पूर्वं हृतां लोभादसाधुभिः।  
@@ -239,6 +284,11 @@ Acquired formerly by Arjuna, the prosperity of Yudhishthira hath, from avarice, 
 <details><summary>Ganguli</summary>
 
 Let the Kurus behold today the union of Karna and Arjuna. Beholding thee and thy brother united together in bonds of brotherly love, let those wicked persons bow down unto ye.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु कुरुगळु कर्णार्जुनरु ऒंदागुवुदन्नु नोडलि. निम्मिब्बर सौभ्रातृत्ववन्नु नोडि कॆट्ट जनरु तलॆबागलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -269,6 +319,11 @@ Let the Kurus behold today the union of Karna and Arjuna. Beholding thee and thy
 <details><summary>Ganguli</summary>
 
 Let Karna and Arjuna be named in the same breath as Rama and Janardana. If you two are united together, what cannot be accomplished in the world?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राम-जनार्दनरंतॆ नीविब्बरू कर्णार्जुनरागिरि. नीविब्बरू ऒंदादरॆ निमगॆ ई लोकदल्लि यावुदु ताने असाध्य?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -307,6 +362,11 @@ Let Karna and Arjuna be named in the same breath as Rama and Janardana. If you t
 O Karna, surrounded by thy brothers, thou wilt, without doubt, blaze forth like Brahma Himself, surrounded by the gods on the platform of a great sacrifice. Endued with every virtue, thou art the first of all my relations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्ण! वेद मत्तु वेदांग ई ऐदरिंद परिवृतनाद ब्रह्मनंतॆ नीनु ऐवरु सहोदररिंद परिवृतनागि कंगॊळिसुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्ण शोभिष्यसे नूनं पञ्चभिर्भ्रातृभिर्वृतः।  
@@ -332,6 +392,11 @@ O Karna, surrounded by thy brothers, thou wilt, without doubt, blaze forth like 
 Let not the epithet Suta's son attach to thee. Thou art a Partha, endued with great energy.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रेष्ठ गुणगळिंद कूडिद नीनु नन्न ज्येष्ठ. बंधुगळल्लि श्रेष्ठ! सूतपुत्र ऎन्नुव शब्धवु निनगॆ बेड. वीर्यवान्! पार्थनॆंदॆनिसिको!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपपन्नो गुणैः सर्वैर्ज्येष्ठः श्रेष्ठेषु बन्धुषु।  
@@ -341,6 +406,11 @@ Let not the epithet Suta's son attach to thee. Thou art a Partha, endued with gr
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अपने श्रेष्ठ स्वभाववाले बन्धुओंके बीचमें तुम सर्वगुणसम्पन्न ज्येष्ठ भ्राता परम पराक्रमी कुन्तीपुत्र कर्ण हो। तुम्हारे लिये सूतपुत्र शब्दका प्रयोग नहीं होना चाहिये॥१२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि कर्णविवाद पर्वदल्लि कुंतीकर्णसमागमदल्लि नूरानल्वत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

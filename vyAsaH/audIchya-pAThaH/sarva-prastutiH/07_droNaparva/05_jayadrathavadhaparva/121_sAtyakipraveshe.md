@@ -34,6 +34,11 @@ title_full = "121 सात्यकिके द्वारा पाषाण
 "Dhritarashtra said, 'Beholding the grandson of Sini proceeding towards Arjuna, grinding as he went that large force, what, indeed, O Sanjaya, did those shameless sons of mine do?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! आ महासेनॆयन्नु भग्नगॊळिसि अर्जुनन समीपक्कॆ शैनेय सात्यकियु हॊरटु होदनंतर नाचिकॆगॊंड नन्न मक्कळु एनु माडिदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रमृद्य महत् सैन्यं यान्तं शैनेयमर्जुनम्।  
@@ -64,6 +69,11 @@ _धृतराष्ट्रने पूछा—_ संजय! मेर�
 When Yuyudhana who 'is equal to Savyasachin himself was before them, how, indeed, could those wretches, that were at the point of death, set their hearts upon battle?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सव्यसाचिय सदृशनागि आ सात्यकियु नडॆदुकॊंडिदुदन्नु नोडि युद्धदल्लि प्राणतॊरॆयलु सिद्धरागिद्द नम्मकडॆय योधर धृतियु हेगिद्दितु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं वैषां तदा युद्धे धृतिरासीन्मुमूर्षताम्।  
@@ -87,6 +97,11 @@ When Yuyudhana who 'is equal to Savyasachin himself was before them, how, indeed
 <details><summary>Ganguli</summary>
 
 What also did all those Kshatriyas, vanquished in battle, then, do? How, indeed, could Satyaki of world-wide renown pass through them in battle?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सेनॆय मध्यदल्लि पराजितराद अवरु क्षात्रधर्मद कुरितु एनु मातनाडिकॊंडरु? युद्धदल्लि महायशराद अवरन्नु सात्यकियु हेगॆ अतिक्रमिसिदनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +129,11 @@ What also did all those Kshatriyas, vanquished in battle, then, do? How, indeed,
 How also, O Sanjaya, when my sons were alive, could the grandson of Sini go to battle? Tell me all this. This is exceedingly wonderful, O sire, that I have heard from thee, viz., this encounter between one and the many, the latter, again, being all mighty car-warriors. O Suta, I think, Destiny is now unpropitious to my sons, since so many mighty car-warriors have been slain by that one warrior of the Satwata race, Alas, O Sanjaya, my army is no match for even one warrior, viz., Yuyudhana inflamed with wrath.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! अल्लि नन्न मक्कळु जीवंतवागिरुवागले युद्धदल्लि शैनेय सात्यकियु हेगॆ हॊरटुहोदनु ऎंदु इद्दुदन्नु इद्दहागॆ ननगॆ हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं च मम पुत्राणां जीवतां तत्र संजय।  
@@ -133,6 +153,11 @@ How also, O Sanjaya, when my sons were alive, could the grandson of Sini go to b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! महरथराद अनेक शत्रुगळॊडनॆ ऒब्बने युद्धमाडि उळिदुकॊंडिरुव ई अद्भुतवन्नु निन्निंदले केळुत्तिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -165,6 +190,11 @@ How also, O Sanjaya, when my sons were alive, could the grandson of Sini go to b
 Let all the Pandavas hang up these weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म सात्वतनिंद समरदल्लि अनेकरु वधिसल्पट्टरु ऎंदरॆ दुर्भाग्यराद नन्न मक्कळिगॆ विपरीत परिणामवे आगिदॆ ऎंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विपरीतमहं मन्ये मन्दभाग्यं सुतं प्रति।  
@@ -185,6 +215,11 @@ Let all the Pandavas hang up these weapons.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरॆल्लरू ऒंदॆडॆ निल्ललि30. संजय! क्रुद्धनाद युयुधाननॊब्बनिगू नन्न सेनॆयु साटियागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकस्य हि न पर्याप्तं यत्सैन्यं तस्य संजय।  
@@ -204,6 +239,11 @@ Let all the Pandavas hang up these weapons.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चित्रयोधि युद्धदुर्मद द्रोणनन्नु समरदल्लि जयिसि सात्यकियु सिंहवु जिंकॆगळ हिंडन्नु हेगो हागॆ नन्न मक्कळन्नु वधिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -230,6 +270,11 @@ Let all the Pandavas hang up these weapons.
 Vanquishing in battle Drona himself who skilled in weapons and conversant with all modes of warfare, Satyaki will slay my sons, like a lion slaying smaller animals. Numerous heroes, of whom Kritavarman is the first, contending vigorously in battle, could not slay Yuyudhana. The latter, without doubt, will slay my sons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आहवदल्लि कृतवर्मने मॊदलाद अनेक शूररु प्रयत्निसिदरू पुरुषर्षभ युयुधान सात्यकियन्नु संहरिसलु शक्यरागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतवर्मादिभिः शूरैर्यत्तैर्बहुभिराहवे ।  
@@ -253,6 +298,11 @@ Vanquishing in battle Drona himself who skilled in weapons and conversant with a
 <details><summary>Ganguli</summary>
 
 Phalguna himself fought not in the manner in which the renowned grandson of Sini has fought.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महायशस्वि शिनिय मॊम्मग सात्यकियु यावरीतियल्लि युद्ध माडिदनो आ रीतिय युद्धवन्नु अल्लि फल्गुननू कूड माडिरलिक्किरलिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -283,6 +333,11 @@ Phalguna himself fought not in the manner in which the renowned grandson of Sini
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'All this, O king, has been brought about by thy evil counsels and the acts of Duryodhana. Listen attentively to what, O Bharata, I say unto thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! निन्न दुर्मंत्र31दिंदागि मत्तु दुर्योधननु माडबारदुदन्नु माडिदुदक्कागि नडॆदुदन्नु हेळलु प्रयत्निसुत्तेनॆ. समाधानचित्तनागि केळु भारत!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1489,6 +1544,11 @@ Those (other) car-warriors also with whom Duhsasana had proceeded, all struck wi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पहले दुःशासन जिन रथियोंके साथ लौटा था, वे सब-के-सब भयभीत होकर द्रोणाचार्यके रथकी ओर भाग गये॥५८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि जयद्रथवध पर्वदल्लि सात्यकिप्रवेश ऎन्नुव तॊंभत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

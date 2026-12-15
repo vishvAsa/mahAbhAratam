@@ -19,6 +19,11 @@ title_full = "013 जरत्कारुका अपने पितरों
 
 जरत्कारुका अपने पितरोंके अनुरोधसे विवाहके लिये उद्यत होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+आस्तीकन कथॆयन्नु हेळलु शौनकनु उग्रश्रवनन्नु केळुवुदु (1-5). आस्तीकन कथॆय सारांश (6-45).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -44,6 +49,15 @@ title_full = "013 जरत्कारुका अपने पितरों
 (Astika Parva)
 
 "Saunaka said, 'For what reason did that tiger among kings, the royal Janamejaya, determine to take the lives of the snakes by means of a sacrifice? O Sauti, tell us in full the true story.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शौनकनु हेळिदनु: “राजशार्दूल राज जनमेजयनु याव कारणक्कागि सर्पसत्रदल्लि सर्पगळन्नु नाशगॊळिसलु निर्धरिसिदनु ऎन्नुवुदन्नु ननगॆ हेळु.
+
+जपिसुवरल्लि श्रेष्ठ द्विजश्रेष्ठ आस्तीकनादरो याव कारणक्कागि उरियुत्तिरुव बॆंकियिंद आ भुजगगळन्नु रक्षिसिदनु?
+
+आ सर्पसत्रवन्नु कैगॊंड राजनु यार पुत्र? मत्तु आ द्विजातिप्रवरनु यार पुत्र? ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -101,6 +115,11 @@ _शौनकजीने पूछा—_ सूतजी! राजाओं�
 Tell us also why Astika, that best of regenerate ones, that foremost of ascetics, rescued the snakes from the blazing fire. Whose son was that monarch who celebrated the snake-sacrifice? And whose son also was that best of regenerate ones?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “उत्तम वाग्मि द्विजने! हिंदिनिंद हेळिकॊंडु बंदिरुव आस्तीक ऎन्नुव ई महदाख्यानवन्नु संपूर्णवागि केळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महदाख्यानमास्तीकं यथैतत् प्रोच्यते द्विज ॥ ४ ॥  
@@ -138,6 +157,11 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 "Sauti said, 'O best of speakers, this story of Astika is long. I will duly relate it in full, O listen!'
 
 "Saunaka said, 'I am desirous of hearing at length the charming story of that Rishi, that illustrious Brahmana named Astika.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शौनकनु हेळिदनु: “आ यशस्वि ब्राह्मण आस्तीकन मनोहर पुराण कथॆयन्नु संपूर्णवागि केळलु बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -178,6 +202,15 @@ _शौनकजीने कहा—_ सूतनन्दन! पुरा�
 <details><summary>Ganguli</summary>
 
 "Sauti said, 'This history (first) recited by Krishna-Dwaipayana, is called a Purana by the Brahmanas. It was formerly narrated by my wise father, Lomaharshana, the disciple of Vyasa, before the dwellers of the Naimisha forest, at their request.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “हिरियरु ई इतिहासवन्नु नैमिषारण्यवासिगळिगॆ कृष्णद्वैपायननु हेळिद पुराणवॆंदु परिगणिसुत्तारॆ.
+
+हिंदॆ नन्न तंदॆ व्यासशिष्य, मेधावि, सूत लोमहर्षणनु ब्राह्मणर केळिकॆयंतॆ इदन्नु हेळिदनु. [^bmr_01_013_13_1]
+
+[^bmr_01_013_13_1]: गोरखपुर संपुटदल्लि इदक्कॆ मॊदलिरुव ई श्लोकवु आस्तीकन कथॆयन्नु मॊदलु व्यासनु नैमिषारण्यदल्लि हेळिदनु ऎंदु सूचिसुत्तदॆ: इतिहासमिमं विप्राः पुराणं परिचक्षते। कृष्णद्वैपानयप्रोक्तं नैमिषारण्यवासिषु।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -228,6 +261,11 @@ _उग्रश्रवाजीने कहा—_ शौनकजी! ब�
 I was present at the recital, and, O Saunaka, since thou askest me, I shall narrate the history of Astika exactly as I heard it. O listen, as I recite in full that sin-destroying story.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शौनक! निन्न केळिकॆयंतॆ नानु निनगॆ अल्लि केळिद ई आस्तीक आख्यानवन्नु यथावत्तागि हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदमास्तीकमाख्यानं तुभ्यं शौनक पृच्छते।  
@@ -251,6 +289,13 @@ I was present at the recital, and, O Saunaka, since thou askest me, I shall narr
 <details><summary>Ganguli</summary>
 
 "The father of Astika was powerful like Prajapati. He was a Brahma-charin, always engaged in austere devotions. He ate sparingly, was a great ascetic, and had his lust under complete control.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभु प्रजापतिय सरिसम, सदा उग्रतपस्सिनल्लि निरत ब्रह्मचारियु आस्तीकन तंदॆ. यायावरर कुलदल्लि[^bmr_01_013_13_2] हुट्टिद, आ धर्मज्ञ, संशितव्रत महान् ऋषियु जरत्कारु ऎंदु ख्यातनागिद्दनु.
+
+[^bmr_01_013_13_2]: यायावरा नाम ब्राह्मणा असंस्ते अर्धमासादग्निहोत्रमजुह्वन् (भरद्वाजः) अर्थात्: ऒंदॊंदु हळ्ळियल्लि ऒंदॊंदु रात्रि कळॆयुत्ता प्रतिपक्षदल्लियू अग्निहोत्रमाडिकॊंडु संचरिसुव ब्राह्मणरिगॆ यायावररॆंदु हॆसरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -342,6 +387,13 @@ And he was known by the name of Jaratkaru. That foremost one among the Yayavaras
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ तिरुगाडुत्तिरुवाग अवनु ऒंदु आळवाद बावियल्लि तलॆ कॆळगॆ मत्तु कालुगळन्नु मेलॆ माडिकॊंडु नेलुत्तिरुव तन्न पितामहरन्नु कंडनु. [^bmr_01_013_13_3]
+
+[^bmr_01_013_13_3]: इदक्कॆ मॊदलु गोरखपुर संपुटदल्लि यायावर कुलद लक्षणवन्नु वर्णिसुव ई श्लोकगळिवॆ: स कदाचिन्महाभागस्तपोबलसमन्वितः। चचार पृथिवीं सर्वां यत्रसायंगृहो मुनिः।। तीर्थेषु च समाप्लानं कुर्वन्नटति सर्वशः। चरन्दीक्षां महातेजा दुश्चरामकृतात्मभिः।। वायुभक्षो निराहारः शुष्यन्ननिमिषो मुनिः। इतस्ततः परिचरन्दीप्तपावकसप्रभः। अर्थात्: आ तपोबलसमन्वितनु ऒम्मॆ प्रपंचपर्यटन माडलु हॊरटनु. पुण्यप्रद तीर्थगळिगॆ होगि यथाविधि स्नान-पितृपूजॆगळन्नु माडि मुंदुवरॆयुवुदु, सायंकालवागुत्तले ऒंदॆडॆ तंगुवुदु, इदु अवन दिनचरियागित्तु. आहारद बयकॆयिरद अवनु निराहारनागि गाळियन्ने सेविसुत्तिरुत्तिद्दनु. धगधगिसुव बॆंकिय तेजस्सिद्द अवनु अल्लल्लि संचरिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वायुभक्षो निराहारः शुष्यन्ननिमिषो मुनिः।  
@@ -374,6 +426,11 @@ And he was known by the name of Jaratkaru. That foremost one among the Yayavaras
 <details><summary>Ganguli</summary>
 
 We are sinking low into the earth for want of offspring.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न पितामहरन्नु कंड जरत्कारुवु अवरन्नुद्देशिसि हेळिदनु: “हत्तिरदल्लिये निगूढवागि वासिसुत्तिरुव इलिगळु संपूर्णवागि तिन्नुत्तिरुव ई वीरण दारवन्नु हिडिदु अधोमुखरागि नेलुत्तिरुव नीवु यारु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -434,6 +491,11 @@ We are sinking low into the earth for want of offspring.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पितृगळु हेळिदरु: “संशितव्रत यायावर ऎंब हॆसरिन ऋषिगळु नावु. संतानद कॊरतॆयिंदागि नावु ई मेदिनिय कॆळगॆ बीळुत्तिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यायावरा नाम वयमृषयः संशितव्रताः।  
@@ -459,6 +521,11 @@ _पितर बोले—_ ब्रह्मन्! हमलोग कठ�
 We have a son named Jaratkaru. Woe to us! That wretch hath entered upon a life of austerities only! The fool doth not think of raising offspring by marriage! It is for that reason, viz., the fear of extinction of our race, that we are suspended in this hole. Possessed of means, we fare like unfortunates that have none! O excellent one, who art thou that thus sorrowest as a friend on our account? We desire to learn, O Brahmana, who thou art that standest by us, and why, O best of men, thou sorrowest for us that are so unfortunate.'
 
 "Jaratkaru said, 'Ye are even my sires and grandsires I am that Jaratkaru! O, tell me, how I may serve you.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्पभाग्यराद नम्म ऒब्बने संतति प्रसिद्ध जरत्कारु. आ मंदभाग्यनु निरंतरवागि तपस्सिनल्लिये तॊडगिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -494,6 +561,15 @@ We have a son named Jaratkaru. Woe to us! That wretch hath entered upon a life o
 <details><summary>Ganguli</summary>
 
 "The fathers then answered, 'Try thy best, O child, to beget a son to extend our line. Thou wilt then, O excellent one, have done a meritorious art for both thyself and us. Not by the fruits of virtue, not by ascetic penances well hoarded up, acquireth the merit which one doth by becoming a father. Therefore, O child, by our command, set thy heart upon marriage and offspring. Even this is our highest good.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ मूढनु पत्नियिंद पुत्ररन्नु पडॆयलु प्रयत्निसुत्तिल्ल. हागागि संतानापेक्षॆयिंद नावु ई बावियल्लि ई रीति नेलिकॊंडिद्देवॆ.
+
+साधनगळिद्दरू ई अनाथ दुष्कृतिगॆ इळिदिद्देवॆ. सत्तम! नम्म बंधुवो ऎंबंतॆ नम्म मेलॆ अनुकंप तोरुत्तिरुव नीनु यारु?
+
+ब्राह्मण! इल्लि निंतिरुव नीनु यारु मत्तु नम्म मेलॆ अनुकंपनागि एकॆ शोचिसुत्तिद्दीयॆ ऎंदु तिळियलु बयसुत्तेवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -545,6 +621,11 @@ We have a son named Jaratkaru. Woe to us! That wretch hath entered upon a life o
 "Jaratkaru replied, 'I shall not marry for my sake, nor shall I earn wealth for enjoyment, but I shall do so for your welfare only.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जरत्कारुवु हेळिदनु: “नीवु नन्न पूर्वजरु, पितृ-पितामहरु. आ जरत्कारुवु नाने. निमगागि एनु माडबेकु हेळि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम पूर्वे भवन्तो वै पितरः सपितामहाः।  
@@ -570,6 +651,11 @@ _जरत्कारुने कहा—_ महात्माओ! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पितृगळु हेळिदरु: “मगु! निन्न स्वंतक्कागि मत्तु नमगागि कुल संतानक्कॆ प्रयत्निसु. इदे धर्म. मगु! पुत्ररिंद दॊरॆयुव गतियु धर्म-तपोफलगळन्नु कूडिडुवुदरिंद दॊरॆयुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यतस्व यत्नवांस्तात संतानाय कुलस्य नः।  
@@ -593,6 +679,11 @@ _पितर बोले—_ तात! तुम हमारे कुलक
 <details><summary>Ganguli</summary>
 
 According to this understanding, I shall, agreeably to the Sastric ordinance, take a wife for attaining the end.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद पुत्र! पत्नि मत्तु संततिगोस्कर मनस्सिट्टु प्रयत्न माडु. केवल इदरिंद नमगॆ परम हितवागुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -640,6 +731,11 @@ According to this understanding, I shall, agreeably to the Sastric ordinance, ta
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जरत्कारुवु हेळिदनु: “पत्नियन्नु माडिकॊळ्ळुवुदिल्ल ऎंदु सदा नन्न मनस्सिनल्लित्तु. आदरॆ निम्म हितक्कागि पत्नियन्नु पडॆयुव कार्यवन्नु माडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न दारान् वै करिष्येऽहं न धनं जीवितार्थतः।  
@@ -665,6 +761,11 @@ _जरत्कारुने कहा—_ पितामहगण! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+समय बंदाग विधिपूर्वकवागि अदन्नू माडुत्तेनॆ. आदरॆ नन्नदे नियमगळ मेलॆ. अन्यथा इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समयेन च कर्ताहमनेन विधिपूर्वकम्।  
@@ -684,6 +785,11 @@ _जरत्कारुने कहा—_ पितामहगण! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ कन्यॆयु नन्न हॆसरन्ने हॊंदिरबेकु मत्तु अवळन्नु अवळ बंधुगळु स्व-इच्छॆयिंद ननगॆ भिक्षवागि कॊट्टिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -715,6 +821,11 @@ _जरत्कारुने कहा—_ पितामहगण! मै�
 I shall not act otherwise. If a bride may be had of the same name with me, whose friends would, besides, willingly give her to me as a gift in charity, I shall wed her duly. But who will give his daughter to a poor man like me for wife. I shall, however, accept any daughter given to me as alms. I shall endeavour, ye sires, even thus to wed a girl! Having given my word, I will not act otherwise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशेषवागि दरिद्रनागिरुव ननगॆ हॆंडतियन्नु यारु तानॆ नीडुवरु? आदरॆ यारादरू ननगॆ भिक्षॆयागि कॊट्टरॆ अवळन्नु स्वीकरिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दरिद्राय हि मे भार्यां को दास्यति विशेषतः।  
@@ -734,6 +845,11 @@ I shall not act otherwise. If a bride may be had of the same name with me, whose
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पितामहरॆ! ई रीति दॊरकिद पत्नियन्नु मदुवॆयागुत्तेनॆ. बेरॆ यावरीतियल्लि दॊरॆतरू नानु मदुवॆयागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -760,6 +876,11 @@ I shall not act otherwise. If a bride may be had of the same name with me, whose
 Upon her I will raise offspring for your redemption, so that, ye fathers, ye may attain to eternal regions (of bliss) and may rejoice as ye like.'"
 
 So ends the thirteenth section in the Astika Parva of the Adi Parva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न पितृगळाद निम्म उद्धारक्कागि मत्तु नीवु शाश्वत स्थानवन्नु पडॆदु सुखदिंदिरबेकॆंदु नानु अवळल्लि मगनन्नु पडॆयुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

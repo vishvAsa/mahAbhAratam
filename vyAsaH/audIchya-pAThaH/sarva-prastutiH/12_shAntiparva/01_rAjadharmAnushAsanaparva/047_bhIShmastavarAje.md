@@ -14,6 +14,11 @@ title_full = "047 भीष्मद्वारा भगवान् श्र
 
 भीष्मद्वारा भगवान् श्रीकृष्णकी स्तुति—भीष्मस्तवराज
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीष्मस्तवराजः (1-72).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "047 भीष्मद्वारा भगवान् श्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “शरतल्पदल्लि मलगिद्द भरतर पितामह भीष्मनु हेगॆ देहत्याग माडिदनु मत्तु आग अवनु याव योगधारणॆ माडिद्दनु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,11 @@ _जनमेजयने पूछा—_ बाणशय्यापर सो
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! कुरुशार्दूल! शुचियागि एकमनस्कनागि सावधानदिंद महात्म भीष्मन देहत्यागद कुरितु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणुष्वावहितो राजन् शुचिर्भूत्वा समाहितः।  
@@ -80,6 +95,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दिवाकरनु उत्तरायणक्कॆ तिरुगिदॊडनॆये भीष्मनु एकाग्रचित्तनागि तन्न मनस्सन्नु बुद्धियॊडनॆ मत्तु बुद्धियन्नु आत्मनल्लि लीनगॊळिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -108,6 +128,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नूरारु बाणगळिंद चुच्चल्पट्ट भीष्मनु किरणगळन्नु पसरिसुव सूर्यनंतॆयू; वेदगळन्नु तिळिदिद्द व्यास, सुरर्षि नारद, देवस्थान, वात्स्य, अश्मक, सुमंतु मत्तु इन्नू अनेक महात्म महाभाग मुनिगणगळु, श्रद्धॆ-शमोपेतराद ब्राह्मणसत्तमरिंद सुत्तुवरॆयल्पट्टु,  ग्रहगळिंद सुत्तुवरॆयल्पट्ट चंद्रनंतॆ अपार कांतियिंद प्रकाशिसुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -210,6 +235,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शरतल्पदल्लि मलगिद्द पुरुषव्याघ्र भीष्मनादरो कैमुगिदु कर्म-मनस्सु-वाणिगळ मूलक कृष्णनन्नु ध्यानिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मस्तु पुरुषव्याघ्रः कर्मणा मनसा गिरा ॥ १३ ॥  
@@ -237,6 +267,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु पुष्टनादद स्वरदल्लि मधुसूदन, योगेश्वर, पद्मनाभ, जिष्णु, जगत्पति विष्णुवन्नु स्तुतिसतॊडगिदनु.
+
+शुचियागि आ वाग्विदरल्लि श्रेष्ठ परमधर्मात्म भीष्मनु प्रभु वासुदेवनन्नु ई रीति स्तुतिसिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -274,6 +311,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“विवरवाद मत्तु संक्षेपवाद याव वाणियिंद कृष्णनन्नु आराधिसुवॆनो अदरिंदले आ पुरुषोत्तमनु सुप्रीतनागलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरिराधयिषुः कृष्णं वाचं जिगदिषामि याम् ॥ १६ ॥  
@@ -298,6 +340,13 @@ _भीष्मजी बोले—_ मैं श्रीकृष्णक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शुचियागि तत्परनागि नन्न सर्ववन्नू आत्मनल्लि योजिसि आ शुचिषद, हंस, परमेष्टि, प्रजापतियन्नु शरणुहोगुत्तेनॆ. [^bmr_12_047_47_1]
+
+[^bmr_12_047_47_1]: शुचिं शुचिपदं ऎन्नुव पाठांतरविदॆ (भारत दर्शन)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +443,25 @@ Thou art as immobile now, O Madhava, as a wooden post or a stone.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दारदल्लि पोणिसल्पट्ट मणिगळंतॆ विश्व-भूतगळु यारल्लि नॆलॆसि सेरिकॊंडिवॆयो अवनन्नु; गट्टियाद दारदिंद कट्टल्पट्ट हूविन मालॆयंतॆ यारल्लि ई विश्ववे दृढवागि निंतिरुवुदो आ विश्वांग विश्वकर्मियन्नु; विश्वपरायणनू, सहस्रशिरस्सुगळुळ्ळवनू, सहस्रचरणगळुळ्ळवनू, सहस्राक्षनू, मत्तु नारायणनॆंदु करॆयल्पडुव देवनन्नू; सूक्ष्मगळल्लि सूक्ष्मनू, स्थूलगळल्लि स्थूलनू, भारवादवुगळिगिंत भारवादवनू, श्रेष्ठवादवुगळल्लि श्रेष्ठनू आगिरुववनन्नु; वाक्[^bmr_12_047_47_4], अनुवाक्[^bmr_12_047_47_5], निषत्[^bmr_12_047_47_6], उपनिषत्तु मत्तु सत्य साम[^bmr_12_047_47_7]गळल्लि यारन्नु सत्यकर्मनॆंदु वर्णिसुत्तारो अवनन्नु; नाल्करिंदाद चतुरात्मनन्नु[^bmr_12_047_47_8], सत्यदल्लि नॆलॆसिरुव सात्वतर ऒडॆयनन्नू, दिव्यवू गुह्यवू आद परम नामगळिंद यारन्नु अर्चिसुत्तारो आ देवनन्नु; भूमियल्लि ब्रह्मज्ञानवन्न रक्षिसलु अरणिय मंथनदिंद प्रज्वलिसव अग्नियन्नु हुट्टिसुवंतॆ देवकी देवी मत्तु वसुदेवरु हुट्टिसिद देवनन्नु; अनंत मोक्षवन्नु बयसि, कामनॆगळन्नु त्यजिसि, अनन्यभावदिंद आत्मनल्लि व्यवस्थितनागिरव यारन्नु काणुत्तारो आ कल्मषरहित गोविंदनन्नु; पुराणगळल्लि पुरुषनॆंदू, युगादिगळल्लि ब्रह्मनॆंदू, लयकालगळल्लि संकर्षणनॆंदू करॆयल्पडुव आद आ उपास्य कृष्णनन्नु उपासिसुत्तेनॆ. [^bmr_12_047_47_2] [^bmr_12_047_47_3]
+
+[^bmr_12_047_47_4]: कर्मांगगळिगॆ संबंधिसिद वेद मंत्रगळु
+
+[^bmr_12_047_47_5]: मंत्रार्थगळन्नु विवरिसुव ब्राह्मणवे इत्यादिगळु
+
+[^bmr_12_047_47_6]: देवतादिगळन्नु स्तुतिसुव मंत्रगळु
+
+[^bmr_12_047_47_7]: ज्येष्ठ साम
+
+[^bmr_12_047_47_8]: परमात्म-जीव-मनस्सु-अहंकारगळॆंब नाल्कु तत्त्वगळिंद वासुदेव-संकर्षण-प्रद्युम्न-अनिरुद्धरॆंब नाल्कु रूपगळन्नु ताळिरुववनु
+
+[^bmr_12_047_47_2]: भारतदर्शनदल्लि इदर मॊदलु ई कॆळगिन मूरु श्लोकगळु सेरिकॊंडिवॆ: (१) अनाद्यंतं परं ब्रह्म न देवानर्षयो विदुः।   एको यं वेद भगवान् धाता नारायणो हरिः।।   अर्थात्: आदि-अंत्यगळिल्लदिरुव, प्ररब्रह्म स्वरूपनन्नु देवतॆगळागली ऋषिगळागलि तिळिदुकॊंडिल्ल. ऎल्लर धारणॆ-पोषणॆगळन्नू माडुव नारायण अथवा हरियु एकमात्रनु. (२) नाराणादृषिगणास्तथा सिद्धमहोरगाः।   देवा देवर्षयश्चैव यं विदुः परमव्ययं।।   अर्थात्: आ नारायणनिंदले ऋषिगणगळु, सिद्धरू, महासर्पगळू, देवतॆगळू, मत्तु देवर्षिगळू आविर्भविसिरुत्तारॆ मत्तु अवनन्नु परम अव्ययनॆंदु तिळिदुकॊंडिरुत्तारॆ. (३) देवदानवगंधर्वा यक्षराक्षसपन्नगाः।   यं न जानंति को ह्येष कुतो वा भगवानिति।।   अर्थात्: देव-दानव गंधर्वरागली, यक्ष-राक्षस-पन्नगगळागली ई भगवंतनु यारु मत्तु ऎल्लिंद बंदनु ऎन्नुवदन्नु अरितिल्ल.
+
+[^bmr_12_047_47_3]: भारतदर्शनदल्लि ई श्लोकद मॊदलु इन्नॊंदु श्लोकविदॆ: यस्मिन्नित्यं तपस्तप्तं यदंगेष्वनुतिष्ठति।   सर्वात्मा सर्ववित्सर्वः सर्वज्ञः सर्वभावनः।।   अर्थत्: यार अनुग्रहक्कागि निरंतर तपस्सन्नाचरिसुवरो, यारु ऎल्लर हृदयगळल्लि विराजमाननागिरुवनो, यारु समस्तर आत्मस्वरूपनो, अंतह सर्वज्ञ, सर्वभावन, सर्वनू आगिरुववनन्नु शरणुहोगुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -597,6 +665,11 @@ Thou art as immobile now, O Madhava, as a wooden post or a stone.
 O illustrious God, thou art as still as the flame of a lamp burning in a place where there is no wind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारु इंद्र-वायुगळन्नू मीरिसिद कार्यगळन्नु माडुवनो, यार तेजस्सु सूर्यन तेजस्सिगिंतलू अधिकवागिरुवुदो, इंद्रिय-मनस्सु-बुद्धिगळिगू यारु अतीतनागिरुवनो आ प्रजापतिगॆ शरणु होगुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमनन्यो व्यपेताशीरात्मानं वीतकल्मषम् ।  
@@ -715,6 +788,11 @@ If I am fit to hear the cause, if it is no secret of thine, dispel, O god, my do
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यारन्नु विश्वकर्तारनॆंदू, जगत्तिनल्लिरुवुगळिगॆ ऒडॆयनॆंदू, जगत्तिन अध्यक्षनॆंदू करॆयुत्तारो आ अक्षर परमपदनिगॆ नमस्कारगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं वै विश्वस्य कर्तारं जगतस्तस्थुषां पतिम्।  
@@ -745,6 +823,11 @@ If I am fit to hear the cause, if it is no secret of thine, dispel, O god, my do
 <details><summary>Ganguli (vv. 39–40)</summary>
 
 Thou art the Creator and thou art the Destroyer.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदितिय गर्भदल्लि उदिसि दैत्यरन्नु नाशपडिसिद, ऒब्बनागिद्दरू हन्नॆरडागि जनिसिद, चिन्नद कांतियन्नु हॊंदिरुव सूर्यात्मनिगॆ नमस्करिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -778,6 +861,11 @@ Thou art the Creator and thou art the Destroyer.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शुक्लपक्षगळल्लि देवतॆगळन्नू कृष्णपक्षगळल्लि पितृगळन्नू अमृतदिंद तृप्तिपडिसुव, द्विजातियवर राज सोमात्मनिगॆ नमस्करिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -824,6 +912,11 @@ Thou art destructible and thou art indestructible.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महा तपस्सिन आचॆ बॆळकिनिंद प्रज्चलिसुत्तिरुव याव पुरुषनन्नु तिळिदु मृत्युवन्नु अतिक्रमिसबहुदो आ ज्ञेयात्मनिगॆ नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महतस्तमसः पारे पुरुषं ह्यतितेजसम्।  
@@ -854,6 +947,11 @@ Thou art destructible and thou art indestructible.
 Thou art without beginning and thou art without end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महा उक्थयज्ञदल्लि बृहंतनॆंदू, महाध्वरदल्लि अग्नियॆंदू यारन्नु विप्रसंघगळु हाडुत्तारो आ वेदात्मनिगॆ नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं बृहन्तं बृहत्युक्थे यमग्नौ यं महाध्वरे।  
@@ -878,6 +976,13 @@ Thou art without beginning and thou art without end.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऋग्यजुःसामगळन्ने आश्रयिसि, ऐदु विधद हविस्सु[^bmr_12_047_47_9]गळन्नु हॊंदिरुव, गायत्रिये मॊदलाद ऐदु छंदस्सुगळे तंतुगळागिरुव यज्ञवन्नु यारकुरितु माडुत्तारो आ यज्ञात्मनिगॆ नमस्करिसुत्तेनॆ.
+
+[^bmr_12_047_47_9]: धानाकरंभ-परिवाप-पुरोडाश-पयस्य इवु ऐदु विधद हविस्सुगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -936,6 +1041,13 @@ Thou art the first and the foremost of Beings.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यजुस्सॆंब हॆसरन्नू, छंधस्सुगळॆंब अंगांगगळन्नू, ऋग्यजुस्सामात्मिक यज्ञवॆंब शिरस्सन्नू, रथंतर मत्तु बृहत् गळन्नु प्रीतिवाक्यगळन्नू हॊंदिरुव सुपर्ण ऎन्नुव स्तोत्रात्मनिगॆ नमस्करिसुत्तेनॆ. [^bmr_12_047_47_10]
+
+[^bmr_12_047_47_10]: इदक्कॆ मॊदलु भारत दर्शनदल्लि ई श्लोकविदॆ: चतुर्भिश्च चतुर्भिश्च द्वाभ्यां पंचभिरेव च।   हूयते च पुनर्द्वाभ्यां तस्मै होमात्मने नमः।।   अर्थात्: आश्रावय ऎंब नाल्कु अक्षरगळु, अस्तुश्रौषट् ऎंब नाल्कु अक्षरगळु, यज ऎंब ऎरडक्षरगळु, ये यजामहे ऎंब ऐदु अक्षरगळु, वषट् ऎंब ऎरडक्षरगळु – ऒट्टु हदिनेळु अक्षरगळ मंत्रदिंद होममाडल्पडुव होमात्मनिगॆ नमस्करिसत्तेन.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः सुपर्णा यजुर्नामच्छन्दोगात्रस्त्रिवृच्छिराः ।  
@@ -967,6 +1079,11 @@ Thou art the first and the foremost of Beings.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजापतिगळ सहस्रवर्षपर्यंतद यज्ञदल्लि सुवर्णमय रॆक्कॆगळ पक्षिय रूपवन्नु धरिसि प्रकटवाद आ ऋषि हंसात्मनिगॆ नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः सहस्रसमे सत्रे जज्ञे विश्वसृजामृषिः।  
@@ -991,6 +1108,11 @@ Thou art the first and the foremost of Beings.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्लोकपादगळ समूहगळे अवयवगळागिरुव, पदगळ संधिगळे गिण्णुगळागिरुव, स्वराक्षर-व्यंजनगळे अलंकारप्रायवागिरुव दिव्याक्षर ऎंब हॆसरिनिंद करॆयल्पडुव वागात्मनिगॆ नमस्करिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1586,6 +1708,13 @@ Thus addressed, the illustrious younger brother of Vasava, recalling his mind, u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मार्थव्यवहारगळॆंब अंगगळिंदलू, अमृतयोनि सत्यदिंदलू सत्पुरुषरु अमरत्ववन्नु हॊंदलु सेतुवॆयन्नु कल्पिसिकॊडुव सत्यात्मनिगॆ नमस्करिसुत्तेनॆ. [^bmr_12_047_47_11]
+
+[^bmr_12_047_47_11]: भारतदर्शनदल्लि इदक्कॆ मॊदलु ई ऎरडु श्लोकगळिवॆ: (१) यज्ञांगो यो वराहो वै भूत्वा गामुज्जहार ह।   लोकत्रयहितार्थाय तस्मै वीरात्मने नमः।।   अर्थात्: यारु मूरुलोकगळ हितार्थवागि यज्ञमय वराहरूपवन्नु धरिसि पृथ्वियन्नु रसातलदिंद मेलक्कॆत्तिदनो आ वीर्यात्मनिगॆ नमस्करिसुत्तेनॆ. (२) यः शेते यागमास्थाय पर्यंके नागभूषिते।   फणासहस्ररचिते तस्मै निद्रात्मने नमः।।   अर्थात्: यारु योगमायॆयन्नाश्रयिसि शेषनागन साविर हॆडॆगळिंद रचितवाद दिव्यमंचद मेलॆ पवडिसिरुवनो आ निद्रात्मनिगॆ नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तनोति सतां सेतुमृतेनामृतयोनिना ।  
@@ -1610,6 +1739,11 @@ Thus addressed, the illustrious younger brother of Vasava, recalling his mind, u
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रत्येक धर्माचरणॆगळुळ्ळवरु, प्रत्येक धर्मगळ फलवन्नु अपेक्षिसुववरु यारन्नु प्रत्येक धर्मगळिंद अर्चिसुत्तारो आ धर्मात्मनिगॆ नमस्करिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1672,6 +1806,13 @@ Thus addressed, the illustrious younger brother of Vasava, recalling his mind, u
 Hence my mind also was concentrated on him. My mind was concentrated upon him, the twang of whose bowstring and the sound of whose palms Indra himself was unable to bear. I was thinking of him who having vanquished in a trice all the assembled kings (at the Self-choice of the daughters of the king of Kasi) abducted the three princesses for the marriage of his brother Vichitravirya. I was thinking of him who fought continually for three and twenty days with Rama himself of Bhrigu's race and whom Rama was unable to overcome. Collecting all his senses and concentrating his mind by the aid of his understanding, he sought my refuge (by thinking of me).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यक्तवादवुगळल्लि अव्यक्तनागिरुव अथवा बुद्धियल्लिरुव याव क्षेत्रज्ञनन्नु महर्षिगळु हुडुकुत्तारॆयो आ क्षेत्रात्मनिगॆ नमस्करिसुत्तेनॆ. [^bmr_12_047_47_12]
+
+[^bmr_12_047_47_12]: भारतदर्शनदल्लि इदक्कॆ मॊदलु ई श्लोकविदॆ: यतः सर्वे प्रसूयंते ह्यनंगात्मांगदेहिनः।   उन्मादः सर्वभूतानां तस्मै कामात्मने नमः।।   अर्थात्: याव अनंगदेहियिंद ऎल्लरू संतानवन्नु पडॆयुत्तारो आ सर्वप्राणिगळन्नू उन्मत्तरन्नागिसुव कामात्मनिगॆ नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं च व्यक्तस्थमव्यक्तं विचिन्वन्ति महर्षयः।  
@@ -1696,6 +1837,15 @@ Hence my mind also was concentrated on him. My mind was concentrated upon him, t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हदिनारु गुण[^bmr_12_047_47_14]गळिंद आवृतनागिरुव हदिनेळनॆयदागि आत्मा ऎंदु सांख्यरु करॆयुव आ आत्मस्थ सांख्यात्मनिगॆ नमस्करिसुत्तेनॆ. [^bmr_12_047_47_13]
+
+[^bmr_12_047_47_14]: हन्नॊंदु इंद्रियगळु (ऐदु ज्ञानेंद्रियगळु (श्रोत्र, त्वक्कु, जक्षुसु, जिह्वा, मत्तु नासिक); ऐदु कर्मेंद्रियगळु (वाक्कु, पाणि, पाद, पायु मत्तु उपस्थ); मत्तु मनस्सु) मत्तु पंचभूतगळु (पृथ्वी, आप्, तेजस्सु, वायु, आकाश) – ऒट्टु हदिनारु.
+
+[^bmr_12_047_47_13]: यं त्रिधात्मानमात्मस्थं अर्थात् आत्मनल्लिरुव सत्व-रजस्सु-तमो ऎंब मूरु गुणगळिंद कूडिदवनु ऎन्नुव पाठंतरविदॆ (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1727,6 +1877,11 @@ Hence my mind also was concentrated on him. My mind was concentrated upon him, t
 It was for this that I had centered my mind upon him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निद्रॆयिल्लदे श्वासगळन्नु नियंत्रिसि इंद्रियगळन्नु संयमदल्लिट्टुकॊंडु सत्त्वदल्लिये नॆलॆसिकॊंडु मनस्सन्नु बुद्धियल्लि लीनगॊळिसिद योगिगळु याव ज्योतियन्नु काणुत्तारो आ योगात्मनिगॆ नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं विनिद्रा जितश्वासाः सत्त्वस्थाः संयतेन्द्रियाः।  
@@ -1746,6 +1901,11 @@ It was for this that I had centered my mind upon him.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुण्य-पापगळु क्षयहॊंदिद नंतर पुनः हुट्टु-सावुगळ भयविल्लद शांत संन्यासिगळु यारन्नु सेरुत्तारॆयो आ मोक्षात्मनिगॆ नमस्करिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1767,6 +1927,11 @@ It was for this that I had centered my mind upon him.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सहस्रयुगगळ अंत्यदल्लि धगधगिसुव ज्वालॆगळॊंदिगॆ प्रळयाग्निय रूपवन्नु हॊंदि ऎल्लवन्नू भक्षिसुव घोरात्मनिगॆ नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽसौ युगसहस्रान्ते प्रदीप्तार्चिर्विभावसुः ।  
@@ -1786,6 +1951,11 @@ It was for this that I had centered my mind upon him.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इरुव ऎल्लवन्नू भक्षिसि जगत्तन्नु जलमयवन्नागिसि अदर मेलॆ बालकनागि मलगुव आ मायात्मनिगॆ नमस्करिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1832,6 +2002,15 @@ It was for this that I had centered my mind upon him.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नाल्कु समुद्रगळन्नू ऒंदुगूडिसि हासिगॆयन्नागिसिकॊंडु अदर मेलॆ मलगुव आ सहस्रशिरस, पुरुष, अमितात्म, योगनिद्रात्मनिगॆ नमस्करिसुत्तेनॆ. [^bmr_12_047_47_15]
+
+[^bmr_12_047_47_15]: इदक्कॆ मॊदलु भारतदर्शनदल्लि ई श्लोकविदॆ: तद्यस्य नाभ्यां संभूतं यस्मिन्विश्वं प्रतिष्ठितं।   पुष्करे पुष्कराक्षस्य तस्मै पद्मात्मने नमः।।   अर्थात्: यार नाभियिंद कमलवु हुट्टितो मत्तु आ कमलदल्लिये विश्ववु प्रतिष्ठितवागिरुवुदो आ पुष्कराक्ष पद्मात्मनिगॆ नमस्करिसुत्तेनॆ.
+
+हुट्टे इल्लद मत्तु इल्लदिरुवंतागद यार मेलॆ ई विश्ववु प्रतिष्ठितवागिदॆयो आ पुष्कर पुष्कराक्ष पद्मात्मनिगॆ नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रशिरसे चैव पुरुषायामितात्मने ।  
@@ -1860,6 +2039,11 @@ It was for this that I had centered my mind upon him.
 <details><summary>Ganguli (vv. 61–62)</summary>
 
 I was thinking of him whom Ganga conceived and brought forth according to ordinary human laws and whom Vasishtha took as a pupil.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यार केशराशिगळल्लि मेघगळिवॆयो, यार सर्वांगसंधिगळल्लि नदिगळिवॆयो, मत्तु यार हॊट्टॆयल्लि नाल्कू समुद्रगळिवॆयो आ तोयात्मनिगॆ नमस्करिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2002,6 +2186,13 @@ I was thinking of that hero of mighty energy and great intelligence who possesse
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यारु युगयुगदल्लियू योगमायॆयिंद अवतरिसुवनो, मास-ऋतु-आयन-संवत्सरगळु उरुळिदंतॆ सृष्टि-लयगळन्न नडॆसुत्तानो आ कालात्मनिगॆ नमस्करिसुत्तेनॆ. [^bmr_12_047_47_16]
+
+[^bmr_12_047_47_16]: इदक्कॆ मॊदलु भारतदर्शनदल्लि ई ऐदु श्लोकगळिवॆ: (१) यस्मात्सर्वाः प्रसूयंते सर्गप्रलयविक्रियाः।   यस्मिंश्चैव प्रलीयंते तस्मै हेत्वात्मने नमः।।   अर्थात्: सृष्टि-प्रळय रूपद समस्त विकारगळू यारिंद हुट्टुत्तवॆयो, मत्तु अंत्यदल्लि यारल्लि लीनगॊळ्ळुत्तवॆयो आ हेत्वात्म(ऎल्लक्कू कारणनादव) निगॆ नमस्करिसुत्तेनॆ. (२) यो निषण्णो भवेद्रात्रौ दिवा भवति विष्ठितः।   इष्टानिष्टस्य च द्रष्टा तस्मै द्रष्टात्मने नमः।।   अर्थात्: यारु रात्रियल्लि प्राणिगळॆल्लवू मलगि निद्रिसुत्तिरुवाग ऎल्लर हृदयगळल्लियू इरुव तानु मात्र जाग्रतनागिये इरुवनो, यारु हगलिनल्लि प्राणिगळ कर्मगळिगॆ साक्षियागिरुवनो मत्तु यारु सदाकाल प्राणिगळ इष्टानिष्टगळन्नु गमनिसुत्तिरुवनो आ द्रष्टात्मनिगॆ नमस्करिसुत्तेनॆ. (३) अकुंठं सर्वकार्येषु धर्मकार्यार्थमुद्यतं।   वैकुंठं स्य च तद्रूपं तस्मै कार्यात्मने नमः।।   अर्थात्: अडगडॆगळिल्लदे सर्वकार्यगळन्नु माडुव, धर्मार्थकार्यगळल्लिये तॊडगिरुव, मत्तु वैकुंठरूपनागिरुव कार्यात्मनिगॆ नमस्करिसुत्तेनॆ. (४) त्रिःसप्तकृत्वो यः क्षत्रं धर्मव्युत्क्रांतगौरवं।   क्रुद्धो निजघ्ने समरे तस्मै शौर्यात्मने नमः।।   अर्थात्: क्रुद्धनागि यारु धर्मगौरववन्नु उल्लंघिसिद क्षत्रिय समूहवन्नु इप्पत्तॊंदु बारि संहरिसिदनो आ शौर्यात्मनिगॆ नमस्करिसुत्तेनॆ. (५) विभज्य पंचदात्मानं वायुर्भूत्वा शरीरगः।   यश्चेष्टयति भूतानि तस्मै वाय्वात्मने नमः।।   अर्थात्: यार वायुस्वरूपवन्न ताळि ऎल्ल प्राणिगळ शरीरगळन्नू प्रवेशिसि तन्नन्नु प्राण-अपान-व्यान-उदान-समानगळॆंदु ऐदु प्रकारवागि विभागिसिकॊंडु क्रियाशीलरन्नागि माडुत्तानो आ वाय्वात्मनिगॆ नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युगेष्वावर्तते योगैर्मासर्त्वयनहायनैः ।  
@@ -2027,6 +2218,11 @@ I was thinking of that hero of mighty energy and great intelligence who possesse
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यारिगॆ ब्राह्मणने मुखनागिरुवनो, समस्त क्षत्रियरू भुजगळागिरुवरो, वैश्यरु हॊट्टॆ-तॊडॆगळागिरुवरो मत्तु यार पादगळल्लि शूद्ररु आश्रितरागिरुवरो आ वर्णात्मनिगॆ नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्म वक्त्रं भुजौ क्षत्रं कृत्स्नमूरूदरं विशः।  
@@ -2050,6 +2246,11 @@ I was thinking of that hero of mighty energy and great intelligence who possesse
 <details><summary>Ganguli</summary>
 
 I was thinking of him, O son of Pandu, who is the favourite disciple of Rama, the son of Jamadagni, and who is the receptacle of the sciences.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारिगॆ अग्नियु मुखनागिरुवनो, स्वर्गवु तलॆयागिरुवुदो, आकाशवु नाभियागिरुवुदो, भूमियु पादगळागिरुवुदो, सूर्यने कण्णागिरुवनो, मत्तु दिक्कुगळे किविगळागिरुववो आ लोकात्मनिगॆ नमस्करिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2132,6 +2333,11 @@ After that tiger among kings shall have, in consequences of his own achievements
 O lord of the earth, enquire of him about the four branches of knowledge (in respect of morality, profit., pleasure and salvation), about the sacrifices and the rites laid down for the four orders, about the four modes of life, and about the kingly duties in full. When Bhishma, that foremost one of Kuru's race, will disappear from the world, every kind of knowledge will disappear with him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशेषिक गुणगळिंद आकर्षितरागि विषयसुखगळल्लिये इरुववरन्नु विषयगळिंद रक्षिसुववनॆंदु यारन्नु करॆयुत्तारो आ गोप्त्रात्मनिगॆ नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विषये वर्तमानानां यं ते वैशेषिकैर्गुणैः।  
@@ -2162,6 +2368,11 @@ O lord of the earth, enquire of him about the four branches of knowledge (in res
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अन्न-पानगळॆंब इंधनरूपनागि रस-प्राणगळन्नु वृद्धिपडिसुत्ता यारु प्राणिगळन्नु धरिसिरुवनो आ प्राणात्मनिगॆ नमस्करिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2263,6 +2474,11 @@ Hearing these beneficial words of high import from Vasudeva, the righteous Yudhi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यारु कालातीतनागि, यज्ञातीतनागि, परक्किंतलू अत्यंत श्रेष्ठनागि, आद्यंतरहितनागि, विश्वक्के आदिभूतनागिरुवनो आ विश्वात्मनिगॆ नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रसातलगतः श्रीमाननन्तो भगवान् विभुः।  
@@ -2282,6 +2498,13 @@ Hearing these beneficial words of high import from Vasudeva, the righteous Yudhi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारु सृष्टिपरंपरॆय रक्षणार्थवागि ऎल्ल प्राणिगळन्नू स्नेहपाशगळ बंधनगळिंद विमोहगॊळिसुत्तानॆयो आ मोहात्मनिगॆ नमस्करिसुत्तेनॆ. [^bmr_12_047_47_17]
+
+[^bmr_12_047_47_17]: इदक्कॆ मॊदलु भारतदर्शनदल्लि ई नाल्कु श्लोकगळिवॆ: (१) प्राणानां धारणार्थाय योऽन्नं भुंक्ते चतुर्विधम्।   अंतर्भूतः पचत्यग्निस्तस्मै पाकात्मने नमः।।   प्राणगळन्नु धरिसिरलु चतुर्विध आहारवन्नु सेविसुव मत्तु ताने प्राणिगळल्लि जठराग्नियागि आहारवन्नु पचनमाडुव आ पाकात्मनिगॆ नमस्करिसुत्तेनॆ. (२) पिंगेक्षणसटं यस्य रूपं दंष्ट्रानखायुधं।   दानवेंद्रांतकरणं तस्मै दृप्तात्मने नमः।।   अर्थात्:  यार कण्णु-केसरगळु हळदी बण्णद्दागित्तो, यार आयुधगळु कोरॆदाडॆ-उगुरुगळागिद्दवो मत्तु यारु दानवेंद्र हिरण्यकशिपुवन्नु अंत्यगॊळिसिदनो आ दृप्तात्मनिगॆ नमस्करिसुत्तेनॆ. (३) यं न देवा न गंधर्वा न दैत्या न च दानवाः।   तत्त्वतो हि विजानंति तस्मै सूक्षात्मने नमः।।   अर्थात्: यारन्नु देवतॆगळागली, गंधर्वरागली, दैत्यरागली, दानवरागली तत्त्वतः अरियलाररो आ सूक्ष्मात्मनिगॆ नमस्करिसुत्तेनॆ. (४) रसातलगतः श्रीमाननंतो भगवान्विभुः।   जगद्धारयते कृत्सं तस्मै वीरात्मने नमः।।   अर्थात्: रसातलक्कॆ होगि इडी जगत्तन्नू हॊत्तिरुव श्रीमान् अनंत, भगवान्, विभु वीरात्मनिगॆ नमस्करिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2311,6 +2534,11 @@ Hearing these beneficial words of high import from Vasudeva, the righteous Yudhi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई आत्मज्ञानवु अन्नमय-प्राणमय-मनोमय-विज्ञानमय-आनंदमयगळॆंब ऐदु कोशगळल्लिरुवुदॆन्नुवुदन्नु तिळिदु ज्ञानयोगद मूलक योगिगळु यारन्नु साक्षात्करिसिकॊळ्ळुवरो आ ज्ञानात्मनिगॆ नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मज्ञानमिदं ज्ञानं ज्ञात्वा पञ्चस्ववस्थितम्।  
@@ -2335,6 +2563,13 @@ Hearing these beneficial words of high import from Vasudeva, the righteous Yudhi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारु अळतॆगॆ विषयवागदे इरुव शरीरवन्नु हॊंदिरुवनो, यार बुद्धिरूपी कण्णुगळु सर्वत्र व्यापिसिरुववो, यारल्लि अनंत विषयगळ समावेशविरुवुदो, यार तुदियन्नु काणलु साध्यविल्लवो आ चिंत्यात्मनिगॆ नमस्करिसुत्तेनॆ. [^bmr_12_047_47_18]
+
+[^bmr_12_047_47_18]: दिव्यात्मने नमः ऎन्नुव पाठांतरविदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2361,6 +2596,11 @@ Hearing these beneficial words of high import from Vasudeva, the righteous Yudhi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जटॆयन्नू-दंडवन्नू धरिसिरुव, लंबोदर शरीरी, यावागलू कमंडलुवन्नु हिडिदिरुव ब्रह्मात्मनिगॆ नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जटिने दण्डिने नित्यं लम्बोदरशरीरिणे।  
@@ -2386,6 +2626,11 @@ Hearing these beneficial words of high import from Vasudeva, the righteous Yudhi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शूलियू, त्रिदशेशनू, त्यंबकनू, महात्मनू, भस्मदिग्धनू, ऊर्ध्वलिंगनू आद रुद्रात्मनिगॆ नमस्करिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2444,6 +2689,15 @@ Hearing these beneficial words of high import from Vasudeva, the righteous Yudhi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्राणिगळल्लि पंचभूतात्मनागिरुव, प्राणिगळ हुट्टु-सावुगळिगॆ कारणनागिरुव, यारल्लि क्रोध-द्रोह-मोहगळिल्लवो आ शांतात्मनिगॆ नमस्करिसुत्तेनॆ. [^bmr_12_047_47_19] [^bmr_12_047_47_20]
+
+[^bmr_12_047_47_19]: भारतदर्शनदल्लि इदक्कॆ मॊदलु ई श्लोकविदॆ: चंद्रार्धकृतशीर्षाय व्यालयज्ञोपवितिने।   पिनाकशूलहस्ताय तस्मै उग्रात्मने नमः।।   अर्थात्: यार तलॆयल्लि अर्धचंद्रन मुकुटविरुवुदो, यारु सर्पवन्ने यज्ञोपवीतवन्नागि धरिसिरुवनो, यार कैयल्लि पिनाकवू त्रिशूलवू इरुववो आ उग्रात्मनिगॆ नमस्करिसुत्तेनॆ.
+
+[^bmr_12_047_47_20]: सर्वभूतात्मभूताय ऎंब पाठांतरविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वभूतात्मभूताय भूतादिनिधनाय च ।  
@@ -2469,6 +2723,11 @@ Hearing these beneficial words of high import from Vasudeva, the righteous Yudhi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यारल्लि सर्ववू इरुववो, यारिंद ई ऎल्लवू सृष्टिसल्पट्टिरुववो, यारु ऎल्लदरल्लियू इरुवनो, यारु ऎल्ल कडॆगळल्लियू इरुवनो आ सर्वमय सर्वात्मनिगॆ नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मिन् सर्वं यतः सर्वं यः सर्वं सर्वतश्च यः।  
@@ -2492,6 +2751,11 @@ Hearing these beneficial words of high import from Vasudeva, the righteous Yudhi
 <details><summary>Ganguli</summary>
 
 I have not the slightest doubt regarding it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विश्ववन्नु रचिसिरुववने! विश्वात्मने! विश्वसंभवने! निनगॆ नमस्कार! पंचभूतगळिगू अतीतनाद नीनु प्राणिगळिगॆ मोक्षदायकनागिरुवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2530,6 +2794,11 @@ I have not the slightest doubt regarding it.
 Indeed, I had heard of the high blessedness, as also the greatness, of the illustrious Bhishma from high-souled Brahmanas discoursing upon it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूरुलोकगळल्लियू व्यापिसिरुव निनगॆ नमस्कार! ई मूरु लोकगळ आचॆयू इरुव निनगॆ नमस्कार! ऎल्ल दिक्कुगळल्लियू व्यापिसिरुव निनगॆ नमस्कार! सर्वर परायणनागिरुव निनगॆ नमस्कार!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नमस्ते त्रिषु लोकेषु नमस्ते परतस्त्रिषु।  
@@ -2554,6 +2823,11 @@ Indeed, I had heard of the high blessedness, as also the greatness, of the illus
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन् विष्णो! लोकगळ उत्पत्ति-विनाशगळ कर्तने! निनगॆ नमस्कार! हृषीकेश! नीने सृष्टिकर्तनू संहारकर्तनू आगिरुवॆ. यारिंदलू निनगॆ पराजयविल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2580,6 +2854,11 @@ Indeed, I had heard of the high blessedness, as also the greatness, of the illus
 Thou, O slayer of foes, art the Creator of all the worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूरु लोकगळल्लियू व्याप्तवागिरुव निन्न दिव्यतॆ भावगळन्नु नानु काणलारॆनु. आदरॆ तत्त्वदृष्टियिंद निन्न सनातन रूपवन्नु काणुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि पश्यामि ते भावं दिव्यं हि त्रिषु वर्त्मसु।  
@@ -2604,6 +2883,11 @@ Thou, O slayer of foes, art the Creator of all the worlds.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आकाशवु निन्न शिरस्सिनिंद व्याप्तवागिदॆ. देवी वसुंधरॆयु निन्न पादगळिंद व्याप्तळागिद्दाळॆ. मूरु लोकगळू निन्न विक्रमदिंद व्याप्तवागिदॆ. नीनु सनातन पुरुष!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2654,6 +2938,13 @@ Thou, O slayer of foes, art the Creator of all the worlds.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अगसे हूविन कांतियन्नु हॊंदिरुव, पीतवासस, अच्युत गोविंदनन्नु यारु नमस्करिसुत्तारो अवरिगॆ भयवॆन्नुवुदे तिळियदु. [^bmr_12_047_47_21]
+
+[^bmr_12_047_47_21]: भारतदर्शनदल्लि इदक्कॆ मॊदलु ई श्लोकविदॆ: दिशो भुजा रविश्चक्षुर्वीर्ये शुक्रः प्रतिष्ठितः।   सप्त मार्गानिरुद्धास्ते वायोरमिततेजसः।।   अर्थात्: दिक्कुगळे निन्न भुजगळु. सूर्यने निन्न कण्णुगळल्लिद्दानॆ. शुक्रनु निन्न वीर्यदल्लिद्दानॆ. अमिततेजस्वी वायुविन एळु मार्गगळन्नू नीनु तडॆदिरुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2783,6 +3074,13 @@ Thou, O slayer of foes, art the Creator of all the worlds.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यवु हेगॆ विष्णुमयवागिरुवुदो, जगत्तु हेगॆ विष्णुमयवागिरुवुदो, सर्ववू हेगॆ विष्णुमयवागिरुवुदो हागॆ ई सत्यद प्रभावदिंद नन्न सकल पापगळू नाशहॊंदलि. [^bmr_12_047_47_22]
+
+[^bmr_12_047_47_22]: भारतदर्शनदल्लि इदक्कॆ मॊदलु ई ऐदु श्लोकगळिवॆ: (१) एकोऽपि कृष्णस्य कृतः प्रणामो।   दशाश्वमेधावभृथेन तुल्यः।।   दशाश्वमेधी पुनरेति जन्म।   कृष्णप्रणामी न पुनर्भवाय।।   अर्थात्: कृष्णनिगॆ माडिद ऒंदे प्रणामवु हत्तु अश्वमेधयागगळ अवभृथस्नानवन्नु माडिद फलक्कॆ समनागिदॆ. आदरॆ ऒंदे व्यत्यास. हत्तु अश्वमेधयागगळन्नु माडिदवनिगॆ पुनर्जन्मवु तप्पिद्दल्ल. कृष्णनिगॆ प्रणाम माडिदवनिगॆ पुनर्जन्मवे इल्ल. (२) कृष्णव्रताः कृष्ण मनुस्मरंतो।   रात्रौ च कृष्णं पुनरुत्थिता ये।।   ते कृष्णदेहाः प्रविशंति कृष्ण।  माज्यं यथामंत्रहुतं हुताशे।।   अर्थात्: कृष्णनन्ने व्रतवन्नागिट्टुकॊंडिरुव, कृष्णनन्ने  ध्यानिसुत्तिरुव, रात्रियल्लि कृष्ण मत्तु बॆळिग्गॆ ऎद्दाग कृष्ण ऎंदु स्मरिसिकॊळ्ळुत्तिरुववरु कृष्णन देहवन्ने प्रवेशिसुत्तारॆ. मंत्रपूर्वकवागि अग्नियल्लि होममाडल्पट्ट आज्यवु यज्ञेश्वरनल्लिये लीनवागुवंतॆ कृष्णनल्लिये लीनरागुत्तारॆ. (३) नमो नरकसंत्रासरक्षामंडलकारिणे।   संसारनिम्नगावर्ततरिकाष्ठाय विष्णवे।।   अर्थात्: नरकभयपीडितरिगॆ रक्षामंडलवन्नु रचिसुववने! संसारवॆंब हॊळॆयल्लि सुळियन्नु दाटलिच्छिसुववरिगॆ तॆप्पद रूपदल्लिरुववने! महाविष्णुवे! निनगॆ नमस्करिसुत्तेनॆ. (४) नमो ब्रह्मण्यदेवाय गोब्राह्मणहितकराय च।   जगद्धिताय कृष्णाय गोविंदाय नमो नमः।।   अर्थात्: ब्रह्मक्कॆ (तपस्सु, वेद, ब्राह्मण मत्तु ज्ञानगळिगॆ) हितनागिरुव, जगत्तिगॆ हितवन्नुंटुमाडलु गो-ब्राह्मणरिगॆ हितवन्नुंटुमाडुव कृष्ण गोविंदनिगॆ नमस्करिसुत्तेनॆ. (५) प्राणकांतारपाथेयं संसारोच्छेदभेषजं।   दुःखशोकपरित्राणं हरिरित्यक्षरद्वयं।।   अर्थात्: हरि ऎंब ऎरडक्षरवु प्राणप्रयाणसमयदल्लि नडुगाडिन बुत्तिय रूपदल्लिरुत्तदॆ. संसारवॆंब रोगद निवारणॆगॆ औषधप्रायवागिदॆ. सकलविधद दुःख-शोकगळन्नू परिहरिसि रक्षणॆ नीडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा विष्णुमयं सत्यं यथा विष्णुमयं जगत्।  
@@ -2809,6 +3107,11 @@ Thou, O slayer of foes, art the Creator of all the worlds.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुरोत्तम! पुंडरीकाक्ष! निन्नन्ने अनन्यशरणनागि शरणुहॊंदिरुव भक्तनाद अभीष्ट गतियन्नु इच्छिसुत्तिरुव ननगॆ यावुदु श्रेयस्करवॆन्नुवुदन्नु नीने योचिसि निर्धरिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वां प्रपन्नाय भक्ताय गतिमिष्टां जिगीषवे।  
@@ -2828,6 +3131,11 @@ Thou, O slayer of foes, art the Creator of all the worlds.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति विद्यॆ-तपस्सुगळिगॆ जन्मस्थाननाद अयोनिज भगवंत विष्णुवु नन्निंद स्तुतिसल्पट्टु देव जनार्दननु नन्नमेलॆ प्रसन्ननागलि!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2874,6 +3182,13 @@ Thou, O slayer of foes, art the Creator of all the worlds.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई मातन्नु हेळि कृष्णनल्लिये मनस्सिट्टु भीष्मनु “नमः कृष्णाय!” ऎंदु हेळि प्रणाम माडिदनु. [^bmr_12_047_47_23]
+
+[^bmr_12_047_47_23]: भारतदर्शनदल्लि इदक्कॆ मॊदलु ई श्लोकविदॆ: नारायणः परं ब्रह्म नारायणपरं तपः।   नारायणः परो देवः सर्वं नारायणं सदा।।   अर्थात्: नारायणने परब्रह्मनु. नारायणने परम तपस्सु. नारायणने ऎल्ल देवतॆगळल्लियू श्रेष्ठ देवनु. सर्ववू नारायणने!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावदुक्त्वा वचनं भीष्मस्तद्‌गतमानसः ।  
@@ -2897,6 +3212,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli (vv. 102–105)</summary>
 
 There cannot, therefore, O delighter of the Yadavas, be the slightest doubt in what thou sayest. If thy heart be inclined to show grace, O Madhava, then we shall go unto Bhishma with thyself at our head. When the divine Surya shall have turned towards the north, Bhishma will leave (this world), for those regions of bliss that he has won. That descendant of Kuru's race, therefore, O mighty-armed one, deserves to have a sight of thee. (If thou grantest my prayer), Bhishma will then obtain a sight of thee that art the first of Gods, of thee that art destructible and indestructible. Indeed, O lord, thou it is that art the vast receptacle of Brahma.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न योगबलदिंद भीष्मन भक्तियन्नु तिळिदुकॊंड माधव हरियु अवनिगॆ त्रिकालदृष्टिय दिव्य ज्ञानवन्नु नीडलु हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2948,6 +3268,11 @@ There cannot, therefore, O delighter of the Yadavas, be the slightest doubt in w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मन स्तोत्रवु निल्ललु सुत्तलू नॆरॆदिद्द ब्रह्मवादिगळु आनंदभाष्पदिंद कूडिदवरागि गद्गदध्वनियल्लि भीष्मनन्नु प्रशंसिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्नुपरते शब्दे ततस्ते ब्रह्मवादिनः।  
@@ -2967,6 +3292,11 @@ There cannot, therefore, O delighter of the Yadavas, be the slightest doubt in w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+केशव पुरुषोत्तमनन्नु स्तुतिसुत्तिद्द आ विप्राग्र्यरु ऎल्लरू मॆल्लनॆ पुनः पुनः भीष्मनन्नु प्रशंसिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2993,6 +3323,11 @@ There cannot, therefore, O delighter of the Yadavas, be the slightest doubt in w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मन भक्तियोगवन्नु अरित पुरुषोत्तमनु संहृष्टनागि तक्षणवे मेलॆद्दु रथवन्नेरि कुळितुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3030,6 +3365,11 @@ There cannot, therefore, O delighter of the Yadavas, be the slightest doubt in w
 "Vaisampayana continued, 'Hearing these words of king Yudhishthira the just, the slayer of Madhu addressed Satyaki who was sitting beside him, saying, 'Let my car be yoked.' At this, Satyaki quickly left Kesava's presence and going out, commanded Daruka, saying, 'Let Krishna's car be made ready.' Hearing the words of Satyaki, Daruka speedily yoked Krishna's car.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशव-सात्यकियरु ऒंदु रथदल्लि मत्तु इन्नॊंदु रथदल्लि महात्म युधिष्ठिर-धनंजयरु हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केशवः सात्यकिश्चापि रथेनैकेन जग्मतुः।  
@@ -3049,6 +3389,11 @@ There cannot, therefore, O delighter of the Yadavas, be the slightest doubt in w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेन मत्तु नकुल-सहदेवरु ऒंदे रथदल्लि कुळितिद्दरु. कृप, युयुत्सु, मत्तु सूत संजयरु इन्नॊंदु रथदल्लिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3073,6 +3418,11 @@ There cannot, therefore, O delighter of the Yadavas, be the slightest doubt in w
 <details><summary>Ganguli (vv. 108–109)</summary>
 
 That foremost of vehicles, adorned with gold, decked with a profusion of emeralds, and moon-gems and sun-gems, furnished with wheels covered with gold, possessed of effulgence, fleet as the wind, set in the middle with diverse other kinds of jewels, beautiful as the morning sun, equipped with a beautiful standard topped by Garuda, and gay with numerous banners, had those foremost of steeds, fleet as thought, viz., Sugriva and Saivya and the other two, in trappings of gold, yoked unto it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ पुरुषर्षभरु नगराकारद रथगळल्लि कुळितु रथचक्रगळ घोषदिंद भूमियन्ने नडुगिसुत्ता प्रयाणमाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3102,6 +3452,11 @@ That foremost of vehicles, adorned with gold, decked with a profusion of emerald
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग पुरुषोत्तमनु मार्गदल्लि अनेक ब्राह्मणरु सुमनस्करागि स्तुतिसुत्तिद्दुदन्नु केळिदनु. केशिहंतक कृष्णनु आनंदतुंदिलनागि कैमुगिदु प्रणाममाडुत्तिद्द इतर जनरन्नु अभिनंदिसिदनु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3192,6 +3547,11 @@ Having yoked it, O tiger, among kings, Daruka, with joined hands, informed Krish
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यह स्तोत्रराज पापियोंके समस्त पापोंका नाश करनेवाला है, संसार-बन्धनसे छूटनेकी इच्छावाला जो मनुष्य इसका पवित्रभावसे पाठ करता है, वह निर्मल सनातन लोकोंको भी लाँघकर परमात्मा श्रीकृष्णके अमृतमय धामको चला जाता है॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि भीष्मस्तवराज ऎन्नुव नल्वत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

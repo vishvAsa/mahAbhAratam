@@ -14,6 +14,11 @@ title_full = "021 द्रोणाचार्यके द्वारा स
 
 द्रोणाचार्यके द्वारा सत्यजित्, शतानीक, दृढसेन, क्षेम, वसुदान तथा पांचालराजकुमार आदिका वध और पाण्डव-सेनाकी पराजय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रोणनु पांचाल वृक-सत्यजितुगळन्नु वधिसिदुदु; युधिष्ठिरन पलायन (1-17). विराटन तम्म शतानीकनन्नु द्रोणनु वधिसिदुदु (18-22). दृढसेन, क्षेम मत्तु वसुदानरन्नु द्रोणनु संहरिसि, युधिष्ठिरनन्नु पुनः आक्रमिसलु अवनु मत्तॆ पलायनगैदुदु (23-53).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "021 द्रोणाचार्यके द्वारा स
 <details><summary>Ganguli</summary>
 
 "Sanjaya continued, 'Then Drona, beholding Yudhishthira near him fearlessly received him with a thick shower of arrows. And there arose a loud noise among the troops of Yudhishthira's army like what is made by the elephants belonging to a herd when their leader is attacked by a mighty lion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “आग युधिष्ठिरनु हत्तिर बरुत्तिद्द द्रोणनन्नु नोडि भयपडदे महा शरवर्षदिंद बरमाडिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग महासिंहवन्नु कॊल्ललु बयसिद आनॆगळ हिंडिनल्लि हेगो हागॆ युधिष्ठिरन सेनॆयल्लि हालाहल शब्धवुंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो हलहलाशब्द आसीद् यौधिष्ठिरे बले।  
@@ -84,6 +99,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 Beholding Drona, the brave Satyajit, of prowess incapable of being baffled, rushed at the Preceptor who was desirous of seizing Yudhishthira.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग द्रोणनन्नु नोडि सत्यविक्रम सत्यजितुवु युधिष्ठिरनन्नु रक्षिसलु आचार्यन मेलॆ ऎरगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा द्रोणं ततः शूरः सत्यजित् सत्यविक्रमः।  
@@ -107,6 +127,11 @@ Beholding Drona, the brave Satyajit, of prowess incapable of being baffled, rush
 <details><summary>Ganguli</summary>
 
 The Preceptor and the Panchala prince, both endued with great might, fought with each other, agitating each other's troops, like Indra and Vali.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आचार्य-पांचाल्यरिब्बरू परस्पररॊडनॆ इंद्र-वैरोचनरंतॆ सैन्यवन्नु क्षोभॆगॊळिसुत्ता युद्ध माडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -252,6 +277,11 @@ Then Satyajit quickly Pierced Drona's steeds with ten shafts; and filled with ra
 Thereupon, the valiant Satyajit, quickly taking up another bow, struck Drona, O king, with thirty arrows winged with the feathers of the Kanka bird. Beholding Drona (thus) encountered in battle by Satyajit, the Pandayas, O king, shouted in joy and waved their garments. Then the mighty Vrika, O king, excited with great wrath, pierced Drona in the centre of the chest with sixty arrows. That feat seemed highly wonderful., Then that mighty car-warrior, viz., Drona, of great impetuosity, covered with the arrowy showers (of his foes) opened his eyes wide and mustered all his energy. Then cutting off the bows of both Satyajit and Vrika, Drona, with six shafts slew Vrika with his charioteer and steeds. Then Satyajit, taking up another bow that was tougher, pierced Drona with his steeds, his charioteer, and his standard.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आचार्यनु शीघ्रवागि हत्तु तीक्ष्ण मर्मभेदिगळिंद सत्यजितुविन बाणवन्नु हूडिद्द धनुस्सन्नु तुंडरिसि हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सत्यजितं तीक्ष्णैर्दशभिर्मर्मभेदिभिः ।  
@@ -272,6 +302,11 @@ Thereupon, the valiant Satyajit, quickly taking up another bow, struck Drona, O 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ प्रतापवाननु अतिशीघ्रदल्लि इन्नॊंदु धनुस्सन्नु ऎत्तिकॊंडु इप्पत्तु कंकपत्रगळिंद द्रोणनन्नु हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स शीघ्रतरमादाय धनुरन्यत् प्रतापवान्।  
@@ -291,6 +326,11 @@ Thereupon, the valiant Satyajit, quickly taking up another bow, struck Drona, O 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आहवदल्लि सत्यजितनु द्रोणनॊडनॆ युद्धदल्लि तॊडगिरुवुदन्नु तिळिदु पांचाल्य वृकनु नूरु तीक्ष्ण शरगळिंद द्रोणनन्नु हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -317,6 +357,11 @@ Thereupon, the valiant Satyajit, quickly taking up another bow, struck Drona, O 
 Thus afflicted in battle by the prince of the Panchalas, Drona could not brook that act. For the destruction then of his foe, he quickly shot his arrows (at him).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! समरदल्लि महारथ द्रोणनन्नु हागॆ ऎदुरिसिदुदन्नु नोडि पांडवरु हर्षदिंद उत्तरीयगळन्नु मेलॆ हारिसि कूगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संछाद्यमानं समरे द्रोणं दृष्ट्वा महारथम्।  
@@ -340,6 +385,11 @@ Thus afflicted in battle by the prince of the Panchalas, Drona could not brook t
 <details><summary>Ganguli</summary>
 
 Drona then covered with incessant showers of arrows his antagonist's steeds and standards as also the handle of his bow, and both his Parshni drivers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! बलवान् वृकनादरो परमक्रुद्धनागि द्रोणन ऎदॆगॆ अरवत्तु बाणगळिंद हॊडॆदनु. अदु अद्भुतवागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -373,6 +423,11 @@ Drona then covered with incessant showers of arrows his antagonist's steeds and 
 But though his bows were (thus) repeatedly cut off, the prince of the Panchalas conversant with the highest weapons continued to battle with him of red steeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग शरवर्षगळिंद मुच्चिहोगिद्द महारथ महावेग द्रोणनु क्रोधदिंद ऎच्चॆत्तु वेगवागि कण्णुगळन्नु तॆरॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणस्तु शरवर्षेण च्छाद्यमानो महारथः।  
@@ -404,6 +459,11 @@ But though his bows were (thus) repeatedly cut off, the prince of the Panchalas 
 Beholding Satyajit swell with energy in that dreadful combat, Drona cut off that illustrious warrior's head with a crescent-shaped arrow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग द्रोणनु सत्यजितु मत्तु वृकर धनुस्सुगळन्नु तुंडरिसि आरु बाणगळिंद द्रोणनु सूत, कुदुरॆगळॊंदिगॆ वृकनन्नु वधिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सत्यजितश्चापं छित्त्वा द्रोणो वृकस्य च।  
@@ -430,6 +490,11 @@ Beholding Satyajit swell with energy in that dreadful combat, Drona cut off that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग सत्यजितुवु अतिवेगदल्लि इन्नॊंदु धनुस्सन्नु तॆगॆदुकॊंडु विशिखगळिंद कुदुरॆ, सूत, ध्वजगळॊंदिगॆ द्रोणनन्नु हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथान्यद् धनुरादाय सत्यजिद् वेगवत्तरम्।  
@@ -450,6 +515,11 @@ Beholding Satyajit swell with energy in that dreadful combat, Drona cut off that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि पांचाल्यन आ पॆट्टन्नु द्रोणनु सहिसिकॊळ्ळदादनु. अवन विनाशक्कागि ऒंदेसमनॆ बाणगळन्नु प्रयोगिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तन्न ममृषे द्रोणः पाञ्चाल्येनार्दितो मृधे।  
@@ -469,6 +539,11 @@ Beholding Satyajit swell with energy in that dreadful combat, Drona cut off that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु सहस्रारु शरगळन्नु सुरिसि अवन कुदुरॆगळन्नू, ध्वजवन्नू, ऎरडू धनुर्मुष्टिगळन्नू, पार्ष्णिसारथिगळन्नू मुच्चिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -496,6 +571,11 @@ Beholding Satyajit swell with energy in that dreadful combat, Drona cut off that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ पुनः पुनः तन्न बिल्लुगळन्नु कत्तरिसुत्तिद्दरू परमास्त्रज्ञनागिद्द पांचाल्यनु शोणाश्वनन्नु ऎदुरिसि युद्धमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा संछिद्यमानेषु कार्मुकेषु पुनः पुनः।  
@@ -515,6 +595,11 @@ Beholding Satyajit swell with energy in that dreadful combat, Drona cut off that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महाहवदल्लि उत्तेजितनागि होराडुत्तिरुव सत्यजितुवन्नु नोडिद महात्म द्रोणनु अर्धचंद्रदिंद अवन शिरवन्नु तुंडरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -539,6 +624,11 @@ Beholding Satyajit swell with energy in that dreadful combat, Drona cut off that
 <details><summary>Ganguli</summary>
 
 Upon the slaughter of that foremost of combatants, that mighty car-warrior among the Panchalas, Yudhishthira, from fear of Drona, fled away, (borne) by fleet steeds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ इब्बरु पांचालर महाकायरु रथर्षभनिंद हतरागलु भीतनाद युधिष्ठिरनु वेगवुळ्ळ कुदुरॆगळन्नेरि पलायनगैदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -572,6 +662,11 @@ Upon the slaughter of that foremost of combatants, that mighty car-warrior among
 Then the Panchalas, the Kekayas, the Matsyas, the Chedis, the Karushas and the Kosalas, seeing Drona, rushed at him, desirous of rescuing Yudhishthira.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग पांचालरु, केकयरु, मत्स्यरु, चेदि-करूषरु, कोसलरु युधिष्ठिरनन्नु रक्षिसलु बयसि संतोषदिंद द्रोणन मेलॆ ऎरगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चालाः केकया मत्स्या चेदिकारूषकोसलाः।  
@@ -603,6 +698,11 @@ Then the Panchalas, the Kekayas, the Matsyas, the Chedis, the Karushas and the K
 The Preceptor, however, that slayer of large numbers of foes, desirous of seizing Yudhishthira, began to consume those divisions, like fire consuming heaps of cotton.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग शत्रुसेनॆगळन्नु मर्दिसुव आचार्यनु युधिष्ठिरनन्नु हिडियलु बयसि आ सेनॆगळन्नु बॆंकियु हत्तिय राशियन्नु हेगो हागॆ सुट्टुबिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरं प्रेप्सुराचार्यः शत्रुपूगहा।  
@@ -628,6 +728,11 @@ The Preceptor, however, that slayer of large numbers of foes, desirous of seizin
 Then Satanika, the younger brother of the ruler of the Matsyas, rushed at Drona who was thus engaged in incessantly destroying those divisions (of the Pandava host). And Satanika, piercing Drona along with his driver and steeds with six shafts, bright as the rays of the sun and polished by his hands of their forger, uttered loud shouts. And engaged in a cruel act, and endeavouring to accomplish what was difficult of attainment, he covered Bharadwaja's son, that mighty car-warrior with showers of arrows. Then Drona, with an arrow sharp as razor, quickly cut off from his trunk the head, decked with ear-rings of Satanika, shouting at him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनेक बारि आ सेनॆगळन्नु दहिसुत्तिद्द द्रोणनन्नु मत्स्यराजन तम्म शतानीकनु ऎदुरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्दहन्तमनीकानि तानि तानि पुनः पुनः।  
@@ -647,6 +752,11 @@ Then Satanika, the younger brother of the ruler of the Matsyas, rushed at Drona 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यन रश्मिगळंतिरुव कम्मारनिंद परिष्कृतगॊंड अरु बाणगळिंद द्रोणनन्नु, अवन सारथि मत्तु कुदुरॆगळॊंदिगॆ चॆन्नागि हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -699,6 +809,11 @@ Then Satanika, the younger brother of the ruler of the Matsyas, rushed at Drona 
 Thereupon, the Matsya warriors all fled away.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु क्षुरदिंद बेगने अवन शिरवन्नु कुंडलगळॊंदिगॆ कायदिंद बेर्पडिसि जोरागि गर्जिसलु मत्स्यरु पलायनगैदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य चानदतो द्रोणः शिरः कायात् सकुण्डलम्।  
@@ -728,6 +843,11 @@ Thereupon, the Matsya warriors all fled away.
 <details><summary>Ganguli</summary>
 
 Having vanquished the Matsyas, the son of Bharadwaja then defeated the Chedis, the Karushas, the Kaikeyas, the Panchalas, the Srinjayas. and the Pandus repeatedly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारद्वाजनु पुनः पुनः मत्स्यरन्नु चेदिगळन्नु, कारूषरन्नु, केकयरन्नू, सृंजयरन्नू मत्तु पांडवरन्नू सोलिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -763,6 +883,11 @@ Beholding that hero of the golden car, excited with rage and consuming their div
 Endued with great activity and slaughtering the foe ceaselessly, the twang of the bow-string, as he stretched his bow, was heard in all directions. Fierce arrows shot by that warrior endued with great lightness of hand, crushed elephants and steeds and foot-soldiers and car-warriors and elephant-riders. As a mighty mass of roaring clouds in summer with violent winds (blowing) poureth a shower of hail-stones, so did Drona pour his arrowy showers and inspired fear in the hearts of his foes. That mighty hero, that great bowman, that dispeller of the fears of his friends, careered in all directions (of the field) agitating the (hostile) host. The bow, decked with gold, of Drona of immeasurable energy, was seen in all directions like the flashes of lightning in the clouds. The beautiful altar on his banner, as he careered in battle, O Bharata, was seen to resemble a crest or Himavat. The slaughter that Drona caused among the Pandava troops was very great, resembling that caused by Vishnu himself, the adored of both the gods and Asuras, among the Daitya host. Heroic, truthful in speech, endued with great wisdom and might, and possessed of prowess incapable of being baffled, the illustrious Drona caused a river to flow there that was fierce and capable of striking the timid with fear. Coats of mail formed its waves, and standards its eddies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रोधितगॊंड अग्नियु वनवन्नु हेगो हागॆ सेनॆगळन्नु सुडुत्तिद्द आ क्रुद्ध रुक्मरथनन्नु नोडि सृंजयरु नडुगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दहन्तमनीकानि क्रुद्धमग्निं यथा वनम्।  
@@ -782,6 +907,11 @@ Endued with great activity and slaughtering the foe ceaselessly, the twang of th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धनुस्सन्नु ऎळॆदु शत्रुगळन्नु संहरिसुत्तिद्द मत्तु उत्तमवागि होराडुत्तिद्द अवन टेंकारवु ऎल्ल दिक्कुगळल्लियू केळिबरुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -809,6 +939,11 @@ Endued with great activity and slaughtering the foe ceaselessly, the twang of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कैचळकविद्द अवनिंद प्रयोगिसल्पट्ट रौद्रवाद सायकगळु आनॆगळन्नू, कुदुरॆगळन्नू, पदतिगळन्नू, रथिगळन्नू, गजसादिनरन्नू संहरिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नागानश्वान् पदातींश्च रथिनो गजसादिनः।  
@@ -834,6 +969,11 @@ Endued with great activity and slaughtering the foe ceaselessly, the twang of th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बेसगॆयल्लि गाळि-गुडुगिनॊंदिगॆ मोडगळु आनॆगल्लिन मळॆगरॆयुवंतॆ बाणगळ मळॆसुरिसि शत्रुगळल्लि भयवन्नुंटुमाडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -868,6 +1008,11 @@ And it carried away (as it ran) large numbers of mortal creatures.
 And elephants and steeds constituted its great alligators, and swords formed its fishes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल दिक्कुगळल्लियू संचरिसुत्ता सेनॆगळन्नु क्षोभॆगॊळिसुत्ता आ बलशाली शूर महेष्वासनु शत्रुगळल्लि भयवन्नुंटुमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वा दिशः समचरत् सैन्यं विक्षोभयन्निव।  
@@ -891,6 +1036,11 @@ And elephants and steeds constituted its great alligators, and swords formed its
 <details><summary>Ganguli</summary>
 
 And it was incapable of being easily crossed over. The bones of brave warriors formed its pebbles, and drums and cymbals its tortoises. And shields and armour formed its boats, and the hair of warriors its floating moss and weeds. And arrows constituted its wavelets and bows its current.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ अमिततेजस्वि द्रोणन बंगारदिंद परिष्कृतवाद चापदिंद मोडगळिंद मिंचु मूडुवंतॆ ऎल्ल दिक्कुगळल्लियू मिंचुगळन्नु नावु नोडिदॆवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -938,6 +1088,11 @@ And it was incapable of being easily crossed over. The bones of brave warriors f
 And the arms of the combatants formed its snakes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुरासुरनमस्कृत विष्णुवु दैत्यगणदॊंदिगॆ हेगो हागॆ द्रोणनु पांडवर सेनॆयॊंदिगॆ महा कदनवन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणस्तु पाण्डवानीके चकार कदनं महत्।  
@@ -975,6 +1130,11 @@ And the arms of the combatants formed its snakes.
 <details><summary>Ganguli</summary>
 
 And that river of fierce current, running over the field of battle, bore away both the Kurus and the Srinjayas. And the heads of human beings, constituted its stones, and their thighs its fishes. And maces constituted the rafts (by which many sought to cross it). And head-gears formed the forth that covered its surface, and the entrails (of animals) its reptiles. Awful (in mien), it bore away heroes (to the other world). And blood and flesh constituted its mire. And elephants formed its crocodiles, and standards, the trees (on its banks). Thousands of Kshatriyas sank in it. Fierce, clogged (dead) bodies, and having horse-soldiers and elephant-warriors for its sharks, it was extremely difficult to cross it. And that river ran towards the abode of Yama. And it abounded with Rakshasas and dogs and jackals. And it v as haunted by fierce cannibals all around.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ शूर, सत्यवादि, प्राज्ञ, बलवान्, सत्यविक्रम, महानुभाव द्रोणनु कालांतदंतॆ रौद्रवाद, हेडिगळिगॆ भयवन्नुंटुमाडुव, कवचगळे अलॆगळागिरुव, ध्वजगळे मडुवुगळागिरुव, मनुष्यर शरीरगळ राशिगळन्ने कॊंडॊय्युत्तिद्द, आनॆ-कुदुरॆगळे मॊसळॆगळागिद्द, खड्गगळे मीनुगळंतिद्द, वीरयोधर ऎलुबुगळे कल्लिन हरळुगळंतिरुव, भेरी-मृदंगगळे आमॆगळागिरुव, कवचगळे महाप्रवाहदंतिरुव, तलॆकूदलुगळे पाचिहुल्लुगळागिरुव, बाणगळे अलॆगळागिरुव, बिल्लुगळे प्रवाहवागिरुव, बाहुगळे सर्पसंकुलगळंतिरुव, रणभूमियल्लि हरियुव कुरु-सृंजयर दुरासद रौद्र घोर वाहिनियन्नु, मनुष्यर तलॆबुरुडॆगळे कल्लुबंडॆगळागिद्द, शक्तिगळे मीनागिद्द, गदॆगळे तॆप्पगळागिद्द, तलॆय मुंडासुगळु मत्तु उट्ट वस्त्रगळे नॊरॆगळागिरुव, हॊरबिद्द करुळुगळे सरीसृपगळागिद्द, वीररन्नु अपहरिसिकॊंडु होगुत्तिरुव, उग्रवाद, मांस-रक्तगळे कॆसरागिद्द, आनॆगळे मॊसळॆगळागिद्द, ध्वजगळे वृक्षगळागिद्द, क्षत्रियन्नु मुळुगिसुत्तिद्द, क्रूरवाद, शरीरगळे ऒड्डागिद्द, अश्वारोहि मत्तु मावुतरु तिमिंगिलगळागिद्द, मांसाहारी प्राणिगळ गुंपुगळिंद कूडिद्द, महारौद्रराद राक्षसरु मत्तु पिशाचिगळन्नु ऎल्लकडॆ हॊंदिद्द, यमनल्लिगॆ हरियुत्तिद्द नदियन्नु अल्लि हरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1036,6 +1196,11 @@ And that river of fierce current, running over the field of battle, bore away bo
 "Then many Pandava warriors, headed by Kunti's son, rushing at Drona, that mighty car-warrior consuming their divisions like Death himself, surrounded him on all sides.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यमनंतॆ सेनॆगळन्नु दहिसुत्तिरुव आ रथोदार द्रोणनन्नु कुंतीपुत्रन नायकत्वदल्लि ऎल्लकडॆगळिंद आक्रमणिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दहन्तमनीकानि रथोदारं कृतान्तवत्।  
@@ -1079,6 +1244,11 @@ And that river of fierce current, running over the field of battle, bore away bo
 <details><summary>Ganguli</summary>
 
 Indeed, those brave warriors completely encompassed Drona who was scorching everything around him like the sun himself scorching the world with his rays. Then the kings and the princes of thy army, with upraised weapons, all rushed for supporting that hero and great bowman.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ शूर महेष्वासनन्नु निन्नवर कडॆय राजरु राजपुत्ररु आयुधगळन्नु ऎत्ति हिडिदु ऎल्ल कडॆगळिंद सुत्तुवरॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1149,6 +1319,11 @@ Then Sikhandin pierced Drona with five straight arrows. And Kshatradharman pierc
 Then Drona, of unbaffled aim and resembling an elephant with rent temples, getting over the car-division (of the Pandavas), overthrew Dridhasena. Approaching then king Kshema who was battling fearlessly, he struck him with nine arrows. Thereupon, Kshema, deprived of life, fell down from his car. Getting then into the midst of the (hostile) troops, he careered in all directions, protecting others, but himself in no need of Protection. He then pierced Sikhandin with twelve arrows, and Uttamaujas with twenty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग सत्यसंध द्रोणनु कुंभस्थळवु ऒडॆदुहोगिरुव आनॆयंतॆ रथसेनॆयन्नु दाटि दृढसेननन्नु कॆडविदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रोणः सत्यसंधः प्रभिन्न इव कुञ्जरः।  
@@ -1169,6 +1344,11 @@ Then Drona, of unbaffled aim and resembling an elephant with rent temples, getti
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग भयविल्लदवनंतॆ प्रहरिसुत्तिद्द राजा क्षेमनन्नु तलुपि, अवनन्नु ऒंभत्तु बाणगळिंद हॊडॆदु रथदिंद कॆडविदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राजानमासाद्य प्रहरन्तमभीतवत् ।  
@@ -1188,6 +1368,11 @@ Then Drona, of unbaffled aim and resembling an elephant with rent temples, getti
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु सैन्यगळ मध्यॆ सेरि, ऎल्ल दिक्कुगळल्लियू संचरिसुत्ता इतर ऎल्लरन्नू रक्षिसुत्तिद्दनु. अवनिगॆ यारू रक्षणॆयिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1212,6 +1397,11 @@ Then Drona, of unbaffled aim and resembling an elephant with rent temples, getti
 <details><summary>Ganguli</summary>
 
 And he despatched Vasudeva with a broad-headed arrow to the abode of Yama.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शिखंडियन्नु हन्नॆरडु बाणगळिंद, उत्तमौजसनन्नु इप्पत्तरिंद हॊडॆदु, भल्लदिंद वसुदाननन्नु यमसादनक्कॆ कळुहिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1244,6 +1434,11 @@ And he despatched Vasudeva with a broad-headed arrow to the abode of Yama.
 And he pierced Kshemavarman with eighty arrows, and Sudakshina with six and twenty. And he felled Kshatradeva with a broad-headed arrow from his niche in the car.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎंभत्तरिंद क्षत्रवर्मनन्नु मत्तु अरवत्तु-इप्पत्तरिंद सुदक्षिणनन्नु हॊडॆदु भल्लदिंद क्षत्रदेवनन्नु रथनीडदिंद उरुळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशीत्या क्षत्रवर्माणं षड्विंशत्या सुदक्षिणम्।  
@@ -1267,6 +1462,11 @@ And he pierced Kshemavarman with eighty arrows, and Sudakshina with six and twen
 <details><summary>Ganguli</summary>
 
 And having pierced Yudhamanyu with sixty-four arrows and Satyaki with thirty, Drona, of the golden car, quickly approached Yudhishthira.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधामन्युवन्नु अरवत्नाल्कु मत्तु सात्यकियन्नु मूवत्तु बाणगळिंद हॊडॆदु रुक्मरथनु कूडले युधिष्ठिरन मेलॆ ऎरगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1294,6 +1494,11 @@ And having pierced Yudhamanyu with sixty-four arrows and Satyaki with thirty, Dr
 Then Yudhishthira, that best of kings, quickly fled away from the preceptor, borne by his fleet steeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग जूजुगार, राजसत्तम युधिष्ठिरनु क्षिप्रवागि वेगवुळ्ळ कुदुरॆगळ मेलॆ हॊरटुहोदनु. आग पांचाल्यनु द्रोणनन्नु आक्रमणिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरः क्षिप्रं गुरुतो राजसत्तमः।  
@@ -1318,6 +1523,11 @@ Then Yudhishthira, that best of kings, quickly fled away from the preceptor, bor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु धनुस्सु-कुदुरॆगळॊंदिगॆ अवनन्नु संहरिसिदनु. हतनागि अवनु आकाशदिंद भूमिय मेलॆ ज्योतियॊंदु बीळुवंतॆ रथदिंद कॆळगॆ बिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1344,6 +1554,11 @@ Then Yudhishthira, that best of kings, quickly fled away from the preceptor, bor
 Then Panchala rushed at Drona.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांचालर यशस्कर आ राजपुत्रनु हतनागलु “द्रोणनन्नु कॊल्लि! द्रोणनन्नु कॊल्लि!” ऎंदु महा तुमुल शब्धवुंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् हते राजपुत्रे पञ्चालानां यशस्करे।  
@@ -1363,6 +1578,11 @@ Then Panchala rushed at Drona.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग बलशाली द्रोणनु तुंबा संक्रुद्धराद पांचालरन्नु, मत्स्यरन्नु, केकयरन्नु, सृंजयरन्नु मत्तु पांडवरन्नु सदॆबडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1391,6 +1611,11 @@ Then Panchala rushed at Drona.
 Drona slew the prince, cutting off his bow, and felling his steeds and charioteer along with him. Deprived of life, the prince fell down on the earth from his car, like a luminary loosened from the firmament. Upon the fall of that illustrious prince of the Panchalas, loud cries were heard thereof, 'Slay Drona, Slay Drona!' The mighty Drona then began to crush and mangle the Panchalas, the Matsyas, the Kaikeyas, the Srinjayas, and the Pandavas, all excited with rage. And supported by the Kurus, Drona, then vanquished Satyaki and Chekitana's son, and Senavindu, and Suvarchas, all these and numerous other kings. Thy warriors, O king, having obtained the victory in that great battle, slew the Pandavas as they flew away in all directions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुगळिंद परिवारितनागिद्द द्रोणनु सात्यकि, चेकितान, धृष्टद्युम्न, वार्धक्षेमि, चित्रसेन, सेनाबिंदु, सुवर्चस इवरुगळन्नु मत्तु इन्नू इतर अनेक नाना जनपदेश्वररॆल्लरन्नू युद्धदल्लि सोलिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सात्यकिं चेकितानं च धृष्टद्युम्नशिखण्डिनौ।  
@@ -1412,6 +1637,11 @@ Drona slew the prince, cutting off his bow, and felling his steeds and chariotee
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! आ मुहायुद्धदल्लि जयवन्नु पडॆद निन्नवरु ऎल्लकडॆ ओडि होगुत्तिरुव पांडवेयरन्नु रणदल्लि संहरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1444,6 +1674,11 @@ Drona slew the prince, cutting off his bow, and felling his steeds and chariotee
 And the Panchalas, the Kaikeyas and the Matsyas, thus slaughtered on all sides like the Danavas by Indra, began to tremble (with fear).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! इंद्रनिंद दानवरंतॆ वधिसल्पडित्तिरुव महात्म पांचलरु, केकयरु मत्तु मत्स्यरु नडुगिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते दानवा इवेन्द्रेण वध्यमाना महात्मना।  
@@ -1453,6 +1688,11 @@ And the Panchalas, the Kaikeyas and the Matsyas, thus slaughtered on all sides l
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतनन्दन! इन्द्रके द्वारा मारे जानेवाले दानवोंकी भाँति महामना द्रोणकी मार खाकर पांचाल, केकय और मत्स्यदेशके सैनिक काँपने लगे॥६५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि संशप्तकवध पर्वदल्लि द्रोणयुद्ध ऎन्नुव इप्पत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

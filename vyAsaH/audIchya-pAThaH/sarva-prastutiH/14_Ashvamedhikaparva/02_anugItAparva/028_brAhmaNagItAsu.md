@@ -14,6 +14,11 @@ title_full = "028 ज्ञानी पुरुषकी स्थिति �
 
 ज्ञानी पुरुषकी स्थिति तथा अध्वर्यु और यतिका संवाद*
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ ब्राह्मण दंपतिगळ संवादवन्नु मुंदुवरॆसि हेळिदुदु (1-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "028 ज्ञानी पुरुषकी स्थिति �
 <details><summary>Ganguli</summary>
 
 "The Brahmana said, 'I do not smell scents. I do not perceive tastes. I do not see colours. I do not touch. I do not likewise hear the diverse sounds (that arise). Nor do I entertain purposes of any kind. It is Nature that desires such objects as are liked; it is Nature that hates such objects as are disliked. Desire and aversion spring from Nature, after the manner of the upward and the downward life-winds when souls have entered animate bodies. Separated from them are others; in them are eternal dispositions; (these as also) the soul of all creatures, Yogins would behold in the body.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “नानु गंधवन्नु मूसुत्तिल्ल. रसवन्नु रुचिसुत्तिल्ल. रूपवन्नु नोडुत्तिल्ल. मुट्टुत्तिल्ल. विविध शब्धगळन्नू केळुत्तिल्ल. नानु यावुदे संकल्पवन्नू योचिसुत्तिल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +87,11 @@ _ब्राह्मण कहते हैं—_ मैं न तो गन
 Dwelling in that, I am never attached to anything through desire and wrath, and decrepitude and death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वभाववु अभीष्टवादवुगळन्नु बयसुत्तदॆ. स्वभाववे द्वेषिसुव ऎल्लवन्नू द्वेषिसुत्तदॆ. प्राण-अपानगळु जंतुविन देहवन्नु प्रवेशिसि स्वभावदिंदले काम-द्वेषगळन्नुंटुमाडुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थानिष्टान् कामयते स्वभावः  
@@ -111,6 +126,11 @@ Dwelling in that, I am never attached to anything through desire and wrath, and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवुगळन्नु मत्तु अन्य अनित्य भावगळन्नु हागू भूतात्मनन्नु ई शरीरदल्लि काणुत्तेनॆ. आ भूतात्मनल्लि मनस्सन्नु स्थापिसिद नन्नन्नु काम-क्रोधगळागली जरा-मृत्युगळागली ऎंदू मुट्टुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -152,6 +172,11 @@ Dwelling in that, I am never attached to anything through desire and wrath, and 
 Not having any desire for any object of desire, and not having any aversion for any evil, there is no taint on my natures, as there is no taint of a drop of water on (the leaves of) the lotus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदे कामना वस्तुवन्नु कामिसद मत्तु यावुदे द्वेषवस्तुवन्नु द्वेषिसद नन्न आ स्वभावगळल्लि कमलद ऎलॆगॆ नीरिन बिंदुगळु अंटिकॊळ्ळदंतॆ याव दोषगळू अंटिकॊळ्ळुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकामयानस्य च सर्वकामा-  
@@ -185,6 +210,11 @@ Not having any desire for any object of desire, and not having any aversion for 
 <details><summary>Ganguli</summary>
 
 Of this constant (principle) which looks upon diverse natures, they are inconstant possessions. Though actions are performed, yet the assemblage of enjoyments does not attach itself to them, even as the assemblage of rays of the sun does not attach to the sky.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळ अनेक स्वभावगळन्नु नित्यवू निरीक्षिसुत्तिरुव आ नित्य परमात्मनिगॆ इंद्रिय संबंध भोगगळॆल्लवू अनित्यवागिये काणिसुत्तवॆ. अंतह परमात्मनन्नु अनुभवक्कॆ तंदुकॊंडवनिगॆ कर्मगळल्लिन भोगसमूहगळु आकाशदल्लिन किरण समूहगळु सूर्यनन्नु हेगॆ अंटिकॊंडिरुवुदिल्लवो हागॆ अंटिकॊंडिरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -225,6 +255,11 @@ Of this constant (principle) which looks upon diverse natures, they are inconsta
 In this connection is recited an ancient story of a discourse between an Adhwaryu and a Yati. Do thou hear it, O glorious lady.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यशस्विनी! ई विषयदल्लि पुरातन इतिहासवागिरुव अध्वर्यु मत्तु यतियर संवादवन्नु उदाहरिसुत्तारॆ. अदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -255,6 +290,11 @@ In this connection is recited an ancient story of a discourse between an Adhwary
 Beholding an animal sprinkled with water at a sacrificial ceremony, a Yati said unto the Adhwaryu seated there these words in censure,--This is destruction of life! unto him the Adhwaryu said in reply,--This goat will not be destroyed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यज्ञकर्मदल्लि पशुविगॆ प्रोक्षणॆमाडुत्तिरुवुदन्नु नोडि अल्लिये कुळितिद्द यतियोर्वनु “इदु हिंसॆ!” ऎंदु अध्वर्युवन्नु धिक्करिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रोक्ष्यमाणं पशुं दृष्ट्‌वा यज्ञकर्मण्यथाब्रवीत्।  
@@ -278,6 +318,11 @@ Beholding an animal sprinkled with water at a sacrificial ceremony, a Yati said 
 <details><summary>Ganguli</summary>
 
 The animal (sacrificed) meets with great good, if the Vedic declaration on this subject be true.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदक्कॆ अध्वर्युवु उत्तरिसिदनु: “ई आडु नाशवागुवुदिल्ल. वेदवाक्यवु सत्यवॆंदादरॆ ई प्राणियु श्रेयस्सन्नु हॊंदुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -314,6 +359,11 @@ That part of this animal which is of earth will go to earth. That part of this o
 "The Yati said, 'If thou beholdest such good to the goat in this dissociation with (his) life-winds, then this sacrifice is for the goat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदर पार्थिव भागवु पृथ्वियन्नु सेरुत्तदॆ. इदरल्लिरुव नीरिन अंशवु आपदल्लि सेरिहोगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो ह्यस्य पार्थिवो भागः पृथिवीं स गमिष्यति।  
@@ -344,6 +394,11 @@ That part of this animal which is of earth will go to earth. That part of this o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदर कण्णुगळु सूर्यनन्नू, किविगळु दिक्कुगळन्नू, प्राणवु दिववन्नू सेरुत्तवॆ. आगम शास्त्रगळ प्रकार नडॆदुकॊळ्ळुत्तिरुव ननगॆ याव दोषवू अंटिकॊळ्ळुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +441,11 @@ That part of this animal which is of earth will go to earth. That part of this o
 What need hast thou for it? Let the brother, father, mother, and friend (of this goat) give thee their approval in this. Taking him (to them) do thou consult them. This goat is especially dependent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यतियु हेळिदनु: “ई आडिन प्राणवन्नु तॆगॆयुवुदरिंद अदक्कॆ श्रेयस्सुंटागुत्तदॆयॆंदादरॆ आडिगागि नडॆसुत्तिरुव ई यज्ञदिंद निनगेनु प्रयोजन?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणैर्वियोगे च्छागस्य यदि श्रेयः प्रपश्यसि।  
@@ -411,6 +471,13 @@ _यतिने कहा—_ यदि तुम बकरेके प्र�
 It behoveth thee to see them who can give their consent in this. After hearing their consent; the matter will become fit for consideration.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशेषवागि पराधीनवागिरुव ई आडिन तायि, तंदॆ, सहोदररु मत्तु स्नेहितरॊडनॆ विचारिसि अवर अनुमतियन्नु पडॆयबेकागित्तु[^bmr_14_028_28_1].
+
+[^bmr_14_028_28_1]: अन्वेनं मातामनुमन्यतामनुपिताऽनुभ्रात-सगर्भोऽनुसखा सयूथ्यः – अर्थात् – पशुवे! ई कार्यक्कॆ निन्न तायि-तंदॆ-अण्णतम्मंदिरु-स्नेहितरु-संगडिगरु ऎल्लरू अनुमतिसलि! ऎंब मंत्रवर्णविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र त्वां मन्यतां भ्राता पिता माता सखेति च।  
@@ -430,6 +497,11 @@ It behoveth thee to see them who can give their consent in this. After hearing t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ अनुमतियन्नु कॊडबेकादवरन्नु नीनु केळबेकागित्तु. अवर अनुमतियन्नु केळिद नंतरवे इदन्नु हननमाडुव कुरितु विचारिसलु शक्यविदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -465,6 +537,13 @@ It behoveth thee to see them who can give their consent in this. After hearing t
 <details><summary>Ganguli</summary>
 
 The life-winds of this goat have been made to return to their respective sources.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मेलागि ई आडिन प्राण, आप मॊदलाद इंद्रियगळन्नु अवुगळ उगमस्थानगळल्लि मॊदले लीनगॊळिसिबिट्टिरुवॆयादुदरिंद[^bmr_14_028_28_2], केवल इदर निश्चेष्ट शरीरवु उळिदुकॊंडिदॆयॆंदु नन्न अभिप्रायवागिदॆ.
+
+[^bmr_14_028_28_2]: सूर्यं ते चक्षुर्गमयताद्वातं प्राणमन्ववसृजतात् ऎंब मंत्रविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -503,6 +582,11 @@ The life-winds of this goat have been made to return to their respective sources
 Only the inanimate body remains behind. This is what I think. Of those who wish to enjoy felicity by means of the inanimate body (of an animal) which is comparable with fuel, the fuel (of sacrifice) is after all the animal himself. Abstention from cruelty is the foremost of all deities. Even this is the teaching of the elders. We know this is the proposition, viz.,--No slaughter (of living creatures).--If I say anything further, (it will then appear that) diverse kinds of faulty actions are capable of being done by thee. Always abstaining from cruelty to all creatures is what meets with our approbation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चेतनवन्नु कळॆदुकॊंड शरीरवु इंधनक्कॆ समानवु. हिंसॆयन्नु माडलु बयसुववरु पशुरूपद इंधनवन्नु बळसुत्तारॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्धनस्य तु तुल्येन शरीरेण विचेतसा।  
@@ -526,6 +610,11 @@ Only the inanimate body remains behind. This is what I think. Of those who wish 
 <details><summary>Ganguli</summary>
 
 We establish this from what is directly perceptible.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लधर्मगळल्लि अहिंसाधर्मवे श्रेष्ठवॆंदु वृद्धर अनुशासनवागिदॆ. याव कर्मदल्लि हिंसॆयिल्लवो आ कार्यवे माडलु योग्यवॆंदु तिळिदिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -559,6 +648,11 @@ We establish this from what is directly perceptible.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदक्कू हॆच्चु हेळुवुदादरॆ अहिंसॆयन्नु पालिसुत्तेनॆ ऎंदु प्रतिज्ञॆयन्नु माडिसबेकु. निन्न ई कार्यवन्नु इन्नू बहुविधदल्लि दूषिसलु शक्यविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहिंसेति प्रतिज्ञेयं यदि वक्ष्याम्यतः परम्।  
@@ -582,6 +676,11 @@ We establish this from what is directly perceptible.
 <details><summary>Ganguli</summary>
 
 We do not rely on what is beyond direct perception.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळिगू हिंसॆमाडदे इरुवुदु नमगॆ नित्यवू प्रियवागिदॆ. इदन्नु परोक्षवागि उपासनॆ माडदे प्रत्यक्षवागिये साधिसोण!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -616,6 +715,13 @@ We do not rely on what is beyond direct perception.'
 "The Adhwaryu said, 'Thou enjoyest the properties of smell which belong to the earth. Thou drinkest the tastes which appertain to water. Thou seest colours which belong to lighted bodies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अध्वर्युवु हेळिदनु: “नीनु भूमिय गंधवन्नु आघ्राणिसुवॆ. आपदल्लिरुव रसवन्नु कुडियुत्तीयॆ. तेजोगुणवाद रूपवन्नु काणुत्तीयॆ. मत्तु वायुगुणद स्पर्षवन्नु अनुभविसुत्तीयॆ.
+
+आकाशदल्लि हुट्टुव शब्धवन्नु केळुत्तीयॆ. मनस्सिनिंद बुद्धियन्नु बळसुवॆ. आदरॆ ई ऎल्ल भूतगळिगू प्राणगळिवॆयॆंदु भाविसुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूमेर्गन्धगुणान् भुङ्‌क्षे पिबस्यापोमयान् रसान्।  
@@ -642,6 +748,11 @@ _अध्वर्युने कहा—_ यते! यह तो तुम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नित्यवू नीनु प्राणवन्नु हीरुत्तिरुत्तीयॆ मत्तु हिंसापूर्वकवागि वर्तिसुत्तिरुत्तीयॆ. द्विज! हिंसॆयिल्लदे याव कार्यवू नडॆयुवुदिल्ल ऎंदु ननगन्निसुत्तदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -678,6 +789,11 @@ _अध्वर्युने कहा—_ यते! यह तो तुम
 Thou touchest the properties which, have their origin in wind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यतियु हेळिदनु: “ई आत्मनिगॆ अक्षर मत्तु क्षर ऎंब ऎरडु भावगळिवॆ. इदरल्लि सद्भाव (इरुविकॆय भाव) वन्नु अक्षर मत्तु स्वभाव (जीविय स्वभाव) वन्नु क्षर ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षरं च क्षरं चैव द्वैधीभावोऽयमात्मनः।  
@@ -708,6 +824,13 @@ _यतिने कहा—_ आत्माके दो रूप हैं�
 <details><summary>Ganguli</summary>
 
 Thou hearest the sounds which have their origin in space (or ether).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्राण, जिह्व, मनस्सु, सत्त्व, मत्तु रजस्सुगळु ऒट्टिगॆ स्वभावगळॆनिसिकॊळ्ळुत्तवॆ. ई भावगळिंद विमुक्तनादवनु निर्द्वंद्वनू आशॆगळिल्लदवन्नू आगिरुवनु.
+
+आ जितात्मनु सर्वभूतगळल्लियू समनागि वर्तिसुवनु. ममकारवन्निट्टुकॊंडिरुवुदिल्ल. ऎल्लरीतियल्लियू परिमुक्तनाद अवनिगॆ यावुदे भयविरुवुदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -749,6 +872,13 @@ Thou hearest the sounds which have their origin in space (or ether).
 <details><summary>Ganguli</summary>
 
 Thou thinkest thoughts with the mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अध्वर्युवु हेळिदनु: “मतिवंतरल्लि श्रेष्ठने! निन्न ई अभिप्रायवन्नु केळि उत्तम पुरुषर सहवासवन्नु माडबेकु ऎंदु नन्न बुद्धिगॆ हॊळॆयुत्तिदॆ.
+
+भगवन्! द्विज! निन्न बुद्धियिंद नानु इन्नू हॆच्चु तिळिदुकॊंडवनागिद्देनॆ ऎंदु हेळबल्लॆ. वेदोक्तवाद क्रतुवन्नु माडिसुत्तिरुव नानु याव अपराधवन्नू ऎसगुत्तिल्ल!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -800,6 +930,11 @@ All these entities, thou art of opinion, have life. Thou dost not then abstain f
 "The Brahmana continued, 'With this conclusion, the Yati remained silent after this. The Adhwaryu also proceeded with the great sacrifice, freed from delusion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “इदन्नु केळि यतियु सुम्मनादनु. अध्वर्युवू कूड आ महायज्ञवन्नु मुंदुवरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपपत्त्या यतिस्तूष्णीं वर्तमानस्ततः परम्।  
@@ -825,6 +960,11 @@ _ब्राह्मण कहते हैं—_ प्रिये! अध�
 The Brahmanas understand Emancipation, which is exceedingly subtle, to be of this kind and having understood it, they live accordingly directed by the Kshetrajna, that beholder of all topics.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ मोक्षवु अत्यंत सूक्ष्म स्वरूपवुळ्ळद्दु ऎंदु ब्राह्मणरु तिळिदिरुत्तारॆ. इदन्नु तिळिदे अवरु क्षेत्रज्ञनु तोरिसिकॊट्टंतॆ नडॆदुकॊळ्ळुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतादृशं मोक्षं सुसूक्ष्मं ब्राह्मणा विदुः।  
@@ -834,6 +974,11 @@ The Brahmanas understand Emancipation, which is exceedingly subtle, to be of thi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार ब्राह्मण मोक्षका ऐसा ही अत्यन्त सूक्ष्म स्वरूप बताते हैं और तत्त्वदर्शी पुरुषके उपदेशके अनुसार उस मोक्ष-धर्मको जानकर उसका अनुष्ठान करते हैं॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अनुगीतायां ब्राह्मणगीता ऎन्नुव इप्पत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

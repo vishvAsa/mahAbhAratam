@@ -14,6 +14,11 @@ title_full = "029 मतंगकी तपस्या और इन्द्�
 
 मतङ्गकी तपस्या और इन्द्रका उसे वरदान देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तपस्सन्नु मुंदुवरिसिदरू मतंगनिगॆ ब्राह्मणत्ववु दॊरॆयदिरलु अवनु इंद्रनिंद अन्य वरवन्नु पडॆदुकॊंडिदुदु (1-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -149,6 +154,11 @@ _इन्द्रने कहा—_ मतंग! चाण्डालक�
 Do thou, therefore name some boon so that all this labour of thine may not prove fruitless--Thus addressed by the chief of the celestials, Matanga became filled with grief. He repaired to Prayaga, and passed there a hundred years, standing all the while on his toes. In consequence of the observance of such Yoga which was extremely difficult to bear, he became very much emaciated and his arteries and veins became swollen and visible. He was reduced to only skin and bones. Indeed, it has been heard by us that the righteous-souled Matanga, while practising those austerities at Gaya, dropped down on the ground from sheer exhaustion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “इदन्नु केळि अत्यंत शोकपरायणनाद मतंगनादरो गयॆगॆ होगि नूरु वर्षगळ काल अंगुष्ठद मेलॆ निंतुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो मतङ्गस्तु भृशं शोकपरायणः।  
@@ -174,6 +184,11 @@ Do thou, therefore name some boon so that all this labour of thine may not prove
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुष्कर योगवन्नाश्रयिसि धमनि-मूळॆगळु मात्र काणुवष्टु कृशनागि, केवल चर्म-मूळॆगळन्नु हॊंदिद आ धर्मात्मनु बिद्दनॆंदु नावु केळिद्देवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +219,11 @@ Do thou, therefore name some boon so that all this labour of thine may not prove
 <details><summary>Ganguli</summary>
 
 The lord and giver of boons, engaged in the good of all creatures, viz., Vasava beholding him falling down, quickly came to that spot and held him fast.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बीळुत्तिरुव अवनन्नु वासवनु ओडिहोगि हिडिदनु. सर्वभूतहितरतनाद आ ईश्वरनु वरगळन्नित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -241,6 +261,15 @@ The lord and giver of boons, engaged in the good of all creatures, viz., Vasava 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “मतंग! निन्न ब्राह्मणत्ववु परिपंथिगळिंद संवृतवागिदॆ[^bmr_13_030_30_2]. ब्राह्मणत्ववन्नु पूजिसुवुदरिंद सुखवन्नु हॊंदुत्तीयॆ. पूजिसदे दुःखवन्नु हॊंदुत्तीयॆ. [^bmr_13_030_30_1]
+
+[^bmr_13_030_30_2]: संवृतं परिपंथिभिः अंदरॆ शत्रुगळिंद समावृतवादुदु ऎंदर्थ (भारतदर्शन).
+
+[^bmr_13_030_30_1]: मतंग ब्राह्मणत्वं ते विरुद्धमिह दृश्यते।   ब्राह्मण्यं दुर्लभतरं संवृतं परिपंथिभिः।।   (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -301,6 +330,11 @@ _इन्द्रने कहा—_ मतंग! इस जन्ममे�
 "Matanga said, 'Afflicted as I am with grief, why, O Sakra, dost thou afflict me further (with such speeches as these)? Thou art striking one that is already dead, by this behaviour. I do not pity thee for having acquired the status of a Brahmana thou now failest to retain it (for thou hast no compassion to show for one like me). O thou of a hundred sacrifices, the status of a Brahmana as thou sayest be really unattainable by any of the three other orders, yet, men that have succeeded in acquiring (through natural means) that high status do not adhere to it (for what sins do net even Brahmanas commit). Those who having acquired the status of a Brahmana that, like affluence, is so difficult to acquire, do not seek to keep it up (by practising the necessary duties), must be regarded to be the lowest of wretches in this world. Indeed, they are the most sinful of all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु सर्वभूतगळ योग-क्षेमगळल्लि निरतनागिरुत्तानॆ. ब्राह्मणरिंद पितृगळु मत्तु देवतॆगळु तृप्तिगॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणेभ्योऽनुतृप्यन्ते पितरो देवतास्तथा ।  
@@ -330,6 +364,11 @@ _इन्द्रने कहा—_ मतंग! इस जन्ममे�
 <details><summary>Ganguli</summary>
 
 Without doubt, the status of a Brahmana is exceedingly difficult to attain, and once being attained, it is difficult to maintain it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मतंग! सर्वभूतगळल्लि ब्राह्मणनु उत्तमनॆंदु हेळुत्तारॆ. ब्राह्मणनु बयसिदुदन्नु अदे रीतियल्लि पडॆदुकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -364,6 +403,11 @@ Without doubt, the status of a Brahmana is exceedingly difficult to attain, and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! जीववु संसार योनिगळल्लि पुनः पुनः हुट्टु-सावुगळन्नु अनुभविसि, अंथह ऎष्टो जन्म-मरणगळ पर्यायदल्लि ब्राह्मणत्ववन्नु हॊंदुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदुत्सृज्येह दुष्प्रापं ब्राह्मण्यमकृतात्मभिः ॥ १२ ॥  
@@ -395,6 +439,13 @@ Without doubt, the status of a Brahmana is exceedingly difficult to attain, and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मतंगनु हेळिदनु: “दुःखार्तनागिरुव नन्नन्नु निन्न ई मातुगळिंद एकॆ संकटपडिसुत्तिरुवॆ? ब्राह्मण्यवन्नु पडॆदू नीनु अदक्कॆ भूषणनागि वर्तिसुत्तिल्ल ऎंदु ननगॆ दुःखवागुत्तिदॆ! [^bmr_13_030_30_3]
+
+[^bmr_13_030_30_3]: इदक्कॆ मॊदलु ई अधिक श्लोकविदॆ: तदुत्सृज्येह दुष्प्रापं ब्राह्मण्यमकृतात्मभिः।   अन्यं वरं वृणीष्व त्वं दुर्लभोऽयं हि ते वरः।।   (भारतदर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं मां तुदसि दुःखार्तं मृतं मारयसे च माम्॥१३॥  
@@ -421,6 +472,11 @@ _मतंगने कहा—_ देवराज! मैं तो यों
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शतक्रतो! मूरु वर्णदवरिगू ब्राह्मण्यवु प्राप्तवागुवुदिल्लवॆंदादरॆ सुदुर्लभवाद अदन्नु पडॆद मानवरू अदरंतॆ नडॆदुकॊळ्ळुत्तिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -458,6 +514,11 @@ _मतंगने कहा—_ देवराज! मैं तो यों
 It is capable of dispelling every kind of grief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्लभ धनवन्नु पडॆदवनंतॆ ब्राह्मणत्ववन्नु हॊंदियू अदर हिरिमॆयन्नु अरियदे स्वभाव जन्मवाद गुणगळन्नु हॊंदिरदे इद्दरॆ अवनु पापिगळल्लि अधमनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः पापेभ्यः पापतमस्तेषामधम एव सः ॥ १५ ॥  
@@ -488,6 +549,11 @@ It is capable of dispelling every kind of grief.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विप्रत्ववन्नु पडॆयुवुदक्किंतलू अदन्नु पडॆद नंतर अदर अनुपालनॆमाडुवुदु इन्नू कष्टकरवु. पडॆदुकॊळ्ळलु कष्टसाध्यवाद इंथह ब्राह्मणत्ववन्नु पडॆदू मानवरु ब्राह्मणरंतॆ नडॆदुकॊळ्ळुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,6 +589,11 @@ It is capable of dispelling every kind of grief.
 <details><summary>Ganguli</summary>
 
 Alas, having attained to it, men do not always seek to keep it up (by practising righteousness and the other duties that attach to it).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्र! नानु एकांतप्रियनु. निर्द्वंद्वनू निष्परिग्रहनू आगिद्देनॆ. अहिंसॆ, दम, दानगळल्लि निरतनागिद्देनॆ. हीगिरुवाग नानु हेगॆ विप्रत्वक्कॆ अर्हनागुवुदिल्ल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -696,6 +767,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And let me also have the willing adorations of both Brahmanas and Kshatriyas. I bow to thee by bending my head, O god. It behoveth thee to do that also by which my fame, O Purandara, May live for ever in the world.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरंदर! नानु कामरूपियागि स्वेच्छॆयिंद आकाशदल्लि संचरिसुवंतवनागलि. ब्राह्मण-क्षत्रियरिगॆ विरोधवागदंतॆ नानु गौरववन्नु पडॆदुकॊळ्ळुवंतागलि. नन्न कीर्तियु अक्षयवागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा कामविहारी स्यां कामरूपी विहङ्गमः ॥ २२ ॥  
@@ -736,6 +812,11 @@ And let me also have the willing adorations of both Brahmanas and Kshatriyas. I 
 "Sakra said, 'Thou shalt be celebrated as the deity of a particular measure of verse and thou shalt obtain the worship of all woman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “चंदोदेवनॆंदु ख्यातनागि स्त्रीयरिगॆ पूज्यनागुत्तीयॆ!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 छन्दोदेव इति ख्यातः स्त्रीणां पूज्यो भविष्यसि ॥ २४ ॥  
@@ -768,6 +849,11 @@ _इन्द्रने कहा—_ वत्स! तुम स्त्र�
 Thy fame, O son, shall become unrivalled in the three worlds.'--Having granted him these boons, Vasava disappeared there and then. Matanga also, casting off his life-breaths, attained to a high place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ई रीति वरवन्नित्तु वासवनु अंतर्धाननादनु. मतंगनादरो प्राणगळन्नु त्यजिसि आ उत्तम स्थानवन्नु पडॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तस्मै वरं दत्त्वा वासवोऽन्तरधीयत ॥ २५ ॥  
@@ -798,6 +884,11 @@ Thy fame, O son, shall become unrivalled in the three worlds.'--Having granted h
 Thou mayst thus see, O Bharata, that the status of a Brahmana is very high. That status is incapable of being acquired here (except in the natural way of birth) as said by the great Indra himself.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ब्राह्मण्यवॆन्नुवुदु अत्यंत उत्तम स्थानवु. महेंद्रनु हेळिदंतॆ अदन्नु इल्लि पडॆयुवुदु साध्यविल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतत् परं स्थानं ब्राह्मण्यं नाम भारत।  
@@ -807,6 +898,11 @@ Thou mayst thus see, O Bharata, that the status of a Brahmana is very high. That
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भारत! इस तरह यह ब्राह्मणत्व परम उत्तम स्थान है। जैसा कि इन्द्रका कथन है, उसके अनुसार यह इस जीवनमें दूसरे वर्णके लोगोंके लिये दुर्लभ है॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि इंद्रमतंगसंवाद ऎन्नुव मूवत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

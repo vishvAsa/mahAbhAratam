@@ -14,6 +14,11 @@ title_full = "168 मित्र बनाने एवं न बनाने 
 
 मित्र बनाने एवं न बनाने योग्य पुरुषोंके लक्षण तथा कृतघ्न गौतमकी कथाका आरम्भ
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मित्रनागलु योग्यनाद पुरुषन लक्षणगळु मत्तु कृतघ्न गौतमन कथॆय प्रारंभ (1-49).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "168 मित्र बनाने एवं न बनाने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! महाप्राज्ञ! कुरुगळ कीर्तिवर्धन! नानु इन्नू कॆलवु प्रश्नॆगळन्निडुत्तेनॆ. अवुगळ कुरितु हेळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -54,6 +64,11 @@ _युधिष्ठिरने कहा—_ कौरवकुलकी प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सौम्य स्वभावद मनुष्यरु हेगिरुत्तारॆ? यारॊंदिगॆ परम प्रीतियिंदिरबेकु? वर्तमानदल्लि मत्तु भविष्यदल्लि ऎंथह मनुष्यरु उपकार माडलु समर्थरागिरुत्तारॆ? अदर कुरितु ननगॆ हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीदृशा मानवाः सौम्याः कैः प्रीतिः परमा भवेत्।  
@@ -79,6 +94,11 @@ _युधिष्ठिरने कहा—_ कौरवकुलकी प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुहृदर स्थानवन्नु समृद्ध धनवागली मत्तु संबंधि बांधवरागली तुंबलाररु ऎंदु नन्न अभिप्राय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि तत्र धनं स्फीतं न च सम्बन्धिबान्धवाः।  
@@ -103,6 +123,11 @@ _युधिष्ठिरने कहा—_ कौरवकुलकी प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शास्त्रगळन्नु तिळिदिरुव स्नेहितनु दुर्लभनु मत्तु हितकारी स्नेहितनू दुर्लभने. धर्मभृतरल्लि श्रेष्ठ! ई ऎल्ल प्रश्नॆगळिगू व्याख्यानमाडबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +157,11 @@ _युधिष्ठिरने कहा—_ कौरवकुलकी प
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'O grandsire, O thou that art possessed of great wisdom, I shall ask thee a question.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजन्! युधिष्ठिर! यारॊडनॆ मैत्रियन्नु माडिकॊळ्ळबेकु मत्तु यारन्नु मित्रनन्नागि माडिकॊळ्ळबारदु इदर कुरितु तत्त्वतः हेळुत्तेनॆ. अदन्नु संपूर्णवागि मनविट्टु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -188,6 +218,17 @@ It behoveth thee, O enhancer of the happiness of the Kurus, to discourse to me f
 One that is covetous, one that is pitiless, one that has renounced the duties of his order, one that is dishonest, one that is a knave, one that is mean, one that is of sinful practices, one that is suspicious of all, one that is idle, one that is procrastinating, one that is of a crooked disposition, one that is an object of universal obloquy, one that dishonours the life of his preceptor, one that is addicted to the seven well-known vices, one that casts off distressed friends, one possessed of a wicked soul, one that is shameless, one whose sight is ever directed towards sin, one that is an atheist, one that is a slanderer of the Vedas, one whose senses are not restrained, one that gives free indulgence to lust, one that is untruthful, one that is deserted by all, one that transgresses all restraints, one that is deceitful, one that is destitute of wisdom, one that is envious, one that is wedded to sin, one whose conduct is bad, one whose soul has not been cleansed, one that is cruel, one that is a gambler, one that always seeks to injure friends, one that covets wealth belonging to others, that wicked-souled wight who never expresses satisfaction with what another may give him according to the extent of his means, one that is never pleased with his friends, O bull among men, one that becomes angry on occasions that do not justify anger, one that is of restless mind, one that quarrels without cause, that sinful bloke who feels no scruple in deserting well-meaning friends, that wretch who is always mindful of his own interests and who, O king, quarrels with friends when those do him a very slight injury or inflict on him a wrong unconsciously, one who acts like a foe but speaks like a friend, one who is of perverse perceptions, one who is blind (to his own good), one who never takes delight in what is good for himself or others, should be avoided.
 
 One who drinks alcoholic liquors, one who hates others, one who is wrathful, one who is destitute of compassion, one who is pained at the sights of other's happiness, one who injures friends, one who is always engaged in taking the lives of living creatures, one who is ungrateful, one who is vile, should be avoided. Alliances (of friendship) should never be formed with any of them. Similarly, no alliance (of friendship) should be formed with him who is ever intent upon marking the faults of others. Listen now to me as I indicate the persons with whom alliances (of friendship) may be formed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरर्षभ! लोभि, क्रूर, अधर्मि, कपटि, शठ, क्षुद्र, पापाचारी, ऎल्लरन्नू शंकिसुव, आलसि, दीर्घसूत्री, कुटिल, कष्टकर, गुरुपत्नियन्नु उल्लंघिसिद, संकटद समयदल्लि बिट्टु होगुव, दुरात्म, निर्लज्ज, ऎल्ल कडॆ पापदृष्टियन्ने बीरुव, नास्तिक, वेदनिंदक, इंद्रियगळन्नु स्वच्छंदवन्नागिसि जगत्तिनल्लि कामनिरतनागि संचरिसुव, असत्य, ऎल्लर द्वेषक्कू पात्रनाद, तन्न प्रतिज्ञॆयंतॆ नडॆदुकॊळ्ळदे इरुव, चाडिहेळुव, अपवित्र बुद्धियुळ्ळ, असूयॆपडुव, पापपूर्ण विचारगळन्निट्टुकॊंडिरुव, कॆट्ट नडतॆयुळ्ळ, मनस्सन्नु नियंत्रणदल्लिट्टुकॊंडिल्लद, क्रूरि, धूर्त, मित्ररिगॆ अपकारवन्नॆसगुव, नित्यवू परर धनवन्नु बयसुव, यथाशक्तियागि कॊडुववन मेलू संतुष्टनागिरद, मंदबुद्धि, मित्ररन्नू धैर्यदिंद विचलितरन्नागि माडुव, सावधानविल्लद, अकारणवागि सिट्टागुव, अकस्मात्तागि विरोधियागि कल्याणकारी मित्ररन्नू शीघ्रदल्लिये बिट्टुबिडुव, तिळियदे अल्प अपराधवन्नु माडिद्दरू मित्रनिगॆ अनिष्टवन्नुंटुमाडुव, तन्न स्वार्थसाधनॆगागि मैत्रियन्नु इट्टुकॊळ्ळुव, वास्तववागियू मित्रद्वेषियागिरुव, बायल्लि मैत्रिय मातनाडुत्ता ऒळगॆ शत्रुभाववन्निट्टुकॊंडिरुव, कुटिल दृष्टियिंद नोडुव, विपरीतदर्शी, यावागलू हितकारियागिरुव मित्रनन्नू त्यजिसुव, कुडुक, द्वेषी, क्रोधी, निर्दयी, क्रूर, इतररन्नु पीडिसुव, मित्रद्रोही, प्राणिगळन्नु हिंसिसुव, कृतघ्न, नीच - इंथवरॊंदिगॆ संसारदल्लि ऎंदू मैत्रियन्नु माडिकॊळ्ळबारदु. इन्नॊब्बरल्लि दुर्बलतॆयन्ने हुडुकुववनॊंदिगू ऎंदू मैत्रियन्नु माडिकॊळ्ळबारदु. ईग मैत्रिगॆ योग्यराद पुरुषर कुरितु केळु. [^bmr_12_162_162_1] [^bmr_12_162_162_2] [^bmr_12_162_162_3]
+
+[^bmr_12_162_162_1]: क्रुष्टो (गीता प्रॆस्).
+
+[^bmr_12_162_162_2]: मित्रैरपकृतिः (गीता प्रॆस्).
+
+[^bmr_12_162_162_3]: ददतश्च (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -273,6 +314,17 @@ One who drinks alcoholic liquors, one who hates others, one who is wrathful, one
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कुलीन, वाक्यसंपन्न, ज्ञानविज्ञानकोविद, मित्रज्ञ, कृतज्ञ, सर्वज्ञ, शोकवर्जित, मादुर्यगुणसंपन्न, सत्यसंध, जितेंद्रिय, व्यायामशील, सततवू पत्नी-पुत्ररन्नु पालिसुव, कुलवन्नु उद्धरिसुव, रूपवंत, गुणोपेत, अलुब्ध, जितश्रमि, दोषगळिंद विमुक्तनाद मत्तु लोकदल्लि प्रसिद्धनादवनॊंदिगॆ राजनु मित्रत्ववन्नु कल्पिसिकॊळ्ळबेकु. [^bmr_12_162_162_4] [^bmr_12_162_162_5] [^bmr_12_162_162_6]
+
+[^bmr_12_162_162_4]: सन्मित्राश्च (गीता प्रॆस्).
+
+[^bmr_12_162_162_5]: लोभवर्जिताः (गीता प्रॆस्).
+
+[^bmr_12_162_162_6]: कुलपुत्राः कुलोद्दहाः। (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलीना वाक्यसम्पन्ना ज्ञानविज्ञानकोविदाः ।  
@@ -316,6 +368,11 @@ One who drinks alcoholic liquors, one who hates others, one who is wrathful, one
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! यथाशक्तिनडॆदुकॊळ्ळुव, सदा तृप्तियिंदिरुव, कारणविल्लदे कोपगॊळ्ळदिरुव, अकस्मात्तागि स्नेहवन्नु त्यजिसदे इरुव, मनस्सिनल्लि उदासीनरादरू रोषगॊळ्ळद, अर्थद तत्त्ववन्नु तिळिदुकॊंडिरुव, तम्मन्नु तावे कष्टदल्लि बिद्दु हितैषिय कार्यसिद्धियन्नु माडुव, कॆंपुबण्णद वस्त्रवु हेगॆ तन्न बण्णवन्नु बिडुवुदिल्लवो हागॆ मित्रनन्नू बिडदिरद, क्रोधवशनागि मित्रनिगॆ अनर्थवन्नुंटुमाडद, लोभ-मोहगळ वशनागि मित्रन युवतियर मेले आसक्तनागिरद, मित्रन विश्वासपात्रनू, धर्मानुरक्तनू आगिरुव, लोष्ठ-कांचनगळन्नु ऒंदे समनागि काणुव, मित्ररमेलॆ सुस्थिर बुद्धियन्निट्टिरुव, सर्वरॊंदिगू प्रमाणभूत शास्त्रगळ अनुसारवागि वर्तिसुव, प्रारब्धवश प्राप्तवाद धनदल्लिये संतुष्टनागिरुव, कुटुंबदवरॊंदिगॆ सदा मित्र मत्तु स्वामिय कार्यसाधनॆगळल्लि तत्परनागिरुव श्रेष्ठ पुरुषरॊंदिगॆ राजनु मैत्रियन्निट्टुकॊंडिरबेकु. अंथवर राज्यवु पूर्णिमॆय चंद्रनंतॆ वृद्धियागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -376,6 +433,11 @@ One who drinks alcoholic liquors, one who hates others, one who is wrathful, one
 They that are well-born, they that are possessed of eloquence and politeness of speech, they that are endued with knowledge and science, they that are possessed of merit and other accomplishments, they that are free from covetousness, they that are never exhausted by labour, they that are good to their friends, they that are grateful, they that are possessed of varied information and knowledge, they that are destitute of avarice, they that are possessed of agreeable qualities, they that are firm in truth, they that have subdued their senses, they that are devoted to athletic and other exercises, they that are of good families, they that are perpetuators of their races, they that are destitute of faults, they that are possessed of fame, should be accepted by kings for forming alliances (of friendship) with them, They, again, O monarch, who become pleased and contented if one behaves with them according to the best of one's powers, they who never get angry on occasions that do not justify anger, they who never become displeased without sufficient cause, those persons who are well conversant with the science of Profit and who, even when annoyed, succeed in keeping their minds tranquil, they who devote themselves to the service of friends at personal sacrifice, they who are never estranged from friends but who continue unchanged (in their attachment) like a red blanket made of wool (which does not easily change its colour), they who never disregard, from anger, those that are poor, they who never dishonour youthful women by yielding to lust and loss of judgment, they who never point out wrong paths to friends, they who are trustworthy, they who are devoted to the practice of righteousness, they who regard gold and brick-bats with an equal eye, they that adhere with firmness to friends and well-wishers, they who muster their own people and seek the accomplishment of the business of friends regardless of their own dignity and casting off all the marks of their own respectability, should be regarded as persons with whom alliances (of friendship) should be made.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू शास्त्रगळ स्वाध्यायदल्लि निरतरागिरुव, जितक्रोध, बलवंत, रणप्रिय, क्षमाशील, शीलगुणोपेत पुरुषोत्तमरु मित्ररागिरलु योग्यरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शास्त्रनित्या जितक्रोधा बलवन्तो रणे सदा ॥ २५ ॥  
@@ -402,6 +464,11 @@ They that are well-born, they that are possessed of eloquence and politeness of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! नानु याव दोषसमायुक्त नरर कुरितु हेळिदॆनो अवरल्लिये अत्यंत अधमनु कृतघ्न मत्तु मित्रघातकनु. ई दुराचारियन्नु ऎल्लरक्किंतलू दूरविडबेकु. इदु ऎल्ल शास्त्रगळ निश्चयवु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -447,6 +514,11 @@ They that are well-born, they that are possessed of eloquence and politeness of 
 Indeed, the dominions of that king spread on every direction, like the light of the lord of the stars, who makes alliances of friendship with such superior men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पार्थिव! मित्रद्रोही मत्तु कृतघ्न ऎंदु नीनु हेळिदॆयल्ल अदर यथार्थ इतिहासवेनु? इदर अर्थसंबंधवन्नु विस्तारदिंद केळबेकॆंदु बयसुत्तेनॆ. अदर कुरितु ननगॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विस्तरेणाथ सम्बन्धं श्रोतुमिच्छामि तत्त्वतः।  
@@ -477,6 +549,11 @@ _युधिष्ठिरने कहा—_ पितामह! आपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “मनुजाधिप! निल्लु! निनगॆ नानु उत्तर दिक्किन म्लेच्छ देशदल्लि नडॆद ई पुरातन इतिहासवन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्त ते वर्तयिष्येऽहमितिहासं पुरातनम्।  
@@ -496,6 +573,15 @@ _भीष्मजीने कहा—_ नरेश्वर! मैं प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वेदवर्जितनाद मध्यदेशीय कृष्णांग ब्राह्मणनोर्वनु जनसंपन्न ग्रामवन्नु नोडि भिक्षॆगागि अदन्नु प्रवेशिसिदनु. [^bmr_12_162_162_7] [^bmr_12_162_162_8]
+
+[^bmr_12_162_162_7]: कश्चिद् वै (गीता प्रॆस्).
+
+[^bmr_12_162_162_8]: ग्रामं वृद्धियुतं वीक्ष्य (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -533,6 +619,11 @@ _भीष्मजीने कहा—_ नरेश्वर! मैं प�
 Alliances should be formed with men that are well-practised in weapons, that have completely subdued their anger, that are always strong in battle and possessed of high birth, good behaviour, and varied accomplishments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि सर्ववर्णदवर विशेषगळन्नू तिळिदिद्द धनवान दस्युवोर्वनिद्दनु. अवनु ब्रह्मण्यनू, सत्यसंधनू, दानपरायणनू आगिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र दस्युर्धनयुतः सर्ववर्णविशेषवित् ।  
@@ -554,6 +645,11 @@ Alliances should be formed with men that are well-practised in weapons, that hav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु अवन मनॆगॆ होगि भिक्षॆयन्नु बेडिदनु. दस्युवु ब्राह्मणनिगॆ वासिसलु मनॆ, ऒंदु वर्षक्कॆ साकागुवष्टु भिक्षॆ, हॊस वस्त्रगळु, मत्तु अवन सेवॆयल्लि पतियन्नु बिट्टिद्द ओर्व युवति दासियन्नू नीडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -589,6 +685,11 @@ Alliances should be formed with men that are well-practised in weapons, that hav
 Amongst those vicious men, O sinless one, that I have mentioned, the vilest, O king, are those that are ungrateful and that injure friends.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! दस्युविनिंद ई ऎल्लवन्नू पडॆदुकॊंडु द्विज गौतमनु हृष्टात्मनागि आ सुंदर मनॆयल्लि दासियॊंदिगॆ आनंददिंद इरतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् सम्प्राप्य हृष्टात्मा दस्योः सर्वं द्विजस्तथा।  
@@ -608,6 +709,13 @@ Amongst those vicious men, O sinless one, that I have mentioned, the vilest, O k
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु दस्युविन कुटुंबक्कू स्वल्प सहायवन्नु माडतॊडगिदनु. आ समृद्ध शबरालयदल्लि अवनु अनेक वर्षगळु वासिसिदनु मत्तु आ गौतमनु बाणप्रयोगमाडि लक्ष्यवन्नु भेदिसुवुदन्नु प्रयत्नपट्टु अभ्यासमाडिकॊंडनु. [^bmr_12_162_162_9]
+
+[^bmr_12_162_162_9]: कुटुंबार्थं च दास्याश्च (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -646,6 +754,13 @@ Those persons of wicked behaviour should be avoided by all. This, indeed, is a s
 "Bhishma said, 'I shall recite to thee an old story whose incidents occurred in the country, O monarch, of the Mlecchas that lies to the north.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! दस्युगणदंतॆ गौतमनू कूड नित्यवू ऎल्लकडॆ सुत्ताडि बाणक्कॆ सिगुव हंसगळन्नु कॊल्लुत्तिद्दनु. [^bmr_12_162_162_10]
+
+[^bmr_12_162_162_10]: चक्रांगान्स च नित्यं वै (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाणवेधे परं यत्नमकरोच्चैव गौतमः।  
@@ -673,6 +788,13 @@ Those persons of wicked behaviour should be avoided by all. This, indeed, is a s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंसापरनागि स्वल्पवू दयॆयिल्लदवनागि आ गौतमनु सदा प्राणिवधॆयल्लिये निरतनादनु. दस्युगळ संपर्कदल्लिद्द अवनू कूड अवरंतॆये संपूर्णवागि दस्युवे आगिबिट्टनु.
+
+हागॆये अनेक पक्षिगळन्नु कॊल्लुत्ता अवनु आ दस्युग्रामदल्लि सुखवागि वासिसुत्तिरलु अनेक मासगळे कळॆदुहोदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -705,6 +827,11 @@ Those persons of wicked behaviour should be avoided by all. This, indeed, is a s
 <details><summary>Ganguli</summary>
 
 There was a certain Brahmana belonging to the middle country. He was destitute of Vedic learning.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग ऒम्मॆ यावनो ऒब्ब अन्य ब्राह्मणनु आ प्रदेशक्कॆ आगमिसिदनु. अवनु जटॆ चीर-जिनगळन्नु धरिसिद्दनु. स्वाध्यायियाद अवनु परम शुचियागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -741,6 +868,11 @@ There was a certain Brahmana belonging to the middle country. He was destitute o
 (One day), beholding a prosperous village, the man entered it from desire of obtaining charity.' In that village lived a robber possessed of great wealth, conversant with the distinctive features of all the orders (of men), devoted to the Brahmanas, firm in truth, and always engaged in my king gifts. Repairing to the abode of that robber, the Brahmana begged for a alms. Indeed, he solicited a house to live in and such necessaries of life as would last for one year. Thus solicited by the Brahmana, the robber gave him a piece of new cloth with its ends complete, and a widowed woman possessed of youth. Obtaining all those things from the robber, the Brahmana became filled with delight. Indeed, Gautama began to live happily in that commodious house which the robber assigned to him. He began to hold the relatives and kinsmen of the female slave he had got from the robber chief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु विनीतनू, नियताहारियू, ब्रह्मण्यनू मत्तु वेदपारंगतनू आगिद्दनु. आ ब्रह्मचारियु गौतमन ऊरिनवने आगिद्दनु मत्तु अवनिगॆ प्रियनाद सखनू आगिद्दनु. अवनु गौतमनु ऎल्लि वासिसुत्तिद्दनो अदे दस्युग्रामक्कॆ आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ब्रह्मचारी तद्देश्यः सखा तस्यैव सुप्रियः।  
@@ -760,6 +892,11 @@ There was a certain Brahmana belonging to the middle country. He was destitute o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शूद्रर अन्नवन्नु परित्यजिसिद्द अवनु विप्रर मनॆयन्नु हुडुकुत्ता आ दस्युजनरु तुंबिद्द आ ग्रामदल्लि ऎल्ल कडॆ सुत्ताडुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -784,6 +921,11 @@ There was a certain Brahmana belonging to the middle country. He was destitute o
 <details><summary>Ganguli</summary>
 
 In this way he lived for many years in that prosperous village of hunters. He began to practise with great devotion the art of archery.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ द्विजोत्तमनु गौतमन मनॆयन्नु प्रवेशिसिदनु. अष्टरल्लिये गौतमनू कूड बेटॆयाडि मनॆगॆ तलुपिद्दनु. अल्लि परस्परर भेटियायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -813,6 +955,15 @@ In this way he lived for many years in that prosperous village of hunters. He be
 Every day, like the other robbers residing there, Gautama, O king, went into the woods and slaughtered wild cranes in abundance.
 
 Always engaged in slaughtering living creatures, he became well-skilled in that act and soon bade farewell to compassion. In consequence of his intimacy with robbers he became like one of them. As he lived happily in that robber village for many months, large was the number of wild cranes that he slew. One day another Brahmana came to that village.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनॆय द्वारदल्लिद्द अवनु हंसगळ मृतदेहगळन्नु हिडिदिद्दनु. धनुष्पाणियागिद्दनु रक्तदिंद अवन शरीरवु तोय्दुहोगित्तु. नरभक्षकणंतॆ काणुत्तिद्द अवनु ब्राह्मणत्वदिंद भ्रष्टनागिबिट्टिद्दनु. अवनन्नु आ अवस्थॆयल्लि नोडिद ब्राह्मणनु अवनन्नु गुरुतिसि बहळ लज्जितनागि अवनिगॆ ई रीति हेळिदनु: [^bmr_12_162_162_11] [^bmr_12_162_162_12]
+
+[^bmr_12_162_162_11]: चक्रांगभारस्कंधं (गीता प्रॆस्).
+
+[^bmr_12_162_162_12]: धृतायुधम्।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -850,6 +1001,11 @@ Always engaged in slaughtering living creatures, he became well-skilled in that 
 He was dressed in rags and deer-skins and bore matted locks on his head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“मूढतनदिंद नीनु इदेनु माडुत्तिरुवॆ? नीनादरो मध्यदेशद विख्यात मत्तु कुलीन ब्राह्मणनागिद्दॆ. इल्लि दस्युभाववन्नु हेगॆ पडॆदुकॊंडॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमिदं कुरुषे मोहाद् विप्रस्त्वं हि कुलोद्वहः।  
@@ -873,6 +1029,11 @@ He was dressed in rags and deer-skins and bore matted locks on his head.
 <details><summary>Ganguli</summary>
 
 Of highly pure behaviour, he was devoted to the study of the Vedas. Of a humble disposition, frugal in fare, devoted to the Brahmanas, thoroughly conversant with the Vedas, and observant of Brahmacharya vows, that Brahmana had been a dear friend of Gautama and belonged to that part of the country from which Gautama had emigrated. In course of his wanderings, as already said, the Brahmana came to that robber village where Gautama had taken up his abode. He never accepted any food if given by a Sudra and, therefore, began to search for the house of a Brahmana there (for accepting the duties of hospitality). Accordingly he wandered in every direction in that village teeming with robber-families. At last that foremost of Brahmanas came to the house owned by Gautama. It so happened that just at that time Gautama also, returning from the woods, was entering his abode.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यार वंशदल्लि नीनु हुट्टिद्दॆयो आ पूर्वज प्रख्यात वेदपारंगत द्विजाग्ररन्नु स्मरिसिको! अंथवर कुलदल्लि हुट्टिद नीनु ई रीति कुलपांसकनागिबिट्टॆयल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -900,6 +1061,11 @@ Of highly pure behaviour, he was devoted to the study of the Vedas. Of a humble 
 The two friends met. Armed with bow and sword, he bore on shoulders a load of slaughtered cranes, and his body was smeared with the blood that trickled down from the bag on his shoulders.
 
 Beholding that man who then resembled a cannibal and who had fallen away from the pure practices of the order of his birth, entering his house, the newly-arrived guest, recognising him, O king, said these words: 'What is this that thou art doing here through folly?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईगलादरू निन्नन्नु नीनु गुरुतिसिकॊळ्ळु! नीनु द्विज. आदुदरिंद द्विजोचित सत्य, शील, शास्त्रज्ञान, संयम, अनुक्रोश इवुगळन्नु नॆनपिसिकॊंडु ई निवासस्थानवन्नु तॊरॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -933,6 +1099,11 @@ Beholding that man who then resembled a cannibal and who had fallen away from th
 Thou art a Brahmana, and the perpetuator of a Brahmana family. Born in a respectable family belonging to the Middle country, how is it that thou becomest like a robber in thy practices?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! तन्न हितैषी सुहृदनु हीगॆ हेळलु आर्तनागि योचिसि गौतमनु इंतॆंदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्तः सुहृदा तेन तत्र हितैषिणा।  
@@ -958,6 +1129,13 @@ Thou art a Brahmana, and the perpetuator of a Brahmana family. Born in a respect
 Recollect, O regenerate one, thy famous kinsmen of former times, all of whom were well-versed in the Vedas. Born in their race, alas, thou hast become a stigma to it. Awake thyself by thy own exertions. Recollecting the energy, the behaviour, the learning, the self-restraint, the compassion (that are thine by the order of thy birth), leave this thy present abode, O regenerate one!' Thus addressed by that well-meaning friend of his, O king, Gautama answered him in great affliction of heart, saying, O foremost of regenerate ones, I am poor. I am destitute also of a knowledge of the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“द्विजश्रेष्ठ! नानु निर्धननु मत्तु वेदगळन्नू अरितवनल्ल. द्विजसत्तम! वृत्तिगोस्करवागि नानु इल्लिगॆ बंदिद्दॆनु ऎंदु तिळि. [^bmr_12_162_162_13]
+
+[^bmr_12_162_162_13]: वितार्थमिह (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्धनोऽस्मि द्विजश्रेष्ठ नापि वेदविदप्यहम्।  
@@ -977,6 +1155,13 @@ Recollect, O regenerate one, thy famous kinsmen of former times, all of whom wer
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विप्रर्षे! द्विज!  निन्न दर्शनदिंद इंदु नानु कृतार्थनादॆनु. इंदिन रात्रियन्नु इल्लिये कळॆयबेकु. नाळॆ बॆळिग्गॆ इब्बरू ऒट्टिगे हॊरडोण.”” [^bmr_12_162_162_14]
+
+[^bmr_12_162_162_14]: इदर नंतर ई ऒंदु अधिक श्लोकविदॆ: स तत्र न्यवसद्विप्रो घृणी किंचिदसंस्पृषन्। क्षुदस्चंद्यमानोऽपि भोजनं नाभ्यनंदत।। (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1012,6 +1197,11 @@ Know, O best of Brahmanas, that I have taken up my abode here for the sake of we
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वह ब्राह्मण दयालु था। गौतमके अनुरोधसे उसके यहाँ ठहर गया, किंतु वहाँकी किसी भी वस्तुको हाथसे छूआ भी नहीं। यद्यपि वह भूखा था और भोजन करनेके लिये गौतमद्वारा उससे बड़ी अनुनय-विनय की गई तो भी किसी तरह वहाँका अन्न ग्रहण करना उसने स्वीकार नहीं किया॥५२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि आपद्धर्मपर्वदल्लि कृतघ्नोपाख्यान ऎन्नुव नूराअरवत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

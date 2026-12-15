@@ -14,6 +14,11 @@ title_full = "153 क्रोधवश नामक राक्षसोंक
 
 क्रोधवश नामक राक्षसोंका भीमसेनसे सरोवरके निकट आनेका कारण पूछना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वनवन्नु कायुत्तिद्द कुबेरन अनुचरराद क्रोधवशरॆंब नूरारु सहस्रारु राक्षसरु सौगंधिका पुष्पगळन्नु कीळलु मुंदाद भीमनन्नु तडॆदुदु (1-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "153 क्रोधवश नामक राक्षसोंक
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Having reached that spot, Bhimasena saw in the vicinity of the Kailasa cliff, that beautiful lotus lake surrounded by lovely woods, and guarded by the Rakshasas. And it sprang from the cascades contiguous to the abode of Kuvera.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ªÉÊ± वैशंपायननु हेळिदनु: “होगि कैलास शिखरद आ शुभकाननदल्लि सुंदरवागि काणुत्तिद्द, कुबेरन मनॆय पक्कदल्लिद्द, पर्वतद जलपातगळिंद हुट्टिद्द, नाना द्रुमलतॆगळिंद सुत्तुवरॆयल्पट्टु साकष्टु नॆरळिनल्लिद्द सुरम्यवाद, हळदी बण्णद नैदिलॆगळिंद मत्तु तेलाडुत्तिरुव लोकवन्ने सुंदरगॊळिसबल्ल बंगारद कमलगळिंद कूडिद्द, दिव्यवाद, नोडलिक्कॆ अद्भुतवागिद्द, राक्षसरिंद रक्षिसल्पट्ट आ रम्य सरोवरक्कॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -127,6 +137,11 @@ And it was beautiful to behold, and was furnished with a wide-spreading shade an
 In that lake the son of Kunti saw, the water of ambrosial taste and cool and light and clear and fresh; and the Pandava drank of it profusely.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि कुंतीसुत पांडवनु अमृतदंतॆ रुचियागिद्द तण्णगिन, हगुरागिद्द, शुभवागिद्द, शुद्धवागिद्द, बहळ मंगळकरवागिद्द नीरन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रामृतरसं शीतं लघु कुन्तीसुतः शुभम्।  
@@ -157,6 +172,11 @@ In that lake the son of Kunti saw, the water of ambrosial taste and cool and lig
 <details><summary>Ganguli</summary>
 
 And that unearthly receptacle of waters was covered with celestial Saugandhika lotuses, and was also spread over with beautiful variegated golden lotuses of excellent fragrance having graceful stalks of lapis lazulis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ सुंदर सरोवरवु वैडूर्यद तॊट्टुगळुळ्ळ. बहुबण्णद, मनोहरवाद, सौगंधिका पद्मगळिंद, परम सुगंधदिंद कूडिद्द बंगारद पद्मगळिंद तुंबिकॊंडित्तु मत्तु हंस कारंडगळिंद कदडिसल्पट्टु बिळी हूधूळियन्नु हॊम्मुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -198,6 +218,11 @@ And that unearthly receptacle of waters was covered with celestial Saugandhika l
 <details><summary>Ganguli</summary>
 
 And swayed by swans and Karandavas, these lotuses were scattering fresh farina. And this lake was the sporting region of the high-souled Kuvera, the king of the Yakshas. And it was held in high regard by the Gandharvas the Apsaras and the celestials.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदु यक्षराज महात्म कुबेरन आटद स्थळवागित्तु. अदन्नु गंधर्व, अप्सर मत्तु देवतॆगळु अतियागि बयसुत्तिद्दरु. देवर्षिगळिंद, यक्षरिंद, हागॆये किंपुरुषरिंद, राक्षसरिंद, किन्नररिंद सेविसल्पट्ट अदन्नु वैश्रवणनु रक्षिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -255,6 +280,11 @@ And it was frequented by the celestial sages and the Yakshas and the Kimpurushas
 And as soon as he beheld that river and that unearthly lake, Kunti's son, Bhimasena of mighty strength became exceedingly delighted.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ दिव्य सरोवरद बळिहोगि अदन्नु नोडिदॊडनॆये कौंतेय महाबल भीमसेननु परम संप्रीतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां च दृष्ट्वैव कौन्तेयो भीमसेनो महाबलः।  
@@ -280,6 +310,11 @@ And as soon as he beheld that river and that unearthly lake, Kunti's son, Bhimas
 And agreeably to the mandate of their king, hundreds and thousands of Rakshasas, named Krodhavasas, were guarding that lake, wearing uniforms and armed with various weapons. And as that repressor of foes, Kunti's son, the heroic Bhima of dreadful prowess, clad in deer-skins and wearing golden armlets and equipped with weapons and girding his sword on, was fearlessly proceeding, with the view of gathering the lotus, those (Rakshasas) saw him and immediately began to address each other, shouting forth, 'It behoveth you to enquire for the errand on which this foremost of men, clad in deer skins, and equipped with arms, hath come.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रोधवशरॆंब हॆसरिन नूरारु सहस्रारु राक्षसरु विचित्र आयुधगळन्नु हिडिदु अवर राजन शासनदंतॆ अदन्नु कायुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्च क्रोधवशा नाम राक्षसा राजशासनात्।  
@@ -302,6 +337,11 @@ And agreeably to the mandate of their king, hundreds and thousands of Rakshasas,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हूगळन्नु कीळलु मुंदागुत्तिद्द जिनवन्नु धरिसिद्द कौंतेय वीर भीमपराक्रमि रुक्मांगदधर, आयुधगळन्नु हिडिदिद्द, खड्गवन्नु हिडिदिद्द भयवन्ने तोरिसदिद्द आ अरिंदम भीमनन्नु नोडिदॊडनॆये अवरु परस्पररल्लि कूगाडलु तॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तु दृष्ट्वैव कौन्तेयमजिनैः प्रतिवासितम्।  
@@ -323,6 +363,11 @@ And agreeably to the mandate of their king, hundreds and thousands of Rakshasas,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“जिनवन्नु सुत्तिकॊंडु आयुधगळन्नु हिडिदिरुव ई पुरुषशर्दूलनन्नु अवनु यारु मत्तु इल्लिगॆ एकॆ बंदिद्दानॆंदु केळि!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +392,11 @@ And agreeably to the mandate of their king, hundreds and thousands of Rakshasas,
 <details><summary>Ganguli</summary>
 
 Then they all approached the effulgent Vrikodara of mighty arms and asked, 'Who art thou? Thou shouldst answer our questions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवरॆल्लरू महाबाहु वृकोदरन बळिबंदु आ तेजोयुक्तनन्नु केळिदरु: “नीनु यारॆंदु हेळु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -374,6 +424,11 @@ Then they all approached the effulgent Vrikodara of mighty arms and asked, 'Who 
 We see thee in the guise of an ascetic and yet armed with weapons. O thou of mighty intelligence, do thou unfold unto us the object with which thou hast come (hither)."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु मुनिगळ वेषवन्नु धरिसिद्दीयॆ मत्तु नारुडॆगळन्नु उट्टिरुवंतॆ काणुत्तिद्दीयॆ. महाद्युते! नीनु इल्लिगॆ याव कारणदिंद बंदिद्दीयॆ. हेळु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुनिवेषधरश्चैव सायुधश्चैव लक्ष्यसे ।  
@@ -383,6 +438,11 @@ We see thee in the guise of an ascetic and yet armed with weapons. O thou of mig
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘महामते! तुमने वेष तो मुनियोंका-सा धारण कर रखा है; परंतु आयुधोंसे सम्पन्न दिखायी देते हो। तुम किसलिये यहाँ आये हो?’ बताओ॥१६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि सौगंधिकाहरणवॆंब नूराऐवत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

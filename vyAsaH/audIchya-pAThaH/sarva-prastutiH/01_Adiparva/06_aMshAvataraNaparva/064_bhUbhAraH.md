@@ -24,6 +24,11 @@ title_full = "064 ब्राह्मणोंद्वारा क्षत�
 
 ब्राह्मणोंद्वारा क्षत्रियवंशकी उत्पत्ति और वृद्धि तथा उस समयके धार्मिक राज्यका वर्णन; असुरोंका जन्म और उनके भारसे पीड़ित पृथ्वीका ब्रह्माजीकी शरणमें जाना तथा ब्रह्माजीका देवताओंको अपने अंशसे पृथ्वीपर जन्म लेनेका आदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+परशुरामनु क्षत्रियरन्नु नाशगॊळिसिद नंतर ब्राह्मणरु क्षत्राणियरल्लि क्षत्रियरन्नु हुट्टिसिदुदु (1-25). असुररु क्षत्रियरागि जनिसुवुदु (26-35). मॊरॆहॊक्क भूमिगॆ नारायणनु आश्वासनॆ नीडुवुदु (36-51).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "064 ब्राह्मणोंद्वारा क्षत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “ब्राह्मण! नीनु कॆलवर कुरितु मात्र हेळिद्दीयॆ मत्तु इन्नु कॆलवर कुरितु हेळिल्ल. नानु आ ऎल्ल सुवर्चस राजर हॆसरुगळन्नु केळलु बयसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -71,6 +81,11 @@ _जनमेजय बोले—_ ब्रह्मन्! आपने य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाभाग! ई ऎल्ल देवकल्प महारथरु याव कारणक्कागि भुवियल्लि जन्मतळॆदरु ऎन्नुवुदन्नु संपूर्णवागि हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदर्थमिह सम्भूता देवकल्पा महारथाः।  
@@ -95,6 +110,11 @@ _जनमेजय बोले—_ ब्रह्मन्! आपने य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! इदु देवतॆगळिगू तिळियदिरुवंत रहस्य ऎंदु केळिद्देनॆ. आदरू आ स्वयंभुविगॆ नमस्करिसि निनगॆ हेळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +144,13 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ जामदग्नियु इप्पत्तॊंदु बारि पृथ्वियन्नु निःक्षत्रियरन्नागि माडि पर्वतोत्तम महेंद्रद मेलॆ तपस्सु माडुत्तिद्दनु.
+
+राजन्! भार्गवनिंद लोकगळल्लि क्षत्रियरे इल्लदंतादाग क्षात्रिणियरु ब्राह्मणरल्लि गर्भवन्नु बेडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -157,6 +184,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! आग संशितव्रत ब्राह्मणरु ऋतुमतियरागिद्दाग मात्र संभोग माडिदरु. कामक्कागि ऎंदू कूडलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताभिः सह समापेतुर्ब्राह्मणाः संशितव्रताः।  
@@ -188,6 +220,13 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 "Janamejaya said, 'O Brahmana, those thou hast named and those thou hast not named, I wish to hear of them in detail, as also of other kings by thousands. And, O thou of great good fortune, it behoveth thee to tell me in full the object for which those Maharathas, equal unto the celestials themselves, were born on earth.'
 
 "Vaisampayana said, 'It hath been heard by us, O monarch, that what thou askest is a mystery even to the gods. I shall, however, speak of it unto thee, after bowing down (to the self-born). The son of Jamadagni (Parasurama), after twenty-one times making the earth bereft of Kshatriyas wended to that best of mountains Mahendra and there began his ascetic penances. And at that time when the earth was bereft of Kshatriyas, the Kshatriya ladies, desirous of offspring, used to come, O monarch, to the Brahmanas and Brahmanas of rigid vows had connection with them during the womanly season alone, but never, O king, lustfully and out of season. And Kshatriya ladies by thousands conceived from such connection with Brahmanas. Then, O monarch, were born many Kshatriyas of greater energy, boys and girls, so that the Kshatriya race, might thrive. And thus sprang the Kshatriya race from Kshatriya ladies by Brahmanas of ascetic penances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीतिय संबंधदिंद क्षात्रिणियरु सहस्रारु संख्यॆयल्लि गर्भधरिसिदरु मत्तु क्षत्रिय वीरसमन्वित कुमार कुमारियरिगॆ जन्मवित्तु पुनः क्षत्रियर अभिवृद्दियायितु.
+
+ई रीति सुतपस्वि ब्राह्मणरु मत्तु क्षात्रिणियरिंद क्षत्रियकुलवु वृद्धियायितु. हॊस पीळिगॆयु धर्म, सुदीर्घायस्सुगळन्नु हॊंदिद्दु ब्राह्मणरे मॊदलाद नाल्कु वर्णगळ पुनःस्थापनॆयायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -236,6 +275,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यह �
 And the new generation, blessed with long life, began to thrive in virtue. And thus were the four orders having Brahmanas at their head re-established.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारियरु ऋतुमतियरागिद्दाग मात्र होगुत्तिद्दरे हॊरतु ऋतुमतियागिरदिद्दाग अथवा कामक्कोस्कर होगुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्यगच्छन्नृतौ नारीं न कामान्नानृतौ तथा।  
@@ -268,6 +312,11 @@ And the new generation, blessed with long life, began to thrive in virtue. And t
 And every man at that time went in unto his wife during her season and never from lust and out of season. And, O bull of the Bharata race, in the same way, other creatures also, even those born in the race of birds went in unto their wives during the season alone.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति धर्मप्रकार सहस्रशत संख्यॆगळल्लि धर्मव्रतपरायण पृथ्वीपालरु जनिसिदरु मत्तु वृद्धिसिदरु. सर्व नररू दुःख मत्तु अनारोग्यदिंद विमुक्तरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताः प्रजाः पृथिवीपाल धर्मव्रतपरायणाः।  
@@ -296,6 +345,11 @@ And every man at that time went in unto his wife during her season and never fro
 <details><summary>Ganguli</summary>
 
 And, O protector of the earth, hundreds of thousands of creatures were born, and all were virtuous and began to multiply in virtue, all being free from sorrow and disease.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गजेंद्रन नडॆय सागरगळन्नु गडियागि हॊंदिद पृथ्वियु मत्तॊम्मॆ गिरिवनकाननगळ समेत ऎद्दुनिंतंतॆ आयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -328,6 +382,11 @@ And, O protector of the earth, hundreds of thousands of creatures were born, and
 And, O thou of the elephant's tread, this wide earth having the ocean for her boundaries, with her mountains and woods and towns, was once more governed by the Kshatriyas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुनः क्षत्रियरिंद धर्मपूर्वकवागि आळल्पट्ट वसुंधरॆयल्लि ब्राह्मणरे मॊदलाद अन्य वर्णदवरू उत्तम संतोषवन्नु हॊंदिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रशासति पुनः क्षत्रे धर्मेणेमां वसुन्धराम्।  
@@ -347,6 +406,11 @@ And, O thou of the elephant's tread, this wide earth having the ocean for her bo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिपरॆल्लरू काम-क्रोधगळिंद उंटागबहुदाद दोषगळन्नॆल्ल तॊरॆदु, दंडिसबेकादवरिगॆ दंडिसुत्ता धर्मदिंद भूमियन्नु पालिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +443,11 @@ And, O thou of the elephant's tread, this wide earth having the ocean for her bo
 And when the earth began to be again governed virtuously by the Kshatriyas, the other orders having Brahmanas for their first were filled with great joy. And the kings giving up all vices born of lust and anger and justly awarding punishments to those that deserved them protected the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति क्षत्रियरॆल्लरू धर्मपररागिरुवाग सहस्राक्ष शतक्रतुवु कालक्कॆ सरियागि मळॆयन्नु सुरिसि देशद प्रजॆगळन्नॆल्ला सुखदिंद इरिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा धर्मपरे क्षत्रे सहस्राक्षः शतक्रतुः।  
@@ -407,6 +476,11 @@ And when the earth began to be again governed virtuously by the Kshatriyas, the 
 <details><summary>Ganguli</summary>
 
 And he of a hundred sacrifices, possessed also of a thousand eyes, beholding that the Kshatriya monarchs ruled so virtuously, poured down vivifying showers at proper times and places and blessed all creatures. Then, O king, no one of immature years died, and none knew a woman before attaining to age.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! याव बालकनू मरणहॊंदुत्तिरलिल्ल, मत्तु यौवन प्राप्तवागदे याव स्त्रीयू मगुविन तायियागुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -445,6 +519,11 @@ And he of a hundred sacrifices, possessed also of a thousand eyes, beholding tha
 And thus, O bull of the Bharata race, the earth, to the very coasts of the ocean, became filled with men that were all long-lived.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! ई रीति सागरपर्यंतवू ई मेदिनियु दीर्घायुषि प्रजॆगळिंद तुंबित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमायुष्मतीभिस्तु प्रजाभिर्भरतर्षभ ।  
@@ -476,6 +555,11 @@ And thus, O bull of the Bharata race, the earth, to the very coasts of the ocean
 The Kshatriyas performed great sacrifices bestowing much wealth. And the Brahmanas also all studied the Vedas with their branches and the Upanishads.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियरु बहुदक्षिणॆगळन्नित्तु महा यज्ञगळन्नु नडॆसिदरु मत्तु विप्ररु उपनिषत् मॊदलाद अंगगळन्नॊडगूडिद वेदगळन्नु अभ्यास माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईजिरे च महायज्ञैः क्षत्रिया बहुदक्षिणैः।  
@@ -499,6 +583,11 @@ The Kshatriyas performed great sacrifices bestowing much wealth. And the Brahman
 <details><summary>Ganguli</summary>
 
 And, O king, no Brahmana in those days ever sold the Vedas (i.e., taught for money) or ever read aloud the Vedas in the presence of a Sudra. The Vaisyas, with the help of bullocks, caused the earth to be tilled.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! आग याव ब्राह्मणनू ब्रह्मविद्यॆयन्नु माराटमाडुत्तिरलिल्ल मत्तु शूद्रर ऎदुरिनल्लि वेदोच्छार माडुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -532,6 +621,11 @@ And, O king, no Brahmana in those days ever sold the Vedas (i.e., taught for mon
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैश्यरु ई क्षितियल्लि गोवुगळ मूलक कृषि माडिदरु. आदरॆ बडकलु गोवुगळन्नु कट्टुत्तिरलिल्ल मत्तु कृशगोवुगळिगॆ साकष्टु आहारवन्नु कॊडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कारयन्तः कृषिं गोभिस्तथा वैश्याः क्षिताविह।  
@@ -560,6 +654,11 @@ And, O king, no Brahmana in those days ever sold the Vedas (i.e., taught for mon
 <details><summary>Ganguli</summary>
 
 And they never yoked the cattle themselves. And they fed with care all cattle that were lean. And men never milked kine as long as the calves drank only the milk of their dams (without having taken to grass or any other food). And no merchant in those days ever sold his articles by false scales.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+करुगळु तायिय हालन्नु मात्र कुडिदु जीविसुववरॆगॆ नररु हालन्नु करॆयुत्तिरलिल्ल. याव वर्तकनू सुळ्ळु तक्कडियन्नु बळसि मारुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -599,6 +698,11 @@ And they never yoked the cattle themselves. And they fed with care all cattle th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! मानवरु धर्मदमेले दृष्ठियन्निट्टुकॊंडु धर्मपरायणरागि धर्मोपेत कर्मगळल्लि निरतरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्माणि च नरव्याघ्र धर्मोपेतानि मानवाः।  
@@ -624,6 +728,11 @@ And they never yoked the cattle themselves. And they fed with care all cattle th
 And, O tiger among men, all persons, holding to the ways of virtue, did everything with eyes set upon virtue. And, O monarch, all the orders were mindful of their own respective duties. Thus, O tiger among men, virtue in those days never sustained any diminution.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! सर्व वर्णदवरु तम्म तम्म कर्मगळल्लि निरतरागिद्दरु. नरव्याघ्र! ई रीति धर्मवु ऎंदू कुंदलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वकर्मनिरताश्चासन् सर्वे वर्णा नराधिप।  
@@ -647,6 +756,11 @@ And, O tiger among men, all persons, holding to the ways of virtue, did everythi
 <details><summary>Ganguli</summary>
 
 And, O bull of the Bharata race, both kine and women gave birth to their offspring at the proper time. And trees bore flowers and fruit duly according to the seasons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! गोवु मत्तु नारियरु सकालदल्लि जन्मनीडुत्तिद्दरु. मत्तु वृक्षगळु ऋतुविगॆ तक्कंतॆ पुष्प-फलगळन्नु नीडुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -684,6 +798,11 @@ And, O bull of the Bharata race, both kine and women gave birth to their offspri
 And thus, O king, the krita age having then duly set in, the whole earth was filled with numerous creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! ई रीति कृतयुगवु नडॆयुत्तिरुवाग ई भूमियु बहळष्टु श्रेष्ठ प्राणिगळिंद तुंबिकॊंडित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं कृतयुगे सम्यग् वर्तमाने तदा नृप।  
@@ -707,6 +826,11 @@ And thus, O king, the krita age having then duly set in, the whole earth was fil
 <details><summary>Ganguli</summary>
 
 "And, O bull of the Bharata race, when such was the blessed state of the terrestrial world, the Asuras, O lord of men, began to be born in kingly lines.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! मनुजपुंगव! मनुष्यलोकवु समृद्दवागिरुवाग असुररु राज क्षत्रियरल्लि जनिसतॊडगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -739,6 +863,11 @@ And thus, O king, the krita age having then duly set in, the whole earth was fil
 And the sons of Diti (Daityas) being repeatedly defeated in war by the sons of Aditi (celestials) and deprived also of sovereignty and heaven, began to be incarnated on the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदित्यरिंद बहळष्टु बारि युद्धदल्लि सोतु ऐश्वर्य वंचित दैत्यरु क्षितियल्लि अवतरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदित्यैर्हि तदा दैत्या बहुशो निर्जिता युधि।  
@@ -762,6 +891,11 @@ And the sons of Diti (Daityas) being repeatedly defeated in war by the sons of A
 <details><summary>Ganguli</summary>
 
 And, O king, the Asuras being possessed of great powers, and desirous of sovereignty began to be born on earth amongst various creatures, such as kine, horses, asses, camels, buffaloes, among creatures such as Rakshasas and others, and among elephants and deer. And, O protector of the earth, owing to those already born and to those that were being born, the earth became incapable of supporting herself. And amongst the sons of Diti and of Danu, cast out of heaven, some were born on the earth as kings of great pride and insolence. Possessed of great energy, they covered the earth in various shapes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+1058027c जज्ञिरे भुवि भूतेषु तेषु तेष्वसुरा विभो।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -807,6 +941,13 @@ And, O king, the Asuras being possessed of great powers, and desirous of soverei
 Capable of oppressing all foes, they filled the earth having the ocean for its boundaries.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! राजेंद्र! मनस्वि मनुष्यरल्लि देवत्ववन्नु बयसि आ असुररु भूमिय हलवष्टु जीविगळल्लि - गोवुगळल्लि, कुदुरॆगळल्लि, कत्तॆगळल्लि, ऒंटॆगळल्लि, ऎम्मॆगळल्लि, आनॆगळल्लि, जिंकॆगळल्लि मत्तु अन्य जीविगळल्लि जनिसतॊडगिदरु.
+
+महीपाल! इदागले हुट्टिद्द मत्तु इन्नू हुट्टुत्तिद्दवरॆल्लरन्नू हॊत्तु तन्नन्नु तानु पोषिसिकॊळ्ळलु महीधरॆयु असमर्थळादळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोष्वश्वेषु च राजेन्द्र खरोष्ट्रमहिषेषु च।  
@@ -835,6 +976,13 @@ Capable of oppressing all foes, they filled the earth having the ocean for its b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवर लोकदिंद च्युतराद हलवु दितिय पुत्ररु इल्लि बलसमन्वित महीपालरागि जनिसिदरु.
+
+आ वीर्यवंतरु नानारूपगळन्नु धरिसि महियल्लॆल्ला तुंबिकॊंडरु. आ अरिमर्दनरु सागर पर्यंत भूमियल्लि तुंबिकॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -878,6 +1026,11 @@ Capable of oppressing all foes, they filled the earth having the ocean for its b
 And by their strength they began to oppress Brahmanas and Kshatriyas and Vaisyas and Sudras and all other creatures also.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु ब्राह्मण-क्षत्रिय-वैश्य-शूद्ररन्नु पीडिस तॊडगिदरु मत्तु तम्म असुरी शक्तियिंद इन्नू अन्य जीविगळन्नु पीडिसतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणान् क्षत्रियान् वैश्याञ्छूद्रांश्चैवाप्यपीडयन् ।  
@@ -904,6 +1057,11 @@ And by their strength they began to oppress Brahmanas and Kshatriyas and Vaisyas
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! भूतगणगळिगॆ कष्टगळन्नीडुत्ता, अवरन्नु कॊल्लुत्ता लक्ष लक्ष संख्यॆगळल्लि महिय ऎल्लॆल्लू संचरिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रासयन्तोऽभिनिघ्नन्तः सर्वभूतगणांश्च ते ।  
@@ -924,6 +1082,11 @@ And by their strength they began to oppress Brahmanas and Kshatriyas and Vaisyas
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वीर्यमद मत्तु मदबलदिंद मत्तराद आ अब्राह्मणरु आश्रमवासि महर्षिगळन्नू कूड काडतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्रमस्थान् महर्षींश्च धर्षयन्तस्ततस्ततः ।  
@@ -943,6 +1106,11 @@ And by their strength they began to oppress Brahmanas and Kshatriyas and Vaisyas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महीपाल! ई रीति वीर्यबलगळन्नु हॊंदिद महासुररिंद तुळियल्पट्ट भूमियु ब्रह्मन बळि हॊरटळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -984,6 +1152,13 @@ And by their strength they began to oppress Brahmanas and Kshatriyas and Vaisyas
 Terrifying and killing all creatures, they traversed the earth, O king, in bands of hundreds and thousands. Devoid of truth and virtue, proud of their strength, and intoxicated with (the wine of) insolence, they even insulted the great Rishis in their hermitages.
 
 "And the earth, thus oppressed by the mighty Asuras endued with great strength and energy and possessed of abundant means, began to think of waiting on Brahman. The united strength of the creatures (such as Sesha, the Tortoise, and the huge Elephant), and of many Seshas too, became capable of supporting the earth with her mountains, burdened as she was with the weight of the Danavas. And then, O king, the earth, oppressed with weight and afflicted with fear, sought the protection of the Grandsire of all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! दानवर बलदिंदागि महियन्नु हॊरुत्तिद्द नाग मत्तु गजगळु अवळन्नु हॊरलु असमर्थरागि रोदिसुत्तिद्दरु.
+
+महीपाल! आग महियु भारदिंद भयपीडितळागि सर्वभूतपितामह देवनन्नु शरणु हॊक्कळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1039,6 +1214,11 @@ Terrifying and killing all creatures, they traversed the earth, O king, in bands
 And she beheld the divine Brahman--the Creator of the worlds who knoweth no deterioration--surrounded by the gods, Brahmanas, and great Rishis, of exceeding good fortune, and adored by delighted Gandharvas and Apsaras always engaged in the service of the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवद्विजमहर्षिगळिंद आवृत, गंधर्व मत्तु अप्सरॆयरिंद नमस्करिसिकॊळ्ळुत्तिरुव, लोककर्तारनू, अव्ययनू आद महाभाग ब्रह्मदेवनन्नु अवळु कंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धर्वैरप्सतेभिश्च दैवकर्मसु निष्ठितैः ।  
@@ -1075,6 +1255,13 @@ And she beheld the divine Brahman--the Creator of the worlds who knoweth no dete
 <details><summary>Ganguli</summary>
 
 And the Earth, desirous of protection, then represented everything to him, in the presence, O Bharata, of all the Regents of the worlds. But, O king, the Earth's object had been known beforehand to the Omniscient, Self-create, and Supreme Lord.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! शरणार्थिनियाद भूमियु लोकपालकरॆल्लर सन्निधियल्लि अवनल्लि विज्ञापिसिकॊंडळु.
+
+राजन्! भूमियु याव कारणक्कागि अल्लिगॆ बंदिद्दाळॆ ऎन्नुवुदु परमेष्टि स्वयंभुविगॆ मॊदले तिळिदित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1120,6 +1307,11 @@ And the Earth, desirous of protection, then represented everything to him, in th
 And, O Bharata, Creator as he is of the universe, why should he not know fully what is in the minds of his creatures including the very gods and the Asuras?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! जगत्तिन सृष्टियन्ने माडुत्तिरुव अवनिगॆ सुरासुरर मत्तु उळिद लोकगळ मनोगतवु हेगॆ तानॆ तिळिदिरुवुदिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्रष्टा हि जगतः कस्मान्न सम्बुध्येत भारत।  
@@ -1148,6 +1340,11 @@ And, O Bharata, Creator as he is of the universe, why should he not know fully w
 <details><summary>Ganguli</summary>
 
 O king, the Lord of the Earth, the Creator of all creatures, also called Isa, Sambhu, Prajapati, then spake unto her.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! भूमिपतिगळ विभु, सर्वभूतगळ ईश, शंभु, प्रजापतियु भूमिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1183,6 +1380,11 @@ O king, the Lord of the Earth, the Creator of all creatures, also called Isa, Sa
 <details><summary>Ganguli</summary>
 
 And Brahman said, 'O holder of wealth, for the accomplishment of the object for which thou hast approached me, I shall appoint all the dwellers in the heavens.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“वसुंधरॆ! नन्न सन्निधियल्लि याव कारणक्कागि बंदिरुवॆयो अ कॆलसक्कॆ सर्व दिवौकसरन्नू नियोजिसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1222,6 +1424,11 @@ _ब्रह्माजीने कहा—_ वसुन्धरे! त�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Having said so unto the Earth, O king, the divine Brahman bade her farewell. And the Creator then commanded all the gods saying, 'To ease the Earth of her burden, go ye and have your births in her according to your respective parts and seek ye strife (with the Asuras already born there)'.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई रीति हेळि देवनु महियन्नु कळुहिसिकॊट्ट नंतर सर्व देवतॆगळिगॆ ई रीति आदेशवन्नित्तनु: “भूमिय भारवन्नु कडिमॆमाडलोसुग नीवॆल्लरु निम्म निम्म अंशगळन्नु अल्लि अवरिगॆ विरोधिगळागि हुट्टिसि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1265,6 +1472,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 And the Creator of all, summoning also all the tribes of the Gandharvas and the Apsaras, spake unto them these words of deep import, 'Go ye and be born amongst men according to your respective parts in forms that ye like.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये गंधर्व मत्तु अप्सरॆयर ऎल्ल गणगळन्नू करॆदु भगवंतनु “निम्म निम्म अंशगळल्लि मनुष्यरल्लि यथेच्चवागि जन्मताळि” ऎंदु उत्तम मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव स समानीय गन्धर्वाप्सरसां गणान्।  
@@ -1300,6 +1512,11 @@ And the Creator of all, summoning also all the tribes of the Gandharvas and the 
 <details><summary>Ganguli</summary>
 
 "And all the gods with Indra, on hearing these words of the Lord of the celestials--words that were true, desirable under the circumstances, and fraught with benefit,--accepted them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रादि सर्वरू सुरगुरुविन ई तत्वयुत, अर्थयुत ऒळ्ळॆय मातुगळन्नु केळि अदन्नु स्वीकरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1339,6 +1556,11 @@ _ब्रह्माजी बोले—_ तुम सब लोग अप�
 <details><summary>Ganguli</summary>
 
 And they all having resolved to come down on earth in their respected parts, then went to Narayana, the slayer of all foes, at Vaikunth--the one who has the discus and the mace in his hands, who is clad in purple, who is of great splendour, who hath the lotus on his navel, who is the slayer of the foes of the gods, who is of eyes looking down upon his wide chest (in yoga attitude), who is the lord of the Prajapati himself, the sovereign of all the gods, of mighty strength, who hath the mark of the auspicious whirl on his breast, who is the mover of every one's faculties and who is adored by all the gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदरंतॆ तम्म तम्म अंशगळल्लि भूमिगॆ होगि जनिसुव निश्चयमाडिद सर्वरू वैकुंठदल्लिरुव अमित्रघ्न नारायणनल्लिगॆ होदरु. अल्लि अवरु चक्रगदापाणि, पीतवस्त्रदल्लि असितप्रभनागि शोभिसुत्तिरुव सुरारिघ्न, तन्न विशाल ऎदॆयन्ने नोडुत्तिद्द, पद्मनाभनन्नु कंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1416,6 +1638,13 @@ Him, Indra the most exalted of persons, addressed, saying, "Be incarnate." And H
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषोत्तमनिगॆ इंद्रनु “भूमियल्लि अवतरिसु” ऎन्नलागि हरियु “हागॆये आगलि” ऎंदनु.” [^bmr_01_058_58_1]
+
+[^bmr_01_058_58_1]: इदक्कॆ मॊदलु नीलकंठीयदल्लि ई श्लोकविदॆ: प्रजापतिपतिर्देवः सुरनाथो महाबलः। श्रीवत्सांको हृषीकेशः सर्वदैवतपूजितः।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं भुवः शोधनायेन्द्र उवाच पुरुषोत्तमम्।  
@@ -1425,6 +1654,11 @@ Him, Indra the most exalted of persons, addressed, saying, "Be incarnate." And H
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उन भगवान् पुरुषोत्तमके पास जाकर इन्द्रने उनसे कहा—‘प्रभो! आप पृथ्वीका शोधन (भार-हरण) करनेके लिये अपने अंशसे अवतार ग्रहण करें।’ तब श्रीहरिने ‘तथास्तु’ कहकर उनकी प्रार्थना स्वीकार कर ली॥५४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आदिवंशावतरण पर्वदल्लि ऐवत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "064 दुर्योधनका संजयके सम्म
 
 दुर्योधनका संजयके सम्मुख विलाप और वाहकोंद्वारा अपने साथियोंको संदेश भेजना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुर्योधनन विलाप (1-43).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,13 @@ title_full = "064 दुर्योधनका संजयके सम्म
 "Dhritarashtra said, 'Kicked at the head, his thighs broken, prostrated on the ground, exceedingly proud, what, O Sanjaya, did my son then say? King Duryodhana was exceedingly wrathful and his hostility to the sons of Pandu was deep-rooted. When therefore this great calamity overtook him, what did he next say on the field?'
 
 "Sanjaya said, 'Listen to me, O monarch, as I describe to thee what happened. Listen, O king, to what Duryodhana said when overtaken by calamity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! तॊडॆगळन्नु मुरिसिकॊंडु, नॆत्तियमेलॆ कालुगळिंद तुळिसिकॊंड तन्न बलद कुरितु तुंबा अभिमानियागिद्द नन्न मगनु एनु हेळिदनु?
+
+अत्यंत कोपिष्टनागिद्द, पांडवर बद्धवैरियागिद्द आ राजनु परमयुद्धदल्लि आ परम व्यसनवन्नु हॊंदि एनु हेळिदनु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -75,6 +87,11 @@ _धृतराष्ट्रने पूछा—_ संजय! जब ज�
 With his thighs broken, the king, O monarch, covered with dust, gathered his flowing locks, casting his eyes on all sides. Having with difficulty gathered his locks, he began to sigh like a snake. Filled with rage and with tears flowing fast from his eyes, he looked at me. He struck his arms against the Earth for a while like an infuriated elephant.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! नराधिप! आ व्यसनवु प्राप्तवागलु भग्नोरुवागिद्द राजनु एनु हेळिदनॆन्नुवुदन्नु यथावत्तागि हेळुत्तेनॆ. केळु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन् प्रवक्ष्यामि यथावृत्तं नराधिप।  
@@ -103,6 +120,15 @@ _संजयने कहा—_ राजन्! सुनिये। नर�
 <details><summary>Ganguli</summary>
 
 Shaking his loose locks, and gnashing his teeth, he began to censure the eldest son of Pandu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! भग्नोरु दुर्योधननु कॆळगॆ बिद्दकूडले धूळिनिंद मुच्चिहोदनु. कॆदरि होगिद्द तलॆगूदलन्नु कट्टिकॊळ्ळुत्ता अवनु हत्तु दिक्कुगळन्नू नोडिदनु.
+
+कष्टदिंद तलॆगूदलन्नु कट्टिकॊंडु हाविनंतॆ भुसुगुट्टुत्ता कोपदिंद कॆंपाद मत्तु कंबनिदुंबिद कण्णुगळिंद नन्न कडॆ नोडिदनु.
+
+मदोन्मत्त आनॆयंतॆ तन्नॆरडु कैगळन्नू नॆलद मेलॆ बडियुत्ता चदुरिहोगिद्द तलॆगूदलन्नु अल्लाडिसुत्ता, हल्लुगळन्नु कटकटनॆ कडियुत्ता, निट्टुसिरु बिडुत्ता पांडव ज्येष्ठनन्नु निंदिसुत्ता ननगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -149,6 +175,11 @@ Breathing heavily, he then addressed me, saying, "Alas, I who had Santanu's son 
 This is another very infamous act that the cruel Pandavas have perpetrated, for which, I am certain, they will incur the condemnation of all righteous men! What pleasure can a righteously disposed person enjoy at having gained a victory by unfair acts? What wise man, again, is there that would accord his approbation to a person contravening the rules of fairness?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अस्त्रधारिगळल्लि श्रेष्ठ भीष्म शांतनव, गौतम, शकुनि, अस्त्रभृतरल्लि श्रेष्ठ द्रोण, अश्वत्थाम, शल्य, शूर कृतवर्म इवरुगळ रक्षणॆयल्लिद्द नाने ई अवस्थॆयन्नु हॊंदिद्देनॆ! कालवन्नु अतिक्रमिसुवुदु कष्ट!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मे शान्तनवे नाथे कर्णे शस्त्रभृतां वरे ॥ ७ ॥  
@@ -184,6 +215,11 @@ This is another very infamous act that the cruel Pandavas have perpetrated, for 
 What learned man is there that would rejoice after having won victory by unrighteousness as that sinful wretch, Vrikodara the son of Pandu, rejoices?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! हन्नॊंदु अक्षोहिणी सेनॆगळ ऒडॆयनाद ननगे ई दशॆयु प्राप्तवायितॆंदरॆ बरुवंतह कालवन्नु हिंदॆ कळुहिसलु साध्यवे इल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकादशचमूभर्ता सोऽहमेतां दशां गतः ॥ ९ ॥  
@@ -215,6 +251,11 @@ What learned man is there that would rejoice after having won victory by unright
 What can be more amazing than this, that Bhimasena in wrath should with his foot touch the head of one like me while lying with my thighs broken?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संगरदल्लि नन्नवरु यारादरू जीवंत उळिदिद्दरॆ अवरिगॆ भीमसेननु नन्नन्नु हेगॆ गदायुद्धद नियमगळन्नु उल्लंघिसि संहरिसिदनॆन्नुवुदन्नु हेळबेकु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आख्यातव्यं मदीयानां येऽस्मिन् जीवन्ति संयुगे ॥ १० ॥  
@@ -241,6 +282,11 @@ What can be more amazing than this, that Bhimasena in wrath should with his foot
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरु भूरिश्रव, कर्ण, भीष्म मत्तु विपुल मति द्रोणर कुरितु अनेक क्रूर कर्मगळन्नॆसगिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहूनि सुनृशंसानि कृतानि खलु पाण्डवैः ॥ ११ ॥  
@@ -266,6 +312,11 @@ What can be more amazing than this, that Bhimasena in wrath should with his foot
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अकीर्तियन्नुंटुमाडुव ई क्रूरकर्मगळन्नु माडिरुवुदरिंद पांडवरु सत्पुरुषर निंदनॆगॆ ऒळगागुत्तारॆ ऎंदु नन्न अभिप्राय.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -300,6 +351,11 @@ Is that person, O Sanjaya, worthy of honour who behaveth thus towards a man poss
 I honoured all my kinsmen and attended to the welfare of all my dependants. I have attended to the three ends of human existence, Religion, Profit, and Pleasure! Who is there more fortunate than myself? I laid my commands on great kings, and honour, unattainable by others, was mine, I always made my journeys on the very best of steeds. Who is there more fortunate than myself?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वंचनॆयिंद पडॆदुकॊंड विजयदिंद सत्त्वयुक्तनाद यारु ताने संतोषपडुत्तानॆ? नियमवन्नु उल्लंघिसुववनन्नु याव विद्वांसनु ताने सम्मानिस बयसुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 का प्रीतिः सत्त्वयुक्तस्य कृत्वोपधिकृतं जयम् ॥ १३ ॥  
@@ -326,6 +382,11 @@ I honoured all my kinsmen and attended to the welfare of all my dependants. I ha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पापि पांडुपुत्र वृकोदरनु संतोषपडुवंतॆ अधर्मदिंद जयवन्नु पडॆद याव पंडितनु ताने संतोषपट्टानु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मेण जयं लब्ध्वा को नु हृष्येत पण्डितः ॥ १४ ॥  
@@ -351,6 +412,11 @@ I honoured all my kinsmen and attended to the welfare of all my dependants. I ha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेननु कोपदिंद तॊडॆमुरिदिद्द नन्न तलॆयन्नु कालिनिंद तुळिदनु. इदक्किंतलू विचित्रवादु बेरावुदिदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -383,6 +449,11 @@ I honoured all my kinsmen and attended to the welfare of all my dependants. I ha
 I studied the Vedas and made gifts according to the ordinance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! तेजस्सिनिंद बॆळगुत्तिरुव, संपत्तिनिंद कूडिरुव मत्तु बंधुगळ मध्यविरुववनिगॆ हीगॆ माडुव नरनु सन्मान्यने सरि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतपन्तं श्रिया जुष्टं वर्तमानं च बन्धुषु ॥ १६ ॥  
@@ -409,6 +480,11 @@ I studied the Vedas and made gifts according to the ordinance.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! नन्न मातापितरिब्बरू क्षत्रधर्मवन्नु तिळिदवरु. दुःखार्तरागिरुव अवरिगॆ नन्न ई मातुगळन्नु तिळिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -445,6 +521,15 @@ I studied the Vedas and made gifts according to the ordinance.
 My life has passed in happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! नानु यज्ञगळन्नु माडिद्देनॆ. भृत्यरन्नु साकि सलहिद्देनॆ. सागरदॊंदिगॆ ई भूमियन्नु आळिद्देनॆ. जीवंतविरुवागले अमित्रर तलॆगळन्नु मॆट्टिद्देनॆ.
+
+यथाशक्ति दानमाडिद्देनॆ. मित्ररिगॆ प्रियवादुदन्नु माडिद्देनॆ. अमित्ररॆल्लरन्नू बाधिसिद्देनॆ. नन्न हागॆ सुखांत्यवन्नु पडॆदिरुववरु बेरॆ यारिद्दारॆ?
+
+परराष्ट्रगळ राजरन्नु गॆद्दु दासरन्नागिसि भोगिसिद्देनॆ. प्रियरादवरिगॆ ऒळ्ळॆयदन्नु माडिद्देनॆ. ननगिंतलू सुखांत्यवन्नु हॊंदिरुववरु यारिद्दारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मूर्ध्नि स्थितममित्राणां जीवतामेव संजय।  
@@ -475,6 +560,11 @@ My life has passed in happiness.
 <details><summary>Ganguli</summary>
 
 By observance of the duties of my own order, I have earned many regions of blessedness hereafter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वबांधवरन्नू सम्मानिसिद्देनॆ. जनरु नन्नन्नु मन्निसि संपूजिसिद्दारॆ. धर्मार्थकामगळन्नु सेविसिद्देनॆ. ननगिंतलू सुखांत्यवन्नु हॊंदिरुववरु यारिद्दारॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -508,6 +598,11 @@ By observance of the duties of my own order, I have earned many regions of bless
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृपमुख्यरन्ने नन्न आज्ञाधारकरन्नागि माडिकॊंडिद्देनॆ. अवरिंद सुदुर्लभ गौरववन्नू पडॆदुकॊंडिद्देनॆ. हागॆये अनेक कुदुरॆगळ मेलॆ प्रयाणमाडिद्देनॆ. ननगिंतलू सुखांत्यवन्नु हॊंदिरुववरु यारिद्दारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आज्ञप्तं नृपमुख्येषु मानः प्राप्तः सुदुर्लभः ॥ २१ ॥  
@@ -537,6 +632,11 @@ By observance of the duties of my own order, I have earned many regions of bless
 <details><summary>Ganguli</summary>
 
 Who is there more fortunate than myself?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संपत्तन्नु विधिवत्तागि नन्न अधीनगॊळिसिकॊंडिद्देनॆ मत्तु दानमाडिद्देनॆ. रोगरहित आयुस्सन्नु पडॆदिद्देनॆ. स्वधर्मदिंद लोकगळन्नु जयिसिद्देनॆ. ननगिंतलू सुखांत्यवन्नु हॊंदिरुववरु यारिद्दारॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -570,6 +670,11 @@ Who is there more fortunate than myself?
 <details><summary>Ganguli</summary>
 
 By good luck, I have not been vanquished in battle and subjected to the necessity of serving my foes as masters. By good luck, O lord, it is only after my death that my swelling prosperity abandons me for waiting upon another!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! अदृष्टवशात् नानु यावागलू युद्धदल्लि गॆल्लल्पडलिल्ल. सेवकरंतॆ यावागलू शत्रुगळिगॆ शरणागलिल्ल. अदृष्टवशात् नन्नल्लिद्द विपुल संपत्तु नानु तीरिहोद नंतरवे अन्यर वशवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -607,6 +712,11 @@ By good luck, I have not been vanquished in battle and subjected to the necessit
 That which is desired by good Kshatriyas observant of the duties of their order, that death, is obtained by me! Who is there so fortunate as myself?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वधर्मदल्लि निरतरागिरुव क्षत्रबंधुगळिगॆ इष्टवाद निधनवन्ने नानु पडॆदिद्देनॆ. ननगिंतलू सुखांत्यवन्नु हॊंदिरुववरु यारिद्दारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदिष्टं क्षत्रबन्धूनां स्वधर्ममनुतिष्ठताम् ॥ २५ ॥  
@@ -632,6 +742,11 @@ That which is desired by good Kshatriyas observant of the duties of their order,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒळ्ळॆयदायितु नानु वैरत्वदिंद हिंदॆसरियलिल्ल. सामान्यनंतॆ जयिसल्पडलिल्ल. ऒळ्ळॆयदायितु नन्न बुद्धियु यावुदे रीतियल्लि दारि तप्पि पराजितनागलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -662,6 +777,11 @@ That which is desired by good Kshatriyas observant of the duties of their order,
 <details><summary>Ganguli</summary>
 
 By good luck, I did not suffer myself to be turned away from the path of hostility and to be vanquished like an ordinary person! By good luck, I have not been vanquished after I had done some base act! Like the slaughter of a person that is asleep or that is heedless, like the slaughter of one by the administration of poison, my slaughter hath taken place, for I have been slain as unrighteously, in contravention of the rules of fair fight!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मलगिद्दवनन्नु कॊल्लुवंतॆ, मत्तेरिदवनन्नु कॊल्लुवंतॆ अथवा विषवन्नु कॊट्टु कॊल्लुवंतॆ धर्मवन्नु मीरि अधर्मदिंद भीमनु नन्नन्नु संहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -695,6 +815,11 @@ By good luck, I did not suffer myself to be turned away from the path of hostili
 The highly blessed Ashvatthama, and Kritavarma of the Satwata race, and Saradwat's son Kripa, should be told these words of mine, 'You should never repose any confidence upon the Pandavas, those violators of rules, who have perpetrated many unrighteous acts!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाभाग अश्वत्थाम, सात्वत कृतवर्म मत्तु कृप शारद्वतरिगॆ नन्न ई मातन्नु तिळिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वत्थामा महाभागः कृतवर्मा च सात्वतः ॥ २८ ॥  
@@ -720,6 +845,11 @@ The highly blessed Ashvatthama, and Kritavarma of the Satwata race, and Saradwat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अधर्मदिंद नडॆदुकॊंडिरुव मत्तु अनेकबारि ऒप्पंदगळन्नु मुरिदिरुव पांडवरन्नु याव कारणक्कू नंबबारदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -758,6 +888,11 @@ The highly blessed Ashvatthama, and Kritavarma of the Satwata race, and Saradwat
 <details><summary>Ganguli</summary>
 
 After this, thy royal son of true prowess addressed our message-bearers in these words, "I have, in battle, been slain by Bhimasena most unrighteously! I am now like a moneyless wayfarer and shall follow in the wake of Drona who has already gone to heaven, of Karna and Shalya, of Vrishasena of great energy, of Shakuni the son of Subala, of Jalasandha of great valour, of king Bhagadatta, of Somadatta's son, that mighty bowman, of Jayadratha, the king of the Sindhus, of all my brothers headed by Duhshasana and equal unto myself, of Duhshasana's son of great prowess, and of Lakshmana, my son, and thousands of others that fought for me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बळिक सत्यविक्रमि निन्न मगनु वार्तॆगळन्नु कॊंडॊय्युव दूतरिगॆ हीगॆ हेळिदनु: “रणदल्लि भीमनिंद अधर्मपूर्वकवागि हतनाद नानु स्वर्गगतरागिरुव द्रोण, शल्य, कर्ण, महावीर्य वृषसेन, सौबल शकुनि, महावीर्य जलसंध, पार्थिव भगदत्त, महेष्वास सौमदत्ति, सैंधव जयद्रथ, दुःशासनने मॊदलाद नन्न आत्मसमान सहोदररु, दुःशासनन मत्तु नन्न मग विक्रांत लक्ष्मण मत्तु इन्नू अनेक सहस्र नन्नवरन्नु हिंबालिसि, संगडिगरन्नु कळॆदुकॊंड दारिहोकनंतॆ एकाकियागि होगुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -812,6 +947,11 @@ After this, thy royal son of true prowess addressed our message-bearers in these
 Alas how shall my sister, stricken with woe, live sorrowfully, after hearing of the slaughter of her brothers and her husband!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहोदररू पतियू हतरादरॆन्नुवुदन्नु केळि नन्न तंगि दुःशलॆयु दुःखार्तळागि रोदिसुवुदिल्लवे? अवळ भविष्यवेनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं भ्रातॄन् हतान् श्रुत्वा भर्तारं च स्वसा मम॥३५॥  
@@ -841,6 +981,11 @@ Alas how shall my sister, stricken with woe, live sorrowfully, after hearing of 
 <details><summary>Ganguli</summary>
 
 Alas, what shall be the plight of the old king, my sire, with Gandhari, and his daughters-in-law and grand-daughters-in-law!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रोदिसुत्तिरुव सॊसॆयंदिरिंदलू मॊम्मक्कळ पत्नियरिंदलू आवृतनाद गांधारीसहितनाद नन्न वृद्ध पितनु याव गतियन्नु पडॆयुत्तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -874,6 +1019,11 @@ Alas, what shall be the plight of the old king, my sire, with Gandhari, and his 
 Without doubt, the beautiful and large-eyed mother of Lakshmana, made sonless and husbandless, will soon meet with her death!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रनन्नू पतियन्नू कळॆदुकॊंड कल्याणी पृथुलोचनॆ लक्ष्मणन तायियू कूड बेगने विनाशवन्नु हॊंदुवुदिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नूनं लक्ष्मणमातापि हतपुत्रा हतेश्वरा ॥ ३७ ॥  
@@ -903,6 +1053,11 @@ Without doubt, the beautiful and large-eyed mother of Lakshmana, made sonless an
 <details><summary>Ganguli</summary>
 
 If Charvaka, the mendicant devotee who is a master of speech, learns everything, that blessed man will certainly avenge himself of my death!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परिव्राजक वाग्विशारद चार्वाकनेनादरू इदन्नु तिळिदरॆ निश्चयवागियू आ महाभागनु इदक्कॆ प्रतीकारवन्नु माडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -943,6 +1098,11 @@ If Charvaka, the mendicant devotee who is a master of speech, learns everything,
 By dying upon the sacred field of Samantapanchaka, celebrated over the three worlds, I shall certainly obtain many eternal regions!" Then, O sire, thousands of men, with eyes full of tears, fled away in all directions, having heard these lamentations of the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूरुलोकगळल्लियू पुण्यवॆंदु विश्रुतवागिरुव ई समंतपंचकदल्लि सावन्नप्पि नानु शाश्वतलोकगळन्नु पडॆयुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समन्तपञ्चके पुण्ये त्रिषु लोकेषु विश्रुते ॥ ३९ ॥  
@@ -974,6 +1134,11 @@ By dying upon the sacred field of Samantapanchaka, celebrated over the three wor
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मारिष! नृपतिय ई प्रलापवन्नु केळि कंबनिदुंबिद सहस्रारु जनरु हत्तु दिक्कुगळिगू ओडिहोदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो जनसहस्राणि बाष्पपूर्णानि मारिष ॥ ४० ॥  
@@ -1003,6 +1168,11 @@ By dying upon the sacred field of Samantapanchaka, celebrated over the three wor
 <details><summary>Ganguli</summary>
 
 The whole Earth, with her forests and seas, with all her mobile and immobile creatures, began to tremble violently, and produce a loud noise. All the points of the compass became murky. The messengers, repairing to Drona's son, represented to him all that had happened regarding the conduct of the mace-encounter and the fall of the king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग सागरवनगळॊंदिगॆ, चराचरगळॊंदिगॆ पृथ्वियु घोररूपवन्नु ताळि सिडिलिन शब्धदॊंदिगॆ नडुगतॊडगितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1039,6 +1209,13 @@ The whole Earth, with her forests and seas, with all her mobile and immobile cre
 Having represented everything unto Drona's son, O Bharata, all of them remained in a thoughtful mood for a long while and then went away, grief-stricken, to the place they came from.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दूतरु द्रोणपुत्रन बळिहोगि गदायुद्धदल्लि नडॆदुदन्नू पार्थिवन संहारवन्नू नडॆदंतॆ वरदिमाडिदरु.
+
+भारत! आर्तरागिद्द आ दूतरु अवॆल्लवन्नू द्रोणपुत्रनिगॆ वरदिमाडि, बहळ हॊत्तु अदर कुरिते चिंतिसुत्ता ऎल्लिंद बंदिद्दरो अल्लिगॆ हॊरटु होदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते द्रोणपुत्रमासाद्य यथावृत्तं न्यवेदयन् ॥ ४२ ॥  
@@ -1051,6 +1228,11 @@ Having represented everything unto Drona's son, O Bharata, all of them remained 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उन संदेशवाहकोंने आकर द्रोणपुत्र अश्वत्थामासे यथावत् समाचार कह सुनाया। भारत! गदायुद्धमें भीमसेनका जैसा व्यवहार हुआ तथा राजाको जिस प्रकार धराशायी किया गया, वह सारा वृत्तान्त द्रोणपुत्रको बताकर दुःखसे संतप्त हो वे बहुत देरतक चिन्तामें डूबे रहे। फिर शोकसे व्याकुलचित्त एवं आर्त होकर जैसे आये थे वैसे चले गये॥४२-४३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शल्यपर्वदल्लि गदायुद्धपर्वदल्लि दुर्योधनविलाप ऎन्नुव अरवत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

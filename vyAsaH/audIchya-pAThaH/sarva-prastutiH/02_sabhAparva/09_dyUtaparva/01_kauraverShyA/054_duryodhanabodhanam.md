@@ -18,6 +18,11 @@ title_full = "054 धृतराष्ट्रका दुर्योधन�
 
 धृतराष्ट्रका दुर्योधनको समझाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+“नीनू कूड महाध्वरवन्नु नडॆसु, उडुगॊरॆगळु सिगुत्तवॆ” ऎंदु धृतराष्ट्रनु युधिष्ठिरनन्नु द्वेषिसबेडवॆंदु मगनिगॆ हेळिदुदु (1-9). “वृद्धरन्ने सेवॆगैयुत्तिरुव निन्न बुद्धियु हळतागि होगिदॆ” ऎंदु तंदॆयन्नु हीयाळिसि “असंतोषवे संपत्तिन मूल. आदुदरिंदले नानु असंतुष्टनागिरलु बयसुत्तेनॆ.” ऎंदु दुर्योधननु तन्न दृढ निर्धारवन्नु तिळिसुवुदु (10-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "054 धृतराष्ट्रका दुर्योधन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “नन्न जैष्ठिनिय ज्येष्ठ पुत्र नीनु. पांडवरन्नु द्वेषिसबेड. द्वेषिसुववनु साविनल्लि ऎष्टु नोविदॆयो अष्टे नोवन्नु अनुभविसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -70,6 +80,12 @@ _धृतराष्ट्र बोले—_ दुर्योधन! त�
 "Dhritrashtra said,--Thou art my eldest son and born also of my eldest wife. Therefore, O son, be not jealous of the Pandavas. He that is jealous is always unhappy and suffereth the pangs of death. O bull of the Bharata race, Yudhishthira knoweth not deception, possesseth wealth equal unto thine, hath thy friends for his, and is not jealous of thee. Why shouldst thou, therefore, be jealous of him? O king, in respect of friends and allies thou art equal unto Yudhishthira.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! निन्नंथवरु याव कारणक्कागि निन्न गुरिगळन्ने तानू इट्टुकॊंडिरुव, निन्न मित्ररन्ने मित्ररन्नागि पडॆदिरुव मत्तु निन्नन्नु द्वेषिसदे इरुव सरळ युधिष्ठिरनन्नु द्वेषिसुत्तारॆ?
+y02050003a तुल्याभिजनवीर्यश्च कथं भ्रातुः श्रियं नृप।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्युत्पन्नं समानार्थं तुल्यमित्रं युधिष्ठिरम्।  
@@ -95,6 +111,11 @@ _धृतराष्ट्र बोले—_ दुर्योधन! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! जनन मत्तु वीर्यदल्लि निन्न समनागिरुव निन्न भ्रातुविन संपत्तन्नु मोहदिंद एकॆ बयसुत्तिरुवॆ? हागागबेड! निन्नन्नु नीनु शांतगॊळिसिको!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुल्याभिजनवीर्यश्च कथं भ्रातुः श्रियं नृप।  
@@ -118,6 +139,11 @@ _धृतराष्ट्र बोले—_ दुर्योधन! त�
 <details><summary>Ganguli</summary>
 
 Why shouldst thou, therefore, covet, from folly, the property of thy brother? Be not so. Cease to be jealous. Do not grieve. O bull of the Bharata race, it thou covetest the dignity attaching to the performance of a sacrifice, let the priests arrange for thee the great sacrifice, called the Saptatantu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आ यज्ञद वैभववन्नु बयसुवुदादरॆ निन्न ऋत्विजरिंद एळु ऎळॆगळिरुव महाध्वरवन्नु आयोजिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -148,6 +174,11 @@ Why shouldst thou, therefore, covet, from folly, the property of thy brother? Be
 <details><summary>Ganguli</summary>
 
 The kings of the earth will then, cheerfully and with great respect, bring for thee also much wealth and gems and ornaments.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग निनगागि राजरुगळु प्रीतियिंद मत्तु गौरवदिंद रत्नाभरणगळन्नू विपुल धनवन्नू तरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -199,6 +230,13 @@ O child, coveting other's possessions is exceedingly mean. He, on the other hand
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तात! पररु संपादिसिद धनवन्नु बयसुवुदु स्वल्पवू सरियल्ल. निनगिद्दुदरल्लि तृप्तनागु. स्वधर्मदल्लि निरतनागिरु. अदरल्लि सुखविदॆ.
+
+बेरॆयवर संपत्तन्नु गमनिसदे इरुवुदु, नित्यवू स्वकर्मदल्लि निरतनागिरुवुदु मत्तु तन्न उद्यमवन्नु रक्षिसिकॊंडु बरुवुदु इवे वैभवद लक्षणगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनार्याचरितं तात परस्वस्पृहणं भृशम्।  
@@ -224,6 +262,11 @@ O child, coveting other's possessions is exceedingly mean. He, on the other hand
 <details><summary>Ganguli</summary>
 
 Never striving to obtain the wealth of others, persevering in one's own affairs, and protecting what hath been earned,--these are the indications of true greatness. He that is unmoved in calamity, skilled in his own business, ever exerting vigilant and humble, always beholdeth prosperity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विपत्तु बंदाग व्यथिसलु निराकरिसुव दक्ष नरनु नित्यवू एळिगॆयन्नु हॊंदुत्तानॆ. अप्रमत्त विनीतनु नित्यवू ऒळ्ळॆयदन्नु काणुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -309,6 +352,11 @@ O king, be not jealous of the sons of Pandu. Thy wealth is equal unto that of th
 <details><summary>Ganguli</summary>
 
 Give away in charity on occasions of sacrifices, gratify every dear object of thy desire, disport in the company of women freely, and enjoy thou peace.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! वेदिकॆगळल्लि वित्तवन्नु दानमाडुत्ता, प्रीतिय बयकॆगळन्नॆल्ला अनुभविसुत्ता, आरोग्य स्त्रीयरॊंदिगॆ क्रीडिसुत्ता, नॆम्मंदियिंदिरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

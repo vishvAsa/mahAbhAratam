@@ -34,6 +34,11 @@ title_full = "051 भीष्मके द्वारा श्रीकृष
 "Vaisampayana said, 'King Yudhishthira, hearing of those feats of Rama, became filled with wonder and said unto Janardana, O thou of Vrishni's race, the prowess of the high-souled Rama, who in wrath had freed the earth of Kshatriyas, was like that of Sakra himself. The scions of Kshatriyas, troubled with the fear of Rama, were concealed (and brought up) by kine, Ocean, leopards, bears and apes. Worthy of every praise is this world of men and fortunate are they that reside in it where a feat, that, was again so righteous, was accomplished by a.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “वासुदेवन आ मातन्नु केळिद धीमंत भीष्मनु तन्न मुखवन्नु स्वल्पवे मेलक्कॆत्ति कैजोडिसि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा तु वचनं भीष्मो वासुदेवस्य धीमतः।  
@@ -69,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Brahmana.' After this discourse was ended, those two illustrious persons, viz., Krishna of unfading glory and Yudhishthira proceeded thither where the puissant son of Ganga lay on his bed of arrows. They then beheld Bhishma stretched on his arrowy bed and resembling in splendour the evening San covered with his own rays. The Kuru hero was surrounded by many ascetics like he of a hundred sacrifices by the deities of heaven. The spot on which he lay was highly sacred, being situate on the banks of the river Oghavati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! विष्णुवे! लोकगळ उद्भव मत्तु निधन! निनगॆ नमस्कारवु! हृषीकेश! नीने कर्त, संहर्त मत्तु अपराजित!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नमस्ते भगवन् कृष्ण लोकानां प्रभवाप्यय।  
@@ -99,6 +109,11 @@ _भीष्मजी बोले—_ सम्पूर्ण लोकों
 Beholding him from a distance, Krishna and Dharma's royal son, and the four Pandavas, and the other headed by Saradwat, alighted from their vehicles and collecting their restless minds and concentrating all their senses, approached the great Rishis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विश्वकर्मने! विश्वात्मने! विश्वसंभवने! निनगॆ नमस्कारगळु! नीनु पंचभूतगळिगू अतीतनागिद्दु प्राणिगळ मोक्षस्वरूपनागिरुवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वकर्मन् नमस्तेऽस्तु विश्वात्मन् विश्वसम्भव।  
@@ -118,6 +133,11 @@ Beholding him from a distance, Krishna and Dharma's royal son, and the four Pand
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूरु लोकगळल्लियू व्यापकनागिरुव निनगॆ नमस्करिसुत्तेनॆ. मूरु गुणगळिगू अतीतनागिरुव निनगॆ नमस्करिसुत्तेनॆ. योगेश्वर! सर्वक्कू परायणनागिरुव निनगॆ नमस्करिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -142,6 +162,11 @@ Beholding him from a distance, Krishna and Dharma's royal son, and the four Pand
 <details><summary>Ganguli</summary>
 
 Saluting those foremost of Rishis headed by Vyasa.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषसत्तम! नीनु ननगॆ संबंधिसिदंतॆ कॆलवु मातुगळन्नाडिरुवॆ! इदरिंदागि मूरु लोकगळल्लियू व्याप्तनागिरुव निन्न दिव्यतॆयन्नु काणुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -177,6 +202,11 @@ Govinda and Satyaki and the others approached the son of Ganga. Beholding Ganga'
 "Kesava said, 'Are thy perceptions now as clear as before? I hope thy understanding, O foremost of eloquent men, is not clouded. I hope thy limbs are not tortured by the pain arising from the wounds by shafts. From mental grief also the body becomes weak. In consequences of the boon granted to thee by thy sire, the righteous Santanu, thy death, O puissant hero, depends on thy own will. I myself have not that merit in consequence of which thou hast obtained this boon. The minutest pin (inserted) within the body produces pain. What need then be said, O king, of hundreds of arrows that have pierced thee? Surely, pain cannot be said to afflict thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वायुविन एळु मार्गगळन्नू तडॆदिरुव अमिततेजस्वी निन्न सनातन रूपवन्नु तत्त्वतः नानु काणुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्च पश्यामि गोविन्द यत् ते रूपं सनातनम्।  
@@ -204,6 +234,12 @@ Thou art competent, O Bharata, to instruct the very gods regarding the origin an
 Except Santanu's son Bhishma of great energy and firmly devoted to righteousness, possessed of heroism and having virtue for the only object of his pursuit, we have never heard of any other person in the three worlds that could, by his ascetic power, though lying on a bed of arrows and at the point of death, still have such a complete mastery over death (as to keep it thus at bay). We have never heard of anybody else that was so devoted to truth, to penances, to gifts, to the performances of sacrifices, to the science of arms, to the Vedas, and to the protection of persons soliciting protection, and that was so harmless to all creatures, so pure in behaviour, so self-restrained, and so bent upon the good of all creatures, and that was also so great a car-warrior as thee. Without doubt, thou art competent to subjugate, on a single car, the gods, Gandharvas, Asuras, Yakshas, and Rakshasas. O mighty-armed Bhishma, thou art always spoken of by the Brahmanas as the ninth of the Vasus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न शिरस्सु स्वर्गदिंद व्याप्तवागिदॆ. पादगळु देवी वसुंधरॆयिंद व्याप्तवागिवॆ. निन्न भुजगळल्लि दिक्कुगळू,
+कण्णुगळल्लि रवियू मत्तु वीर्यदल्लि शक्रनू प्रतिष्ठितगॊंडिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिवं ते शिरसा व्याप्तं पद्भ्यां देवी वसुन्धरा।  
@@ -227,6 +263,11 @@ Except Santanu's son Bhishma of great energy and firmly devoted to righteousness
 <details><summary>Ganguli</summary>
 
 By thy virtues, however, thou hast surpassed them all and art equal unto Vasava himself. I know, O best of persons, that thou art celebrated for thy prowess, O foremost of beings, among even the very gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अगसे हूविनंतॆ श्यामलवर्णदवनू, पीतांबरवन्नु धरिसिरुववनू, धर्मदिंद च्युतनागदे इरुववनू आद नीनु ननगॆ मिंचुगळिंद कूडिरुव कालमेघदंतॆ तोरुत्तिरुवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -254,6 +295,11 @@ By thy virtues, however, thou hast surpassed them all and art equal unto Vasava 
 Among men on earth, O foremost of men, we have never seen nor heard of any one possessed of such attributes as thee. O thou of the royal order, thou surpassest the gods themselves in respect of every attribute. By thy ascetic power thou canst create a universe of mobile and immobile creatures.
 
 What need then be said of thy having acquired many blessed regions by means of thy foremost of virtues? Dispel now the grief of the eldest son of Panda who is burning with sorrow on account of the slaughter of his kinsmen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुंडरीकाक्ष! सुरोत्तम! सद्गतियन्नु बयसि निन्नन्ने शरणुहॊंदिरुव ई भक्तनिगॆ यावुदु श्रेयस्सॆंदु नीने हेळु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -292,6 +338,11 @@ What need then be said of thy having acquired many blessed regions by means of t
 All the duties that have been declared in respect of the four orders about the four modes of life are well known to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “पुरुषर्षभ! राजन्! निनगॆ नन्नल्लि परम भक्तियिरुवुदरिंदले नानु निनगॆ नन्न दिव्य रूपवन्नु तोरिसिरुवॆनु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यतः खलु परा भक्तिर्मयि ते पुरुषर्षभ।  
@@ -326,6 +377,11 @@ Everything again that is indicated in the four branches of knowledge, in the fou
 "Vaisampayana said, 'Hearing those words of Vasudeva of great intelligence, Bhishma, raising his head a little, said these words with joined hands.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! भारत! नन्न भक्तनल्लदवनिगॆ, भक्तनागिद्दरू कुटिलस्वभावविद्दवनिगॆ मत्तु मनःशांतियिल्लदवनिगॆ नन्न ई दिव्यरूपवन्नु तोरिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्यभक्ताय राजेन्द्र भक्तायानृजवे न च।  
@@ -352,6 +408,11 @@ Everything again that is indicated in the four branches of knowledge, in the fou
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनादरो नन्न भक्तनागिरुवॆ. नित्यवू सरळस्वभावदिंदिरुवॆ. नित्यवू नीनु जितेंद्रिय मत्तु शुचियागिद्दुकॊंडु सत्य-दानगळल्लि निरतनागिरुवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवांस्तु मम भक्तश्च नित्यं चार्जवमास्थितः।  
@@ -375,6 +436,11 @@ Everything again that is indicated in the four branches of knowledge, in the fou
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Salutations to thee, O divine Krishna! Thou art the origin and thou art the dissolution of all the worlds. Thou art the Creator and thou art the Destroyer. Thou, O Hrishikesa, art incapable of being vanquished by any one.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्म! पार्थिव! निन्न तपस्सिनिंदले नीनु नन्नन्नु नोडलु अर्हनागिरुवॆ. यावलोकगळिंद नीनु पुनः हिंदिरुगुवुदिल्लवो अंथह उत्तम लोकक्के नीनु तॆरळुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -402,6 +468,11 @@ Everything again that is indicated in the four branches of knowledge, in the fou
 <details><summary>Ganguli</summary>
 
 The universe is the handiwork. Thou art the soul of the universe and the universe hath sprung from thee. Salutations to thee! Thou art the end of all created things. Thou art above the five elements. Salutations to thee that art the three worlds and that art again above the three worlds. O lord of Yogins, salutations to thee that art the refuge of everything. O foremost of beings, those words which thou hast said regarding me have enabled me to behold thy divine attributes as manifest in the three worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुप्रवीर! भीष्म! निन्न जीवितदल्लि इन्नु ऐवत्तारु दिनगळु मात्रवे उळिदिवॆ. अदर नंतर निन्न शुभकर्मगळ फलवागि ई देहवन्नु विसर्जिसि उत्तम लोकवन्नु पडॆयुवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -442,6 +513,11 @@ The universe is the handiwork. Thou art the soul of the universe and the univers
 <details><summary>Ganguli</summary>
 
 (In consequence of that kindness), O Govinda, I also behold thy eternal form. Thou standest shutting up the seven paths of the Wind possessed of immeasurable energy. The firmament is occupied by thy head, and the earth by thy feet. The points of the compass are thy two arms, and the Sun is thy eye, and Sakra constitutes thy prowess.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रज्वलिसुत्तिरुव अग्निगळंतिरुव ई देवतॆगळु मत्तु वसुगळु विमानस्थरागि, यारिगू काणदंतॆ, सूर्यनु उत्तरक्कॆ तॆरळुवुदन्ने कायुत्तिद्दारॆ मत्तु निन्न प्रत्यागमनवन्नु ऎदिरुनोडुत्तिद्दारॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -486,6 +562,11 @@ O thou of unfading glory, thy Person, attired in yellow robes that resemble the 
 "Vasudeva said, 'Since, O bull among men, thy devotion to me is very great, for this, O prince, I have displayed my celestial form to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषप्रवीर! भगवान् सूर्यनु कालवशनागि दक्षिणायनदिंद हिंदिरुगिद कूडले उत्तरायणक्कॆ कालिट्टॊडनॆये नीनु लोकगळिगॆ तॆरळुत्तीयॆ मत्तु विद्वानरंतॆ आ लोकगळन्नु पडॆदु मरळि बरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यावर्तमाने भगवत्युदीचीं  
@@ -526,6 +607,11 @@ O thou of unfading glory, thy Person, attired in yellow robes that resemble the 
 I do not, O foremost of kings, display myself unto one that is not devoted to me, or unto a devotee that is not sincere, or unto one, O Bharata, that is not of restrained soul. Thou art devoted to me and art always observant of righteousness. Of a pure heart, thou art always self-restrained and ever observant of penances and gifts. Through thy own penances, O Bhishma, thou art competent to behold me. Those regions, O king, are ready for thee whence there is no return. Six and fifty days, O foremost one of Kuru's race, still remain for thee to live! Casting off thy body, thou shalt then, O Bhishma, obtain the blessed reward of thy acts. Behold, those deities and the Vasus, all endued with forms of fiery splendour, riding on their cars, are waiting for thee invisibly till the moment of the sun's entering on northerly course. Subject to universal time, when the divine Surya turns to his northerly course, thou, O foremost of men, shalt go to those regions whence no man of knowledge ever returns to this earth! When thou, O Bhishma, wilt leave this world for that, all Knowledge, O hero, will expire with thee. It is for this, that all these persons, assembled together, have approached thee for listening to discourses on duty and morality.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्म! वीर! ई लोकदिंद नीनु हॊरटु होगलु निन्नल्लिरुव अखिल ज्ञानगळु नष्टवागि होगुत्तवॆ. आदुदरिंदले इवरॆल्लरू धर्मद कुरुताद चर्चॆगागिये निन्न बळि बंदु सेरिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमुं च लोकं त्वयि भीष्म याते  
@@ -557,6 +643,11 @@ Do thou then speak words of truth, fraught with morality and Yoga, unto Yudhisht
 [^g12_12_51_5_n1]: i.e. One that goes thither is not subject to rebirth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ज्ञातिवधॆय शोकदिंदागि शास्त्रज्ञानवन्नु संपूर्णवागि कळॆदुकॊंडिरुव सत्यसंध युधिष्ठिरनिगॆ धर्मार्थसमाधियुक्तवाद अर्थबद्धवाद मातुगळन्नाडि अवन शोकवन्नु होगलाडिसु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तज्ज्ञातिशोकोपहतश्रुताय  
@@ -568,6 +659,11 @@ Do thou then speak words of truth, fraught with morality and Yoga, unto Yudhisht
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ये सत्यपरायण युधिष्ठिर बन्धुजनोंके शोकसे अपना सारा शास्त्रज्ञान खो बैठे हैं; अतः आप इन्हें धर्म, अर्थ और योगसे युक्त यथार्थ बातें सुनाकर शीघ्र ही इनका शोक दूर कीजिये॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि कृष्णवाक्य ऎन्नुव ऐवत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

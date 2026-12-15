@@ -36,6 +36,13 @@ title_full = "043 बृहन्नलाद्वारा उत्तरक�
 "Vrihannala said, 'That about which thou hath first enquired is Arjuna's bow, of world-wide fame, called Gandiva, capable of devastating hostile hosts. Embellished with gold, this Gandiva, the highest and largest of all weapons belonged to Arjuna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बृहन्नडॆयु हेळिदळु: “नन्नन्नु नीनु मॊदलु केळिद बिल्लु पार्थन लोकप्रसिद्धवू शत्रुसेनानाशकवू आद गांडीववॆंब धनुस्सु.
+
+ऎल्ल आयुधगळल्लि दॊड्डदू सुवर्णालंकृतवू आद ई गांडीववु अर्जुनन परमायुधवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यन्मां पूर्वमिहापृच्छः शत्रुसेनापहारिणम् ।  
@@ -68,6 +75,13 @@ _बृहन्नला बोली—_ राजकुमार! तुम�
 <details><summary>Ganguli</summary>
 
 Alone equal unto a hundred thousand weapons, and always capable of extending the confines of kingdoms, it is with this that Partha vanquisheth in battle both men and celestials. Worshipped ever by the gods, the Danavas and the Gandharvas and variegated with excellent colours, this large and smooth bow is without a knot or stain anywhere. Shiva held it first for a thousand years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+साविर आयुधगळिगॆ समनाद, राष्ट्रवर्धकवाद इदरिंद पार्थनु युद्धदल्लि देवतॆगळन्नू मनुष्यरन्नू गॆल्लुत्तानॆ.
+
+देव-दानव-गंधर्वरिंद बहुकाल पूजितवाद इदन्नु ब्रह्मनु साविर वर्ष धरिसिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -113,6 +127,13 @@ Alone equal unto a hundred thousand weapons, and always capable of extending the
 Afterwards Prajapati held it for five hundred and three years. After that Sakra, for five and eighty years. And then Soma held it for five hundred years. And after that Varuna held it for a hundred years. And finally Partha, surnamed Swetavahana, hath held it for five and sixty years. Endued with great energy and of high celestial origin, this is the best of all bows. Adored among gods and men, it hath a handsome form.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर इदन्नु प्रजापतियु ऐनूरा मूरु वर्षगळु मत्तु बळिक शक्रनु ऎंबत्तैदु वर्ष धरिसिद्दरु.
+
+आमेलॆ चंद्रनु ऐनूरु वर्ष, राज वरुणनु नूरुवर्ष धरिसिदरु. कडॆगॆ श्वेतवाहन पार्थनु इदन्नु अरुवत्तैदु वर्ष धरिसिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् वर्षसहस्रं तु ब्रह्मा पूर्वमधारयत्।  
@@ -155,6 +176,11 @@ Afterwards Prajapati held it for five hundred and three years. After that Sakra,
 Partha obtained this beautiful bow from Varuna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महा सत्ववुळ्ळद्दू, महद्दिव्यवू, उत्तमवू, सुरमर्त्यरल्लि पूजितवू आद ई धनुस्सु श्रेष्ठ आकारदल्लिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महावीर्यं महादिव्यमेतत् तद् धनुरुत्तमम्।  
@@ -175,6 +201,11 @@ Partha obtained this beautiful bow from Varuna.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒळ्ळॆय पक्कगळन्नू चिन्नद हिडियन्नू हॊंदिद ई मत्तॊंदु बिल्लु भीमसेननदु. इदरिंद आ शत्रुनाशक भीमनु पूर्वदिक्कन्नु गॆद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -202,6 +233,11 @@ Partha obtained this beautiful bow from Varuna.
 This other bow of handsome sides and golden handle is Bhima's with which that son of Pritha, that chastiser of foes, had conquered the whole of the eastern regions. This other excellent bow of beautiful shape, adorned with images of Indragopakas, belongeth, O Virata's son, to king Yudhishthira.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विराटपुत्र! इंद्रगोपगळन्नु बिडिसिद सुंदरवाद आकृतियन्नुळ्ळ ई उत्तम बिल्लु राज युधिष्ठिरनदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रगोपकचित्रं च यदेतच्चारुदर्शनम् ।  
@@ -227,6 +263,11 @@ This other bow of handsome sides and golden handle is Bhima's with which that so
 This other weapon with golden suns of blazing splendour shedding a dazzling effulgence around, belongeth to Nakula.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदरल्लि तेजस्सिनिंद हॊळॆयुत्तिरुव मिरुगुव चिन्नद सूर्यरु प्रकाशिसुत्तारो आ आयुधवु नकुलनदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूर्या यस्मिंस्तु सौवर्णाः प्रकाशन्ते प्रकाशिनः।  
@@ -250,6 +291,11 @@ This other weapon with golden suns of blazing splendour shedding a dazzling effu
 <details><summary>Ganguli</summary>
 
 And this bow adorned with golden images of insects and set also with gems and stones, belongeth to that son of Madri who is called Sahadeva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुवर्ण पतंगगळु चित्रितवाद ई पुटविट्ट चिन्नद बिल्लु माद्रीसुत सहदेवनदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -283,6 +329,11 @@ And this bow adorned with golden images of insects and set also with gems and st
 These winged arrows, thousand in number, sharp as razors and destructive as the poison of snakes, belong, O Virata's son, to Arjuna. When shooting them in battle against foes, these swift arrows blaze forth more brilliantly and become inexhaustible.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विराटपुत्र! गरिगळन्नुळ्ळ, कत्तियंतिरुव, सर्पद विषदंतॆ मारकवाद ई साविर बाणगळु अर्जुननवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये त्विमे क्षुरसंकाशाः सहस्रा लोमवाहिनः।  
@@ -307,6 +358,11 @@ These winged arrows, thousand in number, sharp as razors and destructive as the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि तेजस्सिनिंद प्रज्वलिसुव शीघ्रगामिगळाद ई बाणगळु युद्धदल्लि वीरनु शत्रुगळ मेलॆ प्रयोगिसिदाग अक्षयवागुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +393,11 @@ These winged arrows, thousand in number, sharp as razors and destructive as the 
 <details><summary>Ganguli</summary>
 
 And these long and thick shafts resembling the lunar crescent in shape, keen-edged and capable of thinning the enemy's ranks, belong to Bhima.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दप्पवू उद्दवू अर्धचंद्रबिंबदंतॆ काणिसुव शत्रुनाशकवाद ई हरित बाणगळु भीमनवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -370,6 +431,13 @@ And these long and thick shafts resembling the lunar crescent in shape, keen-edg
 <details><summary>Ganguli</summary>
 
 And this quiver bearing five images of tigers, full of yellowish shafts whetted on stone and furnished with golden wings belong to Nakula. This is the quiver of the intelligent son of Madri, with which he had conquered in battle the whole of the western regions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हळदि बण्णद चिन्नद गरिगळन्नुळ्ळ, कल्लिन मेलॆ मसॆदु हरितगॊळिसिद बाणगळुळ्ळ, ऐदु हुलिगळ चिह्नॆगळन्नुळ्ळ ई बत्तळिकॆ नकुलनदु.
+
+युद्धदल्लि पश्चिम दिक्कन्नॆल्ल गॆद्द ई बाण समूहवु धीमंत माद्रीपुत्रनदागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -406,6 +474,11 @@ And this quiver bearing five images of tigers, full of yellowish shafts whetted 
 And these arrows, all effulgent as, the sun, painted all over with various colours, and capable of destroying enemies by thousands are those of Sahadeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूर्यन आकारवुळ्ळ पूर्ति उक्किनिंद माडिद सुंदर क्रियात्मक ई बाणगळु धीमंत सहदेवनवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये त्विमे भास्कराकाराः सर्वपारसवाः शराः।  
@@ -436,6 +509,11 @@ And these arrows, all effulgent as, the sun, painted all over with various colou
 And these short and well-tempered and thick shafts, furnished with long feathers and golden heads, and consisting of three knots, belong to king Yudhishthira.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हरितवू, हदगॊळिसिदवू, दॊड्डवू, उद्दवू आद, चिन्नद गरिगळन्नुळ्ळ, मूरु गॆण्णुगळुळ्ळ ई महाशरगळु राज युधिष्ठिरनवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये त्विमे निशिताः पीताः पृथवो दीर्घवाससः।  
@@ -461,6 +539,11 @@ And these short and well-tempered and thick shafts, furnished with long feathers
 And this sword with blade long and carved with the image of a toad and head shaped as a toad's mouth, strong and irresistible belongeth to Arjuna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उद्द नॆलगप्पॆयंथ हिंबदि मत्तु मूतियुळ्ळ, युद्धदल्लि महाभारवन्नु सहिसबल्ल, ई दृढ कत्तियु अर्जुननदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्त्वयं सायको दीर्घः शिलीपृष्ठः शिलीमुखः।  
@@ -480,6 +563,11 @@ And this sword with blade long and carved with the image of a toad and head shap
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+व्याघ्रचर्मद ऒरॆयन्नुळ्ळ, महाभारवन्नु सहिसबल्ल, शत्रुगळिगॆ भयंकरवाद ई दिव्य महाखड्गवु भीमसेननदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -506,6 +594,11 @@ And this sword with blade long and carved with the image of a toad and head shap
 Cased in a sheath of tiger-skin, of long blade, handsome and irresistible, and terrible to adversaries, this sword belongeth to Bhimasena. Of excellent blade and cased in a well-painted sheath, and furnished with a golden hilt, this handsome sword belongeth to the wise Kaurava--Yudhishthira the just.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒळ्ळॆय अलगुळ्ळ, सुंदर ऒरॆयल्लिरुव, अत्त्युत्तम चिन्नद हिडियुळ्ळ ई खड्गवु धीमंत कुरुपुत्र धर्मराजनदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुफलश्चित्रकोशश्च हेमत्सरुरनुत्तमः ।  
@@ -529,6 +622,11 @@ Cased in a sheath of tiger-skin, of long blade, handsome and irresistible, and t
 <details><summary>Ganguli</summary>
 
 And this sword of strong blade, irresistible and intended for various excellent modes of fight and cased in a sheath of goat-skin, belongeth to Nakula.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आडिन चर्मद ऒरॆयल्लिरिसिद, विचित्र बळकॆगॆ बरुव, महाभारवन्नु सहिसबल्ल दृढवाद ई खड्गवु नकुलनदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -571,6 +669,11 @@ And this huge scimitar, cased in a sheath of cow-skin, strong and irresistible b
 [^g4_4_43_1_n2]: Nilakantha spends much learning and ingenuity in making out that sixty-five years in this connection means thirty-two years of ordinary human computation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोविन चर्मद ऒरॆयल्लिरिसिद सर्वभारवन्नू सहिसबल्ल ई दृढ विमल खड्गवु सहदेवनदॆंदु तिळि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्त्वयं विपुलः खड्‌गो गव्ये कोशे समर्पितः।  
@@ -580,6 +683,11 @@ And this huge scimitar, cased in a sheath of cow-skin, strong and irresistible b
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 और यह जो गोचर्मकी म्यानमें रखा गया है, यह सहदेवका विशाल खड्ग है। इसे सब प्रकारके अघात-प्रत्याघात सहनेमें समर्थ और सुदृढ़ जानो॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि उत्तरगोग्रहदल्लि आयुधवर्णनदल्लि मूवत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

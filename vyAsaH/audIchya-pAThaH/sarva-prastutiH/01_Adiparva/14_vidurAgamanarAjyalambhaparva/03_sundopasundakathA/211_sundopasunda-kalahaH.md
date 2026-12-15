@@ -24,6 +24,11 @@ title_full = "211 तिलोत्तमापर मोहित होकर
 
 तिलोत्तमापर मोहित होकर सुन्द-उपसुन्दका आपसमें लड़ना और मारा जाना एवं तिलोत्तमाको ब्रह्माजीद्वारा वरप्राप्ति तथा पाण्डवोंका द्रौपदीके विषयमें नियम-निर्धारण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तिलोत्तमॆयु सुंदोपसुंदरिरुवल्लिगॆ बंदुदु (1-10). अवळन्नु पडॆयलोसुग सहोदर असुररु परस्पररन्नु हॊडॆदु तीरिकॊंडिदुदु (11-20). तिलोत्तमॆगॆ ब्रह्मनिंद वर, सुंदोपसुंदर कथॆय समाप्ति (21-26). पांडवरु अन्योन्यरल्लि द्रौपदिय कुरितागि ऒप्पंद माडिकॊंडिदुदु (27-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "211 तिलोत्तमापर मोहित होकर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “आ दैत्यरीर्वरु पृथ्वियन्नु जयिसि, ऎदुराळिगळिल्लदे, निश्चिंतरागि, मूरू लोकगळन्नू तम्मदागिसिकॊंडु कृतकृत्यरागिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -71,6 +81,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! व�
 "Narada continued, 'Meanwhile the Asura brothers having subjugated the earth were without a rival. The fatigue of exertion gone, they, having brought the three worlds under equal sway, regarded themselves as persons that had nothing more to do. Having brought all the treasures of the gods, the Gandharvas, the Yakshas, the Nagas, the Rakshasas, and the kings of the earth, the brothers began to pass their days in great happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देव-गंधर्व-यक्ष-नाग-पार्थिव-राक्षसर सर्व रत्नगळन्नू पडॆदु परातुष्टरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवगन्धर्वयक्षाणां नागपार्थिवरक्षसाम् ।  
@@ -90,6 +105,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रतिस्पर्धिगळु यारू ऎल्लियू उळियदे इल्लवादुदरिंद निरुद्योगिगळाद अमररंतॆ अवरु पुष्कल स्त्रीयरु, मालॆगळु, गंध, भक्ष-भोज्यगळिंद विहरिसतॊडगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -141,6 +161,11 @@ When they saw they had no rivals (in the three worlds), they gave up all exertio
 In houses and woods and gardens, on hills and in forests, wherever they liked they passed their time in pleasure and amusement, like the immortals.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमररंतॆ अवरु अंतःपुरदल्लि, वनोद्यानगळल्लि, पर्वत उपवनगळल्लि मत्तु मनबंद प्रदेशगळल्लि विहरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तःपुरवनोद्याने पर्वतेषु वनेषु च।  
@@ -164,6 +189,11 @@ In houses and woods and gardens, on hills and in forests, wherever they liked th
 <details><summary>Ganguli</summary>
 
 And it so happened that one day they went for purposes of pleasure to a tableland of the Vindhya range, perfectly level and stony, and overgrown with blossoming trees.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ अवरु विंध्यद हिंभागदल्लि समशिलातलदल्लि हूबिट्ट ऎत्तर शालवृक्षगळ मध्यॆ विहरिसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -196,6 +226,11 @@ And it so happened that one day they went for purposes of pleasure to a tablelan
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वकामगळन्नू पूरैसबल्ल वस्तुगळन्नु अल्लिगॆ कॊंडॊय्दिद्दरु. स्त्रीयरॊंदिगॆ अवरीर्वरु संहृष्टरागि श्रेष्ठ आसनगळल्लि ऒरगि कुळितुकॊंडिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्येषु सर्वकामेषु समानीतेषु तावुभौ।  
@@ -221,6 +256,11 @@ And it so happened that one day they went for purposes of pleasure to a tablelan
 After every object of desire, all of the most agreeable kind, had been brought, the brothers sat on an excellent seat, with happy hearts and accompanied by handsome women. And those damsels, desirous of pleasing the brothers, commenced a dance in accompaniment to music, and sweetly chanted many a song in praise of the mighty pair.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवरन्नु संतोषगॊळिसलु स्त्रीयरु वाद्य नुडिसुत्ता, नृत्य माडुत्ता, स्तुतिसंयुक्त गीतॆगळन्नु हाडुत्ता निंतिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वादित्रनृत्याभ्यामुपातिष्ठन्त तौ स्त्रियः।  
@@ -244,6 +284,11 @@ After every object of desire, all of the most agreeable kind, had been brought, 
 <details><summary>Ganguli</summary>
 
 "Meanwhile Tilottama attired in a single piece of red silk that exposed all her charms, came along, plucking wild flowers on her way.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ वनदल्लि तिलोत्तमॆयु, कामवन्नु हॆच्चिसुव ऒंदे ऒंदु कॆंपु वस्त्रवन्नुट्टु, हूगळन्नु कॊय्युत्ता काणिसिकॊंडळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -277,6 +322,11 @@ After every object of desire, all of the most agreeable kind, had been brought, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नदीतीरदल्लि हुट्टिद्द कर्णिकारगळन्नु कॊय्युत्ता अवळु निधानवागि आ महासुररु इद्द स्थळक्कॆ बंदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नदीतीरेषु जातान् सा कर्णिकारान् प्रचिन्वती।  
@@ -296,6 +346,11 @@ After every object of desire, all of the most agreeable kind, had been brought, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्रेष्ठ मदिरवन्नु कुडिद मदोन्मत्त रक्तांतलोचनरु आ वरारोहॆयन्नु कंडॊडनॆये व्यथितरादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +377,11 @@ After every object of desire, all of the most agreeable kind, had been brought, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कामसमन्वित अवरिब्बरू तम्म आसनगळिंद जिगिदॆद्दु अवळिद्द कडॆ होगि अवळन्नु याचिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावुत्थायासनं हित्वा जग्मतुर्यत्र सा स्थिता।  
@@ -341,6 +401,11 @@ After every object of desire, all of the most agreeable kind, had been brought, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुंदनु आ सुभ्रुविन ऎडगैयन्नु हिडिदनु मत्तु उपसुंदनु तिलोत्तमॆय बल कैयन्नु हिडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -365,6 +430,11 @@ After every object of desire, all of the most agreeable kind, had been brought, 
 <details><summary>Ganguli</summary>
 
 She advanced slowly to where those mighty Asuras were. The Asura brothers, intoxicated with the large portions they had imbibed, were smitten upon beholding that maiden of transcendent beauty. Leaving their seats they went quickly to where the damsel was. Both of them being under the influence of lust, each sought the maiden for himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वरप्रदानमत्तराद, देहबलदिंद हिग्गिद्द, कूडिट्ट धनरत्नगळिंद, सुरापानमददिंद, हीगॆ ऎल्ल रीतिगळल्लि हुच्चाद अवरु अन्योन्यरन्नु दुरुगुट्टि नोडिदरु. आ मदकामसमाविष्टरु परस्पररल्लि कूगाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -431,6 +501,11 @@ And Sunda seized that maid of fair brows by her right hand. Intoxicated with the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नन्न हॆंडति निनगॆ हिरियवळु!” ऎंदु सुंदनु हेळिदनु. “नन्न हॆंडति निनगॆ सॊसॆ!” ऎंदु उपसुंदनु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम भार्या तव गुरुरिति सुन्दोऽभ्यभाषत।  
@@ -455,6 +530,11 @@ And Sunda seized that maid of fair brows by her right hand. Intoxicated with the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सिट्टिनिंद आवेशगॊंड अवरु “निन्नवळल्ल! नन्नवळु!” ऎंदु अवळ सलुवागि भयंकर गदॆगळन्नु ऎत्तिकॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -482,6 +562,11 @@ And Sunda seized that maid of fair brows by her right hand. Intoxicated with the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरवर भयंकर गदॆगळन्नु हिडिदु काममोहितराद अवरु नानु मॊदलु तानु मॊदलु ऎन्नुत्ता अन्योन्यरन्नु हॊडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्या हेतोर्गदे भीमे संगृह्णीतावुभौ तदा।  
@@ -507,6 +592,11 @@ And Sunda seized that maid of fair brows by her right hand. Intoxicated with the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गदॆगळिंद हॊडॆयल्पट्ट आ भयंकररु रक्तलिप्तांगरागि ऎरडु सूर्यगळु नभदिंद बीळुवंतॆ भूमिय मेलॆ बिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -535,6 +625,13 @@ And Sunda seized that maid of fair brows by her right hand. Intoxicated with the
 <details><summary>Ganguli</summary>
 
 And the illustrious Grandsire applauded Tilottama and expressed his wish of granting her a boon. The Supreme Deity, before Tilottama spoke, desirous of granting her a boon, cheerfully said, 'O beautiful damsel, thou shalt roam in the region of the Adityas. Thy splendour shall be so great that nobody will ever be able to look at thee for any length of time!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अल्लिद्द नारियरु मत्तु दैत्यगण ऎल्लवू विषादभयकंपितरागि पातालवन्नु सेरिदरु.
+
+आग देवमहर्षिगळन्नॊडगॊंडु विशुद्धात्म पितामहनु अल्लिगॆ बंदु तिलोत्तमॆयन्नु सत्करिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -567,6 +664,15 @@ And the illustrious Grandsire applauded Tilottama and expressed his wish of gran
 <details><summary>Ganguli</summary>
 
 The Grandsire of all creatures, granting this boon unto her, establishing the three worlds in Indra as before, returned to his own region.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु “वरवन्नु केळु!” ऎन्नलु अवळु ब्रह्मनिंद प्रीतियन्ने वरवन्नागि केळिदळु. अवळिंद प्रीतनाद पितामहनु हेळिदनु:
+
+“भामिनि! आदित्यरिंदॊडगूडि लोकगळन्नु संचरिसुत्तीयॆ! निन्न तेजस्सिनिंदागि निन्नन्नु यारू ऎंदू तुंबा हॊत्तु नोडलु शक्यरागुवुदिल्ल!”
+
+अवळिगॆ ई रीति वरवन्नित्तु सर्वलोकपितामह प्रभुवु इंद्रनिगॆ त्रैलोक्यवन्नित्तु ब्रह्मलोकक्कॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -618,6 +724,13 @@ The Grandsire of all creatures, granting this boon unto her, establishing the th
 "Narada continued, 'It was thus that Asuras, ever united and inspired by the same purpose slew each other in wrath for the sake of Tilottama. Therefore, from affection I tell you, ye foremost ones of Bharata's line, that if you desire to do anything agreeable to me, make some such arrangements that you may not quarrel with one another for the sake of Draupadi.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति ऎल्ल विषयगळल्लियू ऒट्टिगे ऒंदे निश्चयगळन्निट्टुकॊंडिद्द आ दानवरु तिलोत्तमॆगागि संकृद्धरागि अन्योन्यरन्नु संहरिसिदरु.
+
+भरतसत्तमरॆल्लर मेलिरुव नन्न प्रीतिय कारणदिंदागि नानु निमगॆ हेळुत्तिद्देनॆ. द्रौपदिय कारणदिंदागि निम्मॆल्लरल्लि भेदवुंटागदिरलि! ननगॆ प्रियवादुदन्नु माडबेकॆंदरॆ हागॆये माडिरि. निमगॆ मंगलवागलि!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तौ सहितौ भूत्वा सर्वार्थेष्वेकनिश्चयौ ॥ २५ ॥  
@@ -663,6 +776,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! इ�
 "Vaisampayana continued, 'The illustrious Pandavas, thus addressed by the great Rishi Narada, consulting with one another, established a rule amongst themselves in the presence of the celestial Rishi himself endued with immeasurable energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! महात्म नारद महर्षियु ई रीति हेळलु अवरु ऒंदागि आ देवर्षि अमिततेजस्वि नारदन समक्षमदल्लि अन्योन्यरल्लि ऒंदु ऒप्पंदवन्नु माडिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ता महात्मानो नारदेन महर्षिणा।  
@@ -688,6 +806,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And the rule they made was that when one of them would be sitting with Draupadi, any of the other four who would see that one thus must retire into the forest for twelve years, passing his days as a Brahmacharin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“द्रौपदियॊडनिरुववनन्नु अन्य यारू नोडिदरॆ अवनु ब्रह्मचारियागि हन्नॆरडु वर्षगळु वनदल्लि वासिसबेकु!19”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -717,6 +840,11 @@ And the rule they made was that when one of them would be sitting with Draupadi,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मचारि पांडवरल्लि ई ऒप्पंद आगुवहागॆ माडि परम प्रीत महामुनि नारदनु इष्ट देशक्कॆ तॆरळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृते तु समये तस्मिन् पाण्डवैर्धर्मचारिभिः।  
@@ -740,6 +868,11 @@ And the rule they made was that when one of them would be sitting with Draupadi,
 <details><summary>Ganguli</summary>
 
 After the virtuous Pandavas had established that rule amongst themselves, the great Muni Narada, gratified with them, went to the place he wished. Thus, O Janamejaya, did the Pandavas urged by Narada, established a rule amongst themselves in regard to their common wife. And it was for this, O Bharata, that no dispute ever arose between them.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! हीगॆ नारदनिंद प्रचोदितराद अवरु मॊदले अन्योन्य ऒप्पंदवन्नु माडिकॊंडु यावुदे रीतिय भेदगळिल्लदे वासिसुत्तिद्दरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -771,6 +904,11 @@ After the virtuous Pandavas had established that rule amongst themselves, the gr
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरेश्वर जनमेजय! उस समय जो बातें जिस प्रकार घटित हुई थीं, वे सब मैंने तुम्हें विस्तारपूर्वक बतायी हैं।
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतद आदिपर्वदल्लि अर्जुनवनवासपर्वदल्लि सुंदोपसुंदोपाख्यानदल्लि इन्नूर नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

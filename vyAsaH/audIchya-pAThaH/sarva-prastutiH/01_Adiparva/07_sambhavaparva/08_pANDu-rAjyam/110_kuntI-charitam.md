@@ -18,6 +18,11 @@ title_full = "110 कुन्तीको दुर्वासासे मन
 
 कुन्तीको दुर्वासासे मन्त्रकी प्राप्ति, सूर्यदेवका आवाहन तथा उनके संयोगसे कर्णका जन्म एवं कर्णके द्वारा इन्द्रको कवच और कुण्डलोंका दान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+यादवर अरस शूरनु तन्न मगळु, वसुदेवन तंगि, पृथॆयन्नु तंगिय मग कुंतीभोजनिगॆ कॊट्टिद्दुदु (1-3). कुंतीभोजन मनॆयल्लि दुर्वासन आतिथ्यवन्नु माडि, अवनिंद मंत्रगळन्नु कुंतियु पडॆदुदु (4-7). कुतूहलदिंद सूर्यनन्नु आह्वानिसलु अवनिंद मग कर्णनन्नु पडॆदुदु (8-12). नीरिनल्लि बिडल्पट्ट कर्णनु सूतनंदननॆंदू, वसुषेणनॆंदू, वैकर्तननॆंदू करॆयिसिकॊंडिदुदु (13-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "110 कुन्तीको दुर्वासासे मन
 (Sambhava Parva continued)
 
 "Vaisampayana continued, 'There was amongst the Yadavas a chief named Sura. He was the father of Vasudeva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “वसुदेवन तंदॆ शूर ऎंब हॆसरिन यदुश्रेष्ठनिद्दनु. अवनिगॆ भुवियल्लियॆ रूपदल्लि असदृश पृथा ऎंब हॆसरिन मगळिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 And he had a daughter called Pritha, who was unrivalled for beauty on earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वीर्यवंतनु मक्कळन्नु हॊंदिरदिद्द तंदॆय तंगिय मगनिगॆ तन्न मॊदल मगुवन्नु कॊडुत्तेनॆंदु प्रतिज्ञॆ माडिकॊंडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितृष्वस्रीयाय स तामनपत्याय भारत।  
@@ -100,6 +115,11 @@ And he had a daughter called Pritha, who was unrivalled for beauty on earth.
 And, O thou of Bharata's race, Sura, always truthful in speech, gave from friendship this his firstborn daughter unto his childless cousin and friend, the illustrious Kuntibhoja--the son of his paternal aunt--pursuant to a former promise. And Pritha in the house of her adoptive father was engaged in looking after the duties of hospitality to Brahmanas and other guests.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ हिरिय मगळन्नु पडॆयलु बयसिद सख महात्म कुंतिभोजनिगॆ कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्रजामथ तां कन्यां शूरोऽनुग्रहकाङ्क्षिणे।  
@@ -125,6 +145,11 @@ And, O thou of Bharata's race, Sura, always truthful in speech, gave from friend
 <details><summary>Ganguli</summary>
 
 Once she gratified by her attentions the terrible Brahmana of rigid vows, who was known by the name of Durvasa and was well-acquainted with the hidden truths of morality. Gratified with her respectful attentions, the sage, anticipating by his spiritual power the future (season of) distress (consequent upon the curse to be pronounced upon Pandu for his unrighteous act of slaying a deer while serving its mate) imparted to her a formula of invocation for summoning any of the celestials she liked to give her children.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हॊस तंदॆय मनॆयल्लि अवळु देवतॆ मत्तु अतिथिपूजनॆयल्लि निरतळागिद्दळु. हीगिरुवाग ऒम्मॆ अवळु पर्यटिसुत्ता बंद संशितव्रत, निगूढ धर्मनिश्चयि, उग्र, घोर ब्राह्मण दुर्वासनन्नु सत्करिसुव अवकाशवन्नु पडॆदुकॊंडळु. आ उग्र संशितात्मनन्नु सर्वयत्नगळिंद तृप्तिगॊळिसिदळु. मुंदॆ बरबहुदाद आपत्तन्नु कंड आ मुनियु अवळिगॆ अभिचार संयुक्त मंत्रगळन्नित्तु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -202,6 +227,11 @@ And the Rishi said, 'Those celestials that thou shall summon by this Mantra shal
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“ई मंत्रगळिंद नीनु याव याव देवतॆयन्नु आह्वानिसुत्तीयो आया देवतॆगळ प्रसाददिंद निनगॆ पुत्ररागुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं यं देवं त्वमेतेन मन्त्रेणावाहयिष्यसि।  
@@ -233,6 +263,11 @@ And the Rishi said, 'Those celestials that thou shall summon by this Mantra shal
 'Thus addressed by the Brahmana, the amiable Kunti (Pritha) became curious, and in her maidenhood summoned the god Arka (Sun).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्रन ई मातुगळन्नु केळि कुतूहलगॊंड आ यशस्विनी सति कन्यॆयु अर्कदेवनन्नु अह्वानिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथोक्ता सा तु विप्रेण कुन्ती कौतूहलान्विता।  
@@ -261,6 +296,11 @@ And the Rishi said, 'Those celestials that thou shall summon by this Mantra shal
 <details><summary>Ganguli</summary>
 
 And as soon as he pronounced the Mantra, she beheld that effulgent deity--that beholder of everything in the world--approaching her. And beholding that extraordinary sight, the maiden of faultless features was overcome with surprise.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अल्लि अवळु लोकभावन भास्करनु बरुत्तिरुवुदन्नु नोडिदळु. आ महदद्भुतवन्नु नोडिद आ अनवद्यांगियु विस्मितळादळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -566,6 +606,11 @@ And, O bull of Bharata's race, Arka addressed her again and said, 'O princess, f
 Thus speaking unto the daughter of Kuntibhoja, the illustrious Tapana--the illuminator of the universe--gratified his wish. And of this connection there was immediately born a son known all over the world as Karna accountred with natural armour and with face brightened by ear-rings. And the heroic Karna was the first of all wielders of weapons, blessed with good fortune, and endued with the beauty of a celestial child. And after the birth of this child, the illustrious Tapana granted unto Pritha her maidenhood and ascended to heaven. And the princess of the Vrishni race beholding with sorrow that son born of her, reflected intently upon what was then the best for her to do. And from fear of her relatives she resolved to conceal that evidence of her folly. And she cast her offspring endued with great physical strength into the water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ प्रकाशकर्मि तपननु अवळिगॆ गर्भवन्नित्तनु. अवनिंद सर्वशस्त्रिगळल्लि श्रेष्ठ, कवचधारि, श्रियावृत, श्रीमान् देवगर्भ वीरनन्नु पडॆदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्प्रसादान्न ते राज्ञि भविता दोष इत्युत।  
@@ -605,6 +650,11 @@ Thus speaking unto the daughter of Kuntibhoja, the illustrious Tapana--the illum
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व लोकगळल्लि कर्णनॆंदु विश्रुत ई मगनु सहज कवच मत्तु मुखवन्नु बॆळगिसुत्तिद्द हॊळॆयुव कुंडलगळन्नु धरिसिये हुट्टिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहजं कवचं बिभ्रत् कुण्डलो द्योतिताननः।  
@@ -624,6 +674,11 @@ Thus speaking unto the daughter of Kuntibhoja, the illustrious Tapana--the illum
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ परमद्युतियु कॊडुवुदरल्लॆल्ला श्रेष्ठ कॊडुगॆयन्नित्तु अवळ कन्यत्ववन्नु पुनः हिंदिरुगिसि आकाशवन्नु सेरिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,6 +727,11 @@ Thus speaking unto the daughter of Kuntibhoja, the illustrious Tapana--the illum
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बंधुपक्षगळ भयदिंद मत्तु अपचारवन्नु मुच्चिडुवुदक्कागि कुंतियु आ सलक्षण कुमारनन्नु नीरिनल्लि बिट्टळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गूहमानापचारं सा बन्धुपक्षभयात् तदा।  
@@ -700,6 +760,11 @@ Thus speaking unto the daughter of Kuntibhoja, the illustrious Tapana--the illum
 <details><summary>Ganguli</summary>
 
 Then the well-known husband of Radha, of the Suta caste, took up the child thus cast into the water, and he and his wife brought him up as their own son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बिसुटल्पट्ट आ मगुवन्नु महायशस्वि राधॆय पतियु तन्न पत्नियॊंदिगॆ तम्मदे मगनॆंदु स्वीकरिसिदनु. हीगॆ अवनु सूतनंदननॆंदु तिळियल्पट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -737,6 +802,11 @@ Then the well-known husband of Radha, of the Suta caste, took up the child thus 
 <details><summary>Ganguli</summary>
 
 And Radha and her husband bestowed on him the name of Vasusena (born with wealth) because he was born with a natural armour and ear-rings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वसुविन सहित हुट्टिद इवनु वसुषेणनॆंदागलि ऎंदु अवरु आ बालकनिगॆ हॆसरन्निट्टरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -778,6 +848,11 @@ And Radha and her husband bestowed on him the name of Vasusena (born with wealth
 <details><summary>Ganguli</summary>
 
 And endued as he was born with great strength, as he grew up, he became skilled in all weapons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दॊड्डवनागुत्तिद्दंतॆ अवनु सर्वशस्त्रगळिंदलू होराडुव बलशालियादनु. आ वीर्यवंतनु तन्न बॆन्नु सुडुववरॆगू आदित्यनन्नु उपासिसुत्तिद्दनु. जपवन्नाचरिसुत्तिद्द समयदल्लि आ सत्यसंगर महात्म वीरनु ब्राह्मणरिगॆ एनन्नू निराकरिसुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -958,6 +1033,11 @@ _वैशम्पायनजी कहते हैं—_ स्वप्न
 And Indra desirous of benefiting his own son Phalguni (Arjuna), assuming the form of a Brahmana, approached Vasusena on one occasion and begged of him his natural armour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ भूतभावन इंद्रनु ब्राह्मणनागि बंदु भिक्षॆयागि आ महाद्युतिय कवच कुंडलगळन्नु प्रार्थिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमिन्द्रो ब्राह्मणो भूत्वा भिक्षार्थी समुपागमत्।  
@@ -983,6 +1063,11 @@ And Indra desirous of benefiting his own son Phalguni (Arjuna), assuming the for
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+एनन्नू योचिसदे खड्गदिंद रक्तसुरियुत्तिरुव कवचवन्नु कडिदु, कर्णगळिंद कुंडलगळन्नु कित्तु अवनिगॆ अंजली बद्धनागि कॊट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1106,6 +1191,11 @@ _वैशम्पायनजी कहते हैं—_ तब देव�
 He therefore, gave unto him a fine dart, saying, 'That one (and one only) among the celestials, the Asuras, men, the Gandharvas, the Nagas, and the Rakshasas, whom thou desirest to conquer, shall be certainly slain with this dart.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विस्मित शक्रनु अवनिगॆ शक्तियन्नित्तु हेळिदनु: “देव, असुर, मनुष्य अथवा गंधर्व-उरग-राक्षसरु यार मेलॆ नीनु इदन्नु ऎसॆयुत्तीयो अवरु गायगॊंडु सायुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवासुरमनुष्याणां गन्धर्वोरगरक्षसाम् ।  
@@ -1131,6 +1221,11 @@ He therefore, gave unto him a fine dart, saying, 'That one (and one only) among 
 "The son of Surya was before this known by the name of Vasusena. But since he cut off his natural armour, he came to be called Karna (the cutter or peeler of his own cover).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन मॊदलनॆय हॆसरु वसुषेण ऎंदु इत्तु. आदरॆ अवन कर्मदिंद अवनु वैकर्तन कर्णनादनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राङ् नाम तस्य कथितं वसुषेण इति क्षितौ।  
@@ -1140,6 +1235,11 @@ He therefore, gave unto him a fine dart, saying, 'That one (and one only) among 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पहले इस पृथ्वीपर उसका नाम वसुषेण कहा जाता था। तत्पश्चात् अपने शरीरसे कवचको कतर डालनेके कारण वह कर्ण और वैकर्तन नामसे भी प्रसिद्ध हुआ॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि कर्णसंभव ऎन्नुव नूरानाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

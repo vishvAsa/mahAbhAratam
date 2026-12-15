@@ -14,6 +14,11 @@ title_full = "016 धृतराष्ट्रका पुरवासिय�
 
 धृतराष्ट्रका पुरवासियोंको लौटाना और पाण्डवोंके अनुरोध करनेपर भी कुन्तीका वनमें जानेसे न रुकना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अरमनॆगॆ हिंदिरुगबेकॆंदु युधिष्ठिरनु कुंतियन्नु केळिकॊळ्ळलु, गांधारियॊडनॆ मुंदुवरियुत्तिद्द कुंतियु आडिद मातु (1-16). युधिष्ठिर-भीमसेनरु हिंदिरुगबेकॆंदु कुंतियल्लि केळिकॊंडिदुदु (17-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "016 धृतराष्ट्रका पुरवासिय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पार्थिव! आग प्रासादगळिंदलू उप्परिगॆगळिंदलू स्त्री-पुरुषर महारोदनवु केळिबरुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -48,6 +58,11 @@ _वैशम्पायनजी कहते हैं—_ पृथ्वी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ धीमान् राजनु नर-नारियर गुंपिन मध्यदल्लि कैमुगिदुकॊंडु नडुगुत्ता कष्टदिंद मुंदॆ सागुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -72,6 +87,11 @@ _वैशम्पायनजी कहते हैं—_ पृथ्वी
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Great was the uproar, at that time, O king, of both men and women standing on the terraces of mansions or on the Earth. Possessed of great intelligence, the old king, with joined hands, and trembling with weakness, proceeded with difficulty along the principal street which was crowded with persons of both sexes. He left the city called after the elephant by the principal gate and then repeatedly bade that crowd of people to return to their homes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वर्धमानद्वारद मूलक हस्तिनापुरद हॊर हॊरटु अवनु आ जनसमूहवन्नु तन्न हिंदॆ बरबारदंतॆ मत्तॆ मत्तॆ तडॆयुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -99,6 +119,11 @@ _वैशम्पायनजी कहते हैं—_ पृथ्वी
 Vidura had set his heart on going to the forest along with the king. The Suta Sanjaya also, the son of Gavalgani, the chief minister of Dhritarashtra, was of the same heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरनू गावल्गणि महामंत्रि सूत संजयनू राजन जॊतॆयल्लि होगलु निश्चयिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वनं गन्तुं च विदुरो राज्ञा सह कृतक्षणः।  
@@ -124,6 +149,11 @@ Vidura had set his heart on going to the forest along with the king. The Suta Sa
 King Dhritarashtra however, caused Kripa and the mighty car-warrior Yuyutsu to refrain from following him. He made them over into Yudhishthira's hands. After the citizens had ceased following the monarch, king Yudhishthira, with the ladies of his house-hold, prepared to stop, at the command of Dhritarashtra. seeing that his mother Kunti was desirous of retiring into the woods, the king said unto her, 'I shall follow the old monarch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीपाल धृतराष्ट्रनु कृप मत्तु महारथ युयुत्सुवन्नु हिंदिरुगुवंतॆ माडि युधिष्ठिरनिगॆ ऒप्पिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृपं निवर्तयामास युयुत्सुं च महारथम्।  
@@ -143,6 +173,11 @@ King Dhritarashtra however, caused Kripa and the mighty car-warrior Yuyutsu to r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरजनरु हिंदिरुगिद नंतर राजा युधिष्ठिरनु अंतःपुरद स्त्रीयरु हिंदिरुगलु धृतराष्ट्रन अनुमतियन्नु केळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +204,13 @@ King Dhritarashtra however, caused Kripa and the mighty car-warrior Yuyutsu to r
 <details><summary>Ganguli</summary>
 
 Do thou desist.' It behoveth thee, O queen, to return to the city, accompanied by these thy daughters-in-law. This monarch proceeds to the woods, firmly resolved to practise penances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अवनु तायि कुंतिय बळिसारि “नानु राजनन्नु इन्नू स्वल्प दूर अनुसरिसि होगुत्तेनॆ. नीनु हिंदिरुगबेकु.
+
+राणिये! सॊसॆयरॊंदिगॆ नीनु नगरक्कॆ हिंदिरुगबेकु. धर्मात्म धृतराष्ट्रनु तपस्सिन निश्चयवन्नु माडिकॊंडु होगुत्तिद्दानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -200,6 +242,11 @@ Though king Yudhishthira said these words unto her, with his eyes bathed in tear
 "Kunti said, 'O king, never show any disregard for Sahadeva. He is very much attached to me, O monarch, and to thee also always. Thou shouldst always bear in mind Karna who never retreated from battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मराजनु हीगॆ हेळलु कंबनिदुंबिद कण्णुगळिंद व्याकुलळागि कुंतियु गांधारियन्नु हिडिदुकॊंडु मुंदुवरॆयुत्तले इद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्ता धर्मराजेन बाष्पव्याकुललोचना ।  
@@ -225,6 +272,11 @@ Though king Yudhishthira said these words unto her, with his eyes bathed in tear
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“महाराज! सहदेवन विषयदल्लि नीनु ऎंदू अप्रसन्ननागबेड! राजन्! इवनु नन्नल्लि मत्तु निन्नल्लि नित्यवू अनुरक्तनागिरुववनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवे महाराज माप्रसादं कृथाः क्वचित्।  
@@ -248,6 +300,11 @@ _जाते-जाते ही कुन्तीने कहा—_ मह�
 <details><summary>Ganguli</summary>
 
 Through my folly that hero has been slain in the field of battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदिंद ऎंदू पलायनमाडदे इद्द कर्णनन्नु सततवू स्मरिसिकॊळ्ळुत्तिरु. नन्न दुष्प्रज्ञॆयिंदागि आ वीरनु युद्धदल्लि मडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -275,6 +332,11 @@ Through my folly that hero has been slain in the field of battle.
 Surely, my son, this heart of mine is made of steel, since it does not break into a hundred pieces at not seeing that child born of Surya. When such has been the case, O chastiser of foes, what can I now do?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! सूर्यपुत्र कर्णनन्नु नोडदॆयू नन्न हृदयवु नूरु चूरुगळागि ऒडॆयुत्तिल्लवॆंदरॆ नन्न ई हृदयवु उक्किनदे आगिरबेकु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आयसं हृदयं नूनं मन्दाया मम पुत्रक।  
@@ -298,6 +360,11 @@ Surely, my son, this heart of mine is made of steel, since it does not break int
 <details><summary>Ganguli</summary>
 
 I am very much to blame for not having proclaimed the truth about the birth of Surya's child.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! ऎल्लवू हीगॆये आगबेकॆंदिद्दाग नानेनु माडलु शक्यविदॆ? सूर्यजनन्नु मॊदलु निमगॆ परिचयमाडिसिकॊडदे इद्दुदु नन्न दोषवे सरि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -325,6 +392,11 @@ I am very much to blame for not having proclaimed the truth about the birth of S
 O crusher of foes, I hope thou wilt, with all thy brothers, make excellent gifts for the sake of that son of Surya. O mower of foes, thou shouldst always do what is agreeable to Draupadi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरिमर्दन! महाबाहो! निन्न तम्मंदिरॊडनॆ निन्न अग्रजनिगागि सदा दानगळन्नु नीडुत्तिरु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तन्निमित्तं महाबाहो दानं दद्यास्त्वमुत्तमम्।  
@@ -349,6 +421,11 @@ O crusher of foes, I hope thou wilt, with all thy brothers, make excellent gifts
 <details><summary>Ganguli</summary>
 
 Thou shouldst look after Bhimasena and Arjuna and Nakula and Sahadeva. The burthens of the Kuru race have now fallen on thee, O king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिकर्शन! द्रौपदिय विषयदल्लियू नीनु नित्यवू प्रियवादुदन्ने माडुत्तिरबेकु. कुरूद्वह! भीमार्जुनरन्नू नकुलनन्नू चॆन्नागि नोडिकॊळ्ळुत्तिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -381,6 +458,11 @@ I shall live in the woods with Gandhari, besmearing my body with filth, engaged 
 'Vaisampayana continued, 'Thus addressed by her, the righteous-souled Yudhishthira, with passions under complete control, became, with all his brothers, plunged into great distress. Endued with great intelligence, the king said not a word. Having reflected for a little while, king Yudhishthira the Just, cheerless and plunged in anxiety and sorrow, addressed his mother, saying,--'Strange, indeed, is this purpose of thine? It behoves thee not to accomplish it. I can never grant thee permission. It behoves thee to show us compassion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! इंदिनिंद कुरुवंशद पालनॆय भारवु संपूर्णवागि निन्न मेलॆये बिद्दिदॆ. नानादरो वनदल्लि अत्तॆ-मावंदिर सेवॆयन्नु माडिकॊंडिरुत्तेनॆ. गांधारिय सहित कॊळकु-धूळुगळिंद तुंबिद तापसियंतॆ वासिसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वश्रूश्वशुरयोः पादान् शुश्रूषन्ती वने त्वहम् ॥ १६ ॥  
@@ -406,6 +488,11 @@ I shall live in the woods with Gandhari, besmearing my body with filth, engaged 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवळु हीगॆ हेळलु जितेंद्रिय धर्मात्मा युधिष्ठिरनु सहोदररॊडनॆ तीव्र दुःखितनादनु मत्तु  स्वल्प हॊत्तु अवन बायिंद मातुगळे हॊरबरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स धर्मात्मा भ्रातृभिः सहितो वशी।  
@@ -426,6 +513,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु मुहूर्तकाल योचिसि धर्मपुत्र युधिष्ठिरनु दीन-चिंता-शोकपरायणनागि तायिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुहूर्तमिव तु ध्यात्वा धर्मराजो युधिष्ठिरः।  
@@ -445,6 +537,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नीनेकॆ हीगॆ वर्तिसुत्तिरुवॆ? हीगॆ नीनु मातनाडबारदु. निनगॆ नानु अनुमतियन्नु कॊडुवुदिल्ल. प्रसन्नळागबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -469,6 +566,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 'Formerly, when we were about to set out of Hastinapore for the woods, O thou of agreeable features, it was thou who, reciting to us the story of Vidula's instructions to her son, excited us to exertion. It behoves thee not to abandon us now.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रियदर्शने! हिंदॆ विदुलॆय मातुगळन्नु उदाहरिसि नम्मल्लि उत्साहवन्नु तुंबिद्दॆ. इंदु नम्मन्नु त्यजिसुवुदु सरियल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -496,6 +598,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Having slain the kings of Earth, I have won sovereignty, guided by thy words of wisdom communicated through Vasudeva. Where now is that understanding of thine about which I had heard from Vasudeva?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरर्षभ वासुदेवन मूलक नमगॆ हेळि कळुकळुहिसिद निन्न बुद्धियंतॆये नानु पृथिवीपालरन्नु संहरिसि ई राज्यवन्नु पडॆदुकॊंडॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहत्य पृथिवीपालान् राज्यं प्राप्तमिदं मया।  
@@ -519,6 +626,11 @@ Having slain the kings of Earth, I have won sovereignty, guided by thy words of 
 <details><summary>Ganguli</summary>
 
 Dost thou wish now to fall away from those Kshatriya practices about which thou hadst instructed us?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंदु निनगिद्द बुद्धियू मत्तु ननगॆ हेळिद मातुगळू इंदु ऎल्लिगॆ होदवु? क्षत्रधर्मदल्लिये इरुवंतॆ नमगॆ हेळि ईग नीनु क्षत्रधर्मदिंद जारिकॊळ्ळलु बयसुत्तिरुवॆयल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -546,6 +658,11 @@ Dost thou wish now to fall away from those Kshatriya practices about which thou 
 Abandoning ourselves, this kingdom, and this daughter-in-law of thine who is possessed of great fame, how wilt thou live in the inaccessible woods? Do thou relent!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नम्मन्नू, राज्यवन्नू, ई निन्न यशस्विनी सॊसॆयन्नू तॊरॆदु शून्य वनदल्लि नीनु हेगॆ ताने वासिसुवॆ? अम्मा! नम्म मेलॆ करुणॆ तोरु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मानुत्सृज्य राज्यं च स्नुषा हीमा यशस्विनि।  
@@ -569,6 +686,11 @@ Abandoning ourselves, this kingdom, and this daughter-in-law of thine who is pos
 <details><summary>Ganguli</summary>
 
 Kunti, with tears in her eyes, heard these words of her son, but continued to proceed on her way.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ मगन आ बाष्पगद्गद मातन्नु केळुत्तलू कण्णीरुतुंबिद कुंतियु मुंदॆ सागुत्तले इद्दळु. आग अवळिगॆ भीमनु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -596,6 +718,11 @@ Kunti, with tears in her eyes, heard these words of her son, but continued to pr
 Then Bhima addressed her, saying,--'When, O Kunti, sovereignty has been won, and when the time has come for thee to enjoy that sovereignty thus acquired by thy children, when the duties of royalty await discharge by thee, whence has this desire got hold of thy mind?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कुंति! पुत्ररु जयिसिद ई राज्यवन्नु नीनु भोगिसबेकु. राजधर्मवन्नु पालिसुव कालवु ऒदगिरुवाग निनगॆ ऎल्लिंद ई बुद्धियु बंदितु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा राज्यमिदं कुन्ति भोक्तव्यं पुत्रनिर्जितम्।  
@@ -615,6 +742,11 @@ Then Bhima addressed her, saying,--'When, O Kunti, sovereignty has been won, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलु नम्मिंद नीनु एकॆ ई भूमिक्षयवन्नु माडिसिदॆ? याव कारणक्कागि नीनु नम्मन्नु परित्यजिसि वनक्कॆ होगलु इच्छिसिरुवॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -641,6 +773,11 @@ Then Bhima addressed her, saying,--'When, O Kunti, sovereignty has been won, and
 Why then didst thou cause us to exterminate the Earth? For what reason wouldst thou leave all and wish to take up thy abode in the woods? We were born in the woods. Why then didst thou bring us from the woods while we were children? Behold, the two sons of Madri are overwhelmed with sorrow and grief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वनवासवे निनगॆ इष्टवागिद्दिद्दरॆ बालकरागिद्द नम्मन्नू मत्तु दुःखशोकसमाविष्टरागिद्द माद्रीपुत्ररन्नू नीनु वनदिंद नगरक्कॆ एकॆ करॆदुकॊंडु बंदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वनाच्चापि किमानीता भवत्या बालका वयम्।  
@@ -660,6 +797,11 @@ Why then didst thou cause us to exterminate the Earth? For what reason wouldst t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+माता! यशस्विनी! प्रसन्नळागु! नीनु इंदु वनक्कॆ होगबेड! युधिष्ठिर मत्तु पार्थन बलदिंद गॆल्लल्पट्टिरुव ई संपत्तन्नु भोगिसु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -684,6 +826,11 @@ Why then didst thou cause us to exterminate the Earth? For what reason wouldst t
 <details><summary>Ganguli</summary>
 
 Relent, O mother, O thou of great fame, do not go into the woods now. Do thou enjoy that prosperity which acquired by might, has become Yudhishthira's today.' Firmly resolved to retire into the woods, Kunti disregarded these lamentations of her sons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वनवासद कुरितु दृढवागि निश्चयिसिद्द अवळु पुत्ररु बहुविधदल्लि विलपिसुत्तिद्दरू अवर मातिनंतॆ माडलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -711,6 +858,11 @@ Relent, O mother, O thou of great fame, do not go into the woods now. Do thou en
 Then Draupadi with a cheerless face, accompanied by Subhadra, followed her weeping mother-in-law who was journeying on from desire of going into the woods. Possessed of great wisdom and firmly resolved on retirement from the world, the blessed dame walked on, frequently looking at her weeping children. The Pandavas, with all their wives and servitors, continued to follow her.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वनवासक्कॆ होगुत्तिरुव अत्तॆय हिंदॆ विषण्णवदनळाद द्रौपदियू सुभद्रॆयॊडनॆ रोदिसुत्ता होगुत्तले इद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपदी चान्वयाच्छ्‌वश्रूं विषण्णवदना तदा।  
@@ -730,6 +882,11 @@ Then Draupadi with a cheerless face, accompanied by Subhadra, followed her weepi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रोदिसुत्तिद्द तन्न ऎल्ल मक्कळन्नू पुनः पुनः नोडुत्तिद्दरू आ महाप्राज्ञॆ कुंतियु वनवासद दृढनिश्चयवन्नु माडिदवळागि मुंदॆ मुंदॆ सागुत्तले इद्दळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -756,6 +913,11 @@ Then Draupadi with a cheerless face, accompanied by Subhadra, followed her weepi
 Restraining then her tears, she addressed her children in these words.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरादरो अंतःपुरद स्त्रीयरु मत्तु सेवकरॊंदिगॆ अवळन्नु हिंबालिसुत्तले इद्दरु. आग कुंतियु कण्णीरन्नु ऒरॆसिकॊळ्ळुत्ता मक्कळिगॆ ई मातुगळन्नाडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्वयुः पाण्डवास्तां तु सभृत्यान्तःपुरास्तथा।  
@@ -765,6 +927,11 @@ Restraining then her tears, she addressed her children in these words.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पाण्डव भी अपने सेवकों और अन्तःपुरकी स्त्रियोंके साथ उनके पीछे-पीछे जाने लगे। तब उन्होंने आँसू पोंछकर अपने पुत्रोंसे इस प्रकार कहा॥३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि आश्रमवासिकपर्वदल्लि आश्रमवासपर्वदल्लि कुंतीवनप्रस्थान ऎन्नुव इप्पत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

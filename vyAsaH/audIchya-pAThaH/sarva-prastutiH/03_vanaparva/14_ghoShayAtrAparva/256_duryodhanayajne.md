@@ -14,6 +14,11 @@ title_full = "256 दुर्योधनके यज्ञका आरम्
 
 दुर्योधनके यज्ञका आरम्भ एवं समाप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुःशासननु पांडवरिगॆ यज्ञद आमंत्रणवन्नु कळुहिसलु हदिमूरु वर्षगळु मुगियुववरॆगॆ तमगॆ बरलिक्कागुवुदिल्लवॆंदु युधिष्ठिरनू, नंतर दुर्योधननन्नु आहुति कॊडुव यज्ञक्कॆ बरुत्तेवॆंदु भीमनू हेळि कळुहिसुवुदु (1-16). दुर्योधनन वैष्णव यज्ञ समाप्ति (17-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "256 दुर्योधनके यज्ञका आरम्
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, "Then all the artisans, the principal counsellors, and the highly wise Vidura said unto Dhritarashtra's son, "All the preparations for the excellent sacrifice have been made, O king; and the time also hath come, O Bharata.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग ऎल्ल शिल्पिगळू अमात्य प्रवररू मत्तु महाप्राज्ञ विदुरनू धार्तराष्ट्रनिगॆ निवेदिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And the exceedingly precious golden plough hath been constructed.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! भारत! श्रेष्ठ क्रतुविगॆ ऎल्लवू सिद्धवागिवॆ मत्तु कालवू प्राप्तवागिदॆ. मत्तु चिन्नदिंद दिव्यवाद नेगिलन्नू निर्मिसियागिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सज्जं क्रतुवरं राजन् प्राप्तकालं च भारत।  
@@ -102,6 +117,11 @@ And the exceedingly precious golden plough hath been constructed.'
 Hearing this, O monarch, that best of kings, Dhritarashtra's son commanded that prime among sacrifices to be commenced.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! इदन्नु केळि नृपश्रेष्ठ नृप धार्तराष्ट्रनु आ राजक्रतुवन्नु प्रारंभिसलु आज्ञॆयन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा नृपश्रेष्ठो धार्तराष्ट्रो विशाम्पते।  
@@ -127,6 +147,11 @@ Hearing this, O monarch, that best of kings, Dhritarashtra's son commanded that 
 Then commenced that sacrifice sanctified by mantras, and abounding in edibles, and the son of Gandhari was duly initiated according to the ordinance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग बहु आहारगळिंद कूडिद्द, सुसंस्कृतवाद यज्ञवु प्रारंभगॊंडितु. गांधारिय मगनु यथाशास्त्रवागि यथाक्रमवागि दीक्षितगॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रववृते यज्ञः प्रभूतार्थः सुसंस्कृतः।  
@@ -150,6 +175,11 @@ Then commenced that sacrifice sanctified by mantras, and abounding in edibles, a
 <details><summary>Ganguli</summary>
 
 And Dhritarashtra, and the illustrious Vidura, and Bhishma, and Drona, and Kripa, and Karna, and the celebrated Gandhari experienced great delight. And, O foremost of kings, Duryodhana despatched swift messengers to invite the princes and the Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्र, विदुर, महायशस्विगळाद भीष्म, द्रोण, कृप, कर्ण मत्तु यशस्विनी गांधारियरु तुंबा संतोषगॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -183,6 +213,11 @@ And Dhritarashtra, and the illustrious Vidura, and Bhishma, and Drona, and Kripa
 And mounting fleet vehicles they went to the (respective) directions assigned to them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! राजर मत्तु ब्राह्मणर निमंत्रणक्कागि शीघ्रवागि होगुव दूतरन्नु कळुहिसलायितु. आ दूतरु तमगॆ हेळिद दिक्कुगळिगॆ त्वरित वाहनगळल्लि हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निमन्त्रणार्थं दूतांश्च प्रेषयामास शीघ्रगान्।  
@@ -206,6 +241,11 @@ And mounting fleet vehicles they went to the (respective) directions assigned to
 <details><summary>Ganguli</summary>
 
 Then to a certain messenger on the point of setting out, Dussasana said, 'Go thou speedily to the woods of Dwaita; and in that forest duly invite the Brahmanas and those wicked persons, the Pandavas.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग हॊरडुत्तिरुव ओर्व दूतनिगॆ दुःशासननु हेळिदनु: “शीघ्रवागि द्वैतवनक्कॆ होगि पापपुरुषराद पांडवरिगू आ महावनदल्लिरुव विप्ररिगू यथान्यायवागि निमंत्रणवन्नु नीडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -255,6 +295,11 @@ Then to a certain messenger on the point of setting out, Dussasana said, 'Go tho
 Thereupon, he repaired thither, and bowing down to all the Pandavas, said, 'Having acquired immense wealth by his native prowess, that best of kings and foremost of Kurus, Duryodhana, O monarch, is celebrating a sacrifice. Thither are going from various directions the kings and the Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु पांडवरु वासिसुवल्लिगॆ होगि अवरिगॆ नमस्करिसि हेळिदनु: “महाराज! कुरुनंदन नृपसत्तम दुर्योधननु तन्न वीर्यदिंद अमोघ संपत्तन्नु गळिसि यज्ञवन्नु नडॆसिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गत्वा पाण्डवान् सर्वानुवाचाभिप्रणम्य च।  
@@ -277,6 +322,11 @@ Thereupon, he repaired thither, and bowing down to all the Pandavas, said, 'Havi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लॆडॆयिंद राजरु मत्तु ब्राह्मणरु अल्लिगे होगुत्तिद्दारॆ. राजन्! नानादरो महात्म कौरवनिंद कळुहिसल्पट्टिद्देनॆ. आ राजा जनेश्वर धार्तराष्ट्रनु आमंत्रणवन्निट्टिद्दानॆ. आदुदरिंद राजन आ क्रतुवन्नु नोडुव मनस्सुमाडबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -311,6 +361,11 @@ Thereupon, he repaired thither, and bowing down to all the Pandavas, said, 'Havi
 O king, I have been sent by the high-souled Kaurava.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ दूतनु हेळिदुदन्नु केळि राजा युधिष्ठिरनु हेळिदनु: “नृपशार्दूल राजा सुयोधननु पूर्वजर कीर्तियन्नु हॆच्चिसुव मुख्य क्रतुवन्नु माडुत्तिरुवुदु ऒळ्ळॆयदे!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरो राजा तच्छ्रुत्वा दूतभाषितम् ॥ १२ ॥  
@@ -339,6 +394,11 @@ O king, I have been sent by the high-souled Kaurava.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नावु खंडितवागियू अल्लिगॆ बरबेकु. आदरॆ हदिमूरु वर्षगळु मुगियुववरॆगॆ ऒप्पंदवन्नु पालिसबेकागिरुवुदरिंद नावु हागॆ माडलारॆवु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,6 +429,13 @@ O king, I have been sent by the high-souled Kaurava.
 That king and lord of men, Dhritarashtra's son, invites you. It behoveth you, therefore, to witness the delightful sacrifice of that monarch.'
 
 "Hearing these words of the messenger, that tiger among kings, the royal Yudhishthira, said, 'By good luck it is that that enhancer of the glory of his ancestors, king Suyodhana is celebrating this best of sacrifices. We should certainly repair thither; but we cannot do now; for till (the completion of) the thirteenth year, we shall have to observe our vow.' Hearing this speech of Yudhishthira the just, Bhima said these words, 'Then will king Yudhishthira the just go thither, when he will cast him (Duryodhana) into the fire kindled by weapons. Do thou say unto Suyodhana. 'When after the expiration of the thirteenth year, that lord of men, the Pandava, will, in the sacrifice of battle, pour upon the Dhritarashtras, the clarified butter of his ire, then will I come!' But the other Pandavas, O king, did not say anything unpleasant.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मराजन आ मातन्नु केळि भीमनु हेळिदनु: “आग नृपति धर्मराज युधिष्ठिरनु होगि अवनन्नु अस्त्र-शस्त्रगळिंद उरिसिद अग्नियल्लि कॆडहुत्तानॆ.
+
+हदिमूरनॆय वर्षवु कॊनॆगॊळ्ळलु रणसत्रदल्लि नराधिप पांडवनु क्रोधद हविस्सागि धार्तराष्ट्ररन्नु हाकुत्तानॆ. आग नानु बरुत्तेनॆ ऎंदु सुयोधननिगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -410,6 +477,11 @@ That king and lord of men, Dhritarashtra's son, invites you. It behoveth you, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! उळिद पांडवरु यारू अप्रियवादुदन्नु हेळलिल्ल. दूतनू कूड नडॆदुदन्नु हागॆये धार्तराष्ट्रनिगॆ निवेदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शेषास्तु पाण्डवा राजन्‌ नैवोचुः किंचिदप्रियम्।  
@@ -429,6 +501,11 @@ That king and lord of men, Dhritarashtra's son, invites you. It behoveth you, th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग धार्तराष्ट्रन पुरक्कॆ नरश्रेष्ठरू, नाना जनपदेश्वररू, महाभाग ब्राह्मणरू बंदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,6 +530,11 @@ That king and lord of men, Dhritarashtra's son, invites you. It behoveth you, th
 <details><summary>Ganguli</summary>
 
 The messenger (on his return) related unto Dhritarashtra's son all as it had fallen out. Then there came to the city of Dhritarashtra many foremost of men, lords of various countries, and highly virtuous Brahmanas. And duly received in order according to the ordinance, those lords of men experienced great delight and were all well-pleased.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरेश्वर! अवरु यथाशास्त्रवागि, यथावर्णवागि, यथाक्रमवागि अर्चितरादरु मत्तु परम संतोषदिंद मुदितरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -480,6 +562,11 @@ The messenger (on his return) related unto Dhritarashtra's son all as it had fal
 And that foremost among monarchs--Dhritarashtra--surrounded by all the Kauravas, experienced the height of joy, and spake unto Vidura, saying, 'Do thou, O Kshatta, speedily so act that all persons in the sacrificial compound may be served with food, be refreshed and satisfied.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! धृतराष्ट्रनू कूड ऎल्ल कौरवरिंद सुत्तुवरॆयल्पट्टु महा हर्षितागि विदुरनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रोऽपि राजेन्द्र संवृतः सर्वकौरवैः।  
@@ -499,6 +586,11 @@ And that foremost among monarchs--Dhritarashtra--surrounded by all the Kauravas,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“क्षत्त! बेगने यज्ञसदनदल्लिरुव ऎल्लरू सुखिगळागि आहार पानीयगळिंद तृप्तरागुवंतॆ नोडिको!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,6 +615,11 @@ And that foremost among monarchs--Dhritarashtra--surrounded by all the Kauravas,
 <details><summary>Ganguli</summary>
 
 Thereupon, O represser of foes, assenting to that order, the learned Vidura versed in morality, cheerfully entertained all the orders in proper measure with meat and beverages to eat and drink, and fragrant garland and various kinds of attire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! आज्ञॆयंतॆ विद्वान् विदुरनु ऎल्ल वर्णदवरन्नू धर्मवत्तागि भक्ष्य, भोजन, पानीय, मालॆ सुगंधगळिंद पूजिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -566,6 +663,11 @@ Thereupon, O represser of foes, assenting to that order, the learned Vidura vers
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संतोषदिंद वासिसलु विविध कट्टडगळन्नु निर्मिसिदरु. वीर राजेंद्रनु यथाशास्त्रवागि यथाक्रमवागि अवभृतवन्नु माडि, विविध संपत्तन्नु दानवन्नित्तु संतविसि सहस्रारु नृपरन्नू ब्राह्मणरन्नू कळुहिसिकॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वा ह्यावसथान् वीरो यथाशास्त्रं यथाक्रमम्।  
@@ -598,6 +700,11 @@ Thereupon, O represser of foes, assenting to that order, the learned Vidura vers
 And having constructed pavilions (for their accommodation), that hero and foremost of kings, duly entertained the princes and the Brahmanas by thousands, and also bestowing upon them wealth of various kinds, bade them farewell. And having dismissed all the kings, he entered Hastinapura, surrounded by his brothers, and in company with Karna and Suvala's son."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपरन्नु कळुहिसिकॊट्टु सहोदररिंद सुत्तुवरॆयल्पट्टु अवनु कर्ण-सौबलरॊंदिगॆ हस्तिनापुरवन्नु प्रवेशिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विसृज्य च नृपान् सर्वान् भ्रातृभिः परिवारितः ॥ २६ ॥  
@@ -607,6 +714,11 @@ And having constructed pavilions (for their accommodation), that hero and foremo
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार सब राजाओंको विदा देकर भाइयोंसे घिरे हुए दुर्योधनने कर्ण और शकुनिके साथ हस्तिनापुरमें प्रवेश किया॥२६-२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि घोषयात्रा पर्वदल्लि दुर्योधनयज्ञदल्लि इन्नूरानल्वत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

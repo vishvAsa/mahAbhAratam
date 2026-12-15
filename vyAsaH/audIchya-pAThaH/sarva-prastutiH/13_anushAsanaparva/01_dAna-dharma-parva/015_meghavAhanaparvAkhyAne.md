@@ -14,6 +14,11 @@ title_full = "015 शिव और पार्वतीका श्रीक�
 
 शिव और पार्वतीका श्रीकृष्णको वरदान और उपमन्युके द्वारा महादेवजीकी महिमा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शिव-पार्वतियरु कृष्णनिगॆ वरगळन्नित्तु अंतर्धानरादुदु (1-10). उपमन्युवु कृष्णनिगॆ तंडिकृत शिवस्तोत्रवन्नु हेळिदुदु (11-67). शिवनिंद तंडि मुनिगॆ वरदान; उपमन्युवु तंडियु हेळिद शिवनामगळन्नु कृष्णनिगॆ हेळलु प्रारंभिसिदुदु (68-75).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "015 शिव और पार्वतीका श्रीक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णनु हेळिदनु: “बळिक नानु नियतनागि नॆत्तियन्नु तग्गिसि आ तेजराशिगॆ नमस्करिसि परमहर्षितनागि भगवंतनिगॆ हेळिदॆनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -62,6 +72,11 @@ _श्रीकृष्ण कहते हैं—_ भारत! तदन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“धर्मदल्लि दृढत्ववन्नू, युद्धदल्लि शत्रुनाशवन्नू, श्रेष्ठवाद यशस्सु, परम बल, योगबल, सर्वरिगू प्रियनागिरुविकॆ, निन्न संन्निकर्षतॆ, मत्तु नूरारु सुतरु – इवुगळन्नु निन्निंद केळुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +122,13 @@ _श्रीकृष्ण कहते हैं—_ भारत! तदन�
 "The blessed Krishna said, 'Bowing my head with great joy unto that mass of energy and effulgence, I said these words unto the great Deity, with a heart filled with gladness,--Firmness in virtue, the slaughter of foes in battle, the highest fame, the greatest might, devotion to Yoga, thy adjacence, and hundreds upon hundreds of children, these are the boons I solicit of thee,--So be it,--said Sankara repeating the words I had uttered. After this, the mother of the universe, the upholders of all things, who cleanses, all things, viz., the spouse of Sarva, that vast receptacle of penances said with a restrained soul these words unto me,--'The puissant Mahadeva has granted thee, O sinless one, a son who shall be named Samva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु हेळिदुदक्कॆ “हागॆये आगलि” ऎंदु शंकरनु हेळिदनु.
+
+आग जगन्मातॆ, जगद्धरणी, सर्वपावनी, तापसर निधि, शर्वाणि उमॆयु एकाग्रळागि ननगॆ हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमस्त्विति तद्‌वाक्यं मयोक्तः प्राह शङ्करः।  
@@ -141,6 +163,11 @@ _श्रीकृष्ण कहते हैं—_ भारत! तदन�
 Do thou take from me also eight boons which thou choosest. I shall certainly grant them to thee.--Bowing unto her with a bend of my head, I said unto her, O son of Pandu,--I solicit from thee non-anger against the Brahmanas, grace of my father, a hundred sons, the highest enjoyments, love for my family, the grace of my mother, the attainment of tranquillity and peace, and cleverness in every act!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अनघ! भगवंतनु निनगॆ सांबनॆंब हॆसरिन पुत्रनन्नु नीडिद्दानॆ. नन्निंदलू निनगिष्टवाद ऎंटु वरगळन्नु केळु. निनगॆ कॊडुत्तेनॆ.” पांडुनंदन! अवळिगॆ शिरसा नमस्करिसि नानु हेळिदॆनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्तोऽप्यष्टौ वरानिष्टान् गृहाण त्वं ददामि ते।  
@@ -162,6 +189,11 @@ Do thou take from me also eight boons which thou choosest. I shall certainly gra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“द्विजरल्लि अकोप, तंदॆय प्रसाद, नूरु मक्कळु, परम उपभोग, कुलदल्लि प्रीति, मातॆय प्रसाद, मनःशांति मत्तु दक्षतॆ इवुगळन्नु बेडिकॊळ्ळुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +237,13 @@ Do thou take from me also eight boons which thou choosest. I shall certainly gra
 <details><summary>Ganguli</summary>
 
 "Uma said, 'It shall be even so, O thou that art possessed of prowess and puissance equal to that of a celestial. I never say what is untrue. Thou shalt have sixteen thousand wives. Thy love for them and theirs also for thee shall be unlimited.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवियु हेळिदळु: “अमरप्रभाव! इदु हीगॆये आगुत्तदॆ. नानु सुळ्ळन्नु ऎंदू हेळिल्ल. निनगॆ हदिनारु साविर भार्यॆयरागुत्तारॆ. नीनु अवरॊंदिगॆ अक्षय प्रीतियन्नु पडॆयुत्तीयॆ.
+
+बांधवरु निन्नन्नु बहळवागि प्रीतिसुत्तारॆ. निनगॆ कमनीय रूपवन्नु नीडुत्तेनॆ. नित्यवू निन्न मनॆयल्लि एळु साविर अतिथिगळु भोजन माडुत्तारॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -256,6 +295,11 @@ From all thy kinsmen also, thou shalt receive the highest affection. Thy body to
 "Vasudeva continued, 'Having thus granted me boons both the god and the goddess, O Bharata, disappeared there and then with their Ganas, O elder brother of Bhima. All those wonderful facts I related fully, O best of kings, to that Brahmana of great energy, viz., Upamanyu (from whom I had obtained the Diksha before adoring Mahadeva). Bowing down unto the great God, Upamanyu said these words to me.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “भारत! भीमपूर्वज! हीगॆ ननगॆ वरगळन्नित्तु देव मत्तु देवियरु गणगळॊंदिगॆ क्षणदल्लिये अंतर्धानरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं दत्त्वा वरान् देवो मम देवी च भारत।  
@@ -276,6 +320,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौरवोत्तम! ई अत्यद्भुतवॆल्लवन्नू नानु अतितेजस्वि ब्राह्मण उपमन्युविगॆ संपूर्णवागि वरदिमाडिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -313,6 +362,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ भ�
 <details><summary>Ganguli</summary>
 
 "Upamanyu said, 'There is no deity like Sarva. There is no end or refuge like Sarva. There is none that can give so many or such high boons. There is none that equal him in battle.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ सुव्रतनु देवदेवनिगॆ नमस्करिसि हेळिदनु: “शर्वन समनाद दानियिल्ल. रणदल्लि शर्वन समनादवरिल्ल. शर्वसमनाद देवनिल्ल. शर्वसमनाद गतियिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

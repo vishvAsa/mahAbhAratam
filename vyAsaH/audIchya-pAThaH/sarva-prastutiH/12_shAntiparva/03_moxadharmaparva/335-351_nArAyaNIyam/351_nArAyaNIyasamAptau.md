@@ -14,6 +14,11 @@ title_full = "351 ब्रह्मा और रुद्रके संव�
 
 ब्रह्मा और रुद्रके संवादमें नारायणकी महिमाका विशेषरूपसे वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्रह्मनु रुद्रनिगॆ पुरुषनन्नु वर्णिसुवुदु (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ Janamejaya said, "O regenerate one, are there many Purushas or is there only one
 Vaisampayana said, In the speculations of the Sankhya and the Yoga systems many Purushas have been spoken of, O jewel of Kuru's race. Those that follow these systems do not accept that there is but one Purusha in the universe. In the same manner in which the many Purushas are said to have one origin in the Supreme Purusha, it may be said that this entire universe is identical with that one Purusha of superior attributes. I shall explain this now, after bowing to my preceptor Vyasa, that foremost of Rishis, who is conversant with the soul, endued with penances, self-restrained, and worthy of reverent worship. This speculation on Purusha, O king, occurs in all the Vedas. It is well known to be identical with Rita and Truth. The foremost of Rishis, viz., Vyasa, has thought upon it. Having occupied themselves with reflection on what is called Adhyatma, diverse Rishis, O king, having Kapila for their first, have declared their opinions on the topic both generally and particularly. Through the grace of Vyasa of immeasurable energy, I shall expound to thee what Vyasa has said in brief on this question of the Oneness of Purusha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “पुत्र! ई विराट् पुरुषनु हेगॆ शाश्वतनु, अव्ययनु, अक्षयनु, अप्रमेयनु मत्तु सर्वगनु ऎन्नुवुदन्नु हेळुत्तेनॆ केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु पुत्र यथा ह्येष पुरुषः शाश्वतोऽव्ययः।  
@@ -55,6 +65,11 @@ _ब्रह्माजीने कहा—_ बेटा! यह विर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्तम! नीनागली अथवा नानागली अवनन्नु नोडलु शक्यरिल्ल. एकॆंदरॆ आ सगुण-निर्गुण विश्वनन्नु ज्ञानदिंद मात्र नोडबहुदॆंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -82,6 +97,11 @@ _ब्रह्माजीने कहा—_ बेटा! यह विर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अशरीरियागिद्दरू अवनु सर्व शरीरगळल्लियू नित्यवू वासिसुत्तिरुत्तानॆ. शरीरगळल्लि वासिसुत्तिद्दरू शरीरगळु माडुव कर्मगळिंद लिप्तनागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशरीरः शरीरेषु सर्वेषु निवसत्यसौ।  
@@ -101,6 +121,11 @@ _ब्रह्माजीने कहा—_ बेटा! यह विर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न मत्तु निन्न हागू देहिगळॆंब संज्ञॆयन्नु हॊंदिरुव अन्यर अंतरात्मनु इवनु. ऎल्लवक्कू साक्षीभूतनु इवनु. आदरॆ इवनु यारिंदलू यावागलू ग्रहिसल्पडतक्कवनल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -127,6 +152,13 @@ _ब्रह्माजीने कहा—_ बेटा! यह विर�
 In this connection is cited the old narrative of the discourse between Brahma, O king, and the Three-eyed Mahadeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ ऎल्लॆल्लियू शिरस्सुगळु. ऎल्लॆल्लियू भुजगळु. ऎल्लॆल्लियू पादगळु, कण्णुगळु मत्तु मूगुगळिवॆ. अवनु ऒब्बने ऎल्ल क्षेत्रगळल्लि यथेच्छवागि यथासुखवागि संचरिसुत्तिरुत्तानॆ[^bmr_12_339_339_1].
+
+[^bmr_12_339_339_1]: विश्वतश्चक्षुरुत विश्वतो मुखो विश्वतो हस्त उत विश्वतस्पात् ऎंब वेदवाक्यविदॆ. (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वमूर्धा विश्वभुजो विश्वपादाक्षिनासिकः ।  
@@ -146,6 +178,11 @@ In this connection is cited the old narrative of the discourse between Brahma, O
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शरीरगळे क्षेत्रगळु. शुभाशुभ कर्मगळे बीजगळु. इवॆरडन्नू आ योगात्मनु तिळिदिरुवुदरिंद अवनन्नु क्षेत्रज्ञ ऎंदु करॆयुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +211,11 @@ In this connection is cited the old narrative of the discourse between Brahma, O
 In the midst of the Ocean of milk, there is a very high mountain of great effulgence like that of gold, known, O monarch, by the name of Vaijayanta.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु जीविगळन्नु यावरीतियल्लि प्रवेशिसुत्तानॆ मत्तु याव रीतियल्लि हॊरबरुत्तानॆ ऎन्नुवुदु तिळियदु. यथाक्रमवागि सांख्य मत्तु योगगळ विधियिंद अवन गतिय कुरितु योचिसुत्तिद्दरू अवन उत्तम गतियन्नु तिळियदवनागिद्देनॆ. आदरू आ सनातन पुरुषन कुरितु ननगॆ तिळिदिरुवुदन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नागतिर्न गतिस्तस्य ज्ञेया भूतेषु केनचित्।  
@@ -195,6 +237,11 @@ In the midst of the Ocean of milk, there is a very high mountain of great effulg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनल्लि एकत्ववू महत्त्ववू इदॆ. आदुदरिंद अवनन्नु एकमात्रपुरुषनॆंदु हेळुत्तारॆ. सनातननाद अवनॊब्बनन्ने महापुरुष शब्ददिंद संबोधिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +272,11 @@ In the midst of the Ocean of milk, there is a very high mountain of great effulg
 Repairing thither all alone, from his own abode of great splendour and felicity, the illustrious deity Brahma used very often to pass his time, engaged in thinking on the course of Adhyatma. While the four-faced Brahma of great intelligence was seated there, his son Mahadeva, who had sprung from his forehead encountered him one day in course of his wanderings through the universe. In days of yore, the Three-eyed Siva endued with puissance and high Yoga, while proceeding along the sky, beheld Brahma seated on that mountain and, therefore, dropped down quickly on its top. With a cheerful heart he presented him before his progenitor and worshipped his feet. Beholding Mahadeva prostrated at his feet, Brahma took him up with his left hand. Having thus raised Mahadeva up, Brahma, that puissant and one Lord of all creatures, then addressed his son, whom he met after a long time, in these words.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒब्बने अग्नियु अनेकरूपगळिंद प्रज्वलिसुत्तानॆ. ऒब्बने सूर्यनु अनेक प्रकाशगळिगॆ योनि. ऒब्बने वायुवु लोकगळल्लि अनेक प्रकारगळल्लि बीसुत्तानॆ. समुद्रवु हलवु रूपद नीरुगळिगॆ उत्पत्तिस्थानवागिदॆ. हागॆये ऒब्बने पुरुषनु निर्गुणनू, विश्वरूपनू आगिद्दानॆ. निर्गुणनाद अवनन्नु गुणयुक्तवाद ऎल्लवू लयहॊंदुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एको हुताशो बहुधा समिध्यते  
@@ -248,6 +300,11 @@ Repairing thither all alone, from his own abode of great splendour and felicity,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गुणमयवाद सर्ववन्नू त्यजिसि, शुभाशुभकर्मगळन्नु त्यजिसि सत्य-सुळ्ळुगळॆरडन्नू त्यजिसि साधकनु निर्गुणनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +337,13 @@ Repairing thither all alone, from his own abode of great splendour and felicity,
 "Rudra said, 'O illustrious one, through thy grace, all is well with my penances and Vedic studies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अचिंत्यनागिद्दरू अवन नाल्कु सूक्ष्मभावगळन्नु[^bmr_12_339_339_2] तिळिदुकॊंडु नडॆयुव यतियु आ प्रभु पुरुषनन्नु हॊंदुत्तानॆ.
+
+[^bmr_12_339_339_2]: वासुदेव, संकर्षण, प्रद्युम्न मत्तु अनिरुद्ध ऎंब नाल्कु व्यूहगळु. (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अचिन्त्यं चापि तं ज्ञात्वा भावसूक्ष्मं चतुष्टयम्।  
@@ -299,6 +363,11 @@ Repairing thither all alone, from his own abode of great splendour and felicity,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ कॆलवु पंडितरु परमात्मनु नाल्कु व्यूहगळुळ्ळवनु ऎंदु तिळियुत्तारॆ. मत्तॆ कॆलवु आध्यात्मचिंतकरु अवनु एकात्मनु मत्तु तमगू आत्मभूतनागिरुवनु ऎंदु तिळियुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -323,6 +392,11 @@ Repairing thither all alone, from his own abode of great splendour and felicity,
 <details><summary>Ganguli</summary>
 
 It is all right, again, with the universe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि परमात्मनु नित्य मत्तु निर्गुणनॆंदु हेळल्पट्टिद्दानॆ. अवने नारायण. तिळियबेकाद सर्वात्मा पुरुष. तावरॆय ऎलॆयु नीरिगॆ अंटिकॊळ्ळदिरुवंतॆ अवनु शुभाशुभ कर्मफलगळिगॆ अंटिकॊंडिरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -376,6 +450,13 @@ I saw thy illustrious self a long while ago in thy own home of felicity and effu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कर्मगळिगॆ अंटिकॊंडिरुववनु हुट्टु-सावु मुंताद बंधनगळिगॆ ईडागुत्तानॆ. अंथवनु हदिनेळु राशिगळिंद[^bmr_12_339_339_3] युक्तनागिरुत्तानॆ. हीगॆ पुरुषन कुरितु यथाक्रमवागि बहुविधवागि हेळिद्देनॆ.
+
+[^bmr_12_339_339_3]: ऐदु ज्ञानेंद्रियगळु, ऐदु कर्मेंद्रियगळु, ऐदु महाभूतगळु, बुद्धि मत्तु मनस्सु – इवे हदिनेळु राशिगळु. (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सप्तदशकेनापि राशिना युज्यते च सः।  
@@ -401,6 +482,11 @@ I saw thy illustrious self a long while ago in thy own home of felicity and effu
 <details><summary>Ganguli</summary>
 
 I am coming thence to this mountain that is now the abode of thy feet.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संपूर्णवाद लोकतंत्रक्कॆ आश्रयस्थाननागिरुव अवने तिळियल्पडुव परम तत्त्ववू, बोधिसल्पडुववनू, बोधिसुववनू, मननशीलनू, मननमाडबेकादवनू आगिद्दानॆ. भोजिसुववनू बोजिसुव आहारवू अवने आगिद्दानॆ. आघ्राणिसुववनू, गंधवू अवने आगिद्दानॆ. स्पर्शिसुववनू स्पर्शिसुव वस्तुवू अवने आगिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -436,6 +522,13 @@ Great is the curiosity excited in my mind by this withdrawal of thyself into suc
 "Brahma said, 'This foremost of mountains, called Vaijayanta, is always my residence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नोडुववनू नोडुव दृश्यनू अवने. केळुववनू केळुव शब्दवू अवने आगिद्दानॆ. तिळियुववनू तिळियल्पडुववनू अवने. अवनु सगुण मत्तु निर्गुणनु कूड. यावुदन्नु प्रधान तत्त्ववॆंदु हेळुत्तारो अदु नित्यवू, शाश्वतवू, अविनाशियू, गुणसाम्यवू आगिदॆ. [^bmr_12_339_339_4]
+
+[^bmr_12_339_339_4]: यद्वै प्रोक्तं तात सम्यक्प्रधानं।   (भारतदर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रष्टा द्रष्टव्यं श्राविता श्रवणीयं  
@@ -466,6 +559,11 @@ Great is the curiosity excited in my mind by this withdrawal of thyself into suc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनिगिंतलू (ननगिंतलू) मॊदले हुट्टिद मूलकारण अथवा मूलप्रकृतियन्नु विप्ररु अनिरुद्ध ऎंदु करॆयुत्तारॆ. लोकगळल्लि याव आशीर्युक्त साधु वैदिक कर्मगळिवॆयो अवॆल्लवू अवनवे ऎंदु भाविसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद् वै सूते धातुराद्यं विधानं  
@@ -489,6 +587,11 @@ Great is the curiosity excited in my mind by this withdrawal of thyself into suc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु, मुनिगळु, साधुगळु मत्तु दांतरु ऎल्लरू मॊदलु यज्ञभागगळिंद अवनन्ने यजिसिदरु. प्रजॆगळ ईश आद्यनाद नानु ब्रह्मनू अवनिंदले हुट्टिद्देनॆ. नन्निंद नीनु हुट्टिरुवॆ. पुत्र! नन्निंद ई स्थावर-जंगमगळ जगत्तू मत्तु रहस्यगळॊंदिगॆ सर्व वेदगळू हुट्टिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -547,6 +650,11 @@ Here, with concentrated mind, I meditate on the one universal Purusha of infinit
 "Brahma said, 'O son, many are those Purushas of whom thou speakest. The one Purusha, however, of whom I am thinking, transcends all Purushas and is invisible. The many Purushas that exist in the universe have that one Purusha as their basis; and since that one Purushas is said to be the source whence all the innumerable Purushas have sprung, hence all the latter, if they succeed in divesting themselves of attributes, become competent to enter into that one Purusha who is identified with the universe, who is supreme, who is the foremost of the foremost, who is eternal, and who is himself divested of and is above all attributes."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नाल्कु रूपगळल्लि विभागिसल्पट्टिरुव आ पुरुषनु हेगॆ इच्छिसुवनो हागॆ आटवाडुत्तानॆ. हीगॆ भगवंतनु तन्नदे ज्ञानदिंद तिळियल्पडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्विभक्तः पुरुषः स क्रीडति यथेच्छति।  
@@ -567,6 +675,11 @@ Here, with concentrated mind, I meditate on the one universal Purusha of infinit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र! निन्न प्रश्नॆगॆ अनुगुणवागि नानु यथावत्तागि उत्तरिसिद्देनॆ. सांख्यज्ञान मत्तु योगगळु वर्णिसिरुवंतॆ पंचरात्रदल्लियू भगवंतन हिरिमॆयु वर्णिसल्पट्टिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते कथितं पुत्र यथावदनुपृच्छतः।  
@@ -576,6 +689,11 @@ Here, with concentrated mind, I meditate on the one universal Purusha of infinit
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पुत्र! तुम्हारे प्रश्नके अनुसार मैंने यथावत्‌रूपसे ये सब बातें बतायी हैं। सांख्य और योगमें इस विषयका यथार्थरूपसे वर्णन किया गया है॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि नारायणीयसमाप्ति ऎन्नुव मुन्नूरामूवत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

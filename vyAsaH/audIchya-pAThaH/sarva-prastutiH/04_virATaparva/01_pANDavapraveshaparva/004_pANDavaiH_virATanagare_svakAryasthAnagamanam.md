@@ -28,6 +28,11 @@ title_full = "004 धौम्यका पाण्डवोंको राज
 
 धौम्यका पाण्डवोंको राजाके यहाँ रहनेका ढंग बताना और सबका अपने-अपने अभीष्ट स्थानोंको जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राजन अरमनॆयल्लि/आस्थानदल्लि सामान्यनागि हेगिरबेकागुत्तदॆ ऎंदु धौम्यनु पांडवरिगॆ उपदेशिसुवुदु (1-44). अग्निकार्यवन्नु माडि ब्राह्मणरन्नु नमस्करिसि पांडवरु हॊरटिद्दिदु (45-49).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -46,6 +51,11 @@ title_full = "004 धौम्यका पाण्डवोंको राज
 <details><summary>Ganguli</summary>
 
 Yudhishthira said, "Ye have already said what offices ye will respectively perform. I also, according to the measure of my sense, have said what office I will perform.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “नीवु हेळिद कॆलसगळन्ने माडि. ननगॆ कूड आलोचिसिद ई विनिश्चयवु हिडिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -80,6 +90,13 @@ _युधिष्ठिर बोले—_ विराटके यहाँ
 Let our priest, accompanied by charioteers and cooks, repair to the abode of Drupada, and there maintain our Agnihotra fires. And let Indrasena and the others, taking with then the empty cars, speedily proceeded to Dwaravati. Even this is my wish.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई नम्म पुरोहितनु अडुगॆयवरॊडनॆ द्रुपदन अरमनॆयन्नु सेरि अग्निहोत्रगळन्नु रक्षिसलि.
+
+इंद्रसेनमॊदलादवरु बरिदाद रथगळन्नु तॆगॆदुकॊंडु शीघ्रवे द्वारवतिगॆ होगलि ऎंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरोहितोऽयमस्माकमग्निहोत्राणि रक्षतु ।  
@@ -112,6 +129,11 @@ Let our priest, accompanied by charioteers and cooks, repair to the abode of Dru
 And let all these maid-servants of Draupadi go to the Panchalas, with our charioteers and cooks.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौपदिय सर्व स्त्री परिचारिकॆयरू सह अडुगॆयवरॊंदिगॆ पांचालक्के होगलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमाश्च नार्यो द्रौपद्याः सर्वाश्च परिचारिकाः।  
@@ -141,6 +163,11 @@ And let all these maid-servants of Draupadi go to the Panchalas, with our chario
 <details><summary>Ganguli</summary>
 
 And let all of them say,--We do not know where the Pandavas have gone leaving us at the lake of Dwaitavana."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरू कूड पांडवरु ऎल्लिद्दारॆंदु नमगॆ गॊत्तिल्ल. अवरॆल्लरू नम्मन्नु तॊरॆदु द्वैतवनदिंद हॊरटु होदरु ऎंदु हेळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -239,6 +266,11 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धौम्यनु हेळिदनु: “तिळिदिद्दरू स्नेहितरु प्रीतियिंद हेळुत्तारॆ. हागॆ नानु कूड हेतुमात्रवागि हेळुत्तेनॆ. तिळिदुकॊळ्ळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदिते चापि वक्तव्यं सुहृद्भिरनुरागतः।  
@@ -265,6 +297,11 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजपुत्ररे! अरमनॆय सेवकनादवनु अरमनॆयल्लिद्दुकॊंडु विपत्तिगीडागदंतॆ हेगॆ नडॆदुकॊळ्ळबेकु ऎन्नुवुदन्नु निमगॆ हेळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -307,6 +344,11 @@ _धौम्यजी बोले—_ पाण्डवो! ब्राह�
 Even this is subservient to the eternal interests of virtue, pleasure, and profit. I shall, therefore speak to you something. Mark ye. To dwell with a king is, alas, difficult. I shall tell you, ye princes, how ye may reside in the royal household, avoiding every fault. Ye Kauravas, honourably or otherwise, ye will have to pass this year in the king's palace, undiscovered by those that know you.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुमनार्ह कौरवरे! नीवु बल्लवरिगॆ अज्ञातरागि राजगृहदल्लि ऒंदु वर्ष वास माडुवुदु कष्टवे सरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमानितैर्मानितैर्वा अज्ञातैः परिवत्सरम् ।  
@@ -332,6 +374,11 @@ Even this is subservient to the eternal interests of virtue, pleasure, and profi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बागिलल्लि अप्पणॆपडॆदु होगबेकु. राजनल्लि विश्वासविडबारदु. बेरॆयवरु बयसद आसनवन्ने बयसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -376,6 +423,11 @@ Even this is subservient to the eternal interests of virtue, pleasure, and profi
 Then in the fourteenth year, ye will live happy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ सम्मतनॆंदु तिळिदु अवन वाहनवन्नागली, हासिगॆयन्नागली, पीठवन्नागली, गजवन्नागली, रथवन्नागली एरदिरुववनु राजन अरमनॆयल्लि वासिसबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो न यानं न पर्यङ्कं न पीठं न गजं रथम्।  
@@ -413,6 +465,11 @@ O son of Pandu, in this world, that cherisher and protector of all beings, the k
 He who doth not, regarding himself to be a favourite, occupy (the king's) car, or coach, or seat, or vehicle, or elephant, is alone worthy of dwelling in a royal household. He that sits not upon a seat the occupation of which is calculated raise alarm in the minds of malicious people, is alone worthy of dwelling in a royal household. No one should, unasked offer counsel (to a king). Paying homage in season unto the king, one should silently and respectfully sit beside the king, for kings take umbrage at babblers, and disgrace laying counsellors. A wise person should not contact friendship with the king's wife, nor with the inmates of the inner apartments, nor with those that are objects of royal displeasure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मत्तु ऎल्लि कुळितुकॊंडरॆ दुष्टचारिगळु संशयपडुत्तारो अल्लि कुळितुकॊळ्ळदे इरुववनु राजवसतियल्लि वासिसबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र यत्रैनमासीनं शङ्केरन् दुष्टचारिणः।  
@@ -437,6 +494,11 @@ He who doth not, regarding himself to be a favourite, occupy (the king's) car, o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+केळदे राजनिगॆ उपदेशवन्नु नीडबारदु. कालोचितवागि गौरविसुत्ता, सुम्मने अवन सेवॆ माडुत्तिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -468,6 +530,11 @@ He who doth not, regarding himself to be a favourite, occupy (the king's) car, o
 One about the king should do even the most unimportant acts and with the king's knowledge.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुळ्ळुहेळुव जनरन्नु राजरु सहिसुवुदिल्ल. हागॆये सुळ्ळुहेळुव मंत्रिगळन्नु अवरु अवमानिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असूयन्ति हि राजानो जनाननृतवादिनः।  
@@ -492,6 +559,11 @@ One about the king should do even the most unimportant acts and with the king's 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्राज्ञरु यावकारणक्कू इवर पत्नियरॊंदिगागली अंतःपुरद जनरॊडनॆयागली, द्वेषिगळॊडनॆयागली, अहितरॊडनॆयागली मैत्रियन्नु माडुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -530,6 +602,11 @@ One about the king should do even the most unimportant acts and with the king's 
 <details><summary>Ganguli</summary>
 
 Behaving thus with a sovereign, one doth not come by harm.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अत्यंत हगुराद कॆलसवन्नू कूड अवनिगॆ तिळियुवंतॆये माडबेकु. राजनॊडनॆ हीगॆ नडॆदुकॊळ्ळुववनिगॆ यावागलू हानियुंटागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -619,6 +696,11 @@ Kings should be served with regardful care, even as Agni and other god; and he t
 After carefully deliberating on all things, a person should set forth before the king those topics that are both profitable and pleasant; but should a subject be profitable without being pleasant, he should still communicate it, despite its disagreeableness. It behoveth a man to be well-disposed towards the king in all his interests, and not to indulge in speech that is alike unpleasant and profitless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नि देवनंतॆ अवनन्नु यत्नपूर्वकवागि उपचरिसबेकागुत्तदॆ. निस्संशयवागियू अवनु हुसि उपचारमाडुववनन्नु हिंसिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्नाच्चोपचरेदेनमग्निवद् देववत् त्विह ।  
@@ -649,6 +731,11 @@ After carefully deliberating on all things, a person should set forth before the
 Always thinking--I am not liked by the king--one should banish negligence, and be intent on bringing about what is agreeable and advantageous to him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒडॆयनु एनन्नु विधिसुत्तानो अदन्ने अनुसरिसबेकु. प्रमाद, अवहेळनॆ मत्तु कोपवन्नु बिट्टुबिडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद् यद् भर्तानुयुञ्जीत तत् तदेवानुवर्तयेत्।  
@@ -674,6 +761,11 @@ Always thinking--I am not liked by the king--one should banish negligence, and b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+समर्थनॆ नीडबेकागि बंदागलॆल्ला हित मत्तु प्रियवादुदन्ने प्रतिपादिसबेकु. अदरल्लू प्रियवादुदक्किंत हितवादुदन्नु हेळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समर्थनासु सर्वासु हितं च प्रियमेव च।  
@@ -698,6 +790,11 @@ Always thinking--I am not liked by the king--one should banish negligence, and b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल विषयगळल्लियू मातुकथॆगळल्लियू अनुकूलकरनागिरबेकु. अप्रियवू अहितवू आगिद्दुदन्नु हेळबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -729,6 +826,11 @@ Always thinking--I am not liked by the king--one should banish negligence, and b
 He that swerveth not from his place, he that is not friendly to those that are hostile to the king, he that striveth not to do wrong to the king, is alone worthy to dwell in a royal household.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पंडितनादवनु नानु इवनिगॆ प्रियनादवनल्ल ऎंदु तिळिदुकॊंडे सेविसुत्तानॆ. अप्रमत्तनागिद्दुकॊंडु संयमदिंद हितवन्नू प्रियवन्नू उंटुमाडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहमस्य प्रियोऽस्मीति मत्वा सेवेत पण्डितः।  
@@ -753,6 +855,11 @@ He that swerveth not from his place, he that is not friendly to those that are h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ इष्टवल्लद्दन्नु माडकूडदु. अहितरादवरॊडनॆ इरकूडदु. स्वस्थानदिंद कदलबारदु. अंथवनु राजवसतियल्लि वासिसबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -782,6 +889,11 @@ He that swerveth not from his place, he that is not friendly to those that are h
 <details><summary>Ganguli</summary>
 
 A learned man should sit either on the king's right or the left; he should not sit behind him for that is the place appointed for armed guards, and to sit before him is always interdicted.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पंडितनु राजन पक्क ऎडगडॆ अथवा बलगडॆ कुळितुकॊळ्ळुबेकु. शस्त्रधारि रक्षकर स्थानवु हिंदुगडॆ. ऎदुरुगडॆय ऎत्तरद आसनवु ऎंदू निषिद्धवादुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -814,6 +926,11 @@ A learned man should sit either on the king's right or the left; he should not s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संदर्शनद समयदल्लि अति दॊड्ड मातुगळन्नु आडबारदु. इदु अत्यंत दरिद्र मत्तु कॆळस्थानक्कॆ कारणवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -848,6 +965,11 @@ A learned man should sit either on the king's right or the left; he should not s
 <details><summary>Ganguli</summary>
 
 Let none, when the king is engaged in doing anything (in respect of his servants) come forward pressing himself zealously before others, for even if the aggrieved be very poor, such conduct would still be inexcusable.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनाडिद सुळ्ळन्नु जनरमुंदॆ प्रकटिसबारदु. राजनु सैरिसद व्यक्तियॊडनॆ मातनाडकूडदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -905,6 +1027,11 @@ It behoveth no man to reveal to others any lie the king may have told inasmuch a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नानु शूर, बुद्धिवंत ऎंदु अहंकार पडबारदु. राजनिगॆ मॆच्चिगॆयागुवंतॆ नडॆदुकॊळ्ळुववनु सुखियू भोगवंतनू आगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूरोऽस्मीति न दृप्तः स्याद् बुद्धिमानिति वा पुनः।  
@@ -935,6 +1062,11 @@ It behoveth no man to reveal to others any lie the king may have told inasmuch a
 No man should be proud thinking--I am brave, or, I am intelligent, but a person obtains the good graces of a king and enjoys the good things of life, by behaving agreeably to the wishes of the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पडॆयलागद ऐश्वर्यवन्नू प्रीतियन्नू राजनिंद पडॆदु, राजनिगॆ प्रियवादवुगळल्लि मत्तु हितवादवुगळल्लि अप्रमत्तनागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऐश्वर्यं प्राप्य दुष्प्रापं प्रियं प्राप्य च राजतः।  
@@ -960,6 +1092,11 @@ No man should be proud thinking--I am brave, or, I am intelligent, but a person 
 And, O Bharata, obtaining things agreeable, and wealth also which is so hard to acquire, a person should always do what is profitable as well as pleasant to the king. What man that is respected by the wise can even think of doing mischief to one whose ire is great impediment and whose favour is productive of mighty fruits?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यार कोपवु महाबाधॆयू प्रसादवु महाफलवू आगिरुत्तदॆयो अवनिगॆ प्राज्ञसम्मतनाद यारु ताने मनस्सिनल्लियादरू अनर्थवन्नु बयसुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य कोपो महाबाधः प्रसादश्च महाफलः।  
@@ -979,6 +1116,11 @@ And, O Bharata, obtaining things agreeable, and wealth also which is so hard to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन मुंदॆ तुटिगळन्नु कच्चबारदु, सुम्मने बायि हाकबारदु, मत्तु यावागलू मॆल्लगॆ सीनबेकु, हूसबेकु मत्तु उगुळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1012,6 +1154,13 @@ And, O Bharata, obtaining things agreeable, and wealth also which is so hard to 
 No one should move his lips, arms and thighs, before the king. A person should speak and spit before the king only mildly. In the presence of even laughable objects, a man should not break out into loud laughter, like a maniac; nor should one show (unreasonable) gravity by containing himself, to the utmost. One should smile modestly, to show his interest (in what is before him). He that is ever mindful of the king's welfare, and is neither exhilarated by reward nor depressed by disgrace, is alone worthy of dwelling in a royal household. That learned courtier who always pleaseth the king and his son with agreeable speeches, succeedeth in dwelling in a royal household as a favourite.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनेनादरू हास्यास्पदवागि नडॆदुकॊंडरॆ, जोरागि नगबारदु मत्तु उन्मत्तनंतॆ खुषिपडबारदु.
+
+अति धैर्यदिंद वर्तिसबारदु मत्तु गांभीर्यवन्नु ताळबारदु. प्रसन्नतॆय मृदुवाद नसुनगॆयन्नु तोरिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हास्यवस्तुषु चान्यस्य वर्तमानेषु केषुचित्।  
@@ -1034,6 +1183,11 @@ No one should move his lips, arms and thighs, before the king. A person should s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लाभवादाग हिग्गदवनु, अवमानवादाग व्यथॆपडॆदिरुववनु, यावागलू जागरूकनागिरुववनु राजवसतियल्लि वासिसबल्लनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लाभे न हर्षयेद् यस्तु न व्यथेद् योऽवमानितः।  
@@ -1053,6 +1207,11 @@ No one should move his lips, arms and thighs, before the king. A person should s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनन्नु राजपुत्ररन्नु सदा अनुसरिसुव पंडितनु अमात्यनागि चिरवाद संपत्तन्नु हॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1080,6 +1239,13 @@ No one should move his lips, arms and thighs, before the king. A person should s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरस्कृतनागिद्द अमात्यनु यावुदो कारणगळिंद तिरस्कृतनागिद्दरॆ, अदक्कागि राजनन्नु विरोधिसदिद्दरॆ अवनु पुनः अनुग्रहवन्नु पडॆयुवनु.
+
+राजन उपजीवियागि अवन नाडिनल्लि वासिसुव विचक्षणनु प्रत्यक्ष मत्तु परोक्षवागि अवन गुणवादियागिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1115,6 +1281,11 @@ No one should move his lips, arms and thighs, before the king. A person should s
 The favourite courtier who, having lost the royal favour for just reason, does not speak evil of the king, regains prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलवंतदिंद भोगिसलु राजनन्नु प्रार्थिसुव अमात्यनु बहुकाल स्थानदल्लिरुवुदिल्ल मत्तु प्राणापायक्कॆ गुरियागुवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमात्यो हि बलाद् भोक्तुं राजानं प्रार्थयेत यः।  
@@ -1140,6 +1311,11 @@ The favourite courtier who, having lost the royal favour for just reason, does n
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न श्रेयस्सन्ने नोडिकॊंडु राजन शत्रुविनॊडनॆ ऎंदू मातनाडबारदु. योग्यतॆय विषयदल्लि राजनन्नु ऎंदू कीळागि काणबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रेयः सदाऽऽत्मनो दृष्ट्वा परं राज्ञा न संवदेत्।  
@@ -1164,6 +1340,11 @@ The favourite courtier who, having lost the royal favour for just reason, does n
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कळॆगुंददवनु, बलवंतनु, शूरनु, नॆरळिनंतॆ सदा ऒडनिरुववनु, सत्यवादी, मृदु, मत्तु संयमियादवनु राजवसतियल्लि वासिसबल्लनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1203,6 +1384,11 @@ The man who serveth the king or liveth in his domains, if sagacious, should spea
 The courtier who attempts to obtain his end by employing force on the king, cannot keep his place long and incurs also the risk of death. None should, for the purpose of self-interest, open communications with the king's enemies. Nor should one distinguish himself above the king in matters requiring ability and talents. He that is always cheerful and strong, brave and truthful, and mild, and of subdued senses, and who followeth his master like his shadow, is alone worthy to dwell in a royal household. He that on being entrusted with a work, cometh forward, saying,--I will do this--is alone worthy of living in a royal household. He that on being entrusted with a task, either within the king's dominion or out of it, never feareth to undertake it, is alone fit to reside in a royal household. He that living away from his home, doth no remember his dear ones, and who undergoeth (present) misery in expectation of (future) happiness, is alone worthy of dwelling in a royal household. One should not dress like the king, nor should one indulge, in laughter in the king's presence nor should one disclose royal secrets.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नॊब्बनन्नु कळुहिसुत्तिरुवाग मुंदॆ बंदु नानेनु माडलि ऎंदु केळुववनु राजवसतियल्लि वासिसबल्लनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यस्मिन् प्रेष्यमाणे तु पुरस्ताद् यः समुत्पतेत्।  
@@ -1227,6 +1413,11 @@ The courtier who attempts to obtain his end by employing force on the king, cann
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बेसिगॆयल्लागली, छळियल्लागली, रात्रियागली, दिनवागली, अप्पणॆ कॊट्टाग हिंदॆमुंदॆ नोडदवनु राजवसतियल्लि वासिसबल्लनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1258,6 +1449,11 @@ The courtier who attempts to obtain his end by employing force on the king, cann
 By acting thus one may win royal favour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनॆयिंद दूरविद्दू प्रियरन्नु नॆनॆयदॆ दुःख मत्तु सुखवन्नु अनुभविसुववनु राजवसतियल्लि वासिसबल्लनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो वै गृहेभ्यः प्रवसन् प्रियाणां नानुसंस्मरेत्।  
@@ -1282,6 +1478,11 @@ By acting thus one may win royal favour.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्नहागिन वस्त्रवन्नु धरिसद, तन्न सन्निधियल्लि गट्टियागि नगद, मंत्रालोचनॆयन्नु बयलु माडदवनु राजनिगॆ प्रियकरनागिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1313,6 +1514,11 @@ By acting thus one may win royal favour.
 Commissioned to a task, one should not touch bribes for by such appropriation one becometh liable to fetters or death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलसदल्लि नियुक्तनादवनु ऎंदू स्वल्पवू धनवन्नु मुट्टबारदु. द्रव्यापहरण माडिदवनु बंधन अथवा वधॆगॆ गुरियागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कर्मणि नियुक्तः सन् धनं किञ्चिदपि स्पृशेत्।  
@@ -1337,6 +1543,11 @@ Commissioned to a task, one should not touch bribes for by such appropriation on
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु कॊट्ट वाहन, वस्त्र, अलंकार मत्तु इतर वस्तुगळन्नु यावागलू बळसबेकु. इदरिंद अवनिगॆ प्रियकनरागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1371,6 +1582,11 @@ The robes, ornaments, cars, and other things which the king may be pleased to be
 Ye children, controlling your minds, do ye spend this year, ye sons of Pandu, behaving in this way. Regaining your own kingdom, ye may live as ye please."
 
 Yudhishthira said, "We have been well taught by thee. Blessed be thou.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मक्कळे! ई वर्षवन्नु हीगॆये नडॆदुकॊंडु कळॆयिरि. नंतर स्वदेशवन्नु सेरि निमगिष्टबंदंतॆ नडॆदुकॊळ्ळबहुदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1409,6 +1625,11 @@ Yudhishthira said, "We have been well taught by thee. Blessed be thou.
 There is none that could say so to us, save our mother Kunti and Vidura of great wisdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “मातॆ कुंति मत्तु महामति विदुरनन्नु बिट्टु इदन्नॆल्ल नमगॆ हेळुववरु बेरॆ यारू इल्ल. निन्निंद अनुशिष्टरागिद्देवॆ. निनगॆ मंगळवागलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुशिष्टाः स्म भद्रं ते नैतद् वक्तास्ति कश्चन।  
@@ -1432,6 +1653,11 @@ _युधिष्ठिर बोले—_ ब्रह्मन्! आप�
 <details><summary>Ganguli</summary>
 
 It behoveth thee to do all that is necessary now for our departure, and for enabling us to come safely through this woe, as well as for our victory over the foe."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुःखवन्नु दाटलु ई प्रयाणवु विजयवागलॆंदु मुंदिन कार्यगळन्नु नीनु नडॆसिकॊडबेकु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1464,6 +1690,11 @@ It behoveth thee to do all that is necessary now for our departure, and for enab
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजनु हीगॆ हेळलु द्विजसत्तम धौम्यनु प्रस्थानवेळॆगॆ तक्कुदाद ऎल्लवन्नू विधिवत्तागि नॆरवेरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्ततो राज्ञा धौम्योऽथ द्विजसत्तमः।  
@@ -1487,6 +1718,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, "Thus addressed by Yudhishthira, Dhaumya, that best of Brahmanas, performed according to the ordinance the rites ordained in respect of departure. And lighting up their fires, he offered, with mantras, oblations on them for the prosperity and success of the Pandavas, as for their reconquest of the whole world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर समृद्धि, वृद्धि, लाभ मत्तु पथ्वीविजयक्कागि उरियुत्तिरुव अग्नियल्लि मंत्रवत्तागि होम माडिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1517,6 +1753,11 @@ Vaisampayana continued, "Thus addressed by Yudhishthira, Dhaumya, that best of B
 <details><summary>Ganguli</summary>
 
 And walking round those fires and round the Brahmanas of ascetic wealth, the six set out, placing Yajnaseni in their front.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अग्नियन्नू तपोधन ब्राह्मणरन्नू प्रदक्षिणॆमाडि याज्ञसेनियन्नु मुंदिट्टुकॊंडु आ आरु मंदियू हॊरटरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1583,6 +1824,11 @@ And Indrasena, and others already mentioned, went to the Yadavas, and looking af
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रसेन आदि सेवक भी पूर्वोक्त आदेश पाकर यदुवंशियोंकी नगरी द्वारकामें जा पहुँचे और वहाँ स्वयं सुरक्षित हो रथ और घोड़ोंकी रक्षा करते हुए सुखपूर्वक रहने लगे॥५८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद विराटपर्वदल्लि वैराटपर्वदल्लि धौम्योपदेशदल्लि नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

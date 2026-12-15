@@ -18,6 +18,11 @@ title_full = "051 जनमेजयके सर्पयज्ञका उप
 
 जनमेजयके सर्पयज्ञका उपक्रम
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जनमेजयनु सर्पयागवन्नु कैगॊंडिदुदु (1-10). यागक्कॆ विघ्नवागबारदॆंदु यारन्नू ऒळबिडदंतॆ आज्ञॆ (11-15). याग प्रारंभ, सर्पगळु यज्ञकुंडक्कॆ बंदु बीळुवुदु (16-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "051 जनमेजयके सर्पयज्ञका उप
 (Astika Parva continued)
 
 'Sauti said, 'King Janamejaya having said so, his ministers expressed their approbation. And the monarch then expressed his determination to perform a snake-sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “हीगॆ हेळि मंत्रिगळिंद अनुमोदिसल्पट्ट श्रीमान् पार्थिवनु सर्पसत्रद प्रतिज्ञॆयन्नु कैगॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! श�
 <details><summary>Ganguli</summary>
 
 And that lord of the Earth--that tiger of the Bharata race--the son of Parikshit, then called his priest and Ritwiks. And accomplished in speech, he spake unto them these words relating to the accomplishment of his great task.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण! भरतशार्दूल परिक्षितन मग वसुधाधिप राजनु पुरोहितरन्नू मत्तु याग प्रवीण ऋत्विजरन्नू करॆयिसि ई संपन्न मातुगळन्नु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -107,6 +122,13 @@ And that lord of the Earth--that tiger of the Bharata race--the son of Parikshit
 'I must avenge myself on the wretch Takshaka who killed my father. Tell me what I must do. Do you know any act by which I may cast into the blazing fire the snake Takshaka with his relatives? I desire to burn that wretch even as he burnt, of yore, by the fire of his poison, my father.'
 
 'The chief priest answered, 'There is, O king, a great sacrifice for thee devised by the gods themselves. It is known as the snake-sacrifice, and is read of in the Puranas. O king, thou alone canst accomplish it, and no one else.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नन्न तंदॆगॆ हिंसॆयन्नित्त दुरात्म तक्षकन मेलॆ सेडन्नु तीरिसिकॊळ्ळलु एनु माडबेकु ऎन्नुवुदन्नु नीवु ननगॆ हेळि.
+
+बंधुगळ समेत पन्नग तक्षकनन्नु हिंदॆ तन्न विषाग्नियल्लि नन्न तंदॆयन्नु हेगॆ सुट्टनो हागॆये उरियुत्तिरुव अग्नियल्लि ऎळॆदु तंदु हाकबल्ल योजनॆयन्नु हेळि. आ पापि पन्नगनन्नु नानू कूड भस्ममाडलु बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -168,6 +190,11 @@ And that lord of the Earth--that tiger of the Bharata race--the son of Parikshit
 Men versed in the Puranas have told us, there is such a sacrifice.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋत्विजरु हेळिदरु: “निनगागिये देवनिर्मित महासत्रवॊंदिदॆ राजन्! नृप! इदु सर्पसत्रवॆंदु पुराणगळल्लि वर्णितगॊंडिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्ति राजन् महत् सत्रं त्वदर्थं देवनिर्मितम्।  
@@ -199,6 +226,11 @@ _ऋत्विजोंने कहा—_ राजन्! इसके ल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! निन्नन्नु बिट्टु बेरॆ यारू ई सत्रवन्नु कैगॊळ्ळलु असमर्थरु ऎंदु पौराणिकरु हेळुत्तारॆ मत्तु इदन्नु नडॆसुव क्रमवु नम्मल्लिदॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -238,6 +270,11 @@ _ऋत्विजोंने कहा—_ राजन्! इसके ल�
 "Sauti continued, 'Thus addressed, the king, O excellent one, thought Takshaka to be already burnt and thrown into the blazing mouth of Agni, the eater of the sacrificial butter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “इदन्नु केळिद राजर्षि सत्तमनु आ सर्प तक्षकनु उरियुत्तिरुव अग्नियल्लि बीळुत्तिरुवुदन्नु कल्पिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स राजर्षिर्मेने दग्धं हि तक्षकम्।  
@@ -261,6 +298,11 @@ _ऋत्विजोंने कहा—_ राजन्! इसके ल�
 <details><summary>Ganguli</summary>
 
 The king then said unto those Brahmanas versed in mantras, 'I shall make preparations for that sacrifice. Tell me the things that are necessary.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग मंत्रविद्वांसि ब्राह्मणरन्नुद्देशिसि राजनु हेळिदनु: “आ सत्रवन्नु नानु कैगॊळ्ळुत्तेनॆ. अदक्कॆ बेकाद सलकरणॆगळन्नु संग्रहिसिरि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -301,6 +343,11 @@ The king then said unto those Brahmanas versed in mantras, 'I shall make prepara
 And the king's Ritwiks, O excellent Brahmana, versed in the Vedas and acquainted with the rites of that sacrifice measured, according to the scriptures, the land for the sacrificial platform. And the platform was decked with valuable articles and with Brahmanas. And it was full of precious things and paddy. And the Ritwika sat upon it at ease.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर विधि विधानगळन्नु तिळिदिद्द द्विजसत्तम ऋत्विजरु उत्साहदिंद यज्ञार्थवागि ऒंदु आयत प्रदेशवन्नु शास्त्रोक्तवागि अळॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते ऋत्विजस्तस्य शास्त्रतो द्विजसत्तम।  
@@ -328,6 +375,13 @@ And the king's Ritwiks, O excellent Brahmana, versed in the Vedas and acquainted
 <details><summary>Ganguli</summary>
 
 And after the sacrificial platform had been thus constructed according to rule and as desired, they installed the king at the snake-sacrifice for the attainment of its object. And before the commencement of the snake-Sacrifice that was to come, there occurred this very important incident foreboding obstruction to the sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अत्युत्तमवागि सिंगरिसल्पट्ट आ पुण्य प्रदेशवु द्विजगणगळिंद तुंबिकॊंडिद्दु धन-दान्यगळिंद सुंदरवागि रचिसल्पट्टित्तु.
+
+ई रीति विधिवत्तागि यज्ञशालॆयन्नु निर्मिसि अल्लि राजनिगॆ सर्पसत्रद दीक्षॆयन्नु कॊडिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -371,6 +425,11 @@ And after the sacrificial platform had been thus constructed according to rule a
 <details><summary>Ganguli</summary>
 
 For when the sacrificial platform was being constructed, a professional builder of great intelligence and well-versed in the knowledge of laying foundations, a Suta by caste, well-acquainted with the Puranas, said, 'The soil upon which and the time at which the measurement for the sacrificial platform has been made, indicate that this sacrifice will not be completed, a Brahmana becoming the reason thereof.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ सर्पसत्रवु नडॆयुवुदर मॊदले यज्ञक्कॆ विघ्नवन्नु सूचिसुव महत्तर शकुनवु काणिसिकॊंडितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -419,6 +478,11 @@ For when the sacrificial platform was being constructed, a professional builder 
 Hearing this, the king, before his installation, gave orders to his gate-keepers not to admit anybody without his knowledge."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यज्ञशालॆयन्नु अळॆयुत्तिरुवाग अल्लिये निंतिद्द ओर्व बुद्धिसंपन्न वास्तुविद्याविशारद सूत्रधार सूत पौराणिकनु हेळिदनु: “याव काल प्रदेशदल्लि अळतॆयन्नु तॆगॆदुकॊळ्ळलागुत्तिदॆयो अल्लि ओर्व ब्राह्मणन कारणदिंदागि सर्पसत्रवु संपूर्णवागुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मिन् देशे च काले च मापनेयं प्रवर्तिता।  
@@ -443,6 +507,11 @@ Hearing this, the king, before his installation, gave orders to his gate-keepers
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद राजनु दीक्षॆ तॆगॆदुकॊळ्ळुव मॊदले “ननगॆ अनुज्ञॆयिल्लदे यारिगू ई स्थळक्कॆ प्रवेशविल्ल!”ऎंदु हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

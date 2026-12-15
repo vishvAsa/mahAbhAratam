@@ -14,6 +14,11 @@ title_full = "006 द्रुपदका पुरोहितको दौत
 
 द्रुपदका पुरोहितको दौत्यकर्मके लिये अनुमति देना तथा पुरोहितका हस्तिनापुरको प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रुपदनु तन्न वृद्ध पुरोहितनिगॆ “धर्मयुक्तनाद नीनु अवरॊडनॆयू धर्मयुक्तनागि नडॆदुकॊंडु, कृपाळुगळल्लि पांडवर परिक्लेशगळन्नु मत्तु पूर्वजरु अनुष्ठानमाडिकॊंडु बंदिरुव कुलधर्मवन्नु वृद्धरल्लि हेळिकॊंडु अवर मनस्सुगळन्नु ऒडॆयबेकु” ऎंदु हेळि दूतनन्नागि धृतराष्ट्रनल्लिगॆ कळुहिसुवुदु (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "006 द्रुपदका पुरोहितको दौत
 <details><summary>Ganguli</summary>
 
 "Drupada said, 'Of beings those that are endowed with life are superior. Of living beings those that are endowed with intelligence are superior. Of intelligent creatures men are superior.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रुपदनु हेळिदनु: “इरुववुगळल्लि प्राणिगळु श्रेष्ठरु; प्राणिगळल्लि बुद्धिजीविगळु श्रेष्ठरु; बुद्धियिरुववरल्लि नररु श्रेष्ठरु मत्तु नररल्लि द्विजरु श्रेष्ठरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _राजा द्रुपदने (पुरोहितसे) कहा�
 Of men the twice-born are superior. Of the twice-born, students of the Veda are superior. Of students of the Veda those of cultured understanding are superior.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजरल्लि वेदवन्नु तिळिदवरु श्रेयस्करु, वेदगळन्नु तिळिदवरल्लि आ तिळुवळिकॆयन्नु कार्यदल्लि अळवडिसिकॊंडवरु श्रेयस्करु. हीगॆ तिळुवळिकॆयन्नु अळवडिसिकॊंडवरल्लि नीनु प्रधाननॆंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विजेषु वैद्याः श्रेयांसो वैद्येषु कृतबुद्धयः।  
@@ -99,6 +114,11 @@ Of men the twice-born are superior. Of the twice-born, students of the Veda are 
 <details><summary>Ganguli</summary>
 
 Of cultured men practical persons are superior. And finally, of practical men those knowing the Supreme Being are superior. You, it seems to me, are at the very top of those that are of cultured understanding. You are distinguished both for age and learning.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु कुलदल्लि, वयस्सिनल्लि मत्तु तिळुवळिकॆयल्लि विशिष्टनागिद्दीयॆ. प्रज्ञॆयल्लि शुक्र अथवा आंगीरस बृहस्पतियन्नु होलुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -132,6 +152,11 @@ Of cultured men practical persons are superior. And finally, of practical men th
 You are equal in intellect to either Sukra or Vrihaspati, the son of Angiras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरवनु ऎंथवनु मत्तु पांडव कुंतीपुत्र युधिष्ठिरनु ऎंथवनु ऎंदु ऎल्लवू निनगॆ तिळिदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रज्ञया सदृशश्चासि शुक्रेणाङ्गिरसेन च।  
@@ -155,6 +180,11 @@ You are equal in intellect to either Sukra or Vrihaspati, the son of Angiras.
 <details><summary>Ganguli</summary>
 
 You know what kind of man the chief of the Kuru race is, and what kind of man also is Yudhishthira, the son of Kunti. It was with Dhritarashtra's knowledge that the Pandavas were-deceived by their opponents.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनिगॆ तिळिदे पांडवरु पररिंद वंचितरादरु. विदुरनु हेळिदरू अवनु पुत्रनन्ने अनुसरिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -181,6 +211,11 @@ You know what kind of man the chief of the Kuru race is, and what kind of man al
 <details><summary>Ganguli</summary>
 
 Though instructed by Vidura he yet follows his son! Sakuni advisedly challenged Yudhishthira to a gambling match although the latter was unskilled in gambling while the former was an adept in it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदले योचिसि अक्षदल्लि पळगिद्द शकुनियु अक्षवन्नु तिळियदे इद्द आदरॆ क्षत्रियर नडतॆयन्ननुसरिसिद्द शुचि कुंतीपुत्रनन्नु जूजिगॆ आह्वानिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -215,6 +250,11 @@ Though instructed by Vidura he yet follows his son! Sakuni advisedly challenged 
 Unskilled in play, Yudhishthira was guileless and firm in following the rules of the military order. Having thus cheated the virtuous king Yudhishthira, they will, by no means, voluntarily yield up the kingdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ धर्मपुत्र युधिष्ठिरनन्नु वंचिसिद अवरु यावुदे कारणक्कागि तावागिये राज्यवन्नु हिंदिरुगिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तथा वञ्चयित्वा तु धर्मराजं युधिष्ठिरम् ॥ ७ ॥  
@@ -244,6 +284,11 @@ Unskilled in play, Yudhishthira was guileless and firm in following the rules of
 <details><summary>Ganguli</summary>
 
 If you speak words of righteousness unto Dhritarashtra, you will certainly gain the hearts of his fighting men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनल्लि धर्मसंयुक्त मातुगळन्नाडि नीनु आ योधर मनस्सन्नु खंडितवागि हिंदिरुगिसबल्लॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -277,6 +322,11 @@ If you speak words of righteousness unto Dhritarashtra, you will certainly gain 
 Vidura also will make use of those words of yours and will thus alienate the hearts of Bhishma, and Drona, and Kripa, and others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न आ मातुगळन्नु विदुरनू बळसिकॊळ्ळुत्तानॆ मत्तु भीष्म-द्रोण-कृपरल्लि भेदवन्नु हुट्टिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुरश्चापि तद् वाक्यं साधयिष्यति तावकम् ॥ ९ ॥  
@@ -308,6 +358,11 @@ Vidura also will make use of those words of yours and will thus alienate the hea
 When the officers of state are alienated and fighting men are backward, the task of the enemy will be to gain back their hearts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमात्यरल्लि भिन्नाभिप्रायवादरॆ, योधरु हिंदॆ सरिदरॆ पुनः ऒंदुगूडिसुवुदे अवर कॆलसवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमात्येषु च भिन्नेषु योधेषु विमुखेषु च ॥ १० ॥  
@@ -337,6 +392,11 @@ When the officers of state are alienated and fighting men are backward, the task
 <details><summary>Ganguli</summary>
 
 In the meantime, the Pandavas will, with ease and with their whole hearts, address themselves in preparing the army and in collecting stores. And when the enemy's adherents are estranged, and while you are hanging about them, they will surely not be able to make adequate preparations for war.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई मध्यदल्लि पार्थरु सुखवागि एकाग्रचित्तरागि सेनॆय तयारि मत्तु द्रव्यगळ संग्रहवन्नु माडिकॊळ्ळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -375,6 +435,11 @@ In the meantime, the Pandavas will, with ease and with their whole hearts, addre
 This course seems expedient in this wise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तम्मल्लिये ऒडकु बंदाग, नीनू कूड अल्लि बहळ समयवन्नु कळॆयुवुदरिंद, अवरिगॆ सेनॆय कॆलसगळन्नु माडलिक्कागुवुदिल्ल ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्यमानेषु च स्वेषु लम्बमाने तथा त्वयि ॥ १२ ॥  
@@ -411,6 +476,11 @@ This course seems expedient in this wise.
 On your meeting with Dhritarashtra it is possible that Dhritarashtra may do what you say. And as you are virtuous, you must therefore act virtuously towards them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदरल्लि प्रयोजनविदॆ. फलितांशवु दॊरॆयुत्तदॆ. धृतराष्ट्रनन्नु भेटियाद नंतर निन्न मातिनंतॆये अवनु माडबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् प्रयोजनं चात्र प्राधान्येनोपलभ्यते ॥ १३ ॥  
@@ -442,6 +512,13 @@ On your meeting with Dhritarashtra it is possible that Dhritarashtra may do what
 <details><summary>Ganguli</summary>
 
 And to the compassionate, you must descant upon the various hardships that the Pandavas have endured. And you must estrange the hearts of the aged persons by discoursing upon the family usages which were followed by their forefathers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मयुक्तनाद नीनु अवरॊडनॆयू धर्मयुक्तनागि नडॆदुकॊळ्ळबेकु. कृपाळुगळल्लि पांडवर परिक्लेशगळन्नु हेळिकॊळ्ळबेकु.
+
+पूर्वजरु अनुष्ठानमाडिकॊंडु बंदिरुव कुलधर्मवन्नु वृद्धरल्लि हेळिकॊंडु अवर मनस्सुगळन्नु ऒडॆयबेकु ऎन्नुवुदरल्लि ननगॆ संशयवे इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -479,6 +556,11 @@ And to the compassionate, you must descant upon the various hardships that the P
 I do not entertain the slightest doubt in this matter. Nor need you be apprehensive of any danger from them, for you are a Brahmana, versed in the Vedas; and you are going thither as an ambassador, and more specially, you are an aged man.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण! नीनु वेदविदु. अवरिंद निनगॆ एनू भयविरकूडदु. विशेषवागि हिरियवनिगॆ दूत कर्मवु सरिहॊंदुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च तेभ्यो भयं तेऽस्ति ब्राह्मणो ह्यसि वेदवित्॥१६॥  
@@ -508,6 +590,11 @@ I do not entertain the slightest doubt in this matter. Nor need you be apprehens
 <details><summary>Ganguli</summary>
 
 Therefore, I ask you to set out without delay towards the Kauravas with the object of promoting the interests of the Pandavas, timing your departure under the (astrological) combination called Pushya and at that part of the day called Jaya.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेयन अर्थसिद्धिगागि नीनु पुष्ययोगद जय मुहूर्तदल्लि कौरवनॆडॆगॆ प्रयाणिसु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -544,6 +631,11 @@ Therefore, I ask you to set out without delay towards the Kauravas with the obje
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Thus instructed by the magnanimous Drupada, the virtuous priest set out for Hastinapura (the city called after the elephant).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ महात्म द्रुपदनिंद अनुशिष्टनागि वृत्तसंपन्न पुरोहितनु नागसाह्वयक्कॆ हॊरटनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -587,6 +679,11 @@ And that learned man, well-versed in the principles of the science of politics, 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वे विद्वान् तथा नीतिशास्त्र और अर्थशास्त्रके विशेषज्ञ थे। वे पाण्डवोंके हितके लिये शिष्योंके साथ कौरवोंकी (राजधानीकी) ओर गये थे॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि उद्योग पर्वदल्लि पुरोहितयान ऎन्नुव आरनॆय अध्यायवु।
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

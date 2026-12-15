@@ -14,6 +14,11 @@ title_full = "029 कृपाचार्यकी सम्मति और �
 
 कृपाचार्यकी सम्मति और दुर्योधनका निश्चय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+निन्न बलवन्नू कोशवन्नू नीतियन्नू निर्धरिसिको; अवर उदयकाल बंदाग अवरॊडनॆ अनुकूलवाद संधियन्नु माडिकॊळ्ळोणवॆंदु कृपनु सलहॆनीडुवुदु (1-14).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "029 कृपाचार्यकी सम्मति और �
 <details><summary>Ganguli (vv. 1–2)</summary>
 
 "Vaisampayana said, 'Then Saradwata's son, Kripa said, 'What the aged Bhishma hath said concerning the Pandavas is reasonable, suited to the occasion, consistent with virtue and profit, agreeable to the ear, fraught with sound reason, and worthy of him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर शारद्वत कृपनु हीगॆ नुडिदनु - “हिरियनाद भीष्मनु पांडवर विषयदल्लि हेळिद्दुदु युक्तवू, संदर्भोचितवू, धर्मार्थसहितवू, सुंदरवू, तात्विकवू, सकारणवू, अवनिगॆ तक्कद्दू आगिदॆ. इदर बग्गॆ नन्न मातन्नू केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -89,6 +99,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Listen also to what I would say on this subject. It behoveth thee to ascertain the track they have followed and their abode also by means of spies, and to adopt that policy which may bring about thy welfare.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर जाडु, निवासद कुरितु हिरियरॊडनॆ समालोचिसबेकु. हितकरवागुव नीतियन्नीग अनुसरिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां चैव गतिस्तीर्थैर्वासश्चैषां प्रचिन्त्यताम्।  
@@ -113,6 +128,11 @@ Listen also to what I would say on this subject. It behoveth thee to ascertain t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! शत्रुवु सामान्यनादरू, अभ्युदयाकांक्षिगळु अवनन्नु अलक्षिसबारदु. इन्नु युद्धदल्लि सर्वास्त्रकुशलराद पांडवरन्नु अलक्षिसुवुदे?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +159,11 @@ Listen also to what I would say on this subject. It behoveth thee to ascertain t
 <details><summary>Ganguli (vv. 5–7)</summary>
 
 O child, he that is solicitous of his welfare should not disregard even an ordinary foe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आद्दरिंद, महात्म पांडवरु वेष मरॆसिकॊंडु, गूढवागि अडगिरलु हागू अवर अभ्युदय कालवु बंदिरलु, स्वराष्ट्रदल्लू परराष्ट्रदल्लू निनगिरुव बलवन्नु तिळिदुकॊळ्ळबेकु. ऒळ्ळॆय काल ऒदगि बंदाग पांडवरु एळिगॆ हॊंदुवुदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -170,6 +195,11 @@ O child, he that is solicitous of his welfare should not disregard even an ordin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रतिज्ञॆयन्नु पूरैसिद महात्मरू महाबलरू आद पांडवरु निस्संशयवागि महोत्साहशालिगळू अति तेजस्विगळू आगिबिडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवृत्तसमयाः पार्था महात्मानो महाबलाः।  
@@ -193,6 +223,11 @@ O child, he that is solicitous of his welfare should not disregard even an ordin
 <details><summary>Ganguli (vv. 8–9)</summary>
 
 What shall I say, then, O child, of the Pandavas who are thorough masters of all weapons in battle. When, therefore, the time cometh for the reappearance of the high-souled Pandavas, who, having entered the forest, are now passing their days in close disguise, thou shouldst ascertain thy strength both in thy own kingdom and in those of other kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अद्दरिंद निन्न बलवन्नू कोशवन्नू नीतियन्नू निर्धरिसिको; अवर उदयकाल बंदाग अवरॊडनॆ अनुकूलवाद संधियन्नु माडिकॊळ्ळोण.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -225,6 +260,11 @@ What shall I say, then, O child, of the Pandavas who are thorough masters of all
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! बलशालिगळू अबलरू आद ऎल्ल मित्ररल्लि निनगिरुव बलवन्नॆल्ल नीनु खचितवागि तिळिदुकॊळ्ळबेकॆंदु भाविसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +307,11 @@ What shall I say, then, O child, of the Pandavas who are thorough masters of all
 Without doubt, the return of the Pandavas is at hand.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! निन्न सैन्य उत्तमवागिदॆयो, मध्यस्थवागिदॆयो, अधमवागिदॆयो, संतुष्टवागिदॆयो, असंतुष्टवागिदॆयो, ऎंबुदन्नु तिळिदुकॊंडु अनंतर शत्रुगळॊडनॆ संधि माडिकॊळ्ळोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उच्चावचं बलं ज्ञात्वा मध्यस्थं चापि भारत।  
@@ -298,6 +343,11 @@ Without doubt, the return of the Pandavas is at hand.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+साम, भेद, दान, दंडगळिंद, काणिकॆगळिंद, न्यायदिंद, वैरिगळन्नु मणिसि, बलप्रयोगदिंद दुर्बरलन्नु मणिसि, मित्ररन्नु तृप्तिगॊळिसि, सैन्यदॊडनॆ सविनुडिगळन्नाडिदरॆ निन्न कोश-बलगळु वृद्धिसि नीनु उत्तम सिद्धियन्नु पडॆयुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +398,11 @@ Without doubt, the return of the Pandavas is at hand.
 When their promised term of exile is over, the illustrious and mighty sons of Pritha, endued with immeasurable prowess, will come hither bursting with energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ माडिदल्लि ऎदुरुबिद्द बलशालि अन्य शत्रुगळॊडनागलि स्वसैन्य वाहनगळिल्लद पांडवरॊडनागलि नीनु होराडबल्लॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योत्स्यसे चापि बलिभिररिभिः प्रत्युपस्थितैः।  
@@ -367,6 +422,11 @@ When their promised term of exile is over, the illustrious and mighty sons of Pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राज! हीगॆ स्वधर्मानुसारवागि कालोचितवागि निश्चयिसि ऎल्ल कार्यवन्नू माडिदरॆ नीनु शाश्वतवाद सुखवन्नु पडॆयुवॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -670,6 +730,11 @@ By adopting all these expedients according to the customs of thy order, thou wil
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अतः निश्चय ही मत्स्यदेशपर आक्रमण करना चाहिये। वहाँकी यात्रा अवश्य की जाय। यदि आप सब लोगोंको अच्छा लगे, तो मैं इस कार्यको नीतिके अनुकूल मानता हूँ।
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि कृपवाक्यदल्लि इप्पत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

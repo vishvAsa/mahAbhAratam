@@ -22,6 +22,11 @@ title_full = "184 पाण्डवोंका द्रुपदकी रा
 
 पाण्डवोंका द्रुपदकी राजधानीमें जाकर कुम्हारके यहाँ रहना, स्वयंवरसभाका वर्णन तथा धृष्टद्युम्नकी घोषणा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांचालनगरियल्लि कुंबारनोर्वन मनॆयल्लि वासिसि, यारिगू गुरुतु सिगदंतॆ ब्राह्मण वृत्तिगॆ समान भिक्षॆबेडलु प्रारंभिसिदुदु (1-7). कृष्णॆयन्नु पांडव किरीटिगे कॊडबेकॆंदु सदा बयसिद्द द्रुपदनु अदन्नु यारिगू बहिरंगपडिसदे, पांडवरन्नु अन्वेषिसुव उद्देशदिंद असाध्य बिल्लन्नु माडिसि, असाध्य स्पर्धॆयन्निरिसिदुदु (8-12). स्वयंवरदल्लि भागवहिसलु मत्तु अदन्नु वीक्षिसलु ऎल्लर आगमन, सिद्धतॆ (13-28). धृष्टद्युम्ननु स्वयंवरद नियमद कुरितु विवरिसिदुदु (29-36).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "184 पाण्डवोंका द्रुपदकी रा
 (Swayamvara Parva continued)
 
 "Vaisampayana said, 'Thus addressed by the Brahmanas, the Pandavas, O Janamejaya, proceeded towards the country of the southern Panchalas ruled over by the king Drupada.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “जनमेजय! ब्राह्मणर ई मातिनंतॆ पांडवरु राज द्रुपदनिंद आळल्पट्ट दक्षिण पांचालक्कॆ प्रयाण माडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -79,6 +89,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And on their way those heroes beheld the illustrious Dwaipayana--that Muni of pure soul, and perfectly sinless.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राज! अनंतर पांडवरु दारियल्लि महात्म, शुद्धात्म, अकल्मश द्वैपायननन्नु कंडरु. अवनन्नु यथावत् सत्करिसि, अवनिंद सांत्वन मत्तु तदनंतर अप्पणॆयन्नु पडॆदु अवरु द्रुपद नगरिगॆ मुंदुवरॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -137,6 +152,11 @@ And duly saluting the Rishi and saluted by him, after their conversation was ove
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ महारथिगळु अल्लल्लि रमणीय वन-सरोवरगळ बळि तंगुत्ता, निधानवागि तम्म प्रयाणवन्नु मुंदुवरॆसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यन्तो रमणीयानि वनानि च सरांसि च।  
@@ -163,6 +183,11 @@ And duly saluting the Rishi and saluted by him, after their conversation was ove
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर प्रयाणद अंत्यदल्लि स्वाध्यायवंत, शुचिर्भूत, मधुर प्रियवादि कुरुनंदनरु पांचालनगरियन्नु तलुपिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वाध्यायवन्तः शुचयो मधुराः प्रियवादिनः।  
@@ -188,6 +213,11 @@ And duly saluting the Rishi and saluted by him, after their conversation was ove
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरवन्नु मत्तु अदर कोटॆगळन्नु नोडिद नंतर पांडवरु ऒब्ब कुंबारन मनॆयल्लि वसति माडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +249,11 @@ And duly saluting the Rishi and saluted by him, after their conversation was ove
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणवृत्तिगॆ समान भिक्षॆबेडलु प्रारंभिसिदरु; मत्तु ई वीरर आगमनवन्नु यारिगू ऎल्लियू गुरुतिसलु आगलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र भैक्षं समाजह्रुर्ब्राह्मणीं वृत्तिमाश्रिताः।  
@@ -247,6 +282,11 @@ And duly saluting the Rishi and saluted by him, after their conversation was ove
 <details><summary>Ganguli</summary>
 
 "Yajnasena always cherished the desire of bestowing his daughter on Kiriti (Arjuna), the son of Pandu. But he never spoke of it to anybody.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णॆयन्नु पांडव किरीटिगे कॊडबेकॆंदु यज्ञसेननु सदा बयसिद्दरू, अदन्नु यारिगू बहिरंगपडिसिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -280,6 +320,11 @@ And duly saluting the Rishi and saluted by him, after their conversation was ove
 And, O Janamejaya, the king of Panchala thinking of Arjuna caused a very stiff bow to be made that was incapable of being bent by any except Arjuna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत जनमेजय! कौंतेयर अन्वेषणॆय सलुवागि पांचाल्यनु बग्गिसलु असाध्यवाद ऒंदु दृढ बिल्लन्नु माडिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽन्वेषमाणः कौन्तेयं पाञ्चाल्यो जनमेजय।  
@@ -310,6 +355,11 @@ And, O Janamejaya, the king of Panchala thinking of Arjuna caused a very stiff b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राज! अंतरिक्षदल्लि ऒंदु कृत्रिम यंत्रवन्नु रचिसि, आ यंत्रक्कॆ चिन्नद ऒंदु लक्ष्यवन्नु इरिसिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -351,6 +401,11 @@ And, O Janamejaya, the king of Panchala thinking of Arjuna caused a very stiff b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्रुपदनु हेळिदनु: “ई धनुस्सन्नु कट्टि, कट्टियाद नंतर ई यंत्रद मूलक आ लक्ष्यक्कॆ यारु बाणवन्नु हॊडॆयुववनो अवनिगे नन्न मगळु दॊरॆयुवळु!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -396,6 +451,11 @@ Causing some machinery to be erected in the sky, the king set up a mark attached
 "Vaisampayana continued, 'With these words king Drupada proclaimed the Swayamvara. On hearing of them, O Bharata, the kings of other lands came to his capital. And there came also many illustrious Rishis desirous of beholding the Swayamvara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई रीति राज द्रुपदनु ऎल्ल कडॆयल्लि घोषणॆ माडिसिदनु. भारत! अदन्नु केळि ऎल्ला राजरु अल्लि ऒंदुगूडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति स द्रुपदो राजा स्वयंवरमघोषयत्।  
@@ -419,6 +479,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And there came also, O king, Duryodhana and the Kurus accompanied by Kama. There also came many superior Brahmanas from every country.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृपने! स्वयंवरवन्नु वीक्षिसलु महात्म ऋषिगळु हागू कर्णनन्नॊडगूडि दुर्योधनन मुंदाळत्वदल्लि कौरवरू आगमिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -446,6 +511,13 @@ And there came also, O king, Duryodhana and the Kurus accompanied by Kama. There
 <details><summary>Ganguli</summary>
 
 And the monarchs who came there were all received with reverence by the illustrious Drupada. Desirous of beholding the Swayamvara, the citizens, roaring like the sea, all took their seats on the platforms that were erected around the amphitheatre. The monarch entered the grand amphitheatre by the north-eastern gate. And the amphitheatre which itself had been erected on an auspicious and level plain to the north-east of Drupada's capital, was surrounded by beautiful mansions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुत्तल देशगळिंद महाभाग ब्राह्मणरु आगमिसिदरु मत्तु राजगणगळॆल्लवू महात्म द्रुपदनिंद स्वागतिसल्पट्टवु.
+
+भिरुगाळिगॆ सिलुकिद समुद्रदंतॆ भोर्गरॆयुत्तिरुव पुरजन समूहवु आ शिशुमारपुरदल्लि ऒंदुगूडितु, पार्थिवरॆल्लरू अल्लि तंगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -488,6 +560,11 @@ And the monarchs who came there were all received with reverence by the illustri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नगरद पूर्वोत्तर दिशॆयल्लि सम भूमिप्रदेशदल्लि सुत्तलू सुंदर भवनगळिंद आवृत शोभायमान समाजवाटिकॆयन्नु निर्मिसलागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिशुमारशिरः प्राप्य न्यविशंस्ते स्म पार्थिवाः।  
@@ -524,6 +601,11 @@ And the monarchs who came there were all received with reverence by the illustri
 And it was enclosed on all sides with high walls and a moat with arched doorways here and there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु सुत्तलू प्राकार, तोरणगळिंद अलंकृत द्वारगळु मत्तु बण्ण बण्णद बावुटगळिंद आवृतवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राकारपरिखोपेतो द्वारतोरणमण्डितः ।  
@@ -543,6 +625,11 @@ And it was enclosed on all sides with high walls and a moat with arched doorways
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नूरारु वाद्यगळ ध्वनियिंद अदु तुंबिकॊंडित्तु. अत्त्युत्तम धूपदिंद सुगंधितगॊंडु, चंदनोदकदिंद सिंचितगॊंडु, हूमालॆगळिंद अलंकृतगॊंडित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -573,6 +660,11 @@ And it was enclosed on all sides with high walls and a moat with arched doorways
 <details><summary>Ganguli</summary>
 
 The vast amphitheatre was also shaded by a canopy of various colours. And resounding with the notes of thousands of trumpets, it was scented with black aloes and sprinkled all over with water mixed with sandal-paste and decorated with garlands of flowers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदु आकाशवन्ने सीळिबिडुवंतिरुव कैलासशिखरदष्टु ऎत्तरवागि, बहळ नैपुण्यतॆयिंद कट्टल्पट्ट, बंगारद जालिगळु मत्तु मणि कुट्ठिमगळिंद भूषित, सुखारोहणक्कॆ अनुकूलकर मॆट्टिलुगळु मत्तु नॆरळिगागि कॊडॆगळन्नु हॊत्त महासनगळन्नॊळगॊंड, प्राकारदिंद सुत्तलू आवृतगॊंडित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -637,6 +729,11 @@ It was surrounded with high mansions perfectly white and resembling the cloud-ki
 And the fragrance therefrom could be perceived from the distance of a Yojana (eight miles).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ प्राकारदल्लि असामान्य अति श्रेष्ठ रत्नगंबळियन्नु हासलागित्तु, मत्तु अल्लिय धूपद सुगंधवु श्वेतहंसदंतॆ ऒंदु योजन दूरदवरॆगू पसरिसित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्रग्दामसमवच्छन्नैरगुरूत्तमवासितैः ।  
@@ -661,6 +758,11 @@ And the fragrance therefrom could be perceived from the distance of a Yojana (ei
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिमवाच्छादित शिखरदंतॆ विविध लोहगळिंद तयारिसिद शयनासनगळिंद शोभायमानवागिद्द आ स्थळक्कॆ ऒंदु नूरु द्वारगळिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -690,6 +792,11 @@ And the fragrance therefrom could be perceived from the distance of a Yojana (ei
 <details><summary>Ganguli</summary>
 
 And they were each furnished with a hundred doors wide enough to admit a crowd of persons; they were adorned with costly beds and carpets, and beautified with various metals; they resembled the peaks of the Himavat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒब्बरिगॊब्बरु स्पर्धिसुत्तिरुवंतॆ नाना रीतियल्लि अलंकृतराद ऎल्ल पार्थिवरू अल्लि विविध अंतस्तुगळल्लि आसीनरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -726,6 +833,11 @@ And they were each furnished with a hundred doors wide enough to admit a crowd o
 And in those seven-storied houses of various sizes dwelt the monarchs invited by Drupada whose persons were adorned with every ornament and who were possessed with the desire of excelling one another. And the inhabitants of the city and the country who had come to behold Krishna and taken their seats on the excellent platforms erected around, beheld seated within those mansions those lions among kings who were all endued with the energy of great souls. And those exalted sovereigns were all adorned with the fragrant paste of the black aloe. Of great liberality, they were all devoted to Brahma and they protected their kingdoms against all foes. And for their own good deeds they were loved by the whole world.
 
 "The Pandavas, too, entering that amphitheatre, sat with the Brahmanas and beheld the unequalled affluence of the king of the Panchalas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णॆय सौंदर्यवन्नु मात्र नोडि संतुष्टगॊळ्ळलु नॆरॆदिद्द पुरजन मत्तु ग्रामप्रदेशदवरु अवरिगष्टे सीमित मंचगळल्लि कुळितु अल्लि कुळितिरुव महासत्वपराक्रमिगळू, महाभागरू, कप्पु कस्तूरिगळिंद विभूषितरू, महाप्रसादरू, ब्राह्मणरूपिगळू, स्वराष्ट्रपरिरक्षकरू, सुकृतकर्मगळिगागि सर्वलोकप्रियरू, शोभायमानरू आद सिंहगळंतिरुव राजरुगळन्नु नोडुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -767,6 +879,11 @@ And in those seven-storied houses of various sizes dwelt the monarchs invited by
 And that concourse of princes, Brahmanas, and others, looking gay at the performances of actors and dancers (large presents of every kind of wealth being constantly made), began to swell day by day.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणर मध्यदल्लि कुळितिद्द पांडवरु, पांचाल राजन सरिसाटियिल्लदंथ संपत्तन्ने नोडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणैस्ते च सहिताः पाण्डवाः समुपाविशन्।  
@@ -793,6 +910,11 @@ And that concourse of princes, Brahmanas, and others, looking gay at the perform
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बहुदिनगळवरॆगॆ नॆरॆदिद्द गुंपु हॆच्चागुत्तले इत्तु. रत्नगळ राशिगळिंद तुंबिकॊंडित्तु मत्तु नटनर्तकरिंद शोभायमानवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समाजो ववृधे स राजन् दिवसान् बहून्।  
@@ -818,6 +940,13 @@ And that concourse of princes, Brahmanas, and others, looking gay at the perform
 <details><summary>Ganguli</summary>
 
 And it lasted, O king, several days, till on the sixteenth day when it was at its full, the daughter of Drupada, O thou bull of the Bharata race, having washed herself clean entered the amphitheatre, richly attired and adorned with every ornament and bearing in her hand a dish of gold (whereon were the usual offerings of Arghya) and a garland of flowers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रमणीय हदिनारनॆय दिन, वर्तमान समाजद मध्यॆ, मिंदु, हॊसवस्त्र मत्तु सर्वाभरणभूषितळागि द्रौपदियु काणिसिकॊंडळु.
+
+भरतर्षभ! कांचनदिंद अलंकृतगॊंड वीरमालॆयन्नु हिडिदु, द्रौपदियु रंगद मध्यॆ इळिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -854,6 +983,11 @@ And it lasted, O king, several days, till on the sixteenth day when it was at it
 Then the priest of the lunar race--a holy Brahmana conversant with all mantras--ignited the sacrificial fire and poured on it with due rites libations of clarified butter. And gratifying Agni by these libations and making the Brahmanas utter the auspicious formula of benediction, stopped the musical instruments that were playing all around.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मंत्रविद्वान, शुचिर्भूत सोमकर पुरोहित ब्राह्मणनु सुत्तलू दर्भॆयन्नु हरडि, अग्नियल्लि विधिवत्तागि आज्यद आहुतियन्नु नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरोहितः सोमकानां मन्त्रविद् ब्राह्मणः शुचिः।  
@@ -884,6 +1018,11 @@ Then the priest of the lunar race--a holy Brahmana conversant with all mantras--
 And when that vast amphitheatre, O monarch, became perfectly still, Dhrishtadyumna possessed of a voice deep as the sound of the kettledrum or the clouds, taking hold of his sister's arm, stood in the midst of that concourse, and said, with a voice loud and deep as the roar of the clouds, these charming words of excellent import, 'Hear ye assembled kings, this is the bow, that is the mark, and these are the arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नियन्नू मत्तु ब्राह्मणरन्नू तृप्तिपडिसिद नंतर, स्वस्ति वाचन माडि, ऎल्ला कडॆयल्लियू वाद्यसंगीतगळन्नु निल्लिसलु सूचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संतर्पयित्वा ज्वलनं ब्राह्मणान् स्वस्ति वाच्य च।  
@@ -905,6 +1044,11 @@ And when that vast amphitheatre, O monarch, became perfectly still, Dhrishtadyum
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! निःशब्धवाद कूडले धृष्टद्युम्ननु रंगमध्यक्कॆ होगि, मेघगंभीर ध्वनियल्लि ई सुलक्षण अर्थगर्भित मातुगळन्नु आडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -948,6 +1092,11 @@ And when that vast amphitheatre, O monarch, became perfectly still, Dhrishtadyum
 Shoot the mark through the orifice of the machine with these five sharpened arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“इल्लि नॆरॆदिरुव राजरुगळॆल्ल केळिरि! ई बिल्लु, लक्ष्य मत्तु बाणगळन्नु सरियागि नोडिकॊळ्ळि. नीवु चक्रदल्लिरुव छिद्रद मूलक ई ऐदु बाणगळन्नु बिट्टु आ लक्ष्यवन्नु हॊडॆयबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं धनुर्लक्ष्यमिमे च बाणाः  
@@ -982,6 +1131,11 @@ Shoot the mark through the orifice of the machine with these five sharpened arro
 Truly do I say that, possessed of lineage, beauty of persons, and strength whoever achieveth this great feat shall obtain today this my sister, Krishna for his wife.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुल, रूप मत्तु बलवंत यारु ई दुष्कर कार्यवन्नु माडुत्तानॆयो अवनिगे नन्न तंगि कृष्णॆयु पत्नियागि होगुत्ताळॆ ऎंब भविष्यवाणियन्नु नुडियुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतन्महत् कर्म करोति यो वै  
@@ -1011,6 +1165,11 @@ Truly do I say that, possessed of lineage, beauty of persons, and strength whoev
 Having thus spoken unto the assembled monarchs Drupada's son then addressed his sister, reciting unto her the names and lineages and achievements of those assembled lords of the earth.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति हेळिद नंतर द्रुपद पुत्रनु, द्रौपदिगॆ अल्लि नॆरॆदिरुव ऎल्ला नृपतिगळ हॆसरु, गोत्र, मत्तु कार्यगळन्नु हॊगळ तॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानेवमुक्त्वा द्रुपदस्य पुत्रः  
@@ -1022,6 +1181,11 @@ Having thus spoken unto the assembled monarchs Drupada's son then addressed his 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यों कहकर द्रुपदकुमार धृष्टद्युम्नने वहाँ आये हुए राजाओंके नाम, गोत्र और पराक्रमका वर्णन करते हुए अपनी बहिन द्रौपदीसे इस प्रकार कहा॥३७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि स्वयंवरपर्वदल्लि धृष्टध्युम्नवाक्यदल्लि नूराऎप्पत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -43,6 +43,11 @@ title_full = "068 भीमसेनका क्रोध एवं अर्�
 
 भीमसेनका क्रोध एवं अर्जुनका उन्हें शान्त करना, विकर्णकी धर्मसंगत बातका कर्णके द्वारा विरोध, द्रौपदीका चीरहरण एवं भगवान्‌द्वारा उसकी लज्जारक्षा तथा विदुरके द्वारा प्रह्लादका उदाहरण देकर सभासदोंको विरोधके लिये प्रेरित करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीमनु कोपदिंद युधिष्ठिरन कैगळन्नु सुडलु सहदेवनिगॆ बॆंकियुन्नु तरलु हेळुवुदु मत्तु अर्जुननु अवनन्नु तडॆयुवुदु (1-10). द्रौपदियन्नु गॆल्ललिल्ल ऎंदु विकर्णनु तन्न अभिप्रायवन्नु हेळिदुदु (11-25). कर्णनु विकर्णनन्नु जरॆदु द्रौपदि मत्तु पांडवर वस्त्रगळन्नु कळचुवंतॆ दुःशासननिगॆ हेळुवुदु (26-39). द्रौपदिय वस्त्रवु अक्षयवादुदु (40-43). भीमसेनन प्रतिज्ञॆ (44-50). विदुरन नीति (51-80). दुःशासननु प्रलपिसुत्तिरुव द्रौपदियन्नु सभामध्यक्कॆ ऎळॆयुवुदु (81-82).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -61,6 +66,11 @@ title_full = "068 भीमसेनका क्रोध एवं अर्�
 <details><summary>Ganguli</summary>
 
 "Bhima said,--'O Yudhishthira, gamblers have in their houses many women of loose character. They do not yet stake those women having kindness for them even.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमनु हेळिदनु: “युधिष्ठिर! जूजुगारर देशदल्लि वैश्यॆयरु बहळष्टु इरुत्तारॆ. आदरॆ अवरन्नु ऎंदू पणवागि इडुवुदिल्ल. याकॆंदरॆ अंथवर मेलू अवरिगॆ दयविरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -107,6 +117,11 @@ _भीमसेन बोले—_ भैया युधिष्ठिर! �
 Whatever wealth and other excellent articles the king of Kasi gave, whatever, gems, animals, wealth, coats of mail and weapons that other kings of the earth gave, our kingdom, thyself and ourselves, have all been won by the foes. At all this my wrath was not excited for thou art our lord.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+काशिराजनु तंद कप्प, मत्तु नम्म ऎल्ल विशाल संपत्तु, अन्य पृथिवीपालकरु उडुगॊरॆयागि तंदिद्द रत्नगळु, वाहनगळु, धन, कवचगळु, आयुधगळु, राज्य मत्तु स्वयं नम्मन्नु जूजिनल्लि इतररिगॆ सोतिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काश्यो यद् धनमाहार्षीद् द्रव्यं यच्चान्यदुत्तमम्।  
@@ -132,6 +147,11 @@ Whatever wealth and other excellent articles the king of Kasi gave, whatever, ge
 <details><summary>Ganguli</summary>
 
 This, however, I regard as a highly improper act--this act of staking Draupadi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ इदरल्लि ननगॆ कोप बरलिल्ल. याकॆंदरॆ नीनु इवॆल्लवुगळ ऒडॆय. आदरॆ द्रौपदियन्नु पणविट्टु नीनु अतिक्रमिसिदॆ ऎंदु नन्न अभिप्राय.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -165,6 +185,11 @@ This, however, I regard as a highly improper act--this act of staking Draupadi.
 This innocent girl deserveth not this treatment. Having obtained the Pandavas as her lords, it is for thee alone that she is being thus persecuted by the low, despicable, cruel, and mean-minded Kauravas. It is for her sake, O king, that my anger falleth on thee. I shall burn those hands of thine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ अवळु अर्हळल्ल. बालकियादाग पांडवरन्नु पडॆद अवळु नीनु माडिद कॆलसदिंदागि ईग क्षुद्र, असत्य, मोसमाडुवुदरल्लि आनंदहॊंदुव कौरवरिगॆ सिक्कि बिद्दिद्दाळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा ह्यनर्हती बाला पाण्डवान् प्राप्य कौरवैः।  
@@ -188,6 +213,11 @@ This innocent girl deserveth not this treatment. Having obtained the Pandavas as
 <details><summary>Ganguli</summary>
 
 Sahadeva, bring some fire."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! इवळिंदागि नानु नन्न सिट्टन्नु निन्न मेलॆ उरुळिसुत्तिद्देनॆ. निन्न कैगळन्नु सुडुत्तेनॆ. सहदेव! अग्नियन्नु तॆगॆदुकॊंडु बा!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -231,6 +261,11 @@ Sahadeva, bring some fire."
 'Arjuna hearing this, said,--'Thou hast never, O Bhimasena, before this uttered such words as these. Assuredly thy high morality hath been destroyed by these cruel foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “भीमसेन! इदक्कॆ मॊदलु नीनु ई रीतिय मातुगळन्नाडिरलिल्ल. निन्नल्लिरुव धर्मगौरववन्नु निन्न वैरिगळु खंडितवागियू नाशपडिसिदंतिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न पुरा भीमसेन त्वमीदृशीर्वदिता गिरः।  
@@ -254,6 +289,11 @@ _अर्जुन बोले—_ भैया भीमसेन! तुम�
 <details><summary>Ganguli</summary>
 
 Thou shouldst not fulfil the wishes of the enemy. Practise thou the highest morality.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैरिगळ योजनॆयल्लि बीळबेड. उत्तम धर्मदंतॆ नडॆदुको. ज्येष्ठ भ्रात धार्मिकनन्नु अतिक्रमिसुव अर्हतॆ यारिगू इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -292,6 +332,11 @@ Thou shouldst not fulfil the wishes of the enemy. Practise thou the highest mora
 Whom doth it behave to transgress his virtuous eldest brother? The king was summoned by the foe, and remembering the usage of the Kshatriyas, he played at dice against his will. That is certainly conducive to our great fame.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रु आह्वानित राजनु क्षात्रधर्मवन्नु तिळिदु शत्रुगळ इच्छॆयंतॆ जूजाडिदनु. अदे महा कीर्तिकरवादुदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहूतो हि परै राजा क्षात्रं व्रतमनुस्मरन्।  
@@ -325,6 +370,11 @@ Whom doth it behave to transgress his virtuous eldest brother? The king was summ
 <details><summary>Ganguli</summary>
 
 'Bhima said,--'If I had not known, O Dhananjaya, that the king had acted according to Kshatriya usage, then I would have, taking his hands together by sheer force, burnt them in a blazing fire."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेननु हेळिदनु: “धनंजय! तनगागि इदन्नॆल्ल माडिदनॆंदु नानु योचिसिद्दरॆ इवन ऎरडू कैगळन्नु बलवंतवागि बिगिदु उरियुत्तिरुव बॆंकियल्लि सुडुत्तिद्दॆ!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -367,6 +417,11 @@ _भीमसेनने कहा—_ अर्जुन! यदि मैं 
 Vaisampayana continued,--"Beholding the Pandavas thus distressed and the princess of Panchala also thus afflicted, Vikarna the son of Dhritarashtra said--'Ye kings, answer ye the question that hath been asked by Yajnaseni.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग दुःखित पांडवरन्नू मत्तु कष्टदल्लिरुव पांचालियन्नू नोडिद धृतराष्ट्रज विकर्णनु ई रीति हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तान् दुःखितान् दृष्ट्वा पाण्डवान् धृतराष्ट्रजः।  
@@ -390,6 +445,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 If we do not judge a matter referred to us, all of us will assuredly have to go to hell without delay.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“पार्थिवरे! याज्ञसेनियु केळिद प्रश्नॆगॆ उत्तरिसि. नावु आ मातन्नु निर्धरिसबेकु. इल्लदिद्दरॆ नरकक्कॆ होगुवुदिल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -417,6 +477,11 @@ If we do not judge a matter referred to us, all of us will assuredly have to go 
 How is that Bhishma and Dhritarashtra, both of whom are the oldest of the Kurus, as also the high-souled Vidura, do not say anything!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्म मत्तु धृतराष्ट्ररु कुरुवृद्धरु. अवरु मत्तु महामति विदुर इल्लि इद्दू मातनाडुत्तिल्लवल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मश्च धृतराष्ट्रश्च कुरुवृद्धतमावुभौ ।  
@@ -442,6 +507,11 @@ How is that Bhishma and Dhritarashtra, both of whom are the oldest of the Kurus,
 The son of Bharadwaja who is the preceptor of us, as also Kripa, is here. Why do not these best of regenerate ones answer the question?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नम्मॆल्लर आचार्य भारद्वाज द्रोणनू कृपनू इल्लिद्दारॆ. आदरू आ द्विजसत्तमरु ई प्रश्नॆय कुरितु मातनाडुत्तिल्लवल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भारद्वाजश्च सर्वेषामाचार्यः कृप एव च।  
@@ -465,6 +535,11 @@ The son of Bharadwaja who is the preceptor of us, as also Kripa, is here. Why do
 <details><summary>Ganguli</summary>
 
 Let also those other kings assembled here from all directions answer according to their judgment this question, leaving aside all motives of gain and anger.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वदिक्कुगळिंद बंदु इल्लि नॆरॆदिरुव अन्य पृथिवीपालकरू कूड कामक्रोधगळन्नु तॊरॆदु अवरिगॆ तिळिदंतॆ मातनाडबेकु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -498,6 +573,11 @@ Let also those other kings assembled here from all directions answer according t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिवरे! अत्यंत सुंदरि द्रौपदियु पुनः पुनः केळिद प्रश्नॆयन्नु गमनिसि. अदन्नु विमर्शिसि, परवागिरलि विरुद्धवागिरलि, अदक्कॆ उत्तरवन्नु नीडि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदिदं द्रौपदीवाक्यमुक्तवत्यसकृच्छुभा ।  
@@ -529,6 +609,11 @@ Let also those other kings assembled here from all directions answer according t
 Ye kings, answer ye the question that hath been asked by this blessed daughter of king Drupada, and declare after reflection on which side each of ye is.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति अवनु सर्व सभासदरल्लि अनेकबारि केळिकॊंडनु. आदरू अल्लिद्द पृथिवीपालकरु ऒळ्ळॆयदाद अथवा कॆट्टुदाद एनन्नू हेळलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स बहुशः सर्वानुक्तवांस्तान् सभासदः।  
@@ -552,6 +637,11 @@ Ye kings, answer ye the question that hath been asked by this blessed daughter o
 <details><summary>Ganguli</summary>
 
 Thus did Vikarna repeatedly appeal to those that were in that assembly. But those kings answered him not one word, good or ill. And Vikarna having repeatedly appealed to all the kings began to rub his hands and sigh like a snake.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विकर्णनु सर्व पृथिवीपालकरल्लि पुनः पुनः केळिकॊंडनंतर, कै कै तिवियुत्ता निट्टिसुरु बिडुत्ता हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -579,6 +669,11 @@ Thus did Vikarna repeatedly appeal to those that were in that assembly. But thos
 And at last the prince said--'Ye kings of the earth, ye Kauravas, whether ye answer this question or not, I will say what I regard as just and proper. Ye foremost of men, it hath been said that hunting, drinking, gambling, and too much enjoyment of women, are the four vices of kings. The man, that is addicted to these, liveth forsaking virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पृथिवीपालकरे! निम्म उत्तरवन्नु हेळि अथवा हेळदे इरि. कौरवरे! आदरॆ नानु मात्र ई विषयदल्लि न्यायवॆंदु तिळिदुदन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विब्रूत पृथिवीपाला वाक्यं मा वा कथंचन।  
@@ -604,6 +699,11 @@ And at last the prince said--'Ye kings of the earth, ye Kauravas, whether ye ans
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरश्रेष्ठरे! महीक्षितर नाल्कु व्यसनगळ कुरितु हेळुत्तारॆ: बेटॆयाडुवुदु, मदिर सेवनॆ, जूजाडुवुदु मत्तु द्वंद्वयुद्ध माडुवुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -641,6 +741,11 @@ And at last the prince said--'Ye kings of the earth, ye Kauravas, whether ye ans
 And people do not regard the acts done by a person who is thus improperly engaged, as of any authority.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवुगळल्लि निरतनाद नरनु धर्मवन्नु तॊरॆदु नडॆदुकॊळ्ळुत्तानॆ, मत्तु यथायुक्तवागि माडिद क्रियॆगळन्नु लोकवु परिगणिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतेषु हि नरः सक्तो धर्ममुत्सृज्य वर्तते।  
@@ -671,6 +776,11 @@ And people do not regard the acts done by a person who is thus improperly engage
 This son of Pandu, while deeply engaged in one of these vicious acts, urged thereto by deceitful gamblers, made Draupadi a stake. The innocent Draupadi is, besides, the common wife of all the sons of Pandu. And the king, having first lost himself offered her as a stake. And Suvala himself desirous of a stake, indeed prevailed upon the king to stake this Krishna. Reflecting upon all these circumstances, I regard Draupadi as not won."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यसनदल्लि निरतनागिद्द पांडुपुत्रनु भावुकतॆयिंद वर्तिसि जूजुकोररु जूजिगॆंदु करॆदाग द्रौपदियन्नु पणवन्नागिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदयं पाण्डुपुत्रेण व्यसने वर्तता भृशम्।  
@@ -695,6 +805,11 @@ This son of Pandu, while deeply engaged in one of these vicious acts, urged ther
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई अनिंदितॆयु सर्व पांडवर साधारण पत्नि. इवळन्नु पणवागिडुव मॊदले पांडवनु तन्न स्वातंत्र्यवन्नु कळॆदुकॊंडिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -724,6 +839,11 @@ This son of Pandu, while deeply engaged in one of these vicious acts, urged ther
 <details><summary>Ganguli</summary>
 
 "Hearing these words, a loud uproar rose from among those present in that assembly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पणवु बेकिद्दाग सौबलनु कृष्णॆय कुरितु हेळिदनु. इवॆल्लवन्नू विचारिसिदरॆ अवळन्नु गॆद्दायितु ऎंदु ननगॆ अन्निसुवुदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -756,6 +876,11 @@ This son of Pandu, while deeply engaged in one of these vicious acts, urged ther
 And they all applauded Vikarna and censured the son of Suvala. And at that sound, the son of Radha, deprived of his senses by anger, waving his well-shaped arms, said these words,--'O Vikarna, many opposite and inconsistent conditions are noticeable in this assembly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद कूडले आ सभॆयिंद महा कोलाहलवु केळि बंदितु. विकर्णनन्नु प्रशंसिसलायितु मत्तु सौबलनन्नु निंदिसलायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा महान् नादः सभ्यानामुदतिष्ठत।  
@@ -775,6 +900,11 @@ And they all applauded Vikarna and censured the son of Suvala. And at that sound
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ शब्धवु कडिमॆयादाग क्रोधमूर्छित राधेयनु तन्न सुंदर बाहुवन्नु हिडिदु ई मातुगळन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -810,6 +940,11 @@ And they all applauded Vikarna and censured the son of Suvala. And at that sound
 <details><summary>Ganguli</summary>
 
 Like fire produced from a faggot, consuming the faggot itself, this thy ire will consume thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“अरणियिंद उत्पन्न बॆंकियु हेगॆ कट्टिगॆयन्ने सुडुत्तदॆयो हागॆ विकर्णन मातुगळल्लि बहळष्टु वैकृतगळु कंडुबरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -881,6 +1016,11 @@ These personages here, though urged by Krishna, have not uttered a word.
 They all regard the daughter of Drupada to have been properly won.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णॆयु बहळष्टु ऒत्तायिसिदरू इल्लिरुववरु अवळिगॆ उत्तरिसलिल्ल. एकॆंदरॆ, दृपदात्मजॆयन्नु धर्मपूरकवागिये गॆद्दिद्देवॆ ऎंदु ननगॆ मत्तु अवरिगॆ अन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते न किंचिदप्याहुश्चोदिता ह्यपि कृष्णया।  
@@ -912,6 +1052,11 @@ They all regard the daughter of Drupada to have been properly won.
 Thou alone, O son of Dhritarashtra in consequence of thy immature years, art bursting with wrath, for though but a boy thou speakest in the assembly as if thou wert old.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धार्तराष्ट्र! नीनु निन्न केवल बाल्यतनवन्नु तोरिसिकॊळ्ळुत्तिद्दीयॆ. सभामध्यदल्लि निन्न हिरियरु हेळबहुदागिद्दुदन्नु इन्नू बालकनाद नीनु हेळुत्तिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं तु केवलबाल्येन धार्तराष्ट्र विदीर्यसे।  
@@ -940,6 +1085,11 @@ Thou alone, O son of Dhritarashtra in consequence of thy immature years, art bur
 <details><summary>Ganguli</summary>
 
 O younger brother of Duryodhana, thou dost not know what morality truly is, for thou sayest like a fool that this Krishna who hath been (justly) won as not won at all.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधनन किरिय तम्मनाद निनगॆ धर्मवेनॆंदु तिळिदिल्ल. आदुदरिंदले अल्पबुद्धिय नीनु कृष्णॆयन्नु गॆद्दिद्दरू गॆल्ललिल्लवॆंदु हेळुत्तिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -973,6 +1123,11 @@ O younger brother of Duryodhana, thou dost not know what morality truly is, for 
 O son of Dhritarashtra, how dost thou regard Krishna as not won, when the eldest of the Pandavas before this assembly staked all his possessions?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रज! पांडवाग्रजनु सभॆयल्लि सर्वस्ववन्नू कळॆदुकॊंडाग कृष्णॆयन्नु गॆल्ललिल्ल ऎंदु हेगॆ हेळुत्तीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं ह्यविजितां कृष्णां मन्यसे धृतराष्ट्रज।  
@@ -996,6 +1151,11 @@ O son of Dhritarashtra, how dost thou regard Krishna as not won, when the eldest
 <details><summary>Ganguli</summary>
 
 O bull of the Bharata race, Draupadi is included in all the possessions (of Yudhishthira). Therefore, why regardest thou Krishna who hath been justly won as not won?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! द्रौपदियु अवन सर्वस्वद ऒंदु भागवल्लवे? हागिरुवाग कृष्णॆयन्नु धर्मपूर्वकवागि गॆल्ललिल्ल ऎंदु नीनु हेगॆ अभिप्राय पडुत्तीयॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1025,6 +1185,11 @@ O bull of the Bharata race, Draupadi is included in all the possessions (of Yudh
 Draupadi had been mentioned (by Suvala) and approved of as a stake by the Pandavas. For what reason then dost thou yet regard her as not won?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न तिळुवळिकॆयल्लिद्दु पांडवनु द्रौपदिय हॆसरु हेळि पणवन्निट्टिद्दानॆ. हागिरुवाग नीनु हेगॆ अवळन्नु गॆल्ललिल्ल ऎंदु हेळुत्तीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीर्तिता द्रौपदी वाचा अनुज्ञाता च पाण्डवैः।  
@@ -1048,6 +1213,11 @@ Draupadi had been mentioned (by Suvala) and approved of as a stake by the Pandav
 <details><summary>Ganguli</summary>
 
 Or, if thou thinkest that bringing her hither attired in a single piece of cloth, is an action of impropriety, listen to certain excellent reasons I will give.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ निन्न अभिप्रायदल्लि एकवस्त्रळादवळन्नु सभॆगॆ ऎळॆदु तंदिद्दुदु अधर्म ऎंदादरॆ अदर कुरितु नानु हेळुव मातन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1077,6 +1247,13 @@ Or, if thou thinkest that bringing her hither attired in a single piece of cloth
 O son of the Kuru race, the gods have ordained only one husband for one woman. This Draupadi, however, hath many husbands. Therefore, certain it is that she is an unchaste woman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! स्त्रीगॆ ऒब्बने पति ऎंदु दैवविहितवागिद्दुदु. अनेकर वशळागिरुव इवळु बंधकि ऎन्नुवुदु विनिश्चित.
+
+नन्न अभिप्रायदल्लि अंथवळन्नु सभॆगॆ करॆतरुवुदरल्लि अथवा एकवस्त्रदल्लिरुवुदागली अथवा आ विषयदल्लि विवस्त्रळागिद्दरू एनू तप्पिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एको भर्ता स्त्रिया देवैर्विहितः कुरुनन्दन।  
@@ -1104,6 +1281,11 @@ O son of the Kuru race, the gods have ordained only one husband for one woman. T
 To bring her, therefore, into this assembly attired though she be in one piece of cloth--even to uncover her is not at all an act that may cause surprise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवळु पांडवर स्वत्तु मत्तु अवरॆल्लरन्नू धर्मप्रकारवागि संपत्तिन समेत सौबलनु गॆद्दिरुवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्चैषां द्रविणं किंचिद् या चैषा ये च पाण्डवाः।  
@@ -1127,6 +1309,11 @@ To bring her, therefore, into this assembly attired though she be in one piece o
 <details><summary>Ganguli</summary>
 
 Whatever wealth the Pandavas had--she herself and these Pandavas themselves,--have all been justly won by the son of Suvala. O Dussasana, this Vikarna speaking words of (apparent) wisdom is but a boy. Take off the robes of the Pandavas as also the attire of Draupadi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुःशासन! ई विकर्णनु बालकनंतॆ तिळियदे मातनाडुत्तिद्दानॆ. पांडवर मत्तु द्रौपदिय बट्टॆगळन्नु कळचु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1159,6 +1346,11 @@ Whatever wealth the Pandavas had--she herself and these Pandavas themselves,--ha
 Hearing these words the Pandavas, O Bharata, took of their upper garments and throwing them down sat in that assembly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! इदन्नु केळिद सर्व पांडवरू तम्म तम्म वस्त्रगळन्नु उत्तरीयगळन्नु तॆगॆदु सभॆयल्लि कुळितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा पाण्डवाः सर्वे स्वानि वासांसि भारत।  
@@ -1187,6 +1379,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Then Dussasana, O king, forcibly seizing Draupadi's attire before the eyes of all, began to drag it off her person."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग दुःशासननु सभामध्यदल्लि द्रौपदिय बट्टॆयन्नु बलवंतवागि एळॆयलु प्रारंभिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1446,6 +1643,11 @@ And while Yajnaseni was crying aloud to Krishna, also called Vishnu and Hari and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! आदरॆ द्रौपदिय वस्त्रवन्नु ऎळॆयुत्तिद्द हागॆ प्रतीसारि अदे रीतिय वस्त्रवु पुनः कंडु बरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आकृष्यमाणे वसने द्रौपद्यास्तु विशाम्पते।  
@@ -1499,6 +1701,13 @@ And while Yajnaseni was crying aloud to Krishna, also called Vishnu and Hari and
 And, O monarch as the attire of Draupadi was being dragged, after one was taken off, another of the same kind, appeared covering her. And thus did it continue till many clothes were seen. And, O exalted on, owing to the protection of Dharma, hundreds upon hundreds of robes of many hues came off Draupadi's person. And there arose then a deep uproar of many many voices. And the kings present in that assembly beholding that most extraordinary of all sights in the world, began to applaud Draupadi and censure the son of Dhritarashtra. And Bhima then, squeezing his hands, with lips quivering in rage, swore in the midst of all those kings a terrible oath in a loud voice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ अद्भुतवन्नु नोडिद लोकद सर्व महीक्षितरल्लि घोर ध्वनियल्लि हलहल शब्ध उंटायितु.
+
+अग आ राजमध्यदल्लि क्रोधदिंद तुटिगळु कंपिसुत्तिरलु भीमनु कै कै तिरुवुत्ता महा ध्वनियल्लि शापवन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो हलहलाशब्दस्तत्रासीद् घोरदर्शनः ।  
@@ -1546,6 +1755,11 @@ And, O monarch as the attire of Draupadi was being dragged, after one was taken 
 "And Bhima said,--Hear these words of mine, ye Kshatriyas of the world. Words such as these were never before uttered by other men, nor will anybody in the future ever utter them. Ye lords of earth, if having spoken these words I do not accomplish them hereafter, let me not obtain the region of my deceased ancestors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ई लोकदल्लि वासिसुव क्षत्रियरे! इदर मॊदलु यारू हेळिरद मत्तु इदर नंतर यारू हेळलारद नन्न ई मातुगळन्नु हृदयपूर्वकवागि केळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं मे वाक्यमादध्वं क्षत्रिया लोकवासिनः।  
@@ -1571,6 +1785,11 @@ _भीमसेनने कहा—_ देश-देशान्तरके
 <details><summary>Ganguli</summary>
 
 Tearing open in battle, by sheer force, the breast of this wretch, this wicked-minded scoundrel of the Bharata race, if I do not drink his life-blood, let me not obtain the region of my ancestors."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथिवीश्वररे! इंदु नानु हेळुव हागॆ माडदे युद्धदल्लि पापि दुर्जाति भारतरिगॆ हॊरताद इवन ऎदॆयन्नु बलवंतवागि सीळि रक्तवन्नु कुडियदे इद्दरॆ नन्न सर्व पितामहर गतियन्नु पडॆयदे इरलि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1605,6 +1824,11 @@ Tearing open in battle, by sheer force, the breast of this wretch, this wicked-m
 Vaisampayana continued,--"Hearing these terrible words of Bhima that made the down of the auditors to stand on end, everybody present there applauded him and censured the son of Dhritarashtra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन ई वचनवन्नु केळिद सर्वलोकगळू हर्षितगॊंडवु. अवनन्नु बहळष्टु गौरविसिदरु मत्तु धृतराष्ट्रजनन्नु जरॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य ते तद् वचः श्रुत्वा रौद्रं लोमप्रहर्षणम्।  
@@ -1634,6 +1858,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And when a mass of clothes had been gathered in that assembly, all dragged from the person of Draupadi, Dussasana, tired and ashamed, sat down.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सभामध्यदल्लि बट्टॆगळ राशिये आगित्तु. आग दुःशासननु आयासगॊंडु नाचिकॆयिंद कॆळगॆ कुळितुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1667,6 +1896,11 @@ And when a mass of clothes had been gathered in that assembly, all dragged from 
 And beholding the sons of Kunti in that state, the persons--those gods among men--that were in that assembly all uttered the word 'Fie!'(on the son of Dhritarashtra). And the united voices of all became so loud that they made the down of anybody who heard them stand on end. And all the honest men that were in that assembly began to say,--'Alas! the Kauravas answer not the question that hath been put to them by Draupadi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ सभॆयल्लिद्द नरदेवतॆगळु कुंतीसुतरन्नु नोडि रोमांचन ध्वनियल्लि धिक्कार ऎंदु कूगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धिक्शब्दस्तु ततस्तत्र समभूल्लोमहर्षणः ।  
@@ -1690,6 +1924,11 @@ And beholding the sons of Kunti in that state, the persons--those gods among men
 <details><summary>Ganguli</summary>
 
 And all censuring Dhritarashtra together, made a loud clamour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरवरु अवळ प्रश्नॆगॆ उत्तरिसुत्तिल्ल ऎंदु जनरु धृतराष्ट्रनन्नु जरिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1721,6 +1960,11 @@ And all censuring Dhritarashtra together, made a loud clamour.
 <details><summary>Ganguli</summary>
 
 Then Vidura, that master of the science of morality, waving his hands and silencing every one, spake these words;--'Ye that are in this assembly, Draupadi having put her question is weeping helplessly. Ye are not answering her. Virtue and morality are being persecuted by such conduct. An afflicted person approacheth an assembly of good men, like one that is being consumed by fire. They that are in the assembly quench that fire and cool him by means of truth and morality.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग तन्न कै ऎत्ति सभासदरन्नु सुम्मनिसिरिद सर्वधर्मज्ञ विदुरनु ई मातुगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1759,6 +2003,11 @@ Then Vidura, that master of the science of morality, waving his hands and silenc
 The afflicted person asketh the assembly about his rights, as sanctioned by morality.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “प्रश्नॆयन्नु केळिद द्रौपदियु अनाथॆयंतॆ रोदिसुत्तिद्दाळॆ. सभ्यरे! अवळ प्रश्नॆयन्नु बिडिसदे इद्दरॆ धर्म पीडनवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपदी प्रश्नमुक्त्वैवं रोरवीति ह्यनाथवत्।  
@@ -1785,6 +2034,11 @@ _विदुरजी बोले—_ इस सभामें पधार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आर्तनागि सभॆगॆ बरुववनु प्रज्वलिसुव हव्यवाहनन हागॆ. सभिकरु सत्य मत्तु धर्मदिंद अवनन्नु प्रशांतगॊळिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1816,6 +2070,11 @@ _विदुरजी बोले—_ इस सभामें पधार�
 They that are in the assembly should, unmoved by interest and anger, answer the question.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आर्त मानवनु सभॆयल्लि धर्मप्रश्नॆयन्नु केळिदाग कामक्रोधगळ वशहोगदे आ प्रश्नॆयन्नु अल्लिये उत्तरिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मप्रश्नमतो ब्रूयादार्यः सत्येन मानवः।  
@@ -1839,6 +2098,11 @@ They that are in the assembly should, unmoved by interest and anger, answer the 
 <details><summary>Ganguli</summary>
 
 Ye kings, Vikarna hath answered the question, according to his own knowledge and judgment. Ye should also answer it as ye think proper. Knowing the rules of morality, and having attended an assembly, he that doth not answer a query that is put, incurreth half the demerit that attacheth to a lie.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिपरे! विकर्णनु तनगॆ तिळिद प्रमाणदल्लि प्रश्नॆयन्नु उत्तरिसिद्दानॆ. नीवु कूड निमगॆ तिळिद हागॆ ई प्रश्नॆय कुरितु मातनाडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1866,6 +2130,11 @@ Ye kings, Vikarna hath answered the question, according to his own knowledge and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सभॆयल्लि कुळितुकॊंडु प्रश्नॆगॆ उत्तरवन्नु नीडदे इद्दरॆ अवनु धर्मदर्शियागिद्दरू सुळ्ळनु हेळुवुदर अर्धदष्टु फलवन्नु अनुभविसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो हि प्रश्नं न विब्रूयाद् धर्मदर्शी सभां गतः।  
@@ -1889,6 +2158,11 @@ Ye kings, Vikarna hath answered the question, according to his own knowledge and
 <details><summary>Ganguli</summary>
 
 He, on the other hand, who, knowing the rules of morality and having joined an assembly answereth falsely, assuredly incurreth the sin of a lie.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मत्तु सभॆयल्लिद्दुकॊंडु धर्मदर्शियु प्रश्नॆयन्नु अधर्म रीतियल्लि उत्तरिसिदरॆ सुळ्ळुहेळुवुदर पूर्णफलवन्नु अनुभविसबेकागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1924,6 +2198,11 @@ The learned quote as an example in this connection the old history of Prahlada a
 "There was of old a chief of the Daityas of the name Prahlada.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ पुरातन इतिहास प्रह्लाद मत्तु मुनि आंगिरसर नडुविन संवादवन्नु उदाहरणॆयागि कॊडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -1954,6 +2233,11 @@ The learned quote as an example in this connection the old history of Prahlada a
 He had a son named Virochana. And Virochana, for the sake of obtaining a bride, quarrelled with Sudhanwan, the son of Angiras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रह्लादनॆंब हॆसरिन दैत्येंद्रन पुत्र विरोचननु ओर्व कन्यॆगोस्कर आंगिरस सुधन्वन ऎदुरादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रह्लादो नाम दैत्येन्द्रस्तस्य पुत्रो विरोचनः।  
@@ -1973,6 +2257,11 @@ He had a son named Virochana. And Virochana, for the sake of obtaining a bride, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कन्यॆयन्नु बयसिद अवरिब्बरू नानु उत्तम नानु उत्तम ऎंदु तम्म प्राणवन्ने पणविट्टु होराडिदरु ऎंदु केळिल्लवे?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1999,6 +2288,11 @@ He had a son named Virochana. And Virochana, for the sake of obtaining a bride, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बरू आ प्रश्नॆयन्नु विवादिसि प्रह्लादनल्लि केळिदरु: “नम्मिब्बरल्लि यारु श्रेष्ठ ऎन्नुव प्रश्नॆयन्नु उत्तरिसु. आदरॆ सुळ्ळन्नु हेळबेड.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोः प्रश्नविवादोऽभूत् प्रह्लादं तावपृच्छताम्।  
@@ -2018,6 +2312,11 @@ He had a son named Virochana. And Virochana, for the sake of obtaining a bride, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई विवाददिंद भीतनागि अवनु सुधन्वनन्नु नोडिदनु. आग सुधन्वनु कृद्धनागि ब्रह्मदंडतंतॆ प्रज्वलिसुत्ता इंतॆंदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2048,6 +2347,11 @@ He had a son named Virochana. And Virochana, for the sake of obtaining a bride, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“प्रह्लाद! ऒंदु वेळॆ नीनु सुळ्ळन्नु हेळिदरॆ अथवा एनन्नू हेळदे इद्दरॆ वज्रियु तन्न वज्रदिंद निन्न शिरवन्नु नूरु तुंडुगळन्नागि ऒडॆयुत्तानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2084,6 +2388,11 @@ He had a son named Virochana. And Virochana, for the sake of obtaining a bride, 
 <details><summary>Ganguli</summary>
 
 It hath been heard by us that they mutually wagered their lives, saying--I am superior,--I am superior,--for the sake of obtaining a bride. And after they had thus quarrelled with each other, they both made Prahlada the arbitrator to decide between them. And they asked him, saying;--Who amongst us is superior (to the other)? Answer this question. Speak not falsely. Frightened at this quarrel, Prahlada cast his eyes upon Sudhanwan. And Sudhanwan in rage, burning like unto the mace of Yama, told him,--If thou answerest falsely, or dost not answer at all thy head will then be split into a hundred pieces by the wielder of the thunderbolt with that bolt of his.--Thus addressed by Sudhanwan, the Daitya, trembling like a leaf of the fig tree, went to Kasyapa of great energy, for taking counsel with him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुधन्वन आ मातिगॆ दैत्यनु व्यतिथनागि अश्वत्थ ऎलॆयंतॆ तत्तरिसिदनु मत्तु समालोचिसलु महौजस कश्यपनल्लिगॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2123,6 +2432,11 @@ It hath been heard by us that they mutually wagered their lives, saying--I am su
 And Prahlada said,--'Thou art, O illustrious and exalted one, fully conversant with the rules of morality that should guide both the gods and the Asuras and the Brahmanas as well. Here, however, is a situation of great difficulty in respect of duty. Tell me, I ask thee, what regions are obtainable by them who upon being asked a question, answer it not, or answer it falsely.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रह्लादनु हेळिदनु: “नीनु देवतॆगळ मत्तु असुरर धर्मवन्नु तिळिदिद्दीयॆ. महाप्राज्ञ! ईग ओर्व ब्राह्मणन धर्मप्रश्नॆयन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं वै धर्मस्य विज्ञाता दैवस्येहासुरस्य च।  
@@ -2146,6 +2460,11 @@ _प्रह्लाद बोले—_ महाभाग! आप देव�
 <details><summary>Ganguli</summary>
 
 Kasyapa thus asked answered.--'He that knoweth, but answereth not a question from temptation, anger or fear, casteth upon himself a thousand nooses of Varuna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न केळिकॆयंतॆ ऒंदु प्रश्नॆगॆ निर्दिष्ठ उत्तरवन्नु नीडदिरुव अथवा सुळ्ळु उत्तरवन्नु नीडुववनिगॆ पर लोकदल्लि याव स्थानवु दॊरॆयुत्तदॆ ऎन्नुवुदन्नु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2176,6 +2495,11 @@ Kasyapa thus asked answered.--'He that knoweth, but answereth not a question fro
 <details><summary>Ganguli</summary>
 
 And the person who, cited as a witness with respect to any matter of ocular or auricular knowledge, speaketh carelessly, casteth a thousand nooses of Varuna upon his own person. On the completion of one full year, one such noose is loosened.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कश्यपनु हेळिदनु: “प्रश्नॆगॆ उत्तरवन्नु तिळिदू काम, क्रोध अथवा भयदिंद उत्तरिसदे इरुववनु तन्न मेलॆये सहस्र वरुण पाशगळन्नु बिडुगडॆमाडिकॊळ्ळुत्तानॆ. अंथह ऒंदु पाशवन्नु बिडिसिकॊळ्ळलू अवनिगॆ ऒंदु वर्ष बेकागुत्तदॆ. आदुदरिंद निनगॆ सत्यवु तिळिदिद्दरॆ सत्यवन्नु नेरवागि हेळिबिडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2286,6 +2610,11 @@ If virtue, pierced by sin, repaireth to an assembly (for aid), it is the duty of
 O Prahlada, they who answer falsely those that ask them about morality destroy the meritorious acts of their seven upper and seven lower generations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अधर्मदिंद इरितगॊंड धर्मनु सभॆगॆ बंदाग सभासदरु आ ईटियन्नु कित्तॊगॆयदिद्दरॆ अदु अल्लिरुववरन्नु इरियुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्धो धर्मो ह्यधर्मेण सभां यत्रोपपद्यते।  
@@ -2321,6 +2650,11 @@ O Prahlada, they who answer falsely those that ask them about morality destroy t
 The grief of one who hath lost all his wealth, of one who hath lost a son, of one who is in debt, of one who is separated from his companions, of a woman who hath lost her husband, of one that hath lost his all in consequence of the king's demand, of a woman who is sterile, of one who hath been devoured by a tiger (during his last struggles in the tiger's claws), of one who is a co-wife, and of one who hath been deprived of his property by false witnesses, have been said by the gods to be uniform in degree.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरल्लि श्रेष्ठनु अर्धवन्नु पडॆयुत्तानॆ, कर्तृवु कालुभागवन्नु पडॆयुत्तानॆ, मत्तु निंदिसबेकादवरन्नु निंदिसदे इद्द सभासदरु कालुभागवन्नु पडॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्धं हरति वै श्रेष्ठः पादो भवति कर्तृषु।  
@@ -2345,6 +2679,11 @@ The grief of one who hath lost all his wealth, of one who hath lost a son, of on
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निंदार्हनन्नु निंदिसुवुदरिंद श्रेष्ठनु तप्पिल्लदवनागुत्तानॆ मत्तु सभासदरु मुक्तरागुत्तारॆ. आग पापवु कर्तारनिगॆ होगुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2376,6 +2715,11 @@ The grief of one who hath lost all his wealth, of one who hath lost a son, of on
 These different sorts of grief are his who speaketh false.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रह्लाद! आदरॆ प्रश्नॆयन्नु तंदवनिगॆ धर्मद विरुद्धवन्नु हेळुववनु हिंदिन मत्तु मुंदिन एळु पीळिगॆगळवरॆगॆ दान-आहुतिगळ फलवन्नु नाशगॊळिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वितथं तु वदेयुर्ये धर्मं प्रह्लाद पृच्छते।  
@@ -2404,6 +2748,11 @@ These different sorts of grief are his who speaketh false.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संपत्तन्नु अपहरिसिकॊंडवन दुःख, पुत्रन कॊलॆयादवन दुःख, सालगारन प्रतियाद दुःख, राजन बंधियादवन दुःख, पतिविहीन स्त्रीय दुःख, दंडिनिंद तॊरॆयल्पट्टवन दुःख, इब्बरु हॆंडतियरिरुववन पत्निय दुःख, मत्तु साक्षिगळ ऎदुरु हॊडॆततिंदवन दुःख इवॆल्लवू दुःखगळू ऒंदे ऎंदु त्रिदशेश्वररु हेळुत्तारॆ. ई ऎल्ल दुःखगळिगू तप्पु उत्तरवन्नु नीडिदवनु इदे दुःखवन्नु अनुभविसित्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2457,6 +2806,11 @@ These different sorts of grief are his who speaketh false.
 A person becometh a witness in consequence of his having seen, heard, and understood a thing. Therefore, a witness should always tell the truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न समक्षमदल्लि यारु नोडुत्तानो अथवा केळुत्तानो अवनन्नु साक्षि ऎंदु करॆयुवुदरिंद अवनु सत्यवन्नु नुडिदनादरॆ अवन धर्म मत्तु अर्धगळु नाशवागुवुदिल्ल.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानि सर्वाणि दुःखानि प्राप्नोति वितथं ब्रुवन्।  
@@ -2498,6 +2852,11 @@ A person becometh a witness in consequence of his having seen, heard, and unders
 A truth-telling witness never loseth his religious merits and earthly possessions also.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “कश्यपन मातन्नु केळिद प्रह्लादनु पुत्रनिगॆ “निनगिंथ सुधन्वनु श्रेष्ठनु. एकॆंदरॆ ननगिंथ अंगिरसनु श्रेष्ठ” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कश्यपस्य वचः श्रुत्वा प्रह्लादः पुत्रमब्रवीत् ॥ ८५ ॥
@@ -2534,6 +2893,11 @@ A truth-telling witness never loseth his religious merits and earthly possession
 Hearing these words of Kasyapa, Prahlada told his son, "Sudhanwan is superior to thee, as indeed, (his father) Angiras is superior to me. The mother also of Sudhanwan is superior to thy mother. Therefore, O Virochana, this Sudhanwan is now the lord of the life." At these words of Prahlada, Sudhanwan said, "Since unmoved by affection for thy child, thou hast adhered to virtue, I command, let this son of thine live for a hundred years."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“सुधन्वन तायियू निन्न तायिगिंथ श्रेष्ठळु. विरोचन! आदुदरिंद सुधन्वनु निन्न प्राणद ईश्वरनागुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रेयान् सुधन्वा त्वत्तो वै मत्तः श्रेयांस्तथाङ्गिराः।  
@@ -2559,6 +2923,11 @@ Hearing these words of Kasyapa, Prahlada told his son, "Sudhanwan is superior to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुधन्वनु हेळिदनु: “पुत्रस्नेहवन्नु परित्यजिसि नीनु धर्मदल्लि गट्टियागि निंतिद्दीयॆ. निन्न पुत्रनन्नु बिडुगडॆमाडुत्तेनॆ. अवनु नूरु वर्षगळु जीविसलि.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2591,6 +2960,11 @@ _सुधन्वाने कहा—_ दैत्यराज! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “सर्व सभासदरू ई परम धर्मवन्नु केळिद्दीरि. ईग कृष्णॆय प्रश्नॆय कुरितु एनु उत्तरवन्नु नीडबेकॆंदु योचिसिरि.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2629,6 +3003,11 @@ _विदुरजी कहते हैं—_ सभासदो! इस प
 Vaisampayana continued,--"The kings that were there hearing these words of Vidura, answered not a word, yet Karna alone spoke unto Dussasana, telling him. Take away this serving-woman Krishna into the inner apartments. And thereupon Dussasana began to drag before all the spectators the helpless and modest Draupadi, trembling and crying piteously unto the Pandavas her lords."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “विदुरन ई मातुगळन्नु केळियू पार्थिवरु एनन्नू मातन्नाडलिल्ल. आग कर्णनु दासि कृष्णॆयन्नु मनॆगॆ करॆदुकॊंडु होगु ऎंदु दुःशासननिगॆ कूगि हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुरस्य वचः श्रुत्वा नोचुः किंचन पार्थिवाः।  
@@ -2656,6 +3035,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नाचि कंपिसुत्ता पांडवरन्नु नोडि प्रलपिसुत्तिद्द आ तपस्विनियन्नु दुःशासननु सभामद्यदल्लि ऎळॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां वेपमानां सव्रीडां प्रलपन्तीं स्म पाण्डवान्।  
@@ -2665,6 +3049,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 द्रौपदी लज्जामें डूबी हुई थर-थर काँपती और पाण्डवोंको पुकारती थी। उस दशामें दुःशासनने उस भरी सभाके बीच उस बेचारी दुःखिया तपस्विनीको घसीटना आरम्भ किया॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि द्यूतपर्वदल्लि द्रौपदियन्नु ऎळॆतंद विषयद अरवत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

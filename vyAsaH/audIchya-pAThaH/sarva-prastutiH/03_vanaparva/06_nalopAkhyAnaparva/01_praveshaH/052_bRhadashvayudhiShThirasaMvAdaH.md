@@ -15,6 +15,11 @@ title_full = "052 भीमसेन-युधिष्ठिर-संवाद
 
 भीमसेन-युधिष्ठिर-संवाद, बृहदश्वका आगमन तथा युधिष्ठिरके पूछनेपर बृहदश्वके द्वारा नलोपाख्यानकी प्रस्तावना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननन्नु अगलि दुःखितरागि पांडवरु कुळितुकॊंडिरुवाग भीमनु दुर्योधननन्नु आक्रमण माडि राज्यवन्नु हिंदॆ तॆगॆदु कॊळ्ळलु इदे समयवॆंदु पुनः युधिष्ठिरनिगॆ हेळुवुदु (1-24). युधिष्ठिरनु हदिमूरु वर्षगळु कळॆदनंतर अदन्नु माडबहुदु ऎंदु हेळुवुदु (25-28). अष्टरल्लि अल्लिगॆ महर्षि बृहदश्वन आगमन, स्वागत सत्कार (29-31). तनगिंतलू हॆच्चु दुःखवन्नु अनुभविसिद बेरॆ यारादरू इद्दारॆये ऎंदु युधिष्ठिरनु केळलु (32-34), बृहदश्वनु नलन चरित्रवन्नु प्रारंभिसिदुदु (35-43).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -29,6 +34,11 @@ title_full = "052 भीमसेन-युधिष्ठिर-संवाद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “महात्म पार्थनु आस्त्रगळिगोस्कर शक्रलोकक्कॆ होद बळिक युधिष्ठिरने मॊदलाद पांडवरु एनु माडिदरु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! अस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महात्म पार्थनु अस्त्रगळिगोस्कर शक्रलोकक्कॆ होद बळिक आ पुरुषर्षभरु कृष्णॆयिंदॊडगूडि काम्यक वनदल्लि वासिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -103,6 +118,11 @@ Janamejaya said, "When the high-souled Partha went to Indra's region for obtaini
 Vaisampayana said, "When the high-souled Partha went to Indra's region for obtaining weapons, those bulls of the Bharata race continued to dwell with Krishna in (the woods of) Kamyaka. One day, those foremost of the Bharatas, afflicted with grief, were seated with Krishna on a clean and solitary sward.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु दिन आ भरतश्रेष्ठरु कृष्णॆयॊंदिगॆ निर्जन हुल्लुगावलिनल्लि दुखार्तरागि कुळितिद्दरु. अवरॆल्लरू धनंजयन कुरितु शोकिसुत्ता, धनंजयन अगलिकॆ मत्तु तम्म राज्यनाशद कुरितु योजिसुत्ता अश्रुकंठरागि शोकसागरदल्लि मुळुगिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कदाचिदेकान्ते विविक्त इव शाद्वले।  
@@ -141,6 +161,11 @@ Vaisampayana said, "When the high-souled Partha went to Indra's region for obtai
 <details><summary>Ganguli</summary>
 
 Grieving for Dhananjaya, overwhelmed with sorrow, their voices were choked with weeping. Tortured by Dhananjaya's absence, grief afflicted them equally.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग महाबाहु भीमनु युधिष्ठिरनिगॆ हेळिदनु: “महाराज! पांडुपुत्रर प्राणवु यार मेलॆ अवलंबिसिदॆयो आ पुरुषर्षभ अर्जुननु निन्न आदेशद मेलॆये होगिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -193,6 +218,11 @@ Grieving for Dhananjaya, overwhelmed with sorrow, their voices were choked with 
 And filled with sorrow at their separation from Arjuna and at the loss of their kingdom, the mighty-armed Bhima among them addressed Yudhishthira, saying, "That Bull of the Bharata race, Arjuna, O great king, on whom depend the lives of Pandu's sons, and on whose death the Panchalas as also ourselves with our sons and Satyaki and Vasudeva are sure to die, hath gone away at thy behest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ अवनिगेनादरू विनष्टवादरॆ, पुत्रसमेतरागि नावु, पांचालरु, सात्यकि-वासुदेव ऎल्लरू विनाशहॊंदुत्तेवॆ ऎन्नुवुदरल्लि संशयवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मिन् विनष्टे पाञ्चालाः सह पुत्रैस्तथा वयम्।  
@@ -216,6 +246,11 @@ And filled with sorrow at their separation from Arjuna and at the loss of their 
 <details><summary>Ganguli</summary>
 
 What can be sadder than this that the virtuous Vibhatsu hath gone away at thy command, thinking of his many griefs?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न आदेशद मेरॆगॆ तेजस्वि बीभत्सुवु मुंदिन हलवारु क्लेशगळ कुरितु चिंतिसदॆये हॊरटुहोद ऎन्नुवुदक्किंत दुःखतरवादद्दु इन्नेनिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -243,6 +278,11 @@ What can be sadder than this that the virtuous Vibhatsu hath gone away at thy co
 Depending upon the might of that illustrious hero's arms, regard our foes as already vanquished in battle, and the whole earth itself as already acquired by us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नम्म शत्रुगळन्नु युद्धदल्लि सोलिसि ई मेदिनियन्नु पडॆयबहुदॆन्नुव योचनॆयिंद नावॆल्लरू आ महात्मन बाहुगळ आश्रय हॊंदिद्दॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य बाहू समाश्रित्य वयं सर्वे महात्मनः।  
@@ -266,6 +306,11 @@ Depending upon the might of that illustrious hero's arms, regard our foes as alr
 <details><summary>Ganguli</summary>
 
 It was for the sake of that mighty warrior that I refrained from sending to the other world all the Dhartarashtras along with the Suvalas, in the midst of the assembly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धार्तराष्ट्ररु मत्तु सौबलनन्नु सभामद्यदल्लि नानु कॊल्लुवुदन्नु तडॆहिडिदिद्दुदे आ धनुष्मतन प्रभावदिंद.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -309,6 +354,11 @@ It was for the sake of that mighty warrior that I refrained from sending to the 
 Gifted with might of arms, and supported by Vasudeva, we have to suppress the wrath that hath been roused in us, because thou art the root of that wrath.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनिंद पालितराद मत्तु बाहुबलिगळाद नावु, नम्म क्रोधवन्नु निन्निंद हुट्टिद सहनाशक्तियिंद सहिसिकॊळ्ळुत्तिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वयं बाहुबलिनः क्रोधमुत्थितमात्मनः।  
@@ -340,6 +390,11 @@ Gifted with might of arms, and supported by Vasudeva, we have to suppress the wr
 Indeed, with Krishna's help, slaying our foes headed by Karna, we are able to rule the entire earth (thus) conquered by our own arms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याकॆंदरॆ, ऒंदु वेळॆ कृष्णन सहित नावु कर्णन मुखंडत्वदल्लिरुव शत्रुगळन्नु कॊंदिद्दरॆ, स्व-बाहुगळिंद गॆद्द ई ऎल्ल भूमियन्नु आळबहुदागित्तु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयं हि सह कृष्णेन हत्वा कर्णमुखान् परान्।  
@@ -363,6 +418,11 @@ Indeed, with Krishna's help, slaying our foes headed by Karna, we are able to ru
 <details><summary>Ganguli</summary>
 
 Endued with manliness, we are yet overwhelmed with calamities, in consequence of thy gambling vice, while the foolish null of Dhritarashtra are growing stronger with the tributes (gathered from dependent kings).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पौरुषत्वद यावुदू कॊरतॆयिल्लद, बलिगळिगिंथ बलवत्तराद नावॆल्ला ई दुःस्तिथिगॆ बरलु निन्न द्यूत दोषवे कारण!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -403,6 +463,11 @@ Endued with manliness, we are yet overwhelmed with calamities, in consequence of
 O mighty monarch, it behoveth thee to keep in view the duties of the Kshatriya. O great king, it is not the duty of a Khsatriya to live in the woods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! क्षात्रधर्मवन्नु समवेक्षिसु. महाराज! वनाश्रयवु क्षत्रियन धर्मवल्ल. राज्यवे क्षत्रियन परम धर्म ऎंदु तिळिदवरु तिळिदिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षात्रं धर्मं महाराज त्वमवेक्षितुमर्हसि।  
@@ -432,6 +497,11 @@ O mighty monarch, it behoveth thee to keep in view the duties of the Kshatriya. 
 <details><summary>Ganguli</summary>
 
 The wise are of the opinion that to rule is the foremost duty of a Kshatriya. O king, thou art conversant with Kshatriya morality. Do not, therefore, deviate from the path of duty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षत्रधर्मवन्नु तिळिदंतह राज! धर्मपथवन्नु नाशमाडबेड. राज! हन्नॆरडु वरुषगळु मुगियुवुदरॊळगे धार्तराष्ट्ररन्नु कॊंदु बिडोण.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -464,6 +534,11 @@ The wise are of the opinion that to rule is the foremost duty of a Kshatriya. O 
 Turning away from the woods, let us, summoning Partha and Janardana, slay, O king, the sons of Dhritarashtra, even before the twelve years are complete.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वनदिंद हिंदिरुगि, पार्थ-जनार्दनरन्नु करॆदुकॊंडु, महा युद्धदल्लि अवरॆल्ल पडॆगळन्नू बहुबेग नाशमाडिबिडोण. विशांपते! नानु धार्तराष्ट्ररॆल्लरन्नू बेरॆ लोकक्कॆ कळुहिसिबिडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राग् द्वादशसमा राजन् धार्तराष्ट्रान् निहन्महि।  
@@ -489,6 +564,11 @@ Turning away from the woods, let us, summoning Partha and Janardana, slay, O kin
 <details><summary>Ganguli</summary>
 
 O illustrious monarch O king of kings, even if these Dhartarashtras be surrounded by soldiers in array of battle, I shall send them to the other world by dint of might alone. I shall slay all the sons of Dhritarashtra along with the Sauvalas, indeed, Duryodhana, Karna, and any one else that will fight with me. And after I shall have slain all our foes, thou mayst come back unto the woods. By acting thus, O king, no fault will be thine. (Or if any sin be thine), O represser of foes, O mighty monarch, washing it off, O sire, by various sacrifices, we may ascend to a superior heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु सौबल सहितराद आ ऎल्ल धार्तराष्ट्ररन्नु दुर्योधन, कर्ण, मत्तु प्रतिस्पर्धिसुव ऎल्लरन्नू संहार माडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -526,6 +606,11 @@ O illustrious monarch O king of kings, even if these Dhartarashtras be surrounde
 Such a consummation may come to pass, if our king proveth not unwise or procrastinating. Thou art, however, virtuous.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु अवरॆल्लरन्नू मुगिसिद बळिक नीनु वनदिंद मरळबहुदु. विशांपते! हीगॆ माडुवुदरिंद निनगॆ यावुदे दोषवू बरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया प्रशमिते पश्चात् त्वमेष्यसि वनात् पुनः।  
@@ -557,6 +642,11 @@ Such a consummation may come to pass, if our king proveth not unwise or procrast
 Verily the deceitful should be destroyed by deceit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भ्राता अरिंदम! महाराज! इदरिंद यावुदे पापवन्नु माडिद्देवॆंदादरॆ, अवॆल्लवन्नू ऒंदल्ल ऒंदु यज्ञदिंद तॊळॆदु उत्तम स्वर्गक्कॆ होगोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञैश्च विविधैस्तात कृतं पापमरिंदम।  
@@ -576,6 +666,11 @@ Verily the deceitful should be destroyed by deceit.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नम्म राजनु बालिशनागिरदिद्दरॆ अथवा दीर्घसूत्रनागिरदिद्दरॆ, इदु हीगॆये आगबेकागित्तु.  आदरॆ नीनु धर्मपरायणनागिद्दीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -612,6 +707,11 @@ Verily the deceitful should be destroyed by deceit.
 To slay the deceitful by deceit, is not regarded as sinful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मोसगॊळिसुववरन्नु मोसदिंदले कॊल्लबेकॆंदु निश्चयवागिदॆ. कृत्रिमरन्नु कृत्रिमदिंद कॊंदरॆ पापविल्ल ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निकृत्या निकृतिप्रज्ञा हन्तव्या इति निश्चयः।  
@@ -637,6 +737,11 @@ To slay the deceitful by deceit, is not regarded as sinful.
 O Bharata, it is, also said by those versed in morality that one day and night is, O great prince, equal unto a full year.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! महाराज! इदू अल्लदे धर्मज्ञरु ऒंदु अहोरात्रियु ऒंदु वर्षक्कॆ सम ऎंदु धर्मगळल्लि कंडुकॊंडिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा भारत धर्मेषु धर्मज्ञैरिह दृश्यते।  
@@ -660,6 +765,11 @@ O Bharata, it is, also said by those versed in morality that one day and night i
 <details><summary>Ganguli</summary>
 
 The Veda text also, exalted one, is often heard, signifying that a year is equivalent to a day when passed in the observance of certain difficult vows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वामी! महाराज! ई तरह कष्टकालदल्लि वर्षगळु पूर्णवागुत्तवॆ ऎंदु नित्यवू वेदवचनवन्नु केळुत्तेवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -692,6 +802,11 @@ The Veda text also, exalted one, is often heard, signifying that a year is equiv
 O thou of unfading glory, if the Vedas are an authority with thee, regard thou the period of a day and something more as the equivalent of thirteen years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अच्युत! वेदगळे निन्न प्रमाणगळागिद्दरॆ, ऒंदे दिनद नंतर हदिमूरु वर्षगळ अवधियू मुगियितु ऎंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि वेदाः प्रमाणास्ते दिवसादूर्ध्वमच्युत।  
@@ -715,6 +830,11 @@ O thou of unfading glory, if the Vedas are an authority with thee, regard thou t
 <details><summary>Ganguli</summary>
 
 O represser of foes, this is the time to slay Duryodhana with his adherents. Else, O king, he will beforehand bring the whole earth obedient to his will. O foremost of monarchs, all this is the result of thy addiction to gambling. We are on the verge of destruction already, in consequence of thy promise of living one year undiscovered.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! दुर्योधननु इडी पृथ्वियन्नु तन्नडियल्लि माडिकॊळ्ळुव मॊदले अवनु मत्तु अवन संबंधिगळॆल्लरन्नू संहार माडलु इदे समय.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -943,6 +1063,11 @@ If I but have thy command I would go (to Hastinapura) and, even as fire falling 
 It behoveth thee, therefore, to grant me the permission.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई रीति मातनाडुत्तिद्द पांडव भीमन शिरवन्नु आघ्राणिसि, संतयिसुत्ता धर्मराज युधिष्ठिरनु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवाणं भीमं तु धर्मराजो युधिष्ठिरः।  
@@ -968,6 +1093,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Vaisampayana continued, "Thus addressed by Bhima, king Yudhishthira the just, smelt the crown of that son of Pandu, and pacifying him said, 'O mighty-armed one, without doubt, thou wilt, assisted by the wielder of the Gandiva, slay Suyodhana at the expiry of the thirteenth year.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“महाबाहु! निस्संशयवागि गांडीव धनुर्धारिय जॊतॆगूडि नीनु सुयोधननन्नु कॊल्लुत्तीयॆ. आदरॆ हदिमूरु वर्षगळ नंतर.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंशयं महाबाहो हनिष्यसि सुयोधनम्।  
@@ -991,6 +1121,11 @@ Vaisampayana continued, "Thus addressed by Bhima, king Yudhishthira the just, sm
 <details><summary>Ganguli</summary>
 
 But, O son of Pritha, as for thy assertion, 'O Lord, the time is complete', I cannot dare tell an untruth, for untruth is not in me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! नीनेनु हेळुत्तिद्दीयॆ - प्रभु! काल प्राप्तियागिदॆ - ऎंदु? अनृतवन्नु हेळलु ननगॆ इष्टविल्ल. याकॆंदरॆ ननगॆ अदु गॊत्तिल्ल. कौंतेय! मोसवन्नु पापिगळे निश्चयिसुत्तारॆ. आदरू नीनु बंधुसमेत सुयोधननन्नु कॊल्लुत्तीयॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1048,6 +1183,11 @@ O son of Kunti, without the help of fraud, wilt thou kill the wicked and irrepre
 "While Yudhishthira the just, was speaking unto Bhima thus, there came the great and illustrious Rishi Vrihadaswa before them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मराज युधिष्ठिरनु ई रीति भीमनिगॆ हेळुत्तिरलु, महाभाग, महानृषि बृहदश्वनु अल्लिगॆ आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवति भीमं तु धर्मराजे युधिष्ठिरे।  
@@ -1071,6 +1211,11 @@ O son of Kunti, without the help of fraud, wilt thou kill the wicked and irrepre
 <details><summary>Ganguli</summary>
 
 And beholding that virtuous ascetic before him, the righteous king worshipped him according to the ordinance, with the offering of Madhuparka.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ धर्मचारियु आगमिसिद्दुदन्नु नोडि धर्मात्म धर्मराजनु शास्त्रोक्तवागि मधुपर्कदिंद पूजिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1100,6 +1245,11 @@ And when the ascetic was seated and refreshed, the mighty-armed Yudhishthira sat
 'O holy one, summoned by cunning gamblers skilled at dice, I have been deprived of wealth and kingdom through gambling. I am not an adept at dice, and am unacquainted with deceit. Sinful men, by unfair means, vanquished me at play. They even brought into the public assembly my wife dearer unto me than life itself. And defeating me a second time, they have sent me to distressful exile in this great forest, clad in deer skins. At present I am leading a distressful life in the woods in grief of heart. Those harsh and cruel speeches they addressed me on the occasion of that gambling match, and the words of my afflicted friends relating to the match at dice and other subjects, are all stored up in my remembrance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अतिथियु कुळितुकॊंडु विश्रांतिसिद नंतर महाबाहु युधिष्ठिरनु अवन ऎदुरिनल्लि शोकतप्तनागि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्वस्तं चैनमासीनमुपासीनो युधिष्ठिरः ।  
@@ -1124,6 +1274,11 @@ And when the ascetic was seated and refreshed, the mighty-armed Yudhishthira sat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! धन मत्तु राज्यवन्नु द्यूतदल्लि पणविडिसिकॊंडु मोस मत्तु द्यूत ऎरडरल्लू प्रवीणराद मोसकोररु अपहरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1154,6 +1309,11 @@ And when the ascetic was seated and refreshed, the mighty-armed Yudhishthira sat
 <details><summary>Ganguli</summary>
 
 Recollecting them I pass the whole night in (sleepless) anxiety.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ननगॆ जूजाडुवुदु गॊत्तिरलिल्ल. आदरू आ पापनिश्चयिगळु नन्नन्नु मोसगॊळिसि, नन्न प्राणक्किंतलू हॆच्चागिद्द नन्न भार्यॆयन्नु सभॆगॆ ऎळॆदु तंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1276,6 +1436,11 @@ Is there a king on this earth who is more unfortunate than myself?
 Hast thou ever seen or heard of any such before? To my thinking, there is no man more wretched than I am.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ननगिंथलू हॆच्चु भाग्यहीननाद राजनु बेरॆ यारादरू - नीनु नोडिद हागॆ अथवा केळिद हागॆ - इद्दने ई भुवियल्लि? नन्न अभिप्रायदंतॆ ननगिंथ हॆच्चिन दुःखवन्नु अनुभविसिद मनुष्यनु इल्लवे इल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्ति राजा मया कश्चिदल्पभाग्यतरो भुवि।  
@@ -1314,6 +1479,13 @@ Hast thou ever seen or heard of any such before? To my thinking, there is no man
 "Vrihadaswa said, 'O great king, O son of Pandu, thou sayest, 'There is no person more miserable than I am' O sinless monarch, if thou wilt listen, I will relate unto thee the history of a king more wretched than thyself?
 
 Vaisampayana continued, "And thereupon the king said unto the ascetic, 'O illustrious one, tell me, I desire to hear the history of the king who had fallen into such a condition.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “महाराज! पांडव! निनगिंथलू अल्पभाग्यशालि बहुषः इल्ल ऎंदु हेळुत्तिद्दीया?
+
+अनघ! पृथिवीपते! निनगॆ इष्टवादरॆ, इदक्कॆ ऒंदु कथॆयन्नु हेळुत्तेनॆ. निनगिंथलू हॆच्चु दुःखितनाद राजनॊब्बनिद्द.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1364,6 +1536,11 @@ _बृहदश्व बोले—_ महाराज पाण्डुन
 "Vrihadaswa said, 'O king, O thou that never fallest off, listen attentively with thy brothers, I will narrate the history of a prince more miserable than thyself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भगवान्! हेळु. नन्न ई अवस्थॆयन्ने हॊंदिद्द पार्थिवन कुरितु केळलु बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैनमब्रवीद् राजा ब्रवीतु भगवानिति।  
@@ -1388,6 +1565,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “राजन्! अच्युत! भ्रातृगळ सहित निनगिंथ हॆच्चु दुःखवन्ननुभविसिद राज पृथिवीपतिय कुरितु गमनविट्टु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1421,6 +1603,11 @@ _बृहदश्वने कहा—_ राजन्! अपने धर�
 There was a celebrated king among the Nishadhas, named Virasena. He had a son named Nala, versed in (the knowledge of) virtue and wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीरसेन ऎन्नुव निषधद महीपालनिद्दनु. अवनिगॆ धर्मार्थदर्शियाद नल ऎंब हॆसरिन पुत्रनिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निषधेषु महीपालो वीरसेन इति श्रुतः।  
@@ -1444,6 +1631,11 @@ There was a celebrated king among the Nishadhas, named Virasena. He had a son na
 <details><summary>Ganguli</summary>
 
 It hath been heard by us that, that king was deceitfully defeated by Pushkara, and afflicted with calamity, he dwelt in the woods with his spouse. And, O king, while he was living in the forest, he had neither slaves nor cars, neither brother nor friends with him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! पुष्करनु मोसदिंद अवनन्नु गॆद्दनु मत्तु दुःखक्कॆ अनर्हनाद अवनु भार्यॆय सहित वनवासवन्नु अनुभविसिदनु ऎंदु केळिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1470,6 +1662,11 @@ It hath been heard by us that, that king was deceitfully defeated by Pushkara, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वनदल्लि वासिसुत्तिद्द आ राजनिगॆ यावुदेरीतिय सहायगळिरलिल्ल: अश्वगळिरलिल्ल, रथविरलिल्ल, सहोदररिरलिल्ल, बांधवरिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1507,6 +1704,11 @@ It hath been heard by us that, that king was deceitfully defeated by Pushkara, a
 But thou art surrounded by thy heroic brothers like unto the celestials, and also by foremost regenerate ones like unto Brahma himself. Therefore, it behoveth thee not to grieve.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनादरू देवसम्मित वीर भ्रातृगळिंद मत्तु ब्रह्मकल्पराद द्विजाग्ररिंद सुत्तुवरॆदिद्दीयॆ. नीनु शोकिसुवुदु सरियल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवान् हि संवृतो वीरैर्भ्रातृभिर्देवसम्मितैः।  
@@ -1537,6 +1739,11 @@ But thou art surrounded by thy heroic brothers like unto the celestials, and als
 "Yudhishthira said, 'I am anxious to hear in detail, O thou foremost of eloquent men, the history of the illustrious Nala. It behoveth thee therefore to relate it unto me.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “सुमहात्म नलन चरितवन्नु विस्तारवागि केळलु बयसुत्तेनॆ. श्रेष्ठनाद नीनु ननगॆ आ कथॆयन्नु हेळुवंथवनागु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विस्तरेणाहमिच्छामि नलस्य सुमहात्मनः ।  
@@ -1546,6 +1753,11 @@ But thou art surrounded by thy heroic brothers like unto the celestials, and als
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _युधिष्ठिर बोले—_ वक्ताओंमें श्रेष्ठ मुने! मैं उत्तम महामना राजा नलका चरित्र विस्तारके साथ सुनना चाहता हूँ। आप मुझे बतानेकी कृपा करें॥५९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि नलवत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

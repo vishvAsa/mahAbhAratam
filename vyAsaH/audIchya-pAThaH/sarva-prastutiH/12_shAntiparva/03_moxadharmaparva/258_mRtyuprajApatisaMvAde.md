@@ -14,6 +14,11 @@ title_full = "258 मृत्युकी घोर तपस्या और �
 
 मृत्युकी घोर तपस्या और प्रजापतिकी आज्ञासे उसका प्राणियोंके संहारका कार्य स्वीकार करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मृत्युविन घोर तपस्सु; ब्रह्मन आज्ञॆयंतॆ प्राणिगळ संहारकार्यक्कॆ सम्मति (1-41).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "258 मृत्युकी घोर तपस्या और �
 <details><summary>Ganguli</summary>
 
 "Narada said, 'The large-eyed lady, controlling her grief by an effort of her own, addressed the Grandsire, with joined hands and bending in an attribute of humility like a creeper. And she said, 'How, O foremost of speakers, shall a lady like me that has sprung from thee proceed to accomplish such a terrible feat,--a feat, that is, which is sure to inspire all living creatures with dread?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “आग दुःखितळाद विशालनेत्रॆ अबलॆ मृत्युवु अंजलीबद्धळागि लतॆयंतॆ बग्गि विनम्रळागि हेळिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -53,6 +63,11 @@ _नारदजी कहते हैं—_ राजन्! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“मातनाडुववरल्लि श्रेष्ठ! ऒंदु वेळॆ सर्वप्राणिगळिगॆ भयंकरवाद रौद्रकर्मगळन्ने नन्निंद माडिसुवुदिद्दिद्दरॆ नन्नंतह कोमल हृदयि नारियन्नेकॆ सृष्टिसिदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -77,6 +92,11 @@ _नारदजी कहते हैं—_ राजन्! तदनन्�
 <details><summary>Ganguli</summary>
 
 I fear to do aught that is iniquitous. Do thou appoint such work for me as is righteous. Thou seest that I am frightened. Oh, cast a compassionate glance upon me. I shall not be able to cut off living creatures,--infants, youths, and aged ones,--who have done me no injury. O lord of all creatures, I bow to thee, be gratified with me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अधर्मक्कॆ नानु हॆदरुत्तेनॆ. धर्मकर्मगळन्नु आदेशिसु. ईश्वर! भीतळागिरुव नन्नन्नु कृपादृष्टियिंद नोडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -105,6 +125,11 @@ I fear to do aught that is iniquitous. Do thou appoint such work for me as is ri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निरपराधि बाल-वृद्ध-युवक प्राणिगळ प्राणगळन्नु नानु अपहरिसलारॆनु. प्राणिगळ ईश! निनगॆ नमस्करिसुत्तेनॆ. प्रसीदनागु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बालान् वृद्धान् वयस्थांश्च न हरेयमनागसः।  
@@ -130,6 +155,11 @@ I fear to do aught that is iniquitous. Do thou appoint such work for me as is ri
 I shall not be able to cut off dear sons and loved friends and brothers and mothers and fathers. If these die (through my act), their surviving relatives will surely curse me. I am filled with fear at the prospect of this. The tears of the sorrow-stricken survivors will burn me for eternity. I am very much afraid of them (whose relatives I shall have to cut off). I seek thy protection. All sinful creatures (slain by me) will have to sink into the infernal regions. I seek to gratify thee, O boon-giving god!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रियराद पुत्ररन्नू, मित्ररन्नू, सहोदररन्नू, तायंदिरन्नू, अप्पंदिरन्नू संहरिसिदाग अवर बंधुगळॆल्लरू अवर मरणक्कॆ नाने कारणळॆंदु भाविसि नन्नन्नु शपिसुत्तारॆ. अदक्कॆ नानु भयपडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रियान् पुत्रान्‌ वयस्यांश्च भ्रातॄन् मातॄः पितॄनपि।  
@@ -153,6 +183,11 @@ I shall not be able to cut off dear sons and loved friends and brothers and moth
 <details><summary>Ganguli</summary>
 
 Extend to me thy grace, O puissant lord! I seek the gratification of this wish, O Grandsire, of all the worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुःखितर कण्णीरिन बिसियु अनंतकालदवरॆगॆ नन्नन्नु दहिसुत्तिरुत्तदॆ. अवरिगॆ अत्यंत भीतळागि नानु निन्न शरणु बंदिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -181,6 +216,11 @@ Extend to me thy grace, O puissant lord! I seek the gratification of this wish, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देव! वरद! प्रभो! पापकर्मिगळु यमन भवनक्कॆ होगुत्तारॆ. निन्नन्नु बेडिकॊळ्ळुत्तिद्देनॆ. नन्न मेलॆ कृपॆदोरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमस्य भवने देव पात्यन्ते पापकर्मिणः।  
@@ -208,6 +248,11 @@ O foremost of all the gods, I seek, through thy grace, even this object, viz., p
 [^g12_12_258_1_n1]: The commentator explains that the accusatives in the first line of verse 5 governed by hareyam in the previous verse.
 
 "The Grandsire said, 'O Death, thou hast been intended by me for the destruction of all creatures. Go, and set thyself to the task of slaying all.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोकपितामह! सुरेश्वर! निन्निंद नन्न ई आसॆयन्नु ईडेरिसिकॊळ्ळलु बयसुत्तिद्देनॆ. निन्न प्रसादक्कागि तपस्सन्नु तपिसलु बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -240,6 +285,11 @@ O foremost of all the gods, I seek, through thy grace, even this object, viz., p
 Do not reflect (upon the propriety or otherwise of this act). This must certainly be. It cannot be otherwise. O sinless one, O lady of faultless limbs, do thou accomplish the behest I have uttered.' Thus addressed, O thou of Mighty arms, the lady called Death, O conqueror of hostile cities, spoke not a word, but humbly stood there with her eyes upturned towards the puissant Lord of all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पितामहनु हेळिदनु: “मृत्युवे! प्रजॆगळ संहारक्कागिये नानु निन्नन्नु संकल्पिसिद्देनॆ. होगु. सर्वप्रजॆगळन्नू संहरिसु. विचारिसबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृत्यो संकल्पिता मे त्वं प्रजासंहारहेतुना।  
@@ -259,6 +309,11 @@ _ब्रह्माजीने कहा—_ मृत्यो! प्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनघे! इदु हीगॆये अवश्यवागि आगबेकागिदॆ. इदु अन्यथा आगुवुदिल्ल. अनवद्यांगि! नानु हेळिदंतॆ नन्न मातन्नु पालिसु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +340,11 @@ _ब्रह्माजीने कहा—_ मृत्यो! प्र�
 Brahman addressed her repeatedly, but the lady seemed to be herself deprived of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “महाबाहो! परपुरंजय! अवनु हीगॆ हेळलु मृत्युवु ब्रह्मन कडॆगे मुखवन्नु तिरुगिसिकॊंडु विनीतळागिये निंतिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ता महाबाहो मृत्युः परपुरंजय।  
@@ -306,6 +366,11 @@ Brahman addressed her repeatedly, but the lady seemed to be herself deprived of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुनः पुनः अवनु हेळुत्तिद्दरू भामिनियु सत्त्ववन्नु कळॆदुकॊंडवळंतॆ सुम्मने इद्दळु. आग देवतॆगळ ईश्वरनिगू ईश्वरनाद देव ब्रह्मनु स्वयम् तन्नल्लि ताने प्रसन्ननादनु. लोकेशनु मुगुळ्नगुत्ता सर्व लोकगळन्नू वीक्षिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -332,6 +397,11 @@ Brahman addressed her repeatedly, but the lady seemed to be herself deprived of 
 <details><summary>Ganguli</summary>
 
 Beholding her thus, the god of gods, that lord of lords, became silent.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवंतनु हागॆ रोषवन्नु कळॆदुकॊळ्ळलु आ कन्यॆयु अवन समीपदिंद हॊरटुहोदळॆंदु केळिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -361,6 +431,11 @@ Indeed, the Self-born, by an effort of his will, became gratified. Smiling, the 
 After she practised such exceedingly severe austerities in that place, Brahman of great energy once more said unto her, 'Do thou accomplish my behest, O Death!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! आग अवळु प्रजासंहरणॆयन्नु माडुत्तेनॆ ऎंब मातन्नु आडिरलिल्ल. ब्रह्मन समीपदिंद हॊरट मृत्युवु त्वरॆमाडि धेनुकाश्रमक्कॆ होदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपसृत्याप्रतिश्रुत्य प्रजासंहरणं तदा ।  
@@ -384,6 +459,11 @@ After she practised such exceedingly severe austerities in that place, Brahman o
 <details><summary>Ganguli</summary>
 
 Disregarding this command, the lady once more practised penances standing upon one foot for twenty billions of years, O giver of honours!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि आ देवियु ऒंदे कालिन मेलॆ निंतु हदिनैदु पद्म वर्षगळ पर्यंत दुश्चरवाद परम तपस्सन्नु तपिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -412,6 +492,11 @@ Disregarding this command, the lady once more practised penances standing upon o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+परम दुश्चर तपस्सन्नु माडुत्तिद्द अवळ बळि पुनः महातेजस्वी ब्रह्मनु बंदु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां तथा कुर्वतीं तत्र तपः परमदुश्चरम्।  
@@ -436,6 +521,11 @@ Disregarding this command, the lady once more practised penances standing upon o
 <details><summary>Ganguli</summary>
 
 And once more, O son, she led a life in the woods with the deer for another long period consisting of ten thousand billions of years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“मृत्युवे! नन्न मातिनंतॆ माडु.” अय्या! अवन आ मातन्नु अनादरिसि अवळु पुनः ऒंदे कालिन मेलॆ निंतु इन्नू एळु, आरु मत्तु हत्तु पद्मवर्षगळ पर्यंत तपस्सन्नाचरिसिदळु. मानद! अवळु ऒंदु साविर पद्म वर्षगळ पर्यंत मृगगळॊंदिगॆ संचरिसुत्तिद्दळु कूड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -501,6 +591,11 @@ And once, O foremost of men, she passed twice ten thousand years, living upon ai
 Once again, O monarch, she observed the excellent vow of silence for eight thousand years, passing the whole time in water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! पार्थिव! पुनः अवळु उत्तम मौनव्रतवन्नाचरिसिदळु. नंतर ऎंटु सहस्र वर्षगळु नीरिनल्लि वासिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनरेव ततो राजन् मौनमातिष्ठदुत्तमम् ॥ २० ॥  
@@ -534,6 +629,11 @@ Then that maiden, O best of kings, went to the river Kausiki. There she began to
 Accomplish those words of mine.' Addressing the divine Grandsire, the maiden once more said, 'I am unable to cut off living creatures, O god! I seek to gratify thee (so that I may be excused of this behest).' Frightened at the prospect of demerit she prayed the Grandsire for being excused of obedience to his command, the Grandsire silenced her, and once more addressed her, saying, 'No demerit will accrue, O Death! Do thou, O auspicious maiden, set thyself to the task of destroying living creatures. That which I have uttered, O amiable girl, cannot certainly be falsified. Eternal righteousness shall now take refuge in thee. Myself and all the deities shall always be employed in seeking thy good.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! नंतर आ कन्यॆयु कौशिकी तीरक्कॆ होदळु. अल्लि पुनः अवळु वायुजलाहारगळ नियमवन्नु पालिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो जगाम सा कन्या कौशिकीं नृपसत्तम ॥ २१ ॥  
@@ -559,6 +659,11 @@ Accomplish those words of mine.' Addressing the divine Grandsire, the maiden onc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ महाभागॆयु गंगातीरक्कू अद्वितीय मेरु पर्वतक्कू होदळु. अल्लि प्रजॆगळ हितवन्नु बयसि मरद कॊरडिनंतॆ निश्चेष्टळागि निंतुबिट्टळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -592,6 +697,11 @@ Accomplish those words of mine.' Addressing the divine Grandsire, the maiden onc
 This other wish that is in thy heart I grant thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अनंतर अवळु देवतॆगळु यज्ञगैदिद्द हिमवत्पर्वतद शिखरक्कॆ होगि अल्लि कालिन हॆब्बॆरळॊंदन्ने आसरॆयन्नागिट्टुकॊंडु निखर्व552वर्षगळ पर्यंतवागि तपस्सुमाडि प्रयत्नपट्टु पितामहनन्नु तृप्तिगॊळिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो हिमवतो मूर्ध्नि यत्र देवाः समीजिरे ॥ २३ ॥  
@@ -621,6 +731,11 @@ This other wish that is in thy heart I grant thee.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोकगळ उत्पत्ति-लयगळिगॆ कारणनाद ब्रह्मनु अवळ बळिसारि हेळिदनु: “पुत्रि! नीनेनु माडुत्तिरुवॆ? नानु हेळिदंतॆ माडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तामब्रवीत् तत्र लोकानां प्रभवाप्ययः।  
@@ -640,6 +755,11 @@ This other wish that is in thy heart I grant thee.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग पुनः मृत्युवु भगवंत पितामहनिगॆ हेळिदळु: “देव! नानु प्रजॆगळन्नु संहरिसलारॆ. पुनः निन्नन्नु प्रसन्नगॊळिसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -664,6 +784,11 @@ This other wish that is in thy heart I grant thee.
 <details><summary>Ganguli</summary>
 
 Living creatures shall be afflicted by disease, and (dying) shall cast the blame on thee. Thou shalt become a male in all male beings, a female in all female beings, and a eunuch in all those that are of the third sex.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अधर्मद भयदिंद नडुगुत्ता पुनः पुनः बेडिकॊळ्ळुत्तिद्द अवळन्नु तडॆयुत्ता देवदेवनु ई मातन्नाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -693,6 +818,11 @@ Thus addressed by Brahman, O king, the maiden at last said, with joined hands un
 Those tear drops that I see fallen from thy eyes, and that thou still boldest in thy joined hands, shall take the form of terrible diseases and even they shall destroy men when their hours come. When the end comes of living creatures, thou shalt despatch Desire and Wrath together against them. Immeasurable merit shall be thine. Thou shalt not incur iniquity, being thyself perfectly equal in thy behaviour. By doing this thou wilt only observe righteousness instead of sinking thyself into iniquity. Do thou, therefore, set thy heart upon the task at hand, and addressing Desire and Wrath begin to slay all living creatures.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“मृत्युवे! शुभे! भद्रे! ई प्रजॆगळन्नु संहरिसु. इदरिंद नीनु अधर्मियागुवुदिल्ल. नानु हेळिद याव मातू सुळ्ळागलु साध्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मो नास्ति ते मृत्यो संयच्छेमाः प्रजाः शुभे।  
@@ -712,6 +842,11 @@ Those tear drops that I see fallen from thy eyes, and that thou still boldest in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सनातन धर्मवु ईगले निन्नन्नु प्रवेशिसुत्तदॆ. नानु मत्तु देवतॆगळु सदा निन्न हितदल्लिये निरतरागिरुत्तेवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -740,6 +875,13 @@ Those tear drops that I see fallen from thy eyes, and that thou still boldest in
 Thus addressed, that lady, called by the name of Death, became afraid of Brahman's curse and answered him, saying, 'Yes!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न मनस्सु बयसिरुव ई अन्य वरवन्नु नीडुत्तेनॆ. व्याधिसंपीडित प्रजॆगळु निन्नन्नु दूषिसुवुदिल्ल.
+
+पुरुषरिगॆ रूपदल्लि नीनु पुरुषनागुवॆ. स्त्रीयरिगॆ नीनु स्त्रीरूपिणियागि काणिसिकॊळ्ळुवॆ. मत्तु नपुंसकरिगॆ नीनु नपुंसकळागिये काणिसिकॊळ्ळुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इममन्यं च ते कामं ददानि मनसेप्सितम्।  
@@ -761,6 +903,11 @@ Thus addressed, that lady, called by the name of Death, became afraid of Brahman
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! अवनु हीगॆ हेळलु अवळु अंजलीबद्धळागि पुनः महात्म देवेश अव्ययनिगॆ “इल्ल” ऎंदे हेळिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -791,6 +938,11 @@ Thus addressed, that lady, called by the name of Death, became afraid of Brahman
 <details><summary>Ganguli</summary>
 
 From that time she began to despatch Desire and Wrath as the last hours of living creatures and through their agency to put a stop to their life-breaths. Those tears that Death had shed are the diseases by which the bodies of men become afflicted. At the destruction, therefore, of living creatures, one should not, understanding, with the aid of the intelligence (to what cause such destruction is due), give way to grief. As the senses of all creatures disappear when the latter become plunged into dreamless sleep and return once more when they awake, after the same manner all human beings, upon the dissolution of their bodies, have to go into the other world and return thence to this, O lion among kings!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग देवनु अवळिगॆ हेळिदनु: “मृत्युवे! मानवरन्नु संहरिसु. शुभे! निन्न कुरितु नानु शुभवन्ने चिंतिसुत्तिरुवुदरिंद निन्निंद अधर्मवागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -826,6 +978,11 @@ From that time she began to despatch Desire and Wrath as the last hours of livin
 The element called wind, that is endued with terrible energy and mighty prowess and deafening roars, operates as the life in all living creatures. That wind, when the bodies of living creatures are destroyed, escaping from the old becomes engaged in diverse functions in diverse new bodies. For this reason, the wind is called the lord of the senses and is distinguished above the other elements constituting the gross body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मृत्युवे! निन्न याव अश्रुबिंदुगळन्नु नोडि अवु बीळुव मॊदले नानु नन्न कैगळिंद हिडिदिद्दॆनो अवे घोररूपी व्याधिगळागि मानवरन्नु कालप्राप्तवादंतॆ पीडिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यानश्रुबिन्दून् पतितानपश्यं  
@@ -849,6 +1006,11 @@ The element called wind, that is endued with terrible energy and mighty prowess 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल प्राणिगळ अंत्यकालदल्लि नीनु कामक्रोधगळिंद अवरन्नु संयोजिसबेकु. हीगॆ धर्मवु निन्न सहायक्कॆ बरुत्तदॆ. सर्वत्र समभावदिंद वर्तिसुव निनगॆ अधर्मवु तगलुवुदे इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -880,6 +1042,11 @@ The element called wind, that is endued with terrible energy and mighty prowess 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हेळिदंतॆ हीगॆ धर्मवन्नु पालिसिद्दे आदरॆ नीनु अधर्मदल्लि मुळुगुवुदिल्ल. आदुदरिंद निन्न बळिबंदिरुव ई अधिकारवन्नु संतोषदिंद स्वीकरिसु. कामवन्नु जंतुगळल्लि संयोजिसि संहरिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं धर्मं पालयिष्यस्यथो त्वं  
@@ -909,6 +1076,11 @@ The element called wind, that is endued with terrible energy and mighty prowess 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग मृत्युवॆन्नुवळु शापद भयदिंद “हागॆये आगलि” ऎंदळु. अंदिनिंद अवळु प्राणिगळ अंत्यकालदल्लि कामक्रोधगळन्नु ऒदगिसि मोहगॊळिसि प्राणगळन्नु अपहरिसुत्ताळॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -943,6 +1115,11 @@ The element called wind, that is endued with terrible energy and mighty prowess 
 <details><summary>Ganguli</summary>
 
 The gods, without exception, (when their merits cease), have to take birth as mortal creatures on earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मृत्युवु सुरिसिद कण्णीरिन बिंदुगळे व्याधिगळागि मनुष्यर शरीरगळन्नु पीडिसुत्तवॆ. प्राणद अंत्यदल्लि इदु सर्व प्राणिगळ बळियू होगुत्तदॆ. आदुदरिंद इदन्नु तिळिदु बुद्धियल्लि शोकपडबेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -980,6 +1157,11 @@ The gods, without exception, (when their merits cease), have to take birth as mo
 Similarly, all mortal creatures also (when they acquire sufficient merit), succeed in attaining to the status of gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजसिंह! प्राणिगळ इंद्रियगळॆल्लवू हेगॆ जाग्रदावस्थॆय अंत्यदल्लि निष्क्रियरागि मनस्सिनल्लि सेरुववो मत्तु जाग्रदावस्थॆयु बंदॊडनॆये पुनः हिंदिरुगुववो हागॆ ऎल्ल मनुष्यरू जीवनांत्यदल्लि परलोकक्कॆ होगि कर्मगळिगॆ अनुसारवागि देवलोकदल्लि देवतॆगळंतॆयो अथवा नरकदल्लि पापिष्ठरंतॆयो कर्मफलगळु कळॆयुववरॆगॆ वासिसुत्तिद्दु शुभाशुभकर्मगळ फलवु मुगिद नंतर मरळि भूमिगॆ बंदु मनुष्यने मॊदलाद योनिगळल्लि जन्मताळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे देवाः प्राणिनां प्राणनान्ते  
@@ -1010,6 +1192,11 @@ Similarly, all mortal creatures also (when they acquire sufficient merit), succe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भयंकरनागिरुव, भीमनादयुक्तनाद, महौजस वायुवु सर्वप्राणिगळ प्राणभूतनु. देहिगळ देहभेदवाद नंतर अवनु नाना वृत्तिगळन्नु पडॆदुकॊळ्ळुत्तानॆ. आदुदरिंद देवदेव वायुवे विशिष्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वायुर्भीमो भीमनादो महौजाः  
@@ -1039,6 +1226,11 @@ Similarly, all mortal creatures also (when they acquire sufficient merit), succe
 Therefore, O lion among kings, do not grieve for thy son. Thy son has attained to heaven and is enjoying great happiness there! It was thus, O monarch, that Death was created by the Self-born and it is in this way that she cuts off duly all living creatures when their hours come. The tears she had shed become diseases, which, when their last hours come, snatch away all beings endued with life.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजसिंह! ऎल्ल देवतॆगळू पुण्यक्षयद नंतर ई लोकदल्लि मर्त्यरॆंदॆनिसिकॊंडु जनिसुत्तारॆ. ऎल्ल मर्त्यरू मरणानंतर तम्म सत्कार्यगळ फलवागि स्वर्गलोकक्कॆ होगि देवतॆगळॆंब संज्ञॆगळिंद कूडिदवरागुत्तारॆ. आदुदरिंद निन्न मगन कुरितु शोकिसबेड. निन्न मगनु स्वर्गवन्नु पडॆदु मुददिंदिद्दानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे देवा मर्त्यसंज्ञाविशिष्टाः  
@@ -1063,6 +1255,11 @@ Therefore, O lion among kings, do not grieve for thy son. Thy son has attained t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ब्रह्मदेवने कालप्राप्तियादाग प्रजॆगळ संहारक्कागि यथावत्तागि मृत्युवन्नु सृष्टिसिदनु. मृत्युविन अश्रुबिंदुगळे व्याधिगळु. कालप्राप्तियादंतॆ अवु प्राणिगळन्नु संहरिसुत्तवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं मृत्युर्देवसृष्टा प्रजानां  
@@ -1074,6 +1271,11 @@ Therefore, O lion among kings, do not grieve for thy son. Thy son has attained t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार ब्रह्माजीने ही प्राणियोंकी मृत्यु रची है। वह मृत्यु ठीक समय आनेपर यथावत् रूपसे जीवोंका संहार करती है। उसके जो अश्रुपात हैं, वे ही मृत्युकाल प्राप्त होनेपर रोग बनकर इस जगत्‌के प्राणियोंका संहार करते हैं॥४२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि मृत्युप्रजापतिसंवाद ऎन्नुव इन्नूराऐवत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

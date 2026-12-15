@@ -14,6 +14,11 @@ title_full = "076 धृतराष्ट्रकी चिन्ता"
 
 धृतराष्ट्रकी चिन्ता
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धृतराष्ट्रन चिंतॆ (1-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "076 धृतराष्ट्रकी चिन्ता"
 <details><summary>Ganguli</summary>
 
 Dhritarashtra said, "Our army is possessed of many excellencies, consisting of diverse forces, its efficiency is great. It is again arrayed according to the rules of science and, therefore, ought to be irresistible. It is attached to us exceedingly, and always devoted to us. It is submissive, and free from the faults of drunkenness and licentiousness. Its prowess had before been tested. The soldiers are neither very old nor very young. They are neither lean nor corpulent. Of active habits, of well-developed and strong frames, they are free from disease. They are cased in mail and well-equipped with arms. They are exercised in every kind of weapons. They are skilled in encounters with swords, with bare arms, and with maces. They are well-exercised in lances, sabres, and darts, as also in iron clubs, short arrows, javelins and mallets. They are devoted to all kinds of armed exercises, and are adepts in mounting upon and descending from the backs of elephants, in moving forward and stepping back, in smiting effectually, in marching and retreating. Many a time have they been tested in the management of elephants and steeds and cars. Having been examined duly they have been entertained on pay, and not for the sake of lineage, nor from favour nor from relationship, nor from strength of attachments, nor from connections of birth and blood. They are all respectable and honest, and their kinsmen have been well-treated and gratified by us. We have done them many good offices. They are, besides, all renowned men and endued with great mental vigour. O son, they are again protected by many foremost of men endued with great activity, and of famous achievements, resembling the very Regents of the world and renowned over the whole earth. Innumerable Kshatriyas, respected throughout the world, and who have of their own will sided us with their forces and followers also protect them. Indeed, our army is like the vast ocean filled with the water of innumerable rivers running from all directions. It abounds with elephants, and with cars which though destitute of wings, yet resemble the winged tenants of the air. Vast numbers of combatants constitute the waters of that ocean, and the steeds and other animals constitute its terrible waves. Innumerable swords and maces and darts and arrows and lances constitute the oars (piled on that ocean). Abounding with standards and ornaments and adorned with cloth inlaid with gold and gems, the rushing steeds and elephants constitute the winds agitating it into fury. Our host, therefore, really resembles the vast, shoreless ocean roaring in rage. And that host is protected by Drona and Bhishma and by Kritavarman and Kripa and Dussasana, and others headed by Jayadratha. It is also protected by Bhagadatta and Vikarna by Drona's son, and Suvala's son, and Valhika and by many other mighty and high-souled heroes of the world. That our army should yet be slaughtered in battle is due only to predestined fate, O Sanjaya. Neither men nor highly blessed Rishis of old ever beheld such preparations (for battle) on earth before. That so large an army, mustered according to science, and attached (to us) by wealth, should yet be slaughtered in battle, alas, what can it be but the result of Destiny? O Sanjaya, all these seem to be unnatural.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! नम्म सेनॆयु अनेक उत्तम गुणगळन्नु हॊंदिदॆ. बहुविधवागिदॆ. श्रेष्ठवागिदॆ मत्तु यथाशास्त्रवागि व्यूहदल्लि रचिसल्पट्टिदॆ. अमोघवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _धृतराष्ट्र बोले—_ संजय! इस प्र�
 <details><summary>Ganguli</summary>
 
 Indeed Vidura had often said what was both beneficial and desirable.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदु नमगॆ अंटिकॊंडिदॆ मत्तु सदा नम्म ऒळितन्ने अत्यंतवागि बयसुत्तिदॆ. इदु विनीतवागिदॆ मत्तु कुडित मॊदलाद दुश्चटगळिंद रहितवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -98,6 +113,11 @@ Sanjaya said, "Thou hast, O king, in consequence of thy own fault, been overtake
 "The heroic Bhimasena, having with his sharp shafts broken thy mighty array, then came upon all the younger brothers of Duryodhana. The mighty Bhima, beholding Dussasana and Durvisaha and Dussaha and Durmada and Jaya, and Jayasena and Vikarna and Chitrasena and Sudarsana, and Charuchitra and Suvarman and Duskarna and Karna, and many other mighty car-warriors, excited with rage, of the Dhartarashtra host near enough to himself, penetrated into (thy) mighty array that was protected by Bhishma in that battle. Then, beholding him in their midst, all those warriors said, 'Ye kings, let us take this one's life'!--Thereupon that son of Pritha was surrounded by those cousins of his who were firmly resolved (to take his life). And Bhima then resembled Surya himself of fierce splendour surrounded by the mighty planets of evil nature, at the time of the universal destruction. And although the son of Pandu was there in the very midst of the (Kaurava) array, yet fear entered not his heart, as it did not that of Indra while surrounded by the Danavas in the fierce battle of old between the celestials and the Asuras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अतियाद वृद्धरू बालकरू सेनॆयल्लिल्ल. कृशरादवरू अतिदप्पनादवरू इल्ल. लघुवागिद्दारॆ. सार-गात्र-प्रायगळल्लि अनामयरागिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नातिवृद्धमबालं च न कृशं न च पीवरम्।  
@@ -122,6 +142,11 @@ Sanjaya said, "Thou hast, O king, in consequence of thy own fault, been overtake
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु कवचगळन्नू अस्त्रगळन्नू अनेक शस्त्रगळन्नू हिडिदु सन्नद्धरागिद्दारॆ. अवरु खड्गयुद्ध, शक्तियुद्ध मत्तु गदायुद्धगळल्लि कोविदरागिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -148,6 +173,11 @@ Sanjaya said, "Thou hast, O king, in consequence of thy own fault, been overtake
 <details><summary>Ganguli</summary>
 
 Then thousands of car-warriors armed with all weapons and fully prepared for battle overwhelmed his single self with terrible shafts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रास-ऋष्टि-तोमरगळल्लि प्रणीतरागिद्दारॆ. परिघ-हारॆकोलुगळल्लि, भिंडिपालगळल्लि, शक्ति मुसलगळल्लि, कंपनगळल्लि, चापगळल्लि, कणपगळल्लि, क्षेपणिगळल्लि मत्तु चित्र मुष्टियुद्धगळल्लि ऎल्लरू कोविदरागिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -179,6 +209,11 @@ Thereupon the heroic Bhima, disregarding the sons of Dhritarashtra, slew in that
 "Then when Bhimasena thus penetrated the Dhartarashtra host, Dhrishtadyumna the son of Prishata, forsaking Drona (with whom he had been engaged), quickly proceeded to the spot where Suvala's son was stationed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अपरोक्षविद्यॆयल्लि, व्यायाम कृतश्रमगळल्लि, शस्त्रगळ विद्यॆ ऎल्लवुगळल्लि परिणितरागिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपरोक्षं च विद्यासु व्यायामे च कृतश्रमम्।  
@@ -198,6 +233,11 @@ Thereupon the heroic Bhima, disregarding the sons of Dhritarashtra, slew in that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु आनॆगळ मेलॆ एरुवुदरल्लि मत्तु अवुगळिंद कॆळगॆ इळियुवुदरल्लि, मुंदॆ होगुवुदरल्लि मत्तु हिंदॆ सरियुवुदरल्लि कोविदरागिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -233,6 +273,11 @@ Thereupon the heroic Bhima, disregarding the sons of Dhritarashtra, slew in that
 <details><summary>Ganguli</summary>
 
 That bull among men, baffling countless warriors of thy army, came upon the empty car of Bhimasena in that battle. And beholding in that conflict Visoka, the charioteer of Bhimasena, Dhrishtadyumna, O king, became exceedingly cheerless and almost deprived of his senses. With voice choked in tears, and sighing as he spoke, he asked Visoka, in grief, saying, 'Where is Bhima who is dear to me as my life itself?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आनॆ-अश्व-रथ यानगळल्लि बहळष्टु परीक्षिसल्पट्टिद्दारॆ. यथान्यायवागि परीक्षिसल्पट्टे वेतनगळन्नु नीडलागुत्तिदॆ. अवर कुलक्कागियागली, उपचारक्कागली, बंधुवॆंब कारणदिंदागली, सौहृदयरॆंदागली अल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -287,6 +332,11 @@ That tiger among men very cheerfully said unto me these words--'Wait for me, O c
 'What need have I today of life itself, if forgetting my affection for the Pandavas, I forsake Bhima in battle?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू समृद्धरू आर्यजनरू आगिद्दारॆ. मत्तु अवर बांधवरु तुष्टरू सत्कृतरू आगिद्दारॆ. तुंबा उपकारगळन्नु माडिद्दारॆ. यशस्विगळू मनस्विगळू आगिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समृद्धजनमार्यं च तुष्टसम्बन्धिबान्धवम् ।  
@@ -311,6 +361,11 @@ That tiger among men very cheerfully said unto me these words--'Wait for me, O c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! अवरॆल्लरू अनेक मुख्यकर्मगळन्नु माडिरुव जयशालिगळाद लोकपालकरंतिरुव लोकविश्रुत नरमुख्यरिंद पालितरागिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +392,11 @@ That tiger among men very cheerfully said unto me these words--'Wait for me, O c
 If I return today without Bhima, what will the Kshatriyas say of me? What will they say of me when they will learn that while I was on the field Bhima penetrated alone into the hostile array making a single opening in it? The gods with Indra at their head visit him with evil who, forsaking his comrades in battle, returneth home unhurt! The mighty Bhima again is my friend and kinsman. He is devoted to me, and I also am devoted to that slayer of foes. Therefore, I will go thither, whither Bhima hath gone. Behold me slaying the foe like Vasava slaying the Danavas.' Having said this, the heroic Dhrishtadyumna, O Bharata, proceeded through the midst of the foe, along the tracks opened by Bhimasena and marked by elephants crushed with his mace. He then obtained sight of Bhimasena consuming the hostile ranks or felling Kshatriya warriors like the tempest devastating rows of trees.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमिय अनेक लोकसम्मत क्षत्रियरु बयसिये रक्षणॆगॆंदु नम्मकडॆ ससेनॆ सपदानुगरॊंदिगॆ बंदिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुभिः क्षत्रियैर्गुप्तं पृथिव्यां लोकसम्मतैः।  
@@ -360,6 +420,11 @@ If I return today without Bhima, what will the Kshatriyas say of me? What will t
 <details><summary>Ganguli</summary>
 
 And car-warriors and horsemen and foot-soldiers and tuskers, while thus slaughtered by him, uttered loud cries of woe. And cries of ah and alas arose from thy troops, O sire, while they were slaughtered by the victorious Bhima accomplished in all moods of warfare. Then the Kaurava warriors all accomplished in arms, surrounding Vrikodara on all sides, fearlessly poured upon him their arrowy showers at the same time.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नम्म सेनॆयु ऎल्लकडॆयिंद हरिदुबंद नदिगळु सेरुव महासागरदंतिदॆ. रथ-आनॆगळिंद तुंबिकॊंडु रॆक्कॆगळिल्लदॆयू हारिहोगबल्ल पक्षियंतिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -392,6 +457,11 @@ And car-warriors and horsemen and foot-soldiers and tuskers, while thus slaughte
 Then the mighty son of Prishata, beholding that foremost of all wielders of weapons, that celebrated hero, viz., the son of Pandu, thus attacked on all sides by fierce ranks of foes in close array, mangled with shafts, treading the field on foot, and vomiting the poison of his wrath, mace in hand and looking like the Destroyer himself at the hour of the universal dissolution, quickly approached him and comforted him by his presence. And taking him upon his car, and plucking the arrows off from all his limbs, and embracing him warmly, the high-souled son of Prishata comforted Bhimasena in the very midst of the foe. Then thy son, in that terrible conflict, quickly coming up to his brothers, said unto them, 'This son of Drupada of wicked soul, is now united with Bhimasena. Let us all approach him together for slaying him. Let not the foe seek our ranks (for battle).'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नाना योधरु नीरिनंतॆ, वाहनगळु भीकर तरंगगळंतॆ. खड्ग, गदॆ, शक्ति, प्रास समाकुलगळु हुट्टिनंतिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानायोधजलं भीमं वाहनोर्मितरङ्गिणम् ।  
@@ -416,6 +486,11 @@ Then the mighty son of Prishata, beholding that foremost of all wielders of weap
 <details><summary>Ganguli</summary>
 
 Hearing these words, the Dhartarashtras, thus urged on by the command of their eldest brother and unable to put up (with the foe), quickly rushed, with upraised weapons, for slaying Dhrishtadyumna like fierce comets at the hour of the universal dissolution.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ध्वज भूषणगळु, रत्नगळ पट्टिगळु मत्तु वाहनगळ परिसर्पगळु वायुवेगगळंतिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -455,6 +530,13 @@ Taking up their beautiful bows, those heroes, making the very earth shiver with 
 But that hero conversant with all modes of warfare, though thus struck with sharp arrows in that battle, did not waver. On the other hand, that mighty car-warrior, the youthful son of Drupada, beholding those heroic sons of thine staying before him in battle and exerting themselves to their utmost being desirous of slaying them applied that fierce weapon called Pramohana and engaged with thy sons, O king, like Indra with the Danavas in battle. Then those heroic warriors were deprived of their senses, their minds and strength afflicted by the Pramohana weapon. And the Kauravas fled away in all directions, with their steeds and elephants and cars, beholding those sons of thine deprived of their senses in a swoon like those whose hours had come.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गर्जिसुव महा सागरदंतॆ अपारवागिरुव ई सेनॆयन्नु द्रोण-भीष्मादिगळु रक्षिसुत्तिद्दारॆ. कृतवर्म, कृप, दुःशासन, जयद्रथ, भगदत्त, विकर्ण, द्रौणि, सौबल, बाह्लीकरिंद रक्षणॆगॊंडिदॆ.
+
+लोकद प्रवीररिंद, शक्तिमंत महात्मरिंद रक्षिसल्पट्टिद्दरू ई सेनॆयु संग्रामदल्लि हतवागुत्तिदॆयॆंदरॆ इदु मॊदले निर्धरिसल्पट्ट दैववे सरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणभीष्माभिसंगुप्तं गुप्तं च कृतवर्मणा ॥ १७ ॥  
@@ -488,6 +570,11 @@ But that hero conversant with all modes of warfare, though thus struck with shar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! मनुष्यरागली महाभाग ऋषिगळागली भूमिय मेलॆ इष्टु अपार सेनासंग्रहवन्नु ई हिंदॆ नोडिये इरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतादृशं समुद्योगं दृष्टवन्तो हि मानुषाः।  
@@ -517,6 +604,11 @@ Then the son of Bharadwaja, desirous of rescuing the princes, speedily left that
 And thy troops, O king, struck with the fear of Bhimasena and deprived of their senses by Dhrishtadyumna, were unable to resist (the rush of) those mighty bowmen headed by Abhimanyu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शस्त्रास्त्रसंपद बलदिंद कूडिद ई सेनॆयू कूड संग्रामदल्लि वधिसल्पडुत्तिदॆयॆंदरॆ इदु केवल अदृष्टद विषयवल्लदे मत्तेनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईदृशोऽपि बलौघस्तु संयुक्तः शस्त्रसम्पदा।  
@@ -542,6 +634,11 @@ And thy troops, O king, struck with the fear of Bhimasena and deprived of their 
 And they were quite helpless, like a lady in the streets.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! ई बलवाद घोर सेनॆयु पांडवरन्नु मीरलिक्कागलिल्ल ऎंदरॆ ननगॆ ऎल्लवू विपरीतवागिये तोरुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विपरीतमिदं सर्वं प्रतिभाति हि संजय।  
@@ -565,6 +662,11 @@ And they were quite helpless, like a lady in the streets.
 <details><summary>Ganguli</summary>
 
 And those mighty bowmen with standards variegated with gold cutting through (the Kaurava ranks), proceeded with great speed for rescuing Dhrishtadyumna and Vrikodara. And the latter, beholding those mighty bowmen headed by Abhimanyu, became filled with delight and continued to smite down thy ranks.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! अथवा अल्लि समागतरागिरुव देवतॆगळु होराडुत्तिरुव नन्न सेनॆयॊंदिगॆ युद्ध माडुत्तिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -596,6 +698,13 @@ And the heroic prince of Panchala, viz., the son of Prishata, seeing meanwhile h
 Then that grinder of foes, viz., Drona, once more cut off his bow, and despatched his four steeds to Yama's abode with four excellent arrows, and also slew his charioteer, O Bharata, with a broad-headed shaft. Then that mighty car-warrior of strong arms, viz., Dhrishtadyumna, quickly descending from that car whose steeds had been slain, ascended the great car of Abhimanyu. Then Drona caused the Pandava army consisting of cars, elephants, and steeds, to tremble, in the very sight of Bhimasena and the intelligent son of Prishata. Beholding then that army thus broken by Drona of immeasurable energy, all those mighty car-warriors were incapable of checking its flight. And that army, thus slaughtered by Drona with his sharp shafts, began to move in eddies there, like the agitated sea. And beholding the (Pandava) army in that condition, thy troops were filled with delight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! विदुरनु हितवू पथ्यवू आदुदन्नु हेळिद्दनु, आदरॆ नन्न मंद मग दुर्योधननु अवुगळन्नु स्वीकरिसलिल्ल.
+
+अय्या! आ सर्वज्ञ महात्मनिगॆ हीगागुवुदॆंदु मॊदले तिळिदित्तु. इंदु एनु नडॆयुत्तिदॆयो अदु अवन दृष्टिगॆ मॊदले गोचरवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तो हि विदुरेणाहं हितं पथ्यं च नित्यशः।  
@@ -623,6 +732,11 @@ Then that grinder of foes, viz., Drona, once more cut off his bow, and despatche
 And seeing the preceptor excited with rage and thus consuming the ranks of the foe, all thy warriors, O Bharata, set up loud shouts and uttered exclamations in praise of Drona."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा संजय! इदु हीगॆये आगबेकॆंदित्तो एनो यारु बल्लरु? हिंदॆ धात्रनु हेगॆ सृष्टिसिद्दनो हागॆये आगुत्तदॆयल्लदे अन्यथा आगुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा भाव्यमेवं हि संजयैतेन सर्वथा।  
@@ -632,6 +746,11 @@ And seeing the preceptor excited with rage and thus consuming the ranks of the f
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 संजय! अथवा यह सब प्रकारसे ऐसा ही होनेवाला था। विधाताने जो पहलेसे रच रखा है, वह उसी रूपमें होता है, उसे कोई बदल नहीं सकता॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भीष्मवध पर्वदल्लि धृतराष्ट्रचिंतॆ ऎन्नुव ऎप्पत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

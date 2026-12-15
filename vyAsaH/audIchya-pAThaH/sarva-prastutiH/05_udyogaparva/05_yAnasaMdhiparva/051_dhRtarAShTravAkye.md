@@ -14,6 +14,11 @@ title_full = "051 भीमसेनके पराक्रमसे डरे
 
 भीमसेनके पराक्रमसे डरे हुए धृतराष्ट्रका विलाप
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीमसेनन कुरितु तनगिद्द भयवन्नु धृतराष्ट्रनु सभॆयल्लि हेळिकॊंडिदुदु (1-61).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "051 भीमसेनके पराक्रमसे डरे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “नीनु हेळिद ई ऎल्लरू महोत्साहिगळु. इवरॆल्लरू ऒंदागि सेरि भीमनॊब्बनिगे समानरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -53,6 +63,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेनन कुरितु योचिसिदागलॆल्ल ननगॆ मत्तॆ मत्तॆ महा भयवु हुट्टुत्तदॆ. मगू! कृद्धनाद भीमनन्नु नोडि ननगॆ हुलियन्नु कंड महा रुरुविनंतॆ भयवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -84,6 +99,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 "Dhritarashtra said, 'All these named by thee are, indeed, endued with great courage, but all of them together are equal to Bhima singly. My fear, O child, from the wrathful Bhima is, indeed, very great, like that of fat deer from an enraged tiger. I pass all my nights in sleeplessness, breathing deep and hot sighs afraid of Vrikodara, O child, like an animal of any other species afraid of the lion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल रात्रिगळू नानु, अबल पशुवु सिंहदिंद हेगो हागॆ वृकोदरनिंद भीतनागि दीर्घ बिसि निःश्वासगळन्नु बिडुत्ता ऎद्दिरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जागर्मि रात्रयः सर्वा दीर्घमुष्णं च निःश्वसन्।  
@@ -109,6 +129,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 Of mighty arms, and in energy equal unto Sakra himself, I see not in this whole army even one that can withstand him in battle. Exceedingly wrathful and determined in animosity, that son of Kunti and Pandu smileth not even in jest, is mad with rage, casteth his glances obliquely, and speaketh in a voice of thunder.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तेजस्सिनल्लि शक्रनिगॆ सरिसमनाद आ माहाबाहुविन सरिसमनादव यारन्नू नानु ई सेनॆयल्लि काणुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि तस्य महाबाहोः शक्रप्रतिमतेजसः।  
@@ -128,6 +153,11 @@ Of mighty arms, and in energy equal unto Sakra himself, I see not in this whole 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ कौंतेय पांडवनु अमर्षण, पक्का वैरवन्निट्टुकॊळ्ळुववनु, तमाषॆगू नगुववनल्ल, सिट्टिनल्लि हुच्चागुत्तानॆ, कीळागि नोडुत्तानॆ मत्तु गुडुगिन ध्वनियल्लि मातनाडुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +189,11 @@ Of mighty arms, and in energy equal unto Sakra himself, I see not in this whole 
 Of great impetuosity and great courage, of long arms and great might, he will not, in battle, leave even one of my foolish sons alive.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महावेगि, महोत्साही, महाबाहु महाबलनु युद्धदल्लि नन्न मंद मक्कळन्नु अंत्यगॊळिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महावेगो महोत्साहो महाबाहुर्महाबलः ।  
@@ -182,6 +217,11 @@ Of great impetuosity and great courage, of long arms and great might, he will no
 <details><summary>Ganguli</summary>
 
 Indeed, Vrikodara, that bull among the Kurus, whirling his mace in battle, will, like a second Yama mace in hand slay all my sons who are afflicted by a heavy calamity. Even now I see that terrible mace of his, with eight sides made of steel, and adorned with gold, uplifted like a Brahmana's curse.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंतक यमनु दंडवन्नु हिडिदु हेगो हागॆ गदॆयन्नु तिरुगिसुत्ता आ कुरुगळ वृषभ वृकोदरनु युद्धदल्लि होराडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -220,6 +260,11 @@ Indeed, Vrikodara, that bull among the Kurus, whirling his mace in battle, will,
 As a lion of mighty strength among a flock of deer, Bhima will range among my troops.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईगलू कूड उक्किनिंद माडल्पट्ट, कांचनभूषित आ घोर दंडवन्नु नॆनॆसिकॊंडागलॆल्ल अदन्नु ऎत्ति हिडिदिरुव ऒंदु ब्रह्मदंडदंतॆ काणुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अष्टास्रिमायसीं घोरां गदां काञ्चनभूषणाम्।  
@@ -240,6 +285,11 @@ As a lion of mighty strength among a flock of deer, Bhima will range among my tr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बलशालि सिंहवु रुरुगळ गुंपुगळ मध्यॆ हेगॆ सुळिदाडुवुदो हागॆ भीमनु नन्न सेनॆगळ मध्यॆ संचरिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा मृगाणां यूथेषु सिंहो जातबलश्चरेत्।  
@@ -259,6 +309,11 @@ As a lion of mighty strength among a flock of deer, Bhima will range among my tr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनॊब्बने नन्न मक्कळमेलॆ क्रूर विक्रमवन्नु तोरिसिदवनु. बालकनागिद्दलू कूड अवनु हॆच्चु तिंदु रभसदिंद यावागलू अवरन्नु काडुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +347,11 @@ He only (amongst his brothers) always displayed his strength cruelly towards my 
 My heart trembleth (to remember) that even in their childhood, Duryodhana and other sons of mine, while fighting with him (sportively) were always ground down by the elephant-like Bhima. Alas, my sons have always been oppressed by his might, and it is that Bhima of terrible prowess that hath been the cause of this rupture.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बाल्यदल्लि दुर्योधनादिगळु अवनॊडनॆ युद्धमाडुवाग आनॆयिंदलो ऎंबंतॆ पीडितरादाग नन्न हृदयवु उद्वेगगॊळ्ळुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्वेपते मे हृदयं ये मे दुर्योधनादयः।  
@@ -311,6 +371,11 @@ My heart trembleth (to remember) that even in their childhood, Duryodhana and ot
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू नन्न मक्कळु अवन वीर्यदिंद कष्टवन्नु अनुभविसिदरु. आ भीमपराक्रमि भीमने ई ऒडकिगॆ कारण.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -335,6 +400,11 @@ My heart trembleth (to remember) that even in their childhood, Duryodhana and ot
 <details><summary>Ganguli</summary>
 
 Even now I behold Bhima, mad with rage, fighting in the very van, and devouring the whole of my host consisting of men, elephants, and steeds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि क्रोधमूर्छितनाद भीम, नम्म सेनॆय सैनिकरु, आनॆगळु मत्तु कुदुरॆगळन्नु हिडिदु मुंदुवरॆयुव भीमनन्नु नानु काणुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -368,6 +438,11 @@ Even now I behold Bhima, mad with rage, fighting in the very van, and devouring 
 Equal unto Drona and Arjuna in weapons, his speed equal unto the velocity of the wind, and in wrath like unto Maheswara himself, who is there, O Sanjaya, that would slay that wrathful and terrible hero in battle?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! अस्त्रगळल्लि द्रोणार्जुनर समाननाद, वेगदल्लि वायुवेगक्कॆ समनाद अमर्षण शूर भीमसेनन कुरितु ननगॆ हेळु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्रे द्रोणार्जुनसमं वायुवेगसमं जवे।  
@@ -392,6 +467,11 @@ Equal unto Drona and Arjuna in weapons, his speed equal unto the velocity of the
 <details><summary>Ganguli</summary>
 
 I think it to be a great gain that my sons were not even then slain by that slayer of enemies who is endued with such energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ रिपुघाति मनस्वियु अंदे नन्न मक्कळॆल्लरन्नू कॊल्ललिल्ल ऎन्नुवुदे अतियाद लाभ ऎंदु तिळिदुकॊळ्ळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -426,6 +506,11 @@ I think it to be a great gain that my sons were not even then slain by that slay
 How can a human being withstand the impetuosity of that warrior in battle who slew Yakshas and Rakshasas of terrible might before?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यार भीमबलदिंद यक्ष-राक्षसरु हतरादरो अवन वेगवन्नु रणदल्लि मनुष्यरु हेगॆ सहिसिकॊंडारु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन भीमबला यक्षा राक्षसाश्च पुरा हताः ॥ १६ ॥  
@@ -457,6 +542,11 @@ How can a human being withstand the impetuosity of that warrior in battle who sl
 O Sanjaya, even in his childhood he was never completely under my control. Injured by my wicked sons, how can that son of Pandu come under my control now? Cruel and extremely wrathful, he would break but not bend.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! बालकनागिद्दागलू कूड अवनु संपूर्ण नन्न वशदल्लि बंदिरले इल्ल. ईग पुनः दुष्कृत्यगळिंद रोषगॊंड आ पांडवनु हेगॆ ताने नन्न हिडितक्कॆ बरुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न स जातु वशे तस्थौ मम बाल्येऽपि संजय॥१७॥  
@@ -486,6 +576,11 @@ O Sanjaya, even in his childhood he was never completely under my control. Injur
 <details><summary>Ganguli</summary>
 
 Of oblique glances and contracted eye-brows, how can he be induced to remain quiet?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निष्ठूरमाडदिद्दरू निष्ठुरगॊळ्ळुव, भजिसिदरू सौम्यगॊळ्ळद, हुब्बुगळन्नु गंटिक्कि कॆळनोडुव वृकोदरनन्नु हेगॆ शांतगॊळिसबेकु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -523,6 +618,11 @@ Of oblique glances and contracted eye-brows, how can he be induced to remain qui
 <details><summary>Ganguli</summary>
 
 Endued with heroism, of incomparable might and fair complexion, tall like a palmyra tree, and in height taller than Arjuna by the span of the thumb, the second son of Pandu surpasseth the very steeds in swiftness, and elephants in strength, speaketh in indistinct accents, and possesseth eyes having the hue of honey.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बहुनायकत्ववुळ्ळ, अप्रतिम बलशालि मत्तु गौरवर्णद, ताळवृक्षदंतॆ ऎत्तरनागिरुव, भीमसेननु प्रमाणदल्लि अर्जुननिगिंत ऒंदु बॆरळु हॆच्चागिद्दानॆ. आ बलशालि मध्यम पांडवनु वेगदल्लि कुदुरॆगळंतॆ, बलदल्लि आनॆगळंतॆ इद्दानॆ. चॆन्नागि मातनाडुत्तानॆ. अवन कण्णुगळु जेनिन बण्णद्दु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -570,6 +670,11 @@ Endued with heroism, of incomparable might and fair complexion, tall like a palm
 As regards form and might, even such was he in his very boyhood, as I truly heard long before from the lips of Vyasa!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रूप मत्तु वीर्यदल्लि आ पांडवनु हागॆये बाल्यदल्लियू इद्दिद्दनॆंदु नानु हिंदॆ व्यासन बायियिंदले केळिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति बाल्ये श्रुतः पूर्वं मया व्यासमुखात् पुरा।  
@@ -601,6 +706,11 @@ As regards form and might, even such was he in his very boyhood, as I truly hear
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रहारिगळल्लि श्रेष्ठनाद बीमनु क्रुद्धनागि रणदल्लि अवन उक्किन गदॆयिंद रथगळन्नू, आनॆगळन्नू, कुदुरॆगळन्नू, नररन्नू कॊल्लुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आयसेन स दण्डेन रथान् नागान् नरान्‌ हयान्।  
@@ -624,6 +734,11 @@ As regards form and might, even such was he in his very boyhood, as I truly hear
 <details><summary>Ganguli</summary>
 
 Terrible and possessed of cruel might, when angry he will destroy in battle with his iron-mace cars and elephants and men and horses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! आ अमर्षि, नित्यसंरब्ध, रौद्र, क्रूरपराक्रमियन्नु नानु हिंदॆ अवन इच्छॆगॆ विरुद्धवागि माडि अवनन्नु अपमानिसिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -651,6 +766,11 @@ Terrible and possessed of cruel might, when angry he will destroy in battle with
 By acting against his wishes, that foremost of smiters who is ever wrathful and furious, hath before been, O child, insulted by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हेगॆ ताने नन्न मक्कळु नेरवागिरुव, हरितवागिरुव, दप्पगिरुव, सुंदर कॊनॆगळन्नुळ्ळ, बंगारदिंद अलंकृतवागिरुव, नूरुजनरन्नु कॊल्लबल्ल, मत्तु ऎसॆदरॆ अमोघ शब्धवन्नुंटुमाडुव आ गदॆयन्नु सहिसिकॊळ्ळुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निष्कर्णामायसीं स्थूलां सुपार्श्वां काञ्चनीं गदाम्।  
@@ -675,6 +795,11 @@ By acting against his wishes, that foremost of smiters who is ever wrathful and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! भीमसेनमयवाद अपारवाद आळवाद नीरुळ्ळ, शरगळ वेगदिंद अल्लोलकल्लोलगॊंडु दाटलु असाध्यवाद समुद्रवन्नु ई मंदमतिगळु हेगॆ दाटुत्तारॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -707,6 +832,11 @@ By acting against his wishes, that foremost of smiters who is ever wrathful and 
 Alas, how will my sons bear that mace of his which is straight, made of steel, thick, of beautiful sides, adorned with gold, capable of slaying a hundred, and producing a terrible sound when hurled at the foe? Alas, O child, my foolish sons are desirous of crossing that inaccessible ocean constituted by Bhima, which is really shoreless, without a raft on it, immeasurable in depth, and full of currents impetuous as the course of arrows. Fools in reality though boasting of their wisdom, alas, my children do not listen to me even though I cry out. Beholding only the honey they do not see the terrible fall that is before them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पंडितरॆंदु तिळिदुकॊंडिरुव, आदरू बालकरंतिरुव अवरु नानॆष्टु कूगि हेळिदरू केळिसिकॊळ्ळुवुदिल्ल. केवल जेनुतुप्पवन्नु नोडिद अवरिगॆ ऎदुरिगिरुव आळवाद प्रपातवु काणिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोशतो मे न शृण्वन्ति बालाः पण्डितमानिनः।  
@@ -726,6 +856,11 @@ Alas, how will my sons bear that mace of his which is straight, made of steel, t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नररूपदल्लिरुव आ वायुविनॊंदिगॆ यारु युद्धवन्नु माडुत्तारो अवरु धात्रनिंद चोदितरागि सिंहदिंद महामृगवु कॊल्लल्पडुवंतॆ नाशहॊंदुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -750,6 +885,11 @@ Alas, how will my sons bear that mace of his which is straight, made of steel, t
 <details><summary>Ganguli</summary>
 
 They that will rush to battle with Death himself in that human shape, are certainly doomed to destruction by the Supreme Ordainer, like animals within the lion's view.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! पूर्ण नाल्कु अडि उद्दवागिरुव, आरू कडॆयल्लि अमित बलशालियागिरुव, मुट्टिदरॆ नोवागुव आ गदॆयन्नु ऎसॆदरॆ नन्न मक्कळु हेगॆ तानॆ सहिसियारु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -786,6 +926,11 @@ They that will rush to battle with Death himself in that human shape, are certai
 Full four cubits in length, endued with six sides and great might, and having also a deadly touch, when he will hurl his mace from' the sting, how shall my sons, O child, bear its impetus?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु गदॆयन्नु तिरुगिसुत्ता आनॆगळ तलॆगळन्नु ऒडॆयुवाग, नालिगॆयिंद तन्न बायिय अंचुगळन्नु नॆक्कुत्तिरुवाग, दीर्घ निट्टुसिरुबिडुत्तिरुवाग, बीळुत्तिरुव मृगगळ भैरव कूगिगॆ प्रत्युत्तरवागि कूगुत्ता, विरुद्धवागि बंदु बीळुत्तिरुव मदिसि गर्जिसुत्तिरुव आनॆगळन्नु ऎदुरिसुवाग, मार्गगळल्लि रथगळन्नू रथिकरन्नू गुरियिट्टु संहरिसुवाग, आ प्रज्वलित अग्नियिंद कूड नन्न प्रजॆगळु उळियुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदां भ्रामयतस्तस्य भिन्दतो हस्तिमस्तकान्।  
@@ -813,6 +958,11 @@ Full four cubits in length, endued with six sides and great might, and having al
 <details><summary>Ganguli</summary>
 
 Whirling his mace and breaking therewith the heads of (hostile) elephants, licking with his tongue the corners of his mouth and drawing long breaths, when he will rush with loud roars against mighty elephants, returning the yells of those infuriated beasts that might rush against him, and when entering the close array of cars he will slay, after taking proper aim, the chief warriors before him, what mortal of my party will escape from him looking like a blazing flame? Crushing my forces and cutting a passage through them, that mighty armed hero, dancing with mace in hand, will exhibit the scene, witnessed during the universal Dissolution at the end of a Yuga.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न सेनॆयन्नु कत्तरिसि दारियन्नु माडिकॊंडु ओडि मुंदॆ बरुव आ महाबाहु गदापाणियु नर्तिसुत्तिरुव युगांतनंतॆ काणिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -845,6 +995,11 @@ Whirling his mace and breaking therewith the heads of (hostile) elephants, licki
 Like an infuriated elephant crushing trees adorned with flowers, Vrikodara, in battle will, furiously penetrate the ranks of my sons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हूविरुव मरगळन्नु कॆळगुरुळिसि बरुव आनॆगळंतॆ वृकोदरनु रणदल्लि नन्न पुत्रर सेनॆयन्नु उरुळिसि मुंदुवरॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभिन्न इव मातङ्गः प्रभञ्जन् पुष्पितान् द्रुमान्।  
@@ -870,6 +1025,11 @@ Like an infuriated elephant crushing trees adorned with flowers, Vrikodara, in b
 <details><summary>Ganguli</summary>
 
 Depriving my warriors of their cars, drivers, steeds, and flag-staff, and afflicting all warriors fighting from cars and the backs of elephants, that tiger among men will, O Sanjaya, like the impetuous current of Ganga throwing down diverse trees standing on its banks, crush in battle the troops of my sons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! रथगळन्नु जनरिल्लदंतॆ माडि, ध्वजगळिल्लदंतॆ माडि, रथगळन्नेरि होराडुव परुषव्याघ्ररन्नु भग्न माडि गंगॆयु वेगदिंद प्रवाहदल्लि विविध मरगळन्नु कॊच्चिकॊंडु होगुवंतॆ अवनु नन्न पुत्रर महासेनॆयन्नु प्रवेशिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -904,6 +1064,11 @@ Depriving my warriors of their cars, drivers, steeds, and flag-staff, and afflic
 Without doubt, O Sanjaya, afflicted by the fear of Bhimasena, my sons and their dependents and all the allied kings will fly in different directions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! भीमसेनन बलदिंद पीडितरागि नन्न पुत्ररू, अवर सेवकरू मत्तु राजरु कूड ऎल्ल दिक्कुगळल्लि चदुरि ओडिहोगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिशो नूनं गमिष्यन्ति भीमसेनभयार्दिताः।  
@@ -929,6 +1094,11 @@ Without doubt, O Sanjaya, afflicted by the fear of Bhimasena, my sons and their 
 <details><summary>Ganguli</summary>
 
 It was this Bhima who, having entered of old, with Vasudeva's aid, the innermost apartments of Jarasandha, overthrew that king endued with great energy; that lord of Magadha, the mighty Jarasandha, having fully brought under his subjection the goddess Earth, oppressed her by his energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु वासुदेवन सहायदिंद वयस्साद महावीर राज जरासंधनन्नु अवन अंतःपुरवन्नु प्रवेशिसि उरुळिसिदनु. आ धीमत मागधेंद्र जरासंधनादरो ई देवि पृथ्वियन्निडी तन्न बलदिंद वशपडिसिकॊंडु मॆरॆयुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -958,6 +1128,11 @@ It was this Bhima who, having entered of old, with Vasudeva's aid, the innermost
 That the Kauravas in consequence of Bhishma's prowess, and the Andhakas and the Vrishnis in consequence of their policy, could not be subjugated by him was due only to their good fortune.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मन प्रतापदिंद कुरुगळु मत्तु नीतियिंद अंधक-वृष्णियरु अवन वशदल्लि बरलिल्ल ऎन्नुवुदु दैववे सरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मप्रतापात् कुरवो नयेनान्धकवृष्णयः ।  
@@ -981,6 +1156,11 @@ That the Kauravas in consequence of Bhishma's prowess, and the Andhakas and the 
 <details><summary>Ganguli</summary>
 
 What could be more wonderful than that the heroic son of Pandu, of mighty arms and without any weapons, having approached that king, slew him in a trice?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनल्लिगॆ होगि आ वीर पांडुपुत्रनु तन्न बाहुबलदिंद अवसरदल्लि अनायुधनागि अवनन्नु कॊंद ऎन्नुवुदक्किंत हॆच्चिनदु एनिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1008,6 +1188,11 @@ What could be more wonderful than that the heroic son of Pandu, of mighty arms a
 Like a venomous snake, whose poison hath accumulated for years, Bhima will, O Sanjaya, vomit in battle the poison of his wrath upon my sons!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बहळ समयदिंद विषवन्नु शेखरिसिट्टुकॊंडिरुव हाविनंतॆ अवनु रणदल्लि नन्न मक्कळ मेलॆ तन्न तीक्ष्ण विषवन्नु कारुववनिद्दानॆ संजय!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीर्घकालसमासक्तं विषमाशीविषो यथा ।  
@@ -1031,6 +1216,11 @@ Like a venomous snake, whose poison hath accumulated for years, Bhima will, O Sa
 <details><summary>Ganguli</summary>
 
 Like the foremost of the celestials, the great Indra, smiting the Danavas with his thunderbolt, Bhimasena will, mace in hand, slay all my sons!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवसत्तम महेंद्रनु वज्रदिंद दानवरन्नु हेगो हागॆ गदापाणि भीमसेननु नन्न मक्कळन्नु कॊल्लुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1058,6 +1248,11 @@ Like the foremost of the celestials, the great Indra, smiting the Danavas with h
 Incapable of being withstood or resisted, of fierce impetus and powers, and with eyes of a coppery hue, I behold even now that Vrikodara failing upon my sons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎदुरिसलागद, तप्पिसिकॊळ्ळलारद तीव्रवेग पराक्रमियु ताम्रदंतॆ कॆंपुकण्णुगळॊंदिगॆ मेलॆ बीळुव वृकोदरनन्नु नानु काणुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविषह्यमनावार्यं तीव्रवेगपराक्रमम् ।  
@@ -1081,6 +1276,11 @@ Incapable of being withstood or resisted, of fierce impetus and powers, and with
 <details><summary>Ganguli</summary>
 
 Without mace or bow, without car or coat of mail, fighting with his bare arms only, what man is there that can stand before him?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमनु गदॆयन्नु हिडियदे, धनुस्सू इल्लदे, विरथनागि, कवचगळिल्लदे बाहुगळिंद युद्धमाडुत्तिद्दरू अवनन्नु ऎदुरिसुव पुरुषनु यारिद्दानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1113,6 +1313,11 @@ Without mace or bow, without car or coat of mail, fighting with his bare arms on
 Bhishma, that regenerate Drona, and Kripa the son of Saradwat,--these are as much acquainted as I myself with the energy of the intelligent Bhima.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्म, विप्र द्रोण, कृप शारद्वतरु नानु तिळिदंतॆ आ धीमतन वीर्यवन्नु तिळिदिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मो द्रोणश्च विप्रोऽयं कृपः शारद्वतस्तथा।  
@@ -1132,6 +1337,11 @@ Bhishma, that regenerate Drona, and Kripa the son of Saradwat,--these are as muc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु तिळिदू आर्यरंतॆ नडॆदुकॊळ्ळुव मत्तु संगरदल्लि जीवतॊरॆयलु बयसुव ई नरर्षभरु नन्नवर सेनामुखदल्लि निल्लुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1163,6 +1373,11 @@ Bhishma, that regenerate Drona, and Kripa the son of Saradwat,--these are as muc
 Acquainted with the practice of those that are noble, and desirous of death in battle, these bulls among men will take their stand in the van of our army.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दैववु ऎल्लॆल्लियू, अदरल्लियु विशेषवागि पुरुषन विषयदल्लि, बलशालि. अवरदे जयवन्नु काणुत्तेनादरू युद्धमाडुववरन्नु नियंत्रिसलागुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलीयः सर्वतो दिष्टं पुरुषस्य विशेषतः।  
@@ -1182,6 +1397,11 @@ Acquainted with the practice of those that are noble, and desirous of death in b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महेष्वासरु पुरातनवाद इंद्रमार्गदल्लि होगलु सिद्धरागिद्दारॆ. अवरु तुमुलदल्लि पार्थिव यशस्सन्नु रक्षिसुत्ता प्राणगळन्नु त्यजिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1213,6 +1433,11 @@ Acquainted with the practice of those that are noble, and desirous of death in b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! नन्न मक्कळु हेगो हागॆ पांडवरू कूड भीष्मन मॊम्मक्कळु मत्तु द्रोण-कृपर शिष्यरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैषां मामकास्तात तथैषां पाण्डवा अपि।  
@@ -1236,6 +1461,11 @@ Acquainted with the practice of those that are noble, and desirous of death in b
 <details><summary>Ganguli</summary>
 
 Destiny is everywhere powerful, especially in the case of a male person, for beholding the victory of the Pandavas in battle, I do not yet restrain my sons. These mighty bowmen of mine, desirous of treading in that ancient track leading up to heaven, will lay down their lives in battle, taking care, however, of earthly fame. O child, my sons are the same to these mighty bowmen as the Pandavas are to them, for all of them are grandsons of Bhishma and disciples of Drona and Kripa. O Sanjaya, the little acceptable services that we have been able to do unto these three venerable ones, will certainly be repaid by them owing to their own noble dispositions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! ई मूवरु वृद्धरिगॆ नावु एनो स्वल्प संतोषवन्नू आश्रयवन्नू कॊट्टिद्देवॆ. अदक्कॆ बदलागि नमगॆ ई आर्यरु इदन्नु माडुत्तिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1274,6 +1504,11 @@ Destiny is everywhere powerful, especially in the case of a male person, for beh
 It is said that death in battle of a Kshatriya, who hath taken up arms and desireth to observe Kshatriya practices is, indeed, both good and meritorious. I weep, however, for all those that will fight against the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शस्त्रवन्नु हिडिदु क्षत्रधर्मवन्नु अनुसरिसि रणदल्लि निधनहॊंदुवुदु ई इब्बरु ब्राह्मणर उत्तम वरवॆंदे हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आददानस्य शस्त्रं हि क्षत्रधर्मं परीप्सतः।  
@@ -1297,6 +1532,11 @@ It is said that death in battle of a Kshatriya, who hath taken up arms and desir
 <details><summary>Ganguli</summary>
 
 That very danger hath now come which was foreseen by Vidura at the outset.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवरॊंदिगॆ युद्धमाडुव ऎल्लर कुरितु शोकिसुत्तिद्देनॆ. विदुरनु मॊडले कंडुकॊंडिद्द आ भयवु बंदंतिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1331,6 +1571,11 @@ It seems, O Sanjaya, that wisdom is incapable of dispelling woe; on the other ha
 When the very sages, that are emancipated from all worldly concerns and that behold, standing aloof, all the affairs of the universe, are affected by prosperity and adversity, what wonder is there that I should grieve, I who have my affections fixed on a thousand things such as sons, kingdom, wives, grandsons, and relatives?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! ज्ञानवु दुःखवन्नु नाशपडिसुत्तदॆ ऎंदु अन्निसुवुदिल्ल. आदरॆ अतिदॊड्ड दुःखवु ज्ञानद नाशक्कॆ कारणवागबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तु मन्ये विघाताय ज्ञानं दुःखस्य संजय।  
@@ -1355,6 +1600,11 @@ When the very sages, that are emancipated from all worldly concerns and that beh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोकसंग्रहगळिंद निर्मुक्तराद ऋषिगळु कूड सुखिगळु सुखदल्लिरुवुदन्नु, दुःखितरु दुःखदल्लिरुवुदन्नु नोडुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1386,6 +1636,11 @@ When the very sages, that are emancipated from all worldly concerns and that beh
 What good can possibly be in store for me on the accession of such a frightful danger?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागिरुवाग इन्नु - सहस्रारु विषयगळल्लि – पुत्ररु, राज्य, पत्नियरु, मॊम्मक्कळु मत्तु बंधुगळल्लि – आसक्तनागिरुव नानु याव लॆक्कक्कॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं पुनर्मोहमासक्तस्तत्र तत्र सहस्रधा।  
@@ -1409,6 +1664,11 @@ What good can possibly be in store for me on the accession of such a frightful d
 <details><summary>Ganguli</summary>
 
 Reflecting on every circumstance, I see the certain destruction of the Kurus.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंतह महा संशयवु बंदॊदगिरुवाग ननगॆ उत्तमवादुदादरू एनु आगबहुदु? ऎष्टे चिंतिसिदरू कुरुगळ विनाशवन्ने काणुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1441,6 +1701,11 @@ Reflecting on every circumstance, I see the certain destruction of the Kurus.
 That match at dice seems to be the cause of this great danger of the Kurus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ द्यूतवे कुरुगळ ई महा व्यसनक्कॆ मुख्य कारणवॆंदु तोरुत्तिदॆ. लोभदिंद ऐश्वर्यवन्नु बयसि ई मंदबुद्धियु आ पापद कॆलसवन्नु माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्यूतप्रमुखमाभाति कुरूणां व्यसनं महत्।  
@@ -1464,6 +1729,11 @@ That match at dice seems to be the cause of this great danger of the Kurus.
 <details><summary>Ganguli</summary>
 
 Alas, this sin was committed from temptation by foolish Duryodhana, desirous of wealth; I believe all this to be the untoward effect of ever-fleeting Time that bringeth on everything. Tied to the wheel of Time, like its periphery, I am not capable of flying away from it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदु अत्यंतवेगदल्लि चलिसुत्तिरुव कालद पर्याय धर्मवॆंदु ननगन्निसुत्तदॆ. चक्रद परिधियल्लि सिलुकिकॊंडिरुव ननगॆ बिट्टु ओडिहोगलु आगुत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1496,6 +1766,11 @@ Alas, this sin was committed from temptation by foolish Duryodhana, desirous of 
 Tell me, O Sanjaya, where shall I go? What shall I do, and, how shall I do it? These foolish Kauravas will all be destroyed, their Time having come.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! एनु माडलि? हेगॆ माडलि? ऎल्लि होगलि? कालद वशदल्लि बंदिरुव ई मंद कुरुगळु नाशवागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किंनु कुर्यां कथं कुर्यां क्व नु गच्छामि संजय।  
@@ -1519,6 +1794,11 @@ Tell me, O Sanjaya, where shall I go? What shall I do, and, how shall I do it? T
 <details><summary>Ganguli</summary>
 
 Helplessly I shall have to hear the wailing of women when my hundred sons will all be slain. Oh, how may death come upon me?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! नूरु मक्कळु हतरागि स्त्रीयर कूगन्नु केळुवुदर मॊदले ननगॆ मरणवु एकॆ बरुवुदिल्ल ऎंदु शोकिसुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1548,6 +1828,11 @@ Helplessly I shall have to hear the wailing of women when my hundred sons will a
 As a blazing fire in the summer season., when urged by the wind, consumeth dry grass, so will Bhima, mace in hand, and united with Arjuna, slay all on my side!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गाळियिंद प्रचोदनगॊंडु उरियुव बॆंकियु कट्टिगॆयन्नु हेगॆ सुडुवुदो हागॆ नन्नवरु गदाहस्तनाद पांडवनिंद, अर्जुनन सहायदिंद, हतरागुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा निदाघे ज्वलनः समिद्धो  
@@ -1559,6 +1844,11 @@ As a blazing fire in the summer season., when urged by the wind, consumeth dry g
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जैसे गर्मीमें प्रज्वलित हुई अग्नि हवाका सहारा पाकर घास-फूस एवं जंगलको भी जलाकर भस्म कर देती है, उसी प्रकार अर्जुनसहित पाण्डुनन्दन भीम गदा हाथमें लेकर मेरे सब पुत्रोंको मार डालेगा॥६१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि यानसंधि पर्वदल्लि धृतराष्ट्रवाक्यदल्लि ऐवत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

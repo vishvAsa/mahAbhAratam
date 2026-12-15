@@ -14,6 +14,11 @@ title_full = "137 आनेवाले संकटसे सावधान �
 
 आनेवाले संकटसे सावधान रहनेके लिये दूरदर्शी, तत्कालज्ञ और दीर्घसूत्री—इन तीन मत्स्योंका दृष्टान्त
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मुंदॆ बरुव संकटद कुरितु सावधानदिंदिरलु दूरदर्शी, तत्कालज्ञ मत्तु दीर्घसूत्री – ई मूरु मीनुगळ दृष्टांत (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +69,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 In this connection, listen attentively to the following excellent story of a procrastinating person in the matter of settling his course of action.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “एनन्नु माडबेकु मत्तु माडबारदु ऎन्नुवुदन्नु निश्चयिसुवाग दीर्घसूत्रियागिरुववन कुरिताद ऒंदु सुंदर उपाख्यानवन्नु हेळुत्तेनॆ. नीनु स्वस्थचित्तनागि केळु. [^bmr_12_135_135_1]
+
+[^bmr_12_135_135_1]: गीता प्रॆस् संपुटदल्लि इदक्कॆ मॊदलु ई ऒंदु श्लोकविदॆ: अनागतविधाता च पर्युत्पन्नमतिश्च यः। द्वावेव सुखमेधेते दीर्घसूत्री विनश्यति।। अर्थात: संकटवु बरुवुदक्कॆ मॊदले तन्नन्नु उळिसिकॊळ्ळुव उपायवन्नु माडिट्टुकॊंदिरुववनन्नु अनागतविधाता ऎंदु करॆयुत्तारॆ. सरियाद समयदल्लिये आत्मरक्षणॆय उपायवु हॊळॆयुववनिगॆ प्रत्युत्पन्नमति ऎंदु करॆयुत्तारॆ. ई ऎरडु प्रकारद जनरु मात्र तम्म सुखद उन्नतियन्नु माडिकॊळ्ळुत्तारॆ. आदरॆ कार्यदल्लि अनावश्यक विळंबवन्नु माडुव दीर्घसूत्रियु नाशहॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रैव चेदमव्यग्रं शृणुष्वाख्यानमुत्तमम् ।  
@@ -90,6 +102,11 @@ In this connection, listen attentively to the following excellent story of a pro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! अतियागि आळवागिरद ऒंदु कॆरॆयल्लि अनेक मीनुगळु वासिसुत्तिद्दवु. अवुगळल्लि मूरु कार्यकुशल मीनुगळू सेरिकॊंडिद्दवु. अवु सदा ऒट्टागि संचरिसुत्तिद्दवु मत्तु परस्पर मैतिभाववन्नु हॊंदिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नातिगाधे जलाधारे सुहृदः कुशलास्त्रयः।  
@@ -113,6 +130,17 @@ In this connection, listen attentively to the following excellent story of a pro
 <details><summary>Ganguli</summary>
 
 In a lake that was not very deep and which abounded with fishes, there lived three Sakula fishes that were friends and constant companions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ मूरु मीनुगळल्लि ऒंदु प्राप्तकालज्ञनागित्तु[^bmr_12_135_135_2]. इन्नॊंदु दीर्घदर्शियागित्तु[^bmr_12_135_135_3], मत्तु इन्नॊंदु दीर्घसूत्रनागित्तु[^bmr_12_135_135_4].
+
+[^bmr_12_135_135_2]: प्रत्युत्पन्नमति अथवा सरियाद समयदल्लि आत्मरक्षणॆय उपायवु हॊळॆयुववनु.
+
+[^bmr_12_135_135_3]: संकटवु बरुवुदक्कॆ मॊदले तन्नन्नु उळिसिकॊळ्ळुव उपायवन्नु माडिट्टुकॊळ्ळुववनु.
+
+[^bmr_12_135_135_4]: कार्यदल्लि अनावश्यक विळंबवन्नु माडुववनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -143,6 +171,11 @@ In a lake that was not very deep and which abounded with fishes, there lived thr
 <details><summary>Ganguli</summary>
 
 Amongst those three one had much forethought and always liked to provide for what was coming.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ बॆस्तरु आ जलाशयक्कॆ नाल्कू कडॆगळिंद कोडिगळन्नु तोडि अनेक कडॆगळिंद अदर नीरन्नु सुत्तलिद्द कॆळभूमिगळिगॆ हायिसतॊडगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -176,6 +209,11 @@ Amongst those three one had much forethought and always liked to provide for wha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जलाशयद नीरु कडिमॆयागुत्तिरुवुदन्नु नोडि भयवुंटागलिदॆयॆंदु तिळिदु दीर्घदर्शियु तन्न आ इब्बरु मित्ररिगॆ हेळितु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रक्षीयमाण तं दृष्ट्‌वा जलस्थायं भयागमे।  
@@ -207,6 +245,11 @@ Amongst those three one had much forethought and always liked to provide for wha
 Another was possessed of great presence of mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“इल्लिरुव सर्व जलचर प्राणिगळिगू आपत्तुबंदॊदगिदॆ ऎंदु अनिसुत्तिदॆ. नमगॆ हॊरगोगुव मार्गवु दूषितवागुवरॊळगॆ शीघ्रदल्लिये बेरॆ ऎल्लियादरू होगोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इयमापत् समुत्पन्ना सर्वेषां सलिलौकसाम्।  
@@ -226,6 +269,11 @@ Another was possessed of great presence of mind.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मुंदागबहुदाद संकटवन्नु अदु आगुव मॊदले उत्तम नीतियन्नुपयोगिसि कळॆदुकॊळ्ळुवनिगॆ प्राणहोगुव संशयदल्लि बीळुवुदिल्ल. निमगॆ नन्न ई मातु सरियॆंदु अनिसिदरॆ बन्नि. इन्नॊंदु जलाशयक्कॆ होगोण.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -250,6 +298,11 @@ Another was possessed of great presence of mind.
 <details><summary>Ganguli</summary>
 
 The third was procrastinating. One day certain fishermen coming to that lake began to bale out its waters to a lower ground through diverse outlets. Beholding the water of the lake gradually decreasing, the fish that had much foresight, addressing his two companions on that occasion of danger, said, 'A great danger is about to overtake all the aquatic creatures living in this lake. Let us speedily go to some other place before our path becomes obstructed. He that resists future evil by the aid of good policy, never incurs serious danger. Let my counsels prevail with you. Let us all leave this place' That one amongst the three who was procrastinating then answered, 'It is well said. There is, however, no need of such haste. This is my deliberate opinion.' Then the other fish, who was noted for presence of mind, addressed his procrastinating companion and said, 'When the time for anything comes, I never fail to provide for it according to policy.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अल्लिद्द दीर्घसूत्रियु हेळितु: “नीनु सरियादुदन्ने हेळिद्दीयॆ. आदरॆ नमगॆ ईग अवसर माडबारदु ऎंदु नन्न बुद्धियु निश्चितवागि हेळुत्तिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -278,6 +331,11 @@ The third was procrastinating. One day certain fishermen coming to that lake beg
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग प्रत्युत्पन्नमतियु दीर्घदर्शियल्लि हेळितु: “कालवु प्राप्तवादाग नन्न बुद्धियु यावुदादरू उपायवन्नु हुडुकुवुदरल्लि ऎंदू असफलवागुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ सम्प्रतिपत्तिज्ञः प्राब्रवीद् दीर्घदर्शिनम्।  
@@ -303,6 +361,11 @@ The third was procrastinating. One day certain fishermen coming to that lake beg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि महामति दीर्घदर्शियु अल्लिंद तप्पिसिकॊंडु ऒंदु कोडिय मूलक अन्य आळवागिद्द जलाशयक्कॆ हॊरटु होयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -332,6 +395,11 @@ The third was procrastinating. One day certain fishermen coming to that lake beg
 <details><summary>Ganguli</summary>
 
 Hearing the answers of his two companions, he of great forethought and considerable intelligence immediately set out by a current and reached another deep lake.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मीनुगारिकॆयिंदले जीवन नडॆसुत्तिद्द आ बॆस्तरु जलाशयद नीरु कडिमॆयागुत्तिद्दन्नु नोडि विविध उपायगळिंद अल्लिद्द मीनुगळन्नु बंधिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -364,6 +432,11 @@ Hearing the answers of his two companions, he of great forethought and considera
 The fishermen, Seeing that all the water had been baled out, shut in the fishes that remained, by diverse means.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हरिदुहोगि नीरु कडिमॆयाद आ जलाशयवन्नु सोसुत्तिद्दाग इतररॊंदिगॆ दीर्घसूत्री मीनू कूड बलॆयल्लि सिक्किकॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विलोड्यमाने तस्मिंस्तु स्रुततोये जलाशये।  
@@ -387,6 +460,11 @@ The fishermen, Seeing that all the water had been baled out, shut in the fishes 
 <details><summary>Ganguli</summary>
 
 Then they began to agitate the little water that remained, and as they began to catch the fish, the procrastinating Sakula was caught with many others. When the fisherman began to tie to a long string the fishes they had caught, the Sakula who was noted for presence of mind thrust himself into the company of those that had been so tied and remained quietly among them, biting the string, for he thought that he should do it to give the appearance of being caught.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मीनुगळिंद तुंबिद्द आ बलॆयन्नु हग्गगळन्नॆळॆदु मेलक्कॆत्तुवाग प्रत्युत्पन्नमति मीनू कूड इतर मीनुगळॊडनॆ आ बलॆयन्नु प्रवेशिसित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -413,6 +491,11 @@ Then they began to agitate the little water that remained, and as they began to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बायियिंद कच्चिकॊळ्ळलु योग्यवागिद्द आ बलॆय तंतुवन्नु कच्चिहिडिदु अदू कूड इतर मीनुगळंतॆ बलॆयल्लि बंधितगॊंडंतॆ तोरुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -444,6 +527,11 @@ Then they began to agitate the little water that remained, and as they began to 
 The fishermen believed that all the fishes attached to the string had been caught.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ मीनुगळन्नु शुद्ध नीरिनल्लि तॊळॆयुवाग प्रत्युत्पन्नमति मीनु बलॆयन्नु बिट्टु शीघ्रदल्लिये शुद्ध नीरिन कॊळदल्लि सेरिकॊंडुबिट्टितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रक्षाल्यमानेषु मत्स्येषु विपुले जले।  
@@ -471,6 +559,11 @@ They then removed them to a piece of deep water for washing them. Just at that t
 "'Thus every one meets with destruction, like the procrastinating fish, who from want of intelligence cannot divine the hour of danger. That man, again, who regarding himself clever does not seek his own good in proper time, incurs great danger like the Sakula who had presence of mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीनबुद्धि मंदात्मा अचेतन मूढ दीर्घसूत्रनादरो इंद्रियगळु नष्टहोदाग नष्टवागुवंतॆ मरणवन्नप्पितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीर्घसूत्रस्तु मन्दात्मा हीनबुद्धिरचेतनः ।  
@@ -494,6 +587,11 @@ They then removed them to a piece of deep water for washing them. Just at that t
 <details><summary>Ganguli</summary>
 
 Hence these two only, viz., he that has much forethought and he that has presence of mind, succeed in obtaining happiness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ मोहितनागि तनगॆ बंदॊदगुव आपत्तिन कालवन्नु तिळियदे इरुववनु आ दीर्घसूत्री मीनिनंतॆ क्षिप्रवागि नाशहॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -521,6 +619,11 @@ Hence these two only, viz., he that has much forethought and he that has presenc
 He, however, that is procrastinating meets with destruction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तानु अत्यंत कुशलनु मत्तु मॊदलिनिंदले तन्नन्नु अपायदिंद पारुगॊळिसुव उपायवन्नु माडिकॊळ्ळुवुदिल्ल ऎंदिरुव मनुष्यनु प्रत्युत्पन्नमति मीनिनंतॆ प्राणसंशय परिस्थितियल्लि बीळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदौ न कुरुते श्रेयः कुशलोऽस्मीति यः पुमान्।  
@@ -540,6 +643,13 @@ He, however, that is procrastinating meets with destruction.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संकटवु बंदॊदगुवुदक्कॆ मॊदले तन्न सुरक्षणॆय उपायवन्नु माडिकॊळ्ळुववनु श्रेयस्सन्नु पडॆदुकॊळ्ळुत्तानॆ. [^bmr_12_135_135_5]
+
+[^bmr_12_135_135_5]: अनागतविधाता च प्रत्युत्पन्नमतिष्च यः। द्वावेव सुखमेधेते दीर्घसूत्रो विनश्यति।। ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -566,6 +676,13 @@ He, however, that is procrastinating meets with destruction.
 <details><summary>Ganguli</summary>
 
 Diverse are the divisions of time, such as Kashtha, Kala, Muhurta, day, night, Lava, month, fortnight, the six seasons, Kalpa, year.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कला, काष्ठा, मुहूर्त, दिन, रात्रि, क्षण, लव, पक्ष, मास, ऋतु, संवत्सरगळु इवुगळन्नु कालवॆन्नुत्तारॆ. भूमियन्नु देश ऎन्नुत्तारॆ. आदरॆ कालवु काणिसुवुदिल्ल. अभीष्ट मनोरथद सिद्धिगागि देश मत्तु कालगळ कुरितु विचारिसि अदरंतॆ नडॆदुकॊळ्ळुवुदु न्यायतरवादुदु. [^bmr_12_135_135_6]
+
+[^bmr_12_135_135_6]: काष्ठाः कला मुहूर्ताश्च दिवा रात्रिस्तथा लवाः। मासाः पक्षाः षडृतवः कल्पः संवत्सरास्तथा।। पृथिवी देशइ त्युक्तः कानः स च न कृश्यते। अभिप्रेतार्थसिद्ध्यर्थं ध्यायते यच्च तत्तथा।। ऎंब पाठांतरविदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -600,6 +717,11 @@ Diverse are the divisions of time, such as Kashtha, Kala, Muhurta, day, night, L
 The divisions of the earth are called place. Time cannot be seen. As regards the success of any object or purpose, it is achieved or not achieved according to the manner in which the mind is set to think of it. These two, viz., the person of forethought and the person of presence of mind, have been declared by the Rishis to be the foremost of men in all treatises on morality and profit and in those dealing with emancipation. One, however, that does everything after reflection and scrutiny, one that avails oneself of proper means for the accomplishment of one's objects, always succeeds in achieving much. Those again that act with due regard to time and place succeed in winning results better than the mere man of foresight and the man of presence of mind.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु धर्मशास्त्र, अर्थशास्त्र मत्तु मोक्षशास्त्रगळल्लि ई देश-कालगळन्ने कार्यसिद्धिय प्रधान उपायगळॆंदु हेळिद्दारॆ. मनुष्यर कामनसिद्धिगू देश-कालगळे प्रधानवॆंब अभिप्रायविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतौ धर्मार्थशास्त्रेषु मोक्षशास्त्रेषु चर्षिभिः।  
@@ -625,6 +747,11 @@ The divisions of the earth are called place. Time cannot be seen. As regards the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+चॆन्नागि योचिसि परीक्षिसि कॆलसमाडुववनु मत्तु सतत सावधानदिंदिरुववनु अभीष्ट देश-कालगळन्नु सरियागि उपयोगिसिकॊळ्ळुत्तानॆ मत्तु अवुगळ सहयोगदिंद इच्छानुसार फलवन्नु पडॆदुकॊळ्ळुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परीक्ष्यकारी युक्तश्च स सम्यगुपपादयेत्।  
@@ -634,6 +761,11 @@ The divisions of the earth are called place. Time cannot be seen. As regards the
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो पुरुष सोच-समझकर या जान-बूझकर काम करनेवाला तथा सतत सावधान रहनेवाला है, वह अभीष्ट देश और कालका ठीक-ठीक उपयोग करता है और उनके सहयोगसे इच्छानुसार फल प्राप्त कर लेता है॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि आपद्धर्मपर्वदल्लि  शाकुलोपाख्यान ऎन्नुव नूरामूवत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

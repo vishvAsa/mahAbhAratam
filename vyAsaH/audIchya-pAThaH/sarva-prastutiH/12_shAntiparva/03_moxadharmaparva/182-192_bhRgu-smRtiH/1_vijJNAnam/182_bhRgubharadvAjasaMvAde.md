@@ -14,6 +14,11 @@ title_full = "182 भरद्वाज और भृगुके संवा�
 
 भरद्वाज और भृगुके संवादमें जगत्‌की उत्पत्तिका और विभिन्न तत्त्वोंका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भृगु मत्तु भरद्वाजर संवाददल्लि जगत्तिन उत्पत्ति मत्तु विभिन्न तत्त्वगळ वर्णनॆ (1-37).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "182 भरद्वाज और भृगुके संवा�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Whence has this universe consisting of mobile and immobile creatures been created? Whom does it go to when destruction sets in? Tell me this, O grandsire!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! ई संपूर्ण स्थावर-जंगम जगत्तिन उत्पत्ति यावुदरिंद आयितु? प्रलयकालदल्लि इदु यावुदरल्लि लीनवागुत्तदॆ? इदन्नु ननगॆ हेळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -83,6 +93,11 @@ Where does it go when destroyed, tell me this O grandsire.
 Indeed, by whom has this universe with its oceans, its firmament, its mountains, its clouds, its lands, its fire, and its wind, been created.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समुद्र, गगन, पर्वत, मेघ, भूमि, अग्नि, मत्तु वायुसहित ई लोकवन्नु यारु निर्माणमाडिदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ससागरः सगगनः सशैलः सबलाहकः।  
@@ -120,6 +135,11 @@ How has the universe, with all its oceans, its firmament, its mountains, its clo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भूतगळ सृष्टियु हेगायितु? वर्णविभक्तियु हेगॆ उंटायितु? हागू शौच-अशौचगळ विभजनॆयु हेगायितु? मत्तु धर्म-अधर्मगळ विभजनॆयू हेगायितु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -162,6 +182,11 @@ How did the elements come into being and how did the distinction into various ca
 <details><summary>Ganguli</summary>
 
 How were all objects created?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जीवित प्राणिगळ जीववु हेगिदॆ? मृतरादवरु ऎल्लिगॆ होगुत्तारॆ? ई लोकदिंद आ लोकक्कॆ होगुव क्रमव्यावुदु? इवॆल्लवन्नू ननगॆ हेळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -215,6 +240,11 @@ Whence this division into separate orders of existence? Whence are their purity 
 "Bharadwaja said, 'By whom was this world with its ocean, its firmament, its mountains, its clouds, its lands, its fire, and its wind, created? How were all creatures first created? Whence this distinction of castes? Whence the purity and the impurity of (behaviour), and whence the ordinances about virtue and vice, for living creatures? Of what kind is the life of living creatures? Where do they go who die? It behoveth thee to tell me everything about this and the other world.' Thus addressed about his doubts by Bharadwaja, the illustrious and regenerate Rishi Bhrigu who resembled Brahma itself, replied unto him, saying these words.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ई विषयदल्लि पुरातन इतिहासवाद भरद्वाजन प्रश्नॆगॆ भृगुवु नीडिद श्रेष्ठ उत्तरवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -252,6 +282,11 @@ Now in this connection is cited an old narrative of the famed words of Bhṛgu w
 "Bhrigu said, 'There is a Primeval Being, known to the great Rishis, of the name of Manasa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कैलासशिखरदल्लि ओजस्सिनिंद दीप्तमाननागिद्द महर्षि भृगुवु कुळितिद्दुदन्नु नोडि भरद्वाजनु केळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कैलासशिखरे दृष्ट्‌वा दीप्यमानं महौजसम्।  
@@ -278,6 +313,11 @@ Beholding the great Ŗṣi Bhṛgu, seated atop the Kailāśa peak, blazing with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“समुद्र, गगन, पर्वत, मेघ, भूमि, अग्नि, मत्तु वायुसहित ई लोकवन्नु यारु निर्माणमाडिदरु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +349,11 @@ How has the universe, with all its oceans, its firmament, its mountains, its clo
 <details><summary>Ganguli</summary>
 
 He is without beginning and without end.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूतगळ सृष्टियु हेगायितु? वर्णविभक्तियु हेगॆ उंटायितु? हागू शौच-अशौचगळ विभजनॆयु हेगायितु? मत्तु धर्म-अधर्मगळ विभजनॆयू हेगायितु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -343,6 +388,11 @@ How did the elements come into being and how did the distinction into various ca
 That Divine Being is incapable of being penetrated by weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जीवित प्राणिगळ जीववु हेगिदॆ? मृतरादवरु ऎल्लिगॆ होगुत्तारॆ? परलोकवु हेगिरुत्तदॆ? इवॆल्लवन्नू ननगॆ हेळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीदृशो जीवतां जीवः क्व वा गच्छन्ति ये मृताः।  
@@ -374,6 +424,11 @@ A direct repeat of the opening verses. This device of repetition, with these ver
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भगवान् भरद्वाजनु हीगॆ तन्न संशयवन्नु केळलु ब्रह्मसंकाश महर्षियु अवनिगॆ ऎल्लवन्नू हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -418,6 +473,13 @@ Thus, the great one was questioned by Bharadvāja regarding his doubts; the grea
 <details><summary>Ganguli</summary>
 
 He is without decay and is Immortal. He is said to be Unmanifest. He is Eternal, Undecaying, and Unchangeable. Through Him are creatures born and through Him they die. He first created a Divine Being known by the name of Mahat. Mahat created Consciousness. That Divine Being created Space. That puissant Being is the holder of all created objects. From Space was born Water, and from Water were born Fire and Wind. Through the union of Fire and Wind was born the Earth. Self-born Manasa then created a divine Lotus pregnant with Energy. From that Lotus sprang Brahman, that Ocean of Veda. The Srutis say that as soon as born, that divine Being uttered the words, 'I am He!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“हिंदॆ महर्षिगळु मानसनॆंदु विख्यातनाद अनादिनिधन अभेद्य, अजरामर देवन कुरितु केळिद्दारॆ. [^bmr_12_175_175_1]
+
+[^bmr_12_175_175_1]: इदक्कॆ मॊदलु ई ऎरडु अधिक श्लोकगळिवॆ: नारायणो जगन्मूर्तिरंतरात्मा सनातनः।   कूटस्थोऽक्षर अव्यक्तो निर्लेपो व्यापकः प्रभुः।।   प्रकृतेः परतो नित्यमिंद्रियैरप्यगोचरः।   स सिसृक्षुः सहस्रांशादसृजत् पुरुषं प्रभुः।।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -468,6 +530,11 @@ There is a primeval entity known to the great Ŗṣis as Mānasa [4]. It is with
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवने अव्यक्त ऎंदू विख्यातनागिद्दानॆ. अवने शाश्वत, अक्षर, मत्तु अव्ययनु. अवनु सृष्टिसिद भूतगळु हुट्टुत्तिरुत्तवॆ मत्तु नाशवागुत्तिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्यक्त इति विख्यातः शाश्वतोऽथाक्षयोऽव्ययः।  
@@ -505,6 +572,13 @@ It is said to be unmanifest, eternal, undecaying and unchanging. From it the ele
 For this He came to be called by the name of Consciousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ देवनु प्रथमवागि महत्तत्त्ववन्नु सृष्टिसिदनु. सर्वभूतधरनाद अवनु आकाशवॆंदु विख्यातवादुदन्नु सृष्टिसिदनु. [^bmr_12_175_175_2]
+
+[^bmr_12_175_175_2]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: महान्ससर्जाहंकारं स चापि भगवानथ।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽसृजत् प्रथमं देवो महान्तं नाम नामतः।  
@@ -538,6 +612,13 @@ It first gave rise to the great entity Mahat; …
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आकाशदिंद जल मत्तु जलदिंद अग्नि-वायुगळ उत्पत्तियायितु. अग्नि मत्तु वायुविन संयोगदिंद पृथ्वियु हुट्टिकॊंडितु[^bmr_12_175_175_3].
+
+[^bmr_12_175_175_3]: तैत्तरीय उपनिषत्तिनल्लि आकाशाद्वायुः।   वायोरग्निः।   अग्नेरापः।   अद्भ्यः पृथिवी।   पृथिव्या ओषधयः।   ऎंदु सृष्टिक्रमवन्नु हेळिदॆ (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -585,6 +666,11 @@ This concept is development of what is expressed in the Taittirīya āraṇyaka,
 He has all created things for his body and He is their Creator. These five elements that we see are that Brahman of great energy. The mountains are his bones. The earth is his fat and flesh. The oceans are his blood. Space is his stomach. The Wind is his breath. Fire is his energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर स्वयंभु मानसदेवनु तेजोमयवाद दिव्य पद्मवन्नु सृष्टिसिदनु. अदरिंद वेदमय निधि ब्रह्मनु हुट्टिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तेजोमयं दिव्यं पद्मं सृष्टं स्वयम्भुवा।  
@@ -616,6 +702,11 @@ That self-born [solid element] opened as lotus filled with energy. From the lotu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महातेजस्वियाद अहंकार ऎंदु ख्यातनाद सर्वभूतात्मकृत् ब्रह्मनु ई ऐदु धातुगळिंद कूडिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -657,6 +748,11 @@ Ahañkāra: translated as individuality. This is a peculiar term used in Hindu o
 <details><summary>Ganguli</summary>
 
 The rivers are his arteries and veins.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पर्वतगळु अवन ऎलुबुगळु मत्तु मेदिनियु अवन मेद-मांसवु. समुद्रवु अवन रक्त मत्तु आकाशवु अवन हॊट्टॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -702,6 +798,11 @@ The mountains are its bones[7], its fat and flesh is the soil, the oceans are it
 Agni and Soma, otherwise called the Sun and the Moon, are called his eyes. The firmament above is his head. The earth is his two feet. The cardinal and subsidiary points of the horizon are his arms. Without doubt, He is incapable of being known and His Soul is inconceivable by even persons crowned with ascetic success.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वायुवु अवन निःश्वास, अग्नियु तेजस्सु, नदिगळु नाडिगळु हागू यारन्नु अग्नि-सोमरॆंदू करॆयुत्तारो आ सूर्य-चंद्ररु अवन कण्णुगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पवनश्चैव निःश्वासस्तेजोऽग्निर्निम्नगाः शिराः ।  
@@ -733,6 +834,13 @@ Air is its breath, fire its energy, rivers are its blood vessels. Agni and Soma,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आकाशद मेल्भागवु अवन शिरस्सु, भूमियु पादगळु, मत्तु दिक्कुगळु भुजगळु. अवन अनंतत्वदिंदागि अवनु सिद्धपुरुषरिगू तिळियलु असाध्यनु ऎन्नुवुदरल्लि संशयविल्ल. [^bmr_12_175_175_4]
+
+[^bmr_12_175_175_4]: ह्यचिंतात्मा सिद्धैरपि (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -774,6 +882,11 @@ The Divine Being, who pervades the whole universe, is also known by the name of 
 "Bharadwaja said, 'What is the extent of the firmament, of the points of the horizon, of the surface of this earth, and of the Wind?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ स्वयंभुवे भगवान् विष्णु. अवनु अनंतनॆंदु प्रसिद्धनागिद्दानॆ. अवने सर्वभूतगळल्लि नॆलॆसिद्दानॆ. अकृतात्मरिगॆ अवनु तिळियलसाध्यनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एष भगवान् विष्णुरनन्त इति विश्रुतः।  
@@ -805,6 +918,11 @@ It is thus the one which is worshiped, all pervasive, and known to be endless. I
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवने सर्वभूतगळ उत्पत्तिगागि अहंकारवन्नु सृष्टिसिदनु. ई जगत्तु यावुदरिंद उंटायितु ऎंब निन्न प्रश्नॆगॆ नानु हेळिद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -855,6 +973,11 @@ By telling me the truth, solve my doubts.'
 "Bhrigu said, 'The sky thou seest above is Infinite. It is the abode of persons crowned with ascetic success and of divine beings. It is delightful, and consists of various regions. Its limits cannot be ascertained. The Sun and the Moon cannot see, above or below, beyond the range of their own rays. There where the rays of the Sun and the Moon cannot reach are luminaries which are self-effulgent and which possess splendour like that of the Sun or the fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरद्वाजनु हेळिदनु: “आकाश, दिक्कुगळु, भूतल मत्तु वायुविन परिमाणगळेनु? अर्थतः इदन्नु हेळि नन्न संशयवन्नु होगलाडिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गगनस्य दिशां चैव भूतलस्यानिलस्य वा।  
@@ -897,6 +1020,11 @@ Bhṛgu said:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुवु हेळिदनु: “ई आकाशवु अनंतवु. इदरल्लि सिद्ध-चारणरु वासिसुत्तारॆ. नाना लोकगळिगॆ आश्रयवागिरुव इदु रम्यवागिदॆ मत्तु इदर कॊनॆये सिगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनन्तमेतदाकाशं सिद्धदैवतसेवितम् ।  
@@ -932,6 +1060,11 @@ This sky is limitless, served by siddhas and Caraṇas, it is delightful and con
 <details><summary>Ganguli</summary>
 
 Know this, O giver of honours, that possessed of far-famed splendour, even these last do not behold the limits of the firmament in consequence of the inaccessibility and infinity of those limits.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदर मेलॆ मत्तु कॆळगॆ होदरॆ चंद्र-सूर्यरु काणिसुवुदिल्ल. अल्लि अग्निवर्चस देवतॆगळु स्वयं प्रभॆयिंद बॆळगुत्तिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -972,6 +1105,11 @@ Above and below the range of their rays the sun and moon cannot ~~see~~ be seen.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मानद! आदरॆ आ तेजस्वी नक्षत्र स्वरूपी देवतॆगळिगू कूड आकाशद कॊनॆयन्नु नोडलिक्कागुवुदिल्ल. एकॆंदरॆ अदु दुर्गम मत्तु अनंतवागिदॆ. इदन्नु नन्निंद चॆन्नागि तिळिदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते चाप्यन्तं न पश्यन्ति नभसः प्रथितौजसः।  
@@ -1009,6 +1147,11 @@ Even the above [celestial bodies] of great luminosity do not illuminate the limi
 This Space which the very gods cannot measure is fall of many blazing and self-luminous worlds each above the other.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मेलॆ मेलॆ प्रकाशितवागुव स्वयं प्रकाश देवतॆगळिंद ई अप्रमेय आकाशवु तुंबिरुवंतॆ तोरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपरिष्टोपरिष्टात्तु प्रज्वलद्भिः स्वयंप्रभैः ।  
@@ -1040,6 +1183,11 @@ Arrayed after the other are the blazing self-luminous bodies which fill space wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पृथ्विय अंत्यदल्लि समुद्रविदॆ. समुद्रद अंत्यदल्लि घोर अंधकारविदॆ. अंधकारद अंत्यदल्लि जलविदॆ मत्तु जलद अंत्यदल्लि अग्नियिदॆयॆंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1073,6 +1221,11 @@ At the end of the land there is sea, at the end of sea there is the the dark spa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रसातलद कॊनॆयल्लि नीरिदॆ. नीरिन अंत्यदल्लि नागराज शेषनिद्दानॆ. अवन नंतर पुनः आकाशविदॆ मत्तु आकाशद अंत्यदल्लि पुनः जलविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रसातलान्ते सलिलं जलान्ते पन्नगाधिपाः।  
@@ -1103,6 +1256,11 @@ Beyond the nether-most region there is the water, and at the end of the watery w
 <details><summary>Ganguli</summary>
 
 Beyond the limits of land are oceans of water. Beyond water is darkness. Beyond darkness is water again, and beyond the last is fire. Downwards, beyond the nether regions, is water. Beyond water is the region belonging to the great snakes. Beyond that is sky once more, and beyond the sky is water again. Even thus there is water and sky alternately without end. Even such are the limits of the Divinity represented by water. The very gods are unable to ascertain limits of fire and wind and water. The nature of fire, wind, water, and land, is like that of space. They are distinguished through want of true Knowledge.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ भगवंत, आकाश, जल, मत्तु अग्नि-वायुगळ परिमाणवन्नु तिळियलु देवतॆगळिगू अत्यंत कठिणविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1142,6 +1300,11 @@ Thus are the limits of the great substance of water. The celestial find it diffi
 Sages read in diverse scriptures the limits that have been declared of the three worlds and the ocean.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नि, वायु, जल मत्तु पृथ्वी – इवुगळ वर्ण-रूपगळु आकाशदंतॆये इरुत्तदॆ. आदुदरिंद इवु आकाशक्किंत भिन्नवल्ल. तत्त्वज्ञानविल्लद कारणदिंदले अवुगळल्लि भेदवु काणिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निमारुततोयानां वर्णाः क्षितितलस्य च।  
@@ -1179,6 +1342,11 @@ The nature of heat, gas, liquid and solid is actually like that of space, with t
 <details><summary>Ganguli</summary>
 
 Who is there, however, that would set limits to what cannot be grasped by vision and what is inaccessible (in all its parts)?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु विविध शास्त्रगळल्लि मूरु लोकगळु मत्तु समुद्रगळ कुरितु कॆलवु निश्चित प्रमाणगळन्नु हेळिद्दारॆ. आदरॆ यावुदु दृष्टिगॆ सिगुवुदिल्लवो मत्तु ऎल्लि इंद्रियगळु तलुपुवुदिल्लवो आ परमात्मन परिमाणवन्नु यारादरू हेगॆ हेळबल्लरु? ई सिद्धरु मत्तु देवतॆगळ ज्ञानवू कूड परिमितवादुदल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1227,6 +1395,11 @@ Sages read in diverse Śāstras about the limits that have have been proposed fo
 If even it becomes possible to ascertain the limits of the firmament which is the track of the gods and beings crowned with ascetic success, it can never be possible to set limits to that which is limitless and known by the name of the Infinite, to that which correspond with the name by which it is known, viz., what has been called the high-souled Manasa? When again His form is sometimes contracted and sometimes expanded, how can any one else except one that is equal to Him, be able to comprehend His limits?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद परमात्म मानसदेवनु तन्न नामक्कॆ अनुगुणवागिये अनंतनु. अवन सुप्रसिद्ध अनंत नामवु अवन गुणक्कॆ अनुसारवागिये इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिद्धानां देवतानां च यदा परिमिता गतिः ॥ ३२ ॥  
@@ -1269,6 +1442,11 @@ it is not possible to set the limits to that which is known by the name infinite
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परमात्मन दिव्य रूपवु चिक्कदादाग मत्तु पुनः दॊड्डदादाग अवन परिमाणवन्नु यथार्थ तिळियलु शक्यनाद, अवनिगिंतलू भिन्ननाद बेरॆ याव प्रतिभाशालियिद्दानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1313,6 +1491,11 @@ When again its great form is sometimes contracted and sometimes expanded, how ca
 From the Lotus (of which I have already spoken) was first created the Omniscient lord, Brahman, endued with form, of essence comprised of Righteousness, and the Creator of all mobile and immobile things. [^g12_12_182_6_n1]
 
 [^g12_12_182_6_n1]: The word Devah here is evidently used in the sense of luminous or shining ones and not in that of gods or deities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर पद्मदिंद सर्वज्ञ, मूर्तिमान्, प्रभावशाली, परम उत्तम मत्तु प्रथम प्रजापति धर्ममय ब्रह्मन प्रादुर्भाववायितु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1364,6 +1547,11 @@ From that lotus-like form[8] emerged the all-knowing primal being- Brahmā the e
 "Bhrigu said, 'The Earth it is that is called the Lotus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरद्वाजनु हेळिदनु: “ब्रह्मनु कमलदल्लि हुट्टिदनॆंदरॆ कमलवे ज्येष्ठवादंतायितु. आदरॆ नीनु ब्रह्मनन्नु पूर्वज ऎंदु हेळिद्दीयॆ. आदुदरिंद ननगॆ ई संदेहवु उळिदुकॊंडुबिट्टिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुष्कराद् यदि सम्भूतो ज्येष्ठं भवति पुष्करम्।  
@@ -1406,6 +1594,11 @@ Bharadvāja asked: “If the lotus-like form emerged first, then that become pri
 It was created for giving a seat unto that form of Manasa which became Brahman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुवु हेळिदनु: “मानसदेवन स्वरूपवन्नेनु हेळिदॆनो अदे ब्रह्मरूपदल्लि प्रकटवागिदॆ. अदे ब्रह्मन आसनवादुदक्कागि पृथ्वियन्नु पद्म ऎंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मानसस्येह या मूर्तिर्ब्रह्मत्वं समुपागता।  
@@ -1443,6 +1636,11 @@ A form of Mānasa became Brahmā. The lotus like form is the solid element which
 Reaching up to heaven itself, the Sumeru became the pericarp of the Lotus. Remaining within it, the puissant Lord of the Universe created all the worlds.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई कमलद दंटु आकाशद ऎत्तरद वरॆगू होगिरुव मेरु पर्वतवु. अदर मध्यदल्लि स्थितनागि प्रभुवु लोकगळन्नु सृष्टिसुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णिका तस्य पद्मस्य मेरुर्गगनमुच्छ्रितः।  
@@ -1457,6 +1655,11 @@ Reaching up to heaven itself, the Sumeru became the pericarp of the Lotus. Remai
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
 The pericarp of the lotus became Meru, which formed the axis of the world. Residing in its midst [Brahmā] gave rise to the world. 
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि भृगुभरद्वाजसंवाद ऎन्नुव नूराऎप्पत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

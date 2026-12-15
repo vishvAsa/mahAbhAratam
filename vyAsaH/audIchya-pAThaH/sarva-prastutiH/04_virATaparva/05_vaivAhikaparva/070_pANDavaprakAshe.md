@@ -15,6 +15,11 @@ title_full = "070 अर्जुनका राजा विराटको �
 
 अर्जुनका राजा विराटको महाराज युधिष्ठिरका परिचय देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+निगदित कालदल्लि प्रतिज्ञॆ पूरैसिद ऐवरु पांडवरु मूरनॆय दिवस विराटन आस्थानदल्लि राजासनगळल्लि कुळितुकॊंडिरलु आस्थानवन्नु प्रवेशिसिद विराटनु कारणवन्नु केळिदुदु (1-6). आग अर्जुननु विराटनिगॆ युधिष्ठिरन परिचय माडिसिकॊडुवुदु (7-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -37,6 +42,13 @@ title_full = "070 अर्जुनका राजा विराटको �
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Then, on the third day, attired in white robes after a bath, and decked in ornaments of all kinds, those great car-warriors, the five Pandava brothers, having accomplished their row, and with Yudhishthira at their head, looked resplendent as they entered the palace-gate like five intoxicated elephants. And having entered the council-hall of Virata, they took their seats on the thrones reserved for kings, and shone brilliantly like fires on the sacrificial altar. And after Pandavas had taken their seats, Virata, that lord of earth, came there for holding his council and discharging other royal offices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर निगदित कालदल्लि प्रतिज्ञॆ पूरैसिद ऐवरु महारथ पांडव सहोदररु मूरनॆय दिवस मिंदु बिळिय बट्टॆगळन्नुट्टु सर्वाभरणगळिंद अलंकृतरागि युधिष्ठिरनन्नु मुंदिट्टुकॊंडु पद्मचिह्नॆगळन्नुळ्ळ आनॆगळंतॆ प्रकाशिसिदरु.
+
+बळिक आ अग्निसमानरॆल्लरू विराटन सभाभवनक्कॆ होगि यज्ञवेदिगळल्लि अग्निगळु नॆलॆगॊळ्ळुवंतॆ राजासनगळल्लि कुळितरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -75,6 +87,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And beholding the illustrious Pandavas blazing like fires, the king reflected for a moment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु अल्लि कुळितिरलु दॊरॆ विराटनु राजकार्यगळन्नॆल्ल निर्वहिसुवुदक्कागि सभॆगॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषु तत्रोपविष्टेषु विराटः पृथिवीपतिः।  
@@ -108,6 +125,11 @@ And beholding the illustrious Pandavas blazing like fires, the king reflected fo
 And them, filled with wrath, the Matsya king spoke unto Kanka seated there like a celestial and looking like the lord of celestials surrounded by the Maruts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अग्निगळंतॆ ज्वलिसुत्तिद्द श्रीयुत पांडवरन्नु नोडि मरुत्तुगळिंद कूडिद देवेंद्रनंतॆ कुळितिद्द देवरूपि कंकनिगॆ मत्स्यराजनु हीगॆंदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रीमतः पाण्डवान् दृष्ट्वा ज्वलतः पावकानिव।  
@@ -129,6 +151,11 @@ And them, filled with wrath, the Matsya king spoke unto Kanka seated there like 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“निन्नन्नु नानु पगडॆयाटदवनन्नागि, सभासदस्यनन्नागि मात्र माडिद्दॆनु. नीनु अलंकार माडिकॊंडु राजासनदल्लि कुळितिद्देतक्कॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -165,6 +192,11 @@ And them, filled with wrath, the Matsya king spoke unto Kanka seated there like 
 And he said, 'A player at dice thou wert employed by me as a courtier! How couldst thou occupy the royal seat thus attired in handsome robes and ornaments?"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! विराटन आ मातन्नु केळिद अर्जुननु परिहासमाडुव बयकॆयिंद मुगुळ्नगुत्त ई मातन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिहासेप्सया वाक्यं विराटस्य निशम्य तत्।  
@@ -198,6 +230,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Hearing these words of Virata, O king, and desirous of jesting with him, Arjuna smilingly said in reply, 'This person, O king, deserveth to occupy the same seat with Indra himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“राजन्! ब्राह्मणरन्नु सेविसुव, ई विध्वांस, त्यागि, यज्ञनिरत, धृढव्रतनु इंद्रन आसनवन्नादरू एरलु योग्य.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -354,6 +391,11 @@ Endued with great foresight and energy, beloved by the citizens and inhabitants 
 A performer of sacrifices, devoted to morality, and of subdued passions, like unto a great Rishi, this royal sage is celebrated over all the worlds. Possessed of great strength and great intelligence, able and truthful, he hath all his senses under complete control. Equal unto Indra in wealth and Kuvera in hoarding, he is the protector of the worlds like unto Manu himself of mighty prowess. Endued with great might, he is even such. Kind unto all creatures he is no other than the bull of the Kuru race, king Yudhishthira the just.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवनु कुरुवंशदल्लि श्रेष्ठ, कुंतीपुत्र युधिष्ठिरनु. इवन कीर्तियु मेलेरुत्तिरुव सूर्यन प्रभॆयंतॆ लोकदल्लि नॆलॆगॊंडिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं कुरूणामृषभो धर्मराजो युधिष्ठिरः।  
@@ -373,6 +415,11 @@ A performer of sacrifices, devoted to morality, and of subdued passions, like un
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उदयसूर्यन तेजस्सिन किरणगळंतॆ इवन कीर्तिय किरणगळु ऎल्ल दिक्कुगळन्नू व्यापिसिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +451,11 @@ A performer of sacrifices, devoted to morality, and of subdued passions, like un
 The achievements of this king resemble the sun himself of blazing effulgence. And his fame hath travelled in all directions like the rays of that luminary. And like the rays following the risen sun of blazing effulgence, ten thousand swift elephants followed him, O king, when he dwelt among the Kurus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इवनु कुरुवंशदवर नडुवॆ वासमाडुत्तिद्दाग हत्तु साविर वेगशालि आनॆगळु इवनन्नु हिंबालिसुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एनं दशसहस्राणि कुञ्जराणां तरस्विनाम्।  
@@ -423,6 +475,11 @@ The achievements of this king resemble the sun himself of blazing effulgence. An
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूवत्तु साविर सुवर्णमालॆगळन्नु धरिसिद उत्तम कुदुरॆगळिंद कूडिद रथगळु इवनन्नु यावागलू अनुसरिसुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -455,6 +512,11 @@ The achievements of this king resemble the sun himself of blazing effulgence. An
 And, O king, thirty thousand cars decked in gold and drawn by the best steeds, also used to follow him then. And full eight hundred bards adorned with ear-rings set with shining gems, and accompanied by minstrels, recited his praises in those days, like the Rishis adorning Indra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ ऋषिगळु इंद्रनन्नु हॊगळुत्तिद्दंतॆ हॊळॆयुव मणिकुंडलगळन्नु धरिसिद ऎंटुनूरु सूतरु मागधर सहित इवनन्नु हॊगळुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एनमष्टशताः सूताः सुमृष्टमणिकुण्डलाः ।  
@@ -485,6 +547,11 @@ And, O king, thirty thousand cars decked in gold and drawn by the best steeds, a
 And, O king, the Kauravas and other lords of earth always waited upon him like slaves, as the celestials upon Kuvera. This eminent king, resembling the bright-rayed sun, made all lords of earth pay tribute unto him like persons of the agricultural class.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! देवतॆगळु कुबेरनन्नु सेविसुवंतॆ इवनन्नु कुरुवंशदवरॆल्लरू, इतर ऎल्ल दॊरॆगळू किंकरर हागॆ यावागलू सेविसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एनं नित्यमुपासन्त कुरवः किंकरा यथा।  
@@ -510,6 +577,13 @@ And, O king, the Kauravas and other lords of earth always waited upon him like s
 <details><summary>Ganguli</summary>
 
 And eighty-eight thousands of high-souled Snatakas depended for their subsistence upon this king practising excellent vows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! आग इवनु वैश्यरिंद पडॆयुवंतॆ ऎल्ल राजरिंदलू - अवरु समर्थरागिरलि अथवा दुर्बलरागिरलि – कप्पवन्नु पडॆयुत्तिद्दनु.
+
+व्रतगळन्नु चॆन्नागि आचरिसुत्तिद्द ई राजनन्नु ऎंबत्तॆरडु साविर महात्म स्नातकरु आश्रयिसिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -539,6 +613,11 @@ And eighty-eight thousands of high-souled Snatakas depended for their subsistenc
 This illustrious lord protected the aged and the helpless, the maimed and the blind, as his sons, and he ruled over his subjects virtuously.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभु! इवनु वृद्दरू अनाथरू अंगहीनरू हॆळव प्रजॆगळन्नु पुत्ररॆंबंतॆ धर्मदिंद पालिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष वृद्धाननाथांश्च पङ्‌गूनन्धांश्च मानवान्।  
@@ -564,6 +643,11 @@ This illustrious lord protected the aged and the helpless, the maimed and the bl
 Steady in morality and self-control, capable of restraining his anger, bountiful, devoted to the Brahmanas, and truthful, this one is the son of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई राजनु धर्मपर, इंद्रियनिग्रहि, कोपदल्लि संयमि, उदारि, ब्राह्मणरन्नु सेविसुववनु मत्तु सत्यवन्नाडुववनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष धर्मे दमे चैव क्रोधे चापि जितव्रतः।  
@@ -587,6 +671,11 @@ Steady in morality and self-control, capable of restraining his anger, bountiful
 <details><summary>Ganguli</summary>
 
 The prosperity and prowess of this one afflict king Suyodhana with his followers including Kama and Suvala's son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ राज सुयोधननु तन्न गुंपिनॊडनॆ मत्तु कर्ण-शकुनियर समेत इवन श्री प्रतापदिंद परितपिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -621,6 +710,13 @@ The prosperity and prowess of this one afflict king Suyodhana with his followers
 And, O lord of men, the virtues of this one are incapable of being enumerated. This son of Pandu is devoted to morality and always abstains from injury. Possessed of such attributes, doth not this bull among kings, this son of Pandu, deserve, O monarch, to occupy a royal seat?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इवन गुणगळन्नु ऎणिसुवुदु असाध्य. इवनु यावागलू धर्मपर, दयाशील पांडुपुत्र.
+
+हीगिरुव ई गुणयुक्त, महाराज, क्षत्रियश्रेष्ठ, पांडव भूपतियु राजयोग्य आसनदल्लि कुळितिरलु हेगॆ ताने अर्हनागुवुदिल्ल?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न शक्यन्ते ह्यस्य गुणाः प्रसंख्यातुं नरेश्वर।  
@@ -632,6 +728,11 @@ And, O lord of men, the virtues of this one are incapable of being enumerated. T
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरेश्वर! इनके सद्‌गुणोंकी गणना नहीं की जा सकती। ये पाण्डुनन्दन नित्य धर्मपरायण तथा दयालु स्वभावके हैं। राजन्! समस्त राजाओंके शिरोमणि पाण्डुनन्दन महाराज युधिष्ठिर इस प्रकार सर्वोत्तम गुणोंसे युक्त होकर भी राजोचित आसनके अधिकारी क्यों नहीं हैं?॥२७-२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि वैवाहिक पर्वदल्लि पांडवप्रकाशदल्लि अरवत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

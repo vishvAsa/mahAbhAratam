@@ -14,6 +14,11 @@ title_full = "255 पंचभूतोंके तथा मन और बु�
 
 पञ्चभूतोंके तथा मन और बुद्धिके गुणोंका विस्तृत वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पंचभूतगळु, मनस्सु मत्तु बुद्धिय गुणगळ वर्णनॆ (1-13).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "255 पंचभूतोंके तथा मन और बु�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Do thou, O son, O sinless one, listen once more, with feelings of great pride, to the words that fell from the lips of the Island-born Rishi on the subject of the enumeration of the entities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अनघ! पुत्र! कृष्णद्वैपायनन मुखदिंद हॊरट श्लाघनीयवाद श्रेष्ठवाद भूतगळ गुणसंख्यॆगळ कुरितु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _भीष्मजी कहते हैं—_ निष्पाप पु�
 Like unto a blazing fire (for having transcended all ignorance), the great Rishi said these words unto his son who resembled a fire wrapped in smoke. Instructed by what he said, I also, O son, shall again expound to thee that certain knowledge (which dispels ignorance). The properties possessed by earth are immobility, weight, hardness, productiveness, scent, density, capacity to absorb scents of all kinds, cohesion, habitableness (in respect of vegetables and animals), and that attribute of the mind which is called patience of the capacity to bear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र! दीप्तानल प्रभॆय भगवान् व्यासनु धूम्रवर्चस्वी पुत्रनिगॆ निदर्शनपूर्वकवागि हेळिदुदन्नु नानु निनगॆ हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीप्तानलनिभः प्राह भगवान् धूमवर्चसे।  
@@ -82,6 +97,11 @@ Like unto a blazing fire (for having transcended all ignorance), the great Rishi
 <details><summary>Ganguli</summary>
 
 The properties of water are coolness, taste, moisture, liquidity, softness, agreeableness, tongue, fluidity, capacity to be congealed, and power to melt many earthly products.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“पृथ्वी तत्त्वक्कॆ स्थैर्य, गुरुत्व, काठिन्य, प्रसव शक्ति, गंध, वैशाल्य, शक्ति, संघात, स्थापनॆ मत्तु धारणॆगळॆंब हत्तु गुणगळिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +129,11 @@ The properties of water are coolness, taste, moisture, liquidity, softness, agre
 The properties of fire are irresistible energy, inflammability, heat, capacity t o soften, light, sorrow, disease, speed, fury, and invariably upward motion. The properties of the wind are touch that is neither hot nor cool, capacity to assist the organ of speech, independence (in respect of motion), strength, celerity, power to assist all kinds of emission or discharge, power to raise other objects, breaths inhaled and exhaled, life (as the attribute of Chit) and birth (including death).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जलतत्त्वक्कॆ शैत्य, रस, क्लेद, द्रवत्व, स्निग्धतॆ, सौम्यभाव, जिह्वॆ, स्रविसुवुदु, संघात, भूमियल्लि हुट्टिद पदार्थगळन्नु बेयिसुवुदु ऎंब हत्तु गुणगळिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपां शैत्यं रसः क्लेदो द्रवत्वं स्नेहसौम्यता।  
@@ -132,6 +157,11 @@ The properties of fire are irresistible energy, inflammability, heat, capacity t
 <details><summary>Ganguli</summary>
 
 The properties of space are sound, extension, capacity of being enclosed, absence of refuge for resting upon absence of all necessity for such refuge, status of being unmanifest, capacity for modification, incapacity for producing resistance, material cause for producing the sense of hearing, and the unoccupied portions of the human body.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अग्नितत्त्वक्कॆ दुर्धर्षतॆ, उरियुवुदु, तापवन्नुंटुमाडुवुदु, बेयिसुवुदु, प्रकाशगॊळिसुवुदु, शोक, राग, लघुत्व, तीक्ष्णतॆ, मेल्मुखवागि पसरिसुवुदु ऎंब हत्तु गुणगळिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -160,6 +190,11 @@ The properties of space are sound, extension, capacity of being enclosed, absenc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वायुतत्त्वक्कॆ उष्ण-शीत नियमगळिल्लद स्पर्श, वागिंद्रिय स्थान, स्वतंत्रतॆ, बल, शीघ्रतॆ, मोह, चेष्टॆ, कर्म, प्राण, हुट्टु-सावुगळिगॆ कारण ऎंब हत्तु गुणगळिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वायोरनियमस्पर्शो वादस्थानं स्वतन्त्रता ।  
@@ -185,6 +220,11 @@ The properties of space are sound, extension, capacity of being enclosed, absenc
 <details><summary>Ganguli</summary>
 
 These are the fifty properties, as declared, that constitute, the essence of the five elementary entities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आकाशतत्त्वक्कॆ शब्द, व्यापित्व, चिद्रतॆ, अनाश्रय548, अनालंब549, अव्यक्त, अविकारिता, अप्रतिघातित्व550, भूतत्व551 मत्तु विकृतत्व ऎंब हत्तु गुणगळिवॆ. हीगॆ पंचभूतगळिगॆ ऒट्टु ऐवत्तु गुणगळन्नु हेळिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -218,6 +258,11 @@ Patience, reasoning or disputation, remembrance, forgetfulness or error, imagina
 [^g12_12_255_1_n2]: It is curious to note how carelessly this verse is rendered in the Burdwan version. In the Bengal texts there is a misprint, viz., tatha for rasah. The Burdwan translator does not notice it, but gives just eight qualities instead of ten. Capacity to be congealed is to be inferred from cha. K.P. Singha is correct.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+छल, तर्क-वितर्कगळल्लि कौशल्य, स्मरणॆ, भ्रांति, कल्पनॆ, क्षमॆ, शुभसंकल्प, अशुभसंकल्प, मत्तु चांचल्य इवु मनस्सिन ऒंबत्तु गुणगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धैर्योपपत्तिर्व्यक्तिश्च विसर्गः कल्पना क्षमा।  
@@ -243,6 +288,11 @@ Patience, reasoning or disputation, remembrance, forgetfulness or error, imagina
 [^g12_12_255_1_n3]
 
 [^g12_12_255_1_n3]: The Rishis, it is evident, regarded an entity not as an unknown substance in which certain known properties inhered, but as the sum total of those properties themselves. So far as the human mind is concerned, there is no warrant for the proposition that matter is an unknown substance in which extension, and divisibility etc., inhere; on the other hand, matter, as it appears to us, is only extension, divisibility, etc., existing in a combined state.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इष्टानिष्ट वृत्तिगळ नाश, विचार, एकाग्रचिंतनॆ, संदेह मत्तु निश्चय ई ऐदु बुद्धिय गुणगळु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -277,6 +327,11 @@ Patience, reasoning or disputation, remembrance, forgetfulness or error, imagina
 "Bhishma said, 'The understanding is said to possess altogether sixty properties, for the understanding includes the five elements. All those properties exist in a state of union with the Soul. The Vedas declare, O son, that the elements, their (fifty) properties (together with the mind and the understanding and their nine and five properties) are all created by Him who is above all deterioration.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “बुद्धियु हेगॆ पंचगुणात्मकवागिदॆ? पंचेंद्रियगळिगू पंचभूतगळिगू हेगॆ गुणगळागुत्तवॆ? पितामह! ई सूक्ष्मज्ञानद विषयवागि ऎल्लवन्नू ननगॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं पञ्चगुणा बुद्धिः कथं पञ्चेन्द्रिया गुणाः।  
@@ -309,6 +364,11 @@ _युधिष्ठिरने पूछा—_ पितामह! बु�
 These (one and seventy) entities, therefore, are not eternal (like the Soul). The theories contradicting the Revelation that have in the previous Vedas, O son, been placed before thee (about the origin of the Universe and its other incidents) are all defective in the eye of reason. Carefully attending, however, in this world to all that I have said unto thee about the Supreme Brahma, do thou, after attaining to the puissance that the knowledge of Brahma offers, seek to win tranquillity of heart.'" [^g12_12_255_3_n1]
 
 [^g12_12_255_3_n1]: The elements are five in number. Their properties number fifty. The five especial properties of the understanding should be added to those five and fifty. The total, therefore, of the properties of the understanding comes up to sixty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “बुद्धिगॆ अरवत्तु गुणगळिवॆयॆंदु हेळिद्दारॆ. पंचभूतगळ ऐवत्तु गुणगळु, बुद्धिय ऐदु गुणगळु मत्तु पंचभूतगळु सेरि अरवत्तागुत्तवॆ. इवॆल्लवू नित्यवाद चैतन्यदल्लि सेरिकॊंडिवॆ. पंचमहाभूतगळू, अवुगळ विभूतिगळू अविनाशियाद परमात्मनिंदले हुट्टिवॆ. आदरॆ परिवर्तनशीलवागिरुवुदरिंद विद्वांसरु भूतविभूतिगळन्नु अनित्यवॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -349,6 +409,11 @@ _भीष्मजीने कहा—_ वत्स युधिष्ठि
 [^g12_12_255_3_n2]: This is a difficult verse. Anagatam is agama-viruddham. The grammatical construction, as explained by the commentator, is this: tat (tasmin or purvaslokokokte vishaya yat) anagatam tava uktam tat chintakalilam. (Twam tu) samprati iha (loke) tat (maduktam) bhutarthatattwamsarvam avapya bhuta-prabhavat santabuddhi bhava. Bhutarthah is Brahma, and bhutaprabhavat is Brahmaiswaryat. (This is an instance of the ablative with 'lyap' understood). What Bhishma wishes Yudhishthira to do is not so much to attend to the various theories about the origin of the universe but to carefully attend to the method of attaining to Brahma. To be of tranquil heart, of course, implies the possession of a nirvrittika buddhi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र! ध्यानक्कॆ संबंधिसि हेळिरुव विषयगळन्नु नीनु मुंदॆ साधिसबेकागिदॆ. आदुदरिंद ईग नित्यसिद्धनाद परमात्मन यथार्थतत्त्ववन्नु तिळिदु परमेश्वरन प्रभाव-अनुग्रहगळिंद शांतबुद्धियुळ्ळवनागु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् पुत्र चिन्ताकलिलं तदुक्त-  
@@ -360,6 +425,11 @@ _भीष्मजीने कहा—_ वत्स युधिष्ठि
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वत्स युधिष्ठिर! अन्य वक्ताओंने जगत्‌की उत्पत्तिके विषयमें पहले जो कुछ कहा है, वह सब वेदविरुद्ध और विचार-दूषित है; अतः इस समय तुम नित्यसिद्ध परमात्माका यथार्थ तत्त्व सुनकर उन्हीं परमेश्वरके प्रभाव एवं प्रसादसे शान्तबुद्धि हो जाओ॥१३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि शुकानुप्रश्न ऎन्नुव इन्नूरानल्वत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "042 विपुलका गुरुकी आज्ञासे
 
 विपुलका गुरुकी आज्ञासे दिव्य पुष्प लाकर उन्हें देना और अपने द्वारा किये गये दुष्कर्मका स्मरण करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गुरुविन आज्ञॆयंतॆ विपुलनु दिव्य पुष्पगळन्नु तरलु होदुदु (1-16). पुष्पगळन्नु तॆगॆदुकॊंडु हिंदिरुगुवाग मार्गदल्लि तन्न दुष्कृतद स्मरणॆमाडिकॊंडिदुदु (17-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "042 विपुलका गुरुकी आज्ञासे
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Having accomplished his preceptor's behest, Vipula practised the most severe penances. Possessed of great energy, he at last regarded himself as endued with sufficient ascetic merit, Priding himself upon the feat he had achieved, he wandered fearlessly and contentedly over the earth, O monarch, regarded by all as one possessed of great fame for what he had done.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “गुरुविन वचनदंतॆ माडि विपुलनु तीव्र तपस्सन्नाचरिसिदनु. तपोयुक्तनागि तन्नन्नु ताने वीर्यवाननॆंदु अंदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _भीष्मजी कहते हैं—_ राजन्! विपु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! कीर्ति मत्तु वरगळन्नु पडॆदु प्रीतनाद अवनु भीतियन्नु तॊरॆदु तन्न कर्मगळिंद इतर नररॊडनॆ स्पर्धिसुत्ता भूमियल्लि संचरिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेन कर्मणा स्पर्धन् पृथिवीं पृथिवीपते।  
@@ -82,6 +97,11 @@ _भीष्मजी कहते हैं—_ राजन्! विपु�
 <details><summary>Ganguli</summary>
 
 The puissant Bhargava regarded that he had conquered both the worlds by that feat of his as also by his severe penances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! विपुल तपस्सिनिंद मत्तु तन्न कर्मगळिंद ऎरडू लोकगळन्नू जयिसिद्देनॆंदु आ प्रभुवु अंदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +129,11 @@ The puissant Bhargava regarded that he had conquered both the worlds by that fea
 After some time had passed away, O delighter of the Kurus, the occasion came for a ceremony of gifts to take place with respect to the sister of Ruchi. Abundant wealth and corn were to be given away in it. Meanwhile, a certain celestial damsel endued with great beauty, was journeying through the skies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! स्वल्प कालवु कळॆयलु धन-धान्यवत्ताद रुचिय अक्कन कन्यादानवु नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ काले व्यतिक्रान्ते कस्मिंश्चित् कुरुनन्दन।  
@@ -133,6 +158,11 @@ After some time had passed away, O delighter of the Kurus, the occasion came for
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदे समयदल्लि ओर्व दिव्य वरांगनॆयु परमरूपदिंद बॆळगुत्ता आकाशमार्गदल्लि होगुत्तिद्दळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +189,11 @@ After some time had passed away, O delighter of the Kurus, the occasion came for
 From her body as she coursed through the welkin, some flowers dropped down on the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अवळ शरीरदिंद दिव्यगंधयुक्त पुष्पगळु भूमिय मेलॆ देवशर्मन आश्रमद बळियल्लिये बिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याः शरीरात् पुष्पाणि पतितानि महीतले।  
@@ -182,6 +217,11 @@ From her body as she coursed through the welkin, some flowers dropped down on th
 <details><summary>Ganguli</summary>
 
 Those flowers possessed of celestial fragrance fell on a spot not far from the retreat of Ruchi's husband. As the flowers lay scattered on the ground, they were picked up by Ruchi of beautiful eyes. Soon after an invitation came to Ruchi from the country of the Angas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नलिनलोचनॆ रुचियु आ पुष्पगळन्नु तॆगॆदुकॊळ्ळुत्तिरुवागले अवळिगॆ अंगदेशदिंद क्षिप्रवाद निमंत्रणवु आगमिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -214,6 +254,11 @@ Those flowers possessed of celestial fragrance fell on a spot not far from the r
 The sister, referred to above, of Ruchi, named Prabhavati, was the spouse of Chitraratha, the ruler of the Angas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! अवळ हिरिय अक्क प्रभावती ऎंब हॆसरिनवळु अंगेश्वर चित्ररथन भार्यॆयागिद्दाळॆंब वार्तॆयु बंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्या हि भगिनी तात ज्येष्ठा नाम्ना प्रभावती।  
@@ -239,6 +284,11 @@ The sister, referred to above, of Ruchi, named Prabhavati, was the spouse of Chi
 Ruchi, of very superior complexion, having attached those flowers to her hair, went to the palace of the king of the Angas in answer to the invitation she had received.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आमंत्रितळागिद्द वरवर्णिनी रुचियु आ पुष्पगळन्नु तलॆयल्लि मुडिदु अंगपतिय अरमनॆगॆ होदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिनह्य तानि पुष्पाणि केशेषु वरवर्णिनी।  
@@ -262,6 +312,11 @@ Ruchi, of very superior complexion, having attached those flowers to her hair, w
 <details><summary>Ganguli</summary>
 
 Beholding those flowers on her hair the queen of the Angas, possessed of beautiful eyes, urged her sister to obtain some for her.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ पुष्पगळन्नु नोडिद अंगेंद्रन चारुलोचनॆ वरांगनॆयु आ पुष्पगळन्नु तंदुकॊडॆंदु तंगियन्नु प्रचोदिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -294,6 +349,11 @@ Beholding those flowers on her hair the queen of the Angas, possessed of beautif
 Ruchi, of beautiful face, speedily informed her husband of that request of her sister. The Rishi accepted the prayer of his sister-in-law.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुरुचिराननॆ रुचियु अक्कनु हेळिद ऎल्लवन्नू तन्न पतिगॆ तिळिसिदळु. ऋषियु अदक्कॆ ऒप्पिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा भर्त्रे सर्वमाचष्ट रुचिः सुरुचिरानना।  
@@ -317,6 +377,11 @@ Ruchi, of beautiful face, speedily informed her husband of that request of her s
 <details><summary>Ganguli</summary>
 
 Summoning Vipula into his presence Devasarman of severe penances commanded his disciple to bring him some flowers of the same kind, saying, 'Go, go!' Accepting without hesitation the behest of his preceptor, the great ascetic Vipula, O king, answered, 'So be it!' and then proceeded to that spot whence the lady Ruchi had picked up the flowers that were coveted by her sister. Arrived at that spot where the flowers (picked up by Ruchi) had fallen from the welkin, Vipula saw some others still lying scattered. They were all as fresh as if they had been newly plucked from the plants whereon they had grown. None of them had drooped in the least. He took up those celestial flowers of great beauty. Possessed of celestial fragrance, O Bharata, Vipula got them there as the result of his severe penances. The accomplisher of his preceptor's behest, having obtained them, he felt great delight and set out speedily for the city of Champa adorned with festoons of Champaka flowers. As he proceeded, he saw on his way a human couple moving in a circle hand in hand.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आग महातपस्वी देवशर्मनु विपुलनन्नु करॆयिसि पुष्पगळन्नु तरलु “होगु! होगु!” ऎंदु प्रचोदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -346,6 +411,11 @@ Summoning Vipula into his presence Devasarman of severe penances commanded his d
 One of them made a rapid step and thereby destroyed the cadence of the movement.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! विपुलनादरो विचारिसदे गुरुविन वाक्यवन्नु स्वीकरिसि हागॆये आगलॆंदु याव प्रदेशदल्लि आ पुष्पगळु आकाशदिंद बिद्दिद्दवो आ प्रदेशक्कॆ होदनु. अल्लि इन्नू इतर कुसुमगळु बिद्दिद्दरू अवु मासिहोगिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विपुलस्तु गुरोर्वाक्यमविचार्य महातपाः ।  
@@ -373,6 +443,11 @@ One of them made a rapid step and thereby destroyed the cadence of the movement.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! तन्न तपस्सिनिंद अवुगळिगॆ दिव्यगंधगळन्नित्तु विपुलनु आ दिव्य सुंदर पुष्पगळन्नु तॆगॆदुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -409,6 +484,11 @@ For this reason, O king, a dispute arose between them.
 Indeed, one of them charged the other, saying, 'Thou hast made a quicker step!' The other answered, 'No, verily', as each maintained his own opinion obstinately, each, O king, asserted what the other denied, and denied what the other asserted. While thus disputing with each other with great assurance, an oath was then heard among them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवुगळन्नु संग्रहिसि संतोषगॊंड आ गुरुविन वचनकारकनु बेगने चंपकमालिनी चंपापुरिगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्राप्य तानि प्रीतात्मा गुरोर्वचनकारकः।  
@@ -428,6 +508,11 @@ Indeed, one of them charged the other, saying, 'Thou hast made a quicker step!' 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! मार्गदल्लि विजन वनदल्लि अवनु इब्बरु नर दंपतिगळु कैगळिंद कैगळन्नु हिडिदु चक्रदंतॆ सुत्तुवरॆयुत्तिरुवुदन्नु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -454,6 +539,11 @@ Indeed, one of them charged the other, saying, 'Thou hast made a quicker step!' 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवरल्लि ऒब्बनु जोरागि तिरुगतॊडगिदनु. अदरिंदागि अवरल्लि आग कलहवुंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रैकस्तूर्णमगमत् तत्पदे च विवर्तयन्।  
@@ -478,6 +568,11 @@ Indeed, one of them charged the other, saying, 'Thou hast made a quicker step!' 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! “नीनु शीघ्रवागि चलिसुत्तिरुवॆ!” ऎंदु ऒब्बनु हेळिदरॆ “इल्ल इल्ल!” ऎंदु इन्नॊब्बनु हेळिदनु. हीगॆ परस्पर मातनाडतॊडगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -509,6 +604,11 @@ Indeed, one of them charged the other, saying, 'Thou hast made a quicker step!' 
 Indeed, each of them suddenly named Vipula in what they uttered.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्पर्धिसुत्तिद्द अवरिब्बर नडुवॆ शपथमाडुव संदर्भवुंटायितु. आग अवरु मनसारॆ विपुलनन्नु उद्देशिसि ई मातुगळन्नाडिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोर्विस्पर्धतोरेवं शपथोऽयमभूत् तदा ।  
@@ -534,6 +634,11 @@ Indeed, each of them suddenly named Vipula in what they uttered.
 The oath each of them took was even this, 'That one amongst us two who speaketh falsely, shall in the next world, meet with the end which will be the regenerate Vipula's!' Hearing these words of theirs, Vipula's face became very cheerless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नम्मिब्बरल्लि यारु सुळ्ळन्नु हेळुत्तिद्देवो अवरिगॆ परलोकदल्लि विपुलनिगॆ याव गतियु दॊरॆयुत्तदॆयो आ गतियु दॊरॆयलि” ऎंदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आवयोरनृतं प्राह यस्तस्याभूद् द्विजस्य वै।  
@@ -553,6 +658,11 @@ The oath each of them took was even this, 'That one amongst us two who speaketh 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि विपुलनु विषण्णवदननादनु. “ई रीति तीव्रतपस्सन्नाचरिसुत्तिरुव ननगॆ ई कष्टवु बरबहुदे?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -590,6 +700,11 @@ The oath each of them took was even this, 'That one amongst us two who speaketh 
 He began to reflect, saying unto himself, 'I have undergone severe penances. The dispute between this couple is hot. To me, again, it is painful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई दंपतिगळु हेळुत्तिरुव याव पापवन्नु ताने नानु माडिद्देनॆंदु ननगॆ सर्वभूतगळिगू अनिष्टवाद आ गतियु दॊरॆयलिक्किदॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मिथुनस्यास्य किं मे स्यात् कृतं पापं यथा गतिः।  
@@ -613,6 +728,11 @@ He began to reflect, saying unto himself, 'I have undergone severe penances. The
 <details><summary>Ganguli</summary>
 
 What is the sin of which I have been guilty that both these persons should refer to my end in the next world as the most painful one among those reserved for all creatures?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! हीगॆ चिंतिसुत्ता विपुलनु मुखकॆळमाडिकॊंडु शिरबागि तन्न दुष्कृतवन्नु स्मरिसिकॊळ्ळतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -640,6 +760,13 @@ What is the sin of which I have been guilty that both these persons should refer
 <details><summary>Ganguli</summary>
 
 Thinking in this strain, Vipula, O best of monarchs, hung down his head, and with a cheerless mind began to recollect what sin he had done. Proceeding a little way he beheld six other men playing with dice made of gold and silver. Engaged in play, those individuals seemed to him to be so excited that the hair on their bodies stood on end.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवनु चिन्न-बॆळ्ळिगळन्नु देवनॆयन्नागिट्टु जूजाडुत्तिद्द लोभहर्षसमन्वित आरु पुरुषरन्नु नोडिदनु.
+
+आ दंपतिगळंतॆये शपथमाडुत्तिद्द अवरू कूड विपुलनन्ने उद्देशिसि ई मातन्नाडिदरु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -684,6 +811,11 @@ They also (upon a dispute having arisen among them) were heard by Vipula to take
 Indeed, their words had reference in the same way to Vipula, 'He amongst us who, led by cupidity, will act in an improper way, shall meet with that end which is reserved for Vipula in the next world!' Hearing these words, however, Vipula, although he strove earnestly to recollect failed to remember any transgression of his from even his earliest years, O thou of Kuru's race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नम्मल्लि यारु लोभवन्नाश्रयिसि मोसमाडलु बयसुत्तानो अवनिगॆ परलोकदल्लि विपुलनिगॆ दॊरॆयुव गतिये दॊरॆयलि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोभमास्थाय योऽस्माकं विषमं कर्तुमुत्सहेत्।  
@@ -703,6 +835,11 @@ Indeed, their words had reference in the same way to Vipula, 'He amongst us who,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! इदन्नु केळि विपुलनु जन्मप्रभृति तानु हिंदॆ माडिद कर्मगळन्नु स्मरिसिकॊंडनु मत्तु अवुगळल्लि यावुदे धर्मसंकरवन्नू काणलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -735,6 +872,11 @@ Indeed, their words had reference in the same way to Vipula, 'He amongst us who,
 Verily he began to burn like a fire placed in the midst of another fire. Hearing that curse, his mind burnt with grief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ विधद शापवन्नु केळि मनस्सिनल्लिये सुडुत्तिद्द अवनु अग्नियॊळगिन अग्नियंतॆ उरियतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रदध्यौ तथा राजन्नग्नावग्निरिवाहितः ।  
@@ -758,6 +900,11 @@ Verily he began to burn like a fire placed in the midst of another fire. Hearing
 <details><summary>Ganguli</summary>
 
 In this state of anxiety a long time elapsed. At last he recollected the manner in which he had acted in protecting his preceptor's wife from the machinations of Indra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! ई रीति चिंतिसुत्ता अनेक दिन-रात्रिगळु कळॆदुहोदवु. आग अवन मनस्सिनल्लि रुचिय रक्षणॆयन्नु माडिदुदर कुरिताद योचनॆयु बंदितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -796,6 +943,11 @@ In this state of anxiety a long time elapsed. At last he recollected the manner 
 'I had penetrated the body of that lady, placing limb within limb, face within face, Although I had acted in this way, I did not yet tell my preceptor the truth!' Even this was the transgression.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नन्न लक्षणवन्नु अवळ लक्षणद मेलू मत्तु नन्न वदनवन्नु अवळ वदनद मेलॆ इट्टिद्दरू नानु आ सत्यवन्नु गुरुविगॆ हेळलिल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लक्षणं लक्षणेनैव वदनं वदनेन च।  
@@ -832,6 +984,11 @@ In this state of anxiety a long time elapsed. At last he recollected the manner 
 O thou of Kuru's race which Vipula recollected in himself. Indeed, O blessed monarch, without doubt that was the transgression which he had actually committed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! महाभाग! अदन्ने विपुलनु तन्न दुष्कृतवॆंदु अंदुकॊंडनु. अदे अवन दुष्कृतवॆन्नुवुदरल्लि संशयविरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदात्मनि कौरव्य दुष्कृतं विपुलस्तदा।  
@@ -857,6 +1014,11 @@ O thou of Kuru's race which Vipula recollected in himself. Indeed, O blessed mon
 Coming to the city of Champa, he gave the flowers to his preceptor. Devoted to superiors and seniors, he worshipped his preceptor in due form.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु चंपानगरियन्नु तलुपि पुष्पगळन्नु गुरुविगॆ नीडिदनु. मत्तु आ गुरुप्रियनु विधिवत्तागि गुरुवन्नु पूजिसतॊडगिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चम्पां नगरीमेत्य पुष्पाणि गुरवे ददौ।  
@@ -866,6 +1028,11 @@ Coming to the city of Champa, he gave the flowers to his preceptor. Devoted to s
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 चम्पानगरीमें जाकर गुरुप्रेमी विपुलने वे फूल गुरुजीको अर्पित कर दिये और उनका विधिपूर्वक पूजन किया॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि विपुलोपाख्यान ऎन्नुव नल्वत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

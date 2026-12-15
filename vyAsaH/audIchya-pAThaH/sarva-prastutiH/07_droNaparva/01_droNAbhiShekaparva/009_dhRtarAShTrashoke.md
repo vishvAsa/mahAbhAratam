@@ -14,6 +14,11 @@ title_full = "009 द्रोणाचार्यकी मृत्युक�
 
 द्रोणाचार्यकी मृत्युका समाचार सुनकर धृतराष्ट्रका शोक करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धृतराष्ट्रशोक (1-39).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "009 द्रोणाचार्यकी मृत्युक�
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, 'How did the Pandavas and the Srinjayas slay Drona in battle,--Drona. who was so accomplished in weapons amongst all wielders of arms? Did his car break (in course of the fight)?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “पांडव-सृंजयरु कॊल्लुवाग रणदल्लि द्रोणनु एनु माडुत्तिद्दनु? अवनु ऎल्ल शस्त्रभृतरिगिंतलू अस्त्रगळल्लि निपुणनागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _धृतराष्ट्र बोले—_ संजय! रणक्ष�
 <details><summary>Ganguli</summary>
 
 Did his bow break while he was striking (the foe)? Or, was Drona careless at the time when he met with his death-blow?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन रथवु मुरिदुहोगिद्दिरबहुदु. धनुस्सिगॆ बाणगळन्नु हूडुवाग अदु मुरिदुहोगिद्दिरबहुदु. अथवा आग द्रोणनु प्रमत्तनागि मृत्युवन्नु हॊंदिदने?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -96,6 +111,11 @@ Did his bow break while he was striking (the foe)? Or, was Drona careless at the
 <details><summary>Ganguli</summary>
 
 How, indeed, O child, could Prishata's son, (viz., Dhrishtadyumna) the prince of the Panchalas, slay that hero incapable of being humiliated by enemies, who scattered thick showers of shafts furnished with wings of gold, and who was endued with great lightness of hand, that foremost of Brahmanas, who was accomplished in everything, acquainted with all modes of warfare, capable of shooting his shafts to a great distance, and self-restrained, who was possessed of great skill in the use of weapons and armed with celestial weapons, that mighty warrior, of unfading glory, who was always careful, and who achieved the fiercest feats in battle?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुगळिंद ऎदुरिसलु असाध्यनाद, क्षिप्रहस्त, द्विजश्रेष्ठ, पंडित, चित्रयोधी, बहळदूरदवरॆगू प्रहरिसबल्ल, जितेंद्रिय, अस्त्रयुद्धदल्लि पारंगतनाद, रणदल्लि प्रयत्नमाडि दारुण कर्मगळन्नॆसगिद आ महारथ, श्रेष्ठ, अच्युतनन्नु पांचालपुत्र पार्षतनु हेगॆ अनेक रुक्मपुंख शरगळिंद मुसुकि कॊंदनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -137,6 +157,11 @@ How, indeed, O child, could Prishata's son, (viz., Dhrishtadyumna) the prince of
 It is plain, it seems to me, that destiny is superior to exertion, since even brave Drona hath been slain by the high-souled son of Prishata, that hero in whom were the four kinds of weapons, alas, thou sayest that that Drona, that preceptor in bowmanship, is slain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म शूर पार्षतनिंद द्रोणनु हतनादनॆंदरॆ पौरुषक्किंत दैववे बलवादुदु ऎन्नुवुदु व्यक्तवायितु ऎंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यक्तं हि दैवं बलवत् पौरुषादिति मे मतिः।  
@@ -156,6 +181,11 @@ It is plain, it seems to me, that destiny is superior to exertion, since even br
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव वीरनल्लि नाल्कू विधद अस्त्रगळु नॆलसिद्दवो आ धनुष्मंतरिगॆल्ल आचार्यनागिद्द द्रोणनु सत्तनॆंदु ननगॆ नीनु हेळुत्तिरुवॆयल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +215,11 @@ It is plain, it seems to me, that destiny is superior to exertion, since even br
 <details><summary>Ganguli</summary>
 
 Hearing of the slaughter of that hero who used to ride his bright car covered with tiger skins and adorned with pure gold. I cannot drive away my grief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्याघ्रद चर्मवन्नु हॊदिसिद्द बंगारद रथदल्लि कुळितिद्द अवनु हतनादनॆंदु केळि ननगिंदु दुःखवागुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -218,6 +253,11 @@ Hearing of the slaughter of that hero who used to ride his bright car covered wi
 Without doubt, O Sanjaya, no one dies of grief caused by another's calamity, since, wretch that I am, I am yet alive although I have heard of Drona's death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! परम दुःखदिंद यारू सायुवुदिल्लवल्लवे? द्रोणनु हतनादनॆंदु केळियू नानु सायदे जीविसिरुवॆनल्ला!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न नूनं परदुःखेन म्रियते कोऽपि संजय।  
@@ -238,6 +278,11 @@ Without doubt, O Sanjaya, no one dies of grief caused by another's calamity, sin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणन साविन कुरितु केळियू नूरु चूरुगळागि ऒडॆयुदे इरुव नन्न ई हृदयवु सुदृढ कल्लिनिंद माडल्पट्टिरबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +321,11 @@ Without doubt, O Sanjaya, no one dies of grief caused by another's calamity, sin
 Destiny I regard to be all powerful, exertion is fruitless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मी वेदगळु मत्तु अस्त्रगळन्नु तिळिदुकॊळ्ळलु गुणार्थिगळाद ब्राह्मणरु मत्तु राजपुत्ररु यारन्नु उपासिसुत्तिद्दरो अवने हेगॆ मृत्युविनिंद कॊंडॊय्यल्पट्टनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मे दैवे तथेष्वस्त्रे यमुपासन् गुणार्थिनः ॥ ११ ॥  
@@ -306,6 +356,11 @@ Destiny I regard to be all powerful, exertion is fruitless.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सागरवन्ने ऒणगिसबहुदु. मेरुपर्वतवन्ने कित्तिडबहुदु. भास्करनु बीळबहुदु. आदरॆ द्रोणन पतनवायितॆंदरॆ नंबलसाध्य.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -338,6 +393,11 @@ Destiny I regard to be all powerful, exertion is fruitless.
 Surely, my heart, hard as it is, is made of adamant, since it breaketh not into a hundred pieces, although I have heard of Drona's death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु दुष्टरन्नु नियंत्रिसुत्तिद्दनु. धार्मिकरन्नु रक्षिसुत्तिद्दनु. अंथह परंतपनु कृपणनागि प्राणगळन्ने ऒत्तॆयिट्टिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुष्टानां प्रतिषेद्धाऽऽसीद् धार्मिकाणां च रक्षिता ॥ १३ ॥  
@@ -363,6 +423,11 @@ Surely, my heart, hard as it is, is made of adamant, since it breaketh not into 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन विक्रमदिंद नन्न मंद मक्कळु जयवन्नु आशिसिद्दरु. बुद्धियल्लि बृहस्पति-उशसनर समनागिद्द अवनु हेगॆ हतनादनु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +465,11 @@ Surely, my heart, hard as it is, is made of adamant, since it breaketh not into 
 He who was waited up-on by Brahmanas and princes desirous of instruction in the Vedas and divination and bowmanship, alas, how could he be taken away by Death? I cannot brook the overthrow of Drona which is even like the drying up of the ocean, or the removal of Meru from its site, or the fall of the Run from the firmament. He was a restrainer of the wicked and a protector of the righteous. That scorcher of foes who hath given up his life for the wretched Duryodhana, upon whose prowess rested that hope of victory which my wicked sons entertained, who was equal to Vrihaspati or Usanas himself in intelligence, alas, how was he slain? His large steeds of red hue, covered with net of gold, fleet as the wind and incapable of being struck with any weapon in battle, endued with great strength, neighing cheerfully, well-trained and of the Sindhu breed, yoked unto his car and drawing the vehicle excellently, always preserving in the midst of battle, did they become weak and faint?
 
 Coolly bearing in battle the roar of elephants, while those huge creatures trumpeted at the blare of conchs and the beat of drums, unmoved by the twang of bows and showers of arrows and other weapons, foreboding the defeat of foes by their very appearance, never drawing long breaths (in consequence of toil), above all fatigue and pain, how were those fleet steeds that drew the car of Bharadwaja's son soon over-powered? Even such were the steeds yoked unto his golden car. Even such were the steeds yoked thereto by that foremost of human heroes. Mounted on his own excellent car decked with pure gold, why, O son, could he not cross the sea of the Pandava army?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन रथक्कॆ कट्टिद्द कॆंपुबण्णद हेममालिनी गाळिय वेगवुळ्ळ, रणदल्लि ऎल्ल शस्त्रगळिगू अतीतवाद, जोरागि कूगुव, सैंधवरिंद तरबेतिहॊंदिद साधुवाहिनिगळाद दृढवागिद्द अतिदॊड्ड सैंधव कुदुरॆगळु संग्रामद मध्यदल्लि एनादरू विह्वलगॊंडवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -450,6 +520,11 @@ Coolly bearing in battle the roar of elephants, while those huge creatures trump
 What feat were achieved in battle by Bharadwaja's son, that warrior who always drew tears from other heroes, and upon whose knowledge (of weapons) all the bowmen of the world rely?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरवीर भारद्वाजनन्नु हॊत्तिद्द आ रुक्मरथक्कॆ कट्टिद्द युद्धदल्लि शंख-दुंदुभि निस्वनगळन्नू, आनॆगळ घीळन्नू, बिल्लिनिंद हॊरट शरवर्ष-शस्त्रगळन्नू सहिसिकॊळ्ळबल्लवागिद्द, शत्रुगळन्नु गॆल्ललु बयसि आयासवन्नु गॆद्दिद्द, व्यथॆयन्नु गॆद्दिद्द, अति शीघ्रवागि चलिसबल्लवागिद्द आ कुदुरॆगळु हेगॆ ताने पांडवर सेनॆगळिंद हिंदॆसरिदवु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हयाः पराजिताः शीघ्रा भारद्वाजरथोद्वहाः।  
@@ -476,6 +551,11 @@ What feat were achieved in battle by Bharadwaja's son, that warrior who always d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बंगारदिंद परिष्कृत उत्तम रथवन्नेरि शूर भारद्वाजनु युद्धदल्लि पारागलु एनु माडिदनु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -506,6 +586,11 @@ What feat were achieved in battle by Bharadwaja's son, that warrior who always d
 <details><summary>Ganguli</summary>
 
 Firmly adhering to truth, and endued with great might, what, indeed, did Drona do in battle?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोकद सर्व धनुभृतर विद्यॆयु यार उपजीवनवो आ सत्यसंध, बलवान द्रोणनु युद्धदल्लि एनु माडिदनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -539,6 +624,11 @@ Firmly adhering to truth, and endued with great might, what, indeed, did Drona d
 Who were those car-warriors that encountered that achiever of fierce deeds, that foremost of all wielders of the bow, that first of heroes, who resembled Sakra himself in heaven? Did the Pandava fly away beholding him of the golden car and of mighty strength who invoked into existence celestial weapons?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिवियल्लि शक्रनंतॆ धनुभृत महामात्ररल्लि श्रेष्ठनाद आ रौद्रकर्मियन्नु युद्धदल्लि याव्याव रथरु ऎदुरिसि युद्धमाडिदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिवि शक्रमिव श्रेष्ठं महामात्रं धनुर्भृताम् ॥ २२ ॥  
@@ -569,6 +659,11 @@ Who were those car-warriors that encountered that achiever of fierce deeds, that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दिव्यास्त्रगळन्नु ऎरचुत्तिद्द आ रुक्मरथनन्नु नोडि पांडव सेनॆगळु ओडिहोगलिल्लवे?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -601,6 +696,11 @@ Who were those car-warriors that encountered that achiever of fierce deeds, that
 Or, did king Yudhishthira the just, with his younger brothers, and having the prince of Panchala (Dhrishtadyumna) for his binding chord, attack Drona, surrounding him with his troops on all sides?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मराजनु अनुजरु मत्तु पांचाल्यरॊडगूडि द्रोणनन्नु ऎल्ल कडॆगळिंद सुत्तुवरॆदु हिडिदनो हेळु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उताहो सर्वसैन्येन धर्मराजः सहानुजः ॥ २४ ॥  
@@ -630,6 +730,11 @@ Or, did king Yudhishthira the just, with his younger brothers, and having the pr
 <details><summary>Ganguli</summary>
 
 Verily, Partha must have, with his straight shafts, checked all the other car-warriors, and then Prishata's son of sinful deeds must have surrounded Drona.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थनु तन्न जिह्मगगळिंद अन्य रथिगळन्नु तडॆदिरबहुदु. आग पार्षतनु द्रोणनन्नु आक्रमणिसुव पापकर्मवन्नु माडिरबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -666,6 +771,11 @@ Verily, Partha must have, with his straight shafts, checked all the other car-wa
 <details><summary>Ganguli</summary>
 
 I do not see any other warrior, save the fierce Dhrishtadyumna protected by Arjuna, who could have compassed the death of that mighty hero?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+किरीटियिंद रक्षिसल्पट्ट धृष्टद्युम्ननल्लदे बेरॆ याव योधनू अवनन्नु वधिसुववनॆंदु ननगॆ तोचुत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -706,6 +816,11 @@ I do not see any other warrior, save the fierce Dhrishtadyumna protected by Arju
 It seems that when those heroes, viz., the Kekayas, the Chedis, the Karushas, the Matsyas, and the other kings, surrounding the preceptor, pressed him exceedingly like ants pressing upon a snake, while he was engaged in some difficult feat, the wretched Dhrishtadyumna must have slain him then.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बहुषः केकय-चेदि-करूष-मत्स्य शूररु मत्तु अन्य भूमिपरु आचार्यनन्नु सुत्तवरॆदु इरुवॆगळु सर्पवन्नु हेगो हागॆ व्याकुलपडिसुत्तिरुवाग आ पांचाल्यनु अवनन्नु कॊल्लुव कॆट्ट कॆलसवन्नु माडिरबहुदॆंदु नन्न अभिप्राय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैर्वृतः सर्वतः शूरः पाञ्चाल्यापसदस्ततः ॥ २७ ॥  
@@ -743,6 +858,11 @@ It seems that when those heroes, viz., the Kekayas, the Chedis, the Karushas, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नाल्कु वेदगळन्नू पंचमवाद सर्व आख्यानगळन्नू पळगिसिकॊंडिद्द, नदिगळिगॆ सागरवु हेगो हागॆ ब्राह्मणरिगॆ प्रतिष्ठनागिद्द आ ब्राह्मण वृद्धनु हेगॆ ताने शस्त्रदिंद वधिसल्पट्टनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽधीत्य चतुरो वेदान् साङ्गानाख्यानपञ्चमान् ॥ २९ ॥  
@@ -778,6 +898,11 @@ It seems that when those heroes, viz., the Kekayas, the Chedis, the Karushas, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यावागलू नन्न कारणदिंदागि आ अमर्षणनु दुःखवन्नू कष्टगळन्नू अनुभविसि, कॊनॆयल्लि अनर्हनागिद्दरू कौंतेयनु अवन कर्मगळ फलवन्नु नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमर्षिणा मर्षितवान् क्लिश्यमानान् सदा मया ॥ ३१ ॥  
@@ -804,6 +929,11 @@ It seems that when those heroes, viz., the Kekayas, the Chedis, the Karushas, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यार कर्मगळन्नु आधरिसि लोकगळु जीविसुत्तवॆयो आ सर्वधनुभृत, सत्यसंध, सुकृती, श्रीकामनु हेगॆ ताने हतनादनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य कर्मानुजीवन्ति लोके सर्वधनुर्भृतः ॥ ३२ ॥  
@@ -829,6 +959,11 @@ It seems that when those heroes, viz., the Kekayas, the Chedis, the Karushas, th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दिवियल्लि शक्रनंतॆ श्रेष्ठनागिद्द, महासत्त्व, महाबलनु क्षुद्रमीनुगळिंद तिमिंगिलदंतॆ हेगॆ पार्थरिंद हतनादनु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -857,6 +992,11 @@ It seems that when those heroes, viz., the Kekayas, the Chedis, the Karushas, th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! जीविताकांक्षियादवनु यार हत्तिर होगि जीवितवागिरुवुदिल्लवो, यार जीवमानदल्लि ऎंदू ई ऎरडु शब्धगळु - ब्राह्मणरु इष्टपडुव वेदगळु मत्तु धनुभृतरु इष्टपडुव धनुस्सिन टेंकार- मात्र केळिबरुत्तिद्दवो आ क्षिप्रहस्त, बलवान्, दृढधन्वि, अरिमर्दन, सिंहद विक्रमवुळ्ळ आ दुर्धर्ष अनादृष्य यशोबलनु हेगॆ हतनादनॆंदे तिळियदागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -967,6 +1107,11 @@ It seems that when those heroes, viz., the Kekayas, the Chedis, the Karushas, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रणरंगदल्लि युद्धमाडुत्तिरुवाग आ वीर महात्मन बल मत्तु ऎड चक्रगळन्नु, ऎदुरिनिंद यारु रक्षिसिदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केऽरक्षन् दक्षिणं चक्रं सव्यं के च महात्मनः ॥ ३९ ॥  
@@ -1002,6 +1147,11 @@ It seems that when those heroes, viz., the Kekayas, the Chedis, the Karushas, th
 This is what, I think. He who, having studied the four Vedas with their branches and the histories forming the fifth (Veda), became the refuge of the Brahmanas, as the ocean is of rivers, that scorcher of foes, who lived both as a Brahmana and as a Kshatriya, alas, how could that Brahmana, reverend in years, meet with his end at the edge of a weapon? Of a proud spirit, he was yet often humiliated and had to suffer, pain on my account. However undeserving of it, he yet attained at the hands of Kunti's son, the fruit of his own conduct. He, upon whose feats depend all wielders of bows in the world, alas, how could that hero, firmly adhering to truth and possessed of great skill, be slain by persons desirous of affluence? Foremost in the world like Sakra himself in heaven, of great might and great energy, alas, how could he be slain by the Parthas, like the whale by the smaller fish?
 
 He, from whose presence no warrior desirous of victory could ever escape with life, he whom, while alive, these two sounds never left, viz., the sound of the Vedas by those desirous of Vedic lore, and the twang of bows caused by those desirous of skill in bowmanship, he who was never cheerless, alas, that tiger among men, that hero endued with prosperity and never vanquished in battle, that warrior of prowess equal to that of the lion or the elephant, hath been slain. Verily, I cannot bear the idea of his death. How could Prishata's son, in the sight of the foremost of men, slay in battle that invincible warrior whose might was never humiliated and whose fame was never tarnished? Who were they that fought in Drona's van, protecting him, standing by his side? Who proceeded in his rear and obtained that end which is so difficult of attainment? Who were those high-souled warriors that protected the right and the left wheels of Drona? Who were in the van of that hero while he struggled in battle? Who were they that, reckless of their lives on that occasion, met with death which stood face to face with them? Who were those heroes that went in the last journey in Drona's battle? Did any of those Kshatriyas that were assigned for Drona's protection, proving false, abandon that hero in battle?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि यार्यारु ऎदिरु निंतिद्द मृत्युवन्नु अप्पिकॊंडु तनुवन्नु त्यजिसिदरु? याव वीररु समरदल्लि द्रोणनन्नु अवन कॊनॆय पयणदल्लि अनुसरिसिदरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1062,6 +1212,11 @@ He, from whose presence no warrior desirous of victory could ever escape with li
 Was he slain by the foe after such desertion and while alone? Drona would never, from fear, show his back in battle, however great the danger. How then was he slain by the foe?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! कष्ट आपत्तुगळल्लियू आर्य कर्तव्यवन्नु तळ्ळदिद्द अवनु पराक्रमदिंद यथाशक्ति होराडि अल्लि निंतिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदार्येण कर्तव्यं कृच्छ्रास्वापत्सु संजय ॥ ४३ ॥  
@@ -1093,6 +1248,11 @@ Was he slain by the foe after such desertion and while alone? Drona would never,
 Even in great distress, O Sanjaya, an illustrious person should do this, viz., put forth his prowess according to the measure of his might. All this was in Drona; O child, I am losing my senses. Let this discourse be suspended for a while. After regaining my senses I will once more ask thee, O Sanjaya!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! अय्या! नन्न मनस्सु मूर्छॆ होगुत्तिदॆ. इदन्नु इल्लिये निल्लिसु. संज्ञॆगळन्नु पडॆद नंतर पुनः केळुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुह्यते मे मनस्तात कथा तावन्निवार्यताम्।  
@@ -1102,6 +1262,11 @@ Even in great distress, O Sanjaya, an illustrious person should do this, viz., p
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तात! इस समय मेरा मन मोहित हो रहा है; अतः तुम यह कथा बंद करो! संजय! फिर होशमें आनेपर तुमसे यह समाचार पूछूँगा॥४४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि द्रोणाभिषेक पर्वदल्लि धृतराष्ट्रशोक ऎन्नुव ऎंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

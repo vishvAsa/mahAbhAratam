@@ -14,6 +14,11 @@ title_full = "149 हनुमान्\u200cजीके द्वारा च
 
 हनुमान्‌जीके द्वारा चारों युगोंके धर्मोंका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+हनुमंतनु भीमनिगॆ युगधर्मगळ कुरितु विवरिसिदुदु (1-39).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "149 हनुमान्\u200cजीके द्वारा च
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, "Thus addressed, the powerful Bhimasena of mighty arms, affectionately, and with a cheerful heart, bowed unto his brother, Hanuman, the monkey-chief, and said in mild words, 'None is more fortunate than I am; now have I seen my elder brother.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ªÉÊ±वैशंपायननु हेळिदनु: “ई मातुगळन्नु केळिद महाबाहु प्रतापि भीमसेननु प्रीतियिंद अवनिगॆ साष्टांग प्रणाम माडि संतोषदिंद मृदुवाद मातुगळिंद तन्न अण्ण कपीश्वर हनूमंतनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“निन्नन्नु नोडिद नन्नष्टु धन्यनु इन्नु यारू इरलिक्किल्ल. निन्न दर्शनदिंद नानु तुंबा अनुग्रहीतनागिद्देनॆ मत्तु महा तृप्तियन्नु पडॆदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुग्रहो मे सुमहांस्तृप्तिश्च तव दर्शनात्।  
@@ -103,6 +118,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 It is a great favour shown unto me; and I have been well pleased with thee. Now I wish that thou mayst fulfil this desire of mine. I desire to behold. O hero, that incomparable form of thine, which thou at that time hadst had, in bounding over the main, that abode of sharks and crocodiles. Thereby I shall be satisfied, and also believe in thy words.' Thus addressed, that mighty monkey said with a smile, 'That form of mine neither thou, not any one else can behold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आर्य! इंदु निनगॆ प्रियकरवाद इदन्नू कूड माडुत्तीयॆंदु बयसुत्तेनॆ. वीर! मकरालय सागरवन्नु जिगियुवाग नीनु याव रूपवन्नु धरिसिद्दॆयो आ रूपवन्नु नोडलु बयसुत्तेनॆ. हीगॆ नानु संतुष्टनागुत्तेनॆ मत्तु निन्न मातुगळन्नु नंबुत्तेनॆ.”
+
+इदन्नु केळिद आ तेजस्वि कपियु नगुत्ता हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -145,6 +167,11 @@ It is a great favour shown unto me; and I have been well pleased with thee. Now 
 At that age, the state of things was different, and doth not exist at present.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“आ रूपवन्नु नीनागली अथवा इन्न्यारे आगली नोडलिक्कागुवुदिल्ल. याकॆंदरॆ आग इद्दिद्द कालावस्थॆयु बेरॆयागित्तु. अदु ईग इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तच्छक्यं त्वया द्रष्टुं रूपं नान्येन केनचित्।  
@@ -181,6 +208,13 @@ At that age, the state of things was different, and doth not exist at present.
 In the Krita age, the state of things was one; and in the Treta, another; and in the Dwapara, still another. Diminution is going on this age; and I have not that form now. The ground, rivers, plants, and rocks, and siddhas, gods, and celestial sages conform to Time, in harmony with the state of things in the different yugas. Therefore, do not desire to see my former shape, O perpetuator of the Kuru race. I am conforming to the tendency of the age.
 
 Verily, Time is irresistible' Bhimasena said, 'Tell me of the duration of the different yugas, and of the different manners and customs and of virtue, pleasure and profit, and of acts, and energy, and of life and death in the different yugas.' Thereupon Hanuman said, 'O child, that yuga is called Krita when the one eternal religion was extant.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृतयुगवु त्रेतायुगक्किंत बेरॆ मत्तु अदक्किंतलू बेरॆ द्वापरयुग. इदु क्षीणिसुत्तिरुव काल. ईग ननगॆ आ रूपविल्ल. भूमि, नदिगळू, पर्वतगळु, शिखरगळु, सिद्धरु, देवतॆगळु मत्तु महर्षिगळु कालक्कॆ तक्कंतॆ वर्तिसुत्तारॆ. युगयुगद भावदंतॆ जीविगळ शक्ति, गात्र, मत्तु प्रभावगळु क्षीणिसुत्तवॆ मत्तु पुनः वृद्धियागुत्तवॆ.
+
+कुरुकुलोद्वह! आदुदरिंद नन्न आ रूपवन्नु नोडुव निन्न ई बयकॆयु साकु. नानू कूड युगवन्नु अनुसरिसुत्तेनॆ. कालवन्नु अतिक्रमिसलु साध्यविल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -234,6 +268,11 @@ Verily, Time is irresistible' Bhimasena said, 'Tell me of the duration of the di
 And in that best of yugas, every one had religious perfection, and, therefore, there was no need of religious acts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमनु हेळिदनु: “युगगळ संख्यॆयन्नू मत्तु युगयुगगळल्लिरुव आचारगळन्नू, धर्म, काम मत्तु अर्थगळ भाववन्नू, गात्र, वीर्य मत्तु इरुवुदु मत्तु इल्लदिरुवुदर कुरितु हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युगसंख्यां समाचक्ष्व आचारं च युगे युगे।  
@@ -264,6 +303,11 @@ _भीमसेनने कहा—_ कपिप्रवर! आप मु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“मगू! कृत ऎंब हॆसरिन युगदल्लि सनातन धर्मविदॆ. माडबेकादुदु यावुदू इरदे ऎल्लवन्नू माडियागिरुत्तदॆयादुदरिंद आ कालवन्नु उत्तम युगवॆंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतं नाम युगं तात यत्र धर्मः सनातनः।  
@@ -292,6 +336,11 @@ _हनुमान्‌जी बोले—_ तात! सबसे पह�
 <details><summary>Ganguli</summary>
 
 And then virtue knew no deterioration; nor did people decrease. It is for this that this age is called Krita (perfect). But in time the yuga had come to be considered as an inferior one.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि धर्मवु क्षणिसुवुदिल्ल. जीविगळु क्षीणिसुवुदिल्ल. आदुदरिंद अदक्कॆ कृतयुगवॆंदु हॆसरु. कालांतरदल्लि इदु अत्यंत उत्तमवॆंदॆनिसिकॊंडितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -324,6 +373,11 @@ And then virtue knew no deterioration; nor did people decrease. It is for this t
 And, O child, in the Krita age, there were neither gods, nor demons, nor Gandharvas, nor Yakshas, nor Rakshasas, nor Nagas. And there was no buying and selling.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृतयुगदल्लि देवतॆगळु, दानवरु, गंधर्वरु, यक्षरु, राक्षसरु मत्तु नागगळु यारू इरुवुदिल्ल. मगू अल्लि क्रयविक्रयगळू इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवदानवगन्धर्वयक्षराक्षसपन्नगाः ।  
@@ -347,6 +401,11 @@ And, O child, in the Krita age, there were neither gods, nor demons, nor Gandhar
 <details><summary>Ganguli</summary>
 
 And the Sama, the Rich, and the Yajus did not exist. And there was no manual labour. And then the necessaries of life were obtained only by being thought of. And the only merit was in renouncing the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+साम, यजुर् मत्तु ऋक् गळॆंब विंगडणॆयिल्ल, मानवीय श्रमवू अल्लिल्ल. नॆनॆसिद हागॆ फलवु दॊरॆयुत्तदॆ मत्तु सन्यासवे अल्लिय धर्म.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -377,6 +436,11 @@ And the Sama, the Rich, and the Yajus did not exist. And there was no manual lab
 <details><summary>Ganguli</summary>
 
 And during that yuga, there was neither disease, nor decay of the senses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ युगसंसर्गदल्लि व्याधियिरुवुदिल्ल. इंद्रिय क्षीणवागुवुदिल्ल. असूयॆयागली, कण्णीरागली, दर्पवागली, श्रमवागली, हतोटियल्लि इट्टुकॊळ्ळुवुदागली, सोमारितनवागली, द्वेषवागली, मोसवागली, भयवागली, संतापवागली, हॊट्टॆकिच्चागली, मत्सरवागली इरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -441,6 +505,11 @@ And there was neither malice, nor pride, nor hypocrisy, nor discord, nor ill-wil
 And for this, that prime refuge of Yogis, even the Supreme Brahma, was attainable to all. And Narayana wearing a white hue was the soul of all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग परब्रह्मने योगिगळु हॊंदुव परमगति. सर्वभूतगळ आत्मनु शुक्ल नारायणनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः परमकं ब्रह्म सा गतिर्योगिनां परा।  
@@ -477,6 +546,11 @@ And for this, that prime refuge of Yogis, even the Supreme Brahma, was attainabl
 And in the Krita Yuga, the distinctive characteristics of Brahmanas, Kshatriyas, Vaisyas, and Sudras were natural and these ever stuck to their respective duties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृतयुगदल्लि ब्राह्मणरु, क्षत्रियरु, वैश्यरु मत्तु शूद्ररु लक्षणगळल्लि ऒंदे आगिरुत्तारॆ मत्तु प्रजॆगळु तम्म कर्मगळल्लि निरतरागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणाः क्षत्रिया वैश्याः शूद्राश्च कृतलक्षणाः।  
@@ -501,6 +575,11 @@ And in the Krita Yuga, the distinctive characteristics of Brahmanas, Kshatriyas,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आश्रमगळु ऒंदेसमनागिरुत्तवॆ. आचारगळु ऒंदे समनागिरुत्तवॆ. ज्ञान, बुद्धि मत्तु बलगळु ऒंदे समनागिरुत्तवॆ. मत्तु वर्णगळु ऒंदे रीतिय धर्मवन्नु अनुसरिसुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -530,6 +609,11 @@ And in the Krita Yuga, the distinctive characteristics of Brahmanas, Kshatriyas,
 <details><summary>Ganguli</summary>
 
 And then Brahma was the sole refuge, and their manners and customs were naturally adapted to the attainment of Brahma and the objects of their knowledge was the sole Brahma, and all their acts also had reference to Brahma. In this way all the orders attained merit. And one uniform Soul was the object of their meditation; and there was only one mantra (the Om), and there was one ordinance. And although of different characteristics, all of them followed a single Veda; and they had one religion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदे ऒंदु वेदवन्नु हॊंदिद्दु, विधिक्रियॆगळल्लि ऒंदे मंत्रवन्नु बळसि अवरु ऎल्लरू ऒंदे ऒंदु धर्मवन्नु ऒंदे वेदवन्नु अनुसरिसुत्तिद्दरु. ऒंदे धर्मदंतॆ नडॆदुकॊळ्ळुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -563,6 +647,11 @@ And then Brahma was the sole refuge, and their manners and customs were naturall
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कालक्कॆ सरियाद नाल्कु आश्रमगळन्नु अनुसरिसि यावुदे फलवन्नु बयसदे माडुव कर्मगळिंद परम गतियन्नु हॊंदुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चातुराश्रम्ययुक्तेन कर्मणा कालयोगिना ।  
@@ -591,6 +680,11 @@ And then Brahma was the sole refuge, and their manners and customs were naturall
 <details><summary>Ganguli</summary>
 
 And according to the divisions of time, they led the four modes of life, without aiming at any object, and so they attained emancipation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृतयुगदल्लि आत्मयोगदिंदॊडगूडिद इदे धर्मवन्नु नाल्कू वर्णदवरु नाल्कू पादगळल्लि शाश्वतवागि अनुसरिसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -631,6 +725,11 @@ The religion consisting in the identification of self with Brahma indicates the 
 and they attain it through acts and gifts. And they never deviate from virtue. And they are devoted to asceticism and to the bestowal of gifts. And the four orders adhere to their respective duties; and perform rites. Such are the men of the Treta Yuga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+त्रिगुणगळन्नु वर्जिसिद इदर हॆसरु कृतयुग. ईग यागगळु कंडुबरुव त्रेतायुगद कुरितु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् कृतयुगं नाम त्रैगुण्यपरिवर्जितम्  
@@ -659,6 +758,11 @@ and they attain it through acts and gifts. And they never deviate from virtue. A
 <details><summary>Ganguli</summary>
 
 In the Dwapara Yuga, religion decreaseth by one half. And Narayana weareth a yellow hue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मवु ऒंदु पाद कडिमॆयागुत्तदॆ. मत्तु अच्युत नारायणनु कॆंपुबण्णदवनागुत्तानॆ. मनुष्यरु सत्यव्रतरागिद्दु धर्मकार्यगळल्लि निरतरागिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -691,6 +795,11 @@ In the Dwapara Yuga, religion decreaseth by one half. And Narayana weareth a yel
 And the Veda becometh divided into four parts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+त्रेतायुगदल्लि यज्ञगळु मत्तु धर्मद विविध कार्यगळु नडॆयुत्तवॆ. भावसंकल्पदिंद फलवन्नु नीडुव दानादि क्रियॆगळु नडॆयुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो यज्ञाः प्रवर्तन्ते धर्माश्च विविधाः क्रियाः।  
@@ -721,6 +830,11 @@ And the Veda becometh divided into four parts.
 And then some men retain (the knowledge of) the four Vedas, and some of three Vedas, and some of one Veda, while others do not know even the Richs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+त्रेतायुगदल्लि धर्म, तपस्सु, मत्तु दानगळल्लि निरतरागिद्दु स्वधर्मदल्लिये इद्दुकॊंडु क्रियावंतरागि धर्मदिंद विचलितरागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रचलन्ति न वै धर्मात् तपोदानपरायणाः।  
@@ -740,6 +854,11 @@ And then some men retain (the knowledge of) the four Vedas, and some of three Ve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्वापरयुगदल्लि धर्मवु अर्धभागदल्लि मात्र नडॆयुत्तदॆ. विष्णुवु हळदिबण्णवन्नु हॊंदुत्तानॆ मत्तु वेदगळू कूड नाल्कु भागगळागि विभजिसल्पडुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -765,6 +884,11 @@ And then some men retain (the knowledge of) the four Vedas, and some of three Ve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु नाल्कू वेदगळन्नू तिळिदिरुत्तारॆ, मत्तॆ कॆलवरु मूरु अथवा ऎरडु अथवा ऒंदन्ने तिळिदुकॊंडिरुत्तारॆ. इन्नुळिदवरिगॆ वेदगळे तिळिदिरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -796,6 +920,11 @@ And then some men retain (the knowledge of) the four Vedas, and some of three Ve
 And on the Shastras becoming thus divided, acts become multiplied.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति शास्त्रगळु भिन्नवागि बहळ रीतिय क्रियॆगळु नडॆयुत्तवॆ. तपोदानप्रवृत्तराद प्रजॆगळु राजस भाववन्नु तळॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं शास्त्रेषु भिन्नेषु बहुधा नीयते क्रिया।  
@@ -815,6 +944,11 @@ And on the Shastras becoming thus divided, acts become multiplied.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदे वेदवन्नु अरितिल्लवादुदरिंद वेदगळु बहळागि विंगडणॆगॊळ्ळुत्तवॆ. सत्यवु ऒंदे आगिल्लदिदुरिंद कॆलवरु मात्र सत्यदल्लि नॆलॆसिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -850,6 +984,11 @@ And on the Shastras becoming thus divided, acts become multiplied.
 <details><summary>Ganguli</summary>
 
 And largely influenced by passion, people engage in asceticism and gifts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्यदिंद प्रचलितरादवरिगॆ बहळष्टु व्याधिगळु उंटागुत्तवॆ. विधिय कारणदिंद काम मत्तु उपद्रवगळु उंटागुत्तवॆ. इदरिंदागि कॆलवु मानवरु तुंबा कठिण तपस्सिनल्लि निरतरागिरुत्तारॆ मत्तु इन्नुळिदवरु आसॆगळिंद प्रचोदितरागि स्वर्गवन्नु बयसि यज्ञ-यागादिगळन्नु कैगॊळ्ळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -905,6 +1044,11 @@ And from their incapacity to study the entire Veda, it becomes divided into seve
 <details><summary>Ganguli</summary>
 
 On the coming of the Dwapara Yuga, men become degenerate, in consequence of impiety.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्वापरयुगदल्लि हीगॆ अधर्मदिंद प्रजॆगळु क्षीणिसुत्तारॆ. कौंतेय! कलियुगदल्लि धर्मवु ऒंदे कालिन मेलॆ निंतिरुत्तदॆ. ई तामस युगवु बंदाग केशव नारायणनु कप्पुबण्णदवनागुत्तानॆ. वेदाचारगळू धर्म यज्ञगळू अळिदुहोगुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -968,6 +1112,11 @@ O son of Kunti, in the Kali Yuga a quarter only of virtue abideth.
 And in the beginning of this iron age, Narayana weareth a black hue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बॆळॆगळु नाशवागुत्तवॆ. व्याधिगळु, सोमारितन, मत्तु क्रोधादि दोषगळु, उपद्रवगळु नडॆयुत्तवॆ. रोग व्याधिगळु इरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईतयो व्याधयस्तन्द्री दोषाः क्रोधादयस्तथा।  
@@ -993,6 +1142,11 @@ And in the beginning of this iron age, Narayana weareth a black hue.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदन्नु अनुसरिसि बरुव युगगळल्लि प्रतिबारियू धर्मवु क्षीणवागुत्तदॆ. धर्मवु क्षीणवागुत्तिद्दंतॆ जनरू क्षीणरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युगेष्वावर्तमानेषु धर्मो व्यावर्तते पुनः।  
@@ -1017,6 +1171,11 @@ And in the beginning of this iron age, Narayana weareth a black hue.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनरु क्षीणरागुत्तिद्दंतॆ प्रपंचवन्नु विकसनदत्त तॆगॆदुकॊंडु होगुव शक्तिगळु क्षीणवागुत्तवॆ. ई युगक्षयदिंदागि धर्मगळु प्रार्थनॆगळागि विकारगॊळ्ळुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1050,6 +1209,11 @@ And the Vedas and the institutes, and virtue, and sacrifices, and religious obse
 And (then) reign iti, and disease, and lassitude, and anger and other deformities, and natural calamities, and anguish, and fear of scarcity. And as the yugas wane, virtue dwindles. And as virtue dwindles away, creatures degenerate. And as creatures degenerate, their natures undergo deterioration. And the religious acts performed at the waning of the yugas, produce contrary effects. And even those that live for several yugas, conform to these changes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई कलियुग ऎन्नुवुदु स्वल्पवे समयदल्लि बरुत्तदॆ. चिरंजीविगळु ई युगगळु बदलाद हागॆल्ल तावू बदलागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् कलियुगं नाम अचिराद् यत् प्रवर्तते।  
@@ -1078,6 +1242,11 @@ And (then) reign iti, and disease, and lassitude, and anger and other deformitie
 <details><summary>Ganguli</summary>
 
 O represser of foes, as regards thy curiosity to know me, I say this,--Why should a wise person be eager to know a superfluous matter?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! नन्नन्नु सरियागि तिळिदुकॊळ्ळुव निन्न ई कुतूहलवु तिळिदुकॊंडिरुव मनुष्यनु अनर्थवागिरुवुदरल्लि एकॆ आसक्तियन्नु तोरिसुत्तानॆ ऎन्नुवंतिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1110,6 +1279,11 @@ O represser of foes, as regards thy curiosity to know me, I say this,--Why shoul
 (Thus), O long-armed one, have I narrated in full what thou hadst asked me regarding the characteristics of the different yugas. Good happen to thee! Do thou return.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु नन्नल्लि केळिदुदॆल्लवन्नू युगसंख्यॆगळन्नू नानु निनगॆ हेळिद्देनॆ. महाबाहो! निनगॆ मंगळवागलि. ईग हॊरटु होगु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते सर्वमाख्यातं यन्मां त्वं परिपृच्छसि।  
@@ -1119,6 +1293,11 @@ O represser of foes, as regards thy curiosity to know me, I say this,--Why shoul
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाबाहो! तुमने युगोंकी संख्याके विषयमें मुझसे जो प्रश्न किया है, उसके उत्तरमें मैंने यह सब बातें बतायी हैं। तुम्हारा कल्याण हो, अब तुम लौट जाओ॥४०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि हनुमद्भीमसंवादवॆंब नूरानल्वत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

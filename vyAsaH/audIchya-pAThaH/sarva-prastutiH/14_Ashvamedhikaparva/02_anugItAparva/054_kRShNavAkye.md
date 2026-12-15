@@ -14,6 +14,11 @@ title_full = "054 भगवान् श्रीकृष्णका उत्
 
 भगवान् श्रीकृष्णका उत्तंकसे अध्यात्मतत्त्वका वर्णन करना तथा दुर्योधनके अपराधको कौरवोंके विनाशका कारण बतलाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु उत्तंकनिगॆ आध्यात्मतत्त्वगळन्नु भोदिसुत्ता “मनुष्य योनियल्लि अवतरिसिरुव नानु मनुष्यनंतॆये नडॆदुकॊंडु दीननागि पांडवरॊडनॆ संधिमाडिकॊळ्ळुवंतॆ कौरवरन्नु प्रार्थिसिदॆनु. आदरॆ मोहग्रस्तरागिद्द अवरु नन्न हितवचनगळन्नु स्वीकरिसलिल्ल” ऎंदु हेळिदुदु (1-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "054 भगवान् श्रीकृष्णका उत्
 <details><summary>Ganguli</summary>
 
 "Utanka said, 'Do thou, O Kesava, tell me that faultless Adhyatma. Having heard thy discourse I shall ordain what is for thy good or denounce a curse to thee, O Janarddana.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तंकनु हेळिदनु: “केशव! जनार्दन! अनिंदित आध्यात्मतत्त्ववन्नु हेळु. अदन्नु केळि निन्न श्रेयस्सिगॆ आशीर्वादवन्नादरू माडुत्तेनॆ अथवा शापवन्नादरू कॊडुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _उत्तंकने कहा—_ केशव! जनार्दन! त
 "Vasudeva said, 'Know that the three qualities of Darkness and Passion and Goodness exist, depending on me as their refuge. So also, O regenerate one, know that the Rudras and the Vasus have sprung from me. In me are all creatures, and in all creatures do I exist; know this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “द्विज! तम, रज मत्तु सत्त्वगुणगळु नन्नन्ने आश्रयिसिद नन्न भावगळु. हागॆये रुद्ररु मत्तु वसुगळू नन्निंदले आविर्भविसिदरु ऎन्नुवुदन्नु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमो रजश्च सत्त्वं च विद्धि भावान् मदाश्रयान्।  
@@ -101,6 +116,11 @@ _श्रीकृष्णने कहा—_ ब्रह्मर्षे!
 Let no doubt arise in thy mind respecting this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्नल्लि सर्व भूतगळू मत्तु सर्वभूतगळल्लि नानू नॆलॆगॊंडिद्देवॆ ऎन्नुवुदन्नु तिळि. अदरल्लि संशय बेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयि सर्वाणि भूतानि सर्वभूतेषु चाप्यहम्।  
@@ -124,6 +144,11 @@ Let no doubt arise in thy mind respecting this.
 <details><summary>Ganguli</summary>
 
 So also, O regenerate one, know that all the tribes of the Daityas, all the Yakshas, Gandharvas, Rakshasas, Nagas. Apsaras, have sprung from me. Whatever has been called existent and non-existent, whatever is manifest and not-manifest, whatever is destructible and indestructible, all have me for their soul. Those fourfold courses of duty which, O ascetic, are known to attach to the (four) modes of life, and all the Vedic duties, have me for their soul. Whatever is non-existent, whatever is existent and non-existent, and whatever transcends that which is existent and non-existent,--all these which constitute the universe--are from me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विज! हागॆये सर्व दैत्यगणगळू, यक्ष-राक्षस-पन्नग गणगळू, गंधर्व-अप्सरॆयरू नन्निंदले हुट्टिदवॆंदु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -151,6 +176,11 @@ So also, O regenerate one, know that all the tribes of the Daityas, all the Yaks
 There is nothing higher (or beyond) me who am the eternal god of gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्-असत्, अव्यक्त-व्यक्त मत्तु अक्षर-क्षर ऎंदु यावुदन्नु करॆयुवरो अवॆल्लवू नन्नदे स्वरूपगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदसच्चैव यत् प्राहुरव्यक्तं व्यक्तमेव च।  
@@ -176,6 +206,11 @@ There is nothing higher (or beyond) me who am the eternal god of gods.
 O perpetuator of Bhrigu's race, know that all the Vedas beginning with (the original syllable) Om are identical with me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नाल्कु आश्रमगळ धर्मगळू दैवकर्मगळू ऎल्लवू नन्न स्वरूपवे ऎन्नुवुदन्नु तिळिदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये चाश्रमेषु वै धर्माश्चतुर्धा विदिता मुने।  
@@ -195,6 +230,11 @@ O perpetuator of Bhrigu's race, know that all the Vedas beginning with (the orig
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अव्यक्त मत्तु व्यक्ताव्यक्त, इवुगळ आचॆयिरुव विश्ववू देवदेवनाद सनातननाद नन्न हॊरतिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -228,6 +268,11 @@ O perpetuator of Bhrigu's race, know that all the Vedas beginning with (the orig
 Know, O son of Bhrigu's race, that I am the sacrificial stake; I am the Soma (drunk in sacrifices); I am the Charu (cooked in sacrifices for being offered to the deities); I am the Homa (that is performed); I am those acts which sacrificers perform for gratifying the deities; I am even the pourer of the sacrificial libation: and I am the Havi or libation that is poured. I am the Adharyu. I am the Kalpaka; and I am the highly sanctified sacrificial Havi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगूद्वह! भृगुनंदन! ॐकारदिंद प्रारंभवागुव वेदगळू नानॆंदु तिळि. यज्ञदल्लिय यूप, सोम, मत्तु हागॆये देवतॆगळिगॆ तृप्तियन्नुंटु माडुव होतार, हव्य, अध्वर्यु, कल्पक, मत्तु परमसंस्कृत हविस्सु ऎल्लवू नन्न स्वरूपगळे आगिवॆ ऎन्नुवुदन्नु तिळिदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ओङ्कारप्रमुखान् वेदान् विद्धि मां त्वं भृगूद्वह।  
@@ -256,6 +301,13 @@ Know, O son of Bhrigu's race, that I am the sacrificial stake; I am the Soma (dr
 <details><summary>Ganguli</summary>
 
 It is me whom the Udgatri, in the great sacrifice, hymns by the sound of his songs. In all rites of expiation, O Brahmana, the utterers of auspicious Mantras and benedictions fraught with peace hymn my praises who am the artificer, O foremost of regenerate ones, of the universe. Know, O best of regenerate person, that Dharma is my eldest-born offspring, sprung from my mind, O learned Brahmana, whose essence is compassion for all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाध्वरगळल्लि उद्गातरु गीतघोषगळिंद नन्नन्ने स्तुतिसुत्तारॆ. ब्रह्मन्! प्रायश्चित्त कर्मगळल्लि शांतिमंगलवाचक द्विजसत्तमरु सततवागि विश्वकर्मनाद नन्नन्ने स्तुतिसुत्तारॆ.
+
+द्विजसत्तम! विप्र! सर्वभूतदयात्मकनाद धर्मनु नन्न प्रीतिय हिरिय मानसपुत्रनॆंदु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -296,6 +348,11 @@ It is me whom the Udgatri, in the great sacrifice, hymns by the sound of his son
 Constantly transforming myself, I take birth in diverse wombs, O best of men, for upholding that son of mine, with the aid of men now existing in or departed from the world. Indeed, I do this for protecting Righteousness and for establishing it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! भार्गव! निवृत्तधर्मदल्लि नडॆदुकॊळ्ळुव मनुष्यरॊंदिगॆ नानिरुत्तेनॆ. धर्मसंरक्षणॆगोस्कर मत्तु धर्मसंस्थापनॆगोस्कर नानु मूरु लोकगळल्लियू बहुविधद योनिगळल्लि अवतरिसि, आया योनिगळिगॆ अनुरूपवाद रूप-वेष-व्यवहारगळिंद कूडिरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राहं वर्तमानैश्च निवृत्तैश्चैव मानवैः ॥ १२ ॥  
@@ -331,6 +388,11 @@ Constantly transforming myself, I take birth in diverse wombs, O best of men, fo
 In those forms that I assume for the purpose, I am known, O son of Bhrigu's race, in the three worlds as Vishnu and Brahman and Sakra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु विष्णु. नानु ब्रह्म. इंद्रनू नन्निंदले हुट्टिद्दानॆ. सकल भूतग्रामगळ उत्पत्ति-विनाशगळिगॆ नाने कारणनागिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं विष्णुरहं ब्रह्मा शक्रोऽथ प्रभवाप्ययः ॥ १४ ॥  
@@ -361,6 +423,11 @@ In those forms that I assume for the purpose, I am known, O son of Bhrigu's race
 <details><summary>Ganguli</summary>
 
 I am the origin and I am the destruction of all things. I am the creator of all existent objects and I am their destroyer. Knowing no change myself, I am the destroyer of all those creatures that live in sinfulness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अधर्मदल्लि नडॆदुकॊळ्ळुव ऎल्लरन्नू नाने शिक्षिसुत्तेनॆ. प्रजॆगळ हितवन्ने बयसि ऒंदाद मेलॊंदु बरुत्तिरुव युगगळल्लि नानु आया योनिगळन्नु प्रवेशिसि धर्मद सेतुवॆगळन्नु कट्टुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -397,6 +464,11 @@ I am the origin and I am the destruction of all things. I am the creator of all 
 In every Yuga I have to repair the causeway of Righteousness, entering into diverse kinds of wombs from desire of doing good to my creatures. When, O son of Bhrigu's race, I live in the order of the deities, I then verily act in every respect as a deity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुनंदन! नानु देवयोनियल्लि अवतरिसिदाग ऎल्लदरल्लियू देवतॆयंतॆये वर्तिसुत्तेनॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा त्वहं देवयोनौ वर्तामि भृगुनन्दन।  
@@ -422,6 +494,11 @@ In every Yuga I have to repair the causeway of Righteousness, entering into dive
 When I live in the order of the Gandharvas, I then, O son of Bhrigu's race, act in every respect as a Gandharva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुनंदन! भार्गव! गंधर्वयोनियल्लि जनिसिदाग नानु ऎल्लदरल्लियू गंधर्वनंतॆये वर्तिसुत्तेनॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा गन्धर्वयोनौ वा वर्तामि भृगुनन्दन।  
@@ -445,6 +522,11 @@ When I live in the order of the Gandharvas, I then, O son of Bhrigu's race, act 
 <details><summary>Ganguli</summary>
 
 When I live in the order of the Nagas, I then act as a Naga, and when I live in the order of Yakshas or that of Rakshasas, I act after the manner of that order.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नागयोनियल्लि जनिसिदाग नागदंतॆये वर्तिसुत्तेनॆ. यक्ष-राक्षस योनिगळल्लि जनिसिदागलू नानु अवरंतॆये वर्तिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -478,6 +560,11 @@ When I live in the order of the Nagas, I then act as a Naga, and when I live in 
 Born now in the order of humanity, I must act as a human being.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग मनुष्य योनियल्लि अवतरिसिरुव नानु मनुष्यनंतॆये नडॆदुकॊंडु दीननागि पांडवरॊडनॆ संधिमाडिकॊळ्ळुवंतॆ कौरवरन्नु प्रार्थिसिदॆनु. आदरॆ मोहग्रस्तरागिद्द अवरु नन्न हितवचनगळन्नु स्वीकरिसलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मानुष्ये वर्तमाने तु कृपणं याचिता मया।  
@@ -509,6 +596,11 @@ Born now in the order of humanity, I must act as a human being.
 <details><summary>Ganguli</summary>
 
 I appealed to them (the Kauravas) most piteously. But stupefied as they were and deprived of their senses, they refused to accept my words. I frightened them, filled with wrath, referring to some great fear (as the consequence of their slighting my message). But once more I showed themselves my usual (human) form.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाभयवन्नुंटुमाडियू नानु कुरुगळन्नु बॆदरिसिदॆनु. क्रुद्धनागियू कूड पुनः अवरिगॆ विषयवेनॆंदु तिळिसिदनु. आदरॆ अधर्मसंयुक्तराद मत्तु कालधर्मक्कॆ ऒळगाद अवरु धर्मयुद्धदल्लि हतरागि स्वर्गवन्नु सेरिद्दारॆ ऎन्नुवुदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -545,6 +637,19 @@ Possessed as they were of unrighteousness, and assailed by the virtue of Time, a
 [^g14_14_54_2_n1]: The first asat or non-existent refers to such objects as the horns of the hare. The second, viz., sadasat, or existent and non-existent refers to such objects as exist and meet with destruction. Sadasat param or that which transcends the existent and non-existent, refers to the unmanifest. The universe consists of these three. All this is from Vasudeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! पांडवरु लोकगळल्लि ख्यातियन्नु हॊंदिदरु. इदो नीनु केळिरुवुदक्कॆ ऎल्लवन्नू नानु निनगॆ हेळिद्देनॆ.”
+
+
+
+
+
+
+
+``
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकेषु पाण्डवाश्चैव गताः ख्यातिं द्विजोत्तम।  
@@ -554,6 +659,11 @@ Possessed as they were of unrighteousness, and assailed by the virtue of Time, a
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 द्विजश्रेष्ठ! पाण्डव अपने धर्माचरणके कारण समस्त लोकोंमें विख्यात हुए हैं। आपने जो कुछ पूछा था, उसके अनुसार मैंने यह सारा प्रसङ्ग कह सुनाया॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि उत्तंकोपाख्याने कृष्णवाक्य ऎन्नुव ऐवत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

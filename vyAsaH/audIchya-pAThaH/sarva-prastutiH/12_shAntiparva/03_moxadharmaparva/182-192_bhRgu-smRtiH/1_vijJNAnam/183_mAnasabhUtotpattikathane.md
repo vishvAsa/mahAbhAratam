@@ -14,6 +14,11 @@ title_full = "183 आकाशसे अन्य चार स्थूल भ�
 
 आकाशसे अन्य चार स्थूल भूतोंकी उत्पत्तिका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+आकाशदिंद अन्य नाल्कु स्थूलभूतगळ उत्पत्तिय वर्णनॆ (1-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "183 आकाशसे अन्य चार स्थूल भ�
 <details><summary>Ganguli</summary>
 
 "Bharadwaja said, 'Tell me, O best of Brahmanas, how the puissant Brahman residing within Meru, created these diverse kinds of objects.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरद्वाजनु हेळिदनु: “द्विजसत्तम! मेरुमध्यदल्लि स्थितनाद ब्रह्मनु विविध प्रजासृष्टियन्नु हेगॆ माडुत्तानॆ ऎन्नुवुदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -83,6 +93,13 @@ Bhṛgu said:
 "Bhrigu said, 'The great Manasa (in his form of Brahman) created the diverse kinds of objects by fiat of Will. For the protection then of all creatures, he first created water. Water is the life of all creatures, and it is water which aids their growth. If there be no water, all creatures would perish. The whole universe is pervaded by water. Earth, mountains, clouds, and all things which have form, should all be known as transformations of water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुवु हेळिदनु: “आ मानस देवनु तन्न मानसिक संकल्पदिंदले विविध प्रजॆगळन्नु सृष्टिसिदनु. अवनु भूतगळ संरक्षणॆगागि मॊट्ट मॊदलु जलवन्नु  सृष्टिसिदनु. [^bmr_12_176_176_1]
+
+[^bmr_12_176_176_1]: संरक्षणार्थं (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजाविसर्गं विविधं मानसो मनसासृजत्।  
@@ -127,6 +144,11 @@ Mānasa generated the diverse emanations through Manasa [9]. The liquid element,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदे जलवु सर्वभूतगळ प्राणवु. अदरिंदले प्रजॆगळ वृद्धियागुत्तदॆ. जलविल्लदे इद्दरॆ नाशवागुत्तवॆ. अदरिंदले ई ऎल्लवू आवृतवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् प्राणः सर्वभूतानां वर्धन्ते येन च प्रजाः।  
@@ -164,6 +186,11 @@ It is the metabolism of all living beings; they grow and reproduce due to it. If
 They have all been produced by the solidification of that element.'
 
 Bharadwaja said, 'How did water spring? How Fire and Wind?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथ्वि, पर्वत, मेघगळु, मत्तु अन्य याव मूर्तिवंत वस्तुगळिवॆयो आ ऎल्लवू जलमय ऎंदु तिळियबेकु. एकॆंदरॆ जलवे अवॆल्लवन्नू स्थिरवागिरिसिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -214,6 +241,11 @@ Bharadvāja spoke:
 How also was the earth created? I have great doubts on these points.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरद्वाजनु हेळिदनु: “जलद उत्पत्तियु हेगायितु? आग्नि मत्तु वायुगळ उत्पन्नवु हेगायितु? पृथ्विय सृष्टियु हेगायितु? इवुगळ कुरितु नन्नल्लि महा संशयविदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं सलिलमुत्पन्नं कथं चैवाग्निमारुतौ।  
@@ -261,6 +293,11 @@ Bhṛgu said:
 "Bhrigu said, 'O regenerate one, in very ancient times called the Brahma-kalpa, the high-souled Rishis of the regenerate order, when they assembled together, felt this very doubt about the creation of the universe. Re-straining speech, they remained immovable, engaged in (ascetic) contemplation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुवु हेळिदनु: “हिंदॆ ब्रह्मकल्पदल्लि ब्रह्मर्षिगळ समागमवागित्तु. आ महात्मरल्लि लोकसृष्टिय विषयदल्लि संदेहवु उत्पन्नवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मकल्पे पुरा ब्रह्मन् ब्रह्मर्षीणां समागमे।  
@@ -298,6 +335,11 @@ the great ones developed this same question regarding the origin of the universe
 <details><summary>Ganguli</summary>
 
 Having given up all food, they subsisted upon air alone, and remained thus for a thousand celestial years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ द्विजरु आहारगळन्नु त्यजिसि गाळियन्ने सेविसुत्ता नूरु दिव्यवर्षगळ काल ध्यानासक्तरागि मौनवन्नाश्रयिसि निश्चलरागि निंतुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -343,6 +385,11 @@ These twice-born ones remained silent and unmoved in contemplation [on this prob
 At the end of that period, certain words as sacred as those of the Vedas simultaneously reached the ears of all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ध्यानासक्तरागिद्द अवरॆल्लर किविगळल्लि ब्रह्ममयी वाणियु केळिबंदितु. आकाशदल्लि दिव्य सरस्वतियु प्रकटवागि हीगॆ हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां ब्रह्ममयी वाणी सर्वेषां श्रोत्रमागमत्।  
@@ -385,6 +432,11 @@ Thereafter, [the below] Dharma-filled words reached the ears of all of them. Ind
 Indeed, this celestial voice was heard in the firmament to say, 'Formerly there was only infinite Space, perfectly motionless and immovable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पूर्वकालदल्लि अनंत आकाशवु पर्वतदंतॆ निश्चलवागित्तु. अदरल्लि चंद्र, सूर्य, वायु यारू काणुत्तिरलिल्ल. ऎल्लवू निद्रिसुत्तिद्दंतॆ तोरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा स्तिमितमाकाशमनन्तमचलोपमम् ।  
@@ -425,6 +477,11 @@ In the beginning there was only the motionless and immovable space. Without bodi
 Without sun, moon, stars, and wind, it seemed to be asleep. Then water sprang into existence like something darker within darkness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अंधकारदिंद इन्नॊंदु अंधकारवु प्रकटगॊंडंतॆ आकाशदिंद जलवु उत्पन्नवायितु. आ जलप्रवाहदिंद वायुवु मेलॆद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सलिलमुत्पन्नं तमसीवापरं तमः।  
@@ -457,6 +514,11 @@ Then the liquid element emerged, like something denser than the existing emptine
 Then from the pressure of water arose wind. As an empty vessel without a hole appears at first to be without any sound, but when filled with water, air appears and makes a great noise, even so when infinite Space was filled with water, the wind arose with a great noise, penetrating through the water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रंध्रविल्लद पात्रॆयु हेगॆ निःशब्दवागिरुवंतॆ तोरुत्तदॆयो मत्तु अदरल्लि नीरन्नु तुंबिसुवाग हेगॆ वायुवु शब्दमाडुत्तदॆयो हागॆ नीरिन प्रवाहदिंद वायुवु चलिसतॊडगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा भाजनमच्छिद्रं निःशब्दमिव लक्ष्यते।  
@@ -483,6 +545,11 @@ Like a vessel without a fissure the universe was without sound. But when filled 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आकाशद कॊनॆयवरॆगू निरंतरवागि, स्वल्पवू जागविल्लदे नीरे तुंबिकॊंडित्तु. आग आ एकार्णव जलप्रदेशवन्नु भेदिसि अति दॊड्ड शब्ददॊंदिगॆ वायुवु प्रकटगॊंडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -516,6 +583,11 @@ Thus the space permeated throughout by the liquid element, and from it [liquid e
 That wind, thus generated by the pressure of the ocean of water, still moveth. Coming into (unobstructed) Space, its motion is never stopped.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ समुद्रद जलसमुदायदिंद प्रकटवाद वायुवु सर्वत्र संचरिसतॊडगितु मत्तु आकाशदल्लि ऎल्लि तलुपिदरू अदु शांतवागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एष चरते वायुरर्णवोत्पीडसम्भवः।  
@@ -546,6 +618,11 @@ The gas thus by the pressure of the waves in water keeps moving. In the midst of
 <details><summary>Ganguli</summary>
 
 Then in consequence of the friction of wind and water, fire possessed of great might and blazing energy, sprang into existence, with flames directed upwards.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वायु मत्तु जलद आ संघर्षदिंद अत्यंत तेजोमय महाबली अग्निदेवन उत्पन्नवायितु. अवन ज्वालॆगळु मेल्मुखवागिद्दवु. आ अग्नियु आकाशद ऎल्ल अंधकारवन्नू नाशगॊळिसि प्रकटवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -586,6 +663,11 @@ Where the gas encountered the liquid element, there was friction and this gave r
 That fire dispelled the darkness that had covered Space. Assisted by the wind, fire drew Space and Water together. Indeed, combining with the wind, fire became solidified. While failing from the sky, the liquid portion of fire solidified again and became what is known as the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वायुविन संयोगवन्नु पडॆदुकॊंडु अग्नियु जलवन्नु आकाशक्कॆ बीसतॊडगितु. अनंतर अदे जल, अग्नि मत्तु वायुगळ संयोगदिंद घनीभूतवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निः पवनसंयुक्तः खं समाक्षिपते जलम्।  
@@ -612,6 +694,11 @@ The heat acting on the gaseous element spread the liquid element into space. Thr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदर आ तेववु आकाशदल्लि बिद्दाग अदे घनीभूतवागि पृथ्विय रूपदल्लि बदलायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -659,6 +746,11 @@ The earth or land, in which everything is born, is the origin of all kinds of ta
 [^g12_12_183_4_n1]: The Rishis supposed that the pouring of water created the air instead only of displaying it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई पृथ्वियन्ने संपूर्ण रस, गंध, स्नेह मत्तु प्राणिगळ कारणवॆंदु तिळियबेकु. इदरिंदले ऎल्लवुगळ उत्पत्तियायितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रसानां सर्वगन्धानां स्नेहानां प्राणिनां तथा।  
@@ -673,6 +765,11 @@ The earth or land, in which everything is born, is the origin of all kinds of ta
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
 This solid element as the earth is known to be the source from which all liquids, substances, smells and living beings originated. ॥ 
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि भृगुभरद्वाजसंवादे मानसभूतोत्पत्तिकथन ऎन्नुव नूराऎप्पत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

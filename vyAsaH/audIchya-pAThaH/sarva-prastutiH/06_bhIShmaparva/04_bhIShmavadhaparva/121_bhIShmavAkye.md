@@ -14,6 +14,11 @@ title_full = "121 अर्जुनका दिव्य जल प्रक�
 
 अर्जुनका दिव्य जल प्रकट करके भीष्मजीकी प्यास बुझाना तथा भीष्मजीका अर्जुनकी प्रशंसा करते हुए दुर्योधनको संधिके लिये समझाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननु गांगेयनिगॆ पानीयवन्नित्तिदुदु (1-35). दुर्योधननिगॆ भीष्मन उपदेश (36-51).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "121 अर्जुनका दिव्य जल प्रक�
 <details><summary>Ganguli</summary>
 
 "Sanjaya said,--'After the night had passed away, O monarch, all the kings, the Pandavas and the Dhartarashtras, repaired to the grandsire, Those Kshatriyas then saluted that bull of their order, that foremost one among the Kurus, that hero lying on a hero's bed, and stood in his presence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “महाराज! रात्रियु कळॆयलु सर्व पार्थिवरू, पांडव-धार्तराष्ट्ररु पितामहनल्लिगॆ आगमिसिदरु.
+
+आ वीरशयनदल्लि मलगिद्द वीर क्षत्रियर्षभ कुरुसत्तमनन्नु अभिवादिसलु क्षत्रियरु उपस्थितरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +74,11 @@ _संजय कहते हैं—_ महाराज! जब रात �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कन्यॆयरु चंदन-चूर्ण-लाज-मालॆगळॆल्लवन्नु तंदु, स्त्रीयरु, बालरु, वृद्धरु, अनेक प्रेक्षक जनरू उदयिसुत्तिरुव सूर्यन बळि भूतगळु सागुवंतॆ शांतनवन बळि बंदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -119,6 +136,11 @@ Maidens by thousands, having repaired to that place, gently showered over Santan
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वाद्यगाररु, वर्तकरु, वेश्यॆयरु, नटनर्तकरु, शिल्पिगळु वृद्ध कुरुपितामहनल्लिगॆ बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तूर्याणि शतसंख्यानि तथैव नटनर्तकाः।  
@@ -144,6 +166,11 @@ Maidens by thousands, having repaired to that place, gently showered over Santan
 <details><summary>Ganguli</summary>
 
 And trumpets by hundreds and thousands, and actors, and mimes, and skilled mechanics also came to the aged Kuru grandsire. And ceasing to fight, putting aside their coats of mail, and lying aside their weapons, the Kurus and the Pandavas, united together, came to the invincible Devavrata, that chastiser of foes. And they were assembled together as in days of old, and cheerfully addressed one another according to their respective ages.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरवपांडवरु इब्बरू युद्धवन्नु निल्लिसि, सन्नाहगळन्नु कळचि, आयुधगळन्नु बदिगिट्टु ऒट्टिगे यथापूर्ववागि वयस्सिगॆ तक्कंतॆ अन्योन्यरिगॆ प्रीति तोरिसि आ दुराधर्ष, अरिंदम देवव्रतन बळि कुळितुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -181,6 +208,11 @@ And trumpets by hundreds and thousands, and actors, and mimes, and skilled mecha
 And that conclave full of Bharata kings by hundreds and adorned with Bhishma, looked beautiful and blazing like a conclave of the gods in heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नूरारु पार्थिवरिंद कूडिद भीष्मनिंद शोभितवाद आ भारती समितियु दिवियल्लिन आदित्यमंडलदंतॆ बॆळगि शोभिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा पार्थिवशताकीर्णा समितिर्भीष्मशोभिता ।  
@@ -204,6 +236,11 @@ And that conclave full of Bharata kings by hundreds and adorned with Bhishma, lo
 <details><summary>Ganguli</summary>
 
 And that conclave of kings engaged in honouring the son of Ganga looked as beautiful as a conclave of the celestials engaged in adorning their Lord, viz., the Grandsire (Brahman).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितामहनन्नु  उपासिसुत्तिद्द आ नृपरु देवेश पितामहनन्नु उपासिसुव देवतॆगळंतॆ शोभिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -231,6 +268,13 @@ And that conclave of kings engaged in honouring the son of Ganga looked as beaut
 <details><summary>Ganguli</summary>
 
 Bhishma, however, O bull of Bharata's race, suppressing his agonies with fortitude though burning with the arrows (still sticking to his body), was sighing like a snake. His body burning with these arrows, and himself nearly deprived of his senses in consequence of his weapon-wounds, Bhishma cast his eyes on those kings and asked for water.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! भीष्मनादरो धैर्यदिंद वेदनॆगळन्नु निग्रहिसिकॊंडु, शरगळिंद अभितप्तनागि, अष्टॊंदु संतोषविल्लदे हेळिदनु:
+
+“शरगळिंद गायगॊंडु नन्न देहवु सुडुत्तिदॆ. शरगळ संतापदिंद मूर्छितनागिद्देनॆ. पानीयवन्नु बयसुत्तिद्देनॆ” ऎंदु आ राजरिगॆ हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -268,6 +312,11 @@ Bhishma, however, O bull of Bharata's race, suppressing his agonies with fortitu
 Then those Kshatriyas, O king, brought thither excellent viands and several vessels of cold water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजन्! अल्लिद्द क्षत्रियरु बेगने शुचिरुचियाद भक्ष्यगळन्नु शीतल सिहिनीरिन बिंदिगॆगळन्नू तरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते क्षत्रिया राजन्नुपाजह्रुः समन्ततः।  
@@ -289,6 +338,11 @@ Then those Kshatriyas, O king, brought thither excellent viands and several vess
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तंदिरुव अवुगळन्नु नोडि शांतनव भीष्मनु हेळिदनु: “अय्या! इंदु नानु मनुष्यर याव भोगगळन्नू भोगिसलु शक्यनिल्ल. मनुष्यनिंद बेरॆयागि शरशय्यगतनागिद्देनॆ. शशिसूर्यरु हिंदिरुगुवुदन्नु कायुत्ता इद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -325,6 +379,11 @@ Then those Kshatriyas, O king, brought thither excellent viands and several vess
 Beholding that water brought for him, Santanu's son said,--I cannot, O sire, now use any article of human enjoyment! I am removed from the pale of humanity. I am lying on a bed of arrows. I am staying here, expecting only the return of the Moon and the Sun! Having spoken these words and thereby rebuked those kings, O Bharata, he said,--I wish to see Arjuna!--The mighty-armed Arjuna then came there, and reverentially saluting the grandsire stood with joined hands, and said,--What shall I do?--Beholding then that son of Pandu, O monarch, thus standing before him after having offered him respectful salutations, Bhishma of righteous soul cheerfully addressed Dhananjaya, saying,--Covered all over with thy shafts, my body is burning greatly! All the vital parts of my body are in agony.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ दीन मातुगळन्नु सर्व पार्थिवरिगॆ हेळि भारत! महाबाहु धनंजयनिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा शान्तनवो निन्दन्‌ वाक्येन पार्थिवान्।  
@@ -345,6 +404,11 @@ Beholding that water brought for him, Santanu's son said,--I cannot, O sire, now
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कूडले माहाबाहुवु पितामहनिगॆ अंजलीबद्धनागि नमस्करिसि निंतु एनु माडलि? ऎंदु केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोपेत्य महाबाहुरभिवाद्य पितामहम् ।  
@@ -364,6 +428,11 @@ Beholding that water brought for him, Santanu's son said,--I cannot, O sire, now
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! कैमुगिदु मुंदॆ निंतिद्द आ पांडवनन्नु नोडि धर्मात्म भीष्मनु प्रीतनागि धनंजयनिगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -388,6 +457,11 @@ Beholding that water brought for him, Santanu's son said,--I cannot, O sire, now
 <details><summary>Ganguli</summary>
 
 My mouth is dry.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नन्न ई शरीरवु सुडुत्तिदॆ. ई महा शरगळु ऎल्लॆल्लियू नन्नन्नु चुच्चुत्तिवॆ. नन्न मर्मस्थानगळु तुंबा नोयुत्तिवॆ. नन्न बायियु ऒणगिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -422,6 +496,11 @@ Staying as I am with body afflicted with agony, give me water, O Arjuna! Thou ar
 Thou art capable of giving me water duly!--The valiant Arjuna then saying,--So be it,--mounted on his car, and striking his Gandiva with force, began to stretch it. Hearing the twang of his bow and the slap of his palms which resembled the roar of the thunder, the troops and the kings were all inspired with fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुन! शरीरद आह्लादक्कागि ननगॆ नीरन्नु कॊडु. महेष्वास! यथाविधियागि नीरन्नु कॊडलु नीने शक्त.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदनार्तशरीरस्य प्रयच्छापो ममार्जुन ।  
@@ -448,6 +527,11 @@ Thou art capable of giving me water duly!--The valiant Arjuna then saying,--So b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये आगलॆंदु वीर्यवान् अर्जुननु रथवन्नेरि गांडीववन्नु बलवन्नुपयोगिसि हॆदॆयेरिसि ठेंकरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनस्तु तथेत्युक्त्वा रथमारुह्य वीर्यवान्।  
@@ -467,6 +551,11 @@ Thou art capable of giving me water duly!--The valiant Arjuna then saying,--So b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सिडिलिन ध्वनियंतिद्द धनुस्सिन ठेंकार शब्धवन्नु केळि अल्लिद्द ऎल्ल भूतगळू ऎल्ल राजरू भयगॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -494,6 +583,11 @@ Thou art capable of giving me water duly!--The valiant Arjuna then saying,--So b
 <details><summary>Ganguli</summary>
 
 Then that foremost of car-warriors, mounted on his car, circumambulated that prostrate chief of the Bharatas, that foremost of all wielders of weapons. Aiming then a blazing arrow, after having inspired it with Mantras and identified it with the Parjanya weapon, in the very sight of the entire army, the son of Pandu, viz., Partha, pierced the Earth a little to the south of where Bhishma lay. Then there arose a jet of water that was pure, and auspicious, and cool, and that resembling the nectar itself, was of celestial scent and taste.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ रथिगळल्लि श्रेष्ठ महायश पार्थनु रथदिंदले मलगिद्द सर्वशस्त्रभृतरल्लि श्रेष्ठ भरतश्रेष्ठनिगॆ प्रदक्षिणॆ माडि, उरियुत्तिरुव शरवन्नु अभिमंत्रिसि पर्जन्यास्त्रवन्नु संयोजिसि सर्वलोकगळू नोडुत्तिरलु भीष्मन बलभागदल्लि भूमिगॆ हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -534,6 +628,13 @@ Then that foremost of car-warriors, mounted on his car, circumambulated that pro
 And with that cool jet of water Partha gratified Bhishma, that bull among the Kurus, of godlike deeds and prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग ऒडनॆये शुद्ध, मंगळ, शीतल, अमृतकल्प, दिव्य गंधरसगळिंद कूडिद नीरु बुग्गॆयंतॆ हॊरचिम्मितु.
+
+आ शीतल नीर धारॆयिंद दिव्यपराक्रमि पार्थनु कुरुऋषभ भीष्मनन्नु तृप्तिगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पपात ततो धारा वारिणो विमला शुभा ॥ २४ ॥  
@@ -569,6 +670,11 @@ And with that cool jet of water Partha gratified Bhishma, that bull among the Ku
 And at that feat of Partha who resembled Sakra himself in his acts, all those rulers of Earth were filled with great wonder.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रनंतॆये माडिद पार्थन आ कर्मदिंद अल्लिद्द वसुधाधिपरु परम विस्मितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणा तेन पार्थस्य शक्रस्येव विकुर्वतः ॥ २६ ॥  
@@ -600,6 +706,11 @@ And at that feat of Partha who resembled Sakra himself in his acts, all those ru
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बीभत्सुविन आ अतिमानुष अद्भुत कर्मवन्नु नोडि कुरुगळु शीतदिंद पीडित हसुगळंतॆ नडुगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् कर्म प्रेक्ष्य बीभत्सोरतिमानुषविक्रमम् ॥ २७ ॥  
@@ -625,6 +736,11 @@ And at that feat of Partha who resembled Sakra himself in his acts, all those ru
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विस्मयदिंद ऎल्लकडॆ नृपरु उत्तरीयगळन्नु हारिसिदरु. ऎल्लकडॆ शंख दुंदुभिगळ निर्घोषद तुमुलवुंटायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -664,6 +780,11 @@ And beholding that feat of Vibhatsu implying superhuman prowess, the Kurus tremb
 And Santanu's son, his thirst quenched, then addressed Jishnu, O monarch, and said, applauding him highly in the presence of all those kings, these words, viz.,--O thou of mighty arms, this is not wonderful in thee, O son of Kuru's race!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! शांतनवनू कूड तृप्तनागि बीभत्सुविगॆ सर्वपार्थिववीरर सन्निधियल्लि गौरविसुवंतॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तृप्तः शान्तनवश्चापि राजन् बीभत्सुमब्रवीत् ॥ २९ ॥  
@@ -695,6 +816,13 @@ And Santanu's son, his thirst quenched, then addressed Jishnu, O monarch, and sa
 <details><summary>Ganguli</summary>
 
 O thou of immeasurable effulgence, even Narada spoke of thee as an ancient Rishi! Indeed, with Vasudeva as thy ally, thou wilt achieve many mighty feats which the chief of the celestials himself with all the gods, of a certainty, will not venture to achieve!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“महाबाहो! कौरवनंदन! निन्नल्लि इदु इदॆयॆंदरॆ विचित्रवेनू अल्ल. हिंदॆ अमितद्युति ऋषियागिद्दॆ ऎंदु नारदनु हेळिद्दनु.
+
+देवतॆगळॊंदिगॆ देवेंद्रनू सह माडलागदंतह महा कार्यवन्नु वासुदेवन सहायदिंद नीनु माडुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -732,6 +860,11 @@ O thou of immeasurable effulgence, even Narada spoke of thee as an ancient Rishi
 They that have knowledge of such things know thee to be the destroyer of the whole Kshatriya race! Thou art the one bowman among the bowmen of the world! Thou art the foremost among men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! तिळिदवरु निन्नन्नु ऎल्ल क्षत्रियरिगू मृत्युस्वरूपनॆंदु हेळुत्तारॆ. धनुर्धररल्लि प्रधाननु नीनु. पृथ्वियल्लि नररल्लि प्रवर.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुस्त्वां निधनं पार्थ सर्वक्षत्रस्य तद्विदः ॥ ३२ ॥  
@@ -763,6 +896,11 @@ They that have knowledge of such things know thee to be the destroyer of the who
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जगत्तिनल्लि मनुष्यनु श्रेष्ठ. पक्षिगळल्लि गरुडनु श्रेष्ठ. जलाशयगळल्लि सागरवु श्रेष्ठ. नाल्कु पादगळिरुववुगळल्लि गोवु श्रेष्ठ. आदित्यनु तेजस्सुळ्ळवुगळल्लि श्रेष्ठ. गिरिगळल्लि हिमवतनु श्रेष्ठ. जातिगळल्लि ब्राह्मणनु श्रेष्ठ. धन्विगळल्लि नीनु श्रेष्ठ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -821,6 +959,11 @@ As human beings are, in this world, foremost of all creatures, as Garuda is the 
 Dhritarashtra's son (Duryodhana) listened not to the words repeatedly spoken by me and Vidura and Drona and Rama and Janardana and also by Sanjaya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धार्तराष्ट्रनु नानु हेळिद मातुगळन्नु, विदुर, द्रोण, राम, जनार्दन मत्तु संजयनू कूड पुनः पुनः हेळिदुदन्नु केळलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वै श्रुतं धार्तराष्ट्रेण वाक्यं  
@@ -848,6 +991,11 @@ Dhritarashtra's son (Duryodhana) listened not to the words repeatedly spoken by 
 <details><summary>Ganguli</summary>
 
 Reft of his senses, like unto an idiot, Duryodhana placed no reliance on those utterances. Past all instructions, he will certainly have to lie down for ever, overwhelmed by the might of Bhima!--Hearing these words of his, the Kuru king Duryodhana became of cheerless heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु विपरीत बुद्धियुळ्ळव. मूढनंतिद्दानॆ. नन्न मातुगळन्नु गौरविसुवुदिल्ल. शास्त्रगळन्नु मीरि नडॆयुव अवनु भीमन बलदिंद निहतनागि बहुकालद वरॆगॆ मलगुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -885,6 +1033,11 @@ Reft of his senses, like unto an idiot, Duryodhana placed no reliance on those u
 Eyeing him, Santanu's son said,--Listen, O king! Abandon thy wrath!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन आ मातुगळन्नु केळि कौरवेंद्र दुर्योधननु दीन मनस्कनादनु. अदन्नु तिळिद शांतनवनु अवन कडॆ तिरुगि हेळिदनु: “राजन्! केळु. कोपवन्नु दूरमाडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा तद्वचः कौरवेन्द्रो  
@@ -910,6 +1063,11 @@ Eyeing him, Santanu's son said,--Listen, O king! Abandon thy wrath!
 <details><summary>Ganguli</summary>
 
 Thou hast seen, O Duryodhana how the intelligent Partha created that jet of cool and nectar-scented water! There is none else in this world capable of achieving such feat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधन! धीमत पार्थनु शीतल अमृत गंधि नीरिन धारॆयन्नु हुट्टिसिदुदन्नु नीने नोडिदॆ. इदन्नु माडुववरु ई लोकदल्लि बेरॆ यारु इद्दुदू तिळिदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -939,6 +1097,11 @@ Thou hast seen, O Duryodhana how the intelligent Partha created that jet of cool
 <details><summary>Ganguli</summary>
 
 The weapons appertaining to Agni, Varuna, Soma, Vayu, and Vishnu, as also those appertaining to Indra, Pasupati, and Paramesthi, and those of Prajapati, Dhatri, Tashtri, Savitri, and Vivaswat, all these are known to Dhananjaya alone in this world of men! Krishna, the son of Devaki, also knoweth them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग्नेय, वारुण, सौम्य, वायुव्य, वैष्णव, ऐंद्र, पाशुपद, पारमेष्ठ्य, प्रजापदि, धातु, त्वष्टु, सवितु ऎल्ल दिव्यास्त्रगळू मानुषलोकदल्लॆल्ला धनंजयनिगॆ मात्र तिळिदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -972,6 +1135,13 @@ The weapons appertaining to Agni, Varuna, Soma, Vayu, and Vishnu, as also those 
 But there is none else here that knoweth them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवकीपुत्र कृष्णनन्नु बिट्टु इदु बेरॆयारिगू तिळिदिल्ल. मगू! पांडवरन्नु युद्धदल्लि गॆल्ललु ऎंदू शक्यविल्ल.
+
+राजन्! मगू यारु अमानुष कर्मगळन्नु माडिद्दानो आ महात्म, सत्त्ववत, समरदल्लि शूर, आहवशोभि, समर कौशलनॊडनॆ संधियन्नु माडिको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशक्यः पाण्डवस्तात युद्धे जेतुं कथंचन।  
@@ -999,6 +1169,11 @@ But there is none else here that knoweth them.
 This son of Pandu, O sire, is incapable of being defeated in battle by even the gods and the Asuras together. The feats of this high-souled one are superhuman. With that truthful hero, that ornament of battle, that warrior accomplished in fight, let peace, O king, be soon made! As long as the mighty-armed Krishna is not possessed by wrath, O chief of the Kurus, it is fit, O sire, that peace should be made with the heroic Parthas!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! ऎल्लियवरॆगॆ महाबाहु कृष्णनु कुरुसंसदिय स्वधीनदल्लिरुत्तानो अल्लियवरॆगॆ शूर पार्थनॊंदिगॆ संधियन्नु माडिको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावत् कृष्णो महाबाहुः स्वाधीनः कुरुसत्तम।  
@@ -1018,6 +1193,11 @@ This son of Pandu, O sire, is incapable of being defeated in battle by even the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! अर्जुनन सन्नतपर्व शरगळिंद निन्न सेनॆयु निःशेषवागि नाशवागुवुदरॊळगॆ नीनु संधियन्नु माडिको.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1050,6 +1230,11 @@ This son of Pandu, O sire, is incapable of being defeated in battle by even the 
 As long as this remnant of thy brothers is not slain, let peace, O monarch, be made!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! समरदल्लि सहोदररु मत्तु बहळष्टु नृपरु इन्नू हतशेषरागिरुवागले संधियन्नु माडिको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावत् तिष्ठन्ति समरे हतशेषाः सहोदराः।  
@@ -1073,6 +1258,11 @@ As long as this remnant of thy brothers is not slain, let peace, O monarch, be m
 <details><summary>Ganguli</summary>
 
 As long as Yudhishthira with eyes burning in wrath doth not consume thy troops in battle, let peace, O sire, be made!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! युधिष्ठिरन क्रोधदिंद उरियुव दृष्टियु निन्न सेनॆयन्नु सुडुवुदरॊळगे नीनु संधियन्नु माडिको.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1104,6 +1294,11 @@ As long as Nakula, and Sahadeva, and Bhimasena, the sons of Pandu, do not, O mon
 Make peace with the Pandavas, Let these words that are uttered to thee by me be acceptable to thee, O sinless one!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! महाराज! नकुल, सहदेव मत्तु पांडव भीमसेनरु निन्न सेनॆयन्नु संपूर्णवागि नाशगॊळिसुव मॊदलु पांडवरॊडनॆ सौभ्रातृत्ववन्नु बयसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलः सहदेवश्च भीमसेनश्च पाण्डवः।  
@@ -1129,6 +1324,11 @@ Make peace with the Pandavas, Let these words that are uttered to thee by me be 
 <details><summary>Ganguli</summary>
 
 Even this is what I regard to be beneficial both for thyself and the race (itself of Kuru)!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! नन्नॊंदिगे युद्धवु अंत्यगॊळ्ळलि. पांडवरॊंदिगॆ संधिमाडिको. अनघ! नानु हेळिद ई मातुगळन्नु नीनु इष्टपडबेकु. इदु निनगू कुलक्कू क्षेमवादुदॆंदु ननगन्निसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1161,6 +1361,11 @@ Even this is what I regard to be beneficial both for thyself and the race (itsel
 <details><summary>Ganguli</summary>
 
 Abandoning thy wrath, let peace be made with Parthas. What Phalguni hath already done is sufficient. Let friendly relations be restored with the death of Bhishma! Let this remnant (of warriors) live! Relent, O king!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! कोपवन्नु तॊरॆदु पार्थरॊंदिगॆ संधि माडिको. फल्गुनन कृतकर्मगळु पर्याप्तवागलि. भीष्मन अंत्यदॊडनॆ निम्मल्लि सौहार्दतॆयुंटागलि. उळिदवरादरू चॆन्नागिरलि. प्रसीदनागु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1203,6 +1408,11 @@ Abandoning thy wrath, let peace be made with Parthas. What Phalguni hath already
 Let half the kingdom be given to the Pandavas. Let king Yudhishthira the just, go to Indraprastha. O chief of the Kurus, do not achieve a sinful notoriety among the kings of the earth by incurring the reproach of meanness, becoming a fomentor of intestine dissensions! Let peace come to all with my death! Let these rulers of earth, cheerfully mix with one another! Let sire get back the son, let sister's son get back the maternal uncle! If from want of understanding and possessed by folly thou dost not harken to those timely words of mine thou wilt have to repent greatly!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवर अर्धराज्यवन्नु नीडु. इंद्रप्रस्थवन्नु धर्मराजनु आळलि. कौरवेंद्र! इदरिंद नीनु पार्थिवरल्लि मित्रद्रोही, पापि ऎंब कीर्तियन्नु पडॆयुवुल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्यस्यार्धं दीयतां पाण्डवाना-  
@@ -1226,6 +1436,11 @@ Let half the kingdom be given to the Pandavas. Let king Yudhishthira the just, g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न अवसानदिंद प्रजॆगळल्लि शांतियु नॆलॆसलि. पार्थिवरु प्रीतिमंतरागि तम्म तम्मल्लिगॆ हिंदिरुगलि. राजन्! तंदॆयु मगनन्नु, मावनु अळियनन्नु, अण्णनु तम्मनन्नु सेरलि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1254,6 +1469,11 @@ Let half the kingdom be given to the Pandavas. Let king Yudhishthira the just, g
 <details><summary>Ganguli</summary>
 
 What I say is true. Therefore, desist even now!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कालक्कॆ तक्कुदाद नन्न ई मातुगळन्नु नीनु केळदॆये होदरॆ मोहाविष्टनागि अबुद्धियिंद परितपिसुत्तीयॆ. भीष्मन ई अंत्यवु निम्मॆल्लरिगू अंत्यवॆनिसुत्तदॆ. सत्यवन्ने हेळुत्तिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1285,6 +1505,11 @@ What I say is true. Therefore, desist even now!
 Having, from affection, said these words unto Duryodhana in the midst of the kings, the son of the ocean-going (Ganga) became silent. Though his vital limbs were burning with the arrow-wounds, yet, prevailing over his agonies, he applied himself to yoga.
 
 "Sanjaya continued--'Having heard these beneficial and peaceful words fraught with both virtue and profit, thy son, however, accepted them not, like a dying man refusing medicine."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई मातन्नु आपगेयनु राजर मध्यदल्लि भारतनिगॆ केळिसि, शरगळिंद चुच्चल्पट्टु संतप्तवाद मर्मगळ वेदनॆयन्नु निग्रहिसिकॊंडु आत्मनन्नु योजिसि सुम्मनादनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1328,6 +1553,11 @@ Having, from affection, said these words unto Duryodhana in the midst of the kin
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _संजय कहते हैं—_ राजन्! जैसे मरणासन्न पुरुषको कोई दवा अच्छी नहीं लगती है, उसी प्रकार महात्मा भीष्मका वह धर्म और अर्थसे युक्त परम हितकर और निर्दोष वचन भी आपके पुत्रको पसंद नहीं आया॥५७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भीष्मवध पर्वदल्लि दुर्योधनंप्रतिभीष्मवाक्य ऎन्नुव नूराहदिनारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

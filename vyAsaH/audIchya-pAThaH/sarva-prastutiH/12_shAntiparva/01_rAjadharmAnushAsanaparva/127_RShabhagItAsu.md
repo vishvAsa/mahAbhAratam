@@ -14,6 +14,11 @@ title_full = "127 ऋषभका राजा सुमित्रको व�
 
 ऋषभका राजा सुमित्रको वीरद्युम्न और तनु मुनिका वृत्तान्त सुनाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ऋषभनु राजा सुमित्रनिगॆ वीरद्युम्न मत्तु तनु मुनिय वृत्तांतवन्नु हेळिदुदु (1-26). तनु मुनियु वीरद्युम्ननिगॆ आशॆय स्वरूपवन्नु परिचयिसिदुदु मत्तु ऋषभन उपदेशदिंद सुमित्रनु आशॆय्ननु त्यजिसिदुदु (27-52).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "127 ऋषभका राजा सुमित्रको व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आग आ समस्त ऋषिगळल्लिद्द ऋषिसत्तम ऋषभ ऎंब हॆसरिन विप्रर्षियु नसुगुत्ता हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -66,6 +76,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 "Bhishma said, 'Then that best of Rishis, viz., the regenerate Rishabha, sitting in the midst of all those Rishis, smiled a little and said these words: 'Formerly, O tiger among kings, while travelling among sacred places, I arrived, O lord, at the beautiful asylum of Nara and Narayana. There lies the delightful spot called Vadri, and there also is that lake in the firmament (whence the sacred Ganga takes her rise).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“प्रभो! राजशार्दूल! हिंदॆ नानु तीर्थगळल्लि संचरिसुत्ता दिव्य नरनारायणाश्रमक्कॆ होदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुराहं राजशार्दूल तीर्थान्यनुचरन् प्रभो।  
@@ -89,6 +104,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>Ganguli</summary>
 
 There the sage Aswasiras, O king, (always) reads the eternal Vedas. Having performed my ablutions in that lake and offered with due rites oblations of water unto the Pitris and the dogs, I entered the asylum.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अल्लि बदरी वृक्षविदॆ. रम्य वैहाय सरोवरवू इदॆ. अल्लि अश्वशिरनु शाश्वतवागि वेदगळन्नु पठिसुत्तिरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -124,6 +144,11 @@ There the sage Aswasiras, O king, (always) reads the eternal Vedas. Having perfo
 Within that retreat the Rishis Nara and Narayana always pass their time in true pleasure. Not far from that spot I repaired to another retreat for taking up my abode. While seated there I beheld a very tall and emaciated Rishi, clad in rags and skins, approaching towards me. Possessed of the wealth of penances, he was named Tanu. Compared, O mighty-armed one, with other men, his height seemed to be eight times greater. As regards his leanness, O royal sage, I can say that I have never beheld its like. His body, O king, was as thin as one's little finger. His neck and arms and legs and hair were all of extra-ordinary aspect. His head was proportionate to his body, and his cars and eyes also were the same.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ सरस्सिनल्लि नानु मॊदलु विधिवत्तागि पितृगळिगॆ मत्तु देवतॆगळिगॆ तर्पणगळन्नित्तु आ आश्रमवन्नु प्रवेशिसिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् सरसि कृत्वाहं विधिवत् तर्पणं पुरा।  
@@ -156,6 +181,13 @@ Within that retreat the Rishis Nara and Narayana always pass their time in true 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि नरनारायणऋषिगळन्नु संदर्शिसि नंतर हत्तिरदल्लिये इद्द इन्नॊंदु अश्रमक्कॆ उळिदुकॊळ्ळलु होदॆनु.
+
+अदे आश्रमक्कॆ नारुमडियन्नुट्टिद्द कृष्णाजिनवन्नु धरिसिद्द कृशनागियू अत्यंत ऎत्तरनागियू इद्द तनु ऎंब हॆसरिन तपोनिधियन्नु कंडॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +223,11 @@ Within that retreat the Rishis Nara and Narayana always pass their time in true 
 His speech, O best of kings, and his movements were exceedingly feeble.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! अवन शरीरवु अन्यर शरीरक्किंत ऎंटु पट्टु ऎत्तरवागित्तु. राजर्षे! अवनष्टु तॆळुवाद शरीरवन्नु नानु नोडिये इरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यैर्नरैर्महाबाहो वपुषाष्टगुणान्वितम् ।  
@@ -217,6 +254,11 @@ His speech, O best of kings, and his movements were exceedingly feeble.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अवन शरीरवु किरुबॆरळिनष्टु तॆळ्ळगागित्तु. अवन कुत्तिगॆ, बाहुगळु, पादगळु मत्तु कूदलु अद्भुतवागि तोरुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरीरमपि राजेन्द्र तस्य कानिष्ठिकासमम्।  
@@ -240,6 +282,11 @@ His speech, O best of kings, and his movements were exceedingly feeble.
 <details><summary>Ganguli</summary>
 
 Beholding that exceedingly emaciated Brahmana I became very cheerless and frightened.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! अवन तलॆ, किविगळु मत्तु कण्णुगळु कायक्कॆ अनुरूपवागिद्दवु. अवन मातु मत्तु चेष्टॆगळु सामान्यवागिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -273,6 +320,11 @@ Beholding that exceedingly emaciated Brahmana I became very cheerless and fright
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ कृश विप्रनन्नु कंडु भीतनू परम दुर्मननू आगि अव पादगळिगॆरगि कैमुगिदु अवन ऎदिरु निंतुकॊंडॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्‌वाहं तं कृश विप्रं भीतः परमदुर्मनाः।  
@@ -304,6 +356,11 @@ Beholding that exceedingly emaciated Brahmana I became very cheerless and fright
 Saluting his feet, I stood before him with joined hands. Having informed him of my name and family, and having told him also the name of my father, O bull among men, I slowly sat myself down on a seat that was indicated by him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरर्षभ! नन्न नामगोत्रगळन्नू तंदॆय हॆसरन्नू निवेदिसिकॊंडु अवनु तोरिसिद आसनदल्लि मॆल्लने कुळितुकॊंडॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवेद्य नामगोत्रे च पितरं च नरर्षभ।  
@@ -327,6 +384,11 @@ Saluting his feet, I stood before him with joined hands. Having informed him of 
 <details><summary>Ganguli</summary>
 
 Then, O monarch, that foremost of virtuous men, viz., Tanu, began to discourse in the midst of the Rishis dwelling in that asylum upon topics connected with Righteousness and Profit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! आग अल्लि ऋषिगळ मध्यदल्लि आ धर्मभृतरल्लि श्रेष्ठनु धर्मार्थसंहित कथॆगळन्नु हेळतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -354,6 +416,11 @@ Then, O monarch, that foremost of virtuous men, viz., Tanu, began to discourse i
 While engaged in discourse, a king, possessed of eyes like lotus petals and accompanied by his forces and the ladies of his household, came to that spot on a car drawn by fleet steeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु कथॆगळन्नु हेळुत्तिरुवागले ओर्व राजीवलोचन राजनु सैन्य समेतनागि तन्न अंतःपुरद स्त्रीयरॊडनॆ वेगवाद कुदुरॆगळन्नेरि अल्लिगॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्तु कथयत्येव राजा राजीवलोचनः।  
@@ -379,6 +446,11 @@ While engaged in discourse, a king, possessed of eyes like lotus petals and acco
 The name of that king was Viradyumna. Of handsome features, he was possessed of great fame. His son's name was Bhuridyumna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरण्यदल्लि कळॆदुहोगिद्द पुत्रनन्नु स्मरिसिकॊळ्ळुत्ता परम दुःखितनागिद अवनु भूरिद्युम्नन पित धीमान् महायशस्वी रघुश्रेष्ठनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्मरन् पुत्रमरण्ये वै नष्टं परमदुर्मनाः।  
@@ -399,6 +471,11 @@ The name of that king was Viradyumna. Of handsome features, he was possessed of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! “पुत्रनन्नु इल्लि काणुत्तेनॆ! इल्लि नोडुत्तेनॆ!” ऎंब आशॆयन्नित्तुकॊंडु आ पार्थिवनु ई वनदल्लॆल्ला अलॆयुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इह द्रक्ष्यामि तं पुत्रं द्रक्ष्यामीहेति पार्थिवः।  
@@ -418,6 +495,11 @@ The name of that king was Viradyumna. Of handsome features, he was possessed of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“परमधार्मिकनागिद्द अवनु ननगॆ काणलू दुर्लभवागिबिट्टनल्ल! नन्न ओर्वने पुत्रनु महारण्यदल्लि कळॆदुहोदनल्ला!” ऎंदु विलपिसुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -442,6 +524,11 @@ The name of that king was Viradyumna. Of handsome features, he was possessed of 
 <details><summary>Ganguli</summary>
 
 The child had been missing, and the sire, exceedingly cheerless, came there in course of his wanderings amid the forest in pursuit of the missing one. 'I shall find my son here!' 'I shall find my son here!' Dragged on by hope in this way, the king wandered through that forest in those days. Addressing the emaciated Rishi he said, 'Without doubt that highly virtuous son of mine is exceedingly difficult to be traced by me. Alas he was my only child. He is lost and can nowhere be found! Though incapable of being found out, my hope, however, of finding him is very great.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“दुर्लभवागिद्दरू अवनन्नु नोडले बेकॆंदु ननगॆ महा आशॆयुंटागिदॆ. आ आशॆयु नन्न शरीरवन्नु संपूर्णवागि व्यापिसिदॆ. अवनन्नु काणदिद्दरॆ मृत्युवन्ने अप्पुत्तेनॆ ऎन्नुवुदरल्लि संशयविल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -475,6 +562,11 @@ Filled with that hope (which is being constantly disappointed), I am verily on t
 "The Muni said, 'A holy and great Rishi had been insulted by thy son. He had done it through ill-luck, moved by his foolish understanding.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि भगवान् तनु मुनिवरोत्तमनु तलॆतग्गिसि ध्यानपरनागि मुहूर्तकाल कुळितनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा तु भगवांस्तनुर्मुनिवरोत्तमः ।  
@@ -500,6 +592,11 @@ Filled with that hope (which is being constantly disappointed), I am verily on t
 The Rishi had asked thy son for a golden jar and vegetable barks.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु ध्यानासक्तनादुदन्नु नोडि परम दुःखितनाद दीनात्म राजनु मॆल्ल मॆल्लने ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमनुध्यान्तमालक्ष्य राजा परमदुर्मनाः ।  
@@ -523,6 +620,11 @@ The Rishi had asked thy son for a golden jar and vegetable barks.
 <details><summary>Ganguli</summary>
 
 Thy son contemptuously refused to gratify the ascetic. Thus treated by thy son, the great sage became disappointed. Thus addressed, the king worshipped that ascetic who was worshipped by all the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“विप्रर्षे! यावुदु दुर्लभवादुदु? आशॆगिंतलू दॊड्डदु यावुदु? भगवान्! गुह्यवागिल्लदिद्दरॆ इदन्नु ननगॆ हेळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -556,6 +658,11 @@ Thy son contemptuously refused to gratify the ascetic. Thus treated by thy son, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तनुवु हेळिदनु: “निन्न ई मगनु हिंदॆ मूर्खबुद्धियन्नाश्रयिसि तन्न दौर्भाग्यद कारणदिंद पूजनीय महर्षियोर्वनन्नु अपमानिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महर्षिर्भगवांस्तेन पूर्वमासीद् विमानितः ।  
@@ -587,6 +694,11 @@ _तब मुनिने कहा—_ राजन्! आपके उस �
 Of virtuous soul, Viradyumna sat there, spent with fatigue even as thou, O best of men, now art.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कांचन कलशवन्नू वल्कलगळन्नू केळि बंदिद्द विप्रर्षियन्नु अवनु निर्विण्णनन्नागियू निराशनन्नागियू माडिद्दनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थयन् कलशं राजन् काञ्चनं वल्कलानि च।  
@@ -613,6 +725,11 @@ Of virtuous soul, Viradyumna sat there, spent with fatigue even as thou, O best 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरसत्तम! हीगॆ हेळलु आ धर्मात्मनु लोकपूजितनाद आ ऋषियन्नु अभिवंदिसि निन्नहागॆये बळलि कुळितिकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -651,6 +768,11 @@ Of virtuous soul, Viradyumna sat there, spent with fatigue even as thou, O best 
 The great Rishi, in return, offered the king according to the rites observed by the dwellers of the forests water to wash his feet and the usual ingredients that make up the Arghya. Then all the Rishis, O tiger among kings, sat there, surrounding that bull among men like the stars of the constellation of Ursa Major surrounding the Pole star.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ महानृषियु अर्घ्य-पाद्यगळन्नु तरिसि आरण्यक विधियंतॆ ऎल्लवन्नू राजनिगॆ निवेदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्घ्यं ततः समानीय पाद्यं चैव महानृषिः।  
@@ -682,6 +804,11 @@ The great Rishi, in return, offered the king according to the rites observed by 
 And they asked the unvanquished king as to the cause of his arrival at that asylum.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग मुनिगळॆल्लरू आ नरर्षभनन्नु सप्तर्षिगळु ध्रुवनन्नु हेगो हागॆ सुत्तुवरॆदु कुळितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते मुनयः सर्वे परिवार्य नरर्षभम्।  
@@ -706,6 +833,11 @@ And they asked the unvanquished king as to the cause of his arrival at that asyl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ राज अपरजितनन्नु अवरि केळिदरु: “ई आश्रमक्कॆ प्रवेशिसिदुदर कारणवेनु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

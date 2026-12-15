@@ -14,6 +14,11 @@ title_full = "045 युधिष्ठिरके द्वारा ब्र
 
 युधिष्ठिरके द्वारा ब्राह्मणों तथा आश्रितोंका सत्कार एवं दान और श्रीकृष्णके पास जाकर उनकी स्तुति करते हुए कृतज्ञता-प्रकाशन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णंप्रति युधिष्ठिरवाक्य (1-).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "045 युधिष्ठिरके द्वारा ब्र
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'The king dismissed all his subjects, who, commanded by the monarch, returned to their respective homes. Comforting his brothers, Yudhishthira, blazing with beauty, then addressed his brothers Bhima of terrible prowess and Arjuna and the twins, saying, 'Your bodies have, in the great battle, been mangled with diverse kinds of weapons by the foe. Ye are greatly fatigued, grief and anger have scorched your hearts. Through my fault, ye bulls of Bharata's race, ye have suffered the miseries of an exile in the forests like vulgar men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “विप्र! महातेजस्वि धर्मराज युधिष्ठिरनु राज्यवन्नु पडॆदु एनु माडिदनॆन्नुवुदन्नु ननगॆ हेळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _जनमेजयने पूछा—_ विप्रवर! राज्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऋषे! त्रैलोक्यद परम गुरु भगवान् हृषीकेशनु एनु माडिदनॆन्नुवुदन्नू ननगॆ हेळबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -89,6 +104,11 @@ _जनमेजयने पूछा—_ विप्रवर! राज्�
 In delight and in happy ease enjoy this victory (that ye have won).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजेंद्र! अनघ! वासुदेवनन्नु मुंदिट्टुकॊंडु पांडवरु एनु माडिदरॆन्नुवुदन्नु हेळुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु तत्त्वेन राजेन्द्र कीर्त्यमानं मयानघ।  
@@ -108,6 +128,11 @@ _वैशम्पायनजीने कहा—_ निष्पाप न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महातेजस्वि धर्मराज युधिष्ठिरनु राज्यवन्नु पडॆदु नाल्कु वर्णदवरू तम्म तम्म धर्मगळल्लि यथायोगवागि इरुवंतॆ व्यवस्थॆमाडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +159,11 @@ _वैशम्पायनजीने कहा—_ निष्पाप न
 After resting yourselves and regaining the full use of your faculties, meet me again in the morning.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवनु साविर महात्म स्नातक ब्राह्मणरु ऒब्बॊब्बरिगू ऒंदॊंदु साविर सुवर्णनाण्यगळन्नु दानमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणानां सहस्रं च स्नातकानां महात्मनाम्।  
@@ -157,6 +187,11 @@ After resting yourselves and regaining the full use of your faculties, meet me a
 <details><summary>Ganguli</summary>
 
 After this, the mighty-armed Vrikodara like Maghavat entering his own beautiful fane, entered the palace of Duryodhana, that was adorned with many excellent buildings and rooms, that adorned with gems of diverse kinds, that teemed with servants, male and female, and that Yudhishthira assigned to him with the approval of Dhritarashtra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्नन्ने आश्रयिसि जीविसुत्तिद्द सेवकरन्नु, आश्रित अतिथिगळन्नू, दीन याचकरन्नू अवरिगॆ बेकादवुगळन्नित्तु तृप्तिपडिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -189,6 +224,11 @@ After this, the mighty-armed Vrikodara like Maghavat entering his own beautiful 
 The mighty-armed Arjuna also, at the command of the king, obtained the palace of Dussasana which was not inferior to Duryodhana's and which consisted of many excellent structures and was adorned with a gate-way of gold, and which abounded in wealth and was full of attendants of both sexes. The palace of Durmarshana was even superior to that of Dussasana. Looking like the mansion of Kuvera himself, it was adorned with gold and every kind of gem.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरोहित धौम्यनिगॆ हत्तुसाविर गोवुगळन्नू, धन, सुवर्ण-बॆळ्ळिगळ वस्तुगळन्नू, विविध वस्त्रगळन्नू दानमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरोहिताय धौम्याय प्रादादयुतशः स गाः।  
@@ -209,6 +249,11 @@ The mighty-armed Arjuna also, at the command of the king, obtained the palace of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! कृपनिगॆ गुरुवृत्तियिंद विश्रांतियन्नु दॊरकिसिदनु. आ यतव्रत धर्मात्मनु विदुरनन्नू गौरविसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृपाय च महाराज गुरुवृत्तिमवर्तत।  
@@ -228,6 +273,11 @@ The mighty-armed Arjuna also, at the command of the king, obtained the palace of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ दानिगळल्लि श्रेष्ठनु आश्रित जनरॆल्लरन्नू भक्ष्य-अन्न-पानगळिंद, विविध वस्त्रगळिंद, शयनासनगळिंद संतोषगॊळिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +314,14 @@ King Yudhishthira gladly gave it to Nakula who deserved it best and who had been
 [^g12_12_45_1_n1]: Sudharman was the priest of the Kurus. How came Dhaumya, who was the priest of the Pandavas, to have from before an abode in the Kuru capital?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! दॊरकिरुवुदरिंद ऎल्लरन्नू तृप्तिपडिसि राजनु
+महायशस्वि धार्तराष्ट्र युयुत्सुवन्नू गौरविसिदनु.
+
+आ राज्यवन्नु धृतराष्ट्रनिगू, गांधारिगू मत्तु विदुरनिगू समर्पिसि राजा युधिष्ठिरनु स्वस्थचित्तनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लब्धप्रशमनं कृत्वा स राजा राजसत्तम।  
@@ -291,6 +349,11 @@ King Yudhishthira gladly gave it to Nakula who deserved it best and who had been
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! हागॆ नगरदल्लि सर्वरन्नू प्रसन्नगॊळिसि आ महात्मनु वासुदेवन बळिसारि, कैमुगिदु नमस्करिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा सर्वं स नगरं प्रसाद्य भरतर्षभ।  
@@ -312,6 +375,11 @@ King Yudhishthira gladly gave it to Nakula who deserved it best and who had been
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग मणिकांचनभूषित महा पर्यंकद मेलॆ मोडगळिंद कूडिद मेरु पर्वतदंतॆ नीलवर्णद कृष्णनु कुळितिरुवुदन्नु अवनु नोडिदनु. दिव्याभरणगळन्नु धरिसिद्द, हॊंबण्णद रेष्मॆय वस्त्रवन्नुट्टिद्द, सुवर्णदिंद समलंकृतवाद नीलमणियंतिद्द अवन देहवु जाज्वल्यमानवागित्तु. उदयिसुत्तिरुव सूर्यनु उदयाचलवन्नु प्रकाशगॊळिसुवंतॆ अवन वक्षस्थळदल्लिद्द कौस्तुभमणियु कृष्णनन्नु प्रकाशगॊळिसुत्तित्तु. किरीटवन्नु धरिसिद्द अवन सरिसाटियादवरु मूरु लोकगळल्लि यारू इरलिल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -356,6 +424,11 @@ King Yudhishthira gladly gave it to Nakula who deserved it best and who had been
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मानव शरीरियागिद्द महात्म विष्णुविन बळिसारि युधिष्ठिरनु नसुनगुत्ता मधुरभाषॆयल्लि इंतॆंदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नौपम्यं विद्यते तस्य त्रिषु लोकेषु किंचन।  
@@ -382,6 +455,11 @@ King Yudhishthira gladly gave it to Nakula who deserved it best and who had been
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“बुद्धिवंतरल्लि श्रेष्ठने! अच्युत! रात्रियन्नु सुखवागि कळॆदॆये? निन्न ऎल्ल ज्ञानेंद्रियगळू प्रसन्नवागिवॆयल्लवे?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -410,6 +488,13 @@ King Yudhishthira gladly gave it to Nakula who deserved it best and who had been
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धिवंतरल्लि श्रेष्ठ! निन्नल्लिरुव देवी बुद्धियन्ने आश्रयिसि नावु राज्यवन्नु पडॆदॆवु मत्तु भूमियु नम्म वशदल्लि बंदिदॆ.
+
+भगवन्! त्रिलोकगतिविक्रम! निन्न प्रसाददिंद जयवन्नू यशस्सन्नू पडॆदुकॊंडॆवु. नावु धर्मदिंदलू च्युतरागलिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +526,11 @@ King Yudhishthira gladly gave it to Nakula who deserved it best and who had been
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ मातनाडुत्तिद्द धर्मराज युधिष्ठिरनिगॆ एनन्नू हेळदे भगवाननु यावुदो ध्यानदल्लि मग्ननागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तथा भाषमाणं तु धर्मराजमरिंदमम्।  
@@ -450,6 +540,11 @@ King Yudhishthira gladly gave it to Nakula who deserved it best and who had been
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 शत्रुओंका दमन करनेवाले धर्मराज युधिष्ठिर इस प्रकार कहते चले जा रहे थे; परंतु भगवान्‌ने उन्हें कोई उत्तर नहीं दिया। वे उस समय ध्यानमें मग्न थे॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि कृष्णनॊंदिगॆ युधिष्ठिरवाक्य ऎन्नुव नल्वत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

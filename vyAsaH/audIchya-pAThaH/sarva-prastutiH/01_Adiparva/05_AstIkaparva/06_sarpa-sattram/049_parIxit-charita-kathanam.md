@@ -18,6 +18,11 @@ title_full = "049 राजा परीक्षित्\u200cके धर्
 
 राजा परीक्षित्‌के धर्ममय आचार तथा उत्तम गुणोंका वर्णन, राजाका शिकारके लिये जाना और उनके द्वारा शमीक मुनिका तिरस्कार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जनमेजयनिगॆ तंदॆ परिक्षितन साविन कुरित वरदि (1-2).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "049 राजा परीक्षित्\u200cके धर्
 (Astika Parva continued)
 
 "Saunaka said, 'Tell me again, in detail,--all that king Janamejaya had asked his ministers about his father's ascension to heaven.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शौनकनु हेळिदनु: “राज जनमेजयनु तन्न तंदॆय स्वर्गगतियबग्गॆ मंत्रिगळॊंदिगॆ एनन्नु केळिदनु ऎन्नुवुदन्नु पुनः ननगॆ विस्तारवागि हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ _शौनकजी बोले—_ सूतनन्दन! राजा ज�
 <details><summary>Ganguli</summary>
 
 'Sauti said, 'O Brahmana, hear all that the king asked his ministers, and all that they said about the death of Parikshit.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “ब्राह्मण! परिक्षितन निधनद कुरितु नृपतियु मंत्रिगळल्लि एनन्नु केळिदनु मत्तु अवरु अवनिगॆ एनन्नु हेळिदरु ऎन्नुवुदन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -112,6 +127,11 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “नन्न तंदॆ महायशस्वियु हेगिद्द मत्तु अवनु हेगॆ सावन्नप्पिद ऎन्नुवुदन्नु नीवु यथावत्तागि तिळिदिद्दीरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानन्ति स्म भवन्तस्तद् यथा वृत्तं पितुर्मम।  
@@ -136,6 +156,11 @@ _जनमेजयने पूछा—_ आपलोग यह जानत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆय कुरितु ऎल्लवन्नू निम्मिंद केळिद नंतरवे यावुदु कल्याणकरवादुदो अदन्नु माडुत्तेनॆ. अन्यथा इल्ल.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,6 +197,11 @@ _जनमेजयने पूछा—_ आपलोग यह जानत�
 "Janamejaya asked, 'Know ye all that befell my father. How did that famous king, in time, meet with his death? Hearing from you the incidents of my father's life in detail, I shall ordain something, if it be for the benefit of the world. Otherwise, I shall do nothing.'
 
 'The minister replied, 'Hear, O monarch, what thou hast asked, viz., an account of thy illustrious father's life, and how also that king of kings left this world. Thy father was virtuous and high-souled, and always protected his people. O, hear, how that high-souled one conducted himself on earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “आ माहात्म राज जनमेजयन मातुगळन्नु केळिद सर्व धर्मविद प्राज्ञ मंत्रिगळु हेळिदरु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -229,6 +259,11 @@ _मन्त्रियोंने कहा—_ भूपाल! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“निन्न तंदॆयु धर्मात्मनू, महात्मनू, प्रजापालकनू आगिद्दनु. आ महात्मनु हेगॆ नडॆदुकॊळ्ळुत्तिद्दनु ऎन्नुवुदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मात्मा च महात्मा च प्रजापालः पिता तव।  
@@ -253,6 +288,11 @@ _मन्त्रियोंने कहा—_ भूपाल! तुम �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वधर्मदल्लि निष्ठनागिद्दु नाल्कूवर्णदवरन्नु रक्षिसुत्तिद्दनु. राजनु धर्मनंतॆये धर्मवत्तागि धार्मिकनागिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -279,6 +319,11 @@ _मन्त्रियोंने कहा—_ भूपाल! तुम �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+श्रीमंतनू अतुल विक्रमियू आद अवनु पृथ्वी देवियन्नु रक्षिसुत्तिद्दनु. अवनिगॆ यार मेलू द्वेषविरलिल्ल मत्तु यारू अवनन्नु द्वेषिसुत्तिरलिल्ल. प्रजापतियंतॆ सर्वरन्नू ऒंदेसमनागि काणुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ररक्ष पृथिवीं देवीं श्रीमानतुलविक्रमः।  
@@ -304,6 +349,11 @@ _मन्त्रियोंने कहा—_ भूपाल! तुम �
 <details><summary>Ganguli</summary>
 
 Of incomparable prowess, and blessed with fortune, he protected the goddess Earth. There was none who hated him and he himself hated none. Like unto Prajapati (Brahma) he was equally disposed towards all creatures. O monarch, Brahmanas and Kshatriyas and Vaisyas and Sudras, all engaged contentedly in the practice of their respective duties, were impartially protected by that king. Widows and orphans, the maimed and the poor, he maintained.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरु, क्षत्रियरु, वैश्यरु मत्तु शूद्ररॆल्लरू तम्म तम्म कर्मगळल्लि निरतरागिद्दु, सुखमनस्करागि, राजन राज्यभारदिंद सुरक्षितरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -351,6 +401,13 @@ Of incomparable prowess, and blessed with fortune, he protected the goddess Eart
 Of handsome features, he was unto all creatures like a second Soma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विधवॆयर, अनाथर मत्तु बडवर जीवन जवाब्दारियन्नु हॊत्त आ सुंदरनु सर्वरिगू चंद्रनंतिद्दनु.
+
+जनरॆल्लरू तुष्टपुष्टरू, श्रीमंतरू, सत्यवंतरू, दृढविक्रमिगळू आगिद्दरु. धनुर्वेददल्लि नृपनु शारद्वत कृपन शिष्यनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुदर्शः सर्वभूतानामासीत् सोम इवापरः।  
@@ -374,6 +431,11 @@ Of handsome features, he was unto all creatures like a second Soma.
 <details><summary>Ganguli</summary>
 
 Cherishing his subjects and keeping them contented, blessed with good fortune, truth-telling, of immense prowess, he was the disciple of Saradwat in the science of arms. And, O Janamejaya, thy father was dear unto Govinda. Of great fame, he was loved by all men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! गोविंदन प्रियकरनागिद्द निन्न तंदॆयु लोकदल्लि सर्वर प्रियकरनागि महा यशस्वियागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -406,6 +468,11 @@ Cherishing his subjects and keeping them contented, blessed with good fortune, t
 <details><summary>Ganguli</summary>
 
 And he was born in the womb of Uttara when the Kuru race was almost extinct. And, therefore, the mighty son of Abhimanyu came to be called Parikshit (born in an extinct line). Well-versed in the interpretation of treatises on the duties of kings, he was gifted with every virtue. With passions under complete control, intelligent, possessing a retentive memory, the practiser of all virtues, the conqueror of his six passions of powerful mind, surpassing all, and fully acquainted with the science of morality and political science, the father had ruled over these subjects for sixty years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुगळ परिक्षीणवादाग उत्तरॆयल्लि हुट्टिद आ अभिमन्युविन बलशालि मगनन्नु परिक्षित ऎंदु करॆदिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -450,6 +517,13 @@ And he was born in the womb of Uttara when the Kuru race was almost extinct. And
 And he then died, mourned by all his subjects.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजधर्मार्थ कुशलनागिद्द आ राजनु सर्वगुण संपन्ननू, स्वतः जितेंद्रियनू, मेधावियू, वृद्धर सेवनिरतनू आगिद्दनु.
+
+षड्वर्गगुणयुक्तनाद महाबुद्धिशालियू, नीतिधर्म विदुत्तमनू आद निन्न तंदॆयु अरवत्तु वर्षगळ काल प्रजापालनॆयन्नु माडिदनु. नंतर अवनिगॆ ऒंदु सर्पदिंद तडॆगट्टलागदंथह आपत्तु संभविसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जितेन्द्रियश्चात्मवांश्च मेधावी धर्मसेविता ।  
@@ -481,6 +555,11 @@ And he then died, mourned by all his subjects.
 <details><summary>Ganguli</summary>
 
 And, after him, O first of men, thou hast acquired this hereditary kingdom of the Kurus for the last thousand years. Thou wast installed while a child, and art thus protecting every creature.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन नंतर पुरुषश्रेष्ठनाद नीनु सहस्रारु वर्षगळिंद कुरुकुलागतवागिद्द ई राज्यवन्नु धर्मपूर्वकवागि पडॆदॆ. सर्वभूतानुपालक! नीनु बालकनागिरुवागले निन्नन्नु अभिषिक्तनन्नागि माडलागित्तु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -531,6 +610,11 @@ And, after him, O first of men, thou hast acquired this hereditary kingdom of th
 "Janamejaya said, 'There hath not been born in our race a king who hath not sought the good of his subjects or been loved by them. Behold especially the conduct of my grandsires ever engaged in great achievements. How did my father, blessed with many virtues, meet with his death?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “प्रजॆगळ हितवन्नागली अवरिगॆ बेकागिद्दुदन्नागली माडदे इद्द राजरु यारू नन्न ई कुलदल्लि हुट्टलिल्ल. विशेषवागि नन्न पितामहरु महा कार्यगळन्नॆसगिदवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्मिन् कुले जातु बभूव राजा  
@@ -561,6 +645,11 @@ _जनमेजयने पूछा—_ मन्त्रियो! हम�
 <details><summary>Ganguli</summary>
 
 Describe everything to me as it happened.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगिरुवाग नन्न तंदॆयादरो हेगॆ सावॆंब आपत्तिगॆ ऒळगादनु? ननगॆ विवरिसि. यथावत्तागि केळलु बयसुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -600,6 +689,11 @@ I am desirous of hearing it from you!'
 "Sauti continued, 'Thus directed by the monarch, those councillors, ever solicitous of the good of the king, told him everything exactly as it had occurred.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “ई रीति राजनिंद आज्ञॆयादाग मंत्रिगळु प्रियहित निरत राज नराधिपनिगॆ ऎल्लवन्नू वरदिमाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं संचोदिता राज्ञा मन्त्रिणस्ते नराधिपम्।  
@@ -632,6 +726,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! र�
 <details><summary>Ganguli</summary>
 
 'And the councillors said, 'O king, that father of thine, that protector of the whole earth, that foremost of all persons obedient to the scriptures, became addicted to the sports of the field, even as Pandu of mighty arms, that foremost of all bearers of the bow in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“राजन्! युद्धदल्लि महाभाग पांडुविनंतॆ श्रेष्ठ धनुर्धरनाद निन्न तंदॆयु सदा मृगयाशीलनागि राजकार्यगळॊंदन्नू बिडदे ऎल्लवन्नु नमगॊप्पिसिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -668,6 +767,11 @@ _मन्त्री बोले—_ राजन्! समस्त शस�
 He made over to us all the affairs of state from the most trivial to the most important. One day, going into the forest, he pierced a deer with an arrow. And having pierced it he followed it quickly on foot into the deep woods, armed with sword and quiver.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ अवनु वनदल्लि संचरिसुत्तिद्द मृगवॊंदन्नु बाणदिंद हॊडॆदु, खड्ग मत्तु धनुस्सु भत्तळिगॆगळन्नु हिडिदु काल्नडुगॆयल्लिये हॊडॆत तिंद मृगवन्नु आ दट्टडवियल्लि हिंबालिसुत्ता होदनु.  आदरॆ निन्न तंदॆगॆ आ मृगवु दॊरॆयले इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पदातिर्बद्धनिस्त्रिंशस्ततायुधकलापवान् ।  
@@ -694,6 +798,13 @@ He made over to us all the affairs of state from the most trivial to the most im
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अरवत्तु वर्ष वयस्सिन वृद्धनागिद्द अवनु आयासगॊंडु हसिवु बायारिकॆगळिंद बळलि, आ महारण्यदल्लि ओर्व मुनियन्नु कंडनु.
+
+आ समयदल्लि मौनव्रतवन्नाचरिसुत्तिद्द आ मुनियन्नु राजेंद्रनु केळिदनु. पुनः पुनः केळिदरू आ मुनियु याव उत्तरवन्नू नीडलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -740,6 +851,11 @@ He made over to us all the affairs of state from the most trivial to the most im
 He could not, however, come upon the lost deer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हसिवु बायारिकॆगळिंद बळलिद्द राजनु मौनव्रतधरनागि शांतवागि अलुगाडदे कुळितिद्द मुनियन्नु कंडु सिट्टिगॆद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राजा क्षुच्छ्रमार्तस्तं मुनिं स्थाणुवत् स्थितम्।  
@@ -763,6 +879,11 @@ He could not, however, come upon the lost deer.
 <details><summary>Ganguli</summary>
 
 Sixty years of age and decrepit, he was soon fatigued and became hungry. He then saw in the deep woods a high-souled Rishi. The Rishi was then observing the vow of silence. The king asked him about the deer, but, though asked, he made no reply. At last the king, already tired with exertion and hunger, suddenly became angry with that Rishi sitting motionless like a piece of wood in observance of his vow of silence. Indeed, the king knew not that he was a Muni observing the vow of silence. Swayed by anger, thy father insulted him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मुनियु मौनव्रतवन्नु पालिसुत्तिद्दानॆंदु तिळियदे निन्न तंदॆ राजनु सिट्टिन आवेशदल्लि अवनन्नु अपमानिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -790,6 +911,11 @@ Sixty years of age and decrepit, he was soon fatigued and became hungry. He then
 O excellent one of the Bharata race, the king, thy father taking up from the ground with the end of his bow a dead snake placed it on the shoulders of that Muni of pure soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तमनु तन्न धनुस्सिन तुदियिंद नॆलद मेलॆ सत्तु बिद्दिद्द सर्पवन्नु मेलॆत्ति आ शुद्धात्मन भुजगळ मेलॆ हाकिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृतं सर्पं धनुष्कोट्या समुत्क्षिप्य धरातलात्।  
@@ -815,6 +941,11 @@ O excellent one of the Bharata race, the king, thy father taking up from the gro
 But the Muni spake not a word good or bad and was without anger. He continued in the same posture, bearing the dead snake.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरू आ मेधावियु ऒळ्ळॆयदागली कॆट्टुदागली ऒंदु मातन्नू आडलिल्ल. सर्पवन्नु तन्न भुजद मेलॆ हॊत्तु हागॆये निंतुकॊंडिद्दनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चोवाच स मेधावी तमथो साध्वसाधु वा।  
@@ -824,6 +955,11 @@ But the Muni spake not a word good or bad and was without anger. He continued in
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 किंतु उन मेधावी मुनिने इसके लिये उन्हें भला या बुरा कुछ नहीं कहा। वे क्रोधरहित हो कंधेपर मरा सर्प लिये हुए पूर्ववत् शान्त-भावसे बैठे रहे॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि नलवत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

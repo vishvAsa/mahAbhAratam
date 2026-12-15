@@ -14,6 +14,11 @@ title_full = "198 परमधामके अधिकारी जापकक
 
 परमधामके अधिकारी जापकके लिये देवलोक भी नरक-तुल्य हैं—इसका प्रतिपादन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+परंधामक्कॆ अधिकारियाद जापकनिगॆ देवलोकवू नरकसदृशवॆन्नुवुदर प्रतिपादनॆ (1-11).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "198 परमधामके अधिकारी जापकक
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Tell me what description of hell is obtained by a Reciter? I feel, O king, a curiosity to know this. It behoveth thee to discourse on the subject.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “जापकनु ऎंतह नरकक्कॆ होगुत्तानॆ ऎन्नुवुदन्नु वर्णिसु. ननगॆ इदरल्लि कुतूहलवुंटागिदॆ. अदर कुरितु नीनु हेळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -67,6 +77,11 @@ _युधिष्ठिरने पूछा—_ दादाजी! जप �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अनघ! नीनु धर्मन अंशदिंद हुट्टिरुवॆ. स्वभावतः धर्मिष्ठनागिरुवॆ. धर्मक्कॆ मूलवाद ई मातन्नु एकाग्रचित्तनागि केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -102,6 +117,13 @@ _भीष्मजीने कहा—_ अनघ! तुम धर्मक�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Thou hast sprung from a portion of the god of righteousness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! परम बुद्धिशाली देवतॆगळिगिरुव स्थानगळु अनेक रूप-बण्णगळिंद कूडिवॆ. फलगळू नानारीतियवु. अल्लि देवतॆगळिगॆ इच्छानुसार संचरिसलु दिव्य विमानगळु मत्तु दिव्य सभॆगळिवॆ. अल्लि अवरिगागि नाना प्रकारद क्रीडांगणगळू मत्तु  कांचन पद्मगळ दिव्य सरोवरगळू इवॆ. [^bmr_12_191_191_1]
+
+[^bmr_12_191_191_1]: भारत दर्शनदल्लि ॐकार ऎंदिदॆ मत्तु गीता प्रॆस् नल्लि गायत्री ऎंदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -144,6 +166,11 @@ _भीष्मजीने कहा—_ अनघ! तुम धर्मक�
 Thou art by nature observant of righteousness. Listen, O sinless one, with undivided attention, to these words resting on righteousness as their basis. Those regions that are owned by the high-souled gods, that are of diverse aspects and colours, of diverse descriptions and productive of diverse fruits, and that are of great excellence, those ears again that: move at the will of the riders, those beautiful mansions and hells, those various pleasure-gardens embellished with golden lotuses, those regions that belong to the four Regents and Sukra and Vrihaspati and the Maruts and Viswedevas and Sadhyas and the Aswins, and the Rudras and the Adityas and the Vasus, and other denizens of heaven, are, O sire, spoken of as hells, when compared with the region of the Supreme Soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! वरुण, कुबेर, इंद्र मत्तु यम – ई नाल्वरु लोकपालकरु, शुक्र, बृहस्पति, मरुद्गण, विश्वेदेवरु, साध्यरु, अश्विनियरु, रुद्ररु, आदित्यरु, वसुगळु मत्तु अन्य दिवौकसरु इरुव स्थानगळु परमात्मन परंधामद ऎदिरु नरकगळे अल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्णां लोकपालानां शुक्रस्याथ बृहस्पतेः।  
@@ -172,6 +199,21 @@ Thou art by nature observant of righteousness. Listen, O sinless one, with undiv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परमात्मन परंधामदल्लि विनाशद भयविल्ल. एकॆंदरॆ अदु कारणरहित नित्यसिद्धवागिदॆ[^bmr_12_191_191_2]. अल्लि क्लेशगळिल्ल[^bmr_12_191_191_3]. अल्लि प्रीति-अप्रीतिगळॆंब द्वंद्वगळिल्ल[^bmr_12_191_191_4]. मूरु गुणगळिंदलू मत्तु ऎंटु पुरिगळिंदलू[^bmr_12_191_191_5] अदु मुक्तवागिदॆ. अदु भूत-भविष्यत्-वर्तमानगळॆंब मूररिंदलू[^bmr_12_191_191_6] रहितवागिदॆ.
+
+[^bmr_12_191_191_2]: पद्मिन्यश्चैव कांचनाः।   (गीता प्रॆस्/भारत दर्शन).
+
+[^bmr_12_191_191_3]: अनिमित्तं ऎन्नुवुदक्कॆ लक्षणातीत ऎन्नुव अनुवादवू इदॆ (भारत दर्शन).
+
+[^bmr_12_191_191_4]: अल्लि अविद्या, अस्मिता, राग, दोष मत्तु अभिनिवेश ऎंब पंचक्लेशगळिल्ल ऎंब अनुवादविदॆ (गीता प्रॆस्/भारत दर्शन).
+
+[^bmr_12_191_191_5]: अशरीरं वावसंतं न प्रियाप्रिये स्पृशतः।   ऎंब श्रुतिवाक्यविदॆ. (गीता प्रॆस्/भारत दर्शन).
+
+[^bmr_12_191_191_6]: भूतेंद्रियमनोबुद्धिवासनाकर्मवायवः।   अविद्या चेत्यमुं वर्गमाहुः पुर्यष्टकं बुधाः।।   अर्थात् भूत, इंद्रिय, मनस्सु, बुद्धि, उपासनॆ, कर्म, प्राण, मत्तु अविद्यॆ इवु ऎंटु पुरिगळु. (गीता प्रॆस्/भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -212,6 +254,15 @@ Thou art by nature observant of righteousness. Listen, O sinless one, with undiv
 The region last spoken of is without any fear (of change for the worse), uncreate (and therefore, in its true nature), without pain of any kind (such as ignorance and delusion), without any agreeable or disagreeable element, beyond the reach of the three attributes (of Sattwa, Rajas, and Tamas), freed from the eight incidents, (viz., the five primal elements, the senses, the: mind, and the intellect), without the three (distinctions between the knower, the known, and act of knowing); freed also from the four attributes (seeing, hearing, thinking, and knowing), without the fourfold causes (of knowledge), without joy and delight and sorrow and disease.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परमात्मन परंधामवु नाल्कु लक्षणगळिंदलू[^bmr_12_191_191_7] रहितवागिदॆ. नाल्कु कारणगळिंदलू[^bmr_12_191_191_8] वर्जितवागिदॆ. अल्लि हर्षविल्ल. आनंदविल्ल. मत्तु शोकविल्ल. श्रमवू इल्ल.
+
+[^bmr_12_191_191_7]: ई मूरन्नु ज्ञाता, ज्ञान मत्तु ज्ञेय ऎंदू अनुवादिसिद्दारॆ (गीता प्रॆस्).
+
+[^bmr_12_191_191_8]: नाल्कु लक्षणगळ विषयवागि श्रुतियल्लि हीगिदॆ: न दृष्टेर्द्रष्टारं पश्येर्न श्रुतेः श्रोतारं शृणुया न मतेर्मंतारमन्वीया न विज्ञातेर्विज्ञातारं विजानीयाः।।   (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्लक्षणवर्जं तु चतुष्कारणवर्जितम् ।  
@@ -240,6 +291,13 @@ The region last spoken of is without any fear (of change for the worse), uncreat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! परमात्मन परंधामदल्लि कालवु जीर्णवागुत्तदॆ. अल्लि कालवु तन्न प्रभुत्ववन्नु नडॆसलारदु. अल्लि परमात्मने कालद प्रभुवागिरुत्तानॆ. स्वर्गक्कू अधिपतियागिरुत्तानॆ. [^bmr_12_191_191_9]
+
+[^bmr_12_191_191_9]: ्ञानक्कॆ कारणभूतगळाद प्रत्यक्ष, अनुमान, उपमान मत्तु शब्दगळॆंब नाल्कु प्रमाणगळु ऎंब अनुवादविदॆ (गीता प्रॆस्/भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -271,6 +329,11 @@ The region last spoken of is without any fear (of change for the worse), uncreat
 <details><summary>Ganguli</summary>
 
 Time (in his forms of past, present, and future) arises there for use. Time is not the ruler there. That supreme region is the ruler of Time as also of Heaven. That Reciter who becomes identified with his Soul (by withdrawing everything into it) goes thither. He has, after this, never to feel any sorrow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+केवलात्मभाववन्नु हॊंदिदवनु अल्लि होगि शोकिसुवुदिल्ल. परमात्मन परंधामवु इंतह लक्षणगळिंद कूडिदॆ. इतर लोकगळु हिंदॆ हेळिद हागॆ इद्दरू होलिकॆयल्लि अवु नरकगळंतॆये.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -305,6 +368,11 @@ Time (in his forms of past, present, and future) arises there for use. Time is n
 This region is called Supreme. The other regions (of which I have first spoken) are hell. I have not told thee of all those regions that are called hell. Indeed, in comparison with that foremost of regions all the others are called hell.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नानु निनगॆ नरकगळ कुरितु यथावत्तागि हेळिद्देनॆ. परमात्मन परंधामद मुंदॆ उळिदॆल्ल लोकगळू नरकगळॆंदे हेळिद्दारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते ते निरयाः प्रोक्ताः सर्व एव यथातथम्।  
@@ -314,6 +382,11 @@ This region is called Supreme. The other regions (of which I have first spoken) 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! इस प्रकार मैंने तुम्हें यथार्थरूपसे ये सभी नरक बताये हैं। उस परमपदके सामने वस्तुतः वे सभी लोक ‘नरक’ ही कहलाने योग्य हैं॥११॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि जापकोपाख्यान ऎन्नुव नूरातॊंभत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

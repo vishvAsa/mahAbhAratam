@@ -26,6 +26,11 @@ title_full = "047 दुर्योधनका मयनिर्मित स
 
 दुर्योधनका मयनिर्मित सभाभवनको देखना और पग-पगपर भ्रमके कारण उपहासका पात्र बनना तथा युधिष्ठिरके वैभवको देखकर उसका चिन्तित होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मयसभॆयल्लि विभ्रांतनाद दुर्योधननु अपमानक्कीडादुदु (1-10). हस्तिनापुरक्कॆ हिंदिरुगुवाग चिंतितनाद दुर्योधननन्नु शकुनियु प्रश्निसुवुदु (11-18). पांडवर कुरितु तनगिरुव असूयॆये चिंतॆगॆ कारणवॆंदु दुर्योधननु हेळिकॊळ्ळुवुदु (19-36).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -44,6 +49,15 @@ title_full = "047 दुर्योधनका मयनिर्मित स
 <details><summary>Ganguli</summary>
 
 Vaisampayana said,--"That bull among men, Duryodhana, continued to dwell in that, assembly house (of the Pandavas). And with Sakuni, the Kuru prince slowly examined the whole of that mansion, and the Kuru prince beheld in it many celestial designs, which he had never seen before in the city called after the elephant (Hastinapore). And one day king Duryodhana in going round that mansion came upon a crystal surface. And the king, from ignorance, mistaking it for a pool of water, drew up his clothes. And afterwards finding out his mistake the king wandered about the mansion in great sorrow. And sometime after, the king, mistaking a lake of crystal water adorned with lotuses of crystal petals for land, fell into it with all his clothes on. Beholding Duryodhana fallen into the lake, the mighty Bhima laughed aloud as also the menials of the palace. And the servants, at the command of the king, soon brought him dry and handsome clothes. Beholding the plight of Duryodhana, the mighty Bhima and Arjuna and both the twins--all laughed aloud. Being unused to putting up with insults, Duryodhana could not bear that laugh of theirs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भरतर्षभ! आ सभॆयल्लि वासिसुत्तिद्द समयदल्लि दुर्योधननु शकुनियॊडनॆ निधानवागि सभॆय सर्वस्ववन्नू नोडिदनु[^bmr_02_043_43_2]. [^bmr_02_043_43_1]
+
+[^bmr_02_043_43_2]: आ सभॆयल्लि वासिसुत्तिद्द समयदल्लि दुर्योधननु शकुनियॊडनॆ निधानवागि सभॆय सर्वस्ववन्नू नोडिदनु.
+
+[^bmr_02_043_43_1]: गोरखपुरद संपुटदल्लि द्यूतपर्ववु ३३ श्लोकगळन्नुळ्ळ इन्नॊंदु अध्यायदिंद प्रारंभवागुत्तदॆ. ई अध्यायवन्नु संपूर्णवागि पुणॆय परिष्करिसल्पट्ट संपुटदिंद तॆगॆदुहाकलागिदॆ. ई अध्यायदल्लि व्यासनु भविष्यवाणियन्नु नुडिदिद्दुदु, युधिष्ठिरन चिंतॆ मत्तु समत्वपूर्णदल्लि नडॆदुकॊळ्ळुत्तेनॆ ऎंदु युधिष्ठिरनु प्रतिज्ञॆमाडिद विषयगळिवॆ. ई अध्यायवन्नु प्रत्येकवागि परिशिष्ठदल्लि नीडलागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +85,11 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदननु इदक्कू मॊदलु तन्न नागसाह्वयदल्लि नोडिये इरद दिव्य अभिप्रायगळन्नु अल्लि नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां दिव्यानभिप्रायान् ददर्श कुरुनन्दनः।  
@@ -97,6 +116,11 @@ _वैशम्पायनजी कहते हैं—_ नरश्रे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ महीपति राज धार्तराष्ट्रनु स्फटिकदिंद निर्मिसिद्द सभामध्यद ऒंदु नॆलद बळि बंदु नीरिदॆयॆंदु शंकिसि बुद्धिमोहितनागि तन्न वस्त्रगळन्नु ऎत्तिहिडिदनु. नंतर नाचिकॆयिंद नॊंद अवनु सभॆय इन्नॊंदॆडॆ होदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +174,13 @@ Concealing his emotions he even did not cast his looks on them.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नॊम्मॆ स्फटिक कमलगळिंद शोभित स्फटिकदंतिद्द नीरन्नु नोडि नॆलवॆंदु तिळिदु वस्त्रगळ समेत नीरिनल्लि बिद्दनु. [^bmr_02_043_43_3]
+
+[^bmr_02_043_43_3]: गोरखपुरद संपुटदल्लि इदक्कू मॊदलु ऒंदु श्लोकविदॆ: ततः स्थले निपतितो दुर्मना व्रीडितो नृपः। निःश्वसन् विमुखश्चापि परिचक्राम तां सभां।। अर्थात् - नंतर आ नृपतियु आ स्थळदल्लिये बीळलु नाचिकॆ दुःखगळिंद पीडितनागि, निट्टुसिरु बिडुत्ता सभाभवनदल्लि अत्तिंदित्त तिरुगाडतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स्फाटिकतोयां वै स्फाटिकाम्बुजशोभिताम्।  
@@ -177,6 +208,15 @@ Concealing his emotions he even did not cast his looks on them.
 <details><summary>Ganguli</summary>
 
 And beholding the monarch once more draw up his clothes to cross a piece of dry land which he had mistaken for water, they all laughed again.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीरिनल्लि बिद्दुदन्नु नोडि जोरागि नक्क अल्लिद्द सेवकरॆल्लरू राजशासनदंतॆ अवनिगॆ शुभवस्त्रगळन्नु कॊट्टरु. [^bmr_02_043_43_4]
+
+[^bmr_02_043_43_4]: गोरखपुरद संपुटदल्लि भीमसेननू नक्कनॆंदु ई श्लोकगळु हेळुत्तवॆ: “जले निपतितं दृष्ट्वा भीमसेनो महाबलः। जहास जहसुश्चैव किंकराश्च सुयोधनं।। वासांसि च शुभान्यस्मै प्रद्दू राजशासनात्।” अर्थात् अवनु नीरिनल्लि बिद्दुदन्नु नोडि महाबल भीमसेननु नगलु अल्लिद्द किंकररू कूड सुयोधननन्नु नोडि नक्करु, मत्तु राजशासनदंतॆ अवनिगॆ शुभवस्त्रगळन्नु तंदित्तरु.
+
+अवनन्नु आ अवस्थॆयल्लि नोडिद महाबलि भीमसेन, अर्जुन मत्तु अवळिगळॆल्लरू जोरागि नक्करु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -208,6 +248,11 @@ And beholding the monarch once more draw up his clothes to cross a piece of dry 
 And the king sometime after mistook a closed door made of crystal as open. And as he was about to pass through it his head struck against it, and he stood with his brain reeling. And mistaking as closed another door made of crystal that was really open, the king in attempting to open it with stretched hands, tumbled down.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर अपहास्यदिंद तनगाद नोवन्नु अवर कडॆ नोडदॆये तन्न मुखदल्लिये आ अमर्षणनु बच्चिट्टुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आकारं रक्षमाणस्तु न स तान् समुदैक्षत।  
@@ -234,6 +279,11 @@ And the king sometime after mistook a closed door made of crystal as open. And a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नॊम्मॆ अवनु गट्टियाद नॆलवन्नु नीरिन कॊळवॆंदु तिळिदु तन्न वस्त्रवन्नु मेलक्कॆत्ति दाटिदुदन्नु नोडि ऎल्लरू पुनः नक्करु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -287,6 +337,11 @@ And the king sometime after mistook a closed door made of crystal as open. And a
 And coming upon another door that was really open, the king thinking it as closed, went away from it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ अवनु तॆरदहागॆ तोरुत्तिद्द द्वारद ऒळगॆ होगलु प्रयत्निसि तन्न हणॆयन्नु चच्चिकॊंडनु. इन्नॊम्मॆ द्वारवु मुच्चिदॆयॆंदु तिळिदु बागिलिनल्लिये बिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वारं तु वितताकारं समापेदे पुनश्च सः।  
@@ -323,6 +378,11 @@ And coming upon another door that was really open, the king thinking it as close
 <details><summary>Ganguli</summary>
 
 And, O monarch, king Duryodhana beholding that vast wealth in the Rajasuya sacrifice and having become the victim of those numerous errors within the assembly house at last returned, with the leave of the Pandavas, to Hastinapore.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! आ अद्भुत समृद्ध महाक्रतु राजसूयवन्नु नोडि मत्तु अल्लि ई रीतिय विविध परिपाटगळन्नु अनुभविसिद नृप दुर्योधननु मनस्सिनल्लिये असंतुष्टनागि पांडवरिंद अप्पणॆयन्नु पडॆदु गजसाह्वयक्कॆ हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -365,6 +425,11 @@ And, O monarch, king Duryodhana beholding that vast wealth in the Rajasuya sacri
 And the heart of king Duryodhana, afflicted at sight of the prosperity of the Pandavas, became inclined to sin, as he proceeded towards his city reflecting on all he had seen and suffered.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवर एळ्गॆयन्नु सहिसलागदे ध्यानमग्ननाद नृपति दुर्योधननल्लि कॆट्ट योचनॆगळु हुट्टिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवश्रीप्रतप्तस्य ध्यायमानस्य गच्छतः ।  
@@ -390,6 +455,11 @@ And the heart of king Duryodhana, afflicted at sight of the prosperity of the Pa
 <details><summary>Ganguli</summary>
 
 And beholding the Pandavas happy and all the kings of the earth paying homage to them, as also everybody, young and old, engaged in doing good unto them, and reflecting also on the splendour and prosperity of the illustrious sons of Pandu, Duryodhana, the son of Dhritarashtra, became pale.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरूध्वह! पार्थर संतोषवन्नु, अवरिगॆ वशराद पार्थिवरन्नु, अवर सण्ण मक्कळन्नू सेरिसि ऎल्लर हितवन्ने सर्वलोकवू बयसुत्तिरुवुदन्नु, महात्म पांडवर इतर अत्युन्नत महिमॆगळन्नु नोडि धार्तराष्ट्र दुर्योधननु विवर्णनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -421,6 +491,11 @@ And beholding the Pandavas happy and all the kings of the earth paying homage to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धीमंत धर्मराजन आ अनुपम सुंदर सभॆय कुरिते योचिसुत्ता एकाग्रनागि प्रमत्तनागि हॊरट धृतराष्ट्र पुत्र दुर्योधननु पुनः पुनः मातनाडुत्तिद्द सुबलजनल्लि एनन्नू मातनाडलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -487,6 +562,11 @@ And Sakuni, beholding him absent-minded, said,--'O Duryodhana, why art thou proc
 "Duryodhana replied,--O uncle, beholding this whole earth owning the sway of Yudhishthira in consequence of the might of the illustrious Arjuna's weapons and beholding also that sacrifice of the son of Pritha like unto the sacrifice of Sakra himself of great glory among the celestials, I, being filled with jealousy and burning day and night, am being dried up like a shallow tank in the summer season.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अनेकाग्रनन्नु नोडिद शकुनियु केळिदनु: “दुर्योधन! याव कारणक्कागि ई रीति निट्टिसुरुबिडुत्ता प्रयाणिसुत्तिरुवॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेकाग्रं तु तं दृष्ट्वा शकुनिः प्रत्यभाषत।  
@@ -526,6 +606,15 @@ And Sakuni, beholding him absent-minded, said,--'O Duryodhana, why art thou proc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “महात्म श्वेताश्वन अस्त्रप्रतापदिंद गॆल्लल्पट्ट इडी पृथ्विये युधिष्ठिरन वशवादुदन्नु नानु कंडॆ.
+
+माव! महाद्युति! देवतॆगळल्लि शक्रन यज्ञवु हेगिरुत्तदॆयो हागॆ नडॆद पार्थन यज्ञवन्नु नोडिदॆ.
+
+हगलु रात्रि सुडुत्तिरुव असूयॆयु नन्नन्नु तुंबिकॊंडिदॆ मत्तु बेसगॆयल्लि बत्तिहोगुव कॊळदंतॆ नानु सॊरगुत्तिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -574,6 +663,11 @@ _दुर्योधनने कहा—_ मामाजी! मैंन�
 Behold, when Sisupala was slain by the chief of the Satwatas, there was no man to take the side of Sisupala.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नोडु! सात्वतमुख्यनु शिशुपालनन्नु उरुळिसिदनु. आदरू अवनन्नु बॆंबलिसुव याव पुरुषनू अल्लिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य सात्वतमुख्येन शिशुपालो निपातितः।  
@@ -604,6 +698,11 @@ Behold, when Sisupala was slain by the chief of the Satwatas, there was no man t
 Consumed by the fire of the Pandava, they all forgave that offence; otherwise who is there that could forgive it?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवोद्भव वह्नियिंद सुडुत्तिरुव आ राजरु अवर अपराधवन्नु क्षमिसिदरु. आदरू अदन्नु यारुतानॆ क्षमिसबल्लरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दह्यमाना हि राजानः पाण्डवोत्थेन वह्निना।  
@@ -627,6 +726,11 @@ Consumed by the fire of the Pandava, they all forgave that offence; otherwise wh
 <details><summary>Ganguli</summary>
 
 That highly improper act of grave consequence done by Vasudeva succeeded in consequence of the power of the illustrious son of Pandu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवन यथायुक्त महाकार्यदिंदागि महात्म प्रतापि पांडवरु यशस्वियादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -653,6 +757,11 @@ That highly improper act of grave consequence done by Vasudeva succeeded in cons
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये राजनिगॆंदु विविध रत्नगळन्नु तंदु तॆरिगॆ कॊडुव वैश्यरंतॆ नृपरु कौंतेयन उपस्थितियल्लिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -683,6 +792,11 @@ That highly improper act of grave consequence done by Vasudeva succeeded in cons
 <details><summary>Ganguli</summary>
 
 And so many monarchs also brought with them various kinds of wealth for king Yudhishthira, the son of Kunti, like tribute-paying Vaisyas! Beholding Yudhishthira's prosperity of such splendour, my heart burneth, efflicted with jealously, although it behoveth me not to be jealous.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवर आ संपत्तन्नु नोडि नानु असूयॆय वशदल्लि बंदु औचित्यवल्लदिद्दरू सुडुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -736,6 +850,11 @@ And so many monarchs also brought with them various kinds of wealth for king Yud
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बॆंकियल्लियादरू बीळुत्तेनॆ, विषवन्नादरू सेविसुत्तेनॆ, अथवा नीरिनल्लि मुळुगुत्तेनॆ, आदरॆ इन्नु जीविसुवुदन्नु सहिसलारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वह्निमेव प्रवेक्ष्यामि भक्षयिष्यामि वा विषम्।  
@@ -759,6 +878,11 @@ And so many monarchs also brought with them various kinds of wealth for king Yud
 <details><summary>Ganguli</summary>
 
 I cannot live.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याकॆंदरॆ याव सत्वयुत मनुष्य ताने तन्न प्रतिस्पर्धिगळु वृद्धियागुवुदन्नु मत्तु स्वतः हानियन्नु हॊंदुवुदन्नु नोडियू सहिसिकॊळ्ळुत्तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -786,6 +910,11 @@ I cannot live.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिगॆ दॊरकिरुव श्रेयस्सन्नु नानु सहिसिकॊंडॆनॆंदरॆ नानु स्त्रीयू आगिरलिक्किल्ल स्त्रीयल्लदॆयू इरलिक्किल्ल अथवा पुरुषनू आगिरलिक्किल्ल पुरुषनल्लदॆयू इरलिक्किल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -817,6 +946,11 @@ I cannot live.
 What man is there in the world possessed of vigour who can bear to see his foes in the enjoyment of prosperity and himself in destitution?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथ्वियल्लि अवर ईश्वरत्ववन्नु मत्तु अंथह संपत्तु, अंथह यज्ञवन्नु नोडिद नन्नंथह यारु ताने ज्वरदिंद सुडुवुदिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईश्वरत्वं पृथिव्याश्च वसुमत्तां च तादृशीम्।  
@@ -840,6 +974,13 @@ What man is there in the world possessed of vigour who can bear to see his foes 
 <details><summary>Ganguli</summary>
 
 Therefore I who bear to see that accession of prosperity and fortune (in my foes) am neither a woman nor one that is not a woman, neither also a man nor one that is not a man. Beholding their sovereignty over the world and vast affluence, as also that sacrifice, who is there like me that would not smart under all that? Alone I am incapable of acquiring such royal prosperity; nor do I behold allies that could help me in the matter. It is for this that I am thinking of self-destruction.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानॊब्बने अंथह नृपश्रीयन्नु पडॆयलु शक्यनिल्ल. ननगॆ सहायमाडुव यारन्नु कूड नानु काणुत्तिल्ल[^bmr_02_043_43_5]. आदुदरिंद नानु मृत्युवन्ने योचिसुत्तिद्देनॆ.
+
+[^bmr_02_043_43_5]: कृष्णनु पांडवरिगॆ सहायमाडुव हागॆ तनगॆ सहाय माडुववरु यारू इल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -872,6 +1013,11 @@ Therefore I who bear to see that accession of prosperity and fortune (in my foes
 Beholding that great and serene prosperity of the son of Kunti, I regard Fate as supreme and exertions fruitless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंतीसुतनु ऒट्टुगूडिसिरुव आ शुभ्र श्रीयन्नु नोडि ननगन्निसुत्तदॆ: दैववे पर, पौरुषवॆल्लवू निरर्थक.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवमेव परं मन्ये पौरुषं च निरर्थकम्।  
@@ -897,6 +1043,11 @@ Beholding that great and serene prosperity of the son of Kunti, I regard Fate as
 O son of Suvala, formerly I strove to compass his destruction. But baffling all my efforts he hath grown in prosperity even like the lotus from within a pool of water. It is for this that I regard Fate as supreme and exertions fruitless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सौबल! हिंदॆ नानु अवन विनाशक्कॆ पयत्निसिदॆ. आदरॆ अवॆल्लवन्नु अतिक्रमिसि अवनु नीरिनल्लिन पंकजदंतॆ वृद्धियागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतो यत्नो मया पूर्वं विनाशे तस्य सौबल।  
@@ -920,6 +1071,11 @@ O son of Suvala, formerly I strove to compass his destruction. But baffling all 
 <details><summary>Ganguli</summary>
 
 Behold, the sons of Dhritarashtra are decaying and the sons of Pritha are growing day by day. Beholding that prosperity of the Pandavas, and that assembly house of theirs, and those menials laughing at me, my heart burneth as if it were on fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरिंद ननगन्निसुत्तदॆ: दैववे पर, पौरुषवु निरर्थक. धार्तराष्ट्ररु नित्यवू कुसियुत्तिद्दारॆ मत्तु पार्थरु वर्धिसुत्तिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -948,6 +1104,11 @@ Behold, the sons of Dhritarashtra are decaying and the sons of Pritha are growin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवर संपत्तु, सभॆ, मत्तु अल्लिय कावलुगाररु माडिद अपहास इवॆल्लवू नन्नन्नु अग्नियंतॆ सुडुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहं श्रियं च तां दृष्ट्वा सभां तां च तथाविधाम्।  
@@ -973,6 +1134,11 @@ Behold, the sons of Dhritarashtra are decaying and the sons of Pritha are growin
 Therefore, O uncle, know me now as deeply grieved and filled with jealousy, and speak of it to Dhritarashtra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माव! इंदु ई कहि दुःखवन्नु अनुभविसलु बिडु मत्तु नन्नन्नु समावेशगॊंडिरुव असूयॆय कुरितु धृतराष्ट्रनल्लि निवेदिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मामभ्यनुजानीहि मातुलाद्य सुदुःखितम्।  
@@ -982,6 +1148,11 @@ Therefore, O uncle, know me now as deeply grieved and filled with jealousy, and 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मामाजी! अब मुझे (मरनेके लिये) आज्ञा दीजिये, क्योंकि मैं बहुत दुःखी हूँ और ईर्ष्याकी आगमें जल रहा हूँ। महाराज धृतराष्ट्रको मेरी यह अवस्था सूचित कर दीजियेगा॥४०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि द्यूतपर्वदल्लि दुर्योधनसंताप ऎन्नुव नलवत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

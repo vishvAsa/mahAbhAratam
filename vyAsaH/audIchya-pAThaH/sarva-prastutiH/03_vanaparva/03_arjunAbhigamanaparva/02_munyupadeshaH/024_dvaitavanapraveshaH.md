@@ -22,6 +22,11 @@ title_full = "024 पाण्डवोंका द्वैतवनमें 
 
 पाण्डवोंका द्वैतवनमें जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवरु द्वैतवनवन्नु प्रवेशिसि नॆलॆसिद्दुदु (1-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "024 पाण्डवोंका द्वैतवनमें 
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "After they had departed, Yudhishthira the virtuous son of Kunti, unwavering in his promises, addressed all his brothers, saying, 'We shall have to dwell in the solitary forest for these twelve years. Search ye, therefore, in this mighty forest for some spot abounding in birds and deer and flowers and fruits, beautiful to behold, and auspicious, and inhabited by virtuous persons and where we may dwell pleasantly for all these years!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवरु हॊरटुहोद नंतर सत्यसंगर, धर्मात्म, कौंतेय युधिष्ठिरनु तन्न तम्मंदिरॆल्लरिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ई हन्नॆरडु वर्षगळु नावु निर्जन वनदल्लि वासिसबेकु. आदुदरिंद महारण्यदल्लि बहळष्टु मृगजिंकॆगळिरुव, बहळ पुष्पफलगळिंद रम्यवागिरुव, मंगळकर, पुण्यजनरु बरलु उचितवाद, आरोग्यकर, ई ऎल्ल वर्षगळू सुखकरवागि वासमाडबल्ल प्रदेशवन्नु नोडोण.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -128,6 +143,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Thus addressed by Yudhishthira, Dhananjaya replied unto the son of Dharma, after reverencing the illustrious king as if he were his spiritual preceptor.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळिद धर्मराजनिगॆ धनंजयनु, गुरुविगॆ हेगो हागॆ आ मनस्वि, मानवगुरुवन्नु गौरविसि उत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ते प्रत्युवाच धर्मराजं धनंजयः।  
@@ -158,6 +178,11 @@ Thus addressed by Yudhishthira, Dhananjaya replied unto the son of Dharma, after
 And Arjuna said, 'Thou hast respectfully waited upon all the great and old Rishis. There is nothing unknown to thee in the world of men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “नीनादरो महर्षिगळ, वृद्धर पादगळन्नु पूजिसि कालकळॆदवनु. मानुष लोकदल्लि निनगॆ तिळियदे इरुवुदु एनू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवानेव महर्षीणां वृद्धानां पर्युपासिता।  
@@ -181,6 +206,11 @@ _अर्जुन बोले—_ आर्य! आप स्वयं ही
 <details><summary>Ganguli</summary>
 
 And O bull of the Bharata race, thou hast always waited with reverence upon Brahmanas including Dwaipayana and others, and Narada of great ascetic merit, who with senses under control, ever goeth to the gates of all the world from the world of the gods unto that of Brahma, including that of the Gandharvas and Apsaras! And thou knowest, without doubt, the opinions of the Brahmanas, and, O king, their prowess also! And O monarch, thou knowest what is calculated to do us good!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! नीनु नित्यवू द्वैपायनने मॊदलाद, सर्वलोकद्वारगळिगॆ - देवलोकदिंद ब्रह्मलोक, मत्तु गंधर्व-अप्सर लोकगळिगू, नित्यवू संचरिसुव नारदनन्नू सेरि महातपस्वि ब्राह्मणर उपासनॆयन्नु माडिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -228,6 +258,11 @@ And O bull of the Bharata race, thou hast always waited with reverence upon Brah
 And O great king, we will live wherever thou likest!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणर सर्व गतियन्नु तिळिदिद्दीयॆ ऎन्नुवुदरल्लि संशयवे इल्ल. पार्थिव! नीनु अवरॆल्लर प्रभावगळन्नू कूड तिळिदिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुभावांश्च जानासि ब्राह्मणानां न संशयः।  
@@ -252,6 +287,11 @@ And O great king, we will live wherever thou likest!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! श्रेयकारणवन्नु नीने तिळिदिद्दीयॆ. आदुदरिंद महाराज! नीनु ऎल्लि बयसुत्तीयो अल्लिये निवासवन्नु माडोण.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -283,6 +323,11 @@ And O great king, we will live wherever thou likest!
 Here is this lake, full of sacred water, called Dwaitavana, abounding with flowers, and delightful to look at, and inhabited by many species of birds. If, O king, it pleaseth thee, here should we like to dwell these twelve years!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदु द्वैतवन ऎंब हॆसरिन पुण्यजनरु बरुव, बहळष्टु पुष्पफलगळिंद कूडि रम्यवाद, नाना पक्षिगणगळु बरुव सरोवर.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं द्वैतवनं नाम सरः पुण्यजलोचितम्।  
@@ -311,6 +356,11 @@ Here is this lake, full of sacred water, called Dwaitavana, abounding with flowe
 <details><summary>Ganguli</summary>
 
 Thinkest thou otherwise?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ऒंदुवेळॆ निनगॆ अनुमतियिद्दरॆ इल्लिये हन्नॆरडु वर्षगळन्नु कळॆयोण ऎंदु ननगन्निसुत्तदॆ. अथवा नीनु बेरॆ स्थळवन्नु योचिसिद्दीया?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -354,6 +404,11 @@ Thinkest thou otherwise?'
 Yudhishthira replied, 'O Partha, what thou hast said recommendeth itself to me! Let us go that sacred and celebrated and large lake called Dwaitavana!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पार्थ! नीनु हेळिदुदन्नु नानु ऒप्पिकॊळ्ळुत्तेनॆ. पुण्यवू विख्यातवू आद महा द्वैतवन सरोवरक्कॆ होगोण.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममाप्येतन्मतं पार्थ त्वया यत् समुदाहृतम्।  
@@ -384,6 +439,11 @@ _युधिष्ठिरने कहा—_ पार्थ! तुमन�
 "Vaisampayana continued, "Then the virtuous son of Pandu, accompanied by numerous Brahmanas, all went to the sacred lake called Dwaitavana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर धर्मचारि सर्व पांडवरु बहळष्टु ब्राह्मणरॊडनॆ पुण्य द्वैतवनक्कॆ हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते प्रययुः सर्वे पाण्डवा धर्मचारिणः।  
@@ -411,6 +471,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And Yudhishthira was surrounded by numerous Brahmanas some of whom sacrificed with fire and some without it and some of whom, devoted to the study of the Vedas, lived upon alms or were of the class called Vanaprasthas. And the king was also surrounded by hundreds of Mahatmas crowned with ascetic success and of rigid vows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्निहोत्रगळन्नु इट्ट ब्राह्मणरु, अग्निहोत्रविल्लदवरु, स्वाध्यायिगळु, भिक्षुगळु, जपिगळु मत्तु वनवासिगळु इद्दरु.
+
+युधिष्ठिरन जॊतॆ होगुत्तिद्दवरल्लि बहळष्टु नूरु ब्राह्मणरु, तपस्विगळु, सत्यशीलरु संशितव्रतरु इद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणाः साग्निहोत्राश्च तथैव च निरग्नयः।  
@@ -436,6 +503,11 @@ And Yudhishthira was surrounded by numerous Brahmanas some of whom sacrificed wi
 <details><summary>Ganguli</summary>
 
 And those bulls of the Bharata race, the sons of Pandu setting out with those numerous Brahmanas, entered the sacred and delightful woods of Dwaita.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ बहळष्टु ब्राह्मणरॊंदिगॆ प्रयाणमाडि भरतर्षभ पांडवरु पुण्यवू रम्यवू आद द्वैतवनवन्नु प्रवेशिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -468,6 +540,11 @@ And those bulls of the Bharata race, the sons of Pandu setting out with those nu
 <details><summary>Ganguli</summary>
 
 And the king saw that mighty forest covered on the close of summer with Salas, and palms, and mangoes, and Madhukas, and Nipas and Kadamvas and Sarjjas and Arjunas, and Karnikars, many of them covered with flowers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बेसगॆय कॊनॆयागिद्दुदरिंद राष्ट्रपतियु आ महावनदल्लि हूगळन्नु सुरिसुत्तिद्द शाल, मावु, ताळॆ, मधूक, कदंब, सर्ज, अर्जुन मत्तु मल्लिगॆय मरगळन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -510,6 +587,11 @@ And the king saw that mighty forest covered on the close of summer with Salas, a
 And flocks of peacocks and Datyuhas and Chakoras and Varhins and Kokilas, seated on the tops of the tallest trees of that forest were pouring forth their mellifluous notes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वनद महाद्रुमगळ तुदियल्लि मनोरम गायनवन्नु हाडुत्तिद्द नविलुगळु, चकोर गणगळु, काननकोकिलगळु इद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाद्रुमाणां शिखरेषु तस्थु-  
@@ -537,6 +619,11 @@ And flocks of peacocks and Datyuhas and Chakoras and Varhins and Kokilas, seated
 <details><summary>Ganguli</summary>
 
 And the king also saw in that forest mighty herds of gigantic elephants huge as the hills, with temporal juice trickling down in the season of rut, accompanied by herds of she-elephants.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ वनदल्लि राष्ट्रपतियु, पर्वतगळंतॆ तोरुत्तिद्द मदोत्कट सलगगळन्नॊडगूडिद अति दॊड्ड आनॆय हिंडुगळन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -573,6 +660,11 @@ And the king also saw in that forest mighty herds of gigantic elephants huge as 
 And approaching the beautiful Bhogavati (Saraswati), the king saw many ascetics crowned with success in the habitations in that forest, and virtuous men of sanctified souls clad in barks of trees and bearing matted locks on their heads. And descending from their cars, the king that foremost of virtuous men with his brothers and followers entered that forest like Indra of immeasurable energy entering heaven. And crowds of Charanas and Siddhas, desirous of beholding the monarch devoted to truth, came towards him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनोरमॆ भोगवतियन्नु समीपिसि आ वनदल्लि वासिसुत्तिद्द धृतात्मरन्नू, चीरजटाधारणिगळन्नू, अनेक सिद्धर्षिगणगळन्नू नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनोरमां भोगवतीमुपेत्य  
@@ -607,6 +699,11 @@ And approaching the beautiful Bhogavati (Saraswati), the king saw many ascetics 
 And the dwellers of that forest stood surrounding that lion among king possessed of great intelligence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यानदिंदिळिदु आ धर्मात्मवंतरल्लिये श्रेष्ठ राजनु, अमितौजस त्रिविष्टपरॊंदिगॆ शक्रनु हेगो हागॆ तम्मंदिरु मत्तु तन्न जनर जॊतॆ आ काननवन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स यानादवरुह्य राजा  
@@ -634,6 +731,11 @@ And the dwellers of that forest stood surrounding that lion among king possessed
 <details><summary>Ganguli</summary>
 
 And saluting all the Siddhas, and saluted by them in return as a king or a god should be, that foremost of virtuous men entered the forest with joined hands accompanied by all those foremost of regenerate ones. And the illustrious and virtuous king, saluted in return by those virtuous ascetics that had approached him, sat down in their midst at the foot of a mighty tree decked with flowers, like his father (Pandu) in days before.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ सत्यसंध नरेंद्रसिंहनन्नु नोडलु कुतूहलदिंद चारण सिद्धर गणगळू, इतर वनवासिगळू कॆळगिळिदु आ मनस्विनियन्नु सुत्तुवरॆदु निंतरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -671,6 +773,11 @@ And saluting all the Siddhas, and saluted by them in return as a king or a god s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु अल्लि ऎल्ल सिद्धरिगू अभिवंदिसिदनु मत्तु राज अथवा देवतॆयंतॆ अवरिंद गौरविसल्पट्टनु. आ धर्मभृतरल्लि वरिष्ठनु सर्व द्विजाग्ररॊडनॆ अंजली बद्धनागि प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तत्र सिद्धानभिवाद्य सर्वान्  
@@ -694,6 +801,11 @@ And saluting all the Siddhas, and saluted by them in return as a king or a god s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ पुण्यशील महात्मनु तंदॆयंतॆ धर्मपर तपस्विगळिंद स्वागतगॊंडनु. नंतर राजनु हूगळिंद तुंबिद्द ऒंदु महावृक्षद बुडदल्लि कुळितुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -727,6 +839,11 @@ And saluting all the Siddhas, and saluted by them in return as a king or a god s
 <details><summary>Ganguli</summary>
 
 And those chiefs of the Bharata race viz., Bhima and Dhananjaya and the twins and Krishna and their followers, all fatigued, leaving their vehicles, sat themselves down around that best of kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतप्रबर्हराद भीम, कृष्णा, धनंजय, यमळरु मत्तु आ नरेंद्रन अनुचररॆल्लरू वाहनगळन्नु बिट्टु कॆळगिळिदु बंदु अल्लि कुळितुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -764,6 +881,11 @@ And those chiefs of the Bharata race viz., Bhima and Dhananjaya and the twins an
 And that mighty tree bent down with the weight of creepers, with those five illustrious bowmen who had come there for rest sitting under it, looked like a mountain with (five) huge elephants resting on its side."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆळगॆ इळिदिद्द बळ्ळिगळन्नु हॊंदिद्द आ महामरवु अल्लिगॆ वासिसलु बंदिरुव आ ऐवरु महात्म पांडव उग्रधन्विगळिंद आनॆगळ हिंडुगळन्नु हॊंदिद्द महागिरियंतॆ तोरितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लतावतानावनतः स पाण्डवै-  
@@ -775,6 +897,11 @@ And that mighty tree bent down with the weight of creepers, with those five illu
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जैसे महान् पर्वत यूथपति गजराजोंसे सुशोभित होता है, उसी प्रकार, लतासमूहसे झुका हुआ वह महान् वृक्ष वहाँ निवासके लिये आये हुए पाँच धनुर्धर महात्मा पाण्डवोंद्वारा शोभा पाने लगा॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि कैरातपर्वदल्लि द्वैतवनप्रवेशदल्लि इप्पत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

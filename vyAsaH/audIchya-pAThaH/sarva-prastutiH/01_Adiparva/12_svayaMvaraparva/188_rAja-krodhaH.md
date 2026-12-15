@@ -22,6 +22,11 @@ title_full = "188 द्रुपदको मारनेके लिये �
 
 द्रुपदको मारनेके लिये उद्यत हुए राजाओंका सामना करनेके लिये भीम और अर्जुनका उद्यत होना और उनके विषयमें भगवान् श्रीकृष्णका बलरामजीसे वार्तालाप
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रौपदियन्नु ब्राह्मणनिगॆ कॊडुवुदन्नु नॆरॆद क्षत्रियरु प्रतिभटिसुवुदु (1-13). भीमार्जुनरु द्रुपदनन्नु आक्रमण माडलु मुन्नुग्गुत्तिरुव राजरन्नु ऎदुरिसि तडॆदुदु (14-16). कृष्णनु पांडवरन्नु गुरुतिसि, पुनः बलरामनिगॆ हेळुवुदु (17-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "188 द्रुपदको मारनेके लिये �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजनु कन्यॆयन्नु आ महात्म ब्राह्मणनिगॆ कॊडबेकॆंदिरुवाग, नॆरॆदिद्द महीपतिगळॆल्ला कोपगॊंडु परस्पररन्नु नोडतॊडगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -62,6 +72,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“इल्लि नॆरॆदिरुव नम्मॆल्लरन्नू तृणीकरिसि अतिक्रमिसि, स्त्रीयरल्ले श्रेष्ठ द्रौपदियन्नु ऒब्ब ब्राह्मणनिगॆ कॊडलु तॊडगिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मानयमतिक्रम्य तृणीकृत्य च संगतान्।  
@@ -81,6 +96,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नमगॆ अगौरववन्नु तोरिसुव ई दुरात्मनन्नु कॊल्लोण. वृद्धरिगॆ अथवा गुणवंतरिगॆ तगलुव सत्कारक्कॆ इवनु अर्हनल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +153,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई नृपद्वेषि, दुराचारियन्नु पुत्रर समेत कॊल्लोण. मॊदलु ऎल्ल नराधिपरन्नू अह्वानिसि, सत्करिसि, सरियागि भोजनगळन्नॆल्ल इत्तु नंतर अवरन्ने निंदनॆमाडुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं हि सर्वानाहूय सत्कृत्य च नराधिपान्।  
@@ -152,6 +177,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवगणक्कॆ समान ई राजसमावेषदल्लि, तनगॆ सरिसाटियाद यारॊब्ब नृपनू काणदे इरलु हेगॆ साद्य?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -187,6 +217,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'When the king (Drupada) expressed his desire of bestowing his daughter on that Brahmana (who had shot the mark), all those monarchs who had been invited to the Swayamvara, looking at one another, were suddenly filled with wrath. And they said, 'Passing us by and treating the assembled monarchs as straw this Drupada desireth to bestow his daughter--that first of women,--on a Brahmana! Having planted the tree he cutteth it down when it is about to bear fruit. The wretch regardeth us not: therefore let us slay him. He deserveth not our respect nor the veneration due to age. Owing to such qualities of his, we shall, therefore, slay this wretch that insulteth all kings, along with his son. Inviting all the monarchs and entertaining them with excellent food, he disregardeth us at last. In this assemblage of monarchs like unto a conclave of the celestials, doth he not see a single monarch equal unto himself? The Vedic declaration is well-known that the Swayamvara is for the Kshatriyas. The Brahmanas have no claim in respect of a selection of husband by a Kshatriya damsel. Or, ye kings, if this damsel desireth not to select any one of us as her lord, let us cast her into the fire and return to our kingdoms. As regards this Brahmana, although he hath, from officiousness or avarice, done this injury to the monarchs, he should not yet be slain; for our kingdoms, lives, treasures, sons, grandsons, and whatever other wealth we have, all exist for Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरिगॆ स्वयंवरदल्लि भागवहिसुव अधिकारविल्ल. श्रुतिगळप्रकार स्वयंवरवु क्षत्रियरिगॆ मात्र.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च विप्रेष्वधीकारो विद्यते वरणं प्रति।  
@@ -206,6 +241,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा ऒंदुवेळॆ ई कन्यॆगॆ नम्मल्लि यारू बेडवंतिद्दरॆ, इवळन्नु अग्नियल्लि हाकि नावॆल्लरू नम्म नम्म राष्ट्रगळिगॆ मरळोण.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -227,6 +267,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तिळुवळिकॆ इल्लदॆयॊ अथवा लोभदिंदलो पार्थिवेंद्ररॆल्लरिगू अप्रियवादद्दन्नु माडिद्दरू ई ब्राह्मणनन्नु कॊल्लुवुदादरू हेगॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणो यदि चापल्याल्लोभाद् वा कृतवानिदम्।  
@@ -246,6 +291,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नम्म राज्य, जीवन, संपत्तु, पुत्ररु, पौत्ररु, मत्तु सम्मल्लिरुव सर्वस्व धनवू ब्राह्मणार्थवे अल्लवॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +322,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Something must be done here (even unto him), so that from fear of disgrace and the desire of maintaining what properly belongeth unto each order, other Swayamvaras may not terminate in this way.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरू नम्म धर्मवन्नु अपमानदिंद रक्षिसबेकु मत्तु इतर स्वयंवरगळु इदरंतॆ नडॆयदे इरुवहागॆ नोडिकॊळ्ळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवमानभयाच्चैव स्वधर्मस्य च रक्षणात्।  
@@ -295,6 +350,11 @@ Something must be done here (even unto him), so that from fear of disgrace and t
 <details><summary>Ganguli</summary>
 
 "Having addressed one another thus, those tigers among monarchs endued with arms like unto spiked iron maces, took up their weapons and rushed at Drupada to slay him then and there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई प्रकार मातनाडिकॊळ्ळुत्ता राजशार्दूलरॆल्लरू उद्वेगगॊंडु आयुधगळॆन्नित्तिकॊंडु दृपदनन्नु मुगिसि बिडुव उद्देशदिंद आयुधगळन्नु बीसुत्ता मुन्नुग्गिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -328,6 +388,11 @@ Something must be done here (even unto him), so that from fear of disgrace and t
 And Drupada beholding those monarchs all at once rushing towards him in anger with bows and arrows, sought, from fear, the protection of the Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तम्म तम्म बिल्लु बाणगळन्नु हिडिदु कोपदिंद मेलॆ बीळुत्तिरुव नृपरन्नु कंड द्रुपदनु भयगॊंडु ब्राह्मणर शरणुहॊक्कनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् गृहीतशरावापान् क्रुद्धानापततो बहून्।  
@@ -359,6 +424,11 @@ And Drupada beholding those monarchs all at once rushing towards him in anger wi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ अरिंदम वीर पांडुपुत्ररु मदिसिद आनॆगळंतॆ शीघ्रवागि राजरन्नु ऎदुरिसि मुंदॆबंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेगेनापततस्तांस्तु प्रभिन्नानिव वारणान् ।  
@@ -386,6 +456,11 @@ And Drupada beholding those monarchs all at once rushing towards him in anger wi
 But those mighty bowmen (Bhima and Arjuna) of the Pandavas, capable of chastising all foes, advanced to oppose those monarchs rushing towards them impetuously like elephants in the season of rut. Then the monarchs with gloved fingers and upraised weapons rushed in anger at the Kuru princes, Bhima and Arjuna, to slay them. Then the mighty Bhima of extraordinary achievements, endued with the strength of thunder, tore up like an elephant a large tree and divested it of its leaves. And with that tree, the strong-armed Bhima, the son of Pritha, that grinder of foes, stood, like unto the mace-bearing king of the dead (Yama) armed with his fierce mace, near Arjuna that bull amongst men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तम्म आयुधगळन्नु मेलॆत्ति अंगुली बद्धराद महीक्षितरु कुरुराजपुत्ररन्नु कॊल्ललु अर्जुन-भीमसेनर मेलॆ ऎरगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समुत्पेतुरुदायुधास्ते  
@@ -409,6 +484,11 @@ But those mighty bowmen (Bhima and Arjuna) of the Pandavas, capable of chastisin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अद्भुत वीर्यकर्मि, महाबलि, वज्रसमान वीर्यवंत भीमनु एकवीरनागि ऒंदु वृक्षवन्नु कित्तु कैयल्लि हिडिदु गजेंद्रनंतॆ अदरल्लिरुव ऎलॆगळन्नॆल्ल उदुरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -437,6 +517,11 @@ But those mighty bowmen (Bhima and Arjuna) of the Pandavas, capable of chastisin
 <details><summary>Ganguli</summary>
 
 And beholding that feat of his brother, Jishnu of extraordinary intelligence, himself also of inconceivable feats, wondered much.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रिपुप्रमथि दीर्घबाहु पार्थनु पितृराजनु तन्न उग्र दंडवन्नु हिडियुवंतॆ आ मरवन्नु हिडिदु पुरुषर्षभ पार्थ अर्जुनन पक्कदल्लि निंतनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -497,6 +582,11 @@ And equal unto Indra himself in achievements, shaking off all fear he stood with
 And beholding those feats of both Jishnu and his brother, Damodara (Krishna) of superhuman intelligence and inconceivable feats, addressing his brother, Halayudha (Valadeva) of fierce energy, said, 'That hero there, of tread like that of a mighty lion, who draweth the large bow in his hand four full cubits in length, is Arjuna!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अचिंत्यकर्मि जिष्णु मत्तु अवन सहोदरर मनुष्यरिगॆ मीरिद कृत्यवन्नु कंड दामोदरनु तन्न अण्ण उग्रवीर्य हलायुधनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् प्रेक्ष्य कर्मातिमनुष्यबुद्धि-  
@@ -536,6 +626,13 @@ And beholding those feats of both Jishnu and his brother, Damodara (Krishna) of 
 There is no doubt, O Sankarshana, about this, if I am Vasudeva. That other hero who having speedily torn up the tree hath suddenly become ready to drive off the monarchs is Vrikodara! For no one in the world, except Vrikodara, could today perform such a feat in the field of battle. And that other youth of eyes like unto lotus-petals, of full four cubits height, of gait like that of a mighty lion, and humble withal, of fair complexion and prominent and shining nose, who had, a little before, left the amphitheatre, is Dharma's son (Yudhishthira).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“संकर्षण! नानु वासुदेवनॆन्नुवुदरल्लि हेगॆ संदेहवे इल्लवो हागॆ मदिसिद वृषभनंतिरुव महाधनस्सन्नु बग्गिसिद अवनु अर्जुननॆन्नुवुदरल्लि संदेहवे इल्ल.
+
+तन्न बलदिंद वृक्षवन्नु कित्तु ईग राजरुगळन्नु ऎदुरिसुत्तिरुववनु वृकोदर. याकॆंदरॆ इंथह कृत्यवन्नु माडुव बेरॆ याव मर्त्यनू ई भूमियल्लिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य एष सिंहर्षभखेलगामी  
@@ -565,6 +662,11 @@ There is no doubt, O Sankarshana, about this, if I am Vasudeva. That other hero 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ईगागले हॊरटुहोद कमलपत्राक्ष, तॆळुदेहि, सिंहनडुगॆय, विनीत, गौरवर्णद हॊळॆयुत्तिरुव उद्दनॆय सुंदर मूगिन महात्मनु धर्मराजने इद्दिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -598,6 +700,11 @@ There is no doubt, O Sankarshana, about this, if I am Vasudeva. That other hero 
 <details><summary>Ganguli</summary>
 
 The two other youths, like unto Kartikeya, are, I suspect, the sons of the twin Aswins.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कार्तिकेयरंतॆ तोरुत्तिद्द आ इब्बरु कुमाररु अश्विनी देवतॆगळ पुत्ररिरबेकॆंदे नन्न अभिप्राय. याकॆंदरॆ पांडुपुत्ररु मत्तु कुंतियु जतुगृहद बॆंकियिंद तप्पिसिकॊंडरु ऎंदु केळिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -676,6 +783,11 @@ The two other youths, like unto Kartikeya, are, I suspect, the sons of the twin 
 I heard that the sons of Pandu along with their mother Pritha had all escaped from the conflagration of the house of lac.' Then Halayudha of complexion like unto that of clouds uncharged with rain, addressing his younger brother (Krishna), said with great satisfaction, 'O, I am happy to hear, as I do from sheer good fortune, that our father's sister Pritha with the foremost of the Kaurava princes have all escaped (from death)!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निर्मल हलायुधनु “नम्म तंदॆय सहोदरि पृथाळिगॆ कौरवाग्रर सहित बिडुगडॆ दॊरकिदुदन्नु केळि ननगॆ बहळ संतोषवागिदॆ” ऎंदु तन्न सहोदरनिगॆ हेळिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीन्निर्जलतोयदाभो  
@@ -687,6 +799,11 @@ I heard that the sons of Pandu along with their mother Pritha had all escaped fr
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जलहीन मेघके समान गौरवर्णवाले हलधर (बलरामजी)-ने अपने छोटे भाई श्रीकृष्णकी बातपर विश्वास करके उनसे कहा—‘भैया! कुरुकुलके श्रेष्ठ वीर पाण्डवोंसहित अपनी बुआ कुन्तीको लाक्षागृहसे बची हुई देखकर मुझे बड़ी प्रसन्नता हुई है’॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि स्वयंवरपर्वदल्लि कृष्णवाक्यदल्लि नूराऎंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

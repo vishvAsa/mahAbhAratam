@@ -14,6 +14,11 @@ title_full = "332 शुकदेवजीकी ऊर्ध्वगतिक�
 
 शुकदेवजीकी ऊर्ध्वगतिका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शुकन ऊर्ध्वगतिय वर्णनॆ (1-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,15 @@ title_full = "332 शुकदेवजीकी ऊर्ध्वगतिक�
 <details><summary>Ganguli</summary>
 
 "'Narada said, When the vicissitudes of happiness and sorrow appear or disappear, the transitions are incapable of being prevented by either wisdom or policy or exertion. Without allowing oneself to fall away from one's true nature, one should strive one's best for protecting one's own Self. He who betakes himself to such care and exertion, has never to languish. Regarding Self as something dear, one should always seek to rescue oneself from decrepitude, death, and disease.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भारत! व्यासन सुतनु गिरिपृष्ठवन्नेरि निर्जनवाद तृणरहितवागिद्द समप्रदेशदल्लि कुळितुकॊंडनु. [^bmr_12_319_319_1]
+
+[^bmr_12_319_319_1]: गिरिशृंगं ऎंब पाठांतरविदॆ (भारत दर्शन).
+
+क्रमयोगविदु महामुनियु शास्त्रगळल्लि हेळिरुवंतॆ पादगळिंद हिडिदु सर्वायवगळल्लियू क्रमवागि आत्मनन्नु धारणॆमाडिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -63,6 +77,13 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! क�
 <details><summary>Ganguli</summary>
 
 Mental and physical diseases afflict the body, like keen-pointed shafts shot from the bow by a strong bowman. The body of a person that is tortured by thirst, that is agitated by agony, that is perfectly helpless, and that is desirous of prolonging his life, is dragged towards destruction. Days and nights are ceaselessly running bearing away in their current the periods of life of all human beings. Like currents of rivers, these flow ceaselessly without ever turning back. The ceaseless succession of the lighted and the dark fortnights is wasting all mortal creatures without stopping for even a moment in this work.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वल्प समयदल्लिये सूर्योदयवागलु अवनु कैकालुगळन्नु सरियागिट्टुकॊंडु विनीतनागि पूर्वाभिमुखवागि कुळितुकॊंडनु.
+
+आ धीमाननु योगयुक्तनागि आत्मसंधानवन्नु प्रारंभिसिद  स्थळदल्लि पक्षिगळ समुदायवागली, शब्दवागली अथवा यावुदे दृश्यवागली इरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -102,6 +123,11 @@ Rising and setting day after day, the Sun, who is himself undecaying, is continu
 If the fruits of man's acts were not dependent on other circumstances, then one would obtain whatever object one would desire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वसंगगळिंदलू रहितनाद तन्न आत्मनन्नु अवनु नोडिदनु. अनंतर भास्करनन्नु नोडि शुकनु जोरागि नगतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ददर्श तदाऽऽत्मानं सर्वसंगविनिःसृतम्।  
@@ -125,6 +151,11 @@ If the fruits of man's acts were not dependent on other circumstances, then one 
 <details><summary>Ganguli</summary>
 
 Even men of restrained senses, of cleverness, and of intelligence, if destitute of acts, never succeed in earning any fruits. Others, though destitute of intelligence and unendued with accomplishments of any kind, and who are really the lowest of men, are seen, even when they do not long after success, to be crowned with the fruition of all their desires. Some one else, who is always ready to do acts of injury to all creatures, and who is engaged in deceiving all the world, is seen to wallow in happiness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मोक्षमार्गवन्नु पडॆदुकॊळ्ळलु पुनः योगवन्नु आश्रयिसि अवनु महायोगीश्वरनागि आकाशवन्ने अतिक्रमिसि होगलु सिद्धनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -160,6 +191,11 @@ Some one that sits idly, obtains great prosperity; while another, by exerting ea
 Some person again, who fears the birth of an embryo as one fears a snake of virulent poison, finds a long-lived son born unto him and who seems to be his own self come back to the stages through which he has passed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर देवर्षि नारदनिगॆ प्रदक्षिणॆ माडि आ परम ऋषिगॆ तन्न योगद कुरितु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रदक्षिणं कृत्वा देवर्षिं नारदं ततः।  
@@ -184,6 +220,11 @@ Some person again, who fears the birth of an embryo as one fears a snake of viru
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“तपोधन! महाद्युते! निनगॆ मंगळवागलि! निन्न अनुग्रहदिंद मोक्षमार्गवु गोचरितु. ईग नानु अल्लिये हॊरडुववनिद्देनॆ. इष्टवाद अल्लिगे होगुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -210,6 +251,13 @@ _शुकदेव बोले—_ महातेजस्वी तपोध
 <details><summary>Ganguli</summary>
 
 Many persons with ardent longing for offspring and cheerless on that account, after sacrificing to many deities and undergoing severe austerities, at last beget children, duly borne for ten long months (in the wombs of their spouses), that prove to be veritable wretches of their race. Others, who have been obtained through virtue of such blessed rites and observances, at once obtain wealth and grain and diverse other sources of enjoyment earned and stored by their sires. In an act of congress, when two persons of opposite sexes come into contact with one another, the embryo takes birth in the womb, like a calamity afflicting the mother. Very soon after the suspension of the vital breaths, other physical forms possess that embodied creature whose gross body has been destroyed but whose acts have all been performed with that gross body made of flesh and phlegm.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनिंद अनुज्ञातनागि द्वैपायनात्मजनु अवनन्नु वंदिसि, पुनः योगवन्नाश्रयिसि आकाशवन्नु प्रवेशिसिदनु.
+
+सुनिश्चितनागिद्द श्रीमान् व्यासपुत्रनु कैलासपृष्ठदिंद हारि आकाशवन्नु सेरि अंतरिक्षचरनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -247,6 +295,11 @@ Many persons with ardent longing for offspring and cheerless on that account, af
 Upon the dissolution of the body, another body, which is as much destructible as the one that is destroyed, is kept ready for the burnt and destroyed creature (to migrate into) even as one boat goes to another for transferring to itself the passengers of the other. In consequence of an act of congress, a drop of the vital seed, that is inanimate, is cast into the womb.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ मनस्सु मत्तु वायुविन वेगदल्लि मेलॆहोगुत्तिद्द वैनतेय समद्युति आ द्विजश्रेष्ठनन्नु सर्वभूतगळू नोडिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुद्यन्तं द्विजश्रेष्ठं वैनतेयसमद्युतिम् ।  
@@ -274,6 +327,11 @@ I ask thee, through whose or what care is the embryo kept alive? That part of th
 Even physicians, that are well-skilled and well-up in their scriptures and well-equipt with excellent medicines, are themselves afflicted by disease like animals assailed by hunters. Even if men drink many astringents and diverse kinds of medicated ghee, they are seen to be broken by decrepitude like trees by strong elephants. When animals and birds and beasts of prey and poor men are afflicted by ailments, who treats them with medicines?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नि-सूर्यर समान प्रभॆयिद्द अवनु मूरु लोकगळन्नू आत्मभावदिंद नोडुत्ता आ दिव्य मार्गदल्लिद्दुकॊंडु प्रयाणिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यवसायेन लोकांस्त्रीन् सर्वान्‌ सोऽथ विचिन्तयन्।  
@@ -295,6 +353,13 @@ Even physicians, that are well-skilled and well-up in their scriptures and well-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+एकमनस्कनागि होगुत्तिद्द आ अव्यग्र भयरहित शुकनन्नु सर्वभूतगळू – जंगम-स्थावरगळु – नोडिदवु.
+
+ऎल्ल भूतगळू यथाशक्तियागि यथान्यायवागि अवनिगॆ पूजॆगळन्नु सल्लिसिदवु. दिवौकसरु अवन मेलॆ दिव्य पुष्पवृष्टियन्नु सुरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +396,11 @@ Even physicians, that are well-skilled and well-up in their scriptures and well-
 Indeed, these are not seen to be ill.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु नोडि सर्व गंधर्व-अप्सरगणगळू विस्मितगॊंडवु. संसिद्ध ऋषिगळू परम विस्मितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्वा विस्मिताः सर्वे गन्धर्वाप्सरसां गणाः।  
@@ -350,6 +420,11 @@ Indeed, these are not seen to be ill.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“तपस्सिनिंद सिद्धियन्नु पडॆदुकॊंडिरुव ई अंतरिक्षचरनु यारु? इवन शरीरवु कॆळमुखवागिदॆ. मुखवु मेल्मुखवागिदॆ. नम्म कण्णुगळन्नु इवनु तन्नॆडॆये सॆळॆदुकॊळ्ळुत्तिद्दानॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -382,6 +457,11 @@ Indeed, these are not seen to be ill.
 Like larger animals assailing smaller ones, ailments are seen to afflict even terrible kings of fierce energy and invincible prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर मूरु लोकगळल्लियू विश्रुतनाद आ परम धीरात्मनु भास्करनन्ने नोडुत्ता पूर्वाभिमुखवागि अखिल आकाशवन्नू ऎल्लकडॆगळल्लि शब्ददिंद तुंबुत्ता मुंदॆ सारिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः परमधर्मात्मा त्रिषु लोकेषु विश्रुतः।  
@@ -402,6 +482,11 @@ Like larger animals assailing smaller ones, ailments are seen to afflict even te
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ऒम्मॆले तम्मकडॆ बरुत्तिद्द अवनन्नु नोडि पंचचूडळे मॊदलाद सर्व अप्सरगणगळू संभ्रांतमनस्करागि परमविस्मितरागि विकसित कण्णुगळिंद अवनन्नु नोडुत्ता परस्पररल्लि हेळिकॊंडवु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -436,6 +521,11 @@ Like larger animals assailing smaller ones, ailments are seen to afflict even te
 All men, reft of the power of even uttering cries indicate of pain, and overwhelmed by error and grief, are seen to be borne away along the fierce current into which they have been thrown.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“उत्तम गतियन्नाश्रयिसि याव देवतॆयु इत्त कडॆ बरुत्तिदॆ? इदु सुनिश्चित ज्ञानदिंद कूडि सकल बंधनगळिंदलू संशयगळिंदलू मुक्तवागिरुवंतिदॆ. इदर मनस्सिनल्लि आसॆ ऎंबुदे इल्लवॆंदु तोरुत्तदॆ!”.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चचूडाप्रभृतयो भृशमुत्फुल्ललोचनाः ॥ १९ ॥  
@@ -464,6 +554,11 @@ All men, reft of the power of even uttering cries indicate of pain, and overwhel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवनु ऊर्वशी मत्तु पूर्वचित्तियरु नित्यवू सेविसुव मलय ऎंब पर्वतद कडॆगॆ होदनु. आ ब्रह्मर्षिपुत्रनन्नु नोडि अवरु परम विस्मितरादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -494,6 +589,11 @@ Embodied creatures, even when seeking to conquer nature, are unable to conquer i
 Even men that are perfectly heedful, that are honest, and brave and endued with prowess, are seen to pay their adorations to men intoxicated with the pride of affluence and with even alcoholic stimulants. Some men are seen whose calamities disappear before even these are marked or noticed by them. Others there are who are seen to possess no wealth but who are free from misery of every kind. A great disparity is observable in respect of the fruits that wait upon conjunctions of acts. Some are seen to bear vehicles on their shoulders, while some are seen to ride on those vehicles. All men are desirous of affluence and prosperity. A few only have cars (and elephants and steeds) dragged (or walking) in their processions. Some there are that fail to have a single spouse when their first-wedded ones are dead; while others have hundreds of spouses to call their own. Misery and happiness are the two things that exist side by side. Men have either misery or happiness. Behold, this is a subject of wonder! Do not, however, suffer thyself to be stupefied by error at such a sight! Cast off both righteousness and sin! Cast off also truth and falsehood! Having cast off truth and falsehood, do thou then cast off that with whose aid thou shalt cast off the former! O best of Rishis, I have now told thee that which is a great misery!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“आहा! वेदाभ्यासरतनागिरुव ई द्विजन बुद्धिसमाधानवे! पितृशुश्रूषॆयिंद अनुत्तम सिद्धियन्नु पडॆदु इवनु अत्यंत स्वल्पवे कालदल्लि चंद्रनंतॆ नभक्केरुत्तिद्दानॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य ब्रह्मर्षिपुत्रस्य विस्मयं ययतुः परम्।  
@@ -519,6 +619,11 @@ Even men that are perfectly heedful, that are honest, and brave and endued with 
 <details><summary>Ganguli</summary>
 
 With the aid of such instructions, the deities (who were all human beings) succeeded in leaving the Earth for becoming the denizens of heaven!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितृभक्तनू, दृढतपस्वियू, तंदॆय मुद्दिन मगनू आद इवनन्नु अनन्यमनस्कनाद तंदॆयु हेगॆ कळुहिसिकॊट्टनु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -552,6 +657,11 @@ With the aid of such instructions, the deities (who were all human beings) succe
 "'Hearing these words of Narada Suka, endued with great intelligence and possessed of tranquillity of mind, reflected upon the drift of the instructions he received, but could not arrive at any certainty of conclusion. He understood that one suffers great misery in consequence of the accession of children and spouses; that one has to undergo great labour for the acquisition of science and Vedic lore. He, therefore, asked himself, saying,--What is that situation which is eternal and which is free from misery of every kind but in which there is great prosperity?--Reflecting for a moment upon the course ordained for him to run through, Suka, who was well acquainted with the beginning and the end of all duties, resolved to attain to the highest end that is fraught with the greatest felicity. He questioned himself, saying,--How shall I, tearing all attachments and becoming perfectly free, attain to that excellent end? How, indeed, shall I attain to that excellent situation whence there is no return into the ocean of diverse kinds of birth! I desire to obtain that condition of existence whence there is no return! Casting off all kinds of attachments, arrived at certainty by reflection with the aid of the mind, I shall attain to that end! I shall attain to that situation in which thy Soul will nave tranquillity, and when I shall be able to dwell for eternity without being subject to decrepitude or change. It is, however, certain that that high end cannot be attained without the aid of Yoga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऊर्वशिय मातन्नु केळि परमधर्मविदु शुकनु ऎल्ल दिक्कुगळन्नू वीक्षिसि, अवळ मातिन कुरितु योचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उर्वश्या वचनं श्रुत्वा शुकः परमधर्मवित्।  
@@ -577,6 +687,11 @@ With the aid of such instructions, the deities (who were all human beings) succe
 One that has attained to the state of perfect knowledge and enlightenment never receives an accession of low attachments through acts. I shall, therefore, have recourse to Yoga, and casting off this body which is my present residence, I shall transform myself into wind and enter that mass of effulgence which is represented by the sin. When Jiva enters that mass of effulgence, he no longer suffers like Shoma who, with the gods, upon the exhaustion of merit, falls down on the Earth and having once more acquired sufficient merit returns to heavens. The moon is always seen to wane and once more wax.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु अंतरिक्षवन्नू, शैल-वन-काननगळॊंदिगॆ महियन्नू, सरोवर-नदिगळन्नू अवलोकिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽन्तरिक्षं महीं चैव सशैलवनकाननाम्।  
@@ -600,6 +715,11 @@ One that has attained to the state of perfect knowledge and enlightenment never 
 <details><summary>Ganguli</summary>
 
 Seeing this waning and waxing that go on repeatedly, I do not wish to have a form of existence in which there are such changes. The Sun warms all the worlds by means of his fierce rays. His disc never undergoes any diminution. Remaining unchanged, he drinks energy from all things.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अल्लिय सर्व देवतॆगळू बद्धांजलिगळागि ऎल्ल कडॆगळिंदलू आदरपूर्वकवागि अवनन्ने नोडुत्तिद्दरु. परम धर्मविदु शुकनु बहुमानदिंद तन्नन्ने नोडुत्तिद्द देवतॆगळिगॆ ई मातन्नाडिदनु: “शुका! ऎंदु कूगुत्ता नन्न तंदॆयेनादरू इल्लिगॆ बंदरॆ नीवॆल्लरू ऒट्टागि अवनिगॆ प्रतिध्वनियन्नु नीडबेकु. नन्न मेलिन स्नेहदिंद नीवॆल्लरू ई वचनदंतॆ माडबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -656,6 +776,11 @@ Hence, I desire to go into the Sun of blazing effulgence. There I shall live, in
 I declare unto all creatures, unto these trees, these elephants, these mountains, the Earth herself, the several points of the compass, the welkin, the deities, the Danavas, the Gandharvas, the Pisachas, the Uragas, and the Rakshasas, that I shall, verily, enter all creatures in the world. Let all the gods with the Rishis behold the prowess of my Yoga today!--Having said these words, Suka, informed Narada of world wide celebrity of his intention. Obtaining Narada's permission, Suka then proceeded to where his sire was. Arrived at his presence, the great Muni, viz., the high-souled and Island-born Krishna, Suka walked round him and addressed him the usual enquiries. Hearing of Suka's intention, the highsouled Rishi became highly pleased.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुकन वचनवन्नु केळि वन-काननगळॊंदिगॆ दिक्कुगळु, समुद्रगळु, नदिगळु, शैलगळु ऎल्लकडॆगळिंद प्रत्युत्तरिसिदवु: “विप्र! नीनु आज्ञापिसिदंतॆये आगुत्तदॆ. ऋषियु आडिद मातन्ने नावु प्रतिध्वनिसुत्तेवॆ!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुकस्य वचनं श्रुत्वा दिशः सर्वाः सकाननाः।  
@@ -700,6 +825,11 @@ Addressing him, the great Rishi said,--O son, O dear son, do thou stay here to-d
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘ब्रह्मन्! आप जैसी आज्ञा देते हैं, निश्चय ही वैसा ही होगा। जब महर्षि व्यास आपको पुकारेंगे, तब हम सब लोग उन्हें उत्तर देंगी’॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि शुकाभिपतन ऎन्नुव मुन्नूराहत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

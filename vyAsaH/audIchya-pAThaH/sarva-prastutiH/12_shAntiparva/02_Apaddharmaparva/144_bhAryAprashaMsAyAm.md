@@ -14,6 +14,11 @@ title_full = "144 कबूतरद्वारा अपनी भार्य
 
 कबूतरद्वारा अपनी भार्याका गुणगान तथा पतिव्रता स्त्रीकी प्रशंसा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पारिवाळवु तन्न भार्यॆय गुणगानवन्नु माडुवुदु मत्तु पतिव्रतॆय प्रशंसॆ (1-12). कपोतियु शरणागत व्याधन सेवॆगैयलु पतियल्लि केळिकॊंडिदुदु (13-20). पारिवाळद अतिथिसत्कार मत्तु व्याधनिगागि तन्न शरीरवन्नु परित्यजिसुवुदु (21-44).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "144 कबूतरद्वारा अपनी भार्य
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'In one of the branches of that tree, a pigeon with beautiful feathers, O king, lived for many years with his family. That morning his wife had gone out in search of food but had not yet returned.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजन्! आ वृक्षद रॆंबॆय मेलॆ बहळ कालदिंद ऒंदु पारिवाळवु तन्न सुहृदयरॊंदिगॆ निवासिसुत्तित्तु. अदर शरीरद रोमगळु बण्णबण्णद्दागिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _भीष्मजी कहते हैं—_ राजन्! उस वृ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मुंजानॆये हॊरगॆ तिरुगाडलु होगिद्द अदर पत्नियु इन्नू हिंदिरुगिरलिल्ल. रात्रियादुदन्नु नोडि आ पक्षियु अवळिगागि परितपिसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -90,6 +105,11 @@ _भीष्मजी कहते हैं—_ राजन्! उस वृ
 Seeing the night had come and his wife still unreturned, the bird began to indulge in lamentations: 'Oh, great has been the storm and painful the shower that came today! Alas, thou has not yet returned, O dear wife! Woe is on me, what can be the cause that she has not yet comeback to us?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भिरुगाळि मत्तु अति दॊड्ड मळॆयु सुरियितु. नन्न प्रियॆयू इन्नू हिंदुरिगि बंदिल्ल. याव कारणदिंद अवळु इन्नू हिंदुरगलिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वातवर्षं महच्चासीन्न चागच्छति मे प्रिया।  
@@ -113,6 +133,11 @@ Seeing the night had come and his wife still unreturned, the bird began to indul
 <details><summary>Ganguli</summary>
 
 Is every thing right with that dear spouse of mine in the forest? Separated from her, this my home appears to me empty! A house-holder's home, even if filled with sons and grandsons and daughters-in-law and servants, is regarded empty if destitute of the housewife.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न प्रियॆयु ई काननदल्लि कुशलदिंदिद्दाळॆये? अवळिल्लदे नन्न ई मनॆयु इंदु शून्यवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -179,6 +204,13 @@ One's house is not one's home; one's wife only is one's home. A house without th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ रक्तनेत्रांता, चित्रांगी, मधुस्वरा, नन्न कांतॆयु इंदु बरदे इद्दरॆ नानु बदुकिरुवुदरिंद एनु प्रयोजन? [^bmr_12_142_142_2]
+
+[^bmr_12_142_142_2]: इदक्कॆ मॊदलु गीता प्रॆस् नल्लि ई ऎरडु अधिक श्लोकगळिवॆ: पुत्रपौत्रवधूभृत्यैराकीर्णमपि सर्वतः। भार्याहीनं गृहस्थस्य शून्यमेव गृहं भवेत्।। न गृहं गृहमित्याहुर्गृहिणी गृहमुच्यते। गृहं तु गृहिणीहीनमनरण्यसदृशं मतम्।।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -275,6 +307,15 @@ That amiable creature knows that I am fatigued and hungry.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पतिधर्मरतळागिद्द आ साध्वियु ननगॆ प्राणक्किंतलू हॆच्चिनदागिद्दळु. नानु बळलिद्देनॆ मत्तु हसिदिद्देनॆ ऎंदु आ तपस्विनियु तिळिदिद्दाळॆ. [^bmr_12_142_142_3]
+
+[^bmr_12_142_142_3]: इदक्कॆ मॊदलु गीता प्रॆस् नल्लि ई मूरु अधिक श्लोकगळिवॆ: न भुंक्तेमय्यभुंक्ते या नास्नाते स्नाति सुव्रता। नातिष्ठत्युपतिष्ठेत शेते च शयिते मयि।। हृष्टे भवति सा हृष्टा दुःखिते मयि दुःखिता।   प्रोषिते दीनवदना क्रुद्धे च प्रियवादिनी।। पतिव्रता पतिगतिः पतिप्रियहिते रता। यस्य स्यात्तादृशी भार्या धन्यः स पुरुषो भुवि।।
+
+आ पतिव्रतॆयु नन्नल्लिये अनुरक्तळागिद्दाळॆ. नन्न हितवन्ने बयसुत्ताळॆ. नन्नल्लि परम स्नेहवन्निट्टुकॊंडिद्दाळॆ. अंथवळन्नु भार्यॆयागि हॊंदिद मनुष्यनु ई भुवियल्लिये धन्यनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा हि श्रान्तं क्षुधार्तं च जानीते मां तपस्विनी।  
@@ -345,6 +386,15 @@ Devoted to me and constant in her love, my famous spouse is exceedingly sweet-te
 When one sets out for a strange land one's wife is one's trusted companion. It is said that the wife is the richest possession of her lord. In this world the wife is the only associate of her lord in all the concerns of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भार्यॆये पुरुषन परम नाथळु ऎंदु हेळुत्तारॆ. ई लोकदल्लिरुव असहायकरिगॆ पत्निये लोकयात्रॆयल्लि सहायकळागिरुत्ताळॆ. [^bmr_12_142_142_4] [^bmr_12_142_142_5]
+
+[^bmr_12_142_142_4]: इदक्कॆ मॊदलु गीता प्रॆस् नल्लि ई ऎरडु अधिक श्लोकगळिवॆ: वृक्षमूलेऽपि दयिता यस्य तिष्ठति तद्गृहम्। प्रासादोऽपि तया हीनः कांतार इति निश्चितम्।। धर्मार्थकामकालेषु भार्या पुंसः सहायिनी।   विदेशगमने चास्य सैव विश्वासकारिका।।
+
+[^bmr_12_142_142_5]: ह्यर्थः ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भार्या हि परमो ह्यर्थः पुरुषस्येह पठ्यते।  
@@ -376,6 +426,11 @@ When one sets out for a strange land one's wife is one's trusted companion. It i
 The wife is ever the best of medicines that one can have in sickness and woe. There is no friend like unto the wife. There is no refuge better than the wife. There is no better ally in the world than the wife in acts undertaken for the acquisition of religious merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रोगपीडितनागि नित्यवू कष्टदल्लिरुव आर्तनिगॆ पत्निय समनाद चिकित्सॆयु बेरॆ यावुदू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा रोगाभिभूतस्य नित्यं कृच्छ्रगतस्य च।  
@@ -395,6 +450,13 @@ The wife is ever the best of medicines that one can have in sickness and woe. Th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भार्यॆय समनाद बंधुविल्ल. भार्यॆय समनाद गतियिल्ल. लोकदल्लि धर्मसाधनॆगॆ भार्यॆय समनाद सहायकरिल्ल.” [^bmr_12_142_142_6]
+
+[^bmr_12_142_142_6]: इदर नंतर गीता प्रॆस् नल्लि ई ऒंदु अधिक श्लोकविदॆ: यस्य भार्या गृहे नास्ति साध्वी च प्रियवादिनी। अरण्यं तेन गंतव्यं यथारण्यं तथा गृहम्।। गीता प्रॆस् नल्लि इदर नंतर इन्नॊंदु अध्यायवु प्रारंभवागुत्तदॆ. आदरॆ पुणॆय संपुटदल्लि ऎरडु अध्यायगळन्नु ऒंदे अध्यायदल्लि नीडलागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

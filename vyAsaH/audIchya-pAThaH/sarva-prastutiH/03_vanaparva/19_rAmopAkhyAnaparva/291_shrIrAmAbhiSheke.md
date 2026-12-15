@@ -14,6 +14,11 @@ title_full = "291 श्रीरामका सीताके प्रति
 
 श्रीरामका सीताके प्रति संदेह, देवताओंद्वारा सीताकी शुद्धिका समर्थन, श्रीरामका दल-बलसहित लंकासे प्रस्थान एवं किष्किन्धा होते हुए अयोध्यामें पहुँचकर भरतसे मिलना तथा राज्यपर अभिषिक्त होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+“नानु इंदु नायिनॆक्किद हविस्सनंतिरुव निन्नन्नु भोगिसलारॆ” ऎंदु हेळि रामनु सीतॆयन्नु त्यजिसिद्दुदु (1-13). दुःखितळाद सीतॆयु पतितळागिद्दरॆ तन्न प्राणवु होगलॆंदु हेळलु वायु, अग्नि, वरुण, ब्रह्म मत्तु दशरथरु काणिसिकॊंडु सीतॆय पवित्रतॆयन्नु तिसिदुदु (14-35). रामनु सीतॆयन्नु सेरि पुष्पक विमानदल्लि अयोध्यॆगॆ होगि अभिषिक्तनादुदु (36-69).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "291 श्रीरामका सीताके प्रति
 "Markandeya said, 'Having slain Ravana, that wretched king of the Rakshasas and foe of the celestials, Rama with his friends and Sumitra's son rejoiced exceedingly. And after the Ten-necked (Rakshasa) hath been slain, the celestials with the Rishis at their head, worshipped Rama of mighty arms, blessing and uttering the word Jaya repeatedly. And all the celestials and the Gandharvas and the denizens of the celestial regions gratified Rama of eyes like lotus leaves, with hymns and flowery showers. And having duly worshipped Rama, they all went away to those regions whence they had come. And, O thou of unfading glory, the firmament at that time looked as if a great festival was being celebrated.
 
 "And having slain the Ten-necked Rakshasa, the lord Rama of worldwide fame, that conqueror of hostile cities, bestowed Lanka on Vibhishana. Then that old and wise counsellor (of Ravana) known by the name of Avindhya, with Sita walking before him but behind Vibhishana who was at the front, came out of the city. And with great humility Avindhya said unto the illustrious descendant of Kakutstha, 'O illustrious one, accept thou this goddess, Janaka's daughter of excellent conduct!' Hearing these words, the descendant of Ikshwaku's race alighted from his excellent chariot and beheld Sita bathed in tears. And beholding that beautiful lady seated within her vehicle, afflicted with grief, besmeared with filth, with matted locks on head, and attired in dirty robes, Rama, afraid of the loss of his honour, said unto her, 'Daughter of Videha, go withersover thou likest! Thou art now free! What should have been done by me, hath been done! O blessed lady, owning me for thy husband, it is not meet that thou shouldst grow old in the abode of the Rakshasa!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “आ सुरद्विष, राक्षसेंद्र क्षुद्र रावणनन्नु कॊंदु सौमित्रिय सहित रामनु तुंबा संतोषगॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -60,6 +70,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दशग्रीवनु हतनागलु, ऋषिगळन्नु मुंदिट्टुकॊंडु देवतॆगळु आ महाभुजनिगॆ आशीर्वचनगळिंद, जययुक्तिगळिंद अर्चिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -88,6 +103,11 @@ It is for this I have slain that wanderer of the night! But how can one like us,
 O princess of Mithila whether thou art chaste or unchaste, I dare not enjoy thee, now that thou art like sacrificial butter lapped by a dog!' Hearing these cruel words, that adorable girl suddenly fell down in great affliction of heart, like a plantain tree severed from its roots. And the colour that was suffusing her face in consequence of the joy she had felt, quickly disappeared, like watery particles on a mirror blown thereon by the breath of the mouth. And hearing these words of Rama, all the monkeys also with Lakshmana became still as dead. Then the divine and pure-souled Brahma of four faces, that Creator of the Universe himself sprung from a lotus, showed himself on his car to Raghu's son. And Sakra and Agni and Vayu, and Yama and Varuna and the illustrious Lord of the Yakshas, and the holy Rishis, and king Dasaratha also in a celestial and effulgent form and on car drawn by swans, showed themselves. And then the firmament crowded with celestials and Gandharvas became as beautiful as the autumnal welkin spangled with stars.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कमलपत्राक्ष रामनन्नु ऎल्ल देवतॆगळू हॊगळिदरु. हागॆये गंधर्वरु मत्तु त्रिदशालयदवरु पुष्पवृष्टिगळिंद मत्तु वाचनगळिंद हॊगळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामं कमलपत्राक्षं तुष्टुवुः सर्वदेवताः।  
@@ -113,6 +133,11 @@ O princess of Mithila whether thou art chaste or unchaste, I dare not enjoy thee
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ रामनन्नु पूजिसि अवरु बंदंतॆ हॊरटुहोदरु. अच्युत! आ आकाशवु ऒंदु महा उत्सवदंतॆ तोरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूजयित्वा यथा रामं प्रतिजग्मुर्यथागतम्।  
@@ -136,6 +161,11 @@ O princess of Mithila whether thou art chaste or unchaste, I dare not enjoy thee
 <details><summary>Ganguli</summary>
 
 And rising up from the ground, the blessed and famous princess of Videha, in the midst of those present spoke unto Rama of wide chest, these words, 'O prince, I impute no fault to thee, for thou art well acquainted with the behaviour that one should adopt towards both men and women. But hear thou these words of mine!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परपुरंजय! दशग्रीवनन्नु कॊंदु महायश प्रभु रामनु लंकॆयन्नु विभीषणनिगित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -163,6 +193,11 @@ And rising up from the ground, the blessed and famous princess of Videha, in the
 The ever-moving Air is always present within every creature. If I have sinned, let him forsake my vital forces!
 
 If I have sinned, Oh, then let Fire, and Water, and Space, and Earth, like Air (whom I have already invoked), also forsake my vital forces! And as, O hero, I have never, even in my dreams, cherished the image of any other person, so be thou my lord as appointed by the gods.' After Sita had spoken, a sacred voice, resounding through the whole of that region, was heard in the skies, gladdening the hearts of the high-souled monkeys. And the Wind-god was heard to say, O son of Raghu, what Sita hath said is true! I am the god of Wind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग सीतॆयन्नु मुंदिरिसिकॊंडु, विभीषणनन्नू मुंदिरिसिकॊंडु, अविंध्य ऎंब हॆसरिन सुप्रज्ञ, वृद्ध अमात्यनु आगमिसि दीननागि निंतिद्द महात्म काकुत्स्थनिगॆ “महात्म! सदाचारियाद ई देवि जानकियन्नु स्वीकरिसु” ऎंदु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -211,6 +246,11 @@ If I have sinned, Oh, then let Fire, and Water, and Space, and Earth, like Air (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई मातुगळन्नु केळि इक्ष्वाकुनंदननु उत्तम रथदिंदिळिदु, कण्णीरिनल्लि अडगिद्द सीतॆयन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा वचस्तस्मादवतीर्य रथोत्तमात् ।  
@@ -230,6 +270,11 @@ If I have sinned, Oh, then let Fire, and Water, and Space, and Earth, like Air (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ चारुसर्वांगी, शोककर्शितळागि निंतिद्द, सर्वांगगळल्लियू कॊळॆयिंद कूडिद्द, जडॆ गंटुकट्टि, कप्पुबण्णद वस्त्रवन्नुट्टिद्द अवळन्नु नोडि रामनु वैदेहियु पररिंद स्पर्शितळागिद्दाळॆंदु शंकिसि हेळिदनु: “वैदेही! होगु! नीनु मुक्तळागिद्दीयॆ! नानु एनु माडबेकागित्तो अदन्नु माडिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -271,6 +316,11 @@ If I have sinned, Oh, then let Fire, and Water, and Space, and Earth, like Air (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भद्रे! नन्नन्नु पतियन्नागि पडॆद नीनु राक्षसन मनॆयल्लि मुदुकियागबारदु ऎंदु नानु आ निशाचरनन्नु कॊंदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मामासाद्य पतिं भद्रे न त्वं राक्षसवेश्मनि।  
@@ -291,6 +341,11 @@ If I have sinned, Oh, then let Fire, and Water, and Space, and Earth, like Air (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मविनिश्चयवन्नु तिळिदिरुव नन्नंथवनु हेगॆ ताने, इन्नॊब्बन कैगॆ होद नारियन्नु मुहूर्त समयक्कादरू स्वीकरिसियानु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं ह्यस्मद्विधो जातु जानन् धर्मविनिश्चयम्।  
@@ -310,6 +365,11 @@ If I have sinned, Oh, then let Fire, and Water, and Space, and Earth, like Air (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मैथिलि! नीनु सुवृत्तळागिद्दीयो असुवृत्तळागिद्दीयो नानु इंदु नायिनॆक्किद हविस्सिनंतिरुव निन्नन्नु भोगिसलारॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +397,11 @@ If I have sinned, Oh, then let Fire, and Water, and Space, and Earth, like Air (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ दारुण मातन्नु केळि आ देवि बालॆयु व्यथितळागि तक्षणवे कत्तरिसिद बाळॆयमरदंतॆ कॆळगुरुळि बिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सा सहसा बाला तच्छ्रुत्वा दारुणं वचः।  
@@ -357,6 +422,11 @@ If I have sinned, Oh, then let Fire, and Water, and Space, and Earth, like Air (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हर्षदिंद हुट्टिद्द मुखदल्लिन कॆंपु ऒंदे क्षणदल्लि कन्नडिय मेलॆ ऊदिदाग आगुवंतॆ मुसुकि नष्टवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽप्यस्या हर्षसम्भूतो मुखरागस्तदाभवत् ।  
@@ -376,6 +446,11 @@ If I have sinned, Oh, then let Fire, and Water, and Space, and Earth, like Air (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रामनाडिदुदन्नु केळिद ऎल्ल कपिगळू, लक्ष्मणनू सेरि, स्थब्धरागि निंतुबिट्टरु. सत्तवरंतादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -402,6 +477,11 @@ If I have sinned, Oh, then let Fire, and Water, and Space, and Earth, like Air (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग देव, विशुद्धात्म, चतुर्मुख, जगत्वष्टा ब्रह्मनु, हागॆये, शक्र, अग्नि, वायु, यम, वरुण, भगवान् यक्षाधिपति, मत्तु अमल सप्तर्षिगळू विमानदल्लि राघवनिगॆ काणिसिकॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -443,6 +523,11 @@ If I have sinned, Oh, then let Fire, and Water, and Space, and Earth, like Air (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दिव्यवाद मूर्तियंतॆ हॊळॆयुत्तिद्द राजा दशरथनू कूड हंसगळन्नु कट्टिद्द, महाबॆलॆय, हॊळॆयुत्तिद्द, विमानदल्लि काणिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा दशरथश्चैव दिव्यभास्वरमूर्तिमान् ।  
@@ -462,6 +547,11 @@ If I have sinned, Oh, then let Fire, and Water, and Space, and Earth, like Air (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अंतरिक्षवु आ ऎल्ल देवगंधर्वसंकुलगळिंद कूडि शरदृतुविनल्लि तारॆगळिंद कूडिद नभस्थलदंतॆ शोभिसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +573,11 @@ If I have sinned, Oh, then let Fire, and Water, and Space, and Earth, like Air (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवर मध्यॆ यशस्विनी कल्याणी वैदेहियु ऎद्दु विशाल वक्षस रामनिगॆ ई मातुगळन्नाडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत उत्थाय वैदेही तेषां मध्ये यशस्विनी।  
@@ -503,6 +598,11 @@ If I have sinned, Oh, then let Fire, and Water, and Space, and Earth, like Air (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“राजपुत्र! नानु निन्न मेलॆ कोपमाडुत्तिल्ल! स्त्री मत्तु पुरुषर गतियु ननगॆ तिळिदेइदॆ. नन्न ई मातुगळन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजपुत्र न ते दोषं करोमि विदिता हि ते।  
@@ -522,6 +622,11 @@ If I have sinned, Oh, then let Fire, and Water, and Space, and Earth, like Air (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानेदरू पापवन्नु माडिद्दरॆ इरुववुगळ ऒळगॆ चरिसुत्तिरुव, सदा चंचलवागि चलिसुत्तले इरुव प्राणवु नन्नन्नु ईगले तॊरॆयलि!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -546,6 +651,11 @@ If I have sinned, Oh, then let Fire, and Water, and Space, and Earth, like Air (
 <details><summary>Ganguli</summary>
 
 The princess of Mithila is sinless!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानेदरू पापवन्नु माडिद्दरॆ, अग्नि, आप, आकाश, पृथ्वि मत्तु वायुवू कूड नन्न प्राणवन्नु तॊरॆयलि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -593,6 +703,11 @@ The princess of Mithila is sinless!
 Therefore, O king, be united with thy wife!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अंतरिक्षदल्लि ऎल्ल दिक्कुगळल्लियू मॊळगुत्ता, पुण्यवू आ महात्म वानररिगॆ संहर्षवन्नुतरुव ऒंदु वाणियायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽन्तरिक्षे वागासीत् सुभगा लोकसाक्षिणी।  
@@ -617,6 +732,11 @@ Therefore, O king, be united with thy wife!'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वायुवु हेळिदनु: “भो भो राघव! इदु सत्य! नानु सदागतियल्लिरुव वायु! मैथिलियु अपापी! राजन्! भार्यॆयॊंदिगॆ कूडु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -646,6 +766,11 @@ Therefore, O king, be united with thy wife!'
 <details><summary>Ganguli</summary>
 
 And the god of Fire said, 'O son of Raghu, I dwell within the bodies of all creatures! O descendant of Kakutstha, the princess of Mithila is not guilty of even the minutest fault!' And Varuna then said, 'O son of Raghu, the humours in every creature's body derive their existence from me!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अग्नियु हेळिदनु: “रघुनंदन! इरुववुगळ शरीरदॊळगिरुववनु नानु!  काकुत्स्थ! मैथिलियु अति सूक्षवाद अपराधवन्नू ऎसगिल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -678,6 +803,11 @@ _अग्निदेवने कहा—_ रघुनन्दन! मै�
 I tell thee, let the princess of Mithila be accepted by thee!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वरुणनु हेळिदनु: “राघव! इरुववुगळ देहगळल्लिरुव रसवु नन्निंदले बंदिरुवुदु. नानु निनगॆ हेळुत्तिद्देनॆ. मैथिलियन्नु हिंदॆ तॆगॆदुको!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रसा वै मत्प्रसूता हि भूतदेहेषु राघव।  
@@ -706,6 +836,11 @@ _वरुणदेवने कहा—_ श्रीराम! समस्�
 <details><summary>Ganguli</summary>
 
 And Brahma himself then said, 'O descendant of Kakutstha, O son, in thee that art honest and pure and conversant with the duties of royal sages, this conduct is not strange. Listen, however, to these words of mine!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “पुत्र! साधु! राजर्षियू धर्मिणियू, ऒळ्ळॆय मार्गदल्लि नडॆयुववनू आद निन्निंद इदु आश्चर्यवेनल्ल! आदरू नन्न ई मातुगळन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -740,6 +875,11 @@ _तत्पश्चात् ब्रह्माजी बोले—_ व
 Thou hast, O hero, slain this enemy of the gods, the Gandharvas, the Nagas, the Yakshas, the Danavas, and the great Rishis! It was through my grace that he had hitherto been unslayable of all creatures. And indeed, it was for some reason that I had tolerated him for some time!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! नीनु देव, गंधर्व, नाग, यक्ष, दानव मत्तु महर्षिगळ शत्रुवन्नु कॆळगुरुळिसिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शत्रुरेष त्वया वीर देवगन्धर्वभोगिनाम्।  
@@ -763,6 +903,11 @@ Thou hast, O hero, slain this enemy of the gods, the Gandharvas, the Nagas, the 
 <details><summary>Ganguli</summary>
 
 The wretch, however, abducted Sita for his own destruction.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नन्न प्रसाददिंद सर्वभूतगळिगू अवध्यनागिरुव ई पापकर्मियन्नु यावुदो कारणदिंद कॆल काल उपेक्षिसियागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -790,6 +935,11 @@ The wretch, however, abducted Sita for his own destruction.
 And as regards Sita, I protected her through Nalakuvera's curse.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ दुरात्मनु तन्नदे वधॆगॆ कारणळाद सीतॆयन्नु अपहरिसिदनु. अवळन्नु नानु नलकूबरन शापदिंद रक्षिसिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वधार्थमात्मनस्तेन हृता सीता दुरात्मना।  
@@ -809,6 +959,11 @@ And as regards Sita, I protected her through Nalakuvera's curse.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ अवनिगॆ हेळलागित्तु – तन्नन्नु बयसदे इद्द याव स्त्रीयन्नु कामिसिदरू अवन देहवु नूरु तुंडागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -839,6 +994,11 @@ And as regards Sita, I protected her through Nalakuvera's curse.
 <details><summary>Ganguli</summary>
 
 For that person had cursed Ravana of old, saying, that if he ever approached an unwilling woman, his head should certainly be split into a hundred fragments. Let no suspicion, therefore, be thine! O thou of great glory, accept thy wife! Thou hast indeed, achieved a mighty feat for the benefit of the gods, O thou that art of divine effulgence!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाद्युते! इदरल्लि शंकॆपडबेड! इवळन्नु स्वीकरिसुव कार्यमाडु. अमरप्रभनाद नीनु देवतॆगळ महाकार्यवन्नु ऎसगिद्दीयॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -877,6 +1037,11 @@ For that person had cursed Ravana of old, saying, that if he ever approached an 
 And last of all Dasaratha said, 'I have been gratified with thee, O child! Blessed be thou, I am thy father Dasaratha! I command thee to take back thy wife, and rule thy kingdom, O thou foremost of men!' Rama then replied, 'If thou art my father, I salute thee with reverence, O king of kings!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दशरथनु हेळिदनु: “संतोषगॊंडिद्देनॆ. वत्स! निनगॆ मंगळवागलि! नानु निन्न तंदॆ दशरथ! पुरुषोत्तम! अनुमतियन्नु नीडुत्तिद्देनॆ. राज्यवन्नाळु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीतोऽस्मि वत्स भद्रं ते पिता दशरथोऽस्मि ते।  
@@ -905,6 +1070,11 @@ _दशरथजी बोले—_ वत्स! मैं तुम्हा�
 <details><summary>Ganguli</summary>
 
 I shall indeed, return, at thy command, to the delightful city of Ayodhya!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रामनु हेळिदनु: “राजेंद्र! नन्न जनकनागिद्दरॆ निनगॆ अभिवादनॆगळु. निन्न शासनदंतॆ नानु रम्य अयोध्यापुरिगॆ होगुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -938,6 +1108,11 @@ _श्रीरामचन्द्रजीने कहा—_ राजे�
 "Markandeya continued, 'Thus addressed, his father, O bull of the Bharata race, gladly answered Rama, the corners of whose eyes were of a reddish hue, saying, 'Return to Ayodhya and rule thou that kingdom! O thou of great glory, thy fourteen years (of exile) have been completed.' Thus addressed by Dasaratha, Rama bowed to the gods, and saluted by his friends he was united with his wife, like the Lord of the celestials with the daughter of Puloman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “मनुजाधिप! संतोषगॊंड तंदॆयु अवनिगॆ हेळिदनु: “रक्तांतलोचन राम! होगि अयोध्यॆयन्नु आळु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच पिता भूयः प्रहृष्टो भरतर्षभ।  
@@ -965,6 +1140,11 @@ _मार्कण्डेयजी कहते हैं—_ भरतश्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग देवतॆगळिगॆ नमस्करिसि, सुहृदयरिंद अभिनंदितनागि पौलोमॆयॊंदिगॆ इंद्रनु हेगो हागॆ भार्यॆयन्नु कूडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -995,6 +1175,11 @@ _मार्कण्डेयजी कहते हैं—_ भरतश्
 <details><summary>Ganguli</summary>
 
 And that chastiser of foes then gave a boon to Avindhya. And he also bestowed both riches and honours on the Rakshasa woman named Trijata.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर परंतपनु अविंध्यनिगॆ वरवन्नित्तनु मत्तु राक्षसी त्रिजटॆगॆ संपत्तु गौरवगळन्नित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1028,6 +1213,11 @@ And that chastiser of foes then gave a boon to Avindhya. And he also bestowed bo
 And when Brahma with all the celestials having India at their head, said unto Rama, 'O thou that ownest Kausalya for thy mother, what boons after thy heart shall we grant thee?' Rama, thereupon, prayed them to grant him firm adherence to virtues and invincibility in respect of all foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रप्रमुख देवतॆगळिंद आवृतनाद ब्रह्मनु हेळिदनु: “कौसल्यॆय मगने! नीनु बयसुव याव वरवन्नु इंदु नानु निनगॆ कॊडलि?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच ततो ब्रह्मा देवैः शक्रपुरोगमैः ॥ ४१ ॥  
@@ -1059,6 +1249,11 @@ And when Brahma with all the celestials having India at their head, said unto Ra
 And he also asked for the restoration to life of all those monkeys that had been slain by the Rakshasas, and after Brahma had said--So be it, those monkeys, O king, restored to life, rose up from the field of battle, and Sita too, of great good fortune, granted unto Hanuman a boon, saying, 'Let thy life, O son, last as long as (the fame of) Rama's achievements!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रामनु धर्मदल्लि नॆलॆयागिरुवंतॆ, शत्रुगळ मेलॆ जय, मत्तु राक्षसरिंद हतराद वानरर पुनर्जीववन्नु वरगळागि वरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वव्रे रामः स्थितिं धर्मे शत्रुभिश्चापराजयम् ॥ ४२ ॥  
@@ -1084,6 +1279,11 @@ And he also asked for the restoration to life of all those monkeys that had been
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये आगलॆंदु ब्रह्मनु हेळलु, महाराज! वानररु चेतनवन्नु पडॆदु मेलॆद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1116,6 +1316,11 @@ And he also asked for the restoration to life of all those monkeys that had been
 And, O Hanuman of yellow eyes, let celestial viands and drinks be ever available to thee through my grace!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाभागॆ सीतॆयू कूड हनुमतनिगॆ वरवन्नित्तळु: “मगने! रामन कीर्तियिरुववरॆगॆ नीनु जीविसिरुत्तीयॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सीता चापि महाभागा वरं हनुमते ददौ ॥ ४४ ॥  
@@ -1141,6 +1346,11 @@ And, O Hanuman of yellow eyes, let celestial viands and drinks be ever available
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हरिलोचन हनुम! नन्न प्रसाददिंद सदा दिव्य उपभोगगळु निनगॆ कायुत्तिरुत्तवॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1171,6 +1381,11 @@ And, O Hanuman of yellow eyes, let celestial viands and drinks be ever available
 <details><summary>Ganguli</summary>
 
 "Then the celestials with Indra at their head all disappeared in the very sight of those warriors of spotless achievements.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवरु आ अक्लिष्टकर्मिगळन्नु नोडुत्तिरलु शक्रनन्नु मुंदिट्टुकॊंडु ऎल्ल देवतॆगळू अंतर्धानरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1204,6 +1419,13 @@ And, O Hanuman of yellow eyes, let celestial viands and drinks be ever available
 <details><summary>Ganguli</summary>
 
 And beholding Rama united with the daughter of Janaka, the charioteer of Sakra, highly pleased, addressed him in the midst of friends, and said these words, 'O thou of prowess that can never be baffled thou hast dispelled the sorrow of the celestials, the Gandharvas, the Yakshas, the Asuras, the Nagas, and human beings!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुहृदयर मध्यॆ जानकिय जॊतॆगिद्द रामनन्नु नोडि परमप्रीतनाद शक्रसारथियु हीगॆ हेळिदनु:
+
+“सत्यपराक्रमि! देवतॆगळ, गंधर्वर, यक्षर, मनुष्यर, असुरर मत्तु नागगळ दुःखवन्नु इंदु नीनु कळॆदिद्दीयॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1241,6 +1463,11 @@ And beholding Rama united with the daughter of Janaka, the charioteer of Sakra, 
 As long, therefore, as the Earth will hold together, so long will all creatures with the celestials, the Asuras, the Gandharvas, the Yakshas, the Rakshasas, and the Pannagas, speak of thee.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देव, असुर, गंधर्व, यक्ष, राक्षस, पन्नगळॊंदिगॆ लोकगळु भूमियिरुववरॆगॆ निन्न कथॆयन्नु हेळुत्तिरुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदेवासुरगन्धर्वा यक्षराक्षसपन्नगाः ॥ ४९ ॥  
@@ -1270,6 +1497,11 @@ As long, therefore, as the Earth will hold together, so long will all creatures 
 <details><summary>Ganguli</summary>
 
 And having said these words unto Rama, Matali worshipped that son of Raghu, and having obtained the leave of that foremost of wielders of weapons, he went away, on that same chariot of solar effulgence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि शस्त्रभृतरल्लि श्रेष्ठ रामनिंद आज्ञॆपडॆदु संपूजिसि आदित्यवर्चस रथदल्लि हॊरटुहोदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1305,6 +1537,11 @@ And having said these words unto Rama, Matali worshipped that son of Raghu, and 
 <details><summary>Ganguli</summary>
 
 And Rama also, with Sumatra's son and Vibhishana, and accompanied by all the monkeys with Sugriva at their head, placing Sita in the van and having made arrangements for the protection of Lanka, recrossed the ocean by the same bridge. And he rode on that beautiful and sky-ranging chariot called the Pushpaka that was capable of going everywhere at the will of the rider. And that subduer of passions was surrounded by his principal counsellors in order of precedence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग रामनु सीतॆयन्नु मुंदिरिसिकॊंडु सौमित्रियॊडनॆ सुग्रीवप्रमुखरिंदॊडगूडिद सर्व वानररॊंदिगॆ लंकॆय रक्षणॆयन्नु एर्पडिसि, विभीषणनन्नु मुंदिट्टुकॊंडु, सेतुविन मूलक, आकाशदल्लि होगुव बेकादरल्लि होगबल्ल विराजिसुव पुष्पकविमानदल्लि, अमात्यरिंद संवृतनाद मुख्यनंतॆ, पुनः आ मकरालयवन्नु दाटिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1346,6 +1583,11 @@ And Rama also, with Sumatra's son and Vibhishana, and accompanied by all the mon
 And arriving at that part of the sea-shore where he had formerly laid himself down, the virtuous king, with all the monkeys, pitched his temporary abode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि पार्थिवनु उळिदिद्दनो अदे समुद्रतीरदल्लि धर्मात्मनु सर्व वानरर सहित उळिदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तीरे समुद्रस्य यत्र शिश्ये स पार्थिवः ॥ ५४ ॥  
@@ -1382,6 +1624,11 @@ And arriving at that part of the sea-shore where he had formerly laid himself do
 And the son of Raghu then, bringing the monkeys before him in due time, worshipped them all, and gratifying them with presents of jewels and gems, dismissed them one after another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सरियाद समयदल्लि राघवनु अवरन्नु ऒट्टुगूडिसि, गौरविसि रत्नगळिंद ऎल्लरन्नू संतोषगॊळिसि कळुहिसिकॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैनान् राघवः काले समानीयाभिपूज्य च ॥ ५५ ॥  
@@ -1411,6 +1658,11 @@ And the son of Raghu then, bringing the monkeys before him in due time, worshipp
 <details><summary>Ganguli</summary>
 
 And after all the monkey-chiefs, and the apes with bovine tails, and the bears, had gone away, Rama re-entered Kishkindhya with Sugriva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ वानरेंद्ररु, गोपुच्छरु मत्तु करडिगळु होदनंतर, रामनु सुग्रीवन सहित किष्किंधॆगॆ मरळि आगमिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1446,6 +1698,13 @@ And after all the monkey-chiefs, and the apes with bovine tails, and the bears, 
 And accompanied by both Vibhishana and Sugriva, Rama re-entered Kishkindhya riding on the Pushpaka car and showing the princess of Videha the woods along the way. And having arrived at Kishkindhya, Rama, that foremost of all smiters, installed the successful Angada as prince-regent of the kingdom. And accompanied by the same friends as also by Sumitra's son, Rama proceeded towards his city along the same path by which he had come.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुग्रीवन सहित विभीषणनु अनुसरिसि बरुत्तिरलु पुष्पक  विमानदिंद वैदेहिगॆ वनवन्नु तोरिसिदनु.
+
+प्रहरिगळल्लि श्रेष्ठ रामनु किष्किंधॆयन्नु तलुपि कृतकर्मिणि अंगदनन्नु युवराजनन्नागि अभिषेकिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विभीषणेनानुगतः सुग्रीवसहितस्तदा ॥ ५७ ॥  
@@ -1476,6 +1735,11 @@ And accompanied by both Vibhishana and Sugriva, Rama re-entered Kishkindhya ridi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवर सहित मत्तु सौमित्रियन्नु कूडिकॊंडु रामनु होदमार्गदिंदले तन्न पुरद कडॆ प्रयाणिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तैरेव सहितो रामः सौमित्रिणा सह ॥ ५९ ॥  
@@ -1505,6 +1769,11 @@ And accompanied by both Vibhishana and Sugriva, Rama re-entered Kishkindhya ridi
 <details><summary>Ganguli</summary>
 
 And having reached the city of Ayodhya, the king despatched Hanuman thence as envoy to Bharata. And Hanuman, having ascertained Bharata's intentions from external indications, gave him the good news (of Rama's arrival).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अयोध्यापुरियन्नु तलुपि राष्ट्रपतियु भरतनिगॆ दूतनागि हनूमंतनन्नु कळुहिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1538,6 +1807,11 @@ And having reached the city of Ayodhya, the king despatched Hanuman thence as en
 And after the son of Pavana had come back, Rama entered Nandigrama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल इंगितगळन्नू लक्षिसि अवनिगॆ प्रियविषयवन्नु तिळिसि वायुपुत्रनु पुनः बरलु नंदीग्रामक्कॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लक्षयित्वेङ्गितं सर्वं प्रियं तस्मै निवेद्य वै ॥ ६१ ॥  
@@ -1567,6 +1841,11 @@ And after the son of Pavana had come back, Rama entered Nandigrama.
 <details><summary>Ganguli</summary>
 
 And having entered that town, Rama beheld Bharata besmeared with filth and attired in rags and seated with his elder brother's sandals placed before him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु अल्लि मलिनांगनाद चीरवस्त्रगळन्नु धरिसि अग्रजन पादुकॆगळ ऎदुरु आसनदल्लि कुळितिद्द भरतनन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1600,6 +1879,11 @@ And having entered that town, Rama beheld Bharata besmeared with filth and attir
 And being united, O bull of Bharata race, with both Bharata and Shatrughna, the mighty son of Raghu, along with Sumitra's son, began to rejoice exceedingly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आग भरत मत्तु वीर्यवान् शत्रुघ्रनन्नु सेरि सौमित्रियॊडनॆ राघवनु संतोषगॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संगतो भरतेनाथ शत्रुघ्नेन च वीर्यवान् ॥ ६३ ॥  
@@ -1629,6 +1913,11 @@ And being united, O bull of Bharata race, with both Bharata and Shatrughna, the 
 <details><summary>Ganguli</summary>
 
 And Bharata and Shatrughna also, united with their eldest brother, and beholding Sita, both derived great pleasure. And Bharata then, after having worshipped his returned brother, made over to him with great pleasure, the kingdom that had been in his hands as a sacred trust.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये भरत-शत्रुघ्नरू अवरिब्बरन्नू गुरुगळ सहित वैदेहियन्नू कंडु हर्षितरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1662,6 +1951,11 @@ And Bharata and Shatrughna also, united with their eldest brother, and beholding
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग भरतनु सत्कृतवाद न्यासवागिट्टुकॊंडिद्द राज्यवन्नु परम मुददिंद अवनिगॆ हिंदिरुगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मै तद् भरतो राज्यमागतायातिसत्कृतम्।  
@@ -1692,6 +1986,11 @@ And Bharata and Shatrughna also, united with their eldest brother, and beholding
 <details><summary>Ganguli</summary>
 
 And Vasishtha and Vamadeva then together installed that hero in the sovereignty (of Ayodhya) at the eighth Muhurta of the day under the asterism called Sravana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर वैष्णव नक्षत्रद मंगळ मुहूर्तदल्लि वसिष्ठ वामदेवरु जॊतॆगूडि आ शूरनन्नु अभिषेकिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1728,6 +2027,11 @@ And Vasishtha and Vamadeva then together installed that hero in the sovereignty 
 <details><summary>Ganguli</summary>
 
 And after his installation was over, Rama gave leave to well-pleased Sugriva the king of the monkeys, along with all his followers, as also to rejoicing Vibhishana of Pulastya's race, to return to their respective abodes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अभिषिक्तनाद अवनु सुहृज्जनरॊंदिगॆ कपिश्रेष्ठ सुग्रीवनन्नू पौलस्त्य विभीषणनन्नू अन्यरन्नू मनॆगळ कडॆ, विविधरत्नगळिंद अभ्यर्चिसि, संतोषगॊळिसि, तन्न कर्तव्यद  कुरितु योचिसि दुःखदिंद कळुहिसिकॊट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1788,6 +2092,11 @@ And the son of Raghu then, having worshiped that Pushpaka chariot, joyfully gave
 [^g3_3_289_4_n1]: Abhijit is lit, the eighth muhurta of the day, a muhurta being equal to an hour of 48 minutes, i.e. the thirtieth part of a whole day and night. The Vaishnava asterism is as explained by Nilakantha, the Sravava.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुष्पक विमानवन्नू कूड पूजिसि प्रीतियिंद राघव रघुनंदननु वैश्रवणनिगॆ नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुष्पकं च विमानं तत् पूजयित्वा स राघवः।  
@@ -1808,6 +2117,11 @@ And the son of Raghu then, having worshiped that Pushpaka chariot, joyfully gave
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर देवर्षिगळ सहित गोमती नदिय तीरदल्लि निरर्गल मूरु रीतिय दक्षिणॆगळन्नित्तु हत्तु अश्वमेधयागगळन्नु नडॆसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो देवर्षिसहितः सरितं गोमतीमनु।  
@@ -1817,6 +2131,11 @@ And the son of Raghu then, having worshiped that Pushpaka chariot, joyfully gave
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर देवर्षियोंसहित गोमती नदीके तटपर जाकर श्रीरघुनाथजीने दस अश्वमेध यज्ञ किये, जो स्तुतिके योग्य थे और जिनमें अन्न आदिकी इच्छासे आनेवाले याचकोंके लिये कभी द्वार बंद नहीं होता था॥७०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि द्रौपदीहरण पर्वदल्लि रामोपाख्यानदल्लि श्रीरामाभिषेकदल्लि इन्नूराऎप्पत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

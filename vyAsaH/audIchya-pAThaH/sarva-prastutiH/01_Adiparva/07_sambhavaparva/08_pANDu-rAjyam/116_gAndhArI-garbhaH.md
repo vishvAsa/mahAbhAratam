@@ -18,6 +18,11 @@ title_full = "116 धृतराष्ट्रके सौ पुत्रो
 
 धृतराष्ट्रके सौ पुत्रोंकी नामावली
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुर्योधनादि धृतराष्ट्रन नूराऒंदु मक्कळ हॆसरुगळु (1-14). धृतराष्ट्रनु मक्कळिगॆ विवाहमाडिसिद्दुदु, मगळु दुःशलॆयन्नु सिंधुराज जयद्रथनिगॆ विवाहदल्लि कॊट्टिद्दुदु (15-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "116 धृतराष्ट्रके सौ पुत्रो
 (Sambhava Parva continued)
 
 "Janamejaya said, 'Please recite the names of Dhritarashtra's sons according to the order of their birth.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “विभो! हिरियवनिंद किरियवनवरॆगॆ अनुक्रमवागि धृतराष्ट्रन पुत्रर हॆसरुगळन्नु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -97,6 +107,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! धृत�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Their names, O king, according to the order of birth, are Duryodhana, Yuyutsu, Duhsasana, Duhsaha, Duhsala, Jalasandha, Sama, Saha, Vinda and Anuvinda, Durdharsha, Suvahu, Dushpradharshana, Durmarshana and Durmukha, Dushkarna, and Karna; Vivinsati and Vikarna, Sala, Satwa, Sulochana, Chitra and Upachitra, Chitraksha, Charuchitra, Sarasana, Durmada and Durvigaha, Vivitsu, Vikatanana; Urnanabha and Sunabha, then Nandaka and Upanandaka; Chitravana, Chitravarman, Suvarman, Durvimochana; Ayovahu, Mahavahu, Chitranga, Chitrakundala, Bhimavega, Bhimavala, Balaki, Balavardhana, Ugrayudha; Bhima, Karna, Kanakaya, Dridhayudha, Dridhavarman, Dridhakshatra, Somakitri, Anudara; Dridhasandha, Jarasandha, Satyasandha, Sada, Suvak, Ugrasravas, Ugrasena, Senani, Dushparajaya, Aparajita, Kundasayin, Visalaksha, Duradhara; Dridhahasta, Suhasta, Vatavega, and Suvarchas; Adityaketu, Vahvashin, Nagadatta, Agrayayin; Kavachin, Krathana, Kunda, Kundadhara, Dhanurdhara; the heroes, Ugra and Bhimaratha, Viravahu, Alolupa; Abhaya, and Raudrakarman, and Dridharatha; Anadhrishya, Kundabhedin, Viravi, Dhirghalochana Pramatha, and Pramathi and the powerful Dhirgharoma; Dirghavahu, Mahavahu, Vyudhoru, Kanakadhvaja; Kundasi and Virajas. Besides these hundred sons, there was a daughter named Duhsala.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “1. दुर्योधन 2. युयुत्सु 3. दुःशासन 4. दुःशल 5. जलसंध 6. सम 7. सह 8. विंद 9. अनुविंद 10. दुर्धर्श 11. सुबाहु 12. दुष्प्रदर्शन 13. दुर्मर्शन 14. दुर्मुख 15. दुष्कर्म 16. कर्ण 17. विविंशति 18. विकर्ण 19. सुलोचन 20. चित्र 21. उपचित्र 22. चित्राक्ष 23. चारुचित्र 24. शरासन 25. दुर्मद 26. दुष्प्रगह 27. विवित्सु 28. विकट 29. ऊर्णनाभ 30. सुनभ 31. नंद 32. उपनंदक 33. सेनापति 34. सुषेण 35. कुंडोदर 36. महोदर 37. चित्रबाण 38. चित्रवर्म 39. सुवर्म 40. दुर्विमोचन 41. अयोबाहु 42. महाबाहु 43. चित्रांग 44. चित्रकुंडल 45. भीमवेग 46. भीमबल 47. बलकि 48. बलवर्धन 49. उग्रायुध 50. भीमकर्म 51. कनकायु 52. दृढायुध 53. दृढवर्म 54. दृढक्षत्र 55. सोमकीर्ति 56. अनुदार 57. दृढसंध 58. जरासंध 59. सत्यसंध 60. सदाःसुवक् 61. उग्रश्रव 62. अश्वसेन 63. सेनानि 64. दुःष्पराजय 65. अपराजित 66. पंदीतक 67. विशालाक्ष 68. दुरावर 69. दृढहस्त 70. सुहस्त 71. वातवेग 72. सुवर्चस 73. आदित्यकेतु 74. बह्वासि 75. नागदंत 76. उग्रयायि 77. कवचि 78. निशांगि 79. पासि 80. दंडाधर 81. धनुग्रह 82. उग्र 83. भीमरथ 84. वीर 85. वीरबाहु 86. अलुलोप 87. अभय 88. रुद्रकर्म 89. दृढरथ 90. अनादृष्य 91. कुंडबेधि 92. वीरावि 93. दीर्घलोचन 94. दीर्घबाहु 95. महाबाहु 96. व्युधोरु 97. कनकध्वज 98. कुंडसि 99. विराज 100. दुःशला.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -176,6 +191,11 @@ _वैशम्पायनजीने कहा—_ (जनमेजय! ध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इवे जन्मक्रमदंतॆ ऒब्बॊब्ब आ ऎल्ल अतिरथ शूर युद्धविशारदर हॆसरुगळॆंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति पुत्रशतं राजन् कन्या चैव शताधिका।  
@@ -199,6 +219,11 @@ _वैशम्पायनजीने कहा—_ (जनमेजय! ध�
 <details><summary>Ganguli</summary>
 
 All were heroes and Atirathas, and were well-skilled in warfare. All were learned in the Vedas, and all kinds of weapons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू ऎल्ल संसर्ग मत्तु जनशोभिन विद्यॆगळल्लि परिणितरिद्दु वेदविदरू राजशास्त्रगळल्लि कोविदरू आगिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -228,6 +253,13 @@ All were heroes and Atirathas, and were well-skilled in warfare. All were learne
 And, O, king, worthy wives were in time selected for all of them by Dhritarashtra after proper examination. And king Dhritarashtra, O monarch, also bestowed Duhsala, in proper time and with proper rites, upon Jayadratha (the king of Sindhu).'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीपते! धृतराष्ट्रनु अवरॆल्लरिगू सरि समयगळल्लि अनुरूप पत्नियरन्नु हुडुकि विधिवत्तागि विवाहगळन्नु नॆरवेरिसिदनु.
+
+भारत! सरि समयदल्लि राजनु सौबलॆय अनुमतियंतॆ दुःशलॆयन्नु सिंधुराज जयद्रथनिगॆ विवाह माडि कॊट्टनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषामनुरूपाश्च कृता दारा महीपते।  
@@ -239,6 +271,11 @@ And, O, king, worthy wives were in time selected for all of them by Dhritarashtr
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जनमेजय! राजा धृतराष्ट्रने समयपर भलीभाँति जाँच-पड़ताल करके अपने सभी पुत्रोंका उनके योग्य स्त्रियोंके साथ विवाह कर दिया। भरतश्रेष्ठ! महाराज धृतराष्ट्रने विवाहके योग्य समय आनेपर अपनी पुत्री दुःशलाका राजा जयद्रथके साथ विधिपूर्वक विवाह किया॥१७-१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि धृतराष्ट्रपुत्रनामकथन ऎन्नुव नूराऎंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

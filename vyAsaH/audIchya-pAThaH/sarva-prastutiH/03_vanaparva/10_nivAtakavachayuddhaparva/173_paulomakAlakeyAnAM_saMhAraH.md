@@ -14,6 +14,11 @@ title_full = "173 अर्जुनद्वारा हिरण्यपु�
 
 अर्जुनद्वारा हिरण्यपुरवासी पौलोम तथा कालकेयोंका वध और इन्द्रद्वारा अर्जुनका अभिनन्दन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+हिरण्यपुरियन्नु अर्जुननु नाशपडिसिदुदु (1-59). विजयियागि मरळिद अर्जुननिगॆ सत्कार (60-69).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "173 अर्जुनद्वारा हिरण्यपु�
 <details><summary>Ganguli</summary>
 
 "Arjuna continued, 'Then while returning, I happened to descry a mighty unearthly city, moving at will, and having the effulgence of fire or the sun.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “हिंदिरुगि बरुत्तिरुवाग नानु दिव्यवाद, मनबंदल्लि होगुव, अग्नि सूर्यरिगॆ समनाद प्रभॆयन्नु हॊंदिद्द, रत्नमय वृक्षगळिंद मत्तु बण्णबण्णद पक्षिगळ, नित्यवू संतोषदिंदिरुव पौलोम कालकेयरिंद कूडिद्द, अभेद्यवाद गोपुरगळिंद, नाल्कु दुरासद द्वारगळिंद कूडिद, सर्वरत्नमयवाद, दिव्यवागि अद्भुतवागि काणुत्तिरुव, पुष्पफलगळिंद मत्तु दिव्यरत्नगळिंद आवृतवाद वृक्षगळिंद कूडिद इन्नॊंदु महापुरियन्नु नोडिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +124,11 @@ And it was made of all sorts of jewels and was unearthly, and of wonderful appea
 And it contained exceedingly beautiful unearthly birds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु सुमनोहर दिव्यपक्षिगळिंद तुंबित्तु. नित्यवू संतोषदिंदिरुव, शूल, ईटि, मुसलायुधगळन्नु हारगळन्नू धरिसिरुव, चापमुद्रगळन्नु कैयल्लि हिडिदिरुव असुररिंद ऎल्लॆडॆयू तुंबित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रुमैः पुष्पफलोपेतैः सर्वरत्नमयैर्वृतम्  
@@ -170,6 +185,11 @@ And it always swarmed throughout with cheerful Asuras, wearing garlands, and bea
 And, O king, on seeing this wonderful city of the Daityas, I asked Matali saying, 'What is this that looketh so wonderful?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नोडलु अद्भुतवागिद्द दैत्यर आ पुरवन्नु नोडि नानु मातलियन्नु “काणुत्तिरुव इदेनिदु?” ऎंदु केळिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदहं प्रेक्ष्य दैत्यानां पुरमद्भुतदर्शनम्  
@@ -196,6 +216,11 @@ And, O king, on seeing this wonderful city of the Daityas, I asked Matali saying
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मातलियु हेळिदनु: “पुलोम ऎंब हॆसरिन महासुरी दैत्यॆयु सहस्र दिव्यवर्षगळ पर्यंत परम तपवन्नु नडॆसिदळु. तपस्सिन अंत्यदल्लि स्वयंभुवु अवळिगॆ वरवन्नित्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -237,6 +262,15 @@ _मातलिने कहा—_ पार्थ! दैत्यकुल�
 <details><summary>Ganguli</summary>
 
 Thereat, Matali replied, 'Once on a time a Daitya's daughter, named Pulama and a mighty female of the Asura order, Kalaka by name, practised severe austerities for a thousand celestial years. And at the end of their austerities, the self-create conferred on them boons. And, O king of kings, they received these boons,--that their offspring might never suffer misfortune; that they might be incapable of being destroyed even by the gods, the Rakshasas and the Pannagas; and that they might obtain a highly effulgent and surpassingly fair aerial city, furnished with all manner of gems and invincible even by the celestials, the Maharshis, the Yakshas, the Gandharvas, the Pannagas, the Asuras and the Rakshasas. O best of the Bharatas, this is that unearthly aerial city devoid of the celestials, which is moving about, having been created for the Kalakeyas, by Brahma himself. And this city is furnished with all desirable objects, and is unknown of grief or disease. And, O hero, celebrated under the name of Hiranyapura, this mighty city is inhabited by the Paulamas and the Kalakanjas; and it is also guarded by those mighty Asuras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अवळु तन्न मक्कळु अल्पवे दुःखवन्ननुभविसलि, सुर-राक्षस-पन्नगगळिगॆ अवध्यरागलि ऎंदु वरवन्नु बेडिदळु.
+
+भरतश्रेष्ठ! रमणीयवाद, आकाशदल्लि संचरिसुव, सुकृत प्रभॆयुळ्ळ, सर्वरत्नगळिंद तुंबिद, अमररिगू, यक्षगंधर्वगणगळॊंदिगॆ पन्नग-असुर-राक्षसरिगू दुर्धर्षवाद, सर्वकामगळन्नु पूरैसुव गुणगळुळ्ळ, शोकवन्नु नीगुव, अनामय ई पुरियन्नु ब्रह्मनु कालकेयरिगागि निर्मिसिदनु.
+
+अमररिगॆ वर्जितवाद ई दिव्य आकाशगामियल्लि वीर पौलोम कालकेय दानवरु वासिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -282,6 +316,11 @@ Thereat, Matali replied, 'Once on a time a Daitya's daughter, named Pulama and a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महासुर कालकेयरिंद मत्तु पौलोमरिंद रक्षितवाद ई महानगरियु हिरण्यपुरियॆंदु ख्यातियागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यपुरमित्येवं ख्यायते नगरं महत्  
@@ -305,6 +344,11 @@ Thereat, Matali replied, 'Once on a time a Daitya's daughter, named Pulama and a
 <details><summary>Ganguli</summary>
 
 And, O king, unslayed by any of the gods, there they dwell cheerfully, free from anxiety and having all their desires gratified, O foremost of kings. Formerly, Brahma had destined destruction at the hands of mortals.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! इवरु नित्यवू संतोषदिंदिरुत्तारॆ मत्तु सर्वदेवतॆगळिगू अवध्यरु. इल्लि अवरु उद्वेगगळन्नु नीगि, निरुत्साहकरागि वासिसुत्तिद्दारॆ. आदरॆ मनुष्यनु इवर मृत्यु ऎंदु हिंदॆ ब्रह्मनु निर्देशिसिद्दनु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -364,6 +408,11 @@ Do thou, O Partha, in fight, compass with that weapon--the thunder-bolt--the des
 "Arjuna continued, 'O lord of men, learning that they were incapable of being destroyed by the celestials and the Asuras, I cheerfully said unto Matali, 'Do thou speedily repair into yonder city. With weapons will I compass the annihilation of the haters of the lord of the celestials. Surely, there exist no wicked haters of the gods who ought not to be slain by me.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “प्रभो! सुरासुररिंद अवरु अवध्यरॆंदु तिळिद नंतर नानु संतोषदिंद मातलिगॆ हेळिदॆनु. “बेगने आ पुरक्कॆ होगु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुरासुरैरवध्यं तदहं ज्ञात्वा विशाम्पते  
@@ -383,6 +432,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+त्रिदशेश वैरिगळाद अवरन्नु नानु अस्त्रगळिंद क्षयगॊळिसुत्तेनॆ. सुरर वैरिगळाद ई पापिगळु ननगॆ अवध्यरल्ल ऎंदु ननगॆ तिळियितु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -414,6 +468,11 @@ _अर्जुन बोले—_ राजन्! उस हिरण्य�
 Thereupon Matali took me to the vicinity of Hiranyapura on the celestial chariot yoked with steeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातलियु दिव्य कुदुरॆगळन्नु कट्टिद्द आ रथवन्नु शीघ्रवागि आ हिरण्यपुरिय हत्तिर कॊंडॊय्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवाह मां ततः शीघ्रं हिरण्यपुरमन्तिकात्  
@@ -433,6 +492,11 @@ Thereupon Matali took me to the vicinity of Hiranyapura on the celestial chariot
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विचित्रवाद आभरण-बट्टॆगळन्नु उट्टिद्द आ दैत्यरु नन्नन्नु नोडि महावेगदल्लि ऒंदागि कवचगळन्नु धरिसि रथगळन्नेरिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -457,6 +521,11 @@ Thereupon Matali took me to the vicinity of Hiranyapura on the celestial chariot
 <details><summary>Ganguli</summary>
 
 And seeing me, those sons of Diti, wearing various kinds of attire and ornament and accoutred in mail, flew at me with a mighty rush.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ तीव्रपराक्रमि दानवेंद्ररु कृद्धरागि नन्न मेलॆ ईटि, कब्बिणद बाणगळु, शक्ति, वृष्टि तोमरगळिंद आक्रमण माडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -486,6 +555,11 @@ And seeing me, those sons of Diti, wearing various kinds of attire and ornament 
 And those foremost of the Danavas, of exceeding prowess, in wrath attacked me with arrows and bhallas and clubs and two-edged swords, and tomaras. Thereat, O king, resorting to my strength of lore, I resisted that great volley of weapons by a mighty shower of shafts; and also confounded them in conflict by ranging around in my car. And being bewildered, the Danavas began to push each other down. And having been confounded, they rushed at one another. And with flaming arrows, I severed their heads by hundreds. And hard pressed by me, the offspring of Diti, taking shelter within (their) city, soared with it to the firmament, resorting to the illusion proper to the Danavas. Thereupon, O son of the Kurus, covering the way of the Daityas, with a mighty discharge of shafts I obstructed their course.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अदन्नु नानु अस्त्रगळ महावर्षदिंद तडॆदॆनु. आ महाशस्त्रवर्षवु नन्न विद्याबलवन्नाश्रयिसित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदहं शरवर्षेण महता प्रत्यवारयम्  
@@ -507,6 +581,11 @@ And those foremost of the Danavas, of exceeding prowess, in wrath attacked me wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि नन्न रथद चलनॆयिंद अवरॆल्लरन्नू मरुळु माडिदॆ. सम्मूढराद आ दानवरु अन्योन्यरन्नु हॊडॆयुत्तिद्दरु. विमूढरागि अन्योन्यरन्नु आक्रमणमाडुत्तिद्द अवर नूरारु शिरगळन्नु नानु उरियुत्तिरुव मॊनॆगळ बाणगळिंद कत्तरिसिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -533,6 +612,11 @@ And those foremost of the Danavas, of exceeding prowess, in wrath attacked me wi
 Then by virtue of the bestowal of the boon, the Daityas supported themselves easily on that sky-ranging unearthly aerial city, going anywhere at will and like unto the sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दैत्यरु वधिसल्पडुत्तिरलु अवरु पुनः आ पुरवन्नु सेरि, दानवीय मायॆयिंद नगरदॊंदिगॆ आकाशवन्नेरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वध्यमाना दैतेयाः पुरमास्थाय तत् पुनः  
@@ -552,6 +636,11 @@ Then by virtue of the bestowal of the boon, the Daityas supported themselves eas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग नानु महा शरवर्षदिंद दैत्यर मार्गवन्नु आवरिसि तडॆदु अवर चलनॆयन्नु निल्लिसिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -578,6 +667,11 @@ Then by virtue of the bestowal of the boon, the Daityas supported themselves eas
 And now (the city) entered unto the earth and now it rose upwards; and at one time it went in a crooked way and at another time it submerged into water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दैत्यरिगॆ कॊट्टिरुव वरदिंदागि अवरु आ दिव्यवाद, दिव्यवर्चस्सिन, बेकादल्लि होगबहुदाद, आकाशगामि पुरवन्नु सुलभवागि हिडिदुकॊंडिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् पुरं खचरं दिव्यं कामगं सूर्यसप्रभम्  
@@ -597,6 +691,11 @@ And now (the city) entered unto the earth and now it rose upwards; and at one ti
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भूमियॊळगॆ बीळुत्तित्तु, मत्तॆ पुनः मेलॆ निल्लुत्तित्तु, पुनः ओरॆयागि हारुत्तित्तु मत्तॆ पुनः नीरिनल्लि मुळुगुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -623,6 +722,11 @@ And now (the city) entered unto the earth and now it rose upwards; and at one ti
 At this, O represser of foes, I assailed that mighty city, going anywhere at will, and resembling Amaravati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! अमरावतियंतिरुव बेकादल्लि होगबल्ल आ पुरियन्नु नानु बहुविधद अस्त्रगळिंद आक्रमण माडिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमरावतिसंकाशं तत् पुरं कामगं महत्  
@@ -642,6 +746,11 @@ At this, O represser of foes, I assailed that mighty city, going anywhere at wil
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आग नानु दैत्यरॊंदिगॆ आ पुरवन्नु दिव्यास्त्रगळिंद हॊरट शरजालदिंद मुच्चिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -673,6 +782,11 @@ At this, O represser of foes, I assailed that mighty city, going anywhere at wil
 And, O best of the Bharatas, I attacked the city containing those sons of Diti, with multitudes of shafts, displaying celestial weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नानु बिट्ट नेरवागि होगुत्तिद्द उक्किन बाणगळिंद गायगॊंड आ असुरपुरियु पुडियागि भूमिय मेलॆ बिद्दितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विक्षतं चायसैर्बाणैर्मत्प्रयुक्तैरजिह्मगैः  
@@ -698,6 +812,11 @@ And, O best of the Bharatas, I attacked the city containing those sons of Diti, 
 And battered and broken by the straight-coursing iron shafts, shot by me, the city of the Asuras, O king, fell to the earth. And they also, wounded by my iron arrows having the speed of the thunder, began, O monarch, to go about, being urged by destiny.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! मिंचिन वेगद नन्न उक्किन बाणगळ हॊडतक्कॆ सिलुकिद असुररु कालचोदितरागि सुत्तलू तिरुगुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वध्यमाना मद्बाणैर्वज्रवेगैरयस्मयैः  
@@ -721,6 +840,11 @@ And battered and broken by the straight-coursing iron shafts, shot by me, the ci
 <details><summary>Ganguli</summary>
 
 Then ascending to the sky, Matali, as if falling in front, swiftly descended to the earth, on that chariot of solar resplendence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ पुरवु मुरिदु बीळुत्तिरलु मातलियु आदित्यवर्चसवाद रथवन्नु क्षिप्रवागि ऒंदेसमनॆ भूमिगिळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -752,6 +876,11 @@ Then ascending to the sky, Matali, as if falling in front, swiftly descended to 
 <details><summary>Ganguli</summary>
 
 Then, O Bharata, environed me sixty thousand cars belonging to those wrathful ones eager to battle with me. And with sharpened shafts graced with feathers of the vulture, I destroyed those (cars). At this, thinking, 'These our hosts are incapable of being vanquished by mortals, they became engaged in the conflict, like unto the surges of the sea.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आग युद्धमाडुत्तिरुव आ अमर्षिगळ अरवत्तु साविर रथगळु नन्नन्नु सुत्तुवरॆदिरलु आ युद्धदल्लि नानु अवुगळन्नु हद्दिन रॆक्कॆय वाजिगळिंद कूडिद निशित बाणगळिंद हॊडॆदॆनु. अवरु अलॆगळंतॆ समुद्रक्कॆ बिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -793,6 +922,11 @@ Then, O Bharata, environed me sixty thousand cars belonging to those wrathful on
 Thereupon I gradually began to fix (on the string) unearthly weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवरन्नु युद्धदल्लि याव मनुष्यनिगू सोलिसलु साध्यविल्लवॆंदु योचिसि नानु ऒंदादमेलॊंदरंतॆ नन्न ऎल्ल अस्त्रगळन्नू बळसिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते युद्धे सन्न्यवर्तन्त समुद्रस्य यथोर्मयः  
@@ -830,6 +964,11 @@ Thereupon I gradually began to fix (on the string) unearthly weapons.
 At this, thousands of weapons (shot) by those wonderfully warring charioteers, by degrees opposed my unearthly arms and in the field I saw hundreds and thousands of mighty (demons) ranging on their cars, in various manoeuvres. And being furnished with variegated mail and standards and diverse ornaments, they delighted my mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रमेणवागि आ चित्रयोधिगळ सहस्ररथगळु मत्तु नन्न दिव्यास्त्रगळु परस्पररन्नु नाशपडिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तानि सहस्राणि रथिनां चित्रयोधिनाम् ॥ ३५ ॥  
@@ -855,6 +994,11 @@ At this, thousands of weapons (shot) by those wonderfully warring charioteers, b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ संग्रामदल्लि विचित्र रथमार्गगळल्लि चलिसुत्तिरुव नूरारु साविरारु महारथिगळु कंडुबंदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -885,6 +1029,11 @@ At this, thousands of weapons (shot) by those wonderfully warring charioteers, b
 <details><summary>Ganguli</summary>
 
 And in the conflict I could not afflict them by showers of shafts, but they did not afflict me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विचित्र मुकुट-पेटगळु, विचित्र कवच ध्वजगळु, मत्तु विचित्र आभरणगळु नन्न मनस्सिगॆ अतीव आनंदवन्नु नीडिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -918,6 +1067,11 @@ And in the conflict I could not afflict them by showers of shafts, but they did 
 And being afflicted by those innumerable ones, equipped in weapons and skilled in fight, I was pained in that mighty encounter and a terrible fear seized me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ रणदल्लि अस्त्रगळिंद बिडल्पट्ट शरवर्षगळिंदलू नानु अवरन्नु पीडिसलु शक्तनागलिल्ल. अवरिगू कूड नन्नन्नु पीडिसलागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं तु शरवर्षैस्तानस्त्रप्रचुदितै रणे ॥ ३८ ॥  
@@ -948,6 +1102,11 @@ And being afflicted by those innumerable ones, equipped in weapons and skilled i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युद्ददल्लि कुशलरू कृतास्त्ररू आद बहळष्टु मंदि अवरिंद पीडितनाद नानु आ महायुद्धदल्लि व्यथितनादॆनु मत्तु महाभयवु नन्नन्नु तुंबिकॊंडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -981,6 +1140,11 @@ And being afflicted by those innumerable ones, equipped in weapons and skilled i
 Thereupon collecting (my energies) in fight, I (bowed down) unto that god of gods, Raudra, and saying, 'May welfare attend on all beings!' I fixed that mighty weapon which, celebrated under the name of Raudra, is the destroyer of all foes. Then I beheld a male person having three heads, nine eyes, three faces, and six arms. And his hair was flaming like fire or the sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग नानु रणदल्लि देवदेवेश रुद्रनिगॆ नमस्करिसिदॆनु. इरुववुगळिगॆ मंगळवागलि ऎंदु रौद्रवॆंदु ख्यातवाद, सवशत्रुगळन्नू नाशपसिसबल्ल महास्त्रवन्नु हूडिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं देवदेवाय रुद्राय प्रयतो रणे ॥ ४० ॥  
@@ -1009,6 +1173,11 @@ Thereupon collecting (my energies) in fight, I (bowed down) unto that god of god
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अमित्रहन्! आग नानु मूरुशिरगळ, ऒंभत्तु कण्णुगळ, मूरु मुखगळ, आरु भुजगळ, रोमरोमगळल्लि सूर्यन ज्वालॆयंतॆ उरियुत्तिरुव, तलॆयु नालिगॆयन्नु चाचिरुव महानागगळिंद आवृतवागिरुव पुरुषनन्नु नोडिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1048,6 +1217,11 @@ Thereupon collecting (my energies) in fight, I (bowed down) unto that god of god
 <details><summary>Ganguli</summary>
 
 And, O slayer of foes, for his dress, he had mighty serpents, putting out their tongues.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! सनातनवाद घोरवाद आ रौद्रास्त्रवन्नु कंडु नानु विभीतनागि, अदन्नु नन्न गांडीवद मेलिरिसिदॆनु. भारत! दानावेंद्रर पराभवक्कॆंदु त्रिनेत्र, शर्व अमिततेजस्विगॆ नमस्करिसि अदन्नु बिट्टॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1109,6 +1283,11 @@ And saying, O best of the Bharatas, the dreadful and eternal Raudra, I being fre
 And, O lord of men, as soon as it had been hurled, there appeared on the scene by thousands, forms of deer, and of lions, and of tigers, and of bears and of buffaloes, and of serpents, and of kine, and of sarabhas, and of elephants, and of apes in multitudes, and of bulls, and of boars, and of cats, and of dogs, and of spectres, and of all the Bhurundas, and of vultures, and of Garudas, of chamaras, and of all the leopards, and of mountains, and of seas, and of celestials, and of sages, and of all the Gandharvas, and of ghosts with the Yakshas, and of the haters of the gods, (Asuras), and of the Guhyakas in the field, and of the Nairitas and of elephant-mouthed sharks, and of owls, and of beings having the forms of fishes and horses, and of beings bearing swords and various other weapons, and of Rakshasas wielding maces and clubs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अदन्नु बिट्टकूडले अल्लि सहस्रारु रूपगळु रणदल्लि ऎल्लॆडॆ काणिसिकॊंडवु - जिंकॆगळु, सिंहगळु, हुलिगळु, करडिगळु, ऎम्मॆगळु, हावुगळु, गोवुगळु, आनॆगळु, सूमरगळु, शरभगळु, होरिगळु, हंदिगळु, कपिगळु, हयीनगळु, प्रेतगळु, भुरुंडगळु, हद्दुगळु, गरुडगळु, मॊसळॆगळु, पिशाचिगळु, यक्षरु, सुरद्विशरु, गुह्यकरु, नैरुत्तरु, आनॆय मुखद मीनुगळु, गूबॆगळु, मीनु-आमॆगळ समूहगळु, नानाशस्त्रगळन्नु हिडिदिरुव, गदा मुद्गरगळन्नु धरिसिरुव योधरू, मत्तु हीगिरुव अन्य बहुसंख्यॆय नानारूपगळन्नु धरिसिरुववु आ अस्त्रवन्नु विसर्जिसिदाग सर्वजगत्तन्नू व्यापिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृगाणामथ सिंहानां व्याघ्राणां च विशाम्पते  
@@ -1162,6 +1341,11 @@ And, O lord of men, as soon as it had been hurled, there appeared on the scene b
 And on that weapon being hurled all the universe became filled with these as well as many others wearing various shapes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि सेरिद्द दानवरन्नु वधिसि, मांस, कॊब्बु मत्तु ऎलुबुगळन्नु भक्षिसुत्तिरुव मूरुशिरगळ, नाल्कु दाडॆगळ, नाल्कु मुखगळ, नाल्कु भुजगळ अनेक रूपगळु कंडुबंदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतैश्चान्यैश्च बहुभिर्नानारूपधरैस्तथा  
@@ -1204,6 +1388,11 @@ And on that weapon being hurled all the universe became filled with these as wel
 And again and again wounded by beings of various sights with (pieces of) flesh, fat, bones, and marrow on their persons,--some having three heads, and some four tusks, and some four mouths, and some four arms,--the Danavas met with destruction. And, then, O Bharata, in a moment I slew all those Danavas, with other swarms of arrows composed of the quintessence of stone, flaming like fire or the sun, and possessed of the force of the thunder-bolt.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! उरियुत्तिरुव सूर्यन तेजस्सन्नु हॊंदिद्द, मिंचिनंतॆ हॊळॆयुत्तिद्द, कल्लुबंडॆगळंतॆ गट्टियागिद्द, अरिगळन्नु पीडिसबल्ल अन्य बाणगळिंद आ दानवरॆल्लरन्नू क्षणदल्लि संहरिसिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभीक्ष्णं वध्यमानास्ते दानवा नाशमागताः  
@@ -1236,6 +1425,11 @@ And again and again wounded by beings of various sights with (pieces of) flesh, 
 And, seeing them hewn by the Gandiva, and deprived of life, and thrown from the sky, I again bowed unto that god--the Destroyer of Tripura.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गांडीवदिंद हॊरट अस्त्रगळिंद हॊडॆयल्पट्टु नभदिंद सत्तु कॆळगॆ अवरु बीळुत्तिरुवुदन्नु नोडि नानु पुनः त्रिपुरघ्ननिगॆ नमस्करिसिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गाण्डीवास्त्रप्रणुन्नांस्तान् गतासून् नभसश्च्युतान्  
@@ -1259,6 +1453,11 @@ And, seeing them hewn by the Gandiva, and deprived of life, and thrown from the 
 <details><summary>Ganguli</summary>
 
 And, seeing those adorned with unearthly ornaments, crushed by the weapon, the Raudra, the charioteer of the celestials, experienced the greatest delight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दिव्याभरण भूषित राक्षसरु रौद्रास्त्रदिंद पुडिपुडियादुदन्नु नोडि देवसारथियु परम हर्षवन्नु ताळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1291,6 +1490,11 @@ And, seeing those adorned with unearthly ornaments, crushed by the weapon, the R
 And having witnessed the accomplishment of that unbearable feat incapable of being achieved even by the celestials themselves, Matali, the charioteer of Sakra, paid homage unto me; and well-pleased, with joint hands said these words.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळिगू दुरासदवाद कॆलसवन्नु नानु माडिदुदन्नु नोडि शक्रसारथि मातलियु नन्नन्नु गौरविसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदसह्यं कृतं कर्म देवैरपि दुरासदम्  
@@ -1314,6 +1518,11 @@ And having witnessed the accomplishment of that unbearable feat incapable of bei
 <details><summary>Ganguli</summary>
 
 'The feat that hath been achieved by thee, is incapable of being borne even by the gods, nay,--in battle, the lord of the celestials himself cannot perform this deed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कैगळन्नु मुगिदु प्रीतियिंद ई मातुगळन्नाडिदनु: “नीनु साधिसिद्दुदु सुरासुररिगू कष्टसाद्यवादुदु. सुरेश्वरनिगू कूड युद्ददल्लि इदन्नु माडलु आगुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1341,6 +1550,11 @@ And having witnessed the accomplishment of that unbearable feat incapable of bei
 <details><summary>Ganguli</summary>
 
 The sky-coursing mighty city incapable of being destroyed by the gods and the Asuras hast thou, O hero, crushed by thy own prowess and by the energy of asceticism.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुरासुररिंदलू अवध्यवाद आकाशदल्लिरुव ई महा पुरवन्नु नीनु निन्न वीर्य, अस्त्र मत्तु तपोबलगळिंद पुडिमाडिद्दीयॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1375,6 +1589,11 @@ The sky-coursing mighty city incapable of being destroyed by the gods and the As
 <details><summary>Ganguli</summary>
 
 And when that aerial city had been destroyed, and when the Danavas also had been slain, their wives, uttering cries of distress, like unto Kurari birds, with hair dishevelled came out of the city. And bewailing for their sons and brothers and fathers, they fell on the ground and cried with distressful accents.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ पुरवु ध्वंसगॊळ्ळलु मत्तु अल्लिद्द दानवरु हतरागलु रोदिसुत्तिरुव स्त्रीयरॆल्लरू नगरदिंद हॊरबंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1412,6 +1631,11 @@ And when that aerial city had been destroyed, and when the Danavas also had been
 And on being deprived for their lords, they beat their breasts, their garlands and ornaments fallen off.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆदरिद कूदलुगळ, व्यथितरागि कुरवगळंतॆ दुःखितरागिद्द अवरु नॆलदमेलॆ बिद्दु पुत्ररु, पितरु मत्तु भ्रातृगळिगागि शोकिसुत्ता अळुत्तिद्दरु. ऎदॆयन्नु कैगळिंद हॊडॆयुत्ता, हार आभरणगळन्नु कित्तु बिसाडुत्ता, दीनकंठदल्लि हतराद ऒडॆयर कुरितु रोदिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पेतुः पुत्रान् पितॄन् भ्रातॄन् शोचमाना महीतले  
@@ -1444,6 +1668,11 @@ And on being deprived for their lords, they beat their breasts, their garlands a
 <details><summary>Ganguli</summary>
 
 And that city of Danavas, in appearance like unto the city of the Gandharvas filled with lamentations and stricken with dole and distress, and bereft of grace even like unto a lake deprived of (its) elephants, or like unto a forest deprived of trees and (deprived of its) masters, looked no longer beautiful--but it vanished, like a cloud-constructed city.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शोकयुक्तवाद, श्रीयन्नु कळॆदुकॊंड, दुःख-दैन्यदिंद कूडिद आ दानवपुरवु वैभववन्नु कळॆदुकॊंडु ऒडॆयरन्नु कळॆदुकॊंडु हॊळॆयलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1481,6 +1710,11 @@ And that city of Danavas, in appearance like unto the city of the Gandharvas fil
 And when I had accomplished the task, eftsoons from the field Matali took me of delighted spirits, unto the abode of the lord of the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंदर्वनगरियंतिद्द आ पुरवु आनॆगळन्नु कळॆदुकॊंड सरोवरदंतॆ, ऒणगिद मरगळन्नुळ्ळ अरण्यदंतॆ अदृश्यवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मां तु संहृष्टमनसं क्षिप्रं मातलिरानयत् ॥ ६६ ॥  
@@ -1512,6 +1746,11 @@ And when I had accomplished the task, eftsoons from the field Matali took me of 
 And having slain those mighty Asuras, and destroyed Hiranyapura, and having also killed the Nivata-Kavachas, I came unto Indra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु कृतकर्मनादॆनॆंदु संहृष्टमनस्कनाद मातलियु बेगने नन्नन्नु देवराजन भवनक्कॆ करॆतंदनु. हिरण्यपुरवन्नु ध्वंसगॊळिसि, महासुर निवातकवचरन्नू संहरिसि नानु शक्रनल्लिगॆ बंदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यपुरमुत्सृज्य निहत्य च महासुरान् ॥ ६७ ॥  
@@ -1541,6 +1780,11 @@ And having slain those mighty Asuras, and destroyed Hiranyapura, and having also
 <details><summary>Ganguli</summary>
 
 And, O exceedingly resplendent one, as it had fallen out, Matali related in detail unto Devendra that entire achievement of mine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाद्युते! देवेंद्रनिगॆ मातलियु नानु माडिदुदन्नु हिरण्यपुरवन्नु ध्वंसगॊळिसिदुदु, मायॆगळ निवारणॆ, युद्धदल्लि महौजसराद निवातकवचर वधॆ ऎल्लवन्नू विस्तारवागि हेगॆ नडॆयितो हागॆ हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1578,6 +1822,13 @@ And, O exceedingly resplendent one, as it had fallen out, Matali related in deta
 <details><summary>Ganguli</summary>
 
 And with the Marutas, hearing of the destruction of Hiranyapura, of the neutralisation of the illusion, and of the slaughter of the highly powerful Nivatakavachas in fight, the prosperous thousand-eyed divine Purandara was well pleased, and exclaimed, 'Well done; Well done!' And the king of the celestials together with the celestials, cheering me again and again, said these sweet words, 'By thee hath been achieved a feat incapable of being achieved by the gods and the Asuras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदन्नु केळि प्रीतनाद भगवान् सहस्राक्ष, श्रीमान् पुरंदरनु मरुद्गणगळॊंदिगॆ “साधु! साधु!” ऎंदु हेळिदनु.
+
+देवराजनु पुनः पुनः नन्नन्नु हुरिदुंबिसुत्ता विबुधर जॊतॆगॆ ई सुमधुर मातुगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1627,6 +1878,15 @@ And, O Partha, by slaying my mighty enemies, thou hast paid the preceptor's fee.
 And, O Dhananjaya, thus in battle shalt thou always remain calm, and discharge the weapons unerringly, and there shall not stand thee in fight celestials, and Danavas, and Rakshasas, and Yakshas, and Asuras, and Gandharvas and birds and serpents.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“देवासुररिगू अतियाद कर्मवन्नु नीनु रणदल्लि माडिद्दीयॆ. पार्थ! नन्न शत्रुगळन्नु नाशपडिसि महा गुरुदक्षिणॆयन्नु इत्तिद्दीयॆ.
+
+धनंजय! नीनु सदा समरदल्लि स्थिरभावदल्लिरुवॆ. सम्मूढनागदे अस्त्रगळ कर्तव्यवन्नु अर्थमाडिकॊंडिरुवॆ.
+
+रणदल्लि निन्नन्नु देव, दानव, राक्षसरु, यक्ष, असुर, गंधर्व, पक्षिगण मत्तु पन्नगगळॊंदिगॆ सहिसलाररु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुर्वर्थश्च कृतः पार्थ महाशत्रून् घ्नता मम  
@@ -1655,6 +1915,11 @@ And, O Dhananjaya, thus in battle shalt thou always remain calm, and discharge t
 And, O Kaunteya, by conquering it even by the might of thy arms, Kunti's son Yudhishthira, will rule the earth.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! निन्न बाहुबलदिंद गळिसुव वसुधॆयन्नु धर्मात्म कुंतीपुत्र युधिष्ठिरनु पालिसुत्तानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सयक्षासुरगन्धर्वैः सपक्षिगणपन्नगैः  
@@ -1665,6 +1930,11 @@ And, O Kaunteya, by conquering it even by the might of thy arms, Kunti's son Yud
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘यक्ष, असुर, गन्धर्व, पक्षी तथा नाग भी तुम्हारे सामने नहीं टिक सकते। कुन्तीकुमार! धर्मात्मा कुन्तीपुत्र युधिष्ठिर तुम्हारे बाहुबलसे जीती हुई पृथ्वीका पालन करेंगे॥७५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि यक्षयुद्धपर्वदल्लि निवातकवचयुद्धदल्लि हिरण्यपुरदैत्यवधदल्लि नूराऎप्पत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

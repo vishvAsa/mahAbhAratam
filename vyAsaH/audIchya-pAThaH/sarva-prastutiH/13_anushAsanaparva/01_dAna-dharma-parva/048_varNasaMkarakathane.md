@@ -14,6 +14,11 @@ title_full = "048 वर्णसंकर संतानोंकी उत्
 
 वर्णसंकर संतानोंकी उत्पत्तिका विस्तारसे वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वर्णसंकर संतानगळ उत्पत्तिय विस्तार वर्णनॆ (1-49).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "048 वर्णसंकर संतानोंकी उत्
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Through inducements offered by wealth, or through mere lust, or through ignorance of the true order of birth (of both males and females), or through folly, intermixture happens of the several order What, O grandsire, are the duties of persons that are born in the mixed classes and what are the acts laid down for them? Do thou discourse to me on this!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “धनद कारणदिंदागि अथवा कामदिंदागि अथवा अज्ञानदिंदागि अथवा वर्णद निश्चयदॊरकिरदाग उच्छजातिय स्त्रीयु नीचजातियवनिंद मक्कळन्नु पडॆदरॆ वर्णसंकरवागुत्तदॆ.
+
+पितामह! ई विधदल्लि वर्णसंकरदल्लि हुट्टिदवर धर्मवेनु? अवरिगॆ याव कर्मगळु विहितवागिवॆ? अदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -75,6 +87,11 @@ _युधिष्ठिरने पूछा—_ पितामह! धन �
 "Bhishma said, 'In the beginning, the Lord of all creatures created the four orders and laid down their respective acts or duties, for the sake of sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हिंदॆ यज्ञक्कागि प्रजापतियु केवल नाल्कु वर्णगळन्नु मत्तु नाल्कु वर्णगळवरिगॆ कर्मगळन्नु सृष्टिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चातुर्वर्ण्यस्य कर्माणि चातुर्वर्ण्यं च केवलम्।  
@@ -103,6 +120,11 @@ _भीष्मजीने कहा—_ बेटा! पूर्वका�
 <details><summary>Ganguli</summary>
 
 The Brahmana may take four wives, one from each of the four orders. In two of them (viz., the wife taken from his own order and that taken from the one next below), he takes birth himself (the children begotten upon them being regarded as invested with the same status as his own).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विप्रन नाल्कु भार्यॆयरल्लि ब्राह्मणि मत्तु क्षत्रिणियल्लि ब्राह्मणने हुट्टुत्तानॆ. उळिद वैश्यॆ मत्तु शूद्रळल्लि हुट्टिदवरु ब्राह्मणत्वक्किंत क्रमशः तायिय जातियष्टे हीनरागिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -143,6 +165,11 @@ The Brahmana may take four wives, one from each of the four orders. In two of th
 Those sons, however, that are begotten by him on the two spouses that belong to the next two orders (viz., Vaisya and Sudra), are inferior, their status being determined not by that of their father but by that of their mothers. The son that is begotten by a Brahmana upon a Sudra wife is called Parasara, implying one born of a corpse, for the Sudra woman's body is as inauspicious as a corpse.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनिगॆ शूद्रॆयल्लि हुट्टिद पुत्रनु शवक्किंतलू श्रेष्ठनादुदरिंद अवनन्नु “पारशव” ऎंदु करॆयुत्तारॆ. अवनु तन्न कुलद शुश्रूषॆयन्नु माडबेकु मत्तु यावागलू अवनु तन्न ई चारित्र्यवन्नु तॊरॆयबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परं शवाद् ब्राह्मणस्यैव पुत्रः  
@@ -175,6 +202,11 @@ Those sons, however, that are begotten by him on the two spouses that belong to 
 <details><summary>Ganguli</summary>
 
 He should serve the persons of his (father's) race. Indeed, it is not proper for him to give up the duty of service that has been laid down for him. Adopting all means in his power, he should uphold the burden of his family. Even if he happens to be elder in age, he should still dutifully serve the other children of his father who may be younger to him in years, and bestow upon them whatever he may succeed in earning.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शूद्रळल्लि हुट्टिद ब्राह्मण पुत्रनु ऎल्ल उपायगळन्नू विचारिसि, तन्न कुलद तंतुविन उद्धारदल्लि तॊडगबेकु. अवनु द्विजन ज्येष्ठपुत्रनादरू, उळिद मूरु वर्णदवरल्लि हुट्टिदवर सेवॆगैयुत्ता दानपरायणनागिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -211,6 +243,11 @@ A Kshatriya may take three wives.
 In two of them (viz., the one taken from his own order and the other that is taken from the order immediately below), he takes birth himself (so that those children are invested with the status of his own order). His third wife being of the Sudra order is regarded as very inferior. The son that he begets upon her comes to be called as an Ugra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियनिगॆ इरबहुदाद मूरु संबंधगळल्लि ऎरडरल्लि अवनु ताने हुट्टिकॊळ्ळुत्तानॆ. मूरनॆय हीनवर्णदल्लि हुट्टिदवनन्नु “उग्र” ऎंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिस्रः क्षत्रियसम्बन्धाद् द्वयोरात्मास्य जायते।  
@@ -235,6 +272,11 @@ In two of them (viz., the one taken from his own order and the other that is tak
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैश्यनिगॆ ऎरडु वर्णदवर भार्यॆयरिरबहुदु. आ इब्बरल्लियू स्वयं ताने हुट्टिकॊळ्ळुत्तानॆ. शूद्रळल्लि शूद्रनिगॆ हुट्टिदवनु शूद्रनॆंदे आगुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -270,6 +312,11 @@ In two of them (viz., the one taken from his own order and the other that is tak
 <details><summary>Ganguli</summary>
 
 The Vaisya may take two spouses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अधम वर्णदवनु हिरिय वर्णद स्त्रीयन्नु मदुवॆयादरॆ अवनल्लि हुट्टुव पुत्रनु नाल्कू वर्णदवरु निंदिसुव बेरॆये वर्णदवनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -308,6 +355,11 @@ The Vaisya may take two spouses.
 In both of them (viz., the one taken from his own order, and the other from the lowest of the four pure orders), he takes birth himself (so that those children become invested with the status of his own order).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियनिगॆ ब्राह्मणियल्लि हुट्टुववनु स्तुतिक्रियॆगळल्लि तॊडगुव सूत जातियवनागुत्तानॆ. वैश्यनिगॆ ब्राह्मणियल्लि हुट्टुववनन्नु “वैदेहक” नॆंदू मत्तु “मौद्गल्य” नॆंदू करॆयुत्तारॆ. अवनिगॆ अंतःपुरवन्नु कायुवुदु मॊदलाद कॆलसगळिगॆ तॆगॆदुकॊळ्ळलागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विप्रायां क्षत्रियो बाह्यं सूतं स्तोमक्रियापरम्।  
@@ -337,6 +389,11 @@ In both of them (viz., the one taken from his own order, and the other from the 
 <details><summary>Ganguli</summary>
 
 The Sudra can take only one wife, viz., she that is taken from his own order. The son begotten by him upon her becomes a Sudra. A son that takes birth under circumstances other than those mentioned above, comes to be looked upon as a very inferior one If a person of a lower order begets a son upon a woman of a superior order, such a son is regarded as outside the pale of the four pure orders. Indeed, such a son becomes on object of censure with the four principal orders.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शूद्रनिगॆ ब्राह्मणियल्लि हुट्टुववनु उग्र चंडालनॆनिसिकॊंडु ग्रामद हॊरगॆ वासिसुत्तानॆ मत्तु वध्य पुरुषरिगॆ प्राणदंडादिगळन्नु नीडुत्तानॆ. प्रभो! मतिमतरल्लि श्रेष्ठ! ब्राह्मणियल्लि अन्यजातियवरिंद हुट्टिदवरु कुलपांसनरागिरुत्तारॆ. इदक्कॆ वर्णसंकरवॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -379,6 +436,11 @@ If a Kshatriya begets a son upon a Brahmana woman, such a son, without being inc
 The duties assigned to him are the charge of bars and bolts for protecting the privacy of women of respectable households. Such sons have no cleansing rites laid down for them. If a Sudra unites with a woman belonging to the foremost of the four orders, the son that is begotten is called a Chandala. Endued with a fierce disposition, he must live in the outskirts of cities and towns and the duty assigned to him is that of the public executioner. Such sons are always regarded as wretches of their race. These, O foremost of intelligent persons, are the offspring of intermixed orders. The son begotten by a Vaisya upon a Kshatriya woman becomes a Vandi or Magadha. The duties assigned to him are eloquent recitations of praise. The son begotten through transgression, by a Sudra upon a Kshatriya women, becomes a Nishada and the duties assigned to him have reference to the catching of fish.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैश्यनिंद क्षत्रिणियल्लि हुट्टुववनु बंदी मत्तु मागधनागुत्तानॆ. अवरु राजर प्रशंसॆ माडुत्ता जीवनवन्नु नडॆसुत्तारॆ. शूद्रनु क्षत्रिय कन्यॆयन्नु अतिक्रमिसिदरॆ अदरिंद हुट्टुववरु मीनन्नु कॊल्लुव निषाद जातियवरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बन्दी तु जायते वैश्यान्मागधो वाक्यजीवनः।  
@@ -409,6 +471,11 @@ The duties assigned to him are the charge of bars and bolts for protecting the p
 If a Sudra happens to have intercourse with a Vaisya woman, the son begotten upon her comes to be called Ayogava. The duty assigned to such a person are those of a Takshan (carpenter).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शूद्रनु वैश्यॆयॊडनॆ संबंधवन्निट्टुकॊंडाग हुट्टुववरु “अयोगव” रॆनिसिकॊळ्ळुत्तारॆ. बडगिय कॆलसमाडिकॊंडु जीविसुव अवरिगॆ ब्राह्मणरु दाननीडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूद्रादायोगवश्चापि वैश्यायां ग्राम्यधर्मिणः ।  
@@ -433,6 +500,11 @@ If a Sudra happens to have intercourse with a Vaisya woman, the son begotten upo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई वर्णसंकरदिंद हुट्टिदवरु तम्मदे जातिय स्त्रीयरल्लि संतानवन्नु पडॆदरॆ आ संतानवु अवरदे जातियद्दागुत्तदॆ. आदरॆ तम्मदक्किंत हीन योनियल्लि संतानवन्नु पडॆदरॆ आ संतानवु अवर तायिय जातियन्नु पडॆदुकॊळ्ळुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -464,6 +536,13 @@ If a Sudra happens to have intercourse with a Vaisya woman, the son begotten upo
 They that are Brahmanas should never accept gifts from such a person.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नाल्कु वर्णदवरल्लि ऎरडु वर्णद स्त्रीयल्लि हुट्टिदवरु हेगॆ तंदॆय जातियन्नु पडॆदुकॊळ्ळुत्तारो हागॆ उळिद वर्णद स्त्रीयल्लि हुट्टिदवरु तायिय जातियन्नु पडॆदुकॊळ्ळुत्तारॆ[^bmr_13_048_48_1].
+
+[^bmr_13_048_48_1]: नाल्कु वर्णगळल्लि तम्म मत्तु तमगिंत ऒंदु कॆळगिन वर्णद स्त्रीयल्लि हुट्टिसिद मगनु तम्मदे वर्णदवनु ऎंदागुत्तानॆ. आदरॆ कॆळगिन ऒंदु वर्णवन्नु बिट्टु अदक्कू कॆळगिन वर्णद स्त्रीयल्लि हुट्टिसिद मगनु तन्न प्रधान वर्णदिंद हॊरहोगुत्तानॆ मत्तु तायिय जातियवनागुत्तानॆ. हीगॆ ई ऒंभत्तु मंदि – अंबष्ठ. पारशव, उग्र, सूत, वैदेहक, चांडाल, मागध, निषाद, मत्तु आयोगाव – तम्म अथवा तम्म ऒंदु मट्ट कॆळगिन वर्णदवळल्लि संतानवन्नु पडॆदरॆ आ संतानवु तंदॆय जातिगे सेरुत्तदॆ. मत्तु ऒंदु जातिय अंतरवन्निट्टुकॊंडु नीचजातियवळल्लि संतानवन्नु पडॆदरॆ आ संतानवु तायिय जातिगॆ सेरुत्तदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा चतुर्षु वर्णेषु द्वयोरात्मास्य जायते।  
@@ -483,6 +562,11 @@ They that are Brahmanas should never accept gifts from such a person.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ वर्णसंकरदल्लि हुट्टिदवरू तम्म तम्म जातियवरल्लि संतानवन्नु पडॆदुकॊंडु तम्मदे जातियवरन्नु हुट्टिसुत्तारॆ. आदरॆ अवरु इतर वर्णसंकर जातियवरल्लि संतानवन्नु पडॆदुकॊंडरॆ आ संतानवु तंदॆय जातिगिंतलू निंदनीय जातियन्ने पडॆदुकॊळ्ळुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -514,6 +598,11 @@ They that are Brahmanas should never accept gifts from such a person.
 They are not entitled to possess any kind of wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणियल्लि शूद्रनु हेगॆ बाह्यवर्णद संतानवन्नु हुट्टिसुत्तानो हागॆ बाह्यवर्णदवरु अन्य बाह्यवर्णद स्त्रीयल्लि संतान पडॆदरॆ अवरू कूड चातुर्वण्यद बाह्य वर्णद संतानवन्नु पडॆदुकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा शूद्रोऽपि ब्राह्मण्यां जन्तुं बाह्यं प्रसूयते।  
@@ -539,6 +628,11 @@ They are not entitled to possess any kind of wealth.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ बाह्य मत्तु बाह्यतर वर्णगळ प्रतिलोम संबंधगळिंद वर्णसंकरवु हॆच्चागुत्तदॆ. क्रमशः हीन मत्तु अतिहीन मक्कळु हुट्टुत्तारॆ. इंतह वर्णगळ संख्यॆ हदिनैदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -568,6 +662,11 @@ Persons belonging to the mixed castes beget upon spouses taken from their own ca
 When they beget children in women taken from castes that are inferior to theirs, such children become inferior to their fathers, for they become invested with the status that belongs to their mothers Thus as regards the four pure orders, persons beget children invested with their own status upon spouses taken from their own orders as also upon them that are taken from the orders immediately below their own. When, however, offspring are begotten upon other spouses, they come to be regarded as invested with a status that is, principally, outside the pale of the four pure orders. When such children beget sons in women taken from their own classes, those sons take the status of their sires. It is only when they take spouse from castes other than their own, that the children they beget become invested with inferior status. As an example of this it may be said that a Sudra begets upon a woman belonging to the most superior order a son that is outside the pale of the four orders (for such a son comes to be regarded as a Chandala who is much inferior). The son that is outside the pale of the four orders by uniting with women belonging to the four principal orders, begets offspring that are further degraded in point of status. From those outside the pale of the four orders and those again that are further outside that pale, children multiply in consequence of the union of persons with women of classes superior to their own.
 
 In this way, from persons of inferior status classes spring up, altogether fifteen in number, that are equally low or still lower in status. It is only from sexual union of women with persons who should not have such union with them that mixed classes spring up. Among the classes that are thus outside the pale of the four principal or pure orders, children are begotten upon women belonging to the class called Sairindhri by men of the class called Magadha. The occupation of such offspring is the adornment of the bodies of kinds and others. They are well-acquainted with the preparation of unguents, the making of wreaths, and the manufacture of articles used for the decoration of the person. Though free by the status that attaches to them by birth, they should yet lead a life of service.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अगम्य स्त्रीयॊडनॆ कूडुवुदरिंदले वर्णसंकरवागुत्तदॆ. मागध जातिय सैरंध्री स्त्रीयरल्लि ब्राह्मणपुरुषनिगॆ हुट्टुव मगनु राजादि पुरुषर शृंगारकर्मगळल्लि निरतनागिद्दुकॊंडु दासनल्लदिद्दरू दासजीवनवन्नु नडॆसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -601,6 +700,11 @@ In this way, from persons of inferior status classes spring up, altogether fifte
 From the union of Magadhas of a certain class with women of the caste called Sairindhri, there springs up another caste called Ayogava. Their occupation consists in the making of nets (for catching fish and fowl and animals of the chase). Vaidehas, by uniting themselves with women of the Sairindhri caste, beget children called Maireyakas whose occupation consists in the manufacture of wines and spirits.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मागध जातिय आवांतर सैरंध्र जातिय स्त्रीयल्लि आयोगव जातिय पुरुषनिगॆ हुट्टुव मगनु काडिनल्लि बलॆयन्नु बीसि प्राणिगळन्नु हिडिदु जीवन माडुव आयोगव जातियवने आगुत्तानॆ. आयोगव जातिय स्त्रीयल्लि वैदेह जातियवनिगॆ पुत्रनादरॆ अवनु मद्यतयारिसुव मैरेयक जातियवनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतश्चायोगवं सूते वागुराबन्धजीवनम् ।  
@@ -631,6 +735,11 @@ From the union of Magadhas of a certain class with women of the caste called Sai
 From the Nishadas spring a caste called Madgura and another known by the name of Dasas whose occupation consists in plying boats. From the Chandala springs a race called Swapaka whose occupation consists in keeping guard over the dead.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मागध सैरंध्रियल्लि निषाद जातियवनिगॆ पुत्रनु जनिसिदरॆ अवनु मुद्गर जातियवनागुत्तानॆ. दोणियिंद जीवन नडॆसुव अवरन्नु दाशरॆंदू करॆयुत्तारॆ. चांडाल मत्तु मागध सैरंध्रियरल्लि हुट्टुववनु श्वपाक ऎंब अति कुत्सित जातियवनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निषादो मद्‌गुरं सूते दासं नावोपजीविनम्।  
@@ -659,6 +768,11 @@ From the Nishadas spring a caste called Madgura and another known by the name of
 <details><summary>Ganguli</summary>
 
 The women of the Magadhi caste, by union with these four castes of wicked dispositions produce four others who live by practising deceit. These are Mansa, Swadukara, Kshaudra, and Saugandha. From the Vaideha springs up a cruel and sinful caste that lives by practising deception.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई प्रकार मागध जातिय सैरंध्री स्त्रीयु आयोगव मॊदलाद नाल्कु जातियवरन्नु सेरि मायॆयिंद जीवननडॆसुव ई नाल्कु प्रकारद क्रूर पुत्ररिगॆ जन्म नीडुत्ताळॆ. इदल्लदे अवळल्लि इन्नू नाल्कु प्रकारद पुत्ररु हुट्टुत्तारॆ – मांस, स्वादुकर, सूद मत्तु सौगंध.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -697,6 +811,11 @@ The women of the Magadhi caste, by union with these four castes of wicked dispos
 From the Nishadas again springs up the Madranabha caste whose members are seen to ride on cars drawn by asses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आयोगाव जातिय पापिष्ठ स्त्रीयु वैदेह जातिय पुरुषनॊडनॆ समागमिसि अत्यंत क्रूर मायाजीवि पुत्रनिगॆ जन्मनीडुत्ताळॆ. अवळे निषादन संयोगदिंद कत्तॆय सवारि माडुव मद्रनाभ ऎन्नुव जातिगॆ जन्मकॊडुत्ताळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैदेहकाच्च पापिष्ठा क्रूरं मायोपजीविनम्।  
@@ -733,6 +852,11 @@ From the Nishadas again springs up the Madranabha caste whose members are seen t
 From the Chandalas springs up the caste called Pukkasa whose members are seen to eat the flesh of asses, horses and elephants. These cover themselves with the garments obtained by stripping human corpses. They are again seen to eat from broken earthenware.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदे पापिष्ठ स्त्रीयु चांडलनन्नु कूडिदरॆ आग अवळु कत्तॆ, कुदुरॆ, मत्तु आनॆगळ मांसवन्नु तिन्नुव पुल्कस ऎंब हॆसरिन जातिगॆ जन्मनीडुत्ताळॆ. अवरु मृतशरीरक्कॆ हॊदिसिद बट्टॆयन्नु उडुत्तारॆ मत्तु ऒडॆद पात्रॆगळल्लि ऊटमाडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चाण्डालात् पुल्कसं चापि खराश्वगजभोजिनम्।  
@@ -757,6 +881,11 @@ From the Chandalas springs up the caste called Pukkasa whose members are seen to
 <details><summary>Ganguli</summary>
 
 These three castes of very low status are born of women of the Ayogava caste (by fathers taken from different castes). The caste called Kshudra springs from the Vaidehaka. The caste called Andhra which takes up its residence in the outskirts of towns and cities, also springs up (from the Vaidehakas). Then again the Charmakara, uniting himself with a woman of Nishada caste, begets the class called Karavara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई प्रकार ई मूरु नीचजातिय मनुष्य आयोगविय संतानगळु. निषाद जातिय स्त्रीयु वैदेह जातिय पुरुषन संसर्गदिंद क्षुद्र, अंध्र मत्तु कारावर ऎंब हॆसरिन जातिय पुत्ररन्नु हुट्टिसुत्ताळॆ. इवरल्लि क्षुद्र मत्तु अंध्ररु ग्रामद हॊरगॆ वासिसुत्तारॆ. मत्तु वन्य मृगगळन्नु हिंसिसि जीवन नडॆसुत्तारॆ. कारावररु मृत प्राणिगळ चर्मद व्यवहार माडुत्तारॆ. इदरिंदले अवरन्नु चर्मकाररॆंदु करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -795,6 +924,11 @@ These three castes of very low status are born of women of the Ayogava caste (by
 <details><summary>Ganguli</summary>
 
 From the Chandala again springs up the caste known by the name of Pandusaupaka whose occupation consists in making baskets and other things with cleft bamboos.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चांडाल पुरुष मत्तु निषाद जातिय स्त्रीय संयोगदिंद पांडुसौपाक जातिय जन्मवागुत्तदॆ. वैदेह जातिय स्त्रीयॊडनॆ निषाद पुरुषन संपर्कवादरॆ आहिंडिकन जन्मवागुत्तदॆ. आदरॆ अदे स्त्री चांडालनॊडनॆ संपर्किसिदरॆ अवळिंद सौपाकन उत्पत्तियागुत्तदॆ. सौपाकन जीववृत्तियु चांडालन जीववृत्तिगॆ समनागिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -838,6 +972,11 @@ From the Chandala again springs up the caste known by the name of Pandusaupaka w
 From the union of the Nishada with a woman of the Vaidehi caste springs one who is called by the name of Ahindaka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निषाद जातिय स्त्रीयल्लि चांडालन वीर्यदिंद अंतावसायिय जन्मवागुत्तदॆ. ई जातिय जनरु सदा श्मशानदल्लिये इरुत्तारॆ. निषाद मॊदलाद बाह्यजातियवरू कूड इवरन्नु बहिष्कृतगॊळिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निषादी चापि चाण्डालात् पुत्रमन्तेवसायिनम्।  
@@ -857,6 +996,11 @@ From the union of the Nishada with a woman of the Vaidehi caste springs one who 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई प्रकार माता-पितृगळ व्यतिक्रमदिंदागि वर्णसंकर जातिगळु उत्पन्नवागुत्तवॆ. इवुगळल्लि कॆलवु प्रकटवादरॆ इन्नु कॆलवु गुप्तवागिये इरुत्तवॆ. इवुगळन्नु इवर कर्मगळिंदले गुरुतिसबहुदागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -883,6 +1027,11 @@ From the union of the Nishada with a woman of the Vaidehi caste springs one who 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शास्त्रगळल्लि नाल्के वर्णगळ धर्मद कुरितु निश्चयिसलागिदॆ. अन्य वर्णगळद्दिल्ल. शास्त्रगळल्लि धर्महीन वर्णसंकर जातिगळल्लि यावुदक्कू वर्णसंबंधी भेद अथवा उपभेदगळ नियमित संख्यॆयिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्णामेव वर्णानां धर्मो नान्यस्य विद्यते।  
@@ -908,6 +1057,11 @@ From the union of the Nishada with a woman of the Vaidehi caste springs one who 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जातिय कुरितु विचारिसदे स्वेच्छानुसार अन्य वर्णद स्त्रीयरॊडनॆ समागम माडुववरु यज्ञगळ अधिकार मत्तु साधु पुरुषरिंद बहिष्कृतरागि वर्णबाहिररागुत्तारॆ. इवरिंदले वर्णसंकर संतानगळु उत्पन्नवागुत्तवॆ. अवरु तम्म रुचिगॆ अनुकूलवाद कर्मगळल्लि तॊडगि बेरॆ-बेरॆ विधानगळ उपजीवनद आश्रयवन्नु पडॆदुकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदृच्छयोपसम्पन्नैर्यज्ञसाधुबहिष्कृतैः ।  
@@ -932,6 +1086,11 @@ From the union of the Nishada with a woman of the Vaidehi caste springs one who 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंथवरु सदा लोहद आभूषणगळन्नु धरिसि चौकगळल्लि, श्मशानगळल्लि, गुड्डगळ मेलॆ मत्तु वृक्षगळडियल्लि, अलंकारगळन्नु मत्तु इतर उपकरणगळन्नु माडिकॊंडु वासिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -980,6 +1139,11 @@ The Chandala begets upon a Saupaka woman, a son that does not differ from the Ch
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनुजव्याघ्र! ऒंदु वेळॆ इवरु गो-ब्राह्मणर सहायमाडिदरॆ, क्रूरकर्मगळन्नु त्यजिसिदरॆ, ऎल्लर मेलॆ दयॆतोरिसिदरॆ, सत्यवन्ने हेळिदरॆ, इतरर अपराधवन्नु क्षमिसिदरॆ, मत्तु तम्म शरीरवन्नु कष्टदल्लि हाकिकॊंडु इतरर रक्षणॆयन्नु माडिदरॆ ई वर्णसंकर मनुष्यरिगू कूड पारमार्थिक उन्नतियु साध्यवागुत्तदॆ. इदरल्लि संशयवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोब्राह्मणाय साहाय्यं कुर्वाणा वै न संशयः।  
@@ -1017,6 +1181,11 @@ The Chandala begets upon a Saupaka woman, a son that does not differ from the Ch
 A Nishada woman, by union with a Chandala, brings forth a son who lives in the outskirts of villages and towns.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषि-मुनिगळ उपदेशदंतॆ बुद्धिवंतनु विचारिसि संतानवन्नु पडॆयबेकु. एकॆंदरॆ नीच योनियल्लि हुट्टुव पुत्रनु भवसागरवन्नु पारुमाडलु इच्छिसुव तंदॆयन्नु कुत्तिगॆगॆ कट्टिकॊंड कल्लुबंडॆयु ईसुत्तिरुववनन्नु आळक्कॆ कॊंडॊय्युवंतॆ मुळुगिसिबिडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथोपदेशं परिकीर्तितासु  
@@ -1050,6 +1219,11 @@ A Nishada woman, by union with a Chandala, brings forth a son who lives in the o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि मूर्खनागिरलि अथवा विद्वांसनागिरलि अवनु कामक्रोधवशनादरॆ नारियु अवनन्नु अवश्यवागि कुमार्गदल्लि कॊंडॊय्युत्ताळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविद्वांसमलं लोके विद्वांसमपि वा पुनः।  
@@ -1080,6 +1254,11 @@ A Nishada woman, by union with a Chandala, brings forth a son who lives in the o
 Indeed, the members of such a caste live in crematoria and are regarded by the very lowest orders as incapable of being numbered among them. Thus to these mixed castes spring up from improper and sinful union of fathers and mothers belonging to different castes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नररन्नु दूषितगॊळिसुवुदु नारियर स्वभाववे! आदुदरिंद विवेकी पुरुषनु युव स्त्रीयरल्लि अधिक आसक्तनागिरुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वभावश्चैव नारीणां नराणामिह दूषणम्।  
@@ -1104,6 +1283,11 @@ Indeed, the members of such a caste live in crematoria and are regarded by the v
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “नृप! नाल्कू वर्णगळिंद बहिष्कृत कलुषयोनियल्लि जनिसिद्दरू नोडलु आर्यपुरुषनंतॆ काणुववरन्नु नावु हेगॆ गुरुतिसबल्लॆवु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1140,6 +1324,11 @@ _युधिष्ठिरने पूछा—_ पितामह! जो �
 Whether they live in concealment or openly, they should be known by their occupations. The duties have been laid down in the scriptures for only the four principal orders. As regards the others the scriptures are entirely silent. Among all the orders, the members of those castes that have no duties assigned to them by the scriptures, need have no fears as to what they do (to earn their livelihood).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “कलुष योनियल्लि हुट्टिदवनिगॆ सज्जनरिगॆ हॊरताद नाना तरहद आचारगळिरुत्तवॆ. आदुदरिंद अवन कर्मगळिंदले अवनन्नु गुरुतिसबेकु. आचारगळिंदले पुरुषन योनिशुद्धतॆयन्नु तिळिदुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योनिसंकलुषे जातं नानाभावसमन्वितम् ।  
@@ -1164,6 +1353,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! जो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनार्यत्व, अनाचार, क्रूरत्व, निष्क्रियतॆ मॊदलाद दोषगळु कलुषयोनियल्लि हुट्टुवुदरिंद सिद्धवागुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1193,6 +1387,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! जो �
 <details><summary>Ganguli</summary>
 
 Persons unaccustomed to the performance or for whom sacrifices have not been laid down, and who are deprived of the company and the instructions of the righteous whether numbered among the four principal orders or out of their pale, by uniting themselves with women of other castes, led not by considerations of righteousness but by uncontrolled lust, cause numerous mixed castes to come into existence whose occupations and abodes depend on the circumstances connected with the irregular unions to which they owe their origin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वर्णसंकर पुरुषनु तन्न तंदॆ अथवा तायि अथवा इब्बर स्वभावगळन्नू अनुसरिसुत्तानॆ. यावुदे रीतियल्लियू अवनु तन्न प्रकृतियन्नु मुच्चिडलारनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1225,6 +1424,11 @@ Persons unaccustomed to the performance or for whom sacrifices have not been lai
 Having recourse to spots where four roads meet, or crematoria, or hills and mountains, or forests and trees, they build their habitations there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हेगॆ हुलिय चित्र-विचित्र पट्टॆगळ रूपवु अदर तंदॆ-तायिगळ पट्टॆगळंतॆये इरुत्तदॆयो हागॆ मनुष्यनू तन्न योनिय अनुसरणॆ माडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैव सदृशो रूपे मातापित्रोर्हि जायते।  
@@ -1255,6 +1459,11 @@ Having recourse to spots where four roads meet, or crematoria, or hills and moun
 The ornaments they wear are made of iron.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ कुलवु गुप्तवागिद्दरू यार जन्मवु संकर योनियल्लि आगिदॆयो अवनु हॆच्चु-कडिमॆ तन्न तंदॆय स्वभाववन्ने पडॆदुकॊंडिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुले स्रोतसि संच्छन्ने यस्य स्याद् योनिसंकरः।  
@@ -1278,6 +1487,11 @@ The ornaments they wear are made of iron.
 <details><summary>Ganguli</summary>
 
 Living in such places openly, they betake themselves to their own occupations to earn their livelihood. They may be seen to live in this way, adorning their persons with ornaments and employed in the task of manufacturing diverse kinds of domestic and other utensils. Without doubt, by assisting kine and Brahmanas, and practising the virtues of abstention from cruelty, compassion, truthfulness of speech, and forgiveness, and, if need be, by preserving others by laying down their very lives, persons of the mixed castes may achieve success.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृत्रिम मार्गवन्नु अनुसरिसि यारु श्रेष्ठ पुरुषर अनुरूप आचरणॆगळन्नु माडुत्तारो अवर तम्मदे वर्णदवरो अथवा अन्य वर्णदवरो ऎन्नुवुदन्नु अवर शीलदिंद निश्चयिसबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1304,6 +1518,11 @@ Living in such places openly, they betake themselves to their own occupations to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि प्राणिगळु नाना आचारगळल्लि मत्तु नाना कर्मगळल्लि तॊडगिरुत्तवॆ. आदुदरिंद आचारवल्लदे बेरॆ यावुदरिंदलू जन्मद रहस्यवु प्रकटवागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1333,6 +1552,11 @@ Living in such places openly, they betake themselves to their own occupations to
 <details><summary>Ganguli</summary>
 
 I have no doubt, O chief of men, that these virtues become the causes of their success.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई शरीरवन्नु मनुष्यन सत्त्वदिंद बेर्पडिसलागुवुदिल्ल. उत्तम, मध्यम मत्तु निकृष्टवॆंब स्वभावगळिंदले शरीरद निर्माणवागिदॆ. हागॆये स्वभाववे अवनिगॆ आनंदवन्नु नीडुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1365,6 +1589,11 @@ I have no doubt, O chief of men, that these virtues become the causes of their s
 He that is possessed of intelligence, should, taking everything into consideration, beget offspring according to the ordinances of the scriptures, upon woman that have been declared proper or fit for him. A son begotten upon a women belonging to a degraded caste, instead of rescuing the sire, brings him to grief even as a heavy weight brings to grief a swimmer desirous of crossing water. Whether a man happens to be possessed of learning or not, lust and wrath are natural attributes of humanity in this world. Women, therefore, may always be seen to drag men into the wrong path. This natural disposition of women is such that man's contact with her is productive of misery to him. Hence, men possessed of wisdom do not suffer themselves to be excessively attached to women.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उच्च जातियल्लि हुट्टिदरू शीलदिंद विहीननादवनन्नु पूजिसबारदु. हागॆये सद्वृत्तनाद धर्मज्ञनु शूद्रनागिद्दरू अवनन्नु पूजिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्यायांसमपि शीलेन विहीनं नैव पूजयेत्।  
@@ -1386,6 +1615,11 @@ He that is possessed of intelligence, should, taking everything into considerati
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु तन्न शुभाशुभ कर्मगळु, शील, आचरणॆ मत्तु कुलद मूलक तन्नन्नु परिचयिसिकॊळ्ळुत्तानॆ. ऒंदु वेळॆ अवन कुलवु नष्टवागि होदरू अवनु तन्न कर्मगळ मूलक पुनः शीघ्रवागि अदन्नु प्रकाशक्कॆ तरबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1414,6 +1648,11 @@ He that is possessed of intelligence, should, taking everything into considerati
 "Yudhishthira said, 'There are men who belong to the mixed castes, and who are of very impure birth. Though presenting the features of respectability, they are in reality disrespectable. In consequence of these external aspects we may not be able to know the truth about their birth. Are there any signs, O grandsire, by which the truth may be known about the origin of such men?"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग हेळिरुव ऎल्ल नीच योनिगळल्लि मत्तु अन्य नीचयोनिगळल्लि विद्वांस पुरुषनु संतानोत्पत्तियन्नु माडबारदु. अदन्नु सर्वथा परित्यजिसुवुदे उचितवु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योनिष्वेतासु सर्वासु संकीर्णास्वितरासु च।  
@@ -1423,6 +1662,11 @@ He that is possessed of intelligence, should, taking everything into considerati
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इन सभी ऊपर बतायी हुई नीच योनियोंमें तथा अन्य नीच जातियोंमें भी विद्वान् पुरुषको संतानोत्पत्ति नहीं करनी चाहिये। उनका सर्वथा परित्याग करना ही उचित है॥५०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि विवाहधर्मे वर्णसंकरकथन ऎन्नुव नल्वत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "191 ब्रह्मचर्य और गार्हस्थ
 
 ब्रह्मचर्य और गार्हस्थ्य आश्रमोंके धर्मका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्रह्मचर्य मत्तु गृहस्थाश्रम धर्मगळ वर्णनॆ (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "191 ब्रह्मचर्य और गार्हस्थ
 "Bharadwaja said, 'What has been said to be the consequence of gift? What of Righteousness? What of conduct? What of Penances well-performed? What of the study and recitation of the Vedas? And what of pouring libations upon the fire?'
 
 'Bhrigu said, 'By pouring libations on the sacred fire, sin is burnt. By study of the Vedas one obtains blessed tranquillity. By gift, one obtains pleasure and articles of enjoyment.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरद्वाजनु हेळिदनु: “दानद फलवेनु? धर्मदल्लि नडॆदुकॊळ्ळुवुदर फलवेनु? चॆन्नागि तपिसिद तपस्सिन, स्वाध्यायद मत्तु अग्निहोत्रद फलगळु एनॆंदु हेळिद्दारॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _भरद्वाजने पूछा—_ ब्रह्मन्! आच�
 By Penances, one acquires blessed heaven. Gift is said to be of two kinds: gifts for the other world, and those for this. Whatever is given to the good attends the giver in the other world. Whatever is given to those that are not good produces consequences enjoyable here.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुवु हेळिदनु: “अग्निहोत्रदिंद पापवु परिहारवागुत्तदॆ. स्वाध्यायदिंद उत्तम शांतियु दॊरॆयुत्तदॆ. दानदिंद भोग मत्तु तपस्सिनिंद ऎल्लवू दॊरॆयुत्तदॆ ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हुतेन शाम्यते पापं स्वाध्यायैः शान्तिरुत्तमा।  
@@ -101,6 +116,13 @@ _भृगुजीने कहा—_ मुने! अग्निहोत�
 <details><summary>Ganguli</summary>
 
 The consequences of gifts are commensurate with the gifts themselves.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दानदल्लि ऎरडु विधगळन्नु हेळिद्दारॆ: परलोकक्कागि मत्तु इहलोकक्कागि. सत्पुरुषरिगॆ नीडुव अल्पदानवू परलोकक्कॆ साधनवागुत्तदॆ.
+
+असत्पुरुषरिगॆ नीडुव दानवु ई लोकदल्लि मात्र भोगादि फलगळन्नु कॊडुत्तदॆ. दानवु हेगिरुत्तदॆयो अदर फलवू अदक्कॆ अनुगुणवागिरुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -143,6 +165,11 @@ The consequences of gifts are commensurate with the gifts themselves.'
 "Bhrigu said, 'In days of yore, the divine Brahman, for benefiting the world, and for the protection of righteousness, indicated four modes of life. Amongst them, residence in the abode of the preceptor is mentioned as the first (in order of time).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरद्वाजनु हेळिदनु: “याव धर्माचरणॆयु यारिगॆ विहितवागिदॆ? धर्मद लक्षणवेनु? धर्मदल्लि ऎष्टु विधगळिवॆ? इदन्नु नीनु हेळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं कस्य धर्माचरणं किं वा धर्मस्य लक्षणम्।  
@@ -176,6 +203,15 @@ _भरद्वाजने पूछा—_ ब्रह्मन्! कि�
 <details><summary>Ganguli</summary>
 
 He who is in this mode of life should have his soul cleansed by purity of conduct, by Vedic rites, and by restraints and vows and humility. He should worship the morning and evening twilights, the Sun, his own sacred fire, and the deities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भृगुवु हेळिदनु: “स्वधर्माचरणॆयल्लि निरतरागिरुव मनीषिणरिगॆ धर्मफलगळु प्राप्तवागुत्तवॆ. स्वधर्मक्कॆ विरुद्धवाद आचरणॆयन्नु माडुववरु मोहवशरागुत्तारॆ[^bmr_12_184_184_2].” [^bmr_12_184_184_1]
+
+[^bmr_12_184_184_2]: ई श्लोकदल्लि भरद्वाजन मूरू प्रश्नॆगळिगॆ उत्तरविदॆ: (१) स्वधर्माचरणॆये ऎल्लर धर्मवु. (२) वर्णाश्रमधर्मगळ अनुष्ठानवे धर्मद लक्षण मत्तु (३) ऎष्टु वर्णगळिवॆयो मत्तु ऎष्टु आश्रमगळिवॆयो अष्टु विधद धर्मगळिवॆ (भारत दर्शन).
+
+[^bmr_12_184_184_1]: स्वर्ग (गीता प्रॆस्/भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -215,6 +251,11 @@ _भृगुजीने कहा—_ मुने! जो मनीषी प
 He should cast off procrastination and idleness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरद्वाजनु हेळिदनु: “हिंदॆ ब्रह्मर्षिगळु विंगडिसिरुव नाल्कु आश्रमगळल्लि ऒंदॊंदक्कू इरुव प्रत्येक धर्मगळ कुरितु ननगॆ हेळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदेतच्चातुराश्रम्यं ब्रह्मर्षिविहितं पुरा ।  
@@ -249,6 +290,11 @@ _भरद्वाज ऋषिने पूछा—_ भगवन्! ब्�
 He should cleanse his soul by saluting his preceptor, by studying the Vedas, and by listening to his preceptor's instructions. He should perform his ablutions thrice (viz., in the morning, noon, and evening). He should lead a life of celibacy; attend to his sacred fire; dutifully serve his preceptor; daily go out on a round of mendicancy (for supporting himself); and give ungrudgingly unto his preceptor the whole of what is obtained in alms. Willingly accomplishing everything that the commands of his preceptor may indicate, he should be ready to receive such Vedic instruction as his preceptor may give him as a favour. On this subject there is a verse: That Brahmana who obtains his Veda by attending with reverence upon his preceptor, succeeds in attaining to heaven and obtains the fruition of all his desires. The domestic mode of life is called the second (in point of time).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुवु हेळिदनु: “जगत्तिन कल्याणक्कागि भगवान् ब्रह्मनु पूर्वकालदल्लिये धर्मवन्नु रक्षिसलोसुग नाल्कु आश्रमगळन्नु निर्देशिसिद्दनु. अवुगळल्लि मॊदलनॆयदु -  ब्रह्मचर्यपालनॆयॊंदिगॆ गुरुकुलवास. इदरल्लिरुव ब्रह्मचारियु अंतःशुद्धि-बहिःशुद्धि, वैदिक संस्कार मत्तु व्रत-नियमगळन्नु पालिसुत्ता तन्न मनस्सन्नु वशदल्लिरिसिकॊळ्ळबेकु. बॆळिग्गॆ मत्तु सायंकाल ऎरडू समयगळल्लि संध्योपासनॆ, सूर्योपस्थान मत्तु अग्निहोत्रगळ मूलक अग्निदेवनन्नु आराधिसबेकु. आयास मत्तु आलस्यगळन्नु तॊरॆदु प्रतिदिन गुरुवन्नु नमस्करिसबेकु मत्तु वेदगळ अभ्यास-श्रवणगळिंद तन्न अंतरात्मवन्नु पवित्रगॊळिसिकॊळ्ळबेकु. बॆळिग्गॆ, सायंकाल मत्तु मध्याह्न मूरू हॊत्तु स्नानमाडबेकु. ब्रह्मचर्यद पालनॆ, अग्निय उपासनॆ मत्तु गुरुविन सेवॆयन्नु माडबेकु. प्रतिदिन भिक्षॆ बेडि तरबेकु. भिक्षॆयल्लि दॊरकिदष्टन्नू गुरुविगॆ अर्पिसबेकु. तन्न अंतरात्मवन्ने गुरुविन चरणगळल्लिडबेकु. गुरुवु एने हेळिदरू, यावुदे सूचनॆयन्नित्तरू मत्तु यावुदे कार्यक्कॆ आज्ञॆयन्नित्तरू अदक्कॆ विपरीतवागि नडॆदुकॊळ्ळबारदु. गुरुविन कृपाप्रसाददिंद दॊरॆयुव स्वाध्यायदल्लि तत्परनागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वमेव भगवता ब्रह्मणा लोकहितमनुतिष्ठता धर्मसंरक्षणार्थमाश्रमाश्चत्वारोऽभिनिर्दिष्टाः। तत्र गुरुकुलवासमेव प्रथममाश्रममुदाहरन्ति। सम्यग् यत्र शौचसंस्कारनियमव्रतविनियतात्मा उभे संध्ये भास्कराग्निदैवतान्युपस्थाय विहाय तन्द्र्यालस्ये गुरोरभिवादनवेदाभ्यासश्रवणपवित्रीकृतान्तरात्मा त्रिषवणमुपस्पृश्य ब्रह्मचर्याग्निपरिचरणगुरुशुश्रूषानि-त्यभिक्षाभैक्ष्यादि सर्वनिवेदितान्तरात्मा गुरुवचननि-र्देशानुष्ठानाप्रतिकूलो गुरुप्रसादलब्धस्वाध्यायतत्परः स्यात्॥८॥
@@ -279,6 +325,11 @@ _भृगुजीने कहा—_ मुने! जगत्‌का क�
 We shall explain to you all the pious acts and indications of that mode.
 
 Those who having completed their residence in the preceptor's abode return home, who are of pious conduct, who desire the fruits of a virtuous course of behaviour with spouses in their company, have this mode of life ordained for them. In it Virtue, Wealth, and Pleasure, may all be obtained.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई विषयदल्लि ऒंदु श्लोकविदॆ: यारु गुरुवन्नु आराधिसि वेदाध्ययन माडुत्तानो अवनिगॆ स्वर्गलोकवु प्राप्तवागुत्तदॆ मत्तु अवन मानसिक संकल्पवु सिद्धवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -316,6 +367,11 @@ Those who having completed their residence in the preceptor's abode return home,
 <details><summary>Ganguli</summary>
 
 It is (thus) suited to the cultivation of the triple aggregate. Acquiring wealth by irreproachable acts, or with wealth of high efficacy which is obtained from recitation of the Vedas, or living upon such means as are utilised by the regenerate Rishis, or with the produce of mountains and mines, or with the wealth represented by the offerings made in sacrifices and on the termination of vows and other observances, and those made unto deities, the householder should lead this mode of life. That mode of life is regarded as the root of all the others. They who are residents in the abodes of preceptors, they who lead lives of mendicancy, and others who live in the observance of vows and restraints to which they are pledged, derive from this mode the means they live upon, the offerings they make unto the Pitris and the deities, and, in short, their entire support. The third mode of life is called the Forest-life. For those that lead it, there is no storing of wealth and articles.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गार्हस्थ्यवु ऎरडने आश्रमवॆंदु हेळिद्दारॆ. ईग नानु अदरल्लि पालिसबेकाद समस्त उत्तम आचरणॆगळन्नु वर्णिसुत्तेनॆ. विद्यॆयन्नु मुगिसि गुलकुलदिंद स्नातकनागि हिंदिरुगिद सदाचारी ब्रह्मचारिगॆ ऒंदुवेळॆ सहधर्मिणियॊंदिगॆ धर्माचरणॆमाडुव मत्तु अदर फलद इच्छॆयादरॆ अवनिगॆ गृहस्थाश्रमवन्नु प्रवेशिसुव विधियिदॆ. ई आश्रमदल्लि धर्म, अर्थ मत्तु काम ई मूरर प्राप्तियागुत्तदॆ. आदुदरिंद त्रिवर्गसाधनॆयन्नु बयसि गृहस्थनादवनु उत्तम कर्मगळिंद धनसंग्रह माडबेकु अर्थात् अवनु स्वाध्यायदिंद पडॆदुकॊंड विशिष्ठ योग्यतॆयिंद ब्रह्मर्षिगळु धर्मशास्त्रगळल्लि निश्चयिसिद मार्गदल्लि अथवा पर्वतदिंद उपलब्धवागुव अदर सारभूत मणि-रत्न, दिव्यौषधि, मत्तु चिन्न मॊदलाद धनवन्नु संग्रहिसबेकु. अथवा हव्य, कव्य, नियम, वेदाभ्यास मत्तु देवतॆगळ प्रसन्नतॆयिंद दॊरॆत धनद मूलक गृहस्थनु तन्न गृहस्तियन्नु निर्वहिसबेकु. एकॆंदरॆ गार्हस्थ्य आश्रमवु ऎल्ल आश्रमगळ मूलवॆंदु हेळुत्तारॆ. गुरुकुलदल्लि वासिसुव ब्रह्मचारि, वनदल्लिद्दुकॊंडु संकल्पानुसार व्रत, नियम मत्तु धर्मपालनॆ माडुव विविध वानप्रस्थरु मत्तु सर्ववन्नू त्यजिसि सर्वत्र संचरिसुव संन्यासी इवरॆल्लरू गृहस्थाश्रमियिंदले भिक्षा, उडुगॊरॆ, उपहार मत्तु दानादिगळन्नु पडॆदु तम्म तम्म धर्मगळन्नु पालिसुवुदरल्लि प्रवृत्तरागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -359,6 +415,11 @@ Generally, these pious and good men, subsisting upon good food, and engaged in s
 Standing up, advancing forward, sweet speeches uttered in sincerity, gifts according to the measure of the giver's competence, offer of seats and beds of the best kind, and presents of excellent food, are some of the means for showing them regard. On this subject there is a verse: If a guest turns away from a house with expectations unfulfilled, he is supposed to take away the merits of the householder and leave the latter all his misdeeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वानप्रस्थिगळिगॆ धनसंग्रहवु निषिद्धवु. ई श्रेष्ठ पुरुषरु हॆच्चागि शुद्ध-हितकर अन्नमात्रवन्ने बयसुत्ता स्वाध्याय-तीर्थयात्रॆ-देश दर्शनद निमित्त भूमियल्लि संचरिसुत्तिरुत्तारॆ. इवरु मनॆगॆ बंदरॆ गृहस्थनु ऎद्दु मुंदॆ होगि अवरन्नु स्वागतिसबेकु. अवर चरणगळल्लि तलॆयन्निडबेकु. दोषदृष्टियन्निडदे अवरॊडनॆ उत्तमवागि मातनाडबेकु. यथाशक्ति सुखकर आसनवन्नु नीडबेकु. सुखकर हासिगॆय मेलॆ अवरन्नु मलगिसबेकु मत्तु उत्तम भोजनवन्नु नीडबेकु. हीगॆ अवरिगॆ पूर्ण सत्कारवन्नु नीडबेकु. इदे आ श्रेष्ठ पुरुषर कुरितु गृहस्थन कर्तव्यगळागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वानप्रस्थानां च द्रव्योपस्कार इति प्रायशः खल्वेते साधवः साधुपथ्यौदनाः स्वाध्यायप्रसङ्गिन-स्तीर्थाभिगमनदेशदर्शनार्थं पृथिवीं पर्यटन्ति। तेषां प्रत्युत्थानाभिगमनाभिवादनानसूयवाक्‌प्रदानसुखश-क्त्यासनसुखशयनाभ्यवहारसत्क्रिया चेति॥११॥
@@ -395,6 +456,11 @@ Standing up, advancing forward, sweet speeches uttered in sincerity, gifts accor
 Then again in the domestic mode of life the deities are gratified by sacrifices and other religious rites; the Pitris by the performance of obsequial rites; the Rishis by cultivation of (Vedic) knowledge, by listening to the instructions of preceptors, and by committing to memory the scriptures; and lastly the Creator by begetting children. On this subject there are two verses: One in the observance of this mode of life should speak upon all creatures words breathing affection and agreeable to the ears. To give pain, to inflict mortifications, and harsh words, are all censurable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई विषयदल्लि श्लोकवॊंदिदॆ: याव गृहस्थन मनॆय बागिलिनिंद यारे अतिथियु भिक्षॆयु दॊरॆयदे निराशनागि हिंदिरुगुत्तानो आ गृहस्थनिगॆ अवनु तन्न पापवन्नु कॊट्टु अवन पुण्यवन्नु तॆगॆदुकॊंडु होगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवन्ति चात्र श्लोकाः—  
@@ -424,6 +490,11 @@ Then again in the domestic mode of life the deities are gratified by sacrifices 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदल्लदे गृहस्थाश्रमदल्लिद्दुकॊंडु यज्ञमाडुवुदरिंद देवतॆगळु, श्राद्ध-तर्पणगळन्नु माडुवुदरिंद पितृगळु, वेद-शास्त्रगळ श्रवण, अभ्यास मत्तु धारणॆगळिंद ऋषिगळु हागू संतानोत्पतियिंद प्रजापति – इवरु प्रसन्नरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि चात्र यज्ञक्रियाभिर्देवताः प्रीयन्ते।  
@@ -450,6 +521,13 @@ Then again in the domestic mode of life the deities are gratified by sacrifices 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई विषयदल्लि ऎरडु श्लोकगळिवॆ: सर्वभूतगळल्लि वात्सल्यविरुव मत्तु केळलु सुखकरवागिरुव मातन्नु आडबेकु. इन्नॊब्बरिगॆ नोवन्नुंटुमाडुवुदु, घातियन्नुंटुमाडुवुदु मत्तु कठोर मातनाडुवुदु निंदनीयवु. [^bmr_12_184_184_3]
+
+[^bmr_12_184_184_3]: परितापोपघातश्च (गीता प्रॆस्/ भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -479,6 +557,11 @@ Then again in the domestic mode of life the deities are gratified by sacrifices 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+परतिरस्कार, अहंकार मत्तु दांभिकतॆ – इवुगळु निंदनीयवु. अहिंसॆ, सत्य, अक्रोध – इवुगळु ऎल्ल आश्रमिगळिगू हेळिरुव तपस्सु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवज्ञानमहंकारो दम्भश्चैव विगर्हितः ।  
@@ -501,6 +584,11 @@ Then again in the domestic mode of life the deities are gratified by sacrifices 
 <details><summary>Ganguli</summary>
 
 Insult, arrogance, and deceit, also should be avoided. Abstention from injury, truth, and absence of wrath, produce the merit of penances in all the (four) modes of life. In the domestic mode of life these are allowed, viz., the use and enjoyment of floral garlands, ornaments, robes, perfumed oils and unguents; enjoyment of pleasures derived from dancing and music, both vocal and instrumental, and all sights and scenes that are agreeable to the sight;
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवल्लदे गृहस्थाश्रमदल्लि पुष्पमालॆगळु, नाना विधद आभूषणगळु, वस्त्र, अभ्यंग, गंधोपभोग, नृत्य-गीत-वाद्यगळु, कण्णु-किविगळिगॆ आनंदवन्नुंटुमाडुव दृश्यगळु, भक्ष-भोज्य-पेय-लेह मत्तु चोष्यगळु दॊरॆयुत्तवॆ. उद्यानवनगळल्लि संचरिसुत्ता आनंदवन्नु पडॆयबहुदु. भार्यॆयॊडनॆ कामसुखवन्नू अनुभविसबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -530,6 +618,11 @@ Insult, arrogance, and deceit, also should be avoided. Abstention from injury, t
 <details><summary>Ganguli</summary>
 
 the enjoyment of various kinds of viands and drinks belonging to the principal orders of edibles, viz., those that are swallowed, those that are lapped, those that are quaffed, and those that are sucked; and the enjoyment of pleasures derivable from sports and every kind of amusement and the gratification of desires. That man who in the observance of this mode of life seeks the acquisition of the triple aggregate (viz., Religion, Wealth, and Pleasure), with that of the great end of the three attributes of Goodness and Passion and Darkness, enjoys great happiness here and at last attains to the end that is reserved for persons that are virtuous and good.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गृहस्थाश्रमदल्लि यारिगॆ धर्मार्थकामगळु नित्यवू सिद्धिसुत्तवॆयो अवनु ई लोकदल्लि ऎल्ल विधद सुखगळन्नू अनुभविसि कडॆयल्लि शिष्ट पुरुषनु हॊंदुव सद्गतियन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -562,6 +655,11 @@ the enjoyment of various kinds of viands and drinks belonging to the principal o
 Even that householder who observes the duties of his mode of life by following the practice of picking up fallen grains of corn from the cracks of fields and who abandons sensual pleasure and attachment to action, does not find it difficult to obtain heaven.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वधर्माचरणॆयल्लिये इद्दुकॊंडु उंछवृत्तिय जीवनवन्नु नडॆसुव मत्तु कामसुखगळन्नु परित्यजिसिद गृहस्थनिगॆ स्वर्गवु दुर्लभवल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उञ्छवृत्तिर्गृहस्थो यः स्वधर्माचरणे रतः।  
@@ -571,6 +669,11 @@ Even that householder who observes the duties of his mode of life by following t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो गृहस्थ ब्राह्मण अपने धर्मके आचरणमें तत्पर हो उञ्छवृत्तिसे (खेत या बाजारमें बिखरे हुए अनाजके एक-एक दानेको बीनकर) जीविका चलाता है तथा काम-सुखका परित्याग कर देता है, उसके लिये स्वर्ग कोई दुर्लभ वस्तु नहीं है॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि भृगुभरद्वाजसंवाद ऎन्नुव नूराऎंभत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

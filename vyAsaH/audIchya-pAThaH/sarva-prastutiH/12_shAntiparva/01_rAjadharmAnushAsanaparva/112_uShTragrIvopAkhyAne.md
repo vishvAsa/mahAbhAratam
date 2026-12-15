@@ -14,6 +14,11 @@ title_full = "112 एक तपस्वी ऊँटके आलस्यक�
 
 एक तपस्वी ऊँटके आलस्यका कुपरिणाम और राजाका कर्तव्य
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+आलस्य ऒंटॆय कथॆ मत्तु राजन कर्त्यव्यगळु (1-21)
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "112 एक तपस्वी ऊँटके आलस्यक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “धर्मभृतरल्लि श्रेष्ठ! पार्थिवन कर्तव्यवेनु? एनन्नु माडुवुदरिंद अवनु सुखियागिरबल्लनु? सर्ववन्नू तत्त्वपूर्णवागि ननगॆ हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,11 @@ _युधिष्ठिरने पूछा—_ समस्त धर्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “निल्लु! राजन कर्तव्यवेनु मत्तु एनन्नु माडुवुदरिंद अवनु सुखियागिरबल्लनु ऎन्नुवुदन्नु निश्चयमाडि निनगॆ हेळुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्त तेऽहं प्रवक्ष्यामि शृणु कार्यैकनिश्चयम्।  
@@ -84,6 +99,11 @@ _भीष्मजीने कहा—_ नरेश्वर! राजा�
 "Yudhishthira said, 'What acts should be done by a king, and what are those acts by doing which a king may become happy? Tell me this in detail, O thou that art the foremost of all persons acquainted with duties.'
 
 "Bhishma said, 'I shall tell thee what thou wishest to know. Listen to the settled truth about what should be done in this world by a king and what those acts are by doing which a king may become happy. A king should not behave after the manner disclosed in the high history of a camel of which we have heard. Listen to that history then, O Yudhishthira!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! ऒंदु महा ऒंटॆय व्यवहारवन्नु नानु केळिद्देनॆ. अदन्नु केळु. अदरंतॆ राजनु वर्तिसबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -117,6 +137,13 @@ _भीष्मजीने कहा—_ नरेश्वर! राजा�
 There was, in the Krita age, a huge camel who had recollection of all the acts of his former life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्राजापत्य युग[^bmr_12_113_113_1]दल्लि ऒंदु दॊड्ड ऒंटॆयिद्दितु. अदक्कॆ पूर्वजन्मद स्मरणॆयिद्दित्तु. आ संशितव्रतवु अरण्यदल्लि ऒंदु महातपस्सन्नु आरंभिसितु.
+
+[^bmr_12_113_113_1]: कृतयुग .
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातिस्मरो महानुष्ट्रः प्राजापत्ये युगेऽभवत्।  
@@ -146,6 +173,11 @@ There was, in the Krita age, a huge camel who had recollection of all the acts o
 <details><summary>Ganguli</summary>
 
 Observing the most rigid vows, that camel practised very severe austerities in the forest. Towards the conclusion of his penances, the puissant Brahman became gratified with him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदर तपस्सिन अंत्यदल्लि प्रभु पितामह ब्रह्मनु प्रीतिमाननादनु. आग ऒंटॆगॆ वरन्नु केळलु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -180,6 +212,11 @@ The Grandsire, therefore, desired to grant him boons.'
 "The camel said, 'Let my neck, O holy one, become long through thy grace, so that, O puissant lord, I may be able to seize any food that may lie even at the end of even a hundred Yojanas.' The high-souled giver of boons said, 'Let it be so.' The camel then, having obtained the boon, returned to his own forest. The foolish animal, from the day of obtaining the boon, became idle. Indeed, the wretch, stupefied by fate, did not from that day go out for grazing. One day, while extending his long neck of a hundred Yojanas, the animal was engaged in picking his food without any labour, a great storm arose.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंटॆयु हेळितु: “विभो! भगवन्! निन्न प्रसाददिंद नन्न ई कुत्तिगॆयु उद्दवागलि. नूरारु योजनॆगळ वरॆगू नन्न ई कुत्तिगॆयु संचरिसुवंतागबेकु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवंस्त्वत्प्रसादान्मे दीर्घा ग्रीवा भवेदियम्।  
@@ -205,6 +242,11 @@ _ऊँट बोला—_ भगवन्! आपकी कृपासे म
 The camel, placing his head and a portion of the neck within the cave of a mountain, resolved to wait till the storm would be over.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “महात्म वरदनु हागॆये आगलॆंदु हेळिदनु. श्रेष्ठ वरवन्नु पडॆदु ऒंटॆयु तन्न वनक्कॆ बंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमस्त्विति चोक्तः स वरदेन महात्मना।  
@@ -224,6 +266,11 @@ The camel, placing his head and a portion of the neck within the cave of a mount
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वरदिंदागि आ दुर्मतियु आलस्यनादनु. कालमोहितनागि आ दुरात्मनु ऎल्लियू होगलु बयसलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -250,6 +297,11 @@ The camel, placing his head and a portion of the neck within the cave of a mount
 Meanwhile it began to pour in torrents, deluging the whole earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ अदु तन्न नूरु योजन उद्दद कुत्तिगॆयन्नु चाचि स्वल्पवू आयासविल्लदे संचरिसुत्तिरुवाग दॊड्ड भिरुगाळियु बीसतॊडगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कदाचित् प्रसार्यैव तां ग्रीवां शतयोजनाम्।  
@@ -269,6 +321,11 @@ Meanwhile it began to pour in torrents, deluging the whole earth.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ पशुवु तन्न कुत्तिगॆ-शिरगळन्नु ऒंदु गुहॆयल्लिरिसिकॊंडितु. आग जगत्तन्ने मुळुगिसुवंथह अतिदॊड्ड मळॆयू सुरियतॊडगितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -293,6 +350,11 @@ Meanwhile it began to pour in torrents, deluging the whole earth.
 <details><summary>Ganguli</summary>
 
 A jackal, with his wife, drenched by the rain and shivering with cold, dragged himself with difficulty towards that very cave and entered it quickly for shelter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मळॆयिंद नॆनॆदु छळियिंद नडुगुत्तिद्द मत्तु हसिवु-बायारिकॆगळिंद बळलिद्द ऒंदु गंडु नरियु तन्न पत्नियॊंदिगॆ आ गुहॆयन्नु प्रवेशिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -320,6 +382,11 @@ A jackal, with his wife, drenched by the rain and shivering with cold, dragged h
 Living as he did upon meat, and exceedingly hungry and tired as he was, O bull of Bharata's race, the jackal, seeing the camel's neck, began to eat as much of it as he could.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! ऒंटॆय कत्तन्नु नोडि अतियागि हसिदिद्द आ मांसजीवि नरियु अदन्नु तिन्नतॊडगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स दृष्ट्वा मांसजीवी तु सुभृशं क्षुच्छ्रमान्वितः।  
@@ -339,6 +406,11 @@ Living as he did upon meat, and exceedingly hungry and tired as he was, O bull o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्नन्नु यारो तिन्नुत्तिद्दारॆंदु तिळिदॊडनॆये अत्यंत दुःखितवाद आ पशुवु तन्न कुत्तिगॆयन्नु संकुचितगॊळिसलु प्रयत्निसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -365,6 +437,11 @@ Living as he did upon meat, and exceedingly hungry and tired as he was, O bull o
 The camel, when he perceived that his neck was being eaten, strove in sorrow to shorten it. But as he moved it up and down, the jackal and his wife, without losing their hold of it, continued to eat it away. Within a short time the camel was deprived of life. The jackal then, having (thus) slain and eaten the camel, came out of the cave after the storm and shower had ceased. Thus did that foolish camel meet with his death. Behold, what a great evil followed in the train of idleness. As regards thyself, avoiding idleness and restraining thy senses, do everything in the world with proper means.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पशुवु मेलक्कॆ कॆळक्कॆ माडि तन्न कुत्तिगॆयन्नु संक्षिप्तगॊळिसलु प्रयत्निसुत्तिरुवागले तन्न पत्नियॊडनिद्द नरियु कुत्तिगॆयन्नु तिंदु हाकितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावदूर्ध्वमधश्चैव ग्रीवां संक्षिपते पशुः।  
@@ -384,6 +461,11 @@ The camel, when he perceived that his neck was being eaten, strove in sorrow to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंटॆयन्नु कॊंदु भक्षिसिद नंतर, मळॆ-गाळिगळु निंतनंतर, आ नरियु गुहॆयिंद हॊरबंदितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -410,6 +492,11 @@ The camel, when he perceived that his neck was being eaten, strove in sorrow to 
 Manu himself has said that victory depends upon intelligence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ दुर्बुद्धि ऒंटॆयु निधनवन्नु हॊंदितु. नोडु. आलस्यदिंदागि अदु महादोषवन्नु तंदुकॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं दुर्बुद्धिना प्राप्तमुष्ट्रेण निधनं तदा।  
@@ -429,6 +516,11 @@ Manu himself has said that victory depends upon intelligence.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनू कूड ई विधियन्नु तॊरॆदु योगदिंद नियतेंद्रियनागिरु. विजयक्कॆ बुद्धिये मूलवॆंदु मनुवु हेळिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -460,6 +552,11 @@ Manu himself has said that victory depends upon intelligence.
 All acts that are accomplished with the aid of intelligence are regarded as the foremost, those achieved with the aid of arms are middling, those achieved with the aid of feet are inferior, while those done by carrying loads are the lowest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! बुद्धियिंद माडुव कर्मगळु श्रेष्ठवादवु. बाहुबलदिंद माडुव कर्मगळु मध्यमवादवुगळु. जंघाबलदिंद माडुव कर्मगळु अधमश्रेणियवु. भारवन्नु हॊरुव कार्यवु अधमाधमश्रेणियदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बुद्धिश्रेष्ठानि कर्माणि बाहुमध्यानि भारत।  
@@ -485,6 +582,13 @@ All acts that are accomplished with the aid of intelligence are regarded as the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! इंद्रियगळन्नु नियंत्रणदल्लिट्टुकॊंडिरुव दक्षनल्लि, गुप्तवागि समालोचनॆगळन्नु माडि सलहॆगळन्नु केळुववनल्लि मत्तु उत्तमसहायकरन्नु हॊंदिदवनल्लि राज्यवु निंतुकॊळ्ळुत्तदॆ. [^bmr_12_113_113_2]
+
+[^bmr_12_113_113_2]: भारतदर्शनदल्लि इदक्कॆ मॊदलु ई श्लोकार्धविदॆ: आर्तस्य बुद्धिमूलं हि विजयं मनुरब्रवीत्।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्यं तिष्ठति दक्षस्य संगृहीतेन्द्रियस्य च।  
@@ -509,6 +613,11 @@ All acts that are accomplished with the aid of intelligence are regarded as the 
 <details><summary>Ganguli</summary>
 
 If the king is clever in the transaction of business and restrains his senses, his kingdom endures. Manu himself has said that it is with the aid of the intelligence that an ambitious person succeeds in achieving victories. In this world, O Yudhishthira, they who listen to wise counsels that are not generally known, that are, O sinless one, possessed of allies, and that act after proper scrutiny, succeed in achieving all their objects. A person possessed of such aids succeeds in ruling the entire earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! चॆन्नागि परीक्षिसि कार्यगळन्नु माडुववनल्लि अर्थगळु स्थिरवागि उळियुत्तवॆ. सहायकरिंद संपन्ननाद राजनु अखंड भूमंडलवन्नू शासनमाडलु समर्थनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -545,6 +654,11 @@ If the king is clever in the transaction of business and restrains his senses, h
 O thou that art possessed of prowess like that of Indra himself, this has been said by wise men of ancient times conversant with the ordinances laid down in the scriptures. I, also, with sight directed to the scriptures, have said the same to thee. Exercising thy intelligence, do thou act in this world, O king!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! महेंद्रप्रतिमप्रभाव! हिंदॆ विधिगळन्नु तिळिद सत्पुरुषरु इदन्नु हेळिद्दरु. नानू कूड शास्त्रगळल्लि कंडुकॊंडंतॆ निनगॆ ई विषयगळन्नु हेळिद्देनॆ. नीनु इवुगळन्नु अळवडिसिकॊंडु व्यवहरिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं हि सद्भिः कथितं विधिज्ञैः  
@@ -556,6 +670,11 @@ O thou that art possessed of prowess like that of Indra himself, this has been s
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महेन्द्रके समान प्रभावशाली नरेश! पूर्वकालमें राज्य-संचालनकी विधिको जाननेवाले सत्पुरुषोंने यह बात कही थी। मैंने भी शास्त्रीय दृष्टिके अनुसार तुम्हें यह बात बतायी है। राजन्! इसे अच्छी तरह समझकर इसीके अनुसार चलो॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि शांति पर्वदल्लि राजधर्म पर्वदल्लि उष्ट्रग्रीवोपाख्यान ऎन्नुव नूराहदिमूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -29,6 +29,11 @@ title_full = "049 परशुरामजीके उपाख्यानम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “कौंतेय! महर्षिगळिंद नानु हेगॆ केळिद्दॆनो हागॆ रामन जन्मद कारण, आ जामदग्नियु एकॆ कोटिगट्टलॆ क्षत्रियरन्नु संहरिसिदनु मत्तु हतरागिद्द राजवंशगळल्लि पुनः हेगॆ क्षत्रियरु हुट्टिदरु ऎन्नुवुदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु कौन्तेय रामस्य प्रभावो यो मया श्रुतः।  
@@ -79,6 +84,11 @@ _भगवान् श्रीकृष्ण बोले—_ कुन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जह्नुवॆन्नुव राजनिद्दनु. अवन मगने अज. बल्लवनु अजन मगनागिद्दनु. महीपति बल्लवनिगॆ कुशिक ऎंब हॆसरिन धर्मज्ञ मगनिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जह्नोरजस्तु तनयो बलाकाश्वस्तु तत्सुतः।  
@@ -98,6 +108,11 @@ _भगवान् श्रीकृष्ण बोले—_ कुन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भुवियल्लि सहस्राक्षनंतिद्द आ कुशिकनु अपराजितनाद त्रिलोकगळिगू ईश्वरनागुव मगनन्नु पडॆयलोसुग उग्र तपस्सन्नाचरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -127,6 +142,13 @@ _भगवान् श्रीकृष्ण बोले—_ कुन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अवन आ उग्रतपस्सन्नु नोडि सहस्राक्ष पुरंदरनु, कुशिकनु बयसिद पुत्रनन्नु पडॆयलु समर्थनॆंदु तिळिदु, ताने अवन मगनागि हुट्टिदनु.
+
+राजन्! लोकेश्वर ईश्वर पाकशासननु गाधि ऎंब हॆसरिनल्लि कुशिकन पुत्रनागि कौशिकनॆंदू करॆयल्पट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुग्रतपसं दृष्ट्वा सहस्राक्षः पुरंदरः।  
@@ -148,6 +170,11 @@ _भगवान् श्रीकृष्ण बोले—_ कुन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! प्रभो! अवनिगॆ सत्यवती ऎंब हॆसरिन मगळादळु. प्रभु गाधियु अवळन्नु भृगुविन मग ऋचीकनिगॆ मदुवॆमाडिकॊट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +207,11 @@ _भगवान् श्रीकृष्ण बोले—_ कुन्त
 Vaisampayana said, "Then Hrishikesa and king Yudhishthira, and all those persons headed by Kripa, and the four Pandavas, riding on those cars looking like fortified cities and decked with standards and banners, speedily proceeded to Kurukshetra with the aid of their fleet steeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! कुरुनंदन! अदरिंद प्रीतनाद भार्गव ऋचीकनु तनगू मत्तु माव गाधिगू पुत्ररागबेकॆंब इच्छॆयिंद मंत्रोक्तवाद चरुवन्नु सिद्धपडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याः प्रीतः स शौचेन भार्गवः कुरुनन्दन।  
@@ -204,6 +236,11 @@ Vaisampayana said, "Then Hrishikesa and king Yudhishthira, and all those persons
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर भार्गव ऋचीकनु तन्न भार्यॆयन्नु करॆदु, विभागिसिद चरुविन ऎरडु भागगळन्नू तोरिसि हेळिदनु: “नीनु ऒंदु भागवन्नू निन्न तायियु मत्तॊंदु भागवन्नू भक्षिसिरि!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +273,11 @@ Vaisampayana said, "Then Hrishikesa and king Yudhishthira, and all those persons
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवळल्लि प्रदीप्तमान क्षत्रियर्षभनु जनिसुत्तानॆ. आ क्षत्रियर्षभसूदननु क्षत्रिय लोकगळन्नु जयिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्या जनिष्यते पुत्रो दीप्तिमान् क्षत्रियर्षभः।  
@@ -255,6 +297,11 @@ Vaisampayana said, "Then Hrishikesa and king Yudhishthira, and all those persons
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कल्याणी! चरुविन ई भागदिंद नीनु दृतिमंतनू, तपोन्वितनू, शांतात्मनू आद द्विजश्रेष्ठनन्नु पुत्रनन्नागि पडॆयुवॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +323,11 @@ Vaisampayana said, "Then Hrishikesa and king Yudhishthira, and all those persons
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न पत्निगॆ हीगॆ हेळि भृगुनंदन धीमान् ऋचीकनु तपस्सिगागि अरण्यक्कॆ तॆरळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवमुक्त्वा तां भार्यां सर्चीको भृगुनन्दनः।  
@@ -296,6 +348,11 @@ Vaisampayana said, "Then Hrishikesa and king Yudhishthira, and all those persons
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदे समयदल्लि तीर्थयात्रॆगैयुत्तिद्द नृप गाधियु पत्नियॊंदिगॆ ऋचीकन आश्रमक्कॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नेव काले तु तीर्थयात्रापरो नृपः।  
@@ -315,6 +372,11 @@ Vaisampayana said, "Then Hrishikesa and king Yudhishthira, and all those persons
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग सत्यवतियु चरुविन ऎरडु भागगळन्नु ऎत्तिकॊंडु हर्षदिंद तन्न पतिय मातन्नु तायिगॆ तिळिसिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,6 +403,11 @@ Vaisampayana said, "Then Hrishikesa and king Yudhishthira, and all those persons
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! आ तायियादरो अज्ञानवशात् तनगॆंदु अभिमंत्रिसिद्द चरुवन्नु तन्न मगळिगॆ कॊट्टु, अवळिगॆंदिद्द चरुविन भागवन्नु ताने भुंजिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माता तु तस्याः कौन्तेय दुहित्रे स्वं चरुं ददौ।  
@@ -360,6 +427,11 @@ Vaisampayana said, "Then Hrishikesa and king Yudhishthira, and all those persons
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग सत्यवतियु प्रदीप्ततेजस्सिनिंद कूडिद घोरवागि काणुत्तिद्द क्षत्रियांतक गर्भवन्नु धरिसिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -382,6 +454,13 @@ Vaisampayana said, "Then Hrishikesa and king Yudhishthira, and all those persons
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजशर्दूल! आग ऋचीकनु ध्यानयोगदिंद अदन्नु कंडु तन्न वरवर्णिनी पत्निगॆ इंतॆंदनु:
+
+“भद्रे! चरुवु अदलुबदलागिदॆ. तायियिंद वंचितळागिरुवॆ. निनगॆ हुट्टुव महाबलशाली मगनु क्रूरकर्मियागुवनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -418,6 +497,11 @@ Vaisampayana said, "Then Hrishikesa and king Yudhishthira, and all those persons
 They descended on that field which was covered with hair and marrow and bones and where millions of high-souled Kshatriyas had cast away their bodies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपस्सिनिंद सकल ब्रह्मतेजस्सन्नू सपर्पिसिद्द आ चरुविनिंद हुट्टुव निन्न तम्मनु ब्रह्मभूतनू तपोधननू आगुवनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पत्स्यति च ते भ्राता ब्रह्मभूतस्तपोरतः।  
@@ -450,6 +534,13 @@ They descended on that field which was covered with hair and marrow and bones an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पतियु हीगॆ हेळलु महाभागॆ सत्यवतियु तन्न तलॆयन्नु पतिय पादगळल्लिरिसि भयदिंद नडुगुत्ता हेळिदळु:
+
+“महामुने! भगवन्! ब्राह्मणापसदनाद मगनन्नु पडॆयुवॆनॆंदु ई रीति ईग हेळुवुदु सरियल्ल! नानु अदक्कॆ अर्हळल्ल!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -492,6 +583,11 @@ They descended on that field which was covered with hair and marrow and bones an
 It abounded also with many a hill formed of the bodies and bones of elephants and steeds, and human heads and skulls lay stretched over it like conch-shells.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋचीकनु हेळिदनु: “भद्रे! नानू कूड आ आसॆयिंद संकल्पमाडिरलिल्ल. आदरॆ निन्न तायियित्त चरुविन कारणदिंद निन्न मगनु उग्रकर्मियागुत्तानॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैष संकल्पितः कामो मया भद्रे तथा त्वयि।  
@@ -516,6 +612,11 @@ _ऋचीक बोले—_ कल्याणि! मैंने यह स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्यवतियु हेळिदळु: “जपिसुववरल्लि श्रेष्ठने! मुने! नीनु इच्छिसिदरॆ लोकगळन्ने सृष्टिसबल्लॆ! हीगिरुवाग शांतात्मक पुत्रनन्नु ननगॆ कॊडलारॆये?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -548,6 +649,11 @@ _सत्यवती बोली—_ मुने! आप चाहें त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऋचीकनु हेळिदनु: “भद्रे! इदक्कॆ मॊदलु ऎंदू नानु सत्यवागद मातन्नु आडिरलिल्ल. हीगिरुवाग अग्नियन्नु प्रतिष्ठापिसि मंत्रवन्नु उच्छरिसि सिद्धपडिसिद चरुवु सुळ्ळागलु हेगॆ साध्य?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -594,6 +700,11 @@ _ऋचीक बोले—_ भद्रे! मैंने कभी हा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यवतियु हेळिदळु: “जपिसुववरल्लि श्रेष्ठने! नम्म मॊम्मगनु बेकादरॆ नीनु हेळिदंतॆ हुट्टलि. आदरॆ नन्नल्लि मात्र ईग शांतस्वभावद मगने हुट्टुवंतॆ अनुग्रहिसु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काममेवं भवेत् पौत्रो ममेह तव च प्रभो।  
@@ -624,6 +735,11 @@ _सत्यवती बोली—_ प्रभो! आप जप करन
 Variegated with thousands of funeral pyres and teeming with heaps of armour and weapons, the vast plain looked like the drinking garden of the Destroyer himself used and abandoned recently.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋचीकनु हेळिदनु: “वरवर्णिनी! ननगॆ मग-मॊम्मगरल्लि व्यत्यासविल्ल. भद्रे! नीनु हेळिदंतॆये आगुत्तदॆ!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रे नास्ति विशेषो मे पौत्रे च वरवर्णिनि।  
@@ -649,6 +765,11 @@ _ऋचीक बोले—_ सुन्दरी! मेरे लिये 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “अनंतर सत्यवतियु शांतनू, तपस्सिनल्लि निरतनू, सौम्यस्वभावदनू आद भार्गव जमदग्नियन्नु पुत्रनन्नागि पडॆदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सत्यवती पुत्रं जनयामास भार्गवम्।  
@@ -668,6 +789,11 @@ _श्रीकृष्ण बोले—_ राजन्! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुशिकनंदन गाधियु समस्तब्राह्मणगुणगळिंद कूडिद मत्तु नंतर ब्रह्मर्षिपदवियन्नू हॊंदिद विश्वामित्रनन्नु मगनन्नागि पडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -690,6 +816,11 @@ _श्रीकृष्ण बोले—_ राजन्! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऋचीकन मग जमदग्नियु अग्नियंतॆ बॆळगुत्तिद्द सुदारुण, सर्वविद्यांतग, धनुर्विद्या पारंगत, क्षत्रियहंतक श्रेष्ठ रामनिगॆ जन्मवित्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -753,6 +884,11 @@ _श्रीकृष्ण बोले—_ राजन्! तदनन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदे समयदल्लि हैहय कुलदल्लि कृतवीर्यन मग अर्जुन ऎंब हॆसरिन बलशाली तेजस्वी क्षत्रियनिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नेव काले तु कृतवीर्यात्मजो बली।  
@@ -778,6 +914,11 @@ _श्रीकृष्ण बोले—_ राजन्! तदनन्�
 <details><summary>Ganguli (vv. 36–45)</summary>
 
 The mighty car-warriors quickly proceeded, viewing the field of battle haunted by crowds of spirits and thronged with Rakshasas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु तन्नदे बाहुबल-अस्त्रबलगळिंद हागू परम धर्मदिंद ई सप्तद्वीपगळुळ्ळ पृथ्वियन्नु अदर पट्टणगळॊंदिगॆ सुट्टुहाकिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -810,6 +951,11 @@ The mighty car-warriors quickly proceeded, viewing the field of battle haunted b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! ऒम्मॆ हसिवु बायारिकॆगळिंद बळलिद्द चित्रभानु अग्नियु सहस्रबाहुगळिद्द विक्रांत कार्तवीर्यार्जुननल्लि भिक्षॆयन्नु याचिसि बंदिद्दनु. अवनु अग्निगॆ भिक्षॆयन्नित्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तृषितेन च कौन्तेय भिक्षितश्चित्रभानुना।  
@@ -834,6 +980,11 @@ The mighty car-warriors quickly proceeded, viewing the field of battle haunted b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ग्राम-पुर-घोष-पट्टणगळन्नू सुडलु बयसि चित्रभानुवु अर्जुनन बाणद तुदियिंद प्रज्वलिसतॊडगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -860,6 +1011,11 @@ The mighty car-warriors quickly proceeded, viewing the field of battle haunted b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ पुरुषेंद्र महातपस्वि कार्तवीर्यन प्रभावदिंद अग्नियु शैल-वनगळन्नु सुट्टुहाकिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तस्य पुरुषेन्द्रस्य प्रभावेण महौजसः।  
@@ -879,6 +1035,11 @@ The mighty car-warriors quickly proceeded, viewing the field of battle haunted b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वायुविन मत्तु हैहयन सहायवन्नु पडॆदुकॊंडिद्द चित्रभानुवु जनशून्यवागिद्द वरुणन मग वसिष्ठन आश्रमवन्नू सुट्टुबिट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -905,6 +1066,11 @@ The mighty car-warriors quickly proceeded, viewing the field of battle haunted b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अच्युत! महाराज! वीर्यवान् कार्तवीर्यनिंद तन्न आश्रमवु सुट्टुहोगलु रोषदिंद आपव वसिष्ठनु अर्जुननन्नु शपिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आपवस्तु ततो रोषाच्छशापार्जुनमच्युत ।  
@@ -929,6 +1095,11 @@ The mighty car-warriors quickly proceeded, viewing the field of battle haunted b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“अर्जुन! मोहदिंद नीनु नन्न ई वनवन्नू बिडदे सुट्टुहाकिद कारण रणदल्लि रामनु निन्न बाहुगळन्नु कत्तरिसुत्तानॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -956,6 +1127,11 @@ The mighty car-warriors quickly proceeded, viewing the field of battle haunted b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! भारत! बलशाली अर्जुननादरो नित्यवु शमात्मकनागिद्दुकॊंडु ब्राह्मणर शरण्यनू दानियू शूरनू आगिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनस्तु महातेजा बली नित्यं शमात्मकः।  
@@ -981,6 +1157,11 @@ The mighty car-warriors quickly proceeded, viewing the field of battle haunted b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नित्यवू अहिंसियागिद्द अवनु आ शापद कुरितु चिंतिसले इल्ल. आदरॆ अवन बलशालि मक्कळे तंदॆय वधॆ मत्तु आ शापवु फलिसलु कारणरादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1010,6 +1191,11 @@ The mighty car-warriors quickly proceeded, viewing the field of battle haunted b
 <details><summary>Ganguli (vv. 46–50)</summary>
 
 While proceeding, the mighty-armed Kesava, that delighter of all the Yadavas, spoke unto Yudhishthira about the prowess of Jamadagni's son, 'Yonder, at a distance, O Partha, are seen the five lakes of Rama!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! हैहयेंद्र धीमंत कार्तवीर्यनिगॆ तिळियदंतॆ अवन मक्कळु जमदग्निय होमधेनुविन करुवन्नु अपहरिसिकॊंडु होदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1064,6 +1250,11 @@ While proceeding, the mighty-armed Kesava, that delighter of all the Yadavas, sp
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! आग जमदग्निय मग पौरुषान्वित प्रभु रामनु अर्जुनन बाहुगळन्नु तुंडरिसि अवन अंतःपुरदिंद रोदिसुत्तिद्द हसुकरुवन्नु तन्न आश्रमक्कॆ पुनः करॆतंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनस्य बाहूंस्तांश्छित्त्वा रामो रुषान्वितः।  
@@ -1092,6 +1283,11 @@ While proceeding, the mighty-armed Kesava, that delighter of all the Yadavas, sp
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! अनंतर अर्जुनन मक्कळु मूढतनदिंद ऒट्टागि, महात्म रामनु समित्तु-दर्बॆगळिगागि हॊर होगिरलु, तपोनिरतनागिद्द महात्म जमदग्निय शिरवन्नु भल्लगळिंद कायदिंद बेर्पडिसि कॆळगुरुळिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1128,6 +1324,11 @@ While proceeding, the mighty-armed Kesava, that delighter of all the Yadavas, sp
 There Rama offered oblations of Kshatriya blood unto the manes of his ancestors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग पितृवधॆयन्नु सहिसिकॊळ्ळलागिदे अत्यंत कुपितनाद रामनु भूमियल्लि क्षत्रियरे इल्लदंतॆ माडुत्तेनॆंदु प्रतिज्ञॆमाडि शस्त्रवन्नु हिडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पितृवधामर्षाद् रामः परममन्युमान् ॥ ५१ ॥  
@@ -1153,6 +1354,11 @@ There Rama offered oblations of Kshatriya blood unto the manes of his ancestors.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग वीर्यवान् भृगुशार्दूलनु विक्रमदिंद कार्तवीर्यन मक्कळु-मॊम्मक्कळु ऎल्लरन्नू संहरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1180,6 +1386,11 @@ There Rama offered oblations of Kshatriya blood unto the manes of his ancestors.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! सहस्रारु हैहयरन्नु संहरिसि परमकोपि भार्गवनु रक्तद कॆसरिनिंद भूमियन्ने तुंबिसिबिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हैहयसहस्राणि हत्वा परममन्युमान् ॥ ५३ ॥  
@@ -1206,6 +1417,11 @@ There Rama offered oblations of Kshatriya blood unto the manes of his ancestors.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ भूमियन्नु निःक्षत्रियरन्नागिसि आ महातेजस्वियु परम कृपाविष्टनागि वनक्कॆ तॆरळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तथाऽऽशु महातेजाः कृत्वा निःक्षत्रियां महीम् ॥ ५४ ॥  
@@ -1231,6 +1447,11 @@ There Rama offered oblations of Kshatriya blood unto the manes of his ancestors.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सहस्रवर्षगळु कळॆदनंतर स्वभावतः कोपिष्टनाद प्रभु रामनु यावुदो ऒंदु समितियल्लि तन्न कुरिताद ऒंदु तीव्र आक्षेपवन्नु केळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1268,6 +1489,15 @@ There Rama offered oblations of Kshatriya blood unto the manes of his ancestors.
 It was hither that the puissant Rama, having freed the earth of Kshatriya for thrice seven times, gave up his task."
 
 "Yudhishthira said,--'I have great doubts in what thou sayest about Rama's having thrice seven times exterminated the Kshatriyas in days of old.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! विश्वामित्रन मॊम्मग, रैभ्यन मग महातपस्वी परावसुवु जनसंसदियल्लि परशुरामनन्नु आक्षेपिसुत्ता हीगॆ हेळिदनु:
+
+“रामने! ययातियु स्वर्गलोकदिंद भूमिगॆ बिद्द स्थळदल्लि यज्ञभागिगळागिद्द प्रतर्दनने मॊदलाद सत्पुरुषरु निन्न पालिगॆ क्षत्रियरल्लवेनु?
+
+राम! नीनु मिथ्याप्रतिज्ञनु! जनसंसधियल्लि हेगॆ नीनु निन्नन्ने प्रशंसिसिकॊळ्ळुवॆ? क्षत्रिय वीरर भयदिंद नीनु पर्वतवन्नु आश्रयिसिरुवॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1319,6 +1549,13 @@ It was hither that the puissant Rama, having freed the earth of Kshatriya for th
 When the very Kshatriya seed was burnt by Rama, O bull among the Yadus, how was the Kshatriya order revived, O thou of immeasurable prowess?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परावसुविन आ मातन्नु केळि भार्गवनु भूमियल्लि संतानगळन्नु पडॆदिद्द नूरारु क्षत्रियरन्नु संहरिसलु पुनः शस्त्रवन्नु हिडिदनु.
+
+राजन्! जीवितरागिद्द नूरारु महावीर्य क्षत्रियरु वृद्धरागि पृथ्वीपतिगळागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परावसोर्वचः श्रुत्वा शस्त्रं जग्राह भार्गवः।  
@@ -1362,6 +1599,13 @@ When the very Kshatriya seed was burnt by Rama, O bull among the Yadus, how was 
 How, O bull of the Yadus, was the Kshatriya order exterminated by the illustrious and high-souled Rama, and how did it again grow?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! अवनु पुनः बालकरन्नू बिडदे अवरन्नु संहरिसिदनु. आदरॆ गर्भिणियरागिद्द क्षत्रियस्त्रीयरिंद भूमियु व्याप्तवागित्तु.
+
+मक्कळु हुट्टुत्तिद्दंतॆये अवरन्नू पुनः रामनु संहरिसिदनु. आ कॆलवु क्षत्रिय स्त्रीयरु तम्म मक्कळन्नु रक्षिसिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पुनस्ताञ्जघानाशु बालानपि नराधिप ॥ ६१ ॥  
@@ -1397,6 +1641,11 @@ How, O bull of the Yadus, was the Kshatriya order exterminated by the illustriou
 In frightful car-encounters millions of Kshatriyas were slain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभु रामनु इप्पत्तेळु बारि भूमियन्नु निःक्षत्रियरन्नागि माडि अश्वमेधद अंत्यदल्लि भूमियन्नु कश्यपनिगॆ दक्षिणॆयन्नागित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिःसप्तकृत्वः पृथिवीं कृत्वा निःक्षत्रियां प्रभुः ॥ ६३ ॥  
@@ -1422,6 +1671,13 @@ In frightful car-encounters millions of Kshatriyas were slain.
 <details><summary>Ganguli (vv. 64–73)</summary>
 
 The earth, O foremost of eloquent men, was strewn with the corpses of Kshatriyas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग उळिद क्षत्रियरन्नु रक्षिसुव उद्देशदिंद श्रीमान् कश्यपनु कैयल्लि स्रुक्कन्नु हिडिदु ई मातन्नाडिदनु:
+
+“महामुने! राम! नन्न ई राज्यदल्लि नीनु यावागलू वासिसबारदु. समुद्रद दक्षिणतीरक्कॆ हॊरटुहोगु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1451,6 +1707,11 @@ The earth, O foremost of eloquent men, was strewn with the corpses of Kshatriyas
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर सागरनु जामदग्नियु तंगलोसुग शूर्पारकवॆंब देशवन्नु निर्मिसिदनु, आ भूमियन्नु अपरांतभूमियॆंदू करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शूर्पारकं देशं सागरस्तस्य निर्ममे ॥ ६६ ॥  
@@ -1471,6 +1732,11 @@ The earth, O foremost of eloquent men, was strewn with the corpses of Kshatriyas
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! कश्यपनादरो ई भूमियन्नु स्वीकरिसि, अदन्नु ब्राह्मणरिगॆ कॊट्टु, महावनवन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कश्यपस्तां महाराज प्रतिगृह्य वसुन्धराम् ॥ ६७ ॥  
@@ -1490,6 +1756,11 @@ The earth, O foremost of eloquent men, was strewn with the corpses of Kshatriyas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आग वैश्य-शूद्ररु द्विजाग्रर पत्नियरॊडनॆ दुर्व्यवहारगळल्लि तॊडगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1517,6 +1788,11 @@ The earth, O foremost of eloquent men, was strewn with the corpses of Kshatriyas
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अराजकतॆयागि जीवलोकदल्लि बलशालिगळु दुर्बलरन्नु बाधिसतॊडगिदरु. संपत्तु यार प्रभुत्वदल्लियू उळियलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अराजके जीवलोके दुर्बला बलवत्तरैः ॥ ६९ ॥  
@@ -1537,6 +1813,11 @@ The earth, O foremost of eloquent men, was strewn with the corpses of Kshatriyas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कालांतरदल्लि धर्मरक्षिगळाद क्षत्रियरिंद विधिवत्तागि रक्षिसल्पडद पृथ्वियु रसातलवन्नु प्रवेशिसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1565,6 +1846,11 @@ The earth, O foremost of eloquent men, was strewn with the corpses of Kshatriyas
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! मुळुगिहोगुत्तिरुव आ भूमियन्नु कश्यपनु तन्न तॊडॆयल्लि धरिसिदनु. आदुदरिंदले ई महिगॆ उर्वी ऎंदू करॆयल्पडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां दृष्ट्वा द्रवतीं तत्र संत्रासात् स महामनाः।  
@@ -1591,6 +1877,11 @@ The earth, O foremost of eloquent men, was strewn with the corpses of Kshatriyas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग पृथ्वी देवियु कश्यपनन्नु प्रसन्नगॊळिसि तन्न रक्षणारार्थवागि बाहुशाली क्षत्रियरन्नु याचिसिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1631,6 +1922,11 @@ The earth, O foremost of eloquent men, was strewn with the corpses of Kshatriyas
 For what reason was the Kshatriya order thus exterminated in days of yore by Rama, the high-souled descendant of Bhrigu, O tiger among the Yadus?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“मुने! ब्रह्मन्! नानु गौप्यवागि संरक्षिसिद्द हैहय कुलदल्लि हुट्टिद क्षत्रियपुंगव नररिद्दारॆ. अवरु नन्नन्नु रक्षिसलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सन्ति ब्रह्मन् मया गुप्ताः स्रीषु क्षत्रियपुङ्गवा ॥ ७४ ॥  
@@ -1658,6 +1954,11 @@ _पृथ्वी बोली—_ ब्रह्मन्! मैंने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! विप्र! पौरव विडूररथन मगनिद्दानॆ. अवनु ऋक्षवत्पर्वतदल्लि करडिगळिंद बॆळॆसल्पट्टिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्ति पौरवदायादो विदूरथसुतः प्रभो ॥ ७५ ॥  
@@ -1679,6 +1980,13 @@ _पृथ्वी बोली—_ ब्रह्मन्! मैंने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये यज्ञपरायणनाद अमित तेजस्वियाद सौदासन मगनन्नु पराशरनु अनुकंपदिंद रक्षिसिकॊंडिद्दानॆ.
+
+अवनु आ ऋषियल्लिद्दुकॊंडु शूद्रनंतॆ ऎल्ल कर्मगळन्नू माडुत्तिद्दानॆ. सर्वकर्मनॆंदु विख्यातनागिरुव आ पार्थिवनु नन्नन्नु रक्षिसलि!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1707,6 +2015,11 @@ _पृथ्वी बोली—_ ब्रह्मन्! मैंने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मुने! शिबिय पुत्र महातेजस्वियु गोपतियॆंब हॆसरिनिंद वनदल्लि गोवुगळिंद संरक्षिसल्पडुत्तिद्दानॆ. अवनू कूड नन्नन्नु रक्षिसलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिबिपुत्रो महातेजा गोपतिर्नाम नामतः ॥ ७८ ॥  
@@ -1726,6 +2039,11 @@ _पृथ्वी बोली—_ ब्रह्मन्! मैंने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रतर्दनन वत्स ऎंब हॆसरिन मगनु महायशस्वियु. अवनु गोशालॆयल्लि हसुकरुगळ जॊतॆगॆ बॆळॆदिद्दानॆ. आ पार्थिवनु नन्नन्नु रक्षिसलि!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1753,6 +2071,11 @@ _पृथ्वी बोली—_ ब्रह्मन्! मैंने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दधिवाहनन मॊम्मग, दिविरथन मग अंगनन्नु गौतमनु गंगाकूलदल्लि रक्षिसिकॊंडिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दधिवाहनपौत्रस्तु पुत्रो दिविरथस्य च ॥ ८० ॥  
@@ -1772,6 +2095,13 @@ _पृथ्वी बोली—_ ब्रह्मन्! मैंने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भूमियल्लि अत्यंत पुरस्कृतनाद महाभाग महाबाहु बृहद्रथनु गृध्रकूटदल्लि गोलांगूल[^bmr_12_049_49_1]गळिंद रक्षिसल्पट्टिद्दानॆ.
+
+[^bmr_12_049_49_1]: गोविन बालदंथह बालवुळ्ळ ऒंदु जातिय कपिगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1799,6 +2129,11 @@ _पृथ्वी बोली—_ ब्रह्मन्! मैंने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वीर्यदल्लि देवराजन समनाद मरुत्तन वंशदल्लि हुट्टिद क्षत्रियराजकुमारनन्नु समुद्रनु रक्षिसिरुत्तानॆ. अवनू कूड नन्नन्नु संरक्षिसलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मरुत्तस्यान्ववाये च रक्षिताः क्षत्रियात्मजाः ॥ ८२ ॥  
@@ -1824,6 +2159,11 @@ _पृथ्वी बोली—_ ब्रह्मन्! मैंने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लल्लिये विख्यातरागिरुव ई क्षत्रिय कुमाररु नन्नन्नु रक्षिसिद्दे आदरॆ नानु निश्चिंतळागि अचलळागि नन्न हिंदिन स्थानदल्लिये निल्लुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1856,6 +2196,11 @@ _पृथ्वी बोली—_ ब्रह्मन्! मैंने �
 O thou of Vrishni's race, remove this doubt of mine, O bird-bannered hero! O Krishna, O younger brother of Baladeva, the highest knowledge is from thee.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवर तंदॆयंदिरु मत्तु पितामहरु ननगागि युद्धदल्लि अक्लिष्टकर्मणि रामनॊंदिगॆ होराडि मडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि मामभिरक्षन्ति ततः स्थास्यामि निश्चला ॥ ८४ ॥  
@@ -1883,6 +2228,11 @@ O thou of Vrishni's race, remove this doubt of mine, O bird-bannered hero! O Kri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवर मक्कळ प्रति इदु नन्न कर्त्यव्यवू हौदु ऎन्नुवुदरल्लि संशयविल्ल. नित्यवू केवल विक्रांतदिंद रक्षिसुववनन्नु नानु बयसुवुदिल्ल!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1930,6 +2280,11 @@ O thou of Vrishni's race, remove this doubt of mine, O bird-bannered hero! O Kri
 Vaisampayana said,--"The puissant elder brother of Gada then narrated unto Yudhishthira of incomparable prowess everything that happened, in full detail, as to how the earth had become filled with Kshatriyas."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कश्यपनु पृथ्वियु निर्दिष्टपडिसिद आ वीर्यसंमत क्षत्रियरन्नु करॆयिसि महीपालरन्नागि अभिषेकिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पृथिव्या निर्दिष्टांस्तान् समानीय कश्यपः।  
@@ -1949,6 +2304,11 @@ _श्रीकृष्ण कहते हैं—_ राजन्! तद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवर पुत्र-पौत्ररु अवरवर वंशगळल्लि राज्यवाळुत्तिद्दारॆ. पांडव! इदे नीनु केळिदंथह पुरातन वृत्तांत!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1977,6 +2337,11 @@ _श्रीकृष्ण कहते हैं—_ राजन्! तद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “धर्मभृतरल्लि श्रेष्ठ युधिष्ठिरनिगॆ इदन्नु हेळुत्ता यदुप्रवीर कृष्णनु रथदल्लि कुळितु सूर्यनु हेगॆ तन्न किरणगळिंद विश्ववन्ने बॆळगुवनो हागॆ बेग बेग मुंदॆसारिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवंस्तं च यदुप्रवीरो  
@@ -1988,6 +2353,11 @@ _श्रीकृष्ण कहते हैं—_ राजन्! तद�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ राजन्! धर्मात्माओंमें श्रेष्ठ युधिष्ठिरसे इस प्रकार वार्तालाप करते हुए यदुकुल-तिलक महात्मा श्रीकृष्ण उस रथके द्वारा भगवान् सूर्यके समान सम्पूर्ण दिशाओंमें प्रकाश फैलाते हुए शीघ्रतापूर्वक आगे बढ़ते चले गये॥८९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि रामोपाख्यान ऎन्नुव नल्वत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

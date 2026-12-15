@@ -20,6 +20,11 @@ title_full = "202 भीष्मकी दुर्योधनसे पाण
 
 भीष्मकी दुर्योधनसे पाण्डवोंको आधा राज्य देनेकी सलाह
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवरिगॆ अवर पित्रार्जित भूमियन्नु कॊडबेकॆंदु भीष्मनु हेळुवुदु (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "202 भीष्मकी दुर्योधनसे पाण
 <details><summary>Ganguli</summary>
 
 (Viduragamana Parva continued)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “पांडुपुत्ररॊंदिगॆ युद्धवु ननगॆ ऎंदू इष्टवागुवुदिल्ल. ननगॆ धृतराष्ट्रनु हेगो हागॆ पांडुवू अगिद्दनु ऎन्नुवुदरल्लि यावुदे रीतिय संशयविल्लदिरलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _भीष्मजी बोले—_ मुझे पाण्डवोंक
 "Vaisampayana said, 'Asked by Dhritarashtra to give his opinion, Bhishma replied, 'O Dhritarashtra, a quarrel with the Pandavas is what I can never approve of. As thou art to me, so was Pandu without doubt. And the sons of Gandhari are to me, as those of Kunti. I should protect them as well as I should thy sons, O Dhritarashtra!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गांधारिय पुत्रर हागॆ ननगॆ कुंतीसुतरू हौदु. अवरु हेगॆ धृतराष्ट्रन रक्षणॆयल्लिद्दारो हागॆ नन्न रक्षणॆयल्लियू इद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गान्धार्याश्च यथा पुत्रास्तथा कुन्तीसुता मम।  
@@ -93,6 +108,11 @@ _भीष्मजी बोले—_ मुझे पाण्डवोंक
 <details><summary>Ganguli</summary>
 
 And, O king, the Pandavas are as much near to me as they are to prince Duryodhana or to all the other Kurus. Under these circumstances a quarrel with them is what I never like. Concluding a treaty with those heroes, let half the land be given unto them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अवरु ननगॆ मत्तु राजनिगॆ हेगो हागॆ दुर्योधननिगू मत्तु अन्य कुरुगळॆल्लरिगू हौदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -122,6 +142,11 @@ And, O king, the Pandavas are as much near to me as they are to prince Duryodhan
 This is without doubt, the paternal kingdom of those foremost ones of the Kuru race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगिरुवाग नानु युद्धवन्नु बयसुवुदिल्ल. आ वीररॊंदिगॆ संधिमाडिकॊंडु अवरिगॆ भूमियन्नु कॊडबेकु. पित प्रपितामहर ई राज्यवु आ कुरूत्तमरद्दू हौदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं गते विग्रहं तैर्न रोचे  
@@ -149,6 +174,11 @@ This is without doubt, the paternal kingdom of those foremost ones of the Kuru r
 And, O Duryodhana, like thee who lookest upon this kingdom as thy paternal property, the Pandavas also look upon it as their paternal possession. If the renowned sons of Pandu obtain not the kingdom, how can it be thine, or that of any other descendant of the Bharata race? If thou regardest thyself as one that hath lawfully come into the possession of the kingdom, I think they also may be regarded to have lawfully come into the possession of this kingdom before thee. Give them half the kingdom quietly. This, O tiger among men, is beneficial to all. If thou actest otherwise, evil will befall us all. Thou too shall be covered with dishonour. O Duryodhana, strive to maintain thy good name.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तात! दुर्योधन! नीनु हेगॆ ई राज्यवन्नु निन्न पित्रार्जितवॆंदु काणुत्तीयो हागॆ पांडवरू काणुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधन यथा राज्यं त्वमिदं तात पश्यसि।  
@@ -169,6 +199,11 @@ And, O Duryodhana, like thee who lookest upon this kingdom as thy paternal prope
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तपस्वि पांडवरिगॆ राज्य दॊरॆयदिद्दरॆ इदु निमगागली अथवा बेरॆ याव भारतनिगागली एकॆ दॊरॆयबेकु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि राज्यं न ते प्राप्ताः पाण्डवेया यशस्विनः।  
@@ -188,6 +223,11 @@ And, O Duryodhana, like thee who lookest upon this kingdom as thy paternal prope
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! नीनु ई राज्यवन्नु धर्मपूर्वक पडॆदिद्दरॆ निनगिंथलू मॊदले अवरु राज्यवन्नु पडॆदिद्दरु ऎंदु नन्न अभिप्राय.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +254,11 @@ And, O Duryodhana, like thee who lookest upon this kingdom as thy paternal prope
 A good name is, indeed, the source of one's strength.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! अर्ध राज्यवन्नु अवरिगॆ ऒळ्ळॆयरीतियल्लि नीडोण. अदे नम्मॆल्लर हितदल्लिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मधुरेणैव राज्यस्य तेषामर्धं प्रदीयताम्।  
@@ -238,6 +283,11 @@ A good name is, indeed, the source of one's strength.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बेरॆ एनु माडिदरू अदु नमगॆ हितवागुवुदिल्ल. मत्तु निन्न मेलॆये सकल अपकीर्तियू बरुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +319,11 @@ A good name is, indeed, the source of one's strength.
 It hath been said that one liveth in vain whose reputation hath gone.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कीर्तिये परम बलवु. कीर्तियन्नु रक्षणॆमाडिको. कीर्तियन्नु कळॆदुकॊंड मनुष्यन जीवनवे निष्फलवॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीर्तिरक्षणमातिष्ठ कीर्तिर्हि परमं बलम्।  
@@ -292,6 +347,11 @@ It hath been said that one liveth in vain whose reputation hath gone.
 <details><summary>Ganguli</summary>
 
 A man, O Kaurava, doth not die so long as his fame lasteth. One liveth as long as one's fame endureth, and dieth when one's fame is gone. Follow thou, O son of Gandhari, the practice that is worthy of the Kuru race. O thou of mighty arms, imitate thy own ancestors. We are fortunate that the Pandavas have not perished.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव गांधारे! मनुष्यन कीर्तियु अवन जीवविरुवरॆगू नशिसुवुदिल्ल. आदरॆ कीर्तियन्ने कळॆदुकॊंडवन जीवनवे नशिसिहोदंतॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -320,6 +380,11 @@ A man, O Kaurava, doth not die so long as his fame lasteth. One liveth as long a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! ई निन्न कुरु पूर्वजरिगॆ अनुरूप कुरुकुलोचित धर्मवन्नु परिपालिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमिमं समुपातिष्ठ धर्मं कुरुकुलोचितम्।  
@@ -339,6 +404,11 @@ A man, O Kaurava, doth not die so long as his fame lasteth. One liveth as long a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ वीररॆल्लरू बदुकिद्दारॆ ऎन्नुवुदे नम्म अदृष्ट. आ पृथॆयु जीवंतविद्दाळॆ ऎन्नुवुदे नम्म अदृष्ट. मत्तु अवन उपायदल्लि सफलनागदे पापि पुरोचननु सत्तुहोद ऎन्नुवुदे नम्म अदृष्ट.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -376,6 +446,11 @@ A man, O Kaurava, doth not die so long as his fame lasteth. One liveth as long a
 <details><summary>Ganguli</summary>
 
 We are fortunate that Kunti liveth. We are fortunate that the wretch Purochana without being able to accomplish his purpose hath himself perished. From that time when I heard that the sons of Kuntibhoja's daughter had been burnt to death, I was, O son of Gandhari, ill able to meet any living creature. O tiger among men, hearing of the fate that overtook Kunti, the world doth not regard Purochana so guilty as it regardeth thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गांधारे! कुंतिगॆ नडॆदुहोदद्दन्नु केळिदंदिनिंद नानु ई लोकदल्लि जीविसिरुव यारॊब्बर मुखवन्नु नोडलू शक्यनागिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -420,6 +495,11 @@ We are fortunate that Kunti liveth. We are fortunate that the wretch Purochana w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! जनरु निन्नन्नु दूषिसुवष्टु पुरोचननन्नु दूषिसुवुदिल्ल. अवरु जीवंतवागिद्दारॆ ऎन्नुवुदु निन्न मेलिरुव अपवादवन्नु तॆगॆदुहाकिदॆ. महाराज! पांडवर दर्शनवु बयसुवंथहुदे आगिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदिदं जीवितं तेषां तव किल्बिषनाशनम्।  
@@ -455,6 +535,11 @@ We are fortunate that Kunti liveth. We are fortunate that the wretch Purochana w
 O king, the escape, therefore, of the sons of Pandu with life from that conflagration and their re-appearance, do away with thy evil repute. Know, O thou of Kuru's race, that as long as those heroes live, the wielder of the thunder himself cannot deprive them of their ancestral share in the kingdom. The Pandavas are virtuous and united.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! ई वीररु जीवंतविरुवहागॆ स्वयं वज्रभृतनू कूड अवर पित्र्योंशवन्नु तॆगॆदुकॊळ्ळलु शक्यनिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चापि तेषां वीराणां जीवतां कुरुनन्दन।  
@@ -474,6 +559,11 @@ O king, the escape, therefore, of the sons of Pandu with life from that conflagr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू धर्मदल्लि निरतरागिद्दारॆ. ऎल्लरू ऒंदे मनस्सुळ्ळवरागिद्दारॆ मत्तु अवरू कूड राज्यद मेलॆ समनाद हक्कुळ्ळवरादरू अधर्मपूर्वक अवरु अदरिंद वंचितरागिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -505,6 +595,11 @@ O king, the escape, therefore, of the sons of Pandu with life from that conflagr
 They are being wrongly kept out of their equal share in the kingdom. If thou shouldst act rightly, if thou shouldst do what is agreeable to me, if thou shouldst seek the welfare of all, then give half the kingdom unto them.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ननगॆ प्रीतियुक्तवादुदन्नु माडलु अथवा धर्मयुक्त क्षेम कार्यवन्नु माडलु बयसिदरॆ, अवरिगॆ अर्धराज्यवन्नु कॊडबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि धर्मस्त्वया कार्यो यदि कार्यं प्रियं च मे।  
@@ -514,6 +609,11 @@ They are being wrongly kept out of their equal share in the kingdom. If thou sho
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यदि तुम्हें धर्मके अनुकूल चलना है, यदि मेरा प्रिय करना है और यदि (संसारमें) भलाई करनी है, तो उन्हें आधा राज्य दे दो॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि विदुरागमनपर्वदल्लि भीष्मवाक्यदल्लि नूरातॊंभत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

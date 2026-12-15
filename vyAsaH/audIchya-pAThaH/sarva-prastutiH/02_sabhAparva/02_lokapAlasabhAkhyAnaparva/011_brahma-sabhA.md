@@ -26,6 +26,11 @@ title_full = "011 ब्रह्माजीकी सभाका वर्ण
 
 ब्रह्माजीकी सभाका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्रह्मसभॆय वर्णनॆ (1-42). राजा हरिश्चंद्रन राजसूय यागद कीर्तनॆ (43-61). तानू राजसूयवन्नु माडबहुदॆंदु हेळलु युधिष्ठिरनु अदर कुरितु चिंतिसिदुदु (62-73).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -78,6 +83,13 @@ _नारदजी कहते हैं—_ तात भारत! अब �
 In the Krita (golden) age of old, O king, the exalted deity Aditya (once) came down from heaven into the world of men. Having seen before the assembly-house of Brahma the Self-created, Aditya was cheerfully wandering over the Earth in human form, desirous of beholding what could be seen here.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “राजन्! हिंदॆ देवयुगदल्लि विगतक्लम भगवान् आदित्यनु मानुष लोकवन्नु नोडलु दिवदिंद आगमिसिदनु.
+
+पांडव! मानुषरूपदल्लि संचरिसुत्तिरुवाग अवनु स्वयंभु ब्रह्मन महा सभॆयन्नु नोडिद हागॆ ननगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा देवयुगे राजन्नादित्यो भगवान् दिवः।  
@@ -116,6 +128,11 @@ In the Krita (golden) age of old, O king, the exalted deity Aditya (once) came d
 <details><summary>Ganguli</summary>
 
 It was on that occasion, O son of Pandu, that the god of day spoke unto me, O bull of the Bharata race, of that celestial Sabha (assembly) of the Grandsire, immeasurable and immaterial and indescribable, as regards form and shape, and capable of delighting the heart of every creature by its splendour. Hearing, O bull of the Bharata race, of the merits of that Sabha, I became, O king, desirous of beholding it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! पांडुनंदन! राजन्! दिव्य अप्रमेय प्रभॆयन्नु हॊंदिद, मनस्सिगॆ संतोषवन्नु नीडुव, तन्न अनिर्देश्य प्रभावदिंद सर्वभूतगळ मनोरमॆ आ सभॆय गुणगळन्नु केळिद नानु अदन्नु नोडलु उत्सुकनागि आदित्यनल्लि केळिकॊंडॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -169,6 +186,11 @@ I then asked Aditya, saying,--O exalted one, I desire to behold the sacred Sabha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! पितामहन महासभॆयन्नु नोडलु बयसुत्तेनॆ. गोपते! याव तपस्सु, कर्म, औषधि, उपाय अथवा मायॆयिंद अदन्नु नोडलु साध्यवागुत्तदॆ? भगवन्! नानु आ सभॆयन्नु हेगॆ नोडलि ऎंदु हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -252,6 +274,11 @@ O lord of light, tell me, O exalted one, by what ascetic penances, or by what ac
 Repairing then to the breast of the Himavat, I commenced that great vow, and after I had completed it the exalted and sinless deity Surya endued with great energy, and knowing no fatigue, took me with him to the Sabha of the Grandsire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ वीर्यवान् सूर्य भगवाननु पापवे इल्लद आयासवन्ने अरियद ब्रह्मन आ सभॆगॆ नन्नन्नु करॆदुकॊंडु आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स भगवान् सूर्यो मामुपादाय वीर्यवान्।  
@@ -282,6 +309,11 @@ Repairing then to the breast of the Himavat, I commenced that great vow, and aft
 O king, it is impossible to describe that Sabha, saying--it is such, for within a moment it assumes a different form that language fails to paint.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! इदे अदर रूपवॆंदु निर्दिष्ठवागि हेळलु शक्यविल्ल. याकॆंदरॆ क्षण क्षणक्कॆ अदर अनिर्देश्य रूपवु बदलागुत्तिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवंरूपेति सा शक्या न निर्देष्टुं नराधिप।  
@@ -310,6 +342,11 @@ O king, it is impossible to describe that Sabha, saying--it is such, for within 
 <details><summary>Ganguli</summary>
 
 O Bharata, it is impossible to indicate its dimensions or shape.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! ननगॆ अदर परिमाणवागली संस्थानवागली गॊत्तिल्ल. मत्तु अदक्कॆ मॊदलु ऎंदू नानु अंथह रूपवन्नु नोडिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -343,6 +380,11 @@ O Bharata, it is impossible to indicate its dimensions or shape.
 I never saw anything like it before. Ever contributing to the happiness of those within it, its atmosphere is neither cold nor warm. Hunger and thirst or any kind of uneasiness disappear as soon as one goeth thither. It seems to be made up of brilliant gems of many kinds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ सभॆयु सुसुखवागिदॆ - शीतवू इल्ल उष्णवू इल्ल. अदन्नु प्रवेशिसिदवरिगॆ हसिवु, बायारिकॆ, आयास ऎन्नुवुदे इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुसुखा सा सदा राजन् न शीता न च घर्मदा।  
@@ -374,6 +416,11 @@ I never saw anything like it before. Ever contributing to the happiness of those
 It doth not seem to be supported on columns, it knoweth no deterioration, being eternal. That self effulgent mansion, by its numerous blazing, celestial indications of unrivalled splendour, seems to surpass the moon, the sun and the fire in splendour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु बण्ण बण्णगळिंद हॊळॆयुत्तिद्दु नाना रूपगळल्लि रचिसल्पट्टिदॆ. अदक्कॆ बॆंबल नीडुव याव स्तंबगळू इरलिल्ल. शाश्वतवागिद्द अदक्कॆ क्षयवॆंबुदे तिळिदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानारूपैरिव कृता मणिभिः सा सुभास्वरैः।  
@@ -402,6 +449,11 @@ It doth not seem to be supported on columns, it knoweth no deterioration, being 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदु चंद्र, सूर्य मत्तु अग्निगू अधिक स्वयंप्रभॆयन्नु हॊंदिदॆ. नाकद सूरिनल्लि भास्करनिगॆ बॆळकन्नु नीडुत्तिदॆयो ऎन्नुवंतॆ बॆळगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्यैर्नानाविधैर्भावैर्भासद्भिरमितप्रभैः ॥ १५ ॥  
@@ -428,6 +480,11 @@ It doth not seem to be supported on columns, it knoweth no deterioration, being 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अदरल्लि देवमायॆयिंद निलुविल्लदे लोकगळन्नु सृष्टिमाडुत्तिरुव लोकपितामह भगवाननु तानॊब्बने कुळितिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां स भगवानास्ते विदधद् देवमायया।  
@@ -452,6 +509,11 @@ It doth not seem to be supported on columns, it knoweth no deterioration, being 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! प्रजापतिगळाद दक्ष, प्रचेत, पुलह, मरीचि, कश्यप, भृगु, अत्रि, वसिष्ठ, गौतम, अंगिरस, मनु, अंतरिक्ष, विध्यॆ, वायु, अग्नि, जल, भूमि, शब्ध, स्पर्ष, रूप, रस, गंध, प्रकृति, विकार मत्तु विश्वद अन्य कारणगळु आ प्रभुविन सेवॆमाडुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -618,6 +680,11 @@ And Agastya of great energy, and Markandeya, of great ascetic power, and Jamadag
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नक्षत्रगळ सहित चंद्रम, गभस्तिमान आदित्य, वायु, ऋतुगळु, संकल्प, प्राण, इवु मत्तु अन्य बहळष्टु – अर्थ, धर्म, काम, हर्ष, द्वेश, तपस्सु, दम - ऎल्लवू स्वयंभुविन उपस्थितियल्लिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आयुर्वेदस्तथाष्टाङ्गो देहवांस्तत्र भारत ।  
@@ -700,6 +767,11 @@ Wealth and Religion and Desire, and Joy, and Aversion, and Asceticism and Tranqu
 <details><summary>Ganguli</summary>
 
 The twenty tribes of the Gandharvas and Apsaras, as also their seven other tribes, and all the Lokapalas (chief protectors of several regions), and Sukra, and Vrihaspati, and Vudha, and Angaraka (Mangala), Sani, Rahu, and the other planets; the Mantras (of the Sama Veda), the special Mantras (of the same Veda);
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! पांडव! विशांपते! अल्लिगॆ गंधर्वरु-अप्सरॆयरु ऒट्टिगे बरुत्तारॆ. इप्पत्तेळु मत्तु अन्य लोकपालरॆल्लरू, शुक्र, बृहस्पति, बुध, अंगारक, शनैश्चर, राहु मॊदलाद ग्रहगळॆल्लरू, मंत्र, रथंतर, हरिमान्, वसुमान्, अवर राजनॊंदिगॆ आदित्यरु, ऎरडॆरडु हॆसरुगळिंद करॆयल्पडुव ऎल्ल देवतॆगळू, मरुत, विश्वकर्म, वसव, ऎल्ल पितृगणगळु, सर्व हविस्सुगळु, ऋग्वेद, सामवेद, यजुर्वेद, अथर्ववेद, पर्वगळु, सर्व इतिहासगळु, उपवेदगळु, वेदांगगळु, ग्रहगळु, यज्ञगळु, सोमगळु, सर्व देवतॆगळु, दुर्गतरणी सावित्री, सप्तविध वाणी, मेधा, धृति, श्रुति, प्रज्ञा, बुद्धि, यशस्सु, क्षमा, साम, स्तुति, शस्त्रगळु, गाथगळु, विविध भाषॆगळु, तर्कयुक्त भागगळु, क्षण, लव, मुहूर्त, हगलु, रात्रि, मत्तु अर्धमास, मास, आरू ऋतुगळु, संवत्सरगळु, पंचयुगगळु, चतुर्विध आहोरात्रिगळु, दिव्य, नित्यवू अक्षय मत्तु अव्यय कालचक्र, अदिति, दिति, दनु, विनत, इरा, कद्रु, कालक, सुरभि, देवि सरमा, गौतमी, आदित्य, वसव, रुद्र, मरुत, अश्विनी देवतॆगळु, विश्वेदेवरु, साद्यरु, पितृगळु, मनस्सिनल्लिये हुट्टिदवरु, राक्षसरु, पिशाचरु, दानवरु, गुह्यकरु, सुपर्ण, नाग मत्तु इतर पशुगळु पितामहन सेवॆ माडुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1156,6 +1228,11 @@ And Rakshasas, Pisachas, the Danavas and Guhyakas; Nagas, Birds, and various ani
 And, O king of kings, Mahasena (Kartikeya) also adoreth there the Grandsire. Narayana himself, and the celestial Rishis, and those Rishis called Valakhillyas, and all beings born of females and all those not born of females, and whatever else is seen in the three worlds--both mobile and immobile, were all seen by me there, know O king. And eighty thousand Rishis with vital seed drawn up, and O Pandu, fifty thousand Rishis having sons, were all seen by me there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि देव नारायणनिद्दानॆ, देवर्षिगळु, वालखिल्य ऋषिगळु, योनिगळल्लि हुट्टिदवरु, अयोनिजरु ऎल्लरू इद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महासेनश्च राजेन्द्र सदोपास्ते पितामहम्।  
@@ -1182,6 +1259,11 @@ And, O king of kings, Mahasena (Kartikeya) also adoreth there the Grandsire. Nar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुजाधिप! ई त्रिलोकदल्लि काणुत्तिरुव एनॆल्ल स्थावर जंगमगळिवॆयो अवॆल्लवन्नू नानु अल्लि नोडिद्देनॆ ऎंदु तिळि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1214,6 +1296,11 @@ And, O king of kings, Mahasena (Kartikeya) also adoreth there the Grandsire. Nar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! ऎंभत्तु साविर ऊर्ध्वरेतस यतिगळु, मक्कळन्नु पडॆदिरुव ऐवत्तु साविर ऋषिगळु, मत्तु सर्व दिवौकसरू तमगिष्ट बंदंतॆ अल्लिगॆ बंदु अवनिगॆ शिरसा वंदिसि बंदहागॆ मरळि होगुववरन्नु कंडिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1283,6 +1370,11 @@ And all the dwellers in heaven repairing thither behold the Supreme Deity when t
 And, O king of men, the Grandsire of all created beings, the Soul of the universe, the Self create Brahma of immeasurable intelligence and glory, equally kind unto all creatures, honoureth as they deserve, and gratifieth with sweet speech and gift of wealth and other enjoyable articles, the gods, the Daityas, the Nagas, the Brahmanas, the Yakshas, the Birds, the Kaleyas, the Gandharvas, the Apsaras, and all other exalted beings that came to him as his guests.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अतिथिगळागि आगमिसिद देवतॆगळु, दैत्यरु, नागगळु, मुनिगळु, यक्षरु, सुपर्णरु, कालेयरु, गंधर्वरु, अप्सरॆयरिगॆ अमितबुद्धि महाभाग लोकपितामह सर्वभूतगळिगू दयावंत ब्रह्मनु यथार्हवागि प्रीति तोरिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिथीनागतान् देवान् दैत्यान् नागांस्तथा द्विजान्।  
@@ -1304,6 +1396,11 @@ And, O king of men, the Grandsire of all created beings, the Soul of the univers
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुजाधिप! आ विश्वात्म स्वयंभु अमितप्रभनु अवरन्नु बरमाडिकॊंडु सांत्वनदायक आनंदवन्नु नीडुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1328,6 +1425,11 @@ And, O king of men, the Grandsire of all created beings, the Soul of the univers
 <details><summary>Ganguli</summary>
 
 And that delicious Sabha, O child, is always crowded with persons coming and going.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! तात! बरुव मत्तु होगुत्तिरुव अतिथिगळिंद आ सुखप्रद सभॆयु सदा अत्यंत बिडुविल्लदंतिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1355,6 +1457,13 @@ And that delicious Sabha, O child, is always crowded with persons coming and goi
 <details><summary>Ganguli</summary>
 
 Filled with every kind of energy, and worshipped by Brahmarshis, that celestial Sabha blazes forth with the graceful possessions of Brahma and looks extremely handsome, O tiger among kings as this Sabha of yours is unrivalled in the world of men, so is that Sabha of Brahma, seen by me unrivalled in all the worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मर्षिगणसेवित, सर्वतेजोमयि, आयासवन्नु दूरमाडुव, ब्रह्मन श्रीयिंद दीप्यमानवागिरुव आ दिव्य सभॆयु मंगळकरवादुदु.
+
+राजशार्दूल! सर्वलोकदल्लि अदरंतॆ काणुव सभॆयु हेगॆ दुर्लभवो हागॆ मनुष्यरल्लि निन्न ई सभॆयु दुर्लभ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1395,6 +1504,11 @@ Filled with every kind of energy, and worshipped by Brahmarshis, that celestial 
 <details><summary>Ganguli</summary>
 
 I have seen these Sabhas, O Bharata, in regions of the celestials. This thy Sabha is unquestionably the foremost in the world of men!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! देवतॆगळल्लि नानु इदक्कू मॊदलु नोडिद सभॆगळिवु. निन्न ई सभॆयु मनुष्य लोकदल्लि सर्वश्रेष्ठतमवादद्दु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

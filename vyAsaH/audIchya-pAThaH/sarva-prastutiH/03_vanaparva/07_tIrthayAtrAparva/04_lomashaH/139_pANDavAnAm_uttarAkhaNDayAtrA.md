@@ -14,6 +14,11 @@ title_full = "139 पाण्डवोंकी उत्तराखण्ड-
 
 पाण्डवोंकी उत्तराखण्ड-यात्रा और लोमशजीद्वारा उसकी दुर्गमताका कथन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरादिगळु श्वेतगिरियन्नू मंदर पर्वतवन्नू प्रवेशिसिदुदु (1-4). लोमशनु यक्षर कावलिनल्लिरुव आ प्रदेशवन्नु प्रवेशिसुवाग परम समाधियल्लिरबेकॆंदु ऎच्चरिसुवुदु (5-15). भीमनिगॆ द्रौपदियन्नु नोडिकॊळ्ळलु युधिष्ठिरनु हेळुवुदु (16-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "139 पाण्डवोंकी उत्तराखण्ड-
 <details><summary>Ganguli</summary>
 
 "Lomasa said, 'O descendant of Bharata, O king, now hast thou left behind the mountains Usiravija, Mainaka and Sweta, as well as the Kala hills, O son of Kunti, O bull among the descendants of Bharata, here flow before thee the seven Gangas. This spot is pure and holy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “भारत! पार्थिव कौंतेय! ईग नीनु उशीरबीज, मैनाक मत्तु श्वेत गिरिगळन्नु हागू कालशैलवन्नू दाटिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _लोमशजी कहते हैं—_ भरतनन्दन यु�
 Here Agni blazeth forth without intermission. No son of Manu is able to obtain a sight of this wonder.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! इल्लि गंगॆयु एळु प्रवाहगळागि राजिसुत्ताळॆ. इदु रम्य मत्तु शुद्धवाद स्थळ. इल्लि अग्नियु सदा उरियुत्तिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा गङ्गा सप्तविधा राजते भरतर्षभ।  
@@ -94,6 +109,11 @@ Here Agni blazeth forth without intermission. No son of Manu is able to obtain a
 Therefore, O son of Pandu, concentrate your mind in order that he may intently behold these tirthas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग इदन्नु मनुष्यरु नोडलु शक्यरिल्ल. आदरॆ समाधिस्थितियल्लिद्दु यावुदे विचलतॆयिल्लदे इद्दरॆ ई तीर्थप्रदेशगळन्नु नोडबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् वै मानुषेणाद्य न शक्यं द्रष्टुमद्भुतम्।  
@@ -119,6 +139,11 @@ Therefore, O son of Pandu, concentrate your mind in order that he may intently b
 <details><summary>Ganguli</summary>
 
 Now wilt thou see the play-ground of the gods, marked with their footprints, as we have passed the mountain Kala. We shall now ascend that white rock--the mountain Mandara, inhabited by the Yakshas, Manibhadra and Kuvera, king of the Yakshas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग नावु श्वेतगिरियन्नू मत्तु मंदर पर्वतवन्नू प्रवेशिसोण. अल्लि यक्ष मणिचरनू यक्षराज कुबेरनू वासिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -148,6 +173,11 @@ Now wilt thou see the play-ground of the gods, marked with their footprints, as 
 <details><summary>Ganguli</summary>
 
 O king, at this place eighty thousand fleet Gandharvas, and four times as many Kimpurushas and Yakshas of various shapes and forms, holding various weapons, attend upon Manibhadra, king of the Yakshas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! मनुजश्रेष्ठ! अनेक रूपगळन्नु धरिसिद, नाना आयुधगळन्नु हिडिद ऎंभत्तॆंटु साविर शीघ्रचारि गंधर्वरु, अवरिगू नाल्कु पट्टु किंपुरुषरु मत्तु यक्षरु यक्षेंद्र मणिभद्रनन्नु उपासिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -180,6 +210,11 @@ O king, at this place eighty thousand fleet Gandharvas, and four times as many K
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवर संपत्तु अपार मत्तु गतियु वायु सम. अवरु देवराजनन्नू कूड अवन स्थानदिंद नूकबल्लरु ऎन्नुवुदु सत्य.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामृद्धिरतीवात्र गतौ वायुसमाश्च ते।  
@@ -203,6 +238,11 @@ O king, at this place eighty thousand fleet Gandharvas, and four times as many K
 <details><summary>Ganguli</summary>
 
 In these regions their power is very great. And in speed they are even as the wind. They can, without doubt, displace even the lord of the celestials from his seat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! ई बलशालिगळ कण्णुगावलिरुव मत्तु यातुधानरिंद रक्षितवाद ई पर्वतगळु दुर्गम. आदुदरिंद परम समाधियल्लिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -230,6 +270,11 @@ In these regions their power is very great. And in speed they are even as the wi
 Protected by them, and also watched over by the Rakshasas, these mountains have been rendered inaccessible. Therefore, O son of Pritha, do thou concentrate thy thoughts. Besides these, O son of Kunti, here are fierce ministers of Kuvera and his Rakshasa kindred. We shall have to meet them, and, therefore, O Kunti's son, gather up thy energies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुबेरन इन्नू इतर रौद्र सचिवरु मत्तु राक्षस मित्ररिद्दारॆ. कौंतेय! अवरन्नू कूड नावु ऎदुरिसबहुदु. आदुदरिंद विक्रमदिंद प्रयाणिसबेकागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुबेरसचिवाश्चान्ये रौद्रा मैत्राश्च राक्षसाः।  
@@ -253,6 +298,11 @@ Protected by them, and also watched over by the Rakshasas, these mountains have 
 <details><summary>Ganguli</summary>
 
 O king the mountain Kailasa is six yojanas in height. It contains a gigantic jujube tree.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! कैलास पर्वतवु आरुनूरु योजनॆगळ आयतवन्नु हॊंदिदॆ. भारत! आ विशालप्रदेशदल्लि देवतॆगळु सभॆसेरुत्तारॆ. कौंतेय! अल्लि असंख्यॆयल्लि यक्ष, राक्षस, किन्नर, नाग, पक्षि, गंधर्वरु कुबेरन सन्निधियल्लिद्दारॆ. पार्थ! राजन्! इंदु तपस्सु, दम, भीमसेनन बल मत्तु नन्न रक्षणॆयिंद अदन्नु एरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -341,6 +391,11 @@ O king, protected by me, as well as by the might of Bhimasena, and also in virtu
 May king Varuna and Yama, conqueror of battles, and Ganga, and Yamuna, and this mountain, and the Maruts and the twin Aswins, and all rivers and lakes, vouchsafe thy safety.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजा वरुण, समितिंजय यम, गंगॆ, यमुनॆ मत्तु पर्वतवु निनगॆ मंगळवन्नु नीडलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वस्ति ते वरुणो राजा यमश्च समितिंजयः।  
@@ -391,6 +446,11 @@ And, O effulgent one, mayst thou have safety from all the celestials and the Asu
 <details><summary>Ganguli</summary>
 
 O Goddess Ganga, I hear thy roar from this golden mountain, sacred to Indra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवि गंगे! इंद्रन बंगारद पर्वतद तुदियल्लि निन्न प्रवाहघोषद ध्वनियन्नु केळुत्तेनॆ. सुभगे! ऎल्ल अजमीडरू गौरविसुव ई नरेंद्रनन्नु ई गिरिगळिंद रक्षिसु. ई पर्वतगळन्नु प्रवेशिसलु सिद्धनागिरुव इवन रक्षकॆयागिरु ओ शैलसुतॆये!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -467,6 +527,11 @@ O Goddess Ganga, I hear thy roar from this golden mountain, sacred to Indra.
 O Goddess of high fortune, in these mountainous regions, protect the king, worshipped by all of the Ajamidha race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “लोमशन ई उद्वेगवु हॊसतु! नीवॆल्लरू कृष्णॆयन्नु रक्षिसिरि मत्तु प्रमादक्कॊळगागदिरि! ई प्रदेशवु बहळ कष्टकरवादुदु ऎंदु अवन मत. आदुदरिंद परम शुचियन्नु आचरिसि!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपूर्वोऽयं सम्भ्रमो लोमशस्य  
@@ -506,6 +571,11 @@ _युधिष्ठिर बोले—_ बन्धुओ! आज मह�
 O daughter of the mountain (Himalaya), this king is about to enter into these mountainous regions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर अवनु उदारवीर्य भीमनिगॆ हेळिदनु: “भीमसेन! कृष्णॆयन्नु चॆन्नागि नोडिको! मगू! अर्जुननु हत्तिरदल्लि इल्लदे इरुवाग कष्टदल्लिरुव कृष्णॆयन्नु नीने नोडिकॊळ्ळुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीद् भीममुदारवीर्यं  
@@ -530,6 +600,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर महात्म नकुल सहदेवर बळिबंदु अवर नॆत्तिगळन्नु मूसि, तोळुगळन्नु मुट्टि, कण्णीरु तुंबिद ध्वनियल्लि आ राजनु हेळिदनु: “हॆदरिकॆयिल्लदे अप्रमत्तरागि मुंदुवरॆयिरि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो महात्मा स यमौ समेत्य  
@@ -541,6 +616,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तत्पश्चात् महात्मा राजा युधिष्ठिरने नकुल-सहदेवके पास जाकर उनका मस्तक सूँघा और शरीरपर हाथ फेरा। फिर नेत्रोंसे आँसू बहाते हुए कहा—‘भैया! तुम दोनों भय न करो और सावधान होकर आगे बढ़ो’॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि कैलासादिगिरिप्रवेशदल्लि नूरानल्वत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

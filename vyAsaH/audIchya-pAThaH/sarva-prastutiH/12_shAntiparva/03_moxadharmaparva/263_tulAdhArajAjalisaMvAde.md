@@ -14,6 +14,11 @@ title_full = "263 जाजलिको तुलाधारका आत्म
 
 जाजलिको तुलाधारका आत्मयज्ञविषयक धर्मका उपदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तुलाधारनु जाजलिगॆ आत्मयज्ञद धर्मवन्नु उपदेशिसिदुदु (1-41).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "263 जाजलिको तुलाधारका आत्म
 "Tuladhara said, 'I shall now speak on the object of the means of sustenance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जाजलियु हेळिदनु: “तक्कडियन्नु हिडिदिरुव नीनु प्राणिगळिगॆ स्वर्गद द्वारवागिरुव वृत्तियन्नु मुंदुवरिसिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं प्रवर्तितो धर्मस्तुलां धारयता त्वया।  
@@ -55,6 +65,11 @@ _जाजलिने कहा—_ वणिक् महोदय! तुम 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वाणिज! आदरॆ कृषियिंदले अन्नवु हुट्टुत्तदॆ. अदे अन्नदिंद नीनू जीविसिरुवॆ. पशुगळु मत्तु औषधिगळिंद मनुष्यरु जीवन नडॆसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -87,6 +102,11 @@ _जाजलिने कहा—_ वणिक् महोदय! तुम 
 I am not, O Brahmana, an atheist. I do not blame Sacrifices. The man, however, is very rare that is truly conversant with Sacrifice. I bow to that Sacrifice which is ordained for Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदरिंदले यज्ञवू नडॆयुत्तदॆ. नीनु नास्तिक्यनंतॆ कूड मातनाडुत्तिद्दीयॆ. नीनु हेळिदंतॆ इवॆल्लवन्नू निल्लिसिबिट्टरॆ लोकवे उळियुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो यज्ञः प्रभवति नास्तिक्यमपि जल्पसि।  
@@ -117,6 +137,11 @@ I am not, O Brahmana, an atheist. I do not blame Sacrifices. The man, however, i
 I bow also to them that are conversant with that Sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तुलाधारनु हेळिदनु: “जाजले! ब्राह्मण! नानु निनगॆ हिंसारहित वृत्तिय कुरितु हेळुत्तेनॆ. नानु नास्तिकनल्ल. यज्ञवन्नू नानु निंदिसुवुदिल्ल. आदरॆ यज्ञवन्नु तिळिदवरु बहळ अपरूप.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वक्ष्यामि जाजले वृत्तिं नास्मि ब्राह्मण नास्तिकः।  
@@ -140,6 +165,11 @@ _तुलाधारने कहा—_ जाजले! मैं तुम�
 <details><summary>Ganguli</summary>
 
 Alas, the Brahmanas, having given up the Sacrifice that is ordained for them, have betaken themselves to the performance of Sacrifices that are for Kshatriyas. Many persons of faith, O regenerate one, that are covetous and fond of wealth, without having understood the true meaning of the declarations of the Srutis, and proclaiming things that are really false but that have the show of truth, have introduced many kinds of Sacrifices, saying, 'This should be given away in this Sacrifice. This other thing should be given away in this other Sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणर यज्ञक्कॆ नमस्कार. यज्ञवन्नु तिळिदुकॊंड जनरिगू नमस्कार. ईग ब्राह्मणरु तम्म यज्ञवन्नु तॊरॆदु क्षत्रियर यज्ञदल्लि निरतरागिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -167,6 +197,11 @@ Alas, the Brahmanas, having given up the Sacrifice that is ordained for them, ha
 The first of this is very laudable.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! वित्तक्कॆ लुब्धरागि नास्तिकरु वेदवादगळन्नु अर्थमाडिकॊळ्ळदे सत्यदंतॆ तोरुव मिथ्य यज्ञगळन्नु प्रचारमाडुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लुब्धैर्वित्तपरैर्ब्रह्मन् नास्तिकैः सम्प्रवर्तितम् ।  
@@ -190,6 +225,11 @@ The first of this is very laudable.'
 <details><summary>Ganguli</summary>
 
 The consequence, however, of all this, O Jajali, is that theft and many evil acts spring up. It should be known that only that sacrificial offering which was acquired by righteous means can gratify the gods. There are abundant indications in the scriptures that the worship of the deities may be accomplished with vows, with libations poured on the fire, with recitations or chanting of the Vedas, and with plants and herbs. From their religious acts unrighteous persons get wicked offspring.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जाजले! यज्ञगळल्लि इदन्नु कॊडबेकु; इष्टन्ने कॊडबेकु; दक्षिणॆयन्नु कॊडदिद्दरू अथवा अल्पदक्षिणॆगळन्नु कॊट्टरू अदु फलिसुवुदिल्ल ऎंदॆल्ल शास्त्रगळु हेळुत्तवॆ. हागॆये पुण्यकर्मगळ मूलक संग्रहिसिद हव्यगळिंदले देवतॆगळु तुष्टरागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -216,6 +256,11 @@ The consequence, however, of all this, O Jajali, is that theft and many evil act
 <details><summary>Ganguli</summary>
 
 From covetous men are born children that are covetous, and from those that are contented spring children that are contented. If the sacrificer and the priest suffer themselves to be moved by desire of fruit (in respect of the Sacrifices they perform or assist in), their children take the stain. If, on the other hand, they do not yield to desire of fruit, the children born to them become of the same kind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नमस्कार, हविस्सु, अध्ययन, अध्यापन मत्तु अन्न इवुगळिंदले देवतॆगळन्नु पूजिसलु साध्यवॆंदु शास्त्रगळल्लियू निदर्शितवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -249,6 +294,11 @@ From covetous men are born children that are covetous, and from those that are c
 From Sacrifices spring progeny like clear water from the firmament. The libations poured on the sacrificial fire rise up to the Sun. From the Sun springs rain. From rain springs food. From food are born living creatures. In former days, men righteously devoted to Sacrifices used to obtain therefrom the fruition of all their wishes. The earth yielded crops without tillage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इष्टापूर्तगळन्नु माडुव असाधुगळिगॆ विषम संतानवे हुट्टुत्तवॆ. लुब्धरिगॆ लुब्धरे हुट्टुत्तारॆ. समरिगॆ समरे हुट्टुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इष्टापूर्तादसाधूनां विगुणा जायते प्रजा ॥ ९ ॥
@@ -273,6 +323,11 @@ From Sacrifices spring progeny like clear water from the firmament. The libation
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यजमान मत्तु ऋत्विजरु हेगिरुत्तारो हागिनदे संतानवु अवरिगागुत्तदॆ. निर्मल आकाशदिंद हेगॆ निर्मल मळॆयु सुरियुवुदो हागॆ शुद्ध यज्ञदिंद शुद्ध संतानवु हुट्टुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -305,6 +360,11 @@ From Sacrifices spring progeny like clear water from the firmament. The libation
 <details><summary>Ganguli</summary>
 
 The blessing uttered by the Rishis produced herbs and plants.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! अग्नियल्लि हाकिद आहुतियु आदित्यनिगॆ होगि सेरुत्तदॆ. आदित्यनिंद मळॆयु हुट्टुत्तदॆ. मळॆयिंद अन्नवागुत्तदॆ. अन्नदिंद प्रजॆगळु हुट्टुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -341,6 +401,11 @@ The men of former times never performed Sacrifices from desire of fruits and nev
 That man who regards those acts obligatory which have been laid down in the Vedas and directed to be accomplished every day, who is penetrated with fear if he fails to accomplish them any day, who takes all the essentials of Sacrifice as identical with Brahma, and who never regards himself as the actor, is truly a Brahmana. If the acts of such a person become incomplete, or if their completion be obstructed by all unclean animals, even then those acts are, as heard by us, of superior efficacy. If, however, those acts are done from desire of fruit (and their completion be obstructed by such impediments), then expiation would become necessary.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदिनवरु धर्मनिष्ठरागिद्दु ऎल्ल कामनॆगळन्नू पडॆदुकॊळ्ळुत्तिद्दरु. कृषि माडदॆये भूमियु बॆळॆयन्नु कॊडुत्तित्तु. संकल्पमात्रदिंदले गिड-बळ्ळिगळु बॆळॆयुत्तिद्दवु. अवरु यज्ञगळिंद तमगागि याव फलगळन्नू निरीक्षिसुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात्‌ सुनिष्ठिताः पूर्वे सर्वान्‌ कामांश्च लेभिरे ॥ १२ ॥  
@@ -365,6 +430,11 @@ That man who regards those acts obligatory which have been laid down in the Veda
 <details><summary>Ganguli</summary>
 
 They who covet the acquisition of the highest object of life (viz., Emancipation), who are bereft of cupidity in respect of all kinds of worldly wealth, who discard all provision for the future, and who are freed from envy, betake themselves to practice of truth and self-restraint as their Sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तावु बयसिद फलवु यज्ञदिंद सिगुवुदो इल्लवो ऎंब संदेहदिंद यज्ञमाडुववरु असाधुगळागि, धूर्तरागि, लुब्धरागि मत्तु धनपिशाचिगळागि हुट्टुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -402,6 +472,11 @@ They who covet the acquisition of the highest object of life (viz., Emancipation
 They that are conversant with the distinction between body and soul, that are devoted to Yoga, and that meditate on the Pranava, always succeed in gratifying others. The universal Brahma (viz., Pranava), which is the soul of the deities, dwells in him who is conversant with Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! प्रमाणवागिरुवुदन्नु अप्रमाण माडि अशुभवन्नु माडुव नरनु तन्न अशुभ कर्मगळिंद पापकृतर लोकगळिगॆ होगुत्तानॆ. अंतह पापात्मनु सदैव अकृतप्रज्ञनागिये इरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स स्म पापकृतां लोकान् गच्छेदशुभकर्मणा।  
@@ -429,6 +504,13 @@ They that are conversant with the distinction between body and soul, that are de
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+माडबेकादुदन्नु कर्तव्य ऎंदू अदन्नु माडदिद्दरॆ भयवुंटागुवुदॆंदू तिळिदु, ऎल्लदरल्लियू ब्रह्मवे इरुवुदॆंदू मत्तु कर्तव्यवॆंदु कर्मगळन्नु माडिदरू  कर्तृत्वाभिमानवन्नु तॊरॆदिरुववने निजवाद ब्राह्मणनु[^bmr_12_255_255_1].
+
+[^bmr_12_255_255_1]: कर्तृत्वाभिमानवन्नू फलाभिसंधियन्नू बिट्टु ऎल्लवू ब्रह्ममयवॆंदु भाविसि ब्रह्मार्पणभावदिंद कर्मगळन्नु माडुववरु श्रेष्ठरु (भीष्म पर्व, भगवद्गीतापर्व, अध्याय 26, श्लोक 24: ब्रह्मार्पणं ब्रह्महविर्ब्रह्माग्नौ ब्रह्मणा हुतं।   ब्रह्मैव तेन गंतव्यं ब्रह्मकर्मसमाधिना।।)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्तव्यमिति कर्तव्यं वेत्ति वै ब्राह्मणो भयम् ॥ १६ ॥  
@@ -448,6 +530,11 @@ They that are conversant with the distinction between body and soul, that are de
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कर्मगळल्लि लोप-दोषगळुंटादरॆ अदु फलकॊडुवुदिल्लवॆंदू, गुणहीनागुवुदॆंदू मत्तु सर्वभूतगळिगू विपत्कारियागुवुदॆंदू केळिद्देवॆ. आदरॆ अदे कर्मवन्नु निष्कामभावदिंद माडिदरॆ अदु श्रेष्ठ कर्मवागुत्तदॆ. आदुदरिंद कर्तृवु यावागलू फलद विषयदल्लि संयमदिंदिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -469,6 +556,13 @@ They that are conversant with the distinction between body and soul, that are de
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदिन जनरु सत्ययज्ञ मत्तु दमयज्ञगळल्लि तॊडगिद्दु अलुब्धरू आत्मतृप्तरू आगिद्दरु. बॆळॆदवुगळन्नू त्यागिसुत्तिद्दरु. ऎल्लरू मात्सर्यरहितरागिद्दरु. [^bmr_12_255_255_2]
+
+[^bmr_12_255_255_2]: अर्थलुब्धार्थतृप्तयः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्ययज्ञा दमयज्ञा अर्थलुब्धार्थतृप्तयः ॥ १८ ॥  
@@ -488,6 +582,13 @@ They that are conversant with the distinction between body and soul, that are de
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+क्षेत्र-क्षेत्रज्ञद तत्त्ववन्नु तिळिदवरागिद्दरु. आत्मयज्ञपरायणरागिद्दरु. अमररन्नू तृप्तिपडिसुत्ता वेदगळल्लिन ब्रह्मविद्यॆयन्नु अध्ययनमाडुत्तिद्दरु. [^bmr_12_255_255_3]
+
+[^bmr_12_255_255_3]: कवेदमधीयंतस्तोषयंत्यपरानपि।   (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -516,6 +617,11 @@ When, therefore, such a man eats and is gratified, all the deities, O Jajali, be
 As one who is gratified with all kinds of taste feels no desire for any particular taste, after the same manner one who is gratified with knowledge hath everlasting gratification which to him is a source of perfect bliss. Those wise men who are the refuge of righteousness and whose delight is in righteousness, are persons that have certain knowledge of what is to be done and what should not be done. One possessed of such wisdom always regards all things in the universe to have sprung from his own Self. Some that are endued with knowledge, that strive to reach the other shore (of this ocean of life), and that are possessed of faith, succeed in attaining to the region of Brahman, which is productive of great blessings, highly sacred, and inhabited by righteous persons,--a region which is freed from sorrow, whence there is no return, and where there is no kind of agitation or pain. Such men do not covet heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जाजले! अखिल देवतॆगळू मत्तु सर्ववू ब्राह्मणनल्लि संश्रितवागिवॆ. आदुदरिंद ब्राह्मणनु तृप्तिहॊंदिदरॆ देवतॆगळू तृप्तरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अखिलं दैवतं सर्वं ब्रह्म ब्रह्मणि संश्रितम् ॥ २० ॥  
@@ -542,6 +648,11 @@ As one who is gratified with all kinds of taste feels no desire for any particul
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व रसगळिंदलू तृप्तनादवनु यावरसवन्नू प्रशंसिसुवुदिल्ल. हागॆये प्रज्ञानतृप्तनादवनु बेरॆ यावुदरिंदलू तृप्तियन्नु अपेक्षिसुवुदिल्ल. ज्ञान तृप्तियु सुखोदयवादुदु. नित्यतृप्तिकरवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा सर्वरसैस्तृप्तो नाभिनन्दति किंचन ॥ २१ ॥  
@@ -565,6 +676,13 @@ As one who is gratified with all kinds of taste feels no desire for any particul
 <details><summary>Ganguli</summary>
 
 They do not adore Brahma in costly sacrifices. They walk along the path of the righteous. The Sacrifices they perform are performed without injury to any creature. These men know trees and herbs and fruits and roots as the only sacrificial offerings. Covetous priests, for they are desirous of wealth, never officiate at the sacrifices of these (poor) men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मदल्लिये रमिसुववरिद्दारॆ. धर्मदल्लिये सुखवन्नु हॊंदुववरिद्दारॆ. अवरु ऎल्लवन्नू योचनॆमाडिये माडुत्तिरुत्तारॆ. आदरॆ धर्मक्किंतलू दॊड्डदाद व्यापकवाद परमात्मतत्त्वविरुवुदॆंदु प्राज्ञरु हेळुत्तारॆ. [^bmr_12_255_255_4]
+
+[^bmr_12_255_255_4]: धर्माधारा (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -593,6 +711,13 @@ They do not adore Brahma in costly sacrifices. They walk along the path of the r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संसारसागरवन्नु दाटलिच्छिसुव ज्ञान-विज्ञान संपन्नरु कॆलवरु अतीव पुण्यदायकवाद पुण्यजनरिंद कूडिरुव ब्रह्मलोकवन्नु हॊंदुत्तारॆ.
+
+अल्लिगॆ होगि शोकिसुवुदिल्ल, व्यथॆपडुवुदिल्ल मत्तु अल्लिंद च्युतरागुवुदिल्ल. अंतह सात्विकरु ब्रह्मपदवन्ने सेरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -631,6 +756,17 @@ They do not adore Brahma in costly sacrifices. They walk along the path of the r
 These regenerate men, although all their acts have been completed, still perform sacrifices from desire of doing good to all creatures and constituting their own selves as sacrificial offerings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु स्वर्गवन्नु बयसुवुदिल्ल. धनक्कागली यशस्सिगागली अवरु यज्ञमाडुवुदिल्ल. सत्पुरुषर नडतॆगळंतॆ नडॆयुत्ता यथाशक्ति अहिंसॆय यज्ञवन्नु माडुत्तारॆ. [^bmr_12_255_255_5]
+
+[^bmr_12_255_255_5]: यजंते चाविहिंसॆया।   (भारत दर्शन).
+
+वनस्पतिगळन्नु, औषधिगळन्नु मत्तु फल-मूलगळन्ने अवरु हविस्सुगळॆंदु भाविसुत्तारॆ. अंथह ऋत्विजरु लुब्ध धनार्थिगळिगॆ यज्ञमाडिसुवुदिल्ल. [^bmr_12_255_255_6]
+
+[^bmr_12_255_255_6]: फलार्थिनः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तु तद् ब्रह्मणः स्थानं प्राप्नुवन्तीह सात्त्विकाः।  
@@ -667,6 +803,13 @@ These regenerate men, although all their acts have been completed, still perform
 For this reason, grasping priests officiate at the Sacrifices of only those misguided persons who, without endeavouring to attain to Emancipation, seek for heaven. As regards those, however, that are really good, they always seek, by accomplishing their own duties, to cause others to ascend to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ज्ञानदिंद कर्ममाडुव द्विजरु लोकद जनरिगॆ हितवन्नुंटु माडुव अपेक्षॆयिंद तम्मन्ने यज्ञद उपकरणवन्नागि भाविसिकॊंडु मानसिक यज्ञवन्नु माडुत्तारॆ. [^bmr_12_255_255_7]
+
+[^bmr_12_255_255_7]: इदर नंतर भारत दर्शनदल्लि ई ऒंदु श्लोकार्धविदॆ: तस्मात्तानृत्विजो लुब्धा याजयंतशुभान्नरान्।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वमेव चार्थं कुर्वाणा यज्ञं चक्रुः पुनर्द्विजाः ॥ २७ ॥  
@@ -699,6 +842,11 @@ For this reason, grasping priests officiate at the Sacrifices of only those misg
 Looking at both these kinds of behaviour, O Jajali, I have (abstained from injuring any creature in the world and have) come to regard all creatures with an equal heart. Endued with wisdom, many foremost of Brahmanas perform Sacrifices (which with respect to their fruits are of two kinds, for some of them lead to Emancipation whence there is no return, and others lead to regions of bliss whence there is return). By performing those Sacrifices, they proceed, O great ascetic, along paths trodden by the gods. Of one class of Sacrificers (viz., they who sacrifice from desire of fruit) there is return (from the region which they reach).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जाजले! अवरु स्वधर्माचरणॆयिंदले प्रजॆगळिगॆ स्वर्गवन्नु हॊंदिसबल्लरु. इदरिंदागिये नन्न बुद्धियु सर्वत्र समभावदिंदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात्‌ तानृत्विजो लुब्धा याजयन्त्यशुभान्‌ नरान् ॥ २८ ॥  
@@ -723,6 +871,13 @@ Looking at both these kinds of behaviour, O Jajali, I have (abstained from injur
 <details><summary>Ganguli</summary>
 
 Of those, however, that are truly wise (viz., those who sacrifice without being urged thereto by desire of fruit), there is no return.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजर्षभ! महामुने! याव प्राज्ञरु सदा यज्ञगळन्नु याजिसुत्तारो अवरु देवयानद मार्गदल्लि होगुत्तारॆ. [^bmr_12_255_255_8]
+
+[^bmr_12_255_255_8]: यानि यज्ञेष्टिहेज्यंति सदा प्राज्ञा द्विजर्षभाः।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -752,6 +907,11 @@ Although both classes of sacrificers, O Jajali, proceed along the path trodden b
 In consequence of the success that attends the purposes formed in the mind of such men, bulls, without being forced thereto, willingly set their shoulders to the plough for assisting at tillage and to the yoke for dragging their cars, and kine pour forth milk from udders untouched by human hands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जाजले! कामनॆगळल्लि आसक्तनागिरुववनिगॆ हुट्टु-सावुगळिवॆ. ज्ञानियादवनिगॆ पुनरावृत्तियिल्ल. ऒंदु वेळॆ इब्बरू देवयानद मूलक होदरू ऒब्बनिगॆ पुनरावृत्तियू इन्नॊब्बनिगॆ अपुनावृत्तियू उंटागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आवृत्तिस्तस्य चैकस्य नास्त्यावृत्तिर्मनीषिणः ।  
@@ -775,6 +935,11 @@ In consequence of the success that attends the purposes formed in the mind of su
 <details><summary>Ganguli</summary>
 
 Creating sacrificial stakes (and other necessaries of Sacrifice) by simple flats of the will, they perform many kinds of Sacrifice well-completed with abundant presents. One who is of such a cleansed soul may slaughter a cow (as an offering in Sacrifice). They, therefore, that are not of that kind should perform Sacrifices with herbs and plants (and not animals). Since Renunciation hath such merit, it is for that reason that I have kept it before my eyes in speaking to thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संकल्पसिद्धियिरुव ज्ञानि महात्मरु मनस्सिनल्लि इच्छिसिदरॆ ऎत्तुगळु तावे गाडिय नॊगद ऎरडू कडॆ निंतु हग्गदिंद बिगिदुकॊंडु गाडियन्नु ऎळॆदुकॊंडु होगुत्तवॆ. हसुगळु करॆयदॆये हालन्नु सुरिसुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -808,6 +973,11 @@ Creating sacrificial stakes (and other necessaries of Sacrifice) by simple flats
 The gods know him for a Brahmana who has given up all desire of fruit, who hath no exertion in respect of worldly acts, who never bows down his head unto any one, who never utters the praises of others, and who is endued with strength though his acts have all been weakened.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संकल्पसिद्धरु मनस्सिनल्लिये यूपवन्नु स्थापिसि यथेच्छ दक्षिणॆगळन्नित्तु याग माडुत्तारॆ. अंथह भावितात्मरु मनस्सिन मूलकवे गवालंभनवन्नु माडबल्लरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयं यूपानुपादाय यजन्ते स्वाप्तदक्षिणैः।  
@@ -828,6 +998,11 @@ The gods know him for a Brahmana who has given up all desire of fruit, who hath 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! योगसिद्धियन्नु पडॆदवरु ओषधिगळिंद यज्ञवन्नु माडबल्लरु. आदरॆ इतररु इंतह मानसिक यज्ञवन्नु माडलाररु. कर्मफलवन्नु त्यागमाडुववर महिमॆयु इष्टु अद्भुतवागिदॆ. नानु त्यागधर्मवन्ने मनस्सिनल्लिट्टुकॊंडु निनगॆ हेळुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ओषधीभिस्तथा ब्रह्मन् यजेरंस्ते न तादृशाः।  
@@ -847,6 +1022,11 @@ The gods know him for a Brahmana who has given up all desire of fruit, who hath 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यार मनस्सिनल्लि याव विधद कामनॆगळू इल्लवो, फलद इच्छॆयॆंदु यारु कर्मगळन्नु आरंभिसुवुदिल्लवो, नमस्कार-हॊगळिकॆगळिंद यारु दूरवागिरुवनो, यार आत्मधर्मवु ऎंदू क्षीणिसुवुदिल्लवो, यारल्लि बंधनगळन्नुंटुमाडुव कर्मगळु क्षीणिसिरुववो अवनन्ने ब्राह्मणनॆंदु देवतॆगळु तिळियुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -876,6 +1056,11 @@ What, O Jajali, will be the end of him who doth not recite the Vedas, unto other
 "Jajali said, 'We had never before, O son of a trader, heard of these recondite doctrines of ascetics that perform only mental Sacrifices. These doctrines are exceedingly difficult of comprehension. It is for this reason that I ask thee (about them). The sages of olden days were not followers of those doctrines of Yoga. Hence, the sages that have succeeded them have not propounded them (for general acceptance). If thou sayest that only men of brutish minds fail to achieve sacrifices in the soil of the Soul, then, O son of a trader, by what acts would they succeed in accomplishing their happiness?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जाजले! अध्ययन-अध्यापगळन्नु माडदे, यज्ञमाडदे, ब्राह्मणरिगॆ दानमाडदे, केवल ग्राम्य वृत्तियल्लिये इरबेकॆन्नुववरु याव सद्गतियन्नु हॊंदबल्लरु? आदरॆ ऎल्ल कर्मगळन्नू निष्कामभावनॆयिंद परमात्मन प्रीत्यर्थवागि माडुववनु यज्ञद यथावत्ताद फलवन्नु हॊंदुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न श्रावयन् न च यजन् न ददद् ब्राह्मणेषु च।  
@@ -903,6 +1088,11 @@ What, O Jajali, will be the end of him who doth not recite the Vedas, unto other
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जाजलियु हेळिदनु: “वाणिज! नानु मुनिगळ तत्त्वगळ कुरितु केळुत्तिल्ल. अदन्नु अर्थमाडिकॊळ्ळुवुदू कष्ट. हिंदिनवरु ई विषयदल्लि हॆच्चु विचारमाडिरुवुदिल्ल. विचारमाडिद्दरू ई परतत्त्ववन्नु ऋषिगळु जगत्तिनल्लि स्थापिसलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -936,6 +1126,11 @@ Tell me this, O thou of great wisdom! Great is my faith in thy words.' [^g12_12_
 [^g12_12_263_3_n2]: Yasmin here is equivalent to Yadi, it being, as the commentator explains, Vibhaktipratirupakam avyayam. Eva is equivalent to Evam, meaning Twaduktaprakarena; atmatirtha means atmaiva tirtham or Yajnabhumistatra. Prapnuyat in the second line stands for prapnuyuh. The use of the singular for the plural is arsha.
 
 "Tuladhara said, 'Sometimes sacrifices performed by some persons do not become sacrifices (in consequence of the absence of faith of those that perform them). These men, it should be said, are not worthy of performing any sacrifice (internal or external). As regards the faithful, however, only one thing, viz., the cow, is fit for upholding all sacrifices by means of full libations of clarified butter, milk, and curds, the hair at end of her tail, her horns, and her hoofs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञ! वाणिज! पशुसमान अज्ञानिगळु देहवॆंब पुण्य भूमियल्लि आत्मयज्ञवन्नु माडलाररु. अंथवरु याव इतर कर्मगळिंद मोक्षसुखवन्नु हॊंदुत्तारॆ? इदर कुरितु ननगॆ हेळु. निन्न मेलॆ ननगॆ अधिक श्रद्धॆयुंटागिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -972,6 +1167,11 @@ Tell me this, O thou of great wisdom! Great is my faith in thy words.' [^g12_12_
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तुलाधारनु हेळिदनु: “दांभिकरु माडुव यज्ञवु अश्रद्धॆये मॊदलाद दोषगळिंदागि “यज्ञ” ऎंदु ऎनिसिकॊळ्ळुवुदे इल्ल. अंथवरु मानसिक यज्ञवन्नु माडलू अर्हरल्ल. क्रियात्मक यज्ञवन्नु माडलू योग्यरल्ल. श्रद्धॆयिद्दवनु तुप्प, हालु, मॊसरु मत्तु विशेषवागि पूर्णाहुति इवुगळिंदले यज्ञगळन्नु माडुत्तानॆ. इष्टु माडुवुदक्कू साध्यविल्लदवनु गोपुच्छदिंद पितृतर्पणादिगळन्नू, गोशृंगदिंद देवताभिषेकवन्नू माडि, हसुविन कालिन धूळन्नु तलॆयल्लि धरिसि गोवन्नु स्पर्शिसि यज्ञवन्नु पूर्णगॊळिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत यज्ञा उतायज्ञा मखं नार्हन्ति ते क्वचित् ॥ ३९ ॥  
@@ -1006,6 +1206,13 @@ _तुलाधारने कहा—_ ब्रह्मन्! जिन �
 (The Vedas declare that sacrifices cannot be performed by an unmarried man). In performing sacrifices, however, according to the mode I have pointed out (viz., by abstaining from slaughter of animals and dedicating only clarified butter, etc.), one may make Faith one's wedded wife, for dedicating such (innocent) offerings to the deities. By duly reverencing such sacrifices, one is sure to attain to Brahma. To the exclusion of all animals (which are certainly unclean as offering in sacrifices), the rice-ball is a worthy offering in sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे विधियिंद पत्नियन्नू नियोजिसिकॊळ्ळबेकु. पुरोडाशवे ऎल्ल पशुगळ मेध्यक्किंतलू हॆच्चिन हविस्सॆंदु हेळल्पट्टिदॆ. [^bmr_12_255_255_9]
+
+[^bmr_12_255_255_9]: भारतदर्शनदल्लि इदर नंतर ई ऒंदु श्लोकार्धविदॆ: इष्टं तु दैवतं कृत्वा यथा यज्ञमवाप्नुयात्।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पत्नीं चानेन विधिना प्रकरोति नियोजयन्।  
@@ -1035,6 +1242,11 @@ _तुलाधारने कहा—_ ब्रह्मन्! जिन �
 <details><summary>Ganguli</summary>
 
 All rivers are as sacred as the Saraswati, and all mountains are sacred.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वनदिगळू सरस्वती नदिय रूपगळे आगिवॆ. ऎल्ल पर्वतगळू पुण्य प्रदेशगळे आगिवॆ. जाजले! ई शरीरवे ऒंदु पुण्यतीर्थवागिदॆ. तीर्थार्थियागि देशाटनॆ माडबेकागिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1075,6 +1287,11 @@ O Jajali, the Soul is itself a Tirtha. Do not wander about on the earth for visi
 [^g12_12_263_4_n3]: The soul is itself a tirtha. A tirtha, of course, is a spot containing sacred water. One should seek the acquisition of merit in the soul instead of going to places called sacred and lying in different parts of the earth. 'According to his own ability' means 'according to the best of his power.' If one can perform a sacrifice with clarified butter, one should not do it with the dust of a cow's hoofs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जाजले! ई तरहद धर्मगळन्नु आचरिसि सुलभ सलकरणगळिंदले धर्माचरणॆयन्नु माडि शुभप्रद लोकगळन्नु हॊंदुत्तारॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जाजले तीर्थमात्मैव मा स्म देशातिथिर्भव।  
@@ -1106,6 +1323,11 @@ O Jajali, the Soul is itself a Tirtha. Do not wander about on the earth for visi
 "Bhishma continued, 'These are the duties, O Yudhishthira, which Tuladhara applauded,--duties that are consistent with reason, and that are always observed by those that are good and wise.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ई रीतिय हिंसारहितवाद युक्तियुक्तवाद मत्तु श्रेष्ठ पुरुषरु आचरिसुव धर्मवन्ने वैश्य तुलाधारनु सदा प्रशंसिसुत्तिद्दनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतानीदृशकान् धर्मांस्तुलाधारः प्रशंसति ॥ ४४ ॥  
@@ -1115,6 +1337,11 @@ O Jajali, the Soul is itself a Tirtha. Do not wander about on the earth for visi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _भीष्मजी कहते हैं—_ युधिष्ठिर! इस प्रकार हिंसारहित, युक्तिसंगत तथा श्रेष्ठ पुरुषोंद्वारा सेवित धर्मोंकी ही तुलाधार वैश्यने सदा प्रशंसा की थी॥४४-४५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि तुलाभारजाजलिसंवाद ऎन्नुव इन्नूराऐवत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

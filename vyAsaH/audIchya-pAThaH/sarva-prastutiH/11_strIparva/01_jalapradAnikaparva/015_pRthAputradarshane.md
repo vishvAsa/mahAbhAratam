@@ -14,6 +14,16 @@ title_full = "015 भीमसेनका गान्धारीको अप
 
 भीमसेनका गान्धारीको अपनी सफाई देते हुए उनसे क्षमा माँगना, युधिष्ठिरका अपना अपराध स्वीकार करना, गान्धारीके दृष्टिपातसे युधिष्ठिरके पैरोंके नखोंका काला पड़ जाना, अर्जुनका भयभीत होकर श्रीकृष्णके पीछे छिप जाना, पाण्डवोंका अपनी मातासे मिलना, द्रौपदीका विलाप, कुन्तीका आश्वासन तथा गान्धारीका उन दोनोंको धीरज बँधाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तनगॆ नमस्करिसलु बागिद्द युधिष्ठिरन अंगुष्ठगळन्नु तन्न कण्पट्टिय संधियिंद गांधारियु नोडलु अवन अंगुष्ठगळु विकाररूपवन्नु ताळिदुदु (1-8). कुंतियु तन्न मक्कळु मत्तु द्रौपदियन्नु संदर्शिसि रोदिसि, अवरन्नु संतविसिदुदु (9-14). गांधारियू द्रौपदियन्नु संतविसिदुदु (15-20).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीमसेन-गांधारी संवाद (1-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +42,11 @@ title_full = "015 भीमसेनका गान्धारीको अप
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "Hearing these words of Gandhari, Bhimasena, looking like one in fright, said these words for soothing her, ‘Be the act righteous or unrighteous, it was done by me through fear and for the object of protecting my own self.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवळ आ मातन्नु केळिद भीमसेननु भयगॊंडु गांधारिगॆ ई अनुनय मातुगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नन्न प्राणगळन्नु उळिसिकॊळ्ळलोसुग, भयदिंद नानु अल्लि अधर्मद अथवा धर्मद आ कृत्यवन्नु माडिदॆ. नन्नन्नु नीनु क्षमिसबेकु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मो यदि वा धर्मस्त्रासात् तत्र मया कृतः।  
@@ -82,6 +102,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 It behoveth thee therefore, to forgive me now.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मपूर्वकवागि निन्न मगनॊंदिगॆ युद्धमाडलु महाबलशालिगू शक्यवागिरलिल्ल. आदुदरिंदले नानु धर्मक्कॆ विपरीतवागि नडॆदुकॊंडॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -136,6 +161,11 @@ It behoveth thee therefore, to forgive me now.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सैन्यगळल्लि उळिदुकॊंडिरुव आ ऒब्बने वीर्यवाननु गदायुद्धदल्लि नन्नन्नु संहरिसि राज्यवन्नु अपहरिसबहुदु ऎंदु नानु हागॆ माडिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैन्यस्यैकोऽवशिष्टोऽयं गदायुद्धेन वीर्यवान् ।  
@@ -159,6 +189,11 @@ It behoveth thee therefore, to forgive me now.
 <details><summary>Ganguli</summary>
 
 Thy mighty son was incapable of being slain by anybody in a fair and righteous battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+एकवस्त्रवन्नु धरिसिद्द रजस्वलॆ राजपुत्री पांचालियन्नु काडिदाग निन्न मगनिगॆ नानु हेळिदुदॆल्लवू निनगॆ तिळिदे इदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -185,6 +220,11 @@ Thy mighty son was incapable of being slain by anybody in a fair and righteous b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननन्नु इल्लवागिसदे सागरगळॊंदिगॆ ई भूमियन्नु भोगिसलु नावु शक्यरागिरलिल्ल. आदुदरिंद नानु हागॆ माडिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +256,11 @@ Thy mighty son was incapable of being slain by anybody in a fair and righteous b
 It was for this that I did what was unfair.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सभामध्यदल्लि द्रौपदिगॆ तन्न ऎडतॊडॆयन्नु तोरिसि निन्न मगनू कूड नम्मॊडनॆ अप्रियवागि नडॆदुकॊंडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथाप्यप्रियमस्माकं पुत्रस्ते समुपाचरत् ।  
@@ -235,6 +280,11 @@ It was for this that I did what was unfair.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अम्मा! आगले दुराचारनाद निन्न मगनन्नु नावु संहरिसबेकागित्तु. आदरॆ धर्मराजन आज्ञॆयंतॆ नियमक्कॆ कट्टुबिद्दु सुम्मने कुळितिद्दॆवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +312,11 @@ It was for this that I did what was unfair.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राणी! निन्न मगने ई वैरवन्नु उरिसि बॆळॆसिदनु. वनदल्लियू नित्यवू महा कष्टगळन्नु अनुभविसुवंतॆ माडिदनु. आदुदरिंदले नानु हीगॆ माडिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैरमुद्दीपितं राज्ञि पुत्रेण तव तन्महत्।  
@@ -285,6 +340,11 @@ It was for this that I did what was unfair.
 <details><summary>Ganguli</summary>
 
 Duryodhana himself had formerly vanquished Yudhishthira unrighteously. He used always to behave guilefully towards us. It was for this that I had recourse to an unfair act. Thy son was then the sole unslain warrior on his side. In order that that valiant prince might not slay me in the mace-encounter and once more deprive us of our kingdom, I acted in that way. Thou knowest all that thy son had said unto the princess of Pancala while the latter, in her season, was clad in a single piece of raiment. Without having disposed of Suyodhana it was impossible for us to rule peacefully the whole earth with her seas. It was for this that I acted in that way. Thy son inflicted many wrongs on us. In the midst of the assembly he had shown his left thigh unto Draupadi. For that wicked behaviour, thy son deserved to be slain by us even then. At the command, however, of king Yudhishthira the just, we suffered ourselves to be restrained by the compact that had been made. By this means, O queen, thy son provoked deadly hostilities with us. Great were our sufferings in the forest (whither we were driven by thy son). Remembering all this, I acted in that way. Having slain Duryodhana in battle, we have reached the end of our hostilities. Yudhishthira has got back his kingdom, and we also have been freed from wrath.’ Hearing these words of Bhima, Gandhari said, ‘Since thou praisest my son thus (for his skill in battle), he did not deserve such a death.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि दुर्योधननन्नु संहरिसि नावु वैरवन्नु दाटिद्देवॆ. युधिष्ठिरनु राज्यवन्नु पडॆदु नम्म कोपवू हॊरटुहोगिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -317,6 +377,11 @@ Duryodhana himself had formerly vanquished Yudhishthira unrighteously. He used a
 He, however, did all that thou tellest me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गांधारियु हेळिदळु: “नन्न मगनन्नु नीनु प्रशंसिसुत्तिरुवॆयादुदरिंद अवन वधॆये नडॆयलिल्लवॆंदु तिळियुत्तेनॆ. नन्नल्लि हेळिदंतॆ नीनु अवॆल्लवन्नू माडिद्दीयॆ हौदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तस्यैष वधस्तात यत् प्रशंससि मे सुतम्।  
@@ -342,6 +407,13 @@ _गान्धारी बोलीं—_  तात! तुम मेरे
 <details><summary>Ganguli</summary>
 
 When Vrishasena, however, had deprived Nakula of his steeds, O Bharata, thou quaffedst in battle the blood from Duhshasana’s body! Such an act is cruel and is censured by the good. It suits only a person that is most disrespectable. It was a wicked act, O Vrikodara, that was then accomplished by thee! It was undeserving of thee.’ Bhima replied, saying, ‘It is improper to quaff the blood of even a stranger, what then need be said about quaffing the blood of one’s own self? One’s brother, again, is like one’s own self. There is no difference between them. The blood, however, (that I am regarded to have quaffed) did not, O mother, pass down my lips and teeth. Karna knew this well. My hands only were smeared with (Duhshasana’s) blood.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! वृषसेननु नकुलन कुदुरॆगळन्नु संहरिसलु रणदल्लि नीनु दुःशासनन शरीरद रक्तवन्नु कुडिदॆयल्लवे?
+
+सत्पुरुषरिंद निंदनीयवू, घोरवू, अनार्यरु माडुवंथहुदू आद आ क्रूर कर्मवन्नु नीनु माडिद्दीयॆ. वृकोदर! अदु निनगॆ हेगॆ युक्तवादुदु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -371,6 +443,11 @@ When Vrishasena, however, had deprived Nakula of his steeds, O Bharata, thou qua
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीमसेननु हेळिदनु: “बेरॆयवरिंद सुरियुत्तिरुव रक्तवन्ने कुडियबारदॆंदिरुवाग नन्नदे रक्तवन्नु नानेकॆ कुडियुत्तेनॆ? नन्नंतॆये नन्न सहोदर दुःशासन कूड. नम्मिब्बरल्लि व्यत्यासवे इरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यस्यापि न पातव्यं रुधिरं किं पुनः स्वकम्।  
@@ -390,6 +467,11 @@ _भीमसेन बोले—_ माताजी! दूसरेका �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अम्मा! अवन रक्तवु नन्न तुटि मत्तु हल्लुगळन्नु दाटि ऒळगॆ होगले इल्ल. शोकिसबेड! इदक्कॆ सूर्यपुत्र यमने साक्षि! नन्नॆरडु कैगळू रक्तदिंद तोय्दुहोगिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -427,6 +509,11 @@ _भीमसेन बोले—_ माताजी! दूसरेका �
 Seeing Nakula deprived of his steeds by Vrishasena in battle, I caused the rejoicing (Kaurava) brothers to be filled with dread.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि वृषसेननिंद नकुलन कुदुरॆगळु हतवादुदन्नु कंडु संप्रहृष्टराद सहोदररु नन्नल्लि भयवन्नुंटुमाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हताश्वं नकुलं दृष्ट्वा वृषसेनेन संयुगे।  
@@ -457,6 +544,11 @@ Seeing Nakula deprived of his steeds by Vrishasena in battle, I caused the rejoi
 When after the match at dice the tresses of Draupadi were seized, I uttered certain words in rage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्यूतवाडुवाग द्रौपदिय केशगळन्नु हिडिदु ऎळॆदुतरुवाग नानु क्रोधदिंद आडिद मातु नन्न हृदयदल्लि तिरुगुत्तले इत्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केशपक्षपरामर्शे द्रौपद्या द्यूतकारिते ।  
@@ -480,6 +572,11 @@ When after the match at dice the tresses of Draupadi were seized, I uttered cert
 <details><summary>Ganguli</summary>
 
 Those words are still in my remembrance, I would, for all years to come, have been regarded to have swerved from the duties of a Kshatriya if I had left that vow unaccomplished. It was for this, O queen, that I did that act.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राणी! आ प्रतिज्ञॆयन्नु पूरैसदिद्दरॆ शाश्वतवागि क्षत्रधर्मदिंद च्युतनागुवॆनॆंब भयदिंद नानु हागॆ माडिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -508,6 +605,11 @@ Those words are still in my remembrance, I would, for all years to come, have be
 It behoveth thee not, O Gandhari, to impute any fault to me. Without having restrained thy sons in former days, doth it behove thee to impute any fault to our innocent selves?’
 
 "Gandhari said, ‘Unvanquished by anyone, thou hast slain a hundred sons of this old man. Oh, why didst thou not spare, O child, even one son of this old couple deprived of kingdom, one whose offences were lighter? Why didst thou not leave even one crutch for this blind couple?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गांधारी! नमगॆ अपकारवन्नॆसगिद पुत्ररन्नु मॊदले नियंत्रिसिट्टुकॊळ्ळदे ईग नन्नन्नु दोषितनॆंदु परिशंकिसुवुदु सरियल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -542,6 +644,11 @@ It behoveth thee not, O Gandhari, to impute any fault to me. Without having rest
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गांधारियु हेळिदळु: “ई वृद्धर नूरु मक्कळन्नू संहरिसि अपराजितनागिरुव नीनु अल्प अपराधमाडिद्द ऒब्बनन्नादरू एकॆ उळिसलिल्ल?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -579,6 +686,11 @@ _गान्धारी बोलीं—_ बेटा! तुम अपर�
 O child, although thou livest unharmed, having slain all my children, yet no grief would have been mine if thou hadst adopted the path of righteousness (in slaying them).’"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगने! राज्यवन्नु कळॆदुकॊंड ई वृद्धरिगॆ ऒंदु संतानवू इल्लवागिदॆ. ई अंधरिब्बरिगॆ ऊरुगोलागिरलु ऒब्बनन्नादरू नीनु एकॆ जीवसहित बिडलिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संतानमावयोस्तात वृद्धयोर्हृतराज्ययोः ।  
@@ -603,6 +715,11 @@ O child, although thou livest unharmed, having slain all my children, yet no gri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मगने! पुत्ररन्नु कॊल्लुवाग नीनु धर्मवन्नाचरिसि ऒब्बनन्नादरू उळिसिद्दरॆ ननगॆ इष्टॊंदु दुःखवागुत्तिरलिल्ल!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -632,6 +749,11 @@ O child, although thou livest unharmed, having slain all my children, yet no gri
 <details><summary>Ganguli</summary>
 
 Vaishampayana continued, "Having said these words, Gandhari, filled with wrath at the slaughter of all her sons and grandsons, enquired after Yudhishthira, saying, ‘Where is the king?’ After she had said these words king Yudhishthira, trembling and with joined hands, approached her and said these soft words unto her, ‘Here is Yudhishthira, O goddess, that cruel slayer of thy sons! I deserve thy curses, for I am the cause of this universal destruction. Oh, curse me! I have no longer any need for life, for kingdom, for wealth! Having caused such friends to be slain, I have proved myself to be a great fool and a hater of friends.’ Unto Yudhishthira who spoke such words, who was overcome with fear, and who stood in her presence, Gandhari, drawing long sighs, said nothing.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ हेळि मक्कळु-मॊम्मक्कळ वधॆयिंद पीडितळागिद्द गांधारियु क्रोधदिंद “आ राजनॆल्लि?” ऎंदु युधिष्ठिरनन्नु केळिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -667,6 +789,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Conversant with the rules of righteousness, the Kuru queen, possessed of great foresight, directed her eyes, from within the folds of the cloth that covered them, to the tip of Yudhishthira’s toe, as the prince, with body bent forwards, was about to fall down at her feet.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र युधिष्ठिरनु कैमुगिदु नडुगुत्ता अवळ बळिहोगि ई मधुर मातन्नाडिदनु:
+
+“देवी! निन्न पुत्ररन्नु वधिसिद महाक्रूरि युधिष्ठिरनु नानु. पृथ्विय विनाशक्कॆ कारणनागिरुव नानु शापार्हनागिद्देनॆ. नन्नन्नु शपिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमभ्यगच्छद् राजेन्द्रो वेपमानः कृताञ्जलिः।  
@@ -688,6 +817,11 @@ Conversant with the rules of righteousness, the Kuru queen, possessed of great f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुहृदरिगॆ द्रोहवन्नॆसगि अंथह सुहृदरन्नु संहरिसिद ई मूढनिगॆ जीवदल्लागली, राज्यदल्लागली अथवा धनदल्लागली आगबेकादुदेनू इल्ल!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -714,6 +848,11 @@ Conversant with the rules of righteousness, the Kuru queen, possessed of great f
 At this, the king, whose nails had before this been all very beautiful, came to have a sore nail on his toe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हत्तिरदल्लिये भीतनागि निंतिद्द आ अनिंदितनिगॆ सुदीर्घवागि निट्टुसिरु बिडुत्तिद्द गांधारियु एनन्नू हेळलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमेवंवादिनं भीतं संनिकर्षगतं तदा।  
@@ -735,6 +874,11 @@ At this, the king, whose nails had before this been all very beautiful, came to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृपति युधिष्ठिरनु देहवन्नु बग्गिसि अवळ पादगळल्लि बीळुवुदरल्लिद्दाग धर्मज्ञा धर्मदर्शिनी देवी गांधरियु तन्न कण्णिगॆ कट्टिद्द पट्टिय संधियिंद अवन बॆरळ तुदिगळन्नु नोडिदळु. कूडले आ नृपन सुंदर उगुरुगळ बॆरळुगळु विकाररूपवन्नु ताळिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -771,6 +915,11 @@ Beholding this, Arjuna moved away to the rear of Vasudeva. and the other sons of
 "Draupadi said, ‘O venerable dame, where have all your grandsons, with Abhimanyu among them, gone?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु नोडि अर्जुननु वासुदेवन हिंदॆ अडगिकॊंडनु. भारत! अवरॆल्लरू कूड हीगॆ अल्लिंदिल्लिगॆ ओडाडतॊडगिदरु. आग गांधारियु क्रोधवन्नु तॊरॆदु तायियंतॆ अवरन्नु संतविसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्टवा चार्जुनोऽगच्छद् वासुदेवस्य पृष्ठतः।  
@@ -805,6 +954,11 @@ Beholding this, Arjuna moved away to the rear of Vasudeva. and the other sons of
 Beholding thee in such distress, why are they delaying in making their appearance before thee?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळिंद अनुज्ञॆयन्नु पडॆदु आ विशालवक्षरु ऒट्टिगे वीरमातॆ तायि पृथॆय बळि होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तया ते समनुज्ञाता मातरं वीरमातरम् ॥ ३२ ॥  
@@ -831,6 +985,11 @@ Beholding thee in such distress, why are they delaying in making their appearanc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बहळ कालद नंतर तन्न पुत्ररन्नु कंडु कुंतीदेवियु सॆरगिनिंद मुखवन्नु मुच्चि पुत्ररॊंदिगॆ कण्णीरु सुरिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिरस्य दृष्ट्वा पुत्रान् सा पुत्राधिभिरभिप्लुता ॥ ३३ ॥  
@@ -854,6 +1013,11 @@ Beholding thee in such distress, why are they delaying in making their appearanc
 <details><summary>Ganguli</summary>
 
 Deprived as I am of my children, what need have I of kingdom?’
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर कण्णीरन्नु ऒरॆसिकॊंडु पृथॆयु शस्त्रप्रहारगळिंद गायगॊंडिद्द तन्न पुत्ररन्नु नोडिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -882,6 +1046,11 @@ Deprived as I am of my children, what need have I of kingdom?’
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒब्बॊब्बरन्नागि अवळु तन्न मक्कळन्नु पुनः पुनः मैदडविदळु. अनंतर मक्कळन्नु कळॆदुकॊंडु दुःखार्तळागि रोदिसुत्ता नॆलद बेलॆ बिद्दिद्द पांचाली द्रौपदियन्नु नोडि शोकिसिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -923,6 +1092,11 @@ Deprived as I am of my children, what need have I of kingdom?’
 Raising the grief-stricken princess of Pancala who was weeping thus, Pritha began to comfort that lady of large eyes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “आर्ये! सौभद्र अभिमन्यु सहितरागि निन्न मॊम्मक्कळॆल्ला ऎल्लि होदरु? बहळ काल नोडदिद्द तपस्विनी निन्नन्नु नोडलु अवरु एकॆ बंदिल्ल? मक्कळन्नु कळॆदुकॊंड ननगॆ ई राज्यदिंद एनागबेकागिदॆ?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्ये पौत्राः क्व ते सर्वे सौभद्रसहिता गताः।  
@@ -955,6 +1129,13 @@ _द्रौपदी बोली—_ आर्ये! अभिमन्य�
 <details><summary>Ganguli</summary>
 
 Then Kunti, accompanied by the princess of Pancala and followed by her sons, proceeded towards the grief-afflicted Gandhari herself in greater affliction still. Beholding that illustrious lady with her daughter-in-law, Gandhari addressed her, saying, ‘Do not, O daughter, grieve so. Behold, I too am as much stricken with grief as thou. I think this universal destruction has been brought about by the irresistible course of Time.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “विशाललोचनॆ कुंतियु शोककर्शितळागि रोदिसुत्तिरुव याज्ञसेनॆयन्नु मेलक्कॆत्ति समाधानगॊळिसतॊडगिदळु.
+
+अवळन्नू तन्न पुत्ररन्नू जॊतॆयल्लि करॆदुकॊंडु पृथॆयु तनगिंतलू आर्तळागिद्द मातॆ गांधारिय बळि होदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1003,6 +1184,15 @@ Inevitable as it was, this dreadful slaughter has not been due to the voluntary 
 Here ends the Jalapradanika-parva in the Stri-parva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यशस्विनी कुंतियॊडनिद्द सॊसॆगॆ गांधारियु हेळिदळु: “पुत्री! हीगॆ शोकार्तळागबेड! दुःखितळागिरुव नन्नन्नू नोडु!
+
+ई लोकविनाशवु कालचक्रदिंद प्रचोदितवादुदॆंतु ननगन्निसुत्तदॆ. अवश्यवागि आगबेगागिद्दुदु आगिहोयितु. स्वाभाविकवागिये इदु रोमहर्षणवादुदु.
+
+कृष्णनु शांतिगागि बंदाग महामति विदुरनु याव महा मातुगळन्नाडिद्दनो अदरंतॆये आगिहोयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामुवाचाथ गान्धारी सह वध्वा यशस्विनीम् ॥ ४० ॥  
@@ -1040,6 +1230,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदक्कॆ परिहारवे इल्लवो, अदरल्लू विशेषवागि यावुदु आगि मुगिदु होगिदॆयो अदर कुरितु शोकिसबेड! संग्रामदल्लि निधनहॊंदिदवर सलुवागि नीनु शोकिसबेकागिल्ल.
+
+निन्नंतॆ नानू कूड. यारु यारन्नु समाधानगॊळिसबल्लरु? नन्न अपराधदिंदले ई उच्छ कुलवु नाशवायितु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्नपरिहार्येऽर्थे व्यतीते च विशेषतः ॥ ४३ ॥  
@@ -1051,6 +1248,16 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘जब यह विनाश किसी तरह टल नहीं सकता था, विशेषतः जब सब कुछ होकर समाप्त हो गया, तो अब तुम्हें शोक नहीं करना चाहिये। वे सभी वीर संग्राममें मारे गये हैं, अतः शोक करनेके योग्य नहीं हैं। आज जैसी मैं हूँ, वैसी ही तुम भी हो। हम दोनोंको कौन धीरज बँधायेगा? मेरे ही अपराधसे इस श्रेष्ठ कुलका संहार हुआ है’॥४३-४४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि स्त्रीपर्वदल्लि पृथापुत्रदर्शन ऎन्नुव हदिनैदने अध्यायवु.
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि स्त्रीपर्वदल्लि गांधारीसांत्वन ऎन्नुव हदिनाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

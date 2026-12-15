@@ -14,6 +14,11 @@ title_full = "078 सुभद्राका विलाप और श्र�
 
 सुभद्राका विलाप और श्रीकृष्णका सबको आश्वासन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सुभद्रॆय विलाप (1-33). कृष्णनु तंगियन्नु पुनः संतविसिदुदु (34-40).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "078 सुभद्राका विलाप और श्र�
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Hearing these words of the high-souled Kesava, Subhadra, afflicted with grief on account of the death of her son, began to indulge in these piteous lamentations: 'Oh, son of my wretched self, O thou that wast in prowess equal to thy father, O child, how couldst thou perish, going to battle!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “महात्म केशवन ई मातन्नु केळिद सुभद्रॆयु पुत्रशोकार्तळागि, बहळ दुःखितळागि विलपिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“हा पुत्र! मंदभाग्यळाद नन्नल्लि हुट्टि तंदॆय समनाद पराक्रमवन्नु पडॆदु नीनु हेगॆ ताने युद्धदल्लि निधनहॊंदिदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -90,6 +105,11 @@ _संजय कहते हैं—_ राजन्! महात्मा 
 Alas, how doth that face of thine which resembleth the blue lotus and is graced with beautiful teeth and excellent eyes, now seem, now that, O child, it is covered with battle's dust! Without doubt, thee so brave and unreturning, thee fallen on the field, with beautiful head and neck and arms, with broad chest, low belly, thy limbs decked with ornaments, thee that art endued with beautiful eyes, thee that art mangled with weapon wounds, thee all creatures are, without doubt, beholding as the rising moon!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कन्नैदिलॆयंतॆ श्यामवर्णद, सुंदर हल्लिन, सुंदर कण्णुगळ निन्न मुखवु रण धूळिनिंद आच्छादितवागि हेगॆ काणुत्तिदॆयो!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथमिन्दीवरश्यामं सुदंष्ट्रं चारुलोचनम् ।  
@@ -117,6 +137,11 @@ Alas, how doth that face of thine which resembleth the blue lotus and is graced 
 Alas, thou whose bed used to be overlaid with the whitest and costliest sheets, alas, deserving as thou art of every luxury, how dost thou sleep today on the bare earth, thy body pierced with arrows?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदिंद हिम्मॆट्टद, सुंदर शिरस्सिनिंदलू, कंबुकंठदिंदलू, नीळ बाहुगळिंदलू, उन्नत हॆगलुगळिंदलू, विस्तार ऎदॆयिंदलू, आळ हॊट्टॆयिंदलू, सुंदर दष्टपुष्ट सर्वांगगळिंदलू, सुंदर कण्णुगळिंदलू कूडि उदयिसुत्तिरुव चंद्रनंतॆ काणुत्तिद्द शूरनाद नीनु शस्त्रगळिंद गायगॊंडु बिद्दुरुवुदन्नु भूतगळु नोडुत्तिवॆये?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नूनं शूरं निपतितं त्वां पश्यन्त्यनिवर्तिनम्।  
@@ -138,6 +163,11 @@ Alas, thou whose bed used to be overlaid with the whitest and costliest sheets, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ रत्नगंबळिगळिंद अच्छादित शयनदल्लि मलगुत्तिद्द नीनु सुखोचित ऎळॆय वयस्सिनल्लि हेगॆ ताने इंदु भूमियल्लि मलगिरुवॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -162,6 +192,11 @@ Alas, thou whose bed used to be overlaid with the whitest and costliest sheets, 
 <details><summary>Ganguli</summary>
 
 That hero of mighty arms who used of old to be waited upon by the foremost of beautiful women, alas, how can he, fallen on the field of battle, pass his time now in the company of jackals!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाभुज! वीर! हिंदॆ श्रेष्ठ स्त्रीयरिंद सेवॆमाडिसिकॊळ्ळुत्तिद्द नीनु इंदु नरिगळ मध्यॆ रणदल्लि बिद्दु हेगॆ तानॆ सेवॆगळन्नु पडॆयुत्तिद्दीयॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -189,6 +224,11 @@ That hero of mighty arms who used of old to be waited upon by the foremost of be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ संतोषदिंद सूत-मागद-बंधिगळिंद स्तुतिसल्पडुत्तिद्द नीनु इंदु क्रव्यादगणगळ घोर किरुचाटगळ उपासनॆयल्लिद्दीयॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -221,6 +261,11 @@ That hero of mighty arms who used of old to be waited upon by the foremost of be
 He who of old was praised with hymns by singers and bards and panegyrists, alas, he is today greeted by fierce and yelling cannibals and beasts of prey.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरन्नु, वृष्णिवीररन्नु मत्तु वीर पांचालरन्नु नाथरन्नागि पडॆदिद्द नीनु अनाथनंतॆ यारिंद हतनादॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवेषु च नाथेषु वृष्णिवीरेषु वा विभो।  
@@ -248,6 +293,11 @@ By whom, alas, hast thou been helplessly slain when thou hadst the Pandavas, O l
 Oh son, O sinless one, I am not yet gratified with looking at thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! मगने! निन्नन्नु नोडि तृप्तळागद मंदभाग्यळाद नानु इंदु निजवागियू यमलोकक्कॆ होगुववळिद्देनॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतृप्तदर्शना पुत्र दर्शनस्य तवानघ।  
@@ -271,6 +321,11 @@ Oh son, O sinless one, I am not yet gratified with looking at thee.
 <details><summary>Ganguli</summary>
 
 Wretched as I am, it is evident that I shall have to go to Yama's abode. When again shall I cast my eyes on that face of thine, adorned, with large eyes and beautiful locks that smooth face without pimples, from which sweet words and exquisite fragrance constantly issued?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशालाक्ष, सुंदर गुंगुरुकूदलुळ्ळ, इंपागि मातनाडुव, सुगंधयुक्तवाद, गायगळिल्लद निन्न मुखवन्नु पुनः ऎंदु नोडुत्तेनॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -298,6 +353,11 @@ Wretched as I am, it is evident that I shall have to go to Yama's abode. When ag
 Fie on the strength of Bhimasena, on the bowmanship of Partha, on the prowess of the Vrishni heroes, and the might of the Panchalas!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमसेनन बलक्कॆ धिक्कार! पार्थन बिल्लुगारिकॆगॆ धिक्कार! वृष्णिवीरर वीर्यक्कॆ धिक्कार! पांचालर बलक्कॆ धिक्कार!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धिग् बलं भीमसेनस्य धिक् पार्थस्य धनुष्मताम्।  
@@ -321,6 +381,11 @@ Fie on the strength of Bhimasena, on the bowmanship of Partha, on the prowess of
 <details><summary>Ganguli</summary>
 
 Fie on the Kaikeyas, the Chedis, the Matsyas, and the Srinjayas, they that could not protect thee, O hero, while engaged in battle! I behold the earth today to be vacant and cheerless.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+केकयरिगू, चेदिगळिगू, मत्स्यरिगू, सृंजयरिगू धिक्कार! अवरु निन्नंतह वीरनन्नु रणक्कॆ कळुहिसि जीवसहित कॆडविसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -348,6 +413,11 @@ Fie on the Kaikeyas, the Chedis, the Matsyas, and the Srinjayas, they that could
 Without seeing my Abhimanyu, my eyes are troubled with affliction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुगळिंद हतनागिरुव अभिमन्युवन्नु काणदे शोकव्याकुललोचनळागि इंदु इडी भूमिये शून्यवागिदॆयॆंदु काणुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य पश्यामि पृथिवीं शून्यामिव हतत्विषम्।  
@@ -371,6 +441,11 @@ Without seeing my Abhimanyu, my eyes are troubled with affliction.
 <details><summary>Ganguli</summary>
 
 Thou wast the sister's son of Vasudeva, the son of the wielder of Gandiva, and thyself, a hero and an Atiratha. Alas, how shall I behold the slain! Alas, O hero, thou hast been to me like a treasure in a dream that is seen and lost.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवन अळिय मत्तु गांडीवधन्विय वीर मगनाद निन्नन्नु विरथनागि अन्यरिंद बीळिसल्पट्टिरुवुदन्नु हेगॆ ताने नोडुत्तिरुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -418,6 +493,11 @@ Oh, every thing human is as transitory as a bubble of water.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हा वीर! स्वप्नदल्लि कंड धनदंतॆ नीनु ननगॆ काणिसिकॊंडु मरॆयागिबिट्टॆयल्ल! अय्यो! नीरिन गुळ्ळॆयंतॆ ई मनुष्य जन्मवु चंचल मत्तु अनित्य.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हा वीर दृष्टो नष्टश्च धनं स्वप्न इवासि मे।  
@@ -437,6 +517,11 @@ Oh, every thing human is as transitory as a bubble of water.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+करुवन्नु कळॆदुकॊंड हसुविनंतॆ विरह शोकदल्लि मुळुगिहोगिरुव ई तरुणी निन्न भार्यॆयन्नु नानु हेगॆ संतविसलि?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -489,6 +574,11 @@ Oh, every thing human is as transitory as a bubble of water.
 This thy young wife is overwhelmed with grief on account of the evil that hath befallen thee. Alas, how shall I comfort her who is even like a cow without her calf! Alas, O son, thou hast prematurely fled from me at a time when thou wast about to bear fruit of greatness, although I am longing for a sight of thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रक! निनगॆ पुत्रप्राप्तियागलिद्द ई समयदल्लि निन्न दर्शनक्कॆ कातुरळागिरुव नन्नन्नु नोडदे अकालदल्लि एकॆ हॊरटुहोदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो ह्यकाले प्रस्थानं कृतवानसि पुत्रक।  
@@ -512,6 +602,11 @@ This thy young wife is overwhelmed with grief on account of the evil that hath b
 <details><summary>Ganguli</summary>
 
 Without, doubt, the conduct of the Destroyer cannot be understood even by the wise, since although thou hast Kesava for thy protector, thou wast yet slain, as if thou wast perfectly helpless.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+केशवनन्ने नाथनन्नागि पडॆद नीनू कूड संग्रामदल्लि अनाथनंतॆ हतनादॆनॆंदरॆ प्राज्ञरिगू कूड कृतांतन बहुविधद गतियु तिळिदिरलु असाध्य ऎंदॆनिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -541,6 +636,11 @@ Without, doubt, the conduct of the Destroyer cannot be understood even by the wi
 O son, let that end be thine which is theirs that perform sacrifices and theirs that are Brahmanas of purified soul, and theirs that have practised Brahmacharya, and theirs that have bathed in sacred waters, and theirs that are grateful and charitable and devoted to the service of their preceptors, and theirs that have made sacrificial presents in profusion. That end which is theirs that are brave and unretreating while engaged in battle, or theirs that have fallen in battle, having slain their foes, let that end be thine. That auspicious end which is theirs that have given away a thousand kine, or theirs that have given away in sacrifices, or theirs that give away houses and mansions agreeable to the recipients, that end which is theirs that give away gems and jewels to deserving Brahmanas, or theirs that are punishers of crime, O, let that end be thine. That end which is attained by Munis of rigid vows by Brahmacharya, or that which is attained by those women that adhere to but one husband, O son, let that end be thine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यज्ञमाडिदवरिगॆ, दानशीलरिगॆ, ब्राह्मणरिगॆ, कृतात्मरिगॆ, ब्रह्मचर्यवन्नु पालिसुववरिगॆ, पुण्यतीर्थगळिगॆ होगिरुववरिगॆ, कृतज्ञरिगॆ, उदारिगळिगॆ, गुरुशुश्रूषिणिगळिगॆ, सहस्र दक्षिणॆगळन्नित्तवरिगॆ याव गतियु दॊरॆयुत्तदॆयो आ सद्गतियन्नु नीनु पडॆयुववनागु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्वनां दानशीलानां ब्राह्मणानां कृतात्मनाम्।  
@@ -562,6 +662,11 @@ O son, let that end be thine which is theirs that perform sacrifices and theirs 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदिंद हिम्मॆट्टदे होराडि संग्रामदल्लि आयुधगळिंद मडियुव शूररिगॆ दॊरॆयुव गतियु निनगू दॊरॆयलि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -586,6 +691,11 @@ O son, let that end be thine which is theirs that perform sacrifices and theirs 
 <details><summary>Ganguli</summary>
 
 That eternal end which is attained by kings by means of good behaviour, or by those persons that have cleansed themselves by leading, one after another, all the four modes of life, and through due observance of their duties, that end which is theirs that are compassionate to the poor and the distressed, or theirs that equitably divide sweets amongst themselves and their dependants, or theirs that are never addicted to deceit and wickedness, O son, let that end be thine! That end which is theirs that are observant of vows, or theirs that are virtuous, or theirs that are devoted to the service of preceptors, or theirs that have never sent away a guest unentertained, O son, let that end be thine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्रक! साविर गोवुगळन्नु दानमाडुववरिगॆ, यज्ञसामाग्रिगळन्नु दानमाडुववरिगॆ, सुसज्जित वासस्थानगळन्नु दानमाडुववरिगॆ दॊरॆयुव शुभ गतियू; संशितव्रत मुनिगळु ब्रह्मचर्यद मूलक पडॆयुव गतियू; एकपत्नियन्नु हॊंदिरुववरिगॆ दॊरॆयुव गतियू निनगॆ दॊरॆयुवंतागलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -675,6 +785,11 @@ That end which is theirs that succeed in distress and the most difficult straits
 O son, let that end be thine which is theirs that look upon all creatures with an eye of peace, or theirs that never give pain to others, or theirs that always forgive.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रक! सुचरित राजरिगॆ दॊरॆयुव शाश्वत गति, पवित्र पुण्यगळिंद नाल्कु आश्रमगळल्लि सुरक्षितरागिरुववरिगॆ, दीनानुकंपिगळिगॆ, सततवू हंचिकॊळ्ळुववरिगॆ, बेरॆयवर विषयदल्लि दोषवन्नु तोरिसिकॊडदवरिगॆ याव गतियुत्तदॆयो आ गतियन्नु नीनू पडॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञां सुचरितैर्या च गतिर्भवति शाश्वती।  
@@ -696,6 +811,11 @@ O son, let that end be thine which is theirs that look upon all creatures with a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्रक! व्रतपरायणरिगॆ, धर्मशीलरिगॆ, गुरुशुश्रूषिणिगळिगॆ, अतिथिगळिगॆ निराशॆयन्नुंटुमाडदवरिगॆ याव गतियो आ गतियु निन्नदागलि!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -767,6 +887,11 @@ O son, let that end be thine which is theirs that abstain from honey, meat, wine
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रक! ऋतुकालदल्लि तन्न पत्नियन्नु कूडुव मनस्विगॆ मत्तु अन्यर पत्नियरन्नु कूडदे इरुववरिगॆ दॊरॆयुव गतियु निन्नदागलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋतुकाले स्वकां भार्यां गच्छतां या मनीषिणाम्।  
@@ -792,6 +917,11 @@ O son, let that end be thine which is theirs that abstain from honey, meat, wine
 All of them, in great grief, wept copiously and indulged in heart-rending lamentations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इरुव ऎल्लवन्नू समभावदिंद काणुववरिगॆ, मात्सर्यवन्नु कळॆदुकॊंडवरिगॆ, यारन्नू मातिनिंद निंदिसदवरिगॆ, क्षमावंतरिगॆ याव सद्गतियु दॊरॆयुत्तदॆयो अदु निनगू दॊरॆयलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साम्ना ये सर्वभूतानि पश्यन्ति गतमत्सराः।  
@@ -811,6 +941,11 @@ All of them, in great grief, wept copiously and indulged in heart-rending lament
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्रक! मद्य-मांसगळिंद मत्तु हागॆये मद, दंभ मत्तु सुळ्ळुगळिंद दूरविरुववरिगॆ, इन्नॊब्बरन्नु नोयिसुवुदन्नु बिट्टवरिगॆ दॊरॆयुव गतियु निनगू दॊरॆयलि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -835,6 +970,11 @@ All of them, in great grief, wept copiously and indulged in heart-rending lament
 <details><summary>Ganguli</summary>
 
 And like persons reft of reason by sorrow, they fainted away and fell down on the earth. Then Krishna, who stood, ready with water, deeply afflicted, sprinkled it over his weeping, unconscious and trembling sister, pierced in her very heart, and comforting her, said what should be said on such an occasion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्रक! सकल शास्त्रगळन्नू तिळिदिरुव, आदरॆ लज्जाशीलराद, ज्ञानदिंद तृप्तिहॊंदिरुव, जितेंद्रियराद साधुगळु याव गतिगॆ होगुत्तारो आ गतिगॆ नीनू होगुववनागु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -868,6 +1008,11 @@ And like persons reft of reason by sorrow, they fainted away and fell down on th
 And the lotus-eyed one said, 'Grieve not, O Subhadra!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ विलपिसुत्तिरुव दीनळाद शोककर्शितळाद सुभद्रॆय बळि वैराटी उत्तरॆय सहित पांचालियु बंदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विलपतीं दीनां सुभद्रां शोककर्शिताम्।  
@@ -894,6 +1039,11 @@ And the lotus-eyed one said, 'Grieve not, O Subhadra!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवरु अवनन्नु बयसि रोदिसि, विलपिसि सुदुःखितरागि, हुच्चुहिडिदवरंतागि, मूर्छॆतप्पि भूमिय मेलॆ बिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताः प्रकामं रुदित्वा च विलप्य च सुदुःखिताः।  
@@ -915,6 +1065,13 @@ And the lotus-eyed one said, 'Grieve not, O Subhadra!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग तुंबा दुःखितनाद कृष्णनु दुःखितळाद अवळन्नु उपचरिसि, नीरन्नु चुमुकिसि हितवचनगळन्नु हेळि संतविसिदनु.
+
+मूर्छितळागिद्दंतॆ अळुत्तिद्द, मत्तु तरतरनॆ नडुगुत्तिद्द भगिनिगॆ पुंडरीकाक्षनु ई मातन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -943,6 +1100,11 @@ And the lotus-eyed one said, 'Grieve not, O Subhadra!
 O Panchali, console Uttara! Abhimanyu, that bull among Kshatriyas, hath obtained the most laudable goal. O thou of beautiful face, let all the other men yet alive in our race obtain that goal which Abhimanyu of great fame hath obtained.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“सुभद्रे! मगन कुरितु शोकिसबेड!” पांचालि मत्तु उत्तरॆयन्नु संतविसुत्ता हेळिदनु: “अभिमन्यु क्षत्रियपुंगवनु सर्वश्रेष्ठ सद्गतियन्नु हॊंदिरुवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुभद्रे मा शुचः पुत्रं पाञ्चाल्याश्वासयोत्तराम्।  
@@ -962,6 +1124,11 @@ O Panchali, console Uttara! Abhimanyu, that bull among Kshatriyas, hath obtained
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वरानने! नम्म कुलदल्लि इन्नु इतर पुरुषरु यारु इरुवरो अवरॆल्लरू यशस्वि अभिमन्युविन गतियन्ने पडॆयुवंथवरागलि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -994,6 +1161,11 @@ O Panchali, console Uttara! Abhimanyu, that bull among Kshatriyas, hath obtained
 Ourselves with all our friends, wish to achieve, in this battle, that feat, the like of which, O lady, thy son, that mighty car-warrior, hath achieved without any assistance.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न महारथ मगनु एकांगियागि इंदु याव पराक्रमवन्नु माडि तोरिसिदनो अदन्नु नावू मत्तु नम्म सुहृदयरू कार्यरूपदल्लि माडि तोरिसबेकागिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुर्याम तद् वयं कर्म क्रियासु सुहृदश्च नः।  
@@ -1017,6 +1189,11 @@ Ourselves with all our friends, wish to achieve, in this battle, that feat, the 
 <details><summary>Ganguli</summary>
 
 Having consoled his sister and Draupadi and Uttara thus, that chastiser of foes, viz., the mighty-armed (Krishna), returned to Partha's side.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ तंगियन्नू, द्रौपदि-उत्तरॆयरन्नू संतविसि आ अरिंदम महाबाहुवु पार्थन बळिगे बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1050,6 +1227,11 @@ Having consoled his sister and Draupadi and Uttara thus, that chastiser of foes,
 Then Krishna, saluting the kings, friends and Arjuna, entered the inner apartments of the (latter's) tent while those kings also repaired to respective abodes.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अनंतर नृपरन्नू बंधुगळन्नू कळुहिसिकॊट्टु कृष्णनु अंतःपुरवन्नु प्रवेशिसलु अन्यरू तम्म तम्म शिबिरगळिगॆ तॆरळिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभ्यनुज्ञाय नृपान् कृष्णो बन्धूंस्तथार्जुनम्।  
@@ -1059,6 +1241,11 @@ Then Krishna, saluting the kings, friends and Arjuna, entered the inner apartmen
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! तदनन्तर श्रीकृष्ण राजाओं, बन्धुजनों तथा अर्जुनसे अनुमति ले अन्तःपुरमें गये और वे राजालोग भी अपने-अपने शिविरमें चले गये॥४४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि प्रतिज्ञा पर्वदल्लि सुभद्राविलाप ऎन्नुव ऐवत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

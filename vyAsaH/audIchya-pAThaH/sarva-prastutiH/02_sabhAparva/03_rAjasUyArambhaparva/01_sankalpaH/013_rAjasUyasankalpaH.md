@@ -27,6 +27,11 @@ title_full = "013 युधिष्ठिरका राजसूयविष�
 
 युधिष्ठिरका राजसूयविषयक संकल्प और उसके विषयमें भाइयों, मन्त्रियों, मुनियों तथा श्रीकृष्णसे सलाह लेना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राजसूयद कुरितु युधिष्ठिरनु बहळष्टु चिंतिसिदुदु मत्तु ऎल्लरॊडनॆ समालोचनॆ माडिदुदु (1-23). श्रीकृष्णनन्नु नॆनॆयिसिकॊंडु अवनन्नु करॆतरिसिकॊंडिद्दुदु (24-29). श्रीकृष्णन आगमन मत्तु अवनॊंदिगॆ समालोचनॆ (30-40).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -45,6 +50,11 @@ title_full = "013 युधिष्ठिरका राजसूयविष�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said,--"Yudhishthira, having heard these words of Narada, began to sigh heavily. And, O Bharata, engaged in his thoughts about the Rajasuya, the king had no peace of mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! ऋषिय ई मातन्नु केळि युधिष्ठिरनु निट्टुसिरॆळॆदु, राजसूयवन्नु हेगॆ नॆरवेरिसबहुदु ऎंदु चिंतिसिदनु मत्तु यावुदे रीतिय सांत्वनवन्नु पडॆयलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Having heard of this glory of the illustrious monarchs (of old) and being certain about the acquisition of regions of felicity by performers of sacrifices in consequence of their sacred deeds, and thinking especially of that royal sage Harischandra who had performed the great sacrifice king Yudhishthira desired to make preparations for the Rajasuya sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म राजर्षिगळ महिमॆगळन्नु केळि मत्तु ई यागकर्मदिंद अवरिगॆ पुण्यलोक प्राप्तियादुदन्नु नोडि, अदरल्लू विशेषवागि राजर्षि हरिश्चंद्रनु यजिसिद राजसूय यज्ञवन्नु कैगॊळ्ळलु बयसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +124,11 @@ Having heard of this glory of the illustrious monarchs (of old) and being certai
 Then worshipping his counsellors and others present at his Sabha, and worshipped by them in return, he began to discuss with them about that sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर युधिष्ठिरनु सभासदरॆल्लरन्नू अर्चिसि, तिरुगि अवरॆल्लरिंद गौरवविसल्पट्टु, यज्ञद कुरितु योचिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरस्ततः सर्वानर्चयित्वा सभासदः ।  
@@ -132,6 +152,11 @@ Then worshipping his counsellors and others present at his Sabha, and worshipped
 <details><summary>Ganguli</summary>
 
 Having reflected much, that king of kings, that bull amongst the Kurus, inclined his mind towards making preparations for the Rajasuya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बहळष्टु योचनॆमाडिद नंतर आ कुरुवृषभ राजेंद्रनु राजसूय क्रतुवन्नु कैगॊळ्ळलु मनस्सु माडिदनु,
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -159,6 +184,11 @@ Having reflected much, that king of kings, that bull amongst the Kurus, inclined
 That prince of wonderful energy and prowess, however, reflecting upon virtue and righteousness, again set his heart to find out what would be for the good of all his people.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुनः धर्मवन्ने अनुपालिसुत्तिद्द आ अद्भुतवीर्यजनु इदु सर्वलोकगळिगू हितवादद्दुदे ऎंदु योचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयश्चाद्भुतवीर्यौजा धर्ममेवानुचिन्तयन् ।  
@@ -182,6 +212,11 @@ That prince of wonderful energy and prowess, however, reflecting upon virtue and
 <details><summary>Ganguli</summary>
 
 For Yudhishthira, that foremost of all virtuous men, always kind unto his subjects, worked for the good of all without making any distinctions. Indeed, shaking off both anger and arrogance, Yudhishthira always said,--Give unto each what is due to each,--and the only sounds that he could hear were,--Blessed be Dharma! Blessed be Dharma! Yudhishthira! conducting himself thus and giving paternal assurance to everybody, there was none in the kingdom who entertained any hostile feelings towards him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्व धर्मविदरल्लि वरिष्ठ युधिष्ठिरनु सर्व प्रजॆगळन्नू गमनदल्लिट्टुकॊंडु यारन्नू बिडदे ऎल्लरिगू हितवादुदन्नु कैगॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -238,6 +273,11 @@ For Yudhishthira, that foremost of all virtuous men, always kind unto his subjec
 <details><summary>Ganguli</summary>
 
 He therefore came to be called Ajatasatru (one with no enemy at all). The king cherished every one as belonging to his family, and Bhima ruled over all justly. Arjuna, used to employing both his hands with equal skill, protected the people from (external) enemies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ मुंदुवरॆदु अवनु तन्न जनरिगॆ तंदॆयंतॆ आश्वासनॆगळन्नित्तनु मत्तु अवनन्नु द्वेषिसुववरु यारू इल्लदे होदुदरिंद अवनु अजातशत्रु ऎंदु करॆयिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -485,6 +525,11 @@ Kings conquered on the six occasions (of war, treaty, &c.) were wont to wait upo
 Indeed, the prosperity of the kingdom was increased not by these alone but even by persons wedded to voluptuousness and indulging in all luxuries to their fill.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातनाडुववरल्लि श्रेष्ठ अवनु तन्न मंत्रिगळु मत्तु भ्रातृगळन्नु करॆयिसि राजसूयद कुरितु पुनः पुनः केळुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मन्त्रिणः समानाय्य भ्रातॄंश्च वदतां वरः।  
@@ -510,6 +555,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And the king of kings, Yudhishthira, whose sway extended over all, was possessed of every accomplishment and bore everything with patience. And, O king, whatever countries the celebrated and illustrious monarch conquered, the people everywhere, from Brahmanas to swains, were all more attached to him than to their own fathers and mothers.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीतिय प्रश्नॆ बरलु अल्लि सेरिद्द मंत्रिगळु यज्ञवन्नु कैगॊळ्ळलु उत्सुकनागिद्द महाप्राज्ञ युधिष्ठिरनिगॆ हेळिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते पृच्छमानाः सहिता वचोऽर्थ्यं मन्त्रिणस्तदा।  
@@ -529,6 +579,11 @@ And the king of kings, Yudhishthira, whose sway extended over all, was possessed
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ई रीति अभिषिक्तनागुवुदरिंद नृपतियु वरुणन स्थानवन्नु पडॆयुत्तानॆ. अवनु आग राजनागिद्दरू संपूर्ण सम्राटन स्थानवन्नु पडॆयुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -566,6 +621,11 @@ And the king of kings, Yudhishthira, whose sway extended over all, was possessed
 Vaisampayana said,--"King Yudhishthira, then, that foremost of speakers, summoning together his counsellors and brothers, asked them repeatedly about the Rajasuya sacrifice. Those ministers in a body, thus asked by the wise Yudhishthira desirous of performing the sacrifice, then told him these words of grave import,--'One already in possession of a kingdom desireth all the attributes of an emperor by means of that sacrifice which aideth a king in acquiring the attributes of Varuna. O prince of Kuru race, thy friends think that as thou art worthy of the attributes of an emperor, the time is even come for thee for the performance of the Rajasuya sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! नीनु अंथह सम्राट स्थानक्कॆ अर्हनागिद्दुदरिंद राजसूयद समय प्राप्तवागिदॆ ऎंदु निन्न सुहृदयरु अभिप्राय पडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य सम्राड्‌गुणार्हस्य भवतः कुरुनन्दन।  
@@ -589,6 +649,11 @@ Vaisampayana said,--"King Yudhishthira, then, that foremost of speakers, summoni
 <details><summary>Ganguli</summary>
 
 The time for the performance of that sacrifice in which Rishis of austere vows kindle six fires with mantras of the Sama Veda, is come for thee in consequence of thy Kshatriya possessions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संशितव्रतरु सामवेदद मूलक आरु अग्निगळन्नु स्थापिसुव ई यज्ञक्कॆ क्षत्रियर सम्मतविरबेकागिद्दुदरिंद तन्नदे आद समयवॆंदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -615,6 +680,11 @@ The time for the performance of that sacrifice in which Rishis of austere vows k
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल क्रमगळन्नू आहुतिगळन्नू नडॆसि क्रतुवन्नु पूरैसि अभिषिक्तनाद नंतरवे अवनन्नु सर्वजितुवॆंदु करॆयलागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -646,6 +716,11 @@ The time for the performance of that sacrifice in which Rishis of austere vows k
 At the conclusion of the Rajasuya sacrifice when the performer is installed in the sovereignty of the empire, he is rewarded with the fruits of all sacrifices including the Agnihotra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! महाबाहो! नावॆल्लरू निन्न वशदल्लिद्देवॆ. नीनु समर्थनागिद्दीयॆ. विचारमाडदे राजसूयक्कॆ मनस्सु माडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समर्थोऽसि महाबाहो सर्वे ते वशगा वयम्।  
@@ -665,6 +740,11 @@ At the conclusion of the Rajasuya sacrifice when the performer is installed in t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अवन सर्व सुहृदयरू पुनः पुनः हेळिदरु. अंथह धार्मिक, धृष्ट, इष्ट, मत्तु वरिष्ठ मातुगळन्नु अवरिंद केळिद विशांपति पांडवनु अदन्नु स्वीकरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -727,6 +807,11 @@ It is for this that he is called the conqueror of all. Thou art quite able, O st
 Soon will you be able, O great king, to perform the Rajasuya sacrifice. Therefore, O great king, let thy resolution be taken to perform this sacrifice without further discussion. Thus, spoke unto the king all his friends and counsellors separately and jointly. And, O king, Yudhishthira that slayer of all enemies, having heard these virtuous, bold, agreeable and weighty words of theirs, accepted them mentally. And having heard those words of his friends and counsellors, and knowing his own strength also, the king, O Bharata, repeatedly thought over the matter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! सुहृदयर मातुगळन्नु केळि मत्तु तानु समर्थनॆंदु तिळिद अवनु पुनः पुनः मनस्सिनल्लिये राजसूयद कुरितु योचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा सुहृद्वचस्तच्च जानंश्चाप्यात्मनः क्षमम्।  
@@ -751,6 +836,11 @@ Soon will you be able, O great king, to perform the Rajasuya sacrifice. Therefor
 <details><summary>Ganguli</summary>
 
 After this the intelligent and virtuous Yudhishthira, wise in counsel, again consulted with his brothers, with the illustrious Ritwijas about him, with his ministers and with Dhaumya and Dwaipayana and others.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महात्मनु पुनः पुनः भ्रातृगळॊडनॆ, धौम्य-द्वैपायनरंथह धीमंत ऋत्विगरॊडनॆ, मत्तु मंतिगळॊडनॆ मंत्रालोचनॆ माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -782,6 +872,11 @@ After this the intelligent and virtuous Yudhishthira, wise in counsel, again con
 <details><summary>Ganguli</summary>
 
 'Yudhishthira said,--"How may this wish that I entertain of performing the excellent sacrifice of Rajasuya that is worthy of an emperor, bear fruit, in consequence of my faith and speech alone.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “श्रद्धॆयिंद हेळुत्तिरुव ई सम्राटस्थानवन्नु नीडुव सुक्रतु राजसूयवु हेगॆ नडॆयबहुदु?””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -820,6 +915,11 @@ _युधिष्ठिरने कहा—_ महात्माओ! र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजीवलोचन! आ राजनु हीगॆ हेळलु धर्मात्म युधिष्ठिरनिगॆ प्रतिसलवू “धर्मज्ञ! राजसूय महाक्रतुविगॆ नीनु अर्ह!” ऎंदु हेळुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तास्तु ते तेन राज्ञा राजीवलोचन।  
@@ -844,6 +944,11 @@ _वैशम्पायनजी कहते हैं—_ कमलनयन
 <details><summary>Ganguli</summary>
 
 Vaisampayana said,--"O thou of eyes like lotus-petals, thus asked by the king, they replied at that time unto Yudhishthira the just in these words,--Being conversant with the dictates of morality, thou art, O king, worthy to perform the grand sacrifice of Rajasuya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋत्विग ऋषिगळु ई रीति नृपतिगॆ हेळलु मंत्रिगळु मत्तु सहोदररु आ मातन्नु सन्मानिसि स्वागतिसिदरु. महाप्रज्ञ राज पार्थनादरू लोकगळ हितवन्ने बयसि पुनः तन्न मनस्सिनल्लिये विमर्शिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -883,6 +988,13 @@ Vaisampayana said,--"O thou of eyes like lotus-petals, thus asked by the king, t
 <details><summary>Ganguli</summary>
 
 After the Ritwijas and the Rishis had told these words unto the king, his ministers and brothers highly approved of the speech. The king, however, possessed of great wisdom, and with mind under complete control, actuated by the desire of doing good unto the world, again resolved the matter in his mind, thinking of his own strength and means, the circumstances of time and place and his income and expenditure. For he knew that the wise never come to grief owing to their always acting after full deliberation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न सामर्थ्यवन्नु परिगणिसि, देश कालगळन्नु तुलनॆ माडि, आदाय व्ययगळन्नु परिशीलिसि कार्यवन्नु कैगॊळ्ळुव प्राज्ञनु ऎंदू नाशवागुवुदिल्ल.
+
+तन्नन्नु आपत्तिनल्लि तंदुकॊळ्ळलु यज्ञ समारंभवन्नु कैगॊळ्ळबारदु मत्तु ई कार्यदल्लि प्रयत्न बेकु ऎंदु तिळिद अवनु आ कार्यद निश्चितार्थक्कागि मनस्सिनल्लिये सर्वलोकगळल्लि श्रेष्ठनॆंदु तिळिद जनार्दन हरि कृष्णनल्लिगॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -937,6 +1049,13 @@ After the Ritwijas and the Rishis had told these words unto the king, his minist
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवनु देवकर्मगळिगॆ सम कार्यगळन्नॆसगिद आ महाबाहु, हुट्टिल्लद आदरू स्व इच्छॆयिंद मनुष्यरल्लि जन्म ताळिद अप्रमेयनन्नु नॆनॆदनु.
+
+अवनिगॆ तिळियदे इद्दद्दु एनू इल्ल. अवन कर्मदिंद हुट्टदे इरुवंथहुदु एनू इल्ल. अवनु सहिसदे इरुवंथहुदु यावुदू इल्ल ऎंदु कृष्णन कुरितु अवनु योचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवस्तर्कयामास कर्मभिर्देवसम्मतैः ।  
@@ -968,6 +1087,13 @@ After the Ritwijas and the Rishis had told these words unto the king, his minist
 <details><summary>Ganguli</summary>
 
 Thinking that the sacrifice should not be commenced, pursuant to his own resolution only, Yudhishthira, carefully bearing upon his shoulder the weight of affairs thought of Krishna that persecutor of all sinners as the fittest person to decide the matter, in as much as he knew him to be the foremost of all persons, possessed of immeasurable energy, strong-armed, without birth but born amongst men from Will alone. Reflecting upon his god-like feats the son of Pandu concluded that there was nothing that was unknown to him, nothing that he could not achieve, and nothing that he could not bear, and Yudhishthira, the son of Pritha, having come to this settled resolution soon sent a messenger unto that master of all beings, conveying through him blessings and speeches such as one senior in age might send to one that is younger. And that messenger riding in a swift car arrived amongst the Yadavas and approached Krishna who was then residing in Dwaravati.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंतिम निर्धारक्कॆ बंद नंतर पार्थ युधिष्ठिरनु बेगनॆ गुरुविगॆ कळुहिसुवंतॆ दूतनन्नु आ सर्व भूतगळ गुरुविगॆ कळुहिसिदनु.
+
+शीघ्ररथदल्लि बेगने यादवरन्नु तलुपिद दूतनु द्वारकावासि कृष्णनन्नु द्वारवतिय मनॆयल्लि कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1062,6 +1188,11 @@ _दूतने कहा—_ महाबाहु हृषीकेश! ध�
 And Achyuta (Krishna) hearing that the son of Pritha had become desirous of seeing him, desired to see his cousin. And quickly passing over many regions, being drawn by his own swift horses, Krishna arrived at Indraprastha, accompanied by Indrasena.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्नन्नु नोडलु बयसिद पार्थनन्नु नोडुव आसॆयिंद अच्युतनु इंद्रसेननन्नॊडगॊंडु इंद्रप्रस्थक्कॆ हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रसेनवचः श्रुत्वा यादवप्रवरो बली।)  
@@ -1087,6 +1218,11 @@ _वैशम्पायनजी कहते हैं—_ दूत इन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+क्षिप्रवाहनवन्नेरि विविधदेशगळन्नु वेगवागि दाटि जनार्दननु इंद्रप्रस्थवन्नु सेरि पार्थनन्नु भेटियादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1117,6 +1253,11 @@ _वैशम्पायनजी कहते हैं—_ दूत इन�
 <details><summary>Ganguli</summary>
 
 And having arrived at Indraprastha, Janardana approached Yudhisthira without loss of time. And Yudhisthira received Krishna with paternal-affection, and Bhima also received him likewise. And Janardana then went with a cheerful heart to his father's sister (Kunti).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भ्रातृविन मनॆगॆ भ्रातृवन्नु स्वागतिसुवंतॆ धर्मराज- भीमसेनरु स्वागतिसलु अवनु तन्न तंदॆय तंगियन्नु प्रीतियिंद कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1156,6 +1297,11 @@ And having arrived at Indraprastha, Janardana approached Yudhisthira without los
 And worshipped then with reverence by the twins, he began to converse cheerfully with his friend Arjuna who was overjoyed at seeing him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न प्रीतिय सुहृद अर्जुननॊडनॆ रमिसिदनु मत्तु यमळरिंद गुरुविगॆ तक्क गौरववन्नु पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीतः प्रीतेन सुहृदा रेमे स सहितस्तदा।  
@@ -1181,6 +1327,11 @@ And worshipped then with reverence by the twins, he began to converse cheerfully
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु विश्रांतियन्नु हॊंद नंतर समय माडिकॊंडु शुभदेशदल्लि धर्मराजनु अवनन्नु बेटिमाडि तन्न योजनॆय कुरितु हेळिकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1219,6 +1370,11 @@ And worshipped then with reverence by the twins, he began to converse cheerfully
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “राजसूयवन्नु कैगॊळ्ळुव मनस्सागिदॆ. आदरॆ कृष्ण! निनगॆ तिळिदिदॆ इदन्नु केवल इच्छिसुवुदरिंद मात्र नॆरवेरिसिदंतागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रार्थितो राजसूयो मे न चासौ केवलेप्सया।  
@@ -1242,6 +1398,11 @@ _युधिष्ठिर बोले—_ श्रीकृष्ण! म�
 <details><summary>Ganguli</summary>
 
 And after he had rested awhile in a pleasant apartment and had been fully refreshed, Yudhishthira approached him at his leisure and informed him all about the Rajasuya sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदरिंद ऎल्लवू संभविसुत्तवॆयो यावुदन्नु ऎल्लॆडॆयू पूजिसुत्तारो मत्तु याव राजनन्नु सर्वेश्वरनॆंदु परिगणिसुत्तारो अदे राजसूय.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1269,6 +1430,11 @@ And after he had rested awhile in a pleasant apartment and had been fully refres
 "Yudhishthira said,--'I have wished to perform the Rajasuya sacrifice. That sacrifice, however, cannot be performed by one's wishing alone to perform it. Thou knowest, O Krishna, even thing about the means by which it may be accomplished. He alone can achieve this sacrifice in whom everything is possible, who is worshipped everywhere and who is the king of kings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सभॆयल्लि नन्न मित्ररु नानु राजसूयवन्नु माडलु अर्ह ऎंदिद्दारॆ. आदरॆ कृष्ण! इदर कुरितु निन्न मातुगळन्नु केळिये निश्चयिसबेकॆंदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं राजसूयं सुहृदः कार्यमाहुः समेत्य मे।  
@@ -1292,6 +1458,11 @@ And after he had rested awhile in a pleasant apartment and had been fully refres
 <details><summary>Ganguli</summary>
 
 My friends and counsellors approaching me have said that I should perform that sacrifice. But, O Krishna, in respect of that matter, thy words shall be my guide. Of counsellers some from friendship do not notice the difficulties; others from motives of self-interest say only what is agreeable.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु मित्रत्वदिंदागि दोषवन्नु परिगणिसुवुदिल्ल. इन्नु कॆलवरु लाभद प्रतीक्षॆयिंद प्रिय मातुगळन्ने आडुत्तारॆ. हागागि जनर अभिप्रायगळु अष्टे प्रयोजनवागिरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1345,6 +1516,11 @@ My friends and counsellors approaching me have said that I should perform that s
 Some again regard that which is beneficial to themselves as worthy of adoption. Men are seen to counsel thus on matters awaiting decision. But thou, O Krishna, art above such motives. Thou hast conquered both desire and anger. It behoveth thee to tell me what is most beneficial to the world."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ नीनु काम क्रोधगळन्नु तॊरॆदु ई ऎल्ल आकांक्षॆगळन्नू मीरिद्दीयॆ. ई लोकक्कॆ श्रेष्ठवादुदु एनु ऎन्नुवुदन्नु नीनु हेळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं तु हेतूनतीत्यैतान् कामक्रोधौ व्युदस्य च।  
@@ -1354,6 +1530,11 @@ Some again regard that which is beneficial to themselves as worthy of adoption. 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 परंतु आप उपर्युक्त सभी हेतुओंसे एवं काम-क्रोधसे रहित होकर (अपने स्वरूपमें स्थित हैं। अतः) इस लोकमें मेरे लिये जो उत्तम एवं करनेयोग्य हो, उसको ठीक-ठीक बतानेकी कृपा करें॥५१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि सभापर्वदल्लि मंत्रपर्वदल्लि वासुदेवन आगमन ऎन्नुव हन्नॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

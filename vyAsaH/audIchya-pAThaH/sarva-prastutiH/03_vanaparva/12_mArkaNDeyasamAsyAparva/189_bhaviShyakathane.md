@@ -14,6 +14,16 @@ title_full = "189 भगवान् बालमुकुन्दका मा
 
 भगवान् बालमुकुन्दका मार्कण्डेयको अपने स्वरूपका परिचय देना तथा मार्कण्डेयद्वारा श्रीकृष्णकी महिमाका प्रतिपादन और पाण्डवोंका श्रीकृष्णकी शरणमें जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मार्कंडेयन मातन्नु केळि पांडवरु द्रौपदियॊडनॆ तम्मॊडनिद्द कृष्णनन्नु नमस्करिसुवुदु (1-2). युधिष्ठिरनु कलियुगद कुरितु मार्कंडेयनन्नु पुनः प्रश्निसुवुदु (3-8). युगांतद कलियुगद वर्णनॆ (9-86). पुनः कृतयुगवु प्रारंभवागुवुदु; कल्कि विष्णुयशनॆंब ब्राह्मणनु चक्रवर्तियागि लोकक्कॆ शांतियन्नु तरुवुदु (87-93).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नारायणनु मार्कंडेयनिगॆ सृष्टिविचारगळन्नु तिळिसिदुदु (1-47). आ नारायणने निन्न संबंधि कृष्णनॆंदु मार्कंडेयनु युधिष्ठिरनिगॆ हेळुवुदु (48-55).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +42,11 @@ title_full = "189 भगवान् बालमुकुन्दका मा
 <details><summary>Ganguli</summary>
 
 "Markandeya continued, 'The Deity then said, 'O Brahmana, the gods even do not know me truly! As however, I have been gratified with thee, I will tell thee how I created the universe!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवनु हेळिदनु: “विप्र! देवतॆगळू कूड नानु यारु ऎन्नुवुदन्नु सरियागि तिळियरु. आदरॆ निन्नमेलिन प्रीतियिंद नानु इदन्नु हेगॆ सृष्टिसुत्तेनॆ ऎन्नुवुदन्नु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +86,11 @@ _भगवान् बोले—_ विप्रवर! देवता भ�
 O regenerate Rishi, thou art devoted to thy ancestors and hast also sought my protection! Thou hast also beheld me with thy eyes, and thy ascetic merit also is great!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्रर्षे! नीनु पितृभक्तनागिद्दीयॆ. ननगे नीनु शरणुबंदिद्दीयॆ. निन्न ब्रह्मचर्यवु दॊड्डदु. आदुदरिंदले नीनु नन्नन्नु साक्षात् नोडिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितृभक्तोऽसि विप्रर्षे मां चैव शरणं गतः।  
@@ -94,6 +114,11 @@ O regenerate Rishi, thou art devoted to thy ancestors and hast also sought my pr
 <details><summary>Ganguli</summary>
 
 In ancient times I called the waters by the name of Nara; and because the waters have ever been my ayana or home, therefore have I been called Narayana (the water-homed). O best of regenerate ones, I am Narayana, the Source of all things, the Eternal, the Unchangeable. I am the Creator of all things, and the Destroyer also of all.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीरन्नु नारा ऎंदु हेळुत्तारॆ. नानु अदक्कॆ ई हॆसरन्नु कॊट्टिद्देनॆ. अदरिंद ननगॆ नारायणनॆंदु करॆयुत्तारॆ. नानु सदा अदर गतियन्नु अनुसरिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -126,6 +151,11 @@ In ancient times I called the waters by the name of Nara; and because the waters
 <details><summary>Ganguli</summary>
 
 I am Vishnu, I am Brahma and I am Sakra, the chief of the gods. I am king Vaisravana, and I am Yama, the lord of the deceased spirits.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! नानु नारायणनॆंब हॆसरिनवनु - प्रभव, शाश्वत मत्तु अव्यय. इरुव ऎल्लवुगळ विधाता मत्तु संहर्त. नानु विष्णु. नानु ब्रह्म. नानु सुराधिप शक्र. नानु राजा वैश्रवण मत्तु प्रेताधिपति यम. द्विजोत्तम! नानु शिव, सोम, कश्यप मत्तु प्रजापति. नानु धाता, विधाता मत्तु यज्ञ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -187,6 +217,13 @@ I am Siva, I am Soma, and I am Kasyapa the lord of the created things. And, O be
 Fire is my mouth, the earth my feet, and the Sun and the Moon are my eyes; the Heaven is the crown of my head, the firmament and the cardinal points are my ears; the waters are born of my sweat. Space with the cardinal points are my body, and the Air is my mind. I have performed many hundreds of sacrifices with gifts in profusion. I am always present in the sacrifices of the gods; and they that are cognisant of the Vedas and officiate therein, make their offerings to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नियु नन्न मुख, क्षितियु पादगळु, चंद्रादित्यरु कण्णुगळु, दिक्कुगळॊंदिगॆ नभवु नन्न देह मत्तु वायुवु नन्न मूगिनल्लि नॆलॆसिद्दानॆ.
+
+वेदविदुषरु नन्नन्नु बहळष्टु आप्तदक्षिणॆगळिंद कूडिद नूरारु क्रतु मत्तु इष्टगळिंद पूजिसुवल्लि नानु नॆलॆसिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निरास्यं क्षितिः पादौ चन्द्रादित्यौ च लोचने।  
@@ -215,6 +252,13 @@ Fire is my mouth, the earth my feet, and the Sun and the Moon are my eyes; the H
 <details><summary>Ganguli</summary>
 
 On earth the Kshatriya chiefs that rule over men, in performing their sacrifices from desire of obtaining heaven, and the Vaisyas also in performing theirs from desire of winning those happy regions, all worship me at such times and by those ceremonials. It is I who, assuming the form of Sesha support (on my head) this earth bounded by the four seas and decked by Meru and Mandara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथ्वियल्लिन स्वर्गाकांक्षिगळाद क्षत्रियेंद्र पार्थिवरु नन्नन्नु यजिसुत्तारॆ. इदरिंद स्वर्गलोकवन्नु बयसुव वैश्यरिगू सहायवागुत्तदॆ.
+
+शेषनागि नानु नाल्कु समुद्रगळिंद आवरिसल्पट्ट, मेरु-मंदरगळिंद भूषितवाद, ई वसुंधरॆयन्नु हॊरुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -250,6 +294,15 @@ On earth the Kshatriya chiefs that rule over men, in performing their sacrifices
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विप्र! हिंदॆ जलदल्लि मुळुगिहोगिद्द जगत्तन्नु वराह रूपवन्नु पडॆदु वीर्यदिंद ऎळॆदु मेलॆत्तिद्दॆ.
+
+द्विजसत्तम! कुदुरॆय मुखद अग्नियागि नानु क्षोभॆगॊंड नीरन्नु कुडियुत्तेनॆ मत्तु नाने अदन्नु विसर्जिसुत्तेनॆ.
+
+नन्न विक्रमदिंद क्रमेणवागि मुखवु ब्रह्म, भुजगळु क्षत्र. तॊडॆगळल्लि वैश्यरु नॆलॆसिद्दारॆ मत्तु पादगळल्लि शूद्ररु भजिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +343,11 @@ On earth the Kshatriya chiefs that rule over men, in performing their sacrifices
 And O regenerate one, it is I who, assuming the form of a boar, had raised in days of yore this earth sunk in water. And, O best of Brahmanas, it is I who, becoming the fire that issues out of the Equine mouth, drink up the waters (of the ocean) and create them again. In consequence of my energy from my mouth, my arms, my thighs, and my feet gradually sprang Brahmanas and Kshatriyas and Vaisyas and Sudras. It is from me that the Rik, the Sama, the Yajus, and the Atharvan Vedas spring, and it is in me that they all enter when the time cometh.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋग्वेद, सामवेद, यजुर्वेद मत्तु अथर्वणगळु नन्निंद प्रादुर्भविसुत्तवॆ मत्तु इवुगळु नन्नन्ने प्रवेशिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पादौ शूद्रा भवन्तीमे विक्रमेण क्रमेण च।  
@@ -322,6 +380,11 @@ And O regenerate one, it is I who, assuming the form of a boar, had raised in da
 <details><summary>Ganguli</summary>
 
 Brahmanas devoted to asceticism, they that value Peace as the highest attribute, they that have their souls under complete control, they that are desirous of knowledge, they that are freed from lust and wrath and envy, they that are unwedded to things of the earth, they that have their sins completely washed away, they that are possessed of gentleness and virtue, and are divested of pride, they that have a full knowledge of the Soul, all worship me with profound meditation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शांतिपरराद यतिगळु मक्तियन्नु बयसुव यतिगळु, काम-क्रोध-द्वेषगळिंद मुक्तराद, निःसंगराद, कल्मषवन्नु कळॆदुकॊंड, सत्वदल्लि नॆलॆसिरुव, निरंकारराद, नित्यवू आध्यात्म कोविदराद विप्ररु सततवागि नन्नन्ने चिंतिसि उपासिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -364,6 +427,15 @@ Brahmanas devoted to asceticism, they that value Peace as the highest attribute,
 I am the flame known as Samvartaka, I am the Wind called by that name, I am the Sun wearing that appellation, and I am the fire that hath that designation. And, O best of Brahmanas, those things that are seen in the firmament as stars, know them to be the pores of my skin. The ocean--those mines of gems and the four cardinal points, know, O Brahmana, are my robes, my bed, and my home. By me have they been distributed for serving the purposes of the gods. And, O best of men, know also that lust, wrath, joy, fear, and the over-clouding of the intellect, are all different forms of myself. And, O Brahmana, whatever is obtained by men by the practice of truth, charity, ascetic austerities, and peace and harmlessness towards all creatures, and such other handsome deeds, is obtained because of my arrangements. Governed by my ordinance, men wander within my body, their senses overwhelmed by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु संवर्तक ज्योति. नानु सर्वर्तक यम. नानु संवर्तक सूर्य मत्तु नानु संवर्तक अनिल.
+
+द्विजसत्तम! नभस्तलदल्लि काणुव तारारूपगळु नन्न रूपगळॆंदे तिळि.
+
+रत्नाकरगळु नन्न बट्टॆ, समुद्रवु हासिगॆ मत्तु चतुर्दिशगळे नन्न निलयवॆंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं संवर्तको वह्निरहं संवर्तकोऽनलः ॥ १७ ॥  
@@ -401,6 +473,11 @@ I am the flame known as Samvartaka, I am the Wind called by that name, I am the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सत्तम! काम, क्रोध, हर्ष, भय, मत्तु हागॆये मोह मत्तु विप्र! यावुदरिंद नररु उत्तम कर्मवन्नु माडि पडॆयुवंतह सत्य, दान, उग्र तपस्सु, जंतुगळॊंदिगॆ अहिंसॆ इवॆल्लवू नन्नदे रूपगळॆंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामं क्रोधं च हर्षं च भयं मोहं तथैव च।  
@@ -426,6 +503,11 @@ I am the flame known as Samvartaka, I am the Wind called by that name, I am the 
 <details><summary>Ganguli</summary>
 
 They move not according to their will but as they are moved by me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देहधारिगळु नन्नदे विधानक्कॊळपडुत्तारॆ, अवरु तम्मदे कामदिंद नडॆयुवुदिल्ल. आदरॆ नन्न नियंत्रणदल्लिरुव मनस्सिन मूलक नडॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -461,6 +543,11 @@ They move not according to their will but as they are moved by me.
 <details><summary>Ganguli</summary>
 
 Regenerate Brahmanas that have thoroughly studied the Vedas, that have tranquillity in their souls, they that have subdued their wrath, obtain a high reward by means of their numerous sacrifices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदगळन्नु चॆन्नागि कलियुवुदरिंद, विविध मखगळन्नु यजिसुवुदरिंद, शांतात्म, जितक्रोध द्विजरु एनन्नु पडॆयुवरो; दुष्कृतकर्मि नररिंद लोभदिंद कूडिद कृपणराद अनार्य अकृतात्मरिंद एनन्नु पडॆयलु साध्यविल्लवो; आ महाफल, सुकृतकर्मिगळ परम गुरि, दुष्पापि मूढरिगॆ मुच्चिद आदरॆ योगिगळिगॆ तॆरॆदिरुव मार्गवे नानॆंदु तिळि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -526,6 +613,15 @@ That reward, however, is unattainable by men that are wicked in their deeds, ove
 Therefore, must thou know, O Brahmana that this reward which is obtained by persons having their souls under control and which is unobtainable by the ignorant and the foolish,--this which is attainable by asceticism alone,--is productive of high merit. And, O best of men, at those times when virtue and morality decrease and sin and immorality increase, I create myself in new forms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्तम! यावागलॆल्ल धर्मद अधोगतियागुत्तदॆयो मत्तु अधर्मवु तलॆयॆत्तुत्तदॆयो आवागलॆल्ल नानु नन्नन्नु सृष्टिसिकॊळ्ळुत्तेनॆ[^bmr_03_187_187_1].
+
+[^bmr_03_187_187_1]: ई श्लोकवु मुंदॆ भीष्मपर्वद भगवद्गीता पर्वदल्लियू बरुत्तदॆ ऎन्नुवुदन्नु गमनिसबेकु.
+
+सुरसत्तमरिगॆ अवध्यराद हिंसानुरक्तराद दैत्यरु मत्तु दारुण राक्षसरु ई लोकदल्लि यावाग हुट्टिकॊळ्ळुत्तारो आग नानु शुभकर्मिगळ मनॆगळल्लि मनुष्य देहवन्नु प्रवेशिसि ऎल्लवन्नू प्रशमनगॊळिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा यदा च धर्मस्य ग्लानिर्भवति सत्तम।  
@@ -560,6 +656,11 @@ Therefore, must thou know, O Brahmana that this reward which is obtained by pers
 And, O Muni, when fierce and malicious Daityas and Rakshasas that are incapable of being slain by even the foremost of the gods, are born on earth, I then take my birth in the families of virtuous men, and assuming human body restore tranquillity by exterminating all evils. Moved by my own maya, I create gods and men, and Gandharvas and Rakshasas, and all immobile things and then destroy them all myself (when the time cometh).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देव-मनुष्यरन्नु, गंधर्व-उरग-राक्षसरन्नु, स्थावर भूतगळन्नू सृष्टिसि, नन्न मायॆयिंद संहरिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सृष्ट्वा देवमनुष्यांस्तु गन्धर्वोरगराक्षसान् ।  
@@ -583,6 +684,11 @@ And, O Muni, when fierce and malicious Daityas and Rakshasas that are incapable 
 <details><summary>Ganguli</summary>
 
 For the preservation of rectitude and morality I assume a human form, and when the season for action cometh, I again assume forms that are inconceivable.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्मद कालदल्लि पुनः देहवन्नु चिंतिसि, मनुष्यदेहवन्नु प्रवेशिसि, गडियन्नु निर्धिष्टपडिसुवुदक्कागि नन्नन्नु नाने सृष्टिसिकॊळ्ळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -610,6 +716,13 @@ For the preservation of rectitude and morality I assume a human form, and when t
 In the Krita age I become white, in the Treta age I become yellow, in the Dwapara I have become red and in the Kali age I become dark in hue, I the Kali age, the proportion of immorality becometh three-fourths, (a fourth only being that of morality).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृतयुगदल्लि नन्न बण्ण बिळि, त्रेतायुगदल्लि नानु हळदि, द्वापरदल्लि कॆंपुबण्णवन्नु हॊंदि, कलियुगदल्लि कप्पागिरुत्तेनॆ[^bmr_03_187_187_2].
+
+[^bmr_03_187_187_2]: इदे अरण्यपर्वद तीर्थयात्रापर्वदल्लि हनुमंतनु भीमसेननिगॆ युगलक्षणगळन्नु वर्णिसुवाग इदन्ने हेळिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वेतः कृतयुगे वर्णः पीतस्त्रेतायुगे मम।  
@@ -630,6 +743,11 @@ In the Krita age I become white, in the Treta age I become yellow, in the Dwapar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कालवु अंत्यवागुवाग मुक्कालु भाग अधर्मवु इरुत्तदॆ. कालद अंत्यकालवु बंदाग नानु अतिदारुणनाद कालनागि एकांगियागि स्थावरजंगमगळॊंदिगॆ मूरु लोकगळन्नु संपूर्णवागि नाशपडिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -661,6 +779,15 @@ In the Krita age I become white, in the Treta age I become yellow, in the Dwapar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु त्रिवर्त्मा. सर्वात्म. सर्वलोकगळिगू सुखवन्नु तरुवव. साम्रट. ऎल्लियू इरुवव. अनंत, मत्तु विस्तारवागि गमिसबल्ल हृषीकेश.
+
+नानॊब्बने कालचक्रवन्नु नडॆसुत्तेनॆ. नानु ब्रह्म. नानु अरूपि. सर्वभूतगळन्नु शमनगॊळिसुत्तेनॆ. मत्तु सर्वलोकगळिगॆ बेकादुदन्नु माडुत्तेनॆ.
+
+मुनिसत्तम! विप्रेंद्र! हीगॆ नानु सर्वभूतगळल्लि नन्नन्नु संपूर्णवागि हॊक्किरुत्तेनॆ. आदरॆ यारू नन्नन्नु तिळिदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -700,6 +827,13 @@ In the Krita age I become white, in the Treta age I become yellow, in the Dwapar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! द्विज! नन्नॊळगॆ इरुवाग नीनु एनॆल्ल कष्टगळन्नु अनुभविसिदॆयो अदॆल्लवू निनगॆ सुखवन्नु तरुव श्रेयस्सिगागिये आगिवॆ.
+
+मुनिसत्तम! नीनु अल्लि लोकगळल्लिरुव एनॆल्ल स्थावरजंगमगळन्नु नोडिदॆयो अवॆल्लवू नाने. नन्निंदले विहितवागिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -750,6 +884,15 @@ And when the end of the Yuga cometh, assuming the fierce form of Death, alone I 
 I am the humbler of all pride; I am omnipresent; I am infinite; I am the Lord of the senses; and my prowess is great. O Brahmana, alone do I set a-going the wheel of Time; I am formless; I am the Destroyer of all creatures; and I am the cause of all efforts of all my creatures. O best of Munis, my soul completely pervadeth all my creatures, but, O foremost of all regenerate ones, no one knoweth me. It is me that the pious and the devoted worship in all the worlds. O regenerate one, whatever of pain thou hast felt within my stomach, know, O sinless one, that all that is for thy happiness and good fortune. And whatever of mobile and immobile objects thou hast seen in the world, everything hath been ordained by my Soul which is the Spring of all existence. The grandsire of all creatures is half my body; I am called Narayana, and I am bearer of the conch-shell, the discus and the mace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न शरीरद अर्ध सर्वलोक पितामह. नानु शंखचक्रगदॆगळन्नु हिडिदिरुववनु. नन्न हॆसरु नारायण.
+
+विप्रर्षे! सर्वलोकपितामह विश्वात्मनाद नानु ऒंदु सहस्र युगगळु कळॆयुववरॆगॆ मलगिरुत्तेनॆ.
+
+मुनिसत्तम! आ ऎल्ल कालवू ब्रह्मनु ऎच्चत्तुववरॆगॆ शिशुवल्लदिद्दरू शिशुविन रूपदल्लि इल्लिये इरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं नारायणो नाम शङ्खचक्रगदाधरः।  
@@ -785,6 +928,15 @@ I am the humbler of all pride; I am omnipresent; I am infinite; I am the Lord of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विप्र! विप्रर्षिगणपूजितनाद निन्निंद नानु बहळष्टु बारि संतुष्टनागि ब्रह्मरूपदल्लिरुवाग निनगॆ ई वरवन्नु नीडिद्दॆ.
+
+ऎल्लवू ऒंदे नीरागि स्थावरजंगमगळु नष्टवादुदन्नु नोडि नीनु गाबरिगॊंडॆ. आदुदरिंद नानु निनगॆ जगत्तन्नु तोरिसि तिळिसिदॆ.
+
+विप्रर्षे! नीनु नन्न शरीरवन्नु प्रवेशिसि अल्लि समस्त लोकवन्नू नोडि विस्मितनागि तिळियदादॆ. आग नानु नन्न बायियिंदले, सुरासुररिगू तिळियलिक्कागद, नानु यारॆंदु निनगॆ विवरिसिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -833,6 +985,11 @@ I know this, and it is for this that I showed thee the universe (within my stoma
 'Markandeya continued, 'Having said so unto me that wonderful Deity vanished, O son, from my sight!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्रर्षे! महातपस्वि भगवान् ब्रह्मनु ऎच्चॆत्तु एळुव तनक नीनु इल्लि सुखवागि तिरुगाडिकॊंडिरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आख्यातस्ते मया चात्मा दुर्ज्ञेयो हि सुरासुरैः ॥ ४६ ॥  
@@ -858,6 +1015,11 @@ I know this, and it is for this that I showed thee the universe (within my stoma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! सर्वलोकपितामहनु ऎच्चॆत्ताग एकांगियागि शरीरदिंदले आकाश, पृथ्वि, ज्योति, वायु, सलिलगळन्नू लोकगळल्लि बेरॆ एनॆल्ल स्थावरजंगमगळु इवॆयो अवॆल्लवन्नू सृष्टिसुत्तेनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -909,6 +1071,11 @@ I know this, and it is for this that I showed thee the universe (within my stoma
 I then beheld this varied and wondrous creation start into life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “मगू! अवनु हीगॆ हेळिद नंतर आ परमाद्भुत देवनु अंतर्धाननागुत्तानॆ, मत्तु नानु ई विचित्र बहुधाकारगळ प्रजॆगळन्नु नोडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वान्तर्हितस्तात स देवः परमाद्भुतः।  
@@ -932,6 +1099,11 @@ _मार्कण्डेयजी कहते हैं—_ तात य�
 <details><summary>Ganguli</summary>
 
 O king, O thou foremost of the Bharata race, I witnessed all this, so wonderful, O thou foremost of all virtuous men, at the end of the Yuga!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! भरतश्रेष्ठ! ऎल्ल धर्मभृतरल्लि श्रेष्ठ! ई रीति नानु युगक्षयवु प्राप्तवादाग आश्चर्यवन्नु कंडॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -959,6 +1131,11 @@ O king, O thou foremost of the Bharata race, I witnessed all this, so wonderful,
 And the Deity, of eyes large as lotus leaves, seen by me, in days of yore is this tiger among men, this Janardana who hath become thy relative!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! हिंदॆ पद्मनिभेक्षणनाद याव देवनन्नु नानु नोडिदॆनो अवने निन्न संबंधियाद जनार्दन.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः स देवो मया दृष्टः पुरा पद्मायतेक्षणः।  
@@ -978,6 +1155,11 @@ And the Deity, of eyes large as lotus leaves, seen by me, in days of yore is thi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! अवन वरदानदिंदले नन्न नॆनपु मरॆतुहोगिल्ल मत्तु दीर्घायुषियागि, स्वच्छंद मरणियागिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1002,6 +1184,11 @@ And the Deity, of eyes large as lotus leaves, seen by me, in days of yore is thi
 <details><summary>Ganguli</summary>
 
 It is in consequence of the boon granted to me by this one that memory doth not fail me, that the period of my life, O son of Kunti, is so long and death itself is under my control. This is that ancient and supreme Lord Hari of inconceivable soul who hath taken his birth as Krishna of the Vrishni race, and who endued with mighty arms, seemeth to sport in this world!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवने ई कृष्ण, वार्ष्णेय, पुराण पुरुष, विभु, हरि, अचिंत्यात्म, महाभुज. आडुववनंतॆ कुळितुकॊंडिरुववनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1029,6 +1216,11 @@ It is in consequence of the boon granted to me by this one that memory doth not 
 This one is Dhatri and Vidhatri, the Destroyer of all the Eternal, the bearer of the Sreevatsa mark on his breast, the Lord of the lord of all creatures, the highest of the high, called also Govinda!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवने धाता, विधाता, मत्तु सात्वतर संहर्ता, श्रीवत्सवक्ष, गोविंद, प्रजापतिपति मत्तु प्रभु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष धाता विधाता च संहर्ता चैव शाश्वतः।  
@@ -1054,6 +1246,11 @@ This one is Dhatri and Vidhatri, the Destroyer of all the Eternal, the bearer of
 Beholding this foremost of all gods, this ever-victorious Being, attired in yellow robes, this chief of the Vrishni race, my recollection cometh back to me!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई वृष्णिशार्दूलनन्नु नोडिदाग इवनु आदिदेव, अज, विष्णु, पुरुष, पीतवाससनॆंदु ननगॆ नॆनपायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वेमं वृष्णिप्रवरं स्मृतिर्मामियमागता ।  
@@ -1077,6 +1274,11 @@ Beholding this foremost of all gods, this ever-victorious Being, attired in yell
 <details><summary>Ganguli</summary>
 
 This Madhava is the father and mother of all creatures! Ye bulls of the Kuru race, seek ye the refuge of this Protector!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरवर्षभ! ई ऎल्ल इरुववुगळ मातापितनाद ई माधव शरण्यनल्लि शरणु होगु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1115,6 +1317,11 @@ This Madhava is the father and mother of all creatures! Ye bulls of the Kuru rac
 Vaisampayana continued, "Thus addressed, the sons of Pritha and those bulls among men--the twins, along with Draupadi, all bowed down unto Janardana. And that tiger among men deserving of every respect thus revered by the sons of Pandu, then consoled them all with words of great sweetness."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवनु हीगॆ हेळलु पार्थरु मत्तु पुरुषर्षभ यमळरु द्रौपदि कृष्णॆयॊडगूडि जनार्दननिगॆ नमस्करिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ताश्च ते पार्था यमौ च पुरुषर्षभौ।  
@@ -1135,6 +1342,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! मानार्हरॆंदु मन्निसिद अवरन्नु हिंदिरुगि अवनु परम प्रीतियिंद यथाविधियागि संतविसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चैतान् पुरुषव्याघ्र साम्ना परमवल्गुना।  
@@ -1144,6 +1356,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरश्रेष्ठ! फिर सम्माननीय श्रीकृष्णने भी इन सबका विधिपूर्वक समादर करते हुए परम मधुर सान्त्वनापूर्ण वचनोंद्वारा इन्हें सब प्रकारसे आश्वासन दिया॥५९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि मार्कंडेयसमस्यापर्वदल्लि भविष्यकथनदल्लि नूराऎंभत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

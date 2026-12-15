@@ -14,6 +14,11 @@ title_full = "047 अभिमन्युका पराक्रम, छः �
 
 अभिमन्युका पराक्रम, छः महारथियोंके साथ घोर युद्ध और उसके द्वारा वृन्दारक तथा दस हजार अन्य राजाओंके सहित कोसलनरेश बृहद्बलका वध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+षड्रथरॊडनॆ एकांगियागि युद्धमाडुत्ता अभिमन्युवु कोसलाधिप बृहद्बलनन्नु वधिसिदुदु (1-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "047 अभिमन्युका पराक्रम, छः �
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, 'While the youthful and invincible son of Subhadra, never retreating from battle, was, after penetrating into our array, engaged in achieving feats worthy of his lineage, borne by his three-year old steeds of great might and of the best breed, and apparently trotting in the welkin, what heroes of my army encompassed him?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “हागॆ प्रवेशिसिद तरुण, अपराजित, कुलानुरूप कर्मगळन्नॆसगुत्तिद्द, संग्रामदिंद पलायन माडदिद्द, केवल मूरु वर्षद बलशाली अश्वगळिंद ऒय्यल्पडुत्तिद्द, आकाशदल्लि हारिकॊंडु युद्धमाडुववनंतिद्द सौभद्रनन्नु याव शूररु तडॆदरु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -82,6 +92,11 @@ _धृतराष्ट्र बोले—_ संजय! कभी पर�
 "Sanjaya said, 'Having penetrated into our array, Abhimanyu of Pandu's race, by means of his sharp shafts, made all the kings turn away from the fight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “पांडुनंदन अभिमन्युवु प्रवेशिसुत्तले निन्नवर सर्व पार्थिवरन्नू निशित शरगळन्नु विमुखरन्नागि माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिमन्युः प्रविश्यैतांस्तावकान् निशितैः शरैः।  
@@ -105,6 +120,11 @@ _संजयने कहा—_ राजन्! पाण्डुकुल�
 <details><summary>Ganguli</summary>
 
 Then Drona, and Kripa, and Karna, and Drona's son, and Vrihadvala and Kritavarman, the son of Hridika,--these six car-warriors,--encompassed him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नादरो द्रोण, कृप, कर्ण, द्रौणि, बृहद्बल मत्तु कृतवर्म ई षड्रथरु सुत्तुवरॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -138,6 +158,11 @@ Then Drona, and Kripa, and Karna, and Drona's son, and Vrihadvala and Kritavarma
 As regards the other combatants of thy army, beholding that Jayadratha had taken upon himself the heavy duty (of keeping off the Pandavas), they supported him, O king, by rushing against Yudhishthira. Many amongst them, endued with great strength, drawing their bows full six cubits long, showered on the heroic son of Subhadra arrowy downpours like torrents of rain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! सैंधवन मेलॆ गुरुतर भारविद्दुदन्नु नोडि निन्न सैन्यवु युधिष्ठिरनन्नु आक्रमणिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा तु सैन्धवे भारमतिमात्रं समाहितम्।  
@@ -163,6 +188,11 @@ As regards the other combatants of thy army, beholding that Jayadratha had taken
 Subhadra's son, however, that slayer of hostile heroes, paralysed by his shafts all those great bowmen, conversant with every branch of learning.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इतर वीररु तालमात्रद चापगळन्नु टेंकरिसुत्ता सौभद्रन मेलॆ शरांबुगळन्नु सुरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौभद्रमितरे वीरमभ्यवर्षन् शराम्बुभिः ।  
@@ -182,6 +212,11 @@ Subhadra's son, however, that slayer of hostile heroes, paralysed by his shafts 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परवीरह सौभद्रनु आ ऎल्ल महेष्वासरन्नू  सर्वविद्यॆगळल्लियू परिणितरागिद्दवरन्नु बाणगळिंद तडॆगट्टिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -208,6 +243,11 @@ Subhadra's son, however, that slayer of hostile heroes, paralysed by his shafts 
 <details><summary>Ganguli</summary>
 
 And he pierced Drona with fifty arrows and Vrihadvala with twenty. And piercing Kritavarman with eighty shafts, he pierced Kripa with sixty. And the son of Arjuna pierced Aswatthaman with ten arrows equipped with golden wings, endued with great speed and shot from his bow drawn to its fullest stretch.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणनन्नु ऐवत्तरिंद मत्तु बृहद्बलनन्नु इप्पत्तरिंद हॊडॆदु, कृतवर्मनन्नु ऎंभत्तु मत्तु कृपनन्नु अरवत्तु शिलीमुखगळिंद हॊडॆदु, आर्जुनियु अश्वत्थामनन्नु रुक्मपुंखगळ महावेगद हत्तु बाणगळन्नु किवियवरॆगॆ ऎळॆदु हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -237,6 +277,11 @@ And he pierced Drona with fifty arrows and Vrihadvala with twenty. And piercing 
 And the son of Phalguni pierced Karna, in the midst of his foes, in one of his cars, with a bright, well-tempered, and bearded arrow of great force.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+फाल्गुनियु शत्रुगळ मध्यदल्लिद्द कर्णन किविगॆ डॊंकागिद्द पीत निशित परम बाणदिंद हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कर्णं कर्णिना कर्णे पीतेन च शितेन च।  
@@ -260,6 +305,11 @@ And the son of Phalguni pierced Karna, in the midst of his foes, in one of his c
 <details><summary>Ganguli</summary>
 
 Felling the steeds yoked to Kripa's car, as also both his Parshni charioteers, Abhimanyu pierced Kripa himself in the centre of the chest with ten arrows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृपन ऎरडू अश्वगळन्नू इब्बरु पार्ष्णिसारथिगळन्नू हॊडॆदुरुळिसि अवन ऎदॆगॆ हत्तु बाणगळिंद हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -287,6 +337,11 @@ Felling the steeds yoked to Kripa's car, as also both his Parshni charioteers, A
 The mighty Abhimanyu, then, in the very sight of thy heroic sons, slew the brave Vrindaraka, that enhancer of the fame of the Kurus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग निन्न पुत्ररु मत्तु वीररु नोडुत्तिद्दंतॆये आ बलशालियु कुरुगळ कीर्तिवर्धन वीर वृंदारकनन्नु संहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वृन्दारकं वीरं कुरूणां कीर्तिवर्धनम्।  
@@ -306,6 +361,11 @@ The mighty Abhimanyu, then, in the very sight of thy heroic sons, slew the brave
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्रेष्ठ अमित्ररॊंदिगॆ भयगॊळ्ळदे युद्धमाडुत्तिद्द आ श्रेष्ठनन्नु द्रौणियु इप्पत्तैदु क्षुद्रकगळिंद हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -330,6 +390,11 @@ The mighty Abhimanyu, then, in the very sight of thy heroic sons, slew the brave
 <details><summary>Ganguli</summary>
 
 While Abhimanyu was thus engaged in fearlessly slaying one after another the foremost warriors among his enemies, Drona's son Aswatthaman pierced him with five and twenty small arrows. The son of Arjuna, however, in the very sight of all the Dhartarashtras quickly pierced Aswatthaman in return, O sire, with many whetted shafts. Drona's son, however, in return, piercing Abhimanyu. with sixty fierce arrows of great impetuosity and keen sharpness, failed to make him tremble, for the latter, pierced by Aswatthaman, stood immovable like the Mainaka mountain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मारिष! आर्जुनियादरो कूडले धार्तराष्ट्ररु नोडुत्तिद्दंतॆये अश्वत्थामनन्नु निशित बाणगळिंद तिरुगि हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -357,6 +422,11 @@ While Abhimanyu was thus engaged in fearlessly slaying one after another the for
 Endued with great energy, the mighty Abhimanyu then pierced his antagonist with three and seventy straight arrows, equipped with wings of gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु द्रौणियु अरवत्तु तिग्मधारॆ, तेजस्वि उग्र बाणगळिंद हॊडॆयलु अवनु मैनाक पर्वतदंतॆ नडुगदे निंतिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्ट्या शराणां तं द्रौणिस्तिग्मधारैः सुतेजनैः।  
@@ -382,6 +452,11 @@ Endued with great energy, the mighty Abhimanyu then pierced his antagonist with 
 Drona then, desirous of rescuing his son, pierced Abhimanyu with a hundred arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महातेजस्वि बलवाननु अपकारि द्रौणियन्नु तिरुगि ऎप्पत्मूरु हेमपुंख जिह्मगगळिंद हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु द्रौणिं त्रिसप्तत्या हेमपुङ्खैरजिह्मगैः।  
@@ -405,6 +480,11 @@ Drona then, desirous of rescuing his son, pierced Abhimanyu with a hundred arrow
 <details><summary>Ganguli</summary>
 
 And Aswatthaman pierced him with sixty arrows, desirous of rescuing his father.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्रन मेलिन प्रीतियिंद द्रोणनु अवन मेलॆ नूरु बाणगळन्नु प्रयोगिसिदनु. मत्तु रणदल्लि तंदॆयन्नु रक्षिसुव सलुवागि अश्वत्थामनु ऎंटु बाणगळन्नू, कर्णनु इप्पत्तॆरडु भल्लगळन्नु, कृतवर्मनु हदिनाल्कु, बृहद्बलनु ऐवत्तन्नू, कृप शारद्वतनु हत्तन्नु प्रहरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -457,6 +537,11 @@ And Karna struck him with two and twenty broad-headed arrows and Kritavarman str
 Abhimanyu, however, pierced each of these in return with ten shafts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरन्नू तिरुगि हत्तु हत्तु बाणगळिंद हॊडॆदु सौभद्रनु ऎल्लॆडॆगळिंद निशित शरगळिंद अवरन्नु गायगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्तु प्रत्यवधीत् सर्वान् दशभिर्दशभिः शरैः।  
@@ -480,6 +565,11 @@ Abhimanyu, however, pierced each of these in return with ten shafts.
 <details><summary>Ganguli</summary>
 
 The ruler of the Kosala struck Abhimanyu, in the chest with a barbed arrow. Abhimanyu, however, quickly felled on the earth his antagonist's steeds and standard and bow and charioteer.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन ऎदॆगॆ गुरियिट्टु कोसलाधिप बृहद्बलनु कर्णियन्नु प्रयोगिसिदनु. आग अभिमन्युवु अवन कुदुरॆगळन्नू, ध्वजवन्नू, चापवन्नू, सूतनन्नू नॆलक्कुरुळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -513,6 +603,11 @@ The ruler of the Kosala struck Abhimanyu, in the chest with a barbed arrow. Abhi
 The ruler of the Kosalas, then, thus deprived of his car, took up a sword and wished to sever from Abhimanyu's trunk his beautiful head, decked with ear-rings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग विरथनाद कोसलराजनु खड्ग-गुराणिगळन्नु हिडिदु फाल्गुनिय शरीरदिंद कुंडल सहित शिरस्सन्नु अपहरिसलु मुंदादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ कोसलराजस्तु विरथः खड्‌गचर्मभृत्।  
@@ -538,6 +633,11 @@ The ruler of the Kosalas, then, thus deprived of his car, took up a sword and wi
 Abhimanyu then pierced king Vrihadvala, the ruler of the Kosalas, in the chest, with a strong arrow. The latter then, with riven heart, fell down.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु कोसलर ऒडॆय राजपुत्र बृहद्बलन ऎदॆयन्नु बाणदिंद हॊडॆयलु अवनु हृदयवॊडॆदु बिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कोसलानामधिपं राजपुत्रं बृहद्बलम्।  
@@ -561,6 +661,11 @@ Abhimanyu then pierced king Vrihadvala, the ruler of the Kosalas, in the chest, 
 <details><summary>Ganguli</summary>
 
 Beholding this, ten thousand illustrious kings broke and fled.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अशिव मातुगळन्नाडुत्ता खड्ग-कार्मुकगळन्नु हिडिदु बरुत्तिद्द हत्तु साविर महात्मरन्नु सदॆबडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -594,6 +699,11 @@ Those kings, armed with swords and bows, fled away, uttering words inimical (to 
 [^g7_7_45_2_n3]: I expand the 5th a little to make the sense clear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ बृहद्बलनन्नु संहरिसि सौभद्रनु रणदल्लि निन्न मुहेष्वास योधरन्नु शरांबुगळिंद मुच्चि भयपडिसुत्ता संचरिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा बृहद्‌बलं हत्वा सौभद्रो व्यचरद् रणे।  
@@ -603,6 +713,11 @@ Those kings, armed with swords and bows, fled away, uttering words inimical (to 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार महाधनुर्धर अभिमन्यु बृहद्‌बलका वध करके आपके योद्धाओंको अपने बाणरूपी जलकी वर्षासे स्तब्ध करता हुआ रणक्षेत्रमें विचरने लगा॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोणपर्वदल्लि अभिमन्युवधपर्वदल्लि बृहद्बलवध ऎन्नुव नल्वत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

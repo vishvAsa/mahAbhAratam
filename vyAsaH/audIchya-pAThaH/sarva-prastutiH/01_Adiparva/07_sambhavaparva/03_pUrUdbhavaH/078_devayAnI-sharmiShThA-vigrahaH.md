@@ -24,6 +24,11 @@ title_full = "078 देवयानी और शर्मिष्ठाका
 
 देवयानी और शर्मिष्ठाका कलह, शर्मिष्ठाद्वारा कुएँमें गिरायी गयी देवयानीको ययातिका निकालना और देवयानीका शुक्राचार्यजीके साथ वार्तालाप
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जगळदल्लि शर्मिष्ठॆयु देवयानियन्नु बाविगॆ बीळिसिदुदु (1-15). ययातियु देवयानियन्नु बावियिंद मेलॆत्तुवुदु (16-20). देवयानियु तंदॆयल्लि शर्मिष्ठॆय तप्पिगॆ सिशिक्षिसलु केळिकॊळ्ळुवुदु (21-36).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -44,6 +49,11 @@ title_full = "078 देवयानी और शर्मिष्ठाका
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'The dwellers in heaven became exceedingly glad in welcoming Kacha who had mastered the wonderful science. And, O bull of Bharata's race, the celestials then learnt that science from Kacha and considered their object already achieved. And assembling together, they spoke unto him of a hundred sacrifices, saying, 'The time hath come for showing prowess.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भरतर्षभ! विद्यॆयन्नु कलितु बंद कचनन्नु पडॆदु दिवौकसरु बहळ संतसगॊंडरु. कचनिंद आ विध्यॆयन्नु पडॆदु कृतार्थरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -76,6 +86,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Slay thy foes, O Purandara!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वरू सेरि शतक्रतुविगॆ हेळिदरु: “पुरंदर! शत्रुगळन्नु संहरिसि निन्न विक्रमवन्नु अवरिगॆ तोरिसुव काल बंदिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्व एव समागम्य शतक्रतुमथाब्रुवन्।  
@@ -99,6 +114,11 @@ Slay thy foes, O Purandara!'
 <details><summary>Ganguli</summary>
 
 And thus addressed, Maghavat, then accompanied by the celestials, set out, saying, 'So be it.' But on his way he saw a number of damsels.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“हागॆये आगलि” ऎंदु हेळिद मघवतनु त्रिदशरॆल्लरन्नू सेरिकॊंडु हॊरटनु. अवरु वनदल्लि स्त्रीयरन्नु कंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -131,6 +151,11 @@ And thus addressed, Maghavat, then accompanied by the celestials, set out, sayin
 These maidens were sporting in a lake in the gardens of the Gandharva Chitraratha. Changing himself into wind, he soon mixed up the garments of those maidens which they had laid on the bank. A little while after, the maidens, getting up from the water, approached their garments that had, indeed, got mixed up with one another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चैत्ररथनंतिरुव वनदल्लि कन्यॆयरु जलक्रीडॆयाडुत्तिद्दरु. आग अवनु वायु रूपवन्नु ताळि अवर वस्त्रगळन्नॆल्ला अदलु बदलु माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रीडन्तीनां तु कन्यानां वने चैत्ररथोपमे।  
@@ -161,6 +186,13 @@ These maidens were sporting in a lake in the gardens of the Gandharva Chitrarath
 <details><summary>Ganguli</summary>
 
 And it so happened that from the intermingled heap, the garments of Devayani were appropriated by Sarmishtha, the daughter of Vrishaparvan, from ignorance that it was not hers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरू ऒट्टिगे नीरिनिंद हॊरबंद कन्यॆयरु अदलु बदलाद वस्त्रगळल्लि तमगॆ सिक्क वस्त्रगळन्नु धरिसिकॊंडरु.
+
+देवयानिय वस्त्रवन्नु वृषपर्वणन मगळु शर्मिष्ठॆयु अदु तन्नदल्ल ऎंदु तिळियदे धरिसिकॊंडळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -198,6 +230,11 @@ And it so happened that from the intermingled heap, the garments of Devayani wer
 And, O king, thereupon, between them, Devayani and Sarmishtha, then ensued a dispute. And Devayani said, 'O daughter of the Asura (chief), why dost thou take my attire, being, as thou art, my disciple?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! ई रीति देवयानि मत्तु शर्मिष्ठॆयरल्लि इदे विषयद कुरितु मनस्ताप मत्तु तप्पु तिळुवळिकॆगळु उंटादवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तयोर्मिथस्तत्र विरोधः समजायत ।  
@@ -227,6 +264,11 @@ And, O king, thereupon, between them, Devayani and Sarmishtha, then ensued a dis
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवयानियु हेळिदळु: “नन्न शिष्यॆ असुरि नीनु हेगॆ नन्न वस्त्रवन्नु धरिसिद्दीयॆ? ऒळ्ळॆय नडतॆयन्नु कळॆदुकॊंड निनगॆ ऎंदू श्रेयस्सु उंटागलारदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -268,6 +310,11 @@ _देवयानी बोली—_ अरी दानवकी बेट�
 As thou art destitute of good behaviour, nothing good can happen to thee!' Sarmishtha, however, quickly replied, 'Thy father occupying a lower seat, always adoreth with downcast looks, like a hired chanter of praises, my father, whether he sitteth at his ease or reclineth at full length! Thou art the daughter of one that chanteth the praises of others, of one that accepteth alms. I am the daughter of one who is adored, of one who bestoweth alms instead of ever accepting them! Beggar-woman as thou art, thou art free to strike thy breast, to use ill words, to vow enmity to me, to give way to thy wrath. Acceptress of alms, thou weepest tears of anger in vain!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शर्मिष्ठॆयु हेळिदळु: “नन्न तंदॆयु कुळितिरलि अथवा मलगिरलि, निन्न तंदॆयु अवनिगिंथ कॆळ स्थानदल्लि निंतु विनीतनागि श्लाघनीयवागि स्तुतिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसीनं च शयानं च पिता ते पितरं मम।  
@@ -301,6 +348,13 @@ _शर्मिष्ठाने कहा—_ अरी! मेरे पि�
 <details><summary>Ganguli</summary>
 
 If so minded, I can harm thee, but thou canst not.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्तुतिसुव, स्वीकरिसुव, बेडुववन मगळु नीनु. नानु स्तुतिसल्पडुव, कॊडुव मत्तु एनन्नू स्वीकरिसदे इरुववन मगळु.
+
+भिक्षुकी! अनायुधळाद मत्तु यार बॆंबलवू इल्लद नीनु नन्न मुंदॆ थरथरिसुत्तीयॆ. निन्न सरिसाटियादवळन्नु हुडुकिको. नानु निन्नन्नु नन्न सरिसाटियॆंदु परिगणिसुवुदिल्ल.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -370,6 +424,11 @@ Thou desirest to quarrel. But know thou that I do not reckon thee as my equal!'
 "Vaisampayana continued, 'Hearing these words, Devayani became exceedingly angry and began to pull at her clothes. Sarmishtha thereupon threw her into a well and went home. Indeed, the wicked Sarmishtha believing that Devayani was dead, bent her steps home-wards in a wrathful mood.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “सिट्टिनिंद देवयानियु तन्न बट्टॆगळन्नु हरियतॊडगिदळु. शर्मिष्ठॆयु अवळन्नु ऒंदु बावियॊळगॆ दूडि तन्न नगरक्कॆ तॆरळिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुच्छ्रयं देवयानीं गतां सक्तां च वाससि ॥ १२ ॥  
@@ -406,6 +465,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "After Sarmishtha had left, Yayati the son of Nahusha soon came to that spot.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पापनिश्चयॆ शर्मिष्ठॆयु अवळु तीरिकॊंडळॆंदु योचिसुत्ता, क्रोधवशात् बावियल्लि इणुकि नोडदे तन्न मनॆगॆ हॊरटु होदळु.
+
+इदे समयदल्लि नहुषात्मज ययातियु जिंकॆयॊंदन्नु अरसुत्ता अल्लिगॆ बंदनु. अवन सारथियु बळलिद्दनु. कुदुरॆगळु बळलिद्दवु मत्तु अवनू कूड बहळष्टु बायारिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनवेक्ष्य ययौ वेश्म क्रोधवेगपरायणा।  
@@ -425,6 +491,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नाहुषनु बत्तिहोगिद्द आ बावियल्लि इणुकिदाग अल्लि आ अग्निशिखॆयंथह तेजोमय कन्यॆयन्नु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -467,6 +538,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 The king had been out a-hunting. The couple of horses harnessed to his car and the other single horse with him were all fatigued. And the king himself was thirsty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ देवकन्यॆयंथ रूपवतियन्नु नोडिद नृपश्रेष्ठनु संतयिसुत्ता, अत्यंत मृदु मातुगळिंद केळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददर्श राजा तां तत्र कन्यामग्निशिखामिव।  
@@ -486,6 +562,11 @@ The king had been out a-hunting. The couple of horses harnessed to his car and t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ताम्रबण्णद उगुरुगळु मत्तु सुंदर मणिकुंडलगळन्नु हॊंदिरुव श्याम सुंदरि यारु नीनु? याव कारणदिंदागि नीनु ई रीति निट्टुसिरु बिडुत्ता व्याकुलळागिद्दीयॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -516,6 +597,11 @@ The king had been out a-hunting. The couple of horses harnessed to his car and t
 <details><summary>Ganguli</summary>
 
 And the son of Nahusha saw a well that was by. And he saw that it was dry. But in looking down into it, he saw a maiden who in splendour was like a blazing fire. And beholding her within it, the blessed king addressed that girl of the complexion of the celestials, soothing her with sweet words.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हुल्लु गिडगंटिगळिंद तुंबिद ई बावियल्लि हेगॆ बिद्दॆ? सुमध्यमे! नीनु यार मगळु? ऎल्लवन्नू सविस्तारवागि हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -554,6 +640,11 @@ And the son of Nahusha saw a well that was by. And he saw that it was dry. But i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवयानियु हेळिदळु: “देवतॆगळिंद हतरागि बिद्द दैत्यरन्नु तन्न विद्यॆयिंद मेलॆब्बिसुव शुक्रन मगळु नानु. आदरॆ अवनिगॆ नानु ई स्थितियल्लिरुवुदु तिळिदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -639,6 +730,13 @@ _ययातिने कहा—_ भद्रे! मैं राजा न
 Thou seemest to be greatly perturbed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ताम्रनखांगुलिगळन्नु हॊंदिद ई नन्न बलगैयन्नु हिडिदु नन्नन्नु मेलॆत्तु. नीनु ऒळ्ळॆय कुलदवनु ऎंदु ननगॆ तोरुत्तिदॆ.
+
+नीनु शांतस्वभावदवनू, वीरवंतनू, यशस्वियू ऎंदु तिळियुत्तेनॆ. ई बावियल्लि बिद्दिरुव नन्नन्नु नीनु मेलॆत्तबेकु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष मे दक्षिणो राजन् पाणिस्ताम्रनखाङ्‌गुलिः ॥ २० ॥  
@@ -682,6 +780,11 @@ Thou seemest to be greatly perturbed.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवळु ब्राह्मण स्त्रीयॆंदु तिळिद नहुषात्मजनु अवळ बलगैयन्नु हिडिदु अवळन्नु आ बावियिंद मेलॆत्तिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -776,6 +879,11 @@ How, indeed, hast thou fallen into this well covered with creepers and long gras
 "Vaisampayana continued, 'King Yayati, learning that she was a Brahmana's daughter, raised her from that well by catching hold of her right hand.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बेगनॆ अवळन्नु आ बावियिंद मेलक्कॆळद नराधिप ययातियु आ सुश्रोणियिंद बीळ्कॊंडु तन्न नगरक्कॆ तॆरळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आमन्त्रयित्वा सुश्रोणीं ययातिः स्वपुरं ययौ।  
@@ -845,6 +953,11 @@ _तब धायने पूछा—_ भद्रे! यह तुम्ह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवयानियु हेळिदळु: “घूर्णिके! बेगनॆ होगि नन्न तंदॆगॆ नडॆदुदॆल्लवन्नू वरदिमाडु. इंदिनिंद नानु वृषपर्वन नगरवन्नु प्रवेशिसलु निराकरिसुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वरितं घूर्णिके गच्छ शीघ्रमाचक्ष्व मे पितुः ॥ २५ ॥  
@@ -897,6 +1010,17 @@ _देवयानीने कहा—_ घूर्णिके! तुम �
 "Vaisampayana continued, 'Ghurnika, thus commanded, repaired quickly to the mansion, of the Asura chief, where she saw Kavya and spoke unto him with her perception dimmed by anger. And she said, 'I tell thee, O great Brahmana, that Devayani hath been ill-used, O fortunate one, in the forest by Sarmishtha, the daughter of Vrishaparvan.' And Kavya, hearing that his daughter had been ill-used by Sarmishtha speedily went out with a heavy heart, seeking her in the woods. And when he found her in the woods, he clasped her with affection and spoke unto her with voice choked with grief, 'O daughter, the weal or woe that befalleth people is always due to their own faults. Thou hast therefore some fault, I ween, which hath been expiated thus.' Hearing this Devayani replied, 'Be it a penalty or not, listen to me with attention. O, hear that all Sarmishtha, the daughter of Vrishaparvan, hath said unto me. Really hath she said that thou art only the hired chanter of the praises of the Asura king! Even thus hath she--that Sarmishtha, Vrishaparvan's daughter,--spoken to me, with reddened eyes, these piercing and cruel words, 'Thou art the daughter of one that ever chanteth for hire the praises of others, of one that asketh for charities, of one that accepteth alms; whereas I am the daughter of one that receiveth adorations, of one that giveth, of one that never accepteth anything as gift!' These have been the words repeatedly spoken unto me by the proud Sarmishtha, the daughter of Vrishaparvan, with eyes red with anger. If, O father, I am really the daughter of a hired chanter of praises, of one that accepteth gifts, I must offer my adorations in the hope of obtaining her grace! Oh, of this I have already told her!'
 
 "Sukra replied, 'Thou art, O Devayani, no daughter of a hired adorer, of one that asketh for alms and accepteth gifts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “घूर्णिकॆयु त्वरॆमाडि असुरमंदिरवन्नु प्रवेशिसि, अल्लि काव्यनन्नु कंडु, दुगुडदिंद ई रीति हेळिदळु:
+
+“महाप्राज्न! महाभाग! नानु हेळुवुदन्नु केळु. वृषपर्वन मगळु शर्मिष्ठॆयु वनदल्लि देवयानियन्नु हॊडॆदळु.”
+
+तन्न मगळन्नु शर्मिष्ठॆयु हॊडॆदळु ऎंदु केळि दुःखितनाद काव्यनु तक्षणवे मगळन्नु हुडुकुत्ता वनक्कॆ होदनु.
+
+वनदल्लि मगळु देवयानियन्नु कंड काव्यनु तन्न बाहुगळिंद अवळन्नु बिगिदप्पि, दुःखभरितनागि ई मातुगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -958,6 +1082,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“तावे माडिद तप्पुगळिंदागि जनरु सुख-दुःखगळॆल्लवन्नू अनुभविसुत्तारॆ. ई अवस्थॆयन्नु पडॆदिरुव नीनू कूड यावुदो पापवन्नु माडिरबेकु ऎंदु ननगन्निसुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निष्कृतिर्मेऽस्तु वा मास्तु शृणुष्वावहितो मम ॥ ३१ ॥
@@ -994,6 +1123,11 @@ _देवयानी बोली—_ पिताजी! मुझे अप�
 Thou art the daughter of one that adores none, but of one that is adored by all!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवयानियु हेळिदळु: “नन्न तप्पिरबहुदु अथवा इल्लदिरबहुदु. नानु हेळुवुदन्नु गमनविट्टु केळु. वृषपर्वन मगळु शर्मिष्ठॆयु सत्यवन्ने नुडिदिरबहुदु. नीनु दैत्यर हॊगळु भट्टनॆंदु अवळु हेळिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शर्मिष्ठया यदुक्तास्मि दुहित्रा वृषपर्वणः।  
@@ -1017,6 +1151,11 @@ Thou art the daughter of one that adores none, but of one that is adored by all!
 <details><summary>Ganguli</summary>
 
 Vrishaparvan himself knoweth it, and Indra, and king Yayati too.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वार्षपर्वणी शर्मिष्ठॆयु कण्णुगळन्नु कॆंपुमाडि क्रोधदिंद ई रीति नोयिसुव तीक्ष्ण मातुगळन्नाडिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1044,6 +1183,11 @@ Vrishaparvan himself knoweth it, and Indra, and king Yayati too.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“बेडुव मत्तु तॆगॆदुकॊळ्ळुव हॊगळु भट्टन मगळु नीनु. नानादरू हॊगळिसिकॊळ्ळुववन, कॊडुववन मत्तु बेरॆयवरिंद एनन्नू स्वीकरिसदे इरुववन मगळु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्तुवतो दुहिता नित्यं याचतः प्रतिगृह्णतः।  
@@ -1067,6 +1211,11 @@ Vrishaparvan himself knoweth it, and Indra, and king Yayati too.
 <details><summary>Ganguli</summary>
 
 That inconceivable Brahma, that unopposable Godhead, is my strength!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृषपर्वन मगळु शर्मिष्ठॆयु सिट्टिनिंद कण्णन्नु कॆंपुमाडिकॊंडु सॊक्किनिंद उब्बि मेलिंद मेलॆ इदे मातुगळन्नाडिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1097,6 +1246,11 @@ That inconceivable Brahma, that unopposable Godhead, is my strength!
 <details><summary>Ganguli</summary>
 
 The self-create, himself, gratified by me, hath said that I am for aye the lord of that which is in all things on Earth or in Heaven! I tell thee truly that it is I who pour rain for the good of creatures and who nourish the annual plants that sustain all living things!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ नानु हॊगळुभट्टन, बेडुववन मत्तु तॆगॆदुकॊळ्ळुवन मगळे आगिद्दरॆ नानु अवळिगिष्टवादुदन्नु माडुत्तेनॆंदु नन्न सखि शर्मिष्ठॆगॆ हेळिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1154,6 +1308,11 @@ The self-create, himself, gratified by me, hath said that I am for aye the lord 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शुक्रनु हेळिदनु: “भद्रे! देवयानि! नीनु हॊगळु भट्टन मगळल्ल! बेडुववन मत्तु तॆगॆदुकॊळ्ळुववन मगळू अल्ल! ऎल्लरिंद स्तुतिसल्पडुव मत्तु यार स्तुतियन्नू माडदवन मगळु नीनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्तुवतो दुहिता न त्वं याचतः प्रतिगृह्णतः।  
@@ -1173,6 +1332,11 @@ _शुक्राचार्यने कहा—_ देवयानी! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अचिंत्यनू निर्द्वंद्यनू आद ईश्वर ब्रह्मने नन्न बलवॆंदु वृषपर्वनू, इंद्रनू, मत्तु राज नहुषनू अरितुकॊंडिद्दारॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1277,6 +1441,11 @@ _शुक्राचार्यने कहा—_ देवयानी! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! देवयानी इस प्रकार विषादमें डूबकर क्रोध और ग्लानिसे अत्यन्त कष्ट पा रही थी, उस समय पिताने सुन्दर मधुर वचनोंद्वारा उसे समझाया॥४१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि ययाति-उपाख्यानदल्लि ऎप्पत्त्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

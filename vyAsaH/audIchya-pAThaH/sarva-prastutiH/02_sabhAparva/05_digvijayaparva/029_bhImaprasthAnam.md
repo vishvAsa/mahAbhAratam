@@ -20,6 +20,11 @@ title_full = "029 भीमसेनका पूर्व दिशाको �
 
 भीमसेनका पूर्व दिशाको जीतनेके लिये प्रस्थान और विभिन्न देशोंपर विजय पाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीमसेननु पूर्वदिक्किन राजरन्नु गॆद्दुदु (1-10). शिशुपालनिंद सत्कृतनादुदु (11-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -41,6 +46,13 @@ title_full = "029 भीमसेनका पूर्व दिशाको �
 <details><summary>Ganguli</summary>
 
 Vaisampayana said,--in the meantime, Bhimasena also endued with great energy, having obtained the assent of Yudhishthira the just marched towards the eastern direction. And the tiger among the Bharatas, possessed of great valour and ever increasing the sorrows of his foes, was accompanied by a mighty host with the full complement of elephants and horses and cars, well-armed and capable of crushing all hostile kingdoms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदे समयदल्लि वीर्यवान् भीमसेननु धर्मराजन अनुमतियन्नु पडॆदु पूर्वदिक्किन कडॆ हॊरटनु.
+
+परराष्ट्रगळन्नु सदॆबडियुव महा बलचक्रदिंदॊडगूडि शत्रुगळ शोकवन्नु वृद्धिसुत्ता आ भरतशार्दूलनु मुंदुवरॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -87,6 +99,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 That tiger among men, the son of Pandu, going first into the great country of the Panchalas, began by various means to conciliate that tribe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ राजशार्दूल पांडवनु मॊदलिगॆ पांचालर पुरक्कॆ होगि विविध उपायगळिंद पांचालरन्नु ऒलिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गत्वा नरशार्दूलः पञ्चालानां पुरं महत् ॥ ३ ॥  
@@ -118,6 +135,13 @@ That tiger among men, the son of Pandu, going first into the great country of th
 <details><summary>Ganguli</summary>
 
 Then that hero, that bull of the Bharata race, within a short time, vanquished the Gandakas and the Videhas. That exalted one then subjugated the Dasarnas. There in the country of the Dasarnas, the king called Sudharman with his bare arms fought a fierce battle with Bhimasena.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरर्षभ शूर प्रभुवु कंडकी मत्तु विदेहरन्नु जयिसि स्वल्पवे समयदल्लि दशार्णर मेलॆ ऎरगिदनु.
+
+अल्लि दाशार्णक राजा सुधर्मनु भीमनॊंदिगॆ निरायुध, नविरेळिसुव महायुद्धवन्नु नडॆयिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -161,6 +185,11 @@ Then that hero, that bull of the Bharata race, within a short time, vanquished t
 And Bhimasena, beholding that feat of the illustrious king, appointed the mighty Sudharman as the first in command of his forces.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन ई कार्यवन्नु नोडिद परंतप भीमसेननु महाबल सुधर्मनन्नु तन्न सेनापतियन्नागि नियुक्तिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनस्तु तद् दृष्ट्वा तस्य कर्म महात्मनः।  
@@ -185,6 +214,11 @@ And Bhimasena, beholding that feat of the illustrious king, appointed the mighty
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अनंतर भीमपराक्रमि भीमनु तन्न महासैन्यदिंद मेदिनियन्नु नडुगिसुत्ता पूर्वदिक्किनल्लि हॊरटनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +245,11 @@ And Bhimasena, beholding that feat of the illustrious king, appointed the mighty
 Then Bhima of terrible prowess marched towards the east, causing the earth itself to tremble with the tread of the mighty host that followed him. Then that hero who in strength was the foremost of all strong men defeated in battle Rochamana, the king of Aswamedha, at the head of all his troops.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ बलिगळल्लि श्रेष्ठ वीरनु अश्वमेधेश्वर रोचमाननन्नु अवन अनुजनॊंदिगॆ समरदल्लि बलदॊंदिगॆ गॆद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽश्वमेधेश्वरं राजन् रोचमानं सहानुगम्।  
@@ -230,6 +269,11 @@ Then Bhima of terrible prowess marched towards the east, causing the earth itsel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अष्टॊंदु तीव्रवागिल्लद युद्धदल्लिये अवनन्नु सोलिसि महावीर कुरुनंदन कौंतेयनु पूर्वदेशवन्नु गॆद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +306,11 @@ Then Bhima of terrible prowess marched towards the east, causing the earth itsel
 And the son of Kunti, having vanquished that monarch by performing feats that excelled in fierceness, subjugated the eastern region. Then that prince of the Kuru race, endued with great prowess going into the country of Pulinda in the south, brought Sukumara and the king Sumitra under his sway.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर दक्षिणदल्लि महा पुनिंद नगरक्कॆ सेरि सुकुमार मत्तु नराधिप सुमित्रनन्नु गॆद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दक्षिणमागम्य पुलिन्दनगरं महत्।  
@@ -287,6 +336,11 @@ And the son of Kunti, having vanquished that monarch by performing feats that ex
 Then, O Janamejaya, that bull in the Bharata race, at the command of Yudhishthira the just marched against Sisupala of great energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! नंतर धर्मराजन शासनदंतॆ भरतर्षभनु महावीर शिशुपालनल्लिगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु धर्मराजस्य शासनाद् भरतर्षभः।  
@@ -306,6 +360,11 @@ Then, O Janamejaya, that bull in the Bharata race, at the command of Yudhishthir
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवन इच्छॆयन्नु केळिद चेदिराजनु नगरदिंद हॊरबंदु आ परंतपनन्नु बरमाडिकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -330,6 +389,11 @@ Then, O Janamejaya, that bull in the Bharata race, at the command of Yudhishthir
 <details><summary>Ganguli</summary>
 
 The king of Chedi, hearing of the intentions of the son of Pandu, came out of his city. And that chastiser of all foes then received the son of Pritha with respect.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! कुरु मत्तु चेदि वृषभरीर्वरु भेटियादाग तम्म ऎरडू कुलगळ कुशलवन्नु परस्परररल्लि केळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -362,6 +426,11 @@ The king of Chedi, hearing of the intentions of the son of Pandu, came out of hi
 Then, O king, those bulls of the Chedi and the Kuru lines, thus met together, enquired after each other's welfare. Then, O monarch, the king of Chedi offered his kingdom unto Bhima and said smilingly,--'O sinless one, upon what art thou bent?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! चेदिराजनु तन्न राज्यवन्नु अवनिगॆ समर्पिसि नगुत्ता भीमनिगॆ केळिदनु: “अनघ! इदेनु नीनु माडुत्तिरुवॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निवेद्य तद् राष्ट्रं चेदिराजो विशाम्पते।  
@@ -385,6 +454,11 @@ Then, O king, those bulls of the Chedi and the Kuru lines, thus met together, en
 <details><summary>Ganguli</summary>
 
 And Bhima thereupon represented unto him the intentions of king Yudhishthira.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग भीमनु अवनिगॆ धर्मराजन बयकॆय कुरितु हेळिदनु. अदन्नु ऒप्पिकॊंड नराधिपनु अदक्कॆ तक्कुदागि नडॆदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -412,6 +486,13 @@ And Bhima thereupon represented unto him the intentions of king Yudhishthira.
 And Bhima dwelt there, O king, for thirty nights, duly entertained by Sisupala. And after this he set out from Chedi with his troops and vehicles."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! भीमनु अल्लि शिशुपालनिंद सत्कृतनागि सेनॆ वाहनगळॊंदिगॆ मूवत्तु रात्रिगळन्नु कळॆदनु[^bmr_02_026_26_1].”
+
+[^bmr_02_026_26_1]: जरासंधन अळिय मत्तु मित्र चेदिराज शिशुपालनु जरासंधनन्नु वधिसिद भीमसेननॊंदिगॆ इष्टॊंदु प्रीतिपूर्वकवागि नडॆदुकॊंडिद्दुदु आश्चर्यवे सरि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भीमस्तत्र राजन्नुषित्वा त्रिदश क्षपाः।  
@@ -421,6 +502,11 @@ And Bhima dwelt there, O king, for thirty nights, duly entertained by Sisupala. 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! उसके बाद शिशुपालसे सम्मानित हो भीमसेन अपनी सेना और सवारियोंके साथ तेरह दिन वहाँ रह गये। तत्पश्चात् वहाँसे विदा हुए॥१६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि दिग्विजयपर्वदल्लि भीमदिग्विजय ऎन्नुव इप्पत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

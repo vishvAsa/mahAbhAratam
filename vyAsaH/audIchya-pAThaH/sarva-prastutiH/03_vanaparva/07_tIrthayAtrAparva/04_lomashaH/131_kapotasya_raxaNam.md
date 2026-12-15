@@ -14,6 +14,11 @@ title_full = "131 राजा उशीनरद्वारा बाजको
 
 राजा उशीनरद्वारा बाजको अपने शरीरका मांस देकर शरणमें आये हुए कबूतरके प्राणोंकी रक्षा करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गिडुग-उशीनरर संवाद (1-15). राजनु पारिवाळक्कॆ समनाद तूकद तन्नदे देहद मांसवन्नु कॊडलु सिद्धनागुवुदु; इन्नु तुंडुमाडलु मांसवे इल्लवागलु ताने तक्कडियन्नेरुवुदु (16-27). इंद्रनु तन्न स्वरूपवन्नु तिळिसि वरवन्नित्तुदुदु (28-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "131 राजा उशीनरद्वारा बाजको
 <details><summary>Ganguli</summary>
 
 "The hawk said, 'All the kings of the earth represent thee as a pious ruler. Wherefore, O prince, has thou then stopped to perpetrate a deed not sanctioned by the ordinance? I have been sore afflicted with hunger. Do thou not withhold from me that which hath been appointed by the Deity for my food,--under the impression that thereby thou servest the interests of virtue, whereas in reality, thou wilt forsake it, (by committing thyself to this act). Thereupon, the king said, 'O best of the feathered race, afflicted with fear of thee, and desirous of escaping from thy hands, this bird, all in a hurry, hath come up to me asking for life. When this pigeon hath in such a manner sought my protection, why dost thou not see that the highest merit is even in my not surrendering it unto thee?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गिडुगवु हेळितु: “राजन्! महीक्षितरॆल्लरू नीनॊब्ब धर्मात्मनॆंदु करॆयुत्तारॆ. हागिरुवाग याकॆ ई धर्मविरुद्धवाद कार्यवन्नु माडलु बयसुत्तिद्दीयॆ?
+
+राजन्! हसिवॆयिंद तळमळिसुत्तिरुव नन्न आहारवन्नु तडॆयबेड. धर्मदिंद ननगागिरुव आहारवन्नु कॊडदे नीनु धर्मवन्ने ऎसॆयुत्तिद्दीयॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -79,6 +91,13 @@ _तब बाजने कहा—_ राजन्! समस्त भूप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “महापक्षिये! निन्न भयदिंद नडुगुत्ता रक्षणॆयन्नरसिकॊंडु नन्न बळि सेरि ई पक्षियु प्राणवन्नु बेडिकॊंडिदॆ.
+
+गिडुगवे! ई रीति इल्लिगॆ बंदु अभयवन्नु याचिसुव पारिवाळक्कॆ अभयवन्नु कॊडदे इद्दरॆ अदु परम अधर्मवागुत्तदॆ ऎंदु निनगॆ काणुत्तिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संत्रस्तरूपस्त्राणार्थी त्वत्तो भीतो महाद्विज।  
@@ -117,6 +136,11 @@ _राजा बोले—_ पक्षिराज! यह कबूतर 
 And it is trembling with fear, and is agitated, and is seeking its life from me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गिडुगवे! ई पारिवाळवु भ्रांतगॊंडु नडुगुत्तिरुवंतॆ काणुत्तिदॆ. जीववन्नु बेडिकॊंडु नन्न बळिबंदिरुव इदन्नु त्यजिसुवुदु निंदनीय.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रस्पन्दमानः सम्भ्रान्तः कपोतः श्येन लक्ष्यते।  
@@ -143,6 +167,11 @@ And it is trembling with fear, and is agitated, and is seeking its life from me.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गिडुगवु हेळितु: “महीपते! सर्वभूतगळू (इरुव ऎल्लवू) आहारदिंदले जीविसुत्तवॆ. आहारदिंदले बॆळॆयुत्तवॆ मत्तु अदरिंदले जंतुगळु जीविसुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -176,6 +205,11 @@ _बाजने कहा—_ महाराज! सब प्राणी आ
 It is therefore certainly blameworthy to forsake it. He that slayeth a Brahmana, he that slaughtered a cow--the common mother of all the worlds--and he that forsaketh one seeking for protection are equally sinful.' Thereat the hawk replied, 'O lord of earth, it is from food that all beings derive their life, and it is food also that nourisheth and sustaineth them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+त्यजिसलु कष्टवाद वस्तुगळिल्लदॆयू मनुष्यनु बहळष्टु काल जीविसबहुदु. आदरॆ आहारविल्लदे अवनु बहळष्टु काल जीविसिरलु साध्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्यते दुस्त्यजेऽप्यर्थे चिररात्राय जीवितुम्।  
@@ -197,6 +231,13 @@ It is therefore certainly blameworthy to forsake it. He that slayeth a Brahmana,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! इंदु नन्न आहारदिंद वंचितनादरॆ नन्न प्राणवु देहवन्नु तॊरॆदु हिंदिरुगि बरलिक्कागदे इरुव दारियन्नु हिडियुत्तदॆ.
+
+धर्मात्मन्! नानु मॊदले तीरिकॊंडरॆ नन्न हॆंडति मत्तु मगु नाशहॊंदुत्तारॆ. ई पारिवाळवन्नु नीनु रक्षिसिदरॆ बहळष्टु प्राणगळु नाशहॊंदुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +264,11 @@ It is therefore certainly blameworthy to forsake it. He that slayeth a Brahmana,
 <details><summary>Ganguli</summary>
 
 A man can live long even after forsaking what is dearest to him, but he cannot do so, after abstaining from food. Being deprived of food, my life, O ruler of men, will surely leave this body, and will attain to regions unknown to such troubles. But at my death, O pious king, my wife and children will surely perish, and by protecting this single pigeon. O prince, thou dost not protect many lives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मवन्नु बाधिसुव धर्मवु धर्मवल्ल. अदु कुधर्म. सत्यविक्रम! धर्मक्कॆ अविरोधियागिरुवुदे धर्म.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -256,6 +302,11 @@ A man can live long even after forsaking what is dearest to him, but he cannot d
 The virtue that standeth in the way of another virtue, is certainly no virtue at all, but in reality is unrighteousness. But O king, whose prowess consisteth in truth, that virtue is worthy of the name, which is not conflicting. After instituting a comparison between opposing virtues, and weighing their comparative merits, one, O great prince, ought to espouse that which is not opposing. Do thou, therefore, O king, striking a balance between virtues, adopt that which preponderates.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीपाल! ऎरडु विषयगळु ऒंदक्कॊंदु विरोधवागिरुवाग यावुदु हॆच्चु मत्तु यावुदु कीळु ऎन्नुवुदन्नु निश्चयिसु. एनन्नू बाधिसदे इरुवंथ धर्मवन्नु ऎल्लरू आचरिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विरोधिषु महीपाल निश्चित्य गुरुलाघवम्।  
@@ -275,6 +326,11 @@ The virtue that standeth in the way of another virtue, is certainly no virtue at
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! यावुदु हॆच्चिनदु मत्तु यावुदु कीळादुदु ऎंदु तिळिदु धर्माधर्मगळन्नु निश्चयिसि यावुदु हॆच्चु ऒळ्ळॆयदन्नु माडुत्तदॆयो अदन्ने धर्मवॆंदु निश्चयिसि माडु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -306,6 +362,11 @@ The virtue that standeth in the way of another virtue, is certainly no virtue at
 At this the king said, 'O best of birds, as thou speakest words fraught with much good, I suspect thee to be Suparna, the monarch of birds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “विहगोत्तम! नीनु तुंबा चॆन्नागि मातनाडुत्तीयॆ. पक्षिराज! सुंदर रॆक्कॆगळन्नुळ्ळ नीनु धर्मवन्नु तिळिदिद्दीयॆ ऎन्नुवुदरल्लि संशयवादरू एकॆ? धर्मसंयुक्तवाद दीर्घवाद विचित्र मातुगळन्नाडिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुकल्याणसंयुक्तं भाषसे विहगोत्तम ।  
@@ -331,6 +392,11 @@ _राजाने कहा—_ पक्षिश्रेष्ठ! तु�
 I have not the least hesitation to declare that thou art fully conversant with the ways of virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु हेळिदुदरल्लि असत्यवेनू ननगॆ काणुवुदिल्ल. शरणार्थियन्नु त्यजिसुवुदु ऒळ्ळॆयदु ऎंदु हेगॆ हेळुत्तीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा हि धर्मसंयुक्तं बहु चित्रं च भाषसे।  
@@ -350,6 +416,11 @@ I have not the least hesitation to declare that thou art fully conversant with t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पक्षिये! इदॆल्लवू नीनु आहारवन्नु हुडुकुवुदरिंद प्रारंभवायितु. आदरॆ नीनु बेरॆ रीतियल्लि इन्नू ऒळ्ळॆय आहारवन्नु पडॆयलु शक्यनागिद्दीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -375,6 +446,11 @@ I have not the least hesitation to declare that thou art fully conversant with t
 <details><summary>Ganguli</summary>
 
 As thou speakest wonders about virtue, I think that there is nothing connected with it, that is unknown to thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हसु, होरि, अथवा हंदि, अथवा जिंकॆ अथवा ऎम्मॆयन्नादरू अथवा नीनु एनन्नु बयसुत्तीयो अदन्नु निनगोस्कर बडिसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -408,6 +484,11 @@ As thou speakest wonders about virtue, I think that there is nothing connected w
 How canst thou then consider the forsaking of one, seeking for help, as virtuous? Thy efforts in this matter, O ranger of the skies, have been in quest of food. Thou canst, however, appease thy hunger with some other sort of food, even more copious. I am perfectly willing to procure for thee any sort of food that to thee may seem most tasteful, even if it be an ox, or a boar, or a deer, or a buffalo.' Thereupon the hawk said, 'O great king, I am not desirous of eating (the flesh of) a boar or an ox or the various species of beasts. What have I to do with any other sort of food?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गिडुगवु हेळितु: “महाराज! नानु हंदियागली, ऎत्तुगळन्नागली अथवा विविध रीतिय जिंकॆगळन्नागली तिन्नुवुदिल्ल. अवुगळ मांसवु ननगेतक्कॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वराहं न चोक्षाणं न मृगान् विविधांस्तथा।  
@@ -433,6 +514,11 @@ _बाज बोला—_ महाराज! मैं न सूअर ख�
 Therefore, O bull among the Kshatriyas, leave to me this pigeon, whom Heaven hath today ordained for my food, O ruler of earth, that hawks eat pigeons is the eternal provision.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रिय पुंगव! दैवविहितवाद आहारवे ननगिरलि. महीपाल! ई पारिवाळवन्ने ननगागि बिट्टुकॊडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु मे देवविहितो भक्षः क्षत्रियपुङ्गव।  
@@ -452,6 +538,11 @@ Therefore, O bull among the Kshatriyas, leave to me this pigeon, whom Heaven hat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गिडुगगळु पारिवाळगळन्नु तिन्नुत्तवॆ ऎन्नुवुदु सनातन स्थिति. राजन्! दारियन्नु तिळियदे बाळॆय मरवन्नु हत्तबेड!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -494,6 +585,11 @@ Therefore, O bull among the Kshatriyas, leave to me this pigeon, whom Heaven hat
 O prince, do not for support embrace a plantain tree, not knowing its want of strength.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “पक्षिगणगळिंद गौरविसल्पट्ट नीनु ई समृद्धवाद शिबिराज्यवन्नु आळु. गिडुग! अथवा शरणार्थियागि बंदिरुव ई पक्षियन्नु बिट्टु नीनु बयसुव ऎल्लवन्नू नानु निनगॆ कॊडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राष्ट्रं शिबीनामृद्धं वै ददानि तव खेचर।  
@@ -520,6 +616,11 @@ _राजाने कहा—_ विहंगम! मैं शिबिद�
 The king said, 'Ranger of the skies, I am willing to bestow on thee this rich province of my race, or any other thing that to thee may seem desirable. With the sole exception of this pigeon, which hath approached me craving my protection, I shall be glad to give unto thee anything that thou mayst like. Let me know what I shall have to do for the deliverance of this bird. But this I shall not return to thee on any condition whatever.'"
 
 "The hawk said, 'O great ruler of men, if thou hast conceived an affection for this pigeon, then cut off a portion of thine own flesh, and weigh it in a balance, against this pigeon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पक्षिसत्तम! नानु एनु माडिदरॆ नीनु इदन्नु बिट्टुबिडुत्तीयॆ ऎन्नुवुदन्नु हेळु. नीनु हेळिदंतॆ नानु माडुत्तेनॆ. आदरॆ ई पारिवाळवन्नु मात्र नानु निनगॆ कॊडुवुदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -549,6 +650,13 @@ The king said, 'Ranger of the skies, I am willing to bestow on thee this rich pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गिडुगवु हेळितु: “नराधिप! उशीनर! नीनु ई पारिवाळवन्नु प्रीतिसुत्तीयादरॆ निन्नदे मांसवन्नु कित्तु ई पारिवाळद सरिसमनागि तूकमाडु.
+
+राजन्! निन्न मांसवु ई पारिवाळद तूकक्कॆ सरिसमवादाग अदन्नु नीनु ननगॆ कॊडु. अदरिंद नानु संतृप्तनागुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -589,6 +697,11 @@ And when thou hast found it equal (in weight) to the pigeon, then do thou give i
 "Lomasa said, 'Saying this, O mighty son of Kunti, the highly virtuous king cut off a portion of his own flesh, and placed it in a balance, against the pigeon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “गिडुगवे! नीनु केळुत्तिरुवुदु नन्न अनुग्रहवॆंदु तिळियुत्तेनॆ. इंदु नानु निनगॆ इदर सरिसमनाद तूकद नन्न मांसवन्नु कॊडुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुग्रहमिमं मन्ये श्येन यन्माभियाचसे।  
@@ -613,6 +726,11 @@ _राजाने कहा—_ बाज! तुम जो मेरा म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “विभो! कौंतेय! आ परमधर्मविदु राजनु तन्न मांसवन्नु कित्तु पारिवाळद विरुद्ध तुलनॆ माडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -648,6 +766,11 @@ _लोमशजी कहते हैं—_ कुन्तीनन्दन
 But when he found that pigeon exceeded his flesh in weight, he once more cut off another portion of his flesh, and added it to the former. When portion after portion had been repeatedly added to weigh against the pigeon, and no more flesh was left on his body, he mounted the scale himself, utterly devoid of flesh.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ तक्कडियल्लि पारिवाळवु भारवागित्तु. आग राजा उशीनरनु पुनः तन्न मांसवन्नु कित्तु कॊट्टनु. आदरू अवन मांसवु पारिवाळद तूकक्कॆ समनागलिल्ल. इन्नू तुंडुमाडलु मांसवे इल्लदागलु, स्वयं ताने तक्कडियन्नेरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्रियमाणः कपोतस्तु मांसेनात्यतिरिच्यते ।  
@@ -680,6 +803,11 @@ But when he found that pigeon exceeded his flesh in weight, he once more cut off
 "The hawk then said, 'I am Indra, O virtuous king, and this pigeon is Agni, the carrier of the sacrificial clarified butter. We had come unto thy sacrificial ground, desirous of testing thy merit. Since thou hast cut off thy own flesh from thy body, thy glory shall be resplendent, and shall surpass that of all others in the world. As long as men, O king, shall speak of thee, so long shall thy glory endure, and thou shalt inhabit the holy regions.' Saying this to the king, Indra ascended to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गिडुगवु हेळितु: “धर्मज्ञ! नानु इंद्र मत्तु पारिवाळवु अग्नियु. धर्मदल्लि निन्नन्नु परीक्षिसलु नावीर्वरु निन्न यज्ञवाटिगॆगॆ बंदिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रोऽहमस्मि धर्मज्ञ कपोतो हव्यवाडयम्।  
@@ -700,6 +828,11 @@ _बाज बोला—_ धर्मज्ञ नरेश! मैं इन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! निन्न देहदिंदले मांसवन्नु कित्तु कॊट्टिरुवुदु निन्नन्नु लोकदल्लि बॆळगिसि कीर्तिवंतनागिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् ते मांसानि गात्रेभ्य उत्कृत्तानि विशाम्पते।  
@@ -719,6 +852,11 @@ _बाज बोला—_ धर्मज्ञ नरेश! मैं इन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! ऎंदिनवरॆगॆ लोकदल्लि मनुष्यरु निन्न कुरितु हेळुत्तिरुत्तारो अल्लिय वरॆगॆ निन्न कीर्तियु लोकदल्लि शाश्वतवागि नॆलॆगॊळ्ळुत्तदॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -750,6 +888,13 @@ _बाज बोला—_ धर्मज्ञ नरेश! मैं इन
 And the virtuous king Usinara, after having filled heaven and earth with the merit of his pious deeds, ascended to heaven in a radiant shape. Behold, O king, the residence of that noble-hearted monarch. Here, O king, are seen holy sages and gods, together with virtuous and highsouled Brahmanas."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “पांडवेय! इदु आ महात्म राजन सदन. नन्नॊडनॆ आ पुण्य पापप्रमोचन स्थळवन्नु नोडु.
+
+राजन्! इल्लिये देवतॆगळु मत्तु सनातन मुनिगळु सततवागि पुण्यवादिगळाद महात्म ब्राह्मणरिगॆ काणिसिकॊळ्ळुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवमुक्त्वा राजानमारुरोह दिवं पुनः।  
@@ -764,6 +909,11 @@ And the virtuous king Usinara, after having filled heaven and earth with the mer
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजासे ऐसा कहकर इन्द्र फिर देवलोकमें चले गये तथा धर्मात्मा राजा उशीनर भी अपने धर्मसे पृथ्वी और आकाशको व्याप्त कर देदीप्यमान शरीर धारण करके स्वर्गलोकमें चले गये। राजन्! यही उन महात्मा राजा उशीनरका आश्रम है जो पुण्यजनक होनेके साथ ही समस्त पापोंसे छुटकारा दिलानेवाला है। तुम मेरे साथ इस पवित्र आश्रमका दर्शन करो। महाराज! वहाँ पुण्यात्मा महात्मा ब्राह्मणोंको सदा सनातन देवता तथा मुनियोंका दर्शन होता रहता है॥३२-३४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि श्येनकपोतदल्लि नूरामूवत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "121 राजा गयके यज्ञकी प्रशं�
 
 राजा गयके यज्ञकी प्रशंसा, पयोष्णी, वैदूर्य पर्वत और नर्मदाके माहात्म्य तथा च्यवन-सुकन्याके चरित्रका आरम्भ
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनु सहोदररॊंदिगॆ पयोष्णियल्लि स्नान माडिदुदु (1-15). नर्मदा नदिय बळि युधिष्ठिरनु केळलु लोमशनु च्यवन महर्षियु अश्विनियरिगॆ सोमवन्नित्त चरित्रॆयन्नु प्रारंभिसिदुदु (16-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "121 राजा गयके यज्ञकी प्रशं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “राजन्! इल्लि नृगनु यजमाननागि सोमदिंद पुरंदर इंद्रनन्नु तृप्तिपडिसिदनॆंदू मत्तु मत्तेरुवष्टु कुडिदु तृप्तनादनॆंदू केळिद्देवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -54,6 +64,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लिये इंद्रनू सेरि देवतॆगळु मत्तु प्रजापतियू कूड बहळ भूरिदक्षिणॆगळन्नित्तु बहुविधद यज्ञगळन्नु माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इह देवैः सहेन्द्रैश्च प्रजापतिभिरेव च।  
@@ -73,6 +88,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लिये राजा आमूर्तरयसनु प्रभू वज्रधर इंद्रनन्नु एळु अश्वमेधयागगळल्लि सोमवन्नित्तु तृप्तिपडिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -105,6 +125,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यावागलू यज्ञगळल्लि मरदिंद अथवा मण्णिनिंद माडिरुत्तिद्द ऎल्ल द्रव्यगळू अवन एळू यज्ञगळल्लि बंगारदिंद माडल्पट्टिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य सप्तसु यज्ञेषु सर्वमासीद्धिरण्मयम्।  
@@ -129,6 +154,13 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन यज्ञगळल्लिय प्रयोगगळु एळु प्रयोगगळॆंदु विश्रुतवागिवॆ. एळरल्लि ऒंदॊंदु यूपगळ मेलू उंगुरगळन्नु एरिसलागित्तु[^bmr_03_121_121_1]. युधिष्ठिर! अवन यज्ञदल्लि इंद्रनॊंदिगॆ देवतॆगळु तावे हॊळॆयुत्तिरुव बंगारदिंद माडिद्द यूपगळन्नु निल्लिसिद्दरंतॆ.
+
+[^bmr_03_121_121_1]: अवन प्रतियॊंदु यूपद मेलू एळु उंगुरगळन्नु एरिसलागित्तु ऎंदू अनुवादिसिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -178,6 +210,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! स�
 Lomasa said, "O king! when the Nriga performed a sacrifice here, he gratified Indra, the demolisher of hostile cities, by offering the Soma juice. And Indra was refreshed and was very much pleased. Here the gods together with Indira, and the protectors of all born beings, celebrated sacrifices of various kinds on a large scale, and paid abundant gratuities to the ministering priests. Here king Amurtarayasa, the lord of the world, satisfied Indra, the holder of the thunderbolt, by the offer of the Soma juice, when seven horse-sacrifices were performed by that king. The articles which in other sacrificial rites are uniformly made of the timber, wood and of earth, were all made of gold in the seven sacrifices performed by him. And it is said that in all those rites, seven sets of stakes, rings for the sacrificial stakes, spots, ladles, utensils, spoons were prepared by him. On each sacrificial stake, seven rings were fastened at the top. And, O Yudhishthira! the celestials together with Indira, themselves erected the sacrificial stakes of shining gold which had been prepared for his sacred rites. In all those magnificent sacrifices instituted by Gaya, the protector of the earth, Indira, was delighted by drinking the Soma juice, and the ministering priests were gratified with the gratuities paid to them. And the priests obtained untold wealth counted out to them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गयराजन आ उत्तम यज्ञगळल्लि इंद्रनु सोमदिंद बुद्धिकळॆदुकॊंडनु मत्तु द्विजातियवरु दक्षिणॆगळिंद हुच्चादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्तैकैकस्य यूपस्य चषालाश्चोपरि स्थिताः।  
@@ -214,6 +251,11 @@ Lomasa said, "O king! when the Nriga performed a sacrifice here, he gratified In
 And as the sand-grains of the earth, or as the stars in the sky, or as the rain-drops when it raineth, cannot be counted by anyone, so the wealth Gaya gave away was incapable of being counted by figures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमियल्लिरुव मरळन्नु, आकाशदल्लि नक्षत्रगळन्नु, मळॆय नीरिन हनिगळन्नु हेगॆ संख्यॆमाडलिक्कागुवुदिल्लवो हागॆ आ एळु यज्ञगळल्लि गयनु सदस्यरिगॆ दानवागि नीडिद संपत्तु असंख्यवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिकता वा यथा लोके यथा वा दिवि तारकाः।  
@@ -239,6 +281,11 @@ And as the sand-grains of the earth, or as the stars in the sky, or as the rain-
 <details><summary>Ganguli</summary>
 
 So untold was the wealth, O great king! that was given to the ministering priests in all those seven sacrifices that even the above-mentioned objects might be counted by figures, but the gratuities bestowed by him whose largeness exceeded all that was known before were not capable of being counted by figures. And images of the goddess of speech were made of gold by the sculptor of the gods;--and the king gratified the members of the sacerdotal caste, who had arrived from all the cardinal points, by making presents to them of those images, of gold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ मरळु, नक्षत्रगळु, मत्तु हनिगळन्नु लॆक्कमाडलु साध्यवागुत्तिद्दरू, ऎणिकॆयिंद बंद संख्यॆगिंत हॆच्चु आ दानकॊडुववन दक्षिणॆयागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -268,6 +315,13 @@ So untold was the wealth, O great king! that was given to the ministering priest
 O protector of men! when the high-souled Gaya performed his sacrificial rites, he erected sacrificial piles at so many different spots that but little space was left on the surface of the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विश्वकर्मनिंद माडिसिद्द बंगारद गोवुगळिंद नाना दिक्कुगळिंद बंदु सेरिद्द ब्राह्मणरन्नु अवनु तृप्तिपडिसिदनु.
+
+विशांपते! महात्म गयन यजमानत्वदल्लि ऎल्लॆल्लियू चैत्यगळिद्दु भूमिये चिक्कदायितॆंदु तोरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्मयीभिर्गोभिश्च कृताभिर्विश्वकर्मणा ।  
@@ -295,6 +349,11 @@ O protector of men! when the high-souled Gaya performed his sacrificial rites, h
 And, O scion of Bharata's race! he by that sacred act attained the regions of Indra. Whoever should bathe in the river, Payosini, would go to the regions attained by Gaya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! तन्न कर्मगळिंद अवनु इंद्रन लोकगळन्नु हॊंदिदनु. पयोष्णियल्लि स्नानमाडुववरु अवन लोकगळिगॆ होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स लोकान् प्राप्तवानैन्द्रान् कर्मणा तेन भारत।  
@@ -318,6 +377,11 @@ And, O scion of Bharata's race! he by that sacred act attained the regions of In
 <details><summary>Ganguli</summary>
 
 Therefore, O lord of kings! O unswerving prince! thou and thy brothers should bathe in this river; then, O protector of the earth, thou wilt be freed from all these sins."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! राजेंद्र! महीपाल! आदुदरिंद नीनु सहोदररॊंदिगॆ इल्लि स्नानमाडिदरॆ पापगळन्नु तॊळॆदंतागुत्तदॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -354,6 +418,15 @@ Therefore, O lord of kings! O unswerving prince! thou and thy brothers should ba
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "O most praiseworthy of men! Yudhishthira with his brothers performed ablutions in the Payosini river.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आ नरश्रेष्ठनु सहोदररॊंदिगॆ पयोष्णियल्लि स्नानमाडिदनु. अनंतर, आ अनघ तेजस्वियु वैडूर्य पर्वत मत्तु महानदिगॆ तन्न सहोदररॊंदिगॆ होदनु.
+
+विशांपते! अल्लि अवनिगॆ भगवान् ऋषि लोमशनु अल्लल्लिद्द रमणीय तीर्थगळ कुरितु ऎल्लवन्नू हेळिदनु.
+
+समय सिक्कहागॆ, बेकादष्टु संपत्तन्नु सहस्रारु ब्राह्मणरिगॆ सत्करिसि दानवन्नागित्तु अवनु सहोदररॊंदिगॆ प्रयाणिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -404,6 +477,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 Then, O sinless prince! the powerful monarch together with his brothers, journeyed to the hill of sapphires and the great river Narmada. The blessed saint Lomasa there named to him all the delightful holy spots and all the sacred shrines of the celestials. Then he with his brothers visited those places, according to his desire and convenience.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “कौंतेय! वैडूर्य पर्वतवन्नु नोडि नर्मदा नदिगॆ इळिदवनु देवतॆगळ मत्तु राजर लोकवन्नु सेरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवानामेति कौन्तेय तथा राज्ञां सलोकताम्।  
@@ -431,6 +509,11 @@ And at various places Brahmanas by thousands received gifts from him."
 "Lomasa said, 'O son of Kunti! one who visits the sapphire Hill and plunges his body in the river Narmada attains the regions inhabited by the celestials and kings. O most praiseworthy of men! this period is the junction between the Treta and the Kali age, O Kunti's son! This is the period when a person gets rid of all his sins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरश्रेष्ठ! इदु त्रेत मत्तु द्वापरगळ संधि. कौंतेय! इल्लिगॆ बंदवनु सर्वपापगळिंद मुक्तनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संधिरेष नरश्रेष्ठ त्रेताया द्वापरस्य च।  
@@ -454,6 +537,11 @@ And at various places Brahmanas by thousands received gifts from him."
 <details><summary>Ganguli</summary>
 
 O respected sir! this is the spot where Saryati performed sacrificial rites, wherein Indra appeared in a visible form and drank the Soma juice, with the two celestial physicians.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! इल्लि कांतियुक्त प्रदेशदल्लि शर्यातिय यज्ञदल्लि साक्षात् अश्विनी देवतॆगळॊंदिगॆ कौशिक विश्वामित्रनु सोमवन्नु सेविसिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -483,6 +571,11 @@ O respected sir! this is the spot where Saryati performed sacrificial rites, whe
 And Bhrigu's son of severe austerities conceived anger towards the great Indra; and the mighty Chyavana paralysed Indra, and for his wife obtained the princess, Sukanya.'"
 
 "Yudhishthira said, 'How was the chastiser of the demon Paka, the god possessed of the six attributes, paralysed by Chyavana? And for what reason did the mighty saint conceive wrath towards Indra?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महातपस्वि भार्गव प्रभु च्यवननु महेंद्र वासव इंद्रन मेलॆ सिट्टिगॆद्दु अवनन्नु गरबडिसिदनु. अवनु राजपुत्री सुकन्यॆयन्नु पत्नियन्नागि पडॆदनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -519,6 +612,11 @@ And Bhrigu's son of severe austerities conceived anger towards the great Indra; 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “अवनिंद हेगॆ भगवान् पाकशासन इंद्रनु गरहॊडॆदंतादनु मत्तु आ महातपस्वि भार्गवनादरू अवनल्लि एकॆ कोपगॊंडनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं विष्टम्भितस्तेन भगवान् पाकशासनः।  
@@ -544,6 +642,11 @@ _युधिष्ठिरने पूछा—_ मुने! महात�
 And how, O Brahmana! did he raise the celestial physicians to the rank of the drinkers of Soma? All this, precisely as it happened, thy venerable self will be pleased to recount to me.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! नासत्य अश्विनी देवतॆगळु हेगॆ सोमपान माडुवंतादरु? भगवान्! इवॆल्लवन्नु नडॆदहागॆ ननगॆ हेळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नासत्यौ च कथं ब्रह्मन् कृतवान् सोमपीथिनौ।  
@@ -553,6 +656,11 @@ And how, O Brahmana! did he raise the celestial physicians to the rank of the dr
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तथा ब्रह्मन्! उन्होंने अश्विनीकुमारोंको यज्ञमें सोमपानका अधिकारी किस प्रकार बनाया? ये सब बातें आप यथार्थरूपसे मुझे बतावें॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि सौकन्यदल्लि नूराइप्पत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

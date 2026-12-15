@@ -14,6 +14,11 @@ title_full = "055 बलरामजीकी सलाहसे सबका �
 
 बलरामजीकी सलाहसे सबका कुरुक्षेत्रके समन्तपंचक तीर्थमें जाना और वहाँ भीम तथा दुर्योधनमें गदायुद्धकी तैयारी
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बलरामन सूचनॆयंतॆ समंतपंचकक्कॆ काल्नडुगॆयल्लिये ऎल्लरू होदुदु (1-13). भीम-दुर्योधनर युद्धारंभ (14-44).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "055 बलरामजीकी सलाहसे सबका �
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "Even thus, O Janamejaya, did that terrible battle take place. King Dhritarashtra, in great sorrow, said these words with reference to it:
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “जनमेजय! हीगॆ तुमुल युद्धवु प्रारंभवायितॆंदु केळुत्तिद्द राजा धृतराष्ट्रनु दुःखान्वितनागि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Dhritarashtra said, 'Beholding Rama approach that spot when the mace-fight was about to happen, how, O Sanjaya, did my son fight Bhima?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“गदायुद्धवु सन्निहितवागिरुवाग रामनन्नु कंडु नन्न पुत्रनु भीमनॊंदिगॆ हेगॆ प्रतियुद्धमाडिदनु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामं संनिहितं दृष्ट्वा गदायुद्ध उपस्थिते।  
@@ -99,6 +114,11 @@ _धृतराष्ट्र बोले—_ संजय! गदायु�
 "Sanjaya said, 'Beholding the presence of Rama, thy valiant son, Duryodhana of mighty arms, desirous of battle, became full of joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “युद्धकामियागिद्द निन्न पुत्र महाबाहु वीर्यवान् दुर्योधननु रामन सान्निद्ध्यवन्नु नोडि अत्यंत हर्षितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामसांनिध्यमासाद्य पुत्रो दुर्योधनस्तव ।  
@@ -123,6 +143,11 @@ _संजयने कहा—_ राजन्! बलरामजीको �
 <details><summary>Ganguli</summary>
 
 Seeing the hero of the plough, king Yudhishthira, O Bharata, stood up and duly honoured him, feeling great joy the while.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! लांगलि बलरामनन्नु नोडि राज युधिष्ठिरनु ऎद्दु परम प्रीतियिंद बरमाडिकॊळ्ळलु रामनु अवनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -250,6 +275,13 @@ Those men that cast off their bodies while engaged in battle on this field, are 
 I shall, for this, O king, speedily proceed to Samantapanchaka. In the world of gods that spot is known as the northern (sacrificial) altar of Brahman, the Lord of all creatures! He that dies in battle on that eternal and most sacred of spots in the three worlds, is sure to obtain heaven!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“विशांपते! भूमियल्लि प्रजापतिय उत्तरवेदियॆंदु देवलोकदल्लू प्रसिद्धवाद समंतपंचकक्कॆ नावु शीघ्रवागि होगोण!
+
+त्रैलोक्यगळल्लियू महापुण्यतमवागिरुव आ सनातन क्षेत्रदल्लि युद्धमाडि निधनहॊंदिदवरु स्वर्गक्कॆ सेरुत्तारॆ ऎन्नुवुदु निश्चय!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् समन्तपञ्चकमितो याम द्रुतं नृप।  
@@ -277,6 +309,13 @@ I shall, for this, O king, speedily proceed to Samantapanchaka. In the world of 
 <details><summary>Ganguli</summary>
 
 Saying, "So be it," O monarch, Kunti's brave son, the lord Yudhishthira, proceeded towards Samantapanchaka. King Duryodhana also, taking up his gigantic mace, wrathfully proceeded on foot with the Pandavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये आगलॆंदु हेळि महाराज कुंतीपुत्र वीर प्रभु युधिष्ठिरनु समंतपंचकाभिमुखवागि हॊरटनु.
+
+आग अमर्षण द्युतिमान् राजा दुर्योधननु महागदॆयन्नॆत्तिकॊंडु काल्नडुगॆयल्लिये पांडवरॊंदिगॆ अल्लिगॆ हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -314,6 +353,11 @@ Saying, "So be it," O monarch, Kunti's brave son, the lord Yudhishthira, proceed
 While proceeding thus, armed with mace and clad in armour, the celestials in the welkin applauded him, saying, "Excellent, Excellent!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ कवचधारियागि गदॆयन्नु हिडिदु होगुत्तिद्द दुर्योधननन्नु नोडि अंतरिक्षदल्लिद्द देवतॆगळु “साधु! साधु!” ऎंदु हेळि गौरविसिदरु. वातिक चारणरू अवनन्नु नोडि हर्षितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथाऽऽयान्तं गदाहस्तं वर्मणा चापि दंशितम्।  
@@ -340,6 +384,11 @@ While proceeding thus, armed with mace and clad in armour, the celestials in the
 The Charanas fleet as air, seeing the Kuru king, became filled with delight.
 
 Surrounded by the Pandavas, thy son, the Kuru king, proceeded, assuming the tread of an infuriated elephant. All the points of the compass were filled with the blare of conchs and the loud peals of drums and the leonine roars of heroes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवरिंद सुत्तुवरॆदिद्द निन्न मग कुरुराजनु मदिसिद आनॆय नडुगॆयल्लि अवरॊडनॆ होगुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -379,6 +428,11 @@ Surrounded by the Pandavas, thy son, the Kuru king, proceeded, assuming the trea
 Proceeding with face westwards to the appointed spot, with thy son (in their midst), they scattered themselves on every side when they reached it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग सर्वदिक्कुगळू शंख-भेरिगळ निनादगळिंदलू शूरर महास्वन सिंहनादगळिंदलू मॊळगिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शङ्खनिनादेन भेरीणां च महास्वनैः ॥ १५ ॥  
@@ -410,6 +464,13 @@ Proceeding with face westwards to the appointed spot, with thy son (in their mid
 <details><summary>Ganguli</summary>
 
 That was an excellent tirtha on the southern side of the Sarasvati. The ground there was not sandy and was, therefore, selected for the encounter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पश्चिमाभिमुखवागि होगि समंतपंचकवन्नु निन्न मगनु तलुपलु ऎल्ल कडॆगळिंद ऎल्लरू सुत्तुवरॆदरु.
+
+सरस्वतिय दक्षिणदल्लिद्द आ उत्तम तीर्थदल्लि मरळिल्लदिद्द प्रदेशवन्नु युद्धक्कॆ आरिसिकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -452,6 +513,11 @@ That was an excellent tirtha on the southern side of the Sarasvati. The ground t
 Clad in armour, and armed with his mace of gigantic thickness, Bhima, O monarch, assumed the form of the mighty Garuda.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आग महाकोटि गदॆयन्नु हिडिदिद्द कवचध्री भीमनु गरुडन रूपदल्लि हॊळॆयुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भीमो महाकोटिं गदां गृह्याथ वर्मभृत् ॥ १८ ॥  
@@ -483,6 +549,11 @@ Clad in armour, and armed with his mace of gigantic thickness, Bhima, O monarch,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! रणदल्लि किरीटवन्नु कट्टिकॊंडु कांचन कवचवन्नु धरिसिद्द निन्न पुत्रनु कांचन गिरियंतॆ शोभिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवबद्धशिरस्त्राणः संख्ये काञ्चनवर्मभृत् ॥ १९ ॥  
@@ -508,6 +579,11 @@ Clad in armour, and armed with his mace of gigantic thickness, Bhima, O monarch,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ युद्धदल्लि कवचधारिगळाद वीर भीम-दुर्योधनरिब्बरू क्रोधित आनॆगळंतॆये प्रकाशिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -540,6 +616,11 @@ Clad in armour, and armed with his mace of gigantic thickness, Bhima, O monarch,
 With head-gear fastened on his head, and wearing an armour made of gold, licking the corners of his mouth, O monarch, with eyes red in wrath, and breathing hard, thy son, on that field, O king, looked resplendent like the golden Sumeru.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! रणमंडलद मध्यदल्लि निंतिद्द आ इब्बरु सहोदर नरर्षभरु उदयिसुत्तिरुव चंद्र-सूर्यरंतॆ शोभिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रणमण्डलमध्यस्थौ भ्रातरौ तौ नरर्षभौ ॥ २१ ॥  
@@ -565,6 +646,11 @@ With head-gear fastened on his head, and wearing an armour made of gold, licking
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! परस्पररन्नु वधिसलु इच्चिसुत्तिद्द आ इब्बरू क्रुद्ध महागजगळंतॆ उरियुत्तिरुव कण्णुगळिंद अन्योन्यरन्नु दुरुगुट्टि नोडुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -597,6 +683,13 @@ With head-gear fastened on his head, and wearing an armour made of gold, licking
 <details><summary>Ganguli</summary>
 
 Taking up his mace, king Duryodhana of great energy, casting his glances on Bhimasena, challenged him to the encounter like an elephant challenging a rival elephant.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! संप्रहृष्टमनस्कनाद कौरवनु गदॆयन्नु ऎत्तिकॊंडु क्रोधदिंद कण्णुगळन्नु कॆंपुमाडिकॊंडु, दीर्घनिट्टुसिरु बिडुत्ता कटवायियन्नु नॆक्किदनु.
+
+आग वीर्यवान् राजा दुर्योधननु गदॆयन्नॆत्तिकॊंडु भीमसेनन्नु नोडि ऒंदु आनॆयु इन्नॊंदु आनॆयन्नु सॆणॆसाडलु करॆयुवंतॆ करॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -634,6 +727,11 @@ Taking up his mace, king Duryodhana of great energy, casting his glances on Bhim
 Similarly, the valiant Bhima, taking up his adamantine mace, challenged the king like a lion challenging a lion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये वीर्यवान भीमनु लोहमय गदॆयन्नु ऎत्तिकॊंडु वनदल्लि ऒंदु सिंहवु इन्नॊंदु सिंहवन्नु आह्वानिसुवंतॆ नृपति दुर्योधनन्नु होराटक्कॆ आह्वानिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्रिसारमयीं भीमस्तथैवादाय वीर्यवान् ॥ २५ ॥  
@@ -665,6 +763,11 @@ Similarly, the valiant Bhima, taking up his adamantine mace, challenged the king
 Duryodhana and Bhima, with uplifted maces, looked in that bottle like two mountains with tall summits.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गदॆगळन्नु हिडिदु कैगळन्नु मेलॆत्तिद्द दुर्योधन-वृकोदररु रणदल्लि शिखरगळिंदॊडगूडिद पर्वतगळंतॆ प्रकाशिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावुद्यतगदापाणी दुर्योधनवृकोदरौ ॥ २६ ॥  
@@ -690,6 +793,11 @@ Duryodhana and Bhima, with uplifted maces, looked in that bottle like two mounta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इब्बरू संक्रुद्धरागिद्दरु. इब्बरू भयंकर पराक्रमिगळागिद्दरु. इब्बरू गदायुद्धदल्लि धीमत रौहिणेय बलरामन शिष्यरागिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -727,6 +835,15 @@ Duryodhana and Bhima, with uplifted maces, looked in that bottle like two mounta
 Both of them were exceedingly angry; both were possessed of awful prowess; in encounters with the mace both were disciples of Rohini's intelligent son, both resembled each other in their feats and looked like Maya and Vasava.
 
 Both were endued with great strength, both resembled Varuna in achievements. Each resembling Vasudeva, or Rama, or Visravana's son (Ravana), they looked, O monarch, like Madhu and Kaitabha. Each like the other in feats, they looked like Sunda and Upasunda, or Rama and Ravana, or Vali and Sugriva. Those two scorchers of foes looked like Kala and Mrityu. They then ran towards each other like two infuriated elephants, swelling with pride and mad with passion in the season of autumn and longing for the companionship of a she-elephant in her time. Each seemed to vomit upon the other the poison of his wrath like two fiery snakes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्मगळल्लि इब्बरू यम-वासवरंतिद्दरु. इब्बरू वरुणन महाबलवन्नु पडॆदिद्दरु.
+
+महाराज! युद्धदल्लि इब्बरू वासुदेव, बलराम मत्तु वैश्रवणनंतिद्दरु. इब्बरू मधु-कैटबरंतिद्दरु.
+
+इब्बरु परंतपरू युद्धदल्लि सुंदोपसुंदरंतिद्दरु. हागॆये काल मत्तु मृत्युविन समनागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -773,6 +890,13 @@ Both were endued with great strength, both resembled Varuna in achievements. Eac
 Those two chastisers of foes cast the angriest of glances upon each other.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शरत्कालदल्लि मैथुनेच्छॆयिंद हॆण्णानॆय समागमक्कॆ मददिंद कॊब्बिद ऎरडु गंडानॆगळु परस्पर संघर्षिसुवंतॆ आ बलोन्मत्तरु हॊडॆदाडिकॊळ्ळलु अनुवुमाडिकॊळ्ळुत्तिद्दरु.
+
+आ इब्बरु भरतर्षभरू मदिसिद आनॆगळंतॆ सॆणॆसाडलु नोडुत्तिद्दरु. विषसर्पगळंतॆ इब्बरू उरियुत्तिरुव क्रोधविषवन्नु कारुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यमभिधावन्तौ मत्ताविव महाद्विपौ ।  
@@ -805,6 +929,11 @@ Those two chastisers of foes cast the angriest of glances upon each other.
 Both were tigers of Bharata's race, and each was possessed of great prowess. In encounters with the mace, those two scorchers of foes were invincible like lions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विक्रमदिंद समन्वितराद आ इब्बरु भरतशार्दूल अरिंदमरू क्रुद्धरागि परस्पररन्नु दुरुगुट्टि नोडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभौ भरतशार्दूलौ विक्रमेण समन्वितौ।  
@@ -829,6 +958,11 @@ Both were tigers of Bharata's race, and each was possessed of great prowess. In 
 <details><summary>Ganguli</summary>
 
 Indeed, O bull of Bharata's race, inspired with desire of victory, they looked like two infuriated elephants. Those heroes were unbearable, like two tigers accoutred with teeth and claws. They were like two uncrossable oceans lashed into fury and bent upon the destruction of creatures, or like two angry Suns risen for consuming everything.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इब्बरु परंतपरू गदायुद्धदल्लि सिंहगळंतॆ दुराधर्षरागिद्दरु. उगुरु मत्तु कोरॆदाडॆगळे आयुधवागिद्द व्याघ्रदंतॆ आ इब्बरु वीररू दुःसाद्यरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -865,6 +999,11 @@ Those two mighty car-warriors looked like an Eastern and a Western cloud agitate
 Those two high-souled and mighty heroes, both possessed of great splendour and effulgence, looked like two Suns risen at the hour of the universal dissolution. Looking like two enraged tigers or like two roaring masses of clouds, they became as glad as two maned lions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजासंहारद प्रळयकालदल्लि क्षोभॆगॊंड ऎरडु समुद्रगळोपादियल्लि अवरन्नु मीरलु असाध्यवागित्तु. क्रुद्धराद आ महारथरु ऎरडु अंगारकग्रहगळंतॆ परस्पररन्नु सुडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वपश्चिमजौ मेघौ प्रेक्षमाणावरिंदमौ ॥ ३६ ॥  
@@ -895,6 +1034,11 @@ Those two high-souled and mighty heroes, both possessed of great splendour and e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ इब्बरु महाबल महात्म कुरुश्रेष्ठरू प्रळयकालदल्लि उदयिसुव प्रखर किरणगळ इब्बरु सूर्यरंतॆ काणुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -927,6 +1071,11 @@ Those two high-souled and mighty heroes, both possessed of great splendour and e
 Like two angry elephants or two blazing fires, those two high-souled ones appeared like two mountains with tall summits.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ इब्बरु महाबाहुगळु कोपगॊंड हुलिगळंतॆ, गुडुगुव मोडगळंतॆ मत्तु सिंह-केसरिगळंतॆ तोरुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्याघ्राविव सुसंरब्धौ गर्जन्ताविव तोयदौ ॥ ३८ ॥  
@@ -952,6 +1101,11 @@ Like two angry elephants or two blazing fires, those two high-souled ones appear
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुपित गजगळंतॆ मत्तु प्रज्वलिसुव अग्निगळंतिद्द आ महात्मरु शिखरगळुळ्ळ पर्वतगळंतॆ तोरुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -989,6 +1143,11 @@ Like two angry elephants or two blazing fires, those two high-souled ones appear
 With lips swelling with rage and casting keen glances upon each other, those two high-souled and best of men, armed with maces, encountered each other.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रोषावेशदिंद इब्बर तुटिगळू अदुरुत्तिद्दवु. ऒब्बरन्नॊब्बरु तीक्ष्णदृष्टियिंद नोडुत्तिद्दरु. आ इब्बरु महात्म नरोत्तमरू गदॆगळन्नु हिडिदु हॊडॆदाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रोषात् प्रस्फुरमाणोष्ठौ निरीक्षन्तौ परस्परम् ॥ ४० ॥  
@@ -1020,6 +1179,13 @@ With lips swelling with rage and casting keen glances upon each other, those two
 <details><summary>Ganguli</summary>
 
 Both were filled with joy, and each regarded the other as a worthy opponent, and Vrikodara then resembled two goodly steeds neighing at each other, or two elephants trumpeting at each other. Those two foremost of men then looked resplendent like a couple of Daityas swelling with might.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इब्बरू परमसंहृष्टरागिद्दरु. परम सम्मतियन्नु हॊंदिद्दरु. उत्तम कुदुरॆगळंतॆ कॆनॆयुत्तिद्दरु. आनॆगळंतॆ घूळिडुत्तिद्दरु.
+
+गूळिगळंतॆ गुटुकुहाकुत्तिद्दरु. नरोत्तमराद दुर्योधन-वृकोदररु बलोन्मत्त दैत्यरंतॆये प्रकाशिसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1057,6 +1223,11 @@ Both were filled with joy, and each regarded the other as a worthy opponent, and
 <details><summary>Ganguli</summary>
 
 Then Duryodhana, O monarch, said these proud words unto Yudhishthira in the midst of his brothers and of the high-souled Krishna and Rama of immeasurable energy, 'Protected by the Kaikeyas and the Srinjayas and the high-souled Pancalas, behold ye with all those foremost of kings, seated together, this battle that is about to take place between me and Bhima!' Hearing these words of Duryodhana, they did as requested.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग दुर्योधननु उरियुत्तिरुव भास्करनंतॆ सृंजयरॊंदिगॆ निंतिद्द युधिष्ठिरनिगॆ इदन्नु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1099,6 +1270,11 @@ Then Duryodhana, O monarch, said these proud words unto Yudhishthira in the mids
 Then that large concourse of kings sat down and was seen to look resplendent like a conclave of celestials in heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नृपसत्तमरे! निश्चयवागिरुव नन्न मत्तु भीम इब्बर महायुद्धवन्नु हत्तिरदल्लिये कुळितु नोडिरि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं व्यवसितं युद्धं मम भीमस्य चोभयोः ॥ ४५ ॥  
@@ -1133,6 +1309,15 @@ Then that large concourse of kings sat down and was seen to look resplendent lik
 <details><summary>Ganguli</summary>
 
 In the midst of that concourse the mighty-armed and handsome elder brother of Keshava, O monarch, as he sat down, was worshipped by all around him. In the midst of those kings, Valadeva clad in blue robes and possessed of a fair complexion, looked beautiful like the moon at full surrounded in the night by thousands of stars.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ महाराजमंडलवु कुळितुकॊळ्ळलु अदु दिवियल्लिय आदित्यमंडलदंतॆ कंडितु.
+
+महाराज! अवर मध्यॆ महाबाहु श्रीमान् केशवपूर्वजनु ऎल्लकडॆगळिंद गौरविसिकॊळ्ळुत्ता कुळितिद्दनु.
+
+राजर मध्यदल्लिद्द आ नीलवस्त्रधारि श्वेतप्रभॆयुळ्ळ रामनु रात्रियल्लि नक्षत्रगळिंद आवृतनाद संपूर्ण चंद्रनंतॆ कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1177,6 +1362,11 @@ In the midst of that concourse the mighty-armed and handsome elder brother of Ke
 Meanwhile those two heroes, O monarch, both armed with maces and both unbearable by foes, stood there, goading each other with fierce speeches.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आग गदॆगळन्नु हिडिदिद्द दुरासदराद अवरिब्बरू अन्योन्यरन्नु वाग्युद्धदिंद नोयिसतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ तथा तु महाराज गदाहस्तौ सुदुःसहौ।  
@@ -1202,6 +1392,11 @@ Meanwhile those two heroes, O monarch, both armed with maces and both unbearable
 Having addressed each other in disagreeable and bitter words, those two foremost of heroes of Kuru's race stood, casting angry glances upon each other, like Shakra and Vritra in fight."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अन्योन्यरिगॆ अप्रियवादवुगळन्नु हेळि आ कुरुपुंगव वीररिब्बरू वृत्र-शक्रर युद्धवो ऎंबंतॆ परस्पररन्नु दुरुगुट्टि नोडुत्ता निंतरु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्रियाणि ततोऽन्योन्यमुक्त्वा तौ कुरुसत्तमौ।  
@@ -1211,6 +1406,11 @@ Having addressed each other in disagreeable and bitter words, those two foremost
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 परस्पर कटु वचनोंका प्रयोग करके वे दोनों कुरुकुलके श्रेष्ठतम वीर वहाँ युद्धस्थलमें वृत्रासुर और इन्द्रके समान एक-दूसरेको देखते हुए युद्धके लिये डटे रहे॥५१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शल्यपर्वदल्लि गदायुद्धपर्वदल्लि युद्धारंभ ऎन्नुव ऐवत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

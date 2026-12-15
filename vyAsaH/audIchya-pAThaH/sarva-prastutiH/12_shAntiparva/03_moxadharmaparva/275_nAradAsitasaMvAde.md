@@ -14,6 +14,11 @@ title_full = "275 जीवात्माके देहाभिमानस�
 
 जीवात्माके देहाभिमानसे मुक्त होनेके विषयमें नारद और असितदेवलका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जीवात्मनु देहाभिमानदिंद मुक्तनागुव विषयदल्लि नारद मत्तु असितदेवलर संवाद (1-38).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "275 जीवात्माके देहाभिमानस�
 "Asita said, 'Those from which the Supreme Soul, when the time comes, moved by the desire of existence in manifold, forms, creates all creatures, are said by persons conversant with objects to be the five great essences.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ई विषयदल्लि पुरातन इतिहासवाद नारद मत्तु असितदेवलर संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रैवोदाहरन्तीममितिहासं पुरातनम् ।  
@@ -57,6 +67,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुळितुकॊंडिद्द वृद्ध देवलनन्नु नोडि बुद्धिवंतरल्लि श्रेष्ठनाद नारदनु भूतगळ सृष्टि-लयगळ कुरितु प्रश्निसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -82,6 +97,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ब्रह्मन्! स्थावर-जंगम युक्तवाद ई विश्ववु ऎल्लिंद सृष्टिसल्पट्टितु? प्रलयदल्लि इदु यावुदरल्लि लयवागुत्तदॆ. इदन्नु नीनु ननगॆ हेळबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -113,6 +133,11 @@ _नारदजीने पूछा—_ ब्रह्मन्! इस स�
 (After this) Time, impelled by the Understanding creates other objects from those (five primal essences).'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+असितनु हेळिदनु: “कालवु बंदाग सृष्टिकर्तनु भावप्रचोदितनागि भूतगळन्नु सृष्टिसुत्तानॆ. ई महाभूतगळु ऐदु ऎंदु भूतचिंतकरु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येभ्यः सृजति भूतानि काले भावप्रचोदितः।  
@@ -138,6 +163,11 @@ _असितदेवलने कहा—_ देवर्षे! सृष�
 He that says that there is anything else besides these (i.e., the five primal essences, Kala, and the Understanding), says what is not true.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आत्मप्रचोदित कालवु इवुगळिंद भूतगळन्नु सृष्टिसुत्तदॆ. ई ऐदक्किंतलू बेरॆयवुगळिंद सृष्टियागिदॆयॆंदु हेळुववरु सुळ्ळन्ने हेळुत्तारॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेभ्यः सृजति भूतानि काल आत्मप्रचोदितः।  
@@ -161,6 +191,11 @@ He that says that there is anything else besides these (i.e., the five primal es
 <details><summary>Ganguli</summary>
 
 Know, O Narada, that these five are eternal, indestructible, and without beginning and without end. With Kala as their sixth, these five primal essences are naturally possessed of mighty energy. Water, Space, Earth, Wind, and Heat,--these are those five essences. Without doubt, there is nothing higher or superior to these (in point of puissance or energy). The existence of nothing else (than five) can be affirmed by any one agreeably to the conclusions derivable from the Srutis or arguments drawn from reason. If any one does assert the existence of anything else, then his assertion would verily be idle or vain. Know that these six enter into the production of all effects. That of which are all these (which thou perceivest) is called Asat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारद! ई ऐदु शाश्वतगळॆंदू, अचलगळॆंदू मत्तु स्थिरवादवुगळॆंदू तिळि. स्वभावतः इवु महा तेजस्सिन राशिगळु. आरनॆयदु काल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -189,6 +224,11 @@ Know, O Narada, that these five are eternal, indestructible, and without beginni
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीरु, आकाश, पृथ्वि, वायु मत्तु अग्नि – ई भूतगळिगू अन्यवाद भूतवु यावागलू इरुवुदिल्ल. इदरल्लि संशयवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आपश्चैवान्तरिक्षं च पृथिवी वायुपावकौ।  
@@ -208,6 +248,11 @@ Know, O Narada, that these five are eternal, indestructible, and without beginni
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदे युक्तियिंदागली प्रमाणदिंदागली ई आरक्किंतलू बेरॆयदाद तत्त्ववन्नु हेळलु साध्यविल्ल. हागॆ हेळिदरू अवरु सुळ्ळन्ने हेळुत्तिद्दारॆन्नुवुदरल्लि संशयविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +281,11 @@ These five, and Kala (or Jiva), the potencies of past acts, and ignorance,--thes
 and when they take birth, it is again from them they do so. Indeed, after destruction, a creature resolves itself into those five primal essences.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पंचमहाभूतगळु, काल, नित्यवाद आत्मतत्त्व मत्तु परिवर्तनशीलवाद महत्तत्त्व ई ऎंटु तत्त्वगळू नित्यवादवुगळु. इवे प्राणिगळ उत्पत्ति-लयगळिगॆ कारणगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चैव तानि कालश्च भावाभावौ च केवलौ।  
@@ -261,6 +311,11 @@ and when they take birth, it is again from them they do so. Indeed, after destru
 His body is made of earth; his ear has its origin in space; his eye hath light for its cause; his life (motion) is of wind, and his blood is of water, without doubt. The two eyes, the nose, the two ears, the skin, and the tongue (constituting the fifth), are the senses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लवू इवुगळल्लिये लीनवागुत्तवॆ मत्तु इवुगळिंदले प्रकटवागुत्तवॆ. जंतुवु विनष्टवादरू कूड अदु ऐदु पंचभूतगळल्लिये विलीनवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभावं यान्ति तेष्वेव तेभ्यश्च प्रभवन्त्यपि।  
@@ -280,6 +335,11 @@ His body is made of earth; his ear has its origin in space; his eye hath light f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदर देहवु भूमिमयवु. किविगळु आकाशतत्त्वदिंद हुट्टिदवु. कण्णुगळु सूर्य, प्राणवु वायु मत्तु रक्तवु नीरु – इवुगळिंद हुट्टि इवुगळल्लिये लीनवागुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -312,6 +372,11 @@ His body is made of earth; his ear has its origin in space; his eye hath light f
 These, the learned know, exist for perception of their respective objects. Vision, hearing, smelling, touching, and tasting are the functions of the senses. The five senses are concerned with five objects in five ways.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कण्णु, मूगु, किवि, चर्म मत्तु नालिगॆ – ई ऐदु ज्ञानेंद्रियगळॆंदू विषयगळन्नु ग्रहिसतक्कवुगळॆंदू विद्वांसरु तिळिदिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्षुषी नासिकाकर्णौ त्वक् जिह्वेति च पञ्चमी।  
@@ -331,6 +396,11 @@ These, the learned know, exist for perception of their respective objects. Visio
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नोडुवुदु, केळुवुदु, मूसुवुदु, मुट्टुवुदु मत्तु रुचिनोडुवुदु – इवु ऐदु इंद्रियगळ ऐदु गुणगळ ऐदु क्रियॆगळॆंदु तिळि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -357,6 +427,11 @@ These, the learned know, exist for perception of their respective objects. Visio
 Know, by the inference of reason, their similitude of attributes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रूप, गंध, रस, स्पर्श, मत्तु शब्द इवु ऐदु इंद्रियगळ गुणगळु. इवु ऐदु इंद्रियगळ ऐदु क्रियॆगळल्लि ऐदु गुणगळागि काणुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रूपं गन्धो रसः स्पर्शः शब्दश्चैवाथ तद्‌गुणाः।  
@@ -380,6 +455,11 @@ Know, by the inference of reason, their similitude of attributes.
 <details><summary>Ganguli</summary>
 
 Form, scent, taste, touch, and sound, are the five properties that are (respectively) apprehended by the five senses in five different ways. These five properties, viz., form, scent, taste, touch, and sound, are not really apprehended by the senses (for these are inert), but it is the Soul that apprehends them through the senses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रूप, गंध, रस, स्पर्श मत्तु शब्द – ई गुणगळन्नु इंद्रियगळु तावे तिळियलारवु. आदरॆ क्षेत्रज्ञनु अवुगळन्नु तिळियुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -409,6 +489,11 @@ That which is called Chitta is superior to the multitude of senses. Superior to 
 The five senses, Chitta, Mind and Understanding (which is the eighth in the tale),--these are regarded as organs of knowledge by those conversant with the science of Adhyatma. The hands, the feet, the anal duct, the membrum virile, the mouth (forming the fifth in the tale), constitute the five organs of action.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळु मत्तु विषयगळ संपर्कक्किंतलू आचॆ चित्तविदॆ. चित्तक्किंतलू आचॆ मनविदॆ. मनक्किंतलू आचॆ बुद्धियिदॆ. मत्तु क्षेत्रज्ञनु बुद्धिगिंतलू आचॆयिरुववनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चित्तमिन्द्रियसंघातात् परं तस्मात् परं मनः।  
@@ -435,6 +520,11 @@ The five senses, Chitta, Mind and Understanding (which is the eighth in the tale
 The mouth is spoken of as an organ of action because it contains the apparatus of speech, and that of eating. The feet are organs of locomotion and the hands for doing various kinds of work. The anal duct and the membrum virile are two organs that exist for a similar purpose, viz., for evacuation. The first is for evacuation of stools, the second for that of urine as also of the vital seed when one feels the influence of desire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्राणिय चित्तवु मॊदलु प्रत्येक इंद्रियगळिंद प्रत्येक विषयगळन्नु ग्रहिसुत्तदॆ. अवुगळ कुरितु मनस्सु विचारिसुत्तदॆ. नंतर अदु बुद्धियन्नु तलुपुत्तदॆ. इंद्रियगळिंद उपलब्धवागुव सर्व अर्थगळू बुद्धियल्लि नॆलॆसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वं चेतयते जन्तुरिन्द्रियैर्विषयान् पृथक्।  
@@ -455,6 +545,11 @@ The mouth is spoken of as an organ of action because it contains the apparatus o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अध्यात्म चिंतकरु ऐदु इंद्रिगळु, चित्त, मनस्सु मत्तु बुद्धि – ई ऎंटन्नु ज्ञानेंद्रियगळॆंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -479,6 +574,11 @@ The mouth is spoken of as an organ of action because it contains the apparatus o
 <details><summary>Ganguli</summary>
 
 Besides these, there is a sixth organ of action. It is called muscular power.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कैगळु, कालुगळु, गुद, उपस्थ मत्तु मुख – ई ऐदन्नु कर्मेंद्रियगळॆंदु करॆयुत्तारॆ. इवुगळ कुरितु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -506,6 +606,11 @@ Besides these, there is a sixth organ of action. It is called muscular power.
 These then are the names of the six organs of action according to the (approved) treatises bearing on the subject.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातनाडलु मत्तु आहारवन्नु सेविसलु मुखवु कर्मेंद्रियवु ऎंदु हेळुत्तारॆ. कालुगळु गमनेंद्रियगळु. मत्तु कैगळु कर्मगळन्नु माडलिक्किरुव कर्मेंद्रियवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जल्पनाभ्यवहारार्थं मुखमिन्द्रियमुच्यते ।  
@@ -525,6 +630,11 @@ These then are the names of the six organs of action according to the (approved)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पायु मत्तु उपस्थगळु विसर्गार्थक्कागिये इवॆ. समान कॆलसवन्नु माडुत्तवॆ. मलवन्नु विसर्जिसुत्तदॆ मत्तु कामद समयदल्लि वीर्यवन्नु विसर्जिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -549,6 +659,11 @@ These then are the names of the six organs of action according to the (approved)
 <details><summary>Ganguli</summary>
 
 I have now mentioned to thee the names of all the organs of knowledge and of action, and all the attributes of the five (primal) essences.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बल अथवा प्राणवु आरनॆयदु. ई आरर कुरितु नानु आगमगळल्लिरुवंतॆ सरियागि हेळिद्देनॆ. इंद्रियगळ ज्ञान, कर्म मत्तु गुणगळ कुरितु ऎल्लवन्नू हेळिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -576,6 +691,11 @@ I have now mentioned to thee the names of all the organs of knowledge and of act
 When in consequence of the organs being fatigued, they cease to perform their respective functions, the owner of those organs, because of their suspension, is said to sleep.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळु तम्म कर्मगळन्नु माडि श्रमदिंद शांतवादाग नरनु इंद्रियगळन्नु तॊरॆदु निद्रिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणां स्वकर्मेभ्यः श्रमादुपरमो यदा।  
@@ -599,6 +719,11 @@ When in consequence of the organs being fatigued, they cease to perform their re
 <details><summary>Ganguli</summary>
 
 If, when the functions of these organs are suspended, the functions of the mind do not cease, but on the other hand the mind continues to concern itself with its objects, the condition of consciousness is called Dream.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळु उपशमन हॊंदिदरू मनस्सु इन्नू उपशमन हॊंददे इद्दरॆ अदु विषयगळन्नु सेविसुत्ता स्वप्नवन्नु काणुत्तदॆ ऎंदु तिळियबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -626,6 +751,11 @@ If, when the functions of these organs are suspended, the functions of the mind 
 During wakefulness there are three states of the mind, viz., that connected with Goodness, that with Passion, and that with Darkness. In dream also the mind becomes concerned with the same three states. Those very states, when they appear in dreams, connected with pleasurable actions, come to be regarded with applause. Happiness, success, knowledge, and absence of attachment are the indications of (the wakeful man in whom is present) the attribute of Goodness. Whatever states (of Goodness, Passion, or Darkness) are experienced by living creatures, as exhibited in acts, during their hours of Wakefulness, reappear in memory during their hours of steep when they dream. The passage of our notions as they exist during wakefulness into those of dreams, and that of notions as they exist in dreams into those of wakefulness, become directly apprehensible in that state of consciousness which is called dreamless slumber.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जागृतावस्थॆयल्लि सात्त्विक, राजस, तामस – याव भावगळिरुत्तवॆयो अवे कर्मयुक्त सात्विकादि भावगळन्नु प्राणिगळु स्वप्नावस्थॆयल्लियू अनुभविसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सात्त्विकाश्चैव ये भावास्तथा तामसराजसाः।  
@@ -646,6 +776,11 @@ During wakefulness there are three states of the mind, viz., that connected with
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आनंद, कर्मसिद्धि, कर्तव्यज्ञान मत्तु उत्तम गति – ई नाल्कु सात्त्विकन लक्षणगळु. अवन स्मृतियु ई भावगळन्नु आश्रयिसिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आनन्दः कर्मणां सिद्धिः प्रतिपत्तिः परा गतिः।  
@@ -665,6 +800,11 @@ During wakefulness there are three states of the mind, viz., that connected with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदरंतॆ राजस-तामस मनुष्यर स्मृतिगळू आ गुणगळिगॆ संबंधिसिद भावगळिगनुगुणवागिये इरुत्तवॆ. आ भावगळिगॆ तक्कुदागि अवरिगॆ राजस-तामस पदार्थगळ प्रत्यक्षदर्शनवु आगुत्तले इरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -693,6 +833,13 @@ During wakefulness there are three states of the mind, viz., that connected with
 That is eternal, and that is desirable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऐदु ज्ञानेंद्रियगळु, ऐदु कर्मेंद्रियगळु, चित्त, मनस्सु, बुद्धि, प्राण, मत्तु सात्त्विक-राजस-तामसगळॆंब मूरु गुणगळु – इवु हदिनेळॆंदु हेळुत्तारॆ. शरीरदल्लिरुव जीवात्मनु हदिनॆंटनॆयवनु. अवनु शाश्वतनु.
+
+अथवा शरीरदल्लिरुव ई ऎल्ल गुणगळू जीवात्मनन्नु आश्रयिसिरुत्तवॆ. जीवात्मन वियोगवादॊडनॆये अवु नष्टवागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणि च भावाश्च गुणाः सप्तदश स्मृताः।  
@@ -715,6 +862,11 @@ That is eternal, and that is desirable.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा ई शरीरवु पंचभौतिक तत्त्वगळ समुदायवागिदॆ. ऒंदु महत्तत्त्व मत्तु जीवसहितवाद ई हदिनॆंटु गुणगळु – ई समुदायदल्लिये सेरिकॊंडिवॆ. जठराग्नियन्नु सेरिसिदरॆ ई पंचभौतिक समुदायगळु इप्पत्तागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा संनिपातोऽयं शरीरं पाञ्चभौतिकम्।  
@@ -734,6 +886,11 @@ That is eternal, and that is desirable.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महत्तत्त्ववु प्राणवायुविनॊंदिगॆ ई शरीरवन्नु धरिसिदॆ. देहभेदनदल्लि भावयुक्त प्राणवायुवु निमित्तमात्र.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -769,6 +926,11 @@ That is eternal, and that is desirable.
 There are five organs of knowledge, and five of actions; with muscular power, mind, understanding, and Chitta, and with also the three attributes of Sattwa, Rajas, and Tamas, the tale, it has been said, comes up to seventeen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुण्यपापगळु विनाशवादाग हुट्टिदवुगळॆल्लवू अवु हेगॆ हुट्टिद्दवो हागॆये पंचत्ववन्नु हॊंदुत्तवॆ. संचित पुण्यपापगळिंद प्रेरितवाद देहवु समयानुसारवागि कर्मजनित इन्नॊंदु शरीरवन्नु प्रवेशिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य प्रभावयुक्तस्य निमित्तं देहभेदने।  
@@ -798,6 +960,11 @@ There are five organs of knowledge, and five of actions; with muscular power, mi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनॆयु हळॆयदादंतॆ इरलु हॊसमनॆगॆ होगुवंतॆ कालप्रेरित जीववु क्रमवागि ऒंदॊंदु शरीरवन्नू बिडुत्ता पूर्वजन्मद कर्मानुसारवाद हॊस हॊस शरीरगळल्लि वासिसुत्तिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हित्वा हित्वा ह्ययं प्रैति देहाद् देहं कृताश्रयः।  
@@ -821,6 +988,11 @@ There are five organs of knowledge, and five of actions; with muscular power, mi
 <details><summary>Ganguli</summary>
 
 The eighteenth in the enumeration is he who owneth the body, Indeed, he who lives in this body is eternal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई विषयवन्नु निश्चितवागि निश्चयिसिरुव प्राज्ञरु देहभेदनक्कॆ परितपिसुवुदिल्ल. आदरॆ शरीर मत्तु आत्मद एकत्व संबंधवन्नु कल्पिसिकॊंडिरुव दीन जनरु देहभेदनदिंद परितपिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -852,6 +1024,11 @@ When the owner disappears from the body, those eighteen (counting Avidya) cease 
 there is none again that may be said to belong to him. He is always alone, and he himself creates his own body and his own happiness and misery. This Jiva is never born, nor doth he ever die. Freed from the bond of body, he succeeds sometimes in attaining to the highest end. Deprived of body, because freed through the exhaustion of acts from bodies that are the results of merits and demerits, Jiva at last attains to Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जीवनु यारिगू संबंधिसिदवनल्ल. अवनिगॆ याव संबंधियू इल्ल. अवनु नित्यवू एकाकियु. आदरॆ शरीरदल्लिद्दुकॊंडु अदु तन्नदु ऎंदु भाविसिकॊंडिरुवुदरिंद कर्मानुगुणवागि सुखदुःखगळन्नु अनुभविसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्ययं कस्यचित् कश्चिन्नास्य कश्चन विद्यते।  
@@ -878,6 +1055,11 @@ there is none again that may be said to belong to him. He is always alone, and h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जीववु हुट्टुवुदू इल्ल; सायुवुदू इल्ल. यावागलादरू अदक्कॆ ई तत्त्वज्ञानवुंटादाग अदु शरीरद मेलिन अभिमानवन्नु तॊरॆदु परमगतियन्नु हॊंदुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव संजायते जन्तुर्न च जातु विपद्यते।  
@@ -897,6 +1079,11 @@ there is none again that may be said to belong to him. He is always alone, and h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तम कर्मसंचयगळिंद ई पुण्यपापमय देहवन्नु कळॆदुकॊळ्ळुत्ता क्षीणदेहियाद जीववु पुनः ब्रह्मत्ववन्नु पडॆदुकॊळ्ळुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -923,6 +1110,11 @@ there is none again that may be said to belong to him. He is always alone, and h
 For the exhaustion of both merits and demerits, Knowledge has been ordained as the cause in the Sankhya school. Upon the exhaustion of merit and demerit, when Jiva attains to the status of Brahma, (they that are learned in the scriptures) behold (with the eye of the scriptures) the attainment of Jiva to the highest end.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुण्यपापगळन्नु क्षयिसुवुदक्कागिये सांख्य ज्ञानवन्नु हेळिद्दारॆ. पुण्यपापगळु क्षयवादॊडनॆये दॊरॆयुव ब्रह्मभाववे जीवद परम गतियॆंदु कंडिद्दारॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्यपापक्षयार्थं हि सांख्यज्ञानं विधीयते।  
@@ -932,6 +1124,11 @@ For the exhaustion of both merits and demerits, Knowledge has been ordained as t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पुण्य और पापोंके क्षयके लिये ही ज्ञानयोगको साधन बताया गया है। उनका क्षय हो जानेपर जब जीवात्माको ब्रह्मभावकी प्राप्ति हो जाती है, तब विद्वान्‌लोग उसकी परमगति मानते हैं॥३९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि नारदासितसंवाद ऎन्नुव इन्नूराअरवत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

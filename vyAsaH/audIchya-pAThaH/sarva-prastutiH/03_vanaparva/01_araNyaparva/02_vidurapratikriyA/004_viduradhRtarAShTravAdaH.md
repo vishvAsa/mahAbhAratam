@@ -20,6 +20,11 @@ title_full = "004 विदुरजीका धृतराष्ट्रक�
 
 विदुरजीका धृतराष्ट्रको हितकी सलाह देना और धृतराष्ट्रका रुष्ट होकर महलमें चला जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवरु वनक्कॆ तॆरळिद नंतर परितपिसुत्तिद्द धृतराष्ट्रनु विदुरनन्नु करॆयिसि अवरिगॆ मत्तु तनगॆ यावुदु ऒळ्ळॆयदु ऎंदु केळुवुदु (1-3). अधिकवाद एनन्नॆल्ल पांडवरिंद पडॆदिद्दनो अदन्नु अवरिगॆ हिंदिरुगिसलु विदुरनु हेळुवुदु (4-15). “नीनु नन्न हितदल्लिल्लवॆंदु ननगन्निसुत्तदॆ...नीनु ईग ऎल्लि बेकादरू होगबहुदु, बेकॆंदरॆ इल्लियू इरबहुदु” ऎंदु धृतराष्ट्रनु विदुरनन्नु निंदिसि अंतःपुरक्कॆ तॆरळुवुदु; विदुरनु पांडवरिद्दल्लिगॆ हॊरडुवुदु (16-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "004 विदुरजीका धृतराष्ट्रक�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said,--"After the Pandavas had gone to the forest, Dhritarashtra the son of Amvika, whose knowledge was his eye, became exceedingly sorrowful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पांडवरु वनक्कॆ हॊरटु होद नंतर परितपिसुत्तिद्द प्रज्ञाचक्षु राज अंबिकेयनु सुखासीननागिद्द अगाधबुद्धि धर्मात्म विदुरनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -79,6 +89,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And seated at his ease the king addressed these words to the virtuous Vidura of profound intelligence, 'Thy understanding is as clear as that of Bhargava. Thou knowest also all the subtleties or morality, and thou lookest on all the Kauravas with an equal eye. O, tell me what is proper for me and them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“निन्न बुद्धियु भार्गवनष्टे शुद्धवादुदु. निन्न धर्मवु श्रेष्ठवू सूक्ष्मवू ऎंदु तिळिदिदॆ. कुरुगळु निन्नन्नु निष्पक्षपाति ऎंदु ऒप्पिकॊळ्ळुत्तारॆ. ईग अवरिगॆ मत्तु ननगॆ यावुदु ऒळ्ळॆयदु ऎन्नुवुदन्नु हेळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -121,6 +136,11 @@ O Vidura, things having thus taken their course, what should we do now? How may 
 "Vidura said, 'The three-fold purposes, O king (viz., profit, pleasure, and salvation), have their foundations in virtue, and the sages say that a kingdom also standeth on virtue as its basis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विदुर! हीगॆ नडॆदुहोगिरलु इंदु नानु एनु माडबेकु? प्रजॆगळु नम्मॊंदिगे इरुवंतॆ हेगॆ माडबहुदु? अवरु नम्मन्नु समूलवागि नाशमाडुवुदन्नू बयसुवुदिल्ल. अवरु नाशहॊंदुवुदन्नू बयसुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवंगते विदुर यदद्य कार्यं  
@@ -160,6 +180,11 @@ O Vidura, things having thus taken their course, what should we do now? How may 
 Therefore, O monarch, according to the best of thy power, cherish thou virtuously thy own sons and those of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “नरेंद्र! धर्मक्कॆ मूरु रीतिय मूलगळिवॆयॆंदू राज्यवू ऒंदु धर्ममूलवॆंदू हेळुत्तारॆ. राजन्! निनगॆ शक्तियिद्दष्टु धर्मदल्लि नडॆदुकॊंडु निन्न पुत्ररु मत्तु कुंती पुत्ररु ऎल्लरन्नू पालिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिवर्गोऽयं धर्ममूलो नरेन्द्र  
@@ -183,6 +208,11 @@ _विदुरजीने कहा—_ नरेन्द्र! धर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदे धर्मवन्नु सौबलप्रमुख पापात्मरु सभॆयल्लि उल्लंघिसिदरु. निन्न मगनु आ सत्यसंध कुंतीसुतनन्नु जूजिगॆ आह्वानिसि सोलिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -221,6 +251,11 @@ _विदुरजीने कहा—_ नरेन्द्र! धर्�
 <details><summary>Ganguli</summary>
 
 That virtue had been beguiled by wicked souls with Suvala's son at their head, when thy sons invited the righteous Yudhishthira and defeated him in the match at dice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अंदु नीनु दुष्प्रणीतनागिद्दरू इंदु निन्नन्नु उळिसिकॊळ्ळुव उपायवन्नु कंडिद्देनॆ. कौरव्य! इदरिंद निन्न पुत्रनु पापगळिंद मुक्तनागि लोकदल्लि ऒळ्ळॆयवनागि गौरविसल्पडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -263,6 +298,11 @@ That virtue had been beguiled by wicked souls with Suvala's son at their head, w
 O king, of this deed of utter iniquity I behold this expiation whereby, O chief of the Kurus, thy son, freed from sin, may win back his position among good men. Let the sons of Pandu, obtain that which was given unto them by thee. For, verily, even this is the highest morality that a king should remain content with his own, and never covet another's possessions. Thy good name then would not suffer nor would family dissensions ensue, nor unrighteousness be thine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! निन्नदक्किंत अधिकवाद एनन्नॆल्ल पांडुपुत्ररिंद नीनु पडॆदिद्दीयो अवॆल्लवन्नू पांडुपुत्ररिगॆ हिंदिरुगिसु. राजनादवनु तन्नदागिद्दुदरल्लि तृप्तियन्नु पडॆदु इतररद्दन्नु मोसदिंद तन्नदागिसिकॊळ्ळबारदु ऎन्नुवुदे परम धर्म.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् वै सर्वं पाण्डुपुत्रा लभन्तां  
@@ -295,6 +335,11 @@ O king, of this deed of utter iniquity I behold this expiation whereby, O chief 
 <details><summary>Ganguli</summary>
 
 This then is thy prime duty now,--to gratify the Pandavas and disgrace Sakuni.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरन्नु संतोषपडिसुवुदु मत्तु शकुनियन्नु निंदिसुवुदु इदे नीनु माडबेकाद ऎल्लक्किंतलू प्रमुख्य कार्य. राजन्! निन्न मक्कळु उळियबेकु ऎंदिद्दरॆ आदष्टु बेग इदन्नु माडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -334,6 +379,11 @@ This then is thy prime duty now,--to gratify the Pandavas and disgrace Sakuni.
 <details><summary>Ganguli</summary>
 
 If thou wishest to restore to thy sons the good fortune they have lost, then, O king, do thou speedily adopt this line of conduct.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! इदन्नु नीनु माडदिद्हरॆ कुरुगळ विनाशवागुत्तदॆ ऎन्नुवुदु निश्चित. कृद्ध भीमसेन-अर्जुनरु युद्धदल्लि अवर शत्रुगळल्लि यारन्नू उळिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -380,6 +430,11 @@ If thou wishest to restore to thy sons the good fortune they have lost, then, O 
 If thou dost not act so, the Kurus will surely meet with destruction, for neither Bhimasena nor Arjuna, if angry, will leave any of their foes unslain. What is there in the world which is unattainable to those who cannot among their warriors Savyasachin skilled in arms; who have the Gandiva, the most powerful of all weapons in the world, for their bow; and who have amongst them the mighty Bhima also as a warrior?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लिये श्रेष्ठ गांडीव धनुस्सिन कृतास्त्र सव्यसाचियु यार योद्धनो मत्तु भीमनंथ बलशालियु यार योद्धनो अंथवरिगॆ ई लोकदल्लि एनन्नु पडॆयलु साध्यविल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि क्रुद्धो भीमसेनोऽर्जुनो वा  
@@ -416,6 +471,11 @@ If thou dost not act so, the Kurus will surely meet with destruction, for neithe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ निन्नमगनु हुट्टुवागले नानु निनगॆ हितकर मातन्नु हेळिद्दॆ – “राजन्! निन्न ई पुत्रनन्नु कुलक्कागि त्यजिसु!” ऎंदु. आदरू नीनु अदन्नु माडलिल्ल. राजन्! ईगलू ई हितमातुगळंतॆ माडदिद्दरॆ नंतर पश्चात्ताप पडुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रं त्यजेममहितं कुलस्य  
@@ -450,6 +510,11 @@ If thou dost not act so, the Kurus will surely meet with destruction, for neithe
 Formerly, as soon as thy son was born, I told thee,--Forsake thou this inauspicious child of thine. Herein lieth the good of thy race.--But thou didst not then act accordingly. Nor also, O king, have I pointed out to thee the way of thy welfare.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ निन्न मगनु पांडवरॊंदिगॆ ऒंदे राज्यवन्नु आळलु ऒप्पिकॊंडरॆ हागू नीनु निन्न मग मत्तु अवन सहायकरन्नु नियंत्रणदल्लिरिकॊंडरॆ ई प्रीति संयोगदिंद नीनु दुःखिसुवुदिल्ल. इदक्कॆ विरुद्धवागि नडॆदरॆ अवनन्नु सॆरॆहिडिदु पांडुपुत्रनन्नु अधिपतियन्नागि नियोजिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्येतदेवमनुमन्ता सुतस्ते  
@@ -482,6 +547,11 @@ Formerly, as soon as thy son was born, I told thee,--Forsake thou this inauspici
 <details><summary>Ganguli</summary>
 
 If thou doest as I have counselled, thou shalt not have to repent afterwards. If thy son consent to reign in peace jointly with the sons of Pandu, passing thy days in joy thou shalt not have to repent. Should it be otherwise, abandon thou thy child for thy own happiness. Putting Duryodhana aside, do thou install the son of Pandu in the sovereignty, and let, O king, Ajatasatru, free from passion, rule the earth virtuously. All the kings of the earth, then, like Vaisyas, will, without delay, pay homage unto us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! विमुक्तरागनागिरुव अजातशत्रुवे धर्मदिंद ई भूमियन्नु आळलि. राजन्! आग ईगिरुव सर्व पार्थिवरू नमगॆ वैश्यरंतॆ अनुयायिगळागिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -522,6 +592,11 @@ If thou doest as I have counselled, thou shalt not have to repent afterwards. If
 <details><summary>Ganguli</summary>
 
 And, O king, let Duryodhana and Sakuni and Karna with alacrity wait upon the Pandavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! दुर्योधन, शकुनि मत्तु सूतपुत्रनु पांडुपुत्ररॊंदिगॆ प्रीतियिंदिरबेकु. दुःशासननु सभामध्यदल्लि द्रुपदात्मजॆ मत्तु भीमसेनरिंद क्षमॆयन्नु केळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -591,6 +666,11 @@ And let Dussasana, in open court, ask forgiveness of Bhimasena and of the daught
 Asked by thee, what else can I counsel thee to do? By doing this, O monarch, thou wouldst do what was proper.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वयं नीने युधिष्ठिरनन्नु संतविसु. अवनन्नु गौरविसि राज्यदल्लि स्थापिसु. राजन्! नीनु केळिदॆयॆंदु नानु इन्नू एनन्नु हेळलि? इदन्नु माडिदरॆ नीनु कृतकृत्यनागुवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया पृष्टः किमहमन्यद् वदेय-  
@@ -621,6 +701,11 @@ Asked by thee, what else can I counsel thee to do? By doing this, O monarch, tho
 <details><summary>Ganguli</summary>
 
 'Dhritarashtra said, 'These words, O Vidura, then thou hast spoken in this assembly, with reference to the Pandavas and myself, are for their good but not for ours. My mind doth not approve them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “विदुर! सभॆयल्लि पांडवरिगॆ मत्तु ननगॆ इदन्ने - अवरिगॆ हितवागिरुव मत्तु नन्नवरिगॆ अहितवागिरुव मातुगळन्नु हेळिद्दॆ. इवु यावुदू नन्न मनस्सिगॆ हिडियुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -664,6 +749,11 @@ _धृतराष्ट्रने कहा—_ विदुर! तुम�
 How hast thou settled all this in thy mind now? When thou hast spoken all this on behalf of the Pandavas, I perceive that thou art not friendly to me. How can I abandon my son for the sake of the sons of Pandu?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवर परवागि नीनु हेगॆ ई रीतिय निश्चयवन्नु माडबल्लॆ? नीनु नन्न हितदल्लिल्लवॆंदु ननगन्निसुत्तदॆ. पांडवरिगागि नानु नन्न मगनन्नु हेगॆताने त्यजिसियेनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं त्विदानीं गत एव निश्चितं  
@@ -704,6 +794,11 @@ How hast thou settled all this in thy mind now? When thou hast spoken all this o
 Doubtless they are my sons, but Duryodhana is sprung from my body. Who then, speaking with impartiality, will ever counsel me to renounce my own body for the sake of others?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरू कूड नन्न पुत्ररॆन्नुवुदरल्लि संशयवे इल्ल. आदरू दुर्योधननु नन्न देहदिंद हुट्टिदवनु. समतॆयन्नु तोरिसुव यारु ताने पररिगागि नानु नन्न देहवन्ने त्यजिसुत्तेनॆ ऎंदु हेळियानु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंशयं तेऽपि ममैव पुत्रा  
@@ -737,6 +832,11 @@ Doubtless they are my sons, but Duryodhana is sprung from my body. Who then, spe
 <details><summary>Ganguli</summary>
 
 O Vidura, all that thou sayest is crooked, although I hold thee in high esteem. Stay or go as thou likest. However much may she be humoured, an unchaste will forsaketh her husband.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विदुर! नीनु ऎंदू ननगॆ तप्पन्नु हेळिल्ल. आदुदरिंद निन्न ई अधिकतनवन्नु सहिसुत्तेनॆ. ईग नीनु ऎल्लि बेकादरू होगबहुदु अथवा बेकॆंदरॆ इल्लिये इरु. सतियल्लद स्त्रीयु संतविसिदरू हॊरटु होगुत्ताळॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -778,6 +878,11 @@ O Vidura, all that thou sayest is crooked, although I hold thee in high esteem. 
 "Vaisampayana said, O king, saying this Dhritarashtra rose suddenly and went into the inner apartments. And Vidura, saying 'This race is doomed' went away to where the sons of Pritha were.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! इदन्नु हेळि धृतराष्ट्रनु अवसरदल्लि ऎद्दु अंतःपुरक्कॆ तॆरळिदनु. “हीगल्ल!” ऎंदु हेळुत्ता विदुरनु पार्थरु इरुवल्लिगॆ तॆरळलु त्वरॆमाडिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावदुक्त्वा धृतराष्ट्रोऽन्वपद्य-  
@@ -789,6 +894,11 @@ O Vidura, all that thou sayest is crooked, although I hold thee in high esteem. 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! ऐसा कहकर राजा धृतराष्ट्र सहसा उठकर महलके भीतर चले गये। तब विदुरने यह कहकर कि अब इस कुलका नाश अवश्यम्भावी है, जहाँ पाण्डव थे वहाँ चले गये॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि अरण्यकपर्वदल्लि विदुरवाक्यप्रत्याख्यान ऎन्नुव ऐदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

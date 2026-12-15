@@ -14,6 +14,11 @@ title_full = "010 इन्द्रसहित देवताओंका भ
 
 इन्द्रसहित देवताओंका भगवान् विष्णुकी शरणमें जाना और इन्द्रका उनके आज्ञानुसार वृत्रासुरसे संधि करके अवसर पाकर उसे मारना एवं ब्रह्महत्याके भयसे जलमें छिपना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+देव-ऋषिगणगळु विष्णुवन्नु मॊरॆहॊगलु, विष्णुवु वृत्रनॊंदिगॆ संधिमाडिकॊळ्ळलु सूचिसुवुदु (1-13). ऒणगिदुदरिंदाली ऒद्दॆयागिदुदरिंदागली, कल्लिनिंदागली मरदिंदागली, शस्त्रदिंदागली वज्रदिंदागली, दिनदल्लियागली रात्रियल्लागली शक्रनु अथवा देवतॆगळु नन्नन्नु कॊल्लदिरलि ऎंदु वृत्रनॊंदिगॆ ऒप्पंदवादुदु (14-33). उपायदिंद अवकाशवन्नु नोडिकॊंडु इंद्रनु विष्णुविन सहायदिंद वृत्रनन्नु वधिसिदुदु (34-38). त्रिशिर ब्रह्महत्यॆय भयदिंद पीडितनाद इंद्रनु लोकगळ आळवन्नु सेरि संज्ञॆगळन्नु कळॆदुकॊंडु विचेतननादुदु; देवलोकदल्लि इंद्रने इल्लदंतादुदु (39-47).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "010 इन्द्रसहित देवताओंका भ
 <details><summary>Ganguli</summary>
 
 "Indra said, This whole indestructible universe, O gods, hath been pervaded by Vritra. There is nothing that can be equal to the task of opposing him. I was capable of yore, but now I am incapable.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “देवतॆगळे! ई अव्यय जगत्तॆल्लवू वृत्रनिंद व्याप्तगॊंडिदॆ. अवनन्नु ऎदुरिसुवंतहुदु यावुदू इल्लवॆनिसुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _इन्द्र बोले—_ देवताओ! वृत्रास�
 What good betide you, can I do? I believe him to be unapproachable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नानु समर्थनागिद्दॆ. आदरॆ ईग असमर्थनागिद्देनॆ. निम्मॆल्लर भद्रतॆगॆ एनु माडलि? अवनु दुष्प्रधर्षनॆंदु नन्न अभिप्राय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समर्थो ह्यभवं पूर्वमसमर्थोऽस्मि साम्प्रतम्।  
@@ -91,6 +106,11 @@ Powerful and magnanimous, possessing immeasurable strength in fight, he would be
 "Salya continued, 'Indra having thus spoken, the gods with that host of Rishis repaired to the mighty god Vishnu to place themselves under the-protection of that protector of all. And afflicted with the dread of Vritra, they said unto the Supreme Lord of the deities. Thou hadst in former times covered the three worlds with three steps. Thou hadst procured the ambrosial food, O Vishnu, and destroyed the Asuras in battle. Thou didst bind the great Asura Vali and hadst raised Indra to the throne of heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि अमितविक्रमियाद आ तेजस्वी महात्मनु देवासुरमनुष्यरन्नू सेरिसि मूरु भुवनगळन्नु नुंगलु समर्थनागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेजस्वी च महात्मा च युद्धे चामितविक्रमः।  
@@ -111,6 +131,11 @@ Powerful and magnanimous, possessing immeasurable strength in fight, he would be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद दिवौकसरे! नन्न ई निश्चयवन्नु केळि. ऒट्टिगे महात्म विष्णुविनल्लिगॆ होगि अवन सलहॆयंतॆ ई दुरात्मन वधॆय उपायवन्नु माडबेकु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +174,11 @@ Powerful and magnanimous, possessing immeasurable strength in fight, he would be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शल्यनु हेळिदनु: “मघवतनु हीगॆ हेळलु देवतॆ ऋषिगणगळु महाबल, शरण्य, देव विष्णुविन शरणुहॊक्करु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ते मघवता देवाः सर्षिगणास्तदा।  
@@ -176,6 +206,11 @@ _शल्य बोले—_ राजन्! इन्द्रके ऐस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वृत्रनिंद भयार्दित अवरॆल्लरू देवेश विष्णुविगॆ हेळिदरु: “प्रभो! हिंदॆ नीनु मूरु लोकगळन्नु मूरु हॆज्जॆगळल्लि आवरिसिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊचुश्च सर्वे देवेशं विष्णुं वृत्रभयार्दिताः।  
@@ -195,6 +230,11 @@ _शल्य बोले—_ राजन्! इन्द्रके ऐस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विष्णु! अमृतवन्नु अपहरिसि नीनु रणदल्लि दैत्यरन्नु संहरिसिद्दॆ. महादैत्य बलियन्नु बंधिसि शक्रनन्नु देवाधिपनन्नागि माडिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -221,6 +261,11 @@ _शल्य बोले—_ राजन्! इन्द्रके ऐस�
 Thou art the lord of the gods, and this entire universe is pervaded by thee. Thou art the God, the mighty Deity, saluted by all persons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वलोकगळ प्रभु नीनु. इवॆल्लवू निन्निंद तुंबिदॆ. नीने देव, महादेव मत्तु सर्वलोकनमस्कृत.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं प्रभुः सर्वदेवानां त्वया सर्वमिदं ततम्।  
@@ -244,6 +289,11 @@ Thou art the lord of the gods, and this entire universe is pervaded by thee. Tho
 <details><summary>Ganguli</summary>
 
 Be thou the refuge of all the celestials together with Indra, O best of gods. The whole universe, O slayer of Asuras, hath been pervaded by Vritra. And Vishnu said, 'I am no doubt bound to do what is for your good.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमरोत्तम! नीनु इंद्रनॊंदिगॆ देवतॆगळ गतियागु. असुरसूदन! ई जगत्तॆल्लवू वृत्रनिंद व्यापितगॊंडिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -276,6 +326,11 @@ Be thou the refuge of all the celestials together with Indra, O best of gods. Th
 I shall, therefore, tell you of a contrivance whereby he may be annihilated.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विष्णुवु हेळिदनु: “निम्म उत्तम हितक्कागि अवश्यवादुदन्नु नानु माडलेबेकु. आदुदरिंद अवनु इल्लदंतॆ माडुव उपायवन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवश्यं करणीयं मे भवतां हितमुत्तमम्।  
@@ -301,6 +356,11 @@ _भगवान् विष्णु बोले—_ देवताओ! म�
 Do ye with the Rishis and the Gandharvas repair to the place where Vritra that bearer of a universal form is and adopt towards him a conciliatory policy. You will thus succeed in overthrowing him. By virtue of my power, victory, ye gods, will be won by Indra, for, remaining invisible, I shall enter into his thunderbolt, that best of weapons. O foremost of gods, depart ye with the Rishis and the Gandharvas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिगंधर्वरॊडनॆ विश्वरूपवन्नु ताळिरुव वृत्रनिरुवल्लिगॆ होगि. अवनॊंदिगॆ ऒप्पंदवन्नु माडिकॊळ्ळलु प्रयत्निसि. इदरिंद नीवु अवनन्नु गॆल्लबल्लिरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छध्वं सर्षिगन्धर्वा यत्रासौ विश्वरूपधृक्।  
@@ -321,6 +381,11 @@ Do ye with the Rishis and the Gandharvas repair to the place where Vritra that b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळे! शक्रनिगॆ नन्न तेजस्से गति. अदृश्यनागिद्दुकॊंडु नानु आ उत्तम वज्रायुधवन्नु प्रवेशिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भविष्यति जयो देवाः शक्रस्य मम तेजसा।  
@@ -340,6 +405,11 @@ Do ye with the Rishis and the Gandharvas repair to the place where Vritra that b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुरोत्तमरे! हॊरडि! आदष्टु बेग ऋषि-गंधर्वरॊडगूडि वृत्रनॊंदिगॆ शक्रन संधियन्नु माडिसि.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -365,6 +435,11 @@ Do ye with the Rishis and the Gandharvas repair to the place where Vritra that b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शल्यनु हेळिदनु: “देवनु हीगॆ हेळलु ऋषिगळु, त्रिदशरु, ऒंदागि शक्रनन्नु मुंदिट्टुकॊंडु होदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -395,6 +470,11 @@ Let there be no delay in effecting a peace between Indra and Vritra.'
 "Salya continued, 'When he had thus spoken, the Rishis and the celestials placed Indra at their head, and uniting together, went away. Approaching Indra they behold Vritra glowing and resplendent as if scorching the ten points, and swallowing all the three worlds, and resembling the sun or the moon. And then the Rishis, came up to Vritra and spoke to him in conciliatory terms, saying, 'O thou unconquerable being, the whole of this universe hath been pervaded by thy energy. Thou art not able however to overpower Indra, O best of mighty beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रनॊंदिगॆ देवतॆगळॆल्लरू समीपक्कॆ बंदु तेजस्सिनिंद प्रज्वलिसि दशदिशगळन्नू सुडुत्तिरुव, सूर्य-चंद्ररंतिरुव, मूरु लोकगळन्नू कबळिसुवंतिरुव आ महौजस वृत्रनन्नु नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समीपमेत्य च यदा सर्व एव महौजसः।  
@@ -416,6 +496,11 @@ Let there be no delay in effecting a peace between Indra and Vritra.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग ऋषिगळु बंदु वृत्रनिगॆ ई प्रिय मातुगळन्नाडिदरु: “दुर्जय! निन्न तेजस्सु ई जगत्तॆल्लवन्नू आवरिसिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -440,6 +525,11 @@ Let there be no delay in effecting a peace between Indra and Vritra.'
 <details><summary>Ganguli</summary>
 
 A long period hath now elapsed since you began to fight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुमहानिह! भूरिविक्रम वासवनन्नु सोलिसलु निनगॆ शक्यविल्ल. ई महायुद्धवु प्रारंभिसि बहुकालवु कळॆदुहोयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -473,6 +563,11 @@ A long period hath now elapsed since you began to fight.
 All beings, with the gods and the Asuras and men, are suffering from the effects of the fight. Let there be eternal friendship between thee and Indra. Thou shalt be happy and shall dwell eternally in Indra's regions.' And the mighty Vritra having heard the words of the saints, bowed his head unto them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवासुर-मानवरू सेरि ऎल्ल प्रजॆगळू पीडॆगॊळगागिद्दारॆ. वृत्र! शक्रनॊंदिगॆ निन्न नित्य सख्यवागलि. शक्रलोकदल्लि नीनु शाश्वत सुखवन्नु हॊंदुवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पीड्यन्ते च प्रजाः सर्वाः सदेवासुरमानुषाः।  
@@ -501,6 +596,15 @@ All beings, with the gods and the Asuras and men, are suffering from the effects
 <details><summary>Ganguli</summary>
 
 And the Asura (thus) spoke, 'What you, O highly-gifted beings, and also all these Gandharvas are saying, I have heard.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळ मातुगळन्नु सुमहाबल वृत्रासुरनु केळि, अवरॆल्लरिगॆ तलॆबागि नमस्करिसि हेळिदनु:
+
+“ऎल्ल गंधर्वरू मत्तु महाभाग नीवॆल्लरू हेळिदुदन्नु नानु केळिदॆ. अनघरे! ईग नानु हेळुवुदन्नू केळि.
+
+नन्न मत्तु शक्रन नडुवॆ संधियु हेगादीतु? देवतॆगळे! इब्बरु तेजस्वि द्रोहिगळ मध्यॆ सख्यवु हेगागबहुदु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -546,6 +650,11 @@ And the Asura (thus) spoke, 'What you, O highly-gifted beings, and also all thes
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु हेळिदरु: “सकृतररल्लि गॆळॆतनवु ऒंदे भेटियल्लागुवुदु ऒळ्ळॆयदे. अदर नंतर नडॆयुवंथहुदु नडॆयले बेकागिरुव विधिविहितवादुदु. आदुदरिंद सत्पुरुषरॊडनॆ सख्यद अवकाशवन्नु कडॆगाणिसबारदु. आदुदरिंद ऒळ्ळॆयवरॊंदिगॆ सख्यवन्नु बयसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सकृत् सतां संगतं लिप्सितव्यं  
@@ -575,6 +684,11 @@ _ऋषि बोले—_ एक बार साधु पुरुषों�
 Ye stainless beings, hear also what I have got to say.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यवंतरॊंदिगिन सख्यवु कष्टदल्लि बरुव संपत्तिनंतॆ दृढवू नित्यवू आदुदु. सत्पुरुषरॊंदिगिन सख्यवु महा ऐश्वर्यविद्दंतॆ. आदुदरिंद सत्यवंतरन्नु कॊल्लबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृढं सतां संगतं चापि नित्यं  
@@ -602,6 +716,11 @@ Ye stainless beings, hear also what I have got to say.
 How can there be peace between us two, Indra and myself? How can there be friendship, ye gods, between two hostile powers?' The Rishis said, 'Friendship among righteous persons happens at a single meeting. It is a desirable object. Thereafter will happen what is fated to be. The opportunity of forming friendship with a righteous person should not be sacrificed. Therefore, the friendship of the righteous should be sought. The friendship of the righteous is (like) excellent wealth, for he that is wise would give advice when it is needed. The friendship of a good person is of great use; therefore, a wise person should not desire to kill a righteous one. Indra is honoured by the righteous, and is the refuge of magnanimous persons, being veracious and unblamable, and knows what virtue is, and is possessed of a refined judgment. Let there be eternal friendship between thee and Indra, as described above. In this way, have faith (in him); let not thy heart be differently inclined.'
 
 "Salya said, 'Hearing these words of the great Rishis, the illustrious Asura spoke to them, 'No doubt, the Rishis, endued with supernatural powers, are to be respected by me. Let what I am going to say, ye gods, be performed in its entirety; then I shall do everything that (these) best of Brahmanas have said to me. Ye lords of the Brahmana race, ordain so that Indra himself or the gods do not kill me by what is dry, or wet; by stone, or by wood; by a weapon fit for close fight, or by a missile; in the day time, or at night. On those terms eternal peace with Indra would be acceptable to me,--Very good! was what the Rishis told him, O best of Bharata race.' Thus peace having been concluded, Vritra was very much pleased. And Indra also became pleased though constantly occupied with the thought of killing Vritra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु सत्यवंतरिंद गौरविसल्पट्टवनु मत्तु महात्मर निवास. सत्यवादी, हृदयवंत मत्तु धर्मनिश्चयगळन्नु तिळिदवनु. शक्रनॊंदिगॆ निन्न शाश्वत संधियागलि. ई रीति निनगॆ अवन मेलॆ विश्वास बरलि. अन्यथा विचारमाडबेड.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -649,6 +768,11 @@ How can there be peace between us two, Indra and myself? How can there be friend
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शल्यनु हेळिदनु: “महर्षिगळ मातन्नु केळि आ महाद्युतियु हेळिदनु: “भगवंत तपस्विगळन्नु नानु अवश्यवागियू मन्निसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महर्षिवचनं श्रुत्वा तानुवाच महाद्युतिः।  
@@ -668,6 +792,11 @@ _शल्य कहते हैं—_ राजन्! महर्षिय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु एनन्नु हेळुत्तेनो अवॆल्लवन्नू देवतॆगळु माडलि. आग द्विजर्षभरु हेळिदुदॆल्लवन्नू नानु माडुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -697,6 +826,11 @@ _शल्य कहते हैं—_ राजन्! महर्षिय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विप्रेंद्ररे! ऒणगिदुदरिंदाली ऒद्दॆयागिदुदरिंदागली, कल्लिनिंदागली मरदिंदागली, शस्त्रदिंदागली वज्रदिंदागली, दिनदल्लियागली रात्रियल्लागली शक्रनु अथवा देवतॆगळु नन्नन्नु कॊल्लदिरलि. शक्रनॊंदिगॆ ई रीतिय नित्य संधियु ननगॆ इष्टवागुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न शुष्केण न चार्द्रेण नाश्मना न च दारुणा।  
@@ -724,6 +858,11 @@ _शल्य कहते हैं—_ राजन्! महर्षिय�
 And the chief of the deities passed his time in search of a loophole, uneasy (in mind).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! “ऒळ्ळॆयदु” ऎंदु ऋषिगळु हेळिदरु. ई रीति संधानवन्नु माडिकॊंडु वृत्रनु परम मुदितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाढमित्येव ऋषयस्तमूचुर्भरतर्षभ ।  
@@ -743,6 +882,11 @@ And the chief of the deities passed his time in search of a loophole, uneasy (in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये शक्रनू कूड संतुष्टनादरू अवनु सदा व्याकुलगॊंडु वृत्रन वधॆय कुरित उपायवन्नु योचिसुत्तिद्दनु. बलवृत्रहनु सदा अवकाशद रंध्रवन्नु हुडुकुवुदरल्लि निरतनागिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -767,6 +911,11 @@ And the chief of the deities passed his time in search of a loophole, uneasy (in
 <details><summary>Ganguli</summary>
 
 And on a certain day when it was evening and the hour awful, Indra caught sight of the mighty Asura on the coast of the sea. And he bethought himself of the boon that was granted to the illustrious Asura, saying, 'This is the awful evening time; it is neither day, nor night; and this Vritra, my enemy, who hath stripped me of my all, must undoubtedly be killed by me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ अवनु संध्याकालद रम्यवू दारुणवू आद मुहूर्तवु सन्निहितवागुवाग आ महासुरनन्नु समुद्रद अंचिनल्लि कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -798,6 +947,13 @@ And on a certain day when it was evening and the hour awful, Indra caught sight 
 It I do not kill Vritra, this great and mighty Asura of gigantic frame, even by deceit, it will not go well with me.' And as Indra thought of all this, bearing Vishnu in mind he beheld at that instant in the sea a mass of froth as large as a hill.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग भगवाननु आ महात्मनिगॆ नीडिद वरद कुरितु योचिसिदनु: “इदु रौद्रवाद संध्यासमय. रात्रियू अल्ल दिवसवू अल्ल. नन्निंद ऎल्लवन्नू अपहरिसिद नन्न ई शत्रु वृत्रनन्नु नानु अवश्यवागि वधिसुत्तेनॆ.
+
+इंदु नानु वंचिसि ई महाबल महाकाय महासुरनन्नु कॊल्लदे इद्दरॆ ननगॆ श्रेयस्सुंटागुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संध्याकाल उपावृत्ते मुहूर्ते चातिदारुणे।  
@@ -827,6 +983,11 @@ It I do not kill Vritra, this great and mighty Asura of gigantic frame, even by 
 And he said, 'This is neither dry, nor wet, nor is it a weapon; let me hurl it at Vritra. Without doubt, he will die immediately.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति आलोचिसि शक्रनु विष्णुवन्नु स्मरिसिदनु. अग समुद्रदल्लि पर्वतोपम नॊरॆयु काणिसिकॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं संचिन्तयन्नेव शक्रो विष्णुमनुस्मरन्।  
@@ -853,6 +1014,11 @@ And he said, 'This is neither dry, nor wet, nor is it a weapon; let me hurl it a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“इदु ऒणगियू इल्ल ऒद्दॆयागियू इल्ल. हागॆये इदु शस्त्रवू अल्ल. इदन्नु ऎसॆयुत्तेनॆ. क्षणदल्लिये वृत्रनु नाशगॊळ्ळुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नायं शुष्को न चार्द्रोऽयं न च शस्त्रमिदं तथा।  
@@ -876,6 +1042,11 @@ And he said, 'This is neither dry, nor wet, nor is it a weapon; let me hurl it a
 <details><summary>Ganguli</summary>
 
 And he threw at Vritra that mass of froth blended with the thunderbolt.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु आग वज्रवन्नु नॊरॆयल्लि अद्दि वृत्रनॆडॆ ऎसॆदनु. आग विष्णुवु नॊरॆयन्नु प्रवेशिसि वृत्रनन्नु नाशगॊळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -903,6 +1074,11 @@ And he threw at Vritra that mass of froth blended with the thunderbolt.
 And Vishnu, having entered within that froth, put an end to the life of Vritra. And when Vritra was killed, the cardinal points were free from gloom; and there also blew a pleasant breeze; and all beings were much pleased.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृत्रनु हतनागलु दिक्कुगळु कत्तलॆरहितवादवु. सुखकर गाळियु बीसितु. प्रजॆगळॆल्लरू हर्षितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहते तु ततो वृत्रे दिशो वितिमिराऽभवन्।  
@@ -926,6 +1102,11 @@ And Vishnu, having entered within that froth, put an end to the life of Vritra. 
 <details><summary>Ganguli</summary>
 
 And the deities with the Gandharvas and Yakshas and Rakshasas, with the great snakes and saints, glorified the mighty Indra with various laudatory hymns. And saluted by all beings, Indra spoke words of encouragement to all. And his heart was glad as also that of everyone of the gods for having killed the foe. And knowing the nature of virtue, he worshipped Vishnu, the most praiseworthy of all objects in the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग देवतॆगळु मत्तु ऋषिगळु गंधर्व, यक्ष, राक्षस, पन्नगरॊडनॆ महेंद्रनन्नु विविध स्तवगळिंद स्तुतिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -953,6 +1134,11 @@ And the deities with the Gandharvas and Yakshas and Rakshasas, with the great sn
 Now when the mighty Vritra, terrible to the gods, was killed, Indra became overpowered by falsehood, and he became exceedingly sad; and he was also overpowered by the sin of Brahmanicide on account of having killed the three-headed son of Twashtri. And he betook himself to the confines of the worlds, and became bereft of his senses and consciousness. And overpowered by his own sins, he could not be recognised. And he lay concealed in water, just like a writhing snake.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळिंद नमस्करिसल्पट्ट वासवनु सर्वभूतगळन्नु संतविसि शत्रुवु हतनादनॆंदु प्रहृष्टात्मनागि देवतॆगळॊंदिगॆ त्रिभुवनश्रेष्ठ विष्णुवन्नु धर्मवत्तागि पूजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नमस्कृतः सर्वभूतैः सर्वभूतान्यसान्त्वयत् ।  
@@ -975,6 +1161,11 @@ Now when the mighty Vritra, terrible to the gods, was killed, Indra became overp
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवभयंकर महावीर्य वृत्रनु हतनागलु शक्रनु सुळ्ळिनिंद अभिभूतनागि मत्तु हिंदॆ माडिद त्रिशिर ब्रह्महत्यॆयिंद अभिभूतनागि परम दुःखितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विष्णुं त्रिभुवनश्रेष्ठं पूजयामास धर्मवित्।  
@@ -996,6 +1187,11 @@ Now when the mighty Vritra, terrible to the gods, was killed, Indra became overp
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु लोकगळ आळवन्नु सेरि संज्ञॆगळन्नु कळॆदुकॊंडु विचेतननादनु. तन्नदे पापगळिंद अभिभूतनागि देवेंद्रनु गुरुतिगे सिगदंतादनु. ऒद्दाडुत्तिरुव हाविनंतॆ नीरिनल्लि अडगिकॊंडु वासिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1022,6 +1218,11 @@ Now when the mighty Vritra, terrible to the gods, was killed, Indra became overp
 <details><summary>Ganguli</summary>
 
 And when the lord of celestials, oppressed with the dread of Brahmanicide, had vanished from sight, the earth looked as if a havoc had passed over it. And it became treeless, and its woods withered; and the course of rivers was interrupted; and the reservoirs lost all their water; and there was distress among animals on account of cessation of rains.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्महत्यॆय भयदिंद पीडितनाद देवेंद्रनन्नु कळॆदुकॊंड भूमियल्लि महा विध्वंसवु नडॆयितो ऎन्नुव हागॆ मरगळन्नु कळॆदुकॊंडु, काननगळु ऒणगि, नदिगळ प्रवाहवु तुंडागि, सरोवरगळु नीरिल्लदंतादवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1051,6 +1252,11 @@ And when the lord of celestials, oppressed with the dread of Brahmanicide, had v
 And the deities and all the great Rishis were in exceeding fear; and the world had no king, and was overtaken by disasters.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनावृष्टियिंद सत्वगळल्लि संक्षोभॆगॊंडितु. देवतॆगळू ऎल्ल महर्षिगळू तुंबा पीडितरादरु. अराजकतॆयिंद जगत्तॆल्लवू उपद्रवगळिंद तुंबिकॊंडितु. “यारु नम्म राजनागुत्तानॆ?” ऎंदु देवतॆगळु भयभीतरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संक्षोभश्चापि सत्त्वानामनावृष्टिकृतोऽभवत् ।  
@@ -1078,6 +1284,11 @@ And the deities and all the great Rishis were in exceeding fear; and the world h
 Then the deities and the divine saints in heaven, separated from the chief of the gods, became terrified, and wondered who was to be their king. And nobody had any inclination to act as the king of the gods.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिवियल्लि देवराजनिल्लदे आदाग देवतॆगळु मत्तु ऋषिगळल्लि यारू देवतॆगळ राजनागलु मनस्सुमाडलिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अराजकं जगत् सर्वमभिभूतमुपद्रवः ।  
@@ -1089,6 +1300,11 @@ Then the deities and the divine saints in heaven, separated from the chief of th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सम्पूर्ण जगत्‌में अराजकताके कारण भारी उपद्रव होने लगे। स्वर्गमें देवराज इन्द्रके न होनेसे देवता तथा देवर्षि भी भयभीत होकर सोचने लगे—‘अब हमारा राजा कौन होगा?’ देवताओंमेंसे कोई भी स्वर्गका राजा बननेका विचार नहीं करता था॥४९-५०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि उद्योग पर्वदल्लि वृत्रवधॆयल्लि इंद्रविजयवॆंब हत्तनॆय अध्यायवु।
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

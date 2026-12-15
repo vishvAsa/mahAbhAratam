@@ -46,6 +46,11 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/01_shrI_bhagavAnuvAc/)
 
+<details><summary>BM Ramesh</summary>
+
+श्रीभगवाननु हेळिदनु: “अनसूयने! निनगॆ ई विज्ञानसहित ज्ञानवन्नु हेळुत्तेनॆ. इदन्नु तिळिदु नीनु अशुभदिंद मोक्षहॊंदुत्तीयॆ.
+</details>
+
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/01_shrI_bhagavAnuvAc.md"></div>
 
 <div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/01_shrI_bhagavAnuvAc.md"></div>
@@ -71,6 +76,11 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 <details><summary>सर्वाष् टीकाः</summary>
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/02_rAjavidyA_rAjaguh/)
+
+<details><summary>BM Ramesh</summary>
+
+ई राजविद्यॆ राजगुह्यवु उत्तम मत्तु पवित्रवादुदु. इदन्नु प्रत्यक्ष अनुभवदिंद तिळिदुकॊळ्ळबहुदु. इदे धर्म. माडलु सुलभवादुदु. अव्ययवादुदु.
+</details>
 
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/02_rAjavidyA_rAjaguh.md"></div>
 
@@ -98,6 +108,11 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/03_ashraddadhAnAH_pu/)
 
+<details><summary>BM Ramesh</summary>
+
+परंतप! ई धर्मदल्लि श्रद्धॆयिरद पुरुषरु नन्नन्नु हॊंददे मृत्यु-संसारगळ मार्गदल्लि हिंदिरुगुत्तारॆ.
+</details>
+
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/03_ashraddadhAnAH_pu.md"></div>
 
 <div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/03_ashraddadhAnAH_pu.md"></div>
@@ -123,6 +138,13 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 <details><summary>सर्वाष् टीकाः</summary>
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/04_mayA_tatamidam/)
+
+<details><summary>BM Ramesh</summary>
+
+ई जगत्तॆल्लवू नन्न अव्यक्त रूपदिंद व्याप्तवागिरुवुदु. इरुव ऎल्लवू नन्नल्लिवॆ. आदरॆ नानु अवुगळल्लिल्ल[^bmr_06_031_31_1].
+
+[^bmr_06_031_31_1]: शंकर भाष्य: मया मम यः परो भावः तेन ततं व्याप्तं सर्वमिदं जगत् अव्यक्तमूर्तिना।   न व्यक्ता मूर्तिः स्वरूपं यस्य मम सोऽहम् अव्यक्तमूर्तिः तेन मया अव्यक्त मूर्तिना।
+</details>
 
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/04_mayA_tatamidam.md"></div>
 
@@ -150,6 +172,11 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/05_na_cha/)
 
+<details><summary>BM Ramesh</summary>
+
+मत्तु इरुववुगळु नन्नल्लिरुवुदू इल्ल. नन्न ई ईश्वर योगवन्नु नोडु! भूतभावननाद नन्न आत्मवु भूतभृत्तू अल्ल. भूतस्थनू अल्ल.
+</details>
+
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/05_na_cha.md"></div>
 
 <div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/05_na_cha.md"></div>
@@ -175,6 +202,11 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 <details><summary>सर्वाष् टीकाः</summary>
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/06_yathA-.akAshasthi/)
+
+<details><summary>BM Ramesh</summary>
+
+हेगॆ सर्वत्रगतवाद महावायुवु नित्यवू आकाशदल्लिरुवुदो हागॆ सर्व भूतगळू नन्नल्लिरुववॆंदु निश्चयिसु.
+</details>
 
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/06_yathA-.akAshasthi.md"></div>
 
@@ -202,6 +234,11 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/07_sarvabhUtAni_kaun/)
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! कल्पवु क्षयवागुवाग सर्व भूतगळू नन्न प्रकृतियन्नु सेरुत्तवॆ. कल्पद आदियल्लि पुनः अवुगळन्नु सृष्टिसुत्तेनॆ.
+</details>
+
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/07_sarvabhUtAni_kaun.md"></div>
 
 <div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/07_sarvabhUtAni_kaun.md"></div>
@@ -227,6 +264,11 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 <details><summary>सर्वाष् टीकाः</summary>
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/08_prakRtiM_svAmavaS/)
+
+<details><summary>BM Ramesh</summary>
+
+नन्न प्रकृतियन्नु इट्टुकॊंडु मत्तॆ मत्तॆ प्रकृतिय वशदिंद परवशवागिरुव ई भूतग्रामगळॆल्लवन्नू मत्तॆ मत्तॆ सृष्टि माडुत्तिरुत्तेनॆ.
+</details>
 
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/08_prakRtiM_svAmavaS.md"></div>
 
@@ -254,6 +296,11 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/09_na_cha/)
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ धनंजय! आ कर्मगळु उदासीननागिरुव, आ कर्मगळल्लि असक्तनागिरुव नन्नन्नु कट्टिहाकुवुदिल्ल.
+</details>
+
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/09_na_cha.md"></div>
 
 <div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/09_na_cha.md"></div>
@@ -272,6 +319,11 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 <details><summary>सर्वाष् टीकाः</summary>
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/10_mayA-dhyaxeNa_pra/)
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! नन्न अध्यक्षतॆयल्लि प्रकृतियु सचराचरवॆल्लवन्नू हुट्टिसुत्तदॆ. इदे कारणदिंद जगत्तु सुत्तुत्तिरुवुदु.
+</details>
 
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/10_mayA-dhyaxeNa_pra.md"></div>
 
@@ -299,6 +351,11 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/11_avajAnanti_mAm/)
 
+<details><summary>BM Ramesh</summary>
+
+भूतमहेश्वरनाद नन्न परम भाववन्नु तिळियदे मूढरु मनुष्य देहवन्नु आश्रयिसिद नन्नन्नु तिरस्करिसुत्तारॆ.
+</details>
+
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/11_avajAnanti_mAm.md"></div>
 
 <div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/11_avajAnanti_mAm.md"></div>
@@ -324,6 +381,11 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 <details><summary>सर्वाष् टीकाः</summary>
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/12_moghAshA_moghakar/)
+
+<details><summary>BM Ramesh</summary>
+
+व्यर्थ आशॆगळ, व्यर्थ कर्मगळ, व्यर्थज्ञानगळ अवरु विचेतसरागि राक्षसी, असुरी, मोहिनी प्रकृतियन्नु आश्रयिसुत्तारॆ.
+</details>
 
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/12_moghAshA_moghakar.md"></div>
 
@@ -351,6 +413,11 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/13_mahAtmAnastu_mAm/)
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! आदरॆ महात्मरु दैवी प्रकृतियन्नु आश्रयिसि नन्नन्नु भूतादि, अव्ययनॆंदु अर्थमाडिकॊंडु, अनन्य मनस्करागि नन्नन्ने भजिसुत्तारॆ.
+</details>
+
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/13_mahAtmAnastu_mAm.md"></div>
 
 <div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/13_mahAtmAnastu_mAm.md"></div>
@@ -376,6 +443,11 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 <details><summary>सर्वाष् टीकाः</summary>
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/14_satata~N_kIrtayan/)
+
+<details><summary>BM Ramesh</summary>
+
+सततवू नन्न कीर्तनॆ माडुत्ता, प्रयत्न पडुत्ता, दृढव्रतरागि भक्तियिंद नमस्करिसुत्ता नित्ययुक्तरागि उपासिसुत्तारॆ.
+</details>
 
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/14_satata~N_kIrtayan.md"></div>
 
@@ -403,6 +475,11 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/15_jnAnayajnena_chAp/)
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु ज्ञानयज्ञदिंद यजिसि नन्नन्नु एकत्वदिंद, प्रत्येकवागि, विश्वतोमुखनागि बहुविधगळल्लि उपासिसुत्तारॆ.
+</details>
+
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/15_jnAnayajnena_chAp.md"></div>
 
 <div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/15_jnAnayajnena_chAp.md"></div>
@@ -428,6 +505,11 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 <details><summary>सर्वाष् टीकाः</summary>
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/16_aha~N_kraturaham/)
+
+<details><summary>BM Ramesh</summary>
+
+नाने क्रतु. नाने यज्ञ, स्वधा, नाने औषध. मंत्रवु नानु, नाने आज्य, नाने अग्नि, नाने हुतवु.
+</details>
 
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/16_aha~N_kraturaham.md"></div>
 
@@ -455,6 +537,11 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/17_pitA-hamasya_jaga/)
 
+<details><summary>BM Ramesh</summary>
+
+नाने ई जगत्तिन पितामह, माता, धाता मत्तु पितामह, वेद्य, पवित्र, ॐकार, ऋक्-साम-यजुर्वेदगळु कूड.
+</details>
+
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/17_pitA-hamasya_jaga.md"></div>
 
 <div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/17_pitA-hamasya_jaga.md"></div>
@@ -480,6 +567,13 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 <details><summary>सर्वाष् टीकाः</summary>
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/18_gatirbhartA_prabh/)
+
+<details><summary>BM Ramesh</summary>
+
+नाने गति, भर्ता, प्रभु, साक्षी, निवास, शरण, सुहृत्, प्रभव, प्रलय, स्थान, निधान, बीज, मत्तु अव्यय[^bmr_06_031_31_2].
+
+[^bmr_06_031_31_2]: गति-गुरि; भर्ता-पॊरॆयुववनु; प्रभु-ऒडॆय, ऎल्लवू यारिंद इदॆयो अवनु; साक्षी-ऎल्लवन्नू गमनिसुववनु; Ishwara is the reality because of which everything exists; ऎल्लवू यारल्लि इवॆयो अवनु; शरणं-आश्रयदात; सुहृत्-स्नेहित; प्रभवः-ऎल्लवू यारिंद हुट्टिकॊंडिवॆयो अवनु (ब्रह्म); प्रलयः-ऎल्लवू यारल्लि सेरिकॊळ्ळुत्तदॆयो अवनु (शिव); स्थान – ऎल्लवू यारल्लि इरुत्तदॆयो अवनु (विष्णु); निधान – खजानॆ; अव्ययं बीजं – नाशवागद बीज; बदलावणॆ हॊंदद बीज. बीजवु मॊळकॆयादाग बीजवु नाशवागुत्तदॆ. आदरॆ ईश्वरनिंद ऎल्लवू हॊरबंदरू ईश्वरनु बदलावणॆयिल्लदे इरुत्तानॆ.
+</details>
 
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/18_gatirbhartA_prabh.md"></div>
 
@@ -507,6 +601,13 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/19_tapAmyahamahaM_va/)
 
+<details><summary>BM Ramesh</summary>
+
+नानु तपिसुत्तेनॆ. नानु मळॆयन्नु हिंदॆ तॆगॆदुकॊळ्ळुत्तेनॆ मत्तु सुरिसुत्तेनॆ कूड. नानु अमृत मत्तु मृत्युवू कूड. अर्जुन! इरुवुदु मत्तु इल्लदिरुवुदू नाने[^bmr_06_031_31_3].
+
+[^bmr_06_031_31_3]: सगुणब्रह्मनागि नानु बिसियिंद सुडुत्तेनॆ. नानु मळॆसुरिसुत्तेनॆ. सुडुवुदन्नु निल्लिसुत्तेनॆ. मळॆयन्नु निल्लिसुत्तेनॆ. बिसियन्नुंटुमाडुत्तेनॆ. बिसियन्नु हिंतॆगॆदुकॊळ्ळुत्तेनॆ. मळॆसुरिसुत्तेनॆ. मळॆयन्नु हिंतॆगॆदुकॊळ्ळुत्तेनॆ. प्राणगळन्नु हिंतॆगॆदुकॊळ्ळुत्तेनॆ. पुनः हुट्टिसुत्तेनॆ. व्यक्तवागुववनू नाने. अव्यक्तनागिरुववनू नाने. इरुव मत्तु इल्लदिरुव ऎल्लवू नाने. अनुभवक्कॆ बरुव ऎल्लवू ईश्वरने. Not only there is one God, there is only God.
+</details>
+
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/19_tapAmyahamahaM_va.md"></div>
 
 <div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/19_tapAmyahamahaM_va.md"></div>
@@ -532,6 +633,13 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 <details><summary>सर्वाष् टीकाः</summary>
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/20_traividyA_mAm/)
+
+<details><summary>BM Ramesh</summary>
+
+त्रैविद्यरु (ऋक्, यजुस्सु मत्तु सामवेदगळन्नु तिळिदिरुववरु) सोमवन्नु कुडिदवरागि, पापगळन्नु कळॆदुकॊंडवरागि, ननगॆ यज्ञ-इष्टिगळ मूलक स्वर्गवन्नु प्रार्थिसुत्तारॆ. अवरु पुण्यवाद सुरेंद्रलोकवन्नु सेरि, दिवियल्लिय दिव्य देवभोगगळन्नु भोगिसुत्तारॆ[^bmr_06_031_31_4].
+
+[^bmr_06_031_31_4]: त्रैविद्याः अंदरॆ ऋग्वेद, यजुर्वेद, सामवेदगळ प्रकार यज्ञगळन्नु माडुववरु. यज्ञदल्लि बळसुव ऒंदु प्रमुख हविस्सु सोम – ऒंदु सस्यवन्नु अरॆदु तॆगॆयुव रसवे सोम. आ यज्ञगळिंद नानु अंदरॆ ईश्वरनु पूजिसल्पडुत्तानॆ. अग्नियल्ल अथवा इंद्रनल्ल अथवा अन्य देवतॆगळल्ल. यज्ञवन्नु पूरैसि सोमवन्नु कुडियुववरु पापगळन्नु तॊळॆदुकॊंडु पवित्ररागुत्तारॆ. आदरॆ आ यज्ञगळ मूल उद्देशवु इंद्रन लोक स्वर्ग. अल्लिय भोगगळु. आ पुण्यकर्मगळिंद अवरु स्वर्गदल्लि भोगगळन्नु बोगिसुत्तारॆ. यज्ञगळु त्रेतायुगदल्लि बंदवॆंदु हेळुत्तारॆ. आदरू आ स्वर्गसुखवु क्षणिकवादुदु. You go to heaven with earning a finite religious merit, and you come back once those finite earnings are exhausted/spent. This is just like going to Hawaii for a vacation using your savings, and end the vacation once your money is exhausted. Whenever you experience something pleasant, that is a fruitification of some good Karma. When you are going through something unpleasant or suffering, it is in a way good because you are exausting a bad Karma. Downside of pleasure is that you are exhausting your good Karmas.
+</details>
 
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/20_traividyA_mAm.md"></div>
 
@@ -559,6 +667,13 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/21_te_tam/)
 
+<details><summary>BM Ramesh</summary>
+
+अवरु आ विशाल स्वर्गलोकवन्नु भोगिसि पुण्यवु क्षीणवागलु मर्त्यलोकवन्नु पुनः प्रवेशिसुत्तारॆ. हीगॆ त्रयीधर्मवन्नु अवलंबिसिद कामकामरु गतागतवन्नु पडॆयुत्तारॆ[^bmr_06_031_31_5].
+
+[^bmr_06_031_31_5]: कामगळन्नु संकल्पिसि यज्ञादिगळन्नु माडुववरु पुनः हुट्टिकॊळ्ळुत्तारॆ. संसारद सुख-दुःखगळन्नु पुनः पुनः अनुभविसुत्तिरुत्तारॆ. स्वर्गद संकल्पवन्नु माडि यज्ञगळन्नु माडुववरु स्वर्गक्कॆ होगि तम्म पुण्यगळन्नु कळॆदुकॊंडु पुनः मर्त्यलोकक्कॆ बरुत्तारॆ. युधिष्ठिरनु राजसूय यागवन्नु माडुवुदक्कॆ संकल्पिसिदुदु तन्न तंदॆ पांडुवु स्वर्गक्कॆ होगबेकॆंदु! इदु प्रवृत्ति धर्म. आदरॆ निवृत्ति धर्मद अर्थात् यार गुरियु मोक्षवो अवर पूजॆ/उपासनॆगळु बेरॆ रीतियवु. अदु ज्ञानदिंद उपासिसुवुदु. ज्ञानयुक्त भक्ति. नाल्कु पुरुषार्थगळल्लि धर्म, अर्थ मत्तु कामगळु सुख/भोगगळ कुरितागिवॆ. आदरॆ मोक्षवु मात्र सुख/भोगगळन्नु बयसुवुदिल्ल. Moksha means being peaceful and content in this life and in future for ever. If one worships for spiritual growth leading to enlightenment, the results he gets are different from the worship with an intention of pleasure now, or later in life, or a life in heaven, you may get that. But the latter is finite. Former is infinite. यावुदे संकल्पदिंद माडिद पूजॆ/उपासनॆगळु कॆट्टवल्ल. अवु मोक्षमार्गदल्लिरुव हलवारु अडॆतडॆगळन्नु होगलाडिसुवल्लि सहायकवागुत्तवॆ. आदुदरिंद यावुदे रीतिय पूजॆ/उपासनॆगळू मोक्षमार्गदल्लि सहायकवागुत्तवॆ.
+</details>
+
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/21_te_tam.md"></div>
 
 <div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/21_te_tam.md"></div>
@@ -584,6 +699,13 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 <details><summary>सर्वाष् टीकाः</summary>
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/22_ananyAshchintayan/)
+
+<details><summary>BM Ramesh</summary>
+
+याव जनरु अनन्यरागि नन्नन्ने चिंतिसि उपासनॆ माडुत्तारो आ नित्याभियुक्तर योगक्षेमवन्नु नानु वहिसिकॊळ्ळुत्तेनॆ[^bmr_06_031_31_6].
+
+[^bmr_06_031_31_6]: इल्लि श्रीकृष्णनु मां (नन्नन्नु) ऎंब शब्दवन्नु तन्न कृष्णन अवतारवन्नागली, अवतरिसिद विष्णुवन्नागली सूचिसुव सीमित अर्थदल्लि बळसिल्ल. इल्लि तन्नन्नु ईश्वर – जगत्तिन सृष्टि-स्थिति-लयगळिगॆ कारण, कर्मफलदाता – ऎंब अर्थदल्लि सूचिसुत्तिद्दानॆ. अनन्यास् अंदरॆ तनगिंत भिन्नवागिरद, ऎल्लवू ईश्वर ऎंदु तिळिदु, ज्ञानदॊंदिगॆ पूजिसुववरु; ऎल्लवू ईश्वर ऎंदु तिळिदु सदा आ ईश्वरनन्नु पूजिसुववरु. इल्लि पूजिसुवुदु ऎंदरॆ केवल सांप्रदायिक पूजॆयल्ल. सततवू निरंतरवू ऎल्लवू ईश्वरने ऎंदु अवन पूजॆयल्लि तॊडगिरुववरु. तानु माडुव ऎल्ल कर्मगळू अवन पूजॆयॆंदु तिळिदु कर्मगळन्नु माडुववरु.
+</details>
 
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/22_ananyAshchintayan.md"></div>
 
@@ -611,6 +733,13 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/23_ye-pyanyadevatA_b/)
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! श्रद्धान्वितरागि याव भक्तरु अन्य देवतॆगळन्नु यजिसुत्तारो अवरू कूड नन्नन्ने अविधिपूर्वकवागि पूजिसुत्तिरुत्तारॆ[^bmr_06_031_31_7].
+
+[^bmr_06_031_31_7]: एकं सद् विप्रा बहुधा वदंति अर्थात् ईश्वर ऒब्बने. विप्ररु अनेक विधदल्लि अवनन्नु वर्णिसुत्तारॆ (ऋग्वेद 1:164).
+</details>
+
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/23_ye-pyanyadevatA_b.md"></div>
 
 <div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/23_ye-pyanyadevatA_b.md"></div>
@@ -636,6 +765,13 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 <details><summary>सर्वाष् टीकाः</summary>
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/24_ahaM_hi/)
+
+<details><summary>BM Ramesh</summary>
+
+सर्व यज्ञगळ भोक्तनू प्रभुवू नाने. आदरॆ अवरु नन्नन्नु तत्वदिंद तिळियरु. आद्दरिंद अवरु जारिबीळुवरु[^bmr_06_031_31_8].
+
+[^bmr_06_031_31_8]: ईश्वरननन्नु तत्त्वतः (अंदरॆ अवने ऎल्लवू, अवनु नन्नल्लियू इद्दानॆ मत्तु ऎल्लदरल्लियू इद्दानॆ ऎन्नुवुदन्नु) तिळियदे पूजिसुववरु पुनः पुनः संसारदल्लि बीळुत्तिरुत्तारॆ. पुनः पुनः हुट्टुत्तिरुत्तारॆ; सायुत्तिरुत्तारॆ. दुःख-सुखगळन्नु अनुभविसुत्तिरुत्तारॆ.
+</details>
 
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/24_ahaM_hi.md"></div>
 
@@ -663,6 +799,13 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/25_yAnti_devavratA/)
 
+<details><summary>BM Ramesh</summary>
+
+देवव्रतरादवरु देवतॆगळन्नु सेरुत्तारॆ. पितृव्रतरादवरु पितृगळन्नु सेरुत्तारॆ. भूतेज्यरु भूतगळन्नु सेरुवरु. नन्नन्नु याजिसुववरु नन्नन्नु सेरुत्तारॆ[^bmr_06_031_31_9].
+
+[^bmr_06_031_31_9]: देवव्रतरु सात्त्विकभावदिंद पूजिसुववरु; देवतॆगळन्नु पूजिसुववरु स्वर्गवन्नु पडॆयुत्तारॆ. पितृव्रतरु राजसिकरु; पितृगळन्नु पूजिसुववरु पितृलोकवन्नु सेरुत्तारॆ. भूत-प्रेतगळन्नु पूजिसुववरु तामस गुणयुक्तरु; अंथवरु नरकवन्नु सेरुत्तारॆ. पूजॆय संकल्पदल्लियू मूरु गुणगळिवॆ: सात्त्विक, राजसिक मत्तु तामस. अनन्यभावदिंद अंदरॆ इरुव ऒंदे ईश्वरनन्नु पूजिसुववरु, ईश्वरनु ऒब्बने, ऎल्लरल्लियू इरुव ईश्वरनु ऒब्बने ऎंब ज्ञानदिंद पूजिसुववरु ईश्वरनन्ने सेरुत्तारॆ.
+</details>
+
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/25_yAnti_devavratA.md"></div>
 
 <div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/25_yAnti_devavratA.md"></div>
@@ -688,6 +831,11 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 <details><summary>सर्वाष् टीकाः</summary>
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/26_patram_puShpam/)
+
+<details><summary>BM Ramesh</summary>
+
+पत्र, पुष्प, फल, नीरन्नु यारु ननगॆ भक्तियिंद नीडुत्तारो आ प्रयतात्मरु भक्तिपूर्वकवागि कॊट्टिद्दुदन्ने नानु स्वीकरिसुत्तेनॆ.
+</details>
 
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/26_patram_puShpam.md"></div>
 
@@ -715,6 +863,11 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/27_yatkaroShi_yadash/)
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! नीनु एनन्नु माडुत्तीयो, एनन्नु तिन्नुत्तीयो, एनन्नु यागमाडुत्तीयो, एनन्नु कॊडुत्तीयो, एनन्नु तपिसुत्तीयो अदन्नु ननगॆ अर्पणॆ माडु.
+</details>
+
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/27_yatkaroShi_yadash.md"></div>
 
 <div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/27_yatkaroShi_yadash.md"></div>
@@ -740,6 +893,11 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 <details><summary>सर्वाष् टीकाः</summary>
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/28_shubhAshubhaphala/)
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति शुभाशुभफलगळ कर्मबंधनगळिंद मुक्तनागुत्तीयॆ. संन्यासयोगयुक्तनागि विमुक्तनागि नन्न बळि बरुत्तीयॆ.
+</details>
 
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/28_shubhAshubhaphala.md"></div>
 
@@ -767,6 +925,11 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/29_samo-haM_sarvabhU/)
 
+<details><summary>BM Ramesh</summary>
+
+नानु सर्वभूतगळल्लियू समनागिरुवॆनु. नानु द्वेषिसुववनु यारू इल्ल. ननगॆ प्रियरादवरू यारू इल्ल. आदरॆ यारु नन्नन्नु भक्तियिंद भजिसुवरो अवरु नन्नल्लि मत्तु नानु अवरल्लि इरुत्तेवॆ.
+</details>
+
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/29_samo-haM_sarvabhU.md"></div>
 
 <div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/29_samo-haM_sarvabhU.md"></div>
@@ -793,6 +956,11 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/30_api_chetsudurAchA/)
 
+<details><summary>BM Ramesh</summary>
+
+तुंबा दुराचारियागिद्दरू सदा नन्नन्ने अनन्यभाजनागि भजिसिदरॆ अवनन्नु साधुवॆंदे तिळियबेकु. एकॆंदरॆ अवनु सरियाद व्यवसायवुळ्ळवनागिरुत्तानॆ.
+</details>
+
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/30_api_chetsudurAchA.md"></div>
 
 <div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/30_api_chetsudurAchA.md"></div>
@@ -818,6 +986,11 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 <details><summary>सर्वाष् टीकाः</summary>
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/31_xipram_bhavati/)
+
+<details><summary>BM Ramesh</summary>
+
+क्षिप्रवागि अवनु धर्मात्मनागुत्तानॆ. शाश्वतवाद शांतियन्नु पडॆयुवनु. कौंतेय! नन्न भक्तनु प्रणाशवागुवुदिल्ल ऎन्नुवुदन्नु तिळिदुको.
+</details>
 
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/31_xipram_bhavati.md"></div>
 
@@ -857,6 +1030,13 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/32_mAM_hi/)
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! पापयोनिगळाद स्त्रीयरु, वैश्यॆयरु, शूद्ररू कूड नन्नन्नु समाश्रयिसि परम गतियन्नु हॊंदुत्तारॆ[^bmr_06_031_31_10].
+
+[^bmr_06_031_31_10]: स्त्रीयरू, शूद्ररू, वैश्यरू पापिगळॆंदु अर्थवल्ल. अवरु हिंदिन पापगळ दॆसॆयिंद भक्तिगॆ अड्डि बरबहुदाद जन्मदल्लि हुट्टिरुत्तारॆ. आदरॆ अवरिगॆ भक्तियागली परमगतियागली अड्डियिल्ल.
+</details>
+
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/32_mAM_hi.md"></div>
 
 <div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/32_mAM_hi.md"></div>
@@ -882,6 +1062,11 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 <details><summary>सर्वाष् टीकाः</summary>
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/33_kim_punarbrAhmaNA/)
+
+<details><summary>BM Ramesh</summary>
+
+इन्नु पुनः पुण्य भक्तराद ब्राह्मणरु मत्तु राजर्षिगळेनु? अनित्यवू असुखवू आद ई लोकवन्नु पडॆदिरुव नन्नन्ने भजिसु.
+</details>
 
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/33_kim_punarbrAhmaNA.md"></div>
 
@@ -909,6 +1094,11 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 
 [विस्तृत-टीका-पृष्ठम् (सर्वे सम्प्रदायाः)](/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH/09_rAja-vidyA-rAja-guhy/34_manmanA_bhava/)
 
+<details><summary>BM Ramesh</summary>
+
+नन्नल्लिये मनस्सन्निडु. नन्न भक्तनागु. नन्नन्नु याजिसु. नन्नन्नु समस्करिसु. नन्न परायणनागि युक्तनागिद्दरॆ आत्मनागिरुव नन्नन्ने बंदु सेरुवॆ.”
+</details>
+
 <div class="js_include collapsed" title="मूलम्" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/mUlam/09_rAja-vidyA-rAja-guhy/34_manmanA_bhava.md"></div>
 
 <div class="js_include collapsed" detailsPattern="^नीलकण्ठः$" title="नीलकण्ठः" unfilled url="/mahAbhAratam/vyAsaH/shlokashaH/06-bhIShma-parva/03-bhagavad-gItA-parva/saMskRtam/shankaraH/sarvASh_TIkAH/09_rAja-vidyA-rAja-guhy/34_manmanA_bhava.md"></div>
@@ -919,6 +1109,13 @@ title_full = "033 (श्रीमद्भगवद्\u200cगीताया�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भगवद्गीता पर्वदल्लि श्रीमद्भगवद्गीता उपनिषत्तिनल्लि ब्रह्मविद्यॆय योगशास्त्रदल्लि श्रीकृष्णार्जुनसंवाददल्लि राजविद्यायोगवॆंब ऒंभत्तने अध्यायवु.  
+भीष्म पर्वणि एकत्रिंशोऽध्यायः।।  
+भीष्म पर्वदल्लि मूवत्तॊंदने अध्यायवु.
+</details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>
 

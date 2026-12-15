@@ -14,6 +14,16 @@ title_full = "023 व्यासजीका शंख और लिखित�
 
 व्यासजीका शंख और लिखितकी कथा सुनाते हुए राजा सुद्युम्नके दण्डधर्मपालनका महत्त्व सुनाकर युधिष्ठिरको राजधर्ममें ही दृढ़ रहनेकी आज्ञा देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+व्यासनु शंख-लिखितर कथॆयन्नु हेळि युधिष्ठिरनिगॆ राजधर्मदल्लिये दृढनागिरलु आज्ञॆयन्नु नीडिदुदु (1-30).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+**व्यासनु युधिष्ठिरनिगॆ राजा सुद्युम्नन दंडधर्मपालनॆय महत्त्ववन्नु तिळिसिदुदु (1-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +42,11 @@ title_full = "023 व्यासजीका शंख और लिखित�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Thus addressed by Arjuna of curly hair, the Kuru king born of Kunti remained speechless. Then the island-born (Vyasa) said these words.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! कौंतेय गुडाकेशनु हीगॆ हेळलु कौरव्यनु एनन्नू मातनाडलिल्ल. आग द्वैपायननु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +84,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 "Vyasa said, 'The words of Arjuna, O amiable Yudhishthira, are true. The highest religion, as declared by the scriptures, depends on the duties of domesticity. Thou art acquainted with all duties. Do thou then duly practise the duties prescribed for thee (viz., the duties of domesticity). A life of retirement in the woods, casting off the duties of domesticity, has not been laid down for thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“युधिष्ठिर! बीभत्सुविन मातु सत्य. गृहस्थाश्रमवु शास्त्र-स्मृतिगळल्लि तोरिसिकॊट्टिरुव परम धर्मवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बीभत्सोर्वचनं सौम्य सत्यमेतद् युधिष्ठिर।  
@@ -99,6 +119,11 @@ _व्यासजी बोले—_ सौम्य युधिष्ठि
 The gods, Pitris, guests, and servants, all depend (for their sustenance) upon the person leading a life of domesticity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मज्ञ! शास्त्रगळल्लिरुवंतॆ यथाविधियागि स्वधर्मदल्लि नडॆदुको. गृहस्थधर्मवन्नु त्यजिसि अरण्यवन्नु सेरुवुदु निनगॆ विहितवादुदल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वधर्मं चर धर्मज्ञ यथाशास्त्रं यथाविधि।  
@@ -123,6 +148,11 @@ The gods, Pitris, guests, and servants, all depend (for their sustenance) upon t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महीपते! देवतॆगळु, पितृगळु, ऋषिगळु मत्तु सेवकरु गृहस्थरन्ने आश्रयिसि उपजीवन माडुत्तारॆ. आदुदरिंद नीनु अवर भरण-पोषणॆयन्नु माडु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +179,11 @@ The gods, Pitris, guests, and servants, all depend (for their sustenance) upon t
 Do thou then support all these, O lord of the earth!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीपते! पशु-पक्षिगळु मत्तु इतर प्राणिगळु गृहस्थरन्ने अवलंबिसिवॆ. आदुदरिंद गृहस्थाश्रमवे हिरिदादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयांसि पशवश्चैव भूतानि च जनाधिप।  
@@ -172,6 +207,11 @@ Do thou then support all these, O lord of the earth!
 <details><summary>Ganguli</summary>
 
 Birds and animals and various other creatures, O ruler of men, are supported by men leading domestic lives. He, therefore, that belongs to that mode of life is superior (to all others). A life of domesticity is the most difficult of all the four modes of life. Do thou practise that mode of life then, O Partha, which is difficult of being practised by persons of unrestrained sense.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! नाल्कु आश्रमगळल्लि गृहस्थाश्रमद आचरणॆयु अत्यंत कठिणवादुदु. दुर्बल इंद्रियगळिरुववरिगॆ कष्टकरवाद गृहस्थाश्रमवन्नु विमनस्कनागि नीनु पालिसु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -204,6 +244,11 @@ Birds and animals and various other creatures, O ruler of men, are supported by 
 Thou hast a good knowledge of all the Vedas. Thou hast earned great ascetic merit. It behoveth thee, therefore, to bear like an ox the burthen of thy ancestral kingdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्नल्लि संपूर्ण वेदज्ञानविदॆ. महा तपस्सन्नू तपिसिद्दीयॆ. पितृ-पितामहर ई राज्यद भारवन्नु नीनु हॊरबल्लॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदज्ञानं च ते कृत्स्नं तपश्चाचरितं महत्।  
@@ -228,6 +273,11 @@ Thou hast a good knowledge of all the Vedas. Thou hast earned great ascetic meri
 <details><summary>Ganguli</summary>
 
 Penances, sacrifices, forgiveness, learning, mendicancy, keeping the senses under control, contemplation, living in solitude, contentment, and knowledge (of Brahma), should, O king, be striven after by Brahmanas to the best of their ability for the attainment of success.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! तपस्सु, यज्ञ, विद्यॆ, भिक्षाटनॆ, इंद्रियनिग्रह, ध्यान. एकांतशीलत्व, तृप्ति, शक्तियिद्दष्टु दान – इवु ब्राह्मणरिगॆ सिद्धियन्नु नीडुव क्रियॆगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -272,6 +322,11 @@ Penances, sacrifices, forgiveness, learning, mendicancy, keeping the senses unde
 I shall now tell thee the duties of Kshatriyas. They are not unknown to thee. Sacrifice, learning, exertion, ambition, wielding 'the rod of punishment,' fierceness, protection of subjects., knowledge of the Vedas, practise of all kinds of penances, goodness of conduct, acquisition of wealth, and gifts to deserving persons,--these, O king, well performed and acquired by persons of the royal order, secure for them both this world and the next, as heard by us. Amongst these, O son of Kunti, wielding the rod of chastisement has been said to be the foremost. Strength must always reside in a Kshatriya, and upon strength depends chastisement. Those duties that I have mentioned are, O king, the principal ones for Kshatriyas and contribute greatly to their success.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निनगॆ तिळिदिद्दरू क्षत्रियरु एनु माडबेकु ऎन्नुवुदन्नु हेळुत्तेनॆ. विशांपते! यज्ञ, विद्याभ्यास, शत्रुगळ मेलॆ आक्रमण माडुवुदु, संपत्तिन कुरितु असंतोषदिंदिरुवुदु, दंडधारण, उग्रतॆ, प्रजॆगळ परिपालनॆ, संपूर्ण वेदज्ञान, तपस्सु, सदाचार, अपार ऐश्वर्यवन्नु गळिसुवुदु, सत्पात्ररल्लि दानमाडुवुदु – इवु राजरु माडुव पुण्य कर्मगळु. इवुगळन्नु माडुव राजरु इह-परगळॆरडन्नू साधिसुत्तारॆंदु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियाणां तु वक्ष्यामि तवापि विदितं पुनः ॥ ९ ॥  
@@ -309,6 +364,11 @@ I shall now tell thee the duties of Kshatriyas. They are not unknown to thee. Sa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! इवुगळल्लि दंडधारणॆये श्रेष्ठवादुदॆंदु हेळुत्तारॆ. क्षत्रियनिगॆ बलवे नित्य. बलदल्लिये दंडवु समाहितवागिरुवुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषां ज्यायस्तु कौन्तेय दण्डधारणमुच्यते।  
@@ -334,6 +394,11 @@ I shall now tell thee the duties of Kshatriyas. They are not unknown to thee. Sa
 Vrihaspati, in this connection, sang this verse: 'Like a snake devouring a mouse, the Earth devours a king that is inclined to peace and a Brahmana that is exceedingly attached to a life of domesticity.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई श्रेष्ठ कर्मगळु क्षत्रियरिगॆ संसिद्धिकारकगळु. इदर कुरितु बृहस्पतियु ऒंदु गीतॆयन्नु हाडिद्दानॆ:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एता विद्याः क्षत्रियाणां राजन्‌ संसिद्धिकारिकाः।  
@@ -353,6 +418,11 @@ Vrihaspati, in this connection, sang this verse: 'Like a snake devouring a mouse
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“सर्पवु बिलदल्लिरुव इलिगळन्नु नुंगुवंतॆ भूमियु शत्रुवन्नु विरोधिसदे इरुव राजनन्नू देशपर्यटनॆमाडद ब्राह्मणनन्नू नुंगिहाकुत्तदॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -392,6 +462,11 @@ It is heard again that the royal sage Sudyumna, only by wielding the rod of chas
 [^g12_12_23_2_n1]: Literally, the absence of contentment with present prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजर्षि सुद्युम्ननू कूड दंडधारणॆयिंदागि प्राचेतस दक्षनंतॆ परम सिद्धियन्नु पडॆदनॆंदु केळिद्देवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुद्युम्नश्चापि राजर्षिः श्रूयते दण्डधारणात्।  
@@ -422,6 +497,11 @@ It is heard again that the royal sage Sudyumna, only by wielding the rod of chas
 Yudhishthira said, 'O holy one, by what acts did Sudyumna, that lord of the earth, obtain the highest success?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भगवन्! वसुधाधिप नृप सुद्युम्ननु याव कर्मदिंद परम संसिद्धियन्नु पडॆदनु ऎन्नुवुदन्नु केळलु बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् कर्मणा केन सुद्युम्नो वसुधाधिपः।  
@@ -446,6 +526,11 @@ _युधिष्ठिरने पूछा—_ भगवन्! पृथ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “ई विषयदल्लि संयतव्रतरागिद्द शंख मत्तु लिखित ऎन्नुव सहोदरर पुरातन इतिहासवन्नु उदाहरिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -472,6 +557,11 @@ _व्यासजीने कहा—_ युधिष्ठिर! इस �
 I desire to hear the history of that king!'
 
 "Vyasa said, 'In this connection is cited this old history.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिगॆ बाहुदानदिय तीरदल्लि नित्यपुष्प-फलगळ वृक्षगळिंद तुंबिद्द रमणीयवाद प्रत्येक आश्रमगळिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -510,6 +600,11 @@ I desire to hear the history of that king!'
 There were two brothers, viz., Sankha and Likhita, of rigid vows. The two brothers had two separate dwellings both of which were beautiful. Situate by the bank of the stream called Vahuda, both of those residences were adorned with trees that were always burthened with flowers and fruits.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगिरलु ऒम्मॆ लिखितनु शंखन आश्रमक्कॆ बंदनु. अकस्मात्तागि अदे समदल्लि शंखनु आश्रमद हॊरगॆ होगिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कदाचिल्लिखितः शंखस्याश्रममागतः ।  
@@ -534,6 +629,11 @@ There were two brothers, viz., Sankha and Likhita, of rigid vows. The two brothe
 <details><summary>Ganguli</summary>
 
 Once on a time Likhita came to the residence of his brother Sankha. At that time, however, Sankha had gone out of his asylum on no fixed purpose. Arrived at the asylum of his brother, Likhita plucked many ripe fruits. Obtaining them the regenerate Likhita began to eat them without any qualms of conscience. While still employed in the act of eating, Sankha came back to his retreat. Beholding him eating, Sankha addressed his brother, saying, 'Whence have these fruits been obtained and for what reason art thou eating them?' Approaching his elder brother and saluting him, Likhita smilingly replied, saying, 'I have taken them even from this retreat.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अण्ण शंखन आश्रमक्कॆ बंदु लिखितनु अल्लि चॆन्नागि हण्णागिद्द फलगळन्नु वृक्षदिंद कॆळक्कॆ बीळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -563,6 +663,13 @@ Once on a time Likhita came to the residence of his brother Sankha. At that time
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवुगळन्नु ऒट्टुहाकि ऒंदॆडॆयल्लि कुळितु आ द्विजनु निश्चिंतॆयिंद तिन्नुत्तिद्दनु. अवुगळन्नु तिन्नुत्तिरुवागले शंखनु आश्रमक्कॆ हिंदिरुगिदनु.
+
+हण्णुगळन्नु तिन्नुत्तिरुव अवनन्नु नोडि शंखनु “ई हण्णुगळु ऎल्लि दॊरकिदवु? एकॆ इवुगळन्नु तिन्नुत्तिरुवॆ?” ऎंदु तम्मनन्नु केळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -598,6 +705,11 @@ Once on a time Likhita came to the residence of his brother Sankha. At that time
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु अण्णन बळिहोगि, पादगळन्नु मुट्टि नमस्करिसि, नगुत्ता “इवुगळन्नु नानु इल्लिंदले तॆगॆदुकॊंडॆ!” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽब्रवीद् भ्रातरं ज्येष्ठमुपसृत्याभिवाद्य च।  
@@ -621,6 +733,11 @@ Once on a time Likhita came to the residence of his brother Sankha. At that time
 <details><summary>Ganguli</summary>
 
 Filled with great rage, Sankha said unto him, 'Thou hast committed theft by thyself taking these fruits.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि शंखनु तीव्र शोकसमन्वितनागि तम्मनिगॆ हेळिदनु: “स्वयं नीने ई हण्णुगळन्नु तॆगॆदुकॊंडिदुदरिंद नीनु कळ्ळतन माडिरुवॆ. होगु! राजनल्लिगॆ होगि नीनु माडिद कॆलसवन्नु हेळिको!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -649,6 +766,11 @@ Filled with great rage, Sankha said unto him, 'Thou hast committed theft by thys
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“पार्थिवसत्तम! दानवागि कॊट्टिरद, यारन्नू केळदे मत्तु यारिगू हेळदे नानु फलवन्नु तिंदुबिट्टॆनु. नन्नन्नु नीनु कळ्ळनॆंदु तिळिदु स्वधर्मवन्नु अनुसरिसु. नराधिप! कळ्ळनिगॆ दॊरकुव शिक्षॆयन्नु ननगू शीघ्रवागि नीडु!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -682,6 +804,11 @@ Filled with great rage, Sankha said unto him, 'Thou hast committed theft by thys
 Go and approaching the king confess to him what thou hast done. Tell him, O best of kings, I have committed the offence of approaching what was not given to me. Knowing me for a thief and observing the duty of thy order, do thou soon inflict upon me, O ruler of men, the punishment of a thief.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! अवन मातिनंतॆ संशितव्रत लिखितनु वसुधाधिप सुद्युम्ननल्लिगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तस्तस्य वचनात् सुद्युम्नं स नराधिपम्।  
@@ -705,6 +832,11 @@ Go and approaching the king confess to him what thou hast done. Tell him, O best
 <details><summary>Ganguli</summary>
 
 Thus addressed, the highly blessed Likhita of rigid vows, at the command of his brother, proceeded to king Sudyumna. Hearing from his gate-keepers that Likhita had come, king Sudyumna, with his counsellors, advanced (for receiving the sage).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लिखितन बरुविकॆयन्नु द्वारपालरिंद केळिद नरेश्वर सुद्युम्ननु अमात्यरॊंदिगॆ काल्नडुगॆयल्लिये बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -737,6 +869,11 @@ Thus addressed, the highly blessed Likhita of rigid vows, at the command of his 
 Meeting him, the king addressed that foremost of all persons conversant with duties, saying, 'Tell me, O revered one, the reason of thy coming. Regard it as already accomplished.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ ब्रह्मवित्तमनन्नु स्वागतिसि राजनु “भगवन्! नीनु याव कारणदिंद इल्लिगॆ आगमिसिरुवॆयो आ कार्यवु आदंतॆये तिळि” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीत् समागम्य स राजा धर्मवित्तमम्।  
@@ -760,6 +897,11 @@ Meeting him, the king addressed that foremost of all persons conversant with dut
 <details><summary>Ganguli</summary>
 
 Thus questioned, that regenerate sage said unto Sudyumna, 'Do thou promise first that thou wilt achieve it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु आ विप्रर्षियु सुद्युम्ननिगॆ हेळिदनु: “माडुत्तेनॆ ऎंदु मातुकॊट्टमेलॆ, नानु हेळुवुदन्नु केळि अदरंतॆये माडबेकागुत्तदॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -786,6 +928,11 @@ Thus questioned, that regenerate sage said unto Sudyumna, 'Do thou promise first
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! राजन्! अवनु कॊडदॆये मत्तु अवनन्नु केळदॆये नानु अण्णन फलगळन्नु तिंदिद्देनॆ. आ अपराधक्कॆ कूडले नन्नन्नु शिक्षिसु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -822,6 +969,11 @@ Thus questioned, that regenerate sage said unto Sudyumna, 'Do thou promise first
 It will then behove thee, after hearing me, to accomplish that promise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुद्युम्ननु हेळिदनु: “ब्राह्मणर्षभ! निन्नन्नु शिक्षिसलु राजनु मात्र अर्हनॆंदु इरुवुदादरॆ निन्नन्नु क्षमिसि कळुहिसिकॊडलू अवनु अर्हनल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रमाणं चेन्मतो राजा भवतो दण्डधारणे।  
@@ -846,6 +998,11 @@ _सुद्युम्नने कहा—_ ब्राह्मणशि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शुचिकर्मा! महाव्रत! निन्नन्नु नानु क्षमिसिद्देनॆ मत्तु हिंदिरुगलु अनुमतियित्तिद्देनॆ. मत्तेनादरू अभिलाषॆगळिद्दरॆ अदन्नू हेळु. निन्न आ मातन्नू नडॆसिकॊडुत्तेनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -882,6 +1039,11 @@ _सुद्युम्नने कहा—_ ब्राह्मणशि�
 O bull among men, I ate some fruits that had not been given me by my elder brother. Do thou, O monarch, punish me for it without delay.' Sudyumna answered, 'If the king be regarded as competent to wield the rod of chastisement, he should be regarded, O bull among Brahmanas, as equally competent to pardon. Purified in respect of thy act, O thou of high vows, consider thyself as pardoned. Tell me now what other wishes thou hast. I shall certainly accomplish those commands of thine!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “महात्म पार्थिवनु समाधान पडिसुत्तिद्दरू ब्रह्मर्षियु “शिक्षॆय वरवन्नल्लदे बेरॆ याव वरवन्नू निन्निंद नानु स्वीकरिसुवुदिल्ल” ऎंदु हठहिडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संछन्द्यमानो ब्रह्मर्षिः पार्थिवेन महात्मना।  
@@ -912,6 +1074,11 @@ _व्यासजीने कहा—_ महामना राजा स�
 <details><summary>Ganguli</summary>
 
 "Vyasa continued, 'Thus honoured by the high-souled king, the regenerate sage Likhita, however, did not solicit him for any other favour. Then that ruler of the earth caused the two hands of the high-souled Likhita to be cut off, whereupon the latter, bearing the punishment, went away. Returning to his brother Sankha, Likhita, in great affection, said, 'It behoveth thee now to pardon this wretch that hath been duly punished (for what he did).'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ पृथिवीपालनु महात्म लिखितन ऎरडू कैगळन्नू कत्तरिसुंतॆ माडिदनु. शिक्षॆयन्नु पडॆद अवनु हॊरटुहोदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -945,6 +1112,11 @@ _व्यासजीने कहा—_ महामना राजा स�
 Sankha said, I am not angry with thee, nor hast thou injured me, O foremost of all persons conversant with duties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु अण्ण शंखन बळि होगि आर्तरूपनागि “भगवन्! शिक्षॆयन्नु पडॆद ई दुर्बुद्धियन्नु क्षमिसबेकु” ऎंदु केळिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गत्वा भ्रातरं शंखमार्तरूपोऽब्रवीदिदम्।  
@@ -976,6 +1148,11 @@ Sankha said, I am not angry with thee, nor hast thou injured me, O foremost of a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शंखनु हेळिदनु: “धर्मज्ञ! निन्नमेलॆ कोपविल्ल. निन्नन्नु दूषिसुवुदू इल्ल. धर्मवन्नु अतिक्रमिसिदुदरिंद निनगॆ ई प्रायश्चित्तवायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1015,6 +1192,11 @@ _शंख बोले—_ धर्मज्ञ! मैं तुमपर क
 Thy virtue, however, had suffered a shock. I have rescued thee from that plight. Proceed without delay to the river Vahuda and gratify duly, with oblations of water, the gods, Rishis and the Pitris, and never again set thy heart on sin.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शीघ्रदल्लिये नीनु बहुदानदिगॆ होगि यथाविधियागि देवतॆगळिगू, पितृगळिगू, ऋषिगळिगू तर्पणगळन्नु नीडु. निन्न मनस्सन्नु अधर्मदल्लि तॊडगिसबेड!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं गत्वा बाहुदां शीघ्रं तर्पयस्व यथाविधि।  
@@ -1045,6 +1227,11 @@ Thy virtue, however, had suffered a shock. I have rescued thee from that plight.
 <details><summary>Ganguli</summary>
 
 Hearing these words of Sankha, Likhita performed his ablutions in the sacred stream and set about for commencing the water-rite. Upon this, two hands, resembling two lotuses, appeared at the extremities of his stumps. Filled with wonder he came back to his brother and showed him the two hands. Sankha said unto him, 'All this has been accomplished by me through my penances. Do not be surprised at it. Providence hath been the instrument here.' Likhita answered, 'O thou of great splendour, why didst thou not purify me at first, when, O best of regenerate ones, such was the energy of thy penances?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “शंखन आ मातन्नु केळिद लिखितनु पुण्य नदियल्लि मिंदु तर्पणगळन्नु कॊडलु प्रारंभिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1085,6 +1272,13 @@ Hearing these words of Sankha, Likhita performed his ablutions in the sacred str
 Sankha, said, 'I should not have acted otherwise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कूडले अवनिगॆ कमलदंतह कैगळु हुट्टिकॊंडवु. विस्मितनाद अवनु तन्न आ ऎरडू कैगळन्नू अण्णनिगॆ तोरिसिदनु.
+
+आग शंखनु “नन्न तपस्सिनिंदागि नाने इदन्नु हीगॆ माडिदॆनु. इदरल्लि शंकॆताळदिरु. दैववे ऎल्लवन्नू माडिसुत्तदॆ!” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स विस्मितो भ्रातुर्दर्शयामास तौ करौ ॥ ४१ ॥  
@@ -1119,6 +1313,11 @@ Sankha, said, 'I should not have acted otherwise.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लिखितनु हेळिदनु: “महाद्युते! द्विजसत्तम! निन्न तपस्सिन वीर्यवु ई तरहनागित्तॆंदरॆ मॊदले नीनु नन्नन्नु पवित्रनन्नागि माडबहुदित्तल्लवे?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं तु नाहं त्वया पूतः पूर्वमेव महाद्युते।  
@@ -1147,6 +1346,11 @@ _तब लिखितने पूछा—_ महातेजस्वी �
 <details><summary>Ganguli</summary>
 
 I am not thy chastiser. The ruler (who has punished thee) has been himself purified, as also thyself, along with the Pitris!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शंखनु हेळिदनु: “हीगॆ माडुवुदे नन्न कर्तव्यवागित्तु. निनगॆ शिक्षॆयन्नु विधिसुववनु नानल्ल! निनगॆ दंडवन्नित्तु आ नरपतियू, पितृगळॊंदिगॆ नीनू पवित्ररादिरि!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1179,6 +1383,11 @@ _शंख बोले—_ भाई! यह ठीक है, मैं ऐस
 "Vyasa continued, 'That king, O eldest son of Pandu, became eminent by this act and obtained the highest success like the lord Daksha himself!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “पांडवश्रेष्ठ! दंडधारणॆय आ श्रेष्ठ कर्मदिंदागि राजा सुद्युम्ननु दक्ष प्राचेतसनंतॆ परम सिद्धियन्नु पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजा पाण्डवश्रेष्ठ श्रेयान् वै तेन कर्मणा।  
@@ -1204,6 +1413,11 @@ _व्यासजी कहते हैं—_ पाण्डवश्रे
 Even this is the duty of Kshatriyas, viz., the ruling of subjects. Any other, O monarch, would be regarded as a wrong path for them. Do not give way to grief. O best of all persons conversant with duty, listen to the beneficial words of this thy brother. Wielding the rod of chastisement, O king, is the duty of kings and not the shaving of the head.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! प्रजॆगळ परिपालनॆये क्षत्रियर धर्म. आदुदरिंद इदर कुरितु शोकिसबेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष धर्मः क्षत्रियाणां प्रजानां परिपालनम्।  
@@ -1224,6 +1438,11 @@ Even this is the duty of Kshatriyas, viz., the ruling of subjects. Any other, O 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मज्ञ! सत्तम! तम्मन हितवाक्यवन्नु केळु. राजेंद्र! दंडवे क्षत्रधर्म. मुंडनवल्ल!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातुरस्य हितं वाक्यं शृणु धर्मज्ञ सत्तम।  
@@ -1233,6 +1452,16 @@ Even this is the duty of Kshatriyas, viz., the ruling of subjects. Any other, O 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 धर्मके ज्ञाता सत्पुरुष! तुम अपने भाईकी हितकर बात सुनो। राजेन्द्र! दण्ड-धारण ही क्षत्रिय-धर्मके अन्तर्गत है, मूँड़ मुड़ाकर संन्यासी बनना नहीं॥४७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि व्यासवाक्य ऎन्नुव इप्पत्नाल्कने अध्यायवु.
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि व्यासवाक्य ऎन्नुव इप्पत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

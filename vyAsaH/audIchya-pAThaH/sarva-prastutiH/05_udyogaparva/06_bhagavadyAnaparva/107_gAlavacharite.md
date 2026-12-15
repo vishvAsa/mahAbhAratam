@@ -14,6 +14,11 @@ title_full = "107 गालवकी चिन्ता और गरुडक�
 
 गालवकी चिन्ता और गरुड़का आकर उन्हें आश्वासन देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+केळिद गुरुदक्षिणॆयन्नु हेगॆ तरबल्लॆ ऎंदु उद्विग्ननाद गालवनु आत्महत्यॆ माडिकॊळ्ळलु योचिसि विष्णुविन मॊरॆहॊगलु, गरुडनु बंदु निन्नन्नु ऎल्लि बेकादरल्लिगॆ करॆदुकॊंडु होगि सहायमाडुत्तेनॆंदु हेळिदुदु (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "107 गालवकी चिन्ता और गरुडक�
 <details><summary>Ganguli</summary>
 
 "Narada said, 'Thus addressed by Viswamitra of great intelligence Galava was filled with such anxiety that he could not sit or lie down, or take his food. A prey to anxiety and regret, lamenting bitterly, and burning with remorse, Galava grew pale, and was reduced to a skeleton.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “धीमत विश्वामित्रनु हीगॆ हेळलु गालवनिगॆ निल्ललू, मलगलू, ऊटमाडलू आगलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +75,11 @@ _नारदजीने कहा—_ राजन्! उस समय पर
 And smitten with sorrow, O Suyodhana, he indulged in these lamentations, 'Where shall I find affluent friends?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु स्वल्पवे समयदल्लि चिंताशोकपरायणनागि हळदियागि, शोकिसुत्त सिट्टिनिंद उरियुत्ता अस्तियंतादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वगस्थिभूतो हरिणश्चिन्ताशोकपरायणः ।  
@@ -96,6 +111,11 @@ And smitten with sorrow, O Suyodhana, he indulged in these lamentations, 'Where 
 Where shall I find money? Have I any savings?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“श्रीमंत मित्ररन्नु ऎल्लि हुडुकलि? हणवन्नु ऎल्लिंद तरलि? उळितायवादरू ऎल्लिदॆ? चंद्रनंतॆ बिळुपाद ऎंटुनूरु कुदुरॆगळन्नु नानु ऎल्लिंद तरलि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुतः पुष्टानि मित्राणि कुतोऽर्थाः संचयः कुतः।  
@@ -121,6 +141,11 @@ Where shall I find money? Have I any savings?
 Where shall I find eight hundred steeds of lunar whiteness? What pleasure can I have in eating?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ननगॆ ऊटदल्लि आसक्ति ऎल्लिदॆ? ननगॆ सुखदल्लि आसक्ति ऎल्लिदॆ? जीवनदल्लिये ननगॆ श्रद्धॆ ऎल्लिदॆ? नानिन्नु एकॆ जीविसिरबेकु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुतो मे भोजने श्रद्धा सुखश्रद्धा कुतश्च मे।  
@@ -140,6 +165,11 @@ Where shall I find eight hundred steeds of lunar whiteness? What pleasure can I 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+समुद्रद आचॆ होगि अथवा भूमिय तुदिगॆ होगि नन्नन्नु मुक्तगॊळिसुत्तेनॆ. नानु जीविसि एनु प्रयोजन?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -171,6 +201,11 @@ Where shall I find eight hundred steeds of lunar whiteness? What pleasure can I 
 What happiness can be mine in objects of enjoyment?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनविल्लदवनिगॆ, हणवन्नु संपादिसदवनिगॆ, विविध फलगळिंद वंचितनादवनिगॆ, सालवन्नु हॊत्तिरुववनिगॆ सुखवु ऎल्लिंद बरुत्तदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधनस्याकृतार्थस्य त्यक्तस्य विविधैः फलैः।  
@@ -196,6 +231,11 @@ What happiness can be mine in objects of enjoyment?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुहृदयरु प्रीतियिंद नीडिद सहायधनवन्नु बळसि अदन्नु हिंदिरुगिसलु अशक्तनादवनिगॆ जीविसिरुवुदक्किंत सायुवुदे मेलु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुहृदां हि धनं भुक्त्वा कृत्वा प्रणयमीप्सितम्।  
@@ -220,6 +260,11 @@ What happiness can be mine in objects of enjoyment?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+माडुत्तेनॆ ऎंदु हेळि कर्तव्यवन्नु माडदे इद्दवनु सुळ्ळुहेळिदुदक्कॆ उरिदु संपूर्णवागि नाशहॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -251,6 +296,11 @@ What happiness can be mine in objects of enjoyment?
 The very love of life is extinct in me. What need have I of life? Repairing to the other shore of the great ocean, or to the furthest verge of the earth, I will relinquish my life. Of what use can life be to me? What happiness, without severe exertion, can be his who is poor, unsuccessful, deprived of all the good things of life, and burthened with debt? Death is preferable to life as regards him who having enjoyed the wealth of friends through their friendship for himself, is unable to return their favour. The religious acts of that man lose their efficacy who having promised to do an act fails to perform it and is thus stained with falsehood.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुळ्ळुहेळिदवनिगॆ रूपविरुवुदिल्ल, सुळ्ळुहेळिदवनिगॆ संततियिरुवुदिल्ल, सुळ्ळुहेळिदवनिगॆ अधिकारविरुवुदिल्ल. शुभ गतियादरू ऎल्लिरुत्तदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न रूपमनृतस्यास्ति नानृतस्यास्ति संततिः।  
@@ -276,6 +326,11 @@ The very love of life is extinct in me. What need have I of life? Repairing to t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कृतघ्ननिगॆ यशस्सु ऎल्लि सिगुत्तदॆ? स्थानवॆल्लि? सुखवॆल्लि? अश्रद्धॆयुळ्ळवनु कृतघ्नने सरि. कृतघ्ननिगॆ मोक्षविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुतः कृतघ्नस्य यशः कुतः स्थानं कुतः सुखम्।  
@@ -299,6 +354,11 @@ The very love of life is extinct in me. What need have I of life? Repairing to t
 <details><summary>Ganguli</summary>
 
 One that is stained by falsehood cannot have beauty, or children, or power, or influence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनविल्लदिद्दरॆ जीवविल्लदंतॆ. आ पापिगॆ पापद तंत्रणवॆल्लि? आ पापियु माडिदुदॆल्लवन्नू नाशपडिसि, निश्चितवागियू विनाशहॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -331,6 +391,11 @@ One that is stained by falsehood cannot have beauty, or children, or power, or i
 How, therefore, can such a one attain to a blissful state? What ungrateful man hath ever earned fame? Where, indeed, is his place, and where his happiness? An ungrateful person can never win esteem and affection. Salvation also can never be his. He that is destitute of wealth is a wretch that can scarcely be said to live. Such a wretch cannot support his kinsmen and friends. Unable to make any return for the benefits he receiveth, he certainly meeteth with destruction. Even I am that wretch, ungrateful, destitute of resources, and stained with falsehood, for having obtained my objects from my preceptor, I am unable to do his bidding.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नाने आ पापि, कृतघ्न, कृपण, सुळ्ळुबुरुकनॆनिसिकॊंडु बिट्टिद्देनॆ. गुरुविनिंद नन्न कॆलसगळन्नु माडिसिकॊंडु अवनु हेळिदंतॆ माडलिक्कागुत्तिल्लवल्ल! उत्तम प्रयत्नवन्नु माडि नन्न प्राणगळन्नु तॊरॆयुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहं पापः कृतघ्नश्च कृपणश्चानृतोऽपि च।  
@@ -360,6 +425,11 @@ How, therefore, can such a one attain to a blissful state? What ungrateful man h
 <details><summary>Ganguli</summary>
 
 Having first endeavoured to the utmost, I will lay down my life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदक्कू मॊदलु देवतॆगळिंद याव संपत्तन्नू केळिरलिल्ल. ऎल्ला त्रिदशरू इदक्कागिये नन्नन्नु यज्ञगळल्लि गौरविसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -399,6 +469,11 @@ Having first endeavoured to the utmost, I will lay down my life.
 Before this, I never craved for any thing from the very gods. The deities regard me for this in sacrificial place. I will go and seek the protection of Vishnu, the divine Lord of the three worlds, of Krishna the great refuge of all who are blessed with protection.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानादरो ईग विबुधश्रेष्ठ, देव, त्रिभुवनेश्वर, गतिमतरल्लि श्रेष्ठ, विष्णु, कृष्णन मॊरॆ होगुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं तु विबुधश्रेष्ठं देवं त्रिभुवनेश्वरम्।  
@@ -436,6 +511,11 @@ Before this, I never craved for any thing from the very gods. The deities regard
 Bowing down unto him, I desire to see that highest of all ascetics, the Eternal Krishna from whom flow all those possessions and enjoyments that are owned by both gods and Asuras.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारिंद सर्व भोगगळु हुट्टि सुरासुररल्लि व्यापिसिकॊंडिवॆयो आ महायोगि, अव्ययनन्नु तलॆबागि नोडलु इच्छिसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भोगा यस्मात् प्रतिष्ठन्ते व्याप्य सर्वान् सुरासुरान्।  
@@ -464,6 +544,11 @@ Bowing down unto him, I desire to see that highest of all ascetics, the Eternal 
 <details><summary>Ganguli</summary>
 
 And while Galava was thus lamenting, his friend Garuda, the son of Vinata, appeared in his sight. And Garuda, from desire of doing him good, cheerfully addressed him, saying, Thou art a dear friend, of mine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु अवन सख विनतात्मज गरुडनु तोरिसिकॊंडनु मत्तु संतोषगॊंडु अवनिगॆ हितवादुदन्नु माडुव आसॆयिंद हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -496,6 +581,11 @@ And while Galava was thus lamenting, his friend Garuda, the son of Vinata, appea
 It is the duty of a friend, when himself in prosperity, to look to the accomplishment of the wishes of his friends.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नीनु नन्न प्रिय सख! तानु सुखदल्लिरुवाग स्नेहितन आसॆ-अभिलाशॆगळन्नु पूरैसुवुदु स्नेहितन कर्तव्य.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुहृद् भवान् मम मतः सुहृदां च मतः सुहृत्।  
@@ -524,6 +614,11 @@ It is the duty of a friend, when himself in prosperity, to look to the accomplis
 <details><summary>Ganguli</summary>
 
 The prosperity that I have, O Brahmana, is constituted by Vasava's younger brother Vishnu. Before this, I spoke to him on thy behalf and he hath been pleased to grant my wishes. Come now, we will go together. I will bear thee comfortably to the other shore of the ocean, or to the furthest extremity of the earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विज! विप्र! वासवन तम्मने नन्नल्लिरुव संपत्तु. इदक्कू मॊदलु निनगोस्कर नानु अवनल्लि मातनाडिद्दॆ. अवनु नन्न बयकॆयन्नु पूरैसलु ऒप्पिकॊंडिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -556,6 +651,11 @@ The prosperity that I have, O Brahmana, is constituted by Vasava's younger broth
 Come, O Galava, do not tarry.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बा! नानु मत्तु नीनु ऒट्टिगे होगोण! नानु निन्नन्नु सुखवागि आकडॆ अथवा भूमिय अंचिगॆ करॆदॊय्युत्तेनॆ. गालव! तडमाडबेड!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भवानेतु गच्छाव नयिष्ये त्वां यथासुखम्।  
@@ -565,6 +665,11 @@ Come, O Galava, do not tarry.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘अतः आओ’ हम दोनों चलें। गालव! मैं तुम्हें सुखपूर्वक ऐसे देशमें पहुँचा दूँगा, जो पृथ्वीके अन्तर्गत तथा समुद्रके उस पार है। चलो, विलम्ब न करो’॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि गालवचरितॆयल्लि नूराऐदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

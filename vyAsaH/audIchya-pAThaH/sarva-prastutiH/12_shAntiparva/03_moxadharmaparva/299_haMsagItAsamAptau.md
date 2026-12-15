@@ -14,6 +14,11 @@ title_full = "299 हंसगीता—हंसरूपधारी ब्�
 
 हंसगीता-हंसरूपधारी ब्रह्माका साध्यगणोंको उपदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+हंसरूपधरनाद ब्रह्मनु साध्यरिगॆ आध्यात्मोपदेशवन्नु नीडिदुदु (1-45).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "299 हंसगीता—हंसरूपधारी ब्�
 "Bhishma said, 'Once again Janaka, the ruler of Mithila, questioned the high-souled Parasara endued with certain knowledge in respect of all duties.'
 
 "Janaka said, 'What is productive of good? What is the best path (for living creatures)?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! मनुष्यलोकदल्लि विद्वांसरु सत्य, क्षमॆ, दमॆ, मत्तु प्रज्ञॆगळन्नु प्रशंसिसुत्तारॆ. इदरल्लि निन्न मतवेनु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _युधिष्ठिरने पूछा—_ पितामह! सं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “युधिष्ठिर! इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद साध्यरु मत्तु हंसद संवादवन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ते वर्तयिष्येऽहमितिहासं पुरातनम्।  
@@ -91,6 +106,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 <details><summary>Ganguli</summary>
 
 What is that which being accomplished is never destroyed?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ अज, नित्य, प्रजापतियु सुवर्ण हंसरूपवन्नु धरिसि मूरु लोकगळल्लियू संचरिसुत्तिरुवाग अवनु साध्यर बळि होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -117,6 +137,11 @@ What is that which being accomplished is never destroyed?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+साध्यरु हेळिदरु: “पक्षिये! नावु साध्यरॆंब देवतॆगळु. नावु निन्निंद मोक्षधर्मवन्नु केळि तिळिय बयसुत्तेवॆ. नीनादरो मोक्षविदुवागिरुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +170,11 @@ _उस समय साध्योंने कहा—_ हंस! हमल
 What is that spot repairing whither one has not to come back?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पतत्रिन्! नीनु पंडितनू, धीरवादियू ऎंदु केळिद्देवॆ. निन्न उत्तम वाणियु सर्वत्र प्रचारदल्लिदॆ. पक्षिये! नीनु यावुदन्नु ऎल्लवुदक्किंत श्रेष्ठवॆंदु भाविसुत्तीयॆ? महात्मन्! निन्न मनस्सु यावुदरल्लि रमिसुत्तदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतोऽसि नः पण्डितो धीरवादी  
@@ -168,6 +198,11 @@ What is that spot repairing whither one has not to come back?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पक्षिश्रेष्ठ! विहगेंद्र! याव ऒंदु कार्यवन्नु नीनु ऎल्ल कार्यगळिगिंत श्रेष्ठवॆंदु भाविसुत्तीयो मत्तु यावुदन्नु माडिदरॆ पुरुषनु सर्वबंधनगळिंद मुक्तनागुवनो आ कार्यवन्नु माडलु शीघ्रवागि नमगॆ आज्ञापिसु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -203,6 +238,13 @@ What is that spot repairing whither one has not to come back?
 Tell me all this, O thou of high intelligence!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हंसवु हेळितु: “अमृत भोजिगळे! तपस्सु, इंद्रियनिग्रह, सत्यनिष्ठॆ मत्तु मनोनिग्रह इवे ऎल्ल कार्यगळिगिंतलू श्रेष्ठवॆंदु नानु केळिद्देनॆ. हृदयदल्लिरुव सर्व ग्रंथिगळन्नू कित्तुहाकि प्रियाप्रियगळन्नु तन्न वशक्कॆ तॆगॆदुकॊळ्ळबेकु. [^bmr_12_288_288_2]
+
+[^bmr_12_288_288_2]: उद्योगपर्वद अध्याय ३६ र ४ने श्लोकवु इदे श्लोकवन्नु होलुत्तदॆ: एतत्कार्यममराः संश्रुतं मे।   धृतिः शमः सत्यधर्मानुवृत्तिः।   ग्रंथिं विनीय हृदयस्य सर्वं।   प्रियाप्रिये चात्मवशं नयीत।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं कार्यममृताशाः शृणोमि  
@@ -226,6 +268,11 @@ _हंसने कहा—_ अमृतभोजी देवताओ! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारिगू नोवन्नुंटुमाडबारदु. निष्ठुरवागि मातनाडबारदु. हीनरिंद पराविद्यॆय उपदेशवन्नु पडॆदुकॊळ्ळबारदु. यावुदन्नु केळि इतररु उद्वेगगॊळ्ळुत्तारो अंतह नरकप्रापक, अमंगळमय मातन्नु आडबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +311,11 @@ _हंसने कहा—_ अमृतभोजी देवताओ! म�
 Heedless in respect of one's senses of knowledge and of action, one that is not conscious of one's wicked acts, and whose heart is attached to both good and bad, becomes afflicted with great fear. One who at all times becomes entirely freed from attachments and who completely subjugates the passion of wrath, is never stained by sin even if he lives in the enjoyment of worldly objects. As a dyke built across a river, if not washed away, causes the waters thereof to swell up, even so the man who, without being attached to objects of enjoyments, creates the dyke of righteousness whose materials consist of the limitations set down in the scriptures, has never to languish.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कठिणमातुगळु मनुष्यन बायिंद बाणगळोपादियल्लि हॊरबीळुत्तवॆ. अवुगळिंद प्रहृतनादवनु हगलु-रात्रियू दुःखपडुत्तानॆ. एकॆंदरॆ आ वाग्बाणगळु अवन मर्मस्थानद हॊरतागि बेरॆ ऎल्लियू बिद्दिरुवुदिल्ल. आदुदरिंद पंडितनादवनु अंतह कठिण वाग्बाणगळन्नु इतरर मेलॆ प्रयोगिसकूडदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाक्सायका वदनान्निष्पतन्ति  
@@ -291,6 +343,11 @@ Heedless in respect of one's senses of knowledge and of action, one that is not 
 <details><summary>Ganguli</summary>
 
 On the other hand, his merits and penances increase.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बेरॆ यारादरू निंदारूपद वाग्बाणगळन्नु बलवागि प्रयोगिसिदरू विद्वांसनु अदक्कॆ प्रतियागि वाग्बाणगळन्नु प्रहरिसदॆये शांतनागिये इद्दुबिडबेकु. इन्नॊब्बनु तन्न मेलॆ कोपगॊंडरू अथवा तन्नन्नु कोपगॊळ्ळुवंतॆ माडुत्तिद्दरू प्रसन्ननागिये इरुववनु कोपगॊंडवन अथवा निंदिसिदवन पुण्यवन्नु सॆळॆदुकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -322,6 +379,13 @@ On the other hand, his merits and penances increase.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अभिमानदिंद निंदिसुव मत्तु आवेशगॊळ्ळुव प्रज्वलित कोपवन्नु तडॆदुकॊळ्ळुव, यावुदे चित्तविकारदोषगळिगू ऎडॆमाडिकॊडद, मत्तु प्रसन्ननागिद्दुकॊंडु इतरर दोषवन्नु नोडद पुरुषनु तन्न कुरितु शत्रुभाववन्निट्टुकॊंडिरुव जनर पुण्यवन्नु तॆगॆदुकॊळ्ळुत्तानॆ. [^bmr_12_288_288_3]
+
+[^bmr_12_288_288_3]: क्षेपायमाणमणिषंग्यलीकं (गीता प्रॆस्/भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -358,6 +422,11 @@ On the other hand, his merits and penances increase.
 As the pure gem (called Suryakanta) absorbs and attracts to itself, the rays of the Sun, even so, O tiger among kings, does Yoga proceed by help of concentrated attention. As sesame seeds, in consequence of their repeated intermingling with (fragrant) flowers, become in respect of quality very agreeable, even so the quality of Sattwa arises in men in proportion to the measure of their association with persons of cleansed souls.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नॊब्बनु नन्नन्नु निंदिसिदरू अदक्कॆ प्रतियागि नानु एनन्नू हेळुवुदिल्ल. इन्नॊब्बनु नन्नन्नु हॊडॆदरू नित्यवू अवनन्नु क्षमिसुत्तेनॆ. एकॆंदरॆ क्षमॆ, सत्य, सरळतॆ मत्तु दयॆ इवु श्रेष्ठ गुणगळॆंदु आर्यरु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आक्रुश्यमानो न वदामि किंचित्  
@@ -391,6 +460,11 @@ As the pure gem (called Suryakanta) absorbs and attracts to itself, the rays of 
 When one becomes desirous of dwelling in heaven, one casts off one's spouses and wealth and rank and vehicles and diverse kinds of good acts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदाध्ययनद सारवे सत्यभाषण. सत्यभाषद सारवे इंद्रिय संयम मत्तु इंद्रिय संयमद फलवु मोक्ष. इदे संपूर्ण शास्त्रगळ उपदेश.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदस्योपनिषत् सत्यं सत्यस्योपनिषद् दमः।  
@@ -420,6 +494,13 @@ Indeed, when one attains to such a frame of mind, one's understanding is said to
 That man (on the other hand) who, with understanding attached to the objects of the senses, becomes blind to what is for his real good, is dragged (to his ruin) by his heart which runs after all worldly objects, like a fish (dragged to its ruin) by the bait of meat. Like unto the body that is made up of different limbs and organs, all mortal creatures exist depending upon one another. They are as destitute of vigour as the pith of the banana plant. (Left to themselves) they sink in the world's ocean like a boat (made of weak materials). There is no fixed time for the acquisition of righteousness. Death waits for no man. When man is constantly running towards the jaws of Death, the accomplishment of righteous acts is proper at all times.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातिन वेग, मनस्सु मत्तु क्रोधद वेग, तृष्णॆय वेग, हसिवॆय वेग मत्तु कामद वेग – ई प्रचंड वेगगळन्नु सहिसिकॊळ्ळुववनन्नु नानु ब्राह्मण मत्तु मुनियॆंदु मन्निसुत्तेनॆ. [^bmr_12_288_288_4]
+
+[^bmr_12_288_288_4]: विधित्सावेग (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाचो वेगं मनसः क्रोधवेगं  
@@ -444,6 +525,11 @@ That man (on the other hand) who, with understanding attached to the objects of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्रोधिगिंतलू क्रोधपडदे इरुववनु श्रेष्ठनु. असहनशीलनिगिंत सहनशीलनु श्रेष्ठनु. मनुष्येतर प्राणिगळिगिंत मनुष्यनु श्रेष्ठनु. हागॆये अज्ञानिगळिगिंत ज्ञानिये श्रेष्ठनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्रोधनः क्रुध्यतां वै विशिष्ट-  
@@ -465,6 +551,11 @@ That man (on the other hand) who, with understanding attached to the objects of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्नन्नु निंदिसुत्तिरुववनन्नु सहिसिकॊंडु तिरुगि निंदिसदे इरुववनु तडॆदिट्टुकॊंड कोपवे निंदॆमाडिदवनन्नु सुट्टुबिडुत्तदॆ मत्तु अवनल्लिरुव सुकृतगळन्नू क्षमावंतनु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -488,6 +579,11 @@ That man (on the other hand) who, with understanding attached to the objects of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नॊब्बनिंद निंदिसल्पट्टरू अथवा स्तुतिसल्पट्टरू कठोरवाद अथवा प्रियवाद मातुगळन्नु यारु आडुवुदिल्लवो, मत्तु बेरॆयवरु हॊडॆदरू मनःस्थैर्यदिंद अवनन्नु हॊडॆयलु होगुवुदिल्लवो मत्तु हॊडॆदवनिगॆ केडन्नू बयसुवुदिल्लवो अंतह महात्मनन्नु संदर्शिसलु देवतॆगळू कूड सदा आसक्तरागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो नात्युक्तः प्राह रूक्षं प्रियं वा  
@@ -509,6 +605,11 @@ That man (on the other hand) who, with understanding attached to the objects of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पापियु तनगिंत दॊड्डवनागिरलि, सण्णवनागिरलि अथवा तन्न समनागिरलि, अवनिंद अपमानितनागि, हॊडॆततिंदु मत्तु निंदॆयन्नु केळिद नंतरवू अवनन्नु क्षमिसिबिडबेकु. हीगॆ माडुववनु परम सिद्धियन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -535,6 +636,13 @@ That man (on the other hand) who, with understanding attached to the objects of 
 <details><summary>Ganguli</summary>
 
 Like a blind man who, with attention, is capable of moving about his own house, the man of wisdom, with mind set on Yoga, succeeds in proceeding along the track (he should follow). It has been said that death arises in consequence of birth. Birth is subject to the sway of death.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु परिपूर्णनागिद्दरू सदा आर्यरन्नु उपासिसुत्तेनॆ. नन्नल्लि तृष्णॆयिल्ल मत्तु नन्नल्लि रोषवू इल्ल. यावुदन्नादरू पडॆयबेकॆंदु नानु धर्मवन्नु उल्लंघिसुवुदिल्ल. विषयसुखगळन्नरसिकॊंडु होगुवुदिल्ल. [^bmr_12_288_288_5]
+
+[^bmr_12_288_288_5]: न मे विधित्सोत्सहते न रोषः।   (गीता प्रॆस्/भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -568,6 +676,11 @@ One unacquainted with the course of the duties of Emancipation revolves like a w
 Renunciation is (said to constitute the Few and that is) productive of the soul's happiness. As the lotus stalk quickly leaves the mire attached to it, even so the Soul can speedily cast off the mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारादरू ननगॆ शपिसिदरू नानु प्रतियागि अवरन्नु शपिसुवुदिल्ल. इंद्रिय संयमवे मोक्षक्कॆ द्वारवॆंदु तिळिदिद्देनॆ. ईग नानु निमगॆ ऒंदु अत्यंत गुह्य विषयवन्नु हेळुत्तेनॆ. केळि. मनुष्ययोनिगिंतलू श्रेष्ठवाद योनियु इन्नॊंदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं शप्तः प्रतिशपामि कंचिद्  
@@ -595,6 +708,13 @@ Renunciation is (said to constitute the Few and that is) productive of the soul'
 It is the mind that at first inclines the Soul to Yoga. The latter then merges the former into itself. When the Soul achieves success in Yoga, it then beholds itself uninvested with attributes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मोडगळिंद बिडुगडॆ हॊंदिद चंद्रनु आकाशदल्लि प्रकाशिसुवंतॆ पापमुक्तनाद निर्मल अंतःकरणयुक्त धीर मनुष्यनु धैर्यदिंद कालवन्नु प्रतीक्षिसि सिद्धियन्नु हॊंदुत्तानॆ. [^bmr_12_288_288_6]
+
+[^bmr_12_288_288_6]: घनेभ्य (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्मुच्यमानः पापेभ्यो घनेभ्य इव चन्द्रमाः।  
@@ -617,6 +737,13 @@ It is the mind that at first inclines the Soul to Yoga. The latter then merges t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मेल्मुखवागि निल्लिसिद कंभदंतॆ उच्चकुलदल्लि हुट्टि ऎल्लर आदर-गौरवगळिगू मत्तु ऎल्लर प्रशंसॆय मातुगळिगू पात्रनाद आत्मसंयमियु देवतॆगळन्नु सेरुत्तानॆ. [^bmr_12_288_288_7]
+
+[^bmr_12_288_288_7]: उत्सैधनस्तंभ (भारत दर्शन); उत्सेधनस्तंभ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः सर्वेषां भवति ह्यर्चनीय  
@@ -638,6 +765,11 @@ It is the mind that at first inclines the Soul to Yoga. The latter then merges t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नॊब्बनॊंदिगॆ ईर्षॆपडुववनु अवन दोषगळन्नु वर्णिसलु ऎष्टु बयसुत्तानो अष्टु अवन कल्याणमय गुणगळन्नु वर्णिसलु बयसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -665,6 +797,11 @@ It is the mind that at first inclines the Soul to Yoga. The latter then merges t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यार मातु मत्तु मनस्सुगळु सरक्षितवागि सदा ऎल्ल रीतियल्लियू परमात्मनल्लि सेरिरुत्तवॆयो अवर वेदाध्ययन, तपस्सु मत्तु त्याग – ऎल्लवू फलिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य वाङ्‌मनसी गुप्ते सम्यक् प्रणिहिते सदा।  
@@ -690,6 +827,11 @@ It is the mind that at first inclines the Soul to Yoga. The latter then merges t
 Engaged amid the objects of the senses, one who regards such engagement to be one's employment falleth away from one's true employment in consequence of such devotion to those objects.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद तिळिदवनु कटुवागि मातनाडुव अथवा अपमानिसुव अज्ञानिगळिगॆ अवर आ दोषगळन्नु तोरिसि तिळुवळिकॆ हेळलु प्रयत्निसबारदु. अंथवर ऎदिरु इतररन्नु हॊगळि अथवा अवनन्नु आक्षेपिसि अवनिंद तनगे हिंसॆयागुवंतॆ माडिकॊळ्ळबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आक्रोशनविमानाभ्यां नाबुधान् बोधयेद् बुधः।  
@@ -709,6 +851,11 @@ Engaged amid the objects of the senses, one who regards such engagement to be on
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुष्टरिंद अपमानितनाद द्विजनु अमृतवन्नु कुडिदवनष्टे संतुष्टनागिरबेकु. एकॆंदरॆ अपमानितनु सुखवागि निद्रिसुत्तानॆ. आदरॆ अपमानमाडिदवनु विनाशहॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -738,6 +885,11 @@ Engaged amid the objects of the senses, one who regards such engagement to be on
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्रुद्धमनुष्यनु माडिद यज्ञ, दान, तपस्सु मत्तु होमगळन्नु वैवस्वत यमनु अपहरिसुत्तानॆ. आदुदरिंद कोपिष्ठन श्रमवॆल्लवू व्यर्थवे.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् क्रोधनो यजति यद् ददाति  
@@ -763,6 +915,11 @@ Engaged amid the objects of the senses, one who regards such engagement to be on
 <details><summary>Ganguli</summary>
 
 The soul of the wise man attains, through its righteous acts, to a state of high felicity in heaven, while that of the man who is not possessed of wisdom sinks very low or obtains birth among intermediate creatures. As a liquid substance, if kept in a baked earthen vessel, does not escape therefrom but remains undiminished, after the same manner one's body with which one has undergone austerities enjoys (without rejecting) all objects of enjoyment (up to what are contained in the region of Brahma himself). Verily, that man who enjoys worldly objects can never be emancipated.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमरोत्तमरे! यार उपस्थ, उदर, कैगळु मत्तु मातु – ई नाल्कु द्वारगळु सुरक्षितवागिरुववो अवने धर्मज्ञनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -794,6 +951,11 @@ That man, on the other hand, who casts off such objects (in this world), succeed
 Like one afflicted with congenital blindness and, therefore, incapable of seeing his way, the sensualist, with soul confined in an opaque case, seems to be surrounded by a mist and fails to see (the true object for which he should strive).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्य, इंद्रियसंयम, सरळतॆ, दयॆ, धैर्य मत्तु क्षमॆ – इवुगळन्नु हॆच्चागि आश्रयिसुव मत्तु सदा स्वाध्यायदल्लि निरतनागिरुव, इतरर वस्तुगळन्नु बयसद, मत्तु एकांतदल्लि वासिसुव व्यक्तियु ऊर्ध्वगतियन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं दमं ह्यार्जवमानृशंस्यं  
@@ -821,6 +983,11 @@ Like one afflicted with congenital blindness and, therefore, incapable of seeing
 As merchants, going across the sea, make profits proportioned to their capital, even so creatures, in this world of mortals, attain to ends according to their respective acts. Like a snake devouring air, Death wanders in this world made up of days and nights in the form of Decrepitude and devours all creatures. A creature, when born, enjoys or endures the fruits of acts done by him in his previous lives.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हसुविन करुवु तन्न तायिय नाल्कू मॊलॆगळिंदलू स्तनपानमाडुवंतॆ मनुष्यनु मेलॆ हेळिरुव ऎल्ल सद्गुणगळन्नू आचरणॆयल्लिट्टुकॊंडिरबेकु. इदूवरॆगॆ नानु सत्यक्किंतलू पावनवाद बेरॆ यावुदन्नू ऎल्लियू नोडिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वांश्चैनाननुचरन् वत्सवच्चतुरः स्तनान् ।  
@@ -840,6 +1007,11 @@ As merchants, going across the sea, make profits proportioned to their capital, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु ऎल्ल कडॆ संचरिसुत्ता देवतॆगळिगू मत्तु मनुष्यरिगू – समुद्रवन्नु दाटलु नौकॆयु साधनवागिरुवंतॆ सत्यवु स्वर्गद सोपानवॆंदु हेळुत्तिरुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -868,6 +1040,11 @@ There is nothing agreeable or disagreeable which one enjoys or endures without i
 As all rivers running towards the ocean, unite themselves with it, even so the mind, when engaged in Yoga, becomes united with primal Prakriti. Men whose minds become bound by diverse chains of affection, and who are engulfed in ignorance, meet with destruction like houses of sand in water. That embodied creature who regards his body as only a house and purity (both external and internal) as its sacred water, and who walks along the path of the understanding, succeeds in attaining to happiness both here and hereafter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु ऎंतह मनुष्यरॊडनॆ वासमाडुत्तानो, ऎंथवर सेवॆमाडुत्तानो मत्तु हेगॆ इरबेकॆंदु इच्छिसुत्तानो हागॆये आगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यादृशैः संनिवसति यादृशांश्चोपसेवते ।  
@@ -889,6 +1066,11 @@ As all rivers running towards the ocean, unite themselves with it, even so the m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव बण्णदल्लि बट्टॆयन्नु अद्दुत्तेवो अदे बण्णवन्नु बट्टॆयु पडॆदुकॊळ्ळुवंतॆ मनुष्यनु संतरन्नु सेविसिदरॆ संतनागुत्तानॆ, कॆट्टवर सहवासवन्नु माडिदरॆ कॆट्टवनागुत्तानॆ, तपस्विय सहवासदिंद तपस्वियागुत्तानॆ मत्तु कळ्ळर सहवासदिंद कळ्ळनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -919,6 +1101,11 @@ As all rivers running towards the ocean, unite themselves with it, even so the m
 The Diverse are productive of misery; while the Few are productive of happiness. The Diverse are the fruits represented by the not-Soul. Renunciation (which is identical with Few) is productive of the soul's benefit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु सदा साधुजनर सहवासवन्ने माडुत्ता अवरॊंदिगॆ मातनाडुत्तिरुत्तारॆ. अवरु मनुष्यर क्षणिक सुखगळन्नु नोडियू अरियरु. विषयगळ नश्वर स्वभाववन्नु सरियागि तिळिदवन समानतॆयन्नु चंद्रनू अथवा वायुवू हॊंदलाररु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदा देवाः साधुभिः संवदन्ते  
@@ -946,6 +1133,11 @@ The Diverse are productive of misery; while the Few are productive of happiness.
 One's friends who spring up from one's determination, and one's kinsmen whose attachment is due to (selfish) reasons, one's spouses and sons and servants, only devour one's wealth. Neither the mother, nor the father, can confer the slightest benefit upon one in the next world. Gifts constitute the diet upon which one can subsist.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हृदयांतराळदल्लिरुव जीवात्मनु दोषरहितनादाग मत्तु व्यक्तियु सन्मार्गस्थितनागिरुवाग देवतॆगळु अवन मेलॆ प्रसन्नरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदुष्टं वर्तमाने तु हृदयान्तरपूरुषे।  
@@ -967,6 +1159,11 @@ One's friends who spring up from one's determination, and one's kinsmen whose at
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सदैव शिश्नोदरपरायणरागिरुव, कळ्ळरू, कठोरवागि मातनाडुववरू आद नररन्नु प्रायश्चित्तादिगळिंद पापगळन्नु कळॆदुकॊंडिद्दारॆंदु तिळिदरू देवतॆगळु दूरदिंदले परित्यजिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -997,6 +1194,11 @@ One's friends who spring up from one's determination, and one's kinsmen whose at
 Indeed, one must have to enjoy the fruits of one's own acts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्त्वगुणहीननू, ऎल्लवन्नू तिन्नुववनू मत्तु दुष्कृतकर्मिगळु देवतॆगळन्नु तृप्तिपडिसलाररु. सत्यव्रतरू, कृतज्ञरू, धर्मरतरू आद नररॊंदिगॆ देवतॆगळु उत्तम संबंधवन्निट्टुकॊंडिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वै देवा हीनसत्त्वेन तोष्याः  
@@ -1020,6 +1222,13 @@ Indeed, one must have to enjoy the fruits of one's own acts.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+व्यर्थालापक्किंत मातनाडदिरुवुदे श्रेयस्करवॆंदु हेळुत्तारॆ. मातनाडबेकागि बंदरॆ सत्यवन्ने आडबेकु ऎन्नुवुदु मातिन ऎरडनॆय नियम. सत्यवादुदन्नू प्रियवादुदन्नू हेळबेकु. इदु मातिन मूरने नियम. सत्यवागियू, प्रियवागियू मत्तु धर्मसम्मतवागियू इरुव मातन्ने हेळबेकु. इदु मातिन नाल्कनॆय नियम.[^bmr_12_288_288_8]”
+
+[^bmr_12_288_288_8]: इवुगळल्लि मॊदलनॆयदक्किंतलू ऎरडने नियमवु श्रेष्ठवादुदु. ऎरडनॆयदक्किंतलू मूरनॆयदु श्रेष्ठवादुदु. मूरनॆयदक्किंतलू नाल्कनॆयदु श्रेष्ठवादुदु (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1053,6 +1262,11 @@ Indeed, one must have to enjoy the fruits of one's own acts.
 The mother, the son, the sire, the brother, the wife, and friends, are like lines traced with gold by the side of gold itself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+साध्यरु हेळिदरु: “ई लोकवु यावुदरिंद आवृतवागिदॆ? एकॆ इदु प्रकाशिसुवुदिल्ल? याव कारणदिंदागि मित्ररन्नु त्यजिसुत्तारॆ? मत्तु याव कारणदिंदागि स्वर्गक्कॆ होगुवुदिल्ल?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केनायमावृतो लोकः केन वा न प्रकाशते।  
@@ -1077,6 +1291,11 @@ _साध्योंने पूछा—_ हंस! इस जगत्‌�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हंसवु हेळितु: “लोकवु अज्ञानदिंद आवृतवागिदॆ. असूयॆपडुववरु प्रकाशिसुवुदिल्ल. लोभदिंद मित्ररन्नु त्यजिसुत्तारॆ. संगदोषदिंद स्वर्गक्कॆ होगलु साध्यवागुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1108,6 +1327,11 @@ _हंसने कहा—_ देवताओ! अज्ञानने इ�
 <details><summary>Ganguli</summary>
 
 All acts, good and bad, done in past lives come to the doer.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+साध्यरु हेळिदरु: “ब्राह्मणरल्लि सुखियागिरुव ऒब्बनु यारु? अनेकर जॊतॆयल्लिद्दरू मौनियागिरबल्ल ऒब्बनु यारु? दुर्बलनागिद्दरू बलिष्ठनागिरुव ऒब्बनु यारु? यारॊडनॆयू जगळवाडदे इरुववनु यारु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1144,6 +1368,11 @@ _साध्योंने पूछा—_ हंस! ब्राह्म�
 Knowing that everything one enjoys or endures at present is the result of the acts of past lives, the soul urges the understanding on different directions (so that it may act in such a way as to avoid all unpleasant fruits). Relying on earnest endeavour, and equipped with proper aids, he who sets himself to accomplish his tasks never meets with failure. As the rays of light never abandon the Sun, even so prosperity never abandons one who is endued with undoubting faith.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हंसवु हेळितु: “ब्राह्मणरल्लि प्राज्ञनागिरुववने सुखियु. प्राज्ञनु अनेकर जॊतॆयल्लिद्दरू मौनियागिरुत्तानॆ. प्राज्ञनॊब्बने दुर्बलनागिद्दरू बलिष्ठनु. प्राज्ञनु यारॊडनॆयू जगळवाडुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राज्ञ एको रमते ब्राह्मणानां  
@@ -1176,6 +1405,11 @@ _हंसने कहा—_ देवताओ! ब्राह्मणो�
 That act which a man of stainless soul does with faith and earnestness, with the aid of proper means, without pride, and with intelligence, becomes never lost.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+साध्यरु हेळिदरु: “ब्राह्मणर देवत्ववु यावुदु? अवर साधुत्ववु एनॆंदु हेळुत्तारॆ? अवर असाधुत्ववु यावुदु? मत्तु अवरल्लिरुव मनुष्यत्ववु यावुदु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं ब्राह्मणानां देवत्वं किं च साधुत्वमुच्यते।  
@@ -1200,6 +1434,11 @@ _साध्योंने पूछा—_ हंस! ब्राह्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हंसवु हेळितु: “स्वाध्यायवे ब्राह्मणरिगॆ देवत्वसाधकवु. व्रतगळन्नु पालिसुवुदे अवर साधुत्व. इतरर निंदनॆये अवर असाधुत्व मत्तु मरणधर्मविरुवुदरिंदले अवरन्नु मनुष्यरु ऎंदु करॆयुत्तारॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1278,6 +1517,11 @@ Death, which is irresistible, aided by Time which brings about the destruction o
 "Bhishma continued, 'Thus addressed conformably to the truth by the sage, Janaka, that foremost of righteous persons, O king, heard everything the Rishi said and obtained great happiness from it.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हीगॆ साध्यरु मत्तु हंसगळ नडुवॆ नडॆद ई श्रेष्ठसंवादवन्नु हेळिद्देनॆ. कर्मगळिगॆ ई शरीरवे मूलकारणवु मत्तु सद्भाववन्ने सत्य ऎंदु हेळुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संवाद इत्ययं श्रेष्ठः साध्यानां परिकीर्तितः।  
@@ -1287,6 +1531,11 @@ Death, which is irresistible, aided by Time which brings about the destruction o
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिर! इस प्रकार साध्योंके साथ जो हंसका संवाद हुआ था, उसका मैंने तुमसे वर्णन किया। यह शरीर ही कर्मोंकी योनि है और सद्‌भावको ही सत्य कहते हैं॥४५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि हंसगीता ऎन्नुव इन्नूराऎंभत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

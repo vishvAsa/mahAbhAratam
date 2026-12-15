@@ -19,6 +19,11 @@ title_full = "140 पाण्डवोंके प्रति पुरवा
 
 पाण्डवोंके प्रति पुरवासियोंका अनुराग देखकर दुर्योधनकी चिन्ता
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवरन्नु कॊल्ललु कौरवर हलवु उपायगळु; पांडुसुतर जनप्रियतॆयन्नु नोडि दुर्योधननु परितपिसिदुदु (1-10). तावु परपिंडद जीवनक्कॆ होगुव मुन्न एनन्नादरू माडबेकॆंदु दुर्योधननु एकांतदल्लि धृतराष्ट्रनिगॆ हेळुवुदु (11-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -514,6 +519,11 @@ _वैशम्पायनजीने कहा—_ शत्रुओंक�
 "Vaisampayana said, 'O chastiser of all foes, listen to me, O monarch, as I recite the (history of the) burning of the house of lac and the escape of the Pandavas. The wicked Duryodhana, beholding Bhimasena surpass (everybody) in strength and Arjuna highly accomplished in arms became pensive and sad.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भीमसेनन अधिक शक्तियन्नू धनंजयन कृतविद्यॆयन्नू नोडिद दुर्मति दुर्योधननु परितपिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणाधिकं भीमसेनं कृतविद्यं धनंजयम्।  
@@ -542,6 +552,11 @@ _वैशम्पायनजीने कहा—_ शत्रुओंक�
 <details><summary>Ganguli</summary>
 
 Then Karna, the offspring of the Sun, and Sakuni, the son of Suvala, endeavoured by various means to compass the death of the Pandavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैकर्तन कर्ण मत्तु सौबल शकुनियरु पांडवरन्नु कॊल्ललु अनेक उपायगळन्नु हूडिदरु. आदरॆ आ अरिंदम पांडवरु अवॆल्लवन्नू मॊदले तिळिदुकॊंडिद्दरू विदुरन सलहॆयंतॆ अवन्नु सहिसिकॊंडु बहिरंगगॊळिसदे इद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -611,6 +626,11 @@ The Pandavas too counteracted all those contrivances one after another, and in o
 Then the citizens, beholding the son of Pandu possessed of accomplishments, began, O Bharata, to speak of them in all places of public resort.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडुसुतरु सुगुणगळिंद बॆळॆयुत्तिरुवुदन्नु नोडिद पौररु चौकगळल्लि सेरिदागलॆल्लॆल्ला अवर कुरिते मातनाडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणैः समुदितान्‌ दृष्ट्वा पौराः पाण्डुसुतांस्तदा।  
@@ -666,6 +686,11 @@ And assembled in courtyards and other places of gathering, they talked of the el
 And they said, 'Dhritarashtra, though possessed of the eye of knowledge, having been (born) blind, had not obtained the kingdom before.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“मॊदलु प्रज्ञाचक्षु जनेश्वर धृतराष्ट्रनिगॆ कुरुडनागिद्दानॆंदु राज्यवु दॊरॆयलिल्ल. ईग हेगॆ राजनागिद्दानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रज्ञाचक्षुरचक्षुष्ट्वाद् धृतराष्ट्रो जनेश्वरः ।  
@@ -691,6 +716,11 @@ And they said, 'Dhritarashtra, though possessed of the eye of knowledge, having 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ राज्यवन्नु तिरस्करिसिद सत्यसंध महाव्रत शांतनव भीष्मनु मुंदॆ ऎंदू अदन्नु स्वीकरिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा शांतनवो भीष्मः सत्यसंधो महाव्रतः।  
@@ -714,6 +744,11 @@ And they said, 'Dhritarashtra, though possessed of the eye of knowledge, having 
 <details><summary>Ganguli</summary>
 
 How can he (therefore) become king now?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागिद्दाग ईग नावु तरुणनागिद्दरू वृद्धरंतॆ शीलवंत, सत्यनू करुणवेदियू आद ज्येष्ठ पांडवनन्नु अभिषेकिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -752,6 +787,11 @@ How can he (therefore) become king now?
 Then Bhishma, the son of Santanu, of rigid vows and devoted to truth, having formerly relinquished the sovereignty would never accept it now. We shall, therefore, now install (on the throne) with proper ceremonies the eldest of the Pandavas endued with youth, accomplished in battle, versed in the Vedas, and truthful and kind. Worshipping Bhishma, the son of Santanu and Dhritarashtra conversant with the rules of morality, he will certainly maintain the former and the latter with his children in every kind of enjoyment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ धर्मविदने शांतनव भीष्म, पुत्ररिंदॊडगूडिद धृतराष्ट्र इवरन्नु पूजिसि विविध भोगगळिगॆ एर्पाडुमाडिकॊडुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि भीष्मं शांतनवं धृतराष्ट्रं च धर्मवित्।  
@@ -775,6 +815,11 @@ Then Bhishma, the son of Santanu, of rigid vows and devoted to truth, having for
 <details><summary>Ganguli</summary>
 
 "The wretched Duryodhana, hearing these words of the parting partisans of Yudhishthira, became very much distressed. Deeply afflicted, the wicked prince could not put up with those speeches. Inflamed with jealousy, he went unto Dhritarashtra, and finding him alone he saluted him with reverence and distressed at (the sight of) the partiality of the citizens for Yudhishthira, he addressed the monarch and said, 'O father, I have heard the parting citizens utter words of ill omen. Passing thee by, and Bhishma too, they desire the son of Pandu to be their king. Bhishma will sanction this, for he will not rule the kingdom. It seems, therefore, that the citizens are endeavouring to inflict a great injury on us. Pandu obtained of old the ancestral kingdom by virtue of his own accomplishments, but thou, from blindness, didst not obtain the kingdom, though fully qualified to have it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्मति दुर्योधननु युधिष्ठिरन अनुरक्तरु मातनाडिकॊळ्ळुत्तिद्द ई वाक्यगळन्नु केळि परितपिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -803,6 +848,11 @@ Then Bhishma, the son of Santanu, of rigid vows and devoted to truth, having for
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ दुष्टात्मनु अवर ई मातुगळिंद बॆंदु, अवन्नु क्षमिसलागदे, ईर्षॆयिंद संतप्तनागि धृतराष्ट्रनल्लिगॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तप्यमानो दुष्टात्मा तेषां वाचो न चक्षमे।  
@@ -826,6 +876,11 @@ Then Bhishma, the son of Santanu, of rigid vows and devoted to truth, having for
 <details><summary>Ganguli</summary>
 
 If Pandu's son now obtaineth the kingdom as his inheritance from Pandu, his son will obtain it after him and that son's son also, and so on will it descend in Pandu's line.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु ऒब्बने इद्दुदन्नु नोडि तन्न तंदॆगॆ नमस्करिसि, पौरर बयकॆगळिंद संतप्तनागि, ई मातुगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -864,6 +919,11 @@ If Pandu's son now obtaineth the kingdom as his inheritance from Pandu, his son 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“तंदे! पौरर तॊदलिकॆय अशुभ मातुगळन्नु केळिद्देनॆ. निन्नन्नु मत्तु भीष्मनन्नु अनादरिसि अवरु पांडवनन्नु तम्म राजनन्नागि बयसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुता मे जल्पतां तात पौराणामशिवा गिरः।  
@@ -894,6 +954,11 @@ _दुर्योधन बोला—_ ‘पिताजी! मैंन�
 <details><summary>Ganguli</summary>
 
 In that case, O king of the world, ourselves with our children, excluded from the royal line, shall certainly be disregarded by all men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राज्यवन्नु बयसद भीष्मनेनो इदक्कॆ ऒप्पिकॊळ्ळबहुदु. आदरॆ नम्म मेलॆ पुरद जनरु अति दॊड्ड पीडॆयन्नु तरलु बयसुत्तिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -927,6 +992,11 @@ In that case, O king of the world, ourselves with our children, excluded from th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ पांडुवु तन्न गुणगळ कारणगळिंद तन्न तंदॆयिंद राज्यवन्नु पडॆदनु. राज्यवु निनगॆ प्राप्तियागुत्तिद्दरू निन्न अवगुणद कारणदिंद अदु निनगॆ दॊरॆयलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितृतः प्राप्तवान् राज्यं पाण्डुरात्मगुणैः पुरा।  
@@ -957,6 +1027,11 @@ In that case, O king of the world, ourselves with our children, excluded from th
 Therefore, O monarch, adopt such counsels that we may not suffer perpetual distress, becoming dependent on others for our food.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग पांडुविन दायाद्यवु पांडवनिगॆ दॊरॆतरॆ अदु मुंदॆ अवन मगनिगॆ, मत्तॆ अवन मगनिगॆ दॊरॆयुवुदु निर्दिष्ट.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एष पाण्डोर्दायाद्यं यदि प्राप्नोति पाण्डवः।  
@@ -982,6 +1057,11 @@ Therefore, O monarch, adopt such counsels that we may not suffer perpetual distr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जगतीपते! नावादरू नम्म मक्कळॊंदिगॆ राजवंशवन्नु कळॆदुकॊंडु लोकदल्लि यारिगू तिळियदवरंतॆ आगिबिडुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वयं राजवंशेन हीनाः सह सुतैरपि।  
@@ -1005,6 +1085,11 @@ Therefore, O monarch, adopt such counsels that we may not suffer perpetual distr
 <details><summary>Ganguli</summary>
 
 O king, if thou hadst obtained the sovereignty before, we would certainly have succeeded to it, however much the people might be unfavourable to us.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नावु ई रीति पर पिंडद उपजीवनवॆंब सतत नरकक्कॆ होगुव मुन्न इदक्कॆ एनन्नादरू शीघ्रवागि क्रमतॆगॆदुको.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1032,6 +1117,11 @@ O king, if thou hadst obtained the sovereignty before, we would certainly have s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! हिंदॆ नीने राज्यदल्लि स्थिरवागि अभिषिक्तनागिद्दरॆ, जनरिगॆ इष्टविल्लदिद्दरू निश्चयवागि नावे राज्यवन्नु पडॆयुत्तिद्दॆवु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि त्वं हि पुरा राजन्निदं राज्यमवाप्तवान्।  
@@ -1041,6 +1131,11 @@ O king, if thou hadst obtained the sovereignty before, we would certainly have s
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! यदि पहले ही आपने यह राज्य पा लिया होता तो आज हम अवश्य ही इसे प्राप्त कर लेते; फिर तो लोगोंका कोई वश नहीं चलता॥३८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि जतुगृहदाह पर्वदल्लि दुर्योधनेर्ष्यायां नूराइप्पत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

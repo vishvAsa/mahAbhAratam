@@ -40,6 +40,13 @@ title_full = "112 माद्रीके साथ पाण्डुका �
 "Vaisampayana continued, 'Some time after, Bhishma the intelligent son of Santanu set his heart upon getting Pandu married to a second wife.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर देवव्रत भीष्मनु मद्रर राजधानिगॆ होगि अल्लिंद मूरू लोकगळल्लि विश्रुत, रूपदल्लि भुवियल्लिये असदृशळॆंदु सर्वराजरुगळल्लि विख्यात, मद्रपतिय मगळु माद्रियन्नु पांडुविगोस्कर बहळष्टु धनवन्नित्तु खरीदिसि तंदु महात्म पांडुविनॊडनॆ अवळ विवाहवन्नु नॆरवेरिसिदनु.
+
+सिंहोरस्क, गजस्कंध, ऋषभाक्ष मनस्वि नरव्याघ्र पांडुवन्नु नोडि भूमिय नररॆल्लरू विस्मितरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शान्तनवो भीष्मो राज्ञः पाण्डोर्यशस्विनः।  
@@ -621,6 +628,11 @@ And after thirty days had elapsed, the Kuru king, O monarch, started from his ca
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विवाहित पांडुवु बलोत्साह समन्वितनागि इडी भूमियन्ने गॆल्लुव उद्देशदिंद अनेक शत्रुगळन्नु ऎदुरिसि होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजा देवगर्भाभो विजिगीषुर्वसुंधराम्।  
@@ -640,6 +652,11 @@ And after thirty days had elapsed, the Kuru king, O monarch, started from his ca
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलु दशार्णर बळि होद आ कौरवर यशस्सन्नु वृद्धिसुव नरसिंह पांडुवु अवरन्नु समरदल्लि जयिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -675,6 +692,13 @@ And after thirty days had elapsed, the Kuru king, O monarch, started from his ca
 He next turned his army composed of innumerable elephants, cavalry, infantry, and charioteers, with standards of various colours against Dhirga--the ruler of the kingdom of Maghadha who was proud of his strength, and offended against numerous monarchs. And attacking him in his capital, Pandu slew him there, and took everything in his treasury and also vehicles and draught animals without number.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर पांडुवु नाना विधद ध्वजगळन्नू, हस्ति, अश्वरथगळन्नू, कालाळुगळ गणसंकुलगळन्नू कूडिद सेनॆयन्नु तॆगॆदुकॊंडु हॊरटनु.
+
+सर्व वीरर, सर्व राजर वैरि मगधराष्ट्रद दुष्ट राज दार्वनन्नु राजगृहदल्लि संहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सेनामुपादाय पाण्डुर्नानाविधध्वजाम् ।  
@@ -702,6 +726,11 @@ He next turned his army composed of innumerable elephants, cavalry, infantry, an
 He then marched into Mithila and subjugated the Videhas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिय कोश, वाहनगळु, मत्तु सेनॆगळन्नु तॆगॆदुकॊंडु पांडुवु मिथिलॆगॆ होगि अल्लि विदेहरन्नु समरदल्लि जयिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कोशं समादाय वाहनानि च भूरिशः।  
@@ -727,6 +756,11 @@ He then marched into Mithila and subjugated the Videhas.
 And then, O bull among men, Pandu led his army against Kasi, Sumbha, and Pundra, and by the strength and prowess of his arms spread the fame of the Kurus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति कुरुगळ यशस्सन्नु तन्न बाहुबलवीर्यदिंद आ भरतर्षभ पांडुवु काशि, सुह्म मत्तु पुंड्ररल्लि पसरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा काशिषु सुह्मेषु पुण्ड्रेषु च नरर्षभ।  
@@ -750,6 +784,11 @@ And then, O bull among men, Pandu led his army against Kasi, Sumbha, and Pundra,
 <details><summary>Ganguli</summary>
 
 And Pandu, that oppressor of foes, like unto a mighty fire whose far-reaching flames were represented by his arrows and splendour by his weapons, began to consume all kings that came in contact with him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ पावक सदृश अरिंदम पांडुविन महाज्वालॆयंतॆ उरियुत्तिरुव शर मत्तु अस्त्रगळिगॆ सिलुकिद नराधिपरॆल्लरू सुट्टु भस्मवादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -783,6 +822,11 @@ And Pandu, that oppressor of foes, like unto a mighty fire whose far-reaching fl
 These with their forces, vanquished by Pandu at the head of his army, were made the vassals of the Kurus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ नृपरु पांडु मत्तु अवन सेनॆयिंद विध्वंसगॊंडु अबलरागि वशपडिसल्पट्टु कप्प काणिकॆगळन्नु कॊडुवंतादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते ससेनाः ससेनेन विध्वंसितबला तपाः।  
@@ -814,6 +858,11 @@ These with their forces, vanquished by Pandu at the head of his army, were made 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिंद जयिसल्पट्ट इडी पृथ्विय सर्व पार्थिवरू देवतॆगळल्लि पुरंदरनु हेगो हागॆ अवनॊब्बने शूरनॆंदु मन्निसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन ते निर्जिताः सर्वे पृथिव्यां सर्वपार्थिवाः।  
@@ -837,6 +886,11 @@ These with their forces, vanquished by Pandu at the head of his army, were made 
 <details><summary>Ganguli</summary>
 
 And all kings of the world, thus vanquished by him, regarded him as the one single hero on earth even as the celestials regard Indra in heaven. And the kings of earth with joined palms bowed to him and waited on him with presents of various kinds of gems and wealth, precious stones and pearls and corals, and much gold and silver, and first-class kine and handsome horses and fine cars and elephants, and asses and camels and buffaloes, and goats and sheep, and blankets and beautiful hides, and cloths woven out of furs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्व वसुधाधिपरू अंजली बद्धरागि अवनन्नु नमस्करिसलु धन, विविध रत्नगळु, मणि, मुक्ता प्रवाल, सुवर्ण, रजत, गोरत्न, अन्य रत्नगळु, रथ रत्नगळु, कुंजरगळु, कत्तॆगळु, ऎम्मॆगळु, कुदुरॆगळु, मत्तु इन्नू अनेक प्राणिगळु इवॆल्लवन्नू तॆगॆदुकॊंडु नागपुराधिप राजनल्लिगॆ बंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -904,6 +958,11 @@ And the king of Hastinapura accepting those offerings retraced his steps towards
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इवॆल्लवुगळन्नु तॆगॆदुकॊंडु तन्न सेनॆयन्नॊडगूडि तन्न राष्ट्रक्कॆ हर्षवन्नीयुत्ता तन्न पुर गजसाह्वयवन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदादाय ययौ पाण्डुः पुनर्मुदितवाहनः।  
@@ -933,6 +992,11 @@ And the king of Hastinapura accepting those offerings retraced his steps towards
 <details><summary>Ganguli</summary>
 
 And the citizens and others filled with joy, and kings and ministers, all began to say, 'O, the fame of the achievements of Santanu, that tiger among kings, and of the wise Bharata, which were about to die, hath been revived by Pandu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कळॆदुहोगिद्द राजसिंह शंतनु मत्तु धीमंत भरतन विजय दुंदुभियन्नु पांडुवु पुनः केळिबरुवंतॆ माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -966,6 +1030,11 @@ And the citizens and others filled with joy, and kings and ministers, all began 
 They who robbed before the Kurus of both territory and wealth have been subjugated by Pandu--the tiger of Hastinapura--and made to pay tribute.' And all the citizens with Bhishma at their head went out to receive the victorious king. They had not proceeded far when they saw the attendants of the king laden with much wealth, and the train of various conveyances laden with all kinds of wealth, and of elephants, horses, cars, kine, camels and other animals, was so long that they saw not its end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ कुरु राष्ट्रगळन्नु मत्तु कुरु संपत्तन्नु तॆगॆदुकॊंडिद्दवरॆल्लरन्नू नागपुरसिंह पांडुवु करवन्नु कॊडुववरंतॆ माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये पुरा कुरुराष्ट्राणि जह्रुः कुरुधनानि च।  
@@ -985,6 +1054,11 @@ They who robbed before the Kurus of both territory and wealth have been subjugat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि सेरिद्द राजरु मत्तु राज अमात्यरु, प्रतीतमनस हृष्ट नगर मत्तु ग्रामीण जनरु ऎल्लरू सेरि इदे रीतिय मातुगळन्नाडुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1018,6 +1092,11 @@ They who robbed before the Kurus of both territory and wealth have been subjugat
 <details><summary>Ganguli</summary>
 
 Then Pandu, beholding Bhishma, who was a father to him, worshipped his feet and saluted the citizens and others as each deserved. And Bhishma, too, embracing Pandu as his son who had returned victorious after grinding many hostile kingdoms, wept tears of joy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हिंदिरुगिदाग भीष्मन मुंदाळत्वदल्लि ऎल्लरू अवनन्नु भॆट्टियागलु हॊर बंदरु. नागपुरद्वारगळु इन्नू स्वल्पदूरदल्लिदॆ ऎन्नुत्तिरुवंतॆये अल्लि सेरिद्द जनरु हर्षितरागि महा सागरदंतॆ रत्नगळन्नु नाना वाहनगळल्लिरिसिकॊंडु अत्युत्तम आनॆ, कुदुरॆगळु, रथरत्नगळु, हसुगळु, ऒंटॆगळु, मत्तु कुरिगळन्नू करॆदुकॊंडु बरुत्तिरुव नाना प्रदेशगळ जनरन्नु नोडि हर्षितरादरु. भीष्मनॊंदिगॆ बंदिद्द कौरवरु अंत्यवे काणदंथह ई असाध्य पडॆयन्नु नोडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1064,6 +1143,11 @@ Then Pandu, beholding Bhishma, who was a father to him, worshipped his feet and 
 And Pandu, instilling joy into the hearts of his people with a flourish of trumpets and conchs and kettle-drums, entered his capital.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु तंदॆय पादगळिगॆ नमस्करिसि कौसल्यॆय संतोषवन्नु हॆच्चिसिदनु. पौरजनरन्नू कूड यथार्हवागि मन्निसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽभिवाद्य पितुः पादौ कौसल्यानन्दवर्धनः।  
@@ -1086,6 +1170,11 @@ And Pandu, instilling joy into the hearts of his people with a flourish of trump
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+परराष्ट्रगळन्नु सोलिसि कृतार्थनागि हिंदिरुगिद पुत्रनन्नु पडॆद भीष्मनादरू हर्षदिंद कण्णीरु सुरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रमृद्य परराष्ट्राणि कृतार्थं पुनरागतम्।  
@@ -1106,6 +1195,11 @@ And Pandu, instilling joy into the hearts of his people with a flourish of trump
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नूरारु तूर्य भेरिगळ महानाददॊंदिगॆ सर्व पौररन्नू संतोषगॊळिसुत्ता अवनु गजसाह्वयवन्नु प्रवेशिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तूर्यशतशङ्खानां भेरीणां च महास्वनैः।  
@@ -1115,6 +1209,11 @@ And Pandu, instilling joy into the hearts of his people with a flourish of trump
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सैकड़ों शंख, तुरही एवं नगारोंकी तुमुल ध्वनिसे समस्त पुरवासियोंको आनन्दित करते हुए पाण्डुने हस्तिनापुरमें प्रवेश किया॥४५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि पांडुदिग्विजय ऎन्नुव नूराऐदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

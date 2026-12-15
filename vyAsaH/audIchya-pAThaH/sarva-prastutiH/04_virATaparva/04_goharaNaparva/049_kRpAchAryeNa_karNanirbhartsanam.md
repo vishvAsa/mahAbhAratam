@@ -14,6 +14,11 @@ title_full = "049 कृपाचार्यका कर्णको फटक
 
 कृपाचार्यका कर्णको फटकारते हुए युद्धके विषयमें अपना विचार बताना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृपनु कर्णन पौरुषवन्नु निंदिसि, अर्जुनन पराक्रमवन्नु हॊगळुत्ता, तावॆल्ल षड्रथरू ऒट्टादरॆ मात्र अर्जुननॊंदिगॆ होराडबल्लॆवु ऎंदु हेळिदुदु (1-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "049 कृपाचार्यका कर्णको फटक
 <details><summary>Ganguli</summary>
 
 "Kripa said, 'O Radheya, thy crooked heart always inclineth to war. Thou knowest not the true nature of things; nor dost thou take into account their after-consequences.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृपनु हेळिदनु: “कर्ण! निन्न क्रूरतर मनस्सु यावागलू युद्धदल्लि आसक्तवागिरुत्तदॆ. विषयगळ स्वरूप निनगॆ तिळियदु. अवुगळ परिणामवू निनगॆ काणुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _तदनन्तर कृपाचार्यने कहा—_ राध
 There are various kinds of expedients inferrable from the scriptures. Of these, a battle hath been regarded by those acquainted with the past, as the most sinful. It is only when time and place are favourable that military operations can lead to success.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शास्त्रगळ आधारदिंद चिंतितवाद नीतिगळु बहळष्टुंटु. अवुगळल्लि युद्धवु पापपूरितवादुदॆंदु हिंदिनदन्नु बल्लवरु भाविसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माया हि बहवः सन्ति शास्त्रमाश्रित्य चिन्तिताः।  
@@ -100,6 +115,11 @@ There are various kinds of expedients inferrable from the scriptures. Of these, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देशकालगळु कूडिबंदाग मात्र युद्धवु विजयवन्नु तरुत्तदॆ. कॆट्ट कालगळल्लि अदु फलवन्नु कॊडुवुदिल्ल. तक्क देशकालगळल्लि तोरुव पराक्रमवु कल्याणवन्नुंटुमाडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देशकालेन संयुक्तं युद्धं विजयदं भवेत्।  
@@ -129,6 +149,11 @@ There are various kinds of expedients inferrable from the scriptures. Of these, 
 <details><summary>Ganguli</summary>
 
 In the present instance, however, the time being unfavourable, no good results will be deprived. A display of prowess in proper time and place becometh beneficial. It is by the favourableness or otherwise (of time and place) that the opportuneness of an act is determined. Learned men can never act according to the ideas of a car-maker.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देशकालगळ अनुकूलक्कॆ तक्कंतॆ कार्यगळ सफलतॆयन्नु योचिसिकॊळ्ळबेकु. रथ तयारिसुववन अभिप्रायदंतॆ पंडितरु आदरॆ युद्ध योग्यतॆयन्नु निर्धरिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -166,6 +191,11 @@ In the present instance, however, the time being unfavourable, no good results w
 <details><summary>Ganguli</summary>
 
 Considering all this, an encounter with Partha is not advisible for us. Alone he saved the Kurus (from the Gandharvas), and alone he satiated Agni.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नॆल्ल आलोचिसिदरॆ पार्थनॊडनॆ युद्धमाडुवुदु नमगॆ उचितवल्ल. अवनु ऒंटियागिये कौरवरन्नु गंधर्वरिंद रक्षिसिदवनु. ऒंटियागिये अग्नियन्नु तृप्तिगॊळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -208,6 +238,11 @@ Considering all this, an encounter with Partha is not advisible for us. Alone he
 <details><summary>Ganguli</summary>
 
 Alone he led the life of a Brahmacharin for five years (on the breast of Himavat). Taking up Subhadra on his car, alone he challenged Krishna to single combat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु ऒंटियागि ऐदु वर्ष ब्रह्मचर्यवन्नाचरिसिदनु. सुभद्रॆयन्नु रथदल्लि कुळ्ळिरिसिकॊंडु ऒंटियागिये कृष्णनन्नु द्वंद्वयुद्धक्कॆ करॆदनु. ई वनदल्लिये अपहृतळाद कृष्णॆयन्नु गॆद्दुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -262,6 +297,13 @@ Alone he fought with Rudra who stood before him as a forester. It was in this ve
 Alone vanquishing all foes he hath spread the fame of the Kurus. Alone that chastiser of foes vanquished in battle Chitrasena, the king of the Gandharvas and in a moment his invincible troops also.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंटियागि ऐदु वर्ष इंद्रनिंद अस्त्रगळन्नु कलितनु. ऒंटियागिये शत्रुगळन्नु गॆद्दु कुरुगळिगॆ यशवन्नुंटुमाडिदनु.
+
+आ शत्रुविनाशकनु गंधर्वराज चित्रसेननन्नू अवन अजेय सैन्यवन्नू युद्धदल्लि ऒंटियागिये बेग सोलिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकश्च पञ्च वर्षाणि शक्रादस्त्राण्यशिक्षत।  
@@ -297,6 +339,11 @@ Alone vanquishing all foes he hath spread the fame of the Kurus. Alone that chas
 Alone he overthrew in battle the fierce Nivatakavachas and the Kalakhanchas, that were both incapable of being slain by the gods themselves.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये देवतॆगळू कॊल्ललागदिद्द निवातकवच मत्तु कालखंजरॆंब राक्षसरन्नू अवनॊब्बने युद्धदल्लि उरुळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा निवातकवचाः कालखञ्जाश्च दानवाः।  
@@ -320,6 +367,11 @@ Alone he overthrew in battle the fierce Nivatakavachas and the Kalakhanchas, tha
 <details><summary>Ganguli</summary>
 
 What, however, O Kama, hath been achieved by thee single-handed like any of the sons of Pandu, each of whom had alone subjugated many lords of earth?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्ण! आ पांडवरल्लि ऒब्बॊब्बरे अनेक राजरन्नु वशपडिसिकॊंडंतॆ नीनु ऒंटियागि हिंदॆ एनन्नादरू माडिरुवॆयेनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -347,6 +399,11 @@ What, however, O Kama, hath been achieved by thee single-handed like any of the 
 Even Indra himself is unfit to encounter Partha in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनू पार्थनॊडनॆ युद्धमाडलार. अवनॊडनॆ युद्धमाडबयसुववनिगॆ यावुदादरू औषध माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रोऽपि हि न पार्थेन संयुगे योद्‌धुमर्हति।  
@@ -370,6 +427,11 @@ Even Indra himself is unfit to encounter Partha in battle.
 <details><summary>Ganguli</summary>
 
 He, therefore, that desireth to fight with Arjuna should take a sedative. As to thyself, thou desirest to take out the fangs of an angry snake of virulent poison by stretching forth thy right hand and extending thy forefinger. Or, wandering alone in the forest thou desirest to ride an infuriate elephant and go to a boar without a hook in hand. Or, rubbed over with clarified butter and dressed in silken robes, thou desirest to pass through the midst of a blazing fire fed with fat and tallow and clarified butter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु विचारमाडदे बलगैयन्नॆत्ति तोरुबॆरळन्नु चाचि रोषगॊंडिरुव विषसर्पद हल्लन्नु कीळबयसुत्तिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -397,6 +459,11 @@ He, therefore, that desireth to fight with Arjuna should take a sedative. As to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा ऒब्बने अरण्यदल्लि अलॆयुत्त अंकुशविल्लदॆ मदगजवन्नु हत्ति नगरक्कॆ होगबयसुत्तिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा कुञ्जरं मत्तमेक एव चरन् वने।  
@@ -420,6 +487,11 @@ He, therefore, that desireth to fight with Arjuna should take a sedative. As to 
 <details><summary>Ganguli</summary>
 
 Who is there that would, binding his own hands and feet and tying a huge stone unto his neck, cross the ocean swimming with his bare arms?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा तुप्प, कॊब्बु, मज्जॆगळ आहुतियिंद प्रज्वलिसुत्तिरुव अग्नियन्नु तुप्पदल्लि तॊय्द वस्त्र तॊट्टुकॊंडु दाटिहोगबयसुत्तिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -458,6 +530,11 @@ Who is there that would, binding his own hands and feet and tying a huge stone u
 What manliness is there in such an act?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्नन्नु हग्गदिंद बिगिदुकॊंडु कॊरळिनल्लि दॊड्ड कल्लॊंदन्नु कट्टिकॊंडु तोळुगळिंद ईजि समुद्रवन्नु दाटुववनारु? इदु ऎंथ पौरुष?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मानं कः समुद्बद्‌ध्य कण्ठे बद्ध्वा महाशिलाम्।  
@@ -494,6 +571,11 @@ What manliness is there in such an act?
 O Kama, he is a fool that would, without, skill in weapons and without strength, desire to fight with Partha who is so mighty and skilled in weapons? Dishonestly deceived by us and liberated from thirteen years' exile, will not the illustrious hero annihilate us? Having ignorantly come to a place where Partha lay concealed like fire hidden in a well, we have, indeed, exposed to a great danger. But irresistible though he be in battle, we should fight against him. Let, therefore, our troops, clad in mail, stand here arrayed in ranks and ready to strike.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्ण! कृतास्त्रनू बलशालियू आद अंतह पार्थनॊडनॆ युद्धमाडबयसुव अस्त्र परिणितियिल्लदवनू दुर्बलनू आदवनु दुर्मति.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकृतास्त्रः कृतास्त्रं वै बलवन्तं सुदुर्बलः।  
@@ -515,6 +597,13 @@ O Kama, he is a fool that would, without, skill in weapons and without strength,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नम्मिंद हदिमूरु वर्षकाल वंचितरागि ईग पाशदिंद बिडुगडॆगॊंडिरुव ई सिंहवु नम्मल्लि यारन्नू उळिसुवुदिल्ल.
+
+बावियल्लि अडगिरुव बॆंकियंतॆ एकांतदल्लि इद्दंत पार्थनन्नु अज्ञानदिंद ऎदुरिसि नावु महाभयक्कॊळगादॆवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -543,6 +632,11 @@ O Kama, he is a fool that would, without, skill in weapons and without strength,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धोन्मत्तनागि बंदिरुव पार्थनॊडनॆ नावु होराडोण. सैन्य सन्नद्धवागि निल्ललि. योधरु व्यूहगॊळ्ळलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सह युध्यामहे पार्थमागतं युद्धदुर्मदम्।  
@@ -568,6 +662,13 @@ O Kama, he is a fool that would, without, skill in weapons and without strength,
 <details><summary>Ganguli</summary>
 
 Let Drona and Duryodhana and Bhishma and thyself and Drona's son and ourselves, all fight with the son of Pritha. Do not O Kama, act so rashly as to fight alone. If we six car-warriors be united, we can then be a match for and fight with that son of Pritha who is resolved to fight and who is as fierce as the wielder of the thunderbolt.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोण, दुर्योधन, भीष्म, नीनु, अश्वत्थाम - नावॆल्लरू पार्थनॊडनॆ युद्धमाडोण कर्ण. नीनॊब्बने साहसमाडबेड.
+
+षड्रथराद नावु ऒट्टागि निंतरॆ वज्रपाणियंतॆ सिद्धवागि युद्धक्कॆ निश्चयिसिरुव पार्थनॊडनॆ होराडबल्लॆवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -610,6 +711,11 @@ Let Drona and Duryodhana and Bhishma and thyself and Drona's son and ourselves, 
 Aided by our troops arrayed in ranks, ourselves--great bowmen--standing carefully will fight with Arjuna even as the Danavas encounter Vasava in battle.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यूहगॊंडु निंत सैन्यदॊडगूडिद श्रेष्ठ धनुर्धरराद नावु ऎच्चरिकॆयिंद रणदल्लि दानवरु इंद्रनॊडनॆ युद्धमाडुवंतॆ अर्जुननॊडनॆ युद्धमाडोण.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यूढानीकानि सैन्यानि यत्ताः परमधन्विनः।  
@@ -619,6 +725,11 @@ Aided by our troops arrayed in ranks, ourselves--great bowmen--standing carefull
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सेनाओंकी व्यूहरचना हो जाय और हम सभी श्रेष्ठ धनुर्धर सावधान रहें, तो जैसे दानव इन्द्रसे भिड़ते हैं, उसी प्रकार हम युद्धमें अर्जुनका सामना कर सकते हैं॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि उत्तरगोग्रहदल्लि कृपवाक्यदल्लि नल्वत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

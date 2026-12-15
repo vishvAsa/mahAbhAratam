@@ -14,6 +14,11 @@ title_full = "062 वसुदेव आदि यादवोंका अभ�
 
 वसुदेव आदि यादवोंका अभिमन्युके निमित्त श्राद्ध करना तथा व्यासजीका उत्तरा और अर्जुनको समझाकर युधिष्ठिरको अश्वमेधयज्ञ करनेकी आज्ञा देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वसुदेव-कृष्णादिगळु अभिमन्युविन श्राद्धवन्नु नडॆसिदुदु (1-7). पतिशोकदिंद आर्तळागि ऊटवन्ने माडदिद्द उत्तरॆय गर्भवु क्षीणिसुत्तिरुवुदन्नु अरित व्यासनु कुंति-उत्तरॆ मत्तु पांडवरन्नु संतैसिदुदु (8-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "062 वसुदेव आदि यादवोंका अभ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “धर्मात्म शूरात्मज वसुदेवनु मग कृष्णन ई मातन्नु केळि शोकवन्नु तॊरॆदु अभिमन्युविगॆ अनुत्तम श्राद्धवन्नित्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -66,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'Having heard these words of his son Vasudeva, that descendant of Sura, of righteous soul, casting off his grief, made excellent obsequial offerings (unto Abhimanyu). Vasudeva also performed those rites for the ascension (to Heaven) of his high-souled nephew, that hero who was ever the darling of his sire (Vasudeva). He duly fed six millions of Brahmanas, endued with great energy, with edibles possessed of every recommendation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये वासुदेव कृष्णनू कूड तंगिय मगनाद मत्तु अवन तंदॆगॆ प्रियनागिद्द महात्म अभिमन्युविन और्ध्वदैहिक क्रियॆगळन्नु माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव वासुदेवश्च स्वस्रीयस्य महात्मनः।  
@@ -85,6 +100,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महाभुजनु अरवत्तु लक्ष ब्राह्मणरिगॆ सर्वगुणान्वित भोजनवन्नु विधिवत्तागि भोजनमाडिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -109,6 +129,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Presenting many clothes unto them, Krishna gratified the thirst for wealth of those Brahmanas. Wonderful were the heaps of gold, the number of kine and of beds and clothes, that were then given away.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महाबाहुवु ब्राह्मणरिगॆ वस्त्रगळन्नु हॊद्दिसि मुंदॆ ऎंदू अवरिगॆ धनद बयकॆये उंटागदंतॆ माडिदनु. कृष्णन आ कार्यवु रोमांचनकारियागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -136,6 +161,11 @@ Presenting many clothes unto them, Krishna gratified the thirst for wealth of th
 The Brahmanas loudly declared--'Let (Krishna's wealth) increase.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुवर्ण, गोवुगळु, शयन-वस्त्रगळन्नु नीडुत्तिद्दाग विप्ररु “हॆच्चागलि!” ऎंदु आशीर्वदिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुवर्णं चैव गाश्चैव शयनाच्छादनानि च।  
@@ -159,6 +189,11 @@ The Brahmanas loudly declared--'Let (Krishna's wealth) increase.'
 <details><summary>Ganguli</summary>
 
 Then Vasudeva of Dasarha's race, and Valadeva, and Satyaki, and Satyaka, each performed the obsequial rites of Abhimanyu. Exceedingly afflicted with grief, they failed to attain comfort. The same was the case with the sons of Pandu in the city called after the elephant.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर दाशार्ह वासुदेव, बलदेव, सात्यकि मत्तु सत्यकरू कूड अभिमन्युविन श्राद्धवन्नु नॆरवेरिसिदरु. अतीव दुःखसंतप्तराद अवरिगॆ शांतिये इल्लदागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -193,6 +228,11 @@ Then Vasudeva of Dasarha's race, and Valadeva, and Satyaki, and Satyaka, each pe
 Deprived of Abhimanyu, they failed to obtain peace of mind. The daughter of Virata, O monarch, for many days, totally abstained from all food, exceedingly afflicted by grief on account of the death of her husband. At this all her relatives became plunged into excess of grief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये हस्तिनापुर नगरदल्लि कूड वीर पांडवरु अभिमन्युवु इल्लदे शांतियन्नु पडॆयलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतीव दुःखसंतप्ता न शमं चोपलेभिरे।  
@@ -224,6 +264,11 @@ Deprived of Abhimanyu, they failed to obtain peace of mind. The daughter of Vira
 <details><summary>Ganguli</summary>
 
 They all feared that the embryo in her womb might be destroyed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! पतिशोकदिंद आर्तळागिद्द विराटन मगळु उत्तरॆयु अनेक दिवसगळु ऊटवन्ने माडलिल्ल. अदॊंदु महा करुणाजनक विषयवागित्तु. हागॆये अवळ गर्भदल्लिद्द भ्रूणवू दिन-दिनक्कॆ क्षीणिसतॊडगितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -262,6 +307,11 @@ They all feared that the embryo in her womb might be destroyed.
 Then Vyasa, ascertaining the state of things by his spiritual vision, came there. The highly intelligent Rishi, endued with great energy, arrived (at the palace), addressed Pritha of large eyes, as also Uttara herself, saying,--'Let this grief be abandoned.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न दिव्यदृष्टियिंद इदन्नु तिळिद धीमंत महातेजस्वी व्यासनु आगमिसि कुंति मत्तु पृथुललोचनॆ उत्तरॆगॆ शोकवन्नु परित्यजिसुवंतॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आजगाम ततो व्यासो ज्ञात्वा दिव्येन चक्षुषा।  
@@ -289,6 +339,11 @@ Then Vyasa, ascertaining the state of things by his spiritual vision, came there
 O famous lady, a son endued with mighty energy will be born to thee, through the puissance of Vasudeva and at my word. That son will rule the Earth after the Pandavas (have departed from it).'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“यशस्विनी! निन्नल्लि महातेजस्वियाद मगनु हुट्टुत्तानॆ. वासुदेवन प्रभावदिंद मत्तु नन्न आशीर्वाददिंद इवनु पांडवर नंतर मेदिनियन्नु पालिसुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभावाद् वासुदेवस्य मम व्याहरणादपि।  
@@ -312,6 +367,11 @@ O famous lady, a son endued with mighty energy will be born to thee, through the
 <details><summary>Ganguli</summary>
 
 Beholding Dhananjaya, he said unto him, in the hearing of king Yudhishthira the just, and gladdening him with his words, 'O Bharata.--'The grandson, O highly blessed one, will become a high-souled prince.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! व्यासनु धर्मराजन समक्षमदल्लि धनंजयनन्नु नोडि अवनिगॆ संतोषवन्नुंटुमाडुवंथह मातुगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -341,6 +401,13 @@ Beholding Dhananjaya, he said unto him, in the hearing of king Yudhishthira the 
 He will righteously rule the whole Earth to the verge of the sea.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“महाबाहो! निनगॆ महामनस्वियाद मॊम्मगनु जनिसुत्तानॆ. अवनु सागरपर्यंत ई पृथ्वियन्नु पालिसुत्तानॆ.
+
+अरिकर्शन! कुरुश्रेष्ठ! आदुदरिंद शोकवन्नु त्यजिसु. इदु सत्यवागुत्तदॆ ऎन्नुवुदर कुरितु विचारिसबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौत्रस्तव महाभागो जनिष्यति महामनाः।  
@@ -368,6 +435,11 @@ He will righteously rule the whole Earth to the verge of the sea.
 Therefore, O foremost one of Kuru's race, cast off this grief, O mower of foes. Do not doubt this. This will truly happen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! वृष्णिवीर कृष्णनु हिंदॆ एनॆल्ल हेळिद्दनो अवॆल्लवू हागॆये आगुत्तदॆ. अदरल्लि विचारमाडुवंथद्देनू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्चापि वृष्णिवीरेण कृष्णेन कुरुनन्दन।  
@@ -391,6 +463,11 @@ Therefore, O foremost one of Kuru's race, cast off this grief, O mower of foes. 
 <details><summary>Ganguli</summary>
 
 That which was uttered by the Vrishni hero on a former occasion, will, without doubt, happen. Do not think otherwise. As regards Abhimanyu, he has gone to the regions of the deities, conquered by him with his own acts. That hero should not be grieved for by thee or, indeed, by the other Kurus.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! तावे गॆद्द विबुधर अक्षय लोकगळिगॆ अभिमन्यु मत्तु अन्य कुरुगळु होगिद्दारॆ. आदुदरिंद नीनु अवर कुरितु शोकिसबारदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -418,6 +495,11 @@ That which was uttered by the Vrishni hero on a former occasion, will, without d
 Thus addressed by his grandsire, Dhananjaya of righteous soul, O king, cast off his grief and even became cheerful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! हीगॆ पितामहनु मातनाडलु धर्मात्म धनंजयनु शोकवन्नु तॊरॆदु हृष्टरूपनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं पितामहेनोक्तो धर्मात्मा स धनंजयः।  
@@ -437,6 +519,11 @@ Thus addressed by his grandsire, Dhananjaya of righteous soul, O king, cast off 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मज्ञ! महामते! गर्भदल्लिद्द निन्न तंदॆयू कूड यथाकालदल्लि शुक्लपक्षद चंद्रनंतॆ बॆळॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -461,6 +548,11 @@ Thus addressed by his grandsire, Dhananjaya of righteous soul, O king, cast off 
 <details><summary>Ganguli</summary>
 
 Thy sire, O prince, that art conversant with all duties, began to grow in that womb, O thou of great intelligence, like the Moon in the lighted fortnight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग व्यासनु नृप धर्मात्मजनिगॆ अश्वमेधद कुरितु प्रोत्साहिसि अल्लिये अंतर्धाननादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -488,6 +580,11 @@ Thy sire, O prince, that art conversant with all duties, began to grow in that w
 Then Vyasa urged the royal son of Dharma for performing the horse-sacrifice. Having said so, he made himself invisible there and then. The intelligent king Yudhishthira the just, hearing the words of Vyasa, set his mind on the journey for bringing wealth (for the sacrifice).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! मेधावी धर्मराजनू कूड व्यासन आ मातुगळन्नु केळि ऐश्वर्यवन्नु तरलु हिमालयक्कॆ होगुव कुरितु मनस्सुमाडिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मराजोऽपि मेधावी श्रुत्वा व्यासस्य तद् वचः।  
@@ -497,6 +594,11 @@ Then Vyasa urged the royal son of Dharma for performing the horse-sacrifice. Hav
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तात! व्यासजीका वचन सुनकर बुद्धिमान् धर्मराज युधिष्ठिरने धन लानेके लिये हिमालयकी यात्रा करनेका विचार किया॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि वसुदेवसांत्वन ऎन्नुव अरवत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -32,6 +32,11 @@ title_full = "017 श्रीकृष्णके द्वारा अर्
 
 श्रीकृष्णके द्वारा अर्जुनकी बातका अनुमोदन तथा युधिष्ठिरको जरासंधकी उत्पत्तिका प्रसंग सुनाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सेनॆयन्नु तॆगॆदुकॊळ्ळदे शत्रुविन बळिसेरि, शत्रुदेहवन्नु आक्रमिसि, तम्म गुरियन्नु साधिसिदरॆ याव अपवादवू बरुवुदिल्लवॆंदु कृष्णनु हेळुवुदु (1-9). जरासंधनु यारु मत्तु अवन पराक्रमगळेनु ऎंदु युधिष्ठिरनु केळलु, कृष्णनु जरासंधन जन्म-पराक्रमगळन्नु वर्णिसिद्दुदु (10-51).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -50,6 +55,11 @@ title_full = "017 श्रीकृष्णके द्वारा अर्
 <details><summary>Ganguli</summary>
 
 "Vasudeva said,--'Arjuna hath indicated what the inclination should be of one that is born in the Bharata race, especially of one who is the son of Kunti. We know not when death will overtake us, in the night or in the day. Nor have we ever heard that immortality hath been achieved by desisting from fight. This, therefore, is the duty of men, viz., to attack all enemies in accordance with the principles laid down in the ordinance. This always gives satisfaction to the heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “अर्जुननु भारत वंशदल्लि मत्तु कुंतिय सुतनागि हुट्टिदुदक्कॆ सरियाद बुद्धियन्नु प्रदर्शिसिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +87,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रात्रियो हगलो मृत्युविन समयवन्नु नावु यारू तिळिदिल्ल! हागॆये युद्धमाडदे अमरराद यार कुरितू नावु केळिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न स्म मृत्युं वयं विद्म रात्रौ वा यदि वा दिवा।  
@@ -102,6 +117,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदे न्याय मत्तु विधिपूर्वकवागि शत्रुगळ मेलॆ धाळियिडुव पुरुषन हृदयवन्नु संतसगॊळिसुव कार्य.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावदेव पुरुषैः कार्यं हृदयतोषणम्।  
@@ -126,6 +146,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+होराटदल्लि उत्तम न्यायवे गॆल्लुत्तदॆ. ऎरडू पक्षगळु सरिसमवागिद्दरॆ, अदरल्लि संशय बरबहुदु. आदरॆ ऎरडु पक्षगळु ऎंदू सरिसमवागिरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -188,6 +213,11 @@ _भगवान् श्रीकृष्णने कहा—_ राजन
 Aided by good policy, if not frustrated by Destiny, an undertaking becomes crowned with success. If both parties aided by such means encounter each other, one must obtain ascendency over the other, for both cannot win or lose. A battle however, if directed by bad policy which again is destitute of the well-known arts, ends in defeat or destruction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒळ्ळॆय नीतियन्नु नम्मदागिसिकॊंडु शत्रुविन बळि होदरॆ नदिय प्रवाहवु वृक्षवन्नु हेगो हागॆ कॊनॆगॊळिसलु एकॆ साध्यविल्ल? नम्म दुर्बलतॆयन्नु मुच्चिट्टुकॊंडु अवन दुर्बलतॆयन्नु नोडि आक्रमण माडोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वयं नयमास्थाय शत्रुदेहसमीपगाः।  
@@ -226,6 +256,11 @@ Aided by good policy, if not frustrated by Destiny, an undertaking becomes crown
 If, again, both parties are equally circumstanced, the result becomes doubtful. Both, however, cannot win.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तनगिंतलू बलशालियागिरुववनन्नु सेनॆ मत्तु बलदॊंदिगॆ आक्रमण माडबारदु ऎन्नुवुदु बुद्धिवंतर नीति मत्तु इदु ननगू इष्टवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यूढानीकैरतिबलैर्न युद्ध्येदरिभिः सह ।  
@@ -260,6 +295,11 @@ If, again, both parties are equally circumstanced, the result becomes doubtful. 
 <details><summary>Ganguli</summary>
 
 When such is the case, why should we not, aided by good policy, directly approach the foe; and destroy him, like the current of the river uprooting a tree?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सेनॆयन्नु तॆगॆदुकॊळ्ळदे शत्रुविन बळिसेरि, शत्रुदेहवन्नु आक्रमिसि, नम्म गुरियन्नु साधिसिदरॆ नम्म मेलॆ याव अपवादवू बरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -302,6 +342,11 @@ When such is the case, why should we not, aided by good policy, directly approac
 If, disguising our own faults, we attack the enemy taking advantage of his loopholes, why should we not succeed?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! जीविगळ अंतरात्मनंतॆ अवनॊब्बने नित्य श्रीयन्नु हॊरसूसुत्तानॆ, अवन क्षयदॊंदिगॆ अवन बलवू क्षयिसुवुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एको ह्येव श्रियं नित्यं बिभर्ति पुरुषर्षभः।  
@@ -335,6 +380,11 @@ If, disguising our own faults, we attack the enemy taking advantage of his looph
 <details><summary>Ganguli</summary>
 
 Indeed, the policy of intelligent men, is that one should not fight openly with foes that are exceedingly powerful and are at the head of their well-arrayed forces. This too is my opinion. If, however, we accomplish our purpose secretly entering the abode of our foe and attacking his person, we shall never earn obloquy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ अवनन्नु नावु कॊंदनंतर उळिदवरु नम्म मेलॆ आक्रमण माडिदरॆ तम्म जातियवरन्नु बिडुगडॆमाडलु तॊडगि युद्धदल्लि वीरस्वर्गवन्नु पडॆयुत्तेवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -381,6 +431,11 @@ Yudhishthira said--"O Krishna, who is this Jarasandha? What is his energy and wh
 Krishna said,--'Hear, O monarch, who Jarasandha is; what his energy; and what is his prowess; and why also he hath been spared by us, Even though he hath repeatedly offended us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “कृष्ण! ई जरासंधनु यारु? अग्निसदृशनाद निन्नन्नु मुट्टिदरू पतंगदंतॆ सुट्टुहोगदे इरुव अवन वीर्य मत्तु पराक्रमगळादरू एनु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्ण कोऽयं जरासंधः किंवीर्यः किम्पराक्रमः।  
@@ -411,6 +466,11 @@ _युधिष्ठिरने पूछा—_ श्रीकृष्ण!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णनु हेळिदनु: “राजन्! जरासंधन वीर्य पराक्रमगळ कुरितु मत्तु अवनु नम्म विरुद्ध बहळ रीतियल्लि नडॆदुकॊंडरू एनू माडदे इद्दुदक्कॆ कारणवन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन् जरासंधो यद्वीर्यो यत्पराक्रमः।  
@@ -434,6 +494,11 @@ _श्रीकृष्णने कहा—_ राजन्! जरास�
 <details><summary>Ganguli</summary>
 
 There was a mighty king of the name of Vrihadratha, the lord of the Magadhas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मूरु अक्षौहिणी सेनापति समरदर्पित बृहद्रथनॆंब हॆसरिन मगधाधिपति राजनिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -471,6 +536,11 @@ There was a mighty king of the name of Vrihadratha, the lord of the Magadhas.
 Proud in battle, he had three Akshauhinis of troops.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु रूपवंतनू वीर्यसंपन्ननू श्रीमंतनू अतुलविक्रमनू आगिद्दनु. नित्यवू दीक्षानिरतनागिद्द अवनु तॆळुदेहनवनागिद्दु इन्नॊब्ब शतुक्रतुवो ऎंबंतॆ तोरुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रूपवान् वीर्यसम्पन्नः श्रीमानतुलविक्रमः ।  
@@ -494,6 +564,11 @@ Proud in battle, he had three Akshauhinis of troops.
 <details><summary>Ganguli</summary>
 
 Handsome and endued with energy, possessed of affluence and prowess beyond measure, and always bearing on his person marks indicating installation at sacrifices. He was like a second Indra. In glory he was like unto Suryya, in forgiveness like unto the Earth, in wrath like unto the destroyer Yama and in wealth like unto Vaisravana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तेजस्सिनल्लि सूर्यसदृशनागिद्दनु, क्षमॆयल्लि पृथ्विसमनागिद्दनु, कोपदल्लि अंतक यमन समनागिद्दनु, मत्तु संपत्तिनल्लि वैश्रवणनंतिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -532,6 +607,11 @@ Handsome and endued with energy, possessed of affluence and prowess beyond measu
 And O thou foremost of the Bharata race, the whole earth was covered by his qualities that descended upon him from a long line of ancestors, like the rays emerging from the sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! अवन उच्छ जन्मदंतॆ अवन गुणगळू उत्तमवागिद्दु, सूर्यनिंद हॊरसूसिद किरणगळंतॆ इडी पृथ्वियन्ने व्यापिसिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याभिजनसंयुक्तैर्गुणैर्भरतसत्तम ।  
@@ -565,6 +645,15 @@ And O thou foremost of the Bharata race, the whole earth was covered by his qual
 <details><summary>Ganguli</summary>
 
 And, O bull of the Bharata race, endued with great energy that monarch married two twin daughters of the king of Kasi, both endued with the wealth of beauty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आ महावीरनु रूप मत्तु संपत्तन्नु हॊंदिद्द काशीराजन अवळि मक्कळन्नु मदुवॆयादनु.
+
+आ पुरुषर्षभनु तन्न पत्नियरिब्बर समक्षमदल्लि अवनु अवर विरुद्ध ऎंदू नडॆदुकॊळ्ळुवुदिल्ल ऎंब ऒंदु ऒप्पंदवन्नु माडिकॊंडनु.
+
+मनुजाधिप! आ राजनु तन्न प्रिय अनुरूप इब्बरु पत्नियरॊंदिगॆ हॆण्णानॆगळ मध्यॆ गंडानॆयंतॆ रंजिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -615,6 +704,11 @@ And, O bull of the Bharata race, endued with great energy that monarch married t
 And that bull among men made an engagement in secret with his wives that he would love them equally and would never show a preference for either.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बर मध्यॆ वसुधाधिपनु गंगा मत्तु यमुनॆयर मध्यॆ सागरन मूर्तियंतॆ रराजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोर्मध्यगतश्चापि रराज वसुधाधिपः ॥ १९ ॥  
@@ -646,6 +740,13 @@ And that bull among men made an engagement in secret with his wives that he woul
 <details><summary>Ganguli</summary>
 
 And the lord of the earth in the company of his two dearly loved wives, both of whom suited him well, passed his days in joy like a mighty elephant in the company of two cow-elephants, or like the ocean in his personified form between Ganga and Yamuna (also in their personified forms). The monarch's youth however, passed away in the enjoyment of his possessions, without any son being born unto him to perpetuate his line. The best of monarch failed to obtain a son to perpetuate his race, even by means of various auspicious rites, and homas, and sacrifices performed with the desire for having an offspring.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विषय सुखदल्लिये मग्ननागि अवन यौवनवु कळॆयुत्ताबंदरू अवनिगॆ वंशकर पुत्रनु यारू जनिसलिल्ल.
+
+बहळष्टु मंगल होमगळु मत्तु पुत्रकामेष्टियिंदलू आ नृपश्रेष्ठनु कुलविवर्धन पुत्रनन्नु पडॆयलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -684,6 +785,11 @@ And the lord of the earth in the company of his two dearly loved wives, both of 
 <details><summary>Ganguli</summary>
 
 One day the king heard that the high-souled Chanda-kausika, the son of Kakshivat of the illustrious Gautama race, having desisted from ascetic penances had come in course of his wanderings to his capital and had taken his seat under the shade of a mango tree.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग महात्म गौतम काक्षीवतन मग चंडकौशिकि ऎंदु प्रसिद्ध उदार तपस्वियु अल्लिगॆ बंदु ऒंदु मरदडियल्लि विश्रांति तॆगॆदुकॊळ्ळुत्तिद्दानॆ ऎंदु केळिदनु. पत्नियर सहित राजनु सर्व रत्न उडुगॊरॆगळिंद अवनन्नु संतृप्तिगॊळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -822,6 +928,13 @@ That best of Rishis truthful in speech and firmly attached to truth, then told t
 King Vrihadratha then, with his wives, bending low unto that Rishi, spoke these words choked with tears in consequence of his despair of obtaining a child.--'O holy one forsaking my kingdom I am about to go into the woods to practise ascetic penances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ सत्यधृति सत्यवाग्मि ऋषिसत्तमनु “सुव्रत राजन्! नानु संतुष्टगॊंडिद्देनॆ. वरवन्नु केळिको!” ऎंदनु.
+
+पुत्रनन्नु नोडलु हातॊरॆयुत्तिद्द बृहद्रथनु तन्न पत्नियरॊंदिगॆ नमस्करिसि कण्णीरिनिंद कट्टिद ध्वनियल्लि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीत् सत्यधृतिः सत्यवागृषिसत्तमः ।  
@@ -857,6 +970,11 @@ King Vrihadratha then, with his wives, bending low unto that Rishi, spoke these 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बृहद्रथनु हेळिदनु: “भगवन्! मक्कळिल्लदॆ राज्यवन्नु तॊरॆदु तपोवनक्कॆ हॊरडुत्तिरुव ई अल्पभागनिगॆ ई राज्यदिंद एनागबेकु? वरदिंद एनागबेकु?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् राज्यमुत्सृज्य प्रस्थितोऽहं तपोवनम्।  
@@ -890,6 +1008,11 @@ _राजाने कहा—_ भगवन्! मैं तो अब र�
 <details><summary>Ganguli</summary>
 
 I am very unfortunate for I have no son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णनु हेळिदनु: “इदन्नु केळिद मुनियु चिंतॆगॊळगागि ध्यानमग्ननादनु. अवनु याव माविन मरद कॆळगॆ कुळितिद्दनो अल्लिंद गिळिगळु कच्चदे इद्द ऒंदु इडी माविन हण्णु अवन तॊडॆयमेलॆ बिद्दितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -957,6 +1080,11 @@ What shall I do, therefore, with my kingdom or with a boon?'
 Krishna continued,--"Hearing these words (of the king), the Muni controlling his outer senses entered into meditation, sitting in the shade of that very mango tree where he was. And there fell upon the lap of the seated Muni a mango that was juicy and untouched by the beak of a parrot or any other bird. That best of Munis, taking up the fruit and mentally pronouncing certain mantras over it, gave it unto the king as the means of his obtaining an incomparable offspring.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुनिश्रेष्ठनु आ अप्रतिम हण्णन्नु तन्न कैयल्लि तॆगॆदुकॊंडु, पुत्रनन्नु कॊडुवंतॆ अदक्कॆ हृदयदिंद अभिमंत्रिसि राजनिगॆ कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् प्रगृह्य मुनिश्रेष्ठो हृदयेनाभिमन्त्र्य च।  
@@ -980,6 +1108,11 @@ Krishna continued,--"Hearing these words (of the king), the Muni controlling his
 <details><summary>Ganguli</summary>
 
 And the great Muni, possessed also of extraordinary wisdom, addressing the monarch, said,--"Return, O king, thy wish is fulfilled.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मत्तु आ महाप्राज्ञ महामुनियु राजनिगॆ हेळिदनु: “राजन्! निन्न आसॆयु ईडेरुत्तदॆ. होगु. मनुजाधिप! हिंदिरुगु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1119,6 +1252,11 @@ His beautiful queens, dividing that single fruit into two parts, ate it up. In c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आग आ नृपतिसत्तमनु तानु माडिकॊंडिद्द ऒप्पंदवन्नु नॆनपिसिकॊंडु तन्न इब्बरु पत्नियरिगू आ ऒंदु फलवन्नु कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथासमयमाज्ञाय तदा स नृपसत्तमः।  
@@ -1151,6 +1289,11 @@ His beautiful queens, dividing that single fruit into two parts, ate it up. In c
 The two midwives (that waited upon the queens) then carefully wrapping up the still-born (?) fragments went out of the inner apartments (of the palace) by the back door and throwing away the bodies, returned in haste.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुभॆयरिब्बरू आ माविनहण्णन्नु अर्धमाडि तिंदरु. मुनिय सत्यवाख्यगळु निजवागुवुदु निर्दिष्टवागुवुदरिंद, आ माविन हण्णन्नु तिंद इब्बरू गर्भवन्नु धरिसिदरु. अवरन्नु नोडिद नरपतियु बहळ हर्षितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तदाम्रं द्विधा कृत्वा भक्षयामासतुः शुभे।  
@@ -1172,6 +1315,11 @@ The two midwives (that waited upon the queens) then carefully wrapping up the st
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञ राजन्! समयवु प्राप्तियादाग इब्बरु शुभॆयरू अर्ध देहवन्नु हॊंदिद - ऒंदु कण्णु, ऒंदु तोळु, ऒंदु कालु, कुंडॆ, अर्ध मुख मत्तु हॊट्टॆय मगुविगॆ जन्मवित्तरु. आ अर्ध मगुवन्नु नोडि इब्बरू भयदिंद नडुगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1234,6 +1382,11 @@ The two midwives (that waited upon the queens) then carefully wrapping up the st
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ उद्विग्न अबलॆ सहोदरियरु जॊतॆगॆ विचार माडि बहु दुःखितरागि जीवंतवागिद्द आ ऎरडु अर्ध शिशुगळन्नु बिसाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्विग्ने सह सम्मन्त्र्य ते भगिन्यौ तदाबले।  
@@ -1270,6 +1423,11 @@ The two midwives (that waited upon the queens) then carefully wrapping up the st
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ ऎरडु अर्ध शिशुगळन्नु सरियागि सुत्ति सूतगित्तियरु अंतःपुरद बागिलिनिंद हॊरहोगि ऎसॆदु अवसरदल्लि हिंदिरुगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोर्धात्र्यौ सुसंवीते कृत्वा ते गर्भसम्प्लवे।  
@@ -1300,6 +1458,11 @@ The two midwives (that waited upon the queens) then carefully wrapping up the st
 A little while after, O tiger among men, a Rakshasa woman of the name of Jara living upon flesh and blood, took up the fragments that lay on a crossing. And impelled by force of fate, the female cannibal united the fragments for facility of carrying them away. And, O bull among men, as soon as the fragments were united they formed a sturdy child of one body (endued with life). Then, O king, the female cannibal, with eyes expanded in wonder, found herself unable to carry away that child having a body as hard and strong as the thunder-bolt. That infant then closing his fists red as copper and inserting them into its mouth, began to roar terribly as rain-charged clouds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुजव्याघ्र! अदे समयदल्लि रक्त-मांसगळन्नु तिन्नुव जरा ऎंब हॆसरिन राक्षसियु नाल्कु रस्तॆगळु सेरुवल्लि इरिसिद्द मक्कळन्नु ऎत्तिकॊंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते चतुष्पथनिक्षिप्ते जरा नामाथ राक्षसी।  
@@ -1323,6 +1486,11 @@ A little while after, O tiger among men, a Rakshasa woman of the name of Jara li
 <details><summary>Ganguli</summary>
 
 Alarmed at the sound, the inmates of the palace, O tiger among men, suddenly came out with the king, O slayer of all foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन्नु तॆगॆदुकॊंडु होगलु सुलभवागलॆंदु आ राक्षसियु, विधिय शक्तियिंद प्रचोदितळागि, आ ऎरडु अर्ध शरीरगळन्नु ऒट्टुमाडि हिडिदुकॊंडळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1349,6 +1517,11 @@ Alarmed at the sound, the inmates of the palace, O tiger among men, suddenly cam
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! आ ऎरडु अर्धशरीरगळन्नु ऒट्टुमाडिद कूडले ऒंदागि वीर कुमारन शरीरवन्नु ताळितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1380,6 +1553,11 @@ Alarmed at the sound, the inmates of the palace, O tiger among men, suddenly cam
 The helpless and disappointed and sad queens also, with breasts full of milk, also came out suddenly to recover their child. The female cannibal beholding the queens in that condition and the king too so desirous of an offspring, and the child was possessed of such strength thought within herself--I live within dominions of the king who is so desirous of an offspring. It behoveth not me, therefore, to kill the infant child of such an illustrious and virtuous monarch. The Rakshasa woman then, holding the child in her arms like the clouds enveloping the sun, and assuming a human form, told the king these words,--O Vrihadratha, this is thy child.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग आ राक्षसियु आश्चर्यदिंद तॆरॆद कण्णुगळिंद नोडिदळु. वज्रदिंद माडिदंथिद्द आ शिशुवन्नु ऎत्तिकॊंडु होगलू अवळिगॆ साध्यवागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सा राक्षसी राजन् विस्मयोत्फुल्ललोचना।  
@@ -1399,6 +1577,11 @@ The helpless and disappointed and sad queens also, with breasts full of milk, al
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ बालकनु तन्न कैबॆरळुगळन्नु मुष्टि माडिकॊंडु तन्न बायियल्लिट्टुकॊंडु मळॆय मोडवु ऒडॆयुवाग हेगॆ गुडुगुत्तदॆयो हागॆ जोरागि अळतॊडगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1423,6 +1606,11 @@ The helpless and disappointed and sad queens also, with breasts full of milk, al
 <details><summary>Ganguli</summary>
 
 Given to thee by me, O, take it. It hath been born of both thy wives by virtue of the command of the great Brahmana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ शब्धवन्नु केळि संभ्रांतनाद परंतप नरव्याघ्र राजनु अंतःपुर जनरॊंदिगॆ हॊरबंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1450,6 +1638,11 @@ Given to thee by me, O, take it. It hath been born of both thy wives by virtue o
 Cast away by the midwives, it hath been protected by me!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुःखितराद, निराशराद, हालुतुंबिद स्तनगळ आ अबलॆयरु पुत्रनन्नु पडॆयलोसुग तक्षणवे ओडि बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते चाबले परिम्लाने पयःपूर्णपयोधरे।  
@@ -1471,6 +1664,11 @@ Cast away by the midwives, it hath been protected by me!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संततियन्नु बयसि बंद आ राजनन्नु मत्तु बलशालि मगुवन्नु नोडिद राक्षसियु योचिसिदळु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1501,6 +1699,13 @@ Cast away by the midwives, it hath been protected by me!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“पुत्रनिगागि कृपणनाद ई राजन राज्यदल्लि वासिसुत्तिरुव नानु बास्करन किरणगळन्नु कॊंडॊय्युव मोडगळंतॆ ई बालकनन्नु ऎत्तिकॊंडु होगबारदु.”
+
+अवळु मनुष्यरूपवन्नु धरिसि मनुजाधिपनिगॆ हेळिदळु: “बृहद्रथ! नानु कॊडुत्तिरुव इवनु निन्न मग. स्वीकरिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1534,6 +1739,11 @@ Cast away by the midwives, it hath been protected by me!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ द्विजश्रेष्ठन वरप्रसाददिंद निन्न इब्बरु पत्नियरल्लि जनिसि, सूलगित्तिरियरिंद परित्यक्तनाद इवनन्नु नानु रक्षिसिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहद्रथ सुतस्तेऽयं मया दत्तः प्रगृह्यताम्।  
@@ -1565,6 +1775,11 @@ _राक्षसीने कहा—_ बृहद्रथ! यह तु�
 "Krishna continued,--O thou foremost of the Bharata race, the handsome daughters of the king of Kasi, having obtained the child, soon drenched it with their lacteal streams.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! अनंतर सुंदर काशिराजन सुतॆयरु आ बालकनन्नु ऎळॆदु बिगिदप्पि हरिदु बरुत्तिद्द मॊलॆय हालन्नु अवन मेलॆ सुरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते भरतश्रेष्ठ काशिराजसुते शुभे।  
@@ -1591,6 +1806,11 @@ _श्रीकृष्ण कहते हैं—_ भरतकुलभू
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नॆल्ल नोडि संतोषगॊंड राजनु तन्न मनुष्यरूपदल्लि राक्षसियंतॆ तोरदिद्द हॊस बंगारद कांतियुक्त आ राक्षसिगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1627,6 +1847,11 @@ _श्रीकृष्ण कहते हैं—_ भरतकुलभू
 The king ascertaining everything, was filled with joy, and addressing that female cannibal disguised as a human being possessing the complexion of gold, asked,--O thou of the complexion of the filament of the lotus, who art thou that givest me this child? O auspicious one, thou seemest to me as a goddess roaming at thy pleasure!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नन्न मगनन्नु इत्त कमलद कुसुमदंतॆ कांतियुक्तळाद नीनु यारु? कल्याणि! ननगॆ निन्न मेलुंटाद प्रीतिगागि हेळु. निन्न प्रतिभॆयन्नु नोडिदरॆ देवतॆयॆंदु ननगन्निसुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 का त्वं कमलगर्भाभे मम पुत्रप्रदायिनी।  
@@ -1636,6 +1861,11 @@ The king ascertaining everything, was filled with joy, and addressing that femal
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _राजाने कहा—_ कमलके भीतरी भागके समान मनोहर कान्तिवाली कल्याणी! मुझे पुत्र प्रदान करनेवाली तुम कौन हो? बताओ। मुझे तो ऐसा जान पड़ता है कि तुम इच्छानुसार विचरनेवाली कोई देवी हो॥५२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि सभापर्वदल्लि मंत्रपर्वदल्लि जरासंधोत्पत्ति ऎन्नुव हदिनारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

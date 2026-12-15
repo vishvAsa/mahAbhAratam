@@ -14,6 +14,11 @@ title_full = "244 वानप्रस्थ और संन्यास-आ�
 
 वानप्रस्थ और संन्यास-आश्रमके धर्म और महिमाका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वानप्रस्थ मत्तु संन्यासाश्रमगळ वर्णनॆ (1-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -35,6 +40,11 @@ title_full = "244 वानप्रस्थ और संन्यास-आ�
 "Bhishma said, "Though hast been told what the duties of domesticity are as ordained by the wise. Listen now, O Yudhishthira, to what those duties are that have been next spoken of. Gradually abandoning the domestic mode, one should enter the third mode which is excellent. It is the mode in which wives afflict themselves by means of Austerities. It is the mode practised by those that live as forest recluses. Blessed be thou, O son, listen to the duties observed by those that lead this mode of life in which occur the practices of all men and all modes of life. Listen, indeed, to the duties of those that are denizens of sacred spots and that have resorted to this mode after proper deliberation!'
 
 "Vyasa said, 'When the householder beholds wrinkles on his body and white hair on his head, and children of his children, he should then retire into the forest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “युधिष्ठिर! मनीषिणरु विहिसिद गृहस्थवृत्तियन्नु निनगॆ हेळियायितु. अदर नंतरद आश्रमद कुरितु हेळिरुवुदन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,13 @@ _भीष्मजी कहते हैं—_ बेटा युधिष�
 The third part of his life he should pass in the observance of the Vanaprastha mode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रमेणवागि उत्तम आचारवुळ्ळ मूरनॆय आश्रमवन्नु प्रवेशिसबेकु. व्रतगळन्नु आचरिसुव कष्टगळिंद खिन्नरागदवरिगॆ हेळिट्टिरुव इदु वानप्रस्थाश्रमवु.
+
+पार्थ! निनगॆ मंगळवागलि! सर्वलोकगळू आश्रयिसुव हिंदॆ नोडिद्द ई पुण्य आश्रम वासिगळ प्रवृत्तिय कुरितु केळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रमशस्त्ववधूयैनां तृतीयां वृत्तिमुत्तमाम् ।  
@@ -106,6 +123,13 @@ The third part of his life he should pass in the observance of the Vanaprastha m
 He should attend to those fires to which he had attended as a householder. Desirous of sacrificing, he should adore the deities (according to the rituals ordained).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “गृहस्थनु यावाग तन्न तलॆगूदलु नॆरॆदिरुवुदन्नु मत्तु चर्मवु सुक्कुकट्टिरुवुदन्नु गमनिसुवनो हागू अवन मक्कळिगू मक्कळागुत्तवॆयो आग वनवन्नु आश्रयिसबेकु.
+
+तन्न आयुस्सिन मूरने भागदल्लि वानप्रस्थाश्रमदल्लि वासिसबेकु. अल्लियू कूड अग्निय उपासनॆ मत्तु देवतॆगळिगॆ हविस्सन्नु नीडुत्तिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहस्थस्तु यदा पश्येद् वलीपलितमात्मनः।  
@@ -133,6 +157,11 @@ _व्यासजी बोले—_ बेटा! गृहस्थ पु�
 Observant of vows and abstemious in diet, he should eat only once, the time thereof being the sixth part of the day. He should be always heedful. Attending to his fires, he should keep some kine, waiting upon them dutifully.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नियतनागिरबेकु. नियताहारियागिरबेकु. दिनद आरने भागदल्लि मात्र आहारवन्नु सेविसबेकु. अप्रमत्तनागिरबेकु. अग्निहोत्र, गोसेवॆ मत्तु यज्ञांगगळॆल्लवन्नू माडुत्तिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नियतो नियताहारः षष्ठभुक्तोऽप्रमत्तवान् ।  
@@ -158,6 +187,11 @@ Observant of vows and abstemious in diet, he should eat only once, the time ther
 He should attend to all the rituals of a sacrifice. He should live upon rice growing indigenously, upon wheat growing under similar circumstances, upon grain of other kinds, growing wildly (and belonging to none). He should eat what remains after feeding guests. In this the third mode of life, he should present offerings of clarified butter in the five well-known Sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृषिमाडदे बॆळॆयुव धान्य-काळुगळु मत्तु विघसगळिंद जीवन निर्वहणॆयन्नु माडबेकु. पंचमहायज्ञगळ मूलक हविस्सन्नु नीडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अफालकृष्टं व्रीहियवं नीवारं विघसानि च।  
@@ -181,6 +215,11 @@ He should attend to all the rituals of a sacrifice. He should live upon rice gro
 <details><summary>Ganguli</summary>
 
 Four kinds of courses of conduct have been laid down for observance in the Vanaprastha mode of life. Some collect only what is needed for the day. Some collect stores to last for a month. Some store grain and other necessaries sufficient to last for twelve years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वानप्रस्थाश्रमदल्लियू नाल्कु वृत्तिगळन्नु हेळिद्दारॆ. कॆलवरु दिनक्कॆ बेकागुवष्टे आहारवन्नु संग्रहिसि तॊळॆदिडुत्तारॆ. कॆलवरु ऒंदु तिंगळिगॆ बेकागुवष्टन्नु संग्रहिसिट्टुकॊंडिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -210,6 +249,11 @@ Forest recluses may act in these ways for worshipping guests and performing sacr
 During the summer they should sit in the midst of four fires with the sun burning overhead. Throughout the year, however, they should be abstemious in diet.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु ऒंदु वर्षक्कॆ बेकागुवष्टन्नु संग्रहिसिट्टुकॊंडिरुत्तारॆ. इन्नु कॆलवरु अतिथिपूजॆमाडलु मत्तु यज्ञतंत्रार्थ सिद्धिगागि हन्नॆरडु वर्षगळिगॆ बेकागुवष्टन्नु संग्रहिसिट्टुकॊंडिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वार्षिकं संचयं केचित् केचिद् द्वादशवार्षिकम्।  
@@ -233,6 +277,11 @@ During the summer they should sit in the midst of four fires with the sun burnin
 <details><summary>Ganguli</summary>
 
 They sit and sleep on the bare earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मळॆगालदल्लि आकाशवन्ने हॊदिकॆयन्नागिरिसिकॊंडिरुत्तारॆ. छळिगालदल्लि नीरिनल्लि वासिसुत्तारॆ. बेसगॆयल्लि पंचाग्निगळ मध्यॆ तपस्सन्नाचरिसुत्तारॆ. यावागलू मितभोजन माडुत्तिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -260,6 +309,11 @@ They sit and sleep on the bare earth.
 They stand on only their toes. They content themselves with the bare earth and with small mats of grass (owning no other furniture for seat or bed). They perform their ablutions morning, noon, and evening (preparatory to sacrifices). Some amongst them use only teeth for cleaning grain. Others use only stones for that purpose. Some amongst them drink, only during the lighted fortnight, the gruel of wheat (or other grain) boiled very lightly. There are many who drink similar gruel only during the dark fortnight. Some eat what only comes by the way (without seeking to obtain it). Some adopting rigid vows, live upon only roots, some upon only fruits, some upon only flowers, duly observing the method followed by the Vaikhanasas. These and other diverse observances are adopted by those men of wisdom and piety.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमिय मेलॆ हॊरळाडुत्तारॆ. तुदिगालिनल्लि निंतिरुत्तारॆ. ऒंदे स्थळदल्लि ऒंदे आसनदल्लि कुळितिरुत्तारॆ. मूरु हॊत्तू स्नानमाडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूमौ विपरिवर्तन्ते तिष्ठन्ति प्रपदैरपि।  
@@ -280,6 +334,11 @@ They stand on only their toes. They content themselves with the bare earth and w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु हल्लिनिंदले धान्यद हॊट्टन्नु तॆगॆदु तिन्नुत्तारॆ. इन्नु कॆलवरु कल्लिनिंद कुट्टि तिन्नुत्तारॆ. कॆलवरु शुक्लपक्षदल्लि मात्र बेयिसिद गंजियन्नु कुडियुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -307,6 +366,11 @@ They stand on only their toes. They content themselves with the bare earth and w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु कृष्णपक्षदल्लि मात्र गंजियन्नु कुडियुत्तारॆ. इन्नु कॆलवरु सिक्किदाग ऊटमाडुत्तारॆ. कॆलवरु गॆड्डॆगॆणसुगळन्नु मात्र तिन्नुत्तारॆ. कॆलवरु फलगळन्नु मात्र मत्तु इतर दृढव्रतरु पुष्पगळन्नु मात्र तिन्नुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -338,6 +402,13 @@ They stand on only their toes. They content themselves with the bare earth and w
 <details><summary>Ganguli</summary>
 
 The fourth is (the mode called Renunciation) based upon the Upanishads. The duties laid down for it may be observed in all the modes of life equally. This mode differing from the others comes after domesticity and forest life. In this very Yuga, O son, many learned Brahmanas conversant with the truths of all things, have been known to observe this mode.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वानप्रस्थाश्रमदल्लिरुव विद्वांसरु इन्नू अन्य विविध दीक्षॆगळन्नु माडिकॊंडु यथान्यायवागि वर्तिसुत्तारॆ.
+
+उपनिषत्तुगळु प्रतिपादिसुव नाल्कनॆय आश्रमदल्लि ऎल्लरिगू इरुव धर्मवन्ने हेळिद्दारॆ. वानप्रस्थ-गृहस्थाश्रमगळिगिंतलू अन्य विशेषधर्मगळू इदरल्लिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -378,6 +449,11 @@ The fourth is (the mode called Renunciation) based upon the Upanishads. The duti
 Agastya, the seven Rishis (viz., Atri, Angiras, Pulastya, Pulaha, Vasishtha, Narada, and Kratu), Madhucchandas, Aghamarshana, Sankriti Sudivatandi who lived withersoever he pleased and was content to take what came (without ever seeking for anything). Ahovirya Kavya, Tandya, the learned Medhatithi, Karmanirvaka of mighty energy, and Sunyapala who had exerted himself greatly (for acquiring ascetic puissance) were the authors of this course of duties, and themselves observing them have all proceeded to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! अगस्त्य, सप्तर्षिगळु, मधुच्छंद, अघमर्षण, सांकृति, सुदिवा, यवधान्यवन्ने तिन्नुत्तिद्द मत्तु श्रमवन्नु जयिसिद्द तंडि, अहोवीर्य, काव्य, तांड्य, बुद्धिमान् मेधातिथि, शल, वाक, निर्वाक, श्रमवन्नु जयिसिद्द शून्यपाल – ई सर्वार्थदर्शि विद्वांस विप्ररु इदे युगदल्लि ई धर्मवन्नु पालिसि स्वर्गवन्नु हॊंदिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन्नेव युगे तात विप्रैः सर्वार्थदर्शिभिः।  
@@ -409,6 +485,13 @@ Agastya, the seven Rishis (viz., Atri, Angiras, Pulastya, Pulaha, Vasishtha, Nar
 Many great Rishis, O son, who had the puissance to behold immediately the fruits of their ascetic merit, those numerous ascetics who are known by the name of Yayavaras, many Rishis of very austere penances and possessed of accurate knowledge in respect of distinctions of duty, and many other Brahmanas too numerous to mention, adopted the forest mode of life. The Vaikhanasas, the Valikhilyas, the Saikatas, all of whom were devoted to austere penances, who were steadfast in virtue, who had subdued their senses, and who used to behold the fruits of their penances immediately, adopted this mode of life and finally ascended to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! धर्मद नैपुण्यतॆयन्नु कंडिरुव मत्तु धर्मवन्नु प्रत्यक्ष अनुभविसिरुव उग्रतपस्विगळाद यायावर ऎन्नुव ऋषिगणगळिवॆ.
+
+अवरु मत्तु असंख्यात वैखानस, वालखिल्य, सिकत मत्तु इन्नू अनेक ब्राह्मणरु वानप्रस्थधर्मवन्नु आश्रयिसिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तात प्रत्यक्षधर्माणस्तथा यायावरा गणाः।  
@@ -435,6 +518,11 @@ Many great Rishis, O son, who had the puissance to behold immediately the fruits
 <details><summary>Ganguli</summary>
 
 Freed from fear and not counted among the stars and planets, these have become visible in the firmament as luminous bodies. When the fourth or last part of life is reached, and when one is weakened by decrepitude and afflicted by disease, one should abandon the forest mode of life (for the fourth mode called Renunciation).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+काम्यकर्मगळल्लि आनंदपडदिद्द आ धर्मनित्य जितेंद्रियरॆल्लरू वानप्रस्थाश्रमवन्नाचरिसि प्रत्यक्षधर्मिगळागिद्दरु. आ अनाधृष्यरु नक्षत्रगळागिरदे इरबहुदु. आदरॆ अवरु ज्योतिगणगळल्लि काणुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -470,6 +558,11 @@ Freed from fear and not counted among the stars and planets, these have become v
 Performing a sacrifice that is capable of being completed in a single day and in which the Dakshina should be everything of which he may be possessed, he should himself perform his own Sraddha. Withdrawn from every other object, he should devote himself to his own self, taking pleasure in himself, and resting also on his own self. He should establish all his sacrificial fires (thenceforth) upon his own self, and give up all kinds of ties and attachments. (In case he fails to attain to complete Renunciation) he should always perform such sacrifices and rites as are completed in a single day. When, however, from performance of the (ordinary) sacrifices of sacrificers, the Sacrifice in Self proceeds, then (may he discontinue all ordinary sacrifices, and) unto the three fires duly sacrifice in his own Self for the sake of his Emancipation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुप्पिनिंद दुर्बलनादाग मत्तु व्याधिगळिंद पीडितनादाग तन्न आयुस्सिनल्लि उळिदिरुव नाल्कने भागदल्लि वानप्रस्थाश्रमवन्नु त्यजिसबेकु. ऒंदे दिनदल्लि पूरैसुव इष्टियन्नु निरूपिसि सर्ववन्नू दक्षिणॆयन्नागि कॊडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरया च परिद्यूनो व्याधिना च प्रपीडितः ॥ २२ ॥  
@@ -501,6 +594,13 @@ Performing a sacrifice that is capable of being completed in a single day and in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आत्मयाजियागबेकु. आत्मनल्लिये रतनागिरबेकु. आत्मदॊडनॆये आटवाडबेकु. आत्मनल्लिये आश्रय पडॆदुकॊळ्ळबेकु. आत्मनल्लि अग्निगळन्नु समारोपगॊळिसि सर्वपरिग्रहगळन्नू त्यजिसबेकु.
+
+सर्वदा आगिंदागले माडि मुगिसबहुदाद ब्रह्म यज्ञ -इष्टिगळन्नु माडबेकु. याज्ञिकर यज्ञकर्मवन्नु बिट्टु सदैव आत्मयज्ञदल्लि तॊडगबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मयाजी सोऽऽत्मरतिरात्मक्रीडात्मसंश्रयः ।  
@@ -530,6 +630,13 @@ Without finding fault with his food he should eat five or six mouthfuls, offerin
 That regenerate person who enters the fourth mode of life, giving pledges of assurance unto all creatures, succeeds in earning many regions of blazing effulgence hereafter and ultimately attains to the Infinite. Of excellent disposition and conduct, with sins all washed off, the person who is conversant with his own self never desires to do any act for either this or the other world. Freed from wrath and from error, without anxiety and without friendship, such a person lives in this world like one totally uninterested in its concerns. One (in the observance of Sannyasa) should not feel reluctant in discharging the duties included in Yama and those also that walk behind them (and are included in niyama).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूरु अग्निगळन्नू तन्नल्लिये समारोपिसि सरियागि यज्ञमाडबेकु. आत्ममोक्षक्कागि पंच प्राणगळिगॆ यजुर्वेदद “प्राणाय स्वाहा” मुंताद मंत्रगळन्नु उच्छरिसुत्ता, अन्नवन्नु निंदिसदे, ऐदु अथवा आरु बारि, तिन्नबेकु[^bmr_12_236_236_1].
+
+[^bmr_12_236_236_1]: इदु प्राणाग्निहोत्र. तुप्पदिंद कूडिद अन्नवे हविस्सु. मॊदलु गायत्री महामंत्रदिंद संप्रोक्षणॆ. अनंतर अन्नवन्नु ऋत मत्तु सत्यगळिंद परिषिंचन माडि सुत्तुगट्टुवुदु अथवा बंधिसुवुदु. अनंतर मुरु अथवा ऐदु प्रकारवाद बलिहरण. प्राणाग्निहोत्रक्कॆ मॊदलु अमृतद प्राशन. अनंतर प्राणाग्निहोत्रद आरंभ. ॐ प्राणाय स्वाहा, ॐ अपानय स्वाहा, ॐ व्यानाय स्वाहा, ॐ उदानाय स्वाहा, ॐ समानाय स्वाहा. आरनॆयदु ब्रह्मणे स्वाहा. ई अग्नि होत्रवु मुगिदनंतर ऊटमाडबेकु. कडॆयल्लि अमृतदिंदले ऊटमाडिदुदन्नु मुच्चबेकु. हीगॆ ऊटमाडिद अन्नवॆल्लवू अमृतमयवागुत्तदॆ. (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रींश्चैवाग्नीन् यजेत् सम्यगात्मन्येवात्ममोक्षणात् ।  
@@ -552,6 +659,11 @@ That regenerate person who enters the fourth mode of life, giving pledges of ass
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वानप्रस्थद कॊनॆयल्लि तन्न तलॆगूदलु, गड्ड मत्तु उगुरुगळन्नु तॆगॆयिसिकॊंडु मुनियागबेकु. संन्यासदीक्षॆगॆ संबंधिसिद कर्मगळिंद पवित्रनागि ऒंदु आश्रमदिंद इन्नॊंदु आश्रमक्कॆ होगबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केशलोमनखान् वाप्य वानप्रस्थो मुनिस्ततः।  
@@ -571,6 +683,11 @@ That regenerate person who enters the fourth mode of life, giving pledges of ass
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्व भूतगळिगू अभयवन्नित्तु द्विजनु संन्यासियागि हॊरटु होगबेकु. मरणानंतर अवनु अनंत तेजोमय लोकगळन्नु पडॆयुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -600,6 +717,11 @@ That regenerate person who enters the fourth mode of life, giving pledges of ass
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आत्मज्ञानि नरनु सुशीलसंपन्ननू, कल्मषगळन्नु कळॆदुकॊंडवनू, इह-परगळल्लि याव कर्मगळन्नु माडलू बयसदिरुववनू, रोष-मोहगळिल्लदवनू, स्नेह-कलहगळिल्लदवनू, उदासीननू आगिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुशीलवृत्तो व्यपनीतकल्मषो  
@@ -627,6 +749,13 @@ That regenerate person who enters the fourth mode of life, giving pledges of ass
 <details><summary>Ganguli</summary>
 
 Such a one should with energy live according to the ordinances in respect of his own mode, and throw away Vedic study and the sacred thread that is indicative of the order of his birth. Devoted to righteousness and with his senses under complete control, such a one, possessed of knowledge of self, attains undoubtedly to the end for which he strives. After the third is the fourth mode of life. It is very superior, and fraught with numerous high virtues.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु यमगळन्नु[^bmr_12_236_236_2] पालिसुवुदरल्लि व्यथॆपडुवुदिल्ल. संन्यासविधिय कुरिताद शास्त्रविधिगळंतॆ त्यागमय अग्नियल्लि तन्न सर्वस्ववन्नू आहुतियन्नागि हाकुवुदरल्लि विक्रमियागिरुत्तानॆ. अंथह जितेंद्रिय धर्मपर आत्मयाजिगॆ अवनु बयसिद गतियु उंटागुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल.
+
+[^bmr_12_236_236_2]: अहिंसॆ, सत्य, आस्तेय, ब्रह्मचर्य, अपरिग्रहगळु (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -664,6 +793,11 @@ Such a one should with energy live according to the ordinances in respect of his
 It transcends in point of merit the three other modes of life. It is said to occupy the highest place. Listen to me as I discourse upon the duties that belong to that mode which is pre-eminent and which is the high refuge of all!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु हेळिद मूरु आश्रमगळिगिंतलू उत्तमवागिरुव, ऎल्ल आश्रमगळल्लियू हॆच्चु श्रेष्ठवागिरुव, अतीव सद्गुणगळिंद कूडिरुव,  नाल्कनॆय आश्रमद कुरितु हेळिद्देनॆ. ई परमाश्रमद महत्त्ववन्ने विशेषरूपदल्लि प्रतिपादनॆ माडुत्तेनॆ. केळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः परं श्रेष्ठमतीव सद्‌गुणै-  
@@ -675,6 +809,11 @@ It transcends in point of merit the three other modes of life. It is said to occ
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो वानप्रस्थ-आश्रमसे उत्कृष्ट तथा अपने सद्‌गुणोंके कारण अति ही श्रेष्ठ है, जो पूर्वोक्त तीनों आश्रमोंसे ऊपर है, जिसमें शम आदि गुणोंका अधिक विकास होता है, जो सबसे श्रेष्ठ और सबकी परम गति है, उस सर्वोत्तम चतुर्थ आश्रमका यद्यपि वर्णन किया गया है, तथापि पुनः विशेषरूपसे उसका प्रतिपादन करता हूँ; तुम ध्यान देकर सुनो॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि शुकानुप्रश्न ऎन्नुव इन्नूरामूवत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

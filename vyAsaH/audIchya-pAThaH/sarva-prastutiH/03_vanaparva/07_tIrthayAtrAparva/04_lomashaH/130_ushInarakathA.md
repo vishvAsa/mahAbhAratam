@@ -14,6 +14,11 @@ title_full = "130 विभिन्न तीर्थोंकी महिम
 
 विभिन्न तीर्थोंकी महिमा और राजा उशीनरकी कथाका आरम्भ
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरन तीर्थयात्रॆयु मुंदुवरॆदुदु (1-15). राज उशीनरनु देवतॆगळिगॆ समानने ऎंदु परीक्षिसलु इंद्रनु गिडुगवागि मत्तु अग्नियु पारिवाळवागि अवन यज्ञशालॆगॆ बंदु, गिडुगन भयदिंद पारिवाळवु रक्षणॆयन्नु केळिदुदु (16-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "130 विभिन्न तीर्थोंकी महिम
 <details><summary>Ganguli</summary>
 
 "Lomasa said, 'O son of Bharata's race! If mortals breathe their last at this spot, they go to heaven. O king! Thousands upon thousands of men come to this place to die.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “भारत! राजन्! इल्लि तपस्सन्नु तपिसि मनुष्यरु स्वर्गक्कॆ होगुत्तारॆ. सावन्नु बयसिद नररु सहस्रारु संख्यॆगळल्लि इल्लिगॆ बरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ _लोमशजी कहते हैं—_ भारत! यहाँ शर
 A blessing was pronounced on this spot by Daksha, when he was engaged in sacrifice here, (in these words), 'Those men that shall die at this spot shall win a place in heaven.' Here is the beautiful and sacred river, Saraswati, full of water: and here, O lord of men, is the spot known as Vinasana, or the place where the Saraswati disappeared.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ दक्षनु इल्लि यज्ञमाडिदाग ई आशीर्वादवन्नु नुडिदनु: “इल्लि याव नररु सायुत्तारो अवरु स्वर्गवन्नु गॆल्लुत्तारॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमाशीः प्रयुक्ता हि दक्षेण यजता पुरा।  
@@ -102,6 +117,13 @@ A blessing was pronounced on this spot by Daksha, when he was engaged in sacrifi
 Here is the gate of the kingdom of the Nishadas and it is from hatred for them that the Saraswati entered into the earth in order that the Nishadas might not see her. Here too is the sacred region of Chamashodbheda where the Saraswati once more became visible to them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! वीर! इदु पुण्यॆ, दिव्यॆ, अघवती सरस्वती नदियु. इदु सरस्वतियु अदृश्यळागुव स्थळ. इदु निषादराष्ट्रद द्वार. अवर मेलिन द्वेषदिंद, निषदरु अवळन्नु तिळियबारदु ऎंदु सरस्वतियु भूमियन्नु हॊक्कळु.
+
+इदु चमस चिलुमॆ. इल्लि सरस्वतियन्नु काणबहुदु. इल्लिये समुद्रवन्नु सेरुव दिव्य पुण्य नदिगळु अवळन्नु सेरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वारं निषादराष्ट्रस्य येषां दोषात् सरस्वती।  
@@ -129,6 +151,11 @@ Here is the gate of the kingdom of the Nishadas and it is from hatred for them t
 And here she is joined by other sacred rivers running seawards. O conqueror of foes, here is that sacred spot known by the name of Sindhu--where Lopamudra accepted the great sage Agastya as her lord and, O thou whose effulgence is like unto that of the sun, here is the sacred tirtha called Prabhasa, the favoured spot of Indra and which removeth all sins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! इदु सिंधु महातीर्थ. इल्लिये अगस्त्यनु लोपामुद्रॆयन्नु भेटियादनु मत्तु अवळु अवनन्नु पतियन्नागि वरिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् सिन्धोर्महत् तीर्थं यत्रागस्त्यमरिंदम।  
@@ -148,6 +175,11 @@ And here she is joined by other sacred rivers running seawards. O conqueror of f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भास्करद्युते! इदु इंद्रनिगॆ प्रियवाद, पुण्यवू पवित्रवू, पापनाशनवू आद प्रकाशिसुत्तिरुव प्रभास तीर्थ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -176,6 +208,15 @@ And here she is joined by other sacred rivers running seawards. O conqueror of f
 <details><summary>Ganguli</summary>
 
 Yonder is visible the region of Vishnupada. And here is the delightful and sacred river, Vipasa. From grief for the death of his sons the great sage Vasistha had thrown himself into this stream, after binding his limbs. And when he rose from the water, lo! he was unfettered. Look, O king with thy brothers at the sacred region of Kasmeera, frequented by holy sages.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लि विष्णुपाद ऎंब हॆसरिन उत्तम तीर्थवु काणुत्तदॆ. इदु परमपावनी रम्य विपाषा नदी.
+
+इल्लिये भगवान् ऋषि वसिष्ठनु पुत्रशोकदिंद तन्नन्नु ताने कट्टिकॊंडु बिद्दाग, एनू गायनोवुगळागदे पुनः मेलॆद्दिद्दनु[^bmr_03_130_130_1].
+
+[^bmr_03_130_130_1]: इदर कुरिताद कथॆयु आदिपर्वद 167ने अध्यायदल्लि बरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -210,6 +251,13 @@ Yonder is visible the region of Vishnupada. And here is the delightful and sacre
 <details><summary>Ganguli</summary>
 
 Here, O scion of Bharata's race, is the spot, where a conference took place between Agni and the sage Kasyapa, and also between Nahusha's son and the sages of the north.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! इदु सर्वपुण्यकारकवाद काश्मीरमंडल. ऋषिगळु वासवागिरुव ई प्रदेशवन्नु तम्मंदिरॊडनॆ नोडु.
+
+भारत! इल्लिये उत्तरद ऋषिगळॆल्लरू, नाहुष ययाति, अग्नि मत्तु काश्यपरु संवादवन्नु नडॆसिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -252,6 +300,11 @@ Here, O scion of Bharata's race, is the spot, where a conference took place betw
 And, O great prince, Yonder is the gate of the Manasasarovara. In the midst of this mountain, a gap hath been opened by Rama. And here.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! इल्लि काणिसुवुदु मानस सरोवरद द्वार. मळॆनीरिनिंद तुंबिद इदन्नु गिरिगळ मध्यदल्लि श्रीमत रामनु रचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् द्वारं महाराज मानसस्य प्रकाशते।  
@@ -280,6 +333,11 @@ And, O great prince, Yonder is the gate of the Manasasarovara. In the midst of t
 <details><summary>Ganguli</summary>
 
 O prince of prowess incapable of being baffled, is the well-known region of Vatikhanda, which, although adjacent to the gate of Videha, lieth on the north of it. And O bull among men, there is another very remarkable thing connected with this place,--namely, that on the waning of every yuga, the god Siva, having the power to assume any shape at will, may be seen with Uma and his followers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदु विदेहद उत्तरदल्लिरुव सत्यविक्रमक्कॆ प्रख्यातवाद वातिकषंड. इदर द्वारवन्नू यारू उल्लंघिसिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -317,6 +375,11 @@ O prince of prowess incapable of being baffled, is the well-known region of Vati
 <details><summary>Ganguli</summary>
 
 In Yonder lake also people desirous of securing welfare to the family, propitiate with sacrifices the holder of the great bow Pinaka, in the month of Chaitra. And persons of devotion having passions under control, performing their ablutions in this lake, become free from sins and, without doubt, attain to the holy regions. Here is the sacred tirtha called Ujjanaka, where the holy sage Vasistha with his wife Arundhati and also the sage Yavakri obtained tranquillity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदु उज्जानक ऎंब हॆसरिन मारुकट्टॆ. इल्लिये भगवानृषि वसिष्ठनु अरुंधतियॊडनॆ सुखवागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -378,6 +441,11 @@ In Yonder lake also people desirous of securing welfare to the family, propitiat
 Yonder is the lake Kausava, where grown the lotuses called Kausesaya, and here also is the sacred hermitage of Rukmini, where she attained peace, after conquering that evil passion, anger.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदु पद्मदष्टु कुशगळ हासिगॆयिरुव कुशवन सरोवर. इल्लिये कोपदिंद शांतगॊंड रुक्मिय आश्रमवू इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ह्रदश्च कुशवानेष यत्र पद्मं कुशेशयम्।  
@@ -412,6 +480,11 @@ Yonder is the lake Kausava, where grown the lotuses called Kausesaya, and here a
 <details><summary>Ganguli</summary>
 
 I think, O prince, that thou hast heard something about that man of meditations, Bhrigutunga. There, O king, before thee is that lofty peak.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवेय! समाधिगळ संकुलद कुरितु नीनु केळिद्दीयॆ. महाराज! नीनु भृगुतुंग महागिरियन्नु, यमुना नदिय जॊतॆ हरियुव जल मत्तु उपजल नदिगळन्नु नोडुत्तीयॆ. अल्लि उशीनरनु यागमाडि इंद्रनिंद पुरस्कृतगॊंडिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -494,6 +567,11 @@ O prince, behold the holy rivers Jala and Upajala, on either side of the Yamuna.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! भारत! अवनु देवतॆगळिगॆ समानने ऎंदु परीक्षिसलु इंद्र मत्तु अग्नियरु आ राजनल्लिगॆ बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां देवसमितिं तस्य वासवश्च विशाम्पते।  
@@ -524,6 +602,11 @@ O prince, behold the holy rivers Jala and Upajala, on either side of the Yamuna.
 By performing a sacrifice here, king Usinara surpassed in greatness Indra himself. And, O descendant of Bharata, desirous of testing Usinara's merit and also of bestowing boons on him, Indra and Agni presented themselves at his sacrificial ground. And Indra assuming the shape of a hawk, and Agni that of a pigeon, came up to that king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म उशीनरनन्नु परीक्षिसलु मत्तु वरगळन्नु नीडलु इंद्रनु ऒंदु गिडुगवागि मत्तु अग्नियु ऒंदु पारिवाळवागि अवन यज्ञशालॆगॆ आगमिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जिज्ञासमानौ वरदौ महात्मानमुशीनरम् ।  
@@ -549,6 +632,11 @@ By performing a sacrifice here, king Usinara surpassed in greatness Indra himsel
 And the pigeon in fear of the hawk, fell upon the king's thigh, seeking his protection.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! गिडुगद भयदिंद पारिवाळवु राजन तॊडॆयमेलॆ कुळितुकॊंडु भयपीडितगॊंडु रक्षणॆयन्नु केळितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊरू राज्ञः समासाद्य कपोतः श्येनजाद् भयात्।  
@@ -558,6 +646,11 @@ And the pigeon in fear of the hawk, fell upon the king's thigh, seeking his prot
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अपनी रक्षाके लिये आश्रय चाहनेवाला कबूतर बाजके भयसे डरकर राजाकी गोदीमें जा छिपा॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि श्येनकपोतदल्लि नूरामूवत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

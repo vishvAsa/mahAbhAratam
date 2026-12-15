@@ -14,6 +14,11 @@ title_full = "032 व्यासजीके प्रभावसे कुर
 
 व्यासजीके प्रभावसे कुरुक्षेत्रके युद्धमें मारे गये कौरव-पाण्डववीरोंका गङ्गाजीके जलसे प्रकट होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युद्धदल्लि मडिदवरॆल्लरन्नू व्यासनु तोरिसिदुदु (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "032 व्यासजीके प्रभावसे कुर
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'When night came, all those persons, having finished their evening rites, approached Vyasa.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: "रात्रियागलु अल्लि बंदु सेरिद्द ऎल्लरू आह्निकक्रियॆगळन्नु पूरैसि व्यासन बळि होदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -61,6 +71,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Dhritarashtra of righteous soul, with purified body and with mind solely directed towards it, sat there with the Pandavas and the Rishis in his company. The ladies of the royal household sat with Gandhari in a secluded spot. All the citizens and the inhabitants of the provinces ranged themselves according to their years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मात्मा धृतराष्ट्रनादरो पांडवरॊडनॆ शुद्ध एकमनस्सिनिंद ऋषिय बळि कुळितुकॊंडनु.
+
+गांधारियू कूड ऎल्ल नारियरॊडनॆ कुळितुकॊंडळु. पौरजनपद जनरू कूड ऎल्लरू वयस्सिगॆ तक्कंतॆ कुळितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रस्तु धर्मात्मा पाण्डवैः सहितस्तदा।  
@@ -86,6 +103,11 @@ Dhritarashtra of righteous soul, with purified body and with mind solely directe
 <details><summary>Ganguli</summary>
 
 Then the great ascetic, Vyasa, of mighty energy, bathing in the sacred waters of the Bhagirathi, summoned all the deceased warriors, viz., those that had fought on the side of the Pandavas, those that had fought for the Kauravas, including highly blessed kings belonging to diverse realms. At this, O Janamejaya, a deafening uproar was heard to arise from within the waters, resembling that which had formerly been heard of the forces of the Kurus and the Pandavas. Then those kings, headed by Bhishma and Drona, with all their troops, arose by thousands from the waters of the Bhagirathi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग महातेजस्वी महामुनि व्यासनु पुण्य भागीरथी जलदल्लि मिंदु सर्वलोकगळिंद पांडवर मत्तु कौरवर कडॆय ऎल्ल योधरन्नू, नानादेशनिवासिगळागिद्द महाभाग राजरन्नू आह्वानिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -128,6 +150,11 @@ Then the great ascetic, Vyasa, of mighty energy, bathing in the sacred waters of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! आग नीरिन कॆळगिनिंद हिंदॆ कुरुपांडवसेनॆगळल्लि हेगो हागॆ तुमुल शब्धवु केळिबंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुतुमुलः शब्दो जलान्ते जनमेजय।  
@@ -147,6 +174,11 @@ Then the great ascetic, Vyasa, of mighty energy, bathing in the sacred waters of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग नीरिनिंद मेलक्कॆ भीष्म-द्रोणरन्नु मुंदिट्टुकॊंडु ऎल्ल पार्थिवरू, सेनॆगळॊंदिगॆ, सहस्रारु संख्यॆगळल्लि मेलॆद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -171,6 +203,11 @@ Then the great ascetic, Vyasa, of mighty energy, bathing in the sacred waters of
 <details><summary>Ganguli</summary>
 
 There were Virata and Drupada, with their sons and forces. There were the sons of Draupadi and the son of Subhadra, and the Rakshasa Ghatotkacha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सैनिकरु मत्तु पुत्ररॊंदिगॆ विराट-द्रुपदरु, द्रौपदेयरु, सौभद्र, राक्षस घटोत्कच, कर्ण-दुर्योधनरु, महारथ शकुनि, दुःशासनने मॊदलाद धृतराष्ट्रन महारथ पुत्ररु, जरासंधन मग, भगदत्त, पार्थिव जलसंध, भूरिश्रव, शल, शल्य, सहोदररॊंदिगॆ वृषसेन, राजपुत्र लक्ष्मण, धृष्टद्युम्नन मग, शिखंडिय ऎल्ल मक्कळू, अनुजनॊंदिगॆ धृष्टकेतु, अचल, वृषक, राक्षस अलायुध, बाह्लीक, सोमदत्त, राज चेकितान - इवरु मत्तु इल्लि हेळिरद इन्नू अनेक अन्यरु ऎल्लरू बॆळगुत्तिरुव देहगळिंद नीरिन ऒळगिंद मेलॆद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -241,6 +278,13 @@ There were Karna and Duryodhana, and the mighty car-warrior Sakuni, and the othe
 These and many others, who for their number cannot be conveniently named, appeared on that occasion. All of them rose from the waters of the Bhagirathi, with resplendent bodies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव वीरन याव वेष, ध्वज, वाहनविद्दित्तो अदे रीतियल्लि आ नराधिपरु काणिसिकॊंडरु.
+
+ऎल्लरू दिव्यांबरगळन्नु धरिसिद्दरु. ऎल्लरू हॊळॆयुव कुंडलगळन्नु धरिसिद्दरु. ऎल्लरू वैरगळिल्लदे, निरहंकाररागि, क्रोध-असूयॆगळन्नु कळॆदुकॊंडिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य वीरस्य यो वेषो यो ध्वजो यच्च वाहनम्।  
@@ -268,6 +312,11 @@ These and many others, who for their number cannot be conveniently named, appear
 Those kings appeared, each clad in that dress and equipt with that standard and that vehicle which he had while fighting on the field. All of them were now robed in celestial vestments and all had brilliant ear-rings. They were free from all animosity and pride, and divested of wrath and jealousy. Gandharvas sang their praises, and bards waited on them, chanting their deeds. Robed in celestial vestments and wearing celestial garlands, each of them was waited upon by bands of Apsaras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वरु अवर गुणगानमाडुत्तिद्दरु. बंदिगळु अवरन्नु स्तुतिसुत्तिद्दरु. दिव्यमालॆ-वस्त्रगळन्नु धरिसिद्द अप्सरॆयर गणगळु अवरन्नु सुत्तुवरॆदिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धर्वैरुपगीयन्तः स्तूयमानाश्च वन्दिभिः ।  
@@ -291,6 +340,11 @@ Those kings appeared, each clad in that dress and equipt with that standard and 
 <details><summary>Ganguli</summary>
 
 At that time, through the puissance of his penances, the great ascetic, the son of Satyavati, gratified with Dhritarashtra, gave him celestial vision.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! आग सत्यवती पुत्र मुनियु प्रीतनागि तन्न तपोबलदिंद धृतराष्ट्रनिगॆ दिव्यदृष्टियन्नित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -318,6 +372,11 @@ At that time, through the puissance of his penances, the great ascetic, the son 
 Endued with celestial knowledge and strength, Gandhari of great fame saw all her children as also all that had been slain in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिव्यज्ञानबलविद्दिद्द यशस्विनी गांधारियु रणदल्लि हतरागिद्द आ पुत्ररन्नू अन्य ऎल्लरन्नू नोडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्यज्ञानबलोपेता गान्धारी च यशस्विनी।  
@@ -337,6 +396,11 @@ Endued with celestial knowledge and strength, Gandhari of great fame saw all her
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परमाद्भुतवू, अचिंत्यवू, रोमांचकारियू आगिद्द अदन्नु सर्वजनरू कण्णुरॆप्पॆगळन्नू बडियदे विस्मितरागि नोडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -361,6 +425,11 @@ Endued with celestial knowledge and strength, Gandhari of great fame saw all her
 <details><summary>Ganguli</summary>
 
 All persons assembled there beheld with steadfast gaze and hearts filled with wonder that amazing and inconceivable phenomenon which made the hair on their bodies stand on its end. It looked like a high carnival of gladdened men and women. That wondrous scene looked like a picture painted on the canvas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हर्षोद्गारगैयुत्तिद्द नरनारियरिंद कूडिद्द आ उग्र महोत्सववु तॆरॆय मेलिन चित्रदंतॆये काणिसुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -388,6 +457,11 @@ All persons assembled there beheld with steadfast gaze and hearts filled with wo
 Dhritarashtra, beholding all those heroes, with his celestial vision obtained through the grace of that sage, became full of joy, O chief of Bharata's race."'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! धृतराष्ट्रनादरो आ मुनिय अनुग्रहदिंद पडॆद दिव्यदृष्टियिंद अवरॆल्लरन्नू नोडि अत्यंत मुदितनादनु."
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रस्तु तान्‌ सर्वान् पश्यन्‌ दिव्येन चक्षुषा।  
@@ -397,6 +471,11 @@ Dhritarashtra, beholding all those heroes, with his celestial vision obtained th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतश्रेष्ठ! राजा धृतराष्ट्र मुनिवर व्यासकी कृपासे मिले हुए दिव्य नेत्रोंद्वारा अपने समस्त पुत्रों और सम्बन्धियोंको देखते हुए आनन्दमग्न हो गये॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि आश्रमवासिकपर्वदल्लि पुत्रदर्शनपर्वदल्लि भीष्मादिदर्शन ऎन्नुव नल्वत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "293 पराशरगीता—शूद्रके लिय�
 
 पराशरगीता—शूद्रके लिये सेवावृत्तिकी प्रधानता, सत्संगकी महिमा और चारों वर्णोंके धर्मपालनका महत्त्व
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वर्णाश्रमधर्मद पालनॆय महत्व (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "293 पराशरगीता—शूद्रके लिय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पराशरनु हेळिदनु: “मूरु वर्णदवर सेवॆय वृत्तिये शूद्रनिगॆ शुभदायकवादुदु. प्रीतियिंद माडुव ई वृत्तिये सदा अवनन्नु धर्मिष्ठनन्नागि माडुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -54,6 +64,11 @@ _पराशरजी कहते हैं—_ राजन्! शूद्�
 "Parasara said, 'Nobody in this world does good to another. Nobody is seen to make gifts to others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पितृपितामहर निर्दिष्टवाद अन्य वृत्तियु इल्लदिद्दरॆ शूद्रनु बेरॆ याव वृत्तियन्नू अवलंबिसबारदु. मूरु वर्णदवर सेवॆयल्लिये तॊडगिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृत्तिश्चेन्नास्ति शूद्रस्य पितृपैतामही ध्रुवा।  
@@ -73,6 +88,11 @@ _पराशरजी कहते हैं—_ राजन्! शूद्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मदर्शि सत्पुरुषर संसर्गवु शोभिसुत्तदॆ. नित्यवू सर्वावस्थॆगळल्लियू असत्पुरुषर सहवासवन्नु माडबारदॆंदु नन्न मतवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +119,11 @@ _पराशरजी कहते हैं—_ राजन्! शूद्�
 All persons are seen to act for their own selves.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उदयपर्वतदल्लिरुव वस्तुवु सूर्यन निकटसान्निध्यदिंद हेगॆ प्रकाशिसुत्तदॆयो हागॆ सत्पुरुषर सान्निध्यदिंद हीनवर्णदवरू शोभिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथोदयगिरौ द्रव्यं संनिकर्षेण दीप्यते।  
@@ -122,6 +147,13 @@ All persons are seen to act for their own selves.
 <details><summary>Ganguli</summary>
 
 People are seen to cast off their very parents and their uterine brothers when these cease to be affectionate.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बिळी बट्टॆयु याव बण्णवन्नु हाकुत्तेवो आ बण्णवन्नु पडॆदुकॊळ्ळुवंतॆ, यारॊंदिगॆ संगमाडुत्तेवो अवरंतॆये नावू आगुत्तेवॆ ऎन्नुवुदन्नु नन्निंद तिळि.[^bmr_12_282_282_1]
+
+[^bmr_12_282_282_1]: बॆळ्ळगिरुव बट्टॆयु याव बण्णवन्नादरू हॊंदुवंतॆ, मनुष्यनु सत्पुरुषर सहवासवन्नु माडिदरॆ सद्गुणियागुत्तानॆ. दुष्टर सहवासवन्नु माडिदरॆ दुर्गुणियागुत्तानॆ. (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -150,6 +182,11 @@ People are seen to cast off their very parents and their uterine brothers when t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद सद्गुणगळन्नु प्रीतिसु. दोषगळल्लि ऎंदू प्रीतियिरदिरलि. इल्लि मर्त्यर जीवनवु अनित्यवू चंचलवू आगिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् गुणेषु रज्येथा मा दोषेषु कदाचन।  
@@ -176,6 +213,13 @@ People are seen to cast off their very parents and their uterine brothers when t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बुद्धिवंतनु सुख अथवा दुःखदल्लिरलि, शुभकर्मगळन्ने माडुत्तिद्दरॆ अवनु कल्याणवन्ने काणुत्तानॆ. [^bmr_12_282_282_2]
+
+[^bmr_12_282_282_2]: तंत्राणीह (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखे वा यदि वा दुःखे वर्तमानो विचक्षणः।  
@@ -195,6 +239,11 @@ People are seen to cast off their very parents and their uterine brothers when t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ अदु महाफलवन्नु कॊडुत्तादादरू मेधावियु धर्मविरुद्ध कर्मगळन्नु माडबारदु. एकॆंदरॆ अंतह कर्मगळु अहितवादवु ऎंदु हेळिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -217,6 +266,11 @@ People are seen to cast off their very parents and their uterine brothers when t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रजॆगळन्नु रक्षिसद राजनु सहास्रारु गोवुगळन्नु अपहरिसि दानमाडिदरॆ अवनु हॆसरिगॆ मात्र दानियॆनिसिकॊळ्ळुत्तानॆये हॊरतु अंतह राजनु कळ्ळने आगुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +300,11 @@ People are seen to cast off their very parents and their uterine brothers when t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्वयंभुवु मॊदलु लोक पूजित ब्रह्मनन्नु सृष्टिसिदनु. ब्रह्मनु सर्वलोकगळ धारणॆमाडलु पर्जन्य ऎंब पुत्रनन्नु सृष्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयम्भूरसृजच्चाग्रे धातारं लोकसत्कृतम् ।  
@@ -271,6 +330,11 @@ People are seen to cast off their very parents and their uterine brothers when t
 <details><summary>Ganguli</summary>
 
 What need be said then or relatives of other degrees? Gifts to a distinguished person and acceptance of the gifts made by a distinguished person both lead to equal merit. Of these two acts, however, the making of a gift is superior to the acceptance of a gift. That wealth which is acquired by proper means and increased also by proper means, should be protected with care for the sake of acquiring virtue. This is an accepted truth. One desirous of acquiring righteousness should never earn wealth by means involving injury to others. One should accomplish one's acts according to one's power, without zealously pursuing wealth. By giving water, whether cold or heated by fire, with a devoted mind, unto a (thirsty) guest, according to the best of one's power, one earns the merit that attaches to the act of giving food to a hungry man.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु अर्चिसि वैश्यरु जीविकॆगागि कृषि-वाणिज्य-पशुपालनॆ मॊदलादवुगळन्नु माडिकॊंडु समृद्धशालियागुत्तारॆ. क्षत्रियरु आ संपत्तन्नु रक्षिसुववरागुत्तारॆ. ब्राह्मणरु कुटिलतॆ, शठत्व मत्तु क्रोधरहितरागि हव्यकव्यगळल्लि निपुणरागि वैश्यर संपत्तन्नु सदुपयोगक्कॆ तॊडगिसलि. शूद्ररु भूमिशुद्धि मॊदलाद कार्यगळन्नु माडलि. हीगॆ ऎल्लरू स्वकर्मगळन्नु माडिदरॆ धर्मभ्रष्टवागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -302,6 +366,11 @@ The high-souled Rantideva obtained success in all the worlds by worshipping the 
 Everyone should, therefore, do his best for freeing himself from those debts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मवु नष्टवागिरदे इद्दरॆ प्रजॆगळु सुखिगळागुत्तारॆ. राजेंद्र! अवर सुखदिंद दिवियल्लि देवतॆगळु मोदिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्रणष्टे ततो धर्मे भवन्ति सुखिताः प्रजाः।  
@@ -331,6 +400,11 @@ One frees oneself from one's debt to the great Rishis by studying the Vedas. One
 Then, again, Asita and Devala, and Narada and Parvata, and Karkshivat, and Jamadagni's son Rama, and Tandya possessed of cleansed soul, and Vasishtha, and Jamadagni, and Viswamitra and Atri, and Bharadwaja, and Harismasru, and Kundadhara, and Srutasravas,--these great Rishis, by adoring Vishnu with concentrated minds with the aid of Richs, and by penances, succeeded in attaining to success through the grace of that great deity endued with intelligence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्येंद्र! आदुदरिंद सततवू नियतेंद्रियनागि प्रजॆगळन्नु रक्षिसुव नृप, वेदाध्ययन माडुव विप्र, धनसंपादनॆयल्लिरुव वैश्य, मत्तु शुश्रूषणॆयल्लिरुव शूद्र – ऎल्लरू तम्म धर्मदल्लिरुवुदरिंद लोकमान्यरागुत्तारॆ. अन्यथा अवरु स्वधर्मदिंद च्युतरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् यो रक्षति नृपः स धर्मेणेति पूज्यते।  
@@ -352,6 +426,11 @@ Then, again, Asita and Devala, and Narada and Parvata, and Karkshivat, and Jamad
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्राणसंताप पूर्वक न्यायदिंद गळिसिद ऒंदु कवडॆय नाण्यवन्नादरू दानवागित्तरॆ अदे महाफलवन्नु नीडुत्तदॆ. हीगिरुवाग न्यायदिंद गळिसिद सहस्रारु अन्य पदार्थगळन्नु दानमाडिदरॆ अदर फलद कुरितु हेळुवुदेनिदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -378,6 +457,11 @@ Then, again, Asita and Devala, and Narada and Parvata, and Karkshivat, and Jamad
 Many undeserving men, by adoring that good deity, obtained great distinction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! ब्राह्मणरन्नु सत्करिसि दानमाडुववनु एनन्नु हेगॆ दानमाडुत्तानो अदर फलवन्नु नित्यवू हागॆये बोगिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्कृत्य हि द्विजातिभ्यो यो ददाति नराधिपः।  
@@ -401,6 +485,11 @@ Many undeserving men, by adoring that good deity, obtained great distinction.
 <details><summary>Ganguli</summary>
 
 One should not seek for advancement by achieving any wicked or censurable act. That wealth which is earned by righteous ways is true wealth. Fie on that wealth, however, which is earned by unrighteous means. Righteousness is eternal. It should never, in this world, be abandoned from desire of wealth. That righteous-souled person who keeps his sacred fire and offers his daily adorations to the deities is regarded as the foremost of righteous persons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वयं होगि दानवन्नित्तु संतुष्टगॊळिसुवुदन्नु उत्तम दानवॆंदु प्रशंसिसुत्तारॆ. केळिद नंतर कॊडुव दानक्कॆ मध्यम श्रेणिय दानवॆंदु तिळिदवरु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -438,6 +527,13 @@ All the Vedas, O foremost of kings, are established on the three sacred fires (c
 That man who, casting off all feelings of pride, humbly waits upon and serves them that are venerable for age, who is possessed of learning and destitute of lust, who looketh upon all creatures with an eye of love, who has no wealth, who is righteous in his acts, and who is destitute of the desire of inflicting any kind of harm (upon any one), that truly respectable man is worshipped in this world by those that are good and pious.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनादरणॆ मत्तु अश्रद्धॆयिंद माडिद दानवन्नु सत्यवादी मुनिगळु अधमश्रेणिय दानवॆन्नुत्तारॆ.
+
+नीरिनल्लि मुळुगुत्तिरुवनु मेलेळलु विविध प्रयत्नगळन्नु माडुवंतॆ, मनुष्यनु संसारसमुद्रदिंद पारागलु सदा प्रयत्नवन्नु माडुत्तिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवज्ञया दीयते यत् तथैवाश्रद्धयापि वा।  
@@ -460,6 +556,11 @@ That man who, casting off all feelings of pride, humbly waits upon and serves th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विप्रनु दमॆयिंद शोभिसुत्तानॆ. क्षत्रियनु विजयदिंद, वैश्यनु धनदिंद मत्तु शूद्रनु नित्य दक्षतॆयिंद शोभिसुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमेन शोभते विप्रः क्षत्रियो विजयेन तु।  
@@ -469,6 +570,11 @@ That man who, casting off all feelings of pride, humbly waits upon and serves th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मण इन्द्रियसंयमसे, क्षत्रिय युद्धमें विजय पानेसे, वैश्य न्यायपूर्वक उपार्जित धनसे और शूद्र सदा सेवाकार्यमें कुशलताका परिचय देनेसे शोभा पाता है॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि पराशरगीता ऎन्नुव इन्नूराऎंभत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

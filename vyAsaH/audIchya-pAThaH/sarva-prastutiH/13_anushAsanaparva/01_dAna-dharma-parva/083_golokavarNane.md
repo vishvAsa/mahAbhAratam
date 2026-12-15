@@ -14,6 +14,11 @@ title_full = "083 ब्रह्माजीका इन्द्रसे ग
 
 ब्रह्माजीका इन्द्रसे गोलोक और गौओंका उत्कर्ष बताना और गौओंको वरदान देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्रह्मनु इंद्रनिगॆ गोवुगळ मत्तु गोलोकगळ उत्कर्षवन्नु हेळिदुदु (1-47).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "083 ब्रह्माजीका इन्द्रसे ग
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'They who make gifts of kine, and who subsist upon the remnants of things offered as libations on the sacred fire, are regarded, O Yudhishthira, as always performing sacrifices of every kind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “युधिष्ठिर! नित्यवू गोवुगळन्नु दानमाडुव मत्तु यज्ञशिष्टवन्नु भुंजिसुववनिगॆ नित्य अन्नदानमाडिद मत्तु यज्ञमाडिद फलवु लभिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 No sacrifice can be performed without the aid of curds and ghee. The very character as sacrifice which sacrifices have, depends upon ghee. Hence ghee (or, the cow from which it is produced) is regarded as the very root of sacrifice. Of all kinds of gifts, the gift of kine is applauded as the highest. Kine are the foremost of all things. Themselves sacred, they are the best of cleansers and sanctifiers. People should cherish kine for obtaining prosperity and even peace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊसरु-तुप्पगळिल्लदे यज्ञवु संपन्नवागुवुदिल्ल. अवुगळिंदले यज्ञक्कॆ यज्ञत्ववु प्राप्तवागुत्तदॆ. आदुदरिंदले गोवु यज्ञक्कॆ मूलवॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋते दधि घृतेनेह न यज्ञः सम्प्रवर्तते।  
@@ -87,6 +102,11 @@ No sacrifice can be performed without the aid of curds and ghee. The very charac
 <details><summary>Ganguli</summary>
 
 The milk, curds, and ghee that kine yield are capable of cleansing one from every kind of sin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल दानक्किंतलू गोदानवन्नु प्रशंसिसुत्तारॆ. गोवुगळु श्रेष्ठवादवुगळु, पवित्रवादवुगळु, पावनवु मत्तु उत्तमोत्तमवादवुगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +134,11 @@ The milk, curds, and ghee that kine yield are capable of cleansing one from ever
 Kine are said to represent the highest energy both in this world and the world that is above.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुष्टिगागि मत्तु शांतिगागि गोविन सेवॆमाडबेकु. गोविन हालु, मॊसरु मत्तु तुप्प इवु सर्वपापगळिंद मुक्तरन्नागिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुष्ट्यर्थमेताः सेवेत शान्त्यर्थमपि चैव ह।  
@@ -137,6 +162,11 @@ Kine are said to represent the highest energy both in this world and the world t
 <details><summary>Ganguli</summary>
 
 There is nothing that is more sacred or sanctifying than kine, O chief of Bharata's race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! इहलोकदल्लि मत्तु परलोकदल्लि गोवुगळु परमतेजस्विगळॆंदु हेळुत्तारॆ. गोवुगळिगिंत परम पवित्रवादुदु बेरॆ यावुदू इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -164,6 +194,11 @@ There is nothing that is more sacred or sanctifying than kine, O chief of Bharat
 In this connection is recited the ancient narrative, O Yudhishthira, of the discourse between the Grandsire and the chief of celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! ई विषयदल्लि पुरातन इतिहासवाद पितामह मत्तु इंद्रर संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -187,6 +222,11 @@ In this connection is recited the ancient narrative, O Yudhishthira, of the disc
 <details><summary>Ganguli</summary>
 
 After the Daityas had been defeated and Sakra had become the lord of the three worlds all creatures grew in prosperity and became devoted to the true religion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रनु दैत्यरन्नु पराभवगॊळिसि त्रिभुवनगळ ईश्वरनादाग सर्व प्रजॆगळू सत्यधर्मपरायणरागिद्दुकॊंडु मुदितरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -222,6 +262,17 @@ After the Daityas had been defeated and Sakra had become the lord of the three w
 Then, on one occasion, the Rishis, the Gandharvas, the Kinnaras, the Uragas, the Rakshasas, the Deities, the Asuras, the winged creatures and the Prajapatis, O thou of Kuru's race, all assembled together and adored the Grandsire.
 
 There were Narada and Parvata and Viswavasu and Haha-Huhu, who sang in celestial strains for adoring that puissant lord of all creatures. The deity of wind bore thither the fragrance of celestial flowers. The Seasons also, in their embodied forms, bore the perfumes of flowers peculiar to each, unto that conclave of celestials, that gathering of all creatures of the universe, where celestial maidens danced and sang in accompaniment with celestial music. In the midst of that assembly, Indra, saluting the Lord of all the deities and bowing his head unto him with reverence, asked him, saying, 'I desire, O Grandsire, to know why the region of kine is higher, O holy one, than the region of the deities themselves who are the lords of all the worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! आग ऒम्मॆ ऋषिगळु, गंधर्वरु, किन्नर-उरग-राक्षसरु, देव-असुर-सुपर्णरु प्रजॆगळॊंदिगॆ पितामहनन्नु उपासिसुत्तिद्दरु.
+
+नारद-पर्वतरू, विश्वावसु, हहा मत्तु हुहू इवरू कूड दिव्य ताळ-गानगळिंद प्रभुवन्नु उपासिसुत्तिद्दरु.
+
+पवननु अल्लिगॆ दिव्य पुष्पगळन्नु हॊत्तुतंदनु. ऋतुगळु प्रत्येक प्रत्येकवागि सुगंधित पुष्पगळन्नु तंदवु.
+
+आ देवतॆगळ मत्तु सर्वभूतगळ समागमदल्लि दिव्यवाद्यगळु मॊळगुत्तिरलु मत्तु दिव्यस्त्रीयरु मत्तु चारणरु सुत्तुवरॆदिरलु इंद्रनु देवेशनन्नु अभिवादिसि नमस्करिसि केळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -266,6 +317,11 @@ There were Narada and Parvata and Viswavasu and Haha-Huhu, who sang in celestial
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! पितामह! याव कारणक्कागि गोलोकवु देवतॆगळ मत्तु लोकपालर लोकगळिगिंतलू मेलिदॆ? ई विषयवन्नु तिळिय बयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवानां भगवन् कस्माल्लोकेशानां पितामह।  
@@ -289,6 +345,11 @@ There were Narada and Parvata and Viswavasu and Haha-Huhu, who sang in celestial
 <details><summary>Ganguli</summary>
 
 What austerities, what Brahmacharya, O lord, did kine perform in consequence of which they are able to reside happily in a region that is even above that of the deities?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईश्वर! अवरु याव तपस्सन्नु माडिदरॆंदु अथवा ब्रह्मचर्यवन्नु नडॆसिदरॆंदु गोवुगळु रजोगुणरहितरागि सुखदिंद वासिसुत्तिद्दारॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -322,6 +383,13 @@ What austerities, what Brahmacharya, O lord, did kine perform in consequence of 
 <details><summary>Ganguli</summary>
 
 Thus addressed by Indra, Brahman said unto the slayer of Vala, 'Thou hast always, O slayer of Vala, disregarded kine. Hence, thou art not acquainted with the glorious pre-eminence of kine. Listen now to me, O puissant one, as I explain to thee the high energy and glorious pre-eminence of kine, O chief of the celestials! Kine have been said to be the limbs of sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग ब्रह्मनु बलनिषूदन शक्रनिगॆ हेळिदनु: “बलनिषूदन! नित्यवू नीनु गोवुगळन्नु अनादरिसुत्तिद्दीयॆ.
+
+प्रभो! आदुदरिंद नीनु अवुगळ महात्मॆयन्नु तिळिदिल्ल. सुरर्षभ! गोवुगळ प्रभाववन्नू परम महात्मॆयन्नू हेळुत्तेनॆ. केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -359,6 +427,11 @@ Thus addressed by Indra, Brahman said unto the slayer of Vala, 'Thou hast always
 They represent sacrifice itself, O Vasava!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासव! गोवुगळन्नु यज्ञांगवॆंदू साक्षात् यज्ञवे ऎंदू हेळुत्तारॆ. एकॆंदरॆ अवुगळिल्लदे यज्ञवे नडॆयुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञांगं कथिता गावो यज्ञ एव च वासव।  
@@ -385,6 +458,11 @@ They represent sacrifice itself, O Vasava!
 Without them, there can be no sacrifice. With their milk and the Havi produced therefrom, they uphold all creatures.
 
 Their male calves are engaged in assisting at tillage and thereby produce diverse kinds of paddy and other seeds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गोवुगळु हालु-हविस्सुगळिंद प्रजॆगळन्नु पालिसुत्तवॆ. इवुगळल्लि हुट्टुव गंडुकरुगळु कृषिय कॆलसक्कॆ अनुवागुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -418,6 +496,15 @@ Their male calves are engaged in assisting at tillage and thereby produce divers
 <details><summary>Ganguli</summary>
 
 From them flow sacrifices and Havya and Kavya, and milk and curds and ghee. Hence, O chief of the deities, kine are sacred. Afflicted by hunger and thirst, they bear diverse burdens. Kine support the Munis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गोवुगळु धान्यगळन्नू विविध बीजगळन्नू उत्पादिसुत्तवॆ. अदरिंदले ऎल्लॆडॆ यज्ञगळु मत्तु हव्य-कव्यगळु[^bmr_13_082_82_1] नडॆयुत्तवॆ.
+
+[^bmr_13_082_82_1]: देवतॆगळिगॆ कॊडुव आहुतियु हव्य मत्तु पितृगळिगॆ कॊडुव आहुतियु कव्य (भारत दर्शन).
+
+सुराधिप! पुण्यरूपी गोवुगळु हालु, मॊसरु मत्तु तुप्पवन्नु नीडुत्तवॆ. ऎत्तुगळु हसिवु-बायारिकॆगळिंद बळलिद्दरू विविध भारगळन्नु हॊरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -454,6 +541,11 @@ From them flow sacrifices and Havya and Kavya, and milk and curds and ghee. Henc
 They uphold all creatures by diverse acts, O Vasava, kine are guileless in their behaviour. In consequence of such behaviour and of many well-performed acts, they are enabled to live always in regions that are even above ours.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ गोवुगळु तम्म कर्मगळिंद मुनिगळन्नु मत्तु प्रजॆगळन्नु परिपालिसुत्तवॆ. वासव! अवुगळ व्यवहारगळल्लि कौटिल्यवॆंबुदे इल्ल. सदा सत्कर्मगळल्लिये तॊडगिरुत्तवॆ. ई कारणगळिंदले गोवुगळु सदैव नमगिंतलू मेलिन लोकदल्लि वासिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुनींश्च धारयन्तीह प्रजाश्चैवापि कर्मणा।  
@@ -484,6 +576,11 @@ They uphold all creatures by diverse acts, O Vasava, kine are guileless in their
 <details><summary>Ganguli</summary>
 
 I have thus explained to thee today, O thou of a hundred sacrifices, the reason, O Sakra of kine residing in a place that is high above that of the deities. Kine obtained many excellent forms, O Vasava, and are themselves givers of boons (to others).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्र! शतक्रतो! हीगॆ गोवुगळु देवतॆगळिगिंत मेलिन लोकगळल्लि वासिसुवुदक्कॆ कारणवन्नु हेळिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -517,6 +614,13 @@ I have thus explained to thee today, O thou of a hundred sacrifices, the reason,
 <details><summary>Ganguli</summary>
 
 They are called Surabhis. Of sacred deeds and endued with many auspicious indications, they are highly sanctifying Listen to me also, O slayer of Vala, as I tell thee in detail the reason why kine,--the offspring of Surabhi,--have descended on the earth, O best of the deities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासव! इष्टे अल्लदे पुण्यकर्मिगळाद पावन मत्तु शुभलक्षणयुत सुरभिय मक्कळाद गोवुगळु वरवन्नु पडॆदुकॊंडिवॆ मत्तु वरवन्नु नीडुत्तवॆ कूड.
+
+सुरसत्तम! बलसूदन! याव कारणदिंद सुरभिय मक्कळाद गोवुगळु भूलोकक्कॆ होदवु ऎन्नुवुदन्नु संपूर्णवागि हेळुत्तेनॆ. केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -558,6 +662,15 @@ In day of yore, O son, when in the Devayuga the high soused Danavas became lords
 Beholding the great goddess Aditi thus undergoing the severest austerities, the daughter of Daksha, viz., the illustrious Surabhi, herself devoted to righteousness, similarly underwent very severe austerities upon the breast of the delightful mountains of Kailasa that are resorted to by both the deities and the Gandharvas. Established on the highest Yoga she also stood upon one leg for eleven thousand years. The deities with the Rishis and the great Nagas all became scorched with the severity of her penances. Repairing thither with me, all of them began to adore that auspicious goddess. I then addressed that goddess endued with penances and said, 'O goddess, O thou of faultless conduct, for what purpose, dost thou undergo such severe austerities. O highly blessed one, I am gratified with thy penances, O beautiful one!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! हिंदॆ देवयुगदल्लि महात्म दैत्रेंद्ररु त्रिलोकगळन्नु आळुत्तिरुवाग, अदितियु पुत्रनिगागि नित्यवू ऒंदे कालमेलॆ निंतु घोरवाद मत्तु दुश्चरवाद तपस्सन्नु तपिसुत्तिरुवाग, मत्तु विष्णुवु अवळ गर्भवन्नु सेरिदागिन समयवदु. [^bmr_13_082_82_2]
+
+[^bmr_13_082_82_2]: देवेंद्रेषु (गीता प्रॆस्).
+
+महादेवी अदितियु महातपस्सन्नु तपिसुत्तिरुवुदन्नु नोडि सुरभि ऎंब हॆसरिन दक्षन पुत्रियू कूड धर्मपरायणळागि हृष्टळागि देवगंधर्वरु सेविसुत्तिद्द रम्य कैलासशिखरदल्लि घोर तपस्सन्नु तपिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा देवयुगे तात देवेन्द्रेषु महात्मसु ॥ २५ ॥  
@@ -597,6 +710,11 @@ Beholding the great goddess Aditi thus undergoing the severest austerities, the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हन्नॊंदु साविर वर्षगळ पर्यंत परम योगस्थितळागि अवळु ऒंदे कालिन मेलॆ निंतिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कैलासशिखरे रम्ये देवगन्धर्वसेविते ।  
@@ -622,6 +740,13 @@ Beholding the great goddess Aditi thus undergoing the severest austerities, the 
 <details><summary>Ganguli</summary>
 
 Do thou, O goddess, solicit what boon thou desirest. I shall grant thee whatever thou mayst ask.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋषि-महा उरगगळॊंदिगॆ देवतॆगळू कूड अवळ आ तपस्सिनिंद संतप्तरादरु. आग अवरॊंदिगॆ नानु आ शुभॆयु इरुवल्लि उपस्थितरादॆवु.
+
+आग नानु आ तपसान्वितॆ देवियल्लि केळिदॆ: “देवि! अनिंदिते! याव कारणदिंद नीनु ई घोर तपस्सन्नु तपिसुत्तिद्दीयॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -650,6 +775,11 @@ Do thou, O goddess, solicit what boon thou desirest. I shall grant thee whatever
 Even these were my words unto her, O Purandara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरंदर! आग नानु “महाभागे! शोभने! देवी! नानु प्रीतनागिद्देनॆ. वरवन्नु वरिसु. कॊडुत्तेनॆ.” ऎंदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमर्थं तप्यसे देवि तपो घोरमनिन्दिते।  
@@ -675,6 +805,11 @@ Even these were my words unto her, O Purandara.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुरभियु हेळिदळु: “भगवन्! लोकपितामह! अनघ! नीनु ननगॆ वरवन्नित्तिद्दीयॆ. इंदु नीनु नन्न मेलॆ प्रीतनागिरुवॆयादरॆ अदे नन्न वरवु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -704,6 +839,11 @@ _सुरभीने कहा—_ भगवन्! निष्पाप ल�
 <details><summary>Ganguli</summary>
 
 Thus addressed by me, Surabhi answered me, saying, 'I have no need, O Grandsire, of boons. Even this, O sinless one, is a great boon to me that thou hast been gratified with me.' Unto the illustrious Surabhi, O chief of the celestials who said so unto me, O lord of Sachi, I answered even in these words, O foremost of the deities, viz., 'O goddess, at this exhibition of thy freedom from cupidity and desire and at these penances of thine, O thou of beautiful face, I have been exceedingly gratified.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “त्रिदशेश्वर! देवेंद्र! शचीपते! हागॆ हेळिद देवी सुरभिगॆ नानु एनु हेळिदॆ ऎन्नुवुदन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -738,6 +878,13 @@ _ब्रह्माजीने कहा—_ देवेश्वर! द�
 I, therefore, grant thee the boon of immortality. Thou shalt dwell in a region that is higher than the three worlds, through my grace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“देवि! लोभ-कामनॆगळिल्लदे नीनु शुभ तपस्सन्नाचरिसिरुवॆ. आदुदरिंद प्रसन्ननाद नानु निनगॆ अमरत्वद वरवन्नु नीडुत्तेनॆ. [^bmr_13_082_82_3]
+
+[^bmr_13_082_82_3]: शुभानने (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलोभकाम्यया देवि तपसा च शुभानने।  
@@ -768,6 +915,11 @@ I, therefore, grant thee the boon of immortality. Thou shalt dwell in a region t
 That region shall be known to all by the name of Goloka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न कृपॆयिंद नीनु मूरु लोकगळिगू मेलिरुव लोकदल्लि वासिसुत्तीयॆ. अदु गोलोकवॆंदु विख्यातवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयाणामपि लोकानामुपरिष्टान्निवत्स्यसि ।  
@@ -787,6 +939,11 @@ That region shall be known to all by the name of Goloka.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाभागे! निन्न सर्व शुभ संतानगळू – सुतरु मत्तु सुतॆयरु – मनुष्यरल्लि उपयुक्त कर्मगळन्नु माडुत्ता भूलोकदल्लि वासिसुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -811,6 +968,11 @@ That region shall be known to all by the name of Goloka.
 <details><summary>Ganguli</summary>
 
 Thy offspring, ever engaged in doing good acts, will reside in the world of men. In fact, O highly blessed one, thy daughters will reside there. All kinds of enjoyment, celestial and human, that thou mayst think of, will immediately be thine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवी! शुभे! नीनु मनस्सिनल्लि चिंतिसुव देव-मनुष्य भोगगळु लभिसुत्तवॆ. स्वर्गसुखवू दॊरॆयुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -844,6 +1006,13 @@ Thy offspring, ever engaged in doing good acts, will reside in the world of men.
 Whatever happiness exists in Heaven, will also be thine, O blessed one.' The regions, O thou of a hundred eyes, that are Surabhi's are endued with means for the gratification of every wish. Neither Death, nor Decrepitude, nor fire, can overcome its denizens.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहस्राक्ष! अवळ लोकगळु सर्वकामगळिंदलू संपन्नवागिवॆ. अल्लि मृत्युवागली, मुप्पागली, बॆंकिय बाधॆयागली इल्ल. वासव! अल्लि दैन्यभावविल्ल. यावुदे अशुभभावगळू इल्ल. [^bmr_13_082_82_4]
+
+[^bmr_13_082_82_4]: दैवं (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्या लोकाः सहस्राक्ष सर्वकामसमन्विताः।  
@@ -868,6 +1037,13 @@ Whatever happiness exists in Heaven, will also be thine, O blessed one.' The reg
 <details><summary>Ganguli</summary>
 
 No ill luck, O Vasava, exists there. Many delightful woods, and delightful ornaments and objects of beauty may be seen there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि दिव्य अरण्यगळू दिव्य भवनगळू इवॆ. वासव! अल्लि बेकादल्लि होगबल्ल सुसज्जित विमानगळिवॆ. [^bmr_13_082_82_5]
+
+[^bmr_13_082_82_5]: सुयुक्तानि (गीता प्रॆस्/भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -902,6 +1078,15 @@ No ill luck, O Vasava, exists there. Many delightful woods, and delightful ornam
 <details><summary>Ganguli</summary>
 
 There many beautiful cars, all excellently equipped, which move at the will of the rider, may be seen, O Vasava, O thou of eyes like lotus-petals, it is only by Brahmacharya, by penances, by Truth, by self-restraint, by gifts, by diverse kinds of righteous deeds, by sojourns to sacred waters, in fact, by severe austerities and righteous acts well-performed, that one can attain to Goloka.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुष्कराक्ष! विविध व्रतगळु, पुण्यकर्मगळु, तीर्थयात्रॆ, महातपस्सु, मत्तु सत्कर्मगळ अनुष्ठान इवुगळिंद गोलोकक्कॆ होगलु साध्यवागुत्तदॆ. [^bmr_13_082_82_6] [^bmr_13_082_82_7]
+
+[^bmr_13_082_82_6]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: ब्रह्मचर्येण तपसा यत्नेन च दमेन च।   (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_13_082_82_7]: दानैश्च (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -941,6 +1126,11 @@ Thou hast asked me, O Sakra, and I have answered the in full, O slayer of Asuras
 "Bhishma continued, 'Having heard these words of the self-born Brahman, O Yudhishthira, Sakra of a thousand eyes began from that time to worship kine every day and to show them the greatest respect.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्र! अरिसूदन! हीगॆ नानु गोवुगळ विषयदल्लि ऎल्लवन्नू हेळिद्देनॆ. इन्नु मुंदादरू नीनु गोवुगळन्नु अनादरिसबेड.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते सर्वमाख्यातं मया शक्रानुपृच्छते ॥ ४४ ॥  
@@ -973,6 +1163,11 @@ Thou hast asked me, O Sakra, and I have answered the in full, O slayer of Asuras
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “युधिष्ठिर! इदन्नु केळि सहस्राक्षनु नित्यवू गोवुगळन्नु पूजिसिदनु. नित्यवू गोवुगळन्नु बहळवागि गौरविसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा सहस्राक्षः पूजयामास नित्यदा।  
@@ -1004,6 +1199,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 I have thus told thee everything about the sanctifying character of kine, O thou of greet splendour. The sacred and high pre-eminence and glory of kine, that is capable of cleansing one from every sin, has, O chief of men, been thus explained to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाद्युते! पुरुषव्याघ्र! हीगॆ नानु पावन, परम पवित्र गोवुगळ उत्तम महात्मॆयन्नु संपूर्णवागि हेळिद्देनॆ. इदर कीर्तनॆयु सर्वपापगळन्नु नाशगॊळिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते सर्वमाख्यातं पावनं च महाद्युते।  
@@ -1031,6 +1231,11 @@ I have thus told thee everything about the sanctifying character of kine, O thou
 That man who with senses withdrawn from every other object will recite this account unto Brahmanas, on occasions when Havya and Kavya are offered, or at sacrifices, or on occasions of adoring the Pitris, succeeds in conferring upon his ancestors an inexhaustible felicity fraught with the fruition of every wish.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समाहितनागि हव्य-कव्यगळल्लि, यज्ञगळल्लि, पितृकार्यगळल्लि ब्राह्मणरिगॆ इदन्नु केळिसुवुदरिंद पितृगळ सर्मकामनॆगळू अक्षयवागि पूरैसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीर्तितं पुरुषव्याघ्र सर्वपापविमोचनम् ।  
@@ -1052,6 +1257,11 @@ That man who with senses withdrawn from every other object will recite this acco
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गोवुगळ भक्तनु अपेक्षिसिदुदॆल्लवन्नू पडॆदुकॊळ्ळुत्तानॆ. गोविनल्लि भक्तियन्निट्टिरुव स्त्रीयरू सकल कामनॆगळन्नू हॊंदुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1076,6 +1286,11 @@ That man who with senses withdrawn from every other object will recite this acco
 <details><summary>Ganguli</summary>
 
 That man who is devoted to kine succeeds in obtaining the fruition of every wish of his. Indeed, even those women that are devoted to kine succeed in obtaining the accomplishment of every wish of theirs. He that desireth sons obtaineth them. He that desireth daughters obtaineth them. He that desireth wealth succeedeth in aquiring it and he that desireth religious merit succeedeth in winning it. He that desireth knowledge acquireth it and he that desireth felicity succeedeth in acquiring it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्रार्थिगळु पुत्रनन्नु पडॆयुत्तारॆ. कन्यॆयरु पतियन्नु पडॆयुत्तारॆ. धनार्थिगळिगॆ वित्तवु दॊरॆयुत्तदॆ. धर्मार्थिगळिगॆ धर्मवु दॊरॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1103,6 +1318,11 @@ That man who is devoted to kine succeeds in obtaining the fruition of every wish
 Indeed, O Bharata, there is nothing that is unattainable to one that is devoted to kine.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! विद्यार्थियु विद्यॆयन्नु हॊंदुत्तानॆ. मत्तु सुखार्थियु सुखवन्नु पडॆदुकॊळ्ळुत्तानॆ. गोवुगळ भक्तनिगॆ यावुदू दुर्लभवल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्यार्थी चाप्नुयाद् विद्यां सुखार्थी प्राप्नुयात्‌ सुखम्।  
@@ -1112,6 +1332,11 @@ Indeed, O Bharata, there is nothing that is unattainable to one that is devoted 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 विद्यार्थी विद्या पाता है और सुखार्थी सुख। भारत! गोभक्तके लिये यहाँ कुछ भी दुर्लभ नहीं है॥५२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि गोलोकवर्णन ऎन्नुव ऎंभत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

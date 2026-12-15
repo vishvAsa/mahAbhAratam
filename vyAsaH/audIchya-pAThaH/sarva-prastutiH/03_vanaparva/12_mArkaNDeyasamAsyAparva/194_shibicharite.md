@@ -14,6 +14,11 @@ title_full = "194 क्षत्रिय राजाओंका महत्
 
 क्षत्रिय राजाओंका महत्त्व—सुहोत्र और शिबिकी प्रशंसा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तनगिंतलू दीर्घायुषिगळु बेरॆ यारादरू इद्दारा ऎंब प्रश्नॆगॆ मार्कंडेयनु इंद्रद्युम्नन कुरितु हेळिदुदु (1). तन्न पुण्यवु क्षीणवागि दिवियिंद कॆळगॆ बिद्द इंद्रद्युम्ननु मार्कंडेयनल्लि बंदु तन्न परिचयविदॆये ऎंदु केळलु, तनगॆ परिचयवागलिल्ल आदरॆ हिमालदल्लिरुव प्राकारकर्ण ऎंब गूबॆयु अवनन्नु गुरुतिसबहुदॆंदु हेळलु इंद्रद्युम्ननु कुदुरॆयागि मार्कंडेयनन्नु करॆदुकॊंडु गूबॆय बळि बंदुदु (2-5). गूबॆयु अवनन्नु गुरितिसलागदे इंद्रद्युम्नसरोवरद बळि इरुव तनगिंतलू वृद्धनाद नाडीजंघवॆंब बकपक्षिगॆ तिळिदिरबहुदॆन्नलु मूवरू सरोवरद बळि बंदुदु (6-10). बकपक्षिगू इंद्रद्युम्ननन्नु गुरुतिसलु साध्यवागदाग अदक्किंतलू हिरियवनाद, अदे सरोवरदल्लिद्द आमॆ अकूपारनल्लि केळिदुदु (11-17). अकूपारनु इंद्रद्युम्नन यागगळ मत्तु दक्षिणॆगळन्नु नॆनपिसि कण्णीरिट्टुदुदु; इंद्रद्युम्ननु देवलोकक्कॆ होदुदु (18-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -31,6 +36,11 @@ title_full = "194 क्षत्रिय राजाओंका महत्
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Then the sons of Pandu again addressed Markandeya saying, 'Thou hast told us of greatness of Brahmanas. We desire now to hear of the greatness of the royal Kshatriyas!" Thus addressed by them, the great Rishi Markandeya spoke, 'Listen now to the greatness of the royal Kshatriyas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पांडवरु ऋषि मार्कंडेयनल्लि पुनः केळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

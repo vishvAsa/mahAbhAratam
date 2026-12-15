@@ -14,6 +14,11 @@ title_full = "097 कण्व मुनिका दुर्योधनको
 
 कण्व मुनिका दुर्योधनको संधिके लिये समझाते हुए मातलिका उपाख्यान आरम्भ करना वैशम्पायन उवाच
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ऋषि कण्वनु दुर्योधननिगॆ विष्णुविन महात्मॆयन्नु वर्णिसुत्ता “‘नाने बलशालि!’ ऎंदु तिळिदुकॊळ्ळबेड. बलशालिगळिगिंत बलशालिगळु कंडुबरुत्तारॆ. बलशालिगळल्लि केवल देहबलवे बलवॆनिसिकॊळ्ळुवुदिल्ल. देवतॆगळ विक्रमवन्नु पडॆदिरुव पांडवरॆल्लरू निनगिंत बलवंतरु” ऎंदु हेळि मातलिय वरान्वेषणॆय कथॆयन्नु प्रारंभिसिदुदु (1-11). इंद्रन सारथि मातलियु मगळु गुणकेशिगॆ देवमानुष लोकगळल्लि अनुरूप वरनु यारू काणुत्तिल्लवॆंदु वरनन्नु हुडुकलु नागलोकक्कॆ हॊरडुवुदु (12-21).
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -29,6 +34,11 @@ title_full = "097 कण्व मुनिका दुर्योधनको
 "Vaisampayana said, 'Having listened to the words of Jamadagnya, the illustrious Rishi Kanwa also said these words unto Duryodhana in that assembly of the Kurus.'
 
 "Kanwa said, 'Brahman, the Grandsire of the universe, is indestructible and eternal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “जामदग्निय वचनवन्नु केळि भगवान् ऋषि कण्वनू कूड कुरुसंसदियल्लि दुर्योधननिगॆ ई मातन्नाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Those illustrious Rishis, Nara and Narayana, are of the same character.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“लोकपितामह ब्रह्मनु अक्षय मत्तु अव्यय. हागॆये भगवंतराद आ नर-नारयण ऋषिगळू कूड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षयश्चाव्ययश्चैव ब्रह्मा लोकपितामहः ।  
@@ -101,6 +116,11 @@ _कण्व बोले—_ राजन्! जैसे लोकपित�
 <details><summary>Ganguli</summary>
 
 Of all the sons of Aditi, Vishnu alone is eternal. He alone is unconquerable and indestructible, existing for ever, the Lord of all, and the possessor of divine attributes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदित्यरॆल्लरल्लि विष्णुवॊब्बने सनातननु, अजेयनु, अव्ययनु, शाश्वतनु मत्तु प्रभु ईश्वरनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -139,6 +159,11 @@ Of all the sons of Aditi, Vishnu alone is eternal. He alone is unconquerable and
 All others, such as the sun and the moon, earth and water, wind, fire and firmament, planets, and stars, are liable to destruction. All these, when the end of the universe cometh, take leave of the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इतररु - चंद्र-सूर्यरु, भूमि, नीरु, वायु, अग्नि, आकाश, ग्रह, तारगणगळु निमित्तवादवुगळु मत्तु नाशहॊंदुववु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निमित्तमरणाश्चान्ये चन्द्रसूर्यौ मही जलम्।  
@@ -158,6 +183,11 @@ All others, such as the sun and the moon, earth and water, wind, fire and firmam
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवु जगत्तिन क्षयवागुवाग लोकत्रयगळन्नु तॊरॆयुत्तवॆ. अवॆल्लवू क्षयवागि होगुत्तवॆ मत्तु पुनः पुनः सृष्टियागुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -182,6 +212,11 @@ All others, such as the sun and the moon, earth and water, wind, fire and firmam
 <details><summary>Ganguli</summary>
 
 They are destroyed and created again and again.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अन्य मनुष्यरु, मृग-पक्षिगळु, तिर्यग्योनिगळल्लि जनिसिद इतर जीवलोकचरगळु अल्पवे समयदल्लि मरण हॊंदुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -215,6 +250,11 @@ They are destroyed and created again and again.
 Others also, such as men and animals and birds, and creatures belonging to other orders of living existence,--indeed, all that move on this world of men,--are endued with short lives. And as regards kings, all of them, having enjoyed great prosperity, reach, at last, the hour of destruction and are reborn in order to enjoy the fruits of good and evil deeds. It behoveth thee then to make peace with Yudhishthira.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये राजरु संपत्तन्नु भोगिसि आयुष्यवु क्षयवागलु मरण हॊंदुत्तारॆ मत्तु सुकृत-दुष्कृतगळन्नु भोगिसलु पुनः जीवतळॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयिष्ठेन तु राजानः श्रियं भुक्त्वाऽऽयुषः क्षये।  
@@ -245,6 +285,11 @@ Others also, such as men and animals and birds, and creatures belonging to other
 Let the Pandavas and the Kauravas both rule this earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु आ धर्मपुत्रनॊंदिगॆ शांति माडिकॊळ्ळबेकु. पांडवरु मत्तु कौरवरु भूमियन्नु पालिसलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भवान् धर्मपुत्रेण शमं कर्तुमिहार्हति।  
@@ -270,6 +315,11 @@ Let the Pandavas and the Kauravas both rule this earth.
 O Suyodhana, one should not think in this way, viz., I am strong!--for O bull among men, it is seen that there are persons stronger than those generally regarded strong.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुयोधन! “नाने बलशालि!” ऎंदु तिळिदुकॊळ्ळबेड. पुरुषर्षभ! बलशालिगळिगिंत बलशालिगळु कंडुबरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलवानहमित्येव न मन्तव्यं सुयोधन।  
@@ -289,6 +339,11 @@ O Suyodhana, one should not think in this way, viz., I am strong!--for O bull am
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव! बलशालिगळल्लि केवल देहबलवे बलवॆनिसिकॊळ्ळुवुदिल्ल. देवतॆगळ विक्रमवन्नु पडॆदिरुव पांडवरॆल्लरू निनगिंत बलवंतरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -314,6 +369,11 @@ O Suyodhana, one should not think in this way, viz., I am strong!--for O bull am
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदर कुरितागि, उदाहरणॆयागि, मातलियु मगळन्नु कॊडलु वरनन्नु हुडुकिद ई पुरातन इतिहासवॊंदिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +403,11 @@ O Suyodhana, one should not think in this way, viz., I am strong!--for O bull am
 <details><summary>Ganguli</summary>
 
 O son of Kuru's race, physical strength is scarcely regarded as strength by those that are really strong. As regards the Pandavas, endued as they all are with prowess equal to that of the celestials, they are also regarded as strong. In this connection is cited an old story, as an example, the story, viz., of Matali searching for a bridegroom upon whom to bestow his daughter. The king of the three worlds (Indra) had a charioteer, named Matali, whom he dearly loved. Unto him was born a daughter celebrated over the world for beauty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+त्रैलोक्यराजन सारथिय हॆसरु मातलि. अवन कुलदल्लि रूपदल्लि लोकविश्रुत ऒब्बळे कन्यॆयिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -376,6 +441,11 @@ O son of Kuru's race, physical strength is scarcely regarded as strength by thos
 Endued with the celestial beauty, that daughter of Matali was known by the name of Gunakesi. And, indeed, in both loveliness and symmetry of bodily figure, she far excelled other members of her sex.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुणकेशी ऎंब हॆसरिनिंद विख्यातळागि आ देवरूपिणियु कांति-सौंदर्यगळल्लि इतर स्त्रीयरन्नु मीरिसिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणकेशीति विख्याता नाम्ना सा देवरूपिणी।  
@@ -401,6 +471,11 @@ Endued with the celestial beauty, that daughter of Matali was known by the name 
 Knowing that the time for giving her way had come, Matali with his wife became very anxious, thinking, O monarch, of what he was to do next.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळन्नु कॊडुव समयवु बंदिदॆयॆंदु तिळिद मातलियु भार्यॆयॊंदिगॆ चिंतॆगॊळगागि मुंदॆ एनु माडबेकॆंदु योचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याः प्रदानसमयं मातलिः सह भार्यया।  
@@ -424,6 +499,11 @@ Knowing that the time for giving her way had come, Matali with his wife became v
 <details><summary>Ganguli</summary>
 
 And he thought within himself, 'Alas, the birth of a daughter in the families of those that are well-behaved and high-born and possess reputation and humility of character, is always attended with evil results. Daughters, when born in respectable families, always endanger the honour of three families, viz., their maternal and paternal families and the family into which they are adopted by marriage.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“उत्तम शीलवुळ्ळ, यशस्विगळ, सत्वयुतवाद उच्छकुलदल्लि कन्यॆयु जनिसिदरे समस्यॆयल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -457,6 +537,11 @@ And he thought within himself, 'Alas, the birth of a daughter in the families of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गौरावान्वित कुलदल्लि जनिसिद कन्यॆयु मूरु कुलगळ गौरवक्कॆ धक्कॆ तरबहुदु - तायिय कुल, तंदॆय कुल मत्तु अवळन्नु तॆगॆदुकॊंडवर कुल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातुः कुलं पितृकुलं यत्र चैव प्रदीयते।  
@@ -480,6 +565,11 @@ And he thought within himself, 'Alas, the birth of a daughter in the families of
 <details><summary>Ganguli</summary>
 
 Glancing in my mind's eye the worlds of gods and men, I have searched both, but no eligible bridegroom have I found.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न मनस्सिन कण्णिनिंद देव-मानुष लोकगळॆरडन्नू नोडिदरॆ अल्लि ननगॆ इष्टवाद वरनु काणिसुत्तिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -517,6 +607,11 @@ Glancing in my mind's eye the worlds of gods and men, I have searched both, but 
 "Kanwa continued, 'And it so happened that amongst the gods, the Daityas and Gandharvas, men and numerous Rishis, none was regarded by Matali as an eligible husband for his daughter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळल्लि, दैत्यरल्लि, गंधर्वरल्लि, मनुष्यरल्लि मत्तु हागॆये बहुसंख्यॆय ऋषिगळल्लियू अवनिगॆ अळियनन्नागि माडिकॊळ्ळलु यारू इष्टवागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न देवान् नैव दितिजान् न गन्धर्वान् न मानुषान्।  
@@ -542,6 +637,11 @@ _कण्व मुनि कहते हैं—_ मातलिने व�
 And having held a consultation then in the night with his wife Sudharma, Matali set his heart upon making a journey to the world of the Nagas. And he thought within himself, 'Amongst both gods and men I have not found a husband fit, in respect of beauty, for my Gunakesi. Surely, one may be found amongst the Nagas.' And saying this, he took his wife's leave and sniffing the head of his daughter, Matali entered the nether regions.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर मातलियु तन्न पत्नि सुधर्मॆयॊडनॆ रात्रि समालोचनॆ माडि, नाकलोकक्कॆ होगलु मनस्सुमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भार्ययानु स सम्मन्त्र्य सह रात्रौ सुधर्मया।  
@@ -561,6 +661,11 @@ And having held a consultation then in the night with his wife Sudharma, Matali 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“देव-मनुष्यरल्लि ननगॆ रूपदल्लि गुणकेशिय समनाद वरनु काणुवुदिल्ल. ऒंदुवेळॆ नागरल्लि इद्दरू इरबहुदु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -582,6 +687,11 @@ And having held a consultation then in the night with his wife Sudharma, Matali 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ योचिसि, सुधर्मॆगॆ प्रदक्षिणॆ माडि, कन्यॆय शिरवन्नु आघ्राणिसि महीतलवन्नु प्रवेशिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्यामन्त्र्य सुधर्मां स कृत्वा चाभिप्रदक्षिणम्।  
@@ -591,6 +701,11 @@ And having held a consultation then in the night with his wife Sudharma, Matali 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सुधर्मासे ऐसी सलाह करके मातलिने इष्टदेवकी परिक्रमा की और कन्याका मस्तक सूँघकर रसातलमें प्रवेश किया॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि मातलिवरान्वेषणॆयल्लि तॊंभत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

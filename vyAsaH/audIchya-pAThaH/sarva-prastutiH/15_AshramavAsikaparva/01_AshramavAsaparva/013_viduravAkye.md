@@ -14,6 +14,11 @@ title_full = "013 विदुरका धृतराष्ट्रको य
 
 विदुरका धृतराष्ट्रको युधिष्ठिरका उदारतापूर्ण उत्तर सुनाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विदुरनु युधिष्ठिरन संदेशवन्नु धृतराष्ट्रनिगॆ तिळिसिदुदु (1-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "013 विदुरका धृतराष्ट्रको य
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Thus addressed by king Yudhishthira, Vidura, that foremost of all intelligent persons, returned to Dhritarashtra and said unto him these words of grave import.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजनु हीगॆ हेळलु बुद्धिसत्तम विदुरनु धृतराष्ट्रन बळिसारि महा अर्थवत्ताद ई मातन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 'I at first reported thy message to king Yudhishthira. Reflecting on thy words, Yudhishthira of great splendour applauded them highly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“निन्न मातन्नु संपूर्णवागि राजा युधिष्ठिरनिगॆ हेळिदॆनु. निन्न मातन्नु केळिद आ महाद्युतियु निन्नन्नु बहळवागि प्रशंसिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तो युधिष्ठिरो राजा भवद्वचनमादितः।  
@@ -82,6 +97,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Vibhatsu also, of great energy, places all his mansions, with all the wealth therein, as also his very life-breaths, at thy disposal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महातेजस्वि बीभत्सुवु तन्न अरमनॆ मत्तु अरमनॆयल्लिरुव ऎल्ल संपत्तन्नू, तन्न प्राणवन्नु कूड निन्न सेवॆगागि समर्पिसिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +129,11 @@ Vibhatsu also, of great energy, places all his mansions, with all the wealth the
 Thy son, king Yudhishthira, too, offers thee, O royal sage, his kingdom and life-breath and wealth and all else that belongs to him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजर्षे! निन्न मग धर्मराजनू कूड राज्य, प्राण, धन मत्तु अवनल्लि एनॆल्ल इवॆयो ऎल्लवन्नू निनगॆ ऒप्पिसिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मराजश्च पुत्रस्ते राज्यं प्राणान् धनानि च।  
@@ -132,6 +157,11 @@ Thy son, king Yudhishthira, too, offers thee, O royal sage, his kingdom and life
 <details><summary>Ganguli</summary>
 
 Bhima, however, of mighty arms, recollecting all his innumerable sorrows, has with difficulty given his consent, breathing many heavy sighs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहु भीमनादरो अगणितवागिद्द सर्व दुःखगळन्नू स्मरिसिकॊंडु निट्टुसिरु बिडुत्ता बहळ कष्टदिंद राजन ई निर्धारवन्नु अनुमोदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -159,6 +189,11 @@ Bhima, however, of mighty arms, recollecting all his innumerable sorrows, has wi
 That mighty-armed hero, O monarch, was solicited by the righteous king as also by Vibhatsu, and induced to assume relations of cordiality towards thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मशील राजा युधिष्ठिरनू मत्तु हागॆये तम्म बीभत्सुवू आ माहाबाहुवन्नु समाधानपडिसि अवनल्लि निन्न कुरितु सौहार्दतॆयन्नु स्थापिसिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजन् धर्मशीलेन राज्ञा बीभत्सुना तथा।  
@@ -178,6 +213,11 @@ That mighty-armed hero, O monarch, was solicited by the righteous king as also b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ वैरवन्नु स्मरिसिकॊळ्ळुत्तिरुव भीमनु निन्नॊडनॆ अन्यायवागि वर्तिसिदुदक्कागि नीनु अवन मेलॆ सिट्टागबारदु ऎंदू धर्मराजनु हेळि कळुहिसिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -202,6 +242,11 @@ That mighty-armed hero, O monarch, was solicited by the righteous king as also b
 <details><summary>Ganguli</summary>
 
 King Yudhishthira the just, his prayed thee not to give way to dissatisfaction for the improper conduct which Bhima has displayed at the recollection of former hostilities. This is generally the behaviour of Kshatriyas in battle, O king, and this Vrikodara is devoted to battle and the practices of Kshatriyas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नराधिप! प्रायशः क्षत्रियर धर्मवे हीगिद्दिरबहुदु. वृकोदरनु युद्धदल्लि सदा क्षत्रिय धर्मवन्ने आचरिसिदवनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -229,6 +274,11 @@ King Yudhishthira the just, his prayed thee not to give way to dissatisfaction f
 Both myself and Arjuna, O king, repeatedly beg thee for pardoning Vrikodara. Be gracious unto us. Thou art our lord. Whatever wealth we have, thou mayst give away as thou likest, O ruler of Earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपते! नानु मत्तु अर्जुनरु पुनः पुनः केळिकॊळ्ळुत्तिद्देवॆ. वृकोदरनु माडिदुदन्नु क्षमिसिबिडु. नीने नमगॆ प्रभुवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृकोदरकृते चाहमर्जुनश्च पुनः पुनः।  
@@ -252,6 +302,11 @@ Both myself and Arjuna, O king, repeatedly beg thee for pardoning Vrikodara. Be 
 <details><summary>Ganguli</summary>
 
 Thou, O Bharata. art the Master of this kingdom and of all lives in it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! भारत! निनगिष्टविद्दष्टु वित्तवन्नु दानमाडु. नम्म ई राज्य-प्राणगळिगॆ नीने ईश्वरनागिरुवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -278,6 +333,11 @@ Thou, O Bharata. art the Master of this kingdom and of all lives in it.
 <details><summary>Ganguli</summary>
 
 Let the foremost one of Kuru's race give away, for the obsequial rites of his sons, all those foremost of gifts which should be given to the Brahmanas. Indeed, let him make those gifts unto persons of the regenerate order, taking away from our mansions jewels and gems, and kine, and slaves both mate and female, and goats and sheep. Let gifts be made unto also those that are poor or sightless or in great distress, selecting the objects of his charity as he likes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मक्कळ श्राद्धद सलुवागि ब्राह्मणरिगॆ अग्रहारगळन्नू, रत्नगळन्नू, गोवुगळन्नू, दासि-दासरन्नू, आडु-कुरिगळन्नू दानमाडु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -307,6 +367,11 @@ Let the foremost one of Kuru's race give away, for the obsequial rites of his so
 Let, O Vidura, large pavilions be constructed, rich with food and drink of diverse tastes collected in profusion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुश्रेष्ठनु ब्राह्मणरन्नु करॆ-करॆदु दानमाडलि. विदुर! नीनु नृपन आज्ञॆयंतॆ दीन-अंध-कृपणरिगॆ अल्लल्लि अनेक अन्न-रस-पानीयगळ शिबिरगळन्नु निर्मिसु. हसुगळिगॆ नीरु कुडियलु नीरिन तॊट्टिगळन्नु निर्मिसु मत्तु विविध पुण्यकर्मगळन्नु नियोजिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीनान्धकृपणेभ्यश्च तत्र तत्र नृपाज्ञया ॥ १२ ॥  
@@ -331,6 +396,11 @@ Let, O Vidura, large pavilions be constructed, rich with food and drink of diver
 <details><summary>Ganguli</summary>
 
 Let reservoirs of water be constructed for enabling kine to drink, and let other works of merit be accomplished.--Even these were the words said unto me by the king as also by Pritha's son Dhananjaya. It behoveth thee to say what should be done next.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ननगॆ राजा मत्तु पार्थ धनंजयरु हेळिदरु. इदर नंतरद कार्यवन्नु नीनु हेळबेकु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -358,6 +428,11 @@ Let reservoirs of water be constructed for enabling kine to drink, and let other
 After Vidura had said these words, O Janamejaya, Dhritarashtra his satisfaction at them and set his heart upon making large presents on the day of full moon in the month of Kartika."'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! विदुरनु हीगॆ हेळलु धृतराष्ट्रनु पांडवरन्नु प्रशंसिसिदनु. कार्तीक मासदल्लि महादानवन्नु माडलु निश्चयिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्ते विदुरेणाथ धृतराष्ट्रोऽभिनन्द्य तान्।  
@@ -367,6 +442,11 @@ After Vidura had said these words, O Janamejaya, Dhritarashtra his satisfaction 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जनमेजय! विदुरके ऐसा कहनेपर धृतराष्ट्रने पाण्डवोंकी बड़ी प्रशंसा की और कार्तिककी तिथियोंमें बहुत बड़ा दान करनेका निश्चय किया॥१५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि आश्रमवासिकपर्वदल्लि आश्रमवासपर्वदल्लि विदुरवाक्य ऎन्नुव हत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

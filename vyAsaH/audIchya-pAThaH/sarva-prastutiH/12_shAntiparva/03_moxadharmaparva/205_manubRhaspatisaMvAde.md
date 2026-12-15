@@ -14,6 +14,11 @@ title_full = "205 परब्रह्मकी प्राप्तिका 
 
 परब्रह्मकी प्राप्तिका उपाय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+परब्रह्मप्राप्तिय उपाय (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -221,6 +226,13 @@ Know that mind is only an attribute of Knowledge.
 When the mind becomes united with the faculties of knowledge, then the Understanding (which bodies forth the forms of things) sets in.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुवु हेळिदनु: “ज्ञेयनाद परमात्मन अस्तित्ववन्नु सिद्धमाडिकॊळ्ळुवुदे ज्ञानवॆंदु तिळि. ज्ञानद गुणवुळ्ळ मनस्सु प्रज्ञाकरणगळाद इंद्रियगळन्नु सेरिकॊंडाग बुद्धियू विषयगळ कडॆगे होगुत्तदॆ. [^bmr_12_198_198_1]
+
+[^bmr_12_198_198_1]: इदक्कॆ मॊदलु ई अधिक श्लोकगळिवॆ: दुःखोपघाते शरीरे मानसे चाप्युपस्थिते।   यस्मिन्न शक्यते कर्तुं यत्नस्तं नानुचिंतयेत्।।   भैषज्यमेतद्दुःखस्य यदेतन्नानुचिंतयेत्।   चिंतमानं हि चाभ्येति भूयश्चापि प्रवर्तते।।   प्रज्ञया मानसं दुःखं हन्यात्शारीरमौषधैः।   एतद्विज्ञानसामर्थ्यं न बालैः समतामियात्।।   अनित्यं यौवनं रूपं जीवितं द्रव्यसंचयः।   आरोग्यं प्रियसंवासो गृध्येत्तत्र न पंडितः।।   न जानपदिकं दुःखमेकः शोचितुमर्हति।   अशोचन्प्रति कुर्वीत यदि पश्येदुपक्रमम्।।   सुखाद्दुःखतरं दुःखं जीविते नास्ति संशयः।   स्निग्धस्य चेंद्रियार्थेषु मोहान्मरणप्रियम्।।   परित्यजति यो दुःखं सुखं वाप्युभयं नरः।   अभ्येति  ब्रह्मसोऽत्यंतं न ते शोचंति पंडिताः।।   दुःखमर्था हि युज्यंत न च ते सुखम्।   दुःखेन चाधिगम्यंते नाशमेषां न चिंतयेत्।।   (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानं ज्ञेयाभिनिर्वृत्तं विद्धि ज्ञानगुणं मनः।  
@@ -244,6 +256,13 @@ When the mind becomes united with the faculties of knowledge, then the Understan
 <details><summary>Ganguli</summary>
 
 When the Understanding, freed from the attributes of action, becomes directed towards the mind (after being withdrawn from outward objects), then does it succeed in knowing Brahma by meditation or Yoga ending in complete absorption (samadhi)? The Understanding flowing from Ignorance, and possessed of the senses and attributes, runs towards external objects, like a river issuing from a mountain summit and flowing towards other regions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्मगुणोपेत बुद्धिय हृदयदल्लि नॆलॆसिदाग अल्लि ध्यानयोगसमाधियिंद ब्रह्मन ज्ञानवुंटागुत्तदॆ. [^bmr_12_198_198_2]
+
+[^bmr_12_198_198_2]: कर्मगुणैर्हीना (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -271,6 +290,11 @@ When the Understanding, freed from the attributes of action, becomes directed to
 When the Understanding, withdrawn into the mind, succeeds in absorbing itself into contemplation that is free from attributes, it attains to a knowledge of Brahma like the touch of gold on a touchstone. The mind is the apprehender of the objects of the senses. It must first be extinguished (before Brahma can be attained).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदे बुद्धियु इंद्रियगुणयुक्तवादरॆ नदिय नीरु शिखरवन्नु बिट्टु कॆळगॆ हरियुवंतॆ परमात्मन सान्निध्यदिंद च्युतवागि विषयगळ कडॆगे हरिदुहोगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सेयं गुणवती बुद्धिर्गुणेष्वेवाभिवर्तते ।  
@@ -290,6 +314,11 @@ When the Understanding, withdrawn into the mind, succeeds in absorbing itself in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ध्यानद मूलक बुद्धियु तन्न पूर्वज आत्मन निर्गुणत्ववन्नु पडॆदुकॊंडाग ऒरॆगल्लिगॆ तागिसिद चिन्नद रेखॆयंतॆ बुद्धियिंद ब्रह्मवस्तुवन्नु अरितुकॊळ्ळुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -316,6 +345,11 @@ When the Understanding, withdrawn into the mind, succeeds in absorbing itself in
 Dependent upon the attributes of objects that are before it, the mind can never show that which is without attributes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रियार्थगळन्नु अनुभविसुव मनस्सिनिंद अपहृतवाद गुणावेक्षी बुद्धियु ऎदुरिरुव निर्गुणत्वद निदर्शनवन्नु काणुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनस्त्वपहृतं पूर्वमिन्द्रियार्थनिदर्शकम् ।  
@@ -339,6 +373,11 @@ Dependent upon the attributes of objects that are before it, the mind can never 
 <details><summary>Ganguli</summary>
 
 Shutting up all the doors constituted by the senses, the Understanding should be withdrawn into the mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्सिनल्लि स्थितगॊंडिरुव इंद्रियगळॆंब ई ऎल्ल द्वारगळन्नू मुच्चि मनस्सन्नु एकाग्रगॊळिसिदाग आ तत् ऎन्नुव परब्रह्मवस्तुविन अरिवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -368,6 +407,11 @@ In this state, when absorbed in contemplation, it attains to the knowledge of Br
 As the fivefold great creatures (in their gross form) upon the destruction of the attributes by which they are known, become withdrawn (into their subtile form called Tanmatra), after the same manner the Understanding may dwell in the mind alone, with the senses all withdrawn from their objects. When the Understanding, though possessed of the attribute of certainty, dwells in the mind, busied with the internal, even then it is nothing but the mind (without being anything superior to it).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुणगळु क्षयवादाग हेगॆ पंचमहाभूतगळु हिंदिरुगिहोगुत्तवॆयो हागॆ इंद्रियगळन्नु बदिगिट्टरॆ बुद्धियु इंद्रियसहित मनस्सन्नु तन्नल्लिये विलीनगॊळिसिकॊंडु हृदयदल्लि नॆलॆसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा महान्ति भूतानि निवर्तन्ते गुणक्षये।  
@@ -393,6 +437,11 @@ As the fivefold great creatures (in their gross form) upon the destruction of th
 When the mind or consciousness, which attains to excellence through contemplation, succeeds in identifying attributes with what are considered as their possessors, then can it cast off all attributes and attain to Brahma which is without attributes. There is no indication that is fit enough for yielding a knowledge of what is Unmanifest (Brahma).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ बुद्धियु तन्नॊळगे संचरिसुत्तिरुव ज्ञानदल्लि नॆलॆसिदाग अदु ज्ञानमयवे आगिबिडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा मनसि सा बुद्धिर्वर्ततेऽन्तरचारिणी।  
@@ -416,6 +465,11 @@ When the mind or consciousness, which attains to excellence through contemplatio
 <details><summary>Ganguli</summary>
 
 That which cannot form the subject of language, cannot be acquired by any one. With cleansed soul, one should seek to approach the Supreme Brahma, through the aid afforded by penances, by inferences, by self-restraint, by the practices and observances as laid down for one's own order, and by the Vedas. Persons of clear vision (besides seeing the Supreme within themselves), seek him in even external forms by freeing themselves from attributes. The Supreme, which is called by the name of Jneya (i.e., that which should be known), in consequence of the absence of all attributes or of its own nature, can never be apprehended by argument.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गुणगळिंद युक्तवाद इंद्रियगळ संबंधदल्लिरुव मनस्सु ध्यानयोगसंपन्नवादाग सर्वगुणगळन्नू त्यजिसि निर्गुणत्ववन्नु पडॆदुकॊळ्ळुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -449,6 +503,11 @@ That which cannot form the subject of language, cannot be acquired by any one. W
 When the Understanding becomes freed from attributes, then only it can attain to Brahma. When unemancipated from attributes, it falls back from the Supreme. Indeed, such is the nature of the understanding that it rushes towards attributes and moves among them like fire among fuel.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अव्यक्तब्रह्मद निजस्वरूपवन्नु तिळिय पडिसुवुदक्कॆ समनाद निदर्शनवे इल्ल. यावुदर कुरिताद पदन्यासवे इल्लवो अदन्नु तन्न विषयवन्नागि यारु ताने माडिकॊळ्ळबल्लरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्यक्तस्येह विज्ञाने नास्ति तुल्यं निदर्शनम्।  
@@ -468,6 +527,11 @@ When the Understanding becomes freed from attributes, then only it can attain to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तपस्सु, अनुमान, गुणगळु, जाति मत्तु वेदगळिंद अंतःकरणवन्नु शुद्धिमाडिकॊंडु परब्रह्म परमात्मनन्नु हॊंदलु इच्छिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -492,6 +556,11 @@ When the Understanding becomes freed from attributes, then only it can attain to
 <details><summary>Ganguli</summary>
 
 As in the state called Sushupti (deep and dreamless slumber) the five senses exist freed from their respective functions, after the same manner the Supreme Brahma exists high above Prakriti, freed from all its attributes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तपस्सिन गुणगळिंद विहीननादवनु बहिरंगदल्लि मात्र आध्यात्ममार्गवन्नु अनुसरिसिरुत्तिरुत्तानॆ. ज्ञेयसंमितनाद परब्रह्मनु गुणगळिल्लदे इरुवुदरिंद स्वाभाविकवागिये तर्कक्कॆ विषयनागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -520,6 +589,11 @@ As in the state called Sushupti (deep and dreamless slumber) the five senses exi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गुणप्रसारिणी बुद्धियु इंधनदल्लिरुव अग्नियंतॆ निर्गुणत्वदिंद ब्रह्मन बळिसारुत्तदॆ मत्तु सगुणत्वदिंद ब्रह्मनिंद दूरवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैर्गुण्याद् ब्रह्म चाप्नोति सगुणत्वान्निवर्तते।  
@@ -545,6 +619,11 @@ As in the state called Sushupti (deep and dreamless slumber) the five senses exi
 Embodied creatures thus betake themselves to action in consequence of attributes. When they abstain therefrom, they attain to Emancipation. Some again (by action) go to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पंचेंद्रियगळु तम्म कार्यरूपगळाद शब्द-स्पर्शादि गुणगळिंद भिन्नवागिरुवंतॆ परब्रह्मवस्तुवू सदा प्रकृतिगिंत सर्वथा भिन्नवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा पञ्च विमुक्तानि इन्द्रियाणि स्वकर्मभिः।  
@@ -564,6 +643,11 @@ Embodied creatures thus betake themselves to action in consequence of attributes
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ऎल्ल प्राणिगळू प्रकृतिय कारणदिंद हुट्टु-सावुगळॆंब संसारचक्रदल्लि प्रवृत्तवागुत्तवॆ. अदे प्रकृतिय सहायदिंद अवु संसारनिवृत्तियन्नू हॊंदि पुनः सृष्टिगॊळगागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -590,6 +674,13 @@ Embodied creatures thus betake themselves to action in consequence of attributes
 The living creature, primordial nature, the understanding, the objects of the senses, the senses, consciousness, conviction of personal identity, are called creatures (for they are subjected to destruction). The original creation of all these flowed from the Supreme. Their second or succeeding creation is due to the action of couples or pairs (of opposite sexes) and is confined to all things save the primal five, and is restrained by laws in consequence of which the same species produce the same species.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुष, प्रकृति, बुद्धि, शब्दादि ऐदु विशेषगळु अथवा विषयगळु हागू हत्तु इंद्रियगळु[^bmr_12_198_198_3], अहंकार, अभिमान मत्तु पंच महाभूतगळु – ई इप्पत्तैदु तत्त्वगळ समूहवन्नु “भूत” ऎंदु करॆयुत्तारॆ.
+
+[^bmr_12_198_198_3]: ऐदु ज्ञानेंद्रियगळु मत्तु ऐदु कर्मेंद्रियगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरुषः प्रकृतिर्बुद्धिर्विषयाश्चेन्द्रियाणि च ।  
@@ -609,6 +700,11 @@ The living creature, primordial nature, the understanding, the objects of the se
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धिये मॊदलाद समूहद मॊदलिन तत्त्वगळु पृकृतियिंदले उंटागिरुत्तवॆ. ऎरडने सृष्टियु सामान्यतः मैथुनधर्मदिंदले अभिव्यक्तवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -635,6 +731,11 @@ The living creature, primordial nature, the understanding, the objects of the se
 From righteousness (living) creatures obtain a high end, and from sinfulness they earn an end that is low. He who is unemancipated from attachments, encounters rebirth; while he who is emancipated therefrom, attains to Knowledge (or Brahma).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मदिंद श्रेयस्सिन अभिवृद्धियागुत्तदॆ. अधर्मदिंद अश्रेयस्सुंटागुत्तदॆ. रागवंतनु प्रकृतियल्लिये इरुत्तानॆ. विरक्तनु ज्ञानवंतनागुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मादुत्कृष्यते श्रेयस्तथाश्रेयोऽप्यधर्मतः ।  
@@ -644,6 +745,11 @@ From righteousness (living) creatures obtain a high end, and from sinfulness the
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 धर्म करनेसे श्रेयकी वृद्धि होती है और अधर्म करनेसे मनुष्यका अकल्याण होता है। विषयासक्त पुरुष प्रकृतिको प्राप्त होता है और विरक्त आत्मज्ञान प्राप्त करके मुक्त हो जाता है॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि मनुबृहस्पतिसंवाद ऎन्नुव नूरातॊंभत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

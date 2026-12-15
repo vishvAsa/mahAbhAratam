@@ -14,6 +14,11 @@ title_full = "179 भीमसेन और सर्परूपधारी �
 
 भीमसेन और सर्परूपधारी नहुषकी बातचीत, भीमसेनकी चिन्ता तथा युधिष्ठिरद्वारा भीमकी खोज
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीमनु तन्न परिचय माडिकॊंडु तनगिंतलू बलशालियागिरुव आ अजगरवु यारॆंदु केळिदुदु (1-8). तन्न सुरुळियिंद भीमनन्नु सुत्तुत्ता अजगरवु तानु भीमन वंशज नहुषनॆंदू, अगस्त्यन शापदिंद हावागिरुवनॆंदू, तानु केळुव प्रश्नॆगळिगॆ यारु उत्तरवन्नु कॊडुत्तारो अवरिंद शापविमोचनॆयागुत्तदॆ ऎंदू हेळिदुदु (9-24). भीमनु शोकदिंद विलपिसुवुदु (25-39). अपशकुनगळन्नु कंड युधिष्ठिरनु भीमनन्नु हुडुकिकॊंडु बरुवुदु (40-51).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "179 भीमसेन और सर्परूपधारी �
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, "And the powerful Bhimasena, having thus come under the power of the snake, thought of its mighty and wonderful prowess; and said unto it, 'Be thou pleased to tell me, O snake, who thou art. And, O foremost of reptiles, what wilt thou do with me?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ तेजस्वि भीमसेननु सर्पद वशनागलु अदर अद्भुत महा वीर्यद कुरितु योचिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,19 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 I am Bhimasena, the son of Pandu, and next by birth to Yudhishthira the just. And endued as I am with the strength of ten thousand elephants, how hast thou been able to overpower me? In fight have been encountered and slain by me innumerable lions, and tigers, and buffaloes, and elephants. And, O best of serpents, mighty Rakshasas and Pisachas, and Nagas, are unable to stand the force of my arms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महासर्पक्कॆ हेळिदनु: “पन्नग! निनगिष्टवादरॆ नीनु यारु ऎंदु हेळु. भो! भुजगश्रेष्ठ! नन्नन्नु एनु माडलिरुवॆ?
+
+नानु धर्मराजन अनंतरदव. पांडव भीमसेन. आनॆगळ हिंडिन प्रमाणक्कॆ समनादवनु निन्न वशनादद्दु हेगॆ?
+
+पन्नगसत्तम! बहळष्टु केसरि सिंहगळु, हुलिगळु, काडॆम्मॆगळु, आनॆगळन्नु नानु युद्धदल्लि ऎदुरिसि कॊंदिद्देनॆ. दानवरू पिशाचिगळू, महाबल राक्षसरू नन्न भुजगळ वेगवन्नु सहिसलु अशक्तरागिद्दरु.
+
+नीनु हेगॆतानॆ - विद्याबलदिंदलो अथवा निनगॆ दॊरकिद वरदानदिंदलो - श्रमिसुत्तिरुव नन्नन्नु निन्न वशदल्लिरिसिकॊंडिद्दीयॆ?
+
+आनॆगळिगिद्दष्टु महाबलवुळ्ळ नन्नन्नु नीनु तडॆदिद्दीयॆ ऎंदरॆ मनुष्यर विक्रमवु सुळ्ळु ऎंदु निश्चयवागियू ननगन्निसुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -130,6 +153,11 @@ I am Bhimasena, the son of Pandu, and next by birth to Yudhishthira the just. An
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति वीर अक्लिष्टकर्मि भीमनु मातनाडुत्तिरलु सर्पवु अवनन्नु तन्न महा सुरुळियिंद सुत्तुवरॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवंवादिनं वीर भीममक्लिष्टकारिणम्  
@@ -167,6 +195,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Art thou possessed of any magic, or hast thou received any boon, that although exerting myself, I have been overcome by thee?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन दप्प बाहुगळन्नु मात्र स्वतंत्रवागिरलु बिट्टु आ महाबाहुवन्नु निग्रहिसि ई मातुगळन्नाडितु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निगृह्यैनं महाबाहुं ततः स भुजगस्तदा  
@@ -191,6 +224,11 @@ Art thou possessed of any magic, or hast thou received any boon, that although e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“देवतॆगळु महाभुज निन्नन्नु इंदु हसिविनिंद बळलुत्तिद्द ननगॆ आहारवागि कळुहिसिद्दुदु अदृष्टवे सरि. देहिगळिगॆ प्राणवे प्रियवागिरलु बहुकालद नंतर ननगॆ ई अदृष्टवु दॊरकिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +261,11 @@ Art thou possessed of any magic, or hast thou received any boon, that although e
 Now I have been convinced that the strength of men is false, for, O serpent, by thee hath such mighty strength of men been baffled.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! ननगॆ हेगॆ भुजंगत्ववु प्राप्तवायितु ऎन्नुवुदन्नु अवश्यवागि ननगॆ हेळबेकु. सत्तम! अदन्नु इंदु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा त्विदं मया प्राप्तं सर्परूपमरिंदम  
@@ -246,6 +289,11 @@ Now I have been convinced that the strength of men is false, for, O serpent, by 
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, "When the heroic Bhima of noble deed had said this, the snake caught him, and coiled him all round with his body, having thus subdued that mighty-aimed one, and freed his plump arms alone, the serpent spake these words, 'By good fortune it is that, myself being hungry, after long time the gods have to-day destined thee for my food; for life is dear unto every embodied being, I should relate unto thee the way in which I have come by this snake form. Hear, O best of the pious, I have fallen into this plight on account of the wrath of the Maharhis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनीषिगळ कोपदिंद ननगॆ ई अवस्थॆयु प्राप्तवायितु. ई शापवन्नु कॊनॆगाणिसुव आसॆयिंद ई सर्पद कथॆयन्नु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -279,6 +327,11 @@ Vaisampayana continued, "When the heroic Bhima of noble deed had said this, the 
 Now desirous of getting rid of the curse, I will narrate unto thee all about it. Thou hast, no doubt, heard of the royal sage, Nahusha. He was the son of Ayu, and the perpetuator of the line of thy ancestors. Even I am that one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न पूर्वज, आयुविन वंशकर मग नहुषनॆंब राजर्षिय कुरितु नीनु केळिरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नहुषो नाम राजर्षिर्व्यक्तं ते श्रोत्रमागतः  
@@ -304,6 +357,13 @@ Now desirous of getting rid of the curse, I will narrate unto thee all about it.
 For having affronted the Brahmanas I, by (virtue of) Agastya's malediction, have come by this condition. Thou art my agnate, and lovely to behold,--so thou shouldst not be slain by me,--yet I shall to-day devour thee! Do thou behold the dispensation of Destiny! And be it a buffalo, or an elephant, none coming within my reach at the sixth division of the day, can, O best of men, escape. And, O best of the Kurus, thou hast not been taken by an animal of the lower order, having strength alone,--but this (hath been so) by reason only of the boon I have received.
 
 As I was falling rapidly from Sakra's throne placed on the front of his palace, I spake unto that worshipful sage (Agastya), 'Do thou free me from this curse.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवने नानु. अगस्त्यन शाप मत्तु ब्राह्मणरिगॆ नानु ऎसगिद अपमानगळिंदागि ई अवस्थॆयन्नु पडॆदिद्देनॆ. नन्न ई दैववन्नु नोडु[^bmr_03_176_176_1].
+
+[^bmr_03_176_176_1]: नहुषनिगॆ अगस्त्यनिंद दॊरॆत शापद कुरितु विस्तारवाद कथॆयु उद्योगपर्वदल्लिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -337,6 +397,11 @@ As I was falling rapidly from Sakra's throne placed on the front of his palace, 
 Thereat filled with compassion, that energetic one said unto me, 'O king, thou shall be freed after the lapse of some time.' Then I fell to the earth (as a snake); but my recollection (of former life) did not renounce me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अतीव प्रियदर्शननाद अवध्यनाद निन्नन्नु नानु इंदु नुंगुत्तेनॆ ऎंदरॆ विधियु एनन्नु नडॆसुत्तदॆ ऎन्नुवुदन्नु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वां चेदवध्यं दायादमतीव प्रियदर्शनम्  
@@ -367,6 +432,11 @@ Thereat filled with compassion, that energetic one said unto me, 'O king, thou s
 And although it be so ancient, I still recollect all that was said.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरोत्तम! दिनद ई आरनॆय गळिगॆयल्लि नन्न हिडितक्कॆ सिक्किद एनू आनॆयागिरलि अथवा ऎम्मॆयागिरलि नन्निंद बिडुगडॆयन्नु हॊंदुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि मे मुच्यते कश्चित् कथंचित् प्रग्रहं गतः  
@@ -392,6 +462,11 @@ And although it be so ancient, I still recollect all that was said.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौरवश्रेष्ठ! नीनु ऎल्ल प्राणिगळंतॆ नडॆयुव ऒंदु केवल सर्पद हिडितक्कॆ सिक्किल्ल. ननगॆ वरदानविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नासि केवलसर्पेण तिर्यग्योनिषु वर्तता  
@@ -411,6 +486,11 @@ And although it be so ancient, I still recollect all that was said.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याकॆंदरॆ नानु शक्रनु कुळितुकॊळ्ळुव आ महा विमानदिंद वेगदिंद कॆळगॆ बीळुत्तिरुवाग आ मुनिसत्तम भगवाननल्लि नन्नन्नु शापदिंद विमुक्तनन्नागि माडु ऎंदु केळिकॊंडॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +518,11 @@ And although it be so ancient, I still recollect all that was said.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ तेजस्वियु कृपॆयिंद आवेशगॊंडु राजन्! कॆलवु कालवु कळॆदनंतर नीनु बिडुगडॆहॊंदुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मामुवाच तेजस्वी कृपयाभिपरिप्लुतः  
@@ -457,6 +542,11 @@ And although it be so ancient, I still recollect all that was said.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग नानु भूमिय मेलॆ बिद्दॆ. आदरू नन्न नॆनपु अळिसिहोगिल्ल. अंदु नानु तिळिदुकॊंडिद्दुदु पुरातन कालदिंदलू ननगॆ नॆनपिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +573,11 @@ And although it be so ancient, I still recollect all that was said.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नीनु केळुव प्रश्नॆगळिगॆ सरियागि यारु उत्तरवन्नु कॊडुत्तानो अवनु निन्नन्नु ई शापदिंद मुक्तियन्नु कॊडुत्तानॆ” ऎंदु ननगॆ आ ऋषियु हेळिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु ते व्याहृतान् प्रश्नान् प्रतिब्रूयाद्‌ विभागवित्।  
@@ -507,6 +602,11 @@ And although it be so ancient, I still recollect all that was said.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“राजन्! निन्न हिडितक्कॆ सिक्क प्राणिगळु, निनगिंतलू अधिक बलशालियागिद्दरू, तक्षणवे सत्ववन्नु कळॆदुकॊळ्ळुत्तवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -533,6 +633,11 @@ And although it be so ancient, I still recollect all that was said.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ननगॆ ई दयावंत मातुगळन्नु केळिसि, ननगॆ इदु नॆनपिनल्लिरुवंतॆ अनुग्रहिसि आ द्विजरु अंतर्हितरादरु. हीगॆ नानु परमदुष्कर्मगळन्नु माडिकॊंडु अशौचनागि ई सर्पयोनियन्नु हॊंदि नरकदल्लि बिद्दिद्देनॆ. महाद्युति! कालवन्नु आकांक्षिसुत्तिद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -579,6 +684,11 @@ And the sage said unto me, That person who conversant with the relation subsisti
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग महाबाहु भीमसेननु हाविगॆ हेळिदनु: “महासर्प! नानु निन्न मेलॆ कोपगॊंडिल्ल मत्तु नन्नन्नु कूड बैदुकॊळ्ळुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच महाबाहुर्भीमसेनो भुजङ्गमम्  
@@ -602,6 +712,11 @@ And the sage said unto me, That person who conversant with the relation subsisti
 <details><summary>Ganguli</summary>
 
 And, O king, taken by thee, strong beings superior to thee, shall immediately lose their strength, I heard these words of those compassionate ones, who felt attached unto me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बंदु होगुव सुख दुःखगळन्नु अनुभविसलि अथवा अनुभविसदे इरलि. अदरल्लि मनस्सन्नु तॊडगिसिकॊळ्ळबेकागिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -628,6 +743,11 @@ And, O king, taken by thee, strong beings superior to thee, shall immediately lo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दैववन्नु पुरुषकारणदिंद यारु ताने तडॆयबल्लरु? दैववे मेलु, पुरुषार्थवु निरर्थक. नोडु! भुजवीर्यवन्नु आश्रयिसिद्द नानु दुर्दैवदिंद नन्न एनू कारणगळिल्लदे ई अवस्थॆयन्नु हॊंदिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -681,6 +801,11 @@ Therefore one should not fret one's mind. Who can baffle destiny by self-exertio
 Smitten with the stroke of destiny, the prowess of my arms lost, behold me to-day fallen unto this condition without palpable cause. But to-day I do not so much grieve for my own self being slain, as I do for my brothers deprived of their kingdom, and exiled into the forest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ राज्यवन्नु कळॆदुकॊंडु विपिनवन्नु सेरिरुव नन्न भ्रातृगळ कुरितु शोचिसुवष्टु नन्न विनाशद कुरितु शोचिसुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किंतु नाद्यानुशोचामि तथाऽऽत्मानं विनाशितम्  
@@ -704,6 +829,11 @@ Smitten with the stroke of destiny, the prowess of my arms lost, behold me to-da
 <details><summary>Ganguli</summary>
 
 This Himalaya is inaccessible, and abounds with Yakshas and the Rakshasas, And searching about for me, they will be distracted.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यक्ष-राक्षसर संकुलवाद ई हिमालयवु तुंबा अपायकारि. नन्नन्नु ई रीति नोडिदरॆ अवरु विह्वलरागि कॆळगुरुळुत्तारॆ. नानु नाशहॊंदिद्देनॆ ऎंदु तिळिद अवरु श्रमवन्नु तॊरॆयुत्तारॆ. अवरॆल्ल धर्मशीलरु राज्यद आसॆबुरुकनाद नन्निंदले बाधितरागिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -767,6 +897,11 @@ And hearing that I have been killed, (my brothers) will forego all exertion, for
 Or the intelligent Arjuna (alone), being versed in every lore, and incapable of being overcome by gods and Rakshasas and Gandharvas, will not be afflicted with grief. That mighty-armed and exceedingly powerful one is able single-handed to speedily pull down from his place even the celestials. What shall I say of the deceitfully gambling son of Dhritarashtra, detested of all men, and filled with haughtiness and ignorance!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा सर्व अस्त्रगळन्नु तिळिद देव-गंधर्व-राक्षरिंदलू गॆल्ललसाद्य धीमंत अर्जुननु विषादहॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा नार्जुनो धीमान् विषादमुपयास्यति  
@@ -790,6 +925,11 @@ Or the intelligent Arjuna (alone), being versed in every lore, and incapable of 
 <details><summary>Ganguli</summary>
 
 And I also grieve for my poor mother, affectionate to her sons, who is ever solicitous for our greatness in a large measure than is attained by our enemies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महाबाहु सुमहाबलनु ऒब्बने देवराजनन्नू कूड अवन स्थानदिंद कॆळगुरुळिसुव ओजस्सन्नु पडॆदिद्दानॆ. कॆट्ट द्यूतकोरनाद, लोकदल्लि यारिगू इष्टविरद, लोभ-मोसगळल्लि निरत धृतराष्ट्रपुत्रनिन्नेनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -832,6 +972,11 @@ And I also grieve for my poor mother, affectionate to her sons, who is ever soli
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रन मेलॆ आसॆयन्निट्टिरुव, नावु इतररिगिंत अधिक महत्ववुळ्ळवरागबेकॆंदु नित्यवू आशिसुत्तिरुव नन्न बड तायिय कुरितू शोकिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातरं चैव शोचामि कृपणां पुत्रगृद्धिनीम्  
@@ -855,6 +1000,11 @@ And I also grieve for my poor mother, affectionate to her sons, who is ever soli
 <details><summary>Ganguli</summary>
 
 O serpent, the desire that forlorn one had in me will all be fruitless in consequence of my destruction.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भुजंगम! नन्न विनाशदिंद अनाथळाद अवळु नन्न मेलॆ इट्टिद्द सर्व मनोरथगळू निष्फलवागुवुदिल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -886,6 +1036,11 @@ O serpent, the desire that forlorn one had in me will all be fruitless in conseq
 <details><summary>Ganguli</summary>
 
 And gifted with manliness, the twins, Nakula and Sahadeva, following their elder brother (me), and always protected by the strength of my arms, will, owing to my destruction, be depressed and deprived of their prowess, and stricken with grief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिरियरिगॆ विनीतराद यमळ नकुल सहदेवरु नित्यवू नन्न बाहुबलद बॆंबलदिंद पुरुषरॆनिसिकॊंडिद्दरु. अवरु नन्न विनाशदिंद अनाथरागि वीरपराक्रमवन्नु कळॆदुकॊंडु निरुत्साहरागुत्तारॆ ऎंदु ननगन्निसुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -938,6 +1093,11 @@ This is what I think.'
 In this way Vrikodara lamented profusely. And being bound by the body of the snake, he could not exert himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई विधदल्लि हाविन सुरुळियल्लि सिक्किहाकिकॊंडु अलुगाडलू अशक्तनाद वृकोदरनु बहळष्टु विलपिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवंविधं बहु तदा विललाप वृकोदरः  
@@ -969,6 +1129,11 @@ In this way Vrikodara lamented profusely. And being bound by the body of the sna
 "On the other hand, Kunti's son, Yudhishthira, (seeing) and reflecting on dreadful ill omens, became alarmed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कौंतेय युधिष्ठिरनु अस्वस्थचेतननादनु. घोर उत्पातगळन्नू अपशकुनगळन्नू नोडि तुंबा चिंतितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरस्तु कौन्तेयो बभूवास्वस्थचेतनः ।  
@@ -994,6 +1159,11 @@ In this way Vrikodara lamented profusely. And being bound by the body of the sna
 Terrified by the blaze of the points of the horizon, jackals stationing themselves on the right of that hermitage, set up frightful and inauspicious yells.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन आश्रमद पक्कदल्लि आकाशवु कॆंपाद दक्षिण दिक्किनिंद ऒंदु हॆण्णु नरिय दारुण कूगु केळिबंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दारुणं ह्यशिवं नादं शिवा दक्षिणतः स्थिता।  
@@ -1017,6 +1187,11 @@ Terrified by the blaze of the points of the horizon, jackals stationing themselv
 <details><summary>Ganguli</summary>
 
 And ugly Vartikas as of dreadful sight, having one wing, one eye, and one leg, were seen to vomit blood, facing the sun.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदे रॆक्कॆय, ऒंदे कण्णिन, ऒंदे कालिन घोरवागि काणुत्तिद्द बातुकोळियु रक्तवन्नु कारुत्ता सूर्यन दिक्किनल्लि होगुत्तिरुवुदु कंडुबंदितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1047,6 +1222,11 @@ And ugly Vartikas as of dreadful sight, having one wing, one eye, and one leg, w
 <details><summary>Ganguli</summary>
 
 And the wind began to blow dryly, and violently, attracting grits. And to the right all the beasts and birds began to cry. And in the rear the black crows cried, 'Go!' 'Go!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धूळुतुंबिद बिसि ऒरटु गाळियु बीसितु. ऎल्ल मृगपक्षिगळु कप्पुकागॆय बॆन्नत्ति होगु होगु ऎंदु कूगुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1105,6 +1285,11 @@ And the wind began to blow dryly, and violently, attracting grits. And to the ri
 And momentarily his (Yudhishthira's) right arm began to twitch, and his chest and left leg shook (of themselves). And indicating evil his left eye contracted spasmodically.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन बलतोळु नडुगतॊडगितु, अवन ऎदॆ तत्तरिसितु, अवन ऎडकालु मिडियितु, मत्तु अवन ऎडकण्णु ऒंदे समनॆ बडियतॊडगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हृदयं चरणश्चापि वामोऽस्य परितप्यति।  
@@ -1135,6 +1320,11 @@ And momentarily his (Yudhishthira's) right arm began to twitch, and his chest an
 Thereupon, O Bharata, the intelligent Yudhishthira the just, inferring some great calamity (to be imminent), asked Draupadi, saying, 'Where is Bhima?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! महाभयवन्नु शंकिसि आ मेधावि धर्मराजनु “भीमनॆल्लि?” ऎंदु द्रौपदियन्नु केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मराजोऽपि मेधावी मन्यमानो महद् भयम्।  
@@ -1158,6 +1348,11 @@ Thereupon, O Bharata, the intelligent Yudhishthira the just, inferring some grea
 <details><summary>Ganguli</summary>
 
 Thereat Panchali said that Vrikodara had long gone out.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ पांचालियु “वृकोदरनु होगि तुंबा हॊत्तायितु” ऎंदळु. आग महाबाहु नृपनु धौम्यनन्नु जॊतॆगॆ करॆदुकॊंडु हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1185,6 +1380,11 @@ Thereat Panchali said that Vrikodara had long gone out.
 Hearing this, that mighty-armed king set out with Dhaumya, after having said unto Dhananjaya, "Thou shouldst protect Draupadi.' And he also directed Nakula and Sahadeva to protect the Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौपदिय रक्षणकार्यवु निन्नदु ऎंदु धनंजयनिगॆ हेळिदनु हागू नकुल सहदेवरिगॆ द्विजर कुरितु आदेशवन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपद्या रक्षणं कार्यमित्युवाच धनंजयम्।  
@@ -1208,6 +1408,11 @@ Hearing this, that mighty-armed king set out with Dhaumya, after having said unt
 <details><summary>Ganguli</summary>
 
 And issuing from the hermitage that lord, Kunti's son, following the footprints of Bhimasena, began to search for him in that mighty forest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु आश्रमदिंद अवन हॆज्जॆगळ गुरुतन्नु हिडिदु हॊरटनु मत्तु नॆलद मेलॆ अवनु होद दारिय गुरुतुगळन्नु कंडु मुंदुवरॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1280,6 +1485,11 @@ And on coming to the east, he found mighty leaders of elephant-herds (slain) and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ वातरंहस वीरनु बेटॆयाडुत्ता ओडुवाग अवन तॊडॆगॆ तागि सॊट्टाद मत्तु मुरिदुबिद्दिद्द मरगळन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धावतस्तस्य वीरस्य मृगार्थं वातरंहसः।  
@@ -1308,6 +1518,11 @@ And on coming to the east, he found mighty leaders of elephant-herds (slain) and
 Then seeing thousands of deer and hundreds of lions lying in the forest, the king ascertained his course. And on the way were scattered trees pulled down by the wind caused by the thighs of that hero endued with the speed of the wind as he rushed after the deer. And proceeding, guided by those marks, to a spot filled with dry winds and abounding in leafless vegetables, brackish and devoid of water, covered with thorny plants and scattered over with gravel, stumps and shrubs and difficult of access and uneven and dangerous, he saw in a mountain cavern his younger brother motionless, caught in the folds of that foremost of snakes."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई गुरुतुगळन्ने हिडिदु होगि आ गिरिगह्वरदल्लि भुजगेंद्रन हिडितक्कॆ सिलुकि निश्चेष्टनागिद्द अनुजनन्नु नोडिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गत्वा तैस्तदा चिह्नैर्ददर्श गिरिगह्वरे।  
@@ -1320,6 +1535,11 @@ Then seeing thousands of deer and hundreds of lions lying in the forest, the kin
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब उन्हीं पद-चिह्नोंके सहारे जाकर उन्होंने पर्वतकी कन्दरामें अपने भाई भीमसेनको देखा, जो अजगरकी पकड़में आकर चेष्टाशून्य हो गये थे। उक्त पर्वतकी कन्दरामें विशेष रूपसे रूक्ष वायु चलती थी। वह गुफा ऐसे वृक्षोंसे ढकी थी, जिनमें नाममात्रके लिये भी पत्ते नहीं थे। इतना ही नहीं, वह स्थान ऊसर, निर्जल, काँटेदार वृक्षोंसे भरा हुआ, पत्थर, ठूँठ और छोटे वृक्षोंसे व्याप्त, अत्यन्त दुर्गम और ऊँचा-नीचा था॥५३-५४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि अजगरपर्वदल्लि युधिष्ठिरभीमदर्शनदल्लि नूराऎप्पत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

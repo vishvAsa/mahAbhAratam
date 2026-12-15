@@ -14,6 +14,11 @@ title_full = "150 इन्द्रोत मुनिका राजा ज�
 
 इन्द्रोत मुनिका राजा जनमेजयको फटकारना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+इंद्रोतनु तिळियदे ब्रह्महत्यादोषवन्नु पडॆदुकॊंड जनमेजयनन्नु निंदिसिदुदु (1-18)
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "150 इन्द्रोत मुनिका राजा ज�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'O best of the Bharatas, when a person commits sin from want of judgment, how may he be cleansed from it? Tell me everything about it.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भरतसत्तम! तिळियदे पापकार्यवन्नु माडिदरॆ अदरिंद हेगॆ मुक्तियन्नु पडॆयबहुदु ऎन्नुवुदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -76,6 +86,13 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 "Bhishma said, 'I shall in this connection recite to thee the old narrative, applauded by the Rishis, of what the regenerate Indrota, the son of Sunaka, said unto Janamejaya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ई विषयदल्लि पुरातन इतिहासवाद शौनक[^bmr_12_146_146_1] विप्र इंद्रोतनु जनमेजयनिगॆ हेळिदुदन्नु उदाहरिसुत्तारॆ.
+
+[^bmr_12_146_146_1]: शुनकन वंशदल्लि हुट्टिदवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ते वर्तयिष्यामि पुराणमृषिसंस्तुतम्।  
@@ -99,6 +116,13 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 <details><summary>Ganguli</summary>
 
 There was in days of yore, a king possessed of great energy, called Janamejaya, who was the son of Parikshit. That lord of earth on one occasion, from want of judgment became guilty of killing a Brahmana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परीक्षितन मग जनमेजय[^bmr_12_146_146_2]नॆंब महावीर्य राजनिद्दनु. आ महीपतियु तिळियदॆये ब्रह्महत्यादोषवन्नु तंदुकॊंडनु.
+
+[^bmr_12_146_146_2]: इल्लि हेळिरुव परीक्षित मत्तु जनमेजयरु अभिमन्युविन पुत्र पौत्ररल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -131,6 +155,11 @@ There was in days of yore, a king possessed of great energy, called Janamejaya, 
 Upon this, all the Brahmanas together with his priests abandoned him. Burning day and night with regret, the king retired into the woods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग पुरोहितरू सेरि ब्राह्मणरॆल्लरू अवनन्नु त्यजिसिदरु. दिनरात्रि सुडुत्तिद्द राजनु वनक्कॆ तॆरळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणाः सर्व एवैते तत्यजुः सपुरोहिताः।  
@@ -154,6 +183,11 @@ Upon this, all the Brahmanas together with his priests abandoned him. Burning da
 <details><summary>Ganguli</summary>
 
 Deserted by his subjects too, he took this step for achieving high merit. Consumed by repentance, the monarch underwent the most rigid austerities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रजॆगळिंदलू परित्यक्तनाद अवनु महा शुभकर्मवन्नु माडिदनु. दुःखदिंद सुडुत्तिद्दरू अवनु दीर्घकालद वरॆगॆ तपस्सन्नु तपिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -213,6 +247,13 @@ For washing himself of the sin of Brahmanicide he interrogated many Brahmanas, a
 Burning with the remembrance of his sinful act, Janamejaya wandered about. One day, in course of his wanderings, he met Indrota, the son of Sunaka, of rigid vows, and approaching him touched his feet.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु हेळुव ई इतिहासवु धर्मवन्नु वृद्धिसुत्तदॆ. तन्न पापकर्मदिंद सुडुत्तिद्द जनमेजयनु संशितव्रत शौनक इंद्रोतन बळि होदनु. [^bmr_12_146_146_3]
+
+[^bmr_12_146_146_3]: इदक्कॆ मॊदलु गीता प्रॆस् नल्लि ई ऒंदु अधिक श्लोकविदॆ: ब्रह्महत्यापनोदार्थमपृच्छद् ब्राह्मणान् बहून्।   पर्यटन् पृथिवीं कृत्स्नां देशे देशे नराधिपः।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रेतिहासं वक्ष्यामि धर्मस्यास्योपबृंहणम् ।  
@@ -253,6 +294,11 @@ Burning with the remembrance of his sinful act, Janamejaya wandered about. One d
 The sage, beholding the king before him, reproved him gravely, saying, 'Thou hast committed a great sin. Thou hast been guilty of foeticide. Why has thou come here? What business hast thou with us?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कूडले अवनु मुनिय पादगळन्नु हिडिदुकॊंडु मॆल्ल मॆल्लनॆ ऒत्ततॊडगिदनु. भीतनाद अवनन्नु महाप्राज्ञनु बहळवागि निंदिसिदनु. “नीनादरो महा पापवन्नु माडिदवनु. भ्रूणहत्यॆयन्नु माडिदवने! इल्लिगॆ एकॆ बंदॆ? नम्मल्लि निनगॆ याव कॆलसविदॆ? नन्नन्नु यावुदे रीतियल्लियू मुट्टदिरु! हॊरटु होगु! नीनु इल्लिरुवुदु निश्चयवागियू नमगॆ इष्टवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समासाद्योपजग्राह पादयोः परिपीडयन् ॥ ८ ॥  
@@ -291,6 +337,11 @@ The sage, beholding the king before him, reproved him gravely, saying, 'Thou has
 Do not touch me by any means! Go, go away! Thy presence does not give us pleasure. Thy person smells like blood.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्निंद रक्तद वासनॆयु बरुत्तिदॆ. शवदंतॆये तोरुत्तिद्दीयॆ. मंगलनंतिद्दरू अमंगलनागिद्दीयॆ. मृतनागिद्दरू जीवविरुववनंतॆ तिरुगाडुत्तिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुधिरस्येव ते गन्धः शवस्येव च दर्शनम्।  
@@ -314,6 +365,13 @@ Do not touch me by any means! Go, go away! Thy presence does not give us pleasur
 <details><summary>Ganguli</summary>
 
 Thy appearance is like that of a corpse. Though impure, thou seemest to be pure, and though dead thou movest like a living! Dead within, thou art of impure soul, for thou art ever intent upon sin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अशुद्धात्मा! ऒळगिंद नीनु मृतनागिद्दीयॆ. पापद कुरिते चिंतिसुत्ता ऎच्चरिरुत्तीयॆ मत्तु निद्रिसुत्तीयॆ. इदरिंदले सुखियंतॆ संचरिसुत्तिद्दीयॆ. [^bmr_12_146_146_4]
+
+[^bmr_12_146_146_4]: ब्रह्ममृत्युरशुद्धात्मा ऎंब पाठांतरविदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -341,6 +399,11 @@ Thy appearance is like that of a corpse. Though impure, thou seemest to be pure,
 Though thou sleepest and wakest, thy life, however, is passed in great misery. Thy life, O king, is useless. Thou livest most miserably. Thou hast been created for ignoble and sinful deeds. Sires wish for sons from desire of obtaining diverse kinds of blessings, and hoping they perform penances and sacrifices, worship the gods, and practise renunciation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! निन्न जीवनवु व्यर्थवादुदु मत्तु कष्टदिंद जीविसुत्तिद्दीयॆ. पापक्कागिये नीनु हुट्टिद्दीयॆ. पापकर्मक्कागिये निन्न जन्मवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मोघं ते जीवितं राजन् परिक्लिष्टं च जीवसि।  
@@ -365,6 +428,11 @@ Though thou sleepest and wakest, thy life, however, is passed in great misery. T
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆ-तायिगळु तपस्सु, देवपूजॆ, नमस्कार मत्तु क्षमॆ मॊदलादवुगळ मूलक पुत्रनन्नु पडॆयलु बयसुत्तारॆ मत्तु पुत्रनिगॆ परम कल्याणवन्नु इच्छिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -391,6 +459,11 @@ Though thou sleepest and wakest, thy life, however, is passed in great misery. T
 Behold, the whole race of thy ancestors has fallen into hell in consequence of thy acts. All the hopes thy sires had placed upon thee have become fruitless. Thou livest in vain, for thou art always inspired with hatred and malice towards the Brahmanas--them, that is, by worshipping whom other men obtain long life, fame, and heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ नोडु! निन्निंदागि निन्न पितृवंशवु नरकक्कॆ होगिदॆ. निन्न कुरितु अवरु एनॆल्ल आशयगळन्नु कट्टिकॊंडिद्दरो आ ऎल्ल आशयगळू व्यर्थवागिबिट्टवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितृवंशमिमं पश्य त्वत्कृते नरकं गतम्।  
@@ -410,6 +483,13 @@ Behold, the whole race of thy ancestors has fallen into hell in consequence of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारन्नु पूजिसि जनरु स्वर्ग, आयस्सु, यशस्सु मत्तु सुखवन्नु पडॆदुकॊळ्ळुत्तारो आ ब्राह्मणरन्ने नीनु सदा द्वेषिसुत्तिद्दीयॆ. [^bmr_12_146_146_5]
+
+[^bmr_12_146_146_5]: प्रजाः ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +514,11 @@ Behold, the whole race of thy ancestors has fallen into hell in consequence of t
 <details><summary>Ganguli</summary>
 
 Leaving this world (when the time comes), thou shalt have to fall (into hell) with head downwards and remain in that posture for innumerable years in consequence of thy sinful deeds. There thou shalt be tortured by vultures and peacocks having iron beaks. Returning thence into this world, thou shalt have to take birth in a wretched order of creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई लोकवन्नु बिट्टमेलॆ नीनु निन्न पापकर्मगळ फलवागि अनंत वर्षगळ वरॆगॆ तलॆ कॆळगागि नरकदल्लि बिद्दिरुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -464,6 +549,11 @@ Leaving this world (when the time comes), thou shalt have to fall (into hell) wi
 <details><summary>Ganguli</summary>
 
 If thou thinkest, O king, that this world is nothing and that the next world is the shadow of a shadow, the myrmidons of Yama in the infernal regions will convince thee, dispelling thy unbelief.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि लोहद कॊक्कुळ्ळ हद्दुगळु मत्तु नविलुगळु निन्नन्नु कुक्कि-कुक्कि पीडिसुत्तवॆ. नीनु नरकदिंद हिंदिरुगिद नंतरवू नीनु पापयोनियल्लि जन्मताळुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -499,6 +589,11 @@ If thou thinkest, O king, that this world is nothing and that the next world is 
 [^g12_12_150_2_n1]: Making gifts, etc.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्!  ई लोकदल्लिये पापद फलवु दॊरकदिद्दाग परलोकद अस्तित्ववादरू एनु ऎंदु नीनु योचिसुत्तिरबहुदु. यमलोकदल्लि यमदूतरु निनगॆ ई विषयद कुरितु नॆनपिसुत्तारॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदिदं मन्यसे राजन् नायमस्ति कुतः परः।  
@@ -508,6 +603,11 @@ If thou thinkest, O king, that this world is nothing and that the next world is 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘राजन्! तू जो यह समझता है कि जब इसी लोकमें पापका फल नहीं मिल रहा है, तब परलोकका तो अस्तित्व ही कहाँ है? सो इस धारणाके विपरीत यमलोकमें जानेपर यमराजके दूत तुझे इन सारी बातोंकी याद दिला देंगे॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि आपद्धर्म पर्वदल्लि इंद्रोतपारिक्षितीयसंवाद ऎन्नुव नूरानल्वत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

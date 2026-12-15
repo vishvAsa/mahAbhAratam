@@ -14,6 +14,11 @@ title_full = "249 ज्ञानके साधन तथा ज्ञान�
 
 ज्ञानके साधन तथा ज्ञानीके लक्षण और महिमा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ज्ञानद साधनॆ, लक्षण मत्तु महिमॆ (1-14).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "249 ज्ञानके साधन तथा ज्ञान�
 <details><summary>Ganguli</summary>
 
 "Vyasa said, 'The objects by which one is surrounded are created by the understanding. The Soul, without being connected with them, stands aloof, presiding over them. It is the understanding that creates all objects. The three primary qualities are continually being transformed (for the production of objects). The Kshetrajna or Soul, endued with puissance, presides, over them all, without, however, mingling with them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “प्रकृतियु गुणगळन्नु सृष्टिसुत्तदॆ. क्षेत्रज्ञनाद आत्मनु उदासीननंतॆ विकारशीलवाद आ गुणगळन्नु नोडुत्तिरुत्तानॆ. अवने आ गुणगळिगॆ नायकनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -53,6 +63,11 @@ _व्यासजी कहते हैं—_ पुत्र! प्रक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जेडर हुळुवु तन्न देहदिंद दारगळन्नु स्वाभाविकवागिये सृष्टिसुवंतॆ प्रकृतियू त्रिगुणात्मकवाद समस्त पदार्थगळन्नू सृष्टिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -85,6 +100,11 @@ _व्यासजी कहते हैं—_ पुत्र! प्रक�
 The objects which the understanding creates partake of its own nature. Indeed, as the spider creates threads (which partakes of its own material substance), the objects created by the understanding partake of the nature of the understanding. Some maintain that the qualities, when driven away by Yoga or knowledge, do not cease to exist. They say this because when once gone, the indications only of their return are not perceptible.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तत्त्वज्ञानदिंद ई गुणगळु नाशहॊंदिदरू अवु ज्ञानियन्नु बिट्टुहोगदे प्रवृत्तवागिरुत्तवॆ ऎंदु कॆलवरु हेळिदरॆ इन्नु कॆलवरु तत्त्वज्ञानवादॊडनॆ त्रिगुणगळु संपूर्णवागि बिट्टुहोगुत्तवॆ ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रध्वस्ता न निवर्तन्ते प्रवृत्तिर्नोपलभ्यते।  
@@ -110,6 +130,11 @@ The objects which the understanding creates partake of its own nature. Indeed, a
 (But that is no evidence of their actual destruction). Others say that when dispelled by knowledge, they are at once destroyed never to return. Reflecting upon these two opinions properly, one should strive one's best according to the way one thinks proper.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई ऎरडु अभिप्रायगळन्नू चॆन्नागि ग्रहिसि यथामतियागि पर्यालोचिसबेकु. ई विधानदिंदले हृदयगर्भदल्लि मलगिरुव जीवनु महात्मनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभयं सम्प्रधार्यैतदध्यवस्येद् यथामति ।  
@@ -133,6 +158,11 @@ The objects which the understanding creates partake of its own nature. Indeed, a
 <details><summary>Ganguli</summary>
 
 It is by this way that one should attain to eminence and take refuge in one's own Soul alone. The Soul is without beginning and without end. Comprehending his Soul properly man should move and act, without giving way to wrath, without indulging in joy, and always free from envy. Cutting by this means the knot that is in one's heart, the knot whose existence is due to the operation of the faculties of the understanding, which is hard (to open or cut), but which nevertheless is capable of being destroyed by knowledge, one should live happily, without giving way to grief (for anything that happens), and with one's doubts dispelled.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनादिनिधन आत्मनन्नु नित्यवू बळिसारुव नरनु हर्ष-क्रोध-ईर्ष्या-द्वेष रहितनागि संचरिसुत्तिरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -166,6 +196,11 @@ It is by this way that one should attain to eminence and take refuge in one's ow
 Know that they who mingle in the affairs of this world are as distressed in body and mind as persons ignorant of the art of swimming when they slip from the land and fall into a large and deep river.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ चिंतामयवाद दृढ बुद्धियिंद हृदयग्रंथियन्नु भेदिसि शोक-संदेहरहितनागि सुखवन्नु हॊंदबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवं हृदयग्रन्थिं बुद्धिचिन्तामयं दृढम्।  
@@ -189,6 +224,11 @@ Know that they who mingle in the affairs of this world are as distressed in body
 <details><summary>Ganguli</summary>
 
 The man of learning, however, being conversant with the truth, is never distressed, for he feels like one walking over solid land.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईजलु तिळियद नररु दडदिंद जारि तुंबिद नदियल्लि बिद्दु हेगॆ मुळुगिहोगुत्तारो हागॆ अविद्वांसरु ई लोकदल्लि मुळुगि परितपिसुत्तारॆ ऎन्नुवुदन्नु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -222,6 +262,11 @@ The man of learning, however, being conversant with the truth, is never distress
 Indeed, he who apprehends his Soul to be such, viz., as presenting only the character of Chit which has knowledge alone for its indication, is never distressed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ ईजलु तिळिदवनु नदियल्लियू भूमिय मेलॆ हेगो हागॆ चलिसुत्तानॆ. हीगॆ ज्ञानस्वरूपनाद आत्मवन्नु साक्षात्करिसिकॊंड तत्त्वविदुवु संसारसागरवन्नु बहळ सुलभवागि दाटिबिडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तु ताम्यति वै विद्वान् स्थले चरति तत्त्ववित्।  
@@ -245,6 +290,13 @@ Indeed, he who apprehends his Soul to be such, viz., as presenting only the char
 <details><summary>Ganguli</summary>
 
 Indeed, a person, by thus comprehending the origin and end of all creatures, and by thus apprehending their inequalities or distinctions, succeeds in attaining to high felicity. This knowledge is the possession of a Brahmana in especial by virtue of his birth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ सर्व भूतगळ आविर्भाव मत्तु लयगळ रहस्यवन्नु तिळिदिरुव मत्तु अवुगळल्लिन एरु-पेरुगळ कुरितु विचारमाडुव नरनु परमशांतियन्नु हॊंदुत्तानॆ. [^bmr_12_241_241_1]
+
+[^bmr_12_241_241_1]: इवु हुट्टिगॆ कारणवाद संस्कारगळिंद हुट्टिरुत्तवॆ. इवुगळन्नु जीवनु हुट्टिनॊडनॆये तंदिरुत्तानॆ. (भारत दर्शन)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -272,6 +324,11 @@ Indeed, a person, by thus comprehending the origin and end of all creatures, and
 Knowledge of the Soul, and felicity like that which has been adverted to, are each fully sufficient to lead to emancipation. By acquiring such knowledge one really becomes learned. What else is the indication of a person of knowledge? Having acquired such knowledge, they that are wise among men regard themselves crowned with success and become emancipated.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आत्मज्ञान मत्तु शमॆ (मनस्सु मत्तु इंद्रियगळ संयम) इवुगळे मोक्षप्राप्तिगॆ साकागुत्तवॆ. मनुष्यनागिरुव, अदरल्लू विशेषवागि ब्राह्मणनागिरुववनिगॆ, इदे जन्मसामार्थ्यवु. इदे अवरिगॆ परायणवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् वै जन्मसामर्थ्यं ब्राह्मणस्य विशेषतः।  
@@ -295,6 +352,11 @@ Knowledge of the Soul, and felicity like that which has been adverted to, are ea
 <details><summary>Ganguli</summary>
 
 Those things that become sources of fear unto men destitute of knowledge do not become sources of fear unto those that are endued with knowledge. There is no end higher than the eternal end which is obtained by a person possessed of knowledge.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आत्मज्ञानवन्नु तिळिदवनु बुद्धनागुत्तानॆ. आत्मज्ञान मत्तु शमॆगळल्लदे बुद्धन लक्षणगळ्यावुदादरू एनिदॆ? ई रहस्यवन्नु तिळिद मनीषिणरु कृतकृत्यरागि मोक्षवन्नु हॊंदुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -330,6 +392,11 @@ Those things that become sources of fear unto men destitute of knowledge do not 
 One beholds with aversion all earthly objects of enjoyment which are, of course, fraught with faults of every kind. Another, beholding others betake themselves with pleasure to such objects, is filled with sorrow. As regards this matter, however, they that are conversant with both objects, behold, viz., that which is fictitious and that which is not so, never indulge in sorrow and are truly happy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अज्ञानिगळिगॆ इरुव महाभयवु ज्ञानिगळिगॆ इरुवुदिल्ल. ज्ञानिगळिगॆ दॊरॆयुव सनातन गतिगिंत अधिकवाद गतियु बेरॆ यावुदू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न भवति विदुषां महद्भयं  
@@ -363,6 +430,11 @@ One beholds with aversion all earthly objects of enjoyment which are, of course,
 <details><summary>Ganguli</summary>
 
 That which a man does without expectation of fruits destroys his acts of a former life. The acts, however, of such a person both of this and his previous life cannot lead to Emancipation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु दुःखिगळन्नू रोगिगळन्नू नोडि अवरल्लि दोषगळन्नु भाविसुत्तारॆ. मत्तॆ कॆलवरु अवरन्नु नोडि शोकपडुत्तारॆ. आदरॆ कार्य-कारणगळ तत्त्ववन्नु तिळिदिरुववरु अंथवरन्नु नोडि शोकपडुवुदिल्ल अथवा दोषवॆणिसुवुदिल्ल. अंथवरन्ने नीनु कुशलरॆंदु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -408,6 +480,11 @@ On the other hand, such destruction of former acts and such acts of this life ca
 [^g12_12_249_1_n7]: Many of the verses of this and the previous section correspond with those of section 194 ante. Many verbal changes, however, are noticeable. In consequences of those changes, the meaning sometimes becomes lightly and sometimes materially different.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निष्कामभावदिंद विवेकियु माडिद कर्मगळु अवनु हिंदॆ माडिद अशुभकर्मद दुष्फलगळन्नू तॊडॆदुहाकुत्तदॆ. निष्काम कर्मवु अवनिगॆ इहदल्लियागली परदल्लियागली प्रियवन्नागली अप्रियवन्नागली उंटुमाडुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् करोत्यनभिसंधिपूर्वकं  
@@ -419,6 +496,11 @@ On the other hand, such destruction of former acts and such acts of this life ca
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कर्मपरायण मनुष्य निष्कामभावसे जिस कर्मका अनुष्ठान करते हैं, वह पहलेके किये हुए सकाम या अशुभ कर्मोंको भी नष्ट कर देता है; इस प्रकार कर्म करनेवाले साधकके कर्म इस लोकमें या परलोकमें कहीं भी उसका भला-बुरा या दोनों कुछ भी नहीं कर सकते॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि शुकानुप्रश्न ऎन्नुव इन्नूरानल्वत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "202 आत्मतत्त्वका और बुद्धि
 
 आत्मतत्त्वका और बुद्धि आदि प्राकृत पदार्थोंका विवेचन तथा उसके साक्षात्कारका उपाय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+आत्मतत्त्व मत्तु बुद्धिये मॊदलाद प्राकृत पदार्थगळ विवेचनॆ; आत्मतत्त्वद साक्षात्कारक्कॆ उपाय (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "202 आत्मतत्त्वका और बुद्धि
 <details><summary>Ganguli</summary>
 
 "Manu said, 'From that eternal and undeteriorating One first sprang Space; from space came Wind; from wind came Light; from light came Water; from water sprang the Universe; and from the universe, all things that occur in it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुवु हेळिदनु: “अक्षरवाद ब्रह्मवस्तुविनिंद आकाश, आकाशदिंद वायु, वायुविनिंद अग्नि, अग्नियिंद जल मत्तु जलदिंद पृथ्वियू हुट्टिवॆ. पृथ्वियल्लि विकारक्कॊळपडुव पदार्थगळु हुट्टुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -61,6 +71,11 @@ _मनु कहते हैं—_ बृहस्पते! अविना�
 The bodies of all (earthly) things, (after dissolution), first enter into water, thence to light or heat, thence to the wind, and thence to space. They that seek Emancipation have not to return from space. On the other hand, they attain to Brahma. The refuge of Emancipation, viz., Brahma, is neither hot, nor cold, neither mild nor fierce, neither sour nor astringent, neither sweet nor bitter. He is not endued with sound, or scent, or form. He transcends all these and everything, and is without dimensions. The skin perceives touch; the tongue, taste; the nose, scent; the ears, sounds; and the eyes, forms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव शरीरदल्लि हुट्टिद प्राणिगळु आयुस्सु कळॆदॊडनॆये आरोहणक्रमदल्लि मॊदलु जलदल्लि, नंतर अग्नियल्लि, नंतर वायुविनल्लि मत्तु नंतर आकाशदल्लि विलीनवागुत्तवॆ. पुनः सृष्टियल्लि अवरोहणक्रमदल्लि भूमिगॆ बंदु कर्मानुसारवागि नानायोनिगळल्लि हुट्टुत्तवॆ. आदरॆ ज्ञानिगळु आकाशतत्त्वदिंद मेलॆ होगि परममोक्षवन्नु पडॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतैः शरीरैर्जलमेव गत्वा  
@@ -84,6 +99,11 @@ The bodies of all (earthly) things, (after dissolution), first enter into water,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ परमतत्त्ववु स्वाभाविकवागि बिसियागिरुवुदिल्ल, तण्णगागियू इरुवुदिल्ल, मृदुवागिरुवुदिल्ल अथवा तीक्ष्णवू आगिरुवुदिल्ल. अदर रुचियु आम्लवागियू, कषायवागियू, सिहियागियू अथवा खारवागियू इल्ल. अदक्कॆ शब्दवू इल्ल. वासनॆयू इल्ल. अदक्कॆ रूपवू इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +134,11 @@ The bodies of all (earthly) things, (after dissolution), first enter into water,
 Men not conversant with Adhyatma succeed not in beholding what is above these. Having withdrawn the tongue from tastes, the nose from scents, the ears from touch, and the eyes from forms, one succeeds in beholding one's own self (as independent of the senses and the mind and, therefore, of attributes).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तनुवु स्पर्शवन्नु तिळियुत्तदॆ. नालिगॆयु रसवन्नु, मूगु वासनॆयन्नु, किवियु शब्दगळन्नु, कण्णु रूपगळन्नु तिळियुत्तदॆ. आदरॆ अवु परब्रह्मवन्नु तिळियलारवु. आदुदरिंद अध्यात्मज्ञानविल्लद मनुष्यरु परमात्मतत्त्ववन्नु अनुभविसलाररु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्पर्शं तनुर्वेद रसं च जिह्वा  
@@ -137,6 +162,11 @@ Men not conversant with Adhyatma succeed not in beholding what is above these. H
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नालिगॆयन्नु रसगळिंदलू, मूगन्नु गंधगळिंदलू, किवियन्नु शब्दगळिंदल्लू, त्वचॆयन्नु स्पर्शदिंदलू, कण्णुगळन्नु रूपगळिंदलू हिंदिरुगिसि अंतर्मुखगळन्नागि माडबेकु. नंतरवे मनुष्यनु तन्न मूलस्वरूप परमात्मनन्नु साक्षात्करिसिकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -171,6 +201,15 @@ Men not conversant with Adhyatma succeed not in beholding what is above these. H
 <details><summary>Ganguli</summary>
 
 It hath been said that that which is the Cause of the actor, the act, the material with which the act is done, the place and the time of the act, and the inclinations and propensities in respect of happiness and misery, is called the Self (or Soul).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याव कर्तनु याव कारणदिंद याव फलवन्नुदेशिसि याव देश-कालगळल्लि याव निमित्तदिंद मत्तु यावुदर प्रभावदिंद प्रवृत्तिमार्गवन्नु अनुसरिसि याव कर्मगळन्नु माडुत्तानो इवुगळ कारणने ऎल्लवुगळ स्वरूपभूत परब्रह्म परमात्मनॆंदु हेळुत्तारॆ[^bmr_12_195_195_2]. [^bmr_12_195_195_1]
+
+[^bmr_12_195_195_2]: यस्मिन्सर्वं यतः सर्वं यः सर्वे सर्वतश्च यः।   यश्च सर्वमयो नित्यं तस्मै सर्वात्मने नमः।।   परमात्मनु सर्वस्वरूपी. सर्वाधार. सर्वप्रवृत्तिगलिगू अधिकरण मत्तु कारण. कर्तृ, कर्म, कारणसमुदायक्कॆ अवने कारण. (शांति पर्व, राजधर्मपर्व, अध्याय ४७, श्लोक ५४).
+
+[^bmr_12_195_195_1]: समुदायमाहुः।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -208,6 +247,13 @@ It hath been said that that which is the Cause of the actor, the act, the materi
 That which pervades everything, which does everything (assuming the forms of living creatures), that which exists in the universe even as the mantras declare, that which is the cause of all, that which is the highest of the high, and that which is One without a second and does all things, is the Cause. Everything else is effect.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यापक-व्याप्यगळ साधनवागिरुव मत्तु लोकदल्लि सदा कूटस्थनागिरुव, ऎल्लवक्कू कारणवागिरुव मत्तु ऎल्लवन्नू माडुव अवने सर्वकारणनु. अवनन्नु बिट्टु उळिदॆल्लवू कार्यमात्रवु. [^bmr_12_195_195_3]
+
+[^bmr_12_195_195_3]: यद्व्याप्यभूद्व्यापकं साधकं च (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद् व्याप्यभूद् व्यापकं साधकं च  
@@ -237,6 +283,11 @@ That which pervades everything, which does everything (assuming the forms of liv
 It is seen that a person, in consequence of the acts performed by him, obtains results both good and evil, which (though apparently incompatible with each other, still) dwell together in harmony. Indeed, as the good and evil fruits born of their own acts dwell together in the bodies of creatures which are their refuge, even so Knowledge dwells in the body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु तानु माडिद कर्मगळिंद शुभाशुभफलगळन्नु याव अडॆतडॆगळिल्लदे पडॆदुकॊळ्ळुव हागॆ तन्न कर्मगळिगॆ अनुसारवागि प्राप्तवागुव शुभाशुभशरीरगळल्लि ई चिन्मय ज्ञानवु यावुदे अडॆतडॆगळिल्लदे नॆलॆसिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा हि कश्चित् सुकृतैर्मनुष्यः  
@@ -260,6 +311,13 @@ It is seen that a person, in consequence of the acts performed by him, obtains r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दीपवु हेगॆ स्वतः बॆळगुत्ता तन्न सुत्तलिरुववुगळन्नु प्रकाशितगॊळिसुत्तदॆयो हागॆ शरीररूप वृक्षदल्लिरुव पंचेंद्रियगळु चैतन्यरूपी ज्ञानद प्रकाशदिंद प्रकाशितगॊंडु विषयगळन्नू प्रकाशितगॊळिसुत्तवॆ[^bmr_12_195_195_4].
+
+[^bmr_12_195_195_4]: इंद्रियगळ प्रकाशवु चिन्मयप्रकाशद अधीनवागिरुवुदरिंद अवु पराधीनवागिवॆ. अवु स्वतः प्रकाशगॊळिसलु समर्थवल्ल (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +348,11 @@ It is seen that a person, in consequence of the acts performed by him, obtains r
 As a lighted lamp, while burning, discovers other objects before it, even so the five senses which are like lamps set on high trees, find out their respective objects when lighted by Knowledge.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनेक अमात्यरु राजन आज्ञानुसार प्रत्येक कार्यगळल्लि तॊडगि काल-कालक्कॆ तमगॆ संबंधिसिद विषयगळन्नु प्रत्येक प्रत्येकवागि राजनिगॆ तिळियपडिसुवंतॆ शरीरदल्लिरुव पंचेंद्रियगळु तमगॆ संबंधिसिद विषयगळन्नु प्रतिक्षणदल्लियू बुद्धिगॆ ऒप्पिसुत्तवॆ. आदुदरिंद अंतह बुद्धिगू मत्तु पंचेंद्रिगळिगू चैतन्यवन्नु नीडुव ज्ञानस्वरूपी आत्मवॊंदे पंचेंद्रिय-बुद्धि-मनस्सुगळिगिंतलू श्रेष्ठवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा च राज्ञा बहवो ह्यमात्याः  
@@ -313,6 +376,11 @@ As a lighted lamp, while burning, discovers other objects before it, even so the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अग्निय ज्वालॆगळु, वायुविन वेग, सूर्यन किरणगळु मत्तु नदिय नीरु – इवु हेगॆ बंदु-होगुत्तिरुत्तवॆयो हागॆ शरीरिगळ शरीरगळू कूड होगुत्तिरुत्तवॆ मत्तु बरुत्तिरुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,6 +409,11 @@ As a lighted lamp, while burning, discovers other objects before it, even so the
 <details><summary>Ganguli</summary>
 
 As the various ministers of a king, uniting together, give him counsel, even so the five senses that are in the body are all subservient to Knowledge.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॊडलियन्नु तॆगॆदुकॊंडु कट्टिगॆयन्नु सीळिदरॆ अदरल्लि हॊगॆयागली बॆंकियागली हेगॆ काणुवुदिल्लवो हागॆ मनुष्यन शरीरवन्नागली, हॊट्टॆ-कै-कालुगळन्नागली कत्तरिसिदरॆ शरीरस्थनागिरुव आदरॆ शरीरदिंद भिन्ननागिरुव आत्मनन्नु काणलु साध्यवागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -373,6 +446,11 @@ As the various ministers of a king, uniting together, give him counsel, even so 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अदे कट्टिगॆगळन्नु मथिसुवुदरिंद हॊगॆ मत्तु बॆंकिगळन्नु हेगॆ काणबहुदो हागॆ योगयुक्तनागि मनस्सु-बुद्धि मत्तु इंद्रियगळन्नु मथिसिदाग ज्ञानियु तन्न स्वभाववन्नु कंडुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान्येव काष्ठानि यथा विमथ्य  
@@ -402,6 +480,11 @@ As the various ministers of a king, uniting together, give him counsel, even so 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वप्नदल्लि तन्न अंगगळु भूमिय मेलॆ बिद्दुदन्नु कंडवनु स्वप्नद नंतर अदु तानल्ल ऎंदु हेगॆ तिळिदुकॊळ्ळुत्तानो हागॆ तानु श्रोत्रादि ज्ञानेंद्रियगळु, मनस्सु मत्तु बुद्धिगळिंद युक्तनागिद्दरू तानु अवुगळिगिंत भिन्ननादवनु ऎंदु ज्ञानियु तिळिदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -436,6 +519,15 @@ As a person by taking up an axe cannot, by cutting open a piece of wood, find ei
 As anything, placed in a blazing fire before a spectator, assumes a certain colour in consequence of the light and heat that operates upon it, without taking any other hue or attribute, even so the Soul's form is seen to take its colour from the body. After the same manner, man, casting off one body, enters another, unseen by all. Indeed, casting off his body to the (five) great primal elements, he assumes a form that is similarly made of the same (five) elements. The embodied creature (upon the destruction of his body) enters space, wind, fire, water, and earth in such a way that each particular element in his body mingles with the particular element (out of his body) with whose nature it is consonant. The senses also, which are engaged in diverse occupations and dependent on the five elements (for the exercise of their functions), enter these five elements that call forth their functions. The ear derives its capacity from space; and the sense of scent from the earth. Form, which is the property of the eye, is the consequence of light or fire. Fire or heat has been said to be the dependent cause of water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आत्मवु शरीरदिंद सर्वथा भिन्नवागिदॆ. अदक्कॆ शरीरद उत्पत्ति, वृद्धि, क्षय, मृत्यु मॊदलाद दोषगळ लेपविल्ल. आदरॆ प्रतिसंधियोग[^bmr_12_195_195_6]दिंदागि अदृष्टवाद सूक्ष्मशरीरवु ऒंदु शरीरदिंद इन्नॊंदु शरीरक्कॆ होगुत्तिरुत्तदॆ. [^bmr_12_195_195_5]
+
+[^bmr_12_195_195_6]: पूर्वकृतकर्मफलगळ संबंधदिंदागि (गीता प्रॆस्).
+
+[^bmr_12_195_195_5]: फलसंनियोगात्।   (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पत्तिवृद्धिव्ययसंनिपातै-  
@@ -459,6 +551,11 @@ As anything, placed in a blazing fire before a spectator, assumes a certain colo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आत्मन रूपवन्नु कण्णुगळिंद लोडलिक्कागुवुदिल्ल. अदु इदु ऎंदु अदन्नु मुट्टियू तिळियलिक्कागुवुदिल्ल. यावुदादरू कार्यगळन्नु माडि अदन्नु साधिसलू साध्यविल्ल. ई इंद्रियगळ्यावुदरिंदलू अवनन्नु नोडलु साध्यविल्ल. आदरॆ अवनु इंद्रियगळॆल्लवन्नू नोडुत्तिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -484,6 +581,13 @@ As anything, placed in a blazing fire before a spectator, assumes a certain colo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बॆंकिय हत्तिरविद्द वस्तुगळु अग्निय ताप मॊदलाद गुणगळन्नु हागू स्वल्प प्रमाणदल्लि अग्निय सुडुव गुणवन्नु पडॆदुकॊंडरू अवु अग्निय रूपगुणगळन्नु संपूर्णवागि पडॆदुकॊळ्ळुवुदिल्ल. अदे रीति आत्मन हत्तिरविरुव इंद्रियगळु आत्मन चेतनरूपी गुणवन्नु पडॆदुकॊंडरू अवु आत्मन संपूर्णगुणगळन्नु पडॆदुकॊळ्ळुवुदिल्ल. समीपविरुव अग्निय रूपवन्नु इन्नॊंदु वस्तुवु हेगॆ पडॆदुकॊळ्ळुत्तदॆयो हागॆ अग्नियू कूड आ वस्तुविन रूपदंतॆ तोरिदरू आ वस्तुवागुवुदिल्ल. [^bmr_12_195_195_7]
+
+[^bmr_12_195_195_7]: समीपे (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा समीपे ज्वलतोऽनलस्य  
@@ -508,6 +612,11 @@ As anything, placed in a blazing fire before a spectator, assumes a certain colo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये मनुष्यनु तन्न शरीरवन्नु तॊरॆदु इन्नॊंदु अदृश्य शरीरवन्नु प्रवेशिसुवाग पंचभूतगळल्लि सेरिद देहवन्नु तॊरॆदु इन्नॊंदु देहवन्नु प्रवेशिसि अदर रूपवन्ने पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा मनुष्यः परिमुच्य काय-  
@@ -531,6 +640,11 @@ As anything, placed in a blazing fire before a spectator, assumes a certain colo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देहाभिमानी जीववु शरीरवन्नु बिडुवाग शरीरदल्लिद्द आकाश, वायु, अग्नि, नीरु मत्तु भू तत्त्वगळु संपूर्णवागि आया तत्त्वगळल्लि लीनवागुत्तवॆ. आदरॆ ई पंचभूतगळन्नु आश्रयिसिरुव श्रोत्रादि पंचतत्त्वगळु लीनवागदे तम्म तम्म कर्मगळल्लि प्रवृत्तवागिद्दुकॊंडु इन्नॊंदु शरीरद पंचभूतगळ आश्रयवन्नु पडॆदुकॊळ्ळुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -559,6 +673,11 @@ As anything, placed in a blazing fire before a spectator, assumes a certain colo
 <details><summary>Ganguli</summary>
 
 The tongue which has for its property taste becomes merged into water.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आकाशदिंद श्रोत्रेंद्रिय (मत्तु अदर विषयवाद शब्द) मत्तु पृथ्वियिंद घ्राणेंद्रिय (मत्तु अदर विषयवाद वासनॆ) गळुंटागुत्तवॆ. मत्तु रूप-विपाकगळु तेजोमयवु. बॆवरु मत्तु रस इवु जलाश्रयवॆंदु हेळुत्तारॆ. हागू स्पर्शगुणवु वाय्वात्मकवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -598,6 +717,11 @@ The skin which has touch for its property becomes lost in the wind whose nature 
 All these again (viz., the fivefold attributes, the fivefold elements, and the five senses) follow the lead of the mind. The mind follows the lead of the Understanding, and the Understanding follows the lead of That which exists in its true and undefiled nature (viz., the Supreme Soul). The doer in his new body receives all the good and bad acts done by him as also all acts done by him in his past existence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पंचेंद्रियगळु अवुगळ विषयगळॊंदिगॆ ऐदु महाभूतगळल्लि निवासिसुत्तिरुत्तवॆ. आदरॆ इवॆल्लवू मनस्सिन अनुगामिगळु. मनस्सु बुद्धियन्नु अनुसरिसुत्तदॆ मत्तु बुद्धियु आत्मवन्नु अनुसरिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महत्सु भूतेषु वसन्ति पञ्च  
@@ -621,6 +745,11 @@ All these again (viz., the fivefold attributes, the fivefold elements, and the f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जीवात्मवु ऒंदु देहवन्नु तॊरॆदु इन्नॊंदु देहवन्नु सेरिदाग अदु हिंदॆ माडिद शुभाशुभकर्मगळ फलवन्नु तन्न देहदल्लिये पडॆदुकॊळ्ळुत्तदॆ. नीरु प्रवाहवन्नु अनुसरिसि होगुवंतॆ मनस्सु पूर्वकृत कर्मफलगळन्नु अनुसरिसि होगुत्तिरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -651,6 +780,13 @@ All these again (viz., the fivefold attributes, the fivefold elements, and the f
 All these acts done in this life and the next ones to come follow the mind even as aquatic animals pass along a genial current. As a quickly-moving and restless thing becomes an object of sight, as a minute object appears to be possessed of large dimensions (when seen through spectacles), as a mirror shows a person his own face (which cannot otherwise be seen), even so the Soul (though subtile and invisible) become an object of the Understanding's apprehension.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेगवागि चलिसुत्तिरुव वाहनदल्लि कुळितिरुववनिगॆ मार्गद पक्कदल्लिरुव मर-गिडगळु ओडुत्तिरुवंतॆ काणुत्तिरुत्तवॆ. वास्तववागि अवु चलिसुत्तिरुवुदिल्ल. अदे रीति प्राणिगळ शरीरदल्लिरुव कूटस्थनु निर्विकारनागिद्दरू बुद्धिय विकारदिंद अवनू विकृतनागि काणुत्तानॆ. सूक्ष्म पदार्थवु भूतगन्नडियल्लि दॊड्डदागि काणुवंतॆ आत्मवु बुद्धिय गोचरदल्लि बंदाग आत्मवू तन्न विकारवन्नु हॊंदिरुवंतॆये काणुत्तदॆ. मुखवु विकारवागिल्लदे शुद्धवागिद्दरू हॊलसाद कन्नडियल्लि मुखनोडिकॊंडाग हॊलसागिये काणुवंतॆ नित्यशुद्धनाद आत्मनु बुद्धिय कन्नडियल्लि बुद्धिय विकारगळिंद कूडिदवनंतॆये काणुत्तानॆ.” [^bmr_12_195_195_8]
+
+[^bmr_12_195_195_8]: दृष्टिकथं (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चलं यथा दृष्टिपथं परैति  
@@ -662,6 +798,11 @@ All these acts done in this life and the next ones to come follow the mind even 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जैसे शीघ्रगामी नौकापर बैठे हुए पुरुषकी दृष्टिमें पार्श्ववर्ती वृक्ष पीछेकी ओर वेगसे भागते हुए दिखायी देते हैं, उसी प्रकार कूटस्थ निर्विकारी आत्मा बुद्धिके विकारसे विकारवान्-सा प्रतीत होता है एवं जैसे चश्मे या दूरबीनसे महीन अक्षर मोटा दीखता है और छोटी आकृति बहुत बड़ी दिखायी देती है, उसी प्रकार सूक्ष्म आत्मतत्त्व भी बुद्धि, विवेक-समूह शरीरसे संयुक्त होनेके कारण शरीरके रूपमें प्रतीत होने लगता है। तथा जैसे स्वच्छ दर्पण अपने मुखका प्रतिबिम्ब दिखा देता है, उसी प्रकार शुद्ध बुद्धिमें आत्माके स्वरूपकी झाँकी उपलब्ध हो जाती है॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि मनुबृहस्पतिसंवाद ऎन्नुव नूरातॊंभत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "129 यम और गौतमका संवाद"
 
 यम और गौतमका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धर्मद विषयवागि यम मत्तु गौतमर संवाद (1-10).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "129 यम और गौतमका संवाद"
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Like one that drinks nectar I am never satiated with listening to thee as thou speakest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भारत! अमृतदंतॆ नीनु हेळुत्तिरुवुदन्नु केळुवुदरल्लि ननगॆ इन्नू तृप्तिये आदंतिल्ल. आदुदरिंद पितामह! धर्मद कुरितु इन्नू हेळु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -94,6 +104,11 @@ As a person possessing a knowledge of self is never satiated with meditation, ev
 "Bhishma said, 'In this connection is cited the old narrative of the discourse between Gotama and the illustrious Yama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “इदर कुरितागि गौतम मत्तु महात्म यमन संवाद रूपद ई पुरातन इतिहासवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -117,6 +132,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 <details><summary>Ganguli</summary>
 
 Gotama owned a wide retreat on the Paripatra hills. Listen to me as to how many years he dwelt in that abode. For sixty thousand years that sage underwent ascetic austerities in that asylum. One day, the Regent of the world, Yama, O tiger among men, repaired to that great sage of cleansed soul while he was engaged in the severest austerities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पारियात्रगिरियल्लि गौतमनु महान् आश्रमवन्नु पडॆदु अल्लि ऎष्टु काल गौतमनु वासिसिदनु ऎन्नुवुदन्नु केळु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -146,6 +166,11 @@ Gotama owned a wide retreat on the Paripatra hills. Listen to me as to how many 
 Yama beheld the great ascetic Gotama of rigid penances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! गौतमनु अल्लि अरवत्तु साविर वर्षगळु तपस्सन्नु आचरिसिदनु. हागॆ अवनु उग्र तपस्सिनल्लि निरतनागिरलु आ तापसि भावित मुनियन्नु लोकपाल यमनु नोडिदनु. अवनु महातपस्वि ऋषि मुनि गौतमनिगॆ काणिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्टिं वर्षसहस्राणि सोऽतप्यद् गौतमस्तपः।  
@@ -167,6 +192,11 @@ Yama beheld the great ascetic Gotama of rigid penances.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न तेजस्सिनिंदले यमनु बंदिद्दानॆ ऎंदु तिळिद आ तपोधन ब्रह्मर्षियु कैमुगिदु तलॆबागि अवन बळिसारिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -193,6 +223,11 @@ Yama beheld the great ascetic Gotama of rigid penances.
 The regenerate sage understanding that it was Yama who had come, speedily saluted him and sat with joined hands in an attentive attitude (waiting for his commands). The royal Dharma, beholding that bull among Brahmanas, duly saluted him (in return) and addressing him asked what he was to do for him.'
 
 "Gotama said, "By doing what acts does one liberate one's self from the debt One owes to one's mother and father?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरर्षभनन्नु कंडकूडले धर्मराजनु नमस्करिसि “नानु एनु माडलि?” ऎंदु प्रश्निसि, धर्मद कुरिताद प्रश्नॆगळन्नु केळलु सम्मतिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -228,6 +263,11 @@ The regenerate sage understanding that it was Yama who had come, speedily salute
 <details><summary>Ganguli</summary>
 
 How also does one succeed in winning regions of pure bliss that are so difficult of attainment?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गौतमनु हेळिदनु: “एनन्नु माडुवुदरिंद माता-पितृगळ ऋणवन्नु तीरिसबहुदु? पुरुषनु हेगॆ दुर्लभवाद शुभ लोकगळन्नु पडॆयबहुदु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -267,6 +307,11 @@ _तब गौतमने कहा—_ भगवन्! मनुष्य क
 "Yama said, 'Devoting one's self to the duty of truth, and practising purity and penances one should ceaselessly worship one's mother and father.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यमनु हेळिदनु: “नित्यवू तपस्सु, शौच, सत्य-धर्मरतनागिरबेकु. इवुगळ जॊतॆगॆ नित्यवू माता-पितृगळ शुश्रूषॆयन्नु माडुत्तिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपःशौचवता नित्यं सत्यधर्मरतेन च।  
@@ -292,6 +337,11 @@ _यमराजने कहा—_ ब्रह्मन्! मनुष्�
 One should also perform Horse-sacrifices with presents in profusion unto the Brahmanas. By such acts one wins many regions (of felicity) of wonderful aspect.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पर्याप्त दक्षिणॆगळिंद कूडिद अनेक अश्वमेधगळिंद देवतॆगळन्नु संतुष्टगॊळिसुवुदरिंद पुरुषनु अद्भुतवागि काणुव लोकगळन्नु पडॆयुत्तानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वमेधैश्च यष्टव्यं बहुभिः स्वाप्तदक्षिणैः।  
@@ -301,6 +351,11 @@ One should also perform Horse-sacrifices with presents in profusion unto the Bra
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजाको तो पर्याप्त दक्षिणाओंसे युक्त अनेक अश्वमेध यज्ञोंका अनुष्ठान भी करना चाहिये। ऐसा करनेसे पुरुष अद्‌भुत दृश्योंसे सम्पन्न पुण्यलोकोंको प्राप्त कर लेता है॥११॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि शांति पर्वदल्लि राजधर्म पर्वदल्लि यमगौतमसंवाद ऎन्नुव नूराइप्पत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

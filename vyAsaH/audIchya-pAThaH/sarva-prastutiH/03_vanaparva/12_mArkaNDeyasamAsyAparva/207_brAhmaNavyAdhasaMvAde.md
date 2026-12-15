@@ -14,6 +14,11 @@ title_full = "207 कौशिकका धर्मव्याधके पा
 
 कौशिकका धर्मव्याधके पास जाना, धर्मव्याधके द्वारा पतिव्रतासे प्रेषित जान लेनेपर कौशिकको आश्चर्य होना, धर्मव्याधके द्वारा वर्णधर्मका वर्णन, जनकराज्यकी प्रशंसा और शिष्टाचारका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गृहिणियु हेळिद्दरल्लि श्रद्धॆयिट्टु कौशिकनु मिथिलॆगॆ होगि व्याधन अंगडिय मुंदॆ निंतुकॊळ्ळुवुदु (1-13). पतिव्रतॆयु निन्नन्नु कळुहिसिद्दाळॆंदू बंदिरुव कारणवन्नू तिळिदिद्देनॆ ऎंदु हेळि व्याधनु कौशिकनन्नु तन्न मनॆगॆ करॆदॊय्युवुदु (14-17). ई रीतिय घोरकृत्यवन्नु माडुत्तिरुव निन्न कुरितु अनुतापवुंटागुत्तिदॆ ऎंदु कौशिकनु हेळलु व्याधनु धातृवु विहिसिद, पितृगळु माडिकॊंडु बंद कुलवृत्तियन्नु माडुत्तिरुवुदागि हेळुवुदु (18-20). वृत्तिय जॊतॆगॆ तानु पालिसुव इतर धर्मगळ कुरितु व्याधनु हेळिदुदु (21-32). यावुदे पापगळिंद बिडुगडॆ हॊंदबहुदाद शीलवृत्तिगळ कुरितु व्याधनु हेळिदुदु (33-55). शिष्टाचारवेनॆंदु केळिद कौशिकनिगॆ व्याधनु शिष्टाचारगळन्नू, शिष्टाचारिगळ लक्षणगळन्नू विवरिसिदुदु (56-94).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "207 कौशिकका धर्मव्याधके पा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “स्त्रीयु हेळिद आश्चर्यकर विषयद कुरितु संपूर्णवागि आलोचिसि द्विजनु तन्नन्नु ताने निंदिसिकॊंडु तप्पितस्थनंतादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 "Markandeya said, 'Continually reflecting upon that wonderful discourse of the woman, Kausika began to reproach himself and looked very much like a guilty person and meditating on the subtle ways of morality and virtue, he said to himself, 'I should accept with reverence what the lady hath said and should, therefore, repair to Mithila.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मद सूक्ष्मगतिय कुरितु चिंतिसुत्ता अवनु तन्नल्लिये हेळिकॊंडनु: “इदरल्लि श्रद्धॆयन्निडबेकु. नानु मिथिलिगॆ होगुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिन्तयानः स्वधर्मस्य सूक्ष्मां गतिमथाब्रवीत्।  
@@ -78,6 +93,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि कृतात्म धर्मात्म व्याधनु वासिसुत्तिद्दानॆंदु अवळु हेळिल्लवे? इंदे नानु अल्लिगॆ होगि आ तपोधननल्लि धर्मद कुरितु केळुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -103,6 +123,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 <details><summary>Ganguli</summary>
 
 Without doubt there dwelleth in that city a fowler of soul under complete control and fully acquainted with the mysteries of virtue and morality. This very day will I repair unto that one endued with wealth of asceticism for enquiring of him about virtue.' His faith in her was assured by her knowledge of the death of the she-crane and the excellent words of virtuous import she had uttered. Kausika thus reflecting with reverence upon all she had said, set out for Mithila, filled with curiosity. And he traversed many forests and villages and towns and at last reached Mithila that was ruled over by Janaka and he beheld the city to be adorned with the flags of various creeds. And he beheld that beautiful town to be resounding with the noise of sacrifices and festivities and furnished with splendid gateways. It abounded with palatial residences and protected by walls on all sides; it had many splendid buildings to boast of. And that delightful town was also filled with innumerable cars. And its streets and roads were many and well-laid and many of them were lined with shops. And it was full of horses and cars and elephants and warriors. And the citizens were all in health and joy and they were always engaged in festivities. And having entered that city, that Brahmana beheld there many other things.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अवळु बलाकद कुरितु हेळिद्दुदन्नू मत्तु धर्मकर शुभवचनगळन्नू मनस्सिनल्लि आलोचिसि अवनु स्त्रीय मातुगळल्लि श्रद्धॆयन्निरिसिदनु. मत्तु कुतूहलदिंद मिथिलॆगॆ प्रयाण बॆळॆसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -136,6 +161,11 @@ Without doubt there dwelleth in that city a fowler of soul under complete contro
 <details><summary>Ganguli</summary>
 
 And there the Brahmana enquired about the virtuous fowler and was answered by some twice-born persons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरण्यगळन्नू, ग्रामगळन्नू, नगरगळन्नू दाटि जनकनिंद सुरक्षितवागिद्द मिथिलॆगॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -176,6 +206,15 @@ And there the Brahmana enquired about the virtuous fowler and was answered by so
 And repairing to the place indicated by those regenerate ones, the Brahmana beheld the fowler seated in a butcher's yard and the ascetic fowler was then selling venison and buffalo meat and in consequence of the large concourse of buyers gathered round that fowler, Kausika stood at a distance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मक्कनुगुणवागि विभजिसल्पट्ट आ नगरियु यज्ञ-उत्सवगळिंद तुंबि पुण्यकरवागित्तु. द्वार-गोपुरगळिंद रक्षितवागित्तु मत्तु गृह-प्राकारगळिंद शोभिसुत्तित्तु.
+
+बहळष्टु ऐश्वर्यगळिंद तुंबिद्द, बहु विमानगळिंद आवृतवागिद्द, चॆन्नागि रचिसल्पट्ट हॆद्दारिगळन्नुळ्ळ, बहुसंख्यॆय कुदुरॆ, रथ, मत्तु आनॆगळे मॊदलाद वाहनगळिंद तुंबिद्द, संतोषदिंद, आरोग्यदिंद कूडिरुव जनसमूहगळन्नु हॊंदिद्द, नित्यवू उत्सववो ऎंबंतिद्द आ रम्य पुरियन्नु प्रवेशिसिदनु.
+
+संचरिसुत्ता आ ब्राह्मणनु अल्लि नडॆयुत्तिद्द बहळष्टन्नु नोडिदनु; धर्मव्याधन कुरितु केळलु, द्विजरु अवनिगॆ हेळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोपुराट्टालकवतीं हर्म्यप्राकारशोभनाम् ।  
@@ -206,6 +245,11 @@ And repairing to the place indicated by those regenerate ones, the Brahmana behe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि, अंगडिगळ मध्यॆ नॆलसिद्द, मार्ग-माहिष मांसगळन्नु मारुत्तिद्द तपस्वियन्नु कंडनु. ग्राहकर गुंपन्नु नोडि द्विजनु ऒब्बने ऒंदु स्थळदल्लि निंतुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +290,11 @@ And repairing to the place indicated by those regenerate ones, the Brahmana behe
 But the fowler, apprehending that the Brahmana had come to him, suddenly rose from his seat and went to that secluded spot where the Brahmana was staying and having approached him there, the fowler said, 'I salute thee, O holy one!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजनु बंदिद्दानॆंदु तिळिदु अवनु तक्षणवे ऎद्दु विप्रनु एकांतनागि कुळितिद्दल्लिगॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु ज्ञात्वा द्विजं प्राप्तं सहसा सम्भ्रमोत्थितः।  
@@ -276,6 +325,11 @@ But the fowler, apprehending that the Brahmana had come to him, suddenly rose fr
 Welcome art thou, O thou best of Brahmanas! I am the fowler. Blessed be thou! Command me as to what I may do for thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्याधनु हेळिदनु: “भगवन्! निनगॆ नमस्कारगळु. द्विजोत्तम! निनगॆ स्वागत! नानु व्याध! निनगॆ मंगळवागलि! नानेनु माडलि? चित्तैसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवादये त्वां भगवन् स्वागतं ते द्विजोत्तम।  
@@ -301,6 +355,11 @@ _व्याध बोला—_ भगवन्! मैं आपके चर
 The word that the chaste woman said unto thee, viz., Repair thou to Mithila, are known to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ओर्व पतिव्रतॆयु निनगॆ मिथिलॆगॆ होगॆंदु हेळिद्दाळॆ. नीनु इल्लिगॆ एकॆ बंदिरुवॆयॆंब कारणगळॆल्लवू ननगॆ तिळिदिदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकपत्न्या यदुक्तोऽसि गच्छ त्वं मिथिलामिति।  
@@ -320,6 +379,11 @@ The word that the chaste woman said unto thee, viz., Repair thou to Mithila, are
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “अवन आ मातुगळन्नु केळिद विप्रनु तुंबा हर्षितनादनु. इदु ऎरडनॆय आश्चर्यवॆंदु द्विजनु आलोचिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -352,6 +416,11 @@ The word that the chaste woman said unto thee, viz., Repair thou to Mithila, are
 I also know for what purpose thou hast come hither.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नीनु निल्लबारद स्थळदल्लि निंतिद्दीयॆ! अनघ! निनगिष्टवादरॆ भगवन्! मनॆगॆ होगोण!” ऎंदु व्याधनु द्विजनिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदेशस्थं हि ते स्थानमिति व्याधोऽब्रवीदिदम्।  
@@ -382,6 +451,11 @@ I also know for what purpose thou hast come hither.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संतोषदिंद विप्रनु “धाराळवागि!” ऎंदु उत्तरिसिदनु. द्विजनन्नु मुंदिरिसिकॊंडु अवन मनॆय कडॆ नडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाढमित्येव तं विप्रो हृष्टो वचनमब्रवीत्।  
@@ -405,6 +479,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 <details><summary>Ganguli</summary>
 
 Hearing these words of the fowler that Brahmana was filled with surprise. And he began to reflect inwardly, saying, 'This indeed, is the second marvel that I see!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ सुंदर गृहवन्नु प्रवेशिसि. आसन सत्कारगळन्नू, पाद्य आचमनीयगळन्नु द्विजोत्तमनु स्वीकरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -441,6 +520,11 @@ The fowler then said unto the Brahmana, saying, 'Thou art now standing in place 
 "Markandeya continued, 'So be it,' said the Brahmana unto him, gladly. And thereupon, the fowler proceeded towards his home with the Brahmana walking before him. And entering his abode that looked delightful, the fowler reverenced his guest by offering him a seat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुखवागि कुळितुकॊंडनंतर व्याधनिगॆ हेळिदनु: “नीनु माडुव कॆलसवु निनगॆ सरियादुदल्लवॆंदु ननगन्निसुत्तदॆ. मगू! नीनु ई रीतिय घोर कर्मगळन्नु माडुत्तिरुवॆयॆंदु ननगॆ अनुतापवुंटागुत्तिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुखोपविष्टस्तं व्याधं वचनमब्रवीत्।  
@@ -467,6 +551,11 @@ The fowler then said unto the Brahmana, saying, 'Thou art now standing in place 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+व्याधनु हेळिदनु: “इदु नन्न पितृपितामहरिंद बंद कुलोचितवाद कर्म. द्विज! नानु नन्न कॆलसवन्नु माडुत्तिद्देनॆंदु सिट्टागदिरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलोचितमिदं कर्म पितृपैतामहं परम्।  
@@ -490,6 +579,11 @@ _व्याध बोला—_ ब्रह्मन्! यह काम म
 <details><summary>Ganguli</summary>
 
 And he also gave him water to wash his feet and face. And accepting these, that best of Brahmanas sat at his ease And he then addressed the fowler, saying, 'It seems to me that this profession doth not befit thee. O fowler, I deeply regret that thou shouldst follow such a cruel trade.' At these words of the Brahmana the fowler said, 'This profession is that of my family, myself having inherited it from my sires and grandsires.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धात्रुवु मॊदले विहितगॊळिसिद कॆलसवन्नु नानु माडुत्तिद्देनॆ. द्विजोत्तम! हिरियर मत्तु वृद्धर सेवॆ माडुव प्रयत्नवन्नू माडुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -516,6 +610,11 @@ And he also gave him water to wash his feet and face. And accepting these, that 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्यवन्नु मातनाडुत्तेनॆ. असूयॆ पडुवुदिल्ल. मत्तु यथाशक्ति दानमाडुत्तेनॆ. देवतॆगळु, अतिथिगळु मत्तु नन्नन्ने अवलंबिसिरुववरु बिट्टिद्दुदन्नु तिंदु बदुकुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -547,6 +646,11 @@ And he also gave him water to wash his feet and face. And accepting these, that 
 O regenerate one, grieve not for me owing to my adhering to the duties that belong to me by birth. Discharging the duties ordained for me beforehand by the Creator, I carefully serve my superiors and the old. O thou best of Brahmanas! I always speak the truth, never envy others; and give to the best of my power. I live upon what remaineth after serving the gods, guests, and those that depend on me. I never speak ill of anything, small or great. O thou best of Brahmanas, the actions of a former life always follow the doer. In this world there are three principal professions, viz., agriculture, rearing of cattle, and trade.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! एनन्नू अल्लगळॆयुवुदिल्ल. ननगिंत बलशालिगळन्नु तिरस्करिसुवुदिल्ल. एकॆंदरॆ हिंदॆ माडिद कर्मगळु कर्तारनन्नु अनुसरिसि बरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कुत्सयाम्यहं किंचिन्न गर्हे बलवत्तरम्।  
@@ -575,6 +679,11 @@ O regenerate one, grieve not for me owing to my adhering to the duties that belo
 <details><summary>Ganguli</summary>
 
 As regards the other world, the three Vedas, knowledge, and the science of morals are efficacious.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृषि, गोरक्षॆ, वाणिज्य, राजकीयगळु ई लोकद जीवन. मूरु वेदगळिंद लोकगळु नडॆयुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -613,6 +722,11 @@ As regards the other world, the three Vedas, knowledge, and the science of moral
 Service (of the other three orders) hath been ordained to be the duty of the Sudra. Agriculture hath been ordained for the Vaisyas, and fighting for the Kshatriyas, while the practice of the Brahmacharya vow, asceticism, recitation of mantras, and truthfulness have been ordained for the Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शूद्ररिगॆ कर्म, वैश्यरिगॆ कृषि मत्तु क्षत्रियरिगॆ संग्रामवॆंदु केळिद्देवॆ. ब्राह्मणरिगॆ सदा ब्रह्मचर्यॆ, तपस्सु, मंत्र, मत्तु सत्य.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्म शूद्रे कृषिर्वैश्ये संग्रामः क्षत्रिये स्मृतः।  
@@ -632,6 +746,11 @@ Service (of the other three orders) hath been ordained to be the duty of the Sud
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वकर्मदल्लि निरतराद प्रजॆगळन्नु राजनु धर्मदिंद आळुत्तानॆ. यारादरू विकर्मगळल्लि निरतरादरॆ अवरन्नु स्वकर्मदल्लि तॊडगिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -656,6 +775,11 @@ Service (of the other three orders) hath been ordained to be the duty of the Sud
 <details><summary>Ganguli</summary>
 
 Over subjects adhering to their proper duties, the king should rule virtuously; while he should set those thereto that have fallen away from the duties of their order. Kings should ever be feared, because they are the lords of their subjects. They restrain those subjects of theirs that fall away from their duties as they restrain the motions of the deer by means of their shafts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रजॆगळ अधिपतियाद राजनन्नु सदा भयपडबेकु. विकर्मदल्लि निरतरादवरन्नु अवनु मृगगळन्नु बाणगळिंद हॊडॆयुवंतॆ वधिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -689,6 +813,11 @@ Over subjects adhering to their proper duties, the king should rule virtuously; 
 O regenerate Rishi, there existeth not in the kingdom of Janaka a single subject that followeth not the duties of his birth. O thou best of the Brahmanas, all the four orders here rigidly adhere to their respective duties. King Janaka punisheth him that is wicked, even if he be his own son; but never doth he inflict pain on him that is virtuous.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! विप्रर्षे! जनकनल्लि यारू विकर्मिगळिरुवुदु तिळिदिल्ल. नाल्कू वर्णदवरू अवरवर कर्मगळल्लि निरतरागिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जनकस्येह विप्रर्षे विकर्मस्थो न विद्यते।  
@@ -712,6 +841,11 @@ O regenerate Rishi, there existeth not in the kingdom of Janaka a single subject
 <details><summary>Ganguli</summary>
 
 With good and able spies employed under him, he looketh upon all with impartial eyes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्वृत्तियु तन्न मगने आगिद्दरू राज जनकनु अवनन्नु दंडदिंद दंडिसि बीळिसुत्तानॆ. आदरॆ धार्मिकनन्नु बाधिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -744,6 +878,11 @@ With good and able spies employed under him, he looketh upon all with impartial 
 Prosperity, and kingdom, and capacity to punish, belong, O thou best of Brahmanas, to the Kshatriyas. Kings desire high prosperity through practice of the duties that belong to them. The king is the protector of all the four orders. As regards myself, O Brahmana, I always sell pork and buffalo meat without slaying those animals myself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! सुयुक्तचाररिंद कूडिद नृपतियु सर्वरन्नू धर्मदिंद नोडुत्तानॆ. संपत्तु, राज्य मत्तु सेनॆयु क्षत्रियरद्दु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुयुक्तचारो नृपतिः सर्वं धर्मेण पश्यति।  
@@ -769,6 +908,11 @@ Prosperity, and kingdom, and capacity to punish, belong, O thou best of Brahmana
 I sell meat of animals, O regenerate Rishi, that have been slain by others. I never eat meat myself; never go to my wife except in her season; I always fast during the day, and eat, O regenerate one, in the night.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनू कूड स्वधर्मदिंदले हॆच्चिन संपत्तन्नु बयसुत्तानॆ. राजनु ऎल्ल वर्णदवर त्रातनागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजानो हि स्वधर्मेण श्रियमिच्छन्ति भूयसीम्।  
@@ -788,6 +932,11 @@ I sell meat of animals, O regenerate Rishi, that have been slain by others. I ne
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! वराह-महिषगळन्नु इतररु कॊल्लुत्तारॆ. स्वयं नानु कॊल्लुवुदिल्ल. सदा नानु अवुगळन्नु मारुत्तेनॆ मात्र.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -814,6 +963,11 @@ I sell meat of animals, O regenerate Rishi, that have been slain by others. I ne
 Even though the behaviour of his order is bad, a person may yet be himself of good behaviour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विज! मांसगळन्नु नानु तिन्नुवुदिल्ल. यावाग माडबेको आवाग मात्र नानु नन्न पत्नियन्नु कूडुत्तेनॆ. सदा उपवासदल्लिद्दुकॊंडु, रात्रि मात्र ऊट माडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न भक्षयामि मांसानि ऋतुगामी तथा ह्यहम्।  
@@ -833,6 +987,11 @@ Even though the behaviour of his order is bad, a person may yet be himself of go
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अशीलनागिद्दरू कूड पुरुषनु शीलवंतनागुत्तानॆ. पुनः धार्मिकनू कूड प्राणिहिंसॆगळल्लि तॊडगुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -863,6 +1022,11 @@ Even though the behaviour of his order is bad, a person may yet be himself of go
 <details><summary>Ganguli</summary>
 
 So also a person may become virtuous, although he may be slayer of animals by profession. It is in consequence of the sinful acts of kings that virtue decreaseth greatly, and sin beginneth to prosper.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजर व्यबिचारदिंद धर्मवु महा गॊंदलक्कॊळगागुत्तदॆ. अधर्मवु हॆच्चागुत्तदॆ मत्तु प्रजॆगळु गॊंदलगळिगॊळगागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -901,6 +1065,11 @@ So also a person may become virtuous, although he may be slayer of animals by pr
 And when all this taketh place the subjects of the kingdom begin to decay. And it is then, O Brahmana, that ill-looking monsters, and dwarfs, and hunch-backed and large-headed wights, and men that are blind or deaf or those that have paralysed eyes or are destitute of the power of procreation, begin to take their birth. It is from the sinfulness of kings that their subjects suffer numerous mischiefs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनरु सण्णवरागि, कुळ्ळरागि, कुब्जरागि, दॊड्ड तलॆयुळ्ळवरागि, नपुंसकरागि, कुरुडरागि, किवुडरागि, बग्गिदवरागि हुट्टुत्तारॆ. राजर अधर्मदिंद प्रजॆगळु कडिमॆयागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भेरुण्डा वामनाः कुब्जाः स्थूलशीर्षास्तथैव च।  
@@ -936,6 +1105,11 @@ And when all this taketh place the subjects of the kingdom begin to decay. And i
 But this our king Janaka casteth his eyes upon all his subjects virtuously, and he is always kind unto them who, on their part, ever adhere to their respective duties. Regarding myself, I always with good deeds please those that speak well, as also those that speak ill of me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नम्म ई राज जनकनु ऎल्लवन्नू धर्मदिंद नोडुत्तानॆ. सदा स्वधर्मनिरतराद प्रजॆगळिगॆ अनुग्रहिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थिवानामधर्मत्वात् प्रजानामभवः सदा ।  
@@ -963,6 +1137,11 @@ But this our king Janaka casteth his eyes upon all his subjects virtuously, and 
 Those kings that live in the observance of their own proper duties, who are always engaged in the practice of acts that are good and honest, who are of souls under complete control and who are endued with readiness and alacrity, may not depend upon anything else for supporting their power.
 
 Gift of food to the best of one's power, endurance of heat and cold, firmness in virtue, and a regard and tenderness for all creatures,--these attributes can never find place in a person, without an innate desire being present in him of separating himself from the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्नन्नु प्रशंसिसुववरिरलि निंदिसुववरिरलि, ऎल्ल जनरिगू नानु नन्न सुपरिणित कर्मगळिंद तृप्तगॊळिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -997,6 +1176,11 @@ Gift of food to the best of one's power, endurance of heat and cold, firmness in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वधर्मदंतॆ यारु जीविसुत्तारो मत्तु भोगिसुत्तारो हागू बेरॆयवर अथवा बेरॊंदन्नु आधरिसि जीविसुवुदिल्लवो अंथह पार्थिवरु उत्थानशीलरागिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1035,6 +1219,11 @@ Gift of food to the best of one's power, endurance of heat and cold, firmness in
 One should avoid falsehood in speech, and should do good without solicitation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्तियिद्दष्टु अन्नदान माडुवुदु, सतत ताळ्मॆयल्लिरुवुदु, नित्यवू धर्मदल्लिरुवुदु, यथार्हवागि प्रति गौरविसुवुदु, मत्तु सर्वभूतगळल्लि दयॆ मॊदलाद उत्तम मनुष्य गुणगळु पुरुषन त्यागदिंदल्लदे बेरॆयदरिंद हुट्टुवुदल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्त्यान्नदानं सततं तितिक्षा धर्मनित्यता ॥ ४० ॥  
@@ -1069,6 +1258,11 @@ One should avoid falsehood in speech, and should do good without solicitation.
 One should never cast off virtue from lust, from wrath, or from malice. One should never joy immoderately at a good turn or grieve immoderately at a bad one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुळ्ळन्नु दूरविडबेकु. केळदॆये प्रियवादुदन्नु माडबेकु. मत्तु कामक्कागली, दुडुकियागली द्वेषक्कागली धर्मवन्नु बिडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृषा वादं परिहरेत् कुर्यात् प्रियमयाचितः।  
@@ -1097,6 +1291,11 @@ One should never cast off virtue from lust, from wrath, or from malice. One shou
 <details><summary>Ganguli</summary>
 
 One should never feel depressed when overtaken by poverty, nor when so overtaken abandon the path of virtue. If at any time one doth what is wrong, he should never do its like again. One should always urge his soul to the doing of that which he regardeth as beneficial. One should never return wrong for wrong, but should act honestly by those that have wronged him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बेकादद्दु नडॆदाग तुंबा संतोषपडबारदु. बेडदिद्ददु नडॆदाग ज्वरपीडितरागबारदु. अथवा कष्टगळु बंदाग धर्मवन्नु बिट्टुबिडुवष्टु मोहितरागबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1130,6 +1329,11 @@ One should never feel depressed when overtaken by poverty, nor when so overtaken
 That wretched man who desireth to do what is sinful, slayeth himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव कर्मवादरू ऒंदु वेळॆ तप्पागिद्दरॆ अदन्नु पुनः माडबारदु. तनगॆ यावुदु सरियॆन्निसुत्तदॆयो अदरंतॆ तन्नन्नु तॊडगिसिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्म चेत्किंचिदन्यत् स्यादितरन्न तदाचरेत्।  
@@ -1159,6 +1363,11 @@ That wretched man who desireth to do what is sinful, slayeth himself.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पापक्कॆ हिंदिरुगि पाप माडबारदु. सदा साधुवागिरबेकु. पापवन्नु माडबयसुव पापियु तन्नन्नु ताने कॊंदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1192,6 +1401,11 @@ That wretched man who desireth to do what is sinful, slayeth himself.
 By doing what is sinful, one only imitates them that are wicked and sinful, Disbelieving in virtue they that mock the good and the pure saying, 'There is no virtue' undoubtedly meet with destruction. A sinful man swelleth up like a leather bag puffed up with wind. The thoughts of these wretches filled with pride and folly are feeble and unprofitable. It is the heart, the inner soul, that discovereth the fool like the sun that discovereth forms during the day. The food cannot always shine in the world by means of self-praise.
 
 The learned man, however, even if he be destitute of beauty, displayeth his lustre by refraining from speaking ill of others and well of himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆट्ट मोसगारर कर्मगळु साधुवल्ल. धर्मवे इल्लवॆंदु योचिसि, धर्मदल्लि श्रद्धॆयन्निडदे, शुचियागिद्दवरन्नु यारु अवहेळन माडुत्तारो अवरु नाश हॊंदुत्तारॆ ऎन्नुवुदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1233,6 +1447,11 @@ The learned man, however, even if he be destitute of beauty, displayeth his lust
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पापिष्टनु नित्यवू गाळितुंबिद चीलदंतॆ उब्बिकॊंडिरुत्तानॆ. मूढर मातुगळल्लि सारविरुवुदिल्ल मत्तु रवियु हेगॆ ऎल्लवन्नू तोरिसुत्तानो हागॆ अदु अवर अंतरात्मवन्नु तोरिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (साधुः सन्नतिमानेव सर्वत्र द्विजसत्तम।)  
@@ -1269,6 +1488,11 @@ The learned man, however, even if he be destitute of beauty, displayeth his lust
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+केवल आत्मप्रशंसनॆयिंद मूर्खनु लोकदल्लि राजिसुवुदिल्ल. आदरॆ विद्यावंतनु, हीननागिद्दरू प्रकाशिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1311,6 +1535,11 @@ The learned man, however, even if he be destitute of beauty, displayeth his lust
 No example, however, can be met with, in this world, of a person shining brilliantly on account of attributes to be found in him in their reputed measure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारिगू निंदनॆयन्नु माडद, आत्मवर्णनॆयन्नु माडि पूजिसिकॊळ्ळदवनु गुणसंपन्ननागि भूमियल्लि प्रकाशितनागि कंडुबरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अब्रुवन् कस्यचिन्निन्दामात्मपूजामवर्णयन् ।  
@@ -1347,6 +1576,11 @@ No example, however, can be met with, in this world, of a person shining brillia
 If one repenteth of a wrong done by him, that repentance washeth off his sin. The resolution of never doing it again saveth him from future sin, even as, O thou best of Brahmanas, he may save himself from sin by any of those expiations obtained in the scriptures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तप्पुगळिगॆ परितपिसिदरॆ अदर पापदिंद मुक्तरागुत्तारॆ. पुनः इदन्नु माडुवुदिल्ल ऎंदु अदु मरुकळिसुवुदन्नु तप्पिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विकर्मणा तप्यमानः पापाद् विपरिमुच्यते।  
@@ -1380,6 +1614,11 @@ If one repenteth of a wrong done by him, that repentance washeth off his sin. Th
 <details><summary>Ganguli</summary>
 
 Even this, O regenerate one, is the sruti that may be seen in respect of virtue. He that having before been virtuous, committeth a sin, or committeth it unknowingly may destroy that sin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! ई रीति यावुदे पापदिंद बिडुगडॆ हॊंदबहुदु. ब्रह्मन्! इदु धर्मगळल्लि कंडुबंदिरुवुदु ऎंदु केळुत्तेवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1419,6 +1658,11 @@ Even this, O regenerate one, is the sruti that may be seen in respect of virtue.
 For virtue, O Brahmana, driveth off the sin that men commit from ignorance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ माडिद पापगळन्नु तिळियदे, धर्मशीलनु नंतरदल्लि अवुगळन्नु नाशपडिसुत्तानॆ. धर्मवु तप्पितस्थ भावनॆयन्नु, इल्लि तिळियदे माडिद पापवन्नु होगलाडिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पापान्यबुद्ध्‌वेह पुरा कृतानि  
@@ -1445,6 +1689,11 @@ For virtue, O Brahmana, driveth off the sin that men commit from ignorance.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पापवन्नु माडि, इदु नानल्ल ऎंदु तिळियबेकु. श्रद्धॆयिंद विरोधिसदे यावुदु सरियो अदन्नु माडलु नोडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1504,6 +1753,11 @@ A man, after having committed a sin, should cease to regard himself any longer a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+साधुगळ बट्टॆय हरकुगळन्नु मुच्चिदरू कूड पापगळन्नु कळॆदुकॊंडु पुरुषनु कल्याणवन्नु हॊंदुत्तानॆ. चंद्रनु महामोडगळिंद हेगो हागॆ सर्व पापगळिंद बिडुगडॆ हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पापं चेत् पुरुषः कृत्वा कल्याणमभिपद्यते।  
@@ -1539,6 +1793,11 @@ A man, after having committed a sin, should cease to regard himself any longer a
 No man can conceal his sins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उदयवागुव सूर्यनु हेगॆ ऎल्ल कत्तलॆयन्नू कळॆयुत्तानो हागॆ कल्याण कार्यगळन्नु माडुवुदरिंद सर्वपापगळिंद बिडुगडॆयागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाऽऽदित्यः समुद्यन् वै तमः पूर्वं व्यपोहति।  
@@ -1563,6 +1822,11 @@ No man can conceal his sins.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! लोभवे पापगळ केंद्रबिंदुवॆंदु तिळि. दुरासि नररु, बहळष्टु विवेकविल्लदे, पापकर्मगळल्लि तॊडगुत्तारॆ मत्तु हुल्लुगळिंद मुच्चल्पट्ट बावियंतॆ धर्मद रूपवन्नु तॊट्टिरुव अवरु अधर्मिगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1590,6 +1854,11 @@ No man can conceal his sins.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरल्लि दमविदॆ. पवित्र मातुगळन्नाडुत्तारॆ. धर्मसंश्रितरागिरुत्तारॆ. ऎल्लवन्नु तिळिदुकॊंडिरुत्तारॆ. आदरॆ अवरल्लि शिष्टाचारवु दुर्लभवागिरुत्तदॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1627,6 +1896,11 @@ No man can conceal his sins.
 The gods behold what one does, also the Being that is within every one. He that with piety and without detraction hideth the faults of the honest and the wise like holes in his own attire, surely seeketh his salvation. If a man seeketh redemption after having committed a sin, without doubt he is purged of all his sins and looketh pure and resplendent like the moon emerged from the clouds. A man that seeketh redemption is washed of all his sins, even as the sun, upon rising, dispelleth all darkness.
 
 O best of Brahmanas, it is temptation that constitutes the basis of sin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “आग महाप्राज्ञ विप्रनु धर्मव्याधनन्नु केळिदनु: “शिष्टाचारवॆंदरॆ एनॆंदु तिळिसु. महामति! नरोत्तम! व्याध! इदर कुरितु यथावत्तागि हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1686,6 +1960,11 @@ Men that are ignorant commit sin, yielding to temptation alone. Sinful men gener
 Hearing these words, the fowler replied, saying, 'O best of Brahmanas, Sacrifices, Gift, Asceticism, the Vedas, and Truth--these five holy things are ever present in conduct that is called virtuous. Having subjugated lust and wrath pride avarice, and crookedness, they that take pleasure in virtue because it is virtue, are regarded as really virtuous and worthy of the approbation of persons that are virtuous. These persons who are devoted to sacrifices; and study of the Vedas have no independent behaviour. They follow only the practices of the honest and the good. This indeed, is the second attribute of the virtuous. Waiting upon superiors, Truth, Freedom from anger, and Gift, these four, O Brahmana, are inseparably connected with behaviour that is virtuous. For the reputation that a person acquires by setting his heart on virtuous behaviour and adhering to it rigidly is incapable of acquisition except by practising the four virtues named above. The essence of the Vedas is Truth: the essence of Truth is self-control, and the essence of self-control is abstention from the pleasures of the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्याधनु हेळिदनु: “द्विजसत्तम! यज्ञ, दान, तपस्सु, वेदगळु मत्तु सत्य ई ऐदु नित्यवू पवित्रवागिरुव शिष्टाचारगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञो दानं तपो वेदाः सत्यं च द्विजसत्तम।  
@@ -1715,6 +1994,11 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+काम-क्रोधगळन्नु, जंब, लोभ, मत्तु अप्रामाणिकतॆगळन्नु वशदल्लिट्टुकॊंडु शिष्टरु, शिष्टरिंद ऒप्पिगॆयन्नु पडॆदु, धर्मदल्लिये संतुष्टरागिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1752,6 +2036,11 @@ _व्याधने कहा—_ द्विजश्रेष्ठ! य�
 These all are to be noticed in behaviour that is virtuous. They that follow those deluded fools that mock the forms of faith prevailing among men, are dragged into destruction for walking in such a sinful path. They, however, that are virtuous and engaged in the observance of vows, who are devoted to the srutis and the virtue of abstention from the pleasure of the world, they in fact who tread in virtue's path and follow the true religion, they that are obedient to the mandates of their preceptors, and who reflect upon the sense of the scriptures with patience and carefulness,--is these that are said to be possessed of behaviour that is virtuous; it is these, O Brahmana, that are said to properly guide their higher intelligence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यज्ञ मत्तु स्वाध्यायदल्लि तॊडगिसिकॊंडवरिगॆ वृत्तियिल्लदे इरुवुदिल्ल. अवरु सरियाद आचारगळन्नु पालिसुत्तारॆ. इदु शिष्टर ऎरडनॆय लक्षण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तेषां विद्यतेऽवृत्तं यज्ञस्वाध्यायशीलिनाम्।  
@@ -1782,6 +2071,11 @@ These all are to be noticed in behaviour that is virtuous. They that follow thos
 Forsaking those that are atheists, those that transgress virtue's limits, those that are of wicked souls, those that live in sinfulness, betake thyself to knowledge reverencing those that are virtuous.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण! गुरुशुश्रूषण, सत्य, अक्रोध, मत्तु दान ई नाल्कु नित्यवू शिष्टाचारगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरुशुश्रूषणं सत्यमक्रोधो दानमेव च।  
@@ -1805,6 +2099,11 @@ Forsaking those that are atheists, those that transgress virtue's limits, those 
 <details><summary>Ganguli</summary>
 
 Lust and temptation are even like sharks in the river of life; the waters are the five senses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शिष्टाचारदल्लि मनस्सु माडि यावागलू अदरल्लिये इरुववनु बेरॆ यावुदरिंदलू पडॆयलागद तृप्तियन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1831,6 +2130,11 @@ Lust and temptation are even like sharks in the river of life; the waters are th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यद शिष्टाचारगळल्लि वेदद गुट्टु सत्य, सत्यद गुट्टु दम, मत्तु दमद गुट्टु त्याग.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1862,6 +2166,11 @@ Lust and temptation are even like sharks in the river of life; the waters are th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बुद्धिमोहान्वितरागि धर्मवन्नु विरोधिसि बेरॆये मार्गदल्लि होगुववरन्नु हिंबालिसुववरू कूड पीडॆगॊळगागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये तु धर्मानसूयन्ते बुद्धिमोहान्विता नराः।  
@@ -1892,6 +2201,11 @@ Lust and temptation are even like sharks in the river of life; the waters are th
 Do thou cross over to the other side of this river in the boat of patience and resignation, avoiding the shoals of corporeal existence (repeated births in this world).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ सुनियतराद, श्रुतित्यागपरायणराद शिष्टरु धर्मद दारियन्नु एरि, सत्यधर्मपरायणरागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये तु शिष्टाः सुनियताः श्रुतित्यागपरायणाः।  
@@ -1920,6 +2234,11 @@ Do thou cross over to the other side of this river in the boat of patience and r
 <details><summary>Ganguli</summary>
 
 The supreme virtue consisting in the exercise of the intelligent principle and abstraction, when gradually super-added to virtuous conduct, becomes beautiful like dye on white fabrics.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शिष्टाचारदंतॆ नडॆदुकॊळ्ळुव नररु परम बुद्धियन्नु नियंत्रणदल्लिट्टुकॊंडिरुत्तारॆ. धर्मार्थदर्शिगळागिद्दुकॊंडु तम्म उपाध्यायरिगॆ विनीतरागिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1958,6 +2277,11 @@ The supreme virtue consisting in the exercise of the intelligent principle and a
 Truthfulness and abstention from doing injury to any one, are virtues highly beneficial to all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नास्तिकरन्नु, मर्यादॆयन्नु मीरुववरन्नु, क्रूररन्नु मत्तु पापमतिगळन्नु त्यजिसु. ज्ञानवन्नु अवलंबिसि, धार्मिकरन्नु अनुसरिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्तिकान् भिन्नमर्यादान् क्रूरान् पापमतौ स्थितान्।  
@@ -1983,6 +2307,11 @@ Truthfulness and abstention from doing injury to any one, are virtues highly ben
 Of these, that latter is a cardinal virtue, and is based on truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतियॆन्नुव नावॆयन्नु कट्टि कामलोभगळॆंब मॊसळॆगळन्नुळ्ळ, पंचेंद्रियगळे नीरागि हरियुव नदियन्नु दाटि जन्मद आचॆ होगु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामलोभग्रहाकीर्णां पञ्चेन्द्रियजलां नदीम् ।  
@@ -2002,6 +2331,11 @@ Of these, that latter is a cardinal virtue, and is based on truth.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+क्रमेणवागि संचितगॊळिसिद, बुद्धियोगमयवाद धर्मवु बॆळॆदु साधुगळ शिष्टाचारवागि बिळी बट्टॆय मेलॆ कॆंपु बिंदुविनंतॆ तोरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2038,6 +2372,13 @@ Of these, that latter is a cardinal virtue, and is based on truth.
 <details><summary>Ganguli</summary>
 
 Our mental faculties have their proper play when their foundation is laid in truth, and in the exercise of virtue truth is of the highest value.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अहिंसॆ मत्तु सत्यवचनगळु सर्वभूतगळिगू परम हितवादवुगळु. अहिंसॆयु परम धर्म मत्तु अदु सत्यदल्लि नॆलॆगॊंडिदॆ. सत्यदल्लिद्दुकॊंडु माडुववॆल्लवू प्रवृत्तियंतॆ वृद्धियागुत्तवॆ. [^bmr_03_198_198_1]
+
+[^bmr_03_198_198_1]: “अहिंसा परमो धर्मः” ऎन्नुवुदु आदिपर्वद अध्याय 11रल्लि रुरु-डुंडुभ संवाददल्लियू बंदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2078,6 +2419,11 @@ Our mental faculties have their proper play when their foundation is laid in tru
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शिष्टाचारदल्लिरुववर सत्यवु इन्नू हॆच्चिनदु. सत्यवंतर आचारवे धर्म. आचारवे सत्यवंतर लक्षण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यमेव गरीयस्तु शिष्टाचारनिषेवितम् ।  
@@ -2102,6 +2448,11 @@ Our mental faculties have their proper play when their foundation is laid in tru
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रतियॊंदु जंतुवू अदर प्रकृतियन्नु, अदु एने इरलि, अनुसरिसुत्तदॆ. तन्नन्नु नियंत्रणदल्लिट्टुकॊंडिरद पापात्मनु काम-क्रोधादि दोषगळन्नु हॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2133,6 +2484,11 @@ Our mental faculties have their proper play when their foundation is laid in tru
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+न्याययुक्तवागि आरंभिसिदुदन्ने धर्मवॆंदु हेळुत्तारॆ. अनाचारवु अधर्म ऎंदु शिष्टाचारिगळु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरम्भोन्याययुक्तो यः स हि धर्म इति स्मृतः।  
@@ -2152,6 +2508,11 @@ Our mental faculties have their proper play when their foundation is laid in tru
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सिट्टागदवरु, असूयॆ पडदवरु, निरहंकारिगळु, मत्सरक्कॊळगागदवरु, विधेयरागिरुववरु मत्तु शांतरागिरुववरु शिष्टाचारिगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2184,6 +2545,11 @@ Our mental faculties have their proper play when their foundation is laid in tru
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मूरु वेदगळल्लि वृद्धरागिरुववरु, शुचिगळु, वृत्तिवंतरु, मनस्विगळु, गुरुशुश्रूषॆ माडुववरु मत्तु तम्मन्नु तावु नियंत्रणदल्लिट्टुकॊंडिरुववरु शिष्टाचारिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रैविद्यवृद्धाः शुचयो वृत्तवन्तो मनस्विनः।  
@@ -2214,6 +2580,11 @@ Our mental faculties have their proper play when their foundation is laid in tru
 Purity of conduct is the characteristic of all good men. Those that are distinguished for holy living are good and virtuous. All creatures follow the principles of conduct which are innate in their nature. The sinful being who has no control over self acquire lust, anger and other vices. It is the immemorial rule that virtuous actions are those that are founded on justice, and it is also ordained by holy men that all iniquitous conduct is sin. Those who are not swayed by anger, pride, haughtiness and envy, and those who are quiet and straight-forward, are men of virtuous conduct. Those who are diligent in performing the rites enjoined in the three Vedas, who are wise, and of pure and virtuous conduct, who exercise self-restraint and are full of attention to their superior, are men of virtuous conduct. The actions and conduct of such men of great power, are very difficult of attainment. They are sanctified by the purification of their own actions, and consequently sin in them dies out of itself. This virtue of good conduct is wonderful, ancient, immutable and eternal; and wise men observing this virtue with holiness, attain to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दीनरल्लदवरु, सत्वविल्लदवरु, दुष्कर आचारकर्मिगळु, मत्तु तम्मदे कर्मगळिंद सत्कृतरादवरल्लि घोरत्ववु नाशगॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामहीनसत्त्वानां दुष्कराचारकर्मणाम् ।  
@@ -2242,6 +2613,11 @@ Purity of conduct is the characteristic of all good men. Those that are distingu
 <details><summary>Ganguli</summary>
 
 These men who believe in the existence of the Deity, who are free from false pride, and versed in holy writ, and who respect regenerate (twice-born) men, go to heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई सदाचार धर्मवन्नु आश्चर्य, पुराण, शाश्वत, ध्रुववॆंदु धर्मदिंद नोडुव मनीषिगळु स्वर्गक्कॆ होगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2275,6 +2651,11 @@ These men who believe in the existence of the Deity, who are free from false pri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आस्तिकरु, जंबविल्लदवरु, द्विजातियवरन्नु पूजिसुववरु, मत्तु श्रुतिगळंतॆ नडॆदुकॊळ्ळुव संतरु स्वर्गगामिगळागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आस्तिका मानहीनाश्च द्विजातिजनपूजकाः ।  
@@ -2300,6 +2681,11 @@ These men who believe in the existence of the Deity, who are free from false pri
 Among holy men, virtue is differentiated in three ways--that great virtue which is inculcated in the Vedas, the other which is inculcated in the dharmashastras (the minor scriptures), and virtuous conduct.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदगळल्लि हेळिदुदु परम धर्म. धर्मशास्त्रगळल्लिरुववु इन्नॊंदु धर्म. शिष्टर शिष्टाचारगळु इन्नॊंदु. हीगॆ मूरु विधद धर्म लक्षणगळिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदोक्तः परमो धर्मो धर्मशास्त्रेषु चापरः।  
@@ -2323,6 +2709,11 @@ Among holy men, virtue is differentiated in three ways--that great virtue which 
 <details><summary>Ganguli</summary>
 
 And virtuous conduct is indicated by acquisition of knowledge, pilgrimage to sacred places, truthfulness, forbearance, purity and straight-forwardness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदगळ पारायण, तीर्थगळल्लि स्नान, क्षमॆ, सत्य, विधेयतॆ मत्तु शुचि इवु शिष्टाचारिगळ निदर्शनगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2357,6 +2748,11 @@ And virtuous conduct is indicated by acquisition of knowledge, pilgrimage to sac
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळ मेलू दयावंतनागिरुव, सदा अहिंस निरतनागिरुव, द्विजप्रिय पुरुषनन्नु सदा संतनॆंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वभूतदयावन्तो अहिंसानिरताः सदा ॥ ८४ ॥  
@@ -2383,6 +2779,11 @@ And virtuous conduct is indicated by acquisition of knowledge, pilgrimage to sac
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शुभाशुभ कर्मगळ फलसंचयगळिंद यावुदु तयारागिदॆ ऎंदु तिळिदवरन्नु शिष्टरु शिष्टरॆंदु ऒप्पिकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुभानामशुभानां च कर्मणां फलसंचये ॥ ८५ ॥  
@@ -2408,6 +2809,11 @@ And virtuous conduct is indicated by acquisition of knowledge, pilgrimage to sac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+न्यायोपेतराद, गुणोपेतराद, सर्वलोक हितैषिगळाद, परिशुद्ध संतरु स्वर्गवन्नु गॆद्दु सत्पथदल्लिये इरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2440,6 +2846,11 @@ And virtuous conduct is indicated by acquisition of knowledge, pilgrimage to sac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॊडुववरु, हंचिकॊळ्ळुववरु, दीनरिगॆ अनुग्रहवन्नु माडुववरु, सर्वभूतगळिगू दयॆयन्नु तोरिसुववरु शिष्टरिंद शिष्टरागि स्वीकृतगॊळ्ळुवरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2479,6 +2890,15 @@ And virtuous conduct is indicated by acquisition of knowledge, pilgrimage to sac
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वरिगू पूज्यरागि, श्रद्धॆ मत्तु तपस्सुगळिंद कूडिकॊंडु, सदा दानवन्नु नीडुववरु सुख लोकगळन्नु मत्तु इल्लि संपत्तन्नू हॊंदुत्तारॆ.
+
+संतरु संतरन्नु कूडिदाग पत्नि मत्तु अवलंबिगळिगॆ पीडॆयॊदगिदरू शक्तिगिंत अतियादुदन्नु कॊडुत्तारॆ.
+
+संतरु हीगॆ लोकयात्रॆ, धर्म मत्तु आत्महितवन्नु नोडिकॊंडु, बहु वर्षगळु वृद्धि हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानशिष्टाः सुखाल्ँलोकानाप्नुवन्तीह च श्रियम्।  
@@ -2515,6 +2935,11 @@ And virtuous conduct is indicated by acquisition of knowledge, pilgrimage to sac
 <details><summary>Ganguli</summary>
 
 Virtuous men are always kind to all creatures, and well-disposed towards regenerate men. They abstain from doing injury to any creature, and are never rude in speech.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अहिंसॆ, सत्यवचन, वृदुत्व, विधेयतॆगळिरुव, भयदिंद दूरविरुव, जंबविल्लदिरुव, अद्रोहि, विनय, धीमंत, धृतिवंत, भूतगळ मेलॆ अनुकंपविरुव, काम द्वेषरहितराद संतरु लोकदल्लि सत्कृतरागिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2555,6 +2980,11 @@ Virtuous men are always kind to all creatures, and well-disposed towards regener
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई मूरु संतर लक्षणगळु मत्तु अनुत्तम नडतॆयॆंदु हेळुत्तारॆ: द्रोहवॆसगदिल्लदिरुवुदु, दान माडुवुदु, मत्तु सदा सत्यवन्ने मातनाडुवुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रीण्येव तु पदान्याहुः सतां व्रतमनुत्तमम् ॥ ९३ ॥  
@@ -2590,6 +3020,11 @@ Virtuous men are always kind to all creatures, and well-disposed towards regener
 <details><summary>Ganguli</summary>
 
 Those good men who know well the consequences of the fruition of their good and evil deeds, are commended by virtuous men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लर मेलू दयावंतराद, करुणवेदि संतरु तुंबा संतुष्टरागि, उत्तम धर्ममार्गदल्लि नडॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2634,6 +3069,11 @@ Those who are just and good-natured, and endowed with virtue, who wish well of a
 Good men having an eye to their own welfare, as also virtue and the ways of the world, act in this way and thereby grow in virtue through endless ages.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म शिष्टाचारिगळु ई धर्मवन्नु सुनिश्चित माडिकॊंडु असूयॆ पडॆयुवुदिल्ल. कामक्रोधवन्नु परित्यजिसि, क्षमा, शांति, संतोष, प्रियवादि, शिष्टाचारवन्नु पालिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनसूया क्षमा शान्तिः संतोषः प्रियवादिता।  
@@ -2668,6 +3108,13 @@ Good men having an eye to their own welfare, as also virtue and the ways of the 
 Good persons possessing the virtues of truthfulness, abstention from doing injury to any one, rectitude, abstention from evil towards any one, want of haughtiness, modesty, resignation, self-restraint, absence of passion, wisdom, patience, and kindness towards all creatures, and freedom from malice and lust, are the witnesses of the world. These three are said to constitute the perfect way of the virtuous, viz., a man must not do wrong to any body, he must bestow alms, and must always be truthful. Those high-souled good men of virtuous conduct, and settled convictions, who are kind to all and are full of compassion, depart with contentment from this world to the perfect way of virtue. Freedom from malice, forbearance, peace of mind, contentment, pleasant speech, renunciation of desire and anger, virtuous conduct and actions regulated according to the ordinances of holy writ, constitute the perfect way of the virtuous. And those who are constant in virtue follow these rules of virtuous conduct, and having reached the pinnacle of knowledge, and discriminating between the various phases of human conduct, which are either very virtuous or the reverse, they escape from the great danger.
 
 Thus, O great Brahmana, having introduced the subject of virtuous conduct, have I described to thee all this, according to my own knowledge and to what I have heard on the subject."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मदिंद आयासगॊळ्ळदे इरुववरु शिष्टाचारगळल्लि रुचियन्निट्टुकॊंडिरुत्तारॆ; मत्तु ई संतर श्रुतसंपन्नवाद अनुत्तम कर्म मार्गवन्नु अनुसरिसुत्तारॆ.
+
+द्विजोत्तम! द्विजवरोत्तम! प्रज्ञॆयॆन्नुव महडियन्नेरि महा जनतॆयु गॊंदलदल्लिद्दुकॊंडु विविध लोकवृत्तिगळल्लि तॊडगिरुवुदन्नु, अतियाद पुण्यगळन्नू पापगळन्नू नोडुत्तिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2712,6 +3159,11 @@ Thus, O great Brahmana, having introduced the subject of virtuous conduct, have 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ध्विजर्षभ! ब्रह्मन्! इवॆल्लवू शिष्टाचारर मुख्य गुणगळॆंदु ननगॆ तिळिदष्टन्नु, केळिदुदन्नु हेळिद्देनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते सर्वमाख्यातं यथाप्रज्ञं यथाश्रुतम्।  
@@ -2721,6 +3173,11 @@ Thus, O great Brahmana, having introduced the subject of virtuous conduct, have 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मन्! विप्रवर! इस प्रकार शिष्टाचारके गुणोंके सम्बन्धमें मैंने जैसा जाना और सुना है, वह सब आपसे कह सुनाया है॥९९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि मार्कंडेयसमस्यापर्वदल्लि पतिव्रतोपाख्यानदल्लि ब्राह्मणव्याधसंवाददल्लि नूरातॊंभत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "064 विभिन्न नक्षत्रोंके यो
 
 विभिन्न नक्षत्रोंके योगमें भिन्न-भिन्न वस्तुओंके दानका माहात्म्य
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विभिन्न नक्षत्र योगगळल्लि भिन्न-भिन्न वस्तुगळ दानद महात्म्यॆ; नारद-देवकियर संवाद (1-36).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "064 विभिन्न नक्षत्रोंके यो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “अन्नदानद विधिय कुरितु निन्न मातुगळन्नु केळिदॆनु. याव नक्षत्र240द योग प्राप्तवादाग याव याव वस्तुगळन्नु दानमाडुवुदु उत्तमवॆंदु हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -66,6 +76,11 @@ _युधिष्ठिरने पूछा—_ पितामह! मै�
 [^g13_13_64_1_n1]: What Yudhishthira wishes to know is what conjunctions should be utilized for making what particular gifts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवागिरुव देवकि मत्तु देवर्षि नारदर संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -91,6 +106,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 "Bhishma said, 'In this connection is recited this ancient narrative of the discourse between Devaki and Narada, that foremost of Rishis. Once on a time when Narada of godlike feature and conversant with every duty arrived at Dwaraka, Devaki asked him this question.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्वारकॆगॆ आगमिसिद्द देवदर्शन नारदनन्नु धर्मदर्शिनी देवकियु इदे प्रश्नॆयन्नु केळिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वारकामनुसम्प्राप्तं नारदं देवदर्शनम् ।  
@@ -114,6 +134,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 <details><summary>Ganguli</summary>
 
 Unto her that had asked him, the celestial Rishi Narada duly answered in the following words. Do thou hear as I recite them.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अवळु केळलु देवर्षि नारदनु अवळिगॆ विधिवत्तागि ऎल्लवन्नू हेळिदनु. अदन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -146,6 +171,11 @@ Unto her that had asked him, the celestial Rishi Narada duly answered in the fol
 "Narada said, 'By gratifying, O blessed lady, deserving Brahmanas with Payasa mixed with ghee, under the constellation Krittika one attains to regions of great happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “महाभागे! कृत्तिका नक्षत्रदल्लि तुप्पदॊंदिगॆ पायसदिंद साधु ब्राह्मणरन्नु तृप्तिपडिसिदवरु अनुत्तम लोकवन्नु पडॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्तिकासु महाभागे पायसेन ससर्पिषा।  
@@ -172,6 +202,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रोहिणी नक्षत्रदल्लि चॆन्नागि बेयिसिद अन्नदॊंदिगॆ तुप्प, हालु मत्तु पानीय पदार्थगळन्नु ब्राह्मणरिगॆ दानमाडुवुदरिंद अवर ऋणदिंद मुक्तनागबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रोहिण्यां प्रसृतैर्मार्गैर्मांसैरन्नेन सर्पिषा ।  
@@ -195,6 +230,11 @@ _नारदजीने कहा—_ महाभागे! कृत्त�
 <details><summary>Ganguli</summary>
 
 Under the constellation Rohini, one should for freeing oneself from the debt one owes to the Brahmanas make gift unto them of many handfuls of venison along with rice and ghee and milk, and other kinds of edibles and drinks.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सोमदैवत (मृगशिरा) नक्षत्रदल्लि हालुकॊडुव हसुवन्नु, करुविनॊंदिगॆ दानमाडुववनु मरणानंतर मनुष्यलोकदिंद सर्वोत्तम स्वर्गलोकक्कॆ होगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -228,6 +268,11 @@ Under the constellation Rohini, one should for freeing oneself from the debt one
 One giving away a cow with a calf under the constellation called Somadaivata (or Mrigasiras), proceeds from this region of human beings to a region in heaven of great felicity. One undergoing a fast and giving away Krisara mixed with sesame, transcends all difficulties in the next world, including those mountains with rocks sharp as razors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आर्द्रानक्षत्रदल्लि उपवासदल्लिद्दुकॊंडु तिलमिश्रित अन्नवन्नु दानमाडुव मनुष्यनु खड्गद मॊनॆयंतिरुव पर्वत-दुर्गगळ कष्टगळन्नू दाटबल्लनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्द्रायां कृसरं दत्त्वा तिलमिश्रमुपोषितः।  
@@ -257,6 +302,11 @@ One giving away a cow with a calf under the constellation called Somadaivata (or
 <details><summary>Ganguli</summary>
 
 By making gifts, O beautiful lady, of cakes and other food under the constellation Punarvasu one becomes possessed of personal beauty and great fame and takes birth in one's next life in a family in which there is abundance of food.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शोभने! पुनर्वसुविनल्लि अपूप मत्तु अन्नगळन्नु नीडिदवनु उत्तम कुलदल्लि हुट्टि यशस्वियू, रूपसंपन्ननू मत्तु बहुधनिकनू आगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -290,6 +340,11 @@ By making gifts, O beautiful lady, of cakes and other food under the constellati
 Making a gift of wrought or unwrought gold, under the constellation Pushya, one shines in effulgence like Soma himself in regions of surrounding gloom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुष्यानक्षत्रदल्लि कनकदानवन्नु माडिदवनु अंधकार लोकगळल्लियू कूड सोमनंतॆ विराजिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुष्येण कनकं दत्त्वा कृतं वाकृतमेव च।  
@@ -321,6 +376,11 @@ Making a gift of wrought or unwrought gold, under the constellation Pushya, one 
 He who makes a gift, under the constellation Aslesha, of silver of a bull, becomes freed from every fear and attains to great affluence and prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आश्लेषदल्लि बॆळ्ळि अथवा होरियन्नु दानमाडिदवनु ई जन्मदल्लि सर्वभयगळिंद निर्मुक्तनागि मुंदिन जन्मदल्लि ज्ञानियागि हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्लेषायां तु यो रूप्यमृषभं वा प्रयच्छति।  
@@ -346,6 +406,11 @@ He who makes a gift, under the constellation Aslesha, of silver of a bull, becom
 By making a gift, under the constellation Magha, of earthen dishes filled with sesame, one becomes possessed of children and animals in this world and attains to felicity in the next.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मघानक्षत्रदल्लि ऎळ्ळन्नु तुंबिसि वर्धमान पात्रॆगळन्नु दानमाडिद मानवनु इह-पर लोकगळल्लि पुत्ररन्नू पशुगळन्नू पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मघासु तिलपूर्णानि वर्धमानानि मानवः।  
@@ -369,6 +434,11 @@ By making a gift, under the constellation Magha, of earthen dishes filled with s
 <details><summary>Ganguli</summary>
 
 For making gifts unto Brahmanas, under the constellation called Purva-Phalguni of food mixed with Phanita the giver observing a fast the while, reward is great prosperity both here and hereafter. By making a gift, under the constellation called Uttara-Phalguni, of ghee and milk with rice called Shashthika, one attains to great honours in heaven. Whatever gifts are made by men under the constellation of Uttara-Phalguni produce great merit, which, again, becomes inexhaustible.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पूर्वफाल्गुनी नक्षत्रद समयदल्लि उपवासदिंदिद्दुकॊंडु ब्राह्मणनिगॆ बॆण्णॆयॊडनॆ भक्षगळन्नु कॊट्टवनु साभाग्यवन्नु पडॆदुकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -397,6 +467,11 @@ For making gifts unto Brahmanas, under the constellation called Purva-Phalguni o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तरफाल्गुनी नक्षत्रदल्लि तुप्प-हालिनिंद विधिवत्तागि तयारिसिद अक्किय भक्ष्यवन्नु दानमाडिदवनु स्वर्गलोकदल्लि मॆरॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घृतक्षीरसमायुक्तं विधिवत् षष्टिकौदनम् ।  
@@ -422,6 +497,11 @@ For making gifts unto Brahmanas, under the constellation called Purva-Phalguni o
 This is very certain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तरा नक्षत्रदल्लि मनुष्यरु एने दानमाडिदरू अदु अंत्यविल्लद महाफलवन्नु नीडुत्तदॆ ऎंदु निश्चयविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद् यत् प्रदीयते दानमुत्तराविषये नरैः।  
@@ -441,6 +521,11 @@ This is very certain.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हस्तानक्षत्रदल्लि उपवासदिंदिद्दु ध्वज-पताकॆ-तोरण-गंटॆगळिंद सज्जितवाद आनॆय रथवन्नु दानमाडिदवनु पुण्यकामनॆगळिंद कूडिद परम लोकवन्नु पडॆयुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -473,6 +558,11 @@ This is very certain.
 Observing a fast the while, the person that makes, under the constellation Hasta, a gift of a car with four elephants, attains to regions of great felicity that are capable of granting the fruition of every wish. By making a gift, under the constellation Chitra, of a bull and of good perfumes, one sports in bliss in regions of Apsaras like the deities sporting in the woods of Nandana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! चित्रा नक्षत्रदल्लि होरियन्नु मत्तु पुण्यगंधगळन्नु दानमाडिदवनु अप्सरॆयर लोकक्कॆ होगि अवरॊडनॆ रमिसि आनंदिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चित्रायां वृषभं दत्त्वा पुण्यगन्धांश्च भारत।  
@@ -502,6 +592,11 @@ Observing a fast the while, the person that makes, under the constellation Hasta
 <details><summary>Ganguli</summary>
 
 By making gifts of wealth under the constellation Swati, one attains to such excellent regions as one desires and wins besides great fame.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वाति नक्षत्रदल्लि तनगॆ इष्टवाद वस्तु-धनवन्नु कॊट्टु मनुष्यनु इल्लि महा यशस्सन्नु पडॆदु नंतर शुभलोकगळन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -539,6 +634,11 @@ By making gifts, under constellation Visakha, of a bull, and a cow that yields a
 Such a person never meets with any calamity and certainly reaches heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशाखा नक्षत्रदल्लि बंडियन्नु ऎळॆदुकॊंडु होगुव ऎत्तु, हालु नीडुव हसु, वस्त्र मत्तु धान्यवन्नु तुंबिसिद बंडियॊंदिगॆ दानमाडिदवनु देवतॆ मत्तु पितृगळन्नु संतुष्टगॊळिसुत्तानॆ मत्तु मरणानंतर अक्षय लोकगळ भागियागुत्तानॆ. अवनु याव कष्टगळन्नू पडॆयदे स्वर्गलोकक्कॆ होगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशाखायामनड्‌वाहं धेनुं दत्त्वा च दुग्धदाम्।  
@@ -574,6 +674,11 @@ Such a person never meets with any calamity and certainly reaches heaven.
 By making gifts unto the Brahmanas of whatever articles they solicit, one attains to such means of subsistence as one desires, and becomes rescued from hell and every calamity that visits a sinner after death. This is the certain conclusion of the scriptures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळिद वस्तुगळन्नु विप्ररिगॆ दानमाडि इष्टवृत्तियन्नु पडॆदुकॊळ्ळुत्तानॆ. नरकादि क्लेशगळन्नु हॊंदुवुदिल्ल ऎंदु निश्चितवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दत्त्वा यथोक्तं विप्रेभ्यो वृत्तिमिष्टां स विन्दति।  
@@ -605,6 +710,11 @@ By making gifts unto the Brahmanas of whatever articles they solicit, one attain
 By making gifts, under the constellation Anuradha of embroidered cloth and other vestments and of food, observing a fast the while, one becomes honoured in heaven for a hundred Yugas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनुराधा नक्षत्रदल्लि उपवासविद्दु उडलु वस्त्र मत्तु अन्नवन्नु दानमाडुव नरनु नूरु युगगळ पर्यंत स्वर्गदल्लि मॆरॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुराधासु प्रावारं वरान्नं समुपोषितः।  
@@ -630,6 +740,11 @@ By making gifts, under the constellation Anuradha of embroidered cloth and other
 By making a gift under the constellation Jyeshtha, of the potherb called Kalasaka with the roots, one attains to great prosperity as also to such an end as is desirable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ज्येष्ठा नक्षत्रदल्लि मूलंगियॊडनॆ इतर कालक्कॆ तक्कंतह तरकारियन्नु विप्ररिगॆ दानमाडिद मनुष्यनिगॆ अभीष्ट संवृद्धि मत्तु सद्गतियु प्राप्तवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालशाकं तु विप्रेभ्यो दत्त्वा मर्त्यः समूलकम्।  
@@ -653,6 +768,11 @@ By making a gift under the constellation Jyeshtha, of the potherb called Kalasak
 <details><summary>Ganguli</summary>
 
 By making unto Brahmanas a gift under the constellation Mula, of fruits and roots, with a restrained soul, one gratifies the Pitris and attains to a desirable end.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मूलानक्षत्रदल्लि समाहितनागि कंदमूलफलगळन्नु ब्राह्मणरिगॆ दानमाडिदवनु पितृगळन्नु तृप्तिगॊळिसुत्तानॆ मत्तु इष्टगतियल्लि होगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -687,6 +807,11 @@ By making unto Brahmanas a gift under the constellation Mula, of fruits and root
 By making under the constellation Purvashadha, a gift, unto a Brahmana conversant with the Vedas and of good family and conduct, of cups filled with curds, while one is in the observance of a fast, one takes birth in one's next life in a family possessed of abundant kine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पूर्वाषाढ नक्षत्रदल्लि उपवास माडि कुल-वृत्तिसंपन्न वेदपारंगत ब्राह्मणनिगॆ मॊसरु तुंबिद पात्रॆयन्नु दानमाडिदवनु मरणानंतर अधिक गोसंपत्तिरुव उत्तम कुलदल्लि जन्मताळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ पूर्वास्वषाढासु दधिपात्राण्युपोषितः ।  
@@ -719,6 +844,11 @@ By making under the constellation Purvashadha, a gift, unto a Brahmana conversan
 One obtains the fruition of every wish, by making gifts, under the constellation Uttarashadha, of jugs full of barley-water, with ghee and inspissated juice of sugarcane in abundance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तराषाढ नक्षत्रदल्लि गोधिरवॆयिंद तयारिसिद सिहिभक्ष्यवन्नु तुप्पदॊंदिगॆ दानमाडुववन सर्वकामनॆगळू ईडेरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उदमन्थं ससर्पिष्कं प्रभूतमधिफाणितम् ।  
@@ -748,6 +878,11 @@ One obtains the fruition of every wish, by making gifts, under the constellation
 <details><summary>Ganguli</summary>
 
 By making a gift under the conjunction called Abhijit, of milk with honey and ghee unto men of wisdom, a righteous person attains to heaven and becomes an object of attention and honour there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अभिजित् नक्षत्रदल्लि जेनु मत्तु तुप्प बॆरॆसिद हालन्नु धर्मनित्य मनीषिगळिगॆ दानमाडिदवनु स्वर्गलोकदल्लि मॆरॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -782,6 +917,11 @@ By making a gift under the conjunction called Abhijit, of milk with honey and gh
 By making under the conjunction Sravana, a gift of blankets or other cloth of thick texture, one roves freely through every region of felicity, riding on a white car of pure resplendence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रवण नक्षत्रदल्लि वस्त्रगळॊंदिगॆ कंबळियन्नु दानमाडिदवनु श्वेतयानदल्लि सर्वलोकगळिगॆ होगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रवणे कम्बलं दत्त्वा वस्त्रान्तरितमेव वा।  
@@ -811,6 +951,11 @@ By making under the conjunction Sravana, a gift of blankets or other cloth of th
 <details><summary>Ganguli</summary>
 
 By making with a restrained soul, under the constellation Dhanishtha, a gift of a vehicle with bulls yoked thereto, or heaps of cloths and wealth, one at once attains to heaven in one's next life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनिष्ठा नक्षत्रदल्लि समाहितनागि ऎत्तन्नु कट्टिद यानवन्नु दानमाडिदवनु इल्लि वस्त्रवंतनू मरणानंतर राज्यवन्नू पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -844,6 +989,11 @@ By making with a restrained soul, under the constellation Dhanishtha, a gift of 
 By making gifts, under the constellation Satabhisha, of perfumes with Aquilaria Agallocha and sandalwood, one attains in the next world to the companionship of Apsaras as also eternal perfumes of diverse kinds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शतभिष नक्षत्रदल्लि योगनिरतनागि अगरु-चंदनादि सुगंधगळन्नु दानमाडिदवनु अप्सरॆयर लोकवन्नु पडॆदु शाश्वतवागि ई गंधगळन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धान् शतभिषायोगे दत्त्वा सागुरुचन्दनान्।  
@@ -875,6 +1025,11 @@ By making gifts, under the constellation Satabhisha, of perfumes with Aquilaria 
 By making gifts, under the constellation Purva-Bhadrapada, or Rajamasha, one attains to great happiness in the next life and becomes possessed of an abundant stock of every kind of edibles and fruits.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पूर्वभाद्रपद नक्षत्रयोगदल्लि उद्दिन काळु अथवा बिळी बेळॆय काळन्नु दानमाडुव मनुष्यनु परलोकदल्लि ऎल्ल प्रकारद खाद्यवस्तुगळिंद संपन्ननागि सुखियागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वाभाद्रपदायोगे राजमाषान् प्रदाय तु।  
@@ -898,6 +1053,11 @@ By making gifts, under the constellation Purva-Bhadrapada, or Rajamasha, one att
 <details><summary>Ganguli</summary>
 
 One who makes, under the constellation Uttara, a gift of mutton, gratifies the Paris by such an act attains to inexhaustible merit in the next world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तरभाद्रपद नक्षत्रयोगदल्लि औरभ्र फलद वृक्षवन्नु दानमाडुववनु पितृगळन्नु तृप्तिगॊळिसि मरणानंतर अनंत फलवन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -931,6 +1091,11 @@ One who makes, under the constellation Uttara, a gift of mutton, gratifies the P
 Unto one who makes a gift, under the constellation Revati, of a cow with a vessel of white copper for milking her, the cow so given away approaches in the next world, ready to grant the fruition of every wish.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रेवती नक्षत्रदल्लि कंचिन हालुकरॆयुव पात्रॆयॊंदिगॆ हसुवन्नु दानमाडुववनिगॆ आ हसुवु ऎल्ल कामनॆगळन्नू तंदु अवन सेवॆयल्लि उपस्थितवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कांस्योपदोहनां धेनुं रेवत्यां यः प्रयच्छति।  
@@ -954,6 +1119,11 @@ Unto one who makes a gift, under the constellation Revati, of a cow with a vesse
 <details><summary>Ganguli</summary>
 
 By making a gift, under the constellation Aswini, of a car with steeds yoked thereto, one is born in one's next life in a family possessed of numerous elephants and steeds and cars, and becomes endued with great energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरोत्तम! अश्विनी नक्षत्रदल्लि कुदुरॆगळन्नु कट्टिद रथवन्नु दानमाडिदवनु वर्चस्वियागि आनॆ-कुदुरॆ-रथगळिंद संपन्नवागिरुव कुलदल्लि जन्मतळॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -987,6 +1157,11 @@ By making a gift, under the constellation Aswini, of a car with steeds yoked the
 By making, under the constellation Bharani, a gift unto the Brahmanas of kine and sesame, one acquires in one's next life great fame and an abundance of kine.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरणी नक्षत्रदल्लि ब्राह्मणरिगॆ तिलमयी धेनुवन्नु दानमाडुववनु इहलोकदल्लि अनेक गोवुगळन्नू मरणानंतर यशस्सन्नू पडॆयुत्तानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भरणीषु द्विजातिभ्यस्तिलधेनुं प्रदाय वै।  
@@ -1017,6 +1192,11 @@ By making, under the constellation Bharani, a gift unto the Brahmanas of kine an
 "Bhishma continued, 'Even thus did Narada discourse unto Devaki upon the subject of what gifts should be made under what constellations. Devaki herself, having listened to this discourse, recited it in her turn unto her daughters-in-law (viz., the spouses of Krishna).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हीगॆ याव नक्षत्रयोगदल्लि यावुदन्नु दानमाडिदरॆ एनु दॊरॆयुत्तदॆ ऎन्नुवुदन्नु हेळलागिदॆ. नारदनु इदन्नु देवकिगू, देवकियु तन्न सॊसॆयंदिरिगू हेळिद्दळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येष लक्षणोद्देशः प्रोक्तो नक्षत्रयोगतः।  
@@ -1026,6 +1206,11 @@ By making, under the constellation Bharani, a gift unto the Brahmanas of kine an
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _भीष्मजी कहते हैं—_ राजन्! इस प्रकार नक्षत्रोंके योगमें किये जानेवाले विविध वस्तुओंके दानका संक्षेपसे यहाँ वर्णन किया गया है। नारदजीने देवकीसे और देवकीजीने अपनी पुत्रवधुओंसे यह विषय सुनाया था॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि नक्षत्रयोगदान ऎन्नुव अरवत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

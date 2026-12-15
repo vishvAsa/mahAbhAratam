@@ -14,6 +14,11 @@ title_full = "139 भीष्मसे वार्तालाप आरम्
 
 भीष्मसे वार्तालाप आरम्भ करके द्रोणाचार्यका दुर्योधनको पुनः संधिके लिये समझाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुर्योधननु बेसरगॊंडिद्दुदन्नु कंडु भीष्म-द्रोणरु पुनः अवनिगॆ पांडवरॊडनॆ होराडि गॆल्लुवुदु कष्टवॆंदू शांति माडिकॊळ्ळॆंदू हेळिदुदु (1-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "139 भीष्मसे वार्तालाप आरम्
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Thus addressed by them, Duryodhana, contracting the space between his eye-brows, became cheerless, and with face bent down began to cast oblique glances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवरु हीगॆ हेळलु दुर्योधननु विमनस्कनागि, दृष्टियन्नु कॆळगॆमाडि, हुब्बुगळ नडुवॆ गंटुमाडिकॊंडु चिंतामग्ननादनु. एनन्नू मातनाडलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And he said not a word in reply.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु बेसरगॊंडिद्दुदन्नु कंडु आ इब्बरु नरर्षभरू परस्पररन्नु नोडि पुनः अवनिगॆ उत्तरिसि हेळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -96,6 +111,11 @@ Beholding him cheerless, those bulls among men, Bhishma and Drona, looking at ea
 "Bhishma said, 'What can be a matter of greater grief to us than that we shall have to light against that Yudhishthira who is devoted to the service of his superiors, destitute of envy, conversant with Brahma, and truthful in speech.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “शुश्रूषॆ माडुव, अनसूय, ब्रह्मण्य, सत्यसंगर पार्थनॊंदिगॆ नावु होराडबेकु ऎंदरॆ अदक्किंत हॆच्चिन दुःखवु यावुदिदॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुश्रूषुमनसूयं च ब्रह्मण्यं सत्यवादिनम्।  
@@ -126,6 +146,11 @@ _भीष्म बोले—_ अहो! जो गुरुजनोंक�
 "Drona said, 'My affection for Dhananjaya is greater than that which I bear for my son Aswatthaman. There is greater reverence also and humility (towards me) in that Ape-bannered hero (than in Aswatthaman).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु हेळिदनु: “नन्न मग अश्वत्थामन मेलिरुवुदक्किंत हॆच्चु प्रीतियु ननगॆ धनंजयन मेलिदॆ. राजन्! कपिध्वजन मेलॆ ननगॆ गौरववू इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वत्थाम्नि यथा पुत्रे भूयो मम धनंजये।  
@@ -149,6 +174,11 @@ _द्रोणाचार्यने कहा—_ राजन्! मे�
 <details><summary>Ganguli</summary>
 
 Alas, in observance of the Kshatriya duties, I shall have to light even against that Dhananjaya who is dearer to me than my son. Fie on the Kshatriya profession.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षत्रधर्मवन्नु अनुसरिसिरुव नानु मगनिगिंत प्रियकरनागिरुव धनंजयनन्नु विरोधिसि होराडबेकल्ल! क्षत्रियनागि जीविसुवुदक्कॆ धिक्कार!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -176,6 +206,11 @@ Alas, in observance of the Kshatriya duties, I shall have to light even against 
 That Vibhatsu who hath no other bowman in the world as his equal, hath, through my grace, acquired this superiority over all bowmen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि यार समनाद अन्य धनुर्धरनिल्लवो आ बीभत्सुवु नन्न कृपॆयिंद अन्य धनुर्धररिगिंत यशस्वियागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य लोके समो नास्ति कश्चिदन्यो धनुर्धरः।  
@@ -195,6 +230,11 @@ That Vibhatsu who hath no other bowman in the world as his equal, hath, through 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मित्रद्रोहि, दुष्टभावनॆयुळ्ळवनु, नास्तिक, प्रामाणिकनागिल्लदिरुववनु मत्तु शठनु यज्ञक्कॆ बंदिरुव मूर्खनंतॆ संतरल्लि गौरववन्नु पडॆयुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -226,6 +266,11 @@ That Vibhatsu who hath no other bowman in the world as his equal, hath, through 
 He that hateth his friends, he that is of wicked disposition, he that denieth Godhead, he that is crooked and deceitful, never obtaineth the worship of the righteous, like an ignorant person present at a sacrifice. Though dissuaded from sin, a sinful man would still wish to commit sinful acts; while he that is righteous, though tempted by sin, would not yet abandon righteousness. Though thou hast conducted thyself with falsehood and deceit towards them, the Pandavas are still desirous of doing what is agreeable to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तडॆयल्पट्टरू पापात्म पापिगळु पापवन्नु माडलु इच्छिसुत्तारॆ. पापदिंद प्रचोदिसल्पट्टरू शुभात्मरु शुभवन्ने माडलु बयसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वार्यमाणोऽपि पापेभ्यः पापात्मा पापमिच्छति।  
@@ -249,6 +294,11 @@ He that hateth his friends, he that is of wicked disposition, he that denieth Go
 <details><summary>Ganguli</summary>
 
 As regards thyself, O thou best of the Bharatas, all thy faults are calculated to bring about disasters on thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! मोसक्कॊळगादरू अवरु प्रियवागि नडॆदुकॊळ्ळुत्तारॆ. आदरॆ निन्न अहितत्ववु निनगे दोषवन्नु तरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -281,6 +331,11 @@ As regards thyself, O thou best of the Bharatas, all thy faults are calculated t
 Thou hast been addressed by the eldest of the Kurus, by me, by Vidura, and by Vasudeva. Thou dost not yet understand what is beneficial for thyself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुवृद्धरु, नानु, मत्तु विदुररु, हागॆये वासुदेवनू निनगॆ हेळिद्दारॆ. आदरू निनगॆ श्रेयस्सादुदु काणुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमुक्तः कुरुवृद्धेन मया च विदुरेण च।  
@@ -310,6 +365,11 @@ Thou hast been addressed by the eldest of the Kurus, by me, by Vidura, and by Va
 <details><summary>Ganguli</summary>
 
 I have a large force,--with this conviction thou desirest to pierce the Pandava host, abounding with heroes, like the current of the Ganga piercing the ocean abounding with sharks and alligators and makaras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्नल्लि बलविदॆ ऎंदु मॊसळॆ, तिमिंगिलगळिंद तुंबिद मळॆगालद गंगॆयन्नु कूडले दाटिबिडुत्तेनॆ ऎन्नुववन हागिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -348,6 +408,11 @@ I have a large force,--with this conviction thou desirest to pierce the Pandava 
 Having obtained Yudhishthira's prosperity like the cast off robes or garlands of another, thou regardest it as thy own.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु नीनु युधिष्ठिरन संपत्तन्नु पडॆदिद्देनॆ ऎंदु तिळिदुकॊंडिद्दीयॆ. आदरॆ नीनु लोभदिंद केवल अवनु बिसुडिद मालॆयन्नु हिडिदु कॊंडु अवन संपत्तु ऎंदु भ्रमिसिकॊंडिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वास एव यथा त्यक्तं प्रावृण्वानोऽभिमन्यसे।  
@@ -384,6 +449,11 @@ Having obtained Yudhishthira's prosperity like the cast off robes or garlands of
 If the son of Pritha and Pandu stayeth even in the woods with Draupadi, and surrounded by his armed brothers, who is there, even in the possession of a kingdom, that is competent to vanquish him?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज्यवन्नु पडॆदिद्दरू वनस्थनागिद्द, द्रौपदीसहितनाद, आयुध-भ्रातृगळिंद आवृतनागिरुव पांडवनन्नु यारु अतिजीविसुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपदीसहितं पार्थं सायुधैर्भ्रातृभिर्वृतम् ।  
@@ -407,6 +477,11 @@ If the son of Pritha and Pandu stayeth even in the woods with Draupadi, and surr
 <details><summary>Ganguli</summary>
 
 In the presence of even that Ailavila (Kuvera) under whose command all the Yakshas live as servants, Yudhishthira the Just, shone with splendour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यार निर्देशनदंतॆ ऎल्ल राजरू किंकररागि निल्लुत्तारो आ ऐलविलनन्नु सेरि धर्मराजनु विराजिसुत्तिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -439,6 +514,11 @@ In the presence of even that Ailavila (Kuvera) under whose command all the Yaksh
 Having proceeded to Kuvera's abode and having procured wealth therefrom, the Pandavas are now desirous of attacking thy swelling kingdom and winning sovereignty for themselves.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुबेरसदनवन्नु सेरि अल्लिंद रत्नगळन्नु पडॆदु पांडवरु समृद्धवागिरुव निन्न राष्ट्रवन्नु आक्रमण माडि राज्यवाळलु बयसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुबेरसदनं प्राप्य ततो रत्नान्यवाप्य च।  
@@ -458,6 +538,11 @@ Having proceeded to Kuvera's abode and having procured wealth therefrom, the Pan
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नावु दानमाडिद्देवॆ. आहुतिगळन्नु नीडिद्देवॆ. ब्राह्मणरन्नु धनदिंद तृप्तिगॊळिसिद्देवॆ. नम्म आयुस्सन्नु बदुकिद्देवॆ. इब्बरू कृतकृत्यरागिद्देवॆंदु तिळि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -490,6 +575,11 @@ Having proceeded to Kuvera's abode and having procured wealth therefrom, the Pan
 (As regards us two), we have made gifts, poured libations on fire, studied (the scriptures), and gratified the Brahmanas by presents of wealth. The (allotted) periods of our life have also run out. Know that our work has been done. (As regards thyself however), giving up happiness, kingdom, friends, and wealth, great will be thy calamity if thou seekest war with the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ नीनु सुख, राज्य, मित्ररु मत्तु ऐश्वर्यगळन्नु कडॆगणिसि पांडवरॊंदिगॆ कलह माडि महा व्यसनवन्नु हॊंदुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं तु हित्वा सुखं राज्यं मित्राणि च धनानि च।  
@@ -513,6 +603,11 @@ Having proceeded to Kuvera's abode and having procured wealth therefrom, the Pan
 <details><summary>Ganguli</summary>
 
 How canst thou vanquish the son of Pandu, when Draupadi who is truthful in speech and devoted to rigid vows and austerities, prayeth for his success?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ सत्यवादिनी देवि घोरतपस्वि मत्तु व्रतनिरतळाद द्रौपदियु यार विजयवन्नु आशिसुवळो आ पांडवरन्नु नीनु जयिसलारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -540,6 +635,11 @@ How canst thou vanquish the son of Pandu, when Draupadi who is truthful in speec
 How wilt thou vanquish that son of Pandu who hath Janardana. for his counsellor, and who hath for a brother that Dhananjaya who is the foremost of wielders of weapons? How wilt thou vanquish that son of Pandu, of severe austerities, who hath for his allies so many Brahmanas, endued with intelligence and mastery over their senses? In accordance with what a prosperity-wishing friend should do when he sees his friends sinking in an ocean of distress, I again tell thee, there is no necessity for war.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यार मंत्रियु जनार्दननो, यार तम्मनु सर्वशस्त्रभृतरल्लि श्रेष्ठ धनंजयनो आ पांडवनन्नु नीनु हेगॆ जयिसबल्लॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्त्री जनार्दनो यस्य भ्राता यस्य धनंजयः।  
@@ -560,6 +660,11 @@ How wilt thou vanquish that son of Pandu who hath Janardana. for his counsellor,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धृतिमंतराद, जितेंद्रियराद, उग्रतापसि ब्राह्मणरु यारिगॆ सहाय माडुत्तिद्दारो अंतह वीर पांडवनन्नु नीनु हेगॆ जयिसबल्लॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहाया ब्राह्मणा यस्य धृतिमन्तो जितेन्द्रियाः।  
@@ -579,6 +684,11 @@ How wilt thou vanquish that son of Pandu who hath Janardana. for his counsellor,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+व्यसनवॆंब महासागरदल्लि मुळुगिहोगुत्तिरुव स्नेहितनिगॆ स्नेहितनु उळिसलु बयसुववनु माडुववनंतॆ पुनः हेळुत्तिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -605,6 +715,11 @@ How wilt thou vanquish that son of Pandu who hath Janardana. for his counsellor,
 Make peace with those heroes for the sake of prosperity to the Kurus. Do not court defeat, with thy sons, counsellors, and the army!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई युद्धमाडुवुदन्नु निल्लिसु. कुरुवृद्धिगागि आ वीररॊंदिगॆ शांतियन्नु माडिको. निन्न मक्कळु, अमात्यरु, मत्तु सेनॆयॊंदिगॆ पराभवद कडॆ मुंदुवरॆयबेड!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलं युद्धेन तैर्वीरैः शाम्य त्वं कुरुवृद्धये।  
@@ -614,6 +729,13 @@ Make peace with those heroes for the sake of prosperity to the Kurus. Do not cou
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! युद्धसे तुम्हें कोई लाभ नहीं होगा। तुम कुरुकुलकी वृद्धिके लिये उन वीर पाण्डवोंके साथ संधि कर लो। पुत्रों, मन्त्रियों तथा सेनाओंसहित यमलोकमें जानेकी तैयारी न करो॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि भीष्मद्रोणवाक्यदल्लि नूरामूवत्तेळनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-4-18, उपपर्वगळु-54/100, अध्यायगळु-800/1995, श्लोकगळु-26045/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

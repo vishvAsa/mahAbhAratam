@@ -29,6 +29,11 @@ title_full = "036 स्वायम्भुव मनुके कथनान
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“पितामह! तिन्नबहुदादुदु यावुदु? तिन्नबारदवुगळु यावुवु? दानमाडलु यावुदु श्रेष्ठ? दानमाडलु यारु पात्ररु मत्तु यारु अपात्ररु ऎन्नुवुदन्नु ननगॆ हेळु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं भक्ष्यं चाप्यभक्ष्यं च किं च देयं प्रशस्यते।  
@@ -64,6 +69,11 @@ _युधिष्ठिरने पूछा—_ पितामह! क्�
 "Vyasa said, 'By penances, religious rites, and gifts, O Bharata, a man may wash off his sins if he does not commit them again. By subsisting upon only one meal a day, and that procured by mendicancy, by doing all his acts himself (without relying on the aid of a servant), by making his round of mendicancy with a human skull in one hand and a khattanga in another, by becoming a Brahmacharin and always ready for exertion, by casting off all malice, by sleeping on the bare ground, by publishing his offence to the world, by doing all this for full twelve years, a person can cleanse himself from the sin of having slain a Brahmana. By perishing upon the weapon of a person living by the use of arms, of one's own will and upon the advice of persons learned in the scriptures, or by throwing one's self down, for three times, with head downwards, upon a blazing fire, or by walking a hundred Yojanas all the while reciting the Vedas, or by giving away one's whole property to a Brahmana conversant with the Vedas, or at least so much as would secure to him a competence for life, or a house properly furnished, and by protecting kine and Brahmanas, one may be cleansed of the sin of having slain a Brahmana. By living upon the scantiest meal every day for a space of six years, a person may be cleansed of that sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “इदक्कॆ संबंधिसिदंतॆ बहळ हिंदॆ नडॆद सिद्धर मत्तु प्रजापति मनुविन नडुवॆ नडॆद संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -83,6 +93,11 @@ _व्यासजी बोले—_ राजन्! इस विषयम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ आदिकालदल्लि तपोव्रतगळल्लि निरतरागिद्द सिद्धरु ऒंदागि धर्मद कुरितु प्रजापतियल्लि केळिद्दरु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +129,11 @@ _व्यासजी बोले—_ राजन्! इस विषयम�
 By observing a harder vow with regard to food one may be cleansed in three years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“प्रजापते! अन्नवु हेगागुत्तदॆ? दानवु हेगागुत्तदॆ? अध्ययन-तपस्सुगळु हेगागुत्तवॆ? माडबेकाद कार्यगळु यावुवु? माडबारद अकार्यगळु यावुवु? इवॆल्लवन्नू नमगॆ हेळु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथमन्नं कथं पात्रं दानमध्ययनं तपः।  
@@ -138,6 +158,11 @@ By observing a harder vow with regard to food one may be cleansed in three years
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु हीगॆ केळलु भगवान् स्वायंभु मनुवु हेळिदनु: “धर्मद कुरितु संक्षेपवागियू विस्तारवागियू हेगिरुवुदो हागॆ केळिरि!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +265,11 @@ By living upon one meal a month, one may be cleansed in course of only a year.
 By observing, again, an absolute fast, one may be cleansed within a very short time. There is no doubt again that: one is cleansed by a Horse-sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॊडदिरुवुदन्नु तॆगॆदुकॊळ्ळदिरुवुदु, दान, अध्ययन, तपस्सु, अहिंसॆ, सत्यतॆ, कोपमाडिकॊळ्ळदिरुवुदु, क्षमॆ मत्तु यज्ञ - इवु धर्मद लक्षणगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदत्तस्यानुपादानं दानमध्ययनं तपः ।  
@@ -268,6 +298,11 @@ By observing, again, an absolute fast, one may be cleansed within a very short t
 <details><summary>Ganguli</summary>
 
 Men that have been guilty of having slain a Brahmana and that have succeeded in taking the final bath at the completion of the Horse-sacrifice, become cleansed of all their sins.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देश-कालगळन्ननुसरिसि धर्मवॆनिसिदुदु अधर्मवू आगबल्लदु. दानमाडदे इरुवुदु, सुळ्ळुहेळुवुदु, हिंसॆ इवुगळन्नु देश-कालगळन्ननुसरिसि धर्मकार्यगळॆंदे परिगणिसलूबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -300,6 +335,11 @@ Men that have been guilty of having slain a Brahmana and that have succeeded in 
 This is an injunction of great authority in the Srutis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देश-कालगळन्ननुसरिसि धर्म मत्तु अधर्मवॆंब ऎरडु विधगळन्नु तिळिदुकॊळ्ळबेकु. लोकगळन्नु तिळिदवरु अप्रवृत्ति मत्तु प्रवृत्ति64 ऎंब ऎरडु प्रकारगळ कुरितु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विविधौ चाप्युभावेतौ धर्माधर्मौ विजानताम्।  
@@ -325,6 +365,11 @@ This is an injunction of great authority in the Srutis.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अप्रवृत्त कर्मगळ फलवु अमृतत्व मत्तु प्रवृत्त कर्मगळ फलवु मर्त्यत्व. प्रवृत्त कर्मगळल्लि ऎरडु बगॆगळिवॆ – अशुभ मत्तु शुभ कार्यगळु. ई ऎरडु बगॆय कर्मगळ फलगळू कूड शुभ मत्तु अशुभगळॆंदु विभागिसल्पट्टिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -357,6 +402,11 @@ This is an injunction of great authority in the Srutis.
 One again, by slaying down his life in a battle undertaken for the sake of a Brahmana, becomes cleansed of the sin of having slain a Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळिगॆ संबंधिसिद, देवतॆगळन्नॊळगॊंड, तन्न प्राणवु होगुवाग अदन्नु उळिसिकॊळ्ळलु माडुव अशुभ कर्मगळू शुभ फलगळन्ने कॊडुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवं च दैवसंयुक्तं प्राणश्च प्राणदश्च ह।  
@@ -385,6 +435,11 @@ One again, by slaying down his life in a battle undertaken for the sake of a Bra
 <details><summary>Ganguli</summary>
 
 By giving away a hundred thousand kine unto persons deserving of gifts, one becomes cleansed of the sin of having slain a Brahmana as also, indeed, of all his sins. One that gives away five and twenty thousand kine of the Kapila species and while all of them have calved, becomes cleansed of all his sins. One who, at the point of death, gives away a thousand kine with calves unto poor but deserving persons, becomes freed from sin. That man, O king, who gives away a hundred steeds of the Kamvoja breed unto Brahmanas of regulated behaviour, becomes freed from sin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अपेक्षपूर्वकवागि अशुभकर्मगळन्नु माडिदवरिगॆ, मत्तु तानु माडिरुव कार्यवु अशुभवागिरबहुदो ऎंदु संशयवागिरुव कार्यवन्नु माडिदवरिगॆ प्रायश्चित्तगळन्नु हेळलागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -416,6 +471,11 @@ By giving away a hundred thousand kine unto persons deserving of gifts, one beco
 <details><summary>Ganguli</summary>
 
 That man.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्रोध-मोहगळिगॆ वशनागि मनस्सिगॆ प्रियवन्नुंटुमाडलु अथवा मनस्सिगॆ अप्रियवादुदन्नु विनाशगॊळिसलु मत्तु हिंदॆ उदाहरिसिद दृष्टांतगळ प्रकार अशुभकार्यवन्नॆसगिदरॆ अवुगळ पापगळन्नु शरीरबाधॆगळिंद, औषधिगळिंद मत्तु मंत्रगळिंद प्रायश्चित्त माडिकॊंडु निवारिसिकॊळ्ळबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -499,6 +559,11 @@ O Bharata, who gives unto even one person all that he asks for, and who, having 
 If a person who has once taken alcohol drinks (as expiation) hot liquor, he sanctifies himself both here and hereafter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वर्ण-आश्रम-कुलधर्मगळन्नु संपूर्णवागि वर्जिसिदवरिगॆ यावुदे रीतिय प्रायश्चित्तगळू इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातिश्रेण्यधिवासानां कुलधर्मांश्च सर्वतः ।  
@@ -523,6 +588,11 @@ If a person who has once taken alcohol drinks (as expiation) hot liquor, he sanc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मसंशयवु उत्पन्नवादाग याव कार्यगळन्नु माडबेकॆन्नुवुदन्नु वेद-शास्त्रगळन्नु तिळिद हत्तु अथवा धर्मपाठकराद मूरु मंदिगळ निर्णयदंतॆ माडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -552,6 +622,11 @@ If a person who has once taken alcohol drinks (as expiation) hot liquor, he sanc
 <details><summary>Ganguli</summary>
 
 By falling from the summit of a mountain or entering a blazing fire, or by going on an everlasting journey after renouncing the world, one is freed from all sins.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनादवनु कॆंपु मण्णन्नू, इरुवॆगळन्नू, चळ्ळॆहण्णन्नू, विषवन्नू तिन्नबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -586,6 +661,11 @@ By falling from the summit of a mountain or entering a blazing fire, or by going
 By performing the sacrifice laid down by Vrihaspati, a Brahmana who drinks alcoholic liquors may succeed in attaining to the region of Brahman. This has been said by Brahman himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आमॆगळन्नु, मुळ्ळुगळिरद मीनुगळन्नु, कप्पॆगळन्नू बिट्टु बेरॆ याव जलचर प्राणिगळन्नू ब्राह्मणरु तिन्नबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभक्ष्या ब्राह्मणैर्मत्स्याः शल्कैर्ये वै विवर्जिताः।  
@@ -617,6 +697,11 @@ By performing the sacrifice laid down by Vrihaspati, a Brahmana who drinks alcoh
 <details><summary>Ganguli</summary>
 
 If a person, after having drunk alcoholic liquor, becomes humble and makes a gift of land, and abstains from it ever afterwards, he becomes sanctified and cleansed. The person that has violated his preceptor's bed, should lie down on a sheet of iron having heated it, and having cut off the emblem of his sex should leave the world for a life in the woods, with eyes always turned upwards. By casting off one's body, one becomes cleansed of all his evil acts. Women, by leading a regulated life for one year, become cleansed of all their sins. The person who observes a very rigid vow, or gives away the whole of his wealth, or perishes in a battle fought for the sake of his preceptor, becomes cleansed of all his sins.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भास, हंस, गरुड, चक्रवाक, बकपक्षि, कागॆ, मदु, हद्दु, गिडुग, गूबॆ, मांसवन्नु तिन्नुव ऎल्ल पक्षिगळु, नाल्कु कालिन कोरॆहल्लुगळिरुव हिंसमृगगळु, ऎरडू कडॆ हल्लिरुव प्राणिगळु, नाल्कु कोरॆदाडॆगळिरुव प्राणिगळु इवॆल्लवू ब्राह्मणरिगॆ अभक्ष्यवादवुगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -656,6 +741,11 @@ If a person, after having drunk alcoholic liquor, becomes humble and makes a gif
 One who uses falsehood before one's preceptor or acts in opposition to him, becomes cleansed of that sin by doing something agreeable to one's preceptor.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरि, कुदुरॆ, कत्तॆ, ऒंटॆ, मत्तु जननवागि हत्तु दिनगळ ऒळगिन मनुष्य स्त्रीय, जिंकॆय मत्तु हसुगळ हालन्नु ब्राह्मणनु कुडियबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एडकाश्वखरोष्ट्रीणां सूतिकानां गवामपि ।  
@@ -686,6 +776,11 @@ One who uses falsehood before one's preceptor or acts in opposition to him, beco
 One who has fallen off from the vow (of Brahmacharya), may become cleansed of that sin by wearing the hide of a cow for six months and observing the penances laid down in the case of the slaughter of a Brahmana.
 
 One who has been guilty of adultery, or of theft, may become cleansed by observing rigid vows for a year. When one steals another's property, one should, by every means in his power, return to that other property of the value of what has been stolen. One may then be cleansed of the sin (of theft). The younger brother who has married before the marriage of the elder brother, as also the elder brother whose Younger brother has married before him, becomes cleansed by observing a rigid vow, with collected soul, for twelve nights. The younger brother, however, should wed again for rescuing his deceased ancestors. Upon such second wedding, the first wife becomes cleansed and her husband himself would not incur sin by taking her.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रेतान्न65 - सूतिकान्न66 गळु ब्राह्मणनिगॆ निषिद्ध. हागॆये करुहाकिद हसुविन हालन्नु मॊदल हत्तुदिनगळु कुडियबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -776,6 +871,11 @@ For a person at the kingly order it has been laid down that he should acquire an
 The heaviness or lightness of sins (for purposes of expiation) of each of the four orders, should be determined upon this principle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बडगि, चम्मार, व्यभिचारिणी, अगस, वैद्य मत्तु ग्रामरक्षकर अन्नवन्नू तिन्नबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीक्षितस्य कदर्यस्य क्रतुविक्रयिकस्य च।  
@@ -813,6 +913,11 @@ The heaviness or lightness of sins (for purposes of expiation) of each of the fo
 Having slain a bird or an animal, or cut down living trees, a person should publish his sin and fast for three nights. By having intercourse with one with whom intercourse is prohibited, the expiation for one is wandering in wet clothes and sleeping on a bed of ashes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समाज-ग्रामगळिंद बहिष्कृतनादवन, नर्तकियर जीवनवन्नु नडॆसुववर, तम्मन विवाहवाद नंतर विवाहवादवन, वंदि-मागदर मत्तु जूजिनल्लि आसक्तनागिरुववन अन्नवन्नू तिन्नबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गणग्रामाभिशस्तानां रङ्गस्त्रीजीविनां तथा ॥ ३० ॥  
@@ -844,6 +949,11 @@ Having slain a bird or an animal, or cut down living trees, a person should publ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎडगैयिंद बडिसिद अन्न, ऊटक्कॆ कुळितुकॊळ्ळुवुदक्कॆ मॊदले बडिसिद अन्न, ऒंदु रात्रियन्नु कळॆदिरुव अन्न, मद्यद समीपदल्लिरुव अन्न, इन्नॊब्बरिगॆ बडिसि उळिद अन्न, ऎल्लरू तिंदु उळिद अन्न इवुगळन्नू तिन्नबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वामहस्ताहृतं चान्नं भक्तं पर्युषितं च यत् ॥ ३१ ॥  
@@ -869,6 +979,11 @@ Having slain a bird or an animal, or cut down living trees, a person should publ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिट्टु, कब्बिनरस, तरकारि, हालु इवुगळन्नु विकृतगॊळिसि तयारिसिद आहार, तयारिसि बहळ समयवाद तंबिट्टु, हुरिदहिट्टु मत्तु कलसिद अन्न इवुगळन्नू तिन्नबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -900,6 +1015,11 @@ Having slain a bird or an animal, or cut down living trees, a person should publ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवताप्रीत्यर्थवागि माडदे इद्द पायस, तिलान्न, मांस, होळिगॆ इवुगळन्नु गृहस्थ ब्राह्मणनु तिन्नबारदु मत्तु कुडियबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -937,6 +1057,11 @@ Having slain a bird or an animal, or cut down living trees, a person should publ
 These, O king, are the expiations for sinful acts, according to precedent and reason and scriptures and the ordinances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु, ऋषिगळु, पितृगळु, मनुष्य-मुनिगळु मत्तु मनॆय देवतॆगळन्नु पूजिसिद नंतरवे गृहस्थनादवनु ऊट माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवानृषीन् मनुष्यांश्च पितॄन् गृह्याश्च देवताः ॥ ३४ ॥  
@@ -967,6 +1092,11 @@ These, O king, are the expiations for sinful acts, according to precedent and re
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परिव्राजक भिक्षुवंतॆ पत्नी-पुत्ररॊडनॆ तन्न मनॆयल्लिये वासिसिरुव गृहस्थनु धर्मफलगळन्नु पडॆयुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1001,6 +1131,13 @@ These, O king, are the expiations for sinful acts, according to precedent and re
 <details><summary>Ganguli</summary>
 
 A Brahmana may be cleansed of all sins by reciting the Gayatri in a sacred place, all the while living upon frugal fare, casting off malice, abandoning wrath and hate, unmoved by praise and blame, and abstaining from speech. He should during the day-time be under shelter of the sky and should lie down at night even at such a place.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धार्मिकनागिरुववनु यशस्सिगागली, भयदिंदागली, नृत्यगीतॆगळल्लि मत्तु हास्यवृत्तिगळल्लि तॊडगिरुववरिगॆ दानमाडबारदु.
+
+ब्रह्मवादिनियाद ब्राह्मणनन्नु बिट्टु मत्तनागिरुववनिगू, हुच्चनिगू, कळ्ळनिगू, परनिंदॆयन्नु माडुववनिगू, मूकनिगू, मुखदल्लि वर्चस्सिल्लदिरुववनिगू, अंगविकलनिगू, गुळ्ळनिगू, दुष्टनिगू, दुष्कुलदल्लि हुट्टिदवनिगू, व्रतगळन्नु आचरिसदे सुसंकृतनागदे इरुववनिगू, वेददिंद विहीननादवनिगू दाननीडबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1049,6 +1186,11 @@ A Brahmana may be cleansed of all sins by reciting the Gayatri in a sacred place
 Thrice during the day, and thrice during the night, he should also plunge with his clothes into a stream or lake for performing his ablutions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रद्धॆयिल्लदे शास्त्रविहितवागि अनर्हनिगॆ कॊट्ट दानवु दानकॊडुववनिगू मत्तु दानवन्नु स्वीकरिसिदवनिगू अनर्थगळन्नुंटुमाडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असम्यक् चैव यद् दत्तमसम्यक् च प्रतिग्रहः।  
@@ -1083,6 +1225,11 @@ Observant of rigid vows, he should abstain from speech with women, Sudras, and f
 A person obtains in the other world the fruits, good or bad, of his acts here which are all witnessed by the elements. Be it virtue or be it vice, according to the true measure that one acquires of either, one enjoys or suffers the consequences (even here). By knowledge, by penances, and by righteous acts, therefore, one enhances his weal (even here). One, therefore may similarly enhance his misery by committing unrighteous acts. One should, therefore, always achieve acts that are righteous and abstain altogether from those that are unrighteous. I have now indicated what the expiations are of the sins that have been mentioned. There is expiation for every sin except those that are called Mahapatakas (highly heinous sins).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कग्गली मरद तुंडन्नो अथवा कल्लुगुंडन्नो आश्रयिसि समुद्रवन्नु दाटलु होदवनंतॆ दानकॊट्टवनू दानवन्नु परिग्रहिसिदवनू अधर्मदल्लि मुळुगिहोगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा खदिरमालम्ब्य शिलां वाप्यर्णवं तरन्।  
@@ -1102,6 +1249,11 @@ A person obtains in the other world the fruits, good or bad, of his acts here wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हसियाद कट्टिगॆयन्नु हाकिद अग्नियु हेगॆ चॆन्नागि उरियुवुदिल्लवो हागॆ तपस्सु-स्वाध्याय मत्तु चारित्रहीननागिरववनु दानवन्नु स्वीकरिसिदरॆ अंथवनु शोभिसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1134,6 +1286,11 @@ A person obtains in the other world the fruits, good or bad, of his acts here wh
 As regards sins in respect of unclean food and the like, and improper speeches, etc., they are of two classes, viz., those committed consciously and those that are committed unconsciously.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आश्रयस्थानदोषगळिंद शुद्धवाद नीरन्नु कपालदल्लिट्टरॆ अथवा हालन्नु नायिय चर्मद चीलदल्लिट्टरॆ हेगो हागॆ आचारहीननादवनल्लिरुव वेदगळू दूषितगॊळ्ळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कपाले यद्वदापः स्युः श्वदृतौ च यथा पयः।  
@@ -1162,6 +1319,11 @@ As regards sins in respect of unclean food and the like, and improper speeches, 
 <details><summary>Ganguli</summary>
 
 All sins that are committed consciously are grave, while those that are committed unconsciously are trivial or light. There is expiation for both.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निर्मंत्रनागिद्दरू, व्रतादिगळन्नु नडॆसदे इद्दरू, शास्त्रज्ञानगळन्नु हॊंदिल्लदिद्दरू, अनसूयकनाद दीन नरनिगॆ अनुक्रोशदिंद दानवन्नु कॊडबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1194,6 +1356,11 @@ All sins that are committed consciously are grave, while those that are committe
 Indeed sin is capable of being washed away by (observance of) the ordinances spoken of. Those ordinances, however, have been laid down only for believers (in God) and those that have faith. They are not for atheists or those that have no faith, or those in whom pride and malice predominate.
 
 A person, O tiger among men, that is desirous of weal both here and hereafter, should, O foremost of virtuous men, have recourse to righteous behaviour, to (the counsels of) men that are righteous, and to the duties that have been ordained for him. Therefore, for the reasons already advanced (by me), thou, O king, shalt be cleansed of all thy sins for thou hast slain thy foes in the discharge of thy duties as a king and for the protection of thy life-breath and thy inheritance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इतररिगॆ यावागलू केडन्ने बयसुववनिगॆ, अवनु दरिद्रने आगिद्दरू, दीनने आगिद्दरू, अनुकंपदिंद दानमाडबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1232,6 +1399,11 @@ A person, O tiger among men, that is desirous of weal both here and hereafter, s
 Or, if not withstanding this, thou still regardest thyself to be sinful, perform expiation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मवर्जित ब्राह्मणनिगॆ कॊट्ट दानवु अपात्रनिगॆ दानमाडिद दोषदिंद कूडिरुवुदरिंद निष्फलवागुत्तदॆ ऎन्नुवुदरल्लि विचार माडुवुदे बेकागिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निष्कारणं स्मृतं दत्तं ब्राह्मणे ब्रह्मवर्जिते।  
@@ -1257,6 +1429,11 @@ Or, if not withstanding this, thou still regardest thyself to be sinful, perform
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मरदिंद तयारिसिद आनॆ, चर्मदिंद तयारिसिद जिंकॆ मत्तु ब्रह्मज्ञानविहीन ब्राह्मण ई मूवरू केवल नामधारकगळे हॊरतु अवुगळल्लि निजवाद सत्त्ववु इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा दारुमयो हस्ती यथा चर्ममयो मृगः।  
@@ -1277,6 +1454,11 @@ Or, if not withstanding this, thou still regardest thyself to be sinful, perform
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+षंडनु स्त्रीयरल्लि, अथवा हसुवु इन्नॊंदु हसुविनल्लि हेगॆ फलवन्नु हॊंदलारदो मत्तु रॆक्कॆगळिल्लद पक्षियु हेगो हागॆ मंत्रगळिल्लद ब्राह्मणनू निष्प्रयोजकनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा षण्ढोऽफलः स्त्रीषु यथा गौर्गवि चाफला।  
@@ -1296,6 +1478,11 @@ Or, if not withstanding this, thou still regardest thyself to be sinful, perform
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धान्यगळिल्लद ग्राम मत्तु नीरिल्लद बावियंतॆ वेदगळिल्लद ब्राह्मणनिगॆ दानवन्नित्तरॆ अग्नियिल्लद बूदियल्लि होममाडिदष्टे प्रयोजनवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1333,6 +1520,11 @@ Or, if not withstanding this, thou still regardest thyself to be sinful, perform
 Do not cast away thy life in consequence of such grief that is not becoming a wise man.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदविद्याविहीन ब्राह्मणनु देवतॆगळिगॆ मत्तु पितृगळिगॆ नीडुव हव्य-कव्यगळन्नु नाशगॊळिसुत्तानॆ. अंथह मूर्खनु धनापहारी शत्रुवागि उत्तम लोकगळन्नु पडॆयलु अर्हनागुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवतानां पितॄणां च हव्यकव्यविनाशकः।  
@@ -1358,6 +1550,11 @@ Do not cast away thy life in consequence of such grief that is not becoming a wi
 "Vaisampayana continued, 'Thus addressed by the holy Rishi, king Yudhishthira the just, having reflected for a short while, said these words unto the sage.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! भरतर्षभ! महा अर्थयुक्तवाद ई ऎल्ल विषयगळन्नू यथावत्तागि संक्षिप्तवागि निनगॆ हेळिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते कथितं सर्वं यथावृत्तं युधिष्ठिर।  
@@ -1367,6 +1564,11 @@ Do not cast away thy life in consequence of such grief that is not becoming a wi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतभूषण युधिष्ठिर! यह सब वृत्तान्त तुम्हें यथावत् रूपसे थोड़ेमें बताया गया। यह महत्त्वपूर्ण प्रसंग सबको सुनना चाहिये॥५०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि व्यासवाक्य ऎन्नुव मूवत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

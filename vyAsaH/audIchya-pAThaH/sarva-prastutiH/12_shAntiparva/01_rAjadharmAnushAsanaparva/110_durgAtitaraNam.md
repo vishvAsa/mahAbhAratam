@@ -15,6 +15,11 @@ title_full = "110 सदाचार और ईश्वरभक्ति आ�
 
 सदाचार और ईश्वरभक्ति आदिको दुःखोंसे छूटनेका उपाय बताना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सदाचार मत्तु ईश्वरभक्तिय मूलक मनुष्यनु दुःखदिंद पारागुव विधानगळु (1-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +38,11 @@ title_full = "110 सदाचार और ईश्वरभक्ति आ�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Creatures are seen to be afflicted by diverse means and almost continually. Tell me, O grandsire, in what way can one overcome all those difficulties.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! जीविगळु अवरवरदे भावगळल्लि अल्लल्लि कष्टपडुत्तिरुत्तवॆ. याव उपायदिंद कष्टगळन्नु दाटबहुदु ऎन्नुवुदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +75,11 @@ _युधिष्ठिरने पूछा—_ पितामह! जग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “यथोक्तवाद आश्रमगळल्लि यथोक्तवागि संयतात्मरागि वर्तिसुव द्विजातियवरु कष्टगळिंद पारागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्रमेषु यथोक्तेषु यथोक्तं ये द्विजातयः।  
@@ -88,6 +103,15 @@ _भीष्मजीने कहा—_ ‘राजन् जो द्व�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Those members of the regenerate class that duly practise, with restrained souls, the duties that have been laid down in the scriptures for the several modes of life, succeed in overcoming all these difficulties. They that never practise deceit, they whose behaviour is restrained by salutary restrictions, and they that control all worldly desires, succeed in overcoming all difficulties.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दंबाचारदल्लि तॊडगदे नियमबद्ध वृत्तियल्लि तॊडगिरुववरु मत्तु विषयासक्तियन्नु निग्रहिसुववरु कष्टगळिंद पारागुत्तारॆ. [^bmr_12_111_111_1] [^bmr_12_111_111_2]
+
+[^bmr_12_111_111_1]: दंभान्नाचरंति (भारत दर्शन).
+
+[^bmr_12_111_111_2]: संयता (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -151,6 +175,13 @@ _भीष्मजीने कहा—_ ‘राजन् जो द्व�
 They that do not speak when, addressed in evil language, they that do not injure others when themselves injured, they that give but do not take, succeed in overcoming all difficulties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू अतिथिगळिगॆ उळियलु अनुकूलमाडिकॊडुव, नित्यवू असूयारहितरागिरुव मत्तु नित्यवू स्वाध्यायशीलरागिरुववरु कष्टगळिंद पारागुत्तारॆ. [^bmr_12_111_111_3]
+
+[^bmr_12_111_111_3]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: प्रत्याहुर्नोच्यमाना ये न हिंसंति च हिंसिताः। प्रयच्छंति न याचंते दुर्गाण्यतितरंति ते।। (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासयन्त्यतिथीन् नित्यं नित्यं ये चानसूयकाः।  
@@ -174,6 +205,11 @@ They that do not speak when, addressed in evil language, they that do not injure
 <details><summary>Ganguli</summary>
 
 They that always give hospitable shelter to guests, they that do not indulge in malice, they that are constantly engaged in the study of the Vedas, succeed in overcoming all difficulties.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मातापितृगळ सेवॆयल्लि निरतराद मत्तु हगलु निद्दॆयन्नु बिट्टिरुव धर्मकोविदरु कष्टगळिंद पारागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -202,6 +238,11 @@ They that always give hospitable shelter to guests, they that do not indulge in 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तम्म पत्नियरल्लि मात्र देहसंबंधवन्निट्टुकॊंडिरुव, न्यायवृत्तियल्लिये तॊडगिरुव मत्तु अग्निहोत्रपरराद संतरु कष्टगळिंद पारागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये वा पापं न कुर्वन्ति कर्मणा मनसा गिरा।  
@@ -225,6 +266,11 @@ They that always give hospitable shelter to guests, they that do not indulge in 
 <details><summary>Ganguli</summary>
 
 Those persons who, being conversant with duties, adopt that behaviour towards parents which they should, they that abstain from sleeping during the day, succeed in overcoming all difficulties. They that do not commit any kind of sin in thought, word, and deed, they that never injure any creature, succeed in overcoming all difficulties. Those kings that do not, under the influence of passion and covetousness, levy oppressive taxes, and those that protect their own dominions, succeed in overcoming all difficulties.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रजोगुण संपन्नराद, लोभदिंद प्रजॆगळ धनवन्नु अपहरिसद मत्तु राज्यवन्नु ऎल्ल कडॆगळिंद संरक्षिसुव राजरु कष्टगळिंद पारागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -277,6 +323,11 @@ They that go to their own wedded wives in season without seeking the companionsh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लागुव मरणसंबंधी भयवन्नु तॊरॆदु धर्मदिंद जयवन्नु बयसुव शूररु कष्टगळिंद पारागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहवेषु च ये शूरास्त्यक्त्वा मरणजं भयम्।  
@@ -302,6 +353,15 @@ They that go to their own wedded wives in season without seeking the companionsh
 They that are possessed of courage and that, casting away all fear of death, engage in battle, desirous of victory by fair means, succeed in overcoming all difficulties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्मगळिंदागली मनस्सिनल्लियागली अथवा मातिनल्लियागली पापगळन्नॆसगद मत्तु याव जीविगळन्नू दंडिसदवरु कष्टगळिंद पारागुत्तारॆ.
+
+प्राणत्यागद समयदल्लियू सत्यवन्ने हेळुव मत्तु ऎल्ल भूतगळिगू प्रमाणभूतरागिरुववरु कष्टगळिंद पारागुत्तारॆ.
+
+अनध्यायद दिनगळल्लि स्वाध्यायवन्नु माडदिरुव तपोनित्य उत्तम तपस्वी विप्ररु कष्टगळिंद पारागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये वदन्तीह सत्यानि प्राणत्यागेऽप्युपस्थिते।  
@@ -321,6 +381,11 @@ They that are possessed of courage and that, casting away all fear of death, eng
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तोरिसिकॊळ्ळलु मात्र कर्मगळन्नु माडदिरुव, सुमधुरवागि मातनाडुव, ऐश्वर्यवन्नु सत्कार्यगळिगागिये मीसलागिरुववरु कष्टगळिंद पारागुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -383,6 +448,11 @@ They that always speak truth in this world even when life is at stake, and that 
 Those Brahmanas that never study the Vedas at hours not intended for study, and that practise penances with devotion, succeed in overcoming all difficulties. Those Brahmanas that betake themselves to a life of celibacy and Brahmacharya, that perform penances, and that are cleansed by learning, Vedic knowledge, and proper vows, succeed in overcoming all difficulties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपस्सन्नु तपिसुव, कौमार्यदल्लि ब्रह्मचारिगळागिरुव, विद्यावेदगळन्नु पूरैसि स्नातकरागुववरु कष्टगळिंद पारागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये तपश्च तपस्यन्ति कौमारब्रह्मचारिणः।  
@@ -402,6 +472,11 @@ Those Brahmanas that never study the Vedas at hours not intended for study, and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रजो-तमोगुणगळु शांतवागिरुव मत्तु सत्यदल्लि स्थितरागिरुव महात्मरु कष्टगळिंद पारागुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -428,6 +503,11 @@ Those Brahmanas that never study the Vedas at hours not intended for study, and 
 They that have checked all the qualities that appertain to Passion and Darkness, that are possessed of high souls, and that practise the qualities that are called Good, succeed in overcoming all difficulties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारिंद यारिगू याव विधद भयवू आगुवुदिल्लवो, यारु यारिगू भयपडुवुदिल्लवो, यार दृष्टियल्लि ई सकलजगत्तु तन्न आत्मक्के समानवागिरुवुदो, जगत्तिन समस्तप्राणिगळ सुख-दुःखगळन्नू तम्मवॆंदे भाविसुवरो अंथवरु कष्टगळिंद पारागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येषां न कश्चित् त्रसति न त्रसन्ति हि कस्यचित्।  
@@ -447,6 +527,11 @@ They that have checked all the qualities that appertain to Passion and Darkness,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इतरर संपत्तन्नु नोडि परितपिसदिरुव, मत्तु ग्राम्य विषय भोगगळिंद निवृत्तरागिरुव संत पुरुषर्षभरु कष्टगळिंद पारागुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -479,6 +564,13 @@ They that have checked all the qualities that appertain to Passion and Darkness,
 They of whom no creature stands in fear and those that do not fear any creature themselves, they that look upon all creatures as their own selves, succeed in overcoming all difficulties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सकल देवतॆगळन्नू नमस्करिसुव, सर्वधर्मगळन्नू केळुव, श्रद्धासंपन्न इंद्रियनिग्रहिगळु कष्टगळिंद पारागुत्तारॆ. [^bmr_12_111_111_4]
+
+[^bmr_12_111_111_4]: शांताश्च (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वान् देवान् नमस्यन्ति सर्वधर्मांश्च शृण्वते।  
@@ -506,6 +598,11 @@ Those bulls among men that are good, that are never inspired with grief at the s
 They that bow to all the gods, that listen to the doctrines of all creeds, that have faith, and that are endued with tranquil souls, succeed in overcoming all difficulties. They that do not desire honour for themselves, that give honours unto others, that bow down unto those that deserve their worship, succeed in overcoming all difficulties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इतररिंद सम्मानवन्नु इच्छिसद, इतररन्नु परम गौरवदिंद काणुव, मत्तु गौरवान्वितरन्नु गौरविसुववरु कष्टगळिंद पारागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये न मानित्वमिच्छन्ति मानयन्ति च ये परान्।  
@@ -531,6 +628,11 @@ They that bow to all the gods, that listen to the doctrines of all creeds, that 
 They that perform Sraddhas on the proper lunar days, with pure minds, from desire of offspring, succeed in overcoming all difficulties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशुद्ध मनस्सिनिंद तिथि-तिथिगळल्लि श्राद्धगळन्नु माडुव प्रजार्थिगळु कष्टगळिंद पारागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये च श्राद्धानि कुर्वन्ति तिथ्यां तिथ्यां प्रजार्थिनः।  
@@ -550,6 +652,13 @@ They that perform Sraddhas on the proper lunar days, with pure minds, from desir
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तम्म क्रोधवन्नु नियंत्रिसिकॊळ्ळुव, कोपिष्टरादवन्नु समाधानगॊळिसुव, सेवकर मेलॆ कोपगॊळ्ळदवरु कष्टगळिंद पारागुत्तारॆ. [^bmr_12_111_111_5]
+
+[^bmr_12_111_111_5]: भूतेभ्यो (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -576,6 +685,11 @@ They that perform Sraddhas on the proper lunar days, with pure minds, from desir
 They that restrain their own wrath and pacify the wrath of others, and that never get angry with any creature, succeed in overcoming all difficulties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जन्मप्रभृति मधु-मांस-मद्यगळन्नु वर्जिसुव मानवरु कष्टगळिंद पारागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मधु मांसं च ये नित्यं वर्जयन्तीह मानवाः।  
@@ -599,6 +713,11 @@ They that restrain their own wrath and pacify the wrath of others, and that neve
 <details><summary>Ganguli</summary>
 
 They that abstain, from their birth, from honey and meat and intoxicating drinks, succeed in overcoming all difficulties. They that eat for only supporting life, that seek the companionship of women for the sake only of offspring and that open their lips for only speaking what is true, succeed in overcoming all difficulties.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जीवनयात्रॆगोस्कर मात्र भोजनवन्नु माडुव, संतानार्थक्कागिये स्त्रीसमागमवन्नु माडुव, सत्यवचनार्थक्कागिये मातनाडुववरु कष्टगळिंद पारागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -631,6 +750,11 @@ They that abstain, from their birth, from honey and meat and intoxicating drinks
 They that worship with devotion the god Narayana, that Supreme Lord of all creatures, that origin and destruction of the universe, succeed in overcoming all difficulties. This Krishna here, of eyes red as the lotus, clad in yellow robes, endued with mighty arms,--this Krishna who is our well-wisher, brother, friend, and relative,--is Narayana of unfading glory.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळिगू ईश्वरनाद जगत्तिन सृष्टि-पलयगळिगॆ कारणनाद नारायणन भक्तरु कष्टगळिंद पारागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईश्वरं सर्वभूतानां जगतः प्रभवाप्ययम्।  
@@ -656,6 +780,11 @@ They that worship with devotion the god Narayana, that Supreme Lord of all creat
 He covers all the worlds like a leathern case, at his own pleasure. He is the puissant Lord, of inconceivable soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवने निन्न सुहृद्भ्रातनू मित्रनू संबंधियू आद ई रक्तपद्माक्ष पीतवासस महाभुज अच्युत.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य एष पद्‌मरक्ताक्षः पीतवासा महाभुजः।  
@@ -679,6 +808,11 @@ He covers all the worlds like a leathern case, at his own pleasure. He is the pu
 <details><summary>Ganguli</summary>
 
 He is Govinda, the foremost of all beings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई प्रभु अचिंत्यात्मा पुरुषोत्तम गोविंदनु इच्छिसिदरॆ सकल लोकगळन्नू चर्मदंतॆ हॊदॆदुकॊळ्ळबल्लनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -712,6 +846,11 @@ He is Govinda, the foremost of all beings.
 This Krishna who is ever engaged in doing what is agreeable and beneficial to Jishnu, as also to thee, O king, is that foremost of all beings, that irresistible one, that abode of eternal felicity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई पुरुषोत्तमनु निन्न मत्तु जिष्णुविन प्रियहितदल्लिये निरतनागिरुवनु. इवनु दुर्धर्ष, वैकुंठ मत्तु पुरुषोत्तम.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थितः प्रियहिते जिष्णोः स एष पुरुषोत्तमः।  
@@ -740,6 +879,11 @@ This Krishna who is ever engaged in doing what is agreeable and beneficial to Ji
 <details><summary>Ganguli</summary>
 
 They that with devotion seek the refuge of this Narayana, called also Hari, succeed in overcoming all difficulties.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भक्तियिंद हरि नारायणनन्नु आश्रयिसुववरु कष्टगळिंद पारागुत्तारॆ. अदरल्लि विचारिसबेकागिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -834,6 +978,13 @@ They that read these verses about the overcoming of difficulties, that recite th
 I have now, O sinless one, told thee all those acts by which men may overcome all difficulties both here and hereafter.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई दुर्गातितरणवन्नु याव विप्ररु ओदुत्तारो, केळुत्तारो मत्तु ओदिसुत्तारो अवरु कष्टगळिंद पारागुत्तारॆ. [^bmr_12_111_111_6]
+
+[^bmr_12_111_111_6]: दक्षिणात्य पाठदल्लि इदक्कॆ मॊदलु ई मूरु अधिक श्लोकगळिवॆ: अस्मिन्नर्पितकर्माणः सर्वभावेन भारत। कृष्णे कमलपत्राक्षे दुर्गाण्यतितरंति ते।। ब्रह्माणं लोककर्तारं ये नमस्यति सत्पतिम्।   यष्टव्यं क्रतुभिर्देवं दुर्गाण्यतितरंति ते।। यं विष्णुरिंद्रः शंभुश्च ब्रह्मा लोकपितामहः। स्तुवंति विविधैः स्तोत्रैर्देवदेवं महेश्वरम्। तमर्चयंति ये शश्वद्दुर्गाण्यतितरंति ते।। (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्गातितरणं ये च पठन्ति श्रावयन्ति च।  
@@ -854,6 +1005,11 @@ I have now, O sinless one, told thee all those acts by which men may overcome al
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! हीगॆ नानु कष्टगळिंद पारागलु माडबेकाद कर्तव्यगळ कुरितु संक्षिप्तवागि हेळिद्देनॆ. इदरिंद मानवरु इह-परगळॆरडरल्लियू कष्टगळिंद पारागुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति कृत्यसमुद्देशः कीर्तितस्ते मयानघ।  
@@ -863,6 +1019,11 @@ I have now, O sinless one, told thee all those acts by which men may overcome al
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 निष्पाप युधिष्ठिर! इस प्रकार मैंने यहाँ संक्षेपसे उस कर्तव्यका प्रतिपादन किया है, जिसका पालन करनेसे मनुष्य इहलोक और परलोकमें समस्त दुःखोंसे छुटकारा पा जाते हैं॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि शांति पर्वदल्लि राजधर्म पर्वदल्लि दुर्गातितरण ऎन्नुव नूराहन्नॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

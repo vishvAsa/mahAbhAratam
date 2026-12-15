@@ -14,6 +14,11 @@ title_full = "012 कृतघ्नकी गति और प्रायश�
 
 कृतघ्नकी गति और प्रायश्चित्तका वर्णन तथा स्त्री-पुरुषके संयोगमें स्त्रीको ही अधिक सुख होनेके सम्बन्धमें भंगास्वनका उपाख्यान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+स्त्री-पुरुषर संभोगदल्लि यार सुखवु अधिकवागिरुत्तदॆ? ऎंब युधिष्ठिरन प्रश्नॆगॆ भीष्मनु भंगाश्वन कथॆयन्नु हेळि, इदरल्लि स्त्रीय सुखवे हॆच्चिनदॆंदु तिळिसुवुदु (1-49).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -548,6 +553,11 @@ His sons and spouses and servants, and his subjects of the city and the province
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यधिष्ठिरनु हेळिदनु: “राजन्! स्त्री-पुरुषर संभोगदल्लि यार सुखवु अधिकवागिरुत्तदॆ? नन्न ई संशयद कुरितु यथावत्तागि हेळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रीपुंसयोः सम्प्रयोगे स्पर्शः कस्याधिको भवेत्।  
@@ -583,6 +593,11 @@ _युधिष्ठिरने पूछा—_ राजन्! स्त�
 Then that royal sage, that foremost of eloquent men, addressing them all, said,--I had gone out on a hunting expedition, accompanied by a large force. Losing all knowledge of the points of the compass, I entered a thick and terrible forest, impelled by the fates.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हिंदॆ भंगाश्वनॊंदिगॆ शक्रन वैरवु हेगुंटायितॆन्नुव पुरातन इतिहासवन्नु  ई विषयदल्लि उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -602,6 +617,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ भंगाश्वनॆंब हॆसरिन अति धार्मिक राजनिद्दनु. नरव्याघ्र! अपुत्रनागिद्द अवनु पुत्रनिगागि यज्ञवन्नु कैगॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -628,6 +648,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 In that terrible forest, I became afflicted with thirst and lost my senses. I then beheld a beautiful lake abounding with fowl of every description. Plunging into that stream for performing my ablutions, I was transformed into a woman!--Summoning then his spouses and counsellors, and all his sons by their names, that best of monarchs transformed into a woman said unto them these words:--Do ye enjoy this kingdom in happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महाबल राजर्षियु मनुष्यर प्रायश्चित्तक्कू पुत्रनन्नु बयसुववरिगू हेळिरुव, आदरॆ इंद्रनिगॆ विरुद्धवाद, अग्निष्टु ऎंब हॆसरिन यागवन्नु माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निष्टुतं स राजर्षिरिन्द्रद्विष्टं महाबलः।  
@@ -652,6 +677,11 @@ In that terrible forest, I became afflicted with thirst and lost my senses. I th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ यज्ञद कुरितु तिळिद महाभाग सुरेश्वर इंद्रनु आ नियतात्म राजर्षियल्लि न्यूनतॆगळन्नु हुडुकतॊडगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -683,6 +713,11 @@ In that terrible forest, I became afflicted with thirst and lost my senses. I th
 As regards myself, I shall repair to the woods, ye sons.--Having said so unto his children, the monarch proceeded to the forest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवु समयद नंतर नृपनु बेटॆगागि तिरुगाडुत्तिद्दाग इदे समयवॆंदु तिळिद शक्रनु नृपनन्नु विमोहगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैवास्यान्तरं राजन् स ददर्श महात्मनः।  
@@ -710,6 +745,11 @@ As regards myself, I shall repair to the woods, ye sons.--Having said so unto hi
 Arrived there, she came upon an asylum inhabited by an ascetic. By that ascetic the transformed monarch gave birth to a century of sons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनिंद मोहितनागि भ्रांतिगॊळगाद राजर्षियु ऒब्बने कुदुरॆय मेलॆ कुळितु याव दिक्किनल्लि होगुत्तिद्दानॆंदु तिळियदे अलॆदाडतॊडगिदनु. आग अवनु हसिवु-बायारिकॆगळिंद बळलिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदमन्तरमित्येव शक्रो नृपममोहयत् ।  
@@ -731,6 +771,11 @@ Arrived there, she came upon an asylum inhabited by an ascetic. By that ascetic 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लिंदल्लिगॆ ओडाडुत्ता श्रम-बायरिकॆगळिंद बळलिद नृपनु शुद्ध नीरिनिंद तुंबिद्द सुंदर सरोवरवॊंदन्नु कंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -755,6 +800,11 @@ Arrived there, she came upon an asylum inhabited by an ascetic. By that ascetic 
 <details><summary>Ganguli</summary>
 
 Taking all those children of hers, she repaired to where her former children were, and addressing the latter, said,--Ye are the children of my loins while I was a man.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! आ नृपोत्तमनु कुदुरॆय मैतॊळॆदु नीरु कुडिसि कुदुरॆयन्नु ऒंदु मरक्कॆ कट्टि, तानू आ कॊळदल्लि मुळुगि स्नानमाडिदनु. कूडले आ राजनु स्त्रीयादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -783,6 +833,11 @@ Taking all those children of hers, she repaired to where her former children wer
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तानु स्त्रीयादुदन्नु नोडि नाचिकॊंड आ सर्वात्मा नृपसत्तमनु चिंतानुगतनादनु. अवन इंद्रिय-चेतनगळु व्याकुलगॊंडवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मानं स्त्रीकृतं दृष्ट्वा व्रीडितो नृपसत्तमः।  
@@ -805,6 +860,13 @@ Taking all those children of hers, she repaired to where her former children wer
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“कुदुरॆयन्नु हेगॆ एरबल्लॆ? पुरक्कॆ हेगॆ होगबल्लॆ? अग्निष्टुवॆंब यागदिंद ननगॆ नूरु औरस पुत्ररागिद्दारॆ.
+
+होगि आ महाबलरिगॆ नानु एनॆंदु हेळलि? पत्नि, नन्नवरु मत्तु पौर-जानपददवरिगॆ एनु हेळलि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरोहिष्ये कथं त्वश्वं कथं यास्यामि वै पुरम्।  
@@ -826,6 +888,11 @@ Taking all those children of hers, she repaired to where her former children wer
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मतत्वार्थदर्शि ऋषिगळु मृदुत्व, कृशत्व मत्तु चंचलतॆगळु स्त्रीयर गुणगळॆंदू व्यायाम, कर्कशत्व मत्तु वीर्यगळु पुरुषन गुणगळॆंदू हेळिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -851,6 +918,11 @@ Taking all those children of hers, she repaired to where her former children wer
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदो कारणदिंद पुरुषत्ववु नष्टवागि ननगॆ स्त्रीत्ववु प्राप्तवागिदॆ. स्त्रीयागिरुव नानु हेगॆ ई कुदुरॆयन्नु पुनः एरबल्लॆनु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -878,6 +950,11 @@ Taking all those children of hers, she repaired to where her former children wer
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! नृपसत्तम! स्त्रीयागिद्द आ नराधिपनु महाखेददिंद पुनः कुदुरॆयन्नेरि तन्न पुरक्कॆ आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रीभावात् पुनरश्वं तं कथमारोढुमुत्सहे।  
@@ -904,6 +981,11 @@ Taking all those children of hers, she repaired to where her former children wer
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन पुत्ररु, पत्नियरु, सेवकरु मत्तु पौर-जानपद जनरु “इदेनायितु?” ऎंदु तिळियदे परम विस्मितरादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -937,6 +1019,11 @@ Taking all those children of hers, she repaired to where her former children wer
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयागिद्द आ मातनाडुववरल्लि श्रेष्ठ राजर्षियु हेळिदनु: “दृढ सेनॆयिंद सुत्तुवरॆयल्पट्ट नानु बेटॆगॆंदु हॊरटॆ. दैवमोहितनागि नानु घोर अरण्यवन्नु प्रवेशिसि भ्रांतनादॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोवाच स राजर्षिः स्त्रीभूतो वदतां वरः ॥ १८ ॥  
@@ -966,6 +1053,11 @@ Taking all those children of hers, she repaired to where her former children wer
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ घोर अरण्यदल्लि बायारिकॆयिंद पीडितनागि चेतनवन्ने कळॆदुकॊंडिद्द नानु पक्षिगळिंद तुंबिद्द सुंदर सरोवरवॊंदन्नु कंडॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अटव्यां च सुघोरायां तृष्णार्तो नष्टचेतनः।  
@@ -991,6 +1083,13 @@ Taking all those children of hers, she repaired to where her former children wer
 <details><summary>Ganguli</summary>
 
 These are my children brought forth by me in this state of transformation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदरल्लि मुळुगिदॊडनॆये नानु स्त्रीयादॆनु. इदु दैववॆंदे व्यक्तवागुत्तदॆ. इदरल्लि संशयविल्ल.” आग अवन पुत्ररु, पत्नियरु मत्तु जनरु अवन वरदियिंद अतृप्तरादवरंतॆ तोरिदरु.
+
+आग स्त्रीयागिद्द पार्थिवोत्तमनु “पुत्ररे! संतोषदिंद राज्यवन्नु भोगिसि. नानु वनक्कॆ तॆरळुत्तेनॆ!” ऎंदु पुत्ररिगॆ हेळिदनु. तन्न नूरु पुत्ररन्नु राज्यदल्लि अभिषेकिसि राजनु वनवन्नु सेरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1028,6 +1127,11 @@ These are my children brought forth by me in this state of transformation.
 Ye sons, do ye all enjoy my kingdom together, like brothers born of the same parents.--At this command of their parent, all the brothers, uniting together, began to enjoy the kingdom as their joint property.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! आ स्त्रीयु तपस्वियोर्वन आश्रमक्कॆ होगि अल्लिये इरतॊडगिदळु. तापसियिंद अवळु आ आश्रमदल्लियू नूरु पुत्ररन्नु पडॆदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा पुत्रशतं वनमेव जगाम ह।  
@@ -1058,6 +1162,11 @@ Ye sons, do ye all enjoy my kingdom together, like brothers born of the same par
 <details><summary>Ganguli</summary>
 
 Beholding those children of the king all jointly enjoying the kingdom as brothers born of the same parents, the chief of the celestials, filled with wrath, began to reflect--By transforming this royal sage into a woman I have, it seems, done him good instead of an injury.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळु आ मक्कळन्नु करॆदुकॊंडु होगि मॊदले तनगॆ हुट्टिद्द पुत्ररिगॆ हेळिदळु: “नानु पुरुषनागिद्दाग ननगॆ हुट्टिद मक्कळु नीवु. ई नूरु मक्कळु नानु स्त्रीयागिरुवाग हुट्टिरुववरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1092,6 +1201,13 @@ Beholding those children of the king all jointly enjoying the kingdom as brother
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मक्कळे! ऒंदागि भ्रातृभावदिंद राज्यवन्नु भोगिसि!” अनंतर आ सहोदररॆल्लरू ऒंदागि राज्यवन्नु भोगिसिदरु.
+
+भ्रातृभावदिंद उत्तमवाद राज्यवन्नु भोगिसुत्तिद्द अवरन्नु नोडि कोपदिंद आवेशगॊंड देवेंद्रनु “नानु ई राजर्षिगॆ उपकारवन्नॆसगिद्देनॆये विनः नानु माडिदुदरिंद इवनिगॆ अपकारवेनू आगलिल्लवल्ल!” ऎंदु चिंतिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहिता भ्रातरस्तेऽथ राज्यं बुभुजिरे तदा।  
@@ -1119,6 +1235,11 @@ Beholding those children of the king all jointly enjoying the kingdom as brother
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग शत्रक्रतु देवराजनु ब्राह्मणरूपदल्लि आ नगरक्कॆ होगि नृपात्मजरल्लि भेदवन्नुंटुमाडतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो ब्राह्मणरूपेण देवराजः शतक्रतुः।  
@@ -1142,6 +1263,11 @@ Beholding those children of the king all jointly enjoying the kingdom as brother
 <details><summary>Ganguli</summary>
 
 Saying this, the chief of the celestials viz., Indra of a hundred sacrifices, assuming the form of a Brahmana, repaired to the capital of the king and meeting all the children succeeded in disuniting the princes. He said unto them--Brothers never remain at peace even when they happen to be the children of the same father. The sons of the sage Kasyapa, viz., the deities and the Asuras, quarrelled with each other on account of the sovereignty of the three worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ऒंदे तंदॆय मक्कळादरू भ्रातृगळल्लि सौभ्रातृत्ववु इरुवुदिल्ल. कश्यपन मक्कळाद सुरासुररु राज्यद कारणक्कागि कलहमाडुत्तले इद्दारॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1177,6 +1303,11 @@ As regards ye princes, ye are the children of the royal sage Bhangaswana. These 
 This kingdom that is your paternal property is being enjoyed by these children of an ascetic. With these words, Indra succeeded in causing a breach between them, so that they were very soon engaged in battle and slew each other. Hearing this, king Bhangaswana, who was living as an ascetic woman, burnt with grief and poured forth her lamentations. The lord of the celestials viz. Indra, assuming the guise of a Brahmana, came to that spot where the ascetic lady was living and meeting her, said,--O thou that art possessed of a beautiful face, with what grief dost thou burn so that thou art pouring forth thy lamentations?--Beholding the Brahmana the lady told him in a piteous voice,--Two hundred sons of mine O regenerate one, have been slain by Time. I was formerly a king, O learned Brahmana and in that state had a hundred sons. These were begotten by me after my own form, O best of regenerate persons. On one occasion I went on a hunting expedition. Stupefied, I wandered amidst a thick forest. Beholding at last a lake, I plunged into it. Rising, O foremost of Brahmanas, I found that I had become a woman. Returning to my capital I installed my sons in the sovereignty of my dominions and then departed for the forest. Transformed into a woman, I bore a hundred sons to my husband who is a high souled ascetic. All of them were born in the ascetic's retreat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीवादरो भंगाश्वनन मक्कळु. इतररु तापसिय मक्कळु. सुररू मत्तु असुररू कश्यपनदे मक्कळु. निम्म तंदॆय राज्यवन्नु नीवु तापसिय मक्कळॊंदिगॆ भोगिसुत्तिद्दीरि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यूयं भङ्गास्वनापत्यास्तापसस्येतरे सुताः ।  
@@ -1196,6 +1327,11 @@ This kingdom that is your paternal property is being enjoyed by these children o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रनिंद हीगॆ भेदितराद अवरु युद्धदल्लि अन्योन्यरन्नु कॆळगुरुळिसिदरु. अतन्नु केळिद तापसियु संतप्तळागि रोदिसिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1222,6 +1358,11 @@ This kingdom that is your paternal property is being enjoyed by these children o
 I took them to the capital.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग ब्राह्मणन वेशदल्लिद्द इंद्रनु अवळ बळिसारि “वरानने! याव दुःखदिंद संतप्तळागि नीनु रोदिसुत्तिरुवॆ?” ऎंदु केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा तापसी चापि संतप्ता प्ररुरोद ह।  
@@ -1241,6 +1382,11 @@ I took them to the capital.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+करुणॆयिंदिद्द आ ब्राह्मणनन्नु नोडि स्त्रीयु हेळिदळु: “ब्रह्मन्! कालवु नन्न ई इन्नूरु मक्कळन्नु नाशमाडिबिट्टितु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1263,6 +1409,11 @@ I took them to the capital.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! नानु राजनागिद्दॆ. आग ननगॆ नूरु सुंदर विक्रांत मक्कळु जनिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1291,6 +1442,11 @@ I took them to the capital.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणोत्तम! ऒम्मॆ बेटॆगॆंदु होदाग नानु गहन वनदल्लि तिरुगाडुत्तिद्दाग सरोवरवॊंदरल्लि मुळुगलु स्त्रीयादॆनु. अनंतर पुत्ररन्नु राज्यदल्लि प्रतिष्ठापिसि वनक्कॆ तॆरळिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवगाढश्च सरसि स्त्रीभूतो ब्राह्मणोत्तम।  
@@ -1310,6 +1466,11 @@ I took them to the capital.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! स्त्रीयागिद्द ननगॆ महात्म तापसनिंद नूरु पुत्ररु जनिसिदरु. आश्रमदल्लि जनिसिद अवरन्नु नगरक्कॆ करॆदुकॊंडु होदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1335,6 +1496,11 @@ I took them to the capital.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विज! विप्रेंद्र! कालयोगदिंद अवरल्लि वैरत्ववुंटायितु. दैवदिंदुंटाद ई दुःखदल्लि मुळुगिहोगिद्देनॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1371,6 +1537,11 @@ Thus afflicted by Destiny, I am indulging in grief. Indra addressed him in these
 I wish to hear the reason of this difference in respect of thy affection.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुःखितळागिद्द अवळन्नु नोडि इंद्रनु कठोरवाद ई मातन्नाडिदनु: “भद्रे! हिंदॆ नीनु ननगॆ सहिसलसाध्य दुःखवन्नुंटु माडिद्दॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रस्तां दुःखितां दृष्ट्वा अब्रवीत् परुषं वचः।  
@@ -1394,6 +1565,11 @@ I wish to hear the reason of this difference in respect of thy affection.
 <details><summary>Ganguli</summary>
 
 It behoveth thee to tell me everything.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्मते! इंद्रनिगॆ विरुद्धवाद यज्ञवन्नु याजिसि नन्नन्नु अनादरिसिदॆ. दुर्बुद्धे! नानु इंद्र! निन्न मेलिन नन्न वैरवन्नु तीरिसिकॊंडॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1421,6 +1597,11 @@ It behoveth thee to tell me everything.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रनन्नु नोडि राजर्षियु अवन पादगळिगॆ शिरवन्निट्टु “त्रिदशश्रेष्ठ! प्रसीदनागु! पुत्रकामनागि आ क्रतुवन्नु माडिदॆनु. त्रिदशशार्दूल! आ यागमाडिदुदक्कॆ नन्नन्नु क्षमिसबेकु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1453,6 +1634,11 @@ It behoveth thee to tell me everything.'
 <details><summary>Ganguli</summary>
 
 "The lady said, 'The affection that is entertained by a woman is much greater than that which is entertained by a man.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कालिगॆ बिद्द अवन मेलॆ परितुष्टनाद इंद्रनु अवनिगॆ वरवन्नित्तनु: “राजन्! निन्न याव मक्कळु जीवितगॊळ्ळबेकॆन्नुवुदन्नु हेळु. स्त्रीयागिद्दाग निनगाद मक्कळो अथवा पुरुषनागिद्दाग आद मक्कळो?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1489,6 +1675,11 @@ It behoveth thee to tell me everything.'
 Hence, it is, O Sakra, that I wish those children to come back to life that were borne by me as a woman.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कैमुगिदु तलॆबागि तापसियु शक्रनिगॆ हेळिदळु: “वासव! स्त्रीयागिद्दाग हुट्टिद नन्न मक्कळु जीवितगॊळ्ळलि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तापसी तु ततः शक्रमुवाच प्रयताञ्जलिः।  
@@ -1514,6 +1705,13 @@ Hence, it is, O Sakra, that I wish those children to come back to life that were
 <details><summary>Ganguli</summary>
 
 "Bhishma continued, 'Thus addressed, Indra became highly pleased and said unto her, O lady that art so truthful, let all thy children come back into life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हृष्ट इंद्रनादरो विस्मितनागि आ स्त्रीयन्नु पुनः केळिदनु: “पुरुषनागि हुट्टिद आ निन्न मक्कळ मेलॆ निनगॆ हेगॆ द्वेषवुंटायितु?
+
+स्त्रीयागिद्दाग निनगॆ हुट्टिद मक्कळ मेलॆ अधिक स्नेहवु हेगायितु? इदर कारणवन्नु केळलु बयसुत्तेनॆ. अदन्नु हेळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1548,6 +1746,11 @@ Hence, it is, O Sakra, that I wish those children to come back to life that were
 Do thou take another boon, O foremost of kings, in fact, whatever boon thou likest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयु हेळिदळु: “पुरुषनिगिंतलू स्त्रीगॆ तन्न मक्कळ मेलॆ अधिक स्नेहविरुत्तदॆ. आदुदरिंद शक्र! नानु स्त्रीयागिद्दाग हुट्टिद मक्कळु बदुकिकॊळ्ळलि!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रियास्त्वभ्यधिकः स्नेहो न तथा पुरुषस्य वै।  
@@ -1578,6 +1781,11 @@ _स्त्रीने कहा—_ इन्द्र! स्त्री�
 O thou of excellent vows, do thou take from me whatever status thou choosest, that of woman or of man.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अवळु हीगॆ हेळलु प्रीतनाद इंद्रनु इंतॆंदनु: “सत्यवादिनि! निन्न ऎल्ल मक्कळू बदुकलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्ततस्त्विन्द्रः प्रीतो वाक्यमुवाच ह।  
@@ -1597,6 +1805,11 @@ _भीष्मजी कहते हैं—_ राजन्! तापस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! सुव्रत! वरवन्नु केळिको! पुरुषत्व अथवा स्त्रीत्व यावुदन्नु बयसुत्तीयॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1634,6 +1847,11 @@ _भीष्मजी कहते हैं—_ राजन्! तापस�
 "The lady said, 'I desire to remain a woman, O Sakra. In fact,--do not wish to be restored to the status of manhood, O Vasava.--Hearing this answer, Indra once more asked her, saying,--Why is it, O puissant one, that abandoning the status of manhood thou wishest that of womanhood? Questioned thus, that foremost of monarchs transformed into a woman answered, 'In acts of congress, the pleasure that women enjoy is always much greater than what is enjoyed by men. It is for this reason, O Sakra, that I desire to continue a woman; O foremost of the deities, truly do I say unto thee that I derive greater pleasure in my present status of womanhood.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयु हेळिदळु: “वासव! शक्र! नीनु प्रसन्ननादरॆ स्त्रीत्ववन्ने केळिकॊळ्ळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रीत्वमेव वृणे शक्र पुंस्त्वं नेच्छामि वासव।  
@@ -1653,6 +1871,11 @@ _स्त्रीने कहा—_ इन्द्र! मैं स्त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद देवेंद्रनु आ स्त्रीगॆ पुनः हेळिदनु: “विभो! पुरुषत्ववन्नु त्यजिसि स्त्रीत्ववन्नु एकॆ इच्छिसुवॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1686,6 +1909,11 @@ _स्त्रीने कहा—_ इन्द्र! मैं स्त�
 I am quite content with this status of womanhood that I now have.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद स्त्रीयागिद्द राजसत्तमनु उत्तरिसिदनु: “पुरुषसंयोगदिंद सदा स्त्रीगे अधिक संतोषवागुत्तदॆ. शक्र! ई कारणदिंदले नानु स्त्रीत्ववन्नु केळिकॊळ्ळुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रियाः पुरुषसंयोगे प्रीतिरभ्यधिका सदा।  
@@ -1716,6 +1944,11 @@ I am quite content with this status of womanhood that I now have.
 Do thou leave me now, O lord of heaven.--Hearing these words of hers, the lord of the celestials answered,--So be it,--and bidding her farewell, proceeded to heaven. Thus, O monarch, it is known that woman derives much greater pleasure than man under the circumstances thou hast asked.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवसत्तम! त्रिदशाधिप! स्त्रीयागिये नानु अधिकवागि रमिसिद्देनॆ. सत्यवन्नु हेळुत्तिद्देनॆ. स्त्रीभावदिंदले तुष्टनागिद्देनॆ. नीनिन्नु होगबहुदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रमिताभ्यधिकं स्त्रीत्वे सत्यं वै देवसत्तम।  
@@ -1736,6 +1969,11 @@ Do thou leave me now, O lord of heaven.--Hearing these words of hers, the lord o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवळ आ मातन्नु केळि “हागॆये आगलि!” ऎंदु हेळि इंद्रनु त्रिदिवक्कॆ तॆरळिदनु. महाराज! हीगॆ स्त्रीगे अधिक सुखवुंटागुत्तदॆ ऎंदु हेळुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमस्त्विति चोक्त्वा तामापृच्छ्य त्रिदिवं गतः।  
@@ -1745,6 +1983,11 @@ Do thou leave me now, O lord of heaven.--Hearing these words of hers, the lord o
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज! तब ‘एवमस्तु’ कहकर उस तापसीसे विदा ले इन्द्र स्वर्गलोकको चले गये। इस प्रकार स्त्रीको विषय-भोगमें पुरुषकी अपेक्षा अधिक सुख-प्राप्ति बतायी जाती है॥५४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि भंगस्वनोपाख्यान ऎन्नुव हन्नॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

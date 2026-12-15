@@ -14,6 +14,11 @@ title_full = "234 ब्राह्मणोंका कर्तव्य औ
 
 ब्राह्मणोंका कर्तव्य और उन्हें दान देनेकी महिमाका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्राह्मणर कर्तव्य मत्तु दानद महिमॆ (1-38).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "234 ब्राह्मणोंका कर्तव्य औ
 <details><summary>Ganguli</summary>
 
 "Vyasa said, 'Thou hadst asked me about the Creation of all beings; I have now narrated that to thee in full. Listen to me as I tell thee now what the duties are of a Brahmana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “भूतग्रामगळ कुरितु नानु हेळिदॆ. ईग नीनु केळिद ब्राह्मणन कर्तव्यगळ कुरितु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _व्यासजी कहते हैं—_ बेटा! तुमने 
 The rituals of all ceremonies for which sacrificial fees are enjoined, commencing with Jatakarma and ending with Samavartana, depend for their performance upon a preceptor competent in the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जातकर्मदिंद प्रारंभिसि समावर्तनदवरॆगिन कर्मगळन्नू दक्षिणॆगळन्नित्तु वेदपारंगत आचार्यदिंद नडॆसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातकर्मप्रभृत्यस्य कर्मणां दक्षिणावताम् ।  
@@ -84,6 +99,11 @@ The rituals of all ceremonies for which sacrificial fees are enjoined, commencin
 Having studied all the Vedas and having displayed a submissive behaviour towards his preceptor during his residence with him, and having paid the preceptor's fee, the youth should return home with a thorough knowledge of all sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुशुश्रूषणॆयल्लि निरतनागिद्दुकॊंडु अखिल वेदगळन्नू अध्ययन माडि, गुरुऋणदिंद मुक्तनागि यज्ञप्रक्रियॆगळन्नु तिळिदु समावर्तन संस्कारवन्नु पडॆयबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधीत्य वेदानखिलान् गुरुशुश्रूषणे रतः।  
@@ -107,6 +127,11 @@ Having studied all the Vedas and having displayed a submissive behaviour towards
 <details><summary>Ganguli</summary>
 
 Receiving the permission of his preceptor, he should adopt one of the four modes of life and live in it in due observance of its duties till he casts off his body.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आचार्यन अनुमतियन्नु पडॆदु नाल्कु आश्रमगळल्लि – पत्नियिंद मक्कळन्नु पडॆयुवुदु, पुनः ब्रह्मचर्यवन्नु पालिसुवुदु, वनदल्लिये गुरुविन बळियिरुवुदु अथवा पुनः यतिधर्मवन्नु पालिसुवुदु – यावुदादरू ऒंदन्नु शरीरवन्नु तॊरॆयुववरॆगॆ यथाविधियागि अनुष्ठानमाडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -159,6 +184,13 @@ He should either lead a life of domesticity with spouses and engaged in creating
 A life of domesticity is said to be the root of all the other modes of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गृहस्थाश्रमवे ऎल्ल नाल्कु आश्रमगळ मूल ऎन्नुत्तारॆ. अदरिंद परिपक्वनाद दांतनु सर्वत्र सिद्धियन्नु पडॆयुत्तानॆ. [^bmr_12_226_226_1]
+
+[^bmr_12_226_226_1]: गृहस्थस्त्वेष धर्माणां सर्वेषां मूलमुच्यते।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहस्थस्त्वेष धर्माणां सर्वेषां मूलमुच्यते।  
@@ -186,6 +218,13 @@ A self-restrained householder who has conquered all his attachments to worldly o
 He should settle in that place which he may ascertain to be the most sacred spot on earth, and he should strive in all matters that lead to fame, for attaining to a position of eminence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संतानदिंद, अध्ययनदिंद मत्तु यज्ञगळिंद गृहस्थनु मूरु दिव्य ऋणगळिंद मुक्तनागुत्तानॆ[^bmr_12_226_226_2]. ई कर्मगळिंद पूतनाद नंतर अवनु इतर आश्रमगळन्नु स्वीकरिसबहुदु.
+
+[^bmr_12_226_226_2]: संतानदिंद पितृऋण, स्वाध्यायदिंद ऋषिऋण मत्तु यज्ञगळिंद देवऋणगळ मुक्तियागुत्तदॆ. (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजावान् श्रोत्रियो यज्वा मुक्त एव ऋणैस्त्रिभिः।  
@@ -205,6 +244,11 @@ He should settle in that place which he may ascertain to be the most sacred spot
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पृथ्वियल्लि पुण्यतमवू उत्तमवू आगिरुवल्लि वासिसबेकु. अल्लि उत्तम यशस्सिनिंद आदर्शनागलु प्रयत्निसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +275,13 @@ He should settle in that place which he may ascertain to be the most sacred spot
 <details><summary>Ganguli</summary>
 
 The fame of Brahmanas increases through penances that are very austere, through mastery of the various branches of knowledge, through sacrifices, and through gifts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महा तपस्सिनिंद अथवा विद्यॆय पांडित्यदिंद, यज्ञदिंद अथवा दानदिंद विप्रन यशस्सु वर्धिसुत्तदॆ.
+
+ऎल्लियवरॆगॆ अवन कीर्तियु ई लोकदल्लि मॊळगुत्तिरुवुदो अल्लियवरॆगॆ अवनु पुण्यकृतर लोकगळन्नु भोगिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -263,6 +314,11 @@ The fame of Brahmanas increases through penances that are very austere, through 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अध्ययन माडबेकु. अध्ययन माडिसबेकु. यज्ञमाडबेकु. यज्ञमाडिसबेकु. ऎंदू वृथा दानवन्नु स्वीकरिसबारदु मत्तु वृथा दानवन्नु कॊडबारदु कूड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अध्यापयेदधीयीत याजयेत यजेत वा।  
@@ -286,6 +342,11 @@ The fame of Brahmanas increases through penances that are very austere, through 
 <details><summary>Ganguli</summary>
 
 Indeed, a person enjoys endless regions of the righteous (in the next world) as long as his deeds or the memory thereof lasts in this world. A Brahmana should teach, study, officiate at other people's sacrifices, and offer sacrifices himself. He should not give away in vain or accept other people's gifts in vain. Wealth, sufficient in quantity, that may come from one who is assisted in a sacrifice, from a pupil, or from kinsmen (by marriage) of a daughter, should be spent in the performance of sacrifice or in making gifts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यज्ञमाडिसुवाग, विद्याभ्यासमाडिसुवाग अथवा कन्यादान माडुवाग महा धनवु दॊरकिदरॆ अदन्नु यज्ञक्कॆ बळसबेकु. दानमाडबेकु. अंथह धनवन्नु ऎंदू तानॊब्बने भोगिसबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -319,6 +380,11 @@ Indeed, a person enjoys endless regions of the righteous (in the next world) as 
 Wealth coming from any of these sources should never be enjoyed by a Brahmana singly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देव-ऋषि-पितृगळु मत्तु गुरुगळिगोस्कर हागू वृद्धरु-आतुररन्नु पालिसलिक्कोस्कर गृहस्थ ब्राह्मणनिगॆ दानवन्नु स्वीकरिसुवुदर हॊरतागि बेरॆ पवित्र मार्गविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहमावसतो ह्यस्य नान्यत् तीर्थं प्रतिग्रहात्।  
@@ -346,6 +412,13 @@ Wealth coming from any of these sources should never be enjoyed by a Brahmana si
 For a Brahmana leading a life of domesticity there is no means save the acceptance of gifts for the sake of the deities, or Rishis, or Pitris, or preceptor or the aged, or the diseased, or the hungry. Unto those that are persecuted by unseen foes, or those that are striving to the best of their power to acquire knowledge, one should make gifts from one's own possessions, including even cooked food, more than one can fairly afford. Unto a deserving person there is nothing that cannot be given.
 
 They that are good and wise deserve to have even the prince of steeds, called Uchchaisravas, belonging to Indra himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒळगिंदॊळगे तपिसुत्तिरुववरिगॆ यथाशक्ति मत्तु शक्ति मीरियादरू दानवन्नित्तु पॊरॆयबेकु.
+
+अर्हरिगॆ कॊडबारदॆन्नुवुदु यावुदू इल्ल. सत्पात्ररिगॆ उच्चैःश्रववन्नू दानवागि कॊडबहुदॆंदु सत्पुरुषर अभिमतवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -383,6 +456,11 @@ They that are good and wise deserve to have even the prince of steeds, called Uc
 Of high vows (king) Satyasandha, having, with due humility, offered his own life-breaths for saving those of a Brahmana, ascended to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाव्रत सत्यसंधनु तन्न प्राणगळिंद ब्राह्मणनन्नु कापाडि दिवक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुनीय यथाकामं सत्यसंधो महाव्रतः।  
@@ -406,6 +484,11 @@ Of high vows (king) Satyasandha, having, with due humility, offered his own life
 <details><summary>Ganguli</summary>
 
 Sankriti's son Rantideva, having given only lukewarm water to the high-souled Vasishtha, ascended to heaven and received high honours there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संकृतिय मग रंतिदेवनु महात्म वसिष्ठनिगॆ शीतोष्ण जलवन्नु दानमाडि नाकपृष्ठदल्लि मॆरॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -433,6 +516,11 @@ Sankriti's son Rantideva, having given only lukewarm water to the high-souled Va
 Atri's royal son Indradamana, possessed of great intelligence, having given diverse kinds of wealth to a deserving person, acquired diverse regions of felicity in the next world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धीमान् महीपति अत्रिवंशज चंद्रदमनु अर्हनिगॆ विविध धनवन्नित्तु अक्षय लोकगळन्नु पडॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्रेयश्चेन्द्रदमनो ह्यर्हते विविधं धनम्।  
@@ -456,6 +544,11 @@ Atri's royal son Indradamana, possessed of great intelligence, having given dive
 <details><summary>Ganguli</summary>
 
 Usinara's son Sivi, having given away his own limbs and the dear son of loins for the sake of a Brahmana, ascended to heaven from this world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उशीनरन मग शिबियु ब्राह्मणनिगॆ तन्न शरीरवन्नू प्रियनाद तन्न औरसपुत्रनन्नू दानमाडि स्वर्गक्कॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -483,6 +576,11 @@ Usinara's son Sivi, having given away his own limbs and the dear son of loins fo
 Pratardana, the ruler of Kasi, having given away his very eyes to a Brahmana, obtained great fame both here and hereafter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+काशिपति प्रतर्दननु ब्राह्मणनिगॆ तन्न कण्णुगळन्नु दानमाडि इहदल्लि मत्तु परदल्लि अतुल कीर्तियन्नु पडॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतर्दनः काशिपतिः प्रदाय नयने स्वके।  
@@ -506,6 +604,11 @@ Pratardana, the ruler of Kasi, having given away his very eyes to a Brahmana, ob
 <details><summary>Ganguli</summary>
 
 King Devavridha, having given away a very beautiful and costly umbrella, with eight golden ribs, proceeded to heaven with all the people of his kingdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवावृधनु ऎंटु कड्डिगळिंद कूडिद सुवर्णमय बहुमूल्य छत्रियन्नु दानमाडि तन्न राष्ट्रदॊंदिगॆ दिववन्नु सेरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -539,6 +642,11 @@ King Devavridha, having given away a very beautiful and costly umbrella, with ei
 Sankriti of Atri's race, possessed of great energy, having given instruction to his disciples on the subject of Impersonal Brahma, proceeded to regions of great felicity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महातेजस्वी अत्रेय सांकृतियू कूड शिष्यरिगॆ निर्गुण ब्रह्मतत्त्ववन्नु उपदेशिसि उत्तम लोकगळन्नु हॊंदिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सांकृतिश्च तथाऽऽत्रेयः शिष्येभ्यो ब्रह्म निर्गुणम्।  
@@ -562,6 +670,11 @@ Sankriti of Atri's race, possessed of great energy, having given instruction to 
 <details><summary>Ganguli</summary>
 
 Amvarisha of great prowess, heaving given unto the Brahmanas eleven Arvudas of kine, proceeded to heaven with all the people of his kingdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रतापवंत अंबरीषनु ब्राह्मणरिगॆ हन्नॊंदु अर्बुद (नूराहत्तु कोटि) गोवुगळन्नु दानवन्नागित्तु राष्ट्रदॊडनॆ दिववन्नु सेरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -589,6 +702,11 @@ Amvarisha of great prowess, heaving given unto the Brahmanas eleven Arvudas of k
 Savitri, by giving away her ear-rings, and king Janamejaya, by giving away his own body, both proceeded to high regions of felicity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरिगागि सावित्रियु दिव्य कुंडलगळन्नु मत्तु जनमेजयनु शरीरवन्नु परित्यजिसि उत्तम लोकगळिगॆ होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सावित्री कुण्डले दिव्ये शरीरं जनमेजयः।  
@@ -612,6 +730,11 @@ Savitri, by giving away her ear-rings, and king Janamejaya, by giving away his o
 <details><summary>Ganguli</summary>
 
 Yuvanaswa, the son of Vrishadarbha, by giving away diverse kinds of gems, a fine mansion, and many beautiful women, ascended to heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृषदर्भिय मग युवनाश्वनु सर्वरत्नगळन्नू, प्रिय स्त्रीयरन्नू, रम्य भवनगळन्नू दानमाडि स्वर्गलोकदल्लि नॆलॆसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -645,6 +768,11 @@ Yuvanaswa, the son of Vrishadarbha, by giving away diverse kinds of gems, a fine
 Nimi, the ruler of the Videhas, gave away his kingdom, Jamadagni's son (Rama) gave away the whole earth; and Gaya gave away the earth with all her towns and cities, unto the Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विदेहराज निमियु राष्ट्रवन्नू, जामदग्नि रामनु वसुंधरॆयन्नू मत्तु गयनू कूड पट्टगळॊंदिगॆ इडी भूमियन्नु ब्राह्मणरिगॆ दानमाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निमी राष्ट्रं च वैदेहो जामदग्न्यो वसुन्धराम्।  
@@ -668,6 +796,11 @@ Nimi, the ruler of the Videhas, gave away his kingdom, Jamadagni's son (Rama) ga
 <details><summary>Ganguli</summary>
 
 Once when the clouds ceased to pour, Vasishtha, resembling Brahman himself, kept alive all creatures like Prajapati keeping them alive (by his energy and kindness).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पर्जन्यनु मळॆसुरिसदे इद्दाग वसिष्ठनु प्रजॆगळन्नु सृष्टिसुव प्रजापतियंतॆ सर्वभूतगळन्नू जीवदिंदिरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -695,6 +828,11 @@ Once when the clouds ceased to pour, Vasishtha, resembling Brahman himself, kept
 Karandhama's son Marutta of cleansed soul, by giving away his daughter to Angiras, speedily ascended to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+करंधमन पुत्र नृपति मरुत्तनादरो तन्न कन्यॆयन्नु अंगिरसनिगित्तु दिवक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 करन्धमस्य पुत्रस्तु कृतात्मा मरुतस्तथा।  
@@ -718,6 +856,11 @@ Karandhama's son Marutta of cleansed soul, by giving away his daughter to Angira
 <details><summary>Ganguli</summary>
 
 Brahmadatta, the ruler of the Panchalas, possessed of superior intelligence, by giving away two precious jewels called Nidhi and Sankha unto some of the foremost of the Brahmanas, obtained many regions of felicity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धिवंतरल्लि श्रेष्ठ पांचाल्य राजा ब्रह्मदत्तनु ब्राह्मणरिगॆ ऒंदु शंख (नूरु शतकोटि) निधियन्नु नीडि लोकगळन्नु पडॆदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -751,6 +894,11 @@ Brahmadatta, the ruler of the Panchalas, possessed of superior intelligence, by 
 King Mitrasaha, having given his own dear wife Madayanti unto the high-souled Vasishtha, ascended to heaven with that wife of his.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजा मित्रसहनू कूड महात्मा वसिष्ठनिगॆ प्रियॆ मदयंतियन्नु नीडि अवळॊंदिगॆ दिवक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा मित्रसहश्चापि वसिष्ठाय महात्मने।  
@@ -774,6 +922,11 @@ King Mitrasaha, having given his own dear wife Madayanti unto the high-souled Va
 <details><summary>Ganguli</summary>
 
 The royal sage Sahasrajit, possessed of great fame having cast off dear life itself for the sake of a Brahmana, ascended to regions of great felicity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महायशस्वी राजर्षि सहस्रजितुवु ब्राह्मणनिगागि इष्टवाद प्राणवन्नु परित्यजिसि अनुत्तम लोकगळिगॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -801,6 +954,11 @@ The royal sage Sahasrajit, possessed of great fame having cast off dear life its
 King Satadyumna, having given to Mudgala a mansion made of gold and full of every object of comfort and use, ascended to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीपति शतद्युम्ननु सर्वकामगळिंदलू संपूर्णवाद हिरण्मय भवनवन्नु मुद्गलनिगित्तु स्वर्गक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वकामैश्च सम्पूर्णं दत्त्वा वेश्म हिरण्मयम्।  
@@ -824,6 +982,11 @@ King Satadyumna, having given to Mudgala a mansion made of gold and full of ever
 <details><summary>Ganguli</summary>
 
 The king of the Salwas, known by the name of Dyutimat, possessed of great prowess, gave unto Richika his entire kingdom and ascended to heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्युतिमान् ऎंब प्रतापवान शाल्वराजनु ऋचीकनिगॆ राज्यवन्नित्तु अनुत्तम लोकगळिगॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -871,6 +1034,13 @@ The king of the Salwas, known by the name of Dyutimat, possessed of great prowes
 The Royal sage Madiraswa, by giving away his daughter of slender waist to Hiranyahasta, ascended to such regions as are held in esteem by the very gods. The royal sage Lomapada, of great prowess, by giving away his daughter Santa to Rishyasringa, obtained the fruition of all his wishes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजर्षि मदिराश्वनु तन्न सुमध्यमॆ कन्यॆयन्नु हिरण्यहस्तनिगॆ दानमाडि देवतॆगळू सम्मानिसुव पुण्यलोकगळन्नु पडॆदुकॊंडनु.
+
+राजर्षि प्रभु लोमपादनु तन्न मगळु शांतॆयन्नु ऋष्यशृंगनिगॆ दानमाडि सर्मकामनॆगळन्नु पडॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मदिराश्वश्च राजर्षिर्दत्त्वा कन्यां सुमध्यमाम्।  
@@ -896,6 +1066,11 @@ The Royal sage Madiraswa, by giving away his daughter of slender waist to Hirany
 King Prasenajit, of great energy, by giving away a hundred thousand kine with calves, ascended to excellent regions of felicity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महातेजस्वी राजा प्रसेनजितुवु करुगळ सहित ऒंदु लक्ष गोवुगळन्नु दानमाडि अनुत्तम लोकगळिगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दत्त्वा शतसहस्रं तु गवां राजा प्रसेनजित्।  
@@ -915,6 +1090,11 @@ King Prasenajit, of great energy, by giving away a hundred thousand kine with ca
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवरु मत्तु इन्नू अनेक शिष्टात्म जितेंद्रिय महात्मरु दान मत्तु तपस्सुगळिंद स्वर्गक्कॆ होगिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -941,6 +1121,11 @@ King Prasenajit, of great energy, by giving away a hundred thousand kine with ca
 These and many others, possessed of great and well-ordered souls and having their senses under control, ascended, by means Of gifts and penances, to heaven. Their fame will last as long as the earth herself will last. All of them have, by gifts, sacrifices and procreation of issue, proceeded to heaven.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लियवरॆगॆ ई भूमियिरुत्तदॆयो अल्लियवरॆगू अवर कीर्तियु प्रतिष्ठितवागिरुत्तदॆ. इवरॆल्लरू दान, यज्ञ, मत्तु संतानगळिंदले स्वर्गवन्नु पडॆदुकॊंडिद्दारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां प्रतिष्ठिता कीर्तिर्यावत् स्थास्यति मेदिनी।  
@@ -950,6 +1135,11 @@ These and many others, possessed of great and well-ordered souls and having thei
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जबतक यह पृथ्वी रहेगी, तबतक उनकी कीर्ति संसारमें स्थिर रहेगी। उन सबने दान, यज्ञ और प्रजा-सृष्टिके द्वारा स्वर्गलोक प्राप्त किया था॥३८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि शुकानुप्रश्न ऎन्नुव इन्नूराइप्पत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

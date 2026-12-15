@@ -14,6 +14,11 @@ title_full = "126 युधिष्ठिरका चिन्तित हो
 
 युधिष्ठिरका चिन्तित होकर भीमसेनको अर्जुन और सात्यकिका पता लगानेके लिये भेजना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सात्यकि-अर्जुनरन्नु काणदे चिंतितनाद युधिष्ठिरनु भीमसेननु अवर हिंदॆ कळुहिसलु योचिसिदुदु (1-23). सात्यकि-अर्जुनर सहायक्कॆ होगलु युधिष्ठिरनु भीमसेननन्नु केळिदुदु (24-42). युधिष्ठिरनन्नु रक्षिसुव भारवन्नु धृष्टद्युम्नन मेलिरिसि भीमसेननु सात्यकि-अर्जुनरन्नु हिंबालिसि होदुदु (43-65). भीमसेन-द्रोणर युद्द (66-89). भीमसेननु धृतराष्ट्रन हन्नॊंदु पुत्ररन्नु – कुंडभेदि, सुषेण, दीर्घनेत्र, वृंदारक, अभय, रौद्रकर्म, दुर्विमोचन, विंद, अनुविंद, सुवर्म, सुदर्शन – संहरिसिदुदु (90-105).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "126 युधिष्ठिरका चिन्तित हो
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'When the army of the Pandavas was thus agitated on all sides, the Parthas and the Panchalas and the Somakas, retreated to a great distance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “पांडवर व्यूहवु अल्लल्लिये अल्लोलकल्लोलगॊळ्ळुत्तिरलु सोमक-पांचालरॊंदिगॆ पार्थरु दूरदल्लि सेरिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _संजय कहते हैं—_ राजन्! जब द्रोण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! राजेंद्र! हागॆ रौद्र रोमांचकारी संग्रामवु नडॆयुत्तिरलु, प्रलयवो ऎंबंतॆ तीव्रवागि जनर नाशवागुत्तिरलु, युद्धदल्लि पराक्रांत द्रोणनु मत्तॆ मत्तॆ गर्जिसुत्तिरलु, वधिसल्पडुत्तिरुव पांचाल मत्तु पांडवर सेनॆगळु क्षीणिसुत्तिरलु, मॊरॆहॊगलु यारन्नू काणदे राजा युधिष्ठिरनु इदु हेगागुत्तदॆ ऎंदु जिंतिसतॊडगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -121,6 +136,11 @@ During the progress of that fierce battle, making the hair stand on end, and tha
 Casting his eyes around in expectation of seeing Savyasachin, Yudhishthira, however, saw neither that son of Pritha nor Madhava.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सव्यसाचियन्नु हुडुकुत्ता ऎल्ल दिक्कुगळल्लियू कण्णु हायिसिदनु. आदरॆ युधिष्ठिरनु पार्थनन्नागली माधवनन्नागली काणलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वीक्ष्य दिशः सर्वाः सव्यसाचिदिदृक्षया।  
@@ -152,6 +172,11 @@ Casting his eyes around in expectation of seeing Savyasachin, Yudhishthira, howe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ नरशार्दूल वानरर्षभलक्षणनन्नु काणदे गांडीवद निर्घोषवन्नु केळदे अवनु व्यथितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽपश्यन् नरशार्दूलं वानरर्षभलक्षणम् ।  
@@ -175,6 +200,11 @@ Casting his eyes around in expectation of seeing Savyasachin, Yudhishthira, howe
 <details><summary>Ganguli</summary>
 
 Not seeing that tiger among men viz., the ape-bannered Arjuna, and not hearing also the twang of Gandiva, the monarch became filled with anxiety, not seeing Satyaki also, that foremost of car-warriors among the Vrishnis, king Yudhishthira the Just became equally anxious. Indeed, not seeing those two foremost of men, Yudhishthira knew no peace. The high-souled king Yudhishthira the Just, of mighty arms, fearing the evil opinion of the world, began to think of Satyaki's car.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृष्णियर रथरल्लि श्रेष्ठ सात्यकियन्नू काणदे धर्मराज युधिष्ठिरनु चिंतॆयिंद तळमळगॊंडनु. आ इब्बरु नरर्षभरन्नु38 काणदे शांतियन्नु हॊंदलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -202,6 +232,11 @@ Not seeing that tiger among men viz., the ape-bannered Arjuna, and not hearing a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोकद कटुमातिगॆ हॆदरि महायशस्वि महाबाहु धर्मराजनु शैनेयन रथद कुरितु चिंतिसतॊडगिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -234,6 +269,11 @@ Not seeing that tiger among men viz., the ape-bannered Arjuna, and not hearing a
 <details><summary>Ganguli</summary>
 
 Sini's grandson Satyaki, of true prowess, that dispeller of the fears of friends, hath been sent by me in the track of Phalguna. I had only one source of anxiety before, but now I have two.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“फल्गुननु होददारियल्लिये होगॆंदु नानु मित्ररिगॆ अभयवन्नुंटुमाडुव शिनिय मॊम्मग सत्य सात्यकियन्नु कळुगिसि कॊट्टॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -271,6 +311,11 @@ I should have tidings of both Satyaki and Dhananjaya, the son of Pandu.
 Having despatched Satyaki to follow in the track of Arjuna, whom shall I now send in the track of Satyaki?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु ऒब्बन कुरितु मात्र चिंतॆयित्तु. ईग इब्बर कुरितु ननगॆ चिंतॆयागुत्तिदॆ. सात्यकि मत्तु पांडव धनंजय इब्बर कुरितू नानु तिळिदुकॊळ्ळबेकागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सात्यकिश्च हि विज्ञेयः पाण्डवश्च धनंजयः।  
@@ -301,6 +346,11 @@ Having despatched Satyaki to follow in the track of Arjuna, whom shall I now sen
 <details><summary>Ganguli</summary>
 
 If by every means I endeavour to obtain intelligence of my brother only, without enquiring after Yuyudhana, the world will reproach me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवनिगॆ सहायकनागि अवन दारियन्ने अनुसरिसि होगॆंदु सात्यकियन्नु कळुहिसि, ईग युद्धदल्लि सात्यकिय कुरुहन्नरियलु यारन्नु कळुहिसिकॊडलि?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -334,6 +384,11 @@ If by every means I endeavour to obtain intelligence of my brother only, without
 They will say that, 'Yudhishthira, the son of Dharma, having enquired after his brother, leaves Satyaki of Vrishni's race, that hero of unfailing prowess, to his fate!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि युयुधाननन्नु हुडुकदे केवल सहोदर अर्जुननन्नु मात्र हुडुकलु प्रयत्निसिदॆनॆंदरॆ “सहोदरन अन्वेषणॆयन्नु माडलु धर्मराज युधिष्ठिरनु वार्ष्णेय सत्यविक्रमि सात्यकियन्नु त्यजिसिबिट्टनु!” ऎंदु जनरु नन्नन्नु निंदिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातुरन्वेषणं कृत्वा धर्मपुत्रो युधिष्ठिरः ॥ १३ ॥  
@@ -363,6 +418,11 @@ They will say that, 'Yudhishthira, the son of Dharma, having enquired after his 
 <details><summary>Ganguli</summary>
 
 Fearing, as I do, the reproach of the world, I should therefore, send Vrikodara, the son of Pritha, in the track of the high-souled Madhava.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनरिंद अपवादवु बरबारदॆंदु नानु महात्म माधवनु होद दारियल्लि पार्थ वृकोदरनन्नु कळुहिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -395,6 +455,11 @@ Fearing, as I do, the reproach of the world, I should therefore, send Vrikodara,
 <details><summary>Ganguli</summary>
 
 The love I bear to the Vrishni hero, to that invincible warrior of the Satwata race, (viz., Satyaki), is not less than the love I bear to Arjuna, that slayer of foes. The delighter of the Sinis hath again, been set by me to a very heavy task.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ननगॆ शत्रुसूदन अर्जुनन मेलॆ ऎष्टु प्रीतियिदॆयो अष्टे युद्धदुर्मद वृष्णिवीर सात्यकिय मेलू इदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -431,6 +496,11 @@ The love I bear to the Vrishni hero, to that invincible warrior of the Satwata r
 That mighty warrior, however, hath, either for the sake of a friend's request or for that of honour, penetrated into the Bharata army like a Makara into the ocean.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मित्रनिगॆ सहायमाडबेकॆंब गौरवदिंद महाबल शैनेयनंदननु नन्निंद अति भारवन्नु हॊत्तु मॊसळॆयु समुद्रवन्नु हेगो हागॆ भरतर सेनॆयन्नु प्रवेशिसिरुवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु मित्रोपरोधेन गौरवात्तु महाबलः।  
@@ -462,6 +532,11 @@ That mighty warrior, however, hath, either for the sake of a friend's request or
 Loud is the noise I hear of unretreating heroes, fighting together against that Vrishni hero of great intelligence. Without doubt, they are too many for him. The time, therefore, is come when I should think of his rescue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धीमत वृष्णिवीरनॊंदिगॆ युद्धमाडुत्तिरुव पलायन माडद शूरर शब्धवु इगो केळिबरुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असौ हि श्रूयते शब्दः शूराणामनिवर्तिनाम्।  
@@ -486,6 +561,11 @@ Loud is the noise I hear of unretreating heroes, fighting together against that 
 <details><summary>Ganguli</summary>
 
 It seems to me that armed with the bow, Bhimasena, the son of Pandu, should go there where those two mighty car-warriors are. There is nothing on earth that Bhima cannot bear.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ आ सेनॆयु बहळवागिदॆ ऎंदु ननगन्निसुत्तदॆ. आ महारथरिब्बरु ऎल्लिगॆ होगिद्दारो अल्लिगॆ धन्वि भीमसेननन्नू कळुहिसलु इदु सरियाद समयवॆंदु ननगन्निसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -515,6 +595,11 @@ It seems to me that armed with the bow, Bhimasena, the son of Pandu, should go t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेननिगॆ सहिसलसाद्यवाददु भूमियल्लि एनू इल्ल. प्रयत्नपट्टु रणदल्लि युद्धमाडिदरॆ इवनु भूमिय सर्वधन्विगळन्नू ऎदुरिसबल्ल. तन्नदे बाहुबलवन्नु आश्रयिसि सेनॆगळन्नु निरायासवागि ऎदुरिसबल्लनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -552,6 +637,11 @@ If he struggles with resolution, he is a match in battle for all the bowmen in t
 Depending on the might of his own arms, he can stand against all foes. Relying on the strength of arms of that high-souled warrior, we have been able to come back from our exile in the woods and we have never been vanquished in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यार बाहुबलवन्नु आश्रयिसि नावॆल्लरू वनवासवन्नु पूरैसि हिंदिरुगिदॆवो आ महात्मनिगॆ सोले इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य बाहुबलं सर्वे समाश्रित्य महात्मनः।  
@@ -583,6 +673,11 @@ Depending on the might of his own arms, he can stand against all foes. Relying o
 If Bhimasena, the son of Pandu, proceedeth hence to Satyaki, both Satyaki and Phalguna will derive real aid.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग सात्वतनिरुवल्लिगॆ पांडव भीमनु होदरॆ युद्धदल्लि सात्वत-फल्गुनरिब्बरिगू सहायकनिद्दानॆंदागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतो गते भीमसेने सात्वतं प्रति पाण्डवे।  
@@ -606,6 +701,11 @@ If Bhimasena, the son of Pandu, proceedeth hence to Satyaki, both Satyaki and Ph
 <details><summary>Ganguli</summary>
 
 Without doubt, I should not feel any anxiety for Satyaki and Phalguna. Both of them are accomplished in weapons, and Vasudeva himself is protecting them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निजवागियू नानु रणदल्लि वासुदेवनिंद रक्षित, स्वयं अस्त्रविशारद सात्वत-फल्गुनर कुरितु चिंतिसबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -633,6 +733,11 @@ Without doubt, I should not feel any anxiety for Satyaki and Phalguna. Both of t
 (For all that, I feel anxious on their account), I should certainly seek to remove my anxiety.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न शोकवन्नु नाशगॊळिसिकॊळ्ळबेकादुदु अवश्यकवागिदॆ. आदुदरिंद सात्वतनन्नु हिंबालिसलु भीमनन्नु नियोजिसुत्तेनॆ. आग सात्यकिगॆ प्रतीकारवन्नु माडिदंतागुत्तदॆ ऎंदु ननगन्निसुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवश्यं तु मया कार्यमात्मनः शोकनाशनम्।  
@@ -657,6 +762,11 @@ Without doubt, I should not feel any anxiety for Satyaki and Phalguna. Both of t
 <details><summary>Ganguli</summary>
 
 I shall, therefore, set Bhima to follow in the wake of Satyaki. Having done this, I should regard my arrangements complete for the rescue of Satyaki.' Yudhishthira, the son of Dharma, having settled this in his mind, addressed his charioteer and said, 'Take me to Bhima.' Hearing the command of king Yudhishthira the Just, the charioteer who was versed in horse-lore, took that car decked with gold to where Bhima was.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ मनस्सिनल्लिये निश्चयिसि धर्मपुत्र युधिष्ठिरनु “नन्नन्नु भीमनिरुवल्लिगॆ करॆदॊय्यि!” ऎंदु सारथिगॆ हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -691,6 +801,11 @@ I shall, therefore, set Bhima to follow in the wake of Satyaki. Having done this
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मराजन मातन्नु केळि हयकोविद सारथियु हेममय रथवन्नु भीमसेनन बळिगॆ कॊंडॊय्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मराजवचः श्रुत्वा सारथिर्हयकोविदः ॥ २७ ॥  
@@ -720,6 +835,11 @@ I shall, therefore, set Bhima to follow in the wake of Satyaki. Having done this
 <details><summary>Ganguli</summary>
 
 Arrived at the presence of Bhima, the king, remembering the occasion, became unmanned by grief, and pressed Bhima with diverse solicitations.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेनन बळिसारि समयक्कॆ सरियादुदन्नु नॆनपिसिकॊंडु कळवळगॊंडु राजनु अल्लि अवनिगॆ बहुरीतिगळल्लि हेळिकॊंडनु39.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -784,6 +904,11 @@ Indeed, overwhelmed with grief, the monarch addressed Bhima.
 And these were the words, O king, that Yudhishthira the son of Kunti then said unto him, 'O Bhima, I do not behold the standard of that Arjuna, who on a single car had vanquished all the gods, the Gandharvas and Asuras!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भीमसेन! यारु गंधर्व-दैत्यरॊंदिगॆ देवतॆगळन्नु कूड परायजगॊळिसुत्तानो आ निन्न तम्मन कुरुहु ननगॆ काणुत्तिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः सदेवान् सगन्धर्वान् दैत्यांश्चैकरथोऽजयत् ॥ ३० ॥  
@@ -813,6 +938,11 @@ And these were the words, O king, that Yudhishthira the son of Kunti then said u
 <details><summary>Ganguli</summary>
 
 Then Bhimasena, addressing king Yudhishthira the Just who was in that plight, said, 'Never before did I see, or hear thy 'Words afflicted with such cheerlessness. Indeed, formerly, when we were smitten with grief, it was thou who hadst been our comforter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆ बंदिद्द धर्मराजनिगॆ भीमसेननु हेळिदनु: “ई रीति नीनु तळमळगॊंडिरुवुदन्नु नानु ई मॊदलु नोडिरलिल्ल केळिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -846,6 +976,11 @@ Then Bhimasena, addressing king Yudhishthira the Just who was in that plight, sa
 Rise, Rise, O king of kings, say what I am to do for thee. O giver of honours, there is nothing that I cannot do.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ दुःखदिंद दीनरागिद्द नमगॆ नीने गतियागिद्दॆयल्लवे? राजेंद्र! एळु! ऎद्देळु! निनगेनु माडबेकु हेळु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरातिदुःखदीर्णानां भवान् गतिरभूद्धि नः ॥ ३२ ॥  
@@ -875,6 +1010,11 @@ Rise, Rise, O king of kings, say what I am to do for thee. O giver of honours, t
 <details><summary>Ganguli</summary>
 
 Tell me what your commands are, O foremost one of Kuru's race!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मानद! एकॆंदरॆ आसाध्यवॆंब याव कार्यवू ननगॆ तिळियदु40. कुरुश्रेष्ठ! आज्ञापिसु! मनस्सन्नु शोकगॊळिसबेड41!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -908,6 +1048,11 @@ Tell me what your commands are, O foremost one of Kuru's race!
 Do not set your heart on grief.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कण्णीरुतुंबिदवनागि, कृष्णसर्पदंतॆ निट्टुसिरुबिडुत्ता, कंदिद मुखवुळ्ळ नृपनु भीमसेननिगॆ ई मातन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीदश्रुपूर्णः कृष्णसर्प इव श्वसन् ॥ ३४ ॥  
@@ -938,6 +1083,11 @@ Do not set your heart on grief.'
 <details><summary>Ganguli</summary>
 
 Unto Bhimasena then, the king with a sorrowful face and with eyes bathed in tears, said, sighing the while like a black cobra, 'The blasts of the conch Panchajanya, wrathfully blown by Vasudeva of world-wide renown, are being heard. It seems, from this, that thy brother Dhananjaya lieth today on the field, deprived of life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यशस्वि वासुदेवनु उद्वेगदिंद ऊदिद पांचजन्य शंखद निर्घोषवु केळि बरुत्तिदॆयॆंदरॆ42 निन्न तम्म धनंजयनु हतनागि मलगिरबहुदे? अवनु हतनागलु जनार्दनने ईग युद्धमाडुत्तिरबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -976,6 +1126,11 @@ Unto Bhimasena then, the king with a sorrowful face and with eyes bathed in tear
 Without doubt, Arjuna having been slain, Janardana is fighting. That hero of great might, relying on whose prowess the Pandavas are alive, he to whom we always turn in times of fear like the celestials towards their chief of a thousand eyes, that hero hath, in search after the ruler of Sindhus, penetrated into the Bharata host.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव सत्त्ववतन वीर्यवन्नु अवलंबिसि पांडवरु जीविसुत्तिरुवरो, भयवादाग अमररु सहस्राक्षनल्लि मॊरॆहॊगुवंतॆ यारन्नु पांडवरु मॊरॆहॊगुवरो आ शूर अर्जुननु सैंधवनिगागि भारतर सेनॆयन्नु हॊक्किद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् विनिहते नूनं युध्यतेऽसौ जनार्दनः।  
@@ -997,6 +1152,11 @@ Without doubt, Arjuna having been slain, Janardana is fighting. That hero of gre
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीम! आ श्यामवर्णद43, युवक, गुडाकेश44, सुंदर, महाभुज, विशाल ऎदॆय, महास्कंध, मदिसिद आनॆय नडुगॆयुळ्ळ45, चकोरपक्षिगळंथ कण्णुगळुळ्ळ, ऎण्णॆगॆंपिन कण्णुळ्ळ46, शत्रुगळ भयवन्नु हॆच्चिसुव अर्जुननु होगिद्दुदु नमगॆ तिळिदिदॆ. आदरॆ अवनु पुनः हिंदिरुगिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1088,6 +1248,11 @@ Dark in complexion, youthful in years, of curly locks, exceedingly handsome migh
 For this am I stupefied with sorrow. Without doubt, he hath been slain, and Krishna, skilled in battle, is fighting.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! निनगॆ मंगळवागलि! इदे नन्न शोकक्कॆ कारण. महाबाहो! अर्जुननिगागि मत्तु सात्वतन कारणदिंदागि नन्न शोकवु तुप्पद आहुतियंतॆ हत्ति उरियुव अग्नियंतॆ पुनः पुनः हॆच्चागुत्तिदॆ. अवनन्नु काणदे नानु शोकदल्लि मुळुगिहोगिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदिदं मम भद्रं ते शोकस्थानमरिंदम।  
@@ -1121,6 +1286,11 @@ For this am I stupefied with sorrow. Without doubt, he hath been slain, and Kris
 <details><summary>Ganguli</summary>
 
 Know also that the tiger among men, that mighty car-warrior, Satwata is slain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न महारथ अनुजनन्नु अनुसरिसिहोद आ महारथ पुरुषव्याघ्र महाबाहु सात्वतनन्नु कूड काणदॆ नानु शोकदल्लि मुळुगिहोगिद्देनॆ ऎंदु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1174,6 +1344,11 @@ Know also that the tiger among men, that mighty car-warrior, Satwata is slain.
 Alas!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद याव वीर्यवतन वीर्यवन्नु अवलंबिसि पांडवरु जीविसुत्तिद्दारो आ युद्धकोविद कृष्णने रणदल्लि युद्धमाडुत्तिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहायोनास्य वै कश्चित् तेन विन्दामि कश्मलम्।  
@@ -1202,6 +1377,13 @@ Alas!
 <details><summary>Ganguli</summary>
 
 Satyaki hath followed in the wake of that other mighty car-warrior, with thy brother. Without seeing Satyaki also, I am stupefied by grief. Therefore, O son of Kunti, go thither, where Dhananjaya is and Satyaki also of mighty energy, if, of course, thou thinkest it thy duty to obey my words, O thou that art acquainted with duty.' Remember that I am thy eldest brother. Thou shouldst think Satyaki to be dearer to thee than Arjuna himself. O son of Pritha, Satyaki hath gone, from desire of doing good to me, in the track of Arjuna, a track that is incapable of being trod by persons of vile souls.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! धर्मज्ञ! निन्न हिरिय अण्णनागिरुव नन्न मातिनंतॆ माडबेकॆंदु निनगन्निसिदरॆ ऎल्लि धनंजय मत्तु महावीर्य सात्यकियरु होगिरुवरो अल्लिगॆ होगु.
+
+पार्थ! सव्यसाचियु होद दुर्गमवू घोरवू मत्तु पळगिल्लदवरु होगलु असाध्यवू आद दारियन्नु अनुसरिसि होगि अर्जुनन कुरितू सात्यकिय कुरितू तिळिदुकॊंडु ननगॆ तिळिसु. ननगॆ प्रियवाद ई कॆलसवन्नु माडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

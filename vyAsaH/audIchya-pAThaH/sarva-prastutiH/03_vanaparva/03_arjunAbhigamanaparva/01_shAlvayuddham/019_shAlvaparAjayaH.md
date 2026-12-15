@@ -18,6 +18,11 @@ title_full = "019 प्रद्युम्नके द्वारा शा
 
 प्रद्युम्नके द्वारा शाल्वकी पराजय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+प्रद्युम्ननु पुनः शत्रुसेनॆयन्नु नुग्गिदुदु (1-6). प्रद्युम्न-शाल्वर नडुविन घोर युद्ध, शाल्वनन्नु मूर्छॆगॊळिसिदुदु (7-18). अशरीरवाणि, शाल्वनु हिंदॆसरिदुदु (19-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "019 प्रद्युम्नके द्वारा शा
 <details><summary>Ganguli</summary>
 
 Vasudeva continued, Thus addressed, the son of Suta race replied in haste unto Pradyumna, that foremost of all endued with strength, in these sweet words, 'O son of Rukmini, I fear not to guide the horses on the field of battle, and I am acquainted also with the customs of the Vrishnis in war!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “कौंतेय! ई मातुगळिगॆ सूतपुत्रनु रणरंगदल्लिये प्रद्युम्ननिगॆ श्लाघनीय मधुर मातुगळिंद उत्तरिसिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“रौक्मिणेय! कुदुरॆगळन्नु ओडिसुव ननगॆ संग्रामदल्लि यावुदे रीतिय भयविल्ल. वृष्णिगळु हेगॆ युद्धमाडुत्तारॆंदु ननगॆ तिळिदिदॆ. ई विषयदल्लि नीनु हेळिदुदकिंत हॊरतागि एनू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे भयं रौक्मिणेय संग्रामे यच्छतो हयान्।  
@@ -93,6 +108,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ क�
 <details><summary>Ganguli</summary>
 
 It is not otherwise in the least! But, O thou blest with length of days, those that guide the car are taught that the warrior on the car is, by all means, to be protected by his charioteer! Thou wert also much afflicted!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ सारथ्यदल्लि तॊडगिरुव नमगॆ ऒंदु उपदेशविदॆ: ऎल्ल संदर्भगळल्लियू कष्टदल्लिरुव रथियन्नु रक्षिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -120,6 +140,11 @@ It is not otherwise in the least! But, O thou blest with length of days, those t
 Thou wert much wounded by the arrows shot by Salwa. Thou wert also deprived of thy senses, O hero! Therefore is it that I retired from the field.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनादरो शाल्वनु प्रयोगिसिद बाणगळिंद चॆन्नागि हॊडॆत तिंदु मूर्छितनागिद्दॆ. वीर! आदुदरिंदले नानु हिंदॆ सरिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं हि शाल्वप्रयुक्तेन शरेणाभिहतो भृशम्।  
@@ -145,6 +170,11 @@ Thou wert much wounded by the arrows shot by Salwa. Thou wert also deprived of t
 But, O chief of the Satwatas, now that thou hast regained thy senses without much ado, do thou, O son of Kesava, witness my skill in guiding the horses!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशवनंदन! सात्वतमुख्य! ईग नीनु निन्न ऎच्चरवन्नु पुनः पडॆदुकॊंडिरुवॆयादुदरिंद कुदुरॆगळन्नु ओडिसुवुदरल्लि नन्नल्लिद्द कुशलतॆयन्नु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वं सात्वतमुख्याद्य लब्धसंज्ञो यदृच्छया।  
@@ -168,6 +198,11 @@ But, O chief of the Satwatas, now that thou hast regained thy senses without muc
 <details><summary>Ganguli</summary>
 
 I have been begotten by Daruka, and I have been duly trained! I will now penetrate into the celebrated array of Salwa without fear!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दारुकनिंद उत्पन्ननाद नानु अवनिंद यथावत्तागि तरबेतियन्नु पडॆदिद्देनॆ. एनू भयविल्लदे शाल्वन महासेनॆयन्नु प्रवेशिसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -200,6 +235,11 @@ I have been begotten by Daruka, and I have been duly trained! I will now penetra
 "Vasudeva continued, 'Saying this, O hero, the charioteer, pulling the reins, began to lead the horses with speed towards the field of battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! हीगॆ हेळि अवनु कुदुरॆगळन्नु रणरंगदल्लि मुंदॆहोगुवंतॆ गाळदिंद चोदिसि, वेगवागि मुन्नुग्गिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा ततो वीर हयान् संचोद्य संगरे।  
@@ -219,6 +259,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग बारिकोलिनिंद प्रचोदिसल्पट्ट, गाळगळिंद नियंत्रिसल्पट्ट आ उत्तम कुदुरॆगळु विचित्र वृत्ताकारदल्लि, बल मत्तु ऎडदिक्कुगळल्लि ऎल्लॆल्लू विचित्रवागि ओडुत्ता  अवु आकाशदल्लि हारुत्तिवॆयो ऎंबंतॆ तोरिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -275,6 +320,11 @@ And, O king, struck with the whip and pulled by the reins those excellent steeds
 And, O king, those steeds understanding as it were the intention of Daruka's son endued with such lightness of hand, burned with energy, and seemed to go without touching the ground with their feet!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! दारुकन हस्तकौशलवन्नु तिळिद आ कुदुरॆगळ हॆज्जॆगळु भूमियन्नु मुट्टुत्तिरुवागलॆल्ल बॆंकिय किडिगळन्नु हारिसुत्ता ओडिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते हस्तलाघवोपेतं विज्ञाय नृप दारुकिम्।  
@@ -306,6 +356,11 @@ And, O king, those steeds understanding as it were the intention of Daruka's son
 That bull among men wheeled round Salwa's host so easily that they who witnessed it wondered exceedingly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! एनू कष्टविल्लदे अवनु शाल्वन सेनॆयन्नु ऎडबदियिंद बंदु सुत्तुहाकिदनु. इदॊंदु अद्भुतवे आगित्तु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽपसव्यां चमूं तस्य शाल्वस्य भरतर्षभ।  
@@ -329,6 +384,11 @@ That bull among men wheeled round Salwa's host so easily that they who witnessed
 <details><summary>Ganguli</summary>
 
 And the lord of Saubha, unable to bear that manoeuvre of Pradyumna, instantly sent three shafts at the charioteer of his antagonist! The charioteer, however, without taking any note of the force of those arrows, continued to go along the right. Then the lord of Saubha, O hero, again discharged at my son by Rukmini, a shower of various kinds of weapons! But that slayer of hostile heroes, the son of Rukmini, showing with a smile his lightness of hand, cut all those weapons off as they reached him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! प्रद्युम्नन किरुकुळक्कॊळगाद आ सौभराजनु तक्षणवे तन्न बलगडॆयल्लिद्द सारथिय मेलॆ मूरु तीक्ष्ण बाणगळन्नु प्रयोगिसिदनु. आदरॆ दारकन मगनु आ बाणगळिगॆ लक्ष्यकॊडदे तन्न मातन्नु केळुत्तिद्द कुदुरॆगळन्नु इन्नू मुंदुवरॆसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -366,6 +426,13 @@ And the lord of Saubha, unable to bear that manoeuvre of Pradyumna, instantly se
 <details><summary>Ganguli</summary>
 
 Finding his arrows cut by Pradyumna, the lord of Saubha, having recourse to the dreadful illusion natural to Asuras began to pour a thick shower of arrows. But cutting into pieces those powerful Daitya weapons shot at him in mid-career by means of his Brahma weapon, Pradyumna discharged winged shafts of other kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग पुनः सौभराजनु बहुविधद बाणगळन्नु नन्न मग वीर रुक्मिणीनंदनन मेलॆ प्रयोगिसिदनु.
+
+अवु तलुपुवुदरॊळगे आ परवीरहनु तन्न तीक्ष्ण बाणगळिंद अवुगळन्नु तुंडरिसिदनु मत्तु तन्न हस्तलाघववन्नु तोरिसि रौक्मिणेयनु मुगुळ्नक्कनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -406,6 +473,11 @@ Finding his arrows cut by Pradyumna, the lord of Saubha, having recourse to the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन बाणगळन्नु प्रद्युम्ननु तुंडरिसिदुदन्नु नोडिद सौभराजनु दारुण असुरी मायॆयन्नुपयोगिसि बाणगळन्नु बिट्टनु. आदरॆ दैतेयास्त्रगळन्नु प्रयोगिसुत्तिद्दानॆ ऎंदु तिळिद महाबलनु ब्रह्मास्त्रवन्नु प्रयोगिसि अवुगळन्नु मध्यदल्लिये तुंडरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रयुज्यमानमाज्ञाय दैतेयास्त्रं महाबलम् ।  
@@ -429,6 +501,11 @@ Finding his arrows cut by Pradyumna, the lord of Saubha, having recourse to the 
 <details><summary>Ganguli</summary>
 
 And these delighting in blood, warding off the shafts of Daitya, pierced his head, bosom and face.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रक्तवन्नु कुडियुव आ अस्त्रवु अवन बाणगळन्नु दाटि मुंदॆ होगि अवन तलॆ, ऎदॆ मत्तु मुखगळन्नु हॊडॆयलु अवनु मूर्छितनागि कॆळगॆ बिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -456,6 +533,11 @@ And these delighting in blood, warding off the shafts of Daitya, pierced his hea
 And at those wounds Salwa fell down senseless. And on the mean-minded Salwa falling down, afflicted with Pradyumna's arrows, the son of Rukmini aimed another arrow at him, capable of destroying every foe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बाणद हॊडॆतदिंद पीडितनाद आ क्षुद्र शाल्वनु कॆळगुरुळलु रौक्मिणेयनु इन्नॊंदु शत्रुनाशक बाणवन्नु हूडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् निपतिते क्षुद्रे शाल्वे बाणप्रपीडिते।  
@@ -481,6 +563,14 @@ And at those wounds Salwa fell down senseless. And on the mean-minded Salwa fall
 <details><summary>Ganguli</summary>
 
 And beholding that arrow worshipped by all the Dasarhas, and flaming like fire and fatal as a venomous snake, fixed on the bow-string, the firmament was filled with exclamations of Oh! and Alas!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आशीर्भिरर्कज्वलनप्रकाशं।।
+
+बभूव हाहाकृतमंतरिक्षं।।  
+बिल्लिन हॆदॆगेरिसिद सर्व दाशार्हरू पूजिसुव, सूर्यन तापदंतॆ बॆळगुत्तिद्द आ शरवन्नु नोडि अंतरिक्षदल्लि हाहाकारवुंटायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -514,6 +604,11 @@ And beholding that arrow worshipped by all the Dasarhas, and flaming like fire a
 <details><summary>Ganguli</summary>
 
 Then all the celestials with Indra and the lord of treasures (Kubera) at their head sent Narada and the god of wind endued with the speed of the mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग इंद्र मत्तु धनेश्वरनू सेरि ऎल्ल देवगणगळू नारद मत्तु महाबल वायुवन्नु कळुहिसिदरु. अवरिब्बरू रौक्मिणेयनल्लिगॆ बंदु दिवौकसर संदेशवन्नु कॊट्टरु: “वीर! शाल्वराजनु ऎंदू निन्निंद वधॆगॊळ्ळलु साध्यविल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -560,6 +655,11 @@ And these two approaching the son of Rukmini delivered unto him the message of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎष्टे बारि बाणगळन्नु प्रयोगिसिदरू रणदल्लि इवनु निन्निंद मरणहॊंदुवुदिल्ल. नीनु बिल्लिगेरिसिद ई श्रेष्ठ बाणवु ऎंदू इवनन्नु कॊल्लुवुदिल्ल. रणदल्लि इवन मृत्युवु देवकिनंदन कृष्णनिंद ऎंदु धात्रन संकल्पवागिदॆ. अदु सुळ्ळागुवुदिल्ल!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -611,6 +711,11 @@ Do thou draw back the arrow. He is unslayable by thee in fight! There breatheth 
 Let this be not falsified!--Thereupon with a glad heart, Pradyumna withdrew that best of arrows from his excellent bow and deposited it back in his quiver.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग परमसंहृष्ट प्रद्युम्ननु आ उत्तम शरवन्नु तन्न आ श्रेष्ठ धनुस्सिनिंद हिंदॆ तॆगॆदुकॊंडु भत्तळिकॆयल्लि इरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः परमसंहृष्टः प्रद्युम्नः शरमुत्तमम्।  
@@ -634,6 +739,11 @@ Let this be not falsified!--Thereupon with a glad heart, Pradyumna withdrew that
 <details><summary>Ganguli</summary>
 
 And then, O foremost of kings, the mighty Salwa, afflicted with the arrows of Pradyumna, rose disheartened, and speedily went away.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! आग शाल्वनु परम दुर्बलनागि मेलॆद्दु, प्रद्युम्नन शरगळिंद पीडितनागि तन्न सेनॆयॊंदिगॆ हिंदॆ सरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -661,6 +771,11 @@ And then, O foremost of kings, the mighty Salwa, afflicted with the arrows of Pr
 Then O king, the wicked Salwa, thus afflicted by the Vrishnis, mounted on his car of precious metals, and leaving Dwaraka scudded through the skies!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! वृष्णिगळिंद पॆट्टुतिंद आ क्रूरनु द्वारकॆयन्नु बिट्टु सौभवन्नेरि आकाशद कडॆ प्रयाणिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स द्वारकां परित्यज्य क्रूरो वृष्णिभिरार्दितः।  
@@ -670,6 +785,11 @@ Then O king, the wicked Salwa, thus afflicted by the Vrishnis, mounted on his ca
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज! उस समय वृष्णिवंशियोंसे पीड़ित हो क्रूर स्वभाववाला शाल्व द्वारकाको छोड़कर अपने सौभ नामक विमानका आश्रय ले आकाशमें जा पहुँचा॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि कैरातपर्वदल्लि सौभवधोपाख्यानदल्लि इप्पत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

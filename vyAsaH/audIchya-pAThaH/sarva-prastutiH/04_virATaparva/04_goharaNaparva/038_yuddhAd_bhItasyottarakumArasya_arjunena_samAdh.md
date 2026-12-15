@@ -14,6 +14,11 @@ title_full = "038 उत्तरकुमारका भय और अर्�
 
 उत्तरकुमारका भय और अर्जुनका उसे आश्वासन देकर रथपर चढ़ाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+उत्तरनु कौरवसेनॆयन्नु नोडिदुदु (1-8). युद्ध माडलु हॆदरि, बृहन्नडॆयु तडॆदरू, उत्तरनु रथदिंदिळिदु पलायन माडिदुदु (9-25). राजकुमारनन्नु बॆन्नट्टि होगुत्तिद्द बृहन्नडॆयन्नु नोडि अवनु वेषमरॆसिकॊंडिरुव अर्जुननिरबहुदे ऎंदु कौरव सेनॆयु शंकिसुवुदु (26-36). ओडिहोगुत्तिद्द उत्तरनन्नु हिडिदु रथद बळि ऎळॆतंदु अर्जुननु अवनिगॆ तन्न सारथियागॆंदू तानु युद्धमाडि गोवुगळन्नु बिडिसिकॊडुत्तेनॆंदू हेळि, उत्तरनन्नु सारथियन्नागि नियोजिसुवुदु (37-47).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "038 उत्तरकुमारका भय और अर्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आ विराटपुत्र भूमिंजयनु राजधानियिंद हॊरटु, “कौरवरु होगिरुव कडॆ नडॆ!” ऎंदु सूतनिगॆ हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -53,6 +63,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“जयाकांक्षॆयिंद नॆरॆदिरुव कौरवरन्नु गॆद्दु गोवुगळन्नु तॆगॆदुकॊंडु बेगनॆ पट्टणक्कॆ हिंदिरुगुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -80,6 +95,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 'Vaisampayana said, 'Having issued forth from the city, the dauntless son of Virata addressed his charioteer, saying, 'Proceed whither the Kurus are.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक अर्जुननु आ उत्तम कुदुरॆगळन्नु प्रचोदिसिदनु. कांचनमालॆगळन्नु धरिसिद्द वायुवेगद कुदुरॆगळु आ नरश्रेष्ठनिंद प्रचोदितगॊंडु आकाशवन्नु तीडुत्ता अवरन्नु हॊत्तॊय्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तांश्चोदयामास सदश्वान् पाण्डुनन्दनः ।  
@@ -104,6 +124,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Defeating the assembled Kurus who have come hither from desire of victory, and quickly rescuing my kine from them. I will return to the capital.' At these words of the prince, the son of Pandu urged those excellent steeds. And endued with the speed of the wind and decked with necklaces of gold, those steeds, urged by that lion among men, seemed to fly through the air. And they had not proceeded far when those smiters of foes, Dhananjaya and the son of Matsya, sighted the army of the powerful Kurus.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर शत्रुनाशकराद उत्तर-धनंजयरु स्वल्प दूर होगि बलशालि कुरुसेनॆयन्नु कंडरु. आमेलॆ, श्मशानाभिमुखवागि सागि कुरुगळन्नु समीपिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -162,6 +187,11 @@ And proceeding towards the cemetary, they came upon the Kurus and beheld their a
 And that large army of theirs looked like the vast sea or a forest of innumerable trees moving through the sky.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सागर घोषवुळ्ळ अवर आ महासेनॆयु आकाशदल्लि चलिसुव वृक्षसमृद्ध वनदंतॆ शोभिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदनीकं महत् तेषां विबभौ सागरोपमम्।  
@@ -190,6 +220,11 @@ And that large army of theirs looked like the vast sea or a forest of innumerabl
 <details><summary>Ganguli</summary>
 
 And then was seen, O best among the Kurus, the dust raised by that moving army which reached the sky and obstructed the sight of all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरश्रेष्ठ! अदर चलनॆयिंदुंटाद नॆलद धूळु प्राणिगळ कण्णन्नु कुरुडु माडि मेलॆद्दु आकाशवन्नु मुट्टुवंतॆ कंडितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -222,6 +257,11 @@ And then was seen, O best among the Kurus, the dust raised by that moving army w
 <details><summary>Ganguli</summary>
 
 And beholding that mighty host abounding in elephants, horses and chariots, and protected by Karna and Duryodhana and Kripa and Santanu's son, and that intelligent and great bowman Drona, with his son (Aswatthaman), the son of Virata, agitated with fear and the bristles on his body standing on their ends, thus spake unto Partha, 'I dare not fight with the Kurus.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आनॆ, कुदुरॆ मत्तु रथगळिंद तुंबिद, कर्ण, दुर्योधन, कृप, भीष्मरिंदलू, पुत्रसहितनागिद्द महाधनुर्धर धीमंत द्रोणनिंदलू रक्षितवाद आ महासैन्यवन्नु कंडु उत्तरनु रोमांचितनू भयोद्विग्ननू आगि पार्थनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -261,6 +301,11 @@ And beholding that mighty host abounding in elephants, horses and chariots, and 
 See, the bristles on my body have stood on their ends.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कुरुगळॊडनॆ नानु कादलारॆ! नन्न शरीरद रोमांचनवन्नु नोडु. बहुवीररिंद कूडिद, देवतॆगळिगू ऎदुरिसलागद ई अत्युग्र अनंत कुरुसेनॆयॊंदिगॆ नानु होराडलारॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नोत्सहे कुरुभिर्योद्‌धुं रोमहर्षं हि पश्य मे।  
@@ -289,6 +334,11 @@ _उत्तर बोला—_ बृहन्नले! मुझमें �
 <details><summary>Ganguli</summary>
 
 I am incapable of battling with this countless host of the Kurus, abounding in the heroic warriors, that are extremely fierce and difficult of being vanquished even by the celestials.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भयंकर बिल्लुगळन्नु हिडिद, आनॆ, कुदुरॆ मत्तु रथगळिंद तुंबिद, पदाति मत्तु ध्वजगळिंद कूडिद भारतसेनॆयन्नु नानु प्रवेशिसलारॆ. युद्धरंगदल्लि वैरिगळन्नु नोडिये नन्न जीव नडुगुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -346,6 +396,11 @@ I do not venture to penetrate into the army of the Bharatas consisting of terrib
 <details><summary>Ganguli</summary>
 
 My mind is too much perturbed by the very sight of the foe on the field of battle on which stand Drona and Bhishma, and Kripa, and Karna, and Vivingsati, and Aswatthaman and Vikarna, and Saumadatti, and Vahlika, and the heroic king Duryodhana also--that foremost of car-warriors, and many other splendid bowmen, all skilled in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिरुव द्रोण, भीष्म, कृप, कर्ण, विविंशति, अश्वत्थाम, विकर्ण, सोमदत्त, बाह्लीक, रथिकश्रेष्ठ वीरराज दुर्योधन - ई ऎल्लरू हॊळॆयुव महाधनुर्धररु मत्तु युद्ध विशारदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -413,6 +468,11 @@ My hairs have stood on their ends, and I am fainting with fear at the very sight
 [^g4_4_38_1_n1]: This sloka is not correctly printed in any of the texts that I have seen. The Burdwan Pandits read tat-samim. This I think, is correct, but then asasada in the singular when the other verbs are all dual seems to be correct. The poet must have used some other verb in the dual for asasada.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धसन्नद्धराद ई कुरुयोधरन्नु नोडिये ननगॆ रोमांचनवागिदॆ. ननगॆ मूर्छॆ बंदंतॆ आगुत्तिदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वैव हि कुरूनेतान् व्यूढानीकान् प्रहारिणः।  
@@ -442,6 +502,11 @@ My hairs have stood on their ends, and I am fainting with fear at the very sight
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आ हेडि मंदबुद्धि उत्तरनु धृष्ट धैर्यशालि सव्यसाचिय ऎदिरु मूर्खतनदिंद प्रलापिसतॊडगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -482,6 +547,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana continued, 'And the low-minded and foolish Uttara out of folly alone, began to bewail (his fate) in the presence of the high-spirited (Arjuna) disguised (as his charioteer) in these words, 'My father hath gone out to meet the Trigartas taking with him his whole army, leaving me in the empty city.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नन्न तंदॆयु सेनॆयन्नु तॆगॆदुकॊंडु शून्य नगरदल्लि नन्नन्निरिसि त्रिगर्तरन्नु ऎदुरिसलु हॊरटुहोदनु. ननगिल्लि सैनिकरिल्ल.
+
+बृहन्नडे! एकांगियू अस्त्रपरिश्रमविल्लद बालकनू आद नानु अस्त्रविशारद बहुयोधरॊडनॆ कादलारॆ. आद्दरिंद रथवन्नु हिंदिरुगिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिगर्तान् मे पिता यातः शून्ये सम्प्रणिधाय माम्।  
@@ -508,6 +580,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “भयदिंद दीनरूपियागि शत्रुगळ हर्षवन्नु हॆच्चिसुत्तिरुवॆ. रणरंगदल्लि शत्रुगळु इन्नू एनन्नू माडिये इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -536,6 +613,11 @@ _बृहन्नलाने कहा—_ राजकुमार! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्नन्नु कौरवरॆडॆगॆ करॆदुकॊंडु होगु ऎंदु ननगॆ हेळिदवनु नीनॆ. असंख्य ध्वजगळिरुवडॆगॆ नानु निन्नन्नु ऒय्युवॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयमेव च मामात्थ वह मां कौरवान् प्रति।  
@@ -555,6 +637,11 @@ _बृहन्नलाने कहा—_ राजकुमार! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! मांसक्कागि बायिबिडुव हद्दुगळागि भूमियल्लि निंतु युद्धमाडुत्तिरुव पापिष्ट कौरवर नडुवॆ निन्नन्नु ऒय्युवॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -585,6 +672,11 @@ _बृहन्नलाने कहा—_ राजकुमार! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆ स्त्रीयर मुंदॆ प्रतिज्ञॆमाडि पुरुषर मुंदॆ पौरुषवन्नु कॊच्चिकॊंडु हॊरटुबंदु ईग नीनु एकॆ युद्धमाडबयसदिरुवॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -618,6 +710,11 @@ There are no troops to assist me. Alone and a mere boy who has not undergone muc
 "Vrihannala said, 'Why dost thou look so pale through fear and enhance the joy of thy foes? As yet thou hast done nothing on the field of battle with the enemy. It was thou that hadst ordered me, saying, Take me towards the Kauravas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! आ गोवुगळन्नु गॆल्लदे नीनु मनॆगॆ मरळिदरॆ स्त्रीयरू पुरुषरू ऒट्टुगूडि निन्नन्नु अपहास्यमाडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चेद् विजित्य गास्तास्त्वं गृहान् वै प्रतियास्यसि।  
@@ -646,6 +743,11 @@ There are no troops to assist me. Alone and a mere boy who has not undergone muc
 <details><summary>Ganguli</summary>
 
 I will, therefore, take thee, thither where those innumerable flags are.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सारथ्यकार्यदल्लि सैरंध्रियिंद हॊगळिसिकॊंड ई नानु कूड गोवुगळन्नु गॆद्दुकॊळ्ळदॆ पुरक्कॆ हिंदिरुगलारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -682,6 +784,11 @@ I will, therefore, take thee, thither where those innumerable flags are.
 I will certainly take thee, O mighty-armed one, into the midst of the hostile Kurus, prepared to fight as they are for the kine like hawks for meat. I would do this, even if I regarded them to have come hither for battling for a much higher stake such as the sovereignty of the earth. Having, at the time of setting out, talked before both men and women so highly of thy manliness, why wouldst thou desist from the fight? If thou shouldst return home without recapturing the kine, brave men and even women, when they meet together, will laugh at thee (in derision). As regards myself, I cannot return to the city without having rescued the kine, applauded as I have been so highly by the Sairindhri in respect of my skill in driving cars. It is for those praises by the Sairindhri and for those words of thine also (that I have come). Why should I not, therefore, give battle to the Kurus? (As regards thyself), be thou still.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सैरंध्रिय स्तुतियिंद मत्तु निन्न आ मातिनिंद प्रेरितनागिरुव नानु ऎल्ल कुरुगळॊडनॆ हेगॆ होराडदिरलि? नीनु स्थिरनागु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्तोत्रेण चैव सैरन्ध्र्यास्तव वाक्येन तेन च।  
@@ -714,6 +821,11 @@ I will certainly take thee, O mighty-armed one, into the midst of the hostile Ku
 "Uttara said, 'Let the Kurus rob the Matsyas off all their wealth. Let men and women, O Vrihannala, laugh at me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तरनु हेळिदनु: “बृहन्नडे! बेकादरॆ कुरुगळु मत्स्यर विपुल धनवन्नु ऒय्यलि. नन्नन्नु कुरितु स्त्रीयरु अथवा पुरुषरु नगलि.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामं हरन्तु मत्स्यानां भूयांसः कुरवो धनम्।  
@@ -740,6 +852,11 @@ _उत्तर बोला—_ बृहन्नले! भारी सं�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भीतनू मंदात्मनू आद अ कुंडलधारियु हीगॆ हेळि, मानवन्नु तॊरॆदु, बाणसहित बिल्लन्नु बिसुटु, रथदिंद धुमुकि ओडतॊडगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -773,6 +890,11 @@ Let my kine perish, let the city be a desert. Let me stand exposed before my fat
 "Vaisampayana continued, 'Saying this, that much affrighted prince decked in ear-ring jumped down from his car, and throwing down his bow and arrows began to flee, sacrificing honour and pride. Vrihannala, however, exclaimed, 'This is not the practice of the brave, this flight of a Kshatriya from the field of battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रहन्नडॆयु हेळिदळु: “पलायनवु क्षत्रियन धर्मवॆंदु हिंदिनवरु विधिसिल्ल. युद्धदल्लि मरणहॊंदुवुदु निनगॆ श्रेयस्कर; भीतियिंद पलायनमाडुवुदल्ल!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैष शूरैः स्मृतो धर्मः क्षत्रियस्य पलायनम्।  
@@ -801,6 +923,13 @@ _तब बृहन्नलाने कहा—_ राजकुमार! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कौंतेय धनंजयनु हीगॆ नुडिदु तन्न नीळ जडॆयू कॆंपुवस्त्रगळू हाराडुत्तिरलु, उत्तम रथदिंद नॆगॆदु ओडिहोगुत्तिद्द आ राजकुमारनन्नु बॆन्नट्टिदनु.
+
+जडॆयन्नु हाराडिसिकॊंडु होगुत्तिद्द अर्जुननन्नु गुरुतुहिडियलारदे कॆलवु सैनिकरु अवन अंतह रूपवन्नु नोडि नक्करु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -831,6 +960,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Even death in battle is better than flight from fear.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेगवागि हागॆ ओडुत्तिद्द अवनन्नु नोडि कुरुगळु मातनाडिकॊंडरु: “बूदि मुच्चिरुव बॆंकियंतॆ वेषमरॆसिकॊंडिरुव ईतनारु?
+
+इवन रूप स्वल्पमट्टिगॆ गंडसिनंतॆ, स्वल्पमट्टिगॆ हॆंगसिनंतॆ. रूप अर्जुननंतॆये इदॆ. आदरॆ नपुंसकरूपवन्नु धरिसिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क एष वेषसंच्छन्नो भस्मन्येव हुताशनः।  
@@ -855,6 +991,11 @@ Even death in battle is better than flight from fear.'
 <details><summary>Ganguli</summary>
 
 Having said this, Dhananjaya, the son of Kunti, coming down from that excellent car ran after that prince thus running away, his own long braid and pure red garments fluttering in the air. And some soldiers, not knowing that it was Arjuna who was thus running with his braid fluttering in the air, burst out into laughter at the sight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदे तलॆ, अदे कॊरळु, लाळमुंडिगॆयंतह अवे तोळुगळु, अंथदे नडुगॆ इवनवु. इवनु धनंजयनल्लदे बेरॆयवनल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -885,6 +1026,11 @@ Having said this, Dhananjaya, the son of Kunti, coming down from that excellent 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळल्लि देवेंद्रनंतॆ मानवरल्लि धनंजय. लोकदल्लि धनंजयनल्लदॆ मत्तावनु ऒंटियागि नम्मन्नु ऎदुरिसुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमरेष्विव देवेन्द्रो मानुषेषु धनंजयः।  
@@ -908,6 +1054,11 @@ Having said this, Dhananjaya, the son of Kunti, coming down from that excellent 
 <details><summary>Ganguli</summary>
 
 And beholding him thus running, the Kurus began to argue, 'Who is this person, thus disguised like fire concealed in ashes?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विराटन ऒब्बने मगनन्नु निर्जन पट्टणदल्लि इरिसलायितु. अवनु हुडुगतनदिंद हॊरबंदिद्दानॆ. पौरुषदिंदल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -935,6 +1086,11 @@ And beholding him thus running, the Kurus began to argue, 'Who is this person, t
 He is partly a man and partly a woman. Although bearing a neuter form, he yet resembleth Arjuna. His are the same head and neck, and his the same arms like unto a couple of maces.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ उत्तरनु निश्चितवागियू गुप्तवेषदल्लि चरिसुत्तिरुव कुंतीपुत्र अर्जुननन्नु सारथियन्नागिसिकॊंडु नगरदिंद हॊरबिद्दिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्रेण नूनं छन्नं हि चरन्तं पार्थमर्जुनम्।  
@@ -954,6 +1110,11 @@ He is partly a man and partly a woman. Although bearing a neuter form, he yet re
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नम्म बावुटगळन्नु नोडि हॆदरि इगो पलायन माडुत्तिद्दानॆंदु तोरुत्तदॆ. ओडुत्तिरुव अवनन्नु हिडियलु ई धनंजयनु इच्छिसुत्तिरुवुदु खंडित.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -989,6 +1150,11 @@ He is partly a man and partly a woman. Although bearing a neuter form, he yet re
 <details><summary>Ganguli</summary>
 
 And this one's gait also is like unto his.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! मारुवेषदल्लिद्द आ पांडवनन्नु कंडु कुरुगळॆल्लरू हीगॆ बेरॆबेरॆयागि आलोचिसिदरु. आदरॆ अवरु यावुदे निर्णयक्कॆ बरलु समर्थरागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1078,6 +1244,11 @@ He can be none else than Dhananjaya. As Indra is among the celestials, so Dhanan
 Meanwhile, Dhananjaya, hastily pursuing the retreating Uttara, seized him by the hair within a hundred steps.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनंजयनु ओडिहोगुत्तिद्द उत्तरनन्नु बॆन्नुहत्ति नूरु हॆज्जॆ होगि अवन जुट्टन्नु हिडिदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तरं तु प्रधावन्तमभिद्रुत्य धनंजयः।  
@@ -1108,6 +1279,11 @@ Meanwhile, Dhananjaya, hastily pursuing the retreating Uttara, seized him by the
 <details><summary>Ganguli</summary>
 
 And seized by Arjuna, the son of Virata began to lament most woefully like one in great affliction, and said, 'Listen, O good Vrihannala, O thou of handsome waist.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हिडिद उत्तरनु आग आर्तनंतॆ दीननागि बहुवागि प्रलापिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1160,6 +1336,11 @@ _उत्तर बोला—_ सुन्दर कटिवाली क�
 Turn thou quickly the course of the car. He that liveth meeteth with prosperity. I will give thee a hundred coins of pure gold and eight lapis lazuli of great brightness set with gold, and one chariot furnished with a golden flag-staff and drawn by excellent steeds, and also ten elephants of infuriate prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“शुद्ध चिन्नद नूरु नाण्यगळन्नू, सुवर्णखचित महाप्रकाशद ऎंटु वैढूर्य मणिगळन्नू, चिन्नद दंडवुळ्ळ वेगद कुदुरॆगळन्नु हूडिद रथवन्नू, हत्तु मदगजगळन्नू निनगॆ कॊडुत्तेनॆ. नन्नन्नु बिट्टुबिडु बृहन्नडे!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शातकुम्भस्य शुद्धस्य शतं निष्कान् ददामि ते।  
@@ -1210,6 +1391,11 @@ Do thou, O Vrihannala, set me free.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इवे मुंताद मातुगळन्नु ऎच्चरतप्पि आडुत्तिद्द आ उत्तरनन्नु आ पुरुषश्रेष्ठनु नगुत्ता रथद बळिगॆ तंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमादीनि वाक्यानि विलपन्तमचेतसम् ।  
@@ -1234,6 +1420,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Thus addressed, that tiger among men laughingly dragged Uttara who was almost deprived of his senses and who was uttering these words of lamentation towards the car. And the son of Pritha then addressed the affrighted prince who had nearly lost his senses, saying, 'If, O chastiser of foes, thou dost not venture to fight with enemy, come thou and hold the reins of the steeds as I fight with the foe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बळिक पार्थनु भयार्तनू प्रज्ञाहीननू आद उत्तरनिगॆ हीगॆंदनु: “शत्रुनाशक! शत्रुगळॊडनॆ नीनु कादलारॆयादरॆ बा. नन्न कुदुरॆगळन्नु नडॆसु. शत्रुगळॊडनॆ नानु होराडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1262,6 +1453,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Protected by the might of my arms, penetrate thou yon formidable and invincible array of cars guarded by heroic and mighty warriors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न बाहुबलद रक्षणॆयन्नु पडॆदु अत्यंत अदम्यवू घोरवू महारथि वीररिंद रक्षितवू आद ई रथसेनॆयॊळगॆ नुग्गु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रयाह्येतद् रथानीकं मद्बाहुबलरक्षितः ।  
@@ -1287,6 +1483,11 @@ Protected by the might of my arms, penetrate thou yon formidable and invincible 
 Fear not, O chastiser of foes, thou art a Kshatriya and the foremost of royal princess. Why dost thou, O tiger among men, succumb in the midst of the foe?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुनाशक! राजपुत्र! श्रेष्ठ! हॆदरबेड! नीनु क्षत्रियनागिरुवॆ. नानु कुरुगळॊडनॆ युद्धमाडि निन्न हसुगळन्नु गॆद्दुकॊडुवॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा भैस्त्वं राजपुत्राग्र्य क्षत्रियोऽसि परंतप।  
@@ -1310,6 +1511,11 @@ Fear not, O chastiser of foes, thou art a Kshatriya and the foremost of royal pr
 <details><summary>Ganguli</summary>
 
 I shall surely fight with the Kurus and recover the kine, penetrating into this formidable and inaccessible array of cars.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई अजेय असाध्य रथसैन्यवन्नु हॊक्कु नानु कुरुगळॊडनॆ कादुत्तेनॆ. नरश्रेष्ठ! नीनु ननगॆ सारथियागु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1362,6 +1568,11 @@ Be thou my charioteer, O best of men, I will fight with the Kurus.'
 Thus speaking unto Uttara, the son of Virata, Vibhatsu, heretofore unconquered in battle, for a while comforted him. And then the son of Pritha, that foremost of smiters, raised on the car that fainting and reluctant prince stricken with fear!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! आ अपराजित योधश्रेष्ठ कुंतीपुत्र अर्जुननु विराटपुत्र उत्तरनिगॆ हीगॆ नुडियुत्त अवनन्नु मुहूर्तकालदल्लि समाधानपडिसि भयपीडितनागि, युद्धद आसॆयिल्लदे परदाडुत्तिद्द अवनन्नु ऎत्ति रथदल्लेरिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवाणो बीभत्सुर्वैराटिमपराजितः ।  
@@ -1402,6 +1613,11 @@ Thus speaking unto Uttara, the son of Virata, Vibhatsu, heretofore unconquered i
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अर्जुन अपने गाण्डीव धनुषको लानेके लिये पुनः उस शमीवृक्षकी ओर गये। उन्होंने उत्तरको समझा-बुझाकार सारथि बननेके लिये राजी कर लिया था॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि उत्तरगोग्रहदल्लि उत्तराश्वासनदल्लि मूवत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

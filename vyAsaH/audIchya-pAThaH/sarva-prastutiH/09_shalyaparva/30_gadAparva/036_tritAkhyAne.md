@@ -14,6 +14,11 @@ title_full = "036 उदपानतीर्थकी उत्पत्ति�
 
 उदपानतीर्थकी उत्पत्तिकी तथा त्रित मुनिके कूपमें गिरने, वहाँ यज्ञ करने और अपने भाइयोंको शाप देनेकी कथा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जनमेजयनु उदपान तीर्थद कुरितु जनमेजयनन्नु प्रश्निसिदुदु (1-6). त्रिताख्यान (7-53).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "036 उदपानतीर्थकी उत्पत्ति�
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "Baladeva (as already said), proceeded next to the tirtha called Udapana in the Sarasvati, that had formerly been the residence, O king, of the illustrious (ascetic) Trita.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महाराज! यशस्वि हलायुधनु आ नदिगॆ होगि अल्लि त्रितन उदपानक्कॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 Having given away much wealth and worshipped the Brahmanas, the hero having the plough for his weapon bathed there and became filled with joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुसलायुधनु प्रहृष्टनागि अल्लि नीरन्नु मुट्टि, द्विजरन्नु पूजिसि बहळ द्रव्यवन्नु दानवन्नागित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र दत्त्वा बहु द्रव्यं पूजयित्वा तथा द्विजान्।  
@@ -96,6 +111,11 @@ Having given away much wealth and worshipped the Brahmanas, the hero having the 
 Devoted to righteousness, the great ascetic Trita had lived there. While in a hole, that high-souled one had drunk the Soma juice. His two brothers, dashing him down into that pit, had returned to their home. That foremost of Brahmanas, Trita, had thereupon cursed them both."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि महातपस्वि धर्मपर त्रितनिद्दनु. बावियल्लि वासिसिद आ महात्मनु अल्लिये सोमवन्नु कुडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र धर्मपरो भूत्वा त्रितः स सुमहातपाः।  
@@ -115,6 +135,11 @@ Devoted to righteousness, the great ascetic Trita had lived there. While in a ho
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिये अवन सहोदररिब्बरु अवनन्नु बिट्टु मनॆगळिगॆ हॊरटु होदरु. आग ब्राह्मणसत्तम त्रितनु अवरिब्बरन्नू शपिसिदनु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +178,13 @@ Devoted to righteousness, the great ascetic Trita had lived there. While in a ho
 <details><summary>Ganguli</summary>
 
 Janamejaya said, "What is the origin of Udapana?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “ब्रह्मन्! उदपानवॆंब हॆसरु हेगॆ बंदितु? आ महातपस्वि द्विजसत्तमनु अल्लि हेगॆ बिद्दनु? अवन अण्णंदिरु एकॆ अवनन्नु अल्लिये बिट्टुहोदरु?
+
+अवनन्नु बावियल्लि तळ्ळि एकॆ अवन अण्णंदिरु मनॆगळिगॆ तॆरळिदरु? ब्रह्मन्! इदन्नु नानु केळबहुदु ऎंदु निनगन्निसिदरॆ ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -204,6 +236,13 @@ _जनमेजयने पूछा—_ ब्रह्मन्! उदप�
 How did the great ascetic (Trita) fall into a pit, there?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! पूर्वयुगदल्लि आदित्यसन्निभराद मूवरु सहोदर मुनिगळिद्दरु: एकत, द्वित मत्तु त्रित.
+
+अवरॆल्लरू प्रजापतिय समनागिद्दरु मत्तु हागॆये प्रजावंतरागिद्दरु. तपस्सिनिंदागि ऎल्लरू ब्रह्मलोकवन्नु गॆद्द ब्रह्मवादिगळागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसन् पूर्वयुगे राजन् मुनयो भ्रातरस्त्रयः ॥ ७ ॥  
@@ -240,6 +279,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पह�
 Why was that foremost of Brahmanas thrown into that pit by his brothers?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सदा धर्मरतनागिद्द अवर तंदॆ गौतमनु अवर तपस्सु-नियम-दमगळिंद प्रीतनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तु तपसा प्रीतो नियमेन दमेन च ॥ ९ ॥  
@@ -265,6 +309,11 @@ Why was that foremost of Brahmanas thrown into that pit by his brothers?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दीर्घकालदवरॆगॆ अवरिगॆ प्रीतियन्नित्तु भगवान् गौतमनु तनगॆ अनुरूप स्थानक्कॆ हॊरटुहोदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +344,11 @@ Why was that foremost of Brahmanas thrown into that pit by his brothers?
 <details><summary>Ganguli</summary>
 
 How did his brothers, after throwing him into that hole, return home?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु स्वर्गक्कॆ होगलु आ महात्मनिंद मॊदलु यज्ञयागादिगळन्नु नडॆसिकॊळ्ळुत्तिद्द राजरुगळु अवन पुत्ररन्नु गौरविसतॊडगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -328,6 +382,11 @@ How did his brothers, after throwing him into that hole, return home?
 How did Trita perform his sacrifice and how did he drink Soma?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवरल्लि तन्न तंदॆयंतॆये त्रितनु कर्म मत्तु अध्ययनगळल्लि अत्यंत श्रेष्ठतॆयन्नु पडॆदिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तु कर्मणा राजंस्तथा चाध्ययनेन च ॥ १२ ॥  
@@ -353,6 +412,11 @@ How did Trita perform his sacrifice and how did he drink Soma?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुण्यलक्षण महाभाग मुनिगळॆल्लरू आ महाभागन विद्वत्तन्ने गौरविसुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -388,6 +452,15 @@ How did Trita perform his sacrifice and how did he drink Soma?
 Tell me all this, O Brahmana, if thou thinkest that I may listen to it without impropriety!"
 
 Vaishampayana continued, "In a former Yuga, O king, there were three brothers that were ascetics. They were called Ekata, Dwita, and Trita, and all three were endued with effulgence like that of the sun. They were like Lords of the creation and were blessed with children. Utterers of Brahma, they had by their penances, acquired the privilege of attaining to the regions of Brahman (after death).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ऒम्मॊम्मॆ सहोदरराद एकत मत्तु द्वितरु विशेषधनक्कागिये यज्ञगळन्नु नडॆसिकॊडुत्तिद्दरु.
+
+परंतप! अवरु हीगॆ योचिसिदरु: “त्रितनन्नु करॆदुकॊंडु यज्ञगळन्नु नडॆसि नंतर गोवुगळन्नु प्रतिग्रहिसोण!
+
+यज्ञद महाफलवन्नु पडॆदु हृष्टरागि सोमवन्नु सेविसोण!” महाराज! हीगॆ आ मूवरु सहोदररु माडिदरु कूड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -429,6 +502,13 @@ Vaishampayana continued, "In a former Yuga, O king, there were three brothers th
 <details><summary>Ganguli</summary>
 
 With their penances, vows, and self-restraint, their sire Gautama, who was ever devoted to virtue, became highly and always pleased with them. Having obtained great joy in consequence of his sons, the adorable Gautama, after passing a long life here, went at last to the region (in the other world) that was fit for him. Those kings, however, O monarch, that had been the Yajamanas of Gautama, continued to worship Gautama's sons after the sire had proceeded to heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆ गोवुगळिगागि ऎल्लरू सेरि यज्ञगळन्नु नडॆसिदरु. यज्ञगळन्नु मुगिसि अनेक गोवुगळन्नु अवरु पडॆदरु.
+
+यज्ञकर्मगळिंद विधानपूर्वकवागि गोवुगळन्नु स्वीकरिसि आ महात्म महर्षिगळु पूर्वदिक्किनल्लि प्रयाणमाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -474,6 +554,11 @@ Amongst them, however, Trita, by his acts and study (of the Vedas), O king, beca
 The three brothers then, O monarch, did as settled. Calling upon all their Yajamanas for (obtaining) animals, and assisting them in their sacrifices and receiving a large number of animals from them, and having duly accepted them in gift in consequence of those priestly services which they rendered, those high-souled and great Rishis came towards the east. Trita, O king, with a cheerful heart was walking before them. Ekata and Dwita were in his rear, bringing up the animals.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! अवरल्लि हर्षित त्रितनु मुंदुगडॆ होगुत्तिद्दनु. एकत मत्तु द्वितरु हिंदिनिंद गोवुगळन्नु हॊडॆदुकॊंडु होगुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रितस्तेषां महाराज पुरस्ताद् याति हृष्टवत् ॥ १९ ॥  
@@ -503,6 +588,11 @@ The three brothers then, O monarch, did as settled. Calling upon all their Yajam
 <details><summary>Ganguli</summary>
 
 Beholding that large herd of animals, they began to reflect as to how they two could appropriate that property without giving a share unto Trita.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महा पशुगणवन्नु नोडि अवरिब्बरिगू ऒंदु योचनॆयुंटायितु: “त्रितनिगॆ दॊरकदंतॆ नावु ई ऎल्ल गोवुगळन्नू हेगॆ नम्मदागिसिकॊळ्ळबहुदु?” ऎंदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -536,6 +626,11 @@ Beholding that large herd of animals, they began to reflect as to how they two c
 Hear, O king, what those two sinful wretches, Ekata and Dwita, said while conversing with each other!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनेश्वर! आ पापि एकत मत्तु द्वितरु अन्योन्यरल्लि एनु मातनाडिकॊंडरु ऎन्नुवुदन्नु हेळुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावन्योन्यं समाभाष्य एकतश्च द्वितश्च ह ॥ २१ ॥  
@@ -567,6 +662,13 @@ Hear, O king, what those two sinful wretches, Ekata and Dwita, said while conver
 <details><summary>Ganguli</summary>
 
 They said, 'Trita is skilled in assisting at sacrifices. Trita is devoted to the Vedas. Trita is capable of earning many other kine. Let us two, therefore, go away, taking the kine with us! Let Trita go whithersoever he chooses, without being in our company!' As they proceeded, night came upon them on the way. They then saw a wolf before them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“त्रितनु यज्ञगळल्लि कुशलनु. त्रितनु वेदगळल्लि निष्ठितनु. त्रितनु इन्नू इतर बहुरीतिय यज्ञगळन्नु माडिसि अनेक गोवुगळन्नु संपादिसिकॊळ्ळबहुदु.
+
+नाविब्बरू ऒट्टागि ई गोवुगळन्नु हॊडॆदुकॊंडु हॊरटुहोगोण. नम्मिंद बेर्पट्ट त्रितनु बेकादल्लिगॆ होगलि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -604,6 +706,11 @@ They said, 'Trita is skilled in assisting at sacrifices. Trita is devoted to the
 Not far from that spot was a deep hole on the bank of the Sarasvati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रात्रि वेळॆ अवरु होगुत्तिद्द दारियल्लि तोळवॊंदित्तु. अल्लिये हत्तिरदल्लि सरस्वती तीरदल्लि ऒंदु दॊड्ड बावियू इद्दितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामागच्छतां रात्रौ पथिस्थानां वृकोऽभवत् ॥ २४ ॥  
@@ -634,6 +741,11 @@ Not far from that spot was a deep hole on the bank of the Sarasvati.
 <details><summary>Ganguli</summary>
 
 Trita, who was in advance of his brothers, seeing the wolf, ran in fright and fell into that hole.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दारियल्लि ऎदुरिगे निंतिद्द तोळवन्नु नोडि त्रितनु भयदिंद ओडुत्ता आ अगाध-महाघोर-सर्वभूतभयंकर बावियल्लि बिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -670,6 +782,11 @@ Trita, who was in advance of his brothers, seeing the wolf, ran in fright and fe
 That hole was fathomless and terrible and capable of inspiring all creatures with fear. Then Trita, O king, that best of ascetics, from within that hole, began to utter wails of woe. His two brothers heard his cries.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बावियल्लि बिद्द मुनिसत्तम महाभाग त्रितनु आर्तनादगैदनु. अदन्नु अवन अण्णंदिरिब्बरू केळिसिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रितस्ततो महाराज कूपस्थो मुनिसत्तमः।  
@@ -695,6 +812,11 @@ That hole was fathomless and terrible and capable of inspiring all creatures wit
 Understanding that he had fallen into a pit, his brothers Ekata and Dwita, moved by fear of the wolf as also by temptation, went on, deserting their brother.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु बावियल्लि बिद्दुदन्नु तिळिदू कूड सहोदरराद एकत-द्वितरु तोळद भयदिंद मत्तु लोभदिंद अवनन्नु अल्लिये बिट्टु नडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं ज्ञात्वा पतितं कूपे भ्रातरावेकतद्वितौ।  
@@ -714,6 +836,11 @@ Understanding that he had fallen into a pit, his brothers Ekata and Dwita, moved
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! गोवुगळ आसॆबुरुकराद अण्णंदिरिंद तॊरॆयल्पट्ट आ महातपस्वि त्रितनु नीरिल्लद, धूळिनिंद मुक्कि होगिद्द आ बावियल्लि ऒद्दाडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -740,6 +867,13 @@ Understanding that he had fallen into a pit, his brothers Ekata and Dwita, moved
 <details><summary>Ganguli</summary>
 
 Thus deserted by his two brothers, who were moved by the temptation of appropriating those animals, the great ascetic Trita, O king, while within that lonely well covered with dust and herbs and creepers, thought himself plunged, O chief of the Bharatas, into hell itself like a sinful wretch. He feared to die inasmuch as he had not earned the merit of drinking Soma juice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! पापकर्मियु नरकदल्लि हेगो हागॆ बेरु-हुल्लुगळिंद तुंबिहोगिद्द आ बावियल्लि बिद्दिद्द त्रितनु तन्न दुःस्थितिय कुरितु योचिसिदनु.
+
+मृत्युभीतियिंद मत्तु सोमवु दॊरकदे इद्दुदरिंद आ प्राज्ञनु बुद्धियन्नुपयोगिसि “इन्नु इल्लिये इद्दुकॊंडु हेगॆ सोमरसवन्नु पडॆयबहुदु?” ऎंदु योचिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -772,6 +906,11 @@ Thus deserted by his two brothers, who were moved by the temptation of appropria
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आ बावियल्लि योचिसुत्तिद्द आ महातपस्वियु अदृष्टवो ऎंबंतॆ अल्लि नेताडुत्तिद्द ऒंदु उद्दनॆय बळ्ळियन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमभिनिश्चित्य तस्मिन् कूपे महातपाः।  
@@ -795,6 +934,11 @@ Thus deserted by his two brothers, who were moved by the temptation of appropria
 <details><summary>Ganguli</summary>
 
 Possessed of great wisdom, he began to reflect with the aid of his intelligence as to how he could succeed in drinking Soma even there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग धूळिनिंद तुंबिहोगिद्द आ बावियल्लि मुनियु नीरन्नु स्मरिसिकॊंडनु. अग्निगळन्नू मत्तु तन्नल्लि होत्रनन्नु संकल्पिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -829,6 +973,13 @@ Possessed of great wisdom, he began to reflect with the aid of his intelligence 
 <details><summary>Ganguli</summary>
 
 While thinking on that subject, the great ascetic, standing in that pit, beheld a creeper hanging down into it in course of its growth. Although the pit was dry, the sage imagined the existence of water and of sacrificial fires there. Constituting himself the Hotri (in imagination), the great ascetic imagined the creeper he saw to be the Soma plant. He then mentally uttered the Richs, the Yayushes and the Samans (that were necessary for the performance of a sacrifice).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर महातपस्वियु आ बळ्ळियन्ने सोमवॆंदु संकल्पिसिकॊंडनु. ऋग्-यजु-सामगळन्नु आ मुनियु मनस्सिनल्लिये स्मरिसिकॊंडनु. नृप! अल्लिद्द कल्लुगळन्ने ग्रावाणगळन्नागिसिकॊंडु अभिषववन्नु प्रारंभिसिदनु.
+
+नीरन्ने आज्यवन्नागि माडिकॊंडु त्रिदिवौकसरिगॆ भागगळन्नित्तनु. सोमद अभिषववन्नु माडि तुमुल ध्वनिमाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -869,6 +1020,11 @@ The pebbles (lying at the bottom of the well) Trita converted into grains of sug
 Having next (mentally) drunk Soma, he began to utter a loud noise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! त्रितनु माडिद आ स्वरवु स्वर्गवन्नू सेरितु. अवनु ब्रह्मवादिगळु हेळिट्टिद्दंतॆ यज्ञवन्नु नडॆसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चाविशद् दिवं राजन् पुनः शब्दस्त्रितस्य वै ॥ ३६ ॥  
@@ -898,6 +1054,11 @@ Having next (mentally) drunk Soma, he began to utter a loud noise.
 <details><summary>Ganguli</summary>
 
 Those sounds, O king, first uttered by the sacrificing Rishi, penetrated into heaven, and Trita completed that sacrifice after the manner laid down by utterers of Brahma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म त्रितन आ यज्ञवु हागॆ नडॆयुत्तिरलु त्रिदिवदल्लिद्द ऎल्लरिगू उद्विग्नतॆयुंटायितु. आदरॆ कारणमात्र तिळियलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -932,6 +1093,11 @@ Those sounds, O king, first uttered by the sacrificing Rishi, penetrated into he
 During the progress of that sacrifice of the high-souled Trita, the whole region of the celestials became agitated. None knew, however, the cause. Brihaspati (the preceptor of the gods) heard that loud noise (made by Trita). The priests of the celestials said unto the latter, 'Trita is performing a sacrifice. We must go there, ye gods! Endued with great ascetic merit, if angry, he is competent to create other gods!' Hearing these words of Brihaspati, all the gods, united together, repaired to that spot where the sacrifice of Trita was going on.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ तुमुल शब्धवु बृहस्पतिगू केळिसितु. अदन्नु केळिद देवपुरोहितनु सर्व देवगॆगळिगॆ हीगॆंदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुतुमुलं शब्दं शुश्रावाथ बृहस्पतिः ॥ ३८ ॥  
@@ -960,6 +1126,11 @@ During the progress of that sacrifice of the high-souled Trita, the whole region
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“सुररे! त्रितन यज्ञवु नडॆयुत्तिरुवल्लिगॆ होगोण! इल्लवादरॆ क्रुद्धनाद आ महातपस्वियु अन्य देवतॆगळन्नू सृष्टिसबल्लनु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि क्रुद्धः सृजेदन्यान् देवानपि महातपाः।
@@ -982,6 +1153,11 @@ During the progress of that sacrifice of the high-souled Trita, the whole region
 <details><summary>Ganguli</summary>
 
 Having proceeded to that spot, the gods beheld the high-souled Trita installed in the performance of his sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन आ मातन्नु केळि सर्वदेवतॆगळू ऒट्टिगे त्रितन यज्ञवु नडॆयुत्तिरुवल्लिगॆ बंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1011,6 +1187,13 @@ Having proceeded to that spot, the gods beheld the high-souled Trita installed i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+त्रितनिद्द आ बाविगॆ होगि देवतॆगळु अल्लि यज्ञकर्मगळल्लि दीक्षितनागिद्द आ महात्मनन्नु कंडरु.
+
+परमश्रीयिंद कूडिद्द आ महात्मनन्नु कंडु आ महाभागनिगॆ हेळिदरु: “हविस्सिन भागार्थिगळागि नावु इल्लिगॆ बंदिद्देवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1047,6 +1230,11 @@ Having proceeded to that spot, the gods beheld the high-souled Trita installed i
 Beholding that high-souled one resplendent with beauty, the gods addressed him, saying, 'We have come hither for our shares (in thy offerings)!' The Rishi said unto them, 'Behold me, ye denizens of heaven, fallen into this terrible well, almost deprived of my senses!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग ऋषियु देवतॆगळिगॆ – “दिवौकसरे! ई भयंकर बावियल्लि बिद्दु चेतनवन्ने कळॆदुकॊंडिरुव नन्नन्नु नोडि!” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाब्रवीदृषिर्देवान् पश्यध्वं मा दिवौकसः ॥ ४३ ॥  
@@ -1078,6 +1266,11 @@ Beholding that high-souled one resplendent with beauty, the gods addressed him, 
 Then, Trita, O monarch, duly gave unto them their shares with proper mantras. The gods took them and became very glad. Having duly obtained their allotted shares, the denizens of heaven, gratified with him, gave him such boons as he desired.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आग त्रितनु अवरिगॆ यथाविधियागि मंत्रयुक्त यज्ञ भागगळन्नित्तनु. अदरिंद अवरु तृप्तरादरु कूड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्त्रितो महाराज भागांस्तेषां यथाविधि ॥ ४४ ॥  
@@ -1103,6 +1296,11 @@ Then, Trita, O monarch, duly gave unto them their shares with proper mantras. Th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यथाविधियागि यज्ञभागगळन्नु पडॆद दिवौकसरु प्रीतात्मरागि अवन मनस्सिनल्लि बयसिद वरगळन्नु कॊट्टरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1133,6 +1331,11 @@ Then, Trita, O monarch, duly gave unto them their shares with proper mantras. Th
 <details><summary>Ganguli</summary>
 
 The boon, however, that he solicited was that the gods should relieve him from his distressful situation (in the well). He also said, 'Let him that bathes in this well, have the end that is attained by persons that have drunk Soma!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“देवतॆगळे! नन्नन्नु इल्लिंद मेलॆत्ति. मत्तु ई बावियल्लिय नीरन्नु यारु स्पर्षिसुत्तानो अवनिगॆ सोमपगतियु दॊरॆयलि” ऎंदु वरगळन्नु केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1166,6 +1369,11 @@ The boon, however, that he solicited was that the gods should relieve him from h
 At these words, O king, the Sarasvati with her waves appeared within that well.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कूडले अलॆगळॊंदिगॆ सरस्वतियु मेलॆ उक्किबंदळु. अदरिंद मेलॆत्तल्पट्ट त्रितनु ऎदिरु निंतु दिवौकसरन्नु पूजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र चोर्मिमती राजन्नुत्पपात सरस्वती ॥ ४७ ॥  
@@ -1197,6 +1405,11 @@ At these words, O king, the Sarasvati with her waves appeared within that well.
 Raised aloft by her, Trita came up and worshipped the denizens of heaven. The gods then said unto him 'Be it as thou wishest!' All of them, then, O king, went to the place whence they had come, and Trita, filled with joy, proceeded to his own abode. Meeting with those two Rishis, his brothers, he became enraged with them. Possessed of great ascetic merit, he said certain harsh words unto them and cursed them, saying, 'Since, moved by covetousness, you ran away, deserting me, therefore, you shall become fierce wolves with sharp teeth and range the forest, cursed by me in consequence of that sinful act of yours! The offspring also that you shall have will consist of leopards, and bears and apes!' After Trita had said these words, O monarch, his two brothers were seen to be very soon transformed into these shapes in consequence of the words of that truthful sage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हागॆये आगलॆंदु हेळि विबुधरु ऎल्लिंद बंदिद्दरो अल्लिगॆ तॆरळिदरु. त्रितनादरो प्रीतनागि तन्न मनॆगॆ सेरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेति चोक्त्वा विबुधा जग्मू राजन् यथागताः ॥ ४८ ॥  
@@ -1226,6 +1439,15 @@ Raised aloft by her, Trita came up and worshipped the denizens of heaven. The go
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ महातपस्वि ऋषियु तन्न अण्णंदिरन्नु भेटिमाडि क्रुद्धनागि कठोर मातुगळन्नाडि शपिसिदनु:
+
+“पशुलुब्धरागि नन्नन्नु बिट्टु ओडि होद नीविब्बरू अदे कोरॆदाडॆगळुळ्ळ प्राणिगळागि संचरिसि!
+
+निम्म पापकर्मदिंद नन्निंद शपितराद निम्म मक्कळू कूड गोलांगूल-करडि-वानररागि हुट्टुत्तारॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1261,6 +1483,11 @@ Raised aloft by her, Trita came up and worshipped the denizens of heaven. The go
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! हीगॆ हेळलु क्षणदल्लिये अवरु रूपदल्लि आ सत्यवादिय वचनदंतॆये आदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तेन तदा तेन क्षणादेव विशाम्पते ॥ ५२ ॥  
@@ -1286,6 +1513,11 @@ Raised aloft by her, Trita came up and worshipped the denizens of heaven. The go
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अमितविक्रांत हलायुधनु आ नीरन्नु स्पर्षिसि द्विजरन्नु पूजिसि विविध दानगळन्नित्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1318,6 +1550,11 @@ Raised aloft by her, Trita came up and worshipped the denizens of heaven. The go
 Of immeasurable prowess, Valadeva touched the waters of Udapana. And he gave away diverse kinds of wealth there and worshipped many Brahmanas. Beholding Udapana and applauding it repeatedly, Valadeva next proceeded to Vinasana which also was on the Sarasvati."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उदपानवन्नु नोडि पुनः पुनः अदन्नु प्रशंसिसुत्ता आ अदीनात्मनु सरस्वतियु कण्मरॆयागिद्द विनशन प्रदेशवन्नु तलुपिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उदपानं च तं वीक्ष्य प्रशस्य च पुनः पुनः॥५४॥  
@@ -1327,6 +1564,11 @@ Of immeasurable prowess, Valadeva touched the waters of Udapana. And he gave awa
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उदार चित्तवाले बलरामजी सरस्वती नदीके अन्तर्गत उदपानतीर्थका दर्शन करके उसकी बारंबार स्तुति-प्रशंसा करते हुए वहाँसे विनशनतीर्थमें चले गये॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शल्यपर्वदल्लि सारस्वतपर्वदल्लि बलदेवतीर्थयात्रायां त्रिताख्यान ऎन्नुव मूवत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

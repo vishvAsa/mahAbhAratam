@@ -14,6 +14,11 @@ title_full = "160 मन और इन्द्रियोंके संय�
 
 मन और इन्द्रियोंके संयमरूप दमका माहात्म्य
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मनस्सु मत्तु इंद्रियगळ संयमरूप दमॆय महात्म्यॆ (1-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,13 @@ title_full = "160 मन और इन्द्रियोंके संय�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'O grandsire, O thou of virtuous soul, what, indeed, is said to be productive of great merit for a person attentively engaged in the study of the Vedas and desirous of acquiring virtue?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “धर्मात्मा! पितामह! स्वाध्यायदल्लि यत्नशीलनागिरुव मत्तु धर्मवन्नाचरिसलु बयसुव ब्राह्मणनिगॆ इल्लि यावुदु श्रेयवॆंदु हेळलागिदॆ? [^bmr_12_154_154_1]
+
+[^bmr_12_154_154_1]: स्वाध्याये कृतयत्नस्य नरस्य च पितामह।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +74,11 @@ _युधिष्ठिरने पूछा—_ धर्मात्मा 
 <details><summary>Ganguli</summary>
 
 That which is regarded in this world as productive of high merit is of diverse kinds as set forth in the scriptures. Tell me, O grandsire, about that which is regarded as such both here and hereafter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितामह! इल्लि इदु श्रेयस्सु ऎन्नुव अनेक दर्शनगळु ई लोकदल्लिवॆ. आदरॆ नीनु ई लोक मत्तु परलोकगळल्लि यावुदन्नु श्रेयस्सॆंदु तिळिदिद्दीयो अदन्नु ननगॆ हेळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -95,6 +112,11 @@ That which is regarded in this world as productive of high merit is of diverse k
 The path of duty is long and has innumerable branches, O Bharata!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! धर्मद ई मार्गवु अत्यंत दॊड्डदु. इदक्कॆ अनेक कवलुगळिवॆ. ई धर्मगळल्लि यावुदु सर्वोत्तमवादुदु मत्तु अनुष्ठानयोग्यवादुदु ऎंदु हेळलागिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महानयं धर्मपथो बहुशाखश्च भारत।  
@@ -122,6 +144,13 @@ Amongst those duties what are those few that should, according to thee, be prefe
 [^g12_12_160_1_n1]: The word Sreyas has a peculiar meaning. It implies, literally, the best of all things; hence, ordinary, in such passages, it means beatitude or the highest happiness that one may acquire in heaven. It means also those acts of virtue by which that happiness may be acquired. It should never be understood as applicable to anything connected with earthly happiness, unless, of course, the context would imply it.
 
 "Bhishma said, 'I shall speak to thee of that by which thou mayst attain to high merit. Possessed as thou art of wisdom, thou shalt be gratified with the knowledge.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! तत्त्वतः अनेक शाखॆगळिरुव ई महा धर्मद परम मूलवु यावुदु? आयासगॊळ्ळदे अवॆल्लवन्नू हेळु.” [^bmr_12_154_154_2]
+
+[^bmr_12_154_154_2]: ब्रूह्यशेषतः ऎंब पाठांतरविदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -155,6 +184,11 @@ Amongst those duties what are those few that should, according to thee, be prefe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “निल्लु. निनगॆ नानु हेळुत्तेनॆ. अदरिंद नीनु श्रेयस्सन्नु पडॆदुकॊळ्ळबहुदु. अमृतवन्नु कुडिदरॆ हेगॆ पूर्ण तृप्तियागुत्तदॆयो हागॆ प्राज्ञनाद नीनु इदन्नु केळि ज्ञानतृप्तनागुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्त ते कथयिष्यामि येन श्रेयो ह्यवाप्स्यसि।  
@@ -178,6 +212,13 @@ _भीष्मजीने कहा—_ युधिष्ठिर! मै�
 <details><summary>Ganguli</summary>
 
 I will impart to thee, like a person gratified with having quaffed nectar. The rules of duty that have been uttered by the great Rishis, each relying upon his own wisdom, are many. The highest among them all is self-restraint. Those amongst the ancients that were acquainted with truth said that self-restraint leads to the highest merit. As regards the Brahmana in particular, self-restraint is his eternal duty. It is from self-restraint that he obtains the due fruition of his acts. Self-restraint, in his case, surpasses (in merit) charity and sacrifice and study of the Vedas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महर्षिगळु तम्म तम्म ज्ञानद अनुसार धर्मद ऒंदल्ल अनेक विधिगळन्नु हेळिद्दारॆ. दमॆ[^bmr_12_154_154_3]ये अवॆल्लवुगळ आधारवागिदॆ.
+
+[^bmr_12_154_154_3]: मनोनिग्रह अथवा संयम मत्तु इंद्रिय निग्रह अथवा संयम.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -205,6 +246,11 @@ I will impart to thee, like a person gratified with having quaffed nectar. The r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निश्चयदर्शी वृद्धरु दमॆये अत्यंत श्रेयस्करवादुदु ऎंदु हेळुत्तारॆ. विशेषवागि दमॆयु ब्राह्मणर सनातन धर्मवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमं निःश्रेयसं प्राहुर्वृद्धा निश्चितदर्शिनः।  
@@ -230,6 +276,13 @@ I will impart to thee, like a person gratified with having quaffed nectar. The r
 Self-restraint enhances (his) energy. Self-restraint is highly sacred. Through self-restraint a man becomes cleansed of all his sins and endued with energy, and as a consequence, attains to the highest blessedness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दमॆय कारणदिंदले अवनिगॆ अवन शुभ कर्मगळ यथाप्रकार सिद्धि प्राप्तवागुत्तदॆ. आदुदरिंद दमॆयु दान, यज्ञ मत्तु स्वाध्यायक्किंतलू हॆच्चिनदु. [^bmr_12_154_154_4]
+
+[^bmr_12_154_154_4]: दमात्तस्य ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमात् तस्य क्रियासिद्धिर्यथावदुपलभ्यते ।  
@@ -249,6 +302,11 @@ Self-restraint enhances (his) energy. Self-restraint is highly sacred. Through s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दमॆयु तेजस्सन्नु वर्धिसुत्तदॆ. दमॆयु परम पवित्रवादुदु. दमॆयिंद पापरहितनाद तेजोयुक्त पुरुषनु परमपदवन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -275,6 +333,11 @@ Self-restraint enhances (his) energy. Self-restraint is highly sacred. Through s
 We have not heard that there is any other duty in all the worlds that can equal self-restraint. Self-restraint, according to all virtuous persons, is the highest of virtues in this world. Through self-restraint, O foremost of men, a person acquires the highest happiness both here and hereafter. Endued with self-restraint, one acquires great virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दमॆय सदृशवाद बेरॆ याव धर्मवन्नू नावु लोकगळल्लि केळिल्ल. लोकदल्लि दमॆये परम धर्मवु. इदु सर्वधर्मिगळिगू प्रशस्तवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमेन सदृशं धर्मं नान्यं लोकेषु शुश्रुम॥  
@@ -294,6 +357,11 @@ We have not heard that there is any other duty in all the worlds that can equal 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्येंद्र! दमॆयिंद मरणानंतरवू परम सुखवन्नु पडॆदुकॊळ्ळुत्तानॆ. दमॆयिंद समायुक्तनादवनु महा परम धर्मवन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +390,11 @@ The self-restrained man sleeps in felicity and awakes in felicity, and moves thr
 The man who is without self-restraint always suffers misery.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनस्सु मत्तु इंद्रियगळन्नु निग्रहिसिद दांतनु सुखवागिये मलगुत्तानॆ, ऎच्चॆत्तिरुवागलू सुखवागिरुत्तानॆ मत्तु सुखवागिये लोककार्यगळल्लि तॊडगिरुत्तानॆ. अवन मनस्सू कूड प्रसन्नवागिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखं दान्तः प्रस्वपिति सुखं च प्रतिबुध्यते।  
@@ -341,6 +414,11 @@ The man who is without self-restraint always suffers misery.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्सु मत्तु इंद्रियगळन्नु निग्रहिसिकॊंडिरद अदांत पुरुषनु निरंतरवागि क्लेशगळन्नु अनुभविसुत्तानॆ. तन्नदे दोषदिंद इन्नू अनेक अनर्थगळन्नु सृष्टिसिकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -365,6 +443,11 @@ The man who is without self-restraint always suffers misery.
 <details><summary>Ganguli</summary>
 
 Such a man brings upon himself many calamities all born of his own faults.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नाल्कु आश्रमदवरिगू दमॆये उत्तम व्रतवॆंदु हेळलागिदॆ. ईग नानु दमॆयु उदयवागिरुववनल्लि काणुव लक्षणगळन्नु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -395,6 +478,11 @@ Such a man brings upon himself many calamities all born of his own faults.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्षमॆ, धीरतॆ, अहिंसॆ, समता, सत्यवादित्व, सरळतॆ, इंद्रिय विजय, दक्षतॆ, कोमलतॆ, लज्जॆ, स्थिरतॆ, उदारतॆ, क्रोधविल्लदिरुवुदु, संतोष, प्रिय मातु, यारिगू कष्टवन्नुंटुमाडदे इरुवुदु, मत्तु इन्नॊब्बर दोषगळन्नु हुडुकदिरुवुदु – ई सद्गुणगळु काणिसिकॊंडरॆ अदन्ने दमॆ ऎंदु हेळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षमा धृतिरहिंसा च समता सत्यमार्जवम्।  
@@ -422,6 +510,11 @@ Such a man brings upon himself many calamities all born of his own faults.
 <details><summary>Ganguli</summary>
 
 It has been said that in all the four modes of life self-restraint is the best of vows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! दांतनल्लि गुरुजनर कुरितु आदरद भाव, समस्त प्राणिगळ मेलॆ दयॆ मत्तु यारन्नू निंदिसदे इरुव स्वभावगळिरुत्तवॆ. काम, क्रोध, लोभ, दर्प, जडतॆ, जंब कॊच्चिकॊळ्ळुवुदु, मोह, ईर्ष्यॆ, अपमान ई दुर्गुणगळु दांतन बळियू सुळियुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -466,6 +559,11 @@ It has been said that in all the four modes of life self-restraint is the best o
 I shall now tell thee those indications whose sum total is called self-restraint. Forgiveness, patience, abstention from injury, impartiality, truth, sincerity, conquest of the senses, cleverness, mildness, modesty, steadiness, liberality, freedom from wrath, contentment, sweetness of speech, benevolence, freedom from malice,--the union of all these is self-restraint. It also consists, O son of Kuru, of veneration for the preceptor and universal compassion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनस्सु मत्तु इंद्रियगळन्नु नियंत्रणदल्लिट्टुकॊंडिरुववनिगॆ निंदॆयुंटागुवुदिल्ल. अवन मनस्सिनल्लि याव कामनॆगळू हुट्टुवुदिल्ल. अवनु सण्ण सण्ण वस्तुगळिगागि इन्नॊब्बर ऎदिरु कै चाचुवुदिल्ल अथवा तुच्छ विषय-सुखगळ अभिलाषॆयन्निट्टुकॊंडिरुवुदिल्ल. इन्नॊब्बर दोषगळन्नु नोडुवुदिल्ल. अवनु समुद्रदंतॆ अगाधवागियू गंभीरनागियू इरुत्तानॆ. समुद्रवु हेगॆ अनंत जलराशियन्नु पडॆदुकॊंडू तुंबि उक्कुवुदिल्लवो हागॆ अवनू कूड निरंतर धर्मसंचयदिंद तृप्तियन्ने हॊंदुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिन्दितो ह्यकामात्मा नाल्पेष्वर्थ्यनसूयकः ।  
@@ -494,6 +592,11 @@ I shall now tell thee those indications whose sum total is called self-restraint
 <details><summary>Ganguli</summary>
 
 The self-restrained man avoids both adulation and slander.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नानु निन्नॊडनॆ स्नेहदिंदिद्देनॆ, नीनु नन्नल्लि स्नेहदिंदिद्दीयॆ, अवरु नन्नल्लि अनुरक्तरागिद्दारॆ मत्तु नानु अवरल्लि” ई रीतिय पूर्व संबंध-संयोगगळन्नु दांतनु योचिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -527,6 +630,11 @@ The self-restrained man avoids both adulation and slander.
 Depravity, infamy, false speech, lust, covetousness, pride, arrogance, self-glorification, fear, envy and disrespect, ale all avoided by the self-restrained man.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि ग्रामीणर मत्तु वनवासिगळ सर्वप्रवृत्तिगळन्नु मत्तु निंदॆ-प्रशंसॆगळन्नु आश्रयिसिदे इरुववरु मोक्षवन्नु हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वाग्राम्यास्तथाऽऽरण्या याश्च लोके प्रवृत्तयः।  
@@ -547,6 +655,13 @@ Depravity, infamy, false speech, lust, covetousness, pride, arrogance, self-glor
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मैत्रीभावविरुव, शीलसंपन्न, इतररिगॆ सहायमाडुव, विविध संगगळिंद मुक्तनागिरुववनिगॆ मरणानंतर महा फलवु दॊरॆयुत्तदॆ. [^bmr_12_154_154_5]
+
+[^bmr_12_154_154_5]: प्रसन्नात्माऽत्मविच्च यः। ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मैत्रोऽथ शीलसम्पन्नः प्रसन्नात्माऽऽत्मविच्च यः।  
@@ -566,6 +681,11 @@ Depravity, infamy, false speech, lust, covetousness, pride, arrogance, self-glor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सदाचारी, शीलसंपन्न, प्रसन्नात्मा, आत्मज्ञानविरुववनु ई लोकदल्लि सत्कारगळन्नु पडॆदु मरणानंतर सद्गतियन्नु हॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -594,6 +714,11 @@ He never incurs obloquy. He is free from envy. He is never gratified with small 
 Practising universal friendliness, and possessed of virtuous behaviour, of cheerful soul and endued with knowledge of soul, and liberated from the diverse attachments of the earth, great is the reward that such a person obtains in the world to me. Of excellent conduct and observant of duties, of cheerful soul and possessed of learning and knowledge of self, such a man wins esteem while here and attains to a high end hereafter. All acts that are regarded as good on earth, all those acts that are practised by the righteous, constitute the path of the ascetic possessed of knowledge. A person that is good never deviates from that path.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदन्नु शुभकर्मवॆंदु हेळलागिदॆयो मत्तु सत्पुरुषरु हेगॆ नडॆदुकॊंडिद्दरो अदे ज्ञानयुक्त मुनिय धर्म. अदरिंद अवन धर्मवु ऎंदू नष्टवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्म यच्छुभमेवेह सद्भिराचरितं च यत्।  
@@ -618,6 +743,11 @@ Practising universal friendliness, and possessed of virtuous behaviour, of cheer
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनॆयिंद हॊरटु अरण्यवन्नु सेरि मृत्युकालवन्ने प्रतीक्षिसुत्ता संचरिसुव ज्ञानयुक्त जितेंद्रियनु ब्रह्मभाववन्नु हॊंदलु समर्थनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -649,6 +779,11 @@ Practising universal friendliness, and possessed of virtuous behaviour, of cheer
 Retiring from the world and betaking himself to a life in the woods, that learned person having a complete control over the senses who treads in that path, in quiet expectation of his decease, is sure to attain to the state of Brahma. He who has no fear of any creature and of whom no creature is afraid, has, after the dissolution of his body, no fear to encounter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अन्य जीविगळिगॆ अभयदायकनाद मत्तु अन्य जीविगळिगॆ भयपडद आ देहाभिमानरहित महात्मनिगॆ ऎल्लिंदलू भयविरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभयं यस्य भूतेभ्यो भूतानामभयं यतः।  
@@ -672,6 +807,11 @@ Retiring from the world and betaking himself to a life in the woods, that learne
 <details><summary>Ganguli</summary>
 
 He who exhausts his merits (by actual enjoyment) without seeking to store them up, who casts an equal eye upon all creatures and practises a course of universal friendliness, attains to Brahma. As the track of birds along the sky or of fowl over the surface of water cannot be discerned, even so the track of such a person (on earth) does not attract notice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु प्रारब्ध कर्मगळन्नु क्षीणिसिकॊळ्ळुत्तानॆ मत्तु हॊस कर्मगळन्नु संपादिसिकॊळ्ळुवुदिल्ल. सर्व भूतगळल्लियू समभाववन्निरिसि ऎल्लर मित्ररंतॆ अभयदान नीडुत्ता संचरिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -698,6 +838,11 @@ He who exhausts his merits (by actual enjoyment) without seeking to store them u
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आकाशदल्लि हारुव पक्षिगळ मत्तु नीरिनल्लि संचरिसुव जलचर जंतुगळ पादचिह्नॆयु हेगॆ काणलु सिगुवुदिल्लवो हागॆ ज्ञानिय गतियन्नु तिळिदुकॊळ्ळलू साध्यवागुवुदिल्ल. इदरल्लि संशयवे इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -730,6 +875,11 @@ He who exhausts his merits (by actual enjoyment) without seeking to store them u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! मनॆयन्नु तॊरॆदु मोक्षवन्नु अरसि होगुववनिगॆ अनंत वर्षगळ दिव्य तेजोमय लोकवु प्राप्तवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहानुत्सृज्य यो राजन् मोक्षमेवाभिपद्यते।  
@@ -751,6 +901,11 @@ He who exhausts his merits (by actual enjoyment) without seeking to store them u
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वकर्मगळन्नू त्यागमाडि, तपस्सन्नू त्यागमाडि, विविध विद्यॆगळन्नू त्यागमाडि , मत्तु सर्ववन्नू त्यागमाडि, कामगळन्नु तॊरॆदु प्रसन्नात्मनू शुचियू आगिरुववनिगॆ ई लोकदल्लि सत्कार मत्तु परलोकदल्लि स्वर्गवु दॊरॆयुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -792,6 +947,11 @@ He who exhausts his merits (by actual enjoyment) without seeking to store them u
 For him, O king, who abandoning home adopts the religion of emancipation, many bright worlds wait to be enjoyed for eternity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मराशियिंद उत्पन्ननागिरुव पितामह ब्रह्मन उत्तम धामवु हृदयगुहॆयल्लि अडगिकॊंडिदॆ. अदन्नु दमॆयिंदले नित्यवू पडॆदुकॊळ्ळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च पैतामहं स्थानं ब्रह्मराशिसमुद्भवम्।  
@@ -816,6 +976,11 @@ For him, O king, who abandoning home adopts the religion of emancipation, many b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव प्राणियॊडनॆयू विरोधविल्लद मत्तु ज्ञानस्वरूप आत्मनल्लि रमिसुत्तिरुव ज्ञानिगॆ ई लोकदल्लि पुनः जन्मताळुव भयविरुवुदिल्ल. हागिरुवाग अवनिगॆ परलोकद भयवु ऎल्लिंद?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -842,6 +1007,11 @@ For him, O king, who abandoning home adopts the religion of emancipation, many b
 If, abandoning all acts, abandoning penances in due course, abandoning the diverse branches of study, in fact, abandoning all things (upon which worldly men set their hearts), one becomes pure in his desires, liberated from all restraints, of cheerful soul, conversant with self, and of pure heart, one then wins esteem in this world and at last attains to heaven. That eternal region of the Grandsire which springs from Vedic penances, and which is concealed in a cave, can be won by only self-restraint. He who takes pleasure in true knowledge, who has become enlightened, and who never injures any creature, has no fear of coming back to this world, far less, any fear in respect of the others. There is only one fault in self-control. No second fault is noticeable in it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दमॆयल्लि ऒंदे ऒंदु दोषविदॆ. ऎरडनॆयदु इल्ल. अदु एनॆंदरॆ क्षमाशीलनागिरुवुदर कारणदिंद अवनन्नु जनरु असमर्थनॆंदु तिळिदुकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एक एव दमे दोषो द्वितीयो नोपपद्यते।  
@@ -865,6 +1035,11 @@ If, abandoning all acts, abandoning penances in due course, abandoning the diver
 <details><summary>Ganguli</summary>
 
 A person who has self-control is regarded by men as weak and imbecile. O thou of great wisdom, this attribute has only one fault. Its merits are many. By forgiveness (which is only another form of self-control), the man of self-control may easily acquire innumerable worlds. What need has a man of self-control for a forest?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञ! इदॊंदु दोषवे अदर महागुणवागिदॆ. क्षमॆयिंद सहिष्णुविगॆ विपुल लोकगळु सुलभवागुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -898,6 +1073,11 @@ A person who has self-control is regarded by men as weak and imbecile. O thou of
 Similarly, O Bharata, of what use is the forest to him that has no self-control? That is a forest where the man of self-control dwells, and that is even a sacred asylum.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! संयमियु अरण्यक्कॆ होगुव अवश्यकतॆयादरू एनिदॆ? मत्तु असंयमियु अरण्यक्कॆ होगुवुदरिंद लाभवादरू एनिदॆ? संयमियु ऎल्लिये इरलि अदे अवनिगॆ वन मत्तु आश्रमवु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दान्तस्य किमरण्येन तथाऽदान्तस्य भारत।  
@@ -928,6 +1108,11 @@ Similarly, O Bharata, of what use is the forest to him that has no self-control?
 "Vaisampayana continued, 'Hearing these words of Bhishma, Yudhishthira became highly gratified as if he had quaffed nectar. Again the king asked that foremost of virtuous men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भीष्मन ई मातन्नु केळि राजा युधिष्ठिरनु अमृतवन्नु कुडिदवनंतॆये संतृप्तनागि प्रहृष्टनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् भीष्मस्य वचनं श्रुत्वा राजा युधिष्ठिरः।  
@@ -953,6 +1138,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 That perpetuator of Kuru's race (questioned by his grandson) once more began to discourse cheerfully (on the topic raised).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+करूद्वह! अवनु पुनः धर्मभृतरल्लि श्रेष्ठ भीष्मनल्लि तपस्सिन कुरितु केळिदनु. आग भीष्मनु अवनिगॆ ई विषयदल्लि ऎल्लवन्नू हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनश्च परिपप्रच्छ भीष्मं धर्मभृतां वरम्।  
@@ -962,6 +1152,11 @@ That perpetuator of Kuru's race (questioned by his grandson) once more began to 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कुरुश्रेष्ठ! तत्पश्चात् उन्होंने धर्मात्माओंमें श्रेष्ठ भीष्मजी से पुनः तपस्याके विषयमें प्रश्न किया। तब भीष्मजीने उन्हें उसके विषयमें सब कुछ बताना आरम्भ किया॥३८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि आपद्धर्म पर्वदल्लि दमनकथन ऎन्नुव नूराऐवत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

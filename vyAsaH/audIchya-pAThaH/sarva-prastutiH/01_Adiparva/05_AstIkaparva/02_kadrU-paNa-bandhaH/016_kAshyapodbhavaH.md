@@ -18,6 +18,11 @@ title_full = "016 कद्रू और विनताको कश्यप�
 
 कद्रू और विनताको कश्यपजीके वरदानसे अभीष्ट पुत्रोंकी प्राप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कश्यपन पत्नियराद विनतॆ मत्तु कद्रुविगॆ संतानप्राप्ति (1-10). हुट्टिद अरुणनु तायि कद्रुविगॆ शापवित्तुदु (11-20). गरुडन जनन (21-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "016 कद्रू और विनताको कश्यप�
 (Astika Parva continued)
 
 "Saunaka said, 'O Sauti, relate once more in detail this history of the learned and virtuous Astika. Our curiosity for hearing it is great.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शौनकनु हेळिदनु: “सौति! नीनु हेळिद साधु कवि आस्तीकन परम कथॆयन्नु पुनः विस्तारवागि हेळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _शौनकजी बोले—_ सूतनन्दन! आप ज्ञ�
 O amiable one, thou speakest sweetly, with proper accent and emphasis; and we are well-pleased with thy speech. Thou speakest even as thy father. Thy sire was ever ready to please us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सौम्य! नीनु सरियाद अक्षरपदगळिंदॊडगूडि मधुरवागि कथॆयन्नु हेळुत्तीयॆ. तात! निन्न तंदॆय हागे इरुव निन्न मातुगळिंद नावु सुप्रीतरागिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मधुरं कथ्यते सौम्य श्लक्ष्णाक्षरपदं त्वया।  
@@ -93,6 +108,11 @@ O amiable one, thou speakest sweetly, with proper accent and emphasis; and we ar
 <details><summary>Ganguli</summary>
 
 Tell us now the story as thy father had related it.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न तंदॆयु नित्यवू नम्म शुश्रूषणॆयल्लि निरतनागिरुत्तिद्दनु. आदुदरिंद नीनु हेळुव आख्यानवन्नु निन्न तंदॆयु निनगॆ हेळिद हागॆये हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -128,6 +148,11 @@ Tell us now the story as thy father had related it.'
 <details><summary>Ganguli</summary>
 
 "Sauti said, 'O thou that art blest with longevity, I shall narrate the history of Astika as I heard it from my father.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “आयुष्मंत! नन्न तंदॆयु कथॆ हेळुवुदन्नु हेगॆ केळिद्दॆनो हागॆये ई आस्तीकन आख्यानवन्नु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -166,6 +191,19 @@ _उग्रश्रवाजीने कहा—_ आयुष्मन्!
 O Brahmana, in the golden age, Prajapati had two daughters. O sinless one, the sisters were endowed with wonderful beauty. Named Kadru and Vinata, they became the wives of Kasyapa. Kasyapa derived great pleasure from his two wedded wives and being gratified he, resembling Prajapati himself, offered to give each of them a boon. Hearing that their lord was willing to confer on them their choice blessings, those excellent ladies felt transports of joy. Kadru wished to have for sons a thousand snakes all of equal splendour. And Vinata wished to bring forth two sons surpassing the thousand offsprings of Kadru in strength, energy, size of body, and prowess. Unto Kadru her lord gave that boon about a multitude of offspring. And unto Vinata also, Kasyapa said, 'Be it so!' Then Vinata, having; obtained her prayer, rejoiced greatly. Obtaining two sons of superior prowess, she regarded her boon fulfilled. Kadru also obtained her thousand sons of equal splendour. 'Bear the embryos carefully,' said Kasyapa, and then he went into the forest, leaving his two wives pleased with his blessings.'
 
 "Sauti continued, 'O best of regenerate ones, after a long time, Kadru brought forth a thousand eggs, and Vinata two. Their maid-servants deposited the eggs separately in warm vessels.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण! हिंदॆ देवयुग[^bmr_01_014_14_1]दल्लि प्रजापति दक्षनिगॆ इब्बरु शुभ सुतॆयरिद्दरु.
+
+[^bmr_01_014_14_1]: कृतयुगद इन्नॊंदु हॆसरु देवयुग. ऒट्टु नाल्कु युगगळु – कृत (सत्य अथवा देव) युग, त्रेतायुग, द्वापर युग मत्तु कलि युग. कृतयुगद अवधियु 4,800 देववर्षगळु अथवा 17,28,000 मनुष्यवर्षगळु. इदरल्लि तला 400 देववर्षगळ ऎरडु संध्यॆगळू सेरिवॆ. त्रेतायुगद अवधियु 3,600 देववर्षगळु अथवा 12,96,000 मनुष्यवर्षगळु. इदरल्लि तला 300 देववर्षगळ ऎरडु संध्यॆगळू सेरिवॆ. द्वापरयुगद अवधियु 2,400 देववर्षगळु अथवा 8,64,000 मनुष्यवर्षगळु. इदरल्लि तला 200 देववर्षगळ ऎरडु संध्यॆगळू सेरिवॆ. कलियुगद अवधियु 1,200 देववर्षगळु अथवा 4,32,000 मनुष्यवर्षगळु. इदरल्लि तला 100 देववर्षगळ ऎरडु संध्यॆगळू सेरिवॆ. अवुगळ संध्यॆगळॊडनॆ ई नाल्कु युगगळु सेरि ऒंदु महायुगवॆनिसुत्तदॆ (12,000 देववर्षगळु अथवा 43,20,000 मनुष्यवर्षगळु). अंथह 1,000 महायुगगळु सेरि ऒंदु कल्प – ब्रह्मन हगलु अथवा रात्रि – ऎनिसुत्तदॆ. (विष्णुपुराण)
+
+ई तंगियरिब्बरू अद्भुत अनघ रूपवन्नु पडॆदिद्दरु. अवरु कश्यप[^bmr_01_014_14_2]न पत्नियरु: कद्रु मत्तु विनत. धर्मपत्निगळिंद परम सुखवन्नु हॊंदिद प्रजापतिसम पति कश्यपनु अवरीर्वरिगॆ प्रीतिय वरगळन्नित्तनु.
+
+[^bmr_01_014_14_2]: महर्षि कश्यपनु ब्रह्मन मानसपुत्र मत्तु ई वैवस्वत मन्वंतरद सप्तर्षिगळल्लि ऒब्बनु (सप्तर्षिगळल्लि इतररु अत्रि, वसिष्ठ, विश्वामित्र, जमदग्नि, भारद्वाज मत्तु गौतम). महाभारतदल्लि कश्यपनन्नु प्रजापतियॆंदू संबोधिसलागिदॆ. आयुर्वेदद ऒंदु मुख्य ग्रंथ कश्यप संहित अथवा जीवकीय तंत्रवु कश्यपन कृति. दक्षन हदिमूरु कन्यॆयरु (अदिति – आदित्यादि देवतॆगळ तायि, दिति-दैत्यर तायि, कद्रु-नागगळ तायि, दनु-दानवर तायि, अरिष्ठा-गंधर्वर तायि, सुरस, सुरभि-रुद्रर तायि, विनत-अरुण मत्तु गरुडर तायि, ताम्र, क्रोधवशा-पिशाचिगळ तायि, इरा, विश्वा मत्तु मुनी) कश्यपन पत्नियरु. कश्यपन इतर पत्नियरु श्येनी (जटायुविन तायि), उन्मति (संपातिय तायि), मत्तु रोहिणि (गोवुगळ तायि). परशुरामनु गॆद्द भूमियन्नु कश्यपनिगॆ धारॆयॆरॆदित्तुदरिंद भूमिगॆ काश्यपेय ऎन्नुव हॆसरु बंदितु. कश्यपनिंदले काश्मीरवॆंब हॆसरायितु.
+
+कश्यपनु उत्तम वरगळन्नु नीडलिद्दानॆ ऎंदु केळि आ वरस्त्रीयरिब्बरिगू अप्रतिम हर्ष मत्तु प्रीतियुंटायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -213,6 +251,11 @@ O Brahmana, in the golden age, Prajapati had two daughters. O sinless one, the s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कद्रुवु तेजस्सिनल्लि सरिसमराद सहस्र नागगळन्नु तन्न पुत्ररन्नागि केळिदळु. विनतॆयु कद्रुविन पुत्ररिगिंथ अधिक बलान्वित, ओजस्सु तेजस्सु मत्तु विक्रमगळल्लि अधिकराद इब्बरु पुत्ररन्नु केळिकॊंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वौ पुत्रौ विनता वव्रे कद्रूपुत्राधिकौ बले।  
@@ -237,6 +280,11 @@ O Brahmana, in the golden age, Prajapati had two daughters. O sinless one, the s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवर पति कश्यपनु कद्रु मत्तु विनतॆयरिगॆ “हागॆये आगलि” ऎंदु बेडिद असंख्य पुत्रर वरवन्नित्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +311,11 @@ O Brahmana, in the golden age, Prajapati had two daughters. O sinless one, the s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अधिकवीर्य सुतरन्नु पडॆद विनतॆ मत्तु सरिसम तेजोवंत सहस्र पुत्ररन्नु पडॆद कद्रु इब्बरू कृतकृत्यरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथावत् प्रार्थितं लब्ध्वा वरं तुष्टाभवत् तदा।  
@@ -287,6 +340,11 @@ O Brahmana, in the golden age, Prajapati had two daughters. O sinless one, the s
 <details><summary>Ganguli</summary>
 
 Five hundred years passed away, and the thousand eggs produced by Kadru burst and out came the progeny.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“गर्भवन्नु जागृतॆयल्लि धरिसि” ऎंदु हेळि, भार्यॆयरन्नु वरगळिंद संतुष्टगॊळिसि आ महातप कश्यपनु वनवन्नु सेरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -320,6 +378,11 @@ Five hundred years passed away, and the thousand eggs produced by Kadru burst an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विप्रेंद्र! बहळ कालद नंतर कद्रुवु ऒंदु साविर अंडगळिगॆ मत्तु विनतॆयु ऎरडु अंडगळिगॆ जन्मवित्तरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -358,6 +421,15 @@ _उग्रश्रवाजीने कहा—_ ब्रह्मन्!
 <details><summary>Ganguli</summary>
 
 But the twins of Vinata did not appear.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संतोषगॊंड अवर परिचारिकॆयरु आ अंडगळन्नु बेरॆबेरॆयाद बिसिबिसि पात्रॆगळल्लि इट्टरु. हीगॆ ऐदुनूरु वर्षगळु[^bmr_01_014_14_3] कळॆदवु.
+
+[^bmr_01_014_14_3]: ई रीतिय कालावधिगळु पुराणगळल्लि बहळष्टु बारि हेळल्पट्टिवॆ. इवे पुराणगळ प्रकार लोकद बेरॆ बेरॆ जीविगळिगॆ बेरॆ बेरॆ काल परिमाणगळ अळतॆयिदॆ. उदाहरणॆगॆ ऒंदु मानव वर्षवु पितृगळिगॆ ऒंदु दिनवॆंदू, मानवर 360 वर्षगळु ऒंदु देववर्षवॆंदू, 3,030 मनुष्य वर्षगळु सप्तर्षिगळ ऒंदु वर्षवॆंदू, 9,090 मनुष्य वर्षगळु धृवन ऒंदु वर्षवॆंदू हेळल्पट्टिदॆ.
+
+ऐदुनूरु वर्षगळ नंतर कद्रुविन मक्कळु अंडदिंद हरिदुबंदरु. आदरॆ विनतॆय ऎरडु अंडगळु ऒडॆयले इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -406,6 +478,13 @@ But the twins of Vinata did not appear.
 Vinata was jealous, and therefore she broke one of the eggs and found in it an embryo with the upper part developed but the lower one undeveloped. At this, the child in the egg became angry and cursed his mother, saying. 'Since thou hast prematurely broken this egg, thou shall serve as a slave.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग नाचिकॊंड पुत्रार्थि तपस्विनी विनतळु तन्न ऒंदु अंडवन्नु ऒडॆदळु मत्तु अदरल्लि अवळ पुत्रनन्नु कंडळु.
+
+मेलिन देह मात्र बॆळॆदु कॆळगिन भाग इन्नू बॆळॆयदे इद्द आ पुत्रनु रोषसंपन्ननागि तायिगॆ ई रीति शापवन्नित्तनॆंदु केळिद्देवॆ:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पुत्रार्थिनी देवी व्रीडिता च तपस्विनी ॥ १६ ॥  
@@ -444,6 +523,13 @@ Vinata was jealous, and therefore she broke one of the eggs and found in it an e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“माता! दुरासॆयिंद असम शरीरनाद नन्नन्नु ऒडॆदु हॊरतंदॆ. आदुदरिंद नीनु दासियागुत्तीयॆ.
+
+माता! इन्नु ऐदु साविर वर्षगळु ताळ्मॆयिंद ई इन्नॊंदु अंडवन्नु ऒडॆयदे कादरॆ अदरिंद हुट्टुव निन्न सुतनु निन्नन्नु दासत्वदिंद मुक्तगॊळिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पुत्रः क्रोधसंरब्धः शशापैनामिति श्रुतिः।  
@@ -477,6 +563,11 @@ Vinata was jealous, and therefore she broke one of the eggs and found in it an e
 Shouldst thou wait five hundred years and not destroy, or render the other egg half-developed, by breaking it through impatience, then the illustrious child within it will deliver thee from slavery! And if thou wouldst have the child strong, thou must take tender care of the egg for all this time!' Thus cursing his mother, the child rose to the sky.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माता! नीनु ई अंडवन्नु ऒडॆदु तपस्विय इन्नॊब्ब पुत्रनाद इवनन्नु नन्न हागॆ व्यंग देहवुळ्ळवनन्नागि माडदिद्दरॆ मात्र हीगागलु साध्य.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष च त्वां सुतो मातर्दासीत्वान्मोचयिष्यति।  
@@ -503,6 +594,13 @@ Shouldst thou wait five hundred years and not destroy, or render the other egg h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु विशिष्ट बलशालियागिरबेकॆंदु बयसुवॆयादरॆ नीनु ऐदुनूरु वर्षगळ पर्यंत अवनन्नु विशेषवागि प्रतिपालिसि कायबेकु[^bmr_01_014_14_4]. "
+
+[^bmr_01_014_14_4]: कद्रुवु तनगिंत मॊदले तायियादळॆंब असूयॆ मत्तु तन्न मॊट्टॆगळु तावागिये ऒडॆयुववरॆगॆ ताळ्मॆयिंद इल्लदे इरुवुदु इवॆरडू विनतॆयन्नु तन्न मगनिंदले शापग्रस्थनागुवंतॆ माडिदवु. ई रीति कुंतिगॆ तनगिंत मॊदले मगनादनॆंब असूयॆ मत्तु ताळ्मॆयन्नु कळॆदुकॊंडु गांधारियू कूड तन्न बसिरन्नु, हॆरिगॆयागुव मॊदले, ऒडॆदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -546,6 +644,13 @@ Shouldst thou wait five hundred years and not destroy, or render the other egg h
 O Brahmana, even he is the charioteer of Surya, always seen in the hour of morning!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति शापवन्नित्तु विनतॆय पुत्रनु अंतरिक्षवन्नेरिदनु. ब्राह्मण! सदा प्रभातसमयदल्लि काणुव अरुणने अवनु. [^bmr_01_014_14_5]
+
+[^bmr_01_014_14_5]: आदित्यरथमध्यास्ते सारथ्यं समकल्पयत्| अर्थात् अरुणनु आदित्यन रथदल्लि कुळितु अवन सारथ्यवन्नु वहिसिकॊंडनु ऎन्नुव ई श्लोकवु गोरखपुर संपुटदल्लिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं शप्त्वा ततः पुत्रो विनतामन्तरिक्षगः ॥ २२ ॥  
@@ -584,6 +689,11 @@ O Brahmana, even he is the charioteer of Surya, always seen in the hour of morni
 So ends the sixteenth section in the Astika Parva of the Adi Parva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुशार्दूल! यथाकालदल्लि पन्नगसूदन12 गरुडनू हुट्टिदनु. हुट्टिदाक्षण अवनु विनतॆयन्नु बिट्टु तन्न रॆक्कॆगळन्नेरि विधातनु अवनिगॆ नियमिसिद अहारवन्नु हुडुकुत्ता हॊरटनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गरुडोऽपि यथाकालं जज्ञे पन्नगभोजनः।  
@@ -595,6 +705,11 @@ So ends the sixteenth section in the Astika Parva of the Adi Parva.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर समय पूरा होनेपर सर्पसंहारक गरुडका जन्म हुआ। भृगुश्रेष्ठ! पक्षिराज गरुड जन्म लेते ही क्षुधासे व्याकुल हो गये और विधाताने उनके लिये जो आहार नियत किया था, अपने उस भोज्य पदार्थको प्राप्त करनेके लिये माता विनताको छोड़कर आकाशमें उड़ गये॥२४-२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि सर्पादीनामुत्पन्न ऎंब हदिनाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

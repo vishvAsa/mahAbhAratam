@@ -14,6 +14,11 @@ title_full = "242 गन्धर्वोंद्वारा दुर्य�
 
 गन्धर्वोंद्वारा दुर्योधन आदिकी पराजय और उनका अपहरण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुर्योधन, दुःशासन, मत्तु इतर योधरन्नू राजपत्नियरन्नू गंधर्वरु सॆरॆहिडिदु आकाशमार्गदल्लि कॊंडॊय्दुदु (1-12). दुर्योधनन अमात्यरु युधिष्ठिरनल्लि बंदु सहाय कोरिदाग भीमनु चुच्चुमातुगळिंद मूदलिसिद्दुदु (13-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "242 गन्धर्वोंद्वारा दुर्य�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "After that great warrior Karna had been routed by the Gandharvas, the whole of the Kuru army, O monarch, fled from the field in the very sight of Dhritarashtra's son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महाराज! गंधर्वरु महारथि कर्णनन्नु भग्नगॊळिसलु सेनॆयॆल्लवू धार्तराष्ट्रनु नोडुत्तिद्दंतॆये पलायनगैयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! अवरॆल्ल धार्तराष्ट्ररु ओडि होदुदन्नु नोडि दुर्योधननु पारांङ्मुखनागदे अल्लिये निंतनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान्‌ दृष्ट्वा द्रवतः सर्वान् धार्तराष्ट्रान् पराङ्‌मुखान्।  
@@ -78,6 +93,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गंधर्वर महासेनॆयु तन्न मेलॆरगुत्तिद्दुदन्नु नोडिद आ अरिंदमनु अवर मेलॆ महा शरवर्षवन्नु सुरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -110,6 +130,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 And beholding all his troops flying from the field of battle with their back to the foe, king Duryodhana refused to fly. Seeing the mighty host of the Gandharvas rushing towards him, that represser of foes poured down upon them a thick shower of arrows. The Gandharvas, however, without regarding that arrowy shower, and desirous also of slaying him, surrounded that car of his. And by means of their arrows, they cut off into fragments the yoke, the shaft, the fenders, the flagstaff, the three-fold bamboo poles, and the principal turret of his car.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शरवर्षवन्नु लक्षिसदे आ गंधर्वरु दुर्योधननन्नु संहरिसुव उद्देशदिंद ऎल्ल कडॆयिंदलू अवन रथवन्नु सुत्तुवरॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अचिन्त्य शरवर्षं तु गन्धर्वास्तस्य तं रथम्।  
@@ -135,6 +160,11 @@ And beholding all his troops flying from the field of battle with their back to 
 And they also slew his charioteer and horses, hacking them to pieces.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नॊग, आवरण, वरूथ, ध्वज मत्तु सारथि, कुदुरॆ, त्रिवेणु, मत्तु रथवन्नु ऎळ्ळिनष्टु सण्णगॆ पुडिपुडि माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युगमीषां वरूथं च तथैव ध्वजसारथी।  
@@ -158,6 +188,11 @@ And they also slew his charioteer and horses, hacking them to pieces.
 <details><summary>Ganguli</summary>
 
 And when Duryodhana, deprived of his car, fell on the ground, the strong-armed Chitrasena rushed towards him and seized him in such a way that it seemed his life itself was taken.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विरथनागि दुर्योधननु भूमिय मेलॆ बीळलु महाबाहु चित्रसेननु ओडिबंदु अवनन्नु सॆरॆ हिडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -190,6 +225,11 @@ And when Duryodhana, deprived of his car, fell on the ground, the strong-armed C
 And after the Kuru king had been seized, the Gandharvas, surrounding Dussasana, who was seated on his car, also took him prisoner.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अवनु बंधियागलु रथदल्लि निंतिद्द दुःशासनन्नु गंधर्वरु ऎल्लकडॆयिंद सुत्तुवरॆदु सॆरॆहिडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् गृहीते राजेन्द्र स्थितं दुःशासनं रथे।  
@@ -213,6 +253,11 @@ And after the Kuru king had been seized, the Gandharvas, surrounding Dussasana, 
 <details><summary>Ganguli</summary>
 
 And some Gandharvas seized Vivinsati and Chitrasena, and some Vinda and Anuvinda, while others seized all the ladies of royal household.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इतररु चित्रसेननन्नु करॆदुकॊंडु विविंशतिय मेलॆ, इतररु विंद-अनुविंदर मेलॆ मत्तु राजपत्नियरॆल्लर मेलॆ आक्रमण माडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -241,6 +286,11 @@ And some Gandharvas seized Vivinsati and Chitrasena, and some Vinda and Anuvinda
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वरिंद हॊडॆदोडिसल्पट्ट धार्तराष्ट्रन सेनॆयु मॊदले गायगॊंडवर सहित पांडवर बळि होयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैन्यं तद् धार्तराष्ट्रस्य गन्धर्वैः समभिद्रुतम्।  
@@ -260,6 +310,11 @@ And some Gandharvas seized Vivinsati and Chitrasena, and some Vinda and Anuvinda
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवर राजरु बंधिगळागलु मारुव बंडिगळु, वेश्यॆयरु, यान-वाहनगळॆल्लवू पांडवर शरणु हॊक्करु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -291,6 +346,13 @@ And some Gandharvas seized Vivinsati and Chitrasena, and some Vinda and Anuvinda
 <details><summary>Ganguli</summary>
 
 And the warriors of Duryodhana, who were routed by the Gandharvas, joining those who had fled first, approached the Pandavas (who were living in the vicinity). And after Duryodhana had been made captive, the vehicles, the shops, the pavilions, the carriages, and the draught animals, all were made over to the Pandavas for protection. And those soldiers said, 'The mighty-armed son of Dhritarashtra, possessed of great strength and handsome mien, is being taken away captive by the Gandharvas! Ye sons of Pritha, follow them! Dussasana, Durvishasa, Durmukha, and Durjaya, are all being led away as captives in chains by the Gandharvas, as also all the ladies of the royal household!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंधर्वरु आ प्रियदर्शन महाबाहु महाबल राजा धार्तराष्ट्रनन्नु कॊंडॊय्दरु मत्तु पार्थरु अवन हिंदॆये होदरु.
+
+दुःशासन, दुर्विषह, दुर्मुख, दुर्जय मत्तु राजपत्नियरॆल्लरू गंधर्वरिंद कट्टल्पट्टिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -329,6 +391,11 @@ _सैनिक बोले—_ कुन्तीकुमारो! हम�
 "Crying thus, the followers of Duryodhana, afflicted with grief and melancholy, approached Yudhishthira, desirous of effecting the release of the king. Bhima then answered those old attendants of Duryodhana, who, afflicted with grief and melancholy, were thus soliciting (the aid of Yudhishthira), saying, 'What we should have done with great efforts, arraying ourselves in line of battle, supported by horses and elephants hath, indeed, been done by the Gandharvas! They that come hither for other purposes, have been overtaken by consequences they had not foreseen! Indeed, this is the result of the evil counsels of a king who is fond of deceitful play! It hath been heard by us that the foe of a person who is powerless, is overthrown by others. The Gandharvas have, in an extraordinary way illustrated before our eyes the truth of this saying! It seems that there is still fortunately some person in the world who is desirous of doing us good who hath, indeed, taken upon his own shoulders our pleasant load, although we are sitting idly! The wretch had come hither to cast his eyes on us,--himself in prosperity while ourselves are sunk in adversity and emaciated by ascetic austerities and are exposed to wind, cold and heat. They that imitate the behaviour of that sinful and wretched Kaurava, are now beholding his disgrace! He that had instructed Duryodhana to do this, had certainly acted sinfully. That the sons of Kunti are not wicked and sinful, I tell it before you all!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति दुर्योधनन ऎल्ल अमात्यरु तम्म राजनिगॆ अरसि दीनस्वरदल्लि कूगुत्ता युधिष्ठिरनल्लिगॆ बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति दुर्योधनामात्याः क्रोशन्तो राजगृद्धिनः।  
@@ -354,6 +421,11 @@ _सैनिक बोले—_ कुन्तीकुमारो! हम�
 "And while Bhima, the son of Kunti, was speaking thus in a voice of sarcasm, king Yudhishthira told him, 'This is not time for cruel words!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग युधिष्ठिरनन्नु बेडुत्तिद्द व्यथित-दीन दुर्योधनन वृद्ध अमात्यरन्नुद्देशिसि भीमसेननु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्तथा व्यथितान् दीनान्‌ भिक्षमाणान् युधिष्ठिरम्।  
@@ -373,6 +445,11 @@ _सैनिक बोले—_ कुन्तीकुमारो! हम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नावे माडबेकादुदन्नु गंधर्वरु माडिदरॆंदरॆ तप्पु माडिदवरिगॆ शिक्षॆ दॊरॆदंतायितु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -425,6 +502,11 @@ _सैनिक बोले—_ कुन्तीकुमारो! हम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कॆट्ट सलहॆयिंद राजनु कॆट्ट द्यूतद आटवन्नाडिदनॆंदू, हेडिगळ द्वेषिगळन्नु इतररु कॆळगुरिळिसुत्तारॆ ऎंदू केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वेष्टारमन्ये क्लीबस्य पातयन्तीति नः श्रुतम्।  
@@ -450,6 +532,11 @@ _सैनिक बोले—_ कुन्तीकुमारो! हम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वर ई अमानुष कृत्यवन्नु नावु प्रत्यक्षवागि नोडिदॆवु. लोकदल्लि नम्म ऒळ्ळॆयदन्नु बयसुव पुरुषरिद्दारॆ मत्तु नावु हत्तिरवे निंतु नोडुत्तिरुवाग नम्म भारवन्नु कळॆदु संतोषवन्नु तंदिद्दारॆंदरॆ नम्म अदृष्ठवे सरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या लोके पुमानस्ति कश्चिदस्मत्प्रिये स्थितः।  
@@ -470,6 +557,11 @@ _सैनिक बोले—_ कुन्तीकुमारो! हम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुखवागिरुव आ दुर्मतियु नावु कष्टदल्लिरुवुदन्नु, छळि, गाळि, बिसिलुगळिंद बळलुवुदन्नु मत्तु तपस्सिनिंद सोतिरुवुदन्नु नोडलु बयसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शीतवातातपसहांस्तपसा चैव कर्शितान् ।  
@@ -489,6 +581,11 @@ _सैनिक बोले—_ कुन्तीकुमारो! हम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ अधर्मचारिणि दुरात्म कौरवन नडतॆयन्नु अनुसरिसुववरु पराभववन्नु काणुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -516,6 +613,11 @@ _सैनिक बोले—_ कुन्तीकुमारो! हम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन अधर्मक्कागिये अवनु ई रीतिय शिक्षॆगॊळगागिद्दानॆ. आ क्रूरि कौरवनिगॆ नीवे साक्षिगळागिरुविरि ऎंदु हेळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मो हि कृतस्तेन येनैतदुपशिक्षितम्।  
@@ -536,6 +638,11 @@ _सैनिक बोले—_ कुन्तीकुमारो! हम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति कोपदिंद मातनाडुत्तिरुव कौंतेय भीमसेननिगॆ राजनु “इदु गडुसागिरुव कालवल्ल” ऎंदु नुडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवाणं कौन्तेयं भीमसेनमपस्वरम्।  
@@ -545,6 +652,11 @@ _सैनिक बोले—_ कुन्तीकुमारो! हम�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कुन्तीनन्दन भीमसेनको इस प्रकार विकृत स्वरमें बात करते देख राजा युधिष्ठिरने कहा—‘भैया! यह कड़वी बातें कहनेका समय नहीं है’॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि घोषयात्रा पर्वदल्लि दुर्योधनादिहरणदल्लि इन्नूरामूवत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

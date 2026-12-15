@@ -20,6 +20,16 @@ title_full = "172 वसिष्ठजीकी सहायतासे रा
 
 वसिष्ठजीकी सहायतासे राजा संवरणको तपतीकी प्राप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+संवरण-तपतियर विवाह, हन्नॆरडु वर्षगळु गिरियल्लि विहार (1-13). राजनिल्लद राज्यदल्लि बरगाल, वसिष्ठनु तपतियॊंदिगॆ राजनन्नु हिंदॆ करॆदुकॊंडु बंदुदु (14-18). संवरणनल्लि कुरुविन जनन (19-23).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+संवरणनु सूर्यन कुरितु तपस्सन्नाचरिसिद्दुदु (1-11). अवन प्रार्थनॆयंतॆ ऋषि वसिष्ठनु सूर्यनल्लिगॆ तपतियन्नु संवरणनिगागि केळलु होदुदु (12-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +50,11 @@ title_full = "172 वसिष्ठजीकी सहायतासे रा
 (Chaitraratha Parva continued)
 
 "The Gandharva continued, 'Saying this, Tapati of faultless features, ascended the skies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंधर्वनु हेळिदनु: “हीगॆ हेळिद तक्षणवे आ अनिंदितॆयु मेलॆ होदळु मत्तु राजनु पुनः अल्लिये भूमिय मेलॆ बिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +85,11 @@ _गन्धर्व कहता है—_ अर्जुन! यों क
 <details><summary>Ganguli</summary>
 
 The monarch thereupon again fell down on the earth. His ministers and followers searching for him throughout the forest at length came upon him lying on that solitary spot, and beholding that excellent king, that mighty bowman, thus lying forsaken on the ground like a rainbow dropped from the firmament, his minister-in-chief became like one burnt by a flame of fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन अमात्य मत्तु अनुयायिगळु आ महावनदल्लि कालदल्लि शक्रध्वजवु बिद्दंतॆ भूमिय मेलॆ मूर्छितनागि बिद्दिद्द अवनन्नु कंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -104,6 +124,11 @@ The monarch thereupon again fell down on the earth. His ministers and followers 
 Advancing hastily with affection and respect, the minister raised that best of monarchs lying prostrate on the ground and deprived of his senses by desire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बॆळगुत्तिरुव अग्नियंतॆ निरश्वनागि क्षितियल्लि बिद्दिरुव महेष्वासनन्नु नोडिद अवनन्नु अवन सचिवनु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षितौ निपतितं काले शक्रध्वजमिवोच्छ्रितम्।  
@@ -135,6 +160,11 @@ Advancing hastily with affection and respect, the minister raised that best of m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+त्वरॆमाडि अवन बळि होगि स्नेहभावदिंद संभ्रमगॊंडु प्रज्ञॆ, वयस्सु, कीर्ति मत्तु दमदल्लि वृद्धनागिद्द अवनु काममोहित नृपतियन्नु भूमिय मेलॆ बिद्दिरुव सुतनन्नु तंदॆयु हेगो हागॆ भूमियिंद मेलॆत्तिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं समुत्थापयामास नृपतिं काममोहितम्।  
@@ -160,6 +190,11 @@ Advancing hastily with affection and respect, the minister raised that best of m
 <details><summary>Ganguli</summary>
 
 Old in wisdom as in age, old in achievements as in policy, the minister, after having raised the prostrate monarch, became easy (in mind). Addressing the king in sweet words that were also for his good, he said, 'Blest be thou, O sinless one! Fear not, O tiger among kings!' The minister thought that the monarch, that great feller of hostile ranks in battle, had been lying on the ground overcome with hunger, thirst, and fatigue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु मेलक्कॆत्तिद अमात्यनु उद्वेगवु हॊरटुहोगि ऎद्दुनिंतिरुव कल्याणकरनिगॆ ई रीतिय मधुर मातुगळन्नाडिदनु: “मनुजशार्दूल! अनघ! भयपडबेड! ऎल्लवू मंगळकरवागुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -193,6 +228,11 @@ Old in wisdom as in age, old in achievements as in policy, the minister, after h
 The old man then sprinkled over the crownless head of the monarch water that was cold and rendered fragrant with lotus-petals.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हलवारु शत्रुगळन्नु रणरंगदल्लि बीळिसुव नृपनु हसिवु बायारिकॆगळिंद बळलि महीतलदल्लि बिद्दिद्दानॆ ऎंदु अवनु योचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षुत्पिपासापरिश्रान्तं तर्कयामास वै नृपम्।  
@@ -212,6 +252,11 @@ The old man then sprinkled over the crownless head of the monarch water that was
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन मुकुटवन्नु मुट्टदॆये अवनु पुंडरीकसुगंधित तण्णनॆय नीरन्नु अवन तलॆय मेलॆ सिंचिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -249,6 +294,11 @@ The old man then sprinkled over the crownless head of the monarch water that was
 Slowly regaining his consciousness, the mighty monarch sent away all his attendants with the exception of his minister only.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुनः चेतरिसिकॊंड बलवान् नृपनु तन्न सचिव मात्रनन्नु बिट्टु उळिद ऎल्ल बलवन्नू विसर्जिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रत्यागतप्राणस्तद् बलं बलवान् नृपः।  
@@ -277,6 +327,11 @@ Slowly regaining his consciousness, the mighty monarch sent away all his attenda
 <details><summary>Ganguli</summary>
 
 After those attendants had retired at his command, the king sat upon the mountain-breast.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन आज्ञॆयंतॆ आ महाबलवु हॊरटुहोद नंतर राजनु पुनः गिरिप्रस्थदल्लि कुळितुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -309,6 +364,11 @@ After those attendants had retired at his command, the king sat upon the mountai
 Having purified himself duly, the king sat upon that chief of mountains, and began, with joined palms and upturned face, to worship Surya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ गिरिवरदल्लि अवनु शुचिर्भूतनागि अंजलीबद्धनागि भुजगळन्नु मेलक्कॆत्ति सूर्यनन्नु आराधिसुत्ता निंतुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्मिन् गिरिवरे शुचिर्भूत्वा कृताञ्जलिः।  
@@ -332,6 +392,11 @@ Having purified himself duly, the king sat upon that chief of mountains, and beg
 <details><summary>Ganguli</summary>
 
 King Samvarana, that smiter of all foes, thought also of his chief priest Vasishtha, that best of Rishis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ अमित्रघ्न नृप संवरणनु तन्न पुरोहित ऋषिसत्तम वसिष्ठनन्नु मनस्सिनल्लिये नॆनॆसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -365,6 +430,11 @@ King Samvarana, that smiter of all foes, thought also of his chief priest Vasish
 The king continued to sit there day and night without intermission.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हन्नॆरडु दिनगळ पर्यंत आ जनाधिपनु अदे स्थळदल्लि निंतुकॊंडिद्दनु. हन्नॆरडनॆय दिन आ विप्रर्षियु अल्लिगॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नक्तं दिनमथैकत्र स्थिते तस्मिञ्जनाधिपे।  
@@ -393,6 +463,11 @@ The king continued to sit there day and night without intermission.
 <details><summary>Ganguli</summary>
 
 The Brahmana sage Vasishtha came there on the twelfth day: that great Rishi of soul under perfect command knew at once by his ascetic power that the monarch had lost his senses in consequence of Tapati.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृपतियु तपतियल्लि मनस्सन्नु कळॆदुकॊंडिद्दानॆ ऎंदु दिव्य विधियिंद आ भावितात्म महानृषियु तिळिदुकॊंडनु. आग अवनिगॆ ऒळ्ळॆयदन्ने माडबेकॆंदु बयसिद आ धर्मात्मनु नियतात्म नृपतिसत्तमनल्लि मातनाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -446,6 +521,11 @@ The Brahmana sage Vasishtha came there on the twelfth day: that great Rishi of s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ मनुजेंद्रनु नोडुत्तिद्दंतॆये भगवानृषियु भास्करद्युति भास्करनन्नु नोडलु मेलॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तस्य मनुजेन्द्रस्य पश्यतो भगवानृषिः।  
@@ -470,6 +550,11 @@ The Brahmana sage Vasishtha came there on the twelfth day: that great Rishi of s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग सहस्रांशुवल्लि कृतांजलियागि निंतु विप्रनु “नानु वसिष्ठ!” ऎंदु तन्नन्नु ताने निवेदिसिकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -540,6 +625,11 @@ _फिर वसिष्ठजी बोले—_ जो अजन्मा, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग महातेजस्वि विवस्वतनु आ मुनिसत्तमनिगॆ “महर्षे! निनगॆ स्वागतवु! एनन्नु इच्छिसि बंदॆ हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -641,6 +731,11 @@ O thou of great good fortune, whatever thou demandest of me, O foremost of eloqu
 Thus addressed by Surya, the Rishi of great ascetic merit, bowing unto the god of light, replied, saying, 'O Vibhavasu, this thy daughter, Tapati, the younger sister of Savitri, I ask of thee for Samvarana!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठनु हेळिदनु: “विभावसो! संवरणनिगागि तपती ऎंब हॆसरिन निन्न मगळु मत्तु सावित्रिय तंगियन्नु केळिकॊंडु बंदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यैषा ते तपती नाम सावित्र्यवरजा सुता।  
@@ -660,6 +755,11 @@ _वसिष्ठजीने कहा—_ विभावसो! यह ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विहंगम! उदार मनस्कनाद, बृहत्कीर्ति, धर्म, मत्तु अर्थवन्नु हॊंदिरुव राज संवरणनु निन्न मगळिगॆ योग्य वरनागुत्तानॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -696,6 +796,11 @@ _वसिष्ठजीने कहा—_ विभावसो! यह ज�
 That monarch is of mighty achievements, conversant with virtue, and of high soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वनु हेळिदनु: “अवळन्नु अवनिगे कॊडबेकॆंदु मॊदले निश्चयिसिद्द सवितु दिवाकरनु आ विप्रनन्नु नमस्करिसि उत्तरिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स तदा तेन ददानीत्येव निश्चितः।  
@@ -725,6 +830,11 @@ That monarch is of mighty achievements, conversant with virtue, and of high soul
 <details><summary>Ganguli</summary>
 
 O firmament-ranger, Samvarana will make a worthy husband for thy daughter.' Thus addressed by the Rishi Vibhakara, resolved upon bestowing his daughter upon Samvarana, saluted the Rishi, and replied unto him, saying, 'Oh, Samvarana is the best of monarchs, thou art the best of Rishis, Tapati is the best of women.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नीनु ऋषिगळल्लि श्रेष्ठनु हेगो हागॆ राजरल्लि संवरणनु श्रेष्ठ मत्तु कन्यॆयरल्लि तपतियु श्रेष्ठॆ. हीगिरुवाग अवळन्नु बेरॆ ऎल्लि याकॆ कॊडबेकु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -766,6 +876,11 @@ O firmament-ranger, Samvarana will make a worthy husband for thy daughter.' Thus
 <details><summary>Ganguli</summary>
 
 What should we do, therefore, but bestow her on Samvarana?' With these words, the god Tapana, made over his daughter, Tapati, of every feature perfectly faultless, unto the illustrious Vasishtha to bestow her upon Samvarana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग स्वयं तपननु सर्वानवद्यांगि तपतियन्नु संवरणनिगागि महात्म वसिष्ठनिगॆ कॊट्टनु. महर्षियु कन्यॆ तपतियन्नु स्वीकरिसिदनु. अवनिंद बीळ्कॊंड वसिष्ठनु पुनः विख्यातकीर्ति कुरुगळ वृषभनिद्दल्लिगॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -817,6 +932,11 @@ And the great Rishi then accepted the girl, Tapati, and taking leave of Surya, c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मन्मथाविष्ठनागि अंतरात्मवन्ने अवळॊडनॆ कळुहिसिकॊट्टिद्द राजनु वसिष्ठनॊडनॆ बंदिद्द चारुहासिनि देवकन्यॆ तपतियन्नु नोडि अत्यधिक हर्षगॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्‌वा च देवकन्यां तां तपतीं चारुहासिनीम्।  
@@ -862,6 +982,11 @@ And the great Rishi then accepted the girl, Tapati, and taking leave of Surya, c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु द्वादश रात्रिगळ कृच्छ्रवन्नु पूरैसुत्तिद्दंतॆये विशुद्धात्म भगवानृषि वसिष्ठनु बंदनु. वरद, देव, गोपति, ईश्वरनन्नु तपस्सिनिंद आराधिसि वसिष्ठन तेजस्सिनिंद संवरणनु भार्यॆयन्नु पडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -928,6 +1053,11 @@ It was thus that king Samvarana obtained a wife after having worshipped with lik
 And that mighty bowman, that foremost one in Kuru's race having his curiosity greatly excited by what he heard of Vasishtha's ascetic power, asked the Gandharva, saying, 'I desire to hear of the Rishi whom thou hast mentioned as Vasishtha. O, tell me in full about him! O chief of the Gandharvas, tell me who this illustrious Rishi was that was the priest of our forefathers.' The Gandharva replied, 'Vasishtha is Brahma's spiritual (lit, mind-born) son and Arundhati's husband.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग देवगंधर्वसेवित आ श्रेष्ठ गिरियल्लिये आ नरर्षभनु विधिवत्तागि तपतिय पाणिग्रहण माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्मिन् गिरिश्रेष्ठे देवगन्धर्वसेविते ।  
@@ -951,6 +1081,11 @@ And that mighty bowman, that foremost one in Kuru's race having his curiosity gr
 <details><summary>Ganguli</summary>
 
 Ever difficult of being conquered by the very immortals, Desire and Wrath, conquered by Vasishtha's ascetic penances, used to shampoo his feet.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठन अनुज्ञॆयन्नु पडॆदु आ राजर्षियु तन्न भार्यॆयॊंदिगॆ अदे धराधरदल्लि कामिसिदनु. महीपालनु अदे सचिवनन्नु पुर, राष्ट्र, वाहन मत्तु सेनॆगळ मेल्विचारणॆगॆ नेमिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1003,6 +1138,11 @@ Though his wrath was excited by Viswamitra's offence, that high-souled Rishi did
 Afflicted at the loss of his sons, he did not, as though powerless, though really otherwise, do any dreadful act destructive of Viswamitra, Like the ocean transgressing not its continents, Vasishtha transgressed not (the laws of) Yama by bringing back his children from the domains of the king of the dead.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपतियिंद बीळ्कॊंड वसिष्ठनु हिंदिरुगिदनु. राजनादरो आ गिरियल्लि अमरनंतॆ विहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नृपतिं त्वभ्यनुज्ञाप्य वसिष्ठोऽथापचक्रमे ।  
@@ -1022,6 +1162,11 @@ Afflicted at the loss of his sons, he did not, as though powerless, though reall
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु तन्न पत्नियॊडनॆ हन्नॆरडु वर्षगळु आ गिरिय काननगळल्लि मत्तु जलदल्लि रमिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1048,6 +1193,11 @@ Afflicted at the loss of his sons, he did not, as though powerless, though reall
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ राजन पुर मत्तु राष्ट्रद ऎल्लॆडॆयल्लियू हन्नॆरडु वर्षगळ पर्यंत सहस्राक्षनु मळॆयन्नु सुरिसलिल्ल1.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1146,6 +1296,11 @@ Afflicted at the loss of his sons, he did not, as though powerless, though reall
 It was by obtaining that illustrious one who had conquered his own self that Ikshvaku and other great monarchs acquired the whole earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बरगाल पीडितरागि सुखवन्ने काणद नररु शवगळागि प्रेतराजन पुरवन्नु मुत्तुवंतॆ मुत्तिगॆ हाकिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्मिन् पुरे राष्ट्रे त्यक्तदारपरिग्रहाः।  
@@ -1189,6 +1344,11 @@ It was by obtaining that illustrious one who had conquered his own self that Iks
 <details><summary>Ganguli</summary>
 
 And, O prince of Kuru's race, it was by obtaining Vasishtha, that best of Rishis as their priest, that those monarchs performed many grand sacrifices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ दृश्यवन्नु नोडिद धर्मात्म भगवानृषि वसिष्ठनु राजशर्दूलनिद्दल्लिगॆ होगि हन्नॆरडु वर्षगळु राज्यदिंद हॊरगॆ वासिसुत्तिद्द आ पार्थिव शार्दूलनन्नु तपतिय सहित पुरक्कॆ मरळि करॆतंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1238,6 +1398,11 @@ And, O prince of Kuru's race, it was by obtaining Vasishtha, that best of Rishis
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ नृपतिशार्दूलनु पुनः नगरवन्नु प्रवेशिसिद नंतर सुरारिहनु अल्लि मॊदलिनंतॆये मळॆयन्नु सुरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् नृपतिशार्दूले प्रविष्टे नगरं पुनः।  
@@ -1257,6 +1422,11 @@ And, O prince of Kuru's race, it was by obtaining Vasishtha, that best of Rishis
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भावितात्म पार्थिव मुख्यन मूलक अवर राष्ट्र मत्तु पुरवु परम संतसवन्नु हॊंदितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1286,6 +1456,11 @@ And, O prince of Kuru's race, it was by obtaining Vasishtha, that best of Rishis
 <details><summary>Ganguli</summary>
 
 And, O best of the Pandavas, that regenerate Rishi assisted these monarchs in the performance of their sacrifices like Vrihaspati assisting the immortals. Therefore, look ye for some accomplished and desirable Brahmana conversant with the Vedas and in whose heart virtue prevails, to appoint as your priest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पत्नि तपतिय सहित नराधिपनु इन्नू हन्नॆरडु वर्षगळु मरुत्पति शक्रन हागॆ यज्ञगळन्नु नॆरवेरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1318,6 +1493,11 @@ And, O best of the Pandavas, that regenerate Rishi assisted these monarchs in th
 A Kshatriya of good lineage, desirous of extending his dominions by conquering the earth, should, O Partha, first appoint a priest. He who is desirous of conquering the earth should have a Brahmana before him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! ई रीति तपति ऎंब हॆसरिन महाभागॆयु निन्न पूर्वजळागिद्दळु. आ वैवस्वतियिंदागि नीनु तापत्य ऎंदु करॆयल्पडुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमासीन्महाभागा तपती नाम पौर्विकी।  
@@ -1341,6 +1521,11 @@ _गन्धर्व कहता है—_ कुन्तीनन्दन
 <details><summary>Ganguli</summary>
 
 Therefore, O Arjuna, let some accomplished and learned Brahmana, who has his senses under complete control and who is conversant with religion, profit and pleasure, be your priest.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप संवरणनु अवळल्लि कुरुवन्नु पडॆदनु. अर्जुन! तपतियिंदागि तापसिगळल्लि श्रेष्ठनाद नीनु तापत्यनादॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1376,6 +1561,16 @@ Therefore, O Arjuna, let some accomplished and learned Brahmana, who has his sen
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतश्रेष्ठ उन्हीं कुरुसे उत्पन्न होनेके कारण आप सब लोग ‘कौरव’ तथा ‘कुरुवंशी’ कहलाते हैं। इसी प्रकार पुरुसे उत्पन्न होनेके कारण ‘पौरव’, अजमीढकुलमें जन्म लेनेसे ‘आजमीढ’ तथा भरतकुलमें उत्पन्न होनेसे ‘भारत’ कहलाते हैं। इस प्रकार आपलोगोंकी वंशजननी तपतीका सारा पुरातन वृत्तान्त मैंने बता दिया। अब आपलोग पुरोहितको आगे रखकर इस पृथ्वीका पालन एवं उपभोग करें।
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि चैत्रपर्वदल्लि तपत्युपाख्यानसमाप्तियल्लि नूराअरवत्त्मूरनॆय अध्यायवु.
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि चैत्रपर्वदल्लि तपत्युपाख्यानदल्लि नूराअरवत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

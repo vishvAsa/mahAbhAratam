@@ -14,6 +14,11 @@ title_full = "185 देवताओंके मना करनेसे भ�
 
 देवताओंके मना करनेसे भीष्मका प्रस्वापनास्त्रको प्रयोगमें न लाना तथा पितर, देवता और गंगाके आग्रहसे भीष्म और परशुरामके युद्धकी समाप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीष्मनु प्रस्वापवन्नु प्रयोगिसबेकॆंदिरुवाग वसुगळॊंदिगॆ नारदनु अवनन्नु तडॆदु, भीष्मनू परशुरामनू युद्धदिंद हिंदॆ सरियुवंतॆ माडिदुदु (1-36).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "185 देवताओंके मना करनेसे भ�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'When I had formed this resolution, O king, a din of tumultuous voices arose in the sky.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजन्! आग “कौरवनंदन! भीष्म! प्रस्वापवन्नु प्रयोगिसबेड!” ऎंदु दिवियल्लि महा हलहल शब्धवु केळिबंदितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _भीष्मजी कहते हैं—_ राजन्! कौरव�
 And it said,--O son of Kuru's race, do not let off the Praswapa weapon!--Notwithstanding this, I still aimed that weapon at Bhrigu's descendant. When I had aimed it, Narada addressed me, saying, 'Yonder, O Kauravya, stay the gods in the sky! Even they are forbidding thee today!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळिदरू नानु आ अस्त्रवन्नु भृगुनंदनन मेलॆ गुरियिट्टॆनु. नानु प्रस्वापवन्नु प्रयोगिसुवुदरल्लिरुवाग नारदनु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयुञ्जमेव चैवाहं तदस्त्रं भृगुनन्दने।  
@@ -94,6 +109,11 @@ And it said,--O son of Kuru's race, do not let off the Praswapa weapon!--Notwith
 <details><summary>Ganguli</summary>
 
 Do not aim the Praswapa weapon! Rama is an ascetic possessed of Brahma merit, and he is, again, thy preceptor!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कौरव्य! योचिसु! देवगणगळु दिवियल्लि निंतिरुवरु. इंदु अवरू कूड निन्नन्नु तडॆयुत्तिद्दारॆ. प्रस्वापवन्नु प्रयोगिसबेड!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -121,6 +141,11 @@ Do not aim the Praswapa weapon! Rama is an ascetic possessed of Brahma merit, an
 Never, Kauravya, humiliate him.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! रामनु तपस्वी, ब्रह्मण्य, ब्राह्मण मत्तु निन्न गुरु. ऎंदू अवन अपमानवन्नु माडबेड!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामस्तपस्वी ब्रह्मण्यो ब्राह्मणश्च गुरुश्च ते।  
@@ -140,6 +165,11 @@ Never, Kauravya, humiliate him.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग नानु दिवियल्लिद्द आ ऎंटु ब्रह्मवादिगळन्नु नोडिदॆनु. राजेंद्र! अवरु मुगुळ्नगुत्ता मॆल्लनॆ ननगॆ हेळिदरु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -166,6 +196,11 @@ Never, Kauravya, humiliate him.'
 While Narada was telling me this, I beheld those eight utterers of Brahma stationed in the sky. Smilingly, O king, they said unto me slowly,--O chief of the Bharatas, do even what Narada sayeth. Even that, O best of Bharata's race, is highly beneficial to the world!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भरतश्रेष्ठ! भरतर्षभ! नारदनु हेळिदंतॆये माडु. इदु लोकगळिगॆ परम श्रेयस्सन्नु तरुत्तदॆयॆंदु तिळि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाऽऽह भरतश्रेष्ठ नारदस्तत् तथा कुरु।  
@@ -189,6 +224,11 @@ While Narada was telling me this, I beheld those eight utterers of Brahma statio
 <details><summary>Ganguli</summary>
 
 I then withdrew that great weapon called Praswapa and invoked according to the ordinance the weapon called Brahma in the combat. Beholding the Praswapa weapon withdrawn, O lion among kings, Rama was in great huff, and suddenly exclaimed, 'Wretch that I am, I am vanquished, O Bhishma!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग नानु स्वापनवन्नु हिंदॆ तॆगॆदुकॊंडॆनु. आ युद्धदल्लि यथाविधियागि ब्रह्मास्त्रवन्नु बॆळगिसिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -224,6 +264,11 @@ I then withdrew that great weapon called Praswapa and invoked according to the o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजपुत्र! आ अस्त्रवन्नु हिंदॆ तॆगॆदुकॊंडुदुदन्नु नोडिद रामनु रोषगॊंडु “मंदबुद्धियवनाद नानु भीष्मनिंद गॆल्लल्पट्टॆ!” ऎंदु हेळि ऒम्मॆले युद्धवन्नु त्यजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रामो हृषितो राजसिंह  
@@ -258,6 +303,11 @@ I then withdrew that great weapon called Praswapa and invoked according to the o
 Then Jamadagni's son behold before him his venerable father and his father's fathers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग जामदग्नियु तन्न तंदॆयन्नू इतर पितृगळन्नू नोडिदनु. अवरु अवनन्नु सुत्तुवरॆदु निंतु ई सांत्वनद मातुगळन्नाडिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽपश्यत् पितरं जामदग्न्यः  
@@ -290,6 +340,11 @@ Then Jamadagni's son behold before him his venerable father and his father's fat
 They stood surrounding him there, and addressed him in these words of consolation, 'O sire, never display such 'rashness again, the rashness, viz., of engaging in battle with Bhishma, or especially with any Kshatriya, O descendant of Bhrigu's race, to fight is the duty of a Kshatriya! Study (of the Vedas) and practice of vows are the highest wealth of Brahmanas! For some reason, before 'this, thou hadst been ordered by us to take up weapons. Thou hadst then perpetrated that terrible and unbecoming feat. Let this battle with Bhishma be thy very last, for enough of it thou hadst already. O thou of mighty arms, leave the combat. Blessed be thou, let this be the very last instance of thy taking up the bow!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“वत्स! साहसियॊंदिगॆ इंतह साहसवन्नु – विशेषतः भीष्मनंतह क्षत्रियनॊंदिगॆ युद्ध माडलु - ऎंदू माडबेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा स्मैवं साहसं तात पुनः कार्षीः कथंचन।  
@@ -309,6 +364,11 @@ _पितरोंने कहा—_ तात! फिर कभी किस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भृगुनंदन! युद्धमाडुवुदादरो क्षत्रियर धर्म. स्वाध्याय व्रतचर्यॆगळु ब्राह्मणर परम धन.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -330,6 +390,11 @@ _पितरोंने कहा—_ तात! फिर कभी किस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ यावुदो कारणदिंद नावु निनगॆ शस्त्रधारणद उपदेशवन्नु नीडिद्दॆवु. अदरिंद नीनु उग्र कार्यवन्नु ऎसगिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं निमित्ते कस्मिंश्चिदस्माभिः प्रागुदाहृतम्।  
@@ -349,6 +414,11 @@ _पितरोंने कहा—_ तात! फिर कभी किस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वत्स! भीष्मनॊडनॆ माडिद ई युद्धदॊंदिगॆ निन्न युद्धगळन्नु मुगिसु. महाबाहो! साकष्टु युद्ध माडिद्दीयॆ. इन्नु निल्लिसु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -378,6 +448,15 @@ _पितरोंने कहा—_ तात! फिर कभी किस
 <details><summary>Ganguli</summary>
 
 O invincible one, throw thy bow aside, and practice ascetic austerities, O thou of Bhrigu's race! Behold, Bhishma, the son of Santanu, is forbidden by all the gods! They are endeavouring to pacify him, repeatedly saying,--Desist from this battle! Do not light with Rama who is thy preceptor. It is not proper for thee, O perpetuator of Kuru's race, to vanquish Rama in battle! O son of Ganga, show this Brahmana every honour on the field of battle! As regards thee, we are thy superiors and therefore forbid thee!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निनगॆ मंगळवागलि! इदन्नु समाप्तगॊळिसु. दुर्धर्ष! भार्गव! धनुर्धारणॆयन्नु विसर्जिसि तपस्सन्नु तपिसु!
+
+ई शांतनव भीष्मनन्नु ऎल्ल देवतॆगळू तडॆयुत्तिद्दारॆ. ई रणदिंद हिंदिरुगु ऎंदु प्रचोदिसुत्तिद्दारॆ.
+
+पुनः पुनः “रामनॊंदिगॆ होराडबेड. अवनु निन्न गुरु” ऎंदू, “कुरूद्वह! रामनन्नु रणदल्लि गॆल्ललु निनगॆ अथवा अन्यरिगॆ साध्यविल्ल! गांगेय! रणदल्लि ब्राह्मणनन्नु गौरविसु!” ऎंदू हेळुत्तिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -425,6 +504,11 @@ O invincible one, throw thy bow aside, and practice ascetic austerities, O thou 
 Bhishma is one of the foremost of Vasus! O son, it is fortunate, that thou art still alive!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निनगॆ नावु गुरुगळु. आदुदरिंद निन्नन्नु तडॆयुत्तिद्देवॆ. पुत्रक! भीष्मनु वसुगळल्लिये श्रेष्ठनादवनु. अदृष्ट! नीनु बदुकिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयं तु गुरवस्तुभ्यं तस्मात् त्वां वारयामहे ॥ १७ ॥  
@@ -454,6 +538,11 @@ Bhishma is one of the foremost of Vasus! O son, it is fortunate, that thou art s
 <details><summary>Ganguli</summary>
 
 Santanu's son by Ganga--a celebrated Vasu as he is,--how can he be defeated by thee? Desist, therefore, O Bhargava!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शंतनु पुत्र गांगेयनु महायशस्वि वसुगळल्लॊब्बनु. राम! अवनन्नु नीनु हेगॆ रणदल्लि गॆल्ललु शक्य? हिंदॆ सरि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -489,6 +578,13 @@ Santanu's son by Ganga--a celebrated Vasu as he is,--how can he be defeated by t
 That foremost of the Pandavas, Arjuna, the mighty son of Indra, hath been ordained by the Self-create to be the slayer of Bhishma!'
 
 "Bhishma continued, 'Thus addressed by his own ancestors, Rama answered them, saying, 'I cannot give up the combat. Even this is the solemn vow I have made. Before this, I never left the field, giving up battle! Ye grandsires, if you please, cause Ganga's son to desist from the fight!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवश्रेष्ठ, पुरंदरसुत, बली, नर, पजापति, वीर, पूर्वदेव, सनातन, सव्यसाचि, मूरु कालबंदाग लोकगळल्लियू वीर्यवंतनॆंदु विख्यातनाद अर्जुननु इवन मृत्युवागुत्तानॆ ऎंदु स्वयंभुवु विहिसिद्दानॆ[^bmr_05_186_186_1].”
+
+[^bmr_05_186_186_1]: अर्जुननु तनगॆ मृत्युवागुत्तानॆंदु युद्धद मॊदले भीष्मनिगॆ तिळिदित्तु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -527,6 +623,11 @@ That foremost of the Pandavas, Arjuna, the mighty son of Indra, hath been ordain
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळिद तंदॆ मत्तु पितृगळिगॆ रामनु हेळिदनु: “नानु युद्धदिंद हिंदॆ सरियुवुदिल्लवॆंदु व्रतवन्निट्टुकॊंडिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स पितृभिः पितॄन् रामोऽब्रवीदिदम्।  
@@ -551,6 +652,11 @@ _भीष्मजी कहते हैं—_ राजन्! पितर�
 <details><summary>Ganguli</summary>
 
 As regards myself, I can, by no means, desist from the combat!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई हिंदॆ नानु ऎंदू रणद नॆत्तियिंद हिंजरिदिरलिल्ल. बेकादरॆ पितामहरु आपगेयनन्नु युद्धदिंद हिंदॆसरिसि. नानु मात्र ऎंदू युद्धदिंद हिंदॆसरियुवुदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -584,6 +690,11 @@ As regards myself, I can, by no means, desist from the combat!'
 <details><summary>Ganguli</summary>
 
 Hearing these words of his, O king, those ascetics with Richika at their head, coming to me with Narada in their company, told me, 'O sire, desist from battle! Honour that foremost of Brahmanas!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग ऋचीकन मुंदाळुत्वदल्लि नारदनू सेरि मुनिगळु ऒट्टागि बंदु ननगॆ हेळिदरु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -621,6 +732,15 @@ Hearing these words of his, O king, those ascetics with Richika at their head, c
 <details><summary>Ganguli</summary>
 
 For the sake of Kshatriya morality, I replied unto them, saying. Even this is the vow I have taken in this world, viz., that I would never desist from battle turning my back, or suffer my back to be wounded with arrows! I cannot, from temptation or distress, or fear, or for the sake of wealth, abandon my eternal duty! Even this is my fixed resolution!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“मगू! रणदिंद हिंदॆसरि. द्विजोत्तमनन्नु गौरविसु.” “इल्ल” ऎंदु नानु क्षत्रधर्मवन्नु अपेक्षिसदॆये अवरिगॆ हेळिदॆनु.
+
+“लोकदल्लि इदु नन्न व्रत! नानु ऎंदू युद्धदिंद बॆन्नमेलॆ बाणगळिंद पॆट्टु तिन्नदे विमुखनागि हिंदिरुगुवुदिल्लवॆंदु!
+
+इदन्नु नानु शाश्वतवागि लोभक्कागली, कार्पण्यदिंदागली, भयदिंदागली, अर्थक्कागली त्यजिसुवुदिल्ल ऎंदु नन्न बुद्धियु निश्चयिसिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -662,6 +782,13 @@ For the sake of Kshatriya morality, I replied unto them, saying. Even this is th
 Then all those ascetics with Narada at their head, O king, and my mother Bhagirathi, occupied the field of battle (before me). I, however, stayed quietly with arrows and bow as before, resolved to fight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग नृप! नारदप्रमुख मुनिगळॆल्लरू मत्तु नन्न मातॆ भागीरथियू रणमध्यवन्नु प्रवेशिसिदरु.
+
+आगलू नानु मॊदलिनंतॆ शरवन्नु धनुस्सिगॆ हूडिद्दॆ, दृढनिश्चयनागि आहवदल्लि युद्धमाडलु निंतिद्दॆ. आग अवरु ऎल्लरू ऒट्टिगॆ इन्नॊम्मॆ भृगुनंदन रामनिगॆ हेळिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते मुनयः सर्वे नारदप्रमुखा नृप ॥ २७ ॥  
@@ -698,6 +825,11 @@ Then all those ascetics with Narada at their head, O king, and my mother Bhagira
 <details><summary>Ganguli</summary>
 
 They then once more turned towards Rama and addressed him, saying. 'The hearts of Brahmanas are made of butter. Be pacified, therefore, O son of Bhrigu's race! O Rama, O Rama, desist from this battle, O best of Brahmanas! Bhishma is incapable of being slain by thee, as indeed, thou, O Bhargava, art incapable of being slain by him!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भार्गव! विप्रर हृदयवु बॆण्णॆयिंद्दंतॆ. शांतनागु! राम! राम! द्विजोत्तम! ई युद्धदिंद हिंदॆसरि! भार्गव! भीष्मनिंद नीनु अवध्य. भीष्मनू निन्निंद अवध्य.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -739,6 +871,11 @@ They then once more turned towards Rama and addressed him, saying. 'The hearts o
 Saying these words while they stood obstructing the field, the Pitris caused that descendant of Bhrigu's race to place aside his weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अवरॆल्लरू युद्धवन्नु तडॆदरु मत्तु पितृगळु भृगुनंदननन्नु शस्त्रवन्नु कॆळगिडुवंतॆ माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवन्तस्ते सर्वे प्रतिरुध्य रणाजिरम्।  
@@ -770,6 +907,11 @@ Saying these words while they stood obstructing the field, the Pitris caused tha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग नानु पुनः मेलेरुत्तिरुव दीप्यमान ग्रहगळंतिद्द आ ऎंटु ब्रह्मवादिगळन्नु नोडिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं पुनरेवाथ तानष्टौ ब्रह्मवादिनः।  
@@ -795,6 +937,11 @@ Saying these words while they stood obstructing the field, the Pitris caused tha
 Just at this time I once more beheld those eight utterers of Brahma, blazing with effulgence and resembling bright stars risen on the firmament. Stationed for battle as I was, they said these words unto me with great affection, 'O thou of mighty arms, go unto Rama who is thy preceptor!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग समरदल्लि निंतिद्द ननगॆ प्रीतियिंद हेळिदरु: “महाबाहो! गुरु रामनल्लिगॆ होगि लोकक्कॆ हितवादुदन्नु माडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते मां सप्रणयं वाक्यमब्रुवन् समरे स्थितम्।  
@@ -814,6 +961,11 @@ Just at this time I once more beheld those eight utterers of Brahma, blazing wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुहृदयर मातिनंतॆ रामनु हिंदॆसरिदुदन्नु नोडि लोकगळ हितवन्नु माडलोसुग ननगॆ हेळिद मातन्नु अनुसरिसिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -846,6 +998,11 @@ Just at this time I once more beheld those eight utterers of Brahma, blazing wit
 Do what is beneficial to all the worlds. Beholding then that Rama had desisted owing to the words of his well-wishers, I also, for the good of the worlds, accepted the words of my well-wishers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग तुंबा गायगॊंडिद्द नानु रामन बळि होगि वंदिसिदॆनु. महातपस्वि रामनादरो प्रीतियिंद मुगुळ्नगुत्ता ननगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं राममासाद्य ववन्दे भृशविक्षतः।  
@@ -869,6 +1026,11 @@ Do what is beneficial to all the worlds. Beholding then that Rama had desisted o
 <details><summary>Ganguli</summary>
 
 Though mangled exceedingly, I still approached Rama and worshipped him. The great ascetic Rama then, smilingly, and with great affection, said unto me, 'There is no Kshatriya equal to thee on the earth! Go now, O Bhishma, for in this combat thou hast pleased me highly'!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“निन्नंथह क्षत्रियनु भूमिय मेलॆ नडॆयुवव यारू लोकदल्लिये इल्ल. भीष्म! होगुववनागु! निन्निंद ई युद्धदल्लि नानु तुंबा तृप्तनागिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -896,6 +1058,11 @@ Though mangled exceedingly, I still approached Rama and worshipped him. The grea
 Summoning then in my presence that maiden (the daughter of Kasi), Bhargava sorrowfully said unto her these words in the midst of all those high-souled persons.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न समक्षमदल्लिये आ कन्यॆयन्नु करॆदु भार्गवनु तपस्विगळ मध्यॆ ई दीन मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम चैव समक्षं तां कन्यामाहूय भार्गवः।  
@@ -905,6 +1072,11 @@ Summoning then in my presence that maiden (the daughter of Kasi), Bhargava sorro
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 फिर मेरे सामने ही उन्होंने उस कन्याको बुलाकर उन सब महात्माओंके बीच दीनतापूर्ण वाणीमें उससे कहा॥३७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि अंबोऽपाख्यान पर्वदल्लि युद्धनिवृत्तदल्लि नूराऎंभत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

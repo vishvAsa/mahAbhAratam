@@ -14,6 +14,11 @@ title_full = "036 ब्राह्मणकी प्रशंसाके व
 
 ब्राह्मणकी प्रशंसाके विषयमें इन्द्र और शम्बरासुरका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+इंद्र मत्तु शंबरर संवादवन्नु उदाहरिसि भीष्मनु ब्राह्मणरन्नु प्रशंसिसिदुदु (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "036 ब्राह्मणकी प्रशंसाके व
 "Bhishma said, 'In this connection is cited the old history of the discourse between Sakra and Samvara. Do thou listen to it, O Yudhishthira. Once upon a time Sakra, assuming the guise of an ascetic with matted locks on his head and body smeared with ashes all over, rode on an ugly car and repaired to the presence of the Asura Samvara.'
 
 "Sakra said, 'Through what conduct, O Samvara, hast thou been able to get at the head of all individuals of thy race?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “युधिष्ठिर! इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद शक्र-शंबरर संवादवन्नु उदाहरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 For what reason do all people regard thee as superior? Do thou tell me this truly and in detail.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रनु अज्ञातरूपदिंद जटॆयन्नु धरिसि, धूळुतुंबिद विरूपवन्नु तळॆदु शंबरनिगॆ ई प्रश्नॆयन्नु केळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्रो ह्यज्ञातरूपेण जटी भूत्वा रजोगुणः।  
@@ -96,6 +111,11 @@ For what reason do all people regard thee as superior? Do thou tell me this trul
 "Samvara said, 'I never cherish any ill-feelings towards the Brahmanas. Whatever instructions they impart I accept with unquestioning reverence. When the Brahmanas are engaged in interpreting the scriptures, I listen to them with great happiness. Having heard their interpretations I never disregard them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“शंबर! याव नडतॆयिंद नीनु निन्न जातियवरन्नु मॆट्टि निंतिद्दीयॆ? याव कारणदिंद अवरु निन्नन्नु श्रेष्ठनॆंदु मन्निसुत्तारॆ? नानु केळुव प्रश्नॆगॆ उत्तरिसु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केन शम्बर वृत्तेन स्वजात्यानधितिष्ठसि।  
@@ -121,6 +141,11 @@ _इन्द्र बोले—_ शम्बरासुर! किस ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शंबरनु हेळिदनु: “विप्ररन्नु मत्तु पितामह ब्रह्मनन्नु सदा दोषवॆणिसुवुदिल्ल. शास्त्रगळन्नु हेळुव विप्ररन्नु सम्मानिसुत्तेनॆ मत्तु अवरु सुखवागिरलु प्रयत्निसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नासूयामि यदा विप्रान् ब्राह्ममेव च मे मतम्।  
@@ -144,6 +169,11 @@ _शम्बरासुरने कहा—_ मैं ब्राह्म
 <details><summary>Ganguli</summary>
 
 Nor do I ever offend against the Brahmanas in any way. I always worship those Brahmanas that are endued with intelligence. I always seek information from them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+केळि अवरन्नु अवमानिसुवुदिल्ल. ऎंदू अवरिगॆ अपराधवन्नॆसगुवुदिल्ल. अवरन्नु अर्चिसुत्तेनॆ. अवर कुशलवन्नु प्रश्निसुत्तेनॆ. धीमतर पादगळन्नू हिडियुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -171,6 +201,11 @@ Nor do I ever offend against the Brahmanas in any way. I always worship those Br
 I always worship their feet. Approaching me with confidence, they always address me with affection and enquire after my welfare. If they ever happen to be heedless, I am always heedful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरू कूड सदा आरामदल्लिये मातनाडुत्तारॆ मत्तु नन्न कुशलवन्नू केळुत्तारॆ. अवरु प्रमत्तरागिद्दरू नानु अप्रमत्तनागिरुत्तेनॆ. अवरु मलगिरुवाग सदा नानु ऎच्चॆत्तिरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते विश्रब्धाः प्रभाषन्ते सम्पृच्छन्ते च मां सदा।  
@@ -194,6 +229,11 @@ I always worship their feet. Approaching me with confidence, they always address
 <details><summary>Ganguli</summary>
 
 If they happen to sleep, I always remain wakeful. Like bees drenching the cells of the comb with honey, the Brahmanas, who are my instructors and rulers, always drench me with the nectar of knowledge--me that am always devoted to the path pointed out by the scriptures, that am devoted to the Brahmanas, and that am perfectly free from malice or evil passion. Whatever they say with cheerful hearts, I always accept aided by memory and understanding. I am always careful of my own faith in them and I always think of my own inferiority to them. I always lick the nectar that dwells at the end of their tongue, and it is for this reason that I occupy a position far above that of all others of my race like the Moon transcending all the stars. The scriptural interpretations which fall from the lips of the Brahmanas and listening to which every wise man acts in the world, constitute nectar on earth and may also be likened to eyes of remarkable excellence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शास्त्रपथदल्लिरुव ब्रह्मण्यनू अनसूयकनू आद नन्न मेलॆ अवरु जेनुहुळुगळु मधुवन्नु हेगो हागॆ शास्त्रगळन्नु सिंचनपडिसुत्तिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -224,6 +264,11 @@ If they happen to sleep, I always remain wakeful. Like bees drenching the cells 
 <details><summary>Ganguli</summary>
 
 Witnessing the encounter between the deities and the Asuras in days of old, and understanding the puissance of the instructions that fell from the Brahmanas, my father became filled with delight and wonder.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तुष्टरागि अवरु एनॆल्ल हेळुत्तारो अवुगळन्नु नन्न बुद्धियिंद ग्रहिसुत्तेनॆ. नन्नन्नु समाधिस्थितियल्लिट्टुकॊंडु नित्यवू अवर कुशलद कुरितु चिंतिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -260,6 +305,11 @@ Beholding the puissance of high-souled Brahmanas, my sire asked Chandramas the q
 [^g13_13_36_3_n2]: Etat karanam seems to refer to Brahamana-mukhat sastram. The sense seems to be that in the encounter between the deities and the Asuras the power of the Brahmanas was abundantly proved, for Sukra aided the Asuras with his Mantras and incantations, while Vrihaspati and others aided the deities by the same means.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर वाणियिंद हॊरहॊम्मुव उपदेशगळ रसवन्नु आस्वादन माडुत्तिरुत्तेनॆ. आदुदरिंदले नानु नक्षत्रगळिगॆ चंद्रमनु हेगो हागॆ नन्न जातियवरल्लि अधिकनॆनिसिकॊंडिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहं वागग्रमृष्टानां रसानामवलेहकः ।  
@@ -284,6 +334,11 @@ Beholding the puissance of high-souled Brahmanas, my sire asked Chandramas the q
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई भूमियल्लि ब्राह्मणर मुखदिंद हॊरडुव शास्त्रवन्नु केळि जीवन नडॆसुवुदे अमृतत्त्व मत्तु उत्तम दृष्टि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -316,6 +371,11 @@ Beholding the puissance of high-souled Brahmanas, my sire asked Chandramas the q
 'Soma said, 'The Brahmanas become crowned with success through their penances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे कारणवन्नु तिळिदु हिंदॆ नडॆद देवासुरयुद्धवन्नु नोडि नन्न तंदॆयु हृष्टात्मनू विस्मितनू आगिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् कारणमाज्ञाय दृष्ट्वा देवासुरं पुरा।  
@@ -339,6 +399,11 @@ Beholding the puissance of high-souled Brahmanas, my sire asked Chandramas the q
 <details><summary>Ganguli</summary>
 
 Their strength consists in speech.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म ब्राह्मणर महिमॆगळन्नु नोडि अवनु निशाकर चंद्रनिगॆ “अवरिगॆ ई सिद्धिगळु हेगॆ दॊरकिदवु?” ऎंदु प्रश्निसिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -377,6 +442,11 @@ Their strength consists in speech.
 The prowess of persons belonging to the kingly order resides in their arms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सोमनु हेळिदनु: “तपस्सिनिंदले ब्राह्मणरिगॆ ऎल्लवू सिद्धियागिवॆ. वाणिये अवरिगॆ सदा बलवु. राजरिगॆ भुजवीर्यविद्दरॆ द्विजातियवरिगॆ वाणिये अस्त्र.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणास्तपसा सर्वे सिध्यन्ते वाग्बलाः सदा।  
@@ -400,6 +470,11 @@ _चन्द्रमाने कहा—_ दानवराज! सम्�
 <details><summary>Ganguli</summary>
 
 The Brahmanas, however, have speech for their weapons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनागि हुट्टिदवनु कष्टगळन्नु सहिसिकॊंडु गुरुविन जॊतॆ वासिसि वेदगळन्नु अध्ययन माडबेकु. कोपगॊळ्ळदे, आत्माभिमानविल्लदे, नियतनागि ऎल्लवन्नू समदृष्टियिंद नोडुववनागबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -432,6 +507,11 @@ The Brahmanas, however, have speech for their weapons.
 Undergoing the discomforts of a residence in the abode of his preceptor, the Brahmana should study the Vedas or at least the Pranava. Divesting himself of wrath and renouncing earthly attachments, he should become a Yati, viewing all things and all creatures with equal eyes. If remaining in the abode of his sire he masters all the Vedas and acquiring great knowledge attains to a position that should command respect people still condemn him as untravelled or homekeeping.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तम कुलदल्लि हुट्टि, तंदॆय मनॆयल्लिये ऎल्ल वेदगळन्नु कलितवनु प्रशंसॆगॆ पात्रनादरू विद्वांसरु अवनन्नु ग्राम्यनॆंदे तिळियुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि च ज्ञानसम्पन्नः सर्वान् वेदान् पितुर्गृहे।  
@@ -462,6 +542,11 @@ Undergoing the discomforts of a residence in the abode of his preceptor, the Bra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धमाडदे इरुव क्षत्रियनन्नू, प्रवासमाडदे इरुव ब्राह्मणनन्नू इलियन्नु सर्पवु हेगो हागॆ भूमियु नुंगिहाकिबिडुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -497,6 +582,11 @@ Undergoing the discomforts of a residence in the abode of his preceptor, the Bra
 <details><summary>Ganguli</summary>
 
 Like a snake swallowing mice, the earth swallows up these two, viz., a king that is unwilling to fight and a Brahmana that is unwilling to leave home for acquiring knowledge.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्पबुद्धियाद पुरुषन अभिमानवु अवन ऐश्वर्यवन्नु हाळुमाडुत्तदॆ. कन्यॆयु गर्भधारणॆयिंद दूषितळागुत्ताळॆ. हागॆये मनॆयल्लिये वासिसुव द्विजनु दूषितनागुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -551,6 +641,11 @@ My father, in consequence of this, began to worship and reverence the Brahmanas.
 [^g13_13_36_4_n1]: In some of the Bengal texts for Bhumiretau the reading Bhumireto occurs. The fact is, the latter is a misprint or a mere clerical error. The etau has reference to the two mentioned in the second line. The Burdwan translator actually takes Bhumireto as a correct reading and makes nonsense of the verse.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अद्भुतदर्शन सोमनिंद इदन्नु केळिद नन्न तंदॆयु महाव्रत ब्राह्मणरन्नु पूजिसतॊडगिदनु. नानू हागॆये माडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येतन्मे पिता श्रुत्वा सोमादद्‌भुतदर्शनात्।  
@@ -581,6 +676,11 @@ My father, in consequence of this, began to worship and reverence the Brahmanas.
 "Bhishma continued, "Hearing these words that fell from the mouth of that prince of Danavas, Sakra began to worship the Brahmanas, and as a consequence thereof he succeeded in obtaining the chiefdom of the deities.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “दानवेंद्रन बायिंद बंद आ मातुगळन्नु केळि शक्रनू द्विजरन्नु पूजिसतॊडगिदनु मत्तु महेंद्रत्ववन्नु पडॆदुकॊंडनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वैतद् वचनं शक्रो दानवेन्द्रमुखाच्च्युतम्।  
@@ -590,6 +690,11 @@ My father, in consequence of this, began to worship and reverence the Brahmanas.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _भीष्मजी कहते हैं—_ भारत! दानवराज शम्बरके मुखसे यह वचन सुनकर इन्द्रने ब्राह्मणोंका पूजन किया, इससे उन्हें महेन्द्रपदकी प्राप्ति हुई॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि ब्राह्मणप्रशंसायां इंद्रशंबरसंवाद ऎन्नुव मूवत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

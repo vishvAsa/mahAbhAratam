@@ -14,6 +14,11 @@ title_full = "035 बलदेवजीकी तीर्थयात्रा 
 
 बलदेवजीकी तीर्थयात्रा तथा प्रभास-क्षेत्रके प्रभावका वर्णनके प्रसंगमें चन्द्रमाके शापमोचनकी कथा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बलदेवन तीर्थयात्रॆय कुरितु जनमेजयनु वैशंपायननल्लि प्रश्निसिदुदु (1-4). वैशंपायननु बलरामन तीर्थयात्रॆयन्नु वर्णिसिदुदु (5-32). बलरामनु भेटिनीडिद सरस्वती तीरद तीर्थगळ कुरितु हेळबेकॆंदु जनमेजयनु वैशंपायननल्लि केळिकॊंडिदुदु (33-34). प्रभासक्षेत्र महात्मॆ (35-81).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "035 बलदेवजीकी तीर्थयात्रा 
 <details><summary>Ganguli</summary>
 
 Janamejaya said, "On the eve of the great battle (between the Kurus and the Pandus), the lord Rama, with Keshava's leave, had gone away (from Dwaraka) accompanied by many of the Vrishnis. He had said unto Keshava, 'I will render aid neither unto the son of Dhritarashtra nor unto the sons of Pandu, but will go whithersoever I like!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “आ युद्धवु प्रारंभवागुव मॊदले प्रभु रामनु केशवनॊंदिगॆ समालोचनॆगैदु वृष्णिगळॊडनॆ हॊरटुहोगिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -63,6 +73,11 @@ _जनमेजयने कहा—_ ब्रह्मन्! जब मह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! आ शत्रुनिबर्हण रामनु “केशव! नानु धार्तराष्ट्रनिगॆ मत्तु हागॆये पांडुपुत्ररिगॆ सहाय माडुवुदिल्ल. ऎल्लिगादरू हॊरटुहोगुत्तेनॆ!” ऎंदु हेळि होगिद्द. पुनः अवन आगमनवायितॆंदरॆ अदर कुरितु विवरिसि हेळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तदा रामो यातः क्षत्रनिबर्हणः।  
@@ -88,6 +103,11 @@ _जनमेजयने कहा—_ ब्रह्मन्! जब मह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्तम! नीनु कुशलनागिरुवॆ! ननगॆ विस्तारवागि रामनु ऎल्लिगॆ होगिद्द मत्तु ऎल्लिगॆ बंद ऎन्नुवुदन्नु हेळु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +140,11 @@ _जनमेजयने कहा—_ ब्रह्मन्! जब मह�
 Having said these words, Rama, that resister of foes, had gone away. It behoveth thee, O Brahmana, to tell me everything about his return! Tell me in detail how Rama came to that spot, how he witnessed the battle. In my opinion thou art well-skilled in narration!"
 
 Vaishampayana said, "After the high-souled Pandavas had taken up their post at Upaplavya, they despatched the slayer of Madhu to Dhritarashtra's presence, for the object of peace, O mighty-armed one, and for the good of all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महात्म पांडवरु उपप्लव्यदल्लि वासिसिरुवाग सर्वदेहिगळ हितार्थ शांतिगागि महाबाहु मधुसूदननन्नु धृतराष्ट्रन बळि कळुहिसलागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -155,6 +180,11 @@ _वैशम्पायनजीने कहा—_ राजन्! जि�
 Having gone to Hastinapura and met Dhritarashtra, Keshava spoke words of true and especially beneficial import. The king, however, as I have told thee before, listened not to those counsels.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हस्तिनापुरक्कॆ होगि धृतराष्ट्रनन्नु संधिसि तथ्यवू विशेषवागि हितवू आद मातुगळन्नाडिदनु. निनगॆ मॊदले हेळिदंतॆ राजनु अदरंतॆ माडलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गत्वा हास्तिनपुरं धृतराष्ट्रं समेत्य च ॥ ६ ॥  
@@ -185,6 +215,11 @@ Having gone to Hastinapura and met Dhritarashtra, Keshava spoke words of true an
 <details><summary>Ganguli</summary>
 
 Unable to obtain peace, the mighty-armed Krishna, that foremost of men, came back, O monarch, to Upaplavya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! अल्लि शांतियन्नु पडॆयदे महाबाहु पुरुषसत्तम कृष्णनु उपप्लव्यक्कॆ हिंदिरुगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -221,6 +256,11 @@ Unable to obtain peace, the mighty-armed Krishna, that foremost of men, came bac
 Dismissed by Dhritarashtra's son, Krishna returned (to the Pandava camp), and upon the failure of his mission, O tiger among kings, said these words unto the Pandavas, 'Urged by Fate, the Kauravas are for disregarding my words!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! धार्तराष्ट्रनिंद कळुहिसल्पट्ट कृष्णनु हिंदिरुगि पांडवरिगॆ इदन्नु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रत्यागतः कृष्णो धार्तराष्ट्रविसर्जितः।  
@@ -251,6 +291,11 @@ Dismissed by Dhritarashtra's son, Krishna returned (to the Pandava camp), and up
 Come, ye sons of Pandu, with me (to the field of battle), setting out under the constellation Pushya!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कालचोदित कुरुगळु नन्न मातिनंतॆ माडुवुदिल्ल. पांडवेयरे! पुष्यनक्षत्रदल्लि नन्नॊडनॆ हॊरडि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कुर्वन्ति वचो मह्यं कुरवः कालनोदिताः।  
@@ -270,6 +315,11 @@ Come, ye sons of Pandu, with me (to the field of battle), setting out under the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग सेनगळ विभजनॆयु नडॆयुत्तिरलु बलिगळल्लि श्रेष्ठ महामनस्वि रौहिणेयनु तम्म कृष्णनिगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -294,6 +344,11 @@ Come, ye sons of Pandu, with me (to the field of battle), setting out under the 
 <details><summary>Ganguli</summary>
 
 After this, while the troops (of both sides) were being mustered and arrayed, the high-souled son of Rohini, that foremost of all persons endued with might, addressed his brother Krishna, saying, 'O mighty-armed one, O slayer of Madhu, let us render assistance to the Kurus!' Krishna, however, did not listen to those words of his.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“महाबाहो! मधुसूदन! अवरिगू सहायमाडु!” कृष्णनु आ मातिनंतॆ माडलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -321,6 +376,11 @@ After this, while the troops (of both sides) were being mustered and arrayed, th
 With heart filled with rage (at this), that illustrious son of Yadu's race, the wielder of the plough then set out on a pilgrimage to the Sarasvati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कोपगॊंड यदुनंदन महायशस्वि हलधरनु अनुराधा नक्षत्रयोगदंदु सर्व यादवरॊडगूडि सरस्वती नदिगॆ तीर्थयात्रॆगॆ हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मन्युपरीतात्मा जगाम यदुनन्दनः।  
@@ -346,6 +406,11 @@ With heart filled with rage (at this), that illustrious son of Yadu's race, the 
 Accompanied by all the Yadavas, he set out under the conjunction of the asterism called Maitra.
 
 The Bhoja chief (Kritavarma), however, adopted the side of Duryodhana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम भोजनादरो दुर्योधननन्नु आश्रयिसिदनु. युयुधानन सहित वासुदेवनु पांडवरन्नु सेरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -377,6 +442,11 @@ The Bhoja chief (Kritavarma), however, adopted the side of Duryodhana.
 <details><summary>Ganguli</summary>
 
 Accompanied by Yuyudhana, Vasudeva adopted that of the Pandavas. After the heroic son of Rohini had set out under the constellation Pushya, the slayer of Madhu, placing the Pandavas in his van, proceeded against the Kurus. While proceeding, Rama ordered his servants on the way, saying, 'Bring all things that are necessary for a pilgrimage, that is, every article of use!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शूर रौहिणेयनु हॊरटुहोद नंतर पुष्या नक्षत्रदल्लि मधुसूदननु पांडवेयरन्नु मुंदॆमाडिकॊंडु कुरुगळन्नु ऎदुरिसि हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -417,6 +487,11 @@ Accompanied by Yuyudhana, Vasudeva adopted that of the Pandavas. After the heroi
 Bring the (sacred) fire that is at Dwaraka, and our priests.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हॊरट रामनु दारियल्लिये निंतु तीर्थयात्रॆगॆ बेकागुव सकल सामग्रिगळन्नू, उपकरणगळन्नू, अग्निगळन्नू, याजकरन्नू द्वारकॆयिंद तरिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छन्नेव पथिस्थस्तु रामः प्रेष्यानुवाच ह ॥ १६ ॥  
@@ -446,6 +521,11 @@ Bring the (sacred) fire that is at Dwaraka, and our priests.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चिन्न, बॆळ्ळि, गोवुगळु, वस्त्रगळु, कुदुरॆगळु, अनॆगळु, रथगळु, ऒंटॆगळु मत्तु वाहनगळु – तीर्थयात्रॆगॆंदु ऎल्लवन्नू बेग सेवकरिंद तरिसिकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -477,6 +557,11 @@ Bring the (sacred) fire that is at Dwaraka, and our priests.
 <details><summary>Ganguli</summary>
 
 Bring gold, silver, kine, robes, steeds, elephants, cars, mules, camels, and other draft cattle!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सरस्वती नदिय तीरक्कॆ शीघ्रवागि प्रयाणिसबेकॆंदू अदक्कॆ नूरारु द्विजर्षभरन्नू ऋत्विजरन्नू करॆतरबेकॆंदु आज्ञॆयित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -512,6 +597,11 @@ Bring gold, silver, kine, robes, steeds, elephants, cars, mules, camels, and oth
 <details><summary>Ganguli</summary>
 
 Bring all these necessaries for a trip to the sacred waters, and proceed with great speed towards the Sarasvati! Bring also some priests to be especially employed, and hundreds of foremost of Brahmanas!' Having given these orders to the servants, the mighty Valadeva set out on a pilgrimage at that time of great calamity to the Kurus. Setting out towards the Sarasvati, he visited all the sacred places along her course, accompanied by priests, friends, and many foremost of Brahmanas, as also with cars and elephants and steeds and servants, O bull of Bharata's race, and with many vehicles drawn by kine and mules and camels.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! हीगॆ कुरुगळ युद्धवु नडॆयुवाग महाबल बलदेवनु सेवकरिगॆ आज्ञॆयन्नित्तु तीर्थयात्रॆगॆ हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -554,6 +644,11 @@ Bring all these necessaries for a trip to the sacred waters, and proceed with gr
 Diverse kinds of necessaries of life were given away in large measure and in diverse countries unto the weary and worn, children and the old, in response, O king, to solicitations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अवनु ऋत्विजरु, सुहृदयरु मत्तु अन्य द्विजसत्तमरॊडनॆ रथ-आनॆ-कुदुरॆ-सेवकरॊडनॆ, मत्तु अनेक ऎत्तु, कत्तॆ मत्तु ऒंटॆगळन्नु कट्टिद्द यानगळिंद परिवृतनागि सरस्वतिय प्रतिस्रोत समुद्रद कडॆ प्रयाणिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रान्तानां क्लान्तवपुषां शिशूनां विपुलायुषाम् ॥ २३ ॥  
@@ -590,6 +685,11 @@ Everywhere, O king, Brahmanas were promptly gratified with whatever viands they 
 At the command of Rohini's son, men at different stages of the journey stored food and drink in large quantities. Costly garments and bedsteads and coverlets were given for the gratification of Brahmanas, desirous of ease and comfort.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! याव देशगळल्लि अवनु होदनो अल्लि रोगिगळिगू, वृद्धरिगू, शिशुगळिगू, अंगविकलरिगू, बळलिदवरिगू कॊडलु बेकाद वस्तुगळन्नु संग्रहिसिकॊंडु होगिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानि यानीह देशेषु प्रतीक्षन्ति स्म भारत।  
@@ -609,6 +709,11 @@ At the command of Rohini's son, men at different stages of the journey stored fo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! ऎल्लॆल्लि द्विजरु यावुदन्नु बयसुत्तिद्दरो अदन्ने अवरिगॆ अवनु कॊडुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -630,6 +735,11 @@ At the command of Rohini's son, men at different stages of the journey stored fo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवनु तंगिदल्लॆल्ला रौहिणेयन शासनदंतॆ ऎल्लरिगू भोजन-पानीयगळ व्यवस्थॆयन्नु माडलागुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तत्र स्थिता राजन् रौहिणेयस्य शासनात्।  
@@ -649,6 +759,11 @@ At the command of Rohini's son, men at different stages of the journey stored fo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुखापेक्षी विप्रर सत्कारार्थवागि अल्लि महाबॆलॆय वस्त्रगळ मत्तु मंच मॊदलादवुगळ व्यवस्थॆगळन्नू माडलागित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -679,6 +794,11 @@ At the command of Rohini's son, men at different stages of the journey stored fo
 <details><summary>Ganguli</summary>
 
 Whatever Brahmana or Kshatriya solicited whatever thing, that O Bharata, it was seen to be ungrudgingly given to him. All who formed the party proceeded with great happiness and lived happily.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! ऎल्लॆल्लि विप्र-क्षत्रियरु मलगुत्तिद्दरो अल्लल्लि अवनु सर्व व्यवस्थॆगळन्नू माडिसिद्दुदु काणुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -714,6 +834,13 @@ Whatever Brahmana or Kshatriya solicited whatever thing, that O Bharata, it was 
 The people (of Valarama's train) gave away vehicles to persons desirous of making journeys, drinks to them that were thirsty, and savoury viands to them that were hungry, as also robes and ornaments, O bull of Bharata's race, to many! The road, O king, along which the party proceeded, looked resplendent, O hero, and was highly comfortable for all, and resembled heaven itself. There were rejoicings everywhere upon it, and savoury viands were procurable everywhere. There were shops and stalls and diverse objects exposed for sale.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनरिगॆ यथासुखवागि ऎल्लवू अल्लि सिद्धवागिद्दवु. प्रयाणिकरिगॆ वाहनगळू बायारिदवरिगॆ पानीयगळू दॊरकुत्तिद्दवु.
+
+भरतर्षभ! हसिदु बंदवरिगॆ स्वादिष्ट भोजन मत्तु अतिथिगळिगॆ वस्त्राभरण उडुगरॆगळू दॊरॆयुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथासुखं जनः सर्वो याति तिष्ठति वै तदा।  
@@ -736,6 +863,11 @@ The people (of Valarama's train) gave away vehicles to persons desirous of makin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! वीर! अवनॊंदिगॆ होगिद्द ऎल्लरिगू यात्रॆयु स्वर्गदंतॆ सुखमयवागिये इद्दितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -767,6 +899,11 @@ The people (of Valarama's train) gave away vehicles to persons desirous of makin
 <details><summary>Ganguli</summary>
 
 The whole way was, besides, crowded with human beings. And it was adorned with various kinds of trees and creatures, and various kinds of gems. The high-souled Valadeva, observant of rigid vows, gave away unto the Brahmanas much wealth and plentiful sacrificial presents, O king, in diverse sacred spots.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू प्रमोदवागित्तु. शुभ-स्वाद भक्षगळिद्दवु. नूरारु जनरिंद मुत्तल्पट्ट नानातरहद अंगडिगळू इद्दवु. आ मार्गवु नाना वृक्ष-लतॆगळिंदलू नाना रत्नगळिंदलू विभूषितवागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -808,6 +945,11 @@ The whole way was, besides, crowded with human beings. And it was adorned with v
 That chief of Yadu's race also gave away thousands of milch kine covered with excellent cloths and having their horns cased in gold, many steeds belonging to different countries, many vehicles, and many beautiful slaves.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! यदुप्रवीर महात्म हलभृतनॆंदु प्रतीतनागिद्द रामनु पुण्यतीर्थगळल्लि नियमस्थनागि उळियुत्ता द्विजरिगॆ यज्ञदक्षिणॆगळन्नू दानमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो महात्मा नियमे स्थितात्मा  
@@ -841,6 +983,11 @@ That chief of Yadu's race also gave away thousands of milch kine covered with ex
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रामनु द्विजातिप्रवररिगॆ वस्त्रगळन्नु हॊदिसिद्द, कॊंबुगळिगॆ सुवर्णवन्नु कट्टिद्द साविरारु हालुकरॆयुव हसुगळन्नू, नाना देशगळल्लि हुट्टिद्द कुदुरॆगळन्नू, रथगळन्नू, दासियरन्नू, रत्न-मणि-हवळगळन्नू, श्रेष्ठ सुवर्णवन्नू, परिशुद्ध बॆळ्ळियन्नू, उक्किन मत्तु ताम्रद पात्रॆगळन्नू नीडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -877,6 +1024,11 @@ Even thus did the high-souled Rama give away wealth in diverse excellent tirthas
 Janamejaya said, "Tell me, O foremost of men, the features, the origin, and the merits of the several tirthas on the Sarasvati and the ordinances to be observed while sojourning there! Tell me these, in their order, O illustrious one! My curiosity is irrepressible, O foremost of all persons acquainted with Brahma!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आ महात्मनु सरस्वती नदिय श्रेष्ठ तीर्थगळल्लि अपार धनवन्नु दक्षिणॆगळन्नागित्तनु. आ अप्रतिम प्रभावियु क्रमेणवागि कुरुक्षेत्रक्कू आगमिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स वित्तं प्रददौ महात्मा  
@@ -909,6 +1061,13 @@ Janamejaya said, "Tell me, O foremost of men, the features, the origin, and the 
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "The subject of the features and origin of all these tirthas, O king, is very large. I shall, however, describe them to thee. Listen to that sacred account in its entirety, O king!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “द्विपदरल्लि श्रेष्ठ! सरस्वती तीरदल्लिरुव तीर्थगळ गुण, उत्पत्ति मत्तु अल्लि कर्मनिवृत्तिगळिंदुंटागुव फलगळ कुरितु ननगॆ हेळु.
+
+ब्रह्मन्! ब्रह्मविदरल्लि श्रेष्ठ! भगवन्! तीर्थगळ कुतितु यथाक्रमवागि मॊदलिनिंद हेळु. अदरल्लि ननगॆ अत्यंत कुतूहलविदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -957,6 +1116,11 @@ _जनमेजय बोले—_ ब्रह्मवेत्ताओं�
 Accompanied by his priests and friends, Valadeva first proceeded to the tirtha called Prabhasa. There, the Lord of the constellations (Soma), who had been affected with phthisis, became freed from his curse. Regaining energy there, O king, he now illuminates the universe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! तीर्थगळ गुणोत्पत्ति ऎल्लवन्नू विस्तारवागि नानु हेळुवुदन्नु केळु. राजेंद्र! इवुगळॆल्लवु पुण्यकरवादवु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तीर्थानां च फलं राजन् गुणोत्पत्तिं च सर्वशः।  
@@ -988,6 +1152,11 @@ _वैशम्पायनजीने कहा—_ राजेन्द्�
 And because that foremost of tirthas on earth had formerly contributed to invest Soma with splendour (after he had lost it), it is, therefore, called Prabhasa."
 
 Janamejaya said, "For what reason was the adorable Soma afflicted with phthisis?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलु यदुप्रवीरनु ऋत्विज-सुहृद्गणगळॊंदिगॆ पुण्य प्रभासक्षेत्रक्कॆ होदनु. नरेंद्र! अल्लि यक्ष्म(क्षयरोग) दिंद पीडित उडुराजनु शापदिंद विमुक्तनागि पुनः तेजस्सन्नु पडॆदु जगत्तॆल्लवन्नू बॆळगिसिदनु. अवनिगॆ प्रभॆयन्नु नीडिद इदु भूमियल्लि प्रभासवॆंब श्रेष्ठतीर्थवॆनिसिकॊंडितु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1039,6 +1208,11 @@ Janamejaya said, "For what reason was the adorable Soma afflicted with phthisis?
 How also did he bathe in that tirtha?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “भगवान् सोमनिगॆ यक्ष्मरोगवु हेगॆ बंदितु? आ तीर्थप्रवरदल्लि चंद्रनु हेगॆ मुळुगि स्नानमाडिदनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं तु भगवन् सोमो यक्ष्मणा समगृह्यत।  
@@ -1065,6 +1239,11 @@ _जनमेजयने पूछा—_ भगवन्! चन्द्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महामुने! अदरल्लि मुळुगिद शशियु पुनः हेगॆ बॆळॆदनु? इदन्नु विस्तारवागि ननगॆ हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1096,6 +1275,11 @@ _जनमेजयने पूछा—_ भगवन्! चन्द्र�
 How did he, having bathed in that sacred water, regain his energy? Tell me all this in detail, O great Muni!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “विशांपते! दक्षनिगॆ अनेक कन्यॆयरिद्दरु. अवरल्लि इप्पत्तेळु कन्यॆयरन्नु दक्षनु सोमनिगॆ कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दक्षस्य तनयास्तात प्रादुरासन् विशाम्पते।  
@@ -1121,6 +1305,11 @@ _वैशम्पायनजीने कहा—_ तात! प्रज�
 Vaishampayana said, "Daksha had seven and twenty daughters, O king! These he bestowed (in marriage) upon Soma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! राजेंद्र! गणनॆय सलुवागि सोमन आ शुभलक्षण पत्नियरु नक्षत्रयोगनिरतरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नक्षत्रयोगनिरताः संख्यानार्थं च ताभवन्।  
@@ -1144,6 +1333,11 @@ Vaishampayana said, "Daksha had seven and twenty daughters, O king! These he bes
 <details><summary>Ganguli</summary>
 
 Connected with the several constellations, those wives, O king, of Soma of auspicious deeds, served to help men in calculating time. Possessed of large eyes, all of them were unrivalled in beauty in the world. In wealth of beauty, however, Rohini was the foremost of them all.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ विशालाक्षियरॆल्लरू भुवियल्लिये अप्रतिम रूपवुळ्ळवरागिद्दरु. अवरॆल्लरल्लि रोहिणियु अत्यंत रूपसंपदॆयागिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1172,6 +1366,11 @@ Connected with the several constellations, those wives, O king, of Soma of auspi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद भगवान् निशाकरनु अवळल्लिये हॆच्चु प्रीतियन्निट्टिद्दनु. अवळू कूड अवन हृदय वल्लभॆयागिद्दळु. अवनु सदा अवळॊंदिगे भोगिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्यां स भगवान् प्रीतिं चक्रे निशाकरः।  
@@ -1195,6 +1394,11 @@ Connected with the several constellations, those wives, O king, of Soma of auspi
 <details><summary>Ganguli</summary>
 
 The adorable Soma took great delight in her.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! मॊदलिनिंदलू सोमनु रोहिणियल्लिये वासिसुत्तिद्दनु. इदरिंद नक्षत्रगळु आ महात्मन मेलॆ कुपितरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1222,6 +1426,11 @@ The adorable Soma took great delight in her.
 She became very agreeable to him, and therefore, he enjoyed the pleasures of her company (exclusively). In those days of yore, O monarch, Soma lived long with Rohini (exclusively).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अतंद्रितरु तंदॆ प्रजापतियल्लिगॆ होगि हेळिदरु: “सोमनु नम्मल्लि वासिसुवुदे इल्ल. सदा रोहिणियन्ने प्रीतिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ता गत्वा पितरं प्राहुः प्रजापतिमतन्द्रिताः।  
@@ -1245,6 +1454,11 @@ She became very agreeable to him, and therefore, he enjoyed the pleasures of her
 <details><summary>Ganguli</summary>
 
 For this, those other wives of his, they that were called the constellations, became displeased with that high-souled one.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नावॆल्लरू निन्न बळियल्लिये ऒट्टिगे इद्दुबिडुत्तेवॆ. निन्न चरणतत्पररागि नियताहारदिंद तपस्सन्नु माडुत्ता वासिसुत्तेवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1276,6 +1490,11 @@ For this, those other wives of his, they that were called the constellations, be
 <details><summary>Ganguli</summary>
 
 Repairing speedily to their sire (Daksha), that Lord of creation, they said unto him, 'Soma doth not live with us! He always payeth court to Rohini only! All of us, therefore, O Lord of creatures, shall dwell by thy side, on regulated diet and observant of austere penances!' Hearing these words of theirs, Daksha (saw Soma and) said unto him, 'Behave equally towards all thy wives! Let not a great sin stain thee!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर आ मातन्नु केळिद दक्षनु सोमनिगॆ हेळिदनु: “भार्यॆयरल्लि समनागि वर्तिसु. इल्लदिद्दरॆ महा अधर्मवु तागीतु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1310,6 +1529,11 @@ And Daksha then said unto those daughters of his, 'Go, all of you, to the presen
 Still the adorable Soma, O lord of earth, continued to act as before, for pleased with Rohini alone, he continued to live with her exclusively.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरिगू दक्षनु हेळिदनु: “सोमन बळि होगि. नन्न शासनदंतॆ अवनु ऎल्लरल्लियू समनागि वर्तिसुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तास्तु सर्वाब्रवीद् दक्षो गच्छध्वं शशिनोऽन्तिकम्।  
@@ -1330,6 +1554,11 @@ Still the adorable Soma, O lord of earth, continued to act as before, for please
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बीळ्कॊडल्पट्ट अवरु नंतर शीतांशुविन भवनक्कॆ तॆरळिदरु. आदरू कूड महीपते! भगवान् सोमनु मॊदलिनंतॆ रोहिणियॊडनॆये वासिसुत्तिद्दनु मत्तु पुनः पुनः अवळन्ने प्रीतिसुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1362,6 +1591,11 @@ Still the adorable Soma, O lord of earth, continued to act as before, for please
 <details><summary>Ganguli</summary>
 
 His other wives then once more came together to their sire and said unto him, 'Employed in serving thee, we will dwell in thy asylum! Soma does not live with us and is unmindful of thy commands!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवरॆल्लरू ऒट्टिगे पुनः तंदॆयल्लि हेळिकॊंडरु: “निन्न शुश्रूषणॆयल्लि निन्न आश्रमदल्लिये वासिसुत्तेवॆ. सोमनु नम्मॊडनॆ वासिसुत्तिल्ल. निन्न वचनदंतॆ अवनु माडुत्तिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1403,6 +1637,11 @@ His other wives then once more came together to their sire and said unto him, 'E
 Hearing these words of theirs, Daksha once more said unto Soma, 'Behave equally towards all thy wives! Let me not, O Virochana, curse thee!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर आ मातन्नु केळि दक्षनु सोमनिगॆ हेळिदनु: “विरोचन! भार्यॆयरल्लि समवागि वर्तिसु. इल्लवादरॆ नानु निन्नन्नु शपिसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तासां तद् वचनं श्रुत्वा दक्षः सोममथाब्रवीत्।  
@@ -1428,6 +1667,13 @@ Hearing these words of theirs, Daksha once more said unto Soma, 'Behave equally 
 <details><summary>Ganguli</summary>
 
 Disregarding, however, these words of Daksha, the adorable Soma continued to live with Rohini alone. At this, his other wives became once more angry. Repairing to their sire, they bowed unto him by lowering their heads, and said, 'Soma doth not live with us! Give us thy protection!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दक्षन आ मातन्नु अनादरिसि भगवान् शशियु रोहिणिय जॊतॆयल्लिये वासिसुत्तिद्दनु. इदरिंद अवरु पुनः कुपितरादरु.
+
+तंदॆयल्लिगॆ होगि शिरबागि नमस्करिसि हेळिदरु: “सोमनु नम्मॊडनॆ वासिसुत्तिल्ल. आदुदरिंद नमगॆ नीने शरणु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1458,6 +1704,11 @@ Disregarding, however, these words of Daksha, the adorable Soma continued to liv
 The adorable Candramas always lives with Rohini exclusively!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवन्! चंद्रमनु सदा रोहिणियल्लिये वासिसुत्तानॆ. सोमनु नम्मन्नु स्वीकरिसुवंतॆ माडि नीने नम्मॆल्लरन्नू कापाडबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रोहिण्यामेव भगवान् सदा वसति चन्द्रमाः।  
@@ -1484,6 +1735,11 @@ The adorable Candramas always lives with Rohini exclusively!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! अदन्नु केळि भगवाननु क्रुद्धनागि रोषदिंद यक्ष्म रोगवन्नु सृष्टिसिदनु. अदु उडुपति चंद्रनन्नु प्रवेशिसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1516,6 +1772,11 @@ The adorable Candramas always lives with Rohini exclusively!
 He sets no importance to thy words, and does not wish to show us any affection!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यक्ष्मदिंद पीडितनाद शशियु दिनदिनवू क्षीणिसिदनु. राजन्! यक्ष्मदिंद मुक्तियन्नु पडॆयलु प्रयत्नवन्नू माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स यक्ष्मणाभिभूतात्माक्षीयताहरहः शशी ॥ ६२ ॥  
@@ -1541,6 +1802,11 @@ He sets no importance to thy words, and does not wish to show us any affection!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! निशाकरनु विविध यज्ञ-यागादिगळन्नू माडिदनु. आदरू आ शापदिंद विमोचनॆहॊंददे क्षयवागुत्ता होदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1573,6 +1839,11 @@ He sets no importance to thy words, and does not wish to show us any affection!
 Therefore, save us so that Soma may accept us all!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सोमनु क्षीणनागुत्तिरलु औषधिगळू बॆळॆयलिल्ल. ऎल्लॆडॆ ऎल्ल औषधिगळल्लिन ऋचि-रस-शक्तिगळु उडुगिहोदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षीयमाणे ततः सोमे ओषध्यो न प्रजज्ञिरे ॥ ६४ ॥  
@@ -1598,6 +1869,11 @@ Therefore, save us so that Soma may accept us all!'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निशाकरनु क्षीणिसुत्तिरलु औषधिगळ क्षययू उंटागलु प्राणिगळू सर्व प्रजॆगळू कृशरागि नाशवागतॊडगिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1626,6 +1902,13 @@ Therefore, save us so that Soma may accept us all!'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महीपते! आग देवतॆगळु ऒट्टागि सोमनिगॆ हेळिदरु: “निन्न रूपवु हीगेकायितु? प्रकाशिसुत्तिल्लवल्ल?
+
+नमगॆ इदर कारणवॆल्लवन्नू ई महा भयवु ऎल्लिंद उंटायितॆन्नुवुदन्नू हेळु. निन्न मातन्नु केळि नावु माडबेकादुदन्नु माडुत्तेवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1656,6 +1939,11 @@ Therefore, save us so that Soma may accept us all!'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरमातिगॆ शशलक्षणनु उत्तरिसि अवरॆल्लरिगॆ शापद कारणवन्नू मत्तु तनगॆ यक्ष्मरोगवु हेगॆ बंदितॆन्नुवुदन्नू हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1688,6 +1976,11 @@ Therefore, save us so that Soma may accept us all!'
 Hearing these words, the adorable Daksha, O king, became angry and in consequence thereof hurled the curse of phthisis upon Soma. Thus did that disease overtake the Lord of the stars. Afflicted with phthisis, Sasin began to waste away day by day. He made many endeavours for freeing himself from that disease by performing diverse sacrifices, O monarch! The maker of night, however, could not free himself from that curse. On the other hand, he continued to endure waste and emaciation.
 
 In consequence, however, of the wasting of Soma, the deciduous herbs failed to grow. Their juices dried up and they became tasteless, and all of them became deprived of their virtues. And, in consequence of this decadence of the deciduous herbs, living creatures also began to decay. Indeed, owing to the wasting of Soma, all creatures began to be emaciated. Then all the celestials, coming to Soma, O king, asked him, saying, 'Why is it that thy form is not so beautiful and resplendent (as before)? Tell us the reason whence hath proceeded this great calamity! Hearing thy answer, we shall do what is needed for dispelling thy fear!' Thus addressed, the god having the hare for his mark, replied unto them and informed them of the cause of the curse and the phthisis with which he was afflicted. The gods then, having heard those words, repaired to Daksha and said, 'Be gratified, O adorable one, with Soma! Let this curse of thine be withdrawn!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन मातन्नु केळि देवतॆगळु दक्षनल्लिगॆ होगि हेळिदरु: “भगवन्! प्रसन्ननागु! सोमन शापवन्नु हिंदॆतॆगॆदुको!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1727,6 +2020,11 @@ In consequence, however, of the wasting of Soma, the deciduous herbs failed to g
 Candramas is very emaciated!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चंद्रनु क्षीणनागि होगिद्दानॆ. ऒंदु स्वल्पमात्र उळिदुकॊंडिरुवनंतिद्दानॆ. देवेश! अवन क्षयदिंदागि प्रजॆगळू कूड क्षयिसि होगुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असौ हि चन्द्रमाः क्षीणः किञ्चिच्छेषो हि लक्ष्यते ॥ ७० ॥  
@@ -1755,6 +2053,11 @@ Candramas is very emaciated!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोकगुरुवे! विविध बेरु-औषध-बीजगळु मत्तु नावु क्षयवागि होगुत्तिद्देवॆ. आदुदरिंद प्रसन्ननागबेकु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1786,6 +2089,11 @@ Candramas is very emaciated!
 <details><summary>Ganguli</summary>
 
 Only a small portion of him may be seen!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु प्रजापतियु योचिसि ई मातन्नाडिदनु: “नन्न मातिन हॊरतागि नडॆयुवंतॆ माडलु साध्यविल्ल. महाभागरे! आदरॆ यावुदो ऒंदु कारणदिंद अदु परिहारगॊळ्ळुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1823,6 +2131,11 @@ In consequence of his wasting, O Lord of the celestials, all creatures also are 
 By some contrivance, however, ye blessed ones, my words may be withdrawn! Let Sasin always behave equally towards all his wives!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शशियु नित्यवू सर्व भार्यॆयरल्लि समनागि नडॆदुकॊळ्ळलि. श्रेष्ठ सरस्वती तीर्थदल्लि शशलक्षणनु मुळुगलि. देवतॆगळे! आग अवनु पुनः वर्धिसुत्तानॆ. नन्न ई मातु सत्य.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समं वर्ततु सर्वासु शशी भार्यासु नित्यशः ॥ ७४ ॥  
@@ -1851,6 +2164,11 @@ By some contrivance, however, ye blessed ones, my words may be withdrawn! Let Sa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्धमास सोमनु नित्यवू क्षयिसुत्ता होगुत्तानॆ. मासार्धदल्लि अवनु सदा वृद्धियन्नू हॊंदुत्तानॆ. नन्न ई मातु सत्य.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1897,6 +2215,11 @@ By some contrivance, however, ye blessed ones, my words may be withdrawn! Let Sa
 Having bathed also in that foremost of tirthas on the Sarasvati, the god having the hare for his mark shall, ye gods, grow once more! These words of mine are true! For half the month Soma shall wane every day, and for half the month (following) he will wax every day! These words of mine are true! Proceeding to the western Ocean at the spot where the Sarasvati mingles with the Ocean, that vast receptacle of waters, let him adore that God of gods (Mahadeva) there! He will then regain his form and beauty!' At this command of the (celestial) Rishi (Daksha), Soma then proceeded to the Sarasvati. He arrived at that foremost of tirthas called Prabhasa belonging to the Sarasvati. Bathing there on the day of the new moon, that god of great energy and great effulgence got back his cool rays and continued once more to illumine the worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर ऋषिशासनदंतॆ सोमनु सरस्वतिगॆ होदनु. सरस्वतिय परम तीर्थवाद प्रभासक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरस्वतीं ततः सोमः स जगामर्षिशासनात्।  
@@ -1916,6 +2239,11 @@ Having bathed also in that foremost of tirthas on the Sarasvati, the god having 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महाद्युतियु अल्लि अमवास्यॆयंदु मुळुगि महातेजस्सिनिंद लोकगळन्नु बॆळगतॊडगिदनु मत्तु शीतलकिरणगळन्नू पडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1942,6 +2270,11 @@ Having bathed also in that foremost of tirthas on the Sarasvati, the god having 
 All the creatures also, O monarch, having repaired to Prabhasa, returned with Soma amongst them to the place where Daksha was. (Receiving them duly) that Lord of creatures then dismissed them. Pleased with Soma, the adorable Daksha once more addressed him, saying, 'Do not, O son, disregard women, and never disregard Brahmanas!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! देवतॆगळॆल्लरू पुष्कल प्रभॆगळन्नु पडॆदु सोमनॊंदिगॆ दक्षन ऎदिरु बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवास्तु सर्वे राजेन्द्र प्रभासं प्राप्य पुष्कलम्।  
@@ -1961,6 +2294,11 @@ All the creatures also, O monarch, having repaired to Prabhasa, returned with So
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग भगवान् प्रजापतियु सर्व देवतॆगळन्नू कळुहिसि, प्रीतनागि सोमनिगॆ इन्नॊम्मॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1985,6 +2323,11 @@ All the creatures also, O monarch, having repaired to Prabhasa, returned with So
 <details><summary>Ganguli</summary>
 
 Go and attentively obey my commands!' Dismissed by him, Soma came back to his own abode.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“पुत्र! स्त्रीयरन्नु मत्तु विप्ररन्नु ऎंदू अवमानिसबेड! सदा जागरूकतॆयल्लिद्दुकॊंडु नन्न शासनदंतॆ माडु. होगु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2012,6 +2355,11 @@ Go and attentively obey my commands!' Dismissed by him, Soma came back to his ow
 All creatures, filled with joy, continued to live as before.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! बीळ्कॊंड अवनु तन्न भवनक्कॆ तॆरळिदनु. प्रजॆगळू भोजनगळू हिंदिनंतॆ मुदितगॊंडवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विसृष्टो महाराज जगामाथ स्वमालयम्।  
@@ -2035,6 +2383,11 @@ All creatures, filled with joy, continued to live as before.
 <details><summary>Ganguli</summary>
 
 I have thus told thee everything about how the maker of the night had been cursed, and, how also Prabhasa became the foremost of all tirthas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निशाकरनु हेगॆ शप्तनादनॆंदू मत्तु प्रभासतीर्थवु हेगॆ तीर्थगळल्लिये श्रेष्ठवायितॆंदू ऎल्लवन्नू निनगॆ हेळिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2062,6 +2415,11 @@ I have thus told thee everything about how the maker of the night had been curse
 On every recurring day of the new moon, O monarch, the god having the hare for his mark bathes in the excellent tirtha of Prabhasa and regains his form and beauty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! श्रीमान् शशलक्षणनु नित्यवू अमावास्यॆयंदु उत्तम तीर्थ प्रभासदल्लि स्नानमाडि पुष्टनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमावास्यां महाराज नित्यशः शशलक्षणः।  
@@ -2087,6 +2445,11 @@ On every recurring day of the new moon, O monarch, the god having the hare for h
 It is for this reason, O lord of earth, that that tirtha is known by the name of Prabhasa, since bathing there, Candramas regained his great (Prabha) effulgence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमिप! इदरल्लि मुळुगि चंद्रमनु परम प्रभॆयन्नु पडॆदुदरिंदले इदन्नु प्रजॆगळु प्रभास ऎंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतश्चैतत् प्रजानन्ति प्रभासमिति भूमिप।  
@@ -2110,6 +2473,11 @@ It is for this reason, O lord of earth, that that tirtha is known by the name of
 <details><summary>Ganguli</summary>
 
 After this, the mighty Baladeva of undecaying glory proceeded to Chamasodbheda, that is, to that tirtha which is called by that name. Giving away many costly gifts at that place, the hero having the plough for his weapon passed one night there and performed his ablutions duly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर अच्युत बलरामनु चमसोद्भेदक्कॆ होदनु. अदन्नु जनरु चमसोद्भेद ऎंदे करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2141,6 +2509,15 @@ After this, the mighty Baladeva of undecaying glory proceeded to Chamasodbheda, 
 The elder brother of Keshava then proceeded quickly to Udapana. Although the Sarasvati seems to be lost there, yet persons crowned with ascetic success, in consequence of their obtaining great merits and great blessedness at that spot, and owing also to the coolness of the herbs and of the land there, know that the river has an invisible current, O monarch, through the bowels of the earth there."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हलायुधनु अल्लि विशिष्ट दानगळन्नित्तु ऒंदु रात्रि तंगि विधिवत्तागि स्नानमाडिदनु.
+
+अनंतर केशवाग्रजनु वरगळन्नीयुव उदपानक्कॆ होदनु. अल्लि कालिडुत्तले महा फलगळु दॊरॆयुत्तवॆ.
+
+जनमेजय! राजेंद्र! औषधिगळ स्निग्धत्वदिंदागि सिद्धरु इदे प्रदेशदल्लि सरस्वतियु नष्टळादळॆंदु तिळिदिद्दारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र दत्त्वा च दानानि विशिष्टानि हलायुधः।  
@@ -2154,6 +2531,11 @@ The elder brother of Keshava then proceeded quickly to Udapana. Although the Sar
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 श्रीकृष्णके बड़े भाई हलधारी बलरामने वहाँ विधिपूर्वक स्नान करके उत्तम दान दे एक रात रहकर बड़ी उतावलीके साथ वहाँसे उदपानतीर्थको प्रस्थान किया, जो मंगलकारी आदि तीर्थ है। राजेन्द्र जनमेजय! उदपान वह तीर्थ है, जहाँ उपस्थित होनेमात्रसे महान् फलकी प्राप्ति होती है। सिद्ध पुरुष वहाँ ओषधियों (वृक्षों और लताओं)-की स्निग्धता और भूमिकी आर्द्रता देखकर अदृश्य हुई सरस्वतीको भी जान लेते हैं॥८८—९०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शल्यपर्वदल्लि सारस्वतपर्वदल्लि बलदेवतीर्थयात्रायां प्रभासोत्पत्तिकथन ऎन्नुव मूवत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

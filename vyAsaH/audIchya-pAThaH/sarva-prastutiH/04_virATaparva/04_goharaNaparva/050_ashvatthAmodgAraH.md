@@ -14,6 +14,11 @@ title_full = "050 अश्वत्थामाके उद्\u200cगार"
 
 अश्वत्थामाके उद्‌गार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अश्वत्थामनु आत्मश्लाघनॆ माडिकॊळ्ळुत्तिद्द कर्णनन्नु निंदिसि, कुपितनाद अर्जुननु ऎल्लवन्नू नाशमाडुत्तानॆंदू, तानु अवनॊंदिगॆ युद्धमाडुवुदिल्लवॆंदू हेळुवुदु (1-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "050 अश्वत्थामाके उद्\u200cगार"
 <details><summary>Ganguli</summary>
 
 "Aswatthaman said, 'The kine, O Karna, have not yet been won, nor have they yet crossed the boundary (of their owner's dominions), nor have they yet reached Hastinapura.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अश्वत्थामनु हेळिदनु: “कर्ण! गोवुगळन्नु इन्नू गॆद्दुकॊंडिल्ल. अवु इन्नू गडिदाटिल्ल मत्तु हस्तिनापुरवन्नु सेरिल्ल. आगले नीनु जंब कॊच्चिकॊळ्ळुत्तिरुवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,13 @@ _अश्वत्थामाने कहा—_ कर्ण! अभी त�
 <details><summary>Ganguli</summary>
 
 Why dost thou, therefore, boast of thyself? Having won numerous battles, and acquired enormous wealth, and vanquished hostile hosts, men of true heroism speak not a word of their prowess. Fire burneth mutely and mutely doth the sun shine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हलवारु युद्धगळन्नु गॆद्दु विपुल धनवन्नु गळिसि शत्रुराज्यवन्नु जयिसिदरू निजवाद शूररु पौरुषवन्नु स्वल्पवू हेळिकॊळ्ळुवुदिल्ल.
+
+अग्नि मातिल्लदे बेयिसुत्तानॆ, सूर्य सद्दिल्लदे बॆळगुत्तानॆ. भूमि सद्दिल्लदे सचराचर सृष्टियन्नु हॊरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -101,6 +118,11 @@ Why dost thou, therefore, boast of thyself? Having won numerous battles, and acq
 Mutely also doth the Earth bear creatures, both mobile and immobile. The Self-existent hath sanctioned such offices for the four orders that having recourse to them each may acquire wealth without being censurable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विद्वांसरु नाल्कु वर्णगळिगू अवु माडबेकाद कर्मगळन्नु विधिसिद्दारॆ. अवुगळन्नु अ वर्णगळु यावुदे दोषक्कॊळगागदंतॆ आचरिसि धनवन्नु पडॆयबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चातुर्वर्ण्यस्य कर्माणि विहितानि स्वयम्भुवा।  
@@ -129,6 +151,11 @@ Mutely also doth the Earth bear creatures, both mobile and immobile. The Self-ex
 <details><summary>Ganguli</summary>
 
 A Brahmana, having studied the Vedas, should perform sacrifices himself, and officiate at the sacrifices of others. And a Kshatriya, depending upon the bow, should perform sacrifices himself but should never officiate at the sacrifices of others. And of Vaisya, having earned wealth, should cause the rites enjoined in the Vedas to be performed for himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु वेदाध्ययमाडि यज्ञगळन्नु माडबेकु मत्तु माडिसबेकु. क्षत्रियनु धनुस्सन्नु आश्रयिसि यज्ञगळन्नु स्वतः माडबेकु. माडिसतक्कद्दल्ल. वैश्यनु द्रव्यवन्नु आर्जिसि, ब्रह्मकर्मगळन्नु माडिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -190,6 +217,11 @@ A Sudra should always wait upon and serve the other three orders.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाभाग्यशालिगळादवरु शास्त्रानुगुणवागि नडॆदुकॊळ्ळुत्त ई भूमियन्नु पडॆदु कूड गुरुगळन्नु गुणविहीनरागिद्दरू सत्करिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्तमाना यथाशास्त्रं प्राप्य चापि महीमिमाम्।  
@@ -227,6 +259,11 @@ As regards those that live by practising the profession of flowers and vendors o
 What Kshatriya is there that expressed delight at having obtained a kingdom by means of dice, like this wicked and shameless son of Dhritarashtra?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बेरॆ याव क्षत्रियनु ताने सामान्यनंतॆ क्रूर जूजिनिंद राज्यवन्नु पडॆदु संतोषपडबल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्य द्यूतेन को राज्यं क्षत्रियस्तोष्टुमर्हति।  
@@ -257,6 +294,11 @@ What Kshatriya is there that expressed delight at having obtained a kingdom by m
 Having acquired wealth in this way by deceit and fraud like a vendor of meat, who that is wise boast of it?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीतियल्लि कटुकतनदिंद वंचनॆगळ आश्रयदिंद धनवन्नु संपादिसि याव विचक्षणनु ताने बेडनंतॆ जंब कॊच्चुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथाधिगम्य वित्तानि को विकत्थेद् विचक्षणः।  
@@ -285,6 +327,11 @@ Having acquired wealth in this way by deceit and fraud like a vendor of meat, wh
 <details><summary>Ganguli</summary>
 
 In what single combat didst thou vanquish Dhananjaya, or Nakula, or Sahadeva, although thou hast robbed them of their wealth?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याव द्वंद्वरथयुद्धदल्लि नीनु धनंजयनन्नागली, नकुलनन्नागली सहदेवनन्नागली जयिसिद्दीयॆ? आदरॆ अवर संपत्तन्नु नीनु अपहरिसिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -318,6 +365,11 @@ In what single combat didst thou vanquish Dhananjaya, or Nakula, or Sahadeva, al
 In what battle didst thou defeat Yudhishthira, or Bhima that foremost of strong men? In what battle was Indraprastha conquered by thee?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव युद्धदल्लि नीनु युधिष्ठिरनन्नू बलशालिगळल्लि श्रेष्ठ भीमनन्नू गॆद्दिद्दीयॆ? यावुदरिंद हिंदॆ इंद्रप्रस्थवन्नु जयिसिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरो जितः कस्मिन् भीमश्च बलिनां वरः।  
@@ -348,6 +400,11 @@ In what battle didst thou defeat Yudhishthira, or Bhima that foremost of strong 
 What thou hast done, however, O thou of wicked deeds, is to drag that princess to court while she was ill and had but one raiment on?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंतॆये कृष्णॆयन्नु नीनु गॆद्दुदु याव युद्धदल्लि? दुष्टकर्मि! एकवस्त्रवुळ्ळवळू रजस्वलॆयू आद अवळन्नु सभॆगॆ ऎळॆदु तरलायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव कतमद् युद्धं यस्मिन् कृष्णा जिता त्वया।  
@@ -371,6 +428,11 @@ What thou hast done, however, O thou of wicked deeds, is to drag that princess t
 <details><summary>Ganguli</summary>
 
 Thou hast cut the mighty root, delicate as the sandal, of the Pandava tree. Actuated by desire of wealth, when thou madest the Pandavas act as slaves, rememberest thou what Vidura said!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सारवन्नु बयसुववनु चंदन वृक्षवन्नु कडियुवंतॆ नीनु अवर दॊड्ड बेरन्ने कत्तरिसिहाकिदॆ. शूर! आ कार्यवन्नु नीनु माडिसिदॆ. आग विदुरनु हेळिद्देनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -404,6 +466,11 @@ Thou hast cut the mighty root, delicate as the sandal, of the Pandava tree. Actu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यरु मत्तु इतर जीविगळल्लू हुळु मत्तु इरुवॆगळल्लियू साध्यवाद मट्टिगॆ सहनॆ कंडुबरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाशक्ति मनुष्याणां शममालक्षयामहे ।  
@@ -435,6 +502,11 @@ Thou hast cut the mighty root, delicate as the sandal, of the Pandava tree. Actu
 We see that men and others, even insects and ants, show forgiveness according to their power of endurance. The son of Pandu, however, is incapable of forgiving the sufferings of Draupadi. Surely, Dhananjaya cometh here for the destruction of the sons of Dhritarashtra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ द्रौपदिय आ परिक्लेशवन्नु पांडवनु क्षमिसलारनु. धनंजयनु धृतराष्ट्रपुत्ररिगॆ दुःखवन्नुंटुमाडुवुदक्कागिये बंदिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षयाय धार्तराष्ट्राणां प्रादुर्भूतो धनंजयः।  
@@ -459,6 +531,11 @@ We see that men and others, even insects and ants, show forgiveness according to
 It is true, affecting great wisdom, thou art for making speeches but will not Vibhatsu, that slayer of foes, exterminate us all!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मत्तॆ नीनु पंडितनागि इल्लि मातनाडबयसुत्तिरुवॆ. वैरवन्नु कॊनॆगॊळिसुव अर्जुननु नम्मल्लि यारन्नू उळिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैरान्तकरणो जिष्णुर्न नः शेषं करिष्यति ॥ १६ ॥
@@ -481,6 +558,11 @@ It is true, affecting great wisdom, thou art for making speeches but will not Vi
 <details><summary>Ganguli</summary>
 
 If it be gods, or Gandharvas or Asuras, or Rakshasas, will Dhananjaya the son of Kunti, desist to fight from panic?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळॊडॆयनागली गंधर्वरॊडॆयनागली असुररॊडॆयनागली, राक्षसरॊडॆयनागली कुंतीपुत्र ई धनंजयनु हॆदरि युद्धमाडदिरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -519,6 +601,11 @@ If it be gods, or Gandharvas or Asuras, or Rakshasas, will Dhananjaya the son of
 Inflamed with wrath upon whomsoever he will fall, even him he will overthrow like a tree under the weight of Garuda!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवनु युद्धदल्लि क्रुद्धनागि यार यार मेलॆ बीळुत्तानो अवरन्नु गरुडन वेगदिंद मरवन्नु हेगो हागॆ हॊडॆदु होगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं यमेषोऽतिसंक्रुद्धः संग्रामे निपतिष्यति।  
@@ -549,6 +636,11 @@ Inflamed with wrath upon whomsoever he will fall, even him he will overthrow lik
 Superior to thee in prowess, in bowmanship equal unto the lord himself of the celestials, and in battle equal unto Vasudeva himself, who is there that would not praise Partha?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शौर्यदल्लि निनगिंत मेलाद, बिल्गारिकॆयल्लि देवेंद्रनिगॆ समाननाद, युद्धदल्लि वासुदेवनिगॆणॆयाद आ पार्थनन्नु यारु ताने गौरविसुवुदिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वत्तो विशिष्टं वीर्येण धनुष्यमरराट्‌समम्।  
@@ -572,6 +664,11 @@ Superior to thee in prowess, in bowmanship equal unto the lord himself of the ce
 <details><summary>Ganguli</summary>
 
 Counteracting celestial weapons with celestial, and human weapons with human, what man is a match for Arjuna?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दैवास्त्रवन्नु दैवास्त्रदिंद, मानुषास्त्रवन्नु मानुषास्त्रदिंद निग्रहिसुव अर्जुननिगॆ समान गंडसु यारु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -610,6 +707,11 @@ Counteracting celestial weapons with celestial, and human weapons with human, wh
 Those acquainted with the scriptures declare that a disciple is no way inferior to a son, and it is for this that the son of Pandu is a favourite of Drona.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगनिगू शिष्यनिगू अंतरविल्लवॆंदु धर्मज्ञरु तिळियुत्तारॆ. ई कारणदिंदलू पांडव अर्जुननु द्रोणनिगॆ प्रियनागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रादनन्तरं शिष्य इति धर्मविदो विदुः।  
@@ -633,6 +735,11 @@ Those acquainted with the scriptures declare that a disciple is no way inferior 
 <details><summary>Ganguli</summary>
 
 Employ thou the means now which thou hadst adopted in the match at dice,--the same means, viz., by which thou hadst subjugated Indraprastha, and the same means by which thou hadst dragged Krishna to the assembly!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु हेगॆ जूजन्नाडिदॆयो, इंद्रप्रस्थवन्नु हेगॆ कित्तुकॊंडॆयो, कृष्णॆयन्नु हेगॆ सभॆगॆळॆदुतंदॆयो हागॆये अर्जुननॊडनॆ युद्ध माडु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -665,6 +772,11 @@ Employ thou the means now which thou hadst adopted in the match at dice,--the sa
 This thy wise uncle, fully conversant with the duties of the Kshatriya order--this deceitful gambler Sakuni, the prince of Gandhara, let him fight now!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्राज्ञनू, क्षत्रधर्मदल्लि कोविदनू, कॆट्ट जूजिनल्लि चतुरनू, गांधरदेशवनू आद ई निन्न माव शकुनियु ईग युद्धमाडलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं ते मातुलः प्राज्ञः क्षत्रधर्मस्य कोविदः।  
@@ -688,6 +800,11 @@ This thy wise uncle, fully conversant with the duties of the Kshatriya order--th
 <details><summary>Ganguli</summary>
 
 The Gandiva, however, doth not cast dice such as the Krita or the Dwapara, but it shooteth upon foes blazing and keen-edged shafts by myriads.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गांडीव धनुस्सु कृत-द्वापरवॆंब दाळगळन्नु ऎसॆयुवुदिल्ल. अदु निशितवू तीक्ष्णवू आद उरियुव बाणगळन्नु ऎसॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -731,6 +848,11 @@ The Gandiva, however, doth not cast dice such as the Krita or the Dwapara, but i
 The fierce arrows shot from the Gandiva, endued with great energy and furnished with vulturine wings, car, pierce even mountains.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गांडीवदिंद बिडलागुव हद्दिन गरिगळन्नुळ्ळ पर्वतगळन्नू सीळिहाकुव तीक्ष्ण बाणगळु मध्यदल्लिये निंतुबिडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि गाण्डीवनिर्मुक्ता गार्ध्रपक्षाः सुतेजनाः।  
@@ -754,6 +876,11 @@ The fierce arrows shot from the Gandiva, endued with great energy and furnished 
 <details><summary>Ganguli</summary>
 
 The destroyer of all, named Yama, and Vayu, and the horse-faced Agni, leave some remnant behind, but Dhananjaya inflamed with wrath never doth so.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लवन्नू नाशमाडुव अंतक मृत्यु मत्तु बडबाग्नि इवरु स्वल्पवन्नादरू उळिसुत्तारॆ. आदरॆ कोपगॊंड धनंजयनु एनन्नू उळिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -808,6 +935,11 @@ Let the preceptor, if he chooses fight; I shall not, however, fight with Dhananj
 We are to fight with the king of the Matsyas, if indeed, he cometh in the track of the kine.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इष्टविद्दरॆ आचार्यरु युद्धमाडलि. नानु धनंजयनॊडनॆ युद्धमाडुवुदिल्ल. मत्स्यराजनेनादरू हसुगळ हादिगॆ बंदरॆ अवनॊडनॆ नावु होराडबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युध्यन्तां कामतो योधा नाहं योत्स्ये धनंजयम्।  
@@ -817,6 +949,11 @@ We are to fight with the king of the Matsyas, if indeed, he cometh in the track 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अथवा अन्य योद्धाओंकी इच्छा हो, तो वे युद्ध कर सकते हैं, किंतु मैं अर्जुनके साथ नहीं लड़ूँगा। हमें तो मत्स्यनरेशसे युद्ध करना है। यदि वे इस गोष्ठपर आ जायँ, तो मैं उनके साथ युद्ध कर सकता हूँ॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि उत्तरगोग्रहदल्लि द्रौणिवाक्यदल्लि नल्वत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

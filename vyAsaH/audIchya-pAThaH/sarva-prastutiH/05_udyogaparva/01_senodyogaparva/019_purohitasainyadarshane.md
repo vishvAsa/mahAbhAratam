@@ -14,6 +14,11 @@ title_full = "019 युधिष्ठिर और दुर्योधनक
 
 युधिष्ठिर और दुर्योधनके यहाँ सहायताके लिये आयी हुई सेनाओंका संक्षिप्त विवरण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सात्यकि, चेदिय धृष्टकेतु, मागध जयत्सेन इवर ऒंदॊंदु अक्षोहिणी सेनॆगळु, पांड्यरु, पांचालरु, मत्तु मत्स्यरु ऒट्टु एळु अक्षोहिणी सेनॆगळु पांडवरन्नु सेरिदुदु (1-13). भगदत्त, भूरिश्रव, शल्य, कृतवर्म, जयद्रथ, कांबोजद सुदक्षिण, अवंतिय इब्बरु महीपालरु, केकय सहोदररु ऒंदॊंदु अक्षोहिणिगळन्नू तंदु, ऒट्टारॆ हन्नॊंदु अक्षोहिणी सेनॆयु दुर्योधननल्लिगॆ बंदु सेरिदुदु (14-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "019 युधिष्ठिर और दुर्योधनक
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Then Yuyudhana, the great hero of the Satwata race, came to Yudhishthira with a large army of foot, and horses and cars and elephants.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग वीर सात्वतर महारथि युयुधाननु महा चतुरंग बलदॊंदिगॆ युधिष्ठिरनल्लिगॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And his soldiers of great valour come from various lands, bore various weapons of war, and heroic in look they beautified the Pandava army.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानादेशगळिंद बंदु सेरिद्द अवन आ महावीर, नानाप्रहरणगळल्लि वीर योधरु सेनॆगॆ शोभॆयन्नु तंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य योधा महावीर्या नानादेशसमागताः।  
@@ -85,6 +100,11 @@ And his soldiers of great valour come from various lands, bore various weapons o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ बलवु परशु, भिंडिपाल, शक्ति, तोमर, मुद्गर, शक्ति, मुष्टि, परशु, प्रास, निर्मल करवाल, खड्ग, कार्मुक, विविध शरगळु, तैलधौतगळु, मत्तु प्रकाशगळिंद शोभिसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -123,6 +143,11 @@ And his soldiers of great valour come from various lands, bore various weapons o
 And that army looked splendid by reason of battleaxes, and missiles and spears, and lances, and mallets, and clubs, and staves, and cords, and stainless swords, and daggers, and arrows of various kinds, all of the best temper.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शस्त्रस्त्रगळिंद शोभिसुत्तिद्द मेघभरित आकाशद बण्णवन्नु तळॆद अवन सेनॆयु मिंचिनिंद कूडिद मेघदंतॆ कंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य मेघप्रकाशस्य सौवर्णैः शोभितस्य च।  
@@ -146,6 +171,11 @@ And that army looked splendid by reason of battleaxes, and missiles and spears, 
 <details><summary>Ganguli</summary>
 
 And the army, beautified by those weapons, and resembling in colour the cloudy sky, assumed an appearance like to amass of clouds with lightning-flashes in its midst. And the army counted an Akshauhini of troops. And when absorbed in the troops of Yudhishthira it entirely disappeared, as doth a small river when it enters the sea.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन सेनॆयु ऒंदु अक्षौहिणियदागित्तु. युधिष्ठिरन बलवु अदन्नु प्रवेशिसिदाग सागरवन्नु सेरुव सण्ण नदियंतॆ काणदायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -173,6 +203,11 @@ And the army, beautified by those weapons, and resembling in colour the cloudy s
 And similarly, the powerful chief of the Chedis, Dhrishtaketu, accompanied by an Akshauhini, came to the sons of Pandu of immeasurable strength.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये चेदिगळ राज बलशालि धृष्टकेतुवु अक्षौहिणी सेनॆयन्नु तॆगॆदुकॊंडु अमितौजस पांडवनल्लिगॆ आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैवाक्षौहिणीं गृह्य चेदीनामृषभो बली।  
@@ -196,6 +231,11 @@ And similarly, the powerful chief of the Chedis, Dhrishtaketu, accompanied by an
 <details><summary>Ganguli</summary>
 
 And the king of Magadha, Jayatsena of great strength, brought with him for Yudhishthira an Akshauhini of troops.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जरासंधन मग महाबल मागध जयत्सेननु अक्षौहिणी सेनॆयॊंदिगॆ धर्मराजनल्लिगॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -223,6 +263,11 @@ And the king of Magadha, Jayatsena of great strength, brought with him for Yudhi
 And similarly, Pandya, who dwelt on the coast-land near the sea, came accompanied by troops of various kinds to Yudhishthira, the king of kings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये सागर तीरदल्लि वासिसुव राजेंद्र पांड्यनु बहुविधद योधरिंद आवृतनागि युधिष्ठिरन बळि बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव पाण्ड्यो राजेन्द्र सागरानूपवासिभिः।  
@@ -246,6 +291,11 @@ And similarly, Pandya, who dwelt on the coast-land near the sea, came accompanie
 <details><summary>Ganguli</summary>
 
 And, O king, when all these troops had assembled, his army, finely dressed and exceedingly strong, assumed an appearance pleasant to the eye.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! सेनॆगळु सेरि अवन सेनॆयु सुंदरवू, बलशालियू, प्रेक्षणीयवू आगित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -273,6 +323,11 @@ And, O king, when all these troops had assembled, his army, finely dressed and e
 And the army of Drupada, also was beautified by valiant soldiers who had come from various lands, and also by his mighty sons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नाना देशगळिंद बंदु सेरिद्द द्रुपदन सेनॆयु शूर पुरुषरिंद मत्तु महारथि पुत्ररिंद शोभिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रुपदस्याप्यभूत् सेना नानादेशसमागतैः ।  
@@ -296,6 +351,11 @@ And the army of Drupada, also was beautified by valiant soldiers who had come fr
 <details><summary>Ganguli</summary>
 
 And similarly, Virata, the king of the Matsyas, a leader of troops, accompanied by the king of the hilly regions, came to Pandu's sons. And for the high-souled sons of Pandu there were thus assembled from various directions, seven Akshauhini of troops, bristling with banners of various forms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये वाहिनीपति मत्स्यर राज विराटनु पर्वतवासी महीपालरॊंदिगॆ पांडवरल्लिगॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -330,6 +390,11 @@ And similarly, Virata, the king of the Matsyas, a leader of troops, accompanied 
 And eager to fight with the Kurus, they gladdened the hearts of the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म पांडवरल्लिगॆ इवरु मत्तु इतर विविध ध्वज संकुलगळ एळु अक्षौहिणीगळु बंदु सेरिदवु. कुरुगळॊंदिगॆ होराडलु उत्साहितराद अवरु पांडवरन्नु संतोषगॊळिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतश्चेतश्च पाण्डूनां समाजग्मुर्महात्मनाम् ।  
@@ -362,6 +427,13 @@ And eager to fight with the Kurus, they gladdened the hearts of the Pandavas.
 <details><summary>Ganguli</summary>
 
 And in the same way king Bhagadatta, gladdening the heart of Dhritarashtra's son, gave an Akshauhini of troops to him. And the unassailable mass of his troops, crowded with Chins and Kiratas, all looking like figures of gold, assumed a beauty like to that of a forest of Karnikara trees.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये महीपाल भगदत्तनु ऒंदु अक्षौहिणी सेनॆयन्नित्तु धार्तराष्ट्रन हर्षवन्नु हॆच्चिसिदनु.
+
+बंगारदंतॆ हॊळॆयुत्तिद्द चीन-किरातरिंद कूडिद्द अवन सेनॆयु कर्णिकारवनदंतॆ तोरितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -399,6 +471,11 @@ And in the same way king Bhagadatta, gladdening the heart of Dhritarashtra's son
 And so the valiant Bhurisravas, and Salya, O son of Kuru, came to Duryodhana, with an Akshauhini of troops each.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! हागॆये भूरिश्रव मत्तु शूर शल्यरु प्रत्येक प्रत्येकवागि ऒंदॊंदु अक्षौहिणियन्नु दुर्योधननिगॆ नीडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा भूरिश्रवाः शूरः शल्यश्च कुरुनन्दन ॥ १६ ॥  
@@ -430,6 +507,11 @@ And so the valiant Bhurisravas, and Salya, O son of Kuru, came to Duryodhana, wi
 And Kritavarman, the son of Hridika, accompanied by the Bhojas, the Andhas, and the Kukuras, came to Duryodhana with an Akshauhini of troops.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हार्दिक्य कृतवर्मनु भोज-अंधकर सेनॆयॊंदिगॆ ऒंदु अक्षौहिणी सेनॆयॊंदिगॆ दुर्योधननल्लिगॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतवर्मा च हार्दिक्यो भोजान्धकुकुरैः सह ॥ १७ ॥  
@@ -459,6 +541,11 @@ And Kritavarman, the son of Hridika, accompanied by the Bhojas, the Andhas, and 
 <details><summary>Ganguli</summary>
 
 And the body of his troops composed of those mighty soldiers, who wore on their persons garlands of many-coloured flowers, looked as graceful as a number of sportive elephants that have passed through a wood.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वनमालॆगळन्नु धरिसिद्द पुरुषव्याघ्ररिंद तुंबिद अवन आ सेनॆयु मत्त गजगळु आडुत्तिरुव वनदंतॆ शोभिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -497,6 +584,11 @@ And the body of his troops composed of those mighty soldiers, who wore on their 
 And others led by Jayadratha, the dwellers of the land of Sindhusauvira, came in such force that the hills seemed to tremble under their tread.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जयद्रथन मुंदाळुत्वदल्लि इतर सिंधु सौवीर वासि पृथ्वीपालरु पर्वतगळन्नु नडुगिसुवंतॆ आगमिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जयद्रथमुखाश्चान्ये सिन्धुसौवीरवासिनः ॥ १९ ॥  
@@ -526,6 +618,11 @@ And others led by Jayadratha, the dwellers of the land of Sindhusauvira, came in
 <details><summary>Ganguli</summary>
 
 And their force, counting an Akshauhini, looked like a mass of clouds moved by the wind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर अक्षौहिणी सेनॆयु गाळियिंद तूरिसिकॊंडु बंद बहुरूपद मोडगळंतॆ तोरितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -559,6 +656,11 @@ And their force, counting an Akshauhini, looked like a mass of clouds moved by t
 <details><summary>Ganguli</summary>
 
 And Sudakshina, the king of the Kambhojas, O ruler of men, accompanied by the Yavanas and Sakas, came to the Kuru chief with an Akshauhini of troops. And the body of his troops that looked like a flight of locusts, meeting with the Kuru force, was absorbed and disappeared in it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! कांबोज सुदक्षिण, यवन मत्तु शकरु अक्षौहिणियॊंदिगॆ कौरवनल्लिगॆ बंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -601,6 +703,11 @@ And Sudakshina, the king of the Kambhojas, O ruler of men, accompanied by the Ya
 And similarly came king Nila, the resident of the city of the Mahishmati, with mighty soldiers from the southern country who carried weapons of pretty make.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शलभगळ गुंपिनंतिद्द अवन सेनॆयु कौरवन सेनॆयन्नु सेरि अल्लिये अंतर्धानवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा माहिष्मतीवासी नीलो नीलायुधैः सह ॥ २३ ॥  
@@ -630,6 +737,11 @@ And similarly came king Nila, the resident of the city of the Mahishmati, with m
 <details><summary>Ganguli</summary>
 
 And the two kings of Avanti, accompanied by a mighty force, brought to Duryodhana, each a separate Akshauhini of troops. And those tigers among men, the five royal brothers, the princes of Kekaya, hastened to Duryodhana with an Akshauhini of troops, and gladdened his heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये माहिष्मती वासिगळाद नीलरु नीलायुधगळॊंदिगॆ, दक्षिणापथवासिगळाद महावीर महीपालरु, महाबल संवृतराद अवंतिय महीपालरिब्बरु प्रत्येक अक्षौहिणीगळॊंदिगॆ सुयोधननल्लिगॆ आगमिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -663,6 +775,11 @@ And the two kings of Avanti, accompanied by a mighty force, brought to Duryodhan
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र पार्थिव केकय सहोदररैवरु अक्षौहिणिगळिंद कौरव्यनन्नु संतोषगॊळिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केकयाश्च नरव्याघ्राः सोदर्याः पञ्च पार्थिवाः ॥ २५ ॥  
@@ -692,6 +809,11 @@ And the two kings of Avanti, accompanied by a mighty force, brought to Duryodhan
 <details><summary>Ganguli</summary>
 
 And from the illustrious king, of other quarters there came, O best of Bharata's race, three large divisions of troops.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! इवरु मत्तु इतर महात्म भूमिपरॆल्लर मूरु भागगळ वाहिनियू बंदु सेरितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -725,6 +847,11 @@ And from the illustrious king, of other quarters there came, O best of Bharata's
 And thus Duryodhana had a force which numbered eleven Akshauhinis all eager to fight with the sons of Kunti, and bristling with banners of various forms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ दुर्योधननल्लि हन्नॊंदु अक्षौहिणी सेनॆयु बंदु सेरितु. नानाध्वज समाकुलराद अवरु कौंतेयरॊडनॆ युद्धमाडलु उत्सुकरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेकादशावृत्ताः सेना दुर्योधनस्य ताः ॥ २७ ॥  
@@ -754,6 +881,11 @@ And thus Duryodhana had a force which numbered eleven Akshauhinis all eager to f
 <details><summary>Ganguli</summary>
 
 And, O descendant of Bharata, there was no space in the city of Hastinapura even for the principal leaders of Duryodhana's army.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! राजन्! हस्तिनापुरदल्लि राजन सबलमुख्यरिगॆ मत्तु प्रधानरिगॆ कूड स्थळविल्लदंतायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -788,6 +920,11 @@ And, O descendant of Bharata, there was no space in the city of Hastinapura even
 <details><summary>Ganguli</summary>
 
 And for this reason the land of the five rivers, and the whole of the region called Kurujangala, and the forest of Rohitaka which was uniformly wild, and Ahichatra and Kalakuta, and the banks of the Ganga, and Varana, and Vatadhana, and the hill tracts on the border of the Yamuna--the whole of this extensive tract--full of abundant corn and wealth, was entirely overspread with the army of the Kauravas. And that army, so arranged, was beheld by the priest who had been sent by the king of the Panchalas to the Kurus.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आग ऐदुनदिगळ मत्तु कुरुजांगलवॆल्लवू, हागॆये समभूमिय रोहितारण्यवू, अहिच्छत्र, कालकूट, गंगाकूल, वारण, वाटधान, यमुना पर्वतवू, धनधान्यगळिंद समृद्धवाद ई ऎल्ल सुविस्तीर्ण प्रदेशगळू कौरव सेनॆय समाकुलदिंद तुंबिहोदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -829,6 +966,11 @@ And for this reason the land of the five rivers, and the whole of the region cal
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यथायुक्तवागि कौरवर कडॆ पांचालराजनिंद कळुहिसल्पट्टिद्द पुरोहितनु आ सेनॆयन्नु नोडिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बभूव कौरवेयाणां बलेनातीव संवृतः।  
@@ -839,6 +981,11 @@ And for this reason the land of the five rivers, and the whole of the region cal
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पांचालराज द्रुपदने अपने जिन पुरोहित ब्राह्मणको कौरवोंके पास भेजा था, उन्होंने वहाँ पहुँचकर उस विशाल सेनाके जमावको देखा॥३२-३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि उद्योग पर्वदल्लि पुरोहितसैन्यदर्शनदल्लि हत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

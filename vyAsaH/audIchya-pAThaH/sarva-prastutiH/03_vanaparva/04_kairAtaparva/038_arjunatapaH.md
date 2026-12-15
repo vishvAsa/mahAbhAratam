@@ -29,6 +29,11 @@ title_full = "038 अर्जुनकी उग्र तपस्या औ�
 
 अर्जुनकी उग्र तपस्या और उसके विषयमें ऋषियोंका भगवान् शंकरके साथ वार्तालाप
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जनमेजयनु प्रश्निसलु वैशंपायननु त्र्यंबकनॊडनॆ अर्जुननु मैमुट्टि हॊडॆदाडिदुदर अद्भुत कथॆयन्नु प्रारंभिसुवुदु (1-9). अर्जुनन उग्र तपस्सु (10-23). अर्जुनन तपस्सिनिंद पीडितराद महर्षिगळु बेडिकॊळ्ळलु हरनु अर्जुनन इच्छॆयन्नु ईडेरिसुत्तेनॆंदु कळुहिसिदुदु (24-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -43,6 +48,11 @@ title_full = "038 अर्जुनकी उग्र तपस्या औ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “भगवन्! अक्लिष्टकर्मि पार्थनु हेगॆ अस्त्रगळन्नु पडॆदनु ऎन्नुवुदन्नु विस्तारवागि केळलु बयसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -76,6 +86,11 @@ _जनमेजय बोले—_ भगवन्! अनायास ही 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ पुरुषव्याघ्र दीर्घबाहु तेजस्वि धनंजयनु हेगॆ निर्जन भयानक वनवन्नु प्रवेशिसिदनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा च पुरुषव्याघ्रो दीर्घबाहुर्धनंजयः।  
@@ -95,6 +110,11 @@ _जनमेजय बोले—_ भगवन्! अनायास ही 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मवित्तम! अल्लि वासिसुवाग अवनु एनु माडिदनु? अवनु भगवान् स्थाणु मत्तु देवराजनन्नु हेगॆ तृप्तिपडिसिदनु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -119,6 +139,11 @@ _जनमेजय बोले—_ भगवन्! अनायास ही 
 <details><summary>Ganguli</summary>
 
 (Kairata Parva)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! निन्न अनुग्रहदिंद इदन्नु केळलु बयसुत्तेनॆ. एकॆंदरॆ दिव्य मत्तु मानुषविषगळन्नु तिळिद सर्वज्ञनु नीनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -154,6 +179,13 @@ _जनमेजय बोले—_ भगवन्! अनायास ही 
 <details><summary>Ganguli</summary>
 
 Janemejaya said, "O illustrious one, I desire to hear in detail the history of the acquisition of weapons by Arjuna of spotless deeds. O tell me how that tiger among men, Dhananjaya, of mighty arms and possessed of great energy, entered that solitary forest without fear. And, O thou foremost of those acquainted with the Veda, what also did Arjuna do while dwelling there? How also were the illustrious Sthanu and the chief of the celestials gratified by him? O thou best of regenerate ones, I desire to hear all this under thy favour. Thou art omniscient; thou knowest all about the gods and all about men. O Brahmana, the battle that took place of old between Arjuna--that foremost of smiters never defeated in battle--and Bhava was highly extraordinary and without parallel. It maketh one's hair stand on end to hear of it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ प्रहारिगळल्लि श्रेष्ठ, संग्रामगळल्लि अपराजित महाप्राज्ञ अर्जुननु भवनॊंदिगॆ अत्यद्भुत मैनविरेळिसुव संग्राम माडिदनल्लवे?
+
+अदन्नु केळिद नरसिंह पार्थर हृदयवु शूररागिद्दरू दीनतॆ, हर्ष मत्तु विस्मयदिंद नडुगितंतॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -205,6 +237,11 @@ Janemejaya said, "O illustrious one, I desire to hear in detail the history of t
 Even the hearts of those lions among men--the brave sons of Pritha--trembled in consequence of wonder and joy and a sense of their own inferiority.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थन इदु मत्तु इतर कार्यगळॆल्लवन्नू हेळु. याकॆंदरॆ तुंबा सूक्ष्मवाद तप्पन्नू नानु जिष्णुविनल्लि काणुत्तिल्ल. आ शूरन सर्व कार्यगळन्नू ननगॆ वर्णिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्यस्य निन्दितं जिष्णोः सुसूक्ष्ममपि लक्षये।  
@@ -230,6 +267,11 @@ Even the hearts of those lions among men--the brave sons of Pritha--trembled in 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “मगू! कौरवशार्दूल! आ महात्मन अति अद्भुतवाद दिव्य कथॆयन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथयिष्यामि ते तात कथामेतां महात्मनः।  
@@ -249,6 +291,11 @@ _वैशम्पायनजीने कहा—_ तात! पौरव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! देवदेव त्र्यंबकनॊंदिगॆ देहवन्नु मुट्टि हॊडॆदाडिद आ समागमद कुरितु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -283,6 +330,13 @@ Vaisampayana said, "O tiger among Kurus, I shall recite to thee that narration, 
 "At Yudhishthira's command, Dhananjaya of immeasurable prowess set out (from Kamyaka) to obtain a sight of Sakra, the chief of the celestials and of Sankara, the god of gods. And the strong-armed Arjuna of great might set out armed with his celestial bow and a sword with golden hilt, for the success of the object he had in view, northwards, towards the summit of the Himavat. And, O king, that first of all warriors in the three worlds, the son of Indra, with a calm mind, and firmly adhering to his purpose, then devoted himself, without the loss of any time, to ascetic austerities. And he entered, all alone, that terrible forest abounding with thorny plants and trees and flowers and fruits of various kinds, and inhabited by winged creatures of various species, and swarming with animals of diverse kinds, and resorted to by Siddhas and Charanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरन नियोगदंतॆ आ अमितविक्रमनु सुरेश्वर शक्र मत्तु देवदेव शंकरनन्नु काणलु होदनु.
+
+राजन्! आ पुरुषर्षभ, महाबाहु, महाबल, इंद्रन मग, सर्वलोकदल्लिये महारथि अर्जुननु कार्यसिद्धियागलॆंदु दिव्य धनुस्सु मत्तु खड्गवन्नु हिडिदु उत्तरदिक्किनल्लि हिमालय पर्वतद कडॆ हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरनियोगात् स जगामामितविक्रमः ।  
@@ -313,6 +367,11 @@ Vaisampayana said, "O tiger among Kurus, I shall recite to thee that narration, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अत्यंत वेगवागि, तप्पस्सिनल्लिये मनस्सन्निट्टु, धृतनिश्चयनागि अवनु ऒंदु घोर, मुळ्ळुगळिंद कूडिद, नाना पुष्पफलगळिंद कूडिद, नाना पक्षिगळिंद कूडिद, नाना मृगगणगळिंद कूडिद, सिद्धचारणरिंद सेविसल्पट्ट वनवन्नु प्रवेशिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +418,11 @@ Vaisampayana said, "O tiger among Kurus, I shall recite to thee that narration, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मानुषरिगॆ वर्जितवाद आ वनवन्नु कौंतेयनु प्रवेशिसुत्तिद्दंतॆये स्वर्गदल्लि शंख मत्तु पट्टहगळ शब्धवु केळिबंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रयाते कौन्तेये वनं मानुषवर्जितम्।  
@@ -384,6 +448,11 @@ Vaisampayana said, "O tiger among Kurus, I shall recite to thee that narration, 
 <details><summary>Ganguli</summary>
 
 And when the son of Kunti entered that forest destitute of human beings, sounds of conchs and drums began to be heard in the heavens. And a thick shower of flowers fell upon the earth, and the clouds spreading over the firmament caused a thick shade. Passing over those difficult and woody regions at the foot of the great mountains, Arjuna soon reached the breast of the Himavat; and staying there for sometime began to shine in his brilliancy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूमिय मेलॆ जोरागि पुष्पवृष्टियायितु मत्तु अवनन्नु ऎल्ल कडॆयिंदलू दप्प मोडगळ जालवु मुच्चिकॊंडितु. आ महागिरिय तप्पलिनल्लि वनदुर्गगळन्नु दाटि शुभ अर्जुननु हिमवत्पर्वतद शिखरद मेलॆ वासिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -415,6 +484,11 @@ And when the son of Kunti entered that forest destitute of human beings, sounds 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु अल्लि हक्किगळ मधुर चिलिपिलियिंदॊडगूडिद्द चिगुरॊडॆयुत्तिरुव मरगळन्नु नोडिदनु. मत्तु बहु सुळिगळन्नु हॊंदिद्द, नील वैढूर्यवर्णद, हंसबातुकोळिगळ नाददिंद कूडिद, सारसपक्षिगळ कूगिनिंद प्रतिध्वनिसुत्तिद्द, कोगिलॆगळ कूगु, मत्तु नविलुगळ दॊड्ड कूगुगळिंद कूडिद्द नदिगळन्नु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -476,6 +550,11 @@ And he beheld there numerous trees with expanding verdure, resounding with the m
 And the mighty warrior, beholding those rivers of sacred and pure and delicious water and their charming banks, became highly delighted.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ मनोहर वनवन्नु मत्तु अदरल्लिरुव पुण्य शीत शुद्ध नदिगळन्नु नोडि अतिरथ अर्जुननु संतोषगॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनोहरवनोपेतास्तस्मिन्नतिरथोऽर्जुनः ।  
@@ -501,6 +580,11 @@ And the mighty warrior, beholding those rivers of sacred and pure and delicious 
 And the delighted Arjuna of fierce energy and high soul then devoted himself to rigid austerities in that delightful and woody region.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रमणीय वनप्रदेशदल्लि संतोषपडुत्ता आ उग्रतेजस्वि महात्म अर्जुननु उग्र तपस्सिनल्लि तॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रमणीये वनोद्देशे रममाणोऽर्जुनस्तदा ।  
@@ -520,6 +604,11 @@ And the delighted Arjuna of fierce energy and high soul then devoted himself to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दर्भॆय चापॆयमेलॆ दंड मत्तु जिनधारियागि नाल्कु रात्रिगळिगॊम्मॆ हण्णुगळन्नु तिन्नुत्ता ऒंदु तिंगळन्नु कळॆदनु. ऎरडने तिंगळिनल्लि अवनु ऎंटु रात्रिगळिगॊम्मॆ आहार सेविसुत्तिद्दनु. मूरनॆय तिंगळन्नु  हदिनैदु दिनगळिगॊम्मॆ भूमिय मेलॆ ऒणगि सत्तु बिद्दिरुव तरगॆलॆगळन्नु तिन्नुत्ता कळॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -583,6 +672,11 @@ Clad in rags made of grass and furnished with a black deerskin and a stick, he c
 When the fourth month came, that best of the Bharatas--the strong-armed son of Pandu--began to subsist on air alone.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नाल्कनॆय तिंगळिन हुण्णिमॆयु बंदाग महाबाहु पांडुनंदननु ऎरडू कैगळन्नु मेलॆत्ति, याव बॆंबलवू इल्लदॆ केवल कालिन अंगुष्टद मेलॆ निंदु केवल गाळियन्नु सेविसुत्ता तपस्सु माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तृतीयमपि मासं स पक्षेणाहारमाचरन्।  
@@ -621,6 +715,11 @@ When the fourth month came, that best of the Bharatas--the strong-armed son of P
 <details><summary>Ganguli</summary>
 
 With arms upraised and leaning upon nothing and standing on the tips of his toes, he continued his austerities. And the illustrious hero's locks, in consequence of frequent bathing took the hue of lightning or the lotus.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग ऎल्ल महर्षिगळु देव पिनाकियल्लिगॆ होदरु मत्तु आ शितिकंठ महाभागनिगॆ साष्टांग नमस्कार माडि अवन दयॆयन्नु कोरिदरु. फल्गुनन कॆलसद कुरितु अवरॆल्लरू निवेदिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -680,6 +779,11 @@ Then all the great Rishis went together unto the god of the Pinaka for represent
 And bowing unto that god of gods, they informed him of Arjuna's austerities saying, 'This son of pritha possessed of great energy is engaged in the most difficult of ascetic austerities on the breast of the Himavat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ई महातेजस्वि पार्थनु हिमवत्पर्वतद तुदियल्लि निंतु उग्र दुष्कर तपस्सन्नु माडुत्ता ऎल्ल दिक्कुगळन्नू हॊगॆयिंद तुंबिसिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रणम्य महादेवं शशंसुः पार्थकर्म तत्।  
@@ -726,6 +830,11 @@ And bowing unto that god of gods, they informed him of Arjuna's austerities sayi
 Heated with his asceticism, the earth is smoking all round, O god of gods. We do not know what his object is for which he is engaged in these austerities. He, however, is causing us pain. It behoveth thee to prevent him!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवेश! नम्मल्लि यारिगू अवनु एनन्नु बयसुत्तिद्दानॆन्नुवुदु तिळियुत्तिल्ल. ऎल्लरन्नू संतापिसुत्तिद्दानॆ. अवनन्नु तडॆगट्टुवुदु ऒळ्ळॆयदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संतापयति नः सर्वानसौ साधु निवार्यताम्।  
@@ -762,6 +871,11 @@ Heated with his asceticism, the earth is smoking all round, O god of gods. We do
 <details><summary>Ganguli</summary>
 
 Hearing these words of those munis with souls under perfect control, the lord of all creatures--the husband of Uma said, 'It behoveth you not to indulge in any grief on account of Phalguna!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महेश्वरनु हेळिदनु: “संहृष्टरागि एनू चिंतॆमाडदे नीवु ऎल्लिंद बंदिद्दीरो अल्लिगॆ तॆरळि. अवन मनस्सिनल्लिरुव संकल्पवन्नु नानु तिळिदिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -804,6 +918,11 @@ _महादेवजीने कहा—_ महर्षियो! तु�
 Return ye all cheerfully and with alacrity to the places whence ye have come. I know the desire that is in Arjuna's heart. His wish is not for heaven, nor for prosperity, nor for long life. And I will accomplish, even, this day, all that is desired by him.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु स्वर्गवन्नू बयसुत्तिल्ल. ईश्वरत्ववन्नू बयसुत्तिल्ल. अमरत्ववन्नू बयसुत्तिल्ल. इंदे नानु अवन मनस्सिन बयकॆयन्नु ईडेरिसिकॊडुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्य स्वर्गस्पृहा काचिन्नैश्वर्यस्य तथाऽऽयुषः।  
@@ -834,6 +953,11 @@ Return ye all cheerfully and with alacrity to the places whence ye have come. I 
 Vaisampayana continued, "The truth-speaking Rishis, having heard these words of Mahadeva, became delighted, and returned to their respective abodes."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “शर्वन आ वचनवन्नु केळिद  सत्यवादि ऋषिगळु संतोषगॊंडु पुनः तम्म तम्म आश्रमगळिगॆ हिंदिरुगिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा शर्ववचनमृषयः सत्यवादिनः ।  
@@ -843,6 +967,12 @@ Vaisampayana continued, "The truth-speaking Rishis, having heard these words of 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ भगवान् शंकरका यह वचन सुनकर वे सत्यवादी महर्षि प्रसन्नचित्त हो फिर अपने आश्रमोंको लौट गये॥३५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+ी महाभारते आरण्यकपर्वणि कैरातपर्वणि मुनिशंकरसंवादे एकोनचत्वारिंशोऽध्यायः।  
+इदु श्री महाभारतद आरण्यकपर्वदल्लि कैरातपर्वदल्लि मुनिशंकरसंवाददल्लि मूवत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

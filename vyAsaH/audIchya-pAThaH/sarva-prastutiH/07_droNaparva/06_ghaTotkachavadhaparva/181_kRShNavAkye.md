@@ -14,6 +14,11 @@ title_full = "181 भगवान् श्रीकृष्णका अर्
 
 भगवान् श्रीकृष्णका अर्जुनको जरासंध आदि धर्मद्रोहियोंके वध करनेका कारण बताना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्ण-अर्जुनर संवाद (1-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "181 भगवान् श्रीकृष्णका अर्
 <details><summary>Ganguli</summary>
 
 "Arjuna said, 'How, O Janardana, for our good, and by what means, were those lords of the earth, viz., Jarasandha and the others, slain?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “जनार्दन! नमगागि नीनु जरासंधने मॊदलाद पृथिवीपालरन्नु याव याव उपायगळिंद संहरिसिदॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _अर्जुनने पूछा—_ जनार्दन! आपने �
 "Vasudeva said, If Jarasandha, and the ruler of the Chedis, and the mighty son of the Nishada king, had not been slain, they would have become terrible.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “ऒंदुवेळॆ ई मॊदले जरासंध, चेदिराज मत्तु महाबल नैषादरु हतरागिरदिद्दरॆ ईग अवरु नमगॆ अति भयंकररागिरुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरासंधश्चेदिराजो नैषादिश्च महाबलः ।  
@@ -94,6 +109,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 Without doubt, Duryodhana would have chosen those foremost of car-warriors (for embracing his side). They had always been hostile to us, and, accordingly, they would all have adopted the side of the Kauravas. All of them were heroes and mighty bowmen accomplished in weapons and firm in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवश्यवागि सुयोधननु आ रथसत्तमरन्नु तन्न कडॆयवरन्नागिये आरिसिकॊळ्ळुत्तिद्दनु. नमगॆ नित्यवैरिगळागिद्द अवरू कूड कौरवरन्ने सेरिकॊळ्ळुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनस्तानवश्यं वृणुयाद् रथसत्तमान् ।  
@@ -117,6 +137,11 @@ Without doubt, Duryodhana would have chosen those foremost of car-warriors (for 
 <details><summary>Ganguli</summary>
 
 Like the celestials (in prowess), they would have protected Dhritarashtra's sons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ कृतास्त्र, धृढयोधि महात्मरु अमररंतॆ धार्तराष्ट्रर ई सेनॆयॆल्लवन्नू रक्षिसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -150,6 +175,11 @@ Like the celestials (in prowess), they would have protected Dhritarashtra's sons
 Indeed, the Suta's son, and Jarasandha, and the ruler of the Chedis, and the son of the Nishada adopting the son of Suyodhana, would have succeeded in conquering the whole earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतपुत्र, जरासंध, चेदिराज मत्तु निषादजरु सुयोधननन्नु समाश्रयिसि ई पृथ्वियॆल्लवन्नू काडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूतपुत्रो जरासंधश्चेदिराजो निषादजः ।  
@@ -173,6 +203,11 @@ Indeed, the Suta's son, and Jarasandha, and the ruler of the Chedis, and the son
 <details><summary>Ganguli</summary>
 
 Listen, O Dhananjaya, by what means they were slain. Indeed, without the employment of means, the very gods could not have conquered them in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनंजय! उपायगळिंदल्लदे देवतॆगळिंदलू रणदल्लि जयिसल्पडतक्कवरागिरद अवरु नन्न याव याव उपायगळिंद हतरादरॆन्नुवुदन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -200,6 +235,11 @@ Listen, O Dhananjaya, by what means they were slain. Indeed, without the employm
 Each of them, O Partha, could fight in battle with the whole celestial host protected by the Regents of the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! अवरल्लि ऒब्बॊब्बरू प्रत्येकवागि समरदल्लि लोकपालरिंद रक्षित समस्त सुरवाहिनियॊंदिगू युद्धमाडबल्लतक्कवरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकैको हि पृथक् तेषां समस्तां सुरवाहिनीम्।  
@@ -225,6 +265,11 @@ Each of them, O Partha, could fight in battle with the whole celestial host prot
 (On one occasion), assailed by Valadeva, Jarasandha, excited with wrath, hurled for our destruction a mace capable of slaying all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॊम्मॆ रौहिणेय बलरामनु आक्रमणिसिद्दाग क्रोधदिंद जरासंधनु नम्मन्नु वधिसलोसुग उक्किन तुदियुळ्ळ गदॆयन्नु नम्म मेलॆ ऎसॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरासंधो हि रुषितो रौहिणेयप्रधर्षितः।  
@@ -248,6 +293,11 @@ Each of them, O Partha, could fight in battle with the whole celestial host prot
 <details><summary>Ganguli</summary>
 
 Endued with the splendour of fire, that mace coursed towards us dividing the welkin like the line on the head that parts the tresses of a woman, and with the impetuosity of the thunder hurled by Sakra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रनु बिट्ट वज्रदोपादियल्लि अग्नियप्रभॆयुळ्ळ आ शक्त्यायुधवु बैतलॆयंतॆ आकाशवन्नु सीळुत्ता नम्म मेलॆ बीळुत्तिरुवुदन्नु कंडॆवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -281,6 +331,11 @@ Endued with the splendour of fire, that mace coursed towards us dividing the wel
 Beholding that mace thus coursing towards us the son of Rohini hurled the weapon called Sthunakarna for baffling it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु बीळुत्तिरुवुदन्नु नोडि रोहिणीनंदननु अदन्नु तुंडरिसलु स्थूणाकर्णवॆंब अस्त्रवन्नु प्रयोगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामापतन्तीं दृष्ट्वैव गदां रोहिणिनन्दनः।  
@@ -312,6 +367,11 @@ Beholding that mace thus coursing towards us the son of Rohini hurled the weapon
 Its force destroyed by the energy of Valadeva's weapon, that mace fell down on the earth, splitting her (with its might) and making the very mountains tremble.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अस्त्रवेगदिंद प्रतिहत आ गदॆयु पर्वतगळन्ने कंपिसुवंतॆ भूमियन्नु सीळि हॊक्कितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्रवेगप्रतिहता सा गदा प्रापतद् भुवि।  
@@ -335,6 +395,11 @@ Its force destroyed by the energy of Valadeva's weapon, that mace fell down on t
 <details><summary>Ganguli</summary>
 
 There was a terrible Rakshasa of the name Jara, endued with great prowess. She, O prince, had united that slayer of foes, and, therefore, was the latter called Jarasandha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिये वज्रद विक्रमवुळ्ळ घोर जरा ऎंब हॆसरिन राक्षसियिद्दळु. अवळे अरिंदम जरासंधनु हुट्टिदाग अवनन्नु ऒंदुगूडिसिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -362,6 +427,11 @@ There was a terrible Rakshasa of the name Jara, endued with great prowess. She, 
 Jarasandha had been made up of two halves of one child. And because it was Jara that had united those two halves, it was for this that he came to be called Jarasandha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रत्येक प्रत्येक ऎरडु अर्धदेहगळिंद इब्बरु तायंदिरल्लि हुट्टिद अवनु जरा ऎंब राक्षसियिंद सेरिसल्पट्टनागिरुवुदरिंद अवनु जरासंधनॆनिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वाभ्यां जातो हि मातृभ्यामर्धदेहः पृथक् पृथक्।  
@@ -387,6 +457,11 @@ Jarasandha had been made up of two halves of one child. And because it was Jara 
 That Rakshasa woman, O Partha, who was there within the earth, was slain with her son and kinsmen by means-of that mace and the weapon of Sthunakarna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! अल्लि भूमिय कॆळगॆ वासिसुत्तिद्द आ राक्षसियु सुत-बांधवरॊडनॆ आ गदॆ मत्तु स्थूणकर्णद हॊडॆतदिंदागि हतळादळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तु भूमिं गता पार्थ हता ससुतबान्धवा।  
@@ -410,6 +485,11 @@ That Rakshasa woman, O Partha, who was there within the earth, was slain with he
 <details><summary>Ganguli</summary>
 
 Deprived of his mace in that great battle, Jarasandha was afterwards slain by Bhimasena in thy presence, O Dhananjaya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनंजय! आ गदॆयन्नु कळॆदुकॊंड जरासंधनु महा मल्लयुद्धदल्लि भीमसेननिंद हतनादुदन्नु नीने नोडिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -442,6 +522,11 @@ Deprived of his mace in that great battle, Jarasandha was afterwards slain by Bh
 If the valiant Jarasandha had stood armed with his mace, the very gods with Indra at their head could not have slain him in battle. O best of men! for thy good, the Nishada's son also, of prowess incapable of being baffled, was, by an act of guile, deprived of his thumb by Drona, assuming the position of his preceptor.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरोत्तम! ऒंदुवेळॆ प्रतापवान् जरासंधनु आ गदॆयन्नु हॊंदिद्दरॆ रणदल्लि अवनन्नु संहरिसलु इंद्रसमेत देवतॆगळू शक्तरागुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि हि स्याद् गदापाणिर्जरासंधः प्रतापवान्।  
@@ -461,6 +546,11 @@ If the valiant Jarasandha had stood armed with his mace, the very gods with Indr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न हितक्कागिये सत्यविक्रम द्रोणनु आचार्यन वेषदल्लि नैषादि एकलव्यन अंगुष्ठवन्नु अपहरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -485,6 +575,11 @@ If the valiant Jarasandha had stood armed with his mace, the very gods with Indr
 <details><summary>Ganguli</summary>
 
 Proud and endued with steady prowess, the Nishada's son, with fingers cased in leathern gloves, looked resplendent like a second Rama.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दृढविक्रमि नैषादियु अंगुलित्राणगळन्नु कट्टिकॊंडु इन्नॊब्ब रामनंतॆये वनगळल्लि संचरिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -512,6 +607,11 @@ Proud and endued with steady prowess, the Nishada's son, with fingers cased in l
 Undeprived of thumb, Ekalavya, O Partha, was incapable of being vanquished in battle by the gods, the Danavas, the Rakshasas, and the Uragas (together).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! अंगुष्ठवन्नु हॊंदिद्द एकलव्यनन्नु देव मानव राक्षस उरगरु सेरियू युद्धदल्लि जयिसलु ऎंदू शक्तरागुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकलव्यं हि साङ्‌गुष्ठमशक्ता देवदानवाः।  
@@ -535,6 +635,11 @@ Undeprived of thumb, Ekalavya, O Partha, was incapable of being vanquished in ba
 <details><summary>Ganguli</summary>
 
 Of firm grasp, accomplished in weapons, and capable of shooting incessantly day and night, he was incapable of being looked at by mere men. For thy good, he was slain by me on the field of battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नु मनुष्य मात्ररु एनु! अवनन्नु नोडलु कूड शक्यरागुत्तिरलिल्ल. दृढमुष्टियागिद्द अवनु हगलू रात्रि नित्यवू श्रमिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -562,6 +667,11 @@ Of firm grasp, accomplished in weapons, and capable of shooting incessantly day 
 Endued with great prowess, the ruler of the Chedis was slain by me before thy eyes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न हितक्कागिये संग्रामक्कॆ मॊदले नानु चेदिराज विक्रांत शिशुपालनन्नु निन्न प्रत्यक्षदल्लिये संहरिसिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वद्धितार्थं तु स मया हतः संग्राममूर्धनि।  
@@ -586,6 +696,11 @@ Endued with great prowess, the ruler of the Chedis was slain by me before thy ey
 <details><summary>Ganguli</summary>
 
 He also was incapable of being vanquished in battle by the gods and the Asuras together. I was born to slay him as also the other enemies of the gods, with thy assistance, O tiger among men, from desire of benefiting the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संग्रामदल्लि अवनन्नु कूड गॆल्ललु सुरासुररॆल्लरू अशक्यरे! अवन मत्तु अन्य सुरशत्रुगळ वधॆगागिये नानु हुट्टिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -620,6 +735,11 @@ He also was incapable of being vanquished in battle by the gods and the Asuras t
 Hidimva and Vaka and Kirmira have all been slain by Bhimasena. All those Rakshasas were endued with might equal to that Ravana and all of them were destroyers of Brahmanas and sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! निन्न सहायक्कॆंदु मत्तु लोकगळ हितवन्नु बयसि भीमसेननु रावणन समप्राणराद ब्रह्म यज्ञविनाशकराद हिडिंब-किर्मीररन्नु उरुळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिडिम्बवककिर्मीरा भीमसेनेन पातिताः ॥ २३ ॥  
@@ -649,6 +769,11 @@ Hidimva and Vaka and Kirmira have all been slain by Bhimasena. All those Rakshas
 <details><summary>Ganguli</summary>
 
 Similarly, Alayudha, possessed of large powers of illusion, had been slain by Hidimva's son. Hidimva's son also, I have slain by the employment of means, viz., through Karna with his dart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदे रीति मयावि अलायुधनू हैडिंबि घटोत्कचनिंद हतनादनु. हैडिंबियू कूड उपायदिंद कर्णन शक्तिगॆ सिलुकि हतनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -681,6 +806,11 @@ Similarly, Alayudha, possessed of large powers of illusion, had been slain by Hi
 If Karna had not slain him with his dart in great battle, I myself would have had to slay Bhima's son Ghatotkacha. From desire of benefiting you, I did not slay him before.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ महायुद्धदल्लि कर्णनु शक्त्यायुधदिंद इवनन्नु संहरिसदे इद्दिद्दरॆ भैमसेनि घटोत्कचन वधॆयु नन्निंदले आगुत्तित्तु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि ह्येनं नाहनिष्यत् कर्णः शक्त्या महामृधे ॥ २५ ॥  
@@ -711,6 +841,11 @@ If Karna had not slain him with his dart in great battle, I myself would have ha
 <details><summary>Ganguli</summary>
 
 That Rakshasa was inimical to Brahmanas and sacrifices. Because he was a destroyer of sacrifices and of a sinful soul, therefore hath he been thus slain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निमगॆ प्रियवादुदन्नु माडलोसुग नानु अवनन्नु ई हिंदॆये संहरिसलिल्ल. ई राक्षसनु ब्राह्मणद्वेषी. यज्ञद्वेषी. धर्मवन्नु कळॆदुकॊंडवनु, पापात्म. आदुदरिंदले अवनु सत्तनु. अनघ! उपायदिंद शक्रनु नीडिद शक्तियु कैबिडुवंतॆ माडिदॆ. धर्मवन्नु लोपमाडुववरु नन्निंद वधिसल्पडुत्तारॆ पांडव!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -786,6 +921,11 @@ Whither the Vedas and truth and self-restraint and purity and righteousness and 
 Thou needst not be at all anxious about Karna's slaughter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मसंस्थापनॆगागिये नानु ई अचल प्रतिज्ञॆयन्नु कैगॊंडिरुवॆनु. ऎल्लि ब्रह्म, सत्य, दम, शौच, धर्म, लज्जॆ, सात्विक संपत्तु, धृति मत्तु क्षमॆगळिरुववो अल्लि नित्यवू नानु रमिसुत्तेनॆ. सत्यद मेलॆ आणॆयिट्टु निनगॆ हेळुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मसंस्थापनार्थं हि प्रतिज्ञैषा ममाव्यया।  
@@ -816,6 +956,11 @@ Thou needst not be at all anxious about Karna's slaughter.
 <details><summary>Ganguli</summary>
 
 I will tell you the means by which you will slay him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैकर्तनन कुरितु नीनु दुःखिसबेकादुदिल्ल. नंतरदल्लि नानु निनगॆ अवन वधोपायवन्नु उपदेशिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -849,6 +994,11 @@ I will tell you the means by which you will slay him.
 Vrikodara also will succeed in slaying Suyodhana. I will tell thee, O son of Pandu, the means by which that will have to be compassed. Meanwhile, the uproar made by the hostile army is increasing. Thy troops also are flying away on all sides.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुयोधननन्नु कूड रणदल्लि वृकोदरनु संहरिसुत्तानॆ. पांडव! अवन वधोपायवन्नु कूड नानु निनगॆ हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुयोधनं चापि रणे हनिष्यति वृकोदरः ॥ ३१ ॥  
@@ -880,6 +1030,11 @@ Vrikodara also will succeed in slaying Suyodhana. I will tell thee, O son of Pan
 Having achieved their objects, the Kauravas are destroying thy host. Indeed, Drona, that foremost of all smiters, is scorching us in battle.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुगळ सेनॆगळ मध्यॆ तुमुल शब्धवु हॆच्चागुत्तले इदॆ. निन्न सेनॆगळु कूड दशदिशगळल्लि ओडुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्धते तुमुलस्त्वेष शब्दः परचमूं प्रति ॥ ३२ ॥  
@@ -906,6 +1061,11 @@ Having achieved their objects, the Kauravas are destroying thy host. Indeed, Dro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लक्ष्यभेदनदल्लि परिणितराद कौरवरु निन्न सेनॆयन्नु ध्वंसमाडुत्तिद्दारॆ. प्रहरिगळल्लि श्रेष्ठ द्रोणनू कूड नम्म सेनॆयन्नु सुडुत्तिद्दानॆ!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लब्धलक्ष्या हि कौरव्या विधमन्ति चमूं तव।  
@@ -915,6 +1075,11 @@ Having achieved their objects, the Kauravas are destroying thy host. Indeed, Dro
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कौरवोंका निशाना अचूक हो रहा है। वे तुम्हारी सेनाका विनाश कर रहे हैं। इधर ये योद्धाओंमें श्रेष्ठ द्रोणाचार्य तुम्हारे सैनिकोंको दग्ध किये देते हैं॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि घटोत्कचवध पर्वदल्लि रात्रियुद्धे कृष्णवाक्य ऎन्नुव नूराऐवत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

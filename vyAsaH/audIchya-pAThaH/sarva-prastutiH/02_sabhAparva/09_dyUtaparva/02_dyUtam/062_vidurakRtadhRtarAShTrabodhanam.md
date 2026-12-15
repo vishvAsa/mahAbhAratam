@@ -20,6 +20,11 @@ title_full = "062 धृतराष्ट्रको विदुरकी च
 
 धृतराष्ट्रको विदुरकी चेतावनी
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विदुरनु द्यूतवन्नु निल्लिसुवंतॆ धृतराष्ट्रनल्लि केळिकॊंडिदुदु (1-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +75,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “महाराज! सायुत्तिरुववनिगॆ औषधियु हेगॆ हिडिसुवुदिल्लवो हागॆ निनगॆ इदन्नु केळलु इष्टविल्लदिद्दरू नानु ईग एनु हेळुवॆनो अदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाराज विजानीहि यत् त्वां वक्ष्यामि भारत।  
@@ -95,6 +105,11 @@ _विदुरजीने कहा—_ भरतकुलतिलक मह
 <details><summary>Ganguli</summary>
 
 When this Duryodhana of sinful mind had, immediately after his birth, cried discordantly like a jackal, it was well known that he had been ordained to bring about the destruction of the Bharata race. Know, O king, that he will be the cause of death of ye all.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हुट्टिदाक्षणवे यारु नरिय हागॆ विस्वरवागि कूगिदनो आ पापचेतस दुर्योधनने भारतर कुलघ्न! अवने नम्म साविगॆ कारणनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -135,6 +150,11 @@ When this Duryodhana of sinful mind had, immediately after his birth, cried disc
 A jackal is living in thy house, O king, in the form of Duryodhana. Thou knowest it not in consequence of thy folly. Listen now to the words of the Poet (Sukra) which I will quote. They that collect honey (in mountains), having received what they seek, do not notice that they are about to fall. Ascending dangerous heights, abstracted in the pursuit of what they seek, they fall down and meet with destruction. This Duryodhana also, maddened with the play at dice, like the collector of honey, abstracted in what he seeketh, marketh not the consequences.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधनन रूपदल्लि मनॆयल्लिये नरियॊंदु वासिसुत्तिदॆ ऎंदु तिळिदू नीनु जागरूकतॆयन्नु वहिसलिल्ल. काव्यन मातन्नु नन्निंद केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहे वसन्तं गोमायुं त्वं वै मोहान्न बुध्यसे।  
@@ -159,6 +179,11 @@ A jackal is living in thy house, O king, in the form of Duryodhana. Thou knowest
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सरायियन्नु कुडियुववनु कॆळगॆ बीळुत्तानॆ ऎन्नुवुदन्नु तिळिदिरुवुदिल्ल. मेलेरिद अवनिगॆ कॆळगॆ बीळुत्तेनॆ ऎन्नुवुदर अरिवु इरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -193,6 +218,11 @@ A jackal is living in thy house, O king, in the form of Duryodhana. Thou knowest
 <details><summary>Ganguli</summary>
 
 Making enemies of these great warriors, he beholdeth not the fall that is before him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवनु, जूजाटद सरायियिंद मत्तनागि सुत्त मुत्त एनन्नू नोडुत्तिल्ल. ई महारथिगळॊंदिगॆ वैरवन्नु साधिसि प्रपातवन्नु काणुत्तानॆ ऎन्नुव तिळुवळिकॆ अवनिगिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -266,6 +296,11 @@ It is known to thee, O thou of great wisdom, that amongst the Bhojas, they aband
 The Andhakas, the Yadavas, and the Bhojas uniting together, abandoned Kansa. And afterwards, when at the command of the whole tribe, the same Kansa had been slain by Krishna that slayer of foes, all the men of the tribe became exceedingly happy for a hundred years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! राजरिगॆ यावुदु असमंजस ऎन्नुवुदु निनगॆ तिळिदे इदॆ. अंधकरु, यादवरु मत्तु भोजरु समेतरागि कंसनन्नु तिरस्करिसिदरु. अवर इच्छॆयंतॆ अमित्रघाति कृष्णनु अवनन्नु संहरिसिदाग, अवन कुलदवरु ऎल्लरू नूरु वर्षगळ पर्यंत संतोषवन्नाचरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्धका यादवा भोजाः समेताः कंसमत्यजन्।  
@@ -296,6 +331,11 @@ The Andhakas, the Yadavas, and the Bhojas uniting together, abandoned Kansa. And
 So at thy command, let Arjuna slay this Suyodhana. And in consequence of the slaying of this wretch, let the Kurus be glad and pass their days in happiness. In exchange of a crow, O great king, buy these peacocks--the Pandavas; and in exchange of a jackal, buy these tigers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न नियुक्तियंतॆ सव्यसाचियु सुयोधननन्नु निग्रहिसलि मत्तु ई पापिय निग्रहदिंदागि कुरुगळु सुख संतोषवन्नु हॊंदलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ते ज्ञातयः सर्वे मोदमानाः शतं समाः।  
@@ -316,6 +356,11 @@ So at thy command, let Arjuna slay this Suyodhana. And in consequence of the sla
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई कागॆयिंद नविलुगळन्नु पडॆ. ई नरियिंद हुलिगळन्नु हॊंदु. पांडवरन्नु कॊंडुको. राजन्! शोकसागरदल्लि मुळुगबेड.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -355,6 +400,11 @@ So at thy command, let Arjuna slay this Suyodhana. And in consequence of the sla
 For the sake of a family a member may be sacrificed; for the sake of a village a family may be sacrificed, for the sake of a province a village may be sacrificed and for the sake of one's own soul the whole earth may be sacrificed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुलवन्नुळिसलु पुरुषनन्नु त्यजिसु. ग्रामवन्नुळिसलु कुलवन्नु त्यजिसु. राष्टवन्नुळिसलु ग्रामवन्नु त्यजिसु. मत्तु आत्मवन्नु उळिसिकॊळ्ळलु पृथ्वियन्ने त्यजिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्यजेत् कुलार्थे पुरुषं ग्रामस्यार्थे कुलं त्यजेत्।  
@@ -378,6 +428,11 @@ For the sake of a family a member may be sacrificed; for the sake of a village a
 <details><summary>Ganguli</summary>
 
 Even this was what the omniscient Kavya himself, acquainted with the thoughts of every creature, and a source of terror unto all foes, said unto the great Asuras to induce them to abandon Jambha at the moment of his birth. It is said that a certain king, having caused a number of wild birds that vomited gold to take up their quarters in his own house, afterwards killed them from temptation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ सर्वज्ञ सर्वभावज्ञ सर्वशत्रुभयंकर काव्यनु जंभनन्नु त्यजिसुवंतॆ महा असुररिगॆ हेळिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -405,6 +460,11 @@ Even this was what the omniscient Kavya himself, acquainted with the thoughts of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! वनदल्लि संचरिसुत्तिद्द बंगारद मॊट्टॆगळन्नु इडुत्तिद्द यावुदो पक्षियन्नु ओर्वनु मनॆगॆ तॆगॆदुकॊंडु होगि लोभदिंद अदन्नु कॊंद ऎन्नुवुदन्नु केळिद्देवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -440,6 +500,11 @@ Even this was what the omniscient Kavya himself, acquainted with the thoughts of
 <details><summary>Ganguli</summary>
 
 O slayer of foes, blinded by temptation and the desire of enjoyment, for the sake of gold, the king destroyed at the same time both his present and future gains. Therefore, O king, prosecute not the Pandavas from desire of profit, even like the king in story. For then, blinded by folly thou wilt have to repent afterwards, even like the person that killed the birds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! ई मनुष्यनु हिरण्यद आसॆयिंद कुरुडनागि यावुदन्नु अवलंबिसि सदा वासिसबहुदादो आ पक्षियन्ने कॊंदु ऒंदे एटिनल्लि एनॆल्ल हॊंदिद्दनो मत्तु मुंदॆ हॊंदबहुदागित्तो अवॆल्लवन्नू नाशपडिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -487,6 +552,13 @@ O slayer of foes, blinded by temptation and the desire of enjoyment, for the sak
 Like a flower-seller that plucketh (many flowers) in the garden from trees that he cherisheth with affection from day to day, continue, O Bharata, to pluck flowers day by day from the Pandavas. Do not scorch them to their roots like a fire-producing breeze that reduceth everything to black charcoal. Go not, O king, unto the region of Yama, with thy sons and troops, for who is there that is capable of fighting with the sons of Pritha, together? Not to speak of others, is the chief of the celestials at the head of the celestials themselves, capable of doing so?"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! तक्षण दॊरॆयुव लाभक्कागि पांडवरन्नु द्वेषिसबेड. पक्षियन्नु कॊंदवनंतॆ नीनू कूड नंतर नॊंदुत्तीयॆ.
+
+भारत! मालाकारनंतॆ पांडवरॆन्नुव हूविन तोटदल्लि पुनः पुनः अवरॊंदिगॆ स्नेहदिंदिद्दु, पुष्पगळु हुट्टुत्तिद्द हागॆ ऒंदॊंदागि अवन्नु तॆगॆदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मोहात्मा तप्स्यसे पश्चात् पत्रिहा पुरुषो यथा।  
@@ -520,6 +592,11 @@ Like a flower-seller that plucketh (many flowers) in the garden from trees that 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इद्दिलु सुडुववनु मरवन्नु बेरिन सहित सुडुवहागॆ इवरन्नु सुडबेड. मक्कळु, अमात्यरु मत्तु सेनॆयॊंदिगॆ पराभवदॆडॆगॆ होगबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृक्षानङ्गारकारीव मैनान् धाक्षीः समूलकान्।  
@@ -552,6 +629,11 @@ Like a flower-seller that plucketh (many flowers) in the garden from trees that 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! भारत! ऒंदागिरुव पार्थरन्नु यारुतानॆ युद्धदल्लि जयिसबल्लरु? साक्षात् मरुत्पतियु मरुत्तुगळ समेत बंदरू साध्यविल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समवेतान् हि कः पार्थान् प्रतियुध्येत भारत।  
@@ -561,6 +643,11 @@ Like a flower-seller that plucketh (many flowers) in the garden from trees that 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतवंशीय राजन्! देवताओंसहित साक्षात् देवराज इन्द्र ही क्यों न हों, जब कुन्तीपुत्र संगठित होकर युद्धके लिये तैयार होंगे, उनका मुकाबला कौन कर सकता है?॥१७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि द्यूतपर्वदल्लि विदुरहितवाक्य ऎन्नुव ऐवतैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

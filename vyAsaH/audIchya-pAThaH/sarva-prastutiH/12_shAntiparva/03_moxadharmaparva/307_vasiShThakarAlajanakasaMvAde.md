@@ -14,6 +14,11 @@ title_full = "307 विद्या-अविद्या, अक्षर औ�
 
 विद्या-अविद्या, अक्षर और क्षर तथा प्रकृति और पुरुषके स्वरूपका एवं विवेकीके उद्‌गारका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विद्या-अविद्या, अक्षर-क्षर मत्तु प्रकृति-पुरुषर स्वरूप मत्तु विवेकद उद्गारद वर्णनॆ (1-46).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "307 विद्या-अविद्या, अक्षर औ�
 <details><summary>Ganguli</summary>
 
 '"Janaka said, Thou hast, O foremost of Rishis, said that Unity is the attribute of that which is Akshara (Indestructible) and variety or multiplicity is the attribute of what is known as Kshara (Destructible).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठनु हेळिदनु: “नृपसत्तम! इदूवरॆगॆ नानु निनगॆ सांख्यदर्शनद कुरितु हेळिदॆ. ईग नन्निंद विद्यॆ मत्तु अविद्यॆगळ कुरितु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -57,6 +67,11 @@ _वसिष्ठजी कहते हैं—_ नृपश्रेष्
 <details><summary>Ganguli</summary>
 
 I have not, however, clearly understood the nature of these two. Doubts are still lurking in my mind. Ignorant men look upon the Soul as endued with the incident of multiplicity. They, however that are possessed of knowledge and wisdom regard the Soul to be one and the same. I how-ever, have a very dull understanding. I am, therefore, unable to comprehend how all this can happen. The causes also that thou hast assigned for the unity and the multiplicity of Akshara and Kshara I have almost forgotten in consequence of the restlessness of my understanding. I therefore, desire to hear thee once more discourse to me on those same incidents of unity and multiplicity, on him who is knowing, on what is destitute of knowledge, on Jiva-soul, Knowledge, Ignorance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सृष्टि मत्तु प्रलयधर्मियाद अव्यक्तवन्ने अविद्या ऎंदु हेळुत्तारॆ मत्तु सृष्टि-प्रलय निर्मुक्तनाद इप्पत्तैदनॆयदन्नु विद्या ऎंदु करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -86,6 +101,11 @@ Akshara, Kshara, and on the Sankhya and the Yoga systems, in detail and separate
 "'Vasishtha said, I shall tell thee what thou askest! Listen however, to me, O monarch, as I expound to thee the practices of Yoga separately. Contemplation, which constitutes an obligatory practices with Yogins, is their highest puissance. Those conversant with Yoga say that Contemplation is of two kinds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! सांख्यदर्शनद निदर्शनगळन्नीयुव ऋषिगळु हेळिदंतॆ तत्त्वगळल्लि क्रमशः परस्पररिगॆ यावुदु अविद्यॆ ऎन्नुवुदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परस्परस्य विद्यां वै त्वं निबोधानुपूर्वशः।  
@@ -112,6 +132,11 @@ Akshara, Kshara, and on the Sankhya and the Yoga systems, in detail and separate
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व कर्मेंद्रियगळ विद्यॆयु ज्ञानेंद्रियगळिवॆ ऎंदु नावु केळिद्देवॆ. अर्थात् कर्मेंद्रियगळिगिंत ज्ञानेंद्रियगळु श्रेष्ठ. हागॆये ज्ञानेंद्रियगळ विद्यॆयु पंचमहाभूतगळिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मेन्द्रियाणां सर्वेषां विद्या बुद्धीन्द्रियं स्मृतम्।  
@@ -132,6 +157,11 @@ Akshara, Kshara, and on the Sankhya and the Yoga systems, in detail and separate
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्थूल पंचमहाभूतगळ विद्यॆयु मनस्सिगिदॆ ऎंदु मनीषिणरु हेळुत्तारॆ. मत्तु मनस्सिन विद्यॆयु सूक्ष्म पंचभूतगळिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशेषाणां मनस्तेषां विद्यामाहुर्मनीषिणः ।  
@@ -151,6 +181,11 @@ Akshara, Kshara, and on the Sankhya and the Yoga systems, in detail and separate
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूक्ष्म पंचभूतगळ विद्यॆयु अहंकारदल्लिदॆ ऎन्नुवुदरल्लि संशयविल्ल. नरेश्वर! अहंकारद विद्यॆयु बुद्धि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -177,6 +212,13 @@ Akshara, Kshara, and on the Sankhya and the Yoga systems, in detail and separate
 One is the concentration of the mind, and the other is called Pranayama (regulation of breath).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बुद्धिय विद्यॆयु अव्यक्त प्रकृति मत्तु ऎल्ल तत्त्वगळ विद्यॆयु परमेश्वरनु. नरश्रेष्ठ! ई विद्यॆये ज्ञेय योग्यवु. इदन्ने परम विधि ऎंदु हेळुत्तारॆ. [^bmr_12_295_295_1]
+
+[^bmr_12_295_295_1]: परमेश्वरी।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्या प्रकृतिरव्यक्तं तत्त्वानां परमेश्वरी।  
@@ -197,6 +239,11 @@ One is the concentration of the mind, and the other is called Pranayama (regulat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! अव्यक्तद परम विद्यॆयु आ इप्पत्तैदनॆयदु ऎंदु हेळिद्दारॆ. अदे सर्व ज्ञानद सर्वरूप ज्ञेय ऎंदु हेळिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्यक्तस्य परं प्राहुर्विद्यां वै पञ्चविंशकम्।  
@@ -216,6 +263,11 @@ One is the concentration of the mind, and the other is called Pranayama (regulat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ज्ञानवन्नु अव्यक्तवॆंदू इप्पत्तैदनॆयदन्नु ज्ञेयवॆंदू हेळिद्दारॆ. हागॆये ज्ञानवु अव्यक्त मत्तु इप्पत्तैदनॆयदु विज्ञाता.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +292,11 @@ One is the concentration of the mind, and the other is called Pranayama (regulat
 <details><summary>Ganguli</summary>
 
 Pranayama is said to be endued with substance; while concentration of mind is unendued with it. Excepting the three times when a man passes urine and stools and eats, one should devote the whole of his time to contemplation. With-drawing the senses from their objects by the aid of the mind, one possessed of intelligence, having made oneself pure, should agreeably to the two and twenty modes of transmitting the Prana breath, unite the Jiva-soul with That which transcends the four and twentieth topic (called Ignorance or Prakriti) which is regarded by the wise as dwelling in every part of the body and as transcending decay and destruction. It is by means of those two and twenty methods that the Soul may always be known, as heard by us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विद्यॆ मत्तु अविद्यॆगळ कुरितु विशेष अर्थगळॊंदिगॆ हेळिद्देनॆ. इन्नु अक्षर मत्तु क्षरगळ कुरितु हेळुत्तेनॆ. केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -267,6 +324,11 @@ Pranayama is said to be endued with substance; while concentration of mind is un
 It is certain that this practice of Yoga is his whose mind is never affected by evil passions. It is not any other person's. Dissociated from all attachments, abstemious in diet, and subduing all the senses, one should fix one's mind on the Soul, during the first and the last part of the night, after having, O king of Mithila, suspended the functions of the senses, quieted the mind by the understanding, and assumed a posture as motionless as that of a block of stone.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सांख्यशास्त्रदल्लि प्रकृति मत्तु पुरुष ऎरडन्नू अक्षर ऎंदु हेळिद्दारॆ मत्तु इवॆरडन्नू क्षर ऎंदू करॆदिद्दारॆ. नानु केळिदंतॆ इदर कारणवन्नु तत्त्वतः हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभावेवाक्षरावुक्तावुभावेतावनक्षरौ ।  
@@ -292,6 +354,11 @@ It is certain that this practice of Yoga is his whose mind is never affected by 
 When men of knowledge, conversant with the rules of Yoga, become as fixed as a stake of wood, and as immovable as a mountain, then are they said to be in Yoga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवॆरडू अनादि मत्तु अनंतवादवुगळु. आदुदरिंद परस्पर संयोगदिंद इब्बरू ईश्वर ऎन्नुव मान्यतॆयितॆ. ज्ञानचिंतकरु इवॆरडन्नू तत्त्व ऎंदे करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनादिनिधनावेतावुभावेवेश्वरौ मतौ ।  
@@ -311,6 +378,11 @@ When men of knowledge, conversant with the rules of Yoga, become as fixed as a s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सृष्टि-प्रलयगळु प्रकृतिय धर्मवु. आदुदरिंद अव्यक्त प्रकृतियन्नु अक्षर ऎंदु हेळुत्तारॆ. अदे प्रकृतियु महत्तत्त्व मॊदलाद गुणगळन्नु सृष्टिसलु पुनः पुनः विकारक्कॊळगागुत्तदॆ. आदुदरिंद अदन्नु क्षर ऎंदू करॆयुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -349,6 +421,11 @@ When one does not hear, and smell, and taste, and see; when one is not conscious
 "'This is what is called the Yoga of Yogins. What else is the indication of Yoga? By such practices do Yogins succeeded in beholding the Supreme Soul that transcends destruction and decay. This much that I have told thee in detail concerns about the science of Yoga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महत्तत्त्वादि गुणगळ उत्पत्तियु प्रकृति मत्तु पुरुषर परस्पर संयोगदिंद आगुत्तदॆ. आदुदरिंद ऒंदु मत्तॊंदर अधिष्ठानरागिरुव कारण पुरुषनिगू कूड क्षेत्र ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणानां महदादीनामुत्पत्तिश्च परस्परम् ।  
@@ -372,6 +449,11 @@ When one does not hear, and smell, and taste, and see; when one is not conscious
 <details><summary>Ganguli</summary>
 
 I shall now discourse to thee of that Sankhya philosophy by which the Supreme Soul is seen through the gradual destruction of errors.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+योगियु प्रकृतिय गुणसमूहगळन्नु अव्यक्त मूल प्रकृतियल्लि विलीनगॊळिसिदाग आ गुणगळ लयदॊंदिगॆ इप्पत्तैदनॆयदाद पुरुषनू कूड विलीनगॊळ्ळुत्तानॆ. ई दृष्टियल्लि अवनन्नू क्षर ऎंदे करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -399,6 +481,11 @@ I shall now discourse to thee of that Sankhya philosophy by which the Supreme So
 The Sankhyas, whose system is built on Prakriti, say that Prakriti, which is Unmanifest, is the foremost.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! गुणगळु गुणगळल्लि लीनवादाग प्रकृतियॊंदे इरुत्तदॆ. मत्तु क्षेत्रज्ञनू यावाग क्षेत्रदल्लि लीननागुत्तानो आग अवन प्रत्येक अस्तित्ववु इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणा गुणेषु लीयन्ते तदैका प्रकृतिर्भवेत्।  
@@ -422,6 +509,11 @@ The Sankhyas, whose system is built on Prakriti, say that Prakriti, which is Unm
 <details><summary>Ganguli</summary>
 
 From Prakriti, they say, O monarch, the second principle called Mahat, is produced. It is heard by us that from Mahat flows the third principle called Consciousness. The Sankhyas blessed with sight of the Soul say that from Consciousness flow the five subtile essence of sound, form, touch, taste, and scent.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैदेह! आग त्रिगुणमयी प्रकृतियु क्षरत्ववन्नु हॊंदि नाशगॊळ्ळुत्तदॆ मत्तु पुरुषनू कूड गुणगळल्लि प्रवृत्तनागिरदे इरुवुदरिंद निर्गुणनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -453,6 +545,11 @@ At every new Creation, the Gunas start into existence in the lateral order (as s
 And because He knows that Unmanifest Kshetra, He is, therefore, also called Kshetrajna (Knower of Kshetra). And because also the Soul enters into Unmanifest Kshetra (viz., the body), therefore he is called Purusha. Kshetra is something quite different from Kshetrajna. Kshetra is Unmanifest. The Soul, which transcends the four and twenty principles, is called the Knower. Knowledge and the object known are different from each other. Knowledge, again, has been said to be Unmanifest, while the object of knowledge is the Soul which transcends the four and twenty principles. The Unmanifest is called Kshetra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ यावाग क्षेत्रद ज्ञानविरुवुदिल्लवो अर्थात् पुरुषनिगॆ प्रकृतिय ज्ञानविरुवुदिल्लवो आग अवनु स्वभावतः निर्गुणने आगुत्तानॆ ऎंदु नावु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेव च क्षेत्रज्ञः क्षेत्रज्ञानपरिक्षये।  
@@ -472,6 +569,11 @@ And because He knows that Unmanifest Kshetra, He is, therefore, also called Kshe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अवनु क्षरवादाग अवनु प्रक्कृतिय सगुणत्ववन्नू मत्तु नन्न निर्गुणत्ववन्नू यार्थार्थ तिळिदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -493,6 +595,11 @@ And because He knows that Unmanifest Kshetra, He is, therefore, also called Kshe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रकृतियन्नु परित्यजिसिदुदरिंद आग अवनु विशुद्धनागुत्तानॆ. तानु बेरॆ मत्तु प्रकृतियु बेरॆ ऎन्नुव अरिवु आ बुद्धिवंतनिगागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदा विशुद्धो भवति प्रकृतेः परिवर्जनात्।  
@@ -512,6 +619,11 @@ And because He knows that Unmanifest Kshetra, He is, therefore, also called Kshe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! प्रकृतिय संयोगदल्लिरुवाग अवनिगॆ तानु भिन्ननल्ल ऎंदु तोरुवुदक्कॆ अवनु तद्रूपवन्नु हॊंदुवुदे कारण ऎंदु अनिसुत्तदॆ. आदरॆ आ अवस्थॆयल्लियू कूड अवनु प्रकृतियॊडनॆ सेरि ऒंदागिरुवुदिल्ल, प्रत्येकनागिये इरुत्तानॆ. हीगॆ पुरुषनु प्रकृतियॊडनॆ संयुक्तनागियू मत्तु प्रत्येकनागियू कंडुबरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -533,6 +645,11 @@ And because He knows that Unmanifest Kshetra, He is, therefore, also called Kshe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्राकृत गुणजालगळु कुत्सितवॆंदु तिळिदु अवुगळिंद विरतनादाग अवनिगॆ परमात्मन दर्शनवागुत्तदॆयादरू अवुगळन्नु संपूर्णवागि त्यजिसुवुदिल्ल अथवा अवुगळिंद बेरॆयागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा तु गुणजालं तत् प्राकृतं वै जुगुप्सते।  
@@ -552,6 +669,11 @@ And because He knows that Unmanifest Kshetra, He is, therefore, also called Kshe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ यावाग अवनिगॆ बोधॆयुंटागुत्तदॆयो आग अनिसुत्तदॆ: “अय्यो! नानेनु माडिबिट्टॆ! मीनु अज्ञानवश स्वयं ताने होगि जालदल्लि सिलुकिहाकिकॊळ्ळुवंतॆ नानू कूड तिळियदे इल्लि प्राकृत शरीरद अनुसरणॆयन्नु माडुत्तिद्देनॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -573,6 +695,11 @@ And because He knows that Unmanifest Kshetra, He is, therefore, also called Kshe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मीनु हेगॆ नीरे तन्न जीवनद मूलवॆंब सम्मोहदिंद ऒंदु जलाशयदिंद इन्नॊंदु जलाशयक्कॆ होगुत्तदॆयो हागॆ नानू कूड मोहवशनागि ऒंदु शरीरदिंद इन्नॊंदु शरीरवॆंदु अलॆदाडुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमेव हि सम्मोहादन्यमन्यं जनाज्जनम्।  
@@ -592,6 +719,11 @@ And because He knows that Unmanifest Kshetra, He is, therefore, also called Kshe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मीनु हेगॆ नीरु तनगिंत भिन्न ऎंदु तिळिदिरुवुदिल्लवो हागॆ नानू कूड नन्न अज्ञानद कारणदिंद नन्नन्नु ई प्राकृत शरीरक्किंत भिन्ननागि काणुत्तिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -613,6 +745,11 @@ And because He knows that Unmanifest Kshetra, He is, therefore, also called Kshe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संसारसागरदल्लि मुळुगिरुव ई शरीरवन्नु आश्रयिसि मोहवश ऒंदु शरीरदिंद इन्नॊंदु शरीरद अनुसरणॆमाडुत्तिरुव ई मूढ ननगॆ धिक्कारवु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममास्तु धिगबुद्धस्य योऽहं मग्नमिमं पुनः।  
@@ -632,6 +769,11 @@ And because He knows that Unmanifest Kshetra, He is, therefore, also called Kshe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वास्तववागि ई जगत्तिनल्लि ई परमात्मने नन्न बंधुवु. इवनॊंदिगे नन्न मैत्रियागबहुदु. मॊदलु नानु हेगिद्दरू ईग मात्र नानु अवन समानत्व मत्तु एकत्ववन्नु हॊंदिद्देनॆ. अवनु हेगिद्दानॆयो हागॆ नानू इद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -653,6 +795,11 @@ And because He knows that Unmanifest Kshetra, He is, therefore, also called Kshe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनल्लिये नन्न समानतॆयन्नु काणुत्तिद्देनॆ. अवश्यवागियू नानु अवनंतॆये इद्देनॆ. ई परमात्मनु प्रत्यक्षवागिये अत्यंत निर्मलनागिद्दानॆ मत्तु नानू हागॆये इद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुल्यतामिह पश्यामि सदृशोऽहमनेन वै।  
@@ -672,6 +819,11 @@ And because He knows that Unmanifest Kshetra, He is, therefore, also called Kshe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आसक्तरहितनागिद्दरू नानु अज्ञान-मोहगळिंदागि इष्टु समयदवरॆगॆ ई आसक्तिमयी जड प्रकृतियॊंदिगॆ रमिसुत्तिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -699,6 +851,11 @@ And because He knows that Unmanifest Kshetra, He is, therefore, also called Kshe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इवळु नन्नन्नु ऎष्टु वशमाडिकॊंडिद्दळु ऎंदरॆ ननगॆ इष्टु समय कळॆदुहोयितु ऎन्नुवुदे गॊत्तागलिल्ल. इवळादरो उच्छ, मध्यम मत्तु नीच ऎल्ल श्रेणियवरॊडनॆ इरुत्ताळॆ. इवळॊडनॆ नानु हेगॆ तानॆ इरबल्लॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनयाहं वशीभूतः कालमेतं न बुद्धवान्।  
@@ -718,6 +875,11 @@ And because He knows that Unmanifest Kshetra, He is, therefore, also called Kshe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्नॊडनॆ सेरिकॊंडु नन्न समानळागुत्तिद्दाळॆ. मूर्खतनदिंद इवळॊंदिगॆ हेगॆ तानॆ सहवासमाडबल्लॆ? इन्नु नानु स्थिरनागिबिडुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -739,6 +901,11 @@ And because He knows that Unmanifest Kshetra, He is, therefore, also called Kshe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इष्टु समयदवरॆगॆ ई विकारमयी प्रकृतिय वंचनॆगॊळगागिद्देनॆ. अवळू कूड नन्नन्नु वंचिसुत्तिद्दाळॆ. आदुदरिंद इन्नु नानु इवळॊंदिगॆ इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहवासं न यास्यामि कालमेतद्धि वञ्चनात्।  
@@ -758,6 +925,11 @@ And because He knows that Unmanifest Kshetra, He is, therefore, also called Kshe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ इदु अवळ अपराधवल्ल. परमात्मनिंद विमुखनागि इवळल्लि आसक्तनागिरुव अपराधवन्नु नाने माडिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -784,6 +956,11 @@ And because He knows that Unmanifest Kshetra, He is, therefore, also called Kshe
 Sattwa (understanding), and also Iswara (the supreme Lord), while Purusha, which is the twenty-fifth principle has nothing superior to it and is not a principle (for it transcends all principles and is only called a principle conventionally).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमूर्तनागिद्दरू नानु प्रकृतिय अनेक रूपगळ मूर्तिगळल्लि स्थितनागिद्देनॆ मत्तु देह रहितनागिद्दरू ममतॆयिंद परास्तनागिरुवुदर कारणदिंद देहधारियागिबिट्टिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽस्मि बहुरूपासु स्थितो मूर्तिष्वमूर्तिमान्।  
@@ -803,6 +980,13 @@ Sattwa (understanding), and also Iswara (the supreme Lord), while Purusha, which
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रकृतिय सॆळॆतदिंद ननगॆ भिन्न भिन्न योनिगळल्लि अलॆदाडुवंतागिदॆ. नानु ममतारहितनागिद्दरू ई प्रकृति जनित ममतॆयु नन्नन्नु भिन्न भिन्न योनिगळल्लि दूडि दुर्दशॆयन्नुंटुमाडिदॆ. नन्न चेतनवु संज्ञॆगळन्नु कळॆदुकॊंडुबिट्टिदॆ. ई कारणदिंदलू नानु योनिगळल्लि अलॆदाडुत्तिद्देनॆ. [^bmr_12_295_295_2]
+
+[^bmr_12_295_295_2]: प्राक् कृतेन ममत्वेन (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -846,6 +1030,11 @@ Sattwa (understanding), and also Iswara (the supreme Lord), while Purusha, which
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नु ननगॆ ई अहंकारमयी प्रकृतियॊडनॆ याव कॆलसवू इल्ल. ईगलू कूड अवळु अनेक रूपगळन्नु धरिसि नन्नॊडनॆ संयोगक्कॆ प्रयत्निसुत्तिद्दाळॆ. आदरॆ ईग नानु ऎच्चरगॊंडिद्देनॆ मत्तु ममतॆ-अहंकार रहितनागिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मानं बहुधा कृत्वा येयं भूयो युनक्ति माम्।  
@@ -867,6 +1056,11 @@ Sattwa (understanding), and also Iswara (the supreme Lord), while Purusha, which
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ईगलादरू इवळन्नु मत्तु इवळ अहंकारस्वरूपिणी ममतॆयन्नु त्यजिसि सर्वथा इवळिंद मुक्तनागुत्तेनॆ मत्तु निरामय परमात्मन शरणुहॊंदुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -890,6 +1084,11 @@ Sattwa (understanding), and also Iswara (the supreme Lord), while Purusha, which
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ परमात्मन साम्यतॆयन्नु पडॆदुकॊळ्ळुत्तेनॆ. ई जड प्रकृतिय साम्यतॆयन्नु ऒप्पिकॊळ्ळुवुदिल्ल. परमात्मनॊडनॆय संयोगवु ननगॆ कल्याणकरवु. ई प्रकृतियॊंदिगॆ इरुवुदु श्रेयस्करवल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेन साम्यं यास्यामि नानयाहमचेतया।  
@@ -909,6 +1108,11 @@ Sattwa (understanding), and also Iswara (the supreme Lord), while Purusha, which
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ उत्तम विवेकदिंद तन्न शुद्ध स्वरूपद ज्ञानवन्नु पडॆदुकॊंडु इप्पत्तैदनॆयदाद आत्मवु क्षरभाववन्नु त्यजिसि निरामय अक्षरभाववन्नु हॊंदुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -930,6 +1134,11 @@ Sattwa (understanding), and also Iswara (the supreme Lord), while Purusha, which
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मैथिल! अव्यक्त प्रकृति, व्यक्त महत्तत्त्वादि सगुण, निर्गुण मत्तु सर्व आदिभूतगळु निर्गुण परमात्मन साक्षात्कारवन्नु पडॆदुकॊंडु मनुष्यनू कूड स्वयं अदे आगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्यक्तं व्यक्तधर्माणं सगुणं निर्गुणं तथा।  
@@ -950,6 +1159,11 @@ Sattwa (understanding), and also Iswara (the supreme Lord), while Purusha, which
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शृतिगळल्लि हेगॆ निदर्शिसिद्दारो हागॆ नानु निनगॆ  विवेकवन्नीयुव क्षर-अक्षरगळ ज्ञानवन्नु हेळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षरक्षरयोरेतदुक्तं तव निदर्शनम् ।  
@@ -969,6 +1183,11 @@ Sattwa (understanding), and also Iswara (the supreme Lord), while Purusha, which
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ईग पुनः श्रुतियल्लिरुवंतॆ निःसंदिग्धवू, सूक्ष्मवू, निर्मलवू आगिरुव विशिष्ठ ज्ञानद कुरितु हेळुत्तेनॆ. केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1003,6 +1222,11 @@ This much O king, is an account of the Sankhya philosophy. The Sankhyas called t
 I have now told thee every thing about the Sankhya System truly. Those who are conversant with this philosophy succeed in attaining are subject to error have direct cognisance of Brahma. They that succeed in attaining to tranquillity. Indeed, as men whose understanding are subject to error have direct cognisance of Brahma. They that succeed in attaining to that state have never to come back to this world after the dissolution of their bodies; while as regards those that are said to be emancipate in this life, puissance, and that indescribable felicity which attaches itself to Samadhi, and immutability, become theirs, in consequence of their having attained to the nature of the Indestructible. They who behold this universe as many (instead of seeing it as one and uniform) are said to see incorrectly. These men are blind to Brahma. O chastiser of foes, such persons have repeatedly to come back into the world and assume bodies (in diverse orders of Being). They who are conversant with all that has been said above become possessed of omniscience, and accordingly when they pass from this body no longer become subject to the control of any more physical frames. All things, (or the entire universe), have been said to be the result of the Unmanifest. The Soul, which is the twenty-fifth, transcends all things.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सांख्य मत्तु योगगळ कुरितु नानु हेळिदुदरल्लि ऎरडु शास्त्रगळिवॆयॆंदु हेळुत्तारॆ. आदरॆ वास्तववागि सांख्य शास्त्रवेनिदॆयो अदे योगशास्त्रवू हौदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सांख्ययोगौ मया प्रोक्तौ शास्त्रद्वयनिदर्शनात्।  
@@ -1022,6 +1246,11 @@ I have now told thee every thing about the Sankhya System truly. Those who are c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनीपते! शिष्यर हितकामनॆयिंद नानु विस्पष्टवागि सांख्यदर्शनवन्नु निनगॆ बोधिसिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1048,6 +1277,13 @@ I have now told thee every thing about the Sankhya System truly. Those who are c
 They who know the Soul have no fear of returning to the world.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सांख्य शास्त्रवु बहु दॊड्डदु ऎंदु कुशलरु हेळुत्तारॆ. [^bmr_12_295_295_3]
+
+[^bmr_12_295_295_3]: पुनर्वेदे पुरःसरः।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहच्चैवमिदं शास्त्रमित्याहुर्विदुषो जनाः ।  
@@ -1067,6 +1303,13 @@ They who know the Soul have no fear of returning to the world.'"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! सांख्यशास्त्रद आचार्यरु इप्पत्तैदनॆय तत्त्वक्किंतलू मुंदिन यावुदे तत्त्वद वर्णनॆयन्नु माडुवुदिल्ल. इदो नानु सांख्यद परम तत्त्ववन्नु यथार्थरूपदल्लि वर्णिसिद्देनॆ. [^bmr_12_295_295_4]
+
+[^bmr_12_295_295_4]: पठ्यते न नराधिप।   (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1088,6 +1331,11 @@ They who know the Soul have no fear of returning to the world.'"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई नित्य ज्ञानसंपन्न परब्रह्म परमात्मने “बुद्ध”नु. परमात्म तत्त्ववन्नु तिळियद कारणदिंद जिज्ञासुवागिरुव जीवात्मवे “बुद्ध्यमान” ऎंदु हेळिद्दारॆ. हीगॆ योगसिद्धांतद प्रकार बुद्ध मत्तु बुध्यमान इवॆरडू चेतनगळे.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बुद्धमप्रतिबुद्धत्वाद् बुध्यमानं च तत्त्वतः।  
@@ -1097,6 +1345,11 @@ They who know the Soul have no fear of returning to the world.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो नित्य ज्ञानसम्पन्न परब्रह्म परमात्मा है, वही बुद्ध है तथा जो परमात्मतत्त्वको न जाननेके कारण जिज्ञासु जीवात्मा है, उसकी ‘बुध्यमान’ संज्ञा होती है। इस प्रकार योगके सिद्धान्तके अनुसार बुद्ध (नित्य ज्ञानसम्पन्न परमात्मा) और बुध्यमान (जिज्ञासु जीव)—ये दो चेतन माने गये हैं॥४८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि वसिष्ठकरालजनकसंवाद ऎन्नुव इन्नूरातॊंभत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

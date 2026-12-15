@@ -14,6 +14,11 @@ title_full = "080 अर्जुनका स्वप्नमें भगव
 
 अर्जुनका स्वप्नमें भगवान् श्रीकृष्णके साथ शिवजीके समीप जाना और उनकी स्तुति करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननिगॆ स्वप्नदल्लि पुनः पाशुपतास्त्र प्राप्तियादुदु (1-81).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "080 अर्जुनका स्वप्नमें भगव
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Kunti's son, Dhananjaya, of inconceivable prowess thinking of how to accomplish his vow, recollected the mantras (given to him by Vyasa). And soon he was lulled in the arms of sleep.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “अचिंत्यविक्रमि कुंतीपुत्र धनंजयनु तन्न प्रतिज्ञॆयन्नु रक्षिसिकॊळ्ळुव सलुवागि आ मंत्रवन्ने स्मरिसुत्ता निद्दॆहोदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _संजय कहते हैं—_ राजन्! इधर अचिन
 Unto that ape-bannered hero, burning with grief and immersed in thought Kesava, having Garuda on his banner, appeared in a dream.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वप्नदल्लि शोकसंतप्तनागिद्द कपिवरध्वजन बळि महातेजस्वि गरुडध्वजनु आलोचिसुत्ता बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तु शोकेन संतप्तं स्वप्ने कपिवरध्वजम्।  
@@ -87,6 +102,11 @@ Unto that ape-bannered hero, burning with grief and immersed in thought Kesava, 
 <details><summary>Ganguli</summary>
 
 Dhananjaya of righteous soul, inconsequence of his love and veneration for Kesava, never omitted under any circumstances to stand up and advance a few steps for receiving Krishna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णनु बंदाग भक्तियिंद मत्तु प्रेमदिंद सर्वदा सर्वावस्थॆयल्लि ऎद्दु निल्लुत्तिद्द धर्मात्मा धनंजयनु आ क्रमक्कॆ (स्वप्नावस्थॆयल्लियू) लोपवन्नु तरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +134,11 @@ Dhananjaya of righteous soul, inconsequence of his love and veneration for Kesav
 Rising up, therefore, now (in his dream), he gave unto Govinda a seat. He himself, however, at that time, did not set his heart upon taking his seat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बीभत्सुवु गोविंदनन्नु विनीतनागि आदरदिंद ऎद्दुनिंतु बरमाडिकॊंडु आसनवन्नू स्वयं बुद्धियन्नू अवनिगित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्युत्थाय च गोविन्दं स तस्मा आसनं ददौ।  
@@ -139,6 +164,11 @@ Rising up, therefore, now (in his dream), he gave unto Govinda a seat. He himsel
 Then Krishna, of mighty energy, knowing the resolution of Partha, said, while seated, unto the son of Kunti, these words while the latter was standing: 'Do not set thy heart, O Partha, on grief. Time is unconquerable. Time forceth all creatures into the inevitable course. O foremost of men what for is this grief of thine? Grief should not be indulged in, O foremost of learned persons! Grief is an impediment to action.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कुळितुकॊंड महातेजस्वि कृष्णनु पार्थन निश्चयवन्नु तिळिदु निंतिरुव कुंतीपुत्रनिगॆ ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कृष्णो महातेजा जानन् पार्थस्य निश्चयम्।  
@@ -158,6 +188,11 @@ Then Krishna, of mighty energy, knowing the resolution of Partha, said, while se
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“पार्थ! मनस्सन्नु विषाददल्लि तॊडगिसबेड. कालवॆंबुदु जयिसलसाध्यवादुदु. कालवु इरुव ऎल्लवन्नू विधातन विधानदल्लि तॊडगिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -187,6 +222,11 @@ Then Krishna, of mighty energy, knowing the resolution of Partha, said, while se
 <details><summary>Ganguli</summary>
 
 Accomplish that act which should be accomplished.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मातनाडुववरल्लि श्रेष्ठ! याव कारणदिंदागि नीनु विषादपडुत्तिरुवॆयॆन्नुवुदन्नु हेळु. तिळिदवरु शोकिसुवुदिल्ल. शोकवु माडबेकाद कार्यवन्नु नाशगॊळिसुवंथहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -244,6 +284,11 @@ The grief that maketh a person forgo all efforts is, indeed, O Dhananjaya, an en
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शोकवु शत्रुगळिगॆ आनंदवन्नीयुत्तदॆ. बांधवरन्नु संकटक्कीडुमाडुत्तदॆ. मनुष्यनन्नु क्षीणगॊळिसुत्तदॆ. आदुदरिंद नीनु शोकिसबारदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोचन् नन्दयते शत्रून् कर्शयत्यपि बान्धवान्।  
@@ -267,6 +312,11 @@ The grief that maketh a person forgo all efforts is, indeed, O Dhananjaya, an en
 <details><summary>Ganguli</summary>
 
 Therefore, it behoveth thee not to grieve.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हीगॆ हेळलु, अपराजित विद्वान् बीभत्सुवु अर्थवत्ताद ई मातुगळन्नाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -294,6 +344,11 @@ Therefore, it behoveth thee not to grieve.'
 Thus addressed by Vasudeva, the unvanquished Vibhatsu of great learning then said these words of grave import: 'Grave is the vow that I have made about the slaughter of Jayadratha. Even tomorrow I shall slay that wicked wretch, that slayer of my son. Even this hath been my vow, O Kesava! For frustrating my vow, Jayadratha, protected by all the mighty car-warriors, will be kept in their rear by the Dhartarashtras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“केशव! नाळॆ नानु पुत्रघ्न दुरात्म जयद्रथनन्नु कॊल्लुत्तेनॆंदु अवन वधॆय महा प्रतिज्ञॆयन्नु माडिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया प्रतिज्ञा महती जयद्रथवधे कृता।  
@@ -313,6 +368,11 @@ Thus addressed by Vasudeva, the unvanquished Vibhatsu of great learning then sai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अच्युत! नन्न प्रतिज्ञॆगॆ विघ्नवन्नुंटुमाडलोसुग धार्तराष्ट्ररु ऎल्ल महारथर हिंदॆ सैंधवनन्नु निल्लिसिकॊंडु रक्षणॆय कार्यवन्नु माडुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +399,11 @@ Thus addressed by Vasudeva, the unvanquished Vibhatsu of great learning then sai
 <details><summary>Ganguli</summary>
 
 Their force, number, consists, O Madhava, of remnant, after slaughter, of eleven Akshauhinis of troops, difficult of being vanquished. Surrounded in battle as he will be by all of them and by all the great car-warriors, how shall he obtain a sight, O Krishna, of the wicked rule of the Sindhus?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! जयिसलसाध्यवाद आ हन्नॊंदु अक्षौहिणिगळिंदागि प्रतिज्ञॆय भंगवादरॆ नन्नंथवनु हेगॆ ताने जीविसिरबल्लनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -399,6 +464,11 @@ My vow will not be accomplished, O Kesava! How can a person like me live, having
 (At this season of the year), I tell thee that the sun setteth quickly.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! दुःखक्कॆ कारणवाद नन्न ई प्रतिज्ञॆयु भंगवागलिक्के इदॆयॆंदु अन्निसुत्तिदॆ. सूर्यनू कूड ईग बेग अस्तनागुत्तानॆ1. आदुदरिंद नानु हेळुत्तिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःखोपायस्य मे वीर विकाङ्क्षा परिवर्तते।  
@@ -431,6 +501,11 @@ My vow will not be accomplished, O Kesava! How can a person like me live, having
 The bird-bannered Krishna hearing this cause of Partha's grief, touched water and sat with face turned to the east.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थन शोकपरिस्थितियन्नु केळि द्विजकेतन महातेजस्वि, पुष्करेक्षण कृष्णनु पूर्वाभिमुखवागि कुळितु आचमन माडि पांडुपुत्रन हितार्थवागि मत्तु सैंधवन वधॆयन्नु बयसि ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोकस्थानं तु तच्छ्रुत्वा पार्थस्य द्विजकेतनः।  
@@ -458,6 +533,11 @@ The bird-bannered Krishna hearing this cause of Partha's grief, touched water an
 And then that hero, of eyes like lotus leaves, and possessed of great energy, said these words for the benefit of Pandu's son who had resolved upon the slaughter of the ruler of the Sindhus, 'O Partha, there is an indestructible, supreme weapon of the name of Pasupata. With it the god Maheswara slew in battle all the Daityas!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पार्थ! पाशुपतवॆंब हॆसरिन सनातन परमास्त्रविदॆ. अदरिंदले देव महेश्वरनु युद्धदल्लि सर्व दैत्यरन्नू संहरिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थ पाशुपतं नाम परमास्त्रं सनातनम्।  
@@ -483,6 +563,13 @@ And then that hero, of eyes like lotus leaves, and possessed of great energy, sa
 <details><summary>Ganguli</summary>
 
 If thou rememberest it now, thou shalt then be able to slay Jayadratha tomorrow. If it is unknown to thee (now), adore within thy heart the god having the bull for his mark. Thinking of that god in thy mind, remember him, O Dhananjaya! Thou art his devotee. Through his grace thou shalt obtain that rich possession.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदु इंदु निनगॆ तिळिदिरुवुदे आदरॆ नाळॆ नीनु जयद्रथनन्नु कॊल्लुवॆ. अदन्नु तिळिदुकॊळ्ळलु नीनु मनसारॆ वृषभध्वजनन्नु प्रार्थिसु.
+
+धनंजय! आ देवनन्नु मनसा ध्यानिसि मौनियागु. अवन प्रसाददिंद भक्तनाद नीनु आ महास्त्रवन्नु पडॆदुकॊळ्ळुवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -520,6 +607,11 @@ If thou rememberest it now, thou shalt then be able to slay Jayadratha tomorrow.
 Hearing these words of Krishna, Dhananjaya, having touched water, sat on the earth with concentrated mind and thought of the god Bhava.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कृष्णन मातन्नु केळि धनंजयनु आचमन माडि नॆलद मेलॆ कुळितु एकाग्रचित्तनागि मनसारॆ भवनन्नु मॊरॆहॊक्कनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कृष्णवचः श्रुत्वा संस्पृश्याम्भो धनंजयः।  
@@ -543,6 +635,11 @@ Hearing these words of Krishna, Dhananjaya, having touched water, sat on the ear
 <details><summary>Ganguli</summary>
 
 After he had thus sat with rapt mind at that hour called Brahma of auspicious indications, Arjuna saw himself journeying through the sky with Kesava. And Partha, possessed of the speed of the mind, seemed to reach, with Kesava, the sacred foot of Himavat and the Manimat mountain abounding in many brilliant gems and frequented by Siddhas and Charanas. And the lord Kesava seemed to have caught hold of his left arm. And he seemed to see many wonderful sights as he reached (those place). And Arjuna of righteous soul then seemed to arrive at the White mountain on the north.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग शुभलक्षणसूचकवाद ब्राह्मी मुहूर्तदल्लि अर्जुननु केशवनॊंदिगॆ तानु गगनदल्लि होगुत्तिरुवुदन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -569,6 +666,11 @@ After he had thus sat with rapt mind at that hour called Brahma of auspicious in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थनु केशवनॊंदिगॆ नक्षत्रगळु हरडि तुंबिहोगिद्द सिद्धचारणसेवित आकाशवन्नु वायुवेगगतियल्लि दाटिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -616,6 +718,11 @@ After he had thus sat with rapt mind at that hour called Brahma of auspicious in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विभु केशवनिंद ऎडभुजदल्लि हिडियल्पट्टु अवनु अनेक भावगळुळ्ळ, अद्भुतवागि काणुत्तिद्दवुगळन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रेक्षमाणो बहून् भावान् जगामाद्भुतदर्शनान्।  
@@ -641,6 +748,11 @@ After he had thus sat with rapt mind at that hour called Brahma of auspicious in
 And then he beheld, in the pleasure-gardens of Kuvera the beautiful lake decked with lotuses. And he also saw that foremost of rivers, viz., the Ganga full of water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ धर्मात्मनु उत्तर दिक्किनल्लि श्वेतपर्वतवन्नु मत्तु कुबेरन विहारवाद पद्मभूषित सरोवरवन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुबेरस्य विहारे च नलिनीं पद्मभूषिताम्।  
@@ -660,6 +772,11 @@ And then he beheld, in the pleasure-gardens of Kuvera the beautiful lake decked 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवनु बहळ नीरिरुव नदिश्रेष्ठॆ गंगॆयन्नु नोडि, मुंदॆ सदा फल-पुष्पगळिंद तुंबिरुव वृक्षगळिंद कूडिद, स्पटिक शिलॆगळिंद कूडिद, सिंह-व्याघ्रगळिंद तुंबिद, नाना रीतिय मृगगणसंकुलगळिंद कूडिद, रम्य पुण्याश्रमगळिंद कूडिद, मनोज्ञ पक्षिगळिद्द, किन्नरर गायनगळ गुंगिनल्लिद्द, औषधगळ हॊळपिनिंद बंगारदंतॆ  बॆळगुत्तिद्द शिखरविद्द, पुष्पगळिंद तुंबि बग्गिद मंदारवृक्षगळिंद शोभिसुव मंदर पर्वत प्रदेशवन्नु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -744,6 +861,11 @@ And many Mandara trees with their pretty loads of flowers, adorned them.
 And then Arjuna reached the mountains called Kala that looked like a mound of antimony.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+काडिगॆय राशियंतॆ तोरुत्तिद्द कालपर्वतवन्नु तलुपि अल्लिंद पुण्य मणिमंत हिमवत् पर्वतद बुडक्कॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्निग्धाञ्जनचयाकारं सम्प्राप्तः कालपर्वतम् ।  
@@ -775,6 +897,11 @@ And then Arjuna reached the mountains called Kala that looked like a mound of an
 <details><summary>Ganguli</summary>
 
 And then he reached the summit called Brahmatunga, and then many rivers, and then many inhabited provinces. And he arrived at Satasinga, and the woods known by the name of Sharyati. And then he beheld the sacred spot known as the Horse-head, and then the region of Atharvana. And then he beheld that prince of mountains called Vrishadansa, and the great Mandara, abounding in Apsaras, and graced with the presence of the Kinnaras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मतुंगवन्नू, अन्य नदिगळन्नू, जनपदगळन्नू, सुशृंग-शतशृंगगळन्नू, शर्यातिवनवन्नू, अथर्वणन स्थानवाद पुण्याश्रम शिरस्थानवन्नू, वृषदंतवन्नू, शैलेंद्रवन्नू, अप्सरॆयरिंद तुंबिरुव किन्नररिंद शोभिसुव महामंदरवन्नू, अदर शैलगळन्नु पार्थनु केशवनॊंदिगॆ नोडुत्ता मुंदुवरॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -810,6 +937,11 @@ And then he reached the summit called Brahmatunga, and then many rivers, and the
 And roaming on that mountain, Partha, with Krishna, beheld a spot of earth adorned with excellent fountains, decked with golden mineral, and possessed of the splendour of the lunar rays, and having many cities and towns. And he also beheld many seas of wonderful forms and diverse mines of wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुभ प्रस्रवणगळिंद हरडिद्द, हेमधातुगळिंद विभूषितवागिद्द, चंद्रन रश्मि प्रकाशदल्लि मिंदिद्द, पुरमालिनी पृथ्वियन्नु, अद्भुत आकारद समुद्रवन्नू नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् शैले व्रजन् पार्थः सकृष्णः समवैक्षत।  
@@ -841,6 +973,11 @@ And roaming on that mountain, Partha, with Krishna, beheld a spot of earth adorn
 <details><summary>Ganguli</summary>
 
 And thus going through the sky and firmament and the earth, he reached the spot called Vishnupada. And wandering, with Krishna in his company, he came down with great velocity, like a shaft shot (from a bow).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ विष्णुपद (उच्छतम ऎत्तरदल्लि) दल्लि बिल्लिनिंद प्रयोगिसल्पट्ट बाणदंतॆ कृष्णनॊडगूडि होगुत्ता पृथिव्याकाशगळन्नु ऒम्मॆगे नोडुत्ता विस्मितनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -882,6 +1019,11 @@ And thus going through the sky and firmament and the earth, he reached the spot 
 And soon Partha beheld a blazing mountain whose splendour equalled that of the planets, the constellations, or fire. And arrived at that mountain, he beheld on its top, the high-souled god having the bull for his mark, and ever engaged in ascetic penances, like a thousand suns collected together, and blazing with his own effulgence. Trident in hand, matted locks on the head, of snow-white colour, he was robed in bark and skin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग पार्थनु ग्रहगळु, नक्षत्रगळु, चंद्र, सूर्य मत्तु अग्निय सम तेजस्सिनिंद उरियुत्तिरुव पर्वतवन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ग्रहनक्षत्रसोमानां सूर्याग्न्योश्च समत्विषम् ।  
@@ -901,6 +1043,11 @@ And soon Partha beheld a blazing mountain whose splendour equalled that of the p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ शैलवन्नु समीपिसि शैलद शिखरदल्लि कुळितिद्द तपोनित्य, तन्नदे तेजस्सिनिंद उरियुत्तिद्द सहस्र सूर्यरंतिद्द, शूलदारि, जटिलधारि, गौरवर्णद, वल्कल-जिनगळन्नु धरिसिद्द, सहस्र कण्णुगळिद्द, विचित्रांग, माहौजस, पार्वतिय सहित, हॊळॆयुत्तिरुव भूतसंघगळॊडनॆ, गीत-वाद्य-हाडु-चप्पाळॆ-कुणितगळ भुजगळन्नु तट्टि गट्टियागि कूगुववर मध्यदल्लिद्द, पुण्यगंधगळिंद सेविसल्पडुत्तिद्द, मुनिगळु मत्तु ब्रह्मवादिगळिंद दिव्य स्तवगळिंद स्तुतिसल्पडुत्तिद्द, सर्वभूतगळ गोप्तार, धनुर्धर महात्म वृषभध्वजनन्नु कंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1039,6 +1186,11 @@ And the place was perfumed with fragrant odours, and Rishis that worshipped Brah
 Beholding him, Vasudeva of righteous soul, with Partha, touched the earth with his head, uttering the eternal words of the Veda.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनादरो सनातन ब्रह्मस्वरूपनन्नु नोडिदॊडनॆये पार्थनॊंदिगॆ साष्टांग नमस्करिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवस्तु तं दृष्ट्वा जगाम शिरसा क्षितिम्।  
@@ -1068,6 +1220,11 @@ Beholding him, Vasudeva of righteous soul, with Partha, touched the earth with h
 <details><summary>Ganguli</summary>
 
 And Krishna adored, with speech, mind, understanding, and acts, that God who is the first source of the universe, himself uncreate, the supreme lord of unfading glory: who is the highest cause of the mind, who is space and the wind, who is the cause of all the luminous bodies (in the firmament), who is the creator of the rain, and the supreme, primordial substance of the earth, who is the object of adoration, with the gods, the Danavas, the Yakshas, and human beings; who is the supreme Brahma that is seen by Yogins and the refuge of those acquainted with Shastras, who is the creator of all mobile and immobile creatures, and their destroyer also; who is the Wrath that burns everything at the end of the Yuga; who is the supreme soul; who is the Sakra and Surya, and the origin of all attributes. And Krishna sought the protection of that Bhava, whom men of knowledge, desirous of attaining to that which is called the subtle and the spiritual, behold; that uncreate one is the soul of all causes. And Arjuna repeatedly adored that Deity, knowing that he was the origin of all creatures and the cause of the past, the future, and the present. Beholding those two, viz., Nara and Narayana arrived, Bhava of cheerful soul, smilingly said unto them, 'Welcome are ye, ye foremost of men! Rise up and let the fatigue of your journey be over.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोकक्के आदिकारणनाद, विश्ववन्ने रचिसिद, अज, ईशान, अव्यय, मनस्सिन परम योनि, आकाश-वायु-नक्षत्रगळ निधि, जलधारॆ-भूमि-प्रकृति-मत्तु अदक्कू आचॆयवुगळ स्रष्टार, देव-दानव-यक्षर मत्तु मानवर साधननाद, योगिगळ परम ब्रह्मनाद, ब्रह्मविदर व्यक्त निधियाद, चराचरगळ स्रष्टार मत्तु प्रतिहर्तनू आद, कालकोपि, शक्र मत्तु सूर्यर गुणगळिगॆ कारणीभूतनाद महात्मनन्नु कृष्णनु वाक्-मनो-बुद्धि-कर्मगळिंद वंदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1126,6 +1283,11 @@ What, O heroes, is the desire in your heart? Let it be uttered quickly. What is 
 I will accomplish it and do what would benefit you. I will grant everything ye may desire., Hearing those words of the god, they both rose.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूक्ष्म आद्यात्मपदवन्नु पडॆयलिच्चिसुव विद्वांसरु यारन्नु शरणुहॊगुत्तारो आ अज, कारण स्वरूप, शरण, भव देवनन्नु, अवनॊब्बने भूत-भव्यादिगळिगॆ मत्तु सर्वभूतगळ उद्भवक्कॆ कारणनॆंदु तिळिदु अर्जुननू कूड बारिबारि वंदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं प्रपद्यन्ति विद्वांसः सूक्ष्माध्यात्मपदैषिणः।  
@@ -1171,6 +1333,11 @@ I will accomplish it and do what would benefit you. I will grant everything ye m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग शर्वनु नगुत्ता बंदिरुव इब्बरिगू हेळिदनु: “नरश्रेष्ठरे! स्वागत! मेलेळि! आयासवन्नु नीगिसिकॊळ्ळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तावागतौ दृष्ट्वा नरनारायणावुभौ ।  
@@ -1211,6 +1378,11 @@ I will accomplish it and do what would benefit you. I will grant everything ye m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वीररे! एनन्नु मनस्सिनल्लि बयसि बंदिरुविरो अदन्नु बेगने हेळि. याव कार्यक्कागि नीवु इल्लिगॆ बंदिद्दीरो अदन्नु निमगॆ नानु माडिकॊडुत्तेनॆ. निमगॆ प्रियवाद श्रेयस्करवाद ऎल्लवन्नू नीडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन कार्येण सम्प्राप्तौ युवां तत् साधयामि किम्।  
@@ -1235,6 +1407,11 @@ I will accomplish it and do what would benefit you. I will grant everything ye m
 <details><summary>Ganguli</summary>
 
 And then with joined hands, the faultless Vasudeva and Arjuna, both of great wisdom, began to gratify that high-souled deity with an excellent hymn. And Krishna and Arjuna said, 'We bow to Bhava, to Sarva, to Rudra, to the boon-giving deity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन आ मातन्नु केळि मेलॆद्दु अंजलीबद्धरागि महामतिगळाद वासुदेव-अर्जुनरु शर्वनन्नु स्तुतिसतॊडगिदरु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1279,6 +1456,11 @@ And then with joined hands, the faultless Vasudeva and Arjuna, both of great wis
 We bow to the lord of all creatures endued with life, to the god who is always fierce, to him who is called Kapardin!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भव, शर्व, रुद्र, वरद, पशुपते, नित्य, उग्र, कपर्दिने! निनगॆ नमस्कार!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नमो भवाय शर्वाय रुद्राय वरदाय च।  
@@ -1311,6 +1493,11 @@ _श्रीकृष्ण और अर्जुन बोले—_ भव (
 <details><summary>Ganguli</summary>
 
 We bow to Mahadeva, to Bhima, to the Three-eyed, to him who is peace and contentment. We bow to Isana, to him who is the destroyer of (Daksha's) sacrifice. Let salutations be to the slayer of Andhaka, to the father of Kumara, to him who is of blue throat, to him who is the creator.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महादेव, भीम, त्र्यंबक, शंभु, ईशान, भगघ्न, अंधकघातिने! निनगॆ नमस्कार!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1391,6 +1578,11 @@ To him who is inconceivable, to him who is the lord of Amvika, to him who is ado
 To him who standeth as an ascetic in the water, to him who is devoted to Brahma, to him who hath never been conquered! To him who is the soul of the universe, to him who is the creator of the universe, to him who liveth pervading the whole universe! We bow to thee that art, the object of the reverence of all, to thee that art the original cause of all creatures!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुमारगुरुवे! नित्यने! नीलग्रीवने! वेधसने! विलोहितने! धूम्रने! व्याधिगळन्नु सोलिसुववने! नित्यने! नीलशिखंडिये! शूलिनिये! दिव्यदृष्ठियुळ्ळवने! हंत्रने! गोप्त्रने! त्रिनेत्रने! व्याधने! वसुरेतस! अचिंत्य! अंबिकाभर्त्रे! सर्वदेवस्तुत! वृषध्वज! पिंग! जटिने! ब्रह्मचारिणे! नीरिनल्लि तपस्सु माडुववने! ब्रह्मण्यने! अजितने! विश्वात्मने! विश्वसृजने! विश्वमावृतने! तिष्ठने! सेव्यने! भूतगळ प्रभुवे! ब्रह्मवक्त्रने! शर्वने! शंकरने! शिवने! निनगॆ नमो नमस्ते!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विलोहिताय धूम्राय व्याधायानपराजिते ।  
@@ -1447,6 +1639,11 @@ To him who standeth as an ascetic in the water, to him who is devoted to Brahma,
 To thee that art called Brahmachakra, to thee that art called Sarva, Sankara, and Siva! We bow to thee that art the lord of all great beings!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वाचस्पतॆये निनगॆ नमस्कार! पजापतिये नमस्कार! विश्वपतिये नमस्कार! महापतिये नमस्कार!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मवक्त्राय सर्वाय शङ्कराय शिवाय च।  
@@ -1475,6 +1672,11 @@ To thee that art called Brahmachakra, to thee that art called Sarva, Sankara, an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सहस्रशिरसे! सहस्रभुजने! मन्यवे! नमस्कार! सहस्रनेत्रपादने! असंख्येयकर्मणे! नमस्कार!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1513,6 +1715,11 @@ To thee that art called Brahmachakra, to thee that art called Sarva, Sankara, an
 <details><summary>Ganguli</summary>
 
 We bow to thee that hast a thousand heads, to thee that hast a thousand arms, to thee that art called Death! To thee that hast a thousand eyes, a thousand legs? To thee whose acts are innumerable! We bow to thee whose complexion is that of gold, to thee that art cased in golden mail, to thee that art ever compassionate to thy devotees! O lord, let our wish be accomplished.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिरण्यवर्णने! हिरण्यकवचने! भक्तानुकंपिने! नित्यने! निनगॆ नमस्कार! नम्मिब्बरिगॆ सिद्धियागुव वरवन्नु नीडु प्रभो!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1609,6 +1816,11 @@ Finally we also suggest that the term brahma-vaktra is not so much a reference t
 <details><summary>Ganguli</summary>
 
 "Sanjaya continued, 'Having adored Mahadeva in these terms, Vasudeva with Arjuna then began to gratify him for obtaining (the great) weapon (called Pasupata).'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ स्तुतिसि अर्जुननॊंदिगॆ वासुदेवनु भव महादेवनन्नु अस्त्रद प्राप्तिगोस्कर प्रसन्नगॊळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "073 ब्रह्माजीका इन्द्रसे ग
 
 ब्रह्माजीका इन्द्रसे गोलोक और गोदानकी महिमा बताना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्रह्मनु इंद्रनिगॆ गोलोकवन्नु वर्णिसिदुदु (1-48).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "073 ब्रह्माजीका इन्द्रसे ग
 <details><summary>Ganguli</summary>
 
 "The Grandsire said, 'The questions thou hast asked me in respect of kine, beginning with their gift, are such that there is none else in the three worlds, O thou of a hundred sacrifices, who could put them!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “शतक्रतो! गोदानद कुरितु नीनु केळिद प्रश्नॆगळन्नु केळुव अधिकारवुळ्ळवनु ई लोकदल्लि निन्नन्नु बिट्टु बेरॆ यारू इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _ब्रह्माजीने कहा—_ देवेन्द्र! �
 There are many kinds of regions, O Sakra, which are invisible to even thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्र! नानाविधद गोलोकगळिवॆ. अवुगळन्नु नीनु नोडलारॆ. आ अनेक लोकगळन्नु नानु मत्तु पतिव्रता स्त्रीयरु नोडबल्लरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सन्ति नानाविधा लोका यांस्त्वं शक्र न पश्यसि।  
@@ -83,6 +98,11 @@ There are many kinds of regions, O Sakra, which are invisible to even thee.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शुभकर्मगळिंद कूडिद सुव्रत ऋषिगळु मत्तु शुभ नडतॆगळुळ्ळ ब्राह्मणरु सशरीररागिये आ लोकगळिगॆ होगुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +127,11 @@ There are many kinds of regions, O Sakra, which are invisible to even thee.
 <details><summary>Ganguli</summary>
 
 Those regions are seen by me, O Indra, as also by those women that are chaste and that have been attached to only one husband.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुव्रतरु शरीरवन्नु तॊरॆदु मोक्षहॊंदुव समयदल्लि निर्मल मनस्सिनिंद स्वप्नप्रायवाद आ लोकगळन्नु इल्लिंदले काणुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -140,6 +165,11 @@ Those regions are seen by me, O Indra, as also by those women that are chaste an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सहस्राक्ष! आ लोकगळु याव गुणगळिंद कूडिवॆ ऎन्नुवुदन्नु केळु. अल्लि कालवु नडॆयुवुदिल्ल. मुप्पिल्ल. पापवू इल्ल. हागॆये व्याधि मत्तु आयासगळॆंब बेरॆ याव अशुभगळू अल्लि इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तु लोकाः सहस्राक्ष शृणु यादृग्गुणान्विताः।  
@@ -171,6 +201,11 @@ Those regions are seen by me, O Indra, as also by those women that are chaste an
 <details><summary>Ganguli</summary>
 
 Rishis observant of excellent vows, by means of their deeds of righteousness and piety, and Brahmanas of righteous souls, succeed in repairing to them in even their fleshy forms. Men that are observant of excellent vows behold those regions which resemble the bright creations of dreams, aided by their cleansed minds and by that (temporary) emancipation which succeeds the loss of one's consciousness of body. Listen, O thou of a thousand eyes, to me as I tell thee what the attributes are with which those regions are endued. There the very course of Time is suspended. Decrepitude is not there, nor Fire which is omnipresent in the universe. There the slightest evil does not occur, nor disease, nor weakness of any kind. The kine that live there, O Vasava, obtain the fruition of every desire which they cherish in their hearts. I have direct experience of what I say unto thee. Capable of going everywhere at will and actually repairing from place to place with ease, they enjoy the fruition of wish after wish as it arises in their minds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासव! अल्लि गोवुगळु मनसा बयसिद ऎल्लवन्नू पडॆदुकॊळ्ळुत्तवॆ. अदन्नु नानु प्रत्यक्ष नोडिद्देनॆ. स्वेच्छॆयिंद संचरिसुत्तवॆ. बेकॆंदवुगळन्नु संकल्प मात्रदिंदले पडॆदुकॊळ्ळुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -208,6 +243,11 @@ Rishis observant of excellent vows, by means of their deeds of righteousness and
 Lakes and tanks and rivers and forests of diverse kinds, and mansions and hills and all kinds of delightful objects,--delightful, that is, to all creatures,--are to be seen there. There is no region of felicity that is superior to any of these of which I speak. All those foremost of men, O Sakra, who are forgiving unto all creatures, who endure everything, who are full of affection for all things, who render dutiful obedience unto their preceptors, and who are free from pride and vanity, repair to those regions of supreme felicity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि बाविगळु, सरोवरगळु, नदिगळु, विविध वनगळु, गृहगळु, पर्वतगळु मत्तु इतर द्रव्यगळू इवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाप्यः सरांसि सरितो विविधानि वनानि च।  
@@ -235,6 +275,11 @@ He, who abstains from every kind of flesh, who is possessed of a cleansed heart,
 nor he, who speaks falsely or indulges in idle boasts; nor he, who always disputes with others; nor he who behaves with hostility towards the Brahmanas. Indeed, that wicked wight, who is stained with such faults fails to attain even a sight of these regions of felicity; also he that injures his friends; also he that is full of guile; also he that is ungrateful; also he that is a cheat; also he that is crooked in conduct; also he that is a disregarder of religion; also he that is a slayer of Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिरुव ऎल्लवू सर्वभूतगळिगू मनोज्ञवागिये काणुत्तवॆ. ई रीतिय लोकगळु मत्तु इदक्कू अधिकवागिरुव लोकगळु बेरॆयावुदू इल्ल ऎंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनोज्ञं सर्वभूतेभ्यः सर्वतन्त्रं प्रदृश्यत।  
@@ -254,6 +299,11 @@ nor he, who speaks falsely or indulges in idle boasts; nor he, who always disput
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शक्र! सर्ववन्नू सहिसिकॊळ्ळुव, सहनशीलराद, दयाळुगळाद, गुरुवन्ने अनुसरिसुव, अहंकारदिंद रहितरागिरुव नरोत्तमरु अल्लिगॆ होगुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -288,6 +338,17 @@ nor he, who speaks falsely or indulges in idle boasts; nor he, who always disput
 <details><summary>Ganguli</summary>
 
 Such men are incapable of beholding in even imagination the region of kine that is the abode of only those who are righteous of deeds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याव मांसवन्नू तिन्नदिरुव, इंद्रियगळन्नु निग्रहिसुव पुरुषरु, माता-पितृगळन्नु पूजिसुव, सत्ययुक्तराद, ब्राह्मणर शूश्रूषॆ माडुव अनिंद्य पुरुषरु अल्लिगॆ होगुत्तारॆ. [^bmr_13_072_72_1]
+
+[^bmr_13_072_72_1]: पुमान्सदा भावितो धर्मयुक्तः (भारत दर्शन).
+
+गोवुगळ मत्तु ब्राह्मणर विषयदल्लि क्रोधगॊळ्ळदिरुव, धर्मनिरतनागिरुव, गुरुशुश्रूषणॆयल्लि तॊडगिरुव, जीवनपर्यंत सत्यव्रतवन्नु नडॆसिकॊंडु बंदिरुव, दाननिरतनागिरुव मत्तु अपराधगळन्नु क्षमिसुव पुरुषरु गोलोकक्कॆ होगुत्तारॆ.
+
+मृदुस्वभाव, जितेंद्रियतॆ, देवपरायण, अतिथिगळु मत्तु सर्वर कुरितू दयॆ – ई गुणगळिंद कूडिद मानवरु शाश्वतवू अव्ययवू आद गोलोकक्कॆ होगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -336,6 +397,13 @@ Such men are incapable of beholding in even imagination the region of kine that 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+परस्त्रीगमन, गुरुघाति, सुळ्ळन्नु हेळुवुदु, परनिंदनॆयन्नु माडुवुदु, ब्राह्मणरन्नु द्वेषिसुवुदु – ई मत्तु अन्य दोषगळन्नु हॊंदिरुव दुरात्मनु ई लोकवन्नु नोडुवुदिल्ल.
+
+मित्रद्रोहि, वंचक, कृतघ्न, शठ, कुटिल, धर्मद्वेषि, मत्तु ब्रह्महत्यॆयन्नु माडिरुववनु मनस्सिनल्लियू कूड ई गोलोकवन्नु काणलारनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न पारदारी पश्यति लोकमेतं  
@@ -367,6 +435,11 @@ Such men are incapable of beholding in even imagination the region of kine that 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुरेश्वर! शतक्रतो! गोलोकद कुरितु निनगॆ ऎल्लवन्नू हेळिद्देनॆ. इन्नु गोदानवन्नु माडुववरिगॆ दॊरॆयुव फलद कुरितु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते सर्वमाख्यातं निपुणेन सुरेश्वर।  
@@ -390,6 +463,11 @@ Such men are incapable of beholding in even imagination the region of kine that 
 <details><summary>Ganguli</summary>
 
 I have told thee everything about the region of kine in minute detail, O chief of the deities! Hear now, O thou of a hundred sacrifices, the merit that is theirs who are engaged in making gifts of kine. He, who make gifts of kine, after purchasing them with wealth obtained by inheritance or acquired lawfully by him, attains, as the fruit of such an act to many regions of inexhaustible felicity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पित्रार्जित धनदिंद गोवुगळन्नु खरीदिसि दानमाडुववरु मत्तु धर्मार्जित धनदिंद गोवुगळन्नु खरीदिसि दानमाडुववरु अक्षय लोकगळन्नु पडॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -423,6 +501,11 @@ I have told thee everything about the region of kine in minute detail, O chief o
 He, who makes a gift of a cow, having acquired it with wealth won at dice, enjoys felicity, O Sakra, for ten thousand years of celestial measure, He, who acquires a cow as his share of ancestral wealth is said to acquire her legitimately. Such a cow may be given away.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्र! द्यूतदल्लि धनवन्नु गॆद्दु अदरिंद गोवुगळन्नु खरीदिसि दानमाडुववनु हत्तुसाविर देववर्षगळ वरॆगॆ गोदानद फलवन्नु अनुभविसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो वै द्यूते धनं जित्वा गाः क्रीत्वा सम्प्रयच्छति।  
@@ -454,6 +537,11 @@ He, who makes a gift of a cow, having acquired it with wealth won at dice, enjoy
 They that make gifts of kine so acquired obtain many eternal regions of felicity that is inexhaustible.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पित्रार्जितवागि बंद अथवा न्यायपूर्वकवागि संपादिसिद गोवुगळन्नु दानमाडुव दानिगळिगॆ अक्षय मत्तु निश्चल लोकगळु दॊरॆयुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दायाद्याद्‌ याः स्म वै गावो न्यायपूर्वैरुपार्जिताः।  
@@ -477,6 +565,11 @@ They that make gifts of kine so acquired obtain many eternal regions of felicity
 <details><summary>Ganguli</summary>
 
 That person, who, having acquired a cow in gift makes a gift of her with a pure heart, succeeds without doubt, O lord of Sachi, in obtaining eternal regions of beatitude. That person, who, with restrained senses speaks the truth from his birth (to the time of his death) and who endures everything at the hands of his preceptor and of the Brahmanas, and who practises forgiveness, succeeds in attaining to an end that is equal to that of kine. That speech which is improper, O lord of Sachi, should, never be addressed to a Brahmana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शचीपते! गोदानवन्नु स्वीकरिसि अदे गोवन्नु शुद्ध मनस्सिनिंद दानमाडुववनु कूड अक्षय मत्तु निश्चल लोकगळन्नु पडॆयुत्तानॆ ऎंदु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -510,6 +603,11 @@ That person, who, having acquired a cow in gift makes a gift of her with a pure 
 One, again, should not, in even one's mind, do an injury to a cow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जन्मप्रभृति सत्यवन्ने हेळुव, जितेंद्रिय, गुरु-द्विजररन्नु सहिसिकॊळ्ळुव, क्षमाशीलनु गोदानद फलवन्ने हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जन्मप्रभृति सत्यं च यो ब्रूयान्नियतेन्द्रियः।  
@@ -540,6 +638,11 @@ One, again, should not, in even one's mind, do an injury to a cow.
 <details><summary>Ganguli</summary>
 
 One should, in one's conduct, imitate the cow, and show compassion towards the cow. Hear, O Sakra, what the fruits are that become his, who is devoted to the duty of truth. If such a person gives away a single cow, that one cow becomes equal to a thousand kine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शचीपते! शक्र! अवाच्य मातुगळन्नाडुव ब्राह्मणरु इल्ल. मनस्सिनल्लियू गोवुगळिगॆ द्रोहवन्नॆसगदे गोवुगळिगॆ अनुकंपकनागिद्दुकॊंडु गोवृत्तियन्नु नडॆसुत्ता सत्य-धर्मगळल्लि निरतनागिरुव ब्राह्मणन फलवन्नु केळु. अवनु माडुव ऒंदु गोदानवु सहस्र गोदानगळ फलवन्नु कॊडुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -582,6 +685,13 @@ One should, in one's conduct, imitate the cow, and show compassion towards the c
 If a Kshatriya, possessed of such qualifications, makes a gift of a single cow, his merit becomes equal to that of a Brahmana's. That single cow, listen, O Sakra which such a Kshatriya gives away becomes the source of as much merit as the single cow that a Brahmana gives away under similar circumstances. Even this is the certain conclusion of the scriptures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियनू इदे गुणगळिंद संपन्ननागिद्दरॆ अवनिगॆ दॊरॆयुव फलद कुरितु केळु. अवन गोदानवु नूरर समनागुत्तदॆ ऎन्नुवुदु निश्चय. [^bmr_13_072_72_2]
+
+[^bmr_13_072_72_2]: द्विजतुल्या (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियस्य गुणैरेतैरपि तुल्यफलं शृणु।  
@@ -605,6 +715,11 @@ If a Kshatriya, possessed of such qualifications, makes a gift of a single cow, 
 <details><summary>Ganguli</summary>
 
 If a Vaisya, possessed of similar accomplishments, were to make a gift of a single cow, that cow would be equal to five hundred kine (in respect of the merit she would produce) If a Sudra endued with humility were to make a gift of a cow, such a cow would be equal to a hundred and twenty-five kine (in respect of the merit it would produce) Devoted to penances and truth, proficient (in the scriptures and all acts) through dutiful services rendered to his preceptor, endued with forgiveness of disposition, engaged in the worship of the deities, possessed of a tranquil soul, pure (in body and mind), enlightened, observant of all duties, and freed from every kind of egotism, that man who makes a gift of a cow unto a Brahmana, certainly attains to great merit through that act of his, viz., the gift, according to proper rites, of a cow yielding copious milk.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदे गुणगळिंद वैश्यनिगॆ ऒंदु गोदानवु ऐवत्तु गोदानगळ फलवन्नु नीडुत्तदॆ. विनीतनाद शूद्रनिगॆ अवनु माडिद ऒंदु गोदानवु इन्नूरा ऐवत्तु गोदानगळ फलवन्नु नीडुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -640,6 +755,11 @@ If a Vaisya, possessed of similar accomplishments, were to make a gift of a sing
 <details><summary>Ganguli</summary>
 
 Hence, one, with singleness of devotion, observant of truth and engaged in humbly serving one's preceptor, should always make gifts of kine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆये एकाग्रचित्तनागि गोसेवाव्रतवन्नु पालिसुव सत्यनिष्ठ गुरुसेवापारायण दक्ष क्षमाशील देवतार्ची प्रशांत शुचिर्बुद्धि धर्मशील अनहंकारनु हालुकरॆयुव धेनुवन्नु द्विजनिगॆ दानमाडिदरॆ महाफलवन्नु पडॆदुकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -681,6 +801,11 @@ Hence, one, with singleness of devotion, observant of truth and engaged in humbl
 Hear, O Sakra, what the merit is of that person, who, duly studying the Vedas, shows reverence for kine, who always becomes glad at sight of kine, and who, since his birth has always bowed his head unto kine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्र! हुट्टिदागिनिंदलू गोवुगळिगॆ नमस्करिसुत्तिरुव, प्रतिनित्यवू गोवुगळन्नु नोडि आनंदिसुव, सत्यनिष्ठ, गुरुशुश्रूषक, वेदाध्यायि, गोभक्तनु नित्य ऒंदे हॊत्तु ऊटमाडुत्ता दिनवू ऒंदु गोदानमाडिदरॆ दॊरकुव फलवन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यं दद्यादेकभक्तः सदा च  
@@ -720,6 +845,11 @@ Hear, O Sakra, what the merit is of that person, who, duly studying the Vedas, s
 The merit that becomes one's by performing the Rajasuya sacrifice, the merit that becomes one's by making gifts of heaps of gold, that high merit is acquired by a person who shows such reverence for kine. Righteous Rishis and high-souled persons crowned with success have said so.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजसूययागदिंद दॊरॆयुव फल, बहुकांचनदिंद माडिद यज्ञद फल इवु दिननित्य गोदानद फलक्कॆ समानवॆंदु आदुदरिंद अदु हॆच्चिन महत्ववुळ्ळद्दॆंदु ऎल्ल सत्पुरुषरू, ऋषिगळू मत्तु सिद्धरू हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् स्यादिष्ट्वा राजसूये फलं तु  
@@ -749,6 +879,11 @@ The merit that becomes one's by performing the Rajasuya sacrifice, the merit tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गोसेवॆय व्रतवन्नु कैगॊंडु नित्यवू ऊटक्कॆ मॊदलु गोवुगळिगॆ गोग्रासवन्नु भक्तियिंद नीडुव सत्यवादी शांत बुद्धनिगॆ ऒंदे वर्षदल्लि सहस्र गोदानगळ फलवु दॊरॆयुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -783,6 +918,11 @@ The merit that becomes one's by performing the Rajasuya sacrifice, the merit tha
 Devoted to truth, possessed of a tranquil soul, free from cupidity, always truthful in speech, and behaving with reverence towards kine with the steadiness of a vow, the man, who, for a whole year before himself taking any food, regularly presents some food to kine, wins the merit, by such an act, of the gift of a thousand kine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिनद ऒंदु ऊटवन्नु मात्र माडिकॊंडिद्दु इन्नॊंदु ऊटवन्नु प्रतिनित्य गोविगॆ भक्तियिंद अर्पिसुव गोव्रती गो-अनुकंपनिगॆ हत्तुवर्षगळल्लि अनंत गोदानगळ फलवु लभिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदेकभक्तमश्नीयाद् दद्यादेकं गवां च यत्।  
@@ -807,6 +947,11 @@ Devoted to truth, possessed of a tranquil soul, free from cupidity, always truth
 <details><summary>Ganguli</summary>
 
 That man, who takes only one meal a day and who gives away the entire quantity of his other meal unto kine.--verily, that man, who thus reverences kine with the steadiness of a vow and shows such compassion towards them,--enjoys for ten years' unlimited felicity. That man, who confines himself to only one meal a day and 'with the other meal saved for some time purchases a cow and makes a gift of it (unto a Brahmana), earns, through that gift, O thou of a hundred sacrifices, the eternal merit that attaches to the gift of as many kine as there are hairs on the body of that single cow so given away. These are declarations in respect of the merit that Brahmanas acquire by making gifts of kine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शतक्रतो! यारु हत्तु वर्षगळ पर्यंत ऒंदे हॊत्तु ऊटमाडुत्ता मत्तॊंदु हॊत्तिन ऊटद उळितायदिंद हसुवन्नु खरीदिसि अदन्नु सत्पात्रनिगॆ दान माडुववनु आ गोविनल्लि ऎष्टु रोमगळिरुववो अष्टु संख्यॆय गोवुगळन्नु दानमाडिद शाश्वत फलवन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -844,6 +989,11 @@ Listen now to the merits that Kshatriyas may win. It has been said that a Kshatr
 That man, who sells himself and with the proceeds thereof purchases kine and gives them away unto Brahmanas, enjoy felicity in heaven for as long a period as kine are seen on earth. It has been said, O highly blessed one, that in every hair of such kite as are purchased with the proceeds obtained by selling oneself, there is a region of inexhaustible felicity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदु ब्राह्मणनिगॆ दॊरकुव फल. क्षत्रियनिगॆ दॊरकुव फलद कुरितु केळु. क्षत्रियनिगॆ ऐदु वर्षगळल्लिये फलवन्नीयुत्तदॆ ऎंदु स्मृतियिदॆ. अदक्किंद अर्ध समयदल्लि वैश्यनिगू, वैश्यनदक्किंत अर्धसमयदल्लि शूद्रनिगू आ फलवु दॊरकुत्तदॆयॆंदु स्मृतियिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणस्य फलं हीदं क्षत्रियस्य तु वै शृणु ॥ ३३ ॥  
@@ -872,6 +1022,13 @@ That man, who sells himself and with the proceeds thereof purchases kine and giv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्नन्ने मारिकॊंडु गोवन्नु खरीदिसि दानमाडुववनिगॆ अवनु ऎल्लियवरॆगॆ गोवन्नु मुट्टुत्तिरुत्तानो अल्लियवरॆगॆ आ फलवु दॊरॆयुत्तदॆ. महाभाग! गोविन रोम रोमदल्लियू अक्षय लोकगळिवॆयॆंदु स्मृतियिदॆ. [^bmr_13_072_72_3]
+
+[^bmr_13_072_72_3]: यावत्संदर्शयेद्गां वै (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -904,6 +1061,13 @@ That man, who sells himself and with the proceeds thereof purchases kine and giv
 That man, who having acquired kine by battle makes gifts of them (unto Brahmanas), acquires as much merit as he, who makes gifts of kine after having purchased the same with the proceeds of selling oneself. That man, who, in the absence of kine, makes a gift of a cow made of sesame seeds, restraining his senses the while, is rescued by such a cow from every kind of calamity or distress. Such a man sports in great felicity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौशिक[^bmr_13_072_72_4]! संग्रामदल्लि गॆद्द गोवुगळन्नु दानमाडुवुदु मत्तु तन्नन्नु ताने माराटमाडिकॊंडु गोवन्नु खरीदिसि दानमाडुवुदु इवॆरडू समान शाश्वतलोकगळन्नु नीडुत्तवॆ ऎंदु तिळि.
+
+[^bmr_13_072_72_4]: इंद्रने कुशिकन मग गाधियागि हुट्टिद्दुदरिंद कौशिकनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रोम्णि रोम्णि महाभाग लोकाश्चास्याऽक्षयाःस्मृताः।  
@@ -928,6 +1092,11 @@ That man, who having acquired kine by battle makes gifts of them (unto Brahmanas
 <details><summary>Ganguli</summary>
 
 The mere gift of kine is not fraught with merit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गोविन अभावदल्लि तिलधेनुवन्नु दानमाडुव यतव्रतनु आ धेनुविनिंद कष्टगळन्नु पारागुत्तानॆ मत्तु क्षीरसरोवरद तीरदल्लि प्रमोदिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -957,6 +1126,11 @@ The mere gift of kine is not fraught with merit.
 The considerations of deserving recipients, of time, of the kind of kine, and of the ritual to be observed, should be attended to.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्र! गोवुगळ दानमात्रदिंद अदु प्रशस्तवागुवुदिल्ल. पात्र, काल, गोविशेष मत्तु विधिगळु मुख्य. याव कालदल्लि दानमाडबेकु, ऎंतह गोवन्नु दानमाडबेकु मत्तु अग्नि-सूर्यर तेजस्सिरुव पात्रनु यारु ऎंदु तिळिदुकॊळ्ळुवुदु कठिण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वेवासां दानमात्रं प्रशस्तं  
@@ -984,6 +1158,11 @@ The considerations of deserving recipients, of time, of the kind of kine, and of
 <details><summary>Ganguli</summary>
 
 One should ascertain the proper time for making a gift of kine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वाध्यायसंपन्ननू, शुद्धयोनियल्लि जनिसिदवनू, प्रशांतनू, यज्ञपरायणनू, पापक्कॆ हॆदरुववनू, कृतज्ञनू, गोवुगळ कुरितु क्षमॆयिंदिरुववनू, अतितीक्ष्णनल्लदवनू, शरण्यनू आदवनु गोदानक्कॆ पात्रनु ऎंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1017,6 +1196,11 @@ One should also ascertain the distinctive qualifications of both Brahmanas (who 
 One, who is rich in Vedic lore, who is of pure lineage, who is endued with a tranquil soul, who is devoted to the performance of sacrifices, who fears the commission of sin, who is possessed of varied knowledge, who is compassionate towards kine, who is mild in behaviour, who accords protection unto all that seek it of him, and who has no means of sustenance assigned unto him, is regarded as a proper person for receiving a gift of kine. Unto a Brahmana who has no means of sustenance, unto him while he is exceedingly afflicted for want of food (in a time, of famine, for example) for purposes of agriculture, for a child born in consequence of Homa, for the purposes of his preceptor, for the sustenance of a child born (in the ordinary course), should a cow be given. Verily, the gift should be made at a proper time and in a proper place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृत्तियन्नु कळॆदुकॊंडिरुववनिगॆ, अत्यंत कष्टदल्लिरुववनिगॆ, कृषिगोस्करवागि अथवा होमद सलुवागियू, गर्भिणिय मत्तु बाणंतिय पोषणॆय सलुवागियू, गुरुदक्षिणॆगागियू, मक्कळन्नु साकुव सलुवागियू गोदानवन्नु याव देश-कालगळल्लादरू माडबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृत्तिग्लाने सीदति चातिमात्रं  
@@ -1048,6 +1232,13 @@ Those kine, O Sakra, whose dispositions are well-known, which have been acquired
 Those kine which are strong of body, which have good dispositions, and which emit an agreeable fragrance, are applauded in the matter of gifts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गर्भवन्नु धरिसिरुव, खरीदिसिरुव, ज्ञानक्कॆ पारितोषकवागि दॊरकिरुव, तन्नन्ने मारिकॊंडु खरीदिसिद, गॆद्दुकॊंडिरुव, बळुवळियागि बंद, बंधनदिंद बिडुगडॆयन्नु हॊंदिद, तावागिये मनॆबागिलिगॆ आगमिसिद हसुगळु दानक्कॆ प्रशस्तवादवुगळु. [^bmr_13_072_72_5]
+
+[^bmr_13_072_72_5]: अंतर्ज्ञाताः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तर्ज्ञाताः सक्रयज्ञानलब्धाः  
@@ -1077,6 +1268,11 @@ Those kine which are strong of body, which have good dispositions, and which emi
 As Ganga is the foremost of all streams, even so is a Kapila cow the foremost of all animals of the bovine breed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलान्वितवाद, शीलसंपन्नवाद मत्तु चिक्कवयस्सिन सुगंधयुक्त हसुगळॆल्लवू दानक्कॆ योग्यवादवुगळे. गंगॆयु हेगॆ नदिगळल्लि वरिष्ठळो हागॆ कपिलॆयु गोवुगळल्लि वरिष्ठळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलान्विताः शीलवयोपपन्नाः  
@@ -1100,6 +1296,11 @@ As Ganga is the foremost of all streams, even so is a Kapila cow the foremost of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूरु रात्रि केवल नीरन्नु कुडिदुकॊंडु नॆलद मेलॆ मलगिद्दु गोवुगळ सेवॆमाडि संतृप्तिगॊळिसि नंतर गोदानमाडबेकु. हालुण्णुव पुष्ट करुविनॊंदिगॆ सत्पात्रनिगॆ गोदानमाडबेकु. गोदानद नंतर मूरु दिन आकळ हालन्नु मात्र सेविसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1129,6 +1330,11 @@ As Ganga is the foremost of all streams, even so is a Kapila cow the foremost of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तंटॆ माडदे हालुकॊडुव मत्तु तप्पिसिकॊंडु ओडि होगदे इरुव साधु हसुवन्नु दानमाडिदवनु आ हसुविनल्लिरुव रोमगळ संख्यॆयष्टु वर्षगळन्नु परलोकदल्लि सुखवागि कळॆयुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1160,6 +1366,11 @@ As Ganga is the foremost of all streams, even so is a Kapila cow the foremost of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये भारवन्नॆळॆयबल्ल, बलिष्ठवाद, युववयस्सिन, साधुवाद, नेगिलॆन्नॆळॆयुव अपारबलवुळ्ळ ऎत्तन्नु ब्राह्मणनिगॆ दानमाडुववनु हत्तु गोदानगळिंद प्राप्तवागुव लोकगळन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथानड्‌वाहं ब्राह्मणाय प्रदाय  
@@ -1187,6 +1398,13 @@ As Ganga is the foremost of all streams, even so is a Kapila cow the foremost of
 Abstaining from all food and living only upon water for three nights, and sleeping for the same period upon the bare earth, one should make gifts of kine unto Brahmanas after having gratified them with other presents. Such kine, freed from every vice should, at the same time, be accompanied by healthy calves that have not been weaned. Having made the gift, the giver should live for the next three days in succession on food consisting only of the products of the cow. By giving away a cow that is of good disposition, that quietly suffers herself to be milked that always brings forth living and hale calves, and that does not fly away from the owner's abode, the giver enjoys felicity in the next world for as many years as there are hairs on her body. Similarly, by giving unto a Brahmana a bull that is capable of bearing heavy burden, that is young and strong and docile, that quietly bears the yoke of the plough, and that is possessed of such energy as is sufficient to undergo even great labour one attains to such regions as are his who gives away ten kine. That person, who rescues kine and Brahmanas (from danger) in the wilderness, O Kausika, becomes himself rescued from every kind of calamity. Hear what his merit is.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौशिक! कांतारदल्लि ब्राह्मण-गोवुगळन्नु रक्षिसि क्षेमदिंद बिडुगडॆगॊळिसुववन पुण्यफलवन्नु केळु. [^bmr_13_072_72_6]
+
+[^bmr_13_072_72_6]: क्षणेन विप्रमुच्येत (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कान्तारे ब्राह्मणान् गाश्च यः परित्राति कौशिक।  
@@ -1206,6 +1424,11 @@ Abstaining from all food and living only upon water for three nights, and sleepi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सहस्राक्ष! अवनिगॆ अश्वमेधक्रतुविन समनाद शाश्वत फलवु लभिसुत्तदॆ. मत्तु मृत्युकालदल्लि यावुदन्नु बयसुवनो अदन्ने पडॆदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1238,6 +1461,11 @@ Abstaining from all food and living only upon water for three nights, and sleepi
 The merit such a man acquires is equal to the eternal merit of a Horse-sacrifice. Such a person attains to whatever end he desires at the hour of death. Many a region of felicity,--in fact, whatever happiness he covets in his heart,--becomes attainable to him in consequence of such an act of his. Verily, such man, permitted by kine, lives honoured in every region of felicity. That man, who follows kine every day in the woods himself subsisting the while on grass and cowdung and leaves of trees, his heart freed from desire of fruit, his senses restrained from every improper object and his mind purified of all dross,--that man,--O thou of a hundred sacrifices, lives in joy and freed from the dominion of desire in my region or in any other region of happiness that he wishes, in the company of the deities!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गो-ब्राह्मणर रक्षणा कर्मदिंद मानवनु बहुविधद दिव्य लोकगळन्नू मत्तु हृदयदल्लिरुव सर्व कामनॆगळन्नू पडॆदुकॊळ्ळुत्तानॆ. गोवुगळ अनुग्रहक्कॆ पात्रनादवनु सर्वत्र पूज्यनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकान् बहुविधान् दिव्यान्‌ यच्चास्य हृदि वर्तते।  
@@ -1261,6 +1489,11 @@ The merit such a man acquires is equal to the eternal merit of a Horse-sacrifice
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शतक्रतो! इदे विधियिंद गोवुगळन्नु अनुसरिसि अरण्यक्कॆ होगि, निःस्पृहनू, नियतनू, शुचियू आगिद्दुकॊंडु हुल्लु-गोमय-तरगॆलॆगळन्नु तिन्नुत्ता अकामदिंद वासिसुववनु मुददिंद नन्न लोकदल्लि सुररॊंदिगॆ  आनंदिसुत्तानॆ मत्तु तानु बयसिद लोकगळिगॆ होगुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोभिश्च समनुज्ञातः सर्वत्र च महीयते।  
@@ -1273,6 +1506,11 @@ The merit such a man acquires is equal to the eternal merit of a Horse-sacrifice
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इतना ही नहीं, वह गौओंसे अनुगृहीत होकर सर्वत्र पूजित होता है। शतक्रतो! जो मनुष्य उपर्युक्त विधिसे वनमें रहकर गौओंका अनुसरण करता है तथा निःस्पृह, संयमी और पवित्र होकर घास-पत्ते एवं गोबर खाता हुआ जीवन व्यतीत करता है, वह मनमें कोई कामना न होनेपर मेरे लोकमें देवताओंके साथ आनन्दपूर्वक निवास करता है। अथवा उसकी जहाँ इच्छा होती है, उन्हीं लोकोंमें चला जाता है॥४९—५१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि पितामहेंद्रसंवाद ऎन्नुव ऎप्पत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

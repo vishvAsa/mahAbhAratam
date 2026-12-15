@@ -14,6 +14,11 @@ title_full = "171 गौतमका राक्षसराजके यहा
 
 गौतमका राक्षसराजके यहाँसे सुवर्णराशि लेकर लौटना और अपने मित्र बकके वधका घृणित विचार मनमें लाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गौतमनु राक्षसराजनल्लिंद सुवर्णराशियन्नु तॆगॆदुकॊंडु हिंदिरुगिदुदु मत्तु तन्न मित्र बकनन्नु कॊंदु तिन्नुवुदर कुरितु आलोचिसिदुदु (1-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "171 गौतमका राक्षसराजके यहा
 "Bhishma said, 'Led into a spacious apartment, Gautama was introduced to the king of the Rakshasas. Worshipped by the latter (with the usual offerings), he took his seat on an excellent seat. The king asked him about the race of his birth and his practices, his study of the Vedas and his observance of the Brahmacharya vow. The Brahmana, however, without answering the other queries, only stated his name and race. The king having ascertained only the name and the race of his guest, and seeing that he was destitute of Brahmanic splendour and Vedic studies, next enquired about the country of his residence.'
 
 "The Rakshasa said, 'Where is thy residence, O blessed one, and to what race does thy wife belong?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजनिगॆ विषयवु तिळिदनंतर गौतमनु आ उत्तम गृहवन्नु प्रवेशिसि राक्षसेंद्रनिंद पूजितनागि उत्तम आसनदल्लि कुळितुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -61,6 +71,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विरूपाक्षनु गौतमनिगॆ अवन गोत्र, शाखॆ, मत्तु ब्रह्मचर्यपालन पूर्वक माडिद्द स्वाध्यायद कुरितु केळिदनु. आदरॆ द्विजनु तन्न गोत्रवल्लदे बेरॆ याव विषयवन्नू हेळलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृष्टश्च गोत्रचरणं स्वाध्यायं ब्रह्मचारिकम्।  
@@ -86,6 +101,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 Tell us truly, do not fear. Trust us without anxiety.'
 
 "Gautama said, 'I belong by birth to the Middle country. I live in a village of hunters. I have married a Sudra spouse who had been a widow. All this that I tell you is the truth.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बह्मवर्चसहीन, स्वाध्यायविरत, गोत्रमात्रवन्ने अरितिद्द आ ब्राह्मणनिगॆ राजनु अवन वासस्थानद कुरितु केळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -118,6 +138,13 @@ Tell us truly, do not fear. Trust us without anxiety.'
 "Bhishma continued, 'The king then began to reflect as to what he should do. Indeed, the king began to think how he might succeed in acquiring merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कल्याण! निन्न निवासस्थानवु ऎल्लिदॆ? निन्न पत्नियु याव गोत्रदवळु? सरियागि हेळु. भयपडबेड. विश्रमिसि यथासुखवागि हेळु.” [^bmr_12_165_165_1]
+
+[^bmr_12_165_165_1]: विश्वसस्व (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्व ते निवासः कल्याण किंगोत्रा ब्राह्मणी च ते।  
@@ -146,6 +173,11 @@ _राक्षसराज बोले—_ भद्र! तुम्हा�
 <details><summary>Ganguli</summary>
 
 He said unto himself. 'This man is by birth a, Brahmana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गौतमनु हेळिदनु: “नानु मध्यदेशदल्लि हुट्टिदवनु. वासिसुवुदु शबरालयदल्लि. मत्तॆ नन्न भार्यॆयु शूद्रळु. निनगॆ सत्यवन्ने हेळुत्तिद्देनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -178,6 +210,11 @@ _गौतमने कहा—_ राक्षसराज! मेरा ज�
 He is, again a friend of the high-souled Rajadharman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आग ईग हेगॆ कार्यनिर्वहिसबेकु ऎंदु राजनु विमर्शिसिदनु. ननगॆ पुण्यवु हेगॆ प्राप्तवागबल्लदु ऎंदु बुद्धिपूर्वकवागि योचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राजा विममृशे कथं कार्यमिदं भवेत्।  
@@ -203,6 +240,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>Ganguli</summary>
 
 He has been sent to me by that son of Kasyapa. I must do what is agreeable to my friend. He is very intimate with me. Indeed, he is my brother, and a dear relative. He is truly a friend of my heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“जन्मदिंद इवनु विप्रनु मत्तु आ महात्मा राजधर्मन सखनु. आ कश्यपकुमारने इवनन्नु नन्नल्लिगॆ कळुहिसिद्दानॆ. अदुदरिंद अवन प्रियकार्यवन्नु अवश्य माडुत्तेनॆ. अवनु सदा नन्न मेलॆ भरवसॆयन्निट्टिद्दानॆ मत्तु अवनु नन्न भ्राता, बांधव मत्तु हार्दिक मित्रनू हौदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -234,6 +276,13 @@ He has been sent to me by that son of Kasyapa. I must do what is agreeable to my
 On this day of the month of Kartika, a thousand Brahmanas of the foremost order are to be entertained in my house. This Gautama also shall be entertained with them and I shall give wealth unto him too. This is a sacred day. Gautama has come hither as a guest. The wealth that is to be given away (unto the Brahmanas) is ready. What is there then to think of?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु कार्तीक पूर्णिमॆ. इंदु सहस्रारु दिजोत्तमरु नन्नल्लि भोजन माडुत्तारॆ. अवरॊंदिगॆ इवनू कूड इल्लि भोजन माडुत्तानॆ. अवरंतॆ इवनिगू कूड धनवन्नु नीडिदरायितु.” [^bmr_12_165_165_2]
+
+[^bmr_12_165_165_2]: इदर नंतर ई ऒंदु अधिक श्लोकविदॆ: स चाद्य दिवसः पुण्यो ह्यतिथिश्चायमागतः। संकल्पितंचैव धनं किं विचार्यमतः परं।। (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्तिक्यामद्य भोक्तारः सहस्रं मे द्विजोत्तमाः।  
@@ -261,6 +310,11 @@ On this day of the month of Kartika, a thousand Brahmanas of the foremost order 
 Just about this time a thousand Brahmanas, possessed of great learning, with persons purified by baths and adorned (with sandalpaste and flowers) and attired in long robes of linen, came to the palace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अल्लिगॆ सहस्रारु विद्वांस विप्ररु स्नानमाडि रेष्मॆ वस्त्रगळन्नुट्टु अलंकारमाडिकॊंडु अल्लिगॆ आगमिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सहस्रं विप्राणां विदुषां समलंकृतम्।  
@@ -284,6 +338,11 @@ Just about this time a thousand Brahmanas, possessed of great learning, with per
 <details><summary>Ganguli</summary>
 
 The Rakshasa king Virupaksha, O monarch, received the guests, as they came, duly and according to the rites laid down in the scriptures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! आगमिसिद आ द्विजश्रेष्ठरन्नु विरूपाक्षनु यथार्हवागि विधिपूर्वकवागि स्वागतिसि सत्करिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -319,6 +378,13 @@ At the command of the king, skins were spread out for them. The royal servants t
 The Rakshasa chief once more worshipped his guests, as provided by the ordinance, with sesame seeds, green blades of grass, and water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! राक्षसेंद्रन आज्ञॆयंतॆ सेवकरु अल्लि नॆलद मेलॆ कुशद श्रेष्ठ आसनगळन्नु हासिदरु. [^bmr_12_165_165_3]
+
+[^bmr_12_165_165_3]: वरकुशाः स्तीर्णाः (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृस्यस्तेषां तु संन्यस्ता राक्षसेन्द्रस्य शासनात्।  
@@ -338,6 +404,13 @@ The Rakshasa chief once more worshipped his guests, as provided by the ordinance
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! कुळितुकॊंड द्विजसत्तमरन्नु पूजिसिद राजनु आग नक्षत्रपति चंद्रनंतॆ कंगॊळिसुत्तिद्दनु. [^bmr_12_165_165_4]
+
+[^bmr_12_165_165_4]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: तिलदर्भोदकएनाथ अर्चिता विधिवद्द्विजाः। विश्वेधेवाः सपितरः साग्नयश्चोपकल्पिताः। विलिप्ताः पुश्पवंतश्च सुप्रचाराः सुपूजिताः।। (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -402,6 +475,11 @@ Some amongst them were selected for representing the Viswedevas, the Pitris, and
 Then bright and polished plates of gold, adorned with engravings, and filled with excellent food prepared with ghee and honey, were given unto those Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवनु वज्रगळन्नु हुदुगिसिद्द बंगारद स्वच्छ सुंदर तट्टॆगळल्लि तुप्पदिंद तयारिसिद्द सिहिभक्ष्यवन्नु इट्टु ब्राह्मणरिगॆ नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो जाम्बूनदीः पात्रीर्वज्राङ्का विमलाः शुभाः।  
@@ -428,6 +506,11 @@ Then bright and polished plates of gold, adorned with engravings, and filled wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनल्लि नित्यवू आषाढ मत्तु माघमासगळ पूर्णिमॆगळंदु अनेक द्विजरु सत्कारपूर्वक तम्म इच्छानुसारवागि उत्तम भोजनवन्नु माडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य नित्यं सदाऽऽषाढ्यां माघ्यां च बहवो द्विजाः।  
@@ -453,6 +536,11 @@ Then bright and polished plates of gold, adorned with engravings, and filled wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशेषवागि कार्तीक पूर्णिमॆयंदु शरदृतुवु समाप्तवागुवाग अवनु ब्राह्मणरिगॆ रत्नगळ दान नीडुत्तिद्दनु ऎंदु केळिद्देवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -492,6 +580,11 @@ Every year (on the days of full moon) of the months of Ashadha and Magha, a larg
 Indeed, O Bharata, throwing a heap of wealth of many kinds for giving it away as Dakshina (unto his regenerate guests), the mighty Virupaksha, addressing those foremast of Brahmanas, said unto them, 'Take from these jewels and gems as much as ye wish and can hope to bear away.' And he also used to say unto them, O Bharata, these words: 'Taking those plates of gold and vessels which you have used for your dinner, go ye away, O foremost of Brahmanas.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! भोजनानंतर ब्राह्मणर समक्षमदल्लि अनेक चिन्न, बॆळ्ळि, मणि, मुत्तु, बहुमूल्य वज्र, वैडूर्य, रंकुमृगद चर्म मत्तु रत्नगळ राशिगळन्नु माडि महाबलि विरूपाक्षनु आ श्रेष्ठ ब्राह्मणरिगॆ हेळिदनु: “द्विजवररे! नीवु निम्म इच्छॆ मत्तु उत्साहगळिगॆ तक्कंतॆ ई रत्नगळन्नु तॆगॆदुकॊंडु होगि मत्तु याव हरिवाणगळल्लि नीवु भोजनवन्नु माडिद्दीरो अवुगळन्नू निम्म मनॆगळिगॆ कॊंडॊय्यिरि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुवर्णं रजतं चैव मणीनथ च मौक्तिकान् ॥ १९ ॥  
@@ -529,6 +622,11 @@ Indeed, O Bharata, throwing a heap of wealth of many kinds for giving it away as
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म राक्षसेंद्रनु हीगॆ हेळलु ब्राह्मर्षभरु यथेष्ट रत्नगळन्नु तॆगॆदुकॊंडु होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तवचने तस्मिन् राक्षसेन्द्रे महात्मनि।  
@@ -548,6 +646,11 @@ Indeed, O Bharata, throwing a heap of wealth of many kinds for giving it away as
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ महार्ह सुंदर रत्नगळिंद पूजितराद उज्वल वस्त्रधारी ब्राह्मणरॆल्लरू प्रीतमनस्करादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -580,6 +683,11 @@ Indeed, O Bharata, throwing a heap of wealth of many kinds for giving it away as
 <details><summary>Ganguli</summary>
 
 When these words were uttered by the high-souled Rakshasa king (on the occasion of that particular feast), those bulls among Brahmanas took as much wealth as each desired. Worshipped with those costly jewels and gems, those best of Brahmanas, attired in excellent robes, became filled with delight. Once more, the Rakshasa king, having restrained the Rakshasas that had come to his palace from diverse lands, addressed those Brahmanas and said, 'This one day, ye regenerate ones, ye need have no fear from the Rakshasas here. Sport ye as ye wish, and then go away with speed.' The Brahmanas then, leaving that spot, went away in all directions with great speed. Gautama also, having taken up a heavy quantity of gold without any loss of time, went away.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अनंतर राक्षसराज विरूपाक्षनु नाना देशगळिंद बंदिद्द राक्षसरिगॆ हिंसॆयन्नु निषेधिसि ब्राह्मणरिगॆ हेळिदनु: “विप्रगणवे! इंदु ऒंदु दिन निमगॆ राक्षसरिंद याव रीतिय भयवू इरुवुदिल्ल. आदुदरिंद आनंदिसि मत्तु शीघ्रवे निम्म अभीष्ट स्थळगळिगॆ हॊरटुहोगिरि. विलंबमाडबेडि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -616,6 +724,11 @@ When these words were uttered by the high-souled Rakshasa king (on the occasion 
 Carrying the burthen with difficulty, he reached that same banian (under which he had met the crane). He sat himself down, fatigued, toil worn, and hungry.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि ऎल्ल ब्राह्मण समुदायवू ऎल्ल दिक्कुगळल्लि ओडि होयितु. गौतमनू कूड सुवर्णद भारवन्नु हॊत्तु अत्यंत कष्टदिंद ऎद्दू बिद्दू बेग बेगनॆ नडॆयुत्ता न्यग्रोध वृक्षवन्नु तलुपिदनु. आयासगॊंडु अल्लिये कुळितुकॊंडनु. अवनु हसिदिद्दनु मत्तु आयासगॊंडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रदुद्रुवुः सर्वे विप्रसंघाः समन्ततः।  
@@ -645,6 +758,11 @@ While Gautama was resting there, that best of birds viz., Rajadharman, O king, c
 Devoted to friends, he gladdened Gautama by bidding him welcome. By flapping his wings he began to fan his guest and dispel his fatigue. Possessed of great intelligence, he worshipped Gautama, and made arrangements for his food. Having eaten and refreshed himself, Gautama began to think, 'Heavy is this load that I have taken of bright gold, moved by covetousness and folly. I have a long way to travel.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग अल्लिगॆ खगोत्तम मित्रवत्सल राजधर्मनु आगमिसि गौतमनन्नु स्वागतिसि अभिनंदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तमध्यगाद् राजन् राजधर्मा खगोत्तमः।  
@@ -671,6 +789,11 @@ Devoted to friends, he gladdened Gautama by bidding him welcome. By flapping his
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ धीमान् पक्षियु तन्न रॆक्कॆगळ तुदिगळन्नु चलिसि अवनिगॆ गाळि बीसि अवन ऎल्ल आयासवन्नू दूरमाडिदनु. अनंतर अवनन्नु पूजिसि अवनिगॆ भोजनद व्यवस्थॆयन्नू माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पक्षाग्रविक्षेपैः क्लमं व्यपनयत् खगः।  
@@ -696,6 +819,11 @@ Devoted to friends, he gladdened Gautama by bidding him welcome. By flapping his
 <details><summary>Ganguli</summary>
 
 I have no food by which to support life on my way. What should I do for supporting life?' Even these were his thoughts then. It so happened that even upon much thinking he failed to see any food which he could eat on the way.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऊटमाडि विश्रांतिपडॆद गौतमनु ई रीति योचिसतॊडगिदनु: “मोह-लोभगळिंद नानु ई महा भारवाद सुंदर चिन्नद गंटन्नु ऎत्तिकॊंडु बंदॆ! इन्नू ननगॆ बहळ दूर होगबेकागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -728,6 +856,13 @@ I have no food by which to support life on my way. What should I do for supporti
 Ungrateful as he was, O tiger among men, even this was the thought that he then conceived, 'This prince of cranes, so large and containing a heap of flesh, stayeth by my side. Staying and bagging him, I shall leave this spot and go along with great speed.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्गदल्लि नन्न प्राणगळन्नु उळिसुवंतॆ तिन्नलु एनू ऎल्ल. एनन्नु माडि नानु नन्न प्राणगळन्नु उळिसिकॊळ्ळबल्लॆनु?” हीगॆ अवनु चिंतामग्ननादनु.
+
+पुरुषव्याघ्र! मार्गदल्लि अवनिगॆ तिन्नलु एनू इल्लवॆन्नुवुदन्नु कंड आ कृतघ्ननु मनस्सिनल्लिये ई रीति योचिसिदनु: “ई मांसराशि बकपतियु नन्न हत्तिरवे  इद्दानल्ला! इवनन्ने कॊंदु तॆगॆदुकॊंडु इल्लिंद बेगने हॊरडुत्तेनॆ!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं कृत्वा धारयेयं वै प्राणानित्यभ्यचिन्तयत्।  
@@ -740,6 +875,11 @@ Ungrateful as he was, O tiger among men, even this was the thought that he then 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘अब मैं कौन-सा उपाय करके अपने प्राणोंको धारण कर सकूँगा?’ इस प्रकारकी चिन्तामें वह मग्न हो गया। पुरुषसिंह! तदनन्तर मार्गमें भोजनके लिये कुछ भी न देखकर उस कृतघ्नने मन-ही-मन इस प्रकार विचार किया—‘यह बगुलोंका राजा राजधर्मा मेरे पास ही तो है। यह मांसका एक बहुत बड़ा ढेर है। इसीको मारकर ले लूँ और शीघ्रतापूर्वक यहाँसे चल दूँ’॥३३—३५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि आपद्धर्मपर्वदल्लि कृतघ्नोपाख्यान ऎन्नुव नूराअरवत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

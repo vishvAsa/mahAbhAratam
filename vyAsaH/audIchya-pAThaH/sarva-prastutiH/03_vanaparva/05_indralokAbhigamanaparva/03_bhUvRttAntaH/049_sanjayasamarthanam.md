@@ -34,6 +34,11 @@ title_full = "049 संजयके द्वारा धृतराष्ट
 "Sanjaya said, 'That which hath been uttered by thee, O king, with respect to Duryodhana is all true. Nothing that thou hast said, O lord of the earth, is untrue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! महीपते! दुर्योधनन कुरितु नीनु हेळिदुदॆल्लवू इरुव हागॆये इदॆ. अदरल्लि एनू सुळ्ळिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदेतत् कथितं राजंस्त्वया दुर्योधनं प्रति।  
@@ -66,6 +71,11 @@ _संजय बोला—_ राजन्! आपने दुर्यो�
 The Pandavas of immeasurable energy have been filled with rage at the sight of Krishna their wedded wife of pure fame--brought in the midst of the assembly. Hearing also those cruel words of Dussasana and Karna, they have been so incensed, O king, that they will not, I ween, forgive (the Kurus) on my account.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमितौजस पांडवरु तम्म धर्मपत्नि यशस्विनी कृष्णॆयन्नु सभॆगॆ ऎळॆतंदुदन्नु नोडि, दुःशासनन मत्तु कर्णन आ दारुण परिणामवन्नु तरुव मातुगळन्नु केळि चॆन्नागि निद्दॆमाडुत्तारॆ ऎंदु ननगनिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्युना हि समाविष्टाः पाण्डवास्ते महौजसः।  
@@ -93,6 +103,11 @@ The Pandavas of immeasurable energy have been filled with rage at the sight of K
 I have heard, O king, how Arjuna hath gratified in battle by means of his bow the god of gods--Sthanu of eleven forms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! हेगॆ एकादशतनु स्थाणुवु होराटदल्लि पार्थन बिल्लुगारिकॆयन्नु मॆच्चिकॊंड ऎन्नुवुदन्नु नानु केळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतं हि मे महाराज यथा पार्थेन संयुगे।  
@@ -118,6 +133,11 @@ I have heard, O king, how Arjuna hath gratified in battle by means of his bow th
 The illustrious lord of all the gods--Kapardin himself--desirous of testing Phalguna, fought with him, having assumed the guise of a Kirata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु परीक्षिसलु सर्वदेवेश, कपर्दि भगवाननु किरातन वेषवन्नु धरिसि फल्गुननॊंदिगॆ स्वयं युद्ध माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कैरातं वेषमास्थाय योधयामास फाल्गुनम्।  
@@ -141,6 +161,11 @@ The illustrious lord of all the gods--Kapardin himself--desirous of testing Phal
 <details><summary>Ganguli</summary>
 
 And there it was that the Lokapala, in order to give away their weapons unto that bull of the Kuru race, showed themselves unto him of undeteriorating prowess.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदे समयदल्लि लोकपालकरू कूड अस्त्रक्कागि अत्यंत कष्टकर तपस्सन्नु माडुत्तिद्द कौरवर्षभ अर्जुननिगॆ काणिसिकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -172,6 +197,11 @@ And there it was that the Lokapala, in order to give away their weapons unto tha
 <details><summary>Ganguli</summary>
 
 What other man on earth, except Phalguna, would strive to have a sight of these gods in their own forms?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई भूमियल्लि अन्य याव नरनिगू पडॆयलु साध्यवागद आ ईश्वरर साक्षात् दर्शनवन्नु फल्गुननु पडॆदनु. राजन्! महेश्वरने सोलिसलिक्कागदवनन्नु युद्धदल्लि सोलिसुव वीर पुरुषरु यारिद्दारॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -231,6 +261,11 @@ And, O king, who is there that will weaken in battle Arjuna, who could not be we
 Thy sons, having dragged Draupadi, and thereby incensed the sons of Pandu, have brought this frightful and horrifying calamity upon themselves.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु द्रौपदिय मानभंगमाडि पांडवर कोपक्कॊळगागि मैनविरेळिसुव घोर युद्धवन्नु तंदुकॊंडिद्दारॆ. अल्लि द्रौपदिगॆ तन्न तॊडॆयन्नु तोरिसिद दुर्योधननिगॆ भीमनु कंपिसुत्तिव तुटिगळिंद महा मातन्नु हेळिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसादितमिदं घोरं तुमुलं लोमहर्षणम्।  
@@ -276,6 +311,11 @@ Beholding Duryodhana showing both his thighs unto Draupadi, Bhima said with quiv
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“पापि! मोसदिंद जूजाडुववने! हदिमूरु वर्षगळ नंतर वज्रदंतिरुव नन्न गदॆयिंद निन्न तॊडॆयन्नु मुरियुत्तेनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊरू भेत्स्यामि ते पाप गदया भीमवेगया।  
@@ -312,6 +352,11 @@ Beholding Duryodhana showing both his thighs unto Draupadi, Bhima said with quiv
 All the sons of Pandu are the foremost of smiters; all of them are of immeasurable energy; all of them are well-versed in every kind of weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू श्रेष्ठ होराटगाररु. ऎल्लरू अमित तेजस्सुळ्ळवरु. ऎल्लरू देवतॆगळिंदलू गॆल्ललिक्कागद सर्व अस्त्र विद्वांसरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे प्रहरतां श्रेष्ठाः सर्वे चामिततेजसः।  
@@ -331,6 +376,11 @@ All the sons of Pandu are the foremost of smiters; all of them are of immeasurab
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वीररू रोष समन्वितरू आद सिट्टिगॆद्द पार्थरु निन्न पुत्ररन्नु युद्धदल्लि कॊनॆगाणिसुत्तारॆ ऎंदु ननगन्निसुत्तदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -373,6 +423,11 @@ All the sons of Pandu are the foremost of smiters; all of them are of immeasurab
 For these, they are incapable of being vanquished even by the gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “सूत! कर्णनु ऎंथह पौरुषद मातुगळन्नाडिद्द! कृष्णॆयन्नु सभॆगॆ ऎळॆदु तंदुदे ई वैरक्कॆ कारणवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं कृतं सूत कर्णेन वदता परुषं वचः।  
@@ -405,6 +460,11 @@ _धृतराष्ट्रने कहा—_ सूत! कर्णन�
 Incensed at the insult offered to their wedded wife, Pritha's sons, urged by wrath, will, I ween, slay all thy sons in battle.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर भ्रात गुरु ज्येष्ठनु विनयदिंद नडॆदुकॊळ्ळुवुदिल्लवादरॆ नन्न मूढ मक्कळु हागॆये इरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपीदानीं मम सुतास्तिष्ठेरन् मन्दचेतसः।  
@@ -429,6 +489,11 @@ Incensed at the insult offered to their wedded wife, Pritha's sons, urged by wra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूत! ननगॆ काणिसुवुदिल्ल ऎंदु नोडि ई निर्विचेष्ट अचेतनन मातुगळन्नु आ दुरादृष्टनु केळुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +521,11 @@ Incensed at the insult offered to their wedded wife, Pritha's sons, urged by wra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन सचिवराद कर्ण, सौबल मॊदलादवरु आ बुद्धियिल्लदवन दोषगळन्नु हॆच्चिसि तावू मूढरंतिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये चास्य सचिवा मन्दाः कर्णसौबलकादयः।  
@@ -479,6 +549,11 @@ Incensed at the insult offered to their wedded wife, Pritha's sons, urged by wra
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, 'O charioteer, what mischief hath been done by Karna uttering those cruel words, to the sons of Pandu! Was not the enmity sufficient that was provoked by bringing Krishna into the assembly? How can my wicked sons live, whose eldest brother and preceptor walketh not in the path of righteousness?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमित तेजस्वि पार्थनु मोजिगॆंदु बाणवन्नु बिट्टरू नन्न मक्कळन्नु अदु सुट्टुभस्ममाडुत्तदॆ. इन्नु सिट्टिनिंद होराडिदरॆ हेगॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -506,6 +581,11 @@ Incensed at the insult offered to their wedded wife, Pritha's sons, urged by wra
 Seeing me void of eye-sight, and incapable of exerting myself actively, my wretched son, O charioteer, believeth me to be a fool, and listeneth not to my words. Those wretches also that are his counsellors, viz., Karna and Suvala, and others, always pander to his vices, as he is incapable of understanding things rightly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थन बाहुबलदिंद बिडल्पट्ट, महाचापदिंद बिडल्पट्ट, दिव्य अस्त्र मंत्रगळिंद हुट्टिद बाणगळु सुररन्नु कूड सदॆबडियुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थबाहुबलोत्सृष्टा महाचापविनिःसृताः ।  
@@ -525,6 +605,11 @@ Seeing me void of eye-sight, and incapable of exerting myself actively, my wretc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनार्दन, हरि त्रैलोक्यनाथनन्ने नंबिकॆय स्नेहितनन्नागि पडॆद अवनु एनन्नु ताने गॆल्ललिल्ल?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -549,6 +634,11 @@ Seeing me void of eye-sight, and incapable of exerting myself actively, my wretc
 <details><summary>Ganguli</summary>
 
 The shafts that Arjuna of immeasurable prowess may lightly shoot, are capable of consuming all my sons, leave alone those shafts that he will shoot, impelled by anger. The arrows urged by the might of Arjuna's arms and shot from his large bow, and inspired with mantras capable of converting them into celestial weapons can chastise the celestials themselves. He who hath for his counsellor and protector and friend that smiter of sinful men--the lord of the three worlds--Hari himself--encountereth nothing that he cannot conquer. This, O Sanjaya, is most marvellous in Arjuna that, as we have heard, he hath been clasped by Mahadeva in his arms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! अर्जुननु महादेवनॊंदिगॆ बाहुगळॊंदिगॆ ऎदुराद ऎंदु केळिद्दुदु महा विचित्रवादुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -576,6 +666,11 @@ The shafts that Arjuna of immeasurable prowess may lightly shoot, are capable of
 That also which Phalguna, assisted by Damodara did of old towards helping Agni in the conflagration of Khandava, hath been witnessed by all the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ खांडवदल्लि अग्निय सहायक्कॆंदु फल्गुन दामोदररु एनु साधिसिदरु अदु ऎल्ल लोकक्कू तिळिदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्यक्षं सर्वलोकस्य खाण्डवे यत् कृतं पुरा।  
@@ -601,6 +696,11 @@ That also which Phalguna, assisted by Damodara did of old towards helping Agni i
 When, therefore, Bhima and Partha and Vasudeva of the Satwata race become enraged, surely my sons along with their friends and the Suvalas are all unequal to fight with them.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ, भीम मत्तु सात्वत वासुदेवरु कृद्धरादरॆ अमात्यरॊंदिगॆ, बांधवरॊंदिगॆ नन्न मक्कळु सर्वथा इरुवुदिल्ल.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वथा न हि मे पुत्राः सहामात्याः ससौबलाः।  
@@ -610,6 +710,11 @@ When, therefore, Bhima and Partha and Vasudeva of the Satwata race become enrage
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जब कुन्तीपुत्र अर्जुन, भीमसेन और यदुकुलतिलक वासुदेव श्रीकृष्ण क्रोधमें भरे हुए हैं, तब मुझे यह विश्वास कर लेना चाहिये कि शकुनि तथा अन्य मन्त्रियोंसहित मेरे सभी पुत्र सर्वथा जीवित नहीं रह सकते॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि धृतराष्ट्रखेदवॆंब नल्वत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -34,6 +34,11 @@ title_full = "095 विजयाभिलाषी राजाके धर्
 "Yudhishthira said, 'If a Kshatriya desires to subjugate another Kshatriya in battle, how should the former act in the matter of that victory? Questioned by me, do thou answer it.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “ओर्व क्षत्रियनु इन्नॊब्ब क्षत्रियनॊडनॆ युद्धददल्लि विजयगळिसलु बयसिदरॆ विजयक्कॆ अवनु नडॆदुकॊळ्ळबेकाद धर्मवु यावुदु? केळुत्तिरुव ननगॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ यो विजिगीषेत क्षत्रियः क्षत्रियं युधि।  
@@ -78,6 +83,11 @@ _युधिष्ठिरने पूछा—_ पितामह! यद�
 "Bhishma said, 'The king, with or without an army at his back, entering the dominions of the king he would subjugate, should say unto all the people, 'I am your king. I shall always protect you. Give me the just tribute or encounter me in battle.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “विजयवन्नु बयसिद राजनु सहायकरॊंदिगॆ अथवा सहायकरिल्लदे आ राष्ट्रक्कॆ होगि “नानु निम्म राज. निम्मन्नु सदा रक्षिसुत्तेनॆ. धर्मानुसारवागि ननगॆ तॆरिगॆयन्नु कॊडि अथवा नन्नॊडनॆ युद्धमाडि” ऎंदु हेळबेकु. आगमिसिद राजनन्नु अवरु स्वीकरिसिदरॆ ऎल्लवू उळ्ळॆयदे आगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ससहायोऽसहायो वा राष्ट्रमागम्य भूमिपः।  
@@ -110,6 +120,11 @@ _भीष्मजीने कहा—_ राजन्! पहले रा�
 If the people accept him for their king, there need not be any fighting.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ अवरु क्षत्रियरागिरदे विरोधिसिदरॆ सर्वोपायगळिंद नराधिपनु आ विकर्मस्थरन्नु नियंत्रिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते चेदक्षत्रियाः सन्तो विरुध्येरन् कथंचन।  
@@ -135,6 +150,11 @@ If the people accept him for their king, there need not be any fighting.
 If, without being Kshatriyas by birth, they show signs of hostility, they should then, observant as they are of practices not laid down for them, be sought to be restrained by every means. People of the other orders do take up arms (for resisting the invader) if they behold the Kshatriya unarmed for fight, incapable of protecting himself, and making too much of the enemy.' [^g12_12_95_2_n1]
 
 [^g12_12_95_2_n1]: The sense is that although it is laid down that kings should fight with those only that are of the kingly order, yet when the Kshatriyas do not arm themselves for resisting an invader, or other orders may fight for putting down those that so arm themselves against the kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियनु अशक्तनॆंदू तम्मन्नु रक्षिसलु असमर्थनॆंदू तिळिदु इतररु शस्त्रवन्नु हिडियुत्तारॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -180,6 +200,11 @@ If, without being Kshatriyas by birth, they show signs of hostility, they should
 "Bhishma said, 'A Kshatriya must not put on armour for fighting a Kshatriya unclad in mail.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! क्षत्रिय राजनु इन्नॊब्ब क्षत्रियनॊडनॆ युद्धमाडबेकागि बंदाग अवनु युद्धवन्नु हेगॆ माडबेकु? इदर कुरितु ननगॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथः यः क्षत्रियो राजा क्षत्रियं प्रत्युपाव्रजेत्।  
@@ -217,6 +242,11 @@ _युधिष्ठिरने पूछा—_ पितामह! यद�
 One should fight one, and abandon the opponent when the latter becomes disabled. If the enemy comes clad in mail, his opponent also should put on mail.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “कवचवन्नु धरिसि युद्धसन्नद्धनागिरदे इद्द क्षत्रियनॊडनॆ रणदल्लि युद्धमाडबारदु. प्रयोगिसुत्तेनॆ ऎंदु परस्पररल्लि हेळिकॊंडे आयुधगळन्नु प्रयोगिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैवासन्नद्धकवचो योद्धव्यः क्षत्रियो रणे।  
@@ -240,6 +270,11 @@ _भीष्मजीने कहा—_ राजन्! जो कवच ब
 <details><summary>Ganguli</summary>
 
 If the enemy advances backed by an army, one should, backed by an army, challenge him to battle. If the enemy fights aided by deceit, he should be met with the aid of deceit. If, on the other hand, he fights fairly, he should be resisted with fair means.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनेनादरो सन्नद्धनागि बंदरॆ तानु सन्नद्धनागबेकु. अवनेनादरो सेनॆयॊडनॆ युद्धक्कॆ बंदरॆ तानू सेनासमेत युद्धमाडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -267,6 +302,11 @@ If the enemy advances backed by an army, one should, backed by an army, challeng
 One should not on horseback proceed against a car-warrior.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनेनादरो मोसदिंद युद्धमाडतॊडगिदरॆ तानू मोसदिंदले युद्धमाडबेकु. अवनु धर्मद युद्धवन्नु माडुत्तिद्दरॆ तानू धर्मयुद्धवन्ने माडि अवनन्नु ऎदुरिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चेन्निकृत्या युद्ध्येत निकृत्या प्रतियोधयेत्।  
@@ -286,6 +326,11 @@ One should not on horseback proceed against a car-warrior.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुदुरॆय मेलॆ कुळितु रथदल्लिरुवनन्नु आक्रमणिसबारदु. रथदल्लिरुववनन्नु रथदल्लिरुववने ऎदुरिसि युद्धमाडबेकु. शत्रुवु संकटदल्लिरुवाग, भयपट्टिरुवाग मत्तु पराजितनागिरुवाग अवन मेलॆ आयुधवन्नु प्रहरिसबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +355,11 @@ One should not on horseback proceed against a car-warrior.
 <details><summary>Ganguli</summary>
 
 A car-warrior should proceed against a car-warrior.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विषलिप्तवाद बाणगळन्नु मत्तु कर्णिगळन्नु उपयोगिसबारदु. इवु असत्पुरुषर आयुधगळु. जयक्कागिये युद्धमाडबेकु. तन्नन्नु कॊल्ललु बंदवनॊडनॆ क्रोधदिंद युद्धमाडबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -342,6 +392,11 @@ A car-warrior should proceed against a car-warrior.
 When an antagonist has fallen into distress, he should not be struck; nor should one that has been frightened, nor one that has been vanquished.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इब्बरु सत्पुरुषरु युद्धमाडुत्तिद्दाग ऒब्बनु संकटक्कॊळगादरॆ इन्नॊब्बनु अवनन्नु संहरिसबारदु. बलहीननन्नू मक्कळिल्लदवनन्नू यावुदे कारणदिंदलू संहरिसबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साधूनां तु मिथो भेदात्‌ साधुश्चेद् व्यसनी भवेत्।  
@@ -368,6 +423,11 @@ When an antagonist has fallen into distress, he should not be struck; nor should
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शस्त्रवु भग्नवागिरुव, आपत्तिनल्लिरुव, धनुस्सिन शिंजिनियु तुंडागिरुव मत्तु वाहनगळु हतवागिरुववन मेलॆ शस्त्रप्रयोग माडबारदु. गायगॊंडवनिगॆ तन्न राज्यदल्लिये चिकित्सॆयन्नु कॊडिसबेकु अथवा अवनन्नु अवन मनॆगॆ कळुहिसबेकु. गायगळु मासिद नंतर अवनन्नु बिट्टुबिडबेकु. इदे सनातन धर्मवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भग्नशस्त्रो विपन्नश्च कृत्तज्यो हतवाहनः।  
@@ -391,6 +451,11 @@ When an antagonist has fallen into distress, he should not be struck; nor should
 <details><summary>Ganguli</summary>
 
 Neither poisoned nor barbed arrows should be used.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद धर्मदिंदले युद्धमाडबेकॆंदु स्वायंभुव मनुवु हेळिद्दानॆ. सत्पुरुषरल्लि सद्धर्मवू सदा नॆलॆसिरुत्तदॆ. धर्मवन्नु आश्रयिसबेकु. विनाशगॊळिसबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -419,6 +484,13 @@ Neither poisoned nor barbed arrows should be used.
 These are the weapons of the wicked. One should fight righteously, without yielding to wrath or desiring to slay. A weak or wounded man should not be slain, or one that is sonless; or one whose weapon has been broken; or one that has fallen into distress; or one whose bow-string has been cut; or one that has lost his vehicle. A wounded opponent should either be sent to his own home, or, if brought to the victor's quarters, should have his wounds attended to by skilful surgeons. When in consequence of a quarrel between righteous kings, a righteous warrior falls into distress, (his wounds should be attended to and) when cured he should be set at liberty. This is the eternal duty. Manu himself, the son of the Self-born (Brahman), has said that battles should be fought fairly. The righteous should always act righteously towards those that are righteous. They should adhere to righteousness without destroying it. If a Kshatriya, whose duty it is to fight righteously, wins a victory by unrighteous means, he becomes sinful. Of deceitful conduct, such a person is said to slay his own self. Such is the practice of those that are wicked. Even he that is wicked should be subdued by fair means. It is better to lay down life itself in the observance of righteousness than to win victory by sinful means.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अभिवृद्धियन्नु बयसुव याव क्षत्रियनु अधर्मदिंद जयिसुत्तानो आ पापि मोसगारनु तन्नन्नु ताने कॊंदुकॊळ्ळुत्तानॆ. [^bmr_12_096_96_1]
+
+[^bmr_12_096_96_1]: नैव द्विषंतो हीयंते राज्ञो नित्यमनिघ्नतः। (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्सु नित्यः सतां धर्मस्तमास्थाय न नाशयेत्।  
@@ -445,6 +517,11 @@ These are the weapons of the wicked. One should fight righteously, without yield
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मयुद्धवन्नु आरंभिसि अधर्मपूर्वकवागि विजयगळिसुवुदु पापात्मर कर्मवु. श्रेष्ठ पुरुषरु दुष्टरन्नू धर्ममार्गदिंदले जयिसबेकु. पापकर्मदिंद गळिसिद जयक्किंतलू धर्मदिंद होराडि निधनहॊंदुवुदे श्रेयस्करवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -482,6 +559,11 @@ These are the weapons of the wicked. One should fight righteously, without yield
 Like a cow, O king, perpetrated sin does not immediately produce its fruits. That sin overwhelms the perpetrator after consuming his roots and branches. A sinful person, acquiring wealth by sinful means, rejoices greatly. But the sinner, gaining advancement by sinful ways, becomes wedded to sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! बित्तिदाक्षण कूडले भूमियु हेगॆ फलवन्नु कॊडुवुदिल्लवुदिल्लवो हागॆ माडिद अधर्मवु कूडले फलवन्नु कॊडुवुदिल्ल. आदरॆ फलकॊडलु प्रारंभवायितॆंदरॆ बेरुगळन्नू, शाखोपशाखॆगळन्नू दहिसि भस्ममाडिबिडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाधर्मश्चरितो राजन् सद्यः फलति गौरिव ॥ १७ ॥  
@@ -514,6 +596,13 @@ Like a cow, O king, perpetrated sin does not immediately produce its fruits. Tha
 <details><summary>Ganguli</summary>
 
 Thinking that virtue has no efficacy, he jeers at men of righteous behaviour. Disbelieving in virtue, he at last meets with destruction.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पापकर्मगळिंद धनवन्नु पडॆद पापियु संतोषपडुत्तानॆ. कळ्ळतनदिंद वृद्धियन्नु हॊंदुव अवनु पापकर्मगळल्लिये मुळुगि होगुत्तानॆ.
+
+धर्मवॆन्नुवुदे इल्ल ऎंदु तिळिदु शुचियागिरुववर अपहास्यमाडुत्तानॆ. धर्मद मेलॆ श्रद्धाभावविल्लदे विनाशवन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -552,6 +641,11 @@ Thinking that virtue has no efficacy, he jeers at men of righteous behaviour. Di
 <details><summary>Ganguli</summary>
 
 Though enmeshed in the noose of Varuna, he still regards himself immortal. Like unto a large leathern bag puffed up with wind, the sinner dissociates himself entirely from virtue. Soon, however, he disappears like a tree on the riverside washed away with its very roots.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वरुणन पाशगळिंद बद्धनागिद्दरू तानु अमरनॆंदे तिळिदुकॊळ्ळुत्तानॆ. गाळितुंबिद चर्मद चीलवु उब्बिकॊळ्ळुवंतॆ तन्नदे कर्मगळिंद उब्बिकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -594,6 +688,11 @@ Then people, beholding him resemble an earthen pot broken on a stony surface, sp
 [^g12_12_95_4_n2]: The distress referred to here is of being unhorsed or deprived of car or of weapons, etc.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवनु नदीतीरदल्लिरुव वृक्षवु प्रवाहद रभसक्कॆ सिलुकि बुडसहित उरुळि तेलिहोगुवंतॆ पापिष्ठनु समूलवागि नाशहॊंदुत्तानॆ. कल्लिन मेलॆ कुक्किद गडिगॆयंतॆ ऒडॆदु होगुत्तानॆ. आदुदरिंद भूमिपनु विजयवन्नू ऐश्वर्यवन्नू धर्मदिंदले जयिसिकॊळ्ळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैनमभिनिन्दन्ति भिन्नं कुम्भमिवाश्मनि ।  
@@ -603,6 +702,11 @@ Then people, beholding him resemble an earthen pot broken on a stony surface, sp
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पत्थरपर पटके हुए घड़ेके समान उसके टूक-टूक हो जाते हैं और सभी लोग उसकी निन्दा करते हैं; अतः राजाको चाहिये कि वह धर्मपूर्वक ही धन और विजय प्राप्त करनेकी इच्छा करे॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांति पर्वद राजधर्म पर्वदल्लि विजिगीषमाणवृत्त ऎन्नुव तॊंभत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

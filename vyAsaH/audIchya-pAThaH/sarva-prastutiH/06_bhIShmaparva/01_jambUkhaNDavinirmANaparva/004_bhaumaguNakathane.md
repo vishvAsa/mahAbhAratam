@@ -14,6 +14,11 @@ title_full = "004 धृतराष्ट्रके पूछनेपर स
 
 धृतराष्ट्रके पूछनेपर संजयके द्वारा भूमिके महत्त्वका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+“भूमिय ऐश्वर्यवन्नु इच्छिसि ई ऎल्ल राजरुगळू युद्धक्कागि इल्लि सेरिद्दारॆंदरॆ भूमियु महा गुणवतियागिरबेकु; भूमिय गुणगळन्नु हेळु” ऎंदु धृतराष्ट्रनु केळलु संजयनु भूमिय गुणगळन्नु हेळलु प्रारंभिसिदुदु (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "004 धृतराष्ट्रके पूछनेपर स
 <details><summary>Ganguli</summary>
 
 Vaisampayana said,--"Having said these words unto Dhritarashtra, Vyasa took his departure. And Dhritarashtra also, having heard those words, began to reflect in silence. And having reflected for only a short space of time, he began to sigh repeatedly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ धीमत धृतराष्ट्रनिगॆ हेळि व्यासनु होदनु. अदन्नु केळि धृतराष्ट्रनादरो योचनॆयल्लि बिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And, soon, O bull of Bharata's race, the king asked Sanjaya of soul worthy of praise,--saying,--'O Sanjaya, these kings, these lords of earth, so brave and taking delight in battle, are for smiting one another with weapons of diverse kinds, being prepared to lay down their very lives for the sake of earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! ऒंदु क्षण आलोचिसि, मत्तॆ मत्तॆ निट्टिसिरु बिडुत्ता संशितात्म संजयनन्नु केळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मुहूर्तमिव ध्यात्वा विनिःश्वस्य मुहुर्मुहुः।  
@@ -87,6 +102,15 @@ And, soon, O bull of Bharata's race, the king asked Sanjaya of soul worthy of pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“संजय! युद्धदल्लि संतोषपडुव ई शूर महीपालरु अन्योन्यरन्नु शस्त्रगळिंद हॊडॆयुववरिद्दारॆ.
+
+भूमिगागि ई पार्थिवरु तम्म जीववन्नु तॊरॆदवरागि परस्पररन्नु कॊंदु यमक्षयवन्नु वृद्धिसदे शांतरागुववरल्ल.
+
+भूमिय ऐश्वर्यवन्नु इच्छिसुव अवरु परस्पररन्नु सहिसुत्तिल्ल. हागिद्दरॆ भूमिगॆ बहळ गुणगळिरबहुदॆंदु ननगन्निसुत्तदॆ. अवुगळन्नु ननगॆ हेळु संजय!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +140,11 @@ And, soon, O bull of Bharata's race, the king asked Sanjaya of soul worthy of pr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बहळष्टु सहस्र, लक्ष, कोटि, अर्बुद संख्यॆगळल्लि लोकवीररु कुरजांगलदल्लि बंदु सेरिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +179,11 @@ Incapable of being restrained, they are, indeed, smiting one another for increas
 "Sanjaya said,--'O thou of great wisdom, I will recount to thee the merits of earth according to my knowledge.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ बंदिरुववर देश नगरगळ लक्षणगळ कुरितु सरियागि केळलु बयसुत्तेनॆ संजय!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देशानां च परीमाणं नगराणां च संजय।  
@@ -169,6 +203,11 @@ Incapable of being restrained, they are, indeed, smiting one another for increas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ अमित तेजस्वि विप्रर्षि व्यासद करुणॆयिंद नीनु दिव्य बुद्धिय दीपद बॆळकिनिंद ज्ञानद दृष्टियन्नु पडॆदुकॊंडिरुवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +244,11 @@ Incapable of being restrained, they are, indeed, smiting one another for increas
 Behold them with thy eye of wisdom. I bow to thee, O bull of Bharata's race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “भरतर्षभ! महाप्राज्ञ! निनगॆ नमनगळु. ननगॆ तिळिदंतॆ भूमिय गुणगळन्नु हेळुत्तेनॆ. निन्न शास्त्रगळ कण्णुगळिंद इदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाप्रज्ञं महाप्राज्ञ भौमान् वक्ष्यामि ते गुणान्।  
@@ -230,6 +274,11 @@ _संजयने कहा—_ महाप्राज्ञ! मैं अ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लि इरुववुगळु ऎरडु रीतियवु: चलिसुववु मत्तु चलिसदे इरुववु. चलिसुववुगळल्लि मूरु विधगळवु - योनियिंद जनिसुववु, अंडदिंद जनिसुववु मत्तु उष्ण-तेवगळिंद जनिसुववु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विविधानीह भूतानि चराणि स्थावराणि च।  
@@ -254,6 +303,11 @@ _संजयने कहा—_ महाप्राज्ञ! मैं अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! चलिसुववुगळल्लि ऎल्लरिगिंतलू श्रेष्ठवादवु योनियिंद हुट्टिदवु. योनिजन्मरल्लि प्रमुखरादवरु मानवरु मत्तु पशुगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +339,19 @@ _संजयने कहा—_ महाप्राज्ञ! मैं अ�
 Creatures in this world are of two kinds, mobile and immobile. Mobile creatures are of three kinds according to their birth, viz., oviparous, viviparous, and those engendered by heat and damp. Of mobile creatures, O king, the foremost are certainly those called viviparous. Of viviparous creatures the foremost are men and animals. Animals, O king, of diverse forms, are of fourteen species. Seven have their abodes in the woods, and seven of these are domestic. Lions, tigers, boars, buffaloes, and elephants as also bears and apes, are, O king, regarded as wild. Kine, goats, sheep, men, horses, mules, and asses,--these seven amongst animals are reckoned as domestic by the learned. These fourteen, O king, complete the tale of domestic and wild animals, mentioned, O lord of earth, in the Vedas, and on which the sacrifices rest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानारूपगळल्लिरुव इवुगळल्लि हदिनाल्कु भेदगळिवॆ. अवुगळल्लि एळु अरण्यगळल्लि वासिसुवंथवु (वन्य) मत्तु इन्नॊंदु एळु ग्रामवासिगळु.
+
+नृप! सिंह, हुलि, हंदि, काडॆम्मॆ, आनॆ, करडि, मत्तु मंगगळु ई एळु अरण्यवासिगळॆंदु हेळुत्तारॆ.
+
+हसु, आडु, कुरि, मनुष्य, कुदुरॆ, हेसरगत्तॆ मत्तु कत्तॆ ई एळु पशुगळु ग्राम्यवॆंदू साधुगळॆंदू हेळल्पट्टिवॆ.
+
+राजन्! ई हदिनाल्कु ग्राम्य मत्तु अरण्य पशुगळ कुरितु वेदगळल्लि हेळलागिदॆ[^bmr_06_005_5_1]. पृथिवीपाल! इवुगळ मेलॆये यज्ञगळु अवलंबिसिवॆ.
+
+[^bmr_06_005_5_1]: सप्तग्राम्याः पशवः सप्तारण्याः।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानारूपधरा राजंस्तेषां भेदाश्चतुर्दश ।  
@@ -304,6 +371,13 @@ Creatures in this world are of two kinds, mobile and immobile. Mobile creatures 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ग्राम्य पशुगळल्लि पुरुषनु श्रेष्ठ[^bmr_06_005_5_2] मत्तु अरण्यवासिगळल्लि सिंहवु श्रेष्ठ. अन्योन्यरॊंदिगॆ जीवनवन्नु अवलंबिसिकॊंडु इवॆल्लवू जीविसुत्तवॆ.
+
+[^bmr_06_005_5_2]: पुरुषनिगू पशु ऎंब शब्धवन्नु बळसलागिदॆ. पुरुषं वै देवाः पशुपालभंत। तस्मात्रयः पशूनागूंहस्तादानाः पुरुषो हस्ती मर्कटः। ऎंब वेदवाक्यविदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -329,6 +403,21 @@ Creatures in this world are of two kinds, mobile and immobile. Mobile creatures 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सस्यगळु चलिसदे इरुववु. इवुगळल्लि ऐदु जातिगळिवॆयॆंदु हेळुत्तारॆ: वृक्ष (मर), गुल्म[^bmr_06_005_5_4], लतॆ[^bmr_06_005_5_5], वल्लि[^bmr_06_005_5_6], मत्तु त्वक्षार[^bmr_06_005_5_7]गळु. [^bmr_06_005_5_3]
+
+[^bmr_06_005_5_4]: गुल्मवॆंदरॆ मध्यद कांडविल्लद गिड, दर्भॆ, जॆंडुहुल्लु मुंतादवु.
+
+[^bmr_06_005_5_5]: बळ्ळि, हंबु, मरगळिगॆ हंबिकॊळ्ळुव बळ्ळिगळु
+
+[^bmr_06_005_5_6]: नॆलद मेलॆ हरडिकॊळ्ळुव वर्षमात्रविरुव - सोरॆकायि, सौतेकायि - मॊदलाद बळ्ळिगळु
+
+[^bmr_06_005_5_7]: नॆलद मेलॆ हरडिकॊळ्ळुव वर्षमात्रविरुव - सोरॆकायि, सौतेकायि - मॊदलाद बळ्ळिगळु
+
+[^bmr_06_005_5_3]: उद्भिज्जगळॆंदरॆ भूमियन्नु भेदिसिकॊंडु हुट्टुववु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -358,6 +447,13 @@ Creatures in this world are of two kinds, mobile and immobile. Mobile creatures 
 <details><summary>Ganguli</summary>
 
 Of creatures that are domestic, men are foremost, while lions are the foremost of those that have their abode in the woods. All creatures support their life by living upon one another. Vegetables are said to be immobile, and they are of four species viz., trees, shrubs, creepers, creeping plants existing for only a year, and all stemless plants of the grass species.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई हत्तॊंभत्तु मत्तु ऐदु महाभूतगळु - ऒट्टु इप्पत्नाल्कु गायत्रियॆंदु लोकसम्मतगॊंडिदॆ[^bmr_06_005_5_8].
+
+[^bmr_06_005_5_8]: इदे अध्यायद १०नॆय श्लोकदल्लि हेळिद अंडज मत्तु स्वेदजगळु ई इप्पत्नाल्करिंद हॊरतागिवॆये? इल्ल. अंडजगळिगॆ मैथुनविरुवुदरिंद अवु पशुगळ गुंपिगॆ सेरुत्तवॆ. स्वेदजगळु सस्यगळ गुंपिगॆ सेरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -394,6 +490,13 @@ Of creatures that are domestic, men are foremost, while lions are the foremost o
 <details><summary>Ganguli</summary>
 
 Of mobile and immobile creatures, there are thus one less twenty; and as regards their universal constituents, there are five. Twenty-four in all, these are described as Gayatri (Brahma) as is well-known to all. He who knows these truly to be the sacred Gayatri possessed of every virtue, is not liable, O best of the Bharatas, to destruction in this world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! ई पुण्यॆ सर्वगुणान्वितॆ गायत्रियन्नु तत्वशः[^bmr_06_005_5_9] तिळिदुकॊंडवरु ई लोकगळल्लि नाशहॊंदुवुदिल्ल.
+
+[^bmr_06_005_5_9]: छांदोग्यदल्लि गायत्रियन्नु भूमियन्नाक्रमिसिरुववळॆंदे वर्णिसलादॆ - गायत्री वा इदं सर्वं भूतं...सैषा चतुष्पदा षड्विधा गायत्री तदेतदृताभ्यनूक्तं एतावानस्य महिमा ततो ज्यायांश्च पूरुषः। पादोस्य सर्वाभूतानी। त्रिपादस्यामृतं दिवि।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -479,6 +582,11 @@ Everything springeth from the earth and everything, when destroyed, mergeth into
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इवॆल्लवू भूमियल्लिये हुट्टुत्तवॆ. मत्तु ऎल्लवू भूमियल्लिये नाशहॊंदुत्तवॆ. इरुव ऎल्लवक्कॆ भूमिये आधार. भूमिये आश्रय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूमौ च जायते सर्वं भूमौ सर्वं विनश्यति।  
@@ -514,6 +622,11 @@ He that hath the Earth, hath the entire universe with its mobile and immobile po
 [^g6_6_4_2_n2]: When Gayatri, or Brahma or the Universe, is mentioned, these twenty-four are indicated, five of which exist independently, the remaining nineteen being the result of five in those various proportions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई भूमियु यारद्दो अवरिगे अदरल्लिरुव ऎल्ल स्थावर-जंगमगळु सेरुत्तवॆ. अदन्ने बयसि राजरु परस्पररन्नु संहरिसुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य भूमिस्तस्य सर्वं जगत् स्थावरजङ्गमम्।  
@@ -523,6 +636,11 @@ He that hath the Earth, hath the entire universe with its mobile and immobile po
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जिसके अधिकारमें भूमि है, उसीके अधिकारमें सम्पूर्ण चराचर जगत् है, इसीलिये भूमिके प्रति आसक्ति रखनेवाले राजालोग एक-दूसरेको मारते हैं॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि जंबूखंडविनिर्माण पर्वदल्लि भौमगुणकथन ऎन्नुव ऐदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

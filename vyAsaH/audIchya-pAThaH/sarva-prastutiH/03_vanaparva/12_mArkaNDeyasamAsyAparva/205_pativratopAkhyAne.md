@@ -14,6 +14,11 @@ title_full = "205 पतिव्रता स्त्री तथा पि�
 
 पतिव्रता स्त्री तथा पिता-माताकी सेवाका माहात्म्य
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+उत्तम स्त्रीयर महात्मॆयन्नु हेळॆंदु युधिष्ठिरनु केळलु (1=13) मार्कंडेयनु पतिव्रता धर्मद कुरितु हेळुवुदु (14-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "205 पतिव्रता स्त्री तथा पि�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "O thou foremost of the Bharata race, king Yudhisthira then asked the illustrious Markandeya a difficult question about morality, saying, 'I desire to hear, O holy one, about the high and excellent virtue of women.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग भरतश्रेष्ठ राज युधिष्ठिरनु महाद्युति मार्कंडेयनन्नु ऒळ्ळॆय मातिनिंद धर्मप्रश्नॆयन्नु केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 I desire to hear from thee, O Brahmana, discourse about the subtle truths of morality. O regenerate Rishi, O best of men, the Sun, the Moon, the Wind, the Earth, the Fire, the father, the mother, the preceptor--these and other objects ordained by the gods, appear to us as Deities embodied!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! विप्र! नीनु उत्तम स्त्रीयर महात्मॆयन्नु मत्तु धर्म सूक्षवन्नु तत्वतवागि हेळुवुदन्नु केळबयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रोतुमिच्छामि भगवन् स्त्रीणां माहात्म्यमुत्तमम्।  
@@ -85,6 +100,11 @@ I desire to hear from thee, O Brahmana, discourse about the subtle truths of mor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भृगुनंदन! विप्रर्षे! सत्तम! भगवन्! देवतॆगळु, सूर्य-चंद्ररु, वायु, भूमि, अग्नि मत्तु मातापितृगळु, गोवुगळु, मत्तु देववॆंदु विहितवागिरुव ऎल्लवन्नू नावु प्रत्यक्षवागिये काणुत्तेवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -121,6 +141,11 @@ I desire to hear from thee, O Brahmana, discourse about the subtle truths of mor
 All these that are reverend ones are worthy of our best regard. So also is the woman who adoreth one lord. The worship that chaste wives offer unto their husbands appeareth to me to be fraught with great difficulty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई ऎल्लवन्नू नानु गुरुवॆंदु मन्निसुत्तेनॆ. हागॆये पत्रिव्रतॆयराद स्त्रीयरन्नु कूड. पतिव्रतॆयरु माडुव शुश्रूषॆगळु दुष्करवॆंदु ननगन्निसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मान्या हि गुरवः सर्वे एकपत्न्यस्तथा स्त्रियः।  
@@ -154,6 +179,11 @@ All these that are reverend ones are worthy of our best regard. So also is the w
 O adorable one, it behoveth thee to discourse to us of the high and excellent virtue of chaste wives--of wives who restraining all their senses and keeping their hearts under complete control regard their husbands as veritable gods. O holy and adorable one, all this appears to me to be exceedingly difficult of accomplishment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! सदा पतिये दैववॆंदु योचिसुव, इंद्रियगळन्नु निग्रहिसि, मनस्सन्नु नियंत्रिसिरुव पतिव्रतॆयर महात्मॆयन्नु हेळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतिव्रतानां माहात्म्यं वक्तुमर्हसि नः प्रभो।  
@@ -184,6 +214,11 @@ O adorable one, it behoveth thee to discourse to us of the high and excellent vi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भगवन्! प्रभो! द्विज! स्त्रीयरु माता-पितृगळ मत्तु पतिय शुश्रूषॆ माडुवुदु दुष्करवॆंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातापित्रोश्च शुश्रूषा स्त्रीणां भर्तरि च द्विज।  
@@ -208,6 +243,11 @@ O adorable one, it behoveth thee to discourse to us of the high and excellent vi
 <details><summary>Ganguli</summary>
 
 O regenerate one, the worship that sons offer to their mothers and fathers and that wives offer to their husbands, both seem to me to be highly difficult. I do not behold anything that is more difficult than the severe virtue of chaste women. O Brahmana, the duties that women of good behaviour discharge with care and the conduct that is pursued by good sons towards their fathers and mothers appear to me to be most difficult of performance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! स्त्रीयर धर्मक्किंत घोरवू दुष्करवू आद  इन्नॊंदन्नु नानु काणॆ. सदा निष्ठॆयिंद सदाचार स्त्रीयरु एनन्नु माडुत्तारो अदन्नु तंदॆ तायंदिरु दुष्करवन्नागिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -236,6 +276,11 @@ O regenerate one, the worship that sons offer to their mothers and fathers and t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयागि हुट्टि, पतिव्रतॆयागिद्दु, सदा सत्यवन्ने आडिकॊंडु, हॊट्टॆयल्लि हत्तु तिंगळु गर्भवन्नु धरिसुवुदक्किंत अद्भुतवादुदु बेरॆ एनिदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +312,11 @@ O regenerate one, the worship that sons offer to their mothers and fathers and t
 <details><summary>Ganguli</summary>
 
 Those women that are each devoted to but one lord, they that always speak the truth, they that undergo a period of gestation for full ten months--there is nothing, O Brahmana, that is more difficult than that is done by these.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! द्विजसत्तम! परम संशयवन्नु हॊंदि, अतुल वेदनॆयन्नन्नुभविसि नारियरु महा दुःखदिंद मक्कळन्नु हडॆयुत्तारॆ मत्तु महा स्नेहदिंद बॆळॆसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -303,6 +353,11 @@ Those women that are each devoted to but one lord, they that always speak the tr
 O worshipful one, women bring forth their offspring with great hazard to themselves and great pain and rear their children, O bull among Brahmanas, with great affection! Those persons also who being always engaged in acts of cruelty and there by incurring general hatred, succeed yet in doing their duties accomplish what, in my opinion, is exceedingly difficult.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये क्रूरकर्मगळन्नु माडुव, ऎल्लर जिगुप्सॆगॆ पात्ररादवरू कूड सदा दुष्कर स्वकर्मवन्नु माडुत्तिरुत्तारॆ ऎंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 याश्च क्रूरेषु सत्त्वेषु वर्तमाना जुगुप्सिताः।  
@@ -334,6 +389,11 @@ O worshipful one, women bring forth their offspring with great hazard to themsel
 O regenerate one, tell me the truths of the duties of the Kshatriya order.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विज! क्षत्रधर्मवन्नु सदाचारदल्लिरिसुकॊळ्ळुवुदर सत्यवन्नू ननगॆ हेळु. विप्र! क्रूर मत्तु दुरात्मनु धर्मदल्लि नडॆदुकॊळ्ळुवुदु कष्ट.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रधर्मसमाचारतत्त्वं व्याख्याहि मे द्विज।  
@@ -363,6 +423,11 @@ O regenerate one, tell me the truths of the duties of the Kshatriya order.
 <details><summary>Ganguli</summary>
 
 It is difficult, O twice-born one, for those high-souled ones to acquire virtue who by the duties of their order are obliged to do what is cruel. O holy one, thou art capable of answering all questions; I desire to hear thee discourse on all this. O thou foremost of Bhrigu's race, I desire to listen to all this, waiting respectfully on thee, O thou of excellent vows!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रश्नॆगळन्नु तिळिदुकॊळ्ळुववरल्लि श्रेष्ठ! भगवन्! भृगुकुलश्रेष्ठ! सुव्रत! ई प्रश्नॆय कुरितु नीनु हेळुवुदन्नु केळलु बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -401,6 +466,11 @@ It is difficult, O twice-born one, for those high-souled ones to acquire virtue 
 "Markandeya said, 'O thou foremost of the Bharata race, I will discourse to thee on all this truly, however difficult of answer thy question may be.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “भरतश्रेष्ठ! निन्न ई कष्टद प्रश्नॆयन्नु उत्तरिसुत्तेनॆ. सत्यवन्नु हेळिदंतॆ नन्नन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्त तेऽहं समाख्यास्ये प्रश्नमेतं सुदुर्वचम्।  
@@ -420,6 +490,11 @@ _मार्कण्डेयजी बोले—_ भरतश्रेष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! कॆलवरु तायियन्नु मत्तॆ कॆलवरु तंदॆयन्नु उच्छरॆंदु परिगणिसुत्तारॆ. आदरॆ मक्कळन्नु बॆळॆसुव दुष्कर कार्यवन्नु तायंदिरे माडुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -444,6 +519,11 @@ _मार्कण्डेयजी बोले—_ भरतश्रेष�
 <details><summary>Ganguli</summary>
 
 Listen to me, therefore, as I speak unto thee. Some regard the mother as superior and some the father. The mother, however, that bringeth forth and some the father.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तपस्सिन मूलक, देवतॆगळन्नु पूजिसि वंदिसुवुदर मूलक, धृढतॆय मूलक, अभिचार उपायगळ मूलक तंदॆयरु पुत्ररन्नु पडॆयलु बयसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -477,6 +557,11 @@ Listen to me, therefore, as I speak unto thee. Some regard the mother as superio
 The mother, however, that bringeth forth and reareth up offspring what is more difficult.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! ई रीति महा कष्टपट्टु दुर्लभनाद पुत्रनन्नु पडॆदु इवनु एनागुत्तानो ऎंदु सदा चिंतिसुत्तिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं कृष्छ्रेण महता पुत्रं प्राप्य सुदुर्लभम्।  
@@ -508,6 +593,11 @@ The mother, however, that bringeth forth and reareth up offspring what is more d
 Fathers also, by ascetic penances by worship of the gods, by adorations addressed to them, by bearing cold and heat, by incantations and other means desire to have children. And having by these painful expedients obtained children that are so difficult of acquisition, they then, O hero, are always anxious about the future of their sons and, O Bharata, both the father and the mother desire to see in their sons fame and achievements and prosperity and offspring and virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! तंदॆ-तायियरु तम्म पुत्ररु यशस्सु, कीर्ति, ऐश्वर्य मत्तु धर्मदल्लि मक्कळन्नू पडॆयलॆंदु आशिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आशंसते हि पुत्रेषु पिता माता च भारत।  
@@ -532,6 +622,11 @@ Fathers also, by ascetic penances by worship of the gods, by adorations addresse
 <details><summary>Ganguli</summary>
 
 That son is virtuous who realises these hopes of his parents. And, O great king, that son with whom the father and the mother are gratified, achieveth eternal fame and eternal virtue both here and thereafter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अवर आशॆगळन्नु सफलगॊळिसुववनु धर्मविदु. तंदॆ-तायियरन्नु नित्यवू तृप्तिगॊळिसुववनु इल्लि मत्तु परदल्लि शाश्वत कीर्ति-धर्मगळन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -566,6 +661,11 @@ That son is virtuous who realises these hopes of his parents. And, O great king,
 As regards women again, neither sacrifice nor sraddhas, nor fasts are of any efficacy. By serving their husbands only they can win heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयरिगॆ यज्ञ, श्राद्ध, उपवासगळु उपयोगक्कॆ बरुववल्लवु. पतिय शुश्रूषॆ माडुवुदरिंद अवळिगॆ स्वर्गवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव यज्ञक्रियाः काश्चिन्न श्राद्धं नोपवासकम् ॥ २२ ॥  
@@ -597,6 +697,11 @@ As regards women again, neither sacrifice nor sraddhas, nor fasts are of any eff
 O king, O Yudhishthira, remembering this alone, listen thou with attention to the duties of chaste women."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! युधिष्ठिर! ई विषयदल्लि पतिव्रतॆयर नियत धर्मवन्नु गमनविट्टु केळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् प्रकरणं राजन्नधिकृत्य युधिष्ठिर ॥ २३ ॥  
@@ -606,6 +711,11 @@ O king, O Yudhishthira, remembering this alone, listen thou with attention to th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजा युधिष्ठिर! इसी प्रकरणमें पतिव्रताओंके नियत धर्मका वर्णन किया जायगा। तुम सावधान होकर सुनो॥२३-२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि मार्कंडेयसमस्यापर्वदल्लि पतिव्रतोपाख्यानदल्लि नूरातॊंभत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -3,6 +3,14 @@ title = "१०३अ (नील-कण्ठ-पाठः)"
 unicode_script = "devanagari"
 +++
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्राह्मण दीर्घतमस्सु क्षत्राणियल्लि अंगराजनन्नु हुट्टिसिद चरित्रॆयन्नु हेळि भीष्मनु हिंदॆ ब्राह्मणरिंद क्षत्रियरु राजरन्नु पडॆदुदन्नु सूचिसुवुदु (1-33).
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भीष्म उवाच।  
@@ -11,6 +19,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “महाभागे! तन्न तंदॆय वधॆयिंद कृद्धनाद जामदग्नि रामनु हैहयाधिपति अर्जुनन हत्तु साविर बाहुगळन्नू कत्तरिसि कॊंदनु.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -53,6 +66,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धनुस्सन्नु हिडिदु रथवन्नेरि महास्त्रगळन्नु बिडुत्ता मेलिंद मेलॆ क्षत्रिय कुलवन्नु सुट्टुहाकिदनु.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 पुनश्च धनुरादाय महास्त्राणि प्रमुञ्चता।  
@@ -67,6 +85,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति महात्म भार्गवनु हिंदॆ विविधास्त्रगळिंद इप्पत्तॊंदु बारि पृथ्वियन्नु निःक्षत्रियवन्नागि माडिदनु.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -83,6 +106,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ ऎल्लकडॆयू ऎल्ल क्षत्रियरू नियतात्म ब्राह्मणर मूलक मक्कळन्नु पडॆदरु.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 एवं निःक्षत्रिये लोके कृते तेन महर्षिणा।  
@@ -97,6 +125,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पाणिग्रहण माडिदवने तनय ऎंदु वेदगळल्लि निश्चितवागिदॆ. क्षात्रिणियरु धर्मवन्ने मनस्सिनल्लिट्टुकॊंडु ब्राह्मणरन्नु कूडिदरु. हीगागि क्षत्रियर पुनर्भववु कंडुबंदितु.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -153,6 +186,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ उतथ्य ऎंदु ख्यात धीमंत ऋषियिद्दनु. अवनिगॆ ममता ऎंब हॆसरिन परमसम्मत पत्नियिद्दळु.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 अथोतथ्य इति ख्यात आसीद्धीमानृषिः पुरा।  
@@ -167,6 +205,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ उतथ्यन तम्म, त्रिदिवौकसर पुरोहित, महा तेजस्वि बृहस्पतियु ममतळन्नु बयसिदनु.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -188,6 +231,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न श्रेष्ठ बावनिगॆ ममतॆयु हेळिदळु: “निन्न अण्णनिंद नानु गर्भवतियागिद्देनॆ. निल्लु.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 उवाच ममता तं तु देवरं वदतां वरम्।  
@@ -208,6 +256,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाभाग बृहस्पति! उतथ्यन ई मगुवु नन्न हॊट्टॆयल्लिये वेद मत्तु अदर आरू अंगगळन्नू कलितिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 अयं च मे महाभाग कुक्षावेव बृहस्पते।  
@@ -223,6 +276,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ईग नीनु निन्न वीर्यवन्नु नन्नल्लिट्टरॆ अदु व्यर्थवागुवुदु. आदुदरिंद नीनु ईग तडॆहिडिदुको.”
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 अमोघरेतास्त्वं चापि द्वयोर्नास्त्यत्र सम्भवः।  
@@ -237,6 +295,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवळु ई रीति हेळुत्तिद्दरू महा तेजस्वि बृहस्पतियु तन्न कामात्मवन्नु नियंत्रिसिकॊळ्ळलागदे अवळु बयसदिद्दरू अवळन्नु सेरि अवळल्लि तन्न वीर्यवन्नु बिट्टनु. आग अल्लिद्द गर्भवु हेळितु:
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -277,6 +340,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“चिक्कप्प! इल्लि इब्बरिगॆ स्थळविल्ल. नानु इल्लि मॊदले इद्दॆ. निन्न वीर्यवु सुम्मने व्यर्थवायितु!”
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -363,6 +431,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद भगवान् ऋषि बृहस्पतियु कृद्धनागि तन्नन्नु अवहेळनमाडिद उतथ्यपुत्रनिगॆ शापवन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 उतथ्यपुत्रं गर्भस्थं निर्भर्त्स्य भगवानृषिः।  
@@ -377,6 +450,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“सर्वभूतगळू आनंदिसलु बयसुव कालस्थितियल्लि नानिरुवाग ई रीति मातनाडिद्दुदक्कागि नीनु दीर्घकालदवरॆगू कत्तलॆयल्लिये इरुत्तीयॆ!”
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -398,6 +476,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति बहुकीर्तिवंत बृहस्पतिय शापदिंद दीर्घतम ऎंब हॆसरिन ऋषियु हुट्टिदनु.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 बृहस्पतेर्बृहत्कीर्तेर्बृहस्पतिरिवौजसा।  
@@ -412,6 +495,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु गौतमरे मॊदलाद महायशस्वि पुत्ररन्नु हुट्टिसि, ऋषि उतथ्यन संतान कुलवृद्धियागुवंतॆ माडिदनु.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -697,6 +785,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोभमोहि गौतमरे मॊदलाद पुत्ररु “कुरुडनू वृद्धनू आद इवनन्नु नावु नोडिकॊळ्ळुव अवश्यकतॆयिल्ल” ऎंदु योचिसि अवनन्नु ऒंदु ऒणगिद मरक्कॆ कट्टि विशाल गंगॆयल्लि ऎसॆदु तम्म मनॆगॆ हॊरटु होदरु.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 लोभमोहाभिभूतास्ते पुत्रास्तं गौतमादयः।  
@@ -732,6 +825,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ कुरुड ऋषियु तेलुत्ता बहु देशगळन्नु दाटि ऒंदु राजनिद्दल्लिगॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 सोऽनुस्रोतस्तदा विप्रः प्लवमानो यदृच्छया।  
@@ -746,6 +844,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बलियॆंब हॆसरिन सर्वधर्म विशारद राजनु स्नानमाडुत्तिरलु नदियल्लि तेलिकॊंडु बरुत्तिद्द अवनन्नु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -767,6 +870,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यपराक्रमि धर्मात्म मनुजर्षभ बलियु अवनन्नु गुरुतिसि मेलित्तिदनु मत्तु मक्कळन्नु पडॆयुवुदक्कोस्कर अवनन्नु तन्नल्लिये इट्टुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 जग्राह चैनं धर्मात्मा बलिः सत्यपराक्रमः।  
@@ -781,6 +889,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“महाभाग! मानद! नन्न भार्यॆयरल्लि नन्न संतानवागि धर्मार्थकुशल मक्कळन्नु पडॆयबेकु” ऎंदु केळिकॊंडनु.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -797,6 +910,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“हागॆये आगलि” ऎंदु हेळिद आ तेजस्वि ऋषियु राजन भार्यॆ सुदेष्णॆयन्नु बरुवंतॆ केळिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 एवमुक्तः स तेजस्वी तं तथेत्युक्तवानृषिः।  
@@ -811,6 +929,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु वृद्धनू कुरुडनू आगिद्दानॆंदु तिळिद देवियु अवनल्लिगॆ होगलिल्ल. तन्न धात्रेयिकरल्लि ओर्वळन्नु आ वृद्धन बळि कळुहिसिदळु.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -832,6 +955,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शूद्रयोनियल्लि जनिसिद्द अवळल्लि आ धर्मात्मनु काक्षीवतने मॊदलाद हन्नॊंदु पुत्ररिगॆ जन्मवित्तनु.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 तस्यां काक्षीवदादीन्स शूद्रयोनावृषिस्तदा।  
@@ -846,6 +974,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+काक्षीवत मॊदलादवरन्नु नोडिद वीर्यवान् राजनु “इवरॆल्लरू नन्न मक्कळु!” ऎंदु आ ऋषिगॆ हेळिदनु.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -862,6 +995,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“अल्ल! इवरॆल्लरू नन्नवरु! काक्षीवतने मॊदलादवरु नन्निंद शूद्रयोनियल्लि हुट्टिदवरु” ऎंदु आ महर्षियु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 नेत्युवाच महर्षिस्तं ममेम इति चाब्रवीत्।  
@@ -876,6 +1014,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“निन्न राणि सुदेष्णळु नानु अंधनू वृद्धनू इद्देनॆंदु तिळिदु मूढळागि तन्न धात्रेयिकॆ शूद्रळोर्वळन्नु नन्न कडॆ कळुहिसिद्दळु.”
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -892,6 +1035,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग बलियु पुनः आ ऋषिसत्तमनन्नु संतोषगॊळिसि तन्न भार्यॆ सुदेष्णॆयन्नु अवनल्लिगॆ पुनः कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 ततः प्रसादयामास पुनस्तमृषिसत्तमम्।  
@@ -906,6 +1054,11 @@ unicode_script = "devanagari"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दीर्घतमनु आ देविय अंगगळन्नु स्पर्षिसि “निनगॆ सत्यवाग्मियू तेजस्वियू आद मगनागुत्तानॆ” ऎंदनु.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -973,6 +1126,11 @@ unicode_script = "devanagari"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ सुदेष्णॆयल्लि अंग ऎंब हॆसरिन राजर्षियु जनिसिदनु. इदे रीति भूमियल्लि महेष्वास क्षत्रियरु ब्राह्मणरिंद परमधर्मज्ञ, वीर्यवंत, महाबलशालि मक्कळन्नु पडॆदरु. मातॆ! इदन्नु केळिद नीनु कूड निनगिष्टवादुद्दन्नु माडु.”
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 एवमन्ये महेष्वासा ब्राह्मणैः क्षत्रिया भुवि।  
@@ -983,5 +1141,14 @@ unicode_script = "devanagari"
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 यथेप्सितं ब्राह्मणेभ्यो वंशवृद्धिमित्यर्थः ॥५६॥
+</details>
+</details>
+
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि भीष्मसत्यवती संवाद ऎन्नुव तॊंभत्तॆंटनॆय अध्यायवु.
 </details>
 </details>

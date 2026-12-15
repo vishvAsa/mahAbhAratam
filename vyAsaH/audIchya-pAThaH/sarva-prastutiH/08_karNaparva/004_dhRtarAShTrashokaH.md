@@ -14,6 +14,11 @@ title_full = "004 धृतराष्ट्रका शोक और सम�
 
 धृतराष्ट्रका शोक और समस्त स्त्रियोंकी व्याकुलता
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कर्णन मरण वार्तॆयन्नु तिळिद धृतराष्ट्रनु मूर्छॆहॊंदिदुदु; संजय-विदुररु अवनन्नु पुनः चेतरिसिदुदु (1-10). धृतराष्ट्रनु संजयनन्नु पुनः प्रश्निसिदुदु (11-14).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +38,11 @@ title_full = "004 धृतराष्ट्रका शोक और सम�
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "Hearing this intelligence, O monarch, Dhritarashtra the son of Ambika, feeling the acme of grief, regarded Suyodhana to be already dead.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महाराज! इदन्नु केळि अंबिकासुत धृतराष्ट्रनु शोकद अंत्यवेनॆन्नुवुदन्ने काणदागि, सुयोधनने हतनादनॆंदु तिळिदु विह्वलनागि मूर्छॆगॊंड आनॆयंतॆ नॆलद मेलॆ बिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 Exceedingly agitated, the king fell down on the Earth like an elephant deprived of its senses. When that foremost of the monarchs, greatly agitated, fell down on the Earth, loud wails were uttered, O best of the Bharatas, by the ladies (of the royal household). That noise was so loud that it seemed to fill the entire Earth. Immersed in a deep ocean of woe, the Bharata ladies, with hearts exceedingly agitated and scorched by grief, wept aloud.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! विह्वल राजसत्तमनु हागॆ नॆलद मेलॆ बीळलु स्त्रीयर महा आर्तनादवुंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् निपतिते भूमौ विह्वले राजसत्तमे ॥ २ ॥  
@@ -104,6 +119,11 @@ Exceedingly agitated, the king fell down on the Earth like an elephant deprived 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाघोर शोकार्णवदल्लि मुळुगुत्तिद्द आ भरतस्त्रीयर कूगु भूमिय ऎल्लदिक्कुगळन्नू तुंबितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +159,11 @@ Exceedingly agitated, the king fell down on the Earth like an elephant deprived 
 Approaching the king, Gandhari, O bull of Bharata's race, and the other ladies of the household, all fell down on the earth, deprived of their senses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! राजन बळिबंद गांधारियू मत्तु अंतःपुरद सर्व स्त्रीयरू मूर्छॆतप्पि भूमिय मेलॆ बिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजानं च समासाद्य गान्धारी भरतर्षभ।  
@@ -169,6 +194,11 @@ Approaching the king, Gandhari, O bull of Bharata's race, and the other ladies o
 Then Sanjaya, O king, began to comfort those ladies stricken with grief, bathed in tears, and reft of consciousness. Comforted (by Sanjaya), those ladies began to tremble repeatedly like a plantain grove shaken by the wind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! बहळवागि रोदिसुत्ता पुनः पुनः मूर्छॆहोगुत्तिद्द अवरन्नु संजयनु अनेक रीतियल्लि समाधानगॊळिसलु प्रयत्निसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ताः संजयो राजन् समाश्वासयदातुराः।  
@@ -188,6 +218,11 @@ Then Sanjaya, O king, began to comfort those ladies stricken with grief, bathed 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+समाधानगॊळिसल्पडुत्तिद्दरू कण्णीरु तुंबिद आ स्त्रीयरु भिरुगाळिगॆ सिलुकिद बाळॆय गिडगळंतॆ नडुगि तूराडुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +260,11 @@ Then Sanjaya, O king, began to comfort those ladies stricken with grief, bathed 
 Vidura also, sprinkling that descendant of Kuru with water, began to comfort the puissant monarch who had knowledge only for his eye. Slowly restored to consciousness, and understanding that the ladies of the household were there, the king, O monarch, remained perfectly silent for some time like one reft of reason.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरनू कूड नीरन्नु सिंपडिसि प्रज्ञाचक्षु ईश्वर राज कौरवनन्नु समाधानगॊळिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजानं विदुरश्चापि प्रज्ञाचक्षुषमीश्वरम् ।  
@@ -244,6 +284,11 @@ Vidura also, sprinkling that descendant of Kuru with water, began to comfort the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! मॆल्लनॆ ऎच्चॆत्तु स्त्रीयरन्नु कंड राजा नृपनु उन्मत्तनादवनंतॆ सुम्मनागिये कुळितिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -275,6 +320,11 @@ Vidura also, sprinkling that descendant of Kuru with water, began to comfort the
 Having reflected then for some time, and repeatedly drawn long breaths, the king censured his own sons and applauded the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर तुंबा हॊत्तु योचिसि पुनः पुनः निट्टुसिरु बिडुत्ता अवनु तन्न मक्कळन्नु बहळवागि निंदिसिदनु मत्तु पांडवरन्नु प्रशंसिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो ध्यात्वा चिरं कालं निःश्वस्य च पुनः पुनः।  
@@ -298,6 +348,11 @@ Having reflected then for some time, and repeatedly drawn long breaths, the king
 <details><summary>Ganguli</summary>
 
 Censuring also his own intelligence and that of Shakuni the son of Subala, the king, having reflected for a long time, began to tremble repeatedly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न मत्तु शकुनि सौबलन बुद्धिगळन्नु निंदिसुत्तिद्दनु. तुंबाहॊत्तु योचिसुत्तिद्दु पुनः पुनः नडुगुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -327,6 +382,11 @@ Controlling his mind once more, the king, with sufficient fortitude, questioned 
 "Dhritarashtra said, 'I have heard, O Sanjaya, all that thou hast said.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुनः धैर्यवन्नु तंदुकॊंडु मनस्सन्नु स्थिरवागिरिसिकॊंडु मत्तॆ गावल्गणि सूत संजयनन्नु प्रश्निसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संस्तभ्य च मनो भूयो राजा धैर्यसमन्वितः।  
@@ -352,6 +412,11 @@ Controlling his mind once more, the king, with sufficient fortitude, questioned 
 <details><summary>Ganguli</summary>
 
 Hath my son Duryodhana, O Suta, who is ever desirous of victory, already gone to Yama's abode, despairing of success? Tell me truly, O Sanjaya, all this even if thou wilt have to repeat it!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“संजय! नीनु हेळिद मातुगळन्नु नानु केळिसिकॊंडॆनु. सूत! दुर्योधननु यमक्षयक्कॆ होगलिल्ल ताने? संजय! नीनीग हेळिद विषयवन्ने पुनः यथावत्तागि हेळु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -387,6 +452,11 @@ Hath my son Duryodhana, O Suta, who is ever desirous of victory, already gone to
 Vaishampayana continued, "Thus addressed by the king, O Janamejaya, the Suta said unto him, 'The mighty car-warrior Vaikartana, O monarch, hath been slain with his sons and brothers, and other Suta warriors, all of whom were mighty bowmen ready to lay down their lives in battle!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! इदन्नु केळिद सूतनु राजनिगॆ हेळिदनु: “राजन्! महारथ मक्कळॊंदिगॆ, महेष्वास सहोदररॊंदिगॆ सूतपुत्र वैकर्तननु हतनागि देहवन्नु त्यजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तोऽब्रवीत् सूतो राजानं जनमेजय।  
@@ -419,6 +489,11 @@ Vaishampayana continued, "Thus addressed by the king, O Janamejaya, the Suta sai
 Duhshasana also hath been slain by the renowned son of Pandu. Indeed, his blood also hath been, from wrath, drunk by Bhimasena in battle!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यशोवंत पांडव भीमसेननु संयुगदल्लि दुःशासननन्नू संहरिसि कोपदिंद अवन रक्तवन्नू कुडिदनु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनश्च निहतः पाण्डवेन यशस्विना।  
@@ -428,6 +503,11 @@ Duhshasana also hath been slain by the renowned son of Pandu. Indeed, his blood 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘साथ ही यशस्वी पाण्डुपुत्र भीमसेनने रणभूमिमें दुःशासनको मार दिया और क्रोधपूर्वक उसका खून भी पी लिया’॥१६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि कर्णपर्वदल्लि धृतराष्ट्रशोक ऎन्नुव मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "056 तीसरे दिन—कौरव-पाण्डवो
 
 तीसरे दिन—कौरव-पाण्डवोंकी व्यूह-रचना तथा युद्धका आरम्भ
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीष्मनु गरुडव्यूहवन्नु रचिसिदुदु (1-9). अर्जुननु अर्धचंद्रद व्यूहवन्नु रचिसिदुदु (10-18). युद्धारंभ (19-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "056 तीसरे दिन—कौरव-पाण्डवो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “भारत! रात्रियु कळॆदु प्रभातवागलु शांतनव भीष्मनु युद्धक्कॆ हॊरडुवंतॆ सेनॆगळिगॆ आदेशवित्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,11 @@ _संजयने कहा—_ भारत! जब रात बीती �
 Sanjaya said,--"When the night having passed away, the dawn came, Santanu's son Bhishma, that chastiser of foes, gave the order for the (Kuru) army to prepare for battle. And the son of Santanu, the old Kuru grandsire, desirous of victory to thy sons, formed that mighty array known after the name of Garuda.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग निन्न पुत्रर विजयाकांक्षियाद कुरुपितामह शांतनव भीष्मनु गरुड महाव्यूहवन्नु रचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गारुडं च महाव्यूहं चक्रे शान्तनवस्तदा।  
@@ -84,6 +99,11 @@ Sanjaya said,--"When the night having passed away, the dawn came, Santanu's son 
 And on the beak of that Garuda was thy sire Devavrata himself. And its two eyes were Bharadwaja's son and Kritavarman of Satwata's race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गरुडन कॊक्किन प्रदेशतल्लि निन्न पित स्वयं देवव्रतनिद्दनु. भारद्वाज मत्तु सात्वत कृतवर्मरु अदर कण्णुगळागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गरुडस्य स्वयं तुण्डे पिता देवव्रतस्तव।  
@@ -107,6 +127,11 @@ And on the beak of that Garuda was thy sire Devavrata himself. And its two eyes 
 <details><summary>Ganguli</summary>
 
 And those renowned warriors, Aswatthaman and Kripa, supported by the Trigartas, the Matsyas, the Kekayas, and the Vatadhanas, were in its head.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदर शीर्षभागदल्लि यशस्वि अश्वत्थाम-कृपरू, ऒट्टिगॆ त्रिगर्तरु, केकयरु, वाटदानरू इद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -141,6 +166,11 @@ And those renowned warriors, Aswatthaman and Kripa, supported by the Trigartas, 
 And Bhurisravas and Sala, and Salya and Bhagadatta, O sire, and the Madrakas, the Sindhu-Souviras, and they that were called the Pancha-nodas, together with Jayadratha, were placed on its neck.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूरिश्रव, शल, शल्य, भगदत्त, मद्रक, सिंधु-सौवीररु, पंचनदरु जयद्रथन सहित अदर कुत्तिगॆय भागदल्लि सेरिद्दरु. हिंभागदल्लि राजा दुर्योधननु सोदररु मत्तु अनुगरिंद आवृतनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूरिश्रवाः शलः शल्यो भगदत्तश्च मारिष।  
@@ -172,6 +202,11 @@ And Bhurisravas and Sala, and Salya and Bhagadatta, O sire, and the Madrakas, th
 <details><summary>Ganguli</summary>
 
 And on its back was king Duryodhana with all his followers. And Vinda and Anuvinda of Avanti, and the Kamvojas with the Sakas, and the Surasenas, O sire, formed its tail, O great king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! अवंतिय विंदानुविंदरु, कांबोजरु मत्तु शकरॊंदिगॆ शूरसेनरु अदर पुक्कगळादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -208,6 +243,11 @@ And on its back was king Duryodhana with all his followers. And Vinda and Anuvin
 And the Magadhas and the Kalingas, with all the tribes of the Daserakas, accoutred in mail, formed the right wing of that array.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दाशेरकणगळॊंदिगॆ मागधरु मत्तु कलिंगरु कवचधारिगळागि व्यूहद बलगडॆयल्लि निंतिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मागधाश्च कलिङ्गाश्च दासेरकगणैः सह।  
@@ -239,6 +279,11 @@ And the Magadhas and the Kalingas, with all the tribes of the Daserakas, accoutr
 And the Karushas, the Vikunjas, the Mundas, and the Kaundivrishas, with Vrithadvala, were stationed on the left wing.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+काननरु, विकुंजरु, मुक्तरु, पुंड्रदेशदवरु बृहद्बलन सहित ऎडभागदल्लि निंतिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कारूषाश्च विकुञ्जाश्च मुण्डाः कुण्डीवृषास्तथा।  
@@ -264,6 +309,11 @@ And the Karushas, the Vikunjas, the Mundas, and the Kaundivrishas, with Vrithadv
 <details><summary>Ganguli</summary>
 
 Then that chastiser of foes, Savyasachin, beholding the host disposed in battle-array, aided by Dhrishtadyumna, disposed his troops in counter-array. And in opposition to that array of thine, the son of Pandu formed fierce array after the form of the half-moon. And stationed on the right horn, Bhimasena shone surrounded by kings of diverse countries abundantly armed with various weapons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ सेन्यद व्यूहवन्नु नोडि परंतप सव्यसाचियु धृष्टद्युम्नन सहित संयुगदल्लि प्रतिव्यूहवागि अर्धचंद्रद व्यूहवन्नु रचिसिदनु. आ व्यूहवु अतिदारुणवागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -293,6 +343,11 @@ Then that chastiser of foes, Savyasachin, beholding the host disposed in battle-
 Next to him were those mighty car-warriors Virata and Drupada; and next to them was Nila armed with envenomed weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदर दक्षिण शृंगदल्लि भीमसेननु नानादेशद नानाशस्त्रसंपन्न नृपरिंद आवृतनागि राजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानाशस्त्रौघसम्पन्नैर्नानादेश्यैर्नृपैर्वृतः ।  
@@ -312,6 +367,13 @@ Next to him were those mighty car-warriors Virata and Drupada; and next to them 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन हिंदॆ महारथ विराट-द्रुपदरू, तदनंतर नीलायुधरॊंदिगॆ नीलनू इद्दरु.
+
+नीलन अनंतर महारथ धृष्टकेतुवु चेदि-काशि-करूष-पौरवरिंद संवृतनागि निंतिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -338,6 +400,11 @@ Next to him were those mighty car-warriors Virata and Drupada; and next to them 
 <details><summary>Ganguli</summary>
 
 And next to Nila was the mighty car-warrior Dhrishtaketu, surrounded by the Chedis, the Kasis, the Karushas, and the Pauravas. And Dhrishtadyumna, and Sikhandin, with the Panchalas and the Prabhadrakas, and supported by other troops, were stationed in the middle, O Bharata, for battle. And thither also was king Yudhishthira the just, surrounded by his elephant division.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आ महासेनॆय मध्यदल्लि युद्धक्कॆंदु धृष्टद्युम्न-शिखंडियरु पांचाल-प्रभद्रकरॊंदिगॆ निंतिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -367,6 +434,11 @@ And next to Nila was the mighty car-warrior Dhrishtaketu, surrounded by the Ched
 And next to him were Satyaki, O king, and the five sons of Draupadi. And immediately next to them was Iravan.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिये गजसेनॆयिंद संवृतनागि धर्मराजनू, अनंतर सात्यकियू, द्रौपदिय ऐवरु पुत्ररू, अभिमन्युवू, अवन पक्कदल्लिये इरावाननू, अवन नंतर भैमसेनि (घटोत्कच) यू अनंतर महारथ केकयरू इद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु सात्यकी राजन् द्रौपद्याः पञ्च चात्मजाः।  
@@ -391,6 +463,11 @@ And next to him were Satyaki, O king, and the five sons of Draupadi. And immedia
 <details><summary>Ganguli</summary>
 
 And next to him were Bhimasena's son (Ghatotkacha) and those mighty car-warriors, the Kekayas. And next, on the left horn (of that array), was that best of men, viz., he who had for his protector, Janardana--that protector of the whole Universe. It was thus that the Pandavas formed their mighty counter-array for the destruction of thy sons and of those who had sided with them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग ऎडभागवन्नु सर्वजगत्तिन रक्षकनाद जनार्दननिंद रक्षणॆयन्नु पडॆद द्विपदरल्लि श्रेष्ठनु निंतिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -419,6 +496,11 @@ And next to him were Bhimasena's son (Ghatotkacha) and those mighty car-warriors
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति महाव्यूहवन्नु प्रतिव्यूहवागि रचिसि पांडवरु निन्न पुत्रर मत्तु अवर पक्षदल्लि सेरिदवर वधॆगागि सिद्धरादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -449,6 +531,11 @@ And next to him were Bhimasena's son (Ghatotkacha) and those mighty car-warriors
 <details><summary>Ganguli</summary>
 
 Then commenced the battle between thy troops and those of the foe striking one another, and in which cars and elephants mingled in the clash of combat. Large numbers of elephants and crowds of cars were seen everywhere, O king, to rush towards one another for purposes of slaughter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग परस्पररन्नु कॊल्लुवुदरल्लि निरतराद निन्नवरु मत्तु परर रथसंकुलगळ नडुवॆ युद्धवु प्रारंभवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -482,6 +569,11 @@ Then commenced the battle between thy troops and those of the foe striking one a
 And the rattle of innumerable cars rushing (to join the fray), or engaged separately raised a loud uproar, mingling with the beat of drums. And the shouts of the heroic combatants belonging to thy army and theirs, O Bharata, slaying one another in that fierce encounter, reached the very heavens."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अल्लल्लि अश्वसेनॆगळु रथसेनॆगळु परस्पररन्नु कॊल्लुवुदरल्लि तॊडगिरुवुदु कंडुबंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हयौघाश्च रथौघाश्च तत्र तत्र विशाम्पते ॥ २० ॥  
@@ -510,6 +602,13 @@ And the rattle of innumerable cars rushing (to join the fray), or engaged separa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ओडुत्तिरुव मत्तु पुनः पुनः बीळुत्तिरुव रथगळ तुमुल शब्धवु दुंदुभिस्वनगळॊंदिगॆ मिश्रितवायितु.
+
+भारत! परस्पररन्नु प्रहरिसि कॊल्लुत्तिरुव निन्नवर मत्तु अवर नरवीरर तुमुलवु आकाशवन्ने व्यापिसितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धावतां च रथौघानां निघ्नतां च पृथक् पृथक् ॥ २१ ॥  
@@ -521,6 +620,11 @@ And the rattle of innumerable cars rushing (to join the fray), or engaged separa
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भारत! दौड़ते तथा पृथक्-पृथक् प्रहार करते हुए रथसमूहोंका शब्द दुन्दुभियोंकी ध्वनिसे मिलकर और भी भयंकर हो गया। आपके और पाण्डवोंके घमासान युद्धमें परस्पर आघात-प्रत्याघात करनेवाले नरवीरोंका भयानक शब्द आकाशमें व्याप्त हो रहा था॥२१-२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भीष्मवध पर्वदल्लि तृतीययुद्धदिवसे परस्परव्यूहरचनॆ ऎन्नुव ऐवत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

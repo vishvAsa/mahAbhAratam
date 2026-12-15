@@ -22,6 +22,11 @@ title_full = "214 अर्जुनका पूर्वदिशाके त
 
 अर्जुनका पूर्वदिशाके तीर्थोंमें भ्रमण करते हुए मणिपूरमें जाकर चित्रांगदाका पाणिग्रहण करके उसके गर्भसे एक पुत्र उत्पन्न करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मणलूरिनल्लि चित्रांगदॆयन्नु कंडु अर्जुननु काममोहितनादुदु (1-16). अवळल्लि हुट्टिदवनु कुलद वारसनागबेकॆंब मणलूरेश्वरन निबंधनॆगॆ ऒप्पि अर्जुननु चित्रांगदॆयॊंदिगॆ मूरु वर्ष इद्दुदु (17-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "214 अर्जुनका पूर्वदिशाके त
 (Arjuna-vanavasa Parva continued)
 
 "Vaisampayana said, 'Then the son of the wielder of the thunderbolt narrated everything unto those Brahmanas (residing with him there), set out for the breast of Himavat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! वज्रधरात्मजनु अवॆल्लवन्नू ब्राह्मणरिगॆ वरदिमाडि, हिमवत्पर्वतद पक्कदिंद नडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Arriving at the spot called Agastyavata, he next went to Vasishtha's peak. Thence the son of Kunti proceeded to the peak of Bhrigu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेयनु अगस्त्यवट, वसिष्ठ पर्वत मत्तु भृगुतुंगगळिगॆ होगि अल्लि तन्नन्नु परिशुद्धिमाडिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -115,6 +130,11 @@ Arriving at the spot called Agastyavata, he next went to Vasishtha's peak. Thenc
 Purifying himself with ablutions and other rites there, that foremost of the Kurus gave away unto Brahmanas many thousands of cows and many houses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुसत्तमनु तीर्थस्थळगळल्लि द्विजरिगॆ सहस्रारु गोवु-निवेशनगळ दानवित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रददौ गोसहस्राणि सुबहूनि च भारत।  
@@ -143,6 +163,11 @@ Purifying himself with ablutions and other rites there, that foremost of the Kur
 <details><summary>Ganguli</summary>
 
 Thence that best of men proceeded to the sacred asylum called Hiranyavindu. Performing his ablutions there, that foremost of the sons of Pandu saw many holy regions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषसत्तमनु हिरण्यबिंदु तीर्थदल्लि स्नानमाडि पर्वतश्रेष्ठनन्नु मत्तु पुण्य प्रदेशगळन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -176,6 +201,11 @@ Thence that best of men proceeded to the sacred asylum called Hiranyavindu. Perf
 Descending from those heights that chief of men, O Bharata, accompanied by the Brahmanas, journeyed towards the east, desiring to behold the regions that lay in that direction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! पूर्वदिशॆयल्लि होगलिच्छिसिद आ भरतर्षभ नरश्रेष्ठनु ब्राह्मणरॊडनॆ अल्लिंद कॆळगिळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवतीर्य नरश्रेष्ठो ब्राह्मणैः सह भारत।  
@@ -201,6 +231,11 @@ Descending from those heights that chief of men, O Bharata, accompanied by the B
 <details><summary>Ganguli</summary>
 
 That foremost one of Kuru's race saw many regions of sacred waters one after another. And beholding in the forest of Naimisha the delightful river Utpalini (full of lotuses) and the Nanda and the Apara Nanda, the far-famed Kausiki, and the mighty rivers Gaya and Ganga, and all the regions of sacred water, he purified himself, O Bharata, (with the usual rites), and gave away many cows unto Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! ऒंदॊंदागि आ कुरुसत्तमनु रम्य नैमिषारण्यद बळियल्लिद्द नदि उत्पलिनी, नंदा, अपरनंदा, यशस्विनी कौशिकी, महानदी, गया मत्तु गंगा मॊदलाद तीर्थगळन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -230,6 +265,11 @@ That foremost one of Kuru's race saw many regions of sacred waters one after ano
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति सर्व तीर्थगळन्नु मत्तु आश्रमगळन्नु नोडि, ब्राह्मणरिगॆ संपत्तुगळन्नित्तु तन्नन्नु पावनगॊळिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तीर्थानि सर्वाणि पश्यमानस्तथाऽऽश्रमान्।  
@@ -253,6 +293,15 @@ That foremost one of Kuru's race saw many regions of sacred waters one after ano
 <details><summary>Ganguli</summary>
 
 Whatever regions of sacred waters and whatever other holy palaces there were in Vanga and Kalinga, Arjuna visited all of them. Seeing them all and performing proper ceremonies, he gave away much wealth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंग, वंग[^bmr_01_207_207_1], कळिंग[^bmr_01_207_207_2]गळल्लि याव याव पुण्य तीर्थस्थळगळिवॆयो अवॆल्लवुगळिगू होदनु. अवुगळन्नु नोडि अल्लि विधिवत्तागि धनवन्नू दान माडिदनु.
+
+[^bmr_01_207_207_1]: ईगिन बंगाळ
+
+[^bmr_01_207_207_2]: ईगिन ऒदिशा
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -279,6 +328,11 @@ Whatever regions of sacred waters and whatever other holy palaces there were in 
 <details><summary>Ganguli</summary>
 
 Then, O Bharata, all those Brahmanas following the son of Pandu, bade him farewell at the gate of the kingdom of Kalinga and desisted from proceeding with him any further.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! कलिंगराष्ट्र द्वारदल्लि पांडवनन्नु अनुसरिसि बंदिद्द ब्राह्मणरु कौंतेयन अनुज्ञॆयंतॆ हिंदिरुगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -312,6 +366,11 @@ Then, O Bharata, all those Brahmanas following the son of Pandu, bade him farewe
 The brave Dhananjaya, the son of Kunti, obtaining their leave, went towards the ocean, accompanied by only a few attendants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शूर कुंतीपुत्र धनंजयनु अवर अनुज्ञॆयन्नु पडॆदु कॆलवे सहायकरॊंदिगॆ सागरदवरॆगू प्रयाणिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु तैरभ्यनुज्ञातः कुन्तीपुत्रो धनंजयः।  
@@ -335,6 +394,11 @@ The brave Dhananjaya, the son of Kunti, obtaining their leave, went towards the 
 <details><summary>Ganguli</summary>
 
 Crossing the country of the Kalingas, the mighty one proceeded, seeing on his way diverse countries and sacred spots and diverse delightful mansions and houses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कलिंगवन्नू अल्लिय धर्म, रमणीय, प्रेक्षणीय देश प्रदेशगळन्नू दाटि प्रभुवु तापसरिंद उपशोभित महेंद्रपर्वतवन्नु नोडि, निधानवागि समुद्रतीरदल्लिद्द मणलूरिगॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -382,6 +446,13 @@ Beholding the Mahendra mountain adorned with the ascetics (residing there), he w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि सर्व पुण्य तीर्थक्षेत्रगळिगू भेटिनीडि आ महाबाहुवु मणलूरेश्वर[^bmr_01_207_207_3] धर्मज्ञ महीपति चित्रवाहननल्लिगॆ होदनु.
+
+[^bmr_01_207_207_3]: कन्नड भारत दर्शन संपुटदल्लि आ नगरद हॆसरु “मणीपूर” ऎंदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र सर्वाणि तीर्थानि पुण्यान्यायतनानि च।  
@@ -405,6 +476,11 @@ Beholding the Mahendra mountain adorned with the ascetics (residing there), he w
 <details><summary>Ganguli</summary>
 
 Beholding all the sacred waters and other holy places in that province, the strong-armed son of Pandu at last went, O king, to the virtuous Chitravahana, the ruler of Manipura. The king of Manipura had a daughter of great beauty named Chitrangada. And it so happened that Arjuna beheld her in her father's palace roving at pleasure. Beholding the handsome daughter of Chitravahana, Arjuna desired to possess her. Going unto the king (her father), he represented unto him what he sought.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ पुरदल्लि विहरिसुत्तिद्द अवन मगळु चारुदर्शनॆ चित्रांगद ऎन्नुव हॆसरुळ्ळवळन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -468,6 +544,11 @@ He said. 'Give away unto me thy daughter, O king!
 I am an illustrious Kshatriya's son.' Hearing this, the king asked him, 'Whose son art thou?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अ वरारोहॆ चैत्रवाहिनियन्नु नोडिद कूडले अवनु काममोहितनादनु मत्तु राजनल्लिगॆ होगि तन्न उद्देशवन्नु तिळिसिदनु. आग राजनु अवनिगॆ ई सांत्वपूर्वक मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिगम्य च राजानमवदत् स्वं प्रयोजनम्।  
@@ -518,6 +599,13 @@ Arjuna replied, 'I am Dhananjaya, the son of Pandu and Kunti.' The king, hearing
 To obtain a child, he underwent severe ascetic penances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ई कुलदल्लि प्रभंकर[^bmr_01_207_207_4] ऎंब हॆसरिन राजनिद्दनु. अपुत्रनाद अवनु संतानक्कागि उत्तम तपवन्नाचरिसिदनु.
+
+[^bmr_01_207_207_4]: कन्नड भारतदर्शनदल्लि ई राजन हॆसरु “प्रभंजन” ऎंदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाचाथ राजा स सान्त्वपूर्वमिदं वचः।  
@@ -543,6 +631,15 @@ To obtain a child, he underwent severe ascetic penances.
 <details><summary>Ganguli</summary>
 
 By his severe asceticism, O Partha, he gratified that god of gods, Mahadeva, the husband of Uma, that supreme Lord holding (the mighty bow called) Pinaka. The illustrious Lord granted him the boon that each successive descendant of his race should have one child only. In consequence of that boon only one child is born unto every successive descendant of this race. All my ancestors (one after another) had each a male child. I, however, have only a daughter to perpetuate my race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन उग्र तपस्सिनिंद मत्तु प्रणिपात[^bmr_01_207_207_5]दिंद शंकर ईश्वर महादेव उमापतियु संतुष्टनादनु.
+
+[^bmr_01_207_207_5]: ‘प्रणिपात’ ऎंदरेनु?
+
+भगवाननु अवनिगॆ कुलद ऒंदॊंदु पीळिगॆयल्लि ऒंदॊंदे संतानवागुत्तदॆ ऎंदु वरवन्नित्तनु. अंदिनिंद ई कुलदल्लि ऒंदे संतानवु आगुत्ता बंदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -587,6 +684,11 @@ By his severe asceticism, O Partha, he gratified that god of gods, Mahadeva, the
 But, O bull amongst men, I ever look upon this daughter of mine as my son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न पूर्वजरॆल्लरिगू पुत्ररु हुट्टिद्दरु. आदरॆ नन्न कुलदल्लि कन्यॆयु हुट्टिद्दाळॆ. अवळे ई कुलवन्नु मुंदुवरिसिकॊंडु होगुत्ताळॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकैकः प्रसवस्तस्माद् भवत्यस्मिन् कुले सदा।  
@@ -619,6 +721,13 @@ But, O bull amongst men, I ever look upon this daughter of mine as my son.
 <details><summary>Ganguli</summary>
 
 O bull of Bharata's race, I have duly made her a Putrika. Therefore, one amongst the sons that may be begotten upon her by thee, O Bharata, shall be the perpetuator of my race. That son is the dower for which I may give away my daughter. O son of Pandu, if them choosest, thou canst take her upon this understanding.' Hearing these words of the king, Arjuna accepted them all, saying, 'So be it.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! पुरुषोत्तम! अवळु नन्न पुत्रनॆंदे भाविसुत्तिद्देनॆ. विधिवत्तागि अवळु पुत्रिकॆयंतिद्दाळॆ.
+
+पांडव! निन्निंद अवळल्लि हुट्टुववनु ई कुलद वारसनागलि. इदु नन्न शुल्क. इदक्कॆ ऒप्पिगॆयिद्दरॆ अवळन्नु स्वीकरिसु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -660,6 +769,13 @@ O bull of Bharata's race, I have duly made her a Putrika. Therefore, one amongst
 Taking Chitravahana's daughter (as his wife), the son of Kunti resided in that city for three years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये आगलॆंदु प्रतिज्ञॆमाडि अवनु आ कन्यॆयन्नु स्वीकरिसिदनु. कौंतेयनु आ नगरदल्लि मूरु वर्षगळ पर्यंत वासिसिदनु[^bmr_01_207_207_6].”
+
+[^bmr_01_207_207_6]: कन्नड भारत दर्शन संपुटदल्लि चित्रांगदॆयु धनंजयनिंद अवनिगॆ अनुरूप मगनन्नु पडॆदु चित्रवाहननिगॆ अतीव संतोषवन्नु तंदळु; मत्तु धनंजयनु मगन शिरस्सन्नु आघ्राणिसि, चित्रवाहनन अनुमतियन्नु पडॆदु मुंदॆ प्रयाण माडिदनु ऎंदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तथेति प्रतिज्ञाय तां कन्यां प्रतिगृह्य च।  
@@ -699,6 +815,11 @@ When Chitrangada at last gave birth to a son, Arjuna embraced that handsome prin
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उसके गर्भसे पुत्र उत्पन्न हो जानेपर उस सुन्दरीको हृदयसे लगाकर अर्जुनने विदा ली तथा राजा चित्रवाहनसे पूछकर वे पुनः तीर्थोंमें भ्रमण करनेके लिये चल दिये॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतद आदिपर्वदल्लि अर्जुनवनवासपर्वदल्लि चित्रांगदसंगम ऎन्नुव इन्नूराएळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -20,6 +20,11 @@ title_full = "193 पाण्डवों और कुन्तीका द�
 
 पाण्डवों और कुन्तीका द्रुपदके घरमें जाकर सम्मानित होना और राजा द्रुपदद्वारा पाण्डवोंके शील-स्वभावकी परीक्षा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रुपदन मनॆगॆ पांडवरु औतणक्कॆ होदुदु (1-4). पांडवरन्नु गुरुतिसलु द्रुपदनु अनेक वस्तुगळन्नु ऒट्टुहाकिसिदुदु (5-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "193 पाण्डवों और कुन्तीका द�
 (Vaivahika Parva continued)
 
 "Vaisampayana continued, 'The messenger said, 'King Drupada hath, in view of his daughter's nuptials prepared a good feast for the bride-groom's party. Come ye thither after finishing your daily rites. Krishna's wedding will take place there. Delay ye not. These cars adorned with golden lotuses drawn by excellent horses are worthy of kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दूतनु हेळिदनु: “वरन कडॆयवरिगागि राज द्रुपदनु औतणवन्नु एर्पडिसिद्दानॆ. सर्वकार्यगळन्नू पूरैसि नीवु कृष्णॆयॊडनॆ द्रुपदन अरमनॆगॆ बरबेकु. तडमाडबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -76,6 +86,11 @@ _दूत बोला—_ महाराज द्रुपदने वि�
 <details><summary>Ganguli</summary>
 
 Riding on them, come ye into the abode of the king of the Panchalas.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कांचनपद्मचित्रगळिंद अलंकृत अश्वगळु ऎळॆयुव, वसुधाधिपरिगॆ अर्ह रथगळु इल्लिवॆ. नीवॆल्लरू अवुगळन्नु एरि पांचालराजन निवेशनक्कॆ बन्नि.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -118,6 +133,11 @@ Riding on them, come ye into the abode of the king of the Panchalas.'
 "Vaisampayana continued, 'Then those bulls among the Kurus, dismissing the priest and causing Kunti and Krishna to ride together on one of those cars, themselves ascended those splendid vehicles and proceeded towards Drupada's place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नंतर कुरुपुंगवरु आ विशाल रथदल्लि मुंदॆ पुरोहितनन्नु कूरिसि तावू कुळितुकॊंडु हॊरटरु. कुंति मत्तु कृष्णॆ इब्बरू इन्नॊंदु रथदल्लि ऒट्टिगॆ कुळितरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रयाताः कुरुपुङ्गवास्ते  
@@ -150,6 +170,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Meanwhile, O Bharata, hearing from his priest the words that Yudhishthira had said, king Drupada, in order to ascertain the order to which those heroes belonged, kept ready a large collection of articles (required by the ordinance for the wedding of each of the four orders).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! धर्मराजनु हेळिद्दुदन्नु पुरोहितनिंद केळिद नंतर द्रुपदनु कुरुगळन्नु गुरुतिसुवुदक्कागि अनेक द्रव्यगळन्नु ऒट्टुहाकिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -196,6 +221,13 @@ Meanwhile, O Bharata, hearing from his priest the words that Yudhishthira had sa
 And he kept ready fruits, sanctified garlands, and coats of mail, and shields, and carpets, and kine, and seeds, and various other articles and implements of agriculture. And the king also collected, O monarch, every article appertaining to other arts, and various implements and apparatus of every kind of sport. And he also collected excellent coats of mail and shining shields, and swords and scimitars, of fine temper, and beautiful chariots and horses, and first-class bows and well-adorned arrows, and various kinds of missiles ornamented with gold. And he also kept ready darts and rockets and battle-axes and various utensils of war. And there were in that collection beds and carpets and various fine things, and cloths of various sorts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! फलगळु, सुंदरवागि हॆणॆद मालॆगळु, चर्म, वर्म, आसनगळु, हसुगळु, हग्गगळु, मत्तु कृषिगॆ संबंधिसिद इतर द्रव्यगळन्नु तरिसिद्दनु.
+
+शिल्प मत्तु व्यापारगळल्लि बळसुव अन्य सर्व वस्तुगळन्नू, क्रीडॆगळल्लि बळसुव सर्ववस्तुगळन्नू राजनु तरिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 फलानि माल्यानि च संस्कृतानि  
@@ -234,6 +266,13 @@ And he kept ready fruits, sanctified garlands, and coats of mail, and shields, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हॊळॆयुत्तिरुव रथ, अश्व, कवचगळु, महा खड्गगळु, चित्रणगळिंद कूडिद रथाश्वगळु, आरिसिद्द बिल्लुगळु, मुख्य बाणगळु, भल्लगळु, मत्तु कांचनभूषित शक्ति मुंतादवुगळन्नू तरिसिद्दनु.
+
+प्रासगळु, भुषुंडगळु, परशुगळु, मत्तु ऎल्ल तरहद संग्राम सामग्रिगळन्नू, हागॆये उत्तमवागि तयारिसल्पट्ट विविध शय्यासनगळन्नू तरिसिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -281,6 +320,11 @@ And he kept ready fruits, sanctified garlands, and coats of mail, and shields, a
 When the party went to Drupada's abode, Kunti taking with her the virtuous Krishna entered the inner apartments of the king. The ladies of the king's household with joyous hearts worshipped the queen of the Kurus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंतियु साध्वि कृष्णॆयन्नु करॆदुकॊंडु द्रुपदन अंतःपुरवन्नु प्रवेशिसिदळु. अल्लि उत्सुक स्त्रीयरु कौरवराजपत्निय उपचारदल्लि तॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुन्ती तु कृष्णां परिगृह्य साध्वी-  
@@ -308,6 +352,11 @@ When the party went to Drupada's abode, Kunti taking with her the virtuous Krish
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! भुजगेंद्रनंतॆ कॆत्तिद्द नीळ बाहुगळ ऎडभुजगळन्नु जिनद उत्तरीयदिंद मुच्चि सिंहविक्रांतरंतॆ नडॆदु बरुत्तिद्द आ महर्षभ पुरुषवीररन्नु तावु इद्दल्लिंदले नोडिद राज मत्तु राजन सर्व सचिवरू, राजपुत्ररू, सुहृदयरू, सर्व निखिल परिचारकरू अतीव हर्षितरादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +396,11 @@ When the party went to Drupada's abode, Kunti taking with her the virtuous Krish
 Beholding, O monarch, those foremost of men, each possessing the sportive gait of the lion, with deer-skins for their upper garments, eyes like unto those of mighty bulls, broad shoulders, and long-hanging arms like unto the bodies of mighty snakes, the king, and the king's ministers, and the king's son, and the king's friends and attendants, all became exceedingly glad. Those heroes sat on excellent seats, furnished with footstools without any awkwardness and hesitation. And those foremost of men sat with perfect fearlessness on those costly seats one after another according to the order of their ages. After those heroes were seated, well-dressed servants male and female, and skilful cooks brought excellent and costly viands worthy of kings on gold and silver plates.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ नराग्र वीररु अल्लिय महा वैभववन्नु नोडि स्वल्पवू विस्मितरागदे विशंकरागि पादपीठगळन्नु हॊंदिद्द उत्तम आसनगळल्लि वयस्सिगनुगुणवागि कुळितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तत्र वीराः परमासनेषु  
@@ -376,6 +430,11 @@ Beholding, O monarch, those foremost of men, each possessing the sportive gait o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुंदर शुभ्रवस्त्रगळन्नु धरिसिद अडुगॆयवरु तयारिसिद पार्थिवर भोजनक्कॆ योग्य ऎल्ला तरहद आहारवन्नु चिन्न मत्तु बंगारद पात्रॆगळल्लि सुंदर उडुपुगळन्नु धरिसिद्द दास दासियरु नीडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +470,11 @@ Beholding, O monarch, those foremost of men, each possessing the sportive gait o
 Then those foremost of men dined on those dishes and became well-pleased.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पुरुषप्रवीररु भोजनवन्नु मुगिसि, मनोकामदंतॆ विश्रांतिपडॆदु अल्लिरिसिद्द सर्व वस्तुगळन्नू नोडुत्ता सांग्रामिक वस्तुगळ कडॆगॆ आ वीररु नडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तत्र भुक्त्वा पुरुषप्रवीरा  
@@ -440,6 +504,11 @@ Then those foremost of men dined on those dishes and became well-pleased.
 And after the dinner was over, those heroes among men, passing over all other articles, began to observe with interest the various utensils of war. Beholding this, Drupada's son and Drupada himself, along with all his chief ministers of state, understanding the sons of Kunti to be all of royal blood became exceedingly glad.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु नोडिद द्रुपदन पुत्ररु, राज मत्तु जॊतॆगिद्द सर्व मंत्रिप्रमुखरू हृष्टरागि पार्थिव पुत्रपौत्र कुंतीसुतरन्नु उपचरिसिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तल्लक्षयित्वा द्रुपदस्य पुत्रो  
@@ -451,6 +520,11 @@ And after the dinner was over, those heroes among men, passing over all other ar
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जनमेजय! यह सब देखकर राजा द्रुपद, राजकुमार और सभी प्रधान मन्त्री बड़े प्रसन्न हुए और उनके पास जाकर उन्होंने अपने मनमें यही निश्चय किया कि ये राजकुमार कुन्तीदेवीके ही पुत्र हैं॥१५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि वैवाहिकपर्वदल्लि युधिष्ठिरादिपरीक्षणदल्लि नूराऎंभत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

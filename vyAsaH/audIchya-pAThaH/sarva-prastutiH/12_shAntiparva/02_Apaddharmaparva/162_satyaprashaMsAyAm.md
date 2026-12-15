@@ -14,6 +14,11 @@ title_full = "162 सत्यके लक्षण, स्वरूप और 
 
 सत्यके लक्षण, स्वरूप और महिमाका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सत्यद लक्षण, स्वरूप मत्तु महिमॆय वर्णनॆ (1-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "162 सत्यके लक्षण, स्वरूप और 
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Brahmanas and Rishis and Pitris and the gods all applaud the duty of truth. I desire to hear of truth. Discourse to me upon it, O grandsire!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! विप्रर्षिगळु, पितृगळु मत्तु देवतॆगळु धर्मदल्लि सत्यवन्ने प्रशंसिसुत्तारॆ. सत्यद कुरितु केळलु बयसुत्तेनॆ. अदर कुरितु हेळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ What are the indications, O king, of truth? How may it be acquired? What is gain
 "Bhishma said, 'A confusion of the duties of the four orders is never applauded. That which is called Truth always exists in a pure and unmingled state in every one of those four orders. With those that are good, Truth is always a duty. Indeed, Truth is an eternal duty. One should reverentially bow unto Truth. Truth is the highest refuge (of all). Truth is duty; Truth is penance; Truth is Yoga; and Truth is the eternal Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! सत्यद लक्षणवेनु? अदन्नु हेगॆ पडॆदुकॊळ्ळबहुदु? सत्यवन्नु पालिसुवुदरल्लि याव लाभविदॆ? अदु हेगिरुत्तदॆ ऎंदु हेळुत्तारॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं किं लक्षणं राजन् कथं वा तदवाप्यते।  
@@ -103,6 +118,11 @@ What are the indications, O king, of truth? How may it be acquired? What is gain
 Truth has been said to be Sacrifice of a high order. Everything rests upon Truth. I shall now tell thee the forms of Truths one after another, and its indications also in due order. It behoveth thee to hear also as to how Truth may be acquired. Truth, O Bharata, as it exists in all the world, is of thirteen kinds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भारत! नाल्कू वर्णदवर सम्मिश्रणवन्नु उत्तमवॆंदु हेळुवुदिल्ल. निर्विकार सत्यवु सर्ववर्णदवरल्लियू इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चातुर्वर्ण्यस्य धर्माणां संकरो न प्रशस्यस्ते।  
@@ -130,6 +150,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ब्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सत्पुरुषर धर्मवु सदा सत्यवे आगिदॆ. सत्यवु सनातन धर्मवु. सत्यक्के नमस्करिसबेकु एकॆंदरॆ सत्यवे परम गतियु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं सत्सु सदा धर्मः सत्यं धर्मः सनातनः।  
@@ -155,6 +180,11 @@ _भीष्मजीने कहा—_ भरतनन्दन! ब्र�
 The forms that Truth assumes are impartiality, self control, forgiveness, modesty, endurance, goodness, renunciation, contemplation, dignity, fortitude, compassion, and abstention from injury. These, O great monarch, are the thirteen forms of Truth. Truth is immutable, eternal, and unchangeable. It may be acquired through practices which do not militate against any of the other virtues. It may also be acquired through Yoga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यवे धर्म, तपस्सु मत्तु योगवु. सत्यवु सनातन ब्रह्मवु. सत्यवन्नु परम यज्ञवॆंदु हेळुत्तारॆ. सत्यदल्लिये ऎल्लवू प्रतिष्ठितगॊंडिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं धर्मस्तपो योगः सत्यं ब्रह्म सनातनम्।  
@@ -175,6 +205,11 @@ The forms that Truth assumes are impartiality, self control, forgiveness, modest
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ईग नानु सत्यद आचार मत्तु लक्षणगळन्नु यथावत्तागि हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचारानिह सत्यस्य यथावदनुपूर्वशः ।  
@@ -194,6 +229,11 @@ The forms that Truth assumes are impartiality, self control, forgiveness, modest
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये सत्यवु हेगॆ प्राप्तवागुत्तदॆ ऎन्नुवुदन्नू नीनु केळबेकु. भारत! सर्वलोकगळल्लि सत्यवु ई हदिमूरु विधगळल्लिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -220,6 +260,11 @@ The forms that Truth assumes are impartiality, self control, forgiveness, modest
 <details><summary>Ganguli</summary>
 
 When desire and aversion, as also lust and wrath, are destroyed, that attribute in consequence of which one is able to look upon one's own self and one's foe, upon one's good and one's evil, with an unchanging eye, is called impartiality.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! सत्य, समता, दमॆ, अमात्सर्य, क्षमॆ, लज्जॆ, सहनशीलनॆ, अनसूयतॆ, त्याग, ध्यान, आर्यत्व अंदरॆ श्रेष्ठ आचरणॆ, सतत स्थिरतॆयिंदिरुव धृति, मत्तु अहिंसा – ई हदिमूरु सत्यद आकारगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -249,6 +294,11 @@ When desire and aversion, as also lust and wrath, are destroyed, that attribute 
 Self-control consists in never wishing for another man's possessions, in gravity and patience and capacity to allay the fears of others in respect to one's own self, and immunity from disease.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू ऒंदे आगिद्दु, अविनाशियू अविकारियू आगिरुवुदे सत्य. सर्वधर्मगळिगू अविरोधवागिरुव योगदिंदले सत्यद प्राप्तियागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं नामाव्ययं नित्यमविकारि तथैव च।  
@@ -273,6 +323,11 @@ Self-control consists in never wishing for another man's possessions, in gravity
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न इष्टवागिरुववरल्लि मत्तु अनिष्ट शत्रुगळल्लि समनागिरुवुदे समतॆयु. इच्छॆ (राग), द्वेष हागू काम-क्रोधगळन्नु कळॆदुकॊळ्ळुवुदे समतॆयन्नु पडॆदुकॊळ्ळुव उपायवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -305,6 +360,13 @@ Self-control consists in never wishing for another man's possessions, in gravity
 It may be acquired through knowledge.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बेरॆयवर वस्तुगळन्नु बयसदे इरुवुदु, सदा गंभीरवागिरुवुदु मत्तु धैर्यदिंदिरुवुदु, भयवन्नु त्यजिसुवुदु मत्तु क्रोधवन्नु तणिसिकॊळ्ळुवुदु इवॆल्लवू दमॆय लक्षणगळु. इदु ज्ञानदिंद प्राप्तवागुत्तदॆ. [^bmr_12_156_156_1]
+
+[^bmr_12_156_156_1]: रोगशमनं ऎंब पाठांतरविदॆ (गीता प्रॆस्). आदरॆ इल्ल क्रोधशमनं ऎन्नुवुदे सरियॆंदु तोरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमो नान्यस्पृहा नित्यं गाम्भीर्यं धैर्यमेव च।  
@@ -328,6 +390,11 @@ It may be acquired through knowledge.
 <details><summary>Ganguli</summary>
 
 Devotion to the practice of liberality and the observance of all duties are regarded by the wise as constituting goodwill. One comes to acquire universal goodwill by constant devotion to truth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दान-धर्मगळन्नु माडुवाग मनस्सन्नु संयमदल्लिट्टुकॊळ्ळुवुदन्ने अमात्सर्य ऎंदु तिळिदवरु हेळुत्तारॆ. नित्यवू सत्यपालनॆयिंदले मनुष्यनु अमत्सरियागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -355,6 +422,11 @@ Devotion to the practice of liberality and the observance of all duties are rega
 As regards non-forgiveness and forgiveness, it should be stated that the attribute through which an esteemed and good man endures both what is agreeable and disagreeable, is said to be forgiveness. This virtue may well be acquired through the practice of truthfulness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रियवागिरली मत्तु अप्रियवागिरली अक्षम्यवादवुगळन्नू क्षमिसुवुदे क्षमॆ. सत्यवंत साधुविगे क्षमॆयु प्राप्तवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षमायाः क्षमायाश्च प्रियाणीहाप्रियाणि च।  
@@ -379,6 +451,13 @@ As regards non-forgiveness and forgiveness, it should be stated that the attribu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गाढवाद कल्याणवन्नु माडियू तन्नन्नु तानु हॊगळिकॊळ्ळदिरुववने लज्जावंतनु. प्रशांत मातु-मनस्सुगळिंद मत्तु धर्मदिंद लज्जॆयु प्राप्तवागुत्तदॆ. [^bmr_12_156_156_2]
+
+[^bmr_12_156_156_2]: कल्याणं कुरुते बाढं धीमान्न ग्लायते क्वचित्।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +486,11 @@ That virtue in consequence of which an intelligent man, contented in mind and sp
 That virtue owing to which one remains unchanged in happiness and misery is called fortitude. That wise man who desires his own good always practises this virtue. One should always practise forgiveness and devotedness to truth. That man of wisdom who succeeds in casting off joy and fear and wrath, succeeds in acquiring fortitude.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मार्थगळिगागि कष्टगळन्नु सहिसिकॊळ्ळुवुदन्ने तितिक्षा अथवा सहनशीलतॆ ऎन्नुत्तारॆ. लोकसंग्रहणार्थवागि अदन्नु पालिसबेकु. अदु धैर्यदिंद उपलब्धवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मार्थहेतोः क्षमते तितिक्षा क्षान्तिरुच्यते।  
@@ -426,6 +510,11 @@ That virtue owing to which one remains unchanged in happiness and misery is call
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विषयगळ कुरिताद स्नेहवन्नु त्यजिसुवुदे त्यागवु. राग-द्वेषगळन्नु कळॆदुकॊळ्ळुवुदरिंदले त्यागद सिद्धियागुत्तदॆ. अन्यथा इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +541,11 @@ That virtue owing to which one remains unchanged in happiness and misery is call
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्राणिगळ हितक्कागि प्रयत्नपूर्वकवागि शुभ कर्मगळन्नु निराकारनागि माडुत्तिरुवुदक्के आर्यता ऎंब हॆसरु. इदु अनुरागवन्नु तॊरॆयुवुदरिंदले प्राप्तवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्यता नाम भूतानां यः करोति प्रयत्नतः।  
@@ -475,6 +569,11 @@ That virtue owing to which one remains unchanged in happiness and misery is call
 <details><summary>Ganguli</summary>
 
 Abstention from injury as regards all creatures in thought, word, and deed, kindness, and gift, are the eternal duties of those who are good.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुख अथवा दुःखवॊदगिदाग मनोविकारहॊंददे इरुवुदर हॆसरु धृति. तन्न उन्नतियन्नु बयसुव प्राज्ञनु सदा तन्नल्लि धृतियन्निट्टुकॊंडिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -508,6 +607,11 @@ Abstention from injury as regards all creatures in thought, word, and deed, kind
 These thirteen attributes, though apparently distinct from one another, have but one and the same form, viz., Truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वथा क्षमियागिरबेकु मत्तु सत्य तत्परनागिरबेकु. हर्ष-भय-क्रोधगळन्नु कळॆदुकॊंड पंडितनु धृतियन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वथा क्षमिणा भाव्यं तथा सत्यपरेण च।  
@@ -532,6 +636,11 @@ These thirteen attributes, though apparently distinct from one another, have but
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्सु, मातु मत्तु कर्मगळिंद सर्वभूतगळिगू द्रोहवन्नॆसगदे इरुवुदु, दयॆ मत्तु दान इवु सत्पुरुषर सनातन धर्मवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -558,6 +667,11 @@ These thirteen attributes, though apparently distinct from one another, have but
 All these, O Bharata, support Truth and strengthen it. It is impossible, O monarch, to exhaust the merits of Truth. It is for these reasons that the Brahmanas, the Pitris, and the gods, applaud Truth. There is no duty which is higher than Truth, and no sin more heinous than untruth. Indeed, Truth is the very foundation of righteousness. For this reason, one should never destroy Truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ई हदिमूरु आकारगळ प्रत्येक प्रत्येक धर्मगळु सत्यद लक्षणगळे आगिवॆ. इवुगळु सत्यवन्ने आश्रयिसिवॆ मत्तु सत्यवन्ने वृद्धिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते त्रयोदशाकाराः पृथक् सत्यैकलक्षणाः।  
@@ -578,6 +692,11 @@ All these, O Bharata, support Truth and strengthen it. It is impossible, O monar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! सत्यद अनंत गुणगळन्नु हेळलु शक्यविल्ल. आदुदरिंद पितृगळु मत्तु देवतॆगळॊंदिगॆ विप्ररु सत्यवन्नु प्रशंसिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नान्तः शक्यो गुणानां च वक्तुं सत्यस्य पार्थिव।  
@@ -597,6 +716,11 @@ All these, O Bharata, support Truth and strengthen it. It is impossible, O monar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्यक्किंतलू परम धर्मविल्ल. सुळ्ळिगिंत परम पातकविल्ल. सत्यवे धर्मद स्थितियु. आदुदरिंद सत्यवन्नु ऎंदू लोपगॊळिसबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -629,6 +753,11 @@ All these, O Bharata, support Truth and strengthen it. It is impossible, O monar
 From Truth proceed gifts, and sacrifice with presents, as well as the threefold Agnihotras, the Vedas, and everything else that leads to righteousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दान, दक्षिणायुक्त यज्ञगळु, व्रताग्निहोमगळु, वेदगळु मत्तु अन्य धर्मनिश्चयगळिंद दॊरॆयुव फलवन्नु सत्यदिंदले पडॆदुकॊळ्ळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपैति सत्याद् दानं हि तथा यज्ञाः सदक्षिणाः।  
@@ -654,6 +783,13 @@ From Truth proceed gifts, and sacrifice with presents, as well as the threefold 
 Once on a time a thousand horse-sacrifices and Truth were weighed against each other in the balance. Truth weighed heavier than a thousand horse-sacrifices."'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहस्र अश्वमेधगळ फल मत्तु सत्य इवॆरडर तुलनॆ माडिदरॆ निश्चयवागियू सहस्र अश्वमेधगळिगिंत सत्यवे हॆच्चिनदागिरुत्तदॆ.” [^bmr_12_156_156_3]
+
+[^bmr_12_156_156_3]: सत्यमेव विशिष्यते।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वमेधसहस्रं च सत्यं च तुलया धृतम्।  
@@ -663,6 +799,11 @@ Once on a time a thousand horse-sacrifices and Truth were weighed against each o
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यदि एक ओर एक हजार अश्वमेध यज्ञोंको और दूसरी ओर एकमात्र सत्यको तराजूपर रखा जाय तो एक हजार अश्वमेध यज्ञोंकी अपेक्षा सत्यका ही पलड़ा भारी होगा॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि आपद्धर्म पर्वदल्लि सत्यप्रशंसा ऎन्नुव नूराऐवत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

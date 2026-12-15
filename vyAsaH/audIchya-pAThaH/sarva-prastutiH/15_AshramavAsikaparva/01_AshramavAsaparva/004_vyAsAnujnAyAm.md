@@ -14,6 +14,11 @@ title_full = "004 व्यासजीके समझानेसे युध
 
 व्यासजीके समझानेसे युधिष्ठिरका धृतराष्ट्रको वनमें जानेके लिये अनुमति देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वनक्कॆ होगलु धृतराष्ट्रनिगॆ अनुमतियन्नु नीडु ऎंदु व्यासनु युधिष्ठिरनिगॆ हेळिदुदु (1-18). युधिष्ठिरनु धृतराष्ट्रनिगॆ वनक्कॆ होगलु अनुमतियन्नित्तिदुदु (19-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "004 व्यासजीके समझानेसे युध
 "Vaisampayana said, 'Having received the king's permission, king Dhritarashtra of great energy then proceeded to his own palace, followed by Gandhari. With weakened strength and slow motion, that king of great intelligence walked with difficulty, like the leader, worn out with age, of an elephantine herd. He was followed by Vidura of great learning, and his charioteer Sanjaya, as also that mighty bowman Kripa, the son of Saradwata. Entering his mansion, O king, he went through the morning rites and after gratifying many foremost of Brahmanas he took some food. Gandhari conversant with every duty, as also Kunti of great intelligence, worshipped with offers of various articles by their daughters-in-law, then took some food, O Bharata. After Dhritarashtra had eaten, and Vidura also and others had done the same, the Pandavas, having finished their meals, approached and sat around the old king. Then the son of Amvika, O monarch, addressing Kunti's son who was seated near him and touching his back with his hand, said, 'Thou shouldst always, O delighter of the Kurus, act without heedlessness as regards everything connected with thy kingdom consisting of eight limbs, O foremost of rulers, and in which the claims of righteousness should ever be kept foremost. Thou art possessed, O son of Kunti, of intelligence and learning. Listen to me, O king, as I tell thee what the means are by which, O son of Pandu, the kingdom is capable of being righteously protected.
 
 Thou shouldst always, O Yudhishthira, honour those persons that are old in learning. Thou shouldst listen to what they would say, and act accordingly without any scruple. Rising at dawn, O king, worship them with due rites, and when the time comes for action, thou shouldst consult them about thy (intended) acts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “महाबाहो युधिष्ठिर! कुरुनंदन महात्म धृतराष्ट्रनु निनगॆ एनु हेळिदनो अदन्नु विचारिसदे माडु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -61,6 +71,11 @@ _व्यासजी बोले—_ महाबाहु युधिष्
 When, led by the desire of knowing what would be beneficial to thee in respect of thy measures, thou honourest them; they will, O son, always declare what is for thy good, O Bharata. Thou shouldst always keep thy senses, as thou keepest thy horses. They will then prove beneficial to thee, like wealth that is not wasted. Thou shouldst employ only such ministers as have passed the tests of honesty, (i.e., as are possessed of loyalty, disinterestedness, continence, and courage), as are hereditary officers of state, possessed of pure conduct, self-restrained, clever in the discharge of business, and endued with righteous conduct. Thou shouldst always collect information through spies in diverse disguises, whose faithfulness have been tasted, who are natives of thy kingdom, and who should not be known to thy foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्ररन्नु कळॆदुकॊंड मत्तु विशेषवागि वृद्धनागिरुव ई नृपतियु इन्नू बहळ काल ई कष्टवन्नु सहिसिकॊळ्ळलार ऎंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं हि वृद्धो नृपतिर्हतपुत्रो विशेषतः।  
@@ -80,6 +95,11 @@ When, led by the desire of knowing what would be beneficial to thee in respect o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! कारुण्यवन्नु तिळिदिरुव महाभागॆ प्राज्ञॆ गांधारियू कूड पुत्रशोकवन्नु अत्यंत धैर्यदिंद सहिसिकॊंडिद्दाळॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -104,6 +124,11 @@ When, led by the desire of knowing what would be beneficial to thee in respect o
 <details><summary>Ganguli</summary>
 
 Thy citadel should be properly protected with strong walls and arched gates.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानू कूड निनगॆ इदन्ने हेळुत्तिद्देनॆ. नन्न मातिनंतॆ माडु. राजनु वृथा इल्लि सायदंतॆ अवनिगॆ अनुज्ञॆयन्नु नीडु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -133,6 +158,11 @@ On every side the walls, with watch-towers on them standing close to one another
 Let thy purposes be accomplished through men whose families and conduct are well known. Thou shouldst always protect thy person also with care, in matters connected with thy food, O Bharata, as also in the hours of sport and eating and in matters connected with the garlands thou wearest and the beds thou liest upon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदिन राजर्षिगळ गतियंतॆ ई नृपनू कूड होगलि! ऎल्ल राजर्षिगळिगू अंत्यदल्लि वनवे आश्रयवु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजर्षीणां पुराणानामनुयातु गतिं नृपः।  
@@ -158,6 +188,11 @@ Let thy purposes be accomplished through men whose families and conduct are well
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अद्भुतकर्मि व्यासनु हीगॆ हेळलु राजा महातेजस्वि धर्मराज युधिष्ठिरनु अदक्कॆ प्रतियागि इंतॆंदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स तदा राजा व्यासेनाद्‌भुतकर्मणा।  
@@ -181,6 +216,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 The ladies of thy household should be properly protected, looked over by aged and trusted servitors, of good behaviour, well-born, and possessed of learning, O Yudhishthira.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नीने नमगॆ मान्यनु. नीने नम्म गुरु. नीने ई राज्यद मत्तु कुलद परायणनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -208,6 +248,11 @@ The ladies of thy household should be properly protected, looked over by aged an
 Thou shouldst make ministers of Brahmanas possessed of learning, endued with humility, well-born, conversant with religion and wealth, and adorned with simplicity of behaviour. Thou shouldst hold consultations with them. Thou shouldst not, however, admit many persons into thy consultations. On particular occasions thou mayst consult with the whole of thy council or with a portion of it. Entering a chamber or spot that is well protected (from intruders) thou shouldst hold thy consultation. Thou mayst hold thy consultation in a forest that is divested of grass. Thou shouldst never consult at night time. Apes and birds and other animals that can imitate human beings should all be excluded from the council chamber, as also idiots and lame and palsied individuals. I think that the evils that flow from the divulgence of the counsels of kings are such that they cannot be remedied.
 
 Thou shouldst repeatedly refer, in the midst of thy counsellors, to the evils that arise from the divulgence of counsels, O chastiser of foes, and to the merits that flow from counsels properly kept.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवान्! नानादरो राजन मग. अवनु नन्न गुरु. धर्मद प्रकार पुत्रनु तंदॆय निर्देशनदंतॆ नडॆयबेकागुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -240,6 +285,11 @@ Thou shouldst repeatedly refer, in the midst of thy counsellors, to the evils th
 Thou shouldst, O Yudhishthira, act in such a manner as to ascertain the merits and faults of the inhabitants of thy city and the provinces. Let thy laws, O king, be always administered by trusted judges placed in charge thereof, who should also be contented and of good behaviour. Their acts should also be ascertained by thee through spies. Let thy judicial officers, O Yudhishthira, inflict punishments, according to the law, on offenders after careful ascertainment of the gravity of the offences.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! हीगॆ हेळिद युधिष्ठिरनिगॆ धर्मभृतरल्लि श्रेष्ठ महातेजस्वी व्यासनु पुनः हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स तु तं प्राह व्यासो वेदविदां वरः।  
@@ -265,6 +315,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 They that are disposed to take bribes, they that are the violators of the chastity of other people's wives, they that inflict heavy punishments, they that are utterers of false speeches, they that are revilers, they that are stained by cupidity, they that are murderers, they that are doers of rash deeds, they that are disturbers of assemblies and the sports of others, and they that bring about a confusion of castes, should, agreeably to considerations of time and place, be punished with either fines or death. In the morning thou shouldst see those that are employed in making thy disbursements.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“महाबाहो! भारत! नीनु हेळिदुदु सरियादुदे. आदरॆ ई राजनु वृद्धाप्यवन्नु हॊंदिद्दानॆ. अंतिमावस्थॆयल्लिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतन्महाबाहो यथा वदसि भारत।  
@@ -288,6 +343,11 @@ They that are disposed to take bribes, they that are the violators of the chasti
 <details><summary>Ganguli</summary>
 
 After that thou shouldst look to thy toilet and then to thy food. Thou shouldst next supervise thy forces, gladdening them on every occasion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! इवनु नन्निंद मत्तु निन्निंद अनुमतियन्नु पडॆदु अवन इष्टदंतॆये माडलि. अवनिगॆ विघ्नवन्नुंटुमाडबेड!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -317,6 +377,11 @@ Thy evenings should be set apart for envoys and spies.
 The latter end of the night should be devoted by thee to settle what acts should be done by thee in the day. Mid-nights and mid-days should be devoted to thy amusements and sports. At all times, however thou shouldst think of the means for accomplishing thy purposes. At the proper time, adorning thy person, thou shouldst sit prepared to make gifts in profusion. The turns for different acts, O son, ceaselessly revolve like wheels. Thou shouldst always exert thyself to fill thy treasuries of various kinds by lawful means. Thou shouldst avoid all unlawful means towards that end. Ascertaining through thy spies who thy foes are that are bent on finding out thy laches, thou shouldst, through trusted agents, cause them to be destroyed from a distance. Examining their conduct, thou shouldst O perpetuator of Kuru's race, appoint thy servants. Thou shouldst cause all thy acts to be accomplished through thy servitors: whether they are appointed for those acts or not. The commandant of thy forces should be of firm conduct, courageous, capable of bearing hardships, loyal, and devoted to thy good. Artisans and mechanics, O son of Pandu, dwelling in thy provinces, should always do thy acts like kine and asses. Thou shouldst always, O Yudhishthira, be careful to ascertain thy own laches as also those of thy foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! समरदल्लि अथवा विधिपूर्वकवागि वनदल्लि मृत्युवन्नु हॊंदुवुदे राजर्षिगळ परम धर्म.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष एव परो धर्मो राजर्षीणां युधिष्ठिर।  
@@ -336,6 +401,11 @@ The latter end of the night should be devoted by thee to settle what acts should
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! निन्न तंदॆ पांडुवू कूड ई राजनन्नु गुरुवंतॆ शिष्यभावदिंद सेवॆगैयुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -364,6 +434,11 @@ The laches also of thy own men as also of the men of thy foes should equally be 
 Those men of thy kingdom, that are well skilled in their respective vocations, and are devoted to thy good, should be favoured by thee with adequate means of support. A wise king, O ruler of men, should always see that the accomplishments of his accomplished subjects might be kept up. They would then be firmly devoted to thee, seeing that they did not fall away from their skill.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अन्नद राशिगळिंद शोभितवाद दक्षिणायुक्त क्रतुगळन्नु माडि, इष्टवाद महाभोगगळन्नु भोगिसि पुत्ररन्नु पालिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रतुभिर्दक्षिणावद्भी रत्नपर्वतशोभितैः ।  
@@ -387,6 +462,11 @@ Those men of thy kingdom, that are well skilled in their respective vocations, a
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, Thou shouldst always ascertain the Mandalas that belong to thee, to thy foes, to neutrals, and to those that are disposed equally towards thee and thy foes, O Bharata. The Mandalas also of the four kinds of foes, of these called Atatayins, and of allies, and the allies of foes, should be distinguished by thee, O crusher of foes. The ministers of state, the people of the provinces, the garrisons of forts, and the forces, O foremost one of Kuru's race, may or may not be tampered with. (Thou shouldst, therefore, behave in such a manner that these may not be tampered with by thy foes). The twelve (enumerated above), O son of Kunti, constitute the principal concerns of kings. These twelve, as also sixty, having Ministers for their foremost, should be looked after by the king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु वनवासक्कॆ तॆरळिद्दाग हदिमूरु वर्षगळु इवनु तन्न मगनल्लिद्द विपुल राज्यवन्नु भोगिसिदनु मत्तु विविध संपत्तुगळन्नु दानवन्नागित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -414,6 +494,11 @@ Those men of thy kingdom, that are well skilled in their respective vocations, a
 Professors conversant with the science of politics call these by the name of Mandala.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! नरव्याघ्र! निन्न गुरुशुश्रूषॆयिंद मत्तु तन्न सेवकरिंद इवनु मत्तु यशस्विनी गांधारियरु अराधितरागिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया चायं नरव्याघ्र गुरुशुश्रूषयानघ।  
@@ -439,6 +524,11 @@ Professors conversant with the science of politics call these by the name of Man
 Understand, O Yudhishthira, that the six incidents (of peace, war, march, halt, sowing dissensions, and conciliation) depend upon these. Growth and diminution should also be understood, as also the condition of being stationary. The attributes of the sixfold incidents, O thou of mighty arms, as resting on the two and seventy (already enumerated), should also be carefully understood. When one's own side has become strong and the side of the foe his become weak, it is then, O son of Kunti, that the king should war against the foe and strive to will victory.
 
 When the enemy is strong and one's own side is weak, then the weak king, if possessed of intelligence, should seek to make peace with the enemy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! इदु इवन तपस्सिगॆ सरियाद कालवागिदॆ. निन्न तंदॆगॆ अनुमतियन्नु नीडु. इवनिगॆ निन्नमेलॆ स्वल्पवू कोपविल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -471,6 +561,11 @@ When the enemy is strong and one's own side is weak, then the weak king, if poss
 The king should collect a large store of articles (for his commissariat). When able to march out, he should on no account make a delay, O Bharata. Besides, he should on that occasion set his men to offices for which they are fit, without being moved by any other consideration.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि पार्थिव युधिष्ठिरनन्नु ऒप्पिसिदनु. कौंतेयनु हागॆये आगलॆंदु हेळलु व्यासनु वनक्कॆ हॊरटुहोदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावदुक्त्वा वचनमनुमान्य च पार्थिवम्।  
@@ -496,6 +591,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 (When obliged to yield a portion of his territories) he should give his foe only such land as does not produce crops in abundance. (When obliged to give wealth), he should give gold containing much base metal. (When obliged to give a portion of his forces), he should give such men as are not noted for strength. One that is skilled in treaties should, when taking land or gold or men from the foe, take what is possessed of attributes the reverse of this. In making treaties of peace, the son of the (defeated) king, should be demanded as a hostage, O chief of the Bharatas. A contrary course of conduct would not be beneficial, O son. If a calamity comes over the king, he should, with knowledge of means-and counsels, strive to emancipate himself from it. The king, O foremost of monarchs, should maintain the cheerless and the destitute (such as the blind, the deaf and dumb, and the diseased) among his people.
 
 Himself protecting his own kingdom, the king, possessed of great might, should direct all his efforts, either one after another or simultaneously, against his foes. He should afflict and obstruct them and seek to drain their treasury.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवान् व्यासनु हॊरटुहोद नंतर राज पांडुसुतनु वृद्धनाद तन्न तंदॆगॆ तलॆबागिसि मॆल्ल मॆल्लनॆ इंतॆंदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -525,6 +625,11 @@ Himself protecting his own kingdom, the king, possessed of great might, should d
 The king that desires his own growth should never injure the subordinate chieftains that are under his sway. O son of Kunti, thou shouldst never seek to war with that king who desires to conquer the whole Earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भगवान् व्यासनु एनु हेळिदनो, निन्न अभिप्रायवू एनिदॆयो, महेष्वास कृप मत्तु विदुररु, युयुत्सु-संजयरु एनु हेळुत्तारो अदरंतॆये नानु नडॆदुकॊळ्ळुत्तेनॆ. एकॆंदरॆ इवरॆल्लरू ननगॆ मान्यरु मत्तु ई कुलद हितैषिगळू आगिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाह भगवान् व्यासो यच्चापि भवतो मतम्।  
@@ -552,6 +657,11 @@ The king that desires his own growth should never injure the subordinate chiefta
 Thou shouldst seek to gain advantages by producing, with the aid of thy ministers, dissensions among his aristocracy and subordinate chieftains. A powerful king should never seek to exterminate weak kings, for these do good to the world by cherishing the good and punishing the wicked. O foremost of kings, thou shouldst live, adopting the behaviour of the cane. If a strong king advances against a weak one, the latter should make him desist, by adopting conciliation and other modes. If unable to stop the invader in this way, then he, as also those that are disposed to do him good, should fall upon the foe for battling with him. Indeed, with his ministers and treasury and citizens, he should thus adopt force against the invader. If battling with the foe becomes hopeless, then he should fall, sacrificing his resources one after another. Casting off his life in this way, he will attain to liberation from all sorrow.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपते! शिरसा नमस्करिसि निन्नल्लि इदॊंदन्नु बेडिकॊळ्ळुत्तिद्देनॆ. नीनु मॊदलु ऊटमाडु. अनंतर आश्रमद कडॆ होगुवियंतॆ!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं तु याचे नृपते त्वामहं शिरसा नतः।  
@@ -561,6 +671,11 @@ Thou shouldst seek to gain advantages by producing, with the aid of thy minister
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘किंतु नरेश्वर! इस समय आपके चरणोंमें मस्तक झुकाकर मैं यह प्रार्थना करता हूँ कि पहले भोजन कर लीजिये, फिर आश्रमको जाइयेगा’॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि आश्रमवासिकपर्वदल्लि आश्रमवासपर्वदल्लि व्यासानुज्ञा ऎन्नुव ऎंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

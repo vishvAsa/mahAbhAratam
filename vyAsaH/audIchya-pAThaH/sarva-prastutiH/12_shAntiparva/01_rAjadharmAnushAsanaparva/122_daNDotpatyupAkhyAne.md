@@ -14,6 +14,11 @@ title_full = "122 दण्डकी उत्पत्ति तथा उस�
 
 दण्डकी उत्पत्ति तथा उसके क्षत्रियोंके हाथमें आनेकी परम्पराका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दंडद उत्पत्ति मत्तु अदु क्षत्रियर कैयल्लि बंद परंपरॆयन्नु वर्णिसुव वसुहोम मत्तु मांधातर संवाद (1-55).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "122 दण्डकी उत्पत्ति तथा उस�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'In this connection is cited the old story that follows. There was among the Angas a king of great splendour, called Vasuhoma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ई विषयदल्लि पुरातन इतिहासवॊंदन्नु उदाहरिसुत्तारॆ. अंगदेशद राजरल्लि द्युतिमान् वसुहोम ऎन्नुववनु ख्यातनागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 That king was always engaged in acts of piety, and accompanied by his spouse he always practiced the most rigid penances. He repaired to the spot called Munjaprishtha held in high esteem by the Pitris and the celestial Rishis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महातपस्वियू धर्मनित्यनू आगिद्द आ राजनु पत्नियॊडनॆ देवर्षिगणपूजितवाद मुंजपृष्ठक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजा धर्मविन्नित्यं सह पत्न्या महातपाः।  
@@ -96,6 +111,15 @@ That king was always engaged in acts of piety, and accompanied by his spouse he 
 <details><summary>Ganguli</summary>
 
 There, on that peak of Himavat, near the golden mountains of Merit, (the great Brahmana here) Rama, sitting under the shade of a well-known banian, had tied his matted locks together. From that time, O monarch, the spot, which is a favourite haunt of Rudra, came to be called Munjaprishtha by Rishis of rigid vows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कनकपर्वत मेरुविन समीपद हिमायलय शिखरद मेलिद्द आ मुंचवटियल्लिये रामनु[^bmr_12_122_122_1] तन्न जटॆयन्नु तॆगॆयलु आदेशवन्नित्तिद्दनु.
+
+[^bmr_12_122_122_1]: परशुराम .
+
+राजेंद्र! अंदिनिंद कठोरव्रतनिष्ठ ऋषिगळु रुद्रसेवितवाद आ प्रदेशवन्नु मुंजपृष्ठ ऎंदे करॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -133,6 +157,11 @@ There, on that peak of Himavat, near the golden mountains of Merit, (the great B
 King Vasuhoma, residing in that spot, acquired many pious attributes and, having gained the esteem of the Brahmanas, came to be regarded as a celestial Rishi in holiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु अल्लि सदा अनेक श्रुतिमयगुणगळिंद युक्तनागिद्द अवनन्नु ब्राह्मणरू गौरविसतॊडगलु अवनु देवर्षिसदृशनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तत्र बहुभिर्युक्तस्तदा श्रुतिमयैर्गुणैः।  
@@ -164,6 +193,11 @@ King Vasuhoma, residing in that spot, acquired many pious attributes and, having
 One day, that crusher of foes, that friend of Sakra, viz., king Mandhatri of great soul, came to Vasuhoma on his mountain retreat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ अदीनात्मा शक्रन सख मत्तु सन्मानित महीपाल शत्रुकर्शन मांधातनु अल्लिगॆ आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं कदाचिददीनात्मा सखा शक्रस्य मानितः।  
@@ -187,6 +221,11 @@ One day, that crusher of foes, that friend of Sakra, viz., king Mandhatri of gre
 <details><summary>Ganguli</summary>
 
 Arrived there, Mandhatri, beholding king Vasuhoma of austere penances stood before the latter in an attitude of humility.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मांधातनादरो नराधिप वसुहोमन बळिसारि अवन कष्टकर तपस्सन्नु नोडि विनीतनागि निंतुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -220,6 +259,11 @@ Arrived there, Mandhatri, beholding king Vasuhoma of austere penances stood befo
 Vasuhoma offered unto his guest water to wash his feet, and the Arghya consisting of the usual articles, and enquired of him about the well-being or otherwise of his kingdom consisting of seven limbs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वसुहोमनू कूड गोवु-अर्घ्यगळन्नु राजनिगॆ निवेदिसि राज्यद अष्टांगगळ कुशलतॆय कुरितु प्रश्निसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसुहोमोऽपि राज्ञो वै पाद्यमर्घ्यं न्यवेदयत्।  
@@ -251,6 +295,11 @@ Vasuhoma offered unto his guest water to wash his feet, and the Arghya consistin
 After this, Vasuhoma addressed his royal guest who faithfully followed the practices of the righteous men of old, saying, 'What, O king, shall I do for thee?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ साधु-सत्पुरुषरु याव धर्ममार्गवन्नु अनुसरिसि नडॆयुत्तिद्दरो अदे मार्गदल्लि यथावत्तागि नडॆदुकॊळ्ळुत्तिद्द मांधातनन्नु वसुहोमनु प्रश्निसिदनु: “राजन्! निनगॆ नानु याव कार्यवन्नु माडिकॊडलि?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सद्भिराचरितं पूर्वं यथावदनुयायिनम् ।  
@@ -276,6 +325,11 @@ After this, Vasuhoma addressed his royal guest who faithfully followed the pract
 Thus addressed, O delighter of the Kurus, Mandhatri, that best of kings, highly gratified, answered Vasuhoma of great wisdom seated at his ease, in the following words.' [^g12_12_122_1_n1]
 
 [^g12_12_122_1_n1]: Jataharamadisat may also mean 'ordered the removal of his matted locks'--in other words, 'had a shame.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! परमप्रीतनाद मांधातनु कुळितिद्द महाप्राज्ञ राजसत्तम मसुहोमनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -308,6 +362,11 @@ Thus addressed, O delighter of the Kurus, Mandhatri, that best of kings, highly 
 "Mandhatri said, 'Thou hast, O king, studied all the doctrines of Vrihaspati. O best of men, the doctrines laid down by Usanas also are known to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! नीनु बृहस्पतिय मत सकलवन्नू अध्ययनमाडिरुवॆ. हागॆये औशनस शुक्राचार्यन शास्त्रवू निनगॆ तिळिदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहस्पतेर्मतं राजन्नधीतं सकलं त्वया।  
@@ -334,6 +393,11 @@ _मान्धाता बोले—_ राजन्! नरश्रे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नानु दंडद उत्पत्तियु हेगायितॆंदु केळबयसुत्तेनॆ. अदर मॊदलु यावुदु प्रपंचद रक्षणॆगॆ जागृतवागित्तु? अदन्नु परम श्रेष्ठवॆंदु एकॆ हेळुत्तारॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +426,11 @@ I desire to know what is the origin of Chastisement. What was awake before Chast
 [^g12_12_122_2_n1]: i.e., to acknowledge thee as a tutor.
 
 "Vasuhoma said, 'Listen, O king, as to how Chastisement, that upholder of the world, arose. The soul of righteousness, it is eternal, and was created for maintaining the due government of all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ दंडवु क्षत्रियन कैगॆ बंदुदु हेगॆ? महाप्राज्ञ! ननगॆ इदन्नु हेळु. नानु निनगॆ आचार्यवेतनवन्नु नीडुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -400,6 +469,11 @@ I desire to know what is the origin of Chastisement. What was awake before Chast
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वसुहोमनु हेळिदनु: “राजन्! प्रजाविनयरक्षणॆगागि लोकसंग्रहकारक सनातन धर्मद आत्मवागिरुव ई दंडवु हेगॆ हुट्टितॆन्नुवुदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन् यथा दण्डः सम्भूतो लोकसंग्रहः।  
@@ -423,6 +497,11 @@ _वसुहोम बोले—_ राजन्! दण्ड सम्प�
 <details><summary>Ganguli</summary>
 
 It hath been heard by us that once upon a time, the Grandsire of all the worlds, viz., the divine Brahman desiring to perform a sacrifice, failed to find a priest possessed of qualifications like himself. For this reason he conceived in his brain and held the foetus there for many long years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वलोकपितामह भगवान् ब्रह्मनु यज्ञमाडलु बयसिदाग तन्न समनानाद ऋत्विजनु अवनिगॆ काणसिगलिल्ल ऎंदु नावु केळिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -455,6 +534,11 @@ It hath been heard by us that once upon a time, the Grandsire of all the worlds,
 After a thousand years had passed away, the great god sneezed. In that act, the foetus fell from his head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ देवनु तन्न शिरस्सिनल्लिये अनेक वर्षगळ पर्यंत गर्भवन्नु धरिसिदनु. सहस्रवर्षगळु तुंबिदाग ब्रह्मनु शीनलु आ गर्भवु कॆळक्कॆ बिद्दितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गर्भं शिरसा देवो बहुवर्षाण्यधारयत्।  
@@ -485,6 +569,11 @@ After a thousand years had passed away, the great god sneezed. In that act, the 
 The divine being, O chastiser of foes, that thus took birth from Brahman was called by the name of Kshupa. Possessed of great powers, he became a lord of creatures. That Kshupa became the priest, O king, in the sacrifice of the high-souled Grandsire. Upon the commencement of that sacrifice, of Brahman, O best of kings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अरिंदम! अदरिंद क्षुप ऎंब हॆसरिन प्रजापतियु हुट्टिदनु. आ महात्मन यज्ञक्कॆ अवने ऋत्विजनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स क्षुपो नाम सम्भूतः प्रजापतिररिंदम।  
@@ -504,6 +593,13 @@ The divine being, O chastiser of foes, that thus took birth from Brahman was cal
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिवर्षभ! ब्रह्मन आ सत्रवु नडॆयुत्तिरलु हृष्टरूपप्रचारत्व[^bmr_12_122_122_2]दिंदागि दंडवु अंतर्हितवायितु.
+
+[^bmr_12_122_122_2]: हृष्टरूपप्रचारत्व ऎंदरॆ एनु? यज्ञवु प्रत्यक्षदर्शन प्रधानवागिद्दुदरिंद दंडवु अंतर्हितवायितु. ब्रह्मनु दृष्टरूपवाद यज्ञदीक्षॆयन्नु वहिसिरुवुदरिंद यज्ञवे ब्रह्मनिगॆ प्रधानकार्यवागिद्दुदरिंद, प्रजानियमरूपवाद अवनल्लिद्द दंडधर्मवु लुप्तवायितु (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -535,6 +631,11 @@ The divine being, O chastiser of foes, that thus took birth from Brahman was cal
 Chastisement disappeared in consequence of the visible form that the Grandsire was then obliged to assume. Chastisement having disappeared, a great confusion set in among all creatures. There was no longer any distinction between what should be done and what should not. All distinction, again, between clean and unclean food ceased. Men ceased to distinguish between what drink was allowable and what drink was otherwise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु अंतर्हितवागलु प्रजॆगळल्लि संकरवुंटायितु. कार्य-अकार्य मत्तु भोज्य-अभोज्यगळ्यावुवू तिळियदंतायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्नन्तर्हिते चापि प्रजानां संकरोऽभवत्।  
@@ -554,6 +655,11 @@ Chastisement disappeared in consequence of the visible form that the Grandsire w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पेयापेयागळ कुरितु इन्नेनु? परस्पररन्नु हिंसिसतॊडगिदरु. गम्यागम्यगळ विचारवू जनरल्लिरलिल्ल. परर ऐश्वर्यवन्नू तम्मदॆंदे भाविसतॊडगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -580,6 +686,11 @@ Chastisement disappeared in consequence of the visible form that the Grandsire w
 All creatures began to injure one another. There were no restraints in the matter of the union of the sexes. All idea of property ceased.
 
 All creatures began to rob, and snatching meat from one another. The strong began to slay the weak.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मांसद तुंडिगॆ कच्चाडुव नायिगळंतॆ परस्परर स्वत्तन्नु अपहरिसतॊडगिदरु. बलशालिगळु अबलरन्नु कॊंदरु. मर्यादॆये इल्लद स्वेच्छाचारवरु सर्वत्र व्यापिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -609,6 +720,15 @@ All creatures began to rob, and snatching meat from one another. The strong bega
 Nobody cherished the slightest consideration for his neighbour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग पितामहनु सनातन भगवंत विष्णुवन्नु पूजिसि, वरद देव महादेवनिगॆ इंतॆंदनु:
+
+“इल्लि नीनु अनुकंपवन्नु तोरिसुव कृपॆमाडबेकु. केवल संकरवु नडॆयदंतॆ उपायवन्नु तोरिसिकॊडबेकु.” [^bmr_12_122_122_3]
+
+[^bmr_12_122_122_3]: शंकर (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पितामहो विष्णुं भगवन्तं सनातनम्।  
@@ -636,6 +756,11 @@ Nobody cherished the slightest consideration for his neighbour.
 The Grandsire then, having worshipped the divine and eternal Vishnu, addressed that great boon-giving god, saying, 'It behoveth thee, O Kesava, to show mercy on the present occasion. Let it be so ordained by thee that the confusion that has occurred may disappear.' Thus addressed, that foremost of deities, armed with an enormous Sula, having reflected long, created his ownself into the form of Chastisement.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग स्वल्प काल ध्यानिसि, भगवान् शूलजटाधर देवसत्तमनु तन्निंदले तन्नन्नु दंडरूपदल्लि सृष्टिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स भगवान् ध्यात्वा चिरं शूलवरायुधः।  
@@ -659,6 +784,11 @@ The Grandsire then, having worshipped the divine and eternal Vishnu, addressed t
 <details><summary>Ganguli</summary>
 
 From that form, having Righteousness for its legs, the goddess Saraswati created Danda-niti (Science of Chastisement) which very soon became celebrated over the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ धर्मचरणगळ नीतियन्नु देवी सरस्वतियु रचिसिदळु. अ दंडनीतियु मूरु लोकगळल्लियू विश्रुतवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -686,6 +816,11 @@ From that form, having Righteousness for its legs, the goddess Saraswati created
 After this the great god armed with the enormous Sula, having again reflected for some time, appointed a few among the gods as the lords or rulers of their respective classes. It was then that he made the divine Indra of a thousand eyes the ruler of the deities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ शूलवरायुध भगवंतनु पुनः स्वल्प हॊत्तु ध्यानिसि ऒंदॊंदु समूहक्कू ऒब्बॊब्बरन्नु ईश्वररन्नागि माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयः स भगवान् ध्यात्वा चिरं शूलवरायुधः।  
@@ -709,6 +844,11 @@ After this the great god armed with the enormous Sula, having again reflected fo
 <details><summary>Ganguli</summary>
 
 Yama the son of Vivaswat was made the lord of the Pitris.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+साविर कण्णिनतॆ देवनन्नु देवतॆगळ ईश्वरनन्नागि माडिदनु. वैवस्वत यमनन्नु पितृगळ पतियन्नागि माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -736,6 +876,11 @@ Yama the son of Vivaswat was made the lord of the Pitris.
 Kuvera was made the lord of treasures and of all the Rakshasas. Meru was made the king of the mountains, and Ocean was made the lord of the rivers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनगळ मत्तु राक्षसर ईश्वरनन्नागि कुबेरनन्नु, पर्वतगळ पतियन्नागि मेरुवन्नु मत्तु नदिगळ पतियन्नागि महोदधियन्नु माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनानां राक्षसानां च कुबेरमपि चेश्वरम्।  
@@ -759,6 +904,11 @@ Kuvera was made the lord of treasures and of all the Rakshasas. Meru was made th
 <details><summary>Ganguli</summary>
 
 The puissant Varuna was installed into the sovereignty of the waters and the Asuras. Death was made the lord of life and all living things, and Fire was appointed as the lord of all things possessed of energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वरुणनन्नु नीरु मत्तु असुरर राज्यक्कॆ प्रभुवन्नागि माडिदनु. मृत्युवन्नु प्राणगळिगू तेजस्सुगळिगॆ यज्ञेश्वरनन्नू अधिपतिगळन्नागि माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -792,6 +942,11 @@ The puissant Varuna was installed into the sovereignty of the waters and the Asu
 The puissant Isana the high-souled and eternal Mahadeva, of three eyes, was made the lord of the Rudras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभुवु महात्म महादेव विशालाक्ष सनातन ईशाननन्नु रुद्रर रक्षकनन्नागि माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुद्राणामपि चेशानं गोप्तारं विदधे प्रभुम्।  
@@ -821,6 +976,11 @@ The puissant Isana the high-souled and eternal Mahadeva, of three eyes, was made
 <details><summary>Ganguli</summary>
 
 Vasishtha was made the lord of the Brahmanas, and Jatavedas was made the chief of the Vasus. Surya was made the lord of all luminous bodies, and Chandramas was made the king of Stars and constellations.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठनन्नु विप्रर, जातवेदसनन्नु वसुगळ, भास्करनन्नु तेजस्सुगळु मत्तु निशाकरनन्नु नक्षत्रगळ अधिपतिगळन्नागि माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -854,6 +1014,11 @@ Vasishtha was made the lord of the Brahmanas, and Jatavedas was made the chief o
 Ansumat was made the lord of all herbs, and the puissant and foremost of deities, viz., Kumara or Skanda, of twelve arms, was made the chief of all the spirits and ghostly beings (that wait upon Mahadeva).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंशुमंत चंद्रनन्नु ओषधिलतॆगळिगॆ अधिपतियन्नागि माडिदनु. हन्नॆरडु भुजगळ श्रेष्ठ प्रभु स्कंद कुमारनन्नु भूतगळ राजनन्नागि माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वीरुधामंशुमन्तं च भूतानां च प्रभुं वरम्।  
@@ -877,6 +1042,11 @@ Ansumat was made the lord of all herbs, and the puissant and foremost of deities
 <details><summary>Ganguli</summary>
 
 Time, possessing the seeds of both destruction and growth, was made the sovereign of all creatures as also of the four portions of Death (viz., weapons, diseases, Yama, and acts) and lastly of grief and joy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संहारविनयात्मकनाद सर्वेश कालनन्नु नाल्कुविधद मृत्युगळिगू. सुख-दुःखगळिगू अधिपतियन्नागि माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -909,6 +1079,15 @@ Time, possessing the seeds of both destruction and growth, was made the sovereig
 The Srutis declare that the supreme god Mahadeva, that lord of lords, O king, armed with Sula, is the chief of the Rudras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शूलपाणियु सर्वदेहगळ ईश्वरनॆंदू, राजराजनॆंदू, धनाधिपनॆंदू मत्तु सर्व रुद्रर अधिपतियॆंदू केळिद्देवॆ. [^bmr_12_122_122_4] [^bmr_12_122_122_5]
+
+[^bmr_12_122_122_4]: सर्वदेवस्तु (भारत दर्शन).
+
+[^bmr_12_122_122_5]: धनाधिपः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईश्वरः सर्वदेवस्तु राजराजो नराधिपः।  
@@ -932,6 +1111,13 @@ The Srutis declare that the supreme god Mahadeva, that lord of lords, O king, ar
 <details><summary>Ganguli</summary>
 
 The rod of chastisement was given to Brahmana's son of subsequent birth, viz., Kshupa, that lord of all creatures and the foremost one of all virtuous persons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु ब्रह्मन किरिय पुत्र क्षुपनन्नु ऎल्ल प्रजॆगळिगू मत्तु ऎल्ल धर्मात्मरिगू अधिपतियन्नागि माडिदनु. [^bmr_12_122_122_6]
+
+[^bmr_12_122_122_6]: तमेनं (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -959,6 +1145,11 @@ The rod of chastisement was given to Brahmana's son of subsequent birth, viz., K
 Upon the completion of that sacrifice according to due rites, Mahadeva, after doing proper reverence made over Chastisement, that protector of Righteousness, unto Vishnu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन यज्ञवु यथाविधियागि संपूर्णवागलु महादेवनु धर्मरक्षक महाविष्णुविगॆ सत्कृतवाद दंडवन्नु कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महादेवस्ततस्तस्मिन् वृत्ते यज्ञे यथाविधि।  
@@ -982,6 +1173,11 @@ Upon the completion of that sacrifice according to due rites, Mahadeva, after do
 <details><summary>Ganguli</summary>
 
 Vishnu gave it to Angiras; and Angiras, that foremost of ascetics, made it over to Indra and Marichi. Marichi gave it to Bhrigu. Bhrigu gave that rod intended for the protection of righteousness, unto all the Rishis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विष्णुवु अदन्नु अंगिरसनिगॆ कॊट्टनु. आ मुनिसत्तमनु अदन्नु इंद्र मत्तु मरीचरिगॆ कॊट्टनु. मरीचियु अदन्नु भृगुविगॆ कॊट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1011,6 +1207,13 @@ Vishnu gave it to Angiras; and Angiras, that foremost of ascetics, made it over 
 The Rishis gave it unto the Regents of the world, and the Regents made it over again to Kshupa.
 
 Kshupa then made it over to Manu the son of Surya. The deity of Sraddhas (viz., Manu), gave it unto his sons for the sake of true righteousness and wealth. Chastisement should be inflicted with discrimination, guided by righteousness and not by caprice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मसंहितवाद आ दंडवन्नु भृगुवु ऋषिगळिगू, ऋषिगळु लोकपालरिगू मत्तु लोकपालरु क्षुपनिगू कॊट्टरु.
+
+क्षुपनादरो अदन्नु आदित्य तनय मनु श्राद्धदेवनिगू श्राद्धदेवनु सूक्ष्मधर्मार्थकारणगळिंद तन्न पुत्ररिगू  नीडिदनु. सूर्यपुत्रनु रक्षणात्मकवाद अदन्नु मनुविगॆ नीडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1043,6 +1246,13 @@ Kshupa then made it over to Manu the son of Surya. The deity of Sraddhas (viz., 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मानुसारवागि न्यायान्यायगळन्नु विचारिसिये दंडवन्नु उपयोगिसबेकु. मनबंदंतॆ दंडवन्नु उपयोगिसबारदु. दुष्टरन्नु निग्रहिसुवुदे दंडद मुख्य उद्देश. हिरण्यदिंद बॊक्कसवन्नु तॊंबुवुदक्कागि अल्ल. अदॊंदु बाह्यक्रियॆयु मात्र. [^bmr_12_122_122_7]
+
+[^bmr_12_122_122_7]: दंडो (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विभज्य दण्डः कर्तव्यो धर्मेण न यदृच्छया।  
@@ -1071,6 +1281,11 @@ Kshupa then made it over to Manu the son of Surya. The deity of Sraddhas (viz., 
 <details><summary>Ganguli</summary>
 
 It is intended for restraining the wicked.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्पकारणक्कागि प्रजॆगळन्नु अंगविकलरन्नागि माडबारदु, मरण दंडनॆयन्नु नीडबारदु, शरीर पीडॆगळन्नु कॊडबारदु, देहत्यागमाडुवंतॆ माडबारदु, मत्तु देशदिंद हॊरहाकलू बारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1109,6 +1324,11 @@ It is intended for restraining the wicked.
 Fines and forfeitures are intended for striking alarm, and not for filling the king's treasury. The maiming of one's body or the infliction of death should not proceed from trivial causes. The infliction of physical pain by diverse means, hurling from tops of mountains, and banishment also, should not proceed from similar causes. Surya's son Manu gave the rod of chastisement (to his sons) for the protection of the world. Chastisement, in the hands of successive holders, remains awake, protecting all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई दंडवु अनुक्रमवागि प्रजॆगळन्नु रक्षिसुत्ता जागृतवागिरुत्तदॆ. इंद्रनु जागृतनागिरुत्तानॆ. भगवान् इंद्रनिंद विभावसु अग्नियु जागृतनागिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं ददौ सूर्यपुत्रस्तु मनुर्वै रक्षणार्थकम्।  
@@ -1134,6 +1354,11 @@ Fines and forfeitures are intended for striking alarm, and not for filling the k
 At the top of the scale, the divine Indra is awake (with the rod of chastisement); after him, Agni of blazing flames; after him, Varuna; after Varuna, Prajapati; after Prajapati, Righteousness whose essence consists of restraint, after Righteousness the son of Brahman, viz., the eternal Law; after Law, Energy is awake, employed in the act of protection; after Energy, the herbs (offered in sacrifices for supporting the gods and used as food and medicines); after the herbs, the mountains; after the mountains, all kinds of juices and their attributes; after these, the goddess Niriti; after Niriti, the planets and the luminous bodies in heaven; after these, the Vedas;
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नियिंद वरुणनू, वरुणनिंद प्रजापतियू, प्रजापतियिंद विनयात्मक धर्मनू जागृतरागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रो जागर्ति भगवानिन्द्रादग्निर्विभावसुः ।  
@@ -1153,6 +1378,11 @@ At the top of the scale, the divine Indra is awake (with the rod of chastisement
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मनिंद अदु ब्रह्मन पुत्र सनातन व्यवसायनिगॆ होयितु. व्यवसायनिंद तेजस्सु अदन्नु पडॆदुकॊंडु जागृतवागि प्रजॆगळन्नु परिपालिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1176,6 +1406,11 @@ At the top of the scale, the divine Indra is awake (with the rod of chastisement
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तेजस्सिनिंद ओषधिगळू, ओषधिगळिंद पर्वतगळू, वर्वतगळिंद रसगळू, पर्वतगळिंद रसगळू जागृतगॊंडवु. रसगुणगळिंद निरृतिदेवियू, निरृतियिंद ज्योतिस्सुगळू दंडवन्नु पडॆदु जागृतवादवु. ज्योतिस्सुगळिंद दंडवन्नु पडॆदुकॊंडु वेदगळु प्रतिष्ठितवादवु. वेदगळिंद प्रभु हयशिरनु अदन्नु पडॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यवसायात् ततस्तेजो जागर्ति परिपालयत्।  
@@ -1197,6 +1432,11 @@ At the top of the scale, the divine Indra is awake (with the rod of chastisement
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हयशिरनिंद प्रभु अव्यय पितामह ब्रह्मनु जागृतगॊंडनु. पितामहनिंद महादेव भगवान् शिवनु जागृतगॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1231,6 +1471,11 @@ At the top of the scale, the divine Indra is awake (with the rod of chastisement
 after the Vedas, the puissant form of Vishnu with equine head; after him, the almighty and eternal Grandsire, viz., Brahman; after the Grandsire, the divine and blessed Mahadeva; after Mahadeva, the Viswedevas; after them, the great Rishis; after the Rishis the divine Soma; after Soma, the deities who are all eternal; after the deities, know that the Brahmanas are awake.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिवनिंद विश्वेदेवतॆगळू, विश्वेदेवतॆगळिंद ऋषिगळू, ऋषिगळिंद भगवान् सोमनू, सोमनिंद सनातन देवतॆगळू, देवतॆगळिंद ब्राह्मणरू आ दंडवन्नु अनुक्रमवागि पडॆदुकॊंडु लोकद रक्षणॆयल्लि जागरूकरागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहान्महादेवो जागर्ति भगवान् शिवः।  
@@ -1258,6 +1503,11 @@ after the Vedas, the puissant form of Vishnu with equine head; after him, the al
 After the Brahmanas, the Kshatriyas are righteously protecting all creatures. The eternal universe, consisting of mobile and immobile creatures, is kept awake by the Kshatriyas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजरु ब्राह्मणरिंद दंडवन्नु पडॆदुकॊंडु क्षत्रिय धर्मानुसारवागि लोकवन्नु रक्षिसुत्तिद्दारॆ. क्षत्रियरिंदले सनातन स्थावर-जंगमगळू रक्षिसल्पट्टिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणेभ्यश्च राजन्या लोकान् रक्षन्ति धर्मतः।  
@@ -1281,6 +1531,13 @@ After the Brahmanas, the Kshatriyas are righteously protecting all creatures. Th
 <details><summary>Ganguli</summary>
 
 Creatures are kept awake in this world, and Chastisement is awake among them. Possessed of splendour resembling that of the Grandsire himself, Chastisement keeps together and upholds everything.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लि प्रजॆगळु जागृतवागिरुत्तारॆ. अवरल्लि दंडवु जागृतवागिरुत्तदॆ. पितमाहसम प्रभु दंडवु सर्ववन्नू मर्यादॆयॊळगॆ इडुत्तदॆ. [^bmr_12_122_122_8]
+
+[^bmr_12_122_122_8]: सर्वं संक्षिपते दंडः पितामहसमप्रभः। (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1308,6 +1565,11 @@ Creatures are kept awake in this world, and Chastisement is awake among them. Po
 Time, O Bharata, is always awake, in the beginning, the middle, and the end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! सर्वलोकद ईश्वर महादेव प्रजापति कालन समनाद दंडवु मॊदलू, मध्यदल्लियू मत्तु अंत्यदल्लियू जागृतवागिये इरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जागर्ति कालः पूर्वं च मध्ये चान्ते च भारत।  
@@ -1333,6 +1595,11 @@ Time, O Bharata, is always awake, in the beginning, the middle, and the end.
 The master of all the worlds, the lord of all creatures, the puissant and blessed Mahadeva, the god of gods, is always awake. He is called by these names also, viz., Kapardin, Sankara, Rudra, Bhava, Sthanu and the lord of Uma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवदेव शिव शर्व प्रभु कपर्दी शंकर रुद्र भव स्थाणु उमापतियु सततवू दंडरूपदल्लि जागृतनागिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवदेवः शिवः सर्वो जागर्ति सततं प्रभुः॥  
@@ -1356,6 +1623,11 @@ The master of all the worlds, the lord of all creatures, the puissant and blesse
 <details><summary>Ganguli</summary>
 
 Thus Chastisement also keeps awake in the beginning, the middle, and the end. A virtuous king should rule properly, guided by Chastisement.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ दंदवु आदिमध्यांत्यगळल्लियू विख्यातवागिदॆ. धर्मविदु भूमिपालनु दंडवन्नु बळसि यथान्यायवागि व्यवहरिसबेकु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1388,6 +1660,11 @@ Thus Chastisement also keeps awake in the beginning, the middle, and the end. A 
 "Bhishma continued, 'That person who listens to this teaching of Vasuhoma, and having listened to it conducts himself according to its tenure, is sure to obtain the fruition of all his wishes. I have now, O bull among men, told thee everything as to who Chastisement is, that restrainer of the universe which is governed by righteousness.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “याव नृपनु वसुहोमन ई अभिप्रायवन्नु केळुवनो मत्तु आचरणॆगॆ तरुवनो अवनु सकलविधद कामनॆगळन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतीदं वसुहोमस्य शृणुयाद् यो मतं नरः।  
@@ -1408,6 +1685,11 @@ _भीष्मजी कहते हैं—_ यधिष्ठिर! ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनुजर्षभ! भारत! धर्माक्रांतवागिरुव सर्वलोकगळन्नु नियंत्रिसुव दंडद कुरितु ऎल्लवन्नू निनगॆ हेळिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति ते सर्वमाख्यातं यो दण्डो मनुजर्षभ।  
@@ -1417,6 +1699,11 @@ _भीष्मजी कहते हैं—_ यधिष्ठिर! ज�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरश्रेष्ठ! भरतनन्दन! जो दण्ड सम्पूर्ण धार्मिक जगत्‌के नियमके भीतर रखनेवाला है, उसके सम्बन्धमें जितनी बातें हैं, उन्हें मैंने तुम्हें बता दीं॥५६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि शांति पर्वदल्लि राजधर्म पर्वदल्लि दंडोत्पत्त्युपाख्यान ऎन्नुव नूराइप्पत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

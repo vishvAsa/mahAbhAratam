@@ -14,6 +14,11 @@ title_full = "261 देवदूतद्वारा स्वर्गलो�
 
 देवदूतद्वारा स्वर्गलोकके गुण-दोषोंका तथा दोषरहित विष्णुधामका वर्णन सुनकर मुद्‌गलका देवदूतको लौटा देना एवं व्यासजीका युधिष्ठिरको समझाकर अपने आश्रमको लौट जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+देवदूतनु स्वर्गद गुण-दोषगळन्नु वर्णिसिदुदु (1-36). महा गुण-दोषगळिरुव स्वर्गवु तनगॆ बेडवॆंदु देवदूतनन्नु हिंदॆ कळुहिसि मुद्गलनु भत्त कुट्टुव वृत्तियन्नु तॊरॆदु ध्यानयोगदिंद परम सिद्धियन्नु पडॆदुदु (37-43). युधिष्ठिरनिगू तपस्सिनिंद राज्यवन्नु पडॆयुत्तीयॆ ऎंदु हेळि व्यासनु तॆरळिदुदु (44-47).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "261 देवदूतद्वारा स्वर्गलो�
 <details><summary>Ganguli</summary>
 
 "The messenger of the gods said, 'O great sage, thou art of simple understanding; since, having secured that celestial bliss which bringeth great honour, thou art still deliberating like an unwise person.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवदूतनु हेळिदनु: “महार्षे! निन्न बुद्धियु कॆलसक्कॆ बारदे इरुवंथहुदु! उत्तमवाद, गौरवान्वितवाद स्वर्गसुखवन्नु पडॆदु तिळियदे इरुववनंतॆ विमर्शिसुत्तिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -57,6 +67,11 @@ _देवदूत बोला—_ महर्षे! तुम्हार�
 <details><summary>Ganguli</summary>
 
 O Muni, that region which is known as heaven, existeth there above us. Those regions tower high, and are furnished with excellent paths, and are, O sage, always ranged by celestial cars.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मुने! स्वर्गवॆंदु करॆयल्पट्टिरुव लोकवु नम्म मेलॆ इदॆ. मेलॆ होगलु देवयानगळु ओडाडुव उत्तम मार्गविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -95,6 +110,11 @@ O Muni, that region which is known as heaven, existeth there above us. Those reg
 Atheists, and untruthful persons, those that have not practised ascetic austerities and those that have not performed great sacrifices, cannot repair thither.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुद्गल! तपस्सन्नु तपिसद तपस्वि, महायज्ञगळन्नु याजिसद पुरुष, सुळ्ळुहेळुवव, मत्तु नास्तिक इवरुगळु अल्लिगॆ होगलाररु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नातप्ततपसः पुंसो नामहायज्ञयाजिनः ।  
@@ -125,6 +145,11 @@ Atheists, and untruthful persons, those that have not practised ascetic austerit
 <details><summary>Ganguli</summary>
 
 Only men of virtuous souls, and those of subdued spirits, and those that have their faculties in subjection, and those that have controlled their senses, and those that are free from malice, and persons intent on the practice of charity; and heroes, and men bearing marks of battle, after having, with subdued senses and faculties, performed the most meritorious rites, attain those regions, O Brahmana, capable of being obtained only by virtuous acts, and inhabited by pious men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! धर्मात्मरु, जितात्मरु, शांतरु, दांतरु, मात्सर्यविल्लदवरु, दान-धर्मगळल्लि निरतरादवरु, शूररु, युद्धदल्लि गायद गुरुतन्नु पडॆद पुरुषरु, शम-दमगळिंद आत्मवन्नु नियंत्रणदल्लिट्टुकॊंडवरु, मत्तु ऒळ्ळॆयवरु पुण्यकृतरु वासिसुव आ लोकगळिगॆ होगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -160,6 +185,11 @@ Only men of virtuous souls, and those of subdued spirits, and those that have th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मुद्गल! अल्लि प्रत्येक प्रत्येकवागि देवतॆगळु, साध्यरु, विश्वेदेवरु, मरुतरु, महर्षिगळु, यम, धर्म, गंधर्वरु, हागॆये अप्सरॆयरु वासिसुव, बेकादुदन्नु नीडबल्ल, प्रकाश-तेजोमय शुभ लोकगळु अनेकविवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -227,6 +257,13 @@ There, O Mudgala, are established separately myriads of beautiful, shining, and 
 And there, O Mudgala, are the sacred gardens of the celestials, with Nandana at their head, where sport the persons of meritorious acts. And neither hunger, nor thirst, nor lassitude, nor fear, nor anything that is disgusting or inauspicious is there. And all the odours of that place are delightful, and all the breezes delicious to the touch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुद्गल! अल्लि मूवत्मूरु साविर योजनॆय विस्तीर्णदल्लि हिरण्मय पर्वतराज मेरुविदॆ. अल्लि पुण्यकर्मिगळु विहरिसुव नंदन मॊदलाद देव उद्यानगळिवॆ.
+
+अल्लि हसिवु, बायारिकॆ, दुःख, शीत, उष्णगळ भय, बीभत्स, अशुभ अथवा रोगवागली एनू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयस्त्रिंशत्सहस्राणि योजनानि हिरण्मयः ।  
@@ -261,6 +298,11 @@ And there, O Mudgala, are the sacred gardens of the celestials, with Nandana at 
 And all the sounds there are captivating, O sage, to the ear and the heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुने! अल्लि ऎल्लडॆयल्लियू मनोज्ञवाद सुगंध, ऎल्लॆडॆयल्लियू सुखस्पर्श, मत्तु ऎल्लॆडॆयिंदलू मनस्सिगॆ हिडियुव शब्धगळु केळिबरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बीभत्समशुभं वापि तत्र किंचिन्न विद्यते।  
@@ -282,6 +324,11 @@ And all the sounds there are captivating, O sage, to the ear and the heart.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि शोकविल्ल, वृद्धाप्यविल्ल, आयास परिदेवनॆगळिल्ल. मुने! स्वकर्मफलकारणवाद आ लोकवु ई रीतियिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -306,6 +353,11 @@ And all the sounds there are captivating, O sage, to the ear and the heart.
 <details><summary>Ganguli</summary>
 
 And neither grief, nor decrepitude, nor labour, nor repentance also is there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषरु तम्म सुकृतगळिंद अल्लिरुत्तारॆ. अल्लिरुववर शरीरगळु हॊळॆयुत्तिरुत्तवॆ. मौद्गल्य! इदु अवर स्वंत कर्मगळिंद हुट्टिरुवुदु. तंदॆतायियर कर्मगळिंदल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -333,6 +385,11 @@ And neither grief, nor decrepitude, nor labour, nor repentance also is there.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि बॆवरिल्ल, दुर्गंधविल्ल, मलविल्ल, मूत्रविल्ल. मुने! अल्लि धूळु अवर वस्त्रवन्नु हॊलसुमाडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न संस्वेदो न दौर्गन्ध्यं पुरीषं मूत्रमेव च।  
@@ -356,6 +413,11 @@ And neither grief, nor decrepitude, nor labour, nor repentance also is there.
 <details><summary>Ganguli</summary>
 
 That world, O Muni, obtained as the fruit of one's own acts, is of this nature.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर दिव्यसुगंधद मनोरम मालॆगळु मासुवुदिल्ल. ब्रह्मन्! ई तरहद विमानगळल्लि संचरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -389,6 +451,11 @@ That world, O Muni, obtained as the fruit of one's own acts, is of this nature.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महामुने! ईर्ष्यॆ, शोक, आयास, मोह, मात्स्यर्यगळन्नु तॊरॆदु स्वर्गवन्नु गॆद्दवरु अल्लि सुखवागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईर्ष्याशोकक्लमापेता मोहमात्सर्यवर्जिताः ।  
@@ -414,6 +481,11 @@ That world, O Muni, obtained as the fruit of one's own acts, is of this nature.
 Persons repair thither by virtue of their meritorious deeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुनिपुंगव! इवुगळ मेलॆ इन्नू अनेक दिव्य गुणान्वित लोकगळिवॆ. मेलॆ शक्रन लोकविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तथाविधानां तु लोकानां मुनिपुङ्गव।  
@@ -433,6 +505,11 @@ Persons repair thither by virtue of their meritorious deeds.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदर मेलॆ तेजोमयवाद शुभ ब्रह्मलोकविदॆ. ब्रह्मन्! अल्लि तम्म शुभकर्मगळिंद पूतराद ऋषिगळु होगुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -465,6 +542,11 @@ Persons repair thither by virtue of their meritorious deeds.
 And the persons of those that dwell there look resplendent, and this, O Mudgala, solely by virtue of their own acts, and not owing to the merits of father or mothers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि देवतॆगळिगू देवतॆगळाद ऋभव ऎन्नुववरु वासिसुत्तारॆ. अवर लोकगळु परतरवागिवॆ मत्तु देवतॆगळू अल्लि याजिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋभवो नाम तत्रान्ये देवानामपि देवताः।  
@@ -484,6 +566,11 @@ And the persons of those that dwell there look resplendent, and this, O Mudgala,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु तम्मदे प्रभॆयिंद बॆळगुत्तारॆ मत्तु जनरु बयसिदुदन्नु कॊडुत्तारॆ. अवरिगॆ स्त्रीयरिंदुंटागुव तापविरुवुदिल्ल. ऐश्वर्यवन्नु हॊंदिरुवुदिल्ल; मात्सर्यविरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -508,6 +595,11 @@ And the persons of those that dwell there look resplendent, and this, O Mudgala,
 <details><summary>Ganguli</summary>
 
 And there is neither sweat, nor stench, nor urine there. And, there, O Muni, dust doth not soils one's garments. And their excellent garlands, redolent of divine fragrance, never fade. And, O Brahmana, they yoke such cars as this (that I have brought). And, O mighty sage, devoid of envy and grief and fatigue and ignorance and malice, men who have attained heaven, dwell in those regions happily. And, O bull among Munis, higher and higher over such regions there are others endued with higher celestial virtues. Of these, the beautiful and resplendent regions of Brahma are the foremost.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु आहुतिगळन्नु स्वीकरिसि वृद्धियागुवुदिल्ल. अमृतभोजनवन्नू माडिदवरल्ल. अवरु दिव्यशरीरवन्नु हॊंदिरुत्तारॆ. विग्रह मूर्तिगळल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -537,6 +629,11 @@ Thither, O Brahmana, repair Rishis that have been sanctified by meritorious acts
 And there dwell certain beings named Ribhus. They are the gods of the gods themselves. Their regions are supremely blessed, and are adored even by the deities. These shine by their own light, and bestow every object of desire. They suffer no pangs that women might cause, do not possess worldly wealth, and are free from guile. The Ribhus do not subsist on oblations, nor yet on ambrosia. And they are endued with such celestial forms that they cannot be perceived by the senses. And these eternal gods of the celestials do not desire happiness for happiness' sake, nor do they change at the revolution of a Kalpa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई सनातन देवर देवतॆगळु सुखवन्नु बयसि सुखदिंदिरुवुदिल्ल. अवरु कल्पगळु बदलागुवाग बदलागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न सुखे सुखकामास्ते देवदेवाः सनातनाः।  
@@ -560,6 +657,11 @@ And there dwell certain beings named Ribhus. They are the gods of the gods thems
 <details><summary>Ganguli</summary>
 
 Where, indeed, is their decrepitude or dissolution?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मुने! अवरिगॆ वृद्धाप्य, मृत्युवु ऎल्लिदॆ? प्रीति सुखगळू इल्ल. दुःख-सुखगळिल्लद अवरिगॆ राग-द्वेषगळु ऎल्लिंद?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -587,6 +689,11 @@ Where, indeed, is their decrepitude or dissolution?
 For them there is neither ecstasy, nor joy, nor happiness. They have neither happiness nor misery.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुद्गल! अवर परम गतियन्नु देवतॆगळु कूड बयसुत्तारॆ. आ परमसिद्धियन्नु पडॆयुवुदु कष्ट मत्तु कामगोचररिगॆ अगम्य.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवानामपि मौद्‌गल्य कांक्षिता सा गतिः परा।  
@@ -606,6 +713,11 @@ For them there is neither ecstasy, nor joy, nor happiness. They have neither hap
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अंथहवर संख्यॆ मूवत्तुमूरु. अवर लोकक्कॆ विधिपूर्वकवागि नियमगळिंद श्रेष्ठ दानमाडिदवरु होगुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -630,6 +742,11 @@ For them there is neither ecstasy, nor joy, nor happiness. They have neither hap
 <details><summary>Ganguli</summary>
 
 Wherefore should they have anger or aversion then, O Muni?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु माडिद दानगळ मूलक नीनू कूड प्रभॆयिंद द्योतिसल्पट्ट ई सुखवन्नु पडॆदिद्दीयॆ. तपस्सिनिंद सुकृतगळिंद पडॆद अदन्नु अनुभोगिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -657,6 +774,11 @@ Wherefore should they have anger or aversion then, O Muni?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विप्र! इदु स्वर्गलोकद नानाविधद सुखद गुणगळु. ईग निनगॆ हेळुव दोषगळ कुरितू केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् स्वर्गसुखं विप्र लोका नानाविधास्तथा।  
@@ -676,6 +798,11 @@ Wherefore should they have anger or aversion then, O Muni?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मुद्गल! दिवियल्लि मॊदले माडिद कर्मगळ फलवन्नु अल्लि अनुभविसबहुदे हॊरतु इतर कर्मगळन्नु माडलिक्कागुवुदिल्ल. हिंदिन कर्मगळ फलगळन्नु संपूर्णवागि अनुभविसबेकु मत्तु अदु मुगिद नंतर अल्लिंद पतनवन्नु हॊंदुत्तानॆ ऎन्नुवुदु नन्न प्रकार अल्लिय दोष.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -729,6 +856,11 @@ Thou also hast easily acquired that success by thy charities. Do thou, by effulg
 "Thus have I described unto thee the blessing of the celestial regions. Do thou now hear from me some of the disadvantages thereof. That in the celestial regions a person, while reaping the fruit of the acts he hath already performed, cannot be engaged in any others, and that he must enjoy the consequences of the former until they are completely exhausted, and, further, that he is subject to fall after he hath entirely exhausted his merit, form, in my opinion, the disadvantages of heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ श्रेष्ठ स्थानदल्लिद्दुकॊंडु, दीप्त श्रीयन्नु हॊंदिद्दु नंतर परितपिसुवुदु मत्तु दुःखपडुवुदन्नु नोडुवुदु दुष्कर.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंतोषः परीतापो दृष्ट्‌वा दीप्ततराः श्रियः।  
@@ -748,6 +880,11 @@ Thou also hast easily acquired that success by thy charities. Do thou, by effulg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆळगॆ बीळुववर संज्ञॆगळु मोहदिंद कूडिद्दु रजस्सिनिंद तुंबिरुत्तवॆ. बाडिहोगुत्तिरुव मालॆगळंतॆ बीळुत्तिरुववरन्नु भयवु कवियुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -774,6 +911,11 @@ Thou also hast easily acquired that success by thy charities. Do thou, by effulg
 The fall of a person whose mind hath been steeped in happiness, must, O Mudgala, be pronounced as a fault. And the discontent and regret that must follow one's stay at an inferior seat after one hath enjoyed more auspicious and brighter regions, must be hard to bear. And the consciousness of those about to fall is stupefied, and also agitated by emotions. And as the garlands of those about to fall fade away, fear invadeth their hearts. These mighty drawbacks, O Mudgala, extend even to the regions of Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुद्गल! ई दारुण दोषगळु ब्रह्मभवनदवरॆगू इदॆ. सुकृत मानवरु नाकलोकदल्लि अगणित गुणगळन्नु अनुभविसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आब्रह्मभवनादेते दोषा मौद्‌गल्य दारुणाः।  
@@ -793,6 +935,11 @@ The fall of a person whose mind hath been steeped in happiness, must, O Mudgala,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मुने! स्वर्गदिंद च्युतराद श्रेष्ठरु शुभानुशय योगदिंद मनुष्यरल्लि हुट्टुत्तारॆ. इदु इदर इन्नॊंदु गुण.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -819,6 +966,11 @@ The fall of a person whose mind hath been steeped in happiness, must, O Mudgala,
 In the celestial regions, the virtues of men who have performed righteous acts, are countless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लियू कूड आ सुमहाभागरु तिळिदवरागिद्दरॆ सुखगळिगॆ भागियागुत्तारॆ. इल्लदिद्दरॆ कॆळगॆ होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रापि स महाभागः सुखभागभिजायते।  
@@ -842,6 +994,11 @@ In the celestial regions, the virtues of men who have performed righteous acts, 
 <details><summary>Ganguli</summary>
 
 And, O Muni, this is another of the attributes of the fallen that, by reason of their merits, they take birth among men. And then they attain to high fortune and happiness. If one, however, cannot acquire knowledge here, one cometh by an inferior birth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लि माडिद कर्मगळन्नु मुंदिनदरल्लि अनुभविसुत्तारॆ. ब्रह्मन्! इदु कर्मभूमियागिद्दरॆ अदन्नु फलभूमियॆंदु तिळियुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -977,6 +1134,11 @@ Thus have I, O Mudgala, asked by thee, described all unto thee. Now, O pious one
 "Vyasa continued, 'Having heard this speech, Mudgala began to reflect in his mind. And having deliberated well, that best of Munis spake thus unto the celestial messenger, 'O messenger of the gods, I bow unto thee. Do thou, O sire, depart in peace. I have nothing to do with either happiness, or heaven having such prominent defects. Persons who enjoy heaven suffer, after all, huge misery and extreme regret in this world. Therefore, I do not desire heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुद्गल! ननगॆ केळिद ऎल्लवन्नू निनगॆ हेळिद्देनॆ. साधु! निनगॆ ऒळ्ळॆय अनुकंपविद्दरॆ तडमाडदे होगोण.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते सर्वमाख्यातं यन्मां पृच्छसि मुद्‌गल।  
@@ -1001,6 +1163,11 @@ Thus have I, O Mudgala, asked by thee, described all unto thee. Now, O pious one
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “इदन्नु केळिद मौद्गल्यनु मनस्सिनल्लिये विमर्शिसिदनु. विमर्शिसि आ मुनिश्रेष्ठनु देवदूतनिगॆ हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1027,6 +1194,11 @@ _व्यासजी कहते हैं—_ राजन्! देवद�
 I shall seek for that unfailing region repairing whither people have not to lament, or to be pained, or agitated.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“गॆळॆय! देवदूत! निनगॆ नमस्कारगळु. यथासुखवागि होगु. महादोष अथवा गुणगळिंद कूडिद स्वर्गदिंद ननगेनू कॆलसविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवदूत नमस्तेऽस्तु गच्छ तात यथासुखम्।  
@@ -1046,6 +1218,11 @@ I shall seek for that unfailing region repairing whither people have not to lame
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वर्गवन्नु भोगिसिद नंतर आ महादुःख मत्तु सुदारुण परितापद पतनविदॆ. आदुदरिंद ननगॆ स्वर्गवु बेकागिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1078,6 +1255,11 @@ I shall seek for that unfailing region repairing whither people have not to lame
 Thou hast described unto me these great defects belonging to the celestial regions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि शोकविल्लवो, व्यथॆयिल्लवो, चलनॆयिल्लवो केवल आ अत्यंतवाद स्थानद मार्गवागि होगलु बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र गत्वा न शोचन्ति न व्यथन्ति चलन्ति वा।  
@@ -1097,6 +1279,11 @@ Thou hast described unto me these great defects belonging to the celestial regio
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई मातुगळन्नाडि आ मुनियु देवदूतनन्नु कळुहिसिदनु. भत्तकुट्टुव वृत्तियन्नु बिट्टु उत्तम शांतियन्नु हॊंदिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1121,6 +1308,11 @@ Thou hast described unto me these great defects belonging to the celestial regio
 <details><summary>Ganguli</summary>
 
 Do thou now describe unto me a region free from faults.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निंदनॆ स्तुतिगळन्नु समनागि काणुत्ता, कल्लु कांचनगळन्नु समनागि काणुत्ता ज्ञानयोगदिंद शुद्धनागि ध्याननित्यनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1154,6 +1346,11 @@ Do thou now describe unto me a region free from faults.'
 Thereupon the celestial messenger said, 'Above the abode of Brahma, there is the supreme seat of Vishnu, pure, and eternal, and luminous known by the name of Para Brahma. Thither, O Brahmana, cannot repair persons who are attached to the objects of the senses: nor can those subject to arrogance, covetousness, ignorance, anger, and envy, go to that place. It is only those that are free from affection, and those free from pride, and those free from conflicting emotions, and those that have restrained their senses, and those given to contemplation and Yoga, that can repair thither.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ध्यानयोगदिंद बलवन्नु पडॆदु अनुत्तम बुद्धियन्नु पडॆदु निर्वाणलक्षणद शाश्वत परम सिद्धियन्नु पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्यानयोगाद् बलं लब्ध्वा प्राप्य बुद्धिमनुत्तमाम्।  
@@ -1184,6 +1381,11 @@ Thereupon the celestial messenger said, 'Above the abode of Brahma, there is the
 Having heard these words, the Muni bade farewell to the celestial messenger, and that virtuous one leading the Unchha mode of life, assumed perfect contentment. And then praise and dispraise became equal unto him; and a brickbat, stone, and gold assumed the same aspect in his eyes. And availing himself of the means of attaining Brahma, he became always engaged in meditation. And having obtained power by means of knowledge, and acquired excellent understanding, he attained that supreme state of emancipation which is regarded as Eternal. Therefore, thou also, O Kunti's son, ought not to grieve. Deprived thou hast truly been of a flourishing kingdom, but thou wilt regain it by thy ascetic austerities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! नीनु कूड शोकमाडबारदु. वृद्धियागुत्तिरुव राज्यदिंद परिभ्रष्टनागिद्दीयॆ. आदरॆ अदन्नु तपस्सिनिंद पडॆयुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् त्वमपि कौन्तेय न शोकं कर्तुमर्हसि।  
@@ -1203,6 +1405,11 @@ Having heard these words, the Muni bade farewell to the celestial messenger, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुखद नंतर दुःख मत्तु दुःखद नंतर सुख इवु ऒंदर नंतर ऒंदरंतॆ, गालिय चक्रदंतॆ तिरुगि बरुत्तिरुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1232,6 +1439,11 @@ Having heard these words, the Muni bade farewell to the celestial messenger, and
 <details><summary>Ganguli</summary>
 
 Misery after happiness, and happiness after misery, revolve by turns round a man even like the point of a wheel's circumference round the axle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमितविक्रम! हदिमूरुवर्षगळु कळॆद नंतर निन्न पितृपितामहर राज्यवन्नु पडॆयुत्तीयॆ. आदुदरिंद निन्न ई मानसिक ज्वरवन्नु कळॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1266,6 +1478,11 @@ After the thirteenth year hath passed away, thou wilt, O thou of immeasurable mi
 Vaisampayana continued "Having said this to Pandu's son, the worshipful Vyasa went back to his hermitage for the purpose of performing austerities."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पांडुनंदननिगॆ हीगॆ हेळि आ भगवान् धीमान् व्यासनु तपस्सिगॆ पुनः आश्रमद कडॆ नडॆदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्त्वा भगवान् व्यासः पाण्डवनन्दनम्।  
@@ -1275,6 +1492,13 @@ Vaisampayana continued "Having said this to Pandu's son, the worshipful Vyasa we
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! परम बुद्धिमान् भगवान् व्यास पाण्डुनन्दन युधिष्ठिरसे ऐसा कहकर तपस्याके लिये पुनः अपने आश्रमकी ओर चले गये॥५१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि व्रीहिद्रौणिकमाख्यान पर्वदल्लि मुद्गलदूतसंवाददल्लि इन्नूरानल्वत्तेळनॆय अध्यायवु.  
+इदु महाभारतद आरण्यक पर्वदल्लि व्रीहिद्रौणिकमाख्यान पर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-2/18, उपपर्वगळु-41/100, अध्यायगळु-544/1995, श्लोकगळु-18164/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

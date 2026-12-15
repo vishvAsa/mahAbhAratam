@@ -14,6 +14,11 @@ title_full = "041 राजा युधिष्ठिरका धृतरा
 
 राजा युधिष्ठिरका धृतराष्ट्रके अधीन रहकर राज्यकी व्यवस्थाके लिये भाइयों तथा अन्य लोगोंको विभिन्न कार्योंपर नियुक्त करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीमादिकर्मनियोग (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "041 राजा युधिष्ठिरका धृतरा
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'The royal son of Kunti, freed from grief and the fever of his heart, took his seat, with face eastwards, on excellent seat made of gold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “प्रजॆगळ देश-कालोचितवाद आ मातुगळन्नु केळि राजा युधिष्ठिरनु उत्तरपूर्वकवागि ई मातन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 On another seat, beautiful and blazing and made of gold, sat with face directed towards him, those two chastisers of foes, viz., Satyaki and Vasudeva. Placing the king in their midst, on his two sides sat Bhima and Arjuna upon two beautiful seats adorned with gems.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“इल्लि सेरिरुव ब्राह्मणपुंगवरु नम्मल्लिरुव गुणावगुणगळन्नु गमनिसदे केवल प्रीतियिंद नम्मन्नु गुणवंतरॆंदे प्रशंसिसिरुवुदरिंद पांडुपुत्रराद नावे ई लोकदल्लि धन्यरु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धन्याः पाण्डुसुता नूनं येषां ब्राह्मणपुङ्गवाः।  
@@ -94,6 +109,11 @@ On another seat, beautiful and blazing and made of gold, sat with face directed 
 <details><summary>Ganguli</summary>
 
 Upon a white throne of ivory, decked with gold, sat Pritha with Sahadeva and Nakula.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नावु निम्मॆल्लर अनुग्रहक्कॆ पात्ररागिद्देवॆंदु नन्न अभिप्रायवागिदॆ. असूयारहितराद नीवु नम्मन्नु गुणसंपन्नरॆंदु हेळिद्दीरि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -121,6 +141,11 @@ Upon a white throne of ivory, decked with gold, sat Pritha with Sahadeva and Nak
 Sudharman, and Vidura, and Dhaumya, and the Kuru king Dhritarashtra, each sat separately on separate seats that blazed with the effulgence of fire. Yuyutsu and Sanjaya and Gandhari of great fame, all sat down where king Dhritarashtra had taken his seat. The righteous-souled king, seated there, touched the beautiful white flowers, Swastikas, vessels full of diverse articles, earth, gold, silver, and gems, (that were placed before him).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज धृतराष्ट्रनु नन्न पितनू परम दैववू आगिद्दानॆ. ननगॆ प्रियवन्नुंटुमाडलु अपेक्षिसुववरु अवन शासनदंतॆये नडॆदुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रो महाराजः पिता मे दैवतं परम्।  
@@ -140,6 +165,11 @@ Sudharman, and Vidura, and Dhaumya, and the Kuru king Dhritarashtra, each sat se
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई महा ज्ञातिवधॆयन्नु माडि नानु इवन सलुवागिये जीविसिरुत्तेनॆ. आलसनागिरदे नित्यवू इवन शुश्रूषणॆयन्नु माडुवुदे नन्न कार्यवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -166,6 +196,11 @@ Sudharman, and Vidura, and Dhaumya, and the Kuru king Dhritarashtra, each sat se
 Then all the subjects, headed by the priest, came to see king Yudhishthira, bringing with them diverse kinds of auspicious articles. Then earth, and gold, and many kinds of gems, and all the things in profusion that were necessary for the performance of the coronation rite, were brought there. There were golden jars full to the brim (with water), and those made of copper and silver and earth, and flowers, and fried paddy, and Kusa grass, and cow's milk, and (sacrificial) fuel consisting of the wood of Sami, Pippala, and Palasa, and honey and clarified butter and (sacrificial) ladles made of Udumvara, and conches adorned with gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु सुहृदयराद निम्म अनुग्रहक्कॆ पात्रनागिरुवुदे आदरॆ धृतराष्ट्रन विषयदल्लि नीवु हिंदॆ हेगॆ नडॆदुकॊळ्ळुत्तिद्दरो ईगलू हागॆये नडॆदुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि चाहमनुग्राह्यो भवतां सुहृदां तथा।  
@@ -190,6 +225,11 @@ Then all the subjects, headed by the priest, came to see king Yudhishthira, brin
 <details><summary>Ganguli</summary>
 
 Then the priest Dhaumya, at the request of Krishna, constructed, according to rule, an altar gradually inclining towards the cast and the north.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ननगॆ, निमगॆ मत्तु ई जगत्तिगॆ इवने ऒडॆयनु. ई इडी पृथ्वि, पांडवरॆल्लरू मत्तु नीवू इदन्नु मनस्सिनल्लिट्टुकॊंडु नडॆदुकॊळ्ळबेकॆंदु नानु केळिकॊळ्ळुत्तिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -223,6 +263,11 @@ Then the priest Dhaumya, at the request of Krishna, constructed, according to ru
 <details><summary>Ganguli</summary>
 
 Causing the high-souled Yudhishthira then, with Krishna the daughter of Drupada, to be seated upon a handsome seat, called Sarvatobhadra, with firm feet and covered with tiger-skin and blazing with effulgence, began to pour libations of clarified butter (upon the sacrificial fire) with proper mantras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजरु मत्तु पौरजनपदद ऎल्लरू इष्टबंदंतॆ होगबहुदॆंदु कुरुनंदननु अनुमतियन्नित्तनु. कौरव्यनु भीमसेननन्नु युवराजनन्नागि नियमिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -259,6 +304,11 @@ Causing the high-souled Yudhishthira then, with Krishna the daughter of Drupada,
 Then he of Dasaratha's race, rising from his seat, took up the sanctified conch, poured the water it contained upon the head of that lord of earth, viz., Yudhishthira, the son of Kunti.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुप्तसलहॆगळिगॆ मत्तु निर्धारगळिगॆ मत्तु आरुगुण68गळ विषयवागि समालोचिसलु प्रीतिपात्रनाद बुद्धिसंपन्न विदुरनन्नु नियमिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्त्रे च निश्चये चैव षाड्‌गुण्यस्य च चिन्तने।  
@@ -283,6 +333,11 @@ Then he of Dasaratha's race, rising from his seat, took up the sanctified conch,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+माडबेकाद मत्तु माडबारद कार्यगळ कुरितु परिज्ञानवन्नु नीडलु मत्तु आदाय-वॆच्चगळ कुरितु समालोचिसलु वृद्ध-प्रामाणिक गुण संपन्ननाद संजयनन्नु नियोजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृताकृतपरिज्ञाने तथाऽऽयव्ययचिन्तने ।  
@@ -306,6 +361,11 @@ Then he of Dasaratha's race, rising from his seat, took up the sanctified conch,
 <details><summary>Ganguli</summary>
 
 The royal sage Dhritarashtra and all the subjects also did the same at the request of Krishna. The son of Pandu then, with his brothers, thus bathed with the sanctified water of the conch, looked exceedingly beautiful. Then Panavas and Anakas and drums were beaten.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बलद अळतॆगू, भत्य-वेतनगळ वितरणॆगू मत्तु कार्मिकर मेल्विचारणॆगू राजनु नकुलनन्नु नियमिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -333,6 +393,11 @@ The royal sage Dhritarashtra and all the subjects also did the same at the reque
 King Yudhishthira the just duly accepted the gifts made unto him by the subjects. Always giving away presents in profusion in all his sacrifices, the king honoured his subjects in return. He gave a thousand nishkas unto the Brahmanas that uttered (especial) benedictions on him. All of them had studied the Vedas and were endued with wisdom and good behaviour. Gratified (with gifts), the Brahmanas, O king, wished him prosperity and victory, and with voice melodious like that of swans, uttered his praises, saying, 'O Yudhishthira of mighty arms, by good luck, O son of Pandu, victory has been thine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुगळ आक्रमणक्कू दर्पदल्लिरुववरन्नु मर्दिसुवुदक्कू महाराज युधिष्ठिरनु फल्गुननन्नु नियोजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परचक्रोपरोधे च दुष्टानां चावमर्दने।  
@@ -352,6 +417,11 @@ King Yudhishthira the just duly accepted the gifts made unto him by the subjects
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजर वेदकार्यगळिगॆ मत्तु अन्य कार्यगळिगॆ पुरोहित धौम्यनन्नु आ परंतपनु नियमिसिकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -384,6 +454,11 @@ King Yudhishthira the just duly accepted the gifts made unto him by the subjects
 By good luck, O thou of great splendour, thou hast recovered thy position through prowess. By good luck, the wielder of Gandiva, and Bhimasena, and thyself, O king, and the two sons of Madri, are all well, having slain your foes and escaped with life from the battle, so destructive of heroes. Do thou, O Bharata, attend without delay to those acts that should next be done.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! नृपतियु सहदेवनन्नु नित्यवू समीपदल्लिद्दुकॊंडु तन्नन्नु रक्षिसुव कार्यवन्नु वहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवं समीपस्थं नित्यमेव समादिशत्।  
@@ -413,6 +488,11 @@ Thus adored by those pious men, king Yudhishthira the just, with his friends, be
 [^g12_12_41_1_n2]: Sami is the Acacia suma; Pippala is the Piper longum; and Palasa is the Butea frondosa. Udumvara is the Ficus glomerata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर प्रसन्नचित्तनाद महीपतियु यार्यारु याव्याव कर्मगळल्लि समर्थरॆंदु तिळिदु अदरंतॆये कार्यगळन्नु वहिसिकॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यान् यानमन्यद् योग्यांश्च येषु येष्विह कर्मसु।  
@@ -434,6 +514,13 @@ Thus adored by those pious men, king Yudhishthira the just, with his friends, be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परवीरघ्न धर्मात्मा धर्मवत्सल युधिष्ठिरनु विदुर-संजय मत्तु महामति युयुत्सुविगॆ ई रीति हेळिदनु:
+
+“बॆळगादॊडनॆये ऎद्दु ई नन्न तंदॆ राजन कार्यवॆल्लवन्नू यथावत्तागि माडिकॊडबेकागिरुवुदु निम्मॆल्लर कर्तव्यवागिरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -462,6 +549,11 @@ Thus adored by those pious men, king Yudhishthira the just, with his friends, be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पौर-जनपदर ऎल्ल कार्यगळन्नू राजन अप्पणॆयंतॆ नित्यवू पूर्णगॊळिसुवुदू निम्म कर्तव्यवागिरुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौरजानपदानां च यानि कार्याणि सर्वशः।  
@@ -471,6 +563,11 @@ Thus adored by those pious men, king Yudhishthira the just, with his friends, be
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘पुरवासियों और जनपदनिवासियोंके भी जो-जो कार्य हों, उन्हें इन्हीं महाराजकी आज्ञा लेकर पृथक्-पृथक् पूर्ण करना चाहिये’॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि भीमादिकर्मनियोग ऎन्नुव नल्वत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

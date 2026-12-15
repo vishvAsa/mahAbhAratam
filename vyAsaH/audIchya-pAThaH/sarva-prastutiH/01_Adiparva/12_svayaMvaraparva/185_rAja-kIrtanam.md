@@ -20,6 +20,11 @@ title_full = "185 धृष्टद्युम्नका द्रौपद�
 
 धृष्टद्युम्नका द्रौपदीको स्वयंवरमें आये हुए राजाओंका परिचय देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धृष्टद्युम्ननु स्वयंवरक्कॆ आगमिसिरुव राजरन्नु परिचयिसुवुदु (1-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -46,6 +51,11 @@ title_full = "185 धृष्टद्युम्नका द्रौपद�
 (Swayamvara Parva continued)
 
 "Dhrishtadyumna said, 'Duryodhana, Durvisaha, Durmukha and Dushpradharshana, Vivinsati, Vikarna, Saha, and Duhsasana; Yuyutsu and Vayuvega and Bhimavegarava; Ugrayudha, Valaki, Kanakayu, and Virochana, Sukundala, Chitrasena, Suvarcha, and Kanakadhwaja; Nandaka, and Vahusali, and Tuhunda, and Vikata; these, O sister, and many other mighty sons of Dhritarashtra--all heroes--accompanied by Karna, have come for thy hand.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृष्टद्युम्ननु हेळिदनु: “दुर्योधन, दुर्विषह, दुर्मुख, दुष्प्रधर्षण, विविंशति, विकर्ण, सह, दुःशासन, सम, युयुत्सु, वातवेग, भीमवेगधर, उग्रायुध, बलाकी, कनकायु, विरोचन, सुकुंडल, चित्रसेन, सुवर्च, कनकध्वज, नंदक, बाहुशालि, कुंडज, विकट – इवरु मत्तु धृतराष्ट्रन इन्नू अनेक महाबल वीर मक्कळु कर्णन जॊतॆगूडि निनगोस्कर आगमिसिद्दारॆ! इंथह नूरारु महात्म प्रसिद्ध क्षत्रियर्षभरु आगमिसिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -102,6 +112,17 @@ _धृष्टद्युम्नने कहा—_ बहिन! यह �
 <details><summary>Ganguli</summary>
 
 Innumerable other illustrious monarchs all bulls among Kshatriyas--have also come for thee. Sakuni, Sauvala, Vrisaka, and Vrihadvala,--these sons of the king Gandhara--have also come. Foremost of all wielders of weapons--the illustrious Aswatthaman and Bhoja, adorned with every ornament have also come for thee. Vrihanta, Manimana, Dandadhara, Sahadeva, Jayatsena, Meghasandhi, Virata with his two sons Sankha and Uttara, Vardhakshemi, Susarma, Senavindu, Suketu with his two sons Sunama and Suvarcha, Suchitra, Sukumara, Vrika, Satyadhriti, Suryadhwaja, Rochamana, Nila, Chitrayudha, Agsuman, Chekitana, the mighty Sreniman, Chandrasena the mighty son of Samudrasena, Jarasandha, Vidanda, and Danda--the father and son, Paundraka, Vasudeva, Bhagadatta endued with great energy, Kalinga, Tamralipta, the king of Pattana, the mighty car-warrior Salya, the king of Madra, with his son, the heroic Rukmangada, Rukmaratha, Somadatta of the Kuru race with his three sons, all mighty chariot-fighters and heroes, viz., Bhuri, Bhurisrava, and Sala, Sudakshina, Kamvoja of the Puru race, Vrihadvala, Sushena, Sivi, the son of Usinara, Patcharanihanta, the king of Karusha, Sankarshana (Valadeva), Vasudeva (Krishna) the mighty son of Rukmini, Samva, Charudeshna, the son of Pradyumna with Gada, Akrura, Satyaki, the high-souled Uddhava, Kritavarman, the son of Hridika, Prithu, Viprithu, Viduratha, Kanka, Sanku with Gaveshana, Asavaha, Aniruddha, Samika, Sarimejaya, the heroic Vatapi Jhilli Pindaraka, the powerful Usinara, all these of the Vrishni race, Bhagiratha, Vrihatkshatra, Jayadratha the son of Sindhu, Vrihadratha, Valhika, the mighty charioteer Srutayu, Uluka, Kaitava, Chitrangada and Suvangada, the highly intelligent Vatsaraja, the king of Kosala, Sisupala and the powerful Jarasandha, these and many other great kings--all Kshatriyas celebrated throughout the world--have come, O blessed one, for thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शकुनि, बल, वृषक, बृहद्बल गांधारराजन ऎल्ल सुतरू इल्लि समावेषगॊंडिद्दारॆ.
+
+सर्व शस्त्रभृतरल्लि श्रेष्ठ, महात्म अश्वत्थाम मत्तु भोज इब्बरू निनगागि समलंकृतरागि बंदिद्दारॆ.
+
+बृहंत, मणिमा, वीर्यवंत दंडधार, सहदेव, मागध मेघसंधि, तन्न इब्बरु-शंख मत्तु उत्तर-पुत्ररन्नॊडगूडिद विराट, वार्धक्षेमि (वृद्धक्षेमन मग जयद्रथ), सुवर्चा, राज सेनाबिंदु, तन्न सुवर्चस पुत्रनन्नॊडगूडिद अभिभू, सुमित्र, सुकुमार, वृक, सत्यधृति, सूर्यध्वज, रोचमान, नील, चित्रायुध, अंशुमान्, चेकितान, महाबल श्रेणिमान्, समुद्रसेनन प्रतापि पुत्र चंद्रसेन, जलसंध, पितापुत्र सुदंड मत्तु दंड, पौंड्रक, वासुदेव, वीर्यवान् भगदत्त, कलिंग, ताम्रलिप्त, पत्तनद अधिपति, पुत्ररिंदॊडगूडि महारथि मद्रराज, हागू वीर रुक्मांगद-रुक्मरथ इवरॆल्लरू इल्लि सेरिद्दारॆ.
+
+अल्लि कौरव्य सोमदत्त मत्तु अवन महारथि पुत्ररु, शूरत्रय भूरि, भूरिश्रव मत्तु शल, सुदक्षिण, कांबोज, कौरव दृढधन्व, बृहद्बल, सुषेण, मत्तु शिबि औशीनर मुंतादवरु आसीनरागिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -178,6 +199,11 @@ Innumerable other illustrious monarchs all bulls among Kshatriyas--have also com
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संकर्षण, वासुदेव, वीर्यवान् रौक्मिणेय, सांब, चारुदेष्ण, सारण, गद, अक्रूर, सात्यकि, महाबल उद्धव, कृतवर्म हार्दिक्य, पृथु मत्तु विपृथु, विढूरथ, कंक, समीक, सारमेजय, वीर वातपति, झिल्लि, पिंडारक, विक्रांत, उशीनर, ई ऎल्ल प्रख्यात वृष्णिगळू आगमिसिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहद्बलः सुषेणश्च शिबिरौशीनरस्तथा ।  
@@ -232,6 +258,15 @@ Innumerable other illustrious monarchs all bulls among Kshatriyas--have also com
 Endued with prowess, these will shoot the mark. And thou shalt choose him for thy husband who amongst these will shoot the mark.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगीरथ, बृहत्क्षत्र, सैंधव जयद्रथ, बृहद्रथ, बाह्लीक, महारथि शृतायु, उलूक, राज कैतव, चित्रांगद, शुभांगद, धृतिवंत वत्स राज, मत्तु कोसलाधिपति इवरॆल्लरू इल्लि नॆरॆदिद्दारॆ.
+
+भद्रे! इवरॆल्लरू मत्तु इन्नू अनेक नाना जनपदेश्वररु - भूमियल्लि प्रख्यात ऎल्ल क्षत्रियरू निन्नन्नु गॆल्ललु आगमिसिद्दारॆ.
+
+शुभे! निन्नन्नु गॆल्लुव उद्देशदिंद ई वीररु आ उत्तम लक्ष्यक्कॆ गुरियिट्टु बाणबिडुवरु. मत्तु नीनु आ लक्ष्यक्कॆ हॊडॆयुवनन्नु वरनन्नागि आरिसुवॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भागीरथो बृहत्क्षत्रः सैन्धवश्च जयद्रथः।  
@@ -248,6 +283,11 @@ Endued with prowess, these will shoot the mark. And thou shalt choose him for th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भगीरथवंशी बृहत्क्षत्र, सिन्धुराज जयद्रथ, बृहद्रथ, बाह्लीक, महारथी श्रुतायु, उलूक, राजा कैतव, चित्रांगद, शुभांगद, बुद्धिमान् वत्सराज, कोसलनरेश, पराक्रमी शिशुपाल तथा जरासंध—ये तथा और भी अनेक जनपदोंके शासक भूमण्डलमें विख्यात बहुत-से क्षत्रिय वीर तुम्हारे लिये यहाँ पधारे हैं। भद्रे! ये पराक्रमी नरेश तुम्हें पानेके उद्देश्यसे इस उत्तम लक्ष्यका भेदन करेंगे। शुभे! जो इस निशानेको वेध डाले, उसीका आज तुम वरण करना॥२१—२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि स्वयंवरपर्वदल्लि राजनामकीर्तनदल्लि नूराऎप्पत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "005 गहन वनके दृष्टान्तसे स�
 
 गहन वनके दृष्टान्तसे संसारके भयंकर स्वरूपका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विदुरनु बुद्धिमार्गद कुरितु हेळुत्ता संसारवन्नु गहन वनक्कॆ होलिसि धृतराष्ट्रनन्नु संतविसिदुदु (1-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "005 गहन वनके दृष्टान्तसे स�
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, ‘Tell me in detail everything about the ways of that intelligence by which this wilderness of duties may be safely covered.’
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “गहनवाद ई धर्मवन्नु बुद्धियिंदले अर्थमाडिकॊळ्ळबहुदादरॆ बुद्धिमार्गवन्नु ननगॆ विस्तारवागि ऎल्लवन्नू हेळु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _धृतराष्ट्रने कहा—_ विदुर! यह ज�
 "Vidura said, ‘Having bowed down to the Self-create, I will obey thy behest by telling thee how the great sages speak of the wilderness of life. A certain brahmana, living in the great world, found himself on one occasion in a large inaccessible forest teeming with beasts of prey.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “स्वयंभुविगॆ नमस्करिसि परम ऋषिगळु संसारवन्नु गहन अरण्यवॆंदु वर्णिसिरुवुदन्नु निनगॆ हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ते वर्तयिष्यामि नमस्कृत्वा स्वयम्भुवे।  
@@ -88,6 +103,11 @@ _विदुरजीने कहा—_ राजन्! मैं भगव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई महासंसारदल्लि वासिसुत्तिद्द ओर्व द्विजनु मांसाहारी मृगगळिंद तुंबिद्द दुर्गम वनवॊंदन्नु सेरिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -118,6 +138,11 @@ _विदुरजीने कहा—_ राजन्! मैं भगव�
 <details><summary>Ganguli</summary>
 
 It abounded on every side with lions and other animals looking like elephants, all of which were engaged in roaring aloud. Such was the aspect of that forest that Yama himself would take fright at it. Beholding the forest, the heart of the brahmana became exceedingly agitated. His hair stood on end, and other signs of fear manifested themselves, O scorcher of foes!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लकडॆगळिंद अति घोर सिंह, हुलि, आनॆ मत्तु करडिगळ महा गर्जनॆगळिंद कूडिद्द आ वनवु मृत्युविगू भयवन्नुंटुमाडुवंतित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -157,6 +182,11 @@ It abounded on every side with lions and other animals looking like elephants, a
 Entering it, he began to run hither and thither, casting his eyes on every point of the compass for finding out somebody whose shelter he might seek.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परंतप! अदन्नु नोडि परम उद्वेगवु अवन हृदयवन्नु आवरिसितु. रोमगळु निमिरि निंतु अनेक विकारगळन्नु अवनु अनुभविसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदस्य दृष्ट्वा हृदयमुद्वेगमगमत् परम् ॥ ५ ॥  
@@ -182,6 +212,11 @@ Entering it, he began to run hither and thither, casting his eyes on every point
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ वनदल्लि अल्लिंदिल्लिगॆ धाविसुत्ता आ विप्रनु ऎल्लियादरू रक्षणॆयु सिक्कीते ऎंदु ऎल्ल दिक्कुगळल्लियू नोडतॊडगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +249,11 @@ Entering it, he began to run hither and thither, casting his eyes on every point
 Wishing to avoid those terrible creatures, he ran in fright. He could not succeed, however, in distancing them or freeing himself from their presence. He then saw that that terrible forest was surrounded with a net, and that a frightful woman stood there, stretching her arms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भयपीडितनाद अवनु भयगळिल्लद ऒंदु दारियन्ने हिडिदु ओडतॊडगिदनु. आदरॆ आ विप्रनिगॆ बहळ दूर ओडलिक्कागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेषां छिद्रमन्विच्छन् प्रद्रुतो भयपीडितः ॥ ७ ॥  
@@ -239,6 +279,11 @@ Wishing to avoid those terrible creatures, he ran in fright. He could not succee
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कूडले आ घोर वनवु सुत्तलू बलॆयिंद आवृतवागिरुवुदन्नू, परम घोर स्त्रीयॊब्बळु तन्नॆरडु कैगळिंद बलॆयन्नु ऎळॆदु वनवन्नु मुच्चुत्तिरुवुदन्नु अवनु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +321,11 @@ Wishing to avoid those terrible creatures, he ran in fright. He could not succee
 That large forest was also encompassed by many five-headed snakes of dreadful forms, tall as cliffs and touching the very heavens. Within it was a pit whose mouth was covered with many hard and unyielding creepers and herbs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महावनवु पर्वतगळष्टु ऎत्तरवागिरुव ऐदु हॆडॆगळ नागगळिंदलू आकाशवन्नु मुट्टुव महा वृक्षगळिंदलू व्याप्तवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चशीर्षधरैर्नागैः शैलैरिव समुन्नतैः ॥ ९ ॥  
@@ -305,6 +355,11 @@ That large forest was also encompassed by many five-headed snakes of dreadful fo
 <details><summary>Ganguli</summary>
 
 The brahmana, in course of his wanderings, fell into that invisible pit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ वनद मध्यदल्लि हुल्लु मत्तु बळ्ळिगळिंद मुच्चि काणदंतिद्द बावियॊंदिद्दितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -338,6 +393,11 @@ The brahmana, in course of his wanderings, fell into that invisible pit.
 He became entangled in those clusters of creepers that were interwoven with one another, like the large fruit of a jack tree hanging by its stalk. He continued to hang there, feet upwards and head downwards. While he was in that posture, diverse other calamities overtook him. He beheld a large and mighty snake within the pit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निगूढवागिद्द आ बावियल्लि द्विजनु बिद्दनु. आदरॆ गट्टियाद बळ्ळिगळ बलॆयल्लि सिक्किहाकिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पपात स द्विजस्तत्र निगूढे सलिलाशये ॥ ११ ॥  
@@ -367,6 +427,11 @@ He became entangled in those clusters of creepers that were interwoven with one 
 <details><summary>Ganguli</summary>
 
 He also saw a gigantic elephant near its mouth. That elephant, dark in complexion, had six faces and twelve feet. And the animal gradually approached that pit covered with creepers and trees. About the twigs of the tree (that stood at the mouth of the pit), roved many bees of frightful forms, employed from before in drinking the honey gathered in their comb about which they swarmed in large numbers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दॊड्ड हलसिन हण्णु तन्न तॊट्टिनिंद हिडियल्पट्टु मरदल्लि नेताडुवंतॆ अवनु कालु मेलॆ मत्तु तलॆ कॆळगागि नेताडुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -405,6 +470,11 @@ He also saw a gigantic elephant near its mouth. That elephant, dark in complexio
 <details><summary>Ganguli</summary>
 
 Repeatedly they desired, O bull of Bharata’s race, to taste that honey which though sweet to all creatures could, however, attract children only. The honey (collected in the comb) fell in many jets below. The person who was hanging in the pit continually drank those jets.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ परिस्थितियल्लि कूड अवनिगॆ इन्नॊंदु उपद्रववु ऒदगि बंदितु. बाविय दडद मेलॆ दॊड्ड आनॆयॊंदन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -446,6 +516,13 @@ Repeatedly they desired, O bull of Bharata’s race, to taste that honey which t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदक्कॆ आरु मुखगळिद्दवु. कप्पागियू बिळुपागियू इत्तु. अदक्कॆ हन्नॆरडु कालुगळिद्दवु. अदु बळ्ळि-मरगळिंद तुंबिद्द आ बाविय कडॆ क्रमेण बरुत्तित्तु.
+
+अवनु नेतुबिद्दिद्द मरद रॆंबॆगळ शापोपशाखॆगळल्लि नानारूपद, घोररूपद, भयवन्नुंटुमाडुव जेनुहुळुगळु गूडुकट्टिद्दवु. मॊदले संग्रहिसिद्द जेनुतुप्पवन्नु अवुगळु सवियुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रमेण परिसर्पन्तं वल्लीवृक्षसमावृतम् ॥ १५ ॥  
@@ -483,6 +560,11 @@ Repeatedly they desired, O bull of Bharata’s race, to taste that honey which t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! जीविगळिगॆ स्वादनीयवाद मत्तु बालकरिगॆ तृप्तियन्नीडुव आ जेनुतुप्पवन्नु अवुगळु पुनः पुनः हीरुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयो भूयः समीहन्ते मधूनि भरतर्षभ ॥ १७ ॥  
@@ -517,6 +599,11 @@ Repeatedly they desired, O bull of Bharata’s race, to taste that honey which t
 <details><summary>Ganguli</summary>
 
 Employed, in such a distressful situation, in drinking that honey, his thirst, however, could not be appeased.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ जेनुगूडुगळिंद धाराकारवागि बहळष्टु जेनुतुप्पवु सुरियुत्तिद्दु. अल्लि नेताडुत्तिद्द आ ब्राह्मणनु जेनुतुप्पिन धारॆयन्नु कुडियुत्तिद्दनु. संकटदल्लिद्दरू जेनुतुप्पवन्नु कुडियुत्तिद्द अवनिगॆ तृप्तिये आगलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -555,6 +642,11 @@ Employed, in such a distressful situation, in drinking that honey, his thirst, h
 Unsatiated with repeated draughts, the person desired for more. Even then, O king, he did not become indifferent to life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आगलू कूड अवनु नित्यवू अतृप्तनागि पुनः पुनः जेनुतुप्पवन्नु बयसुत्तिद्दनु. आगलू कूड अवनिगॆ जीवनदल्लि वैराग्यवुंटागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चास्य तृष्णा विरता पिबमानस्य संकटे ॥ १९ ॥  
@@ -584,6 +676,11 @@ Unsatiated with repeated draughts, the person desired for more. Even then, O kin
 <details><summary>Ganguli</summary>
 
 Even there, the man continued to hope for existence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि कूड मनुष्यन जीवितद आसॆयु दृढवागित्तु. बिळि मत्तु कप्पु बण्णद इलिगळु आ मरवन्नु कडियुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -618,6 +715,11 @@ Even there, the man continued to hope for existence.
 <details><summary>Ganguli</summary>
 
 A number of black and white rats were eating away the roots of that tree. There was fear from the beasts of prey, from that fierce woman on the outskirts of that forest, from that snake at the bottom of the well, from that elephant near its top, from the fall of the tree through the action of the rats, and lastly from those bees flying about for tasting the honey.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्गम वनदल्लिद्द क्रूर मृगगळु, परम उग्ररूपद स्त्री, बावियॊळगिद्द नाग मत्तु बाविय मेलिद्द आनॆ, ऐदनॆयदु इलिगळिंद कडियल्पडुत्तिद्द मरवु बीळुव भय, मत्तु आरनॆयदागि जेनुतुप्पवन्नु सवियुत्तिद्द तन्नन्नु जेनुहुळुगळु कडियुव महाभय!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -667,6 +769,11 @@ A number of black and white rats were eating away the roots of that tree. There 
 In that plight he continued to dwell, deprived of his senses, in that wilderness, never losing at any time the hope of prolonging his life.’"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति संसारवॆंब महासागरदल्लि मुळुगिदवनु जीविसिरुत्तानॆ. जीवद आसॆयिंद अवनु खंडितवागियू वैराग्यवन्नु हॊंदुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स वसते तत्र क्षिप्तः संसारसागरे।  
@@ -676,6 +783,11 @@ In that plight he continued to dwell, deprived of his senses, in that wilderness
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार संसार-सागरमें गिरा हुआ वह मनुष्य इतने भयोंसे घिरकर वहाँ निवास करता है तो भी उसे जीवनकी आशा बनी हुई है और उसके मनमें वैराग्य नहीं उत्पन्न होता है॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि स्त्रीपर्वदल्लि विशोकपर्वदल्लि धृतराष्ट्रशोककरण ऎन्नुव ऐदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

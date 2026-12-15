@@ -14,6 +14,11 @@ title_full = "008 संवर्तका मरुत्तको सुवर
 
 संवर्तका मरुत्तको सुवर्णकी प्राप्तिके लिये महादेवजीकी नाममयी स्तुतिका उपदेश और धनकी प्राप्ति तथा मरुत्तकी सम्पत्तिसे बृहस्पतिका चिन्तित होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+व्यासनु संवर्त-मरुत्तर कथॆयन्नु मुंदुवरॆसिदुदु (1-35).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "008 संवर्तका मरुत्तको सुवर
 <details><summary>Ganguli</summary>
 
 "Samvarta said, "There is a peak named Munjaban on the summits of the Himalaya mountains, where the adorable Lord of Uma (Mahadeva) is constantly engaged in austere devotional exercises.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संवर्तनु हेळिदनु: “हिमालय पर्वतद हिंदॆ मुंजवंत ऎंब हॆसरिन पर्वतविदॆ. अल्लि भगवान् उमापतियु नित्यवू तपोनिरतनागिरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ _संवर्तने कहा—_ राजन्! हिमालयक�
 There the mighty and worshipful god of great puissance, accompanied by his consort Uma, and armed with his trident, surrounded by wild goblins of many sorts, pursuing his random wish or fancy, constantly resides in the shade of giant forest trees, or in the caves, or on the rugged peaks of the great mountain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि वनस्पतिगळ बुडदल्लियू, शिखरगळ हळ्ळ-तिट्टुगळल्लियू, पर्वतद गुहॆगळल्लियू, नानाभूतगणगळिंद आवृतनागि भगवान् शूली महातेजस्वि महेश्वरनु उमॆयॊंदिगॆ नित्यवू यथेच्छवागि यथासुखवागि उपस्थितनागिरुवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वनस्पतीनां मूलेषु शृङ्गेषु विषमेषु च।  
@@ -104,6 +119,11 @@ There the mighty and worshipful god of great puissance, accompanied by his conso
 And there the Rudras, the Saddhyas, Viswedevas, the Vasus, Yama, Varuna, and Kuvera with all his attendants, and the spirits and goblins, and the two Aswins, the Gandharvas, the Apsaras, the Yakshas, as also the celestial sages, the Sun-gods, as well as the gods presiding over the winds, and evil spirits of all sorts, worship the high-souled lord of Uma, possessed of diverse characteristics.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि रुद्ररु, साध्यरु, विश्वेदेवरु, वसुगळू, अनुयायिगळॊंदिगॆ यम-वरुण-कुबेररू. भूत, पिशाचरू, नासत्य अश्विनियरू, गंधर्व-अप्सरॆयरू, यक्षरू, देवर्षिगळू, आदित्य-मरुतरू, यातुधानरू ऎल्लकडॆगळिंद बहुरूपी महात्म उमापतियन्नु उपासिसुत्तिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र रुद्राश्च साध्याश्च विश्वेऽथ वसवस्तथा।  
@@ -133,6 +153,11 @@ And there the Rudras, the Saddhyas, Viswedevas, the Vasus, Yama, Varuna, and Kuv
 And there, O king, the adorable god sports with the wild and playful followers of Kuvera, possessed of weird and ghostly appearances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! अल्लि भगवाननु कुबेरन विकृतरागिरुव विकृताकारगळन्नु हॊंदिरुव अनुचररॊंदिगॆ क्रीडिसुत्तानॆ कूड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रमते भगवांस्तत्र कुबेरानुचरैः सह।  
@@ -153,6 +178,11 @@ And there, O king, the adorable god sports with the wild and playful followers o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन श्रीविग्रहवु उदयिसुव सूर्यन कांतियंतॆ बॆळगुत्तिरुवुदु काणुत्तदॆ. आदरॆ अवन रूपवागली, इरुविकॆयागली मांसद कण्णुगळिरुव सामान्य प्राणिगळिगॆ यारिगू नोडलु काणिसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -186,6 +216,11 @@ And there, O king, the adorable god sports with the wild and playful followers o
 Glowing with its own splendour, that mountain looks resplendent as the morning sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! अल्लि बेसिगॆयागली छळियागली इल्ल. भिरुगाळियागली सूर्यन तापवागली इल्ल. अल्लि मुप्पागली, हसिवु-बायारिकॆगळागली, मृत्युभयवागली इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नोष्णं न शिशिरं तत्र न वायुर्न च भास्करः॥९॥  
@@ -213,6 +248,11 @@ Glowing with its own splendour, that mountain looks resplendent as the morning s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विजयिगळल्लि श्रेष्ठने! आ पर्वतद नाल्कू कडॆगळल्लि सूर्यन किरणगळंतॆ हॊळॆयुव चिन्नद गणिगळिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -274,6 +314,11 @@ And no creature with his natural eyes made of flesh, can ever ascertain its shap
 And, O foremost of conquerors, on all sides of that mountain, there exist mines of gold, resplendent as the rays of the sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! महात्म कुबेरनिगॆ प्रियवादुदन्नु माडलु बयसिरुव आयुधगळन्नु ऎत्ति हिडिदिरुव कुबेरन सहायकरु अवुगळन्नु रक्षिसुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मै भगवते कृत्वा नमः शर्वाय वेधसे ॥ १२ ॥  
@@ -333,6 +378,11 @@ And O king, the attendants of Kuvera, desirous of doing good to him, protect the
 Hie thee thither, and appease that adorable god who is known by the names of Sarva, Bedha, Rudra, Sitikantha, Surapa, Suvarcha, Kapardi, Karala, Haryyaksha, Varada, Tryaksha, Pushnodantabhid, Vamana, Siva, Yamya, Avyaktarupa, Sadvritta, Sankara, Kshemya, Harikesa, Sthanu, Purusha, Harinetra, Munda, Krishna, Uttarana, Bhaskara, Sutirtha, Devadeva, Ranha, Ushnishi, Suvaktra, Sahasraksha, Midhvan, Girisa, Prasanta, Yata, Chiravasa, Vilwadanda, Siddha, Sarvadandadhara, Mriga, Vyadha, Mahan, Dhanesa, Bhava, Vara, Somavaktra, Siddhamantra, Chakshu, Hiranyavahu, Ugra, Dikpati, Lelihana, Goshtha, Shiddhamantra, Vrishnu, Pasupati, Bhutapati, Vrisha, Matribhakta, Senani, Madhyama, Sruvahasta, Yati, Dhanwi, Bhargava, Aja, Krishnanetra, Virupaksha, Tikshnadanshtra, Tikshna, Vaiswanaramukha, Mahadyuti, Ananga, Sarva, Dikpati, Bilohita, Dipta, Diptaksha, Mahauja, Vasuretas, Suvapu, Prithu, Kritivasa, Kapalmali, Suvarnamukuta, Mahadeva, Krishna, Tryamvaka, Anagha, Krodhana, Nrisansa, Mridu, Vahusali, Dandi, Taptatapa, Akrurakarma, Sahasrasira, Sahasra-charana, Swadha-swarupa, Vahurupa, Danshtri, Pinaki, Mahadeva, Mahayogi, Avyaya, Trisulahasta, Varada, Tryamvaka, Bhuvaneswara, Tripuraghna, Trinayana, Trilokesa, Mahanja, Sarvabhuta-prabhava, Sarvabhuta-dharana, Dharanidhara, Isana, Sankara, Sarva, Siva, Visveswara, Bhava, Umapati, Pasupati, Viswarupa, Maheswara, Virupaksha, Dasabhuja, Vrishavadhwaja, Ugra, Sthanu, Siva, Rudra, Sarva, Girisa, Iswara, Sitakantha, Aja, Sukra, Prithu, Prithuhara, Vara, Viswarupa, Virupaksha, Vahurupa, Umapati, Anangangahara, Hara, Saranya, Mahadeva, Chaturmukha.
 
 There bowing unto that deity, must thou crave his protection.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि जगत्तिन सृष्टिगॆ कारणनाद भगवंत शर्व, रुद्र, शितिकंठ, सुरूप, सुवर्चस, कपर्दिनि, कराल, हर्यक्ष्ण, वरद, त्र्यक्ष्ण, पूष्णन दंतवन्नु मुरिद, वामन, शिव, याम्य, अव्यक्तकेश, सद्वृत्त, शंकर, क्षेम्य, हरिनेत्र, स्थाणु, पुरुष, हरिकेश, मुंड, संन्यासिस्वरूप, भास्कर, सुतीर्थ, देवदेवाय, वेगवंत, किरीटवन्नु धरिसिद, सुवक्त्र, सहस्राक्ष, कामपूरक, गिरिश, प्रशांत, यति, नारुमडियन्नुट्ट, बिल्वदंड, सिद्ध, सर्वदंडधर, मृगव्याध, महांत, धन्विनि, संसारस्वरूप, श्रेष्ठ, सौम्यवक्त्र, पशुहस्त, मंत्रसिद्धियन्नु हॊंदिद, हिरण्यबाहु, उग्र, दिक्कुगळ ऒडॆय, पशुगळ ऒडॆय, भूतगळ ऒडॆय, धर्म, मातृभक्त, सेनानि, मध्यम, स्रुवहस्त, ऎल्लरिगू ऒडॆयनाद, धन्वि, भार्गव, हुट्टिल्लद, कृष्णनेत्र, विरूपाक्ष, तीक्ष्णदंष्ट्र, तीक्ष्ण, वैश्वानरमुख, महाद्युति, अनंग, सर्वांग, पशुपति, शुक्राधिपति, बृहंत, कृत्तिवासस, कपालमालिनि, नित्य, सुवर्णमुकुट, महादेव, कृष्ण, त्र्यंबक, अनघ, क्रोधन, नृशंस, मृदुवादव, बाहुशालिनि, दंडिनि, तप्ततपस्वि, क्रूरकर्मि, सहस्रशिरस, सहस्रचरण, स्वधास्वरूप, बहुरूप मत्तु दंष्ट्रिगॆ नमस्करिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -426,6 +476,11 @@ There bowing unto that deity, must thou crave his protection.
 <details><summary>Ganguli (vv. 27–33)</summary>
 
 And thus, O prince, making thy submission to that high-souled Mahadeva of great energy, shalt thou acquire that gold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पिनाकिनि, महादेव, महायोगि, अव्यय, तिशूलपाणि, वरद, त्र्यंबक, भुवनेश्वर, त्रिपुरसंहारक, त्रिनयन, त्रिलोकेश, महौजस, प्रभव, सर्वभूतगळ धारण, धरणीधर, ईशान, शंकर, सर्व, शिव, विश्वेश्वर, भव, उमापति, पशुपति, विश्वरूप, महेश्वर, विरूपाक्ष, दशभुज, तिष्यग, वृषभध्वज, उग्र, स्थाणु, शिव, घोर, शर्व, गौरीश, ईश्वर, शितिकंठ, अज, शुक्र, पृथु, पृथुहर, हर, विश्वरूप, विरूपाक्ष, बहुरूप, उमापति, देव, अनंगांगहर, हरनन्नु शिरसानमस्करिसि चतुर्मुख महादेव शरण्यनन्नु शरणुहोगु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -584,6 +639,11 @@ And thus, O prince, making thy submission to that high-souled Mahadeva of great 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्षितिपते! वेगशाली महात्म महादेवनिगॆ हीगॆ नमस्करिसिदाग नीनु आ सुवर्णवन्नु पडॆयुवॆ. सुवर्णवन्नु तरलु निन्न जनरु अल्लिगॆ होगलि!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं कृत्वा नमस्तस्मै महादेवाय रंहसे।  
@@ -688,6 +748,11 @@ And made superhuman arrangements for the performance of his sacrifice.
 And artisans manufactured vessels of gold for that sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि कारंधमन मगनु अवन मातिनंतॆये माडिदनु. आग यज्ञक्कॆ बेकागुव अतिमानुष सर्व संग्रहगळन्नू माडिदनु. शिल्पिगळु चिन्नद पात्रॆगळन्नु कूड तयारिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽतिमानुषं सर्वं चक्रे यज्ञस्य संविधिम्।  
@@ -711,6 +776,11 @@ And artisans manufactured vessels of gold for that sacrifice.
 <details><summary>Ganguli (vv. 36–37)</summary>
 
 And Vrihaspati too, hearing of the prosperity of Marutta, eclipsing that of the gods, became greatly grieved at heart, and distressed at the thought that his rival Samvarta should become prosperous, became sick at heart, and the glow of his complexion left him, and his frame became emaciated.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृहस्पतियादरो महीपति मरुत्तन कुरितु केळि देवतॆगळ यज्ञक्किंतलू अवन यज्ञवु हॆच्चु समृद्धियुतवागुवुदल्ल ऎंदु अतियागि संतापगॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -739,6 +809,11 @@ And Vrihaspati too, hearing of the prosperity of Marutta, eclipsing that of the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न शत्रु संवर्तनु ऐश्वर्यवंतनागुत्तानल्ल ऎंदु असूयॆयिंद सुडुत्ता अवनु विवर्णनागि अत्यंत कृशनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तप्यमानो वैवर्ण्यं कृशत्वं चागमत् परम्।  
@@ -764,6 +839,11 @@ And Vrihaspati too, hearing of the prosperity of Marutta, eclipsing that of the 
 And when the lord of the gods came to know that Vrihaspati was much aggrieved, he went to him attended by the Immortals and addressed him thus."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बृहस्पतियु अत्यंत संतप्तनागिद्दानॆंदु केळिद देवराजनु अमररिंद सुत्तुवरॆयल्पट्टु अवन बळिबंदु ई मातन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं श्रुत्वा भृशसंतप्तं देवराजो बृहस्पतिम्।  
@@ -773,6 +853,11 @@ And when the lord of the gods came to know that Vrihaspati was much aggrieved, h
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 देवराज इन्द्रने जब सुना कि बृहस्पतिजी अत्यन्त संतप्त हो रहे हैं, तब वे देवताओंको साथ लेकर उनके पास गये और इस प्रकार पूछने लगे॥३८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि संवर्तमरुत्तीय ऎन्नुव ऎंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

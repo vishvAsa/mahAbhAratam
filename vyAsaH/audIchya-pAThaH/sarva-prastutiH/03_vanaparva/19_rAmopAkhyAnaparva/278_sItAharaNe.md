@@ -14,6 +14,11 @@ title_full = "278 मृगरूपधारी मारीचका वध �
 
 मृगरूपधारी मारीचका वध तथा सीताका अपहरण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विषयवन्नु तिळिद मारीचनु “रामनन्नु काडुवुदन्नु बिट्टु बिडु” ऎंदु रावणनिगॆ हेळिदुदु (1-7). रावणनु कुपितनागि कॊल्लुत्तेनॆंदु गदरिसलु मारीचनु “मरणवु अवश्यवागिरुवाग श्रेष्ठनादवनिंद मरणहॊंदुवुदे लेसु” ऎंदु अवन उपायक्कॆ ऒप्पिकॊळ्ळुवुदु (8-14). मारीचनु जिंकॆय रूपवन्नु धरिसि वैदेहिगॆ काणिसिकॊंडाग विधियिंद प्रचोदितळाद अवळु रामनन्नु अदर हिंदॆ कळुहिसुवुदु; रामनु अवनु निशाचरनॆंदु तिळिदु मारीचनन्नु कॊंदुदु; सायुवाग मारीचनु रामन स्वरवन्नु माडिकॊंडु “हा सीते!  लक्ष्मणा!” ऎंदु आर्तस्वरदल्लि कूगिदुदु; सीतॆयु तन्न कावलिनल्लिद्द लक्ष्मणनन्नु शंकिसि कठोरवागि मातनाडि रामन सहायक्कॆंदु ऒत्तायिसि कळुहिसिदुदु (15-29). अदे समयदल्लि रावणनु यतिवेषदल्लि सीतॆगॆ काणिसिकॊंडु, प्रतिभटिसुत्तिद्दरू अवळ केशवन्नु हिडिदॆळॆदु आकाशक्कॆ हारिदुदु (30-41).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "278 मृगरूपधारी मारीचका वध �
 <details><summary>Ganguli</summary>
 
 "Markandeya said, 'Beholding Ravana come, Maricha received him with a respectful welcome, and offered him fruits and roots.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “रावणनु बंदिदुदन्नु नोडि संभ्रांतनाद मारीचनु अवनन्नु फल मूलगळिंद सत्करिसि पूजिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 <details><summary>Ganguli</summary>
 
 And after Ravana had taken his seat, and rested himself a while, Maricha skilled in speech, sat beside Ravana and addressed him who was himself as eloquent in speech, saying, 'Thy complexion hath assumed an unnatural hue; is it all right with thy kingdom, O king of the Rakshasas? What hath brought thee here? Do thy subjects continue to pay thee the same allegiance that they used to pay thee before?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुळितु विश्रांति पडॆद अतिथिय बळिये कुळितिद्द आ राक्षसनु ऒब्ब मातुगळन्नरितवनु इन्नॊब्ब वाक्यकोविदनिगॆ हेगो हागॆ ई संस्कारयुक्त मातुगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -100,6 +115,11 @@ And after Ravana had taken his seat, and rested himself a while, Maricha skilled
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“निन्नल्लि स्वाभाविकवाद बण्णविल्ल! निन्न पुरदल्लि क्षेम तानॆ? निन्न प्रजॆगळॆल्लरू मॊदलिनंतॆये निन्नन्नु प्रीतिसुत्तिद्दारॆये?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ते प्रकृतिमान् वर्णः कच्चित् क्षेमं पुरे तव।  
@@ -123,6 +143,11 @@ And after Ravana had taken his seat, and rested himself a while, Maricha skilled
 <details><summary>Ganguli</summary>
 
 What business hath brought thee here? Know that it is already fulfilled, even if it be very difficult of fulfilment!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राक्षसेश्वर! याव कॆलसवु निन्नन्नु इल्लिगॆ करॆतंदिदॆ? ऎष्टे दुष्करवागिद्दरू आ कार्यवायितॆंदु तिळि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -150,6 +175,11 @@ What business hath brought thee here? Know that it is already fulfilled, even if
 Ravana, whose heart was agitated with wrath and humiliation informed him briefly of the acts of Rama and the measures that were to be taken.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रावणनु अवनिगॆ रामनु माडिद ऎल्लवन्नू विवरिसिदनु. अदन्नु केळि मारीचनु संक्षिप्तवागि रावणनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शशंस रावणस्तस्मै तत् सर्वं रामचेष्टितम्।  
@@ -173,6 +203,11 @@ Ravana, whose heart was agitated with wrath and humiliation informed him briefly
 <details><summary>Ganguli</summary>
 
 And on hearing his story, Maricha briefly replied to him, saying, 'Thou must not provoke Rama, for I know his strength!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“रामनन्नु काडुवुदन्नु बिट्टुबिडु. याकॆंदरॆ अवन वीर्यवन्नु नानु तिळिदिद्देनॆ. आ महात्मन बाणगळ वेगवन्नु यारुताने सहिसलु साध्य?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -204,6 +239,11 @@ And on hearing his story, Maricha briefly replied to him, saying, 'Thou must not
 <details><summary>Ganguli</summary>
 
 Is there a person who is capable of withstanding the impetus of his arrows? That great man hath been the cause of my assuming my present ascetic life. What evil-minded creature hath put thee up to this course calculated to bring ruin and destruction on thee?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ पुरुषर्षभने नानु ई रीति तापसियागलु कारण. याव दुरात्मनु ताने निनगॆ विनाशद दारियन्नु हेळिकॊट्टरु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -238,6 +278,11 @@ Is there a person who is capable of withstanding the impetus of his arrows? That
 To this Ravana indignantly replied, reproaching him thus, 'If thou dost not obey my orders, thou shall surely die at my hands.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु केळिद रावणनु संकृद्धनागि कूगिदनु: “नन्न मातुगळन्नु नडॆसिकॊडदिद्दरॆ नीनु सायुवुदु खंडित!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाचाथ सक्रोधो रावणः परिभर्त्सयन् ॥ ८ ॥  
@@ -267,6 +312,11 @@ To this Ravana indignantly replied, reproaching him thus, 'If thou dost not obey
 <details><summary>Ganguli</summary>
 
 Maricha then thought within himself, 'When death is inevitable, I shall do his biddings; for it is better to die at the hands of one that is superior.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मारीचनु योचिसिदनु: “मरणवु अवश्यवागिरुवाग श्रेष्ठनादवनिंद मरणहॊंदुवुदे लेसु. इवनु हेळिदंतॆ माडुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -300,6 +350,11 @@ Maricha then thought within himself, 'When death is inevitable, I shall do his b
 Then he replied to the lord of the Rakshasas saying, 'I shall surely render thee whatever help I can!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग मारीचनु राक्षसेश्वरनिगॆ उत्तरिसिदनु: “नानु निनगॆ याव रीतिय सहायवन्नु माडलि? नानु अवश्यवागि माडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तं प्रत्युवाचाथ मारीचो रक्षसां वरम् ॥ १० ॥  
@@ -330,6 +385,11 @@ Then he replied to the lord of the Rakshasas saying, 'I shall surely render thee
 <details><summary>Ganguli</summary>
 
 Then the Ten-headed Ravana said unto him, 'Go and tempt Sita, assuming the shape of a deer with golden horns and a golden skin! When Sita will observe thee thus, she will surely send away Rama to hunt thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दशग्रीवनु अवनिगॆ हेळिदनु: “होगु! रत्नचित्रगळ देहद रत्नद कोडिन जिंकॆयागि सीतॆयन्नु प्रलोभिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -365,6 +425,13 @@ Then the Ten-headed Ravana said unto him, 'Go and tempt Sita, assuming the shape
 <details><summary>Ganguli</summary>
 
 And then Sita will surely come within my power, and I shall forcibly carry her away. And then that wicked Rama will surely die of grief at the loss of his wife. Do thou help me in this way!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नन्नु नोडिद सीतॆयु खंडितवागियू रामनन्नु कळुहिसुत्ताळॆ. काकुत्स्थनु होदनंतर सीतॆयु नन्न वशळागुत्ताळॆ.
+
+अवळन्नु ऎत्तिकॊंडु होगुत्तेनॆ. आग आ दुर्बुद्धियु भार्यावियोगदिंद इल्लवागुत्तानॆ. ई सहायवन्नु ननगॆ माडिकॊडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -404,6 +471,11 @@ And then Sita will surely come within my power, and I shall forcibly carry her a
 "Thus addressed, Maricha performed his obsequies (in anticipation) and with a sorrowful heart, followed Ravana who was in advance of him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद मारीचनु तन्न उदक क्रियॆगळन्नु माडिकॊंडु सुदुःखितनागि मुंदॆ सागुत्तिद्द रावणनन्नु अनुसरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवमुक्तो मारीचः कृत्वोदकमथात्मनः ॥ १४ ॥  
@@ -440,6 +512,11 @@ And then Sita will surely come within my power, and I shall forcibly carry her a
 And having reached the hermitage of Rama of difficult achievements, they both did as arranged beforehand.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवरीर्वरू अक्षिष्टकर्मि रामन आश्रमक्कॆ होगि मॊदले उपायमाडिकॊंडंतॆ ऎल्लवन्नु नडॆसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्याश्रमं गत्वा रामस्याक्लिष्टकर्मणः ॥ १५ ॥  
@@ -470,6 +547,11 @@ And having reached the hermitage of Rama of difficult achievements, they both di
 <details><summary>Ganguli</summary>
 
 And Ravana appeared in the guise of an ascetic with head shaven, and adorned with a Kamandala, and a treble staff. And Maricha appeared in the shape of a deer. And Maricha appeared before the princess of Videha in that guise. And impelled by Fate, she sent away Rama after that deer.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रावणनु तलॆबोळिसिकॊंड भिक्षापात्रॆ मत्तु त्रिशूलगळन्नु हिडिद यतियादनु मत्तु मारीचनु जिंकॆयागि आ प्रदेशक्कॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -512,6 +594,13 @@ And Ravana appeared in the guise of an ascetic with head shaven, and adorned wit
 And Rama, with the object of pleasing her, quickly took up his bow, and leaving Lakshmana behind to protect her, went in pursuit of that deer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मारीचनु जिंकॆय रूपवन्नु धरिसि वैदेहिगॆ काणिसिकॊंडनु मत्तु विधियिंद प्रचोदितळाद अवळु रामनन्नु अदर हिंदॆ कळुहिसिदळु.
+
+अवळिगॆ प्रियवन्नुंटुमाडलु रामनु तक्षणवे धनुस्सन्नु हिडिदु, रक्षणॆगॆ लक्ष्मणनन्निरिसि आ जिंकॆयन्नु हिडिदु तरलु हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चोदयामास तस्यार्थे सा रामं विधिचोदिता।  
@@ -542,6 +631,11 @@ And Rama, with the object of pleasing her, quickly took up his bow, and leaving 
 <details><summary>Ganguli</summary>
 
 And armed with his bow and quiver and scimitar, and his fingers encased in gloves of Guana skin, Rama went in pursuit of that deer, after the manner of Rudra following the stellar deer in days of yore.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ धन्वि रामनु तूणीरवन्नु कट्टि, खड्ग गोधांगुलिगळन्नु कट्टिकॊंडु रुद्रनु तारामृगवन्नु अरसिदंतॆ मृगवन्नु अट्टिकॊंडु होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -587,6 +681,13 @@ And armed with his bow and quiver and scimitar, and his fingers encased in glove
 And that Rakshasa enticed away Rama to a great distance by appearing before him at one time and disappearing from his view at another. And when Rama at last knew who and what that deer was, viz., that he was a Rakshasa, that illustrious descendant of Raghu's race took out an infallible arrow and slew that Rakshasa, in the disguise of a deer. And struck with Rama's arrow, the Rakshasa, imitating Rama's voice, cried out in great distress, calling upon Sita and Lakshmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ राक्षसनु ऒम्मॆ काणिसिकॊळ्ळुत्तिद्दनु. पुनः अदृश्यनागुत्तिद्दनु. हीगॆ अवनु रामनन्नु बहळ दूरदवरॆगॆ कॊंडॊय्दनु.
+
+प्रतिभान्वित रामनु अवनु निशाचरनॆंदु तिळिदु अमोघ शरवन्नु तॆगॆदु आ मृगरूपियन्नु कॊंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽन्तर्हितः पुनस्तस्य दर्शनं राक्षसो व्रजन् ॥ २० ॥  
@@ -627,6 +728,11 @@ And that Rakshasa enticed away Rama to a great distance by appearing before him 
 And when the princess of Videha heard that cry of distress, she urged Lakshmana to run towards the quarter from whence the cry came. Then Lakshmana said to her, "Timid lady, thou hast no cause of fear! Who is so powerful as to be able to smite Rama? O thou of sweet smiles, in a moment thou wilt behold thy husband Rama!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रामन बाणद हॊडॆतवन्नु तिंद अवनु रामन स्वरवन्नु माडिकॊंडु “हा सीते!  लक्ष्मणा!” ऎंदु आर्तस्वरदल्लि कूगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स रामबाणाभिहतः कृत्वा रामस्वरं तदा ॥ २२ ॥  
@@ -658,6 +764,13 @@ And when the princess of Videha heard that cry of distress, she urged Lakshmana 
 <details><summary>Ganguli</summary>
 
 Thus addressed, the chaste Sita, from that timidity which is natural to women, became suspicious of even the pure Lakshmana, and began to weep aloud.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन आ करुणाजनक स्वरवन्नु केळिद वैदेहियु शब्धवु बरुत्तिरुवल्लिगॆ ओडलु प्रयत्निसिदळु. आग लक्ष्मणनु अवळन्नु तडॆदनु:
+
+“भीरु! ई भयवन्नु तॊरॆ! यारु ताने रामनन्नु ऎदुरिसियारु? शुचिस्मिते! स्वल्प काल सैरिसिको! रामनु हिंदिरुगुवुदन्नु ईगले नोडुत्तीयॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -694,6 +807,13 @@ Thus addressed, the chaste Sita, from that timidity which is natural to women, b
 <details><summary>Ganguli</summary>
 
 And that chaste lady, devoted to her husband, harshly reproved Lakshmana, saying, 'The object which thou, O fool, cherishest in thy heart, shall never be fulfilled!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन ई मातुगळिगॆ अवळु स्त्रीस्वभावदिंद हतळागि, शुद्ध चारित्रभूषणनागिद्द तन्न बावनन्नु शंकिसिदळु.
+
+आ साध्वी पतिव्रतॆयु क्रूरवाद ई मातुगळन्नाडलु प्रारंभिसिदळु: “मूढ! निन्न हृदयदल्लि यावागलू इद्दुदन्नु बयसुव कालवु इदल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -740,6 +860,11 @@ I would rather kill myself with a weapon or throw myself from the top of a hill 
 [^g3_3_276_2_n1]: Tard-mrigam. Formerly Prajapati, assuming the Form of a deer, followed his daughter from lust, and Rudra, armed with a trident, pursued Prajapati and struck off his head. That deer-head of Prajapati severed from the trunk, became the star, or rather constellation, called Mrigasiras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु नानु शस्त्रवन्नु तॆगॆदुकॊंडु नन्नन्नु नाने सायिसिकॊंडेनु अथवा ई गिरिशृंगद कॆळगि धुमुकियेनु अथवा बॆंकियन्नु प्रवेशिसियेनु. आदरॆ पति रामनन्नु बिट्टु शार्दूलियु नरियन्नु हेगो हागॆ निन्नन्नु सेरुवुदिल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैष कामो भवेन्मूढ यं त्वं प्रार्थयसे हृदा।  
@@ -776,6 +901,11 @@ I would rather kill myself with a weapon or throw myself from the top of a hill 
 <details><summary>Ganguli</summary>
 
 When the good natured Lakshmana, who was very fond of his brother, heard these words, he shut his ears (with his hands) and set out on the track that Rama had taken. And Lakshmana set out without casting a single glance on that lady with lips soft and red like the Bimba fruit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई घोर मातुगळन्नु केळि, राघवनन्नु प्रीतिसुत्तिद्द सत्यव्रत लक्ष्मणनु किविगळन्नु मुच्चिकॊंडु राघवनिद्दल्लिगॆ धनुस्सन्नु हिडिदु रामन मार्गवन्ने हिडिदु हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -822,6 +952,11 @@ When the good natured Lakshmana, who was very fond of his brother, heard these w
 Meanwhile, the Rakshasa Ravana, wearing a genteel guise though wicked at heart, and like unto fire enveloped in a heap of ashes, showed himself there. And he appeared there in the disguise of a hermit, for forcibly carrying away that lady of blameless character.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदर अनंतर राक्षस रावणनु भस्मदिंद मुच्चल्पट्ट बॆंकियंतॆ सौम्यरूपदल्लिद्दरू सौम्यनागिल्लदे, यतिवेषदल्लि मरॆमाडिकॊंडु आ अनिंदितॆयन्नु अपहरिसुव इच्छॆयिंद काणिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नन्तरे रक्षो रावणः प्रत्यदृश्यत ॥ ३१ ॥  
@@ -856,6 +991,11 @@ Meanwhile, the Rakshasa Ravana, wearing a genteel guise though wicked at heart, 
 The virtuous daughter of Janaka, seeing him come, welcomed him with fruits and root and a seat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु बंदिदुदन्नु कंड आ धर्मज्ञॆ जनकात्मजॆयु फलमूल आहारगळिंद अवनन्नु स्वागतिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तमालक्ष्य सम्प्राप्तं धर्मज्ञा जनकात्मजा।  
@@ -886,6 +1026,11 @@ The virtuous daughter of Janaka, seeing him come, welcomed him with fruits and r
 Disregarding these and assuming his own proper shape, that bull among Rakshasas began to re-assure the princess of Videha in these words, 'I am, O Sita, the king of the Rakshasas, known by the name of Ravana!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवॆल्लवन्नू कडॆगाणिसि तन्न स्वरूपवन्नु तळॆदु आ राक्षसपुंगवनु वैदेहियन्नु ई रीति मरुळुगॊळिसलु प्रारंभिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवमन्य ततः सर्वं स्वरूपं प्रत्यपद्यत।  
@@ -909,6 +1054,11 @@ Disregarding these and assuming his own proper shape, that bull among Rakshasas 
 <details><summary>Ganguli</summary>
 
 My delightful city, known by the name of Lanka is on the other side of the great ocean! There among beautiful women, thou wilt shine with me! O lady of beautiful lips, forsaking the ascetic Rama do thou become my wife!' Janaka's daughter of beautiful lips, hearing these and other words in the same strain, shut her ears and replied unto him, saying, 'Do not say so! The vault of heaven with all its stars may fall down, the Earth itself may be broken into fragments, fire itself may change its nature by becoming cool, yet I cannot forsake the descendant of Raghu! How can a she-elephant, who hath lived with the mighty leader of a herd with rent temples forsake him and live with a hog? Having once tasted the sweet wine prepared from honey or flowers, how can a woman, I fancy, relish the wretched arrak from rice?' Having uttered those words, she entered the cottage, her lips trembling in wrath and her arms moving to and fro in emotion. Ravana, however, followed her thither and intercepted her further progress. And rudely scolded by the Rakshasa, she swooned away.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“सीतॆ! नानु रावणनॆंदु विश्रुतनाद राक्षसराज! सागरद आ कडॆयल्लि लंका ऎंब हॆसरिन नन्न रम्य नगरविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -936,6 +1086,11 @@ My delightful city, known by the name of Lanka is on the other side of the great
 But Ravana seized her by the hair of her head, and rose up into the air.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि नन्न वरनारियरॊंदिगॆ नीनु नन्नॊडनॆ शोभिसुत्तीयॆ. सुश्रोणि! नन्न भार्यॆयागु. तापस राघवनन्नु तॊरॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र त्वं नरनारीषु शोभिष्यसि मया सह।  
@@ -957,6 +1112,13 @@ But Ravana seized her by the hair of her head, and rose up into the air.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई मॊदलाद मातुगळन्नु केळि सुश्रोणि जानकी सीतॆयु किविगळन्नु मुच्चिकॊंडु ई मातुगळन्नाडिदळु:
+
+“सुम्मनागु! नानु राघवनन्नु तॊरॆयुवुदरॊळगॆ नक्षत्रगळॊंदिगॆ आकाशवे कळचि बिद्दीतु! भूमियु चूरादीतु! अग्नियु तण्णगादीतु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1000,6 +1162,11 @@ But Ravana seized her by the hair of her head, and rose up into the air.
 Then a huge vulture of the name of Jatayu living on a mountain peak, beheld that helpless lady thus weeping and calling upon Rama in great distress while being carried away by Ravana."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हेगॆ ताने हॆण्णानॆयॊंदु करटवु ऒडॆदु मद सुरिदु वनदल्लि संचरिसुत्तिरुव पद्मि महा आनॆयन्नु बिट्टु हंदियन्नु मुट्टियाळु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं हि भिन्नकरटं पद्मिनं वनगोचरम्।  
@@ -1024,6 +1191,11 @@ Then a huge vulture of the name of Jatayu living on a mountain peak, beheld that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मधुमाधवी मद्यवन्नु कुडिद नारियु हेगॆताने सौमीरक्कॆ आसॆपट्टाळु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1050,6 +1222,11 @@ Then a huge vulture of the name of Jatayu living on a mountain peak, beheld that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि अवळु आश्रमवन्नु पुनः प्रवेशिसिदळु. आ सुश्रोणियन्नु रावणनु हिंबालिसि तडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति सा तं समाभाष्य प्रविवेशाश्रमं ततः।  
@@ -1069,6 +1246,11 @@ Then a huge vulture of the name of Jatayu living on a mountain peak, beheld that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कठिन स्वरदल्लि अवळन्नु बैयुत्ता, चेतनवन्ने कळॆदुकॊंड अवळ कूदलन्नु हिडिदु ऎळॆदु आकाशवन्नेरिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1091,6 +1273,11 @@ Then a huge vulture of the name of Jatayu living on a mountain peak, beheld that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग गिरिगोचरदल्लिद्द हद्दु जटायुवु “राम! राम!” ऎंदु कूगुत्ता रोदिसुत्तिरुव आ तपस्विनियन्नु नोडिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मूर्धजेषु निजग्राह ऊर्ध्वमाचक्रमे ततः।  
@@ -1101,6 +1288,11 @@ Then a huge vulture of the name of Jatayu living on a mountain peak, beheld that
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब रावणने उनके केश पकड़ लिये और आकाशमार्गसे लंकाकी ओर प्रस्थान किया। उस समय वे तपस्विनी सीता ‘हा राम-हा रामकी’ रट लगाती हुई रो रही थीं और वह राक्षस उन्हें हरकर लिये जा रहा था। इसी अवस्थामें एक पर्वतकी गुफामें रहनेवाले गृध्रराज जटायुने उन्हें देखा॥४३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि द्रौपदीहरण पर्वदल्लि रामोपाख्यानदल्लि मारीचवधॆ सीतापहरणदल्लि इन्नूराअरवत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "004 दुःखमय संसारके गहन स्व�
 
 दुःखमय संसारके गहन स्वरूपका वर्णन और उससे छूटनेका उपाय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+संसारतत्त्ववन्नु हेळि विदुरनु धृतराष्ट्रनन्नु संतविसिदुदु (1-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "004 दुःखमय संसारके गहन स्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “मातुनाडुववरल्लि श्रेष्ठ! ई अगाध संसारवन्नु हेगॆ तिळिदुकॊळ्ळबेकु? इदन्नु केळलु बयसुत्तेनॆ. केळुत्तिरुव ननगॆ ई तत्त्ववन्नु हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -68,6 +78,13 @@ _धृतराष्ट्रने पूछा—_ वक्ताओंम�
 "Vidura said, ‘I will describe to thee all the acts of creatures from their first conception.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “प्रभो! जन्मप्रभृति भूतगळ क्रियॆगळॆल्लवन्नू केळु. जन्मक्कॆ मॊदलु स्वल्पकाल गर्भवु कललदल्लि वासिसिरुत्तदॆ.
+
+अनंतर ऐदु तिंगळु कळॆयलु मांसद रूपवन्नु पडॆयुत्तदॆ. आग गर्भवु सर्वांगगळन्नु पडॆदु संपूर्णवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जन्मप्रभृति भूतानां क्रिया सर्वोपलक्ष्यते।  
@@ -104,6 +121,11 @@ _विदुरजीने कहा—_ महाराज! जब गर्�
 At the outset it lives in the admixture of blood and the vital fluid. Then it grows little by little. Then on the expiry of the fifth month it assumes shape. It next becomes a foetus with all its limbs completed, and lives in a very impure place, covered with flesh and blood. Then, through the action of the wind, its lower limbs are turned upwards and the head comes downwards. Arriving in this posture at the mouth of the uterus, it suffers manifold woes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मांसरक्तगळिंद लेपनगॊंडु अदु अमेध्यद मध्यदल्लि वासमाडुत्तदॆ. अनंतर वायुवेगद कारणदिंद गर्भवु तलॆकॆळगॆ कालु मेलॆ माडिकॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमेध्यमध्ये वसति मांसशोणितलेपने ।  
@@ -125,6 +147,13 @@ At the outset it lives in the admixture of blood and the vital fluid. Then it gr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+योनिद्वारक्कॆ बंदु अदु अनेक क्लेशगळन्नु अनुभविसुत्तदॆ. पूर्वकर्मगळन्नु हॊत्तुतंदिरुव अदु योनिपीडनॆयन्नु अनुभविसुत्तदॆ.
+
+योनिपीडॆयिंद बिडुगडॆहॊंदि संसारदल्लि अन्य उपद्रवगळन्नु काणुत्तदॆ. नायिगळु मांसवन्नु हुडुकिकॊंडु होगुवंतॆ ग्रहगळु हुट्टिद मगुवन्नु काडुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -158,6 +187,11 @@ At the outset it lives in the admixture of blood and the vital fluid. Then it gr
 In consequence of the contractions of the uterus, the creature then comes out of it, endued with the results of all his previous acts. He then encounters in this world other evils that rush towards him. Calamities proceed towards him like dogs at the scent of meat. Next diverse diseases approach him while he is enchained by his previous acts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समयवु कळॆयुत्तिद्दंतॆ तन्न कर्मगळिंदले बंधितनाद जीववन्नु व्याधिगळु समीपिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्राप्तोत्तरे काले व्याधयश्चापि तं तथा।  
@@ -177,6 +211,11 @@ In consequence of the contractions of the uterus, the creature then comes out of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! इंद्रियगळॆंब हग्गगळिंद बंधितनाद मत्तु विषयगळिगॆ अंटिकॊंडिरुव आ जीववन्नु व्यसनगळू काडुत्तवॆ. अवुगळिंद बंधितनाद अवनु तृप्तियन्ने हॊंदुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -239,6 +278,11 @@ Bound by the chains of the senses and women and wealth and other sweet things of
 Agitated by his senses, for whatever good and evil has been done at the outset and having enjoyed or suffered the fruits of these, he once more becomes indifferent to his acts of self-slaughter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवनिगॆ यमलोकक्कॆ होगुवॆनॆंब अरिवॆये इरुवुदिल्ल. समयबंदाग यमदूतरिंद ऎळॆयल्पट्ट अवनु मृत्युवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव परिरक्षन्ति ये ध्यानपरिनिष्ठिताः।  
@@ -271,6 +315,11 @@ Agitated by his senses, for whatever good and evil has been done at the outset a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मातनाडलू शक्यनागिरद अवन मुंदॆ तानु माडिद इष्टानिष्ट कर्मगळु निल्लुत्तवॆ. मत्तॊम्मॆ आ कर्मगळु अवनन्नु बंधिसुत्तिद्दरू अवनु सुम्मने नोडुत्तिरबेकागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमदूतैर्विकृष्यंश्च मृत्युं कालेन गच्छति।  
@@ -302,6 +351,11 @@ Agitated by his senses, for whatever good and evil has been done at the outset a
 Alas, the world is deceived, and covetousness brings it under its dominion. Deprived of understanding by covetousness, wrath, and fear, one knows not one’s own self.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्यो! लोभक्कॆ अधीनवागि लोकवु मोसहोगिबिट्टिदॆ! लोभ-क्रोध-मदोन्मत्तवागि तन्नन्नु ताने तिळिदुकॊळ्ळदागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो विनिकृतो लोको लोभेन च वशीकृतः।  
@@ -327,6 +381,11 @@ Alas, the world is deceived, and covetousness brings it under its dominion. Depr
 Filled with joy at one’s own respectability of birth, one is seen to traduce those that are not high-born. Swelled also with pride of wealth, one is seen to contemn the poor. One regards others to be ignorant fools, but seldom takes a survey of one’s own self. One attributes faults to others but is never desirous to punish one’s own self.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तम कुलदल्लि हुट्टिदवनु कीळुकुलदल्लि हुट्टिदवनन्नु निंदिसुत्ता रमिसुत्तानॆ. धनद दर्पदिंद गर्वितरागि दरिद्ररन्नु अपहास्यमाडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलीनत्वे च रमते दुष्कुलीनान् विकुत्सयन्।  
@@ -350,6 +409,11 @@ Filled with joy at one’s own respectability of birth, one is seen to traduce t
 <details><summary>Ganguli</summary>
 
 Since the wise and the ignorant, the rich and the poor, the high-born and the lowborn, the honoured and the dishonoured, all go to the place of the dead and sleep there freed from every anxiety, with bodies divested of flesh and full only of bones united by dried-up tendons, whom amongst them would the survivors look upon as distinguished above the others and by what signs would they ascertain the attributes of birth and beauty?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इतररु मूर्खरॆंदु हेळुत्तानॆये हॊरतु तन्नन्नु तानु परीक्षिसिकॊळ्ळुवुदिल्ल. इतरर मेलॆ दोषगळन्नु हॊरिसुत्तानॆये हॊरतु तन्नन्नु तानु हिडितदल्लिट्टुकॊळ्ळुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -445,6 +509,11 @@ When all, stretched after the same fashion, sleep on the bare ground, why then s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अशाश्वतवाद ई जगत्तिनल्लि यारु जन्मप्रभृति धर्मवन्नु अनुसरिसि जीवन नडॆसुत्तारो अवरु परम गतियन्नु हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्यक्षं च परोक्षं च यो निशम्य श्रुतिं त्विमाम्।  
@@ -482,6 +551,11 @@ When all, stretched after the same fashion, sleep on the bare ground, why then s
 He that, looking at this saying (in the scriptures) with his own eyes or hearing it from others, practiseth virtue in this unstable world of life and adhereth to it from early age, attaineth to the highest end. Learning all this, he that adhereth to Truth, O king, succeedeth in passing over all paths.’"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुजाधिप! हीगॆ सर्ववन्नू तिळिदुकॊंडु आ तत्त्वदंतॆये वर्तिसुववनु मोक्षद दारियन्नु पडॆयुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सर्वं विदित्वा वै यस्तत्त्वमनुवर्तते।  
@@ -491,6 +565,11 @@ He that, looking at this saying (in the scriptures) with his own eyes or hearing
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरेश्वर! जो इस प्रकार सब कुछ जानकर तत्त्वका अनुसरण करता है, वह मोक्षतक पहुँचनेके लिये मार्ग प्राप्त कर लेता है॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि स्त्रीपर्वदल्लि विशोकपर्वदल्लि धृतराष्ट्रशोककरण ऎन्नुव नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

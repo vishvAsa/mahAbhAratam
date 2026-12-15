@@ -14,6 +14,11 @@ title_full = "085 राजाकी व्यावहारिक नीति
 
 राजाकी व्यावहारिक नीति, मन्त्रिमण्डलका संघटन, दण्डका औचित्य तथा दूत, द्वारपाल, शिरोरक्षक, मन्त्री और सेनापतिके गुण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राजन व्यवहार; मंत्रिमंडलद रचनॆ; मंत्रि, सेनापति, मत्तु दूतर गुण-लक्षणगळु (1-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "085 राजाकी व्यावहारिक नीति
 "Yudhishthira said, 'O foremost of kings, what is that method by which a king ruling his subjects may, in consequence of it, obtain great blessedness and eternal fame?'
 
 "Bhishma said, 'A king of cleansed soul and attentive to the duty of protecting his subjects earns merit and fame, both here and hereafter, by conducting himself righteously.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “राजेंद्र! इल्लि प्रजॆगळन्नु याव धर्मविशेषदिंद पालिसिदरॆ राजनु प्रजॆगळ प्रीतियन्नू शाश्वत कीर्तियन्नू पडॆयुत्तानॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _युधिष्ठिरने पूछा—_ राजेन्द्र!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “शुचियागि शुद्ध व्यवहारगळिंद प्रजापालनॆयल्लि तत्परनागिरुव राजनु इह-पर लोकगळल्लि धर्म मत्तु कीर्तिगळन्नु पडॆयुत्तानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +122,11 @@ _भीष्मजीने कहा—_ राजन्! जो राजा 
 "Yudhishthira said, 'With whom should the king behave in what way? Asked by me, O thou of great wisdom, it behoveth thee to tell me everything duly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “महाप्राज्ञ! राजनु याव व्यवहारगळन्नु कैगॊळ्ळबेकु मत्तु यारॊंदिगॆ व्यवहरिसबेकु? नन्न ई प्रश्नॆगॆ यथावत्तागि उत्तरिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीदृशैर्व्यवहारैस्तु कैश्च व्यवहरेन्नृपः ।  
@@ -133,6 +153,11 @@ _युधिष्ठिरने पूछा—_ महामते! रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु ई हिंदॆ हेळिद पुरुषनल्लिरबेकाद गुणगळॆल्लवू ऒब्ब पुरुषनल्लिये इरुवुदिल्ल ऎंदु नन्न अभिप्राय.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -166,6 +191,11 @@ _युधिष्ठिरने पूछा—_ महामते! रा�
 Those virtues of which thou hast already spoken with respect to a person, cannot, it is my belief, be found to exist in any single individual.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “महाप्राज्ञ! बुद्धिवंत! नीनु हेळिदुदु सरि. ई गुणगळॆल्लवू यावुदे ओर्व पुरुषनल्लिरुवुदु दुर्लभ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतन्महाप्राज्ञ यथा वदसि बुद्धिमन्।  
@@ -194,6 +224,11 @@ _भीष्मजीने कहा—_ महाप्राज्ञ! प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्लभवागिरुव ई शीलवन्नु संक्षेपवागि हेळुत्तेनॆ. याव रीतिय अमात्यरन्नु नीनु माडिकॊळ्ळबेकु ऎन्नुवुदन्नू हेळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +271,19 @@ _भीष्मजीने कहा—_ महाप्राज्ञ! प�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Thou art endued with great intelligence, O Yudhishthira!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रतिभान्वित, अंतःकरण शुद्धिय, स्नातक विद्वांसराद नाल्वरु ब्राह्मणरन्नू, बलिष्ठ शस्त्रपाणिगळाद ऎंटु क्षत्रियरन्नू, ऐश्वर्यसंपन्न इप्पत्तॊंदु वैश्यरन्नू, पवित्र आचार-विचारगळिरुव विनयशील मूवरु शूद्ररन्नू, ऎंटु गुणगळिरुव[^bmr_12_086_86_1] पुराणज्ञ सूतनन्नू सेरिकॊंडु ई मूवत्तेळु जनरिरुव महा मंत्रिमंडलवन्नु राजनु रचिसबेकु.
+
+[^bmr_12_086_86_1]: सूतनल्लिरबेकाद ऎंटु गुणगळु ई रीतियिवॆ: शुश्रूषा (शुश्रूषॆ माडुवुदु), श्रवण (हेळिदुदन्नु केळुवुदु), ग्रहण (केळिदुदन्नु ग्रहण माडुवुदु), धारण (ग्रहणमाडिदुदन्नु ज्ञापकदल्लिट्टुकॊळ्ळुवुदु), ऊहन (कार्यगळ परिणामवेनागबहुदॆंदु ऊहिसुवुदु), आपोहन (कार्यवु सिद्धियागदिद्दरॆ मुंदेनुमाडबेकॆंदु योचिसुवुदु), विज्ञान (विज्ञानवन्नु तिळिदिरुवुदु), मत्तु तत्त्वज्ञान (तत्त्वज्ञानवन्नु तिळिदिरुवुदु).
+
+सूतन वयस्सु ऐवत्तक्कॆ कडिमॆयिरबारदु. अवनु प्रतिभावंतनू, इन्नॊब्बरल्लि दोषवन्नॆणिसदवनू, श्रुति-स्मृतिगळन्नु तिळिदुकॊंडिरुववनू, विनीतनू, सुंदरनू आगिरबेकु. कार्यसंबंध विवादवुंटादाग ऎल्ल पक्षदवरन्नू समाधानगॊळिसलु समर्थनागिरबेकु. लोभरहितनागिरबेकु.
+
+एळु[^bmr_12_086_86_2] अत्यंत घोर व्यसनगळिंद विवर्जितराद ऎंटु मंत्रिगळ मध्यॆ राजनु मंत्रालोचनॆ माडबेकु.
+
+[^bmr_12_086_86_2]: एळु व्यसनगळु ई रीतियिवॆ: मृगायाक्षाः स्त्रीयः पानं।   बेटॆयाडुवुदु, जूजाडुवुदु, सदा स्त्रीयर सहवासदल्लिरुवुदु, सदा मद्यपानप्रियनागिरुवुदु, ई नाल्कु कामजन्य व्यसनगळु. दंडपातनं वाक्पारुष्यं अर्थदूषणं।   कठोरवागि शिक्षिसुवुदु, कठोरवागि मातनाडुवुदु, अर्थवन्नु दूषिसुवुदु – ई मूरु क्रोधजन्य व्यसनगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -298,6 +346,11 @@ _भीष्मजीने कहा—_ महाप्राज्ञ! प�
 It is even so as thou sayest. The person is very rare who is possessed of all those good qualities. To be brief, conduct like this (viz., the presence of all the virtues spoken of), is very difficult to be met with even upon careful search. I shall, however, tell thee what kinds of ministers should be appointed by thee. Four Brahmanas, learned in the Vedas, possessed of a sense of dignity, belonging to the Snataka order, and of pure behaviour, and eight Kshatriyas, all of whom should be possessed of physical strength and capable of wielding weapons, and one and twenty Vaisyas, all of whom should be possessed of wealth, and three Sudras, everyone of whom should be humble and of pure conduct and devoted to his daily duties, and one man of the Suta caste, possessed of a knowledge of the Puranas and the eight cardinal virtues, should be thy ministers. Every one of them should be fifty years of age, possessed of a sense of dignity, free from envy, conversant with the Srutis and the Smritis, humble, impartial, competent to readily decide in the midst of disputants urging different courses of action, free from covetousness, and from the seven dreadful vices called Vyasanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर ई निर्णयवन्नु राष्ट्रदल्लि प्रचरिसबेकु. इदर प्रयोजनगळन्नु राष्ट्रदवरिगॆ तोरिसबेकु. इंतह व्यवहारगळिंद सदा प्रजॆगळन्नु नोडिकॊळ्ळुत्तिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सम्प्रेषयेद् राष्ट्रे राष्ट्रियाय च दर्शयेत्।  
@@ -328,6 +381,13 @@ It is even so as thou sayest. The person is very rare who is possessed of all th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु यावुदे रीतिय गूढ कार्यगळन्नु नडॆसबारदु. अदु कार्यगळन्नु घातिगॊळिसुत्तदॆ. ई अधर्मदिंद आ कार्यवन्नु माडिदरवरिगू आपत्तागबहुदु. [^bmr_12_086_86_3]
+
+[^bmr_12_086_86_3]: न चापि गूढं द्रव्यं ऎंब पाठांतरविदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -367,6 +427,11 @@ The king should consult with those eight ministers and hold the lead among them.
 Thou shouldst always, adopting such a conduct, watch over thy people. Thou shouldst never confiscate what is deposited with thee or appropriate as thine the thing about whose ownership two persons may dispute. Conduct such as this would spoil the administration of justice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ माडिदरॆ गिडुगवन्नु कंडु हॆदरि दूरहोगुव हक्किगळंतॆ जनरु निन्न दूर होगुत्तारॆ. सागरदल्लि ऒडॆद हडगु नीरु तुंबि सुत्तुत्तिरुवंतॆ दिक्कुतोचदे जनरु सुत्ताडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्रवेच्चैव राष्ट्रं ते श्येनात् पक्षिगणा इव।  
@@ -397,6 +462,11 @@ Thou shouldst always, adopting such a conduct, watch over thy people. Thou shoul
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अत्यंत अधर्मदिंद प्रजॆगळन्नु पालिसुव भूपतिय हृदयवन्नु भयवु आवरिसुत्तदॆ मत्तु अवनिगॆ परलोकवू विपरीतवागि परिणमिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -431,6 +501,11 @@ Thou shouldst always, adopting such a conduct, watch over thy people. Thou shoul
 If the administration of justice be thus injured, sin will afflict thee, and afflict thy kingdom as well, and inspire thy people with fear as little birds at the sight of the hawk. Thy kingdom will then melt away like a boat wrecked on the sea. If a king governs his subjects with unrighteousness, fear takes possession of his heart and the door of heaven is closed against him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरर्षभ! राजनागली, अमात्यनागली, राजपुत्रनागली अधर्मदिंद राज्यपालनॆ माडिदरॆ राजकार्यदल्लि नियुक्त राजन अनुयायिगळु तम्म कार्यगळन्नु सरियागि माडदे इरुवुदरिंद तम्मन्ने मुंदॆ माडिकॊंडु तम्मन्नु नियमिसिद राजनॊंदिगॆ नरकदल्लि बीळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ योऽधर्मतः पाति राजामात्योऽथ वाऽऽत्मजः।  
@@ -463,6 +538,11 @@ If the administration of justice be thus injured, sin will afflict thee, and aff
 A kingdom, O bull among men, has its root in righteousness. That minister, or king's son, who acts unrighteously, occupying the seat of justice, and those officers who having accepted the charge of affairs, act unjustly, moved by self-interest, all sink in hell along with the king himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलिष्ठर बलात्कारक्कॊळगागि दैन्यभावदिंद कूगिकॊळ्ळुव अनाथ जनरिगॆ राजनु रक्षणॆयन्नु नीडुव नाथनागबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलात्कृतानां बलिभिः कृपणं बहु जल्पताम्।  
@@ -482,6 +562,11 @@ A kingdom, O bull among men, has its root in righteousness. That minister, or ki
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎरडु पक्षदवरु वादमाडुत्तिरुव संदर्भदल्लि साक्षिबलवे उत्तमवादुदु. आदरॆ साक्षिगळे इल्लद अनाथरन्नु विशेषवागि परीक्षिसि न्यायवन्नु दॊरकिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -511,6 +596,11 @@ A kingdom, O bull among men, has its root in righteousness. That minister, or ki
 <details><summary>Ganguli</summary>
 
 Those helpless men who are oppressed by the powerful and who indulge on that account in piteous and copious lamentations, have their protector in the king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पापिगळिगॆ अपराधक्कॆ अनुगुणवद दंडवन्नु नीडबेकु. धनिकरन्नु धनदंडद मूलक मत्तु दरिद्ररन्नु वध-बंधनगळ मूलक शिक्षिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -549,6 +639,11 @@ Those helpless men who are oppressed by the powerful and who indulge on that acc
 In cases of dispute between two parties the decision should be based upon the evidence of witnesses. If one of the disputants has no witnesses and is helpless, the king should give the case his best consideration.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्वृत्तरन्नु प्रहारगळिंदलादरू सन्मार्गक्कॆ तरबेकु. शिष्टरन्नु सांत्ववचनगळिंदलू वस्तुगळ प्रदानदिंदलू परिपालिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विनयेच्चापि दुर्वृत्तान् प्रहारैरपि पार्थिवः।  
@@ -568,6 +663,11 @@ In cases of dispute between two parties the decision should be based upon the ev
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनन्नु वधिसलु बयसिदवनिगॆ, कॊंदवनिगॆ, कळ्ळनिगॆ मत्तु वर्णसंकरवन्नुंटुमाडुववनिगॆ चित्रहिंसॆयन्नु कॊट्टु वधिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -597,6 +697,11 @@ In cases of dispute between two parties the decision should be based upon the ev
 <details><summary>Ganguli</summary>
 
 The king should cause chastisement to be meted out to offenders according to the measure of their offences.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! चॆन्नागि परिशीलिसि दंडवन्नु विधिसुव भूमिपनिगॆ मत्तु युक्त दंडवन्नु विधिसुवुदरिंद अधर्मवु उंटागुवुदिल्ल. इदे सनातन धर्म.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -631,6 +736,11 @@ They that are wealthy should be punished with fines and confiscations;
 they that are poor, with loss of liberty. Those that are of very wicked conduct should be chastised by the king with even corporal inflictions. The king should cherish all good men with agreeable speeches and gifts of wealth. He who seeks to compass the death of the king should be punished with death to be effected by diverse means. The same should be the punishment of one who becomes guilty of arson or theft or such co-habitation with women as may lead to a confusion of castes. A king, O monarch, who inflicts punishments duly and conformably to the dictates of the science of chastisement, incurs no sin by the act. On the other hand, he earns merit that is eternal. That foolish king who inflicts punishments capriciously, earns infamy here and sinks into hell hereafter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विचारिसदे मनबंदंतॆ दंदवन्नु विधिसुववनु इल्लि अकीर्तियन्नु पडॆयुवुदल्लदे मरणानंतर नरकवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामकारेण दण्डं तु यः कुर्यादविचक्षणः।  
@@ -650,6 +760,11 @@ they that are poor, with loss of liberty. Those that are of very wicked conduct 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बेरॆयवरु आडुव मातन्नु केळि ऒब्बनिगॆ शिक्षॆयन्नु विधिसबारदु. साक्षि-प्रमाणादिगळिंद विचारमाडि निश्चयिसनंतरवे अपराधियन्नु बंधिसबेकु. इल्लवादरॆ अवनन्नु बिट्टुबिडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -681,6 +796,11 @@ they that are poor, with loss of liberty. Those that are of very wicked conduct 
 One should not be punished for the fault of another, Reflecting well upon the (criminal) code, a person should be convicted or acquitted. A king should never slay an envoy under any circumstances. That king who slays art envoy sinks into hell with all his ministers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदे आपत्तिन समयदल्लियू नृपनु दूतनन्नु कॊल्लबारदु. दूतनन्नु कॊंद राजनु सचिवरॊंदिगॆ नरकक्कॆ होगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तु हन्यान्नृपो जातु दूतं कस्याञ्चिदापदि।  
@@ -708,6 +828,11 @@ That king observant of Kshatriya practices who slays an envoy that faithfully ut
 The aid-de-camp of the king that protects his person should be endued with similar qualities. The officer also that guards his capital or citadel should possess the same accomplishments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रधर्मरत नृपनु हेळिकळुहिसिदुदन्नु हेळुव दूतनन्नु कॊंदरॆ अवन पितृगळु भ्रूणहत्यापापवन्नु हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथोक्तवादिनं दूतं क्षत्रधर्मरतो नृपः।  
@@ -728,6 +853,11 @@ The aid-de-camp of the king that protects his person should be endued with simil
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दूतनादवनु ई एळु गुणगळन्नु हॊंदिरबेकु: कुलीननागिरबेकु. शीलसंपन्ननागिरबेकु. वाग्मी, दक्ष, प्रियंवद मत्तु हेळिकळुहिसिद मातुगळन्ने हेळुववनागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलीनः शीलसम्पन्नो वाग्मी दक्षः प्रियंवदः।  
@@ -747,6 +877,11 @@ The aid-de-camp of the king that protects his person should be endued with simil
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजद्वारवन्नु रक्षिसुव प्रतीहारि-द्वारपालकनू मत्तु राजन शिरोरक्षक-अंगरक्षकनू ई गुणगळिंद कूडिदवनागिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -774,6 +909,13 @@ The aid-de-camp of the king that protects his person should be endued with simil
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मार्थशास्त्रतत्त्वज्ञ, बुद्धिवंत, धीर, लज्जाशील, मत्तु रहस्यवन्नु गोप्यवागिडुववनु संधिविग्रहकनागबेकु.
+
+कुलीन, सत्यसंपन्न, शक्तनु श्रेष्ठमंत्रियॆंदु परिगणिसल्पडुत्तानॆ. इवे गुणगळिंद युक्तनादवनु सेनापतियागबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -815,6 +957,11 @@ The aid-de-camp of the king that protects his person should be endued with simil
 The king's minister should be conversant with the conclusions of the scriptures and competent in directing wars and making treaties. He should, further, be intelligent, possessed of courage, modest, and capable of keeping secrets. He should also be of high birth endued with strength of mind, and pure in conduct. If possessed of these qualities, he should be regarded worthy. The commander of the king's forces should be possessed of similar accomplishments. He should also be conversant with the different kinds of battle array and with the uses of engines and weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सेनापतियादवनु व्यूह-यंत्र-आयुधगळ तत्त्वज्ञनागिरबेकु. विक्रमान्वितनागिरबेकु. मळॆ-गाळि-छळि-बिसिलुगळन्नु सहिसिकॊळ्ळुववनागिरबेकु. शत्रुगळ न्यूनतॆगळन्नु तिळिदुकॊंडिरुववनागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यूहयन्त्रायुधानां च तत्त्वज्ञो विक्रमान्वितः।  
@@ -845,6 +992,11 @@ The king's minister should be conversant with the conclusions of the scriptures 
 He should be able to bear exposure to rain, cold, heat, and wind, and watchful of the laches of foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुगळू नंबुव रीतियल्लि राजनु व्यवहारगळन्निट्टुकॊंडिरबेकु. आदरॆ तानु मात्र यारल्लियू विश्वासवन्निट्टुकॊंडिरबारदु. राजेंद्र! पुत्ररल्लियू विश्वासवन्निट्टुकॊंडिरुवुदन्नु प्रशंसिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वासयेत् परांश्चैव विश्वसेच्च न कस्यचित्।  
@@ -870,6 +1022,11 @@ He should be able to bear exposure to rain, cold, heat, and wind, and watchful o
 The king, O monarch, should be able to lull his foes into a sense of security. He should not, however, himself trust anyone. The reposing of confidence on even his own son is not to be approved of. I have now, O sinless one, declared to thee what the conclusions of the scriptures are. Refusal to trust anyone has been said to be one of the highest mysteries of king-craft.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! ई शास्त्रार्थतत्त्ववन्नु निनगॆ हेळिद्देनॆ. यारमेलू विश्वासवन्निडदिरुवुदे नरेंद्रर परम गुट्टॆंदु हेळुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छास्त्रार्थतत्त्वं तु मयाऽऽख्यातं तवानघ।  
@@ -879,6 +1036,11 @@ The king, O monarch, should be able to lull his foes into a sense of security. H
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 निष्पाप युधिष्ठिर! यह नीतिशास्त्रका तत्त्व है, जिसे मैंने तुम्हें बताया है। किसीपर भी पूरा विश्वास न करना नरेशोंका परम गोपनीय गुण बताया जाता है॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांति पर्वद राजधर्म पर्वदल्लि अमात्यविभाग ऎन्नुव ऎंभत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

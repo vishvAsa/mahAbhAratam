@@ -14,6 +14,11 @@ title_full = "186 अम्बाकी कठोर तपस्या"
 
 अम्बाकी कठोर तपस्या
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तन्निंद भीष्मनन्नु सोलिसलिक्कागलिल्लवॆंदु परशुरामनु अंबॆगॆ हेळलु “ऎल्लि स्वयं नाने भीष्मनन्नु समरदल्लि बीळिसबल्लॆनो अल्लिगॆ होगुत्तेनॆ” ऎंदु हेळि अंबॆयु तीव्र तपस्सन्नाचरिसिद्दुदु (1-40).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "186 अम्बाकी कठोर तपस्या"
 <details><summary>Ganguli</summary>
 
 "Rama said, 'O damsel, in the very sight of all these persons, I have fought according to the best of my power and displayed my prowess! By using even the very best of weapons I have not been able to obtain any advantage over Bhishma, that foremost of all wielders of weapons! I have exerted now to the best of my power and might.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रामनु हेळिदनु: “भामिनी! ई लोकगळॆल्लवुगळ मुंदॆ नन्नल्लिद्द परम शक्तियन्नुपयोगिसि महा पौरुषवन्नु तोरिसिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _परशुराम बोले—_ भाविनि! यह सब लो
 <details><summary>Ganguli</summary>
 
 O beautiful lady, go withersoever thou wishest! What other business of thine can I accomplish? Seek the protection of Bhishma himself! Thou hast no other refuge now! Shooting mighty weapons Bhishma hath vanquished me!' Having said this, the high-souled Rama sighed and remained silent. That maiden then addressed him, saying, 'O holy one, it is even so as thy holy self hath said! This Bhishma of great intelligence is incapable of being vanquished in battle by even the gods! Thou hast done my business to the best of thy exertion and power. Thou hast displayed in this battle energy incapable of being baffled and weapons also of diverse kinds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न उत्तम अस्त्रगळन्नु तोरिसियू नानु शस्त्रभृतरल्लि श्रेष्ठनाद भीष्मनन्नु युद्धदल्लि मीरिसलु शक्यनागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -95,6 +110,11 @@ O beautiful lady, go withersoever thou wishest! What other business of thine can
 Thou hast yet been unable to obtain any advantage over Bhishma in combat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदु नन्न शक्तिय मिति. इदु नन्न बलद मिति. भद्रे! निनगिष्टवादल्लिगॆ होगुववळागु. अथवा निनगॆ बेरॆ एनादरू माडले?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा मे परमा शक्तिरेतन्मे परमं बलम्।  
@@ -114,6 +134,11 @@ Thou hast yet been unable to obtain any advantage over Bhishma in combat.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनन्ने शरणु होगु. निनगॆ बेरॆ गतिये इल्लवॆनिसुत्तदॆ. एकॆंदरॆ महास्त्रगळन्नु प्रयोगिसि भीष्मनु नन्नन्नु गॆद्दिद्दानॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -140,6 +165,11 @@ Thou hast yet been unable to obtain any advantage over Bhishma in combat.
 As regards myself, I will not go a second time to Bhishma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हीगॆ हेळि महामनस्वि रामनु निट्टुसिरु बिडुत्ता सुम्मनादनु. आग कन्यॆयु भृगुनंदननिगॆ हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा ततो रामो विनिःश्वस्य महामनाः।  
@@ -163,6 +193,11 @@ As regards myself, I will not go a second time to Bhishma.
 <details><summary>Ganguli</summary>
 
 I will, however, O perpetuator of Bhrigu's race, go thither, O thou endued with wealth of asceticism, where I may (obtain the means to) myself slay Bhishma in battle!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! इन्नु नीनु हेळिदंतॆये! ई उदारधी भीष्मनु युद्धदल्लि देवतॆगळिगू अजेयनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -191,6 +226,11 @@ I will, however, O perpetuator of Bhrigu's race, go thither, O thou endued with 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यथाशक्तियागि यथोत्साहवागि नीनु, रणदल्लि निन्न विविध वीर्य अस्त्रगळन्नु कॆळगिडदॆये नन्न कॆलसवन्नु माडिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाशक्ति यथोत्साहं मम कार्यं कृतं त्वया।  
@@ -216,6 +256,11 @@ I will, however, O perpetuator of Bhrigu's race, go thither, O thou endued with 
 Having said the words, that maiden went away, with eyes agitated with wrath, and thinking to compass my death, she firmly resolved to devote herself to asceticism.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॊनॆयल्लियू युद्धदल्लि अवनन्नु मीरिसलु साध्यवागलिल्ल. आदरॆ नानु पुनः ऎंदू भीष्मनल्लिगॆ होगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैव शक्यते युद्धे विशेषयितुमन्ततः।  
@@ -236,6 +281,11 @@ Having said the words, that maiden went away, with eyes agitated with wrath, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तपोधन! भृगूद्वह! ऎल्लि स्वयं नाने भीष्मनन्नु समरदल्लि बीळिसबल्लॆनो अल्लिगॆ होगुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गमिष्यामि तु तत्राहं यत्र भीष्मं तपोधन।  
@@ -255,6 +305,11 @@ Having said the words, that maiden went away, with eyes agitated with wrath, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि आ रोषव्याकुललोचनॆ कन्यॆयु नन्न वधॆयन्ने चिंतिसुत्ता तपस्सिन धृत संकल्पवन्नु माडि हॊरटु होदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -279,6 +334,11 @@ Having said the words, that maiden went away, with eyes agitated with wrath, and
 <details><summary>Ganguli</summary>
 
 Then that foremost one of Bhrigu's race, accompanied by those ascetics, bidding me farewell, departed, O Bharata, for the mountains whence he had come.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आग आ मुनि भृगुसत्तम रामनु नन्नन्नु बीळ्कॊंडु ऎल्लिंद बंदिद्दनो आ महेंद्र पर्वतक्कॆ मुनिगळ सहित हॊरटु होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -314,6 +374,11 @@ Then that foremost one of Bhrigu's race, accompanied by those ascetics, bidding 
 I also, ascending my car, and praised by the Brahmanas, entered our city and represented, everything unto my mother Satyavati, everything that had transpired, and she, O great king, uttered benedictions on me. I then appointed persons endued with intelligence to ascertain the doings of that maiden. Devoted to the good of myself--their well-wisher, those spies of mine, with great application brought to me accounts of her course of action, her words and actions, from day to day.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग नानु रथवन्नेरि, द्विजातियवरु स्तुतिसुत्तिरलु नगरवन्नु प्रवेशिसि तायि सत्यवतिगॆ नडॆदुदॆल्लवन्नू निवेदिसिदॆनु. महाराज! अवळू कूड नन्नन्नु अभिनंदिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रथं समारुह्य स्तूयमानो द्विजातिभिः।  
@@ -343,6 +408,11 @@ I also, ascending my car, and praised by the Brahmanas, entered our city and rep
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ कन्यॆय कॆलसगळ वृत्तांतवन्नु तिळियलोसुग नानु प्राज्ञ पुरुषरन्नु नियोजिसिदॆनु. अवरु नन्न प्रियहितगळल्लि निरतरागि दिवस दिवसवू अवळ ओडाटगळन्नु, मातुगळन्नु मत्तु नडतॆगळन्नु ननगॆ वरदि माडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -374,6 +444,11 @@ I also, ascending my car, and praised by the Brahmanas, entered our city and rep
 When that maiden went to the woods, resolved on ascetic austerities, even then I became melancholy, and afflicted with pain, I lost my heart's tenor.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळु तपस्सिगॆ हठमाडि वनक्कॆ होदागिनिंदले नानु व्यथितनू, दीननू, बुद्धिकळॆदुकॊंडंथवनू आदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदैव हि वनं प्रायात् सा कन्या तपसे धृता।  
@@ -397,6 +472,11 @@ When that maiden went to the woods, resolved on ascetic austerities, even then I
 <details><summary>Ganguli</summary>
 
 Except one acquainted with Brahma and observant of vows, that are praiseworthy owing to the austerities they involve, no Kshatriya hath ever by his prowess, vanquished me in battle!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! एकॆंदरॆ ब्रह्मविदनाद संशितव्रत तापसनन्नु बिट्टु बेरॆ याव क्षत्रियनू वीर्यदिंद नन्नन्नु युद्धदल्लि जयिसलारनु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -424,6 +504,13 @@ Except one acquainted with Brahma and observant of vows, that are praiseworthy o
 <details><summary>Ganguli</summary>
 
 I then, O king, humbly represented to Narada as also to Vyasa all that the maiden did. They both told me, 'O Bhishma, do not give way to sorrow on account of the daughter of Kasi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! भयदिंद नानु इदन्नु नारद मत्तु व्यासनिगू कूड हेळुव कार्यवन्नु माडिदॆ. अवरु ननगॆ हेळिदरु:
+
+“भीष्म! काशिसुतॆय कुरितु विषादपडबेड. दैववन्नु पुरुष कारणगळिंद यारुताने तडॆयलु प्रयत्निसबेकु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -455,6 +542,11 @@ Who is there that would venture to baffle destiny by individual exertion?' Meanw
 Without food, emaciated, dry, with matted-locks and begrimed with filth, for six months she lived on air only, and stood unmoved like a street-post. And that lady, possessed of wealth of asceticism, foregoing all food in consequence of the fast she kept, passed a whole year after this, standing in the waters of the Yamuna. Endued with great wrath, she passed the next whole year standing on her front toes and having eaten only one fallen leaf (of a tree).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आ कन्यॆयादरो यमुनातीरद आश्रममंडलवन्नु प्रवेशिसि अतिमानुष तपस्सन्नु तपिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा कन्या तु महाराज प्रविश्याश्रममण्डलम्।  
@@ -474,6 +566,11 @@ Without food, emaciated, dry, with matted-locks and begrimed with filth, for six
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ तपोधनॆयु निराहारळागि, कृशळागि, रूक्षळागि, जटिलळागि, हॊलसुतुंबिकॊंडु आरु तिंगळु गाळियन्ने सेविसुत्ता अलुगाडदे निंतिद्दळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -500,6 +597,11 @@ Without food, emaciated, dry, with matted-locks and begrimed with filth, for six
 And thus for twelve years, she made the heavens hot by her austerities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नॊंदु वर्ष आ भामिनियु यमुनातीरवन्नु सेरि निराहारळागि नीरिनल्लिये वासिसि कळॆदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमुनाजलमाश्रित्य संवत्सरमथापरम् ।  
@@ -519,6 +621,11 @@ And thus for twelve years, she made the heavens hot by her austerities.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर तीव्रकोपदिंद पादद अंगुष्ठद मेलॆ निंतुकॊंडु केवल ऒंदु ऒण ऎलॆयन्नु तिंदुकॊंडु ऒंदु वर्षवन्नु कळॆदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -543,6 +650,11 @@ And thus for twelve years, she made the heavens hot by her austerities.
 <details><summary>Ganguli</summary>
 
 And though dissuaded by her relatives, she could not by any means be weaned off (from that course of action).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आ रोदसियु हन्नॆरडु वर्षगळु तपिसिदळु. अवळ बांधवरू कूड अवळन्नु तडॆयलु शक्यरागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -570,6 +682,13 @@ And though dissuaded by her relatives, she could not by any means be weaned off 
 <details><summary>Ganguli</summary>
 
 She then went unto Vatsabhumi resorted to by the Siddhas and Charanas, and which was the retreat of high-souled ascetics of pious deeds. Bathing frequently in the sacred waters of that retreat, the princess of Kasi roamed about according to her will.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवळु सिद्धचारणसेवित महात्म तापस पुण्यशीलर आश्रम भूमिगॆ होदळु.
+
+अल्लि पुण्यदेशगळल्लि स्नानमाडुत्ता हगलु रात्रि काशिकन्यॆयु तनगिष्टवाद हागॆ तिरुगाडिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -611,6 +730,11 @@ She then went unto Vatsabhumi resorted to by the Siddhas and Charanas, and which
 <details><summary>Ganguli</summary>
 
 Proceeding next (one after another) to the asylum, O king, of Narada, and to the auspicious asylum of Uluka and to that of Chyavana, and to the spot sacred to Brahmana, and to Prayaga the sacrificial platform of the gods, and to that forest sacred to the gods, and to Bhogawati, and, O monarch, to the asylum of Kusika's son (Viswamitra), and to the asylum of Mandavya, and also to the asylum of Dwilipa, and to Ramhrada, and, O Kaurava, to the asylum of Garga, the princess of Kasi, O king, performed ablutions in the sacred waters of all these, observing all the while the most difficult of vows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! राजन्! विशांपते! कौरव्य! नंदाश्रम, नंतर शुभ उलूकाश्रम, च्यवनाश्रम, ब्रह्मस्थान, देवरु याजिसिद, देवर अरण्य प्रयाग, भोगवति, कौशिकाश्रम, मांडव्याश्रम, दिलीपन आश्रम, रामसरोवर, पैलगार्गन आश्रम - ई तीर्थगळल्लि काशिकन्यॆयु देहवन्नु तॊळॆदु तीव्र तपस्सिनल्लिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -656,6 +780,11 @@ Proceeding next (one after another) to the asylum, O king, of Narada, and to the
 One day, my mother from the waters asked her, O Kauravya, saying, 'O blessed lady, for what dost thou afflict thyself so? Tell me the truth!' Thus asked, O monarch, that faultless damsel answered her with joined hands, saying, 'O thou of handsome eyes, Rama hath been vanquished in battle by Bhishma. What other (Kshatriya) king then would venture to defeat the latter when ready with his weapons?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरवेय! आग नन्न मातॆयु जलदिंद मेलॆद्दु अवळिगॆ हेळिदळु: “भद्रे! एकॆ ई कष्टपडुत्तिरुवॆ? कारणवन्नु ननगॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामब्रवीच्च कौरव्य मम माता जले स्थिता।  
@@ -681,6 +810,13 @@ One day, my mother from the waters asked her, O Kauravya, saying, 'O blessed lad
 <details><summary>Ganguli</summary>
 
 As regards myself, I am practising the severest penances for the destruction of Bhishma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवळिगॆ आ अनिंदितॆयु कैमुगिदु हेळिदळु: “चारुलोचने! भीष्मनु समरदल्लि रामनन्नु गॆद्दनु.
+
+युद्ध माडलु बरुव आ महीपतियॊडनॆ बेरॆ यारुताने होराडलु बयसुवरु? नानु भीष्मन विनाशक्कॆ ई सुदारुण तपस्सन्नु तपिसुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -718,6 +854,11 @@ As regards myself, I am practising the severest penances for the destruction of 
 I wander over the earth, O goddess, so that I may slay that king! In every thing I do, O goddess, even this is the great end of my vows!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवी! आ नृपनन्नु कॊल्लबहुदॆंदु नानु भूमियल्लि अलॆदाडुत्तिद्देनॆ. ई देहदल्लि अथवा इन्नॊंदरल्लि. इदे नन्न व्रतदिंद बयसुव फल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विचरामि महीं देवि यथा हन्यामहं नृपम्।  
@@ -737,6 +878,11 @@ I wander over the earth, O goddess, so that I may slay that king! In every thing
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग सागरगॆयु अवळिगॆ हेळिदळु: “भामिनी! नीनु सुत्ति बळसि होगुत्तिद्दीयॆ. अनवद्यांगी! अबले! निन्न ई आसॆयन्नु पूरैसलु नीनु शक्यळागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -763,6 +909,11 @@ I wander over the earth, O goddess, so that I may slay that king! In every thing
 <details><summary>Ganguli</summary>
 
 Hearing these words of hers, the Ocean-going (river Ganga) replied unto her, saying, 'O lady, thou art acting crookedly!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+काश्ये! शुभे! भीष्मन विनाशक्कागि नीनु व्रतवन्नु आचरिसुत्तिद्दीयॆ. ऒंदुवेळॆ व्रतस्थळागिद्दुकॊंडे नीनु शरीरवन्नु तॊरॆदरॆ मळॆनीरिनिंद तुंबिकॊळ्ळुव कुटिल नदियागुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -802,6 +953,15 @@ O weak girl, this wish of thine thou shalt not be able to achieve, O faultless o
 That highly fair damsel then once more began to practise vows, foregoing all food, aye, even water, sometimes for eight months and sometimes for ten months!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+असाद्य तीर्थवागुत्तीयॆ. मळॆनीरिनिंद तुंबि भयंकर प्रवाहवागि ऎंटु तिंगळु ऎल्लरिगू घोरवू भयंकरियू आगुत्तीयॆ.”
+
+राजन्! हीगॆ काशिकन्यॆगॆ हेळि नन्न मातॆ महाभागॆ भामिनियु मुगुळ्नगुत्ता हिंदिरुगिदळु.
+
+आ वरवर्णिनियु कॆलवॊम्मॆ ऎंटु तिंगळु मत्तु कॆलवॊम्म हत्तु तिंगळु एनन्नू तिन्नदे नीरन्नू कुडियदे पुनः तपस्सन्नाचरिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमग्राहवती घोरा सर्वभूतभयङ्करी ।  
@@ -828,6 +988,11 @@ That highly fair damsel then once more began to practise vows, foregoing all foo
 <details><summary>Ganguli</summary>
 
 And the daughter of the king of Kasi, wandering hither and thither for her passionate desire of tirthas, once more came back, O Kauravya, to Vatsabhumi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! आ काशिपतिय सुतॆयु अल्लि इल्लि तिरुगाडुत्त तीर्थद आसॆयिंद पुनः वत्सभूमिगॆ आगमिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -860,6 +1025,11 @@ And the daughter of the king of Kasi, wandering hither and thither for her passi
 And it is there, O Bharata, that she is known to have become a river, filled only during the rainy seasons, abounding with crocodiles, crooked in her course, and destitute of easy access to her water. And, O king, in consequence of her ascetic merit only half her body became such a river in Vatsabhumi, while with the other half, she remained a maiden as before!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अवळु वत्सभूमियल्लि मळॆनीरिनिंद तुंबि हरियुव बहळ मॊसळॆगळिरुव, कष्टद तीर्थ, कुटिल नदियादळॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा नदी वत्सभूम्यां तु प्रथिताम्बेति भारत।  
@@ -880,6 +1050,11 @@ And it is there, O Bharata, that she is known to have become a river, filled onl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! तपस्सिन प्रभावदिंद आ कन्यॆय अर्धभागवु नदियागि हरियितु मत्तु इन्नॊंदु अर्धभागवु कन्यॆयागिये उळियितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा कन्या तपसा तेन देहार्धेन व्यजायत।  
@@ -889,6 +1064,11 @@ And it is there, O Bharata, that she is known to have become a river, filled onl
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! राजकन्या अम्बा उस तपस्याके प्रभावसे आधे शरीरसे तो अम्बा नामकी नदी हो गयी और आधे अंगसे वत्सदेशमें ही एक कन्या होकर प्रकट हुई॥४१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि अंबोऽपाख्यान पर्वदल्लि अंबातपस्यॆयल्लि नूराऎंभत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

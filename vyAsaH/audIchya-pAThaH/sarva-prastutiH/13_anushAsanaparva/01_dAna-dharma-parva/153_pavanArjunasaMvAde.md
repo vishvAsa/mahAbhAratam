@@ -14,6 +14,11 @@ title_full = "153 वायुद्वारा उदाहरणसहित 
 
 वायुद्वारा उदाहरणसहित ब्राह्मणोंकी महत्ताका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वायुवु दृष्टांतगळॊंदिगॆ ब्राह्मणर महत्ववन्नु प्रतिपादिसिदुदु (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "153 वायुद्वारा उदाहरणसहित 
 <details><summary>Ganguli</summary>
 
 "The god of wind said, 'Hear, O deluded man, what the attributes are that belong to Brahmanas all of whom are endued with high souls. The Brahmana is superior to all those which, O king, thou hast named!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वायुवु हेळिदनु: “मूढ! केळु. महात्म ब्राह्मणर कॆलवे गुणगळन्नु हेळुत्तेनॆ. राजन्! नीनु पृथ्विये मॊदलाद यावुदन्नु श्रेष्ठवॆंदु हेळिदॆयो अवॆल्लक्किंतलू ब्राह्मणनु श्रेष्ठनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _वायुने कहा—_ मूढ़! मैं महात्मा 
 In days of yore, the earth, indulging in a spirit of rivalry with the kind of the Angas, forsook her character as Earth. The regenerate Kasyapa caused destruction to overtake her by actually paralysing her. The Brahmanas are always unconquerable, O king, in heaven as also on earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंगनृपनॊडनॆ स्पर्धिसिद भूमियु महीत्ववन्ने त्यजिसि कुसिदु बीळुत्तिद्दाग विप्र कश्यपनु अवळन्नु हागॆये निल्लिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वक्त्वा महीत्वं भूमिस्तु स्पर्धयाङ्गनृपस्य ह।  
@@ -104,6 +119,15 @@ In days of yore, the earth, indulging in a spirit of rivalry with the kind of th
 In days of yore, the great Rishi Angiras, through his energy, drank off all the waters. The high-souled Rishi, having drank off all the waters as if they were milk, did not feel yet his thirst to be slaked. He, therefore, once more caused the earth to be filled with water by raising a mighty wave.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! दिवियल्लागली अथवा इल्लागली नित्यवू ब्राह्मणरु अक्षयरु. हिंदॆ अंगिरसनु तन्न तेजस्सिनिंद जलवॆल्लवन्नू कुडिदुबिट्टिद्दनु. [^bmr_13_138_138_1]
+
+[^bmr_13_138_138_1]: अजेया (भारत दर्शन).
+
+पार्थिव! नीरॆल्लवन्नू हालिनंतॆ संपूर्णवागि कुडिद नंतरवू तृप्तनागद आ महातपस्वियु नीरिन महाप्रवाहवन्ने सृष्टिसि अदरिंद भूमियॆल्लवन्नू तुंबिबिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजेया ब्राह्मणा राजन् दिवि चेह च नित्यदा।  
@@ -129,6 +153,11 @@ In days of yore, the great Rishi Angiras, through his energy, drank off all the 
 <details><summary>Ganguli</summary>
 
 On another occasion, when Angiras became enraged with me, I fled away, leaving the world, and dwelt for a long time concealed in the Agnihotra of the Brahmanas through fear of that Rishi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ अवनु नन्न मेलू कोपगॊंडाग नानु अंगिरसन भयदिंद बहुकाल जगत्तन्ने त्यजिसि अग्निहोत्रदल्लि अडगिकॊंडिद्दॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -161,6 +190,11 @@ On another occasion, when Angiras became enraged with me, I fled away, leaving t
 The illustrious Purandara, in consequence of his having coveted the body of Ahalya, was cursed by Gautama, yet, for the sake of Righteousness and wealth, the Rishi did not destroy outright the chief of the deities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अहल्यॆयल्लि कामासक्तनागिद्द पुरंदरनन्ने भगवान् गौतमनु शपिसिदनु. धर्मद रक्षणार्थवागि अवनु अवनन्नु हिंसिसलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ शप्तश्च भगवान् गौतमेन पुरन्दरः।  
@@ -184,6 +218,11 @@ The illustrious Purandara, in consequence of his having coveted the body of Ahal
 <details><summary>Ganguli</summary>
 
 The Ocean, O king, that was full in former days of crystal water, cursed by the Brahmanas, became saline in taste.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! नृपते! समुद्रवु मॊदलु सिहिनीरिनिंदले तुंबिकॊट्टित्तु. ब्राह्मणर शापदिंदले अदर नीरु उप्पायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -211,6 +250,11 @@ The Ocean, O king, that was full in former days of crystal water, cursed by the 
 Even Agni who is of the complexion of gold, and who blazes with effulgence when destitute of smoke, and whose flames uniting together burn upwards, when cursed by the angry Angiras, became divested of all these attributes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुवर्णवर्णनागिद्द, निर्धूमनागिद्द मत्तु यावागलू मेल्मुखनागिये उरियुत्तिद्द कवि अग्नियु क्रुद्ध अंगिरसनिंद शपितनागि ई गुणगळन्नु कळॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुवर्णवर्णो निर्धूमः सङ्गतोर्ध्वशिखः कविः।  
@@ -235,6 +279,15 @@ Even Agni who is of the complexion of gold, and who blazes with effulgence when 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महोदधि समुद्रवन्नु नोडि नक्क मरुत्तरु चूरुचूरादुदन्नु नोडु. सुवर्णधारिगळाद अवरु नित्यवू द्विजातियवरिंद शप्तरागिद्दारॆ[^bmr_13_138_138_3]. [^bmr_13_138_138_2]
+
+[^bmr_13_138_138_3]: भारत दर्शन मत्तु गीता प्रॆस् गळल्लि ई श्लोकक्कॆ – सगरन पुत्ररु कपिल महर्षिय कोपदिंद शपितरागि भस्मराद प्रसंगवन्नु सूचिसुव अनुवादविदॆ.
+
+[^bmr_13_138_138_2]: महत (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -266,6 +319,13 @@ Even Agni who is of the complexion of gold, and who blazes with effulgence when 
 Behold, the sixty thousand sons of Sagara, who came here to adore the Ocean, have all been pulverised by the Brahmana. Kapila of golden complexion. Thou art not equal to the Brahmanas. Do thou, O king, seek thy own good.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! नीनु ब्राह्मणरिगॆ समाननागलारॆ. अवरु निनगिंतलू श्रेष्ठरॆंदु तिळि. राजनु गर्भदल्लिरुव ब्राह्मणरिगू नमस्करिसुत्तानल्लवे? [^bmr_13_138_138_4]
+
+[^bmr_13_138_138_4]: श्रेयो (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समो न त्वं द्विजातिभ्यः श्रेयो विद्धि नराधिप।  
@@ -291,6 +351,11 @@ Behold, the sixty thousand sons of Sagara, who came here to adore the Ocean, hav
 The Kshatriya of even great puissance bows to Brahmana children that are still in their mothers' wombs. The large kingdom of the Dandakas was destroyed by a Brahmana. The mighty Kshatriya Talajangala was destroyed by a single Brahmana. viz., Aurva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दंडकर महाराज्यवु ब्राह्मणनिंद विनाशवायितु. तालजंघरॆंब महा क्षत्रिय कुलवु और्वनॊब्बनिंदले नाशवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दण्डकानां महद् राज्यं ब्राह्मणेन विनाशितम्।  
@@ -314,6 +379,11 @@ The Kshatriya of even great puissance bows to Brahmana children that are still i
 <details><summary>Ganguli</summary>
 
 Thou too hast acquired a large kingdom, great might, religious merit, and learning, which are all difficult of attainment, through the grace of Dattatreya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनू कूड दत्तात्रेयन प्रसाददिंद परमदुर्लभ विपुल राज्य, बल, धर्म मत्तु विद्यॆयन्नु पडॆदिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -347,6 +417,11 @@ Why dost thou, O Arjuna, worship Agni everyday who is a Brahmana? He is the bear
 [^g13_13_153_1_n3]: The last verse, as read in the Bengal texts, is vicious. Nastyandam astitu Brahma, etc., is the correct reading.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुन! नित्यवू नीनु ब्राह्मणनाद अग्नियन्नु एकॆ पूजिसुत्तीयॆ? अवने सर्व लोकगळिगू हविस्सन्नु ऒय्युववनु ऎंदु निनगॆ तिळिदिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निं त्वं यजसे नित्यं कस्माद् ब्राह्मणमर्जुन।  
@@ -371,6 +446,11 @@ Why dost thou, O Arjuna, worship Agni everyday who is a Brahmana? He is the bear
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण श्रेष्ठनु भूतगळ पालकनॆंदू अथवा जीवलोकद कर्तारनॆंदु तिळिदू नीनु एकॆ मोहगॊळ्ळुत्तिरुवॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -397,6 +477,13 @@ Why dost thou, O Arjuna, worship Agni everyday who is a Brahmana? He is the bear
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्थावर-चरदिंद कूडिद ई निखिल विश्ववू यारिंद हुट्टिदॆयो आ अव्यक्त प्रभु अप्यय प्रजापतियू ब्राह्मणने. [^bmr_13_138_138_5]
+
+[^bmr_13_138_138_5]: प्रभुरव्ययः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा प्रजापतिर्ब्रह्मा अव्यक्तः प्रभुरव्ययः।  
@@ -416,6 +503,13 @@ Why dost thou, O Arjuna, worship Agni everyday who is a Brahmana? He is the bear
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवु अपंडितरु ब्रह्मनु अंडदिंद हुट्टिदवनॆंदु हेळुत्तारॆ. आदरॆ ऒडॆद अंडदिंद पर्वतगळु, दिक्कुगळु, जल, पृथ्वी मत्तु स्वर्ग – इवुगळु हेगॆ हुट्टियावु?[^bmr_13_138_138_6]
+
+[^bmr_13_138_138_6]: Some learned people say that Brahma was born from an egg. When that original egg cracked, mountains, directions, water earth and heaven were created. (Bibek Debroy)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -442,6 +536,15 @@ Why dost thou, O Arjuna, worship Agni everyday who is a Brahmana? He is the bear
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ हागॆ भाविसबारदु. हेगॆ ताने अवनु तमदिंद हुट्टियानु? आकाशवन्नु अंडवॆंदु तिळिदिद्दारॆ. आकाशदिंद हुट्टिद पितामहनन्नु अंडज ऎन्नुत्तारॆ.[^bmr_13_138_138_8] [^bmr_13_138_138_7]
+
+[^bmr_13_138_138_8]: No one saw that happen. How could he have been born from that darkness? The sacred texts also say that space was the egg from which the grandfather was generated. (Bibek Debroy)
+
+[^bmr_13_138_138_7]: जायेदजो (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रष्टव्यं नैतदेवं हि कथं जायेदजो हि सः।  
@@ -466,6 +569,11 @@ Why dost thou, O Arjuna, worship Agni everyday who is a Brahmana? He is the bear
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु आकाशदल्लि हुट्टिदवनादरॆ अवनु अल्लि निंतुदु हेगॆ ऎंदु केळबहुदु. प्रभुवु आग अहंकार रूपदल्लि सर्वतेजोमयनागिद्दनु ऎंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -492,6 +600,11 @@ Why dost thou, O Arjuna, worship Agni everyday who is a Brahmana? He is the bear
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! वास्तववागि अंडवॆन्नुव याव वस्तुवू इल्ल. ब्रह्मने आ तेजस्सागि लोकगळॆल्लवन्नू सृष्टिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्त्यण्डमस्ति तु ब्रह्मा स राजा लोकभावनः।  
@@ -501,6 +614,11 @@ Why dost thou, O Arjuna, worship Agni everyday who is a Brahmana? He is the bear
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वास्तवमें ‘अण्ड’ नामकी कोई वस्तु नहीं है। फिर भी ब्रह्माजीका अस्तित्व है, क्योंकि वे ही जगत्‌के उत्पादक हैं। उनके ऐसा कहनेपर राजा कार्तवीर्य अर्जुन चुप हो गये, तब वायु देवता पुनः उनसे बोले॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि पवनार्जुनसंवाद ऎन्नुव नूरामूवत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -33,6 +33,11 @@ title_full = "220 द्वारकामें अर्जुन और स�
 
 द्वारकामें अर्जुन और सुभद्राका विवाह, अर्जुनके इन्द्रप्रस्थ पहुँचनेपर श्रीकृष्ण आदिका दहेज लेकर वहाँ जाना, द्रौपदीके पुत्र एवं अभिमन्युके जन्म, संस्कार और शिक्षा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+होराडि सोतरॆ अपकीर्ति बरुत्तदॆ, सांत्वनदल्लि पराभववॆंबुवुदे इल्ल ऎंदु हेळि कृष्णनु बलरामनन्नु तडॆयुवुदु; अर्जुननन्नु करॆयिसि विवाहनॆरवेरिसिद्दुदु (1-13). सुभद्रॆयु कुंति-द्रौपदियरन्नु भेटिमाडिद्दुदु (14-21). वृष्णि-अंधक प्रमुखरॊंदिगॆ कृष्ण-बलरामरु उडुगॊरॆगळॊंदिगॆ इंद्रप्रस्थक्कॆ बंदु पांडवरॊंदिगॆ रमिसिदुदु (22-57). सुभद्रॆयल्लि अभिमन्युविन जनन (58-70). पांचालियल्लि पांडव पुत्ररैवर जनन (71-82).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -53,6 +58,11 @@ title_full = "220 द्वारकामें अर्जुन और स�
 (Haranaharana Parva)
 
 "Vaisampayana said, 'When the heroes of the Vrishni race began to speak repeatedly in this strain, Vasudeva uttered these words pregnant with deep import and consistent with true morality.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “सर्व वृष्णिगळू अवन मातुगळन्ने पुनः पुनः हेळुत्तिरलु वासुदेवनु धर्मार्थसंहित ई मातुगळन्नु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -85,6 +95,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Gudakesa (the conqueror of sleep or he of the curly hair), by what he hath done, hath not insulted our family. He hath without doubt, rather enhanced our respect.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“गुडाकेशनु नम्म कुलक्कॆ यावुदे अपमानवन्नॆसगिल्ल. हॊरतागि नम्म मेलॆ अधिक सन्मानवन्नु तोरिसिद्दानॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नावमानं कुलस्यास्य गुडाकेशः प्रयुक्तवान्।  
@@ -108,6 +123,11 @@ Gudakesa (the conqueror of sleep or he of the curly hair), by what he hath done,
 <details><summary>Ganguli</summary>
 
 Partha knoweth that we of the Satwata race are never mercenary. The son of Pandu also regardeth a self-choice as doubtful in its results. Who also would approve of accepting a bride in gift as if she were an animal?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सात्वतरु अर्थलुब्धिगळल्ल ऎन्नुवुदन्नु पार्थनु तिळिदिद्दानॆ. हागॆये आ पांडवनु स्वयंवरदल्लि गॆल्ललार ऎन्नुवुदन्नू अरितिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -134,6 +154,11 @@ Partha knoweth that we of the Satwata race are never mercenary. The son of Pandu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पशुवंतॆ कन्यॆयरन्नु कॊडुवुदन्नु यारुतानॆ मन्निसियारु? मत्तु भुविय याव पुरुष तानॆ तन्न संतानवन्नु माराटमाडुत्तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -165,6 +190,11 @@ Partha knoweth that we of the Satwata race are never mercenary. The son of Pandu
 What man again is there on earth that would sell his offspring? I think Arjuna, seeing these faults in all the other methods took the maiden away by force, according to the ordinance. This alliance is very proper.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई ऎल्ल दोषगळन्नू कौंतेयनु परिशीलिसिद्द ऎन्नुवुदु नन्न अभिप्राय. आदुदरिंद पांडवनु धर्मप्रकार कन्यॆयन्नु अपहरिसिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतान् दोषांस्तु कौन्तेयो दृष्टवानिति मे मतिः।  
@@ -188,6 +218,11 @@ What man again is there on earth that would sell his offspring? I think Arjuna, 
 <details><summary>Ganguli</summary>
 
 Subhadra is a renowned girl. Partha too possesseth renown.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई संबंधवु उचितवे आगिदॆ. सुभद्रॆयु यशस्विनि मत्तु अवळन्नु बलवंतवागि अपहरिसिद पार्थनू कूड यशस्वियु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -219,6 +254,11 @@ Subhadra is a renowned girl. Partha too possesseth renown.
 <details><summary>Ganguli</summary>
 
 Perhaps, thinking of all this, Arjuna hath taken her away by force. Who is there that would not desire to have Arjuna for a friend, who is born in the race of Bharata and the renowned Santanu, and the son also of the daughter of Kuntibhoja?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरत मत्तु महात्म शंतनुविन कुलदल्लि जनिसिद मत्तु कुंतिभोजन मगळ पुत्र अर्जुननन्नु यारुताने बयसुवुदिल्ल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -256,6 +296,11 @@ Perhaps, thinking of all this, Arjuna hath taken her away by force. Who is there
 <details><summary>Ganguli</summary>
 
 I do not see, in all the worlds with Indra and the Rudras, the person that can by force vanquish Partha in battle, except the three-eyed god Mahadeva. His car is well-known. Yoked thereunto are those steeds of mine. Partha as a warrior is well-known; and his lightness of hand is well-known. Who shall be equal to him?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्नष्टे समर्थनागिरुव पार्थनन्नु विक्रमदल्लि पराजिसुव यारू, विरूपाक्ष भगनेत्रहर हरनन्नु बिट्टु, सर्व लोकगळल्लियू इंद्र-रुद्ररल्लियू ननगॆ काणुत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -297,6 +342,11 @@ I do not see, in all the worlds with Indra and the Rudras, the person that can b
 Even this is my opinion: go ye cheerfully after Dhananjaya and by conciliation stop him and bring him back. If Partha goes to his city after having vanquished us by force, our fame will be gone.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदरल्लू रथ नन्नदु मत्तु कुदुरॆगळू नन्नवे. युद्धदल्लि शीघ्रास्त्रनाद पार्थनिगॆ सरिसाटि यारू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च नाम रथस्तादृङ्‌मदीयास्ते च वाजिनः ॥ ९ ॥  
@@ -332,6 +382,11 @@ Even this is my opinion: go ye cheerfully after Dhananjaya and by conciliation s
 There is no disgrace, however, in conciliation.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनंजयन बॆन्नट्टुव बदलागि अवनन्नु संतविसि संतोषदिंद हिंदॆ करॆदुकॊंडु बरबेकु ऎन्नुवुदु नन्न अंतिम अभिप्राय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि निर्जित्य वः पार्थो बलाद् गच्छेत् स्वकं पुरम्॥११॥  
@@ -362,6 +417,11 @@ There is no disgrace, however, in conciliation.'
 Hearing, O monarch, those words of Vasudeva, they did as he directed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न बलदिंद नम्मन्नॆल्ल सोलिसि पार्थनु तन्न पुरवन्नु सेरिदनॆंदरॆ तक्षणवे नम्मॆल्लरिगॆ अपकीर्ति बरुत्तदॆ. आदरॆ सांत्वनदल्लि पराजयवॆन्नुवुदे इल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा वासुदेवस्य तथा चक्रुर्जनाधिप ॥ १२ ॥
@@ -390,6 +450,11 @@ Hearing, O monarch, those words of Vasudeva, they did as he directed.
 <details><summary>Ganguli</summary>
 
 Stopped by them, Arjuna returned to Dwaraka and was united in marriage with Subhadra. Worshipped by the sons of Vrishni's race, Arjuna, sporting there as he pleased, passed a whole year in Dwaraka.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! वासुदेवन ई मातुगळन्नु केळिद नंतर अवरु अदरंतॆये माडिदरु. अर्जुननन्नु हिंदॆ करॆतंदु अवन विवाहवन्नु नॆरवेरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -428,6 +493,11 @@ Stopped by them, Arjuna returned to Dwaraka and was united in marriage with Subh
 The last year of his exile the exalted one passed at the sacred region of Pushkara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेयनु आ वर्षद उळिद रात्रिगळन्नु वृष्णिनंदनर सत्कारदल्लि यथाकामवागि विहरिसुत्ता अल्लिये कळॆदनु. उळिद समयवन्नु प्रभुवु पुष्करदल्लि कळॆदनु. हन्नॆरडु वर्षगळु पूर्णवाद नंतर अवनु खांडवप्रस्थवन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विहृत्य च यथाकामं पूजितो वृष्णिनन्दनैः।  
@@ -464,6 +534,11 @@ The last year of his exile the exalted one passed at the sacred region of Pushka
 After the twelve years were complete he came back to Khandavaprastha. He approached the king first and then worshipped the Brahmanas with respectful attention.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनंजयनु आगमिसि धौम्य मत्तु तायियन्नु वंदिसिदनु. धनंजयनु राजन मत्तु भीमन चरणगळन्नु स्पर्षिसिदनु. नंतर हर्षितराद यमळरु अवनिगॆ वंदिसिदरु. मत्तु सखरु आनंदितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्णे तु द्वादशे वर्षे खाण्डवप्रस्थमागतः।  
@@ -489,6 +564,11 @@ After the twelve years were complete he came back to Khandavaprastha. He approac
 <details><summary>Ganguli</summary>
 
 At last the hero went unto Draupadi. Draupadi, from jealousy, spoke unto him, saying, 'Why tarriest thou here, O son of Kunti?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ विनय समाहितनु राजनन्नु अभिनंदिसिदनु. आचार्य मत्तु ब्राह्मणरन्नु अभिनंदिसि, पार्थनु द्रौपदियिद्दल्लिगॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -523,6 +603,11 @@ At last the hero went unto Draupadi. Draupadi, from jealousy, spoke unto him, sa
 <details><summary>Ganguli</summary>
 
 Go where the daughter of the Satwata race is! A second tie always relaxeth the first one upon a faggot!' And Krishna lamented much in this strain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु प्रणयदल्लि कुरुनंदनिगॆ उत्तरिसिदळु: “कौंतेय! सात्वतात्मजॆयु ऎल्लि इरुवळो अल्लिगे होगु. ऎष्टु चॆन्नागि कट्टिद्दरू भार बिद्दाग मॊदलनॆय गंटे सडिलवागुत्तदॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -576,6 +661,11 @@ Go where the daughter of the Satwata race is! A second tie always relaxeth the f
 But Dhananjaya pacified her repeatedly and asked for her forgiveness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति कृष्णॆयु बहुविधवागि विलपिसुत्तिरलु दनंजयनु अवळन्नु पुनः पुनः संतविसलु प्रयत्निसिदनु मत्तु क्षमॆयन्नु याचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा बहुविधं कृष्णां विलपन्तीं धनंजयः।  
@@ -599,6 +689,11 @@ But Dhananjaya pacified her repeatedly and asked for her forgiveness.
 <details><summary>Ganguli</summary>
 
 And returning soon unto where Subhadra, attired in red silk, was staying, Arjuna, sent her into the inner apartments dressed not as a queen but in the simple garb of a cowherd woman.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थनु त्वरॆमाडि रक्तकौशेयवन्नु धरिसिद्द सुभद्रॆयन्नु गोपालिक वेषक्कॆ बदलायिसि करॆतंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -631,6 +726,11 @@ And returning soon unto where Subhadra, attired in red silk, was staying, Arjuna
 <details><summary>Ganguli</summary>
 
 But arrived at the palace, the renowned Subhadra looked handsomer in that dress.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यशस्विनियु आ रूपदल्लि इन्नू अधिक शोभमानळागि काणुत्तिद्दळु. श्रेष्ठ भवनवन्नु प्रवेशिसि आ वीरपत्नि वरांगनॆ, विशाल कण्णुगळ यशस्विनी भद्रॆयु पृथॆयन्नु वंदिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -674,6 +774,13 @@ But arrived at the palace, the renowned Subhadra looked handsomer in that dress.
 The celebrated Bhadra of large and slightly red eyes first worshipped Pritha. Kunti from excess of affection smelt the head of that girl of perfectly faultless features, and pronounced infinite blessing upon her. Then that girl of face like the full moon hastily went unto Draupadi and worshipped her, saying, 'I am thy maid!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंतियु आ चारुसर्वांगियन्नु बिगिदप्पि नॆत्तियन्नु आघ्राणिसिदळु. मत्तु परम प्रीतियिंद अवळिगॆ अतुल अशीर्वचनगळन्नित्तळु.
+
+नंतर आ पूर्णेंदुसदृशाननॆयु त्वरॆमाडि द्रौपदियन्नु वंदिसि “नानु भद्रा. निन्न सेवकि!” ऎंदु हेळिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीत्या परमया युक्ता आशीर्भिर्युञ्जतातुलाम्।  
@@ -710,6 +817,11 @@ The celebrated Bhadra of large and slightly red eyes first worshipped Pritha. Ku
 <details><summary>Ganguli</summary>
 
 Krishna rose hastily and embraced the sister of Madhava from affection, and said, 'Let thy husband be without a foe!' Bhadra then, with a delighted heart, said unto Draupadi, 'So be it!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+माधवन तंगियन्नु मेलॆत्तिद कृष्णॆयु अवळन्नु आलंगिसि प्रीतियिंद हेळिदळु: “निन्न पतिगॆ बेरॆ याव स्पर्धियू इरदंतागलि!” इदरिंद संतोषगॊंड भद्रॆयु “हागॆये आगलि!” ऎंदु उत्तरिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -750,6 +862,13 @@ Krishna rose hastily and embraced the sister of Madhava from affection, and said
 From that time, O Janamejaya, those great warriors, the Pandavas, began to live happily, and Kunti also became very happy.'
 
 "Vaisampayana continued, 'When that scorcher of foes, viz., Kesava of pure soul and eyes, like lotus-petals, heard that the foremost of the Pandavas, viz., Arjuna, had reached his own excellent city of Indraprastha, he came thither accompanied by Rama and the other heroes and great warriors of the Vrishni and the Andhaka tribes, and by his brothers and sons and many other brave warriors.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! महारथि पांडवरू हर्षितरादरु. कुंतियू कूड परमप्रीतळादळु.
+
+इंद्रप्रस्थक्कॆंदु हॊरटिद्द पांडवश्रेष्ठ अर्जुननु नगरवन्नु सेरिदनॆंब विषयवन्नु केळिद विशुद्धात्म पुंडरीकाक्ष केशवनु रामन सहित वीर महारथि वृष्णि अंधक मुख्यरॊडगूडि अल्लिगॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -796,6 +915,11 @@ From that time, O Janamejaya, those great warriors, the Pandavas, began to live 
 And Saurin came accompanied by a large army that protected him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नूरारु भ्रातृगळु, कुमाररु, मत्तु योधरिंद सुत्तुवरॆयल्पट्टु, महासैन्यदॊंदिगॆ परंतप शौरियु आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातृभिश्च कुमारैश्च योधैश्च बहुभिर्वृतः।  
@@ -825,6 +949,11 @@ And Saurin came accompanied by a large army that protected him.
 <details><summary>Ganguli</summary>
 
 And there came with Saurin, that oppressor of foes, viz., the exceedingly liberal Akrura of great intelligence and renown, the generalissimo of the brave Vrishni host.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिगॆ दानपति, धीमंत, महायश, वृष्णिवीरर सेनापति, अरिंदम अक्रूरनु आगमिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -863,6 +992,11 @@ And there came with Saurin, that oppressor of foes, viz., the exceedingly libera
 And there also came Anadhrishti of great prowess, and Uddhava of great renown, of great intelligence, of great soul, and a disciple of Vrihaspati himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महातेजस्वि अनाधृष्टि, महायश उद्धव, साक्षात् बृहस्पतिय शिष्य महाबुद्धि महायश सत्यक, सात्यकि, मत्तु सात्वत कृतवर्म, प्रद्युम्न, सांब, निषठ, शंखु, चारुदेष्ण, विक्रांत झिल्लि, विपृथु, महाबाहु सारण, मत्तु विदुषरल्लि श्रेष्ठ गद -
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनाधृष्टिर्महातेजा उद्धवश्च महायशाः ।  
@@ -890,6 +1024,11 @@ And there also came Anadhrishti of great prowess, and Uddhava of great renown, o
 <details><summary>Ganguli</summary>
 
 And there also came Satyaka and Salyaka and Kritavarman and Satwata; and Pradyumna and Samva and Nisatha and Sanku; and Charudeshna, and Jhilli of great prowess, and Viprithu also and Sarana of mighty arms and Gada, the foremost of learned men. These and many other Vrishnis and Bhojas, and Andhakas came to Indraprastha, bringing with them many nuptial presents.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवरु मत्तु इन्नू अनेक वृष्णि, भोज मत्तु अंधकरु वधुविगॆ उडुगॊरॆगळन्नु तॆगॆदुकॊंडु खांडवप्रस्थक्कॆ आगमिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -936,6 +1075,11 @@ And there also came Satyaka and Salyaka and Kritavarman and Satwata; and Pradyum
 King Yudhishthira, hearing that Madhava had arrived, sent the twins out to receive him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण माधवनु बरुत्तिद्दानॆंदु केळि राज युधिष्ठिरनु अवनन्नु बरमाडिकॊळ्ळलु अवळियरन्नु कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरो राजा श्रुत्वा माधवमागतम्।  
@@ -964,6 +1108,11 @@ King Yudhishthira, hearing that Madhava had arrived, sent the twins out to recei
 <details><summary>Ganguli</summary>
 
 Received by them, the Vrishni host of great prosperity entered Khandavaprastha well-adorned with flags and ensigns. The streets were well-swept and watered and decked with floral wreaths and bunches.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु समृद्धवाद वृष्णी चक्रवन्नु स्वागतिसि पताक ध्वज शोभित खांडवप्रस्थवन्नु प्रवेशिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -997,6 +1146,11 @@ Received by them, the Vrishni host of great prosperity entered Khandavaprastha w
 These were, again, sprinkled over with sandalwood water that was fragrant and cooling. Every part of the town was filled with the sweet scent of burning aloes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्गगळन्नु गुडिसि सिंपडिसलागित्तु, पुष्पगळन्नु हरडि शोभॆगॊळिसलागित्तु, चंदनद रस मत्तु इतर शीतल पुण्य सुगंधगळन्नु पसरिसलागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्मृष्टसिक्तपन्थानं पुष्पप्रकरशोभितम् ।  
@@ -1020,6 +1174,11 @@ These were, again, sprinkled over with sandalwood water that was fragrant and co
 <details><summary>Ganguli</summary>
 
 And the city was full of joyous and healthy people and adorned with merchants and traders.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लल्लि गंधद हॊगॆय सुगंधवु बरुत्तित्तु. नगरवु शुचिर्भूतराद नररिंद मत्तु वणिकरिंद शोभिसुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1047,6 +1206,11 @@ And the city was full of joyous and healthy people and adorned with merchants an
 That best of men, viz., Kesava of mighty arms, accompanied by Rama and many of the Vrishnis, Andhakas and Bhojas, having entered the town, was worshipped by the citizens and Brahmanas by thousands. At last Kesava entered the palace of the king which was like unto the mansion of Indra himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहु पुरुषोत्तम केशवनु रामनॊंदिगॆ वृष्णि अंधक महाभोजरिंद संवृतनागि मुन्नडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिपेदे महाबाहुः सह रामेण केशवः।  
@@ -1072,6 +1236,11 @@ That best of men, viz., Kesava of mighty arms, accompanied by Rama and many of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सहस्रारु पौर ब्राह्मणरिंद संपूज्यमाननागि अवनु पुरंदरन गृहदंतिद्द राज भवनवन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्पूज्यमानः पौरैश्च ब्राह्मणैश्च सहस्रशः।  
@@ -1095,6 +1264,11 @@ That best of men, viz., Kesava of mighty arms, accompanied by Rama and many of t
 <details><summary>Ganguli</summary>
 
 Beholding Rama, Yudhishthira received him with due ceremonies. The king smelt the head of Kesava and embraced him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु यथाविधियागि रामनन्नु स्वागतिसिदनु मत्तु केशवन नॆत्तन्नु आघ्राणिसि, बाहुगळिंद बिगिदप्पिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1128,6 +1302,11 @@ Beholding Rama, Yudhishthira received him with due ceremonies. The king smelt th
 Govinda, gratified with the reception, humbly worshipped Yudhishthira. He also paid homage unto Bhima, that tiger among men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रीयमाणनाद कृष्णनु अवनन्नु विनयदिंद नमस्करिसिदनु मत्तु पुरुषव्याघ्र भीमनन्नु विधिवत्तागि गौरविसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रीयमाणो गोविन्दो विनयेनाभिपूजयन्।  
@@ -1151,6 +1330,11 @@ Govinda, gratified with the reception, humbly worshipped Yudhishthira. He also p
 <details><summary>Ganguli</summary>
 
 Yudhishthira the son of Kunti then received the other principal men of the Vrishni and the Andhaka tribes with due ceremonies. Yudhishthira reverentially worshipped some as his superiors, and welcomed others as equals.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मराज युधिष्ठिरनु वृष्णि अंधक श्रेष्ठरन्नु तक्कुदागि यथाविधियागि सत्करिसि बरमाडिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1178,6 +1362,11 @@ Yudhishthira the son of Kunti then received the other principal men of the Vrish
 And some he received with affection and by some he was worshipped with reverence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरन्नु हिरियरॆंदु नमस्करिसिदनु, कॆलवरन्नु समवयस्करंतॆ, इन्नु कॆलवरन्नु किरियवरॆंदु प्रेमदिंद अभिवादिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरुवत् पूजयामास कांश्चित् कांश्चिद् वयस्यवत्।  
@@ -1201,6 +1390,11 @@ And some he received with affection and by some he was worshipped with reverence
 <details><summary>Ganguli</summary>
 
 Then Hrishikesa of great renown gave unto the party of the bridegroom much wealth. And unto Subhadra he gave the nuptial presents that had been given to her by her relatives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर महायशस्वि वासुदेवनु वरन कडॆयवरिगॆ सुभद्रॆय बंधु बळगदवरिंद ऎंदु उत्तम धनवन्नु बळुवळियागि नीडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1229,6 +1423,11 @@ Then Hrishikesa of great renown gave unto the party of the bridegroom much wealt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+किंकिणीजालमालॆगळिंद शोभितवाद, नाल्कु कुदुरॆगळन्नु कट्टिद्द, कुशल सम्मतराद सूतरॊंदिगॆ कांचनद साविर रथगळन्नु मत्तु मथुरदेशद, हालन्नु कॊडुव, पुण्यवर्चस सुंदर मत्तु उत्तम गोवुगळन्नु कृष्णनु नीडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1264,6 +1463,11 @@ Then Hrishikesa of great renown gave unto the party of the bridegroom much wealt
 Krishna gave unto the Pandavas a thousand cars of gold furnished with rows of bells, and unto each of which were put four steeds driven by well-trained charioteers.
 
 He also gave unto them ten thousand cows belonging to the country of Mathura, and yielding much milk and all of excellent colour. Well-pleased, Janardana also gave them a thousand mares with gold harnesses and of colour white as the beams of the moon. He also gave them a thousand mules, all well-trained and possessing the speed of the wind, of white colour with black manes. And he of eyes like lotus-petals also gave unto them a thousand damsels well-skilled in assisting at bathing and at drinking, young in years and virgins all before their first-season, well-attired and of excellent complexion, each wearing a hundred pieces of gold around her neck, of skins perfectly polished, decked with every ornament, and well-skilled in every kind of personal service. Janardana also gave unto them hundreds of thousands of draft horses from the country of the Valhikas as Subhadra's excellent dower.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदल्लदे जनार्दननु प्रीतियिंद शुभ्रवाद, चंद्रन बिंबगळंतॆ काणुत्तिद्द, हेमभूषित सहस्र कुदुरॆगळन्नु नीडिदनु. हागॆये ऐदु ऐदु नूरु बिळि बण्णद मत्तु कप्पु बण्णद वेगवागि होगबल्ल अश्वतरिगळन्नू नीडिदनु. मत्तु आ पुष्करेक्षणनु बॆळ्ळगिरुव, सुवेषित, सुवर्चस, नूरु सुवर्णद मालॆगळन्नु धरिसिद्द, आरोग्यवंत, सुंदर वस्त्रगळन्नु धरिसिद्द, परिचर्यॆगळल्लि दक्ष, मत्तु अलंकारदल्लि निपुणराद सहस्र युवतियरन्नु उडुगॊरॆयागित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1353,6 +1557,11 @@ He also gave unto them ten thousand cows belonging to the country of Mathura, an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मेलॆ कुळितु सवारिमाडबल्ल बाह्लीक देशद ऒंदु लक्ष कुदुरॆगळन्नु अनुत्तम कन्याधनवागि जनार्दननु नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृष्ठ्यानामपि चाश्वानां बाह्लिकानां जनार्दनः।  
@@ -1387,6 +1596,11 @@ He also gave unto them ten thousand cows belonging to the country of Mathura, an
 <details><summary>Ganguli</summary>
 
 That foremost one of Dasarha's race also gave unto Subhadra as her peculium ten carrier-loads of first class gold possessing the splendour of fire, some purified and some in a state of ore.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दाशार्ह जनार्दननु हत्तु मनुष्यरु हॊरबल्लष्टु अग्निवर्चस उत्तम गुणद कृताकृत कनकवन्नू नीडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1433,6 +1647,13 @@ That foremost one of Dasarha's race also gave unto Subhadra as her peculium ten 
 <details><summary>Ganguli</summary>
 
 And Rama having the plough for his weapon and always loving bravery gave unto Arjuna, as a nuptial present, a thousand elephants with secretions flowing in three streams from the three parts of their bodies (the temple, the ears, and the anus) each large as a mountain summit, irresistible in battle, decked with coverlets and bells, well-adorned with other golden ornaments, and equipped with excellent thrones on their backs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+साहसप्रियनु मूरु कडॆगळल्लि मद सुरिसुत्तिद्द, पर्वतगळंतॆ ऎत्तरवागिद्द, समरदल्लि हिंदॆ हॆज्जॆयिडद, श्रेष्ठ जोरागि शब्ध माडबल्ल बंगारद गंटॆगळिंद कट्टल्पट्ट, पल्लक्किगळन्नु हॊंदिद आय्द सहस्र आनॆगळन्नु नीडिदनु.
+
+इवॆल्लवन्नु संबंधदिंद संतोषगॊंड हलधर रामनु पार्थनिगॆ प्रीतियिंद कॊट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1488,6 +1709,11 @@ And Rama having the plough for his weapon and always loving bravery gave unto Ar
 And that large wave of wealth and gems that the Yadavas presented, together with the cloths and blankets that represented its foam, and the elephants its alligators and sharks, and the flags its floating weeds swelling into large proportions, mingled with the Pandu ocean and filled it to the brim, to the great sorrow of all foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वस्त्रकंबळिगळे नॊरॆयागिद्द, महा गजगळे तिमिंगिलगळागिद्द, पताकगळ दोणिगळु तेलुत्तिद्द धन रत्नगळ ई महाप्रवाहवु सागरवन्नु सेरुव महा नदियंतॆ पांडवरन्नु संपूर्णवागि आवरिसि अवर वैरिगळल्लि असूयॆयन्नु माडिसि अवरिगॆ संतोषपडिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स महाधनरत्नौघो वस्त्रकम्बलफेनवान् ।  
@@ -1530,6 +1756,11 @@ And that large wave of wealth and gems that the Yadavas presented, together with
 Yudhishthira accepted all those presents and worshipped all those great warriors of the Vrishni and the Andhaka races.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मराज युधिष्ठिरनु अवॆल्लवन्नू स्वीकरिसि वृष्णि अंधक महारथिगळिगॆ सत्करिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिजग्राह तत् सर्वं धर्मराजो युधिष्ठिरः।  
@@ -1561,6 +1792,11 @@ Yudhishthira accepted all those presents and worshipped all those great warriors
 Those illustrious heroes of the Kuru, the Vrishni, and the Andhaka races passed their days in pleasure and merriment there like virtuous men (after death) in the celestial regions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि सेरिद्द महात्म कुरु वृष्णि अंधक श्रेष्ठरु पुण्यपुरुषरु स्वर्गदल्लि हेगो हागॆ आनंदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते समेता महात्मानः कुरुवृष्ण्यन्धकोत्तमाः।  
@@ -1584,6 +1820,11 @@ Those illustrious heroes of the Kuru, the Vrishni, and the Andhaka races passed 
 <details><summary>Ganguli</summary>
 
 The Kurus and the Vrishnis with joyous hearts amused themselves there, setting up at times loud shouts mingled with clappings of the hand.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरु वृष्णियरु ऎष्टु बेको अष्टु ऎष्टु योग्यवो अष्टु महा पान, संगीत मत्तु वाद्यगळ मूलक रंजिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1616,6 +1857,11 @@ The Kurus and the Vrishnis with joyous hearts amused themselves there, setting u
 Spending many days in sports and merriment there, and worshipped by the Kurus all the while, the Vrishni heroes endued with great energy then returned to the city of Dwaravati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति उत्तम वीररु अल्लि बहळ दिवसगळु विहरिसि कुरुगळिंद पूजितरागि पुनः द्वारवती पुरवन्नु तलुपिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुत्तमवीर्यास्ते विहृत्य दिवसान् बहून्।  
@@ -1641,6 +1887,11 @@ Spending many days in sports and merriment there, and worshipped by the Kurus al
 And the great warriors of the Vrishni and the Andhaka races set out with Rama in the van, carrying with them those gems of the purest rays that had been given them by those foremost ones of Kuru's race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुसत्तमरु नीडिद्द शुभ्र रत्नगळन्नु स्वीकरिसि वृष्णि-अंधक महारथिगळु रामन नेतृत्वदल्लि हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामं पुरस्कृत्य ययुर्वृष्ण्यन्धकमहारथाः ।  
@@ -1664,6 +1915,11 @@ And the great warriors of the Vrishni and the Andhaka races set out with Rama in
 <details><summary>Ganguli</summary>
 
 And, O Bharata, the high-souled Vasudeva remained there with Arjuna in the delightful city of Indraprastha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आदरॆ महामन वासुदेवनु पार्थन सहित रम्य शक्रप्रस्थ नगरदल्लि उळिदुकॊंडनु. भारत! अवनु पार्थन सहित यमुना तीरदल्लि विहरिसुत्तिद्दनु. किरीटिय सहित वराह मत्तु इतर मृगगळन्नु बेटॆयाडि रमिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1716,6 +1972,11 @@ And the illustrious one wandered over the banks of the Yamuna in search of deer.
 Then Subhadra, the favourite sister of Kesava, gave birth to an illustrious son, like Puloma's daughter, (the queen of heaven) bringing forth Jayanta.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशवन प्रिय तंगि सुभद्रॆयु पौलोमियु द्युतिमंत जयंतनिगॆ हेगो हागॆ सौभद्रनिगॆ जन्मवित्तळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुभद्रा सौभद्रं केशवस्य प्रिया स्वसा।  
@@ -1741,6 +2002,11 @@ Then Subhadra, the favourite sister of Kesava, gave birth to an illustrious son,
 And the son that Subhadra brought forth was of long arms, broad chest, and eyes as large as those of a bull.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुभद्रॆयु जन्मवित्त अभिमन्युवु दीर्घबाहुवू, महासत्वयुतनू, वृषभाक्षनू, नरर्षभनू वीरनू आगिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीर्घबाहुं महोरस्कं वृषभाक्षमरिंदमम् ।  
@@ -1764,6 +2030,11 @@ And the son that Subhadra brought forth was of long arms, broad chest, and eyes 
 <details><summary>Ganguli</summary>
 
 That hero and oppressor of foes came to be called Abhimanyu. And the son of Arjuna, that grinder of foes and bull among men, was called Abhimanyu because he was fearless and wrathful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु निर्भयनागिद्दनु, कुपितनागिद्दनु. अदुदरिंद पुरुषर्षभ अरिमर्दन आर्जुनियन्नु अभिमन्यु ऎंदु करॆयलायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1800,6 +2071,11 @@ That hero and oppressor of foes came to be called Abhimanyu. And the son of Arju
 <details><summary>Ganguli</summary>
 
 And that great warrior was begotten upon the daughter of the Satwata race by Dhananjaya, like fire produced in a sacrifice from within the sami wood by the process of rubbing.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कडॆद शमी गर्भद मुखदिंद हुताशननु हेगो हागॆ आ अतिरथनु सात्वतॆयल्लि धनंजयनिंद संभविसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1843,6 +2119,11 @@ And that great warrior was begotten upon the daughter of the Satwata race by Dha
 Upon the birth of this child, Yudhishthira, the powerful son of Kunti, gave away unto Brahmanas ten thousand cows and coins of gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हुट्टिदाग महाबाहु कुंतीपुत्र युधिष्ठिरनु द्विजरिगॆ हत्तु साविर हसुगळन्नू मत्तु अष्टे संख्यॆयल्लि बंगारद नाण्यगळन्नू दानमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मिञ्जाते महातेजाः कुन्तीपुत्रो युधिष्ठिरः।  
@@ -1879,6 +2160,11 @@ Upon the birth of this child, Yudhishthira, the powerful son of Kunti, gave away
 The child from his earliest years became the favourite of Vasudeva and of his father and uncles, like the moon of all the people of the world. Upon his birth, Krishna performed the usual rites of infancy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पितृगळिगॆ मत्तु सर्व प्रजॆगळिगॆ चंद्रमनु हेगो हागॆ अवनु बाल्यदिंद वासुदेवन अच्चुमॆच्चिनवनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दयितो वासुदेवस्य बाल्यात् प्रभृति चाभवत्।  
@@ -1902,6 +2188,11 @@ The child from his earliest years became the favourite of Vasudeva and of his fa
 <details><summary>Ganguli</summary>
 
 The child began to grow up like the Moon of the bright fortnight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जन्मप्रभृतियाद अवन ऎल्ल शुभक्रियॆगळन्नू कृष्णने नॆरवेरिसिदनु. मत्तु आ बालकनू शुक्लपक्षदल्लि शशिय हागॆ वृद्धिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1932,6 +2223,17 @@ The child began to grow up like the Moon of the bright fortnight.
 <details><summary>Ganguli</summary>
 
 That grinder of foes soon became conversant with the Vedas and acquired from his father the science of weapon both celestial and human, consisting of four branches and ten divisions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ अरिंदमनु वेदज्ञ अर्जुननिंद चतुष्पादगळन्नु[^bmr_01_018_213_1] हॊंदिद्द, दशविधद[^bmr_01_018_213_2] सकल दिव्य मानुष धनुर्वेद[^bmr_01_018_213_3]वन्नु कलितुकॊंडनु.
+
+[^bmr_01_018_213_1]: मंत्रमुक्तं पाणिमुक्तं मुक्तामुक्तं तथैव च। अमुक्तं च धनुर्वेदे चतुष्पाच्छस्त्रमीरितं।। ऎंदु धनुर्वेददल्लि मंत्रमुक्त, पाणिमुक्त, मुक्तामुक्त मत्तु अमुक्त ऎंब नाल्कु पादगळिवॆ. केवल मंत्रद्वार यावुदर प्रयोगवागुत्तदॆयो (उपसंहारवल्ल) अदन्नु मंत्रमुक्तवॆंदु हेळुत्तारॆ. कैयिंद धनुस्सिगॆ हूडि बिडुव बाण मॊदलादवुगळिगॆ पाणिमुक्तवॆंदु हेळुत्तारॆ. प्रयोग मत्तु उपसंहार ई ऎरडू इरुव आयुधगळिगॆ मुक्तामुक्तवॆंदु हेळुत्तारॆ. मंत्रपूर्वकवागिरुव, शत्रुगळु केवल नोडुवुदरिंद अथवा केळुवुदरिंद (पताकॆ, शंख मॊदलादवुगळु) भयभीतरागुवंतॆ माडुव आयुधगळिगॆ अमुक्तवॆंदु हेळुत्तारॆ.
+
+[^bmr_01_018_213_2]: आदानमथसंधानं मोक्षणं विनिवर्तनं। स्थानं मुष्ठिः प्रयोगश्च प्रायश्चित्तानि मंडलं। रहस्यं चेति दशधा धनुर्वेदांगमिष्यते।। ऎंदु धनुर्वेददल्लि हत्तु अंगगळिवॆ ऎंदु हेळलागिदॆ. भत्तळिकॆयिंद बाणवन्नु तॆगॆयुवुदु आदान. अदन्नु धनुस्सिगॆ एरिसुवुदु संधान. लक्ष्यद मेलॆ बिडुवुदु मोक्षण. शत्रुवु निर्बलनागिद्दानॆंदु तिळिदु बिट्ट अस्त्रवन्नु हिंतॆगॆदुकॊळ्ळुवुदु विनिवर्तन. धनुस्सिन नडुभागवन्नु स्थानवॆंदु हेळुत्तारॆ. मूरु अथवा नाल्कु बॆरळुगळन्नु बिगियागि हिडियुवुदु मुष्ठि. तर्जनी मत्तु मध्यमा अथवा मध्यम मत्तु अंगुष्टगळ मूलक बाणवन्नु हिडियुवुदे प्रयोग. वैरिय बाणगळ आघातवन्नु तडॆहिडियलु बाणगळन्नु बिडुवुदन्नु प्रायश्चित्तवॆंदु हेळुत्तारॆ. चक्राकारवागि रथदॊंदिगॆ तिरुगुत्ता लक्ष्यवन्नु हॊडॆयुवुदन्नु मंडलवॆंदु हेळुत्तारॆ.
+
+[^bmr_01_018_213_3]: ब्रह्मास्त्र मॊदलादवुगळु दिव्य हागू खड्ग, बाण मॊदलादवुगळु मानुष अस्त्रगळॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1997,6 +2299,11 @@ That grinder of foes soon became conversant with the Vedas and acquired from his
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ महाबलियु अस्त्रगळ विज्ञानवन्नू कलितुकॊंडनु, सर्ववन्नू बळसुवुदरल्लि, मत्तु विशेषवादवुगळन्नू कलितुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विज्ञानेष्वपि चास्त्राणां सौष्ठवे च महाबलः।  
@@ -2033,6 +2340,11 @@ That grinder of foes soon became conversant with the Vedas and acquired from his
 "Endued with great strength, the child also acquired the knowledge of counteracting the weapons hurled at him by others, and great lightness of hand and fleetness of motion forward and backward and transverse and wheeling. Abhimanyu became like unto his father in knowledge of the scriptures and rites of religion. And Dhananjaya, beholding his son, became filled with joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु आगम प्रयोगगळल्लि तन्न सरिसाटियन्नागि माडिदनु. धनंजयनु पुत्र सौभद्रनन्नु नोडिदागलॆल्ला संतोषपडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आगमे च प्रयोगे च चक्रे तुल्यमिवात्मना।  
@@ -2063,6 +2375,11 @@ That grinder of foes soon became conversant with the Vedas and acquired from his
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+1213069c मेघदुंदुभिनिर्घोषं पूर्णचंद्रनिभाननं।।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2115,6 +2432,11 @@ That grinder of foes soon became conversant with the Vedas and acquired from his
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वसंहननोपेत, सर्वलक्षणलक्षित, दुर्धर्ष, वृषभस्कंध, उरगदंतॆ अगल बायन्नुळ्ळ, सिंहदर्प, महेष्वास, मत्तमातंग विक्रमि, मेघदुंधुभि निर्घोष, पूर्णचंद्रनिभानन, शौर्य वीर्य रूपदल्लि कृष्ण सदृश पुत्रनन्नु वघवंतनु हेगो हागॆ कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णस्य सदृशं शौर्ये वीर्ये रूपे तथाऽऽकृतौ।  
@@ -2139,6 +2461,11 @@ That grinder of foes soon became conversant with the Vedas and acquired from his
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शुभलक्षणॆ पांचालियू कूड तन्न ऐवरु पतिगळिंद ऐदु पर्वतगळंतिरुव वीर शुभ ऐवरु पुत्ररन्नु पडॆदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2165,6 +2492,11 @@ That grinder of foes soon became conversant with the Vedas and acquired from his
 <details><summary>Ganguli</summary>
 
 Like Maghavat beholding Arjuna, the latter beheld his son Abhimanyu and became exceedingly happy. Abhimanyu possessed the power of slaying every foe and bore on his person every auspicious mark. He was invisible in battle and broad-shouldered as the bull. Possessing a broad face as (the hood of) the snake, he was proud like the lion. Wielding a large bow, his prowess was like that of an elephant in rut. Possessed of a face handsome as the full-moon, and of a voice deep as the sound of the drum or the clouds, he was equal unto Krishna in bravery and energy, in beauty and in features. The auspicious Panchali also, from her five husbands, obtained five sons all of whom were heroes of the foremost rank and immovable in battle like the hills. Prativindhya by Yudhishthira, Sutasoma by Vrikodara, Srutakarman by Arjuna, Satanika by Nakula, and Srutasena by Sahadeva,--these were the five heroes and great warriors that Panchali brought forth, like Aditi bringing forth the Adityas. And the Brahmanas, from their foreknowledge, said unto Yudhishthira that as the son of his would be capable of bearing like the Vindhya mountains the weapons of the foe, he should be called Prativindhya. And because the child that Draupadi bore to Bhimasena was born after Bhima had performed a thousand Soma sacrifices, he came to be called Sutasoma. And because Arjuna's son was born upon his return from exile during which he had achieved many celebrated feats, that child came to be called Srutakarman.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनिंद प्रतिविंद्य, वृकोदरनिंद सुतसोम, अर्जुननिंद श्रुतकर्म, नकुलनिंद शतानीक, मत्तु सहदेवनिंद श्रुतसेन ई ऐवरु वीर महारथिगळिगॆ पांचालियु अदितियु आदित्यरिगॆ हेगो हागॆ जन्मवित्तळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2197,6 +2529,11 @@ Like Maghavat beholding Arjuna, the latter beheld his son Abhimanyu and became e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शास्त्रतः विप्रनु युधिष्ठिरनिगॆ प्रतिविंद्यन कुरितु हेळिदनु: “इवनु परप्रहरणज्ञानदल्लि प्रतिविंद्यनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शास्त्रतः प्रतिविन्ध्यं तमूचुर्विप्रा युधिष्ठिरम्।  
@@ -2226,6 +2563,11 @@ Like Maghavat beholding Arjuna, the latter beheld his son Abhimanyu and became e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सहस्र सोमगळन्नु हिंडिदाग आगुव सोमार्कसमतेजस्वि महेष्वास सुतसोमनन्नु भीमसेननिंद पडॆदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2259,6 +2601,11 @@ Like Maghavat beholding Arjuna, the latter beheld his son Abhimanyu and became e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रसिद्ध महाकर्मगळन्नु माडि हिंदिरुगिद किरीटियिंद हुट्टिद ई पुत्रनु श्रुतकर्मनॆंदागुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतं कर्म महत् कृत्वा निवृत्तेन किरीटिना।  
@@ -2289,6 +2636,11 @@ Like Maghavat beholding Arjuna, the latter beheld his son Abhimanyu and became e
 While Nakula named his son Satanika after a royal sage of that name, in the illustrious race of Kuru.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य कुरुनंदन नकुलनु कीर्तिवर्धन तन्न पुत्रनिगॆ राजर्षि शतानीकन हॆसरन्ने इट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतानीकस्य राजर्षेः कौरव्यस्य महात्मनः।  
@@ -2317,6 +2669,11 @@ While Nakula named his son Satanika after a royal sage of that name, in the illu
 <details><summary>Ganguli</summary>
 
 Again the son that Draupadi bore to Sahadeva was born under the constellation called Vahni-daivata (Krittika), therefore was he called after the generalissimo of the celestial host, Srutasena (Kartikeya).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर कृष्णॆयु वह्निदेवतॆय नक्षत्रदल्लि सहदेवनिंद सुतनन्नु पडॆदळु. आदुदरिंद अवनु श्रुतसेननॆंदादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2355,6 +2712,11 @@ Again the son that Draupadi bore to Sahadeva was born under the constellation ca
 The sons of Draupadi were born, each at the interval of one year, and all of them became renowned and much attached to one another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! यशस्वियराद द्रौपदेयरु ऒंदॊंदु वर्ष अंतरदल्लि हुट्टिदरु मत्तु परस्परर हितदल्लि निरतरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकवर्षान्तरास्त्वेते द्रौपदेया यशस्विनः ।  
@@ -2380,6 +2742,11 @@ The sons of Draupadi were born, each at the interval of one year, and all of the
 And, O monarch, all their rites of infancy and childhood, such as Chudakarana and Upanayana (first shave of the head and investiture with the sacred threads) were performed by Dhaumya according to the ordinance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! अवरिगॆ धौम्यनु विधिवत्तागि जातकर्म, चौळ, मत्तु उपनयनगळन्नु नॆरवेरिसिकॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातकर्माण्यानुपूर्व्याच्चूडोपनयनानि च ।  
@@ -2403,6 +2770,11 @@ And, O monarch, all their rites of infancy and childhood, such as Chudakarana an
 <details><summary>Ganguli</summary>
 
 All of them, of excellent behaviour and vows, after having studied the Vedas, acquired from Arjuna a knowledge of all the weapons, celestial and human. And, O tiger among kings, the Pandavas, having obtained sons all of whom were equal unto the children of the celestials and endued with broad chests, and all of whom became great warriors, were filled with joy.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ सुचरितव्रतरु वेदाध्ययनवन्नु मुगिसि दिव्य मानुष सर्व अस्त्र शस्त्रगळन्नू अर्जुननिंद कलितरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2431,6 +2803,11 @@ All of them, of excellent behaviour and vows, after having studied the Vedas, ac
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई विशाल छातिय महाबलशालि देवगर्भसमान पुत्ररिंद सुत्तुवरॆयल्पट्ट राजशार्दूल पांडवरु संतोषवन्नु हॊंदिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्यगर्भोपमैः पुत्रैर्व्यूढोरस्कैर्महारथैः ।  
@@ -2440,6 +2817,13 @@ All of them, of excellent behaviour and vows, after having studied the Vedas, ac
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजेश्वर! देवपुत्रोंके समान चौड़ी छातीवाले महारथी पुत्रोंसे संयुक्त हो पाण्डव बड़े प्रसन्न हुए॥८९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि हरणहारिकपर्वदल्लि इन्नूरा हदिमूरनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि हरणहारिकपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-0/18, उपपर्वगळु-18/100, अध्यायगळु-213/1995, श्लोकगळु-6852/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

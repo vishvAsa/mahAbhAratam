@@ -14,6 +14,11 @@ title_full = "243 ब्राह्मणोंके उपलक्षणस�
 
 ब्राह्मणोंके उपलक्षणसे गार्हस्थ्य-धर्मका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गार्हस्थ्यधर्मद वर्णनॆ (1-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "243 ब्राह्मणोंके उपलक्षणस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “गृहस्थनु तन्न आयुस्सिन ऎरडने भागदल्लि मनॆयल्लिये वासिसबेकु. धर्मानुसारवागि दॊरॆत कन्यॆयन्नु मदुवॆयागि अग्नियन्नु प्रारंभिसि सुव्रतनागिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -54,6 +64,15 @@ _व्यासजी कहते हैं—_ बेटा! गृहस्�
 <details><summary>Ganguli</summary>
 
 "Vyasa said, 'Observant of meritorious vows, the householder, for the second period of life, should dwell in his house, having taken spouses according to the ways indicated in the ordinance and having established afire (of his own). As regards the domestic mode of life, four kinds of conduct have been laid down by the learned. The first consists of keeping a store of grain sufficient to last for three years. The second consists of keeping a store to last for one year. The third consists of providing for the day without thinking of the morrow. The fourth consists of collecting grain after the manner of the pigeon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गृहस्थनिगॆ नाल्कु विधद वृत्तिगळन्नु विद्वांसरु हेळिद्दारॆ. कणजद तुंब[^bmr_12_235_235_1] धान्यवन्नु संग्रहिसिट्टुकॊळ्ळुवुदु मॊदलनॆयदु. कॊळगद तुंब[^bmr_12_235_235_2] धान्यवन्नु संग्रहिसिट्टुकॊळ्ळुवुदु नंतरद्दु. अंदिन दिनक्कॆ साकागुवष्टु धान्यवन्नु संग्रहिसुवुदु. मत्तु कपोतवृत्तियिंद जीवन नडॆसुवुदु. इवुगळल्लि मुंदु मुंदिनवु धर्मतः श्रेष्ठवु मत्तु उत्तम लोकगळन्नु जयिसलु सहायमाडुववु.
+
+[^bmr_12_235_235_1]: अंदरॆ मूरु वर्षक्कॆ बेकागुवष्टु धान्यवन्नु संग्रहिसिट्टुकॊळ्ळुवुदु (भारत दर्शन).
+
+[^bmr_12_235_235_2]: अंदरॆ ऒंदु वर्षक्कॆ बेकागुवष्टु धान्यवन्नु संग्रहिसिट्टुकॊळ्ळुवुदु (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -83,6 +102,11 @@ _व्यासजी कहते हैं—_ बेटा! गृहस्�
 Of these, each succeeding one is superior in point of merit to that which precedes it, according to what has been laid down in the scriptures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदरल्लि मॊदलने वृत्तियवनु आरु कर्मगळल्लि तॊडगिरुत्तानॆ. ऎरडने वृत्तियवनु मूरु कर्मगळल्लिये तॊडगिरुत्तानॆ. मूरने वृत्तियवनु ऎरडु कर्मगळल्लिये तॊडगिरुत्तानॆ. मत्तु नाल्कने वृत्तियवनु ब्रह्मसत्रदल्लि मात्र निरतनागिरुत्तानॆ. गृहस्थनादवनिगॆ शास्त्रगळल्लि अनेक महा व्रतगळन्नु हेळिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षट्‌कर्मा वर्तयत्येकस्त्रिभिरन्यः प्रवर्तते ।  
@@ -110,6 +134,11 @@ A householder observing the first kind of conduct may practise all the six well-
 nor should be slaughter animals (for food) except in sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गृहस्थनु ऎंदू तनगागि मात्र अडुगॆ माडबारदु. वृथा पशुगळन्नु कॊल्लबारदु. प्राणियागली अथवा अप्राणियागली आहारवन्नु यजुस्सिनिंद संस्करिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहमेधिव्रतान्यत्र महान्तीह प्रचक्षते ।  
@@ -135,6 +164,11 @@ nor should be slaughter animals (for food) except in sacrifices.
 If it be an animal which the householder desires to kill (for food), or if it be a tree which he wishes to cut down (for fuel), he should do either act according to the ritual laid down in the Yajuses for that much is due to both animate and inanimate existences.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हगलु मलगबारदु. रात्रिय मॊदलने मत्तु कडॆय प्रहरगळल्लि मलगबारदु. बॆळिग्गॆय मत्तु सायंकालद ऊटगळ मध्यॆ एनन्नू तिन्नबारदु. ऋतुसमयवल्लद समयगळल्लि पत्नियन्नु कूडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणी वा यदि वाप्राणी संस्कारं यजुषार्हति।  
@@ -154,6 +188,11 @@ If it be an animal which the householder desires to kill (for food), or if it be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनॆगॆ बंद याव ब्राह्मणनू सत्कारविल्लदे मत्तु भोजनविल्लदे इरबारदु. अतिथिगळन्नु सदा हव्यकव्यगळिंद पूजिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -188,6 +227,11 @@ If it be an animal which the householder desires to kill (for food), or if it be
 The house-holder should never sleep during the day, or during the first part of the night, or during the last part thereof. He should never eat twice between morning and evening, and should never summon his wife to bed except in her season. In his house, no Brahmana should be suffered to remain unfed or unworshipped.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदविद्याव्रतस्नातकरु, वेदपारंगत श्रोत्रियरु, स्वधर्मजीविगळु, दांतरु, क्रियावंत तपस्विगळु बंदरॆ अवरिगॆ हव्य कव्यगळन्नु अर्पिसबेकॆंदु शास्त्रवु हेळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथास्यातिथयः पूज्या हव्यकव्यवहाः सदा।  
@@ -219,6 +263,13 @@ He should always worship such guests as are presenters of sacrificial offerings,
 In this mode of life the scriptures ordain that a share of the food (that is cooked) should be given unto every creature (irrespective of his birth or character), unto one, that is, who for the sake of show keeps his nails and beard, unto one who from pride displays what his own (religious) practices are, unto one who has improperly abandoned his sacred fire, and even unto one who has injured his preceptor.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व भूतगळिगू अन्नवन्नु विभजिसि नीडबेकॆंब उपदेशविदॆ. उगुरुगळन्नु उद्द बिट्टिरुववरे आगिरलि, तिळिदू स्वधर्मदिंद भ्रष्टरादवरे आगिरलि, अग्निहोत्रवन्नु बिट्टवरे आगिरलि, अथवा हिरि-किरियरन्नु हिंसिसिदवरे आगिरलि – गृहस्थनादवनु ऎल्लरिगू आहारवन्नु नीडबेकु[^bmr_12_235_235_3].
+
+[^bmr_12_235_235_3]: स्वल्प बेरॆ अर्थकॊडुवंथह अनुवादवू इदॆ: अडिगॆ माडिकॊळ्ळदिरुव ब्रह्मचारिगळिगू यतिगळिगू गृहस्थनादवनु अन्नवन्नु नीडबेकु. हागॆये यारु तावु धार्मिकरॆंदु तोरिसिकॊळ्ळलु उगुरुगळन्नू गड्डवन्नू दट्टवागि बॆळॆसिकॊंडिरुवरो अंथवरिगू गृहस्थन मनॆयल्लि भोजन माडलु अधिकारविदॆ. अकारणवागि अग्निहोत्रवन्नु बिट्टिरुववनिगू, गुरुद्रोहिगू गृहस्थन मनॆयल्लि भोजन माडलु अवकाशविदॆ. गृहस्थन मनॆयल्लि ऎल्ल प्राणिगळिगू अनवन्नु विभागमाडिकॊडबेकॆंब नियमविदॆ. (भारत दर्शन)..
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नखरैः सम्प्रयातस्य स्वधर्मज्ञापकस्य च।  
@@ -244,6 +295,11 @@ In this mode of life the scriptures ordain that a share of the food (that is coo
 <details><summary>Ganguli</summary>
 
 One leading a domestic mode of life should give (food) unto Brahmacharins and Sannyasins.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गृहस्थनु नित्यवू विघसाशियागिरबेकु. अदु अमृतभोजनवु. यज्ञशेषवु अमृतवु मत्तु अदर भोजनवु हविस्सिगॆ समवु. पोष्यवर्गदवरॆल्लरिगू ऊटवाद नंतर ऊटमाडुव गृहस्थनन्नु विघसाशि ऎन्नुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -302,6 +358,11 @@ One leading a domestic mode of life should be content with his own wedded wife. 
 He should never quarrel with his Ritwik, Purohita, and preceptor, with his maternal uncle, guests and dependants, with the aged and the young in years, with those that are afflicted with diseases, with those that practise as physicians, with kinsmen, relatives, and friends, with his parents, with women that belong to his own paternal family, with his brother and son and wife, with his daughter, and with his servants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गृहस्थनु स्वदारनिरतनागिरबेकु. दांतनू जितेंद्रियनू आगिरबेकु. असूयारहितनागिरबेकु. ऋत्विजरु, पुरोहितरु, आचार्यरु, सोदरमावंदिरु, अतिथिगळु, आश्रितरु, वृद्धरु, बालकरु, रोगिगळु, वैद्यरु, ज्ञाति-बांधवरु, संबंधिकरु, तंदॆ-तायंदिरु, सहोदररु, पुत्ररु, पत्नियरु, पुत्रियरु, मत्तु दासवर्गदवरॊंदिगॆ ऎंदू विवादवन्नु नडॆसबारदु. इवरॊंदिगॆ विवादवन्नु माडदिरुववनु सर्व पापगळिंदलू मुक्तनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वदारनिरतो दान्तो ह्यनसूयुर्जितेन्द्रियः ।  
@@ -331,6 +392,13 @@ He should never quarrel with his Ritwik, Purohita, and preceptor, with his mater
 <details><summary>Ganguli</summary>
 
 By avoiding disputes with these, the householder becomes cleansed of all sins. By conquering such disputes, he succeeds in conquering all the regions of felicity (in the world hereafter). There is no doubt in this. The preceptor (if duly reverenced) is able to lead one to the regions of Brahman. The father (if reverenced) can lead to the regions of Prajapati. The guest is puissant enough to lead to the region of Indra. The Ritwik has power in respect of the regions of the deities. Female relatives of the paternal line have lordship in respect of the regions of the Apsaras, and kinsmen (by blood), in respect of the region of the Viswedevas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवरन्नु जयिसिदवनु सर्वलोकगळन्नू गॆल्लुत्तानॆ ऎन्नुवुदरल्लि संशयविल्ल. एकॆंदरॆ आचार्यनु ब्रह्मलोकद ईशनु. तंदॆयु प्रजापति लोकद प्रभुवु.
+
+अतिथियु इंद्रलोकक्कू, ऋत्विजनु देवलोकक्कू स्वामिगळु. कुटुंबद स्त्रीयरु अप्सरलोकक्कॆ स्वामिनियरु. ज्ञातिगळु विश्वेदेवर लोकगळिगॆ ऒडॆयरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -363,6 +431,11 @@ By avoiding disputes with these, the householder becomes cleansed of all sins. B
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संबंधि-बांधवरु दिक्कुगळिगॆ अधिपतिगळु. तायि मत्तु सोदरमावंदिरु भूमिय अधिपतिगळु. वृद्धरू, बालकरू, रोगिगळु मत्तु दुर्बलरू आकाशद प्रभुगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्बन्धिबान्धवा दिक्षु पृथिव्यां मातृमातुलौ।  
@@ -382,6 +455,11 @@ By avoiding disputes with these, the householder becomes cleansed of all sins. B
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिरियण्णनु तंदॆगॆ समाननु. पत्नी-पुत्ररु तन्न शरीर समानरु. सेवकवर्गदवरु अवन नॆरळिन समानरु. मगळु ऎल्लरिगिंतलू हॆच्चु दयनीयळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -408,6 +486,11 @@ By avoiding disputes with these, the householder becomes cleansed of all sins. B
 Relatives by marriage and collateral kinsmen have power in respect of the several quarters of the horizon (viz., north, etc.), and the mother and the maternal uncle have power over the earth. The old, the young, the afflicted the wasted have power over the sky.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदुदरिंद इवरु अक्षेपिसिदरू क्रोधरहितनागि अवर तिरस्कारवन्नू नित्यवू सहिसिकॊळ्ळबेकु. गृहस्थधर्मनिरत विद्वांसनु श्रमपट्टु नित्यवू धर्मनिरतनागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादेतैरधिक्षिप्तः सहेन्नित्यमसंज्वरः ।  
@@ -431,6 +514,13 @@ Relatives by marriage and collateral kinsmen have power in respect of the severa
 <details><summary>Ganguli</summary>
 
 The eldest brother is like unto the sire himself (to all his younger brothers). The wife and the son are one's own body.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हणदासॆगॆ कट्टुबिद्दु धर्मकर्मगळन्नागली अथवा इन्याव कर्मगळन्नागली माडबारदु. गृहस्थनिगॆ, मॊदलनॆयदक्किंत नंतरद्दु श्रेष्ठवागिरुव, मूरु वृत्तिगळिवॆ[^bmr_12_235_235_4].
+
+[^bmr_12_235_235_4]: इदे अध्यायद 24ने श्लोकदल्लि हेळिरुव कुंभीधान्यवृत्ति, उंचशिला वृत्ति मत्तु कापोति वृत्ति (भारत दर्शन). काम, अर्थ, धर्म ऎंदू आगबहुदु. (बिबेक् दॆब्रोय्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -460,6 +550,11 @@ One's menial servants are one's own shadow.
 The daughter is an object of great affection. For these reason, a house-holder endued with learning, observant of duties, and possessed of endurance, should bear, without warmth or anxiety of heart every kind of annoyance and even censure from the last named relatives. No righteous household should do any act, urged by considerations of wealth. There are three courses of duty in respect of a life of domesticity. Of these, that which comes next (in the order of enumeration) is more meritorious than the preceding one. As regards the four (principal) modes of life also, the same rule of merit applies, viz., the one that comes after is superior to the one preceding it. Accordingly, domesticity is superior to Brahmacharya, forest life is superior to domesticity, and a life of mendicancy or complete renunciation is superior to a forest life. One desirous of prosperity should accomplish all those duties and rites that have been ordained in the scriptures in respect of those modes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नाल्कु आश्रमगळल्लियू मॊदलनॆयदक्किंत नंतरद्दु श्रेष्ठ ऎंदु हेळुत्तारॆ. सर्व कार्यगळ अभिवृद्धिगागि इवुगळे नियमगळॆंदु हेळिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परं परं तथैवाहुश्चातुराश्रम्यमेव तत्।  
@@ -483,6 +578,17 @@ The daughter is an object of great affection. For these reason, a house-holder e
 <details><summary>Ganguli</summary>
 
 That kingdom grows in prosperity where these highly deserving persons live, viz., those that lead a life of domesticity according to the Kumbhadhanya method, they that lead it according to the Unchha method, and they that lead it according to the Kapoti method.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुंभीधान्यवृत्ति[^bmr_12_235_235_5], उंचशिलावृत्ति[^bmr_12_235_235_6], मत्तु कापोत[^bmr_12_235_235_7] वृत्तियवरु वासिसुव राष्ट्रवु अभिवृद्धिहॊंदुत्तदॆ.
+
+[^bmr_12_235_235_5]: ऒंदु वर्षक्कॆ बेकागुवष्टु धान्यवन्नु मात्र कॊळगदल्लि संग्रहिसिट्टुकॊंडिरुवुदु.
+
+[^bmr_12_235_235_6]: ऒंदु दिनक्कॆ बेकागुवष्टु धान्यवन्नु कुट्टि पडॆदुकॊळ्ळुववरु.
+
+[^bmr_12_235_235_7]: पारिवाळगळंतॆ हॊलदिंद नॆलद मेलॆ बिद्दिरुव धान्यगळन्नु आरिसि तिन्नुवुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -510,6 +616,11 @@ That kingdom grows in prosperity where these highly deserving persons live, viz.
 That man who cheerfully leads a life of domesticity in the observance of those duties, succeeds in sanctifying ten generations of his ancestors above and ten generations of descendants below.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव व्यथॆयू इल्लदे ई वृत्तिगळल्लिरुव गृहस्थन हिंदिन हत्तु मत्तु मुंदिन हत्तु तलॆमारिन पितामहरु पवित्ररागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वान् दश दश परान् पुनाति च पितामहान्।  
@@ -533,6 +644,11 @@ That man who cheerfully leads a life of domesticity in the observance of those d
 <details><summary>Ganguli</summary>
 
 A householder, duly observing the duties of domesticity, obtains an end that yields felicity equal to what occurs in the regions attained by great kings and emperors. Even this is the end that has been ordained for those who have subdued their senses. For all high-souled householders heaven has been ordained.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु चक्रवर्तिगळु पडॆयुव उत्तम लोकगळिगॆ समनाद लोकगळन्नु पडॆयुत्तानॆ. अथवा जितेंद्रियरिगॆ दॊरॆयुव गतियु अवनिगॆ दॊरॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -560,6 +676,11 @@ A householder, duly observing the duties of domesticity, obtains an end that yie
 That heaven is equipped with delightful cars for each (moving at the will of the rider). Even that is the delightful heaven indicated in the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उदारमनस्कराद गृहस्थरिगॆ वेदगळल्लि हेळिरुव हितकर विमानयुक्त पुष्पगळिंद शोभित स्वर्गवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वर्गलोको गृहस्थानामुदारमनसां हितः ।  
@@ -580,6 +701,11 @@ That heaven is equipped with delightful cars for each (moving at the will of the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नियतात्म गृहस्थरिगॆ स्वर्गलोकवे प्रतिष्ठास्थानवु. संसारदिंद मोक्षहॊंदि ब्रह्मनन्नु पडॆयलु इदॊंदु एणिय मॆट्टिलु. ऎरडनॆय आश्रमवाद गृहस्थाश्रमियु क्रमेणवागि स्वर्गलोकदल्लि मॆरॆयुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -609,6 +735,11 @@ That heaven is equipped with delightful cars for each (moving at the will of the
 For all householders of restrained souls, the regions of heaven constitute the high reward. The Self-born Brahman ordained that the domestic mode of life should be the productive cause of heaven. And since it has been so ordained, a person, by gradually attaining to the second mode of life, obtains happiness and respect in heaven. After this comes that high and superior mode of life, called the third, for those that are desirous of casting off their bodies. Superior to that of householders, that is the life of forest recluses,--of those, that is, who waste their bodies (by diverse kinds of austerities) into skeletons overlaid with dried skins. Listen as I discourse to thee upon it.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदर नंतर शरीरत्यागमाडुववरिगॆ उदारवाद वानप्रस्थाश्रमविदॆ. अदन्नु मूरनॆय आश्रमवॆन्नुत्तारॆ. गृहस्थाश्रमक्किंतलू श्रेष्ठवाद मत्तु शरीरवन्नु कृशगॊळिसुव वनवासिगळ वानप्रस्थाश्रमद कुरितु केळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतः परं परममुदारमाश्रमं  
@@ -620,6 +751,11 @@ For all householders of restrained souls, the regions of heaven constitute the h
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस गृहस्थाश्रमके पश्चात् तीसरा उससे भी श्रेष्ठ परम उदार वानप्रस्थ-आश्रम है; जो शरीरको सुखाकर अस्थिचर्मावशिष्ट कर देनेवाले तथा वनमें रहकर तपस्यापूर्वक शरीरको त्यागनेवाले वानप्रस्थियोंका आश्रय है। यह गृहस्थोंसे श्रेष्ठतम माना गया है, अब इसके धर्म बताता हूँ, सुनो॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि शुकानुप्रश्न ऎन्नुव इन्नूरामूवत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

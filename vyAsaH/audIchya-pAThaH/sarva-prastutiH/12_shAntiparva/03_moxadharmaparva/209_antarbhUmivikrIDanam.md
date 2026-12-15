@@ -14,6 +14,11 @@ title_full = "209 भगवान् विष्णुका वराहरू
 
 भगवान् विष्णुका वराहरूपमें प्रकट होकर देवताओंकी रक्षा और दानवोंका विनाश कर देना तथा नारदको अनुस्मृतिस्तोत्रका उपदेश और नारदद्वारा भगवान्‌की स्तुति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भगवान् विष्णुवु वराह रूपवन्नु ताळि दानवरन्नु नाशगॊळिसि देवतॆगळन्नु रक्षिसुवुदु (1-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "209 भगवान् विष्णुका वराहरू
 <details><summary>Ganguli (vv. 1–4)</summary>
 
 "Yudhishthira said, 'O grandsire, O thou of great wisdom and invincible prowess in battle, I wish to hear in detail of Krishna who is immutable and omnipotent.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! महाप्राज्ञ! युद्धदल्लि सत्यपराक्रमिये! अव्यय ईश्वर कृष्णन कुरितु संपूर्णवागि केळबयसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -54,6 +64,11 @@ _युधिष्ठिरने पूछा—_ युद्धमें स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! इवन तेजस्सु ऎंथहुदु मत्तु इवन पुरातन महाकर्मगळ्यावुवु ऎन्नुवुदॆल्लवन्नू यथावत्तागि हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्चास्य तेजः सुमहद् यच्च कर्म पुरा कृतम्।  
@@ -73,6 +88,11 @@ _युधिष्ठिरने पूछा—_ युद्धमें स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हरियु हेगॆ मत्तु याव कार्योद्देशदिंद तिर्यग्योनियल्लि रूपवन्नु धरिसिदनु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -105,6 +125,11 @@ _युधिष्ठिरने पूछा—_ युद्धमें स
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हिंदॆ नानु बेटॆगॆंदु होदाग मार्कंडेयन आश्रमक्कॆ होदॆ. अल्लि सहस्रारु मुनिगणगळु सेरिद्दुदन्नु नोडिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुराहं मृगयां यातो मार्कण्डेयाश्रमे स्थितः।  
@@ -130,6 +155,11 @@ _भीष्मजीने कहा—_ राजन्! पहलेकी �
 O bull among men, tell me truly everything about his great energy and the great feats achieved by him in days of old.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवरु मधुपर्कदिंद नन्नन्नु पूजिसिदरु. अवर आ पूजॆयन्नु स्वीकरिसि नानु आ ऋषिगळन्नु प्रतिनंदिसिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते मधुपर्केण पूजां चक्रुरथो मयि।  
@@ -150,6 +180,11 @@ O bull among men, tell me truly everything about his great energy and the great 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि महर्षि कश्यपनु हेळिद मनस्सन्नु आह्लादिसुव दिव्यकथॆयन्नु हेळुत्तेनॆ. एकमनस्कनागि केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथैषा कथिता तत्र कश्यपेन महर्षिणा।  
@@ -169,6 +204,11 @@ O bull among men, tell me truly everything about his great energy and the great 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नरकादि नूरारु महासुररु मत्तु दानव मुख्यरु बलमत्तरागि क्रोधलोभसमन्वितरागिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -201,6 +241,11 @@ O bull among men, tell me truly everything about his great energy and the great 
 Why did that puissant one assume the form of an animal, and for achieving what particular act?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवरल्लदे इन्नू इतर अनेक युद्धदुर्मद दानवरु अनुत्तम देवतॆगळ समृद्धियन्नु सहिसिकॊंडिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव चान्ये बहवो दानवा युद्धदुर्मदाः।  
@@ -220,6 +265,11 @@ Why did that puissant one assume the form of an animal, and for achieving what p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! दानवरिंद आक्रमणिसल्पट्ट देवतॆगळु मत्तु देवर्षिगळु अल्लिंदल्लिगॆ ओडुत्ता नॆलॆये इल्लदंतादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +296,11 @@ Why did that puissant one assume the form of an animal, and for achieving what p
 Tell me all this, O mighty warrior!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+घोररूपद महाबलशाली दानवर गुंपुगळिंद तुंबिहोगि भारदिंद बळलि सोतु दुःखार्तळागि मुळुगिहोगुत्तिद्द आर्तरूपी पृथ्वियन्नु दिवौकसरु नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथिवीमार्तरूपां ते समपश्यन् दिवौकसः।  
@@ -266,6 +321,11 @@ Tell me all this, O mighty warrior!'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग संत्रस्तराद अदितिय पुत्ररु ब्रह्मनिगॆ “ब्रह्मन्! दानवर ई उपटळवन्नु नावु हेगॆ सहिसिकॊळ्ळबल्लॆवु?” ऎंदु केळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भारार्तामप्रहृष्टां च दुःखितां संनिमज्जतीम्।  
@@ -285,6 +345,11 @@ Tell me all this, O mighty warrior!'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वयंभुवु अवरिगॆ हेळिदनु: “ई विपत्तियन्नु दूरमाडलु नानु ऒंदु उपायवन्नु माडिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +375,13 @@ Tell me all this, O mighty warrior!'
 <details><summary>Ganguli (vv. 13–16)</summary>
 
 "Bhishma said, 'Formerly, on one occasion, while out ahunting, I arrived at the hermitage of Markandeya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ सम्मूढरु अव्यक्तदर्शन विष्णुवन्नु अरितिल्ल. अमररिगू दुर्धर्षनाद आ देवनु वराह रूपवन्नु धरिसिद्दानॆ. [^bmr_12_202_202_1]
+
+[^bmr_12_202_202_1]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: ते वरेणाभिसंपन्ना बलेन च मदेन च।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -340,6 +412,11 @@ Tell me all this, O mighty warrior!'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु वेगवागि होगि भूमिय अंतर्गतरागि वासिसुत्तिरुव सहस्रारु घोर दानवाधमरन्नु संहरिसुत्तानॆ!” इदन्नु केळि सुरसत्तमरु हर्षितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष वेगेन गत्वा हि यत्र ते दानवाधमाः ॥ १४ ॥  
@@ -369,6 +446,11 @@ Tell me all this, O mighty warrior!'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग महातेजस्वी विष्णुवु वाराहरूपवन्नु ताळि भूमियन्नु प्रवेशिसि दैत्यर कडॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विष्णुर्महातेजा वाराहं रूपमास्थितः।  
@@ -392,6 +474,11 @@ Tell me all this, O mighty warrior!'
 <details><summary>Ganguli</summary>
 
 There I beheld diverse classes of ascetics seated by thousands. The Rishis honoured me by the offer of honey and curds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ अमानुष सत्त्ववन्नु नोडि कालमोहितराद दैत्यरॆल्लरू ऒंदागि ऒम्मॆले अवनन्नु आक्रमणिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -419,6 +506,11 @@ There I beheld diverse classes of ascetics seated by thousands. The Rishis honou
 Accepting their worship, I reverentially saluted them in return.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू धाविसि बंदु वराहवन्नु चॆन्नागि हिडिदुकॊंडरु मत्तु संक्रुद्धरागि आ वराहवन्नु ऎल्लकडॆगळिंद ऎळॆयतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते समभिद्रुत्य वराहं जगृहुः समम्।  
@@ -444,6 +536,11 @@ Accepting their worship, I reverentially saluted them in return.
 The following that I shall recite was narrated there by the great Rishi Kasyapa. Listen with close attention to that excellent and charming account. In former days, the principal Danavas, endued with wrath and cupidity, and mighty Asuras numbering by hundreds and drunk with might, and innumerable other Danavas that were invincible in battle, became exceedingly jealous of the unrivalled prosperity of the gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! आग आ बलोच्छ्रित महावीर्य महाकाय दानवेंद्ररु अवनिगॆ एनन्नु माडलू असमर्थरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानवेन्द्रा महाकाया महावीर्यबलोच्छ्रिताः ।  
@@ -467,6 +564,11 @@ The following that I shall recite was narrated there by the great Rishi Kasyapa.
 <details><summary>Ganguli (vv. 20–24)</summary>
 
 Oppressed (at last) by the Danavas, the gods and the celestial Rishis, failing to obtain peace, fled away in all directions. The denizens of heaven saw the earth looking like one sunk in sore distress.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग दानवेंद्ररु विस्मितरादरु मत्तु भयग्रस्तरादरु. आ सहस्रारु दानवरु तम्म कॊनॆये बंदिदॆयॆंदु संशयताळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -496,6 +598,11 @@ Oppressed (at last) by the Danavas, the gods and the celestial Rishis, failing t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! आग देवादिदेव योगात्मा योगसारथि भगवंतनु योगवन्नु आश्रयिसि दैत्यदानवरन्नु क्षोभॆगॊळिसुत्ता महानादवन्नु गर्जिसिदनु. अवन आ गर्जनॆयिंद सर्वलोकगळू हत्तु दिक्कुगळू क्षोभॆगॊंडवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -527,6 +634,11 @@ Oppressed (at last) by the Danavas, the gods and the celestial Rishis, failing t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन आ संनादशब्ददिंद लोकगळल्लॆ क्षोभॆयुंटायितु. शक्रने मॊदलाद देवतॆगळॆल्लरू मत्तु ऎल्ल दिक्कुगळू संभ्रांतगॊंडवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन संनादशब्देन लोकानां क्षोभ आगमत्।  
@@ -546,6 +658,11 @@ Oppressed (at last) by the Danavas, the gods and the celestial Rishis, failing t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन आ नाददिंद मोहितगॊंड स्थावर जंगमगळॊंदिगॆ जगत्ते अत्यंत निर्विचेष्टवायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -570,6 +687,11 @@ Oppressed (at last) by the Danavas, the gods and the celestial Rishis, failing t
 <details><summary>Ganguli</summary>
 
 Overspread with mighty Danavas of terrible mien, the earth seemed to be oppressed with a heavy weight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवन शब्ददिंद भीषितरागि विष्णुविन तेजस्सिनिंद विमोहितरागि सर्व दानवरू प्राणतॊरॆदु बिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -597,6 +719,11 @@ Overspread with mighty Danavas of terrible mien, the earth seemed to be oppresse
 Cheerless and griefstricken, she seemed as if going down into the nether depths.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रसातलक्कू होगि वराहनु तन्न खुरगळिंद सुरद्वेषिगळन्नु सीळि अवर मांस-मेद-अस्तिगळ राशियन्ने माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रसातलगतश्चापि वराहस्त्रिदशद्विषाम् ।  
@@ -616,6 +743,11 @@ Cheerless and griefstricken, she seemed as if going down into the nether depths.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन आ महा नाददिंद पद्मनाभ महायोगी भूताचार्य भूतराट् विष्णुवु “सनातन” ऎंदादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -642,6 +774,12 @@ Cheerless and griefstricken, she seemed as if going down into the nether depths.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग सर्व देवगणगळू पितामहनिगॆ हेळिदवु: “देव!
+इदु ऎंतह नादवु? विभो! नावु इदन्नु तिळियलारॆवु. अवनु यारु मत्तु इदु यार गर्जनॆ? इदरिंद जगत्ते विह्वलितवागिबिट्टिदॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -673,6 +811,11 @@ Cheerless and griefstricken, she seemed as if going down into the nether depths.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई मध्यदल्लि वाराहरूपवन्नु धरिसिद्द महादेव विष्णुवु महर्षिगळु स्तुतिसुत्तिरलु मेलक्कॆद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -709,6 +852,11 @@ Cheerless and griefstricken, she seemed as if going down into the nether depths.
 <details><summary>Ganguli (vv. 31–35)</summary>
 
 The Adityas, struck with fear, repaired to Brahman, and addressing him, said, 'How, O Brahman, shall we continue to bear these oppressions of the Danavas?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितामहनु हेळिदनु: “दानवपतिगळन्नु संहरिसि बरुत्तिरुव ई महाकाय महाबल महायोगी भूतात्मा भूतभावननु देव कृष्णनु. इवने सर्वभूतेश्वरनु. योगियु. आत्मयोनियु. सर्वपापगळन्नु कळॆयुव परमात्मनु. आदुदरिंद नीवु धैर्यताळिरि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -751,6 +899,11 @@ _ब्रह्माजी बोले—_ देवताओ! ये मह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई अमितप्रभ महाभाग महाद्युति महायोगी भूतात्मा भूतभावन पद्मनाभनु इन्नॊब्बरिंद माडलु अशक्यवाद अति कर्मवन्नु माडि पूरैसि बरुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वा कर्मातिसाध्वेतदशक्यममितप्रभः ।  
@@ -770,6 +923,11 @@ _ब्रह्माजी बोले—_ देवताओ! ये मह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुरसत्तमरे! संतापपडबेडिरि! भयपडबेडि! शोकिसबेडि. इवने विधि. प्रभाव. मत्तु संक्षयकारक कालनु. ई महात्मनु लोकगळन्नु उद्धरिसुव सलुवागि ई महानादवन्नु गर्जिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -814,6 +972,13 @@ _ब्रह्माजी बोले—_ देवताओ! ये मह�
 <details><summary>Ganguli (vv. 36–38)</summary>
 
 The Self-born answered them, saying, 'I have already ordained what is to be done in this matter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवने महाभाग. सर्वलोकनमस्कृत. अच्युत. पुंडरीकाक्ष मत्तु सर्वभूतसमुद्भवनु.” [^bmr_12_202_202_2]
+
+[^bmr_12_202_202_2]: इदर नंतर गीता प्रॆस् नल्लि नारदनिगॆ अनुस्मृतिस्तोत्रद उपदेश मत्तु नारदन स्तुतिगळन्नु ऒळगूडिद  दक्षिणात्य पाठद ८६.५ अधिक श्लोकगळिवॆ. इवुगळन्नु परिशिष्ठदल्लि कॊडलागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2657,6 +2822,11 @@ Incapable of deterioration, that lotus-eyed one is the origin of all beings and 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस परम गोपनीय अनुस्मृति विद्याका स्वाध्याय करके मनुष्य भगवान्‌के प्रति दृढ़ निष्ठा रखनेवाली बुद्धि प्राप्त कर लेता है। वह सारे दुःखोंको दूर करके संकटसे मुक्त एवं वीतराग हो इस पृथ्वीपर सर्वत्र विचरण करता है॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि अंतर्भूमिविक्रीडिन ऎन्नुव इन्नूराऎरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

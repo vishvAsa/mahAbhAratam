@@ -14,6 +14,11 @@ title_full = "011 राजा धृतराष्ट्रसे कृपा
 
 राजा धृतराष्ट्रसे कृपाचार्य, अश्वत्थामा और कृतवर्माकी भेंट और कृपाचार्यका कौरव-पाण्डवोंकी सेनाके विनाशकी सूचना देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृप, कृतवर्म, अश्वत्थामरु धृतराष्ट्रनन्नु दारियल्लिये भेटि माडि रणरंगदिंद पलायन माडिदुदु (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "011 राजा धृतराष्ट्रसे कृपा
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "Dhritarashtra had not proceeded for more than two miles when he met with those three great car-warriors, Sharadvata’s son Kripa, Drona’s son (Ashvatthama), and Kritavarma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “क्रोशमात्र दूर होगि अल्लि अवनु आ महारथरन्नु – शारद्वत कृप, द्रौणि मत्तु कृतवर्मरन्नु – कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रज्ञाचक्षु ऒडॆय राजनन्नु नोडिदॊडनॆये अवरु निट्टुसिरु बिडुत्ता, अळुत्ता गद्गद कंठदिंद इंतॆंदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तु दृष्ट्वैव राजानं प्रज्ञाचक्षुषमीश्वरम्।  
@@ -82,6 +97,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 As soon as the latter obtained a sight of the blind monarch possessed of great power, the three heroes sighed in grief and with voices choked in tears weepingly addressed him, saying, ‘Thy royal son, O king, having achieved the most difficult feats, has, with all his followers, gone to the region of Indra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“महाराज! राजन्! निन्न मग महीपतियु सुदुष्कर कर्मवन्नॆसगि अनुचररॊंदिगॆ शक्रलोकक्कॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +129,11 @@ As soon as the latter obtained a sight of the blind monarch possessed of great p
 We are the only three car-warriors of Duryodhana’s army that have escaped with life. All the others, O bull of Bharata’s race, have perished.’
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! दुर्योधनन सेनॆयल्लि नावु मूवरु रथरु मात्र उळिदुकॊंडिद्देवॆ. निन्न सेनॆयल्लि अन्यरॆल्लरू नाशवागिद्दारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनबलान्मुक्ता वयमेव त्रयो रथाः।  
@@ -134,6 +159,11 @@ We are the only three car-warriors of Duryodhana’s army that have escaped with
 Having said these words unto the king, Sharadvata’s son Kripa, addressing the grief-afflicted Gandhari, said these words unto her, ‘Thy sons have fallen while engaged in achieving feats worthy of heroes, while fearlessly fighting in battle and striking down large numbers of foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि कृप शारद्वतनु पुत्रशोकार्तराद राज मत्तु गांधारियरिगॆ ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवमुक्त्वा राजानं कृपः शारद्वतस्ततः।  
@@ -153,6 +183,11 @@ Having said these words unto the king, Sharadvata’s son Kripa, addressing the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अभीतरागि युद्ध माडुत्तिद्द अवरु शत्रुगणगळिंद हतरादरु. अनेक वीरकर्मगळन्नु माडिद निन्न पुत्ररु निधन हॊंदिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -177,6 +212,11 @@ Having said these words unto the king, Sharadvata’s son Kripa, addressing the 
 <details><summary>Ganguli</summary>
 
 Without doubt, having obtained those bright worlds that are attainable only by the use of weapons, they are sporting there like celestials, having assumed resplendent forms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निश्चयवागियू अवरु निर्मल शस्त्रगळिंद निधनहॊंदि उत्तम लोकगळन्नु पडॆदु हॊळॆयुव देहगळन्नु धरिसि अमररंतॆ अल्लि विहरिसुत्तिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -210,6 +250,11 @@ Without doubt, having obtained those bright worlds that are attainable only by t
 Amongst those heroes there was no one that turned back from battle. Every one of them has fallen at the end or edge of weapons. None of them joined his hands, begging for quarter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ शूररल्लि यारू युद्धमाडुत्तिरुवाग पराङ्मुखरागलिल्ल. शस्त्रगळिंद सावन्नु पडॆद अवरल्लि यारू शत्रुगळ मुंदॆ कैजोडिसि निंतिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि कश्चिद्धि शूराणां युद्ध्यमानः पराङ्‌मुखः।  
@@ -239,6 +284,11 @@ Amongst those heroes there was no one that turned back from battle. Every one of
 <details><summary>Ganguli</summary>
 
 Death in battle at the end or edge of weapons has been said by the ancients to be the highest end that a Kshatriya can obtain. It behoveth thee not, therefore, to grieve for any of them. Their foes, O queen, the Pandavas, too, have not been more fortunate.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति युद्धदल्लि शस्त्रगळिंद निधनहॊंदिद क्षत्रियरु परम गतियन्नु हॊंदुत्तारॆंदु पुराणगळु हेळुत्तवॆ. आदुदरिंद अदर कुरितु शोकिसबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -272,6 +322,11 @@ Death in battle at the end or edge of weapons has been said by the ancients to b
 Listen, what we, headed by Ashvatthama, have done unto them. Learning that thy son had been slain unrighteously by Bhima, we slaughtered the Pandavas after entering their camp buried in sleep.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर शत्रुवाद पांडवरु मत्तु अवर राणियू रोदिसुत्तिद्दारॆ. अश्वत्थामन नायकत्वदल्लि नावेनु माडिदॆवॆन्नुवुदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चापि शत्रवस्तेषामृद्ध्यन्ते राज्ञि पाण्डवाः।  
@@ -291,6 +346,11 @@ Listen, what we, headed by Ashvatthama, have done unto them. Learning that thy s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न मगनु भीमसेननिंद अधर्मरीतियिंद हतनादनॆंदु केळि नावु मलगिद्द पांडवर शिबिरवन्नु प्रवेशिसि कदनवाडिदॆवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -317,6 +377,11 @@ Listen, what we, headed by Ashvatthama, have done unto them. Learning that thy s
 All the Pancalas have been slain. Indeed, all the sons of Drupada, as also all the sons of Draupadi, have been slaughtered. Having caused this carnage of the sons of our foes, we are flying away since we three are incapable of standing in battle with them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृष्टद्युम्ननन्नु मॊदल्गॊंडु पांचालरॆल्लरू हतरादरु. द्रुपदन मक्कळू द्रौपदेयरू कॆळगुरुळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चाला निहताः सर्वे धृष्टद्युम्नपुरोगमाः।  
@@ -336,6 +401,11 @@ All the Pancalas have been slain. Indeed, all the sons of Drupada, as also all t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆ निन्न पुत्रन शत्रुगणवन्नु नाशमाडि नावु ओडि बंदिद्देवॆ. नावु मूवरु रणदल्लि अवरन्नु ऎदुरिसि निल्ललारॆवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -363,6 +433,11 @@ All the Pancalas have been slain. Indeed, all the sons of Drupada, as also all t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्रोधवशराद आ शूर महेष्वास पांडवरु, वैरक्कॆ प्रतीकारवन्नु माडलु बयसि वेगदिंद बरुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते हि शूरा महेष्वासाः क्षिप्रमेष्यन्ति पाण्डवाः।  
@@ -382,6 +457,11 @@ All the Pancalas have been slain. Indeed, all the sons of Drupada, as also all t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मक्कळु हतरादरॆंदु केळि प्रमत्तराद आ शूर पुरुषर्षभरु नम्म दारियन्ने हिडिदु बेग बंदुबिडुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -409,6 +489,11 @@ All the Pancalas have been slain. Indeed, all the sons of Drupada, as also all t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरिगॆ कॆट्टद्दन्नु माडि इल्लि निंतुकॊळ्ळलु इच्छिसुवुदिल्ल. नमगॆ अनुमतियन्नु नीडु. राणि! मनस्सन्नु शोकदल्लि तॊडगिसबेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तु कदनं कृत्वा संस्थातुं नोत्सहामहे।  
@@ -432,6 +517,11 @@ All the Pancalas have been slain. Indeed, all the sons of Drupada, as also all t
 <details><summary>Ganguli</summary>
 
 Our foes, the Pandavas, are all heroes and mighty bowmen. They will soon come up with us, filled with rage, for taking vengeance on us. Hearing the slaughter of their sons, those bulls among men, infuriated with rage, those heroes, O illustrious lady, will speedily pursue our track. Having caused a carnage (in their sleeping camp) we dare not stay. Grant us permission, O queen! It behoveth thee not to set thy heart on sorrow. Grant us thy permission also, O king! Summon all thy fortitude. Do thou also observe the duties of a Kshatriya in their highest form.’
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नीनू कूड अनुमतियन्नु नीडु. उत्तम धैर्यवन्नु तंदुको! केवल क्षत्रधर्मवन्नु गमनदल्लिट्टुकॊंडु आगिहोदुदन्नु काणु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -466,6 +556,11 @@ Our foes, the Pandavas, are all heroes and mighty bowmen. They will soon come up
 Having said these words unto the king, and circumambulating him, Kripa and Kritavarma and Drona’s son, O Bharata, without being able to withdraw their eyes from king Dhritarashtra possessed of great wisdom, urged their steeds towards the banks of the Ganga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि, राजनिगॆ प्रदक्षिणॆ हाकि, कृप, कृतवर्म मत्तु द्रोणपुत्ररु महात्म मनीषिणि राज धृतराष्ट्रनन्नु तिरुगि नोडुत्तले गंगानदिय कडॆ शीघ्रवागि अश्वगळन्नु ओडिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवमुक्त्वा राजानं कृत्वा चाभिप्रदक्षिणम्।  
@@ -493,6 +588,11 @@ Having said these words unto the king, and circumambulating him, Kripa and Krita
 Moving away from that spot, O king, those great car-warriors, with hearts plunged in anxiety, took one another’s leave and separated from one another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! गंगानदियन्नु दाटि उद्विग्नरागि मंत्रालोचनॆमाडि आ मूवरु महारथरू प्रत्येक मूरुदारिगळन्नु हिडिदु हॊरटुहोदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपक्रम्य तु ते राजन् सर्व एव महारथाः।  
@@ -518,6 +618,11 @@ Moving away from that spot, O king, those great car-warriors, with hearts plunge
 Sharadvata’s son, Kripa, went to Hastinapura; Hridika’s son repaired to his own kingdom; while the son of Drona set for the asylum of Vyasa. Even thus those heroes, who had offended the high-souled sons of Pandu, respectively proceeded to the places they selected, afflicted with fear and casting their eyes on one another. Having met the king thus, those brave chastisers of foes, before the sun rose, went away, O monarch, to the places they chose.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृप शारद्वतनु हस्तिनापुरक्कॆ होदनु. हार्दिक्यनु तन्न देशक्कॆ हॊरटुहोदनु. मत्तु द्रौणियु व्यासाश्रमक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जगाम हास्तिनपुरं कृपः शारद्वतस्तदा।  
@@ -537,6 +642,11 @@ Sharadvata’s son, Kripa, went to Hastinapura; Hridika’s son repaired to his 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म पांडुपुत्ररिगॆ महापराधवन्नॆसगिद्द आ वीररु भयार्तरागि परस्पररन्ने नोडुत्ता हीगॆ हॊरटुहोदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -561,6 +671,11 @@ Sharadvata’s son, Kripa, went to Hastinapura; Hridika’s son repaired to his 
 <details><summary>Ganguli</summary>
 
 It was after this, O king, that the sons of Pandu, those great car-warriors, encountered the son of Drona, and putting forth their prowess, vanquished him, O monarch, (in the way already related)."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! राज धृतराष्ट्रनन्नु भेटियागि आ वीर अरिंदमरु सूर्योदयवागुवुदरॊळगागि इच्छिसिद्द स्थळगळन्नु सेरिदरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -592,6 +707,11 @@ It was after this, O king, that the sons of Pandu, those great car-warriors, enc
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! तदनन्तर महारथी पाण्डवोंने द्रोणपुत्र अश्वत्थामाके पास पहुँचकर उसे बलपूर्वक युद्धमें पराजित किया॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि स्त्रीपर्वदल्लि कृपद्रौणिभोजदर्शन ऎन्नुव हत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

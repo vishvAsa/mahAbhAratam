@@ -14,6 +14,11 @@ title_full = "026 अन्तर्यामीकी प्रधानता"
 
 अन्तर्यामीकी प्रधानता
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ ब्राह्मण दंपतिगळ संवादवन्नु मुंदुवरॆसि हेळिदुदु (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "026 अन्तर्यामीकी प्रधानता"
 <details><summary>Ganguli</summary>
 
 "The Brahmana said, 'There is one Ruler. There is no second beside him. He that is Ruler resides in the heart. I shall speak now of him. Impelled by Him, I move as directed, like water along an inclined plane.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “शासकनु ऒब्बने. इन्नॊब्ब शासकनिल्ल. अवन नियोगदंतॆये नडॆयुत्तेनॆ. हृदयदल्लिरुव ई शासकनु शासनमाडुत्तानॆ. इळिजारिनल्लि हरियुव नीरिनंतॆ नानु अवन कडॆये नडॆयुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _ब्राह्मणने कहा—_ प्रिये! जगत्�
 <details><summary>Ganguli</summary>
 
 There is one Preceptor. There is no second beside him. He resides in the heart, and of him I shall now speak. Be instructed by that preceptor; they who are always endued with feelings of animosity are like snakes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गुरुवु ऒब्बने. इन्नॊब्बनिल्ल. हृदयदल्लि नॆलॆसिरुव अवन कुरितु हेळुत्तिद्देनॆ. आ गुरुविन अनुशासनदिंदले दानवरॆल्लरू सदा पराभवरागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -110,6 +125,11 @@ There is one Preceptor. There is no second beside him. He resides in the heart, 
 There is one kinsman. There is no second beside him. He resides in the heart of him I shall now speak.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनॊब्बने बंधुवु. इन्नॊब्ब बंधुविल्ल. हृदयदल्लि नॆलॆसिरुव अवन कुरितु हेळुत्तिद्देनॆ. अवन आज्ञॆयंतॆये बांधवरु बंधुगळन्नु पडॆयुत्तारॆ मत्तु सप्तर्षिगळु दिवियल्लि प्रकाशिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एको बन्धुर्नास्ति ततो द्वितीयो  
@@ -143,6 +163,11 @@ There is one kinsman. There is no second beside him. He resides in the heart of 
 <details><summary>Ganguli</summary>
 
 Instructed by him, kinsmen become possessed of kinsmen, and the seven Rishis, O son of Pritha, shine in the firmament. There is one dispeller. There is no second beside him. He resides in the heart. Of him I shall now speak. Having lived with that instructor under the proper mode of living, Sakra attained to the sovereignty of all the worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+केळुववनु अवनॊब्बने. इन्नॊब्बनिल्ल. हृदयदल्लि नॆलॆसिरुव अवन कुरितु हेळुत्तिद्देनॆ. अदे गुरुविनॊंदिगॆ गुरुवासवन्नु माडि शक्रनु सर्वलोकदल्लि अमरत्ववन्नु पडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -185,6 +210,11 @@ Instructed by him, kinsmen become possessed of kinsmen, and the seven Rishis, O 
 There is one enemy. There is no second beside him. He resides in the heart. Of him I shall now speak.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्वेषियॊब्बने इद्दानॆ. इन्नॊब्बनिल्ल. हृदयदल्लि नॆलॆसिरुव अवन कुरितु हेळुत्तिद्देनॆ. आ गुरुविनिंद उपदेशिसल्पट्टु पन्नगगळु ऎल्लवू लोकद द्वेषिगळादवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एको द्वेष्टा नास्ति ततो द्वितीयो  
@@ -212,6 +242,11 @@ There is one enemy. There is no second beside him. He resides in the heart. Of h
 Instructed by that preceptor all snakes in the world are always endued with feelings of animosity. In this connection is cited the ancient story of the instruction of the snakes, the deities, and the Rishis by the Lord of all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदर कुरितु प्रजापतियु पन्नग मत्तु देवर्षिगळिगॆ नियमिसिद ई पुरातन इतिहासवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -235,6 +270,11 @@ Instructed by that preceptor all snakes in the world are always endued with feel
 <details><summary>Ganguli</summary>
 
 The deities and the Rishis, the snakes, and the Asuras, seated around the Lord of all creatures, asked him, saying,--Let that which is highly beneficial for us be declared.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवर्षिगळु, नागगळु मत्तु असुररु प्रजापतिय बळिसारि नमगॆ श्रेयस्सुंटागुवुदन्नु हेळु ऎंदु केळिकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -265,6 +305,13 @@ The deities and the Rishis, the snakes, and the Asuras, seated around the Lord o
 <details><summary>Ganguli</summary>
 
 Unto them that enquired about what is highly beneficial, the holy one uttered only the word Om, which is Brahman in one syllable. Hearing this, they ran away in various directions. Amongst them that thus ran in all directions from desire of self-instruction, the disposition first arose in snakes of biting.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+श्रेयस्सेनॆंदु केळिद अवरिगॆ भगवान् ब्रह्मनु ॐ ऎंदु एकाक्षरवन्नु हेळलु अदन्नु केळि अवरु दिक्कुदिक्कुगळल्लि ओडि होदरु[^bmr_14_026_26_1].
+
+[^bmr_14_026_26_1]: ब्रह्मन श्रेयस्सॆंब उपदेशवु ॐकारदल्लि दॊरकितॆंदु तिळिदु ऎल्लरू तम्म तम्म स्थानगळिगॆ तॆरळिदरु ऎंदर्थ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -303,6 +350,15 @@ Unto them that enquired about what is highly beneficial, the holy one uttered on
 <details><summary>Ganguli</summary>
 
 Of the Asuras, the disposition, born of their nature for ostentations, pride arose. The deities betook themselves to gifts, and the great Rishis to self-restraint.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ओडिहोगुत्तिद्द अवरु तम्म स्वभावगुणवे श्रेयस्करवॆंदु आ उपदेशवन्नु अर्थैसिकॊंडरु[^bmr_14_026_26_2]. सर्पगळिगॆ मॊदलिनिंदले कच्चुव स्वभाववित्तु.
+
+[^bmr_14_026_26_2]: ॐ ऎंदरॆ अंगीकार ऎंब अर्थवू इदॆ.
+
+दंभभाववु स्वभावतः असुरर प्रवृत्तियागित्तु. देवतॆगळ स्वभाववु दानवू, दमवु महर्षिगळ स्वभाववू आगित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -347,6 +403,11 @@ Of the Asuras, the disposition, born of their nature for ostentations, pride aro
 Having repaired to one teacher, and having been instructed (refined) by one word, the snakes, the deities, the Rishis, and the Danavas, all betook themselves to diverse different dispositions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒब्बने शासकन बळिसारि ऒंदे शब्धदिंद उपदेशिसल्पट्ट सर्प-देवर्षि-दानवरु ऎल्लरू नाना वर्तनॆगळल्लि तॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकं शास्तारमासाद्य शब्देनैकेन संस्कृताः।  
@@ -372,6 +433,11 @@ Having repaired to one teacher, and having been instructed (refined) by one word
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गुरुवु हेळुवुदन्नु शिष्यनु केळुत्तानॆ. आदरॆ अदन्नु अवनु तन्न स्वभावक्कॆ अनुगुणवागि अंगीकरिसुत्तानॆ. आदुदरिंद प्रश्निसुव शिष्यनिगॆ तन्न अंतर्यामिगिंतलू मिगिलाद गुरुवु बेरॊब्बनिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -409,6 +475,11 @@ Having repaired to one teacher, and having been instructed (refined) by one word
 It is that one who hears himself when speaking, and apprehends it duly. Once, again, is that heard from him when he speaks. There is no second preceptor. It is in obedience to his counsels that action afterwards flows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन अनुमतियिंदले कर्मगळु ऒंदादमेलॆ ऒंदरंतॆ नडॆयुत्तिरुत्तवॆ. गुरु, शिष्य, शत्रु मत्तु द्वेषियु हृदयदल्लिये नॆलॆसिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य चानुमते कर्म ततः पश्चात् प्रवर्तते।  
@@ -437,6 +508,11 @@ It is that one who hears himself when speaking, and apprehends it duly. Once, ag
 <details><summary>Ganguli</summary>
 
 The instructor, the apprehender, the hearer, and the enemy, are pleased within the heart. By acting sinfully in the world it is he that becomes a person of sinful deeds. By acting auspiciously in the world, it is he who becomes a person of auspicious deeds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि पापकर्मगळन्नु माडिकॊंडिरुववनु पापचारियागुत्तानॆ. शुभकर्मगळन्नु माडिकॊंडिरुववनु लोकदल्लि शुभचारियागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -470,6 +546,11 @@ The instructor, the apprehender, the hearer, and the enemy, are pleased within t
 It is he who becomes a person of unrestrained conduct by becoming addicted to the pleasures of sense, impelled by desire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कामचारियादवनु कामदिंद इंद्रियसुखगळल्लिये निरतनागिरुत्तानॆ. व्रतवारियादवनु सदैववू इंद्रियगळन्नु जयिसुवुदरल्लिये निरतनागिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामचारी तु कामेन य इन्द्रियसुखे रतः।  
@@ -493,6 +574,11 @@ It is he who becomes a person of unrestrained conduct by becoming addicted to th
 <details><summary>Ganguli</summary>
 
 It is he who becomes a Brahmacharin by always devoting himself to the subjugation of his senses. It is he, again, that casts off vows and actions and takes refuge on Brahman alone. By moving in the world, identifying himself the while with Brahman, he becomes a Brahmacharin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारु व्रत मत्तु कर्मगळन्नु त्यजिसि केवल ब्रह्मनल्लिये आश्रितनागि ब्रह्मभूतनागि इरुवनो अवनु लोकदल्लि ब्रह्मचारि ऎनिसिकॊळ्ळुवनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -524,6 +610,11 @@ It is he who becomes a Brahmacharin by always devoting himself to the subjugatio
 <details><summary>Ganguli</summary>
 
 Brahman. is his fuel; Brahman is his fire; Brahman is his origin; Brahman is his water; Brahman is his preceptor: he is rapt in Brahman.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ ब्रह्मवे समित्तु. ब्रह्मने अग्नि. ब्रह्मवे अग्निय मूल. ब्रह्मने जल. ब्रह्मने गुरु. मत्तु अवनू कूड ब्रह्मनल्लिये लीननागिरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -568,6 +659,11 @@ Brahmacharyya is even so subtle, as understood by the wise. Having understood it
 [^g14_14_26_1_n3]: One who understands the truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्ने तिळिदवरु सूक्ष्मवाद ब्रह्मचर्यवॆंदु तिळिदिरुत्तारॆ. इदन्नु तिळिदु क्षेत्रज्ञनिंद तोरिसिकॊट्ट दारियल्लिये अवरु अनुसरिसिहोगुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदेवेदृशं सूक्ष्मं ब्रह्मचर्यं विदुर्बुधाः।  
@@ -577,6 +673,11 @@ Brahmacharyya is even so subtle, as understood by the wise. Having understood it
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 विद्वानोंने इसीको सूक्ष्म ब्रह्मचर्य बतलाया है। तत्त्वदर्शीका उपदेश पाकर प्रबुद्ध हुए आत्मज्ञानी पुरुष इस ब्रह्मचर्यके स्वरूपको जानकर सदा उसका पालन करते रहते हैं॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अनुगीतायां ब्राह्मणगीता ऎन्नुव इप्पत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

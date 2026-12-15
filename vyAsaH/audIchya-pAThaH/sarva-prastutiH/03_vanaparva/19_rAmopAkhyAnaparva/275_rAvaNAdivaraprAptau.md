@@ -14,6 +14,11 @@ title_full = "275 रावण, कुम्भकर्ण, विभीषण,
 
 रावण, कुम्भकर्ण, विभीषण, खर और शूर्पणखाकी उत्पत्ति, तपस्या और वरप्राप्ति तथा कुबेरका रावणको शाप देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुबेरनु तन्न तंदॆ पुलस्त्यनिगॆ नीडिद मूवरु राक्षस दासियरल्लि ऐवरु मक्कळु - पुष्पोत्कटॆयल्लि रावण-कुंभकर्णरु, मालिनियल्लि विभीषण, मत्तु राकाळल्लि खर-शूर्पणकियरु हुट्टिदुदु  (1-8). कुबेरन वैभवन्नु नोडि स्पर्धाभावनॆयिंद इवरैवरु ब्रह्मनन्नु मॆच्चिसलु घोर तपवन्नाचरिसुवुदु (9-20). ब्रह्मनु प्रतियॊब्बरिगू प्रत्येकवागि वरवन्नित्तु अवर तपस्सन्नु तडॆदुदु (21-31). वरमददिंद रावणनु कुबेरनन्नु लंकॆयिंद ओडिसि पुष्पक विमानवन्नु कसिदुकॊंडु अवनिंद शापवन्नु पडॆदुदु; देवतॆगळिगॆ भयवन्नुंटुमाडिदुदु (32-40).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "275 रावण, कुम्भकर्ण, विभीषण,
 <details><summary>Ganguli</summary>
 
 Markandeya said, "The Muni named Visrava, who was begotten of half the soul of Pulastya, in a fit of passion, began to look upon Vaisravana with great anger.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “पुलस्त्यन क्रोधदिंद अवन अर्धदेहदिंद जनिसिद विश्रवा ऎंब हॆसरिन मुनियु वैश्रवणन मेलॆ क्रोधितनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -57,6 +67,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 <details><summary>Ganguli</summary>
 
 But, O monarch, Kuvera, the king of the Rakshasas, knowing that his father was angry with him, always sought to please him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! राक्षसेश्वर कुबेरनादरो तन्न तंदॆयु कुपितनागिद्दानॆंदु तिळिदिद्दनु मत्तु अवनन्नु प्रसीदगॊळिसलु सदा प्रयत्निसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -89,6 +104,11 @@ But, O monarch, Kuvera, the king of the Rakshasas, knowing that his father was a
 And, O best of Bharata's race, that king of kings living in Lanka, and borne upon the shoulders of men, sent three Rakshasa women to wait upon his father.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ राजराज नरवाहननु लंकॆयल्लि वासिसुवाग तन्न तंदॆगॆ मूरु राक्षसियरन्नु दासियरन्नागि कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजराजो लङ्कायां न्यवसन्नरवाहनः।  
@@ -108,6 +128,11 @@ And, O best of Bharata's race, that king of kings living in Lanka, and borne upo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतशार्दूल! आ नृत्यगीतविशारदरु महात्म ऋषियन्नु संतोषपडिसलु उत्सुकरागिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +157,11 @@ And, O best of Bharata's race, that king of kings living in Lanka, and borne upo
 <details><summary>Ganguli</summary>
 
 Their names, O king, were Pushpotkata, Raka and Malini.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! पुष्पोत्कटा, राका मत्तु मालिनी ऎंब आ मूवरु सुमध्यमॆयरु श्रेयस्सन्नु बयसि अन्योन्यरॊडनॆ स्पर्धिसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -159,6 +189,11 @@ Their names, O king, were Pushpotkata, Raka and Malini.
 And they were skilled in singing and dancing and were always assiduous in their attentions on that high-souled Rishi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संतुष्टनाद आ महात्म भगवाननु अवरल्लि प्रतियॊब्बरिगू अवरु बयसिद लोकपालसम पुत्ररन्नु वरवागि नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तासां भगवांस्तुष्टो महात्मा प्रददौ वरान्।  
@@ -182,6 +217,11 @@ And they were skilled in singing and dancing and were always assiduous in their 
 <details><summary>Ganguli</summary>
 
 And those slender-waisted ladies vied with one another, O king, in gratifying the Rishi. And that high-souled and adorable being was pleased with them and granted them boons. And to every one of them he gave princely sons according to their desire. Two sons--those foremost of Rakshasas named Kumvakarna and the Ten-headed Ravana,--both unequalled on earth in prowess, were born to Pushpotkata.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुष्पोत्कटॆयल्लि भूमियल्ली बलदल्लि अप्रतिमराद कुंभकर्ण-दशग्रीवरॆंब इब्बरु राक्षसेश्वररु हुट्टिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -209,6 +249,11 @@ And those slender-waisted ladies vied with one another, O king, in gratifying th
 And Malini had a son named Vibhishana, and Raka had twin children named Khara and Surpanakha. And Vibhishana surpassed them all in beauty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मालिनियल्लि विभीषणनॆंब ओर्व पुत्रनु जनिसिदनु. राकाळल्लि इब्बरु अवळिगळु - खर मत्तु शूर्पणखि – हुट्टिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मालिनी जनयामास पुत्रमेकं विभीषणम्।  
@@ -232,6 +277,11 @@ And Malini had a son named Vibhishana, and Raka had twin children named Khara an
 <details><summary>Ganguli</summary>
 
 And that excellent person was very pious and assiduously performed all religious rites.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विभीषणनादरो रूपदल्लि इवरॆल्लर अधिकनागिद्दनु मत्तु आ महाभागनु धर्मगोप्तनू क्रियारतियू आगिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -259,6 +309,11 @@ And that excellent person was very pious and assiduously performed all religious
 But that foremost of Rakshasas, with ten heads, was the eldest to them all. And he was religious, and energetic and possessed of great strength and prowess. And the Rakshasa Kumvakarna was the most powerful in battle, for he was fierce and terrible and a thorough master of the arts of illusion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लर ज्येष्ठ राक्षसपुंगव दशग्रीवनादरो महोत्साहनू, महावीर्यवंतनू मत्तु महा सत्त्वपराक्रमियू आगिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशग्रीवस्तु सर्वेषां श्रेष्ठो राक्षसपुङ्गवः।  
@@ -284,6 +339,11 @@ But that foremost of Rakshasas, with ten heads, was the eldest to them all. And 
 And Khara was proficient in archery, and hostile to the Brahmanas, subsisting as he did on flesh.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंभकर्णनु बलदल्लि ऎल्लरिगिंतलू अधिकनागिद्दनु. आ रजनीचरनु मायावियू, रणशौंडनू मत्तु रौद्रनू आगिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुम्भकर्णो बलेनासीत् सर्वेभ्योऽभ्यधिको युधि।  
@@ -307,6 +367,11 @@ And Khara was proficient in archery, and hostile to the Brahmanas, subsisting as
 <details><summary>Ganguli</summary>
 
 And the fierce Surpanakha was constant source of trouble to the ascetics.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+खरनु धनुस्सिनल्लि विक्रांतनागिद्दनु मत्तु ब्राह्मणर मांसवन्नु भक्षिसुत्तिद्दनु. शूर्पणखियु रौद्रळागिद्दु सिद्धरिगॆ विघ्नगळन्नुंटुमाडुत्तिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -340,6 +405,11 @@ And the fierce Surpanakha was constant source of trouble to the ascetics.
 And the warriors, learned in the Vedas and diligent in ceremonial rites, all lived with their father in the Gandhamadana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू वीदविदरू, शूररू आगिद्दु ऎल्ल सुचरितव्रतरू आगि तंदॆयॊंदिगॆ गंधमादन पर्वतदल्लि संतोषदिंदिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे वेदविदः शूराः सर्वे सुचरितव्रताः।  
@@ -370,6 +440,11 @@ And the warriors, learned in the Vedas and diligent in ceremonial rites, all liv
 And there they beheld Vaisravana seated with their father, possessed of riches and borne on the shoulders of men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अल्लि तंदॆय बळि नरवाहन वैश्रवणनु परम वैभवदॊंदिगॆ कुळितुददन्नु अवरु नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वैश्रवणं तत्र ददृशुर्नरवाहनम्।  
@@ -389,6 +464,11 @@ And there they beheld Vaisravana seated with their father, possessed of riches a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवरल्लि स्पर्धाभावनॆयु हुट्टलु आ धृतनिश्चयिगळु घोर तपस्सिनिंद ब्रह्मनन्नु तृप्तिपडिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -415,6 +495,11 @@ And there they beheld Vaisravana seated with their father, possessed of riches a
 And seized with jealousy, they resolved upon performing penances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दशग्रीवनु सुसमाहितनागि पंचाग्निगळ मध्यॆ ऒंदे कालिन मेलॆ निंतु सहस्र वर्षगळ पर्यंत वायुभक्षनागि तपिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिष्ठदेकपादेन सहस्रं परिवत्सरान् ।  
@@ -439,6 +524,11 @@ And seized with jealousy, they resolved upon performing penances.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुंभकर्णनु यताहारनू यतव्रतनू आगि नॆलद मेलॆ मलगिकॊंडनु मत्तु धीमान् विभीषणनु ऒंदे ऒंदु ऒणगिद ऎलॆयन्नु आहारवन्नागिसिकॊंडु उपवासदल्लि मत्तु सदा जप-पारायणदल्लि तॊडगिसिकॊंडनु. आ उदार मनस्वियु बहुकालदवरॆगॆ अतीव तीव्र तपस्सन्नाचरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +585,11 @@ And with ascetic penances of the most severe kind, they gratified Brahma. And th
 And Khara and Surpanakha, with cheerful hearts, protected and attended on them while they were performing those austerities. And at the close of a thousand years, the invincible Ten-headed One, cutting off his own heads, offered them as offering to the sacred fire. And at this act of his, the Lord of the Universe was pleased with him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+खर मत्तु शूर्पणखियरु संतोषदिंद तपस्सन्नु तपिसुत्तिरुववर परिचारकरागि अवरन्नु रक्षणॆमाडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 खरः शूर्पणखा चैव तेषां वै तप्यतां तपः।  
@@ -518,6 +613,11 @@ And Khara and Surpanakha, with cheerful hearts, protected and attended on them w
 <details><summary>Ganguli</summary>
 
 And then Brahma, personally appearing to them, bade them desist from those austerities and promised to grant boons unto every one of them. And the adorable Brahma said, I am pleased with you, my sons!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सहस्रवर्षगळु संपूर्णवाद नंतर दशानननु शिरवन्नु कत्तरिसि अग्नियल्लि आहुतियन्नागित्तनु. अवन ई दुराधर्षकृत्यदिंद जगत्प्रभुवु संतुष्टनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -545,6 +645,11 @@ And then Brahma, personally appearing to them, bade them desist from those auste
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग स्वयं ब्रह्मनु प्रतियॊब्बरिगू प्रत्येकवागि वरदानद लोभवन्नित्तु अवर तपस्सन्नु तडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -576,6 +681,11 @@ And then Brahma, personally appearing to them, bade them desist from those auste
 Cease now from these austerities and ask boons of me!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “मक्कळे! प्रीतनागिद्देनॆ. ईग निल्लिसि वरवन्नु केळि. अमरत्ववन्नु बिट्टु बयसिदुदु बेरॆ एने इरलि, हागॆये आगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीतोऽस्मि वो निवर्तध्वं वरान् वृणुत पुत्रकाः।  
@@ -599,6 +709,11 @@ _ब्रह्माजी बोले—_ पुत्रो! मैं त�
 <details><summary>Ganguli</summary>
 
 Whatever your desires may be, they, with the single exception of that of immortality, will be fulfilled! As thou hast offered thy heads to the fire from great ambition, they will again adorn thy body as before, according to thy desire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महा आसॆगळन्नित्तु अग्नियल्लि आहुतियन्नागित्त निन्न शिरगळॆल्लवू मॊदलिन हागॆये निन्न देहवन्नु सेरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -631,6 +746,11 @@ Whatever your desires may be, they, with the single exception of that of immorta
 And thy body will not be disfigured and thou shall be able to assume any form according to thy desire and become the conqueror of thy foes in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न देहक्कॆ वैरूपवॆन्नुवुदे इल्लदिरलि मत्तु नीनु बेकाद रूपवन्नु धरिसबल्लवनागुवॆ. रणदल्लि अरिगळिंद विजयियागुवॆ ऎन्नुवुदरल्लि संशयवे इल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैरूप्यं च न ते देहे कामरूपधरस्तथा।  
@@ -659,6 +779,11 @@ And thy body will not be disfigured and thou shall be able to assume any form ac
 <details><summary>Ganguli</summary>
 
 There is no doubt of this!' thereupon Ravana said, 'May I never experience defeat at the hands of Gandharvas, Celestials, Kinnaras, Asuras, Yakshas, Rakshasas, Serpents and all other creatures!' Brahma said, 'From those that hast named, thou shalt never have cause of fear; except from men (thou shalt have no occasion for fear).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रावणनु हेळिदनु: “गंधर्व, देवतॆ, असुर, यक्ष, राक्षस, सर्प, किन्नर भूतगळिंद ननगॆ पराभववागदिरलि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -691,6 +816,11 @@ _रावण बोला—_ भगवन्! गन्धर्व, देव
 Good betide thee! So hath it been ordained by me!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “मनुष्यनन्नु बिट्टु नीनु केळिकॊंड ई ऎल्लरिंद निनगॆ भयविरुवुदिल्ल. इदु नन्न आदेश. निनगॆ मंगळवागलि.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य एते कीर्तिताः सर्वे न तेभ्योऽस्ति भयं तव।  
@@ -721,6 +851,11 @@ _ब्रह्माजीने कहा—_ तुमने जिन ल�
 "Markandeya said, 'Thus addressed, the Ten-headed (Ravana) was highly gratified, for on account of his perverted understanding, the man-eating one slightened human beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “ई मातुगळिंद दशग्रीवनु संतुष्टनादनु. एकॆंदरॆ अ पुरुषादक दुर्बुद्धियु मनुष्यरन्नु कीळुभावनॆयिंद नोडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो दशग्रीवस्तुष्टः समभवत् तदा।  
@@ -744,6 +879,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 <details><summary>Ganguli</summary>
 
 Then the great Grandsire addressed Kumbhakarna as before.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये पितामहनु कुंभकर्णनन्नु केळलु अवन चेतनवु तामसद हिडितदल्लिरलु अवनु महत्तर निद्दॆयन्नु वरवन्नागि केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -770,6 +910,11 @@ Then the great Grandsire addressed Kumbhakarna as before.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये आगुत्तदॆयॆंदु हेळि अवनु विभीषणनिगॆ “पुत्र! प्रीतनागिद्देनॆ. वरवन्नु केळिको!” ऎंदु पुनः पुनः हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -807,6 +952,11 @@ Then the great Grandsire addressed Kumbhakarna as before.
 His reason being clouded by darkness, he asked for long-lasting sleep.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभीषणनु हेळिदनु: “परम आपत्तन्नु पडॆदरू नन्न बुद्धियु अधर्मदल्लि निल्लदिरलि. कलियदे इद्दरू ननगॆ भगवन्! ब्रह्मास्त्रवु हॊळॆयलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परमापद्‌गतस्यापि नाधर्मे मे मतिर्भवेत्।  
@@ -835,6 +985,11 @@ _विभीषण बोले—_ भगवन्! बहुत बड़ा 
 <details><summary>Ganguli</summary>
 
 Saying, 'It shall be so' 'Brahma then addressed Vibhishana, 'O my son, I am much pleased with thee! Ask any boon thou pleasest!' Thereupon, Vibhishana replied, 'Even in great danger, may I never swerve from the path of righteousness, and though ignorant, may I, O adorable Sire, be illumined with the light of divine knowledge!' And Brahma replied, 'O scourge of thy enemies, as thy soul inclines not to unrighteousness although born in the Rakshasa race, I grant thee immortality!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “अमित्रकर्शन! राक्षसयोनियल्लि जनिसिद्दरू कूड ऎल्लियवरॆगॆ निन्न बुद्धियु अधर्मदल्लि आनंदिसुवुदिल्लवो अल्लियवरॆगॆ निनगॆ अमरत्ववन्नु नीडुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -867,6 +1022,11 @@ _ब्रह्माजीने कहा—_ शत्रुनाशन! �
 "Markandeya continued, 'Having obtained this boon, the Ten-headed Rakshasa defeated Kuvera in battle and obtained from him the sovereignty of Lanka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “विशांपते! वरवन्नु पडॆदु राक्षस दशग्रीवनादरो युद्धदल्लि धनेश्वरनन्नु जयिसि अवनन्नु लंकॆयिंद हॊरगोडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राक्षसस्तु वरं लब्ध्वा दशग्रीवो विशाम्पते।  
@@ -890,6 +1050,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 <details><summary>Ganguli</summary>
 
 That adorable Being, leaving Lanka and followed by Gandharvas, Yakshas, Rakshas, and Kinnaras, went to live on mount Gandhamadana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ भगवाननु लंकॆयन्नु तॊरॆदु हिंबालिसिद गंधर्व, यक्ष, राक्षस किंपुरुषरॊंदिगॆ गंधमादनवन्नु प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -927,6 +1092,13 @@ And Ravana forcibly took from him the celestial chariot Pushpaka. And upon this 
 "The pious Vibhishana, O King, treading in the path followed by the virtuous and possessed of great glory, followed Kuvera. That adorable Lord of wealth, highly pleased with his younger brothers, invested him with the command of the Yaksha and Raksha hosts. On the other hand, the powerful and man-eating Rakshasas and Pisachas, having assembled together, invested the Ten-headed Ravana with their sovereignty. And Ravana, capable of assuming any form at will and terrible in prowess, and capable also of passing through the air, attacked the gods and the Daityas and wrested from them all their valuable possessions. And as he had terrified all creatures, he was called Ravana. And Ravana, capable of mustering any measure of might inspired the very gods with terror."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अक्रमवागि रावणनु अवन पुष्पक विमानवन्नु अपहरिसिदनु मत्तु अदक्कॆ वैश्रवणनु अवनिगॆ शपिसिदनु: “इदन्नु नीनु एरलारॆ!
+
+समरदल्लि यारु निन्नन्नु कॊल्लुत्तानो अवनु मात्र इदन्नु एरबल्लनु. हिरियवनागिद्द नन्नन्नु अपमानिसिदंतॆ क्षिप्रवागि निनगू हागॆये आगुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमानं पुष्पकं तस्य जहाराक्रम्य रावणः।  
@@ -954,6 +1126,11 @@ And Ravana forcibly took from him the celestial chariot Pushpaka. And upon this 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! धर्मात्म विभीषणनादरो परम तेजस्सिनिंदॊडगूडि सत्यवंतर धर्मवन्नु मनस्सिनल्लिट्टुकॊंडु अनुसरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विभीषणस्तु धर्मात्मा सतां मार्गमनुस्मरन्।  
@@ -974,6 +1151,11 @@ And Ravana forcibly took from him the celestial chariot Pushpaka. And upon this 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अण्ण भगवान् धनेश्वरनु आ धीमंत तम्मनिंद तुष्टनागि अवनिगॆ यक्षराक्षस सेनॆगळ सेनापत्यवन्नु कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मै स भगवांस्तुष्टो भ्राता भ्रात्रे धनेश्वरः।  
@@ -993,6 +1175,11 @@ And Ravana forcibly took from him the celestial chariot Pushpaka. And upon this 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरभक्षक राक्षसरु मत्तु महाबलशालि पिशाचरु ऎल्लरू सेरि दशानननन्नु राजनागि अभिषेकिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1020,6 +1207,11 @@ And Ravana forcibly took from him the celestial chariot Pushpaka. And upon this 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बलोत्कटनाद आ कामरूपी विहंगम दशग्रीवनु दैत्य मत्तु देवरिंद अक्रमवागि रत्नगळन्नु अपहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशग्रीवश्च दैत्यानां देवानां च बलोत्कटः।  
@@ -1045,6 +1237,11 @@ And Ravana forcibly took from him the celestial chariot Pushpaka. And upon this 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोकगळन्नु रोदिसुवंतॆ माडिदुदरिंद अवनन्नु रावणनॆंदु करॆयुत्तारॆ. कामबल दशग्रीवनु देवतॆगळिगॆ भयवन्नुंटुमाडिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रावयामास लोकान् यत् तस्माद्‌रावण उच्यते।  
@@ -1054,6 +1251,11 @@ And Ravana forcibly took from him the celestial chariot Pushpaka. And upon this 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उसने सम्पूर्ण लोकोंको रुला दिया था; इसलिये वह रावण कहलाता है। दशाननका बल उसके इच्छानुसार बढ़ जाता था; अतः वह सदा देवताओंको भयभीत किये रहता था॥४०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि द्रौपदीहरण पर्वदल्लि रामोपाख्यानदल्लि रावणादिवरप्राप्तियल्लि इन्नूराऐवत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

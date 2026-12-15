@@ -14,6 +14,11 @@ title_full = "246 चित्रसेन, अर्जुन तथा यु�
 
 चित्रसेन, अर्जुन तथा युधिष्ठिरका संवाद और दुर्योधनका छुटकारा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पत्नियरॊडनॆ कौरवरन्नु एकॆ बंधिसिदॆ ऎंदु अर्जुननु केळलु चित्ररथनु “इवरु निम्मन्नु मत्तु द्रौपदियन्नु अणगिसलु इल्लिगॆ बंदिद्दारॆ” ऎंदू तानु इंद्रन वचनदंतॆ दुर्योधनादिगळन्नु सॆरॆहिडिदु सुरलोकक्कॆ कॊंडॊय्युत्तिद्देनॆ ऎन्नुवुदु (1-7). गंधर्वरु हॊरटुहोदुदु; देवराजनु मृतराद गंधर्वरन्नु बदुकिसिदुदु (8-17). पांडवरु राजपत्नियरॊंदिगॆ तम्म कुलदवरन्नु बिडुगडॆ माडिदुदु; पांडवरिंद बीळ्कॊंड दुर्योधननु नाचिकॆयिंद पीडितनागि नगरद कडॆ हॊरटिदुदु (18-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "246 चित्रसेन, अर्जुन तथा यु�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Then that mighty bowman of blazing splendour, Arjuna, smilingly said unto Chitrasena in the midst of the Gandharva host, 'What purpose dost thou serve, O hero, in punishing the Kauravas? O, why also hath Suyodhana with his wives been thus punished?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग महेष्वास महाद्युति अर्जुननु आ गंधर्व सेनॆय मध्यॆ नगुत्ता चित्रसेननिगॆ हेळिदनु:
+
+“वीर! एकॆ नीनु कौरवरन्नु शिक्षिसलु तॊडगिदॆ? एकॆ सुयोधननन्नु अवन पत्नियॊंदिगॆ सॆरॆहिडिदॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +89,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Chitrasena replied, 'O Dhananjaya, without stirring from my own abode I became acquainted with the purpose of the wicked Duryodhana and the wretched Karna in coming hither. The purpose was even this,--knowing that ye are exiles in the forest and suffering great afflictions as if ye had none to take care of you, himself in prosperity, this wretch entertained the desire of beholding you plunged in adversity and misfortune. They came hither for mocking you and the illustrious daughter of Drupada.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चित्रसेननु हेळिदनु: “धनंजय! अल्लि कुळितिरुव महात्मनिगॆ पापि दुर्योधन मत्तु कर्णन उद्देशवु तिळिदिदॆ.
+
+नीवु ई वनदल्लि वासिसुत्तिद्दीरि मत्तु अनर्हरादरू कष्टगळन्नु अनुभविसुत्तिद्दीरि ऎंदु तिळिदु इवरु निम्मन्नु मत्तु यशस्विनी द्रौपदियन्नु अणगिसलु इल्लिगॆ बंदिद्दारॆ.
+
+अवर इंगितवन्नु तिळिद सुरेश्वरनु ननगॆ हेळिदनु: “होगु! अमात्यरॊंदिगॆ दुर्योधननन्नु बंदिसि इल्लिगॆ करॆदुकॊंडु बा!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदितोऽयमभिप्रायस्तत्रस्थेन दुरात्मनः ।  
@@ -112,6 +133,11 @@ _चित्रसेनने कहा—_ धनंजय! देवरा�
 The lord of the celestials also, having ascertained this purpose of theirs, told me, 'Go thou and bring Duryodhana hither in chains along with his counsellors. Dhananjaya also with his brother should always be protected by thee in battle, for he is thy dear friend and disciple.' At these words of the lord of the celestials I came hither speedily. This wicked prince hath also been put in chains.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि अवन सहोदररॊंदिगॆ धनंजयनन्नु रक्षिसु. एकॆंदरॆ आ पांडवनु निन्न प्रिय सख मत्तु शिष्य.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छ दुर्योधनं बद्‌ध्वा सहामात्यमिहानय।  
@@ -143,6 +169,11 @@ The lord of the celestials also, having ascertained this purpose of theirs, told
 <details><summary>Ganguli</summary>
 
 I will now proceed to the region of the celestials, whither I will lead this wicked wight at the command of the slayer of Paka!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवराजन वचनदंतॆ नानु बेग इल्लिगॆ बंदॆ. ई दुरात्मनन्नु बंधिसि सुरालयक्कॆ होगुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -186,6 +217,11 @@ I will now proceed to the region of the celestials, whither I will lead this wic
 Chitrasena said, "This sinful wretch is always full of vanity. He deserveth not to be set free.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “चित्रसेन! ननगॆ प्रियवादुदन्नु माडबेकॆंदादरॆ धर्मराजन संदेशदंतॆ नम्म भ्राता सुयोधननन्नु बिट्टुबिडु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्सृज्यतां चित्रसेन भ्रातास्माकं सुयोधनः।  
@@ -216,6 +252,11 @@ _अर्जुन बोले—_ चित्रसेन! दुर्य�
 O Dhananjaya, he hath deceived and wronged both king Yudhishthira the just and Krishna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चित्रसेननु हेळिदनु: “नित्यवू पापियू अतिदुष्टनू आगिरुव इवनु बिडुगडॆगॆ अर्हनल्ल. धनंजय! इवनु धर्मराजनन्नू कृष्णॆयन्नू काडिसिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पापोऽयं नित्यसंतुष्टो न विमोक्षणमर्हति।  
@@ -244,6 +285,11 @@ _चित्रसेनने कहा—_ धनंजय! यह पाप�
 <details><summary>Ganguli</summary>
 
 Yudhishthira the son of Kunti as yet knoweth not the purpose on which the wretch came hither.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाव्रत कुंतीपुत्र धर्मराजनिगॆ इवन उद्देशवु तिळिदिल्ल. इदन्नु केळि बयसिदुदन्नु माडु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -281,6 +327,11 @@ Yudhishthira the son of Kunti as yet knoweth not the purpose on which the wretch
 Let the king, therefore, do what he desires after knowing everything!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवरॆल्लरू राज युधिष्ठिरन बळि होदरु. होगि अवन दुष्कृत्यगळॆल्लवन्नू हेळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते सर्व एव राजानमभिजग्मुर्युधिष्ठिरम्।  
@@ -304,6 +355,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, "After this, all of them went to king Yudhishthira the just. And going unto the king, they represented unto him everything about Duryodhana's conduct. And Ajatasatru, hearing everything that the Gandharvas had said, liberated all the Kauravas and applauded the Gandharvas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंधर्वन मातन्नु केळि अजातशत्रुवु आ गंधर्वरॆल्लरन्नू बिडुगडॆ माडि हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -331,6 +387,11 @@ Vaisampayana continued, "After this, all of them went to king Yudhishthira the j
 And the king said, 'Fortunate it is for us that though gifted with great strength, ye did not yet slay the wicked son of Dhritarashtra along with all counsellors and relatives.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नीवु शक्तियल्लि बलिष्टरागिद्दरू अमात्य मत्तु ज्ञातिबांधवर जॊतॆगॆ ई धार्तराष्ट्रनॊडनॆ दुर्वृत्तियन्नॆसगलिल्ल ऎन्नुवुदु ऒळ्ळॆयदे आयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या भवद्भिर्बलिभिः शक्तैः सर्वैर्न हिंसितः।  
@@ -351,6 +412,11 @@ And the king said, 'Fortunate it is for us that though gifted with great strengt
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाखेचररे! कुलवन्नु अतिक्रमिसदे ई दुरात्मनन्नु बिडुगडॆमाडि नीवु ननगॆ दॊड्ड उपकारवन्नु माडिद्दीरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपकारो महांस्तात कृतोऽयं मम खेचरैः।  
@@ -370,6 +436,11 @@ And the king said, 'Fortunate it is for us that though gifted with great strengt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निम्म दर्शनदिंद नावु संतुष्टरागिद्देवॆ. निमगिष्टवादुदन्नु आज्ञापिसि. बेकादुदन्नु पडॆदु बेग हॊरडि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -403,6 +474,11 @@ This, O sir, hath been an act of great kindness done to me by the Gandharvas. Th
 "Thus addressed by the intelligent son of Pandu, the Gandharvas became well-pleased and went away with the Apsaras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धीमत पांडुपुत्रनिंद बीळ्कॊंडु संतोषगॊंड गंधर्वरु चित्रसेननन्नु मुंदिट्टुकॊंडु अप्सरॆयरॊंदिगॆ होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुज्ञातास्तु गन्धर्वाः पाण्डुपुत्रेण धीमता।  
@@ -428,6 +504,11 @@ This, O sir, hath been an act of great kindness done to me by the Gandharvas. Th
 <details><summary>Ganguli</summary>
 
 And the lord of the celestials then, coming to that spot, revived those Gandharvas that had been slain in the encounter with the Kurus, by sprinkling the celestial Amrita over them. And the Pandavas also, having liberated their relatives along with the ladies of the royal household, and having achieved that difficult feat (the defeat of the Gandharvas host) became well-pleased.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवराजनू कूड युद्धदल्लि कौरवरिंद मृतरागिद्द गंधर्वरन्नु दिव्य अमृतद मळॆसुरिसि पुनर्जीवगॊळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -465,6 +546,13 @@ And the lord of the celestials then, coming to that spot, revived those Gandharv
 And those illustrious and mighty warriors worshipped by the Kurus along with their sons and wives, blazed forth in splendour like flaming fires in the sacrificial compound.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरु राजपत्नियरॊंदिगॆ तम्म कुलदवरन्नु बिडुगडॆ माडिदरु. ई दुष्कर कृत्यवन्नु माडि अवरु संतोषगॊंडरु.
+
+स्त्रीयरु मत्तु कुमाररॊंदिगॆ कुरुगळिंद पूजिसल्पट्ट आ महारथि महात्मरु कुरुगळ मध्यदल्लि अग्निगळंतॆ प्रज्वलिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञातींस्तानवमुच्याथ राजदारांश्च सर्वशः ।  
@@ -492,6 +580,11 @@ And those illustrious and mighty warriors worshipped by the Kurus along with the
 And Yudhishthira then addressing the liberated Duryodhana in the midst of his brothers, from affection, told him these words: 'O child, never again do such a rash act.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग भ्रातृगळ सहित दुर्योधनन्नु बिडुगडॆ माडुवाग युधिष्ठिरनु प्रीतियिंद ई मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनं मुक्तं भ्रातृभिः सहितस्तदा।  
@@ -515,6 +608,11 @@ And Yudhishthira then addressing the liberated Duryodhana in the midst of his br
 <details><summary>Ganguli</summary>
 
 O Bharata, a rash wight never cometh by happiness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भारत! तम्म! पुनः ऎंदू ई रीतिय साहसवन्नु माडबेड. एकॆंदरॆ साहसमाडुववरु सुखवन्नु हॊंदुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -545,6 +643,11 @@ O Bharata, a rash wight never cometh by happiness.
 <details><summary>Ganguli</summary>
 
 O son of the Kuru race, pleased be thou with all thy brothers. Go back to thy capital as pleaseth thee, without yielding thyself to despondency or cheerlessness!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! निनगिष्टबंदंतॆ ऒळ्ळॆयदागि निन्न तम्मंदिरॊडनॆ मनॆगॆ हॊरडु. बेसरपट्टुकॊळ्ळबेड!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -589,6 +692,11 @@ O son of the Kuru race, pleased be thou with all thy brothers. Go back to thy ca
 Vaisampayana continued, "Thus dismissed by the son of Pandu, king Duryodhana then saluted king Yudhishthira the just and overwhelmed with shame, and his heart rent in twain, mechanically set out for his capital, like one destitute of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरिंद बीळ्कॊंड राजा दुर्योधननु नाचिकॆयिंद पीडितनागि नगरद कडॆ हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवेनाभ्यनुज्ञातो राजा दुर्योधनस्तदा ।  
@@ -624,6 +732,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And after the Kaurava prince had departed, the brave Yudhishthira, the son of Kunti, along with his brothers, was worshipped by the Brahmanas, and surrounded by those Brahmanas endued with the wealth of asceticism, like Sakra himself by the celestials, he began to pass his days happily in the woods of Dwaita."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ कौरवरु होगलु वीर कुंतीपुत्र युधिष्ठिरनु भ्रातृगळॊंदिगॆ द्विजाति-तपोधनरिंद पूजितनागि, अमररिंद शक्रनु हेगो हागॆ ऎल्लरिंद सुत्तुवरॆयल्पट्टु, आ द्वैतवनदल्लि संतोषदिंद विहरिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् गते कौरवेये कुन्तीपुत्रो युधिष्ठिरः ॥ २५ ॥  
@@ -635,6 +748,11 @@ And after the Kaurava prince had departed, the brave Yudhishthira, the son of Ku
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनके चले जानेपर द्विजातियोंसे प्रशंसित होते हुए भाइयोंसहित वीर कुन्तीनन्दन युधिष्ठिर वहाँके समस्त तपस्वी मुनियोंसे घिरे रहकर देवताओंके बीचमें बैठे हुए इन्द्रकी भाँति शोभा पाने और प्रसन्नतापूर्वक द्वैतवनमें विहार करने लगे॥२५—२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि घोषयात्रा पर्वदल्लि दुर्योधनमोक्षणदल्लि इन्नूरामूवत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

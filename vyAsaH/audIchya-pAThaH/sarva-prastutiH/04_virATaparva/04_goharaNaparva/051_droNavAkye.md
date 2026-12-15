@@ -14,6 +14,11 @@ title_full = "051 भीष्मजीके द्वारा सेनाम
 
 भीष्मजीके द्वारा सेनामें शान्ति और एकता बनाये रखनेकी चेष्टा तथा द्रोणाचार्यके द्वारा दुर्योधनकी रक्षाके लिये प्रयत्न
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तम्म तम्मल्लि भिन्नाभिप्रायगळु बरबारदॆंदु भीष्मनु हेळलु (1-11), दुर्योधननु द्रोणन क्षमॆ बेडिदुदु (12-13). द्रोणनु प्रसन्ननादुदु (14-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "051 भीष्मजीके द्वारा सेनाम
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Drona's son observeth well, and Kripa, too observeth rightly. As for Kama, it is only out of regard for the duties of the Kshatriya order that he desireth to fight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “द्रोणनु हेळिद्दु सरि. कृपनु हेळिद्दू सरि. कर्णनादरो क्षत्रधर्मदिंद प्रेरितनागि यथोचितवागि युद्धमाडबयसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -76,6 +86,11 @@ _भीष्मजी बोले—_ दुर्योधन! अश्व�
 No man of wisdom can blame the preceptor. I, however, am of opinion that fight we must, considering both the time and the place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तिळिदवरु आचार्यनन्नु तॆगळलागदु. आदरॆ देशकालगळन्नु परिगणिसि युद्धमाडबेकॆंबुदु नन्न अभिप्राय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचार्यो नाभिवक्तव्यः पुरुषेण विजानता।  
@@ -99,6 +114,11 @@ No man of wisdom can blame the preceptor. I, however, am of opinion that fight w
 <details><summary>Ganguli</summary>
 
 Why should not that man be bewildered who hath five adversaries effulgent as five suns, who are heroic combatants and who have just emerged from adversity? Even those conversant with morality are bewildered in respect of their own interests. It is for this, O king, that I tell thee this, whether my words be acceptable to you or not.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यसमानरू वीररू आद ऐवरु शत्रुगळन्नुळ्ळ पंडितनु अवर अभ्युदयद विषयदल्लि हॊय्दाडदिरुवुदु हेगॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -131,6 +151,11 @@ Why should not that man be bewildered who hath five adversaries effulgent as fiv
 What Karna said unto thee was only for raising our (drooping) courage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज! धर्मविदरादरू कूड ऎल्ल जनरू स्वार्थद विषयदल्लि चंचलरागुत्तारॆ. आद्दरिंद निनगॆ हिडिसुवुदादरॆ ई मातन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वार्थे सर्वे विमुह्यन्ति येऽपि धर्मविदो जनाः।  
@@ -154,6 +179,11 @@ What Karna said unto thee was only for raising our (drooping) courage.
 <details><summary>Ganguli</summary>
 
 As regards thyself, O preceptor's son, forgive everything. The business at hand is very grave.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनु आडिद मातु नम्मन्नु हुरिदुंबिसुवुदक्कागि अष्टॆ. आचार्य पुत्रनु क्षमिसिबिडलि. एकॆंदरॆ महत्कार्य ऒदगिबंदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -186,6 +216,11 @@ As regards thyself, O preceptor's son, forgive everything. The business at hand 
 When the son of Kunti hath come, this is not the time for quarrel. Everything should now be forgiven by thyself and the preceptor Kripa. Like light in the sun, the mastery of all weapons doth reside in you.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु बंदिरुवाग इदु विरोधक्कॆ कालवल्ल. नीनू आचार्यनू कृपनू ऎल्लवन्नु क्षमिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नायं कालो विरोधस्य कौन्तेये समुपस्थिते।  
@@ -209,6 +244,11 @@ When the son of Kunti hath come, this is not the time for quarrel. Everything sh
 <details><summary>Ganguli</summary>
 
 As beauty is never separated from Chandramas, so are the Vedas and the Brahma weapon both established in you.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यनल्लि प्रभॆयिरुवंतॆ निम्मल्लि अस्त्रपरिणितियिदॆ. चंद्रनिंद कलॆ हेगॆ ऎंदू बेरॆयागुवुदिल्लवो हागॆ निम्मल्लि ब्राह्मण्यवू ब्रह्मास्त्रवू नॆलॆगॊंडिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -261,6 +301,11 @@ It is often seen that the four Vedas dwell in one object and Kshatriya attribute
 We have never heard of these two dwelling together in any other person than the preceptor of the Bharata race and his son. Even this is what I think.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नाल्कु वेदगळु ऒंदु कडॆ इरुत्तवॆ; क्षात्र ऒंदु कडॆ कंडुबरुत्तदॆ. भारताचार्यनन्नू अवन मगनन्नू बिट्टरॆ, इवॆरडू ऒब्बनल्ले इन्नॆल्लियादरू इरुवुदन्नु नावु केळिल्ल. ब्रह्मास्त्रवू वेदगळू ऒट्टिगॆ मत्तॆल्लियू कंडुबरुवुदिल्लवॆंदु नन्न अभिप्राय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतत् समस्तमुभयं कस्मिंश्चिदनुशुश्रुम ।  
@@ -307,6 +352,11 @@ In the Vedantas, in the Puranas, and in old histories, who save Jamadagni, O kin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आचार्यपुत्रनु क्षमिसबेकु. नम्मनम्मल्लॆ ऒडकिगॆ इदु कालवल्ल. नावॆल्लरू सेरि बंदिरुव अर्जुननॊडनॆ कादोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मास्त्रं चैव वेदाश्च नैतदन्यत्र दृश्यते।  
@@ -331,6 +381,11 @@ In the Vedantas, in the Puranas, and in old histories, who save Jamadagni, O kin
 <details><summary>Ganguli</summary>
 
 Of all the calamities that may befall an army that have been enumerated by men of wisdom, the worst is disunion among the leaders.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विद्वांसरु हेळिरुव सैन्यद विपत्तुगळल्लि मुख्यवू कॆट्टुदू आदुदु यावुदॆंदरॆ अदर अनैकमत्य ऎंबुदु बल्लवर अभिप्राय.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -418,6 +473,11 @@ Aswatthaman said, 'O bull among men, these thy just observations, need not be ut
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अश्वत्थामनु हेळिदनु: “आचार्यने क्षमिसलि; इल्लि शांतियुंटागलि. गुरुवन्नु निंदिसलागि अवर आ नडतॆ रोषदिंदुंटायितु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचार्य एव क्षमतां शान्तिरत्र विधीयताम्।  
@@ -462,6 +522,11 @@ _दुर्योधनने कहा—_ आचार्य! क्षम�
 "Vaisampayana continued, 'Then, O Bharata, Duryodhana assisted by Kama and Kripa, and the high-souled Bhishma pacified Drona.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! अनंतर दुर्योधननु कर्ण, भीष्म हागू महात्म कृपनॊडनॆ द्रोणन क्षमॆ बेडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनो द्रोणं क्षमयामास भारत।  
@@ -492,6 +557,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Drona said, 'Appeased I have already been at the words first spoken by Bhishma, the son of Santanu. Let such arrangements be made that Partha may not be able to approach Duryodhana in battle. And let such arrangements be made that king Duryodhana may not be captured by the foe, in consequence either of his rashness or want of judgment.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु हेळिदनु: “शंतनु पुत्र भीष्मनु आडिद मॊदल मातिनिंदले नानु प्रसन्ननादॆनु. ईग मुंदिनदन्नु माडबेकु.
+
+दुर्योधननु नम्मन्नु अवलंबिसिरलागि साहसदिंदागली भ्रांतियिंदागली यावुदे विपत्तु सैनिकरन्नु समीपिसदंतॆ युद्धनीतियन्नु रूपिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -531,6 +603,11 @@ _तब द्रोण बोले—_ शान्तनुनन्दन �
 Arjuna hath not, to be sure, revealed himself before the expiry of the term of exile. Nor will he pardon this act (of ours) today, having only recovered the kine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वनवासद अवधि मुगियदॆ धनंजयनु काणिसिकॊंडिल्ल. अथवा गोधनवन्नु पडॆयदे नम्मन्नु अवनिंदु क्षमिसलार.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वनवासे ह्यनिर्वृत्ते दर्शयेन्न धनंजयः।  
@@ -559,6 +636,11 @@ Arjuna hath not, to be sure, revealed himself before the expiry of the term of e
 <details><summary>Ganguli</summary>
 
 Let such arrangements, therefore, be made that he may not succeed in attacking Dhritarashtra's son and defeating our troops.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु यवुदे रीतियल्लि धृतराष्ट्रपुत्ररन्नु आक्रमिसदंतॆ मत्तु नमगॆ पराजयवागदंतॆ युद्ध नीतियन्नु रूपिसतक्कद्दु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -597,6 +679,11 @@ Let such arrangements, therefore, be made that he may not succeed in attacking D
 Like myself (who am doubtful of the completion of period of exile) Duryodhana also had said so before. Bearing it in mind, it behoveth the son of Ganga to say what is true.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हिंदॆ इंथ मातन्ने हेळिद्दनु. भीष्म! अदन्नु नॆनॆदु उचितवादुदन्नु हेळलु नीनु तक्कवनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तं दुर्योधनेनापि पुरस्ताद् वाक्यमीदृशम्।  
@@ -606,6 +693,11 @@ Like myself (who am doubtful of the completion of period of exile) Duryodhana al
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनने भी पहले ऐसी बात कही थी कि पाण्डवोंका अज्ञातवास पूर्ण होनेमें संदेह है, अतः गंगानन्दन भीष्म! आप स्वयं स्मरण करके यथार्थ बात क्या है—उनका अज्ञातवास पूर्ण हो गया है या नहीं, इसका निर्णय करें॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि उत्तरगोग्रहदल्लि द्रोणवाक्यदल्लि नल्वत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

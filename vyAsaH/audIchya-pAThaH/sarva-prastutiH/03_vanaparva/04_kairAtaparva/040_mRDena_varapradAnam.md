@@ -14,6 +14,11 @@ title_full = "040 भगवान् शंकरका अर्जुनको
 
 भगवान् शंकरका अर्जुनको वरदान देकर अपने धामको प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननिगॆ पाशुपतवन्नु कॊडलु हरनु ऒप्पिकॊंडिदुदु (1-17). पाशुपतवन्नित्तु हरनु अंतर्धाननादुदु (18-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "040 भगवान् शंकरका अर्जुनको
 <details><summary>Ganguli</summary>
 
 "Mahadeva said, 'Thou wert in thy former life Nara, the friend of Narayana. In Vadari wert thou engaged in fierce ascetic austerities for several thousands of years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवंतनु हेळिदनु: “नीनु हिंदिन देहदल्लि नारायणन सहायक नरनागिद्दॆ मत्तु बदरियल्लि बहळष्टु साविर वर्षगळ उग्र तपस्सन्नु तपिसिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _देवदेव महादेवजी बोले—_ अर्जुन
 In thee as well as in Vishnu--that first of male beings--dwelleth great might.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषोत्तम विष्णुविनल्लिरुव परम तेजस्सु निन्नल्लियू इदॆ. नीविब्बरु पुरुषव्याघ्रर तेजस्से ई जगत्तन्नु पालिसुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वयि वा परमं तेजो विष्णौ वा पुरुषोत्तमे।  
@@ -87,6 +102,11 @@ In thee as well as in Vishnu--that first of male beings--dwelleth great might.
 <details><summary>Ganguli</summary>
 
 Ye both, by your might, hold the universe; O lord, taking up that fierce bow whose twang resembled the deep roar of the clouds, thou, as well as Krishna, chastisedest the Danavas during the coronation of Indra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! शक्रन अभिषेकदल्लि नीनु मत्तु कृष्णनु मोडगळंतॆ ध्वनिसुव महा धनुस्सन्नु हिडिदु दानवरन्नु नियंत्रिसिद्दिरि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -118,6 +138,11 @@ Ye both, by your might, hold the universe; O lord, taking up that fierce bow who
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषसत्तम! पार्थ! अदे गांडीववन्नु निन्न कैयिंद नन्न मायॆयन्नु बळसि नानु कसिदुकॊंडॆ. पार्थ! निनगॆ उचितवाद आ ऎरडु अक्षय भत्तळिकॆगळन्नु हिंदॆ पडॆदुको.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +194,11 @@ Ye both, by your might, hold the universe; O lord, taking up that fierce bow who
 Even this Gandiva is that bow, O son of Pritha, fit for thy hands. O foremost of male beings, I snatched it from thee, helped by my powers of illusion. This couple of quivers, fit for thee, will again be inexhaustible, O son of Pritha! And, O son of the Kuru race, thy body will be free from pain and disease. Thy prowess is incapable of being baffled. I have been pleased with thee. And, O first of male beings, ask thou of me the boon that thou desirest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! निन्न सत्यपराक्रमवन्नु मॆच्चिद्देनॆ. नरर्षभ! निनगॆ एनु बेको आ वरवन्नु पडॆदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीतिमानस्मि ते पार्थ भवान् सत्यपराक्रमः।  
@@ -192,6 +222,11 @@ Even this Gandiva is that bow, O son of Pritha, fit for thy hands. O foremost of
 <details><summary>Ganguli</summary>
 
 O chastiser of all foes, O giver of proper respect, (to those deserving it) not even in heaven is there any male being who is equal to thee, nor any Kshatriya who is thy superior.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मानद! निन्न सरिसमनाद पुरुषनु मानवरल्लि अथवा देवलोकदल्लि यारू इल्ल. अरिंदम! क्षत्रियरल्लि नीने प्रधाननादवनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -228,6 +263,11 @@ O chastiser of all foes, O giver of proper respect, (to those deserving it) not 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “भगवन्! वृषध्वज! प्रभो! ननगॆ बेकादुदन्नु कॊडलु इच्छिसुवॆयादरॆ दिव्यास्त्रवाद ब्रह्मशिर ऎन्नुव हॆसरिनिंद यावुदु करॆयल्पडुत्तदॆयो आ घोर, रौद्र, भीमपराक्रम, दारुण युगांतवु प्राप्तवादाग जगत्तन्नु पूर्ति संहरिसुव, पाशुपतवन्नु बयसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -307,6 +347,13 @@ _अर्जुन बोले—_ भगवन्! वृषध्वज! य
 "Arjuna said, 'O illustrious god having the bull for thy sign, if thou wilt grant me my desire, I ask of thee, O lord that fierce celestial weapon wielded by thee and called Brahmasira--that weapon of terrific prowess which destroyeth, at the end of the Yuga the entire universe--that weapon by the help of which, O god of gods, I may under thy grace, obtain victory in the terrible conflict which shall take place between myself (on one side), and Karna and Bhishma and Kripa and Drona (on the other)--that weapon by which I may consume in battle Danavas and Rakshasas and evil spirits and Pisachas and Gandharvas and Nagas--that weapon which when hurled with Mantras produceth darts by thousands and fierce-looking maces and arrows like snakes of virulent poison, and by means of which I may fight with Bhishma and Drona and Kripa and Karna of ever abusive tongue, O illustrious destroyer of the eyes of Bhaga, even this is my foremost desire, viz., that I may be able to fight with them and obtain success.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदरिंद  संग्रामदल्लि दानवरन्नू राक्षसरन्नू भूत, पिशाचि, गंधर्व मत्तु पन्नगरन्नू दहिसबहुदु.
+
+अदन्नु अनुमंत्रिसिदाग अदरिंद सहस्रारु शूलगळु मत्तु उग्रवागि काणुव गदॆगळु, विषकारुव बाणगळु हुट्टुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दहेयं येन संग्रामे दानवान् राक्षसांस्तथा।  
@@ -336,6 +383,11 @@ _अर्जुन बोले—_ भगवन्! वृषध्वज! य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदरिंद रणदल्लि भीष्म, द्रोण, कृप, यावागलू कटुकागि मातनाडुव सूतपुत्रनॊडनॆ युद्धमाडबल्लॆ. भगवन्! भगनेत्रह! इदु नन्न मॊट्टमॊदलिन बयकॆ. निन्न प्रसाददिंद नानु समर्थनागि हिंदिरुगबहुदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -397,6 +449,11 @@ _अर्जुन बोले—_ भगवन्! वृषध्वज! य
 Bhava replied, 'O powerful one. I will give to thee that favourite weapon of mine called the Pasuputa. O son of Pandu, thou art capable of holding, hurling, and withdrawing it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवंतनु हेळिदनु: “आ महा पाशुपत अस्त्रवन्नु निनगॆ कॊडुत्तेनॆ. पांडव अदन्नु धारणमाडबल्लॆ, प्रयोगमाडबल्लॆ मत्तु अदरिंद संहारमाडबल्लॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददामि तेऽस्त्रं दयितमहं पाशुपतं विभो।  
@@ -434,6 +491,11 @@ _महादेवजीने कहा—_ पराक्रमशाली 
 Neither the chief himself of the gods, nor Yama, nor the king of the Yakshas, nor Varuna, nor Vayu, knoweth it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु महेंद्रनू, यमनू, यक्षराजनू, वरुणनू अथवा वायुवू तिळिदिल्ल. इन्नु मनुष्यरल्लि यारिगॆ तिळिदिरबेकु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतद् वेद महेन्द्रोऽपि न यमो न च यक्षराट्।  
@@ -453,6 +515,11 @@ Neither the chief himself of the gods, nor Yama, nor the king of the Yakshas, no
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ, पार्थ! नीनु इदन्नु यावागलू साहसदिंद मनुष्यन मेलॆ प्रयोगिसबारदु. एकॆंदरॆ अल्पतेजस्सिनवन मेलॆ इदु बिद्दरॆ इडी जगत्तन्ने सुट्टुहाकिबिडुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -477,6 +544,11 @@ Neither the chief himself of the gods, nor Yama, nor the king of the Yakshas, no
 <details><summary>Ganguli</summary>
 
 How could men know anything of it?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मूरू लोकगळल्लियू इदक्कॆ अवध्य ऎन्नुववरु याव चराचररू इल्ल. मत्तु इदन्नु मनस्सिनिंद, नोटदिंद, मातिनिंद अथवा धनुस्सिनिंद प्रयोगिसबहुदु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -519,6 +591,11 @@ How could men know anything of it?
 But, O son of Pritha, this weapon should not be hurled without adequate cause; for if hurled at any foe of little might it may destroy the whole universe. In the three worlds with all their mobile and immobile creatures, there is none who is incapable of being slain by this weapon. And it may be hurled by the mind, by the eye, by words, and by the bow.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु केळि बेगने पार्थनु शुचिर्भूतनागि दिट्टनागि विश्वेश्वरन पादगळन्नु हिडियलु अवनु “इदन्नु कलितुको!” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा त्वरितः पार्थः शुचिर्भूत्वा समाहितः।  
@@ -549,6 +626,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, "Hearing these words, the son of Pritha purified himself. And approaching the lord of the universe with rapt attention, he said, 'Instruct me!' Mahadeva then imparted unto that best of Pandu's son the knowledge of that weapon looking like the embodiment of Yama, together with all the mysteries about hurling and withdrawing it. And that weapon thence began to wait upon Arjuna as it did upon Sankara, the lord of Uma. And Arjuna also gladly accepted it. And at the moment the whole earth, with its mountains and woods and trees and seas and forests and villages and towns and mines, trembled.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर अवनु पांडवश्रेष्ठनिगॆ अंतकन मूर्तिवत्तागिद्द आ अस्त्रवन्नु हेगॆ प्रयोगिसबेकु मत्तु हेगॆ हिंतॆगॆदुकॊळ्ळबेकु ऎन्नुवुदन्नु हेळिकॊट्टनु.
+
+मूरुकण्णिनवनॊडनॆ हेगो हागॆ अदु आ महात्मन बळिबंदितु मत्तु अर्जुननु अदन्नु स्वीकरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -583,6 +667,11 @@ Vaisampayana continued, "Hearing these words, the son of Pritha purified himself
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग पृथ्वियु - अदर पर्वत, वन, मरगळु, सागर. वनप्रदेशगळु, मत्तु ग्रामनगरगळॊडनॆ - कंपिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततश्चचाल पृथिवी सपर्वतवनद्रुमा ।  
@@ -606,6 +695,11 @@ Vaisampayana continued, "Hearing these words, the son of Pritha purified himself
 <details><summary>Ganguli</summary>
 
 And the sounds of conchs and drums and trumpets by thousands began to be heard. And at that moment hurricanes and whirlwinds began to blow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदे समयदल्लि सहस्रारु शंख, दुंदुभि, मत्तु भेरिगळ घोषवु केळिबंदितु मत्तु महा भूकंपवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -644,6 +738,11 @@ And the sounds of conchs and drums and trumpets by thousands began to be heard. 
 And the gods and the Danavas beheld that terrible weapon in its embodied form stay by the side of Arjuna of immeasurable energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ जाज्वल्यमान घोर अस्त्रवु अमितौजस पांडवन पक्कदल्लि मूर्तिवत्तागि निंतिद्दुदन्नु देवदानवरु वीक्षिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथास्त्रं जाज्वलद् घोरं पाण्डवस्यामितौजसः।  
@@ -667,6 +766,11 @@ And the gods and the Danavas beheld that terrible weapon in its embodied form st
 <details><summary>Ganguli</summary>
 
 And whatever of evil there had been in the body of Phalguna of immeasurable energy was all dispelled by the touch of the three-eyed deity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+त्र्यंबकनु अमितौजस फल्गुननन्नु मुट्टलु अवन देहदल्लि एनेनु अशुभगळिद्दवो अवॆल्लवू नाशवादवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -705,6 +809,11 @@ And whatever of evil there had been in the body of Phalguna of immeasurable ener
 And the three eyed god then commanded Arjuna, saying, 'Go thou into heaven.' Arjuna then, O king, worshipping the god with bent head, gazed at him, with joined hands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिरबागि अंजली बद्धनागि पार्थनु नमस्करिसलु स्वर्गक्कॆ होगु ऎंदु त्र्यंबकनु अर्जुननिगॆ अनुज्ञॆयन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वर्गं गच्छेत्यनुज्ञातस्त्र्यम्बकेण तदार्जुनः ।  
@@ -730,6 +839,11 @@ And the three eyed god then commanded Arjuna, saying, 'Go thou into heaven.' Arj
 <details><summary>Ganguli</summary>
 
 Then the lord of all the dwellers of heaven, the deity of blazing splendour having his abode on mountain-breasts, the husband of Uma, the god of passions under complete control, the source of all blessings, Bhava gave unto Arjuna, that foremost of men, the great bow called Gandiva, destructive of Danavas and Pisachas. And the god of gods, then leaving that blessed mountain with snowy plateaus and vales and caves, favourite resort of sky-ranging great Rishis, went up, accompanied by Uma into the skies, in the sight of that foremost of men."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग देवतॆगळ प्रभु, महामति, गिरीश, उमापति शिव भवनु दैत्यरु मत्तु पिशाचरन्नु कॊल्लबल्ल महाधनुस्सु गांडीववन्नु पुरुषश्रेष्ठनिगॆ कॊट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -767,6 +881,11 @@ Then the lord of all the dwellers of heaven, the deity of blazing splendour havi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर अर्जुननु नोडुत्तिद्डंतॆये आ शुभ, ईश्वरनु उमॆयॊंदिगॆ आ गिरि, तटाक, मत्तु कणिवॆगळिंदॊडगूडिद, पक्षिगळु मत्तु महर्षिगळिंद सेवित गिरिश्रेष्ठवन्नु बिट्टु आकाशवन्नेरिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शुभं गिरिवरमीश्वरस्तदा  
@@ -778,6 +897,11 @@ Then the lord of all the dwellers of heaven, the deity of blazing splendour havi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जिसके तट, शिखर और कन्दराएँ हिमाच्छादित होनेके कारण श्वेत दिखायी देती हैं, पक्षी और महर्षिगण सदा जिसका सेवन करते हैं, उस मंगलमय गिरिश्रेष्ठ इन्द्रकीलको छोड़कर भगवान् शंकर भगवती उमादेवीके साथ अर्जुनके देखते-देखते आकाशमार्गसे चले गये॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद आरण्यकपर्वदल्लि कैरातपर्वदल्लि शिवप्रस्तानदल्लि नल्वत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

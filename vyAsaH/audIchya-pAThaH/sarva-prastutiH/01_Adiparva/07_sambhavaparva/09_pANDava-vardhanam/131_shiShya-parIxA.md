@@ -22,6 +22,11 @@ title_full = "131 द्रोणाचार्यद्वारा राज�
 
 द्रोणाचार्यद्वारा राजकुमारोंकी शिक्षा, एकलव्यकी गुरुभक्ति तथा आचार्यद्वारा शिष्योंकी परीक्षा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुनन अभ्यासवन्नु नोडि संतोषगॊंड द्रोणनु “निन्न सरिसम धनुर्धर अन्य यारू ई लोकदल्लि इल्लदिरुवंतॆ माडुत्तेनॆ” ऎंदु वचनवन्नु नीडुवुदु (1-6). कलियलु बंद एकलव्यनन्नु नैषादनॆंदु द्रोणनु शिष्यनन्नागि स्वीकरिसदे इरुवुदु; एकलव्यनु अरण्यवन्नु सेरि द्रोणन विग्रहवन्नु माडि, गुरुवॆंदु परिगणिसि, अस्त्राभ्यास माडिद्दुदु (7-14). बेटॆयाडलु होगिद्दाग अर्जुननु एकलव्यनु शब्धवेदियन्नु बळसिदुदन्नु कंडु, गुरु यारॆंब प्रश्नॆगॆ द्रोणनॆंदु हेळलु दुःखितनागि द्रोणनिगॆ हेळिकॊळ्ळुवुदु (15-28). द्रोणनु एकलव्यनल्लिगॆ होगि अवन बलगैय हॆब्बॆरळन्नु गुरुदक्षिणॆयन्नागि पडॆदु अर्जुननन्नु संतोषगॊळिसिदुदु (29-39). द्रोणनु कृत्रिम पक्षियॊंदन्नु मरद मेलिरिसि, अदक्कॆ गुरियिडलु हेळि, तन्न शिष्यरन्नु परीक्षिसिदुदु, केवल अर्जुननु उत्तीर्णनादुदु (40-67). नदियल्लि स्नानक्कॆंदु इळिदिद्द द्रोणनन्नु मॊसळॆयु हिडिदुकॊळ्ळलु अर्जुननु बाणप्रयोगिसि बिडिसिदुदु, बदलागि अर्जुननिगॆ अस्त्र ब्रह्मशिर प्रदान (68-78).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्म मत्तु पांडुपुत्ररू सेरि अवनन्नु गुरुवॆंदु स्वीकरिसिदरु. राजन्! तन्न सर्व मॊम्मक्कळन्नू विविध संपत्तुगळन्नू अवनल्लित्तु “इको निन्न शिष्यरु!” ऎंदु द्रोणनिगॆ विधिपूर्वक अर्पिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्रान्तेऽथ गुरौ तस्मिन् पौत्रानादाय कौरवान्।  
@@ -90,6 +100,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महेष्वासनु कौरवरन्नु शिष्यरन्नागि स्वीकरिसिदनु. अवरॆल्लरन्नू स्वीकरिसिद द्रोणनु अवरॆल्लरू एकांतदल्लि अवन पदतळदल्लि कुळितिरुवाग रहस्यद ई मातुगळन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +168,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Drona had thus lived privately for some time in the house of Kripa when one day the heroic princes, all in a company, came out of Hastinapura. And coming out of the city, they began to play with a ball and roam about in gladness of heart. And it so happened that the ball with which they had been playing fell into a well. And thereupon the princes strove their best to recover it from the well. But all the efforts the princes made to recover it proved futile. They then began to eye one another bashfully, and not knowing how to recover it, their anxiety became great. Just at this time they beheld a Brahmana near enough unto them, of darkish hue, decrepit and lean, sanctified by the performance of the Agnihotra and who had finished his daily rites of worship.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नन्न यावुदो ऒंदु कार्यवु आगबेकॆंब आकांक्षॆयु नन्न हृदयदल्लि अडगिदॆ. अनघरे! नीवु कृतास्त्ररादाग अदन्नु ननगॆ माडिकॊडुत्तीरि ऎंदु वचनवन्नु कॊडि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्यं मे काङ्क्षितं किंचिद्‌धृदि सम्परिवर्तते।  
@@ -183,6 +203,11 @@ _द्रोण बोले—_ निष्पाप राजकुमार
 And beholding that illustrious Brahmana, the princes who had despaired of success surrounded him immediately.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अदन्नु केळिद कौरवरु सुम्मनिद्दरु. परंतप! आदरॆ अर्जुननु मात्र अवनिगॆ पूर्ण भरवसॆयन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा कौरवेयास्ते तूष्णीमासन् विशाम्पते।  
@@ -202,6 +227,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवनु अर्जुननन्नु बिगिदप्पि पुनः पुनः अवन नॆत्तियन्नु आघ्राणिसिदनु मत्तु प्रीतिपूर्वक संतोषद कण्णीरन्नु सुरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -228,6 +258,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 Drona (for that Brahmana was no other), seeing the princes unsuccessful, and conscious of his own skill, smiled a little, and addressing them said, 'Shame on your Kshatriya might, and shame also on your skill in arms!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर वीर्यवान् द्रोणनु पांडुपुत्ररिगॆ देवतॆगळ मत्तु मनुष्यर विविध अस्त्रगळन्नु नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रोणः पाण्डुपुत्रानस्त्राणि विविधानि च।  
@@ -251,6 +286,11 @@ Drona (for that Brahmana was no other), seeing the princes unsuccessful, and con
 <details><summary>Ganguli</summary>
 
 You have been born in the race of Bharata! How is it that ye cannot recover the ball (from the bottom of this well)? If ye promise me a dinner today, I will, with these blades of grass, bring up not only the ball ye have lost but this ring also that I now throw down!' Thus saying, Drona that oppressor of foes, taking off his ring, threw it down into the dry well. Then Yudhishthira, the son of Kunti, addressing Drona, said, 'O Brahmana (thou askest for a trifle)! Do thou, with Kripa's permission, obtain of us that which would last thee for life!' Thus addressed, Drona with smiles replied unto the Bharata princes, saying, 'This handful of long grass I would invest, by my mantras, with the virtue of weapons. Behold these blades possess virtues that other weapons, have not!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अन्य राजपुत्ररू अल्लि सेरिद्दरु. वृष्णिगळु, अंधकरु, मत्तु नाना देशगळ राजरुगळु ऎल्लरू द्विजसत्तम द्रोणनिंद अस्त्रगळन्नु पडॆयलु बंदिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -301,6 +341,11 @@ I will, with one of these blades, pierce the ball, and then pierce that blade wi
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Then Drona did exactly what he had said. And the princes were all amazed and their eyes expanded with delight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतपुत्र राधेयनू गुरु द्रोणनल्लिगॆ बंदनु. असूयापर सूतपुत्रनु पार्थनॊंदिगॆ स्पर्धिसुत्तिद्दनु. दुर्योधनन बॆंबलवन्नु पडॆदु पांडवरन्नु कीळागि काणुत्तिद्दनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -457,6 +502,11 @@ Asked by him, Drona represented everything as it had happened, saying, 'O sir, i
 Devoted to the service of my preceptor, I lived with him for many years in the humble guise of a Brahmacharin, with matted locks on my head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अर्जुननादरो तन्न परम यत्नदिंद गुरुपूजनॆयल्लि निरतनागिद्दनु. अस्त्रगळल्लिरुव तन्न परम योगद मूलक द्रोणन प्रीतिपात्रनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स वारुणास्त्रेण पूरयित्वा कमण्डलुम्।  
@@ -507,6 +557,11 @@ Devoted to the service of my preceptor, I lived with him for many years in the h
 At that time, actuated by the same motives, the prince of Panchala, the mighty Yajnasena, also lived in the same asylum. He became my friend, always seeking my welfare. I liked him much. Indeed, we lived together for many, many years. O thou of Kuru's race, from our earliest years we had studied together and, indeed, he was my friend from boyhood, always speaking and doing what was agreeable to me. For gratifying me, O Bhishma, he used to tell me, 'O Drona, I am the favourite child of my illustrious father. When the king installeth me as monarch of the Panchalas, the kingdom shall be thine. O friend, this, indeed, is my solemn promise. My dominion, wealth and happiness, shall all be dependent on thee.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु अन्नसाधकनन्नु रहस्यदल्लि करॆदु “कत्तलॆयल्लि ऎंदू अर्जुननिगॆ एनन्नू तिन्नलु कॊडबेड!” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्वा नित्यमुद्युक्तमिष्वस्त्रं प्रति फाल्गुनम्।  
@@ -545,6 +600,11 @@ At that time, actuated by the same motives, the prince of Panchala, the mighty Y
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर ऒंदु दिन अर्जुननु ऊट माडुत्तिरुवाग गाळि बीसि अवनु यावुदर बॆळकिनल्लि ऊटमाडुत्तिद्दनो आ दीपवन्नु आरिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कदाचिद् भुञ्जाने प्रववौ वायुरर्जुने।  
@@ -569,6 +629,11 @@ At that time, actuated by the same motives, the prince of Panchala, the mighty Y
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु ऊटवन्नु मुंदुवरिसिदनु मत्तु अवन कैयु नित्यवू अन्नवन्नु हिडिदु ऊटमाडुव अभ्यासबलदिंद तानागिये बायियन्नु सेरुत्तित्तु. अभ्यासदिंद एनॆल्ल माडबहुदु ऎंदु तिळिद आ पांडवनु रात्रियल्लियू अभ्यासमाडलु प्रारंभिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -632,6 +697,11 @@ At that time, actuated by the same motives, the prince of Panchala, the mighty Y
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! द्रोणनु अवनु बिल्लु मीटुव शब्धवन्नु केळि, मेलॆद्दु अवनल्लिगॆ बंदु बिगिदप्पि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य ज्यातलनिर्घोषं द्रोणः शुश्राव भारत।  
@@ -667,6 +737,11 @@ At that time, actuated by the same motives, the prince of Panchala, the mighty Y
 At last the time came for his departure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“निन्न सरिसम धनुर्धर अन्य यारू ई लोकदल्लि इल्लदिरुवंतॆ माडलु ऎल्लवन्नू नानु माडुत्तेनॆ. नानु सत्यवन्ने हेळुत्तिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रयतिष्ये तथा कर्तुं यथा नान्यो धनुर्धरः।  
@@ -692,6 +767,11 @@ _द्रोणने कहा—_ अर्जुन! मैं ऐसा क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर द्रोणनु अर्जुननिगॆ रथदमेलॆ, आनॆय मेलॆ, कुदुरॆय मेलॆ मत्तु भूमिय मेलू निंतु युद्धमाडुवुदन्नु कलिसिकॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रोणोऽर्जुनं भूयो हयेषु च गजेषु च।  
@@ -711,6 +791,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु आ पांडवनिगॆ गदायुद्धदल्लि, खड्गधारणॆयल्लि, कैयिंद बिसाडुव तोमर, प्रास, शक्ति मुंतादवुगळन्नु बळसुवुदरल्लि मत्तु मिश्र आयुधगळिंद युद्धमाडुवुदन्नू कलिसिकॊट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -737,6 +822,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन आ कौशलतॆयन्नु नोडि सहस्रारु राजरु-राजपुत्ररु धनुर्वेदवन्नु वशीकरिसिकॊळ्ळलु बंदु सेरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तत् कौशलं श्रुत्वा धनुर्वेदजिघृक्षवः।  
@@ -757,6 +847,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! हागॆये निषादराज हिरण्यधनुषन मग एकलव्यनू द्रोणनल्लिगॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निषादराजस्य हिरण्यधनुषः सुतः।  
@@ -776,6 +871,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ आ धर्मज्ञनु बेरॆयवर आसक्तियन्नु नोडि नैषादनॆंदु योचिसि अवनन्नु धनुर्विद्यॆगॆ शिष्यनन्नागि स्वीकरिसलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -807,6 +907,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 Having finished his studies, he bent his steps towards his country.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ परंतप एकलव्यनु द्रोणन पादगळिगॆ शिरबागि नमस्करिसि अरण्यवन्नु सेरिदनु.
+
+अल्लि मण्णिनिंद द्रोणनन्ने होलुव विग्रहवॊंदन्नु माडि, अदन्ने आचार्यनॆंदु परिगणिसि परम नियम मत्तु योगगळिंद धनुर्विद्यॆय अभ्यास माडतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -842,6 +949,11 @@ Having finished his studies, he bent his steps towards his country.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परम श्रद्धॆ मत्तु परम योगगळिंद अवनु बाणगळ आदान, अनुसंधान, मत्तु विमोक्षगळल्लि परम लघुत्ववन्नु  पडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -879,6 +991,11 @@ I offered him my regards at the time, and, indeed, I remembered his words ever a
 "Vaisampayana continued, 'Thus addressed by the son of Bharadwaja, Bhishma said unto him, 'String thy bow, O Brahmana, and make the Kuru princes accomplished in arms. Worshipped by the Kurus, enjoy with a glad heart to thy fill every comfort in their abode. Thou art the absolute lord, O Brahmana, of what ever wealth the Kurus have and of their sovereignty and kingdom! The Kurus are thine (from this day).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ द्रोणन अप्पणॆयन्नु पडॆदु अरिमर्दन कुरुपांडवरु ऎल्लरू रथगळन्नेरि बेटॆगॆंदु हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ द्रोणाभ्यनुज्ञाताः कदाचित्‌ कुरुपाण्डवाः।  
@@ -904,6 +1021,11 @@ I offered him my regards at the time, and, indeed, I remembered his words ever a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अल्लि पांडवरन्नु हिंबालिसिकॊंडु बरुत्तिद्द नरनॊब्बनु तन्न नायियन्नू करॆदुकॊंडु बंदिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -935,6 +1057,11 @@ I offered him my regards at the time, and, indeed, I remembered his words ever a
 Think that as already accomplished which may be in thy heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू अल्लि तम्म तम्म उपायगळंतॆ तिरुगाडुत्तिद्दाग आ नायियु वनवन्नु सेरि दारितप्पि निषादनिद्दल्लिगॆ बंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां विचरतां तत्र तत्तत्कर्मचिकीर्षया।  
@@ -958,6 +1085,11 @@ Think that as already accomplished which may be in thy heart.
 <details><summary>Ganguli</summary>
 
 Thou art, O Brahmana, obtained by us as the fruit of our great good luck.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ वनदल्लि मलिनांगि, कृष्णाजिनधर कप्पु नैषदनन्नु नोडिद आ नायियु ऒंदे समनॆ बॊगळ तॊडगितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -985,6 +1117,11 @@ Thou art, O Brahmana, obtained by us as the fruit of our great good luck.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवनु बॊगळुत्तिरुव नायिय बायियल्लि ऒंदे वेळॆयल्लि एळु बाणगळन्नु बिट्टु तन्न कौशल्यतॆयन्नु तोरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1021,6 +1158,11 @@ Thou art, O Brahmana, obtained by us as the fruit of our great good luck.
 Indeed, the favour thou hast conferred upon me by thy arrival is great.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बायियल्लि बाणगळु तुंबिकॊंडिद्दंतॆ आ नायियु पांडवरिद्दल्लिगॆ होयितु. अदन्नु नोडिद वीर पांडवरु परम विस्मितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु श्वा शरपूर्णास्यः पाण्डवानाजगाम ह।  
@@ -1046,6 +1188,11 @@ Indeed, the favour thou hast conferred upon me by thy arrival is great.'
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'Thus worshipped by Bhishma, Drona, that first of men, endued with great energy, took up his quarters in the abode of the Kurus and continued to live there, receiving their adorations. After he had rested a while, Bhishma, taking with him his grandsons, the Kaurava princes, gave them unto him as pupils, making at the same time many valuable presents. And the mighty one (Bhishma) also joyfully gave unto the son of Bharadwaja a house that was tidy and neat and well-filled with paddy and every kind of wealth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शब्दवेधियल्लिद्द आ परम कुशलतॆयन्नु नोडि ऎल्लरू विनीतरागि आ कृत्यवन्नॆसगिदवन्नु प्रशंसिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1079,6 +1226,11 @@ Indeed, the favour thou hast conferred upon me by thy arrival is great.'
 And that first of archers, Drona, thereupon joyfully, accepted the Kauravas, viz., the sons of Pandu and Dhritarashtra, as his pupils.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! पांडवरु वनदल्लि अवनन्नु अन्वेषिसुत्ता ऒंदे समनॆ बाणगळन्नु बिडुत्तिद्द आ वनवासियन्नु कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं ततोऽन्वेषमाणास्ते वने वननिवासिनम्।  
@@ -1098,6 +1250,11 @@ And that first of archers, Drona, thereupon joyfully, accepted the Kauravas, viz
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विकृतवागि काणुत्तिरुव अवनन्नु गुरुतिसलागदे केळिदरु: “नीनु यारु मत्तु यारवनु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1129,6 +1286,11 @@ And that first of archers, Drona, thereupon joyfully, accepted the Kauravas, viz
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+एकलव्यनु हेळिदनु: “निषादाधिपति वीर हिरण्यधनुषन मगनॆंदु, द्रोणशिष्यनॆंदु, धनुर्वेदवन्नु कलियलु श्रमिसुत्तिरुववनॆंदू नन्नन्नु तिळियिरि.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1167,6 +1329,11 @@ _एकलव्यने कहा—_ वीरो! आपलोग मुझ�
 And having accepted them all as his pupils, one day Drona called them apart and making them touch his feet, said to them with a swelling heart, 'I have in my heart a particular purpose. Promise me truly, ye sinless ones, that when ye have become skilled in arms, ye will accomplish it.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग पांडवरु अवनन्नु गुरुतिसिदरु. अवरु हिंदिरुगि बंदु आ अद्भुत ऎल्लवन्नू यथावत्तागि द्रोणनिगॆ वरदि माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तमाज्ञाय तत्त्वेन पुनरागम्य पाण्डवाः।  
@@ -1196,6 +1363,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 "Vaisampayana continued, 'Thereafter Drona began to teach Arjuna the art of fighting on horse-back, on the back of elephants, on car, and on the ground. And the mighty Drona also instructed Arjuna in fighting with the mace, the sword, the lance, the spear, and the dart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आदरॆ कौंतेय अर्जुननु एकलव्यन कुरितु चिंतिसतॊडगिदनु. एकांतदल्लि द्रोणनन्नु भॆट्टियागि प्रेमाभावदिंद हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कौन्तेयस्त्वर्जुनो राजन्नेकलव्यमनुस्मरन् ।  
@@ -1220,6 +1392,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ऒम्मॆ नानु ऒब्बने इरुवाग नन्नन्नु बिगिदप्पि प्रीतिपूर्वक नन्न याव शिष्यरू ऎंदू निन्नन्नु हिंदॆहाकुवुदिल्ल ऎंदु हेळिरलिल्लवे?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1253,6 +1430,11 @@ _अर्जुनने कहा—_ आचार्य! उस दिन त
 And he also instructed him in using many weapons and fighting with many men at the same time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागिद्दाग ईग हेगॆ ननगिंथलू विशिष्ठ वीर्यवान् निषदाधिपतिय मगनु निन्न शिष्यनागिद्दानॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ कस्मान्मद्विशिष्टो लोकादपि च वीर्यवान्।  
@@ -1283,6 +1465,11 @@ And he also instructed him in using many weapons and fighting with many men at t
 And hearing reports of his skill, kings and princes, desirous of learning the science of arms, flocked to Drona by thousands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वल्प समय योचिसिद द्रोणनु ऒंदु निश्चय माडि सव्यसाचियन्नू करॆदुकॊंडु नैषादियिद्दल्लिगॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुहूर्तमिव तं द्रोणश्चिन्तयित्वा विनिश्चयम्।  
@@ -1310,6 +1497,11 @@ Amongst those that came there, O monarch, was a prince named Ekalavya, who was t
 "And one day, O grinder of foes, the Kuru and the Pandava princes, with Drona's leave, set out in their cars on a hunting excursion. A servant, O king, followed the party at leisure, with the usual implements and a dog. Having come to the woods, they wandered about, intent on the purpose they had in view. Meanwhile, the dog also, in wandering alone in the woods, came upon the Nishada prince (Ekalavya). And beholding the Nishada of dark hue, of body besmeared with filth, dressed in black and bearing matted locks on head, the dog began to bark aloud.
 
 "Thereupon the Nishada prince, desirous of exhibiting his lightness of hand, sent seven arrows into its mouth (before it could shut it). The dog, thus pierced with seven arrows, came back to the Pandavas. Those heroes, who beheld that sight, were filled with wonder, and, ashamed of their own skill, began to praise the lightness of hand and precision of aim by auricular precision (exhibited by the unknown archer). And they thereupon began to seek in those woods for the unknown dweller therein that had shown such skill. And, O king, the Pandavas soon found out the object of their search ceaselessly discharging arrows from the bow. And beholding that man of grim visage, who was totally a stranger to them, they asked, 'Who art thou and whose son?' Thus questioned, the man replied, 'Ye heroes, I am the son of Hiranyadhanus, king of the Nishadas. Know me also for a pupil of Drona, labouring for the mastery of the art of arms.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि मलदिग्दांग, जटिल, हरकु बट्टॆगळन्नु धरिसिद्द, धनुष्पाणि निरंतरवागि बाणगळन्नु बिडुत्तिद्द एकलव्यनन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1343,6 +1535,11 @@ Amongst those that came there, O monarch, was a prince named Ekalavya, who was t
 "Vaisampayana continued, 'The Pandavas then, having made themselves acquainted with everything connected with him, returned (to the city), and going unto Drona, told him of that wonderful feat of archery which they had witnessed in the woods. Arjuna, in particular, thinking all the while, O king, Ekalavya, saw Drona in private and relying upon his preceptor's affection for him, said, 'Thou hadst lovingly told me, clasping me, to thy bosom, that no pupil of thine should be equal to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एकलव्यनू कूड बरुत्तिद्द द्रोणनन्नु नोडि अवनल्लिगॆ होगि अवन कालुगळन्नु हिडिदु तन्न तलॆयिंद भूमियन्नु स्पर्षिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकलव्यस्तु तं दृष्ट्‌वा द्रोणमायान्तमन्तिकात्।  
@@ -1370,6 +1567,11 @@ Why then is there a pupil of thine, the mighty son of the Nishada king, superior
 'Vaisampayana continued, 'On hearing these words, Drona reflected for a moment, and resolving upon the course of action he should follow, took Arjuna with him and went unto the Nishada prince.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ निषादजनु द्रोणनन्नु विधिवत्तागि पूजिसि तानु शिष्यनॆंदु निवेदिसि अवन ऎदिरु अंजली बद्धनागि निंतुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूजयित्वा ततो द्रोणं विधिवत् स निषादजः।  
@@ -1394,6 +1596,11 @@ Why then is there a pupil of thine, the mighty son of the Nishada king, superior
 <details><summary>Ganguli</summary>
 
 And he beheld Ekalavya with body besmeared with filth, matted locks (on head), clad in rags, bearing a bow in hand and ceaselessly shooting arrows therefrom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग द्रोणनु ऎकलव्यनिगॆ हेळिदनु: “नीनु नन्न शिष्यने आगिद्दरॆ तक्षणवे ननगॆ वेतनवन्नु नीडबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1434,6 +1641,11 @@ And he beheld Ekalavya with body besmeared with filth, matted locks (on head), c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि एकलव्यनु संतसदिंद हेळिदनु: “भगवन्! एनन्नु कॊडलि? नन्न गुरुवु आज्ञापिसलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं प्रयच्छामि भगवन्नाज्ञापयतु मां गुरुः ॥ ५५ ॥  
@@ -1464,6 +1676,11 @@ _एकलव्यने कहा—_ भगवन्! मैं आपको 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न ब्रह्मवित्तम गुरुविगॆ कॊडदे इरुवंथहुदु एनू इल्ल.” आग अवनु “ननगॆ निन्न बलगैय अंगुष्ठवन्नु कॊडु!””ऎंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1498,6 +1715,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And when Ekalavya saw Drona approaching towards him, he went a few steps forward, and touched his feet and prostrated himself on the ground. And the son of the Nishada king worshipping Drona, duly represented himself as his pupil, and clasping his hands in reverence stood before him (awaiting his commands). Then Drona, O king, addressed Ekalavya, saying, 'If, O hero, thou art really my pupil, give me then my fees.' On hearing these words, Ekalavya was very much gratified, and said in reply, 'O illustrious preceptor, what shall I give? Command me; for there is nothing, O foremost of all persons conversant with the Vedas, that I may not give unto my preceptor.' Drona answered, 'O Ekalavya, if thou art really intent on making me a gift, I should like then to have the thumb of thy right hand.'
 
 "Vaisampayana continued, 'Hearing these cruel words of Drona, who had asked of him his thumb as tuition-fee, Ekalavya, ever devoted to truth and desirous also of keeping his promise, with a cheerful face and an unafflicted heart cut off without ado his thumb, and gave it unto Drona. After this, when the Nishada prince began once more to shoot with the help of his remaining fingers, he found, O king, that he had lost his former lightness of hand.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणन आ दारुण मातुगळन्नु केळिद सदा सत्यदल्लि निरत एकलव्यनादरो संतोषद मुखदिंद, मनस्सिनल्लि स्वल्पवू दीनतॆयिल्लदे स्वल्पवू योचनॆयिल्लदे तन्न अंगुष्ठवन्नु कत्तरिसि द्रोणनिगित्तु तन्न प्रतिज्ञॆयन्नु पूरैसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1537,6 +1759,11 @@ And when Ekalavya saw Drona approaching towards him, he went a few steps forward
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! तन्न अंगुलियन्नु कत्तरिसिकॊट्ट नैषादनु मॊदलिन हागॆ शिघ्रनागिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (स सत्यसंधं नैषादिं दृष्ट्वा प्रीतोऽब्रवीदिदम्।  
@@ -1572,6 +1799,11 @@ And at this Arjuna became happy, the fever (of jealousy) having left him.
 "Two of Drona's pupils became very much accomplished in the use of mace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुनन ज्वरवु बिट्टु अवनु प्रीतमनस्कनादनु. द्रोणन मातू सत्यवागि उळियितु. बेरॆ यारू अर्जुननन्नु हिंदॆ हाकलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनः प्रीतमना बभूव विगतज्वरः।  
@@ -1595,6 +1827,11 @@ And at this Arjuna became happy, the fever (of jealousy) having left him.
 <details><summary>Ganguli</summary>
 
 These were Druvodhana and Bhima, who were, however, always jealous of each other.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणनल्लि कलियुत्तिद्द कुरु शिष्यरल्लि दुर्योधन मत्तु भीम इब्बरू गदायुद्धदल्लि विशेषतॆयन्नु पडॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1627,6 +1864,11 @@ These were Druvodhana and Bhima, who were, however, always jealous of each other
 Aswatthaman excelled everyone (in the mysteries of the science of arms).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अश्वत्थामनु रहस्यास्त्रगळल्लि ऎल्लरिगिंथलू मुंदुवरॆदिद्दनु. हागॆये अवळि मक्कळु खड्गवन्नु हिडियुवुदरल्लि, युधिष्ठिरनु रथयुद्धदल्लि, मत्तु धनंजयनु ऎल्ल आयुधगळल्लि अन्य पुरुषरिगिंथ मुंदुवरॆदिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वत्थामा रहस्येषु सर्वेष्वभ्यधिकोऽभवत् ।  
@@ -1655,6 +1897,11 @@ Aswatthaman excelled everyone (in the mysteries of the science of arms).
 <details><summary>Ganguli</summary>
 
 The twins (Nakula and Sahadeva) excelled everybody in handling the sword.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रथयूथपयूथप आ पांडवनु बुद्धियोगबलोत्साहगळल्लि सर्वास्त्रगळल्लि सागरपर्यंतवू प्रथितनागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1718,6 +1965,11 @@ Yudhishthira surpassed everybody as a car-warrior; but Arjuna, however, outdista
 And amongst all the princes, Arjuna alone became an Atiratha (a car-warrior capable of fighting at one time with sixty thousand foes).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अस्त्रगळल्लि मत्तु गुरुविन मेलिन अनुरागदल्लि अर्जुननु विशिष्ठनागिद्दनु. वीररॆल्लरिगू अस्त्रोपदेश ऒंदे आगिद्दरू सर्व कुमाररल्लि अर्जुननु ऎद्दु काणुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुल्येष्वस्त्रोपदेशेषु सौष्ठवेन च वीर्यवान्।  
@@ -1745,6 +1997,11 @@ And the wicked sons of Dhritarashtra, beholding Bhimasena endued with great stre
 "O bull among men, one day Drona desirous of testing the comparative excellence of all his pupils in the use of arms, collected them all together after their education had been completed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! बलदल्लि अधिक भीमसेन मत्तु कृतविद्य धनंजयननन्नु नोडि दुरात्म धार्तराष्ट्ररु असूयापररागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणाधिकं भीमसेनं कृतविद्यं धनंजयम्।  
@@ -1768,6 +2025,11 @@ And the wicked sons of Dhritarashtra, beholding Bhimasena endued with great stre
 <details><summary>Ganguli</summary>
 
 And before assembling them together, he had caused an artificial bird, as the would be aim, to be placed on the top of a neighbouring tree.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! अवर ऎल्ल शिक्षणवू समाप्तियाद नंतर द्रोणनु अवर प्रहरण ज्ञानवन्नु तिळियलोसुग ऎल्लरन्नू करॆदु ऒंदॆडॆ सेरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1798,6 +2060,11 @@ And before assembling them together, he had caused an artificial bird, as the wo
 <details><summary>Ganguli</summary>
 
 And when they were all together, Drona said unto them, 'Take up your bows quickly and stand here aiming at that bird on the tree, with arrows fixed on your bowstrings; shoot and cut off the bird's head, as soon as I give the order.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शिल्पिगळिंद माडिसिद ऒंदु पक्षिय कृत्रिमवन्नु वृक्षद मेलॆ इरिसि आ लक्ष्यवन्नु तोरिसुत्ता द्रोणनु कुमाररिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1835,6 +2102,11 @@ And when they were all together, Drona said unto them, 'Take up your bows quickl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु हेळिदनु: “ऎल्लरू त्वरॆ माडि. बेगनॆ निम्म निम्म धनुस्सन्नु तॆगॆदुकॊळ्ळि. बाणवन्नु बिल्लिगॆ हूडि आ पक्षियन्नु गुरिमाडि निंतुकॊळ्ळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शीघ्रं भवन्तः सर्वेऽपि धनूंष्यादाय सर्वशः।  
@@ -1867,6 +2139,11 @@ _द्रोण बोले—_ तुम सब लोग इस गीधक
 I shall give each of you a turn, one by one, my children.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु हेळिद कूडले अदर तलॆयन्नु हॊडॆदु बीळिसिरि. मक्कळे! नानु ऒब्बॊब्बरिगे हेळुत्तेनॆ. हागॆयॆ माडिरि.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मद्वाक्यसमकालं तु शिरोऽस्य विनिपात्यताम्।  
@@ -1895,6 +2172,11 @@ I shall give each of you a turn, one by one, my children.'
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Then Drona, that foremost of all Angira's sons first addressed Yudhishthira saying, 'O irrepressible one, aim with thy arrow and shoot as soon as I give the order.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “श्रेष्ठ आंगिरसनु मॊट्ट मॊदलु युधिष्ठिरनन्नु कुरितु हेळिदनु: “दुर्धर्ष! बाणवन्नु हूडु. नन्न मातु मुगिदकूडले अदन्नु बिडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1927,6 +2209,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Yudhishthira took up the bow first, as desired, O king, by his preceptor, and stood aiming at the bird.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग युधिष्ठिरनु गुरुविन मातिनंतॆ महाध्वनि धनुवन्नु हिडिदु पक्षियन्नु गुरियन्नागिट्टु निंतुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरः पूर्वं धनुर्गृह्य परंतपः।  
@@ -1952,6 +2239,11 @@ Yudhishthira took up the bow first, as desired, O king, by his preceptor, and st
 But, O bull of Bharata's race, Drona in an instant, addressing the Kuru prince standing with bow in hand, said, 'Behold, O prince, that bird on top of the tree.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति धनुवन्नॆळॆदु निंतिद्द कुरुनंदननिगॆ ऒंदु मुहूर्तद नंतर द्रोणनु केळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विततधन्वानं द्रोणस्तं कुरुनन्दनम्।  
@@ -1975,6 +2267,11 @@ But, O bull of Bharata's race, Drona in an instant, addressing the Kuru prince s
 <details><summary>Ganguli</summary>
 
 Yudhishthira replied unto his preceptor, saying, 'I do.' But the next instant Drona again asked him, 'What dost thou see now, O prince? Seest thou the tree, myself or thy brothers?' Yudhishthira answered, 'I see the tree, myself, my brothers, and the bird.' Drona repeated his question, but was answered as often in the same words. Drona then, vexed with Yudhishthira, reproachingly said, 'Stand thou apart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नरवरात्मज! मरदमेलिन पक्षियु निनगॆ काणुत्तिदॆये?” “काणुत्तिदॆ” ऎंदु युधिष्ठिरनु आचार्यनिगॆ उत्तरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2006,6 +2303,11 @@ Yudhishthira replied unto his preceptor, saying, 'I do.' But the next instant Dr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वल्प हॊत्तिन नंतर द्रोणनु पुनः केळिदनु: “ईग निनगॆ एनु काणुत्तिदॆ? नानु काणुत्तिद्देनो अथवा ई मरवो अथवा निन्न सहोदररो?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2056,6 +2358,11 @@ _द्रोणने कहा—_ क्या तुम इस वृक्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदक्कॆ कौंतेयनु हेळिदनु: “ई मर काणुत्तिदॆ, नीवू काणुत्तिद्दीरि, सहोदररू काणुत्तिद्दारॆ मत्तु पक्षियू काणुत्तिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच स कौन्तेयः पश्याम्येनं वनस्पतिम्।  
@@ -2085,6 +2392,11 @@ _द्रोणने कहा—_ क्या तुम इस वृक्�
 <details><summary>Ganguli</summary>
 
 It is not for thee to strike the aim.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अप्रीत द्रोणनु “आचॆ सरि. निनगॆ गुरियन्नु हॊडॆयलु साद्यविल्ल” ऎंदु बैदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2122,6 +2434,11 @@ It is not for thee to strike the aim.'
 Then Drona repeated the experiment with Duryodhana and the other sons of Dhritarashtra, one after another, as also with his other pupils, Bhima and the rest, including the princes that had come unto him from other lands. But the answer in every case was the same as Yudhishthira's viz., 'We behold the tree, thyself, our fellow-pupils, and the bird.' And reproached by their preceptor, they were all ordered, one after another, to stand apart.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर आ महायशनु दुर्योधनने मॊदलाद धार्तराष्ट्ररन्नु क्रमवागि इदे रीति प्रश्निसि, परीक्षिसिदनु. भीमने मॊदलाद अन्य शिष्यरन्नू, अन्य देशद राजरन्नू परीक्षिसिदनु. अवरॆल्लरू इवॆल्लवू काणुत्तिवॆ ऎंदाग सिट्टिगॆद्दु बैदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनादींस्तान् धार्तराष्ट्रान् महायशाः।  
@@ -2151,6 +2468,11 @@ Then Drona repeated the experiment with Duryodhana and the other sons of Dhritar
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उन्होंने भीम आदि अन्य शिष्यों तथा दूसरे देशके राजाओंसे भी, जो वहाँ शिक्षा पा रहे थे, वैसा ही प्रश्न किया। प्रश्नके उत्तरमें सभीने (युधिष्ठिरकी भाँति ही) कहा—‘हम सब कुछ देख रहे हैं।’ यह सुनकर आचार्यने उन सबको झिड़ककर हटा दिया॥७९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि भीष्मद्रोणसमागम ऎन्नुव नूरा इप्पत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

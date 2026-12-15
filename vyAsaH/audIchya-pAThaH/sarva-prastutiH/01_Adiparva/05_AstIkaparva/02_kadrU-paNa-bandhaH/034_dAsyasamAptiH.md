@@ -18,6 +18,11 @@ title_full = "034 इन्द्र और गरुडकी मित्र�
 
 इन्द्र और गरुडकी मित्रता, गरुडका अमृत लेकर नागोंके पास आना और विनताको दासीभावसे छुड़ाना तथा इन्द्रद्वारा अमृतका अपहरण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गरुडनु इंद्रन मित्रत्ववन्नु स्वीकरिसिदुदु (1-5). गरुडनिगॆ इंद्रन वरदान (6-10). गरुडनु अमृतवन्नु सर्पगळिगॆ ऒप्पिसुवुदु, इंद्रनु अदन्नु अपहरिसुवुदु (11-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "034 इन्द्र और गरुडकी मित्र�
 (Astika Parva continued)
 
 'Sauti continued, 'Garuda then said, 'O Purandara, let there be friendship between thee and me as thou desirest. My strength, know thou, is hard to bear. O thou of a thousand sacrifices, the good never approve of speaking highly of their own strength, nor do they speak of their own merits.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गरुडनु हेळिदनु: “पुरंदर! निन्न बयकॆयंतॆ नम्मीर्वरल्लि सख्यविरलि. नन्न बलवु महत्तर मत्तु असहनीय ऎंदु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _गरुडने कहा—_ देव पुरन्दर! जैसी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शतक्रतु! तन्नन्नु ताने हॊगळिकॊळ्ळुवुदन्नु मत्तु तन्न बलवन्नु ताने प्रशंसॆ माडुवुदन्नु संतरु ऒप्पिकॊळ्ळुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -93,6 +108,11 @@ _गरुडने कहा—_ देव पुरन्दर! जैसी 
 <details><summary>Ganguli</summary>
 
 But being made a friend, and asked by thee, O friend, I will answer thee, although self-praise without reason is ever improper.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सख! नावीर्वरू ईग स्नेहितरादुदरिंद नीनु केळिदॆयॆंदु स्व स्तुतियु ऒळ्ळॆयदल्लदिद्दरू हेळुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -125,6 +145,11 @@ But being made a friend, and asked by thee, O friend, I will answer thee, althou
 I can bear, on a single feather of mine, O Sakra, this Earth, with her mountains and forests and with the waters of the ocean, and with thee also stationed thereon. Know thou, my strength is such that I can bear without fatigue even all the worlds put together, with their mobile and immobile objects.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्र! नानु पर्वत, समुद्र, वन मत्तु निन्नन्नू सेरि ई भूमियन्नु नन्न रॆक्कॆय ऒंदु पुक्कद मेलॆ हॊरबल्लॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सपर्वतवनामुर्वीं ससागरजलामिमाम् ।  
@@ -144,6 +169,11 @@ I can bear, on a single feather of mine, O Sakra, this Earth, with her mountains
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्व लोकगळन्नू अवुगळल्लिरुव स्थाणु जंगमगळन्नू सेरि आयासविल्लदे हॊरबल्लॆ. इदु नन्न महा बलवॆंदु तिळि.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -182,6 +212,11 @@ I can bear, on a single feather of mine, O Sakra, this Earth, with her mountains
 "Sauti continued, 'O Saunaka, after Garuda of great courage had thus spoken, Indra the chief of the gods, the wearer of the (celestial) crown, ever bent upon the good of the worlds, replied, saying, 'It is as thou sayest. Everything is possible in thee. Accept now my sincere and hearty friendship. And if thou hast no concern with the Soma, return it to me. Those to whom thou wouldst give it would always oppose us.' Garuda answered, 'There is a certain reason for which the Soma is being carried by me. I shall not give the Soma to any one for drink. But, O thou of a thousand eyes, after I have placed it down, thou, O lord of the heavens, canst then, taking it up, instantly bring it away.' Indra then said, 'O oviparous one, I am highly gratified with these words now spoken by thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “शौनक! वीरन ई मातुगळिगॆ श्रीमंत श्रेष्ठ वीर किरीटी सर्वभूतहित प्रभु देवेंद्रनु उत्तरिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तवचनं वीरं किरीटी श्रीमतां वरः।  
@@ -208,6 +243,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“निरंतरवू उत्तमवू आद नन्न ई सख्यवन्नु प्रतिग्रहिसु. निनगॆ सोमवु याव प्रयोजनक्कू बारदिद्दरॆ सोमवन्नु ननगॆ हिंदिरुगिसु. नीनु इदन्नु यारिगॆ कॊडुत्तीयो अवरु नम्म जॊतॆ यावागलू हॊडॆदाडुत्तारॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -244,6 +284,13 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! व�
 <details><summary>Ganguli</summary>
 
 O best of all rangers of the skies; accept from me any boon that thou desirest.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गरुडनु हेळिदनु: “यावुदो ऒंदु उद्देशदिंद नानु ई सोमवन्नु ऒय्युत्तिद्देनॆ. ई सोमवन्नु नानु यारिगू कुडियलु कॊडुवुदिल्ल.
+
+सहस्राक्ष! त्रिदशेश्वर! नानु इदन्नु कॆळगॆ इट्टकूडले अदन्नु नीनु स्वतः अपहरिसि तॆगॆदुकॊंडु होगु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -287,6 +334,11 @@ _गरुडने कहा—_ स्वर्गके सम्राट्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “अंडज! निन्न ई मातुगळिंद नानु संतुष्टनागिद्देनॆ. खगोत्तम! नन्निंद निनगिष्टवाद वरवन्नु पडॆदुको.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाक्येनानेन तुष्टोऽहं यत् त्वयोक्तमिहाण्डज।  
@@ -317,6 +369,13 @@ _इन्द्र बोले—_ पक्षिराज! तुमने �
 <details><summary>Ganguli</summary>
 
 "Sauti continued, 'Then Garuda, recollecting the sons of Kadru and remembering also the bondage of his mother caused by an act of deception owing to the well-known reason (viz., the curse of Aruna), said, 'Although I have power over all creatures, yet I shall do your bidding. Let, O Sakra, the mighty snakes become my food.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “ई रीति केळल्पट्टाग अवनु कद्रुविन मक्कळन्नू मत्तु अवर मोसदिंद तन्न तायिगाद दासत्ववन्नू नॆनॆसिकॊंडु हेळिदनु:
+
+“शक्र! नानु ऎल्लवन्नु माडलु शक्यनिद्दरू नीनु हेळिदॆयॆंदु केळुत्तिद्देनॆ. महाबल नागगळु नन्न आहारवागलि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -360,6 +419,11 @@ _उग्रश्रवाजी कहते हैं—_ इन्द्र
 The slayer of the Danavas having said unto him, 'Be it so,' then went to Hari, the god of gods, of great soul, and the lord of Yogins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“हागॆये आगलि. नीनु सोमवन्नु कॆळगिट्टकूडले नानु अपहरिसुत्तेनॆ!”ऎंदु हेळि आ दानव सूदननु हॊरटुहोदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्युक्त्वान्वगच्छत् तं ततो दानवसूदनः।  
@@ -394,6 +458,11 @@ And the latter sanctioned everything that had been said by Garuda. And the illus
 "And Garuda in joy then spake unto all the snakes, 'Here have I brought the Amrita.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तक्षणवे सुपर्णनु वेगवागि तन्न तायिय बळि बंदु परम हर्षितनागि सर्व सर्पगळिगू हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चान्वमोदत् तं चार्थं यथोक्तं गरुडेन वै।  
@@ -424,6 +493,13 @@ And the latter sanctioned everything that had been said by Garuda. And the illus
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“इगो नानु अमृतवन्नु तंदिद्देनॆ. कुशगळ मध्यॆ इडुत्तिद्देनॆ. पन्नगगळे! मंगळ स्नानवन्नु माडि इदन्नु कुडियिरि.
+
+नीवु ननगॆ हेळिदुदन्नु नानु माडिद्देनॆ. नीवु मातुकॊट्टहागॆ इंदिनिंद नन्न तायियु अदासियागुत्ताळॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +532,11 @@ And the latter sanctioned everything that had been said by Garuda. And the illus
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“हागॆये आगलि!” ऎंदु सर्पगळु स्नानक्कॆंदु होदवु. आग शक्रनु अमृतवन्नु ऎत्तिकॊंडु पुनः स्वर्गक्कॆ कॊंडॊय्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स्नातुं गताः सर्पाः प्रत्युक्त्वा तं तथेत्युत।  
@@ -481,6 +562,11 @@ And the latter sanctioned everything that had been said by Garuda. And the illus
 <details><summary>Ganguli</summary>
 
 Let me place it on some Kusa grass. O ye snakes, sitting here, drink of it after ye have performed your ablutions and religious rites. As said by you, let my mother become, from this day, free, for I have accomplished your bidding.' The snakes having said unto Garuda, 'Be it so,' then went to perform their ablutions. Meanwhile, Sakra taking up the Amrita, wended back to heaven. The snakes after performing their ablutions, their daily devotions, and other sacred rites, returned in joy, desirous of drinking the Amrita. They saw that the bed of kusa grass whereon the Amrita had been placed was empty, the Amrita itself having been taken away by a counter-act of deception. And they began to lick with their tongues the kusa grass, as the Amrita had been placed thereon. And the tongues of the snakes by that act became divided in twain. And the kusa grass, too, from the contact with Amrita, became sacred thenceforth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्नान, जप मत्तु मंगल कार्यगळन्नु मुगिसि प्रहृष्टरागि सोमार्थि सर्पगळु आ स्थळक्कॆ हिंदिरुगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -518,6 +604,11 @@ Let me place it on some Kusa grass. O ye snakes, sitting here, drink of it after
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सोमवन्नु इरिसिद्द दर्भॆगळु खालियागिद्दुदन्नु सर्पगळु कंडु मोसदिंद अदन्नु कॊंडॊय्यलागिदॆ ऎंदु तिळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोमस्थानमिदं चेति दर्भांस्ते लिलिहुस्तदा।  
@@ -550,6 +641,11 @@ Thus did the illustrious Garuda bring Amrita (from the heavens) for the snakes, 
 And so ends the thirty-fourth section in the Astika Parva of the Adi Parva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवरु अमृतवन्नु इट्टिद्द दर्भॆगळन्नु नॆक्क तॊडगिदरु मत्तु इदरिंद अवुगळ नालिगॆगळु सीळिहोदवु. इदे कारणदिंदले दर्भॆगळु पवित्रवॆनिसिकॊंडवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभवंश्चामृतस्पर्शाद् दर्भास्तेऽथ पवित्रिणः ।  
@@ -578,6 +674,11 @@ And so ends the thirty-fourth section in the Astika Parva of the Adi Parva.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर सुपर्णनु परम हर्षितनागि तन्न तायियॊंदिगॆ आ काननदल्लि वासिसिदनु. सर्पगळन्नु भक्षिसुवुदर मूलक मत्तु इन्नू इतर महाकार्यगळन्नु ऎसगुवुदर मूलक ऎल्ल पक्षिगळिंद पूजिसल्पट्ट गरुडनु तन्न तायियन्नु संतसगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुपर्णः परमप्रहर्षवान्  
@@ -602,6 +703,11 @@ And so ends the thirty-fourth section in the Astika Parva of the Adi Parva.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई कथॆयन्नु याव नरनु केळुत्तानो अथवा मुख्य द्विजनर सन्निदियल्लि सदा ओदुत्तानो अवनु गरुडन संकीर्तनॆयिंद निस्संशयवागि पुण्यवंतनागि स्वर्गवन्नु सेरुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमां कथां यः शृणुयान्नरः सदा  
@@ -613,6 +719,11 @@ And so ends the thirty-fourth section in the Astika Parva of the Adi Parva.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो मनुष्य इस कथाको श्रेष्ठ द्विजोंकी उत्तम गोष्ठीमें सदा पढ़ता अथवा सुनता है, वह पक्षिराज महात्मा गरुडके गुणोंका गान करनेसे पुण्यका भागी होकर निश्चय ही स्वर्गलोकमें जाता है॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद आदिपर्वदल्लि आस्तीकपर्वदल्लि सुपर्णदल्लि मूवत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

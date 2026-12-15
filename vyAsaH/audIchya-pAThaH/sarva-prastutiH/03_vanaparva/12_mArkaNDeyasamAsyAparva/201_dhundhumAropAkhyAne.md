@@ -14,6 +14,11 @@ title_full = "201 उत्तंककी तपस्यासे प्रस
 
 उत्तङ्ककी तपस्यासे प्रसन्न होकर भगवान्‌का उन्हें वरदान देना तथा इक्ष्वाकुवंशी राजा कुवलाश्वका धुन्धुमार नाम पड़नेका कारण बताना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+इक्ष्वाकु राज कुवलाश्वनु हेगॆ धुंधुमारनॆंदादनॆंदु युधिष्ठिरनु केळलु मार्कंडेयनु धुंधुमारन चरित्रॆयन्नु हेळुवुदु (1-7). मरुभूमियल्लि तपस्सन्नाचरिसिद महर्षि उत्तंकनिगॆ विष्णुवु प्रत्यक्षनागि तपस्सन्नाचरिसुत्तिद्द धुंधु ऎंब असुरन मृत्युविगॆ उत्तंकनू कुवलाश्वनू कारणरागुत्तारॆ ऎंदु वरवन्नु नीडिदुदु (8-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "201 उत्तंककी तपस्यासे प्रस
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Having, O great king, heard from the illustrious Markandeya the history of the attainment of heaven by the royal sage Indradyumna, Yudhishthira, that bull of the Bharata race, once more asked that sinless Muni endued with great ascetic merit and long life, saying, 'Thou knowest, O virtuous one, the entire host of the gods, the Danavas, and the Rakshasas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भरतर्षभ! धर्मराज युधिष्ठिरनु तपोवृद्ध, अकल्मष, दीर्घायु मार्कंडेयनल्लि पुनः केळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 Thou art acquainted also with various royal genealogies and many eternal lines of Rishis! O best of Brahmanas, there is nothing in this world that thou dost not know!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“धर्मज्ञ! निनगॆ देव, दानव, राक्षसर मत्तु शाश्वतवागिरुव विविध राजवंशगळ ऋषिवंशगळ कुरितु तिळिदिदॆ. द्विजोत्तम! ई लोकदल्लि निनगॆ तिळियदे इरुवुदु यावुदू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदितास्तव धर्मज्ञ देवदानवराक्षसाः ।  
@@ -92,6 +107,11 @@ Thou art acquainted also with various royal genealogies and many eternal lines o
 <details><summary>Ganguli</summary>
 
 Thou knowest also, O Muni, many delightful stories about men, Snakes and Rakshasas; about gods, Gandharvas, and Yakshas, and about Kinnaras and Apsaras!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मुने! देवतॆगळ, मनुष्यर, उरग राक्षसर दिव्य कथॆगळु निनगॆ तिळिदिवॆ. द्विज! निन्निंद ई विषयद कुरितु नीनु हेळुवुदन्नु केळलु बयसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -127,6 +147,11 @@ Thou knowest also, O Muni, many delightful stories about men, Snakes and Rakshas
 I desire now to hear from thee, O best of Brahmanas, as to why Kuvalaswa--that unvanquished king of Ikshavaku's race changed his name, assuming another, viz., Dhundhumara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुवलाश्वनॆंदु प्रख्यातनाद अपराजित इक्ष्वाकुवु हेगॆ हॆसरन्नु बदलायिसिकॊंडु दुंधुमारनाद?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदमिच्छाम्यहं श्रीतुं तत्त्वेन द्विजसत्तम ॥ ५ ॥  
@@ -159,6 +184,11 @@ I desire now to hear from thee, O best of Brahmanas, as to why Kuvalaswa--that u
 <details><summary>Ganguli</summary>
 
 O thou best of Bhrigu's line, I desire to know in detail why the name of Kuvalaswa of great intelligence underwent such a change!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भार्गवसत्तम! इदन्नु तत्वदिंद निन्निंद केळबयसुत्तेनॆ. धीमत कुवलाश्वन हॆसरन्नु एकॆ बदलायिसलायितु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -223,6 +253,13 @@ _वैशम्पायनजीने कहा—_ भारत! धर्�
 The story of Dhundhumara is a moral one. Listen to it then!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “राजन्! युधिष्ठिर! आ धर्मिष्ठ धुंधुमारन आख्यान[^bmr_03_192_192_1]वन्नु निनगॆ हेळुत्तेनॆ. केळु.
+
+[^bmr_03_192_192_1]: धुंधुमारन कथॆयु मुंदॆ अश्वमेध पर्वदल्लि उत्तंक चरितॆयल्लि पुनः बरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्त ते कथयिष्यामि शृणु राजन् युधिष्ठिर।  
@@ -253,6 +290,11 @@ _मार्कण्डेयजी बोले—_ राजा युधि
 <details><summary>Ganguli</summary>
 
 Listen now, O king, to the story of how the royal Kuvalaswa of Ikshvaku's race came to be known as Dhundhumara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महीपते! महीपति इक्ष्वाकु राज कुवलाश्वनु धुंधुमारनॆंदु हेगादनु ऎंदु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -286,6 +328,11 @@ Listen now, O king, to the story of how the royal Kuvalaswa of Ikshvaku's race c
 O son, O Bharata, there was a celebrated Rishi of the name of Utanka and, O thou of the Kuru race, Utanka had his hermitage in a delightful wilderness. And, O great king, the Rishi Utanka underwent ascetic austerities of the severest kind and the lord Utanka underwent those penances for numberless years with the object of obtaining the favours of Vishnu, and gratified with his penances that illustrious Lord presented himself before Utanka. And beholding the Deity, the Rishi in all humility began to gratify him with many hymns, and Utanka said, 'O thou of great effulgence all creatures with the gods, Asuras and human beings, all things that are mobile or immobile, even Brahma himself, the Vedas, and all things that are capable of being known, have, O lord, been created by thee!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! कौरव! मगू! महर्षियॆंदु विश्रुतनाद उत्तंकनु रम्यवाद मरुभूमियल्लि तन्न आश्रमदल्लिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महर्षिर्विश्रुतस्तात उत्तङ्क इति भारत।  
@@ -312,6 +359,11 @@ O son, O Bharata, there was a celebrated Rishi of the name of Utanka and, O thou
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! विभो! ई उत्तंकनु विष्णुवन्नु मॆच्चिसलु बहळ वर्षगळ दुश्चर तपस्सन्नु नडॆसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तङ्कस्तु महाराज तपोऽतप्यत् सुदुश्चरम्।  
@@ -335,6 +387,11 @@ O son, O Bharata, there was a celebrated Rishi of the name of Utanka and, O thou
 <details><summary>Ganguli</summary>
 
 The firmament is thy head, O god, and the sun and the moon are thy eyes!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिंद प्रीतनाद भगवंतनु साक्षात् दर्शनवन्नित्तनु. नोडिदाक्षणवे ऋषियु नमस्करिसि, विविध स्तवगळिंद अवनन्नु तुष्टिगॊळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -368,6 +425,11 @@ The firmament is thy head, O god, and the sun and the moon are thy eyes!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“देव! महाद्युते! निन्निंदले ई सर्व प्रजॆगळू, देव-असुर-मानवरू सेरि, इरुव स्थावर जंगमगळू ब्रह्म, वेदगळू, वेद्यगळू सृष्टिसल्पट्टिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया देव प्रजाः सर्वाः ससुरासुरमानवाः।  
@@ -395,6 +457,13 @@ _उत्तङ्क बोले—_ देव! देवता, असुर
 <details><summary>Ganguli</summary>
 
 And, O Unfading One, the winds are thy breath and fire thy energy! The directions of the horizon constitute thy arms and the great ocean thy stomach! And, O god, the hills and mountains constitute thy thigh and the sky thy hips, O slayer of Madhu! The earth constitutes thy feet, and the plants the bristles on thy body.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देव! निन्न शिरवु गगन, नेत्रगळु शशि-दिवाकररु. अच्युत! निन्न उसिरु वायु मत्तु तेजस्सु अग्नि. ऎल्ल दिक्कुगळू निन्न बाहुगळु मत्तु महासागरवे निन्न ऒडलु.
+
+देव! मधुसूदन! पर्वतगळे निन्न तॊडॆगळु. आकाशवे नाभि. पृथिवी देवियु निन्न पादगळु मत्तु अरण्यौषधिगळु निन्न रोमगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -436,6 +505,11 @@ And, O Unfading One, the winds are thy breath and fire thy energy! The direction
 And, O lord, Indra and Soma and Agni and Varuna, indeed all the gods, the Asuras and the great Snakes all wait upon thee with humility, adoring thee with various hymns! O Lord of the Universe, created things are pervaded by thee. The great Rishis of high energy and ever plunged in ascetic meditation, always adore thee. When thou art gratified, the universe is in peace. And when thou art angry, terror pervadeth every soul. Thou art, O Lord, the great dispeller of all terrors and thou art the One Supreme Male Being! Thou art the cause of happiness of both gods and human beings! And, O Lord, by three steps of thine thou didst cover the three worlds! And it was by thee that the Asuras in the height of their power were destroyed! It is owing to thy prowess, O God, that the celestials obtained peace and happiness and, O thou of great effulgence, it was the anger that destroyed hundred great Daitya chiefs. Thou art the Creator and destroyer of all creatures in the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्र, सोम, अग्नि, वरुणरु, देवासुरमहोरगरु निन्नन्नु विविध स्तवगळिंद स्तुतिसि तलॆबागि नमस्करिसि निंतिरुवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रसोमाग्निवरुणा देवासुरमहोरगाः ।  
@@ -462,6 +536,11 @@ And, O lord, Indra and Soma and Agni and Varuna, indeed all the gods, the Asuras
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भुवनेश्वर! सर्व भूतगळल्लि नीनु व्यापिसिरुवॆ. योगिगळु, महावीररु, मुहर्षिगळु निन्नन्नु स्तुतिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया व्याप्तानि सर्वाणि भूतानि भुवनेश्वर।  
@@ -481,6 +560,11 @@ And, O lord, Indra and Soma and Agni and Varuna, indeed all the gods, the Asuras
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषोत्तम! नीनु तुष्टनादरॆ जगत्तु स्वस्थवागिरुत्तदॆ. नीनु क्रुद्धनादरॆ महा भयवुंटागुत्तदॆ. नीनु भयगळन्नु होगलाडिसुववनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -502,6 +586,11 @@ And, O lord, Indra and Soma and Agni and Varuna, indeed all the gods, the Asuras
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळ, मनुष्यर मत्तु सर्वभूतगळ हितकारकनु नीनु. देव! त्रिविक्रमनागि मूरू लोकगळन्नु व्यापिसि समृद्धरागिद्द असुररन्नु नीनु नाशगॊळिसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवानां मानुषाणां च सर्वभूतसुखावहः।  
@@ -521,6 +610,11 @@ And, O lord, Indra and Soma and Agni and Varuna, indeed all the gods, the Asuras
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देव! निन्न विक्रमदिंद देवतॆगळु परम निर्वाणवन्नु हॊंदिदरु. महाद्युते! निन्न क्रोधदिंद दैत्येंद्ररु पराभव हॊंदिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -552,6 +646,11 @@ And, O lord, Indra and Soma and Agni and Varuna, indeed all the gods, the Asuras
 <details><summary>Ganguli</summary>
 
 It is by adoring thee that the gods have obtained happiness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लिरुव ऎल्लवुगळ कर्तनू नीने. विकर्तनू नीने. निन्नन्नु आराधिसि देवतॆगळॆल्लरू सुखवन्नु पडॆयुत्तारॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -588,6 +687,11 @@ It was thus, O Yudhishthira, that the high-souled Utanka praised the Lord of the
 Ask thou the boon that thou desirest.' And Utanka said, 'This indeed hath, been a great boon to me, in that I have been able to behold Hari, that eternal Being, that divine Creator, that Lord of the universe!" Thus addressed Vishnu said, 'I am gratified with this absence of all desires on thy pail and with thy devotion, O thou best of men!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म उत्तंकनु हीगॆ स्तुतिसलु हृषीकेश विष्णुवु “उत्तंक! निन्निंद प्रीतनागिद्देनॆ. वरवन्नु केळु” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स्तुतो हृषीकेश उत्तङ्केन महात्मना ॥ २४ ॥  
@@ -618,6 +722,11 @@ Ask thou the boon that thou desirest.' And Utanka said, 'This indeed hath, been 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तंकनु हेळिदनु: “नानु पुरुष, शाश्वत, दिव्य, सृष्टार, जगत्तिन प्रभु, हरियन्नु नोडिदॆ ऎन्नुव वरदिंदले तुंबिहोगिद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -654,6 +763,11 @@ _उत्तङ्कने कहा—_ भगवन्! समस्त स�
 <details><summary>Ganguli</summary>
 
 But, O Brahmanas, O regenerate one, thou shouldst of a certainty accept some boon from me!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विष्णुवु हेळिदनु: “द्विजसत्तम! नानु निन्न निष्टॆ मत्तु भक्तिगळिगॆ ऒलिदिद्देनॆ. द्विज! ब्रह्मन्! अवश्यवागि नीनु नन्निंद वरवन्नु पडॆयबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -693,6 +807,11 @@ _भगवान् विष्णु बोले—_ सज्जनशिर
 Thus requested by Hari to accept a boon Utanka then, O thou best of Bharatas, with joined hands begged a boon saying, 'O illustrious one, O thou of eyes like lotus leaves, if thou hast been gratified with me, then let my heart always rest on virtue, truth, and self-content. And, O Lord, let my heart always turn to thee in devotion.' And hearing these words of Utanka, the holy one said, 'O regenerate one, all this shall happen to thee through my grace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! ई रीति हरियु ऒत्तायिसि वरवन्नु नीडलु उंत्तंकनु कैमुगिदु वरवन्नु केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स छन्द्यमानस्तु वरेण हरिणा तदा ॥ २७ ॥  
@@ -719,6 +838,11 @@ _मार्कण्डेयजी कहते हैं—_ भरतश्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! पुंडरीकाक्ष! नन्न मेलॆ प्रीतनादरॆ नन्न बुद्धियु सदा धर्म, सत्य, दमगळल्लिरलि. महेश्वर! नित्यवू निन्न भक्तिय अभ्यासदल्लिरुवंतागलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -760,6 +884,11 @@ _मार्कण्डेयजी कहते हैं—_ भरतश्
 And there will also appear in thee a yoga power endued with which thou shalt achieve a great thing for the dwellers of Heaven, as also for the triple world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विष्णुवु हेळिदनु: “द्विज! इवॆल्लवू नन्न प्रसाददिंद आगुत्तवॆ. योगवु निनगॆ तोरिसिकॊळ्ळुत्तदॆ. अदरिंद युक्तनागि देवतॆगळिगॆ मत्तु मूरु लोकगळिगॆ महा कार्यवन्नु माडुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वमेतद्धि भविता मत्प्रसादात् तव द्विज।  
@@ -793,6 +922,11 @@ _श्रीभगवान् बोले—_ ब्रह्मन्! म�
 Even now a great Asura of the name of Dhundhu is undergoing ascetic penances of fierce austerity with the object of destroying the triple world. Hear now as to who will slay that Asura.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोकगळन्नु उरुळिसुव सलुवागि धुंधु ऎंब महासुरनु घोरवाद तपस्सन्नु तपिसुत्तिद्दानॆ. अवनन्नु नीनु संहरिसुत्तीयॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्सादनार्थं लोकानां धुन्धुर्नाम महासुरः ॥ ३१ ॥  
@@ -823,6 +957,11 @@ Even now a great Asura of the name of Dhundhu is undergoing ascetic penances of 
 <details><summary>Ganguli</summary>
 
 O son, there will appear a king of invincible energy and great prowess and he will be born in the race of Ikshvaku and will be known by the name of Vrihadaswa who will have a son of the name of Kuvalaswa endued with great holiness and self-control and celebrity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृहदश्व ऎंदु ख्यातनाद राजनागुत्तानॆ. अवन मगनु शुचियु, दांतनू आद कुवलाश्वनॆंदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -860,6 +999,13 @@ O son, there will appear a king of invincible energy and great prowess and he wi
 And that best of kings will be furnished with yoga power springing from me and urged and commended by thee, O regenerate Rishi, that king will be the slayer of the Asura Dhundhu.' And having said these words unto that Brahmana, Vishnu disappeared there and then."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पार्थिवोत्तमनु नन्न योगबलवन्नु आश्रयिसि निन्न शासनदंतॆ धुंधुमारनागुत्तानॆ.””
+
+मार्कंडेयनु हेळिदनु: “उत्तंकनिगॆ हीगॆ हेळि विष्णुवु अंतर्धाननादनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स योगबलमास्थाय मामकं पार्थिवोत्तमः।  
@@ -870,6 +1016,11 @@ And that best of kings will be furnished with yoga power springing from me and u
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मर्षे! तुम्हारे आदेशसे वे नृपश्रेष्ठ कुवलाश्व ही मेरे योगबलका आश्रय लेकर धुन्धु राक्षसका वध करेंगे और लोकमें धुन्धुमार नामसे विख्यात होंगे। उत्तङ्कसे ऐसा कहकर भगवान् विष्णु अन्तर्धान हो गये॥३४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि मार्कंडेयसमस्यापर्वदल्लि धुंधुमारोपाख्यानदल्लि नूरातॊंभत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

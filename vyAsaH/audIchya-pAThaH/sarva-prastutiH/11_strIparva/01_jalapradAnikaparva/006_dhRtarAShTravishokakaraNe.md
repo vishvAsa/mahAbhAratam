@@ -14,6 +14,11 @@ title_full = "006 संसाररूपी वनके रूपकका �
 
 संसाररूपी वनके रूपकका स्पष्टीकरण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विदुरनु संसारद अर्थवन्नु तिळिसुत्ता धृतराष्ट्रनन्नु संतविसिदुदु (1-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "006 संसाररूपी वनके रूपकका �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “श्रेष्ठ मातुगारने! अय्यो! अंथह महादुःख मत्तु कष्टदल्लि बदुकिद्द अवनु हेगॆ ताने अल्लि आनंदिसुत्तिद्दनु अथवा तृप्तिहॊंदुत्तिद्दनु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,11 @@ _धृतराष्ट्र बोले—_ वक्ताओंमें 
 "Dhritarashtra said, ‘Alas, great was the distress of that person and very painful his mode of life! Tell me, O first of speakers, whence was his attachment to life and whence his happiness? Where is that region, so unfavourable to the practice of virtue, in which that person resides? Oh, tell me how will that man be freed from all those great terrors?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु धर्मसंकटदल्लि बदुकिद्द अदु याव प्रदेशवागित्तु? अंथह महाभयगळिंद मनुष्यनु हेगॆ बिडुगडॆहॊंदबल्लनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स देशः क्व नु यत्रासौ वसते धर्मसंकटे।  
@@ -82,6 +97,11 @@ _धृतराष्ट्र बोले—_ वक्ताओंमें 
 <details><summary>Ganguli</summary>
 
 Tell me all this! We shall then exert ourselves properly for him. My compassion has been greatly moved by the difficulties that lie in the way of his rescue!’
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+एनु माडिदरॆ अवनिगॆ ऒळ्ळॆयदागुत्तदॆ? इवॆल्लवन्नू ननगॆ हेळु. अवन मेलॆ ननगॆ तुंबा मरुकवुंटागुत्तिदॆ. अवन उद्धारक्कॆ प्रयत्निसबेकॆनिसुत्तदॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -112,6 +132,11 @@ Tell me all this! We shall then exert ourselves properly for him. My compassion 
 <details><summary>Ganguli</summary>
 
 "Vidura said, ‘They that are conversant, O monarch, with the religion of moksha cite this as a simile. Understanding this properly, a person may attain to bliss in the regions hereafter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “राजन्! मोक्षवन्नु तिळिदिरुववरु संसारवन्नु उदाहरिसि कॊट्टिरुव उपमानविदु. इदन्नु तिळिदुकॊंड मनुष्यनु परलोकदल्लि उत्तम गतियन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -145,6 +170,11 @@ _विदुरजीने कहा—_ राजन्! मोक्षत�
 That which is described as the wilderness is the great world. The inaccessible forest within it is the limited sphere of one’s own life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संसारवन्ने इल्लि महावनवॆंदु हेळिद्दारॆ. आ वनवु ऎष्टु दुर्गमवागित्तो संसारवू अष्टे गहनवादुदु ऎंदर्थ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उच्यते यत् तु कान्तारं महासंसार एव सः।  
@@ -175,6 +205,11 @@ That which is described as the wilderness is the great world. The inaccessible f
 <details><summary>Ganguli</summary>
 
 Those that have been mentioned as beasts of prey are the diseases (to which we are subject).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि हेळिरुव क्रूर मृगगळे व्याधिगळु. बलॆयन्नु बीसुत्तिद्द आ दॊड्डदेहद नारियन्नु प्राज्ञरु वर्ण-रूपगळन्नु नाशगॊळिसुव मुप्पु ऎंदु करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -210,6 +245,11 @@ Those that have been mentioned as beasts of prey are the diseases (to which we a
 That woman of gigantic proportions residing in the forest is identified by the wise with Decrepitude which destroys complexion and beauty. That which has been spoken of as the pit is the body or physical frame of embodied creatures. The huge snake dwelling in the bottom of that pit is time, the destroyer of all embodied creatures. It is, indeed, the universal destroyer. The cluster of creepers growing in that pit and attached to whose spreading stems the man hangeth down is the desire for life which is cherished by every creature. The six-faced elephant, O king, which proceeds towards the tree standing at the mouth of the pit is spoken of as the year. Its six faces are the seasons and its twelve feet are the twelve months. The rats and the snakes that are cutting off the tree are said to be days and nights that are continually lessening the periods of life of all creatures. Those that have been described as bees are our desires.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपते! अल्लिद्द बाविये शरीरिगळ देह. अदरॊळगॆ वासिसुत्तिद्द सर्पवे इरुव ऎल्लवुगळ देहगळल्लि वासिसुत्तिरुव, सर्ववन्नू अपहरिसुव, अंतक महाकाल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तत्र कूपो नृपते स तु देहः शरीरिणाम् ॥ ७ ॥  
@@ -239,6 +279,11 @@ That woman of gigantic proportions residing in the forest is identified by the w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ बाविय मध्यदल्लि बॆळॆदिद्द मत्तु आ मनुष्यनु सिलुकि नेताडुत्तिद्द बळ्ळिये शरीरिगळ जीवद आशॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कूपमध्ये च या जाता वल्ली यत्र स मानवः।  
@@ -258,6 +303,11 @@ That woman of gigantic proportions residing in the forest is identified by the w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! बाविय समीपदल्लि ऒंदु मरद कडॆ होगुत्तिद्द आनॆये संवत्सरवु. अदर आरु मुखगळु ऋतुगळु मत्तु पादगळे हन्नॆरडु मासगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -283,6 +333,11 @@ That woman of gigantic proportions residing in the forest is identified by the w
 <details><summary>Ganguli</summary>
 
 The numerous jets that are dropping honey are the pleasures derived from the gratification of our desires and to which men are seen to be strongly addicted.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎच्चरदिंदिद्दु आ मरवन्नु कडियुत्तिद्द बिळि मत्तु कप्पुबण्णद इलिगळु हगलु-रात्रिगळॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -312,6 +367,11 @@ The numerous jets that are dropping honey are the pleasures derived from the gra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिद्द जेनुहुळुगळे कामगळु. अनेक धारॆगळागि सुरियुत्तिद्द जेनुतुप्पवे मानवरन्नु मुळुगिसुव कामरसगळॆंदु तिळियबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +407,11 @@ The numerous jets that are dropping honey are the pleasures derived from the gra
 The wise know life’s course to be even such. Through that knowledge they succeed in tearing off its bonds.’"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति संसारचक्रवु तिरुगुत्तिरुत्तदॆयॆंदु तिळिदवरु हेळुत्तारॆ. तिळिदवरु अदे संसारचक्रद पाशगळन्नु कडिदुहाकुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं संसारचक्रस्य परिवृत्तिं विदुर्बुधाः।  
@@ -356,6 +421,11 @@ The wise know life’s course to be even such. Through that knowledge they succe
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 विद्वान् पुरुष इस प्रकार संसारचक्रकी गतिको जानते हैं, इसीलिये वे वैराग्यरूपी शस्त्रसे इसके सारे बन्धनोंको काट देते हैं॥१४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि स्त्रीपर्वदल्लि विशोकपर्वदल्लि धृतराष्ट्रशोककरण ऎन्नुव आरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,16 @@ title_full = "145 घटोत्कच और उसके साथियो�
 
 घटोत्कच और उसके साथियोंकी सहायतासे पाण्डवोंका गन्धमादन पर्वत एवं बदरिकाश्रममें प्रवेश तथा बदरीवृक्ष, नर-नारायणाश्रम और गंगाका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गाळियल्लि बंदु बिद्द सौगंधिका पुष्पवन्नु नोडि द्रौपदियु इन्नू अनेक पुष्पगळन्नु तंदुकॊडॆंदु भीमनिगॆ हेळुवुदु (1-11). आ पुष्पवन्नु हॊत्तु तंद गाळियु बरुव कडॆ भीमनु हॊरडुवुदु; दारियल्लि वनगळन्नु ध्वंसमाडि अल्लिय शांततॆयन्नु भंगगॊळिसिदुदु (12-58). बाळॆय वनदल्लि निद्रिसुत्तिद्द हनुमंतनु भीमन शंखनादवन्नु केळि ऎच्चॆत्तु, बालवन्नु नॆलक्कॆ बडियलु आ शब्धवु ऎल्लिंद बंदितॆंदु हुडुकुत्ता भीमनु हनुमंतनन्नु नोडि, हत्तिरहोगि सिंहनादगैदुदु (59-73). हनुमंतनु भीमन कृत्यगळन्नु उपेक्षिसि, मनुष्यरु बरबारद आ प्रदेशदिंद हिंदिरुगबेकॆंदु हेळुवुदु (74-81).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+घटोत्कचन सहायदिंद पांडवरु गंधमादनवन्नेरुवुदु (1-10). नर-नारायणर आश्रम वर्णनॆ; अल्लि पांडवरु नॆलॆसिदुदु (11-43).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +44,13 @@ title_full = "145 घटोत्कच और उसके साथियो�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'O Bhima, let this mighty and heroic Rakshasa chief, thy legitimate son, devoted to us, and truthful, and conversant with virtue carry (his) mother (Draupadi) without delay. And, O possessor of dreadful prowess, depending on the strength of thy arms, I shall reach the Gandhamadana, unhurt, together with Panchala's daughter.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भीम! निन्न औरस पुत्रनू नम्म मेलॆ भक्तियुळ्ळवनू आद ई धर्मज्ञ बलवंत शूर राक्षसपुंगवनु सद्य तन्न तायियन्नु ऎत्ति कॊळ्ळलि.
+
+भीम! निन्न बलदिंदलू अतिभयंकरवाद पराक्रमदिंदलू नावु पांचालियॊडनॆ एनू कष्टपडदे गंधमादनक्कॆ होगुत्तेवॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -82,6 +99,11 @@ _युधिष्ठिर बोले—_ अत्यन्त भयान
 Vaisampayana said, "Hearing the words of his brother, that tiger among men, Bhimasena, commanded his son, Ghatotkacha, represser of foes, saying, 'O invincible son of Hidimva, this thy mother hath been sorely tired.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अण्णन मातन्नु स्वीकरिसिद नरव्याघ्र भीमसेननु तन्न मग शत्रुकर्शन घटोत्कचनिगॆ आदेशवन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातुर्वचनमाज्ञाय भीमसेनो घटोत्कचम् ।  
@@ -112,6 +134,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“हिडिंबॆय मगने! सोलन्ने अरियद निन्न तायियु आयासगॊंडिद्दाळॆ. मगू! नीनादरो बलशालियागिद्दीयॆ मत्तु बेकादल्लिगॆ होगबल्लॆ. इवळन्नु ऎत्तिकॊंडु आकाशदल्लि होगु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हैडिम्बेय परिश्रान्ता तव मातापराजित।  
@@ -138,6 +165,11 @@ _भीमसेन बोले—_ अपराजित और आकाश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निनगॆ मंगळवागलि! अवळन्नु निन्न हॆगलमेलॆ ऎत्ति कुळ्ळिरिसिकॊंडु नम्मॆल्लर मध्यॆ, अवळिगॆ तॊंदरॆयागदंतॆ हॆच्चु मेलॆ होगदे कॆळगिनिंदले हारुत्ता होगु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -166,6 +198,11 @@ _भीमसेन बोले—_ अपराजित और आकाश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+घतोत्कचनु हेळिदनु: “नानॊब्बने धर्मराजनन्नू, धौम्यनन्नू, राजपुत्रियन्नू मत्तु नकुल सहदेवरन्नू ऎत्तिकॊंडु होगबल्लॆ. इंदु सहायविरुवुदरिंद ननगेनु?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मराजं च धौम्यं च कृष्णां च यमजौ तथा।  
@@ -193,6 +230,11 @@ _घटोत्कच बोला—_ अनघ! मैं अकेला र
 Thou art, again, strong and capable of going wherever thou likest. Do thou therefore, O ranger of the skies, carry her. May prosperity attend thee! Taking her on thy shoulders, thou shalt go in our company, adopting a course not far overhead,--so that thou mayst not render her uneasy.' Thereat, Ghatotkacha said, 'Even single-handed, I am able to carry Yudhishthira the just, and Dhaumya, and Krishna, and the twins--and what wonder then that I shall to-day carry them, when I have others to assist me?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ हेळि आ घटोत्कचनु इतररु पांडवरन्नु हॊत्तुकॊळ्ळलु तानु कृष्णॆयन्नु ऎत्तिकॊंडु पांडवर मध्यदल्लि हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा ततः कृष्णामुवाह स घटोत्कचः।  
@@ -212,6 +254,11 @@ Thou art, again, strong and capable of going wherever thou likest. Do thou there
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अमितद्युति लोमशनु तन्नदे आत्म प्रभावदिंद ऎरडनॆय भास्करनो ऎन्नुवंतॆ सिद्धर मार्गदिंद होदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +287,11 @@ And, O sinless one, hundreds of other heroic (Rakshasas), capable of moving thro
 Vaisampayana said, "Saying this, Ghatotkacha carried Krishna in the midst of the Pandavas, and the other (Rakshasas) also began to carry the Pandavas. And by virtue of his native energy, Lomasa of incomparable effulgence moved along the path of the Siddhas, like unto a second sun. And at the command of the lord of the Rakshasas, those Rakshasas of terrific prowess began to proceed, bearing all the other Brahmanas, and beholding many a romantic wood. And they proceeded towards the gigantic jujube tree. And carried by the Rakshasas of great speed, proceeding at a rapid pace, the heroes passed over longextending ways quickly, as if over short ones.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमपराक्रमिगळाद राक्षसरु तम्म राक्षसेंद्रन आज्ञॆयंतॆ आ इल्ल ब्राह्मणरन्नू ऎत्तिकॊंडु होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणांश्चापि तान्‌ सर्वान् समुपादाय राक्षसाः।  
@@ -259,6 +311,11 @@ Vaisampayana said, "Saying this, Ghatotkacha carried Krishna in the midst of the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ रमणीयवागिरुव वन-उपवनगळन्नु नोडुत्ता अवरु विशाल बदरिय कडॆ हॊरटरु. महावेगदल्लि होगुत्तिरुव आ महाबलशाली वीर राक्षसरन्नेरि अवरु तुंबा दूरवन्नु स्वल्पवे समयदल्लि प्रयाणिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -318,6 +375,11 @@ And on their way they saw various tracts crowded with Mlechchha people, and cont
 And they also saw hillocks teeming with various minerals, thronged with Vidyadharas, inhabited on all sides by monkeys and Kinnaras and Kimpurushas, and Gandharvas, and filled with peacocks, and chamaras, and apes, and rurus, and bears, and gavayas, and buffaloes, intersected with a network of rivulets, and inhabited by various birds and beasts, and beautified by elephants, and abounding in trees and enraptured birds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु म्लेच्छगुंपुगळ देशगळन्नू, अनेक रत्नगळ गणिगळन्नू, नाना धातुगळन्नु हॊंदिद्द गिरिपादगळन्नू नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देशान् म्लेच्छजनाकीर्णान्‌ नानारत्नाकरायुतान् ।  
@@ -372,6 +434,11 @@ And they also saw hillocks teeming with various minerals, thronged with Vidyadha
 After having thus passed many countries, and also the Uttarakurus, they saw that foremost of mountains, the Kailasa, containing many wonders.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु विद्याधर गुंपुगळिंद कूडिद्द, वानर किन्नररिंद कूडिद्द, हागॆये किंपुरुषरू गंधर्वरू सेरिद्द, नदिगळ जालगळिंद कूडिद्द, नानापक्षिकुलगळिंद कूडिद्द, नाना विधद मृगगळु बरुत्तिद्द, मंगगळिंद शोभितगॊंडिद्द बहळष्टु प्रदेशगळन्नु, मत्तु उत्तर कुरुवन्नू दाटि विविधाश्चर्यगळन्नुळ्ळ उत्तम कलास पर्वतवन्नु कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नदीजालसमाकीर्णान् नानापक्षियुतान् बहून् ।  
@@ -409,6 +476,11 @@ After having thus passed many countries, and also the Uttarakurus, they saw that
 And by the side of it, they beheld the hermitage of Nara and Narayana, with celestial trees bearing flowers and fruits in all seasons.
 
 And they also beheld that beautiful jujube of round trunk. And it was fresh; and of deep shade; and of excellent beauty; and of thick, soft and sleek foliage; and healthful; and having gigantic boughs; and wide-spreading; and of incomparable lustre; and bearing full-grown, tasteful, and holy fruits dropping honey. And this celestial tree was frequented by hosts of mighty sages, and was always inhabited by various birds maddened with animal spirits.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदे प्रदेशदल्लि सदा फलपुष्पगळन्नु नीडुव मरगळु बॆळॆदु निंतिद्द नर-नारायणर आश्रमवन्नू कंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -456,6 +528,11 @@ And they also beheld that beautiful jujube of round trunk. And it was fresh; and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दुंडनॆय बुडवुळ्ळ, मनोरमवाद, तॆळुरॆंबॆगळिंद दट्ट नॆरळन्नु नीडुत्तिद्द, ऎल्लॆडॆयू कांतियन्नु हॊंदिद्द, दट्ट मृदु चिगुरॆलॆगळन्नु हॊंदिद्द, विस्तारवाद भारिरॆंबॆगळन्नु हॊंदिद्द, सुंदरवाद, तुंबा कांतियुक्तवाद, गळित हण्णुगळ गॊंचलुगळिंद सिहियु सुरियुत्तिरुव, सदा दिव्य महर्षिगणगळिंद पूजितवाद बदरी वृक्षवन्नु कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशालशाखां विस्तीर्णामतिद्युतिसमन्विताम् ।  
@@ -483,6 +560,11 @@ And they also beheld that beautiful jujube of round trunk. And it was fresh; and
 <details><summary>Ganguli</summary>
 
 And it grew at a spot devoid of mosquitoes and gad-flies, and abounding in fruits and roots and water, and covered with green grass, and inhabited by the celestials and the Gandharvas, and of smooth surface, and naturally healthful, and beauteous and cool and of delicate feel.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदरल्लि सदा मदभरित चिलिपिलिगुट्टुत्तिद्द नानारीतिय पक्षिसंकुलगळिद्दवु. आ प्रदेशदल्लि सॊळ्ळॆगळागली नॊणगळागली इरलिल्ल. अल्लि बहळष्टु गॆड्डॆगळु, हण्णुगळु मत्तु नीरु दॊरॆयुत्तित्तु. एरिळितगळिल्लद स्वाभाविकवागिये हितवागिरुव सुंदरवागिरुव नीलिबण्णद हुल्लुगावल प्रदेशक्कॆ देवगंधर्वरु बरुत्तिद्दरु. अल्लि मुळ्ळुगळिरलिल्ल मत्तु आ प्रदेशदल्लि स्वल्पवे मंजु बीळुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -525,6 +607,11 @@ And it grew at a spot devoid of mosquitoes and gad-flies, and abounding in fruit
 Having reached that (tree) together with those bulls among Brahmanas, the high-souled ones gently alighted from the shoulders of the Rakshasas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदर हत्तिर बंदु आ महात्मरू मत्तु ब्राह्मणर्षभरू ऎल्लरू निधानवागि राक्षसर भुजगळिंद कॆळगिळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामुपेत्य महात्मानः सह तैर्ब्राह्मणर्षभैः।  
@@ -550,6 +637,11 @@ Having reached that (tree) together with those bulls among Brahmanas, the high-s
 Then in company with those bulls among the twice-born ones, the Pandavas beheld that romantic asylum presided over by Nara and Narayana; devoid of gloom; and sacred; and untouched by the solar rays; and free from those rubs, viz. hunger, and thirst, heat and cold, and removing (all) sorrow; and crowded with hosts of mighty sages; and adorned with the grace proceeding from the Vedas, Saman, Rich, and Yajus; and, O king, inaccessible to men who have renounced religion; and beautified with offerings, and homas; and sacred; and well-swept and daubed; and shining all around with offerings of celestial blossoms;
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अनंतर पांडवरु द्विजपुंगवर सहित आ पुण्य नर-नारायणर आश्रमवन्नु नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तमाश्रमं रम्यं नरनारायणाश्रितम् ।  
@@ -570,6 +662,11 @@ Then in company with those bulls among the twice-born ones, the Pandavas beheld 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ पुण्य क्षेत्रदल्लि सूर्यन किरणवु तलुपदे इद्दरू कत्तलॆयॆन्नुवुदे इरलिल्ल. अ प्रदेशवु हसिवु, बायारिकॆ, शीत, सॆखॆगळिंद वर्जितवागित्तु मत्तु शोकवन्नु नाशगॊळिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमसा रहितं पुण्यमनामृष्टं रवेः करैः।  
@@ -589,6 +686,11 @@ Then in company with those bulls among the twice-born ones, the Pandavas beheld 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि महर्षिगळ गुंपुकट्टित्तु मत्तु ब्रह्मन कांतियिंद तुंबित्तु. महाराज! धर्म बहिष्कृत मनुष्यरिगॆ अल्लिगॆ प्रवेशवु बहळ कष्टकरवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -621,6 +723,11 @@ Then in company with those bulls among the twice-born ones, the Pandavas beheld 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ आश्रमदल्लि नलिहरण, होम, अर्चनॆगळू-सम्मार्जन अनुलेपनादिगळू अनवरतवागि नडॆयुत्तिद्दवु. दिव्य पुष्पहारगळिंद यावागलू अलंकरिसल्पडुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलिहोमार्चितं दिव्यं सुसम्मृष्टानुलेपनम् ।  
@@ -646,6 +753,11 @@ Then in company with those bulls among the twice-born ones, the Pandavas beheld 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशाल स्रुक्-स्रुव-बांडादिगळु सदा सिद्दवागिरुव सुंदर अग्न्यागारगळिद्दवु. दॊड्ड दॊड्ड नीरिन कलशगळु शोभिसुत्तिद्दवु. सर्वभूतगळिगू आश्रयदायकवाद आ आश्रमवु ब्रह्मघोषदिंद मॊळगुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशालैरग्निशरणैः स्रुग्भाण्डैराचितं शुभैः ।  
@@ -670,6 +782,11 @@ Then in company with those bulls among the twice-born ones, the Pandavas beheld 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ दिव्याश्रमवु ऎल्लरिगू आश्रयणीयवू, श्रमवन्नु होगलाडिसुवंतहुदू आगित्तु. कांतियिंद कूडिद्द आश्रमवु देवतॆगळु सदाकाल होगि बरुत्तिद्दुदरिंद इन्नू शोभायमानवागि काणुत्तित्तु. फलमूलगळन्नु तिंदुकॊंडु, जितेंद्रियरागिरुव, नारुडुगॆ मत्तु कृष्णाजिनगळन्नु धरिसिद्द, सूर्य मत्तु अग्नियर तेजोसमानराद, तपस्सिनिंद आत्मज्ञानवन्नु पडॆदिद्द, मोक्षपरराद  महर्षिगळिंद मत्तु नियतेंद्रियराद यतिगळिंद, ब्रह्मभूतराद महाभागरिंद मत्तु ब्रह्मवादिगळिंद तुंबिकॊंडित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -704,6 +821,13 @@ Then in company with those bulls among the twice-born ones, the Pandavas beheld 
 <details><summary>Ganguli</summary>
 
 and spread over with altars of sacrificial fire, and sacred ladles and pots; and graced with large water-jars, and baskets and the refuge of all beings; and echoing with the chanting of the Vedas; and heavenly: and worthy of being inhabited; and removing fatigue; and attended with splendour and of incomprehensible merit; and majestic with divine qualities. And the hermitage was inhabited by hosts of great sages, subsisting on fruits and roots; and having their senses under perfect control; and clad in black deer-skins; and effulgent like unto the Sun and Agni; and of souls magnified by asceticism and intent on emancipation; and leading the Vanaprastha mode of life; and of subdued senses; and identified with the Supreme Soul; and of high fortune; and reciting Vaidic hymns. Then having purified himself and restrained his senses, that son of Dharma, the intelligent Yudhishthira of exceeding energy, accompanied by his brothers, approached those sages. And all the great sages endued with supernatural knowledge, knowing Yudhishthira arrived, received him joyfully. And those sages engaged in the recitation of the Vedas, and like unto fire itself, after having conferred blessings on Yudhishthira, cheerfully accorded him fitting reception. And they gave him clean water and flowers and roots.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धीमंत धर्मपुत्र युधिष्ठिरनु तन्न तम्मंदिरॊडनॆ आ महातेजस्वि ऋषिगळ बळि नियतनागि, शुचियागि होदनु.
+
+दिव्यज्ञानवन्नु हॊंदिद्द आ ऎल्ल महर्षिगळू बरुत्तिद्द युधिष्ठिरनन्नु नोडि भेटियागि सुप्रीतरादरु. स्वाध्यायनिरतराद अवरु अवरिगॆ आतिथ्यवन्नू आशीर्वादगळन्नू नीडिदरु. अग्निसमानराद अवरु प्रीतियिंद अवनन्नु विधिपूर्वकवागि शुद्धीकरिसिद नीरिनिंद मत्तु पुष्प, मूल, फलगळिंद सत्करिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -750,6 +874,11 @@ and spread over with altars of sacrificial fire, and sacred ladles and pots; and
 And Yudhishthira the just received with regard the things gladly offered for his reception by the great sages.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मपुत्र युधिष्ठिरनू आ महर्षिगळ सत्कारवन्नु विनयदिंद मत्तु प्रीतियिंद स्वीकरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तैः प्रीत्याथ सत्कारमुपनीतं महर्षिभिः।  
@@ -775,6 +904,11 @@ And Yudhishthira the just received with regard the things gladly offered for his
 <details><summary>Ganguli</summary>
 
 And then, O sinless one, Pandu's son together with Krishna and his brothers, and thousands of Brahmanas versed in the Vedas and the Vendangas, entered into that holy hermitage, like unto the abode of Sukra and pleasing the mind with heavenly odours and resembling heaven itself and attended with beauty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णॆयॊडनॆ आ अनघ अच्युत पांडवनु तन्न तम्मंदिरॊडनॆ मत्तु वेदवेदांग पारंगतराद ब्राह्मणरॊडनॆ संतोषदिंद स्वर्गदंतिद्द, इंद्रन अरमनॆयंतिद्द, दिव्यगंधगळिंद मनोहरवाद पुण्यकर सुंदर अश्रमवन्नु प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -804,6 +938,15 @@ And then, O sinless one, Pandu's son together with Krishna and his brothers, and
 There the pious (Yudhishthira) beheld the hermitage of Nara and Narayana, beautified by the Bhagirathi and worshipped by the gods and the celestial sages.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि आ धर्मात्मनु देवदेवर्षिपूजित भागीरथियिंद शोभितवाद मधुवन्नु सुरिसुव हण्णुगळुळ्ळ दिव्य महर्षिगणसेवित नर-नारायणर आस्थानवन्नु नोडिदनु. ब्राह्मणर सहित आ महात्मनु अदर बळि होगि अल्लि वसतिमाडिदनु.
+
+नाना द्विजगणगळिंद कूडिद मैनाकद बंगारद शिखरवन्नु, सुंदर बिंदुसरोवरवन्नु, सुतीर्थ, मंगळकर, तण्णगिन शुद्ध नीरिन भागीरथियन्नु, नोडुत्ता मणिगळंतॆ चिगुरुगळन्नुळ्ळ मरगळिंद शोभिसुत्तिद्द आ अश्रमदल्लि नॆलसिदरु.
+
+मनस्सिगॆ संतोषवन्नु हॆच्चिसुव दिव्य पुष्पगळ हासिगॆयन्नु नोडुत्ता आ महात्म पांडवरु अल्लि विहरिसिदरु. अल्लि पुनः पुनः देवतॆगळिगू पितृगळिगू तर्पणगळन्नु नीडुत्ता ब्राह्मणरॊडनॆ आ वीर पुरुषर्षभरु वासिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रापश्यत धर्मात्मा देवदेवर्षिपूजितम् ।  
@@ -831,6 +974,11 @@ There the pious (Yudhishthira) beheld the hermitage of Nara and Narayana, beauti
 <details><summary>Ganguli</summary>
 
 And seeing that hermitage inhabited by the Brahmarshis and containing fruits dropping honey, the Pandavas were filled with delight. And having reached that place, the high-souled ones began to dwell with the Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमरप्रभराद आ नरव्याघ्र पांडवरु द्रौपदिय विचित्र आटगळन्नु नोडुत्ता अल्लि रमिसिदरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -875,6 +1023,11 @@ And seeing that hermitage inhabited by the Brahmarshis and containing fruits dro
 There beholding the holy lake Vinda, and the mountain Mainaka, of golden summits and inhabited by various species of birds, the magnanimous ones lived happily with joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ªÉÊ±वैशंपायननु हेळिदनु: “अल्लि आ वीर पुरुषव्याघ्र पांडवरु विहरिसुत्ता रंजिसिकॊळ्ळुत्ता अत्यंत शुचियागिद्दुकॊंडु धनंजयनन्नु नोडुव आकांक्षॆयिंद आरु रात्रिगळन्नु कळॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आलोकयन्तो मैनाकं नानाद्विजगणायुतम् ।  
@@ -900,6 +1053,11 @@ There beholding the holy lake Vinda, and the mountain Mainaka, of golden summits
 <details><summary>Ganguli</summary>
 
 The son of Pandu together with Krishna took pleasure in ranging excellent and captivating woods, shining with flowers of every season; beauteous on all sides with trees bearing blown blossoms; and bending down with the weight of fruits and attended by the numerous male kokilas and of glossy foliage; and thick and having cool shade and lovely to behold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनोज्ञवाद, सर्वभूतगळिगू मनोरमवाद, आ श्रेष्ठ काननदल्लि, हूगळ गॊंचलुगळिंद तूगुत्तिद्द, हण्णिन भारदिंद बागिनिंतिद्द मरगळिंद शोभितवाद, ऎल्लॆल्लू सुंदरवागिद्द, गंडुकोगिलॆगळ कूगिनिंद तुंबिद्द, दट्टवाद चिगुरॆलॆगळिंद कूडिद्द, मनोरम तण्णगिन नॆरळन्नु हॊंदिद्द, तिळिनीरिन विचित्र सरोवरगळिंद कूडिद्द, कमलगळिंद मत्तु तावरॆगळिंद ऎल्लॆडॆयू हॊळॆयुत्तिद्द सुंदर रूपगळन्नु नोडुत्ता अल्लि पांडवरु रमिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -967,6 +1125,11 @@ The son of Pandu together with Krishna took pleasure in ranging excellent and ca
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि पुण्यवाद सुवासनॆयन्नु हॊत्त संतोषवन्नु नीडुव मंदमारुतवु द्रौपदियॊंदिगॆ पांडवरन्नू ब्राह्मणरन्नू आह्लादगॊळिसि बीसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्यगन्धःसुखस्पर्शो ववौ तत्र समीरणः।  
@@ -1027,6 +1190,11 @@ And hard by the gigantic jujube, the mighty son of Kunti saw the Bhagirathi of e
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पूर्वोक्त विशाल बदरीवृक्षके समीप उत्तम तीर्थोंसे सुशोभित शीतल जलवाली भागीरथी गंगा बह रही थी, उसमें सुन्दर कमल खिले हुए थे। उसके घाट मणियों और मूँगोंसे आबद्ध थे। अनेक प्रकारके वृक्ष उसके तटप्रान्तकी शोभा बढ़ा रहे थे। वह दिव्य पुष्पोंसे आच्छादित हो हृदयके हर्षोल्लासकी वृद्धि कर रही थी। उसका दर्शन करके महात्मा पाण्डवोंने उस अत्यन्त दुर्गम देवर्षिसेवित प्रदेशमें भागीरथीके पवित्र जलमें स्थित हो परम पवित्रताके साथ देवताओं, ऋषियों तथा पितरोंका तर्पण किया। इस प्रकार प्रतिदिन तर्पण और जप आदि करते हुए वे पुरुषश्रेष्ठ कुरुकुल-शिरोमणि वीर पाण्डव वहाँ ब्राह्मणोंके साथ रहने लगे। देवताओंके समान कान्तिमान् नरश्रेष्ठ पाण्डव वहाँ द्रौपदीकी विचित्र क्रीड़ाएँ देखते हुए सुखपूर्वक रमण करने लगे॥५०—५४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि गंधमादनप्रवेशवॆंब नूरानल्वत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

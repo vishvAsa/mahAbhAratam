@@ -14,6 +14,11 @@ title_full = "155 भयंकर उत्पात देखकर युध�
 
 भयंकर उत्पात देखकर युधिष्ठिर आदिकी चिन्ता और सबका गन्धमादन-पर्वतपर सौगन्धिकवनमें भीमसेनके पास पहुँचना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भिरुगाळि बीसलु युधिष्ठिरनु भीमनन्नु काणदे द्रौपदियन्नु केळिदुदु (1-9). द्रौपदियिंद विषयवन्नु तिळिद युधिष्ठिरनु घटोत्कचन सहायदिंद भीमनिद्दल्लिगॆ होगि राक्षसरन्नु संतविसिदुदु (10-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "155 भयंकर उत्पात देखकर युध�
 Vaisampayana said, "Then, O best of the Bharatas, Bhima began to collect those rare unearthly, variegated and fresh flowers in abundance.
 
 "And it came to pass that a high and violent wind, piercing to the touch, and blowing about gravels, arose, portending battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ªÉÊ±Àवैशंपायननु हेळिदनु: “अनंतर भरतर्षभनु आ महामौल्यद, बहुरूपगळ, धूळिल्लद तुंबा दिव्य पुष्पगळन्नु ऒट्टुमाडिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 And frightful meteors began to shoot, with thundering sounds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग शीघ्रवागि बीसुव, धूळन्नु मेलक्कॆत्ति हाकुव, तागिदरॆ कॊरॆयुव, संग्रामद सुळिवन्नु कॊडुव भिरुगाळियु बीसतॊडगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वायुर्महान् शीघ्रो नीचैः शर्करकर्षणः।  
@@ -85,6 +100,11 @@ And frightful meteors began to shoot, with thundering sounds.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाप्रभॆयुळ्ळ अतिदॊड्ड उल्कॆयॊंदु आ भिरुगाळियल्लि बिद्दितु. अदरिंदागि सूर्यनु तन्न प्रभॆयन्नु कळॆदुकॊंडनु मत्तु ऎल्लॆडॆयू कत्तलॆयु आवरिसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -111,6 +131,11 @@ And frightful meteors began to shoot, with thundering sounds.
 And being enveloped by darkness, the sun became pale, his rays being obscured.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमनु आ विक्रमकार्यवन्नॆसगुत्तिरलु भयंकरवाद सुंटरगाळियु बीसिबंदु भूमियन्ने अडुगिसितु मत्तु धूळिन मळॆयन्नु सुरिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्घातश्चाभवद् भीमो भीमे विक्रममास्थिते।  
@@ -134,6 +159,11 @@ And being enveloped by darkness, the sun became pale, his rays being obscured.
 <details><summary>Ganguli</summary>
 
 And on Bhima displaying his prowess, dreadful sounds of explosion rang through the sky. And the earth began to tremble, and dust fell in showers. And the points of the heavens became reddened. And beasts and birds began to cry in shrill tones. And every thing became enveloped in darkness; and nothing could be distinguished. And other evil omens besides these appeared there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आकाशवु कॆंपायितु, मृगपक्षिगळु चीराडिदवु, ऎल्लकडॆयू कत्तलॆयु आवरिसितु मत्तु एनू काणिसुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -163,6 +193,15 @@ And on Bhima displaying his prowess, dreadful sounds of explosion rang through t
 <details><summary>Ganguli</summary>
 
 Witnessing these strange phenomena, Dharma's son Yudhishthira, the foremost of speakers, said, 'Who is it that will overcome us? Ye Pandavas who take delight in battle, good betide you! Do ye equip yourselves. From what I see, I infer that the time for the display of our prowess hath drawn nigh'. Having said this, the king looked around.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ अद्भुतवन्नु नोडि मातनाडुववरल्लि श्रेष्ठ धर्मपुत्र युधिष्ठिरनु हेळिदनु: “यारो नम्मन्नु धाळियिडुत्तिद्दारॆ.
+
+सुरक्षितरागिरि! युद्धदुर्मद पांडवरे! सिद्धरागिरि! काणुत्तिरुवुदन्नु नोडिदरॆ पराक्रमदल्लि नावे मेलागुत्तेवॆ ऎंदु तोरुत्तदॆ!”
+
+हीगॆ हेळिद राजनु सुत्तलू नोडिदनु. आग धर्मराज युधिष्ठिरनु भीमनन्नु काणलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -203,6 +242,11 @@ Then not finding Bhima, that represser of foes, Dharma's son, Yudhishthira, enqu
 Portending some great danger, these omens have appeared all around, indicating a fearful battle.' When Yudhishthira said this, his beloved queen, the high-minded Krishna of sweet smiles, answered him, in order to remove his anxiety.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अरिंदमनु अल्लि हत्तिरदल्लि निंतिद्द कृष्णॆ मत्तु यमळरल्लि तन्न तम्म महायुद्धदल्लि भयंकरवागि होराडुव भीमन कुरितु केळिदनु
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपश्यमानो भीमं तु धर्मपुत्रो युधिष्ठिरः।  
@@ -225,6 +269,13 @@ Portending some great danger, these omens have appeared all around, indicating a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“पांचाली! भीमनु एनन्नादरू माडलु बयसिदने? अथवा आ साहसप्रिय वीरनु एनादरू साहसकृत्यवन्नु माडिदने?
+
+याकॆंदरॆ अकस्मात्तागि ऎल्लॆडॆयल्लियू कंडुबरुव तीव्र भयवन्नुंटुमाडुव ई उत्पातगळु महा समरवन्नु सूचिसुत्तवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतवानपि वा वीरः साहसं साहसप्रियः।  
@@ -245,6 +296,11 @@ Portending some great danger, these omens have appeared all around, indicating a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग मातनाडुव मनस्विनी प्रितिय राणि, चारुहासिनि कृष्णॆयु तन्न प्रियनिगॆ संतोषगॊळिसलु हेळिदळु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -279,6 +335,13 @@ Portending some great danger, these omens have appeared all around, indicating a
 'O king, that Saugandhika lotus which to-day had been brought by the wind. I had out of love duly shown unto Bhimasena; and I had also said unto that hero, If thou canst find many of this species, procuring even all of them, do thou return speedily,--O Pandava, that mighty armed one, with the view of gratifying my desire, may have gone towards the north-east to bring them.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! इंदु ननगॆ संतोषवन्नु नीडिद, गाळियल्लि तेलिबंद सौगंधिका पुष्पगळन्नु तरलु भीमसेननिगॆ ऒप्पिसिद्दॆ.
+
+ऒंदु वेळॆ अंथह पुष्पगळन्नु इन्नू हॆच्चिन संख्यॆगळल्लि कंडरॆ शीघ्रवागि अवुगळॆल्लवन्नू तरलु आ वीरनिगॆ हेळिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् तत् सौगन्धिकं राजन्नाहृतं मातरिश्वना।  
@@ -300,6 +363,11 @@ _द्रौपदी बोली—_ राजन्! आज जो सौग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ननगॆ प्रियवादुदन्नु माडलु आ महाबाहु पांडवनु अवुगळन्नु तरलु ईशान्यदिक्किगॆ निजवागियू होगिरबहुदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -324,6 +392,11 @@ _द्रौपदी बोली—_ राजन्! आज जो सौग
 <details><summary>Ganguli</summary>
 
 Having heard these words of hers, the king said unto twins, 'Let us together follow the path taken by Vrikodara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळ मातुगळन्नु केळिदॊडनॆये राजनु यमळरिगॆ हेळिदनु: “हागिद्दरॆ नावु कूडले वृकोदर भीमनु होदल्लिगॆ ऒट्टिगे होगोण.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -351,6 +424,11 @@ Having heard these words of hers, the king said unto twins, 'Let us together fol
 Let the Rakshasas carry those Brahmanas that are fatigued and weak. O Ghatotkacha, O thou like unto a celestial, do thou carry Krishna. I am convinced and it is plain that Bhima hath dived into the forest; for it is long since he hath gone, and in speed he resembleth the wind, and in clearing over the ground, he is swift like unto Vinata's son, and he will ever leap into the sky, and alight at his will. O Rakshasas, we shall follow him through your prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राक्षसरु यारॆल्ल आयासगॊंडिद्दारो, कृशरागिद्दारो अंथह ब्राह्मणरन्नु हॊत्तुकॊंडु होगलि, मत्तु घटोत्कच, अमररंतिरुव नीनु कृष्णॆ द्रौपदियन्नु ऎत्तिकॊंडु होगु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वहन्तु राक्षसा विप्रान्‌ यथाश्रान्तान्‌ यथाकृशान्।  
@@ -372,6 +450,13 @@ Let the Rakshasas carry those Brahmanas that are fatigued and weak. O Ghatotkach
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वेगदल्लि वायुविन समनागिरुव भीमनु होगि बहळ समयवागिरुवुदरिंद खंडितवागियू अवनु बहळ दूर होगिद्दानॆ ऎंदु ननगन्निसुत्तदॆ.
+
+अवनु भूमियल्लि गरुडनंतॆ हारिहोगुत्तानॆ. अवनु आकाशदल्लि हारि बेकादल्लि इळियुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +485,11 @@ Let the Rakshasas carry those Brahmanas that are fatigued and weak. O Ghatotkach
 He will not at first do any wrong to the Siddhas versed in the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रजनीचर राक्षसरे! निम्म प्रभावदिंद नावु ब्रह्मवादिगळाद सिद्धरन्नु उल्लंघिसुवुदर मॊदले अवनिरुवल्लिगॆ होगोण.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमन्वियाम भवतां प्रभावाद् रजनीचराः।  
@@ -425,6 +515,11 @@ He will not at first do any wrong to the Siddhas versed in the Vedas.
 <details><summary>Ganguli</summary>
 
 O best of the Bharatas, saying, 'So be it,' Hidimava's son and the other Rakshasas who knew the quarter where the lotus lake of Kuvera was situated, started cheerfully with Lomasa, bearing the Pandavas, and many of the Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू “हागॆये आगलि” ऎंदरु. भरतर्षभ! हैडिंबि घटोत्कचन नायकत्वदल्लि कुबेरन सरोवरविरुव स्थळवन्नु अरितिद्द आ राक्षसरु पांडवरन्नू, लोमहर्षणनॊंदिगॆ इतर अनेक ब्राह्मणरन्नू ऎत्तिकॊंडु संतोषदिंद हॊरटरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -467,6 +562,11 @@ O best of the Bharatas, saying, 'So be it,' Hidimava's son and the other Rakshas
 Having shortly reached that spot, they saw that romantic lake covered with Saugandhika and other lotuses and surrounded by beautiful woods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ऎल्लरू ऒट्टिगे होगि अल्लि काडिनल्लि अरळुत्तिरुव कमलगळिंद तुंबिद्द सुमनोहर सरोवरवन्नु कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते सर्वे त्वरिता गत्वा ददृशुः शुभकाननाम्।  
@@ -494,6 +594,11 @@ Having shortly reached that spot, they saw that romantic lake covered with Sauga
 And on its shores they beheld the high-souled and vehement Bhima, as also the slaughtered Yakshas of large eyes, with their bodies, eyes, arms and thighs smashed, and their heads crushed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवरु सरोवरद तीरद मेलॆ निंतिरुव महात्म भीमनन्नु मत्तु अवनिंद निहतराद तॆरद कण्णुगळ यक्षरन्नू कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं च भीमं महात्मानं तस्यास्तीरे मनस्विनम्।  
@@ -515,6 +620,11 @@ And on its shores they beheld the high-souled and vehement Bhima, as also the sl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रजॆगळन्नु नाशगॊळिसुव समयदल्लि अंतक यमनु तन्न दंडवन्नु हेगो हागॆ गदॆयन्नु ऎत्ति हिडिदु नदीतीरदल्लि निंतिद्द भीमनन्नु कंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -541,6 +651,11 @@ And on its shores they beheld the high-souled and vehement Bhima, as also the sl
 And on seeing the high-souled Bhima, standing on the shore of that lake in an angry mood, and with steadfast eyes, and biting his lip, and stationed on the shore of the lake with his mace upraised by his two hands, like unto Yama with his mace in his hand at the time of the universal dissolution.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु कंड धर्मराजनु पुनः पुनः अवनन्नु आलंगिसिदनु मत्तु मृदुवाद मातुगळल्लि केळिदनु: “कौंतेय! इदेनु माडिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजासंक्षेपसमये दण्डहस्तमिवान्तकम् ।  
@@ -564,6 +679,11 @@ And on seeing the high-souled Bhima, standing on the shore of that lake in an an
 <details><summary>Ganguli</summary>
 
 Yudhishthira the just, embraced him again and again, and said in sweet words, 'O Kaunteya, what hast thou done? Good betide thee! If thou wishest to do good unto me, thou shouldst never again commit such a rash act, nor offend the gods.' Having thus instructed the son of Kunti, and taken the flowers those god-like ones began to sport in that very lake. At this instant, the huge-bodied warders of the gardens, equipped with rocks for weapons, presented themselves at the spot.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवरिगॆ अप्रियवाद ई साहसवन्नेकॆ माडिदॆ? ननगॆ संतोषवादुदन्नु माडलु बयसुवॆयादरॆ इंतह कार्यवन्नु पुनः माडबेड!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -609,6 +729,19 @@ And seeing Yudhishthira the just and the great sage Lomasa and Nakula and Sahade
 And with the knowledge of Kuvera, those foremost of Kurus for a short time dwelt pleasantly at that spot on the slopes of the Gandhamadana, expecting Arjuna."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति कौंतेयनन्नु नियंत्रिसि अवरु पद्मगळन्नु ऒट्टुगूडिसिकॊंडु आ सरोवरदल्लि अमररंतॆ विहरिसिदरु.
+
+अदे समयदल्लि आ उद्यानवनद रक्षणॆयल्लिद्द महाकायरु शिलायुधगळन्नु हिडिदु अल्लिगॆ आगमिसिदरु.
+
+भारत! धर्मराजनन्नु, देवर्षि लोमशनन्नु, नकुल सहदेवरन्नु मत्तु इतर ब्राह्मणर्षभरन्नु कंडु अवरॆल्लरू विनयदिंद तलॆबागि नमस्करिसिदरु.
+
+धर्मराजनु आ राक्षसरन्नु संतविसिदाग अवरु शांतरादरु. अनंतर आ कुरूद्धह नरपुंगवरु कुबेरनिगॆ तिळिदिद्दहागॆ अल्लिये कॆल समय उळिदु रमिसिदरु[^bmr_03_153_153_1].”
+
+[^bmr_03_153_153_1]: गोरखपुर संपुटदल्लि ई अध्यायद नंतरद इन्नॊंदु अध्यायदल्लि (अध्याय 156) अशरीरवाणियंतॆ पांडवरु पुनः नरनारायणर आश्रमक्कॆ हिंदिरुगिद विषयविदॆ. पुणॆय संपुटदल्लि इल्लदिरुव ई 21 श्लोकगळन्नु अनुबंध 5रल्लि नीडलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनरेवं न कर्तव्यं मम चेदिच्छसि प्रियम्।  
@@ -628,6 +761,13 @@ And with the knowledge of Kuvera, those foremost of Kurus for a short time dwelt
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘यदि मेरा प्रिय करना चाहते हो तो फिर ऐसा काम न करना।’ भीमसेनको ऐसा उपदेश देकर उन्होंने पूर्वोक्त सौगन्धिक कमल ले लिये और वे देवोपम पाण्डव उसी सरोवरके तटपर इधर-उधर भ्रमण करने लगे। इसी समय शिलाओंको आयुधरूपमें ग्रहण किये, बहुत-से विशालकाय उद्यानरक्षक वहाँ प्रकट हो गये। भारत! उन्होंने धर्मराज युधिष्ठिर, महर्षि लोमश, नकुल-सहदेव तथा अन्यान्य श्रेष्ठ ब्राह्मणोंको विनयपूर्वक नतमस्तक होकर प्रणाम किया। फिर धर्मराज युधिष्ठिरने उन्हें सान्त्वना दी। इससे वे निशाचर (राक्षस) प्रसन्न हो गये। तदनन्तर वे कुरुप्रवर पाण्डव धनाध्यक्ष कुबेरकी जानकारीमें कुछ कालतक वहाँ आनन्दपूर्वक टिके रहे और गन्धमादन पर्वतके शिखरोंपर अर्जुनके आगमनकी प्रतीक्षा करते रहे॥२९—३४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि सौगंधिकाहरणवॆंब नूराऐवत्मूरनॆय अध्यायवु.  
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-2/18, उपपर्वगळु-33/100, अध्यायगळु-450/1995, श्लोकगळु-14731/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

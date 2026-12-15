@@ -14,6 +14,11 @@ title_full = "025 कौरव-पाण्डव-सैनिकोंके �
 
 कौरव-पाण्डव-सैनिकोंके द्वन्द-युद्ध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्वंद्वयुद्धगळु (1-61).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "025 कौरव-पाण्डव-सैनिकोंके �
 <details><summary>Ganguli</summary>
 
 Each resembling Yama or Vaisravana, they proceeded to battle, striking fear into the hearts of the hostile soldiers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “पांडवरु हिंदिरुगिद नंतर मोडगळिंद सूर्यनु हेगो हागॆ द्रोणनु बाणगळिंद मुच्चल्पडलु नमगॆ महा भयवुंटायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवर तीव्र नडॆदाटदिंद ऎद्द धूळु निन्न सैन्यवन्नु संपूर्णवागि मुच्चितु. अदरिंद नमगॆ काणदंतागि, द्रोणनु हतनादनॆंदे नावु भाविसिदॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैश्चोद्‌धूतं रजस्तीव्रमवचक्रे चमूं तव।  
@@ -84,6 +99,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+क्रूर कर्मवन्नु माडलु बयसिद्द आ शूर महेष्वासरन्नु कंडु तक्षणवे दुर्योधननु तन्न सैन्यवन्नु प्रचोदिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -111,6 +131,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नराधिपरे! यथाशक्तियागि, यथोत्साहदिंद, यथासत्ववन्नु बळसि यथायोगवागि पांडवर सेनॆयन्नु तडॆयिरि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाशक्ति यथोत्साहं यथासत्त्वं नराधिपाः।  
@@ -134,6 +159,11 @@ _संजय कहते हैं—_ महाराज! पाण्डव-
 <details><summary>Ganguli</summary>
 
 The Prabhadrakas of the Kamvoja country, numbering six thousand, with upraised weapons, with excellent steeds of diverse hues on their gold-decked cars, with stretched bows and making their foes tremble with their showers of arrows and resolved to die together, followed Dhristadyumna. Excellent steeds of the hue of tawny silk, decked with beautiful chains of gold, cheerfully bore Chekitana. Arjuna's maternal uncle Purujit, otherwise called Kuntibhoja, came borne by excellent steeds of the colour of the rainbow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग निन्न मग दुर्मर्षणनु बाणगळन्नु ऎरचुत्ता द्रोणन जीववन्नु कळॆयलिच्छिसिद भीमनन्नु ऎदुरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -167,6 +197,11 @@ The Prabhadrakas of the Kamvoja country, numbering six thousand, with upraised w
 Steeds of the colour of star-bespangled firmament bore to battle king Rochamana. Steeds of the hue of the red deer, with white streaks over their bodies, bore the Panchala prince Singhasena, the son of Gopati. That tiger among the Panchalas who is known by the name of Janamejaya, had excellent steeds of the hue of mustard flowers. Fleet, gigantic and dark blue steeds decked with chains of gold, with backs of the hue of curd and faces of the hue of the moon, bore with great speed the ruler of the Panchalas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रुद्धनागि युद्धदल्लि मृत्युसमान बाणगळिंद अवनन्नु हॊडॆयलु, भीमसेननू कूड बाणगळिंद अवनन्नु गायगॊळिसिदनु. महातुमुल युद्धवु नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं बाणैरवतस्तार क्रुद्धो मृत्युरिवाहवे।  
@@ -193,6 +228,11 @@ Steeds of the colour of star-bespangled firmament bore to battle king Rochamana.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तम्म यजमानदिंद आज्ञापितराद आ प्राज्ञरु, शूररु, प्रहारिगळु मृत्युभयवन्नु मत्तु अधिकारभयवन्नु तॊरॆदु शत्रुगळॊंदिगॆ युद्धमाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त ईश्वरसमादिष्टाः प्राज्ञाः शूराः प्रहारिणः।  
@@ -212,6 +252,11 @@ Steeds of the colour of star-bespangled firmament bore to battle king Rochamana.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! कृतवर्मनु द्रोणन बळिबरुत्तिद्द शिनिय पुत्र, समिति शोभन, शूर, दायादि (सात्यकि) यन्नु सुत्तुवरॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +281,11 @@ Steeds of the colour of star-bespangled firmament bore to battle king Rochamana.
 <details><summary>Ganguli</summary>
 
 Brave steeds with beautiful heads, (white) as the stalks of reeds, and a splendour resembling that of the firmament or the lotus, bore Dandadhara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु शैनेयनू शैनेयनन्नु कृतवर्मनू मदिसिद आनॆगळंतॆ क्रुद्धरागि क्रुद्धरन्नु तडॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -269,6 +319,11 @@ Brave steeds with beautiful heads, (white) as the stalks of reeds, and a splendo
 Light brown steeds with backs of the hue of the mouse, and with necks proudly drawn up, bore Vyaghradatta to battle. Dark-spotted steeds bore that tiger among men, viz., Sudhanwan, the prince of Panchala.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उग्रधन्वि सैंधवनु द्रोणन कडॆ बरुत्तिद्द शरगळ मळॆयन्नु सुरिसुत्तिद्द महेष्वास क्षत्रधर्मनन्नु तडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैन्धवः क्षत्रवर्माणमायान्तं निशितैः शरैः।  
@@ -292,6 +347,11 @@ Light brown steeds with backs of the hue of the mouse, and with necks proudly dr
 <details><summary>Ganguli</summary>
 
 Of fierce impetuosity resembling that of Indra's thunder, beautiful steeds of the hue of Indragopakas, with variegated patches, bore Chitrayudha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्रुद्धनाद क्षत्रधर्मनु सिंधुपतिय केतन-कार्मुकगळन्नु तुंडुमाडि अनेक नाराचगळिंद अवन सर्व मर्मगळिगॆ हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -325,6 +385,11 @@ Of fierce impetuosity resembling that of Indra's thunder, beautiful steeds of th
 Decked with golden chains, steeds whose bellies were of the hue of the Chakravaka bore Sukshatra, the son of the ruler of the Kosalas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृतहस्तनाद सैंधवनु इन्नॊंदु धनुस्सन्नु तॆगॆदुकॊंडु ऎल्लवू लोहमयवाद शरगळिंद रणदल्लि क्षत्रधर्मनन्नु हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथान्यद् धनुरादाय सैन्धवः कृतहस्तवत्।  
@@ -344,6 +409,11 @@ Decked with golden chains, steeds whose bellies were of the hue of the Chakravak
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवरिगोस्करवागि युद्धमाडुत्ता द्रोणन कडॆ बरुत्तिद्द अण्ण शूर महारथ युयुत्सुवन्नु सुबाहुवु प्रयत्निसि तडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +438,11 @@ Decked with golden chains, steeds whose bellies were of the hue of the Chakravak
 <details><summary>Ganguli</summary>
 
 Beautiful and tall steeds of variegated hue and gigantic bodies, exceedingly docile, and decked with chains of gold, bore Satyadhriti accomplished in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदरिंद क्रुद्धनाद युयुत्सुवु पीतवर्णद ऎरडु निशित क्षुरगळिंद धनुर्बाणयुक्तवागिद्द परिघगळंतिद्द अवर ऎरडु भुजगळन्नू कत्तरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -395,6 +470,11 @@ Beautiful and tall steeds of variegated hue and gigantic bodies, exceedingly doc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रक्षुब्ध सागरवन्नु दडवु तडॆयुवंतॆ पांडवश्रेष्ठ, धर्मात्म, राजा युधिष्ठिरनन्नु मद्रराजनु तडॆहिडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -427,6 +507,11 @@ Mighty steeds of gigantic size, of the Aratta breed, bore the mighty-armed Vriha
 "Bharadwaja's son, however, O monarch, surpassed all the warriors in splendour. His standard, with a black deer-skin waving on its top and the beautiful water-pot, O monarch, that it bore, looked exceedingly beautiful. And Bhimasena's standard, bearing the device of a gigantic lion in silver with its eyes made of lapis lazuli, looked exceedingly resplendent. The standard of Yudhishthira of great energy, bearing the device of a golden moon with planets around it, looked very beautiful. Two large and beautiful kettle-drums, called Nanda and Upananda, were tied to it. Played upon by machinery, these produced excellent music that enhanced the delight of all who heard it. For terrifying the foe, we beheld that tall and fierce standard of Nakula, placed on his car bearing the device of a Sarabha with its back made of gold. A beautiful silver swan with bells and banner terrible to look at and enhancing the grief of the foe, was seen on Sahadeva's standard. The standards of the five sons of Draupadi bore on them the excellent images of Dharma, Marut, Sakra, and the twin Aswins. On the car, O king, of the youthful Abhimanyu was an excellent standard that bore a golden peacock, which was bright as heated gold. On Ghatotkacha's standard, O king, a vulture shone brightly, and his steeds also were capable of going everywhere at will, like those of Ravana in days of yore. In Yudhishthira's hands was the celestial bow called Mahendra; and in the hands of Bhimasena, O king, was the celestial bow called Vayavya. For the protection of the three worlds Brahman created a bow. That celestial and indestructible bow was held by Phalguni. The Vaishnava bow was held by Nakula, and the bow called Aswina was held by Sahadeva. That celestial and terrible bow called the Paulastya, was held by Ghatotkacha. The five jewels of bows born by the five sons of Draupadi were the Raudra, the Agneya, the Kauverya, the Yamya, and the Girisa. That excellent and best of bows, called the Raudra, which Rohini's son (Valadeva) had obtained, the latter gave unto the high-souled son of Subhadra, having been gratified with him. These and many other standards decked with gold, were seen there, belonging to brave warriors, all of which enhanced the fear of their foes. The host commanded by Drona, which numbered not a single coward, and in which countless standards rising together seemed to obstruct the welkin, then looked, O monarch, like images on a canvas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन मेलॆ धर्मराजनु अनेक मर्मभेदि बाणगळन्नु ऎरचलु मद्रेशस्तनु अरवत्नाल्कु बाणगळिंद अवनन्नु हॊडॆदु जोरागि गर्जिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं धर्मराजो बहुभिर्मर्मभिद्भिरवाकिरत् ।  
@@ -452,6 +537,11 @@ Mighty steeds of gigantic size, of the Aratta breed, bore the mighty-armed Vriha
 We heard the names and lineage, O king, of brave warriors rushing towards Drona in that battle like to what is heard, O monarch, at a self-choice. [^g7_7_23_3_n1]
 
 [^g7_7_23_3_n1]: The custom, when one warrior attacked another, was invariably to give his name and lineage before striking.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गर्जिसुत्तिद्द अवन केतु मत्तु कार्मुकगळन्नु पांडवश्रेष्ठनु ऎरडु क्षुरगळिंद कत्तरिसलु जनरु जोरागि जयकार माडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -485,6 +575,11 @@ We heard the names and lineage, O king, of brave warriors rushing towards Drona 
 "Then royal Drupada advanced against him at the head of a mighty division.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये राजा बाह्लीकनु तन्न सेनॆयॊंदिगॆ बरुत्तिद्द राज द्रुपदनन्नु सेनॆयन्नॊडगूडि शरगळिंद तडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव राजा बाह्लीको राजानं द्रुपदं शरैः।  
@@ -514,6 +609,11 @@ We heard the names and lineage, O king, of brave warriors rushing towards Drona 
 <details><summary>Ganguli</summary>
 
 The encounter between those two old men at the heads of their respective forces became terrible like that between two mighty leaders, with rent temples, of two elephantine herds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग सेनॆगळॊडनिद्द आ इब्बरु वृद्धर नडुवॆ मदोदकवन्नु सुरिसुत्तिद्द ऎरडु महागजगळ नडुविनंतॆ घोर युद्धवु नडॆयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -547,6 +647,11 @@ The encounter between those two old men at the heads of their respective forces 
 Vinda and Anuvinda of Avanti, with their troops encountered Virata, the ruler of Matsyas at the head of his forces, like Indra and Agni in days of old encountering the (Asura) Vali.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवंतिय विंदानुविंदरु सेनॆगळॊडनॆ सेनासमेतनागिद्द मत्स्य विराटनन्नु हिंदॆ इंद्राग्निगळिब्बरू बलियन्नु आक्रमणिसिदंतॆ आक्रमणिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विन्दानुविन्दावावन्त्यौ विराटं मत्स्यमार्च्छताम् ।  
@@ -570,6 +675,11 @@ Vinda and Anuvinda of Avanti, with their troops encountered Virata, the ruler of
 <details><summary>Ganguli</summary>
 
 That awful encounter between the Matsyas and the Kekayas, in which steeds and car-warriors and elephants fought most fearlessly, resembled that between the gods and the Asuras in days of old.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग देवासुरर युद्ददंतॆ मत्स्य मत्तु केकयर नडुवॆ भयविल्लदे अश्व-रथ-गजगळ भयंकर युद्धवु नडॆयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -608,6 +718,11 @@ That awful encounter between the Matsyas and the Kekayas, in which steeds and ca
 Bhutakarman, otherwise called Sabhapati, kept away from Drona. Nakula's son Satanika, as the latter advanced, scattering showers of arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नकुलन मग शतानीकनन्नु सभापति भूतकर्मनु बाणगळ जालवन्ने बीसुत्ता द्रोणन बळि बारदंतॆ तडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाकुलिं तु शतानीकं भूतकर्मा सभापतिः।  
@@ -644,6 +759,11 @@ Bhutakarman, otherwise called Sabhapati, kept away from Drona. Nakula's son Sata
 Then the heir of Nakula, with three broad-headed shafts of great sharpness, deprived Bhutakarman of both his arms and head in that battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग युद्धदल्लि नकुलन मगनु मूरु तीक्ष्ण भल्लगळिंद भूतकर्मन बाहुगळन्नू कत्तन्नू देहदिंद बेर्पडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो नकुलदायादस्त्रिभिर्भल्लैः सुसंशितैः ।  
@@ -675,6 +795,11 @@ Then the heir of Nakula, with three broad-headed shafts of great sharpness, depr
 Vivinsati resisted the heroic Sutasoma of great prowess, as the latter advanced towards Drona, scattering showers of arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शरगळ मळॆयन्ने प्रयोगिसुत्ता द्रोणाभिमुखनागि बरुत्तिद्द वीर विक्रांत सुतसोमनन्नु विविंशतियु तडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुतसोमं तु विक्रान्तमायान्तं तं शरौघिणम्।  
@@ -698,6 +823,11 @@ Vivinsati resisted the heroic Sutasoma of great prowess, as the latter advanced 
 <details><summary>Ganguli</summary>
 
 Sutasoma, however, excited with wrath, pierced his uncle Vivinsati with straight arrows, and cased in mail, stood ready for the combat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कवचवन्नु धरिसिद्द संक्रुद्ध सुतसोमनु चिक्कप्प विविंशतियन्नु जिह्मग शरगळिंद हॊडॆदु हिम्मॆट्टलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -729,6 +859,11 @@ Sutasoma, however, excited with wrath, pierced his uncle Vivinsati with straight
 <details><summary>Ganguli</summary>
 
 Bhimaratha, (brother of Duryodhana), with six sharp shafts of great swiftness and made wholly of iron, despatched Salwa along with his steeds and charioteer to Yama's abode.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर भीमरथनु आरु निशित आयसगळिंद शाल्वनन्नु कुदुरॆगळॊंदिगॆ यमसादनक्कॆ कळुहिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -767,6 +902,11 @@ Bhimaratha, (brother of Duryodhana), with six sharp shafts of great swiftness an
 Chitrasena's son, O king, opposed thy (grand) son Srutakarman as the latter came, borne by steeds, looking like peacocks.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! नविलिन बण्णद कुदुरॆगळॊडनॆ बरुत्तिद्द श्रुतकर्मनन्नु निन्न मॊम्मग, चित्रसेनिय मगनु तडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतकर्माणमायान्तं मयूरसदृशैर्हयैः ।  
@@ -796,6 +936,11 @@ Chitrasena's son, O king, opposed thy (grand) son Srutakarman as the latter came
 <details><summary>Ganguli</summary>
 
 Those two grandsons of thine, both difficult of being vanquished in battle, and each desirous of slaying the other, fought vigorously for the success of the objects of their respective sires.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परस्परर वधॆमाडलु बयसिद्द आ इब्बरु निन्न दुर्धर्ष मॊम्मॊक्कळु तंदॆयरिगॆ अर्थसिद्धियागलॆंदु उत्तम युद्धदल्लि तॊडगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -829,6 +974,11 @@ Those two grandsons of thine, both difficult of being vanquished in battle, and 
 Beholding Prativindhya staying at the van of that dreadful battle, Drona's son (Aswatthaman), desirous of protecting the honour of his sire, resisted the former with his shafts. Prativindhya, then, excited with rage pierced Aswatthaman, bearing on his standard the device of a lion's tail and staying in battle for the sake of his father, with many sharp shafts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रणरंगदल्लि मुंदॆ निंतिरुव प्रतिविंध्यनन्नु नोडि द्रौणियु, तंदॆगॆ मानवन्नुंटु माडुत्ता मार्गणगळिंद अवनन्नु मुच्चिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिष्ठन्तमग्रे तं दृष्ट्वा प्रतिविन्ध्यं महाहवे।  
@@ -855,6 +1005,11 @@ Beholding Prativindhya staying at the van of that dreadful battle, Drona's son (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆगोस्करवागि निंतिद्द आ सिंहदबालद चिह्नॆय ध्वजवुळ्ळवनन्नु क्रुद्धनाद प्रतिविंध्यनु निशित शरगळिंद प्रतियागि हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं क्रुद्धं प्रतिविव्याध प्रतिविन्ध्यः शितैः शरैः।  
@@ -878,6 +1033,11 @@ Beholding Prativindhya staying at the van of that dreadful battle, Drona's son (
 <details><summary>Ganguli</summary>
 
 The (eldest) son of Draupadi then scattered over Drona's son showers of arrows, like a sower, O bull among men, scattering seeds on the soil at the sowing season.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरर्षभ! बीजबित्तुव कालदल्लि बीजगळन्नु सुरिसुवंतॆ द्रौणियु द्रौपदेयनन्नु शरवर्षगळिंद मुच्चिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -968,6 +1128,11 @@ The son of Duhsasana resisted the mighty car-warrior Srutakirti, the son of Arju
 Duryodhana's son, Lakshmana, resisted the slayer of the Patachcharas,--him, that is, O king, who is regarded by both the armies as the bravest of the brave. The latter, however, cutting off both the bow and the standard of Lakshmana, and showering upon him many arrows, flared up with splendour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! यारन्नु ऎरडू सेनॆगळल्लि अत्यंत शूरनॆंदु अभिप्रायपडुत्तारो आ पटच्चरहंतारनन्नु लक्ष्मणनु ऎदुरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु शूरतमो राजन्नुभयोः सेनयोर्मतः।  
@@ -987,6 +1152,11 @@ Duryodhana's son, Lakshmana, resisted the slayer of the Patachcharas,--him, that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु लक्ष्मणन धनुस्सु मत्तु ध्वजगळन्नु तुंडरिसि लक्ष्मणन मेलॆ शरजालगळन्नु प्रयोगिसि बहुवागि शोभिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1015,6 +1185,11 @@ The youthful Vikarna of great wisdom resisted Sikhandin, the youthful son of Yaj
 Yajnasena's son then covered the former with showers of arrows. The mighty son Vikarna, baffling those arrowy showers, looked resplendent on the field of battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समरदल्लि महाप्राज्ञ युवक विकर्णनु मुंदुवरॆयुत्तिद्द युवक याज्ञसेनॆ शिखंडियन्नु सुत्तुवरॆदु तडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विकर्णस्तु महाप्राज्ञो याज्ञसेनिं शिखण्डिनम्।  
@@ -1034,6 +1209,11 @@ Yajnasena's son then covered the former with showers of arrows. The mighty son V
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग याज्ञसेनियु अवनन्नु शरजालगळिंद मुच्चिदनु. निन्न बलशालि मगनु आ बाणजालवन्नु तॆगॆदुहाकिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1066,6 +1246,11 @@ Yajnasena's son then covered the former with showers of arrows. The mighty son V
 Angada resisted with showers of arrows the heroic Uttamaujas in that battle as the latter rushed towards Drona.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणाभिमुखनागि बरुत्तिद्द उत्तमौजसनन्नु रणदल्लि अंगदनु ऎदुरिसि वत्सदंतगळिंद तडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अङ्गदोऽभिमुखं वीरमुत्तमौजसमाहवे ।  
@@ -1085,6 +1270,11 @@ Angada resisted with showers of arrows the heroic Uttamaujas in that battle as t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ इब्बरु पुरुषसिंहरु प्रहारिसुत्ता तुमुल युद्धवन्नु नडॆसिरलु अवर मॆलॆ ऎल्ल सैनिकरिगू प्रीतियु हॆच्चायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1109,6 +1299,11 @@ Angada resisted with showers of arrows the heroic Uttamaujas in that battle as t
 <details><summary>Ganguli</summary>
 
 That encounter between those two lions among men became frightful, and it filled both them and the troops with great zeal. The great bowman Durmukha, endued with great might, resisted with his shafts the heroic Purujit as the latter proceeded towards Drona. Furujit struck Durmukha between his eye-brows with a long shaft.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महेष्वास दुर्मुखनादरो द्रोणन कडॆ बरुत्तिद्द वीर पुरजित बलशाली कुंतिभोजनन्नु तडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1136,6 +1331,11 @@ That encounter between those two lions among men became frightful, and it filled
 Thereupon, Durmukha's face looked beautiful like a lotus with its stalk.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु नाराचगळिंद दुर्मुखन हुब्बुगळ मध्यॆ हॊडॆदनु. आग अवन मुखवु नाळयुक्तवाद कमलदंतॆ कंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स दुर्मुखं भ्रुवोर्मध्ये नाराचेनाभ्यताडयत्।  
@@ -1159,6 +1359,11 @@ Thereupon, Durmukha's face looked beautiful like a lotus with its stalk.
 <details><summary>Ganguli</summary>
 
 Karna resisted with showers of arrows the five Kekaya brothers, owning red standards, as they proceeded towards Drona.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनादरो द्रोणन अभिमुखवागि बरुत्तिद्द कॆंपु ध्वजगळन्नुळ्ळ केकय सहोदररन्नु शरवर्षगळिंद तडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1187,6 +1392,11 @@ Karna resisted with showers of arrows the five Kekaya brothers, owning red stand
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तुंबा सिट्टिगॆद्द अवरु अवनन्नू बाणगळ मळॆयिंद मुच्चिदरु. अवनू कूड अवरन्नु पुनः पुनः शरजालगळिंद मुच्चिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते चैनं भृशसंतप्ताः शरवर्षैरवाकिरन्।  
@@ -1210,6 +1420,11 @@ Karna resisted with showers of arrows the five Kekaya brothers, owning red stand
 <details><summary>Ganguli</summary>
 
 Scorched with the arrowy showers of Karna, those five brothers covered Karna with their arrows. Karna, in return, repeatedly covered them with showers of arrows. Covered with arrows, neither Karna nor the five brother could be seen with their steeds, charioteers, standards, and cars.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परस्पर बाणप्रयोगळिंद मुच्चल्पट्ट कर्णनागली, आ ऐवरागली अवर कुदुरॆ-सूत-रथगळ सहित काणलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1237,6 +1452,11 @@ Scorched with the arrowy showers of Karna, those five brothers covered Karna wit
 Thy sons, Durjaya, Jaya, and Vijaya, resisted Nila, and the ruler of the Kasis, and Jayatsena, three against.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न मक्कळाद दुर्जय, जय मत्तु विजयरु नील, काश्य मत्तु जय ई मूरु शूररन्नु तडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रास्ते दुर्जयश्चैव जयश्च विजयश्च ह।  
@@ -1262,6 +1482,11 @@ Thy sons, Durjaya, Jaya, and Vijaya, resisted Nila, and the ruler of the Kasis, 
 And the combat between those warriors deepened and gladdened the hearts of the spectators like those between a lion, a tiger, and a wolf on the one side and a bear, a buffalo, and a bull on the other.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग काडु कोणगळॊंदिगॆ सिंह-व्याघ्र-तोळगळ हॊडॆदाटदंतॆ नोडुववरिगॆ संतोषवन्नु कॊडुव घोर युद्धवु अवर नडुवॆ नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् युद्धमभवद् घोरमीक्षितृप्रीतिवर्धनम् ।  
@@ -1285,6 +1510,11 @@ And the combat between those warriors deepened and gladdened the hearts of the s
 <details><summary>Ganguli</summary>
 
 The brothers Kshemadhurti and Vrihanta mangled Satyaki of the Satwata race with their keen arrows, as the latter proceeded against Drona.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षेमधूर्ति मत्तु बृहंत ई इब्बरु सहोदररू युद्धदल्लि द्रोणन कडॆ बरुत्तिद्द सात्वत सात्यकियन्नु तीक्ष्ण शरगळिंद गायगॊळिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1318,6 +1548,11 @@ The brothers Kshemadhurti and Vrihanta mangled Satyaki of the Satwata race with 
 The battle between those two on one side and Satyaki on the other became exceedingly wonderful to behold, like that between a lion and two mighty elephants with rent temples in the forest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर नडुवॆ वनदल्लि मदोदकवन्नु सुरिसुव ऎरडु आनॆगळॊडनॆ सिंहद होराटदंतॆ अद्भुत युद्धवु नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोस्तस्य च तद् युद्धमत्यद्भुतमिवाभवत्।  
@@ -1341,6 +1576,11 @@ The battle between those two on one side and Satyaki on the other became exceedi
 <details><summary>Ganguli</summary>
 
 The king of the Chedis, excited with wrath, and shooting many warriors, kept away from Drona, king Amvashtha, that hero who always delighted, in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चेदिराजनु क्रुद्धनागि बाणगळन्नु प्रयोगिसि युद्धाभिनंदन राजा अंबष्ठनन्नु द्रोणन बळि होगदंतॆ तडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1372,6 +1612,11 @@ The king of the Chedis, excited with wrath, and shooting many warriors, kept awa
 <details><summary>Ganguli</summary>
 
 Then king Amvashtha pierced his antagonist with a long arrow capable of penetrating into the very bones. Thereupon, the latter, with bow and arrow loosened from his grasp, fell down from his car on the ground.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंबष्टनु अवनन्नु अस्थियन्नू भेदिसुव शलाकगळिंद हॊडॆयलु, अवनु बाणदॊंदिगॆ बिल्लन्नु बिट्टु, रथदिंद नॆलद मेलॆ बिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1410,6 +1655,11 @@ Then king Amvashtha pierced his antagonist with a long arrow capable of penetrat
 The noble Kripa, son of Saradwata, with many small arrows resisted Vardhakshemi of the Vrishni race who was the embodiment of wrath (in battle). They that looked at Kripa, son of Saradwata, with many small arrows, resisted Vardhakshemi of the Vrishni race who was the embodiment of wrath (in battle). They that looked at Kripa and Vardhakshemi, those heroes conversant with every mode of warfare, thus engaged in encountering each other, became so absorbed in it that, they could not attend to anything else.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रोधरूपि वार्ष्णेय वार्धक्षेमियन्नु शारद्वत कृपनु सण्ण सण्ण शरगळिंद द्रोणन बळि होगदंतॆ तडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वार्धक्षेमिं तु वार्ष्णेयं कृपः शारद्वतः शरैः।  
@@ -1435,6 +1685,11 @@ The noble Kripa, son of Saradwata, with many small arrows resisted Vardhakshemi 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ इब्बरु चित्रयोधिगळु - कृप वार्ष्णेयरु - युद्धमाडुत्तिरुवुदन्नु नोडुत्तिद्दवरु आ युद्धदल्लि आसक्ति तोरिसुवुदन्नु बिट्टु बेरॆ एनन्नु माडलू मनस्सुमाडलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1469,6 +1724,11 @@ Somadatta's son, for enhancing the glory of Drona, resisted king Manimat of grea
 The son of Somadatta then, bearing the device of the sacrificial stake on his standard, that slayer of foes, quickly jumping down from his car, cut off with his large swords, his antagonist with his steeds, charioteer, standard, and car.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सोमदत्तन मगनादरो बरुत्तिद्द राजर अतंद्रित मणिमंतनन्नु तडॆदु द्रोणन यशस्सन्नु हॆच्चिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौमदत्तिस्तु राजानं मणिमन्तमतन्द्रितम् ।  
@@ -1488,6 +1748,11 @@ The son of Somadatta then, bearing the device of the sacrificial stake on his st
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु सौमदत्तिय धनुस्सिन शिंजिनियन्नू, केतनवन्नू मत्तॆ पुनः पताकॆ, सूत मत्तु चत्रगळन्नु रथदिंद बीळिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1515,6 +1780,11 @@ The son of Somadatta then, bearing the device of the sacrificial stake on his st
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग यूपकेतु अमित्रह सौमदत्तियु तक्षणवे रथदिंद हारि श्रेष्ठ खड्गदिंद अवनन्नु कुदुरॆगळु, सूत, ध्वज मत्तु रथगळॊंदिगॆ तुंडरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाप्लुत्य रथात् तूर्णं यूपकेतुरमित्रहा।  
@@ -1538,6 +1808,11 @@ The son of Somadatta then, bearing the device of the sacrificial stake on his st
 <details><summary>Ganguli</summary>
 
 Re-ascending then upon his own car, and taking up another bow, and guiding his steeds himself, he began, O monarch, to consume the Pandava host.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न रथवन्नु एरि, इन्नॊंदु धन्नुस्सन्नु तॆगॆदुकॊंडु, स्वयं ताने कुदुरॆगळन्नु नडॆसुत्ता पांडव सेनॆयन्नु संहरिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1600,6 +1875,11 @@ Vrishasena (the son of Karna), competent for the feat, resisted with showers of 
 With maces and spiked bludgeons, and swords and axes and stones, short clubs and mallets, and discs, short arrows and battle-axes with dust and wind, and fire and water, and ashes and brick-bats, and straw and trees, afflicting and smitting, and breaking, and slaying and routing the foe, and hurling them on the hostile ranks, and terrifying them therewith, came Ghatotkacha, desirous of getting at Drona.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुसल, मुद्गर, चक्र, भिंडिपाल, परशु, नीरु, गाळि, अग्नि, कल्लु, भस्म, हुल्लु, मरगळॊंदिगॆ एरुत्ता, इळियुत्ता, ऒडॆयुत्ता, कॊल्लुत्ता, ओडिसुत्ता, ऎसॆयुत्ता सेनॆगळन्नु बॆदरिसुत्ता द्रोणनन्नु तलुपलु घटोत्कचनु धाविसि बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदापरिघनिस्त्रिंशपट्टिशायोघनोपलैः ।  
@@ -1646,6 +1926,11 @@ With maces and spiked bludgeons, and swords and axes and stones, short clubs and
 The Rakshasa Alambusha, however, excited with rage, encountered him with diverse weapons and diverse accoutrements of war. And the battle that took place between those two foremost of Rakshasas resembled that which took place in days of old between Samvara and the chief of the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानाप्रहरणगळिंद, नाना युद्ध विशेषगळिंद राक्षसनन्नु राक्षस अलंबुसनु क्रुद्धनागि ऎदुरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तु नानाप्रहरणैर्नानायुद्धविशेषणैः ।  
@@ -1671,6 +1956,11 @@ The Rakshasa Alambusha, however, excited with rage, encountered him with diverse
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ शंबर मत्तु अमरराजनॊडनॆ नडॆद युद्धदंतॆ आ इब्बरु राक्षसनरगद मुख्यर नडुवॆ युद्धवु नडॆयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1772,6 +2062,11 @@ Indeed, many were the encounters that were then seen on all parts of field, some
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निनगॆ मंगळवागलि! हीगॆ निन्नवर मत्तु अवर रथ-आनॆ-कुदुरॆ सवारर मत्तु पदातिगळ नडुवॆ द्वंद्वयुद्धवु नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं द्वन्द्वशतान्यासन् रथवारणवाजिनाम् ।  
@@ -1791,6 +2086,11 @@ Indeed, many were the encounters that were then seen on all parts of field, some
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणन नाशक्कॆ मत्तु रक्षणॆगॆ तॊडगिद्द अवर नडुवॆ नडॆद युद्धदंतह युद्धवन्नु ई मॊदलु यारू नोडलू इरलिल्ल मुत्तु केळलू इरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1823,6 +2123,11 @@ Indeed, many were the encounters that were then seen on all parts of field, some
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! अल्लि काणुत्तिद्द अनेक युद्धगळल्लि इदु घोरवादुदु, इदु विचित्रवादुदु मत्तु इदु रौद्रवादुदु ऎंदु हेळुत्तिद्दरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं घोरमिदं चित्रमिदं रौद्रमिति प्रभो।  
@@ -1832,6 +2137,11 @@ Indeed, many were the encounters that were then seen on all parts of field, some
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 प्रभो! वहाँ भिन्न-भिन्न दलोंमें बहुत-से विस्तृत युद्ध दृष्टिगोचर हो रहे थे, जिन्हें देखकर दर्शक कहते थे ‘यह घोर युद्ध हो रहा है, यह विचित्र संग्राम दिखायी देता है और यह अत्यन्त भयंकर मारकाट हो रही है’॥६५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि संशप्तकवध पर्वदल्लि द्वंद्वयुद्ध ऎन्नुव इप्पत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

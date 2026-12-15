@@ -14,6 +14,11 @@ title_full = "053 ऋषियोंद्वारा कुरुक्षे�
 
 ऋषियोंद्वारा कुरुक्षेत्रकी सीमा और महिमाका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुरुक्षेत्र महात्मॆ (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "053 ऋषियोंद्वारा कुरुक्षे�
 <details><summary>Ganguli</summary>
 
 "The Rishis said, 'O Rama, this Samantapanchaka is said to be the eternal northern altar of Brahman, the Lord of all creatures. There the denizens of heaven, those givers of great boons, performed in days of yore a great sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु हेळिदरु: “राम! सनातन समंतपंचकवन्नु प्रजापतिय उत्तरवेदियॆंदु करॆयुत्तारॆ. महावरप्रद दिवौकसरे हिंदॆ इल्लि श्रेष्ठ सत्रगळन्नु याजिसिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _ऋषियोंने कहा—_ बलरामजी! समन्त�
 That foremost of royal sages, the high-souled Kuru, of great intelligence and immeasurable energy, had cultivated this field for many years. Hence it came to be Kurukshetra (the field of Kuru)!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ राजर्षिश्रेष्ठ धीमत अमित तेजस्वि महात्म कुरुवु अनेक वर्षगळु हूळुत्तिद्दुदरिंद ई प्रदेशवु कुरुक्षेत्रवॆंदु प्रसिद्धवायितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा च राजर्षिवरेण धीमता  
@@ -96,6 +111,11 @@ That foremost of royal sages, the high-souled Kuru, of great intelligence and im
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रामनु हेळिदनु: “महात्म कुरुवु ई प्रदेशवन्नु एकॆ हूळिदनु? इदन्नु केळलु बयसुत्तेनॆ. तपोधनरु हेळबेकु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -136,6 +156,11 @@ _बलरामजीने पूछा—_ तपोधनो! महात�
 "The Rishis said, 'In days of yore, O Rama, Kuru was engaged in perseveringly tilling the soil of this field. Shakra, coming down from heaven, asked him the reason, saying, "Why O king, art thou employed (in this task) with such perseverance? What is thy purpose, O royal sage, for the accomplishment of which thou art tilling the soil?" Kuru thereupon replied, saying, "O thou of a hundred sacrifices, they that will die upon this plain shall proceed to regions of blessedness after being cleansed of their sins!" The lord Shakra, ridiculing this, went back to heaven. The royal sage Kuru, however, without being at all depressed, continued to till the soil. Shakra repeatedly came to him and repeatedly receiving the same reply went away ridiculing him. Kuru, however, did not, on that account, feel depressed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु हेळिदरु: “राम! हिंदॆ सततवू निंतु उळुत्तिद्द कुरुवन्नु शक्रनु त्रिदिवदिंद बंदु भेटिमाडि इदर कारणवन्नु केळिद्दनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा किल कुरुं राम कर्षन्तं सततोत्थितम्।  
@@ -160,6 +185,11 @@ _ऋषि बोले—_ राम! सुना जाता है कि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“राजन्! याव कारणदिंद ई महाप्रयत्नवन्नु माडुत्तिद्दीयॆ? राजर्षे! ई भूमियन्नु सततवागि उळुत्तिरुव उद्देशवादरू एनु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -193,6 +223,11 @@ _इन्द्रने प्रश्न किया—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुवु हेळिदनु: “शतक्रतो! ई क्षेत्रदल्लि यारु मरणहॊंदुत्तारो अवरु पापगळन्नु कळॆदुकॊंडु सुकृत लोकगळिगॆ होगुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इह ये पुरुषाः क्षेत्रे मरिष्यन्ति शतक्रतो।  
@@ -220,6 +255,11 @@ _कुरुने कहा—_ शतक्रतो! जो मनुष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग प्रभु शक्रनु अपहास्यमाडि त्रिदिवक्कॆ तॆरळिदनु. राजर्षियादरो स्वल्पवू निर्विण्णनागदे भूमियन्नु उळुत्तले इद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवहस्य ततः शक्रो जगाम त्रिदिवं पुनः।  
@@ -239,6 +279,11 @@ _कुरुने कहा—_ शतक्रतो! जो मनुष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शतक्रतुवु पुनः पुनः बंदु अवनन्नु अपहास्यमाडि केळुत्तिद्दनु. अवनु निर्विण्णनागदे मत्तॆ मत्तॆ अदे उत्तरवन्नु नीडुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +308,11 @@ _कुरुने कहा—_ शतक्रतो! जो मनुष्�
 <details><summary>Ganguli</summary>
 
 Seeing the king till the soil with unflagging perseverance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृपनादरो उग्र तपस्सिनंतॆ भूमियन्नु उळुत्तिद्दनु. आग शक्रनु राजर्षिय उद्देशवन्नु देवतॆगळिगॆ तिळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -290,6 +340,11 @@ Seeing the king till the soil with unflagging perseverance.
 Shakra summoned the celestials and informed them of the monarch's occupation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु केळि देवतॆगळु सहस्राक्षनिगॆ ई मातन्नाडिदरु: “शक्र! साध्यवादरॆ राजर्षिगॆ वरदानवन्नित्तु अवनन्नु ऒलिसिको!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वाब्रुवन् देवाः सहस्राक्षमिदं वचः।  
@@ -309,6 +364,11 @@ Shakra summoned the celestials and informed them of the monarch's occupation.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ मानवरु इल्लि मरणहॊंदि स्वर्गक्कॆ होगुत्तारॆंदादरॆ नमगॆ क्रतुगळल्लि भागवु दॊरॆयदंतागुत्तदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -336,6 +396,13 @@ Shakra summoned the celestials and informed them of the monarch's occupation.
 <details><summary>Ganguli</summary>
 
 Hearing Indra's words, the celestials said unto their chief of a 1,000 eyes, "Stop the royal sage, O Shakra by granting him a boon, if thou canst! If men, by only dying there were to come to heaven, without having performed sacrifices to us, our very existence will be endangered!" Thus exhorted, Shakra then came back to that royal sage and said, "Do not toil any more! Act according to my words! Those men that will die here, having abstained from food with all their senses awake, and those that will perish here in battle, shall, O king, come to heaven! They, O thou of great soul, shall enjoy the blessings of heaven, O monarch!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग शक्रनु राजर्षियल्लिगॆ बंदु हेळिदनु: “इन्नु नीनु कष्टपडबेड! नन्न मातिनंतॆ माडु!
+
+नृप! इल्लि याव मानवरु निराहाररागि अतंद्रितरागि देहत्यागमाडुत्तारो अथवा युद्धदल्लि हतरागुत्तारो अवरॆल्लरू स्वर्गक्कॆ होगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -375,6 +442,13 @@ Hearing Indra's words, the celestials said unto their chief of a 1,000 eyes, "St
 Thus addressed, king Kuru answered Shakra, saying, "So be it!" Taking Kuru's leave, the slayer of Vala, Shakra, then, with a joyful heart, quickly went back to heaven. Even thus, O foremost one of Yadu's race, that royal sage had, in days of yore, tilled this plain and Shakra had promised great merit unto those that would cast off their bodies here. Indeed, it was sanctioned by all the foremost ones, headed by Brahman, among the gods, and by the sacred Rishis, that on earth there should be no more sacred spot than this! Those men that perform austere penances here would all after casting off their bodies go to Brahman's abode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! महामते! अवरॆल्लरू स्वर्गक्कॆ भागिगळागुत्तारॆ.” अनंतर हागॆये आगलॆंदु राज कुरुवु शक्रनिगॆ हेळिदनु.
+
+आग अवनिंद अनुमतियन्नु पडॆदु ऒळगिंदॊळगे प्रहृष्टनागि बलनिषूदननु बेगनॆ त्रिदिवक्कॆ तॆरळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथास्त्विति ततो राजा कुरुः शक्रमुवाच ह ॥ १४ ॥  
@@ -407,6 +481,11 @@ Thus addressed, king Kuru answered Shakra, saying, "So be it!" Taking Kuru's lea
 <details><summary>Ganguli</summary>
 
 Those meritorious men, again, that would give away their wealth here would soon have their wealth doubled.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यदुश्रेष्ठ! हीगॆ हिंदॆ उळुत्तिद्द राजर्षियु शक्रनिंद अनुज्ञातनागि पुण्य प्राणगळन्नु तॊरॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -561,6 +640,11 @@ Those kings that will perform great sacrifices here will reside as long in heave
 The chief of the celestials, Shakra, himself composed a verse here and sang it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हलायुध! कुरुक्षेत्रक्कॆ संबंधिसिदंतॆ स्वयं सुराधिपने हाडिद ई श्लोकगळन्नु केळु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि चात्र स्वयं शक्रो जगौ गाथां सुराधिपः ॥ २१ ॥  
@@ -586,6 +670,11 @@ The chief of the celestials, Shakra, himself composed a verse here and sang it.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“गाळियिंद तूरिकॊंडॊय्यल्पट्ट कुरुक्षेत्रद धूळु कूड दुष्कर्मिगळागिद्दवरन्नु परम गतिगॆ कॊंडॊय्युत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -619,6 +708,11 @@ The chief of the celestials, Shakra, himself composed a verse here and sang it.
 <details><summary>Ganguli</summary>
 
 Listen to it, O Baladeva!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुरर्षभरे! नरसिंहराद ब्राह्मणसत्तमरू मत्तु नृगादि नरदेवमुख्यरू महावॆच्चद इष्टि-क्रतुगळन्नु माडि देहगळन्नु तॊरॆदु सर्गवन्नु पडॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -656,6 +750,11 @@ Listen to it, O Baladeva!
 "The very dust of Kurukshetra, borne away by the wind, shall cleanse persons of wicked acts and bear them to heaven!" The foremost ones amongst the gods, as also those amongst the Brahmanas, and many foremost ones among the kings of the Earth such as Nriga and others, having performed costly sacrifices here, after abandoning their bodies, proceeded to heaven. The space between the Tarantuka and the Arantuka and the lakes of Rama and Shamachakra, is known as Kurukshetra. Samantapanchaka is called the northern (sacrificial) altar of Brahman, the Lord of all creatures. Auspicious and highly sacred and much regarded by the denizens of heaven is this spot that possesses all attributes. It is for this that Kshatriyas slain in battle here obtain sacred regions of eternal blessedness. Even this was said by Shakra himself about the high blessedness of Kurukshetra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तरंतुक, कारंतुक, रामह्रद मत्तु मचक्रुकगळ मध्यदल्लिरुव इदे कुरुक्षेत्र समंतपंचकवन्नु प्रजापतिय उत्तरवेदि ऎंदु करॆयल्पडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तरन्तुकारन्तुकयोर्यदन्तरं  
@@ -679,6 +778,11 @@ Listen to it, O Baladeva!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महापुण्यवू मंगळकरवू आगिरुव इदु स्वर्गद गुणगळन्नु हॊंदिद्दु दिवौकसरिगॆ सुसम्मतवागिदॆ. आदुदरिंद अल्लि हतराद सर्व राजरू महात्मर गतियन्नु हॊंदुत्तारॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -721,6 +825,11 @@ All that Shakra said was again approved and sanctioned by Brahman, by Vishnu, an
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मा आदि देवताओंसहित साक्षात् इन्द्रने ऐसी बातें कही थीं तथा ब्रह्मा, विष्णु और महादेवजीने इन सारी बातोंका अनुमोदन किया था॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शल्यपर्वदल्लि सारस्वतपर्वदल्लि बलदेवतीर्थयात्रायां कुरुक्षेत्रकथन ऎन्नुव ऐवत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

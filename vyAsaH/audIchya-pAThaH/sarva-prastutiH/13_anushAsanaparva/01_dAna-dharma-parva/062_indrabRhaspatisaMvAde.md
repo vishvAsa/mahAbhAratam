@@ -14,6 +14,11 @@ title_full = "062 सब दानोंसे बढ़कर भूमिद�
 
 सब दानोंसे बढ़कर भूमिदानका महत्त्व तथा उसीके विषयमें इन्द्र और बृहस्पतिका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सर्वदानगळल्लि भूमिदानवे श्रेष्ठवॆंदु भीष्मनु अदन्नु प्रशंसिदुदु (1-48). भूमिदानद कुरितु इंद्र-बृहस्पतियर संवाद (49-93).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "062 सब दानोंसे बढ़कर भूमिद�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'People accept with affection the declarations of the Srutis which say, 'This is to be given.' 'This other thing is to be given!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “इदन्नु कॊडबेकु इदन्नु कॊडबेकु ऎंदु राजरु बहळ वस्तुगळन्नु कॊडबेकु ऎंदु श्रुतियु प्रचोदिसुत्तदॆ. आदरॆ यावुदन्नु कॊडुवुदु अत्यंत उत्तमवु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ As regards kings, again, they make gifts of various things unto various men. Wha
 "Bhishma said, 'Of all kinds of gifts, the gift of earth has been said to be the first (in point of merit).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ऎल्ल दानगळल्लि भूदानवु अति उत्तमवादुदॆंदु हेळुत्तारॆ. भूमियु अचल मत्तु अक्षय. अदु कामनॆगळन्नु पूरैसुव उत्तम साधनवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिदानानि सर्वाणि पृथिवीदानमुच्यते ।  
@@ -95,6 +110,11 @@ _भीष्मजीने कहा—_ बेटा! सब दानों�
 <details><summary>Ganguli</summary>
 
 Earth is immovable and indestructible. It is capable of yielding unto him who owns it all the best things upon which his heart may be set. It yields robes and vestments, jewels and gems, animals, paddy and barley. Amongst all creatures, the giver of earth grows in prosperity for ever and ever. As long as the earth lasts, so long does the giver thereof grow in prosperity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वस्त्र, रथ, पशु, मत्तु धान्यगळन्नु पृथ्विये नीडुत्तदॆ. भूमियन्नु दानमाडुववनु सर्वजीविगळल्लि शाश्वतवर्षगळु अभ्युदयवन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -122,6 +142,11 @@ Earth is immovable and indestructible. It is capable of yielding unto him who ow
 There is no gift that is higher, O Yudhishthira, than the gift of earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! ई जगत्तिनल्लि ऎल्लियवरॆगॆ भूमिय आयस्सु इदॆयो अल्लिय वरॆगॆ भूमियन्नु दानमाडिद मनुष्यनु समृद्धशालियागि सुखवन्नु भोगिसुत्तानॆ. आदुदरिंद इल्लि भूमिदानक्किंत दॊड्ड दानवु बेरॆ यावुदू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावद् भूमेरायुरिह तावद् भूमिद एधते।  
@@ -141,6 +166,11 @@ There is no gift that is higher, O Yudhishthira, than the gift of earth.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारु स्वल्पवे भूमियन्नादरू दानमाडुत्तारो अवरु भूमिदानद पूर्णफलवन्नु पडॆदु आ पुण्यवन्नु उपभोगिसुत्तारॆंदु केळिद्देवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -165,6 +195,11 @@ There is no gift that is higher, O Yudhishthira, than the gift of earth.
 <details><summary>Ganguli</summary>
 
 It hath been heard by us that all men have given a little quantity of earth. All men have made gifts of earth, hence all men enjoy a little of earth. Whether in this or in the next world all creatures live under conditions dependent upon their own acts. Earth is Prosperity's self. She is a mighty goddess. She makes him her lord (in next life) who makes gifts of her in this life to other people.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु इल्लि मत्तु परलोकदल्लि तन्नदे कर्मानुसारवागि जीवन निर्वहणॆ माडुत्तानॆ. भूमियु ऐश्वर्यस्वरूपिणियु मत्तु महादेवियु. अवळु दाताररन्नु तन्न प्रियरन्नागि माडिकॊळ्ळुत्ताळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -198,6 +233,13 @@ It hath been heard by us that all men have given a little quantity of earth. All
 That person, O best of kings, who gives away earth, which is indestructible, as Dakshina, becomes born in next life as a man and becomes also a lord of earth. The measure of one's enjoyment in this life is commensurate with the measure of one's gifts in a previous life. Even this is the conclusion to which the scriptures point.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! ई अक्षय भूमियन्नु दानमाडुववनु पुनः नरत्ववन्नु पडॆदुकॊंडु पृथिवीपतियागुत्तानॆ. [^bmr_13_061_61_1]
+
+[^bmr_13_061_61_1]: राजसत्तम (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य एतां दक्षिणां दद्यादक्षयां राजसत्तम।  
@@ -222,6 +264,11 @@ That person, O best of kings, who gives away earth, which is indestructible, as 
 <details><summary>Ganguli</summary>
 
 For a Kshatriya should either give away the earth in gift or cast off his life in battle. Even this constitutes the highest source of prosperity with regard to Kshatriyas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदन्नु ऎष्टु दानमाडुत्तेवो अदर अष्टे भोगवु दॊरॆयुत्तदॆ ऎन्नुवुदु धर्मनिश्चय. संग्रामदल्लि देहवन्नु त्यागमाडुवुदु मत्तु ई पृथ्वियन्नु दानमाडुवुदु इवॆरडू क्षत्रियबंधुगळिगॆ परम श्रेयस्करवादवुगळु ऎंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -257,6 +304,11 @@ For a Kshatriya should either give away the earth in gift or cast off his life i
 It has been heard by us that earth, when given away, cleanses and sanctifies the giver. The man that is of sinful behaviour, that is guilty of even the slaughter of a Brahamana and of falsehood, is cleansed by a gift of earth. Indeed, such a gift rescues even such a sinner from all his sins. The righteous accept gifts of earth only and no other thing from kings that are sinful. Like one's mother, earth, when given away, cleanses the giver and the taker.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दानवागि कॊट्ट भूमियु दातारनन्नु पवित्रगॊळिसुत्तदॆ ऎंदु केळिद्देवॆ. ब्रह्महत्यॆ मत्तु असत्यमातु – पापवु ऎष्टे दॊड्डदागिरलि, दानवागि कॊट्ट भूमिये दातारन पापगळन्नु तॊळॆदु हाकुत्तदॆ मत्तु अदे अवनन्नु सर्वथा पापमुक्तनन्नागि माडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनाति दत्ता पृथिवी दातारमिति शुश्रुम ॥ ९ ॥  
@@ -286,6 +338,11 @@ It has been heard by us that earth, when given away, cleanses and sanctifies the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+साधुगळु पापकर्मि राजनिंद बेरॆ एनन्नु बयसदिद्दरू कूड भूदानवन्नु स्वीकरिसुत्तारॆ. पृथ्वियु जननियंतॆ पावनळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि पापकृतां राज्ञां प्रतिगृह्णन्ति साधवः।  
@@ -309,6 +366,15 @@ It has been heard by us that earth, when given away, cleanses and sanctifies the
 <details><summary>Ganguli</summary>
 
 This is an eternal and secret name of earth, viz., Priyadatta. Given away or accepted in gift, the name that is dear to her is Priyadatta.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई देविय सनातन गुह्य नामवु प्रियदत्ता ऎंदिदॆ. इदर दान मत्तु ग्रहण ऎरडू दात मत्तु प्रतिगृहीतनिगॆ प्रियवादवुगळु. आदुदरिंद पृथ्विय मेलॆ अधिकार दॊरॆत कूडले पार्थिवनु स्वल्प भूमियन्नु ब्राह्मणरिगॆ दानमाडबेकु. [^bmr_13_061_61_2] [^bmr_13_061_61_3]
+
+[^bmr_13_061_61_2]: दानं वाप्यथवाऽऽदानं नामास्याः प्रथमं प्रियम्।   (भारत दर्शन).
+
+[^bmr_13_061_61_3]: इदक्कॆ मॊदलु ई अधिक श्लोकगळिवॆ: य एतां विदुषे दध्यात् पृथिवीं पृथिवीपतिः।   पृथिव्यामेतदिष्टं स राजा राज्यमितोव्रजेत्।।   पुनश्चासौ जनिं प्राप्य राजवत् स्यान्न संशयः।।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -394,6 +460,13 @@ The gift of earth is desirable.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+याव भूमिय ऒडॆयनल्लवो अदर मेलॆ यावुदे रीतिय अधिकारवन्नु तोरिसबारदु. [^bmr_13_061_61_4]
+
+[^bmr_13_061_61_4]: न चापात्रेण वा ग्राह्या दत्तदाने न चाचरेत्।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाभूमिपतिना भूमिरधिष्ठेया कथंचन ।  
@@ -425,6 +498,11 @@ The gift of earth is desirable.
 That king who makes a gift of earth unto a learned Brahmana, obtains from that gift a kingdom. Upon re-birth in this world, such a man without doubt attains to a position that is equal to that of a king. Hence a king as soon as he gets earth, should make gifts of earth unto the Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुंदिन जन्मदल्लि भूमियन्नु इच्छिसुव इतररू कूड ई जन्मदल्लि भूमिदानवन्नु माडबेकु ऎन्नुवुदरल्लि संशयविल्ल. यारु साधुजनर भूमियन्नु अपहरण माडि तम्मदागिसिकॊळ्ळुत्तारो अवरिगॆ मुंदिन जन्मदल्लि भूमियु प्राप्तवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये चान्ये भूमिमिच्छेयुः कुर्युरेवं न संशयः।  
@@ -444,6 +522,11 @@ That king who makes a gift of earth unto a learned Brahmana, obtains from that g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+साधुपुरुषरिगॆ भूमियन्नु दानमाडुवुदरिंद दातारनु भूमियन्ने मुंदिन जन्मदल्लि पडॆदुकॊळ्ळुत्तानॆ मत्तु आ धर्मात्मनु इहदल्लि मत्तु परदल्लि महा यशस्सन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -496,6 +579,13 @@ None but a lord of earth; is competent to make gifts of earth.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ब्राह्मणनु तनगॆ साधु पुरुषनित्त भूमियन्नु ऎष्टु प्रशंसिसुत्तानो अष्टु आ भूमिय राजन शत्रुवु प्रशंसिसुवुदिल्ल. [^bmr_13_061_61_5]
+
+[^bmr_13_061_61_5]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: एकागारकरीं दत्त्वा षष्टिसाहस्रमूर्ध्वगः।   तावत्या हरणे पृथ्व्या नरकं द्विगुणोत्तरम्।।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य विप्रास्तु शंसन्ति साधोर्भूमिं सदैव हि।  
@@ -527,6 +617,11 @@ None but a lord of earth; is competent to make gifts of earth.
 Nor should one that is not a deserving person accept a gift of earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जीवन निर्वहणॆगॆ आधारविल्लदवनु एनॆल्ल पापगळन्नु माडुत्तानो अवु भूमिदानदिंद गोचर्मदंतॆ तॊळॆदुहोगुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् किंचित् पुरुषः पापं कुरुते वृत्तिकर्शितः।  
@@ -546,6 +641,11 @@ Nor should one that is not a deserving person accept a gift of earth.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कठोर कर्मि मत्तु पापपरायण राजरिगॆ अवरु पापगळिंद मुक्तरागलु भूमिदानवे परम पवित्रवू उत्तमवू ऎंदु हेळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -570,6 +670,11 @@ Nor should one that is not a deserving person accept a gift of earth.
 <details><summary>Ganguli</summary>
 
 They who desire earth should, without doubt, conduct themselves in this way (i.e., make gifts of earth).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अश्वमेधवन्नु माडुव मत्तु भूदानवन्नु माडुव इब्बरु साधुपुरुषरल्लि हॆच्चेनू अंतरविल्लवॆंदु प्राचीन कालदिंदलू जनरु मन्निसिकॊंडु बंदिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -597,6 +702,11 @@ They who desire earth should, without doubt, conduct themselves in this way (i.e
 That person who takes away earth belonging to a righteous person never gets any earth. By making gifts of earth unto the righteous, one gets good earth. Of virtuous soul, such a giver acquires great fame both here and hereafter.
 
 That righteous king respecting whom the Brahmanas say, 'We live on earth given to us by him,' is such that his very enemies cannot utter the least reproach respecting his kingdom. Whatever sins a man commits from want of the means of support, are all washed off by gift of only so much earth as is covered by a cow-hide. Those kings that are mean in their acts or are of fierce deeds, should be taught that gift of earth is exceedingly cleansing and is at the same time the highest gift (in respect of merit). The ancients thought that there was always very little difference between the man who performs a Horse-sacrifice and him that makes a gift of earth unto one that is righteous. The learned doubt the acquisition of merit by doing all other acts of righteousness. The only act with respect to which they do not entertain doubt is the gift of earth which, indeed, is the foremost of all gifts. The man of wisdom who makes gifts of earth, gives away all these, viz., gold, silver, cloth, gems and pearls and precious stones. Penances, sacrifice, Vedic lore, good behaviour, absence of cupidity, firmness in truth, worship of seniors, preceptors, and the deities--all these dwell in him who makes a gift of earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उळिद सुकृतगळन्नु माडिदुदर कुरितु पंडितरु शंकिसबहुदु. आदरॆ भूदानवु अत्यंत उत्तमवादुदु ऎन्नुवुदरल्लि मात्र शंकॆये इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -630,6 +740,11 @@ That righteous king respecting whom the Brahmanas say, 'We live on earth given t
 They who ascend to the region of Brahman by leaving off their lives in battle, after having fought without any regard for themselves to secure the benefit to their masters--even they are unable to transcend the merit of those that make gilts of earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञ! यारु भूमियन्नु दानमाडुत्तानो अवनु सुवर्ण, रजत, वस्त्र, मणि-मुत्तु-रत्नगळन्नू दानमाडिदंतॆये.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुवर्णं रजतं वस्त्रं मणिमुक्तावसूनि च।  
@@ -649,6 +764,11 @@ They who ascend to the region of Brahman by leaving off their lives in battle, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भूमियन्नु दानमाडिदवनिगॆ तपस्सु, यज्ञ, शील, अलोभ, सत्यसंधतॆ, गुरु-दैवता पूजॆ इवॆल्लवुगळ पुण्यगळू दॊरॆयुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -673,6 +793,11 @@ They who ascend to the region of Brahman by leaving off their lives in battle, a
 <details><summary>Ganguli</summary>
 
 As the mother always nourishes her own child with milk from her breast, even so doth the earth gratify with all the tastes the person that makes a gift of earth. Mrityu, Vaikinkara, Danda, Yama, Fire who is possessed of great fierceness, and all heinous and terrible sins are incapable of touching the person that makes a gift of earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न स्वामिय श्रेयस्सिगागि यारु रणदल्लि देहत्यागमाडुववरो मत्तु ब्रह्मलोकक्कॆ होगिरुव सिद्धरू कूड पुण्यदल्लि भूदानमाडिदवनन्नु अतिक्रमिसलाररु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -700,6 +825,11 @@ As the mother always nourishes her own child with milk from her breast, even so 
 That man of tranquil soul who makes a gift of earth gratifies (by that act) the Pitris dwelling in their own region and the deities also hailing from the region that is theirs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जननियु हेगॆ तन्न हालिनिंद पुत्रनन्नु सदा पॊरॆयुत्ताळो हागॆ महियू कूड तन्नन्नु दानमाडिदवनन्नु सर्व रसगळिंद अनुग्रहिसुत्ताळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा जनित्री स्वं पुत्रं क्षीरेण भरते सदा।  
@@ -719,6 +849,11 @@ That man of tranquil soul who makes a gift of earth gratifies (by that act) the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मृत्युविन किंकरराद दंड, सुदारुण अग्निय ताप मत्तु वरुणन घोर पाशगळु भूमियन्नु दानमाडिदवन बळि सुळियुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -740,6 +875,11 @@ That man of tranquil soul who makes a gift of earth gratifies (by that act) the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वसुंधरॆयन्नु दानमाडिद शांतात्मनु पितृलोकस्थराद पितृगळन्नू, देवलोकदल्लिरुव देवतॆगळन्नू तृप्तिपडिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितॄंश्च पितृलोकस्थान् देवलोकाच्च देवताः।  
@@ -759,6 +899,11 @@ That man of tranquil soul who makes a gift of earth gratifies (by that act) the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्बल, जीविकॆयिल्लदे दुःख मत्तु हसिवॆय कष्टदिंद कुसिदिद्द ब्राह्मणनिगॆ वृत्तियन्नॊदगिसुव भूमियन्नु दानमाडिद मनुष्यनिगॆ यज्ञमाडिद फलवु दॊरकुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -786,6 +931,11 @@ That man of tranquil soul who makes a gift of earth gratifies (by that act) the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाभाग! करुविगॆ मॊलॆहालन्नुणिसलु गोवु हेगॆ अदर बळि ओडि बरुत्तदॆयो अदे रीति भूमियु भूमियन्नु दानमाडिदवन बळि ओडि बरुत्ताळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा धावति गौर्वत्सं स्रवन्ती वत्सला पयः।  
@@ -809,6 +959,11 @@ That man of tranquil soul who makes a gift of earth gratifies (by that act) the 
 <details><summary>Ganguli</summary>
 
 The man who makes a gift of earth unto one that is emaciated and cheerless and destitute of the means of life and languishing with weakness, and who thereby supplies one with the means of subsistence, becomes entitled to the honour and merit of performing a sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूमियन्नु ऊळि, बीजबित्ति, फसलिनॊंदिगॆ अथवा भूमिय मेलॆ मनॆकट्टि दानमाडिदरॆ दानमाडिदवन सर्वकामनॆगळू पूर्णवागुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -837,6 +992,11 @@ The man who makes a gift of earth unto one that is emaciated and cheerless and d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वृत्तसंपन्न, अग्निहोत्री मत्तु शुचिव्रत ब्राह्मणनिगॆ पृथ्वियन्नु दानमाडुववनु यमसादनक्कॆ होगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणं वृत्तिसम्पन्नमाहिताग्निं शुचिव्रतम् ।  
@@ -864,6 +1024,11 @@ Even as an affectionate cow runs towards her calf, with full udders dropping mil
 As the moon waxes day by day, even so the merit of a gift of earth becomes enhanced every time such earth produces crops. Those conversant with ancient history sing this verse in connection with the gift of earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिनदिनवू चंद्रन कांतियु वृद्धियागुवंतॆ दानमाडिद भूमियल्लि हुट्टुव सस्य सस्यगळिंदलू दानमाडिदवन पुण्यवु वृद्धियागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा चन्द्रमसो वृद्धिरहन्यहनि जायते।  
@@ -889,6 +1054,11 @@ As the moon waxes day by day, even so the merit of a gift of earth becomes enhan
 Hearing that verse Jamadagni's son (Rama) gave away the whole earth unto Kasyapa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्राचीन विषयगळन्नु तिळिदिरुवरु जामदग्नि परशुरामनु याव भूमिगीतॆयन्नु केळि काश्यपनिगॆ भूमियन्नु दानमाडिदनो आ गीतॆयन्नु वर्णिसुत्तारॆ:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र गाथा भूमिगीताः कीर्तयन्ति पुराविदः।  
@@ -912,6 +1082,11 @@ Hearing that verse Jamadagni's son (Rama) gave away the whole earth unto Kasyapa
 <details><summary>Ganguli</summary>
 
 The verse to which I refer is this, 'Receive me in gift.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नन्नन्ने दानवन्नागि कॊडु. नन्नन्ने दानवन्नागि स्वीकरिसु. नन्नन्नु कॊट्टे नन्नन्नु पडॆदुकॊळ्ळुत्तीयॆ. एकॆंदरॆ ई लोकदल्लि मनुष्यनु एनॆल्ल दानमाडुत्तानो अदे अवनिगॆ इह मत्तु परलोकगळल्लि प्राप्तवागुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -940,6 +1115,11 @@ The verse to which I refer is this, 'Receive me in gift.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+श्राद्धकालदल्लि याव ब्राह्मणनु पृथ्विय ई गीतॆयन्नु पठिसुत्तानो अवनु ब्रह्मभूयनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य इमां व्याहृतिं वेद ब्राह्मणो वेदसम्मिताम्।  
@@ -966,6 +1146,11 @@ The verse to which I refer is this, 'Receive me in gift.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मरणभयवन्नु होगलाडिसुव महा साधनवु भूदान. भूमिदानद प्रायश्चित्तदिंद मनुष्यनु तन्न हिंदिन मत्तु मुंदिन हत्तु पीळिगॆगळन्नु पवित्रगॊळिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्यानामधिशस्तानामरिष्टशमनं महत् ।  
@@ -990,6 +1175,13 @@ The verse to which I refer is this, 'Receive me in gift.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वेदवन्नु तिळियुवुदरिंद हेगो हागॆ ई भूमिगीतॆयन्नु तिळिदुकॊळ्ळुवुदरिंदलू मनुष्यनु तन्न हिंदिन मत्तु मुंदिन हत्तु पीळिगॆगळन्नु पवित्रगॊळिसुत्तानॆ. भूमिये सर्वभूमिगळ उत्पत्तिस्थान मत्तु अदे शाश्वतवादुदु. [^bmr_13_061_61_6]
+
+[^bmr_13_061_61_6]: भूमिर्वैश्वानरी मता।   (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1016,6 +1208,11 @@ The verse to which I refer is this, 'Receive me in gift.
 Give me away. By giving me away, thou (O giver) shall obtain me again!' That which is given away in this life is re-acquired in the next.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपतिय राज्याभिषेकद समयदल्लि ई भूमिगीतॆयन्नु अवनिगॆ केळिसबेकु. अदन्नु केळि अवनु भूमियन्नु दानमाडबहुदु मत्तु साधुजनर भूमियन्नु कसिदुकॊळ्ळदे इरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिषिच्यैव नृपतिं श्रावयेदिममागमम् ।  
@@ -1039,6 +1236,11 @@ Give me away. By giving me away, thou (O giver) shall obtain me again!' That whi
 <details><summary>Ganguli</summary>
 
 That Brahmana who recites this high declaration of the Vedas at the time of a Sraddha attains to the highest reward.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवॆल्लवू ब्राह्मण मत्तु क्षत्रियरन्नु संबंधिसिवॆ ऎन्नुवुदरल्लि संशयविल्ल. राजनु धर्मकुशलनागिरुवुदु राज्यद ऐश्वर्यद प्रथम लक्षणवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1068,6 +1270,11 @@ That Brahmana who recites this high declaration of the Vedas at the time of a Sr
 A gift of earth is a high expiation for the sin of those puissant men who betake themselves to Atharvan rites for doing injuries to others. Indeed, by making a gift of earth one rescues ten generations of one's paternal and maternal race. That person who is even conversant with this Vedic declaration respecting the merits of a gift of earth, succeeds in rescuing ten generations of both his paternal and maternal families. The earth is the original source of all creatures (for it is from earth that all creatures derive their sustenance). It has been said that the deity of fire is the presiding genius of the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यार राजनु अधर्मज्ञनू नास्तिकनू आगिरुत्तानो आ प्रजॆगळु सुखवागि निद्रॆमाडुवुदू इल्ल मत्तु सुखदिंद एळुवुदू इल्ल. आ राजन दुराचारगळिंद सदा उद्विग्नरागिये इरुत्तारॆ. इंतह राष्ट्रदल्लि हॆच्चागि योग-क्षेम ऎन्नुवुदे इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ येषामधर्मज्ञो राजा भवति नास्तिकः।  
@@ -1089,6 +1296,11 @@ A gift of earth is a high expiation for the sin of those puissant men who betake
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ यार राजनु प्राज्ञनू धार्मिकनू आगिरुत्तानो आ प्रजॆगळु सुखवागि निद्रॆमाडुत्तारॆ मत्तु सुखदिंद एळुत्तारॆ कूड.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1115,6 +1327,11 @@ A gift of earth is a high expiation for the sin of those puissant men who betake
 After the coronation ceremony has been performed of a king, this Vedic declaration should be re-cited to him, so that he may make gifts of earth and may never take away earth from a righteous person.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ राजन शुभ नडतॆगळु मत्तु कर्मगळिंद प्रजॆगळु संतुष्टरागिरुत्तारॆ. ऎल्लर योगक्षेमगळागुत्तवॆ. कालक्कॆ सरियागि मळॆबीळुत्तदॆ, प्रजॆगळु तम्म तम्म कर्मगळल्लि तॊडगिकॊंडु अभिवृद्धियन्नु हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य राज्ञः शुभै राज्यैः कर्मभिर्निर्वृता नराः।  
@@ -1134,6 +1351,11 @@ After the coronation ceremony has been performed of a king, this Vedic declarati
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वसुंधरॆयन्नु दानवागि कॊडुववने कुलीननु. अवने पुरुष, बंधु, पुण्यकर्मि, दात मत्तु विक्रांत.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1158,6 +1380,11 @@ After the coronation ceremony has been performed of a king, this Vedic declarati
 <details><summary>Ganguli</summary>
 
 Without doubt, the entire wealth owned by the king belongs to the Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदविदुषि द्विजनिगॆ धन-धान्यसंपन्न भूमियन्नु दानमाडुव मानवरु ई भूमियल्लि आदित्यनंतॆ तेजस्सिनिंद बॆळगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1185,6 +1412,11 @@ Without doubt, the entire wealth owned by the king belongs to the Brahmanas.
 A king well-conversant with the science of duty and morality is the first requisite of the kingdom's prosperity. Those people whose king is unrighteous and atheistic in conduct and belief can never be happy. Such people can never sleep or wake in peace. In consequence of his acts of wickedness his subjects become always filled with anxiety. Protection of what the subjects already have and new acquisitions according to lawful means are incidents that are not noticeable in the kingdom of such a ruler. Those people, again, who have a wise and righteous king, sleep happily and wake up in happiness. Through the blessed and righteous acts of such a king, his subjects become freed from anxiety. The subjects, restrained from wicked acts, grow in prosperity through their own conduct. Capable of retaining what they have, they go on making new acquisitions. That king who makes gifts of earth is regarded as well-born. He is regarded as a man. He is a friend. He is righteous in his acts. He is a giver. He is regarded as possessing prowess. Those men who make gifts of ample and fertile earth unto Brahmanas conversant with the Vedas, always shine in the world, in consequence of their energy, like so many suns. As seeds scattered on the soil grow and return a goodly crop, even so all one's wishes become crowned with fruition in consequence of one's making gifts of earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमियल्लि बित्तिद बीजगळु हेगॆ हॆच्चु फलवन्नु कॊडुत्तवॆयो हागॆ भूमिदानवन्नु माडुवुदरिंद संपूर्ण कामनॆगळु सफलवागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा सस्यानि रोहन्ति प्रकीर्णानि महीतले।  
@@ -1208,6 +1440,11 @@ A king well-conversant with the science of duty and morality is the first requis
 <details><summary>Ganguli</summary>
 
 Aditya and Varuna and Vishnu and Brahman and Soma and Hutasana, and the illustrious and trident-bearing Mahadeva, all applaud the man that makes a gift of earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदित्य, वरुण, विष्णु, ब्रह्म, सोम, हुताशन मत्तु भगवान् शूलपाणियू कूड भूमिदानमाडिदवनन्नु अभिनंदिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1235,6 +1472,11 @@ Aditya and Varuna and Vishnu and Brahman and Soma and Hutasana, and the illustri
 Living creatures spring into life from the earth and it is into the earth that they become merged when they disappear. Living creatures which are distributed into four classes (i.e., viviparous, oviparous, filthborn, and vegetables) have earth for their constituent essence. The earth is both the mother and father of the universe of creatures, O monarch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषरु भूमियल्लि हुट्टुत्तारॆ मत्तु भूमियल्लिये लीनरागुत्तारॆ. अंडज, जरायुज, स्वेदज मत्तु उद्भिज – ई नाल्कू प्रकारद प्राणिगळ शरीरगळु भूमिगुणात्मकवादवुगळे.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूमौ जायन्ति पुरुषा भूमौ निष्ठां व्रजन्ति च।  
@@ -1258,6 +1500,11 @@ Living creatures spring into life from the earth and it is into the earth that t
 <details><summary>Ganguli</summary>
 
 There is no element, O ruler of men, that can compare with earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! जनाधिप! ई भूमियु जगत्तिन माता मत्तु पिता. इवळिगॆ समान बेरॆ यावुदू इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1285,6 +1532,11 @@ There is no element, O ruler of men, that can compare with earth.
 In this connection is cited the old narrative of a discourse between the celestial preceptor Vrihaspati and Indra the ruler of Heaven, O Yudhishthira.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद बृहस्पति मत्तु इंद्रर ई संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -1310,6 +1562,11 @@ In this connection is cited the old narrative of a discourse between the celesti
 Having adored Vishnu in a hundred sacrifices each of which was distinguished by plentiful gifts as Dakshina, Maghavat put this question to Vrihaspati, that foremost of all eloquent persons.'
 
 "Maghavat said, 'O illustrious one, by what gift does one succeed in coming to Heaven and attaining to beatitude?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महादक्षिणायुक्तवाद नूरु क्रतुगळन्नु पूरैसिद मघवा इंद्रनु वाग्विदरल्लि श्रेष्ठ बृहस्पतियल्लि केळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1342,6 +1599,11 @@ Having adored Vishnu in a hundred sacrifices each of which was distinguished by 
 O foremost of speakers, do thou tell me of that gift which is productive of high and inexhaustible merit.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! मातनाडुववरल्लि श्रेष्ठ! याव दानद प्रभावदिंद स्वर्गक्किंतलू हॆच्चिन सुखवु दॊरॆयुत्तदॆ? यावुदर फलवु अक्षय मत्तु अधिक फलपूर्णवादुदु? अदर कुरितु ननगॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् केन दानेन स्वर्गतः सुखमेधते।  
@@ -1370,6 +1632,11 @@ _इन्द्र बोले—_ वक्ताओंमें श्रे
 <details><summary>Ganguli</summary>
 
 "Bhishma continued, 'Thus addressed by the chief of the celestials the preceptor of the deities, viz., Vrihaspati of great energy, said these words in reply unto him of a hundred sacrifices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुरेंद्रनु हीगॆ केळलु देवपुरोहित महातेजस्वी बृहस्पतियु शतक्रतुविगॆ उत्तरिसिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1404,6 +1671,11 @@ _भीष्मजी कहते हैं—_ भारत! देवरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“वृत्रहन्! सुवर्णदान, गोदान मत्तु भूमिदानवन्नु माडुव महाप्राज्ञनु सर्वपापगळिंद मुक्तनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुवर्णदानं गोदानं भूमिदानं च वृत्रहन्।  
@@ -1431,6 +1703,11 @@ _बृहस्पतिने कहा—_ वृत्रासुरका 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवेंद्र! प्रभो! मनीषिणरु हेळुवंतॆ नानु भूमिदानक्किंतलू श्रेष्ठवादुदु यावुदू इल्ल ऎंदु अभिप्रायपडुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1477,6 +1754,11 @@ Endued as he is with the merits that attach to the gift of earth, the region of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विबुधश्रेष्ठ! रणदल्लि उत्साहितरागि युद्धदल्लि हतरागि स्वर्गक्कॆ होद शूररॆल्लरू भूमियन्नु दानमाडिदवनन्नु अतिक्रमिसलाररु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये शूरा निहता युद्धे स्वर्याता रणगृद्धिनः।  
@@ -1497,6 +1779,11 @@ Endued as he is with the merits that attach to the gift of earth, the region of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्वामिय श्रेयस्सन्ने मनस्सिनल्लिट्टुकॊंडु रणभूमियल्लि हतनागि ब्रह्मलोकवन्नु सेरुव शूरनू कूड भूमियन्नु दानमाडिदवनन्नु अतिक्रमिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भर्तुर्निःश्रेयसे युक्तास्त्यक्तात्मानो रणे हताः।  
@@ -1516,6 +1803,11 @@ Endued as he is with the merits that attach to the gift of earth, the region of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भूमियन्नु दानमाडुववनु तन्न पूर्वजर ऐदु पीळिगॆ मत्तु मुंदॆ बरलिरुव आरु पीळिगॆगळन्नु ऒट्टु हन्नॊंदु पीळिगॆगळन्नु उद्धरिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1540,6 +1832,11 @@ Endued as he is with the merits that attach to the gift of earth, the region of 
 <details><summary>Ganguli</summary>
 
 That king, O Sakra, who desires to have prosperity and who wishes to win happiness for himself, should always make gifts of earth, with due rites, unto deserving persons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरंदर! रत्नयुक्त वसुधॆयन्नु दानमाडुववनु सर्वकल्मशगळिंद मुक्तनागि स्वर्गलोकदल्लि मॆरॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1567,6 +1864,11 @@ That king, O Sakra, who desires to have prosperity and who wishes to win happine
 If after committing numerous sins a person makes gifts of earth unto members of the regenerate class, he casts off all those sins like a snake casting off its slough. The person that makes a gift of earth is said to make gifts of everything, that is, of seas and rivers and mountains and forests.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धन-धान्यसंपन्न मत्तु समस्त कामगुणगळिंद युक्त भूमियन्नु दानमाडिदवनु इन्नॊंदु जन्मदल्लि राजाधिराजनागुत्तानॆ. एकॆंदरॆ इदु सर्वोत्तम दानवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महीं स्फीतां ददद् राजन्‌ सर्वकामगुणान्विताम्।  
@@ -1592,6 +1894,11 @@ If after committing numerous sins a person makes gifts of earth unto members of 
 By making a gift of earth, the person is said to give away lakes and tanks and wells and streams.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासव! सर्वकामसमायुक्तळाद काश्यपी भूमियन्नु यारु कॊडुत्तारो अवनन्नु सर्वभूतगळू नन्नन्ने दानवागि कॊडुत्तिद्दानॆ ऎंदु तिळियुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वकामसमायुक्तां काश्यपीं यः प्रयच्छति।  
@@ -1611,6 +1918,11 @@ By making a gift of earth, the person is said to give away lakes and tanks and w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सहस्राक्ष! सर्वकामनॆगळन्नू पूरैसुव मत्तु सर्वकामगुणयुक्त कामधेनुस्वरूपी भूमियन्नु दानमाडुव मानवनु स्वर्गक्कॆ होगुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1637,6 +1949,11 @@ By making a gift of earth, the person is said to give away lakes and tanks and w
 In consequence of the moisture of earth, one is said to give away articles of diverse tastes by making a gift of earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुरेंद्र! इल्लि भूमिदानवन्नु माडिदवनिगॆ परलोकदल्लि जेनुहनि, तुप्प, हालु मत्तु मॊसरिन प्रवाहवुळ्ळ नदिगळु तृप्तिपडिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मधुसर्पिःप्रवाहिण्यः पयोदधिवहास्तथा ।  
@@ -1656,6 +1973,11 @@ In consequence of the moisture of earth, one is said to give away articles of di
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भूमिदानदिंद नृपतियु राजकिल्बिषगळिंद मुक्तनागुत्तानॆ. भूमिदानक्किंतलू हॆच्चिन दानवु इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1682,6 +2004,11 @@ In consequence of the moisture of earth, one is said to give away articles of di
 The man who makes a gift of earth is regarded as giving away herbs and plants possessed of high and efficacious virtues, trees adorned with flowers and fruit, delightful woods, and hillocks.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समुद्रांत ई भूमियन्नु शस्त्रगळिंद गॆद्दु दानमाडुववन कुरितु ऎल्लियवरॆगॆ ई भूमियु इरुवुदो अल्लियवरॆगॆ जनरु हेळिकॊळ्ळुत्तिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददाति यः समुद्रान्तां पृथिवीं शस्त्रनिर्जिताम्।  
@@ -1701,6 +2028,11 @@ The man who makes a gift of earth is regarded as giving away herbs and plants po
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरंदर! रसभरितवाद ई पुण्य भूमियन्नु दानमाडुवन भूमिदानदिंद गळिसिद गुणयुक्त लोकगळु क्षीणिसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1728,6 +2060,11 @@ The man who makes a gift of earth is regarded as giving away herbs and plants po
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शक्र! सततवू ऐश्वर्य मत्तु सुखवन्नु बयसुव पार्थिवनु विधिवत्तागि सत्पात्ररिगॆ भूमिदानवन्नु माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वदा पार्थिवेनेह सततं भूतिमिच्छता।  
@@ -1754,6 +2091,11 @@ The man who makes a gift of earth is regarded as giving away herbs and plants po
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पापवन्नु माडिदवनू द्विजातियवरिगॆ भूमियन्नु दानमाडि हावु तन्न पॊरॆयन्नु कळचुवंतॆ माडिद पापगळन्नु कळचिकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि कृत्वा नरः पापं भूमिं दत्त्वा द्विजातये।  
@@ -1774,6 +2116,11 @@ The man who makes a gift of earth is regarded as giving away herbs and plants po
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शक्र! वसुधॆयन्नु दानवन्नागि कॊडुव नरनु सागर, नदिगळु, पर्वतगळु मत्तु वनगळु ऎल्लवन्नू दानवागि कॊट्ट फलवन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सागरान् सरितः शैलान् काननानि च सर्वशः।  
@@ -1793,6 +2140,11 @@ The man who makes a gift of earth is regarded as giving away herbs and plants po
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये वसुधॆयन्नु दानमाडुववनु कॆरॆ, बावि, जलपातगळु, सरोवरगळु, कॊब्बु, मत्तु सर्व प्रकारद रसगळन्नु दानमाडिदुदर फलवन्नू पडॆदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1820,6 +2172,11 @@ The man who makes a gift of earth is regarded as giving away herbs and plants po
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वसुधॆयन्नु दानमाडुववनु क्षीरसंपन्न औषधिगळु, फल मत्तु पुष्पभरित वृक्षगळु, वन, हुल्लुगावलु मत्तु पर्वतगळन्नू दानमाडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ओषधीर्वीर्यसम्पन्ना नगान् पुष्पफलान्वितान् ।  
@@ -1843,6 +2200,11 @@ The man who makes a gift of earth is regarded as giving away herbs and plants po
 <details><summary>Ganguli</summary>
 
 The merit that a person acquires by making a gift of earth is incapable of being acquired by the performance of even such great sacrifices as the Agnishtoma and others with plentiful gifts in the shape of Dakshina.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूमिदानदिंद पडॆदुकॊळ्ळुवष्टु फलवन्नु भूरिदक्षिणॆगळन्नित्तु अग्निष्टोमादि यज्ञगळिंदलू पडॆयलिक्कागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1870,6 +2232,11 @@ The merit that a person acquires by making a gift of earth is incapable of being
 <details><summary>Ganguli</summary>
 
 The giver of earth, it has been already said, rescues ten generations of both his paternal and maternal races. Similarly, by taking away earth that was given away, one hurls oneself into hell and casts ten generations of both one's paternal and maternal lines into the same place of misery. That man who having promised to make a gift of earth does not actually make it, or who having made a gift takes it back, has to pass a long time, in great misery in consequence of being tied with the noose of Varuna at the command of Death.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूमियन्नु दानमाडुववनु तन्न हत्तु पीळिगॆगळन्नु उद्धरिसुत्तानॆ मत्तु कॊट्टु हिंदॆ कसिदुकॊळ्ळुववनु तन्न हत्तु पीळिगॆयवरन्नु नरकदल्लि तळ्ळुत्तानॆ. मॊदले कॊट्टिद्द भूमियन्नु अपहरिसुववनु स्वयं नरकक्कॆ होगुत्तानॆ. भूदानद प्रतिज्ञॆमाडि दानमाडद मत्तु कॊट्टु हिंतॆगॆदुकॊळ्ळुववनु मृत्युविन आज्ञॆयंतॆ वरुणन पाशगळिगॆ सिलुकि अनेक कष्टगळन्नु अनुभविसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1907,6 +2274,11 @@ The giver of earth, it has been already said, rescues ten generations of both hi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अग्निहोत्रि, सदा यज्ञगळल्लि तॊडगिरुव, अतिथिगळन्नु आदरिसुव आदरॆ जीविकावृत्तियन्नु कळॆदुकॊंडिरुव द्विजश्रेष्ठनन्नु परिपालिसुववनु यमन बळिसारुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहिताग्निं सदायज्ञं कृशवृत्तिं प्रियातिथिम्।  
@@ -1940,6 +2312,11 @@ Those men have never to go to Yama who honour and worship those foremost of Brah
 That man who succeeds by his endeavours in re-establishing a king driven away from his kingdom, obtains residence in heaven and is much honoured by the denizens thereof.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरंदर! राजनादवनु ब्राह्मणरिगॆ ऋणीभूतनागिरबेकु. इतर वर्णदवरल्लियू दुर्बलरादवन्नु उद्धरिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणेष्वनृणीभूतः पार्थिवः स्यात् पुरंदर।  
@@ -1963,6 +2340,11 @@ That man who succeeds by his endeavours in re-establishing a king driven away fr
 <details><summary>Ganguli</summary>
 
 That king who succeeds in making gifts of earth with such crops standing thereon as sugar-cane or barley or wheat, or with kine and horses and other draft cattle,--earth that has been won with the might of the giver's arms,--that has mineral wealth in its bowels and that is covered with every kind of wealth of the surface, wins inexhaustible regions of felicity in the next world, and such a king it is that is said to perform the earth-sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+त्रिदशाधिप! सुरश्रेष्ठ! जीवन वृतियु नष्टवागिरुव ब्राह्मणनिगॆ इतररु कॊट्टिद्द भूमियन्नु ऎंदू कसिदुकॊळ्ळबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1990,6 +2372,11 @@ That king who succeeds in making gifts of earth with such crops standing thereon
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न भूमियन्नु कळॆदुकॊंडु दुःखितनागि दीन ब्राह्मणनु सुरिसुव कण्णीरु भूमियन्नु कसिदुकॊंडवन मूरु पीळिगॆगळन्नु नाशपडिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाश्रु पतितं तेषां दीनानामथ सीदताम्।  
@@ -2013,6 +2400,11 @@ That king who succeeds in making gifts of earth with such crops standing thereon
 <details><summary>Ganguli</summary>
 
 That king who makes a gift of earth becomes washed of every sin and is, therefore, pure and approved of the righteous. In this world he is highly honoured and applauded by all righteous men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सहस्राक्ष! राष्ट्रदिंद च्युतनाद भूमिपालनन्नु पुनः संस्थापिसुववनु नाकपृष्ठदल्लि वासिसि मॆरॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2040,6 +2432,11 @@ That king who makes a gift of earth becomes washed of every sin and is, therefor
 <details><summary>Ganguli</summary>
 
 The merit that attaches to a gift of earth increases every time the earth given away bears crops for the benefit of the owner, even as a drop of oil, falling upon water, is seen to extend on every side, and cover the watery surface.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कब्बुगळिंद तुंबिरुव, जोळ-गोधिगळ फसलुगळिरुव, गोवु-कुदुरॆगळ वाहनगळिंद संपूर्णवागिरुव, निधिगर्भॆ सर्वरत्नपरिच्छदॆ भूमियन्नु बाहुवीर्यदिंद गॆद्दु दानमाडिदवनिगॆ अक्षय लोकगळु दॊरॆयुत्तवॆ. इदन्ने भूमिसत्र ऎंदू करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2072,6 +2469,11 @@ The merit that attaches to a gift of earth increases every time the earth given 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वसुंधरॆयन्नु दानमाडिदवनु सर्व कलुषगळन्नु तॊळॆदुकॊंडु पापरहितनागि साधुपुरुषर गौरवक्कॆ पात्रनागि साधुगळ लोकगळल्लि मॆरॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विधूय कलुषं सर्वं विरजाः सम्मतः सताम्।  
@@ -2097,6 +2499,11 @@ The merit that attaches to a gift of earth increases every time the earth given 
 Those heroic kings and ornaments of assemblies who cast off their lives in battle with faces towards the foe, attain, O Sakra, to the region of Brahman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्र! नीरिनल्लि हाकिद ऎण्णॆय ऒंदे ऒंदु बिंदुवु हेगॆ ऎल्लकडॆ हरडिकॊळ्ळुत्तदॆयो हागॆ दानमाडिद भूमियल्लि सस्यगळु बॆळॆद हागॆ दानमाडिदवन पुण्यवु हॆच्चागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाप्सु पतितः शक्र तैलबिन्दुर्विसर्पति।  
@@ -2116,6 +2523,11 @@ Those heroic kings and ornaments of assemblies who cast off their lives in battl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शक्र! शत्रुगळिगॆ अभिमुखरागि रणाग्रदल्लि वधिसल्पडुव समितिशोभन शूर महीपालरु ब्रह्मलोकक्कॆ होगुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2140,6 +2552,11 @@ Those heroic kings and ornaments of assemblies who cast off their lives in battl
 <details><summary>Ganguli</summary>
 
 Beautiful damsels skilled in music and dancing and adorned with garlands of celestial flowers, approach, O chief of the deities, the giver of earth as he comes to heaven departing from the earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवेंद्र! भूमियल्लि दानमाडिदवन सेवॆगॆ सदा दिवियल्लि नृत्यगीतपर दिव्यमालाविभूषित नारियरु निंतिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2167,6 +2584,11 @@ Beautiful damsels skilled in music and dancing and adorned with garlands of cele
 That king who makes gifts of earth with due rites unto persons of the regenerate order, sports in bliss in the celestial regions, adorned all the while by the deities and Gandharvas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तम विधियल्लि द्विजातियरिगॆ महियन्नु दानमाडिदवनु देव-गंधर्वरिंद पूजितनागि स्वर्गदल्लि सुखवागि आनंदिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मोदते च सुखं स्वर्गे देवगन्धर्वपूजितः।  
@@ -2192,6 +2614,11 @@ That king who makes gifts of earth with due rites unto persons of the regenerate
 A century of Apsaras, adorned with celestial garlands, approach, O chief of the deities, the giver of earth as he ascends to the region of Brahman. Flowers of excellent perfumes, an excellent conch and excellent seat, an umbrella and excellent steeds with excellent vehicles, are always ready for the person how makes gifts of earth. By making gifts of earth a king can always command flowers of excellent perfumes and heaps of gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवेंद्र! भूमियन्नु दानमाडिद मनुष्यनन्नु सदा दिव्यमालाविभूषित नूरु अप्सरॆयरु सेवॆगैयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतमप्सरसश्चैव दिव्यमाल्यविभूषिताः ।  
@@ -2211,6 +2638,11 @@ A century of Apsaras, adorned with celestial garlands, approach, O chief of the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भूमियन्नु दानमाडिदवनिगॆ शंख, सिंहासन, चत्र, उत्तम कुदुरॆगळु, मत्तु श्रेष्ठ आनॆगळु, पुष्पगळु मत्तु हिरण्यभंडारगळु दॊरॆयुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2235,6 +2667,11 @@ A century of Apsaras, adorned with celestial garlands, approach, O chief of the 
 <details><summary>Ganguli</summary>
 
 Possessed of all kinds of wealth the commands of such a king can never be disobeyed anywhere, and cries of victory hail him wheresoever he may approach.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरंदर! भूमिदातनिगॆ ऎंदू मुरियद आज्ञॆ, जयघोष, पुष्पगळु मत्तु स्वर्गफलगळु दॊरॆयुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2262,6 +2699,11 @@ Possessed of all kinds of wealth the commands of such a king can never be disobe
 The rewards that attach to gifts of earth consist of residence in heaven, O Purandara, and gold, and flowers, and plants and herbs of medicinal virtue, and Kusa and mineral wealth and verdant grass. A person by making a gift of earth acquires in his next life nectar yielding earth. There is no gift that is equal to a gift of earth. There is no senior worthy of greater respect than the mother. There is no duty higher than truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमियन्नु दानमाडिद पुरुषनु हिरण्यपुष्पगळु, औषधगळु, सुंदर कुश मत्तु हुल्लुगावलुगळु मत्तु अमृतवन्नु हुट्टिसुव भूमियन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूमिदानस्य पुण्यानि फलं स्वर्गः पुरंदर।  
@@ -2286,6 +2728,11 @@ The rewards that attach to gifts of earth consist of residence in heaven, O Pura
 <details><summary>Ganguli</summary>
 
 There is no wealth more precious than that which is given away.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूमिगॆ समनाद दानविल्ल. तायिगॆ समनाद गुरुविल्ल. सत्यक्कॆ समनाद धर्मविल्ल. दानक्कॆ समनाद निधियिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2325,6 +2772,11 @@ There is no wealth more precious than that which is given away.'
 "Bhishma continued, 'Hearing these words from the son of Angiras, Vasava made a gift unto him of the whole earth with all her jewels and gems and all her wealth of diverse kinds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आंगिरसन ई मातन्नु केळि वासवनु वसुरत्नसमाकीर्ण ई वसुधॆयन्नु आंगिरसनिगॆ दानवन्नागित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदांगिरसाच्छ्रुत्वा वासवो वसुधामिमाम् ।  
@@ -2357,6 +2809,11 @@ _भीष्मजी कहते हैं—_ राजन्! बृहस�
 If these verses declaring the merit attaching to gifts of earth be recited on the occasion of a Sraddha, neither Rakshasas nor Asuras can succeed in appropriating any share of the offerings made in it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमिदानद ई किर्तनॆयन्नु श्राद्धदल्लि पठिसिदरॆ आ श्राद्धवु राक्षसर मत्तु असुरर पालागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य इदं श्रावयेच्छ्राद्धे भूमिदानस्य सम्भवम्।  
@@ -2380,6 +2837,11 @@ If these verses declaring the merit attaching to gifts of earth be recited on th
 <details><summary>Ganguli</summary>
 
 Without doubt, the offerings one makes unto the Pitris at such a Sraddha become inexhaustible.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितृगळिगॆ नीडिद्दुदु अक्षयवागुत्तवॆ ऎन्नुवुदरल्लि संशयविल्ल. आदुदरिंद श्राद्धद समयदल्लि ऊटमाडुत्तिरुव ब्राह्मणरिगॆ विप्रनु इदन्नु केळिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2413,6 +2875,11 @@ Without doubt, the offerings one makes unto the Pitris at such a Sraddha become 
 Hence, on occasions of Sraddhas, the man of learning should recite these verses on the subject of the merits that attach to gifts of earth, in the presence and hearing of the invited Brahmanas when engaged in eating. I have thus, O chief of the Bharatas, discoursed unto thee of that gift which is the foremost of all gifts. What else dost thou wish to hear?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! भरतशार्दूल! हीगॆ नानु सर्वदानगळल्लि श्रेष्ठवादुदर कुरितु हेळिदॆ. इन्नू एनन्नु केळबयसुत्तीयॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येतत् सर्वदानानां श्रेष्ठमुक्तं तवानघ।  
@@ -2422,6 +2889,11 @@ Hence, on occasions of Sraddhas, the man of learning should recite these verses 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 निष्पाप भरतश्रेष्ठ! इस प्रकार मैंने सब दानोंमें श्रेष्ठ पृथ्वीदानका माहात्म्य तुम्हें बताया है, अब और क्या सुनना चाहते हो?॥९६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि इंद्रबृहस्पतिसंवाद ऎन्नुव अरवत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "012 कुश, क्रौंच और पुष्कर आद
 
 कुश, क्रौंच और पुष्कर आदि द्वीपोंका तथा राहु, सूर्य एवं चन्द्रमाके प्रमाणका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+उत्तरद्वीपादिसंस्थान वर्णन (1-50).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "012 कुश, क्रौंच और पुष्कर आद
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'O Kauravya, that which is heard about the islands in the north, I will recount to thee, O Great king. Listen to me now. (Thither in the north) is the ocean whose waters are clarified butter. Then is the ocean whose waters are curds. Next cometh the ocean whose waters are wine, and then is another ocean of water. The islands, O king, are double in area of one another as they proceed further and further towards the north.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “कौरव्य! उत्तरदल्लिरुव द्वीपगळ कुरितु हेळिदुदन्नु केळिद्देवल्ल? महाराज! केळिदहागॆ अदन्नु निनगॆ हेळुत्तेनॆ. केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _संजय बोले—_ महाराज! कुरुनन्दन! 
 And they are surrounded, O king, by these oceans.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिरुव समुद्रद नीरु तुप्प. अदर नंतरद समुद्रद नीरु मॊसरु. नंतरद्दु सुरॆये नीरागिरुव सागर मत्तु इन्नॊंदु नीरिरुव घर्मसागर.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घृततोयः समुद्रोऽत्र दधिमण्डोदकोऽपरः ।  
@@ -83,6 +98,11 @@ And they are surrounded, O king, by these oceans.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! अवॆल्लवू परस्परररिगिंत द्विगुणवागिवॆ. महाराज! ऎल्लवू पर्वतगळिंद सुत्तुवरॆयल्पट्टिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +127,11 @@ And they are surrounded, O king, by these oceans.
 <details><summary>Ganguli</summary>
 
 In the island that is in the middle, there is a large mountain called Goura made of red arsenic; on the western island, O king, is the mountain Krishna that is the favourite (abode) of Narayana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मध्यम द्वीपदल्लि कॆंपुशिलॆय गौरवॆन्नुव महा गिरियिदॆ. नृप! अदक्कॆ पश्चिमदल्लि कृष्ण ऎंब, नारायणनिगॆ प्रियवाद गिरियिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -139,6 +164,11 @@ In the island that is in the middle, there is a large mountain called Goura made
 There Kesava guardeth celestial gems (in profusion), and thence, inclined to grace, he bestoweth happiness on creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि केशवनु दिव्य रत्नगळन्नु स्वयं रक्षिसुत्तानॆ. प्रजापतियंतॆ आसीननागि प्रजॆगळॆगॆ विविध सुखगळन्नु करुणिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र रत्नानि दिव्यानि स्वयं रक्षति केशवः।  
@@ -162,6 +192,11 @@ There Kesava guardeth celestial gems (in profusion), and thence, inclined to gra
 <details><summary>Ganguli</summary>
 
 Along with the kingdoms there, O king, the (celestial) clump of Kusa grass in Kusadwipa, and the Salmali tree in the island of Salmalika, are adored.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! अल्लिय जनपदगळ मध्यॆयिरुव कुशद्वीप कुशस्तंबगळु, मत्तु शल्मलि द्वीप मत्तु शल्मली वृक्षगळु (बूरुगद मरगळु) संपूज्यवादवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -189,6 +224,11 @@ Along with the kingdoms there, O king, the (celestial) clump of Kusa grass in Ku
 In the Krauncha island also, the mountain called Maha-krauncha that is a mine of all kinds of gems is, O king, always adored by all the four orders of men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! क्रौंचद्वीपदल्लिरुव रत्नगळ आकर महाक्रौंच गिरियन्नु चातुर्वर्णदवरु नित्यवू पूजिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रौञ्चद्वीपे महाक्रौञ्चो गिरी रत्नचयाकरः।  
@@ -213,6 +253,11 @@ In the Krauncha island also, the mountain called Maha-krauncha that is a mine of
 <details><summary>Ganguli</summary>
 
 (There), O monarch, is the mountain called Gomanta that is huge and consists of all kinds of metals, and whereon always resideth, mingling with those that have been emancipated, the puissant Narayana, otherwise called Hari, graced with prosperity and possessed of eyes like lotus leaves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! गोमंद पर्वतवु तुंबा दॊड्डदु मत्तु सर्व धातुगळन्नू हॊंदिरुवंथहुदु. अल्लि नित्यवू मोक्षहॊंदिदवरिंद स्तुतिसल्पट्टु श्रीमान् कमललोचन प्रभु हरि नारायणनु वासिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -245,6 +290,13 @@ In the Krauncha island also, the mountain called Maha-krauncha that is a mine of
 <details><summary>Ganguli</summary>
 
 In Kusadwipa, O king of kings, there is another mountain variegated with corals and called after the name of that island itself. This mountain is inaccessible and made of gold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! कुशद्वीपदल्लि विद्रुमगळिंद कूडिरुव सुधाम ऎंब हॆसरिन दुर्धर्ष पर्वतवू मत्तु ऎरडनॆयदागि हेमपर्वत द्युतिमान्, मूरनॆयदु कुमुद गिरि, नाल्कनॆयदु पुष्पवान्, ऐदनॆयदु कुशेशय मत्तु आरनॆयदर हॆसरु हरिगिरि. ई आरु उत्तम पर्वतगळु. अवुगळ विस्तारगळु क्रमेणवागि हिंदिनदक्किंत द्विगुणवागिवॆ[^bmr_06_013_13_1].
+
+[^bmr_06_013_13_1]: कुशद्वीपदल्लि मॊदलनॆयदाद गौरपर्वतक्कू ऎरडनॆयदाद सुधामपर्वतक्कू अंतरवु ऒंदु साविर योजनॆगळागिद्दरॆ सुधाम पर्वतक्कू मूरनॆयदाद कुमुदपर्वतक्कू ऎरडु साविर योजनॆगळु. कुमुदपर्वतक्कू पुष्पवत्पर्वतक्कू अंतर नाल्कु साविर योजनॆगळु. हीगॆ उत्तरोत्तर पर्वतगळ विस्तीर्णवु द्विगुणवागुत्ता होगुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -333,6 +385,11 @@ Possessed of great splendour, O Kauravya, there is a third mountain there that i
 These are the six principal mountains.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+औद्भिदवु मॊदलनॆय वर्ष. ऎरडनॆयदु वेणुमंडल. मूरनॆयदु रथाकार. नाल्कनॆयदु पालनवॆंदु हेळुत्तारॆ. धृतिमत् ऐदनॆय वर्ष. आरनॆय वर्षवु प्रभाकर. एळनॆयदु कपिल वर्ष. ई एळु वर्षपुंजकगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तृतीयं सुरथाकारं चतुर्थं कम्बलं स्मृतम्।  
@@ -370,6 +427,11 @@ The intervening spaces between one another of these six mountains increaseth in 
 "'As regards the rest of the islands, O ruler of men, I will recount all that hath been heard by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जगतीश्वर! इवुगळल्लि देव-गंधर्वरु मत्तु प्रजॆगळु विहरिसि रमिसुत्तारॆ. अवुगळल्लि जनरु सायुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्तमं कापिलं वर्षं सप्तैते वर्षलम्भकाः।  
@@ -391,6 +453,11 @@ The intervening spaces between one another of these six mountains increaseth in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! आ वर्षगळल्लि दस्युगळू म्लेच्छ जातियवरू इरुवुदिल्ल. पार्थिव! जनरॆल्लरू गौरवर्णदवरू सुकुमाररू आगिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -415,6 +482,13 @@ The intervening spaces between one another of these six mountains increaseth in 
 <details><summary>Ganguli</summary>
 
 Listen, O monarch, with an attentive mind. In the Krauncha island, O great king, there is a large mountain called Krauncha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुजेश्वर! उळिदिरुव वर्षगळ कुरितु केळिदंतॆ हेळुत्तेनॆ. महाराज! अव्यग्रमस्सिनिंद अदन्नु केळु.
+
+महाराज! क्रौंचद्वीपदल्लि क्रौंचवॆंब महागिरि. क्रौंचदिंद आचॆगॆ वामनक. वामनदिंद अंधकारक.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -448,6 +522,11 @@ Listen, O monarch, with an attentive mind. In the Krauncha island, O great king,
 <details><summary>Ganguli</summary>
 
 Next to Krauncha is Vamanaka; and next to Vamanaka is Andhakara. And next to Andhakara, O king, is that excellent of mountains called Mainaka. After Mainaka, O monarch, is that best of mountains called Govinda; and after Govinda, O king, is the mountain called Nivida.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अंधकारद आचॆ पर्वतोत्तम मैनाकविदॆ. राजन्! मैनाकद आचॆ उत्तम गिरि गोविंदविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -485,6 +564,13 @@ Next to Krauncha is Vamanaka; and next to Vamanaka is Andhakara. And next to And
 O multiplier of thy race, the intervening spaces between one another of these mountains increaseth in the ratio of one to two. I will now tell thee the countries that lie there. Listen to me as I speak of them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वंशवर्धन! गोविंदद आचॆ विस्तीर्णदल्लि अदर ऎरडु पट्टिरुव निबिड ऎंब हॆसरिन पर्वतविदॆ.
+
+अल्लि इरुव देशगळ कुरितु हेळुत्तेनॆ. केळु. क्रौंचदल्लिरुवुदु कुशल देश. वामनदल्लिरुवुदु मनोनुग.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परस्तु द्विगुणस्तेषां विष्कम्भो वंशवर्धन।  
@@ -514,6 +600,11 @@ O multiplier of thy race, the intervening spaces between one another of these mo
 <details><summary>Ganguli</summary>
 
 The region near Krauncha is called Kusala; that near Vamanaka is Manonuga. The region next to Manonuga, O perpetuator of Kuru's race, is called Ushna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुकुलोद्वह! मनोनुगद आचॆयिरुव देशवु उष्ण. उष्णद आचॆ प्रावरक. प्रावरकद आचॆयिरुवुदु अंधकारक.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -547,6 +638,11 @@ The region near Krauncha is called Kusala; that near Vamanaka is Manonuga. The r
 After Ushna is Pravaraka; and after Pravaraka is Andhakaraka. The country after Andhakaraka is named Munidesa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंधकारकदेशद नंतर मुनिदेशवॆंदु हेळुत्तारॆ. मुनिदेशद आचॆ दुंदुभिस्वनवॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उष्णात् परः प्रावरकः प्रावारादन्धकारकः।  
@@ -571,6 +667,11 @@ After Ushna is Pravaraka; and after Pravaraka is Andhakaraka. The country after 
 <details><summary>Ganguli</summary>
 
 After Munidesa the region is called Dundubhiswana teeming with Siddhas and Charanas. The people are almost white in complexion, O king. All these countries, O monarch, are the habitations of gods and Gandharvas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! महाराज! ई सिद्ध-चारणरिंद कूडिद, देव-गंधर्व सेवित देशगळल्लिरुवववरु गौरवर्णदवरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -604,6 +705,11 @@ After Munidesa the region is called Dundubhiswana teeming with Siddhas and Chara
 In (the island of) Pushkara is a mountain called Pushkara that abounds with jewels and gems.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुष्करदल्लि पुष्कर ऎन्नुव मणिरत्नगळ पर्वतविदॆ. अल्लि नित्यवू स्वयं देव प्रजापतियु वासिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुष्करे पुष्करो नाम पर्वतो मणिरत्नवान् ॥ २४ ॥
@@ -633,6 +739,11 @@ In (the island of) Pushkara is a mountain called Pushkara that abounds with jewe
 <details><summary>Ganguli</summary>
 
 There always dwelleth the divine Prajapati himself. Him all the gods and great Rishis always adore with gratifying words and worship reverently, O king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! अवनन्नु नित्यवू ऎल्ल देवतॆगळू, महर्षिगळू वाक्, मनस्सु मत्तु अनुकूलगळिंद पूजिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -669,6 +780,11 @@ There always dwelleth the divine Prajapati himself. Him all the gods and great R
 Diverse gems from Jamvudwipa are used there. In all these islands, O king, Brahmacharyya, truth, and self-control of the dwellers, as also their health and periods of life, are in the ratio of one to two as the islands are more and more remote (northwards). O king, the land in those islands, O Bharata, comprises but one country, for that is said to be one country in which one religion is met with. The Supreme Prajapati himself, upraising the rod of chastisement, always dwelleth there, protecting those islands. He, O monarch, is the king. He is their source of bliss. He is the father, and he is the grand-father.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! जंबूद्वीपद विविध रत्नगळन्नु तंदु इल्लि बळसलागुत्तदॆ. ई ऎल्ल द्वीपगळ प्रजॆगळु ब्रह्मचर्य, सत्य, मत्तु दमगळिंद कूडिद विप्ररु. इवर आरोग्य मत्तु आयुस्सिन प्रमाणगळॆरडू द्विगुण द्विगुणगळागुत्ता होगुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जम्बूद्वीपात् प्रवर्तन्ते रत्नानि विविधान्युत ॥ २६ ॥  
@@ -699,6 +815,11 @@ Diverse gems from Jamvudwipa are used there. In all these islands, O king, Brahm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ई द्वीपगळल्लि ऒंदे जनपदविदॆ. ई जनपददल्लि ऒंदे धर्मवु काणिसुत्तदॆ ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एको जनपदो राजन् द्वीपेष्वेतेषु भारत।  
@@ -726,6 +847,11 @@ Diverse gems from Jamvudwipa are used there. In all these islands, O king, Brahm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! स्वयं प्रजापति ईश्वरनु दंडवन्नु हिडिदु नित्यवू ई द्वीपगळन्नु रक्षिसलु निंतिरुवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईश्वरो दण्डमुद्यम्य स्वयमेव प्रजापतिः।  
@@ -745,6 +871,11 @@ Diverse gems from Jamvudwipa are used there. In all these islands, O king, Brahm
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवने राजा. अवने शिव. अवने पित मत्तु पितामह. नरश्रेष्ठ! जड-पंडितरन्नू सेरि प्रजॆगळन्नु अवने कायुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -772,6 +903,11 @@ Diverse gems from Jamvudwipa are used there. In all these islands, O king, Brahm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! महाराज! अल्लि भोजनवु ताने तयारागि बरुत्तदॆ. अल्लि सिद्धवागिरुव अदन्नु अल्लियवरु नित्यवू भुंजिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भोजनं चात्र कौरव्य प्रजाः स्वयमुपस्थितम्।  
@@ -795,6 +931,11 @@ Diverse gems from Jamvudwipa are used there. In all these islands, O king, Brahm
 <details><summary>Ganguli</summary>
 
 He it is, O best of men, that protecteth all creatures there, mobile or immobile.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदर आचॆ समा ऎंब हॆसरिन लोकसंस्थितियु काणिसुत्तदॆ. महाराज! अदु नाल्कु कोणगळिंद कूडिद्दु मूवत्मूरु मंडलगळन्नु हॊंदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -833,6 +974,11 @@ He it is, O best of men, that protecteth all creatures there, mobile or immobile
 Cooked food, O Kauravya, cometh there of itself and the creatures eat it daily. O mighty-armed one. After these regions is seen a habitation of the name of Sama. It is of a starry-shape having four corners, and it hath, O king, thirty-three mandalas. There dwell, O Kauravya, four princely elephants adored by all. They are, O best of the Bharatas, Vamana, and Airavata, and another, and also Supratika. O king, with rent cheeks and mouth, I do not venture to calculate the proportions of these four elephants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! भरतश्रेष्ठ! राजन्! अल्लि नाल्कु लोकसम्मत दिग्गजगळु - वामन, ऐरावतदिंद शुरुवागि सुप्रतीक मत्तु इन्नॊंदु करटामुख.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तिष्ठन्ति कौरव्य चत्वारो लोकसम्मताः।  
@@ -862,6 +1008,11 @@ Cooked food, O Kauravya, cometh there of itself and the creatures eat it daily. 
 <details><summary>Ganguli</summary>
 
 Their length, breadth and thickness have for ever remained unascertained. There in those regions, O king, winds blow irregularly from all directions. These are seized by those elephants with the tips of their trunks which are of the complexion of the lotus and endued with great splendour and capable of drawing up everything in their way. And soon enough after seizing them they then always let them out.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवुगळ परिमाणगळन्नु लॆक्कमाडि हेळलु ननगॆ उत्साहविल्ल. अवुगळ अगल, ऎत्तर मत्तु गात्रगळु नित्यवू असंख्यवादुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -913,6 +1064,15 @@ The winds, O king, thus let out by those respiring elephants, come over the Eart
 [^g6_6_12_2_n4]: Tasya (singular of Tad) and sa (masculine singular of Tad) both refer to the four elephants, Gaja-chatushtaya in singular.
 
 [^g6_6_12_2_n5]: Asamyadha lit. "Unbound" or "unrestrained," i.e. freely or irregularly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि वायुवु ऎल्ल दिक्कुगळिंदलू बीसुत्तिरुत्तानॆ. आ गाळियन्नु ई गजगळु पद्मसंकाशवाद, एनन्नू ऎळॆदुकॊळ्ळबहुदाद, महाप्रभॆयन्नुळ्ळ तम्म सॊंडिलुगळिंद हिडिदिट्टुकॊंडु, गाळियन्नु पुनः मॆल्लने नित्यवू बिडुत्तिरुत्तवॆ.
+
+महाराज! ई रीति दिग्गजगळ उसिराटदिंद हॊरबंद गाळिये इल्लिगॆ बंदु, प्रजॆगळु उसिराडुत्तवॆ[^bmr_06_013_13_2].”
+
+[^bmr_06_013_13_2]: दिग्गजगळ अपरिमेयत्ववन्नु ई श्लोकगळु सूचिसुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -968,6 +1128,11 @@ The winds, O king, thus let out by those respiring elephants, come over the Eart
 "Sanjaya said,--'Indeed, O great king, the islands have all been described to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! मॊदलनॆय विषयवन्नु नीनु बहळ विस्तारवागि हेळिद्दीयॆ. द्वीपगळिरुव जागगळन्नू हेळिद्दीयॆ. संजय! इन्नु उळिद विषयगळ कुरितु हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परो वै विस्तरोऽत्यर्थं त्वया संजय कीर्तितः ॥ ३८ ॥  
@@ -1004,6 +1169,11 @@ _धृतराष्ट्र बोले—_ संजय! तुमने �
 <details><summary>Ganguli</summary>
 
 Listen now to what I truly say about the heavenly bodies and about Swarbhanu, O chief of the Kauravas, as regards its dimensions. It is heard, O king, that the planet Swarbhanu is globular.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “महाराज! द्वीपगळ कुरितु हेळियायितु. ग्रहगळ कुरितु तत्वतवागि नानु हेळुवुदन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1046,6 +1216,13 @@ _संजय बोले—_ महाराज! मैंने द्वी�
 Its diameter is twelve thousand Yojanas, and its circumference, because it is very large, is forty-two thousand Yojanas, O sinless one, as said by the learned of olden times. The diameter of the moon, O king, is stated to be eleven thousand Yojanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! ग्रह स्वर्भानु[^bmr_06_013_13_3]वु गोलाकरद मंडलदल्लिद्दानॆंदु केळिद्देवॆ. अदर व्यासवु हन्नॆरडु साविर योजनगळु.
+
+[^bmr_06_013_13_3]: राहुग्रह .
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योजनानां सहस्राणि विष्कम्भो द्वादशास्य वै।  
@@ -1070,6 +1247,11 @@ Its diameter is twelve thousand Yojanas, and its circumference, because it is ve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! अदर सुत्तळतॆ ३६ साविर योजन, गात्र(दप्प)वु ६ साविर योजनवॆंदु तिळिद पौराणिकरु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1101,6 +1283,13 @@ Its diameter is twelve thousand Yojanas, and its circumference, because it is ve
 Its circumference, O chief of the Kurus, is stated to be thirty-eight thousand nine hundred Yojanas of the illustrious planet of cool rays.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! चंद्रन व्यासवु हन्नॊंदु साविर योजनगळॆंदु हेळुत्तारॆ. कुरुश्रेष्ठ! आ शीतांशुविन मंडलद सुत्तळतॆयु ३३ साविर योजनगळु मत्तु दप्पवु ५,९०० योजनगळॆंदु महात्मरु हेळुत्तारॆ[^bmr_06_013_13_4].
+
+[^bmr_06_013_13_4]: आधुनिक खगोळशास्त्रद प्रकार चंद्रन परिधि (सुत्तळतॆ) 10,951 किलो मीटर्गळु अथवा 6,783 मैलुगळु. अदर व्यासवु 1732.4 किलो मीटर् गळु. http://www.universetoday.com/66662/circumference-of-the-moon/
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विष्कम्भेण कुरुश्रेष्ठ त्रयस्त्रिंशत् तु मण्डलम्।  
@@ -1126,6 +1315,13 @@ Its circumference, O chief of the Kurus, is stated to be thirty-eight thousand n
 <details><summary>Ganguli</summary>
 
 It hath been heard that the diameter of the beneficent, fast going and light-giving Sun, O thou of Kuru's race, is ten thousand Yojanas, and his circumference, O king, is thirty-five thousand eight hundred miles, in consequence of his largeness, O sinless one.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! राजन्! सूर्यग्रहद विस्तार १०,००० योजनगळु. सुत्तळतॆ ३०,००० योजनगळु.
+
+राजन्! अनघ! सूर्यन गात्र ५,८०० योजनगळु. भारत! हीगॆ परमोदारनाद शीघ्रगामियाद विभावसुविन निर्दिष्ट परिमाणवन्नु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1161,6 +1357,13 @@ It hath been heard that the diameter of the beneficent, fast going and light-giv
 <details><summary>Ganguli</summary>
 
 These are the dimensions reckoned here, O Bharata, of Arka. The planet Rahu, in consequence of his greater bulk, envelops both the Sun and the Moon in due times. I tell thee this in brief. With the eye of science, O great king, I have now told thee all that thou hadst asked. Let peace be thine. I have now told thee about the construction of the universe as indicated in the Shastras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! इवुगळल्लि राहुवे दॊड्डग्रहवादुदरिंद कॆलवु समयगळल्लि इदु चंद्र-आदित्यरन्नु मुच्चिबिडुत्तदॆ.
+
+महाराज! नीनु केळिदुदक्कॆ ई मूरु ग्रहगळ कुरितु निनगॆ शास्त्रगळ आधारदंतॆ ऎल्लवन्नू हेळिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1205,6 +1408,11 @@ Therefore, O Kauravya, pacify thy son Duryodhana. ' [^g6_6_12_4_n1] [^g6_6_12_4_
 "Having listened to this charming Bhumi Parva, O chief of the Bharatas, a Kshatriya becometh endued with prosperity, obtaineth fruition of all his desires, and winneth the approbation of the righteous. The king who listeneth to this on days of the full-moon or the new-moon, carefully observing vows all the while, hath the period of his life, his fame and energy, all enhanced. His (deceased) sires and grandsires become gratified.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जगत्तिन निर्माण मत्तु अदर स्वरूपवन्नु नीनु बयसिदंतॆ नानु हेळिद्देनॆ. ई कथनवन्नु केळि कौरव्य! निन्न मग दुर्योधनन कुरितु आश्वासनॆयन्नु हॊंदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथोद्दिष्टं मया प्रोक्तं सनिर्माणमिदं जगत् ॥ ४८ ॥  
@@ -1231,6 +1439,11 @@ Therefore, O Kauravya, pacify thy son Duryodhana. ' [^g6_6_12_4_n1] [^g6_6_12_4_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! ई भूमिपर्ववन्नु मनस्सिट्टु केळुव राजनु श्रीमंतनागुत्तानॆ, सिदार्थनागुत्तानॆ, साधुसम्मतनागुत्तानॆ. अवन आयस्सु, बल, वीर्य मत्तु तेजस्सुगळु वृद्धिसुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1261,6 +1474,11 @@ Therefore, O Kauravya, pacify thy son Duryodhana. ' [^g6_6_12_4_n1] [^g6_6_12_4_
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महीपाल! नियतवाद व्रतानुष्टानगळल्लिद्दुकॊंडु पर्वकलगळल्लि ई भूमिपर्ववन्नु श्रद्धॆयिंद केळुवववर पितृगळू पितामहरू संप्रीतरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः शृणोति महीपाल पर्वणीदं यतव्रतः।  
@@ -1288,6 +1506,11 @@ Thou hast now heard of all the merits that flow from this Varsha of Bharata wher
 [^g6_6_12_5_n1]: For Sadhusattamas of the Bengal texts, the Bombay edition reads Sadhusammatas. I adopt the last.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग नावु इरुव मत्तु पूर्वजरु पुण्यकर्मगळन्नु माडिरुव ई भारतवर्षद कुरितु नीनु ऎल्लवन्नू केळिदंतायितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं तु भारतं वर्षं यत्र वर्तामहे वयम्।  
@@ -1297,6 +1520,13 @@ Thou hast now heard of all the merits that flow from this Varsha of Bharata wher
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! जिसमें हमलोग निवास करते हैं और जहाँ हमारे पूर्वजोंने पुण्यकर्मोंका अनुष्ठान किया है, यह वही भारतवर्ष है। आपने इसका पूरा-पूरा वर्णन सुन लिया है॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्मपर्वदल्लि भूमि पर्वदल्लि उत्तरद्वीपादिसंस्थान वर्णनवॆंब हदिमूरने अध्यायवु.  
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भूमि पर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-5/18, उपपर्वगळु-62/100, अध्यायगळु-873/1995, श्लोकगळु-28239/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

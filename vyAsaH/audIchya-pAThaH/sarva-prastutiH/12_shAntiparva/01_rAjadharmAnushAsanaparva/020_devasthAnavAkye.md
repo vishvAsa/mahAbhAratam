@@ -14,6 +14,11 @@ title_full = "020 मुनिवर देवस्थानका राजा
 
 मुनिवर देवस्थानका राजा युधिष्ठिरको यज्ञानुष्ठानके लिये प्रेरित करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मुनिवर देवस्थाननु राजा युधिष्ठिरनिगॆ यज्ञानुष्ठानगळिगॆ प्रेरेपिसिदुदु (1-14).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "020 मुनिवर देवस्थानका राजा
 Vaisampayana said, "After Yudhishthira had stopped, the great ascetic Devasthana, possessed of eloquence, said these words, fraught with reason, unto the king."
 
 "Devasthana said, 'Phalguna has told thee that there is nothing superior to wealth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई मध्यदल्लि महातपस्वि देवस्थाननु युधिष्ठिरनिगॆ नीतियुक्तवाद ई मातुगळन्नु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 I shall discourse to thee on that subject.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“धनक्किंतलू हॆच्चिनदादुद्दु इल्ल ऎंदु फल्गुननु एनु हेळिदनो अदे विषयदल्लि नानू कूड हेळुत्तेनॆ. एकाग्रचित्तनागि केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद् वचः फाल्गुनेनोक्तं न ज्यायोऽस्ति धनादिति।  
@@ -96,6 +111,11 @@ _देवस्थान बोले—_ राजन्! अर्जुन�
 Listen to me with undivided attention, O Ajatasatru, thou hast righteously won the earth. Having won her, it behoves thee not, O king, to abandon her without cause. Four modes of life are indicated in the Vedas. Do thou, O king, duly pass through them, one after another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अजातशत्रो! राजन्! धर्मदिंदले नीनु ई संपूर्ण वसुधॆयन्नु गॆद्दिरुवॆ. हागॆ गॆद्दिरुव राज्यवन्नु वृथा परित्यजिसुवुदु सरियल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजातशत्रो धर्मेण कृत्स्ना ते वसुधा जिता।  
@@ -119,6 +139,11 @@ Listen to me with undivided attention, O Ajatasatru, thou hast righteously won t
 <details><summary>Ganguli</summary>
 
 At present thou shouldst, therefore, perform great sacrifices with profuse presents. Amongst the very Rishis, some are engaged in the sacrifice represented by Vedic study, and some in that presented by knowledge.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्म साक्षात्कारक्कॆ ब्रह्मचर्य, गार्हस्थ्य, वानप्रस्थ मत्तु संन्यासगळॆंब नाल्कु आश्रमधर्मगळिवॆ. इवुगळल्लि श्रेणियॆंबुदिल्ल. इवॆल्लवू कर्मदल्लिये प्रतिष्ठितवागिवॆ. महाबाहो! पार्थिव! इवुगळन्नु क्रमेणवागि ऒंदाद नंतर मत्तॊंदन्नु जयिसुत्ता बा!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -151,6 +176,11 @@ At present thou shouldst, therefore, perform great sacrifices with profuse prese
 Therefore, O Bharata, thou must know that the very ascetics also are addicted to action.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! आदुदरिंद बहुदक्षिणॆगळिंद युक्तवाद महायज्ञगळन्नु याजिसु. स्वाध्याय यज्ञदल्लि निरतरागिरुववरु ऋषिगळु. ज्ञानयज्ञदल्लि निरतरागिरुववरु संन्यासिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् पार्थ महायज्ञैर्यजस्व बहुदक्षिणैः।  
@@ -181,6 +211,11 @@ Therefore, O Bharata, thou must know that the very ascetics also are addicted to
 The Vaikhanasas, however, are said to preach that he who does not seek for wealth is superior to him that seeks for it. I think that he who would follow that precept would incur many faults. Men collect together diverse things (for the performance of sacrifices) simply because of the (Vedic) ordinance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! राजेंद्र! कर्मनिष्ठरु मत्तु तपोनिष्ठरु इवर कुरितु तिळिदुकॊळ्ळबेकु. ई विषयदल्लि वैखानसरु ई रीति हेळिद्दारॆ:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मनिष्ठांश्च बुद्ध्येथास्तपोनिष्ठांश्च पार्थिव ।  
@@ -209,6 +244,11 @@ The Vaikhanasas, however, are said to preach that he who does not seek for wealt
 <details><summary>Ganguli</summary>
 
 He who, tainted by his own understanding, giveth away wealth to an undeserving person without giving it to the deserving, doth not know that he incurs the sin of killing a foetus.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनवन्नु कूडिडबेकॆंदे धनवन्नु बयसुवुदक्किंत अदन्नु बयसदे इरुवुदे श्रेष्ठवादुदु. धनवन्ने आश्रयिसिरुववनल्लि अनेक दोषगळु पुनः पुनः बॆळॆयुत्तिरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -247,6 +287,11 @@ He who, tainted by his own understanding, giveth away wealth to an undeserving p
 The exercise of the duty of charity after discriminating the deserving from the undeserving is not easy. The Supreme Ordainer created wealth for sacrifice, and He created man also for taking care of that wealth and for performing sacrifice. For this reason the whole of one's wealth should be applied to sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनद कारणदिंद द्रव्यवन्नु हेगॆ व्ययमाडबेकॆंदू कष्टपडुत्तारॆ. धनवन्नु हेगॆ व्ययमाडबेकॆंदु तिळियदे भ्रूणहत्यादोषक्कू गुरियागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृच्छ्राच्च द्रव्यसंहारं कुर्वन्ति धनकारणात्।  
@@ -278,6 +323,11 @@ The exercise of the duty of charity after discriminating the deserving from the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनर्हरिगॆ दाननीडुववनु मत्तु अर्हनादवनिगॆ दाननीडदिरुववनु इवॆरडू पापकर्मगळे. अनर्हर्यारु मत्तु अर्हर्यारु ऎंदु परिज्ञानविल्लदिरुवुदरिंद दानधर्मगळू दुष्करवे सरि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनर्हते यद् ददाति न ददाति यदर्हते।  
@@ -308,6 +358,11 @@ The exercise of the duty of charity after discriminating the deserving from the 
 <details><summary>Ganguli</summary>
 
 Pleasure would follow from it as a natural consequence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धात्रनु धनवन्नु यज्ञक्कागिये सृष्टिसिद्दानॆ. सृष्टिय मुख्य उद्देशवाद यज्ञक्कागिये मनुष्यन सृष्टियू रक्षणॆयू नडॆयुत्तिदॆ. आदुदरिंद सर्व धनवन्नू यज्ञक्कागिये उपयोगिसबेकु. धनवन्नु ई रीति बळसिद नंतरवे मनुष्यनु तनगॆ बेकादुदन्नु पडॆदुकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -350,6 +405,11 @@ Pleasure would follow from it as a natural consequence.
 Possessed of abundant energy, Indra, by the performance of diverse sacrifices with profuse gifts of valuables, surpassed all the gods. Having got their chiefship by that means, he shineth in heaven. Therefore, everything should be applied to sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु विविध अन्नगळिंद कूडिद यज्ञगळन्नु माडिये ऎल्ल देवतॆगळिगिंतलू हॆच्चिन ओजस्सुळ्ळवनादनु. अदरिंदले अवनु इंद्रत्ववन्नु पडॆदुकॊंडु राराजिसुत्तिद्दानॆ. आदुदरिंद यज्ञक्कागिये सर्व संपत्तन्नू विनियोजिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञैरिन्द्रो विविधै रत्नवद्भि-  
@@ -377,6 +437,11 @@ Possessed of abundant energy, Indra, by the performance of diverse sacrifices wi
 <details><summary>Ganguli</summary>
 
 Clad in deer-skins, the high-souled Mahadeva, having poured his own self as a libation in the sacrifice called Sarva, became the first of gods, and surpassing all creatures in the universe and prevailing over them by means of that achievement, shines in resplendence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म महादेवनू कूड सर्वमेधदल्लि तन्नन्नु ताने यज्ञेश्वरनिगॆ समर्पिसिकॊंडु देवतॆगळिगू देवनादनु. इदरिंदले आ कृत्तिवासनु उत्तम कीर्तियिंद विश्वगळन्नू लोकगळन्नू व्यापिसि कांतिमंतनागि विराजिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -412,6 +477,11 @@ Clad in deer-skins, the high-souled Mahadeva, having poured his own self as a li
 <details><summary>Ganguli</summary>
 
 King Marutta, the son of Avikshit, by the profusion of his wealth, vanquished Sakra himself, the chief of the gods. In the great sacrifice he performed, all the vessels were of gold, and Sree herself came in person.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अविक्षितन मग पार्थिव मरुत्तनु यज्ञदिंदले मर्त्यनागिद्दरू देवराजनन्नु जयिसिद्दनु. अवन यज्ञदल्लि स्वयं लक्ष्मिये सन्निहितळागिद्दळु. अवन यज्ञदल्लि ऎल्ल पात्रॆगळू स्वर्णमयवागिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -458,6 +528,11 @@ Thou hast heard that the great king Harischandra, having performed sacrifices, e
 [^g12_12_20_2_n2]: Atmanam is explained by Nilakantha as meaning something that is regarded as dear as self, i.e., wealth. Such a person incurs the sin of killing a foetus, because that sin proceeds from killing one's own self. Improper use of wealth is, of course, regarded as killing one's ownself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिवेंद्र हरिश्चंद्रन कुरितु नीनु केळिरुवॆ! अवनु मनुष्यने आगिद्दरू शक्रनन्नू पराजयगॊळिसिद्दनु. अनेक यज्ञ-इष्टिगळिंद शोकरहितनागि पुण्यगळन्नु गळिसिदनु. आदुदरिंद ऎल्ल ऐश्वर्यवन्नू यज्ञक्कागिये नियोगिसबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हरिश्चन्द्रः पार्थिवेन्द्रः श्रुतस्ते  
@@ -469,6 +544,11 @@ Thou hast heard that the great king Harischandra, having performed sacrifices, e
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘राजाधिराज हरिश्चन्द्रका नाम तुमने सुना होगा, जिन्होंने मनुष्य होकर भी अपनी धन-सम्पत्तिके द्वारा इन्द्रको भी परास्त कर दिया था, वे भी अनेक प्रकारके यज्ञोंका अनुष्ठान करके पुण्यके भागी एवं शोकशून्य हो गये थे; अतः यज्ञमें ही सारा धन लगा देना चाहिये’॥१४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि देवस्थानवाक्य ऎन्नुव इप्पत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

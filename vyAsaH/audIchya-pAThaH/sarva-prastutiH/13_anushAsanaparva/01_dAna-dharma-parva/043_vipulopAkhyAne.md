@@ -14,6 +14,11 @@ title_full = "043 देवशर्माका विपुलको निर
 
 देवशर्माका विपुलको निर्दोष बताकर समझाना और भीष्मका युधिष्ठिरको स्त्रियोंकी रक्षाके लिये आदेश देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+देवशर्मनु विपुलनु निर्दोषियॆंदु हेळिदुदु (1-15). भीष्मनु स्त्रीस्वभावकथनवन्नु पूरैसिदुदु (16-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "043 देवशर्माका विपुलको निर
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Beholding his disciple returned from his mission, Devasarman of great energy addressed him in words which I shall recite to thee O king!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “नराधिप! शिष्यनु बंदुदन्नु नोडि महातेजस्वी देवशर्मनु ई मातन्नाडिदनु. अदन्नु केळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +87,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! अप�
 "Vipula said, 'O regenerate Rishi, who are those two whom I first saw?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवशर्मनु हेळिदनु: “विपुल! इंदु आ महावनदल्लि एनन्नु नोडिदॆ? आ निपुणरु निन्नन्नू मत्तु रुचिय अंतरात्मगळन्नु तिळिदिरुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं ते विपुल दृष्टं वै तस्मिन् शिष्य महावने।  
@@ -106,6 +121,11 @@ _देवशर्माने पूछा—_ मेरे प्रिय �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विपुलनु हेळिदनु: “विभो! ब्रह्मर्षे! तत्त्वतः नन्नन्नु तिळिदुकॊंडिद्द आ दंपतिगळु यारु मत्तु आ पुरुषरु यारु? अदन्नु ननगॆ हेळबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -141,6 +161,13 @@ Who also are those other six whom I saw subsequently? All of them know me: who, 
 "Devasarman said, The first couple, O regenerate one, whom thou sawest, are Day and Night. They are ceaselessly moving like a circle. Both of them know the transgression of which thou hast been guilty, those other men (six in number) whom, O learned Brahmana, thou sawest playing cheerfully at dice, are the six Seasons. They also are acquainted with thy transgressions. Having committed a sin in secrecy, no sinful man should cherish the assuring thought that his transgression is known only to himself and not to any one else.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवशर्मनु हेळिदनु: “चक्रदंतॆ तिरुगुत्तिद्द आ दंपतिगळु हगलु-रात्रिगळॆंदु तिळि. अवरिगॆ निन्न दुष्कृतवु तिळिदिदॆ.
+
+विप्र! संतोषदिंद दाळगळन्नु हिडिदु जूजाडुत्तिद्द आ पुरुषरु ऋतुगळॆंदु तिळि. अवरिगू निन्न दुष्कृतवु तिळिदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद् वै तन्मिथुनं ब्रह्मन्नहोरात्रं हि विद्धि तत्।  
@@ -162,6 +189,11 @@ _देवशर्माने कहा—_ ब्रह्मन्! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विज! पापात्म नरनु रहस्यदल्लि पापकर्मवन्नु माडि नन्नन्नु यारू तिळियलाररु ऎंब विश्वासवन्नु तळॆयबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -186,6 +218,11 @@ _देवशर्माने कहा—_ ब्रह्मन्! तु�
 <details><summary>Ganguli</summary>
 
 When a man perpetrates a sinful deed in secret, the Seasons as also Day and Night behold it always.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रहस्यदल्लि नरनु माडुव पाप कर्मगळन्नु सर्वदा ऋतुगळु मत्तु दिन-रात्रिगळु नोडुत्तले इरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -238,6 +275,11 @@ When a man perpetrates a sinful deed in secret, the Seasons as also Day and Nigh
 Those regions that are reserved for the sinful shall be thine (for what thou hast done) What thou hadst done thou didst not tell me. That thy sin was not known to any one, was thy belief, and this conviction had filled thee with joy. Thou didst not inform the preceptor of the whole truth, choosing to hide from him a material portion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुविगॆ निन्न कर्मवन्नु हेळदे हर्षपडुत्तिद्द निन्नन्नु नोडि अवरु निनगॆ नॆनपिसलोसुग हागॆ मातनाडुत्तिरुवुदन्नु नीनु केळिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते त्वां हर्षस्मितं दृष्ट्वा गुरोः कर्मानिवेदकम्।  
@@ -268,6 +310,11 @@ Those regions that are reserved for the sinful shall be thine (for what thou has
 The Seasons, and Day and Night, whom thou hast heard speak in that strain, thought it proper to remind thee of thy transgression.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हगलु-रात्रिगळु मत्तु ऋतुगळू कूड नित्यवू पुरुषन पापकर्मगळन्नु अथवा शुभकर्मगळ शुभवन्नु तिळिदिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहोरात्रं विजानाति ऋतवश्चापि नित्यशः।  
@@ -288,6 +335,11 @@ The Seasons, and Day and Night, whom thou hast heard speak in that strain, thoug
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्विज! नीनु ननगागि माडिद कर्मवु व्यभिचारदिंदागि भयात्मकवागित्तु. अदन्नु निनगॆ हेळलिक्कागलिल्लवॆंदु तिळिदु आहोरात्रिगळु मत्तु ऋतुगळु अदन्नु निनगॆ हेळिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् त्वया मम यत्‌ कर्म व्यभिचाराद् भयात्मकम्।  
@@ -307,6 +359,11 @@ The Seasons, and Day and Night, whom thou hast heard speak in that strain, thoug
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पापकर्मिगळु तावु माडिद कर्मगळन्नु हेगॆ बेरॆयवरॊडनॆ हेळिकॊळ्ळुवुदिल्लवो हागॆ नीनू कूड नीनु माडिदुदन्नु नन्नल्लि हेळलिल्ल. आदुदरिंद निनगॆ पापकर्मिगळिगॆ दॊरॆयुव लोकगळु दॊरॆयुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -332,6 +389,11 @@ The Seasons, and Day and Night, whom thou hast heard speak in that strain, thoug
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विज! आ कर्ममात्रदिंदले नीनु दुर्वृत्त प्रमदॆयन्नु रक्षिसलु शक्यनागिद्दॆ. आदरू नीनु अवळॊडनॆ याव दुष्कर्मवन्नू ऎसगलिल्ल. आदुदरिंद नानु निन्न मेलॆ प्रीतनागिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -403,6 +465,11 @@ Day and Night and the Seasons are ever conversant of all the good and the bad de
 Thou didst not tell me what thou hadst done.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! ऒंदु वेळॆ नीनु कॆट्टद्दागि नडॆदुकॊंडिद्दॆयॆंदु दिव्यदृष्टियिंद तिळिदिद्दरॆ नानु निन्नन्नु क्रोधदिंद शपिसुत्तिद्दॆ. अदरल्लि स्वल्पवू विचारमाडुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि त्वहं त्वां दुर्वृत्तमद्राक्षं द्विजसत्तम।  
@@ -422,6 +489,11 @@ Thou didst not tell me what thou hadst done.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नारियरु पुरुषरल्लि आसक्तियन्निट्टिरुत्तारॆ. हागॆ पुरुषरू कूड नारियरल्लि पुष्कल आसक्तियन्निट्टिरुत्तारॆ. नीनु अवळन्नु अन्यथा रक्षिसिद्दे आगिद्दरॆ निनगॆ शापवू दुर्गतियू तप्पुत्तिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -448,6 +520,11 @@ Thou didst not tell me what thou hadst done.
 Thou weft fully capable, O regenerate one, of protecting my spouse whose disposition by nature, is sinful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र! अवळन्नु नीनु रक्षिसि ननगॊप्पिसिदॆ. अय्या! नानु निन्न मेलॆ प्रीतनागिद्देनॆ. निनगॆ मंगळवागलि. स्वर्गक्कॆ होगुत्तीयॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्षिता च त्वया पुत्र मम चापि निवेदिता।  
@@ -467,6 +544,11 @@ Thou weft fully capable, O regenerate one, of protecting my spouse whose disposi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हीगॆ विपुलनिगॆ हेळि प्रीतनाद महानृषि देवशर्मनु स्वर्गवन्नु सेरि भार्यॆ मत्तु शिष्यनॊंदिगॆ मोदिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -493,6 +575,11 @@ Thou weft fully capable, O regenerate one, of protecting my spouse whose disposi
 In doing what thou didst, thou didst not commit any sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हिंदॆ गंगाकूलदल्लि मातुकथॆगळ मध्यॆ ई आख्यानवन्नु महामुनि मार्कंडेयनु ननगॆ हेळिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदमाख्यातवांश्चापि ममाख्यानं महामुनिः ।  
@@ -513,6 +600,11 @@ In doing what thou didst, thou didst not commit any sin.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! आदुदरिंद नीनु ऎल्ल स्त्रीयरन्नू सदैव रक्षिसबेकॆंदु हेळुत्तेनॆ. अवरल्लि सततवू साधु मत्तु असाधु ऎरडू कंडुबरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् ब्रवीमि पार्थ त्वां स्त्रियो रक्ष्याः सदैव च।  
@@ -532,6 +624,11 @@ In doing what thou didst, thou didst not commit any sin.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! महाभाग साध्वि स्त्रीयरु लोकमातररॆंदु सन्मानिसल्पट्टु ई वनकाननगळॊंदिगॆ इडी भूमियन्ने धरिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -559,6 +656,11 @@ In doing what thou didst, thou didst not commit any sin.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! पापनिश्चयरू दुर्वृत्तरू आद असाध्वियरु कुलवन्नु नाशमाडुत्तारॆ. अवर सहजवाद शरीर लक्षणगळिंद दुष्टतनवन्नु तिळिदुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असाध्व्यश्चापि दुर्वृत्ताः कुलघ्नाः पापनिश्चयाः।  
@@ -584,6 +686,11 @@ In doing what thou didst, thou didst not commit any sin.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अंतह स्त्रीयरन्नु महात्मरु मात्र रक्षिसलु शक्यरु. राजशार्दूल! अन्यथा अंतह स्त्रीयरन्नु रक्षिसुवुदु शक्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतासु रक्षा वै शक्या कर्तुं महात्मभिः।  
@@ -607,6 +714,11 @@ In doing what thou didst, thou didst not commit any sin.
 <details><summary>Ganguli</summary>
 
 I was, for this, gratified with thee! O best of Brahmanas, if I had known thee to have acted wickedly, I would without hesitation, have cursed thee. Women become united with men. Such union is very desirable with men. Thou hadst, however, protected my wife in a different spirit. If thou hadst acted otherwise, a curse would have been uttered upon thee. Even this is what I think. Thou hadst O son, protected my spouse. The manner in which thou didst it hath now become known to me as if thou hadst thyself informed me of it. I have, O son, become gratified with thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुजव्याघ्र! असाध्वियरु अति तीक्ष्ण पराक्रमवुळ्ळवरु. अवरिगॆ प्रियनॆंबुववनु यारू इरुवुदिल्ल. ऎल्लरू मैथुन संबंधदल्लि मात्र प्रियरागिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -637,6 +749,11 @@ I was, for this, gratified with thee! O best of Brahmanas, if I had known thee t
 <details><summary>Ganguli</summary>
 
 Relieved of all anxiety, thou shalt go to heaven!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! पांडुनंदन! इंथवरु माटद बॊंबॆयंतॆ. माटद कार्यवन्नु माडुत्तारॆ. ऒब्बने पुरुषनल्लि इवरु यावागलू रमिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -670,6 +787,11 @@ Relieved of all anxiety, thou shalt go to heaven!'
 Having said these words unto Vipula, the great Rishi Devasarman, ascended to heaven with his wife and his disciple and began to pass his time there in great happiness. In course of conversation, O king, on a former occasion, the great ascetic Markandeya had narrated to me this history on the banks of the Ganga. I, therefore, recite to thee. Women should always be protected by thee (from temptations and opportunities of every kind). Amongst them both kinds are to be seen, that is, those that are virtuous and those that are not so. Those women that are virtuous are highly blessed.
 
 They are the mothers of the universe (for they it is that cherish all creatures on every side). They, it is, O king, that uphold the earth with all her waters and forests. Those women that are sinful, that are of wicked behaviour, that are the destroyers of their races, and that are wedded to sinful resolves, are capable of being ascertained by indications, expressive of the evil that is in them, which appear, O king, on their bodies. It is even thus that high-souled persons are capable of protecting women. They cannot, O tiger among kings, be protected in any other way. Women, O chief of men, are fierce. They are endued with fierce prowess. They have none whom they love or like so much as they that have sexual congress with them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनेश्वर! अंथवरल्लि स्नेहवन्निट्टुकॊंडिरबारदु. असहनॆयन्नू तोरिसबारदु. निरासक्तनागि धर्मद प्रकारवे अवरन्नु भोगिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -707,6 +829,11 @@ They are the mothers of the universe (for they it is that cherish all creatures 
 <details><summary>Ganguli</summary>
 
 Women are like those (Atharvan) incantations that are destructive of life. Even after they have consented to live with one, they are prepared to abandon him for entering into engagements with others.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरवनंदन! राजशर्दूल! इदक्किंतलू बेरॆ रीतियल्लि वर्तिसुव मनुष्यनु विनाशनागुत्तानॆ. आदुदरिंद निरासक्तियु सर्वत्र सर्वथा पूजिसल्पडुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -747,6 +874,11 @@ They are never satisfied with one person of the opposite sex, O son of Pandu! Me
 Only one man, viz., Vipula, had succeeded in protecting woman. There is none else, O king, in the three worlds who is capable of protecting women.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! विपुलनॊब्बने स्त्रीय रक्षणॆयन्नु माडिदनु. स्वेच्छा चारिणी स्त्रीयरन्नु रक्षिसलु ई लोकदल्लि बेरॆ यारिगू साध्यविल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनैकेन तु रक्षा वै विपुलेन कृता स्त्रियाः।  
@@ -756,6 +888,11 @@ Only one man, viz., Vipula, had succeeded in protecting woman. There is none els
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरेश्वर! एकमात्र विपुलने ही स्त्रीकी रक्षा की थी। इस त्रिलोकीमें दूसरा कोई ऐसा पुरुष नहीं है जो युवती स्त्रियोंकी इस प्रकार रक्षा कर सके॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि विपुलोपाख्यान ऎन्नुव नल्वत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

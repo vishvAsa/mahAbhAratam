@@ -22,6 +22,11 @@ title_full = "178 पितरोंद्वारा और्कके क्
 
 पितरोंद्वारा और्वके क्रोधका निवारण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शरणुबंद क्षत्रियरिगॆ और्वनु दृष्टिप्रदान माडिद्दुदु (1-8). लोकविनाशक्कॆ तपस्सन्नु तपिसुत्तिद्द और्वनन्नु पितृगळु बंदु तडॆदुदु (9-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "178 पितरोंद्वारा और्कके क्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणियु हेळिदळु: “नानेनू निम्म कण्णुगळन्नु तॆगॆदुकॊंडिल्ल आथवा नानु रोशान्वितळू आगिल्ल. नन्न तॊडॆयिंद हुट्टिद ई भार्गवनु निम्म मेलॆ कुपितनागिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -69,6 +79,11 @@ _ब्राह्मणीने कहा—_ पुत्रो! मैं�
 "Vasishtha continued, 'The Brahmana lady, thus addressed by them, said, 'Ye children, I have not robbed you of your eye-sight, nor am I angry with you. This child, however, of the Bhrigu race hath certainly been angry with you.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवने निम्म कण्णुगळन्नु तॆगॆदुकॊंड. एकॆंदरॆ आ महात्मनु अवन बंधुगळ वधॆगैद निम्मन्नु नॆनपिसिकॊंडु निस्संशयवागि निम्म मेलॆ कुपितनागिरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन चक्षूंषि वस्ताता व्यक्तं कोपान्महात्मना।  
@@ -99,6 +114,11 @@ _ब्राह्मणीने कहा—_ पुत्रो! मैं�
 There is little doubt, ye children, that ye have been robbed of your sight by that illustrious child whose wrath hath been kindled at the remembrance of the slaughter of his race. Ye children, while ye were destroying even the embryos of the Bhrigu race, this child was held by me in my thigh for a hundred years!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गर्भदल्लिरुव भृगु मक्कळन्नु नीवु कॊल्लुत्तिद्दुदरिंद नानु नन्न ई गर्भवन्नु ऒंदु नूरु वर्षगळ पर्यंत नन्न तॊडॆयल्लिये इरिसिकॊंडिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गर्भानपि यदा यूयं भृगूणां घ्नत पुत्रकाः।  
@@ -124,6 +144,11 @@ There is little doubt, ye children, that ye have been robbed of your sight by th
 And in order that the prosperity of Bhrigu's race might be restored, the entire Vedas with their branches came unto this one even while he was in the womb.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भविष्यदल्लि भृगुवंशक्कॆ ऒळ्ळॆयदागलॆंदु गर्भधारणॆय समयदल्लिये षडंगसमेत अखिल वेदवू इवनन्नु प्रवेशिसित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षडङ्गश्चाखिलो वेद इमं गर्भस्थमेव ह।  
@@ -143,6 +168,11 @@ And in order that the prosperity of Bhrigu's race might be restored, the entire 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पितृवधॆगैदवरन्नु क्रोधदिंद कॊल्लल्लु बयसुत्तिद्दानॆ मत्तु तन्न दिव्य तेजस्सिनिंद निम्म दृष्टिगळन्नु कुरुडुमाडिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -167,6 +197,11 @@ And in order that the prosperity of Bhrigu's race might be restored, the entire 
 <details><summary>Ganguli</summary>
 
 It is plain that this scion of the Bhrigu race, enraged at the slaughter of his fathers, desireth to slay you! It is by his celestial energy that your eyes have been scorched. Therefore, ye children, pray ye unto this my excellent child born of my thigh. Propitiated by your homage he may restore your eye-sight.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न सुतोत्तम और्वनल्लि याचिसिरि. नीवु अवनिगॆ शरणु बीळुवुदरिंद तुष्टनागि निमगॆ दृष्टियन्नु नीडुत्तानॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -205,6 +240,11 @@ It is plain that this scion of the Bhrigu race, enraged at the slaughter of his 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठनु हेळिदनु: “इदन्नु केळिद सर्व राजरुगळू आ ऊरुजनन्नु प्रसीद ऎंदु केळिकॊंडाग अवनु संतुष्टनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तास्ततः सर्वे राजानस्ते तमूरुजम्।  
@@ -228,6 +268,11 @@ _वसिष्ठजी कहते हैं—_ पराशर! ब्र�
 <details><summary>Ganguli</summary>
 
 "Vasishtha continued, 'Hearing those words of the Brahmana lady, all these princes addressed the thigh-born child, saying, 'Be propitious!' And the child became propitious unto them. And that best of Brahmana Rishis, in consequence of his having been born after tearing open his mother's thigh, came to be known throughout the three worlds by the name of Aurva (thigh-born).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऊरुवन्नु सीळि हॊरबंद आ विप्रर्षि सत्तमनु और्व ऎंब हॆसरिनिंद लोकगळल्लि विख्यातनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -254,6 +299,11 @@ _वसिष्ठजी कहते हैं—_ पराशर! ब्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दृष्टियन्नु हिंदक्कॆ पडॆदु नृपरु हिंदिरुगिदरु. आदरॆ आ भार्गव मुनियु मात्र सर्व लोकपराभवद कुरितु योचिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -286,6 +336,11 @@ _वसिष्ठजी कहते हैं—_ पराशर! ब्र�
 And those princes regaining their eye-sight went away. But the Muni Aurva of the Bhrigu race resolved upon overcoming the whole world. And the high-souled Rishi set his heart, O child, upon the destruction of every creature in the world. And that scion of the Bhrigu race, for paying homage (as he regarded) unto his slaughtered ancestors, devoted himself to the austerest of penances with the object of destroying the whole world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! आ महात्मनु लोकगळ विनाशक्कॆ तॊडगिदनु. तन्न संपूर्ण मनस्सन्नू अदॊंदक्के तॊडगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चक्रे तात लोकानां विनाशाय महामनाः।  
@@ -315,6 +370,11 @@ And those princes regaining their eye-sight went away. But the Muni Aurva of the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भृगुगळिगॆ कीर्तियन्नु तरलोसुग आ भृगुसत्तमनु सर्वलोकविनाशक्कागि महा तपस्सिनल्लि तॊडगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +407,11 @@ And those princes regaining their eye-sight went away. But the Muni Aurva of the
 And desirous of gratifying his ancestors, the Rishi afflicted by his severe asceticism the three worlds with the celestials, the Asuras and human beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न पितामहरिगॆ महत्तर आनंदवन्नु तरलु उग्र तपस्सिनिंद देवासुरमनुष्यरिंदॊडगूडिद लोकगळन्नु सुडतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तापयामास ताल्ँलोकान् सदेवासुरमानुषान् ।  
@@ -372,6 +437,11 @@ And desirous of gratifying his ancestors, the Rishi afflicted by his severe asce
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ भृगुसत्तमनन्नु अर्थमाडिकॊंड अवन सर्व पितृगळु पितृलोकदिंद कॆळगिळिदु बंदु अवनिगॆ ई मातुगळन्नु हेळिदरु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -410,6 +480,11 @@ The Pitris, then, learning what the child of their race was about, all came from
 'Aurva, O son, fierce thou hast been in thy asceticism. Thy power hath been witnessed by us. Be propitious unto the three worlds. O, control thy wrath.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“और्व! पुत्रक! निन्न ई उग्र तपस्सिन प्रभाववन्नु नोडिद्देवॆ. लोकगळ मेलॆ करुणॆतोरु. निन्न सिट्टन्नु हिंतॆगॆदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 और्व दृष्टः प्रभावस्ते तपसोग्रस्य पुत्रक।  
@@ -433,6 +508,11 @@ _पितर बोले—_ बेटा और्व! तुम्हार�
 <details><summary>Ganguli</summary>
 
 O child, it was not from incapacity that the Bhrigus of souls under complete control were, all of them, indifferent to their own destruction at the hands of the murderous Kshatriyas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! भावितात्म भृगुगळल्लि शक्ति इरलिल्लवॆंदु अवरु क्षत्रियरिंद सर्वर हिंसात्मक वधॆयन्नु निर्लक्षिसलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -459,6 +539,11 @@ O child, it was not from incapacity that the Bhrigus of souls under complete con
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आयुष्य तुंबा हॆच्चिद्द नावे बेसत्तु नावॆल्लरू क्षत्रियरिंद हतरागबेकॆंदु बयसिद्दॆवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -493,6 +578,11 @@ O child, it was not from incapacity that the Bhrigus of souls under complete con
 <details><summary>Ganguli</summary>
 
 O child, when we grew weary of the long periods of life alloted to us, it was then that we desired our own destruction through the instrumentality of the Kshatriyas. The wealth that the Bhrigus had placed in their house underground had been placed only with the object of enraging the Kshatriyas and picking a quarrel with them. O thou best of Brahmanas, as we were desirous of heaven, of what use could wealth be to us?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नम्मल्लिये ऒब्बरु क्षत्रियरिगॆ नम्म मेलॆ कोप बरलि ऎन्नुव उद्देशदिंद भृगुविन मनॆयल्लि वित्तवन्नु हुगिदिट्टिद्दॆवु. द्विजर्षभ! स्वर्गवन्ने बयसुव नमगॆ वित्तदल्लि एनु आसक्ति?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -551,6 +641,11 @@ The treasurer of heaven (Kuvera) had kept a large treasure for us.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! नम्मॆल्लरन्नू तॆगॆदुकॊंडु होगलु मृत्युवू अशक्यनॆंदु नोडि ई उपायवन्नु सम्मतियिंद माडिदॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा तु मृत्युरादातुं न नः शक्नोति सर्वशः।  
@@ -582,6 +677,11 @@ The treasurer of heaven (Kuvera) had kept a large treasure for us.
 <details><summary>Ganguli</summary>
 
 When we found that death could not, by any means, overtake us all, it was then, O child, that we regarded this as the best means (of compassing our desire). They who commit suicide never attain to regions that are blessed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आत्महत्यॆ माडिकॊळ्ळुववनु श्रेष्ठ शुभ लोकगळन्नु पडॆयुवुदिल्ल. ई कारणदिंदले नम्मन्नु नावे नाशपडिसिकॊळ्ळलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -626,6 +726,11 @@ When we found that death could not, by any means, overtake us all, it was then, 
 Reflecting upon this, we abstained from self-destruction. That which, therefore thou desirest to do is not agreeable to us. Restrain thy mind, therefore, from the sinful act of destroying the whole world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! आदुदरिंद नीनु ईग माडलु इच्छिसिरुवुदु नमगॆ स्वल्पवू इष्टविल्ल. सर्वलोकपराभवद पाप मनस्सन्नु तडॆहिडिदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैतन्नः प्रियं तात यदिदं कर्तुमिच्छसि।  
@@ -651,6 +756,11 @@ Reflecting upon this, we abstained from self-destruction. That which, therefore 
 O child, destroy not the Kshatriyas nor the seven worlds. O, kill this wrath of thine that staineth thy ascetic energy.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रक! क्षत्रियरागली ई सप्त लोकगळे आगलि नम्म ई तपो तेजस्सन्नु दूषिसलु साद्यविल्ल. निन्नल्लिरुव क्रोधवन्नु कित्तु हाकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा वधीः क्षत्रियांस्तात न लोकान् सप्त पुत्रक।  
@@ -660,6 +770,11 @@ O child, destroy not the Kshatriyas nor the seven worlds. O, kill this wrath of 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तात! क्षत्रियोंको न मारो। बेटा! भू आदि सात लोकोंका भी संहार न करो। यह जो क्रोध उत्पन्न हुआ है, वह (तुम्हारे) तपस्याजनित तेजको दूषित करनेवाला है, अतः इसीको मारो॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि चैत्रपर्वदल्लि और्ववारणदल्लि नूराऎप्पत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

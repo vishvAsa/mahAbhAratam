@@ -14,6 +14,11 @@ title_full = "133 अष्टावक्रका द्वारपाल त
 
 अष्टावक्रका द्वारपाल तथा राजा जनकसे वार्तालाप
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राज मत्तु द्वारपालरॊडनॆ वादिसि अष्टावक्रनु आस्थानक्कॆ बंदुदु (1-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "133 अष्टावक्रका द्वारपाल त
 <details><summary>Ganguli</summary>
 
 "Ashtavakra said, 'When no Brahmana is met with on the way, the way belongeth to the blind, the deaf, the women, carriers of burden, and the king respectively. But when a Brahmana is met with on the way, it belongeth to him alone.' Thereupon the king said, 'I give the privilege to enter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु हेळिदनु: “कुरुडन मार्ग, किवुडन मार्ग, स्त्रीय मार्ग, कूलिय मार्ग, ब्राह्मणनन्नु भेटियागदे इद्दरॆ राजन मार्ग. भेटियादरॆ अदु ब्राह्मणनदे मार्गवागुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -75,6 +85,11 @@ _अष्टावक्र बोले—_ राजन्! जबतक ब�
 Do thou, therefore, go in by whatever way thou likest. No fire ever so small is to be slighted.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “हागादरॆ इंदु नानु ई दारियन्नु निनगागि बिट्टुकॊडुत्तेनॆ. ऎल्लि बेकादल्लि प्रयाणमाडु. ऎष्टे सण्णदादरू बॆंकियन्नु तिळियलिक्कागुवुदिल्ल. इंद्रनू कूड नित्यवू ब्राह्मणरन्नु नमस्करिसुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पन्था अयं तेऽद्य मयातिदिष्टो  
@@ -109,6 +124,11 @@ _राजाने कहा—_ ब्राह्मणकुमार! ल�
 Even Indra himself boweth unto the Brahmanas.' At this Ashtavakra said, 'We have come, O ruler of men, to witness thy sacrificial ceremony and our curiosity, O king, is very great. And we have come here as guests. We want the permission of thy order (to enter).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु हेळिदनु: “मगू! नावु यज्ञवन्नु नोडलु बंदिद्देवॆ. बलवंत! नम्म कुतूहलवु हॆच्चागुत्तिदॆ. नावु अतिथिगळागि प्रवेशिसुत्तिद्देवॆ. द्वारपति! निन्न आज्ञॆयन्नु बयसुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्तौ स्व यज्ञं नृप संदिदृक्षू  
@@ -136,6 +156,11 @@ _अष्टावक्र बोले—_ राजन्! हम दोन�
 <details><summary>Ganguli</summary>
 
 And, O son of Indradyumna, we have come, desirous of seeing the sacrifice, and to meet king Janaka and speak to him. But thy warder obstructs us and for this our anger burneth us like fever.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऐंद्रद्युम्निय यज्ञवन्नु नोडि नावु जनकेंद्रनन्नू नोडबयसुत्तेवॆ. द्वारपाल! नम्म कोपदिंद इदे क्षणदल्लि गुणवागद व्याधियिंद बळलबेड!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -182,6 +207,11 @@ And, O son of Indradyumna, we have come, desirous of seeing the sacrifice, and t
 The warder said, 'We carry out the orders of Vandin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्वारपालकनु हेळिदनु: “नावु बंदिय आदेशदंतॆ नडॆयुत्तेवॆ. नानु हेळिदंतॆ नडॆदुकॊळ्ळि. याव विप्र बालकरू इल्लिगॆ प्रवेशिसदिरलि. आदरॆ वृद्ध मत्तु विध्वांस द्विजाग्ररु प्रवेशिसलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बन्देः समादेशकरा वयं स्म  
@@ -218,6 +248,11 @@ _द्वारपाल बोला—_ ब्राह्मणकुमा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु हेळिदनु: “वृद्धरिगॆ इल्लि प्रवेशविदॆयॆंदादरॆ द्वारपाल! नानु प्रवेशिसलु अर्हनागिद्देनॆ. याकॆंदरॆ नावु वृद्धरु मत्तु व्रतगळन्नु पालिसुत्तिद्देवॆ. वेदप्रभावदिंद नावु प्रवेशिसलु अर्हरागिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यत्र वृद्धेषु कृतः प्रवेशो  
@@ -252,6 +287,11 @@ _अष्टावक्र बोले—_ द्वारपाल! यद�
 <details><summary>Ganguli</summary>
 
 Listen to what I have to say.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुश्रूषॆ माडुववरु मत्तु जितेंद्रियराद नावु निष्ठॆयिंद ज्ञानद कॊनॆयवरॆगॆ तलुपिद्देवॆ. बालकरॆंदु नम्मन्नु अपमानिसबेड. सण्णदागिद्दरू बॆंकियन्नु मुट्टिदरॆ सुडुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -293,6 +333,11 @@ Listen to what I have to say.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्वारपालकनु हेळिदनु: “हागादरॆ वेदजुष्टवाद ऒंदे ऒंदु अक्षरवादरू बहुरूपदल्लि विराजिसुव सरस्वतियन्नु हेळु. बालक! निन्न देहवन्नु नोडिको! वादसिद्धियन्नु पडॆयदे इद्दरू याकॆ हॊगळिकॊळ्ळुत्तिद्दीयॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -336,6 +381,11 @@ _द्वारपालने कहा—_ ब्राह्मणकुम�
 <details><summary>Ganguli</summary>
 
 Lads are not permitted to enter here and it is only the learned old Brahmanas that are allowed to enter.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु हेळिदनु: “शाल्मील वृक्षदल्लि बॆळॆयुव कळॆयंतॆ वृद्धरॆंदरॆ देहद वयस्सु हॆच्चिनदु ऎंदु तिळियबारदु. सण्णदादरू, गिड्डदादरू फलवन्नु पडॆदरॆ वृद्धवॆनिसिकॊळ्ळुत्तदॆ. फलवन्ने पडॆयद वृक्षवु वृद्धवॆंदॆनिसिकॊळ्ळुवुदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -384,6 +434,11 @@ Ashtavakra said. 'If this be the condition, O warder, that the door is open to t
 It is said that even boys are not to be slighted,--for a fire, small though it be, burneth on being touched.' The warder replied, 'O young Brahmana, I consider you a boy, and therefore recite, if you know, the verse demonstrating the existence of the Supreme Being, and adored by the divine sages, and which, although composed of one letter, is yet multifarious. Make no vain boast. Learned men are really very rare.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्वारपालकनु हेळिदनु: “बालकरु वृद्धरागुववरॆगॆ वृद्धरिंदले तम्म बुद्धियन्नु पडॆयुत्तारॆ. स्वल्पवे समयदल्लि ज्ञानवन्नु पडॆयुवुदु शक्यविल्ल. हागिद्दाग बालकराद नीवु निम्मन्नु वृद्धरॆंदु एकॆ करॆदुकॊळ्ळुत्तिद्दीरि?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृद्धेभ्य एवेह मतिं स्म बाला  
@@ -416,6 +471,11 @@ _द्वारपालने कहा—_ बालक बड़े-बू�
 Ashtavakra said, 'True growth cannot be inferred from the mere development of the body, as the growth of the knots of the Salmali tree cannot signify its age. That tree is called full-grown which although slender and short, beareth fruits. But that which doth not bear fruits, is not considered as grown.' The warder said, 'Boys receive instruction from the old and they also in time grow old. Knowledge certainly is not attainable in a short time. "Wherefore then being a child, dost thou talk like an old man?' Then Ashtavakra said, 'One is not old because his head is gray.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु हेळिदनु: “बॆळॆद बिळिकूदलिद्दरॆ मात्र वृद्धनॆंदागुवुदिल्ल. तिळिदिरुववनन्नु बालकनागिद्दरू देवतॆगळु वृद्धनॆंदु तिळियुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तेन स्थविरो भवति येनास्य पलितं शिरः।  
@@ -439,6 +499,11 @@ _अष्टावक्र बोले—_ अमुक व्यक्ति
 <details><summary>Ganguli</summary>
 
 But the gods regard him as old who, although a child in years, is yet possessed of knowledge. The sages have not laid down that a man's merit consists in years, or gray hair, or wealth, or friends.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वयस्सिनिंदागली, बिळिकूदलिनिंदागली, संपत्तिनिंदागली, बंधुगळिंदागली ऋषिगळु धर्मवन्नु माडिल्ल. यारु कलितिद्दानो अवने दॊड्डवनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -471,6 +536,11 @@ But the gods regard him as old who, although a child in years, is yet possessed 
 To us he is great who is versed in the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजसभॆयल्लि बंदियन्नु नोडलु बंदिद्देवॆ. द्वारपालक! पुष्कर मालिनि राजनिगॆ नावु बंदिरुवुदन्नु हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिदृक्षुरस्मि सम्प्राप्तो बन्दिनं राजसंसदि।  
@@ -501,6 +571,11 @@ To us he is great who is versed in the Vedas.
 I have come here, O porter, desirous of seeing Vandin in the court. Go and inform king Janaka, who hath a garland of lotuses on his neck, that I am here. Thou shalt to-day see me enter into a dispute with the learned men, and defeat Vandin in a controversy.
 
 And when others have been silenced, the Brahmanas of matured learning and the king also with his principal priests, bear witness to the superior or the inferior quality of my attainments.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्वारपालक! इंदु नानु तिळिदवरॊडनॆ वादमाडुवुदन्नु नोडु. ऎल्लरू सुम्मनिरुवाग नानु मेलागुवुदन्नु अथवा कॆळगागुवुदन्नु नोडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -562,6 +637,11 @@ The warder said, 'How canst thou, who art but in thy tenth year, hope to enter i
 <details><summary>Ganguli</summary>
 
 I shall, however, try some means for thy admittance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्वारपालकनु हेळिदनु: “विनीतरिगॆ मत्तु विदुषरिगॆ मात्र प्रवेशवुळ्ळ यज्ञशालॆगॆ हत्तुवर्षद नीवु हेगॆ प्रवेशिसुविरि? निम्मन्नु ऒळगॆ बिडलु नानु उपायवन्नु हुडुकुत्तेनॆ. नीवू कूड प्रयत्नमाडबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -632,6 +712,11 @@ Do thou also try thyself'.
 Ashtavakra then addressing the king said, 'O king, O foremost of Janaka's race, thou art the paramount sovereign and all power reposeth in thee. In times of old, king Yayati was the celebrator of sacrifices. And in the present age, thou it is that art performer thereof.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु हेळिदनु: “भो भो राजन्! जनकरल्लि वरिष्ठ! निन्न सभॆगॆ जयवागलि, निन्न सर्व समृद्धिगॆ जयवागलि! नीनु नडॆसुत्तिरुव ई यज्ञदंथह कर्तनु हिंदॆ ययाति मात्र इद्दनु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भो भो राजञ्जनकानां वरिष्ठ  
@@ -666,6 +751,11 @@ _अष्टावक्र बोले—_ राजन्! आप जनक�
 We have heard that the learned Vandin, after defeating (in controversy) men expert in discussion, causeth them to be drowned by faithful servants employed by thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विद्वान् वेदविद बंदियु वाददल्लि अनुमानितरन्नु सोलिसि नीनु कळुहिसिद आप्त जनरिंद ऎल्लरन्नू समुद्रदल्लि हाकि मुळुगिसिदनॆंदु केळलिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृद्धान् बन्दी वादविदो निगृह्य  
@@ -693,6 +783,11 @@ We have heard that the learned Vandin, after defeating (in controversy) men expe
 <details><summary>Ganguli</summary>
 
 Hearing this, I have come before these Brahmanas, to expound the doctrine of the unity of the Supreme Being.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरिंद इदन्नु केळिद नानु इंदु ब्रह्मनन्नु हेळलु बंदिद्देनॆ. बंदियु ऎल्लिद्दानॆ? सूर्यनु नक्षत्रगळन्नु हेगो हागॆ नानु अवनन्नु वाददल्लि ऎदुरिसि नाशगॊळिसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -738,6 +833,11 @@ Hearing this, I have come before these Brahmanas, to expound the doctrine of the
 <details><summary>Ganguli</summary>
 
 Where is now Vandin? Tell me so that I may approach him, and destroy him, even as the sun destroyeth the stars. Thereupon the king said, 'Thou hopest, O Brahmana, to defeat Vandin, not knowing his power of speech. Can those who are familiar with his power, speak as thou dost? He hath been sounded by Brahmanas versed in the Vedas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “ऎदुराळिय वाक्यबलवन्नु तिळियदे बंदियन्नु नीनु सोलिसुत्तीयॆ ऎंदु हेळुत्तिरुवॆयल्ल! हीगॆ हेळलु केवल विज्ञातवीररिगॆ शक्य. वादशील ब्राह्मणरु इदन्नु कंडुकॊंडिद्दारॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -844,6 +944,11 @@ and what doth increase even in its own speed?' Ashtavakra said, 'It is a fish th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु हेळिदनु: “अवनॊंदिगॆ वादमाडिदवरु नन्न हागिल्ल. वाददल्लि भीतराद अवरु अवनन्नु सिंहनन्नागि माडिद्दारॆ. नन्नन्नु भेटियाद नंतर इंदु गालि कळचिद बंडियंतॆ मार्गमद्यदल्लि उळियुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विवादितोऽसौ न हि मादृशैर्हि  
@@ -881,6 +986,11 @@ _अष्टावक्र बोले—_ महाराज! अभी ब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “आरु भेदगळन्नु, हन्नॆरडु अक्षगळन्नु, इप्पत्नाल्कु पर्वगळन्नु मत्तु मुन्नूरा अरवत्तु चक्रद कालुगळन्नु तिळिदवने परम कवियु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिंशकद्वादशांशस्य चतुर्विंशतिपर्वणः ।  
@@ -915,6 +1025,11 @@ _तब राजाने परीक्षा लेनेके लिये
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु हेळिदनु: “सदा तिरुगुत्तिरुव इप्पत्नाल्कु पर्वगळु, आरु भेदगळुळ्ळ हन्नॆरडु प्रधिगळन्नु हॊंदिद मत्तु मुन्नूरा अरवत्तु कालुगळुळ्ळ चक्रवु निन्नन्नु रक्षिसलि!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -951,6 +1066,11 @@ _अष्टावक्र बोले—_ राजन्! जिसमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “ऎरडु कुदुरॆगळन्नु कट्टिदंतिदॆ, आकाशदिंद गिडुगवु बंदॆरगुवंतिदॆ. अदु याव देवतॆय गर्भदिंद बंदिदॆ मत्तु यारु आ गर्भदिंद हुट्टिद्दारॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वडवे इव संयुक्ते श्येनपाते दिवौकसाम्।  
@@ -986,6 +1106,11 @@ _राजाने पूछा—_ जो दो घोड़ियोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु हेळिदनु: “राजन्! अवुगळन्नु निन्न मनॆयिंद मत्तु निन्न शत्रुविन मनॆयिंदलू दूरविडु! वायुसारथियु अवन्नु पडॆयुत्तानॆ मत्तु अवु अवन गर्भदल्लि बॆळॆयुत्तवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा स्म ते ते गृहे राजञ्छात्रवाणामपि ध्रुवम्।  
@@ -1020,6 +1145,11 @@ _अष्टावक्र बोले—_ राजन्! वे दोन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “निद्रिसिरुवाग एनु कण्णन्नु मुच्चुवुदिल्ल? हुट्टुवाग यावुदु चलिसुवुदिल्ल? यावुदक्कॆ हृदयवे इल्ल? मत्तु यावुदु वेगदिंद वृद्धियागुत्तदॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1063,6 +1193,11 @@ _राजाने पूछा—_ सोते समय कौन नेत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टावक्रनु हेळिदनु: “मीनु निद्दॆमाडुत्तिरुवाग कण्णु मुच्चुवुदिल्ल मत्तु मॊट्टॆयु हुट्टिदाग चलिसुवुदिल्ल. कल्लिगॆ हृदयविल्ल मत्तु नदियु वेगदल्लि बॆळॆयुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्स्यः सुप्तो न निमिषत्यण्डं जातं न चोपति।  
@@ -1100,6 +1235,11 @@ _अष्टावक्र बोले—_ मछली सोते सम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “नीनु मनुष्यनल्ल देवसत्ववॆंदु तिळियुत्तेनॆ. नीनु बालकनल्ल आदरॆ स्थाविरनॆंदु नन्न अभिप्राय. मातिन प्रवाहदल्लि निन्न समाननु इल्लवॆंदे तिळियबहुदु. आदुदरिंद निनगॆ द्वारवु तॆरॆयल्पडुत्तदॆ. इदो बंदियु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वां मन्ये मानुषं देवसत्त्वं  
@@ -1111,6 +1251,11 @@ _अष्टावक्र बोले—_ मछली सोते सम�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _राजाने कहा—_ ब्रह्मन्! आपकी शक्ति तो देवताओंके समान है, मैं आपको मनुष्य नहीं मानता; आप बालक भी नहीं हैं। मैं तो आपको वृद्ध ही समझता हूँ। वाद-विवाद करनेमें आपके समान दूसरा कोई नहीं है, अतः आपको यज्ञ-मण्डपमें जानेके लिये द्वार प्रदान करता हूँ। यही बन्दी हैं (जिनसे आप मिलना चाहते थे)॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि अष्टावक्रदल्लि नूरामूवत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

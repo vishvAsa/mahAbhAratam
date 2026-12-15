@@ -14,6 +14,11 @@ title_full = "078 वसिष्ठका सौदासको गोदान
 
 वसिष्ठका सौदासको गोदानकी विधि एवं महिमा बताना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वसिष्ठनु सौदासनिगॆ गोदानद विधि मत्तु महिमॆयन्नु वर्णिसिदुदु (1-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,13 @@ title_full = "078 वसिष्ठका सौदासको गोदान
 "Bhishma said, 'Unto king Saudasa who stood before him with head bent in reverence, the learned Vasishtha having first bowed unto kine and purified himself (in body and mind), discoursed upon the mystery relating to kine, a topic that is fraught with result highly beneficial to all persons.'
 
 "Vasishtha said, 'Kine are always fragrant.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ऒंदु कालदल्लि दानिगळल्लि श्रेष्ठ इक्ष्वाकुवंशज राजा सौदासनु तन्न पुरोहितनाद सर्वलोकगळन्नू संचरिसुव सिद्ध ब्रह्मकोश सनातन ऋषिसत्तम वसिष्ठनिगॆ नमस्करिसि केळलु उपक्रमिसिदनु. [^bmr_13_077_77_1]
+
+[^bmr_13_077_77_1]: वदतां (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +86,11 @@ _भीष्मजी कहते हैं—_ राजन्! एक सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सौदासनु हेळिदनु: “भगवन्! अनघ! मूरू लोकगळल्लियू केवल नामकीर्तनॆयन्नु माडुवुदरिंदले मनुष्यनु उत्तम पुण्यवन्नु पडॆदुकॊळ्ळबहुदाद पवित्र वस्तुवु यावुदिदॆ?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रैलोक्ये भगवन् किंस्वित् पवित्रं कथ्यतेऽनघ।  
@@ -98,6 +115,13 @@ _सौदास बोले—_ भगवन्! निष्पाप मह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “तन्न चरणगळिगॆ नमस्करिसिद राजा सौदासनिगॆ गवोपनिषत्तिन[^bmr_13_077_77_2] विद्वान् पवित्र महर्षि वसिष्ठनु गोवुगळन्नु नमस्करिसि ई मातुगळन्नाडिदनु:
+
+[^bmr_13_077_77_2]: ो-महिमॆगळ गूढ रहस्यवन्नु प्रकटपडिसुव विद्या (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -125,6 +149,13 @@ _भीष्मजी कहते हैं—_ राजन्! अपने 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“गोवुगळ शरीरदिंद अनेक प्रकारद मनोरम सुगंधवु हॊरसूसुत्तदॆ मत्तु हॆच्चागि गोवुगळु गुग्गुलुविन[^bmr_13_077_77_3] सुगंधवन्नु हॊंदिरुत्तवॆ. गोवुगळु समस्थ प्राणिगळिगॆ अधारवू मंगळ निधिगळू आगिवॆ.
+
+[^bmr_13_077_77_3]: हालुमड्डि गिड
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गावः सुरभिगन्धिन्यस्तथा गुग्गुलुगन्धयः ।  
@@ -148,6 +179,11 @@ _भीष्मजी कहते हैं—_ राजन्! अपने 
 <details><summary>Ganguli</summary>
 
 The perfume emanated by the exudation of the Amytis agallochum issues out of the bodies. Kine are the great refuge of all creatures. Kine constitute the great source of blessing unto all. Kine are the Past and the Future. Kine are the source of eternal growth. Kine are the root of Prosperity. Anything given to kine is never lost. Kine constitute the highest food. They are the best Havi for the deities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गोवुगळु भूत मत्तु भविष्यगळु. गोवुगळु सनातन पुष्टियन्नु नीडुववु. गोवुगळु लक्ष्मिय मूल. गोवुगळिगॆ नीडिदवुगळु ऎंदू नष्टवागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -175,6 +211,15 @@ The perfume emanated by the exudation of the Amytis agallochum issues out of the
 The Mantras called Swaha and Vashat are forever established in kine. Kine constitute the fruit of sacrifices. Sacrifices are established in kine. Kine are the Future and the Past, and Sacrifice rest on them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोवुगळु परम अन्नवन्नु नीडुत्तवॆ. अवु देवतॆगळिगॆ परम हविस्सन्नू नीडुत्तवॆ. स्वाहाकार[^bmr_13_077_77_4] मत्तु वषट्कार[^bmr_13_077_77_5] इवॆरडू कर्मगळू सदा गोवन्ने अवलंबिसिवॆ.
+
+[^bmr_13_077_77_4]: देवयज्ञ .
+
+[^bmr_13_077_77_5]: इंद्रयाग .
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्नं हि परमं गावो देवानां परमं हविः।  
@@ -194,6 +239,11 @@ The Mantras called Swaha and Vashat are forever established in kine. Kine consti
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महामते! पुरुषर्षभ! गोवुगळे यज्ञद फलगळु. गोवुगळल्लि यज्ञगळु प्रतिष्ठितगॊंडिवॆ. प्रातः काल मत्तु सायंकाल सततवू होमकालगळल्लि ऋषिगळिगॆ गोवुगळे हवनीय पदार्थगळन्नु कॊडुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +290,11 @@ Morning and evening kine yield unto the Rishis, O foremost of men, Havi for use 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! गोवन्नु दानमाडुववनु यावुदे संकटदल्लिद्दरू अदन्नु मत्तु माडिद दुष्कृतगळ पापगळन्नू पारुमाडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यानि कानि च दुर्गाणि दुष्कृतानि कृतानि च।  
@@ -263,6 +318,11 @@ Morning and evening kine yield unto the Rishis, O foremost of men, Havi for use 
 <details><summary>Ganguli</summary>
 
 They who make gift of kine succeed in transcending all sins which they may have committed and all kinds of calamities into which they may fall, O thou of great puissance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हत्तु गोवुगळिरुववनु ऒंदन्नु दानमाडलि, नूरु गोवुगळिरुववनु हत्तन्नु दानमाडलि मत्तु साविर गोवुगळिरुववनु नूरन्नु दानमाडलि, ऎल्लरिगू ऒंदे समनाद फलवु दॊरॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -290,6 +350,11 @@ They who make gift of kine succeed in transcending all sins which they may have 
 The man possessing ten kine and making a gift of one cow, he possessing a hundred kine and making a gift of ten kine, and he possessing a thousand kine and making a gift of a hundred kine, all earn the same measure of merit.
 
 The man who, though possessed of hundred kine, does not establish a domestic fire for daily worship, that man who though possessed of a thousand kine does not perform sacrifices, and that man who though possessed of wealth acts as a miser (by not making gift and discharging the duties of hospitality), are all three regarded as not worthy of any respect.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नूरु गोवुगळिद्दुकॊंडू अग्निहोत्रवन्नु माडद, साविर गोवुगळिद्दुकॊंडू यज्ञवन्नु माडद मत्तु धनिकनागिद्दुकॊंडू कृपणतॆयन्नु बिट्टिरद ई मूरू मनुष्यरू अर्घ्यवन्नु पडॆदुकॊळ्ळलु अर्हरल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -328,6 +393,11 @@ The man who, though possessed of hundred kine, does not establish a domestic fir
 Those men who make gift of Kapila king with their calves and with vessel of white brass for milking them,--kine, that is, which are not vicious and which while given away, are wrapped round with cloths,--succeed in conquering both this and the other world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+करुविनॊंदिगॆ सुव्रतॆ कपिलॆयन्नु वस्त्रगळॊंदिगॆ मत्तु हालुकरॆयुव कंचिन पात्रॆयॊंदिगॆ दानमाडुववनु इह मत्तु पर ऎरडू लोकगळन्नू जयिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कपिलां ये प्रयच्छन्ति सवत्सां कांस्यदोहनाम्।  
@@ -349,6 +419,11 @@ Those men who make gift of Kapila king with their calves and with vessel of whit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! युव, इंद्रिय संपन्न, नूरु गोवुगळ यूथपति, ऎत्तरद हिळिलुगळिरुव, अलंकरिसल्पट्ट, होरियन्नु श्रोत्रीय ब्राह्मणेंद्रनिगॆ दानमाडुववनु ई संसारदल्लि जन्म जन्मदल्लियू महान् ऐश्वर्यद भागियागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -377,6 +452,11 @@ Those men who make gift of Kapila king with their calves and with vessel of whit
 Such persons as succeed in making gift of a bull that is still in the prime of youth, that has all its senses strong, and that may be regarded as the foremost one among hundreds of herds, that has large horns adorned with ornaments (of gold or silver), unto a Brahmana possessed of Vedic learning, succeed, O scorcher of foes, its attaining to great prosperity and affluence each time they take birth in the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोविन नामकीर्तनॆयन्नु माडदे मलगबारदु. अवन्नु स्मरिसुत्तले एळबेकु. सायंकाल मत्तु प्रातःकालगळल्लि गोवुगळन्नु नमस्करिसुवुदरिंद पुष्टियु प्राप्तवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाकीर्तयित्वा गाः सुप्यात्‌ तासां संस्मृत्य चोत्पतेत्।  
@@ -396,6 +476,11 @@ Such persons as succeed in making gift of a bull that is still in the prime of y
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गोमूत्र मत्तु गोविन सगणियिंद ऎंदू उद्विग्नरागबारदु. गोविन मांसवन्नु तिन्नबारदु. इदरिंद व्युष्टियन्नु पडॆयुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -420,6 +505,11 @@ Such persons as succeed in making gift of a bull that is still in the prime of y
 <details><summary>Ganguli</summary>
 
 One should never go to bed without reciting the names of kine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू गोवुगळ नामसंकीर्तनॆयन्नु माडबेकु. गोवुगळन्नु अपमानिसबारदु. अनिष्ट स्वप्नवन्नु कंडरॆ मनुष्यनु गोविन नामस्मरणॆयन्नु माडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -447,6 +537,11 @@ One should never go to bed without reciting the names of kine.
 Nor should one rise from bed in the morning without a similar recitation of the names of kine. Morning and evening one should bend one's head in reverence to kine. As the consequence of such acts, one is sure to attain to great prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सदा गोमयदल्लि स्नानमाडबेकु. गोमयदिंद सारिसिद नॆलदमेलॆ कुळितुकॊळ्ळबेकु. अदर मेलॆ उगुळबारदु. मलमूत्रगळन्नु अदर मेलॆ विसर्जिसबारदु. गोवन्नु तिरस्करिस बारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोमयेन सदा स्नायात् करीषे चापि संविशेत्।  
@@ -472,6 +567,11 @@ Nor should one rise from bed in the morning without a similar recitation of the 
 One should never feel any repugnance for the urine and the dung of the cow. One should never eat the flesh of kine.
 
 As the consequence of this, one is sure to attain to great prosperity. One should always take the names of kine. One should never show any disregard for kine in any way. If evil dreams are seen, men should take the names of kine. One should always bathe, using cow-dung at the time. One should sit on dried cowdung. One should never cast one's urine and excreta and other secretions on cowdung. One should never obstruct kine in any way. One should eat, sitting on a cowhide purified by dipping it in water, and then cast one's eyes towards the west, Sitting with restrained speech, one should eat ghee, using the bare earth as one's dish.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒद्दॆयाद गोचर्मद मेलॆ कुळितु ऊटमाडबेकु. पश्चिम दिक्किगॆ मुखमाडि मौनवागि नॆलद मेलॆ कुळितुकॊंडु तुप्पवन्नु सेविसिदरॆ सदा गोवुगळ पुष्टियागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -504,6 +604,11 @@ As the consequence of this, one is sure to attain to great prosperity. One shoul
 One reaps, in consequence of such acts, that prosperity of which kine are the source. One should pour libations on the fire, using ghee for the purpose. One should cause Brahmanas to utter blessings upon one, by presents of ghee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नियल्लि तुप्पदिंदले हवन माडबेकु. तुप्पदिंद स्वस्तिवाचनवन्नु माडिसबेकु. तुप्पवन्नु दान माडबेकु मत्तु तानू गोविन तुप्पवन्नु सेविसबेकु. इदरिंद मनुष्यनु सदा गोवुगळ पुष्टि मत्तु वृद्धियन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घृतेन जुहुयादग्निं घृतेन स्वस्ति वाचयेत्।  
@@ -534,6 +639,11 @@ One reaps, in consequence of such acts, that prosperity of which kine are the so
 One should make gift of ghee. One should also eat ghee. As the reward of such acts one is sure to attain to that prosperity which kine confer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रसरत्नमयी ऎळ्ळिनिंद तयारिसिद हसुवन्नु गोमती विद्यॆयिंद अभिमंत्रिसि ब्राह्मणनिगॆ दानमाडुववनु अवनु माडिद शुभाशुभ कर्मगळिगागि शोकिसबेकागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोमत्या विद्यया धेनुं तिलानामभिमन्त्र्य यः।  
@@ -559,6 +669,11 @@ One should make gift of ghee. One should also eat ghee. As the reward of such ac
 That man who inspires a vaccine form made of sesame seeds by uttering the Vedic Mantras called by the name of Gomati, and then adorns that form with every kind of gems and makes a gift of it, has never to suffer any grief on account of all his acts of omission and commission,--Let kine that yield copious measures of milk and that have horns adorned with gold,--kine viz., that are Surabhis or the daughters of Surabhis.--approach me even as rivers approach the ocean!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नदिगळु समुद्रद बळिसागुवंतॆ हालन्नीयुव हेमशृंगा सुरभिगळु मत्तु सुरभेयी गोवुगळु नन्न हत्तिर बरलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गावो मामुपतिष्ठन्तु हेमशृङ्‌ग्यः पयोमुचः।  
@@ -578,6 +693,11 @@ That man who inspires a vaccine form made of sesame seeds by uttering the Vedic 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु नित्यवू गोवुगळन्नु नोडुवंतागलि मत्तु हागॆये नित्यवू गोवुगळु नन्नन्नु नोडुवंतागलि. गोवुगळु नम्मवु मत्तु नावु गोवुगळवु. ऎल्लि गोवुगळिरुववो अल्लिये नावू इरुवंतागलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -604,6 +724,11 @@ That man who inspires a vaccine form made of sesame seeds by uttering the Vedic 
 I always look at kine. Let kine always look at me. Kine are ours. We are theirs. Ourselves are there where kine are!--Even thus, at night or day, in happiness or woe, verily, at times of even great fear,--should a man exclaim. By uttering such words he is certain to become freed from every fear.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ दिन-रात्रि सम-विषम समयगळल्लि गोवुगळ कीर्तनॆयन्नु माडुव नरनु महाभयदिंदलू मुक्तनागुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं रात्रौ दिवा चापि समेषु विषमेषु च।  
@@ -613,6 +738,11 @@ I always look at kine. Let kine always look at me. Kine are ours. We are theirs.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘जो मनुष्य इस प्रकार रातमें या दिनमें, सम अवस्थामें या विषम अवस्थामें तथा बड़े-से-बड़े भय आनेपर भी गोमाताका नामकीर्तन करता है, वह भयसे मुक्त हो जाता है’॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि गोप्रदानिक ऎन्नुव ऎप्पत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

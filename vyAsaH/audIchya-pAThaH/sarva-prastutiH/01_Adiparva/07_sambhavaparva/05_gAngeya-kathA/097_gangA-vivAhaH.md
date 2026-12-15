@@ -22,6 +22,11 @@ title_full = "097 राजा प्रतीपका गंगाको प�
 
 राजा प्रतीपका गंगाको पुत्रवधूके रूपमें स्वीकार करना और शान्तनुका जन्म, राज्याभिषेक तथा गंगासे मिलना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तन्नन्नु सॊसॆयागि स्वीकरिसबेकॆंदु गंगॆयु प्रतीपनल्लि केळिकॊळ्ळुवुदु (1-15). गंगॆगॆ मातुकॊट्टंतॆ पुत्रकामियागि स्त्रीयु बंदरॆ अवळु यारॆंदु केळदे विवाहवागलु प्रतीपनु मग शंतनुविगॆ हेळुवुदु (16-23). शंतनुवु प्रश्निसबारदॆंदु अवळुहाकिद निबंधनॆय मेरॆगॆ गंगॆयन्नु विवाहवागुवुदु (24-43). गंगॆयु हुट्टिद एळु मक्कळन्नु हुट्टिदागले नीरिगॆ हाकुवुदु (44-45). ऎंटनॆयवनन्नु नीरिगॆ हाकलु होगुवाग तडॆयलु गंगॆयु तन्न मत्तु हुट्टिद मक्कळ परिचय हेळि कॊनॆयवनन्नु उळिसुवॆनॆंदू आदरॆ हॊरटुहोगुवळॆंदू नुडिदुदु (46-55).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "097 राजा प्रतीपका गंगाको प�
 <details><summary>Ganguli</summary>
 
 (Sambhava Parva continued)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “सर्वभूतहितरत प्रतीपनॆंब राजनु गंगानदीतीरदल्लि असाद्य वर्षगळ पर्यंत जपिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,13 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग श्रीयंतॆ रूपिणि गुणोपेत गंगॆयु अवन मनसॆळॆयुव रूपवन्नु धरिसि नीरिनिंद मेलॆद्दळु.
+
+आ दिव्यरूपि मनस्विनि शुभाननॆयु अध्ययन माडुत्तिद्द राजर्षिय शालद रॆंबॆयंतिद्द बल तॊडॆयमेलॆ कुळितुकॊंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य रूपगुणोपेता गङ्गा स्त्रीरूपधारिणी।  
@@ -90,6 +107,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महीपाल प्रतीपनु आ मनस्विनियन्नुद्देशिसि हेळिदनु: “कल्याणि! निनगागि नानु एनु माडलि? निन्न आकांक्षॆयंतॆ याव प्रिय कार्यवन्नु माडलि?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +138,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयु हेळिदळु: “राजन्! कुरुश्रेष्ठ! नीनु नन्नन्नु कामिसबेकॆंबुदे नन्न बयकॆ. कामवति स्त्रीयन्नु तिरस्करिसुवुदु सरियल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वामहं कामये राजन् भजमानां भजस्व माम्।  
@@ -140,6 +167,11 @@ _स्त्री बोली—_ राजन्! मैं आपको ह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रतीपनु हेळिदनु: “वरवर्णिनी! कल्याणि! नानु जातियवळल्लद परस्त्रीयन्नु कामदल्लि हॊंदुवुदिल्ल ऎन्नुव व्रतवन्नु धर्मविधिवत्तागि आचरिसुत्तिद्देनॆ ऎन्नुवुदु निनगॆ तिळिदिल्लवे?””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,6 +204,11 @@ _प्रतीपने कहा—_ सुन्दरी! मैं का�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयु हेळिदळु: “राज! नानेनु अश्रेयस्सळल्ल. हॊंदबारदंथवळू अल्ल. अथवा कुप्रसिद्धळू अल्ल. वरस्त्री कन्यॆ नानु निन्नन्नु कामिसुवंतॆ नीनू नन्नन्नु कामिसु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -210,6 +247,11 @@ _स्त्री बोली—_ राजन्! मैं अशुभ य
 "The damsel then said, 'O virtuous one, let it be as thou sayest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रतीपनु हेळिदनु: “निनगॆ प्रियवादुदन्नु नानु माडबेकॆंब ई निन्न ऒत्तायवन्नु निराकरिसुत्तेनॆ. इल्लवादरॆ ई अधर्मवु नन्नन्नु नाशमाडिबिडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया निवृत्तमेतत् तु यन्मां चोदयसि प्रियम्।  
@@ -234,6 +276,11 @@ _प्रतीपने कहा—_ सुन्दरी! तुम जि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वरांगने! नीनु नन्न बल तॊडॆय मेलॆ कुळितु नन्नन्नु वरिसिद्दीयॆ. भीरु! ई स्थळवु मक्कळु अथवा सॊसॆयंदिरु कुळितुकॊळ्ळुव स्थळ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -260,6 +307,11 @@ _प्रतीपने कहा—_ सुन्दरी! तुम जि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎडगडॆयद्दु कामिनिय जाग. आदरॆ नीनु अदन्नु तिरस्करिसिद्दीयॆ. वरांगनॆ! आदुदरिंद नानु निन्नल्लि कामिय हागॆ वर्तिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सव्योरुः कामिनीभोग्यस्त्वया स च विवर्जितः।  
@@ -283,6 +335,11 @@ _प्रतीपने कहा—_ सुन्दरी! तुम जि�
 <details><summary>Ganguli</summary>
 
 Let me be united with thy son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कल्याणि! नन्न सॊसॆयागु. निन्नन्नु नन्न मगनिगॆ आरिसुवॆ. नीनादरू सॊसॆय स्थळवन्ने आरिसिकॊंडिद्दीयॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -315,6 +372,11 @@ Let me be united with thy son.
 From my respect for thee, I shall be a wife of the celebrated Bharata race. Ye (of the Bharata race) are the refuge of all the monarchs on earth! I am incapable of numbering the virtues of this race even within a hundred years. The greatness and goodness of many celebrated monarchs of this race are limitless. O lord of all, let it be understood now that when I become thy daughter-in-law, thy son shall not be able to judge of the propriety of my acts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयु हेळिदळु: “धर्मज्ञ! हागॆये आगलि. निन्न मगनन्नु कूडुवॆ. आदरॆ ननगॆ निन्न मेलिरुव प्रीतियिंदागिये नानु प्रख्यात भरतकुलवन्नु प्रीतिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमप्यस्तु धर्मज्ञ संयुज्येयं सुतेन ते।  
@@ -334,6 +396,11 @@ _स्त्री बोली—_ धर्मज्ञ नरेश! आप 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई पृथ्वियल्लि ऎष्टु मंदि पार्थिवरिद्दरू निन्न वंशवु परायणीयवादद्दु. निन्न ई अनुत्तम, साधु, मत्तु प्रसिद्ध कुलद गुणगळन्नु सारलु ननगॆ नूरु वर्षगळू सालदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -361,6 +428,11 @@ _स्त्री बोली—_ धर्मज्ञ नरेश! आप 
 <details><summary>Ganguli</summary>
 
 Living thus with thy son, I shall do good to him and increase his happiness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! नानु उच्छ जन्मदवळॆंदु अवनिगॆ गॊत्तिरबारदु मत्तु नानु माडिद याव कार्यवन्नू निन्न मगनु प्रश्निसबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -405,6 +477,11 @@ Living thus with thy son, I shall do good to him and increase his happiness.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति निन्न पुत्रनॊंदिगॆ वासिसुत्ता अवन संतसवन्नु वर्धिसुवॆ मत्तु प्रिय पुत्रर पुण्यगळिंद निन्न मगनु स्वर्गवन्नु हॊंदुवनु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्युक्ता तु सा राजंस्तत्रैवान्तरधीयत ॥ १६ ॥
@@ -441,6 +518,11 @@ And he shall finally attain to heaven in consequence of the sons I shall bear hi
 "About this time Pratipa, that light of the Kuru race, that bull amongst Kshatriyas, was engaged, along with his wife, in austerities from desire of offspring.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: ““हागॆये आगलि” ऎंदु राजनु हेळिदाग अवळु अंतर्धानळादळु. पुत्रन जन्मवन्नु प्रतीक्षॆ माडुत्ता राजनु आ विषयवन्नु नॆनपिनल्लिट्टुकॊंडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रजन्म प्रतीक्षन् वै स राजा तदधारयत्।  
@@ -470,6 +552,11 @@ And he shall finally attain to heaven in consequence of the sons I shall bear hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! इदे समयदल्लि क्षत्रियर्षभ प्रतीपनु पुत्रनिगोस्कर भार्यॆय सहित तपस्सन्नु माडुत्तिद्दनु. वृद्धरागिद्दरू कूड अवरल्लि महाभिषनु पुत्रनागि जनिसिदनु. हुट्टिनिंदले शांत स्वभावनागिद्द अवनिगॆ शंतनुवॆंब हॆसरायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -603,6 +690,11 @@ And the child was called Santanu because he was born when his father had control
 And the best of Kurus, Santanu, knowing that region of indestructible bliss can be acquired by one's deeds alone, became devoted to virtue. When Santanu grew up into a youth, Pratipa addressed him and said, 'Some time ago, O Santanu, a celestial damsel came to me for thy good. If thou meetest that fair-complexioned one in secret and if she solicit thee for children, accept her as thy wife.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वंत कर्मगळिंद अक्षय लोकगळन्नु जयिसिद्दुदर संस्करणदिंदागि आ कुरुसत्तम शंतनुवु पुण्यकर्मियागिये बॆळॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संस्मरंश्चाक्षयाल्ँलोकान् विजातान् स्वेन कर्मणा ॥ १९ ॥  
@@ -638,6 +730,11 @@ And the best of Kurus, Santanu, knowing that region of indestructible bliss can 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्र शंतनुवु यौवनावस्थॆयन्नु हॊंदिदाग प्रतीपनु ऒंदु निर्देशनवन्नित्तनु: “शंतनु! हिंदॆ ओर्व स्त्रीयु निनगोस्कर नन्न बळि बंदिद्दळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -679,6 +776,11 @@ And the best of Kurus, Santanu, knowing that region of indestructible bliss can 
 And, O sinless one, judge not of the propriety or impropriety of her action and ask not who she is, or whose or whence, but accept her as thy wife at my command!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र! ऒंदु वेळॆ कामवन्नु हुट्टिसुव वरवर्णिनि आ देव स्त्रीयु पुत्रकामियागि गुप्तवागि निन्न बळि बंदरॆ नीनु अवळु यारु अथवा यारवळु ऎंदु प्रश्निसबारदु. अनघ! अवळु एनु कार्यवन्नॆसगिदरू नीनु अवळन्नु प्रश्निसबारदु. अवळु निन्नन्नु हेगॆ बयसुत्ताळो हागॆ नीनु अवळन्नु प्रीतिसु. इदु नन्न केळिकॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च कुर्यान्न तत् कर्म सा प्रष्टव्या त्वयानघ।  
@@ -709,6 +811,11 @@ And, O sinless one, judge not of the propriety or impropriety of her action and 
 Vaisampayana continued, 'Pratipa, having thus commanded his son Santanu and installed him on his throne, retired into the woods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति संदेशवन्नित्तु प्रतीपनु तनय शंतनुविगॆ तन्न राज्यद राजाभिषेकवन्नु माडि वनवन्नु सेरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं संदिश्य तनयं प्रतीपः शान्तनुं तदा।  
@@ -732,6 +839,11 @@ _वैशम्पायनजी कहते हैं—_ अपने प�
 <details><summary>Ganguli</summary>
 
 And king Santanu endued with great intelligence and equal unto Indra himself in splendour, became addicted to hunting and passed much of his time in the woods. And the best of monarchs always slew deer and buffaloes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई धीमंत राज शंतनुवु धनुर्धरनागि पृथ्वियल्लिये ख्यातनादनु मत्तु मृगयाशीलनागि सतत वनगळल्लि अलॆयुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -765,6 +877,11 @@ And king Santanu endued with great intelligence and equal unto Indra himself in 
 And one day, as he was wandering along the bank of the Ganges, he came upon a region frequented by Siddhas and Charanas. And there he saw a lovely maiden of blazing beauty and like unto another Sri herself; of faultless and pearly teeth and decked with celestial ornaments, and attired in garments of fine texture that resembled in splendour the filaments of the lotus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ जिंकॆ मत्तु काडॆम्मॆगळन्नु कॆळगुरुळिसिद राज सत्तमनु ऒब्बने सिद्ध चारणरिंद सेविसल्पट्ट गंगॆयन्नु अनुसरिसुत्ता हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मृगान् महिषांश्चैव विनिघ्नन् राजसत्तमः।  
@@ -784,6 +901,11 @@ And one day, as he was wandering along the bank of the Ganges, he came upon a re
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि महाराजनु साक्षात् पद्मिनि लक्ष्मियंतॆ रूपदल्लि प्रज्वलिसुत्तिरुव परम स्त्री ओर्वळन्नु कंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -808,6 +930,11 @@ And one day, as he was wandering along the bank of the Ganges, he came upon a re
 <details><summary>Ganguli</summary>
 
 And the monarch, on beholding that damsel, became surprised, and his raptures produced instant horripilation. With steadfast gaze he seemed to be drinking her charms, but repeated draughts failed to quench his thirst. The damsel also beholding the monarch of blazing splendour moving about in great agitation, was moved herself and experienced an affection for him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वानवध्य, सुदंति, सर्वाभरण भूषितॆ, कमलद ऒडलिनंतॆ कांतियुक्तॆ, तॆळु वस्त्रवन्नु धरिसिद्द अवळु एकांगियागिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -835,6 +962,11 @@ And the monarch, on beholding that damsel, became surprised, and his raptures pr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ रूपसंपदवन्नु नोडिद नराधिपनु विस्मितनू रोमहर्षितनू आगि ऒंदे समनॆ अवळन्नु कण्णुगळिंदले कुडिय तॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां दृष्ट्‌वा हृष्टरोमाभूद् विस्मितो रूपसम्पदा।  
@@ -858,6 +990,11 @@ And the monarch, on beholding that damsel, became surprised, and his raptures pr
 <details><summary>Ganguli</summary>
 
 She gazed and gazed and longed to gaze on him evermore.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ विलासिनियादरू स्नेहदिंद अवळल्लुंटाद सौहार्दतॆयिंद संचरिसुत्तिरुव आ महाद्युति राजनन्नु ऎष्टु नोडिदरू अतृप्तळागे इद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -885,6 +1022,13 @@ She gazed and gazed and longed to gaze on him evermore.
 <details><summary>Ganguli</summary>
 
 The monarch then in soft words addressed her and said, 'O slender-waisted one, be thou a goddess or the daughter of a Danava, be thou of the race of the Gandharvas, or Apsaras, be thou of the Yakshas or the Nagas, or be thou of human origin, O thou of celestial beauty, I solicit thee to be my wife!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ राजनु सांत्वन श्लाघनीय मातुगळिंद अवळन्नुद्देशिसि हेळिदनु: “नीनु ओर्व देवियो, दानवियो, गंधर्वियो अथवा अप्सरॆयो?
+
+सुमध्यमे! नीनु यक्षियो अथवा पन्नगियो अथवा मानुषियो? शोभने! नीनु यारे आगिरलि, सुरकन्यॆयंतिरुव नीनु नन्न पत्नियागु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

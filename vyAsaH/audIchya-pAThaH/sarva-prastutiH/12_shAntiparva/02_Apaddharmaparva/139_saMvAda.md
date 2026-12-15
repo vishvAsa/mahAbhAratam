@@ -14,6 +14,11 @@ title_full = "139 शत्रुसे सदा सावधान रहन�
 
 शत्रुसे सदा सावधान रहनेके विषयमें राजा ब्रह्मदत्त और पूजनी चिड़ियाका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शत्रुविनॊंदिगॆ सदा सावधानदिंद इरुवुदर कुरितु राजा ब्रह्मदत्त मत्तु पक्षी पूजनीयर संवाद (1-109).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "139 शत्रुसे सदा सावधान रहन�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Thou hast laid it down, O mighty one, that no trust should be placed upon foes. But how would the king maintain himself if he were not to trust anybody? From trust, O king, thou hast said, great danger arises to kings. But how, O monarch, can a king, without trusting others, conquer his foes? Kindly remove this doubt of mine. My mind has become confused, O grandsire, at what I have heard thee say on the subject of mistrust.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “महाबाहो! शत्रुविन मेलॆ विश्वासवन्निडबारदु ऎंब सलहॆयन्नु नीनु नीडिद्दीयॆ. ऎल्लरॊडनॆयू अविश्वासदिंदले इरबेकादरॆ राजनु हेगॆ नडॆदुकॊळ्ळबेकु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _युधिष्ठिरने पूछा—_ महाबाहो! आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! पार्थिव! विश्वासदिंद राजनिगॆ परम भयवुंटागुवुदादरॆ विश्वासवन्निडदे अवनु शत्रुगळ मेलॆ जयवन्नु हेगॆ साधिसबहुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वासाद्धि परं राजन् राज्ञामुत्पद्यते भयम्।  
@@ -78,6 +93,11 @@ _युधिष्ठिरने पूछा—_ महाबाहो! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पितामह! अविश्वासद कुरिताद ई कथॆयन्नु केळि नन्न बुद्धियन्नु मोहवु मुच्चिबिट्टिदॆ. नन्न ई संशयवन्नु होगलाडिसु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -103,6 +123,11 @@ _युधिष्ठिरने पूछा—_ महाबाहो! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “कौंतेय! पार्थिव! ब्रह्मदत्तन भवनदल्लि नडॆद ब्रह्मदत्त मत्तु पूजनिय संवादवन्नु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +159,13 @@ _भीष्मजीने कहा—_ राजन्! राजा ब्�
 "Bhishma said, 'Listen, O king, to what happened at the abode of Brahmadatta, viz., the conversation between Pujani and king Brahmadatta. There was a bird named Pujani who lived for a long time with king Brahmadatta in the inner apartments of his palace at Kampilya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कांपिल्यदल्लि ब्रह्मदत्तन अंतःपुरदल्लि पूजनी ऎंब हॆसरिन हक्कियु बहळकालदिंद वासिसुत्तित्तु[^bmr_12_137_137_1].
+
+[^bmr_12_137_137_1]: ब्रह्मदत्त-पूजनियर ई कथॆयु मुंदॆ हरिवंशद अध्याय २०रल्लि बरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काम्पिल्ये ब्रह्मदत्तस्य त्वन्तःपुरनिवासिनी ।  
@@ -157,6 +189,11 @@ _भीष्मजीने कहा—_ राजन्! राजा ब्�
 <details><summary>Ganguli</summary>
 
 Like the bird Jivajivaka, Pujani could mimic the cries of all animals. Though a bird by birth, she had great knowledge and was conversant with every truth. While living there, she brought forth an offspring of great splendour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ पक्षियु जीवजीवक पक्षियंतॆ सर्वभूतगळ मातन्नु तिळियुवंथवळागिद्दळु. कीळु योनियल्लि जनिसिद्दरू अदु सर्वज्ञळू सर्वधर्मज्ञळू आगिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -187,6 +224,11 @@ Like the bird Jivajivaka, Pujani could mimic the cries of all animals. Though a 
 <details><summary>Ganguli</summary>
 
 At the very same time the king also got by his queen a son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि अदु ऒंदु सुवर्चक पुत्रनिगॆ जन्मवित्तळु. अदे समयदल्लि राजनू कूड राणियल्लि ओर्व पुत्रनन्नु हुट्टिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -239,6 +281,13 @@ Pujani, who was grateful for the shelter of the king's roof, used every day to g
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पूजनियु समुद्रतीरक्कॆ होगि तन्न पुत्रन मत्तु राजपुत्रन पुष्टिगागि ऎरडु फलगळन्नु तॆगॆदुकॊंडु बंदळु. [^bmr_12_137_137_2]
+
+[^bmr_12_137_137_2]: गीता प्रॆस् नल्लि इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: तयोरर्थे कृतज्ञा सा खेचरी पूजनी सदा।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुष्ट्यर्थं च स्वपुत्रस्य राजपुत्रस्य चैव ह।  
@@ -262,6 +311,11 @@ Pujani, who was grateful for the shelter of the king's roof, used every day to g
 <details><summary>Ganguli</summary>
 
 Getting down from the nurse's arms, the child ran towards the bird, and moved by childish impulse, began to Play with it, relishing the sport highly. At length, raising the bird which was of the same age with himself in his hands, the prince pressed out its young life and then came back to his nurse.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमृतद रुचियंतिद्द मत्तु बल-तेजस्सुगळन्नु वृद्धिगॊळिसुत्तिद्द आ ऒंदु फलवन्नु तन्न मगनिगू इन्नॊंदन्नु राजपुत्रनिगू कॊट्टळु. आ हण्णन्नु तिंदु राजपुत्रनु परम वृद्धियन्नु हॊंदिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -321,6 +375,11 @@ The dam, O king, who had been out in her search after the accustomed fruits, ret
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धात्रियु अवनन्नु ऎत्तिकॊंडिद्दरू अवनु पक्षियॊंदिगॆ आडतॊडगिदनु. राजेंद्र! तन्न जॊतॆगे हुट्टिद्द आ पक्षियन्नु यारू इल्लद स्थानक्कॆ कॊंडॊय्दु राजकुमारनु अदन्नु कॊंदु हाकिदनु मत्तु नंतर धात्रिय गोदियल्लि बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शून्ये च तमुपादाय पक्षिणं समजातकम्।  
@@ -351,6 +410,11 @@ The dam, O king, who had been out in her search after the accustomed fruits, ret
 Beholding her son deprived of life, Pujani, with tears gushing down her cheeks, and heart burning with grief, wept bitterly and said, 'Alas, nobody should live with a Kshatriya or make friends with him or take delight in any intercourse with him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! पक्षि पूजनियु फलवन्नु तॆगॆदुकॊंडु हिंदिरुगलु राजकुमारनिंद हतनाद तन्न पुत्रनन्नु नॆलदमेलॆ नोडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ सा पूजनी राजन्नागमत् फलहारिणी।  
@@ -374,6 +438,11 @@ Beholding her son deprived of life, Pujani, with tears gushing down her cheeks, 
 <details><summary>Ganguli</summary>
 
 When they have any object to serve, they behave with courtesy. When that object has been served they cast off the instrument.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुतनु हतनादुदन्नु नोडि दीनळाद अवळ मुखद मेलॆ कण्णीरु सुरियितु. दुःखसंतप्तळाद पूजनियु अळुत्ता ई मातन्नाडिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -407,6 +476,13 @@ When they have any object to serve, they behave with courtesy. When that object 
 The Kshatriyas do evil unto all. They should never be trusted.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“क्षत्रियनिगॆ संबंधवन्नु निभायिसुव भावनॆयु इरुवुदिल्ल. अवनल्लि प्रीतियू इरुवुदिल्ल मत्तु सौहार्दतॆयू इरुवुदिल्ल. यावुदे कारणदिंद मात्र अवनु इतररन्नु प्रीतिसुत्तानॆ. आ कारणवु सिद्धवाद नंतर अवरन्नु त्यजिसिबिडुत्तानॆ. [^bmr_12_137_137_3]
+
+[^bmr_12_137_137_3]: कारणात् सांत्वयत्येते ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रिये संगतं नास्ति न प्रीतिर्न च सौहृदम्।  
@@ -433,6 +509,11 @@ The Kshatriyas do evil unto all. They should never be trusted.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वरिगू अपघातवन्नॆसगुव क्षत्रियरल्लि विश्वासवन्निडबारदु. सततवू अपकृत्यगळन्नु माडुत्तिद्दरू निरर्थकवाद सांत्वनवन्नु नीडुत्तिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियेषु न विश्वासः कार्यः सर्वापकारिषु।  
@@ -458,6 +539,11 @@ The Kshatriyas do evil unto all. They should never be trusted.
 Even after doing an injury they always seek to soothe and assure the injured for nothing.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु नानु ई कृतघ्न, अत्यंत क्रूरि मत्तु विश्वासघातिय वैरयातनॆय प्रतीकारवन्नु माडिये माडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमस्य करोम्यद्य सदृशीं वैरयातनाम्।  
@@ -477,6 +563,11 @@ Even after doing an injury they always seek to soothe and assure the injured for
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒट्टिगे हुट्टि बॆळॆदु ऒट्टिगे ऊटमाडुव मत्तु शरणागतनागिरुववन वधॆयन्नु माडुववनिगॆ मूरुविधद पापगळु तगलुत्तवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -501,6 +592,11 @@ Even after doing an injury they always seek to soothe and assure the injured for
 <details><summary>Ganguli</summary>
 
 I shall certainly take due vengeance, for this act of hostility, upon this cruel and ungrateful betrayer of confidence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि अवळु तन्न ऎरडू कालुगळ पंजुगळिंद राजकुमारन ऎरडू कण्णुगळन्नु कित्तु हाकिदळु. अनंतर अल्लि निंतु पूजनियु ई मातन्नाडिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -528,6 +624,11 @@ I shall certainly take due vengeance, for this act of hostility, upon this cruel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ई जगत्तिनल्लि स्वेच्छॆयिंद पाडिद पापद फलवु तत्कालदल्लिये कर्तारनिगॆ दॊरॆयुत्तदॆ. याव पापकृत्यक्कॆ प्रतीकारवु दॊरॆयुत्तदॆयो आ शुभाशुभ कर्मवु नष्टवागिहोगुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -557,6 +658,11 @@ I shall certainly take due vengeance, for this act of hostility, upon this cruel
 <details><summary>Ganguli</summary>
 
 He has been guilty of a triple sin in taking the life of one that was horn on the same day with him and that was being reared with him in the same place, that used to eat with him, and that was dependent on him for protection.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ इल्लि माडिद पापकर्मक्कॆ यावुदू फलवु कर्तनिगॆ दॊरकिदुदु काणिसदे इद्दरू अवन पुत्र-पौत्ररिगॆ मत्तु बांधवरिगॆ अदर फलवन्नु भोगिसबेकागुत्तदॆ ऎंदु तिळियबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -627,6 +733,11 @@ Having said these words unto herself, Pujani, with her talons, pierced the eyes 
 "Pujani said, 'If a person having once injured another continues to reside with that other, they that are possessed of learning never applaud his conduct.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मदत्तनु हेळिदनु: “नावु निनगॆ अपराधवन्नॆसगिद्दॆवु मत्तु अदक्कॆ नीनु प्रतीकारवन्नु माडियायितु. ईग नम्मिब्बर कार्यवू सरिसमवायितु. आदुदरिंद नीनु इल्लिये इरु. बेरॆ ऎल्लियू होगबेड!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्ति वै कृतमस्माभिरस्ति प्रतिकृतं त्वया।  
@@ -656,6 +767,11 @@ _ब्रह्मदत्त बोले—_ पूजनी! हमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पूजनियु हेळिदळु: “अपराधगैदवन आश्रयवन्ने अवलंबिसिरुवुदन्नु विद्वांसरु प्रशंसिसुवुदिल्ल. अल्लिंद होगुवुदरल्लिये श्रेयस्सिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -687,6 +803,13 @@ _पूजनी बोली—_ राजन्! एक बार किसी
 Under such circumstances it is always better for the injurer to leave his old place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपते! अपराधगैदवनु समाधानद नुडिगळन्नाडिदरू अवन मेलॆ विश्वासवन्निडबारदु. अदरिंद वैरवंतू कडिमॆयागुवुदिल्ल. मत्तु आ मूढनु बेगने बाधॆगॊळगागुत्तानॆ. [^bmr_12_137_137_4]
+
+[^bmr_12_137_137_4]: क्षिप्रं स वध्यते ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सान्त्वे प्रयुक्ते सततं कृतवैरे न विश्वसेत्।  
@@ -706,6 +829,11 @@ Under such circumstances it is always better for the injurer to leave his old pl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अन्योन्यरु साधिसुव वैरवु पुत्रपौत्ररन्नु बाधिसुत्तदॆ. पुत्रपौत्ररु नष्टवादरॆ परलोकवु तप्पिहोगुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -732,6 +860,11 @@ Under such circumstances it is always better for the injurer to leave his old pl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैरिगळॆल्लर मेलू विश्वासवन्निडदे इरुवुदु सुखवन्नु तरुत्तदॆ. विश्वासघातकनमेलंतू विश्वासवन्ने इडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषां कृतवैराणामविश्वासः सुखोदयः ।  
@@ -752,6 +885,11 @@ Under such circumstances it is always better for the injurer to leave his old pl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विश्वासपात्रनल्लदवन मेलॆ विश्वासवन्निडबारदु. विश्वासक्कॆ पात्रनादवनल्लियू अत्यंत विश्वासवन्निडबारदु. एकॆंदरॆ विश्वासदिंद उत्पन्नवागुव भयवु विश्वासवन्निट्टवन मूलवन्ने कडिदुहाकुत्तदॆ. तन्न मेलॆ इतररु विश्वासनवन्निट्टरू इतरर मेलॆ विश्वासवन्निडबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -779,6 +917,13 @@ Under such circumstances it is always better for the injurer to leave his old pl
 <details><summary>Ganguli</summary>
 
 One should never place one's trust upon the soothing assurances received from an injured party. The fool that trusts such assurances soon meets with destruction. Animosity is not quickly cooled. The very sons and grandsons of persons that have injured each other meet with destruction (in consequence of the quarrel descending like an inheritance). In consequence again of such destruction of their offspring, they lose the next world also. Amongst men that have injured one another, mistrust would be productive of happiness. One that has betrayed confidence should never be trusted in the least. One who is not deserving of trust should not be trusted; nor should too much trust be placed upon a person deserving of trust. The danger that arises from blind confidence brings about a destruction that is complete. One should seek to inspire others with confidence in one's self. One, however, should never repose confidence on others. The father and the mother only are the foremost of friends. The wife is merely a vessel for drawing the seeds. The son is only one's seed. The brother is a foe. The friend or companion requires to have his palms oiled if he is to remain so. One's own self it is that enjoys or suffers one's happiness or misery. Amongst persons that have injured one another, it is not advisable there should be (real) peace. The reasons no longer exists for which I lived here. The mind of a person who has once injured another becomes naturally filled with mistrust, if he sees the injured person worshipping him with gifts and honours. Such conduct, especially when displayed by those that are strong, always fills the weak with alarm. A person possessed of intelligence should leave that place where he first meets with honour in order to meet only with dishonour and injury next. In spite of any subsequent honour that he might obtain from his enemy, he should behave in this way. I have dwelt in thy abode for a longtime, all along honoured by thee. A cause of enmity, however, has at last arisen. I should, therefore, leave this place without any hesitation.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆतायिगळु बांधवरल्लिये श्रेष्ठरु. भार्यॆयु वृद्धाप्य स्वरूपळु. पुत्रनु बीजमात्रनु. भ्रातनु शत्रुवु. मत्तु मित्रनु अवन कै ऒद्दॆयागिरुववरॆगॆ मात्र मित्रनु. केवल आत्मवे सुख मत्तु दुःखवन्नु भोगिसुवुदु ऎंदु हेळिद्दारॆ[^bmr_12_137_137_5].
+
+[^bmr_12_137_137_5]: स्वाभाविक स्नेहविरुवुदरिंद तंदॆ तायिगळु बांधवगणगळल्लिये श्रेष्ठरु. पत्नियु वीयनाशकळादुदरिंद वृद्धावस्थॆय मूर्तिमान रूपळु. पुत्रनु तन्नदे अंशदिंद हुट्टिदवनु. सहोदरनु पित्रार्जित आस्तियल्लि पालुदारनादुदरिंद शत्रुविगॆ समाननु. मित्रनु अवन कै ऒद्दॆयागिरुववरॆगॆ अर्थात् अवन स्वार्थवु सिद्धियागुववरॆगॆ मित्रनागिगिरुत्तानॆ. केवल आत्मवे सुख मत्तु दुःखगळन्नु भोगिसुवंथहुदु ऎंदु हेळुत्तारॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -813,6 +958,11 @@ One should never place one's trust upon the soothing assurances received from an
 "Brahmadatta said, 'One who does an injury in return for an injury received is never regarded as offending.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अन्योन्यरल्लि वैरवुंटादाग संधिमाडिकॊळ्ळुवुदु सरियल्ल. याव उद्देशदिंद नानु इल्लि वासमाडिकॊंडिद्दॆनो अदु पूर्णवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यकृतवैराणां न संधिरुपपद्यते ।  
@@ -838,6 +988,13 @@ One should never place one's trust upon the soothing assurances received from an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु अपकार माडिद जंतुवन्नु दान-मानगळिंद पूजिसिदरू अदर चेतनवु विश्वस्तवागिरुवुदिल्ल. हिंदिन बलवु अदन्नु बॆदरिसुत्तिरुत्तदॆ. [^bmr_12_137_137_6]
+
+[^bmr_12_137_137_6]: मनो भवत्यविश्वस्तं कर्म त्रासयतेऽबलान्।   ऎंब पाठांतरविदॆ( गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूजितस्यार्थमानाभ्यां जन्तोः पूर्वापकारिणः ।  
@@ -862,6 +1019,13 @@ One should never place one's trust upon the soothing assurances received from an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलु ऎल्लि सन्मानवु दॊरकित्तो नंतर अल्लिये अपमानवादाग सम्मानितनागि नंतर अपमानितनाद आ सत्ववाननु अल्लि वासमाडिकॊंडिरबारदु. [^bmr_12_137_137_7]
+
+[^bmr_12_137_137_7]: जह्यात्तत्सत्ववान् स्थानं शत्रोः सम्मनितोऽपिसन्।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -892,6 +1056,13 @@ One should never place one's trust upon the soothing assurances received from an
 <details><summary>Ganguli</summary>
 
 Indeed, the avenger squares his account by such conduct.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु निन्न भवनदल्लि दीर्घकालदिंद हिंसॆगॊळगागिदे वासिसिकॊंडिद्दॆ. आदरॆ ईग ई वैरवु उत्पन्नवागिबिट्टितु. आदुदरिंद नानु सुखवागिये इल्लिंद हॊरटुहोगुत्तेनॆ.” [^bmr_12_137_137_8]
+
+[^bmr_12_137_137_8]: दीर्घकालं समर्चिता।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -934,6 +1105,11 @@ Therefore, O Pujani, continue to reside here without leaving this place.'
 "Pujani said, 'Hostility springs from five causes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मदत्तनु हेळिदनु: “पूजनि! ऒब्बन अपराधद प्रतीकारवागि इन्नॊब्बनू अपराधवन्नॆसगिदरॆ अदन्नु अपराधवॆंदु ऎणिसलागुवुदिल्ल. इदरिंद मॊदलु अपराधवन्नॆसगिदवनु ऋणमुक्तनागिहोगुत्तानॆ. आदुदरिंद नीनु इल्लिये इरु. होगबेड.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः कृते प्रतिकुर्याद् वै न स तत्रापराध्नुयात्।  
@@ -966,6 +1142,11 @@ _ब्रह्मदत्तने कहा—_ पूजनी! जो ए�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पूजनियु हेळिदळु: “यारिगॆ अपकारवन्नु माडलागिदॆयो मत्तु यारु अपकारवन्नु माडिद्दानो अवरिब्बर नडुवॆ सख्य मत्तु ऒडनाटवु पुनः आगुवुदिल्ल. अपराधमाडिदवन मत्तु अपराधवादवन इब्बर हृदयगळल्लियू ई विषयवु कुटुकुत्तिरुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कृतस्य तु कर्तुश्च सख्यं संधीयते पुनः।  
@@ -995,6 +1176,11 @@ _पूजनी बोली—_ राजन्! जिसका अपका�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मदत्तनु हेळिदनु: “प्रतीकारवन्नॆसगिद नंतर वैरवु शांतवागिबिडुत्तदॆ मत्तु अपकारवन्नु माडिदवनिगॆ आ पापद फलवन्नू भोगिसबेकागुवुदिल्ल. आदुदरिंद अपराध माडिद मत्तु सहिसिकॊंड इब्बर नडुवॆयू पुनः सख्य-ऒडनाटगळु नडॆयबहुदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1033,6 +1219,13 @@ _ब्रह्मदत्तने कहा—_ पूजनी! बदल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पूजनियु हेळिदळु: “वैरवु ऎंदू शांतवागुवुदिल्ल. शत्रुवु ननगॆ सांत्वनवन्नित्तिद्दानॆ ऎंदु तिळिदु अवन मेलॆ ऎंदू विश्वासवन्निडबारदु. ई बालतनदिंद श्रेयस्सागिद्दुदु काणुवुदिल्ल. [^bmr_12_137_137_9]
+
+[^bmr_12_137_137_9]: विश्वासाद् वध्यते लोके तस्माच्छ्रेयोऽप्यदर्शनम्।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्ति वैरमतिक्रान्तं सान्त्वितोऽस्मीति नाश्वसेत्।  
@@ -1059,6 +1252,11 @@ _पूजनी बोली—_ राजन्! इस प्रकार क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हरित खड्गदिंदलू वशमाडिकॊळ्ळलारदवरन्नू कूड, आनॆयन्नु आनॆयन्नु बळसिये वशपडिसिकॊळ्ळुवंतॆ सिहिमातुगळिंद बंधिसुत्तारॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1095,6 +1293,13 @@ _पूजनी बोली—_ राजन्! इस प्रकार क
 Persons possessed of learning know it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मदत्तनु हेळिदनु: “श्वपच[^bmr_12_137_137_10]नॊंदिगॆ नायियु हेगो हागॆ ऒट्टिगे वासिसुवुदरिंद जीवद अंतकनॊंदिगू स्नेहवागिबिडुत्तदॆ मत्तु परस्पररल्लि विश्वासवू मूडुत्तदॆ.
+
+[^bmr_12_137_137_10]: नायिय मांसवन्नु तिन्नुववनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संवासाज्जायते स्नेहो जीवितान्तकरेष्वपि ।  
@@ -1126,6 +1331,11 @@ _ब्रह्मदत्तने कहा—_ पूजनी! प्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒट्टिगे वासिसुवुदरिंद अन्योन्यरिगॆ माडिदुदर वैरवू कूड मृदुवागि बिडुत्तदॆ. कमलद दळद मेलॆ बिद्द नीरिनंतॆ आ वैरवु अल्लि निंतुकॊळ्ळुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1161,6 +1371,11 @@ _ब्रह्मदत्तने कहा—_ पूजनी! प्र�
 <details><summary>Ganguli</summary>
 
 Those five causes are woman, land, harsh words, natural incompatibility, and injury.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पूजनियु हेळिदळु: “वैरवु ऐदु कारणगळिंद उत्पन्नवागुत्तदॆ ऎंदु पंडितरु तिळिदिद्दारॆ: स्त्रीगागि, मनॆ/स्वत्तिगागि, कठोर मातिनिंदागि, जातिगत द्वेषदिंदागि मत्तु हिंदॆ माडिद्द अपराधदिंदागि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1200,6 +1415,11 @@ _पूजनी बोली—_ राजन्! वैर पाँच का
 When the person with whom hostility occurs happens to be a man of liberality, he should never be slain, particularly by a Kshatriya, openly or by covert means. In such a case, the man's fault should be properly weighed. When hostility has arisen with even a friend, no further confidence should be reposed upon him. Feelings of animosity lie hid like fire in wood.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रत्यक्षवागि अथवा परोक्षवागि दानमाडिदवनन्नु, अदरल्लू विशेषवागि क्षत्रियनन्नु कॊल्लबारदु. अपराधद महत्व अथवा लघुत्ववन्नु बुद्धियिंद परिशीलिसिद नंतरवे कार्यकैगॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र दाता न हन्तव्यः क्षत्रियेण विशेषतः।  
@@ -1236,6 +1456,11 @@ When the person with whom hostility occurs happens to be a man of liberality, he
 Like the Aurvya fire within the waters of the ocean, the fire of animosity can never be extinguished by gifts of wealth, by display of prowess, by conciliation, or by scriptural learning. The fire of animosity, once ignited, the result of an injury once inflicted, is never extinguished, O king, without consuming out the right one of the parties. One, having injured a person, should never trust him again as one's friend, even though one might have (after the infliction of the injury) worshipped him with wealth and honours. The fact of the injury inflicted fills the injurer with fear. I never injured thee. Thou also didst never do me an injury.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारु वैरवन्नु कट्टिकॊंडिद्दारो अवरु सुहृदरागिद्दरू अवरल्लि विश्वासवन्निडबारदु. कट्टिगॆयल्लि बॆंकियु अडगिकॊंडिरुवंतॆ अवरल्लि वैरवु अडगिकॊंडिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतवैरे न विश्वासः कार्यस्त्विह सुहृद्यपि।  
@@ -1268,6 +1493,13 @@ For this reason I dwelt in thy abode. All that is changed, and at present I cann
 [^g12_12_139_10_n1]: The hostility between Krishna and Sisupala was due to the first of these causes; that between the Kurus and the Pandavas to the second; that between Drona and Drupada to the third; that between the cat and the mouse to the fourth; and that between the bird and the king (in the present story) to the fifth.
 
 [^g12_12_139_10_n2]: The sense seems to be that the act which has led to the hostility should be calmly considered by the enemy before he gives way to anger.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! सागरदल्लिरुव और्वाग्नि[^bmr_12_137_137_11]यंतॆ वैराग्नियु वित्तदिंद, कठोरतॆयिंद, सांत्वनदिंद मत्तु बुद्धिहेळुवुदरिंद शांतवागुवुदिल्ल.
+
+[^bmr_12_137_137_11]: और्वाग्निय कुरितु हरिवंशद अध्याय 45रल्लि बरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1306,6 +1538,11 @@ For this reason I dwelt in thy abode. All that is changed, and at present I cann
 "Brahmadatta said, 'It is Time that does every act, Acts are of diverse kinds, and all of them proceed from Time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपते! ऒंदु पक्षवन्नु सुट्टु भस्ममाडदे वैराग्नियु तण्णगागुवुदिल्ल मत्तु अपराधजनित कर्मवू ऒंदु पक्षवन्नु संहारमाडदे शांतवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि वैराग्निरुद्भूतः कर्म चाप्यपराधजम्।  
@@ -1330,6 +1567,11 @@ For this reason I dwelt in thy abode. All that is changed, and at present I cann
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलु अपकारवन्निसगिदवनन्नु अपकृत व्यक्तियु धनमानगळिंद सत्करिसिदरू अवन शत्रुविन मेलॆ विश्वासवन्निडबारदु. एकॆंदरॆ तानु माडिद पापकर्मवु दुर्बलरन्नु हॆदरिसुत्तले इरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1360,6 +1602,11 @@ For this reason I dwelt in thy abode. All that is changed, and at present I cann
 <details><summary>Ganguli</summary>
 
 Who, therefore, injures whom?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदूवरॆगॆ ऎंदू नानु निन्न कुरितु अपराधवन्नॆसगिल्ल मत्तु नीनू कूड ननगॆ याव हानियन्नू उंटुमाडिल्ल. आदुदरिंद नानु निन्न भवनदल्लि वासिसुत्तिद्दॆ. आदरॆ ईग नानु निन्न मेलॆ विश्वासवन्निडलारॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1398,6 +1645,11 @@ Who, therefore, injures whom?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मदत्तनु हेळिदनु: “कालवे ऎल्लवन्नू माडुत्तदॆ मत्तु कालदिंदले विविध क्रियॆगळु नडॆयुत्तवॆ. कालवे ऎल्लवन्नू नडॆसुत्तिरुवाग यारु यारिगॆ अपराधवन्नॆसगुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालेन क्रियते कार्यं तथैव विविधाः क्रियाः।  
@@ -1426,6 +1678,11 @@ _ब्रह्मदत्तने कहा—_ पूजनी! काल �
 <details><summary>Ganguli</summary>
 
 Birth and Death happen in the same way. Creatures act (i.e., take birth and live) in consequence of Time, and it is in consequence also of Time that they cease to live. Some are seen to die at once. Some die one at a time. Some are seen to live for long periods. Like fire consuming the fuel, Time consumes all creatures. O blessed lady, I am, therefore, not the cause of your sorrow, nor art thou the cause of mine. It is Time that always ordains the weal and woe of embodied creatures. Do thou then continue to dwell here according to thy pleasure, with affection for me and without fear of any injury from me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मरण मत्तु जन्म इवॆरडू ऒंदे समनागि नडॆयुत्तिरुत्तवॆ मत्तु कालवे इवुगळन्नुंटुमाडुत्तिरुत्तदॆ. आदुदरिंद प्राणियु जीवितवागिरलारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1458,6 +1715,13 @@ Birth and Death happen in the same way. Creatures act (i.e., take birth and live
 What thou hast done has been forgiven by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु ऒट्टागि सायुत्तारॆ मत्तॆ इन्नु कॆलवरु ऒब्बॊब्बरागि सायुत्तारॆ. कॆलवरु बहळ कालदवरॆगॆ सायुवुदे इल्ल. बॆंकियु कट्टिगॆगॆ हत्तिकॊंडु अदन्नु सुट्टुबिडुवंतॆ कालवे समस्त प्राणिगळन्नू सुट्टुबिडुत्तदॆ. [^bmr_12_137_137_12]
+
+[^bmr_12_137_137_12]: वध्यंते ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वध्यन्ते युगपत् केचिदेकैकस्य न चापरे।  
@@ -1482,6 +1746,11 @@ What thou hast done has been forgiven by me.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शुभे! अन्योन्यरिगॆ माडिद अपराधगळल्लि नीनू यथार्थ कारणळल्ल मत्तु नानू वास्तविक कारणनल्ल. कालवे सदा समस्त देहधारिगळिगॆ सुख-दुःखगळन्नु नीडुत्तिरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1510,6 +1779,13 @@ Do thou also forgive me, O Pujani!' [^g12_12_139_11_n1]
 [^g12_12_139_11_n1]: If it is Time that does all acts, there can be no individual responsibility.
 
 "Pujani said, 'If Time, according to thee, be the cause of all acts, then of course nobody can cherish feelings of animosity towards anybody on earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पूजनि! नीनगॆ बेकादष्टु समय इल्लि स्नेहदिंद वासमाडिकॊंडिरु. नानु निन्नन्नु हिंसिसुवुदिल्ल. नीनु माडिदुदन्नु नानु क्षमिसिद्देनॆ. नीनू कूड नन्निंदादुदन्नु क्षमिसि बिडु.” [^bmr_12_137_137_13]
+
+[^bmr_12_137_137_13]: यथाकाममहिंसिता।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1547,6 +1823,11 @@ Do thou also forgive me, O Pujani!' [^g12_12_139_11_n1]
 I ask, however, why friends and kinsmen, seek to avenge themselves the slain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पूजनियु हेळिदळु: “ऒंदुवेळॆ कालवे ऎल्लक्कू कारणवागिद्दरॆ यारिगॆ यारॊडनॆयू वैरवे आगुत्तिरलिल्ल. आदरू बांधवरु हतरादाग अवर बांधवरु एकॆ प्रतीकारवन्नॆसगुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि कालः प्रमाणं ते न वैरं कस्यचिद् भवेत्।  
@@ -1572,6 +1853,11 @@ _पूजनी बोली—_ राजन्! यदि आप कालक
 Why also did the gods and the Asuras in days of your smite each other in battle?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालवे मृत्यु-जन्म, सुख-दुःख, उन्नति-अवनतिगळन्नु नीडुत्तदॆयादरॆ पूर्वकालदल्लि देवतॆगळु मत्तु असुररु एकॆ अन्योन्यरन्नु संहरिसिदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्माद् देवासुराः पूर्वमन्योन्यमभिजघ्निरे ।  
@@ -1591,6 +1877,11 @@ Why also did the gods and the Asuras in days of your smite each other in battle?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कालवे ऎल्लवन्नू माडुत्तदॆ ऎंदादरॆ वैद्यरु रोगिगळिगॆ चिकित्सॆगळन्नु माडलु एकॆ इच्छिसुत्तिद्दरु? मत्तु चिकित्सॆयिंद प्रयोजनवादरू एकागुत्तित्तु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1615,6 +1906,11 @@ Why also did the gods and the Asuras in days of your smite each other in battle?
 <details><summary>Ganguli</summary>
 
 If it is Time that causes weal and woe and birth and death, why do physicians, then seek, to administer medicines to the sick?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कालवे ऎल्लक्कू प्रमाणवॆंदादरॆ शोकमूर्छितरादवरु एकॆ प्रलापमाडुत्तारॆ? मत्तु कर्ममाडुववरिगॆ धर्मपालनॆय नियमवु एकिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1642,6 +1938,15 @@ If it is Time that causes weal and woe and birth and death, why do physicians, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महीपते! निन्न मगनु नन्न मगनन्नु कॊंदनु मत्तु नानु अवनन्नु हिंसिसिदॆ. अनंतर नीनु नन्नन्नु बंधिसुत्तीयॆ. [^bmr_12_137_137_14] [^bmr_12_137_137_15]
+
+[^bmr_12_137_137_14]: स हतो मया।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+
+[^bmr_12_137_137_15]: अनंतरं त्वयाहं च हंतव्या हि नराधिप।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव पुत्रो ममापत्यं हतवान् स हतो मया।  
@@ -1667,6 +1972,11 @@ If it is Time that causes weal and woe and birth and death, why do physicians, t
 If it is Time that is moulding everything, what need is there of medicines?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रशोकदिंद संतप्तळागि नानु निन्न पुत्रन मेलॆ हेगॆ पापकृत्यवन्नॆसगिदॆनो हागॆ नीनू कूड नन्नन्नु प्रहरिसबहुदु. इल्लि तत्त्वार्थवेनु ऎन्नुवुदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं हि पुत्रशोकेन कृतपापा तवात्मजे।  
@@ -1686,6 +1996,11 @@ If it is Time that is moulding everything, what need is there of medicines?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु तिन्नुवुदक्कागि अथवा आडुवुदक्कागि पक्षियन्नु बयसुत्तानॆ. वधिसलु अथवा बंधनदल्लिडुव हॊरतागि बेरॆ याव मूरनॆय प्रकारद संपर्कवू पक्षि मत्तु मनुष्यरल्लि काणुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1710,6 +2025,11 @@ If it is Time that is moulding everything, what need is there of medicines?
 <details><summary>Ganguli</summary>
 
 Why do people, deprived of their senses by grief, indulge in such delirious rhapsodies? If Time, according to thee, be the cause of acts, how can religious merit be acquired by persons performing religious acts? Thy son killed my child. I have injured him for that. I have by that act, O king, become liable to be slain by thee. Moved by grief for my son, I have done this injury to thy son. Listen now to the reason why I have become liable to be killed by thee. Men wish for birds either to kill them for food or to keep them in cages for sport. There is no third reason besides such slaughter or immurement for which men would seek individuals of our species. Birds, again, from fear of being either killed or immured by men seek safety in Right. Persons conversant with the Vedas have said that death and immurement are both painful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई वधॆ मत्तु बंधनद भयदिंद मुमुक्षुगळु मोक्षतंत्रद आश्रयवन्नु पडॆयुत्तारॆ. एकॆंदरॆ मरण-जननगळु दुःखवन्नुंटुमाडुत्तवॆ ऎंदु धर्मविद जनरु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1743,6 +2063,11 @@ Why do people, deprived of their senses by grief, indulge in such delirious rhap
 Life is dear unto all. All creatures are made miserable by grief and pain. All creatures wish for happiness. Misery arises from various sources.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वरिगू प्राणवु प्रियवागिरुत्तदॆ मत्तु सर्वरिगू तम्म सुतरु प्रियरागिरुत्तारॆ. सर्वरू दुःखवादाग उद्विग्नरागुत्तारॆ मत्तु सर्वरू सुखवागबेकॆंदु बयसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वस्य दयिताः प्राणाः सर्वस्य दयिताः सुताः।  
@@ -1768,6 +2093,11 @@ Life is dear unto all. All creatures are made miserable by grief and pain. All c
 Decrepitude, O Brahmadatta, is misery.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मदत्त! वृद्धाप्यवु दुःख, अर्थनाशवु दुःख, अप्रियरॊंदिगॆ इरुवुदु दुःख मत्तु प्रियजनर अगलुविकॆयु दुःख.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःखं जरा ब्रह्मदत्त दुःखमर्थविपर्ययः।  
@@ -1787,6 +2117,15 @@ Decrepitude, O Brahmadatta, is misery.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैर मत्तु बंधनदिंद दुःखवागुत्तदॆ. स्त्रीयकारणदिंद उंटागुव हिंसॆयु दुःख. सततवागिद्द सुखवु नष्टवादागलू दुःखवागुत्तदॆ. [^bmr_12_137_137_16] [^bmr_12_137_137_17]
+
+[^bmr_12_137_137_16]: वधबंधकृतं दुःखं स्त्रीकृतं सहजं तथा।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+
+[^bmr_12_137_137_17]: सुतेन ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1824,6 +2163,11 @@ Decrepitude, O Brahmadatta, is misery.
 The loss of wealth is misery.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवु मूढरु परदुःखवु दुःखवल्लवॆंदु हेळुत्तारॆ. आदरॆ दुःखवन्नु तिळियदवरु मात्र अंथह मातन्नु महाजनरमुंदॆ हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न दुःखं परदुःखे वै केचिदाहुरबुद्धयः।  
@@ -1843,6 +2187,11 @@ The loss of wealth is misery.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुःखार्तनागि शोकिसुववनु मत्तु तन्न मत्तु इतररॆल्लर दुःखद रसवन्नु अर्थमाडिकॊंडिरुववनु हेगॆ ताने ई रीति हेळबल्लनु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1869,6 +2218,11 @@ The loss of wealth is misery.
 The adjacence of anything disagreeable or evil is misery. Separation or dissociation from friends and agreeable objects is misery. Misery arises from death and immurement. Misery arises from causes connected with women and from other natural causes. The misery that arises from the death of children alters and afflicts all creatures very greatly. Some foolish persons say that there is no misery in others' misery. Only he who has not felt any misery himself can say so in the midst of men. He, however, that has felt sorrow and misery, would never venture to say so. One that has felt the pangs of every kind of misery feels the misery of others as one's own.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अरिंदम! नीनु ननगॆ माडिद अपराध मत्तु नानु प्रतीकारवन्नॆसगिदुदु इवुगळन्नु नूरु वर्षगळादरू मरॆयलु साध्यवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् कृतं ते मया राजंस्त्वया च मम यत् कृतम्।  
@@ -1892,6 +2246,11 @@ The adjacence of anything disagreeable or evil is misery. Separation or dissocia
 <details><summary>Ganguli</summary>
 
 What I have done to thee, O king, and what thou has done to me, cannot be washed away by even a hundred years After what we have done to each other, there cannot be a reconciliation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ परस्पररिगॆ अपकारवन्नॆसगिद कारणदिंद ईग मत्तॊम्मॆ नम्मिब्बर नडुवॆ ऒडनाटवु साध्यविल्ल. निन्न पुत्रनिगादुदन्नु पुनः पुनः नॆनपिसिकॊंडु निन्न वैरवु हॊसतागिये इरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1924,6 +2283,11 @@ What I have done to thee, O king, and what thou has done to me, cannot be washed
 As often as thou wilt happen to think of thy son, thy animosity towards me will become fresh. If a person after avenging oneself of an injury, desires to make peace with the injured, the parties cannot be properly reunited even like the fragments of an earthen vessel.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मण्णिन गडिगॆयु ऒडॆदुहोदनंतर अदन्नु पुनः हेगॆ जोडिसलु आगुवुदिल्लवो हागॆ मरणांतिक वैरविद्दवरल्लि पुनः प्रीतियन्नु बयसिदरू अदु असंभववागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैरमन्तिकमासाद्य यः प्रीतिं कर्तुमिच्छति।  
@@ -1953,6 +2317,13 @@ As often as thou wilt happen to think of thy son, thy animosity towards me will 
 <details><summary>Ganguli</summary>
 
 Men conversant with scriptures have laid it down that trust never produces happiness Usanas himself sang two verses unto Prahlada in days of old. He who trusts the words, true or false, of a foe, meets with destruction like a seeker of honey, in a pit covered with dry grass. Animosities are seen to survive the very death of enemies, for persons would speak of the previous quarrels of their deceased sires before their surviving children. Kings extinguish animosities by having recourse to conciliation but, when the opportunity comes, break their foes into pieces like earthen jars full of water dashed upon stone.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अविश्वासदिंद सुखवुंटागुत्तदॆ ऎन्नुवुदु शास्त्रज्ञर निश्चयवागिदॆ. हिंदॆ उशन शुक्राचार्यनु प्रह्रादनिगॆ ई ऎरडु गाथॆगळन्नु हेळिद्दनु: [^bmr_12_137_137_18]
+
+[^bmr_12_137_137_18]: निश्चयः सर्वशास्त्रेषु विश्वासश्चासुखोदयः।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1996,6 +2367,11 @@ If the king does injury to any one, he should never trust him again. By trusting
 Houses, precious metals, land, wife, and friends,--these are said by the learned to be secondary sources of good. A man may obtain them everywhere. A person possessed of wisdom may be delighted everywhere. Such a man shines everywhere. He never inspires anybody with fear. If sought to be frightened, he never yields to fear himself. The wealth, however little, that is possessed at any time by an intelligent man is certain to increase.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒणगिद हुल्लन्नु मुच्चिद्द बाविय मेलॆ इट्टिद्द मधुवन्नु तरलु होगुववनु सत्तुहोगुवंतॆ वैरिय सुळ्ळु अथवा सत्य मातिन मेलॆ विश्वासवन्निडुववनू कूड हतनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये वैरिणः श्रद्दधते सत्ये सत्येतरेऽपि वा।  
@@ -2026,6 +2402,11 @@ Houses, precious metals, land, wife, and friends,--these are said by the learned
 Such a man does every act with cleverness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु कुलदल्लि यावुदादरू वैरवुंटादरॆ अदु हत्तु तलॆमारुगळ वरॆगू इरुत्तदॆ. अदन्नु हेळिकॊळ्ळुववरु इरुत्तारॆ. कुलदल्लि ऒब्ब पुरुषनू इल्लदंतागुववरॆगॆ अदु इरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि वैराणि शाम्यन्ति कुले दुःखगतानि च।  
@@ -2046,6 +2427,13 @@ Such a man does every act with cleverness.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिपरु वैरगळन्नु मुच्चिट्टुकॊंडु सांत्वनद मातुगळन्नाडुत्तिरुत्तारॆ. अनंतर अवकाशवन्नु नोडिकॊंडु नीरुतुंबिद मण्णिन कॊडवन्नु बंडॆगल्लिगॆ बडिदु चूरु चूरु माडुवंतॆ पुडिमाडिबिडुत्तारॆ. [^bmr_12_137_137_19]
+
+[^bmr_12_137_137_19]: उपगृह्य तु वैराणि सांत्वयंति नराधिप।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपगृह्य तु वैराणि सान्त्वयन्ति नराधिप।  
@@ -2065,6 +2453,11 @@ Such a man does every act with cleverness.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अपराधवन्नॆसगि अवन मेलॆये पुनः विश्वासवन्निडबारदु. इतररिगॆ अपराधवन्नॆसगि पुनः अवर मेलॆ विश्वासवन्निडुववरु दुःखवन्नु अनुभविसबेकागुत्तदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2097,6 +2490,11 @@ Such a man does every act with cleverness.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मदत्तनु हेळिदनु: “अविश्वासदिंद मनुष्यनु तन्न उद्देशगळन्नु ऎंदू पूरैसिकॊळ्ळलारनु. भयवॊंदरिंदले इद्दरॆ अवनु मृतकल्पनागिबिडुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाविश्वासाद् विन्दतेऽर्थानीहते चापि किंचन।  
@@ -2126,6 +2524,11 @@ _ब्रह्मदत्तने कहा—_ पूजनी! अवि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पूजनियु हेळिदळु: “ऎरडू कालुगळल्लि गायवागिरुववनु काल्नडुगॆयल्लि होदरॆ अवनु ऎष्टे सावकाशवागि नडॆदरू अवन कालिन गायगळु हॆच्चागुत्तवॆये हॊरतु कडिमॆयागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2159,6 +2562,11 @@ _पूजनीने कहा—_ राजन्! जिसके दोन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कण्णिन रोगविरुववनु गाळिगॆ ऎदुरागि नोडुत्तिद्दरॆ गाळिय हॊडॆतदिंद अवन कण्णुगळिगॆ निश्चयवागियू हॆच्चिन पीडॆयागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेत्राभ्यां सरुजाभ्यां यः प्रतिवातमुदीक्षते।  
@@ -2184,6 +2592,11 @@ _पूजनीने कहा—_ राजन्! जिसके दोन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न बलवन्नु अर्थमाडिकॊळ्ळदे मोहवशनागि दुष्ट मार्गदल्लि होगुववन जीवनवु अल्लिये समाप्तवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2211,6 +2624,11 @@ _पूजनीने कहा—_ राजन्! जिसके दोन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मळॆबीळुव समयवन्नु तिळिदुकॊळ्ळदे हॊलदल्लि कृषिमाडुव मनुष्यन पुरुषार्थवु व्यर्थवागिहोगुत्तदॆ. हागॆ बित्तुवुदरिंद बॆळॆयु पुनः बॆळॆयुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु वर्षमविज्ञाय क्षेत्रं कर्षति कर्षकः।  
@@ -2230,6 +2648,13 @@ _पूजनीने कहा—_ राजन्! जिसके दोन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारु नित्यवू तन्न रुचिगॆ तक्कंतॆ खार, कहि अथवा स्वादिष्टवाद आहारवन्नु सेविसुत्तानो अदे अवनिगॆ अमृतकल्पवागुत्तदॆ. [^bmr_12_137_137_20]
+
+[^bmr_12_137_137_20]: यस्तु तिक्तं कषायं वा स्वादु वा मधुरं हितम्।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2251,6 +2676,11 @@ _पूजनीने कहा—_ राजन्! जिसके दोन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ परिणामवन्नु तिळिदुकॊळ्ळदे लोभदिंद पथ्यवन्नु बिट्टु अपथ्य भोजनवन्नु माडुव नरन जीववु अल्लिये अंत्यवागिबिडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पथ्यं मुक्त्वा तु यो मोहाद् दुष्टमश्नाति भोजनम्।  
@@ -2271,6 +2701,13 @@ _पूजनीने कहा—_ राजन्! जिसके दोन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दैव मत्तु पुरुषार्थ इवॆरडू अन्योन्य आश्रयिसिकॊंडिरुत्तवॆ. आदरॆ उदार बुद्धियुळ्ळवरु कर्मद तंत्रवन्नु बळसुत्तारॆ मत्तु दुर्बलरु दैवद भरवसॆयल्लिये इरुत्तारॆ. [^bmr_12_137_137_21]
+
+[^bmr_12_137_137_21]: उदाराणां तु सत्कर्म ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवं पुरुषकारश्च स्थितावन्योन्यसंश्रयात् ।  
@@ -2290,6 +2727,11 @@ _पूजनीने कहा—_ राजन्! जिसके दोन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कठोरवागिरलि अथवा मृदुवागिरलि, तनगॆ हितवाद कर्मवन्नु माडुत्तिरबेकु. कर्मवन्नु बिट्टु कुळितुकॊळ्ळुववनु निर्धनिकनागि सदा अनर्थगळिगॆ गुरियागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2319,6 +2761,11 @@ _पूजनीने कहा—_ राजन्! जिसके दोन�
 <details><summary>Ganguli</summary>
 
 In consequence of self-restraint, he succeeds in winning great fame.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद काल, दैव मत्तु स्वभाव इवुगळ मेलिन भरवसॆयन्नु बिट्टु पराक्रमदिंदले कार्यमाडबेकु. मनुष्यनु सर्वस्ववन्नू पणवन्नागिट्टु तन्न हितक्कागि कार्यकैगॊळ्ळबेकागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2351,6 +2798,11 @@ In consequence of self-restraint, he succeeds in winning great fame.
 Home-keeping men of little understanding have to put up with termagant wives that eat up their flesh like the progeny of a crab eating up their dam. There are men who through loss of understanding become very cheerless at the prospect of leaving home.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विद्यॆ, शौर्य, दक्षतॆ, बल मत्तु ऐदनॆय धैर्य इवु मनुष्यन सहज मित्ररॆंदु हेळुत्तारॆ. विद्वांसरु इवुगळ मूलकवे ऎल्ल कॆलसगळन्नू माडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्या शौर्यं च दाक्ष्यं च बलं धैर्यं च पञ्चमम्।  
@@ -2375,6 +2827,13 @@ Home-keeping men of little understanding have to put up with termagant wives tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनॆ, चिन्न-बॆळ्ळिगळन्नु बिट्टु इतर लोहगळु, हॊल, हॆंडति, सुहृज्जनरु इवरॆल्लरू उपमित्ररॆंदु हेळुत्तारॆ. इवुगळन्नु मनुष्यनु संपादिसिकॊळ्ळबहुदु. [^bmr_12_137_137_22]
+
+[^bmr_12_137_137_22]: एतान्युपहितान्याहुः ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2404,6 +2863,11 @@ Home-keeping men of little understanding have to put up with termagant wives tha
 <details><summary>Ganguli</summary>
 
 They say unto themselves,--These are our friends!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्राज्ञनु सर्वत्र आनंदिसुत्तानॆ. मत्तु सर्वत्र विराजिसुत्तानॆ. अवनन्नु यावुदू बॆदरिसुवुदिल्ल मत्तु यार बॆदरिकॆगू अवनु हॆदरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2436,6 +2900,11 @@ They say unto themselves,--These are our friends!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धिवंतनल्लि स्वल्पवे धनविद्दरू अदु नित्यवू वर्धिसुत्तिरुत्तदॆ. दक्षतॆयिंद मत्तु संयमदिंद कर्मगळन्नु माडुव अवनु प्रतिष्ठितनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2473,6 +2942,11 @@ They say unto themselves,--These are our friends!
 This is our country!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गृहस्नेहदल्लिये इरुव मंदबुद्धि मनुष्यन मांसवन्नु, चेळिन मरिगळु तायिचेळन्ने तिंदुहाकुवंतॆ, कुटिल स्त्रीयु तिंदुबिडुत्ताळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहस्नेहावबद्धानां नराणामल्पमेधसाम् ।  
@@ -2497,6 +2971,11 @@ This is our country!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धियु विपरीतगॊंडाग नररु मनॆ, हॊल, मित्ररु, स्वदेश मॊदलादवुगळ कुरितु चिंताग्रस्तरागि सदा दुःखदल्लिये इरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2528,6 +3007,11 @@ This is our country!
 Alas, how shall we leave these?--One should certainly leave the country of one's birth, if it be afflicted by plague or famine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न जन्मस्थानवु रोग मत्तु दुर्भिक्षदिंद पीडितवादरॆ आत्मरक्षणॆगागि आ स्थळवन्नू बिट्टु बेरॆ कडॆ होगबेकु. अल्लि इरलेबेकादरू सम्मानितनागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पतेत्‌ सहजाद्‌ देशाद् व्याधिदुर्भिक्षपीडितात्।  
@@ -2547,6 +3031,11 @@ Alas, how shall we leave these?--One should certainly leave the country of one's
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! निन्न पुत्रनॊडनॆ नानु दुष्टळागि नडॆदुकॊंडिद्देनॆ. आदुदरिंद नानु इल्लि इरुव साहसवन्नु माडुवुदिल्ल. बेरॆ ऎल्लियादरू हॊरटुहोगुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2578,6 +3067,11 @@ Alas, how shall we leave these?--One should certainly leave the country of one's
 One should live in one's own country, respected by all, or repair to a foreign country for living there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुभार्यॆयन्नु, कुपुत्रनन्नु, कुराजनन्नु, कुसौहृदनन्नु, कुसंबंधवन्नु मत्तु कुदेशवन्नु दूरदिंदले वर्जिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुभार्यां च कुपुत्रं च कुराजानं कुसौहृदम्।  
@@ -2597,6 +3091,13 @@ One should live in one's own country, respected by all, or repair to a foreign c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुमित्रनल्लि विश्वासविरुवुदिल्ल. कुभार्यॆयल्लि ऎल्लिय सुख? कुराज्यदल्लि शांतियिरुवुदिल्ल मत्तु कुदेशदल्लि जीविसलु साध्यविल्ल. [^bmr_12_137_137_23]
+
+[^bmr_12_137_137_23]: ] कुपुत्रे ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2621,6 +3122,11 @@ One should live in one's own country, respected by all, or repair to a foreign c
 <details><summary>Ganguli</summary>
 
 I shall, for this reason, repair to some other region.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुमित्रनॊडनॆय संबंधवु स्थिरवागिरुवुदिल्ल. अवनॊडनॆ सदा सौहार्दतॆयिंदिरुवुदु असंभव. याव संबंधवु दूषितवागिरुवुदो अल्लि स्वार्थदल्लि व्यत्यासबंदाग अपमानवागतॊडगुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2648,6 +3154,11 @@ I shall, for this reason, repair to some other region.
 I do not venture to live any longer in this place, for I have done a great wrong to thy child, O king, one should from a distance abandon a bad wife, a bad son, a bad king, a bad friend, a bad alliance, and a bad country. One should not place any trust on a bad son. What joy can one have in a bad wife?
 
 There cannot be any happiness in a bad kingdom. In a bad country one cannot hope to obtain a livelihood. There can be no lasting companionship with a bad friend whose attachment is very uncertain. In a bad alliance, when there is no necessity for it, there is disgrace. She indeed, is a wife who speaks only what is agreeable. He is a son who makes the sire happy. He is a friend in whom one can trust. That indeed, is one's country where one earns one's living. He is a king of strict rule who does not oppress, who cherishes the poor and in whose territories there is no fear.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रियमातन्नाडुव पत्नियु श्रेष्ठळु. सुखवन्नीडुव पुत्रने श्रेष्ठनु. यारल्लि विश्वासवन्निडबहुदे अवने मित्रनु. मत्तु ऎल्लि जीवनवन्नु नडॆसबहुदो आ देशवु उत्तमवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2681,6 +3192,13 @@ There cannot be any happiness in a bad kingdom. In a bad country one cannot hope
 Wife, country, friends, son, kinsmen, and relatives, all these one can have if the king happens to be possessed of accomplishments and virtuous eyes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि बलात्कारविल्लवो, यावुदे प्रकारद भयविल्लवो मत्तु ऎल्लि दरिद्रनु वृद्धिहॊंदुत्तानो आ देशद तीव्रशासन राजनु श्रेष्ठनु. [^bmr_12_137_137_24]
+
+[^bmr_12_137_137_24]: भीरेव नास्ति संबंधो दरिद्रं यो बुभूषते।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र नास्ति बलात्कारः स राजा तीव्रशासनः।  
@@ -2705,6 +3223,11 @@ Wife, country, friends, son, kinsmen, and relatives, all these one can have if t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव देशद राजनु गुणवंतनू धर्मपरायणनू आगिरुत्तानो अल्लि स्त्री, पुत्र, मित्र, संबंधिगळु मत्तु देश ऎल्लवू उत्तम गुणगळिंद संपन्नवागिरुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2736,6 +3259,11 @@ Wife, country, friends, son, kinsmen, and relatives, all these one can have if t
 If the king happens to be sinful, his subjects, inconsequence of his oppressions, meet with destruction. The king is the root of one's triple aggregate (i.e., Virtue, Wealth, and Pleasure). He should protect his subjects with heedfulness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मवन्नु तिळियद राजन अत्याचारगळिंद प्रजॆगळु नाशवागुत्तारॆ. राजने धर्म-अर्थ-काम ई त्रिवर्गगळ मूल. आदुदरिंद राजनादवनु अप्रमत्तनागिद्दुकॊंडु प्रजापालनॆयन्नु माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मज्ञस्य विलयं प्रजा गच्छन्ति निग्रहात्।  
@@ -2760,6 +3288,11 @@ If the king happens to be sinful, his subjects, inconsequence of his oppressions
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रजॆगळ आदायद आरनॆय ऒंदु भागवन्नु करद रूपदल्लि पडॆदुकॊंडु अदन्नु ताने उपभोगिसुव मत्तु प्रजॆगळन्नु सरियागि पालिसद राजनु राजरल्लिये कळ्ळनॆंदॆनिसिकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2791,6 +3324,11 @@ If the king happens to be sinful, his subjects, inconsequence of his oppressions
 <details><summary>Ganguli</summary>
 
 Taking from his subjects a sixth share of their wealth, he should protect them all. That king who does not protect his subjects is truly a thief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रजॆगळिगॆ अभयदानवन्नु नीडि धनद लोभदिंदागि स्वयं ताने अदनु पालिसदे इरुव पापबुद्धि राजनु संपूर्ण जगत्तिन पापवन्नु पडॆदुकॊंडु नरकक्कॆ होगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2825,6 +3363,11 @@ Taking from his subjects a sixth share of their wealth, he should protect them a
 That king who, after giving assurances of protection, does not, from rapacity, fulfil them,--that ruler of sinful soul,--takes upon himself the sins of all hi subjects and ultimately sinks into hell.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अभयवन्नु नीडि धर्मपूर्वकवागि प्रजापालनॆ माडुत्ता तन्नन्नु तानु आ प्रतिज्ञॆयन्नु सत्यवन्नागिसुव राजनु सर्वरिगू सुखवन्नु नीडुववनु ऎंदु तिळियलागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दत्त्वाभयं स्वयं राजा प्रमाणं कुरुते यदि।  
@@ -2852,6 +3395,11 @@ That king, on the other hand, who, having given assurances of protection, fulfil
 The lord of all creatures, viz., Manu, has said that the king has seven attributes: he is mother, father, preceptor, protector, fire, Vaisravana and Yama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजापति मनुवु हेळिद राजन एळु गुणगळ प्रकार राजनु पिता, माता, गुरु, रक्षक, अग्नि, कुबेर, मत्तु यमरिगॆ समाननु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माता पिता गुरुर्गोप्ता वह्निर्वैश्रवणो यमः।  
@@ -2871,6 +3419,11 @@ The lord of all creatures, viz., Manu, has said that the king has seven attribut
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राष्ट्रद प्रजॆगळ अनुकंपकनाद राजनु पितनिगॆ समाननु. अवन कुरितागि मिथ्याभाववन्नु प्रदर्शिसिद मानवनु तिर्यग्योनियल्लि जन्मताळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2895,6 +3448,11 @@ The lord of all creatures, viz., Manu, has said that the king has seven attribut
 <details><summary>Ganguli</summary>
 
 The king by behaving with compassion towards his people is called their father. The subject that behaves falsely towards him takes birth in his next life as an animal or a bird. By doing good to them and by cherishing the poor, the king becomes a mother unto his people. By scorching the wicked he comes to be regarded as fire, and by restraining the sinful he comes to be called Yama.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु दीन-दुःखिगळन्नू नोडिकॊळ्ळुत्तानादुदरिंद मातॆगॆ समाननु. अनिष्ट जनरन्नु सुडुत्तिरुवुदरिंद अवनु अग्निय समाननु मत्तु दुष्टरन्नु नियंत्रिसुवुदरिंद अवनु यमन समाननु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2933,6 +3491,11 @@ The king by behaving with compassion towards his people is called their father. 
 By making gifts of wealth unto those that are dear to him, the king comes to be regarded as Kuvera, the grantor of wishes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इष्टजनररिगॆ बयसिदष्टु धनवन्नु हंचुवुदरिंद अवनु कुबेरनु. धर्मोपदेशवन्नु माडुवुदरिंद गुरु मत्तु परिपालनॆमाडुवुदरिंद रक्षकनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इष्टेषु विसृजन्नर्थान् कुबेर इव कामदः।  
@@ -2952,6 +3515,11 @@ By making gifts of wealth unto those that are dear to him, the king comes to be 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव राजनु तन्न गुणगळिंद नगर-ग्रामीण प्रजॆगळन्नु रंजिसुत्तानो अवन गुणधर्मगळ अनुपालनॆयिंद अवनु राज्यदिंद भ्रष्टनागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2984,6 +3552,11 @@ By making gifts of wealth unto those that are dear to him, the king comes to be 
 By giving instruction in morality and virtue, he becomes a preceptor, and by exercising the duty of protection he becomes the protector. That king who delights the people of his cities and provinces by means of his accomplishments, is never divested of his kingdom in consequence of such observance of duty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरद मत्तु ग्रामगळ नागरीकरन्नु स्वयं ताने गौरविसुवुदन्नु तिळिदुकॊंडिरुव भूपनु इहदल्लि मत्तु परलोकदल्लि सुखवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयं समुपजानन् हि पौरजानपदार्चनम्।  
@@ -3007,6 +3580,11 @@ By giving instruction in morality and virtue, he becomes a preceptor, and by exe
 <details><summary>Ganguli</summary>
 
 That king who knows how to honour his subjects never suffers misery either here or hereafter. That king whose subjects are always filled with anxiety or overburdened with taxes, and overwhelmed by evils of every kind, meets with defeat at the hands of his enemies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+करभारदिंद पीडितरागि यार प्रजॆगळु नित्यवू उद्विग्नरागिरुत्तारो मत्तु अनर्थगळिंद पीडितरागिरुत्तारो आ राजनु पराभववन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3040,6 +3618,11 @@ That king who knows how to honour his subjects never suffers misery either here 
 That king, on the other hand, whose subjects grow like a large lotus in a lake succeeds in obtaining every reward here and at last meets with honour in heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सरोवरदल्लिरुव कमलगळंतॆ यार प्रजॆगळु वृद्धिहॊंदुत्तारो आ राजनु सर्व यज्ञगळ फलद भागियागुत्तानॆ मत्तु स्वर्गलोकदल्लि मॆरॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजा यस्य विवर्धन्ते सरसीव महोत्पलम्।  
@@ -3065,6 +3648,11 @@ That king, on the other hand, whose subjects grow like a large lotus in a lake s
 Hostility with a person that is powerful is, O king, never applauded.
 
 That king who has incurred the hostility of one more powerful than himself, loses both kingdom and happiness.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! बलशालियॊडनॆ युद्धमाडुवुदु ऎंदू प्रशंसिसल्पडुवुदिल्ल. बलशालियॊडनॆ युद्धमाडुववनिगॆ ऎल्लिय राज्य मत्तु ऎल्लिय सुख?””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3095,6 +3683,11 @@ That king who has incurred the hostility of one more powerful than himself, lose
 <details><summary>Ganguli</summary>
 
 "Bhishma continued, 'The bird, having said these words, O monarch, unto king Brahmadatta, took the king's leave and proceeded to the region she chose.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “नराधिप ब्रह्मदत्तनिगॆ हीगॆ हेळि आ पक्षियु राजन अनुमतियन्नु पडॆदु बयसिद दिक्किनल्लि हॊरटुहोयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3129,6 +3722,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! रा�
 I have thus recited to thee, O foremost of kings, the discourse between Brahmadatta and Pujani. What else dost thou wish to hear?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! पक्षि पूजनियॊडनॆ ब्रह्मदत्तन ई संभाषणॆयन्नु नानु हेळिद्देनॆ. इन्नू एनन्नु केळलु बयसुत्तीयॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते ब्रह्मदत्तस्य पूजन्या सह भाषितम्।  
@@ -3138,6 +3736,11 @@ I have thus recited to thee, O foremost of kings, the discourse between Brahmada
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नृपश्रेष्ठ! राजा ब्रह्मदत्तका पूजनी चिड़ियाके साथ जो संवाद हुआ था, यह मैंने तुम्हें सुना दिया। अब और क्या सुनना चाहते हो?॥११३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि आपद्धर्म पर्वदल्लि  ब्रह्मदत्तपूजन्योः संवाद ऎन्नुव नूरामूवत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -24,6 +24,11 @@ title_full = "153 हिडिम्बाका कुन्ती आदिस
 
 हिडिम्बाका कुन्ती आदिसे अपना मनोभाव प्रकट करना तथा भीमसेनके द्वारा हिडिम्बासुरका वध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुंतियु केळलु हिडिंबियु तन्न परिचयवन्नु हेळिकॊंडु, तानु भीमनन्नु बयसिदुदन्नू, अण्ण हिडिंबनॊंदिगॆ भीमनु होराडुत्तिरुवुदन्नू हेळिदुदु (1-12). हिडिंबनॊंदिगॆ होराडुत्तिद्द भीमनिगॆ अर्जुननु बेग मुगिसॆंदु सूचिसुवुदु, भीमनु हिंडिंबनन्नु कॊंदुदु (13-28). काडन्नु बिट्टु होगुत्तिद्द पांडवरन्नु हिडिंबियु हिंबालिसि होदुदु (29-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "153 हिडिम्बाका कुन्ती आदिस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ऎच्चॆत्त पृथॆय सहित आ पुरुषव्याघ्ररु अमानुष रूपिणि हिडिंबॆयन्नु नोडि विस्मितरादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -71,6 +81,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 (Hidimva-vadha Parva continued)
 
 "Vaisampayana said, 'Roused from sleep, those tigers among men, with their mother, beholding the extraordinary beauty of Hidimva, were filled with wonder. And Kunti, gazing at her with wonder at her beauty, addressed her sweetly and gave her every assurance. She asked, 'O thou of the splendour of a daughter of the celestials, whose art thou and who art thou? O thou of the fairest complexion, on what business hast thou come hither and whence hast thou come?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ रूपसंपदॆयन्नु नोडि विस्मितळाद कुंतियु, निधानवागि सांत्वन पूर्वक ई मधुर वाख्यगळन्नु नुडिदळु:
+
+“वरवर्णिनि! सुरर मगुवंतिरुव नीनु यारु? याव कॆलसवन्निट्टु-कॊंडु नीनु इल्लिगॆ बंदिरुवॆ? ऎल्लिंद बंदिरुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -108,6 +125,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 If thou art the deity of these woods or an Apsara, tell me all regarding thyself and also why thou stayest here?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु ई वनद देवतॆयागिद्दरॆ अथवा अप्सरॆयागिद्दरॆ ऎल्लवन्नू ननगॆ हेळु. नीनु एकॆ इल्लि निंतिद्दीयॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि वास्य वनस्य त्वं देवता यदि वाप्सराः।  
@@ -138,6 +160,11 @@ If thou art the deity of these woods or an Apsara, tell me all regarding thyself
 Thereupon Hidimva replied, 'This extensive forest that thou seest, of the hue of blue cloud, is the abode of a Rakshasa of the name of Hidimva. O handsome lady, know me as the sister of that chief of the Rakshasa. Revered dame, I had been sent by that brother of mine to kill thee with all thy children. But on arriving here at the command of that cruel brother of mine, I beheld thy mighty son. Then, O blessed lady, I was brought under the control of thy son by the deity of love who pervadeth the nature of every being, and I then (mentally) chose that mighty son of thine as my husband.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिडिंबॆयु हेळिदळु: “नीलमेघनिभदंतॆ दट्ट ई महावनवन्नु नीनेनु नोडुत्तिद्दीयो अदु नन्न मत्तु राक्षस हिडिंबन वासस्थळ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदेतत् पश्यसि वनं नीलमेघनिभं महत्।  
@@ -157,6 +184,11 @@ _हिडिम्बा बोली—_ देवि! यह जो नील
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भामिनि! नानु आ राक्षसेंद्रन तंगियॆंदु तिळि. निन्नन्नु मत्तु निन्न पुत्ररन्नु भक्षिस बयसिद नन्न अण्णनु नन्नन्नु इल्लिगॆ कळुहिसिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +226,11 @@ _हिडिम्बा बोली—_ देवि! यह जो नील
 I tried my best to convey you hence, but I could not (because of thy son's opposition).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ क्रूर राक्षसन अप्पणॆयंतॆ नानु इल्लिगॆ बंदॆ. इल्लि निन्न हेमवर्णद महौजस पुत्रनन्नु कंडॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रूरबुद्धेरहं तस्य वचनादागता त्विह।  
@@ -213,6 +250,11 @@ I tried my best to convey you hence, but I could not (because of thy son's oppos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शुभे! सर्वभूतगळल्लि विचरिसिरुव मन्मथनिंद तळ्ळल्पट्टु नानु निन्न पुत्रन वशदल्लि बंदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -244,6 +286,11 @@ I tried my best to convey you hence, but I could not (because of thy son's oppos
 Then the cannibal, seeing my delay, came hither to kill all these thy children.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न महाबलशालि पुत्रनन्नु नन्न पतियन्नागि वरिसिद्देनॆ. अवनन्नु ऎत्तिकॊंडु होगलु प्रयत्निसिदॆ. आदरॆ साध्यवागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वृतो मया भर्ता तव पुत्रो महाबलः।  
@@ -263,6 +310,11 @@ Then the cannibal, seeing my delay, came hither to kill all these thy children.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु हिंदिरुगुवुदक्कॆ तडवादद्दन्नु तिळिद आ नरभक्षकनु निन्न पुत्ररन्नु कॊल्ललु स्वयं ताने इल्लिगॆ बंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -287,6 +339,11 @@ Then the cannibal, seeing my delay, came hither to kill all these thy children.
 <details><summary>Ganguli</summary>
 
 But he hath been dragged hence with force by that mighty and intelligent son of thine--my husband.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न कांत निन्न धीमंत पुत्र महात्मनु अवनन्नु नॆलद मेलॆ चच्चिहाकि इल्लिंद बलवंतवागि ऎळॆदुकॊंडु होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -319,6 +376,11 @@ But he hath been dragged hence with force by that mighty and intelligent son of 
 Behold now that couple--man and Rakshasa--both endued with great strength and prowess, engaged in combat, grinding each other and filling the whole region with their shouts.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि नोडु! महावेगदल्लि गर्जिसुत्ता परस्पर होराडुत्तिरुव आ विक्रांत नर राक्षसरन्नु नोडु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विकर्षन्तौ महावेगौ गर्जमानौ परस्परम्।  
@@ -347,6 +409,11 @@ Behold now that couple--man and Rakshasa--both endued with great strength and pr
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Hearing those words of hers, Yudhishthira suddenly rose up and Arjuna also and Nakula and Sahadeva of great energy and they beheld Bhima and the Rakshasa already engaged in fight, eager to overcome each other and dragging each other with great force, like two lions endued with great might.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवळ मातुगळन्नु केळुत्तिद्दंतॆये वीर युधिष्ठिर, अर्जुन मत्तु नकुल सहदेवरु मेलॆद्दु जयवन्नु बयसुत्ता परस्पररन्नु ऎळॆदाडुत्तिरुव रणोत्कट ऎरडु सिंहगळंतॆ हॊडॆदाडुत्तिरुव अवरीर्वरन्नु कंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -394,6 +461,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 The dust raised by their feet in consequence of that encounter looked like the smoke of a forest-conflagration.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु अन्योन्यरन्नु हिडिदु परस्पररन्नु ऎळॆयुत्ता काड्गिच्चिन हॊगॆयंतॆ दट्ट धूळन्नॆब्बिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथान्योन्यं समाश्लिष्य विकर्षन्तौ पुनः पुनः।  
@@ -417,6 +489,11 @@ The dust raised by their feet in consequence of that encounter looked like the s
 <details><summary>Ganguli</summary>
 
 Covered with that dust their huge bodies resembled two tall cliffs enveloped in mist.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु धूळिनिंद मुच्चिद बॆट्टगळंतॆ कंडरु, मत्तु मंजु मुसुकिद कल्लिन बॆट्टगळंतॆ कंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -444,6 +521,11 @@ Covered with that dust their huge bodies resembled two tall cliffs enveloped in 
 Then Arjuna, beholding Bhima rather oppressed in the fight by the Rakshasa, slowly, said with smiles on his lips, 'Fear not, O Bhima of mighty arms!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमनु आ राक्षसनिंद कष्टक्कॊळगादुदन्नु नोडिद पार्थनु नगुत्ता मॆल्लनॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राक्षसेन तदा भीमं क्लिश्यमानं निरीक्ष्य च।  
@@ -467,6 +549,11 @@ Then Arjuna, beholding Bhima rather oppressed in the fight by the Rakshasa, slow
 <details><summary>Ganguli</summary>
 
 We (had been asleep and therefore) knew not that thou wast engaged with a terrible Rakshasa and tired in fight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“महाबाहु भीम! हॆदर बेड. आयासगॊंड नावॆल्ला मलगिद्दॆवु. नीनु ई भीमरूपदवनॊडनॆ हॊडॆदाटक्किळिदिद्दुदु तिळियलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -500,6 +587,11 @@ We (had been asleep and therefore) knew not that thou wast engaged with a terrib
 Here do I stand to help thee, let me slay the Rakshasa, and let Nakula and Sahadeva protect our mother.' Hearing him, Bhima said, 'Look on this encounter, O brother, like a stranger. Fear not for the result.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! राक्षसनॊडनॆ निन्न ई होराटदल्लि नानु सयाय माडलु निंतिद्देनॆ. नकुल मत्तु सहदेवरु तायियन्नु कायुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साहाय्येऽस्मि स्थितः पार्थ पातयिष्यामि राक्षसम्।  
@@ -528,6 +620,11 @@ Here do I stand to help thee, let me slay the Rakshasa, and let Nakula and Sahad
 <details><summary>Ganguli</summary>
 
 Having come within the reach of my arms, he shall not escape with life.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमनु हेळिदनु: “सुम्मनॆ कुळितुकॊंडु नोडि! वृथा उद्वेगक्कॊळगागबेडि! नन्न बाहुगळ मद्यदल्लि सिलुकिद इवनु इन्नु हॆच्चु काल बदुकलार.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -560,6 +657,11 @@ _भीमसेनने कहा—_ अर्जुन! तटस्थ ह�
 Then Arjuna said, 'What need, O Bhima, for keeping the Rakshasa alive so long? O oppressor of enemies, we are to go hence, and cannot stay here longer. The east is reddening, the morning twilight is about to set in. The Rakshasa became stronger by break of day, therefore, hasten, O Bhima! Play not (with thy victim), but slay the terrible Rakshasa soon. During the two twilights Rakshasas always put forth their powers of deception.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “आ पापि राक्षसनन्नु कॊल्ललु इष्टॊंदु समयवन्नेकॆ तॆगॆदुकॊळ्ळुत्तिद्दीयॆ भीम? अरिंदम! नावु इन्नु इल्लिंद हॊरडबेकु. हॆच्चु हॊत्तु इल्लि इरलु साध्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमनेन चिरं भीम जीवता पापरक्षसा।  
@@ -585,6 +687,11 @@ _अर्जुनने कहा—_ शत्रुओंका दमन �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पूर्व दिक्कु कॆंपागुवुदरॊळगिन संध्या समयद रौद्र मुहूर्तदल्लि राक्षसरु प्रबलरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा संरज्यते प्राची पुरा संध्या प्रवर्तते।  
@@ -608,6 +715,11 @@ _अर्जुनने कहा—_ शत्रुओंका दमन �
 <details><summary>Ganguli</summary>
 
 Use all the strength of thy arms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बेग मुगिसु भीम! अवनॊंदिगॆ आडबेड. आ विभीषण राक्षसनु तन्न मायॆयन्नु बळसुवुदरॊळगॆ अवनन्नु कॊंदु हाकु. निन्न भुजगळ शक्तियन्नु बळसु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -649,6 +761,11 @@ Use all the strength of thy arms.
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'At this speech of Arjuna, Bhima blazing up with anger, summoned the might that Vayu (his father) puts forth at the time of the universal dissolution.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अर्जुनन ई मातुगळन्नु केळिद भीमनु आ भयंकर राक्षसन देहवन्नु मेलॆत्ति नूरक्कू हॆच्चु बारि तिरुगिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -723,6 +840,11 @@ And filled with rage, he quickly raised high in the air the Rakshasa's body, blu
 Well dost thou deserve rest.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमनु हेळिदनु: “वृथा मांसवन्नु तिंदु वृथा कॊब्बिद्दीयॆ! बुद्धि बॆळॆयदे वृथा बॆळॆदिद्दीयॆ! वृथा जीविसुव निनगॆ वृथा मरणवे सरियादुदु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृथामांसैर्वृथापुष्टो वृथावृद्धो वृथामतिः ।  
@@ -778,6 +900,11 @@ _इसके बाद भीम उस राक्षससे बोले�
 "Vaisampayana continued, 'Hearing these words of Arjuna, Bhima was fired with rage and dashing the Rakshasa on the ground with all his might slew him as if he were an animal. The Rakshasa, while dying, sent forth a terrible yell that filled the whole forest, and was deep as the sound of a wet drum.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “ई राक्षसनु निनगॆ भारि ऎंदु अन्निसिदरॆ, नानु निनगॆ युद्धदल्लि सहायमाडुत्तेनॆ. इवनन्नु बेगनॆ कॊंदु मुगिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि वा मन्यसे भारं त्वमिमं राक्षसं युधि।  
@@ -802,6 +929,11 @@ _अर्जुन बोले—_ भैया! यदि तुम युद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लवादरॆ नानु अवनन्नु कॊंदु मुगिसुत्तेनॆ. वृकोदर! होराडि आयासगॊंडिद्दरॆ स्वल्प विश्रांति तॆगॆदुकॊळ्ळुवुदु सरि.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -828,6 +960,11 @@ _अर्जुन बोले—_ भैया! यदि तुम युद
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवन ई मातुगळन्नु केळिद भीमसेननु रॊच्चॆद्दु अवनन्नु जोरागि भूमिय मेलॆ अप्पळिसि प्राणियन्नु बलिकॊडुवंतॆ कॊंदु हाकिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा भीमसेनोऽत्यमर्षणः।  
@@ -853,6 +990,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Then the mighty Bhima, holding the body with his hands, bent it double, and breaking it in the middle, greatly gratified his brothers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमन कैयिंद सायुवाग अवनु जोरागि किरुचि, वनवॆल्ला आ आक्रंदनदिंद नीरु तुंबिद दुंदुभियंतॆ मॊळगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मार्यमाणो भीमेन ननाद विपुलं स्वनम्।  
@@ -872,6 +1014,11 @@ Then the mighty Bhima, holding the body with his hands, bent it double, and brea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बलशालि पांडुनंदननु अवनन्नु तन्न तॊडॆय मेलिरिसि अवन बॆन्नु मुरियुववरॆगॆ बग्गिसि तुंडुमाडि पांडवरिगॆ आनंदवन्नित्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -903,6 +1050,11 @@ Then the mighty Bhima, holding the body with his hands, bent it double, and brea
 Beholding Hidimva slain, they became exceedingly glad and lost no time in offering their congratulations to Bhima, that chastiser of all foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिडिंबन संहारवन्नु नोडिद अवरॆल्लरू तुंबा संहृष्टरागि अरिंदम, नरव्याघ्र भीमसेननन्नु अभिनंदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिडिम्बं निहतं दृष्ट्‌वा संहृष्टास्ते तरस्विनः।  
@@ -928,6 +1080,11 @@ Beholding Hidimva slain, they became exceedingly glad and lost no time in offeri
 Then Arjuna worshipping the illustrious Bhima of terrible prowess, addressed him again and said, 'Revered senior, I think there is a town not far off from this forest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीम पराक्रमि महात्म भीमनन्नु अभिनंदिसिद नंतर अर्जुननु वृकोदरनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिपूज्य महात्मानं भीमं भीमपराक्रमम्।  
@@ -951,6 +1108,11 @@ Then Arjuna worshipping the illustrious Bhima of terrible prowess, addressed him
 <details><summary>Ganguli</summary>
 
 Blest be thou, let us go hence soon, so that Duryodhana may not trace us.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“प्रभु! ई वनद हत्तिरदल्लिये ऒंदु नगरविदॆ ऎंदु नन्न अनिसिकॆ. निनगॆ मंगळवागलि! शीघ्रवागि होगोण. सुयोधननिगॆ नाविरुवुदु तिळियबारदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -984,6 +1146,11 @@ Blest be thou, let us go hence soon, so that Duryodhana may not trace us.'
 "Then all those mighty car-warriors, those tigers among men, saying, 'So be it,' proceeded along with their mother, followed by Hidimva, the Rakshasa woman.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तायियॊंदिगॆ ऎल्ल परंतपरू हागॆये आगलॆंदु हेळि हॊरटरु. राक्षसि हिडिंबियू आ पुरुषव्याघ्ररन्नु हिंबालिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वे तथेत्युक्त्वा सह मात्रा महारथाः।  
@@ -993,6 +1160,11 @@ Blest be thou, let us go hence soon, so that Duryodhana may not trace us.'
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब सभी पुरुषसिंह महारथी पाण्डव ‘(ठीक है,) ऐसा ही करें’ यों कहकर माताके साथ वहाँसे चल दिये। हिडिम्बा राक्षसी भी उनके साथ हो ली॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि हिडिंबवधपर्वदल्लि हिडिंबवधॆ ऎन्नुव नूरानल्वत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

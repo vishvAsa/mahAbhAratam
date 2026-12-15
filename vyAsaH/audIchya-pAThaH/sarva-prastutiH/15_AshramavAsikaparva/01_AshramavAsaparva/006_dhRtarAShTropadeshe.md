@@ -14,6 +14,11 @@ title_full = "006 धृतराष्ट्रद्वारा राजन�
 
 धृतराष्ट्रद्वारा राजनीतिका उपदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनिगॆ धृतराष्ट्रन उपदेश (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "006 धृतराष्ट्रद्वारा राजन�
 <details><summary>Ganguli (vv. 1–2)</summary>
 
 Agreeably to the science known to Usanas, arrays called Sakata, Padma, and Vijra, should be formed, O Bharata, for fighting the enemy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “निन्न विषयदल्लि मत्तु निन्न शत्रुगळ विषयदल्लि उदासीनगुणवुळ्ळ मत्तु मध्यस्थरागिरुव राजमंडलगळन्नु गुरुतिसिकॊंडिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -53,6 +63,11 @@ _धृतराष्ट्रने कहा—_ भरतनन्दन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अरिकर्शन! शत्रुगळिंद उंटागुव नाल्कु मत्तु आततायिगळिंद उंटागुव सर्व अपायगळन्नू तिळिदुकॊंडिरबेकु. निन्न मित्रनु यारु मत्तु शत्रुविन मित्रर्यारु ऎंदु तिळिदुकॊंडिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -82,6 +97,13 @@ _धृतराष्ट्रने कहा—_ भरतनन्दन! �
 Knowing everything about the enemy's strength through spies, and examining his own strength himself the king should commence war either within his own territories or within those of his foe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुश्रेष्ठ! अमात्यरु, जनपदगळु, दुर्ग-कणिवॆगळु मत्तु सेनॆगळ मेलॆ शत्रुगळ दृष्टियु यथेच्छवागिरुत्तदॆ.
+
+कौंतेय! प्रभो! ई हन्नॆरडु मत्तु मंत्रिप्रधानराद अरवत्तु गुणगळु सेरि राजन विविध आत्मकगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथामात्या जनपदा दुर्गाणि विविधानि च।  
@@ -106,6 +128,11 @@ Knowing everything about the enemy's strength through spies, and examining his o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवुगळन्ने नीतिकोविद आचार्यरु मंडलवॆंदु करॆयुत्तारॆ. युधिष्ठिर! अदक्कॆ संबंधिसिद आरु गुणगळ कुरितु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +160,11 @@ Knowing everything about the enemy's strength through spies, and examining his o
 The king should always gratify his army, and hurl all his strongest warriors (against the enemy).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! महाबाहो! तन्न मत्तु तन्न शत्रु ई इब्बर वृद्धि-क्षयगळन्नू स्थानवन्नू अरितुकॊंडिरबेकु. अदु षाड्गुण्यचारणॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विसप्तत्यां महाबाहो ततः षाड्‌गुण्यजा गुणाः ॥ ६ ॥  
@@ -153,6 +185,11 @@ The king should always gratify his army, and hurl all his strongest warriors (ag
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! यावाग स्वपक्षवु बलवागियू शत्रुपक्षवु दुर्बलवागियू इवुदो आग शत्रुविनॊडनॆ युद्धमाडि क्षितिपतियॆनिसिकॊळ्ळबेकु. स्वपक्षवु अबलवागिरुवाग संधियन्नु आश्रयिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -178,6 +215,11 @@ The king should always gratify his army, and hurl all his strongest warriors (ag
 <details><summary>Ganguli</summary>
 
 First ascertaining the state of his kingdom, he should apply conciliation or the other well-known means.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! द्रव्यगळन्नु कूडिसिकॊळ्ळुवुदु ऒंदु महा कर्तव्य! यावाग समर्थनो आगले समयव्यर्थमाडदे आक्रमण माडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -206,6 +248,11 @@ First ascertaining the state of his kingdom, he should apply conciliation or the
 By all means, O king, should the body be protected.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग ऎल्लरू विधेयरागिरुवंतॆ नोडिकॊळ्ळबेकु. सेनानायकर स्थानगळन्नु विभागिसबारदु. भारत! ऒंदुवेळॆ सोतुबिट्टरॆ अल्पफलगळन्नु कॊडुव भूमियन्नू, बॆरकॆय चिन्नवन्नू, मत्तु बडव मित्रनन्नू कॊट्टु संधिमाडिकॊळ्ळबेकु. सोलदे तानागिये संधियन्नु माडिकॊळ्ळबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूमिरल्पफला देया विपरीतस्य भारत ॥ १० ॥  
@@ -227,6 +274,11 @@ By all means, O king, should the body be protected.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! ऒंदुवेळॆ शत्रुविगे विपरीतवागि संधियन्नु बयसिदरॆ राजपुत्रनन्ने ऒत्तॆइडुवंतॆ केळबेकु. ऒंदुवेळॆ ऒप्पिकॊळ्ळदे इद्दरॆ उपायमंत्रगळन्नु तिळिदवनु अवनन्नु सॆरॆहिडियलु प्रयत्निसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -256,6 +308,13 @@ By all means, O king, should the body be protected.
 One should do that which is highly beneficial for one both here and hereafter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! आ राजन प्रकृति[^bmr_15_011_11_1]गळु दुर्बलवागिवॆये ऎन्नुवुदन्नु तिळिदुकॊळ्ळबेकु. अनंतर क्रमेणवागि अथवा ऒंदेसमनॆ ऎल्ल कार्यगळन्नू प्रारंभिसबेकु.
+
+[^bmr_15_011_11_1]: स्वामि, अमात्य, सुहृत्, कोश, राष्ट्र, दुर्ग, सैन्य मत्तु पौररु राजन प्रकृतिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकृतीनां च राजेन्द्र राजा दीनान् विभावयेत् ॥ १३ ॥  
@@ -276,6 +335,11 @@ One should do that which is highly beneficial for one both here and hereafter.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पीडन, स्तंभन, कोशभंग मॊदलाद प्रयत्नगळन्नु माडि शत्रुगळ नाशवन्नू तन्न राष्ट्रद रक्षणॆयन्नू स्वयं माडिकॊळ्ळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -302,6 +366,11 @@ One should do that which is highly beneficial for one both here and hereafter.
 The king, O monarch, by behaving duly according to these ways, attains to Heaven hereafter, after ruling his subjects righteously in this world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! आदरॆ तन्न वृद्धियन्नु बयसुव राजनु शरणागतनागि बंद सामंतराजनन्नु यावुदे कारणदिंदलू हिंसिसबारदु. विश्ववन्नु जयिसलु बयसिद राजनु हिंसिसबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कौन्तेय तं न हिंसेत् स यो महीं विजिगीषते।  
@@ -325,6 +394,11 @@ The king, O monarch, by behaving duly according to these ways, attains to Heaven
 <details><summary>Ganguli</summary>
 
 O foremost one of Kuru's race, it is even thus that thou shouldst always seek the good of thy subjects for attaining to both the worlds. Thou hast been instructed in all duties by Bhishma, by Krishna, and by Vidura, I should also, O best of kings, from the affection I bear thee, give thee these instructions. O giver of profuse presents in sacrifices, thou shouldst do all this duly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मंत्रिगळॊडनॆ समालोचिसि शत्रुगणगळल्लि ऒडकन्नु उंटुमाडलु उपायमाडबेकु. सत्पुरुषरन्नु संग्रहिसिकॊळ्ळुत्तले इरबेकु. पापिष्टरन्नु निग्रहिसुत्तले इरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -353,6 +427,11 @@ O foremost one of Kuru's race, it is even thus that thou shouldst always seek th
 Thou shalt, by conducting thyself in this way, become dear to thy subjects and attain to felicity in Heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजशार्दूल! बलिष्टराजनु दुर्बलरन्नु ऎंदू बॆन्नट्टि होगबारदु. बलिष्टराजनु दुर्बलनन्नु आक्रमिसिदरॆ दुर्बलनु विनम्रभाववन्नु तोरिसबेकु. साम-दान मॊदलाद उपायगळिंद अवनन्नु क्रमेणवागि हिंदिरुवंतॆ माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिष्ठेथा राजशार्दूल वैतसीं वृत्तिमास्थितः।  
@@ -373,6 +452,11 @@ Thou shalt, by conducting thyself in this way, become dear to thy subjects and a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+साध्यवागदिद्दरॆ मंत्रिगळु, कोश, पौररु, दंड मत्तु अन्य प्रियकारिणिगळु इवरॊडनॆ सेरिकॊंडु शत्रुविनॊडनॆ युद्धमाडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -399,6 +483,11 @@ Thou shalt, by conducting thyself in this way, become dear to thy subjects and a
 That king who adores the deities in a hundred horse-sacrifices, and he who rules his subjects righteously, acquire merit that is equal.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलिष्टनादवनॊडनॆ युद्धमाडुवाग पराजयवु संभविसिदरॆ युद्धमाडुत्ता शरीरत्यागमाडुवुदरिंद मुक्तियादरू लभिसुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असम्भवे तु सर्वस्य यथा मुख्येन निष्पतेत्।  
@@ -408,6 +497,11 @@ That king who adores the deities in a hundred horse-sacrifices, and he who rules
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यदि किसी भी उपायसे संधि न हो तो मुख्य साधनको लेकर विपक्षीपर युद्धके लिये टूट पड़े। इस क्रमसे शरीर चला जाय तो भी वीर पुरुषकी मुक्ति ही होती है। केवल शरीर दे देना ही उसका मुख्य साधन है॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि आश्रमवासिकपर्वदल्लि आश्रमवासपर्वदल्लि धृतराष्ट्रोपदेश ऎन्नुव हन्नॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

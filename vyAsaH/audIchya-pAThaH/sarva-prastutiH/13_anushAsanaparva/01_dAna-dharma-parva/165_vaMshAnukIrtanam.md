@@ -14,6 +14,11 @@ title_full = "165 नित्य स्मरणीय देवता, नद�
 
 नित्यस्मरणीय देवता, नदी, पर्वत, ऋषि और राजाओंके नाम-कीर्तनका माहात्म्य
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नित्यस्मरणीयराद देवता-नदी-पर्वत-ऋषि-राजर नामसंकीर्तनॆय महिमॆ (1-51).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +70,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “श्रेयवादद्दु यावुदु? इल्लि पुरुषनु एनन्नु माडि सुखवन्नु हॊंदुत्तानॆ? यावुदरिंद अवन पापवु दूरवागुत्तदॆ? यावुदु पापवन्नु नाशगॊळिसुत्तदॆ?” [^bmr_13_151_151_1]
+
+[^bmr_13_151_151_1]: गोरखपुर संपुटदल्लि इदक्कॆ मॊदलु ई श्लोकविदॆ: वैशंपायन उवाच।   शरतल्पगतं भीष्मं पांडवोऽथ कुरूद्वहः।   युधिष्ठिरो हितं प्रेप्सुरपृच्छत्कल्मषापहम्।।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +136,13 @@ _वैशम्पायनजी कहते हैं—_ पुरुषप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “पुत्र! ऎरडु संध्याकालगळल्लि देववंश मत्तु ऋषिवंशगळ पठन माडुवुदरिंद घोर पापगळू नाशगॊळ्ळुत्तवॆ. [^bmr_13_151_151_2]
+
+[^bmr_13_151_151_2]: गोरखपुर संपुटदल्लि इदक्कॆ मॊदलु ई श्लोकविदॆ: वैशंपायन उवाच।   तस्मै शुश्रूषमाणाय भूयः शांतनवस्तदा।   दैवं वंशं यथान्यायमाचष्ट पुरुषर्षभ।।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -234,6 +253,15 @@ and Yama with his spouse Dhumorna; and Varuna with Gauri; Kuvera the lord of tre
 Sarayu, Gandaki, the great river Lohita, Tamra, Aruna, Vetravati, Parnasa, Gautami, the Godavari, Vena, Krishnavena, Dwija, Drishadvati, Kaveri, Vankhu, Mandakini Prayaga, Prabhasa, the sacred Naimisha, the spot sacred to Visweswara or Mahadeva, viz., Kasi, that lake of crystal water, Kurukshetra full of many sacred waters, the foremost of oceans (viz., the ocean of milk), Penances, Gifts, Jamvumarga, Hiranwati, Vitasta, the river Plakshavati, Vedasmriti, Vedavati, Malava, Aswavati, all sacred spots on Earth, Gangadwara, the sacred Rishikulya, the river Chitravaha, the Charmanwati, the sacred river Kausiki, the Yamuna, the river Bhimarathi, the great river Vahuda, Mahendravani, Tridiva Nilika, Saraswati, Nanda, the other Nanda, the large sacred lake, Gaya, Phalgutirtha Dharmarayana (the sacred forest) that is peopled with the deities, the sacred celestial river, the lake created by the Grandsire Brahma which is sacred and celebrated over the three worlds, and auspicious and capable of cleansing all sins, the Himavat mountain endued with excellent herbs, the Vindhya mountain variegated with diverse kinds of metals, containing many Tirthas and overgrown with medicinal herbs. Meru, Mahendra, Malaya, Sweta endued with silver, Sringavat, Mandara, Nila, Nishada, Dardurna, Chitrakuta, Anjanabha, the Gandhamadana mountains;
 
 the sacred Somagiri, the various other mountains, the cardinal points of the compass, the subsidiary points, the Earth, all the trees, the Viswedevas, the Firmament, the Constellations, the Planets, and the deities,--let these all, named and unnamed, rescue and cleanse us! The man who takes the names of these becomes cleansed of all his sins. By hymning their praises and gratifying them, one becomes freed from every fear. Verily, the man who delights in uttering the hymns in praise of the deities becomes cleansed of all such sins as lead to birth in impure orders. After this recital of the deities, I shall name those learned Brahmanas crowned with ascetic merit and success and capable of cleaning one of every sin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतनमस्कृत देवासुरगुरु अचिंत्य अनिर्देश्य प्रणवस्वरूप मत्तु अयोनिज जगदीश्वर पितामह भगवान् ब्रह्म, अवन पत्नि सती सावित्री देवी, वेदगळ उत्पत्तिस्तान जगत्कर्ता भगवान् नारायण, मूरुकण्णुगळ उमापति महादेव, देवसेनापति स्कंद, विशाख, अग्नि, वायु, प्रभॆयन्नुंटुमाडुव चंद्र-सूर्यरु, शचीपति इंद्र, यमराज, अवन पत्नि धूमोर्णे, गौरीसमेत वरुण, ऋद्धिऎंब पत्नियॊडनॆ कुबेर, सौम्यभावद गोमातॆ सुरभी, महर्षि विश्रवस, षट्काल, सागर, गंगॆ मॊदलाद नदिगळु, मरुद्गणगळु, तपस्सिद्ध वालखिल्यरु, कृष्णद्वैपायन व्यास, नारद-पर्वतरु, विश्वावसु, हाहा-हूहू, तुंबुरु-चित्रसेन, विख्यात देवदूत, महासौभाग्यशाली देवकन्यॆयरु, ऊर्वशी, मेनकॆ, रंभॆ, मिश्रकेशी, अलंबुषा, विश्वाची, घृताची, पंचचूड, तिलोत्तमॆ, द्वादशादित्यरु, अष्टवसुगळु, एकादशरुद्ररु, अश्विनी कुमाररु, पितृगळु, धर्मदेवतॆ, शास्त्रज्ञानादि देवतॆगळु, तपस्सु-दीक्षा-व्यवसायगळु, पितामह, हगलु-रात्रिगळु, मरीचिय मग कश्यप, शुक्र-बृहस्पति-मंगळ-बुध-राहु-शनैश्चर, नक्षत्र-ऋतु-मास-पक्ष-संवत्सरगळु, विनतॆय मग गरुड, समुद्र, कद्रुविन मक्कळाद सर्पगळु, शतद्रु-विपाशा-चंद्रभागा-सरस्वती-सिंधु-देविका नदिगळु, प्रभास-पुष्कर तीर्थगळु, गंगा-महानदी-वेणा-कावेरी-नर्मदा-कुलंपुना-विशाला-करतोया-अंबुवाहिनी-सरयू-गंडकि-कॆंपुनीरिन महानद शोणभद्र-ताम्रा-अरुणा-वेत्रवती-पर्णाशा-गौतमी-गोदावरी-वेण्या-कृष्णवेणी-अद्रिजा-दृषध्वती-कावेरी-चक्रु-मंदाकिनी मॊदलाद नदिगळु, प्रयाग-प्रभास-पुण्यमय नैमिषारण्य, विश्वेश्वरन स्थान विमल सरोवर, स्वच्छनीरिरुव पुण्यतीर्थ कुरुक्षेत्र, उत्तम समुद्र, तपोदान, जंबूमार्ग -इवे मॊदलाद पवित्रस्थळगळु, हिरण्वती-वितस्रा-प्लक्षवती-वेदस्मृति-वेदवती-मालवा-अश्ववती मॊदलाद पुण्यनदिगळु, पवित्र भूभाग गंगाद्वार, ऋषितीर्थगळु, पवित्र समुद्रगामी नदिगळु, पुण्यसलिलयुक्त चर्मण्वती-कौशिकी-यमुना-भीमरथी-महानदी-बाहुदा-महेंद्रवाणी-त्रिदिवा-नीलिका-सरस्वती-नंदा-अपरनंदा मॊदलाद पुण्य नदिगळु, तीर्थभूत महाह्रद, गया, फल्गुतीर्थ, देवतायुक्त धर्मारण्य, पवित्र देवनदी, मूरु लोकगळल्लि विख्यात पवित्र सर्वपाप नाशक कल्याणमय ब्रह्मनिर्मित सरोवर पुष्करतीर्थ, दिव्यौषधिगळिंद कूडिरुव हिमवत्पर्वत, नाना प्रकारद धातुगळु, तीर्थगळु मत्तु औषधगळिंद सुशोभितवाद विंध्य पर्वत, मेरु-महेंद्र-मलय-बॆळ्ळियिंद कूडिरुव श्वेतपर्वत-शृंगवंत-मंदर-नील-निषध-दुर्दर-चित्रकूट-अजनाभ-गंधमादन-पवित्र सोमगिरि इवे मॊदलाद पर्वतक्षेत्रगळु, दिक्कुगळु, उपदिक्कुगळु, भूमि, वृक्षगळु, विश्वेदेवतॆगळु, आकाश-नक्षत्र-ग्रहगळु, इल्लि कीर्तितवागिरुव मत्तु कीर्तितवागदिरुव देव-गंधर्व-नदी-पर्वतक्षेत्रादिगळु नम्मन्नु सदा रक्षिसलि. [^bmr_13_151_151_3] [^bmr_13_151_151_4]
+
+[^bmr_13_151_151_3]: गोरखपुर संपुटदल्लि इदक्कॆ मॊदलु ई श्लोकगळिवॆ: यदह्ना कुरुते पापमिंद्रियैः पुरुषश्चरन्।   बुद्धिपूर्वमबुद्धिर्वा रात्रौ यच्चापि संध्ययोः।।   मुच्यते सर्वपापेभ्यः कीर्त्ययन्वै शुचिः सदा।   नांदो न बदिरः काले कुरुते स्वस्तिमान्सदा।।   तिर्यग्योनि न गच्छेच्च नरकं संकराणि च।   न च दुःखभयं तस्य मरणे स न मुह्यति।।
+
+[^bmr_13_151_151_4]: संकल्पः (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -367,6 +395,11 @@ the sacred Somagiri, the various other mountains, the cardinal points of the com
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इवर कीर्तनॆ माडुव नरनु सर्वकिल्बिषगळिंद मुक्तनागुत्तानॆ. इवरन्नु स्तुतिसुव मत्तु नमस्करिसुववनु ऎल्ल रीतिय भयगळिंदलू मुक्तनागुत्तानॆ. देवतॆगळन्नु स्तुतिसि नमस्करिसुववनु सर्वसंकरपापगळिंदलू मुक्तनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीर्तयानो नरो ह्येतान् मुच्यते सर्वकिल्बिषैः।  
@@ -393,6 +426,11 @@ the sacred Somagiri, the various other mountains, the cardinal points of the com
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळ नंतर तपःसिद्ध तपोधिक विप्रर कीर्तनॆ माडबेकु. सर्वपापप्रमोचन कीर्तितर हॆसरुगळन्नु हेळुत्तेनॆ:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +462,11 @@ the sacred Somagiri, the various other mountains, the cardinal points of the com
 <details><summary>Ganguli</summary>
 
 They are Yavakrita and Raibhya and Kakshivat and Aushija, and Bhrigu and Angiras and Kanwa, and the puissant Medhatithi, and Varhi possessed of every accomplishment. These all belong to the eastern region.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पूर्वदिक्कन्नु आश्रयिसिरुव यवक्रीत, रैभ्य, कक्षीवान, औशिज, भृगु, अंगिरस, कण्व, प्रभु मेधातिथि, गुणसंपन्न बर्ही.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -467,6 +510,15 @@ They are Yavakrita and Raibhya and Kakshivat and Aushija, and Bhrigu and Angiras
 Others, viz., Unmuchu, Pramuchu, all highly blessed, Swastyatreya of great energy, Agastya of great prowess, the son of Mitra and Varuna; Dridhayu and Urdhavahu, those two foremost and celebrated of Rishis,--these live in the southern region. Listen now to me as I name those Rishis that dwell in the western region. They are Ushango with his uterine brothers, Parivyadha of great energy, Dirghatamas, Gautama, Kasyapa, Ekata, Dwita, Trita, the righteous-souled son of Atri (viz., Durvasa), and puissant Saraswat.
 
 Listen now to me as I name those Rishis that worship the deities in sacrifices, dwelling in the northern region.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उल्मुच, प्रमुच, मुमुच, शक्थिशाली स्वस्त्यात्रेय, मित्रावरुणर मग प्रतापवान् अगस्त्य, विश्रुत ऋषिसत्तमराद दृढायु मत्तु ऊर्ध्वबाहु – ई महाभागरु दक्षिणदिक्कन्नु आश्रयिसिद्दारॆ.
+
+पश्चिम दिक्कन्नु आश्रयिसि वृद्धिहॊंदिदवर कुरितु केळु: सहोदररॊंदिगॆ उषद्गु, वीर्यवान् परिव्याध, ऋषि दीर्घतम, गौतम, कश्यप, एकत, द्वित, त्रित महर्षिगळु, अत्रिय धर्मात्म पुत्र दुर्वास मत्तु प्रभु सारस्वत. [^bmr_13_151_151_5]
+
+[^bmr_13_151_151_5]: उषंगु (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -519,6 +571,11 @@ Listen now to me as I name those Rishis that worship the deities in sacrifices, 
 They are Atri, Vasishtha, Saktri, Parasara's son Vyasa of great energy; Viswamitra, Bharadwaja, Jamadagni, the son of Richika, Rama, Auddalaka, Swetaketu, Kohala, Vipula, Devala, Devasarman, Dhaumya, Hastikasyapa, Lomasa, Nachiketa, Lomaharsana, Ugrasravas, and Bhrigu's son Chyavana. This is the tale of Rishis possessed of Vedic lore. They are primeval Rishis, O king, whose names, if taken, are capable of cleansing one of every sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तर दिक्कन्नु आश्रयिसि वृद्धिहॊंदिदवर कुरितु केळु: अत्रि, वसिष्ठ, शक्ति, पराशरन मग वीर्यवान् कृष्णद्वैपायन, विश्वामित्र, भरद्वाज, जमदग्नि, ऋचीकन मॊम्मग परशुराम, ऋषि उद्दालकन मग श्वेतकेतु, कोहल, विपुल, देवल, देवशर्मा, धौम्य, हस्तिकाश्यप, लोमश, नाचिकेत, लोमहर्षण, ऋषि उग्रश्रवा मत्तु भार्गव च्यवन.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तरां दिशमाश्रित्य य एधन्ते निबोध तान् ॥ ४३ ॥  
@@ -560,6 +617,11 @@ They are Atri, Vasishtha, Saktri, Parasara's son Vyasa of great energy; Viswamit
 <details><summary>Ganguli</summary>
 
 After this I shall recite the names of the principal kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई ऋषिगळु मत्तु देवतॆगळु ऒंदे दर्जॆयवरु मत्तु आद्यरु. राजन्! इवर कीर्तनॆयिंद सर्वपापगळिंदलू मोचनॆयुंटागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -616,6 +678,17 @@ After this I shall recite the names of the principal kings.
 They are Nriga, Yayati, Nahusha, Yadu, Puru of great energy, Sagara, Dhundhumara, Dilipa of great prowess, Krisaswa, Yauvanaswa, Chitraswa, Satyavat, Dushmanta, Bharata who became an illustrious Emperor over many kings, Yavana, Janaka, Dhrishtaratha, Raghu, that foremost of kings, Dasaratha, the heroic Rama, that slayer of Rakshasas, Sasavindu.
 
 Bhagiratha, Harischandra, Marutta, Dridharatha, the highly fortunate Alarka, Aila, Karandhama, that foremost of men, Kasmira, Daksha, Amvarisha, Kukura, Raivata of great fame, Kuru, Samvarana, Mandhatri of unbaffled prowess, the royal sage Muchukunda, Jahnu who was much favoured by Janhavi (Ganga), the first (in point of time) of all kings, viz., Prithu the son of Vena, Mitrabhanu, Priyankara, Trasadasyu, Sweta that foremost of royal sages, the celebrated Mahabhisha, Nimi Ashtaka, Ayu, the royal sage Kshupa, Kaksheyu, Pratardana, Devodasa, Sudasa, Kosaleswara, Aila, Nala, the royal sage Manu, that lord of all creatures, Havidhara, Prishadhara, Pratipa, Santanu, Aja, the senior Varhi, Ikshwaku of great fame, Anaranya, Janujangha, the royal sage Kakshasena, and many others not named (in history).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृग, ययाति, नहुष, यदु, वीर्यवान् पूरु, धुंधुमार, दिलीप, प्रतापवान् सगर, कृशाश्व, यौवनाश्व, चित्राश्व, सत्यवान्, दुःषंत, महायशस्वी चक्रवर्ती भरत, यवन, जनक, नृप दृढरथ, नरवर रघु, नृप दशरथ, राक्षसहा वीर राम, शशबिंदु, भगीरथ, हरिश्चंद्र, मरुत, जाह्नवी सेवित जह्नु, महोदय अलर्क, नराधिप ऐल, नरश्रेष्ठ करंधम, नराधिप कध्मोर, दक्ष अंबरीश, महायशस्वी कुकुर मत्तु रवत, राजर्षि मुचुकुंद, मित्रभानु, प्रियंकर, राजा त्रसदस्यु, राजर्षिसत्तम श्वेत, विख्यात महाभिष, निमिराज, अष्टक, आयु, राजर्षि क्षुप, नराधिप कक्षेयु, औशीनर शिबि, नराधिप गय, प्रतर्दन, दिवोदास, कोसलेश्वर सौदास, ऐल, राजर्षि नल, प्रजापति मनु, हविध्र, पृषद्र, प्रतीप, शंतनु, कक्षसेन, मॊदलाद राजर्षिगळु मत्तु इल्लि हेळिरद अन्यरु. [^bmr_13_151_151_6] [^bmr_13_151_151_7] [^bmr_13_151_151_8]
+
+[^bmr_13_151_151_6]: पवनो (भारत दर्शन).
+
+[^bmr_13_151_151_7]: दृष्टरथः (भारत दर्शन).
+
+[^bmr_13_151_151_8]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: अजः प्राचीनबर्हिष्च तथेक्ष्वाकुर्महायशाः।   अनरण्यो नरपतिर्जानुजंघस्तथैव च।।   (भारत दर्शन)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -716,6 +789,13 @@ Bhagiratha, Harischandra, Marutta, Dridharatha, the highly fortunate Alarka, Ail
 That man who rising at early dawn takes the names of these kings at the two twilights, viz., at sunset and sunrise, with a pure body and mind and without distracted attention, acquires great religious merit. One should hymn the praises of the deities, the celestial Rishis, and the royal sages and say, 'These lords of the creation will ordain my growth and long life and fame! Let no calamity be mine, let no sin defile me, and let there be no opponents or enemies of mine! Without doubt, victory will always be mine and an auspicious end hereafter!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई महात्मरन्नु स्मरिसुवुदरिंद नन्न कार्यगळल्लि विघ्नवुंटागदिरलि. पापवुंटागदिरलि. शत्रुगळिल्लदिरलि. ननगॆ अनुदिनवू शाश्वत विजयवु लभिसलि. परलोकदल्लियू ननगॆ सद्गतियुंटागलि.”” [^bmr_13_151_151_9]
+
+[^bmr_13_151_151_9]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: कल्यमुत्थाय यो नित्यं संध्येद्वेऽस्तमोदये।   पथेच्छुचिरनावृत्तः स धर्मफलभाग्यवेत्।।   (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा विघ्नं मा च मे पापं मा च मे परिपन्थिनः।  
@@ -725,6 +805,11 @@ That man who rising at early dawn takes the names of these kings at the two twil
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इनके स्मरणसे मुझपर किसी विघ्नका आक्रमण न हो, मुझसे पाप न बने। मेरे ऊपर चोरों और बटमारोंका जोर न चले। मुझे इस लोकमें सदा चिरस्थायी जय प्राप्त हो और परलोकमें भी शुभ गति मिले॥६२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि वंशानुकीर्तन ऎन्नुव नूराऐवत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

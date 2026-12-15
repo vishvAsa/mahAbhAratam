@@ -20,6 +20,11 @@ title_full = "208 सुन्द-उपसुन्दकी तपस्या
 
 सुन्द-उपसुन्दकी तपस्या, ब्रह्माजीके द्वारा उन्हें वर प्राप्त होना और दैत्योंके यहाँ आनन्दोत्सव
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राक्षस हिरण्यकशिपुविन वंशदल्लि निकुंभनिगॆ सुंद-उपसुंदरॆंब, अन्योन्यरिगॆ प्रियवादुदन्ने माडुत्तिद्द इब्बरु मक्कळु जनिसिदुदु (1-5). अमरत्वक्कागि अवरिब्बरू घोरतपस्सन्नाचरिसिदुदु मत्तु अवरीर्वर हॊरतागि बेरॆ यारू अवर मृत्युविगॆ कारणवागबारदॆंब वरवन्नु पडॆयुवुदु (6-26). वरमददिंद संतोषवन्नाचरिसिदुदु (27-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "208 सुन्द-उपसुन्दकी तपस्या
 (Rajya-labha Parva continued)
 
 "Vaisampayana said, 'Hearing these words of Yudhishthira, Narada replied, 'O son of Pritha, listen with thy brothers to me as I recite this old story, O Yudhishthira, exactly as everything happened.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “युधिष्ठिर! पार्थ! ई पुरातन इतिहासवन्नु विस्तारवागि यथावत्तागि, निन्न तम्मंदिर सहित नन्निंद केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +87,11 @@ _नारदजीने कहा—_ कुन्तीनन्दन यु
 <details><summary>Ganguli</summary>
 
 In olden days, a mighty Daitya named Nikumbha, endued with great energy and strength was born in the race of the great Asura, Hiranyakasipu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ महासुर हिरण्यकशिपुविन वंशदल्लि7 निकुंभ ऎंब हॆसरिन तेजस्वि बलवान दैत्येंद्रनिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -160,6 +175,11 @@ And those Daityas were both of the same resolution, and ever engaged in achievin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ महावीर भीमपराक्रमि पुत्ररिब्बरु जनिसिदरु. अवरु ऒट्टिगे ऊटमाडुत्तिद्दरु. ऒब्बरिल्लदॆ इन्नॊब्बरु ऎल्लिगू होगुत्तिरलिल्ल. अन्योन्यरिगॆ प्रियकरवादुदन्ने माडुत्तिद्दरु. अन्योन्यरिगॆ प्रियवादुदन्ने मातनाडुत्तिद्दरु. मत्तु इब्बरू ऒंदे रीतियल्लि वर्तिसुत्तिद्दरु. नडॆदुकॊळ्ळुत्तिद्दरु. ऒब्बने इब्बरादंतॆ वर्तिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विनान्योन्यं न भुञ्जाते विनान्योन्यं न जल्पतः।  
@@ -183,6 +203,11 @@ And those Daityas were both of the same resolution, and ever engaged in achievin
 <details><summary>Ganguli</summary>
 
 Of exactly the same disposition and habits, they seemed to be one individual divided into two parts. Endued with great energy and ever of the same resolution in everything they undertook, the brothers gradually grew up.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल विषयगळल्लियू एकनिश्चयराद आ महावीररु दॊड्डवराद मेलॆ त्रैलोक्यविजयद ऒंदे निर्धारवन्नु कैगॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -210,6 +235,11 @@ Of exactly the same disposition and habits, they seemed to be one individual div
 Always entertaining the same purpose, desirous of subjugating the three worlds, the brothers, after due initiation, went to the mountains of Vindhya. And severe were the ascetic penances they performed there. Exhausted with hunger and thirst, with matted locks on their heads and attired in barks of trees, they acquired sufficient ascetic merit at length.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दीक्षाबद्धरागि अवरु विंध्यपर्वतक्कॆ होगि अल्लि उग्र तपस्सन्नु तपिसिदरु9. अवरु दीर्घकाल तपोयुक्तरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रैलोक्यविजयार्थाय समाधायैकनिश्चयम् ।  
@@ -229,6 +259,11 @@ Always entertaining the same purpose, desirous of subjugating the three worlds, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हसिवु बायारिकॆगळिंद बळलि, जटावल्कलधारिगळागि, सर्वांगगळु मलिनदिंद तुंबिहोगि, केवल गाळियन्नु सेविसुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +289,11 @@ Always entertaining the same purpose, desirous of subjugating the three worlds, 
 <details><summary>Ganguli</summary>
 
 Besmearing themselves with dirt from head to foot, living upon air alone, standing on their toes, they threw pieces of the flesh of their bodies into the fire. Their arms upraised, and eye fixed, long was the period for which they observed their vows. And during the course of their ascetic penances, a wonderful incident occurred there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु तम्म मांसद तुंडुगळन्नु अग्नियल्लि आहुतिगळन्नागित्तरु. अवर तोळुगळन्नु मेलॆत्ति, पादांगुष्ठद मेलॆ निंतु दीर्घकालदवरॆगॆ धृतव्रतरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -289,6 +329,11 @@ Besmearing themselves with dirt from head to foot, living upon air alone, standi
 For the mountains of Vindhya, heated for a long course of years by the power of their ascetic austerities, began to emit vapour from every part of their bodies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दीर्घकालद अवर तपस्सिन प्रतापद प्रभावदिंद अद्भुतवो ऎंबंतॆ विंध्यवु हॊगॆकारतॊडगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोस्तपःप्रभावेण दीर्घकालं प्रतापितः ।  
@@ -318,6 +363,11 @@ For the mountains of Vindhya, heated for a long course of years by the power of 
 <details><summary>Ganguli</summary>
 
 And beholding the severity of their austerities, the celestials became alarmed. The gods began to cause numerous obstructions to impede the progress of their asceticism. The celestials repeatedly tempted the brothers by means of every precious possession and the most beautiful girls. The brothers broke not their vows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर उग्र तपस्सन्नु नोडि देवतॆगळु भीतरादरु10. देवतॆगळु अवर तपस्सन्नु कॆडिसलोसुग विघ्नगळन्नु तंदॊट्टिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -350,6 +400,11 @@ And beholding the severity of their austerities, the celestials became alarmed. 
 Then the celestials once more manifested, before the illustrious brothers, their powers of illusion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रत्नगळिंद मत्तु सुंदर स्त्रीयर मूलक पुनः पुनः प्रलोभिसिदरु. आदरू आ इब्बरु सुमहाव्रतर व्रतभंगमाडलु साध्यवागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रत्नैः प्रलोभयामासुः स्त्रीभिश्चोभौ पुनः पुनः।  
@@ -379,6 +434,13 @@ Then the celestials once more manifested, before the illustrious brothers, their
 For it seemed their sisters, mothers, wives, and other relatives, with disordered hair and ornaments and robes, were running towards them in terror, pursued and struck by a Rakshasa with a lance in hand. And it seemed that the women implored the help of the brothers crying, 'O save us!' But all this went for nothing, for firmly wedded thereto, the brothers did not still break their vows. And when it was found that all this produced not the slightest impression on any of the two, both the women and the Rakshasa vanished from sight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदर नंतर पुनः नडुगुत्तिरुव, वस्त्राभरणगळु, तलॆकूदलु कॆदरिद, बट्टॆयु ऒंदॆडॆ कळचि होगुत्तिरुव आ महात्मर सहोदरियरु, तायंदिरु भार्यॆयरु मत्तु इतर परिजनरन्नु राक्षसरु शूलहस्तदिंद तिवियुत्तिरुवंतॆ देवतॆगळु मायॆयन्नु सृष्टिसिदरु.
+
+आ सर्व स्त्रीयरु अवर बळि ओडिबंदु “त्राहि! त्राहि!” ऎंदु चीरिकॊंडरु. आदरू आ सुमहाव्रतरु तम्म व्रतवन्नु मुरियलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ मायां पुनर्देवास्तयोश्चक्रुर्महात्मनोः ।  
@@ -403,6 +465,11 @@ For it seemed their sisters, mothers, wives, and other relatives, with disordere
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु यावुदे रीतिय उद्वेग मत्तु दुःखगळन्नु तोरिसदे इद्दाग स्त्रीयरॆल्लरू अल्लिये अंतर्धानरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा क्षोभं नोपयाति नार्तिमन्यतरस्तयोः।  
@@ -426,6 +493,11 @@ For it seemed their sisters, mothers, wives, and other relatives, with disordere
 <details><summary>Ganguli</summary>
 
 At last the Grandsire himself, the Supreme Lord ever seeking the welfare of all, came unto those great Asuras and asked them to solicit the boon they desired.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग साक्षात् सर्वलोकपितामह पितामहनु आ महासुररल्लिगॆ बंदु वरगळन्नित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -463,6 +535,11 @@ At last the Grandsire himself, the Supreme Lord ever seeking the welfare of all,
 Then the brothers Sunda and Upasunda, both of great prowess, beholding the Grandsire, rose from their seats and waited with joined palms. And the brothers both said unto the God, 'O Grandsire, if thou hast been pleased with these our ascetic austerities, and art, O lord, propitious unto us, then let us have knowledge of all weapons and of all powers of illusion. Let us be endued with great strength, and let us be able to assume any form at will. And last of all, let us also be immortal.' Hearing these words of theirs, Brahman said, 'Except the immortality you ask for, you shall be given all that you desire. Solicit you some form of death by which you may still be equal unto the immortals. And since you have undergone these severe ascetic austerities from desire of sovereignty alone I cannot confer on you the boon of immortality.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग दृढविक्रमि सुंदोपसुंद सहोदररु देव पितामहनन्नु कंडु अंजलीबद्धरागि निंतु इब्बरू ऒट्टिगे प्रभु देवनल्लि केळिकॊंडरु: “नम्म ई तपस्सिनिंद पितामहनु प्रीतनागिद्दरॆ नाविब्बरू मयाविद, अस्त्रविद, बलशालि, कामरूपिगळागलि11. प्रभुवु प्रसन्ननागिद्दानॆंदरॆ नाविब्बरू अमररागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुन्दोपसुन्दौ तौ भ्रातरौ दृढविक्रमौ।  
@@ -491,6 +568,11 @@ Then the brothers Sunda and Upasunda, both of great prowess, beholding the Grand
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पितामहनु हेळिदनु: “अमरत्ववॊंदन्नु बिट्टु नीवु हेळिद बेरॆल्लवू आगुत्तदॆ. अमररिगॆ समान12 बेरॆ यावुदादरु मृत्युविन विधानवन्नु केळिकॊळ्ळि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -527,6 +609,11 @@ _ब्रह्माजीने कहा—_ अमरत्वके सि
 You have performed your ascetic penances even for the subjugation of the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदो कारणक्कागि नीवु ई महा तपस्सन्नु नॆरॆवेरिसिदुदरिंद निमगॆ अमरत्ववु दॊरॆयलारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभविष्याव इति यन्महदभ्युद्यतं तपः।  
@@ -552,6 +639,11 @@ You have performed your ascetic penances even for the subjugation of the three w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दैत्येंद्ररे! त्रैलोक्यविजयार्थवागि नीवु इदन्नु कैगॊंडिद्दीरि. आदुदरिंद नानु निम्म इच्छॆयन्नु पूरैसलारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रैलोक्यविजयार्थाय भवद्‌भ्यामास्थितं तपः ।  
@@ -576,6 +668,11 @@ You have performed your ascetic penances even for the subjugation of the three w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुंदोपसुंदरु हेळिदरु: “पितामह! ई मूरू लोकदल्लि नम्मीर्वर हॊरतागि बेरॆ यावुदे स्थावरजंगमदिंदलू नमगॆ मृत्युभयवु इल्लदिरलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -614,6 +711,11 @@ _सुन्द और उपसुन्द बोले—_ पिताम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पितामहनु हेळिदनु: “नीवु केळिदंतॆ ई आसॆयन्नु नानु पूरैसबल्लॆ. निम्म मृत्युविधियु नीवु केळिकॊंडंतॆये आगुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् प्रार्थितं यथोक्तं च काममेतद् ददानि वाम्।  
@@ -649,6 +751,11 @@ _ब्रह्माजीने कहा—_ तुमने जैसी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “नंतर पितामहनु ई वरगळन्नित्तु अवरीर्वरन्नू तपस्सिनिंद हिंदिरुगिसि, ब्रह्मलोकक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पितामहो दत्त्वा वरमेतत् तदा तयोः।  
@@ -676,6 +783,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व वरगळन्नू पडॆदु सर्वलोकक्कॆ अवध्य आ दैत्येंद्ररु तम्म मनॆगॆ तॆरळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लब्ध्वा वराणि दैत्येन्द्रावथ तौ भ्रातरावुभौ।  
@@ -695,6 +807,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वरगळन्नु गळिसि आ कृतकामि महासुररन्नु नोडिद सर्व सुहृज्जनरू प्रमोदितरादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -729,6 +846,13 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 It is for this, O mighty Daityas, that I cannot grant you what you desire.'
 
 "Narada continued, 'Hearing these words of Brahman, Sunda and Upasunda said, 'O Grandsire, let us have no fear then from any created thing, mobile or immobile, in the three worlds, except only from each other!' The Grandsire then said, 'I grant you what you have asked for, even this your desire'.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु जटॆगळन्नु कत्तरिसि, मालिन्यवन्नु तॊळॆदु, महा बॆलॆबाळुव आभरणगळु मत्तु वस्त्रगळन्नु धरिसि विराजिसिदरु.
+
+अदक्कॆ कालवल्लदिद्दरू अवरु सार्वकामिकि कौमुदियन्नु नॆरॆवेरिसिदरु. मत्तु आ दैत्येंद्ररीर्वरु तम्म सुहृज्जनरॊंदिगॆ परमप्रीतरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -778,6 +902,11 @@ It is for this, O mighty Daityas, that I cannot grant you what you desire.'
 And granting them this boon, the Grandsire made them desist from their asceticism, and returned to his own region. Then the brothers, those mighty Daityas, having received those several boons became incapable of being slain by anybody in the universe. They then returned to their own abode. All their friends and relatives, beholding those Daityas of great intelligence, crowned with success in the matter of the boons they had obtained, became exceedingly glad. And Sunda and Upasunda then cut off their matted locks and wore coronets on their heads. Attired in costly robes and ornaments, they looked exceedingly handsome. They caused the moon to rise over their city every night even out of his season. And friends and relatives gave themselves up to joy and merriment with happy hearts. Eat, feed, give, make merry, sing, drink--these were the sounds heard everyday in every house. And here and there arose loud uproars of hilarity mixed with clappings of hands which filled the whole city of the Daityas, who being capable of assuming any form at will, were engaged in every kind of amusement and sport and scarcely noticed the flight of time, even regarding a whole year as a single day.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनॆमनॆगळल्लि “तिन्नु! औतणमाडु! रमिसु! हाडु! कुडि! मत्तु कॊडु!”ऎन्नुव मातुगळे नित्यवू केळिबरुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भक्ष्यतां भुज्यतां नित्यं दीयतां रम्यतामिति।  
@@ -804,6 +933,11 @@ And granting them this boon, the Grandsire made them desist from their asceticis
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लल्लि महापानगळिंद, चप्पाळॆय शब्धगळिंद आ दैत्यर पुरविडी हर्षदिंद तेलाडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तत्र महानादैरुत्कृष्टतलनादितैः ।  
@@ -829,6 +963,11 @@ And granting them this boon, the Grandsire made them desist from their asceticis
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति आ कामरूपि दैत्यरु बहळ क्रीडॆगळल्लि तॊडगिरलु वर्षगळु ऒंदे ऒंदु दिनदंतॆ कळॆदवु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैस्तैर्विहारैर्बहुभिर्दैत्यानां कामरूपिणाम् ।  
@@ -838,6 +977,11 @@ And granting them this boon, the Grandsire made them desist from their asceticis
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इच्छानुसार रूप धारण करनेवाले वे दैत्य वर्षोंतक भाँति-भाँतिके खेल-कूद और आमोद-प्रमोद करनेमें लगे रहे; किंतु वह सारा समय उन्हें एक दिनके समान लगा॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतद आदिपर्वदल्लि अर्जुनवनवासपर्वदल्लि सुंदोपसुंदोपाख्यानदल्लि इन्नूर ऒंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -38,6 +38,11 @@ title_full = "057 विदुर और धृतराष्ट्रकी �
 Vaisampayana said,--"King Dhritarashtra, ascertaining the inclinations of his son and knowing that Fate is inevitable, did what I have said.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रन मनस्सन्नु अरितिद्ड नराधिप राज धृतराष्ट्रनु इदॊंदु दुस्तर दैववॆंदु तिळिदु हागॆ माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मतमाज्ञाय पुत्रस्य धृतराष्ट्रो नराधिपः।  
@@ -61,6 +66,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Vidura, however, that foremost of intelligent men, approved not his brother's words and spoke thus, 'I approve not, O king, of this command of thine. Do not act so.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विद्वांसरल्लिये श्रेष्ठ विदुरनु तन्न अण्णन ई अन्यायद मातुगळन्नु ऒप्पिकॊळ्ळदे हीगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -93,6 +103,11 @@ Vidura, however, that foremost of intelligent men, approved not his brother's wo
 <details><summary>Ganguli</summary>
 
 I fear, this will bring about the destruction of our race. When thy sons lose their unity, dissension will certainly ensue amongst them. This I apprehend, O king, from this match at dice.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नृपते! ई कॆलसवन्नु नानु स्वागतिसुवुदिल्ल. इदन्नु माडबेड! नम्म कुलद नाशद कुरितु भयपडुत्तेनॆ. नरेंद्र! पुत्ररल्लि भिन्नतॆयन्नु तरुवुदरिंद कलहवागुत्तदॆ ऎन्नुवुदरल्लि संशयवे इल्ल. द्यूतवन्नाडुवुदर कुरितु इदे नन्न भय.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -141,6 +156,11 @@ _विदुर बोले—_ महराज! मैं आपके इस
 "Dhritarashtra said,--'If Fate be not hostile, this quarrel will not certainly grieve me. The whole universe moveth at the will of its Creator, under the controlling influence of Fate. It is not free.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “क्षत्त! इदरल्लि यावुदे कलहद चिंतॆ ननगिल्ल. दैवद विरुद्धवू इदु आगुवुदिल्ल. इवॆल्लवू धातारन कल्पनॆय वश. सर्व जगत्तू स्वतंत्रवागि नडॆयुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेह क्षत्तः कलहस्तप्स्यते मां  
@@ -173,6 +193,11 @@ _धृतराष्ट्रने कहा—_ विदुर! यदि �
 Therefore, O Vidura, going unto king Yudhishthira at my command, bring thou soon that invincible son of Kunti.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद विदुर! इंदु नन्न शासनदंतॆ राजनल्लिगॆ तलुपि क्षिप्रवागि आ दुर्धर्ष कुंतीपुत्र युधिष्ठिरनन्नु करॆदुकॊंडु बा!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदद्य विदुर प्राप्य राजानं मम शासनात्।  
@@ -182,6 +207,11 @@ Therefore, O Vidura, going unto king Yudhishthira at my command, bring thou soon
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इसलिये विदुर! तुम मेरी आज्ञासे आज राजा युधिष्ठिरके पास जाकर उन दुर्धर्ष कुन्तीकुमार युधिष्ठिरको यहाँ शीघ्र बुला ले आओ॥५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि द्यूतपर्वदल्लि युधिष्ठिरानयन ऎन्नुव ऐवत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

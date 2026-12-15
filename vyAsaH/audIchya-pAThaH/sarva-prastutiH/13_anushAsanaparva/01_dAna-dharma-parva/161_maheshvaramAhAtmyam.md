@@ -14,6 +14,11 @@ title_full = "161 भगवान् शंकरके माहात्म्
 
 भगवान् शङ्करके माहात्म्यका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु रुद्रन महात्मॆयन्नु मुंदुवरिसिदुदु (1-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "161 भगवान् शंकरके माहात्म्
 <details><summary>Ganguli</summary>
 
 "Vasudeva said, 'O mighty-armed Yudhishthira, listen to me as I recite to thee the many names of Rudra as also the high blessedness of that high-souled one.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “युधिष्ठिर! महाबाहो! बहुरूपनाद, बहुनामकनाद महात्म रुद्रन महाभाग्यवन्नु नन्निंद केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _भगवान् श्रीकृष्णने कहा—_ महाब
 The Rishis describe Mahadeva as Agni, and Sthanu, and Maheswara; as one-eyed, and three-eyed, of universal form, and Siva or highly auspicious.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महादेव महेश्वरनन्नु अग्नियॆंदू, एकाक्षनॆंदू, त्र्यंबकनॆंदू, स्थाणुवॆंदू, विश्वरूपनॆंदू मत्तु शिवनॆंदू करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वदन्त्यग्निं महादेवं तथा स्थाणुं महेश्वरम्।  
@@ -89,6 +104,11 @@ The Rishis describe Mahadeva as Agni, and Sthanu, and Maheswara; as one-eyed, an
 Brahmanas conversant with the Vedas say that that god has two forms. One of these is terrible, and the other mild and auspicious. Those two forms, again, are subdivided into many forms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदज्ञ ब्राह्मणरु आ देवनिगॆ ऎरडु तनुगळिवॆयॆंदु तिळिदिद्दारॆ. ऒंदु घोरा मत्तु इन्नॊंदु शिवा. इवुगळल्लि पुनः अनेक भेदगळिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वे तनू तस्य देवस्य वेदज्ञा ब्राह्मणा विदुः।  
@@ -112,6 +132,11 @@ Brahmanas conversant with the Vedas say that that god has two forms. One of thes
 <details><summary>Ganguli</summary>
 
 That form which is fierce and terrible is regarded as identical with Agni and Lightning and Surya. The other form which is mild and auspicious is identical with Righteousness and water and Chandramas. Then, again, it is said that half his body is fire and half is Soma (or the moon).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन उग्र घोर शरीरवु अग्नि, विद्युत् मत्तु भास्करन रूपगळल्लिवॆ. सौम्य शिवा शरीरवु धर्म, जल मत्तु चंद्रर रूपगळल्लिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -141,6 +166,17 @@ That form which is fierce and terrible is regarded as identical with Agni and Li
 That form of his which is mild and auspicious is said to be engaged in the practice of the Brahmacharya vow. The other form of his which is supremely terrible is engaged in all operations of destruction in the universe. Because he is great (Mahat) and the Supreme Lord of all (Iswara), therefore he is called Maheswara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अवन अर्ध आत्मवन्नु अग्नियॆंदु करॆयुत्तारॆ. अवन शिवा ऎंब इन्नॊंदु अर्धवु ब्रह्मचर्यवन्नु पालिसुत्तदॆ. [^bmr_13_146_146_1] [^bmr_13_146_146_2]
+
+[^bmr_13_146_146_1]: सोमोऽर्धं पुनरुच्यते।   (भारत दर्शन).
+
+[^bmr_13_146_146_2]: चरत्येका (भारत दर्शन).
+
+अवन घोरतम मूर्तियु जगत्तन्नु संहरिसुत्तदॆ. अवनल्लिरुव ईश्वरत्व मत्तु महत्वगळिंदागि अवनु महेश्वरनॆनिसिकॊंडिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मनोऽर्धं तु तस्याग्निः सोमोऽर्धं पुनरुच्यते।  
@@ -168,6 +204,11 @@ That form of his which is mild and auspicious is said to be engaged in the pract
 And since he burns and oppresses, is keen and fierce, and endued with great energy, and is engaged in eating flesh and blood and marrow, he is said to be Rudra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दहिसुवुदरिंद, तीक्ष्णनू, प्रतापवाननू, मांस-रक्तगळन्नु भुंजिसुववनू आदुदरिंद अवनन्नु रुद्र ऎंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यन्निर्दहति यत्तीक्ष्णो यदुग्रो यत् प्रतापवान्।  
@@ -191,6 +232,11 @@ And since he burns and oppresses, is keen and fierce, and endued with great ener
 <details><summary>Ganguli</summary>
 
 Since he is the foremost of all the deities, and since his dominion and acquisitions are very extensive, and since he protects the extensive universe, therefore he is called Mahadeva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळल्लि दॊड्डवनागिरुवुदरिंद, महत्वद विषयवन्नु हॊंदिरुवुदरिंद, मत्तु महाविश्ववन्नु संरक्षिरुत्तिरुवुदरिंद अवनन्नु महादेवनॆंदु करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -219,6 +265,13 @@ Since he is the foremost of all the deities, and since his dominion and acquisit
 Since he is of the form or colour of smoke, therefore he is called Dhurjati. Since by all his acts he performs sacrifices for all and seeks the good of every creature, therefore he is called Siva or the auspicious one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु नित्यवू सर्वरिगू सर्वकर्मगळिंद अभिवृद्धियन्नु माडुत्तिरुवनादुदरिंद मत्तु ऎल्ल मनुष्यरिगू कल्याणवन्ने बयसुववनादुदरिंद अवनन्नु शिवनॆंदु करॆयुत्तारॆ. [^bmr_13_146_146_3]
+
+[^bmr_13_146_146_3]: इदक्कॆ मॊदलु भारत दर्शनदल्लि ई ऒंदु श्लोकार्धवु अधिकवागिदॆ: धूम्ररूपं च यत्तस्य धूर्जटीत्यत उच्यते।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धूम्ररूपं च यत्तस्य धूर्जटीत्यत उच्यते।  
@@ -245,6 +298,13 @@ Since he is of the form or colour of smoke, therefore he is called Dhurjati. Sin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऊर्ध्वभागदल्लिद्दुकॊंडु प्राणोत्पत्ति मत्तु स्थितिगळन्नु नडॆसुवुदरिंद मत्तु नित्यवू स्थिरलिंगनागिरुवुदरिंद अवनन्नु स्थाणु ऎंदू करॆयुत्तारॆ. [^bmr_13_146_146_4]
+
+[^bmr_13_146_146_4]: प्राणान्नृणां स्थिरश्च यत्।   (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +336,13 @@ Since he is of the form or colour of smoke, therefore he is called Dhurjati. Sin
 <details><summary>Ganguli</summary>
 
 Staying above (in the sky) he burns the lives of all creatures and is, besides, fixed in a particular route from which he does not deviate. His emblem, again, is fixed and immovable for all time. He is, for these reasons, called Sthanu. He is also of multiform aspect. He is present, past, and future. He is mobile and immobile. For this he is called Vahurupa (of multiform aspect). The deities called Viswedevas reside in his body. He is, for this, called Viswarupa (of universal form).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूत-भविष्य-वर्तमानगळल्लि अनेक रूपद स्थावर-जंगमगळागि प्रकटवागुवुदरिंद अवनु बहुरूपनॆंदादनु.
+
+अवन जटॆयु धूम्रवर्णद्दागिरुवुदरिंद अवनन्नु धूर्जटी ऎंदु करॆयुत्तारॆ. समस्त देवतॆगळल्लियू वासिसुत्तिरुवुदरिंद अवनन्नु विश्वरूपनॆंदू करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -312,6 +379,11 @@ Staying above (in the sky) he burns the lives of all creatures and is, besides, 
 He is thousand-eyed; or, he is myriad-eyed; or, he has eyes on all sides and on every part of his body, His energy issues through his eyes. There is no end of his eyes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन कण्णुगळिंद तेजस्सु हॊरहॊम्मुत्तदॆ. अवन दृष्टिगॆ कॊनॆ ऎंबुदे इल्ल. आदुदरिंद अवनन्नु सहस्राक्ष, आयुताक्ष मत्तु सर्वतोक्षिमय ऎंदू करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्राक्षोऽयुताक्षो वा सर्वतोऽक्षिमयोऽपि वा।  
@@ -335,6 +407,11 @@ He is thousand-eyed; or, he is myriad-eyed; or, he has eyes on all sides and on 
 <details><summary>Ganguli</summary>
 
 Since he always nourishes all creatures and sports also with them, and since he is their lord or master, therefore he is called Pasupati (the lord of all creatures).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वरीतिगळल्लियू पशुगळन्नु पालिसुवुदरिंद मत्तु पशुगळॊंदिगॆ रमिसुवुदरिंद आ पशुगळिगॆ अधिपतियादवनन्नु पशुपतियॆंदु करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -362,6 +439,13 @@ Since he always nourishes all creatures and sports also with them, and since he 
 Since his emblem is always observant of the vow of Brahmacharya, all the worlds worship it accordingly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू ब्रह्मचर्यवन्नु परिपालिसिकॊंडु लिंगदल्लि स्थितनागिरुव अवन लोकवु महत्तरवादुदरिंद अवनन्नु महेश्वर ऎंदू करॆयुत्तारॆ. [^bmr_13_146_146_5]
+
+[^bmr_13_146_146_5]: महयत्यस्य लोकश्च प्रियं ह्येतन्महात्मनः।।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्येन ब्रह्मचर्येण लिङ्गमस्य यदा स्थितम्।  
@@ -385,6 +469,11 @@ Since his emblem is always observant of the vow of Brahmacharya, all the worlds 
 <details><summary>Ganguli</summary>
 
 This act of worship is said to gratify him highly. If there is one who worship him by creating his image, another who worships his emblem, the latter it is that attains to great prosperity for ever.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महात्मन विग्रहवन्नु मत्तु लिंगवन्नु पूजिसुववरल्लि नित्यवू लिंगवन्नु पूजिसुववनु महा श्रीयन्नु पडॆदुकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -416,6 +505,13 @@ The Rishis, the deities, the Gandharvas, and the Apsaras, worship that emblem of
 If his emblem is worshipped, Maheswara becomes highly gratified with the worshipper.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळू, देवतॆगळू, गंधर्व-अप्सरॆयरू कूड ऊर्ध्वमुखवागिरुव लिंगवन्ने अर्चिसुत्तारॆ.
+
+अवनन्नु लिंगदल्लि पूजिसुवुदरिंद महेश्वरनु संतुष्टनागुत्तानॆ. आ भक्तवत्सलनु प्रीतात्मनागि भक्तरिगॆ सुखवन्नु नीडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषयश्चापि देवाश्च गन्धर्वाप्सरसस्तथा ।  
@@ -441,6 +537,13 @@ If his emblem is worshipped, Maheswara becomes highly gratified with the worship
 <details><summary>Ganguli</summary>
 
 Affectionate towards his devotees, he bestows happiness upon them with a cheerful soul. This great god loves to reside in crematoria and there he burns and consumes all corpses. Those persons that perform sacrifices on such grounds attain at the end to those regions which have been set apart for heroes. Employed in his legitimate function, he it is That is regarded as the Death that resides in the bodies of all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ देवने नित्यवू श्मशानगळल्लि वासवागिरुत्तानॆ. अल्लि अवनन्नु पूजिसुववरु वीररु पडॆदुकॊळ्ळुव स्थानवन्नु पडॆयुत्तारॆ. [^bmr_13_146_146_6]
+
+[^bmr_13_146_146_6]: निर्दहन् (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -474,6 +577,13 @@ Affectionate towards his devotees, he bestows happiness upon them with a cheerfu
 He is, again, those breaths called Prana and Apana in the bodies of all embodied beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु प्राणिगळ शरीरगळल्लि विषमस्थ मृत्युवागिरुत्तानॆ. अवनु शरीरिगळ शरीरगळल्लि प्राण-अपान वायुवागियू इरुत्तानॆ. [^bmr_13_146_146_7]
+
+[^bmr_13_146_146_7]: विषयस्थः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विषयस्थः शरीरेषु स मृत्युः प्राणिनामिह।  
@@ -493,6 +603,11 @@ He is, again, those breaths called Prana and Apana in the bodies of all embodied
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ अनेक घोर दीप्त रूपगळन्नु लोकदल्लि जनरु पूजिसुत्तारॆ. विद्वांस ब्राह्मणरु आ रूपगळन्नु तिळिदिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -517,6 +632,13 @@ He is, again, those breaths called Prana and Apana in the bodies of all embodied
 <details><summary>Ganguli</summary>
 
 He has many blazing and terrible forms. All those forms are worshipped in the world and are known to Brahmanas possessed of knowledge. Amongst the gods he has many names all of which are fraught with grave import. Verily, the meanings of those names are derived from either his greatness or vastness, or his feats, or his conduct.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन महत्व, विभुत्व मत्तु कर्मगळन्नु यथार्थवागि सूचिसुव अनेक नामधेयगळु वेदगळल्लिवॆ. [^bmr_13_146_146_8]
+
+[^bmr_13_146_146_8]: देवेषु (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -544,6 +666,13 @@ He has many blazing and terrible forms. All those forms are worshipped in the wo
 The Brahmanas always recite the excellent Sata-rudriya in his honour, that occurs in the Vedas as also that which has been composed by Vyasa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेददल्लिरुव इवन उत्तम शतरुद्रीयवन्नु विप्ररु तिळिदिरुत्तारॆ. व्यासनू ई महात्मन स्तुतिगैदिद्दानॆ. [^bmr_13_146_146_9]
+
+[^bmr_13_146_146_9]: व्यासेनोक्तं (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदे चास्य विदुर्विप्राः शतरुद्रीयमुत्तमम्।  
@@ -569,6 +698,11 @@ The Brahmanas always recite the excellent Sata-rudriya in his honour, that occur
 Verily, the Brahmanas and Rishis call him the eldest of all beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु सर्वलोकगळिगू नीडुववनु. ई महा विश्ववु अवने ऎंदु हेळुत्तारॆ. ब्राह्मणरु मत्तु इतर ऋषिगळु अवनन्नु ज्येष्ठभूतनॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रदाता सर्वलोकानां विश्वं चाप्युच्यते महत्।  
@@ -592,6 +726,11 @@ Verily, the Brahmanas and Rishis call him the eldest of all beings.
 <details><summary>Ganguli</summary>
 
 He is the first of all the deities, and it was from his mouth that he created Agni. That righteous-souled deity, ever willing to grant protection to all, never gives up his suppliants.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवनु देवतॆगळल्लिये प्रथमनु. इवन मुखदिंद अग्नियु हुट्टिदनु. ग्रहगळ बहुविधद बाधॆगॊळगाद प्राणिगळन्नु इवन्नु दुःखदिंद पारुमाडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -620,6 +759,13 @@ He is the first of all the deities, and it was from his mouth that he created Ag
 He would much rather abandon his own life-breaths and incur all possible afflictions himself.
 
 Long life, health and freedom from disease, affluence, wealth, diverse kinds of pleasures and enjoyments, are conferred by him, and it is he also who snatches them away.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुण्यात्मनू शरण्यनू आद अवनु शरणागतरिगॆ मोक्षवन्नीयुत्तानॆ. अवरिगॆ आयुरारोग्यवन्नू ऐश्वर्यवन्नू मत्तु बेकादष्टु पुष्कल वित्तवन्नू नीडुत्तानॆ. [^bmr_13_146_146_10]
+
+[^bmr_13_146_146_10]: विमुंचति न (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -654,6 +800,11 @@ Long life, health and freedom from disease, affluence, wealth, diverse kinds of 
 The lordship and affluence that one sees in Sakra and the other deities are, verily his. It is he who is always engaged in all that is good and evil in the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु मनुष्यरिगॆ कॊडुत्तानॆ मत्तु पुनः हिंतॆगॆदुकॊळ्ळुत्तानॆ. शक्रादि देवतॆगळल्लिरुव ऐश्वर्यवू अवनद्दे ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्रादिषु च देवेषु तस्यैश्वर्यमिहोच्यते ॥ २७ ॥  
@@ -683,6 +834,13 @@ The lordship and affluence that one sees in Sakra and the other deities are, ver
 <details><summary>Ganguli</summary>
 
 In consequence of his fullest control over all objects of enjoyment he is called Iswara (the Supreme Lord or Master). Since, again, he is the master of the vast universe, he is called Maheswara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु नित्यवू अधिकनु. त्रैलोक्यद शुभाशुभ कर्मगळिगू ऐश्वर्यगळिगू मत्तु कामनॆगळिगू अवने ईश्वरनॆंदु पुनः हेळुत्तारॆ. [^bmr_13_146_146_11]
+
+[^bmr_13_146_146_11]: स एव व्यापृतो (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -716,6 +874,11 @@ In consequence of his fullest control over all objects of enjoyment he is called
 The whole universe is pervaded by him in diverse forms. It is that deity whose mouth roars and burns the waters of the sea in the form of the huge mare's head!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महालोकद ईश्वरनागिरुवुदरिंद अवनु महेश्वरनू कूड. अनेक विविध रूपगळिंद अवनु ई जगत्तन्नु व्यापिसिकॊंडिद्दानॆ. समुद्रदल्लिरुव वडवामुखवू आ देवनद्दे मुखवु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुभिर्विविधै रूपैर्विश्वं व्याप्तमिदं जगत्।  
@@ -725,6 +888,11 @@ The whole universe is pervaded by him in diverse forms. It is that deity whose m
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उन्होंने नाना प्रकारके बहुसंख्यक रूपोंद्वारा इस सम्पूर्ण लोकको व्याप्त कर रखा है। उन महादेवजीका जो मुख है, वही समुद्रमें वडवानल है॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि महेश्वरमाहात्म्य ऎन्नुव नूरानल्वत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

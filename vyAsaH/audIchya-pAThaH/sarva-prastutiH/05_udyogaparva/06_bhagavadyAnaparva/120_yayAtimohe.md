@@ -14,6 +14,11 @@ title_full = "120 माधवीका वनमें जाकर तप क�
 
 माधवीका वनमें जाकर तप करना तथा ययातिका स्वर्गमें जाकर सुखभोगके पश्चात् मोहवश तेजोहीन होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ययातियु स्वयंवरक्कॆंदु मगळन्नु तपोवनवॊंदक्कॆ करॆतरलु माधवियु वनवन्ने वरनन्नागि वरिसि वनगळल्लि हरिणगळॊडनॆ जिंकॆयंतॆये संचरिसिकॊंडु, विपुल धर्म मत्तु ब्रह्मचर्यदिंद मृगचारिणिय जीवनवन्नु नडॆसिदुदु (1-11). बहुसहस्रवर्षगळ नंतर स्वर्गवन्नु सेरिद्द ययातियु ऎल्ल नररन्नू, देवतॆगळन्नू, ऋषिगणगळन्नू अपमानिसिदुदर परिणामदिंद ओजस्सिल्लदवनादुदु (12-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "120 माधवीका वनमें जाकर तप क�
 <details><summary>Ganguli</summary>
 
 "Narada said, 'King Yayati then, desirous again of disposing of his daughter in Swayamvara, went to a hermitage on the confluence of the Ganga and the Yamuna, taking Madhavi with him on a chariot, her person decked with garlands of flowers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “अनंतर राजनु पुनः अवळ स्वयंवरवन्नु माडलु बयसि माधवियन्नु मालॆ-गॆज्जॆगळिंद अलंकरिसि, रथदल्लि कुळ्ळिरिसिकॊंडु, गंगा-यमुना संगमदल्लि ऒंदु आश्रमपदवन्नु तलुपिदनु. पुरु-यदुगळीर्वरू आश्रमक्कॆ तंगियन्नु हिंबालिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -94,6 +104,11 @@ And both Puru and Yadu followed their sister to that sacred asylum.
 And in that spot was assembled a vast concourse of Nagas and Yakshas and human beings, of Gandharvas and animals and birds, and of dwellers of mountains and trees and forests, and of many inhabitants of that particular province. And the woods all around that asylum were filled with numerous Rishis resembling Brahman himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि नाग, यक्ष, मनुष्य, पक्षि, जिंकॆगळु, शैल, द्रुम, वनौकसर समागमवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नागयक्षमनुष्याणां गन्धर्वमृगपक्षिणाम् ।  
@@ -113,6 +128,11 @@ And in that spot was assembled a vast concourse of Nagas and Yakshas and human b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ वनवु नाना पुरुषर मत्तु देशगळ राजरुगळिंद तुंबिहोगित्तु. ब्रह्मकल्प ऋषिगळू अल्लि सेरिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -137,6 +157,11 @@ And in that spot was assembled a vast concourse of Nagas and Yakshas and human b
 <details><summary>Ganguli</summary>
 
 And while the selection had commenced of husband, that maiden of the fairest complexion, passing over all the bridegrooms there assembled, selected the forest as her lord.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ ऎल्ल वररन्नू परिचयिसिद नंतर आ वरवर्णिनियु वररॆल्लरन्नू दाटि वनवन्नु वरनन्नागि वरिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -169,6 +194,11 @@ And while the selection had commenced of husband, that maiden of the fairest com
 Descending from her chariot and saluting all her friends, the daughter of Yayati went into the forest which is always sacred, and devoted herself to ascetic austerities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ययातिय मगळु कन्यॆयु रथदिंदिळिदु, बंधुगळिगॆ नमस्करिसि पुण्य वनक्कॆ तॆरळि तपस्सन्नु तपिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवतीर्य रथात् कन्या नमस्कृत्य च बन्धुषु।  
@@ -188,6 +218,11 @@ Descending from her chariot and saluting all her friends, the daughter of Yayati
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उपवास, विविध दीक्षानियमगळिंद तन्नन्नु हगुरवागिसिकॊंडु अवळु मृगचारिणियादळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +258,11 @@ Descending from her chariot and saluting all her friends, the daughter of Yayati
 <details><summary>Ganguli</summary>
 
 Reducing her body by means of fasts of various kinds and religious rites and rigid vows, she adopted the deer's mode of life And subsisting upon soft and green grass-blades, resembling the sprouts of lapis lazuli and which were both bitter and sweet to the taste, and drinking the sweet, pure, cool, crystal, and very superior water of sacred mountain-streams, and wandering with the deer in forests destitute of lions and tigers, in deserts free from forest-conflagration, and in thick woods, that maiden, leading the life of a wild doe, earned great religious merit by the practice of Brahmacharya austerities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैडूर्यदंतिरुव मृदुवाद हसिरु, चप्पॆ-सिहियागिरुव चिगुरुगळन्नु मेयुत्ता; हरियुत्तिरुव पुण्य, रुचिकर, शुद्ध शीत विमल नदिगळ नीरन्नु कुडियुत्ता; जिंकॆये राजनागिरुव, सिंहवु इल्लदिरुव, दावाग्निगळिंद मुक्तवाद, शून्य गहन वनगळल्लि हरिणगळॊडनॆ जिंकॆयंतॆये वनदल्लि संचरिसिकॊंडु, विपुल धर्म मत्तु ब्रह्मचर्यदिंद संवृतळागि नडॆदुकॊंडळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -273,6 +313,11 @@ Reducing her body by means of fasts of various kinds and religious rites and rig
 '(Meanwhile) king Yayati, following the practice of kings before him, submitted to the influence of Time, after having lived for many thousands of years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ययातियू कूड हिंदिन राजरंतॆ नडॆदुकॊंडु बहळ साविर वर्षगळ नंतर कालधर्मक्कॊळगादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ययातिरपि पूर्वेषां राज्ञां वृत्तमनुष्ठितः।  
@@ -309,6 +354,11 @@ Reducing her body by means of fasts of various kinds and religious rites and rig
 The progeny of two of his sons--those foremost of men--Puru and Yadu, multiplied greatly, and in consequence thereof, Nahusha's son won great respect both in this and the other world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरोत्तमराद पुरु मत्तु यदु इब्बरू ऎरडु वंशगळन्नु बॆळॆयिसि ई लोक मत्तु परलोक ऎरडरल्लियू नाहुषन हॆसरन्नु प्रतिष्ठापिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूरुर्यदुश्च द्वौ वंशे वर्धमानौ नरोत्तमौ।  
@@ -333,6 +383,11 @@ The progeny of two of his sons--those foremost of men--Puru and Yadu, multiplied
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरपति ययाति नृपति विभुवु स्वर्गवन्नु सेरि महर्षिगळंतॆ स्वर्गद अग्र फलगळन्नु भोगिसि मॆरॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +414,11 @@ The progeny of two of his sons--those foremost of men--Puru and Yadu, multiplied
 <details><summary>Ganguli</summary>
 
 O monarch, dwelling in heaven, king Yayati, resembling a great Rishi, became an object of much regard, and enjoyed the highest fruits of those regions. And after many thousands of years had passed away in great happiness, on one occasion while seated among the illustrious royal sages and great Rishis, king Yayati, from folly, ignorance, and pride, mentally disregarded all the gods and Rishis, and all human beings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बहुवर्षसहस्रगळु बहुगुणगळल्लि कळॆयलु, राजर्षिगळु मत्तु महर्षिगळॊंदिगॆ कुळितुकॊंडिरुवाग, ययातियु बुद्धिमूढनागि, विस्मयदिंद आवेशगॊंडु, ऎल्ल नररन्नू, देवतॆगळन्नू, ऋषिगणगळन्नू अपमानिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -396,6 +456,11 @@ O monarch, dwelling in heaven, king Yayati, resembling a great Rishi, became an 
 Thereat the divine Sakra--the slayer of Vala--at once read his heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु बलनिषूदन देव शक्रनु अर्थमाडिकॊंडनु. अवनू मत्तु राजर्षिगळॆल्लरू “धिक्कार! धिक्कार!” ऎंदु हेळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तं बुबुधे देवः शक्रो बलनिषूदनः।  
@@ -415,6 +480,11 @@ Thereat the divine Sakra--the slayer of Vala--at once read his heart.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नहुषात्मजनन्नु नोडि अवरल्लि संशयवुंटायितु: “इवनु यारु? यार राज? हेगॆ स्वर्गक्कॆ आगमिसिदनु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -439,6 +509,11 @@ Thereat the divine Sakra--the slayer of Vala--at once read his heart.
 <details><summary>Ganguli</summary>
 
 And those royal sages also addressed him saying, 'Fie, fie.' And beholding the son of Nahusha, the questions were asked, 'Who is this person? What king's son is he? Why is he in heaven? By what acts hath he won success? Where did he earn ascetic merit? For what hath he been known here? Who knoweth him?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याव कर्मगळिंद इवनु सिद्धनादनु? ऎल्लिंद तपोबलवन्नु पडॆदनु? स्वर्गदल्लि इवनु हेगॆ परिचितनागिद्दानॆ? यारु इवनन्नु बल्लरु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -466,6 +541,11 @@ And those royal sages also addressed him saying, 'Fie, fie.' And beholding the s
 The dwellers of heaven, thus speaking of-that monarch, asked one another these questions about Yayati, that ruler of men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ स्वर्गवासि राजरु नृपति ययातिय कडॆ नोडि अन्योन्यरन्नु केळि विचारिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विचारयन्तस्ते राजानं स्वर्गवासिनः।  
@@ -485,6 +565,11 @@ The dwellers of heaven, thus speaking of-that monarch, asked one another these q
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नूरारु विमानपालकरु, स्वर्गद्वार रक्षकरु, मत्तु आसनपालकरु “इवनु नमगॆ गॊत्तिल्ल!” ऎंदु हेळिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -511,6 +596,11 @@ The dwellers of heaven, thus speaking of-that monarch, asked one another these q
 And hundreds of heaven's charioteers, and hundreds of those that kept heaven's gates, and of those what were in charge of heaven's seats, thus questioned, all answered, 'We do not know him.' And the minds of all were temporarily clouded, so that none recognised the king and thereupon the monarch was soon divested of his splendour.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लर ज्ञानवु मसुकागित्तु मत्तु यारू आ नृपनन्नु गुरुतिसलिल्ल. मुहूर्त मात्रदल्लि आ नृपनु ओजस्सिल्लदवनागिबिट्टिद्दनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे ते ह्यावृतज्ञाना नाभ्यजानन्त तं नृपम्।  
@@ -520,6 +610,11 @@ And hundreds of heaven's charioteers, and hundreds of those that kept heaven's g
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उन सबके ज्ञानपर पर्दा पड़ गया था; अतः वे उन राजाको नहीं पहचान सके। फिर तो दो ही घड़ीमें राजा ययातिका तेज नष्ट हो गया॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि गालवचरितॆयल्लि ययातिमोहदल्लि नूराहदिनॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

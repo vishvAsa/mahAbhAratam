@@ -22,6 +22,11 @@ title_full = "026 दल्भपुत्र बकका युधिष्ठ
 
 दल्भपुत्र बकका युधिष्ठिरको ब्राह्मणोंका महत्त्व बतलाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बक दाल्भ्यनु युधिष्ठिरनिगॆ ब्राह्मणत्व मत्तु क्षत्रियत्वगळ मिलनद कुरितु उपदेशिसुवुदु (1-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "026 दल्भपुत्र बकका युधिष्ठ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महात्म पांडवरु द्वैतवनदल्लि वासिसुत्तिरलु आ महारण्यवु ब्राह्मणर गुंपिनिंद तुंबिकॊंडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -62,6 +72,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मलोकद समनागिद्द आ द्वैतवन सरोवरवु सततवू ऎल्लकडॆयिंदलू पुण्य ब्रह्मघोषद शब्धद गुंगिनिंद तुंबिकॊंडित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईर्यमाणेन सततं ब्रह्मघोषेण सर्वशः।  
@@ -85,6 +100,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "While the illustrious son of Pandu continued to dwell in the Dwaita woods, that great forest became filled with Brahmanas. And the lake within that forest, ever resounding with Vedic recitations, became sacred like a second region of Brahma. And the sounds of the Yajus, the Riks, the Samas, and other words uttered by the Brahmanas, were exceedingly delightful to hear.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लॆडॆयू यजुष, सुंदर साम मत्तु गद्यगळ उच्छारण गायनगळ हृदयंगम निस्वनवु केळिबरुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -117,6 +137,11 @@ Vaisampayana said, "While the illustrious son of Pandu continued to dwell in the
 And the Vedic recitations of the Brahmanas mingling with the twang of bows of the sons of Pritha, produced a union of the Brahmana and Kshatriya customs that was highly beautiful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवर धनुस्सिन घोष मत्तु धीमंत ब्राह्मणर ब्रह्मघोष इवॆरडू ब्राह्मण मत्तु क्षत्रियर संघटनॆयंतॆ तोरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्याघोषश्चैव पार्थानां ब्रह्मघोषश्च धीमताम्।  
@@ -140,6 +165,13 @@ And the Vedic recitations of the Brahmanas mingling with the twang of bows of th
 <details><summary>Ganguli</summary>
 
 And one evening the Rishi Vaka of the Dalvya family addressed Yudhishthira, the son of Kunti seated in the midst of the Rishis, saying, 'Behold, O chief of the Kurus, O son of Pritha, the homa time is come of these Brahmanas devoted to ascetic austerities, the time when the (sacred) fires have all been lit up!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग संध्यासमयदल्लि कौंतेयरन्नु सुत्तुवरॆदु ऋषिगळु कुळितुकॊंडिरलु बक दाल्भ्यनु[^bmr_03_027_27_1] धर्मराज युधिष्ठिरनन्नु उद्देशिसि हेळिदनु.
+
+[^bmr_03_027_27_1]: बक दाल्भ्यन चरित्रॆयु मुंदॆ शल्यपर्वद अध्याय 40 रल्लि बरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -172,6 +204,11 @@ And one evening the Rishi Vaka of the Dalvya family addressed Yudhishthira, the 
 These all, of rigid vows, protected by thee, are performing the rites of religion in this sacred region!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पार्थ! कुरुश्रेष्ठ! तपस्वि ब्राह्मणर उरियुत्तिरुव अग्नियल्लि होमगळन्नु माडुव वेळॆयु प्राप्तियायितु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य द्वैतवने पार्थ ब्राह्मणानां तपस्विनाम्।  
@@ -199,6 +236,11 @@ These all, of rigid vows, protected by thee, are performing the rites of religio
 The descendants of Bhrigu and Angiras, along with those of Vasishta and Kasyapa, the illustrious sons of Agastya, the offspring of Atri all of excellent vows, in fact, all the foremost Brahmanas of the whole, are now united with thee!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न रक्षणॆगॆंदु धृतव्रतरागिरुव ई भृगुगळु, अंगिरसरु, वासिष्ठरु, काश्यपरु, आगस्त्यरु, महाभाग आत्रेयरु इवरॆल्ल उत्तमव्रतरु जगत्तिन श्रेष्ठ ब्राह्मणरु निन्नॊडनॆ सेरि पुण्य धर्मगळल्लि नडॆयुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चरन्ति धर्मं पुण्येऽस्मिंस्त्वया गुप्ता धृतव्रताः।  
@@ -224,6 +266,11 @@ The descendants of Bhrigu and Angiras, along with those of Vasishta and Kasyapa,
 <details><summary>Ganguli</summary>
 
 Listen, O son of the Kuru race born of Kunti, thyself with thy brothers, to the words I speak to thee!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! कौंतेय! कौरव! ईग नानु निनगॆ हेळुव मातुगळन्नु एकाग्रचित्तनागि निन्न सहोदररॊंदिगॆ केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -256,6 +303,11 @@ Listen, O son of the Kuru race born of Kunti, thyself with thy brothers, to the 
 As are aided by the wind consumeth the forest, so Brahma energy mingling with Kshatriya energy, and Kshatriya might mingling with Brahma power, might, when they gathered force, consume all enemies! O child, he should never desire to be without Brahmanas who wisheth to subdue this and the other world for length of days!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मवु क्षात्रत्ववन्नु सेरि क्षात्रत्व मत्तु ब्राह्मणत्व ऎरडू ऒट्टिगे बॆंकि मत्तु गाळि वनवन्नु हेगॆ सुडुत्तवॆयो हागॆ शत्रुगळन्नु सुट्टुहाकुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्म क्षत्रेण संसृष्टं क्षत्रं च ब्रह्मणा सह।  
@@ -281,6 +333,11 @@ As are aided by the wind consumeth the forest, so Brahma energy mingling with Ks
 <details><summary>Ganguli</summary>
 
 Indeed, a king slayeth his enemies having obtained a Brahmana conversant, with religion and worldly affairs and freed from passion and folly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! ईगिन मत्तु मुंदिन लोकगळन्नु गॆल्ललु बयसुवॆयादरॆ, ब्राह्मणरन्नु बिट्टु इरलु इच्छिसबेड. धर्मार्थगळन्नु तिळिदु तन्न गॊंदलवन्नु तॊडॆदुहाकिद, विनीत द्विजरन्नु पडॆदु नृपनु तन्न स्पर्धिगळन्नु (ऎदुराळिगळन्नु) तॆगॆदुहाकुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -313,6 +370,11 @@ Indeed, a king slayeth his enemies having obtained a Brahmana conversant, with r
 <details><summary>Ganguli</summary>
 
 King Vali cherishing his subjects practised those duties that lead to salvation, and knew not of any other means in this world than Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रजापालनॆयिंद संपादिसिद अति श्रीमंत मत्तु धार्मिक बलियु लोकदल्लि द्विजरल्लदे बेरॆ यारद्दू मॊरॆ होगलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -352,6 +414,11 @@ King Vali cherishing his subjects practised those duties that lead to salvation,
 <details><summary>Ganguli</summary>
 
 It was for this that all the desires of Virochana's son, the Asura (Vali), were ever gratified, and his wealth was ever inexhaustible.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विरोचनन असुर मगनिगॆ काम सुखद कॊरतॆयिरलिल्ल मत्तु संपत्तु कडिमॆयायितॆंदिरलिल्ल. ब्राह्मणरन्नु कूडिकॊंडु भूमियन्नु पडॆदुकॊंडनु मत्तु अवरिगॆ कॆट्टदन्नु माडिदागलॆल्ला दुःखक्कॊळगादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -395,6 +462,11 @@ It was for this that all the desires of Virochana's son, the Asura (Vali), were 
 Having obtained the whole earth through the aid of the Brahmanas, he met with destruction when he began to practise wrong on them!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरन्नु सत्करिसदे इद्दरॆ ई भूमियु द्वितीयवर्णदवरन्नु (क्षत्रियरन्नु) बहळ समयदवरॆगॆ प्रीतिसुवुदिल्ल. आदरॆ नय-विनीतियिंद कूडिद ब्राह्मणनु यारिगॆ कलिसुत्तानो अवनिगॆ समुद्रदिंद सुत्तुवरॆद ई भूमियु तलॆबागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाब्राह्मणं भूमिरियं सभूति-  
@@ -426,6 +498,11 @@ Having obtained the whole earth through the aid of the Brahmanas, he met with de
 <details><summary>Ganguli</summary>
 
 This earth with her wealth never adoreth long as her lord a Kshatriya living without a Brahmana! The earth, however, girt by the sea, boweth unto him who is ruled by a Brahmana and taught his duties by him! Like an elephant in battle without his driver, a Kshatriya destitute of Brahmanas decreaseth in strength!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संग्रामदल्लि मावुतन नियंत्रणवन्नु कळॆदुकॊंड आनॆय सामर्थ्यवु हेगो हागॆ ब्राह्मणरन्नु कळॆदुकॊंड क्षत्रियन बलवु क्षीणिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -463,6 +540,11 @@ This earth with her wealth never adoreth long as her lord a Kshatriya living wit
 The Brahmana's sight is without compare, and the Kshatriya's might also is unparalleled. When these combine, the whole earth itself cheerfully yieldeth to such a combination. As fire becoming mightier with the wind consumeth straw and wood, so kings with Brahmanas consume all foes! An intelligent Kshatriya, in order to gain what he hath not, and increase what he hath, should take counsel of Brahmanas!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरल्लि अनुपम दृष्टियिदॆ मत्तु क्षत्रियरल्लि अप्रतिम बलविदॆ. इवरिब्बरू ऒट्टिगे नडॆदाग लोकवु संतोषगॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मण्यनुपमा दृष्टिः क्षात्रमप्रतिमं बलम्।  
@@ -488,6 +570,11 @@ The Brahmana's sight is without compare, and the Kshatriya's might also is unpar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महा अग्नियु गाळियु बीसुवुदरिंद हेगॆ वनवन्नु सुट्टुहाकुत्तदॆयो हागॆ ब्राह्मणरु जॊतॆगिरुव राजनु रिपुगळन्नु सुट्टुहाकुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा हि सुमहानग्निः कक्षं दहति सानिलः।  
@@ -507,6 +594,11 @@ The Brahmana's sight is without compare, and the Kshatriya's might also is unpar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लदिरुवुदन्नु पडॆयलु मत्तु इद्दुदन्नु हॆच्चिसिकॊळ्ळलु बुद्धिवंतनु ब्राह्मणर सलहॆयन्नु पडॆदु अदरंतॆ नडॆयबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -552,6 +644,11 @@ The Brahmana's sight is without compare, and the Kshatriya's might also is unpar
 Therefore, O son of Kunti, for obtaining what thou hast not and increasing what thou hast, and spending what thou hast on proper objects and persons, keep thou with thee a Brahmana of reputation, of a knowledge of the Vedas, of wisdom and experience!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दॊरॆयदिरुवुदन्नु पडॆयलु, पडॆदुदन्नु वृद्धिगॊळिसलु, मत्तु सरियाद दारियन्नु हिडियलु यशस्विनियू, वेदविदनू, बहुश्रुतनू, विपश्चितनू आद ब्राह्मणनॊंदिगॆ जीविसिबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलब्धलाभाय च लब्धवृद्धये  
@@ -589,6 +686,11 @@ Therefore, O son of Kunti, for obtaining what thou hast not and increasing what 
 O Yudhishthira. Thou hast ever highly regarded the Brahmanas. It is for this that thy fame is great and blazeth in the three worlds!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! ब्राह्मणरॊंदिगॆ निन्न नडतॆयु यावागलू उत्तमवागिये इदॆ. आदुदरिंद निन्न यशस्सु सर्वलोकगळल्लियू बॆळगुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणेषूत्तमा वृत्तिस्तव नित्यं युधिष्ठिर।  
@@ -622,6 +724,11 @@ O Yudhishthira. Thou hast ever highly regarded the Brahmanas. It is for this tha
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, "Then all those Brahmanas who were with Yudhishthira worshipped Vaka of the Dalvya race, and having heard him praise Yudhishthira became highly pleased.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु ई रीति युधिष्ठिरनन्नु हॊगळलु संतोषगॊंड ब्राह्मणरॆल्लरू बक दाल्भ्यनन्नु हॊगळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -661,6 +768,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And Dwaipayana and Narada and Jamadagnya and Prithusravas; and Indradyumna and Bhalaki and Kritachetas and Sahasrapat; and Karnasravas and Munja and Lavanaswa and Kasyapa; and Harita and Sthulakarana and Agnivesya and Saunaka; and Kritavak and Suvakana Vrihadaswa and Vibhavasu; and Urdharetas and Vrishamitra and Suhotra and Hotravahana; these and many other Brahmanas of rigid vows then adored Yudhishthira like Rishis adoring Purandara in heaven!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्वैपायन, नारद, जामदग्न्य, पृथुश्रव, इंद्रद्युम्न, भालुकि, कृतचेत, सहस्रपाद, कर्णश्रव, मुंज, अग्निवेश, शौनक, ऋत्विक, सुवाक्, बृहदश्व, ऋतावसु, ऊर्ध्वरेत, वृषामित्र, सुहोत्र, होत्रवाहन, इवरु मत्तु इतर बहळष्टु संशितव्रत ब्राह्मण ऋषिगळु पुरंदरनन्नु हेगो हागॆ आजातशत्रुवन्नु सत्करिसिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वैपायनो नारदश्च जामदग्न्यः पृथुश्रवाः।  
@@ -676,6 +788,11 @@ And Dwaipayana and Narada and Jamadagnya and Prithusravas; and Indradyumna and B
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 द्वैपायन व्यास, नारद, परशुराम, पृथुश्रवा, इन्द्रद्युम्न, भालुकि, कृतचेता, सहस्रपात्, कर्णश्रवा, मुंज, लवणाश्व, काश्यप, हारीत, स्थूणकर्ण, अग्निवेश्य, शौनक, कृतवाक्, सुवाक्, बृहदश्व, विभावसु, ऊर्ध्वरेता, वृषामित्र, सुहोत्र तथा होत्रवाहन—ये सब ब्रह्मर्षि तथा राजर्षिगण और दूसरे कठोर व्रतका पालन करनेवाले बहुत-से ब्राह्मण अजातशत्रु युधिष्ठिरका उसी प्रकार आदर करते थे, जैसे महर्षि लोग देवराज इन्द्रका॥२२—२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि कैरातपर्वदल्लि द्वैतवनप्रवेशदल्लि इप्पत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

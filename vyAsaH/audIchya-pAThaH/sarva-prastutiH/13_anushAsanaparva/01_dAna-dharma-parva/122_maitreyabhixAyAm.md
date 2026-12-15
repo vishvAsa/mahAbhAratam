@@ -14,6 +14,11 @@ title_full = "122 व्यास-मैत्रेय-संवाद—तप
 
 व्यास-मैत्रेय-संवाद—तपकी प्रशंसा तथा गृहस्थके उत्तम कर्तव्यका निर्देश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दान-वेदाध्ययनगळॊंदिगॆ तपस्सिन महत्ववन्नु व्यासनु तिळिसिदुदु (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "122 व्यास-मैत्रेय-संवाद—तप
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Thus addressed, the holy one replied unto Maitreya, saying 'by good luck, thou art endued with knowledge.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हीगॆ हेळलु भगवान् व्यासनु मैत्रेयनिगॆ हेळिदनु: “नीनु ई ऎल्ल विषयगळन्नू हीगॆये तिळिदुकॊंडिरुवुदु सौभाग्यवे सरि. भाग्यद कारणदिंदले निनगॆ इंतह बुद्धियुंटागिदॆ. लोकदल्लि जनरु उत्तम गुणगळिरुववरन्ने यावागलू प्रशंसिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदृष्टवशात् रूप, वयस्सु मत्तु संपत्तुगळ अभिमानवु निन्न मेलॆ याव विधद प्रभाववन्नू बीरिल्ल. इदु देवतॆगळ अनुग्रहवे आगिदॆ ऎन्नुवुदरल्लि संशयविल्ल. नानीग दानक्किंतलू विशेषवाद धर्मवन्नु हेळुत्तेनॆ. केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +113,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 By good luck, thy understanding is of this kind! They that are good highly applaud all righteous attributes. That personal beauty and youth and prosperity do not succeed in overwhelming thee is due to good luck. This favour done to thee is due to the kindness of the deities. Listen to me as I discourse to thee upon what is even superior (in efficacy) to gift. Whatever scriptures and religious treatises there are, whatever (righteous) inclinations are observable in the world, they have flowed in their due order, agreeably with the lead of the Vedas, according to their due order.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई जगत्तिनल्लि ऎष्टु शास्त्रगळिवॆयो मत्तु ऎष्टु बगॆय प्रवृत्तिगळिवॆयो अवॆल्लवू वेदवन्ने पुरस्करिसि यथाक्रमवागि प्रचलितवागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् ते भृशतरं दानाद् वर्तयिष्यामि तच्छृणु ॥ ३ ॥  
@@ -132,6 +152,11 @@ By good luck, thy understanding is of this kind! They that are good highly appla
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नानु दानवन्नु प्रशंसिसुत्तेनॆ. नीनु तपस्सन्नू ज्ञानवन्नू प्रशंसिसुत्तीयॆ. तपस्सु पवित्रवादुदु. तपस्सु वेद मत्तु स्वर्गक्कॆ साधनवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं दानं प्रशंसामि भवानपि तपःश्रुते।  
@@ -157,6 +182,11 @@ By good luck, thy understanding is of this kind! They that are good highly appla
 Following them I applaud gift.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपस्सु मत्तु वेदविद्यॆयिंद मनुष्यनु महत्त्ववन्नु पडॆयुत्तानॆंदु केळिद्देवॆ. नानाविधद पापगळन्नू तपस्सिनिंदले होगलाडिसिकॊळ्ळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसा महदाप्नोति विद्यया चेति नः श्रुतम्।  
@@ -176,6 +206,11 @@ Following them I applaud gift.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव याव उद्देशदिंद मनुष्यनु तपस्सन्नु तपिसुत्तानो अवॆल्लवन्नू वेदपारग ब्राह्मणनु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -197,6 +232,11 @@ Following them I applaud gift.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदरॊंदिगॆ संबंधवन्नु कल्पिसिकॊळ्ळलु साध्यवागुवुदिल्लवो अदरॊडनॆ संबंधवन्नु तपस्सिनिंदले कल्पिसिकॊळ्ळबहुदु. ऎदुरिसलु साध्यवागदे इरुवववन्नु तपस्सिनिंद ऎदुरिसबहुदु. दुर्लभवादुदन्नु तपस्सिनिंद पडॆदुकॊळ्ळबहुदु. दाटलु साद्यवागदे इरुवुदन्नू तपस्सिनिंद दाटबहुदु. ऎल्लवू तपस्सिनिंदले साध्यवागुत्तवॆ. आदुदरिंद तपस्से बलवत्तरवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुरन्वयं दुष्प्रधर्षं दुरापं दुरतिक्रमम्।  
@@ -216,6 +256,11 @@ Following them I applaud gift.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुरापानमाडिद, दुर्दानगळन्नु स्वीकरिसुव, अथवा कळ्ळनु, भ्रूणहत्यॆयन्नु माडिद मत्तु गुरुपत्नियॊडनॆ कूडिद पापिष्ठरॆल्लरू कूड तपस्सिनिंद पापमुक्तरागि संसारसागरवन्नु दाटुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +287,11 @@ Following them I applaud gift.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वविद्यावंतनन्नु चक्षुष्मंतनॆंदु करॆयुत्तारॆ. हागॆये तपस्वियु ऎंथवने आगिद्दरू अवनन्नु नेत्रवंतनॆंदु हेळुत्तारॆ. बहुश्रुतनिगू तपस्विगू सदा नमस्करिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वविद्यस्तु चक्षुष्मानपि यादृशतादृशम् ।  
@@ -267,6 +317,11 @@ Following them I applaud gift.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वेदवन्ने धनवन्नागि हॊंदिरुववरु मत्तु तपस्विगळॆल्लरू पूजनीयरे. दानिगळू कूड इल्लि संपत्तन्नु पडॆदु परलोकदल्लि सुखिगळागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे पूज्याः श्रुतधनास्तथैव च तपस्विनः।  
@@ -290,6 +345,11 @@ Following them I applaud gift.
 <details><summary>Ganguli</summary>
 
 Thou praisest penances and Vedic lore. Penances are sacred. Penances are the means by which one may acquire the Vedas and heaven also. With the aid of penances and of knowledge, one attains to the highest fruits, we have heard. It is by penances that one destroys one's sins and all else that is evil. It has been heard by us that with whatever purpose in view one undergoes penances, one attains the fruition thereof in consequence of those penances. The same may be said of knowledge. Whatever is difficult to accomplish, whatever is difficult to conquer, what is difficult to attain, and whatever is difficult to cross, can all be achieved with the aid of penances. Of all things, penances are possessed of very superior might. The man who drinks alcohol, or he that takes by force what belongs to others, or he that is guilty of foeticide, or he that violates the bed of his preceptor, succeeds in crossing with the aid of penances. Indeed, one becomes cleansed of all these sins through penances. One possessed of all knowledge and, therefore, having true vision, and an ascetic of whatever kind, are equal. One should always bow unto these two. All men who have the Vedas for their wealth should be worshipped.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुण्यकर्मिगळु अन्नदानगळिंद लौकिकवाद फलगळन्नू मत्तु नंतर ब्रह्मलोक हागू अदक्कू बलवत्तरवाद लोकगळन्नु पडॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -317,6 +377,13 @@ Thou praisest penances and Vedic lore. Penances are sacred. Penances are the mea
 Similarly, all men endued with penances deserve to be worshipped. Those who make gifts obtain happiness hereafter and much prosperity here.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पूजितगॊंडवरु पूजिसुत्तारॆ मत्तु सन्मानितरादवरु सन्मानिसुत्तारॆ. दानियु ऎल्लॆल्लि होगुत्तानो ऎल्लकडॆ अवनन्नु स्तुतिसुत्तारॆ. [^bmr_13_123_123_1]
+
+[^bmr_13_123_123_1]: स दाता (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूजिताः पूजयन्त्येते मानिता मानयन्ति च।  
@@ -336,6 +403,11 @@ Similarly, all men endued with penances deserve to be worshipped. Those who make
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दानमाडुववनु मत्तु दानमाडदवनु तम्म तम्म कर्मगळिगॆ तक्कंतॆ फलवन्नु पडॆदुकॊळ्ळुत्तारॆ. अवसानानंतर कर्मफलानुसारवागि मेलिन अथवा कॆळगिन लोकगळिगॆ होगुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +440,11 @@ Similarly, all men endued with penances deserve to be worshipped. Those who make
 <details><summary>Ganguli</summary>
 
 Righteous men of this world, by making gifts of food obtain both this world and that of Brahman himself with many other regions of superior felicity. Those men who are adored by all, themselves adore him who makes gifts. Those men that are honoured everywhere themselves honour him who make gifts. Wherever the giver goes, he bears himself praised, He who does acts and he who omits to do them gets each what is proportionate to his acts and omissions. Whether one dwells in the upper regions or in the nether, one always attains to those places to which one becomes entitled by one's acts. As regards thyself, thou wilt certainly obtain whatever food and drink thou mayst covet, Tot thou art endued with intelligence, good birth, Vedic lore, and compassion! Thou art possessed of youth, O Maitreya!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मैत्रेय! बयसिद वस्तुगळॆल्लवन्नू पडॆदुकॊळ्ळुत्तीयॆ. अन्नपानगळन्नू पडॆदुकॊळ्ळुत्तीयॆ. नीनु मेधावी. सत्कुलप्रसूत. शास्त्रज्ञ. दयाणु. तरुण. व्रतनिष्ठ. सदा धर्मपालनॆयल्लिये निरतनागिरु. गृहस्थरिगिरुव सर्वोत्तम मुख्यकर्तव्यवन्नु अंगीकरिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -410,6 +487,11 @@ Righteous men of this world, by making gifts of food obtain both this world and 
 Thou art observant of vows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पतियु तुष्टनागि मत्तु पत्नियु तुष्टळागि वासिसुत्तिरुव कुलदल्लि सर्ववू कल्याणमयवागिये इरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो भर्ता वासितातुष्टो भर्तुस्तुष्टा च वासिता।  
@@ -438,6 +520,11 @@ Thou art observant of vows.
 <details><summary>Ganguli</summary>
 
 Be thou devoted to Righteousness. Do thou take instructions from me regarding those duties which thou shouldst first follow,--the duties, viz., of householders. In that house in which the husband is gratified with his wedded wife, and the wife gratified with her husband, all auspicious results ensue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीरिनिंद देहद कॊळॆयन्नु तॊळॆदुकॊळ्ळुवंतॆ, मत्तु अग्नियिंद कत्तलॆयन्नु होगलाडिसुवंतॆ दान-तपस्सुगळिंद सर्वपापगळन्नू कळॆदुकॊळ्ळबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -497,6 +584,11 @@ As filth is washed away from the body with water, as darkness is dispelled by th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मैत्रेय! निनगॆ मंगळवागलि. नानिन्नु नन्न आश्रमक्कॆ होगुत्तेनॆ. नानु हेळिदुदन्नु स्मरिसिकॊंडु अदरंतॆये माडु. श्रेयस्सुंटागुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वस्ति प्राप्नुहि मैत्रेय गृहान् साधु व्रजाम्यहम्।  
@@ -530,6 +622,11 @@ Maitreya then walked round his illustrious guest and bowed his head unto him, an
 [^g13_13_122_1_n1]: The sense is that an ascetic observant of penances, in whatever stage, and a man possessed of omniscience, are regarded as equal.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हीगॆ हेळिद नंतर मैत्रेयनु अवनिगॆ प्रदक्षिणॆ नमस्कारवन्नु माडि अंजलीबद्धनागि “पूज्यनिगॆ कल्याणवागलि” ऎंदु हेळि बीळ्कॊट्टनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रणम्याथ मैत्रेयः कृत्वा चापि प्रदक्षिणम्।  
@@ -539,6 +636,11 @@ Maitreya then walked round his illustrious guest and bowed his head unto him, an
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब मैत्रेयजीने व्यासजीको प्रणाम करके उनकी परिक्रमा की और हाथ जोड़कर कहा—‘भगवन्! आप मंगल प्राप्त करें’॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि मैत्रेयभिक्ष ऎन्नुव नूराइप्पत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

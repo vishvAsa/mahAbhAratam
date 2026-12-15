@@ -14,6 +14,11 @@ title_full = "052 भीष्मका अपनी असमर्थता �
 
 भीष्मका अपनी असमर्थता प्रकट करना, भगवान्‌का उन्हें वर देना तथा ऋषियों एवं पाण्डवोंका दूसरे दिन आनेका संकेत करके वहाँसे विदा होकर अपने-अपने स्थानोंको जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिराद्यागमन (1-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "052 भीष्मका अपनी असमर्थता �
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Hearing these words of Krishna fraught with Morality and profit, Santanu's Bhishma, answered him in the following words.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर कृष्णन आ धर्मार्थसंहित हितकर मातन्नु केळि शांतनव भीष्मनु कैमुगिदु उत्तरिसिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 "Bhishma said, 'O master of all the worlds, O mighty-armed one, O Siva, O Narayana, O thou of unfading glory, hearing the words spoken by thee I have been filled with joy. But what words (of instruction), O master of speech, can I say in thy presence, when especially in all the subjects of speech have been dealt with in the speech?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“लोकनाथ! महाबाहो! शिव! नारायण! अच्युत! निन्न मातन्नु केळि नानु हर्षदल्लि मुळुगिहोगिद्देनॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकनाथ महाबाहो शिव नारायणाच्युत।  
@@ -83,6 +98,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न सन्निधियल्लि नानु एनन्नु ताने हेळबल्लॆ? मातिनिंद तिळिसबहुदाद ऎल्लवू निन्न मातिनल्लिये अडगिवॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +134,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Whatever in either world should be done or is done, proceeds from thy intelligent self, O god! That person who is competent to discourse on the subject of heaven in the presence of the chief of the gods himself is competent to discourse on the interpretation of morality and pleasure and profit and salvation in thy presence. My mind, O slayer of Madhu, is exceedingly agitated by the pain of arrow-wounds. My limbs are weak. My understanding is not clear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देव! ई लोकदल्लि यत्किंचित् एनादरू नडॆदरॆ मत्तु यारादरू कर्तव्यगळन्नु माडिदरॆ अदु निन्निंदले माडिसल्पट्टिरुत्तवॆ. एकॆंदरॆ नीनु बुद्धिमयनागिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च किंचित् क्वचिल्लोके कर्तव्यं क्रियते च यत्।  
@@ -138,6 +163,11 @@ Whatever in either world should be done or is done, proceeds from thy intelligen
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न ऎदिरु धर्म-काम-अर्थशास्त्रगळ अर्थगळन्नु तिळिसुववनु देवराजन बळिहोगि देवलोकद वर्णनॆयन्नु माडुववनंतॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +194,11 @@ Whatever in either world should be done or is done, proceeds from thy intelligen
 I am so afflicted, O Govinda, by these shafts resembling poison or fire that I have not power to utter anything. My strength is abandoning me. My life-breaths are hastening to leave me. The very vitals of my body are burning.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! शरसमूहगळ घातदिंद नन्न मनस्सु व्यथितगॊंडिदॆ. अंगांगगळु शिथिलगॊंडिवॆ. नन्न बुद्धियू कुसियुत्तिदॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शराभितापाद् व्यथितं मनो मे मधुसूदन।  
@@ -183,6 +218,11 @@ I am so afflicted, O Govinda, by these shafts resembling poison or fire that I h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गोविंद! विष-अग्निगळ समान शरगळिंद पीडितनाद ननगॆ एनन्नु मातनाडलू तोचुत्तिल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -207,6 +247,11 @@ I am so afflicted, O Govinda, by these shafts resembling poison or fire that I h
 <details><summary>Ganguli</summary>
 
 My understanding is clouded. From weakness my utterance is becoming indistinct. How then can I venture to speak?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बलवु कुंदुत्तिदॆ. प्राणगळु हॊरटुहोगलु त्वरॆमाडुत्तिवॆ. मर्मस्थळगळु परितपिसुत्तिवॆ. जेतनवु भ्रांतवागिदॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -234,6 +279,11 @@ My understanding is clouded. From weakness my utterance is becoming indistinct. 
 O enhancer of (the glory of) Dasarha's race, be gratified with me. O mighty-armed one, I will not say anything. Pardon me (for my unwillingness).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दाशार्हकुलनंदन! दौर्बल्यदिंदागि नन्न मातु तॊदलुत्तिदॆ. हेगॆ ताने नानु मातनाडलि? ननगॆ ऒळ्ळॆयदागलु अनुग्रहिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दौर्बल्यात् सज्जते वाङ् मे स कथं वक्तुमुत्सहे।  
@@ -259,6 +309,11 @@ O enhancer of (the glory of) Dasarha's race, be gratified with me. O mighty-arme
 The very master of speech (Vrihaspati), in speaking in thy presence, will be overcome by hesitation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! नन्नन्नु क्षमिसु! अच्युत! निन्न सन्निधियल्लि मातनाडलु बृहस्पतियू कूड हिंजरियुत्तानॆ. इन्नु नन्न गतियेनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् क्षमस्व महाबाहो न ब्रूयां किंचिदच्युत।  
@@ -279,6 +334,11 @@ The very master of speech (Vrihaspati), in speaking in thy presence, will be ove
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! दिक्कुगळु तोचुत्तिल्ल. आकाश-मेदिनिगळू तोचुत्तिल्ल. केवल निन्न वीर्यवन्नु अवलंबिसिद्देनॆ अष्टे!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न दिशः सम्प्रजानामि नाकाशं न च मेदिनीम्।  
@@ -298,6 +358,11 @@ The very master of speech (Vrihaspati), in speaking in thy presence, will be ove
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! आदुदरिंद धर्मराजनिगॆ हितवादुदन्नु स्वयं नीने हेळु! नीनु याव सर्व आगमगळ स्थानवागिरुवॆयो अदन्ने हेळु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +387,11 @@ The very master of speech (Vrihaspati), in speaking in thy presence, will be ove
 <details><summary>Ganguli</summary>
 
 I cannot any longer distinguish the points of the compass, nor the sky from the earth! Through thy energy, O slayer of Madhu, I am only barely alive.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि शाश्वतनागिरुव, लोकगळन्नु निर्मिसिरुव नीने इल्लिरुवाग गुरुविन ऎदिरु शिष्यनंतिरुव नन्नंथवनु हेगॆ ताने बोधिसबल्लनु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -354,6 +424,11 @@ I cannot any longer distinguish the points of the compass, nor the sky from the 
 Do thou, therefore, thyself speak for the good of king Yudhishthira the just, for thou art the ordainer of all the ordinances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “कौरवर धुरंधरने! महावीर्यदल्लि मत्तु महासत्त्वदल्लि नॆलॆसिरुव सर्वार्थदर्शिनियाद नीनु हेळिदुदु योग्यवागिये इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपपन्नमिदं वाक्यं कौरवाणां धुरन्धरे।  
@@ -381,6 +456,11 @@ How, O Krishna, when thou, the eternal creator of the universe, art present, can
 [^g12_12_52_2_n1]: The Vedas constitute the speech of the Supreme Being. Everything about morality occurs in them.
 
 "Vasudeva said, 'The words spoken by thee are worthy of thee that art the foremost one of Kuru's race, thee that art endued with great energy, thee that art of great soul, and thee that art possessed of great patience and conversant with every subject. Regarding what hast thou said unto me about the pain of thy arrow-wounds, receive, O Bhishma, this boon that I grant thee, O puissant one, from my grace.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गांगेय! भीष्म! विभो! बाणाघातदिंद यातनॆयन्नु अनुभविसुत्तिरुवॆयॆंदु ननगॆ हेळिदॆयल्लवे? अदर उपशमनक्कागि प्रसन्नचित्तनागि नानु नीडुव ई वरवन्नु स्वीकरिसु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -414,6 +494,11 @@ How, O Krishna, when thou, the eternal creator of the universe, art present, can
 Discomfort and stupefaction and burning and pain and hunger and thirst shall not, O son of Ganga, overcome thee, O thou of unfading glory!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गांगेय! निनगॆ दणिवागली, मूर्छॆयागली, उरियागली, रोग-रुजिनगळागली, हसिवु बायारिकॆगळागली आगुवुदिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ते ग्लानिर्न ते मूर्छा न दाहो न च ते रुजा।  
@@ -443,6 +528,11 @@ Discomfort and stupefaction and burning and pain and hunger and thirst shall not
 <details><summary>Ganguli</summary>
 
 Thy perceptions and memory, O sinless one, shall be unclouded.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! समग्र ज्ञानगळू निन्नल्लि प्रकाशगॊळ्ळुत्तवॆ. निन्न बुद्धियु यावुदरल्लियू आसक्तियन्नु इट्टुकॊळ्ळुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -475,6 +565,11 @@ Thy perceptions and memory, O sinless one, shall be unclouded.
 The understanding shall not fail thee. The mind, O Bhishma, freed from the qualities of passion and darkness, will always be subject to the quality of goodness, like the moon emerged from the clouds. Thy understanding will penetrate whatever subject connected with duty, morality, or profit, thou wilt think upon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्म! निन्न मनस्सु नित्यवू, मोडगळिंद मुक्तनाद चंद्रनंतॆ, रजस्सु-तमो गुणगळिंद रहितवागि, सत्त्वदल्लिये नॆलॆसिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्त्वस्थं च मनो नित्यं तव भीष्म भविष्यति।  
@@ -498,6 +593,11 @@ The understanding shall not fail thee. The mind, O Bhishma, freed from the quali
 <details><summary>Ganguli</summary>
 
 O tiger among kings, obtaining celestial vision, thou wilt, O thou of immeasurable prowess, succeed in beholding the four orders of created things.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु याव धर्मसंयुक्तवाद अथवा अर्थयुक्तवाद विषयगळ कुरितु योचिसुत्तीयो अवुगळु निन्न बुद्धिय मुंदॆ स्फुरिसुत्तिरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -548,6 +648,11 @@ O tiger among kings, obtaining celestial vision, thou wilt, O thou of immeasurab
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजशार्दूल! अमितविक्रमि! ई दिव्यदृष्टियन्नु पडॆदु अदरिंद नीनु नाल्कू137 विधद प्राणिगळ नैजस्वरूपगळन्नु काणलु शक्तनागुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमं च राजशार्दूल भूतग्रामं चतुर्विधम्।  
@@ -573,6 +678,11 @@ O tiger among kings, obtaining celestial vision, thou wilt, O thou of immeasurab
 Endued with the eye of knowledge, thou wilt, O Bhishma, behold, like fishes in a limpid stream, all created things that thou mayst endeavour to recollect!' [^g12_12_52_3_n1]
 
 [^g12_12_52_3_n1]: Literally, 'Everything thou knowest shall appear to thee by inward light.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्म! ज्ञानदृष्टियिंद संपन्ननाद निनगॆ संसारबंधनदल्लि सिक्किहाकिकॊंडिरुव संपूर्ण जीवसमुदायगळू तिळिनीरिनल्लिरुव मीनुगळंतॆ स्वच्छवागि काणुत्तवॆ!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -610,6 +720,11 @@ Endued with the eye of knowledge, thou wilt, O Bhishma, behold, like fishes in a
 "Vaisampayana continued, 'Then those great Rishis, with Vyasa amongst them, adored Krishna with hymns from the Richs, the Yajuses, and the Samans.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग व्याससहितराद सर्व महर्षिगळू ऋग्यजुःसामसंयुक्त स्तोत्रगळिंद कृष्णनन्नु अर्चिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते व्याससहिताः सर्व एव महर्षयः।  
@@ -633,6 +748,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 A celestial shower of flowers belonging to every season fell on that spot where he of Vrishni's race, with Ganga's son and the son of Pandu were.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग वार्ष्णेय, गांगेय मत्तु पांडवरिरुव स्थळदल्लि नभस्तलदिंद सर्वऋतुगळ दिव्य पुष्पवृष्टियायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -666,6 +786,11 @@ A celestial shower of flowers belonging to every season fell on that spot where 
 Celestial instruments of every kind played in the welkin and the tribes of Apsaras began to sing. Nothing of evil and no portent of any evil kind were seen there. An auspicious, pleasant, and pure breeze, bearing every kind of fragrance, began to blow. All the points of the compass became clear and quiet, and all the animals and birds began to rove in peace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिव्यवाद्यगळु मॊळगिदवु. अप्सरगणगळु हाडिदरु. अल्लि यावुदे रीतिय अनिष्ट दृश्यगळू काणिसलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वादित्राणि च सर्वाणि जगुश्चप्सरसां गणाः।  
@@ -691,6 +816,11 @@ Celestial instruments of every kind played in the welkin and the tribes of Apsar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शीतलवाद, मंगळकर, सुखकर, पवित्र सुगंधयुक्त गाळियु बीसतॊडगितु. दिक्कुगळु प्रशांतवादवु. उत्तरदिक्किनल्लि शंत मृगपक्षिगळु ध्वनिगैयुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -721,6 +851,11 @@ Celestial instruments of every kind played in the welkin and the tribes of Apsar
 <details><summary>Ganguli</summary>
 
 Soon after, like a fire at the extremity of a great forest, the divine Surya of a thousand rays was seen to descend to the west.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वल्पवे समयदल्लि पश्चिमदल्लि सहस्रांशु भगवान् दिवाकरनु एकांतदल्लि वनवन्नु दहिसुत्तिरुवनो ऎन्नुवंतॆ तोरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -754,6 +889,11 @@ Soon after, like a fire at the extremity of a great forest, the divine Surya of 
 The great Rishis then, rising up, saluted Janardana and Bhishma and king Yudhishthira.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग ऎल्ल महर्षिगळू ऎद्दु जनार्दन, भीष्म मत्तु राजा युधिष्ठिरन अनुमतियन्नु केळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो महर्षयः सर्वे समुत्थाय जनार्दनम्।  
@@ -777,6 +917,11 @@ The great Rishis then, rising up, saluted Janardana and Bhishma and king Yudhish
 <details><summary>Ganguli</summary>
 
 Upon this, Kesava, and the sons of Pandu, and Satyaki, and Sanjaya, and Saradwata's son Kripa, bowed in reverence to those sages. Devoted to the practice of righteousness, those sages, thus worshipped by Kesava and others, speedily proceeded to their respective abodes, saying, 'We will return tomorrow.' After this, Kesava and the Pandavas, saluting Bhishma and circumambulating him, ascended their handsome cars.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर केशव, पांडव, सात्यकि, संजय मत्तु शारद्वत कृपरु अवरिगॆ प्रणामगैदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -805,6 +950,11 @@ Upon this, Kesava, and the sons of Pandu, and Satyaki, and Sanjaya, and Saradwat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवरिंद अभिपूजितराद आ धर्मनिरतरु “नाळॆ सेरोण!” ऎंदु हेळि इष्टवादल्लिगॆ तॆरळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते धर्मनिरताः सम्यक् तैरभिपूजिताः।  
@@ -824,6 +974,11 @@ Upon this, Kesava, and the sons of Pandu, and Satyaki, and Sanjaya, and Saradwat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये केशव मत्तु पांडवरु गांगेयनिंद बीळ्कॊंडु अवनिगॆ प्रदक्षिणॆ माडि शुभ रथगळन्नेरिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -854,6 +1009,11 @@ Upon this, Kesava, and the sons of Pandu, and Satyaki, and Sanjaya, and Saradwat
 <details><summary>Ganguli</summary>
 
 Those heroes then proceeded, accompanied by many other cars decked with golden Kuvaras, and infuriated elephants looking like mountains and steeds fleet as Garudas, and foot-soldiers armed with bows and weapons. That army, moving with great speed, proceeded in two divisions, one in the van and the other in the rear of those princes. The scene resembled the two currents of the great river Narmada at the point where it is divided by the Rikshavat mountains standing across it. Gladdening that great host, the divine Chandramas rose before it in the firmament, once more inspiring with moisture, by his own force, the terrestrial herbs and plants whose juice had been sucked up by the Sun.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पर्वतगळंतिद्द मदिसिद आनॆगळिंदलू, पक्षिगळंतॆ शीघ्रगामिगळागिद्द कुदुरॆगळिंदलू, धनुस्सु मॊदलाद आयुधगळन्नु हिडिदिद्द पदातिगळिंदलू कूडिद्द सेनॆयु कांचन-दंतगळ नूकिगळिद्द रथगळ मुंदॆ मत्तु हिंदॆ बहळ दूरदवरॆगॆ – महानदी नर्मदॆयु ऋक्षपर्वतद समीपक्कॆ होगि पूर्व-पश्चिमदिक्कुगळल्लि हरिदु होगुवंतॆ – सागुत्तिद्दितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -892,6 +1052,11 @@ Those heroes then proceeded, accompanied by many other cars decked with golden K
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग पूर्व दिक्किनल्लि भगवान् निशाकर चंद्रनु उदयिसि आ सेनॆयगळिगॆ हर्षवन्नित्तनु. दिवाकरनिंद बाडिहोगिद्द औषधी लतॆगळन्नु चंद्रनु पुनः तन्न किरणगळिंद गुणयुक्तवन्नागि माडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पुरस्ताद् भगवान् निशाकरः  
@@ -927,6 +1092,11 @@ Those heroes then proceeded, accompanied by many other cars decked with golden K
 Then that bull of Yadu's race and the sons of Pandu, entering the (Kuru) city whose splendour resembled that of the city of Indra itself, proceeded to their respective mansions like tired lions seeking their caves.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग यदुवृषभ-पांडवरु सुरपुरदंतॆ बॆळगुत्तिद्द पुरवन्नु प्रवेशिसि, बळलिद सिंहगळु गुहॆयन्नु प्रवेशिसुवंतॆ, यथोचित श्रेष्ठ भवनगळन्नु प्रवेशिसिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पुरं सुरपुरसम्मितद्युति  
@@ -938,6 +1108,11 @@ Then that bull of Yadu's race and the sons of Pandu, entering the (Kuru) city wh
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर वे यदुकुलके श्रेष्ठ वीर तथा पाण्डव सुरपुरके समान शोभा पानेवाले हस्तिनापुरमें प्रवेश करके यथायोग्य श्रेष्ठ महलोंके भीतर चले गये। ठीक उसी तरह, जैसे थके-मादे सिंह विश्रामके लिये पर्वतकी कन्दराओंमें प्रवेश करते हैं॥३४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि युधिष्ठिरादिगळ गमन ऎन्नुव ऐवत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

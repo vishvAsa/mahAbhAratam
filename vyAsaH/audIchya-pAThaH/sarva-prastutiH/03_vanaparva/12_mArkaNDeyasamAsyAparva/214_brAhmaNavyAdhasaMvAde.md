@@ -14,6 +14,11 @@ title_full = "214 माता-पिताकी सेवाका दिग�
 
 माता-पिताकी सेवाका दिग्दर्शन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तन्न धर्मवन्नु प्रत्यक्षवागि नोडॆंदु व्याधनु कौशिकनन्नु मनॆय ऒळगॆ करॆदुकॊंडु होगि तन्न वृद्ध तंदॆ-तायियरन्नु तोरिसिदुदु (1-15). वृद्ध तंदॆतायियर सेवॆये तन्न परम धर्मवॆंदु विवरिसिदुदु (16-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "214 माता-पिताकी सेवाका दिग�
 <details><summary>Ganguli</summary>
 
 "Markandeya said, 'When, O Yudhishthira, all this mystery of salvation was explained to that Brahmana, he was highly pleased and he said addressing the fowler, 'All this that thou hast explained, is rational, and it seems to me that there is nothing in connection with the mysteries of religion which thou dost not know.' The fowler replied, 'O good and great Brahmana, thou shalt perceive with thine own eyes, all the virtue that I lay claim to, and by reason of which I have attained this blissful state.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “युधिष्ठिर! ई रीति मोक्षधर्मद कुरितु विवरिसि हेळलु निश्चयवागियू संतोषगॊंड विप्रनु धर्मव्याधनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 Rise, worshipful sir, and quickly enter this inner apartment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नीनु हेळिदुदॆल्लवू न्याययुक्तवागिवॆ. धर्मद कुरितु निनगॆ तिळियदे इरुवुदु एनू इल्लवॆंदु काणुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न्याययुक्तमिदं सर्वं भवता परिकीर्तितम्।  
@@ -89,6 +104,11 @@ Rise, worshipful sir, and quickly enter this inner apartment.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+व्याधनु हेळिदनु: “द्विजसत्तम! ब्राह्मण पुंगव! नन्न धर्मवेनॆन्नुवुदन्नु मत्तु यावुदरिंद नानु ई सिद्धियन्नु पडॆदिद्देनॆ ऎन्नुवुदन्नु नीनु प्रत्यक्षवागि नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्यक्षं मम यो धर्मस्तं च पश्य द्विजोत्तम।  
@@ -112,6 +132,11 @@ _धर्मव्याधने कहा—_ विप्रवर! अब �
 <details><summary>Ganguli</summary>
 
 O virtuous man, it is proper that thou shouldst see my father and my mother.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन्! धर्मज्ञ! कूडले एळु! मनॆय ऒळगॆ प्रवेशिसु. नन्न तायि-तंदॆयरन्नु नीनु नोडबेकु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -146,6 +171,13 @@ O virtuous man, it is proper that thou shouldst see my father and my mother.'
 Markandeya continued, 'Thus addressed the Brahmana went in, and beheld a fine beautiful mansion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “हीगॆ हेळलु अवनु ऒळगॆ प्रवेशिसि सुंदरवाद मनॆयन्नु नोडिदनु. अदु नाल्कु कोणॆगळिंद कूडित्तु. अतीव मनोहरवागित्तु.
+
+देवतॆगळिंद सुपूजितवाद देवतॆगळ मनॆयंतिद्द अदु सुंदर आसन हासिगॆगळिंद कूडित्तु. परम सुगंधदिंद सूसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स प्रविश्याथ ददर्श परमार्चितम्।  
@@ -173,6 +205,11 @@ _मार्कण्डेयजी कहते हैं—_ धर्मव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि बिळिय वस्त्रगळन्नु धरिसिद्द सुपूजितराद, ऊटमाडि तुष्टरागि वरासनदल्लि कुळितिद्द अवन तंदॆतायियरन्नु धर्मव्याधनु नोडि अवर पादगळल्लि तन्न शिरवन्निट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -203,6 +240,11 @@ _मार्कण्डेयजी कहते हैं—_ धर्मव
 <details><summary>Ganguli</summary>
 
 It was a magnificent house divided in four suites of rooms, admired by gods and looking like one of their palaces; it was also furnished with seats and beds, and redolent of excellent perfumes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृद्धरु हेळिदरु: “धर्मज्ञ! मेलेळु! धर्मवु निन्नन्नु रक्षिसलि. निन्न शुचित्वदिंद प्रीतरागिद्देवॆ. दीर्घ आयुस्सन्नु हॊंदुत्तीयॆ. पुत्र! सत्पुत्रनाद निन्निंद नित्यकालवू नावु सुपूजितरागिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -256,6 +298,11 @@ His revered parents clad in white robes, having finished their meals, were seate
 The fowler, beholding them, prostrated himself before them with his head at their feet.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळल्लियू कूड निनगॆ अन्य देवतॆगळिल्ल. प्रयत्नपट्टु नीनु द्विजातियवर दमगळिंद समन्वितनागिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (सुखमावां वसावोऽत्र देवलोकगताविव)  
@@ -288,6 +335,11 @@ The fowler, beholding them, prostrated himself before them with his head at thei
 His aged parents then addressed him thus, 'Rise, O man of piety, rise, may righteousness shield thee; we are much pleased with thee for thy piety; mayst thou be blessed with a long life, and with knowledge, high intelligence, and fulfilment of thy desires.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र! निन्न ई दम मत्तु पूजनॆयिंद पित पितामहरु मत्तु प्रपितामहरू प्रीतरागिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितुः पितामहा ये च तथैव प्रपितामहाः।  
@@ -311,6 +363,11 @@ His aged parents then addressed him thus, 'Rise, O man of piety, rise, may right
 <details><summary>Ganguli</summary>
 
 Thou art a good and dutiful son, for, we are constantly and reasonably looked after by thee, and even amongst the celestials thou hast not another divinity to worship. By constantly subduing thyself, thou hast become endowed with the self-restraining power of Brahmanas and all thy grandsires and ancestors are constantly pleased with thee for thy self-restraining virtues and for thy piety towards us. In thought, word or deed thy attention to us never flags, and it seems that at present thou hast no other thought in thy mind (save as to how to please us).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनसा, कर्मणा, वाचा नीनु नम्म शुश्रूषॆयन्नु कडॆगणिसिल्ल. ईगलू कूड निन्न बुद्धियल्लि बेरॆ एनू काणुत्तिल्लवॆंदु नमगन्निसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -338,6 +395,11 @@ Thou art a good and dutiful son, for, we are constantly and reasonably looked af
 As Rama, the son of Jamadagni, laboured to please his aged parents, so hast thou, O Son, done to please us, and even more. Then the fowler introduced the Brahmana to his parents and they received him with the usual salutation of welcome, and the Brahmana accepting their welcome, enquired if they, with their children and servants, were all right at home, and if they were always enjoying good health at that time (of life). The aged couple replied, 'At home, O Brahmana, we are all right, with all our servants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रक! जामदग्न्य रामनिंद वृद्धरु हेगॆ सुपूजितरागिद्दरो हागॆ नीनू कूड ऎल्ल विशिष्टगळन्नू माडिद्दीयॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जामदग्न्येन रामेण यथा वृद्धौ सुपूजितौ।  
@@ -357,6 +419,11 @@ As Rama, the son of Jamadagni, laboured to please his aged parents, so hast thou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “आग धर्मव्याधनु आ ब्राह्मणनन्नु अवरिब्बरिगॆ परिचयिसिदनु. अवरिब्बरू अवनन्नु स्वागतिसलु विप्रनू अवरन्नु गौरविसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -378,6 +445,11 @@ As Rama, the son of Jamadagni, laboured to please his aged parents, so hast thou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवर पूजॆयन्नु स्वीकरिसि द्विजनु अवरिब्बरन्नू पुत्ररॊंदिगॆ, सेवकरॊंदिगॆ मत्तु मनॆयल्लि उळिदवरॆल्लरॊंदिगॆ अवरु कुशलवागिद्दारॆये मत्तु सदैव शरीरगळल्लि अनामयरागिद्दारॆये ऎंदु केळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -421,6 +493,11 @@ As Rama, the son of Jamadagni, laboured to please his aged parents, so hast thou
 Hast thou, adorable sir, reached this place without any difficulty?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृद्धरु हेळिदरु: “विप्र! मनॆयल्लि ऎल्लरू, सेवक वर्गवू कुशलरागिद्दारॆ. नीनू कूड निर्विघ्नवागि इल्लिगॆ बंदिरुवॆया?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुशलं नौ गृहे विप्र भृत्यवर्गे च सर्वशः।  
@@ -458,6 +535,11 @@ _उन वृद्धोंने उत्तर दिया—_ ब्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “संतोषगॊंड विप्रनु “चॆन्नागिद्देनॆ” ऎंदु अवरिब्बरिगॆ उत्तरिसिदनु. धर्मव्याधनु विप्रनिगॆ अर्थवत्ताद ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाढमित्येव तौ विप्रः प्रत्युवाच मुदान्वितः।  
@@ -488,6 +570,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 Markandeya continued, "The Brahmana replied, 'Yes, I have.' Then the fowler addressing himself to the Brahmana said to him, 'These my parents, worshipful sir, are the idols that I worship; whatever is due to the gods, I do unto them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! तंदॆ मत्तु तायि इवरे नन्न परम देवरु. देवतॆगळिगॆ माडबेकादुदन्नु इवरिब्बरिगॆ नानु माडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिता माता च भगवन्नेतौ मद्दैवतं परम्।  
@@ -507,6 +594,13 @@ _धर्मव्याध बोला—_ भगवन्! ये मात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रन नायकत्वदल्लिरुव मूवत्तुमूरु देवतॆगळॆल्लरन्नू[^bmr_03_204_204_1] सर्वलोकवु हेगॆ पूजिसुत्तदॆयो हागॆ ई वृद्धरीर्वरन्नु नानु पूजिसुत्तेनॆ.
+
+[^bmr_03_204_204_1]: मूवत्तुमूरु देवतॆगळु: अष्ट वसुगळु, एकादश रुद्ररु, द्वादशादित्यरु, इंद्र मत्तु प्रजापति.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -535,6 +629,11 @@ _धर्मव्याध बोला—_ भगवन्! ये मात�
 As the thirty-three gods with Indra at their head are worshipped by men, so are these aged parents of mine worshipped by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजरु देवतॆगळ नैवेद्यक्कॆ आहारवन्नु हेगॆ श्रमपट्टु तयारिसुत्तारो हागॆ नानू कूड इवरिब्बरिगॆ माडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपाहारानाहरन्तो देवतानां यथा द्विजाः।  
@@ -558,6 +657,11 @@ As the thirty-three gods with Indra at their head are worshipped by men, so are 
 <details><summary>Ganguli</summary>
 
 As Brahmanas exert themselves for the purpose of procuring offering for their gods, so do I act with diligence for these two (idols of mine). These my father and mother, O Brahmana, are my supreme gods, and I seek to please them always with offering of flowers, fruits and gems.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! ई तंदॆतायियरिब्बरू नन्न परम देवरुगळु. द्विज! इवरन्नु नानु पुष्प, फल रत्नगळिंद संतुष्टगॊळिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -585,6 +689,11 @@ As Brahmanas exert themselves for the purpose of procuring offering for their go
 To me they are like the three sacred fires mentioned by the learned; and, O Brahmana, they seem to me to be as good as sacrifices or the four Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनीषिणरु हेळुव मूरु अग्निगळु (दक्षिणाग्नि, गार्हपत्य मत्तु आहवनीय) ननगॆ इवरे. द्विज! इवरे ननगॆ यज्ञ मत्तु नाल्कु वेदगळु मत्तु सर्वस्ववू.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावेवाग्नयो मह्यं यान् वदन्ति मनीषिणः।  
@@ -604,6 +713,11 @@ To me they are like the three sacred fires mentioned by the learned; and, O Brah
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न प्राणगळाद पत्नि, पुत्ररु मत्तु सुपुत्ररु इवरिगागिये इद्दारॆ. पुत्र मत्तु पत्नियॊंदिगॆ नानु नित्यवू इवर शुश्रूषॆयन्नु माडुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -628,6 +742,11 @@ To me they are like the three sacred fires mentioned by the learned; and, O Brah
 <details><summary>Ganguli</summary>
 
 My five life-giving airs, my wife and children and friends are all for them (dedicated to their service). And with my wife and children I always attend on them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! स्वयं नाने इवरिगॆ स्नानमाडिसुत्तेनॆ, पादगळन्नु तॊळॆयुत्तेनॆ, मत्तु नाने अवरिगॆ आहारवन्नु उणिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -655,6 +774,11 @@ My five life-giving airs, my wife and children and friends are all for them (ded
 O good Brahmana, with my own hands I assist them in bathing and also wash their feet and give them food and I say to them only what is agreeable, leaving out what is unpleasant.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्रियवादुदन्नु वर्जिसि अनुकूलवादुदन्ने अवरिगॆ हेळुत्तेनॆ. अधर्मवागिद्दरू नानु इवरिब्बरिगॆ प्रियवादुदन्नु निजवागियू माडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुकूलं तथा वच्मि विप्रियं परिवर्जये।  
@@ -678,6 +802,11 @@ O good Brahmana, with my own hands I assist them in bathing and also wash their 
 <details><summary>Ganguli</summary>
 
 I consider it to be my highest duty to do what is agreeable to them even though it be not strictly justifiable. And, O Brahmana, I am always diligent in attending on them. The two parents, the sacred fire, the soul and the spiritual preceptor, these five, O good Brahmana, are worthy of the highest reverence from a person who seeks prosperity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! विप्र! धर्मवे गुरुवॆंदु तिळिदु माडुत्तेनॆ. आयासगॊळ्ळदे सदा इवर शुश्रूषॆयन्नु माडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -706,6 +835,11 @@ I consider it to be my highest duty to do what is agreeable to them even though 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! द्विजसत्तम! पुरुषनिगॆ ऐदे गुरुगळिद्दारॆंदु हेळुत्तारॆ: तंदॆ, तायि, अग्नि, आत्म मत्तु गुरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चैव गुरवो ब्रह्मन् पुरुषस्य बुभूषतः।  
@@ -732,6 +866,11 @@ I consider it to be my highest duty to do what is agreeable to them even though 
 By serving them properly, one acquires the merit of perpetually keeping up the sacred fire. And it is the eternal and invariable duty of all householders."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! ऒळ्ळॆयदन्नु बयसुववरु इवरॊंदिगॆ सरियागि नडॆदुकॊळ्ळबेकु. अवरन्नु सरियागि पूजिसुवुदु गार्हपत्य अग्नियन्नु कादिरिसिकॊंड हागॆ. इदु सनातन धर्म.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतेषु यस्तु वर्तेत सम्यगेव द्विजोत्तम।  
@@ -742,6 +881,11 @@ By serving them properly, one acquires the merit of perpetually keeping up the s
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 द्विजश्रेष्ठ! जो इन सबके प्रति उत्तम बर्ताव करेगा, उस गृहस्थ-धर्मका पालन करनेवालेके द्वारा सदा सब अग्नियोंकी सेवा सम्पन्न होती रहेगी। यही सनातन धर्म है॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि मार्कंडेयसमस्या पर्वदल्लि ब्राह्मणव्याधसंवाददल्लि इन्नूरानाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

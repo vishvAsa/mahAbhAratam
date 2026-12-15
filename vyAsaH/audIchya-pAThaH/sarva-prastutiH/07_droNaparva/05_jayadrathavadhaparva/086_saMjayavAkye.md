@@ -14,6 +14,11 @@ title_full = "086 संजयका धृतराष्ट्रको उप
 
 संजयका धृतराष्ट्रको उपालम्भ
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+संजयनु धृतराष्ट्रने ई शोकक्कॆ कारणनॆंदु मातनाडिदुदु (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "086 संजयका धृतराष्ट्रको उप
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'I will tell thee all, for everything hath been witnessed by me with my own eyes. Listen calmly. Great is thy fault. Even as an embankment is useless after the waters (of the field) have flowed away, even so, O king, are these lamentations of thine useless!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “निल्लु! प्रत्यक्षवागि कंड ऎल्लवन्नू नानु निनगॆ हेळुत्तेनॆ. स्थिरनागि केळुवंथवनागु. निन्नदू दॊड्ड तप्पागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _संजय कहते हैं—_ महाराज! मैंने स
 O bull of Bharata's race, do not grieve. Wonderful as are the decrees of the Destroyer, they are incapable of being transgressed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नीरु हरिदहोद नंतर सेतुवॆयन्नु कट्टुवुदु ऎष्टु निष्प्रयोजकवो हागॆ निन्न विलापवू निष्फलवादुदु. भरतर्षभ! शोकिसबेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गतोदके सेतुबन्धो यादृक् तादृगयं तव।  
@@ -87,6 +102,11 @@ O bull of Bharata's race, do not grieve. Wonderful as are the decrees of the Des
 <details><summary>Ganguli</summary>
 
 Do not grieve, O bull of Bharata's race, for this is not new.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृतांतन ई अद्भुतविधियन्नु अतिक्रमिसुवुदु असाध्य. भरतश्रेष्ठ! शोकिसदिरु. इदु हळॆय कथॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +134,11 @@ Do not grieve, O bull of Bharata's race, for this is not new.
 If thou hadst formerly restrained Yudhishthira, the son of Kunti, and thy sons also from the match at dice, this calamity then would never have overtaken thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ हिंदॆ नीनु द्यूतदिंद कुंतीपुत्र युधिष्ठिर मत्तु निन्न पुत्ररु हिंदॆ सरियुवंतॆ माडिद्दिद्दरॆ नीनु ई व्यसनवन्नु अनुभविसबेकागिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि त्वं हि पुरा द्यूतात् कुन्तीपुत्रं युधिष्ठिरम्।  
@@ -137,6 +162,11 @@ If thou hadst formerly restrained Yudhishthira, the son of Kunti, and thy sons a
 <details><summary>Ganguli</summary>
 
 If, again, when time for battle came, hadst thou restrained both the parties inflamed by wrath, this calamity then would never have overtaken thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुनः युद्धकालवु प्राप्तवादागलू कूड ऒंदुवेळॆ नीनु संरब्धरागिद्द ऎरडू पक्षगळू हिंदॆ सरियुवंतॆ माडिद्दरॆ नीनु ई व्यसनवन्नु अनुभविसबेकागिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -164,6 +194,11 @@ If, again, when time for battle came, hadst thou restrained both the parties inf
 If, again, hadst thou formerly urged the Kurus to slay the disobedient Duryodhana, then this calamity would never have overtaken thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ हिंदॆ नीनु अविधेयनाद दुर्योधननन्नु संहरिसि ऎंदु कुरुगळिगॆ आदेशवित्तिद्दरॆ नीनु ई व्यसनवन्नु अनुभविसबेकागिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनं चाविधेयं बध्नीतेति पुरा यदि।  
@@ -187,6 +222,11 @@ If, again, hadst thou formerly urged the Kurus to slay the disobedient Duryodhan
 <details><summary>Ganguli</summary>
 
 (If thou hadst done any of these acts), the Pandavas, the Panchalas, the Vrishnis, and the other kings would then have never known thy wrong-headedness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆ माडिद्दरॆ पांडवरु, पांचालरु, वृष्णियरु मत्तु इन्नू इतर महाजनरु निन्न बुद्धियु व्यभिचारगैयुत्तिदॆयॆन्नुवुदन्नु तिळियुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -220,6 +260,11 @@ If, again, hadst thou formerly urged the Kurus to slay the disobedient Duryodhan
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु तंदॆय कर्मवन्नु पूरैसि मगनन्नु सत्पथदल्लि इरिसि धर्मदल्लि नडॆदुकॊळ्ळुत्तिद्दरॆ ई व्यसनवन्नु अनुभविसबेकागिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कृत्वा पितृकर्म त्वं पुत्रं संस्थाप्य सत्पथे।  
@@ -245,6 +290,11 @@ If, again, hadst thou formerly urged the Kurus to slay the disobedient Duryodhan
 If, again, doing, thy duty as a father, thou hadst, by placing Duryodhana in the path of righteousness, caused him to tread along it, then this calamity would never have overtaken thee. Thou art the wisest man on earth. Forsaking eternal virtue, how couldst thou follow the counsels of Duryodhana and Karna and Sakuni?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि अत्यंत प्राज्ञनाद नीनु सनातन धर्मवन्नु बिसुटु दुर्योधन, कर्ण मत्तु शकुनियर मतवन्नु अनुसरिसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं तु प्राज्ञतमो लोके हित्वा धर्मं सनातनम्।  
@@ -268,6 +318,11 @@ If, again, doing, thy duty as a father, thou hadst, by placing Duryodhana in the
 <details><summary>Ganguli</summary>
 
 These lamentations of thine, therefore, O king, that I hear,--of thine that art wedded to (worldly) wealth, seem to me to be honey mixed with poison.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई ऎल्ल विलापगळू विषयगळिगॆ अंटिकॊंडिरुववन विषमिश्रित जेतुतुप्पदंतॆ ऎंदु ननगॆ अनिसुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -301,6 +356,11 @@ These lamentations of thine, therefore, O king, that I hear,--of thine that art 
 O monarch, formerly Krishna did not respect king Yudhishthira, the son of Pandu, or Drona, so much as he used to respect thee. When, however, he came to know thee as one fallen off from the duties of a king, since then Krishna hath ceased to regard thee with respect. Thy sons had addressed various harsh speeches towards the sons of Pritha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! मॊदमॊदलु कृष्णनु निनगॆ मन्नणॆ नीडुवष्टु पांडव राजनिगागली, भीष्मनिगागली, द्रोणनिगागली नीडुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नामन्यत तदा कृष्णो राजानं पाण्डवं पुरा।  
@@ -325,6 +385,11 @@ O monarch, formerly Krishna did not respect king Yudhishthira, the son of Pandu,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु राजधर्मदिंद च्युतनागिद्दीयॆंदु अवनिगॆ तिळिदागिनिंद कृष्णनु निन्नन्नु बहळवागि मन्निसुत्तिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -351,6 +416,11 @@ O monarch, formerly Krishna did not respect king Yudhishthira, the son of Pandu,
 Thou wast indifferent to those speeches then, O thou that wieldest sovereignty, unto thy sons. The consequence of that indifference of thine hath now overtaken thee. O sinless one, the ancestral sovereignty is now in danger. (If it is not so), obtain now the whole earth subjugated by the sons of Pritha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज्यवन्नु बयसिद निन्न पुत्ररु पार्थरन्नु अनुपेक्षिसि क्रूरमातुगळन्नु आडिद्दरु. अदर फलवन्नु नीनु पडॆयुत्तिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परुषाण्युच्यमानांश्च यथा पार्थानुपेक्षसे ।  
@@ -370,6 +440,11 @@ Thou wast indifferent to those speeches then, O thou that wieldest sovereignty, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! पितृ-पितामहर ई राज्यवु आपत्तिनल्लिदॆ. ईग पार्थरिंद जयिसल्पट्ट इडी पृथ्वियन्नु ऒंदुगूडिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +482,11 @@ Thou wast indifferent to those speeches then, O thou that wieldest sovereignty, 
 The kingdom that the Kurus enjoy, as also their fame had been acquired by the Pandus. The virtuous sons of Pandu added to that kingdom and that fame. Those achievements, however, of theirs became (to them) barren of fruit as they came in contact with thee, since they were deprived of even their ancestral kingdom by the covetous self.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडुवु राज्यवन्नू कौरवर यशस्सन्नू गळिसिद्दनु. धर्मचारिगळाद पांडवरु अदन्नु इन्नू हॆच्चिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डुना निर्जितं राज्यं कौरवाणां यशस्तथा।  
@@ -426,6 +506,11 @@ The kingdom that the Kurus enjoy, as also their fame had been acquired by the Pa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अवरु निन्न संगदल्लि बंदु अवर आ कर्मवु निष्फलवायितु. आसॆबुरुकनाद निन्निंद अवरु तम्म पित्रार्जित राज्यवन्नू कळॆदुकॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +537,11 @@ The kingdom that the Kurus enjoy, as also their fame had been acquired by the Pa
 Now, O king, when the battle has begun, thou censurest thy sons indicating diverse faults of theirs. This is scarcely becoming.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! ईग पुनः युद्धद समयदल्लि नीनु निन्न मक्कळन्नु अवर अनेक व्यवहार दोषगळन्नु ऎत्ति तोरिसुत्ता दूरुत्तिद्दीयॆ. इदु सरियल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् पुनर्युद्धकाले त्वं पुत्रान् गर्हयसे नृप।  
@@ -475,6 +565,11 @@ Now, O king, when the battle has begun, thou censurest thy sons indicating diver
 <details><summary>Ganguli</summary>
 
 The Kshatriyas, while fighting, do not take care of their very lives. Indeed, those bulls among Kshatriyas fight, penetrating into the array of the Parthas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि युद्धमाडुत्तिरुवाग राजरु तम्म जीववन्नू रक्षिसिकॊळ्ळुवुदिल्ल. ई क्षत्रियर्षभरु पांडवर सेनॆगळन्नु नुग्गि युद्धमाडुत्तिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -506,6 +601,11 @@ The Kshatriyas, while fighting, do not take care of their very lives. Indeed, th
 <details><summary>Ganguli</summary>
 
 Who else, indeed, save the Kauravas, would venture to fight with that force which is protected by Krishna and Arjuna, by Satyaki and Vrikodara?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरवरल्लदे बेरॆ यारु ताने कृष्णार्जुनरु मत्तु सात्यकि-वृकोदररु रक्षिसुत्तिरुव सेनॆयन्नु ऎदुरिसि युद्धमाडियारु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -541,6 +641,11 @@ Who else, indeed, save the Kauravas, would venture to fight with that force whic
 Them that have Arjuna for their warrior, them that have Janardana for their counsellor, them that have Satyaki and Vrikodara for their protectors, what mortal bowman is there that would dare fight with, save the Kauravas and those that are following their lead?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्नन्नु अनुसरिसि नडॆयुव कौरवरन्नु बिट्टरॆ बेरॆ याव मर्त्यधर्मक्कॊळगाद धनुर्धरनु आ सेनॆयन्नु - यार योधनु गुडाकेशनो, यार मंत्रियु जनार्दननो, यार रक्षकरु सात्यकि-वृकोदररो - ऎदुरिसि युद्धमाडलु बयसुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येषां योद्धा गुडाकेशो येषां मन्त्री जनार्दनः।  
@@ -566,6 +671,11 @@ Them that have Arjuna for their warrior, them that have Janardana for their coun
 <details><summary>Ganguli</summary>
 
 All that is capable of being achieved by friendly kings endued with heroism and observant of the duties of Kshatriyas, all that is being done by the warriors on the Kauravas side.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनुरक्तराद, क्षत्रधर्मरतराद, शूरराद कौरव जनाधिपरु एनु शक्यवो अवॆल्लवन्नू माडुत्तिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -600,6 +710,11 @@ Listen now, therefore, to everything that hath taken place in the terrible battl
 [^g7_7_86_1_n1]: Apavrittam is explained by Nilakantha as endangered or made doubtful. What Sanjaya says is that if it is not so, thou shalt then have to undergo the bitterness of ruling over the whole world bestowed upon thee by the Pandavas. Either the Pandavas will snatch away thy kingdom or make thee ruler of the whole after slaying thy sons. Either of these alternatives would be bitter to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग कुरु मत्तु पांडव पुरुषव्याघ्रर नडुवॆ नडॆद परम संकटद युद्धवन्नु ऎल्लवन्नू नडॆद हागॆ केळु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा तु पुरुषव्याघ्रैर्युद्धं परमसंकटम्।  
@@ -609,6 +724,11 @@ Listen now, therefore, to everything that hath taken place in the terrible battl
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पुरुषसिंह पाण्डवोंके साथ कौरवोंका जिस प्रकार अत्यन्त संकटपूर्ण युद्ध हुआ है, वह सब आप ठीक-ठीक सुनिये॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि जयद्रथवध पर्वदल्लि संजयवाक्य ऎन्नुव अरवत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

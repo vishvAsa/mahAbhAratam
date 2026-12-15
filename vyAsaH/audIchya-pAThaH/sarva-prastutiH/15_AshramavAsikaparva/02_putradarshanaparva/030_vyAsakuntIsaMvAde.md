@@ -14,6 +14,11 @@ title_full = "030 कुन्तीका कर्णके जन्मका
 
 कुन्तीका कर्णके जन्मका गुप्त रहस्य बताना और व्यासजीका उन्हें सान्त्वना देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुंती मत्तु व्यासर संवाद (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "030 कुन्तीका कर्णके जन्मका
 <details><summary>Ganguli</summary>
 
 "Kunti said, 'O holy one, thou art my father-in-law and therefore, my deity of deities. Verily, thou art my god of gods. Hear my words of truth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुंतियु हेळिदळु: "भगवन्! नीनु नन्न माव! देवतॆगळिगू देवतॆयागिद्दीयॆ. नन्न पालिगॆ देवातिदेवनागिद्दीयॆ. नन्न ई सत्यद मातन्नु केळु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _कुन्ती बोली—_ भगवन्! आप मेरे श्
 An ascetic named Durvasas, who is of the regenerate order and who is full of wrath, came to my father's house for eleemosynary charity. I succeeded in gratifying him by the purity of my external behaviour and of my mind, as also by refusing to notice the many wrongs he did.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपस्वियू कोपिष्टनू आगिद्द दुर्वासनॆंब हॆसरिन विप्रनु नन्न तंदॆयल्लिगॆ भिक्षॆयन्नु सेविसलु आगमिसिद्दाग नानु अवनन्नु सेवॆगळिंद तृप्तिगॊळिसिद्दॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपस्वी कोपनो विप्रो दुर्वासा नाम मे पितुः।  
@@ -78,6 +93,11 @@ An ascetic named Durvasas, who is of the regenerate order and who is full of wra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग नानु शौचाचारगळन्नु पालिसुत्ता, यावुदे अपराधगळन्नू ऎसगदे शुद्धवाद मनस्सिनिंद, अत्यंत कोपगॊळ्ळुव सन्निवेशगळु बंदरू कोपगॊळ्ळदे अवन सेवॆगैदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -102,6 +122,11 @@ An ascetic named Durvasas, who is of the regenerate order and who is full of wra
 <details><summary>Ganguli</summary>
 
 I did not give way to wrath although there was much in his behaviour quite capable of exciting that passion. Served with care, the great ascetic became highly pleased with me and disposed to grant me a boon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न मेलॆ प्रीतनाद अवनु वरवन्नु नीडुत्ता "नन्निंद इदन्नु नीनु अवश्यवागियू पडॆदुकॊळ्ळबेकु!" ऎंदु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -129,6 +154,11 @@ I did not give way to wrath although there was much in his behaviour quite capab
 'Thou must accept the boon I shall give,' were his words to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग नानु शापभयदिंद आ विप्रनिगॆ हागॆये आगलि ऎंदु पुनः हेळिदॆनु. आ द्विजनु पुनः नन्नल्लि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शापभयाद् विप्रमवोचं पुनरेव तम्।  
@@ -152,6 +182,11 @@ I did not give way to wrath although there was much in his behaviour quite capab
 <details><summary>Ganguli</summary>
 
 Fearing his curse, I answered him, saying,--'So be it.' The regenerate Rishi once more said unto me,--'O blessed damsel, O thou of beautiful face, thou wilt become the mother of Dharma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+"भद्रे! वरानने! नीनु धर्मनिगॆ जननियागुवॆ! नीनु याव देवतॆगळन्नु आह्वानिसुवॆयो अवरु निन्न वशरागि बरुत्तारॆ!"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -179,6 +214,11 @@ Fearing his curse, I answered him, saying,--'So be it.' The regenerate Rishi onc
 Those deities whom thou wilt summon will be obedient to thee.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि आ विप्रनु अंतर्धाननादनु. आग नानु विस्मितळादॆनु. ऎल्ल अवस्थॆगळल्लियू अवन आ मातु नन्न नॆनपिनिंद नाशवागुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वान्तर्हितो विप्रस्ततोऽहं विस्मिताभवम् ।  
@@ -204,6 +244,11 @@ Those deities whom thou wilt summon will be obedient to thee.'
 Having said those words, the regenerate one vanished away from my sight. I became filled with wonder.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ नानु महडिय मेलिद्दाग उदयिसुत्तिरुव रवियन्ने नोडुत्तिद्दॆनु. आग आ ऋषिय मातन्नु स्मरिसिकॊंडु दिवाकरनन्नु बयसिदॆनु. आग नानु इन्नू बालभावदल्लिद्दॆनु. दोषगळन्नु तिळिदुकॊळ्ळुव हागिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ हर्म्यतलस्थाहं रविमुद्यन्तमीक्षती ।  
@@ -227,6 +272,11 @@ Having said those words, the regenerate one vanished away from my sight. I becam
 <details><summary>Ganguli</summary>
 
 The mantra, however, which the Rishi gave has dwelt in my memory at all times.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कूडले सहस्रांशु देवनु नन्न समीपक्कॆ बंदेबिट्टनु. अवनु तन्न देहवन्नु गगनदल्लॊंदु मत्तु भूमियल्लॊंदु हीगॆ ऎरडन्नागि माडिकॊंडिद्दनु. ऒंदरिंद लोकगळन्नु सुडुत्तिद्दवनु तन्न ऎरडनॆय रूपदिंद नन्न बळि बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -274,6 +324,11 @@ One day, sitting within my chamber I beheld the sun rising. Desiring to bring th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तरतरनॆ नडुगुत्तिद्द ननगॆ अवनु "वरवन्नु केळिको!" ऎंदनु. आदरॆ नानु अवनिगॆ शिरबागि नमस्करिसि "होगबेकु!" ऎंदु केळिकॊंडॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मामुवाच वेपन्तीं वरं मत्तो वृणीष्व ह।  
@@ -297,6 +352,11 @@ One day, sitting within my chamber I beheld the sun rising. Desiring to bring th
 <details><summary>Ganguli</summary>
 
 Bowing unto him with my head, I asked him to leave me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग तिग्मांशुवु ननगॆ हेळिदनु: "वृथा आह्वानवन्नु नानु क्षमिसुवुदिल्ल! निन्नन्नू मत्तु निनगॆ ई वरवन्नित्त विप्रनन्नू सुट्टुबिडुत्तेनॆ!"
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -326,6 +386,13 @@ Bowing unto him with my head, I asked him to leave me.
 He replied unto me, saying,--'I cannot bear the idea of coming to thee fruitlessly. I shall consume thee as also that Brahmana who gave thee the Mantra as a boon.' The Brahmana who had done no evil--I wished to protect from Surya's curse. I therefore, said--'Let me have a son like thee, O god.' The deity of thousand rays then penetrated me with his energy and stupefied me completely. He then said unto me,--'Thou wilt have a son,' and then went back to the firmament. I continued to live in the inner apartments and desirous of saying the honour of my sire, I cast into the waters my infant son named Karna who thus came into the world secretly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनपराधियाद आ विप्रनन्नु रक्षिसलोसुग नानु अवनिगॆ "देव! ननगॆ निन्न समनाद मगनागलि!" ऎंदु हेळिदॆनु.
+
+आग भानुमंतनु नन्नन्नु मोहगॊळिसि तेजस्सिनिंद नन्नन्नु प्रवेशिसिदनु. "निनगॊब्ब मगनागुवनु!" ऎंदु हेळि आकाशक्कॆ हॊरटुहोदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमहं रक्षती विप्रं शापादनपकारिणम्।  
@@ -347,6 +414,11 @@ He replied unto me, saying,--'I cannot bear the idea of coming to thee fruitless
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई वृत्तांतवन्नु तंदॆयिंद रक्षिसलोसुग नानु भवनद ऒळगे इद्दुबिट्टॆनु. गुट्टिनल्लि हुट्टिद नन्न मग कर्ण बालकनन्नु नीरिनल्लि बिट्टुबिट्टॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -373,6 +445,11 @@ He replied unto me, saying,--'I cannot bear the idea of coming to thee fruitless
 Without doubt, through the grace of that god, I once more became a virgin, O regenerate one, even as the Rishi Durvasas had said unto me. Foolish that I am, although he knew me for his mother when he grew up, I yet made no effort to acknowledge him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्र! आ ऋषियु ननगॆ हेगॆ हेळिद्दनो हागॆ देवन प्रसाददिंद पुनः नानु कन्यॆयागिये उळिदुकॊंडॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नूनं तस्यैव देवस्य प्रसादात् पुनरेव तु।  
@@ -392,6 +469,11 @@ Without doubt, through the grace of that god, I once more became a virgin, O reg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूर्खळाद नानु कर्णनु नन्न मगनॆंदु तिळिदिद्दरू अवनन्नु उपेक्षिसिबिट्टॆनु. विप्रर्षे! अदु नन्नन्नु सुडुत्तिदॆ. निनगॆ इदॆल्लवू चॆन्नागिये तिळिदिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -416,6 +498,11 @@ Without doubt, through the grace of that god, I once more became a virgin, O reg
 <details><summary>Ganguli</summary>
 
 This burns me, O regenerate Rishi, as is well-known to thee. Whether it is sinful or not so, I have told thee truth. It behoveth thee, O holy one, to gratify the craving I feel for beholding that son of mine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु माडिद कार्यवु पापकरवो-पुण्यकरवो - नडॆदहागॆ निनगॆ हेळिद्देनॆ. भगवन्! नन्न ई भयवन्नु नीगिसबेकु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -443,6 +530,11 @@ This burns me, O regenerate Rishi, as is well-known to thee. Whether it is sinfu
 O foremost of ascetics, let this king also, O sinless one, obtain the fruition today of that wish of his which he cherishes in his bosom and which has become known to thee.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! मुनिसत्तम! राजन हृदयदल्लिरुवुदन्नू नीनु तिळिदुकॊंडिरुवॆ. अदू कूड इंदे ईडेरुवंतॆ माडु!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्चास्य राज्ञो विदितं हृदिस्थं भवतोऽनघ।  
@@ -466,6 +558,11 @@ O foremost of ascetics, let this king also, O sinless one, obtain the fruition t
 <details><summary>Ganguli</summary>
 
 Thus addressed by Kunti, Vyasa, that foremost of all persons, said unto her in reply,--'Blessed be thou; all that thou hast said unto me will happen. (As regards the birth of Karna) no fault is ascribable to thee. Thou wert restored to virginity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळु हीगॆ हेळलु वेदविदरल्लि श्रेष्ठ व्यासनु इंतॆंदनु: "साधु! इवॆल्लवू सरियागिये इवॆ. इवु हागॆये आगबेकागिद्दित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -493,6 +590,11 @@ Thus addressed by Kunti, Vyasa, that foremost of all persons, said unto her in r
 The deities are possessed of (Yoga) puissance. They are able to penetrate human bodies. There are deities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदरल्लि निन्न अपराधवेनू इल्ल. आग नीनु कन्याभावदल्लिद्दॆ. देवतॆगळु सिद्धिगळ ऐश्वर्यवंतरु. इतरर शरीरगळन्नु प्रवेशिसबल्लरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपराधश्च ते नास्ति कन्याभावं गता ह्यसि।  
@@ -518,6 +620,11 @@ The deities are possessed of (Yoga) puissance. They are able to penetrate human 
 They beget (offspring) by thought alone. By word, by sight, by touch, and by sexual union, also, they beget children. These are the five methods. Thou belongest to the order of humanity. Thou hast no fault (in what happened). Know this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संकल्प, वचन, दृष्टि, स्पर्ष मत्तु समागम - ई ऐदु विधगळल्लि मक्कळन्नु हुट्टिसुव देवसंघगळिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सन्ति देवनिकायाश्च संकल्पाज्जनयन्ति ये।  
@@ -541,6 +648,11 @@ They beget (offspring) by thought alone. By word, by sight, by touch, and by sex
 <details><summary>Ganguli</summary>
 
 O Kunti. Let the fever of thy heart be dispelled. For those that are mighty, everything is becoming.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यधर्मवु देवधर्मदॊडनॆ सेरुवुदिल्ल. कुंति! इदन्नु अर्थमाडिकॊंडु निन्न मानसिक ज्वरवन्नु कळॆदुको!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -570,6 +682,11 @@ O Kunti. Let the fever of thy heart be dispelled. For those that are mighty, eve
 [^g15_15_30_1_n1]: The puissance here referred to is that of Anima, Laghima, etc. i.e., the capacity of becoming minute and subtile, etc.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलवंतर ऎल्लवू ऒळ्ळॆयदे! बलवंतर ऎल्लवू शुचियादुदे! बलवंतरु माडिद ऎल्लवू धर्म! मत्तु ऎल्लवू बलवंतरद्दे आगिरुत्तदॆ!""
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वं बलवतां पथ्यं सर्वं बलवतां शुचि।  
@@ -579,6 +696,11 @@ O Kunti. Let the fever of thy heart be dispelled. For those that are mighty, eve
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘बलवानोंका सब कुछ ठीक या लाभदायक है। बलवानोंका सारा कार्य पवित्र है। बलवानोंका सब कुछ धर्म है और बलवानोंके लिये सारी वस्तुएँ अपनी हैं’॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि आश्रमवासिकपर्वदल्लि पुत्रदर्शनपर्वदल्लि व्यासकुंतीसंवाद ऎन्नुव मूवत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

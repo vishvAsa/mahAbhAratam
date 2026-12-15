@@ -14,6 +14,11 @@ title_full = "005 स्वामिभक्त एवं दयालु प�
 
 स्वामिभक्त एवं दयालु पुरुषकी श्रेष्ठता बतानेके लिये इन्द्र और तोतेके संवादका उल्लेख
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दयालु भक्तजनर गुणगळेनॆंदु केळलु युधिष्ठिरनिगॆ भीष्मनु दयालु मत्तु भक्तियुत गिळि-मरगळ कथॆयन्नु हेळिदुदु (1-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "005 स्वामिभक्त एवं दयालु प�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'O thou that knowest the truths of religion, I wish to hear of the merits of compassion, and of the characteristics of devout men. Do thou, O sire, describe them to me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! दयालु भक्तजनर गुणगळन्नु केळबयसुत्तेनॆ. अदन्नु संपूर्णवागि हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -94,6 +104,13 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 In the territories of the king of Kasi, a fowler, having poisoned arrows with him went out of his village on a hunting excursion in search of antelopes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “काशिराजन राज्यद बेटॆगारनोर्वनु विषदल्लि अद्दिद बाणवन्नु तॆगॆदुकॊंडु जिंकॆयन्नु बेटॆयाडलु ग्रामदिंद हॊरटनु. [^bmr_13_005_5_1]
+
+[^bmr_13_005_5_1]: ई श्लोकक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: अत्राप्युदाहरंतीममितिहासं पुरातनम्।   वासवस्य च संवादं शुकस्य च महात्मनः।।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विषये काशिराजस्य ग्रामान्निष्क्रम्य लुब्धकः।  
@@ -124,6 +141,11 @@ In the territories of the king of Kasi, a fowler, having poisoned arrows with hi
 Desirous of obtaining, meat, when in a big forest in pursuit of the chase, he discovered a drove of antelopes not far from him, and discharged his arrow at one of them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनतिदूरदल्लिये आ महावनदल्लि मांसवन्नु बयसुत्तिद्द व्याधनु जिंकॆयन्नु नोडि बाणवन्नु प्रयोगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र चामिषलुब्धेन लुब्धकेन महावने।  
@@ -148,6 +170,11 @@ Desirous of obtaining, meat, when in a big forest in pursuit of the chase, he di
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जिंकॆयन्नु हॊडॆयलॆंदु बिट्ट आ अमोघ बाणवु गुरितप्पि अल्लिद्द ऒंदु महा वृक्षक्कॆ तागितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -179,6 +206,11 @@ Desirous of obtaining, meat, when in a big forest in pursuit of the chase, he di
 The arrows of that folder of irresistible arms, discharged for the destruction of the antelope, missed its aim and pierced a mighty forest-tree. The tree, violently pierced with that arrow tipped with virulent poison, withered away, shedding its leaves and fruits. The tree having thus withered a parrot that had lived in a hollow of its trunk all his life, did not leave his nest out of affection for the lord of the forest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलवागि प्रयोगिसल्पट्ट आ तीक्ष्ण विषपूरित बाणद हॊडॆतदिंदागि ऎलॆ-हण्णुगळु उदुरि आ मरवु ऒणगि होयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तीक्ष्णविषदिग्धेन शरेणातिबलात् क्षतः।  
@@ -204,6 +236,11 @@ The arrows of that folder of irresistible arms, discharged for the destruction o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ मरद कॊटरॆयल्लि बहुकालदिंद वासिसुत्तिद्द गिळियॊंदु मात्र अ वृक्षद मेलिन भक्तियिंदागि अदन्नु बिट्टु होगलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् वृक्षे तथाभूते कोटरेषु चिरोषितः।  
@@ -227,6 +264,11 @@ The arrows of that folder of irresistible arms, discharged for the destruction o
 <details><summary>Ganguli</summary>
 
 Motionless and without food silent and sorrowful, that grateful and virtuous parrot also withered away with the tree.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+माडिद उपकारवन्नु स्मरिसुव आ कृतज्ञ मत्तु धर्मात्मा गिळियु ऎल्लियू संचरिसलू होगुत्तिरलिल्ल. आहारवन्नू तिन्नुत्तिरलिल्ल. अदरिंद अदु बहळवागि आयासगॊंडु, अदर ध्वनियू कुसिदु होगित्तु. वासिसुत्तिद्द आ मरदंतॆ तानू ऒणगिहोयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -254,6 +296,11 @@ Motionless and without food silent and sorrowful, that grateful and virtuous par
 The conqueror of Paka (Indra) was struck with wonder upon finding that high-souled, and generous-hearted bird thus uninfluenced by misery or happiness and possessing extraordinary resolution.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उदारबुद्धिय, महा सत्त्वयुतवाद, अतिमानुषवागि वर्तिसुत्तिद्द, दुःख-सुखगळन्नु समनागि काणुत्तिद्द आ गिळिय कुरितु तिळिद पाकशासननु विस्मितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुदारं महासत्त्वमतिमानुषचेष्टितम् ।  
@@ -277,6 +324,11 @@ The conqueror of Paka (Indra) was struck with wonder upon finding that high-soul
 <details><summary>Ganguli</summary>
 
 Then the thought arose in Sakra's mind,--How could this bird come to possess humane and generous feelings which are impossible in one belonging to the world of lower animals?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“तिर्यग्योनियल्लि हुट्टिद ई पक्षियु हेगॆ तानॆ दयाभाववन्नु ताळिकॊंडिदॆ?” ऎंदु शक्रनु योचिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -303,6 +355,11 @@ Then the thought arose in Sakra's mind,--How could this bird come to possess hum
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“अथवा ऎल्ल प्राणिगळल्लियू ऎल्ल भावगळू काणिसिकॊळ्ळुत्तवॆ. इदु असंभववेनल्ल!” ऎंदु योचिसियू अवनु समाधानपट्टुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -340,6 +397,11 @@ Then the thought arose in Sakra's mind,--How could this bird come to possess hum
 Perchance, there is nothing wonderful in the matter, for all creatures are seen to evince kindly and generous feelings towards others.--Assuming then the shape of a Brahmana, Sakra descended on the Earth and addressing the bird, said,--O Suka, O best of birds, the grand-daughter (Suki) of Daksha has become blessed (by having thee as her offspring).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग मनुष्यन रूपवन्नु तळॆदु ब्राह्मणवेषदल्लि भूमिगॆ इळिदु शक्रनु आ पक्षिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो ब्राह्मणवेषेण मानुषं रूपमास्थितः।  
@@ -363,6 +425,11 @@ Perchance, there is nothing wonderful in the matter, for all creatures are seen 
 <details><summary>Ganguli</summary>
 
 I ask thee, for what reason dost thou not leave this withered tree?--Thus questioned, the Suka bowed unto him and thus replied:--Welcome to thee O chief of the gods, I have recognised thee by the merit of my austere penances--Well-done, well-done!--exclaimed the thousand-eyed deity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“पक्षिगळल्लिये श्रेष्ठ गिळिये! निन्नंतह संतानवन्नु पडॆदु दाक्षायणी शुकियु श्रेष्ठळादळु! निन्नल्लि ऒंदु केळबेकॆंदिद्देनॆ – ऒणगि होगिद्दरू ई मरवन्नु नीनु एकॆ त्यजिसुत्तिल्ल?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -390,6 +457,11 @@ I ask thee, for what reason dost thou not leave this withered tree?--Thus questi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ केळलु गिळियु तलॆबागि अवनिगॆ नमस्करिसि हेळितु: “देवराजनिगॆ स्वागत! तपस्सिन प्रभावदिंद नीनु यारॆंदु ननगॆ तिळियितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ पृष्टः शुकः प्राह मूर्ध्ना समभिवाद्य तम्।  
@@ -415,6 +487,11 @@ I ask thee, for what reason dost thou not leave this withered tree?--Thus questi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग सहस्राक्षनु “साधु! साधु! तपस्सिन विज्ञानवु ऎंथहुदु! ” ऎंदु प्रशंसिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दशशताक्षेण साधु साध्विति भाषितम्।  
@@ -438,6 +515,11 @@ I ask thee, for what reason dost thou not leave this withered tree?--Thus questi
 <details><summary>Ganguli</summary>
 
 Then the latter praised him in his mind, saying,--O, how wonderful is the knowledge which he possesses.--Although the destroyer of Vala knew that parrot to be of a highly virtuous character and meritorious in action, he still enquired of him about the reason of his affection for the tree. This tree is withered and it is without leaves and fruits and is unfit to be the refuge of birds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ गिळियु परम धार्मिक मत्तु शुभकर्मि ऎंदु तिळिदू बलसूदननु पुनः प्रश्निसिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -465,6 +547,11 @@ Then the latter praised him in his mind, saying,--O, how wonderful is the knowle
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“ई वनवु इष्टॊंदु दॊड्डदागिरुवाग ऎलॆगळिल्लद, फलगळिल्लद मत्तु पक्षिगळिगॆ आश्रयवन्नु नीडलारद ई वृक्षवन्नु नीनु इन्नू एकॆ सेविसुत्तिद्दीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निष्पत्रमफलं शुष्कमशरण्यं पतत्रिणाम् ।  
@@ -490,6 +577,11 @@ Then the latter praised him in his mind, saying,--O, how wonderful is the knowle
 Why dost thou then cling to it?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎलॆ मत्तु कॊटरॆगळिंद तुंबिरुव मत्तु संचारक्कू पर्याप्तवागिरुव इन्नू अनेक शुभ मरगळु ई महावनदल्लि इवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्येऽपि बहवो वृक्षाः पत्रसंच्छन्नकोटराः।  
@@ -513,6 +605,11 @@ Why dost thou then cling to it?
 <details><summary>Ganguli</summary>
 
 This forest, too, is vast and in this wilderness there are numerous other fine trees whose hollows are covered with leaves and which thou canst choose freely and to thy heart's content. O patient one exercising due discrimination in thy wisdom, do thou forsake this old tree that is dead and useless and shorn of all its leaves and no longer capable of any good.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धीर! आयस्सन्नु कळॆदुकॊंडिरुव, सामर्थ्यवन्नू कळॆदुकॊंडिरुव, सारवु क्षीणिसिरुव, श्रीयन्नू कळॆदुकॊंडिरुव इदर कुरितु प्रज्ञॆयन्नु बळसि विमर्शिसि अस्थिरवागिरुव ई मरवन्नु तॊरॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -545,6 +642,11 @@ This forest, too, is vast and in this wilderness there are numerous other fine t
 "Bhishma said, 'The virtuous Suka, hearing these words of Sakra, heaved a deep sigh and sorrowfully replied unto him, saying--O consort of Sachi, and chief of the gods, the ordinances of the deities are always to be obeyed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रनाडिद आ मातन्नु केळि धर्मात्म गिळियु दीर्घ निट्टुसिरन्नु बिडुत्ता दीननागि ई मातन्नाडितु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदुपश्रुत्य धर्मात्मा शुकः शक्रेण भाषितम्।  
@@ -564,6 +666,11 @@ _भीष्मजी कहते हैं—_ राजन्! इन्द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“शचीपते! सुराधिप! देवतॆगळन्नु मीरि नडॆयबारदु. ई विषयदल्लि नानु हेळुवुदन्नु नीनु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -590,6 +697,11 @@ _भीष्मजी कहते हैं—_ राजन्! इन्द�
 Do thou listen to the reason of the matter in regard to which thou hast questioned me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु ई मरदल्लिये हुट्टिदॆ. साधु गुणगळिंद युक्तनागि बॆळॆदॆ. तंदॆयु बालकनन्नु हेगो हागॆ ई मरवु नन्नन्नु रक्षिसिकॊंडु बंदिदॆ. इल्लि ननगॆ शत्रुगळ पीडॆयू आगलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन्नहं द्रुमे जातः साधुभिश्च गुणैर्युतः।  
@@ -609,6 +721,11 @@ Do thou listen to the reason of the matter in regard to which thou hast question
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! दीनभावदिंद मत्तु ई वृक्षद कुरिताद भक्ति भावदिंदागि इदन्नु तॊरॆयदे इरुव नन्न ई अनुक्रोशवन्नु विफलगॊळिसलु एकॆ प्रयत्निसुत्तिरुवॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -646,6 +763,11 @@ Do thou listen to the reason of the matter in regard to which thou hast question
 Here, within this tree, was I born, and here in this tree have I acquired all the good traits of my character, and here in this tree was I protected in my infancy from the assaults of my enemies. O sinless one, why art thou, in thy kindness, tampering with the principle of my conduct in life? I am compassionate, and devoutly intent on virtue, and steadfast in conduct.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनुक्रोशवे साधुगळ महा धर्मलक्षणवागिदॆ. अनुक्रोशवे सदा साधुगळिगॆ संतसवन्नुंटुमाडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुक्रोशो हि साधूनां महद्धर्मस्य लक्षणम्।  
@@ -671,6 +793,11 @@ Here, within this tree, was I born, and here in this tree have I acquired all th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मसंशयगळुंटादाग देवतॆगळॆल्लरू निन्नन्ने केळुत्तारॆ. आदुदरिंद देव! नीनु देवतॆगळ अधिपतियागि प्रतिष्ठितनागिरुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -700,6 +827,11 @@ Here, within this tree, was I born, and here in this tree have I acquired all th
 <details><summary>Ganguli</summary>
 
 Kindliness of feeling is the great test of virtue amongst the good, and this same compassionate and humane feeling is the source of perennial felicity to the virtuous.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सहस्राक्ष! नन्न उपजीवनवन्नु कॊट्टिरुव ई समर्थ वृक्षद मेलॆ ननगॆ भक्तियिरुवाग इदन्नु त्यजिसु ऎंदु नीनु हेगॆ हेळबल्लॆ? इदु सरियल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -732,6 +864,11 @@ Kindliness of feeling is the great test of virtue amongst the good, and this sam
 All the gods question thee to remove their doubts in religion, and for this reason, O lord, thou hast been placed in sovereignty over them all. It behoves thee not, O thousand-eyed one, to advise me now to abandon this tree for ever. When it was capable of good, it supported my life. How can I forsake it now?--The virtuous destroyer of Paka, pleased with these well-meant words of the parrot, thus said to him:--I am gratified with thy humane and compassionate disposition.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन सौम्य मातिनिंद हर्षितनाद पाकशासननु अवन दयालुतनदिंद संतुष्टनागि गिळिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य वाक्येन सौम्येन हर्षितः पाकशासनः।  
@@ -755,6 +892,11 @@ All the gods question thee to remove their doubts in religion, and for this reas
 <details><summary>Ganguli</summary>
 
 Do thou ask a boon of me.--At this, the compassionate parrot craved this boon of him, saying,--Let this tree revive.--Knowing the great attachment of the parrot to that tree and his high character, Indra, well-pleased, caused the tree to be quickly sprinkled over with nectar.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“वरवन्नु केळिको” ऎंदु अवनु हेळलु गिळियु नित्य दयालुतन मत्तु आ वृक्षद पुनर्जीवनवन्नु वरगळागि केळितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -782,6 +924,11 @@ Do thou ask a boon of me.--At this, the compassionate parrot craved this boon of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदर दृढतॆयन्नू शीलसंपत्तन्नू तिळिदु गिळिय मेलॆ प्रीतनाद इंद्रनु कूडले आ वृक्षवन्नु अमृतदिंद सिंपडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदित्वा च दृढां भक्तिं तां शुके शीलसम्पदम्।  
@@ -801,6 +948,11 @@ Do thou ask a boon of me.--At this, the compassionate parrot craved this boon of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गिळिय दृढभक्तियिंदागि आ मरवु कूडले हण्णु, ऎलॆ मत्तु रॆंबॆगळिंद कूडि मनोरमवायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -833,6 +985,11 @@ Do thou ask a boon of me.--At this, the compassionate parrot craved this boon of
 Then that tree became replenished and attained to exquisite grandeur through the penances of the parrot, and the latter too, O great king, at the close of his life, obtained the companionship of Sakra by virtue of that act of compassion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! कर्म मत्तु दयॆयन्नु तोरिदुदरिंद आ गिळियु आयुष्यद अंत्यदल्लि शक्रन लोकवन्नु पडॆदुकॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुकश्च कर्मणा तेन आनृशंस्यकृतेन वै।  
@@ -863,6 +1020,11 @@ Then that tree became replenished and attained to exquisite grandeur through the
 Thus, O lord of men, by communion and companionship with the pious, people attain all the objects of their desire even as the tree die through its companionship with the parrot.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्येंद्र! शुकनिंद आ मरवु हेगो हागॆ भक्तिमंतरिगॆ आश्रयनीडुवुदरिंद सर्वार्थवू सिद्धियागुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेव मनुष्येन्द्र भक्तिमन्तं समाश्रितः।  
@@ -872,6 +1034,11 @@ Thus, O lord of men, by communion and companionship with the pious, people attai
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरेन्द्र! जैसे भक्तिमान् शुकका सहवास पाकर उस वृक्षने सम्पूर्ण मनोरथोंकी सिद्धि प्राप्त कर ली, उसी प्रकार अपनेमें भक्ति रखनेवाले पुरुषका सहारा पाकर प्रत्येक मनुष्य अपनी सम्पूर्ण कामनाएँ सिद्ध कर लेता है॥३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि शुक्रवासवसंवाद ऎन्नुव ऐदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

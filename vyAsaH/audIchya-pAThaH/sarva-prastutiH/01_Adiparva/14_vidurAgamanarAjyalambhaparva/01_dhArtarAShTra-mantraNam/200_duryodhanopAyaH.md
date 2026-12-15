@@ -22,6 +22,11 @@ title_full = "200 धृतराष्ट्र और दुर्योधन
 
 धृतराष्ट्र और दुर्योधनकी बातचीत, शत्रुओंको वशमें करनेके उपाय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अभिप्रायगळेनॆंदु धृतराष्ट्रनु केळलु पांडवरन्नु नाशपडिसलु दुर्योधननु हलवारु उपायगळन्नु हंचिकॊंडिदुदु (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "200 धृतराष्ट्र और दुर्योधन
 (Viduragamana Parva continued)
 
 "Vaisampayana said, 'Dhritarashtra replied saying, I desire to do exactly what you would recommend. But I do not wish to inform Vidura of it even by a change of muscle. It was, therefore, O son, that I was applauding the Pandavas in Vidura's presence, so that he might not know even by a sign what is in my mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “निम्म हागॆ नानू कूड अदर कुरिते चिंतिसुत्तेनॆ. विदुरन ऎदिरु ननगनिसिद्दुदन्नु हेळलु इष्टपडलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _धृतराष्ट्रने कहा—_ बेटा! मैं भ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विदुरनिगॆ नन्न निजवाद अभिप्राय इंगितगळु तिळियबारदॆंदु अवन ऎदिरु विशेषवागि अवर गुणगळन्ने हॊगळुत्तिरुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +114,11 @@ _धृतराष्ट्रने कहा—_ बेटा! मैं भ�
 Now that Vidura hath gone away, this is the time, O Suyodhana (Duryodhana), for telling me what thou hast hit upon, and what, O Radheya (Karna), thou too hast hit upon.'
 
 "Duryodhana said.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुयोधन! ई विषयदल्लि निनगेनन्निसुत्तिदॆ ऎन्नुवुदन्नु हेळु. राधेय! नीनू कूड निन्न अभिप्रायवन्नु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -136,6 +156,11 @@ Now that Vidura hath gone away, this is the time, O Suyodhana (Duryodhana), for 
 'Let us, O father, by means of trusted and skilful and adroit Brahmanas, seek to produce dissensions between the sons of Kunti and Madri.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “पांडवरल्लिये कुंतिपुत्ररु मत्तु माद्रिपुत्ररल्लि भेदवन्नुंटु माडलु समर्थ आप्त कुशलविप्ररन्नु इंदे कळुहिसोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य तान् कुशलैर्विप्रैः सुगुप्तैराप्तकारिभिः।  
@@ -168,6 +193,11 @@ _दुर्योधन बोला—_ पिताजी! आज अत्�
 Or, let king Drupada and his sons, and all his ministers of state, be plied with presents of large wealth, so that they may abandon the cause of Yudhishthira, the son of Kunti. Or, let our spies induce the Pandavas to settle in Drupada's dominions, by describing to them, separately, the inconvenience of residing in Hastinapura, so that, separated from as, they may permanently settle in Panchala.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा राज द्रुपद, अवन पुत्ररु मत्तु अमात्यरु ऎल्लरिगू महा वित्तसंचयगळन्नित्तु कुंतीपुत्र राज युधिष्ठिरनन्नु परित्यजिसुवंतॆ माडोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा द्रुपदो राजा महद्भिर्वित्तसंचयैः।  
@@ -189,6 +219,11 @@ Or, let king Drupada and his sons, and all his ministers of state, be plied with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा अवरु अल्लिये वासिसलु बयसुवंतॆ माडोण. अवरु इल्लि बंदु वासमाडुवुदर दुष्परिणामगळन्नु पुनः पुनः ऒत्तिहेळि पांडवरु अल्लिये वासिसलु मनस्सुमाडुव हागॆ माडोण.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -220,6 +255,11 @@ Or, let king Drupada and his sons, and all his ministers of state, be plied with
 Or, let some clever spies, full of resources, sowing the seeds of dissension among the Pandavas, make them jealous of one another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा ऒळ्ळॆय कुशल उपायनिपुण मनुष्यर मूलक पार्थ परस्पररल्लि भेदवुंटागुवंतॆ माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा कुशलाः केचिदुपायनिपुणा नराः।  
@@ -239,6 +279,11 @@ Or, let some clever spies, full of resources, sowing the seeds of dissension amo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा अवरु अष्टॊंदु जनरिद्दुदरिंद सुलभवागि कृष्णॆये अवर विरुद्ध होगुवहागॆ माडबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +309,11 @@ Or, let some clever spies, full of resources, sowing the seeds of dissension amo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लवादरॆ, राजन्! उपायकुशलरिंद भीमसेनन सावन्नु एर्पडिसोण. राजन्! अवरल्लि ऎल्लरिगिंत हॆच्चु बलशालियाद अवनु इल्लवाद नंतर तम्म तेजस्सुगळन्नु कळॆदुकॊंडु अवरॆल्लरू उत्साहहीनरागुत्तारॆ. अवरॆल्लर आश्रयवु अवने ऒब्बनागिद्दुदरिंद, अवनिल्लवादाग राज्यद मेलिन अवर प्रीति, प्रयत्न ऎरडू कडिमॆयागुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -335,6 +385,11 @@ Or, let them incite Krishna against her husbands. She has many lords and this wi
 Relying upon Bhima alone, the Pandavas used to disregard us, of old. Bhima is fierce and brave and the (sole) refuge of the Pandavas. If he be slain, the others will be deprived of strength and energy. Deprived of Bhima who is their sole refuge, they will no longer strive to regain their kingdom. Arjuna, O king, is invincible in battle, if Bhima protecteth him from behind. Without Bhima, Arjuna is not equal to even a fourth part of Radheya. Indeed, O king, the Pandavas conscious of their own feebleness without Bhima and of our strength would not really strive to recover the kingdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृकोदरन बॆंबलमात्रदिंद समरदल्लि अर्जुननु अजेयनु. अवनिल्लदिद्दरॆ फल्गुणनु युद्धदल्लि राधेयन कालुभागक्कू बरुवुदिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजेयो ह्यर्जुनः संख्ये पृष्ठगोपे वृकोदरे।  
@@ -359,6 +414,11 @@ Relying upon Bhima alone, the Pandavas used to disregard us, of old. Bhima is fi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेननिल्लदे तम्म महा दौर्बल्यवन्नु अरितु मत्तु नम्म बलवन्नु अर्थमाडिकॊंडु अवर बलवु क्रमेण नशिसिहोगुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -385,6 +445,11 @@ Relying upon Bhima alone, the Pandavas used to disregard us, of old. Bhima is fi
 Or, if, O monarch, coming hither, they prove docile and obedient to us, we would then seek to repress them according to the dictates of political science (as explained by Kanika).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! पार्थरु इल्लिगॆ बंदु नम्म आज्ञॆगळिगॆ नडॆदुकॊंडरॆंदरॆ अवरन्नु सुलभवागि निर्मूलन माडबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इहागतेषु वा तेषु निदेशवशवर्तिषु।  
@@ -408,6 +473,11 @@ Or, if, O monarch, coming hither, they prove docile and obedient to us, we would
 <details><summary>Ganguli</summary>
 
 Or, we may tempt them by means of handsome girls, upon which the princess of Panchala will get annoyed with them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा अवरिगॆ ऒब्बराद मेलॆ इन्नॊब्ब सुंदर तरुणियरन्नु तोरिसि आसॆपडिसोण. हीगॆ कृष्णॆयु कौंतेयरन्नु तिरस्करिसुत्ताळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -440,6 +510,11 @@ Or, we may tempt them by means of handsome girls, upon which the princess of Pan
 Or, O Radheya, let messengers be despatched to bring them hither, so that, when arrived, we may through trusted agents, by some of the above methods, cause them to be slain. Strive, O father, to employ any of these (various) methods that may appear to thee faultless. Time passeth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा राधेयनन्नु कळुहिसि अवरन्नु इल्लिगॆ करॆतरिसोण. दारियल्लि आप्त ढकायितरु अवर मेलॆ आक्रमण माडि कॊल्लुव हागॆ माडोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रेष्यतां चैव राधेयस्तेषामागमनाय वै।  
@@ -470,6 +545,13 @@ Or, O Radheya, let messengers be despatched to bring them hither, so that, when 
 <details><summary>Ganguli</summary>
 
 Before their confidence in king Drupada--that bull amongst kings--is established we may succeed, O monarch, to encounter them. But after their confidence hath been established in Drupada, we are sure to fail.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवुगळल्लि निनगॆ यावुदु निर्दोषवॆनिसुत्तदॆयो अदन्नु तडवागुवुदरॊळगॆ कार्यगतगॊळिसु.
+
+पार्थिवर्षभ द्रुपदनु संपूर्ण विश्वासवन्नु पडॆयुवुदरॊळगॆ अवर कुरितु एनादरू माडलु साध्य. नंतर साध्यवागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -512,6 +594,11 @@ Before their confidence in king Drupada--that bull amongst kings--is established
 These, O father, are my views for the discomfiture of the Pandavas. Judge whether they be good or bad. What, O Karna, dost thou think?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तात! नन्न प्रकार इवुगळ मूलक अवरन्नु निग्रहिसबल्लॆवु. राधेय! नानु सरियो अथवा अल्लवो? निनगेनन्निसुत्तदॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा मम मतिस्तात निग्रहाय प्रवर्तते।  
@@ -521,6 +608,11 @@ These, O father, are my views for the discomfiture of the Pandavas. Judge whethe
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पिताजी! शत्रुओंको वशमें करनेके लिये ये ही उपाय मेरी बुद्धिमें आते हैं; मेरा यह विचार भला है या बुरा, यह आप जानें। अथवा कर्ण! तुम्हारी क्या राय है?॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि विदुरागमनपर्वदल्लि दुर्योधनवाक्यदल्लि नूरातॊंभत्त्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

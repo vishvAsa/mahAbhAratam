@@ -14,6 +14,11 @@ title_full = "166 भीष्मकी अनुमति पाकर यु�
 
 भीष्मकी अनुमति पाकर युधिष्ठिरका सपरिवार हस्तिनापुरको प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीष्मन अनुमतियन्नु पडॆदु युधिष्ठिरनु हस्तिनापुरक्कॆ हिंदिरुगिदुदु (1-13).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -103,6 +108,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 "Vaisampayana said, 'When Bhishma became silent, the entire circle of king (who were seated around him) became perfectly silent. Indeed, they all sat motionless there, like figures painted on canvass. Then Vyasa the son of Satyavati, having reflected for a moment, addressed the royal son of Ganga, saying, 'O king, the Kuru chief Yudhishthira has been restored to his own nature, along with all brothers and followers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भीष्मनु सुम्मनागलु अल्लि सेरिद्द ऎल्लरू चित्रपटदल्लि अंकितगॊंड चित्रगळंतॆ स्तब्धरादरु. आग ऒंदु क्षण योचिसिद सत्यवतीसुत व्यासनु मलगिद्द नृप गांगेयनिगॆ ई मातन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुहूर्तमिव च ध्यात्वा व्यासः सत्यवतीसुतः।  
@@ -124,6 +134,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“राजन्! कुरुराज युधिष्ठिरनु ईग शांत मत्तु संदेहरहितनागि तन्न प्रकृतियन्नु पडॆदुकॊंडिद्दानॆ. नरव्याघ्र! अवनु भ्रातृगळॊंदिगॆ, सर्व पार्थिवरु मत्तु अनुयायिगळॊंदिगॆ, हागू धीमत कृष्णनॊंदिगॆ निन्न सेवॆयल्लि बंदिद्दानॆ. इन्नु नीनु अवरिगॆ हस्तिनापुरक्कॆ हॊरडुव अनुमतियन्नु नीडबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -152,6 +167,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! स�
 With Krishna of great intelligence by his side, he bends his head in reverence unto thee. It behoveth thee to give him leave for returning to the city.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवंत व्यासनु हीगॆ हेळलु पृथिवीपति नदीसुतनु अमात्यरॊडनिद्द युधिष्ठिरनिगॆ अनुमतियन्नु नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो भगवता व्यासेन पृथिवीपतिः।  
@@ -175,6 +195,11 @@ With Krishna of great intelligence by his side, he bends his head in reverence u
 <details><summary>Ganguli</summary>
 
 Thus addressed by the holy Vyasa, the royal son of Santanu and Ganga dismissed Yudhishthira and his counsellors. The royal son of Santanu, addressing his grandson in a sweet voice, also said, 'Do thou return to the city, O king! Let fever of thy heart be dispelled.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग नृप शांतनवनु मधुरवागि अवनिगॆ हेळिदनु कूड: “राजन्! पुरवन्नु प्रवेशिसु. निन्न मानस ज्वरवु कळॆयलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -208,6 +233,11 @@ Thus addressed by the holy Vyasa, the royal son of Santanu and Ganga dismissed Y
 Do thou adore the deities in diverse sacrifices distinguished by large gifts of food and wealth, like Yayati himself, O foremost of kings, endued with devotion and self-restraint.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! यायातियंतॆ नीनु श्रद्धॆ मत्तु इंद्रियनिग्रहगळॊंदिगॆ अनेक आप्तदक्षिणॆगळन्नित्तु विविध यज्ञगळन्नु माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यजस्व विविधैर्यज्ञैर्बह्वन्नैः स्वाप्तदक्षिणैः ।  
@@ -239,6 +269,11 @@ Do thou adore the deities in diverse sacrifices distinguished by large gifts of 
 Devoted to the practice of the Kshatriya order, do thou, O son of Pritha, gratify the Pitris and the deities. Thou shalt then earn great benefits.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! क्षत्रधर्मरतनागि पितृ-देवतॆगळन्नु तृप्तिपडिसु. श्रेयस्सन्नु हॊंदुत्तीयॆ मत्तु मानस ज्वरवन्नू कळॆदुकॊळ्ळुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रधर्मरतः पार्थ पितॄन् देवांश्च तर्पय।  
@@ -262,6 +297,11 @@ Devoted to the practice of the Kshatriya order, do thou, O son of Pritha, gratif
 <details><summary>Ganguli</summary>
 
 Indeed, let the fever of thy heart be dispelled. Do thou gladden all thy subjects. Do thou assure them and establish peace among all. Do thou also honour all thy well-wishers with such rewards as they deserve!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वप्रजॆगळन्नू रंजिसु. मंत्रिगळे मॊदलाद प्रकृतिगळन्नु संतविसु. यथार्हवागि सुहृदयरन्नु फल-सत्कारगळिंद गौरविसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -289,6 +329,11 @@ Indeed, let the fever of thy heart be dispelled. Do thou gladden all thy subject
 Let all thy friends and well-wishers live, depending on thee for their means, even as birds live, depending for their means upon a full-grown tree charged with fruit and standing on a sacred spot.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! देवस्थानगळल्लि इरुव फलवंत वृक्षवन्नु पक्षिगळु हेगॆ आश्रयिसुत्तवॆयो हागॆ निन्नन्नु अवलंबिसि निन्न मित्ररु मत्तु सुहृदयरु जीविसुवंतागलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनु त्वां तात जीवन्तु मित्राणि सुहृदस्तथा।  
@@ -314,6 +359,11 @@ Let all thy friends and well-wishers live, depending on thee for their means, ev
 When the hour comes for my departure from this world, do thou come here, O king. The time when I shall take leave of my body is that period when the sun, stopping in his south-ward course, will begin to return northwards!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! दिनकरनु दक्षिणायनदिंद हिंदिरुगि उत्तरायणक्कॆ बरुव समयदल्लि नीनु नन्न बळि बरबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आगन्तव्यं च भवता समये मम पार्थिव।  
@@ -333,6 +383,11 @@ When the hour comes for my departure from this world, do thou come here, O king.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये आगलॆंदु हेळि पितामहनिगॆ नमस्करिसि कौंतेयनु सपरिवारनागि नागसाह्वय नगरिगॆ हॊरटनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -361,6 +416,11 @@ When the hour comes for my departure from this world, do thou come here, O king.
 The son of Kunti answered, 'So be it!' And saluted his grandsire with reverence and then set out, with all his relatives and followers, for the city called after the elephant. Placing Dhritarashtra at the head and also Gandhari who was exceedingly devoted to her lord, and accompanied by the Rishis and Kesava, as also by the citizens and the inhabitants of the country and by his counsellors, O monarch, that foremost one of Kuru's race entered the city named after the elephant.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्र मत्तु पतिव्रतॆ गांधारियरन्नु मुंदिट्टुकॊंडु ऋषिगळु, सर्व भ्रातृगळु मत्तु केशवरॊडनॆ, पौरजानपदरु मत्तु मंत्रिवृद्धरॊडनॆ कुरुश्रेष्ठ पार्थिवनु वारणसाह्वय पुरवन्नु प्रवेशिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रं पुरस्कृत्य गान्धारीं च पतिव्रताम्।  
@@ -372,6 +432,13 @@ The son of Kunti answered, 'So be it!' And saluted his grandsire with reverence 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! उन कुरुश्रेष्ठ युधिष्ठिरने राजा धृतराष्ट्र और पतिव्रता गान्धारी देवीको आगे करके समस्त ऋषियों, भाइयों, श्रीकृष्ण, नगर और जनपदके लोगों तथा बड़े-बूढ़े मन्त्रियोंके साथ हस्तिनापुरमें प्रवेश किया॥१६-१७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि भीष्मानुज्ञाय ऎन्नुव नूराऐवत्तॆरडने अध्यायवु.  
+इदु श्री महाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्ववु।  
+इदूवरॆगिन ऒट्टु महापर्वगळु – 12/18, उपपर्वगळु-87/100, अध्यायगळु-1833/1995, श्लोकगळु-69323/73784
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

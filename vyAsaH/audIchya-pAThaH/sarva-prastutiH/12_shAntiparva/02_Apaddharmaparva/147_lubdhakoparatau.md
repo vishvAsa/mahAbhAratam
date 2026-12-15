@@ -14,6 +14,11 @@ title_full = "147 बहेलियेका वैराग्य"
 
 बहेलियेका वैराग्य
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+व्याधन वैराग्य (1-10).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "147 बहेलियेका वैराग्य"
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'The fowler, seeing the pigeon fall into the fire, became filled with compassion and once more said, 'Alas, cruel and senseless that I am, what have I done!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “कृपॆयिंद व्याकुलनाद व्याधनु अग्नियल्लि बिद्द पारिवाळवन्नु नोडि पुनः ई मातन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _भीष्मजी कहते हैं—_ राजन्! भूखस�
 I ant certainly a mean wretch! Great will be my sin for everlasting years! Indulging in such self-reproaches he began to say, repeatedly, 'I am unworthy of credit. My understanding is wicked.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अय्यो! क्रूरियू मूढनू आद नानु इदेनु माडिबिट्टॆ! एकॆंदरॆ नित्यवू पापवु नन्न हृदयदल्लि जीविसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमीदृशं नृशंसेन मया कृतमबुद्धिना।  
@@ -94,6 +109,11 @@ I ant certainly a mean wretch! Great will be my sin for everlasting years! Indul
 <details><summary>Ganguli</summary>
 
 I am ever sinful in my resolves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ पुनः पुनः तन्नन्नु निंदिसिकॊळ्ळुत्ता हीगॆ हेळिदनु: “सदा मोसवन्ने निश्चयिसिरुव नन्नंथह अति दुर्बुद्धिगॆ धिक्कार!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -133,6 +153,11 @@ I am ever sinful in my resolves.
 Alas, abandoning all kinds of honourable occupation, I have become a fowler A cruel wretch that I am, without doubt, this high-souled pigeon, by laying down his own life, has read me a grave lesson. Abandoning wives and sons, I shall certainly cast off my very life-breaths that are so dear. The high-souled pigeon has taught me that duty. From this day, denying every comfort to my body, I shall wear it out even as a shallow tank in the season of summer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुभकर्मवन्नु परित्यजिसि नानु पक्षिगळन्नु हिडियुव व्याधनादॆ. इंदु क्रूरनागिरुव ननगॆ तन्न मांसवन्नित्तु महात्म पारिवाळवु उपदेशवन्नु नीडिदॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुभं कर्म परित्यज्य सोऽहं शकुनिलुब्धकः।  
@@ -165,6 +190,11 @@ Alas, abandoning all kinds of honourable occupation, I have become a fowler A cr
 Capable of bearing hunger, thirst, and penances, reduced to emaciation, and covered with visible veins all over, I shall, by diverse kinds of practise such vows as have a reference to the other world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग नानु पत्नी पुत्ररन्नु बिट्टु नन्न प्राणगळन्नू त्यजिसुत्तेनॆ. अतिधर्मि पारिवाळवु ननगॆ धर्मवन्नु उपदेशिसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहं त्यक्ष्ये प्रियान् प्राणान् पुत्रान् दारांस्तथैव च ॥ ५ ॥  
@@ -191,6 +221,11 @@ Capable of bearing hunger, thirst, and penances, reduced to emaciation, and cove
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इंदिनिंद नानु सर्वभोगगळन्नू वर्जिसि नन्न देहवन्नु ग्रीष्मऋतुविनल्लि सण्ण कॊळदल्लि स्वल्पवे नीरिरुवंतॆ शोषिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्यप्रभृति देहं स्वं सर्वभोगैर्विवर्जितम् ॥ ६ ॥  
@@ -216,6 +251,11 @@ Capable of bearing hunger, thirst, and penances, reduced to emaciation, and cove
 Alas, by giving up his body, the pigeon has shown the worship that should be paid to a guest. Taught by his example. I shall henceforth practise righteousness. Righteousness is the highest refuge (of all creatures). Indeed, I shall practise such righteousness as has been seen in the righteous pigeon, that foremost of all winged creatures.' Having formed such a resolution and said these words, that fowler, once of fierce deeds, proceeded to make an unreturning tour of the world, observing for the while the most rigid vows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हसिवु-बायारिकॆ-बिसिलन्नु सहिसिकॊंडु नरगळु काणिसिकॊळ्ळुवष्टु कृशनागुत्तेनॆ. पारलौकिक सुखवन्नु नीडुव बहुविधद उपवासगळन्नाचरिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षुत्पिपासातपसहः कृशो धमनिसंततः ॥ ७ ॥  
@@ -236,6 +276,11 @@ Alas, by giving up his body, the pigeon has shown the worship that should be pai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आहा! ई पक्षियु तन्न देहवन्नित्तु अतिथिपूजनॆयन्नु तोरिसिकॊट्टिदॆ. आदुदरिंद नानू कूड धर्मद आचरणॆयन्नु माडुत्तेनॆ. एकॆंदरॆ धर्मवे परम गतियु. आ धर्मिष्ठ श्रेष्ठ पक्षियु याव धर्मवन्नु तोरिसिदॆयो अदे धर्मवन्नु नानू कूड नडॆसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +308,11 @@ Alas, by giving up his body, the pigeon has shown the worship that should be pai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि धर्माचरणॆय निश्चयवन्नु माडि आ रौद्र कर्मि व्याधनु कठोर व्रतवन्नु आश्रयिसि महाप्रस्थानद पथदल्लि हॊरटुहोदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -303,6 +353,11 @@ He threw away his stout staff, his sharp-pointed iron-stick, his nets and spring
 [^g12_12_147_1_n1]: Mahaprasthana is literally an unreturning departure. When a person leaves home for wandering through the world till death puts a stop to his wanderings, he is said to go on Mahaprasthana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हॊरडुवाग अवनु तन्न पंजरदल्लि बंधियागिद्द पारिवाळवन्नु मुक्तगॊळिसि तन्न कोलु, ईटि, बलॆ मत्तु पंचरगळन्नु अल्लिये बिट्टुबिट्टनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो यष्टिं शलाकां च क्षारकं पञ्जरं तथा।  
@@ -312,6 +367,11 @@ He threw away his stout staff, his sharp-pointed iron-stick, his nets and spring
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उस समय उसने उस बन्दी की हुई कबूतरीको पिंजरेसे मुक्त करके अपनी लाठी, शलाका, जाल, पिंजड़ा सब कुछ छोड़ दिया॥११॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि आपद्धर्म पर्वदल्लि लुब्धकोपरति ऎन्नुव नूरानल्वत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

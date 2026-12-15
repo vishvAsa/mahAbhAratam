@@ -14,6 +14,11 @@ title_full = "020 ब्राह्मणगीता—एक ब्राह�
 
 ब्राह्मणगीता—एक ब्राह्मणका अपनी पत्नीसे ज्ञानयज्ञका उपदेश करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ ब्राह्मण दंपतिगळ संवादवन्नु उदाहरिसिदुदु (1-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "020 ब्राह्मणगीता—एक ब्राह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “पार्थ! इदक्कॆ संबंधिसिदंतॆ दंपतिगळ संवादरूपवाद अभय ऎंब हॆसरिन ई पुरातन इतिहासवन्नु उदाहरिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -61,6 +71,15 @@ _श्रीकृष्ण कहते हैं—_ भरतश्रेष
 <details><summary>Ganguli</summary>
 
 "Vasudeva said, 'In this connection is cited the ancient narrative, O son of Pritha, of the discourse that took place between a married couple. A certain Brahmana's spouse, beholding the Brahmana, her husband who was a complete master of every kind of knowledge and wisdom, seated in seclusion, said unto him,--Into what region shall I go, depending on thee as my husband,--thee that art seated, having cast off all (religious) acts, that art harsh in thy conduct towards me, and that art so undiscerning?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ओर्व ज्ञान-विज्ञानपारंगतनाद ब्राह्मणनु एकांतदल्लि सुम्मने कुळितिरुवुदन्नु नोडि अवन ब्राह्मणी भार्यॆयु तन्न पतियल्लि प्रश्निसिदळु:
+
+“एनन्नू माडदे सोमारियागि कुळितुकॊळ्ळुव, कृपणनू अविद्वांसनू आद निन्नन्नु पतियन्नागि आश्रयिसिरुव नानु याव लोकक्कॆ होगुत्तेनॆ?
+
+पतियु गळिसिद लोकगळिगॆ भार्यॆयरु होगुत्तारॆ ऎन्नुवुदन्नु नावु केळिद्देवॆ. निन्नन्नु पतियन्नागि पडॆद नानु याव गतियल्लि होगुत्तेनॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -102,6 +121,11 @@ _श्रीकृष्ण कहते हैं—_ भरतश्रेष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद आ शांतात्मनु नसुनगुत्ता अवळिगॆ हेळिदनु: “सुभगे! अनघे! निन्न ई मातन्नु नानु तप्पॆंदु हेळुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स शान्तात्मा तामुवाच हसन्निव।  
@@ -133,6 +157,11 @@ _श्रीकृष्ण कहते हैं—_ भरतश्रेष
 It has been heard by us that a wife attains to those regions which are acquired by her husband.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदु ग्रहिकॆगॆ सिगुत्तदॆयो, यावुदन्नु नोडबहुदो अथवा केळबहुदो अदन्नु कर्मवॆंदु तिळियुत्तारॆ. कर्मिगळु इवे कर्मगळॆंदु तिळिदु माडुत्तिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ग्राह्यं दृश्यं च सत्यं वा यदिदं कर्म विद्यते।  
@@ -157,6 +186,11 @@ It has been heard by us that a wife attains to those regions which are acquired 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ज्ञानवन्नु तॊरॆदवरु कर्मद मूलक मोहवन्ने संग्रहिसिकॊळ्ळुत्तारॆ. ई लोकदल्लि मनुष्यनिगॆ मुहूर्तकालवादरू कर्ममाडदे इरलु साध्यविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -186,6 +220,11 @@ It has been heard by us that a wife attains to those regions which are acquired 
 <details><summary>Ganguli</summary>
 
 What, indeed, is the goal that I shall attain, having obtained thee for my husband?--Thus questioned, that Brahmana of tranquil soul then said unto her, smilingly,--O blessed dame, I am not offended with these words of thine, O sinless one.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्म, मनस्सु मत्तु मातु इवुगळ मूलकवागि नडॆयुव शुभाशुभ कर्मगळु जन्मदिंद हिडिदु पुनः जन्म पडॆयुववरॆगॆ जीविगळल्लि नडॆयुत्तले इरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -218,6 +257,11 @@ What, indeed, is the goal that I shall attain, having obtained thee for my husba
 Whatever acts exist that are adopted with the aid of others, that are seen (in consequence of their grossness), and that are true, are done as acts by men devoted to acts. Those persons that are destitute of knowledge, only store delusion by acts. Freedom from acts, again, is incapable of being attained in this world for even a moment. From birth to the attainment of a different form, action good or bad, and accomplished by acts, mind, or speech, exists in all beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यज्ञकर्मगळल्लि कंड द्रव्यगळन्नु राक्षसरु ध्वंसमाडुत्तिरुवाग नानु आत्मस्थनागिद्दॆ. अल्लि नानु नन्न नॆलॆयन्नु कंडॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्षोभिर्वध्यमानेषु दृश्यद्रव्येषु वर्त्मसु ।  
@@ -246,6 +290,13 @@ Whatever acts exist that are adopted with the aid of others, that are seen (in c
 <details><summary>Ganguli</summary>
 
 Those paths (of action) which are characterised by visible objects (such as Soma-juice and ghee for libations) being destroyed by Rakshasas, turning away from them I have perceived the seat (of the soul) that is in the body, without the aid of the soul. There dwells Brahma transcending all pairs of opposites; there Soma with Agni: and there the urger of the understanding (viz., Vayu) always moves, upholding all creatures. It is for that seat that the Grandsire Brahman and others, concentrated in Yoga, worship the Indestructible. It is for that seat that men of learning and excellent vows, of tranquil souls, and of senses completely vanquished, strive.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि निर्द्वंद्वनाद ब्रह्मनु विराजमाननागिद्दानॆ. अल्लि सोमनु अग्नियॊडनॆ नित्यवू सेरिकॊंडिरुत्तानॆ[^bmr_14_020_20_1]. धीरनाद जीवनु पंचभूतगळन्नु धरिसि अवुगळ मध्यदल्लि नॆलॆसिरुत्तानॆ.
+
+[^bmr_14_020_20_1]: सोमःसहाग्निना ऎंबुदक्कॆ व्याख्यानकाररु सोमः ऎंदरॆ इडानाडि मत्तु अग्नि ऎंदरॆ पिंगल नाडि ऎंदु हेळिद्दारॆ. इवुगळिगॆ वारणसी ऎंब संज्ञॆयिदॆ. ई नाडिगळु वरणायां ऎंदरॆ मूगिन मध्यदल्लि नॆलॆसिवॆ. भ्रोवोः घ्राणस्य च यः संधिः तस्मिन् प्रतिष्ठितः ऎंदरॆ हुब्बु मत्तु मूगिन संधियल्लि इडा-पिंगळ नाडिगळिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -278,6 +329,11 @@ Those paths (of action) which are characterised by visible objects (such as Soma
 That is not capable of being smelt by the sense of smell; nor tasted by the tongue; or touched by the organs of touch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि जितेंद्रियरू, शांतात्मरू, सुव्रतरू, विध्वांसरू आद ब्रह्मादिगळु योगयुक्तरागि आ अक्षरनन्नु उपासिसुत्तिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र ब्रह्मादयो युक्तास्तदक्षरमुपासते ।  
@@ -297,6 +353,11 @@ That is not capable of being smelt by the sense of smell; nor tasted by the tong
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ अविनाशी परब्रह्मतत्त्ववन्नु मूगिनिंद मूसलागुवुदिल्ल. नालिगॆयिंद रुचिसलु आगुवुदिल्ल. चर्मद मूलक मुट्टलू साध्यविल्ल. मनस्सिन मूलक मात्र अदर अनुभववन्नु पडॆदुकॊळ्ळबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -334,6 +395,11 @@ That is not capable of being smelt by the sense of smell; nor tasted by the tong
 It is by the mind that that is attained. It is incapable of being conquered by the eye.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु कण्णुगळिंद नोडबहुदादंथ विषयवल्ल. अदु नम्म केळुविकॆगू अतीतवागिदॆ. अव्ययवाद आ परब्रह्मतत्त्वक्कॆ वासनॆयिल्ल, स्पर्शविल्ल, रूपविल्ल मत्तु शब्धविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्षुषामविषह्यं च यत् किंचिच्छ्रवणात् परम्।  
@@ -358,6 +424,11 @@ It is by the mind that that is attained. It is incapable of being conquered by t
 <details><summary>Ganguli</summary>
 
 It transcends the sense of hearing. It is destitute of scent, taste, touch, and form as attributes. It is that from which proceeds the well-ordained universe, and it is that upon which it rests.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिंदले सृष्टियु विस्तारवागुत्तदॆ मत्तु अल्लिये अदु उपस्थितवागिरुत्तदॆ. प्राण-अपान-समान-व्यान-उदानगळु अदरिंदले हुट्टुत्तवॆ. मत्तु अदरल्लिये लीनवागुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -397,6 +468,11 @@ It transcends the sense of hearing. It is destitute of scent, taste, touch, and 
 <details><summary>Ganguli</summary>
 
 The life-breaths called Prana and Apana and Samana and Vyana and Udana flow from it, and it is that into which they again enter. The breaths Prana and Apana move between Samana and Vyana. When the soul sleeps, both Samana and Vyana are absorbed. Between Apana and Prana, Udana dwells, pervading all. Hence, Prana and Apana do not desert a sleeping person.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+समान मत्तु व्यानगळ मध्यॆ प्राण-अपानगळु संचरिसुत्तिरुत्तवॆ. निद्रिसिरुवाग समान-व्यानगळु प्राणदल्लि लयहॊंदुत्तवॆ. अपान मत्तु प्राणगळ मध्यॆ उदानवु व्यापिसिरुत्तदॆ. आदुदरिंदले मलगिरुव पुरुषनन्नु प्राण-अपानगळु बिट्टिरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -442,6 +518,13 @@ The life-breaths called Prana and Apana and Samana and Vyana and Udana flow from
 In consequence of its controlling all the life-winds, the controlling breath is called Udana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्राणगळ आधारवागिरुवुदरिंद अदन्नु उदान[^bmr_14_020_20_2] ऎन्नुत्तारॆ. प्राणादिगळु उदानदल्लि सेरिकॊळ्ळुवुदन्ने ब्रह्मवादिगळु तपस्सॆंदु निर्णयिसिरुत्तारॆ.
+
+[^bmr_14_020_20_2]: उत्कर्षेण आनयति चेष्टयति प्राणानिति उदानः – विशेषवागि प्राणगळन्नु अवुगळु माडबेकाद कॆलसगळल्लि तॊडगिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणानामायतत्वेन तमुदानं प्रचक्षते ।  
@@ -470,6 +553,11 @@ In consequence of its controlling all the life-winds, the controlling breath is 
 <details><summary>Ganguli</summary>
 
 Hence, utterers of Brahman undergo penances which have myself for their goal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अन्योन्यरल्लि लीनवागुव आ देहदल्लि संचरिसुत्तिरुव वायुगळ मध्यॆ वैश्वानर अग्नियु एळु रूपगळल्लि नॆलसिरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -502,6 +590,13 @@ Hence, utterers of Brahman undergo penances which have myself for their goal.
 <details><summary>Ganguli</summary>
 
 In the midst of all those life-breaths that swallow up one another and move within the body, blazes forth the fire called Vaiswanara made up of seven flames. The nose, the tongue, the eye, the skin, the ear which numbers the fifth, the mind, and the understanding,--these are the seven tongues of that Vaiswanara's flame.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मूगु, नालिगॆ, कण्णु, चर्म, किवि, ऐदनॆयदागि मनस्सु मत्तु एळनॆयदागि बुद्धि इवु वैश्वानरन ज्वालॆगळु.
+
+गंध, दृश्य, मुट्टबहुदादवुगळु, शब्ध, मनन माडिकॊळ्ळुवंथहुदु मत्तु बुद्धियिंद तिळिदुकॊळ्ळुवंथहुदु ई विषयगळे नन्न (वैश्वानरन) समित्तुगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -544,6 +639,11 @@ In the midst of all those life-breaths that swallow up one another and move with
 That which is smelt, that which is seen, that which is drunk, that which is touched, as also that which is heard, that which is thought of, and that which is understood,--these are the seven sorts of fuel for me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आघ्राणिसुववनु, तिन्नुववनु, नोडुववनु, मुट्टुववनु, मत्तु ऐदनॆयवनागि केळुववनु, योचिसुववनु मत्तु तिळिदुकॊळ्ळुववनु  - ई एळुमंदि वैश्वानरनिगॆ परम ऋत्विजरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घ्राता भक्षयिता द्रष्टा स्प्रष्टा श्रोता च पञ्चमः।  
@@ -563,6 +663,11 @@ That which is smelt, that which is seen, that which is drunk, that which is touc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+घ्रेय, पेय, दृश्य, स्पृश्य, श्रव्य मॊदलाद एळु सम्तित्तुगळन्नु वैश्वानरन एळु ज्वालॆगळल्लि एळु विद्वांस ऋत्विजरु होममाडि तम्म योनिगळल्लि शब्धादि एळु विषयगळन्नु सृष्टिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -620,6 +725,11 @@ That which smells, that which eats, that which sees, that which touches, that wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पृथ्वि, वायु, आकाश, नीरु, ज्योति ई ऐदु मत्तु मनस्सु, बुद्धिगळू सेरि एळन्नु सप्तयोनिगळॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथिवी वायुराकाशमापो ज्योतिश्च पञ्चमम्।  
@@ -648,6 +758,11 @@ That which smells, that which eats, that which sees, that which touches, that wh
 <details><summary>Ganguli</summary>
 
 Behold, O blessed one, learned sacrificers duly casting seven libations in seven ways in the seven fires, viz., that which is smelt, that which is drunk, that which is seen, that which is touched, as also that which is heard, that which is thought of, and that which is understood, create them in their own wombs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथ्विये मॊदलादवुगळल्लिरुव गंधादि गुणगळे हविस्सुगळु. अवॆल्लवू वैश्वानर अग्नियल्लि हुट्टिद बुद्धियन्नु प्रवेशिसुत्तवॆ. अवु बुद्धियल्लि वासवागिद्दुकॊंडु समयानुसारवागि तम्म तम्म योनिगळल्लि जन्मताळुत्तवॆ. प्रलयकालदल्लि ई गुणगळु बुद्धियल्लिये बंधिसल्पट्टिरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -711,6 +826,13 @@ Earth, Wind, Ether, Water, and Light numbering as the fifth, Mind, and Understan
 All the attributes which constitute the sacrificial offerings, enter into the attribute that is born of the fire, and having dwelt within that dwelling became reborn in their respective wombs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर गंधवु हुट्टुत्तदॆ. बळिक रसवु हुट्टुत्तदॆ. नंतर रूपवु हुट्टुत्तदॆ, नंतर स्पर्शवु हुट्टुत्तदॆ. नंतर शब्धवु हुट्टुत्तदॆ. नंतर संशय-निर्णयगळ बुद्धियु हुट्टुत्तदॆ. नंतर निष्ठॆयु[^bmr_14_020_20_3] हुट्टुत्तदॆ. हीगॆ एळु प्रकारद हुट्टुगळागुत्तवॆयॆंदु विध्वांसरु तिळिदिरुत्तारॆ.
+
+[^bmr_14_020_20_3]: मनस्सु .
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः संजायते रूपं ततः स्पर्शोऽभिजायते।  
@@ -742,6 +864,11 @@ All the attributes which constitute the sacrificial offerings, enter into the at
 Thither also, viz., in that which generates all beings, they remain absorbed during the period for which dissolution lasts. From that is produced smell, from that is produced taste, from that is produced colour, and from that is produced touch; from that is produced sound; from that arises doubt; and from that is produced resolution. This is what is known as the sevenfold creation. It is in this very way that all this was comprehended by the ancients. By the three full and final libations, the full become full with light.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई प्रकारवागिये पुरातन ऋषिगळु घ्राणवे मॊदलादवुगळ स्वरूपवन्नु ग्रहणमाडिद्दारॆ. ज्ञाता-ज्ञान-ज्ञेय ई मूरर पूर्णाहुतियिंदले समस्तलोकगळू व्याप्तवागिवॆ. ई तत्त्वदिंदले समस्तलोकगळू आत्मज्योतियिंद तुंबिहोगुत्तवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेनैव प्रकारेण प्रगृहीतं पुरातनैः।  
@@ -751,6 +878,11 @@ Thither also, viz., in that which generates all beings, they remain absorbed dur
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘इसी प्रकारसे पुरातन ऋषियोंने श्रुतिके अनुसार घ्राण आदिका रूप ग्रहण किया है। ज्ञाता, ज्ञान, ज्ञेय—इन तीन आहुतियोंसे समस्त लोक परिपूर्ण हैं। वे सभी लोक आत्मज्योतिसे परिपूर्ण होते हैं’॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अनुगीतायां ब्रह्मगीता ऎन्नुव इप्पत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

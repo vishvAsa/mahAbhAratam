@@ -14,6 +14,11 @@ title_full = "069 गोदानकी महिमा तथा गौओं �
 
 गोदानकी महिमा तथा गौओं और ब्राह्मणोंकी रक्षासे पुण्यकी प्राप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीष्मनु युधिष्ठिरनिगॆ गोदानद फलवन्नु वर्णिसिदुदु (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "069 गोदानकी महिमा तथा गौओं �
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Do thou, O foremost one of Kuru's race, discourse unto me once again of the excellent ordinance regarding gifts, with especial reference, O thou of great wisdom, to the gift of earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “महाप्राज्ञ! कुरुश्रेष्ठ! उत्तम दानगळ विधियन्नु, विशेषवागि भूमिदानद कुरितु, इन्नॊम्मॆ हेळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _युधिष्ठिरने कहा—_ महाप्राज्ञ 
 A Kshatriya should make gifts of earth unto a Brahmana of righteous deeds. Such a Brahmana should accept the gift with due rites. None else, however, than a Kshatriya is competent to make gifts of earth. It behoves thee now to tell me what these objects are that persons of all classes are free to bestow if moved by the desire of earning merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियनु मात्र तन्न कर्मदिंद ब्राह्मणरिगॆ भूमियन्नु कॊडबहुदु. मत्तु ब्राह्मणरू आ दानवन्नु विधिवत्तागि क्षत्रियनिंदले प्रतिग्रहिसबल्लरु. अन्यरु भूमियन्नु दानमाडलु अर्हरल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथिवीं क्षत्रियो दद्याद् ब्राह्मणायेष्टिकर्मिणे।  
@@ -83,6 +98,11 @@ A Kshatriya should make gifts of earth unto a Brahmana of righteous deeds. Such 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+फलवन्नु बयसुव सर्व वर्णदवरू दानमाडलु शक्यवाद मत्तु वेददल्लि अंतह याव दानद वर्णनॆयिदॆयो अदन्नु ननगॆ हेळबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +136,11 @@ Thou shouldst also tell me what has been said in the Vedas on this subject.'
 "Bhishma said, 'There are three gifts that go by the same name and that are productive of equal merits. Indeed, these three confer the fruition of every wish. The three objects whose gifts are of such a character are kine, earth, and knowledge.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “गोवु, पृथ्वि मत्तु सरस्वती ई मूरु हॆसरुगळु समनागिवॆ. ई मूरन्नु दानमाडुवुदरिंद दॊरॆयुव पुण्यवु समनागिवॆ. ई मूरू सर्वकामनॆगळन्नू फलिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुल्यनामानि देयानि त्रीणि तुल्यफलानि च।  
@@ -139,6 +164,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! गा�
 <details><summary>Ganguli</summary>
 
 That person who tells his disciple words of righteous import drawn from the Vedas acquires merit equal to that which is won by making gifts of earth and kine. Similarly are kine praised (as objects of gifts). There is no object of gift higher than they. Kine are supposed to confer merit immediately.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारु शिष्यनिगॆ धर्म ब्राह्मी सरस्वतियन्नु उपदेशिसुत्तानो अवनु भूदान मत्तु गोदान इवॆरडर फलगळन्नू पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -172,6 +202,11 @@ That person who tells his disciple words of righteous import drawn from the Veda
 They are also, O Yudhishthira, such that a gift of them cannot but lead to great merit. Kine are the mothers of all creatures. They bestow every kind of happiness. The person that desires his own prosperity should always make gifts of kine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! हागॆये गोदानवन्नू प्रशंसिसलागिदॆ. अदक्किंत दॊड्ड दानवु इल्ल. गोदानद फलवु कॆलवे समयदल्लि दॊरकुत्तदॆ मत्तु अर्थसिद्धिगॆ कारणवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव गाः प्रशंसन्ति न तु देयं ततः परम्।  
@@ -197,6 +232,11 @@ They are also, O Yudhishthira, such that a gift of them cannot but lead to great
 No one should kick at kine or proceed through the midst of kine. Kine are goddesses and homes of auspiciousness. For this reason, they always deserve worship. Formerly, the deities, while tilling the earth whereon they performed a sacrifice, used the goad for striking the bullocks yoked to the plough.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोवु सर्वभूतगळ मातॆ. सर्वसुखगळन्नू नीडुववळु. वृद्धियन्नु बयसुववरु नित्यवू गोविन प्रदक्षिणॆ माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातरः सर्वभूतानां गावः सर्वसुखप्रदाः।  
@@ -216,6 +256,13 @@ No one should kick at kine or proceed through the midst of kine. Kine are goddes
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवु मंगलायत देवियरु. आदुदरिंद सदैव अवन्नु पूजिसबेकु. देवतॆगळू कूड यज्ञद समयदल्लि ऎत्तुगळन्नु ऊळुव कार्यदल्लि बळसिद्दरु. मॊदलु यज्ञक्कॆ मात्र ऎत्तुगळन्नु कट्टि बळसुत्तिद्दरु. आदुदरिंद बेरॆ याव कार्यदल्लियू ऎत्तुगळन्नु कट्टि हॊडॆयबारदु. [^bmr_13_068_68_1]
+
+[^bmr_13_068_68_1]: इदक्कॆ मॊदलु ई अधिक श्लोकार्धविदॆ: संताड्या न तु पादेन गवां मध्ये न च व्रजेत्।   (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +314,11 @@ Hence, in tilling earth for such a purpose, one may, without incurring censure o
 When the cows are thirsty and they do not get water (in consequence of any one obstructing their access to the pool or tank or river), they, by merely looking at such a person, can destroy him with all his relatives and friends.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तिळिदवनु गोवन्नु स्वच्छंदवागि संचरिसलु बिडुत्तानॆ. यावुदे उपद्रवविल्लदल्लि इरुवंतॆ नोडिकॊळ्ळुत्तानॆ. अदक्कॆ यावुदे उद्वेगवन्नू नीडुवुदिल्ल. बायारिकॆयिंद मनुष्यनन्नु नोडुव गोवु अवनन्नु बांधवरॊडनॆ कॊंदुबिडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रचारे वा निवाते वा बुधो नोद्वेजयेत गाः।  
@@ -292,6 +344,11 @@ When the cows are thirsty and they do not get water (in consequence of any one o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदर सगणियिंद देवालयगळु मत्तु पितृस्थानगळु पवित्रवागुववो आ गोविगिंत पवित्रवादुदु बेरॆ यावुदिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितृसद्मानि सततं देवतायतनानि च।  
@@ -315,6 +372,11 @@ When the cows are thirsty and they do not get water (in consequence of any one o
 <details><summary>Ganguli</summary>
 
 What creatures can be more sacred than kine when with the very dung of kine altars whereon Sraddhas are performed in honour of the Pitris, or those whereon the deities are worshipped, are cleansed and sanctified?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वर्षद पर्यंत प्रतिदिनवू तानु एनू तिन्नुवुदर मॊदले इन्नॊब्बर गोविगॆ ऒंदु मुष्टि हुल्लन्नु तिन्निसुववन सर्व कामनॆगळू फलिसुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -346,6 +408,11 @@ That man, who, before eating himself gives every day, for a year, only a handful
 "Yudhishthira said, 'What should be the indications of those kine that deserve to be given away? What are those kine that should be passed over in the matter of gifts? What should be the character of those persons unto whom kine should be given? Who, again, are those unto whom kine should not be given?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु पुत्र, यशस्सु, धन मत्तु संपत्तन्नु पडॆदुकॊळ्ळुत्तानॆ. अशुभगळु मत्तु दुःस्वप्नगळु अदरिंद नाशवागुत्तवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि पुत्रान् यशोऽर्थं च श्रियं चाप्यधिगच्छति।  
@@ -370,6 +437,11 @@ That man, who, before eating himself gives every day, for a year, only a handful
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “याव लक्षणगळुळ्ळ गोवुगळन्नु दानमाडबेकु मत्तु याव लक्षणगळिरुववन्नु दानमाडबारदु? ऎंथवरिगॆ गोवन्नु दानमाडबेकु मत्तु ऎंथवरिगॆ अदन्नु दानमाडबारदु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -401,6 +473,11 @@ _युधिष्ठिरने पूछा—_ पितामह! कि�
 "Bhishma said, 'A cow should never be given unto one that is not righteous in behaviour, or one that is sinful, or one that is covetous or one that is untruthful in speech, or one that does not make offerings unto the Pitris and deities. A person, by making a gift of ten kine unto a Brahmana learned in the Vedas, poor in earthly wealth, possessed of many children, and owning a domestic are, attains to numerous regions of great felicity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “सद्व्यवहारगळिल्लद पापिगॆ, लुब्धनिगॆ, सुळ्ळुहेळुववनिगॆ, मत्तु हव्य-कव्यगळन्नु माडदिद्दवनिगॆ यावुदे गोवन्नु दानमाडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असद्‌वृत्ताय पापाय लुब्धायानृतवादिने ।  
@@ -420,6 +497,11 @@ _भीष्मजीने कहा—_ राजन्! दुराचा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनेक मक्कळिरुव, श्रोत्रि, अग्निहोत्रि मत्तु गोवु बेकॆंदु याचिसुव ब्राह्मणनिगॆ हत्तु गोवुगळन्नु दानमाडिद दातारनु अनुत्तम लोकगळन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -444,6 +526,11 @@ _भीष्मजीने कहा—_ राजन्! दुराचा�
 <details><summary>Ganguli</summary>
 
 When a man performs any act that is fraught with merit assisted by what he has got in gift from another, a portion of the merit attaching to that act becomes always his with whose wealth the act has been accomplished.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ गोविनिंद अवनु याव पुण्यकर्मगळन्नु माडुत्तानो अदर फलद ऒंदु अंशक्कॆ गोदानमाडिदवनू भागियागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -471,6 +558,11 @@ When a man performs any act that is fraught with merit assisted by what he has g
 He that procreates a person, he that rescues a person, and he that assigns the means of sustenance to a person are regarded as the three sires. Services dutifully rendered to the preceptor destroys sin. Pride destroys even great fame.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदु हुट्टिसुत्तदॆयो, यावुदु भयदिंद रक्षिसुत्तदॆयो मत्तु यावुदरिंद जीवन वृत्तियु नडॆयुत्तदॆयो ई मूरू तंदॆयंतॆये.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्चैनमुत्पादयते यश्चैनं त्रायते भयात्।  
@@ -494,6 +586,11 @@ He that procreates a person, he that rescues a person, and he that assigns the m
 <details><summary>Ganguli</summary>
 
 The possession of three children destroys the reproach of childlessness, and the possession of ten kine dispels the reproach of poverty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गुरुशुश्रूषॆयु पापवन्नु कळॆयुत्तदॆ. अभिमानवु महा यशस्सन्नू नाशगॊळिसुत्तदॆ. मूरु पुत्ररु पुत्ररिल्लद शोकवन्नु नाशगॊळिसुत्तदॆ मत्तु हत्तु हसुगळु जीवन वृत्तियन्नु नीडुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -531,6 +628,11 @@ The possession of three children destroys the reproach of childlessness, and the
 <details><summary>Ganguli</summary>
 
 Unto one that is devoted to the Vedanta, that is endued with great learning, that has been filled with wisdom, that has a complete control over his senses, that is observant of the restraints laid down in the scriptures, that has withdrawn himself from all worldly attachments, unto him that says agreeable words unto all creatures, unto him that would never do an evil act even when impelled by hunger, unto one that is mild or possessed of a peaceful disposition, unto one that is hospitable to all guests,--verily unto such a Brahmana should a man, possessed of similar conduct and owning children and wives, assign the means of sustenance. The measure of merit that attaches to the gift of kine unto a deserving person is exactly the measure of the sin that attaches to the act of robbing a Brahmana of what belongs to him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदांतनिष्ठ, बहुविद्वांस, प्रज्ञानतृप्त, जितेंद्रिय, शिष्ट, दांत, प्रयत्नशील, जीविगळॊडनॆ नित्यवू प्रियवागि मातनाडुव, हसिवु-भयगळल्लियू कॆट्टकर्मगळन्नु माडद, मृदुस्वभावद, शांत, अतिथिप्रिय, हॆंडति-मक्कळिरुव ब्राह्मणनिगॆ नित्यवू जीवन वृत्तियन्नु माडिकॊडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -574,6 +676,11 @@ Unto one that is devoted to the Vedanta, that is endued with great learning, tha
 Under all circumstances should the spoliation of what belongs to a Brahmana be avoided, and his spouses kept at a distance.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुणयुक्त पात्र ब्राह्मणनिगॆ गोदानमाडुवुदरिंद याव शुभ पुण्यवु दॊरॆयुवुदो अष्टे दोषवु ब्राह्मणन संपत्तन्नु अपहरिसुवुदरिंद दॊरॆयुत्तदॆ. सर्वावस्थॆयल्लि ब्राह्मणर स्वत्तन्नु अपहरिसबारदु मत्तु अवर पत्नियर संगवन्नु दूरदिंदले वर्जिसबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुभे पात्रे ये गुणा गोप्रदाने  
@@ -613,6 +720,11 @@ Under all circumstances should the spoliation of what belongs to a Brahmana be a
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जहाँ ब्राह्मणोंकी स्त्रियों अथवा उनके धनका अपहरण होता हो, वहाँ शक्ति रहते हुए जो उन सबकी रक्षा करते हैं, उन्हें नमस्कार है। जो उनकी रक्षा नहीं करते हैं, वे मुर्दोंके समान हैं। सूर्यपुत्र यमराज ऐसे लोगोंका वध कर डालते हैं, प्रतिदिन उन्हें यातना देते और डाँटते-फटकारते हैं और नरकसे उन्हें कभी छुटकारा नहीं देते हैं। इसी प्रकार गौओंके संरक्षण और पीड़नसे भी शुभ और अशुभकी प्राप्ति होती है। विशेषतः ब्राह्मणों और गौओंके अपने द्वारा सुरक्षित होनेपर पुण्य और मारे जानेपर पाप होता है॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि गोदानमहात्म्यॆ ऎन्नुव अरवत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

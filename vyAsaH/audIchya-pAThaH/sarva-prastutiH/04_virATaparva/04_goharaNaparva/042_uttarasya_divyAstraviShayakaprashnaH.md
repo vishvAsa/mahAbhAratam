@@ -34,6 +34,11 @@ title_full = "042 उत्तरका बृहन्नलासे पाण
 "Uttara said, 'To what warrior of fame doth this excellent bow belong, on which are a hundred golden bosses and which hath such radiant ends?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तरनु हेळिदनु: “चिन्नद नूरु चिक्कॆगळन्नुळ्ळ, साविरकोटि सुवर्णगळ ई उत्तम बिल्लु यारद्दु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बिन्दवो जातरूपस्य शतं यस्मिन् निपातिताः।  
@@ -62,6 +67,11 @@ _उत्तरने पूछा—_ बृहन्नले! जिसप�
 <details><summary>Ganguli</summary>
 
 Whose is this excellent bow of good sides and easy hold, on the staff of which shine golden elephants of such brightness?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बॆन्निन मेलॆ हॊळॆयुव चिन्नद सलगगळन्नु कॆत्तिरुव ऒळ्ळॆय अंचु-हिडिगळन्नुळ्ळ ई उत्तम बिल्लु यारद्दु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -97,6 +107,11 @@ Whose is this excellent bow of good sides and easy hold, on the staff of which s
 <details><summary>Ganguli</summary>
 
 Whose is this excellent bow, adorned with three scores of Indragoapkas of pure gold, placed on the back of the staff at proper intervals? Whose is this excellent bow, furnished with three golden suns of great effulgence, blazing forth with such brilliancy?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बॆन्निन मेलॆ बिडिसिरुव शुद्ध सुवर्णद अरवत्तु इंद्रगोप (चिट्टॆगळु) गळु शोभिसुत्तिरुव ई उत्तम बिल्लु यारद्दु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -135,6 +150,11 @@ Whose is this excellent bow, adorned with three scores of Indragoapkas of pure g
 Whose is this beautiful bow which is variegated with gold and gems, and on which are golden insects set with beautiful stones? Whose are these arrows furnished with wing around, numbering a thousand, having golden heads, and cased in golden quivers?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तेजस्सिनिंद प्रज्वलिसुत्तिरुव मूरु सुवर्ण सूर्यरन्नु कॆत्तिरुव ई उत्तम बिल्लु यारद्दु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूर्या यत्र च सौवर्णास्त्रयो भासन्ति दंशिताः।  
@@ -166,6 +186,11 @@ Whose is this beautiful bow which is variegated with gold and gems, and on which
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुटविट्ट चिन्नद चिट्टॆगळन्नु चित्रिसिरुव बंगार मत्तु मणिगळन्नु बिडिसिद ई उत्तम बिल्लु यारद्दु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शलभा यत्र सौवर्णास्तपनीयविभूषिताः ।  
@@ -196,6 +221,13 @@ Whose is this beautiful bow which is variegated with gold and gems, and on which
 <details><summary>Ganguli</summary>
 
 Who owneth these large shafts, so thick, furnished with vulturine wings whetted on stone, yellowish in hue, sharp-pointed, well-tempered, and entirely made of iron? Whose is this sable quiver, bearing five images of tigers, which holdeth shafts intermixed with boar-eared arrows altogether numbering ten?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुत्तलू गरिगळिंद, चिन्नद मॊनॆगळिंद कूडिद मत्तु चिन्नद बत्तळिकॆयल्लिरुव ई साविर बाणगळु यारवु?
+
+उद्दवू, दप्पवू, हद्दिन गरिगळुळ्ळवू, कल्लिन मेलॆ मसॆदवू, हळदि बण्णदवू, ऒळ्ळॆय तुदिगळुळ्ळवू, हदगॊळिसिदवू, उक्किनिंद माडिदवू आद ई बाणगळु यारवु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -247,6 +279,11 @@ Who owneth these large shafts, so thick, furnished with vulturine wings whetted 
 Whose are these seven hundred arrows, long and thick, capable of drinking (the enemy's) blood, and looking like the crescent-shaped moon?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऐदु हुलिगळ गुरुतुगळन्नुळ्ळ, हंदिय किवियन्नु होलुव मत्तु हत्तु बाणगळन्नु हूडबदुदागिरुव ई कप्पु बिल्लु यारद्दु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्यायमसितश्चापः पञ्चशार्दूललक्षणः ।  
@@ -277,6 +314,11 @@ Whose are these seven hundred arrows, long and thick, capable of drinking (the e
 Whose are these gold-crested arrows whetted on stones, the lower halves of which are well-furnished with wings of the hue of parrots' feather and the upper halves, of well-tempered steels? Whose is this excellent sword irresistible, and terrible to adversaries, with the mark of a toad on it, and pointed like a toad's head?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रक्तवन्नु कुडियुवंतह, पूर्ति उक्किनिंद माडिद, ई दप्प, उद्द, एळु नूरु बाणगळु यारवु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्येमे पृथवो दीर्घाश्चन्द्रबिम्बार्धदर्शनाः ।  
@@ -301,6 +343,11 @@ Whose are these gold-crested arrows whetted on stones, the lower halves of which
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पूर्वार्धदल्लि गिणिय रॆक्कॆयंथ बण्णद हॊदिकॆयन्नुळ्ळवू, उत्तरार्धदल्लि हदगॊळिसिदवू, चिन्नद गरिगळन्नुळ्ळवू, उक्किनिंदादवू, कल्लिन मेलॆ मसॆदवू आद ई बाणगळु यारवु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -332,6 +379,11 @@ Whose are these gold-crested arrows whetted on stones, the lower halves of which
 Cased in variegated sheath of tiger-skin, whose is this large sword of excellent blade and variegated with gold and furnished with tinkling bells? Whose is this handsome scimitar of polished blade and golden hilt?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नॆलगप्पॆयंत हिंबाग मुंबागगळन्नुळ्ळ, व्याघ्रचर्मद चीलदल्लिरिसलाद, सुंदर चिन्नद हिडियन्नुळ्ळ ई दीर्घ महाखड्गवु यारद्दु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरुभारसहो दिव्यः शात्रवाणां भयंकरः।  
@@ -361,6 +413,11 @@ Cased in variegated sheath of tiger-skin, whose is this large sword of excellent
 <details><summary>Ganguli</summary>
 
 Manufactured in the country of the Nishadas, irresistible, incapable of being broken, whose is this sword of polished blade in a scabbard of cow-skin?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒळ्ळॆय अलगुळ्ळद्दू, सुंदर चीलदल्लिरुव किरुगॆज्जॆगळिंद कूडिद चिन्नद हिडियुळ्ळ, तुंब नुणुपाद ई दिव्य महा खड्गवु यारद्दु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -407,6 +464,11 @@ Manufactured in the country of the Nishadas, irresistible, incapable of being br
 Whose is this beautiful and long sword, sable in hue as the sky, mounted with gold, well-tempered, and cased in a sheath of goat-skin? Who owneth this heavy, well-tempered, and broad sword, just longer than the breadth of thirty fingers, polished by constant clash with other's weapons and kept in a case of gold, bright as fire?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोविन चर्मद चीलदल्लिरिसिद, चिन्नद हिडियुळ्ळ, मुरियलागद, निषध देशदल्लि माडिद, यावुदे कार्यवन्नू निर्वहिसबल्ल ई विमल खड्गवु यारद्दु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्यायं विमलः खड्‌गो गव्ये कोशे समर्पितः ॥ १३ ॥  
@@ -450,6 +512,11 @@ Whose is this beautiful and long sword, sable in hue as the sky, mounted with go
 Whose is this beautiful scimitar of sable blade covered with golden bosses, capable of cutting through the bodies of adversaries, whose touch is as fatal as that of a venomous snake which is irresistible and exciteth the terror of foes?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आडिन चर्मद चीलदल्लिरुव, सुवर्णखचितवाद, सरियाद अळतॆ मत्तु आकारद, हदगॊळिसिद, आकाशद बण्णद ई कत्ति यारद्दु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्य पाञ्चनखे कोशे सायको हेमविग्रहः ॥ १४ ॥  
@@ -482,6 +549,11 @@ Whose is this beautiful scimitar of sable blade covered with golden bosses, capa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चॆन्नागि उरियुत्तिरुव अग्निय प्रभॆयुळ्ळ, पुटविट्ट चिन्नद ओरॆय, भारवाद, हदगॊळिसिद, तुंबा नुणुपागिरुव, ऎल्लियू भिन्नवागिरद उद्दवाद ई कत्ति यारद्दु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -549,6 +621,11 @@ Asked by me, O Vrihannala, do thou answer me truly. Great is my wonder at the si
 [^g4_4_42_1_n4]: Most editions read hema-punkha and silasita in the instrumental plural; the correct reading is their nominative plural forms.
 
 [^g4_4_42_1_n5]: Sayaka means here, as explained by Nilakantha, a sword, and not a shaft.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृहन्नडॆ! नानु केळिद ई प्रश्नॆगळिगॆ दिटवाद उत्तर कॊडु. ई महत्तादुदॆल्लवन्नू कंडु ननगॆ परम विस्मयवागिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

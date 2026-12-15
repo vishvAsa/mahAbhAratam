@@ -14,6 +14,11 @@ title_full = "090 उतथ्यका मान्धाताको उपद
 
 उतथ्यका मान्धाताको उपदेश—राजाके लिये धर्मपालनकी आवश्यकता
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राजन कर्त्यव्यगळ कुरितु उतथ्यनु मांधातनिगॆ उपदेशिसिदुदु (1-38).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "090 उतथ्यका मान्धाताको उपद
 "Utathya said, 'One becomes a king for acting in the interests of righteousness and not for conducting himself capriciously. Know this, O Mandhatri; the king is, indeed, the protector of the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ब्रह्मवित्तम अंगिरसन मग उतथ्यनु युवनाश्वन मग मांधातनिगॆ प्रीतिपूर्वकवागि हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यानङ्गिराः क्षत्रधर्मानुतथ्यो ब्रह्मवित्तमः ।  
@@ -55,6 +65,11 @@ _भीष्मजी कहते हैं—_ राजन्! ब्रह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! ब्रह्मवित्तम उतथ्यनु हेगॆ अवनिगॆ उपदेशिसिदनो अवॆल्लवन्नू संपूर्णवागि निनगॆ हेळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -86,6 +101,11 @@ _भीष्मजी कहते हैं—_ राजन्! ब्रह�
 If the king acts righteously, he attains to the position of a god.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उतथ्यनु हेळिदनु: “मांधात! धर्मक्कागि राजनागुत्तानॆ. बयसिदंतॆ माडुवुदक्कल्ल. राजनु लोकद रक्षक ऎन्नुवुदन्नु तिळिदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्माय राजा भवति न कामकरणाय तु।  
@@ -109,6 +129,11 @@ _उतथ्य बोले—_ मान्धाता! राजा धर�
 <details><summary>Ganguli</summary>
 
 On the other hand, if fie acts unrighteously, he sinks into hell. All creatures rest upon righteousness. Righteousness, in its turn, rests upon the king. That king, therefore, who upholds righteousness, is truly a king. That king who is endued with a righteous soul and with every kind of grace is said to be an embodiment of virtue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मदल्लि नडॆदुकॊळ्ळुव राजनु देवत्ववन्ने पडॆदुकॊळ्ळुत्तानॆ. धर्मदंतॆ नडॆदुकॊळ्ळदिद्दरॆ अवनु नरकक्के होगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -136,6 +161,11 @@ On the other hand, if fie acts unrighteously, he sinks into hell. All creatures 
 If a king fails to chastise unrighteousness, the gods desert his mansion and he incurs obloquy among men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इरुव ऎल्लवू धर्मद मेलॆ निंतिवॆ. धर्मवु राजनल्लि नॆलॆसिरुत्तदॆ. उत्तमवागि शासनमाडुव राजनु पृथ्वीपतियागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मे तिष्ठन्ति भूतानि धर्मो राजनि तिष्ठति।  
@@ -155,6 +185,13 @@ If a king fails to chastise unrighteousness, the gods desert his mansion and he 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परमधर्मात्म राजनु लक्ष्मीवाननॆंदु हेळुत्तारॆ. अवनु पापियागिद्दरॆ जनरु देवतॆगळन्नू निंदिसुत्तारॆ मत्तु धर्मवे इल्लवॆंदु हेळुत्तारॆ. [^bmr_12_091_91_1]
+
+[^bmr_12_091_91_1]: लक्ष्मीवान्धर्म उच्यते (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -186,6 +223,13 @@ If a king fails to chastise unrighteousness, the gods desert his mansion and he 
 The efforts of men who are observant of their own duties are always crowned with success. For this reason all men seek to obey the dictates of righteousness which are productive of prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अधर्मदल्लि नडॆदुकॊळ्ळुववरिगॆ अर्थसिद्धियादंतॆ काणुत्तदॆ. आदुदरिंद लोकवॆल्लवू मंगल धर्मवन्ने अनुसरिसुत्तदॆ. [^bmr_12_091_91_2]
+
+[^bmr_12_091_91_2]: स्वधर्मे (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वधर्मे वर्तमानानामर्थसिद्धिः प्रदृश्यते ।  
@@ -209,6 +253,11 @@ The efforts of men who are observant of their own duties are always crowned with
 <details><summary>Ganguli</summary>
 
 When sinfulness is not restrained, righteous behaviour comes to an end and unrighteous behaviour increases greatly. When sinfulness is not restrained, no one can, according to the rights of property as laid down in the scriptures, say, 'This thing is mine and this is not mine.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मवृत्तियन्नु कडॆगणिसिदरॆ महा अधर्मवे नडॆयुत्तदॆ. पापवन्नु तडॆयदिद्दरॆ हगलु-रात्रि भयवुंटागुत्तदॆ ऎन्नुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -312,6 +361,13 @@ The deities receive no worship, the Pitris no offerings in Sraddhas, and guests 
 The regenerate classes do not study the Vedas, or observe high vows, or spread out sacrifices, when sinfulness is not restrained.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पापवन्नु तडॆयदे इद्दरॆ व्रतवंत द्विजातियवरु वेदगळन्नु अनुसरिसुवुदिल्ल. विप्ररु यज्ञगळन्नु नडॆसुवुदिल्ल. [^bmr_12_091_91_3]
+
+[^bmr_12_091_91_3]: इदक्कॆ मॊदलु ई मूरु श्लोकगळिवॆ: ममेदमिति नैवैतत्साधूनां तात धर्मतः। न वै व्यवस्था भवति यदा पापो न वार्यते।। नैव भार्या न पशवो न क्षेत्रं न निवेशनम्। संदृश्येत मनुष्याणां यदा पापबलं भवेट्।। देवाः पूजां न जानंति न स्वधां पितरस्तदा। न पूज्यंतॆ ह्यतिथयो यदा पापो न वार्यते।। (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वेदानधिगच्छन्ति व्रतवन्तो द्विजातयः।  
@@ -342,6 +398,13 @@ The regenerate classes do not study the Vedas, or observe high vows, or spread o
 The minds of men, O king, become weak and confounded like those of persons wounded with weapons, when sinfulness is not restrained. Casting their eyes on both the worlds, the Rishis made the king, that superior being, intending that he should be the embodiment of righteousness on earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! पापवन्नु निल्लिसदिद्दरॆ वधिसल्पडुव ऎल्ल मनुष्यर मनस्सिनल्लियू विह्वलवुंटागुत्तदॆ. [^bmr_12_091_91_4]
+
+[^bmr_12_091_91_4]: वृद्धानामिव सत्त्वानां (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृद्धानामिव सत्त्वानां मनो भवति विह्वलम्।  
@@ -365,6 +428,11 @@ The minds of men, O king, become weak and confounded like those of persons wound
 <details><summary>Ganguli</summary>
 
 He is called Rajan in whom righteousness shines.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इह मत्तु पर लोकगळॆरडन्नू नोडिये स्वयं ऋषिगळु राजनॆंब महाभूतवन्नु “इवनु धर्मनागुत्तानॆ” ऎंदु सृष्टिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -404,6 +472,11 @@ He is called Rajan in whom righteousness shines.
 That king, again in whom there is no righteousness, is called a Vrishala. The divine Dharma (righteousness) has another name, viz., Vrisha. He who weakens Vrisha is called by the name of Vrishala. A king should, therefore, advance the cause of righteousness. All creatures grow in the growth of righteousness, and decay with its decay.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारल्लि धर्मवु विराजिसुत्तदॆयो अवनन्नु राजनॆंदु करॆयुत्तारॆ. यारल्लि धर्मवु विलीनवागिदॆयो अवनन्नु देवतॆगळु “वृषल” ऎंदु तिळियुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मिन् धर्मो विराजेत तं राजानं प्रचक्षते।  
@@ -423,6 +496,11 @@ That king, again in whom there is no righteousness, is called a Vrishala. The di
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वृषने भगवान् धर्म. इदक्कॆ विघ्नवन्नुंटुमाडुववनु वृषल. आदुदरिंद देवतॆगळु अधर्मियन्नु वृषल ऎंदु करॆयुत्तारॆ. धर्मवन्नु लोपगॊळिसबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -461,6 +539,11 @@ That king, again in whom there is no righteousness, is called a Vrishala. The di
 Righteousness, therefore, should never be permitted to decay.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मवु वर्धिसिदरॆ सर्वदा सर्वभूतगलू वृद्धिहॊंदुत्तवॆ. धर्मवु कडिमॆयादाग ऎल्ल प्राणिगळू नाशवागुत्तवॆ. आदुदरिंद धर्मवन्नु वृद्धिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मे वर्धति वर्धन्ति सर्वभूतानि सर्वदा।  
@@ -484,6 +567,11 @@ Righteousness, therefore, should never be permitted to decay.
 <details><summary>Ganguli</summary>
 
 Righteousness is called Dharma because it aids the acquisition and preservation of wealth (Dhana). The sages, O king, have declared that Dharma restrains and set bounds to all evil acts of men. The self-born (Brahman) created Dharma for the advancement and growth of creatures. For this reason, a king should act according to the dictates of Dharma for benefiting his subjects. For this reason also, O tiger among kings, Dharma has been said to be the foremost of all things. That foremost of men who rules his subjects righteously is called a king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनदिंद धर्मवु उत्पत्तियागुत्तदॆ. एल्लवन्नू धारणॆ माडुवुदरिंदले अदक्कॆ धर्मवॆंदु करॆयुत्तारॆन्नुवुदु निश्चय. मनुष्येंद्र! माडबारदवुगळिगॆ धर्मवु ऒंदु ऎल्लॆयन्नु कल्पिसुत्तदॆयॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -511,6 +599,11 @@ Righteousness is called Dharma because it aids the acquisition and preservation 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजॆगळ कल्याणक्कागिये स्वयंभुवु धर्मवन्नु सृष्टिसिदनु. आदुदरिंद प्रजॆगळिगॆ अनुग्रह माडुवुदक्कागि धर्मवन्नु वृद्धिगॊळिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभवार्थं हि भूतानां धर्मः सृष्टः स्वयम्भुवा।  
@@ -534,6 +627,11 @@ Righteousness is called Dharma because it aids the acquisition and preservation 
 <details><summary>Ganguli</summary>
 
 Disregarding lust and wrath, observe thou the dictates of righteousness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजशार्दूल! आदुदरिंद धर्मवे श्रेष्ठवॆंदु तिळि. इदे स्मृति. सद्धर्मदिंद प्रजॆगळ शासनमाडुववने राज. अवने पुरुषर्षभ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -561,6 +659,11 @@ Disregarding lust and wrath, observe thou the dictates of righteousness.
 Among all things, O chief of Bharata's race, that conduce to the prosperity of kings, righteousness is the foremost. Dharma, again, has sprung from the Brahmana. For this reason, the Brahmana should always be worshipped.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! कामक्रोधगळन्नु अनादरिसि धर्मवन्ने पालिसबेकु. राजनिगॆ धर्मवे अत्यंत श्रेयस्करवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामक्रोधावनादृत्य धर्ममेवानुपालय ।  
@@ -586,6 +689,11 @@ Among all things, O chief of Bharata's race, that conduce to the prosperity of k
 Thou shouldst, O Mandhatri, gratify with humility the wishes of Brahmanas. By neglecting to gratify the wishes of Brahmanas, the king brings danger on himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मांधाता! ब्राह्मणने धर्मद योनि. आदुदरिंद अवरन्नु सदा पूजिसबेकु. ब्राह्मणर कामनॆगळन्नु मत्सरविल्लदे पूरैसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मस्य ब्राह्मणो योनिस्तस्मात्‌ तान् पूजयेत्‌ सदा।  
@@ -609,6 +717,11 @@ Thou shouldst, O Mandhatri, gratify with humility the wishes of Brahmanas. By ne
 <details><summary>Ganguli</summary>
 
 In consequence of such neglect, he fails to obtain any accession of friends while his foes increase in number.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु अवरु बयसिदंतॆ माडदिद्दरॆ भयवुंटागुत्तदॆ. मित्रर वृद्धियागुवुदिल्ल. मित्ररे शत्रुगळागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -641,6 +754,11 @@ In consequence of such neglect, he fails to obtain any accession of friends whil
 In consequence of malice towards the Brahmanas springing from his folly, the goddess of prosperity who had formerly dwelt with him became enraged and deserted the Asura Vali, the son of Virochana. Deserting the Asura she repaired to Indra, the chief of the deities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विरोचनन मग बलियु ब्राह्मणर विषयदल्लि असूयापरनागिद्दुदरिंदले आ शत्रुतापिनियन्नु राज्यलक्ष्मियु बिट्टु होदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणानां सदासूयाद् बाल्याद् वैरोचनो बलिः।  
@@ -671,6 +789,11 @@ In consequence of malice towards the Brahmanas springing from his folly, the god
 Beholding the goddess living with Purandara, Vali indulged in many vain regrets. This, O puissant one, is the results of malice and pride.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवळु अवनन्नु बिट्टु पाकशासनन बळि होदळु. श्रीयु पुरंदरन बळि होदुदन्नु नोडि बलिगॆ अत्यंत पश्चात्तापवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्मादपाक्रम्य सागच्छत् पाकशासनम् ।  
@@ -694,6 +817,11 @@ Beholding the goddess living with Purandara, Vali indulged in many vain regrets.
 <details><summary>Ganguli</summary>
 
 Be thou awakened, O Mandhatri, so that the goddess of prosperity may not in wrath desert thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! असूयाभिमानिगळिगॆ इदे फल. मांधात! ऎच्चरगॊळ्ळु. ब्राह्मणर मेलॆ असूयॆपडदिरु. प्रतापिनी श्रीयु निन्नन्नु बिट्टुहोगदिरलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -721,6 +849,11 @@ Be thou awakened, O Mandhatri, so that the goddess of prosperity may not in wrat
 <details><summary>Ganguli</summary>
 
 The Srutis declare that Unrighteousness begat a son named Pride upon the goddess of prosperity. This Pride, O king, led many among the gods and the Asuras to ruin. Many royal sages also have suffered destruction on his account. Do thou, therefore, awaken, O king! He who succeeds in conquering him becomes a king. He, on the other hand, who suffers himself to be conquered by him, becomes a slave.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दर्प ऎन्नुववनु श्रीगॆ अधर्मनिंद हुट्टिदवनॆंदु श्रुतिवाक्यविदॆ. राजन्! अवनु अनेक देवतॆगळन्नू, असुररन्नू, राजर्षिगळन्नू तन्न वशमाडिकॊंडु विनाशगॊळिसिदनु. मांधात! इदन्नु नीनू मनदट्टुमाडिकॊळ्ळबेकु. पार्थिव! दुष्टनाद दर्पनन्नु गॆद्दवनु राजनागुत्तानॆ. अवनिगॆ सोतवनु दासनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -757,6 +890,11 @@ The Srutis declare that Unrighteousness begat a son named Pride upon the goddess
 If, O Mandhatri, thou wishest for an eternal life (of felicity), live as a king should that does not indulge in these two, viz., Pride and Unrighteousness! Abstain from companionship with him that is intoxicated (with pride), him that is heedless (of the dictates of honesty), him that is scoffer of religion, him that is insensate, and forbear to pay court to all of them when united.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मांधाता! चिरकाल राज्यवाळबेकॆंदु बयसुवॆयादरॆ दर्पसहितवाद अधर्मवन्नु सेविसदंतॆ वर्तिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स यथा दर्पसहितमधर्मं नानुसेवते।  
@@ -780,6 +918,13 @@ If, O Mandhatri, thou wishest for an eternal life (of felicity), live as a king 
 <details><summary>Ganguli</summary>
 
 Keep thy self aloof from the company of ministers whom thou hast once punished and especially of women, as also from mountains and uneven lands and inaccessible fastnesses and elephants and horses and (noxious) reptiles.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मदिसिदवरु, अप्रमत्तरु, ऐदरिंद हत्तु वर्षद बालकरु मत्तु हुच्चरिंदलू विशेषवागि दूरविरु. ई नाल्वरू अहितरु निन्न सेवॆगैयलु बंदरू अवरन्नु दूरविरिसु. [^bmr_12_091_91_5]
+
+[^bmr_12_091_91_5]: पौगंडात् ऎंब पाठांतरविदॆ. पौगंडः ऎंदरॆ ऐदरिंद हत्तु वर्ष वयस्सिनॊळगिरुव बालक. कौमारं पंचमाब्धं तु पौगंडं दशमावधि। कैशोरमापंचदशाद्यौवनंच ततः परं।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -814,6 +959,13 @@ Keep thy self aloof from the company of ministers whom thou hast once punished a
 Thou shouldst also give up wandering in the night, and avoid the faults of stinginess and vanity and boastfulness and wrath.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ बंधनक्कॊळगाद मंत्रियिंद, विशेषवागि परस्त्रीयरिंद, ऎत्तर पर्वत प्रदेशगळिंद, बहळ तग्गागिरुव प्रदेशगळिंद, होगलु असाध्य दुर्गम प्रदेशगळिंद, पळगिरद आनॆयिंद, कुदुरॆयिंद मत्तु सर्पगळिंद दूरविरु. इवुगळ विषयदल्लि नित्यवू ऎच्चरदिंदिरबेकु. रात्रियल्लि तिरुगाडुवुदन्नू वर्जिसबेकु. अतियाद कृपणतॆ, अतियाद अभिमान, दंभ मत्तु क्रोधगळन्नू वर्जिसबेकु. [^bmr_12_091_91_6]
+
+[^bmr_12_091_91_6]: अत्यागं चाभिमानं च (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निगृहीतादमात्याच्च स्त्रीभ्यश्चैव विशेषतः ।  
@@ -846,6 +998,11 @@ Thou shouldst also give up wandering in the night, and avoid the faults of sting
 Thou shouldst never have intercourse with unknown women, or those of equivocal sex, or those that are lewd, or those that are the wives of other men, or those that are virgins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अपरिचित स्रीयरॊडनॆ, नपुंसकरॊडानॆ, वैश्यॆयरॊदनॆ, परर पत्नियरॊदनॆ, मत्तु कन्यॆयरॊंदिगॆ राजनादवनु संभोग माडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविज्ञातासु च स्त्रीषु क्लीबासु स्वैरिणीषु च।  
@@ -871,6 +1028,11 @@ Thou shouldst never have intercourse with unknown women, or those of equivocal s
 <details><summary>Ganguli</summary>
 
 When the king does not restrain vice, a confusion of castes follows, and sinful Rakshasas, and persons of neutral sex, and children destitute of limbs or possessed of thick tongues, and idiots, begin to take birth in even respectable families. Therefore, the king should take particular care to act righteously, for the benefit of his subjects. If a king acts heedlessly, a great evil becomes the consequence. Unrighteousness increases causing a confusion of castes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वॆळॆ राजनु प्रमत्तनादरॆ वर्णसंकरदिंद कुलगळल्लि पापिष्टरू राक्षसरू हुट्टिकॊळ्ळुत्तारॆ. नपुंसकरु, अंगहीनरु, तॊदलरु, बुद्धि हीनरु मॊदलाद अनेक अन्यरु हुट्टुत्तारॆ. आदुदरिंद राजनु विशेषवागि प्रजाहितदल्लिये नडॆदुकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -908,6 +1070,11 @@ When the king does not restrain vice, a confusion of castes follows, and sinful 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियन प्रमत्ततॆयिंद महा दोषवुंटागुत्तदॆ. प्रजासंकरवन्नु माडुव अधर्मगळु हुट्टिकॊळ्ळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियस्य प्रमत्तस्य दोषः संजायते महान्।  
@@ -931,6 +1098,11 @@ When the king does not restrain vice, a confusion of castes follows, and sinful 
 <details><summary>Ganguli</summary>
 
 Cold sets in during the summer months, and disappears when its proper season comes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बेसिगॆयल्लि चळियागुत्तदॆ. छळिगालदल्लि छळियागुवुदॆ इल्ल. अति वृष्टि अनावृष्टिगळागुत्तवॆ मत्तु प्रजॆगळन्नु व्याधिगळु आवरिसुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -958,6 +1130,11 @@ Cold sets in during the summer months, and disappears when its proper season com
 Drought and flood and pestilence afflict the people. Ominous stars arise and awful comets appear on such occasions. Diverse other portents, indicating destruction of the kingdom, make their appearance. If the king does not take measures for his own safety and does not protect his subjects, the latter first meet with destruction and then destruction seizes the king himself. Two persons combining together snatch the wealth of one, and many acting in concert rob the two. Maidens are deflowered. Such a state of things is said to arise from the king's faults.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये घोर ग्रहगळु नक्षत्रगळ बळिसारुत्तवॆ. राजन विनाशद सूचकवागि अनेक उत्पातगळु काणिसिकॊळ्ळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नक्षत्राण्युपतिष्ठन्ति ग्रहा घोरास्तथागते ।  
@@ -983,6 +1160,11 @@ Drought and flood and pestilence afflict the people. Ominous stars arise and awf
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आत्मरक्षणॆयन्नु माडिकॊळ्ळलारद राजनु प्रजॆगळन्नू रक्षिसुवुदिल्ल. अवन प्रजॆगळु क्षीणिसुत्तारॆ. नंतर अवनू विनाशनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरक्षितात्मा यो राजा प्रजाश्चापि न रक्षति।  
@@ -1006,6 +1188,11 @@ Drought and flood and pestilence afflict the people. Ominous stars arise and awf
 <details><summary>Ganguli</summary>
 
 All rights of property come to an end among men, when the king, abandoning righteousness, acts heedlessly.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒब्बन ऐश्वर्यवन्नु इब्बरु सेरि अपहरिसुवुदु, इब्बरल्लिरुव ऐश्वर्यवन्नु बहुजनरु सेरि कॊळ्ळॆहॊडॆयुवुदु, कुमारियर मेलॆ बलात्कारवागुवुदु इवॆल्लवू नृपन दोषदिंदागि ऎंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1033,6 +1220,11 @@ All rights of property come to an end among men, when the king, abandoning right
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मवन्नु त्यजिसि राजनु प्रमादक्कॊळगादरॆ मनुष्यदल्लि इदु नन्नदु ऎन्नुवुदु यावुदू उळियुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममेदमिति नैकस्य मनुष्येष्ववतिष्ठति ।  
@@ -1042,6 +1234,11 @@ All rights of property come to an end among men, when the king, abandoning right
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जब राजा धर्म छोड़कर प्रमादमें पड़ जाता है, तब मनुष्योंमेंसे एक भी अपने धनको ‘यह मेरा है’ ऐसा समझकर स्थिर नहीं रह सकता॥४१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांति पर्वद राजधर्म पर्वदल्लि उतथ्यगीत ऎन्नुव तॊंभत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

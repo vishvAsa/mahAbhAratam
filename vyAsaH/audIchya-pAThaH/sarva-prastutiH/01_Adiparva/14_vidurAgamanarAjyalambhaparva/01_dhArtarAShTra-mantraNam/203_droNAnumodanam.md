@@ -18,6 +18,11 @@ title_full = "203 द्रोणाचार्यकी पाण्डवो�
 
 द्रोणाचार्यकी पाण्डवोंको उपहार भेजने और बुलानेकी सम्मति तथा कर्णके द्वारा उनकी सम्मतिका विरोध करनेपर द्रोणाचार्यकी फटकार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवरन्नु करॆतरिसिकॊंडु अवरु तम्म तंदॆय स्थानवन्नु स्वीकरिसुवंतॆ माडबेकॆंदु द्रोणनु हेळुवुदु (1-12). कर्णनु भीष्म मत्तु द्रोणर सलहॆयन्नु टीकिसि निंदिसुवुदु (13-25). कर्णन टीकॆगॆ द्रोणन प्रतिक्रियॆ (26-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "203 द्रोणाचार्यकी पाण्डवो�
 (Viduragamana Parva continued)
 
 "Vaisampayana said, 'After Bhishma had concluded, Drona spoke, saying, 'O king Dhritarashtra, it hath been heard by us that friends summoned for consultation should always speak what is right, true, and conductive to fame. O sire, I am of the same mind in this matter with the illustrious Bhishma. Let a share of the kingdom be given unto the Pandavas. This is eternal virtue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु हेळिदनु: “नृप धृतराष्ट्रनु मंत्रालोचनॆगॆंदु धर्म मत्तु यशस्सिन कुरितु मातनाडुव तन्न हितैषिगळन्नु सेरिसिद्दानॆंदु केळिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +75,11 @@ _द्रोणाचार्यने कहा—_ राजा धृतर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नानू कूड महात्म भीष्मन अभिप्रायगळन्ने हॊंदिद्देनॆ. कौंतेयरिगागि राज्यवन्नु सविभजनॆ माडबेकु. अदे सनातन धर्म.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममाप्येषा मतिस्तात या भीष्मस्य महात्मनः।  
@@ -88,6 +103,11 @@ _द्रोणाचार्यने कहा—_ राजा धृतर
 <details><summary>Ganguli</summary>
 
 Send, O Bharata, unto Drupada without loss of time some messenger of agreeable speech, carrying with him a large treasure for the Pandavas. And let the man go unto Drupada carrying costly presents for both the bridegrooms and the bride, and let him speak unto that monarch of thy increase of power and dignity arising from this new alliance with him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! तक्षणवे द्रुपदनल्लिगॆ यारादरू ऒळ्ळॆयदन्ने मातनाडुववनन्नु अवरिगागि बहु रत्नगळॊंदिगॆ कळुहिसिकॊडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -126,6 +146,13 @@ Send, O Bharata, unto Drupada without loss of time some messenger of agreeable s
 <details><summary>Ganguli</summary>
 
 And, O monarch, let the man know also that both thyself and Duryodhana have become exceedingly glad in consequence of what hath happened. Let him say this repeatedly unto Drupada and Dhrishtadyumna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु गौरवार्थवागि बहळष्टु उडुगॊरॆगळन्नु तॆगॆदुकॊंडु होगलि मत्तु अल्लि ऎरडू कुलगळ संयोगदिंद उंटाद परम अभिवृद्धिय कुरितु मातनाडलि.
+
+राजन्! भारत! नीनु मत्तु दुर्योधन ईर्वरू संतोषगॊंडिद्दीरि ऎंदु पुनः पुनः अवनु दृपद-दृष्टद्युम्नर ऎदिरु हेळलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -168,6 +195,11 @@ And, O monarch, let the man know also that both thyself and Duryodhana have beco
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु पुनः पुनः कौंतेयरु मत्तु माद्री पुत्ररन्नु संतविसुत्ता ई संयोगद उचितत्व, प्रियत्व मत्तु योगगळन्नू वर्णिसलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उचितत्वं प्रियत्वं च योगस्यापि च वर्णयेत्।  
@@ -202,6 +234,11 @@ And, O monarch, let the man know also that both thyself and Duryodhana have beco
 <details><summary>Ganguli</summary>
 
 And let him speak also about the alliance as having been exceedingly proper, and agreeable unto thee, and of thyself being worthy of it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! निन्न वचनदंतॆ अवनु द्रौपदिगॆ हिरण्मय शुभ्र बहु आभरणगळन्नु नीडलि. भरतर्षभ! हागॆये द्रुपदन सर्व पुत्ररिगू, सर्व पांडवरिगू, मत्तु कुंतिगू युक्तवादुद्दन्नु नीडलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -264,6 +301,11 @@ And let the man repeatedly propitiate the sons of Kunti and those of Madri (in p
 After the heroes will have been permitted (by Drupada), to come hither, let Duhsasana and Vikarna go out with a handsome train to receive them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति पांडवरॊडनॆ द्रुपदनु संत्वसमायुक्तनाद नंतर अवर हिंदिरुगुवुदर कुरितु प्रस्ताविसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सान्त्वसमायुक्तं द्रुपदं पाण्डवैः सह।  
@@ -283,6 +325,11 @@ After the heroes will have been permitted (by Drupada), to come hither, let Duhs
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ वीररु अल्लिंद हॊरट नंतर दुःशासन मत्तु विकर्णरु शोभनीय सेनॆयन्नु तॆगॆदुकॊंडु होगि पांडवरन्नु इल्लिगॆ करॆतरलि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +362,11 @@ After the heroes will have been permitted (by Drupada), to come hither, let Duhs
 And when they will have arrived at Hastinapura, let those foremost of men be received with affection by thee. And let them then be installed on their paternal throne, agreeably to the wishes of the people of the realm.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव श्रेष्ठ! अदर नंतर निन्निंद मत्तु पुरजनर सत्कारदॊंदिगॆ अवरु तम्म तंदॆय स्थानवन्नु स्वीकरिसलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते पाण्डवाः श्रेष्ठाः पूज्यमानाः सदा त्वया।  
@@ -338,6 +390,11 @@ And when they will have arrived at Hastinapura, let those foremost of men be rec
 <details><summary>Ganguli</summary>
 
 This, O monarch of Bharata's race, is what I think should be thy behaviour towards the Pandavas who are to thee even as thy own sons.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! इदे नीनु निन्न मत्तु अवन पुत्ररॊडनॆ नडॆदुकॊळ्ळबेकाद रीति. भीष्मनिगू इदर सम्मतियिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -380,6 +437,11 @@ This, O monarch of Bharata's race, is what I think should be thy behaviour towar
 "Vaisampayana continued, 'After Drona had ceased, Karna spake again, 'Both Bhishma and Drona have been pampered with wealth that is thine and favours conferred by thee! They are also always regarded by thee as thy trusted friends! What can therefore be more amusing than that they both should give thee advice which is not for thy good?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “सर्वकार्यगळ नंतरवू इवरीर्वरु संपत्तिनिंद गौरवितरागिद्दारॆ. आदरू निन्न श्रेयक्कॆ सरियाद सलहॆनीडुत्तिल्ल ऎन्नुवुदक्किंत हॆच्चिन अद्भुतवेनिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योजितावर्थमानाभ्यां सर्वकार्येष्वनन्तरौ ।  
@@ -409,6 +471,11 @@ _कर्ण बोला—_ महाराज! भीष्मजी और 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुष्टमनस्सिनिंद, तन्न निज अभिप्रायगळन्नु मनस्सिनल्लिये इट्टुकॊंडु हेळिद्दुदन्नु सत्यवंतरु हेगॆ तानॆ श्रेयस्सॆंदु स्वीकरिसबहुदु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -451,6 +518,11 @@ _कर्ण बोला—_ महाराज! भीष्मजी और 
 How can the wise approve that advice which is pronounced good by a person speaking with wicked intent but taking care to conceal the wickedness of his heart? Indeed, in a season of distress, friends can neither benefit nor injure. Every one's happiness or the reverse dependeth on destiny.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कष्टसमयदल्लि मित्ररु श्रेयस्सन्नु तरबहुदु अथवा तरदे इरबहुदु. दुःख अथवा सुख सर्ववू विधियन्नवलंबिसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मित्राण्यर्थकृच्छ्रेषु श्रेयसे चेतराय वा।  
@@ -484,6 +556,11 @@ How can the wise approve that advice which is pronounced good by a person speaki
 <details><summary>Ganguli</summary>
 
 He that is wise and he that is foolish, he that is young (in years) and he that is old, he that hath allies and he that hath none, all become, it is seen everywhere, happy or unhappy at times.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृतप्रज्ञनागिरलि, अकृतप्रज्ञनागिरलि, बालकनागिरलि, वृद्धनागिरलि, ससहायकनागिरलि, असहायकनागिरलि, ऎल्ल मानवरू ऎल्लकडॆयू इदन्नु तिळिदुकॊंडिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -521,6 +598,11 @@ He that is wise and he that is foolish, he that is young (in years) and he that 
 It hath been heard by us that there was, of old, a king by name Amvuvicha. Having his capital at Rajagriha, he was the king of all the Magadha chiefs. He never attended to his affairs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ अंबुवीच ऎंदु ख्यात मगध महीक्षितर राजनु राजगृहदल्लि इद्दनॆंदु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रूयते हि पुरा कश्चिदम्बुवीच इतीश्वरः।  
@@ -545,6 +627,11 @@ It hath been heard by us that there was, of old, a king by name Amvuvicha. Havin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ नृपनु अत्यंत बलहीननागिद्दु केवल उसिराडुत्तिद्दनु. तन्न ऎल्ल कार्यगळल्लियू अमात्यनमेलॆ अवलंबिसिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -574,6 +661,11 @@ It hath been heard by us that there was, of old, a king by name Amvuvicha. Havin
 <details><summary>Ganguli</summary>
 
 All his exertion consisted in inhaling the air.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ अमात्य महाकर्णियु ताने एकेश्वरनादनु. आ अमात्यनु ऎल्ल अधिकारगळन्नू तॆगॆदुकॊंडु राजनन्नु कीळागि काणतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -611,6 +703,11 @@ All his exertion consisted in inhaling the air.
 All his affairs were in the hands of his minister. And his minister, named Mahakarni, became the supreme authority in the state. Regarding himself all powerful, he began to disregard the king. And the wretch himself appropriated everything belonging unto the king, his queens and treasures and sovereignty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ मूढनु राजन सर्ववन्नू, स्त्रीयरु, रत्नधनगळन्नु, सकल ऐश्वर्यवन्नु तन्नदागिसिकॊंडु स्वयं भोगिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राज्ञ उपभोग्यानि स्त्रियो रत्नधनानि च।  
@@ -634,6 +731,11 @@ All his affairs were in the hands of his minister. And his minister, named Mahak
 <details><summary>Ganguli</summary>
 
 But the possession of all these, instead of satisfying his avarice, only served to inflame him the more.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तॆगॆदुकॊंडष्टू अवन लोभवु हॆच्चायितु. ऎल्लवन्नू तॆगॆदुकॊंडिद्द अवनु राज्यवन्नू तन्नदागिसिकॊळ्ळलु बयसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -665,6 +767,11 @@ But the possession of all these, instead of satisfying his avarice, only served 
 <details><summary>Ganguli</summary>
 
 Having appropriated everything belonging to the king, he even coveted the throne.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न ऎल्ल शक्तियन्नू कळॆदुकॊंडु केवल उसिराडुत्तिद्द आ राजनिंद अवनु राज्यवन्नु पडॆयलु शक्तनागलिल्ल ऎंदु केळिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -702,6 +809,11 @@ Having appropriated everything belonging to the king, he even coveted the throne
 <details><summary>Ganguli</summary>
 
 But it hath been heard by us that with all his best endeavours he succeeded not in acquiring the kingdom of the monarch, his master, even though the latter was inattentive to business and content with only breathing the air. What else can be said, O king, than that monarch's sovereignty was dependent on destiny? If, therefore, O king, this kingdom be established in thee by destiny, it will certainly continue in thee, even if the whole world were to become thy enemy! If, however, destiny hath ordained otherwise, howsoever mayest thou strive, it will not last in thee! O learned one, remembering all this, judge of the honesty or otherwise of thy advisers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन राजत्ववु विधिविहितवादुदल्लदे बेरॆ एनागित्तु? विशांपते! राज्यवु निन्नदॆंदे विधिविहितवागिद्दरॆ अदु सर्वलोकद ऎदिरु निन्नदागिये ऒळियुत्तदॆ ऎन्नुवुदु खंडित. हागिरदिद्दरॆ नीनु ऎष्टु प्रयत्निसिदरू बयसिदरू अदु निन्नदागिरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -743,6 +855,11 @@ But it hath been heard by us that with all his best endeavours he succeeded not 
 Ascertain also who amongst them are wicked and who have spoken wisely and well.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु तिळिदु निन्न मंत्रिगळ सलहॆयु ऎष्टर मट्टिगॆ ऒळ्ळॆयदु अथवा ऒळ्ळॆयदल्ल ऎन्नुवुदन्नु तिळि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विद्वन्नुपादत्स्व मन्त्रिणां साध्वसाधुताम्।  
@@ -771,6 +888,11 @@ Ascertain also who amongst them are wicked and who have spoken wisely and well.'
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Hearing these words of Karna, Drona replied, 'As thou art wicked it is evident thou sayest so in consequence of the wickedness of thy intent. It is for injuring the Pandavas that thou findest fault with us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु हेळिदनु: “नीनु याव भावदोषदिंद मत्तु याव अर्थदिंद मातनाडुत्तिद्दीयॆ ऎंदु तिळिदिदॆ. दुष्टनाद नीनु पांडवर कुरितु निन्न द्वेशवन्नु प्रतिपादिसुत्तिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -803,6 +925,11 @@ _द्रोणाचार्यने कहा—_ ओ दुष्ट! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कर्ण! आदरॆ नानु हेळिद्दुदु कुरुवर्धनक्के परम हितवागिद्दुदु. इदन्नु नीनु दुष्टवादुदॆंदु तिळियुवुदादरॆ परम हितवादुदु एनॆंबुदन्नु नीने हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हितं तु परमं कर्ण ब्रवीमि कुलवर्धनम्।  
@@ -828,6 +955,11 @@ _द्रोणाचार्यने कहा—_ ओ दुष्ट! त�
 But know, O Karna, what I have said is for the good of all and the prosperity of the Kuru race. If thou regardest all this as productive of evil, declare thyself what is for our good. If the good advice I have given be not followed, I think the Kurus will be exterminated in no time.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु हेळिद्दुदु परम हितवादुदल्ल अदु बेरॆयदन्ने साधिसुत्तदॆ ऎन्नुवुदिद्दरॆ अल्प समयदल्लिये कुरुगळ विनाशवागुत्तदॆ ऎन्नुवुदु नन्न अभिप्राय.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतोऽन्यथा चेत् क्रियते यद् ब्रवीमि परं हितम्।  
@@ -837,6 +969,11 @@ But know, O Karna, what I have said is for the good of all and the prosperity of
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मैं अत्यन्त हितकी बात बता रहा हूँ। यदि उसके विपरीत कुछ किया जायगा तो कौरवोंका शीघ्र ही नाश हो जायगा—ऐसा मेरा मत है॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि विदुरागमनपर्वदल्लि द्रोणवाक्यदल्लि नूरातॊंभत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

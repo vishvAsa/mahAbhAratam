@@ -14,6 +14,11 @@ title_full = "301 सांख्ययोगके अनुसार साध
 
 सांख्ययोगके अनुसार साधन और उसके फलका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सांख्ययोगद साधनॆ मत्तु साधनॆय फल (1-110).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "301 सांख्ययोगके अनुसार साध
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “नृपते! नन्न हितैषियाद नीनु नन्नन्नु शिष्यनॆंदे तिळिदु शिष्टसंमत योगमार्गवन्नु यथान्यायवागि चॆन्नागि वर्णिसिद्दीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -48,6 +58,11 @@ _युधिष्ठिरने कहा—_ महाराज! आप म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ईग नानु सांख्यविषयक संपूर्ण विधियन्नु केळुत्तिद्देनॆ. इदन्नु हेळबेकु. एकॆंदरॆ मूरु लोकगळल्लिरुव ज्ञानगळॆल्लवन्नू नीनु तिळिदुकॊंडिद्दीयॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -74,6 +89,11 @@ _युधिष्ठिरने कहा—_ महाराज! आप म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आत्मतत्त्ववन्नु तिळिसुव सांख्यशास्त्र विद्वांसर ई सूक्ष्म ज्ञानवन्नु नन्निंद केळु. इदन्नु ईश्वर कोटिय कपिलादि यतिगळु संपूर्णवागि प्रकाशिसिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु मे त्वमिदं सूक्ष्मं सांख्यानां विदितात्मनाम्।  
@@ -93,6 +113,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! आत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुजर्षभ! इदरल्लि यावुदे तप्पु काणुवुदिल्ल. इदरल्लि अनेक गुणगळिवॆ आदरॆ दोषगळ सर्वथा अभावविदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -143,6 +168,14 @@ _भीष्मजीने कहा—_ युधिष्ठिर! आत�
 "Yudhishthira said, 'It behoveth thee to explain to me, O sire, what the difference is between the Sankhya and the Yoga system of philosophy. O foremost one of Kuru's race, everything is known to thee, O thou that art conversant with all duties!'
 
 "Bhishma said, 'The followers of Sankhya praise the Sankhya system and those regenerate persons that are Yogins praise the Yoga system. For establishing the superiority of their respective systems, each calls his own system to be the better. Men of wisdom devoted to Yoga assign proper and very good reasons, O crusher of foes, for showing that one that does not believe in the existence of God cannot attain to Emancipation. Those regenerate persons, again, that are believers in the Sankhya doctrines advance good reasons for showing that one, by acquiring true knowledge of all ends, becomes dissociated from all worldly objects, and, after departing from this body, it is plain, becomes emancipated and that it cannot be otherwise. Men of great wisdom have thus expounded the Sankhya philosophy of Emancipation. When reasons are thus balanced on both sides, those that are assigned on that side which one is otherwise inclined to adopt as one's own, should be accepted. Indeed, those words that are said on that side should be regarded as beneficial. Good men may be found on both sides. Persons like thee may adopt either opinion. The evidences of Yoga are addressed to the direct ken of the senses; those of Sankhya are based on the scriptures. Both systems of philosophy are approved by me, O Yudhishthira.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मातनाडुववरल्लि श्रेष्ठ! नृप! ज्ञान-विज्ञान संपन्न मोक्षोपयोगी साधनॆगळिंद शुद्ध चित्तराद विद्वांसरु – विषयगळॆल्लवू दोषयुक्तवादवुगळॆन्नुवुदन्नु ज्ञानद मूलक विशेषवागि परिगणिसि, आरोपगळिंद विमुक्तरागि, सात्त्विकभावगळिंद कूडिदवरागि, परमाकाशवन्नु हॊंदुव सूक्ष्मभूतगळंतॆ मंगळकर मोक्षवन्नु हॊंदुत्तारॆ. अवरु मनुष्य-पिशाचादि ऎल्ल भूतगळिगू संबंधिसिद विषयगळु अथवा इंद्रियार्थगळन्नु परिशीलिसि ऎल्लरिगू – देवतॆगळु, ब्रह्म, ऋषि-मुनिगळन्नू सेरि – विषयासक्तिगळिवॆ ऎन्नुवुदन्नु तिळिदुकॊंडरु. मॊदलु अवरु मनुष्यनिगॆ संबंधिसिद विषयगळॆल्लवन्नू तिळिदुकॊंडु अवुगळन्नु दुर्जयगळॆंदु भाविसि अवुगळ निवारणोपायवन्नु कंडुकॊंडरु. बळिक पिशाचिगळिगॆ संबंधिसिद विषयगळन्नू, राक्षसरिगॆ संबंधिसिद विषयगळन्नू तिळिदुकॊंडरु. यक्षरिगॆ संबंधिसिद विषयगळन्नू तिळिदुकॊंडरु. गंधर्वरिगॆ संबंधिसिद विषयगळन्नू तिळिदुकॊंडरु. पितृगळिगॆ संबंधिसिद विषयगळन्नू तिळिदुकॊंडरु. तिर्यग्योनिगळिगॆ संबंधिसिद विषय-सुखगळन्नू तिळिदुकॊंडरु. गरुड पक्षिगळिगॆ मत्तु मरुत्तुगळिगॆ संबंधिसिद विषयगळन्नू तिळिदुकॊंडरु. राजर्षिगळु-महर्षिगळिगॆ संबंधिसिद विषयगळन्नू तिळिदुकॊंडरु. असुररिगॆ संबंधिसिद मत्तु विश्वेदेवरिगॆ संबंधिसिद विषयगळन्नू तिळिदुकॊंडरु. देवर्षिगळिगॆ मत्तु योगिगळिगॆ संबंधिसिद विषयगळन्नू तिळिदुकॊंडरु. प्रजापतिगळिगॆ मत्तु ब्रह्मनिगॆ संबंधिसिद विषयगळन्नू तिळिदुकॊंडरु. हीगॆ तिर्यक्प्राणिगळिंद ब्रह्मपर्यंतवागि विषयाभिलाषॆयु ऎल्लरिगू इद्दे इरुत्तदॆ ऎन्नुवुदन्नु तिळिदुकॊंडरु.
+मनुष्यनिगॆ लोकदल्लि परमायुष्यकालवु ऎष्टॆंबुदन्नु यथावत्तागि तिळिदुकॊंडरु. ऐहिक, आमुष्ठिक मत्तु आध्यात्मसुखगळ तत्त्ववन्नु चॆन्नागि तिळिदुकॊंडरु. विषयाभिलाषिगळिगॆ पदे पदे ऎंतॆंतह दुःखवु संभविसुत्तदॆ ऎन्नुवुदन्नू तिळिदुकॊंडरु. महापापद परिणामवागि तिर्यग्योनिगळल्लि जन्मताळुववर दुःखवन्नू, नरकदल्लि बीळुववर दुःखवन्नू तिळिदुकॊंडरु. स्वर्गदल्लिरुव समस्त गुण-दोषगळन्नू तिळिदुकॊंडरु. वेदगळल्लियू, वैदिक कर्मगळल्लियू इरुव गुण-दोषगळॆल्लवन्नू तिळिदुकॊंडरु. ज्ञानयोग मत्तु योग मार्गगळल्लिरुव समस्त गुण-दोषगळन्नू तिळिदुकॊंडरु.
+अवरु हागॆये जिज्ञासॆमाडुत्ता सत्त्वगुणदल्लि -ज्ञानशक्रि, वैराग्य, स्वामिभाव, तपस्सु, सत्य, क्षमॆ, धैर्य, स्वच्छतॆ, आत्मबोध, मत्तु अधिष्ठातृत्व – ऎंब हत्तु गुणगळिवॆयॆंदु तिळिदुकॊंडरु. रजोगुणदल्लि – असंतोष, पश्चात्ताप, शोक, लोभ, अक्षम, दमन प्रवृत्ति, काम, क्रोध, मत्तु ईर्ष्यॆगळॆंब ऒंभत्तु गुणगळिवॆयॆंदु तिळिदुकॊंडरु. तमोगुणदल्लि – अविवेक, मोह, प्रमाद, स्वप्न, निद्रॆ, अभिमान, विषाद, मत्तु अप्रीतिगळॆंब ऎंटु गुणगळिवॆ ऎंदु तिळिदुकॊंडरु. बुद्धियल्लि – महत्, अहंकार, शब्दतन्मात्र, स्पर्शतन्मात्र, रूपतन्मात्र, रसतन्मात्र, गंधतन्मात्रगळॆंब एळु गुणगळिवॆयॆंदु तिळिदुकॊंडरु. मनस्सिनल्लि – श्रोत्र, त्वचॆ, नेत्र, रसन, घ्राण मत्तु मनस्सु – ऎंब आरु गुणगळिवॆयॆन्नुवुदन्नु तिळिदुकॊंडरु. आकाशवु वायु, आकाश, अग्नि, जल मत्तु पृथ्विगळॆंब ऐदु गुणगळुळ्ळद्दु ऎंदु तिळिदुकॊंडरु. बुद्धियु – संशय, निश्चय, गर्व, मत्तु स्मरण ऎंब नाल्कु गुणगळन्नु हॊंदिदॆयॆंदु तिळिदुकॊंडरु. हागॆये तमोगुणवु – अप्रतिपत्ति, विप्रतिपत्ति मत्तु विपरीतप्रतिपत्तिगळॆंब त्रिगुणात्मकवॆंदू, रजोगुणवु प्रवृत्ति मत्तु दुःखगळॆंब द्विगुणात्मकवॆंदू मत्तु सत्त्वगुणवु प्रकाशवॆंब एकगुणात्मकवॆंदू तिळिदुकॊंडरु.
+आत्मप्राप्तिय मार्गवन्नु तिळिदुकॊंडरु. प्राकृत प्रळयद विषयवन्नू मत्तु आत्मदर्शनद विषयवन्नू तत्त्वशः तिळिदुकॊंडरु. ई विषयगळॆल्लवन्नू मत्तु शास्त्रगळन्नू मथिसि तिळिदुकॊंड सांख्ययोगिगळु मोक्षोपयोगी साधनगळिंद शुद्धचित्तरागि मोक्षवन्नु पडॆदुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -214,6 +247,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! आत�
 Both those systems of science, O king, have my concurrence and are concurred in by those that are good and wise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कण्णुगळु रूपगुणदिंद युक्तवागिदॆयॆन्नुवुदन्नू, मूगु गंधगुणदिंद युक्तवागिदॆयॆन्नुवुदन्नू, किवियु शब्दगुणदिंद मत्तु नालिगॆयु रसोगुणदिंद युक्तवागिदॆयॆन्नुवुदन्नु तिळिदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रूपेण दृष्टिं संयुक्तां घ्राणं गन्धगुणेन च।  
@@ -239,6 +277,11 @@ Both those systems of science, O king, have my concurrence and are concurred in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चर्मवु स्पर्षगुणयुक्तवागिदॆयॆंदू, वायुवु आकाशदल्लि आश्रितवागिदॆयॆंदू, तमोगुणवु मोहयुक्तवागिदॆयॆंदू मत्तु लोभवु इंद्रियार्थगळल्लि सेरिदॆ ऎन्नुवुदन्नू तिळिदुकॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -267,6 +310,11 @@ Both those systems of science, O king, have my concurrence and are concurred in 
 If practised duly according to the instructions laid down, both would, O king, cause a person to attain to the highest end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पादगळल्लि विष्णुविरुवनॆंबुदन्नू, तोळुगळल्लि इंद्रनिरुवनॆंबुदन्नू, हॊट्टॆयल्लि अग्नियिरुवनॆंबुदन्नू, नीरिनल्लि भूदेवियिरुवळॆंबुदन्नू, नीरु तेजस्सिनल्लि सेरिदॆ ऎन्नुवुदन्नू, तेजस्सु वायुविनल्लि सेरिदॆयॆन्नुवुदन्नू, वायुवु आकाशवन्नाश्रयिसिदॆयॆन्नुवुदन्नू, आकाशवु महत्तत्त्वदल्लि सेरिदॆयॆन्नुवुदन्नू, महत्तत्त्ववु बुद्धियल्लि अधिष्ठानहॊंदिदॆयॆन्नुवुदन्नू सांख्यरु तिळिदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विष्णुं क्रान्ते बले शक्रं कोष्ठे सक्तं तथानलम्।  
@@ -290,6 +338,11 @@ If practised duly according to the instructions laid down, both would, O king, c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धियु तमोगुणदल्लि सेरिरुवुदन्नू, तमस्सु रजस्सिनल्लि सेरिरुवुदन्नू, रजस्सु सत्त्वदल्लि सेरिरुवुदन्नू, सत्त्ववु आत्मनल्लि सेरिरुवुदन्नू, आत्मनु ईश नारायणनल्लि सेरिरुवुदन्नू, नारायणनु मोक्षदल्लि सेरिरुवनॆंदू आदरॆ मोक्षवु यावुदरॊंदिगू सेरिल्लवॆंबुदन्नू, हागू अदे अविनाशी मत्तु अनाश्रयवॆंबुदन्नू सांख्यरु तिळिदुकॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -326,6 +379,13 @@ If practised duly according to the instructions laid down, both would, O king, c
 <details><summary>Ganguli</summary>
 
 In both systems purity is equally recommended as also compassion towards all creatures, O sinless one.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देह, बुद्धि इवे मॊदलाद सत्त्वगळिंद युक्तवाद देहवु - दशेंद्रियगळु, मनस्सु मत्तु पंचप्राणयुक्तवाद हदिनारु गुणगुळ्ळळ्ळद्दु ऎंदु तिळिदुकॊंडरु. नृपते! स्वभाव मत्तु चेतनगळु देहवन्नु आश्रयिसिरुवुदन्नू, पापरहित एकमात्र आत्मनु हृदयकमलद मध्यदल्लि उदासीननागिद्दानॆ ऎन्नुवुदन्नू सांख्यरु तिळिदुकॊंडरु. विषयसुखैषिगळ कर्मगळु आत्मनिगॆ अतिरिक्तवागिवॆयॆन्नुवुदन्नू मत्तु अवु ऎरडनॆय तत्व अज्ञानक्कॆ संबंधिसिवॆयॆन्नुवुदन्नू सांख्यरु तिळिदुकॊंडरु. इंद्रियगळु मत्तु इंद्रियार्थगळॆल्लवू आत्मनल्लि आश्रयिसिरुववॆंदू तिळिदुकॊंडरु. [^bmr_12_290_290_1]
+
+[^bmr_12_290_290_1]: इदर नंतर ई ऒंदु अधिक श्लोकार्धविदॆ: दुर्लभत्वं च मोक्षस्य विज्ञाय श्रुतिपूर्वकम्।।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -383,6 +443,11 @@ In both, again, the observance of vows has been equally laid down.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देहदल्लिरुव प्राण, अपान, समान, व्यान मत्तु उदान ऎंब ऐदु वायुगळन्नू, आरनॆयदाद अधोवायुवन्नू, ऊर्ध्वमुखवागिरुव प्रवह ऎंब हॆसरिन एळने वायुवन्नू, तत्त्वतः तिळिदुकॊंडरु. ई एळु वायुगळल्लि प्रतियॊंदरल्लियू इरुव एळेळु प्रभेदगळन्नू, हीगॆ ऒट्टु नल्वत्तॊंभत्तु प्रकारद वायुगळिवॆयॆंदु सांख्यरु तिळिदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणापानौ समानं च व्यानोदानौ च तत्त्वतः।  
@@ -418,6 +483,11 @@ In both, again, the observance of vows has been equally laid down.
 Only the scriptures that point out their paths are different.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆये अवरु अनेक प्रजापतिगळन्नू, ऋषिगळन्नू मत्तु अवरन्नु सेरुव अनेक मार्गगळन्नू तिळिदुकॊंडरु. परंतप! सप्तर्षिगळन्नू, बहुसंख्यात राजर्षिगळन्नू, देवर्षिगळन्नू, सूर्यसदृश ब्रह्मर्षिगळन्नू सांख्ययोगिगळु तिळिदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्तर्षींश्च बहून् ज्ञात्वा राजर्षींश्च परंतप।  
@@ -439,6 +509,11 @@ Only the scriptures that point out their paths are different.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अंतह श्रेष्ठ लोकगळिगॆ होदवरॆल्लरू दीर्घ कालानंतर अल्लिन संपत्तिनिंद भ्रष्टरादुदन्नू सांख्ययोगिगळु नोडिदरु. दॊड्ड-दॊड्ड भूतसंघगळू ऒम्मॆ संपूर्णनाशवागुत्तवॆ ऎन्नुवुदन्नु केळि तिळिदरु. पापकर्मिगळु हॊंदुव दुर्गतियन्नू वैतरणीनदियल्लिद्दाग अवरु अनुभविसुव शिक्षॆयन्नू सांख्यरु तिळिदुकॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -473,6 +548,11 @@ Only the scriptures that point out their paths are different.'
 "Bhishma said, 'By casting off, through the aid of Yoga, these five faults, viz., attachment, heedlessness, affection, lust, and wrath, one attains to Emancipation. As large fishes, breaking through the pet, pass into their own element (for ranging in felicity), after the same manner, Yogins (breaking through lust and wrath, etc.) become cleansed of all sins and attain to the felicity of Emancipation. As powerful animals, breaking through the nets in which hunters enmesh them, escape into the felicity of freedom, after the same manner, Yogins, freed from all bonds, attain to the sinless path that leads to Emancipation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जीवरु विचित्रयोनिगळल्लि जन्मतळॆदु अशुभ संसारगळन्नु सेरुवरॆंबुदन्नू तिळिदुकॊंडरु. जीवनु कफ-मूत्र-पुरीषयुक्त तीक्ष्ण वासनायुक्त रेतोरक्तगळ समावेशविरुव मत्तु मज्जॆ-स्नायुगळ संग्रहविरुव, नूरारु नरगळिंद व्याप्तवाद, ऒंभत्तु बागिलुगळुळ्ळ, अशुचियाद शरीरवॆंब पुरदल्लि रक्तक्कू मत्तु मूत्रक्कू पात्रॆय रूपदल्लिरुव अपवित्रवाद गर्भाशयदल्लि वासमाडबेकागुवुदॆन्नुवुदन्नू तिळिदुकॊंडु जीवनिगॆ परम हितस्वरूप आत्मनन्नू हागू अवनन्नु तिळिदुकॊळ्ळलु बेकाद नाना प्रकारद उपायगळन्नू सांख्ययोगिगळु तिळिदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योनीषु च विचित्रासु संसारानशुभांस्तथा।  
@@ -503,6 +583,11 @@ Only the scriptures that point out their paths are different.'
 Truly, O king, breaking through the bonds born of cupidity, Yogins, endued with strength, attain to the sinless and auspicious and high path of Emancipation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आत्मज्ञानी सांख्ययोगिगळु तामस, राजस मत्तु सात्विक जंतुगळ मोक्षविरोधि मत्तु कुत्सित व्यवहारगळन्नु निंदिसुत्तारॆ ऎन्नुवुदन्नू अवरु तिळिदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामसानां च जन्तूनां रमणीयावृतात्मनाम्।  
@@ -530,6 +615,11 @@ Truly, O king, breaking through the bonds born of cupidity, Yogins, endued with 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! घोर उत्पातगळु, चंद्र-सूर्य ग्रहणगळु, नक्षत्रगळु बीळुवुदु, नक्षत्रगळ वक्रगति, पति-पत्नियर दुःखकर वियोग इवॆल्लवन्नू तिळिदुकॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -562,6 +652,11 @@ Truly, O king, breaking through the bonds born of cupidity, Yogins, endued with 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि अन्योन्यरु भक्षिसुव दुरवस्थॆयन्नु नोडि, बाल्यदल्लि मोहवशरागिद्दु वृद्धाप्यदल्लि देहवु क्षयवागुव आ अशुभवन्नू नोडि तिळिदुकॊंडरु. राग-मोहगळॆरडू मनुष्यरन्नु तुंबिरलु, यावुदो कॆलवरल्लि मात्र सत्त्ववु आश्रयिसिदॆयॆन्नुवुदन्नू, सहस्ररल्लि ऒब्बिब्बरु मात्र मोक्षबुद्धियन्नु आश्रयिसिरुवरु ऎन्नुवुदन्नू तिळिदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यभक्षणं दृष्ट्वा भूतानामपि चाशुभम्।  
@@ -584,6 +679,11 @@ Truly, O king, breaking through the bonds born of cupidity, Yogins, endued with 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्वाभाविकवागि सिक्कदे इरुव वस्तुविनल्लि हॆच्चिन आदरविरुवुदन्नू सिक्किद वस्तुविनल्लि औदासीन्यविरुवुदन्नू कंडु कॊंडरु. वेदगळ मूलक मोक्षवु दुर्लभवॆन्नुवुदन्नू तिळिदु अंतह दुर्लभ मोक्षद विषयदल्लिये हॆच्चु आसक्तियन्नु सांख्यरु हॊंदिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्लभत्वं च मोक्षस्य विज्ञाय श्रुतिपूर्वकम्।  
@@ -604,6 +704,11 @@ Truly, O king, breaking through the bonds born of cupidity, Yogins, endued with 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विषयगळु (शब्द-स्पर्श-रूप-रस-गंधादिगळु) दुष्टवादवु ऎन्नुवुदन्नु अरितरु. प्राणगळु बिट्टवर देहगळन्नु गमनिसि अवु अशुभवादवुगळु ऎन्नुवुदन्नू तिळिदरु. भारत! जंतुगळिगॆ जन्मताळुवुदे दुःखकर ऎन्नुवुदन्नु तिळिदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विषयाणां च दौरात्म्यं विज्ञाय नृपते पुनः।  
@@ -623,6 +728,11 @@ Truly, O king, breaking through the bonds born of cupidity, Yogins, endued with 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पतित ब्रह्मघातिगळिगॆ सुदारुण दुर्गतियुंटागुवुदॆंदु तिळिदुकॊंडरु. सुरापानदल्लि आसक्तराद दुरात्म ब्राह्मणरिगॆ, मत्तु गुरुपत्नियरल्लि आसक्तरागिरुववरिगॆ दॊरकुव अशुभ गतिगळन्नू तिळिदुकॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -666,6 +776,11 @@ Truly, O king, breaking through the bonds born of cupidity, Yogins, endued with 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जननियर विषयदल्लि सरियागि नडॆदुकॊळ्ळदिरुव, देवतॆगळ विषयदल्लि सरियागि नडॆदुकॊळ्ळदिरुव, मत्तु लोकद जनर विषयदल्लि सरियागि नडॆदुकॊळ्ळदिरुव पापकर्मिगळिगागुव दुर्गतियन्नू, पशु-पक्षिगळे मॊदलाद तिर्यग्योनिगळल्लि हुट्टिदवुगळिगॆ प्राप्तवागुव विभिन्न गतिगळन्नू तिळिदुकॊंडु सांख्यरु मोक्षमार्गवन्ने अवलंबिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जननीषु च वर्तन्ते ये न सम्यग् युधिष्ठिर।  
@@ -691,6 +806,11 @@ Truly, O king, breaking through the bonds born of cupidity, Yogins, endued with 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विचित्र वेदवादगळन्नू, ऋतुगळ परिवर्तनॆगळन्नू, संवत्सरगळु-मासगळु-पक्षगळु-दिवसगळु कळॆदुहोगुत्तिरुवुदन्नू, चंद्रन वृद्धि-क्षयगळन्नू, समुद्रगळ वृद्धि-क्षयगळन्नू, ऐश्वर्यगळ वृद्धि-क्षयगळन्नू, प्रत्यक्षवागि नोडि इवुगळ्यावुवू स्थिरवल्ल ऎन्नुवुदन्नु निश्चयमाडिकॊंडु सांख्यरु मोक्षमार्गवन्ने अवलंबिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -721,6 +841,11 @@ Truly, O king, breaking through the bonds born of cupidity, Yogins, endued with 
 <details><summary>Ganguli</summary>
 
 Feeble animals, O monarch, entangled in nets, are without doubt, destroyed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बंधु-मित्रादिगळ संयोगगळू, कृत-त्रेतादि युगगळू विशेषवागि क्षयिसुवुदन्नू, पर्वतगळु क्षयिसुवुदन्नू, नदिगळु क्षयिसुवुदन्नू, वर्णगळु क्षयिसुवुदन्नू, मुप्पु-मृत्यु मत्तु जन्मगळु प्राणिमात्रक्के दुःखकर ऎन्नुवुदन्नू पुनः पुनः नोडि सांख्यरु शाश्वतवू सनातनवू आद मोक्षमार्गवन्नु अवलंबिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -758,6 +883,11 @@ Feeble animals, O monarch, entangled in nets, are without doubt, destroyed.
 Even such is the case with persons destitute of the puissance of Yoga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! देहदल्लिरुव दोषगळन्नू, देहवु अनुभविसबेकाद दुःखगळन्नू, शरीरद व्याकुलतॆयन्नू तत्त्वतः चॆन्नागि तिळिदुकॊंडु सांख्यरु देहाभिमानवन्ने तॊरॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देहदोषांस्तथा ज्ञात्वा तेषां दुःखं च तत्त्वतः।  
@@ -781,6 +911,11 @@ Even such is the case with persons destitute of the puissance of Yoga.
 <details><summary>Ganguli</summary>
 
 As weak fishes, O son of Kunti, fallen into the net, become entangled in it, even so, O monarch, men destitute of the puissance of Yoga, encounter destruction (amid the bonds of the world). As birds, O chastiser of foes, when entangled in the fine nets of fowlers (if weak) meet with their ruin but if endued with strength effect their escape, after the same manner does it happen with Yogins, O chastiser of foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शरीरदल्लिरुव दोषगळन्नू, शरीरदल्लि आश्रयहॊंदिरुव वस्तुगळन्नू देहदिंदले हॊरबरुव दुर्गंधवन्नू तिळिदुकॊंडु सांख्यरु देहद विषयदल्लि अनासक्तरादरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -811,6 +946,11 @@ As weak fishes, O son of Kunti, fallen into the net, become entangled in it, eve
 <details><summary>Ganguli</summary>
 
 Bound by the bonds of action, they that are weak meet with destruction, while they that are possessed of strength break through them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “अमितविक्रम! देहदल्लि याव याव दोषगळु उत्पन्नवागुत्तवॆ ऎंदु नीनु गमनिसिरुवॆ? ई संशयवु ननगुंटागिदॆ. इदर कुरितु तत्त्वतः हेळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -845,6 +985,11 @@ _युधिष्ठिरने पूछा—_ अमितपराक्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “प्रभो! मोक्षमार्गवन्नु तिळिदिरुव कपिलरे मॊदलाद मनीषिणरु देहदल्लि ऐदु विधवाद दोषगळिवॆयॆंदु हेळुत्तारॆ. अरिसूदन! अवुगळन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्च दोषान् प्रभो देहे प्रवदन्ति मनीषिणः।  
@@ -868,6 +1013,11 @@ _भीष्मजीने कहा—_ प्रभो! शत्रुस�
 <details><summary>Ganguli</summary>
 
 A small and weak fire, O king, becomes extinguished when large logs of timber are placed upon it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+काम, क्रोध, भय, निद्रा मत्तु ऐदनॆयदु श्वास. इवु सर्वदेहिगळ शरीरदल्लि कंडुबरुव दोषगळु ऎन्नुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -894,6 +1044,11 @@ A small and weak fire, O king, becomes extinguished when large logs of timber ar
 <details><summary>Ganguli</summary>
 
 Even so the Yogin that is weak, O king, meets with ruin (when brought in contact with the world and its attachments). The same fire, however, O monarch, when it becomes strong, would (without being extinguished) burn with the aid of the wind, the whole Earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! सांख्ययोगिगळु क्षमॆयिंद क्रोधवन्नू, संकल्पवर्जनॆयिंद कामवन्नू, सत्त्वसंशीलतॆयिंद निद्रॆयन्नू, अप्रमत्ततॆयिंद भयवन्नू, मत्तु लघु आहारदिंद ऐदनॆय श्वासवन्नू नाशगॊळिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -930,6 +1085,11 @@ Even so the Yogin that is weak, O king, meets with ruin (when brought in contact
 <details><summary>Ganguli</summary>
 
 After the same manner, the Yogin, when grown in strength, burning with energy, and possessed of might, is capable of scorching the entire Universe like the Sun that rises at the time of 'the universal dissolution. As a weak man, O king, is swept away by a current, even so is a weak Yogin helplessly carried away by objects of the senses. An elephant withstands a mighty current. After the same manner, a Yogin, having acquired Yoga-puissance, withstands all objects of the senses. Independent of all things, Yogins, endued with Yoga-puissance and invested with lordship, enter into (the hearts of) the very lords of creation, the Rishis, the deities, and the great Beings in the universe. Neither Yama, nor the Destroyer, nor Death himself of terrible prowess, when angry, ever succeeds in prevailing over the Yogin, O king, who is possessed of immeasurable energy. The Yogin, acquiring Yoga-puissance, can create thousands of bodies and with them wander over the earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! राजन्! सांख्ययोगिगळु नूरु प्रकारद गुणगळिंद गुणगळन्नू, नूरु प्रकारद दोषगळिंद दोषगळन्नू, नूरु प्रकारद विचित्रकारणगळिंद विचित्र कारणगळन्नू यथावत्तागि तिळिदुकॊंडरु. ई लोकवु नीरिन नॊरॆयंतॆ नश्वर. महाविष्णुविन नूरारु मायॆगळिंद इदु आवृतवागिदॆ. गोडॆय मेलिन चित्रदंतॆ नोटक्कॆ चॆन्नागि काणुत्तदॆ. लाळद हुल्लिनंतॆ सारहीनवादुदु. कत्तलॆयिंद तुंबिकॊंडिरुव हगेविनंतिदॆ. वर्षाकालद मळॆय नीरिन गुळ्ळॆगळंतॆ क्षणभंगुरवादुदु. सुखदिंद विहीनवादुदु. अस्वतंत्रवादुदु. कडॆयल्लि नष्टवे आगुवंथहुदु. कॆसरिनल्लि हुदुगिकॊंड अस्वतंत्र आनॆयंतॆ ई प्रपंचवु रजस्तमगळल्लिये मुळुगिहोगिरुवुदु ऎंबुदागि सांख्यरु तम्म योगदिंद अरितुकॊंडु, संतानवे मॊदलादवुगळल्लिद्द आसक्तियन्नु दूरीकरिसि, तपस्सॆंब दंडदिंदलू, ज्ञानवॆंब शस्त्रदिंदलू अशुभ राजस-तामस गंधगळन्नू, पुण्यप्रापक शुभ सात्त्विकगंधगळन्नू, देहवन्नाश्रयिसिरुव स्पर्शवे मॊदलाद विषयगळन्नू कत्तरिसिहाकिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -999,6 +1159,14 @@ After the same manner, the Yogin, when grown in strength, burning with energy, a
 Some amongst them enjoy objects of the senses and then once more set themselves to the practice of the austerest penances, and once again, like the Sun (withdrawing his rays), withdraw themselves from such penances. The Yogin, who is possessed of strength and whom bonds bind not, certainly succeeds in attaining to Emancipation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ज्ञानयोगिगळु ज्ञानवॆंब नौकॆय मूलक संसारवॆंब ई घोर समुद्रवन्नु दाटि निर्मल हृदयाकाशवन्नु सेरुत्तारॆ. संसारसागरवु सामान्यवादुदल्ल. दुःखवॆंबुदे संसारसागरद नीरु. आ सागरवु अतिघोरवु. चिंताशोकगळॆंब दॊड्ड दॊड्ड मडुवुगळु आ सागरदल्लिवॆ. व्याधि मत्तु मृत्युगळॆंब दॊड्ड मॊसळॆगळिंद कूडिदॆ. महाभयवॆंब महासर्पगळिंद कूडिदॆ. तमोगुणवु आ महासागरदल्लिरुव आमॆ. अंतह महासागरवन्नु ज्ञानिगळु प्रज्ञॆयॆंब नौकॆयन्नेरि दाटुत्तारॆ.
+स्नेहवु आ घोर संसारसागरदल्लिरुव कॆसरु. मुप्पु अदर अंचिनल्लिरुव दुर्ग. ज्ञानवु अदर मध्यदल्लिरुव द्वीप. कर्मवॆंबुदु आ सागरद अगाधवाद आळ. सत्यवु अदर तीर. व्रत-नियमादिगळु आ सागरद स्थिरतॆ. हिंसॆयु आ सागरद महावेग. नाना प्रकारद विषयरसगळिंद तुंबिरुव आ सागरदल्लि प्रीतिगळॆंब रत्नगळिवॆ. दुःख संतापगळु सागरद मेलॆ बीसुव गाळियागिदॆ.
+शोक मत्तु तृष्णॆगळु इदर सुळिगळु. तीक्ष्णव्याधिगळु अदरल्लिरुव दॊड्ड आनॆगळु. मूळॆगळ समूहदिंद अदर तळभागवु संघटितवागिदॆ. श्लेष्मवे इदर नॊरॆ. दानवे अदरल्लिरुव मुत्तिन राशि. रक्तवे हवळद राशि. प्राणिगळ अट्टहासगळे संसारसागरद भोर्गरॆत. नाना विधद अज्ञानगळे अदन्नु दाटलु साध्यविल्लदंतॆ माडुत्तवॆ. प्राणिगळ कण्णीरे आ सागरद मलिन उप्पु नीरु. विषयासक्तिगळ त्यागवे आ सागरद कुरिताद भीतियन्नु होगलाडिसबल्लदु. पुत्र-कळत्रादिगळु अल्लिरुव जिगणॆगळु. मित्ररु मत्तु बंधुगळु सागरतीरदल्लिरुव पट्टणगळु. ई सागरक्कॆ अहिंसॆ मत्तु सत्यगळे मेरॆगळु. प्राणत्यागवे इदर अलॆगळु. वेदांत ज्ञानवे मध्यदल्लिरुव द्वीप. समस्तप्राणिगळल्लिरुव दयाभाववे इदर जलराशि. मोक्षवु संसारसागरक्कॆ दुर्लभ विषयवु. नानाप्रकारद संतापगळु ई सागरदल्लि अडगिरुव वडवानलवु.
+अंतह भवसागरवन्नु सिद्ध यतिगळु ज्ञानवॆंब नौकॆयिंद दाटुत्तारॆ. अतिदुस्तरवाद सागरवन्नु दाटि निर्मल हृदयाकाशवन्नु सेरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुःखोदकं घोरं चिन्ताशोकमहाह्रदम्।  
@@ -1057,6 +1225,11 @@ Some amongst them enjoy objects of the senses and then once more set themselves 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! कमलद दंटिन मूलक बायियिंद हीरल्पट्ट नीरु बायियन्नु सेरुवंतॆ आत्मनॊळगॆ प्रवेशिसिरुव मनस्सिन मूलक सूर्यनु ऒळगॆ प्रवेशिसि सुकृति सांख्यरन्नु तन्न नाडिगळ मूलक ऊर्ध्वलोकक्कॆ ऒय्युत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तान् सुकृतीन् सांख्यान् सूर्यो बहति रश्मिभिः।  
@@ -1088,6 +1261,11 @@ Some amongst them enjoy objects of the senses and then once more set themselves 
 I have now discoursed to thee, O monarch, on all these powers of Yoga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अल्लि प्रवह ऎंब वायुवु वीतरागराद मत्तु वीर्ययुक्तराद सिद्ध तपोधनरन्नु सूर्यन कडॆयिंद प्रतिग्रहिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तान् प्रवहो वायुः प्रतिगृह्णाति भारत।  
@@ -1112,6 +1290,11 @@ I have now discoursed to thee, O monarch, on all these powers of Yoga.
 <details><summary>Ganguli</summary>
 
 I shall once more tell thee what the subtile powers of Yoga are with their indications. Rear, O chief of Bharata's race, the subtile indications of the Dharana and the Samadhi of the Soul (such as Yoga brings about).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! कौंतेय! सूक्ष्म, शीतल, सुगंधी, सुखस्पर्श एळु वायुगळल्लि श्रेष्ठनाद प्रवहवु अवरन्नु शुभवू निर्मलवू परम गति हृदयाकाशक्कॆ कॊंडॊय्युत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1142,6 +1325,11 @@ I shall once more tell thee what the subtile powers of Yoga are with their indic
 <details><summary>Ganguli</summary>
 
 As a bowman who is heedful and attentive succeeds in striking the aim, even so the Yogin. with absorbed soul, without doubt, attains to Emancipation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! राजेंद्र! तमोरूपद हृदयाकाशवु सांख्ययोगियन्नु रजोगुणद परम गतिगॆ कॊंडॊय्युत्तदॆ. बळिक रजोगुणवु सत्त्वगुणद परम गतिगॆ कॊंडॊय्युत्तदॆ. सत्त्ववु अवरन्नु श्रेष्ठ प्रभु नारायणन बळिगॆ कॊंडॊय्युत्तदॆ. शुद्धात्म नारायणनु तानागिये अवरन्नु परब्रह्मन बळिगॆ ऒय्युत्तानॆ. परब्रह्मनन्नु सेरिद आ परिशुद्ध सांख्ययोगिगळु अमृतभावसंपन्नरागि अल्लिये इरुत्तारॆ. पुनः अल्लिंद हिंदिरुगुवुदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1210,6 +1398,11 @@ As a bowman who is heedful and attentive succeeds in striking the aim, even so t
 As a man fixing his mind on a vessel full of some liquid (placed on his head) heedfully ascends a flight of steps, even so the Yogin, fixed and absorbed in his soul, cleanses it and makes it as effulgent as the Sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “अनघ! कौरव! स्थिरव्रतराद सांख्ययोगिगळु भगवंतन उत्तम स्थानवन्नु तलुपिद नंतर आजन्म मरण अवरु माडिद कर्मगळन्नु स्मरिसिकॊळ्ळुत्तारॆये? इदर विषयवागि तथ्यवादुदन्नु यथावत्तागि हेळबेकु. निन्नन्नु बिट्टरॆ बेरॆ याव मनुष्यनल्लू नानु ई प्रश्नॆयन्नु केळलारॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थानमुत्तममासाद्य भगवन्तं स्थिरव्रताः ।  
@@ -1233,6 +1426,11 @@ _युधिष्ठिरने पूछा—_ निष्पाप पि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! मोक्षप्राप्तवाद नंतरवू यतिगळिगॆ विशेष ज्ञानविरुवुदॆंदादरॆ सिद्धियन्नु पडॆदु परम गतियन्नु सेरिद आ ऋषिगळ मोक्षदल्लि महा दोषविदॆयॆंदु ननगन्निसुत्तदॆ. हिंदिन स्मरणॆयू अवरिगॆ इरुवुदु ऎंदादरॆ विज्ञान युक्तवाद सांख्ययोगवु प्रवृत्तिलक्षणवुळ्ळ श्रेष्ठ धर्म ऎंदु भाविसुत्तेनॆ. श्रेष्ठ ज्ञान अर्थात् परब्रह्मनल्लि मग्ननागिद्दरू अल्लियू हिंदिन स्मरणॆयिरुत्तदॆ ऎंदादरॆ अदक्किंतलू दुःखतरवादुदु बेरॆ एनिदॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1274,6 +1472,11 @@ _युधिष्ठिरने पूछा—_ निष्पाप पि
 As a boat, O son of Kunti, that is tossed on the bosom of the sea is very soon taken by a heedful boatman to the other shore, even so the man of knowledge by fixing his soul in Samadhi, attains to Emancipation, which is so difficult to acquire, after casting off his body, O monarch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळुत्तानॆ: “अय्या! भरतर्षभ! उत्तरिसलु बहळ जटिलवाद आदरॆ न्याय सम्मतवाद प्रश्नॆयन्ने नीनु केळिरुवॆ. ई प्रश्नॆयल्लि विद्वांसरू संभ्रांतिगॊळ्ळुव विषयविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथान्यायं त्वया तात प्रश्नः पृष्टः सुसंकटः।  
@@ -1297,6 +1500,11 @@ _भीष्मजीने कहा—_ तात! भरतश्रेष�
 <details><summary>Ganguli</summary>
 
 As a heedful charioteer, O king, having yoked good steeds (unto his car) takes the car-warrior to the spot he wishes, even so the Yogin, O monarch, heedful in Dharana, soon attains to the highest spot (viz., Emancipation) like a shaft let off from the bow reaching the object aimed at.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरू ई विषयदल्लि नानु स्पष्टवागि हेळुव परम तत्त्ववन्नु केळु. इदरल्लि महात्म कपिलन परम बुद्धियू नॆलॆसिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1325,6 +1533,11 @@ As a heedful charioteer, O king, having yoked good steeds (unto his car) takes t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! देहधारिगळ देहदल्लिरुव इंद्रियगळु आत्मनु तमगिंतलू भिन्नवागिल्ल ऎंब ज्ञानवन्नुंटुमाडुत्तवॆ. एकॆंदरॆ सूक्ष्मात्मनु आ इंद्रियगळ मूलकवे बाह्य वस्तुगळन्नु नोडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाण्येव बुध्यन्ते स्वदेहे देहिनां नृप।  
@@ -1350,6 +1563,11 @@ As a heedful charioteer, O king, having yoked good steeds (unto his car) takes t
 The Yogin who stays immovably after having entered his self into the soul, destroys his sins and obtains that indestructible spot which is the possession of those that are righteous.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महासमुद्रदल्लि अलॆगळ बडितदिंद हुट्टिद नॊरॆगळु विनाशहॊंदुवंतॆ जीवात्मनिंद परित्यक्तवाद इंद्रियगळू कूड कट्टिगॆ अथवा गोडॆगळंतागि विनाशहॊंदुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मना विप्रहीणानि काष्ठकुड्यसमानि तु।  
@@ -1369,6 +1587,11 @@ The Yogin who stays immovably after having entered his self into the soul, destr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुतापन! देहधारियु इंद्रियगळॊडनॆ मलगिद्दाग सूक्ष्मशरीरवु अंतरिक्षदल्लिरुव वायुविनंतॆ सर्वत्र सुत्तुत्तिरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1395,6 +1618,11 @@ The Yogin who stays immovably after having entered his self into the soul, destr
 That Yogin who, heedfully observant of high vows, properly unites O king, his Jiva-soul with the subtile Soul in the navel, the throat, the head, the heart, the chest, the sides, the eye, the ear, and the nose, burns all his acts good and bad of even mountain-like proportions, and having recourse to excellent Yoga, attains to Emancipation.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! भारत! जाग्रतावस्थॆयल्लिरुवंतॆ स्वप्नावस्थॆयल्लियू आ सूक्ष्मशरीरवु यथोचितवागि नोडबहुदादवुगळन्नु नोडुत्तिरुत्तदॆ. मुट्टबहुदादवुगळन्नु मुट्टुत्तदॆ. हागॆ संपूर्ण विषयगळन्नू जाग्रत्तिनंतॆये अनुभविसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पश्यति यथान्यायं स्पर्शान् स्पृशति वा विभो।  
@@ -1415,6 +1643,11 @@ That Yogin who, heedfully observant of high vows, properly unites O king, his Ji
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्वप्नावस्थॆयु कळॆदु सुषुप्तावस्थॆयु प्राप्तवादाग जीवनु पुरीतत् नाडियन्नु प्रवेशिसिरुव कारण इंद्रियगळु ऒडॆयनिल्लदे विषकळॆदुकॊंड सर्पगळंतॆ तम्म तम्म स्थानगळल्लि लीनवागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणीह सर्वाणि स्वे स्वे स्थाने यथाविधि।  
@@ -1434,6 +1667,11 @@ That Yogin who, heedfully observant of high vows, properly unites O king, his Ji
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वप्नावस्थॆयल्लि इंद्रियगळु स्वस्थानदल्लिये इद्दरू जीवात्मनु ऎल्ल इंद्रियगळ सूक्ष्म गतिगळन्नु आक्रमिसि संचरिसुत्तिरुत्तानॆ. ई विषयदल्लि संशयवे इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1466,6 +1704,11 @@ That Yogin who, heedfully observant of high vows, properly unites O king, his Ji
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'It behoveth thee to tell me, O grandsire, what the kinds of diet are by taking which, and what the things are by conquering which, the Yogin, O Bharata, acquires Yoga-puissance.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! युधिष्ठिर! विभो! परब्रह्म परमात्मनु समग्र सत्त्वगुणगळन्नू, समग्र रजोगुणगळन्नू, समग्र तमोगुणगळन्नू, बुद्धिगुणगळन्नू, मनस्सिन गुणगळन्नू, आकाशद गुणगळन्नू, वायुविन गुणगळन्नू, तेजस्सिन गुणगळन्नू, नीरिन गुणगळन्नू, भूमिय गुणगळन्नू – तन्न गुणगळ मूलक व्यापिसि क्षेत्रज्ञनल्लिरुत्तानॆ. शिष्यनु गुरुवन्नु अनुसरिसि होगुवंतॆ मनस्सु, इंद्रियगळु, मत्तु शुभाशुभकर्मगळू जीवात्मनन्ने अनुसरिसि होगुत्तवॆ. यावाग जीवात्मनु तन्न बळिबंद मनस्सन्नू इंद्रियगळन्नू तन्नल्लिये लीनगॊळिसि प्रकृतियन्नु अतिक्रमिसुवनो आग मायॆयिंद अतीतवाद निर्द्वंद्व अव्यय, श्रेष्ठ परमात्म नारायणनन्नु सेरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1510,6 +1753,11 @@ That Yogin who, heedfully observant of high vows, properly unites O king, his Ji
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! पुण्यपापगळिंद विमुक्तनागि आ सांख्ययोगियु निर्गुणनू, निराकारनू, ईतिबाधारहितनू मत्तु नारायण स्वरूपनू आद परमात्मनन्नु प्रवेशिसि अल्लिंद हिंदिरुगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमुक्तः पुण्यपापेभ्यः प्रविष्टस्तमनामयम् ।  
@@ -1535,6 +1783,11 @@ That Yogin who, heedfully observant of high vows, properly unites O king, his Ji
 "Bhishma continued, 'Engaged, O Bharata, in subsisting upon broken grains of rice and sodden cakes of sesame, and abstaining from oil and butter, the Yogin acquires Yoga-puissance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! हीगॆ सांख्ययोगिय जीवनु परमात्मनॊडनॆ सेरि जीमन्मुक्तियन्नु हॊंदिदरू प्रारभ्धानुसारवागि अवनु जीविसिरुववरॆगॆ अवन मनस्सु मत्तु इंद्रियगळु यथावत्तागिये उळिदिरुत्तवॆ. आदरॆ अवुगळु स्वतंत्रवागिरदे गुरुविन आदेशवन्नु पालनॆमाडुव शिष्यरंतॆ आ योगिय आदेशदंतॆ नडॆदुकॊळ्ळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिष्टं तत्र मनस्तात इन्द्रियाणि च भारत।  
@@ -1554,6 +1807,11 @@ That Yogin who, heedfully observant of high vows, properly unites O king, his Ji
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! हीगॆ सांख्ययोगद ज्ञानदिंद युक्तनाद गुणार्थि मोक्षक्कॆ अधिकारि मनुष्यनु अल्पसमयदल्लिये परमशांतियन्नु पडॆयुव साध्यतॆयिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1575,6 +1833,11 @@ That Yogin who, heedfully observant of high vows, properly unites O king, his Ji
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कौंतेय! इंतह ज्ञानदिंद सांख्ययोगिगळु परम गतियन्नु हॊंदुत्तारॆ. ई ज्ञानक्कॆ सदृशवाद बेरॆ याव ज्ञानवू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सांख्या राजन् महाप्राज्ञा गच्छन्ति परमां गतिम्।  
@@ -1594,6 +1857,13 @@ That Yogin who, heedfully observant of high vows, properly unites O king, his Ji
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सांख्यज्ञानवु ऎल्ल ज्ञानगळिगिंत उत्कृष्टवादुदु. इदरल्लि निनगॆ संशयवे उंटागदिरलि. ई शास्त्रवु अक्षर, ध्रुव, अव्यक्त, सनातन ब्रह्मनन्नु प्रतिपादिसुत्तदॆ. [^bmr_12_290_290_2]
+
+[^bmr_12_290_290_2]: पूर्णं (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1618,6 +1888,13 @@ That Yogin who, heedfully observant of high vows, properly unites O king, his Ji
 <details><summary>Ganguli</summary>
 
 By subsisting for a long time on powdered barley unmixed with any liquid substance, and by confining himself to only one meal a day, the Yogin, of cleansed soul, acquires Yoga-puissance. By drinking only water mixed with milk, first only once during the day, then once during a fortnight, then once during a month, then once during three months, and then once during a whole year, the Yogin acquires Yoga-puissance. By abstaining entirely from meat, O king, the Yogin of cleansed soul acquires puissance. By subjugating lust, and wrath, and heat, and cold and rain, and fear, and grief, and the breath, and all sounds that are agreeable to men, and objects of the senses, and the uneasiness, so difficult to conquer, that is born of abstention from sexual congress, and thirst that is so terrible, O king, and the pleasures of touch, and sleep, and procrastination that is almost unconquerable, O best of kings, high-souled Yogins, divested of attachments, and possessed of great wisdom, aided by their understandings, and equipped with wealth of contemplation and study, cause the subtile soul to stand confessed in all its glory.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सनातन ब्रह्मवु आदिमंध्यांत रहितवादुदु. विरुद्धगुणगळ द्वंद्वगळिंद रहितवादुदु. जगत्तिन उत्पत्तिगॆ कारणवादुदु. शाश्वतवादुदु. शमात्मक विद्वांसरु इदन्नु कूटस्थ ऎंदू हेळुत्तारॆ. [^bmr_12_290_290_3]
+
+[^bmr_12_290_290_3]: मनीषिणः।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1645,6 +1922,11 @@ By subsisting for a long time on powdered barley unmixed with any liquid substan
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सृष्टि-प्रलयरूपवाद सर्व विकारगळु आ सनातन ब्रह्मदिंदले हुट्टुत्तवॆ. शास्त्रगळु आ प्ररब्रह्मनन्नु प्रशंसिसुत्तवॆ मत्तु परम ऋषिगळु अवन कुरितु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1675,6 +1957,13 @@ This high (Yoga) path of learned Brahmanas is exceedingly difficult to tread. No
 That path is like a terrible forest which abounds with innumerable snakes and crawling vermin, with (concealed) pits occurring every where, without water for slaking one's thirst, and full of thorns, and inaccessible on that account. Indeed, the path of Yoga is like a road along which no edibles occur, which runs through a desert having all its trees burnt down in a conflagration, and which has been rendered unsafe by being infested with bands of robbers. Very few young men can pass safely through it (for reaching the goal). Like unto a path of this nature, few Brahmanas can tread alone the Yoga-path with ease and comfort. That man who, having betaken himself to this path, ceases to go forward (but turns back after having made some progress), is regarded as guilty of many faults. Men of cleansed souls, O lord of Earth, can stay with ease upon Yoga-contemplation which is like the sharp edge of a razor. Persons of uncleansed souls, however, cannot stay on it. When Yoga-contemplation becomes disturbed or otherwise obstructed, it can never lead the Yogin to an auspicious end even as a vessel that is without a captain cannot take the passengers to the other shore. That man, O son of Kunti, who practises Yoga-contemplation according to due rites, succeeds in casting off both birth and death, and happiness and sorrow. All this that I have told thee has been stated in the diverse treatises bearing upon Yoga. The highest fruits of Yoga are seen in persons of the regenerate order.
 
 That highest fruit is identification with Brahma. The high-souled Yogin, possessed of greatness, can enter into and come out of, at his will, Brahma himself who is the lord of all deities, and the boon-giving Vishnu, and Bhava, and Dharma, and the six-faced Kartikeya, and the (spiritual) sons of Brahmana, the quality of Darkness that is productive of much pain, and that of Passion, and that of Sattwa which is pure, and Prakriti which is the highest, and the goddess Siddhi who is the spouse of Varuna, and all kinds of energy, and all enduring patience, and the bright lord of stars in the firmament with the stars twinkling all around, and the Viswas. and the (great) snakes, and the Pitris, and all the mountains and hills, and the great and terrible oceans, and all the rivers, and the rain-charged clouds, and serpents, and trees, and Yakshas, and the cardinal and subsidiary points of the compass, and the Gandharvas, and all male persons and all female ones also. This discourse, O king, that is connected with the Supreme Being of mighty energy should be regarded as auspicious. The Yogin has Narayana for his soul.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्व विप्ररू, देवतॆगळू, आगमविद्वांस जनरू, योग युक्तराद सांख्यद अमितदर्शनरू आ परम ब्रह्मण्य देव अनंत, परम अच्युतनन्नु प्रार्थिसुत्तारॆ. विप्ररु अवन गुणबुद्धिगळन्नु हॊगळुत्तारॆ. [^bmr_12_290_290_4]
+
+[^bmr_12_290_290_4]: परमच्युतम्।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1712,6 +2001,11 @@ That highest fruit is identification with Brahma. The high-souled Yogin, possess
 Prevailing over all things (through his contemplation of the Supreme deity), the high-souled Yogin is capable of creating all things.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! भरतर्षभ! निराकार परमात्मनिगॆ सांख्यशास्त्रवे मूर्तिस्वरूप ऎंदु हेळुत्तारॆ. परब्रह्मद नॆनपुगळन्नु तरुव शास्त्रवन्ने सांख्यमतवॆन्नुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमूर्तेस्तस्य कौन्तेय सांख्यं मूर्तिरिति श्रुतिः।  
@@ -1731,6 +2025,11 @@ Prevailing over all things (through his contemplation of the Supreme deity), the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! भूतलदल्लि जंगम स्थावरगळॆंब इरडु प्रकार भूतगळिवॆ. इवुगळल्लि जंगमगळु विशेषवादवुगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1753,6 +2052,11 @@ Prevailing over all things (through his contemplation of the Supreme deity), the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नरेंद्र! महात्म ब्रह्मविदरल्लू, वेदगळल्लू, सांख्यदर्शनगळल्लू, योगशास्त्रदल्लू, मत्तु पुराणगळल्लू इरुव नानाप्रकारद उत्तम ज्ञानगळॆल्लवू सांख्यदिंदले बंदिरुववु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1778,6 +2082,11 @@ Prevailing over all things (through his contemplation of the Supreme deity), the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म! महा इतिहासगळल्लि मत्तु सत्पुरुषरु सेविसुव अर्थशास्त्रगळल्लि इरुव ज्ञानवु सांख्यदिंदले बंदुदु. ई लोकदल्लि प्रचलितवागिरुव महा ज्ञानगळॆल्लवू सांख्यदिंदले बंदुदागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्चेतिहासेषु महत्सु दृष्टं  
@@ -1802,6 +2111,11 @@ Prevailing over all things (through his contemplation of the Supreme deity), the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! सांख्यदल्लि शमॆय कुरितु इदॆ. परम बलद कुरितु, मत्तु सूक्ष्म ज्ञानद कुरितु यथावत्तागिदॆ. तपस्सु मत्तु सूक्ष्म सुखगळ कुरितू सांख्यदल्लि यथावत्तागि हेळिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शमश्च दृष्टः परमं बलं च  
@@ -1825,6 +2139,11 @@ Prevailing over all things (through his contemplation of the Supreme deity), the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! साधनॆयल्लि अल्प-स्वल्प न्यूनतॆयुंटादरू परिपूर्णवागदे इद्दरू सांख्ययोग साधकरु देवतॆगळ बळिगंतू होगिये होगुत्तारॆ. अल्लि निरंतरवू सुखवागिद्दु देवतॆगळन्ने अनुसरिसि अधिपत्यवन्नू नडॆसि कृतार्थरागि पुण्यक्षयवाद नंतर साधनॆयन्नु मुंदुवरॆसलु भूलोकदल्लि प्रयत्नशील ब्राह्मणर मनॆयल्लि जनिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1861,6 +2180,11 @@ Prevailing over all things (through his contemplation of the Supreme deity), the
 The end of the Santi Parva, Part two of three.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! पार्थिव! सांख्ययोगिगळु देहत्याग माडिद नंतर देवतॆगळु स्वर्गक्कॆ होगुवंतॆ परमदेव परमात्मनन्नु प्रवेशिसुत्तारॆ. आदुदरिंद शिष्ट पुरुषरु सेविसुव परमपूज्य सांख्यशास्त्रद विषयदल्लि ऎल्ल द्विजरू हॆच्चिन आसक्तियुळ्ळवरागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हित्वा च देहं प्रविशन्ति देवं  
@@ -1891,6 +2215,11 @@ The end of the Santi Parva, Part two of three.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई सांख्यशास्त्रदल्लि अनुरक्तराद द्विजातिप्रमुखरु मरणानंतर पशु-पक्षिगळे मॊदलाद तिर्यग्योनिगळल्लि हुट्टुवुदिल्ल. नरकादि अधोगतिगळन्नू हॊंदुवुदिल्ल. पापाचारिगळ मध्यदल्लागली अविद्वांसर मध्यदल्लियागली हुट्टुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां न तिर्यग्गमनं हि दृष्टं  
@@ -1914,6 +2243,11 @@ The end of the Santi Parva, Part two of three.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सांख्यवु विशालवाददु. परम प्राचीनवादुदु. महासागरदंतॆ अगाधवू निर्मलवू आगिद्दु उदार भावदिंद परिपूर्णवागिदॆ. अत्यंत सुंदरवागिदॆ. नृपते! महात्मा नारायणनु संपूर्ण अप्रमेय सांख्यवन्नु धरिसिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1941,6 +2275,13 @@ The end of the Santi Parva, Part two of three.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नरदेव! नानु निनगॆ सांख्यतत्त्ववन्नु हेळिद्देनॆ. पुरातनवाद ई विश्ववु नारायणात्मकवागिदॆ. अवनु जगत्सृष्टिय समयदल्लि सृष्टिसुत्तानॆ मत्तु संहारकालदल्लि अदन्नु तन्नल्लिये लयगॊळिसिकॊळ्ळुत्तानॆ.” [^bmr_12_290_290_5]
+
+[^bmr_12_290_290_5]: इदर नंतर ई ऒंदु श्लोकार्धविदॆ: संहृत्य सर्वं निजदेहसंस्थं कृत्याप्सु शेते जगदंतरात्मा।।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतन्मयोक्तं नरदेव तत्त्वं  
@@ -1954,6 +2295,11 @@ The end of the Santi Parva, Part two of three.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरदेव! यह मैंने तुमसे सांख्यका तत्त्व बतलाया है। इस पुरातन विश्वके रूपमें साक्षात् भगवान् नारायण ही सर्वत्र विराजमान हैं। वे ही सृष्टिके समय जगत्‌की सृष्टि और संहारकालमें उसको अपनेमें विलीन कर लेते हैं। इस प्रकार जगत्‌को अपने शरीरके भीतर ही स्थापित करके वे जगत्‌के अन्तरात्मा भगवान् नारायण एकार्णवके जलमें शयन करते हैं॥११५-११६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि सांख्यकथन ऎन्नुव इन्नूरातॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

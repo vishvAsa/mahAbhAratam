@@ -39,6 +39,11 @@ title_full = "075 गान्धारीकी धृतराष्ट्र�
 Vaisampayana said,--'O monarch, it was then that the virtuous Gandhari, afflicted with grief on account of her affection for her sons, addressed king Dhritarashtra and said, "When Duryodhana was born, Vidura of great intelligence had said, 'It is well to send this disgrace of the race to the other world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग पुत्रन मेलॆ प्रीतियिद्दरू धर्मनिरतॆ गांधारियु शोकार्तळागि जनेश्वर महाराज धृतराष्ट्रनिगॆ हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाब्रवीन्महाराज धृतराष्ट्रं जनेश्वरम् ।  
@@ -67,6 +72,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 He cried repeatedly and dissonantly like a jackal. It is certain he will prove the destruction of our race. Take this to heart, O king of the Kurus.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“दुर्योधननु हुट्टिदाग महामति क्षत्तनु ई कुलपांसननन्नु परलोकक्कॆ कळुहिसुवुदे लेसु ऎंदु हेळिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -105,6 +115,11 @@ He cried repeatedly and dissonantly like a jackal. It is certain he will prove t
 O Bharata, sink not, for thy own fault, into an ocean of calamity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! हुट्टुत्तिरुवागले इवनु नरियंतॆ कूगिदनु. कुरुगळे! नोडुत्तिरि! इवनु ई कुलद अंत्यक्कॆ कारणनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यनदज्जातमात्रो हि गोमायुरिव भारत।  
@@ -128,6 +143,11 @@ O Bharata, sink not, for thy own fault, into an ocean of calamity.
 <details><summary>Ganguli</summary>
 
 O lord, accord not thy approbation to the counsels of the wicked ones of immature years. Be not thou the cause of the terrible destruction of this race. Who is there that will break an embankment which hath been completed, or re-kindle a conflagration which hath been extinguished? O bull of the Bharata race, who is there that will provoke the peaceful sons of Pritha? Thou rememberest, O Ajamida, everything, but still I will call thy attention to this. The scriptures can never control the wicked-minded for good or evil. And, O king, a person of immature understanding will never act as one of mature years. Let thy sons follow thee as their leader.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! शिष्टरल्लद बालकर अभिप्रायगळन्नु तॆगॆदुकॊळ्ळबेड. कुलद घोर क्षयक्कॆ नीनु कारणनागबेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -160,6 +180,11 @@ O lord, accord not thy approbation to the counsels of the wicked ones of immatur
 <details><summary>Ganguli</summary>
 
 Let them not be separated from thee for ever (by losing their lives).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कट्टिद सेतुवॆयन्नु यारु ऒडॆयुत्तारॆ? आरिहोगुत्तिरुव बॆंकियन्नु यारु गाळि हाकि उरिसुत्तारॆ? भारत! शांतरागिरुव पार्थरन्नु पुनः यारुतानॆ सिट्टिगेळिसुत्तारॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -204,6 +229,11 @@ Let them not be separated from thee for ever (by losing their lives).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आजमीड! निनगॆ नॆनपिरबहुदु. आदरू निनगॆ पुनः नॆनपिसिकॊडुत्तेनॆ. शास्त्रवु दुर्बुद्धिगॆ ऒळ्ळॆयदन्नल्लदे बेरॆयदन्नु कलिसलारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शास्त्रं न शास्ति दुर्बुद्धिं श्रेयसे चेतराय च।  
@@ -227,6 +257,11 @@ Let them not be separated from thee for ever (by losing their lives).
 <details><summary>Ganguli</summary>
 
 Therefore, at my word, O king, abandon this wretch of our race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! हागॆये बालमतियु ऎंदू वृद्धनॆनिसलार. नीने निन्न पुत्ररिगॆ दारितोरिसबेकु. इल्लवादरॆ सोत अवरु निन्नन्नु दूरमाडुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -291,6 +326,11 @@ Thou couldst not, O king, from parental affection, do it before. Know that the t
 That prosperity which is acquired by the aid of wicked acts, is soon destroyed; while that which is won by mild means taketh root and descendeth from generation to generation."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इतरर बुद्धियिंद हुट्टिद निन्न बुद्धियु शम-धर्मगळिगॆ हॊरतागदिरलि. क्रूरकर्मगळिंद संपादिसिद ऐश्वर्यवु नाशवागि होगुत्तदॆ. आदरॆ सौम्यकर्मगळिंद हॆच्चिसिद धनवु पुत्रपौत्ररिगू संदुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शमेन धर्मेण नयेन युक्ता  
@@ -336,6 +376,11 @@ That prosperity which is acquired by the aid of wicked acts, is soon destroyed; 
 "The king, thus addressed by Gandhari who pointed out to him in such language the path of virtue, replied unto her, saying,--'If the destruction of our race is come, let it take place freely. I am ill able to prevent it. Let it be as they (these my sons) desire. Let the Pandavas return.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग महाराजनु धर्मदर्शिनी गांधारिगॆ हेळिदनु: “नम्म कुलवु अंत्यगॊळ्ळुवुदे आदरॆ अदन्नु तडॆयलु नानु शक्यनिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाब्रवीन्महाराजो गान्धारीं धर्मदर्शिनीम् ।  
@@ -372,6 +417,11 @@ That prosperity which is acquired by the aid of wicked acts, is soon destroyed; 
 And let my sons again gamble with the sons of Pandu."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु एनन्नु बयसुत्तारो हागॆये आगलि. पांडवरु हिंदिरुगबेकु. नन्नवरु पांडवरॊंदिगॆ पुनः द्यूतवन्नु नडॆसलि!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथेच्छन्ति तथैवास्तु प्रत्यागच्छन्तु पाण्डवाः।  
@@ -381,6 +431,11 @@ And let my sons again gamble with the sons of Pandu."
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘ये सब जैसा चाहते हैं, वैसा ही हो। पाण्डव लौट आयें और मेरे पुत्र उनके साथ फिर जूआ खेलें’॥१२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि अनुद्यूतपर्वदल्लि युधिष्ठिरनन्नु पुनः करॆयिसिद्दुदु ऎन्नुव अरवत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

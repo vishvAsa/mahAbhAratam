@@ -38,6 +38,11 @@ title_full = "060 द्यूतक्रीड़ाका आरम्भ"
 Vaisampayana said,--"When the play commenced, all those kings with Dhritarashtra at their head took their seats in that assembly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! द्यूतवु प्रारंभवाद हागॆये धृतराष्ट्रन मुंदाळुत्वदल्लि सर्व राजरु - इदरिंद अतीव प्रीतमनस्करागिरद भीष्म, द्रोण, कृप, महामति विदुर, मत्तु अन्यरु - सभॆयन्नु प्रवेशिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपोह्यमाने द्यूते तु राजानः सर्व एव ते।  
@@ -88,6 +93,11 @@ And, O Bharata, Bhishma and Drona and Kripa and the high-souled Vidura with chee
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ सिंहग्रीव महौजसरु जोडिगळल्लि अथवा ऒब्बंटिगरागि सुंदर विशाल सिंहासनगळल्लि आसीनरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते द्वन्द्वशः पृथक् चैव सिंहग्रीवा महौजसः।  
@@ -117,6 +127,11 @@ And, O Bharata, Bhishma and Drona and Kripa and the high-souled Vidura with chee
 <details><summary>Ganguli</summary>
 
 And, O king, that mansion looked resplendent with those assembled kings like heaven itself with a conclave of the celestials of great good fortune.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ सभॆयु महाभाग देवतॆगळ समागमदिंद शोभिसुव दिवियंतॆ समागत राजरिंद शोभिसुत्तित्तु. ऎल्लरू वेदविदरू, शूररू आगिद्दु सर्वरू भास्करमूर्तिगळागिद्दरु. महाराज! नंतर आ सुहृदयकर द्यूतवु प्रारंभवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -169,6 +184,11 @@ And they were all conversant with the Vedas and brave and of resplendent counten
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “राजन्! इगो! सागरावर्तसंभव मणिहारगळु मत्तु श्रीमान कनक उत्तम भूषणगळ बहुधन.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं बहुधनो राजन् सागरावर्तसम्भवः।  
@@ -199,6 +219,11 @@ _युधिष्ठिरने कहा—_ राजन्! यह सम�
 <details><summary>Ganguli</summary>
 
 Yudhishthira said,--"O king, this excellent wealth of pearls of great value, procured from the ocean by churning it (of old), so beautiful and decked with pure gold, this, O king, is my stake. What is thy counter stake, O great king,--the wealth with which thou wishest to play with me?"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! इदु नन्न पण. इदक्कॆ प्रतियाद निन्न पणवेनु? तात! नीनु क्रमदिंदिरु. ई पणवन्नु नाने गॆल्लुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -236,6 +261,11 @@ Yudhishthira said,--"O king, this excellent wealth of pearls of great value, pro
 "Duryodhana said,--'I have many jewels and much wealth. But I am not vain of them. Win thou this stake.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “नन्नल्लियू मणिगळिवॆ. विविध धनगळिवॆ. अर्थदल्लि ननगॆ मत्सरविल्ल. ई पणवन्नु नाने गॆल्लुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सन्ति मे मणयश्चैव धनानि सुबहूनि च।  
@@ -271,6 +301,11 @@ _दुर्योधन बोला—_ मेरे पास भी मण�
 Vaisampayana continued,--"Then Sakuni, well-skilled at dice, took up the dice and (casting them) said unto Yudhishthira, 'Lo, I have won!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग अक्षतत्ववन्नु तिळिदिद्द शकुनियु दाळगळन्नु हिडिदनु. शकुनियु युधिष्ठिरनिगॆ “गॆद्दॆ!” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो जग्राह शकुनिस्तानक्षानक्षतत्त्ववित् ।  
@@ -280,6 +315,11 @@ Vaisampayana continued,--"Then Sakuni, well-skilled at dice, took up the dice an
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! तदनन्तर पासे फेंकनेकी कलामें अत्यन्त निपुण शकुनिने उन पासोंको हाथमें लिया और उन्हें फेंककर युधिष्ठिरसे कहा—‘लो, यह दाँव मैंने जीता’॥९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि द्यूतपर्वदल्लि द्यूतारंभ ऎन्नुव ऐवत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

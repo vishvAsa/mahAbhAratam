@@ -20,6 +20,11 @@ title_full = "197 द्रौपदीका पाँचों पाण्ड
 
 द्रौपदीका पाँचों पाण्डवोंके साथ विवाह
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+व्यासनित्त विवरगळन्नु केळि विधिविहितवागिरुवुदन्नु तप्पिसलु साध्यविल्लवॆंदु ऐवरू पांडवरॊंदिगॆ द्रौपदिय विवाहक्कॆ द्रुपदनु ऒप्पिकॊळ्ळुवुदु (1-4). ऒंदॊंदु दिनद अंतरदल्लि ऒब्बॊब्बरागि ऐवरु पांडवरॊंदिगॆ द्रौपदिय विवाह, प्रति हगलु अवळु पुनः कन्यॆयागिये उळियुवुदु (5-14). अळियंदिरिगॆ द्रुपदनु उडुगॊरॆगळन्नित्तुदु (15-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "197 द्रौपदीका पाँचों पाण्ड
 (Vaivahika Parva continued)
 
 "Vaisampayana said, 'Drupada, on hearing this, observed, O great Rishi, it was only when I had not heard this from thee that I had sought to act in the way I told thee of.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रुपदनु हेळिदनु: “महर्षि! इदक्कॆ मॊदलु निन्न वचनगळन्नु केळदे इद्दुदरिंद नानु आ रीति वर्तिसिदॆ. विहितवागिरुवुदन्नु तडॆहिडियलु शक्यविल्ल. इदे विधियु निरूपिसिद्दुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -81,6 +91,11 @@ _द्रुपद बोले—_ ‘ब्रह्मर्षे! आप�
 <details><summary>Ganguli</summary>
 
 Now, however, that I know all, I cannot be indifferent to what hath been ordained by the gods. Therefore do I resolve to accomplish what thou hast said. The knot of destiny cannot be untied. Nothing in this world is the result of our own acts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विधियु कट्टिद गंटन्नु बिच्चलु असाध्य. तन्नदे कर्मगळिंद विहितवागिद्दुदु यावुदू इल्ल. ऒब्बने वरनिगोस्कर एर्पडिसिद्द कार्यवन्नु विधियु बहुमंदिगॆ विहितगॊळिसिदंतिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -128,6 +143,11 @@ Now, however, that I know all, I cannot be indifferent to what hath been ordaine
 That which had been appointed by us in view of securing one only bridegroom hath now terminated in favour of many. As Krishna (in a former life) had repeatedly said, 'O, give me a husband!' the great god himself even gave her the boon she had asked. The god himself knows the right or wrong of this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ कृष्णॆयु भगवन्! ननगॆ अनेक पतिगळन्नु कॊडु ऎंदु केळिकॊंडवळाद्दुदरिंद ऎल्लवन्नु तिळिद देवनु अवळु केळिदंतॆये वरवन्नु नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैव कृष्णोक्तवती पुरस्ता-  
@@ -161,6 +181,11 @@ That which had been appointed by us in view of securing one only bridegroom hath
 <details><summary>Ganguli</summary>
 
 As regards myself, when Sankara hath ordained so, right or wrong, no sin can attach to me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु शंकरने विधिसिदनॆंदादरॆ, धार्मिकवागिरलि अथवा अधार्मिकवागिरलि, अदरल्लि नन्न अपराधवेनू इल्ल. कृष्णॆयु अवरिगे विहितळागिरुवुदरिंद अवरॆल्लरू बयसिदंतॆ विधिवत्तागि अवळ कै हिडियलि.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -201,6 +226,11 @@ As regards myself, when Sankara hath ordained so, right or wrong, no sin can att
 <details><summary>Ganguli</summary>
 
 Let these with happy hearts take, as ordained, the hand of Krishna with the rites.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायनु हेळिदनु: “आग आ भगवाननु दर्मराजनिगॆ हेळिदनु: “पांडव! इदु पुण्य दिन. इंदु चंद्रमनु पौष्यदल्लिद्दानॆ. इंदु मॊदलनॆयदागि नीनु कृष्णॆय पाणिग्रहण माडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -244,6 +274,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana continued, 'Then the illustrious Vyasa, addressing Yudhishthira the just, said, 'This day is an auspicious day, O son of Pandu! This day the moon has entered the constellation called Pushya. Take thou the hand of Krishna today, thyself first before thy brothers!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर राज यज्ञसेननु पुत्रनिंदॊडगूडि गंडिन कडॆयवरिगॆ बहळ उडुगॊरॆगळन्नित्तु, बहळ रत्न विभूषणगळिंद अलंकृतळाद सुतॆ कृष्णॆयन्नु अवनिगॆ ऒप्पिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राजा यज्ञसेनः सपुत्रो  
@@ -271,6 +306,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 When Vyasa had said so, king Yajnasena and his son made preparations for the wedding. And the monarch kept ready various costly articles as marriage presents. Then he brought out his daughter Krishna, decked, after a bath, with many jewels and pearls. Then there came to witness the wedding all the friends and relatives of the king, ministers of state, and many Brahmanas and citizens. And they all took their seats according to their respective ranks.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवन सुहृदरयरॆल्लरू, सचिव मंत्रिगणगळू, द्विजरू, प्रमुख पौररू आ परमप्रतीत विवाहवन्नु नोडलु सेरिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -302,6 +342,11 @@ When Vyasa had said so, king Yajnasena and his son made preparations for the wed
 Adorned with that concourse of principal men, with its yard decked with lotuses and lilies scattered thereupon, and beautified with lines of troops, king Drupada's palace, festooned around with diamonds and precious stones, looked like the firmament studded with brilliant stars.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेष्मार्थिजनगळिंद परिशोभित, अल्लल्लि निर्मिसिद्द पद्मोत्पलगळिंद भूषित, बॆलॆबाळुव रत्न राशिगळिंद हॊळॆयुत्तिरुव अवन अरमनॆयु नक्षत्रमंडलुगळन्नुळ्ळ देवलोकवु बॆळगुवंतॆ बॆळगुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽस्य वेश्माग्र्यजनोपशोभितं  
@@ -331,6 +376,11 @@ Adorned with that concourse of principal men, with its yard decked with lotuses 
 Then those princes of the Kuru line, endued with youth and adorned with ear-rings, attired in costly robes and perfumed with sandal-paste, bathed and performed the usual religious rites and accompanied by their priest Dhaumya who was possessed of the splendour of fire, entered the wedding hall one after another in due order, and with glad hearts, like mighty bulls entering a cow-pen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युव कौरवराजपुत्ररु अभ्यंजनवन्नु पडॆदु, श्रेष्ठ चंदनदिंद लेपितरागि, कुंडलगळिंद, अधिक बॆलॆय वस्त्रगळिंद विभूषितरागि, मंगलक्रियॆगळन्नु कैगॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु ते कौरवराजपुत्रा  
@@ -354,6 +404,11 @@ Then those princes of the Kuru line, endued with youth and adorned with ear-ring
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अग्निवर्चस पुरोहित धौम्यनिंदॊडगूडि यथाविधियल्लि ऎल्लरू क्रमेणवागि महर्षभगळु गोवु इद्द कडॆ प्रवेशिसुवंतॆ आ सदस्सन्नु प्रवेशिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -390,6 +445,11 @@ Then those princes of the Kuru line, endued with youth and adorned with ear-ring
 Then Dhaumya, well-conversant with the Vedas, igniting the sacred fire, poured with due mantras libations of clarified butter into that blazing element. And calling Yudhishthira there, Dhaumya, acquainted with mantras, united him with Krishna. Walking round the fire the bridegroom and the bride took each other's hand. After their union was complete, the priest Dhaumya, taking leave of Yudhishthira, that ornament of battles, went out of the palace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वेदपारंगतनु मंत्रगळिंद प्रज्वलिसुत्तिरुव हुताशननन्नु रचिसिदनु मत्तु हागॆये मंत्रपूर्वक कृष्णॆय सहित युधिष्ठिरन उपनीयवन्नु नियोजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समाधाय स वेदपारगो  
@@ -419,6 +479,11 @@ Then Dhaumya, well-conversant with the Vedas, igniting the sacred fire, poured w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ वेदपारंगतनु अवरिब्बरू कैगळन्नु हिडिदु यज्ञकुंडद प्रदक्षिणॆयन्नु माडिसिदनु. नंतर पुरोहितनु आ अजिशोभिय अनुज्ञॆयंतॆ राजगृहदिंद हिंदिरुगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -455,6 +520,11 @@ Then Dhaumya, well-conversant with the Vedas, igniting the sacred fire, poured w
 Then those mighty car-warriors,--those perpetuators of the Kuru line,--those princes attired in gorgeous dresses, took the hand of that best of women, day by day in succession, aided by that priest. O king, the celestial Rishi told me of a very wonderful and extraordinary thing in connection with these marriages, viz., that the illustrious princess of slender waist regained her virginity every day after a previous marriage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रमबद्धवागि, ऒंदॊंदु दिनगळ अंतरदल्लि, आ कौरववंशवर्धन महारथि नृपतात्मजरु उत्तमरूपधारिणियन्नु वरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रमेण चानेन नराधिपात्मजा  
@@ -478,6 +548,11 @@ Then those mighty car-warriors,--those perpetuators of the Kuru line,--those pri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि उत्तम अमानुष अद्भुतवॊंदु नडॆयितॆंदु हेळुत्तारॆ: आ महानुभावॆ, सुमध्यमॆयु प्रति हगलू पुनः कन्यॆयागिये उळियुत्तिद्दळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -511,6 +586,11 @@ Then those mighty car-warriors,--those perpetuators of the Kuru line,--those pri
 <details><summary>Ganguli</summary>
 
 After the weddings were over, king Drupada gave unto those mighty car-warriors diverse kinds of excellent wealth. And the king gave unto them one hundred cars with golden standards, each drawn by four steeds with golden bridles.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विवाहवन्नु माडिकॊट्ट नंतर द्रुपदनु आ महारथिगळिगॆ उत्तम चिन्नदिंद माडल्पट्ट बहळष्टु नूरु सुंदर रथगळन्नु, प्रतियॊंदु रथक्कू चिन्नद मोजुगळन्नु हॊंदिद्द नाल्कु नाल्कु कुदुरॆगळन्नु उडुगॊरॆयागित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -550,6 +630,11 @@ After the weddings were over, king Drupada gave unto those mighty car-warriors d
 <details><summary>Ganguli</summary>
 
 And he gave them one hundred elephants all possessing auspicious marks on their temples and faces and like unto a hundred mountains with golden peaks. He also gave them a hundred female servants all in the prime of youth and clad in costly robes and ornaments and floral wreaths.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पद्मद चिह्नॆगळन्नु हॊंदि हेमशृंगि गिरिगळंतिद्द नूरु गजगळु, बॆलॆबाळुव वेषाभरणगळिंद सिंगरिसिद्द नूरु युव दासियरन्नू नीडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -597,6 +682,11 @@ And he gave them one hundred elephants all possessing auspicious marks on their 
 And the illustrious monarch of the Lunar race gave unto each of those princes of celestial beauty, making the sacred fire a witness of his gifts, much wealth and many costly robes and ornaments of great splendour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सौमिकनु अग्निसाक्षम प्रतियॊब्बरिगू अब्जगळल्लि धन, वस्त्रगळु, प्रभावयुक्त बॆलॆबाळुव भूषणगळन्नु नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथक् पृथग् दिव्यदृशां पुनर्ददौ  
@@ -630,6 +720,11 @@ And the illustrious monarch of the Lunar race gave unto each of those princes of
 <details><summary>Ganguli</summary>
 
 The sons of Pandu endued with great strength, after their wedding were over, and after they had obtained Krishna like unto a second Sri along with great wealth, passed their days in joy and happiness, like so many Indras, in the capital of the king of the Panchalas,'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विवाहितराद महाबलि पांडवरु रत्नगळॊडनॆ आ श्रीयन्नु पडॆदु पांचालनृपन पुरदल्लि इंद्रप्रतिमरागि उळिदुकॊंडरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -667,6 +762,11 @@ The sons of Pandu endued with great strength, after their wedding were over, and
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! सभी पाण्डव द्रौपदीकी सुशीलता, एकाग्रता और सद्व्यवहारसे बहुत संतुष्ट थे (और द्रौपदीको भी संतुष्ट रखनेका प्रयत्न करते थे)। इसी प्रकार द्रुपदकुमारी कृष्णा भी उस समय अपने उत्तम नियमोंद्वारा पाण्डवोंका आनन्द बढ़ाती थी।
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि वैवाहिकपर्वदल्लि द्रौपदीविवाहदल्लि नूरातॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

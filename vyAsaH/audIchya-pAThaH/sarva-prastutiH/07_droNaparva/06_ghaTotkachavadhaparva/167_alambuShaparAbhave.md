@@ -14,6 +14,11 @@ title_full = "167 कर्णके द्वारा सहदेवकी �
 
 कर्णके द्वारा सहदेवकी पराजय, शल्यके द्वारा विराटके भाई शतानीकका वध और विराटकी पराजय तथा अर्जुनसे पराजित होकर अलम्बुषका पलायन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कर्णनिंद सहदेवन पराजय, कुंतिय मातन्नु स्मरिसि कर्णनु सहदेवनन्नु अपमानिसि जीवसहित बिट्टिदुदु (1-19). शल्यनिंद विराटन तम्म शतानीकन वधॆ (20-32). अर्जुननिंद अलंबुसन पराजय (33-44).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "167 कर्णके द्वारा सहदेवकी �
 <details><summary>Ganguli (vv. 1–5)</summary>
 
 'Sanjaya said, 'Karna, the son of Vikartana, O king, resisted the mighty car-warrior Sahadeva in that battle, who advanced from desire of getting at Drona.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “विशांपते! भारत! द्रोणन बळि बरुत्तिद्द सहदेवनन्नु वैकर्तन कर्णनु युद्धदल्लि तडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _संजय कहते हैं—_ प्रजानाथ! भरतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सहदेवनादरो राधेयनन्नु ऒंभत्तु आशुगगळिंद हॊडॆदु पुनः हत्तु निशित नतपर्वगळिंद हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवस्तु राधेयं विद््ध्वा नवभिराशुगैः।  
@@ -78,6 +93,11 @@ _संजय कहते हैं—_ प्रजानाथ! भरतन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु कर्णनु प्रतियागि नूरु नतपर्वगळिंद हॊडॆदनु. मत्तु शीघ्रवागि कैचळकदिंद मौर्वियॊडनॆ अवन धनुस्सन्नु कत्तरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +119,11 @@ _संजय कहते हैं—_ प्रजानाथ! भरतन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग प्रतापवान् माद्रीपुत्रनु इन्नॊंदु धनुस्सन्नु ऎत्तिकॊंडु कर्णनन्नु इप्पत्तु बाणगळिंद हॊडॆदनु. अदॊंदु अद्भुतवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽन्यद् धनुरादाय माद्रीपुत्रः प्रतापवान्।  
@@ -118,6 +143,11 @@ _संजय कहते हैं—_ प्रजानाथ! भरतन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनु अवन कुदुरॆगळन्नु सन्नतपर्व शरगळिंद कॊंदु तक्षणवे सारथियन्नु कूड भल्लदिंद हॊडॆदु यमक्षयक्कॆ कळुहिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +174,11 @@ _संजय कहते हैं—_ प्रजानाथ! भरतन�
 Piercing the son of Radha with nine shafts, Sahadeva once more pierced that warrior with nine straight arrows. Karna then pierced Sahadeva in return with a hundred straight shafts, and displaying great lightness in hand, cut off the latter's stringed bow. Then the valiant son of Madri, taking up another bow, pierced Karna with twenty arrows. This feat of his seemed exceedingly wonderful. Then Karna, slaying Sahadeva's steeds with many straight shafts, speedily despatched the latter's driver with a broad-headed shaft, to Yama's abode. This carless Sahadeva then took up a sword and a shield. Even those weapons were cut off by Karna smiling the while. Then the mighty Sahadeva, in that encounter, sped towards the car of Vikartana's son, a heavy and terrible mace decked with gold. Karna, then with his shafts, quickly cut off that mace which hurled by Sahadeva, coursed towards him impetuously, and caused it to fall down on the earth. Beholding his mace cut off, Sahadeva quickly hurled a dart at Karna. That dart also was cut off by Karna. The son of Madri, then, quickly jumping down from his excellent car, and blazing with wrath upon beholding Karna stationed before him, took up a car-wheel and hurled it at the son of Adhiratha. The Suta's son, however, with many thousands of arrows, cut off that wheel coursing towards him like the uplifted wheel of Death. When that wheel had been cut off, Sahadeva, O sire, aiming at Karna, hurled at him the shafts of his car, the traces of his steeds, the yokes of his cars, the limbs of elephants and steeds and dead human bodies. Karna cut off all these with his shafts. Seeing himself deprived of all weapons, Madri's son, Sahadeva, struck by Karna with many shafts, left the battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रथवन्नु कळॆदुकॊंड सहदेवनु खड्ग मत्तु गुराणिगळन्नु कैगॆत्तिकॊंडनु. अवुगळन्नू सह कर्णनु नसुनगुत्ता शरगळिंद नाशगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विरथः सहदेवस्तु खड्‌गं चर्म समाददे।  
@@ -163,6 +198,11 @@ Piercing the son of Radha with nine shafts, Sahadeva once more pierced that warr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग सहदेवनु बंगारद चित्रगळुळ्ळ महाघोर महागदॆयन्नु समरदल्लि वैकर्तनन रथद मेलॆ प्रयोगिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +230,11 @@ Piercing the son of Radha with nine shafts, Sahadeva once more pierced that warr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सहदेवनु प्रयोगिसिद आ गदॆयन्नु तन्न मेलॆ ऒम्मॆले बीळुववरॊळगॆ कर्णनु बाणगळिंद स्तंभनगॊळिसि, भूमिय मेलॆ बीळुवंतॆ माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामापतन्तीं सहसा सहदेवप्रचोदिताम् ।  
@@ -209,6 +254,11 @@ Piercing the son of Radha with nine shafts, Sahadeva once more pierced that warr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ गदॆयू निरर्थकवादुदन्नु कंडु सहदेवनु त्वरॆमाडि कर्णन मेलॆ शक्तियन्नु ऎसॆदनु. अदन्नू कूड कर्णनु शरगळिंद कत्तरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -230,6 +280,11 @@ Piercing the son of Radha with nine shafts, Sahadeva once more pierced that warr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! आग सहदेवनु संभ्रमदिंद तन्न श्रेष्ठ रथदिंद धुमुकि कर्णनु व्यवस्थितनागि निंतिरुवुदन्नु नोडि रथद चक्रवन्नु हिडिदु आधिरथियॆडॆगॆ रभसदिंद ऎसॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -257,6 +312,11 @@ Piercing the son of Radha with nine shafts, Sahadeva once more pierced that warr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆले तन्न मेलॆ बीळुत्तिद्द कालचक्रदंतिद्द आ चक्रवन्नु सूतनंदननु शरगळिंद अनेक सहस्र चूरुगळन्नागि तुंडरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -316,6 +376,11 @@ Piercing the son of Radha with nine shafts, Sahadeva once more pierced that warr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ महात्मनिंद तन्न रथचक्रवू ध्वंसगॊळ्ळलु विशिखगळिंद तडॆयल्पट्टु सहदेवनु रणरंगवन्नु बिट्टु हॊरटु होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स निरायुधमात्मानं ज्ञात्वा माद्रवतीसुतः ॥ १४ ॥  
@@ -345,6 +410,11 @@ Piercing the son of Radha with nine shafts, Sahadeva once more pierced that warr
 <details><summary>Ganguli</summary>
 
 Pursuing him for a while, the son of Radha, O bull of Bharata's race, smilingly addressed Sahadeva and said these cruel words, 'Do not, O hero, fight in battle with those that are superior to thee. Fight with thy equals, O son of Madri!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! विशांपते! स्वल्प समय अवनन्नु अट्टिकॊंडु होगुत्ता राधेयनु नगुत्ता सहदेवनिगॆ ई मातुगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -378,6 +448,11 @@ Pursuing him for a while, the son of Radha, O bull of Bharata's race, smilingly 
 Do not mistrust my words.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“वीर! रणदल्लि निनगिंतलू विशिष्ट रथिगळॊंदिगॆ युद्धमाडबेड! माद्रेय! निनगॆ समानरादवरॊडनॆ मात्र युद्धमाडु. ई नन्न मातन्नु शंकिसबेड!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा युध्यस्व रणेऽधीर विशिष्टै रथिभिः सह ॥ १६ ॥  
@@ -408,6 +483,11 @@ Do not mistrust my words.'
 <details><summary>Ganguli</summary>
 
 Then touching him with the horn of his bow, he once more said, 'Yonder, Arjuna is fighting resolutely with the Kurus in battle. Go there, O son of Madri, or return home if thou likest.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर कर्णनु तन्न धनुस्सिन अग्रभागदिंद सहदेवनन्नु तिवियुत्ता पुनः हेळिदनु: “माद्रेय! ऎल्लि अर्जुननु रणदल्लि कुरुगळॊंदिगॆ युद्धमाडुत्तिरुवनो अल्लिगॆ होगु. अथवा निनगॆ इष्टवादरॆ मनॆगॆ हॊरटु होगु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -444,6 +524,11 @@ Then touching him with the horn of his bow, he once more said, 'Yonder, Arjuna i
 Having said those words, Karna, that foremost of car-warriors, smilingly proceeded on his car against the troops of the king of the Panchalas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि रथिगळल्लि श्रेष्ठ कर्णनु नगुत्ता रथदल्लि कुळितु पांचाल-पांडुपुत्रर सेनॆगळिरुवल्लिगॆ नडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तु तं कर्णो रथेन रथिनां वरः।  
@@ -469,6 +554,11 @@ Having said those words, Karna, that foremost of car-warriors, smilingly proceed
 The slayer of foes, that mighty car-warrior, devoted to truth, slew not the son of Madri although he had got the opportunity, recollecting the words of Kunti.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कुंतिगॆ कॊट्टिद्द वचनवन्नु स्मरिसिकॊंडु सत्यसंध, महारथ आ अरिहनु समरदल्लि वधॆगॆ सिक्किद्दरू माद्रेयनन्नु वधिसलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वधं प्राप्तं तु माद्रेयं नावधीत् समरेऽरिहा।  
@@ -492,6 +582,11 @@ The slayer of foes, that mighty car-warrior, devoted to truth, slew not the son 
 <details><summary>Ganguli</summary>
 
 Sahadeva, then, heartless and afflicted with arrows, and pierced with the wordy darts of Karna, no longer cherished any love for life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! सहदेवनादरो विमनस्कनागि, शरपीडितनागि, कर्णन मातिन बाणगळिंद परितपिसि, जीवनदल्लिये विरक्तियन्नु हॊंदिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -527,6 +622,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 [^g7_7_166_1_n1]: Vaikartana may also mean one who has peeled off his skin of natural armour. To preserve dramatic propriety, the Hindu commentators explain it in this sense when it occurs in any such passage, for the real origin of Karna, viz., his procreation by the deity of the sun, became known after his death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समरदल्लि आ महात्म महारथनु पांचाल्य जनमेजयन रथवन्नु अवसरदल्लि एरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरुरोह रथं चापि पाञ्चाल्यस्य महात्मनः।  
@@ -546,6 +646,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणनिगागि धाविसि सेनॆयॊंदिगॆ बरुत्तिद्द धन्वि विराटनन्नु मद्रराजनु शरौघगळिंद मुच्चिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -567,6 +672,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ जंभासुर-वासवरॊडनॆ हेगॆ नडॆयितो हागॆ समरदल्लि आ इब्बरु दृढधन्विगळ नडुवॆ युद्धवु नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोः समभवद् युद्धं समरे दृढधन्विनोः।  
@@ -586,6 +696,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! वाहिनीपति विराटनन्नु मद्रराजनु त्वरॆमाडि नूरु तीक्ष्ण नतपर्वगळिंद हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -607,6 +722,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रतियागि राजा विराटनु शल्यनन्नु ऒंभत्तु निशित शरगळिंद हॊडॆदु, पुनः मूवत्तरिंद मत्तु इन्नू नूररिंद हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिविव्याध तं राजन् नवभिर्निशितैः शरैः।  
@@ -626,6 +746,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मद्राधिपनु अवन नाल्कु रथकुदुरॆगळन्नु संहरिसि, समरदल्लि सारथि मत्तु ध्वजवन्नु रथदिंद कॆळक्कॆ बीळिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -653,6 +778,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कुदुरॆगळु हतवागलु, तक्षणवे रथदिंद कॆळगॆ हारि महारथ विराटनु धनुस्सन्नु टेंकरिसि निशित शरगळन्नु प्रयोगिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हताश्वात् तु रथात् तूर्णमवप्लुत्य महारथः।  
@@ -672,6 +802,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हतवाहननाद भ्रातरनन्नु नोडिद शतानीकनु सर्वलोकगळू नोडुत्तिद्दंतॆये बेगने रथदिंद अल्लिगॆ धाविसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -693,6 +828,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महायुद्धदल्लि हागॆ मुंदुवरॆदु बरुत्तिद्द शतानीकनन्नु मद्रराजनु अनेक विशिखगळिंद गायगॊळिसि यमक्षयक्कॆ कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतानीकमथायान्तं मद्रराजो महामृधे ।  
@@ -713,6 +853,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ वीरनु हतनागलु रथसत्तम विराटनु बेगनॆ अदे ध्वज-मालॆगळिंद अलंकृत रथवन्नु एरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्तु निहते वीरे विराटो रथसत्तमः।  
@@ -732,6 +877,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग क्रोधदिंद कण्णुगळन्नु अरळिसि आ द्विगुणविक्रमनु कूडले मद्रराजन रथवन्नु पत्रिगळिंद मुच्चिबिट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -759,6 +909,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग क्रुद्ध मद्राधिपनु नूरु नतपर्वगळिंद वाहिनीपति दृढ विराटन ऎदॆगॆ हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मद्राधिपः क्रुद्धः शरेणानतपर्वणा।  
@@ -778,6 +933,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! महाराज! हागॆ अतियागि गायगॊंड विराटनु अति तीव्रवागि बळलि रथदल्लिये कुसिदनु. बाणगळिंद गायगॊंडिद्द अवनन्नु अवन सारथियु समरदिंद दूरक्कॆ कॊंडॊय्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -799,6 +959,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! युद्धशोभी शल्यन नूरारु बाणगळिंद वधिसल्पडुत्तिद्द आ महासेनॆयु आ रात्रि पलायनमाडतॊडगितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -827,6 +992,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! सेनॆयु हागॆ ओडिहोगुत्तिरुवुदन्नु नोडि वासुदेव-धनंजयरु ऎल्लि शल्यनिद्दनो अल्लिगॆ बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां दृष्ट्वा विद्रुतां सेनां वासुदेवधनंजयौ ॥ ३६ ॥  
@@ -852,6 +1022,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बरॊडनॆ ऎंटु चक्रगळुळ्ळ श्रेष्ठ रथदल्लि कुळितिद्द राक्षसेंद्र अलंबुसनु प्रतियागि युद्धमाडतॊडगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -879,6 +1054,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुदुरॆगळ मुखगळन्ने हॊंदिद्द घोर पिशाचिगळिंद ऎळॆयल्पडुत्तिद्द आ रथवु रक्तदल्लि तोय्द पताकॆयन्नु हॊंदित्तु मत्तु कॆंपु मालॆगळिंद विभूषितवागित्तु. संपूर्णवागि कब्बिणदिंद निर्मितवागित्तु. घोरवाद आ महारथवु करडिय चर्मदिंद हॊदिसल्पट्टित्तु. आ रथ ध्वजद तुदियल्लि रौद्ररूपद, बण्णद रॆक्कॆगळुळ्ळ, कण्णुगळन्नु अगल तॆरॆदुकॊंडिरुव हद्दिन राजन चित्रवित्तु. आ राक्षसनु कल्लिद्दिन राशियंतॆये काणुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -937,6 +1117,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! चंडमारुतवन्नु पर्वतवु हेगो हागॆ मुंदॆबरुत्तिद्द अर्जुननन्नु अलंबुसनु नूरारु बाणगणगळन्नु अवन तलॆय मेलॆ ऎरचि तडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुरोधार्जुनमायान्तं प्रभञ्जनमिवाद्रिराट् ॥ ४१ ॥  
@@ -963,6 +1148,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग रणांगणदल्लि आ नर-राक्षसर नडुवॆ नोडुववरॆल्लरिगॆ संतोषवन्नु नीडुव अति तीव्र युद्धवु नडॆयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -993,6 +1183,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु अवनन्नु नूरु पत्रिगळिंद हॊडॆदनु. मत्तु ऎत्तर हाराडुत्तिद्द अवन ध्वजवन्नु ऒंभत्तु निशित बाणगळिंद तुंडरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमर्जुनः शतेनैव पत्रिणां समताडयत्।  
@@ -1018,6 +1213,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन सारथियन्नु मूरु बाणगळिंदलू, इन्नू मूरु बाणगळिंद रथद मूकियन्नू, ऒंदरिंद धनुस्सन्नु तुंडरिसि नाल्कु बाणगळिंद नाल्कु कुदुरॆगळन्नु संहरिसिदनु. मत्तु विरथनागि मेलॆत्तिद्द अवन खड्गवन्नु शरदिंद ऎरडागि तुंडरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1059,6 +1259,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आग पार्थन नाल्कु निशित बाणगळिंद अतियागि गायगॊंड राक्षसेंद्रनु भयगॊंडु रणांगणवन्ने बिट्टु ओडिहोदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैनं निशितैर्बाणैश्चतुर्भिर्भरतर्षभ ।  
@@ -1079,6 +1284,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवनन्नु सोलिसि बेगनॆ अर्जुननु नर-वारण-वाजिगळन्नु शरगणगळिंद मुच्चुत्ता द्रोणन बळि आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं विजित्यार्जुनस्तूर्णं द्रोणान्तिकमुपाययौ ।  
@@ -1098,6 +1308,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! यशस्वि पांडवनिंद वधिसल्पडुत्तिद्द सैनिकरु चंडमारुतक्कॆ सिलुकिद वृक्षगळंतॆ भूमियमेलॆ उरुळि बिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1125,6 +1340,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! हीगॆ महात्म फल्गुननिंद ध्वंसगॊळ्ळुत्तिद्द निन्न मगन सेनॆयल्लि अळिदुळिदवरु पलायनमाडिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषु तूत्साद्यमानेषु फाल्गुनेन महात्मना।  
@@ -1134,6 +1354,11 @@ That mighty car-warrior then quickly ascended the car of Janamejaya, the illustr
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 प्रजानाथ! जब इस प्रकार महात्मा अर्जुनके द्वारा उनका संहार होने लगा, तब आपके पुत्रोंकी सारी सेना भाग चली॥५०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि घटोत्कचवध पर्वदल्लि रात्रियुद्धे अलंबुषपराजय ऎन्नुव नूरानल्वत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

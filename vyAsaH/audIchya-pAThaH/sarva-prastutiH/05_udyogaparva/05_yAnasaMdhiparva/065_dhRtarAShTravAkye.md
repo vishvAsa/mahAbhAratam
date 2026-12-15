@@ -14,6 +14,11 @@ title_full = "065 धृतराष्ट्रका दुर्योधन�
 
 धृतराष्ट्रका दुर्योधनको समझाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णार्जुनरॊंदिगॆ युद्धक्कॆ हठ बेडवॆंदु पुनः धृतराष्ट्रनु मगनिगॆ हेळिदुदु (1-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "065 धृतराष्ट्रका दुर्योधन�
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, 'Consider, O Duryodhana, O dear son, what I tell thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “दुर्योधन! पुत्रक! नानु हेळुवुदन्नु अर्थमाडिको! दारियन्नु तिळियदवनंतॆ नीनु तप्पु दारियन्नु सरियाद दारियॆंदु मन्निसुत्तिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _धृतराष्ट्र बोले—_ बेटा दुर्यो
 Like an ignorant traveller thou thinkest, the wrong path to be the right one, since thou art desirous of robbing the energy of the five sons of Pandu, who are even as the five elements of the universe in their subtle form upholding all mobile and immobile things.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पंच भूतगळंतॆ महत्तरराद सुमहात्म पंच पांडुपुत्रर तेजस्सन्नु कुंदिसलु बयसुत्तिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चानां पाण्डुपुत्राणां यत् तेजः प्रजिहीर्षसि।  
@@ -87,6 +102,11 @@ Like an ignorant traveller thou thinkest, the wrong path to be the right one, si
 <details><summary>Ganguli</summary>
 
 Without the certain sacrifice of thy life thou art unable to vanquish Yudhishthira, the son of Kunti, who is the foremost of all virtuous persons in this world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न जीवनदल्लि स्वल्पवन्नु त्यजिसदे धार्मिकरल्लि श्रेष्ठ कौंतेय युधिष्ठिरनन्नु गॆल्ललारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -119,6 +139,11 @@ Without the certain sacrifice of thy life thou art unable to vanquish Yudhishthi
 Alas, like a tree defying the mighty tempest, thou chafest at Bhimasena who hath not his peer (among men) in might and who is equal unto Yama himself in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महा भिरुगाळियन्नु ऎदुरिसुव मरदंतॆ बलदल्लि सरिसाटियिल्लद, रणांतकनाद कौंतेय भीमसेननन्नु ऎदुरिसलु तर्किसुत्तिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनं च कौन्तेयं यस्य नास्ति समो बले।  
@@ -144,6 +169,11 @@ Alas, like a tree defying the mighty tempest, thou chafest at Bhimasena who hath
 What man of sense would encounter in battle the wielder of Gandiva, who is the foremost of all wielders of weapons, as the Meru among mountains?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिखरगळल्लि मेरुविनंतिरुव, सर्वशस्त्रभृतरल्लि श्रेष्ठनागिरुव गांडीवधन्वियन्नु युद्धदल्लि याव बुद्धिवंतनु ताने होराडियानु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वशस्त्रभृतां श्रेष्ठं मेरुं शिखरिणामिव।  
@@ -167,6 +197,11 @@ What man of sense would encounter in battle the wielder of Gandiva, who is the f
 <details><summary>Ganguli</summary>
 
 What man is there whom Dhrishtadyumna, the prince of Panchala, cannot overthrow, shooting his arrows among the foes, like the chief of the celestials hurling his thunderbolt?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वज्रायुधवन्नु प्रयोगिसुव देवराजनंतॆ शत्रुगळ मध्यॆ शरगळन्नु प्रयोगिसुव पांचाल्य धृष्टद्युम्ननु यारन्नु नाशगॊळिसलार?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -205,6 +240,11 @@ What man is there whom Dhrishtadyumna, the prince of Panchala, cannot overthrow,
 That honoured warrior among the Andhakas and the Vrishnis, the irresistible Satyaki, ever engaged in the good of the Pandavas, will also slaughter thy host.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवेयर हितदल्लिये निरतनागिरुव, अंधक-वृष्णियरिगॆ सम्मतनाद दुर्धर्ष सात्यकियू कूड निन्न सेनॆयन्नु ध्वंसगॊळिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सात्यकिश्चापि दुर्धर्षः सम्मतोऽन्धकवृष्णिषु ।  
@@ -228,6 +268,11 @@ That honoured warrior among the Andhakas and the Vrishnis, the irresistible Saty
 <details><summary>Ganguli</summary>
 
 What man of sense, again, would encounter the lotus-eyed Krishna, who, as regards the measure of his energy and power, surpasseth the three worlds?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अळतॆयल्लि मूरु लोकगळन्नू मीरुव कृष्ण पुंडरीकाक्षनॊडनॆ याव बुद्धिवंतनु ताने युद्धमाडियानु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -266,6 +311,11 @@ What man of sense, again, would encounter the lotus-eyed Krishna, who, as regard
 As regards Krishna, his wives, kinsmen, relatives, his own soul and the whole earth, put on one scale, weigheth with Dhananjaya on the other.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु कडॆ अवन मडदियरु, दायादिगळु, बांधवरु, तानु मत्तु भूमिये इद्दरॆ इन्नॊंदु कडॆ धनंजयनिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकतो ह्यस्य दाराश्च ज्ञातयश्च सबान्धवाः।  
@@ -291,6 +341,11 @@ As regards Krishna, his wives, kinsmen, relatives, his own soul and the whole ea
 That Vasudeva, upon whom Arjuna relieth, is irresistible, and that host where Kesava is, becometh irresistible everywhere. Listen, therefore, O child, to the counsels of those well-wishers of thine whose words are always for thy good.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यार मेलॆ पांडवनु अवलंबिसिरुवनो आ वासुदेवनु दुर्धर्षनु. केशवनॆल्लिरुवनो आ सेनॆयु भूमियल्लिये जयिसलसाध्यवागिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवोऽपि दुर्धर्षो यतात्मा यत्र पाण्डवः।  
@@ -314,6 +369,11 @@ That Vasudeva, upon whom Arjuna relieth, is irresistible, and that host where Ke
 <details><summary>Ganguli</summary>
 
 Accept thou thy aged grandsire, Bhishma, the son of Santanu, as thy guide.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद मगू! निन्न ऒळ्ळॆयदक्कागिये हेळुव सुहृदयर, सत्यवंतर मातिनंतॆ नडॆदुको. वृद्ध पितामह शांतनव भीष्मनन्नु मार्गदर्शकनन्नागि स्वीकरिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -348,6 +408,13 @@ Accept thou thy aged grandsire, Bhishma, the son of Santanu, as thy guide.
 Listen thou to what I say, and what these well-wishers of the Kurus, Drona, and Kripa, and Vikarna, and king Vahlika say. These all are as I myself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु हेळुवुदन्नु केळु. कुरुगळ ऒळ्ळॆयदक्कागिये हेळुव द्रोण, कृप, विकर्ण मत्तु महाराज बाह्लीकनन्नु केळु.
+
+इवरॆल्लरू नन्नंतॆये. नीनु नन्नन्नु हेगो हागॆ इवरन्नू मन्निसबेकु. भारत! इवरॆल्लरू धर्मवन्नु तिळिदुकॊंडिरुववरु मत्तु नन्नष्टे स्नेहवुळ्ळवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मां च ब्रुवाणं शुश्रूष कुरूणामर्थदर्शिनम्।  
@@ -375,6 +442,13 @@ Listen thou to what I say, and what these well-wishers of the Kurus, Drona, and 
 <details><summary>Ganguli</summary>
 
 It behoveth thee to regard them as much as thou regardest me, since, O Bharata, all these are conversant with morality and bear affection to thee as much as I myself do. The panic and rout, before thy eyes, at the city of Virata, of all thy troops with thy brothers, after surrender of the king,--indeed, that wonderful story that is heard of an encounter at that city between one and many, are sufficient proof (of the wisdom of what I say).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विराटनगरदल्लि सहोदररॊडनॆ निन्न सेनॆयु गोवुगळन्नु बिट्टु तुंबा संत्रस्तरागि हिंदॆसरियितु.
+
+आ नगरदल्लि नडॆद याव महदद्भुतवन्नु – ऒब्बने बहुमंदिगळिगॆ पूरैसिदनु - नावु केळिद्देवो अदे निदर्शनवे साकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -412,6 +486,11 @@ It behoveth thee to regard them as much as thou regardest me, since, O Bharata, 
 When Arjuna singly achieves all that, what will not the Pandavas achieve when united together? Take them by the hands as thy brothers, and cherish them with a share of the kingdom.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु ऒब्बने अवॆल्लवन्नू साधिसिरुवाग इन्नु अवरॆल्लरू ऒंदादाग एनादीतु? निन्न सहोदरर कैहिडिदु अवरॊंदिगॆ भूमियन्नु हंचिकॊंडु स्नेहभावदिंदिरु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनस्तत्‌ तथाकार्षीत्‌ किं पुनः सर्व एव ते।  
@@ -421,6 +500,11 @@ When Arjuna singly achieves all that, what will not the Pandavas achieve when un
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 देखो, जब अकले अर्जुनने इतना अद्‌भुत कार्य कर डाला, तब वे सब भाई मिलकर क्या नहीं कर सकते? अतः तुम पाण्डवोंको अपना भाई ही समझो और उनकी वृत्ति (स्वत्व) उन्हें देकर उनके साथ भ्रातृत्व बढ़ाओ॥१६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि यानसंधि पर्वदल्लि धृतराष्ट्रवाक्यदल्लि अरवत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

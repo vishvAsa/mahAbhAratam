@@ -20,6 +20,11 @@ title_full = "058 यज्ञकी समाप्ति एवं आस्�
 
 यज्ञकी समाप्ति एवं आस्तीकका सर्पोंसे वर प्राप्त करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+आस्तीकनिगॆ वरप्राप्ति, अवनु तक्षकनन्नु तडॆयुवुदु (1-5). संतोषगॊंड सर्पगळु आस्तीकनिगॆ वरगळन्नित्तुदुदु (6-20). शौनकनु सर्पयागद समयदल्लि जनमेजयनिगॆ हेळिद व्यास रचित महाभारत कथॆयन्नु हेळलु उग्रश्रवनल्लि केळिकॊळ्ळुवुदु (21-36).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,13 @@ title_full = "058 यज्ञकी समाप्ति एवं आस्�
 (Astika Parva, continued)
 
 "Sauti said, 'Listen now to another very wonderful incident in connection with Astika. When king Janamejaya was about to gratify Astika by granting the boon, the snake (Takshaka), thrown off Indra's hands, remained in mid air without actually falling.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “राज पारिक्षितनु आस्तीकनिगॆ वरवन्नु कॊडुत्तानॆन्नुवाग आद ई अत्यद्भुतद कुरितु केळु.
+
+इंद्रन कैयिंद जारिद नाग तक्षकनु कॆळगॆ बीळदॆये आकाशदल्लिये निंताग राज जनमेजयनु चिंतापरनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -80,6 +92,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उरियुत्तिरुव अग्नियल्लि विधिवत्तागि हविस्सुगळु बीळुत्तिद्दरू भयपीडितनागि मूर्छित तक्षकनु वह्नियल्लि बीळलिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हूयमाने भृशं दीप्ते विधिवद् वसुरेतसि।  
@@ -112,6 +129,11 @@ King Janamejaya thereupon became curious, for Takshaka, afflicted with fear, did
 "Saunaka said, 'Was it, O Suta, that the mantras of those wise Brahmanas were not potent; since Takshaka did not fall into the fire?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शौनकनु हेळिदनु: “सूत! अल्लिरुव विध्वांस विप्रर मंत्रगळु परिणामकारियागिरलिल्लवे? तक्षकनु एकॆ उरियुत्तिरुव अग्नियल्लि बंदु बीळलिल्ल?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं सूत तेषां विप्राणां मन्त्रग्रामो मनीषिणाम्।  
@@ -142,6 +164,11 @@ _शौनकजीने पूछा—_ सूत! उस यज्ञमे�
 "Sauti replied, 'Unto the unconscious Takshaka, that best of snakes, after he had been cast off Indra's hands, Astika had thrice said, 'Stay,' 'Stay,' 'Stay.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “इंद्रन कैयिंद जारि मूर्छितनागि बीळुत्तिद्द पन्नगोत्तमनिगॆ आस्तीकनु “निल्लु! निल्लु!” ऎंदु मूरु बारि कूगि हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमिन्द्रहस्ताद् वित्रस्तं विसंज्ञं पन्नगोत्तमम्।  
@@ -165,6 +192,11 @@ _उग्रश्रवाजीने कहा—_ शौनक! इन्�
 <details><summary>Ganguli</summary>
 
 And he succeeded in staying in the skies, with afflicted heart, like a person somehow staying between the welkin and the earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हृदयदल्लि नोवन्नु अनुभविसुत्तिद्द अवनु स्वर्ग मत्तु भूमिय नडुवॆ नेताडुत्तिरुव व्यक्तियंतॆ अल्लिये अंतरक्षदल्लि निंतुबिट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -197,6 +229,11 @@ And he succeeded in staying in the skies, with afflicted heart, like a person so
 "The king then, on being repeatedly urged by his Sadasyas, said, 'Let it be done as Astika hath said.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मेलिंद मेलॆ सदस्यरिंद ऒत्तडबंदाग राजनु “अस्तीकन बयकॆयल्लिद्दुदु नडॆयलि” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राजाब्रवीद् वाक्यं सदस्यैश्चोदितो भृशम्।  
@@ -220,6 +257,11 @@ And he succeeded in staying in the skies, with afflicted heart, like a person so
 <details><summary>Ganguli</summary>
 
 Let the sacrifice be ended, let the snakes be safe, let this Astika also be gratified, O Suta, thy words also be true.' When the boon was granted to Astika, plaudits expressive of joy rang through the air.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ई कार्यवु निल्ललि. नागगळु बदुकलि. आस्तीकनु बयसिदंतॆये आगलि मत्तु सूतन मातु सत्यवागलि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -247,6 +289,11 @@ Let the sacrifice be ended, let the snakes be safe, let this Astika also be grat
 <details><summary>Ganguli</summary>
 
 Thus the sacrifice of the son of Parikshit--that king of the Pandava race--came to an end. The king Janamejaya of the Bharata race was himself pleased, and on the Ritwiks with the Sadasyas, and on all who had come there, the king, bestowed money by hundreds and thousands.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आस्तीकन वरवन्नित्ताक्षण ऎल्लकडॆयिंदलू संतोषद हलहल शब्धवु केळिबंदितु. पांडवेय राज पारिक्षितन यज्ञवु समाप्तियायितु मत्तु भारत राज जनमेजयनु तन्न कुरितु संतसगॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -284,6 +331,11 @@ Thus the sacrifice of the son of Parikshit--that king of the Pandava race--came 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि समागत ऋत्विज मत्तु सदस्यरिगॆ नूरु नूरु मत्तु सहस्रारु संख्यॆगळल्लि संपत्तन्नु नीडिलायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋत्विग्भ्यः ससदस्येभ्यो ये तत्रासन् समागताः।  
@@ -311,6 +363,13 @@ Thus the sacrifice of the son of Parikshit--that king of the Pandava race--came 
 <details><summary>Ganguli</summary>
 
 And unto Suta Lohitaksha--conversant with the rules of building and foundations--who had at the commencement said that a Brahmana would be the cause of the interruption of the snake-sacrifice, the king gave much wealth. The king, of uncommon kindness, also gave him various things, with food and wearing apparel, according to his desire, and became very much pleased.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वास्तुशास्त्रवन्नु तिळिदिद्द मत्तु सत्रद प्रारंभदल्लिये ई यज्ञवु ओर्व ब्राह्मणन कारणदिंद निल्लुत्तदॆ ऎंदु हेळिद्द सूत लोहिताक्षनिगू बहळष्टु संपत्तन्नु दानवागि नीडलायितु. नंतर विधिपूर्वक अवभृत कार्यवू नडॆयितु. [^bmr_01_053_53_1]
+
+[^bmr_01_053_53_1]: नीलकंठीयदल्लि इदर मॊदलु ई अधिक श्लोकविदॆ: दत्वा द्रव्यं यथान्यायं भोजनाच्छादनान्वितम्। प्रीतस्तस्मै नरपतिरप्रमेयपराक्रमः।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -353,6 +412,13 @@ Then he concluded his sacrifice according to the prescribed rites, and after tre
 "Sauti continued, 'Hearing all he had said, the snakes that had come thither became very much delighted, and their fears were allayed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई ऒळ्ळॆय कार्यवु कृतकृत्यवायितॆंदु संतोषगॊंड राजनु आस्तीकनन्नु सत्करिसि मनॆगॆ कळुहिसिकॊट्टनु.
+
+“पुनः बंदु नन्न मुंदिन कार्य महाक्रतु अश्वमेधदल्लि सदस्यनागबेकु” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आस्तीकं प्रेषयामास गृहानेव सुसंस्कृतम्।  
@@ -385,6 +451,11 @@ Then he concluded his sacrifice according to the prescribed rites, and after tre
 They were much pleased with Astika and asked him to solicit a boon, saying, 'O learned one, what good shall we do unto thee?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“हागॆये आगलि” ऎंदु तन्न कार्यदिंदागि मातुल पार्थिवनिगॆ अतीव संतोषवायितल्ल ऎंदु संतुष्टगॊंडु आस्तीकनु मरळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्युक्त्वा प्रदुद्राव तदाऽऽस्तीको मुदा युतः।  
@@ -413,6 +484,11 @@ They were much pleased with Astika and asked him to solicit a boon, saying, 'O l
 <details><summary>Ganguli</summary>
 
 We have been very much gratified, having been all saved by thee. What shall we accomplish for thee, O child!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परम संतसगॊंडु तन्न तायि मत्तु मावन बळि होगि अवरिगॆ अभिनंदिसि नडॆदुदॆल्लवन्नू निवेदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -447,6 +523,11 @@ We have been very much gratified, having been all saved by thee. What shall we a
 "Astika said, 'Let those Brahmanas, and other men, who shall, in the morning or in the evening, cheerfully and with attention, read the sacred account of this my act, have no fear from any of you.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नॆल्ला केळि अल्लि सेरिद्द पन्नगगळॆल्लरू तम्म तम्म भयवन्नु कळॆदुकॊंदु संतसगॊंडरु. आस्तीकनिंद बहळ संतसगॊंड अवरु “निनगिष्टवाद वरवन्नु केळिको!” ऎंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा प्रीयमाणाः समेता  
@@ -470,6 +551,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिद्द ऎल्लरू मेलिंद मेलॆ “विद्वन्! निनगेनु इष्टविदॆ? नावेनु माडबेकु? वत्स! नम्मॆल्लरन्नु नीनु रक्षिसिदुदक्कागि नावु संतसगॊंडिद्देवॆ. इंदु नावु निनगागि एनन्नु माडबेकु ऎंदु हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -503,6 +589,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! स�
 <details><summary>Ganguli</summary>
 
 And the snakes in joy thereupon said, 'O nephew, in the nature of thy boon, let it be exactly as thou sayest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आस्तीकनु हेळिदनु: “ई लोकदल्लि याव विप्र अथवा अन्य मानवनु सुप्रसन्ननागि आत्मरूपनागि सायंकाल अथवा प्रातःकालदल्लि ई धर्माख्यानवन्नु केळुत्तानो अवनिगॆ निम्मिंद याव रीतिय भयवू बारदिरलि.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -539,6 +630,11 @@ _आस्तीकने कहा—_ नागगण! लोकमें ज�
 That which thou askest we all shall cheerfully do, O nephew!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “अवरू कूड संतोषदिंद हेळिदरु: “तंगिय मगने! नीनु केळिकॊंड ई कॆलसवन्नु सत्यवागियू नडॆसिकॊडुत्तेवॆ. निनगिष्टवाद ऎल्लवन्नू नावु संतसदिंद माडिकॊडुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैश्चाप्युक्तो भागिनेयः प्रसन्नै-  
@@ -569,6 +665,19 @@ That which thou askest we all shall cheerfully do, O nephew!
 <details><summary>Ganguli</summary>
 
 And those also that call to mind Astika, Artiman and Sunitha, in the day or in the night, shall have no fear of snakes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जरत्कारुविनिंद जरत्कारुविनल्लि हुट्टि नागगळन्नु रक्षिसिद आ महायश सत्यसंध आस्तीकनन्नु यारु असित, आर्तिमंत मत्तु सुनीथनॆंदु हगलु अथवा रात्रियल्लि स्मरिसुत्तारो अवरिगॆ सर्पभयवे इरुवुदिल्ल.”” [^bmr_01_053_53_2] [^bmr_01_053_53_3] [^bmr_01_053_53_4] [^bmr_01_053_53_5]
+
+[^bmr_01_053_53_2]: यो जरत्कारुणा जातो जरत्कारौ महायशाः। ऎंब पाठांतरविदॆ (नीलकंठ).
+
+[^bmr_01_053_53_3]: आस्तीकः सर्पसत्रे वः पन्नगान्योऽभ्यरक्षत। ऎंब पाठांतरविदॆ (नीलकंठ).
+
+[^bmr_01_053_53_4]: तं स्मरंतं महाभागा न मां हिंसितुमर्हथ। ऎंब पाठांतरविदॆ (नीलकंठ).
+
+[^bmr_01_053_53_5]: नीलकंठीयदल्लि इदक्कॆ बदलागि ई अधिक श्लोकगळिवॆ: सर्पापसर्प भद्रं ते गच्छ सर्प महाविष। जनमेजयस्य यज्ञांते आस्तीकवचनं स्मर।। आस्तीकस्य वचः शृत्वा यः सर्पो न निवर्तते। शतधा भिद्यते मूर्ध्नि शिंशवृक्षफलं यथा।। सौतिरुवाच। स एवमुक्तस्तु तदा द्विजेंद्रः समागतैस्तैर्भुजगेंद्रमुख्यै। संप्राप्य प्रीतिं विपुलां महात्मा ततो मनो गमनायाथ दध्ने।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -711,6 +820,11 @@ That snake who does not cease from biting after hearing such mention of Astika, 
 "Sauti continued, 'That first of Brahmanas, thus addressed by the foremost of the chief snakes assembled together, was very much gratified.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “द्विजोत्तम! नागगळन्नु सर्पसत्रदिंद रक्षिसिद आ धर्मात्मनु कालक्रमेणवागि तन्न पुत्रपौत्ररन्नु तॊरॆदु कालवशनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्तस्तु तदा द्विजेन्द्रः  
@@ -754,6 +868,11 @@ And the high-souled one then set his heart upon going away.
 'Thus have I recited to thee this history of Astika exactly as it happened. Indeed, the recitation of this history dispelleth all fear of snakes'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अस्तीकन ई आख्यानवन्नु यथावत्तागि निनगॆ हेळिद्देनॆ. इदन्नु पठिसिदवरिगॆ सर्पगळिंद भयवे इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्याख्यानं मयाऽऽस्तीकं यथावत् तव कीर्तितम्।  
@@ -779,6 +898,13 @@ And the high-souled one then set his heart upon going away.
 <details><summary>Ganguli</summary>
 
 'Sauti continued, 'O Brahmanas, O foremost one of Bhrigu's race, as thy ancestor Pramati had cheerfully narrated unto his inquiring son Ruru, and as I had heard it, thus have I recited this blessed history, from the beginning, of the learned Astika. And, O Brahmana, O oppressor of all enemies, having heard this holy history of Astika that increaseth virtue, and which thou hadst asked me about after hearing the story of the Dundubha, let thy ardent curiosity be satisfied.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विप्र! आस्तीकन पुण्यकर्मगळन्नॊळगूडिद ई धर्मिष्ठ आस्तीकोपाख्यानवन्नु केळिदवर पुण्यवु वृद्धियागुत्तदॆ.” [^bmr_01_053_53_6]
+
+[^bmr_01_053_53_6]: इदक्कॆ मॊदलु नीलकंठीयदल्लि ई अधिक श्लोकगळिवॆ: यथा कथितवान् ब्रह्मन् प्रमतिः पूर्वजस्तव। पुत्राय रुरवे प्रीतः पृच्छते भार्गवोत्तम।। यद्वाक्यं शृतवांश्चाहं तथा च कथितं मया।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

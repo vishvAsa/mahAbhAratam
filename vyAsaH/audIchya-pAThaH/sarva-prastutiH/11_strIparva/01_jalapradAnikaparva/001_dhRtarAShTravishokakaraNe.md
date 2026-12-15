@@ -26,6 +26,11 @@ title_full = "001 धृतराष्ट्रका विलाप और �
 
 धृतराष्ट्रका विलाप और संजयका उनको सान्त्वना देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विलपिसुत्तिद्द धृतराष्ट्रनन्नु संजयनु संतविसिदुदु (1-37).
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -73,6 +78,11 @@ Om! Having bowed down unto Narayana and Nara, the foremost of male beings, and u
 Janamejaya said, "After Duryodhana had fallen and after all the warriors also had fallen, what, O sage, did king Dhritarashtra do on receipt of the intelligence?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “मुने! दुर्योधननु हतनागिद्दुदन्नु मत्तु सर्व सेनॆगळू हतगॊंडिद्दुदन्नु केळि महाराज धृतराष्ट्रनु एनु माडिदनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हते दुर्योधने चैव हते सैन्ये च सर्वशः।  
@@ -103,6 +113,11 @@ _जनमेजयने पूछा—_ मुने! दुर्योध�
 What also did the high-souled Kuru king Yudhishthira, the son of Dharma, do? What did the three survivors (of the Kuru army) viz. Kripa and the others do?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये कौरव राजा महामनस्वि धर्मपुत्र मत्तु कृपने मॊदलाद आ मूवरु एनु माडिदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव कौरवो राजा धर्मपुत्रो महामनाः।  
@@ -128,6 +143,11 @@ What also did the high-souled Kuru king Yudhishthira, the son of Dharma, do? Wha
 I have heard everything about the feats of Ashvatthama. Tell me what happened after that mutual denunciation of curses. Tell me all that Sanjaya said unto the blind old king."
 
 Vaishampayana said, "After he had lost his century of sons, king Dhritarashtra, afflicted with grief on that account, cheerless, and looking like a tree shorn of its branches, became overwhelmed with anxiety and lost his power of speech. Possessed of great wisdom, Sanjaya, approaching the monarch, addressed him, saying, ‘Why dost thou grieve, O monarch? Grief does not serve any purpose. Eight and ten Akshauhinis of combatants, O king, have been slain!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अश्वत्थामनु माडिदुदन्नू, अन्योन्यरु शापनीडिदुदन्नू केळिदॆनु. अदर नंतर संजयनु एनु हेळिदनॆन्नुवुदन्नु हेळु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -165,6 +185,11 @@ Vaishampayana said, "After he had lost his century of sons, king Dhritarashtra, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पुत्रशतरन्नु कळॆदुकॊंडु रॆंबॆगळु कडिद वृक्षदंतॆ दीननागिद्द, पुत्रशोकदिंद संतप्तनागिद्द, ध्यान-मूकत्वगळन्नु पडॆदिद्द, चिंतॆयल्लि मुळुगिहोगिद्द महीपति धृतराष्ट्रन बळिहोगि महाप्राज्ञ संजयनु इंतॆंदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +241,11 @@ The earth hath become desolate, and is almost empty now! Kings of diverse realms
 Let now the obsequial rites of thy sires and sons and grandsons and kinsmen and friends and preceptors be performed in due order."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“महाराज! एकॆ शोकिसुत्तिरुवॆ? शोकदिंद याव सहायवू दॊरकुवुदिल्ल! विशांपते! हदिनॆंटु अक्षौहिणी सेनॆगळु नाशवादवु. निर्जनवागिरुव ई वसुमतियु केवल शून्यवागि तोरुत्तिदॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं शोचसि महाराज नास्ति शोके सहायता।  
@@ -236,6 +266,11 @@ Let now the obsequial rites of thy sires and sons and grandsons and kinsmen and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नाना दिक्कुगळिंद, नानादेशगळिंद बंदु सेरिद्द नराधिपरॆल्लरू निन्न पुत्ररॊंदिगॆ निधनहॊंदिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -268,6 +303,11 @@ Let now the obsequial rites of thy sires and sons and grandsons and kinsmen and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पितृगळ, पुत्र-पौत्रर, बांधवर, सुहृदयर मत्तु गुरुजनर प्रेतकार्यगळन्नु यथानुक्रमवागि माडिसु!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -306,6 +346,11 @@ Let now the obsequial rites of thy sires and sons and grandsons and kinsmen and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आ करुण वाक्यवन्नु केळि पुत्र-पौत्रर वधॆयिंद दुःखितनागिद्द दुर्धर्ष धृतराष्ट्रनु भिरुगाळियु बडिद वृक्षदंतॆ भूमियमेलॆ बिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा करुणं वाक्यं पुत्रपौत्रवधार्दितः।  
@@ -330,6 +375,11 @@ _वैशम्पायनजी कहते हैं—_ नरेश्व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “पुत्ररन्नु कळॆदुकॊंड, अमात्यरन्नु कळॆदुकॊंड मत्तु सर्व सुहृज्जनरन्नु कळॆदुकॊंड नानु ई भूमियल्लि संचरिसुव दुःखवे आगिबिट्टिद्देनॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +412,11 @@ _धृतराष्ट्र बोले—_ संजय! मेरे प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रॆक्कॆगळन्नु कळॆदुकॊंडु मुप्पिनिंद जीर्णवाद पक्षियंतिरुव ननगॆ इंदु जीवितविरुवुदरिंद आगबेकादुदादरू एनिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नु बन्धुविहीनस्य जीवितेन ममाद्य वै।  
@@ -387,6 +442,11 @@ _धृतराष्ट्र बोले—_ संजय! मेरे प�
 Vaishampayana continued, "Destitute of sons and counsellors and all his friends, king Dhritarashtra of great energy suddenly fell down on the earth like a tree uprooted by the wind.
 
 "Dhritarashtra said, ‘Destitute as I am of sons and counsellors and all my friends, I shall, without doubt have to wander in sorrow over the earth. What need have I now of life itself, left as I am of kinsmen and friends and resembling as I do a bird shorn of its wings and afflicted with decrepitude? Shorn of kingdom, deprived of kinsmen, and destitute of eyes, I cannot, O thou of great wisdom, shine any longer on earth like a luminary shorn of its splendours!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञ! सुहृद् जनरु हतरागि राज्यदिंद अपहृतनाद नानु किरणगळन्नु कळॆदुकॊंड सूर्यनंतॆ इन्नु बॆळगलारॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -420,6 +480,11 @@ Vaishampayana continued, "Destitute of sons and counsellors and all his friends,
 I did not follow the counsels of friends of Jamadagni’s son, of the celestial rishi Narada, and of island-born Krishna, while they offered me counsel.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बारिबारि हेळुत्तिद्द सुहृदरागिद्द जामदग्नि परशुराम, देवर्षि नारद मत्तु कृष्णद्वैपायनर मातुगळंतॆ नानु माडलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कृतं सुहृदां वाक्यं जामदग्न्यस्य जल्पतः।  
@@ -440,6 +505,11 @@ I did not follow the counsels of friends of Jamadagni’s son, of the celestial 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सभामध्यदल्लि कृष्णनु “राजन्! ई वैरवन्नु साकुमाडि निन्न मगनन्नु हतोटियल्लिट्टुको!” ऎंदु ननगॆ हेळिद श्रेय-हित वचनवन्नु दुर्मतियाद नानु माडदे इद्दुदक्कॆ ईग तुंबा परितपिसुत्तिद्देनॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -471,6 +541,11 @@ I did not follow the counsels of friends of Jamadagni’s son, of the celestial 
 <details><summary>Ganguli</summary>
 
 In the midst of the assembly, Krishna told me what was for my good, saying, "A truce (tense) to hostilities, O king! Let thy son take the whole kingdom! Give but five villages to the Pandavas!" Fool that I was, for not following that advice, I am now obliged to repent so poignantly! I did not listen to the righteous counsels of Bhishma. Alas, having heard of the slaughter of Duryodhana whose roars were as deep as those of a bull, having heard also of the death of Duhshasana and the extinction of Karna and the setting of the Drona-sun, my heart does not break into pieces.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिद्द धर्मयुक्त मातुगळन्नू, दुर्योधनन गूळियंथह कूगन्नू नानु केळलिल्ल! इंदु दुःशासननु हतनादुदन्नु, कर्णनु विनाशगॊंडिदुदन्नु मत्तु सूर्यनंतह द्रोणनिगू ग्रहणवादुदन्नु केळि नन्न हृदयवु सीळिहोगुत्तिदॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -542,6 +617,11 @@ I do not, O Sanjaya, remember any evil act committed by me in former days, whose
 Vaishampayana continued, "While king Dhritarashtra was indulging in such lamentations, Sanjaya addressed him in the following words for dispelling his grief, ‘Cast off thy grief, O monarch! Thou hast heard the conclusions of the Vedas and the contents of diverse scriptures and holy writ, from the lips of the old, O king! Thou hast heard those words which the sages said unto Sanjaya while the latter was afflicted with grief on account of the death of his son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! मूढनाद नानु यावुदर फलवॆंदु इदन्नु अनुभविसुत्तिद्देनो अंतह दुष्कृतवन्नु ई हिंदॆ माडिदुदु नन्न नॆनपिगे बरुत्तिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न स्मराम्यात्मनः किंचित् पुरा संजय दुष्कृतम् ॥ १७ ॥  
@@ -567,6 +647,11 @@ Vaishampayana continued, "While king Dhritarashtra was indulging in such lamenta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न हिंदिन जन्मदल्लि नानु एनादरू अपकृतवन्नु माडिरबेकु. अदरिंदागिये धातनु नन्नन्नु ई दुःखवन्नु तरुव कर्मगळल्लि नन्नन्नु तॊडगिसिद्दानॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -600,6 +685,11 @@ Vaishampayana continued, "While king Dhritarashtra was indulging in such lamenta
 When thy son, O monarch, caught the pride that is born of youth, thou didst not accept the counsels offered unto thee by thy well-wishers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दैवयोगद परिणामवागिये वृद्धनागिरुव ननगॆ सर्वबंधुगळ नाश मत्तु सुहृदयर विनाशवु बंदॊदगिदॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिणामश्च वयसः सर्वबन्धुक्षयश्च मे ॥ १९ ॥  
@@ -628,6 +718,11 @@ When thy son, O monarch, caught the pride that is born of youth, thou didst not 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ननगिंथलू हॆच्चु दुःखितनागिरुव इन्नॊब्ब पुरुषनु ई लोकदल्लि बेरॆ यारिद्दारॆ? संशितव्रतनागि नानु इंदु तॆरॆदिरुव ई ब्रह्मलोकद दीर्घमार्गवन्ने आश्रयिसुवुदन्नु पांडवरु नोडलि!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -670,6 +765,11 @@ When thy son, O monarch, caught the pride that is born of youth, thou didst not 
 Desirous of fruit, thou didst not, through covetousness, do what was really for thy benefit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ बहुशोकितनागि ऒंदे समनॆ प्रलपित्तिद्द नरेंद्रन शोकवन्नु होगलाडिसुवंतह ई मातुगळन्नु संजयनु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य लालप्यमानस्य बहुशोकं वितन्वतः।  
@@ -695,6 +795,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! शोकवन्नु तॊरॆ! नृपसत्तम! नीनु वृद्धरु हेळिद वेदनिश्चयगळन्नू, विविध शास्त्र-आगमगळन्नू केळिद्दीयॆ. हिंदॆ पुत्रशोकार्तनागिद्द सृंजयनिगॆ मुनिगळु हेळिदुदन्नू केळिद्दीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -726,6 +831,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 Thy own intelligence, like a sharp sword, has wounded thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! यौवनदिंदुंटाद दर्पवन्नु निन्न मगनु आश्रयिसिद्दाग नीनु आडुत्तिरुव सुहृदयर मातुगळन्नु गमनिसलिल्ल. स्वार्थ मत्तु फलवन्नु भोगिसलु इच्छिसिद्द अवनु लुब्धनागि याव पुरुषार्थ साधनॆयन्नू माडलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -800,6 +910,11 @@ Thou didst generally pay court to those that were of wicked behaviour.
 Thy son had Duhshasana for his counsellor, and the wicked-souled son of Radha, and the equally wicked Shakuni and Citrasena of foolish understanding, and Salya. Thy son (by his own behaviour) made the whole world his enemy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुःशासन, दुरात्म राधेय, दुष्टात्म शकुनि, दुर्मति चित्रसेन मत्तु इडी जगत्तिगे मुळ्ळिनंतिद्द शल्यरु निन्न मंत्रिगळागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य दुःशासनो मन्त्री राधेयश्च दुरात्मवान्।  
@@ -833,6 +948,11 @@ Thy son had Duhshasana for his counsellor, and the wicked-souled son of Radha, a
 <details><summary>Ganguli</summary>
 
 Thy son, O Bharata, did not obey the words of Bhishma, the reverend chief of the Kurus, of Gandhari and Vidura, of Drona, O king, of Kripa the son of Sharadvata, of the mighty-armed Krishna, of the intelligent Narada, of many other rishis, and of Vyasa himself of immeasurable energy. Though possessed of prowess, thy son was of little intelligence, proud, always desirous of battle, wicked, ungovernable, and discontented.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! कुरुवृद्ध भीष्म, गांधारी, मत्तु विदुरर मातिनंतॆ निन्न पुत्रनु नडॆदुकॊळ्ळलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -937,6 +1057,11 @@ Thou art possessed of learning and intelligence and art always truthful. They th
 For this the Kshatriya order has been exterminated and the fame of thy foes enhanced. Thou hadst occupied the position of an umpire, but thou didst not utter one word of salutary advise. Unfitted as thou wert for the task, thou didst not hold the scales evenly. Every person should, at the outset, adopt such a beneficial line of action that he may not have, in the end, to repent for something already done by him. Through affection for thy son, O monarch, thou didst what was agreeable to Duryodhana. Thou art obliged to repent for that now. It behoveth thee, however not to give way to grief. The man whose eyes are directed towards only the honey without being once directed to the fall, meets with destruction through his covetousness for honey.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू युद्धमाडबेकॆंदु हेळुत्तिद्दने हॊरतु उत्तमवागि याव धर्माचरणॆयन्नू अवनु माडलिल्ल. अवनु सर्व क्षत्रियरन्नू विनाशगॊळिसिदनु मत्तु शत्रुगळ यशस्सन्नु वर्धिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न धर्मः सत्कृतः कश्चित् तव पुत्रेण मारिष।  
@@ -956,6 +1081,11 @@ For this the Kshatriya order has been exterminated and the fame of thy foes enha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु मध्यस्थनागिद्दरू तक्कुदाद याव मातुगळन्नू आडलिल्ल. नीनु दुर्धरनागिद्दॆ. आदरू नीनु तक्कडियंतॆ समनागिरलिल्ल. ऒंदे कडॆ भारवन्नु हॆच्चिसिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -980,6 +1110,11 @@ For this the Kshatriya order has been exterminated and the fame of thy foes enha
 <details><summary>Ganguli</summary>
 
 Such a man is obliged to repent even like thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नडॆदुहोद नंतर पश्चात्ताप पडबेकागदंतॆ, मनुष्यनु मॊदले योग्यरीतियल्लि वर्तिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1008,6 +1143,11 @@ Such a man is obliged to repent even like thee.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! पुत्रन मेलिन व्यामोहदिंद नीनु अवनिगॆ प्रियवागुवंतॆ माडिकॊंडु बंदॆ. ईग पश्चात्ताप पडुव कालवु बंदिदॆ. नीनु शोकिसबारदु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रगृद्ध्या त्वया राजन् प्रियं तस्य चिकीर्षितम्।  
@@ -1031,6 +1171,11 @@ Such a man is obliged to repent even like thee.
 <details><summary>Ganguli</summary>
 
 The man who indulges in grief never wins wealth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मधुविन आसॆयिंद केवल मधुवन्नु नोडिकॊंडु कॆळगिरुव प्रपातवन्नु काणदे भ्रष्टनादवनंतॆ नीनु ईग शोकिसुत्तिरुवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1064,6 +1209,11 @@ The man who indulges in grief never wins wealth.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शोकिसुवुदरिंद याव फलवू दॊरकुवुदिल्ल. शोकिसुववनिगॆ सुखवू इल्ल. शोकिसुववनिगॆ संपत्तु दॊरकुवुदिल्ल. शोकिसिदरॆ परम गतियू दॊरकुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थान्न शोचन् प्राप्नोति न शोचन् विन्दते फलम्।  
@@ -1094,6 +1244,11 @@ The man who indulges in grief never wins wealth.
 By grieving one loses the fruits one desires. Grief is again an obstacle to the acquisition of objects dear to us. The man who gives way to grief loses even his salvation. The man who shrouds a burning coal within the folds of his attire and is burnt by the fire that is kindled by it, would be pronounced a fool if he grieves for his injuries.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बॆंकियन्नु ताने हॊत्तिसि, बट्टॆयल्लि अदन्नु कट्टिकॊंडु, अदु प्रज्वलिसि तन्नन्ने सुडुवाग परिताप पडुववनु खंडितवागियू पंडितनॆंदॆनिसिकॊळ्ळुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयमुत्पादयित्वाग्निं वस्त्रेण परिवेष्टयन् ।  
@@ -1119,6 +1274,11 @@ By grieving one loses the fruits one desires. Grief is again an obstacle to the 
 Thyself, with thy son, hadst, with your words, fanned the Partha-fire, and with your covetousness acting as clarified butter caused that fire to blaze forth, into consuming flames. When that fire thus blazed forth thy sons fell into it like insects. It behoveth thee not, however, to grieve for them now that they have all been burnt in the fire of the enemy’s arrow. The tear-stained face, O king, which thou bearest now is not approved by the scriptures or praised by the wise. These tears, like sparks of fire, burn the dead for whom they are shed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीने निन्न मक्कळॊंदिगॆ कठोर मातॆंब गाळियन्नु बीसि, लोभवॆंब तुप्पवन्नु सुरिदु पार्थनॆंब अग्नियन्नु प्रज्वलिसिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वयैव ससुतेनायं वाक्यवायुसमीरितः ।  
@@ -1139,6 +1299,11 @@ Thyself, with thy son, hadst, with your words, fanned the Partha-fire, and with 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उरियुत्तिरुव आ अग्नियल्लि शलभगळंतॆ निन्न पुत्ररु बीळलु, केशवनॆंब ज्वालॆयु अवरन्नु सुट्टुहाकितु. अदर कुरितु नीनु शोकिसुवुदु सरियल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् समिद्धे पतिताः शलभा इव ते सुताः।  
@@ -1158,6 +1323,11 @@ Thyself, with thy son, hadst, with your words, fanned the Partha-fire, and with 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! कण्णीरु बिद्दु कलुषवाद मुखवु अशास्त्रवादुदु. पंडितरु इदन्नु प्रशंसिसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1188,6 +1358,11 @@ Thyself, with thy son, hadst, with your words, fanned the Partha-fire, and with 
 <details><summary>Ganguli</summary>
 
 Kill thy grief with thy intelligence, and bear thyself up with the strength of thy own self!’
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कण्णीरु बॆंकिय किडिगळंतॆ मनुष्यरन्नु सुडुत्तदॆ. आदुदरिंद बुद्धियिंद मनस्सन्नु गॆल्लु! निन्नन्नु नीने स्थिरगॊळिसिको!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1225,6 +1400,11 @@ Kill thy grief with thy intelligence, and bear thyself up with the strength of t
 Thus was the king comforted by the high-souled Sanjaya. Vidura then, O scorcher of foes, once again addressed the king, displaying great intelligence."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म संजयनु हीगॆ अवनन्नु संतविसलु परंतप विदुरनु ई बुद्धिपूर्वक मातुगळन्नाडिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमाश्वासितस्तेन संजयेन महात्मना ।  
@@ -1234,6 +1414,11 @@ Thus was the king comforted by the high-souled Sanjaya. Vidura then, O scorcher 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ शत्रुओंको संताप देनेवाले जनमेजय! महात्मा संजयने जब इस प्रकार राजा धृतराष्ट्रको आश्वासन दिया, तब विदुरजीने भी पुनः सान्त्वना देते हुए उनसे यह विचारपूर्ण वचन कहा॥४४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि स्त्रीपर्वदल्लि विशोकपर्वदल्लि धृतराष्ट्रशोककरण ऎन्नुव ऒंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

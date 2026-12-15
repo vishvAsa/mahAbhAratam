@@ -14,6 +14,11 @@ title_full = "363 उञ्छ एवं शिलवृत्तिसे स�
 
 उञ्छ एवं शिलवृत्तिसे सिद्ध हुए पुरुषकी दिव्य गति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+उंच मत्तु शिलवृत्तियिंद पुरुषनु सिद्धनागि दिव्यगतियन्नु पडॆदुदु (1-6).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "363 उञ्छ एवं शिलवृत्तिसे स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यनु हेळिदनु: “इवनु अनिलसख अग्निदेवनल्ल. असुरनू अल्ल. पन्नगनू अल्ल. उंचवृत्तिव्रतदिंद सिद्धियन्नु पडॆद ई मुनियु नन्न मूलकवागि दिवक्कॆ होदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -56,6 +66,11 @@ _सूर्यदेवने कहा—_ से न तो वायुक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई विप्रनु कंद-मूल-फलगळन्ने आहारवन्नागि तिन्नुत्तिद्दनु. ऒणगिद ऎलॆगळन्नु तिन्नुत्तिद्दनु. एकाग्रचित्तनागि केवल नीरन्ने कुडियुत्ता मत्तु गाळियन्ने सेविसुत्ता इरुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष मूलफलाहारः शीर्णपर्णाशनस्तथा ।  
@@ -76,6 +91,11 @@ _सूर्यदेवने कहा—_ से न तो वायुक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई विप्रनु संहितॆय मंत्रगळ मूलक ऋचनन्नु स्तोत्रमाडिदनु. स्वर्गलोकवन्नु पडॆयलु सततवागि प्रयत्निसि इवनु ईग स्वर्गक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवश्चानेन विप्रेण संहिताभिरभिष्टुतः ।  
@@ -95,6 +115,13 @@ _सूर्यदेवने कहा—_ से न तो वायुक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भुजंगम! ई विप्रनु अधीरनू अनाकांक्षियू आगिद्दनु. नित्यवू उंचशिलवृत्ति[^bmr_12_351_351_1]यिंद प्राप्तवाद अन्नदिंदले जीवनवन्नु निर्वहिसुत्तिद्दनु. सर्वभूतहितरतनागिद्दनु.
+
+[^bmr_12_351_351_1]: हॊलद कॊयिलादनंतर कॆळगॆ बिद्दिरुव काळुगळन्ने आरिसिकॊंडु तिन्नुवुदु (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +156,11 @@ _सूर्यदेवने कहा—_ से न तो वायुक�
 "Surya said, 'This Being is not the god of fire, he is not an Asura. Nor is he a Naga. He is a Brahmana who has attained to heaven in consequence of his having been crowned with success in the observance of the vow called Unccha. This person had subsisted upon fruits and roots and upon the fallen leaves of trees. He had sometimes subsisted upon water, and sometimes upon air alone, passing his days with concentrated soul. The deity Mahadeva had been gratified by him with constant recitation of the Samhitas. He had endeavoured to accomplish those acts that lead to heaven. Through the merits of those acts he hath now attained to heaven. Without wealth and without desire of any kind, he had observed the vow called Unccha in the matter of his sustenance. This learned Brahmana, ye Nagas, had been devoted to the good of all creatures. Neither deities, nor Gandharvas, nor Asuras, nor Nagas, can be regarded as superior to those creatures that attain to this excellent end of coming into the solar disc?--Even such, O regenerate one, was the wonderful incident that I beheld on that occasion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंतह उंचवृत्तिव्रतधारिगळु पडॆयुव उत्तम गतियन्नु देवतॆगळागली, गंधर्वरागली, असुररागली, पन्नगरागली पडॆदुकॊळ्ळलाररु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि देवा न गन्धर्वा नासुरा न च पन्नगाः।  
@@ -157,6 +189,11 @@ That Brahmana, who was crowned with success by the observance of the Unccha vow 
 [^g12_12_363_1_n1]: It has been explained in the previous sections that the Unccha vow consists in subsisting on grains picked up from the fields after the corn has been reaped and taken away by the owners. It is a most difficult vow to observe. The merit attaching to it is, therefore, very great.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नागनु हेळिदनु: “द्विज! ब्रह्मन्! अल्लि नानु ई विधवाद आश्चर्यवन्नु नोडिदॆनु. आ संसिद्ध मनुष्यनु सिद्धर गतियन्नु पडॆदु सूर्यनॊडनॆ सेरिकॊंडु पृथ्वियन्नु सुत्तुत्तिद्दानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदेवंविधं दृष्टमाश्चर्यं तत्र मे द्विज।  
@@ -167,6 +204,11 @@ That Brahmana, who was crowned with success by the observance of the Unccha vow 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 विप्रवर! सूर्यमण्डलमें मुझे यह ऐसा ही आश्चर्य दिखायी दिया था कि उञ्छवृत्तिसे सिद्ध हुआ वह मनुष्य इच्छानुसार सिद्ध-गतिको प्राप्त हुआ। ब्रह्मन्! अब वह सूर्यके साथ रहकर समूची पृथ्वीकी परिक्रमा करता है॥६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि उंचवृत्युपाख्यान ऎन्नुव मुन्नूराऐवत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

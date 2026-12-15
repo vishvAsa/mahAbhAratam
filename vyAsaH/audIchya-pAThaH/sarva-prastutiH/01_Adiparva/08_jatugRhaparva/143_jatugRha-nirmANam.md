@@ -18,6 +18,11 @@ title_full = "143 दुर्योधनके आदेशसे पुरो
 
 दुर्योधनके आदेशसे पुरोचनका वारणावत नगरमें लाक्षागृह बनाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुर्योधननु पुरोचननन्नु करॆयिसि गौप्यवागि अरगिन मनॆयन्नु निर्मिसि पांडवरन्नु अदरॊडनॆ सुडलु आदेशवन्नु नीडुवुदु (1-17), अरगिन मनॆय निर्माण (18-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -46,6 +51,17 @@ title_full = "143 दुर्योधनके आदेशसे पुरो
 "Vaisampayana said, 'The wicked Duryodhana became very pleased when the king, O Bharata, had said so unto Pandavas. And, O bull of Bharata's race, Duryodhana, then, summoning his counsellor, Purochana in private, took hold of his right hand and said, 'O Purochana, this world, so full of wealth, is mine. But it is thine equally with me. It behoveth thee, therefore, to protect it. I have no more trustworthy counsellor than thee with whom to consult. Therefore, O sire, keep my counsel and exterminate my foes by a clever device. O, do as I bid thee. The Pandavas have, by Dhritarashtra, been sent to Varanavata, where they will, at Dhritarashtra's command, enjoy themselves during the festivities. Do that by which thou mayest this very day reach Varanavata in a car drawn by swift mules. Repairing thither, cause thou to be erected a quadrangular palace in the neighbourhood of the arsenal, rich in the materials and furniture, and guard thou the mansion well (with prying eyes). And use thou (in erecting that house) hemp and resin and all other inflammable materials that are procurable. And mixing a little earth with clarified butter and oil and fat and a large quantity of lac, make thou a plaster for lining the walls, and scatter thou all around that house hemp and oil and clarified butter and lac and wood in such a way that the Pandavas, or any others, may not, even with scrutiny behold them there or conclude the house to be an inflammable one. And having erected such mansion, cause thou the Pandavas, after worshipping them with great reverence, to dwell in it with Kunti and all their friends. And place thou there seats and conveyances and beds, all of the best workmanship, for the Pandavas, so that Dhritarashtra may have no reason to complain. Thou must also so manage it all that none of Varanavata may know anything till the end we have in view is accomplished. And assuring thyself that the Pandavas are sleeping within in confidence and without fear, thou must then set fire to that mansion beginning at the outer door. The Pandavas thereupon must be burnt to death, but the people will say that they have been burnt in (an accidental) conflagration of their house.
 
 "Saying, 'So be it' unto the Kuru prince, Purochana repaired to Varanavata in a car drawn by fleet mules. And going thither, O king, without loss of time, obedient to the instructions of Duryodhana, did everything that the prince had bid him do."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजनु महात्म पांडवनिगॆ ई रीति हेळिद्दुदरिंद दुरात्म दुर्योधननु बहळ हर्षगॊंडनु.
+
+भरतर्षभ! अवनु तन्न सचिव पुरोचननन्नु एकांतदल्लि करॆदु अवन बलगैयन्नु हिडिदु ई मातुगळन्नाडिदनु:
+
+“पुरोचन! वसुसंपूर्ण ई वसुंधरॆयु नन्नवळादहागॆ! नन्नवळाद अवळन्नु निनगू कॊट्टिद्देनॆ. अवळन्नु रक्षिसबेकु.
+
+निन्नल्लिद्दष्टु विश्वासवु ननगॆ बेरॆ यारल्लियू इल्ल. ननगॆ ई सहायवन्नु माडिदॆयॆंदरॆ निनगॆ मंत्रित्ववन्नु नीडुव भरवसॆ कॊडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -101,6 +117,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गॆळॆय! ई समालोचनॆयन्नु गौप्यवागिडु. निन्न निपुण उपायगळिंद नन्न प्रतिद्वंदिगळन्नु नाशगॊळिसु. नानु हेळिद हागॆ माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संरक्ष तात मन्त्रं च सपत्नांश्च ममोद्धर।  
@@ -137,6 +158,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु पांडवरन्नु वारणावतक्कॆ कळुहिसुत्तिद्दानॆ. धृतराष्ट्रन आदेशदंतॆ अवरु अल्लि उत्सवदल्लि विहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवा धृतराष्ट्रेण प्रेषिता वारणावतम्।  
@@ -156,6 +182,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु इंदे वेगवागि ओडुव रासभगळ गाडियल्लि वारणावतवन्नु सेरि नानु हेळिद हागॆ माडु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -182,6 +213,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि होगि आयुधागारद बळियल्लिये परमसंवृत नाल्कु कोणॆगळन्नुळ्ळ बॆलॆबाळुव गृहवॊंदन्नु निर्मिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र गत्वा चतुःशालं गृहं परमसंवृतम्।  
@@ -206,6 +242,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शण-सर्जर मॊदलाद मत्तु अग्नियल्लि सुट्टुहोगबल्लंतह ऎल्ल वस्तुगळन्नू बळसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -232,6 +273,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवुगळन्नु तैल, अरगु मत्तु तुप्पगळिंद मण्णिनल्लि सेरिसि गोडॆगळिगॆ लेपिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्पिस्तैलवसाभिश्च लाक्षया चाप्यनल्पया ।  
@@ -255,6 +301,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हॆच्चिन प्रमाणदल्लि सॆणबु, बिदिरु, तुप्प, मर, मत्तु मरद पुडियन्नु सेरिसबेकु. आदरॆ पांडवरु परीक्षिसिदरू अवरिगॆ शंकॆयुंटागबारद हागिरबेकु. अथवा बेरॆ यारिगू इदॊंदु अग्निय शल्यंत्रवॆंदु तिळियबारदु.
+
+ई रीति मनॆयन्नु निर्मिसि, अवरन्नु सत्करिसि पांडवरु सखीमेळदॊंदिगॆ अल्लि वासिसलु कुंतियन्नु आग्रहिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +345,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न तंदॆगॆ तृप्तिकॊडुवष्टु अल्लि पांडवरिगागि आसनगळ, हासिगॆगळ, मंचगळ, मत्तु वाहनगळ व्यवस्थॆयागबेकु.
+
+वारणावत नगरियल्लि अवरु, नम्म समयवु बरुववरॆगॆ, यावुदे रीतिय संशयवन्नू हॊंददे विश्रांतिपडॆयुत्तिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसनानि च दिव्यानि यानानि शयनानि च।  
@@ -319,6 +379,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरिगॆ बरुव अपायद याव शंकॆयू इल्ल ऎंदु निश्चयमाडिकॊंड नंतर अवरु निर्भयरागि मलगिकॊंडिद्दाग द्वारदल्लिये बॆंकियन्नु हाकि हॊत्तिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञात्वा च तान् सुविश्वस्ताञ्शयानानकुतोभयान्।  
@@ -338,6 +403,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति बॆंकियल्लि सुट्टु तीरिकॊंडाग पांडवरु अवर मनॆयल्लिये जीवंत सुट्टुहोदरु ऎंदु अवर जनरॆल्लरू तिळिदुकॊळ्ळुत्तारॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +429,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुरोचननु कौरवनिगॆ हागॆये माडुत्तेनॆंदु प्रतिज्ञॆयन्नित्तु कत्तॆय बंडियन्नेरि वारणावत नगरिगॆ हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तथेति प्रतिज्ञाय कौरवाय पुरोचनः।  
@@ -379,6 +454,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! दुर्योधननिगॆ विनीतनागिद्द पुरोचननु बेगनॆ होगि राजपुत्रनु हेळिद हागॆये ऎल्लवन्नू माडिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गत्वा त्वरितं राजन् दुर्योधनमते स्थितः।  
@@ -388,6 +468,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! पुरोचन दुर्योधनकी रायके अनुसार चलता था। वारणावतमें शीघ्र ही पहुँचकर उसने राजकुमार दुर्योधनके कथनानुसार सब काम पूरा कर लिया॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि जतुगृहदाह पर्वदल्लि पुरोचनोपदेश ऎन्नुव नूरामूवत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

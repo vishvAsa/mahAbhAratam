@@ -20,6 +20,11 @@ title_full = "061 कौरव-पाण्डवोंमें फूट औ�
 
 कौरव-पाण्डवोंमें फूट और युद्ध होनेके वृत्तान्तका सूत्ररूपमें निर्देश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वैशंपायनन कथासारांश (1-40).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "061 कौरव-पाण्डवोंमें फूट औ�
 (Adivansavatarana Parva continued)
 
 "Vaisampayana said, 'Bowing down in the first place to my preceptor with the eight parts of my body touching the ground, with devotion and reverence, and with all my heart, worshipping the whole assembly of Brahmanas and other learned persons, I shall recite in full what I have heard from the high-souled and great Rishi Vyasa, the first of intelligent men in the three worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “मनस्सु, बुद्धि मत्तु समाधि पूर्वक गुरुविगॆ नमस्करिसि इल्लिरुव सर्व द्विज-विदुषिगळन्नु संपूजिसि, सर्वलोकविशृत धीमंत अमिततेजस महर्षि व्यासनिंद केळिदुदॆल्लवन्नू संपूर्णवागि हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _वैशम्पायनजीने कहा—_ राजन्! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई भारतद कथॆयन्नु केळलु पात्रनागिरुव निनगॆ गुरुविन आदेश मत्तु प्रोत्साहगळिंद इदन्नु हेळलु तुंबा उत्सुकनागिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -118,6 +133,13 @@ And having got it within thy reach, O monarch, thou also art a fit person to hea
 "On the death of their father those heroes (the Pandavas) came to their own home. And within a short time they became well-versed in archery.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कुरुपांडवर मध्यॆ भेदवु हेगॆ उंटायितु मत्तु हेगॆ राज्यक्कोस्कर द्यूत-वनवासगळादवु ऎन्नुवुदन्नु केळु.
+
+भरतर्षभ! नीनु केळिदंतॆ पृथ्विक्षयकारक युद्धवु हेगॆ नडॆयितु ऎन्नुवुदन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन् यथा भेदः कुरुपाण्डवयोरभूत्।  
@@ -145,6 +167,11 @@ And having got it within thy reach, O monarch, thou also art a fit person to hea
 And the Kurus beholding the Pandavas gifted with physical strength, energy, and power of mind, popular also with the citizens, and blessed with good fortune, became very jealous.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆय मरणद बळिक आ वीररु वनदिंद तम्म अरमनॆगॆ आगमिसि स्वल्पवे समयदल्लि वेद-धनुर्विध्या विद्वांसरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृते पितरि ते वीरा वनादेत्य स्वमन्दिरम्।  
@@ -169,6 +196,11 @@ And the Kurus beholding the Pandavas gifted with physical strength, energy, and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्रीयशोभृत, रूपवीर्यज, संपन्न, मत्तु पौरसम्मत पांडवरन्नु नोडि कौरवरु असूयॆगॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +236,11 @@ And the Kurus beholding the Pandavas gifted with physical strength, energy, and 
 <details><summary>Ganguli</summary>
 
 Then the crookedminded Duryodhana, and Karna, with (the former's uncle) the son of Suvala began to persecute them and devise means for their exile.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्रूर दुर्योधननु कर्ण-सौबलरॊडगूडि अवरन्नु निग्रहिसलु मत्तु निर्वासरन्नागि माडलु विविध योजनॆगळन्नु नडॆसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -261,6 +298,13 @@ Then the wicked Duryodhana, guided by the counsels of Sakuni (his maternal uncle
 The wicked son of Dhritarashtra gave poison to Bhima, but Bhima of the stomach of the wolf digested the poison with the food.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रन पापिष्ट मक्कळु भीमनिगॆ विषवन्नित्तरु. आदरॆ आ वीर वृकोदरनु अदन्नु जीर्णिसि सहिसिकॊंडनु. [^bmr_01_055_55_1]
+
+[^bmr_01_055_55_1]: नीलकंठीयदल्लि इदक्कॆ मॊदलु ई अधिक श्लोकविदॆ: ततो दुर्योधनः शूरः कुलिंगस्य मते स्थितः। पांडवान् विविधोपायै राज्यहेतोरपीडयत्।। अर्थात् कुलिंग शकुनिय अभिप्रायदंतॆये नडॆदुकॊळ्ळुत्तिद्द शूर दुर्योधननु राज्यद कारणक्कागि पांडवरन्नु विविध उपायगळिंद पीडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददावथ विषं पापो भीमाय धृतराष्ट्रजः।  
@@ -297,6 +341,11 @@ The wicked son of Dhritarashtra gave poison to Bhima, but Bhima of the stomach o
 Then the wretch again tied the sleeping Bhima on the margin of the Ganges and, casting him into the water, went away.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुनः प्रमाणकोटियल्लि मलगिद्द भीम वृकोदरनन्नु कट्टि गंगॆय नीरिनल्लि हाकि पुरक्कॆ तॆरळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रमाणकोट्यां संसुप्तं पुनर्बद्ध्वा वृकोदरम्।  
@@ -330,6 +379,11 @@ Then the wretch again tied the sleeping Bhima on the margin of the Ganges and, c
 <details><summary>Ganguli</summary>
 
 But when Bhimasena of strong arms, the son of Kunti woke, he tore the strings with which he had been tied and came up, his pains all gone. And while asleep and in the water black snakes of virulent poison bit him in every part of his body.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! ऎच्चॆत्त कौंतेय भीमसेननु कट्टन्नु हरिदु नीरिनिंद मेलॆद्दु तन्न व्यथॆयन्नु होगलाडिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -368,6 +422,11 @@ But when Bhimasena of strong arms, the son of Kunti woke, he tore the strings wi
 But that slayer of foes did not still perish.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निद्दॆयल्लिद्दाग सर्व देहांगगळन्नु महाविषभरित कृष्णसर्पगळु कच्चिद्दरू आ शत्रुहनु सायलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आशीविषैः कृष्णसर्पैः सुप्तं चैनमदंशयत्।  
@@ -397,6 +456,11 @@ But that slayer of foes did not still perish.
 <details><summary>Ganguli</summary>
 
 And in all those persecutions of the Pandavas by their cousins, the Kurus, the high-minded Vidura attentively engaged himself neutralising those evil designs and rescuing the persecuted ones.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महामति विदुरनु अवरु कष्टदल्लिद्दागलॆल्ला अवर हितवन्ने बयसि अवरन्नु उळिसुव योजनॆगळन्नु माडुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -434,6 +498,11 @@ And in all those persecutions of the Pandavas by their cousins, the Kurus, the h
 And as Sakra from the heavens keeps in happiness the world of men, so did Vidura always keep the Pandavas from evil.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वर्गदल्लि इंद्रनु जीवलोकगळिगॆ सुखवन्नु तरुव हागॆ विदुरनु नित्यवू पांडवर सुखवन्नु बयसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वर्गस्थो जीवलोकस्य यथा शक्रः सुखावहः।  
@@ -459,6 +528,11 @@ And as Sakra from the heavens keeps in happiness the world of men, so did Vidura
 <details><summary>Ganguli</summary>
 
 "When Duryodhana, with various means, both secret and open, found himself incapable of destroying the Pandavas who were protected by the fates and kept alive for grave future purposes (such as the extermination of the Kuru race), then called together his counsellors consisting of Vrisha (Karna), Duhsasana and others, and with the knowledge of Dhritarashtra caused a house of lac to be constructed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दैवभाव्यद रक्षणॆगॊळगागिद्द अवरन्नु विविध गौप्य अथवा बाह्य उपायगळिंदलू कॊल्ललु कौरवरिगॆ साध्यवागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -569,6 +643,13 @@ And king Dhritarashtra, from affection for his children, and prompted by the des
 'The sons of Kunti reached the town of Varanavata and lived there with their mother. And, agreeably to the command of Dhritarashtra, those illustrious slayers of all enemies lived in the palace of lac, while in that town. And they lived in that place for one year, protecting themselves from Purochana very wakefully. And causing a subterranean passage to be constructed, acting according to the directions of Vidura, they set fire to that house of lac and burnt Purochana (their enemy and the spy of Duryodhana) to death. Those slayers of all enemies, anxious with fear, then fled with their mother. In the woods beside a fountain they saw a Rakshasa. But, alarmed at the risk they ran of exposure by such an act the Pandavas fled in the darkness, out of fear from the sons of Dhritarashtra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग वृष (कर्ण), दुःशासन मॊदलाद सचिवरु समालोचिसि धृतराष्ट्रन अनुज्ञॆयन्नु पडॆदु ऒंदु जतुगृह निर्माणक्कॆ आज्ञॆयित्तरु. अमितौजस पांडवरु अल्लि वासिसुवंतॆ एर्पडिसिदरु मत्तु अवरिगॆ स्वल्पवू अनुमानबारद हागॆ अवरॊंदिगॆ पुनः आ मनॆयन्नु बॆंकिहच्चि सुट्टुहाकिदरु. [^bmr_01_055_55_2]
+
+[^bmr_01_055_55_2]: नीलकंठीयदल्लि जतुगृहविषयक बेरॆये श्लोकगळिवॆ: सुतप्रियैषी तान्राजा पांडवानंबिकासुतः। ततो विवासयामास राज्यभोगबुभुक्षयः।। ते प्रातिष्ठंत सहिता नगरान्नागसाह्वयात्। प्रस्थाने चाभवन्मंत्री क्षत्ता तेषां महात्मनाम्।। तेन मुक्ता जतुगृहान्निशीथॆ प्राद्रवन्वनम्। ततः संप्राप्य कौंतेया नगरं वारणावतम्।। न्यवसंत महात्मानो मात्रा सह परंतपा। धृतराष्ट्रेण चाज्ञप्ता उषिता जातुषे गृहे।। पुरोचनाद्रक्षमाणाः संवत्सरमतंद्रिताः। सुरुंगां कारयित्वा तु विदुरेण प्रचोदिताः।। आदीप्य जातुषं वेश्म दग्ध्वा चैव पुरोचनम्। प्राद्रवन् भयसंविग्ना मात्रसह परंतपाः।। अर्थात्: मगन प्रियैषियागिद्द राजा अंबिकासुत धृतराष्ट्रनु राज्यभोगद आसॆयिंद पांडवरु वारणावतदल्लि वासिसुवंतॆ आदेशवित्तनु. तायियॊंदिगॆ पांडवरु हस्तिनापुरदिंद हॊरटाग विदुरनु आ महात्मरिगॆ सलहॆयन्नित्तनु. अदे सलहॆयिंदागि अवरु रात्रियल्लि पलायनगैदु जतुगृहदिंद मुक्तरादरु. धृतराष्ट्रन आज्ञॆयंतॆ आ महात्म परंतप कौंतेयरु वारणावत नगरवन्नु तलुपि जतुगृहदल्लि वासिसतॊडगिदरु. पुरोचनन रक्षणॆयल्लि ऒंदु वर्ष अल्लि वासिसुत्तिद्द आ क्रियाशीलरु विदुरन सूचनॆयन्नु ऒंदु सुरंगवन्नु तोडिसि, पुरोचननॊंदिगॆ आ जतुगृहवन्नु सुट्टु भयसंविग्नराद आ परंतपरु तायियॊंदिगॆ ओडिहोदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सम्प्राप्य कौन्तेया नगरं वारणावतम् ॥ २० ॥  
@@ -618,6 +699,15 @@ And king Dhritarashtra, from affection for his children, and prompted by the des
 <details><summary>Ganguli</summary>
 
 It was here that Bhima gained Hidimva (the sister of the Rakshasa he slew) for a wife, and it was of her that Ghatotkacha was born.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विदुरन मातिनंतॆ अल्लि ऒंदु कणिवॆयन्नु अगॆयलागित्तु मत्तु अदर सहायदिंद अवरु अदृष्ठवशात् आ भयदिंद मुक्तरादरु.
+
+नंतर आ महावनदल्लि भुवियल्ले भीमपराक्रमि कृद्ध भीमसेननु हिडिंब ऎंब हॆसरिन घोर राक्षसनन्नु संहरिसिदनु.
+
+आ परंतप वीररु ऎल्लर ऒप्पिगॆयंतॆ एकचक्र नगरिगॆ होगि अल्लि ब्राह्मण रूप धरिसि तायियॊंदिगिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -708,6 +798,11 @@ And those bulls among men dwelt in that town in the house of a Brahmana for some
 And it was here that Bhima of mighty arms came upon a hungry and mighty and man-eating Rakshasa of the name of Vaka. And Bhima, the son of Pandu, that tiger among men, slew him speedily with the strength of his arms and made the citizens safe and free from fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि आ ब्राह्मणनिगोस्कर महाबल बकनन्नु संहरिसि ब्राह्मणर सहित पांचालनगरिगॆ होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राससाद क्षुधितं पुरुषादं वृकोदरः।  
@@ -765,6 +860,13 @@ Then they heard of Krishna (the princess of Panchala) having become disposed to 
 And having obtained Draupadi (as their common wife) they then dwelt there for a year. And after they became known, those chastisers of all enemies went back to Hastinapura.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवरु द्रौपदियन्नु पडॆदु ऒंदु वर्षपर्यंत अल्लिये वासिसिदरु. तम्म गुरुतु तिळिद नंतर अरिंदम पांडवरु हस्तिनापुरक्कॆ हिंदिरुगिदरु. [^bmr_01_055_55_3]
+
+[^bmr_01_055_55_3]: नीलकंठीयदल्लि इदक्कॆ मॊदलु हिडिंबवध, बकवध मत्तु द्रौपदी स्वयंवरगळ कुरितु बेरॆये श्लोकगळिवॆ: ददृशुर्दारुणं रक्षो हिडिंबं वननिर्झरे। हत्वा च तं राक्षसेंद्रं भीताः समवबोधनात्।। निशि संप्राद्रवन् पार्था धार्तराष्ट्रभयार्दिताः। प्राप्ता हिडिंबा भीमेन यत्र जातो घटोत्कचः।। एकचक्रां ततो गत्वा पांडवाः संशितव्रताः। वेदाध्ययनसंपन्नास्तेऽभवन् ब्रह्मचारिणः।। ते तत्र नियताः कालं कंचिदूषुर्नरर्षभाः। मात्रा सहैकचक्रायां ब्राह्मणस्य निवेशने।। तत्राससाद क्षुधितं पुरुषादं वृकोदरः। भीमसेनो महाबाहुर्बकं नाम महाबलम्।। तं चापि पुरुषव्याघ्रो बाहुवीर्येण पांडवः। निहत्य तरसा वीरो नागरान् पर्यसांत्वयत्।। ततस्ते शुशृवुः कृष्णां पंचालेषु स्वयंवरं। शृत्वा चैवाभ्यगच्छंत गत्वा चैवालभंत ताम्।। अर्थात्: वननिर्झरदल्लि अवरु हिडिंबनॆंब दारुण राक्षसनन्नु नोडिदरु. धार्तराष्ट्रन भयदिंदाग तम्म इरवु इतररिगॆ तिळियबारदॆंदु पार्थरु रात्रियल्लिये अल्लिंद ओडिदरु. अदे समयदल्लि भीमनिगॆ हिडिंबॆयु दॊरकि, घटोत्कचन जन्मवायितु. संशितव्रत पांडवरु एकचक्रनगरिगॆ होगि वेदाध्ययन संपन्न ब्रह्मचारिगळादरु. मातॆय सहित आ नरर्षभरु एकचक्रद ओर्व ब्राह्मणन निवेशनदल्लि स्वल्प काल वासिसिदरु. अल्लिये महाबाहु वृकोदर भीमसेननु क्रूर नरभक्षक म्ाबलि बकनॆंब हॆसरिन राक्षसन बळिहोदनु. अवनन्नू कूड पुरुषव्याघ्र पांडवनु बाहुवीर्यदिंद अवनन्नु कॊंदु नागरिकरिगॆ समाधानवन्नित्तनु. अनंतर अवरु पंचालर राजकुमारि कृष्णॆय स्वयंवरद कुरितु केळिदरु. केळि अल्लिगॆ होगि अवळन्नु पडॆदुकॊंडरु कूड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते शुश्रुवुः कृष्णां पञ्चालेषु स्वयंवराम्।  
@@ -812,6 +914,21 @@ And having obtained Draupadi (as their common wife) they then dwelt there for a 
 <details><summary>Ganguli</summary>
 
 And they were then told by king Dhritarashtra and the son of Santanu (Bhishma) as follows: 'In order, O dear ones, dissensions may not take place between you and your cousins, we have settled that Khandavaprastha should be your abode. Therefore, go ye, casting off all jealousy, to Khandavaprastha which contains many towns served by many broad roads, for dwelling there.' And accordingly the Pandavas went, with all their friends and followers, to Khandavaprastha taking with them many jewels and precious stones. And the sons of Pritha dwelt there for many years. And they brought, by force of arms, many a prince under their subjection. And thus, setting their hearts on virtue and firmly adhering to truth, unruffled by affluence, calm in deportment, and putting down numerous evils, the Pandavas gradually rose to power.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवरिगॆ राज धृतराष्ट्र मत्तु शांतनव भीष्मरु हेळिदरु: “मक्कळे! नीवु मत्तु निम्म भ्रातृगळ मध्यॆ यावुदे रीतिय ऒडकु उंटागबारदॆंदु नावु खांडवप्रस्थवु निमगिरलि ऎंदु योचिसिद्देवॆ.
+
+आदुदरिंद हिंदिन असूयॆगळन्नॆल्ल त्यजिसि हलवारु जनपद महापथगळिंद कूडिद खांडवप्रस्थदल्लि वासमाडि.” [^bmr_01_055_55_4]
+
+[^bmr_01_055_55_4]: गतमत्सराः ऎंब पाठांतरविदॆ (नीलकंठ).
+
+ई वचनदंतॆ अवरु ऎल्ल सुहृज्जनरॊडगूडि हलवारु रत्नगळॊंदिगॆ खांडवप्रस्थ नगरिगॆ होदरु.
+
+राजन्! अल्लि अवरु हलवारु वर्षगळु वासिसिदरु मत्तु तम्म शस्त्रप्रतापदिंद अन्य महीक्षितरन्नु वशपडिसिकॊंडरु.
+
+ई रीति आ सत्यव्रतपरायणरु धर्मप्रधानरागिद्दु, सिट्टिगेळदे, शांतरागि अहितगळन्नु तुळिदु राज्यवाळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -873,6 +990,11 @@ And they were then told by king Dhritarashtra and the son of Santanu (Bhishma) a
 And Bhima of great reputation subjugated the East, the heroic Arjuna, the North, Nakula, the West; Sahadeva that slayer of all hostile heroes, the South. And this having been done, their domination was spread over the whole world. And with the five Pandavas, each like unto the Sun, the Earth looked as if she had six Suns.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबल भीमसेननु पश्चिम दिक्कन्नु जयिसिदनु. वीर अर्जुननु उत्तर दिक्कन्नु, नकुलनु पश्चिमवन्नु, मत्तु सहदेवनु दक्षिणवन्नु जयिसि, आ परवीररु ई वसुंधरॆयल्लि सर्वरन्नू तम्म वशमाडिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजयद् भीमसेनस्तु दिशं प्राचीं महायशाः ॥ ३७ ॥  
@@ -913,6 +1035,19 @@ And Bhima of great reputation subjugated the East, the heroic Arjuna, the North,
 <details><summary>Ganguli</summary>
 
 "Then, for some reason, Yudhishthira the just, gifted with great energy and prowess, sent his brother Arjuna who was capable of drawing the bow with the left hand, dearer unto him than life itself, into the woods. And Arjuna, that tiger among men, of firm soul, and gifted with every virtue, lived in the woods for eleven years and months.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यनॊंदिगॆ सूर्यसंकाश ऐवरु पांडवरू सेरि आरु सत्यविक्रमि सूर्यरन्नु पृथ्वियु हॊंदिदंतॆ तोरुत्तित्तु.
+
+नंतर यावुदो ऒंदु कारणदिंद धर्मराज युधिष्ठिरनु सहोदर धनंजयनन्नु वनक्कॆ कळुहिसबेकागि बंदितु.
+
+वनदल्लि ऒंदु वर्ष ऒंदु तिंगळु इद्दु अवनु हृषीकेशक्कॆ होगि अल्लिंद ऒम्मॆ द्वारवतिगू होदनु. [^bmr_01_055_55_5] [^bmr_01_055_55_6]
+
+[^bmr_01_055_55_5]: नीलकंठीयदल्लि इदक्कॆ मॊदलु ई अधिक श्लोकगळिवॆ: ततो निमित्ते कस्मिंश्चिद्धर्मराजो युधिष्ठिरः। वनं प्रस्थापयामास तेजस्वी सत्यविक्रमः। प्राणेभ्योऽपि प्रियतरं भ्रातरं सव्यसाचिनिम्।। दक्षिणात्य पाठदल्लि इदर नंतर इन्नॊंदु श्लोकविदॆ: अर्जुनं पुरुषव्याघ्रं स्थिरात्मानां गुणैर्युतं। धैर्यात्सत्याच्च धर्माच्च विजयाच्चाधिकप्रियः। अर्जुनो भ्रातरं ज्येष्ठं नात्यवर्तत जातुचित्।।
+
+[^bmr_01_055_55_6]: दक्षिणात्यपाठदल्लि इदक्कॆ मॊदलु ई अधिक श्लोकविदॆ: तीर्थयात्रां च कृतवान् नागकन्यामवाप्य च। पांडस्य तनयां लब्ध्वा तत्र ताभ्यां सहोषितः।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -970,6 +1105,13 @@ And Bhima of great reputation subjugated the East, the heroic Arjuna, the North,
 And during this period, on a certain occasion, Arjuna went to Krishna in Dwaravati. And Vibhatsu (Arjuna) there obtained for a wife the lotus-eyed and sweet-speeched younger sister of Vasudeva, Subhadra by name. And she became united, in gladness, with Arjuna, the son of Pandu, like Sachi with the great Indra, or Sri with Krishna himself. And then, O best of monarchs, Arjuna, the son of Kunti, with Vasudeva, gratified Agni; the carrier of the sacrificial butter, in the forest of Khandava (by burning the medicinal plants in that woods to cure Agni of his indigestion).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि बीभत्सुवु वासुदेवन अनुजॆ राजीवलोचनॆ, भद्रभाषिणी सुभद्रॆयन्नु पत्नियागि पडॆदनु.
+
+शचियु महेंद्रनॊंदिगॆ मत्तु श्रीयु कृष्णनॊंदिगॆ हेगो हागॆ सुभद्रॆयु पांडव अर्जुननन्नु सेरि संतोषगॊंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (तीर्थयात्रां च कृतवान् नागकन्यामवाप्य च।  
@@ -1008,6 +1150,13 @@ And during this period, on a certain occasion, Arjuna went to Krishna in Dwarava
 <details><summary>Ganguli</summary>
 
 And to Arjuna, assisted as he was by Kesava, the task did not at all appear heavy even as nothing is heavy to Vishnu with immense design and resources in the matter of destroying his enemies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृपसत्तम! नंतर कौंतेय बीभत्सुवु वासुदेवन सहित खांडववन्नु हव्यवाहननिगित्तु अवनन्नु संतृप्तिगॊळिसिदनु.
+
+केशवन सहायदिंद पार्थनिगॆ ई कॆलसवु अतिभारवॆन्निसलिल्ल. याकॆंदरॆ विष्णुविगॆ शत्रुवधॆयु महाकार्यवेनल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1056,6 +1205,11 @@ And to Arjuna, assisted as he was by Kesava, the task did not at all appear heav
 And Agni gave unto the son of Pritha the excellent bow Gandiva and a quiver that was inexhaustible, and a war-chariot bearing the figure of Garuda on its standard. And it was on this occasion that Arjuna relieved the great Asura (Maya) from fear (of being consumed in the fire). And Maya, in gratitude, built (for the Pandavas) a celestial palace decked with every sort of jewels and precious stones.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नियु पार्थनिगॆ उत्तम गांडीव धनस्सु, अक्षय बाणगळुळ्ळ बत्तळिकॆ मत्तु कपिलक्षण रथवन्नु नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थायाग्निर्ददौ चापि गाण्डीवं धनुरुत्तमम् ॥ ४७ ॥  
@@ -1092,6 +1246,11 @@ And Agni gave unto the son of Pritha the excellent bow Gandiva and a quiver that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ समयदल्लि बीभत्सुवु महासुर मयनन्नु रक्षिसिदनु मत्तु अवनु सर्वरत्नसमाचित दिव्य सभॆयॊंदन्नु निर्मिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चकार सभां दिव्यां सर्वरत्नसमाचिताम्।  
@@ -1113,6 +1272,13 @@ And Agni gave unto the son of Pritha the excellent bow Gandiva and a quiver that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मंद मत्तु दुर्मति दुर्योधननु अदन्नु पडॆयलु बयसिदनु. सौबलन सहायदिंद द्यूतदल्लि युधिष्ठिरनन्नु गॆद्दु ऒट्टु हदिमूरु वर्ष वनक्कॆ होगुवंतॆ - हन्नॆरडु वर्ष वनदल्लि मत्तु ऒंदु वर्ष यावुदादरू राष्ट्रदल्लि अज्ञातवास - माडिदनु.
+
+महाराज! हदिनाल्कनॆय वर्ष तम्म आस्तियन्नु हिंदॆ केळिदागलू दॊरॆयदिद्दाग, युद्धवु नडॆयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1158,6 +1324,13 @@ And the wicked Duryodhana, beholding that building, was tempted with the desire 
 "This is the history of the Pandavas who never acted under the influence of evil passions; and this the account, O first of victorious monarchs of the disunion that ended in the loss of their kingdom by the Kurus and the victory of the Pandavas.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग पांडवरु नृप दुर्योधननन्नु कॊंदु राज्यवन्नु हिंदॆ पडॆदरु.
+
+इदे हिंदॆ आ अक्लिष्टकर्मिगळ नडुवॆ नडॆद भेद, राज्यविनाश मत्तु विजयिगळल्लि श्रेष्ठरादवर जय.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नालभन्त महाराज ततो युद्धमवर्तत।  
@@ -1170,6 +1343,11 @@ And the wicked Duryodhana, beholding that building, was tempted with the desire 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज! जब इस प्रकार न्यायपूर्वक माँगनेपर भी उन्हें राज्य नहीं मिला, तब दोनों दलोंमें युद्ध छिड़ गया। फिर तो पाण्डव-वीरोंने क्षत्रियकुलका संहार करके राजा दुर्योधनको भी मार डाला और अपने राज्यको, जिसका अधिकांश भाग उजाड़ हो गया था, पुनः अपने अधिकारमें कर लिया। विजयी वीरोंमें श्रेष्ठ जनमेजय! अनायास महान् कर्म करनेवाले पाण्डवोंका यही पुरातन इतिहास है। इस प्रकार राज्यके विनाशके लिये उनमें फूट पड़ी और युद्धके बाद उन्हें विजय प्राप्त हुई॥५२-५३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आदिवंशावतरण पर्वदल्लि भारतसूत्र ऎन्नुव ऐवत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

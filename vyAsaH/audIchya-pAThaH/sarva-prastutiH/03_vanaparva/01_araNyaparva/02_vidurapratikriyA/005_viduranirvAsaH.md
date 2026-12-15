@@ -20,6 +20,11 @@ title_full = "005 पाण्डवोंका काम्यकवनमे�
 
 पाण्डवोंका काम्यकवनमें प्रवेश और विदुरजीका वहाँ जाकर उनसे मिलना और बातचीत करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+काम्यकदल्लि आगमिसिद विदुरनन्नु संशयिसिद पांडवरु बरमाडिकॊळ्ळुवुदु (1-11). धृतराष्ट्रनिंद त्यक्तनागि निन्न बळि बंदिद्देनॆंदु विदुरनु युधिष्ठिरनिगॆ हेळुवुदु (12-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "005 पाण्डवोंका काम्यकवनमे�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Desirous of living in the forest, those bulls of the Bharata race, the Pandavas, with their followers, setting out from the banks of the Ganges went to the field of Kurukshetra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भरतर्षभ पांडवरादरो वनदल्लि वासिसुव उद्देशदिंद जाह्नवी तटदिंद तम्म अनुयायिगळ सहित कुरुक्षेत्रद कडॆ प्रयाणिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And performing their ablutions in the Saraswati, the Drisadwati and the Yamuna, they went from one forest to another, travelling in an westernly direction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सरस्वती, दृषद्वति मत्तु यमुनॆयन्नु दाटि वनदिंद वनक्कॆ होगुत्ता सततवागि पश्चिमदिक्किनल्लि प्रयाणमाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरस्वतीदृषद्वत्यौ यमुनां च निषेव्य ते।  
@@ -93,6 +108,11 @@ And performing their ablutions in the Saraswati, the Drisadwati and the Yamuna, 
 <details><summary>Ganguli</summary>
 
 And at length they saw before them the woods, Kamyaka, the favourite haunt of Munis, situated by a level and wild plain on the banks of the Saraswati.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग सरस्वती दडदल्लि मरुभूमिय मध्यदल्लि काम्यक ऎंब हॆसरिन मुनिजनरिगॆ प्रियवाद वनवन्नु नोडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -125,6 +145,11 @@ And at length they saw before them the woods, Kamyaka, the favourite haunt of Mu
 And in those woods, O Bharata, abounding in birds and deer, those heroes began to dwell, entertained and comforted by the Munis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! बहळष्टु मृगगळु मत्तु द्विजरु वासिसुत्तिद्द आ वनदल्लि मुनिगळिंद सांत्वनवन्नु पडॆयुत्ता वीररु नॆलॆसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र ते न्यवसन् वीरा वने बहुमृगद्विजे।  
@@ -144,6 +169,11 @@ And in those woods, O Bharata, abounding in birds and deer, those heroes began t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग विदुरनू कूड पांडवरन्नु नोडुव इच्छॆयिंद ऒंटि रथदल्लि समृद्ध काम्यक वनक्कॆ आगमिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -170,6 +200,11 @@ And in those woods, O Bharata, abounding in birds and deer, those heroes began t
 <details><summary>Ganguli</summary>
 
 And Vidura always longing to see the Pandavas, went in a single car to the Kamyaka woods abounding in every good thing. And arriving at Kamyaka on a car drawn by swift steeds, he saw Yudhishthira the just, sitting with Draupadi at a retired spot, surrounded by his brothers and the Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शीघ्र अश्वगळिंद ऎळॆयल्पट्ट वाहनदिंद विदुरनु आ काननक्कॆ बंदु एकांत स्थळदल्लि द्रौपदि, सहोदररु मत्तु ब्राह्मणरॊंदिगॆ कुळितिद्द धर्मराजनन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -199,6 +234,11 @@ And Vidura always longing to see the Pandavas, went in a single car to the Kamya
 <details><summary>Ganguli</summary>
 
 And seeing Vidura approach from a distance with swift steps, the virtuous king addressed brother, Bhimasena, saying, 'With what message doth Kshatta come to us?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दूरदिंदले विदुरनन्नु नोडिद आ सत्यसंध राजनु सहोदर भीमसेननन्नु हत्तिर करॆदु केळिदनु: “भेटियादाग क्षत्तनु एनु हेळबहुदु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -235,6 +275,11 @@ And seeing Vidura approach from a distance with swift steps, the virtuous king a
 Doth he come hither, despatched by Sakuni, to invite us again to a game of dice? Doth the little-minded Sakuni intend to win again our weapons at dice?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सौबलनु हेळिकळुहिसिदंतॆ इन्नॊम्मॆ जूजिगॆ करॆयलु इल्लिगॆ बंदिरबहुदे? दुष्ट शकुनियु इन्नॊम्मॆ जूजिनल्लि नम्मन्नु सोलिसि नम्म आयुधगळन्नु पडॆयलु बयसिरबहुदे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिन्नायं वचनात् सौबलस्य  
@@ -262,6 +307,13 @@ Doth he come hither, despatched by Sakuni, to invite us again to a game of dice?
 <details><summary>Ganguli</summary>
 
 O Bhimasena, challenged by any one addressing me,--Come, I am unable to stay. And if our possession of the Gandiva becomes doubtful, will not the acquisition of our kingdom also be so.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारादरू इल्लिगॆ बा ऎंदु आह्वानिसिदरॆ इल्ल ऎंदु हेळुवुदक्कॆ ननगागुवुदिल्ल भीमसेन! आदरू हेगादरू यारादरू गांडीववन्नु पणवागि गॆद्दरॆ[^bmr_03_006_6_1] नमगॆ पुनः राज्यप्राप्तियागुवुदिल्ल ऎन्नुवुदरल्लि संशयवे इल्ल.”
+
+[^bmr_03_006_6_1]: जूजिनल्लि गांडीववन्नु गॆल्ललु साध्यवे? साध्यवागिद्दरॆ शकुनि-दुर्योधनादिगळु इदन्नू पणवन्नागिडलु युधिष्ठिरनिगॆ एकॆ द्यूतद समयदल्लि केळलिल्ल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -303,6 +355,13 @@ O Bhimasena, challenged by any one addressing me,--Come, I am unable to stay. An
 "Vaisampayana said, 'O king, the Pandavas then rose up and welcomed Vidura. And received by them, that descendant of the Ajamida line (Vidura) sat in their midst and made the usual enquiries. And after Vidura had rested awhile, those bulls among men asked him the reason of his coming.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपते! पांडवेयरॆल्लरू ऎद्दु निंतु विदुरनन्नु बरमाडिकॊंडरु. अवरिंद सत्कृतनाद अजमीढ[^bmr_03_006_6_2]नु यथोचितवागि पांडुपुत्ररॊडनॆ कूडिदनु.
+
+[^bmr_03_006_6_2]: इल्लि विदुरनन्नु अजमीढनॆंदु एकॆ संबोधिसलागिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत उत्थाय विदुरं पाण्डवेयाः  
@@ -330,6 +389,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 And Vidura began to relate unto them in detail everything connected with the bearing of Dhritarashtra the son of Amvika.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विदुरनु विश्रांति पडॆद नंतर आ नरर्षभरु अवनु बंदिरुव कारणवन्नु केळिदरु. अवनादरो अवरिगॆ अंबिकेय धृतराष्ट्रनु नडॆदुकॊंडिदुदर कुरितु विस्तारवागि विवरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -371,6 +435,11 @@ And Vidura began to relate unto them in detail everything connected with the bea
 "Vidura said, 'O Ajatasatru, Dhritarashtra called me, his dependant, before him and honouring me duly said, 'Things have fared thus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “अजातशत्रु! नन्नन्नु परिपालिसुव धृतराष्ट्रनु नन्नन्नु स्वागतिसि गौरविसि हेळिदनु: “हीगॆल्ल नडॆदुहोगिरलु, इब्बरिगू समतॆयन्नु तोरिसि, अवरिगॆ मत्तु नमगॆ सरियादुदु एनु हेळु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवोचन्मां धृतराष्ट्रोऽनुगुप्त-  
@@ -399,6 +468,11 @@ _विदुरजी बोले—_ अजातशत्रो! राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु कौरवरिगॆ एनु तक्कुदादुदो मत्तु यावुदु धृतराष्ट्रनिगू हितवू सरियू आदुदो अदन्नु हेळिदॆनु. आदरॆ नन्न सलहॆयु अवन मनस्सन्नु तलुपलिल्ल, मत्तु बेरॆ एनन्नु हेळलू ननगॆ मनस्सागलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -435,6 +509,11 @@ _विदुरजी बोले—_ अजातशत्रो! राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवेय! यावुदु परम श्रेयवो अदन्ने नानु हेळिदॆ. आदरॆ अंबिकेयनु अदन्नु केळलिल्ल. रोगिगॆ पथ्य आहारवु रुचिकरवॆनिसुवुदिल्लदंतॆ नन्न मातुगळु अवनिगॆ हिडिसलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परं श्रेयः पाण्डवेया मयोक्तं  
@@ -459,6 +538,11 @@ _विदुरजी बोले—_ अजातशत्रो! राज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अजातशत्रु! प्रदुष्ट स्त्रीयोर्वळन्नु श्रोत्रिय कडॆ हेगो हागॆ अवनन्नु श्रेयस्सिन कडॆ कॊंडॊय्यलु साध्यविल्ल. अरवत्तु वर्षदवनु कुमारिगॆ पतियागि हेगॆ इष्टवागुवुदिल्लवो हागॆ नन्न मातुगळु भरतर्षभनिगॆ इष्टवागलिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न श्रेयसे नीयतेऽजातशत्रो  
@@ -482,6 +566,11 @@ _विदुरजी बोले—_ अजातशत्रो! राज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! कौरवर विनाशवु निर्धरितवागिदॆ मत्तु धृतराष्ट्रनु श्रेयस्सन्नु काणुवुदिल्ल. कमलद डंटिगॆ नीरु हेगॆ अंटिकॊळ्ळुवुदिल्लवो हागॆ ऒळ्ळॆय सलहॆय मातुगळु अवनिगॆ तागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -515,6 +604,11 @@ _विदुरजी बोले—_ अजातशत्रो! राज�
 <details><summary>Ganguli</summary>
 
 Now, do thou tell me what is good for the Pandavas as well as for me. I pointed out what was beneficial to both the Kauravas and Dhritarashtra. But what I said was not relished by him, nor could I hit upon any other course. What I advised was, O Pandavas, highly beneficial, but the son of Amvika heeded me not. Even as medicine recommendeth itself not to one that is ill, so my words failed to please the king. And, O thou without a foe, as all unchaste wile in the family of a man of pure descent cannot be brought back to the path of virtue, so I failed to bring Dhritarashtra back. Indeed, as a young damsel doth not like a husband of three score, even so Dhritarashtra did not like my words. Surely, destruction will overtake the Kuru race, surely Dhritarashtra will never acquire good fortune. For, as water dropped on a lotus-leaf doth not remain there, my counsels will fail to produce any effect to Dhritarashtra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृद्धनाद धृतराष्ट्रनु ननगॆ हेळिदनु: “भारत! निनगॆ ऎल्लि श्रद्धॆयिदॆयो अल्लिगॆ होगु. ई भूमि मत्तु पुरवन्नु पालिसलु इन्नु ननगॆ निन्न सहायवु अगत्यविल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -551,6 +645,11 @@ Now, do thou tell me what is good for the Pandavas as well as for me. I pointed 
 The incensed Dhritarashtra told me, O Bharata, go thou thither where thou likest Never more shall I seek thy aid in ruling the earth or my capital,--O best of monarchs, forsaken by king Dhritarashtra, I come to thee for tendering good counsel. What I had said in the open court, I will now repeat unto thee. Listen, and bear my words in mind,--that wise man who bearing all the gross wrong heaped upon him by his enemies, patiently bideth his time, and multiplieth his resources "even as men by degrees turn a small fire: into a large one, ruleth alone this entire earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! धृतराष्ट्रनिंद त्यक्तनाद नानु त्वरॆमाडि समालोचनॆ माडलु निन्नल्लिगॆ बंदिद्देनॆ. सभॆयल्लि नानु हेळिद सर्ववन्नू मनस्सिनल्लिट्टुको. अवन्ने पुनः हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहं त्यक्तो धृतराष्ट्रेण राज्ञा  
@@ -585,6 +684,11 @@ The incensed Dhritarashtra told me, O Bharata, go thou thither where thou likest
 He that (in prosperity) enjoyeth his substance with his adherents findeth in them sharers of his adversity,--this is the best means of securing adherents, and it is said that he that hath adherents, winneth the sovereignty of the world! And, O Pandava, divided thy prosperity with thy adherents, behave truthfully towards them, and converse with them agreeably!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न प्रतिस्पर्धिगळिंद संपूर्णवागि सोतवनु क्षमिसि कालवन्नु उपासिसुत्तानॆ. अग्नियन्नु हेगॆ वृद्धिसुत्तीवो हागॆ, निधानवागि तन्नन्नु ताने वृद्धिगॊळिसिकॊंडु एकैकनागि पृथ्वियन्नु अनुभविसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्लेशैस्तीव्रैर्युज्यमानः सपत्नैः  
@@ -617,6 +721,11 @@ He that (in prosperity) enjoyeth his substance with his adherents findeth in the
 <details><summary>Ganguli</summary>
 
 Share also your food with them!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! तन्न सहायकरॊंदिगॆ संपत्तन्नु हंचिकॊंडवनिगॆ अवनु दुःखदल्लिरुवाग सहायकरिरुत्तारॆ. इदॊंदु सहायकरन्नु ऒट्टुमाडिकॊळ्ळुव उपाय. सहायकरिंद पृथ्वियन्ने गॆल्लबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -661,6 +770,11 @@ And never boast thyself in their presence! This behaviour increaseth the prosper
 "Yudhishthira said, 'Having recourse to such high intelligence, undisturbed by passion, I will do as thou counsellest! And whatever else thou mayst counsel in respect of time and place, I will carefully follow entirely.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! प्रलापविल्लदे सत्यवन्नु हेळुवुदु श्रेष्ठ. भोजनवन्नु सहायकरॊंदिगॆ समनागि हंचिकॊळ्ळुवुदु श्रेष्ठ. इन्नॊब्बर मॊदले स्वार्थवु बरबारदु. अंथह नडतॆयु भूमिपालनन्नु वृद्धिगॊळिसुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं श्रेष्ठं पाण्डव विप्रलापं  
@@ -701,6 +815,11 @@ And never boast thyself in their presence! This behaviour increaseth the prosper
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “विदुर! नीनु हेळिदहागॆये माडुत्तेनॆ मत्तु निन्न महा विवेकवन्नु मनःपूर्वकवागि माडुत्तेनॆ. ई कालदेशगळिगॆ हॊंदुवंथह मत्तेनन्नादरू हेळबयसिदरॆ अदरंतॆयू ऎल्लवन्नु माडुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं करिष्यामि यथा ब्रवीषि  
@@ -712,6 +831,11 @@ And never boast thyself in their presence! This behaviour increaseth the prosper
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _युधिष्ठिर बोले—_ विदुरजी! मैं उत्तम बुद्धिका आश्रय ले सतत सावधान रहकर आप जैसा कहते हैं वैसा ही करूँगा। और भी देश-कालके अनुसार आप जो कर्तव्य उचित समझें, वह बतावें। मैं उसका पूर्णरूपसे पालन करूँगा॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि अरण्यकपर्वदल्लि विदुरनिर्वास ऎन्नुव आरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

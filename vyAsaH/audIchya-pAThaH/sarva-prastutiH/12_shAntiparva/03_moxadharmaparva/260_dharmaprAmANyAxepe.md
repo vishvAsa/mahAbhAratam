@@ -14,6 +14,11 @@ title_full = "260 युधिष्ठिरका धर्मकी प्र
 
 युधिष्ठिरका धर्मकी प्रामाणिकतापर संदेह उपस्थित करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनु धर्मद कुरिताद संदेहगळन्नु हेळिकॊळ्ळुवुदु (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "260 युधिष्ठिरका धर्मकी प्र
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Thou sayest that righteousness or duty depends upon delicate considerations, that is indicated by the conduct of those that are called good, that it is fraught with restraints (from numerous acts), and that its indications are also contained in the Vedas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “सूक्ष्मवाद धर्मलक्षणवन्नु नीनु चॆन्नागिये उपदेशिसिरुवॆ. आदरॆ नन्न चित्तक्कॆ इन्नू कॆलवु विषयगळु हॊळॆयुत्तिवॆ. अनुमानदिंद नानु अदन्नु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _युधिष्ठिरने कहा—_ पितामह! आपन�
 It seems to me, however, that I have a certain inward light in consequence of which I can discriminate between right and wrong by inferences. Numerous questions that I had intended to ask thee have all been answered by thee. There is one question, however, that I shall presently ask. It is not prompted, O king, by desire of empty disputation. All these embodied creatures, it seems, take birth, exist, and leave their bodies, of their own nature.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नन्न हृदयदल्लिद्द इन्नू अनेक प्रश्नॆगळन्नु नीनु होगलाडिसिद्दीयॆ. अदरॆ ई प्रश्नॆयन्नु तिळियबेकॆंदु केळुत्तिद्देनॆये हॊरतु वादिसबेकॆंदु केळुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयांसो हृदये ये मे प्रश्नास्ते व्याहृतास्त्वया।  
@@ -89,6 +104,13 @@ It seems to me, however, that I have a certain inward light in consequence of wh
 <details><summary>Ganguli</summary>
 
 Duty and its reverse, therefore, cannot be ascertained, O Bharata, by study of the scriptures alone.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! प्राणिगळु बदुकुत्तवॆ, हुट्टिसुत्तवॆ मत्तु शरीरगळन्नु तॊरॆयुत्तवॆ. केवल परिपाठदिंद धर्मवन्नु तिळिदुकॊळ्ळलु शक्यविल्ल. [^bmr_12_252_252_1]
+
+[^bmr_12_252_252_1]: प्राणयंति ऎंब पाठांतरविदॆ (भारतदर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -116,6 +138,11 @@ Duty and its reverse, therefore, cannot be ascertained, O Bharata, by study of t
 The duties of a person who is well off are of one kind. Those of a person who has fallen into distress are of another kind. How can duty respecting seasons of distress be ascertained by reading the scriptures alone?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तम परिस्थितियल्लिरुववनिगॆ धर्मवु अन्य. विषम परिस्थितियल्लिरुववनिगॆ बेरॆय धर्म. आपत्तिनल्लिरुववनिगॆ इरुव धर्मगळन्नु परिपाठदिंद हेगॆ तिळिदुकॊळ्ळलु शक्य?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यो धर्मः समस्थस्य विषमस्थस्य चापरः।  
@@ -141,6 +168,13 @@ The duties of a person who is well off are of one kind. Those of a person who ha
 The acts of the good, thou hast said, constitute righteousness (or duty). The good, however, are to be ascertained by their acts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सदाचारवे धर्म. धर्माचरणॆय लक्षणवुळ्ळवरु संतरु[^bmr_12_252_252_2]. सदाचारक्कॆ निर्दिष्ट लक्षणवे इल्लदिरुवाग सदाचारवन्नु पालिसुवुदु साध्य अथवा असाध्य ऎंदु हेगॆ तिळिदुकॊळ्ळबहुदु?
+
+[^bmr_12_252_252_2]: सत्पुरुषर आचरणॆये धर्म मत्तु धर्माचरणॆ माडुववरु सत्पुरुषरु ऎंदु हेळिरुवुदरिंद सदाचार मत्तु सत्पुरुषरु अन्योन्याश्रयवन्नु हॊंदिदंतागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदाचारो मतो धर्मः सन्तस्त्वाचारलक्षणाः।  
@@ -160,6 +194,13 @@ The acts of the good, thou hast said, constitute righteousness (or duty). The go
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सामान्य जनरु धर्मरूपदल्लि अधर्मवन्नु आचरिसुवुदू मत्तु शिष्टरु अधर्मरूपदल्लि धर्मवन्नु आचरिसुवुदू कंडुबरुत्तदॆ[^bmr_12_252_252_3].
+
+[^bmr_12_252_252_3]: केवल आचरणॆयिंद धर्माधर्मगळन्नु निर्णयिसलु साध्यविल्ल. कॆलवॊम्मॆ सामान्यरु धर्मवन्नु आचरिसिदरू अवर आचरणॆयु अधर्मवागि काणुत्तदॆ. शिष्टरादवरु अधर्मवन्नु आचरिसिदरू अदु धर्मवागिये काणुत्तदॆ. आ संदर्भगळल्लि भ्रष्टरु शिष्टाचाररंतॆयू शिष्टरु भ्रष्टाचाररंतॆ काणुवुदरिंद सदाचारलक्षणवन्नु निर्णयिसलिक्कागुवुदिल्ल. इदक्कॆ संबंधिसिदंतॆ शांतिपर्वद 141ने अध्यायद चांडाल-विश्चामित्रर संवादवु उदाहरणॆयागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -192,6 +233,11 @@ The acts of the good, thou hast said, constitute righteousness (or duty). The go
 The definition, therefore, has for its foundation, a begging of the question, with the result that what is meant by conduct of the good remains unsettled.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मत्तु शास्त्रकोविदरु धर्मक्कॆ वेदवे प्रमाणवॆंदु निर्दिष्टपडिसिरुत्तारॆ. आदरॆ वेदवु ऒंदु युगदिंद मत्तॊंदु युगक्कॆ होगुवाग क्षीणवागुत्तदॆ ऎन्नुवुदन्नू नावु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनरस्य प्रमाणं हि निर्दिष्टं शास्त्रकोविदैः।  
@@ -219,6 +265,11 @@ It is seen that some ordinary person commits unrighteousness while apparently ac
 Some extraordinary persons again may be seen who achieve righteousness by committing acts that are apparently unrighteous. Then, again, the proof (of what I say) has been furnished by even those that are well conversant with the scriptures themselves, for it has been heard by us that the ordinances of the Vedas disappear gradually in every successive age. The duties in the Krita age are of one kind. Those in the Treta are of another kind, and those in the Dwapara are again different. The duties in the Kali age, again, are entirely of another kind. It seems, therefore, that duties have been laid down for the respective ages according to the powers of human beings in the respective ages.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृतयुगदल्लि अन्य धर्मगळिवॆ. त्रेतायुगदल्लि बेरॆ मत्तु द्वापरयुगदल्लि बेरॆ धर्मगळिवॆ. मत्तु कलियुगद धर्मगळे बेरॆ. हीगॆ मनुष्यर शक्तिगनुसारवागि धर्मगळन्नु माडिरुवंतिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्ये कृतयुगे धर्मास्त्रेतायां द्वापरे परे।  
@@ -244,6 +295,13 @@ Some extraordinary persons again may be seen who achieve righteousness by commit
 When, therefore, all the declarations in the Vedas do not apply equally to all the ages, the saying that the declarations of the Vedas are true is only a popular form of speech indulged in for popular satisfaction. From the Srutis have originated the Smritis whose scope again is very wide. If the Vedas be authority for everything, then authority would attach to the Smritis also for the latter are based on the former.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदवाक्यवु सत्य ऎंब ई मातु केवल लोकरंजनॆगॆ मात्रवे आगिदॆ. एकॆंदरॆ वेदगळिंदले अनेक प्रकारद स्मृतिगळु सर्वतोमुखवागि बॆळॆदिवॆ. [^bmr_12_252_252_4]
+
+[^bmr_12_252_252_4]: सर्वतोमुखाः ऎंब पाठांतरविदॆ (भारतदर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आम्नायवचनं सत्यमित्ययं लोकसंग्रहः ।  
@@ -263,6 +321,13 @@ When, therefore, all the declarations in the Vedas do not apply equally to all t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु संपूर्ण वेदवन्ने प्रमाणवॆंदु हेळुत्तारॆ. आदरॆ वेदगळल्लि परस्पर विरुद्ध वाक्यगळू कंडुबरुत्तवॆ. अवुगळल्लि ऒंदर दृष्टियिंद मत्तॊंदु अप्रमाणवागुत्तदॆ. आग अप्रमाण वाक्यगळु प्रमाणवन्नु बाधिसिदंतागुत्तदॆ. हागादरॆ वेदक्कॆ शास्त्रत्ववु[^bmr_12_252_252_5] हेगॆ उंटागुत्तदॆ?
+
+[^bmr_12_252_252_5]: शासन माडुव अधिकारवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +360,13 @@ When, therefore, all the declarations in the Vedas do not apply equally to all t
 When, however, the Srutis and the Smritis contradict each other, how can either be authoritative? Then again, it is seen that when some wicked persons of great might cause certain portions of certain courses of righteous acts to be stopped, these are destroyed for ever.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलशाली दुरात्मरु धर्मवन्नु अपहरिसि अदर मूलस्थानवन्ने विनाशगॊळिसलु धर्मवु नाशहॊंदुत्तदॆ. [^bmr_12_252_252_6]
+
+[^bmr_12_252_252_6]: क्रियमाणस्य ऎंब पाठांतरविदॆ (भारतदर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मस्य क्रियमाणस्य बलवद्भिर्दुरात्मभिः ।  
@@ -314,6 +386,13 @@ When, however, the Srutis and the Smritis contradict each other, how can either 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मवन्नु नावु तिळिदिरुवॆवो इल्लवो अथवा धर्मवन्नु तिळिदुकॊळ्ळलु शक्यवो इल्लवो, इष्टु मात्र हेळबहुदागिदॆ: धर्मवु कत्तिय अलुगिगिंतलू सूक्ष्मवादुदु मत्तु पर्वतक्किंतलू दॊड्डदादुदु. [^bmr_12_252_252_7]
+
+[^bmr_12_252_252_7]: गरीयानपि पर्वतात्।   ऎंब पाठांतरविदॆ (भारतदर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -340,6 +419,11 @@ When, however, the Srutis and the Smritis contradict each other, how can either 
 Whether we know it or know it not, whether we are able to ascertain it or not to ascertain it, the course of duty is finer than the edge of a razor and grosser than even a mountain. Righteousness (in the form of sacrifices and other religious acts) at first appears in the form of the romantic edifices of vapour seen in the distant sky. When, however, it is examined by the learned, it disappears and becomes invisible.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊट्टमॊदलु धर्मवु गंधर्वनगरद आकारदल्लि काणिसिकॊळ्ळुत्तदॆ. आदरॆ अदन्ने विशेषरूपदल्लि विचारमाडुव विद्वांसरिगॆ अदु काणिसदे मायवागिबिडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धर्वनगराकारः प्रथमं सम्प्रदृश्यते ।  
@@ -363,6 +447,13 @@ Whether we know it or know it not, whether we are able to ascertain it or not to
 <details><summary>Ganguli</summary>
 
 Like the small ponds at which the cattle drink or the shallow aqueducts along cultivated fields that dry up very soon, the eternal practices inculcated in the Smritis, falling into discontinuance, at last disappear totally (in the Kali age). Amongst men that are not good some are seen to become hypocrites (in respect of the acquisition of righteousness) by suffering themselves to be urged by desire. Some become so, urged by the wishes of others.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! हसुगळु नीरु कुडियुव तॊट्टि मत्तु गद्दॆगळिगॆ नीरु हायिसुव कालुवॆयु हेगॆ ऒंदे समनागिरुवुदिल्लवो हागॆ स्मृतियू कूड ऒंदे रीतियागिरदे कालकालक्कॆ व्यत्यासवागुत्तिरुत्तदॆ[^bmr_12_252_252_8]. आदुदरिंद नाशहॊंददे इरुव शाश्वत धर्मवे इल्ल.
+
+[^bmr_12_252_252_8]: वेदा विभिन्नाः स्मृतयो विभिन्नाः।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -396,6 +487,11 @@ Like the small ponds at which the cattle drink or the shallow aqueducts along cu
 Others, numbering many, tread in the same path, influenced by diverse other motives of a similar character. It cannot be denied that such acts (though accomplished by persons under the influence of evil passions) are righteous.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु कामक्कागि, कॆलवरु इच्छॆगळिगागि मत्तु अन्यरु इतर अनेक कारणगळिगागि धर्माचरणॆयन्नु माडुत्तारॆ. कॆलवु असाधु पुरुषरु केवल तोरिकॆगागि व्यर्थ धर्माचरणॆयन्नु माडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामादन्येच्छया चान्ये कारणैरपरैस्तथा ।  
@@ -415,6 +511,13 @@ Others, numbering many, tread in the same path, influenced by diverse other moti
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बेगने मुंदॆ अदे धर्मवागिबिडुत्तदॆ. साधुगळ धर्मवु विलीनवागिबिडुत्तदॆ. अन्यरु साधुपुरुषरन्नु हुच्चरॆंदु करॆयुत्ता अपहास्यवन्नू माडुत्तारॆ. [^bmr_12_252_252_9]
+
+[^bmr_12_252_252_9]: प्रलापस्त्वेव ऎंब पाठांतरविदॆ (भारतदर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -439,6 +542,11 @@ Others, numbering many, tread in the same path, influenced by diverse other moti
 <details><summary>Ganguli</summary>
 
 Fools, again, say that righteousness is an empty sound among those called good. They ridicule such persons and regard them as men destitute of reason. Many great men, again, turning back (from the duties of their own order) betake themselves to the duties of the kingly order.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणादि महाजनरू स्वधर्मवन्नु बिट्टु राजधर्मवन्नु आश्रयिसिद्दारॆ. आदुदरिंद सर्वरिगू हितकरवाद समानरूपवाद याव आचारवू प्रचलितवागिरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -466,6 +574,15 @@ Fools, again, say that righteousness is an empty sound among those called good. 
 No such conduct, therefore, is to be seen (as observed by any man), which is fraught with universal benevolence.
 
 By a certain course of conduct one becomes really meritorious. That very course of conduct obstructs another in the acquisition of merit. Another, by practising at his pleasure that conduct, it is seen, remains unchanged. Thus that conduct by which one becomes meritorious impedes another in the acquisition of merit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंतह धर्मद आचरणॆयिंदले कॆलवरु[^bmr_12_252_252_10] औन्नत्यवन्नु हॊंदिदरु. अदे रीति इतररु धर्मद बलदिंदले इतररन्नु पीडिसिदरु[^bmr_12_252_252_11]. इतररु ईश्वरेच्छॆयिंद धर्मद मूलकवागिये समत्ववन्नु पडॆदुकॊंडिरुवुदू कंडु बरुत्तदॆ.
+
+[^bmr_12_252_252_10]: विश्वामित्रादि महापुरुषरु.
+
+[^bmr_12_252_252_11]: रावणादि राक्षसरु तपोरूपधर्मद बलदिंद इतररन्नु पीडिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -499,6 +616,11 @@ By a certain course of conduct one becomes really meritorious. That very course 
 One may thus see that all courses of conduct are seen to lose singleness of purpose and character.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒब्बनु धर्मवन्नु आचरिसि औन्नत्यवन्नु हॊंदुत्तानॆ. मत्तॊब्बनु अदे धर्मवन्नु आश्रयिसि इतररन्नु पीडिसुत्तानॆ. आदुदरिंद धर्माचरणॆयन्नु माडिदरू ऎल्लरल्लियू आचारव्यवहारगळु ऒंदे आगिरुवुदिल्लवॆन्नुवुदु स्पष्टवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येनैवान्यः प्रभवति सोऽपरानपि बाधते।  
@@ -524,6 +646,11 @@ One may thus see that all courses of conduct are seen to lose singleness of purp
 It seems, therefore, that only that which the learned of ancient times called righteousness is righteousness to this day: and through that course of conduct (which the learned so settled) the distinctions and limitations (that govern the world) have become eternal.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ विद्वांसरु बहळ कालदिंद आचरिसुत्तिद्द धर्मद कुरितु नीनु हेळिरुवॆ. इदर आचरणॆय मूलकवागिये समाजवु बहळ कालदवरॆगॆ सुस्थिरवागिरुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिराभिपन्नः कविभिः पूर्वं धर्म उदाहृतः।  
@@ -533,6 +660,11 @@ It seems, therefore, that only that which the learned of ancient times called ri
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 आपने पहले उसी धर्मका वर्णन किया है, जिसे विद्वान्‌लोग चिरकालसे धारण करते चले आ रहे हैं। मैं भी यही समझता हूँ कि उस पूर्वप्रचलित धर्मके आचरणद्वारा ही समाजकी मर्यादा दीर्घकालतक टिकी रहती है॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि धर्मप्रमाण्याक्षेप ऎन्नुव इन्नूराऐवत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

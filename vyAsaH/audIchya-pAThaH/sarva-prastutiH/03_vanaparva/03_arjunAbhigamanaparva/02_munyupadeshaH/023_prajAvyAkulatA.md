@@ -22,6 +22,11 @@ title_full = "023 पाण्डवोंका द्वैतवनमें 
 
 पाण्डवोंका द्वैतवनमें जानेके लिये उद्यत होना और प्रजावर्गकी व्याकुलता
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+हिंबालिसि बंदिद्द पुरजनरु दुःखदिंद पांडवरन्नु बीळ्कॊट्टु हिंदिरुगिदुदु (1-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -46,6 +51,11 @@ title_full = "023 पाण्डवोंका द्वैतवनमें 
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, "After the chief of the Dasharhas had departed, the heroic Yudhishthira, and Bhima, and Arjuna, and the twins, each looking like unto Shiva, and Krishna, and their priest, ascending costly cars unto which were yoked excellent steeds, together went into the forest. And at time of going they distributed Nishkas of gold and clothes and kine unto Brahmanas versed in Siksha and Akshara and mantras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “दशार्हाधिपतियु हॊरटुहोद नंतर भूतपति प्रकाश, वीर युधिष्ठिर, भीमसेनार्जुनरु मत्तु यमळरु कृष्णॆ मत्तु पुरोहितनॊडनॆ परम अश्वगळिंदॊडगूडिद, बॆलॆबाळुव रथवन्नेरि, वनक्कॆ हॊरटरु. हॊरडुवाग शिक्षाक्षरमंत्रविद्यॆगळ ब्राह्मणरिगॆ चिन्नद नाण्यगळन्नू वस्त्र- गोवुगळन्नू दानवन्नागि नीडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -83,6 +93,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इप्पत्तु शस्त्रधारिगळु मुंदॆ नडॆदरु मत्तु धनस्सु, कवचगळु, लोहद बाणगळु, उपकरणगळु ऎल्लवन्नू ऎत्तिकॊंडु हिंदॆ नडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रेष्याः पुरो विंशतिरात्तशस्त्रा  
@@ -115,6 +130,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And twenty attendants followed them equipped with bows, and bowstrings, and blazing weapons, and shafts and arrows and engines of destruction. And taking the princess's clothes and the ornaments, and the nurses and the maid-servants, Indrasena speedily followed the princes on a car.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर सारथि इंद्रसेननु बेगने राजपुत्रिय वस्त्रगळन्नु, दासिगळन्नु, विभूषणगळन्नु ऒट्टुमाडि रथद हिंदॆ तॆगॆदुकॊंडु बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -151,6 +171,11 @@ And twenty attendants followed them equipped with bows, and bowstrings, and blaz
 And then approaching the best of Kurus, the high-minded citizens walked round him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पौररु कुरुश्रेष्ठन बळि होदरु मत्तु दीनसत्वरागि अवनन्नु प्रदक्षिणॆमाडिदरु. ब्राह्मणरु प्रसन्नरागि अवनन्नु मत्तु कुरुजंगलद मुख्यरॆल्लरन्नू अभिवंदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कुरुश्रेष्ठमुपेत्य पौराः  
@@ -180,6 +205,11 @@ And then approaching the best of Kurus, the high-minded citizens walked round hi
 And the principal Brahmanas of Kurujangala cheerfully saluted him. And together with his brothers, Yudhishthira the just, on his part saluted them cheerfully. And the illustrious king stopped there a little, beholding the concourse of the inhabitants of Kurujangala. And the illustrious bull among the Kurus felt for them as a father feeleth for his sons, and they too felt for the Kuru chief even as sons feel for their father! And that mighty concourse, approaching the Kuru hero, stood around him. And, O king, affected, with bashfulness, and with tears in their eyes, they all exclaimed, 'Alas, O lord! O Dharma!' And they said, 'Thou art the chief of the Kurus, and the king of us, thy subjects! Where dost thou go, O just monarch, leaving all these citizens and the inhabitants of the country, like a father leaving his sons?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मराजनू कूड प्रसन्ननागि तन्न भ्रातृगळॊंदिगॆ अवरिगॆ अभिवंदिसिदनु. अल्लिये निंतु अधिपति महात्मनु कुरुजंगलद जनराशियन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चापि तानभ्यवदत् प्रसन्नः  
@@ -203,6 +233,11 @@ And the principal Brahmanas of Kurujangala cheerfully saluted him. And together 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महात्म कुरुवृषभनु ऒब्ब तंदॆयु तन्न मक्कळल्लि तोरिसुव भाववन्नु तोरिसिदनु. अवरू कूड आ भरतप्रमुखनिगॆ पुत्ररु तंदॆगॆ हेगो हागॆ इद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +271,13 @@ And the principal Brahmanas of Kurujangala cheerfully saluted him. And together 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि कुरुप्रवीरनन्नु सुत्तुवरॆदु “हा नाथ! हा धर्म!” ऎंदु हेळुत्ता अति दॊड्ड जनसंदणिये सेरि निंतिद्दवर ऎल्लर मुखदल्लि नाचिकॆ मत्तु कण्णीरित्तु.
+
+“कुरुगळ श्रेष्ठ अधिपति! पुत्ररन्नु तॊरॆदु होगुव तंदॆयंतॆ नीनु नम्मन्नु बिट्टु हॊरटु होगुत्तिद्दीयॆ! नगर मत्तु ग्रामीण प्रजॆगळन्नु ऎल्लरन्नू तॊरॆदु धर्मराज नीनु ऎल्लिगॆ होगुत्तीयॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -283,6 +325,11 @@ And the principal Brahmanas of Kurujangala cheerfully saluted him. And together 
 Fie on the cruel-hearted son of Dhritarashtra! Fie on the evil-minded son of Suvala!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अत्यंत कॆट्ट बुद्धिय धार्तराष्ट्र, जॊतॆगॆ सौबल, मत्तु पापमति कर्णनिगॆ धिक्कार! नरेंद्र! धर्मनित्यनाद निनगॆ पापवॆसगिदवरु अनर्थवन्नु बयसुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धिग् धार्तराष्ट्रं सुनृशंसबुद्धिं  
@@ -317,6 +364,11 @@ Fie on the cruel-hearted son of Dhritarashtra! Fie on the evil-minded son of Suv
 Fie on Karna! For, O foremost of monarchs, those wretches ever wish unto thee who art firm in virtue! Having thyself established the unrivalled city of Indraprastha of the splendour of Kailasa itself, where dost thou go, leaving it, O illustrious and just king, O achiever of extraordinary deeds!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म! स्वयं नीने ई अप्रतिम निवेशनवन्नु, देवपुरदंतॆ प्रकाशित महा पुरवन्नु निर्मिसिरुवॆ. अमोघवागि निर्मिसिरुव ई शतक्रतुप्रस्थवन्नु बिट्टु धर्मराज! ऎल्लिगॆ होगुत्तिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयं निवेश्याप्रतिमं महात्मा  
@@ -346,6 +398,11 @@ Fie on Karna! For, O foremost of monarchs, those wretches ever wish unto thee wh
 O illustrious one, leaving that peerless palace built by Maya, which possesseth the splendour of the palace of the celestials themselves, and is like unto a celestial illusion, ever guarded by the gods, where dost thou go, O son of Dharma?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवसभॆय प्रकाशवन्नु हॊंदिरुव ई अप्रतिम सभॆयन्नु महात्म मयनु निर्मिसिदनु. धर्मराज! देवरहस्यदंतिरुव, देवमायॆयंतिरुव इदन्नु बिट्टु ऎल्लिगॆ हॊरटिरुवॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चकार यामप्रतिमां महात्मा  
@@ -373,6 +430,11 @@ O illustrious one, leaving that peerless palace built by Maya, which possesseth 
 <details><summary>Ganguli</summary>
 
 And Vibhatsu knowing the ways of virtue, pleasure, and profit said unto them in a loud voice, 'Living in the forest, the king intendeth to take away the good name of his enemies!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्म-काम-अर्थगळन्नु तिळिदुकॊंडिद्द, तेजस्वि बीभत्सुवु अल्लि सेरिद अवरिगॆ उच्छ स्वरदल्लि हेळिदनु: “वनदल्लि वासमाडि राजनु द्वेषिगळ यशस्सन्नु हिंदॆ तॆगॆदुकॊळ्ळुत्तानॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -409,6 +471,11 @@ And Vibhatsu knowing the ways of virtue, pleasure, and profit said unto them in 
 O we with the regenerate ones at your head, versed in virtue and profit, do you approaching the ascetics separately and inclining them to grace, represent unto them what may be for our supreme good!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजमुख्यरे! तपस्विगळे! नीवु ऒब्बॊब्बरागि अथवा ऒट्टिगे नम्म जॊतॆ बंदु धर्मार्थगळन्नु हेळुव मातुगळिंद नम्म परम सिद्धियु हेगॆ ऎन्नुवुदन्नु हेळिकॊडि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विजातिमुख्याः सहिताः पृथक् च  
@@ -443,6 +510,11 @@ O we with the regenerate ones at your head, versed in virtue and profit, do you 
 Upon hearing these words of Arjuna, the Brahmanas and the other orders, O king, saluting him cheerfully walked round the foremost of virtuous men!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अर्जुननु ई मातुगळन्नु हेळलु आ ब्राह्मणरु मत्तु सर्ववर्णदवरु संतोषगॊंडरु मत्तु ऒट्टिगे आ धर्मभृत वरिष्ठरन्नु प्रदक्षिणॆ माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवमुक्ते वचनेऽर्जुनेन  
@@ -472,6 +544,11 @@ Upon hearing these words of Arjuna, the Brahmanas and the other orders, O king, 
 And bidding farewell unto the son of Pritha, and Vrikodara, and Dhananjaya and Yajnaseni, and the twins, and commanded by Yudhishthira, they returned to their respective abodes in the kingdom with heavy hearts."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ वृकोदर, धनंजय, याज्ञसेनि, मत्तु यमळरन्नु बीळ्कॊट्टु युधिष्ठिरनिंद अनुमतियन्नु पडॆदु, संतोषवन्नु कळॆदुकॊंडु तम्म तम्म मनॆगळिगॆ राष्ट्रक्कॆ तॆरळिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आमन्त्र्य पार्थं च वृकोदरं च  
@@ -483,6 +560,11 @@ And bidding farewell unto the son of Pritha, and Vrikodara, and Dhananjaya and Y
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर सब लोग कुन्तीपुत्र युधिष्ठिर, भीमसेन, अर्जुन, द्रौपदी तथा नकुल-सहदेवसे विदा ले एवं युधिष्ठिरकी अनुमति प्राप्त करके उदास होकर अपने राष्ट्रको प्रस्थित हुए॥१६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि कैरातपर्वदल्लि द्वैतवनप्रवेशदल्लि इप्पत्त्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

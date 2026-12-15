@@ -14,6 +14,11 @@ title_full = "037 बृहन्नलाको सारथि बनाकर
 
 बृहन्नलाको सारथि बनाकर राजकुमार उत्तरका रणभूमिकी ओर प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+उत्तरॆयु बृहन्नडॆयन्नु ऒत्तायिसि अण्णनिद्दल्लिगॆ करॆदुकॊंडु बरुवुदु (1-9). उत्तरनु बृहन्नडॆयन्नु तन्न सारथियन्नागि नियोजिसुवुदु (10-16). कवचवन्नु तॊडुवाग बृहन्नडॆयु विनोददिंद नडॆदुकॊंडिदुदु (17-21). गॊंबॆगळिगॆ कौरवर बण्ण बण्णद वस्त्रगळन्नु तॆगॆदुकॊंडु बन्नि ऎंदु उत्तरॆयु हेळिकळुहिसुवुदु (22-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -194,6 +199,13 @@ And saluted by her, Partha asked that maiden of close thighs and golden complexi
 "Vaisampayana continued, 'Beholding, O king, his friend, the princess of large-eyes (in that plight), her friend (Arjuna) cheerfully enquired of her (in these words) the cause of her arrival there and then.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राज! तन्न सखि आ विशालाक्षि राजपुत्रियन्नु कंडु अवळ मित्र अर्जुननु नगुत्त “बंदुदेकॆ?” ऎंदु केळिदनु.
+
+राजपुत्रियु आ नरश्रेष्ठनन्नु समीपिसि विनयवन्नु तोरुत्ता सखियर नडुवॆ ई मातन्नाडिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तां दृष्ट्‌वा विशालाक्षीं राजपुत्रीं सखीं तथा।  
@@ -233,6 +245,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And having approached that bull among men, the princess, standing in the midst of her female attendants, the displaying proper modesty, addressed him, saying, 'The kine of this realm, O Vrihannala, are being driven away by the Kurus, and it is to conquer them that my brother will set out bow in hand.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“बृहन्नडे! नम्म नाडिन गोवुगळन्नु कुरुगळु ऒय्युत्तिद्दारॆ. अवरन्नु गॆल्ललु नन्न सोदरनु धनुर्धरनागि होगुवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गावो राष्ट्रस्य कुरुभिः काल्यन्ते नो बृहन्नले।  
@@ -256,6 +273,11 @@ And having approached that bull among men, the princess, standing in the midst o
 <details><summary>Ganguli</summary>
 
 Not long ago his own charioteer was slain in battle, and there is none equal unto the one slain that can act as my brother's charioteer.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन रथद सारथियु युद्धदल्लि स्वल्प हिंदॆ हतनादनु. अवनिगॆ समनाद इवन सारथ्यवन्नु माडुव सूतनु बेरॆयिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -285,6 +307,11 @@ And unto him striving to obtain a charioteer, Sairindhri, [^g4_4_37_2_n1]
 [^g4_4_37_2_n1]: The words in the original is pranayam, lit., love. Nilakantha, however, explains it as meaning modesty, humility. I think, Nilakantha is right. The relations between Arjuna and the princess were like those between father and daughter.
 
 O Vrihannala, hath spoken about thy skill in the management of steeds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृहन्नडे! सारथिगागि प्रयत्निसुत्तिरुव अवनिगॆ, अश्वज्ञानदल्लि निनगिरुव कौशलवन्नु सैरंध्रियु तिळिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -337,6 +364,11 @@ Thou wert formerly the favourite charioteer of Arjuna, and it was with thee that
 Do thou, therefore, O Vrihannala, act as the charioteer of my brother. (By this time) our kine have surely been driven away by the Kurus to a great distance. Requested by me if thou dost not act up to my words, I who am asking this service of thee out of affection, will give up my life!' Thus addressed by this friend of graceful hips, that oppressor of foes, endued with immeasurable prowess, went into the prince's presence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बृहन्नडे! नन्न सोदरन सारथ्यवन्नु चॆन्नागि माडु. नम्म गोवुगळन्नु कुरुगळु इष्टरल्लि बहुदूर अट्टिकॊंडु होगिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा सारथ्यं मम भ्रातुः कुरु साधु बृहन्नले।  
@@ -373,6 +405,11 @@ Do thou, therefore, O Vrihannala, act as the charioteer of my brother. (By this 
 And like unto a she-elephant running after her young one, the princess possessed of large eyes followed that hero advancing with hasty steps like unto an elephant with rent temples.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विश्वासदिंद नानु नियोजिसि हेळुत्तिरुव मातन्नु नीनु नडॆसिकॊडदिद्दरॆ नानु प्राणत्याग माडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैतद् वचनं मेऽद्य नियुक्ता न करिष्यसि।  
@@ -394,6 +431,13 @@ And like unto a she-elephant running after her young one, the princess possessed
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ सुंदर गॆळतियु हीगॆ हेळलु शत्रुनाशक अर्जुननु अमित शक्तिशालि राजपुत्रन बळि होदनु.
+
+ऒडॆद गंडस्थलवुळ्ळ आनॆयंतॆ वेगवागि होगुत्तिद्द अवनन्नु हॆण्णानॆयन्नु अनुसरिसुव मरियंतॆ आ विशालाक्षियु अनुसरिसिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -432,6 +476,13 @@ And like unto a she-elephant running after her young one, the princess possessed
 And beholding him from a distance, the prince himself said, 'With thee as his charioteer, Dhananjaya the son of Kunti had gratified Agni at the Khandava forest and subjugated the whole world! The Sairindhri hath spoken of thee to me. She knoweth the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु दूरदिंदले नोडि राजपुत्रनु हेळिदनु: “निन्नन्नु सारथियन्नागि माडिकॊंडु पार्थनु खांडवदल्लि अग्नियन्नु तृप्तिपडिसिदनु.
+
+अल्लदे कुंतीपुत्र धनंजयनु पृथ्वियन्नु संपूर्णवागि जयिसिदनु ऎंदु सैरंध्रियु निन्न कुरितु हेळिद्दाळॆ. अवळिगॆ पांडवरु गॊत्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दूरादेव तु तां प्रेक्ष्य राजपुत्रोऽभ्यभाषत।  
@@ -467,6 +518,11 @@ And beholding him from a distance, the prince himself said, 'With thee as his ch
 Do thou, therefore, O Vrihannala, hold, as thou didst, the reins of my steeds, desirous as I am of righting with the Kurus and rescuing my bovine wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आद्दरिंद बृहन्नडे! गोधनवन्नु मत्तॆ तरलु कुरुगळॊडनॆ होराडुव नन्न कुदुरॆगळन्नु नीनु हिंदॆनंतॆये नडॆसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संयच्छ मामकानश्वांस्तथैव त्वं बृहन्नले।  
@@ -492,6 +548,11 @@ Do thou, therefore, O Vrihannala, hold, as thou didst, the reins of my steeds, d
 Thou wert formerly the beloved charioteer of Arjuna and it was with thee that that bull among the sons of Pandu had alone subjugated the whole earth!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नीनु अर्जुनन प्रिय सारथियागिद्दॆयष्टॆ! निन्न सहायदिंद आ पांडवश्रेष्ठनु लोकवन्नु जयिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनस्य किलासीस्त्वं सारथिर्दयितः पुरा।  
@@ -515,6 +576,11 @@ Thou wert formerly the beloved charioteer of Arjuna and it was with thee that th
 <details><summary>Ganguli</summary>
 
 Thus addressed, Vrihannala replied unto the prince, saying, 'What ability have I to act as a charioteer in the field of battle?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तरनु हीगॆ हेळलु बृहन्नडॆयु राजपुत्रनिगॆ मरुनुडिदळु: “युद्धरंगदल्लि सारथ्यमाडलु ननगाव शक्तियिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -544,6 +610,11 @@ Thus addressed, Vrihannala replied unto the prince, saying, 'What ability have I
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गीतवो नृत्यवो वाद्यवो मत्तावुदो आदरॆ नानु निर्वहिसबल्लॆ. ननगॆ सारथ्यवॆल्लियदु? निनगॆ मंगळवागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गीतं वा यदि वा नृत्यं वादित्रं वा पृथग्विधम्।  
@@ -568,6 +639,11 @@ Thus addressed, Vrihannala replied unto the prince, saying, 'What ability have I
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तरनु हेळिदनु: “बृहन्नडे! मत्तॆ नीनु गायकनो नर्तकनो आगुवॆयंतॆ. सद्यक्कॆ ईग बेग नन्न रथवन्नेरि उत्तमाश्वगळन्नु नियंत्रिसु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -599,6 +675,11 @@ _उत्तर बोला—_ बृहन्नले! तुम पुन�
 If it is song or dance of musical instruments or such other things, I can entertain thee therewith, but where is my skill for becoming a charioteer?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “शत्रुनाशकने! आ पांडवनु ऎल्लवन्नू अरितिद्दरू उत्तरॆय मुंदॆ विनोददिंद नडॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तत्र नर्मसंयुक्तमकरोत् पाण्डवो बहु।  
@@ -627,6 +708,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु कवचवन्नु मगुचि मैगॆ तॊट्टुकॊंडनु. अदन्नु नोडि अल्लिद्द बॊगसॆगण्णिन कुमारियरु नक्कुबिट्टरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -661,6 +747,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana continued, 'Although that oppressor of foes, the son of Pandu, was acquainted with everything, yet in the presence of Uttara, he began to make many mistakes for the sake of fun. And when he sought to put the coat of mail on his body by raising it upwards, the large-eyed maidens, beholding it, burst out into a loud laughter. And seeing him quite ignorant of putting on armour, Uttara himself equipped Vrihannala with a costly coat of mail.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवनु गॊंदलगॊंडिद्दुदन्नु कंडु स्वतः उत्तरनु बॆलॆबाळुव कवचवन्नु बृहन्नडॆगॆ तॊडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु दृष्ट्वा विमुह्यन्तं स्वयमेवोत्तरस्ततः।  
@@ -684,6 +775,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And casing his own person in an excellent armour of solar effulgence, and hoisting his standard bearing the figure of a lion, the prince caused Vrihannala to become his charioteer.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु स्वतः सूर्यप्रभॆयुळ्ळ श्रेष्ठ कवचवन्नु धरिसि, सिंहध्वजवन्नेरिसि, बृहन्नडॆयन्नु सारथ्यदल्लि तॊडगिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -711,6 +807,11 @@ And casing his own person in an excellent armour of solar effulgence, and hoisti
 And with Vrihannala to hold his reins, the hero set out, taking with him many costly bows and a large number of beautiful arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वीरनु बृहन्नडॆयन्नु सारथियन्नागि माडिकॊंडु अनर्घ्य बिल्लुगळन्नू, हॊळॆहॊळॆयुव बहु बाणगळन्नू तॆगॆदुकॊंडु हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनूंषि च महार्हाणि बाणांश्च रुचिरान् बहून्।  
@@ -736,6 +837,11 @@ And with Vrihannala to hold his reins, the hero set out, taking with him many co
 <details><summary>Ganguli</summary>
 
 And his friend, Uttara and her maidens then said unto Vrihannala, 'Do thou, O Vrihannala, bring for our dolls (when thou comest back) various kinds of good and fine cloths after vanquishing the Kurus assembled for battle of whom Bhishma and Drona are foremost!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अग उत्तरॆयू सखी कन्यॆयरू अवनिगॆ हेळिदरु: “बृहन्नडे! युद्धक्कॆ बंदिरुव भीष्म-द्रोण प्रमुख कुरुगळन्नु गॆद्दु, नम्म गॊंबॆगळिगागि सुंदर सूक्ष्म बण्णबण्णद विविध वस्त्रगळन्नु तॆगॆदुकॊंडु बा.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -777,6 +883,11 @@ And his friend, Uttara and her maidens then said unto Vrihannala, 'Do thou, O Vr
 Thus addressed, Partha the son of Pandu, in a voice deep as the roar of the clouds, smilingly said unto that bevy of fair maidens.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक, पांडुपुत्र पार्थनु नगुत्त हागॆ नुडियुत्तिरुव कन्यॆयर गुंपिगॆ मेघ दुंदुभि ध्वनियिंद मरुनुडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ता ब्रुवतीः कन्याः सहिताः पाण्डुनन्दनः।  
@@ -807,6 +918,11 @@ Thus addressed, Partha the son of Pandu, in a voice deep as the roar of the clou
 If, thus 'Uttara can vanquish those mighty warriors in battle, I will certainly bring excellent and beautiful cloths.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ई उत्तरनु युद्धदल्लि महारथरन्नु गॆद्दरॆ नानु आ दिव्य सुंदर वस्त्रगळन्नु तरुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्युत्तरोऽयं संग्रामे विजेष्यति महारथान्।  
@@ -835,6 +951,11 @@ _बृहन्नला बोली—_ यदि ये राजकुम�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Having said these words, the heroic Arjuna urged the steeds towards the Kuru army over which floated innumerable flags.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नुडिदु शूर अर्जुननु नानाध्वज पताकॆगळिंद कूडिद कुरुसेनॆगॆ अभिमुखवागि कुदुरॆगळन्नु प्रचोदिसिदनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -904,6 +1025,11 @@ And the women said, 'Let the victory that Arjuna treading like a bull had achiev
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘बृहन्नले! वृषभके समान गतिवाले अर्जुनको पहले खाण्डववनदाहके समय जैसा मंगल प्राप्त हुआ था, आज युद्धमें कौरवोंके पास पहुँचनेपर राजकुमार उत्तरके साथ तुम्हें वैसा ही मंगल प्राप्त हो’॥३४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि उत्तरगोग्रहदल्लि उत्तरनिर्याणदल्लि मूवत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

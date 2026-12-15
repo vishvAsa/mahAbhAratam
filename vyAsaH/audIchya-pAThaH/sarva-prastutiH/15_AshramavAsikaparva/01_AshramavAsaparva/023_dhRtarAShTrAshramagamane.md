@@ -14,6 +14,11 @@ title_full = "023 सेनासहित पाण्डवोंकी या
 
 सेनासहित पाण्डवोंकी यात्रा और उनका कुरुक्षेत्रमें पहुँचना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धृतराष्ट्रन आश्रमदत्त पांडवर प्रयाण (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "023 सेनासहित पाण्डवोंकी या
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Those foremost of men, the heroic Pandavas,--those delighters of their mother--became exceedingly afflicted with grief. They who had formerly been always engaged in kingly offices, did not at that time attend to those acts at all in their capital.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर भरतसत्तमनु लोकपालर समनाद अर्जुजप्रमुखर रक्षणॆयल्लिद्द सेनॆयन्नु आज्ञापिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Afflicted with deep grief, they failed to derive pleasure from anything.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“रथगळन्नु हूडि! हूडि!” ऎंब संतोषद कूगुगळू, कुदुरॆ सवारर “सिद्धरागि! सिद्धरागि!” ऎन्नुव कूगू जोरागि केळिबंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योगो योग इति प्रीत्या ततः शब्दो महानभूत्।  
@@ -84,6 +99,11 @@ Afflicted with deep grief, they failed to derive pleasure from anything.
 If any body accosted them, they never honoured him with an answer. Although those irresistible heroes were in gravity like the ocean, yet they were now deprived of their knowledge and their very senses by the grief they felt. Thinking of their mother, the sons of Pandu were filled with anxiety as to how their emaciated mother was serving the old couple. 'How, indeed, is that king, whose sons have all been slain and who is without refuge, living alone, with only his wife, in the woods that are the haunt of beasts of prey? Alas, how does that highly blessed queen, Gandhari, whose dear ones have all been slain, follow her blind lord in the solitary woods?'--Even such was the anxiety manifested by the Pandavas when they talked with one another. They then set their hearts upon seeing the king in his forest retreat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु पल्लक्किगळल्लि हॊरटरॆ कॆलवरु मनोवेगद कुदुरॆगळन्नेरिदरु. इन्नु कॆलवरु नगराकारद, अग्नियंतॆ बॆळगुत्तिरुव रथगळल्लि हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केचिद् यानैर्नरा जग्मुः केचिदश्वैर्महाजवैः।  
@@ -107,6 +127,11 @@ If any body accosted them, they never honoured him with an answer. Although thos
 <details><summary>Ganguli</summary>
 
 Then Sahadeva, bowing down to the king, said, 'I see thy heart to be set upon seeing our sire. From my respect for thee, however, I could not speedily open my mouth on the subject of our journey to the woods. The time for that sojourn is now come.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! अन्यरु आनॆगळन्नु सवारिमाडिदरॆ, उगुरु मत्तु प्रासगळॊडनॆ युद्धमाडुव योधरु पदातिगळागि हॊरटरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -136,6 +161,11 @@ By good luck I shall see Kunti living in the observance of penances, with matted
 I shall behold king Dhritarashtra who is now living in the woods.' Unto those that supervised the concerns of the ladies, the king gave the order, 'Let diverse kinds of conveyances be properly equipt, and all my closed litters that count by thousands. Let carriages and granaries, and wardrobes, and treasuries, be equipt and ordered out, and let mechanics have the command to march out. Let men in charge of treasuries go out on the way leading to the ascetic retreats on Kurukshetra. Whoever amongst the citizens wishes to see the king is allowed to do so without any restriction. Let him proceed, properly protected. Let cooks and superintendents of kitchens, and the whole culinary establishment, and diverse kinds of edibles and viands, be ordered to be borne out on carts and conveyances. Let it be proclaimed that we march out tomorrow. Indeed, let no delay occur (in carrying out the arrangements). Let pavilions and resting houses of diverse kinds be erected on the way.' Even these were the commands which the eldest son of Pandu gave, with his brothers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुराज धृतराष्ट्रनन्नु काणलु बयसिद पुर-ग्रामीण प्रजॆगळु बहुविधद यानगळल्लि हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौरजानपदाश्चैव यानैर्बहुविधैस्तथा ।  
@@ -155,6 +185,11 @@ I shall behold king Dhritarashtra who is now living in the woods.' Unto those th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन वचनदंतॆ आचार्य सेनानी गौतम कृपनू सेनॆयन्नु तॆगॆदुकॊंडु धृतराष्ट्रन आश्रमद कडॆ प्रयाणिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +220,11 @@ When morning came, O monarch, the king set out, with a large train of women and 
 "Vaisampayana said. 'That foremost one of Bharata's race, then ordered his troops, which were protected by heroes that were headed by Arjuna and that resembled the very guardians of the universe, to march out. Instantly, a loud clamour arose consisting of the words--Equip, Equip!--of horse-men, O Bharata, engaged in equipping and their steeds. Some proceeded on carriages and vehicles, some on horses of great speed, and some on cars made of gold endued with the splendour of blazing fires. Some proceeded on mighty elephants, and some on camels, O king. Some proceeded on foot, that belonged to that class of combatants which is armed with tiger-like claws. The citizens and inhabitants of the provinces, desirous of seeing Dhritarashtra, followed the king on diverse kinds of conveyances. The preceptor Kripa also, of Gotama's race, that great leader of forces, taking all the forces with him, proceeded, at the command of the king, towards the old monarch's retreat. The Kuru king Yudhishthira, that perpetuator of Kuru's race, surrounded by a large number of Brahmanas, his praises sung by a large band of Sutas and Magadhas and bards, and with a white umbrella held over his head and encompassed around by a large number of cars, set out on his journey.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कुरुनंदन श्रीमान् कुरुराज युधिष्ठिरनु द्विजरिंद आवृतनागि, अनेक सूत-मागध-वंदिगळ स्तुतिगळॊडनॆ, नॆत्तिय मेलॆ बॆळगुत्तिद्द बिळिय छत्रदडियल्लि, महा रथसेनॆयॊडनॆ हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्विजैः परिवृतः कुरुराजो युधिष्ठिरः।  
@@ -212,6 +252,11 @@ When morning came, O monarch, the king set out, with a large train of women and 
 Vrikodara, the son of the Wind-god, proceeded on an elephant as gigantic as a hill, equipt with strung bow and machines and weapons of attack and defence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मारुतात्मज भीमकर्मि वृकोदरनु यंत्रायुधगळिंद सज्जागिद्द पर्वतोपम गजसेनॆयॊंदिगॆ हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गजैश्चाचलसंकाशैर्भीमकर्मा वृकोदरः ।  
@@ -235,6 +280,11 @@ Vrikodara, the son of the Wind-god, proceeded on an elephant as gigantic as a hi
 <details><summary>Ganguli</summary>
 
 The twin sons of Madri proceeded on two fleet steeds, well cased in mail, well protected, and equipt with banners.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तायिगॆ प्रियरागिद्द माद्रीपुत्ररू कूड कवच-ध्वजगळिंद सन्नद्ध अश्वारोहिगळ सेनॆगळॊंदिगॆ हॊरटरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -262,6 +312,11 @@ The twin sons of Madri proceeded on two fleet steeds, well cased in mail, well p
 Arjuna of mighty energy, with senses under control, proceeded on an excellent car endued with solar effulgence and unto which were equipt excellent steeds of white hue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महातेजस्वी अर्जुननु श्वेतवर्णद कुदुरॆगळन्नु कट्टिद्द आदित्यवर्चस रथदल्लि कुळितु नृप युधिष्ठिरनन्नु हिंबालिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनश्च महातेजा रथेनादित्यवर्चसा ।  
@@ -285,6 +340,11 @@ Arjuna of mighty energy, with senses under control, proceeded on an excellent ca
 <details><summary>Ganguli</summary>
 
 The ladies of the royal household, headed by Draupadi, proceeded in closed litters protected by the superintendents of women. They scattered copious showers of wealth as they proceeded.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पल्लक्किगळल्लि कुळितिद्द द्रौपदिये मॊदलाद स्त्रीगणगळू, स्त्री अध्यक्षर रक्षणॆयल्लि, अमित संपत्तन्नु दानमाडुत्ता हॊरटरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -312,6 +372,11 @@ The ladies of the royal household, headed by Draupadi, proceeded in closed litte
 Teeming with cars and elephants and steeds, and echoing with the blare of trumpets and the music of Vinas, the Pandava host, O monarch, blazed with great beauty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! मनुष्यरु, आनॆगळु मत्तु कुदुरॆगळिंद समृद्धवागिद्द मत्तु वेणुवीणानिनादगळिंद तुंबिद्द आ पांडव सेनॆयु शोभिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समृद्धरथहस्त्यश्वं वेणुवीणानुनादितम् ।  
@@ -335,6 +400,11 @@ Teeming with cars and elephants and steeds, and echoing with the blare of trumpe
 <details><summary>Ganguli</summary>
 
 Those chiefs of Kuru's race proceeded slowly, resting by delightful banks of rivers and lakes, O monarch.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! रम्य नदीतीरगळल्लि मत्तु सरोवरगळल्लि तंगुत्ता क्रमेणवागि आ कुरुपुंगवरु प्रयाणबॆळॆसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -362,6 +432,11 @@ Those chiefs of Kuru's race proceeded slowly, resting by delightful banks of riv
 Yuyutsu of mighty energy, and Dhaumya, the priest at the command of Yudhishthira, were engaged in protecting the city.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरन वचनदंतॆ महातेजस्वी युयुत्सु मत्तु पुरोहित धौम्यरु राजधानिय रक्षणियल्लिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युयुत्सुश्च महातेजा धौम्यश्चैव पुरोहितः।  
@@ -387,6 +462,11 @@ Yuyutsu of mighty energy, and Dhaumya, the priest at the command of Yudhishthira
 By slow marches, king Yudhishthira reached Kurukshetra, and then, crossing the Yamuna, that highly sacred river, he beheld from a distance the retreat, O thou of Kuru's race, of the royal sage of great wisdom and of Dhritarashtra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज युधिष्ठिरनु क्रमेणवागि परमपावनी यमुना नदियन्नु दाटि कुरुक्षेत्रवन्नु तलुपिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरो राजा कुरुक्षेत्रमवातरत्।  
@@ -406,6 +486,11 @@ By slow marches, king Yudhishthira reached Kurukshetra, and then, crossing the Y
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दूरदिंदले अवनु धीमंत राजर्षि शतयूपन मत्तु कौरव्य धृतराष्ट्रर आश्रमवन्नु कंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +519,11 @@ Then all the men became filled with joy and quickly entered the forest, filling 
 [^g15_15_23_1_n1]: Nakharaprasa-yodhina, Nilakantha explains, are those combatants who are armed with tiger-like claws made of iron and tied to their waists.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आग आ ऎल्ल जनरू संतोषगॊंडु महानादगैयुत्ता आश्रमपदवन्नु प्रवेशिसिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रमुदितः सर्वो जनस्तद् वनमञ्जसा।  
@@ -443,6 +533,11 @@ Then all the men became filled with joy and quickly entered the forest, filling 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतभूषण! इससे उन सब लोगोंको बड़ी प्रसन्नता हुई। उन्होंने उस वनमें महान् कोलाहल फैलाते हुए अनायास ही प्रवेश किया॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि आश्रमवासिकपर्वदल्लि आश्रमवासपर्वदल्लि धृतराष्ट्राश्रमगमन ऎन्नुव मूवत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

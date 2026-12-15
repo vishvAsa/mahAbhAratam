@@ -14,6 +14,11 @@ title_full = "056 च्यवन ऋषिका भृगुवंशी औ�
 
 च्यवन ऋषिका भृगुवंशी और कुशिकवंशियोंके सम्बन्धका कारण बताकर तीर्थयात्राके लिये प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+च्यवननु कुशिकनिगॆ भृगुवंश मत्तु कुशिकवंशगळ नडुवॆ आगुव संबंधद कारणवन्नु हेळि तीर्थयात्रॆगॆ तॆरळिदुदु (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "056 च्यवन ऋषिका भृगुवंशी औ�
 <details><summary>Ganguli</summary>
 
 "Chyavana said, 'I should certainly, O chief of men, tell you everything about the circumstance for which, O monarch, I came hither for exterminating thy race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+च्यवननु हेळिदनु: “नरपुंगव! मनुजाधिप! नानु याव उद्देशदिंद निन्न मूलोच्छेदन माडलु इल्लिगॆ बंदॆ ऎन्नुवुदन्नु निनगॆ अवश्यवागि हेळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,13 @@ _च्यवन कहते हैं—_ नरपुंगव! मनुज�
 This is well-known, O king, that the Kshatriyas should always have the assistance of the sons of Bhrigu in the matter of sacrifices. Through an irresistible decree of Destiny, the Kshatriyas and the Bhargavas will fall out. The Kshatriyas, O king, will slay the descendants of Bhrigu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! भृगुगळिगॆ नित्यवू क्षत्रियरु यजमानरागिद्दारॆ. आदरॆ दैव्ययुक्त कारणगळिंद अदरल्लि भेदवुंटागुवुदिदॆ.
+
+नराधिप! क्षत्रियरु भृगुगळॆल्लरन्नू वधिसुत्तारॆ. दैवदंड पीडितरागि अवरु गर्भदल्लिरुव मक्कळन्नू सेरिसि तुंडरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भृगूणां क्षत्रिया याज्या नित्यमेतज्जनाधिप।  
@@ -96,6 +113,11 @@ This is well-known, O king, that the Kshatriyas should always have the assistanc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग नम्म कुलदल्लि और्व ऎंब हॆसरिन अग्नि-सूर्यसमद्युति गोत्रविवर्धन महातेजस्वी पुत्रनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत उत्पत्स्यतेऽस्माकं कुले गोत्रविवर्धनः।  
@@ -119,6 +141,11 @@ This is well-known, O king, that the Kshatriyas should always have the assistanc
 <details><summary>Ganguli</summary>
 
 Afflicted by an ordinance of fate, they will exterminate the race of Bhrigu, not sparing even infants in their mothers' wombs. There will then spring in Bhrigu's race a Rishi of the name of Urva. Endued with great energy, he will in splendour certainly resemble fire or the sun. He will cherish such wrath (upon hearing of the extermination of his race) as will be sufficient to consume the three worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु त्रिलोक्यद विनाशक्कागि कोपाग्नियन्नु सृष्टिसुत्तानॆ. आ अग्नियु पर्वत-वनगळॊंदिगॆ इडी महियन्नु सुट्टु भस्ममाडुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -152,6 +179,11 @@ Afflicted by an ordinance of fate, they will exterminate the race of Bhrigu, not
 He will be competent to reduce the whole earth with all her mountains and forests into ashes. For a little while he will quell the flames of that fiery rage, throwing it into the Mare's mouth that wanders through the ocean.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वल्प कालद नंतर अदे मुनिसत्तमनु आ अग्नियन्नु समुद्रद वडवद बायियल्लि हाकि आरिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कंचित् कालं तु वह्निं च स एव शमयिष्यति।  
@@ -175,6 +207,11 @@ He will be competent to reduce the whole earth with all her mountains and forest
 <details><summary>Ganguli</summary>
 
 He will have a son of the name of Richika.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! अवन महाभाग पुत्र भृगुनंदन ऋचीकन बळि सर्व धनुर्वेदवु साक्षात् बंदु निल्लुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -210,6 +247,11 @@ He will have a son of the name of Richika.
 The whole science of arms, O sinless one, in its embodied form will come to him, for the extermination of the entire Kshatriya race, through a decree of Destiny. Receiving that science by inward light, he will, by Yoga-puissance, communicate it to his son, the highly-blessed Jamadagni of cleansed soul. That tiger of Bhrigu's race will bear that science in his mind. O thou of righteous soul, Jamadagni will wed a girl, taking her from thy race, for spreading its glory, O chief of the Bharatas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दैवयुक्त कारणदिंद क्षत्रियरन्नु विनाशगॊळिसलु अवनु आ धनुर्वेदवन्नु स्वीकरिसि तपस्सिनिंद शुद्ध अंतःकरणनाद तन्न पुत्र महाभाग जमदग्निगॆ अदर शिक्षॆयन्नु नीडुत्तानॆ. भृगुशार्दूल जमदग्नियु आ धनुर्वेदद धारणॆ माडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियाणामभावाय दैवयुक्तेन हेतुना ।  
@@ -240,6 +282,11 @@ The whole science of arms, O sinless one, in its embodied form will come to him,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मात्मन्! नृपसत्तम! आ ऋचीकनु निन्न कुलवन्नु उद्धरिसुव सलुवागि निन्न वंशद कन्यॆय पाणिग्रहण माडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलात् तु तव धर्मात्मन् कन्यां सोऽधिगमिष्यति।  
@@ -259,6 +306,11 @@ The whole science of arms, O sinless one, in its embodied form will come to him,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न मॊम्मगळु गाधिय पुत्रियन्नु पडॆदु आ महातपस्वि ब्राह्मणनु क्षत्रधर्मद रामनन्नु हुट्टिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -294,6 +346,11 @@ The whole science of arms, O sinless one, in its embodied form will come to him,
 Having obtained for wife the daughter of Gadhi and thy grand-daughter, O king that great ascetic will beget a regenerate son endued with Kshatriya accomplishments. In thy race will be born a son, a Kshatriya endued with the virtues of a Brahmana. Possessed of great righteousness, he will be the son of Gadhi. Known by the name of Viswamitra, he will in energy come to be regarded as the equal of Vrihaspati himself, the preceptor of the celestials. The illustrious Richika will grant this son to thy race, this Kshatriya that will be endued with high penances. In the matter of this exchange of sons, (viz., a Kshatriya son in the race of Bhrigu and a Brahamana son in thy race) the cause will be two women.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाद्युते! आ ऋचीकनु निन्न कुलदल्लि राजा गाधिगॆ ओर्व महान् तपस्वी मत्तु परम धार्मिक पुत्रनन्नु नीडुत्तानॆ. अवन हॆसरु विश्वामित्रनॆंदागुत्तदॆ. अवनु बृहस्पतिय समान तेजस्वियू मत्तु ब्राह्मणोचित कर्मगळन्नु माडुव क्षत्रियनू आगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियं विप्रकर्माणं बृहस्पतिमिवौजसा ।  
@@ -320,6 +377,11 @@ Having obtained for wife the daughter of Gadhi and thy grand-daughter, O king th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन प्रेरणॆयिंद गाधिय पत्नि मत्तु मगळु ई इब्बरु स्त्रीयरु ई महा परिवर्तनॆय कारणरागुत्तारॆ. इदु अवश्यवागि हीगॆये नडॆयुत्तदॆ. इदन्नु यारू बदलायिसलाररु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +412,11 @@ Having obtained for wife the daughter of Gadhi and thy grand-daughter, O king th
 <details><summary>Ganguli</summary>
 
 All this will happen at the command of the grandsire. It will never be otherwise. Unto one that is third in descent from thee, the status of Brahmanahood will attach. Thou shalt become a relative (by marriage) of the Bhargavas.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्निंद मूरनॆय पुरुषनु ब्राह्मणत्ववन्नु पडॆयुत्तानॆ. मत्तु नीनु भावितात्मराद भृगुगळ संबंधियागुवॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -390,6 +457,11 @@ All this will happen at the command of the grandsire. It will never be otherwise
 "Bhishma continued, 'Hearing these words of the high-souled ascetic Chyavana, king Kusika became filled with joy, and made answer in the following words, 'Indeed, O best of the Bharatas', he said, 'So be it!' Endued with high energy, Chyavana once more addressed the king, and urged him to accept a boon from himself. The king replied, 'Very well.' From thee, O great ascetic, I shall obtain the fruition of my wish. Let my race become invested with the status of Brahmanahood, and let it always set its heart upon righteousness.' The ascetic Chyavana, thus solicited, granted the king's prayer, and bidding farewell to the monarch, set out on his intended tour to the sacred waters. I have now told thee everything, O Bharata, relating to thy questions, viz., how the Bhrigus and the Kusikas became connected with each other by marriage. Indeed, O king, everything fell out as the Rishi Chyavana had said. The birth of Rama (of Bhrigu's race) and of Viswamitra (of Kusika's race) happened in the way that Chyavana had indicated.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भरतसत्तम! धर्मात्मा राजा कुशिकनादरो महात्म च्यवन मुनिय मातन्नु केळि हर्षितनागि “हीगॆये आगलि” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुशिकस्तु मुनेर्वाक्यं च्यवनस्य महात्मनः ॥ १५ ॥  
@@ -419,6 +491,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महातेजस्वी च्यवननु पुनः आ नराधिपनिगॆ वरवन्नु केळिकॊळ्ळलु प्रचोदिसिदनु. आग आ पार्थिवनु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 च्यवनस्तु महातेजाः पुनरेव नराधिपम्।  
@@ -445,6 +522,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“महामुने! ऒळ्ळॆयदायितु! नानु नन्न मनोकामनॆयन्नु निन्नल्लि हेळिकॊळ्ळबल्लॆ. नन्न कुलवु ब्रह्मभूतवागलि मत्तु धर्मदल्लिये अदर मनस्सु नॆलसिरलि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाढमेवं करिष्यामि कामं त्वत्तो महामुने।  
@@ -470,6 +552,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये आगलॆंदु प्रत्युत्तरवन्नित्तु मुनि च्यवननु नृपतिगॆ अनुज्ञॆयन्नित्तु तीर्थयात्रॆगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तथेत्येवं प्रत्युक्त्वा च्यवनो मुनिः।  
@@ -489,6 +576,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! इदो नानु भृगुगळ मत्तु कुशिकर संबंधद कारणवन्नु संपूर्णवागि निनगॆ हेळिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -510,6 +602,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! मुनियु हेळिदंतॆये रामन मत्तु मुनि विश्वामित्रन जन्मवु आयितु कूड.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथोक्तमृषिणा चापि तदा तदभवन्नृप।  
@@ -519,6 +616,11 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिर! उस समय च्यवन ऋषिने जैसा कहा था, उसके अनुसार ही आगे चलकर भृगुकुलमें परशुरामका और कुशिकवंशमें विश्वामित्रका जन्म हुआ॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि च्यवनकुशिकसंवाद ऎन्नुव ऐवत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

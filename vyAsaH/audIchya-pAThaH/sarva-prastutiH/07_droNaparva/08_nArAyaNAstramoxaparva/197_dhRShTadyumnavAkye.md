@@ -14,6 +14,11 @@ title_full = "197 भीमसेनके वीरोचित उद्\u200c
 
 भीमसेनके वीरोचित उद्‌गार और धृष्टद्युम्नके द्वारा अपने कृत्यका समर्थन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननन्नु केळि भीमसेननु मातनाडिदुदु (1-20). धृष्टद्युम्नन मातु (21-39).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "197 भीमसेनके वीरोचित उद्\u200c
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Hearing these words of Arjuna, the mighty car-warriors present there said not a single word, O monarch, agreeable or disagreeable, unto Dhananjaya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “महाराज! अर्जुनन आ मातन्नु केळि महारथरु यारू धनंजयनिगॆ अप्रियवाद अथवा प्रियवाद एनन्नू हेळलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _संजय कहते हैं—_ महाराज! अर्जुन�
 Then the mighty-armed Bhimasena, filled with wrath, O bull of Bharata's race, reproaching Kunti's son, Arjuna, said these words, 'Thou preachest truths of morality like an anchorite living in the woods or a Brahmana of rigid vows and senses under complete control.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आग क्रुद्ध महाबाहु भीमसेननु कौंतेय अर्जुननन्नु बैयुत्तिरुवनो ऎन्नुवंतॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः क्रुद्धो महाबाहुर्भीमसेनोऽभ्यभाषत ।  
@@ -83,6 +98,11 @@ Then the mighty-armed Bhimasena, filled with wrath, O bull of Bharata's race, re
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“पार्थ! अरण्यवन्नु सेरिरुव धर्मसंहित मुनियंतॆ मत्तु दंडवन्नु तॊरॆद संशितव्रत ब्राह्मणनंतॆ मातनाडुत्तिरुवॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -115,6 +135,11 @@ Then the mighty-armed Bhimasena, filled with wrath, O bull of Bharata's race, re
 A person is called a Kshatriya because he rescues others from wounds and injuries. Being such, he must save himself from wounds and injuries. Showing forgiveness towards the three that are good (viz., the gods, the Brahmanas, and preceptor), a Kshatriya, by doing his duties, soon wins the earth as also piety and fame and prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संकटदल्लिरुव तन्नन्नू संकटदल्लिरुववरन्नू रक्षिसुव, स्त्रीयरु मत्तु साधुगळ विषयदल्लि क्षमाभावदिंदिरुव क्षत्रियनु बेगनॆ भूमियन्नू, धर्मवन्नू, यशस्सन्नू, संपत्तन्नू पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षतत्राता क्षताज्जीवन् क्षन्ता स्त्रीष्वपि साधुषु।  
@@ -138,6 +163,11 @@ A person is called a Kshatriya because he rescues others from wounds and injurie
 <details><summary>Ganguli</summary>
 
 Thou, O perpetuator of thy race, art endued with every attribute of a Kshatriya. It does not, therefore, look well for thee to speak like an ignorant wight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनादरो क्षत्रियर ऎल्ल गुणगळिंद कूडिरुवॆ. कुलोद्धारकनागिरुवॆ. आदरॆ मूर्खनंतॆ इंदु नीनाडुव ई मातु निनगॆ शोभिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -165,6 +195,11 @@ Thou, O perpetuator of thy race, art endued with every attribute of a Kshatriya.
 O son of Kunti, thy prowess is like that of Sakra himself, the lord of Sachi. Thou dost not transgress the bounds of morality like the ocean that never transgresses its continents. Who is there that would not worship thee, seeing that thou seekest virtue, having abandoned the wrath cherished by thee for thirteen years?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! निन्न पराक्रमवु शचीपति शक्रन पराक्रमदंतिदॆ. महासागरवु तीरवन्नु अतिक्रमिसदंतॆ नीनु धर्मवन्नु अतिक्रमिसुववनल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पराक्रमस्ते कौन्तेय शक्रस्येव शचीपतेः।  
@@ -184,6 +219,11 @@ O son of Kunti, thy prowess is like that of Sakra himself, the lord of Sachi. Th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हदिमूरुवर्षगळ कोपवन्नु हिंदॆ सरिसि धर्मवन्ने बयसिरुव निन्नन्नु इंदु यारु ताने गौरविसुवुदिल्ल?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +256,11 @@ O son of Kunti, thy prowess is like that of Sakra himself, the lord of Sachi. Th
 By good luck, O sire, thy heart today followeth in the wake of virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! अदृष्टवशात् निन्न मनस्सु इंदु स्वधर्मवन्नु अनुसरिसिदॆ. अच्युत! अदृष्टवशात् निन्न बुद्धियु सततवू दयापूर्णवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्‌या तात मनस्तेऽद्य स्वधर्ममनुवर्तते।  
@@ -243,6 +288,11 @@ By good luck, O sire, thy heart today followeth in the wake of virtue.
 O thou of unfading glory, by good luck, thy understanding inclineth towards compassion.
 
 Though, however, thou art inclined to adopt the path of virtue, thy kingdom was snatched from thee most unrighteously. Dragging the wife Draupadi to the assembly, thy foes insulted her. Clad in barks of trees and skins of animals, all of us were exiled to the woods, and though we were undeserving of that plight, our foes nevertheless compelled us to endure it for thirteen years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरू धर्मप्रवृत्तनागिद्दवन राज्यवन्नु अधर्मदिंद अपहरिसलायितु. शत्रुगळु द्रौपदियन्नु सभॆगॆ ऎळॆदुतंदु अपमानिसिदरु. अनर्हरागिद्दरू नम्मन्नु परिव्राजकरंतॆ वल्कलजिनगळन्नुट्टु हदिमूरु वर्ष वनदल्लिरुवंतॆ माडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -280,6 +330,11 @@ Though, however, thou art inclined to adopt the path of virtue, thy kingdom was 
 O sinless one, thou hast forgiven all these circumstances, every one of which demands the exhibition of wrath. Wedded as thou art to duties of a Kshatriya, thou hast quietly borne these.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! इवॆल्लवू कोपगॊळ्ळतक्क संदर्भगळागिद्दरू कोपगॊळ्ळदे क्षत्रधर्मवन्नु अनुसरिसुत्तिद्द नीनु ऎल्लवन्नू अनुसरिसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतान्यमर्षस्थानानि मर्षितानि मयानघ ।  
@@ -299,6 +354,11 @@ O sinless one, thou hast forgiven all these circumstances, every one of which de
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ अधर्मिगळन्नु राज्यकळ्ळरन्नु क्षुद्ररन्नु अनुयायिगळॊंदिगॆ संहरिसुत्तेनॆ ऎंदु नीनु हेळिदुदरिंद नावु युद्धक्कागि बंदिद्देवॆ. यथाशक्तियागि नावु परिश्रम पडुत्तिरुवाग इंदु नीनु युद्धदिंद जिगुप्सितनादंतिदॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -345,6 +405,11 @@ Remembering all those acts of unrighteousness, I came here with thee for avengin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु स्वधर्मवन्नु तिळियलु इच्छिसुत्तिल्ल. निन्न मातुगळु सुळ्ळु. भयार्दितराद नम्म मर्मगळन्नु निन्न मातुगळु कत्तरिसुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वधर्मं नेच्छसे ज्ञातुं मिथ्यावचनमेव ते।  
@@ -376,6 +441,11 @@ Remembering all those acts of unrighteousness, I came here with thee for avengin
 Today, however, thou reproachest us. Thou now seekest, virtue. Those words, therefore, that thou saidst formerly were untrue. We are already afflicted with fear. Thou cuttest, however, the very core of our hearts with these thy words, O crusher of foes, like one pouring acid upon the sores of wounded men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुकर्शन! गायगॊंडवर गायदमेलॆ उप्पुचॆल्लुवंतॆ निन्न मातिन बाणगळु नन्न हृदयवन्नु सीळुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वपन् व्रणे क्षारमिव क्षतानां शत्रुकर्शन।  
@@ -399,6 +469,11 @@ Today, however, thou reproachest us. Thou now seekest, virtue. Those words, ther
 <details><summary>Ganguli</summary>
 
 Afflicted with thy wordy darts, my heart is breaking. Thou art virtuous, but thou dost not know in what righteousness truly consists, since thou applaudest neither thyself nor us, though all of us are worthy of applause.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रशंसॆगॆ अर्हराद निन्नन्नु मत्तु नम्मन्नु प्रशंसिसदे इरुवुदु अत्यंत अधर्मवॆंदु धार्मिकनाद निनगू तिळियुत्तिल्लवल्ल! निन्न हदिनाररल्लि ऒंदु अंशक्कू समनागिरद प्रशंसॆगॆ अर्हरल्लदवरन्नु नीनु प्रशंसिसुत्तिरुवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -459,6 +534,13 @@ When Kesava himself is here, praisest thou the son of Drona, a warrior that does
 I can rend asunder this earth in rage, or split the very mountains in whirling that terrible and heavy mace of mine, decked with gold. Like the tempest, I can break down gigantic trees looking like hills.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वयं ताने तन्न कुरितु हेळिकॊळ्ळुवुदु मत्तु गुणस्तुतिमाडिकॊळ्ळुवुदु सरियल्ल. आदरू क्रोधदिंद नानु ई भूमियन्नु सीळिबिडबल्लॆ. पर्वतगळन्नु पुडिपुडिमाडबल्लॆ.
+
+भयंकर भारद ई कांचनमालिनी गदॆयन्नु प्रयोगिसि चंडमारुतदंतॆ पर्वतगळंतिरुव वृक्षगळन्नू कडिदुरुळिसबल्लॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयमेवात्मनो दोषान् ब्रुवाणः किन्न लज्जसे।  
@@ -514,6 +596,11 @@ I can, with my arrows, rout the united celestials with Indra at their head, toge
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नरर्षभ! अमितविक्रम! निन्न सहोदरनाद नानु हीगिद्देनॆंदु तिळिदू द्रोणपुत्रनिगोस्करवागि नम्मल्लि भयवन्नुंटुमाडुवुदु निनगॆ सरियल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वमेवंविधं जानन् भ्रातरं मां नरर्षभ।  
@@ -539,6 +626,11 @@ I can, with my arrows, rout the united celestials with Indra at their head, toge
 Or, O Vibhatsu, stand thou here, with all these bulls amongst men. Alone and unsupported, I shall, armed with my mace, vanquish this one in great battle.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बीभत्सो! ऎल्ल नरर्षभरॊडनॆ नीनु इल्लिये निल्लु. गदापाणियागि नानॊब्बने ई महायुद्धवन्नु जयिसुत्तेनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा तिष्ठ बीभत्सो सह सर्वैः सहोदरैः।  
@@ -562,6 +654,11 @@ Or, O Vibhatsu, stand thou here, with all these bulls amongst men. Alone and uns
 <details><summary>Ganguli</summary>
 
 After Bhima had ended, the son of the Panchala king, addressing Partha, said these words, like Hiranyakasipu (the leader of the Daityas) unto the enraged and roaring Vishnu, 'O Vibhatsu, the sages have ordained these to be the duties of Brahmanas, viz., assisting at sacrifices, teaching, giving away, performance of sacrifices, receiving of gifts, and study as the sixth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग पांचालराज पुत्रनु संक्रुद्धनाद नरहरियु हिरण्यकशिपुविगॆ गर्जिसि हेळुवंतॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -600,6 +697,13 @@ To which of these six was that Drona devoted who has been stain by me? Fallen of
 Professing himself to be a Brahmana, he was in the habit of using irresistible illusion. By an illusion itself hath he been slain today. O Partha, what is there that is improper in this? Drona having been thus punished by me, if his son, from rage, uttereth loud roars, what do you lose by that?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“बीभत्सो! पार्थ! याजन, अध्यापन, दान, यज्ञ, प्रतिग्रह, मत्तु अध्ययन  - ई आरु विप्रन कर्मगळॆंदु तिळिदवरु हेळुत्तारॆ. इवुगळल्लि यावुदु अवनल्लित्तॆंदु नीनु द्रोणनन्नु कॊंदिदुदक्कॆ नन्नन्नु निंदिसुत्तिरुवॆ?
+
+स्वधर्मवन्नु अतिक्रमिसि क्षत्रधर्मवन्नु अनुसरिसि आ क्षुद्धकर्मियु अमानुष अस्त्रगळिंद नम्मवरन्नु संहरिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बीभत्सो विप्रकर्माणि विदितानि मनीषिणाम्।  
@@ -623,6 +727,11 @@ _धृष्टद्युम्न बोला—_ ‘अर्जुन! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! ब्राह्मणनॆंदु करॆयिसिकॊंडु असह्यवाद मायॆयिंद नम्मन्नु संहरिसुत्तिद्द अवनन्नु इंदु मायॆयिंदले नावु संहरिसिदरॆ अदरल्लि सरियिल्लदे इद्दुदु यावुदिदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -655,6 +764,11 @@ _धृष्टद्युम्न बोला—_ ‘अर्जुन! �
 I do not think it at all wonderful that Drona's son, urging the Kauravas to battle, will cause them to be slain, unable to protect them himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागिद्द अवनन्नु संहरिसलु द्रौणियु रोषदिंद भैरववागि कूगिकॊळ्ळुत्तिद्दरॆ अदरल्लि नन्नदेनु कळॆदु होगुत्तदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्तथा मया शस्ते यदि द्रौणायनी रुषा।  
@@ -674,6 +788,11 @@ I do not think it at all wonderful that Drona's son, urging the Kauravas to batt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धद नॆपमाडिकॊंडु कौरवरन्नु रक्षिसलागदे द्रौणियु ऒंदुवेळॆ अवरन्ने संहरिसिदरू ननगॆ अद्भुतवॆंदॆनिसुवुदिल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -698,6 +817,11 @@ I do not think it at all wonderful that Drona's son, urging the Kauravas to batt
 <details><summary>Ganguli</summary>
 
 Thou art acquainted with morality. Why then dost thou say that I am a slayer of my preceptor? It was for this that I was born as a son to the king of the Panchalas, having sprung from the (sacrificial) fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धार्मिकनागिद्दुकॊंडु याव नन्नन्नु गुरुघातिनियॆंदु नीनु करॆयुत्तिरुवॆयो आ नानु अदन्नु माडलॆंदे अग्नियिंद पांचाल्यन मगनागि उत्पन्ननागिरुवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -725,6 +849,11 @@ Thou art acquainted with morality. Why then dost thou say that I am a slayer of 
 How, O Dhananjaya, you call him a Brahmana or Kshatriya, with whom, while engaged in battle, all acts, proper and improper, were the same?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनंजय! रणदल्लि यारिगॆ माडुवंतहुदु मत्तु माडबारदंतहुदु ऒंदे समनागिद्दवो अवनु ब्राह्मण अथवा क्षत्रियनॆंदु नीनु हेगॆ हेळुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य कार्यमकार्यं वा युध्यतः स्यात् समं रणे।  
@@ -748,6 +877,11 @@ How, O Dhananjaya, you call him a Brahmana or Kshatriya, with whom, while engage
 <details><summary>Ganguli</summary>
 
 O foremost of men, why should not he be slain, by any means in our power, who, deprived of his senses in wrath, used to slay with the Brahma weapons even those that were unacquainted with weapons? He that is unrighteous is said by those that are righteous to be equal to poison.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषसत्तम! अस्त्रगळन्नु तिळियदवरन्नु यावनु क्रोधमूर्छितनागि ब्रह्मास्त्रगळिंद संहरिसुत्तिद्दनो अंथवनन्नु सर्वोपायगळिंद एकॆ वधिसबारदु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -781,6 +915,11 @@ O foremost of men, why should not he be slain, by any means in our power, who, d
 Knowing this, O thou that art well versed with the truths of morality, why dost thou, O Arjuna, reproach me?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुन! धर्मार्थतत्त्वज्ञ! धर्मविदुगळु तमगॆ विषसमरॆंदु विधर्मिगळु हेळुत्तारॆ. अदन्नु तिळिदू नीनेकॆ नन्नन्नु निंदिसुत्तिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विधर्मिणं धर्मविद्भिः प्रोक्तं तेषां विषोपमम्।  
@@ -800,6 +939,11 @@ Knowing this, O thou that art well versed with the truths of morality, why dost 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ क्रूरियन्नु नानु रथवन्नेरिये कॆळगुरुळिसिदॆनु. बीभत्सो! अभिनंदिसबेकाद नन्नन्नु एकॆ अभिनंदिसुत्तिल्ल?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -824,6 +968,11 @@ Knowing this, O thou that art well versed with the truths of morality, why dost 
 <details><summary>Ganguli</summary>
 
 That cruel car-warrior was seized and slain by me. I have done nothing that is worthy of reproach. Why then, O Vibhatsu, dost thou not congratulate me? O Partha, I have cut off that terrible head, like unto the blazing sun or virulent poison or the all-destroying Yuga fire, of Drona.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! उरियुत्तिरुव सूर्यन विषदंतॆ भयंकरनागिद्द द्रोणन शिरवन्नु रणदल्लि तुंडरिसिदुदन्नु प्रशंसॆगॆ योग्यवादरू नीनु एकॆ प्रशंसिसुत्तिल्ल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -857,6 +1006,11 @@ That cruel car-warrior was seized and slain by me. I have done nothing that is w
 Why then dost thou not applaud an act that is worthy of applause? He had slain in battle only my kinsmen and not those of any one else. I say that having only cut off his head, the fever of my heart hath not abated.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनादरो युद्धदल्लि नन्नवरन्नु मात्र संहरिसुत्तिद्दने हॊरतु बेरॆ यार बांधवरन्नू संहरिसुत्तिरलिल्ल. अवन शिरवन्नु कत्तरिसिदरू नन्न क्रोधवु तणियुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽसौ ममैव नान्यस्य बान्धवान्‌ युधि जघ्निवान्।  
@@ -880,6 +1034,11 @@ Why then dost thou not applaud an act that is worthy of applause? He had slain i
 <details><summary>Ganguli</summary>
 
 The very core of my heart is being pierced for my not having thrown that head within the dominion of the Nishadas, like that of Jayadratha!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जयद्रथन शिरवन्नु हेगो हागॆ अवन शिरस्सन्नु कूड तक्षणवे निषादर प्रदेशदल्लि बीळुवंतॆ नानु माडलिल्लवॆंदु नन्न मर्मस्थानगळु चुच्चुत्तिवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -913,6 +1072,11 @@ The very core of my heart is being pierced for my not having thrown that head wi
 It hath been heard, O Arjuna, that one incurreth sin by not slaying his foes. Even this is the duty of a Kshatriya, viz., to slay or be slain. Drona was my foe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुन! शत्रुगळन्नु वधिसदे इरुवुदु अधर्मवॆंदु हेळुत्तारॆ. एकॆंदरॆ क्षत्रियन धर्मवे संहरिसुवुदु. इन्नु बेरॆ एनिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथावधश्च शत्रूणामधर्मः श्रूयतेऽर्जुन ।  
@@ -938,6 +1102,11 @@ It hath been heard, O Arjuna, that one incurreth sin by not slaying his foes. Ev
 He hath been righteously slain by me in battle, O son of Pandu, even as thou hast slain the brave Bhagadatta, thy friend.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! निन्न तंदॆय सखनाद शूर भगदत्तनु निन्निंद हेगॆ हतनादनो हागॆ युद्धदल्लि ई शत्रुवू कूड नन्निंद धर्मपूर्वकवागिये हतनागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स शत्रुर्निहतः संख्ये मया धर्मेण पाण्डव।  
@@ -961,6 +1130,11 @@ He hath been righteously slain by me in battle, O son of Pandu, even as thou has
 <details><summary>Ganguli</summary>
 
 Having slain thy grandsire in battle, thou regardest that act to be righteous. Why then shouldst thou regard it unrighteous in me for my having slain my wretched foe?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि पितामहनन्नु संहरिसि निन्नन्नु धर्मात्मनॆंदु तिळिदुकॊंडिरुव नीनु नन्निंद शत्रुवु हतनागलु हेगॆ पापवॆंदू, धर्मवल्लवॆंदू अभिप्रायपडुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1060,6 +1234,11 @@ The wretched Drona was a hater of his disciples.
 Fight now. Victory will be thine.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुन! ज्येष्ठ पांडवनु सुळ्ळुगारनागलिल्ल. अथवा नानु अधार्मिकनागलिल्ल. पापिष्ट आ शिष्यद्रोहियु हतनागिद्दानॆ. युद्धमाडु. विजयवु निन्नदागुत्तदॆ!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानृती पाण्डवो ज्येष्ठो नाहं वाधार्मिकोऽर्जुन।  
@@ -1069,6 +1248,11 @@ Fight now. Victory will be thine.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अर्जुन! तुम्हारे बड़े भाई पाण्डुनन्दन युधिष्ठिर असत्यवादी नहीं हैं और न मैं ही अधर्मी हूँ। द्रोणाचार्य पापी और शिष्यद्रोही थे, इसलिये मारे गये। अब तुम युद्ध करो; विजय तुम्हारे हाथमें है॥४४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोणपर्वदल्लि नारायणास्त्रमोक्षणपर्वदल्लि धृष्टद्युम्नवाक्य ऎन्नुव नूराअरवत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

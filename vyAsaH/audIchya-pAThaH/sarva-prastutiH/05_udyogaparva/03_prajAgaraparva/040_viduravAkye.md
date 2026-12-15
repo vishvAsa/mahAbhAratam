@@ -14,6 +14,11 @@ title_full = "040 धर्मकी महत्ताका प्रतिप
 
 धर्मकी महत्ताका प्रतिपादन तथा ब्राह्मण आदि चारों वर्णोंके धर्मका संक्षिप्त वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विदुरनु धृतराष्ट्रनिगॆ तन्न नीतिवाक्यगळन्नु मुंदुवरॆसिदुदु (1-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "040 धर्मकी महत्ताका प्रतिप
 <details><summary>Ganguli</summary>
 
 "Vidura said, 'Worshipped by the good and abandoning pride, that good man who pursueth his objects without outstepping the limits of his power, soon succeedeth in winning fame, for they that are good, when gratified with a person, are certainly competent to bestow happiness on him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “ऒळ्ळॆयवरु हेळिदंतॆ, एनू सिद्धतॆगळिल्लदे, बहळ शक्तियन्नुपयोगिसिदे कार्यवन्नु माडुववरिगॆ बेगने यशस्सु दॊरॆयुत्तदॆ. प्रसन्नवागिद्दागले ऒळ्ळॆयदु सुखवन्नु तरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _विदुरजी कहते हैं—_ राजन्! जो सज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अधर्मयुक्तवाद महा कार्यवन्नु याव संतनु ऎच्चरिकॆयन्नु नीडदे निल्लिसुत्तानो अवनु सुखवाद निद्दॆयन्नु पडॆयुत्तानॆ मत्तु सर्पवु पॊरॆबिडुवंतॆ तन्न दुःखगळन्नु कळचिकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -97,6 +112,11 @@ _विदुरजी कहते हैं—_ राजन्! जो सज
 He that forsaketh, of his own accord, even a great object owing to its being fraught with unrighteousness, liveth happily, casting off all foes, like a snake that hath cast off its slough. A victory gained by an untruth, deceitful conduct towards the king, and insincerity of intentions expressed before the preceptor,--these three are each equal to the sin of slaying a Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒळ्ळॆयदक्कागि चर्चॆनडॆयुत्तिरुवाग सुळ्ळन्नु हेळुवुदु, राज द्रोह, मत्तु गुरुविन ऎदिरु अप्रमाणीकनागिरुवुदु इवु ब्रह्महत्यॆय सम.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनृते च समुत्कर्षो राजगामि च पैशुनम्।  
@@ -127,6 +147,11 @@ He that forsaketh, of his own accord, even a great object owing to its being fra
 Excessive envy, death, and boastfulness, are the causes of the destruction of prosperity. Carelessness in waiting upon preceptor, haste, and boastlessness, are the three enemies of knowledge. Idleness, inattention, confusion of the intellect, restlessness, gathering for killing time, haughtiness, pride, and covetous ness,--these seven constitute, it is said, the faults of students in the pursuit of learning. How can they that desire pleasure have knowledge? Students, again, engaged in the pursuit of learning, cannot have pleasure. Votaries of pleasure must give up knowledge, and votaries of knowledge must give up pleasure. Fire is never gratified with fuel (but can consume any measure thereof). The great ocean is never gratified with the rivers it receives (but can receive any number of them).
 
 Death is never gratified even with entire living creatures. A beautiful woman is never gratified with any number of men (she may have).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+असूयॆ, मृत्यु मत्तु अतिवादद ऒंदे ऒंदु पदवू श्रीयन्नु कॊल्लुत्तदॆ. अविधेयतॆ, अवसर मत्तु श्लाघनॆगळु विद्यॆय मूरु शत्रुगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -187,6 +212,11 @@ Death is never gratified even with entire living creatures. A beautiful woman is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुखार्थियु हेगॆ विद्यॆयन्नु पडॆयुत्तानॆ? विद्यार्थिगॆ सुखविल्ल. सुखार्थियु विद्यॆयन्नु तॊरॆयबेकु अथवा विद्यार्थियु सुखवन्नु त्यजिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखार्थिनः कुतो विद्या नास्ति विद्यार्थिनः सुखम्।  
@@ -216,6 +246,11 @@ Death is never gratified even with entire living creatures. A beautiful woman is
 <details><summary>Ganguli</summary>
 
 O king, hope killeth patience; Yama killeth growth; anger killeth prosperity; miserliness killeth fame; absence of tending killeth cattle; one angry Brahmana destroyeth a whole kingdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अग्निगॆ कट्टिगॆय तृप्तियॆंबुदिल्ल, सागरक्कॆ नदिगळ तृप्तियायितु ऎन्नुवुदिल्ल, यमनिगॆ सर्वभूतगळ मत्तु पुरुषरिगॆ सुंदर कण्णिन स्त्रीयर तृप्तियॆन्नुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -252,6 +287,11 @@ O king, hope killeth patience; Yama killeth growth; anger killeth prosperity; mi
 Let goats, brass, silver, honey, antidotes of poison, birds, Brahmanas versed in the Vedas, old relatives, and men of high birth sunk in poverty, be always present in thy house.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आसॆयु धृतियन्नु कॊल्लुत्तदॆ. समृद्धियन्नु मरणवु कॊल्लुत्तदॆ. क्रोधवु श्रीयन्नु मत्तु कदर्यतॆयु यशस्सन्नु कॊल्लुत्तदॆ. अपालनॆयु पशुगळन्नु कॊल्लुत्तदॆ मत्तु कृद्धनाद ऒब्बने ब्राह्मणनु राष्ट्रवन्नु कॊल्लुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आशा धृतिं हन्ति समृद्धिमन्तकः  
@@ -275,6 +315,11 @@ Let goats, brass, silver, honey, antidotes of poison, birds, Brahmanas versed in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनॆयल्लि यावागलू इवुगळन्नु इट्टुकॊंडिरबेकु: आडु, कंचु, रथ, मधु, औषधि, पक्षि, श्रोत्रि, संबंधिकनाद वृद्ध, मत्तु कष्टद दिनगळन्नु ऎदुरिसुत्तिरुव गॆळॆय.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -308,6 +353,11 @@ Let goats, brass, silver, honey, antidotes of poison, birds, Brahmanas versed in
 <details><summary>Ganguli</summary>
 
 O Bharata, Manu hath said that goats, bulls, sandal, lyres, mirrors, honey, clarified butter, iron, copper, conch-shells, salagram (the stony-image of Vishnu with gold within) and gorochana should always be kept in one's house for the worship of the gods. Brahmanas, and guests, for all those objects are auspicious.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अदृष्टक्कॆ मत्तु देव, ब्राह्मण मत्तु अतिथिगळ पूजनक्कागि मनॆयल्लि इवन्नु इट्टुकॊळ्ळबेकॆंदु मनुवु हेळिद्दानॆ: आडु, ऎत्तु, चंदन, वीणॆ, कन्नडि, जेनुतुप्प मत्तु बॆण्णॆ, विष, औदुंबर, शंख, सुवर्ण, सुगंध, मत्तु रोचन.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -344,6 +394,13 @@ O Bharata, Manu hath said that goats, bulls, sandal, lyres, mirrors, honey, clar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! ईग नानु हेळुवुदु सर्वपरवादुदु, पुण्य पदवादुदु मत्तु महाविशिष्टवादुदु. कामक्कागली, भयक्कागली, लोभक्कागली मत्तु जीवद कारणक्कागली धर्मवन्नु त्यजिसबारदु.
+
+धर्मवु नित्य. सुख-दुःखगळु अनित्य. जीववु नित्य. देहवु अनित्य. अनित्यवन्नु तॊरॆदु नित्यदल्लि नॆलॆसु. अदरिंद संतोष, अतियाद तृप्ति, मत्तु लाभवन्नू पडॆयुत्तीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -385,6 +442,11 @@ O Bharata, Manu hath said that goats, bulls, sandal, lyres, mirrors, honey, clar
 O sire, I would impart to thee another sacred lesson productive of great fruits, and which is the highest of all teachings, viz., virtue should never be forsaken from desire, fear, or temptation, nay, nor for the sake of life itself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महासेनॆगळन्नु महानुभावरन्नु नोडु: धनधान्यगळिंद तुंबिद भूमियन्नु आळि, विपुल भोगगळन्नू, राज्यगळन्नू तॊरॆदु नरेंद्ररु अंतकन वशरागि होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाबलान् पश्य महानुभावान्  
@@ -416,6 +478,11 @@ Virtue is everlasting; pleasure and pain are transitory; life is, indeed, everla
 Behold, illustrious and mighty kings, having ruled lands abounding with wealth and corn, have become the victims of the Universal Destroyer, leaving behind their kingdoms and vast sources of enjoyment. The son brought up with anxious care, when dead, is taken up and carried away by men (to the burning ground).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मृतन पुत्रनु दुःखदिंद तुंबिरलु मनुष्यरु अवनन्नु ऎत्तिकॊंडु स्वगृहद हॊरगॆ तॆगॆदुकॊंडु होगि, आ कूदलु कॆदरिद, करुणवागि रोदिसुत्तिरुववरु अवनन्नु चितॆय मध्यदल्लि कट्टिगॆयंतॆ ऎसॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृतं पुत्रं दुःखपुष्टं मनुष्या  
@@ -445,6 +512,11 @@ Behold, illustrious and mighty kings, having ruled lands abounding with wealth a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तीरिकॊंडवन शरीरवन्नु कागॆ-अग्निगळु मुगिसुवंतॆ अवन धनवन्नु बेरॆयवरु भोगिसुत्तारॆ. इल्लिंद अल्लिगॆ ऎरडे विषयगळन्नु तॆगॆदुकॊंडु होगुत्तेवॆ: पुण्य मत्तु पाप.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यो धनं प्रेतगतस्य भुङ्क्ते  
@@ -470,6 +542,11 @@ Behold, illustrious and mighty kings, having ruled lands abounding with wealth a
 <details><summary>Ganguli</summary>
 
 With the dishevelled hair and crying piteously, they then cast the body into the funeral pyre, as if it were a piece of wood. Others enjoy the deceased's wealth, while birds and fire feast on the elements of his body. With two only he goeth to the other world, viz., his merits and his sins which keep him company.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बांधवरु, स्नेहितरु मत्तु मक्कळु अग्निगॆ हाकि हिंदिरुगि होगुत्तारॆ. स्वयंकृत कर्मगळे पुरुषनन्नु हिंबालिसि बरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -530,6 +607,11 @@ With the dishevelled hair and crying piteously, they then cast the body into the
 Throwing away the body, O sire, relatives, friends, and sons retrace their steps, like birds abandoning trees without blossoms and fruits. The person cast into the funeral pyre is followed only by his own acts. Therefore, should men carefully and gradually earn the merit of righteousness. In the world above this, and also in that below this, there are regions of great gloom and darkness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई लोकद मेलू मत्तु कॆळगू महा अंधकारद लोकगळिवॆ. राजन्! अल्लिये इंद्रियगळु महा मोहक्कॊळगागुत्तवॆ ऎंदु तिळिदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्माल्लोकादूर्ध्वममुष्य चाधो  
@@ -570,6 +652,11 @@ Throwing away the body, O sire, relatives, friends, and sons retrace their steps
 Know, O king, that those are regions where the senses of men are exceedingly afflicted. Oh, let not any of those places to thine. Carefully listening to these words, if thou canst act according to them, thou wilt obtain great fame in this world of men, and fear will not be thine here or hereafter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मातुगळन्नु जाग्रतॆयिंद केळिकॊंडु अदरंतॆये नडॆदुकॊंडरॆ नीनु जीव लोकदल्लि परम यशस्सन्नु पडॆयुत्तीयॆ. इल्लि अथवा अल्लि निनगॆ भयविरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं वचः शक्ष्यसि चेद् यथाव-  
@@ -602,6 +689,11 @@ Know, O king, that those are regions where the senses of men are exceedingly aff
 <details><summary>Ganguli</summary>
 
 O Bharata, the soul is spoken of as a river; religious merit constitutes its sacred baths; truth, its water; self-control, its banks; kindness, its waves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आत्मवन्नु नदियॆंदू, माडिद पुण्यगळु अदर तीर्थगळॆंदु, सत्यवु अदरल्लिरुव नीरॆंदू, धृतियु अदर दडवॆंदू, करुणॆयु अदर अलॆगळॆंदू हेळुत्तारॆ. पुण्यकर्मियु अदरल्लि स्नानमाडि शुद्धनागुत्तानॆ. आत्मवु पुण्यकरवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -637,6 +729,11 @@ O Bharata, the soul is spoken of as a river; religious merit constitutes its sac
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कामक्रोधगळु ई नदिय मॊसळॆगळु, पंचेंद्रियगळु नीरु. धृतियन्नु नावॆयन्नागि माडिकॊंडु जन्मवॆन्नुव कंदरवन्नु दाटु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामक्रोधग्राहवतीं पञ्चेन्द्रियजलां नदीम् ।  
@@ -669,6 +766,11 @@ O Bharata, the soul is spoken of as a river; religious merit constitutes its sac
 He that is righteous purifieth himself by a bath therein, for the soul is sacred, and the absence of desire is the highest merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारु प्रज्ञावृद्ध, धर्मवृद्ध, विद्यावृद्ध मत्तु वयस्सिनल्लियू वृद्धनाद स्वबंधुवन्नु कार्याकार्यगळल्लि पूजिसि, संतोषगॊळिसि, केळि तिळिदुकॊळ्ळुत्तानो अवनु ऎंदू दारि तप्पुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रज्ञावृद्धं धर्मवृद्धं स्वबन्धुं  
@@ -690,6 +792,11 @@ He that is righteous purifieth himself by a bath therein, for the soul is sacred
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतियिंद शिश्न-हॊट्टॆगळन्नु, कण्णिनिंद कैकालुगळन्नु, मनस्सिनिंद कण्णु-किविगळन्नु मत्तु कर्मगळिंद मनस्सु-मातुगळन्नु रक्षिसिकॊळ्ळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -721,6 +828,11 @@ He that is righteous purifieth himself by a bath therein, for the soul is sacred
 <details><summary>Ganguli</summary>
 
 O king, life is a river whose waters are the five senses, and whose crocodiles and sharks are desire and anger. Making self-control thy raft, cross thou its eddies which are represented by repeated births! Worshipping and gratifying friends that are eminent in wisdom, virtue, learning, and years, he that asketh their advice about what he should do and should not do, is never misled. One should restrain one's lust and stomach by patience; one's hands and feet by one's eyes; one's eyes and ears by one's mind; and one's mind and words by one's acts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू स्नानमाडुव, नित्यवू यज्ञोपवीतवन्नु धरिसुव, नित्यवू स्वाध्यायदल्लि तॊडगिरुव, अशुद्ध आहारवन्नु वर्जिसुव, सत्यवन्नु हेळुव, गुरुविन कॆलसवन्नु माडिकॊडुव ब्राह्मणनु ब्रह्मलोकदिंद बीळुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -761,6 +873,11 @@ Having properly worshipped Brahmanas, Kshatriyas, and Vaisayas in due order, and
 "Dhritarashtra said, It is even so as thou always teachest me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदाध्ययन माडि, अग्नियन्नु इष्टि-यज्ञगळिंद परिपालिसिकॊंडु प्रजॆगळन्नु पालिसुव, गो-ब्राह्मणर सलुवागि शस्त्रगळन्नुपयोगिसि अंतरात्मनन्नु शुद्धीकरिसिकॊंड, मत्तु संग्रामदल्लि हतनाद क्षत्रियनु स्वर्गवन्नेरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधीत्य वेदान् परिसंस्तीर्य चाग्नी-  
@@ -796,6 +913,11 @@ Having properly worshipped Brahmanas, Kshatriyas, and Vaisayas in due order, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अध्ययन माडिद, कालक्कॆ तक्कंतॆ धनवन्नु ब्राह्मणरल्लि, क्षत्रियरल्लि मत्तु आश्रितरल्लि हंचिकॊंड, मूरु अग्निगळिंद शुद्धीकरिसल्पट्ट पुण्य धूमवन्नु आघ्राणिसिद वैश्यनु मरणद नंतर स्वर्गदल्लि देवसुखवन्नु भोगिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैश्योऽधीत्य ब्राह्मणान् क्षत्रियांश्च  
@@ -827,6 +949,11 @@ Having properly worshipped Brahmanas, Kshatriyas, and Vaisayas in due order, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्रमेणवागि ब्राह्मण, क्षत्रिय मत्तु वैश्यवर्णदवरन्नु सरियागि पूजिसिद शूद्रनु, तन्न पापगळन्नु दहिसिकॊंडु, देहवन्नु तॊरॆद नंतर, व्यथॆगळिल्लद स्वर्गसुखगळन्नु भोगिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्म क्षत्रं वैश्यवर्णं च शूद्रः  
@@ -850,6 +977,11 @@ Having properly worshipped Brahmanas, Kshatriyas, and Vaisayas in due order, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु एकॆ निनगॆ चात्रुर्वण्यगळ धर्मद कुरितु हेळिदॆनॆन्नुवुदन्नु केळु. पांडुपुत्रनु क्षात्रधर्मद कॊरतॆयल्लिद्दानॆ. राजन्! नीनु अवनिगॆ राजधर्मदॊंदिगॆ जोडिसु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -888,6 +1020,11 @@ Having properly worshipped Brahmanas, Kshatriyas, and Vaisayas in due order, and
 O amiable one, my heart also inclineth that very way of which thou tellest me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “सौम्य! इदन्ने नीनु नित्यवू ननगॆ हेळिकॊंडु बंदिद्दीयॆ. नन्न बुद्धियू कूड नीनु हेळुवुदक्कॆ स्पंदिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतद् यथा त्वं मामनुशाससि नित्यदा।  
@@ -918,6 +1055,11 @@ _धृतराष्ट्रने कहा—_ विदुर! तुम �
 Although, however, I incline in my mind towards the Pandavas even as thou teachest me to do, yet as soon as I come in contact with Duryodhana it turneth off in a different way.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सदा नन्न बुद्धियु पांडवर कडॆये इरुत्तदॆ. आदरॆ दुर्योधननॊडनॆ इरुवाग पुनः अदु हिंदिरुगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तु बुद्धिः कृताप्येवं पाण्डवान् प्रति मे सदा।  
@@ -943,6 +1085,11 @@ Although, however, I incline in my mind towards the Pandavas even as thou teache
 No creature is able to avert fate. Indeed, Destiny, I think, is certain to take its course; individual exertion is futile.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव मनुष्यनू तन्न विधियन्नु अतिक्रमिसलु शक्यनिल्ल. विधिये ऎल्लवन्नू माडुत्तदॆ. पुरुष प्रयत्नवु निरर्थक ऎंदु ननगन्निसुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न दिष्टमभ्यतिक्रान्तुं शक्यं भूतेन केनचित्।  
@@ -952,6 +1099,11 @@ No creature is able to avert fate. Indeed, Destiny, I think, is certain to take 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 प्रारब्धका उल्लंघन करनेकी शक्ति किसी भी प्राणीमें नहीं है। मैं तो प्रारब्धको ही अचल मानता हूँ, उसके सामने पुरुषार्थ तो व्यर्थ है॥३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि प्रजागर पर्वदल्लि विदुरनीतिवाक्यदल्लि नल्वत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

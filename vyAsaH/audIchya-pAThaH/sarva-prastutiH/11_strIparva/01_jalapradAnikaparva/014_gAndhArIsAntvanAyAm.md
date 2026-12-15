@@ -14,6 +14,11 @@ title_full = "014 पाण्डवोंको शाप देनेके �
 
 पाण्डवोंको शाप देनेके लिये उद्यत हुई गान्धारीको व्यासजीका समझाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्ण मत्तु पांडवरु गांधारियन्नु संदर्शिसुवुदक्कॆ मॊदले पुत्रशोकदिंद कुपितळागि युधिष्ठिरनन्नु शपिसलु बयसुत्तिद्द गांधारियन्नु व्यासनु समाधानगॊळिसिदुदु (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "014 पाण्डवोंको शाप देनेके �
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "Commanded by Dhritarashtra, those bulls of Kuru’s race, the Pandava brothers, accompanied by Keshava, then proceeded to see Gandhari.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “धृतराष्ट्रनिंद अनुज्ञॆयन्नु पडॆदु आ कुरुपुंगव भ्रातररॆल्लरू केशवनॊडगूडि गांधारिय बळिबंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 The faultless Gandhari, afflicted with grief on account of the death of her hundred sons, recollecting that king Yudhishthira the just had slain all his enemies, wished to curse him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषि सत्यवती पुत्रनु पुत्रशोकार्तळागिद्द अनिंदितॆ गांधारियु अमित्ररन्नु संहरिसिद्द धर्मराज युधिष्ठिरनन्नु शपिसलु इच्छिसुत्तिद्दाळॆंदु मत्तु पांडवर कुरितु अवळिगिद्द अभिप्रायवन्नु आ मॊदले तिळिदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो ज्ञात्वा हतामित्रं युधिष्ठिरमुपागतम्।  
@@ -103,6 +118,11 @@ The faultless Gandhari, afflicted with grief on account of the death of her hund
 Understanding her evil intentions towards the Pandavas, the son of Satyavati addressed himself for counteracting them at the very outset. Having cleansed himself by the sacred and fresh water of the Ganga, the great rishi, capable of proceeding everywhere at will with the fleetness of the mind, came to that spot. Capable of seeing the heart of every creature with his spiritual vision and with his mind directed towards it, the sage made his appearance there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ परम ऋषियु पवित्रवू सुगंधितवू आद गंगॆय शुद्धनीरिनल्लि आचमन माडि मनोवेगदल्लि अवळिद्द प्रदेशक्कॆ आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याः पापमभिप्रायं विदित्वा पाण्डवान् प्रति।  
@@ -133,6 +153,11 @@ Understanding her evil intentions towards the Pandavas, the son of Satyavati add
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनस्सन्नु केंद्रीकरिसि दिव्य दृष्टियिंद अवनु सर्व प्राणिगळ भाववन्नु तिळिदुकॊळ्ळुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्येन चक्षुषा पश्यन् मनसा तद्‌गतेन च।  
@@ -156,6 +181,11 @@ Understanding her evil intentions towards the Pandavas, the son of Satyavati add
 <details><summary>Ganguli</summary>
 
 Endued with great ascetic merit and ever intent on saying what was for the benefit of creatures, the rishi, addressing his daughter-in-law at the proper moment, said, ‘Do not avail thyself of this opportunity for denouncing a curse. On the other hand, utilize it for showing thy forgiveness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हितवादी महातपस्वियु शापकालवन्नु कळॆदु शांतिय कालवन्नु बरगॊळिसलोसुग तन्न सॊसॆगॆ कालक्कॆ तक्कंतह मातुगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -194,6 +224,11 @@ Endued with great ascetic merit and ever intent on saying what was for the benef
 Thou shouldst not be angry with the Pandavas, O Gandhari! Set thy heart on peace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“गांधारी! पांडवर मेलॆ कोपिसबेड! शांतळागु! सिट्टन्नु नियंतिसिको! नन्न ई मातन्नु केळु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कोपः पाण्डवे कार्यो गान्धारि शममाप्नुहि।  
@@ -230,6 +265,11 @@ Thou shouldst not be angry with the Pandavas, O Gandhari! Set thy heart on peace
 Restrain the words that are about to fall from thy lips. Listen to my advice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हदिनॆंटु दिनगळ हिंदॆ विजयवन्नु इच्छिसिद निन्न पुत्रनु “अम्मा! शत्रुगळॊंदिगॆ युद्धमाडुव ननगॆ मंगळवन्नु आशीर्वदिसु!” ऎंदु निन्नल्लि केळिकॊंडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तास्यष्टादशाहानि पुत्रेण जयमिच्छता ।  
@@ -261,6 +301,11 @@ Restrain the words that are about to fall from thy lips. Listen to my advice.
 Thy son, desirous of victory, had besought thee every day for the eighteen days that battle lasted, saying, "O mother, bless me who am fighting with my foes." Implored every day in these words by thy son desirous of victory, the answer thou always gavest him was, "Thither is victory where righteousness is!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विजयैषिणियाद अवनु निन्नल्लि पदे पदे अदन्ने बेडुत्तिद्दनु. गांधारी! आग “धर्मवॆल्लिरुवुदो अल्लि जयविरुत्तदॆ!” ऎंदु हेळुत्तिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तथा याच्यमाना त्वं काले काले जयैषिणा।  
@@ -284,6 +329,11 @@ Thy son, desirous of victory, had besought thee every day for the eighteen days 
 <details><summary>Ganguli</summary>
 
 I do not, O Gandhari, remember that any words spoken by thee have become false. Those words, therefore, that thou, implored by Duryodhana, saidst unto him, could not be false. Thou art always employed in the good of all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गांधारी! नीनाडिद यावॊंदु मातू इदक्कॆ मॊदलु सुळ्ळादुदु ननगॆ नॆनपिल्ल. नीनु यावागलू प्राणिगळ हितदल्लिये तत्परळागिरुववळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -367,6 +417,11 @@ Having without doubt reached the other shore in that dreadful battle of Kshatriy
 Remembering thy own righteousness and the words spoken by thyself, restrain thy wrath, O Gandhari! Do not act otherwise, O thou that art beautiful in speech.’ Hearing these words, Gandhari said, ‘O holy one, I do not cherish any ill feelings towards the Pandavas, nor do I wish that they should perish.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनस्विनी! गांधारी! सत्यवादिनी! नीनाडिद आ धर्मद मातन्नु नॆनपिसिकॊंडु कोपवन्नु उपशमनगॊळिसु! पुनः हीगॆ माडबेड!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वं च धर्मं परिस्मृत्य वाचं चोक्तां मनस्विनि।  
@@ -397,6 +452,11 @@ Remembering thy own righteousness and the words spoken by thyself, restrain thy 
 In consequence, however, of grief for the death of my sons, my heart is very much agitated.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गांधारियु हेळिदळु: “भगवन्! नानु असूयॆपडुत्तिल्ल. अवर नाशवन्नू बयसुत्तिल्ल. आदरॆ पुत्रशोकदिंद नन्न मनोबलवु विह्वलगॊंडिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन्नाभ्यसूयामि नैतानिच्छामि नश्यतः ।  
@@ -422,6 +482,11 @@ _गान्धारी बोली—_  भगवन्! मैं पाण
 I know that I should protect the Pandavas with as much care as Kunti herself protects them, and that Dhritarashtra also should protect them as I should.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंतियु हेगॆ कौंतेयरन्नु रक्षिसुवळो हागॆये नानू अवरन्नु रक्षिसबेकु. धृतराष्ट्रनु हेगॆ अवरन्नु रक्षिसुत्तानो हागॆ नानू रक्षिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैव कुन्त्या कौन्तेया रक्षितव्यास्तथा मया।  
@@ -445,6 +510,11 @@ I know that I should protect the Pandavas with as much care as Kunti herself pro
 <details><summary>Ganguli</summary>
 
 Through the fault of Duryodhana and of Shakuni the son of Subala, and through the action of Karna and Duhshasana, extermination of the Kurus hath taken place.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधन, सौबल शकुनि, मत्तु कर्ण-दुःशासनर अपराधदिंदागि ई कुरुसंक्षयवु नडॆदुहोयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -478,6 +548,11 @@ Through the fault of Duryodhana and of Shakuni the son of Subala, and through th
 In this matter the slightest blame cannot attach to Vibhatsu or to Pritha’s son Vrikodara, or to Nakula or Sahadeva, or to Yudhishthira himself. While engaged in battle, the Kauravas, swelling with arrogance and pride, have fallen along with many others (that came to their aid).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बीभत्सुवागली, पार्थ वृकोदरनागली, नकुल-सहदेवरागली अथवा युधिष्ठिरनागली अपराध माडिरुवुदु तिळिदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नापराध्यति बीभत्सुर्न च पार्थो वृकोदरः।  
@@ -501,6 +576,11 @@ In this matter the slightest blame cannot attach to Vibhatsu or to Pritha’s so
 <details><summary>Ganguli</summary>
 
 I am not grieved at this.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरवरु परस्पर युद्धमाडुत्ता अन्यरन्नु कॊच्चिहाकुत्ता हतरादरु. अदरल्लि ननगॆ असमाधानवेनू इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -541,6 +621,11 @@ I am not grieved at this.
 But there has been one act done by Bhima in the very presence of Vasudeva (that moves my resentment). The high-souled Vrikodara, having challenged Duryodhana to a dreadful encounter with mace, and having come to know that my son, while careering in diverse kinds of motion in the battle, was superior to him in skill, struck the latter below the navel.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ वासुदेवनु नोडुत्तिद्दंतॆये महामनस्वि भीमनु दुर्योधननन्नु गदायुद्धक्कॆ आह्वानिसि, शिक्षणदल्लि अवनु तनगिंतलू अधिकनॆंदु तिळिदु, रणदल्लि अनेक रीतिगळल्लि तिरुगुत्तिद्द अवनन्नु नाभिय कॆळगॆ हॊडॆदनॆंदु नन्न कोपवु हॆच्चुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं तु कर्माकरोद् भीमो वासुदेवस्य पश्यतः।  
@@ -568,6 +653,11 @@ But there has been one act done by Bhima in the very presence of Vasudeva (that 
 It is this that moves my wrath. Why should heroes, for the sake of their lives, cast off obligations of duty that have been determined by high-souled persons conversant with every duty?’"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्मरु हाकिकॊट्ट धर्मवन्नु, युद्धदल्लि प्राणवन्नु उळिसिकॊळ्ळुवुदक्कोस्कर धर्मज्ञरु हेगॆ ताने त्यागमाडुत्तारॆ?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं नु धर्मं धर्मज्ञैः समुद्दिष्टं महात्मभिः।  
@@ -577,6 +667,11 @@ It is this that moves my wrath. Why should heroes, for the sake of their lives, 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 धर्मज्ञ महात्माओंने गदायुद्धके लिये जिस धर्मका प्रतिपादन किया है, उसे शूरवीर योद्धा रणभूमिमें किसी तरह अपने प्राण बचानेके लिये कैसे त्याग सकते हैं?॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि स्त्रीपर्वदल्लि गांधारीसांत्वन ऎन्नुव हदिमूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

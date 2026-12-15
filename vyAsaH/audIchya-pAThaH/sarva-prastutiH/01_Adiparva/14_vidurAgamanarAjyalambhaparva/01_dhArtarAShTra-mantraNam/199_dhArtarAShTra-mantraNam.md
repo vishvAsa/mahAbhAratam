@@ -29,6 +29,11 @@ title_full = "199 पाण्डवोंके विवाहसे दुर
 
 पाण्डवोंके विवाहसे दुर्योधन आदिकी चिन्ता, धृतराष्ट्रका पाण्डवोंके प्रति प्रेमका दिखावा और दुर्योधनकी कुमन्त्रणा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवरु जीवितरागिद्दारॆ मत्तु द्रौपदियन्नु गॆद्दिद्दारॆ ऎंदु तिळिदु दुःखितरागि “दैववे परमवादद्दु पौरुषवु निरर्थक” ऎंदु योचिसुत्ता दुर्योधनादिगळु हस्तिनापुरक्कॆ हिंदिरुगिदुदु (1-13). पांडवर यशस्सन्नु विदुरनिंद तिळिद धृतराष्ट्रनु संतोषवन्नु व्यक्तपडिसुवुदु (14-22). संतोषपट्ट तंदॆयन्नु मूदलिसि अवनु एनु माडलिद्दानॆंदु दुर्योधननु प्रश्निसुवुदु (23-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -47,6 +52,11 @@ title_full = "199 पाण्डवोंके विवाहसे दुर
 <details><summary>Ganguli (vv. 1–2)</summary>
 
 (Viduragamana Parva)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आप्त चररु राजनिगॆ विषयवन्नु तंदु हेळिदरु: “शुभॆ द्रौपदियु पांडवरन्नु पतियरन्नागि स्वीकरिसिदळु. आ धनुस्सिनिंद लक्ष्यवन्नु भेधिसिद महात्मने महाबाणधनुर्धर विजयिगळल्लि श्रेष्ठ अर्जुन. अल्लिद्द मद्रराज शल्यनन्नु मेलक्कॆत्ति गरगरनॆ तिरुगिसि वृक्षवन्नु हिडिदु रणदल्लि पुरुषरन्नु सदॆबडिद महात्म बलियु भीमसंस्पर्ष शत्रुसेनांगपातन भीम.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -104,6 +114,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'The news was carried unto all the monarchs (who had come to the Self-choice of Draupadi) by their trusted spies that the handsome Draupadi had been united in marriage with the sons of Pandu. And they were also informed that the illustrious hero who had bent the bow and shot the mark was none else than Arjuna, that foremost of victorious warriors and first of all wielders of the bow and arrows. And it became known that the mighty warrior who had dashed Salya, the king of Madra, on the ground, and who in wrath had terrified the assembled monarchs by means of the tree (he had uprooted), and who had taken his stand before all foes in perfect fearlessness, was none else than Bhima, that feller of hostile ranks, whose touch alone was sufficient to take the lives out of all foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ पुत्रर सहित कुंतियु जतुगृहदल्लि सुट्टुहोगिद्दळु ऎंदु केळिद मनुजेंद्ररु ब्राह्मण वेषदल्लिद्दवरु राज पांडु मत्तु कुंतिय मक्कळु ऎंदु केळि विस्मितरादरु. अवरु पुनर्जन्मताळिद्दारॆ ऎंदु सर्व पार्थिवरू अंदुकॊंडरु. पुरोचननु ऎसगिद्द आ क्रूर कर्मक्कागि भीष्म मत्तु कौरव धृतराष्ट्रनन्नु हीगळॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -960,6 +975,11 @@ Exertion is fruitless; fie on our exertions, O brother!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्वयंवरवु मुगियुत्तले पांडवरु आय्कॆगॊंडिद्दारॆ ऎंदु तिळिदु सर्व राजरू बंद दारियल्लि हिंदिरुगिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृत्ते स्वयंवरे चैव राजानः सर्व एव ते।  
@@ -985,6 +1005,11 @@ Exertion is fruitless; fie on our exertions, O brother!
 <details><summary>Ganguli (vv. 9–12)</summary>
 
 The Pandavas are still alive!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विमनस्क राज दुर्योधननु अश्वत्थाम, मातुल, कर्ण, कृप मत्तु तन्न भ्रातृगळ सहित द्रौपदियु श्वेतवाहनन्नु वरिसिद्दुदन्नु कंडु विनिवृतनागि हिंदिरुगिदनु. नाचिकॊंड दुःशासननु अवनल्लि पिसुमातिनल्लि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1031,6 +1056,11 @@ The Pandavas are still alive!'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“ब्राह्मणनागिल्लदिद्दरॆ ऎंदू अवनु द्रौपदियन्नु पडॆयुत्तिरलिल्ल. राजन्! यारिगू अवनु धनंजयनॆंदु गॊत्तागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यसौ ब्राह्मणो न स्याद् विन्देत द्रौपदीं न सः।  
@@ -1050,6 +1080,11 @@ The Pandavas are still alive!'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दैववे परमवादद्दु पौरुषवु निरर्थक ऎन्नुवुदु नन्न अभिप्राय. पांडवरु इन्नू जीवदिंदिद्दारॆंदरॆ नम्म पौरुषक्कॆ धिक्कार!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1081,6 +1116,11 @@ The Pandavas are still alive!'
 Speaking unto one another thus and blaming Purochana (for his carelessness), they then entered the city of Hastinapura, with cheerless and sorrowful hearts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति मातनाडुत्ता पुरोचननन्नु निंदिसुत्ता आ विगतचेतस दीनरु हस्तिनपुरवन्नु प्रवेशिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सम्भाषमाणास्ते निन्दन्तश्च पुरोचनम्।  
@@ -1106,6 +1146,11 @@ Speaking unto one another thus and blaming Purochana (for his carelessness), the
 <details><summary>Ganguli</summary>
 
 Beholding the mighty sons of Pritha, escaped from the burning house of lac and allied with Drupada, and thinking of Dhrishtadyumna and Sikhandin and the other sons of Drupada all accomplished in fight, they were struck with fear and overcome with despair.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बॆंकियिंद तप्पिसिकॊंडु द्रुपदनन्नु सेरिद आ महौजस पार्थरन्नु नोडि मत्तु सर्व युद्ध विशारद धृष्टध्युम्न, शिखंडि मत्तु द्रुपदन इतर मक्कळन्नु योचिसि अवरॆल्लरू विगतसंकल्परागि नडुगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1135,6 +1180,11 @@ Beholding the mighty sons of Pritha, escaped from the burning house of lac and a
 <details><summary>Ganguli</summary>
 
 "Then Vidura, having learnt that Draupadi had been won by the Pandavas and that the sons of Dhritarashtra had come back (to Hastinapura) in shame, their pride humiliated, became filled with joy. And, O king, approaching Dhritarashtra, Kshattri said, 'The Kurus are prospering by good luck!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! आदरॆ द्रौपदियु पांडवरन्नु वरिसिदळु मत्तु धार्तराष्ट्रर दर्पवु भग्नवागि नाचिकॊंडु हिंदिरुगिदरु ऎंदु केळि संतोषगॊंड क्षत्त विदुरनु विस्मितनागि “कुरुगळु वर्धिसिद्दारॆ!” ऎंदु धृतराष्ट्रनिगॆ कूगि हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1171,6 +1221,11 @@ Beholding the mighty sons of Pritha, escaped from the burning house of lac and a
 Hearing those words of Vidura, the son of Vichitravirya, wondering, said in great glee, 'What good luck, O Vidura! What good luck!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! विदुरन ई मातुगळन्नु केळि परमप्रीत नृप वैचित्रवीर्यनु “ऒळ्ळॆयदे आयितु! ऒळ्ळॆयदे आयितु!” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैचित्रवीर्यस्तु वचो निशम्य विदुरस्य तत्।  
@@ -1202,6 +1257,11 @@ Hearing those words of Vidura, the son of Vichitravirya, wondering, said in grea
 From ignorance, the blind monarch understood that his eldest son Duryodhana had been chosen by Drupada's daughter as her lord. And the king immediately ordered various ornaments to be made for Draupadi. And he commanded that both Draupadi and his son Duryodhana should be brought with pomp to Hastinapura.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्राज्ञचक्षु नरेश्वरनु अविज्ञानदिंद द्रुपद कन्यॆयु तन्न ज्येष्ठ पुत्र दुर्योधननन्ने वरिसिद्दाळॆ ऎंदु भाविसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्यते स वृतं पुत्रं ज्येष्ठं द्रुपदकन्यया।  
@@ -1227,6 +1287,11 @@ From ignorance, the blind monarch understood that his eldest son Duryodhana had 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु द्रौपदिगोस्कर बहु भूषणगळन्नु मत्तु “कृष्णॆयन्नु करॆदुकॊंडु बा!” ऎंदु पुत्र दुर्योधननिगॆ आज्ञापिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ त्वाज्ञापयामास द्रौपद्या भूषणं बहु।  
@@ -1251,6 +1316,11 @@ From ignorance, the blind monarch understood that his eldest son Duryodhana had 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर विदुरनु “पांडवरु वरिसल्पट्टिद्दारॆ! सर्व वीररू कुशलदिंदिद्दारॆ! बहु बलसमन्वितरॊंदिगॆ संबंधवन्नु माडिकॊंड अवरु द्रुपदनिंद सत्करिसल्पट्टिद्दारॆ” ऎंदु वरदिमाडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1401,6 +1471,11 @@ _धृतराष्ट्र (फिर) बोले—_ विदुर! �
 Their relatives, and others whom they have gained as allies, are all endued with great strength.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “पांडुविन पुत्ररु अवनिगॆ हेगो अदक्किंतलू अधिकवागि ननगागुत्तारॆ. विदुर! वीर पांडवरु कुशलरागिद्दु मित्ररन्नु पडॆदिद्दारॆ ऎंदु केळि नन्न संतोषवु इन्नू हॆच्चागिदॆ ऎंदु नन्न अनिसिकॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् ते कुशलिनो वीरा मित्रवन्तश्च पाण्डवाः।  
@@ -1435,6 +1510,11 @@ Their relatives, and others whom they have gained as allies, are all endued with
 <details><summary>Ganguli</summary>
 
 Who amongst monarchs in prosperity or adversity would not like to have Drupada with his relatives as an ally?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षत्त! संपत्तन्नु कळॆदुकॊंड मत्तु बलशालियागबेकॆन्नुव याव पार्थिवनु द्रुपद मत्तु अवन बांधवर मित्रत्ववन्नु बयसुवुदिल्ल?””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1473,6 +1553,11 @@ Who amongst monarchs in prosperity or adversity would not like to have Drupada w
 "Vaisampayana continued, 'Having heard these words of the monarch, Vidura said, 'O king, let thy understanding remain so without change for a hundred years!' Having said this Vidura returned to his own abode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवनु हागॆ हेळलु विदुरनु उत्तरिसिदनु: “राजन्! निन्न ई बुद्धियु नूरु वर्षगळु सदा इरलि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तथा भाषमाणं तु विदुरः प्रत्यभाषत।  
@@ -1507,6 +1592,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Then, O monarch, there came unto Dhritarashtra, Duryodhana and the son of Radha, Karna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! नंतर दुर्योधन मत्तु राधेयरु धृतराष्ट्रनल्लिगॆ बंदु ई मातुगळन्नाडिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनश्चापि राधेयश्च विशाम्पते।  
@@ -1532,6 +1622,13 @@ Then, O monarch, there came unto Dhritarashtra, Duryodhana and the son of Radha,
 <details><summary>Ganguli</summary>
 
 Addressing the monarch, they said, 'We cannot, O king, speak of any transgression in the presence of Vidura! We have now found thee alone, and will, therefore, say all we like! What is this that thou hast, O monarch, desired to do? Dost thou regard the prosperity of thy foes as if it were thy own, that thou hast been applauding the Pandavas, O foremost of men, in the presence of Vidura?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नृप! विदुरन सन्निधियल्लि निन्नॊडनॆ मातनाडलु साध्यवागलिल्ल. आदुदरिंद नावु निन्नल्लि एकांतदल्लि केळुत्तिद्देवॆ. नीनु ईग एनु माडबेकॆंदु योचिसिद्दीयॆ?
+
+तात! द्विपदरल्लि श्रेष्ठ! विदुरन ऎदिरु अवर प्रशंसॆयन्नु माडुत्तिद्दॆयल्ल! निन्न प्रतिस्पर्धिगळ यशस्सन्नु निन्नदे यशस्सॆंदु भाविसुत्तिद्दीया?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1566,6 +1663,11 @@ Addressing the monarch, they said, 'We cannot, O king, speak of any transgressio
 O sinless one, thou actest not, O king, in the way thou shouldst!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! अनघ! ऒंदु कॆलसवन्नु माडबेकॆंदिद्दरॆ इन्नॊंदन्नु माडिबिडुत्तीयॆ. तात! एनादरू माडि नित्यवू अवर बलवन्नु नाशपडिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यस्मिन् नृप कर्तव्ये त्वमन्यत् कुरुषेऽनघ।  
@@ -1596,6 +1698,11 @@ O sinless one, thou actest not, O king, in the way thou shouldst!
 O father, we should now act every day in such a way as to weaken (the strength of) the Pandavas. The time hath come, O father, for us to take counsel together, so that the Pandavas may not swallow us all with our children and friends and relatives.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु नम्मन्नु पुत्र बल बांधवर सहित नुंगलारदंतॆ नावॆल्लरू एनादरू उपायवन्नु योचिसुव कालवु प्राप्तवागिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वयं प्राप्तकालस्य चिकीर्षां मन्त्रयामहे।  
@@ -1605,6 +1712,11 @@ O father, we should now act every day in such a way as to weaken (the strength o
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘इस समय जैसा अवसर उपस्थित है, इसमें हमें क्या करना चाहिये—यही सोच-विचारकर निश्चय करना है, जिससे वे पाण्डव पुत्र, बान्धव तथा सेनासहित हमारा सर्वनाश न कर बैठें’॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि विदुरागमनपर्वदल्लि दुर्योधनवाक्यदल्लि नूरातॊंभत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

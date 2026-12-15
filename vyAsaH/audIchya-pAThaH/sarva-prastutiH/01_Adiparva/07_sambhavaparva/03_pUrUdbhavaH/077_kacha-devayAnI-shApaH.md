@@ -18,6 +18,11 @@ title_full = "077 देवयानीका कचसे पाणिग्र
 
 देवयानीका कचसे पाणिग्रहणके लिये अनुरोध, कचकी अस्वीकृति तथा दोनोंका एक-दूसरेको शाप देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+देवयानियु कचनन्नु मदुवॆयागलु केळिकॊळ्ळलु कचनु निराकरिसुवुदु (1-15). देवयानियु कचनिगॆ शापवन्नित्तुदुदु, कचनु मरुशापवन्नित्तिदुदु (16-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,13 @@ title_full = "077 देवयानीका कचसे पाणिग्र
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'After the expiry of the period of his vow, Kacha, having obtained his preceptor's leave, was about to return to the abode of the celestials, when Devayani, addressing him, said, 'O grandson of the Rishi Angiras, in conduct and birth, in learning, asceticism and humility, thou shinest most brightly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “व्रतद अवधियु मुगिदु, गुरुविनिंद अप्पणॆयन्नु पडॆदु अवनु स्वर्गलोकक्कॆ हॊरडुवाग देवयानियु हेळिदळु:
+
+“ऋषि अंगिरसन मॊम्मगने! नीनु निन्न नडवळिकॆयल्लि, विद्यॆयल्लि, तपस्सिनल्लि, दमदल्लि ऎल्लरिगिंत हॆच्चु बॆळगुत्तिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +86,11 @@ _वैशम्पायनजी कहते हैं—_ जब कचक�
 As the celebrated Rishi Angiras is honoured and regarded by my father, so is thy father regarded and worshipped by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न तंदॆयु महायश ऋषि अंगिरसनन्नु हेगॆ गौरविसुत्तानो हागॆ नानू कूड बृहस्पतियन्नु गौरविसुत्तेनॆ मत्तु पूजिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिर्यथाङ्गिरा मान्यः पितुर्मम महायशाः।  
@@ -105,6 +122,11 @@ As the celebrated Rishi Angiras is honoured and regarded by my father, so is thy
 O thou of ascetic wealth, knowing this, listen to what I say. Recollect my conduct towards thee during the period of thy vow (Brahmacharya). Thy vow hath now been over. It behoveth thee to fix thy affections on me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपोधन! इदन्नु तिळिद नीनु नानु ईग हेळुवुदन्नु केळु. नीनु व्रतनियमगळल्लिरुवाग नानु निन्नॊंदिगॆ हेगॆ वर्तिसुत्तिद्दॆ ऎन्नुवुदु निनगॆ तिळिदे इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ज्ञात्वा विजानीहि यद् ब्रवीमि तपोधन।  
@@ -130,6 +152,11 @@ O thou of ascetic wealth, knowing this, listen to what I say. Recollect my condu
 O accept my hand duly with ordained mantras.'
 
 "Kacha replied, 'Thou art to me an object of regard and worship even as thy father!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग निन्न कलिकॆयु मुगिदिदॆ. आदरिंद नानु निन्नन्नु प्रीतिसुव हागॆ नीनू नन्नन्नु प्रीतिसु. मंत्र पुरस्करवागि विधिवत्तागि नन्न पाणिग्रहण माडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -162,6 +189,11 @@ O accept my hand duly with ordained mantras.'
 O thou of faultless features, thou art, indeed, even an object of greater reverence!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कचनु हेळिदनु: “निन्न तंदॆयु हेगो हागॆ नीनू कूड नन्न पूजॆ मत्तु गौरवक्कॆ पात्रळु. अनवद्यांगी! नीनु ननगॆ इन्नू हॆच्चु पूजनीयळागिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूज्यो मान्यश्च भगवान् यथा तव पिता मम।  
@@ -187,6 +219,11 @@ _कचने कहा—_ निर्दोष अंगोंवाली �
 Thou art dearer than life to the high-souled Bhargava, O amiable one! As the daughter of my preceptor, thou art ever worthy of my worship!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु महात्म भार्गवनिगॆ अवन प्राणक्किंतलू प्रियॆयागिद्दीयॆ. भद्रे! धर्मद प्रकार नानु गुरुपुत्रियाद निन्नन्नु सदा पूजिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणेभ्योऽपि प्रियतरा भार्गवस्य महात्मनः।  
@@ -210,6 +247,11 @@ Thou art dearer than life to the high-souled Bhargava, O amiable one! As the dau
 <details><summary>Ganguli</summary>
 
 As my preceptor Sukra, thy father, is ever deserving of my regards, so art thou, O Devayani! Therefore, it behoveth thee not to say so.' Hearing this, Devayani replied, 'Thou, too, art the son of my father's preceptor's son. Therefore, O best of Brahmanas, thou art deserving of my regards and worship.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न तंदॆ मत्तु नन्न गुरु शुक्रनन्नु नानु हेगॆ नित्यवू गौरविसुत्तेनो अदेरीति नीनू इरुवॆ. आद्दरिंद, देवयानि! ई तरहद मातुगळन्नु नीनु नन्नल्लि हेळुवुदु सरियल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -244,6 +286,13 @@ As my preceptor Sukra, thy father, is ever deserving of my regards, so art thou,
 O Kacha, when thou wert slain so many times by the Asuras, recollect today the affection I showed for thee. Remembering my friendship and affection for thee, and, indeed, my devoted regard also, O virtuous one, it behoveth thee not to abandon me without any fault. I am truly devoted to thee.'
 
 "Hearing all this, Kacha said, 'O thou of virtuous vows, do not urge me into such a sinful course.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवयानियु हेळिदळु: “नीनु नन्न तंदॆय गुरुपुत्रन मगने हॊरतु अवन मगनल्ल. हीगागि, द्विजोत्तम! नानू कूड निन्नन्नु गौरविसबेकु, पूजिसबेकु.
+
+निन्नन्नु दानवरु पुनः पुनः कॊल्लुत्तिद्दाग निन्नमेलॆ नानु तोरिसिद मत्तु ऎंदू तोरिसुत्तिद्द प्रीतियन्नु नॆनपिसिको.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -283,6 +332,11 @@ _देवयानी बोली—_ द्विजोत्तम! आप �
 O thou of fair eye-brows, be gracious unto me. Beautiful one, thou art to me an object of greater regard than my preceptor.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मज्ञ! सौहार्दतॆयिंद, अनुरागदिंद अनुत्तम भक्तियिंद निन्नन्नु प्रीतिसुव नन्नन्नु त्यजिसुवुदु सरियल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौहार्दे चानुरागे च वेत्थ मे भक्तिमुत्तमाम्।  
@@ -317,6 +371,15 @@ O thou of fair eye-brows, be gracious unto me. Beautiful one, thou art to me an 
 Full of virtuous resolves, O large-eyed one, of face as handsome, as moon, the place where thou hadst resided, viz., the body of Kavya, hath also been my abode. Thou art truly my sister. Amiable one, happily have we passed the days that we have been together. There is perfect good understanding between us. I ask thy leave to return to my abode. Therefore, bless me so that my journey may be safe. I must be remembered by thee, when thou recallest me in connection with topics of conversation, as one that hath not transgressed virtue. Always attend upon my preceptor with readiness and singleness of heart.' To all this, Devaniya answered, 'Solicited, by me, if, indeed, thou truly refusest to make me thy wife, then, O Kacha, this thy knowledge shall not bear fruit.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कचनु हेळिदनु: “शुभव्रते! सुभ्रु! शुभे! ऒत्ताय माडबारदुदक्कॆ ऒत्ताय पडिसबेड. करुणॆ तोरु. नीनु ननगॆ नन्न गुरुविगिंतलू हॆच्चु.
+
+विशालाक्षी! चंद्रनिभानने! भामिनी! भद्रे! नीनु वासिसुत्तिद्द काव्यन हॊट्टॆयल्लि नानू कूड वासिसिद्दॆ.
+
+धार्मिकवागि नीनु नन्न सहोदरि. शुभानने! ई रीति हेळबेड. नानु इल्लि संतोषदिंद उळिदॆ. इल्लि नानु समयवन्नु अत्यंत सुखदिंद कळॆदॆ. ननगॆ निन्नल्लि यावुदे रीतिय मनस्तापविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनियोज्ये नियोगे मां नियुनङ्‌क्षि शुभव्रते।  
@@ -341,6 +404,11 @@ _कचने कहा—_ उत्तम व्रतका आचरण क�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न दारियु मंगळकरवागिरलि ऎंदु निन्निंद बीळ्कॊडुगॆयन्नु केळुत्तिद्देनॆ. धर्मक्कॆ च्युति बारद हागॆ नडॆदुकॊंड नन्नन्नु यावागलादरॊम्मॆ नॆनपिसिकॊळ्ळुत्तिरु. नित्यवू नन्न गुरुवन्नु आराधिसुत्तिरु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -378,6 +446,11 @@ _कचने कहा—_ उत्तम व्रतका आचरण क�
 "Hearing this, Kacha said, 'I have refused thy request only because thou art the daughter of my preceptor, and not because thou hast any fault.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवयानियु हेळिदळु: “नानु केळिकॊंडंतॆ नीनु नन्नन्नु निन्न भार्यॆयन्नागि माडिकॊळ्ळदिद्दरॆ कच! निनगॆ ई विद्यॆयु सिद्धियागलारदु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि मां धर्मकामार्थे प्रत्याख्यास्यसि याचितः।  
@@ -402,6 +475,11 @@ _देवयानी बोली—_ कच! मैंने धर्मा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कचनु हेळिदनु: “नीनु गुरुपुत्रियॆंदु मात्र नानु निन्न बेडिकॆयन्नु पूरैसुत्तिल्ल. निन्नल्लिद्द याव दोषद कारणदिंदल्ल. गुरुविनिंदलू ननगॆ ई रीतिय अनुज्ञॆयागलिल्ल. निनगॆ बेकॆनिसिदरॆ नन्नन्नु शपिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -440,6 +518,13 @@ _कचने कहा—_ देवयानी! गुरुपुत्र�
 Nor hath my preceptor in this respect issued any command. Curse me if it please thee. I have told thee what the behaviour should be of a Rishi. I do not deserve thy curse, O Devayani.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवयानि! नीनु ऋषिधर्मवन्नु पालिसबेकॆंदु नानु निनगॆ हेळिद्देनॆ. निन्न ई शापक्कॆ नानु अर्हनल्ल. नीनु धर्मदिंदल्ल, कामदिंद ननगॆ शापवन्नित्तिद्दीयॆ.
+
+आदरॆ निन्न ई आसॆयु ऎंदू पूरैसुवुदिल्ल. याव ऋषिपुत्रनू निन्न पाणिग्रहण माडिकॊळ्ळुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्षं धर्मं ब्रुवाणोऽहं देवयानि यथा त्वया।  
@@ -472,6 +557,11 @@ Nor hath my preceptor in this respect issued any command. Curse me if it please 
 But yet thou hast cursed me! Thou hast acted under the influence of passion and not from a sense of duty. Therefore, thy desire will not be fulfilled. No Rishi's son shall ever accept thy hand in marriage. Thou hast said that my knowledge shall not bear fruit. Let it be so. But in respect of him it shall bear fruit to whom I may impart it.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु हेळिदहागॆ नन्न ई विध्यॆयु फलिसदे इरबहुदु. आदरॆ नानु इदन्नु हेळिकॊट्टवनल्लियादरू इदु फलिसुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 फलिष्यति न ते विद्या यत् त्वं मामात्थ तत् तथा।  
@@ -502,6 +592,11 @@ But yet thou hast cursed me! Thou hast acted under the influence of passion and 
 "Vaisampayana continued, 'That first of Brahmanas, Kacha, having said so unto Devayani speedily wended his way unto the abode of the chief of the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई रीति देवयानिगॆ हेळि द्विजश्रेष्ठ द्विजसत्तम कचनु शीघ्रवागि देवलोकवन्नु सेरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा द्विजश्रेष्ठो देवयानीं कचस्तदा।  
@@ -525,6 +620,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Beholding him arrived, the celestials with Indra ahead, having first worshipped him, spoke unto him as follows, 'Thou hast indeed, performed an act of great benefit for us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु बंदिरुवुदन्नु कंड इंद्रने मॊदलाद देवतॆगळु संतोषदिंद बृहस्पतियन्नु नोडुत्ता कचनिगॆ हेळिदरु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -562,6 +662,11 @@ Beholding him arrived, the celestials with Indra ahead, having first worshipped 
 Wonderful hath been thy achievement! Thy fame shall never die! Thou shall be a sharer with us in sacrificial offerings.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नमगॆ अत्यंत उत्तम परमाद्भुत कार्यवन्नु माडिद्दीयॆ. निन्न कीर्तियु ऎंदू अळियुवुदिल्ल. नम्म हविस्सुगळ पालुदारनागुत्तीयॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् त्वयास्मद्धितं कर्म कृतं वै परमाद्भुतम्।  
@@ -571,6 +676,11 @@ Wonderful hath been thy achievement! Thy fame shall never die! Thou shall be a s
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _देवता बोले—_ ब्रह्मन्! तुमने हमारे हितके लिये यह बड़ा अद्‌भुत कार्य किया है, अतः तुम्हारे यशका कभी लोप नहीं होगा और तुम यज्ञमें भाग पानेके अधिकारी होओगे॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि ययाति-उपाख्यानदल्लि ऎप्पत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

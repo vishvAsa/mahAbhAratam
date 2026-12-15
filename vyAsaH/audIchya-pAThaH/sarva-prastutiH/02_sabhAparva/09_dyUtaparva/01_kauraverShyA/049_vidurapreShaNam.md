@@ -30,6 +30,11 @@ title_full = "049 धृतराष्ट्रके पूछनेपर द
 
 धृतराष्ट्रके पूछनेपर दुर्योधनका अपनी चिन्ता बताना और द्यूतके लिये धृतराष्ट्रसे अनुरोध करना एवं धृतराष्ट्रका विदुरको इन्द्रप्रस्थ जानेका आदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुर्योधनन बेसरक्कॆ कारणवेनॆंदु धृतराष्ट्रनु केळिदुदु (1-11). दुर्योधननु युधिष्ठिरनल्लिरुव सिरियन्नु वर्णिसि “पांडुपुत्रन आ अपरिमित संपत्तन्नु नोडिदागिनिंद सुडुत्तिरुव नन्न चेतनदल्लि शांतियॆन्नुवुदे दॊरॆयदागिदॆ” ऎंदु हेळुवुदु (12-35). युधिष्ठिरन संपत्तन्नु तन्नदागिसिकॊळ्ळलु जूजाटवन्नु सूचिसिदुदु; धृतराष्ट्रनु इदर कुरितु विदुरन सलहॆयन्नु केळुवुदागि हेळलु दुर्योधननु आत्महत्यॆय बॆदरिकॆ हाकिदुदु (36-44). मगनन्नु संतोषगॊळिसलु साविर कंबगळ, नूरु द्वारगळ विशाल सभॆयन्नु निर्मिसलु आदेशवन्नित्तु धृतराष्ट्रनु विदुरनिगॆ युधिष्ठिरनन्नु करॆतरलु कळुहिसिदुदु (45-58).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -54,6 +59,11 @@ title_full = "049 धृतराष्ट्रके पूछनेपर द
 Vaisampayana said--"O king, impressed with the great Rajasuya sacrifice of king Yudhishthira, Sakuni, the son of Suvala, having learnt before the intentions of Duryodhana, while accompanying him in the way from the assembly house, and desirous of saying what was agreeable to him, approached Dhritarashtra endued with great wisdom, and finding the monarch deprived of his eye seated (in his throne), told him these words,--'Know, O great king, O bull of the Bharata race, that Duryodhana, having lost colour, hath become pale and emaciated and depressed and a prey to anxiety. Why dost thou not, after due enquiry, ascertain the grief that is in the heart of thy eldest son, the grief that is caused by the foe?'
 
 "Dhritarashtra said,--'Duryodhana, what is the reason of thy great affliction.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राज युधिष्ठिरन महाक्रतु राजसूयवन्नु नृपति गांधारीसुतनॊडगूडि अनुभविसि, दुर्योधनन मतवन्नु मॊदले तिळिदुकॊंडु, दुर्योधननु हेळिद्दुदन्नु केळि, अवनिगॆ प्रियवादुदन्नु माडलॆंदु बयसिद महाप्राज्ञ शकुनि सौबलनु प्रज्ञाचक्षु जनाधिप धृतराष्ट्रनल्लिगॆ बंदु, ई मातुगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -90,6 +100,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“भरतर्षभ! महाराज! दुर्योधननु विवर्ण, हरिण, कृष, दीन, मत्तु चिंतापरनागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनो महाराज विवर्णो हरिणः कृशः।  
@@ -114,6 +129,11 @@ _शकुनिने कहा—_ महाराज! दुर्योध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न ज्येष्ठपुत्रनन्नु काडुत्तिरुव ई शत्रुसंभव शोकवु एनॆंदु नीनु परीक्षिसि कंडुकॊळ्ळुवुदिल्ल एकॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +165,11 @@ _शकुनिने कहा—_ महाराज! दुर्योध�
 O son of the Kuru race? If it is fit for me to hear it, then tell me the reason.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “दुर्योधन! कुरुनंदन! पुत्र! याव कारणक्कागि नीनु अष्टॊंदु शोकदिंद सॊरगुत्तिद्दीयॆ? अदर कुरितु नानु केळबहुदे? हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधन कुतोमूलं भृशमार्तोऽसि पुत्रक।  
@@ -173,6 +198,11 @@ _धृतराष्ट्र दुर्योधनके पास जा�
 <details><summary>Ganguli</summary>
 
 This Sakuni here says that thou hast lost colour, become pale and emaciated, and a prey to anxiety.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शकुनियु हेळुत्तिद्दानॆ - नीनु विवर्णनू, हरिणनू, कृषनू चिंतापरनू आगिद्दीयंतॆ. आदरॆ निन्न शोकद कारणवेनॆंदु नानु काणुत्तिल्ल. पुत्र! ई महा ऐश्वर्यवॆल्लवू निन्न समर्पणॆयल्लिदॆ. सहोदररु, सुहृदयरु यारू निनगॆ अप्रियवागि नडॆदुकॊळ्ळुत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -220,6 +250,11 @@ This Sakuni here says that thou hast lost colour, become pale and emaciated, and
 I do not know what can be the reason of the sorrow. This vast wealth of mine is at thy control. Thy brothers and all our relations never do anything that is disagreeable to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अत्यमूल्य वस्त्रगळन्नु तॊडुत्तिद्दीयॆ, रुचियाद श्रेष्ठ आहारवन्नु उण्णुत्तिद्दीयॆ, उत्तम थळिय कुदुरॆगळु निन्नन्नु सवारिगॆ ऒय्युत्तवॆ. इन्नु याव कारणक्कॆ नीनु हरिणनू, कृशनू आगिद्दीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आच्छादयसि प्रावारानश्नासि विशदौदनम् ।  
@@ -256,6 +291,11 @@ I do not know what can be the reason of the sorrow. This vast wealth of mine is 
 <details><summary>Ganguli</summary>
 
 Thou wearest the best apparel and eatest the best food that is prepared with meat. The best of horse carries thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बॆलॆबाळुव हासिगॆगळु, तृप्तिपडिसलु मनोरमॆयरु, ऒळ्ळॆय अरमनॆ, यथासुख विहारगळु, इवॆल्लवू देवतॆगळंतॆ निन्न मातिगॆ बद्धवागिवॆ ऎन्नुवुदरल्लि संशयविल्ल. दुर्धर्षनादरू एकॆ दीननागिरुवॆ? पुत्रक! यावुदक्कागि शोकिसुत्तिद्दीयॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -410,6 +450,11 @@ _वैशम्पायनजी कहते हैं—_ पिताका
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “कापुरुषनंतॆ उण्णुत्तेनॆ मत्तु उडुत्तेनॆ. दिने दिने काल उरुळुत्तिद्दंतॆ नन्नल्लि अतिहॆच्चिन असूयॆयॊंदु उंटागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्नाम्याच्छादये चाहं यथा कुपुरुषस्तथा।  
@@ -433,6 +478,11 @@ _दुर्योधन बोला—_ पिताजी! मैं अच�
 <details><summary>Ganguli</summary>
 
 He indeed is a man, who incapable of bearing the pride of the foe, liveth having vanquished that foe with the desire of liberating his own subjects from the tyranny of the foe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न शत्रुवन्नु अनुसरिसुव प्रजॆगळन्नु सहिसदे तन्न शत्रुगळिंद ऒदगिद क्लेशगळिंद मुक्तियन्नु बयसुववनिगॆ पुरुष ऎन्नुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -465,6 +515,11 @@ He indeed is a man, who incapable of bearing the pride of the foe, liveth having
 Contentment, as also pride, O Bharata, are destructive of prosperity; and those other two qualities also, viz., compassion and fear. One who acteth under the influence of these, never obtaineth anything high.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अनुक्रोश-भयगळॊडनॆ संतृप्ति-अभिमानगळॆरडू संपत्तन्नु नाशपडिसुत्तवॆ. इवुगळिरुववनु ऎंदू महात्मनॆनॆसिकॊळ्ळुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संतोषो वै श्रियं हन्ति ह्यभिमानं च भारत।  
@@ -493,6 +548,11 @@ Contentment, as also pride, O Bharata, are destructive of prosperity; and those 
 <details><summary>Ganguli</summary>
 
 Having beheld Yudhishthira's prosperity, whatever I enjoy brings me no gratification. The prosperity of Kunti's son that is possessed of such splendour maketh me pale. Knowing the affluence of the foe and my own destitution, even though that affluence is not before me, I yet see it before me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय युधिष्ठिरन आ संपत्तन्नु नोडिद ननगॆ ई भोगगळु सुखवन्नु कॊडदे नन्नन्नु विवर्णनन्नागि माडुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -525,6 +585,11 @@ Having beheld Yudhishthira's prosperity, whatever I enjoy brings me no gratifica
 <details><summary>Ganguli</summary>
 
 Therefore, have I lost colour and become melancholy, pale and emaciated.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रतिस्पर्धिगळ अभिवृद्धिये नन्न अधोगतियॆंदु तिळिदिरुव नानु कौंतेयन उच्छ स्थानवन्नु नोडि हॊरगडॆ तोरिसिकॊळ्ळदिद्दरू चिंतिसुत्तिद्देनॆ. आदुदरिंद विवर्णनू, दीननू, हरिणनू, कृशनू आगिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -569,6 +634,11 @@ Therefore, have I lost colour and become melancholy, pale and emaciated.
 Yudhishthira supporteth eighty-eight thousand Snataka Brahmanas leading domestic lives, giving unto each of them thirty slave-girls.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तला मूवत्तु दासियरन्नु पडॆद ऎंभत्तॆंटु साविर स्नातक कुटुंबगळन्नु युधिष्ठिरनु पॊरॆयुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अष्टाशीतिसहस्राणि स्नातका गृहमेधिनः ॥ १७ ॥  
@@ -598,6 +668,11 @@ Yudhishthira supporteth eighty-eight thousand Snataka Brahmanas leading domestic
 <details><summary>Ganguli</summary>
 
 Beside this, thousand other Brahmanas daily eat at his palace the best of food on golden plates.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नू हत्तुसाविर जनरु युधिष्ठिरन मनॆयल्लि नित्यवू उत्तम आहारवन्नु बंगारद तट्टॆगळल्लि सेविसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -635,6 +710,11 @@ Beside this, thousand other Brahmanas daily eat at his palace the best of food o
 <details><summary>Ganguli</summary>
 
 The king of Kambhoja sent unto him (as tribute) innumerable skins, black, darkish, and red, of the deer Kadali, as also numberless blankets of excellent textures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कांबोजनु अवनिगॆ कदली मृग चर्मद कप्पु, नीलि मत्तु कॆंपु बण्णद अत्यमूल्य कंबळिगळु, नूरारु सहस्रारु रथगळु, स्त्रीयरु, मत्तु कुदुरॆगळन्नु कळुहिसिद्दानॆ. अल्लि मूवत्तु साविर ऒंटॆगळु विहरिसुत्तिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -707,6 +787,11 @@ And hundreds and thousands and thousands of she-elephants and thirty thousand sh
 And, O lord of earth, the kings also brought unto this foremost of sacrifices heaps upon heaps of jewels and gems for the son of Kunti. Never before did I see or hear of such enormous wealth as was brought unto the sacrifice of the intelligent sons of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! ऎल्ल तरहद रत्नगळन्नू पार्थिवरु आ सुंदर मुख्य क्रतुविनल्लि कुंतीपुत्रनिगॆ तंदिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथग्विधानि रत्नानि पार्थिवाः पृथिवीपते।  
@@ -726,6 +811,11 @@ And, O lord of earth, the kings also brought unto this foremost of sacrifices he
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धीमत पांडुपुत्रन यज्ञदल्लि बंदष्टु धनवन्नु नानु बेरॆ ऎल्लियू नोडलिल्ल, अथवा केळलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -752,6 +842,11 @@ And, O lord of earth, the kings also brought unto this foremost of sacrifices he
 And, O king, beholding that enormous collection of wealth belonging to the foe, I can not enjoy peace of mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! नृप! आ शत्रुविन कडॆ हरियुत्तिद्द आ अमोघ संपत्तिन हॊळॆयन्नु कंड ननगॆ ऎल्लियू नॆलॆयन्नु काणदे ऒंदेसमनॆ चिंतॆगॊळगागिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपर्यन्तं धनौघं तं दृष्ट्वा शत्रोरहं नृप।  
@@ -771,6 +866,11 @@ And, O king, beholding that enormous collection of wealth belonging to the foe, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूरु खर्व कप्पगळन्नु तॆगॆदुकॊंडु बंद गोमंत वाटधान ब्राह्मणर नूरारु गुंपुगळन्नु हिंदॆ कळुहिसलायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -816,6 +916,11 @@ And, O king, beholding that enormous collection of wealth belonging to the foe, 
 Hundreds of Brahmanas supported by the grants that Yudhishthira hath given them and possessing wealth of kine, waited at the palace gate with three thousands of millions of tribute but were prevented by the keepers from entering the mansion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अवरु सुंदरवाद बंगारद कमंडलुगळन्नु कप्पवागि तॆगॆदुकॊंडु बंद नंतर अवरिगॆ प्रवेशवु दॊरॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कमण्डलूनुपादाय जातरूपमयाञ्छुभान् ।  
@@ -852,6 +957,11 @@ Hundreds of Brahmanas supported by the grants that Yudhishthira hath given them 
 Bringing with them clarified butter in handsome Kamandalus made of gold, they did not obtain admission into the palace, and Ocean himself brought unto him in vessels of white copper the nectar that is generated within his waters and which is much superior to that which flowers and annual plants produce for Sakra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रनिगॆ मधुविन घटगळन्नु अमरस्त्रीयरु हिडियुवंतॆ बहुरत्नविभूषित सहस्रारु नारियरु वरुणनु तुंबिद बंगारद कलशगळन्नु हिडिदिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैव मधु शक्राय धारयन्त्यमरस्त्रियः।  
@@ -880,6 +990,11 @@ Bringing with them clarified butter in handsome Kamandalus made of gold, they di
 <details><summary>Ganguli</summary>
 
 And Vasudeva (at the conclusion of the sacrifice) having brought an excellent conch bathed the Sun of Pritha with sea water brought in thousand jars of gold, all well adorned with numerous gems. Beholding all this I became feverish with jealousy. Those jars had been taken to the Eastern and the Southern oceans. And they had also been taken on the shoulders of men to the Western ocean, O bull among men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! पूर्व मत्तु दक्षिणद समुद्रगळिगॆ होगि पडॆदिद्द मत्तु हागॆये पश्चिम दिक्किनिंद पडॆदिद्द अवॆल्लवन्नू नोडि ननगॆ ज्वर बंदंतायितु. तात! पक्षिगळ हॊरतागि उत्तरदिक्किगॆ यारू होगुवुदिल्ल. अल्लि नडॆद अद्भुतववन्नु हेळुत्तेनॆ. केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -991,6 +1106,11 @@ There is another wonderful incident also which I will relate to thee. O listen t
 When a hundred thousand Brahmanas were fed, it had been arranged that to notify this act every day conches would be blown in a chorus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पूर्ण ऒंदु सहस्र विप्रर भोजनवादनंतर शंखवन्नु ऊदुवुदर मूलक नित्यवू अदर सूचनॆयन्नु कॊडलागुत्तित्तु. भारत! क्षणक्कॊम्मॆ केळिबरुत्तिद्द आ उत्तम शंखनाददिंद नन्न रोमगळु निमिरेळुत्तिद्दवु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्णे शतसहस्त्रे तु विप्राणां परिविष्यताम्।  
@@ -1047,6 +1167,11 @@ But, O Bharata, I continually heard conches blown there almost repeatedly. And h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जनेश्वर! सर्वरत्नगळन्नु तॆगॆदुकॊंडु नोडलु बंदिद्द पार्थिवरिंद आ सभॆयु तुंबिहोगित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थिवैर्बहुभिः कीर्णमुपस्थानं दिदृक्षुभिः ।  
@@ -1083,6 +1208,11 @@ But, O Bharata, I continually heard conches blown there almost repeatedly. And h
 And the kings that came there became like Vaisyas the distributors of food unto the Brahmanas that were fed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आ पांडुपुत्र दीमंतन यज्ञदल्लि द्विजर मुंदॆ महीपालरु सामन्यजनरंतॆ तोरुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वरत्नान्युपादाय पार्थिवा वै जनेश्वर।  
@@ -1114,6 +1244,11 @@ And the kings that came there became like Vaisyas the distributors of food unto 
 And O king, the prosperity that I beheld of Yudhishthira was such that neither the chief himself of the celestials, nor Yama or Varuna, nor the lord of the Guhyakas owneth the same.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! युधिष्ठिरनल्लिरुवष्टु सिरियन्नु देवराज, यम, वरुण अथवा गुह्यकाधिपतियल्लियू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैश्या इव महीपाला द्विजातिपरिवेषकाः।  
@@ -1138,6 +1273,11 @@ And O king, the prosperity that I beheld of Yudhishthira was such that neither t
 <details><summary>Ganguli</summary>
 
 And beholding that great prosperity of the son of Pandu, my heart burneth and I cannot enjoy peace.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडुपुत्रन आ अपरिमित संपत्तन्नु नोडिदागिनिंद सुडुत्तिरुव नन्न चेतनदल्लि शांतियॆन्नुवुदे दॊरॆयदागिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1200,6 +1340,11 @@ And beholding that great prosperity of the son of Pandu, my heart burneth and I 
 "Hearing these words of Duryodhana, Sakuni replied,--'Hear how thou mayest obtain this unrivalled prosperity that thou beholdest in the son of Pandu, O thou that hast truth for thy prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शकुनियु हेळिदनु: “सत्यपराक्रम! पांडवनल्लि नीनु नोडिद उत्तम संपत्तन्नु हेगॆ निन्नदागिसिकॊळ्ळबहुदु ऎन्नुवुदन्नु हेळुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यामेतामतुलां लक्ष्मीं दृष्टवानसि पाण्डवे।  
@@ -1223,6 +1368,11 @@ _शकुनिने दुर्योधनसे पुनः कहा—_
 <details><summary>Ganguli</summary>
 
 O Bharata, I am an adept at dice, superior to all in the world. I can ascertain the success or otherwise of every throw, and when to stake and when not. I have special knowledge of the game.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! नानु पृथिवियल्लिये अक्षश्ववन्नु तिळिदिरुववरल्लि अति श्रेष्ठनु. नानु दाळगळ हृदयवन्नु, पणवन्नु मत्तु विशेषतॆयन्नु बल्लॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1271,6 +1421,11 @@ The Son of Kunti also is fond of dice playing though he possesseth little skill 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेयनु द्यूतप्रिय. आदरॆ अवनिगॆ जूजाडुवुदु गॊत्तिल्ल. करॆदरॆ अवनु खंडितवागियू बरुत्तानॆ. आग नानु अवनन्नु नन्नॊडनॆ जूजाडलु करॆयबहुदु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1346,6 +1501,13 @@ I promise to win all that wealth of his, and thou, O Duryodhana, shalt then enjo
 Vaisampayana continued,--"King Duryodhana, thus addressed by Sakuni, without allowing a moment to elapse, said unto Dhritarashtra,--'This, Sakuni, an adept at dice, is ready to win at dice, O king, the wealth of the sons of Pandu. It behoveth thee to grant him permission to do so.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “शकुनिय ई मातुगळन्नु केळिद राज दुर्योधननु अवनदे हॆज्जॆगळल्लि मुंदुवरिदु दृतराष्ट्रनिगॆ हेळिदनु:
+
+“राजन्! इवनिगॆ जूजाडुवुदु गॊत्तिदॆ मत्तु द्यूतदल्लि पांडुपुत्रन श्रीयन्नु तॆगॆदुकॊळ्ळलु समर्थनागिद्दानॆ. अदक्कॆ अनुज्ञॆयन्नु नीडबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः शकुनिना राजा दुर्योधनस्ततः।  
@@ -1392,6 +1554,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Dhritarashtra replied,--'I always follow the counsels of Kshatta, my minister possessed of great wisdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “नानु महाप्रज्ञ मंत्रि क्षत्तन अभिप्रायक्कॆ बद्धनागिद्देनॆ. नानु अवनॊडनॆ समालोचनॆ माडि एनु माडबेकॆंदु निश्चयिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्ता मन्त्री महाप्राज्ञः स्थितो यस्यास्मि शासने।  
@@ -1415,6 +1582,11 @@ _धृतराष्ट्र बोले—_ महाबुद्धिम�
 <details><summary>Ganguli</summary>
 
 Having consulted with him, I will inform thee what my judgment is in respect of this affair.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ दीर्घदर्शियु धर्मवन्नु पुरस्करिसुत्तानॆ, नम्म अंतिम हितवन्ने बयसुत्तानॆ मत्तु ऎरडू पक्षगळिगॆ युक्तवागुवंतॆ अर्थनिश्चय माडुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1441,6 +1613,11 @@ Having consulted with him, I will inform thee what my judgment is in respect of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “इदरल्लि क्षत्तनन्नु सेरिसिकॊंडरॆ अवनु नीनु हिंदॆ सरियुवंतॆ माडुत्तानॆ. राजेंद्र! इदरिंद नीनु हिंदॆसरिदॆयादरॆ नानु आत्महत्यॆमाडिकॊळ्ळुत्तेनॆ. इदरल्लि स्वल्पवू संशयपडबेड!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1470,6 +1647,11 @@ _दुर्योधनने कहा—_ विदुरजी जब आ�
 <details><summary>Ganguli</summary>
 
 Endued with great foresight, he will, keeping morality before his eyes, tell us what is good and what is proper for both parties, and what should be done in this matter.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नन्न मरणद नंतर विदुरनॊंदिगॆ सुखदिंदिरु. इडी पृथ्वियन्नु भोगिसबल्लॆ. ननगागि नीनु एनु माडबल्लॆ!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1502,6 +1684,11 @@ Endued with great foresight, he will, keeping morality before his eyes, tell us 
 "Duryodhana said,--'If thou consultest with Kshatta he will make thee desist.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवन प्रणयोक्त आर्तवाक्यवन्नु केळिद धृतराष्ट्रनु दुर्योधनन अभिप्रायवन्ने हॊंदिदवनागि परिचारकरिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्तवाक्यं तु तत् तस्य प्रणयोक्तं निशम्य सः।  
@@ -1528,6 +1715,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ननगागि ऒंदु साविर कंबगळिंद मत्तु नूरु द्वारगळिंद कूडिद विशाल मनोरम, दर्शनीय सभॆयन्नु शिल्पिगळिंद निर्मिसि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1558,6 +1750,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And if thou desist, O king, I will certainly kill myself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लॆडॆयू रत्न मत्तु दाळगळन्नु भित्तरिसि, संपूर्ण निर्माणवाद नंतर सुप्रवेशक्कॆ गुप्तवागि ननगॆ बंदु तिळिसिरि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1592,6 +1789,11 @@ And when I am dead, O king, thou wilt become happy with Vidura. Thou wilt then e
 Vaisampayana continued,--"Dhritarashtra, hearing these words of affliction uttered by Duryodhana from mixed feeling, himself ready to what Duryodhana had dictated, commanded his servant, saying,--'Let artificers be employed to erect without delay a delightful and handsome and spacious palace with an hundred doors and a thousand columns. And having brought carpenters and joiners, set ye jewels and precious stones all over the walls. And making it handsome and easy of access, report to me when everything is complete. And, O monarch, king Dhritarashtra having made this resolution for the pacification of Duryodhana, sent messengers unto Vidura for summoning him. For without taking counsel with Vidura never did the monarch form any resolution. But as regards the matter at hand, the king although he knew the evils of gambling, was yet attracted towards it. The intelligent Vidura, however, as soon as he heard of it, knew that the arrival of Kali was at hand. And seeing that the way to destruction was about to open, he quickly came to Dhritarashtra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधनन शांतिगागि इदन्नु निश्वयिसिद भूमिप महाराज धृतराष्ट्रनु विदुरनिगॆ करॆकळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनस्य शान्त्यर्थमिति निश्चित्य भूमिपः।  
@@ -1623,6 +1825,11 @@ Vaisampayana continued,--"Dhritarashtra, hearing these words of affliction utter
 And Vidura approaching his illustrious eldest brother and bowing down unto his feet, said these words:
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ विदुरनन्नु केळदे यावुदे निश्चयवन्नू अवनु माडुत्तिरलिल्ल. द्यूतद दोषगळन्नु अरितिद्दरू अवनु पुत्रस्नेहदिंद अदरॆडॆगॆ सॆळॆयल्पट्टिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपृष्ट्वा विदुरं स्वस्य नासीत् कश्चिद् विनिश्चयः।  
@@ -1643,6 +1850,11 @@ And Vidura approaching his illustrious eldest brother and bowing down unto his f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कलियु द्वारदल्लिये कुळितिद्दानॆ मत्तु विनाशद बायियु तॆरॆयल्पट्टिदॆ ऎंदु केळिद धीमंत विदुरनु धृतराष्ट्रनल्लिगॆ धाविसि बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा विदुरो धीमान् कलिद्वारमुपस्थितम्।  
@@ -1662,6 +1874,11 @@ And Vidura approaching his illustrious eldest brother and bowing down unto his f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तम्मनु हिरिय अण्णनिद्दल्लिगॆ बंदु तलॆबागिसि चरणगळिगॆ वंदिसि ई मातुगळन्नु आडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1691,6 +1908,11 @@ And Vidura approaching his illustrious eldest brother and bowing down unto his f
 <details><summary>Ganguli</summary>
 
 'O exalted king, I do not approve of this resolution that thou hast formed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“प्रभो! राजन्! नीनु तॆगॆदुकॊंड ई निश्चयवन्नु नानु स्वागतिसुवुदिल्ल. द्यूतदिंद निन्न पुत्ररल्लि भेदवुंटागुव हागॆ माडबेड.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1737,6 +1959,11 @@ It behave thee, O king, to act in such a way that no dispute may arise between t
 Dhritarashtra replied,--'O Kshatta, if the gods be merciful unto us, assuredly no dispute will ever arise amongst my sons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “क्षत्त! नन्न पुत्ररु मत्तु इतर पुत्ररल्लि कलहवागुवुदिल्ल. दिविय देवरुगळु प्रसाद नीडुत्तारॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्तः पुत्रेषु पुत्रैर्मे कलहो न भविष्यति।  
@@ -1760,6 +1987,11 @@ _धृतराष्ट्रने कहा—_ विदुर! यदि �
 <details><summary>Ganguli</summary>
 
 Therefore, auspicious or otherwise, beneficial or otherwise, let this friendly challenge at dice proceed. Even this without doubt is what fate hath ordained for us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अशुभवागिरलि शुभवागिरलि, हितवागिरलि अहितवागिरलि, ई स्नेहपूर्वक द्यूतवु नडॆदे नडॆयुत्तदॆ. हागॆये अदु विधि विहितवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1792,6 +2024,11 @@ Therefore, auspicious or otherwise, beneficial or otherwise, let this friendly c
 And, O son of the Bharata race, when I am near, and Drona and Bhishma and thou too, nothing evil that even Fate might have ordained is likely to happen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ भीष्म मत्तु नन्न सन्निधियल्लि दैवविहित यावुदे रीतिय अन्यायवू नडॆयुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयि संनिहिते द्रोणे भीष्मे त्वयि च भारत।  
@@ -1815,6 +2052,11 @@ And, O son of the Bharata race, when I am near, and Drona and Bhishma and thou t
 <details><summary>Ganguli</summary>
 
 Therefore, go thou on a car yoking thereto horses endued with the speed of the wind, so that thou mayest reach Khandavaprastha even today and bring thou Yudhishthira with thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वायुवेगद कुदुरॆगळन्नु कट्टिद रथदल्लि खांडवप्रस्तक्कॆ होगि युधिष्ठिरनन्नु करॆदुकॊंडु बा.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1842,6 +2084,11 @@ Therefore, go thou on a car yoking thereto horses endued with the speed of the w
 And, O Vidura, I tell that even this is my resolution. Tell me nothing. I regard Fate as supreme which bringeth all this.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विदुर! नानु निनगॆ हेळुत्तिद्देनॆ. नन्न ई इच्छॆयन्नु तडॆगट्टबेड. ई रीति नडॆयुवुदक्कॆ परम दैववे कारणवॆंदु भाविसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वाच्यो व्यवसायो मे विदुरैतद् ब्रवीमि ते।  
@@ -1867,6 +2114,11 @@ And, O Vidura, I tell that even this is my resolution. Tell me nothing. I regard
 Hearing these words of Dhritarashtra and concluding that his race was doomed, Vidura in great sorrow went unto Bhishma with great wisdom."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद धीमंत विदुरनु अदु हागल्ल ऎंदु योचिसि सुदुःखितनागि महाप्राज्ञ आपगेय भीष्मनल्लिगॆ होदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तो विदुरो धीमान् नेदमस्तीति चिन्तयन्।  
@@ -1876,6 +2128,11 @@ Hearing these words of Dhritarashtra and concluding that his race was doomed, Vi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रके ऐसा कहनेपर बुद्धिमान् विदुरजी यह सोचते हुए कि यह द्यूतक्रीड़ा अच्छी नहीं है, अत्यन्त दुःखी हो महाज्ञानी गंगानन्दन भीष्मजीके पास गये॥६९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि द्यूतपर्वदल्लि दुर्योधनसंताप ऎन्नुव नलवत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

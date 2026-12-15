@@ -14,6 +14,11 @@ title_full = "159 प्रश्नके रूपमें आर्ष्ट
 
 प्रश्नके रूपमें आर्ष्टिषेणका युधिष्ठिरके प्रति उपदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+आर्ष्टिषेणन आश्रमक्कॆ बंदुदु (1-5). आर्ष्टिषेणनु उपदेशिसिदुदु (6-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "159 प्रश्नके रूपमें आर्ष्ट
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, "Having approached that one, whose sins had been consumed by asceticism, Yudhishthira announced his name, and gladly greeted him, bending his head.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “तपस्सिनिंद पापगळन्नॆल्ल सुट्टुहाकिद्द अवन बळिसारि युधिष्ठिरनु तन्न हॆसरन्नु हेळिकॊंडु संतोषदिंद तलॆबागि नमस्करिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर कृष्णॆ, भीम मत्तु यशस्विगळाद यमळरु तलॆबागि आ राजर्षिय बळिसारि सुत्तुवरॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कृष्णा च भीमश्च यमौ च सुतपस्विनौ।  
@@ -84,6 +99,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And then Krishna, and Bhima, and the devout twins, having bowed down their heads unto the royal sage, stood (there) surrounding him. And that priest of the Pandavas, the virtuous Dhaumya, also duly approached that vow-observing sage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये पांडवर पुरोहित धर्मज्ञ धौम्यनु यथान्यायवागि आ संशितव्रत ऋषिय बळिबंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव धौम्यो धर्मज्ञः पाण्डवानां पुरोहितः।  
@@ -107,6 +127,11 @@ And then Krishna, and Bhima, and the devout twins, having bowed down their heads
 <details><summary>Ganguli</summary>
 
 And by his prophetic eye that virtuous Muni had already known (the identity of) those foremost of the Kurus, the sons of Pandu. And he said unto them. 'Be ye seated.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दिव्य दृष्टियिंद पांडुविन पुत्रराद आ कुरुश्रेष्ठरन्नु गुरुतिसिद आ धर्मज्ञ मुनियु कुळितुकॊळ्ळलु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -139,6 +164,11 @@ And by his prophetic eye that virtuous Muni had already known (the identity of) 
 And that one of rigid austerities, after having duly received that chief of the Kurus, when the latter with his brothers had seated himself enquired after his welfare saying, 'Dost thou not turn thy inclination upon untruth?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महातपस्वियु प्राज्ञ कुरुवृषभनन्नु पूजिसि, तम्मंदिरॊडनॆ कुळितुकॊंड अवन आरोग्यद कुरितु प्रश्निसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरूणामृषभं पार्थं पूजयित्वा महातपाः।  
@@ -162,6 +192,11 @@ And that one of rigid austerities, after having duly received that chief of the 
 <details><summary>Ganguli</summary>
 
 And art thou intent upon virtue? And.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नीनु यावागलू सुळ्ळुहेळुव भावनन्नु इट्टुकॊळ्ळदे धर्मदंतॆ नडॆदुकॊळ्ळुत्तिद्दीयॆ ताने? पार्थ! निन्न तंदॆ-तायंदिर कुरिताद निन्न वर्तनॆयु क्षीणिसुवुदिल्ल ताने?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -194,6 +229,11 @@ And art thou intent upon virtue? And.
 O Partha, hath not thy attention to thy father and thy mother diminished? Are all thy superiors, and the aged, and those versed in the Vedas, honoured by thee? And O Pritha's son, dost thou not turn thy inclination unto sinful acts?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु ऎल्ल गुरुगळन्नू, वृद्धरन्नू, मत्तु वैद्यरन्नू पूजिसुत्तीयॆ ताने? पार्थ! नीनु ऎंदू पापकर्मगळन्नु माडलु बयसिल्ल ताने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् ते गुरवः सर्वे वृद्धा वैद्याश्च पूजिताः।  
@@ -224,6 +264,11 @@ O Partha, hath not thy attention to thy father and thy mother diminished? Are al
 And dost thou, O best of the Kurus, properly know how to perform meritorious acts, and to eschew wicked deeds? Dost thou not exalt thyself? And are pious men gratified, being honoured by thee?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुश्रेष्ठ! यथान्यायवागि ऒळितन्नु हेगॆ स्वीकरिसबेकु मत्तु दुष्कृतवन्नु हेगॆ गमनिसबारदु ऎन्नुवुदन्नु तिळिदिद्दीयॆ ताने? जंबकॊच्चिकॊळ्ळुवुदिल्ल ताने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुकृतं प्रतिकर्तुं च कच्चिद्धातुं च दुष्कृतम्।  
@@ -252,6 +297,11 @@ And dost thou, O best of the Kurus, properly know how to perform meritorious act
 <details><summary>Ganguli</summary>
 
 And even dwelling in the woods, dost thou follow virtue alone?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+साधुजनरु यथार्हवागि निन्निंद सम्मानितरागि संतोषगॊळ्ळुत्तारॆ ताने? वनदल्लि वासवागिद्दुकॊंडू धर्मवन्नु अनुसरिसुत्तिद्दीयॆ ताने?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -287,6 +337,13 @@ And even dwelling in the woods, dost thou follow virtue alone?
 And, O Partha, doth not Dhaumya grieve at thy conduct? Dost thou follow the customs of thy ancestors, by charity, and religious observances, and asceticism, and purity, and candour, and forgiveness?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! धौम्यनु निन्न आचार, दान, धर्म, तपस्सु, शौच, आर्जवगळ कुरितु खंडिसुव सन्निवेशगळु ऒदगिल्ल ताने?
+
+पार्थ! तंदॆ मत्तु अज्जंदिर नडतॆयन्नु अनुसरिसुत्तीयॆ ताने? पांडव! राजर्षिगळु नडॆद दारियल्लिये होगुत्तिद्दीयॆ ताने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिद् धौम्यस्त्वदाचारैर्न पार्थ परितप्यते।  
@@ -316,6 +373,13 @@ And, O Partha, doth not Dhaumya grieve at thy conduct? Dost thou follow the cust
 And dost thou go along the way taken by the royal sages? On the birth of a son in their (respective) lines, the Pitris in their regions, both laugh and grieve, thinking--Will the sinful acts of this son of ours harm us, or will meritorious deeds conduce to our welfare?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तम्म कुलदल्लि मग अथवा मॊम्मगनु हुट्टिदागलॆल्ला पितृलोकदल्लिरुव पितृगळु नगुत्तारॆ अथवा दुःखिसुत्तारॆ ऎंदु हेळुत्तारॆ.
+
+अवनु दुष्टकर्मगळन्नॆसगिदरॆ नमगॆ एनागुत्तदॆ? अथवा अवन सुकृतगळिंद नमगॆ ऒळ्ळॆयदागुत्तदॆये? ऎंदु चिंतिसुत्तिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वे स्वे किल कुले जाते पुत्रे नप्तरि वा पुनः।  
@@ -341,6 +405,11 @@ And dost thou go along the way taken by the royal sages? On the birth of a son i
 <details><summary>Ganguli</summary>
 
 He conquereth both the worlds that payeth homage unto his father, and mother, and preceptor, and Agni, and fifthly, the soul.' Yudhishthira said, 'O worshipful one, those duties have been mentioned by thee as excellent.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! तंदॆ, तायि, हागॆये अग्नि, गुरु मत्तु आत्म ई ऐवरन्नु पूजिसुववनु ऎरडू लोकगळन्नु गॆल्लुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -421,6 +490,11 @@ _युधिष्ठिरने कहा—_ भगवन्! आर्य�
 Arshtishena said, 'During the Parvas sages subsisting on air and water come unto this best of the mountains ranging through the air.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पर्वसंधिगळल्लि (हुण्णिमॆ अमवास्यॆगळल्लि) केवल नीरु मत्तु गाळियन्नु सेविसुव ऋषिगळु गाळियल्लि हारिकॊंडु बंदु ई पर्वतश्रेष्ठनन्नु भेटि माडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अब्भक्षा वायुभक्षाश्च प्लवमाना विहायसा।  
@@ -446,6 +520,11 @@ _आर्ष्टिषेण बोले—_ पार्थ! पर्व�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! परस्पररल्लि अनुरतराद किंपुरुष कामि-कांतॆयरू कूड ई पर्वत शिखरगळल्लि कंडुबरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामिनः सह कान्ताभिः परस्परमनुव्रताः।  
@@ -465,6 +544,11 @@ _आर्ष्टिषेण बोले—_ पार्थ! पर्व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! कॊळॆयिल्लद शुभ्र रेष्मॆ बट्टॆगळन्नुट्टु, हारगळन्नु धरिसिद बहळष्टु सुंदर गंधर्व अप्सर गणगळु, विद्याधरर गुंपुगळु, महा उरगगणगळु, पक्षि मत्तु उरगगणगळु अल्लि काणिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -522,6 +606,11 @@ And on the summits of the mountain are seen amorous Kimpurushas with their param
 And on the summits of the mountain are heard, during the Parvas, sounds of kettle-drums, and tabors, shells and mridangas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ गिरिय शिखरदल्लि हुण्णिमॆ-अमवास्यॆगळल्लि भेरि, पणव, शंख मत्तु मृदंगगळ निनादवु केळिबरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्य चोपरि शैलस्य श्रूयते पर्वसंधिषु।  
@@ -545,6 +634,11 @@ And on the summits of the mountain are heard, during the Parvas, sounds of kettl
 <details><summary>Ganguli</summary>
 
 O foremost of the Bharatas, even by staying here, ye shall hear those sounds; do ye by no means feel inclined to repair thither.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभरे! इल्लि निंतुकॊंडरू आ ऎल्लवन्नू केळबहुदु. ऎष्टे मनस्सु माडिदरू नीवु अदर हत्तिर होगकूडदु. भरतसत्तमरे! इल्लिंद मुंदॆ होगुवुदु असाध्य. याकॆंदरॆ, अल्लि देवतॆगळु विहरिसुत्तारॆ, मत्तु अदु मनुष्यर गमनक्कॆ सिलुकुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -597,6 +691,11 @@ Further, O best of the Bharata race, it is impossible, to proceed beyond this. T
 O Bharata, at this place all creatures bear ill-will to, and the Rakshasas chastise, that man who committeth aggression, be it ever so little.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! इल्लिरुव सर्वभूतगळू स्वल्पवे तप्पुमाडिरुव मनुष्यनन्नू द्वेषिसुत्तवॆ मत्तु राक्षसरु अवनन्नु ऒदॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईषच्चपलकर्माणं मनुष्यमिह भारत ।  
@@ -628,6 +727,11 @@ O Bharata, at this place all creatures bear ill-will to, and the Rakshasas chast
 Beyond the summit of this Kailasa cliff, is seen the path of the celestial sages.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! ई गिरिय शिखरवन्नु दाटिदरॆ परमसिद्ध देवर्षिगळ मार्गवु तोरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्यातिक्रम्य शिखरं कैलासस्य युधिष्ठिर।  
@@ -651,6 +755,11 @@ Beyond the summit of this Kailasa cliff, is seen the path of the celestial sages
 <details><summary>Ganguli</summary>
 
 If any one through impudence goeth beyond this, the Rakshasas slay him with iron darts and other weapons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! शत्रुसूदन! चपलनागि इल्लिंद मुंदॆ प्रयाणमाडिदरॆ अवनन्नु राक्षसरु कब्बिणद शूलगळिंद तिविदु हॊडॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -681,6 +790,11 @@ If any one through impudence goeth beyond this, the Rakshasas slay him with iron
 <details><summary>Ganguli</summary>
 
 There, O child, during the Parvas, he that goeth about on the shoulders of men, even Vaisravana is seen in pomp and grandeur surrounded by the Apsaras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! हुण्णिमॆ-अमवास्यॆगळल्लि अप्सरॆयरिंद परिवृतनागि, समृद्धनाद, सर्वराक्षसर ऒडॆयनाद नरवाहन वैश्रवणनु इल्लि शिखरदल्लि उदयिसुत्तिरुव सूर्यनंतॆ बॆळगुत्तिरुव, र्वभूतगळिगॆ दर्शननीडि कुळितुकॊंडिरुवुदन्नु काणबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -728,6 +842,11 @@ There, O child, during the Parvas, he that goeth about on the shoulders of men, 
 And when that lord of all the Rakshasas is seated on the summit, all creatures behold him like unto the sun arisen, O best of Bharatas, that summit is the sporting-garden of the celestials, and the Danavas, and the Siddhas, and Vaisravana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! ई गिरिशिखरवु धेव-दानव-सिद्धरु मत्तु वैश्रवणन उद्यानवनवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवदानवसिद्धानां तथा वैश्रवणस्य च।  
@@ -764,6 +883,11 @@ And when that lord of all the Rakshasas is seated on the summit, all creatures b
 And during the Parvas, as Tumburu entertaineth the Lord of treasures, the sweet notes of his song are heard all over the Gandhamadana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! पर्वसंधिगळल्लि तुंबुरनु उपासीननागिरुव कुबेरनन्नु गीत-वाद्यगळिंद मनोरंजिसुवाग अदन्नु गंधमादनदल्लि केळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपासीनस्य धनदं तुम्बुरोः पर्वसंधिषु।  
@@ -789,6 +913,11 @@ And during the Parvas, as Tumburu entertaineth the Lord of treasures, the sweet 
 O child, O Yudhishthira, here during the Parvas, all creatures see and hear marvels like this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! युधिष्ठिर! पर्वसंधिगळल्लि सर्वभूतगळु बहुसंख्यॆगळल्लि ई रीतिय अद्भुतवन्नु नोडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदेवंविधं चित्रमिह तात युधिष्ठिर।  
@@ -812,6 +941,11 @@ O child, O Yudhishthira, here during the Parvas, all creatures see and hear marv
 <details><summary>Ganguli</summary>
 
 O Pandavas, till ye meet with Arjuna, do ye stay here, partaking of luscious fruits, and the food of the Munis. O child as thou hast come hither, do thou not betray any impertinence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवश्रेष्ठ! तिन्नबहुदाद ऎल्ल रसभरित फलगळन्नु सेविसुत्ता अर्जुननन्नु नोडुववरॆगॆ इल्लिये वासिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -840,6 +974,11 @@ O Pandavas, till ye meet with Arjuna, do ye stay here, partaking of luscious fru
 And, O child, after living here at thy will and diverting thyself as thou listest, thou wilt at length rule the earth, having conquered it by the force of thy arms.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! इल्लिगॆ हेगो बंदिद्दागिदॆ. चपलनागबेड! शस्त्रगळन्नु हिडिदवरल्लि श्रेष्ठने! इष्टबंदंतॆ मत्तु आसक्तियिद्दष्टु इल्लि विहरिसिकॊंडु वासिसि नंतर भूमियन्नु आळुत्तीयॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तात चपलैर्भाव्यमिह प्राप्तैः कथंचन।  
@@ -850,6 +989,11 @@ And, O child, after living here at thy will and diverting thyself as thou listes
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तात! यहाँ आनेवाले लोगोंको किसी प्रकार चपल नहीं होना चाहिये। तुम यहाँ अपनी इच्छाके अनुसार रहकर और श्रद्धाके अनुसार घूम-फिरकर लौट जाओगे और शस्त्रोंद्वारा जीती हुई पृथ्वीका पालन करोगे॥३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि यक्षयुद्धपर्वदल्लि आर्ष्टिषेणयुधिष्ठिरसंवाद दल्लि नूराऐवत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

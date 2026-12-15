@@ -20,6 +20,11 @@ title_full = "072 शत्रुओंको मारनेके लिये
 
 शत्रुओंको मारनेके लिये उद्यत हुए भीमको युधिष्ठिरका शान्त करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कर्णनु मुळुगुत्तिरुव पांडवरिगॆ द्रौपदिये पारुमाडिसिदळु ऎंदु अपमानिसिदुदु (1-3). भीमसेननु कृद्धनागि “उल्लंघनॆगॊंड पत्नियिंद संतानवन्नु हेगॆ पडॆयबहुदु?” ऎंदु केळलु (4-7), अर्जुननु अवनिगॆ शांतनागलु हेळिदुदु (8-9). भीमनु क्रोधदिंद सभॆयल्लिरुवरन्नु नाशपडिसुवॆनॆंदु गर्जिसि ऎद्दु निल्लुवुदु (10-15). युधिष्ठिरनु भीमनन्नु तडॆहिडिदु कुळ्ळिरिसि धृतराष्ट्रन बळि होगुवुदु (16-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "072 शत्रुओंको मारनेके लिये
 <details><summary>Ganguli</summary>
 
 "Karna said,--'We have never heard of such an act (as this one of Draupadi), performed by any of the women noted in this world for their beauty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “इदूवरॆगॆ केळिद्द रूपसमन्वित याव मनुष्य स्त्रीयू इंथह कर्मवन्नु साधिसिदुदन्नु केळिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _कर्ण बोला—_ मैंने मनुष्योंमें
 When the sons of both Pandu and Dhritarashtra were excited with wrath, this Draupadi became unto the sons of Pandu as their salvation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थरु मत्तु धार्तराष्ट्ररु क्रोधाविष्टरागुत्तिरलु ई द्रौपदि कृष्णॆयु पांडुपुत्रररिगॆ शांतियन्नु तंदिट्टहागायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोधाविष्टेषु पार्थेषु धार्तराष्ट्रेषु चाप्यति।  
@@ -89,6 +104,11 @@ When the sons of both Pandu and Dhritarashtra were excited with wrath, this Drau
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मुळुगुत्तिद्द दोणियिंद तळविल्लद सागरदल्लि मुळुगि होगुत्तिद्द ई पांडुपुत्ररिगॆ पांचालियु पारुमाडुव दोणियंतादळु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -125,6 +145,11 @@ When the sons of both Pandu and Dhritarashtra were excited with wrath, this Drau
 Indeed the princess of Panchala, becoming as a boat unto the sons of Pandu who were sinking in a boatless ocean of distress, hath brought them in safety to the shore.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पांडुपुत्ररिगॆ स्त्रीये गतियादळु ऎंदु कुरुमध्यदल्लि हेळिद्दुदन्नु केळिद भीमसेननु अति कोपगॊंडु मननॊंदु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् वै श्रुत्वा भीमसेनः कुरुमध्येऽत्यमर्षणः।  
@@ -155,6 +180,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Vaisampayana continued,--"Hearing these words of Karna in the midst of the Kurus,--viz., that the sons of Pandu were saved by their wife,--the angry Bhimasena in great affliction said (unto Arjuna),--'O Dhananjaya, it hath been said by Devala three lights reside in every person, viz., offspring, acts and learning, for from these three hath sprung creation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पुरुशनिगॆ मूरु ज्योतिगळिवॆ ऎंदु देवलनु हेळिद्दानॆ: संतान, कर्म मत्तु विद्यॆ. इवुगळिंदले सृष्टियादवुगळु बाळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रीणि ज्योतींषि पुरुष इति वै देवलोऽब्रवीत्।  
@@ -183,6 +213,11 @@ _भीमसेनने कहा—_ महर्षि देवलका �
 <details><summary>Ganguli</summary>
 
 When life becometh extinct and the body becometh impure and is cast off by relatives, these three become of service to every person.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बांधवरु बिसाडिद पुरुषन मांसविल्लद प्राणगत शून्य देहद नंतर उळियुवुदॆंदरॆ इवु मूरे.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -220,6 +255,11 @@ When life becometh extinct and the body becometh impure and is cast off by relat
 But the light that is in us hath been dimmed by this act of insult to our wife. How, O Arjuna, can a son born from this insulted wife of ours prove serviceable to us?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनंजय! नम्म पत्नियन्नु इवरु उल्लंघिसि ऒंदु ज्योतियन्नु आरिसिद्दारॆ. उल्लंघनॆगॊंड पत्नियिंद संतानवन्नु हेगॆ पडॆयबहुदु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तन्नो ज्योतिरभिहतं दाराणामभिमर्शनात् ।  
@@ -253,6 +293,11 @@ But the light that is in us hath been dimmed by this act of insult to our wife. 
 <details><summary>Ganguli</summary>
 
 "Arjuna replied,--'Superior persons, O Bharata, never prate about the harsh words that may or may not be uttered by inferior men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “हीनपुरुषरु आडिद अथवा आडदे इद्द मातुगळिगॆ भारतरु प्रतिक्रियॆयन्नु नीडुवुदिल्ल. उत्तम पुरुषरु सदा सुकृतगळन्ने नॆनपिट्टुकॊळ्ळुत्तारॆ. वैरत्वदिंद माडिद कर्मगळन्नल्ल. तम्म मेलॆये विश्वासविरुव संतरु ऒळ्ळॆयदन्नु गुरुतिसुत्तारॆ117.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -331,6 +376,11 @@ Persons that have earned respect for themselves, even if they are able to retali
 'Bhima said,--'Shall I, O king, slay, without loss of time all these foes assembled together, even here, or shall I destroy them, O Bharata, by the roots, outside this palace?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमनु हेळिदनु: “समागत ऎल्ल शत्रुगळन्नू इल्लिये कॊंदुबिडुत्तेनॆ. आदुदरिंद राजेंद्र! भारत! हॊरगॆ होगु. इवरन्नु समूलवागि संहरिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इहैवैतांस्त्वहं सर्वान् हन्मि शत्रून् समागतान्।  
@@ -368,6 +418,11 @@ _भीमसेनने (राजा युधिष्ठिरसे) क�
 Or, what need is there of words or of command?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! इल्लि इन्नू एकॆ विवाददल्लि तॊडगि क्लेशवन्नु अनुभविसबेकु? इंदे इल्लिये इवरन्नु वधिसुत्तेनॆ. नीनु ई वसुधॆयन्नु आळु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नो विवदितेनेह किमुक्तेन च भारत।  
@@ -398,6 +453,11 @@ Or, what need is there of words or of command?
 I shall slay all these even now, and rule thou the whole earth, O king, without a rival. And saying this, Bhima with his younger brothers, like a lion in the midst of a herd of inferior animals, repeatedly cast his angry glances around. But Arjuna, however, of white deeds, with appealing looks began to pacify his elder brother. And the mighty-armed hero endued with great prowess began to burn with the fire of his wrath.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ हेळिद भीमसेननु तन्न किरिय तम्मंदिरिंद आवृतनागि मृगमध्यदल्लिद्द सिंहनंतॆ काणुत्तिद्दनु मत्तु आगाग परिघवन्नु नोडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा भीमसेनस्तु कनिष्ठैर्भ्रातृभिः सह।  
@@ -423,6 +483,11 @@ I shall slay all these even now, and rule thou the whole earth, O king, without 
 And, O king, this fire began to issue out of Vrikodara's ears and other senses with smoke and sparks and flames.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अक्लिष्टकर्मि पार्थरु अवनन्नु ऒळ्ळॆय रीतियल्लि संतविसुत्तिरलु वीर्यवान् महाबाहुवु ऒळगिंदॊळगे बेयतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सान्त्व्यमानो वीक्षमाणः पार्थेनाक्लिष्टकर्मणा ।  
@@ -442,6 +507,11 @@ And, O king, this fire began to issue out of Vrikodara's ears and other senses w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! अवन किवि मत्तु इतर रंध्रगळिंद धूमदॊंदिगॆ निधानवागि उरियुत्तिरुव कॆंडदंतॆ बॆंकियु हॊरबंदितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -473,6 +543,11 @@ And, O king, this fire began to issue out of Vrikodara's ears and other senses w
 And his face became terrible to behold in consequence of his furrowed brows like those of Yama himself at the time of the universal destruction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन मुखवु युगांतकालवु प्राप्तवादाग स्वयं कृतांतन रूपवु हेगो हागॆ नोडिदवरिगॆ भयवन्नुंटुमाडुवंथायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रुकुटीकृतदुष्प्रेक्ष्यमभवत् तस्य तन्मुखम् ।  
@@ -496,6 +571,11 @@ And his face became terrible to behold in consequence of his furrowed brows like
 <details><summary>Ganguli</summary>
 
 Then Yudhishthira forbade the mighty hero, embracing him with his arms and telling him 'Be not so. Stay in silence and peace.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु आ बाहुबलशालिय बाहुगळन्नु हिडिदु “भारत! बेड! सुम्मनिरु!” ऎंदु कूरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -539,6 +619,11 @@ Then Yudhishthira forbade the mighty hero, embracing him with his arms and telli
 And having pacified the mighty-armed one with eyes red in wrath, the king approached his uncle Dhritarashtra, with hands joined in entreaty."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ कोपसंरक्तलोचन महाबाहुवन्नु तडॆहिडिद युधिष्ठिरनु अंजली बद्धनागि तन्न पित धृतराष्ट्रन समुपस्थितियल्लि बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवार्य च महाबाहुं कोपसंरक्तलोचनम्।  
@@ -548,6 +633,11 @@ And having pacified the mighty-armed one with eyes red in wrath, the king approa
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उस समय महाबाहु भीमके नेत्र क्रोधसे लाल हो रहे थे। उन्हें रोककर राजा युधिष्ठिर हाथ जोड़े हुए अपने ताऊ महाराज धृतराष्ट्रके पास गये॥१७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि द्यूतपर्वदल्लि भीमक्रोध ऎन्नुव अरवत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

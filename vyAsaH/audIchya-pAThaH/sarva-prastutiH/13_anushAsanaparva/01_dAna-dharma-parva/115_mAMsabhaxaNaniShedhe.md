@@ -14,6 +14,11 @@ title_full = "115 मद्य और मांसके भक्षणमे�
 
 मद्य और मांसके भक्षणमें महान् दोष, उनके त्यागकी महिमा एवं त्यागमें परम लाभका प्रतिपादन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मांसभक्षणद दोष मत्तु अदर त्यागद महिमॆ (1-76).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +38,11 @@ title_full = "115 मद्य और मांसके भक्षणमे�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Thou hast told it many times that abstention from injury is the highest religion. In Sraddhas, however, that are performed in honour of the Pitris, persons for their own good should make offerings of diverse kinds of meat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “अहिंसॆये परम धर्मवॆंदु नीनु अनेक बारि हेळिरुवॆ. आदरॆ श्राद्धगळल्लि पितृगळु मांसवन्नु इष्टपडुत्तारॆ ऎंदू नीनु हेळिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,13 @@ _युधिष्ठिरने पूछा—_ पितामह! आप�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नीनु श्राद्धविधिय कुरितु हेळुवाग अनेक विधद मांसद कुरितु हेळिद्दॆ. हागॆ हेळि ईग एकॆ मांसवन्नु विरोधिसुत्तिरुवॆ?
+
+मांसवन्नु वर्जिसुवुदर कुरितु नन्नल्लि संशयवुंटागिदॆ. मांसवन्नु भक्षिसुवुदरिंदागुव दोषवेनु मत्तु मांसवन्नु तिन्नदे इरुवुदरल्लिरुव गुणगळ्यावुवु?
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 मांसैर्बहुविधैः प्रोक्तस्त्वया श्राद्धविधिः पुरा।  
@@ -87,6 +104,11 @@ _युधिष्ठिरने पूछा—_ पितामह! आप�
 <details><summary>Ganguli</summary>
 
 Thou hast said so while discoursing formerly upon the ordinances in respect of Sraddhas. How can meat, however, be procured without slaying a living creature?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ताने कॊंदु अदर मांसवन्नु तिन्नुववनु, इतररु कॊट्ट मांसवन्नु तिन्नुववनु, इतररिगागि कॊल्लुववनु मत्तु मांसवन्नु खरीदिसि तिन्नुववनु – इवरिगॆ याव दोषगळुंटागुत्तवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +136,11 @@ Thou hast said so while discoursing formerly upon the ordinances in respect of S
 Thy declarations, therefore, seem to me to be contradictory. A doubt has, therefore, arisen in our mind respecting the duty of abstaining from meat. What are the faults that one incurs by eating meat, and what are the merits that one wins? What are the demerits of him who eats meat by himself killing a living creature? What are the merits of him who eats the meat of animals killed by others?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! ई विषयदल्लि नीनु तत्त्वतः हेळबेकॆंदु बयसुत्तेनॆ. निश्चयवागियू नानु ई सनातन धर्मवन्नु पालिसबयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदिच्छामि तत्त्वेन कथ्यमानं त्वयानघ।  
@@ -133,6 +160,11 @@ Thy declarations, therefore, seem to me to be contradictory. A doubt has, theref
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हेगॆ दीर्घायुवागुत्तानॆ? हेगॆ सत्त्वयुतनागुत्तानॆ? पूर्णांगनु हेगागुत्तानॆ मत्तु लक्षणसंपन्ननु हेगागुत्तानॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +196,11 @@ Thy declarations, therefore, seem to me to be contradictory. A doubt has, theref
 What the merits and demerits of him who kills a living creature for another? Or of him who eats meat buying it of others? I desire, O sinless one, that thou shouldst discourse to me on this topic in detail.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजन्! कुरुपुंगव! मांसवन्नु तिन्नुवुदरिंदागुव अधर्मद कुरितू मत्तु अदर उत्तम विधियन्नू यथातत्त्ववागि केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मांसस्याभक्षणाद् राजन् यो धर्मः कुरुनन्दन।  
@@ -187,6 +224,11 @@ _भीष्मजीने कहा—_ राजन्! कुरुनन�
 <details><summary>Ganguli</summary>
 
 I desire to ascertain this eternal religion with certainty. How does one attain to longevity? How does one acquire strength? How does one attain to faultlessness of limbs? Indeed, how does one become endued with excellent indications?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रूप, पूर्णांगगळु, आयुस्सु, बुद्धि, सत्त्व, बल मत्तु स्मृति इवुगळन्नु पडॆदुकॊळ्ळ बयसुव कृतात्म नररु हिंसॆयन्नु वर्जिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -214,6 +256,11 @@ I desire to ascertain this eternal religion with certainty. How does one attain 
 "Bhishma said, 'Listen to me, O, scion of Kuru's race, what the merit is that attaches to abstention from meat. Listen to me as I declare to thee what the excellent ordinances, in truth, are on this head. Those high-souled persons who desire beauty, faultlessness of limbs, long life, understanding, mental and physical strength, and memory, should abstain from acts of injury. On this topic, O scion of Kuru's race, innumerable discourses took place between the Rishis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुपुंगव! युधिष्ठिर! ई विषयदल्लि ऋषिगळल्लिये बहुबारि अनेक संवादगळागिवॆ. अवरॆल्लरू निश्चयिसिद मतवन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषीणामत्र संवादो बहुशः कुरुनन्दन।  
@@ -237,6 +284,11 @@ I desire to ascertain this eternal religion with certainty. How does one attain 
 <details><summary>Ganguli</summary>
 
 Listen, O Yudhishthira, what their opinion was. The merit acquired by that person, O Yudhishthira, who, with the steadiness of a vow, adores the deities every month in horse-sacrifices, is equal to his who discards honey and meat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! प्रतितिंगळू यतव्रतनागिद्दु अश्वमेध यज्ञवन्नु माडुववनु मत्तु मधु-मांसगळन्नु वर्जिसिदवनु इब्बरू समानरे.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -264,6 +316,11 @@ Listen, O Yudhishthira, what their opinion was. The merit acquired by that perso
 The seven celestial Rishis, the Valakhilyas, and those Rishis who drink the rays of the sun, endued with great wisdom, applaud abstention from meat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! मनीषिणराद सप्तर्षिगळु, वालखिल्यरु मत्तु मरीचिपरु अमांसभक्षणवन्ने प्रशंसिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्तर्षयो वालखिल्यास्तथैव च मरीचिपाः।  
@@ -283,6 +340,11 @@ The seven celestial Rishis, the Valakhilyas, and those Rishis who drink the rays
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारु मांसवन्नु तिन्नुवुदिल्लवो मत्तु प्राणिगळन्नु कॊल्लुवुदिल्लवो अथवा कॊल्लिसुवुदिल्लवो अवनु सर्वभूतगळिगू मित्रनु ऎंदु स्वायंभुव मनुवु हेळिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +371,11 @@ The seven celestial Rishis, the Valakhilyas, and those Rishis who drink the rays
 The Self-born Manu has said that that man who does not eat meat, or who does not slay living creatures, or who does not cause them to be slain, is a friend of all creatures. Such a man is incapable of being oppressed by any creature. He enjoys the confidence of all living beings. He always enjoys, besides, the approbation and commendation of the righteous.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू मांसवन्नु वर्जिसिदवनन्नु सर्वभूतगळू तिरस्करिसुवुदिल्ल. सर्वजंतुगळू अवनल्लि विश्वासवन्निडुत्तवॆ. मत्तु साधुगळु अवनन्नु सम्मतिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधृष्यः सर्वभूतानां विश्वास्यः सर्वजन्तुषु।  
@@ -332,6 +399,11 @@ The Self-born Manu has said that that man who does not eat meat, or who does not
 <details><summary>Ganguli</summary>
 
 The righteous-souled Narada has said that that man who wishes to increase his own flesh by eating the flesh of other creatures, meets with calamity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इतरर मांसदिंद तन्न मांसखंडवन्नु बॆळॆयिसलु इच्छिसुववनु विनाशहॊंदुवुदु निश्चय ऎंदु धर्मात्मा नारदनु हेळिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -361,6 +433,11 @@ Vrihaspati has said that that man who abstains from honey and meat acquires the 
 In my estimation, these two persons are equal, viz., he who adores the deities every month in a horse-sacrifice for a space of hundred years and he who abstains from honey and meat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मधु-मांसगळन्नु त्यजिसिदवनु दानियू, याजकनू मत्तु तपस्वियू आगुवनॆंदु बृहस्पतियु हेळिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददाति यजते चापि तपस्वी च भवत्यपि।  
@@ -380,6 +457,11 @@ In my estimation, these two persons are equal, viz., he who adores the deities e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नूरु वर्षगळ पर्यंत प्रति तिंगळू अश्वमेध यागवन्नु माडुववनु मत्तु मांसवन्नु तिन्नदे इरुववनु इब्बरू समानरु ऎंदु नन्न अभिप्राय.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +486,11 @@ In my estimation, these two persons are equal, viz., he who adores the deities e
 <details><summary>Ganguli</summary>
 
 In consequence of abstention from meat one comes to be regarded as one who always adores the deities in sacrifices, or as one who always makes gifts to others, or as one who always undergoes the severest austerities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मधु-मांसगळन्नु वर्जिसिदवनु सदा सत्रयागवन्नु माडुववनागुत्तानॆ. सदा दानवन्नु कॊडुववनागुत्तानॆ. मत्तु सदा तपस्वियागिरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -431,6 +518,11 @@ In consequence of abstention from meat one comes to be regarded as one who alway
 That man who having eaten meat gives it up afterwards, acquires merit by such an act that is so great that a study of all the Vedas or a performance, O Bharata, of all the sacrifices, cannot bestow its like. It is exceedingly difficult to give up meat after one has become acquainted with its taste. Indeed, it is exceedingly difficult for such a person to observe the high vow of abstention from meat, a vow that assures every creature by dispelling all fear. That learned person who giveth to all living creatures the Dakshina of complete assurance comes to be regarded, without doubt, as the giver of life-breaths in this world. Even this is the high religion which men of wisdom applaud. The life-breaths of other creatures are as dear to them as those of one's to one's own self. Men endued with intelligence and cleansed souls should always behave towards other creatures after the manner of that behaviour which they like others to observe towards themselves.
 
 It is seen that even those men who are possessed of learning and who seek to achieve the highest good in the form of Emancipation, are not free from the fear of death. What need there be said of those innocent and healthy creatures endued with love of life, when they are sought to be slain by sinful wretches subsisting by slaughter? For this reason, O monarch, know that the discarding of meat is the highest refuge of religion, of heaven, and of happiness. Abstention from injury is the highest religion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! मॊदलु मांसवन्नु तिन्नुत्तिद्दरू नंतर अदन्नु निल्लिसुववनिगॆ दॊरॆयुव पुण्यवन्नु सर्ववेदगळू मत्तु सर्वयज्ञगळू नीडुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -463,6 +555,11 @@ It is seen that even those men who are possessed of learning and who seek to ach
 It is, again, the highest penance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रुचियु हत्तिदनंतर मांसवन्नु वर्जिसुवुदु दुष्करवादुदु. सर्वप्राणिगळिगू अभयप्रदवाद ई व्रतवन्नु नडॆसुवुदु श्रेष्ठवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुष्करं च रसज्ञाने मांसस्य परिवर्जनम्।  
@@ -482,6 +579,11 @@ It is, again, the highest penance.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळिगू अभयदक्षिणॆयन्नु नीडुव विद्वाननु लोकदल्लि प्राणदातनागुत्तानॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -508,6 +610,11 @@ It is, again, the highest penance.
 It is also the highest truths from which all duty proceeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ मनीषिणरु इदन्ने परम धर्मवॆंदु प्रशंसिसुत्तारॆ. तनगॆ तन्न प्राणगळु ऎष्टु प्रियवो अष्टे सर्व भूतगळिगू अवरवर प्राणगळु प्रियवागिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं वै परमं धर्मं प्रशंसन्ति मनीषिणः।  
@@ -529,6 +636,13 @@ It is also the highest truths from which all duty proceeds.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धिमान महात्मरु ऎल्ल प्राणिगळू तम्मंतॆये ऎंदु तिळियबेकु. कल्याणवन्नु बयसुव विदुषरिगू मृत्युविन भयविद्दे इरुत्तदॆ.
+
+हीगिरुवाग मांसदिंदले जीविसुव पापिष्ठरिंद कॊल्लल्पडुव रोगरहितवागि याव पापवन्नू माडदे जीविसलु इच्छिसुत्तिरुव प्राणिगळिगॆ मृत्युभयविल्लदिरुवुदादरू हेगॆ साध्य?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -557,6 +671,11 @@ It is also the highest truths from which all duty proceeds.
 Flesh cannot be had from grass or wood or stone. Unless a living creature is slain, it cannot be had.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! मांसवन्नु वर्जिसुवुदु धर्मक्कू स्वर्गक्कू मत्तु सुखक्कू श्रेष्ठ आधारभूतवागिदॆ ऎंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् विद्धि महाराज मांसस्य परिवर्जनम्।  
@@ -576,6 +695,11 @@ Flesh cannot be had from grass or wood or stone. Unless a living creature is sla
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अहिंसॆये परम धर्मवु. अहिंसॆये परम तपवु. अहिंसॆये परम सत्यवु मत्तु अदरिंदले धर्मवु प्रारंभवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -602,6 +726,11 @@ Flesh cannot be had from grass or wood or stone. Unless a living creature is sla
 Hence is the fault in eating flesh.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हुल्लिनिंदागली, कट्टिगॆयिंदागली अथवा कल्लिनिंदागली मांसवु हुट्टुवुदिल्ल. जंतुवन्नु कॊंदे मांसवन्नु पडॆदुकॊळ्ळबेकागुत्तदॆ. आदुदरिंदले मांसवन्नु तिन्नुवुदु महादोषयुक्तवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि मांसं तृणात् काष्ठादुपलाद् वापि जायते।  
@@ -625,6 +754,11 @@ Hence is the fault in eating flesh.
 <details><summary>Ganguli</summary>
 
 The deities who subsist upon Swaha, Swadha, and nectar, are devoted to truth and sincerity. Those persons, however, who are for gratifying the sensation of taste, should be known as Rakshasas wedded to the attribute of Passion. That man who abstains from meat, is never put in fear, O king, by any creature, wherever he may be, viz., in terrible wildernesses or inaccessible fastnesses, by day or by night, or at the two twilights, in the open squares of towns or in assemblies of men, from upraised weapons or in places where there is great fright from wild animals or snakes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वाहा-स्वधामृतवाद हव्य-कव्यगळन्नु तिन्नुववरु मत्तु सत्य-सरळतॆगळ प्रियरागिरुववरे देवतॆगळु. कुटिलतॆ मत्तु सुळ्ळिनल्लि तॊडगिद्दु मांसवन्नु भक्षिसुववरु राक्षसरॆंदु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -654,6 +788,13 @@ The deities who subsist upon Swaha, Swadha, and nectar, are devoted to truth and
 All creatures seek his protection. He is an object of confidence with all creatures. He never causes any anxiety in others, and himself has never to become anxious.
 
 If there were nobody who ate flesh there would then be nobody to kill living creatures. The man who kills living creatures kill them for the sake of the person who eats flesh.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! मांसवन्नु तिन्नदवनु घोर काडल्लागली, गहन दुर्गगळल्लागली, रात्रि-हगलिनल्लियागली, संध्यासमयदल्लियागली, नाल्कु रस्तॆगळु कूडुव स्थळगळल्लागली, सभॆगळल्लागली भयवन्नु हॊंदुवुदिल्ल. [^bmr_13_116_116_1]
+
+[^bmr_13_116_116_1]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: उद्यतेषु च शस्त्रेषु मृगव्यालभयेषु च।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -711,6 +852,13 @@ If there were nobody who ate flesh there would then be nobody to kill living cre
 If flesh were regarded as inedible, there would then be no slaughter of living creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मांसवन्नु तिन्नुववने इल्लदिद्दरॆ पशुगळन्नु कॊल्लुववनू इरुत्तिरलिल्ल. मांसवन्नु तिन्नुववर सलुवागिये कटुकनु प्राणिगळन्नु कॊल्लुत्तानॆ. [^bmr_13_116_116_2]
+
+[^bmr_13_116_116_2]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: शरण्यः सर्वभूतानां विश्वास्यः सर्वजंतुषु।   अनुद्वेगकरो लोके न चाप्युद्विजते सदा।।   अर्थात्: मांसवन्नु तिन्नदवनु सर्वप्राणिगळिगू रक्षकनागुत्तानॆ. सर्वजंतुगळ विश्वासक्कू पात्रनागुत्तानॆ. लोकदल्लि यारिगू अवनु उद्वेगवन्नुंटुमाडुवुदिल्ल मत्तु तानू उद्वेगगॊळ्ळुवुदिल्ल. (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि चेत् खादको न स्यान्न तदा घातको भवेत्।  
@@ -730,6 +878,11 @@ If flesh were regarded as inedible, there would then be no slaughter of living c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अभक्षवॆंदु मांसवन्नु तिन्नुवुदन्नु निल्लिसिदरॆ प्राणिहिंसॆयू निल्लुत्तदॆ. मांसवन्नु तिन्नुववर सलुवागिये मृगादिगळ हिंसॆयु नडॆयुत्तिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -754,6 +907,11 @@ If flesh were regarded as inedible, there would then be no slaughter of living c
 <details><summary>Ganguli</summary>
 
 It is for the sake of the eater that the slaughter of living creatures goes on in the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाद्युते! हिंसकर पापवु अवर आयस्सन्ने नुंगिहाकुत्तदॆ. आदुदरिंद आत्मकल्याणवन्नु बयसुवरु मांसवन्नु वर्जिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -781,6 +939,11 @@ It is for the sake of the eater that the slaughter of living creatures goes on i
 Since, O thou of great splendour, the period of life is shortened of persons who slaughter living creatures or cause them to be slaughtered, it is clear that the person who wishes his own good should give up meat entirely. Those fierce persons who are engaged in slaughter of living creatures, never find protectors when they are in need.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्याल-मृग जीविगळिगॆ उद्वेगवन्नुंटुमाडुव रौद्र प्राणिहिंसकरु रक्षकरन्नु पडॆदुकॊळ्ळुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रातारं नाधिगच्छन्ति रौद्राः प्राणिविहिंसकाः।  
@@ -805,6 +968,11 @@ Since, O thou of great splendour, the period of life is shortened of persons who
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोभदिंद अथवा बुद्धिमोहदिंद अथवा बलवीर्यगळिगागि अथवा पापिगळ संसर्गदिंद मनुष्यरिगॆ अधर्मदल्लि रुचियुंटागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -831,6 +999,11 @@ Since, O thou of great splendour, the period of life is shortened of persons who
 Such persons should always be molested and persecuted even as beasts of prey.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इतरर मांसदिंद तन्न मांसवन्नु वर्धिसलु बयसुववनु ऎल्लि हेगॆये हुट्टलि, उद्विग्न जीवनवन्ने बदुकुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वमांसं परमांसेन यो वर्धयितुमिच्छति।  
@@ -850,6 +1023,11 @@ Such persons should always be molested and persecuted even as beasts of prey.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नियत परमऋषिगळु मांसवन्नु तिन्नदे इरुवुदु धन, यशस्सु, आयुष्य मत्तु स्वर्ग इवुगळिगॆ प्रधान उपायवॆंदु हेळिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -874,6 +1052,11 @@ Such persons should always be molested and persecuted even as beasts of prey.
 <details><summary>Ganguli</summary>
 
 Through cupidity or stupefaction of the understanding, for the sake of strength and energy, or through association with the sinful, the disposition manifests itself in men for sinning.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! हिंदॆ मार्कंडेयनु मांसभक्षणद दोषगळ कुरितु मातनाडुत्तिरुवाग अवनिंद नानु इदन्नु केळिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -903,6 +1086,11 @@ That man who seeks to increase his own flesh by (eating) the flesh of others, ha
 He who eats the flesh of animals that are desirous of living but that have been killed by either himself or others, incurs the sin that attaches to the slaughter for his this act of cruelty. He who purchases flesh slays living creatures through his wealth. He who eats flesh slays living creatures through such act of eating. He who binds or seizes and actually kills living creatures is the slaughterer. Those are the three kinds of slaughter, each of these three acts being so. He who does not himself eat flesh but approves of an act of slaughter becomes stained with the sin of slaughter. By abstaining from meat and showing compassion to all creatures one becomes incapable of being molested by any creature, and acquires a long life, perfect health, and happiness. The merit that is acquired by a person by abstaining from meat, we have heard, is superior to that of one who makes presents of gold, of kine, and of land. One should never eat meat of animals not dedicated in sacrifices and that are, therefore, slain for nothing, and that has not been offered to the gods and Pitris with the aid of the ordinances. There is not the slightest doubt that a person by eating such meat goes to Hell.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जीविसिरलु बयसुव प्राणिगळ मांसगळन्नु तिन्नुववनु – अवने कॊंदिरलि अथवा इन्नॊब्बरु कॊंदिरलि – आ प्राणिय हंतकनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो हि खादति मांसानि प्राणिनां जीवितैषिणाम्।  
@@ -922,6 +1110,11 @@ He who eats the flesh of animals that are desirous of living but that have been 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मांसवन्नु खरीदिसुववनु धनद मूलक प्राणियन्नु कॊल्लुत्तानॆ. मांसवन्नु तिन्नुववनु उपभोगद मूलक प्राणियन्नु कॊल्लुत्तानॆ. कटुकनु बंधन-वधॆगळिंद प्राणियन्नु कॊल्लुत्तानॆ. हीगॆ मूरुविधदल्लि प्राणिय वधॆयागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -946,6 +1139,11 @@ He who eats the flesh of animals that are desirous of living but that have been 
 <details><summary>Ganguli</summary>
 
 If one eats the meat that has been sanctified in consequence of its having been procured from animals dedicated in sacrifices and that have been slain for the purpose of feeding Brahmanas, one incurs a little fault.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तानु मांसवन्नु तिन्नदे इद्दरू इन्नॊब्बरिगॆ मांसवन्नु तिन्नलु अनुमोदिसुव मनुष्यनू कूड भावदोषदिंद मांसभक्षणॆय दोषक्कॆ गुरियागुत्तानॆ. हागॆये प्राणियन्नु कॊल्ललु अनुमतिसिदवनू मांसवन्नु तिंद पापक्कॆ गुरियागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -980,6 +1178,11 @@ By behaving otherwise, one becomes stained with sin.
 That wretch among men who slays living creatures for the sake of those who would eat them, incurs great demerit. The eater's demerit is not so great.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मांसवन्नु तिन्नदे सर्वभूतगळ कुरितु दयापरनागिरुववनन्नु प्राणिगळु तिरस्करिसुवुदिल्ल. अवनु अरोगियागि आयुष्यवंतनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधृष्यः सर्वभूतानामायुष्मान् नीरुजः सदा।  
@@ -1006,6 +1209,11 @@ That wretch among men who slays living creatures for the sake of those who would
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिरण्यदान, गोदान, भूमिदानगळिंद दॊरॆयुव पुण्यक्किंत मांसवन्नु तिन्नदे इरुवुदरिंद दॊरॆयुव पुण्यवे विशिष्टवादुदॆंदु केळुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यदानैर्गोदानैर्भूमिदानैश्च सर्वशः ।  
@@ -1026,6 +1234,11 @@ That wretch among men who slays living creatures for the sake of those who would
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रोक्षणॆमाडिरद विधिहीनवाद वृथामांसवन्नु तिन्नबारदु. हागॆ मांसवन्नु तिन्नुव नरनु नरकक्कॆ होगुत्तानॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 अप्रोक्षितं वृथामांसं विधिहीनं न भक्षयेत्।  
@@ -1040,6 +1253,11 @@ That wretch among men who slays living creatures for the sake of those who would
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रोक्षितवाद मत्तु ब्राह्मणरिगागि सिद्धपडिसिद मांसवन्नु तिन्नुवुदरिंद अल्प दोषवुंटागुत्तदॆ मत्तु अदक्कॆ विरुद्धवागि मांसवन्नु तिंदरॆ हॆच्चिन दोषवुंटागुत्तदॆ ऎंदु तिळियबेकु.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -1059,6 +1277,11 @@ That wretch among men who slays living creatures for the sake of those who would
 <details><summary>Ganguli</summary>
 
 That wretch among men who, following the path of religious rites and sacrifices laid down in the Vedas, would kill a living creature from desire of eating its flesh, would certainly become a resident of hell.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मांसवन्नु तिन्नुवुदक्कागि प्राणियन्नु कॊल्लुववनु पुरुषाधमने सरि. खादक मत्तु घातक इवरिब्बरल्लि घातकनिगागुव महादोषवु खादकनिगागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1086,6 +1309,11 @@ That wretch among men who, following the path of religious rites and sacrifices 
 That man who having eaten flesh abstains from it afterwards, attains to great merit in consequence of such abstention from sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मांसद आसॆगागि यज्ञयागादि वैदिक कर्मगळ नॆपदिंद प्राणिगळन्नु कॊल्लुव मूढ जनरु नरक भागिगळागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इज्यायज्ञश्रुतिकृतैर्यो मार्गैरबुधोऽधमः ।  
@@ -1111,6 +1339,11 @@ That man who having eaten flesh abstains from it afterwards, attains to great me
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु मांसवन्नु तिन्नुत्तिद्दवनु नंतर अदन्नु निल्लिसुववनिगू कूड, पापदिंद हिंदॆसरिदुदक्कागि, महा धर्मवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भक्षयित्वापि यो मांसं पश्चादपि निवर्तते।  
@@ -1130,6 +1363,11 @@ That man who having eaten flesh abstains from it afterwards, attains to great me
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पशुवन्नु तरुववनु, कॊल्ललु अनुमतिसुववनु, कॊल्लुववनु, मांसद क्रयविक्रयवन्नु माडुववनु, अदन्नु ऊटक्कॆ तयारिसुववनु, अदन्नु तिन्नुववनु इवरॆल्लरू मांसभक्षकरे.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1154,6 +1392,11 @@ That man who having eaten flesh abstains from it afterwards, attains to great me
 <details><summary>Ganguli</summary>
 
 He who arranges for obtaining flesh, he who approves of those arrangements, he who slays, he who buys or sells, he who cooks, and he who eats, are all regarded as eaters of flesh. I shall now cite another authority, depending upon that was declared by the ordainer himself, and established in the Vedas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु अनुमोदिसि आचरिसुव मत्तु वेदगळु निश्चयिसिरुव इन्नॊंदु पुरातन विधिनिर्मित प्रमाणवन्नु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1187,6 +1430,13 @@ He who arranges for obtaining flesh, he who approves of those arrangements, he w
 It has been said that that religion which has acts for its indications has been ordained for householders, O chief of kings, and not for those men who are desirous of emancipation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजशार्दूल! फलार्थिगळु प्रवृत्तिलक्षण धर्मवन्नु प्रतिपादिसुत्तारॆ. आदरॆ मोक्षवन्नु बयसुववरु इदन्नु सम्मतिसुवुदिल्ल. [^bmr_13_116_116_3]
+
+[^bmr_13_116_116_3]: प्रजा (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रवृत्तिलक्षणो धर्मः प्रजार्थिभिरुदाहृतः ।  
@@ -1207,6 +1457,11 @@ It has been said that that religion which has acts for its indications has been 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मंत्रगळिंद सुसंस्कृतगॊंडु प्रोक्षिसल्पट्ट हविस्सु, अदु मांसवे आगिद्दरू, शुचिये आगिरुत्तदॆ. वेदोक्त प्रमाणदंतॆ अदन्नु प्रितृकर्मगळल्लि बळसुत्तारॆ. बेरॆ ऎल्लवू वृथामांसवु मत्तु अदन्नु तिन्नुवुदु दोषयुक्तवादुदु ऎंदु मनुवु हेळिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 हविर्यत्संस्कृतं मन्त्रैः प्रोक्षिताभ्युक्षितं शुचि।  
@@ -1221,6 +1476,11 @@ It has been said that that religion which has acts for its indications has been 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! राजन्! हिंदॆ हेळिद विधियिंदल्लदे राक्षसरंतॆ मांसवन्नु तिन्नुवुदु स्वर्गवन्नु अथवा यशस्सन्नु नीडुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -1259,6 +1519,11 @@ Mann himself has said that meat which is sanctified with mantras and properly de
 Indeed, one should never eat flesh obtained from useless slaughter and that has not been sanctified by the ordinance. That man who wishes to avoid calamity of every kind should abstain from the meat of every living creature.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अत्यंत निरुपद्रवियागिरलु बयसुव पुरुषनु प्राणिगळ मांसवन्नु सर्वथा वर्जिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य इच्छेत् पुरुषोऽत्यन्तमात्मानं निरुपद्रवम्।  
@@ -1282,6 +1547,11 @@ Indeed, one should never eat flesh obtained from useless slaughter and that has 
 <details><summary>Ganguli</summary>
 
 It is heard that in the ancient Kalpa, persons, desirous of attaining to regions of merit hereafter, performed sacrifices with seeds, regarding such animals as dedicated by them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदिन कल्पदल्लि मनुष्यरु यज्ञदल्लि तंडुलपिष्टमय पशुवन्ने उपयोगिसुत्तिद्दरॆंदु केळिद्देवॆ. पुण्यलोकपरायणरु पिष्टपशुविनिंदले यज्ञगळन्नु माडुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1314,6 +1584,11 @@ It is heard that in the ancient Kalpa, persons, desirous of attaining to regions
 Filled with doubts respecting the propriety of eating flesh, the Rishis asked Vasu the ruler of the Chedis for solving them. King Vasu, knowing that flesh is inedible, answered that is was edible, O monarch. From that moment Vasu fell down from the firmament on the earth. After this he once more repeated his opinion, with the result that he had to sink below the earth for it. Desirous of benefiting all men, the high-souled Agastya, by the aid of his penances, dedicated, once for all, all wild animals of the deer species to the deities. Hence, there is no longer any necessity of sanctifying those animals for offering them to the deities and the Pitris. Served with flesh according to the ordinance, the Pitris become gratified. Listen to me, O king of kings, as I tell thee this, O sinless one. There is complete happiness in abstaining from meat, O monarch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ ऋषिगळु तम्म संशयवन्नु चेदिपति वसुविनल्लि केळिदरु. प्रभो! मांसवन्नु तिन्नबारदु ऎंदु तिळिदिद्दरू अवनु मांसवन्नु तिन्नबहुदु ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिभिः संशयं पृष्टो वसुश्चेदिपतिः पुरा।  
@@ -1333,6 +1608,13 @@ Filled with doubts respecting the propriety of eating flesh, the Rishis asked Va
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ पृथिवीपतियु आकाशदिंद मेदिनिय मेलॆ बिद्दनु. अदन्ने पुनः हेळि अवनु धरणीतलवन्नु प्रवेशिसिदनु[^bmr_13_116_116_4].
+
+[^bmr_13_116_116_4]: उपरिचर वसुविन ई वृत्तांतवु हिंदॆ शांतिपर्वद मोक्षधर्मपर्वद अध्याय 324रल्लियू बंदिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1365,6 +1647,11 @@ Filled with doubts respecting the propriety of eating flesh, the Rishis asked Va
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजॆगळ हितवन्नु बयसि महात्मा अगस्त्यनु तन्न तपस्सिनिंद प्रोक्षणॆमाडि सर्व वन्य प्राणिगळन्नू मत्तु जिंकॆगळन्नू देवतॆगळिगॆ अर्पिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 प्रजानां हितकामेन त्वगस्त्येन महात्मना।  
@@ -1385,6 +1672,11 @@ Filled with doubts respecting the propriety of eating flesh, the Rishis asked Va
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद पितृ-देवता कार्यगळल्लि मांसवन्नु बळसदे इद्दरू आ क्रियॆगळु हीनवादवुगळॆंदॆनिसिकॊळ्ळुवुदिल्ल. मांसवन्नु नीडदे इद्दरू पितृगळु तृप्तरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 क्रिया ह्येवं न हीयन्ते पितृदैवतसंश्रिताः।  
@@ -1399,6 +1691,11 @@ Filled with doubts respecting the propriety of eating flesh, the Rishis asked Va
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अनघ! मनुजाधिप! मांसवन्नु तिन्नदे इरुवुदरिंद दॊरॆयुव सर्वसुखवन्नू वर्णिसुत्तेनॆ. केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1420,6 +1717,11 @@ Filled with doubts respecting the propriety of eating flesh, the Rishis asked Va
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संपूर्ण नूरुवर्षगळु दारुण तपस्सन्नाचरिसुवुदु मत्तु ऒंदे तिंगळु मांसवन्नु वर्जिसुवुदु इवॆरडू सम ऎंदु नन्न मत.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु वर्षशतं पूर्णं तपस्तप्येत् सुदारुणम्।  
@@ -1439,6 +1741,11 @@ Filled with doubts respecting the propriety of eating flesh, the Rishis asked Va
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! विशेषवागि कार्तीकमासद शुक्लपक्षदल्लि सर्वमांसगळन्नू वर्जिसबेकु ऎंदु धर्मशास्त्रगळु विधिसिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1466,6 +1773,11 @@ Filled with doubts respecting the propriety of eating flesh, the Rishis asked Va
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मळॆगालद नाल्कु तिंगळु मांसवन्नु वर्जिसिदवनु कीर्ति, आयुस्सु, बल मत्तु यशस्सुगळॆंब नाल्कु विधद कल्याणगळन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुरो वार्षिकान्‌ मासान् यो मांसं परिवर्जयेत्।  
@@ -1492,6 +1804,11 @@ Filled with doubts respecting the propriety of eating flesh, the Rishis asked Va
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा ऒंदु तिंगळादरू सर्व मांसगळन्नू तिन्नदे इरुववनु सर्वदुःखगळन्नु कळॆदुकॊंडु निरामयनागि सुखियागि जीविसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा मासमेकं वै सर्वमांसान्यभक्षयन्।  
@@ -1517,6 +1834,11 @@ Filled with doubts respecting the propriety of eating flesh, the Rishis asked Va
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदॊंदु तिंगळु अथवा ऒंदॊंदु पक्ष मांसवन्नु तिन्नदे हिंसॆयिंद निवृत्तरादवरु ब्रह्मलोकवन्नु पडॆयुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1549,6 +1871,11 @@ Filled with doubts respecting the propriety of eating flesh, the Rishis asked Va
 He that undergoes severe austerities for a hundred years and he that abstains from meat, are both equal in point of merit.
 
 Even this is my opinion, In the lighted fortnight of the month of Karttika in especial, one should abstain from honey and meat. In this, it has been ordained, there is great merit. He who abstains from meat for the four months of the rains acquires the four valued blessings of achievements, longevity, fame and might. He who abstains for the whole month of Karttika from meat of every kind, transcends all kinds of woe and lives in complete happiness. They who abstain from flesh by either months or fortnights at a stretch have the region of Brahma ordained for them in consequence of their abstention from cruelty. Many kings in ancient days, O son of Pritha, who had constituted themselves the souls of all creatures and who were conversant with the truths of all things, viz., Soul and Not-soul, had abstained from flesh either for the whole of the month of Karttika or for the whole of the lighted fortnight in that month. They were Nabhaga and Amvarisha and the high-souled Gaya and Ayu and Anaranya and Dilipa and Raghu and Puru and Kartavirya and Aniruddha and Nahusha and Yayati and Nrigas and Vishwaksena and Sasavindu and Yuvanaswa and Sivi, the son of Usinara, and Muchukunda and Mandhatri, and Harischandra. Do thou always speak the truth. Never speak an untruth. Truth is an eternal duty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! सर्वभूतात्मभूतराद मत्तु परावरगळ अर्थवन्नु तिळिदिद्द राजरु कार्तीकमासद शुक्लपक्षदल्लि मांसवन्नु वर्जिसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1627,6 +1954,11 @@ It is by truth that Harischandra roves through heaven like a second Chandramas.
 These other kings also, viz., Syenachitra, O monarch, and Somaka and Vrika and Raivata and Rantideva and Vasu and Srinjaya, and Dushmanta and Karushma and Rama and Alarka and Nala, and Virupaswa and Nimi and Janaka of great intelligence, and Aila and Prithu and Virasena, and Ikshvaku, and Sambhu, and Sweta, and Sagara, and Aja and Dhundhu and Suvahu, and Haryaswa and Kshupa and Bharata, O monarch, did not eat flesh for the month of Karttika and as the consequence thereof attained to heaven, and endued with prosperity, blazed forth with effulgence in the region of Brahman, adored by Gandharvas and surrounded by thousand damsels of great beauty. Those high-souled men who practise this excellent religion which is characterised by abstention from injury succeed in attaining to a residence in heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! नाभाग, अंबरीष, महात्म गय, आयु, अनरण्य, दिलीप, रघु, पूरु, कार्तवीर्य, अनिरुद्ध, नहुष, ययाति, नृग, विष्वगश्व, शशबिंदु, युवनाश्व, शिबि औशीनर, श्येनचित्र, सोमक, वृक, रैवत, रंतिदेव, वसु, सृंजय, दुःषंत, करूष, राम, अलर्क, अनल, विरूपाश्व, निमि, धीमत जनक, सिल, पृथु, वीरसेन, इक्ष्वाकु, शंभु, श्वेत, सगर – इवरु मत्तु अन्य राजरु हिंदॆ कार्तीकमासद शुक्लपक्षदल्लि मांसवन्नु तिन्नदे स्वर्गवन्नु पडॆदुकॊंडरु. इवरु श्रियान्वितरागि बॆळगुत्ता सहस्र गंधर्वस्त्रीयरिंद पूजिसल्पडुत्ता ब्रह्मलोकदल्लि नॆलॆसिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्येनचित्रेण राजेन्द्र सोमकेन वृकेण च।  
@@ -1695,6 +2027,11 @@ These other kings also, viz., Syenachitra, O monarch, and Somaka and Vrika and R
 These righteous men who, from the time of birth, abstain from honey and meat and wine, are regarded as Munis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद ई अहिंसालक्षणवु शुभवाद उत्तम धर्मवु. इदन्नु आचरिसुव महात्मरु नाकपृष्ठदल्लि नॆलॆसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदेतदुत्तमं धर्ममहिंसाधर्मलक्षणम् ।  
@@ -1718,6 +2055,11 @@ These righteous men who, from the time of birth, abstain from honey and meat and
 <details><summary>Ganguli</summary>
 
 That man who practises this religion consisting of abstention from meat or who recites it for causing others to hear it, will never have to go to hell even if he be exceedingly wicked in conduct in other respects.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धार्मिकरादवरु नित्यवू मधु-मांसवन्नु वर्जिसुत्तारॆ. जन्मप्रभृति मद्यवन्नु सेविसिदे इरुववरन्नु मुनिगळॆंदे तिळियबेकु. अवरिगॆ ज्ञातिबांधवरल्लि विशिष्टतॆयु दॊरॆयुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1807,6 +2149,11 @@ When afflicted with calamity, he readily transcends it.
 When obstructed with impediments, he succeeds in freeing himself from them with the utmost ease. When ill with disease, he becomes cured speedily, and afflicted with sorrow he becomes liberated from it with greatest ease. Such a man has never to take birth in the intermediate order of animals or birds. Born in the order of humanity, he attains to great beauty of person.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदरिंद आपत्तिरुववरु आपत्तुगळिंद मुक्तरागुत्तारॆ. बंधनदल्लिरुववरु बिडुगडॆ हॊंदुत्तारॆ. रोगिगळु रोगदिंद मुक्तरागुत्तारॆ. मत्त दुःखितरु दुःखदिंद मुक्तरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आपन्नश्चापदो मुच्येद् बद्धो मुच्येत बन्धनात्।  
@@ -1832,6 +2179,11 @@ When obstructed with impediments, he succeeds in freeing himself from them with 
 Endued with great prosperity, O chief of Kuru's race, he acquires great fame as well. I have thus told thee, O king, all that should be said on the subject of abstention from meat, together with the ordinances respecting both the religion of Pravritti and Nivritti as framed by the Rishis."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुश्रेष्ठ! तिर्यग्योनिगळल्लि हुट्टुवुदिल्ल. रूपवान नरनागुत्तानॆ. बुद्धिवंतनागि महा यशस्सन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिर्यग्योनिं न गच्छेत रूपवांश्च भवेन्नरः।  
@@ -1852,6 +2204,11 @@ Endued with great prosperity, O chief of Kuru's race, he acquires great fame as 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इदो ऋषिनिर्मितवाद मांसवर्जनॆ, प्रवृत्ति मत्तु निवृत्तिगळ विधानगळन्नु हेळिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत्ते कथितं राजन् मांसस्य परिवर्जने।  
@@ -1861,6 +2218,11 @@ Endued with great prosperity, O chief of Kuru's race, he acquires great fame as 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! यह मैंने तुम्हें ऋषियोंद्वारा निर्मित मांस-त्यागका विधान तथा प्रवृत्तिविषयक धर्म भी बताया है॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि मांसभक्षणनिषेध ऎन्नुव नूराहदिनारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

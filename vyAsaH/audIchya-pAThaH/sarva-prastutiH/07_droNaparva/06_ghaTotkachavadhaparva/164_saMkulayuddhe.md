@@ -14,6 +14,11 @@ title_full = "164 दोनों सेनाओंका घमासान �
 
 दोनों सेनाओंका घमासान युद्ध और दुर्योधनका द्रोणाचार्यकी रक्षाके लिये सैनिकोंको आदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+रणभूमिय वर्णनॆ (1-8). धृतराष्ट्रन प्रश्नॆ (9-15). दुर्योधननु द्रोणन रक्षणॆगॆ आदेशवन्नित्तिदुदु (16-28). युद्ध वर्णनॆ (29-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "164 दोनों सेनाओंका घमासान �
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'When the field of battle which had before been enveloped in darkness and dust had thus become illuminated, heroic warriors encountered one another, desirous of taking one another's life. Encountering one another in battle, O king, those combatants, armed with lances and swords and other weapons, gazed at one another under the influence of rage.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “कत्तलॆयु तुंबिद्द आ रात्रियल्लि लोकवु हागॆ प्रकाशितगॊंडिरलु परस्पररन्नु वधिसलु बयसिद वीररथरु सेरिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _संजय कहते हैं—_ राजन्! उस समय ध�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! परस्पररन्नु अपराधिगळॆंदु तिळिदु शस्त्र-प्रासगळन्नु हिडिद अवरु रणदल्लि ऒट्टागि परस्पररन्नु वीक्षिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते समेत्य रणे राजन् शस्त्रप्रासासिधारिणः।  
@@ -78,6 +93,11 @@ _संजय कहते हैं—_ राजन्! उस समय ध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! ऎल्ल कडॆगळल्लि सहस्रारु दीपगळिंद बॆळगुत्तिद्द आ रणभूमियु ग्रहगळिंद तुंबिद आकाशदंतॆ विराजिसुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +144,11 @@ With thousands of lamps blazing all around and with the more blazing lamps of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नूरारु दीवटिगॆगळिंद प्रज्वलितगॊंड आ रणभूमियु प्रळयकालदल्लि दहिसुत्तिरुव वसुंधरॆयंतॆ विराजिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उल्काशतैः प्रज्वलितै रणभूमिर्व्यराजत ।  
@@ -154,6 +179,11 @@ With thousands of lamps blazing all around and with the more blazing lamps of th
 Elephants engaged with elephants, and horsemen with horsemen, and car-warriors with car-warriors, filled with joy, on that fierce night at the command of thy son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुत्तलू इद्द आ दीवटिगॆगळिंद ऎल्ल दिक्कुगळू बॆळगि, वर्षाकालद प्रदोषकालदल्लि मिंचुहुळुगळिंद तुंबिद वृक्षगळंतॆ तोरुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यदीप्यन्त दिशः सर्वाः प्रदीपैस्तैः समन्ततः।  
@@ -173,6 +203,11 @@ Elephants engaged with elephants, and horsemen with horsemen, and car-warriors w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि वीररु वीररॊंदिगॆ प्रत्येक प्रत्येकवागि युद्धदल्लि तॊडगिदरु. आनॆगळु आनॆगळॊडनॆयू अश्वारोहिगळु अश्वारोहिगळॊडनॆयू युद्धदल्लि तॊडगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -203,6 +238,11 @@ Elephants engaged with elephants, and horsemen with horsemen, and car-warriors w
 <details><summary>Ganguli</summary>
 
 The clash of the two armies both consisting of four kinds of forces, became terrible.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ घोर रात्रिय प्रारंभदल्लि निन्न मगन शासनदंतॆ रथारूढरु मुदान्वितरागि रथारूढरॊंदिगे युद्धदल्लि तॊडगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -243,6 +283,11 @@ Then Arjuna, O monarch, began, with great speed, to destroy the Kaurava ranks, w
 "Dhritarashtra said, 'When the invincible Arjuna, excited with wrath and unable to brook (the feats of the Kurus), penetrated into the army of my son, what became the state of your minds?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आग अर्जुननु त्वरॆमाडि ऎल्ल पार्थिवरन्नू संहरिसुत्ता कौरवर सेनॆयन्नु ध्वंसगॊळिसलु उपक्रमिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनो महाराज कौरवाणामनीकिनीम् ॥ ९ ॥  
@@ -279,6 +324,11 @@ Then Arjuna, O monarch, began, with great speed, to destroy the Kaurava ranks, w
 Indeed, when that scorcher of foes entered into their midst, what did the soldiers think?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “असहनशील दुर्धर्ष अर्जुननु कोपाविष्टनागि नन्न मगन सेनॆयन्नु प्रवेशिसिदाग निम्म मनस्सिन स्थितियु हेगिद्दितु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् प्रविष्टे संरब्धे मम पुत्रस्य वाहिनीम् ॥ १० ॥  
@@ -311,6 +361,11 @@ _धृतराष्ट्रने पूछा—_ संजय! क्र�
 What steps also did Duryodhana think fit to be adopted then? Who were those chastisers of foes that proceeded in that battle against that hero?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ शत्रुतापननु प्रवेशिसलु नन्न सेनॆगळु एनुमाडिदवु? आग दुर्योधननू कूड एनु माडबेकॆंदु निश्चयिसिदनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमकुर्वत सैन्यानि प्रविष्टे परपीडने ॥ ११ ॥  
@@ -336,6 +391,11 @@ What steps also did Duryodhana think fit to be adopted then? Who were those chas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+समरदल्लि आ वीर अरिंदमनन्नु यारु ऎदुरिसि युद्धमाडिदरु? द्रोणन ऎड मत्तु बल चक्रगळन्नु यारु रक्षिसुत्तिद्दरु? आ वीरन मुंदुगडॆ इद्दुकॊंडु याव वीरनु आ वीर अर्जुननॊंदिगॆ युद्धमाडिदनु? रणदल्लि शत्रुगळन्नु संहरिसुत्ता अवन रथद मुंदॆ यारु होगुत्तिद्दरु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -403,6 +463,11 @@ Indeed, when Arjuna, of white steeds, entered (our army), who were they that pro
 That mighty and invincible bowman who penetrated into the midst of the Panchalas, that tiger among men endued with great valour, who proceeded, as if dancing, along the track of his car, and consumed large throngs of Panchala cars by means of his shafts like a raging conflagration; alas, how did that Drona meet with his death?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महेष्वास, अपराजित, वीर्यवान् नरव्याघ्र द्रोणनु रथमार्गदल्लि नर्तिसुत्तिरुवने ऎन्नुवंतॆ पांचालर सेनॆयन्नु प्रवेशिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् प्राविशन्महेष्वासः पञ्चालानपराजितः ।  
@@ -422,6 +487,11 @@ That mighty and invincible bowman who penetrated into the midst of the Panchalas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धूमकेतुवंतॆ क्रुद्धनागि द्रोणनु शरगळिंद पांचालर रथश्रेणिगळन्नु सुडुत्तिद्दनु. अंथवनु हेगॆ मृत्युविगीडादनु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -446,6 +516,11 @@ That mighty and invincible bowman who penetrated into the midst of the Panchalas
 <details><summary>Ganguli</summary>
 
 Thou always speakest of my foes as cool and unvanquished and cheerful and swelling with might in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎदुराळिगळु अव्यग्ररू अपराजितरू आगिद्दरॆंदु हेळुत्तिरुवॆ. आदरॆ नम्मवरु हतरादरॆंदू, विषण्णरागिद्दरॆंदू, चदुरिहोगिद्दरॆंदू, रथिगळु विरथरागि होदरॆंदू हेळुत्तिरुवॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -505,6 +580,11 @@ Thou dost not, however, speak of mine in such words. On the other hand, thou des
 "Sanjaya continued, 'Understanding the wishes of Drona who was bent on battle, Duryodhana, on that night, O king, addressing his obedient brothers, viz., Vikarna and Chitrasena and Suparsva and Durdharsha and Dirghavahu, and all those that followed them, said those words, 'Ye heroes of great valour, struggling with resolution, all of you protect Drona from the rear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “महाराज! आ रात्रियल्लि द्रोणनु युद्धमाडलु बयसुत्तिद्दानॆंदु तिळिद दुर्योधननु तन्न वशवर्तिगळागिद्द अनुजरिगॆ – विकर्ण, चित्रसेन, महाबाहु कौरव दुर्धर्ष, दीर्घबाहु मत्तु अवर अनुयायिगळिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणस्य मतमाज्ञाय योद्‌धुकामस्य तां निशाम्।  
@@ -541,6 +621,11 @@ _संजय कहते हैं—_ कुरुनन्दन महा�
 The son of Hridika will protect his right and Sala his left.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पराक्रांतराद नीवॆल्लरू प्रयत्नपट्टु द्रोणनन्नु हिंदिनिंद रक्षिसि. हागॆये हार्दिक्य कृतवर्मनु अवन बलचक्रवन्नू शल्यनु ऎड चक्रवन्नू रक्षिसलि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणं यत्ताः पराक्रान्ताः सर्वे रक्षन्तु पृष्ठतः।  
@@ -566,6 +651,11 @@ The son of Hridika will protect his right and Sala his left.'
 Saying this, thy son then urged forward placing them at the van, the remnant of the brave and mighty Trigarta car-warriors, saying, 'The preceptor is merciful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+त्रिगर्तरल्लि अळिदुळिदिद्द महारथरॆल्लरन्नु कूड निन्न मगनु द्रोणन रथद मुंबागदल्लि होगुवंतॆ प्रचोदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिगर्तानां च ये शूरा हतशिष्टा महारथाः।  
@@ -585,6 +675,11 @@ Saying this, thy son then urged forward placing them at the van, the remnant of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“आचार्यनु चॆन्नागि प्रयत्निसुत्तिरुवनु. पांडवरू कूड चॆन्नागि प्रयत्निसुत्तिद्दारॆ. रणदल्लि शत्रुगळन्नु संहरिसुव द्रोणनन्नु नीवु अति प्रयत्नदिंद रक्षिसिरि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -609,6 +704,11 @@ Saying this, thy son then urged forward placing them at the van, the remnant of 
 <details><summary>Ganguli</summary>
 
 The Pandavas are fighting with great resolution.. While engaged in slaughtering the foe in battle, protect him well, uniting together. Drona is mighty in battle; is endued with great lightness of hand and great valour. He can vanquish the very gods in battle,--what need then be said of the Pandavas and the Somakas?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ द्रोणने बलवाननु. युद्धदल्लि वेगद कैचळकवुळ्ळवनु. पराक्रमियु. युद्धदल्लि त्रिदशरन्नू जयिसबल्लनु. इन्नु सोमकरॊंदिगॆ पार्थरु याव लॆख्कक्कॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -636,6 +736,11 @@ The Pandavas are fighting with great resolution.. While engaged in slaughtering 
 All of you, however, united together and struggling with great resolution in this terrible battle, protect the invincible Drona from that mighty car-warrior, viz., Dhrishtadyumna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीवॆल्ल महारथरू ऒट्टागि बहळ प्रयत्नदिंद द्रोणनन्नु महारथ पांचाल्य धृष्टद्युम्ननिंद रक्षिसिरि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते यूयं सहिताः सर्वे भृशं यत्ता महारथाः।  
@@ -659,6 +764,11 @@ All of you, however, united together and struggling with great resolution in thi
 <details><summary>Ganguli</summary>
 
 Except Dhrishtadyumna, I do not see the man amongst all the warriors of the Pandavas that can vanquish Drona in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृपरे! धृष्टद्युम्ननन्नु बिट्टु पांडवर सेनॆयल्लि रणदल्लि द्रोणनन्नु जयिसबल्ल बेरॆ योधरु यारन्नू नानु काणॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -686,6 +796,11 @@ Except Dhrishtadyumna, I do not see the man amongst all the warriors of the Pand
 I, therefore, think that we should, with our whole soul, protect the son of Bharadwaja. Protected (by us), he is sure to slay the Somakas and the Srinjayas, one after another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारद्वाजन रक्षणॆयु नम्मॆल्लर कर्तव्यवॆंदु भाविसिरि. हागॆ नम्मिंद रक्षिसल्पट्टरॆ अवनु राजरॊंदिगॆ सृंजयरन्नु संहरिसबल्लनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् सर्वात्मना मन्ये भारद्वाजस्य रक्षणम्।  
@@ -709,6 +824,11 @@ I, therefore, think that we should, with our whole soul, protect the son of Bhar
 <details><summary>Ganguli</summary>
 
 Upon the slaughter of all the Srinjayas at the head of the (Pandava) army, Drona's son without doubt, will slay Dhrishtadyumna in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆ सृंजयरु ऎल्लरू हतरादनंतर रणभूमियल्लि धृष्टद्युम्ननन्नु द्रौणि अश्वत्थामनु संहरिसुत्तानॆ ऎन्नुवुदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -735,6 +855,11 @@ Upon the slaughter of all the Srinjayas at the head of the (Pandava) army, Drona
 <details><summary>Ganguli</summary>
 
 Similarly, the mighty car-warrior Karna will vanquish Arjuna in battle. As regards Bhimasena and others clad in mail, I will subjugate them all in fight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये रणदल्लि महारथ कर्णनु अर्जुननन्नु जयिसुत्तानॆ. कवचधारियागि नानु युद्धदल्लि भीमसेननन्नु जयिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -769,6 +894,11 @@ Similarly, the mighty car-warrior Karna will vanquish Arjuna in battle. As regar
 The rest of the Pandavas deprived of energy, will be easily defeated by the warriors. It is evident, my success then will last for ever. For these reasons, protect the mighty car-warrior Drona in battle.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नन्न विजयवु दीर्घकालदवरॆगू इरुत्तदॆ ऎंदु व्यक्तवागुत्तिदॆ. आदुदरिंद महारथरे! संग्रामदल्लि द्रोणनन्ने रक्षिसिरि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽयं मम जयो व्यक्तो दीर्घकालं भविष्यति।  
@@ -798,6 +928,11 @@ The rest of the Pandavas deprived of energy, will be easily defeated by the warr
 <details><summary>Ganguli</summary>
 
 Having said these words, O chief of the Bharatas, thy son Duryodhana, urged his troops on that night of terrible darkness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! हीगॆ हेळि निन्न मग दुर्योधननु आ दारुण रात्रियल्लि सैन्यक्कॆ आदेशगळन्नित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -831,6 +966,11 @@ Having said these words, O chief of the Bharatas, thy son Duryodhana, urged his 
 Then commenced a battle, O chief of the Bharatas, between the two hosts. O Monarch, both actuated by the desire of victory.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आग आ रात्रियल्लि विजयद गुरियन्ने बयसिद ऎरडू सेनॆगळ मध्यॆ घोर युद्धवु नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रववृते युद्धं रात्रौ भरतसत्तम।  
@@ -860,6 +1000,11 @@ Then commenced a battle, O chief of the Bharatas, between the two hosts. O Monar
 <details><summary>Ganguli</summary>
 
 Arjuna began to afflict the Kauravas, and the Kauravas began to afflict Arjuna, with diverse kinds of weapons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु कौरव सेनॆयन्नू, कौरवरु अर्जुननन्नू हीगॆ अन्योन्यरन्नु नाना शस्त्रगळन्नु बळसि पीडिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -893,6 +1038,11 @@ Arjuna began to afflict the Kauravas, and the Kauravas began to afflict Arjuna, 
 Drona's son covered the, ruler of the Panchalas, and Drona himself covered the Srinjaya, with showers of straight shafts in that battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि द्रौणियु पांचालराजरन्नू भारद्वाजनु सृंजयरन्नू सन्नतपर्व शरगळिंद मुसुकतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौणिः पाञ्चालराजं च भारद्वाजश्च सृंजयान्।  
@@ -924,6 +1074,11 @@ Drona's son covered the, ruler of the Panchalas, and Drona himself covered the S
 And as the Pandava and the Panchala troops (on the one side) and the Kaurava troops (on the other), O Bharata, were engaged in slaughtering each other, there arose a furious uproar on the field. The battle that took place on that night was so terrible and fierce that its like had never been previously witnessed by ourselves or those gone before us.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मारिष! परस्पररन्नु संहरिसुत्तिद्द पांडु-पांचाल सेनॆ मत्तु कुरु सेनॆगळल्लि घोर आर्तनादगळुंटादवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डुपाञ्चालसैन्यानां कौरवाणां च भारत।  
@@ -950,6 +1105,11 @@ And as the Pandava and the Panchala troops (on the one side) and the Kaurava tro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नावागली नम्म पूर्वजरागली अंतह युद्धवन्नु कंडिरलिल्ल केळिरलिल्ल. अंतह महाभयंकर युद्धवु आ रात्रि नडॆयितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैवास्माभिस्तथा पूर्वैर्दृष्टपूर्वं तथाविधम् ।  
@@ -959,6 +1119,11 @@ And as the Pandava and the Panchala troops (on the one side) and the Kaurava tro
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 हमने तथा पूर्ववर्ती लोगोंने भी वैसा रौद्र एवं भयानक युद्ध न तो पहले कभी देखा था और न सुना ही था, जैसा कि वह युद्ध हो रहा था॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि घटोत्कचवध पर्वदल्लि रात्रियुद्धे संकुलयुद्ध ऎन्नुव नूरामूवत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

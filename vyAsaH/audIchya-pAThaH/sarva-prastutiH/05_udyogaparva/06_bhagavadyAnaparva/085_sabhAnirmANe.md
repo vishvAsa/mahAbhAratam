@@ -14,6 +14,11 @@ title_full = "085 दुर्योधनका धृतराष्ट्र 
 
 दुर्योधनका धृतराष्ट्र आदिकी अनुमतिसे श्रीकृष्णके स्वागत-सत्कारके लिये मार्गमें विश्रामस्थान बनवाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु बरुत्तिद्दानॆंदु दूतरिंद तिळिद धृतराष्ट्रनु अवनन्नु ऎदिरुगॊळ्ळलु सिद्धतॆगळन्नु दुर्योधननिगॆ हेळि माडिसिदुदु (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "085 दुर्योधनका धृतराष्ट्र 
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Meanwhile, understanding from his spies that the slayer of Madhu had set out, Dhritarashtra, with his hair standing erect, respectfully addressing the mighty-armed Bhishma and Dorna and Sanjaya and the illustrious Vidura, said these words unto Duryodhana and his counsellors, 'O scion of Kuru's race, strange and wonderful is the news that we hear.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “मधुसूदननु बरुत्तिद्दानॆ ऎन्नुवुदन्नु दूतरिंद तिळिद धृतराष्ट्रनु महाभुज भीष्मनन्नु पूजिसि, द्रोण, संजय, महामति विदुर, मत्तु अमात्यरॊंदिगॆ रोम हर्षितनागि दुर्योधननिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +75,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“कुरुनंदन! अद्भुतवू महदाश्चर्यवू आदुदु केळिबरुत्तिदॆ! मनॆमनॆगळल्लि स्त्रीयरु, बालकरु, वृद्धरु हेळुत्तिद्दारॆ. कॆलवरु भक्तियिंद हेळुत्तिद्दारॆ, इतररु गुंपुगळल्लि हेळुत्तिद्दारॆ, चौकगळल्लि सभॆगळल्लि बेरॆ बेरॆ रीतियल्लि वार्तॆयु केळिबरुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्भुतं महदाश्चर्यं श्रूयते कुरुनन्दन।  
@@ -90,6 +105,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Men, women and children, are talking of it. Others are speaking of it respectfully, and others again assembled together. Within houses where men congregate and in open spots, people and discussing it. All say that Dasarha of great prowess will come hither for the sake of Pandavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवरिगागि पराक्रमि दाशार्हनु बरुत्तिद्दानॆ. आ मधुसूदननन्नु सर्वथा गौरविसबेकु, पूजिसबेकु. अवनल्लिये लोकद यात्रॆयु नडॆयुत्तदॆ. अवने भूतगळ ईश्वर! आ माधवनल्लि धृति, वीर्य, प्रज्ञॆ मत्तु ओजस्सुगळु नॆलॆसिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -137,6 +157,11 @@ The slayer of Madhu is, by all means, deserving of honour and worship at our han
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ नरश्रेष्ठनन्नु मन्निसबेकु. अवने सनातन धर्म. पूजिसिदरॆ सुखवन्नु, पूजिसदिद्दरॆ असुखवन्नु तरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मान्यतां नरश्रेष्ठः स हि धर्मः सनातनः।  
@@ -160,6 +185,11 @@ The slayer of Madhu is, by all means, deserving of honour and worship at our han
 <details><summary>Ganguli</summary>
 
 Worthy of honour at the hands of all righteous persons he is the foremost of all men, and is, indeed, eternal Virtue. If worshipped he is sure to bestow happiness; and if not worshipped fie is sure to inflict misery. If that smiter of foes, Dasarha be gratified with our offerings, all our wishes may be obtained by us, through his grace, in the midst of the kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नम्म उपचारगळिंद अरिंदम दाशार्हनु तृप्तनादरॆ, नम्मॆल्ल राजर सर्व कामनॆगळन्नू पडॆयुत्तेवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -192,6 +222,11 @@ Worthy of honour at the hands of all righteous persons he is the foremost of all
 O chastiser of foes, make without loss of time every arrangement for his reception. Let pavilions be set up on the road, furnished with every object of enjoyment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परंतप! इंदे अवन पूजॆगॆ सिद्धगॊळिसु. दारियल्लि सर्वकामगळन्नु पूरैसबल्ल सभॆगळु निर्माणगॊळ्ळलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पूजार्थमद्यैव संविधत्स्व परंतप।  
@@ -215,6 +250,11 @@ O chastiser of foes, make without loss of time every arrangement for his recepti
 <details><summary>Ganguli</summary>
 
 O mighty-armed son of Gandhari, make such arrangements that he may be gratified with thee. What doth Bhishma think in this matter?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गांधारे! महाबाहो! अवनिगॆ निन्न मेलॆ प्रीतियुंटागुवंतॆ माडु! अथवा भीष्म! निनगेनन्निसुत्तदॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -242,6 +282,11 @@ O mighty-armed son of Gandhari, make such arrangements that he may be gratified 
 At this, Bhishma and others, all applauding those words of king Dhritarashtra, said,--'Excellent.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग भीष्मादिगळॆल्लरू जनाधिप धृतराष्ट्रनिगॆ “बहु उत्तम!” ऎंदु हेळि अवन मातन्नु गौरविसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भीष्मादयः सर्वे धृतराष्ट्रं जनाधिपम्।  
@@ -267,6 +312,11 @@ At this, Bhishma and others, all applauding those words of king Dhritarashtra, s
 King Duryodhana then, understanding their wishes, ordered delightful sites to be chosen for the erection of pavilions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर अनुमतवन्नु तिळिद राजा दुर्योधननु रम्य सभाभवनगळन्नु कट्टिसलु प्रारंभिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामनुमतं ज्ञात्वा राजा दुर्योधनस्तदा।  
@@ -286,6 +336,11 @@ King Duryodhana then, understanding their wishes, ordered delightful sites to be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग देशदेशगळल्लि रमणीय भागगळल्लि अनेक संख्यॆगळल्लि सभॆगळन्नु निर्मिसलायितु - ऎल्लवू रत्नगळन्नु ऒळगॊंडिद्दवु, बण्णबण्णद विविध गुणगळ आसनगळन्नु ऒळगॊंडिद्दवु, उत्तम वस्त्रगळन्नु धरिसिद स्त्रीयरु गंध अलंकारगळन्नु हिडिदिद्दरु; उत्तम गुणद अन्न पानीयगळु विविध भोजनगळु, मालॆगळु, सुंगंधगळु ऎल्लवन्नू राजनु कॊट्टिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -349,6 +404,11 @@ Many pavilions were thereupon constructed abounding with gems of every kind, at 
 And the king sent thither handsome seats endued with excellent qualities, beautiful girls, and scents and ornaments, and fine robes, and excellent viands, and drink of diverse qualities, and fragrant garlands of many kinds. And the king of the Kurus took especial care to erect, for the reception of Krishna, a highly beautiful pavilion at Vrikasthala, full of precious gems.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशेषवागि वृकस्थल ग्रामदल्लि उळियुवुदक्कॆंदु राजा कौरवनु बहुरत्नगळिंद मनोरम सभॆयन्नु निर्मिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशेषतश्च वासार्थं सभां ग्रामे वृकस्थले।  
@@ -372,6 +432,11 @@ And the king sent thither handsome seats endued with excellent qualities, beauti
 <details><summary>Ganguli</summary>
 
 And having made all these arrangements that were god-like and much above the capacity of human beings, king Duryodhana informed Dhritarashtra of the same.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति ऎल्ल अतिमानुषवाद, देवतॆगळिगॆ तक्कुदाद व्यवस्थॆगळन्नु माडिसि, दुर्योधननु राजा धृतराष्ट्रनिगॆ वरदि माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -399,6 +464,11 @@ And having made all these arrangements that were god-like and much above the cap
 Kesava, however, of Dasarha's race, arrived at the capital of the Kurus, without casting a single glance at all those pavilions and all those gems of diverse kinds.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदरॆ विविध रत्नगळिंद कूडिद आ सभॆगळॆल्लवन्नू निर्लक्षिसि केशव दाशार्हनु कुरुगळ सदनक्कॆ नडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताः सभाः केशवः सर्वा रत्नानि विविधानि च।  
@@ -408,6 +478,11 @@ Kesava, however, of Dasarha's race, arrived at the capital of the Kurus, without
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 परंतु यदुकुलतिलक श्रीकृष्ण उन विश्रामस्थानों तथा नाना प्रकारके रत्नोंकी ओर दृष्टिपाततक न करके कौरवोंके निवासस्थान हस्तिनापुरकी ओर बढ़ते चले गये॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि मार्गदल्लि सभानिर्माण ऎन्नुव ऎंभत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

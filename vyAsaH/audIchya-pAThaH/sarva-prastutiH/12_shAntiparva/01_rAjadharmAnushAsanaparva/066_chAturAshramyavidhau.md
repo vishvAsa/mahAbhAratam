@@ -14,6 +14,11 @@ title_full = "066 राजधर्मके पालनसे चारों
 
 राजधर्मके पालनसे चारों आश्रमोंके धर्मका फल मिलनेका कथन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+चतुराश्रम्यविधाः (1-37).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "066 राजधर्मके पालनसे चारों
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! ई हिंदॆ नीनु हेळिद नाल्कु मानवाश्रमगळ कुरितु नानु केळिदॆ. ईग ननगॆ अवुगळ व्याख्यानगळन्नु हेळु. नानु केळुत्तिद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -71,6 +81,11 @@ _युधिष्ठिर बोले—_ पितामह! आपने �
 "Yudhishthira said, 'Thou hast spoken to me about the four modes of human life. I desire to know more of-them. Do thou discourse on them in detail.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “युधिष्ठिर! महाबाहो! साधुसम्मतवाद ई धर्मगळु ननगॆ हेगॆ तिळिदिवॆयो हागॆ निनगू कूड तिळिदिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदिताः सर्व एवेह धर्मास्तव युधिष्ठिर।  
@@ -99,6 +114,11 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'O Yudhishthira of mighty arms, all the duties that are practised in this world by the righteous are known to thee as they are known to me. O foremost of virtuous persons, listen now to me about what thou askest, viz. the merit (that a king acquires) in consequence of the duties practised by others leading other modes of life. All the merits, O son of Kunti, that belong to persons practising the duties of the four modes of life, attach, O foremost of men, to righteous kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! नराधिप! धर्मभृतरल्लि श्रेष्ठ! बेरॆये चिह्नॆगळन्नु धरिसिरुव धर्मगळ कुरितु नन्नन्नु केळुत्तिद्दीयॆ. अदन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -133,6 +153,13 @@ _भीष्मजी बोले—_ महाबाहु युधिष्
 A king who is not governed by lust and hate, who rules with the aid of the science of chastisement, and who looks equally on all creatures, O Yudhishthira, attains to the object of the Bhaikshya mode of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! मनुजर्षभ! इवॆल्लवू उत्तम आचारप्रवृत्तरागिरुव मत्तु नाल्कु आश्रमकर्मिगळाद साधुगळिगॆ तिळिदिरुत्तवॆ.
+
+युधिष्ठिर! काम-द्वेषरहितनागि दंडनीतियन्ननुसरिसि, सर्वभूतगळन्नू समदृष्टियिंद काणुव राजनिगू कूड भैक्षाश्रमद (संन्यासाश्रमद) फलवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वाण्येतानि कौन्तेय विद्यन्ते मनुजर्षभ।  
@@ -165,6 +192,11 @@ A king who is not governed by lust and hate, who rules with the aid of the scien
 <details><summary>Ganguli</summary>
 
 That king who is possessed of knowledge, who makes gifts to deserving persons on proper occasions, who knows how to favour and punish, who conducts himself in all things according to the injunctions of the scriptures, and who has tranquillity of soul, attains to the object of the Garhasthya mode of life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दान मत्तु त्यागगळन्नु तिळिदुकॊंडिरुव, इंद्रियनिग्रह मत्तु जीविगळिगॆ अनुग्रह इवुगळ कुरितु तिळिदुकॊंडिरुव, मत्तु मॊदलु हेळिदंतॆ नडॆदुकॊळ्ळुव वीरनिगॆ क्षेमाश्रमद (गृहस्थाश्रमद) फलवु दॊरॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -227,6 +259,13 @@ That king who always worships those that are deserving of worship by giving them
 That king, O Yudhishthira, who rescues from distress, to the best of his power, his kinsmen and relatives and friends, attains to the object of the Vanaprashtha mode of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! संकटदल्लिरुव दायादिगळन्नू, संबंधिगळन्नू मत्तु मित्ररन्नू उद्धरिसुव क्षत्रियनिगॆ दीक्षाश्रमद (वानप्रस्थानाश्रमद) फलवु लभिसुत्तदॆ. [^bmr_12_066_66_1]
+
+[^bmr_12_066_66_1]: इदक्कॆ मॊदलु भारतदर्शनदल्लि ई श्लोकविदॆ: अर्हान् पूजयतो नित्यं संविभागेन पांडव। सर्वतस्तस्य कौंतेय भैक्षाश्रमपदं भवेत्।। अर्थात् पांडव! कौंतेय! पूजार्हरन्नु अवर अभीष्ट वस्तुप्रदानगळिंद नित्यवू सन्मानिसुव क्षत्रियनिगॆ ब्रह्मचर्याश्रमिय फलवु लभिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञातिसम्बन्धिमित्राणि व्यापन्नानि युधिष्ठिर ।  
@@ -280,6 +319,13 @@ That king who on every occasion honours those that are foremost among men and th
 <details><summary>Ganguli</summary>
 
 That king, O Partha, who daily makes offerings unto the Pitris and large offerings unto all living creatures including men, attains to the object of the same mode of life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! आह्निक, भूतयज्ञ, पितृयज्ञ मत्तु मनुष्ययज्ञगळन्नु माडुव क्षत्रियनिगॆ वन्याश्रमद (वानप्रस्थाश्रमद) फलवु लभिसुत्तदॆ. [^bmr_12_066_66_2]
+
+[^bmr_12_066_66_2]: भारत दर्शनदल्लि इदक्कॆ मॊदलु ई श्लोकविदॆ: लोकमुख्येष सत्कारं लिंगमुख्येषु चासकृत्। कुर्वतस्तस्य कौंतेय वन्याश्रमपदं भवेत्।। अर्थात् लोकद श्रेष्ठरिगू, वर्णाश्रमधर्मिगळिगू निरंतर सत्करिसुव क्षत्रियनिगॆ वानप्रस्थाश्रमद फलवु लभिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -357,6 +403,13 @@ In consequence of the protection of all creatures as also of the proper protecti
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळ पालनॆयिंद, स्वराष्ट्रद परिपालनॆयिंद, मत्तु बहुविधद यज्ञदीक्षॆगळन्नु कैगॊळ्ळुवुदरिंद राजनिगॆ वानप्रस्थाश्रमद फलवु लभिसुत्तदॆ. [^bmr_12_066_66_3]
+
+[^bmr_12_066_66_3]: भारतदर्शनदल्लि इदक्कॆ मॊदलु ई ऎरडु श्लोकगळिवॆ: (१) संविभागेन भूतानामतिथीनां तथार्चनात्। देवयज्ञैश्च राजेंद्र वन्याश्रमपदं भवेत्।। अर्थात् राजेंद्र! यथाभागवागि प्राणिगळु मत्तु अतिथिगळ अर्चनॆयिंद मत्तु देवयज्ञगळिंद क्षत्रियनिगॆ वानप्रस्थाश्रमद फलवु लभिसुत्तदॆ. (२) मर्दनं परराष्ट्राणां शिष्टार्थं सत्यविक्रम। कुर्वतः पुरुषव्याघ्र वन्याश्रमपदं लभेत्।। अर्थात् सत्यविक्रम! पुरुषव्याघ्र! शिष्टाचारगळन्नु स्थापिसलोसुग परराष्ट्रगळन्नु सदॆबडियुवुदरिंद क्षत्रियनिगॆ वानप्रस्थाश्रमद फलवु लभिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पालनात् सर्वभूतानां स्वराष्ट्रपरिपालनात् ।  
@@ -385,6 +438,11 @@ In consequence of the protection of all creatures as also of the proper protecti
 <details><summary>Ganguli</summary>
 
 Study of the Vedas every day, forgiveness, and worship of preceptors, and services rendered to one's own teacher, lead to the attainment of the object of Brahmacharya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवेदाध्ययन, क्षमॆ, आचार्यपूजन, मत्तु उपाध्यायशुश्रूषॆयिंद क्षत्रियनिगॆ ब्रह्माश्रमिय (संन्यासिय) फलवु लभिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -452,6 +510,13 @@ That king who silently recites his mantras every day and who always worships the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! सर्वभूतगळॊंदिगू यावागलू ऋजुत्वदिंद मत्तु निष्कपटतॆयिंद वर्तिसुव क्षत्रियनु संन्यासाश्रमिय फलवन्नु पडॆयुत्तानॆ. [^bmr_12_066_66_4]
+
+[^bmr_12_066_66_4]: भारतदर्शनदल्लि इदक्कॆ मॊदलु ई ऎरडु श्लोकगळिवॆ: (१) आह्निकं जपमानस्य देवान् पूजयते सदा। धर्मेण पुरुषव्याघ्र धर्माश्रमपदं भवेत्।। अर्थात् सदा अह्नीक-जपगळन्नु माडुव मत्तु धर्मपूर्वकवागि देवतॆगळन्नु पूजिसुव क्षत्रियनिगॆ गृहस्थाश्रमिय फलवु लभिसुत्तदॆ. (२) मृत्युर्वा रक्षणं वेति यस्य राज्ञो विनिश्चयः। प्राणद्यूते ततस्तस्य ब्रह्माश्रमपदं भवेत्।। अर्थात् मृत्यु अथवा राष्टरक्षणॆ ऎंदु निश्चयिसि प्राणवन्ने पणवन्नागिट्टु युद्धमाडुव क्षत्रियनिगॆ संन्यासाश्रमिय फलवु लभिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजिह्ममशठं मार्गं वर्तमानस्य भारत।  
@@ -475,6 +540,11 @@ That king who silently recites his mantras every day and who always worships the
 <details><summary>Ganguli</summary>
 
 That king who engages in battle with the resolve of protecting his kingdom or meeting with death, attains to the object of the Vanaprastha mode of life. That king who gives unto persons leading a Vanaprastha mode of life and unto Brahmanas versed in the three Vedas attains to the object of the Vanaprastha mode of life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! वानप्रस्थदल्लिरुव मत्तु मूरुवेदगळन्नु तिळिदिरुव विप्ररिगॆ विपुल धनवन्नु दानमाडुव क्षत्रियनिगॆ वानप्रस्थाश्रमद फलवु दॊरॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -508,6 +578,11 @@ That king who engages in battle with the resolve of protecting his kingdom or me
 That king who displays compassion towards all creatures and abstains entirely from cruelty, attains to the objects of all the modes of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! सर्वभूतगळ कुरितू अनुकंप तोरिसुव मत्तु क्रूरनागि वर्तिसद अवनिगॆ ऎल्ल आश्रमगळ फलवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वभूतेष्वनुक्रोशं कुर्वतस्तस्य भारत ।  
@@ -538,6 +613,11 @@ That king who displays compassion towards all creatures and abstains entirely fr
 That king, O Yudhishthira, who shows compassion to the young and the old, O son of Kunti, under every circumstance, attains to the objects of every mode of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! युधिष्ठिर! ऎल्ल समयगळल्लियू बालक-वृद्धर कुरितु अनुकंप तोरिसुव क्षत्रियनिगॆ ऎल्ल आश्रमगळ विविध फलगळू दॊरॆयुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बालवृद्धेषु कौन्तेय सर्वावस्थं युधिष्ठिर।  
@@ -561,6 +641,11 @@ That king, O Yudhishthira, who shows compassion to the young and the old, O son 
 <details><summary>Ganguli</summary>
 
 That king, O perpetuator of Kuru's race, who affords relief to all oppressed people that seek his protection, attains to the object of the Garhasthya mode of life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+करूद्वह! कौरव्य! बलात्कारक्कॊळगाद मत्तु शरणागतर संरक्षणॆ माडुत्ता क्षत्रियनु गृहस्थाश्रमदल्लिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -588,6 +673,11 @@ That king, O perpetuator of Kuru's race, who affords relief to all oppressed peo
 That king who protects all creatures mobile and immobile, and honours them is they deserve, attains to the object of the Garhasthya mode of life. Bestowing favours and inflicting punishments upon the wives and brothers, elder and younger, and upon their sons and grandsons, are the domestic duties of a king and these constitute his best penances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सदा ऎल्लकडॆ चराचर भूतगळ रक्षणॆ मत्तु यथार्हवागि पूजॆगळन्नु माडुत्ता क्षत्रियनु गृहस्थाश्रमदल्लिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चराचराणां भूतानां रक्षणं चापि सर्वशः।  
@@ -611,6 +701,11 @@ That king who protects all creatures mobile and immobile, and honours them is th
 <details><summary>Ganguli</summary>
 
 By honouring those that are righteous and deserving of worship and protecting those that have (by their penances) acquired it knowledge of self, a king, O tiger among men, attains to the object of the Garhasthya mode of life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! हिरिय पत्नियागली, किरिय पत्नियागली, सहोदररागली, मक्कळु-मॊम्मक्कळागली अवरिगॆ निग्रह-अनुग्रहगळन्नु माडुत्तिरबेकु. इदे गृहस्थाश्रमद तपस्सु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -639,6 +734,11 @@ By honouring those that are righteous and deserving of worship and protecting th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! साधुगळ मत्तु आत्मज्ञानि प्रजॆगळ अर्चनॆ- पालनॆगळन्नु माडुवुदरिंद गृहस्थाश्रमद फलवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साधूनामर्चनीयानां पूजा सुविदितात्मनाम् ।  
@@ -662,6 +762,11 @@ By honouring those that are righteous and deserving of worship and protecting th
 <details><summary>Ganguli</summary>
 
 Inviting to this home, O Bharata, persons that have betaken themselves to that Vanaprastha and other modes of life, and treating them with food, constitute the domestic duties of a king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! युधिष्ठिर! आश्रमस्थरागिरुव सर्वरन्नू मनॆगॆ करॆतंदु भोजनादिगळिंद तृप्तिगॊळिसुवुदे गृहस्थधर्म.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -689,6 +794,11 @@ Inviting to this home, O Bharata, persons that have betaken themselves to that V
 That king who duly adheres to the duties laid down by the Creator, obtains the blessed merits of all the modes of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धातृवु सृष्टिसिद धर्मदल्लि यथार्थवागि नडॆदुकॊळ्ळुव पुरुषनु सर्व आश्रमगळ अनुत्तम फलगळन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः स्थितः पुरुषो धर्मे धात्रा सृष्टे यथार्थवत्।  
@@ -712,6 +822,11 @@ That king who duly adheres to the duties laid down by the Creator, obtains the b
 <details><summary>Ganguli</summary>
 
 That king, O son of Kunti, in whom no virtue is wanting, that foremost of men, O Yudhishthira, is said by the learned to be a person in the observance of the Vanaprastha and all the other modes of life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! युधिष्ठिर! याव पुरुषन सद्गुणगळु सदा नशिसदे इरुवुदो आ आश्रमस्थ पुरुषनन्नु नरश्रेष्ठनॆंदु करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -739,6 +854,11 @@ That king, O son of Kunti, in whom no virtue is wanting, that foremost of men, O
 That king who duly honours the office or rank which deserves honour, the race or family which deserves honour, and those old men that deserve honour is said, O Yudhishthira, to live in all the modes of life. A king, O son of Kunti, by observing the duties of his country and those of his family, acquires, O tiger among men, the merits of all the modes of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! स्थानक्कॆ तक्कुदाद सन्मान, वयस्सिगॆ तक्कुदाद सन्मान मत्तु कुलक्कॆ तक्कुदाद सन्मान इवुगळन्नु माडुववनु सर्व आश्रमगळ फलगळन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थानमानं कुले मानं वयोमानं तथैव च।  
@@ -758,6 +878,11 @@ That king who duly honours the office or rank which deserves honour, the race or
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! पुरुषव्याघ्र! देशधर्मगळु मत्तु कुलधर्मगळन्नु पालिसुव राजनु सर्व आश्रमगळन्नू पालिसिदंतागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -782,6 +907,11 @@ That king who duly honours the office or rank which deserves honour, the race or
 <details><summary>Ganguli</summary>
 
 That king who at proper seasons bestows upon righteous persons affluence or gifts of value, earns the merits, O king, of all the modes of life. That king, O son of Kunti, who while overcome with danger and fear still keeps his eye on the duties of all men, earns the merits of all the modes of life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! आगाग ऐश्वर्य मत्तु उपहारगळन्नु अर्हरादवरिगॆ नीडुववनिगॆ साधुगळ आश्रम (संन्यासाश्रमद) फलवु लभिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -809,6 +939,11 @@ That king who at proper seasons bestows upon righteous persons affluence or gift
 The king obtains a share of the merits earned under his protection by righteous people in his dominions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! दशधर्मगळन्नु अनुसरिसि धर्मवन्नु रक्षिसुववनु सर्वलोकगळ राजनागुत्तानॆ मत्तु सर्व आश्रमगळ फलगळन्नु पडॆयुत्तानॆ,
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशधर्मगतश्चापि यो धर्मं प्रत्यवेक्षते।  
@@ -833,6 +968,11 @@ The king obtains a share of the merits earned under his protection by righteous 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यार राज्यदल्लि धर्मकुशलराद साधुगळ धर्मवु रक्षिसल्पडुत्तदॆयो अवर आरनॆय ऒंदु भागवु आ राजनिगू दॊरॆयुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -859,6 +999,11 @@ The king obtains a share of the merits earned under his protection by righteous 
 On the other hand, if kings, O tiger among men, do not protect the righteous people within their dominions, they then take the sins of the latter (of omission and commission).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! धर्मदल्लिये रमिसुव धर्मपरायणराद मानवरन्नु रक्षिसद पार्थिवनु अवर पापगळॆल्लवन्नू पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मारामान् धर्मपरान् ये न रक्षन्ति मानवान्।  
@@ -882,6 +1027,11 @@ On the other hand, if kings, O tiger among men, do not protect the righteous peo
 <details><summary>Ganguli</summary>
 
 Those men also, O Yudhishthira. who assist kings (in protecting their subjects), become equally entitled, O sinless one, to a share of the merits earned by others (in consequence of that protection).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! अनघ! धर्मरक्षणॆयल्लि पार्थिवरिगॆ सहायमाडुववरिगू इतररु माडुव सर्व धर्मकार्यगळ फलद अंशवु दॊरॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -911,6 +1061,11 @@ The learned say that the Garhasthya, which we have adopted, is superior to all t
 It is certainly sacred, O tiger among men. That man who regards all creatures to be like his own self, who never does any harm and has his wrath under control, obtains great happiness both here and hereafter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! नावु याव धर्मवन्नु उपासिसुत्तिरुवॆवो आ गृहस्थाश्रम धर्मवे सर्व आश्रमपदगळल्लि पावनवू श्रेष्ठवू आगिरुवुदॆंदु निर्णयिसि हेळिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वाश्रमपदेऽप्याहुर्गार्हस्थ्यं दीप्तनिर्णयम् ।  
@@ -936,6 +1091,11 @@ It is certainly sacred, O tiger among men. That man who regards all creatures to
 A king can easily cross the ocean of the world, with kingly duties as his boat passed of great speed, urged on by the breeze of gifts, having the scriptures for its tackle and intelligence for the strength of its helmsman, and kept afloat by the power of righteousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लवन्नू तनगॆ समानवॆंदु यारु भाविसुववनो, दंडवन्नु यारु त्यजिसुववनो मत्तु क्रोधवन्नु यारु गॆल्लुववनो अवनिगॆ इहदल्लियू परदल्लियू सुखवुंटागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मोपमस्तु भूतेषु यो वै भवति मानवः।  
@@ -959,6 +1119,11 @@ A king can easily cross the ocean of the world, with kingly duties as his boat p
 <details><summary>Ganguli</summary>
 
 When the principle of desire in his heart is withdrawn from every earthly object, he is then regarded as one resting on his understanding alone.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मरूपद समुद्रदल्लि तेलुत्तिरुव राजधर्मवॆंब नौकॆगॆ सत्त्वगुणवे नाविक, धर्मशास्त्रवे नौकॆयन्नु बंधिसुव रज्जु. त्यागरूपदिंद बीसुव गाळियिंद प्रेरितवागि अदु संसाररूपवाद समुद्रवन्नु शीघ्रवागि दाटिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -991,6 +1156,11 @@ When the principle of desire in his heart is withdrawn from every earthly object
 In this state he soon attains to Brahma. Becoming cheerful by meditation and by restraining desire and other passions of the heart, O tiger among men, it king, engaged in discharging the dully of protection, succeeds in obtaining great merit. Do thou, therefore, O Yudhishthira, exert thyself carefully in protecting Brahmanas of pious deeds and devoted to the study of the Vedas, as also all other men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वकामनॆगळिंद निवृत्तनागि हृदयदल्लि स्थितनागिरुवाग सत्त्वस्थनॆनिसिकॊंडु ब्रह्मवन्नु साक्षात्करिसिकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा निवृत्तः सर्वस्मात् कामो योऽस्य हृदि स्थितः।  
@@ -1016,6 +1186,11 @@ In this state he soon attains to Brahma. Becoming cheerful by meditation and by 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! पुरुषशार्दूल! सुप्रसन्न भावद योगदिंद पालनॆमाडुत्तिरुव राजनु धर्मवन्नु परिपालिसिद फलवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुप्रसन्नस्तु भावेन योगेन च नराधिप।  
@@ -1040,6 +1215,11 @@ In this state he soon attains to Brahma. Becoming cheerful by meditation and by 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! वेदाध्ययन शीलराद विप्रर, साधुकर्मिगळ मत्तु सर्वलोकद पालनॆगॆ प्रयत्निसु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1068,6 +1248,11 @@ By exercising the duty of protection only, O Bharata, the king earns merit that 
 "I have now described, O eldest son of Pandu, the diverse duties of men. Do thou adhere to kingly duties that are eternal and that have been practised by great men since days of old.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! वनदल्लि संचरिसुव आश्रमधर्मवन्नु पालिसुवुदक्किंत ऎष्टो गुण हॆच्चु फलवन्नु धर्मरक्षणॆमाडुव पार्थिवनु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वने चरन्ति ये धर्ममाश्रमेषु च भारत।  
@@ -1087,6 +1272,11 @@ By exercising the duty of protection only, O Bharata, the king earns merit that 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवश्रेष्ठ! इगो निनगॆ विविध धर्मगळ कुरितु हेळिद्देनॆ. नम्म पूर्वजरु आचरिसिकॊंडु बंदिरुव ई सनातन धर्मवन्नु नीनू अनुष्ठान माडु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1118,6 +1308,11 @@ By exercising the duty of protection only, O Bharata, the king earns merit that 
 If thou employest thyself with concentrated attention to the duty of protecting (thy subjects), O tiger among men, thou mayst then, O son of Pandu, obtain the merits of all the four modes of life and of all the four orders of men!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! पुरुषशार्दूल! नाल्कु आश्रमदवरू नाल्कु वर्णदवरू पडॆदुकॊळ्ळुव पुण्यवन्नु धर्मपालनॆयल्लि निरतनागिरुव राजनु पडॆदुकॊळ्ळुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चातुराश्रम्यमैकाग्र्यं चातुर्वर्ण्यं च पाण्डव।  
@@ -1127,6 +1322,11 @@ If thou employest thyself with concentrated attention to the duty of protecting 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पुरुषसिंह पाण्डुनन्दन! यदि तुम प्रजाके पालनमें तत्पर रहोगे तो चारों आश्रमोंके, चारों वर्णोंके तथा एकाग्रताके धर्मको प्राप्त कर लोगे॥४३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि चातुराश्रम्यविध ऎन्नुव अरवत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

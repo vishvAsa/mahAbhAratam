@@ -18,6 +18,11 @@ title_full = "108 धृतराष्ट्र आदिके जन्म �
 
 धृतराष्ट्र आदिके जन्म तथा भीष्मजीके धर्मपूर्ण शासनसे कुरुदेशकी सर्वांगीण उन्नतिका दिग्दर्शन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राजपुत्रर जननदिंद कुरुराज्यवु समृद्धिय पथदल्लि होगुवुदु (1-22). पांडुविगॆ राज्यप्राप्ति (23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -39,6 +44,11 @@ title_full = "108 धृतराष्ट्र आदिके जन्म �
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'Upon the birth of those three children, Kurujangala, Kurukshetra, and the Kurus grew in prosperity. The earth began to yield abundant harvest, and the crops also were of good flavour. And the clouds began to pour rain in season and trees became full of fruits and flowers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आ मूवरु कुमारर जन्मदिंद कुरुजंगल, कुरुक्षेत्र, मत्तु कुरुवंश इवु मूरू अभिवृद्धि हॊंदिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बॆळॆगळु ऎत्तरवागि बॆळॆदवु. भूमियु सस्य-फलगळिंद भरितवायितु. पर्जन्यनु कालक्कॆ सरियागि मळॆसुरिसिदनु. वृक्षगळु पुष्प-फलगळिंद तुंबिकॊंडवु. मृगपक्षिगळू वाहनगळू मुदितरागि संतसगॊंडवु. मालॆगळु सुगंधवन्नु सूसुत्तिद्दवु. फलगळु रसभरितवागिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -130,6 +145,11 @@ And the draught cattle were all happy and the birds and other animals rejoiced e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नगरगळु वर्तक-शिल्पिगळिंद तुंबित्तु. जनरु शूररू, विद्यावंतरू, संतरू मत्तु सुखिगळू आगिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वणिग्भिश्चान्वकीर्यन्त नगराण्यथ शिल्पिभिः ।  
@@ -154,6 +174,11 @@ And the draught cattle were all happy and the birds and other animals rejoiced e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दस्युगळे इरलिल्ल. अपराध अधर्मगळल्लि अभिरुचियिद्द जनरे इरलिल्ल. राष्ट्रद ऎल्ल प्रदेशगळू कृतयुगवो ऎंबंतॆ तोरुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +205,11 @@ And the draught cattle were all happy and the birds and other animals rejoiced e
 And the flowers became fragrant and the fruits became sweet; the cities and towns became filled with merchants, artisans, traders and artists of every description. And the people became brave, learned, honest and happy. And there were no robbers then, nor anybody who was sinful. And it seemed that the golden age had come upon every part of the kingdom. And the people devoted to virtuous acts, sacrifices and truth, and regarding one another with love and affection grew in prosperity. And free from pride, wrath and covetousness, they rejoiced in perfectly innocent sports.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दानक्रियॆ मत्तु धर्मशील, यज्ञव्रतपरायण, अन्योन्य प्रीतिसंयुक्त प्रजॆगळु वृद्धिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मक्रिया यज्ञशीलाः सत्यव्रतपरायणाः ।  
@@ -200,6 +230,11 @@ And the flowers became fragrant and the fruits became sweet; the cities and town
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मान-क्रोध विहीन, लोभविवर्जित जनरु अन्योन्यर विकासवन्नु बयसुत्तिद्दरु. धर्मवु अत्युत्तम स्थानवन्नु पडॆदित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मानक्रोधविहीनाश्च नरा लोभविवर्जिताः ।  
@@ -219,6 +254,11 @@ And the flowers became fragrant and the fruits became sweet; the cities and town
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तुंबिहोगिद्ड नगरवु महा सागरदंतॆ तोरुत्तित्तु. द्वार, तोरण, मोडगळन्नु मुट्टुत्तिवॆयो ऎंदु तोरुव नूरारु महडिगळ ऎत्तर कट्टडगळिंद अदु महेंद्रपुरवन्नु होलुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -245,6 +285,11 @@ And the flowers became fragrant and the fruits became sweet; the cities and town
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नदिगळल्लि, वनखंडगळल्लि, कॊळ-सरोवरगळल्लि, गिरिशिखरगळ मेलॆ, मत्तु रम्य काननगळल्लि जनरु मुदितरागि विहरिसुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -277,6 +322,11 @@ And the flowers became fragrant and the fruits became sweet; the cities and town
 <details><summary>Ganguli</summary>
 
 And the capital of the Kurus, full as the ocean, was a second Amaravati, teeming with hundreds of palaces and mansions, and possessing gates and arches dark as the clouds. And men in great cheerfulness sported constantly on rivers, lakes and tanks, and in fine groves and charming woods. And the southern Kurus, in their virtuous rivalry with their northern kinsmen, walked about in the company of Siddhas and Charanas and Rishis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आगिन कालदल्लि दक्षिण कुरुगळु उत्तर कुरुगळॊंदिगॆ स्पर्धिसुत्तिरुवरो ऎन्नुवंतॆ सिद्ध, ऋषि, चारणरॊंदिगॆ व्यवहरिसुत्तिद्दरु. यारू बडवरिरलिल्ल, याव स्त्रीयू विधवॆयागिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -323,6 +373,11 @@ And all over that delightful country whose prosperity was thus increased by the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रम्य ग्रामीणप्रदेशगळल्लि कुरुगळु बहळष्टु बाविगळन्नु, सभॆगळन्नु, कॆरॆगळन्नु, ब्राह्मणरिगॆ मनॆगळन्नू कट्टिसिदरु. राजन्! भीष्मनिंद आळल्पट्ट आ राज्यवु ऎल्लॆडॆयिंद सुरक्षितवागित्तु. रमणीय चैत्य यूपगळिंद कूडिद्द आ देशवु परराष्ट्रगळन्नू सेरिसिकॊळ्ळुत्ता बॆळॆयुत्तित्तु. भीष्मनिंद आळल्पट्ट आ राष्ट्रवु धर्मचक्रद मेलॆये नडॆयुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -395,6 +450,11 @@ And all over that delightful country whose prosperity was thus increased by the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म कुमाररु तम्म तम्म कृत्यदल्लि तॊडगिरुवाग नगर मत्तु ग्रामीण जनरॆल्लरू सदा उत्सववन्नाचरिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रियमाणेषु कृत्येषु कुमाराणां महात्मनाम्।  
@@ -426,6 +486,11 @@ And all over that delightful country whose prosperity was thus increased by the 
 And, O king, in the house of the Kuru chiefs as also of the principal citizens, 'give', 'eat' were the only words constantly heard.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! कुरुमुख्यर मत्तु पौरर मनॆगळल्लि कॊडोण, भोजनवन्नु नीडोण ऎंब मातुगळु ऎल्लॆडॆयू ऎल्लरिंदलू केळिबरुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहेषु कुरुमुख्यानां पौराणां च नराधिप।  
@@ -451,6 +516,11 @@ And, O king, in the house of the Kuru chiefs as also of the principal citizens, 
 And Dhritarashtra and Pandu and Vidura of great intelligence were from their birth brought up by Bhishma, as if they were his own sons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्र, पांडु मत्तु महामति विदुररन्नु हुट्टिदागिनिंद भीष्मनु तन्नदे मक्कळंतॆ परिपालिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रश्च पाण्डुश्च विदुरश्च महामतिः।  
@@ -470,6 +540,11 @@ And Dhritarashtra and Pandu and Vidura of great intelligence were from their bir
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संस्कारगळिंद संस्कृत, व्रताध्ययन संयुत, मत्तु श्रम व्यायाम कुशलराद अवरु यौवनवन्नु प्रवेशिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -499,6 +574,11 @@ And Dhritarashtra and Pandu and Vidura of great intelligence were from their bir
 <details><summary>Ganguli</summary>
 
 And the children, having passed through the usual rites of their order, devoted themselves to vows and study.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनुर्वेद, कुदुरॆ सवारि, गदायुद्ध, खड्ग युद्ध, राजशिक्षण मत्तु नीति शास्त्रगळल्लि पारंगतरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -532,6 +612,11 @@ And the children, having passed through the usual rites of their order, devoted 
 And they grew up into fine young men skilled in the Vedas and all athletic sports. And they became well-skilled in the practice of bow, in horsemanship, in encounters with mace, sword and shield, in the management of elephants in battle, and in the science of morality. Well-read in history and the Puranas and various branches of learning, and acquainted with the truths of the Vedas and their branches they acquired knowledge, which was versatile and deep.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इतिहास पुराणगळु, नाना शिक्षणगळु, वेदवेदांग तत्वज्ञान ऎल्लवन्नू श्रमिसि कलितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतिहासपुराणेषु नानाशिक्षासु बोधिताः ।  
@@ -551,6 +636,11 @@ And they grew up into fine young men skilled in the Vedas and all athletic sport
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विक्रांत पांडुवु धनुर्विद्यॆयल्लि ऎल्लरन्नू मीरिसिदनु. महीपति धृतराष्ट्रनु बेरॆ ऎल्लरिगिंत बलशालियागिद्दनु. धर्मनित्यतॆ, राजधर्म, मत्तु परम गतियल्लि विदुरन सरिसमानरादवरु मूरू लोकगळल्लि यारू इरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -616,6 +706,11 @@ And Pandu, possessed of great prowess, excelled all men in archery while Dhritar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नष्टवागुत्तिद्द शंतनुविन वंशवु पुनरुत्थानवादद्दन्नु नोडिद सर्वराष्ट्रगळ जनरल्लि ऒंदु मातु केळिबरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रणष्टं शन्तनोर्वंशं समीक्ष्य पुनरुद्‌धृतम्।  
@@ -652,6 +747,13 @@ And Pandu, possessed of great prowess, excelled all men in archery while Dhritar
 <details><summary>Ganguli</summary>
 
 And beholding the restoration of the extinct line of Santanu, the saying became current in all countries that among mothers of heroes, the daughters of the king of Kasi were the first; that among countries Kurujangala was the first; that among virtuous men, Vidura was the first; that among cities Hastinapura was the first. Pandu became king, for Dhritarashtra, owing to the blindness, and Vidura, for his birth by a Sudra woman, did not obtain the kingdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“काशिसुतॆयर मक्कळे वीररु! देशगळल्लिये कुरुजंगल! सर्वधर्मविदरल्लि भीष्म मत्तु नगरगळल्लि गजसाह्वय!”
+
+तन्न कुरुडत्वदिंदागि धृतराष्ट्रनु, मत्तु जातिसंकरदिंद जनिसिद विदुरनु राज्यवन्नु पडॆयलिल्ल. पांडुवु महीपतियादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -703,6 +805,11 @@ One day Bhishma, the foremost of those acquainted with the duties of a statesman
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 एक समयकी बात है, सम्पूर्ण नीतिज्ञ पुरुषोंमें श्रेष्ठ गंगानन्दन भीष्मजी धर्मके तत्त्वको जाननेवाले विदुरजीसे इस प्रकार न्यायोचित वचन बोले॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि पांडुराज्याभीषेक ऎन्नुव नूराऎरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "040 युधिष्ठिरका राज्याभिष�
 
 युधिष्ठिरका राज्याभिषेक
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरन राज्याभिषेक (1-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "040 युधिष्ठिरका राज्याभिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग राजा कुंतीसुतनु कोप-व्यसनगळन्नु तॊरॆदु हृष्टनागि उत्तराभिमुखवागि कांचनद परमासनदल्लि कुळितुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -66,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'Then Devaki's son Janardana of universal knowledge addressed king Yudhishthira who stood there with his brothers, saying, 'In this world, O sire, Brahmanas are always the objects of worship with me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ अभिमुखवागि प्रज्वलिसुत्तिद्द सुवर्णसिंहासनगळल्लि अरिंदम सात्यकि-वासुदेवरु कुळितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमेवाभिमुखो पीठे प्रदीप्ते काञ्चने शुभे।  
@@ -97,6 +112,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजनन्नु मध्यदल्लिरिसिकॊंडु महात्म भीमसेन-अर्जुनरिब्बरू ऎरडू कडॆगळल्लि सुंदर मणिमय पीठगळल्लि कुळितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मध्ये कृत्वा तु राजानं भीमसेनार्जुनावुभौ।  
@@ -116,6 +136,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुंतियु सुवर्णदिंद समलंकृतवागिद्द शुभ्र दंतसिंहासनदल्लि नकुल-सहदेवरॊडनॆ कुळितुकॊंडळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -142,6 +167,12 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुधर्म, विदुर, धौम्य मत्तु कौरव धृतराष्ट्ररु
+यज्ञेश्वरनंतॆ प्रकाशिसुत्तिद्द सिंहासनगळल्लि प्रत्येक-प्रत्येकवागि कुळितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुधर्मा विदुरो धौम्यो धृतराष्ट्रश्च कौरवः।  
@@ -167,6 +198,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजा धृतराष्ट्रनु कुळितिद्दल्लिये युयुत्सु, संजय मत्तु यशस्विनी गांधारियरॆल्लरू कुळितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युयुत्सुः संजयश्चैव गान्धारी च यशस्विनी।  
@@ -186,6 +222,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि कुळितिद्द धर्मात्म युधिष्ठिरनु सुमनस्कनागि श्वेतपुष्पगळन्नू, स्वस्तिकगळन्नू, अक्षतॆगळन्नू, भूमियन्नू, सुवर्णवन्नू, बॆळ्ळियन्नू, मणिगळन्नू स्पर्षिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -217,6 +258,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बळिक अमात्य-सेनापतिगळे मॊदलाद प्रकृतिवर्गदवरॆल्लरू पुरोहित धौम्यनन्नु मुंदॆमाडिकॊंडु अनेकविधद मंगल द्रव्यगळन्नु - मृत्तिकॆ, चिन्न, विविध रत्नगळु, अभिषेकक्कागि तंद चिन्न, ताम्र मत्तु बॆळ्ळिय कलशगळु, मत्तु नीरु तुंबिद बॆळ्ळिय पूर्णकुंभगळु, पुष्पगळु, बत्तदरळु, दर्भॆ, गोरस, बन्नि, अरळि मत्तु मुत्तुगद समित्तुगळु, जेनुतुप्प, तुप्प, अत्तिय मरदिंद माडिद स्रुव, सुवर्ण भूषित शंख – इवुगळन्नु तंदु राजनिगॆ दर्शिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -294,6 +340,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 They are gods on earth having poison in their speech, and are exceedingly easy to gratify.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर दाशार्हन अनुमतियन्नु पडॆदु पुरोहित धौम्यनु पूर्वोत्तर दिक्कुगळ (ईशान्य) कडॆगॆ स्वल्प इळिजारागिद्द ऒंदु वेदियन्नु सिद्धगॊळिसिदनु.
+
+आ वेदियन्नु गोमयदिंद सारिसि, लक्षणयुक्तवागुवंतॆ माडि, दृढपादगळिद्द यज्ञेश्वरन ज्वालॆगॆ समान कांतियुक्तवाद सर्वतोभद्रवॆंब आसनद मेलॆ व्याघ्रचर्मवन्नू अदर मेलॆ बिळिय वस्त्रवन्नू हॊदिसि महात्म युधिष्ठिरनन्नू, दृपदात्मजॆ कृष्णॆयन्नू कुळ्ळिरिसिदनु. अनंतर धीमंत धौम्यनु अग्नियन्नु प्रतिष्ठापिसि विधिमंत्र पूर्वकवागि पट्टाभिषेकक्कॆ संबंधिसिदंतॆ यज्ञेश्वरनल्लि आज्याहुतिगळन्नु समर्पिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दाशार्हेणाभ्यनुज्ञातस्तत्र धौम्यः पुरोहितः ।  
@@ -328,6 +381,11 @@ They are gods on earth having poison in their speech, and are exceedingly easy t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर राजर्षि धृतराष्ट्रनू सर्वप्रजॆगळू कुंतीपुत्र युधिष्ठिरनन्नु पृथ्वीपतियन्नागि अभिषेकिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -387,6 +445,11 @@ They are gods on earth having poison in their speech, and are exceedingly easy t
 Formerly, in the Krita age, O king, a Rakshasa of the name of Charvaka, O mighty-armed one, performed austere penances for many years in Vadari.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक पणव-अनक-दुंदुभिगळन्नु बारिसलायितु. धर्मराजनादरो अवॆल्लवन्नू धर्मपूर्वकवागि स्वीकरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽनुवादयामासुः पणवानकदुन्दुभीन् ॥ १७ ॥  
@@ -418,6 +481,11 @@ Formerly, in the Krita age, O king, a Rakshasa of the name of Charvaka, O mighty
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भूरिदक्षिण युधिष्ठिरनु स्वस्तिवाचन माडिद वेदाध्ययन संपन्नरू शीलवर्तन समन्वितरू आद ब्राह्मणरन्नु सहस्रारु निष्कगळन्नित्तु विधिवत्तागि पूजिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,6 +521,11 @@ Formerly, in the Krita age, O king, a Rakshasa of the name of Charvaka, O mighty
 Brahman repeatedly solicited him to ask for boons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! प्रीतराद ब्राह्मणरु हंसगळंतॆ उच्छस्वरगळल्लि युधिष्ठिरनिगॆ जयकारगळन्नू स्वस्तिमंत्रगळन्नू हेळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते प्रीता ब्राह्मणा राजन् स्वस्त्यूचुर्जयमेव च।  
@@ -472,6 +545,11 @@ Brahman repeatedly solicited him to ask for boons.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“युधिष्ठिर! महाबाहो! पांडव! महाद्युते! अदृष्टवशात् नीनु निन्न विक्रमदिंद विजयियागिरुवॆ. अदृष्टवशात् स्वधर्मवन्नु पालिसिरुवॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -498,6 +576,13 @@ Brahman repeatedly solicited him to ask for boons.
 <details><summary>Ganguli</summary>
 
 At last the Rakshasa solicited the boon, O Bharata, of immunity from fear at the hand of every being in the universe. The Lord of the universe gave that high boon of immunity from fear at the hands of all creatures, subject to the only limitation that he should be careful of how he offended the Brahmanas. Having obtained that boon, the sinful and mighty Rakshasa of fierce deeds and great prowess began to give pain to the gods. The gods, persecuted by the might of the Rakshasa, assembling together, approached Brahman, for compassing their foe's destruction. The eternal and unchangeable god answered them, O Bharata, saying, 'I have already arranged the means by which the death of this Rakshasa may soon be brought about. There will be a king of the name of Duryodhana. Among men, he will be the friend of this wight. Bound by affection towards him, the Rakshasa will insult the Brahmanas. Stung by the wrong he will inflict upon them, the Brahmanas, whose might consists in speech, will in wrath censure him at which he will meet with destruction. Even that Rakshasa Charvaka, O foremost of kings, slain by the curse of the Brahmanas, lies there deprived of life. Do not, O bull of Bharata's race, give way to grief. The kinsmen, O king, have all perished in the observance of Kshatriya duties. Those butts among Kshatriyas, those high-souled heroes, have all gone to heaven. Do thou attend to thy duties now.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अदृष्टदिंदले नीनु, गांडीवधन्वि पांडव, भीमसेन मत्तु माद्रीपुत्र पांडवरिब्बरू कुशलिगळागिरुविरि!
+
+पांडव! ई वीरक्षयकारक युद्धदल्लि होराडि शत्रुगळिंद मुक्तरागिरुविरि! ईग क्षिप्रवागि मुंदॆ माडबेकाद कार्यगळन्नु माडु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -527,6 +612,11 @@ At last the Rakshasa solicited the boon, O Bharata, of immunity from fear at the
 O thou of unfading glory, let no grief be thine. Stay thy foes, protect thy subjects, and worship the Brahmanas.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अनंतर पुनः सत्पुरुषरिंद अर्चितनाद युधिष्ठिरनु सुहृदयरॊंदिगॆ आ महा राज्यवन्नु पडॆदुकॊंडनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रत्यर्चितः सद्भिर्धर्मराजो युधिष्ठिरः।  
@@ -536,6 +626,11 @@ O thou of unfading glory, let no grief be thine. Stay thy foes, protect thy subj
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतनन्दन! तत्पश्चात् समागत सज्जनोंने धर्मराज युधिष्ठिरका पुनः सत्कार किया। फिर उन्होंने सुहृदोंके साथ अपने विशाल राज्यका भार हाथोंमें ले लिया॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि युधिष्ठिराभिषेक ऎन्नुव नल्वत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

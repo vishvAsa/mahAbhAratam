@@ -14,6 +14,11 @@ title_full = "118 उशीनरका ययातिकन्या माध
 
 उशीनरका ययातिकन्या माधवीके गर्भसे शिबि नामक पुत्र उत्पन्न करना, गालवका उस कन्याको साथ लेकर जाना और मार्गमें गरुड़का दर्शन करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गालवनु माधवियॊंदिगॆ भोजनगरद राज उशीनरनल्लि होगि अवनिगॆ माधवियल्लि ऎरडु मक्कळन्नु पडॆदु ऒंदे किवियु कप्पागिरुव ४०० बिळी कुदुरॆगळन्नु कॊडबेकॆंदु केळुवुदु (1-15). तन्नल्लि अंतह इन्नूरु कुदुरॆगळु मात्र इरुवुदरिंद माधवियल्लि ऒब्बने पुत्रनन्नु पडॆयुत्तेनॆंदु हेळि उशीनरनु शिबियॆंब मगनन्नु पडॆदुदु (16-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "118 उशीनरका ययातिकन्या माध
 <details><summary>Ganguli</summary>
 
 "Narada said, 'The illustrious Madhavi, faithful to her promise, abandoning that prosperity and once more becoming a maiden, followed the footsteps of the Brahmana Galava.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “आ श्रीयन्नू तॊरॆदु पुनः कन्यॆयागि आ यशस्विनी सत्यसंगरॆ माधवियु विप्र गालवनन्नु अनुसरिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _नारदजी कहते हैं—_ तदनन्तर वह य�
 And Galava, whose heart was set upon the accomplishment of his own business, reflecting upon what he should do next then went to the city of the Bhojas for waiting upon king Usinara. And arrived before that king of unbaffled prowess, Galava addressed him, saying, 'This maiden will bear thee two royal sons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न कार्यवागबेकॆंदु बयसि विमर्शॆमाडि गालवनु नृप औशीनरनन्नु नोडलु भोजनगरक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गालवो विमृशन्नेव स्वकार्यगतमानसः ।  
@@ -83,6 +98,11 @@ And Galava, whose heart was set upon the accomplishment of his own business, ref
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिगॆ होगि अवनु सत्यविक्रमि नृपतिगॆ हेळिदनु: “ई कन्यॆयु निनगॆ इब्बरु पार्थिव सुतरन्नु जनिसुत्ताळॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +127,11 @@ And Galava, whose heart was set upon the accomplishment of his own business, ref
 <details><summary>Ganguli</summary>
 
 And, O king, begetting upon her two sons equal unto the Sun and the Moon, thou mayst attain all thy objects both here and hereafter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! इवळल्लि सोमार्कप्रतिसंकाशराद इब्बरु मक्कळन्नु पडॆदु नीनु इल्लिय मत्तु नंतरद उद्देशगळन्नु साधिसबल्लॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -134,6 +159,11 @@ And, O king, begetting upon her two sons equal unto the Sun and the Moon, thou m
 As her dower, however, O thou that art conversant with every duty, thou shalt have to give me four hundred steeds of lunar splendour, each having ear black of hue. This effort of mine for obtaining the steeds is only on account of my preceptor, otherwise I myself have nothing to do with them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वधर्मज्ञ! शुल्कवागि नीनु ननगॆ नाल्नूरु चंद्रवर्चस, ऒंदे किवियु कप्पागिरुव कुदुरॆगळन्नु कॊडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुल्कं तु सर्वधर्मज्ञ हयानां चन्द्रवर्चसाम्।  
@@ -153,6 +183,11 @@ As her dower, however, O thou that art conversant with every duty, thou shalt ha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गुरुविगागि नानु ई कुदुरॆगळन्नु ऒट्टुहाकुत्तिद्देनॆ. महाराज! शक्यवादरॆ माडु. विचारमाडबेड!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -177,6 +212,11 @@ As her dower, however, O thou that art conversant with every duty, thou shalt ha
 <details><summary>Ganguli</summary>
 
 If thou art able to accept (my terms), do as I bid thee without any hesitation. O royal sage, thou art now childless. Beget, O king, a couple of children. With offspring so begot as a raft, save they Pitris and thyself also. O royal sage, he that hath fruit in the shape of offspring to enjoy, never falleth from heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजर्षे! मक्कळिल्लदवनागिद्दीयॆ. इब्बरु पुत्ररन्नु हुट्टिसु पार्थिव! पुत्रनॆन्नुव दोणियिंद निन्नन्नू निन्न पितृगळन्नू उद्धरिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -204,6 +244,11 @@ If thou art able to accept (my terms), do as I bid thee without any hesitation. 
 Nor hath such a person to go to that frightful hell whither the childless are doomed to go.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ राजर्षे! पुत्रफलवन्नु पडॆदवनु दिवदिंद बीळुवुदिल्ल मत्तु अनात्मजरु होगुव घोर नरकक्कॆ होगुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न पुत्रफलभोक्ता हि राजर्षे पात्यते दिवः।  
@@ -229,6 +274,11 @@ Nor hath such a person to go to that frightful hell whither the childless are do
 Hearing these and other words of Galava, king Usinara. replied unto him, saying, 'I have heard what thou, O Galava, hast said.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति मत्तु इन्नू इतर विधगळल्लि हेळिद गालवन मातन्नु केळि नराधिप उशीनरनु अवनिगॆ प्रत्युत्तरवन्नित्तनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्चान्यच्च विविधं श्रुत्वा गालवभाषितम्।  
@@ -252,6 +302,11 @@ Hearing these and other words of Galava, king Usinara. replied unto him, saying,
 <details><summary>Ganguli</summary>
 
 My heart also is inclined to do thy bidding. The Supreme Ordainer, however, is all-powerful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“गालव! नीनु मातनाडिद्दुदन्नु नानु केळिद्देनॆ. एकॆंदरॆ ब्रह्मन्! यावुदरल्लि नन्न मनस्सु बयसुत्तिदॆयो अल्लि विधियु बलवादुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -284,6 +339,11 @@ My heart also is inclined to do thy bidding. The Supreme Ordainer, however, is a
 I have only two hundred steeds of the kind indicated by thee, O best of Brahmanas. Of other kinds, I have many thousands moving about in my dominions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! नन्नल्लि अंथह इन्नूरु कुदुरॆगळु मात्र इवॆ. इतर बहळष्टु सहस्र संख्यॆयल्लि नन्नल्लि नडॆदाडुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शते द्वे तु ममाश्वानामीदृशानां द्विजोत्तम।  
@@ -309,6 +369,11 @@ I have only two hundred steeds of the kind indicated by thee, O best of Brahmana
 I will, O Galava, beget only one son upon her, by treading the path that hath been told by others such as Haryyaswa and Divodasa. I will act after their manner in the matter of the dower.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गालव! द्विज! नानू कूड इवळल्लि ओर्वने मगनन्नु पडॆदु इतररु होद दारियल्लिये होगुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमप्येकमेवास्यां जनयिष्यामि गालव ।  
@@ -328,6 +393,11 @@ I will, O Galava, beget only one son upon her, by treading the path that hath be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! नानु निनगॆ अवरिगॆ समनाद मूल्यवन्नू कॊडुत्तेनॆ. नन्न संपत्तु पौरजनरिगागि इदॆये हॊरतु ननगॆ भोगिसलिक्कल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -352,6 +422,11 @@ I will, O Galava, beget only one son upon her, by treading the path that hath be
 <details><summary>Ganguli</summary>
 
 O best of Brahmanas, my wealth exists for only my subjects residing in the city and the country, and not for my own comforts and enjoyment.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मात्म! परर धनवन्नु तन्न कामक्कागि कळॆयुव राजनु धर्मवन्नू यशस्सन्नू साधिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -379,6 +454,11 @@ O best of Brahmanas, my wealth exists for only my subjects residing in the city 
 That king, O virtuous one, who giveth away for his own pleasure the wealth that belongeth to others, can never earn virtue or fame.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद अवळन्नु नीनु ननगॆ कॊडु. स्वीकरिसुत्तेनॆ. ई कुमारियल्लि ननगॆ देवगर्भाभनाद ओर्व पुत्रनु आगलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहं प्रतिग्रहीष्यामि ददात्वेतां भवान् मम।  
@@ -404,6 +484,11 @@ That king, O virtuous one, who giveth away for his own pleasure the wealth that 
 Let this maiden, endued with the radiance of a celestial girl, be presented to me. I will accept her for begetting only one child.' Hearing these and many other words that Usinara spoke, that best of Brahmanas, Galava, then applauded the monarch and gave him the maiden. And making Usinara accept that damsel, Galava went into the woods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग बहळ कल्याणकरवादुदन्नु हेळिद आ नराधिप उशीनरनन्नु द्विजश्रेष्ठ गालवनु गौरविसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तु बहुधा कन्यामुक्तवन्तं नराधिपम्।  
@@ -427,6 +512,11 @@ Let this maiden, endued with the radiance of a celestial girl, be presented to m
 <details><summary>Ganguli</summary>
 
 And like a righteous man enjoying the prosperity (won by his deeds), Usinara began to sport with and enjoy that damsel in valleys and dales of mountains by fountains and falls of rivers, in mansions, delightful chambers, variegated gardens, forests and woods, agreeable places, and terraces of houses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळन्नु उशीनरनिगॆ कॊट्टु गालवनु वनक्कॆ नडॆदनु. अवनु अवळन्नु श्रीयन्नु कृतपुण्यनु भोगिसुवंतॆ कंदरगळल्लि, शैलगळल्लि, नदिगळल्लि, निर्झरिगळल्लि, उद्यानगळल्लि, विचित्र वन-उपवनगळल्लि, हर्मिगळल्लि, रमणीय प्रासादशिखरगळल्लि, वातायन विमानगळल्लि, गर्भगृहगळल्लि रमिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -478,6 +568,11 @@ And like a righteous man enjoying the prosperity (won by his deeds), Usinara beg
 And, in due time, was born unto him a son of the splendour of the morning sun, who afterwards became an excellent king, celebrated by the name Sivi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कालदल्लि अवनिगॆ बालरविय प्रभॆयुळ्ळ पुत्रनु जनिसिदनु. अवने पार्थिव सत्तम शिबियॆंब हॆसरिनिंद विख्यातनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽस्य समये जज्ञे पुत्रो बालरविप्रभः।  
@@ -503,6 +598,11 @@ And, in due time, was born unto him a son of the splendour of the morning sun, w
 And after the birth of that son, the Brahmana Galava came to Usinara, and taking back from him the maiden went, O king, to see the son of Vinata.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अनंतर विप्र गालवनु अवनिंद कन्यॆयन्नु हिंदॆ पडॆदु विनतात्मजनन्नु नोडलु होदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपस्थाय स तं विप्रो गालवः प्रतिगृह्य च।  
@@ -512,6 +612,11 @@ And after the birth of that son, the Brahmana Galava came to Usinara, and taking
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! तत्पश्चात् विप्रवर गालव राजाके दरबारमें उपस्थित हुए और उस कन्याको वापस लेकर वहाँसे चल दिये। मार्गमें उन्हें विनतानन्दन गरुड़ दिखायी दिये॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि गालवचरितॆयल्लि नूराहदिनारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

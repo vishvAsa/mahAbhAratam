@@ -14,6 +14,11 @@ title_full = "271 पाण्डवोंद्वारा जयद्रथ�
 
 पाण्डवोंद्वारा जयद्रथकी सेनाका संहार, जयद्रथका पलायन, द्रौपदी तथा नकुल-सहदेवके साथ युधिष्ठिरका आश्रमपर लौटना तथा भीम और अर्जुनका वनमें जयद्रथका पीछा करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तन्न सेनॆयु नाशवागलु जयद्रथनु नडुगुत्ता द्रौपदियन्नु बिडुगडॆ माडि पलायन माडिदुदु (1-33). भीमार्जुनरु सैंधवनन्नु हुडुकिकॊंडु होगलु युधिष्ठिरनु नकुल-सहदेवरॊडनॆ द्रौपदि-धौम्यरन्नु करॆदुकॊंडु आश्रमक्कॆ मरळिदुदु (34-51). सैंधवन कुदुरॆयन्नु कॊंदु, ओडिहोगुत्तिद्दवनन्नु भीमनु हिंबालिसलु अवनन्नु कॊल्लबेडवॆंदु अर्जुननु हेळिदुदु (52-59).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "271 पाण्डवोंद्वारा जयद्रथ�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Meanwhile, the king of Sindhu was giving orders to those princes, saying, 'Halt, strike, march, quick', and like.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “गट्टियागि निल्लि! अवरन्नु सुत्तुवरॆदु प्रहरिसि!” ऎंदु राज सैंधवनु आ नृपरन्नु प्रचोदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 And on seeing Bhima, Arjuna and the twin brothers with Yudhishthira, the soldiers sent up a loud shout on the field of battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग रणदल्लि भीमार्जुनरन्नु मत्तु युधिष्ठिरनॊंदिगॆ यमळरन्नु कंडु सेनॆयल्लि घोरतर शब्धवु ऒंदे समनॆ केळिबंदितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -95,6 +110,11 @@ And on seeing Bhima, Arjuna and the twin brothers with Yudhishthira, the soldier
 And the warriors of the Sivi, Sauvira and Sindhu tribes, at the sight of those powerful heroes looking like fierce tigers, lost heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्याघ्रदंतॆ बलोत्कटरागिद्द आ पुरुषव्याघ्ररन्नु नोडि आ शिबि, सिंधु, त्रिगर्तरल्लि विषादवुंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिबिसौवीरसिन्धूनां विषादश्चाप्यजायत ।  
@@ -118,6 +138,11 @@ And the warriors of the Sivi, Sauvira and Sindhu tribes, at the sight of those p
 <details><summary>Ganguli</summary>
 
 And Bhimasena, armed with a mace entirely of Saikya iron and embossed with gold, rushed towards the Saindhava monarch doomed to death.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हेमचित्रदंतॆ हॊळॆयुत्तिरुव, उक्किन ऎरकवन्नु सुरिदिद्द गदॆयन्नु हिडिदु भीमनु कालचोदित सैंधवनल्लिगॆ ओडिबंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -145,6 +170,11 @@ And Bhimasena, armed with a mace entirely of Saikya iron and embossed with gold,
 But Kotikakhya, speedily surrounding Vrikodara with an array of mighty charioteers, interposed between and separated the combatants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर मध्यदल्लि महा रथगळ सालन्नु तंदिरिसि कोटिकाश्यनु वृकोदरनन्नु तडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदन्तरमथावृत्य कोटिकास्योऽभ्यहारयत् ।  
@@ -170,6 +200,11 @@ But Kotikakhya, speedily surrounding Vrikodara with an array of mighty chariotee
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हलवारु शक्ति, तोमर, उक्किन शरगळन्नु वीरबाहुगळु अवन मेलॆ सुरिदरू भीमनु स्वल्पवू अलुगाडलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्तितोमरनाराचैर्वीरबाहुप्रचोदितैः ।  
@@ -193,6 +228,11 @@ But Kotikakhya, speedily surrounding Vrikodara with an array of mighty chariotee
 <details><summary>Ganguli</summary>
 
 And Bhima, though assailed with numberless spears and clubs and iron arrows hurled at him by the strong arms of hostile heroes, did not waver for one moment.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लदे भीमनु गदॆयिंद सैंधवन ध्वजद मुंदॆये आनॆयन्नु, आनॆयन्नु एरिदवनन्नु मत्तु हदिनाल्कु पदातिगळन्नु हॊडॆदुरुळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -227,6 +267,11 @@ And Bhima, though assailed with numberless spears and clubs and iron arrows hurl
 On the other hand, he killed, with his mace, an elephant with its driver and fourteen foot-soldiers fighting in the front of Jayadratha's car.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन ध्वजद ऎदुरे पार्थनु ऐदुनूरु शूर महारथि पर्वतवासिगळन्नु संहरिसि, सौवीरवन्नु समीपिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थः पञ्च शतान् शूरान् पर्वतीयान् महारथान्।  
@@ -258,6 +303,11 @@ On the other hand, he killed, with his mace, an elephant with its driver and fou
 And Arjuna also, desirous of capturing the Sauvira king, slew five hundred brave mountaineers fighting in the van of the Sindhu army. And in that encounter, the king himself slew in the twinkling of an eye, a hundred of the best warriors of the Sauviras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वयं राजा युधिष्ठिरनु समरदल्लि आक्रमण माडिद नूरु सुवीरप्रमुखरन्नु निमिषमात्रदल्लि संहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा स्वयं सुवीराणां प्रवराणां प्रहारिणाम्।  
@@ -281,6 +331,11 @@ And Arjuna also, desirous of capturing the Sauvira king, slew five hundred brave
 <details><summary>Ganguli</summary>
 
 And Nakula too, sword in hand, jumping out of his chariot, scattered in a moment, like a tiller sowing seeds, the heads of the combatants fighting in the rear.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि नकुलनु रथदिंद धुमुकि खड्गवन्नु बीसि आनॆगळ पादरक्षकर शिरगळन्नु बीजगळंतॆ तूरिदुदु कंडुबंदितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -308,6 +363,11 @@ And Nakula too, sword in hand, jumping out of his chariot, scattered in a moment
 And Sahadeva from his chariot began to fell with his iron shafts, many warriors fighting on elephants, like birds dropped from the boughs of a tree.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहदेवनादरो रथदल्लिंद गजयोधिगळन्नु उक्किन ईटिगळिंद नविलुगळन्नु मरगळिंद कॆळगुरुळिसुवंतॆ बीळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवस्तु संयाय रथेन गजयोधिनः।  
@@ -331,6 +391,11 @@ And Sahadeva from his chariot began to fell with his iron shafts, many warriors 
 <details><summary>Ganguli</summary>
 
 Then the king of Trigartas, bow in hand descending from his great chariot, killed the four steeds of the king with his mace.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग गदॆयल्लि चतुरनाद त्रिगर्तनु धनुस्सिनॊंदिगॆ महारथदिंद कॆळगिळिदु धर्मराजन कुदुरॆगळन्नु हॊडॆदुरिळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -358,6 +423,11 @@ Then the king of Trigartas, bow in hand descending from his great chariot, kille
 But Kunti's son, king Yudhishthira the just, seeing the foe approach so near, and fighting on foot, pierced his breast with a crescent-shaped arrow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कुंतिनंदन राजा धर्मराजनु अर्धचंद्रद बाणदिंद पदातिय ऎदॆगॆ हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमभ्याशगतं राजा पदातिं कुन्तिनन्दनः।  
@@ -381,6 +451,11 @@ But Kunti's son, king Yudhishthira the just, seeing the foe approach so near, an
 <details><summary>Ganguli</summary>
 
 And that hero, thus wounded in the breast began to vomit blood, and fell down upon the ground besides Pritha's son, like an uprooted tree.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ वीरनु हृदयवॊडॆदु, बायियिंद रक्तवन्नु कारि, बेरुकडिद मरदंतॆ पार्थन ऎदिरु बिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -408,6 +483,11 @@ And that hero, thus wounded in the breast began to vomit blood, and fell down up
 And king Yudhishthira the just, whose steeds had been slain taking this opportunity, descended with Indrasena from his chariot and mounted that of Sahadeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न कुदुरॆगळु हतवागलु धर्मराजनु इंद्रसेनन सहायदिंद रथदिंद कॆळगिळिदु सहदेवन महारथवन्नु एरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रसेनद्वितीयस्तु रथात् प्रस्कन्द्य धर्मराट्।  
@@ -433,6 +513,11 @@ And king Yudhishthira the just, whose steeds had been slain taking this opportun
 And the two warriors, Kshemankara and Mahamuksha, singling out Nakula, began to pour on him from both sides a perfect shower of keen-edged arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टरल्लिये क्षेमंकर मत्तु महामुखरीर्वरु नकुलनन्नु ऎदुरिसि इब्बरू तीक्ष्णशरगळ मळॆगळन्नु अवन मेलॆ सुरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलं त्वभिसंधाय क्षेमङ्करमहामुखौ ।  
@@ -456,6 +541,11 @@ And the two warriors, Kshemankara and Mahamuksha, singling out Nakula, began to 
 <details><summary>Ganguli</summary>
 
 The son of Madri, however, succeeded in slaying, with a couple of long shafts, both those warriors who had been pouring on him an arrowy shower--like clouds in the rainy season.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मळॆगालद मोडगळंतॆ शरगळ मळॆयन्नु सुरिसुत्तिरुव आ इब्बरन्नू माद्रवतीसुतनु ऒंदॊंदु अगल बाणगळिंद संहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -488,6 +578,11 @@ The son of Madri, however, succeeded in slaying, with a couple of long shafts, b
 Suratha, the king of Trigartas, well-versed in elephant-charges, approaching the front of Nakula's chariot, caused it to be dragged by the elephant he rode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग गजयानवन्नु तिळिदिद्द त्रिगर्तराज सुरथनु रथध्वजवन्नु हिडिदु निंतु आनॆयिंद अवन रथवन्नु पुडिमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिगर्तराजः सुरथस्तस्याथ रथधूर्गतः ।  
@@ -511,6 +606,11 @@ Suratha, the king of Trigartas, well-versed in elephant-charges, approaching the
 <details><summary>Ganguli</summary>
 
 But Nakula, little daunted at this, leaped out of his chariot, and securing a point of vantage, stood shield and sword in hand, immovable as a hill.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ नकुलनु भयपडदे रथदिंद कॆळगिळिदु खड्गवन्नु हिडिदु बीसुत्ता गिरियंतॆ अचलवागि स्थानदल्लि निंतुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -544,6 +644,11 @@ But Nakula, little daunted at this, leaped out of his chariot, and securing a po
 Thereupon Suratha, wishing to slay Nakula at once, urged towards him his huge and infuriate elephant with trunk upraised.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नकुलन वधॆगॆंदु सुरथनु क्रोधदिंद सॊंडिलन्नु मेलॆत्ति बरुत्तिरुव श्रेष्ठ गजवॊंदन्नु कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुरथस्तं गजवरं वधाय नकुलस्य तु।  
@@ -567,6 +672,11 @@ Thereupon Suratha, wishing to slay Nakula at once, urged towards him his huge an
 <details><summary>Ganguli</summary>
 
 But when the beast came near, Nakula with his sword severed from his head both trunk and tusks.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नकुलनादरो हत्तिर बरुत्तिरुव नागद सॊंडिलु दंतगळन्नु मूलवागि खड्गदिंद कत्तरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -599,6 +709,11 @@ But when the beast came near, Nakula with his sword severed from his head both t
 And that mail-clad elephant, uttering a frightful roar, fell headlong upon the ground, crushing its riders by the fall.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कंकणगळिंद अलंकृतवागिद्द आ आनॆयु महानादवन्नु कूगि तलॆयन्नु भूमियल्लिरिसि बिद्दु, गजारोहिगळन्नु अप्पळिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विनद्य महानादं गजः किङ्किणिभूषणः।  
@@ -624,6 +739,11 @@ And that mail-clad elephant, uttering a frightful roar, fell headlong upon the g
 And having achieved this daring feat, heroic son of Madri, getting up on Bhimasena's car, obtained a little rest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महाकृत्यवन्नु माडिद शूर माद्रवतीसुतनु भीमसेनन रथवन्नु सेरि आ महारथदल्लि आश्रयवन्नु पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तत् कर्म महत् कृत्वा शूरो माद्रवतीसुतः।  
@@ -647,6 +767,11 @@ And having achieved this daring feat, heroic son of Madri, getting up on Bhimase
 <details><summary>Ganguli</summary>
 
 And Bhima too, seeing prince Kotikakhya rush to the encounter, cut off the head of his charioteer with a horse-shoe arrow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राज कोटिकाश्यनॊंदिगॆ होराडुत्तिद्द भीमनादरो कदुरॆगळन्नु पुसलायिसुत्तिद्द सूतन शिरवन्नु हरितवाद कत्तियिंद बोळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -675,6 +800,11 @@ And Bhima too, seeing prince Kotikakhya rush to the encounter, cut off the head 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न सूतनु बाहुशालियिंद हतनादुदु राजनिगॆ तिळियले इल्ल. सूतनन्नु कळॆदुकॊंड आ कुदुरॆगळु रणदल्लि ऎल्लाकडॆ ओडतॊडगिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न बुबोध हतं सूतं स राजा बाहुशालिना।  
@@ -698,6 +828,11 @@ And Bhima too, seeing prince Kotikakhya rush to the encounter, cut off the head 
 <details><summary>Ganguli</summary>
 
 That prince did not even perceive that his driver was killed by his strong-armed adversary, and his horses, no longer restrained by a driver, ran about on the battle-field in all directions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग सूतनन्नु कळॆदुकॊंड विमुखनाद अवनन्नु प्रहरिगळल्लि श्रेष्ठ पांडव भीमनु चूपाद प्रासदिंद हॊडॆदु संहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -730,6 +865,11 @@ That prince did not even perceive that his driver was killed by his strong-armed
 And seeing that prince without a driver turn his back, that foremost of smiters, Bhima the son of Pandu, went up to him and slew him with a bearded dart. And Dhananjaya also cut off with his sharp crescent-shaped arrows, the heads, as well as the bows of all the twelve Sauvira heroes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनंजयनु हरित भल्लगळिंद ऎल्ल हन्नॆरडु सौवीरर धनुस्सुगळन्नू शिरगळन्नू तुंडरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वादशानां तु सर्वेषां सौवीराणां धनंजयः।  
@@ -753,6 +893,11 @@ And seeing that prince without a driver turn his back, that foremost of smiters,
 <details><summary>Ganguli</summary>
 
 And the great warrior killed in battle, with the arrow, the leaders of the Ikshwakus and the hosts of Sivis and Trigartas and Saindhavas. And a great many elephants with their colours, and chariots with standards, were seen to fall by the hand of Arjuna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि बाणगोचरक्कॆ बंदिद्द शिबि, इक्ष्वाकु, त्रिगर्त मत्तु सैंधव प्रमुखरन्नु अतिरथियु संहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -780,6 +925,11 @@ And the great warrior killed in battle, with the arrow, the leaders of the Ikshw
 And heads without trunks, and trunks without heads, lay covering the entire field of battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सव्यसाचियिंद कॆळगुरुळिसल्पट्ट बहुमंदिगळु अल्लि कंडुबंदरु - पताकॆगळॊंदिगॆ आनॆगळु मत्तु द्वजगळॊंदिगॆ महारथिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सादिताः प्रत्यदृश्यन्त बहवः सव्यसाचिना।  
@@ -799,6 +949,11 @@ And heads without trunks, and trunks without heads, lay covering the entire fiel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रणरंगद ऎल्लॆडॆयू शिरगळिल्लद शरीरगळिंद मत्तु देहगळिल्लद शिरगळिंद मुच्चिकॊंडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -825,6 +980,11 @@ And heads without trunks, and trunks without heads, lay covering the entire fiel
 And dogs, and herons and ravens, and crows, and falcons, and jackals, and vultures, feasted on the flesh and blood of warriors slain on that field.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नायिगळु, हद्दुगळु, कागॆगळु, गिडुगगळु, नरिगळु मत्तु पक्षिगळु अल्लि हतरागिद्दवर रक्त-मांसगळ औतणवन्नु उंडवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वगृध्रकङ्ककाकोलभासगोमायुवायसाः ।  
@@ -848,6 +1008,11 @@ And dogs, and herons and ravens, and crows, and falcons, and jackals, and vultur
 <details><summary>Ganguli</summary>
 
 And when Jayadratha, the king of Sindhu, saw that his warriors were slain, he became terrified and anxious to run away leaving Krishna behind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ वीररु हतरागलु सिंधुराज जयद्रथनु नडुगुत्ता कृष्णॆयन्नु बिडुगडॆ माडि पलायनमाडलु तॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -881,6 +1046,11 @@ And when Jayadratha, the king of Sindhu, saw that his warriors were slain, he be
 And in that general confusion, the wretch, setting down Draupadi there, fled for his life, pursuing the same forest path by which he had come.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न सेनॆयु ऒडॆदिरलु आ नराधमनु द्रौपदियन्नु कॆळगिळिसि प्राणवन्नु उळिसिकॊळ्ळलु वनद कडॆ ओडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तस्मिन् संकुले सैन्ये द्रौपदीमवतार्य ताम्।  
@@ -906,6 +1076,11 @@ And in that general confusion, the wretch, setting down Draupadi there, fled for
 And king Yudhishthira the just, seeing Draupadi with Dhaumya walking before, caused her to be taken up on a chariot by the heroic Sahadeva, the son of Madri.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धौम्यनॊंदिगॆ बरुत्तिद्द द्रौपदियन्नु नोडि धर्मराजनु अवरन्नु वीर माद्रीपुत्रन रथदल्लि तॆगॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपदीं धर्मराजस्तु दृष्ट्‌वा धौम्यपुरस्कृताम्।  
@@ -925,6 +1100,11 @@ And king Yudhishthira the just, seeing Draupadi with Dhaumya walking before, cau
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जयद्रथनु इल्लद सेनॆयन्नु गुरियिट्टु वृकोदरनु उक्किन शरगळिंद हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -954,6 +1134,11 @@ And king Yudhishthira the just, seeing Draupadi with Dhaumya walking before, cau
 <details><summary>Ganguli</summary>
 
 And when Jayadratha had fled away Bhima began to mow down with his iron-arrows such of his followers as were running away striking each trooper down after naming him. But Arjuna perceiving that Jayadratha had run away exhorted his brother to refrain from slaughtering the remnant of the Saindhava host.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ ओडिहोगुत्तिरुव जयद्रथनन्नु नोडिद सव्यसाचियु भीमनन्नु सैंधवन सेनॆयन्नु संहरिसुवुदरिंद तडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -991,6 +1176,11 @@ And when Jayadratha had fled away Bhima began to mow down with his iron-arrows s
 And Arjuna said, 'I do not find on the field of battle Jayadratha through whose fault alone we have experienced this bitter misfortune! Seek him out first and may success crown thy effort! What is the good of thy slaughtering these troopers?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “यार अपचारदिंद नावु ई कॊनॆयिल्लद क्लेशवन्नु पडॆदिद्देवो आ जयद्रथनन्ने ई रणरंगदल्लि नानु काणुत्तिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्यापचारात् प्राप्तोऽयमस्मान् क्लेशो दुरासदः।  
@@ -1019,6 +1209,11 @@ _अर्जुन बोले—_ जिसके अत्याचारस
 <details><summary>Ganguli</summary>
 
 Why art thou bent upon this unprofitable business?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु हुडुकु! निनगॆ मंगळवागलि! ई योधरन्नु कॊल्लुवुदेकॆ? इदरिंद एनू प्रयोजनविल्ल! निनगेनन्निसुत्तदॆ?””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1061,6 +1256,11 @@ Why art thou bent upon this unprofitable business?'
 Vaisampayana continued, "Bhimasena, thus exhorted by Arjuna of great wisdom, turning to Yudhishthira, replied, saying, 'As a great many of the enemy's warriors have been slain and as they are flying in all directions, do thou, O king, now return home, taking with thee Draupadi and the twin brothers and high-souled Dhaumya, and console the princess after getting back to our asylum!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “धीमत गुडाकेशनु हीगॆ हेळलु भीमसेननु युधिष्ठिरनन्नु नोडि वाग्मिय ई मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तो भीमसेनस्तु गुडाकेशेन धीमता।  
@@ -1080,6 +1280,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“रिपुगळु तम्म प्रवीररन्नु कळॆदुकॊंडु दिक्कुपालागिद्दारॆ. राजन्! द्रौपदियन्नु करॆदुकॊंडु नीनु हिंदिरुगु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1106,6 +1311,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 That foolish king of Sindhu I shall not let alone as long as he lives, even if he find a shelter in the internal regions or is backed by Indra himself!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! यमळरु मत्तु महात्म धौम्यनॊंदिगॆ आश्रमपदवन्नु सेरि द्रौपदियन्नु परिसंतविसि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमाभ्यां सह राजेन्द्र धौम्येन च महात्मना।  
@@ -1125,6 +1335,11 @@ That foolish king of Sindhu I shall not let alone as long as he lives, even if h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई मूढ सैंधव नृपनु पातालक्कॆ होदरू इंद्रने इवन सारथियादरू इंदु नन्निंद जीवंतवागि उळियुवुदिल्ल!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1154,6 +1369,11 @@ That foolish king of Sindhu I shall not let alone as long as he lives, even if h
 <details><summary>Ganguli</summary>
 
 And Yudhishthira replied, saying, 'O thou of mighty arms remembering (our sister) Dussala and the celebrated Gandhari, thou shouldst not slay the king of Sindhu even though he is so wicked!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “महाबाहो! दुःशलॆयन्नु मत्तु यशस्विनी गांधारियन्नु गौरविसि, दुरात्मनादरू सैंधवनन्नु कॊल्लबारदु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1191,6 +1411,11 @@ _युधिष्ठिर बोले—_ महाबाहो! सिन�
 Vaisampayana continued, "Hearing these words, Draupadi was greatly excited. And that highly intelligent lady in her excitement said to her two husbands, Bhima and Arjuna with indignation mixed with modesty, 'If you care to do what is agreeable to me, you must slay that mean and despicable wretch, that sinful, foolish, infamous and contemptible chief of the Saindhava clan! That foe who forcibly carries away a wife, and he that wrests a kingdom, should never be forgiven on the battle-field, even though he should supplicate for mercy!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अदन्नु केळिद द्रौपदियु व्याकुलळागि, कुपितळागि, नाचि, तिळिदु तन्न पतियंदिरु भीमार्जुनरिब्बरिगू हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा द्रौपदी भीममुवाच व्याकुलेन्द्रिया।  
@@ -1216,6 +1441,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Thus admonished, those two valiant warriors went in search of the Saindhava chief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ननगॆ प्रियवादुदन्नु माडबेकॆंदिद्दरॆ आ पुरुषाधम, सैंधवर गर्भपाति, पापि, दुर्मति, कुलपांसननन्नु वधिसि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्तव्यं चेत् प्रियं मह्यं वध्यः स पुरुषाधमः।  
@@ -1235,6 +1465,11 @@ Thus admonished, those two valiant warriors went in search of the Saindhava chie
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैरत्वविल्लदे भार्यॆयन्नु अपहरिसिदवनु, मत्तु राज्यवन्नु अपहरिसिद वैरि इवरु बेडिदरू संग्रामदल्लि जीवंत उळियबारदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1266,6 +1501,11 @@ Thus admonished, those two valiant warriors went in search of the Saindhava chie
 And the king taking Krishna with him returned home, accompanied by his spiritual adviser.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळु हीगॆ हेळलु आ इब्बरु नरव्याघ्ररु सैंधवनिद्दल्लिगॆ तॆरळिदरु. राजनु पुरोहितनॊंदिगॆ कृष्णॆयन्नु करॆदुकॊंडु हिंदिरुगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तौ तौ नरव्याघ्रौ ययतुर्यत्र सैन्धवः।  
@@ -1289,6 +1529,11 @@ And the king taking Krishna with him returned home, accompanied by his spiritual
 <details><summary>Ganguli</summary>
 
 And on entering the hermitage, he found it was laid over with seats for the ascetics and crowded with their disciples and graced with the presence of Markandeya and other Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आश्रमपदवन्नु प्रवेशिसि अल्लि दिंबुगळु मत्तु लोटगळु चॆल्लापिल्लियागिरुवुदन्नु हागू मार्कंडेयने मॊदलाद विप्ररु अल्लि इरुवुदन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1327,6 +1572,11 @@ And on entering the hermitage, he found it was laid over with seats for the asce
 And while those Brahmanas were gravely bewailing the lot of Draupadi, Yudhishthira endued with great wisdom joined their company, with his brothers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि नॆरॆदु द्रौपदिगागि शोकिसुत्तिद्द ब्राह्मणरल्लिगॆ आ महाप्राज्ञनु भार्यॆयॊंदिगॆ, सहोदरर मध्यॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपदीमनुशोचद्भिर्ब्राह्मणैस्तैः समाहितैः ।  
@@ -1350,6 +1600,11 @@ And while those Brahmanas were gravely bewailing the lot of Draupadi, Yudhishthi
 <details><summary>Ganguli</summary>
 
 And beholding the king thus come back after having defeated the Saindhava and the Sauvira host and recovered Draupadi, they were all elated with joy! And the king took his seat in their midst.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ सिंधु सौवीरनन्नु गॆद्दु द्रौपदियन्नु पुनः पडॆदु हिंदिरुगिद नृपनन्नु कंडु अवरॆल्लरू मुदितरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1388,6 +1643,11 @@ And beholding the king thus come back after having defeated the Saindhava and th
 And the excellent princess Krishna entered the hermitage with the two brothers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरिंद परिवृतनाद राजनु अल्लिये कुळितुकॊळ्ळलु भामिनी कृष्णॆयु यमळरॊंदिगॆ आश्रमवन्नु प्रवेशिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तैः परिवृतो राजा तत्रैवोपविवेश ह।  
@@ -1411,6 +1671,11 @@ And the excellent princess Krishna entered the hermitage with the two brothers.
 <details><summary>Ganguli</summary>
 
 "Meanwhile Bhima and Arjuna, learning the enemy was full two miles ahead of them urged their horses to greater speed in pursuit of him. And the mighty Arjuna performed a wonderful deed, killing the horse of Jayadratha although they were full two miles ahead of them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रिपुवु क्रोशमात्र होगिद्दानॆंदु केळि भीमार्जुनरु स्वयं कुदुरॆगळन्नेरि बेगनॆ अवनन्नु हिंबालिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1438,6 +1703,13 @@ And the excellent princess Krishna entered the hermitage with the two brothers.
 <details><summary>Ganguli</summary>
 
 Armed with celestial weapons undaunted by difficulties he achieved this difficult feat with arrows inspired with Mantras. And then the two warriors, Bhima and Arjuna, rushed towards the terrified king of Sindhu whose horses had been slain and who was alone and perplexed in mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लि पुरुष अर्जुननु अत्यद्भुतवादुदन्नु माडिदनु. क्रोशमात्र दूर होगिद्द सैंधवन कुदुरॆयन्नु हॊडॆदनु.
+
+आ दिव्यास्त्रसंपन्ननु कष्टकालदल्लियू दिग्भ्रमॆगॊळ्ळदे अनुमंत्रित शरगळन्नु बिट्टु ई दुष्कर कर्मवन्नॆसगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1475,6 +1747,11 @@ Armed with celestial weapons undaunted by difficulties he achieved this difficul
 And the latter was greatly grieved on seeing his steeds slain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ भीम-धनंजय वीररिब्बरू अश्वगळु हतरागि, एकांगियागि भीतनू व्याकुलचेतसनू आगिद्द सैंधवनिद्दल्लिगॆ ओडि बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभ्यधावतां वीरावुभौ भीमधनंजयौ ।  
@@ -1498,6 +1775,11 @@ And the latter was greatly grieved on seeing his steeds slain.
 <details><summary>Ganguli</summary>
 
 And beholding Dhananjaya do such a daring deed, and intent on running away, he followed the same forest track by which he had come.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सैंधवनादरो कुदुरॆगळु हतगॊंडिरुवुदन्नु नोडि सुदुःखितनागि, ई विक्रमकर्मवन्नु माडिरुव धनंजयनन्नु नोडि पलायन माडलु मनस्सुमाडि वनद कडॆगॆ ओडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1538,6 +1820,11 @@ And Falguna, seeing the Saindhava chief so active in his fright, overtook him an
 it is not meet that thou shouldst run away!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहु फल्गुननु सैंधवनु संपूर्णवागि पलायनमाडुत्तिद्दुदन्नु कंडु, अवनन्नु बॆन्नॆत्ति होगि हीगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पलायनकृतोत्साहः प्राद्रवद् येन वै वनम्।  
@@ -1569,6 +1856,11 @@ it is not meet that thou shouldst run away!
 <details><summary>Ganguli</summary>
 
 How canst thou act so, leaving thy followers in the midst of thy foes?' Although addressed by the sons of Pritha thus, the monarch of Sindhu did not even once turn round.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ई वीर्यवन्निट्टुकॊंडु स्त्रीयन्नु एकॆ बलात्करिसि केळिदॆ? राजपुत्र! हिंदॆ बा! निनगॆ पलायनवु सरियादुदल्ल. अनुचररन्नु कॊल्लिसि शत्रुमध्यदल्लि एकॆ पलायन माडुत्तिरुवॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1606,6 +1898,11 @@ How canst thou act so, leaving thy followers in the midst of thy foes?' Although
 And then bidding him to what he chose the mighty Bhima overtook him in an instant, but the kind Arjuna entreated him not to kill that wretch."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ पार्थन ई मातिगू सैंधवनु हिंदिरुगलिल्ल. आग बली भीमनु “निल्लु! निल्लु!” ऎन्नुत्ता तक्षणवे अवन हिंदॆ ओडिहोगलु, अवनन्नु कॊल्लबेड ऎंदु दयावान् पार्थनु अवनिगॆ हेळिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युच्यमानः पार्थेन सैन्धवो न न्यवर्तत।  
@@ -1616,6 +1913,11 @@ And then bidding him to what he chose the mighty Bhima overtook him in an instan
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनके इस प्रकार ताने देनेपर भी सिन्धुराज नहीं लौटा, तब महाबली भीम ‘ठहरो, ठहरो’ कहते हुए सहसा उसके पीछे दौड़े। उस समय दयालु अर्जुनने उनसे कहा—‘भैया! इसकी जान न मारना’॥६०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि द्रौपदीहरण पर्वदल्लि जयद्रथपलायनदल्लि इन्नूराऐवत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

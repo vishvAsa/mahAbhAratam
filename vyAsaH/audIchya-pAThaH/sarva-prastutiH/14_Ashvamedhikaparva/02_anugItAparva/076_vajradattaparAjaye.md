@@ -14,6 +14,11 @@ title_full = "076 अर्जुनके द्वारा वज्रदत
 
 अर्जुनके द्वारा वज्रदत्तकी पराजय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननु वज्रदत्तन आनॆयन्नु संहरिसिदुदु (1-19). वज्रदत्तनन्नु संहरिसदॆये बिट्टु अर्जुननु अवनिगॆ अश्वमेध यागक्कॆ निमंत्रणवन्नित्तुदु (20-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "076 अर्जुनके द्वारा वज्रदत
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Thus waged that battle, O chief of the Bharatas, for three days between Arjuna and that prince like the encounter between him of a hundred sacrifices and Vritra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भरतर्षभ! हीगॆ वृत्रनॊडनॆ शतक्रतुविन युद्धदंतिद्द अर्जुन मत्तु नरेंद्र वज्रदत्तन नडुविन युद्धवु मूरुरात्रिगळु नडॆयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 <details><summary>Ganguli</summary>
 
 On the fourth day, Vajradatta of great might laughed loudly and, addressing Arjuna, said these words: 'Wait, wait, O Arjuna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नाल्कनॆय दिवस महाबल वज्रदत्तनु गट्टियागि अट्टहासदिंद नगुत्ता ई मातन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -95,6 +110,11 @@ On the fourth day, Vajradatta of great might laughed loudly and, addressing Arju
 Thou shalt not escape me with life. Slaying thee I shall duly discharge the water-rite of my sire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अर्जुन! अर्जुन! निल्लु! जीवसहितवागि नन्निंद नीनु बिडुगडॆ हॊंदुवुदिल्ल. निन्नन्नु संहरिसि यथाविधियागि नानु नन्न तंदॆगॆ तर्पणवन्नु नीडुत्तेनॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनार्जुन तिष्ठस्व न मे जीवन् विमोक्ष्यसे।  
@@ -118,6 +138,11 @@ Thou shalt not escape me with life. Slaying thee I shall duly discharge the wate
 <details><summary>Ganguli</summary>
 
 My aged sire, Bhagadatta, who was the friend of thy sire, was slain by thee in consequence of his weight of years. Do thou, however, fight me that am but a boy!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न वृद्ध तंदॆय सख नन्न तंदॆ वृद्ध भगदत्तनन्नु नीनु संहरिसिदॆ! इंदु इन्नू बालकनागिरुव नन्नॊडनॆ युद्धमाडु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -145,6 +170,11 @@ My aged sire, Bhagadatta, who was the friend of thy sire, was slain by thee in c
 Having said these words, O thou of Kuru's race, king Vajradatta, filled with rage, urged his elephant towards the son of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! हीगॆ हेळि संक्रुद्धनाद नराधिप वज्रदत्तनु आनॆयन्नु पांडवन मेलॆ आक्रमणिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवमुक्त्वा संक्रुद्धो वज्रदत्तो नराधिपः।  
@@ -170,6 +200,11 @@ Having said these words, O thou of Kuru's race, king Vajradatta, filled with rag
 Urged on by Vajradatta of great intelligence, that prince of elephants, as if desirous of cutting through the welkin, rushed towards Dhananjaya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धीमत वज्रदत्तनिंद कळुहिसल्पट्ट आ गजेंद्रवु आकाशक्कॆ जिगियुत्तिरुवुदो ऎन्नुवंतॆ पांडवन मेलॆ ऎरगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रेष्यमाणो नागेन्द्रो वज्रदत्तेन धीमता।  
@@ -193,6 +228,11 @@ Urged on by Vajradatta of great intelligence, that prince of elephants, as if de
 <details><summary>Ganguli</summary>
 
 That prince of elephants drenched Arjuna with a shower of juice emitted from the end of his trunk, like a mass of blue clouds drenching a hill with its downpour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! अदु तन्न सॊंडिलिनिंद नीलमोडगळु मळॆसुरिसुवंतॆ नीरिन तुंतुरुगळन्नु फल्गुनन मेलॆ सुरिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -226,6 +266,11 @@ That prince of elephants drenched Arjuna with a shower of juice emitted from the
 Indeed, urged on by the king, elephant, repeatedly roaring like a cloud, rushed towards Phalguna, with that deep noise emitted from its mouth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनिंद कळुहिसल्पट्ट आ अनॆयु पुनः पुनः मेघदंतॆ गर्जिसुत्ता, मुखाडंबर घोषगळॊंदिगॆ फल्गुननन्नु आक्रमणिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेन प्रेषितो राज्ञा मेघवद् विनदन् मुहुः।  
@@ -249,6 +294,11 @@ Indeed, urged on by the king, elephant, repeatedly roaring like a cloud, rushed 
 <details><summary>Ganguli</summary>
 
 Verily, urged on by Vajradatta, that prince of elephants quickly moved towards the mighty car-warrior of the Kurus, with the tread of one that seemed to dance in excitement.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! वज्रदत्तनिंद प्रचोदितगॊंड आ गजेंद्रवु नर्तिसुत्तिरुवुदो ऎन्नुवंतॆ ओडि बंदु महारथ कौरवन मेलॆ ऎरगितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -278,6 +328,11 @@ Beholding that beast of Vajradatta advance towards him, that slayer of foes, viz
 Recollecting what an obstacle Vajradatta was proving to the accomplishment of his task, and remembering the old enmity of the house (of Pragjyotisha towards the Pandavas), the son of Pandu became exceedingly inflamed with wrath against the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ मेलॆ बीळलु बरुत्तिद्द वज्रदत्तन आनॆयन्नु नोडि बलशाली शत्रुहंतक अर्जुननु गांडीवन्नु हिडिदुकॊंडु स्वल्पवू विचलितनागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमायान्तमथालक्ष्य वज्रदत्तस्य वारणम् ।  
@@ -303,6 +358,11 @@ Recollecting what an obstacle Vajradatta was proving to the accomplishment of hi
 Filled with rage, Dhananjaya impeded the course of that beast with a shower of arrows like the shore resisting the surging sea.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! हिंदिन वैरदिंद भूपति वज्रदत्तनु बलवन्नुपयोगिसि यज्ञक्कॆ विघ्नवन्नुंटुमाडुत्तिरुवनॆंदु स्मरिसिकॊंडु अर्जुननु अत्यंत क्रोधितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चुक्रोध बलवच्चापि पाण्डवस्तस्य भूपतेः।  
@@ -322,6 +382,11 @@ Filled with rage, Dhananjaya impeded the course of that beast with a shower of a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग क्रुद्धनाद पांडवनु शरजालगळिंद तीरवु समुद्रवन्नु तडॆयुवंतॆ आ आनॆयन्नु तडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +413,11 @@ Filled with rage, Dhananjaya impeded the course of that beast with a shower of a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननिंद तडॆयल्पट्ट आ महागजवु अंगांगगळल्लि शरगळु चुच्चिकॊंडु मुळ्ळुगळु निमिरिनिंतिद्द मुळ्ळुहंदियंतॆ अल्लिये निंतुकॊंडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -377,6 +447,11 @@ Filled with rage, Dhananjaya impeded the course of that beast with a shower of a
 <details><summary>Ganguli</summary>
 
 That prince of elephants possessed of beauty (of form), thus impeded by Arjuna, stopped in its course, with body pierced with many an arrow, like a porcupine with its quills erect. Seeing his elephant impeded in its course, the royal son of Bhagadatta, deprived of sense by rage, shot many whetted arrows at Arjuna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आनॆयन्नु तडॆदु निल्लिसिदुदन्नु नोडि नृप भगदत्तात्मजनु क्रोधमूर्चितनागि अर्जुनन मेलॆ निशित बाणगळन्नु प्रयोगिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -410,6 +485,11 @@ That prince of elephants possessed of beauty (of form), thus impeded by Arjuna, 
 The mighty-armed Arjuna baffled all those arrows with many foe-slaying shafts of his. The feat seemed to be exceedingly wonderful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! अर्जुननादरो शरगळन्नु तुंडरिसबल्ल शरगळिंद अवन बाणगळन्नु तडॆदनु. अदॊंदु अद्भुतवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनस्तु महाबाहुः शरैररिनिघातिभिः ।  
@@ -435,6 +515,11 @@ The mighty-armed Arjuna baffled all those arrows with many foe-slaying shafts of
 Once more the king of the Pragjyotishas, inflamed with ire, forcibly urged his elephant, which resembled a mountain, at Arjuna. Beholding the beast once more advancing towards him, Arjuna shot with great strength a shaft at it that resembled a veritable flame of fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अतिक्रुद्धनाद राजा प्रग्ज्योतिषाधिपनु पर्वतोपमवागिद्द आ महागजवन्नु पुनः अर्जुनन मेलॆ नुग्गिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पुनरभिक्रुद्धो राजा प्राग्ज्योतिषाधिपः।  
@@ -454,6 +539,11 @@ Once more the king of the Pragjyotishas, inflamed with ire, forcibly urged his e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मेलॆरगि बरुत्तिद्द अदन्नु नोडि बलवान् पाकशासनियु आ आनॆय मेलॆ अग्निसंकाश नाराचवन्नु प्रयोगिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +568,11 @@ Once more the king of the Pragjyotishas, inflamed with ire, forcibly urged his e
 <details><summary>Ganguli</summary>
 
 Struck deeply in the very vitals, O king, by the son of Pandu, the beast suddenly fell down on the Earth like a mountain summit loosened by a thunder-bolt.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! मर्मस्थानक्कॆ जोरागि हॊडॆयल्पट्ट आ आनॆयु वज्रदिंद हॊडॆयल्पट्ट पर्वतदंतॆ ऒम्मॆले भूमिय मेलॆ बिद्दितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -505,6 +600,11 @@ Struck deeply in the very vitals, O king, by the son of Pandu, the beast suddenl
 Struck with Dhartanjaya's shaft, the elephant, as it lay on the Earth, looked like a huge mountain cliff lying on the ground, loosened by the bolt of Indra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनंजयन शरदिंद हतगॊंडु बीळुत्तिद्द आ आनॆयु वज्रदिंद हॊडॆयल्पट्ट महाशैलवु भूमिय मेलॆ कुसिदु बीळुत्तिद्दंतॆ शोभिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पतन् शुशुभे नागो धनंजयशराहतः।  
@@ -530,6 +630,11 @@ Struck with Dhartanjaya's shaft, the elephant, as it lay on the Earth, looked li
 When the elephant of Vajradatta was prostrated on the ground, the son of Pandu, addressing the king who had fallen down with his beast, said,--'Do not fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आनॆयॊंदिगॆ वज्रदत्तनू कॆळगॆ बीळलु पांडवनु भूमिगतनाद नृपनिगॆ “भयपडबेकागिल्ल!” ऎंदु कूगि हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् निपतिते नागे वज्रदत्तस्य पाण्डवः।  
@@ -553,6 +658,11 @@ When the elephant of Vajradatta was prostrated on the ground, the son of Pandu, 
 <details><summary>Ganguli</summary>
 
 Indeed, Yudhishthira of mighty energy said unto me while commissioning me for this task even these words,--'Thou shouldst not, O Dhananjaya, slay those kings (who may encounter thee in battle). O tiger among men, thou shouldst regard thy task as accomplished if only thou disablest those hostile kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नानु हॊरडुवाग महातेजस्वि युधिष्ठिरनु “धनंजय! याव कारणक्कू नीनु राजरन्नु कॊल्लबारदु! धनंजय! रणदल्लि नीनु योधरन्नू कॊल्लबारदु! इष्टुमाडिदरॆ नरव्याघ्र! नीनु ऎल्लवन्नू माडिदंतॆ!” ऎंदु हेळिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -605,6 +715,11 @@ Thou shouldst not also, O Dhananjaya, slay the warriors of those kings who may c
 They should be requested to come to the horse-sacrifice of Yudhishthira.'--Having heard these commands of my brother, I shall not slay thee, O king. Rise up; let no fear be thine; return to thy city safe and sound, O lord of Earth. When the day of full moon in the month of Chaitra comes, thou shalt, O great king, repair to that sacrifice of king Yudhishthira the just, for it takes place on that day.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुहृज्जनरॆल्लरॊंदिगॆ युधिष्ठिरन अश्वमेधक्कॆ नीवॆल्लरू बरबेकॆंदू अवनु हेळिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वक्तव्याश्चापि राजानः सर्वे सहसुहृज्जनैः।  
@@ -625,6 +740,11 @@ They should be requested to come to the horse-sacrifice of Yudhishthira.'--Havin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! अण्णन ई मातन्नु केळिद नानु निन्नन्नु संहरिसुवुदिल्ल. पार्थिव! मेलेळु! भयपडबेड! क्षेमवागि होगु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति भ्रातृवचः श्रुत्वा न हन्मि त्वां नराधिप।  
@@ -644,6 +764,11 @@ They should be requested to come to the horse-sacrifice of Yudhishthira.'--Havin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! बरुव चैत्रहुण्णिमॆयंदु धीमत धर्मराज अश्वमेधवु आगलिक्किदॆ. अदक्कॆ बरबेकु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -670,6 +795,11 @@ They should be requested to come to the horse-sacrifice of Yudhishthira.'--Havin
 Thus addressed by Arjuna, the royal son of Bhagadatta, defeated by the son of Pandu, said,--'So be it.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु पांडवनिंद पराजितनाद राजा भगदत्तात्मजनु हागॆये आगलॆंदु हेळिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स राजा तु भगदत्तात्मजस्तदा।  
@@ -679,6 +809,11 @@ Thus addressed by Arjuna, the royal son of Bhagadatta, defeated by the son of Pa
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनके ऐसा कहनेपर उनसे परास्त हुए भगदत्तकुमार राजा वज्रदत्तने कहा—‘बहुत अच्छा, ऐसा ही होगा’॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अश्वानुसरणे ब्रह्मदत्तपराजय ऎन्नुव ऎप्पत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

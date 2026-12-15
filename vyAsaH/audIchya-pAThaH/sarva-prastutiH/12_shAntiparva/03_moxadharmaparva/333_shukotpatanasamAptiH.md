@@ -14,6 +14,11 @@ title_full = "333 शुकदेवजीकी परमपद-प्राप
 
 शुकदेवजीकी परमपद-प्राप्ति तथा पुत्र-शोकसे व्याकुल व्यासजीको महादेवजीका आश्वासन देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शुकनिगॆ परम पद प्राप्ति (1-19); पुत्रशोक पीडितनाद व्यासनिगॆ महादेवनिंद समाधान (20-41).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "333 शुकदेवजीकी परमपद-प्राप
 <details><summary>Ganguli</summary>
 
 "Bhishma said, Having ascended the summit of the mountain, O Bharata, the son of Vyasa sat down upon a level spot free from blades of grass and retired from the haunts of other creatures. Agreeably to the direction of the scriptures and to the ordinances laid down, that ascetic, conversant with the gradual order of the successive processes of Yoga, held his soul first in one place and then in another, commencing from his feet and proceeding through all the limbs. Then when the Sun had not risen long, Suka sat, with his face turned Eastwards, and hands and feet drawn in, in an humble attitude.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ई मातन्नु हेळि सुमहातपस्वी ब्रह्मर्षियु मुंदुवरिदनु. धीमंत शुकनु नाल्कु विधद लोकगळन्नू, ऎंटु विधद तमोगुणवन्नू, ऐदु विधद रजोगुणवन्नू त्यजिसि नंतरद सत्त्वगुणवन्नू त्यजिसिदनु. अदॊंदु अद्भुतवागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु आ नित्य, निर्गुण, लिंगवर्जित ब्रह्मनल्लि हॊगॆयिल्लद अग्नियंतॆ प्रज्वलिसुत्ता निंतुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्मिन् पदे नित्ये निर्गुणे लिङ्गवर्जिते।  
@@ -94,6 +109,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 In that spot where the intelligent son of Vyasa sat prepared to address himself to Yoga, there were no flocks of birds, no sound, and no sight that was repulsive or terror-inspiring.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अद्भुतवु नडॆयलु क्षणदल्लिये उल्कापातगळु दिक्कुगळन्नु बॆळगिदवु. भूमियु कंपिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उल्कापाता दिशां दाहो भूमिकम्पस्तथैव च।  
@@ -113,6 +133,11 @@ In that spot where the intelligent son of Vyasa sat prepared to address himself 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मरगळिंद शाखॆगळु तुंडादवु. पर्वतगळु शिखरगळन्नु कळॆदुकॊंडवु. हिमवंतन गिरियु सीळुत्तिदॆयो ऎंबंतॆ निर्घात शब्दगळादवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -141,6 +166,11 @@ He then beheld his own Soul freed from all attachments. Beholding that highest o
 [^g12_12_333_1_n1]: Jahasa hasam is an instance in Sanskrit of the cognate government of neuter verbs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहस्रांशुवु बॆळगलिल्ल. पावकनु प्रज्वलिसलिल्ल. सरोवरगळू, नदिगळू, मत्तु सागरगळू उक्कि बंदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न बभासे सहस्रांशुर्न जज्वाल च पावकः।  
@@ -166,6 +196,11 @@ He then beheld his own Soul freed from all attachments. Beholding that highest o
 "Suka said,--I have succeeded in beholding the path (of Emancipation), I have addrest myself to it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासवनु सुगंधयुक्तवाद मत्तु रसवत्ताद मळॆयन्नु सुरिसिदनु. वायुवू कूड शुचियाद दिव्यगंधवन्नु हॊत्तु बीसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ववर्ष वासवस्तोयं रसवच्च सुगन्धि च।  
@@ -187,6 +222,11 @@ He then beheld his own Soul freed from all attachments. Beholding that highest o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! उत्तरद दिशॆयल्लि होगुत्तिद्द अवनु दिव्य हिमवत् मत्तु मेरुपर्वतगळ अप्रतिम बॆळ्ळिय बिळि मत्तु बंगारद हॊंबण्णद शुभ शृंगगळु ऒंदक्कॊंदु तागिकॊंडिरुव सुंदर दृश्यवन्नु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +256,11 @@ He then beheld his own Soul freed from all attachments. Beholding that highest o
 Blessed be thou, O thou of wealth of penances!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! शुकनु याव शंकॆयू इल्लदे आ शिखरगळन्नु एरिदनु. आग कूडले आ पर्वत शिखरगळु ऎरडु भागगळागि सीळि होदवु. अदॊंदु अद्भुतवागि तोरितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽविशङ्केन मनसा तदैवाभ्यपतच्छुकः ।  
@@ -242,6 +287,11 @@ Blessed be thou, O thou of wealth of penances!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग कूडले अवनु आ ऎरडु पर्वतशृंगगळ मध्यदिंद हॊरबंदनु. मुंदॆ होगुत्तिद्द शुकन मार्गवन्नु आ पर्वतोत्तमनु मत्तॆ तडॆयलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +322,11 @@ Blessed be thou, O thou of wealth of penances!
 <details><summary>Ganguli</summary>
 
 I shall, through thy grace, O thou of great splendour, attain to an end that is highly desirable!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग दिवियल्लि सर्वदिवौकसरू गंधर्व-ऋषिगळू मत्तु आ शैलनिवासिगळू महा हर्षोद्गार माडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -305,6 +360,11 @@ I shall, through thy grace, O thou of great splendour, attain to an end that is 
 "Bhishma said,--'Having received the permission of Narada, Suka the son of the Island-born Vyasa saluted the celestial Rishi and once more set himself to Yoga and entered the element of space. Ascending then from the breast of the Kailasa mountain, he soared into the sky. Capable of traversing through the welkin, the blessed Suka of fixed conclusion, then identified himself with the element of Wind. As that foremost of regenerate ones, possessed of effulgence like that of Garuda, was traversing through the skies with the speed of the wind or thought, all creatures, cast their eyes upon him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ऎरडागि सीळिहोद पर्वतवन्नु दाटि मुंदॆ होगुत्तिद्द आ शुकनन्नु नोडि “साधु! साधु!” ऎंदु ऎल्लकडॆ नादगळादवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा शुकमतिक्रान्तं पर्वतं च द्विधाकृतम् ॥ १३ ॥  
@@ -336,6 +396,13 @@ I shall, through thy grace, O thou of great splendour, attain to an end that is 
 <details><summary>Ganguli</summary>
 
 Endued with the splendour of fire or the Sun, Suka then regarded the three worlds in their entirety as one homogenous Brahma, and proceeded along that path of great length. Indeed, all creatures mobile and immobile, cast their eyes upon him as he proceeded with concentrated attention, and a tranquil and fearless soul. All creatures, agreeably to the ordinance and according to their power, worshipped him with reverence. The denizens of heaven rained showers of celestial flowers upon him. Beholding him, all the tribes of Apsaras and Gandharvas became filled with wonder.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु, गंधर्वरु, ऋषिगळु, यक्ष-राक्षस संघगळु मत्तु विद्याधरगणगळु अवनन्नु पूजिसिदरु.
+
+महाराज! शुकनु मेलॆ होगुत्तिद्दाग अंतरिक्षद ऎल्लकडॆ दिव्य पुष्पगळु हरडिहोगिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -373,6 +440,11 @@ Endued with the splendour of fire or the Sun, Suka then regarded the three world
 The Rishis also, that were crowned with success, became equally amazed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मेलु मेलक्कॆ होगुत्तिद्दाग धर्मात्म शुकनु पुष्पित वृक्ष-काननगळिंद कूडिद्द रम्यवाद मंदाकिनी नदियन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मन्दाकिनीं रम्यामुपरिष्टादभिव्रजन् ॥ १६ ॥  
@@ -404,6 +476,11 @@ The Rishis also, that were crowned with success, became equally amazed.
 And they asked themselves,--who is this one that has attained to success by his penances?--With gaze with-drawn from his own body but turned upwards he is filling us all with pleasure by his glances!--Of highly righteous soul and celebrated through-out the three worlds, Suka proceeded in silence, his face turned towards the East and gaze directed towards the sun. As he proceeded, he seemed to fill the entire welkin with an all-pervading noise. Beholding him coming in that way, all the tribes of the Apsaras, struck with awe, O king, became filled with amazement.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदरल्लि जलक्रीडॆयन्नाडुत्तिद्द अप्सरगणगळु नग्नरागिद्दरू शून्याकार निराकार शुकनन्नु नोडि यावरीतिय विकारवन्नू हॊंदलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां क्रीडन्त्यभिरतास्ते चैवाप्सरसां गणाः ॥ १७ ॥  
@@ -429,6 +506,11 @@ And they asked themselves,--who is this one that has attained to success by his 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ शुकनु उत्तम मार्गदल्लि हॊरटुहोदुदन्नु तिळिद अवन पित व्यासनु स्नेहसमन्वितनागि अवनन्नु हिंबालिसि होदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +538,11 @@ And they asked themselves,--who is this one that has attained to success by his 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टरल्लि शुकनादरो वायुमंडलदिंदलू मेलिन अंतरिक्षगर मार्गवन्नु आश्रयिसि तन्न प्रभाववन्नु प्रदर्शिसि सर्वभूतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुकस्तु मारुतादुर्ध्वं गतिं कृत्वान्तरिक्षगाम् ॥ १९ ॥  
@@ -482,6 +569,11 @@ And they asked themselves,--who is this one that has attained to success by his 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महातपस्वी व्यासनु महायोगगतियन्नु आश्रयिसि निमिषमात्रदल्लि शुकाभिपतनद स्थळवन्नु तलुपिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -512,6 +604,11 @@ And they asked themselves,--who is this one that has attained to success by his 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पर्वताग्रवन्नु ऎरडागि सीळि शुकनु होगिद्द आ स्थळवन्नु अवनु नोडिदनु. आग ऋषिगळु अवन पुत्रन आ कर्मवन्नु प्रशंसिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शशंसुर्ऋषयस्तत्र कर्म पुत्रस्य तत् तदा।  
@@ -532,6 +629,11 @@ And they asked themselves,--who is this one that has attained to success by his 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवनु “शुका!” ऎंदु दीर्घस्वरदल्लि कूगिकॊंडनु. तन्न पितुवु उच्छ स्वरदल्लि मूरुलोकगळू केळुवंतॆ हागॆ कूगिकॊळ्ळलु सर्वभूतात्मनागिद्द धर्मात्म शुकनु सर्वात्मनागि सर्वतोमुखनागि “भोः!” ऎंब शब्ददिंद अनुनादिसि उत्तरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -559,6 +661,11 @@ And they asked themselves,--who is this one that has attained to success by his 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग भो ऎंब एकाक्षर नाददिंद जगत्तिन ऎल्ल स्थावर-जंगमगळू ऒंदागि गट्टियागि कूगि प्रतिध्वनिसिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -589,6 +696,11 @@ And they asked themselves,--who is this one that has attained to success by his 
 <details><summary>Ganguli</summary>
 
 Headed by Panchachuda and others, they looked at Suka with eyes expanded by wonder.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंदिनिंद ईगलू कूड गिरिगह्वर पृष्ठगळल्लि शुकन कुरिताद व्यासन कूगन्नू, अदक्कुत्तरवागि शुकन भो शब्धवन्नू मत्तु अल्लुंटाद प्रतिध्वनिगळन्नू प्रत्येक प्रत्येकवागि हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -622,6 +734,11 @@ Headed by Panchachuda and others, they looked at Suka with eyes expanded by wond
 And they asked one another, saying;--What deity is this one that has attained to such a high end?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ शुकनु तन्न प्रभाववन्नु तोरिसुत्ता शब्दादि गुणगळन्नु परित्यजिसि परमपदद मध्यंगतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तर्हितः प्रभावं तु दर्शयित्वा शुकस्तदा ॥ २६ ॥  
@@ -647,6 +764,11 @@ And they asked one another, saying;--What deity is this one that has attained to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अमिततेजस्वी पुत्रन महिमॆयन्नु कंड व्यासनु मगन कुरिते चिंतिसुत्ता गिरिप्रस्थदल्लि कुळितुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -680,6 +802,11 @@ And they asked one another, saying;--What deity is this one that has attained to
 Without doubt, he comes hither, freed from all attachments and emancipated from all desires!--Suka then proceeded to the Malaya mountains where Urvasi and Purvachitti used to dwell always. Both of them beholding the energy of the son of the great regenerate Rishi, became filled with wonder. And they said,--Wonderful is this concentration of attention (to Yoga) of a regenerate youth who was accustomed to the recitation and study of the Vedas! Soon will he traverse the entire welkin like the Moon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग मंदाकिनी तीरदल्लि क्रीडिसुत्तिद्द अप्सरगणगळु आ ऋषियन्नु नोडि ऎल्लरू संभ्रांतरागि बुद्धिगॆट्टरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मन्दाकिनीतीरे क्रीडन्तोऽप्सरसां गणाः ॥ २८ ॥  
@@ -710,6 +837,13 @@ Without doubt, he comes hither, freed from all attachments and emancipated from 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु नीरिनल्लिये अडगिकॊंडरु. कॆलवरु पॊदॆगळल्लि अवितुकॊंडरु. इन्नु कॆलवरु आ मुनिसत्तमनन्नु नोडि वस्त्रगळन्नु हुडुकतॊडगिदरु.
+
+तन्न पुत्रनु मुक्तत्ववन्नु पडॆदुकॊंडनु ऎंदु तिळिद आ मुनियु प्रीतनादनु मत्तु अंतॆये तन्नल्लिरुव आसक्तियन्नु मनगंडु नाचिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसनान्याददुः काश्चित्‌ तं दृष्ट्वा मुनिसत्तमम्।  
@@ -736,6 +870,13 @@ Without doubt, he comes hither, freed from all attachments and emancipated from 
 <details><summary>Ganguli</summary>
 
 It was by dutiful service and humble ministrations towards his sire that he acquired this excellent understanding.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग देवगंधर्वरिंद आवृतनागि महर्षिगण पूजितनागि पिनाकहस्त भगवान् शंकरनु अल्लिगॆ आगमिसिदनु.
+
+महादेवनु अवनिगॆ सांत्वपूर्वकवाद ई मातन्नाडिदनु: “हिंदॆ नीनु अग्नि-भूमि-जल-वायु-अंतरिक्षगळ वीर्य समान शक्तियिरुव पुत्रनन्नु नन्नल्लि केळिकॊंडिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -767,6 +908,11 @@ It was by dutiful service and humble ministrations towards his sire that he acqu
 He is firmly attached to his sire, possessed of austere penances, and is very much loved by his sire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न तपस्सिनिंदागि मत्तु नन्न प्रभावदिंदागि निनगॆ अदे लक्षणगळिद्द ब्रह्मतेजोमय शुचि पुत्रनु हुट्टिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्नेर्भूमेरपां वायोरन्तरिक्षस्य चैव ह।  
@@ -794,6 +940,11 @@ He is firmly attached to his sire, possessed of austere penances, and is very mu
 Alas, why has he been dismissed by his inattentive father to proceed (thus) along a way whence there is no return?--Hearing these words of Urvasi, and attending to their import, Suka, that foremost of all persons conversant with duties, cast his eyes on all sides, and once more beheld the entire welkin, the whole Earth with her mountains and waters and forests, and also all the lakes and rivers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्रर्षे! अजितेंद्रियरिगॆ मत्तु देवतॆगळिगू पडॆयलु असाध्यवाद परम गतियन्नु अवनु पडॆदुकॊंडिद्दानॆ. अवन विषयवागि नीनु एकॆ शोकिसुत्तिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गतिं परमां प्राप्तो दुष्प्रापामजितेन्द्रियैः।  
@@ -817,6 +968,11 @@ Alas, why has he been dismissed by his inattentive father to proceed (thus) alon
 <details><summary>Ganguli</summary>
 
 All the deities also of both sexes, joining their hands, paid reverence to the son of the Island-born Rishi and gazed at him with wonder and respect.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लियवरॆगॆ गिरिगळिरुत्तवॆयो मत्तु ऎल्लियवरॆगॆ सागरगळु इरुत्तवॆयो अल्लियवरॆगॆ पुत्रनॊंदिगॆ निन्न कीर्तियु अक्षयवागिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -844,6 +1000,11 @@ All the deities also of both sexes, joining their hands, paid reverence to the s
 That foremost of all righteous men, Suka, addressing all of them, said these words,--If my sire follow me and repeatedly call after me by my name, do all of you together return him an answer for me. Moved by the affection all of you bear for me, do you accomplish this request of mine!--Hearing these words of Suka, all the points of the compass, all the forest, all the seas, all the rivers, and all the mountains, answered him from every side, saying,--We accept thy command, O regenerate one! It shall be as thou sayst! It is in this way that we answer the words spoken by the Rishi!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महामुने! नन्न प्रसाददिंद नीनु ई लोकदल्लि निन्न पुत्रन सदृशवाद छायॆयन्नु सर्वदा सर्वत्र काणुवॆ. अदु ऎंदू निन्न दृष्टिपथवन्नु बिट्टु होगुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 छायां स्वपुत्रसदृशीं सर्वतोऽनपगां सदा।  
@@ -863,6 +1024,11 @@ That foremost of all righteous men, Suka, addressing all of them, said these wor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! स्वयं भगवंत रुद्रनिंद संतविसल्पट्ट मुनियु ऎल्लॆल्लियू मगन छायॆयन्ने काणुत्ता परम मुददिंद आश्रमक्कॆ हिंदिरुगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -884,6 +1050,11 @@ That foremost of all righteous men, Suka, addressing all of them, said these wor
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! इगो नीनु केळिदंतॆ निनगॆ शुकन जन्म मत्तु गतिगळ कुरितु विस्तारवागि नानु हेळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति जन्म गतिश्चैव शुकस्य भरतर्षभ।  
@@ -903,6 +1074,11 @@ That foremost of all righteous men, Suka, addressing all of them, said these wor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! हिंदॆ नारदनु ननगॆ इदन्नु हेळिद्दनु. महायोगि व्यासनू कूड पदे पदे इदर कुरितु हेळुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -930,6 +1106,11 @@ That foremost of all righteous men, Suka, addressing all of them, said these wor
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मोक्षधर्मार्थसंहितवाद ई पुण्य इतिहासवन्नु शमपरनागि धारणॆमाडिदवनु परम गतियल्लि होगुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतिहासमिमं पुण्यं मोक्षधर्मोपसंहितम् ।  
@@ -939,6 +1120,11 @@ That foremost of all righteous men, Suka, addressing all of them, said these wor
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो पुरुष मोक्षधर्मसे युक्त इस परम पवित्र इतिहासको सुनकर या पढ़कर अपने हृदयमें धारण करेगा, वह शान्तिपरायण हो परमगति (मोक्ष) को प्राप्त होगा॥४२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि शुकोत्पतनसमाप्ति ऎन्नुव मुन्नूराइप्पत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

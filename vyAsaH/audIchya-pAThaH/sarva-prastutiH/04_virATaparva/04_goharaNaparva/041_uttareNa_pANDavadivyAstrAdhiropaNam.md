@@ -29,6 +29,11 @@ title_full = "041 उत्तरका अर्जुनके आदेशक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तरनु हेळिदनु: “ई मरक्कॆ ऒंदु मृतशरीरवन्नु कट्टलागिदॆयॆंदु केळिद्देनॆ. आद्दरिंद राजपुत्रनाद नानु अदन्नॆंतु कैयिंद मुट्टलि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन् वृक्षे किलोद्बद्धं नः श्रुतम्।  
@@ -68,6 +73,11 @@ title_full = "041 उत्तरका अर्जुनके आदेशक
 "Vrihannala said, 'Thou shalt, O king of kings, remain clean and unpolluted.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियनागि हुट्टिद, महाराजपुत्र, मंत्रयज्ञविद, सत्पुरुषनाद नानु हीगॆ शववन्नु मुट्टुवुदु सरियल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैवंविधं मया मुक्तमालब्धुं क्षत्रयोनिना।  
@@ -99,6 +109,11 @@ title_full = "041 उत्तरका अर्जुनके आदेशक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बृहन्नडे! मृतशरीरवन्नु नानु मुट्टिदरॆ शववाहकनंतॆ अशुचियाद नन्नॊडनॆ हेगॆ तानॆ नीनु व्यवहरिसीयॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्पृष्टवन्तं शरीरं मां शववाहमिवाशुचिम्।  
@@ -129,6 +144,11 @@ title_full = "041 उत्तरका अर्जुनके आदेशक
 Do not fear, there are only bows in this tree and not corpses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बृहन्नडॆयु हेळिदळु: “राजेंद्र! व्यवहरिसलु योग्यनू आगुवॆ; शुचियागियू उळियुवॆ. हॆदरबेड! इवु बिल्लुगळु. इल्लि मृतशरीरविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यवहार्यश्च राजेन्द्र शुचिश्चैव भविष्यसि।  
@@ -152,6 +172,11 @@ _बृहन्नलाने कहा—_ राजेन्द्र! त�
 <details><summary>Ganguli</summary>
 
 Heir to the king of the Matsyas, and born in a noble family, why should I, O prince, make thee do such a reproachable deed?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजपुत्र! मत्स्यराजन उत्तराधिकारियू उन्नत कुलदल्लि हुट्टिद दृढमनस्कनू आद निन्निंद नानु निंद्यवाद ई कार्यवन्नेकॆ माडिसलि?””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -192,6 +217,13 @@ Heir to the king of the Matsyas, and born in a noble family, why should I, O pri
 "Vaisampayana said, 'Thus addressed by Partha, Virata's son, decked in ear-rings, alighted from the car, and climbed up that Sami tree reluctantly. And staying on the car, Dhananjaya, that slayer of enemies, said, unto him, 'Speedily bring thou down those bows from the top of the tree. And cutting off their wrappings first and then the ropes with which they were tied, the prince beheld the Gandiva there along with four other bows. And as they were united, the splendour of those bows radiant as the sun, began to shine with great effulgence like unto that of the planets about the time of their rising.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पार्थनु हीगॆ हेळलु कुंडलधारि आ विराटपुत्रनु रथदिंदिळिदु विवशनागि शमीवृक्षवन्नु हत्तिदनु.
+
+शत्रुनाशक धनंजयनु रथदल्लि कुळितु “आ कट्टन्नु बेग बिच्चु!” ऎंदु आज्ञापिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स पार्थेन रथात् प्रस्कन्द्य कुण्डली।  
@@ -225,6 +257,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तरनु अंतॆये अवुगळ कट्टुगळन्नु सुत्तलू बिच्चि, अल्लि बेरॆ नाल्कु बिल्लुगळॊडनॆ इद्द गांडीववन्नु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +306,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And beholding the forms of those bows, so like unto sighing snakes, he become afflicted with fear and in a moment the bristles of his body stood on their ends.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कट्टन्नु कळचुत्तिरलु, सूर्यतेजस्सुगळन्नुळ्ळ आ बिल्लुगळ दिव्यप्रभॆ ग्रहगळ उदयकालद प्रभॆयंतॆ हॊम्मितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां विमुच्यमानानां धनुषामर्कवर्चसाम् ।  
@@ -294,6 +336,13 @@ And beholding the forms of those bows, so like unto sighing snakes, he become af
 <details><summary>Ganguli</summary>
 
 And touching those large bows of great splendour, Virata's son, O king, thus spake unto Arjuna!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विजृंभिसुव सर्पगळ रूपदंतह अवुगळ रूपवन्नु कंड अवनु क्षणमात्रदल्लि रोमांचनगॊंडु भयोद्विग्ननादनु.
+
+राजन्! हॊळॆहॊळॆयुत्तिरुव आ दॊड्ड बिल्लुगळन्नु उत्तरनु मुट्टि ई मातन्नाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

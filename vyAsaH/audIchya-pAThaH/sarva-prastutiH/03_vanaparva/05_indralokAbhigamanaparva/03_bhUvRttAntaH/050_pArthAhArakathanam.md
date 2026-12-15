@@ -14,6 +14,11 @@ title_full = "050 वनमें पाण्डवोंका आहार"
 
 वनमें पाण्डवोंका आहार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवर आहार-बेटॆगळ कुरितु वर्णनॆ (1-12).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "050 वनमें पाण्डवोंका आहार"
 <details><summary>Ganguli</summary>
 
 Janamejaya said, "Having sent the heroic sons of Pandu into exile, these lamentations, O Muni, of Dhritarashtra were perfectly futile.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “मुने! वीर पांडवरॆल्लरन्नू हॊरहाकिद नंतर राज धृतराष्ट्रनु ई रीति शोकिसुवुदु निरर्थकवागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ Why did the king permit his foolish son Duryodhana to thus incense those mighty 
 Vaisampayana said, "Those bulls among men, collecting the produce of the wilderness and killing the deer with pure arrows, first dedicated a portion of the food to the Brahmanas, and themselves are the rest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न अल्पचेतस मग दुर्योधननिगोस्कर राजनु महारथि पांडुपुत्ररन्नु हेगॆ कॆरळिसिदनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं च राजा पुत्रं तमुपेक्षेताल्पचेतसम्।  
@@ -91,6 +106,11 @@ Vaisampayana said, "Those bulls among men, collecting the produce of the wildern
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वनदल्लि पांडुपुत्ररु यावरीतिय आहारवन्नु सेविसुत्तिद्दरु? वनपदार्थगळन्नु सेविसुत्तिद्दरे अथवा कृषिमाडि बॆळॆद आहारवन्नु सेविसुत्तिद्दरे? इदन्नु नीनु हेळबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +153,11 @@ Vaisampayana said, "Those bulls among men, collecting the produce of the wildern
 For, O king, while those heroes wielding large bows lived in the woods, they were followed by Brahmanas of both classes, viz., those worshipping with fire and those worshipping without it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “शुद्धबाणगळिंद वन्य मृगगळन्नु बेटॆयाडि अदन्नु मॊदलु ब्राह्मणरिगॆ बडिसि नंतर आ पुरुषर्षभरु सेविसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वानेयांश्च मृगांश्चैव शुद्धैर्बाणैर्निपातितान् ।  
@@ -164,6 +189,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ शूर महेष्वासरु वनदल्लि वासिसुवाग अग्नियन्नु हॊंदिद्द मत्तु अग्नियन्नु हॊंदिरद ब्राह्मणरु अवरन्नु अनुसरिसि होगिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -201,6 +231,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पु�
 And there were ten thousand illustrious Snataka Brahmanas, all conversant with the means of salvation, whom Yudhishthira supported in the woods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरन आश्रयदल्लि मोक्षद हत्तु बगॆगळन्नू तिळिदिद्द सहस्रारु महात्म स्नातक ब्राह्मणरु इद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणानां सहस्राणि स्नातकानां महात्मनाम्।  
@@ -232,6 +267,11 @@ And there were ten thousand illustrious Snataka Brahmanas, all conversant with t
 And killing with arrows Rurus and the black deer and other kinds of clean animals of the wilderness, he gave them unto those Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रुरु, कृष्णमृग, मत्तु आहारक्कॆ अनुगुणवाद इतर वन्यप्राणिगळन्नु बाणगळिंद बेटॆयाडि, विधिवत्तागि ब्राह्मणरिगॆ नीडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुरून् कृष्णमृगांश्चैव मेध्यांश्चान्यान्‌ वनेचरान्।  
@@ -260,6 +300,11 @@ And killing with arrows Rurus and the black deer and other kinds of clean animal
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरल्लि ऒब्बनू विवर्णनादवनु, रोगहॊंदिदवनु, बडकलागि अथवा दुर्बलनागि, दीननागि अथवा भीतनागि इरुव मनुष्यनु काणुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तत्र कश्चिद् दुर्वर्णो व्याधितो वापि दृश्यते।  
@@ -285,6 +330,11 @@ And killing with arrows Rurus and the black deer and other kinds of clean animal
 And no one that lived with Yudhishthira looked pale or ill, or was lean or weak, or was melancholy or terrified. And the chief of the Kurus--the virtuous king Yudhishthira--maintained his brothers as if they were his sons, and his relatives as if they were his uterine brothers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरवश्रेष्ठ धर्मराज युधिष्ठिरनु अवरन्नु प्रियपुत्ररंतॆ, बंधुगळंतॆ, सहोदर तम्मंदिरंतॆ पोषिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रानिव प्रियान् भ्रातॄञ्ज्ञातीनिव सहोदरान्।  
@@ -308,6 +358,11 @@ And no one that lived with Yudhishthira looked pale or ill, or was lean or weak,
 <details><summary>Ganguli</summary>
 
 And Draupadi of pure fame fed her husbands and the Brahmanas, as if she was their mother; and last of all took her food herself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तायियंतॆ यशस्विनी द्रौपदियु मॊदलु ऎल्ल ब्राह्मणरिगू, गंडंदिरिगू बडिसि नंतर उळिद आहारवन्नु सेविसुत्तिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -340,6 +395,11 @@ And Draupadi of pure fame fed her husbands and the Brahmanas, as if she was thei
 <details><summary>Ganguli</summary>
 
 And the king himself wending towards the east, and Bhima, towards the south, and the twins, towards the west and the north, daily killed with bow in hand the deer of the forest, for the sake of meat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु पूर्वदल्लि, भीमसेननु दक्षिणदल्लि, यमळरु पश्चिम मत्तु उत्तर दिक्कुगळल्लि तम्म धनुस्सुगळन्नु हिडिदु नित्यवू मृगगळन्नु मांसक्कागि बेटॆयाडुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -377,6 +437,11 @@ And the king himself wending towards the east, and Bhima, towards the south, and
 And it was that the Pandavas lived for five years in the woods of Kamyaka, in anxiety at the absence of Arjuna, and engaged all the while in study and prayers and sacrifices."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अवरु काम्यक वनदल्लि अर्जुननिल्लदे उत्साहहीनरागि वासिसि, अध्ययन, जप मत्तु होमगळल्लि ऐदु वर्षगळन्नु कळॆदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तेषां वसतां काम्यके वै  
@@ -388,6 +453,11 @@ And it was that the Pandavas lived for five years in the woods of Kamyaka, in an
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार काम्यकवनमें अर्जुनसे वियुक्त एवं उनके लिये उत्कण्ठित होकर निवास करनेवाले पाण्डवोंके पाँच वर्ष व्यतीत हो गये। इतने समयतक उनका स्वाध्याय, जप और होम सदा पूर्ववत् चलता रहा॥१२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि पार्थाहारकथनवॆंब नल्वत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

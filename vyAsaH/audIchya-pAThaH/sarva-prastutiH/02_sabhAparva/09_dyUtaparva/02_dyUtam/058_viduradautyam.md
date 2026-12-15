@@ -28,6 +28,11 @@ title_full = "058 विदुर और युधिष्ठिरकी ब�
 
 विदुर और युधिष्ठिरकी बातचीत तथा युधिष्ठिरका हस्तिनापुरमें जाकर सबसे मिलना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विदुरनु इंद्रप्रस्थक्कॆ होगि युधिष्ठिरनिगॆ धृतराष्ट्रन आह्वानवन्नु नीडुवुदु (1-10). “ननगिष्टविदॆ ऎंदु नानु होगलु बयसुत्तिल्ल. आदरॆ इदु राज धृतराष्ट्रन शासनवॆंदु जूजाडलु होगुत्तेनॆ” ऎंदु हेळि युधिष्ठिरनु तम्मंदिरु मत्तु द्रौपदियॊडनॆ हस्तिनापुरवन्नु सेरिद्दुदु (11-37).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -48,6 +53,11 @@ title_full = "058 विदुर और युधिष्ठिरकी ब�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said,--"Vidura then, thus commanded against his will by king Dhritarashtra, set out, with the help of horses of high mettle and endued with great speed and strength, and quiet and patient, for the abode of the wise sons of Pandu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राज धृतराष्ट्रनिंद बलवंतवागि नियुक्तनाद विदुरनु मनीषि पांडवर वासस्थळक्कॆ महावेगवन्नुळ्ळ चॆन्नागि पळगिद बलशालि उदार अश्वगळॊंदिगॆ हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -76,6 +86,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दारियन्नु जिगिदु दाटि नृपतिय पुरवन्नु तलुपि आ महाबुद्धियु द्विजरन्नु गौरविसुत्ता प्रवेशिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -111,6 +126,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Possessed of great intelligence, Vidura proceeded by the way leading to the capital of the Pandavas. And having arrived at the city of king Yudhishthira, he entered it and proceeded towards the palace, worshipped by numberless Brahmanas. And coming to the palace which was even like unto the mansion of Kuvera himself, the virtuous Vidura approached Yudhishthira, the son of Dharma. Then the illustrious Ajamida devoted to truth and having no enemy on earth, reverentially saluted Vidura, and asked him about Dhritarashtra and his sons. And Yudhishthira said, "O Kshatta, thy mind seemeth to be cheerless. Dost thou come here in happiness and peace? The sons of Dhritarashtra, I hope, are obedient to their old father. The people also, I hope, are obedient to Dhritarashtra's rule.'
 
 "Vidura said,--'The illustrious king, with his sons, is well and happy, and surrounded by his relatives he reigneth even like Indra himself. The king is happy with his sons who are all obedient to him and hath no grief. The illustrious monarch is bent on his own aggrandisement. The king of the Kurus hath commanded me to enquire after thy peace and prosperity, and to ask thee to repair to Hastinapore with thy brothers and to say, after beholding king Dhritarashtra's newly erected palace, whether that one is equal to thy own.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुबेरन भवनदंतिद्द राजगृहवन्नु सेरि आ धर्मात्मनु धर्मपुत्र युधिष्ठिरन बळिसारिदनु.
+
+सत्यधृति महात्म राज अजातशत्रुवु विदुरनन्नु यथावत्तागि पूजापूर्वकवागि स्वागतिसिदनु. नंतर आजमीढनु पुत्रसमेत धृतराष्ट्रन कुरितु प्रश्निसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -157,6 +179,11 @@ Possessed of great intelligence, Vidura proceeded by the way leading to the capi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “क्षत्त! निन्न मनस्सिनल्लि संतोषवन्नु काणुत्तिल्ल. नीनु कुशलवागि बंदिद्दीया? मक्कळु तम्म हिरियरन्नु अनुसरिसुत्तिद्दारॆये? प्रजॆगळु अवन आडळितवन्नु अनुसरिसुत्तिद्दारॆये?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विज्ञायते ते मनसोऽप्रहर्षः  
@@ -194,6 +221,11 @@ _युधिष्ठिर बोले—_ विदुरजी! आपक�
 <details><summary>Ganguli</summary>
 
 Repairing thither, O son of Pritha, with thy brothers, enjoy ye in that mansion and sit to a friendly match at dice. We shall be glad if thou goest, as the Kurus have already arrived there. And thou wilt see there those gamblers and cheats that the illustrious king Dhritarashtra hath already brought thither. It is for this, O king, that I have come hither.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “महात्म राजनु तन्न पुत्ररॊंदिगॆ कुशलनागिद्दानॆ. तन्न इंद्रसमान कुटुंबदवरिंद सुत्तुवरॆयल्पट्टिद्दानॆ. राजन्! तन्न विनीत पुत्रगणगळिंद प्रीतनागि विशोकनागि दृढात्मनागि संतोषदिंदिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -236,6 +268,13 @@ _विदुरने कहा—_ राजन्! इन्द्रके �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ कुरुराजनु निन्न कुशल मत्तु अभिवृद्धियन्नु केळिद नंतर निनगॆ ई रीति हेळिद्दानॆ: “पुत्र! निन्नल्लिरुवुदर हागे तोरुत्तिरुव ई सभॆयन्नु निन्न सहोदरर सहित बंदु नोडु.
+
+पार्थ! निन्न भ्रातृगळ सहित इल्लिगॆ बंदु सेरु. स्नेहपर जूजाडोण! रमिसोण. सर्व कुरुगळू इल्लिगॆ बंदु सेरिद्दारॆ. नीनू कूड बंदु सेरिदरॆ ननगॆ संतोषवागुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं तु त्वां कुरुराजोऽभ्युवाच  
@@ -276,6 +315,11 @@ _विदुरने कहा—_ राजन्! इन्द्रके �
 Let the king's command be approved by thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म राज धृतराष्ट्रनु आटगाररन्नु नेमिसिद्दानॆ. आटगाररॆल्ल सेरिरुवुदन्नु नीनु अल्लि नोडबहुदु. नृपते! ई संदेशवन्नु तंदु बंदिद्देनॆ. अदन्नु स्वीकरिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुरोदरा विहिता ये तु तत्र  
@@ -313,6 +357,11 @@ Let the king's command be approved by thee.
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said,--'O Kshatta, if we sit to a match at dice, we may quarrel.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “क्षत्त! द्यूतदल्लि कलहवागुत्तदॆ ऎन्नुवुदु तिळिदिल्लवे? इदन्नु तिळिद यारुतानॆ द्यूतवन्नु इष्टपडुत्तानॆ? नीनादरू सरियादुदेनॆंदु अभिप्रायपडुत्तीयॆ? नावॆल्लरू निन्न मातुगळंतॆये नडॆदुकॊळ्ळुत्तेवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -355,6 +404,11 @@ _युधिष्ठिरने पूछा—_ विदुरजी! ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “द्यूतवु अनर्थद मूल ऎन्नुवुदन्नु नानु तिळिदिद्देनॆ. इदन्नु तडॆयलु नानु प्रयत्नवन्नू माडिरुत्तेनॆ. आदरॆ राजनु नन्नन्नु निन्न समक्षमदल्लि कळुहिसिद्दानॆ. इदन्नु केळि तिळिद नीनु श्रेयस्सु यावुदरल्लियो अदन्नु माडु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +460,11 @@ What man is there, who knowing all this, will consent to gamble? What dost thou 
 "Yudhishthira said,--'Besides the sons of Dhritarashtra what other dishonest gamblers are there ready for play? Tell us, O Vidura, who they are and with whom we shall have to play, staking hundreds upon hundreds of our possessions.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “राज धृतराष्ट्रन पुत्रर हॊरतागि इन्नु यारु यारु अल्लि जूजाडुत्तारॆ? विदुर! निन्नल्लि केळुत्तिद्देनॆ हेळु. अल्लि सेरिरुव नूररल्लि नावु यारॊंदिगॆ जूजाडुत्तेवॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 के तत्रान्ये कितवा दीव्यमाना  
@@ -443,6 +502,11 @@ _युधिष्ठिरने पूछा—_ विदुरजी! व�
 <details><summary>Ganguli</summary>
 
 "Vidura said,--'O monarch, Sakuni, the king of Gandhara, an adept at dice, having great skill of hand and desperate in stakes, Vivingati, king Chitrasena, Satyavrata, Purumitra and Jaya, these, O king, are there.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “विशांपते! अक्षवन्नु तिळिद कैकुशलतॆयिरुव अतियागि जूजाडुव गांधारराज शकुनि, राज विविंशति, राज चित्रसेन, सत्यव्रत, पुरुमित्र मत्तु जय.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -484,6 +548,11 @@ _विदुरने कहा—_ राजन्! वहाँ गान्�
 "Yudhishthira said,--'It would seem then that some of the most desperate and terrible gamblers always depending upon deceit are there. This whole universe, however, is at the will of its Maker, under the control of fate. It is not free.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “महा भयंकर आटगाररु मत्तु मायॆयन्नु बळसि द्यूतवाडुववरॆल्ल अल्लि सेरिद्दारॆ. आदरॆ इवॆल्लवू दातारन कल्पनॆय वशदल्लिवॆ. आदुदरिंद नानु ई जूजुकोररॊंदिगॆ आडुवुदन्नु निराकरिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाभयाः कितवाः संनिविष्टा  
@@ -523,6 +592,11 @@ _युधिष्ठिर बोले—_ तब तो वहाँ बड�
 O learned one, I do not desire, at the command of king Dhritarashtra to engage myself in gambling. The father always wisheth to benefit his son. Thou art our master, O Vidura. Tell me what is proper for us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कवे! ननगिष्टविदॆ ऎंदु नानु होगलु बयसुत्तिल्ल. आदरॆ इदु राज धृतराष्ट्रन शासनवॆंदु जूजाडलु होगुत्तेनॆ. पुत्रनु सदा तंदॆय इष्टदंतॆ नडॆदुकॊळ्ळुत्तानॆ. आदुदरिंद विदुर! नीनु ननगॆ हेळिद हागॆ माडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं राज्ञो धृतराष्ट्रस्य शासना-  
@@ -555,6 +629,11 @@ O learned one, I do not desire, at the command of king Dhritarashtra to engage m
 <details><summary>Ganguli</summary>
 
 Unwilling as I am to gamble, I will not do so, if the wicked Sakuni doth not summon me to it in the Sabha?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शकुनियॊडनॆ जूजाडलू नानु तिरस्करिसुवुदिल्ल. इल्लदिद्दरॆ अवनु नन्नन्नु सभॆयल्लि क्रूरवागि द्यूतक्कॆ आह्वानिसुत्तानॆ. ऒम्मॆ आह्वानितनादरॆ नानु ऎंदू हिंजरियलारॆ. याकॆंदरॆ इदु नन्न शाश्वत व्रतवागिदॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -591,6 +670,11 @@ Unwilling as I am to gamble, I will not do so, if the wicked Sakuni doth not sum
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई रीति विदुरनिगॆ हेळिद धर्मराजनु सर्वरिगू बेगनॆ हॊरडुवंतॆ आज्ञापिसि, कुदुरॆगळन्नेरि सेनॆ मत्तु अनुयायिगळॊंदिगॆ, द्रौपदिय मुंदाळत्वदल्लि स्त्रीयरॊंदिगॆ हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा विदुरं धर्मराजः  
@@ -623,6 +707,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“तीक्ष्ण प्रकाशवु कण्णिन दृष्टियन्नु हेगो हागॆ दैववु प्रज्ञॆयन्नु कसिदुकॊळ्ळुत्तदॆ. धातुपाशगळ वशदल्लि सिलुकिद नरनु अदरंतॆये नडॆदुकॊळ्ळुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवं हि प्रज्ञां मुष्णाति चक्षुस्तेज इवापतत्।  
@@ -648,6 +737,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळुत्ता अह्वानवन्नु सहिसलारदे क्षत्तन सहित अरिंदम पार्थ राज युधिष्ठिरनु हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा प्रययौ राजा सह क्षत्रा युधिष्ठिरः।  
@@ -672,6 +766,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बाह्लीकनु नीडिद्द रथवन्नु एरि परिचारकरिंद सुत्तुवरॆयल्पट्टु भ्रातृगळ सहित पांडव पार्थनु प्रयाणिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -702,6 +801,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरन्नु मुंदिरिसिकॊंडु, राजश्रीयिंद बॆळगुत्ता धृतराष्ट्रन आमंत्रण मत्तु काल प्रचोदनॆगॆ सिलुकि प्रयाणिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1124,6 +1228,11 @@ And that slayer of hostile heroes, the son of Pandu and Pritha, riding upon the 
 And the king, blazing as it were with royal splendour, with Brahmanas walking before him, set out from his city, summoned by Dhritarashtra and impelled by what hath been ordained by Kala (Time). And arriving at Hastinapore he went to the palace of Dhritarashtra. And going there, the son of Pandu approached the king. And the exalted one then approached Bhishma and Drona and Karna, and Kripa, and the son of Drona, and embraced and was embraced by them all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हस्तिनापुरक्कॆ होगि धृतराष्ट्रन मनॆयन्नु तलुपिदनु मत्तु धर्मात्म पांडवनु धृतराष्ट्रनन्नु भेटि माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रेण चाहूतः कालस्य समयेन च ॥ २१ ॥  
@@ -1167,6 +1276,11 @@ And the king, blazing as it were with royal splendour, with Brahmanas walking be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये आ विभुवु द्रोण, भीष्म, कर्ण, कृप, मत्तु द्रौणियॊंदिगॆ यथावत्तागि भेटियादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा भीष्मेण द्रोणेन कर्णेन च कृपेण च।  
@@ -1198,6 +1312,15 @@ And the king, blazing as it were with royal splendour, with Brahmanas walking be
 <details><summary>Ganguli</summary>
 
 And the mighty-armed one, endued with great prowess, then approached Somadatta, and then Duryodhana and Salya, and the son of Suvala, and those other kings also that had arrived there before him. The king then went to the brave Dusshasana and then to all his (other) brothers and then to Jayadratha and next to all the Kurus one after another. And the mighty-armed one, then surrounded by all his brothers, entered the apartment of the wise king Dhritarashtra. And then Yudhishthira beheld the reverend Gandhari, ever obedient to her lord, and surrounded by her daughters-in-law like Rohini by the stars. And saluting Gandhari and blessed by her in return, the king then beheld his old uncle, that illustrious monarch whose wisdom was his eye. King Dhritarashtra then, O monarch, smelt his head as also the heads of those four other princes of the Kuru race, viz., the sons of Pandu with Bhimasena as their eldest. And, O king, beholding--the handsome Pandava those tigers among men, all the Kurus became exceedingly glad.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वीर्यवंत आ महाबाहुवु सोमदत्तनन्नू, दुर्योधननन्नू, शल्यनन्नू, सौबलनन्नू मत्तु मॊदले अल्लिगॆ बंदु सेरिद्द इतर राजरन्नू, जयद्रथनन्नू, मत्तु सर्व कुरुगळन्नू बेटियादनु.
+
+सर्व महाबाहु भ्रातृगळिंद परिवृतनागि अवनु धीमंत राज धृतराष्ट्रन मनॆयन्नु प्रवेशिसिदनु.
+
+अल्लि अवनु तारॆगळिंद शाश्वतवागि सुत्तुवरॆयल्पट्ट रोहिणियंतॆ तन्न अत्तिगॆयवरिंद सुत्तुवरॆयल्पट्ट पतिय अनुव्रतॆ देवि गांधारियन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1241,6 +1364,11 @@ And the mighty-armed one, endued with great prowess, then approached Somadatta, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गांधारियन्नु अभिवंदिसि, अवळिंद प्रतिनंदितरागि अवरु प्रज्ञाचक्षु ईश्वर वृद्ध तंदॆयन्नु कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददर्श पितरं वृद्धं प्रज्ञाचक्षुषमीश्वरम् ॥ २९ ॥
@@ -1270,6 +1398,11 @@ And the mighty-armed one, endued with great prowess, then approached Somadatta, 
 And commanded by the king, the Pandavas then retired to the chambers allotted to them and which were all furnished with jewels and gems.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! राजनु भीमसेननन्नु मॊदलु माडि आ नाल्कु कौरवनंदनर नॆत्तियन्नु आघ्राणिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञा मूर्धन्युपाघ्रातास्ते च कौरवनन्दनाः।  
@@ -1294,6 +1427,11 @@ And commanded by the king, the Pandavas then retired to the chambers allotted to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! प्रियदर्शन पुरुषव्याघ्र पांडवरन्नु नोडिद कौरवरन्नु हर्षवे आवरिसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1326,6 +1464,13 @@ And commanded by the king, the Pandavas then retired to the chambers allotted to
 <details><summary>Ganguli</summary>
 
 And when they had retired into the chambers, the women of Dhritarashtra's household with Dussala taking the lead visited them. And the daughters-in-law of Dhritarashtra beholding the blazing and splendid beauty and prosperity of Yajnaseni, became cheerless and filled with jealousy. And those tigers among men, having conversed with the ladies went through their daily physical exercises and then performed the religious rites of the day.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिंद अनुज्ञॆयन्नु पडॆदु रत्नगळिंद अलंकृतवाद तम्म मनॆयन्नु प्रवेशिसिदाग प्रमुख स्त्रीयरु द्रौपदियन्नु काणलु बंदरु.
+
+प्रज्वलिसुत्तिरुव याज्ञसेनॆय संपत्तन्नु नोडि धृतराष्ट्रन सॊसॆयरु अष्टॊंदु संतोष पडलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1369,6 +1514,11 @@ And when they had retired into the chambers, the women of Dhritarashtra's househ
 <details><summary>Ganguli</summary>
 
 And having finished their daily devotions, they decked their persons with sandal paste of the most fragrant kind. And desiring to secure good luck and prosperity they caused (by gifts) the Brahmanas to utter benedictions. And then eating food that was of the best taste they retired to their chambers for the night.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ पुरुषव्याघ्र कुरुनंदनरु स्त्रीयरॊंदिगॆ मातनाडि व्यायामवे मॊदलाद प्रतियॊंदु दिनकार्यगळन्नू माडि स्नानमाडि, दिव्यचंदनवन्नु ऎल्लॆडॆ लेपिसिकॊंडु, कल्याणमनस्कराद ब्राह्मणरिंद स्वस्तिवाचनगळन्नु केळि, मनस्सु तृप्तियागुव भोजनवन्नु माडि, तावु उळियुव स्थळक्कॆ हिंदिरुगि, नारियरिंद गीतॆगळन्नु केळि, मलगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1428,6 +1578,11 @@ And those bulls among the Kurus then were put to sleep with music by handsome fe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रतिक्रीडॆगैदु रात्रिय निद्दॆयन्नु माडि विश्रांतिगॊंड अवरन्नु स्तुतिगळिंद ऎब्बिसलायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जगाम तेषां सा रात्रिः पुण्या रतिविहारिणाम्।  
@@ -1458,6 +1613,11 @@ And those bulls among the Kurus then were put to sleep with music by handsome fe
 And waked by the bards with sweet music, they rose from their beds, and having passed the night thus in happiness, they rose at dawn and having gone through the usual rites, they entered into the assembly house and were saluted by those that were ready there for gambling."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुखवागि रात्रियन्नु कळॆद अवरॆल्लरू आह्नीकवन्नु मुगिसि जूजाडुववरिंद तुंबिद्द रम्य सभॆयन्नु प्रवेशिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखोषितास्ते रजनीं प्रातः सर्वे कृताह्निकाः।  
@@ -1467,6 +1627,11 @@ And waked by the bards with sweet music, they rose from their beds, and having p
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार सुखपूर्वक रात बिताकर वे प्रातःकाल उठे और संध्योपासनादि नित्यकर्म करनेके अनन्तर उस रमणीय सभामें गये। वहाँ जुआरियोंने उनका अभिनन्दन किया॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि द्यूतपर्वदल्लि युधिष्ठिरसभागमन ऎन्नुव ऐवत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

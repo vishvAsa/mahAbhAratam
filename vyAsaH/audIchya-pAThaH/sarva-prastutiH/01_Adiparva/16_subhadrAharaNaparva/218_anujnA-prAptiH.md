@@ -23,6 +23,11 @@ title_full = "218 रैवतक पर्वतके उत्सवमें
 
 रैवतक पर्वतके उत्सवमें अर्जुनका सुभद्रापर आसक्त होना और श्रीकृष्ण तथा युधिष्ठिरकी अनुमतिसे उसे हर ले जानेका निश्चय करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+रैवतकगिरिय उत्सवदल्लि सुभद्रॆयन्नु नोडि अर्जुननु मोहिसि, अवळन्नु पडॆयुव उपायवन्नु कृष्णनल्लि केळुवुदु (1-20). अवळन्नु कद्दुकॊंडु होगॆंदु कृष्णनु सलहॆनीडलु, अर्जुननु अदक्कॆ युधिष्ठिरन अनुमतियन्नु पडॆदिद्दुदु (21-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -43,6 +48,13 @@ title_full = "218 रैवतक पर्वतके उत्सवमें
 (Subhadra-harana Parva)
 
 "Vaisampayana said, 'O best of monarchs, within a few days after this, there commenced on the Raivataka mountain, a grand festival of the Vrishnis and the Andhakas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नृप! कॆलवु दिनगळ नंतर वृष्णि मत्तु अंधकरु अदे रैवतक गिरियल्लि ऒंदु महा उत्सववन्नु नॆरवेरिसिदरु. [^bmr_01_211_211_1]
+
+[^bmr_01_211_211_1]: श्रीमद्भागवतद दशम स्कंदद ८६नॆय अध्यायदल्लि बरुव सुभद्रा विवाह प्रसंगवु महाभारतद ई पर्वदल्लि इरुवुदक्किंत स्वल्प बेरॆयदागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -75,6 +87,11 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 At the mountain-festival of the Bhojas, the Vrishnis and the Andhakas, the heroes of those tribes began to give away much wealth unto Brahmanas by thousands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर भोजरु, वृष्णिगळु मत्तु अंधकरु आ महागिरियल्लि सहस्रारु ब्राह्मणरिगॆ दानवन्नित्तरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र दानं ददुर्वीरा ब्राह्मणेभ्यः सहस्रशः।  
@@ -105,6 +122,11 @@ At the mountain-festival of the Bhojas, the Vrishnis and the Andhakas, the heroe
 The region around that hill, O king was adorned with many a mansion decked with gems and many an artificial tree of gaudy hue. The musicians struck up in concert and the dancers began to dance and the vocalists to sing.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ गिरिय सुत्तल प्रदेशवु रत्नचित्रगळिंद कूडिद प्रासादगळिंद मत्तु ऎल्लॆडॆयू दीपवृक्षगळिंद शोभितवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रासादै रत्नचित्रैश्च गिरेस्तस्य समन्ततः।  
@@ -131,6 +153,11 @@ The region around that hill, O king was adorned with many a mansion decked with 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि वादकरु तम्म वाद्यगळन्नु नुडिसुत्तिद्दरु, नर्तकरु नर्तिसुत्तिद्दरु मत्तु गायकरु गायन हाडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वादित्राणि च तत्रान्ये वादकाः समवादयन्।  
@@ -154,6 +181,11 @@ The region around that hill, O king was adorned with many a mansion decked with 
 <details><summary>Ganguli</summary>
 
 And the youth of the Vrishni race, endued with great energy, adorned with every ornament, and riding in their gold-decked cars, looked extremely handsome.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुमहौजस वृष्णि कुमाररु अलंकृतरागि तम्म तम्म वाहनगळ मेलॆ कुळितु बंगारद कडगगळन्नु हाकिकॊंडु ऎल्ल कडॆ ओडाडुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -186,6 +218,13 @@ And the youth of the Vrishni race, endued with great energy, adorned with every 
 <details><summary>Ganguli</summary>
 
 The citizens, some on foot and some in excellent cars, with their wives and followers were there by hundreds and thousands. And there was the lord Haladhara (Valarama), roving at will, hilarious with drink, accompanied by (his wife) Revati, and followed by many musicians and vocalists.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पौररु तम्म पत्नियरु मत्तु अनुचररॊंदिगॆ नूरारु सहस्रारु संख्यॆगळल्लि नडॆयुत्त अथवा वाहनगळल्लि हॊरबंदिद्दरु.
+
+भारत! अल्लि संगीतगाररु हिंबालिसिबरुत्तिरलु ऎत्तरवागिद्द प्रभु हलधरनु कुडिदु मत्तनागि रेवतिय सहित तिरुगाडुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -233,6 +272,11 @@ The citizens, some on foot and some in excellent cars, with their wives and foll
 There came Ugrasena also, the powerful king of he Vrishni race, accompanied by his thousand wives and followed by sweet singers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि वृष्णिगळ राज प्रतापवान् उग्रसेननू तन्न सहस्र पत्नियरॊंदिगॆ गंधर्वरिंद रंजिसिकॊळ्ळुत्ता इद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव राजा वृष्णीनामुग्रसेनः प्रतापवान्।  
@@ -256,6 +300,11 @@ There came Ugrasena also, the powerful king of he Vrishni race, accompanied by h
 <details><summary>Ganguli</summary>
 
 And Raukmineya and Shamva also, ever furious in battle, roved there, excited with drink and adorned with floral wreaths of great beauty and with costly attires, and disported themselves like a pair of celestials.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दिव्यमालांबरगळन्नु धरिसि कुडिद अमलिनल्लि समरदुर्मदरागिद्द रौक्मिणेय-सांबरिब्बरू अमलिनल्लि अमररंतॆ विहरिसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -285,6 +334,11 @@ And Raukmineya and Shamva also, ever furious in battle, roved there, excited wit
 <details><summary>Ganguli</summary>
 
 And Akrura and Sarana and Gada, and Vabhru, and Nisatha, and Charudeshna, and Prithu, Viprithu, and Satyaka, and Satyaki, and Bhangakara, and Maharava, and Hardikya, and Uddhava, and many others whose names are not given, accompanied by their wives that followed by bands of singers, adorned that mountain-festival.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अक्रूर, सारण, गद, भानु, विडूरथ, निशठ, चारुदेष्ण, पृथु, विपृथु, सत्यक, सात्यकि, भंगकार, सहाचर, हार्दिक्य कृतवर्म मत्तु इन्नू इतररु यार हॆसरन्नु हेळलिल्ल ऎल्लरू तम्म तम्म स्त्रीयरु मत्तु गायकरिंद सुत्तुवरॆयल्पट्टु रैतकदल्लि नडॆयुत्तिद्द आ उत्सवद शोभॆयन्नु हॆच्चिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -319,6 +373,11 @@ And Akrura and Sarana and Gada, and Vabhru, and Nisatha, and Charudeshna, and Pr
 <details><summary>Ganguli</summary>
 
 When that delightful festival of immense grandeur commenced, Vasudeva and Partha went about, together, beholding everything around.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महाशुभ कोलाहलवु नडॆयुत्तिरलु वासुदेव मत्तु पार्थरु ऒट्टिगे नडॆयुत्तिद्दरु मत्तु अल्लि नडॆयुत्तिरुवाग अलंकृतळागि सखिगळ मध्यदल्लिद्द वसुदेवन सुंदर मगळु भद्रॆयन्नु नोडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -371,6 +430,11 @@ While wandering there, they saw the handsome daughter of Vasudeva, Bhadra by nam
 As soon as Arjuna beheld her he was possessed by the god of desire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळन्नु नोडिदॊडनॆये अर्जुननु अवळल्लि अनुरक्तनादनु. पार्थनु अवळल्लिये एकाग्रमनस्कनागिद्दुदन्नु कृष्णनु गमनिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्‌वैव तामर्जुनस्य कन्दर्पः समजायत।  
@@ -394,6 +458,11 @@ As soon as Arjuna beheld her he was possessed by the god of desire.
 <details><summary>Ganguli</summary>
 
 Then, O Bharata, that tiger among men, Krishna, observing Partha contemplate her with absorbed attention, said with a smile, 'How is this? Can the heart of one that rangeth the woods be agitated by the god of desire?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आग पुष्कराक्षनु नगुत्ता हेळिदनु: “वनचरन मनस्सु कामदिंद एरु पेरागुत्तिदॆये?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -420,6 +489,11 @@ Then, O Bharata, that tiger among men, Krishna, observing Partha contemplate her
 <details><summary>Ganguli</summary>
 
 This is my sister, O Partha, and the uterine sister of Sarana. Blest be thou, her name is Bhadra and she is the favourite daughter of my father. Tell me if thy heart is fixed upon her, for I shall then speak to my father myself.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! निनगॆ मंगळवागलि! अवळु सारणन सहोदरि मत्तु नन्न तंगि. सुभद्रा ऎंब हॆसरिनवळु. नन्न तंदॆय हिरिय मगळु. निन्न मनस्सु अवळल्लिदॆ ऎंदादरॆ स्वयं नाने तंदॆयल्लि मातनाडुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -460,6 +534,11 @@ This is my sister, O Partha, and the uterine sister of Sarana. Blest be thou, he
 "Arjuna answered, 'She is Vasudeva's daughter and Vasudeva's (Krishna) sister; endued with so much beauty, whom can she not fascinate? If this thy sister, this maid of the Vrishni race, becometh my wife, truly may I win prosperity in everything.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “रूपसंपन्नळाद ई वसुदेवन मगळु मत्तु वासुदेवन तंगियन्नु यारु ताने मोहिसुवुदिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुहिता वसुदेवस्य वासुदेवस्य च स्वसा।  
@@ -479,6 +558,11 @@ _अर्जुनने कहा—_ यह वसुदेवजीकी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न तंगि वार्ष्णेयियु नन्न महिषियागुत्ताळॆंदरॆ नानु ऎल्ल ऒळ्ळॆय कॆलसगळन्नू माडिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -508,6 +592,11 @@ _अर्जुनने कहा—_ यह वसुदेवजीकी �
 <details><summary>Ganguli</summary>
 
 Tell me, O Janardana, by what means I may obtain her. To get her I will achieve anything that is achievable by man.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! अवळन्नु पडॆयुव उपायवेनु हेळु. मनुष्यनिंद साध्यवागुव ऎल्लवन्नू माडुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -551,6 +640,11 @@ Tell me, O Janardana, by what means I may obtain her. To get her I will achieve 
 "Vasudeva answered, 'O bull amongst men, self-choice hath been ordained for the marriage of Kshatriyas. But that is doubtful (in its consequences), O Partha, as we do not know this girl's temper and disposition.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “पुरुषर्षभ! पार्थ! स्वयंवरवे क्षत्रियर विवाह. आदरॆ अदु संशययुक्तवादुदु एकॆंदरॆ अदर फलितांशवु भावनॆगळ मेलॆ अवलंबिसिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयंवरः क्षत्रियाणां विवाहः पुरुषर्षभ।  
@@ -586,6 +680,11 @@ _भगवान् श्रीकृष्ण बोले—_ नरश्र
 In the case of Kshatriyas that are brave, a forcible abduction for purposes of marriage is applauded, as the learned have said.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलवंतागि कद्दुकॊंडु होगुवुदू शूर क्षत्रियर विवाहवागबहुदु ऎंदु धर्मविदरु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसह्य हरणं चापि क्षत्रियाणां प्रशस्यते।  
@@ -609,6 +708,11 @@ In the case of Kshatriyas that are brave, a forcible abduction for purposes of m
 <details><summary>Ganguli</summary>
 
 Therefore O Arjuna, carry away this my beautiful sister by force, for who knows what she may do at a self-choice.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुन! नन्न तंगि कल्याणियन्नु कद्दुकॊंडु होगु. स्वयंवरदल्लि अवळ बयकॆगळु एनो तिळिदिल्ल.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -636,6 +740,11 @@ Therefore O Arjuna, carry away this my beautiful sister by force, for who knows 
 <details><summary>Ganguli</summary>
 
 Then Krishna and Arjuna, having thus settled as to what should be done sent some speedy messengers unto Yudhishthira at Indraprastha, informing him of everything.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! अर्जुन-कृष्णरु आ निश्चयवन्नु माडि शीघ्रग जनरन्नु इंद्रप्रस्थदल्लिद्द धर्मराजनल्लिगॆ कळुहिसिदरु. विषयवन्नु केळिदॊडनॆये महाबाहु पांडवनु तन्न ऒप्पिगॆयन्नु नीडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -683,6 +792,11 @@ Then Krishna and Arjuna, having thus settled as to what should be done sent some
 The strong-armed Yudhishthira, as soon as he heard it, gave his assent to it.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमसेननु इदन्नु केळि कृतकृत्यनादंतॆ भाविसिदनु. इतररॊडनॆ ई विषयवन्नु हेळिकॊंडु संतस पट्टनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (भीमसेनस्तु तच्छ्रुत्वा कृतकृत्योऽभ्यमन्यत ।  
@@ -692,6 +806,11 @@ The strong-armed Yudhishthira, as soon as he heard it, gave his assent to it.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भीमसेन यह समाचार सुनकर अपनेको कृतकृत्य मानने लगे और दूसरे लोगोंके साथ ये बातें करके उनको बड़ी प्रसन्नता हुई।
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद आदिपर्वदल्लि सुभद्राहरणपर्वदल्लि युधिष्ठिरन अनुज्ञॆ ऎन्नुव इन्नूरा हन्नॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

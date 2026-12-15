@@ -14,6 +14,11 @@ title_full = "054 संजयका धृतराष्ट्रको उन
 
 संजयका धृतराष्ट्रको उनके दोष बताते हुए दुर्योधनपर शासन करनेकी सलाह देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवरन्नु मोसगॊळिसि वधिसलु मुंदागिरुव दुर्योधन मत्तु अवन अनुयायिगळन्नु तडॆयबेकॆंदु संजयनु धृतराष्ट्रनिगॆ हेळिदुदु (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "054 संजयका धृतराष्ट्रको उन
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, It is even so, O great king, as thou, O Bharata, sayest. On the event of battle, the destruction of the Kshatriyas by means of Gandiva is certain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “महाराज! भारत! नीनु हेळिदंतॆये आगुवुदु. युद्धदल्लि गांडीवदिंद क्षत्रियर विनाशवु काणुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _संजयने कहा—_ महाराज! आप जैसा कह
 This, however, I do not understand, how when thou art always wise and especially acquainted with the prowess of Savyasachin, thou followest yet the counsels of thy sons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ निन्न बुद्धियु ननगॆ अर्थवागुत्तिल्ल. सव्यसाचिय सत्ववन्नु तिळिदू कूड नीनु नित्यवू निन्न मगन वशवागुत्तिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं तु नाभिजानामि तव धीरस्य नित्यशः।  
@@ -87,6 +102,11 @@ This, however, I do not understand, how when thou art always wise and especially
 <details><summary>Ganguli</summary>
 
 Having O bull of the Bharata race, injured the sons of Pritha from the very beginning, having in fact, committed sins repeatedly, this is not, O great king, the time (to grieve).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! भरतर्षभ! मॊदलिनिंदलू पार्थरिगॆ नीनु कॆट्टद्दन्ने माडिद्दीयॆ. ईग अवुगळ कुरितु पश्चात्ताप पडुव कालवल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -119,6 +139,11 @@ Having O bull of the Bharata race, injured the sons of Pritha from the very begi
 He that occupies the position of a father and a friend, if he is always watchful and of good heart, should seek the welfare (of his children); but he that injures, cannot be called a father. Hearing of the defeat of the Pandavas at dice, thou hadst, O king, laughed like a child, saying, 'This is won, this is acquired!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆय स्थानदल्लिरुववनु यावागलू स्नेहितनागिरबेकु, मत्तु ऒळ्ळॆयदन्ने बयसबेकु. आदरॆ अवर हितवन्नु बयसदवनन्नु हिरियर स्थानदल्लिरबारदॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिता श्रेष्ठः सुहृद् यश्च सम्यक् प्रणिहितात्मवान्।  
@@ -143,6 +168,11 @@ He that occupies the position of a father and a friend, if he is always watchful
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! द्यूतद समयदल्लि अवरु सोतुदन्नु केळिदाग नीनु बालकनंतॆ नगुत्ता “इदन्नु गॆद्दॆवु! इदु दॊरकितु!” ऎंदु हेळिद्दॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +204,11 @@ He that occupies the position of a father and a friend, if he is always watchful
 When the harshest speeches were addressed to the sons of Pritha, thou didst not then interfere, pleased at the prospect of thy sons winning the whole kingdom. Thou couldst not however, then see before thee inevitable fall.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इडी राज्यवन्नु गॆद्दरु ऎंब संतोषदल्लि पार्थरिगॆ कठोरवागि मातनाडुत्तिद्दाग नीनु उपेक्षिसलिल्ल. निन्न मुंदिरुव प्रपातवु निनगॆ काणलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परुषाण्युच्यमानांश्च पुरा पार्थानुपेक्षसे ।  
@@ -197,6 +232,11 @@ When the harshest speeches were addressed to the sons of Pritha, thou didst not 
 <details><summary>Ganguli</summary>
 
 The country of the Kurus, including the region called Jangala is, O king, thy paternal kingdom. Thou hast, however, obtained the whole earth by those heroes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! कुरुजंगलवु मात्र निन्न पित्रार्जित राज्यवागित्तु. आ वीररु गॆद्दनंतरवे निनगॆ ई अखिल भूमियू दॊरकितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -224,6 +264,11 @@ The country of the Kurus, including the region called Jangala is, O king, thy pa
 Won by the strength of their arms, the sons of Pritha made over thee this extensive empire. Thou thinkest, however, O best of kings, that all this was acquired by thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! पांडवरु तम्म बाहुवीर्यदिंद गॆद्द भूमियन्नु निनगॆ ऒप्पिसिद्दारॆ. आदरॆ नीनु इवॆल्लवन्नू नाने गॆद्दिद्देनॆ ऎंदु तिळिदुकॊंडिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाहुवीर्यार्जिता भूमिस्तव पार्थैर्निवेदिता ।  
@@ -249,6 +294,11 @@ Won by the strength of their arms, the sons of Pritha made over thee this extens
 When thy sons, seized by the king of the Gandharvas, were about to sink in a shoreless sea without a raft to save them, it was Partha, O king, that brought them back. Thou hadst, like a child, repeatedly laughed, O monarch, at the Pandavas when they were defeated at dice and were going into exile.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! निन्न पुत्ररु गंधर्वराजनिंद सॆरॆहिडियल्पट्टु दोणियिल्लदे सागरदल्लि तेलुत्तिरुवंतिरुवाग पार्थने अवरन्नु हिंदिरुगि पडॆदु तंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ग्रस्तान् गन्धर्वराजेन मज्जतो ह्यप्लवेऽम्भसि।  
@@ -268,6 +318,11 @@ When thy sons, seized by the king of the Gandharvas, were about to sink in a sho
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्यूतदल्लि मोसगॊंडु पांडवरु वनक्कॆ हॊरडुवाग, राजन्! बालकनंतॆ नीनु पुनः पुनः नगुत्तिद्दॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +347,11 @@ When thy sons, seized by the king of the Gandharvas, were about to sink in a sho
 <details><summary>Ganguli</summary>
 
 When Arjuna poureth a shower of keen arrows, the very oceans dry up, let alone beings of flesh and blood.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हरित बाणगळ भारी मळॆयन्नु सुरिसुवाग सागरद नीरू बत्तिहोगुत्तदॆ. इन्नु मांसयोनियल्लि जनिसिद मनुष्यरु याव लॆख्कक्कॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -324,6 +384,11 @@ When Arjuna poureth a shower of keen arrows, the very oceans dry up, let alone b
 <details><summary>Ganguli</summary>
 
 Falguna is the foremost of all shooters; Gandiva is the foremost of all bows; Kesava is the foremost of all beings; the Sudarsana is the foremost of all weapons; and of cars, that furnished with the banner bearing the blazing Ape on it is the foremost.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बिल्गाररल्लि फल्गुननु श्रेष्ठ. धनुस्सुगळल्लि गांडीववु श्रेष्ठ. सर्वभूतगळल्लि केशव मत्तु चक्रगळल्लि सुदर्शनवु श्रेष्ठ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -363,6 +428,11 @@ Falguna is the foremost of all shooters; Gandiva is the foremost of all bows; Ke
 That car of his, bearing all these and drawn by white steeds, will, O king, consume us all in battle like the upraised wheel of Time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ध्वजगळल्लि वानरनु काणुत्तिरुव ध्वजवु श्रेष्ठ. इवॆल्लवुगळन्नू हॊंदिरुव श्वेतहयगळु ऒय्युव रथदिंद रणदल्लि अवनु कालचक्रवु उरुळुवंतॆ नम्मन्नु नाशगॊळिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतानि स रथे वहञ्छ्‌वेतहयो रणे ॥ १३ ॥  
@@ -394,6 +464,11 @@ That car of his, bearing all these and drawn by white steeds, will, O king, cons
 O bull of the Bharata race, his is even now the whole earth and he is the foremost of all kings, who hath Bhima and Arjuna to fight for him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! राजसत्तम! यारॊडनॆ भीमार्जुनरु योधरागिद्दारो अवने राज. अखिल वसुधॆयू अवनद्दे आगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याद्य वसुधा राजन् निखिला भरतर्षभ ॥ १४ ॥  
@@ -423,6 +498,11 @@ O bull of the Bharata race, his is even now the whole earth and he is the foremo
 <details><summary>Ganguli</summary>
 
 Beholding the host sinking in despair when smitten by Bhima, the Kauravas headed by Duryodhana will all meet destruction.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न सेनॆयु भीमनिंद पुडियागि हतप्रायवागुवुदन्नु नोडुत्ता दुर्योधनन नायकत्वदल्लिरुव कौरवरु नाश होगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -461,6 +541,11 @@ Beholding the host sinking in despair when smitten by Bhima, the Kauravas headed
 Struck with the fear of Bhima and Arjuna, the sons, O king, and the kings following them, will not, O lord, be able to win victory.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! विभो! निन्न पुत्ररु मत्तु अवरन्नु अनुसरिसुव राजरु भीमन भयदिंद भीतरागि विजयवन्नु हॊंदलाररु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न भीमार्जुनयोर्भीता लप्स्यन्ते विजयं विभो ॥ १६ ॥  
@@ -491,6 +576,11 @@ Struck with the fear of Bhima and Arjuna, the sons, O king, and the kings follow
 <details><summary>Ganguli</summary>
 
 The Matsyas, the Panchalas, the Salways and the Surasenas, all decline to pay thee homage now and all disregard thee. Acquainted with the energy of that wise king, all of them, however, have joined that son of Pritha, and for their devotion to him they are always opposed to thy sons. He that, by his evil deeds, afflicted the sons of Pandu, who are all wedded to virtue and undeserving of destruction, he that hateth them even now,--that sinful man, O monarch, who is none else than thy son,--should, with all his adherents, be checked by all means. It behoveth thee not to bewail in this strain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग मत्स्यरु, पांचालरु मत्तु जॊतॆगॆ केकयरु निन्नन्नु गौरविसुवुदिल्ल. शाल्वरु मत्तु शूरसेनरु ऎल्लरू निन्नन्नु कीळागि काणुत्तारॆ. एकॆंदरॆ अवरॆल्लरू वीर्यज्ञ धीमत पार्थन कडॆ होगिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -531,6 +621,11 @@ The Matsyas, the Panchalas, the Salways and the Surasenas, all decline to pay th
 Even this was said by myself as well as by the wise Vidura at the time of the gambling match at dice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! अनर्हराद आ धर्मयुक्तरन्नु वधिसलु मत्तु मोसगॊळिसलु मुंदुवरॆदिरुव निन्न पुत्र पापपुरुषनन्नु अवन अनुयायिगळॊंदिगॆ सर्वोपायगळन्नु बळसि तडॆयबेकागिदॆ. अदरल्लि शोकिसबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भक्त्या ह्यस्य विरुध्यन्ते तव पुत्रैः सदैव ते।  
@@ -560,6 +655,11 @@ Even this was said by myself as well as by the wise Vidura at the time of the ga
 These thy lamentations in connection with the Pandavas, as if thou wert a helpless person, are, O king, all useless.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्यूतकालदल्लि नानू, धीमत विदुरनू हेळिद्दॆवु. भारत! राजेंद्र! इदक्कॆल्ल नीनु हॊणॆगारनल्ल ऎंदु पांडवरिगोस्कर ई रीति विलपिसुवुदु निरर्थक.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदिदं ते विलपितं पाण्डवान् प्रति भारत।  
@@ -569,6 +669,11 @@ These thy lamentations in connection with the Pandavas, as if thou wert a helple
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजेन्द्र! आपने जो पाण्डवोंके बल-पराक्रमकी चर्चा करके असमर्थकी भाँति विलाप किया है, यह सब व्यर्थ है॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि यानसंधि पर्वदल्लि संजयवाक्यदल्लि ऐवत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -22,6 +22,11 @@ title_full = "046 जरत्कारुका शर्तके साथ �
 
 जरत्कारुका शर्तके साथ विवाहके लिये उद्यत होना और नागराज वासुकिका जरत्कारु नामकी कन्याको लेकर आना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जरत्कारुवु तन्न विवाहक्कॆ नियमगळन्नु हाकिकॊळ्ळुवुदु (1-5). कन्यॆयन्नु हुडुकि अरण्यदल्लि अलॆयुत्तिरुवाग वासुकियु तन्न तंगियन्नु कॊडलु मुंदॆ बंदुदु (6-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "046 जरत्कारुका शर्तके साथ �
 (Astika Parva continued)
 
 "Sauti said. 'Jaratkaru, hearing all this, became excessively dejected. And from sorrow he spoke unto those Pitris in words obstructed by tears.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “इदन्नॆल्ल केळिद जरत्कारुवु दुःखशोकपरायणनागि, दुःखदिंद बाष्पसंदिग्ध स्वरदल्लि तन्न पितृगळिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -92,6 +102,11 @@ And Jaratkaru said, 'Ye are even my fathers and grand-fathers gone before. There
 "Jaratkaru said.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नाने आ तप्पितस्थ निम्म सुत जरत्कारु. नानु ओर्व पापि. पापात्मनाद ननगॆ शिक्षॆयन्नु विधिसि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम पूर्वे भवन्तो वै पितरः सपितामहाः।  
@@ -124,6 +139,11 @@ _जरत्कारुने कहा—_ आप मेरे ही पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पितृगळु हेळिदरु: “इदे स्थळक्कॆ नीनु तिरुगाडुत्ता बंदिद्दीयॆ ऎंदरॆ अदृष्टवे सरि. ब्राह्मण! नीनु इदूवरॆगू पत्नियन्नु पडॆयदे इरलु कारणवेनु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्र दिष्ट्यासि सम्प्राप्त इमं देशं यदृच्छया।  
@@ -153,6 +173,11 @@ _पितर बोले—_ पुत्र! बड़े सौभाग्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जरत्कारुवु हेळिदनु: “पितृगळे! नन्न वीर्यवन्नु हिडिदिट्टुकॊंडु इदे शरीरवन्नु हॊत्तु अपर लोकवन्नु सेरबेकॆंबुदु सदा नन्न हृदयदल्लि इद्द बयकॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +215,11 @@ _जरत्कारुने कहा—_ पितृगण! मेरे �
 'Sauti continued, 'The Muni, having said so unto the Pitris, wandered over the earth again.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ पितामहरे! शकुंत पक्षिगळंतॆ नेताडुत्तिरुव निम्मन्नु नोडि नन्न बुद्धियु ब्रह्मचर्यदिंद हिंदिरुगिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न दारान् वै करिष्येऽहमिति मे भावितं मनः।  
@@ -221,6 +251,13 @@ _जरत्कारुने कहा—_ पितृगण! मेरे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निमगॆ प्रिय कार्यवन्नु निस्संशयवागियू माडुत्तेनॆ - नन्न हॆसरन्ने हॊंदिरुव कन्यॆ यारादरू ननगॆ दॊरॆतरॆ, यारादरू अवळन्नु ननगॆ स्वयं बंदु भिक्षारूपदल्लि कॊट्टरॆ, मत्तु नानु पालनॆ माडबेकागिल्लदवळु सिक्करॆ अवळन्नु पत्नियन्नागि स्वीकरिसुत्तेनॆ.
+
+पितामहरे! ई विधदल्लि मात्र नानु मदुवॆयागुत्तेनॆ. अन्यथा नानु मदुवॆ माडिकॊळ्ळुवुदिल्ल. नानु सत्यवन्ने नुडियुत्तिद्देनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +322,11 @@ _जरत्कारुने कहा—_ पितृगण! मेरे �
 And, O Saunaka, being old, he obtained no wife.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “तन्न पितृगळिगॆ हीगॆ हेळिद मुनियु इडी पृथ्वियन्नु संचरिसिदनु. शौनक! मुदुकनागिद्दानॆंदु अवनिगॆ पत्निये दॊरॆयलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तु स पितॄंश्चचार पृथिवीं मुनिः।  
@@ -311,6 +353,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ अवनु तन्न पितृगळ कार्यवन्नु नॆरवेरिसलु असमर्थनादॆनॆंदु निराशॆगॊंडु, ऒंदु महदारण्यवन्नु हॊक्कु दुःखदिंद पीडितनागि जोरागि कूगिकॊंडनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +415,11 @@ And he grieved much that he was not successful.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“इल्लिरुव चलिसुव मत्तु चलिसदे इरुव, काणुव मत्तु काणदे इरुव ऎल्लरू नन्न ई मातुगळन्नु केळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यानि भूतानि सन्तीह स्थावराणि चराणि च।  
@@ -391,6 +443,11 @@ And he grieved much that he was not successful.
 <details><summary>Ganguli</summary>
 
 But directed (as before) by his ancestors, he continued the search.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उग्रतपस्सिनल्लि निरतनाद नानु नन्न दुःखार्त पितृगळ अप्पणॆयंतॆ अवरिगॆ प्रियकार्यवन्नु माडलु हॊरटिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -419,6 +476,11 @@ But directed (as before) by his ancestors, he continued the search.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पितृगळ सूचनॆयंतॆ दरिद्र मत्तु दुःखशीलनाद नानु इडी भूमियन्नु कन्याभिक्षार्चनॆ मडुत्ता तिरुगुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवेशायाखिलां भूमिं कन्याभैक्ष्यं चरामि भोः।  
@@ -442,6 +504,11 @@ But directed (as before) by his ancestors, he continued the search.
 <details><summary>Ganguli</summary>
 
 And going into the forest, he wept loudly in great grief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लि नन्न कूगु केळुत्तिरुव यारल्लियादरू ओर्व कन्यॆयिद्दरॆ सर्व दिशॆयल्लि तिरुगुत्तिरुव ननगॆ अवळन्नु नीडि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -469,6 +536,11 @@ And going into the forest, he wept loudly in great grief.
 And having gone into the forest, the wise one, moved by the desire of doing good to his ancestors, said, 'I will ask for a bride,' distinctly repeating these words thrice. And he said, 'Whatever creatures are here, mobile and immobile, so whoever there be that are invisible, O, hear my words! My ancestors, afflicted with grief, have directed me that am engaged in the most severe penances, saying, 'Marry thou for (the acquisition of) a son.' 'O ye, being directed by my ancestors, I am roaming in poverty and sorrow, over the wide world for wedding a maiden that I may obtain as alms. Let that creature, amongst those I have addressed, who hath a daughter, bestow on me that am roaming far and near. Such a bride as is of same name with me, to be bestowed on me as alms, and whom, besides, I shall not maintain, O bestow on me!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न हॆसरन्ने हॊंदिरुव कन्यॆयन्नु भिक्षॆयागि कॊडि. नानु पालिसबेकागिरद कन्यॆयन्नु नीडि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम कन्या सनाम्नी या भैक्ष्यवच्चोदिता भवेत्।  
@@ -492,6 +564,11 @@ And having gone into the forest, the wise one, moved by the desire of doing good
 <details><summary>Ganguli</summary>
 
 Then those snakes that had been set upon Jaratkaru track, ascertaining his inclination, gave information to Vasuki.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग जरत्कारुविन मेलॆ कण्णिट्टिद्द पन्नगगळु अवन प्रवृत्तियन्नु वासुकिगॆ बंदु वरदिमाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -524,6 +601,11 @@ Then those snakes that had been set upon Jaratkaru track, ascertaining his incli
 And the king of the snakes, hearing their words, took with him that maiden decked with ornaments, and went into the forest unto that Rishi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरन्नु केळिद आ पन्नग नागेंद्रनु समलंकृत कन्यॆयन्नु करॆदुकॊंडु आ अरण्यदल्लि अवन समीप बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां श्रुत्वा स नागेन्द्रस्तां कन्यां समलंकृताम्।  
@@ -547,6 +629,11 @@ And the king of the snakes, hearing their words, took with him that maiden decke
 <details><summary>Ganguli</summary>
 
 And, O Brahmana, Vasuki, the king of the snakes, having gone there, offered that maiden as alms unto that high-souled Rishi. But the Rishi did not at once accept her.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बाह्मण! नागेंद्र वासुकियु अ कन्यॆयन्नु महात्मनिगॆ भिक्षवागित्तरू अवनु अवळन्नु तक्षणवे स्वीकरिसलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -576,6 +663,13 @@ And, O Brahmana, Vasuki, the king of the snakes, having gone there, offered that
 And the Rishi, thinking her not to be of the same name with himself, and seeing that the question of her maintenance also was unsettled, reflected for a few moments, hesitating to accept her. And then, O son of Bhrigu, he asked Vasuki the maiden's name, and also said unto him, 'I shall not maintain her.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न हॆसरन्ने अवळु हॊंदिरलिक्किल्ल मत्तु अवळन्नु पालिसुववरु यारु ऎंदु अनुमानिसि द्वंद्वीभूतनागि अवळन्नु स्वीकरिसलु हिंजरिदनु.
+
+भृगुनंदन! आग अवनु वासुकिगॆ आ कन्यॆय हॆसरेनॆंदु केळि नानु अवळ जीवनवन्नु नोडिकॊळ्ळुवुदिल्ल ऎंदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असनामेति वै मत्वा भरणे चाविचारिते।  
@@ -587,6 +681,11 @@ And the Rishi, thinking her not to be of the same name with himself, and seeing 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सोचा, सम्भव है। यह कन्या मेरे-जैसे नामवाली न हो। इसके भरण-पोषणका भार किसपर रहेगा, इस बातका निर्णय भी अभीतक नहीं हो पाया है। इसके सिवा मैं मोक्षभावमें स्थित हूँ, यही सोचकर उन्होंने पत्नी-परिग्रहमें शिथिलता दिखायी। भृगुनन्दन! इसीलिये पहले उन्होंने वासुकिसे उस कन्याका नाम पूछा और यह स्पष्ट कह दिया—‘मैं इसका भरण-पोषण नहीं करूँगा’॥२२-२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि वासुकिजरत्काकरुसमागमः ऎन्नुव नल्वत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

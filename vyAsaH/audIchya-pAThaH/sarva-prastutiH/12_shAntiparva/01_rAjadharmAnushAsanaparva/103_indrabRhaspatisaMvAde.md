@@ -14,6 +14,11 @@ title_full = "103 शत्रुको वशमें करनेके ल�
 
 शत्रुको वशमें करनेके लिये राजाको किस नीतिसे काम लेना चाहिये और दुष्टोंको कैसे पहचानना चाहिये—इसके विषयमें इन्द्र और बृहस्पतिका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शत्रुगळन्नु वशपडिसिकॊळ्ळुव नीति मत्तु दुष्टरन्नु गुरुतिसुविकॆय कुरितु इंद्र-बृहस्पतियर संवाद (1-52).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "103 शत्रुको वशमें करनेके ल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पार्थिव! पितामह! राजनादवनु दॊड्ड पक्षदॊडनॆ, मृदु पक्षदॊडनॆ मत्तु तीक्ष्ण पक्षदॊडनॆ मॊदलु हेगॆ नडॆदुकॊळ्ळबेकु ऎन्नुवुदन्नु ननगॆ हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -68,6 +78,11 @@ _युधिष्ठिरने पूछा—_ पितामह! पृ�
 "Indra said. 'How, O regenerate one, should I behave towards my foes? Row should I subdue them by means of contrivances, without exterminating them? In a collision between two armies, victory may be won by either side. In what way should I behave so that this blazing prosperity that I have won and that scorches all my enemies may not desert me?' Thus addressed, Vrihaspati, skilled in Virtue, Profit, and Pleasure, possessed of a knowledge of kingly duties, and endued with great intelligence, answered Indra in the following words.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “युधिष्ठिर! इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद बृहस्पति मत्तु इंद्रर संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -91,6 +106,11 @@ _भीष्मजीने कहा—_ ‘युधिष्ठिर! इ�
 <details><summary>Ganguli</summary>
 
 "Vrihaspati said, 'One should never wish to subdue one's foes by quarrel.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवपति परवीरह वासवनु बृहस्पतिय बळिसारि अंजलीबद्धनागि नमस्करिसि केळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -118,6 +138,11 @@ _भीष्मजीने कहा—_ ‘युधिष्ठिर! इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“ब्रह्मन्! आलस्यरहितनागि ननगॆ अहितरागिरुववरॊडनॆ नानु हेगॆ नडॆदुकॊळ्ळबेकु? याव उपायदिंद अवरन्नु संपूर्णवागि निर्मूलन माडदे वशपडिसिकॊळ्ळबहुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहितेषु कथं ब्रह्मन् प्रवर्तेयमतन्द्रितः।  
@@ -141,6 +166,11 @@ _इन्द्र बोले—_ ब्रह्मन्! मैं आल�
 <details><summary>Ganguli</summary>
 
 Excited with wrath and bereft of forgiveness, boys only seek quarrel. One that desires the destruction of a foe should not put that foe on his guard. On the other hand, one should never exhibit one's ire or fear or joy. He should conceal these within his own bosom. Without trusting one's foe in reality, one should behave towards him as if one trusted him completely. One should always speak sweet words unto one's foes and never do anything that is disagreeable. One should abstain from fruitless acts of hostility as also from insolence of speech.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सैन्यगळ परस्पर संघर्षणॆयिंद दॊरॆयुव विजयवु साधारणवादुदु. शत्रुगळिगॆ संतापवन्नुंटुमाडुत्तिरुव नन्न राज्यलक्ष्मियु नन्नन्नु बिट्टुहोगद हागॆ एनु माडबेकु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -173,6 +203,11 @@ Excited with wrath and bereft of forgiveness, boys only seek quarrel. One that d
 As a fowler, carefully uttering cries similar to those of the birds he wishes to seize or kill. captures and brings them under his power, even so should a king, O Purandara, bring his foes under subjection and then slay them if he likes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग धर्मार्थकामगळ विषयदल्लि कुशलनागिद्द मत्तु राजधर्मविधानगळन्नु तिळिदिद्द प्रतिभानवान् बृहस्पतियु पुरंदरिनिगॆ उत्तरिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो धर्मार्थकामानां कुशलः प्रतिभानवान्।  
@@ -203,6 +238,11 @@ As a fowler, carefully uttering cries similar to those of the birds he wishes to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“यावागलू युद्धद मूलकवागिये अपकारिगळन्नु नियंत्रिसलु इच्छिसबारदु. कोप मत्तु अक्षमॆ – इवॆरडन्नू मूर्खरादवरु मात्र बळसुत्तारॆ. शत्रुविन वधॆयन्नु इच्छिसुव राजनु शत्रुविगॆ अदर सुळिवू तिळियदंतॆ वर्तिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न जातु कलहेनेच्छेन्नियन्तुमपकारिणः ।  
@@ -226,6 +266,11 @@ _बृहस्पतिजी बोले—_ राजन्! कोई भ�
 <details><summary>Ganguli</summary>
 
 Having overcome one's foes, one should not sleep at ease.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्रोध-भय-हर्षगळन्नु मनस्सिनल्लिये अडगिसिकॊंडु कार्यमाडबेकु. विश्वासविल्लदिद्दरू शत्रुविनॊडनॆ विश्वासविरुववनंतॆये नडॆदुकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -258,6 +303,13 @@ Having overcome one's foes, one should not sleep at ease.
 A foe that is wicked raises his head again like afire carelessly put out making its appearance again.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावागलू अवनॊडनॆ प्रियवाद मातन्ने आडुत्तिरबेकु. अप्रियवादुदन्नु स्पल्पवू माडबारदु. शुष्कवाद मत्तु अप्रयोजकवाद वैरदिंद दूरविरबेकु[^bmr_12_104_104_1]. इतररॊडनॆ जगळवाडुत्ता कंठक्कॆ आयासवन्नु माडिकॊळ्ळबारदु.
+
+[^bmr_12_104_104_1]: बहिरंगवागि यारॊडनॆयू वैरवन्नु कट्टिकॊळ्ळबारदु (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमित्रमुपसेवेत विश्वस्तवदविश्वसन् ।  
@@ -285,6 +337,11 @@ A foe that is wicked raises his head again like afire carelessly put out making 
 When victory may be won by either side, a hostile collision of arms should be avoided. Having lulled a foe into security, one should reduce him into subjection and gain one's object. Having consulted with his ministers and with intelligent persons conversant with policy, a foe that is disregarded and neglected, being all along unsubdued at heart, smites at the proper season, especially when the enemy makes a false step.
 
 By employing trusted agents of his own, such a foe would also render the other's forces inefficient by producing disunion. Ascertaining the beginning, the middle and the end of his foes, a king should in secret cherish feelings of hostility towards them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरंदर! व्याधनु तन्न कार्यदल्लिये निरतनागिरुत्ता पक्षिगळंतॆये कूगुत्ता पक्षिगळन्नु उपायदिंद तन्न बलॆगॆ बीळिसिकॊळ्ळुव हागॆ राजनू कूड उपायांतरगळिंद शत्रुवन्नु वशपडिसिकॊंडु संहरिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -327,6 +384,11 @@ By employing trusted agents of his own, such a foe would also render the other's
 He should corrupt the forces of his foe, ascertaining everything by positive proof, using the arts of producing disunion, making gifts, and applying poison. A king should never live in companionship with his foes. A king should wait long and then slay his foes. Indeed, he should wait, expecting the opportunity, so that he might come down upon his foe at a time when the latter would not expect him in the least. A king should never slay a large number of the troops of his foe, although he should certainly do that which would make his victory decisive. The king should never do such an injury to his foe as would rankle in the latter's heart. Nor should he cause wounds by wordy darts and shafts. If the opportunity comes, he should strike at him, without letting it slip.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासव! शत्रुगळन्नु तिरस्करिसुववनु यावागलू सुखवागि निद्रिसलारनु. बिदिरु अथवा हुल्लिन संपर्कदल्लि बंद अग्नियंतॆ आ दुष्टात्मनु सदा जागृतनागिये इरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न नित्यं परिभूयारीन् सुखं स्वपिति वासव।  
@@ -357,6 +419,11 @@ He should corrupt the forces of his foe, ascertaining everything by positive pro
 Such, O chief of the gods, should be the conduct of a king desirous of slaying his foes towards those that are his foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! विजयवू इब्बरिगू दॊरकुवंतिद्दरॆ युद्धमाडुव अवश्यकतॆयिल्ल. शत्रुविनल्लि विश्वासवन्नु हुट्टिसि वशपडिसिकॊंडु हत्तिरक्कॆ करॆयिसिकॊंडुद्दक्कॆ तक्क प्रयोजनवन्नु पडॆदुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न संनिपातः कर्तव्यः सामान्ये विजये सति।  
@@ -383,6 +450,11 @@ Such, O chief of the gods, should be the conduct of a king desirous of slaying h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुवु उपेक्षिसिदरू, अनादरिसिदरू, बुद्धिवंत राजनु मनसारॆ पराजयवन्नु हॊंदबारदु. महात्म, मंत्रज्ञ अमात्यरॊडनॆ माडबेकाद कर्तव्यवन्नु निश्चयिसि शत्रुवु तन्न स्थानदिंद स्वल्पवे विचलितनादाग समय नोडि प्रहरिसबेकु. आप्त पुरुषरन्नु कळुहिसि अवन सैन्यवन्नु भेदिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +483,11 @@ Such, O chief of the gods, should be the conduct of a king desirous of slaying h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु, मध्यदल्लि मत्तु अंत्यदल्लि एनु माडबेकु ऎन्नुवुदन्नु तिळिदु रहस्यदल्लि विचारिसबेकु. शत्रुविन सेनासंख्यॆयन्नु तिळिदुकॊंडु भेदिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदिमध्यावसानज्ञः प्रच्छन्नं च विधारयेत्।  
@@ -436,6 +513,11 @@ Such, O chief of the gods, should be the conduct of a king desirous of slaying h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुसेनॆय अधिकारिगळिगॆ लंचवन्नित्तु भेदवन्नुंटुमाडबेकु. अथवा औषधिगळ मूलक अवर मनस्सन्नु कॆडिसबेकु. आदरॆ तानु मात्र शत्रुगळॊडनॆ बहिरंगवागि संबंधवन्नु इट्टुकॊळ्ळबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भेदेनोपप्रदानेन संसृजेदौषधैस्तथा ।  
@@ -460,6 +542,11 @@ Such, O chief of the gods, should be the conduct of a king desirous of slaying h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुविन वधॆगॆ अनुकूल समयवन्नु सहनॆयिंद कायबेकु. अदु दीर्घकालवे आगबहुदु. कालाकांक्षियु शत्रुविनल्लि विश्वासवन्नुंटुमाडबहुदु. आदरॆ कालवु सिद्धवादॊडनॆ हिंदॆ मुंदॆ नोडदे शत्रुवन्नु संहरिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -491,6 +578,13 @@ Such, O chief of the gods, should be the conduct of a king desirous of slaying h
 If an opportunity, with respect to the man who waits for it, once passes away, it can never be had again by the person desirous of acting.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विजयवु तन्नदागुत्तदॆ ऎंदु दृढपडिसिकॊळ्ळदे शत्रुविन मेलॆ आक्रमण माडबारदु. अल्लियवरॆगॆ शत्रुगळ मेलॆ शस्त्र-विषादिगळन्नु प्रयोगिसबारदु मत्तु कठोर मातुगळिंद घासियन्नुंटुमाडबारदु. [^bmr_12_104_104_2]
+
+[^bmr_12_104_104_2]: न सद्योऽरीन्विहन्याच्च द्रष्टव्यो विजयो ध्रुवः। (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न सद्योऽरीन्‌ विहन्याच्च द्रष्टव्यो विजयो ध्रुवः।  
@@ -515,6 +609,11 @@ If an opportunity, with respect to the man who waits for it, once passes away, i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवेंद्र! कालवु प्राप्तवादॊडनॆये शत्रुवन्नु संहरिसिबिडबेकु. शत्रुगळन्नु कॊल्ललिच्छिसुव पुरुषनिगॆ अंतह कालवु पुनः पुनः प्राप्तवागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -552,6 +651,13 @@ If an opportunity, with respect to the man who waits for it, once passes away, i
 Acting according to the opinions of the wise, a king should only break the strength of his foe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालवन्नु प्रतीक्षिसुत्तिरुव पुरुषनिगॆ सरियाद कालवु व्यतिक्रमिसि होदुदे आदरॆ कालधर्मदंतॆ नडॆदुकॊळ्ळलु बयसिदवनिगॆ पुनः आ कालवु दॊरॆयुवुदिल्ल. [^bmr_12_104_104_3]
+
+[^bmr_12_104_104_3]: कालः कर्मचिकीर्षुणा। (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो हि कालो व्यतिक्रामेत्‌ पुरुषं कालकांक्षिणम्।  
@@ -577,6 +683,15 @@ Acting according to the opinions of the wise, a king should only break the stren
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ श्रेष्ठ पुरुषर सम्मतियन्नु पडॆदु ओजस्सिन विजयवन्नु पडॆदुकॊळ्ळबेकु. नित्यवू कालदिंदले विजयवन्नु साधिसबेकु. काल प्राप्तवागदे शत्रुगळन्नु पीडिसबारदु. [^bmr_12_104_104_4] [^bmr_12_104_104_5]
+
+[^bmr_12_104_104_4]: ओजश्च जनयेदेव संगृह्णन्साधुसम्मतम्। (भारत दर्शन).
+
+[^bmr_12_104_104_5]: अकाले साधयेन्मित्रं न च प्राप्ते प्रपीडयेत्। (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -609,6 +724,11 @@ Acting according to the opinions of the wise, a king should only break the stren
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुरंदर! काम-क्रोध मत्तु अहंकारगळन्नु त्यजिसि, जागरूकनागिद्दुकॊंडु शत्रुविनल्लि उंटागुव छिद्रगळन्नु निरीक्षिसुत्तिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विहाय कामं क्रोधं च तथाहंकारमेव च।  
@@ -628,6 +748,13 @@ Acting according to the opinions of the wise, a king should only break the stren
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुरोत्तम! शक्र! मृदुत्व, दंड, आलस्य, प्रमाद, मत्तु विविद मोसगळु – इवुगळन्नु अरियवनु नाशगॊळ्ळुत्तानॆ. [^bmr_12_104_104_6]
+
+[^bmr_12_104_104_6]: मायाः सुविहिताः (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -654,6 +781,11 @@ Acting according to the opinions of the wise, a king should only break the stren
 He should never, when the opportunity is not favourable, seek to accomplish his objects.
 
 Nor should he, when the opportunity is at hand, persecute his foe. Giving up lust and wrath and pride, the king should, acting with heedfulness, continually watch for the laches of his foes. His own mildness, the severity of his punishments, his inactivity and heedlessness, O chief of the gods, and the deceitful contrivances well applied (by his foes), ruin a foolish ruler. That king who can conquer these four faults and counteract the deceitful contrivances of his enemies succeeds, without doubt, in smiting them all. When only one minister (without needing any help) is competent to accomplish a secret object (of the king), the king should consult with that one minister only in respect of such object. Many ministers, if consulted, endeavour to throw the burden of the task upon one another's shoulders and even give publicity to that object which should be kept secret. If consultation with one be not proper, then only should the king consult with many. When foes are unseen, divine chastisement should be invoked upon them; when seen, the army, consisting of four kinds of forces, should be moved.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्दव, गर्व, आलस्य मत्तु प्रमाद – ई नाल्कन्नु नाशगॊळिसि शत्रुविन मोसगळिगॆ प्रतिमोसगळन्नु माडबेकु. आग अवनु विचारिसदॆये शत्रुगळन्नु प्रहरिसलु शक्यनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -686,6 +818,11 @@ Nor should he, when the opportunity is at hand, persecute his foe. Giving up lus
 The king should first use the arts of producing disunion, as also those of conciliation. When the time for each particular means comes, that particular means should be applied. At times, the king should even prostrate himself before a powerful foe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒब्बनिंदले माडबहुदाद रहस्य कार्यवन्नु तानॊब्बने माडि मुगिसबेकु. मंत्रिगळू कूड कॆलवॊम्मॆ रहस्यगळन्नु बहिरंगगॊळिसुत्तारॆ अथवा तम्मल्लिये अदर कुरितु मातनाडिकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदैवैकेन शक्येत गुह्यं कर्तुं तदाचरेत्।  
@@ -710,6 +847,13 @@ The king should first use the arts of producing disunion, as also those of conci
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒब्बने माडलु साध्यविल्लद विषयवन्नु अन्यरॊडनॆ समालोचिसि नडॆसबेकु. प्रत्यक्ष काणद शत्रुगळ मेलॆ ब्रह्मदंड[^bmr_12_104_104_7]वन्नु मत्तु काणुव शत्रुगळ मेलॆ चतुरंग बलवन्नु प्रयोगिसबेकु.
+
+[^bmr_12_104_104_7]: पुरोहितरिंद अभिचारक्रियगळन्नु माडिसबेकु (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -743,6 +887,11 @@ It is again desirable that acting heedfully himself, he should seek to compass t
 By prostrating one's self, by gift of tribute, by uttering sweet words, one should humble one's self before a more powerful king. One should (when the occasion for such acts comes) never do anything that may arouse the suspicions of one's powerful foe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊट्टमॊदलनॆयदागि भेदोपायवन्नु बळसबेकु. कालवु बंदहागॆ बेरॆ बेरॆ समयगळल्लि मौनवागि दंडनीतियन्नु बळसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भेदं च प्रथमं युञ्ज्यात् तूष्णीं दण्डं तथैव च।  
@@ -774,6 +923,11 @@ By prostrating one's self, by gift of tribute, by uttering sweet words, one shou
 The weaker ruler should, under such circumstances, carefully avoid every act that may awaken suspicion. A victorious king, again, should not trust his vanquished foes, for they that are vanquished always remain wakeful. There is nothing, O best of duties, that is more difficult of accomplishment than the acquisition of prosperity, O ruler of the immortals, by persons of a restless disposition. The very existence of persons of restless disposition is fraught with danger.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुवु बलशालियागिद्दु कालवु अवनिगे अनुकूलकरवागिद्दरॆ शत्रुविगॆ शरणागतनू आगबेकागुत्तदॆ. जागरूकनागिद्दुकॊंडु शत्रुवु प्रमाददल्लिद्दाग उद्योगशीलनागि अवन वधोपायवन्नु हुडुकबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रणिपातं च गच्छेत काले शत्रोर्बलीयसः।  
@@ -797,6 +951,13 @@ The weaker ruler should, under such circumstances, carefully avoid every act tha
 <details><summary>Ganguli</summary>
 
 Kings should, therefore, with close attention, ascertain their friends and foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुविगॆ शंकॆबारद हागॆ नमस्करिसि, धनवन्नु कॊट्टु, मधुर मातुगळन्नु आडुत्ता शत्रुविन सेवॆयन्नु माडुत्तिरबेकु. [^bmr_12_104_104_8]
+
+[^bmr_12_104_104_8]: अमित्रमपि सेवेत न च जातु विशंकयेत्। (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -830,6 +991,11 @@ Kings should, therefore, with close attention, ascertain their friends and foes.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शंकिसुववरु इरुव जागवन्ने नित्यवू वर्जिसबेकु. अवरल्लि विश्वासवन्निडबारदु. तिरस्कृत शत्रुगळु प्रतीकारमाडलु जागरूकरागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थानानि शङ्कितानां च नित्यमेव विवर्जयेत्।  
@@ -858,6 +1024,11 @@ Kings should, therefore, with close attention, ascertain their friends and foes.
 <details><summary>Ganguli</summary>
 
 If a king becomes mild, he is disregarded. If he becomes fierce, he inspires people with dread. Therefore, do not be fierce. Do, not, again, be mild. But be both fierce and mild.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुरोत्तम! अमराधिप! विविध व्यवहार चतुर जनर मेलॆ हतोटियन्निट्टुकॊळ्ळुवुदक्किंतलू दुष्कर कार्यवु बेरॊंदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -896,6 +1067,11 @@ If a king becomes mild, he is disregarded. If he becomes fierce, he inspires peo
 As a rapid current ceaselessly cats away the high bank and causes large landslips, even so heedlessness and error cause a kingdom to be ruined.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंथह विविध शीलगळ जनरन्नु हतोटियल्लिट्टुकॊळ्ळुवाग अवरल्लि मित्ररु यारु मत्तु अमित्ररु यारु ऎन्नुवुदन्नु बुद्धियिंद तिळिदुकॊळ्ळलु प्रयत्निसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा विविधवृत्तानामपि सम्भव उच्यते।  
@@ -915,6 +1091,11 @@ As a rapid current ceaselessly cats away the high bank and causes large landslip
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मृदुस्वभावदनागिद्दरॆ अनादरणॆ माडुत्तारॆ. तीक्ष्णनागिद्दरॆ जनरु उद्विग्नरागुत्तारॆ. आदुदरिंद नीनु अति तीक्ष्णनू आगिरबेड. अति मृदुवू आगिरबेड. तीक्ष्णनागियू इरु मत्तु मृदुवागियू इरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -939,6 +1120,11 @@ As a rapid current ceaselessly cats away the high bank and causes large landslip
 <details><summary>Ganguli</summary>
 
 Never attack many foes at the same time.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वत्र व्याप्तवाद नीरिन प्रवाहदिंद कूडिरुव वेग नदिय दडगळु हेगॆ नित्यवू कॊरॆयल्पडुत्तवॆयो हागॆ प्रमादवशनाद राजन राज्यवन्नू प्रभावशाली शत्रुगळु बाधिसुत्तिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -971,6 +1157,13 @@ Never attack many foes at the same time.
 <details><summary>Ganguli</summary>
 
 By applying the arts of conciliation, or gift, or production of disunion, O Purandara, they should be ground one by one. As regards the remnant, (being few in number,) the victor may behave peacefully towards them. An intelligent king, even if competent for it, should not begin to crush all (his foes) at once.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरंदर! अनेकर मेलॆ ऒब्बने ऒंदे कालदल्लि आक्रमिसबारदु. ऒब्बॊब्बरन्नू साम-दान-भेद-दंडगळिंद स्वाधीनपडिसिकॊंडु, उळिदवरॊडनॆ नैपुण्यतॆयिंद वर्तिसबेकु. शक्तने आगिद्दरू मेधावियादवनु ऎल्लरॊडनॆयू ऒंदे कालदल्लि युद्धक्कॆ होगबारदु. [^bmr_12_104_104_9]
+
+[^bmr_12_104_104_9]: बहूनभियुंजीत (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1015,6 +1208,13 @@ By applying the arts of conciliation, or gift, or production of disunion, O Pura
 When a king happens to have a large army consisting of sixfold forces and teeming with horse, elephants, cars, foot, and engines, all devoted to him, when he thinks himself superior to his foe in many respects upon a fair comparison, then should he openly smite the foe without hesitation. If the foe be strong, the adoption of a policy of conciliation (towards him) is not worthy of approbation. On the other hand, chastisement by secret means is the policy that should be adopted. Nor should mildness of behaviour be adopted towards such foes, nor repeated expedition, for loss of crops, poisoning of wells and tanks, and suspicion in respect of the seven branches of administration, should be avoided. The king should, on such occasions, apply diverse kinds of deception, diverse contrivances for setting his foes against one another, and different kinds of hypocritical behaviour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुदुरॆ-आनॆ-रथसंकुलगळ महा सेनॆयिरुवाग, अनेक पदातिगळू यंत्रगळू इरुवाग, मत्तु राजनल्लिये अनुरक्तराद षडंग[^bmr_12_104_104_10] सेनॆयु इरुवाग, मत्तु यावाग शत्रुवन्नु सोलिसि बहुविधद वृद्धियन्नु पडॆयबहुदॆंदु तिळिदिरुत्तानो आग राजनु विचारमाडदे दस्युगळन्नु प्रहरिसि ध्वंसगॊळिसबेकु.
+
+[^bmr_12_104_104_10]: आनॆ, कुदुरॆ, रथ, पदाति, बॊक्कस मत्तु धनिक वैश्यरु सेनॆय षडंगगळु (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा स्यान्महती सेना हयनागरथाकुला।  
@@ -1053,6 +1253,11 @@ When a king happens to have a large army consisting of sixfold forces and teemin
 He should also, through trusted agents, ascertain the doings of his foes in their cities and provinces.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुविनॊडनॆ सामोपायवु प्रशस्तवल्ल. दंडोपायवे प्रशस्तवादुदु. शत्रुगळॊंदिगॆ मृदुत्ववु प्रयोजनक्कॆ बरुवुदिल्ल. नेर आक्रमणवू प्रयोजनकरवागुवुदिल्ल. शत्रुराज्यद पैरु-पच्चॆगळन्नु हाळुमाडुवुदू उचितवल्ल. अवन बावि-सरोवरगळल्लि विषबॆरॆसुवुदू सरियल्ल. अदर कुरितागि मत्तॆ मत्तॆ विचारिसुवुदू सरियल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न सामदण्डोपनिषत् प्रशस्यते ।  
@@ -1081,6 +1286,15 @@ He should also, through trusted agents, ascertain the doings of his foes in thei
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आप्त जनर मूलक शत्रुविन पुर राष्ट्रगळल्लि राजनिगू-प्रजॆगळिगू मत्तु राज मत्तु अवन मंत्रि-सेनापतिगळ नडुवॆ परस्पर विरोधवुंटागुवंतॆ कृत्रिमगळन्नु नडॆसबेकु. हागॆये गुट्टिनल्लि राजन प्राणवन्नु तॆगॆदुकॊळ्ळुव पापकार्यवन्नू माडबेकागुत्तदॆ. आदरॆ तन्न यशस्सन्नु कळॆदुकॊळ्ळदे ई कार्यगळन्नु माडबेकु. [^bmr_12_104_104_11] [^bmr_12_104_104_12]
+
+[^bmr_12_104_104_11]: तथैव पापं न यशंप्रयोगात्। (भारत दर्शन).
+
+[^bmr_12_104_104_12]: संप्रयुक्तान् (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1116,6 +1330,11 @@ He should also, through trusted agents, ascertain the doings of his foes in thei
 Kings, O slayer of Vala and Vritra, pursuing their foes and entering their towers, seize and appropriate the best things that are obtainable there, and devise proper measures of policy in their own cities and dominions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलवृत्रसूदन! बुद्धिवंत भूमिपरु शत्रुविन पुरगळल्लि तम्म गुप्तचाररन्नु इरिसि अल्लि यथाविधियागि राजनीतियन्नु प्रयोगिसुत्ता अल्लिरुव भोगसामाग्रिगळन्नु वशपडिसिकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरापि चैषामनुसृत्य भूमिपाः  
@@ -1144,6 +1363,11 @@ Kings, O slayer of Vala and Vritra, pursuing their foes and entering their tower
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धिवंत राजनु आप्तरिगॆ गुप्तवागि संपत्तुगळन्नित्तु बहिरंगवागि अवरु दुष्टरॆंदु हेळि, अवरल्लिद्द  भोगवस्तुगळन्नॆल्ला कसिदुकॊंडु परराष्ट्रक्कॆ अट्टि, अल्लि अवरन्नु उपयोगिसिकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1183,6 +1407,13 @@ Kings, O slayer of Vala and Vritra, pursuing their foes and entering their tower
 <details><summary>Ganguli</summary>
 
 Making gifts of wealth unto them in private, and confiscating their possessions publicly, without, however, injuring them materially, and proclaiming that they are all wicked men that have suffered for their own misdeeds, kings should send their agents to the cities and provinces of their foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये रतिशास्त्रवन्नु तिळिदिरुव, स्वलंकृत, शास्त्रविधानदृष्टियिरुव, सुशिक्षित, भाष्यकथाविशारदरन्नु शत्रुगळ विषयदल्लि बळसिकॊळ्ळबेकु.” [^bmr_12_104_104_13]
+
+[^bmr_12_104_104_13]: तथैव चान्यैरपि शास्त्रवेदिभिः (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1226,6 +1457,11 @@ At the same time, in their own cities, they should, through other persons conver
 "Vrihaspati said, A wicked person is he who proclaims the faults of others at their back, who is inspired with envy at the accomplishments of others, and who remains silent when the merits of other people are proclaimed in his presence, feeling a reluctance to join in the chorus. Mere silence on such occasions is no indication of wickedness. A wicked person, however, at such times breathe heavily, bites his lips, and shakes his head. Such a person always mixes in society and speaks irrelevantly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “द्विजसत्तम! दुष्टनिगॆ याव लक्षणगळिरुत्तवॆ? दुष्टनॆंदु हेगॆ तिळिदुकॊळ्ळबहुदु? केळुत्तिरुव ननगॆ अदन्नु हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कानि लिङ्गानि दुष्टस्य भवन्ति द्विजसत्तम।  
@@ -1263,6 +1499,11 @@ _इन्द्रने पूछा—_ ‘द्विजश्रेष्�
 Such a man never does what he promises, when the eye of the person to whom he has given the assurance is not upon him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बृहस्पतियु हेळिदनु: “परोक्षदल्लि दुर्गुणगळन्ने ऎत्ति हेळुव मत्तु सद्गुणगळ कुरितु असूयॆपडुववनु दुष्टात्मनु. तन्न ऎदुरिगे इतररु तन्नन्नु हॊगळुवाग मुखवन्नु तिरुगिसि बायिमुच्चिकॊंडु सुम्मने कुळितुकॊळ्ळुववनु दुष्टात्मनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परोक्षमगुणानाह सद्‌गुणानभ्यसूयते ।  
@@ -1282,6 +1523,11 @@ _बृहस्पतिजीने कहा—_ देवराज! जो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नॊब्बरु सत्पुरुषर गुणगानमाडुत्तिरुवाग सुम्मने कुळितिद्दरू निट्टुसिरु बिडुवुदु, तुटि कच्चुवुदू मत्तु तलॆयन्नु अल्लाडिसुवुदू दुष्टर लक्षणवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1314,6 +1560,11 @@ _बृहस्पतिजीने कहा—_ देवराज! जो �
 When the eye of the person assured is on him, the wicked man does not even allude to the subject.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+करॆयदिद्दरू पदे पदे बंदु होगुत्ता निकट संपर्कवन्नु इट्टुकॊळ्ळुववनु, दूरहोदॊडनॆये बेरॆयवरॊंदिगॆ निंदिसुववनु, कण्णॆदुरिगॆ मात्र कार्यमाडि व्यक्तियु अगोचरनादॊडनॆये आ कार्यवन्नु निल्लिसिबिडुववनु, नोडिदरू मातनाडदिरुववनु – दुष्टात्मनॆंदु हेळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 करोत्यभीक्ष्णं संसृष्टमसंसृष्टश्च भाषते ।  
@@ -1338,6 +1589,11 @@ When the eye of the person assured is on him, the wicked man does not even allud
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लिंदलो बंदु यार जॊतॆयल्लियू ऊटक्कॆ कुळितु कॊळ्ळदे तानॊब्बने ऊटक्कॆ कुळितुकॊळ्ळुव, “इंदिन भोजनवु हिंदॆ इद्दंतॆ परिष्कृतवागिल्ल” ऎंदु अन्नवन्नु दूषिसुववनु दुष्टनॆंदे भाविसबेकु. हीगॆ कुळितुकॊळ्ळुवुदरल्लि, मलगुवुदरल्लि, प्रयाणमाडुवुदरल्लि ऎल्लदरल्लियू दुष्टजनर दुष्टभाववु ऎद्दु काणुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1364,6 +1620,11 @@ When the eye of the person assured is on him, the wicked man does not even allud
 The wicked man eats by himself (and not with others on the same board), and finds fault with the food placed before him, saying, 'All is not right today as on other days.' His disposition shows itself in the circumstances connected with his sitting, lying, and riding. Sorrowing on occasions of sorrow and rejoicing on occasions of joy, are the indications of a friend. An opposite behaviour furnishes the indications of an enemy. Keep in thy heart these sayings, O ruler of the gods!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मित्रनु कष्टदल्लिद्दरॆ तानू कष्टदल्लिद्दंतॆ भाविसुवुदु मत्तु मित्रनु संतोषभरितनागिद्दरॆ तानू संतोषपडुवुदु – इवु सन्मित्रन लक्षणगळु. इदक्कॆ विपरीतवागिरुवुदु शत्रुविन लक्षणवे सरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्तिरार्ते प्रिये प्रीतिरेतावन्मित्रलक्षणम् ।  
@@ -1383,6 +1644,11 @@ The wicked man eats by himself (and not with others on the same board), and find
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+त्रिदशाधिप! नानु हेळिद रीतियल्लि दुष्टरु-मित्ररन्नु तिळिदुकॊळ्ळबेकु. दुष्ट पुरुषर स्वभाववु बलवत्तरवागिरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1409,6 +1675,11 @@ The wicked man eats by himself (and not with others on the same board), and find
 The disposition of wicked men can never be concealed. I have now told thee, O foremost of deities, what the indications of a wicked person are. Having listened to the truths laid down in the scriptures, follow them duly, O ruler of the celestials!' [^g12_12_103_6_n1]
 
 [^g12_12_103_6_n1]: i.e., starts such subjects for conversation as do not arise naturally, for what he has in view is the proclaiming of the faults of other people, a topic in which he alone is interested and not his hearers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुरसत्तम! अमरेश्वर! शास्त्रतत्त्वार्थगळन्नु यथावत्तागि विचारमाडि नानु निनगॆ दुष्टरन्नु हेगॆ गुरुतिसबहुदु ऎन्नुवुदन्नु हेळिद्देनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1443,6 +1714,11 @@ The disposition of wicked men can never be concealed. I have now told thee, O fo
 "Bhishma continued, 'Having heard these words of Vrihaspati, Purandara, employed in subduing his foes, acted strictly according to them. Bent upon victory, that slayer of foes, when the opportunity came, obeyed these instructions and reduced all his enemies to subjection.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “शत्रुसंहारदल्लि निरतनागिद्द अरिहा पुरंदरनु बृहस्पतिय मातिनंतॆये नडॆदुकॊंडनु. यथोचित कालदल्लि विजयवन्नु साधिसलु प्रस्थानमाडि शत्रुगळन्नु सोलिसि तन्न अधीनरन्नागि माडिकॊंडनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तद्वचः शत्रुनिबर्हणे रत-  
@@ -1454,6 +1730,11 @@ The disposition of wicked men can never be concealed. I have now told thee, O fo
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _भीष्मजी कहते हैं—_ युधिष्ठिर! शत्रुओंके संहारमें तत्पर रहनेवाले शत्रुनाशक इन्द्रने बृहस्पतिजीका वह यथार्थ वचन सुनकर वैसा ही किया। उन्होंने उपयुक्त समयपर विजयके लिये यात्रा की और समस्त शत्रुओंको अपने अधीन कर लिया॥५३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि शांति पर्वदल्लि राजधर्म पर्वदल्लि इंद्रबृहस्पतिसंवाद ऎन्नुव नूरानाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -75,6 +75,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 The king once more said, ‘Bring Gandhari hither without delay, and all the Bharata ladies. Bring hither Kunti also, as well as all the other ladies with her.’ Having said these words unto Vidura, conversant with every duty, Dhritarashtra of righteous soul, deprived of his senses by sorrow, ascended on his car. Then Gandhari, afflicted with grief on account of the death of her sons, accompanied by Kunti and the other ladies of the royal household, came at the command of her lord to that spot where the latter was waiting for her. Afflicted with grief, they came together to the king. As they met, they accosted each other and uttered loud wails of woe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“बेगने गांधारियन्नू सर्व भरतस्त्रीयरन्नू करॆदुकॊंडु बा! नादिनि कुंतियन्नू अवळ बळियिरुव अन्य स्त्रीयरन्नु करॆदुकॊंडु बा!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शीघ्रमानय गान्धारीं सर्वाश्च भरतस्त्रियः।  
@@ -100,6 +105,11 @@ _धृतराष्ट्र बोले—_ गान्धारीको 
 Then Vidura, who had become more afflicted than those ladies, began to comfort them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मात्मा धर्मवित्तम विदुरनिगॆ हीगॆ हेळि शोकदिंद प्रज्ञॆयन्ने कळॆदुकॊंडिद्द अवनु रथवन्नेरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा स धर्मात्मा विदुरं धर्मवित्तमम्।  
@@ -120,6 +130,11 @@ Then Vidura, who had become more afflicted than those ladies, began to comfort t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शोकार्तळाद गांधारियू कूड पतिय मातिनंतॆ कुंति मत्तु इतर स्त्रीयरॊंदिगॆ राजनिद्दल्लिगॆ आगमिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गान्धारी पुत्रशोकार्ता भर्तुर्वचननोदिता ।  
@@ -139,6 +154,11 @@ Then Vidura, who had become more afflicted than those ladies, began to comfort t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन बळिबंदॊडनॆये शोकसमन्वितराद अवरॆल्लरू अन्योन्यर हॆसरन्नु कूगिकॊळ्ळुत्ता अन्योन्यर कुत्तिगॆयन्नु तब्बिहिडिदु बिक्कि बिक्कि अळतॊडगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +189,11 @@ Then Vidura, who had become more afflicted than those ladies, began to comfort t
 <details><summary>Ganguli</summary>
 
 Placing those weeping fair ones on the cars that stood ready for them, he set out (with them) from the city.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरन्नु समाधानगॊळिसुत्तिद्द क्षत्त विदुरनु अवरिंदागि स्वयं ताने दुःखितनादनु. कंबनियिंद मातुकट्टिद्द अवरॆल्लरन्नू रथदल्लि कुळ्ळिरिसिकॊंडु विदुरनु हस्तिनापुरदिंद हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -207,6 +232,11 @@ Placing those weeping fair ones on the cars that stood ready for them, he set ou
 At that time a loud wail of woe arose from every Kuru house.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुगळ ऎल्लर मनॆयल्लियू आग हृदयवन्ने सीळिबिडुव दॊड्ड आर्तनादवु केळिबरुत्तित्तु. कुमाररिंद हिडिदु हस्तिनापुरदल्लि ऎल्लरू शोकपीडितरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रणादः संजज्ञे सर्वेषु कुरुवेश्मसु।  
@@ -226,6 +256,11 @@ At that time a loud wail of woe arose from every Kuru house.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ देवतॆगळिगू नोडलु दॊरॆयदिद्द कुरुनारियरु तम्म पतिगळन्नु कळॆदु नगरद सामान्य जनर दृष्टिगू बीळुवंतादरु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -258,6 +293,11 @@ At that time a loud wail of woe arose from every Kuru house.
 The whole city, including the very children, became exceedingly afflicted with grief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुंदर केशराशिगळन्नु कॆदरि, आभरणगळन्नु कळचि, एकवस्त्रधारियरागि कुरु नारियरु अनाथरंतॆ होगुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकीर्य केशान् सुशुभान् भूषणान्यवमुच्य च।  
@@ -281,6 +321,11 @@ The whole city, including the very children, became exceedingly afflicted with g
 <details><summary>Ganguli</summary>
 
 Thoseladies that had not before this been seen by the very gods were now helpless, as they were, for the loss of their lords, seen by the common people. With their beautiful tresses all dishevelled and their ornaments cast off, those ladies, each attired in a single piece of raiment, proceeded most woefully. Indeed, they issued from their houses resembling white mountains, like a dappled herd of deer from their mountain caves after the fall of their leader.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंडिन नायकनन्नु कळॆदुकॊंड हॆण्णुजिंकॆगळु पर्वतद गुहॆगळिंद हॊरबरुवंतॆ श्वेतपर्वतगळंतिद्द भवनगळिंद अवरु हॊरबरुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -313,6 +358,11 @@ Thoseladies that had not before this been seen by the very gods were now helples
 These fair ladies, in successive bevies, O king, came out, filled with sorrow, and ran hither and thither like a herd of fillies on a circus yard. Seizing each other by the hand, they uttered loud wails after their sons and brothers and sires.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अंगळदल्लि सेरिद्द किशोरियर गुंपिनंतिद्द शोकार्त नारियर अनेक गुंपुगळु रणभूमिय कडॆ हॊरटवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान्युदीर्णानि नारीणां तदा वृन्दान्यनेकशः।  
@@ -343,6 +393,11 @@ These fair ladies, in successive bevies, O king, came out, filled with sorrow, a
 They seemed to exhibit the scene that takes place on the occasion of the universal destruction at the end of the Yuga. Weeping and crying and running hither and thither, and deprived of their senses by grief, they knew not what to do. Those ladies who formerly felt the blush of modesty in the presence of even companions of their own sex, now felt no blush of shame, though scantily clad, in appearing before their mothers-in-law.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परस्परर तोळन्नु हिडिदु तम्म पुत्ररु, सहोदररु मत्तु तंदॆयर हॆसरन्नु हेळि कूगिकॊळ्ळुत्तिद्द अवरु युगांतद लोकविनाशवु हेगिरुत्तदॆयॆंदु तोरिसुवंतिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रगृह्य बाहून् क्रोशन्त्यः पुत्रान् भ्रातॄन् पितॄनपि।  
@@ -368,6 +423,11 @@ They seemed to exhibit the scene that takes place on the occasion of the univers
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विलपिसुत्तिद्द, रोदिसुत्तिद्द, मत्तु अल्लिंदिल्लिगॆ ओडुत्ता शोकदिंद पीडितराद अवरु बुद्धियन्ने कळॆदुकॊंडु एनु माडबेकॆंदु तिळियदागिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +460,11 @@ They seemed to exhibit the scene that takes place on the occasion of the univers
 Formerly they used to comfort each other while afflicted with even slight causes of woe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ मॊदलु तम्म दासि मत्तु सखियर मुंदॆ बरलू नाचिकॊळ्ळुत्तिद्द अवरु ईग एकवस्त्ररागि निर्लज्जॆयिंद तम्म अत्तॆयर मुंदॆ निंतिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्रीडां जग्मुः पुरा याः स्म सखीनामपि योषितः।  
@@ -419,6 +484,11 @@ Formerly they used to comfort each other while afflicted with even slight causes
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! मॊदलु सण्णपुट्ट व्यसनगळल्लियू परस्पररन्नु समाधानपडिसुत्तिद्द आ शोकविह्वलरु ईग परस्पररन्नु नोडुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -443,6 +513,11 @@ Formerly they used to comfort each other while afflicted with even slight causes
 <details><summary>Ganguli</summary>
 
 Stupefied by grief, they now, O king, refrained from even casting their eyes upon each other.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रोदिसुत्तिद्द सहस्रारु नारियरिंद परिवृतनागि दीन राजनु नगरदिंद रणभूमिय कडॆ बेगने प्रयाणमाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -476,6 +551,11 @@ Stupefied by grief, they now, O king, refrained from even casting their eyes upo
 Surrounded by those thousands of wailing ladies, the king cheerlessly issued out of the city and proceeded with speed towards the field of battle. Artisans and traders and Vaishyas and all kinds of mechanics, issuing out of the city, followed in the wake of the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ राजनन्नु हिंबालिसुत्ता शिल्पिगळु, वर्तकरु, वैश्यरु मत्तु सर्व कर्मगळिंद उपजीवनवन्नु माडुत्तिद्दवरु नगरदिंद हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिल्पिनो वणिजो वैश्याः सर्वकर्मोपजीविनः।  
@@ -499,6 +579,11 @@ Surrounded by those thousands of wailing ladies, the king cheerlessly issued out
 <details><summary>Ganguli</summary>
 
 As those ladies, afflicted by the wholesale destruction that had overtaken the Kurus, cried in sorrow, a loud wail arose from among them that seemed to pierce all the worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुसंक्षयदिंदुंटाद शोकदिंद कूगिकॊळ्ळुत्तिद्द अवर महाशब्धवु मेलेरि भुवनगळन्नू व्यथॆगॊळिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -526,6 +611,11 @@ As those ladies, afflicted by the wholesale destruction that had overtaken the K
 All creatures that heard that wail thought that the hour of universal destruction had come when all things would be consumed by the fire that arises at the end of the Yuga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इरुववॆल्लवन्नू सुट्टुबिडुव युगांतद समयवु ईगले ऒदगिबंदितो ऎंदु भूतगळु तिळिदुकॊंडवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युगान्तकाले सम्प्राप्ते भूतानां दह्यतामिव।  
@@ -551,6 +641,11 @@ All creatures that heard that wail thought that the hour of universal destructio
 The citizens also (of Hastinapura), devoted to the house of Kuru, with hearts filled with anxiety at the destruction that had overtaken their rules, set up, O king, a wail that was as loud as that uttered by those ladies."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! कुरुनाशदिंद तुंबा उद्विग्नमनस्करागिद्द तम्मल्लिये अनुरक्तरागिद्द पौररु गट्टियागि अळतॊडगिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भृशमुद्विग्नमनसस्ते पौराः कुरुसंक्षये ।  
@@ -560,6 +655,11 @@ The citizens also (of Hastinapura), devoted to the house of Kuru, with hearts fi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज! कुरुकुलका संहार हो जानेसे अत्यन्त उद्विग्नचित्त हुए पुरवासी जो राजवंशके साथ पूर्ण अनुराग रखते थे, जोर-जोरसे रोने लगे॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि स्त्रीपर्वदल्लि धृतराष्ट्रनिर्गमन ऎन्नुव ऒंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

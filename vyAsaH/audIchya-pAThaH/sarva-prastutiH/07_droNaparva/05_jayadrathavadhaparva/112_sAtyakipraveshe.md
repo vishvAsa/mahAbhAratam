@@ -14,6 +14,11 @@ title_full = "112 सात्यकिकी अर्जुनके पास
 
 सात्यकिकी अर्जुनके पास जानेकी तैयारी और सम्मानपूर्वक विदा होकर उनका प्रस्थान तथा साथ आते हुए भीमको युधिष्ठिरकी रक्षाके लिये लौटा देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननिद्दॆडॆगॆ होगुत्तेनॆंदु सात्यकियु युधिष्ठिरनिगॆ हेळिदुदु (1-52). रथवन्नु सिद्धपडिसि, तानू सिद्धनागि, भीमसेननिगॆ युधिष्ठिरनन्नु रक्षिसुवंतॆ हेळि बीळ्कॊंडु सात्यकियु कौरव सेनॆयन्नु प्रवेशिसिदुदु (53-75).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "112 सात्यकिकी अर्जुनके पास
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Hearing these words of the king Yudhishthira the just, that bull among the Sinis feared the censure of Arjuna if he left the king. Seeing, however, the certainty of an imputation of cowardice by the people (if he disobeyed Yudhishthira), he said to himself, 'Let not people say that I am afraid of proceeding towards Arjuna.' Reflecting repeatedly on this, Satyaki, that hero invincible in battle, that bull among men, said these words unto king Yudhishthira the just, 'If thou thinkest that these arrangements will suffice for thy protection, O monarch, I will then do thy bidding and follow Vibhatsu. I tell thee truly, O king, that there is none in the three worlds who is dearer to me than Phalguna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “धर्मराजन आ मातन्नु केळि शिनिपुंगवनु महीपतियन्नु बिट्टुहोदरॆ पार्थनु एनु हेळुवनो ऎंदु हॆदरि शंकिसिदनु.
+
+भीतियिंद नानु फल्गुनन्नु रक्षिसलु होगलिल्ल ऎंदु जनरु नन्न मेलॆ विशेष अपराधवन्नु हॊरिसदिरलि ऎंदु अंदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +74,11 @@ _संजय कहते हैं—_ राजन्! धर्मराज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! बहुविधदल्लि योचिसि निर्धरिसि युद्धदुर्मद सात्यकियु धर्मराजनिगॆ ई मातन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +111,11 @@ _संजय कहते हैं—_ राजन्! धर्मराज�
 I will follow in his track at the command, O giver of honours.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“विशांपते! निन्न रक्षणॆगॆ व्यवस्थॆ माडियागिदॆ ऎंदु निनगन्निसिदरॆ, निन्न मातिनंतॆ माडुत्तेनॆ. बीभत्सुवन्नु अनुसरिसि होगुत्तेनॆ. निनगॆ मंगळवागलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतां चेन्मन्यसे रक्षां स्वस्ति तेऽस्तु विशाम्पते।  
@@ -113,6 +135,11 @@ I will follow in his track at the command, O giver of honours.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ पांडवनिगिंत प्रियरादवरु ई मूरु लोकगळल्लि यारू इल्ल. निजवन्ने निनगॆ हेळुत्तिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +177,11 @@ I will follow in his track at the command, O giver of honours.
 There is nothing that I will not do for thy sake.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मानद! निन्न संदेशदंतॆ नानु अवनिद्दल्लिगॆ होगुत्तेनॆ. नीनु एनु हेळिदरू अदन्नु नानु ऎंदू माडदे इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याहं पदवीं यास्ये संदेशात् तव मानद।  
@@ -169,6 +201,11 @@ There is nothing that I will not do for thy sake.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विपदरल्लि श्रेष्ठ! हिरियर वाक्यवु ननगॆ विशिष्टवादुदु. अदरल्लू निन्न वचनवु ननगॆ अत्यंत विशिष्टवादुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +227,11 @@ There is nothing that I will not do for thy sake.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजपुंगव! सहोदरराद कृष्ण-पांडवरु निन्न मातिनंतॆये नडॆदुकॊळ्ळुववरु. निनगॆ प्रियवादुदरल्लिये तॊडगिरुत्तारॆ. अदु ननगॆ तिळिदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रिये हि तव वर्तेते भ्रातरौ कृष्णपाण्डवौ।  
@@ -210,6 +252,11 @@ There is nothing that I will not do for thy sake.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! नरसत्तम! निन्न आज्ञॆयन्नु शिरसा धरिसि पांडवनिगोस्करवागि नानु दुर्भेद्यवाद ई सेनॆयन्नु भेदिसि होगुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तवाज्ञां शिरसा गृह्य पाण्डवार्थमहं प्रभो।  
@@ -229,6 +276,11 @@ There is nothing that I will not do for thy sake.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तिमिंगिलवु समुद्रवन्नु हेगो हागॆ ई द्रोणसेनॆयन्नु प्रवेशिसि ऎल्लि पांडवनिगॆ हॆदरि रथवरश्रेष्ठराद द्रौणि-कर्ण-कृपादिगळिंद रक्षितनागि, सेनॆगळन्नु आश्रयिसि राजा जयद्रथनु निंतिद्दानो अल्लिगॆ होगुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -288,6 +340,11 @@ Thy brothers, viz., Krishna and Dhananjaya, are always engaged in doing what is 
 The distance from here, O king, is three Yojanas. I think, of that spot where Partha stayeth, ready to slay Jayadratha! But though Partha is three Yojanas distant I shall yet follow in his track with a stout heart, and stay with him, O king, till Jayadratha's slaughter. What man is there that goes to battle without the commands of his superiors? And when one is commanded, O king, as I have been by thee, who is there like me that would not fight? I know that place whither I shall have to go, O lord! Teeming as this ocean-like host doth with ploughshare and darts and maces and shields and scimitars and swords and lances and foremost of shafts, I will today agitate this ocean.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! जयद्रथन वधॆगॆ सिद्धनागि पार्थनु निंतिरुव स्थळवु इल्लिंद मूरु योजनॆगळिवॆ ऎंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतस्त्रियोजनं मन्ये तमध्वानं विशाम्पते।  
@@ -311,6 +368,11 @@ The distance from here, O king, is three Yojanas. I think, of that spot where Pa
 <details><summary>Ganguli</summary>
 
 This elephant division, consisting of a thousand elephants, that thou seest, all belonging to the breed known by the name of Anjana and all endued with great prowess, which are all mounted by a large number of Mlecchas, delighting in battle and accomplished in smiting,--these elephants, O king, that are shedding their juicy secretions like rain-pouring clouds,--these never retreat if urged forward by those upon their backs. They cannot be vanquished, O king, unless they are slaughtered. Then again, those car-warriors numbering thousands., that thou seest, are all of royal lineage and are all Maharathas. They are called Rukmarathas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! मूरु योजनॆगळु होगबेकादरू नानु अंतरात्मदल्लि सुदृढनागिद्दु सैंधवन वधॆयागुववरॆगॆ अल्लि इरुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -349,6 +411,11 @@ This elephant division, consisting of a thousand elephants, that thou seest, all
 They are accomplished in weapons and battling from cars, as also in fighting from the backs of elephants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिरियर आदेशविल्लदे याव मनुष्यनु युद्धमाडुत्तानॆ? राजन्! निन्निंद आदेशवन्नु पडॆदु नन्नंतह यारु ताने युद्धमाडुवुदिल्ल? प्रभो! नानु ऎल्लिगॆ होगुत्तिरुवॆनो आ प्रदेशवन्नु नानु तिळिदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनादिष्टस्तु गुरुणा को नु युध्येत मानवः।  
@@ -375,6 +442,11 @@ They are accomplished in weapons and battling from cars, as also in fighting fro
 O monarch!
 
 Thorough masters of the science of weapons, they are accomplished in fighting with their fists.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॊडलि, शक्ति, गदॆ, प्रास, खड्ग, चर्म, ऋष्टि, तोमर, मत्तु श्रेष्ठ शरगळिंद ई सेनासागरवन्नु बाधिसि क्षोभॆगॊळिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -408,6 +480,11 @@ Thorough masters of the science of weapons, they are accomplished in fighting wi
 <details><summary>Ganguli</summary>
 
 Skilled in battling with maces, masters also of the art of close fight, they are equally clever in striking with scimitars and in falling upon the foe with sword and shield.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदेनु नोडुत्तिरुवॆयल्ल आ सहस्र आनॆगळ सेनॆयु वीर्यशालि अंजनक ऎंब हॆसरिन कुलदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -452,6 +529,13 @@ Skilled in battling with maces, masters also of the art of close fight, they are
 They are brave and learned, and animated by a spirit of rivalry.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नीरु सुरिसुव मोडगळंतॆ मदोदकवन्नु सुरिसुव ई आनॆगळ मेलॆ अनेक युद्धशौंड प्रहारि म्लेच्छरु इद्दारॆ.
+
+राजन्! मावुतरिंद कळुहिसल्पडदे इवु पलायनमाडुवुदिल्ल. इवुगळन्नु कॊल्लदॆये पराजयगॊळिसलागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नागा मेघनिभा राजन् क्षरन्त इव तोयदाः।  
@@ -485,6 +569,11 @@ They are brave and learned, and animated by a spirit of rivalry.
 Every day, O king, they vanquish a vast number of men in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अदो नीनु नोडुत्तिरुव रथिगळ गुंपिदॆयल्ल अदु रुक्मरथरॆंब हॆसरिन महारथ राजपुत्ररु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ यान् रथिनो राजन् सहस्रमनुपश्यसि ॥ १९ ॥  
@@ -514,6 +603,11 @@ Every day, O king, they vanquish a vast number of men in battle.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अवरु रथयुद्धदल्लि, अस्त्रगळल्लि मत्तु आनॆगळ मेलिंद युद्धमाडुवुदरल्लि निपुणरु; धनुर्वेददल्लि पारंगतरु मत्तु मुष्टियुद्धदल्लि कोविदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनुर्वेदे गताः पारं मुष्टियुद्धे च कोविदाः।  
@@ -533,6 +627,11 @@ Every day, O king, they vanquish a vast number of men in battle.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गदायुद्धदल्लि विशेषज्ञराद अवरु समीपयुद्धदल्लियू कुशलरु. खड्गप्रहरणदल्लि मत्तु खड्ग-गुराणिगळ प्रहारदल्लि परिणतरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -564,6 +663,11 @@ Every day, O king, they vanquish a vast number of men in battle.
 They are commanded by Karna and devoted to Duhsasana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! तरबेति हॊंदिद आ शूररु परस्पररॊडनॆ स्पर्धिसुत्तारॆ. नित्यवू समरदल्लि मनुष्यरन्नु गॆल्लुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यं हि समरे राजन् विजिगीषन्ति मानवान्।  
@@ -587,6 +691,11 @@ They are commanded by Karna and devoted to Duhsasana.
 <details><summary>Ganguli</summary>
 
 Even Vasudeva applauds them as great car-warriors.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! कर्णनिंद सोलिसल्पट्ट, दुःशासननन्नु अनुसरिसुव ई रथोदाररन्नु वासुदेवनू कूड प्रशंसिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -614,6 +723,13 @@ Even Vasudeva applauds them as great car-warriors.
 Always solicitous of Karna's welfare, they are obedient to him. It is at Karna's command, O king, that returning from their pursuit of Arjuna and, therefore, unfatigued and unworn, those brave warriors, cased in impenetrable armour and armed with strong bows, are certainly waiting for me, ordered by Duryodhana also.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सततवू कर्णन वशदल्लिद्दुकॊंडु अवनिगॆ प्रियवादुदन्ने बयसुव अवरु अवनदे मातिनंतॆ श्वेतवाहननॆडॆगॆ तॆरळिद्दारॆ.
+
+आयासगॊळ्ळद मत्तु गायगॊळ्ळद अवरु दृढ कवच-कार्मुकगळन्नु हिडिदु धार्तराष्ट्रन शासनदंतॆ ननगागिये कादुकॊंडिरुवंतिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यैव वचनाद् राजन् निवृत्ताः श्वेतवाहनात्।  
@@ -638,6 +754,11 @@ Always solicitous of Karna's welfare, they are obedient to him. It is at Karna's
 <details><summary>Ganguli</summary>
 
 Crushing them in battle for thy good, O Katirava, I shall then follow in the track of Savyasachin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव! निनगॆ प्रीतिगागि इवरन्नु संग्रामदल्लि मथिसि नंतर सव्यसाचिय बळिगॆ होगुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -674,6 +795,13 @@ Crushing them in battle for thy good, O Katirava, I shall then follow in the tra
 Those other elephants, O king, seven hundred in number, that thou seest, all cased in armour and ridden by Kiratas, and decked with ornaments, the king of the Kiratas, desirous of his life, had formerly presented to Savyasachin together with many servants in their train. These, O king, were formerly employed in doing thy business.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अल्लिरुव इतर एळु नूरु आनॆगळन्नु नोडु! कवचधारिगळाद किरातरु अवुगळन्नु एरिद्दारॆ.
+
+अलंकृतनागिरुव आ किरातराजनु हिंदॆ सव्यसाचिगॆ सेवकरन्नित्तु तन्न जीववन्नु उळिसिकॊंडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यांस्त्वेतानपरान् राजन्‌ नागान् सप्त शतानिमान् ॥ २७ ॥  
@@ -707,6 +835,11 @@ Those other elephants, O king, seven hundred in number, that thou seest, all cas
 <details><summary>Ganguli</summary>
 
 Behold the vicissitudes that time brings about, for these are now battling against thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! हिंदॆ इवनु निन्न दृढ सेवकनागिद्दनु. आदरॆ इंदु निन्नॊडनॆ युद्धमाडुत्तिद्दानॆ. कालद पर्ययवन्नु नोडु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -748,6 +881,11 @@ Those elephants are ridden by Kiratas difficult of defeat in battle.
 They are accomplished in fighting from elephants, and are all sprung from the race of Agni. Formerly, they were all vanquished in battle by Savyasachin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई युद्धदुर्मद किरातरु दॊड्ड देहदवरु. आनॆगळन्नु पळगिसुवुदरल्लि परिणितरु. ऎल्लरू अग्नियंतह कण्णुळ्ळवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषामेते महामात्राः किराता युद्धदुर्मदाः ॥ ३० ॥  
@@ -781,6 +919,13 @@ They are accomplished in fighting from elephants, and are all sprung from the ra
 <details><summary>Ganguli</summary>
 
 They are now waiting for me carefully, under the orders of Duryodhana. Slaying with my shafts, O king, these Kiratas difficult of defeat in battle, I shall follow in the track of Arjuna who is intent on the slaughter of the ruler of the Sindhus.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवरॆल्लरू संग्रामदल्लि सव्यसाचियिंद सोतु, दुर्योधनन वशक्कॆ बंदु ननगागि इंदु सेरि कायुत्तिद्दारॆ.
+
+राजन्! ई युद्धदुर्मद किरातरन्नु शरगळिंद भेदिसि सैंधवन वधॆयल्लि तॊडगिरुव पांडवन बळि होगुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -818,6 +963,13 @@ They are now waiting for me carefully, under the orders of Duryodhana. Slaying w
 Those (other) huge elephants, sprung from the race of Arjuna, of impenetrable hides, well-trained, and adorned, and from whose mouths the juicy secretions are trickling down, and which are well-adorned with armour made wholly of gold are very formidable in battle and resemble Airavata himself. They have come from the northern hills, and are ridden by fierce robbers that are of strong limbs, that are all foremost of warriors, and that are cased in steel coats of mail. There, amongst them, are persons born of the cow, or the ape, or of diverse other creatures, including those born of men. That division of the assembled Mlecchas that are all sinful and that come from the fastnesses of Himavat, seem at a distance to be of smoky colour. Obtaining these, and countless Kshatriyas, as also Kripa and that foremost of car-warriors, viz., Drona and the ruler of the Sindhus, and the Karna, he thinks lightly of the Pandavas. Impelled by fate, he regards himself crowned with success. Those I have named will, however, today be within reach of my arrows.
 
 They shall not escape me, O son of Kunti, even if they be endued with the speed of the mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई अंजन कुलदल्लि हुट्टिद बायियिंद मदोदकवन्नु सुरिसुत्तिरुव महा आनॆगळु कर्कशवागिवॆ मत्तु विनीतवादवु कूड.
+
+राजन्! बंगारद कवचगळिंद विभूषितगॊंड अवॆल्लवू रणदल्लि ऐरावतदंतॆ गुरियिट्टु होराडुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -863,6 +1015,13 @@ They shall not escape me, O son of Kunti, even if they be endued with the speed 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवु उत्तर पर्वतदेशदिंद बंदिवॆ. अवुगळन्नु तीक्ष्ण कर्कश, श्रेष्ठयोधराद दस्युगळन्नु उक्किन कवचगळन्नु धरिसि एरिद्दारॆ.
+
+अवरल्लि गोविन योनियल्लि, वानर योनियल्लि, मत्तु अनेक योनिगळल्लि जनिसिद, मनुष्य योनियवरू इद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्कशैः प्रवरैर्योधैः कार्ष्णायसतनुच्छदैः ।  
@@ -889,6 +1048,11 @@ They shall not escape me, O son of Kunti, even if they be endued with the speed 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिमालयद दुर्गगळल्लि वासिसुव आ पापकर्मिगळ, कॆट्टवर सेनॆयु दूरदिंद हॊगॆय बण्णवन्नु हॊंदिरुवंतॆ काणिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -923,6 +1087,11 @@ They shall not escape me, O son of Kunti, even if they be endued with the speed 
 Much regarded always by Duryodhana, that prince who dependeth upon the prowess of others, those warriors, afflicted with my clouds of shafts, will meet with destruction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवर ई समग्र गजसेनॆयन्नु पडॆदु, मत्तु कृप, सौमदत्ति, रथिगळल्लि श्रेष्ठ द्रोण, सिंधुराज, मत्तु कर्णरन्नु पडॆदु दुर्योधननु पांडवरन्नु कीळागि काणुत्तानॆ. कालदिंद प्रचोदितनागि तन्नन्नु ताने कृतार्थनादॆनॆंदु तिळिदुकॊंडिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् दुर्योधनो लब्ध्वा समग्रं राजमण्डलम् ॥ ३८ ॥  
@@ -953,6 +1122,11 @@ Much regarded always by Duryodhana, that prince who dependeth upon the prowess o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इवरॆल्लरू नन्न नाराचगळ दारियल्लि बरुत्तारॆ. कौंतेय! ऒंदुवेळॆ इवरु मनोवेगवन्नु हॊंदिद्दरू नन्निंद तप्पिसिकॊळ्ळलाररु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तु सर्वेऽद्य सम्प्राप्ता मम नाराचगोचरम् ॥ ४० ॥  
@@ -978,6 +1152,11 @@ Much regarded always by Duryodhana, that prince who dependeth upon the prowess o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू इतरर वीर्यवन्नवलंबिसि जीविसुव अवनन्नु सेरिरुव अवरु नन्न शरौघगळिंद पीडितनागि विनाशहॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1015,6 +1194,11 @@ Much regarded always by Duryodhana, that prince who dependeth upon the prowess o
 Those other car-warriors, O king, whom thou seest, and who have golden standards and are difficult of being resisted, are called Kamvojas. They are brave and accomplished, and firmly devoted to the science of weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई मूवरु कांचनध्वजवुळ्ळ रथिगळु काणुत्तारल्ला अवरु तडॆयलसाद्यवाद  कांबोजरॆंब हॆसरुळ्ळवरु. नीनु इवर कुरितु केळिरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये त्वेते रथिनो राजन् दृश्यन्ते काञ्चनध्वजाः ॥ ४२ ॥  
@@ -1044,6 +1228,11 @@ Those other car-warriors, O king, whom thou seest, and who have golden standards
 <details><summary>Ganguli</summary>
 
 Desiring one another's welfare they are all firmly united.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु शूररु, विद्यावंतरु, धनुर्वेददल्लि निष्ठॆयन्निट्टुकॊंडिरुववरु. अन्योन्यर हितैषिगळाद इवरु तुंबा संघटितरागिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1078,6 +1267,11 @@ Desiring one another's welfare they are all firmly united.
 They constitute a full Akshauhini of wrathful warriors, O Bharata, and are staying carefully for my sake, well-protected by the Kuru heroes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! कुरुवीररिंद रक्षितवाद धार्तराष्ट्रन अक्षौहिणियू कूड संरब्धवागि ननगागि प्रयत्निसि निंतिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षौहिण्यश्च संरब्धा धार्तराष्ट्रस्य भारत ॥ ४४ ॥  
@@ -1107,6 +1301,13 @@ They constitute a full Akshauhini of wrathful warriors, O Bharata, and are stayi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! नन्न मेलॆये कण्णन्निट्टु जागरूकरागि कायुत्तिद्दारॆ. हुताशननु हुल्लुमॆदॆयन्नु हेगो हागॆ नानु अवरन्नु नाशगॊळिसुत्तेनॆ.
+
+आदुदरिंद राजन्! रथवन्नु सिद्धगॊळिसुववरु ऎल्ल उपकरणगळन्नू, आयुधगळन्नू इरिसि रथवन्नु सिद्धपडिसलि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1145,6 +1346,11 @@ They constitute a full Akshauhini of wrathful warriors, O Bharata, and are stayi
 They are on the alert, O king, with their eyes on me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई संग्रामदल्लि विविध आयुधगळन्नु हिडिदु होगिरबेकु. आचार्यरु ऒंदु रथदल्लि ऎष्टिरबेकॆंदु उपदेशिसुत्तारो अदक्कू ऐदु पट्टु नन्न रथदल्लिरिसलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिंस्तु किल सम्मर्दे ग्राह्यं विविधमायुधम् ॥ ४७ ॥  
@@ -1174,6 +1380,11 @@ They are on the alert, O king, with their eyes on me.
 <details><summary>Ganguli</summary>
 
 I shall certainly destroy them all, like fire destroying a heap of straw.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ क्रुद्ध सर्पगळ विषदंतिरुव, नाना शस्त्रगळिंद कूडिरुव, विविध आयुधगळन्नु हिडिद योधरिंद कूडिद कांबोजरन्नु ऎदुरिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1212,6 +1423,11 @@ I shall certainly destroy them all, like fire destroying a heap of straw.
 Therefore, O king, let those that equip cars, place quivers and all necessaries on my car in proper places. Indeed, in such a dreadful battle, diverse kinds of weapons ought to be taken. Let the car be equipped (with necessaries) five times more than what professors of military science direct, for I shall have to encounter the Kamvojas who resemble fierce snakes of virulent poison. I shall have also to encounter the Kiratas who are armed with diverse weapons of warfare, who resemble virulent poison, who are accomplished in smiting, who have always been well-treated by Duryodhana, and who on that account are always intent on Duryodhana's welfare.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजा दुर्योधनन हितैषिगळाद, अवनिंद लालिसल्पट्ट, विषसमान प्रहारिगळाद किरातरन्नु ऎदुरिसुववनिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किरातैश्च समेष्यामि विषकल्पैः प्रहारिभिः ॥ ४९ ॥  
@@ -1248,6 +1464,11 @@ Therefore, O king, let those that equip cars, place quivers and all necessaries 
 I shall also have to encounter the Sakas endued with prowess equal to that of Sakra himself, who are fierce as tire, and difficult to put out like a blazing conflagration.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पावकनंतॆ उरियुत्तिरुव, अग्नियंतॆ दुराधर्षरागिरुव, शक्रन समनाद पराक्रमवुळ्ळ शकरन्नु कूड ऎदुरिसलिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शकैश्चापि समेष्यामि शक्रतुल्यपराक्रमैः ॥ ५० ॥  
@@ -1273,6 +1494,11 @@ I shall also have to encounter the Sakas endued with prowess equal to that of Sa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! रणदल्लि कालनंतॆ दुरासदरागिरुव इन्नू अन्य विविध योधरॊंदिगॆ मत्तु अनेक युद्ध दुर्मदरॊंदिगॆ होराडुववनिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1305,6 +1531,11 @@ I shall also have to encounter the Sakas endued with prowess equal to that of Sa
 Indeed, O king, I shall have to encounter in battle many warriors difficult of being resisted.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नन्न रथक्कॆ प्रमुख शुभलक्षणगळन्नु हॊंदिद, विश्रांतिहॊंदिरुव, तिनिसु-पानीयगळन्नु तॆगॆदुकॊंडिरुव कुदुरॆगळन्नु पुनः कट्टलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद्‌ वै वाजिनो मुख्या विश्रान्ताः शुभलक्षणाः ॥ ५२ ॥  
@@ -1335,6 +1566,11 @@ Indeed, O king, I shall have to encounter in battle many warriors difficult of b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर राजनु अवन रथदल्लि सर्व उपासंगगळन्नू, सर्व उपकरणगळन्नू, मत्तु विविध शस्त्रगळन्नू इरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1373,6 +1609,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 For this let well-known steeds of best breed and graced with auspicious marks be yoked to my car, after causing their thirst to be slaked and after grooming them duly!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनरु ऎल्लकडॆगळिंद आ नाल्कु उत्तम कुदुरॆगळन्नु बिच्चि, रसवत्ताद पानीयवन्नु कुडिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तान् सर्वतो युक्तान् सदश्वांश्चतुरो जनाः ॥ ५४ ॥  
@@ -1409,6 +1650,17 @@ For this let well-known steeds of best breed and graced with auspicious marks be
 <details><summary>Ganguli</summary>
 
 "Sanjaya continued, 'After this, Yudhishthira caused quivers full of shafts, and diverse kinds o weapons, and, indeed, all necessaries, to be placed on Satyaki's car. Then, people caused his four well-harnessed and excellent steeds to drink and walk, bathe and eat, and having adorned them with golden chains and plucked out their arrows, those animals, that had (for these operations) been freed from the yoke, and that were of the hue of gold and well-trained and endued with great speed and cheerful and exceedingly docile, were duly yoked again unto his car. And upon that car was set up a tall standard bearing a lion of golden maces. And that standard had attached round it banners of the hue of white clouds and decked with gold was also placed upon that vehicle bearing a heavy weight of weapons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुडिसिद नंतर तिरुगाडिसि, बाणगळन्नु कित्तु, स्नानमाडिसि आ नाल्कू कुदुरॆगळन्नु बंगारद मालॆगळिंद अलंकरिसिदरु.
+
+आ बॆळ्ळियबण्णदिंद हॊळॆयुत्तिद्द, विनीतराद, शीघ्रगामिगळाद, संहृष्ट मनस्कराद, आ अव्यग्र कुदुरॆगळन्नु विधिवत्तागि रथक्कॆ कट्टलायितु.
+
+रथवन्नु सिंहद महाध्वजदिंद, हेमकेसर मालॆगळिंद, बंगार-मणि-विद्रुम-चित्रगळिंद कूडिद केतुगळिंद, बिळिय मोडगळंतॆ प्रकाशिसुव पताकॆगळिंद अलंकरिसिदरु.
+
+बंगारद दंडद मेलॆ चत्रविद्दितु. बहुशस्त्रगळिंद तुंबिद्द अदक्कॆ विधिवत्तागि बंगारद तगडन्नु मुच्चलायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1464,6 +1716,11 @@ For this let well-known steeds of best breed and graced with auspicious marks be
 After those steeds, adorned with trappings of gold, had been yoked to that car, the younger brother of Daruka, who was the charioteer and the dear friend of Satyaki, came and represented unto the latter that the car had been duly equipped, like Matali representing the equipment of the car unto Vasava himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासवनिगॆ मातलियु हेगो हागॆ दारुकन तम्म, अवन प्रियसख, सूतनु रथवु सिद्धवागिदॆयॆंदु निवेदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दारुकस्यानुजो भ्राता सूतस्तस्य प्रियः सखा।  
@@ -1483,6 +1740,11 @@ After those steeds, adorned with trappings of gold, had been yoked to that car, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर श्रीमतरल्लि श्रेष्ठ सात्यकियु स्नानमाडि शुचिर्भूतनागि, कौतुकमंगलवन्नु माडिकॊंडु, साविर स्नातकरिगॆ बंगारद मॊहरुगळन्नित्तु अवर आशीर्वादगळिंद आवृतनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1526,6 +1788,15 @@ After those steeds, adorned with trappings of gold, had been yoked to that car, 
 Satyaki then, having taken a bath and purified himself and undergone every auspicious ceremony, gave nishkas of gold unto a thousand Snataka Brahmanas who uttered benedictions upon him. Blessed with those benedictions Satyaki that foremost of handsome men, that hero worthy of worship, having drunk kairata, honey, shone resplendent, with reddened eyes rolling in intoxication.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवनु मधुपर्कवन्नु सेविसि, कैलावत मधुवन्नु कुडिदु मदविह्वललोचननागि लोहिताक्षनादनु.
+
+वीररु मुट्टबेकाद कंचिन पात्रॆयन्नु मुट्टि हर्षदिंद उब्बि तेजस्सिनल्लि द्विगुणितनागि पावकनंतॆ प्रज्वलिसिदनु. अनंतर आ रथिगळल्लि श्रेष्ठनु शरदॊंदिगॆ धनुस्सन्नॆत्तिकॊंडनु.
+
+विप्ररिंद स्वस्तिवाचनगळन्नु माडिसिकॊंडु कवचदिंद समलंकृतगॊंडु कन्यॆयरिंद लाज-गंध-मालॆगळिंद अभिनंदितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आशीर्वादैः परिष्वक्तः सात्यकिः श्रीमतां वरः।  
@@ -1552,6 +1823,11 @@ Satyaki then, having taken a bath and purified himself and undergone every auspi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरन चरणगळिगॆ कैमुगिदु अभिवंदिसि, अवनु नॆत्तियन्नु आघ्राणिसलु, महारथवन्नु एरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरस्य चरणावभिवाद्य कृताञ्जलिः ।  
@@ -1575,6 +1851,11 @@ Satyaki then, having taken a bath and purified himself and undergone every auspi
 <details><summary>Ganguli</summary>
 
 Having touched a brazen mirror and filled with great joy, his energy became doubled, and himself looked like a blazing fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवन हृष्ट सुपुष्ट गाळिय वेगवुळ्ळ अजेय सिंधुदेशद कुदुरॆगळु कॆनॆदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1664,6 +1945,11 @@ Beholding those two chastisers of foes on the point of penetrating thy host, the
 Then Satyaki, seeing Bhima cased in mail and following him, saluted that hero and spoke unto him these delightful words. Indeed, heroic Satyaki, with every limb filled with joy, said unto Bhima, 'Do thou, O Bhima, protect the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग हर्षपरीतांगनाद सात्यकियु भीमनिगॆ हेळिदनु: “भीम! नीनु राजनन्नु रक्षिसु. ईग इदे निन्न अतिमुख्य कार्यवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संनद्धमनुगच्छन्तं दृष्ट्वा भीमं स सात्यकिः।  
@@ -1683,6 +1969,11 @@ Then Satyaki, seeing Bhima cased in mail and following him, saluted that hero an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+समयवु मुगिदिरुव ई सेनॆयन्नु भेदिसि प्रवेशिसुत्तेनॆ. ईग मत्तु अनंतर राजनन्नु रक्षिसुवुदु श्रेयस्करवादुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1708,6 +1999,11 @@ Then Satyaki, seeing Bhima cased in mail and following him, saluted that hero an
 <details><summary>Ganguli</summary>
 
 Even this is thy duty above all things. Piercing through this host whose hour hath come. I will proceed. Whether now or hence, the protection of the king is thy highest duty. Thou knowest my prowess, thou desirest my good, return, O Bhima!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! नन्न वीर्यवु निनगॆ तिळिदिदॆ. निन्नदु ननगॆ तिळिदिदॆ. आदुदरिंद भीम! ननगॆ प्रियवादुदन्नु बयसुवॆयादरॆ हिंदिरुगु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1747,6 +2043,11 @@ Even this is thy duty above all things. Piercing through this host whose hour ha
 Thus addressed by Satyaki, Bhima replied, Go then, for the success of thy object.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवनु सात्यकिगॆ हेळिदनु: “निन्न कार्यसिद्धिगॆ हॊरडु! पुरुषसत्तम! नानु राजन रक्षणॆयन्नु माडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथोक्तः सात्यकिं प्राह व्रज त्वं कार्यसिद्धये ॥ ७३ ॥  
@@ -1776,6 +2077,11 @@ Thus addressed by Satyaki, Bhima replied, Go then, for the success of thy object
 <details><summary>Ganguli</summary>
 
 O best of men, I will protect the king.' Thus addressed, he of Madhu's race answered Bhima, saying, 'Go back, O son of Pritha! My success is certain, since won over by my merits, thus, O Bhima, art today obedient to my wishes. Indeed, O Bhima, as these auspicious omens tell me, my victory is assured.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु माधवनु भीमसेननिगॆ उत्तरिसिदनु: “पार्थ! होगु! होगु! इंदु नन्न विजयवु निश्चितवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1811,6 +2117,13 @@ O best of men, I will protect the king.' Thus addressed, he of Madhu's race answ
 After the sinful ruler of the Sindhus has been slain by the high-souled son of Pandu, I shall embrace king Yudhishthira of virtuous soul.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्नल्ले अनुरक्तनाद नीनु इंदु नन्न वशदल्लि बंदिद्दीयॆ. भीम! निमित्तगळु कूड धन्यनागुवॆनॆंदे ननगॆ हेळुत्तिवॆ.
+
+पापि सैंधवनु महात्म पांडवनिंद हतनादनंतर धर्मात्म राजनन्नु अप्पिकॊळ्ळुत्तेनॆ ऎन्नुवुदरल्लि संशयविल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यन्मे गुणानुरक्तश्च त्वमद्य वशमास्थितः ॥ ७५ ॥  
@@ -1840,6 +2153,11 @@ After the sinful ruler of the Sindhus has been slain by the high-souled son of P
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि भीमनन्नु बीळ्कॊंडु आ महामननु हुलियॊंदु जिंकॆगळ हिंडन्नु ऎवॆयिक्कदे निन्न सेनॆयन्नु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1873,6 +2191,11 @@ After the sinful ruler of the Sindhus has been slain by the high-souled son of P
 Having said these words unto Bhima and dismissing him with an embrace that illustrious warrior eyed thy troops, like a tiger eyeing a herd of deer. Beholding him thus looking at thy army, O king, thy troops become once more stupefied and began to tremble violently.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! अवनु हागॆ निन्न सेनॆयन्नु प्रवेशिसलु प्रयत्निसुत्तिरलु अदु मूढवागि पुनः एनु माडबेकॆंदु तोचदे कंपिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्वा प्रविविक्षन्तं सैन्यं तव जनाधिप ॥ ७८ ॥  
@@ -1898,6 +2221,11 @@ Having said these words unto Bhima and dismissing him with an embrace that illus
 Then, O king, Satyaki desirous of seeing Arjuna at the command of king Yudhishthira the just, suddenly dashed against thy troops.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! धर्मराजन शासनदंतॆ अर्जुननन्नु काणलु ऒम्मॆले सात्यकियु निन्न सेनॆय मेलॆरगिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रयातः सहसा तव सैन्यं स सात्यकिः ॥ ७९ ॥  
@@ -1907,6 +2235,11 @@ Then, O king, Satyaki desirous of seeing Arjuna at the command of king Yudhishth
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! तदनन्तर धर्मराजकी आज्ञाके अनुसार अर्जुनसे मिलनेके लिये सात्यकि आपकी सेनाकी ओर वेगपूर्वक बढ़े॥७९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि जयद्रथवध पर्वदल्लि सात्यकिप्रवेश ऎन्नुव ऎंभत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

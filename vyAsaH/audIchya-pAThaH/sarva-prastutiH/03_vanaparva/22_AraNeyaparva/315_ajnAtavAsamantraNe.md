@@ -14,6 +14,11 @@ title_full = "315 अज्ञातवासके लिये अनुमत
 
 अज्ञातवासके लिये अनुमति लेते समय शोकाकुल हुए युधिष्ठिरको महर्षि धौम्यका समझाना, भीमसेनका उत्साह देना तथा आश्रमसे दूर जाकर पाण्डवोंका परस्पर परामर्शके लिये बैठना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनु हदिमूरनॆय अज्ञातवासद वर्षक्कॆ हॊरडलु सिद्धनागि ब्राह्मणरॊंदिगॆ बीळ्कॊळ्ळुवाग दुःखितनागि मूर्छॆगॊंडिदुदु (1-7). आग धौम्यनु समाधानगॊळिसिदुदु (8-19). पांडवरु अज्ञातवासक्कॆ तॆरळिदुदु (20-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,13 @@ title_full = "315 अज्ञातवासके लिये अनुमत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “धर्मनिंद अप्पणॆयन्नु पडॆदु सत्यविक्रम संशितव्रत पांडवरु हदिमूरनॆय वर्षवन्नु अज्ञातवासदल्लि कळॆयलु सिद्धरागि विनीतरागि विध्वांसर सहित कुळितुकॊंडरु.
+
+शिष्ठराद आ महात्म धृतव्रतरु अंजलीबद्धरागि, अवर मेलिन भक्तियिंद अवरॊंदिगॆ वनदल्लि वासिसुत्तिरुव तपस्विगळिगॆ आ वनवासद कॊनॆयल्लि बीळ्कॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -80,6 +92,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Vaisampayana continued,--"Commanded by the Lord of justice to thus spend in disguise the thirteenth year of non-discovery, the high-souled Pandavas, observant of vows and having truth for prowess, sat before those learned and vow-observing ascetics that from regard were dwelling with them in their exile in the forest. And with joined hands they said these words, with the intention of obtaining permission to spend the thirteenth year in the manner indicated. And they said, 'Ye know well that the sons of Dhritarashtra have by deceit deprived us of our kingdom, and have also done us many other wrongs!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“धार्तराष्ट्ररिंद नावु हेगॆ बहु विधगळल्लि राज्य मत्तु नम्मदॆल्लवन्नू कळॆदुकॊंडॆवु निमगॆ तिळिदे इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदितं भवतां सर्वं धार्तराष्ट्रैर्यथा वयम्।  
@@ -106,6 +123,11 @@ Vaisampayana continued,--"Commanded by the Lord of justice to thus spend in disg
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ईग तुंबा कष्टपट्टु नावु हन्नॆरडु वर्षगळु वनदल्लि वासिसिदॆवु. उळिद हदिमूरनॆय वर्षवन्नु ऒप्पंददंतॆ अज्ञातवासवन्नू कूड नावु कष्टदिंदले कळॆयुत्तेवॆ. नमगॆ अनुज्ञॆयन्नु नीडि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उषिताश्च वने कृच्छ्रे वयं द्वादश वत्सरान्।  
@@ -131,6 +153,11 @@ Vaisampayana continued,--"Commanded by the Lord of justice to thus spend in disg
 <details><summary>Ganguli</summary>
 
 We have passed twelve years in the forest in great affliction. The thirteenth year only, which we are to spend unrecognised, yet remaineth. It behoveth you to permit us now to spend this year in concealment! Those rancorous enemies of ours Suyodhana, the wicked-minded Kama, and Suvala's son should they discover us, would do mighty wrong to the citizens and our friends!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नमगॆ अत्यंत वैरि, दुष्टात्म सुयोधननु कर्ण मत्तु सौबलनॊडगूडि नम्मन्नु हुडिकिदरॆ नमगॆ, नम्म पुरजनरिगॆ, स्वजनरिगॆ तॊंदरॆयन्नु नीडबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -173,6 +200,11 @@ We have passed twelve years in the forest in great affliction. The thirteenth ye
 Shall we all with the Brahmanas, be again established in our own kingdom?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुंदॆ नावु ब्राह्मणरॊडनॆ नम्म राष्ट्रदल्लि नम्म राज्यदल्लि ऒट्टिगे इरुवंतॆ आगुवुदो इल्लवो!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि नस्तद् भवेद् भूयो यद् वयं ब्राह्मणैः सह।  
@@ -201,6 +233,11 @@ Shall we all with the Brahmanas, be again established in our own kingdom?
 <details><summary>Ganguli</summary>
 
 Having said this, that pure-spirited son of Dharma king Yudhishthira, overwhelmed with grief and with accents choked in tears, swooned away.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कण्णीरु तुंबिद कंठदल्लि हीगॆ मातनाडि दुःखशोकार्तनाद आ शुचि धर्मसुत राजा युधिष्ठिरनु मूर्छितनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -235,6 +272,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल ब्राह्मणरू, सहोदररू ऒट्टिगे अवनिगॆ आश्वासनॆयन्नित्तरु. आग धौम्यनु महार्थवुळ्ळ ई मातुगळन्नु नृपतिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमथाश्वासयन् सर्वे ब्राह्मणा भ्रातृभिः सह।  
@@ -262,6 +304,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Thereupon the Brahmanas, together with his brothers began to cheer him up. Then Dhaumya spake unto the king these words fraught with mighty meaning,--'O king, thou art learned and capable of bearing privations, art firm in promise, and of subdued sense!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! नीनु तिळिदवनु. नियंत्रिसिकॊंडिरुववनु. सत्यसंधनु. जितेंद्रियनु. इंथह नररु ई रीतियल्लि यावुदे आपत्तिनल्लियू बुद्धियन्नु कळॆदुकॊळ्ळुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजन् विद्वान् भवान् दान्तः  
@@ -287,6 +334,11 @@ Thereupon the Brahmanas, together with his brothers began to cheer him up. Then 
 <details><summary>Ganguli</summary>
 
 Men of such stamp are not overwhelmed by any calamity whatever. Even the high-souled gods themselves have wandered over various places in disguise, for the purpose of overcoming foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म देवतॆगळु कूड बहळ बारि आपत्तन्नु पडॆदाग अवर वैरिगळन्नु निग्रहिसलु अल्लल्लि वेषमरॆसिकॊंडु इद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -320,6 +372,11 @@ Men of such stamp are not overwhelmed by any calamity whatever. Even the high-so
 Indra for the purpose of overcoming his toes, dwelt in disguise in the asylum of Giriprastha, in Nishadha and thus attained his end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु निषाधरल्लिगॆ होगि अल्लि गिरितप्पलिन आश्रमदल्लि वेषमरॆसिकॊंडु द्वेषिगळ बलवन्नु निग्रहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रेण निषधान् प्राप्य गिरिप्रस्थाश्रमे तदा।  
@@ -350,6 +407,11 @@ Indra for the purpose of overcoming his toes, dwelt in disguise in the asylum of
 Before taking his birth in the womb of Aditi, Vishnu for the purpose of destroying the Daityas passed a long time unrecognised, assuming the form of the Haya-griba (Horse-necked).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दैत्यर वधॆगागि अदितिय गर्भदल्लि वासिसुव मॊदलु विष्णुवु कुदुरॆय मुखवन्नु पडॆदु बहुकालदवरॆगॆ अडगिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विष्णुनाश्वशिरः प्राप्य तथादित्यां निवत्स्यता।  
@@ -373,6 +435,11 @@ Before taking his birth in the womb of Aditi, Vishnu for the purpose of destroyi
 <details><summary>Ganguli</summary>
 
 Then how disguising himself in the form of a dwarf, he by his prowess deprived Vali of his kingdom, hath been heard by thee!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ ब्रह्मरूपिणियु वामनरूपवन्नु पडॆदु अडगि विक्रमदिंद बलिय राज्यवन्नु कसिदुकॊंडनु ऎन्नुवुदन्नु नीनु केळिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -406,6 +473,11 @@ Then how disguising himself in the form of a dwarf, he by his prowess deprived V
 And thou hast also heard how Hutasana entering into water and remaining in concealment, achieved the purpose of the gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! ब्रह्मर्षि और्वनु तन्न तायिय तॊडॆयॊळगॆ अडगि लोकदल्लि एनॆल्ल साधिसिदनु ऎन्नुवुदॆल्लवन्नू नीनु केळिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हुताशनेन यच्चापः प्रविश्यच्छन्नमासता ।  
@@ -437,6 +509,11 @@ And thou hast also heard how Hutasana entering into water and remaining in conce
 And O thou versed in duty, thou hast heard how Hari with the view of overcoming his foes, entered into Sakra's thunder-bolt, and lay concealed there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मज्ञ! हरियु शक्रन वज्रवन्नु प्रवेशिसि वृत्रनन्नु निग्रहिसिदुदन्नु कूड नीनु केळिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रच्छन्नं चापि धर्मज्ञ हरिणारिविनिग्रहे।  
@@ -460,6 +537,11 @@ And O thou versed in duty, thou hast heard how Hari with the view of overcoming 
 <details><summary>Ganguli</summary>
 
 And, O sinless one, thou hast heard of the office the regenerate Rishi Aurva at one time performed for the gods, remaining concealed in his mother's womb.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हुताशननु सागरवन्नु प्रवेशिसि अडगि कुळितुकॊंडु देवतॆगळिगॆ एनु माडिदनॆंदु ऎल्लवन्नू नीनु केळिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -487,6 +569,11 @@ And, O sinless one, thou hast heard of the office the regenerate Rishi Aurva at 
 And O child, living in concealment in every part of the earth, Vivaswat, endued with excellent energy, at last entirely burnt up all his foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! हीगॆये उत्तम तेजस्वि विवस्वतनु भूमियल्लि अडगि वासिसि ऎल्लॆडॆयल्लिद्द शत्रुगळन्नु सुट्टुहाकिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विवस्वता तात छन्नेनोत्तमतेजसा।  
@@ -510,6 +597,11 @@ And O child, living in concealment in every part of the earth, Vivaswat, endued 
 <details><summary>Ganguli</summary>
 
 And living disguised in the abode of Dasaratha, Vishnu of dreadful deeds slew the Ten-necked one in battle.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेषमरॆसि दशरथन मनॆयल्लि वासिसुत्तिद्द विष्णुवु युद्धदल्लि दशग्रीवनन्नु कॊल्लुव भयंकर कृत्यवन्नॆसगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -543,6 +635,11 @@ And living disguised in the abode of Dasaratha, Vishnu of dreadful deeds slew th
 Thus remaining in disguise in various places, high-souled persons have before this conquered their enemies in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हेगॆ ई महात्मरु अल्लल्लि वेषमरॆसिकॊंडिद्दु युद्धदल्लि शत्रुगळन्नु जयिसिदरो हागॆ नीनू कूड जयिसुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेव महात्मानः प्रच्छन्नास्तत्र तत्र ह।  
@@ -566,6 +663,11 @@ Thus remaining in disguise in various places, high-souled persons have before th
 <details><summary>Ganguli</summary>
 
 Thus cheered by these words of Dhaumya, the virtuous Yudhishthira, relying on his own wisdom and also that acquired from the scriptures regained his composure.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मज्ञ धौम्यन मातुगळिंद समाधानगॊंड युधिष्ठिरनु शास्त्रबुद्धि मत्तु स्वबुद्धियिंद चंचलितनागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -598,6 +700,11 @@ Thus cheered by these words of Dhaumya, the virtuous Yudhishthira, relying on hi
 Then that foremost of strong persons, the mighty-armed Bhimasena endued with great strength encouraging the king greatly, spake these words, 'Looking up to thy face (for permission), the wielder of the Gandiva, acting according to his sense of duty hath not yet, O king, shown any rashness!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग महाबाहु महाबलि बलिगळल्लि श्रेष्ठ भीमसेननु राजनिगॆ प्रोत्साहिसुव ई मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाब्रवीन्महाबाहुर्भीमसेनो महाबलः ।  
@@ -624,6 +731,11 @@ Then that foremost of strong persons, the mighty-armed Bhimasena endued with gre
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“महाराज! निन्नन्नु नोडि मत्तु धर्मवन्नु अनुसरिसुव बुद्धियिंद ई गांडीवधन्वियु एनू साहस कृत्यवन्नु इन्नू माडिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवेक्षया महाराज तव गाण्डीवधन्वना।  
@@ -649,6 +761,11 @@ Then that foremost of strong persons, the mighty-armed Bhimasena endued with gre
 And although fully able to destroy the foe, Nakula and Sahadeva of dreadful prowess have been ever prevented by me!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू नानु नकुलनन्नू सहदेवनन्नू तडॆयुत्तिद्देनॆ. ई भीमविक्रमि शत्रुघ्र्नरीर्वरू अवरन्नु विध्वंसिसलु शक्तरागिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवो मया नित्यं नकुलश्च निवारितौ।  
@@ -668,6 +785,11 @@ And although fully able to destroy the foe, Nakula and Sahadeva of dreadful prow
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु नमगॆ याव कॆलसवन्नु कॊडुत्तीयो अदन्नु दूरक्किडुवुदिल्ल. नीने नमगॆ विधिसिदरॆ शीघ्रदल्लिये नावु आ ऎल्ल शत्रुगळन्नू जयिसुत्तेवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -700,6 +822,11 @@ And although fully able to destroy the foe, Nakula and Sahadeva of dreadful prow
 Never shall we swerve from that in which thou wilt engage us! Do thou tell us what is to be done! We shall speedily conquer our enemies! When Bhimasena had said this, the Brahmanas uttered benedictions on the Bharatas, and then obtaining their permission, went to their respective quarters.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमसेननु हीगॆ हेळलु ब्राह्मणरु परम आशीर्वादगळन्नित्तु, भारतरिंद बीळ्कॊंडु तम्म तम्म निवासगळिगॆ तॆरळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्ते भीमसेनेन ब्राह्मणाः परमाशिषा।  
@@ -730,6 +857,11 @@ Never shall we swerve from that in which thou wilt engage us! Do thou tell us wh
 And all those foremost of Yatis and Munis versed in the Vedas, exceedingly desirous of again beholding the Pandavas, went back to their homes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरन्नु पुनः काणुव इच्छॆयुळ्ळवरागि ऎल्ल वेदविद मुख्य यति-मुनिगळू यथान्यायवागि आशीर्वचनगळन्नु नीडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे वेदविदो मुख्या यतयो मुनयस्तथा।  
@@ -753,6 +885,11 @@ And all those foremost of Yatis and Munis versed in the Vedas, exceedingly desir
 <details><summary>Ganguli</summary>
 
 And accompanied by Dhaumya, these heroes, the five learned Pandavas equipped in vows set out with Krishna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! विद्वांसराद आ वीर पंच पांडवरु धौम्यनॊंदिगॆ मेलॆद्दु द्रौपदियॊडनॆ हॊरटरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -788,6 +925,11 @@ And accompanied by Dhaumya, these heroes, the five learned Pandavas equipped in 
 And each versed in a separate science, and all proficient in mantras and cognisant of when peace was to be concluded and when war was to be waged those tigers among men, about to enter upon a life of non-recognition, the next day proceeded for a Krose and then sat themselves down with the view of taking counsel of each other.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदो कारणदिंद आ प्रदेशदिंद क्रोशमात्र दूरदवरॆगॆ प्रयाण माडिदरु. मरुदिन आ मनुजव्याघ्ररु, अज्ञातवासवन्नु प्रारंभिसलु सिद्धरागि ऎल्लरू ऒट्टिगे कुळितु समालोचिसिदरु. प्रतियॊब्बरिगू अवरवर कलॆयु तिळिदित्तु. मंत्रविशारदरागिद्दरु. हागू शांति मत्तु कलहगळ कालवन्नु चॆन्नागि तिळिदिद्दरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोशमात्रमुपागम्य तस्माद् देशान्निमित्ततः ।  
@@ -799,6 +941,14 @@ And each versed in a separate science, and all proficient in mantras and cognisa
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 किसी कारणवश उस स्थानसे एक कोस दूर जाकर वे नरश्रेष्ठ ठहर गये और आगामी दूसरे दिनसे अज्ञातवास आरम्भ करनेके लिये उद्यत हो परस्पर सलाह करनेके निमित्त आस-पास बैठ गये। वे सभी पृथक्-पृथक् शास्त्रोंके ज्ञाता, मन्त्रणा करनेमें कुशल तथा संधि-विग्रह आदिके अवसरको जाननेवाले थे॥३०-३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि आरणेयपर्वदल्लि अज्ञातवासमंत्रदल्लि इन्नूरातॊंभत्तॊंभत्तनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि आरणेयपर्वद समाप्ति.  
+इदु श्री महाभारतदल्लि आरण्यकपर्वद समाप्ति.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-3/18, उपपर्वगळु-44/100, अध्यायगळु-596/1995, श्लोकगळु-19894/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

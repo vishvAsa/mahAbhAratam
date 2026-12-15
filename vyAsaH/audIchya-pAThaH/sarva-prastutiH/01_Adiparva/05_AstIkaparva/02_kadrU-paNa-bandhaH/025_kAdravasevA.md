@@ -18,6 +18,11 @@ title_full = "025 सूर्यके तापसे मूर्च्छि
 
 सूर्यके तापसे मूर्च्छित हुए सर्पोंकी रक्षाके लिये कद्रूद्वारा इन्द्रदेवकी स्तुति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विनतॆ मत्तु गरुडरु कद्रु मत्तु सर्पगळन्नु कॊंडॊय्युत्तिरुवाग सर्पगळु बिसिलिनिंद बळलुवुदु (1-5). कद्रुवु मळॆसुरिसॆंदु इंद्रनन्नु स्तुतिसिदुदु (6-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "025 सूर्यके तापसे मूर्च्छि
 (Astika Parva continued)
 
 "Sauti said, 'Then that bird of great strength and energy and capable of going at will to every place repaired to his mother's side on the other shore of the great ocean.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “नंतर महावीर, महाबल, इच्छॆयिद्दल्लि होगबल्ल आ पक्षियु सागरद इन्नॊंदु तीरदल्लिद्द तायिय बळि बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकाद
 Thither lived Vinata in affliction, defeated in wager and put into a state of slavery.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि पणवन्नु सोतु दासीभाववन्नु हॊंदिद विनतॆयु अतीव दुःखसंतप्तळागिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र सा विनता तस्मिन् पणितेन पराजिता।  
@@ -93,6 +108,11 @@ Thither lived Vinata in affliction, defeated in wager and put into a state of sl
 <details><summary>Ganguli</summary>
 
 Once Kadru calling Vinata who had prostrated herself before the former, addressed her these words in the presence of her son, 'O gentle Vinata, there is in the midst of the ocean, in a remote quarter, a delightful and fair region inhabited by the Nagas. Bear me thither!' At this that mother of the bird of fair feathers bore (on her shoulders) the mother of the snakes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर ऒम्मॆ कद्रुवु विनतॆयन्नु करॆदु, पुत्रन सन्निधियल्लि नमस्करिसि निंतिद्द अवळिगॆ हेळिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -120,6 +140,11 @@ Once Kadru calling Vinata who had prostrated herself before the former, addresse
 And Garuda also, directed by his mother's words, carried (on his back) the snakes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भद्रे विनते! समुद्र तळदल्लिरुव रम्यवू रमणीयवू आद नागगळ आलयद एकांतक्कॆ नन्नन्नु करॆदॊय्यि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नागानामालयं भद्रे सुरम्यं चारुदर्शनम्।  
@@ -145,6 +170,11 @@ And Garuda also, directed by his mother's words, carried (on his back) the snake
 And that ranger of the skies born of Vinata began to ascend towards the Sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग सुपर्णन मातॆयु सर्पगळ मातॆयन्नु हागू तायिय मातिनंतॆ गरुडनु पन्नगगळन्नू भुजद मेलॆ हॊत्तु हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुपर्णमाता तामवहत् सर्पमातरम्।  
@@ -168,6 +198,11 @@ And that ranger of the skies born of Vinata began to ascend towards the Sun.
 <details><summary>Ganguli</summary>
 
 And thereupon the snakes, scorched by the rays of the Sun, swooned away.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ विहंगम वैनतेयनु सूर्यन कडॆ एरुत्तिरुवाग सूर्यन किरणगळु तागि पन्नगगळॆल्लवू मूर्छितरादरु. मक्कळ आ अवस्थॆयन्नु नोडि कद्रुवु शक्र इंद्रनन्नु स्तुतिसिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -334,6 +369,17 @@ Thou art the fierce and incomparable thunder, and the roaring clouds. Thou art t
 <details><summary>Ganguli</summary>
 
 Thou art the light of all creatures, Aditya, Vibhavasu, and the wonderful elements. Thou art the ruler of all the gods. Thou art Vishnu. Thou hast a thousand eyes. Thou art a god, and the final resource. Thou art, O deity, all amrita, and the most adored Soma. Thou art the moment, the lunar day, the bala (minute), thou art the kshana (4 minutes). Thou art the lighted fortnight, and also the dark fortnight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“देवदेवेश! निनगॆ नमनगळु. बलसूदन! निनगॆ नमनगळु. नमूचिघ्न! निनगॆ नमनगळु. सहस्राक्ष! शचीपते! निनगॆ नमनगळु. मळॆसुरिसि सूर्यनिंद सुडुत्तिरुव सर्पगळन्नु उळिसु. अमरोत्तम! नीनॊब्बने नम्म उत्कृष्ट त्राण. पुरंदर! नीनु मळॆय प्रभु मत्तु बेकादष्टु मळॆयन्नु नीनु सुरिसबल्लॆ. नीने मोड, नीने वायु, मत्तु अंबरदल्लि बॆळगुव मिंचू नीने. मोडगळन्नु चदुरिसुववनू नीने, मोडगळन्नु ऒट्टुमाडुववनू नीने. घोरवागि गुडुगि घोषगैयुव मोडगळू नीने. लोकगळन्नु सृष्टिसुववनू मत्तु संहरिसुववनू नीने. नीनु अपराजित. सर्वभूतगळल्लिरुव ज्योति नीनु. मत्तु नीने आदित्य, विभावसु. नीनॊंदु महा अद्भुत मत्तु आश्चर्य. नीनु राज, नीनु सुरोत्तम, नीनु विष्णु, नीनु सहस्राक्ष, नीनु देव मत्तु परायणनू नीने. देव! निन्न सर्ववू अमृत. नीनु परमार्चित सोम. मुहूर्त, तिथि, लव मत्तु क्षण इवॆल्लवू नीने. शुक्लवू नीने, बहुलवू नीने. काल, काष्ठ मत्तु त्रुटिगळू नीने. संवत्सरवू नीने, मास, रात्रि मत्तु हगलु कूड नीने. गिरिवनगळिंद कूडिद उत्तम वसुंधरॆयू नीने. कत्तलॆयन्नु दूरमाडुव भास्करनिरुव अंबरवू नीने. महा तिमिंगिलगळ, मकरगळ मत्तु अंथह इतर जीविगळ आलय महा समुद्रवू नीने. मुदित मनस्क मनीषि महर्षिगळिंद सदा पूजिसल्पडुत्तिरुव महा यशस्वि नीनु. अद्वरगळल्लि वषट्करण माडि नीडुव सोमद हविस्सन्नु सेविसुव अग्रनु नीनु. फलार्थि विप्ररिंद सततवागि याजिसिकॊळ्ळुववनु नीनु. अतुलबलशालि! वेदांगगळल्लि नीनु कीर्तिसल्पट्टिद्दीयॆ मत्तु निन्नन्नु अरितुकॊळ्ळलु द्विजेंद्ररु सर्व वेद वेदांगगळ परायण माडुत्तारॆ.””
+
+
+
+
+
+[^]: ई अध्यायक्कॆ मॊदलु नीलकंठीयदल्लि गरुडनु अरुणनन्नु सूर्यन मुंदॆ सारथियन्नागि कूरिसिदुदु, मत्तु सूर्यनु जगत्तन्ने तन्न तेजस्सिनिंद सुडलु हॊरटिद्दुदन्नु विवरिसुव इन्नॊंदु अध्यायविदॆ. इदन्नु परिशिष्टदल्लि नीडलागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -503,6 +549,11 @@ And so ends the twenty-fifth section in the Astika Parva of the Adi Parva.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘इस जगत्‌में अभीष्ट फलकी प्राप्तिके लिये विप्रगण तुम्हारी पूजा करते हैं। अतुलित बलके भण्डार इन्द्र! वेदांगोंमें भी तुम्हारी ही महिमाका गान किया गया है। यज्ञपरायण श्रेष्ठ द्विज तुम्हारी प्राप्तिके लिये ही सर्वथा प्रयत्न करके वेदांगोंका ज्ञान प्राप्त करते हैं (यहाँ कद्रूके द्वारा ईश्वररूपसे इन्द्रकी स्तुति की गयी है)’॥१७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि सुपर्णदल्लि इप्पत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

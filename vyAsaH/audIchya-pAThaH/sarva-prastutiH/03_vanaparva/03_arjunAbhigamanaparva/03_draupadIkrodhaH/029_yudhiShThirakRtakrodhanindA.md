@@ -26,6 +26,11 @@ title_full = "029 युधिष्ठिरके द्वारा क्र
 
 युधिष्ठिरके द्वारा क्रोधकी निन्दा और क्षमाभावकी विशेष प्रशंसा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+क्रोधवु हेगॆ मनुष्यनन्नु कॊल्लुत्तदॆ मत्तु तनगॆ एकॆ सिट्टु बरुत्तिल्लवॆंदु युधिष्ठिरनु द्रौपदिगॆ उत्तरिसिदुदु; “क्षमॆ मत्तु मृदुत्व इवे आत्मवंतरु नडॆदुकॊळ्ळुव सनातन धर्म. अदरंतॆये नानू कूड नडॆदुकॊळ्ळुत्तेनॆ” ऎन्नुवुदु (1-50).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -44,6 +49,11 @@ title_full = "029 युधिष्ठिरके द्वारा क्र
 <details><summary>Ganguli</summary>
 
 Yudhishthira said, 'Anger is the slayer of men and is again their prosperor. Know this, O thou possessed of great wisdom, that anger is the root of all prosperity and all adversity. O thou beautiful one, he that suppresseth his anger earneth prosperity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “महाप्राज्ञॆ! क्रोधवु मनुष्यनन्नु कॊल्लुत्तदॆ मत्तॆ क्रोधवे अवनन्नु उच्छस्थानक्कॆ करॆदॊय्यबहुदु. ऒळ्ळॆयदु कॆट्टद्दु ऎरडक्कू क्रोधवे मूल ऎंदु तिळि. सुशोभनॆ! क्रोधवन्नु यारु संहरिसुत्तानो अवनिगॆ ऒळ्ळॆयदागुत्तदॆ. शुभे! अदरंतॆये पुनः यारु क्रोधवन्नु नित्यवू नियंत्रणदल्लिट्टुकॊंडिरुवुदिल्लवो अंथह पुरुषनिगॆ कॆट्टदागुत्तदॆ. क्रोधवु परम दारुणवादुद्दु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -108,6 +118,11 @@ _युधिष्ठिर बोले—_ परम बुद्धिमत
 That man, again, who always giveth way to anger, reapeth adversity from his fierce anger. It is seen in this world that anger is the cause of destruction of every creature. How then can one like me indulge his anger which is so destructive of the world? The angry man commiteth sin. The angry man killeth even his preceptors. The angry man insulteth even his superiors in harsh words. The man that is angry faileth to distinguish between what should be said and what should not. There is no act that an angry man may not do, no word that an angry man may not utter. From anger a man may slay one that deserveth not to be slain, and may worship one that deserveth to be slain. The angry man may even send his own soul to the regions of Yama. Beholding all these faults, the wise control their anger, desirous of obtaining high prosperity both in this and the other world. It is for this that they of tranquil souls have banished wrath.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजॆगळ विनाशक्कॆ क्रोधवे मूलवॆंदु काणुत्तेवॆ. हीगिरुवाग नन्नंथवनु हेगॆ आ लोकनाशक क्रोधवन्नु ताळबेकु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोधमूलो विनाशो हि प्रजानामिह दृश्यते।  
@@ -136,6 +151,11 @@ That man, again, who always giveth way to anger, reapeth adversity from his fier
 <details><summary>Ganguli</summary>
 
 How can one like us indulge in it then? O daughter of Drupada, reflecting upon all this, my anger is not excited One that acteth not against a man whose wrath hath been up, rescueth himself as also others from great fear.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कोपगॊंड नरनु पापकृत्यगळन्नु माडुत्तानॆ. क्रुद्धनादवनु गुरुवन्नू कॊल्लबहुदु. क्रुद्ध पुरुषनु तनगिंत श्रेयस्सिनल्लिद्दवरन्नु मातुगळिंद अपमानिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -173,6 +193,11 @@ How can one like us indulge in it then? O daughter of Drupada, reflecting upon a
 In fact, he may be regarded to be the physician of the two (viz., himself and angry man).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याकॆंदरॆ, कुपितनादाग एनन्नु मातनाडबेकु एनन्नु मातनाडबारदु ऎन्नुवुदे तिळियुवुदिल्ल. आदुदरिंद क्रुद्धनादवनु एनु माडुत्तानॆ एनु हेळुत्तानॆ ऎन्नुवुदु अवनिगे गॊत्तिरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाच्यावाच्ये हि कुपितो न प्रजानाति कर्हिचित्।  
@@ -193,6 +218,11 @@ In fact, he may be regarded to be the physician of the two (viz., himself and an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्रोधदल्लि अवध्यरन्नु कॊंदानु अथवा वध्यरन्नु सत्करिसियानु. क्रुद्धनु स्वतः तन्नन्नू कूड यमसादनक्कॆ कळुहिसिकॊळ्ळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिंस्यात् क्रोधादवध्यांस्तु वध्यान् सम्पूजयीत च।  
@@ -212,6 +242,11 @@ In fact, he may be regarded to be the physician of the two (viz., himself and an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई दोषगळन्नु परिगणिसिये इल्लि परम श्रेयस्सु मत्तु अल्लि उत्तमगतियन्नु हॊंदलु बयसुव बुद्धिवंतरु क्रोधवन्नु तॊरॆयुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -238,6 +273,11 @@ In fact, he may be regarded to be the physician of the two (viz., himself and an
 If a weak man, persecuted by others, foolishly becometh angry towards men that are mightier than he, he then becometh himself the cause of his own destruction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बुद्धिवंतरु वर्जिसुव क्रोधवन्नु नानु एकॆ नन्नदागिसिकॊळ्ळबेकु? द्रौपदि! इदर कुरितु योचिसिये नन्न सिट्टु एरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं क्रोधं वर्जितं धीरैः कथमस्मद्विधश्चरेत्।  
@@ -262,6 +302,11 @@ If a weak man, persecuted by others, foolishly becometh angry towards men that a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न मेलॆ सिट्टादवन मेलॆ यारु सिट्टागुवुदिल्लवो अवनु स्वतः तन्नन्नु मत्तु अन्यनन्नु ऒंदु महा भयदिंद रक्षिसुत्तानॆ. इब्बरिगू चिकित्सकनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +341,11 @@ If a weak man, persecuted by others, foolishly becometh angry towards men that a
 <details><summary>Ganguli</summary>
 
 And in respect of one who thus deliberately throweth away his life, there are no regions hereafter to gain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्तियुळ्ळ मनुष्यनु तिरस्करिसिदनॆंदु अवन मेलॆ अष्टॊंदु शक्तियिल्लदिरुव मनुष्यनु सिट्टु माडिदरॆ, आ मूढनु तन्न जीवनवन्ने कळॆदुकॊळ्ळुत्तानॆ. तन्न मेलॆ प्रभुत्ववन्नु हॊंदिरद, कष्टगळन्नु हुडुकिकॊंडु होगुव अंथवनिगॆ परलोकवु सुखकरवागिरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -333,6 +383,11 @@ And in respect of one who thus deliberately throweth away his life, there are no
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौपदि! आदुदरिंदले अशक्तरु तम्म सिट्टन्नु नियंत्रणदल्लिट्टुकॊळ्ळबेकु ऎंदु हेळुत्तारॆ. हागॆये सिट्टु माडद बलशालियु, बुद्धिवंतनागिद्दरॆ, तनगॆ तॊंदरॆकॊडुत्तिद्दवर कष्टगळन्नू नाशपडिसि, परलोकदल्लि आनंदिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +449,11 @@ Therefore, O daughter of Drupada, it hath been said that a weak man should alway
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंदले इदन्नु तिळिद बलवंतरु मत्तु दुर्बलरु इब्बरू नित्यवू, कष्टद समयदल्लियू कूड, क्षमावंतरागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् बलवता चैव दुर्बलेन च नित्यदा।  
@@ -417,6 +477,11 @@ Therefore, O daughter of Drupada, it hath been said that a weak man should alway
 <details><summary>Ganguli</summary>
 
 It is for this reason hath it been said that a wise man, whether strong or weak, should ever forgive his persecutor even when the latter is in the straits. It is for this, O Krishna, that the virtuous applaud them that have conquered their wrath. Indeed, it is the opinion of the virtuous that the honest and forgiving man is ever victorious. Truth is more beneficial than untruth; and gentleness than cruel behaviour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णे! सिट्टन्नु गॆल्लुवुदन्नु साधुगळु प्रशंसिसुत्तारॆ. नित्यवू क्षमावंतने उत्तम जयवन्नु हॊंदुत्तानॆ ऎन्नुवुदे साधुगळ अभिप्राय.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -445,6 +510,11 @@ It is for this reason hath it been said that a wise man, whether strong or weak,
 How can one like me, therefore, even for the purpose of slaying Duryodhana, exhibit anger which hath so many faults and which the virtuous banish from their souls?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुळ्ळिगिंत सत्यवे ऒळ्ळॆयदु, क्रूरत्वक्किंत मृदुत्ववे ऒळ्ळॆयदु. साधुगळिंद विवर्जितवाद बहुदोषगळन्नु हॊंदिद, सुयोधननन्नु कॊल्लबहुदाद क्रोधवन्नु नन्नंथवनु हेगॆ ताने नन्नदन्नागि माडिकॊळ्ळलि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं चानृततः श्रेयो नृशंस्याच्चानृशंसता।  
@@ -471,6 +541,11 @@ How can one like me, therefore, even for the purpose of slaying Duryodhana, exhi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दीर्घदर्शि पंडितरु यावुदन्नु तेजस्सु ऎंदु करॆयुत्तारो अदरल्लि क्रोधवे इल्ल ऎन्नुवुदु निश्चित.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -508,6 +583,11 @@ How can one like me, therefore, even for the purpose of slaying Duryodhana, exhi
 They that are regarded by the learned of foresight, as possessed of (true) force of character, are certainly those who are wrathful in outward show only.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारु हुट्टिद क्रोधवन्नु प्रज्ञॆयिंद तडॆहिडियुत्तानो अंथवनन्नु तत्वदर्शि विद्वांसरु तेजस्वियॆंदु गौरविसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु क्रोधं समुत्पन्नं प्रज्ञया प्रतिबाधते ॥ १७ ॥  
@@ -539,6 +619,11 @@ They that are regarded by the learned of foresight, as possessed of (true) force
 Men of learning and of true insight call him to be possessed of force of character who by his wisdom can suppress his risen wrath. O thou of fair hips, the angry man seeth not things in their true light.
 
 The man that is angry seeth not his way, nor respecteth persons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुश्रोणि! सिट्टिगॆद्दवनु माडबेकादुदन्नु यथावत्तागि (सरियागि) तिळिदुकॊळ्ळुवुदिल्ल. सिट्टिगॆद्द मनुष्यनु एनु माडबेकु ऎन्नुवुदन्नु मत्तु ऎष्टु माडबेकु (अदर परिमिति) ऎन्नुवुदर कुरितु नोडुवुदे इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -573,6 +658,11 @@ The man that is angry seeth not his way, nor respecteth persons.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कृद्धनादवनु दंडनॆगॆ अर्हरल्लदवरिगू दंडनॆयन्नु नीडुत्तानॆ मत्तु हिरियरन्नु अवहेळन माडुत्तानॆ. आदुदरिंद क्रोधवन्नु दूरमाडि कॆलसमाडुववने तेजस्वि ऎंदॆनिसिकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्त्यवध्यानपि क्रुद्धो गुरून् क्रुद्धस्तुदत्यपि।  
@@ -601,6 +691,11 @@ The man that is angry seeth not his way, nor respecteth persons.
 <details><summary>Ganguli</summary>
 
 The angry man killeth even those that deserve not to be killed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्रोधक्कॊळगादवनिगॆ तेजस्विय गुणगळाद दक्षतॆ, असूयॆपडॆयदे इरुव, शौर्य, मत्तु शीघ्नत्ववन्नु हॊंदलु साध्यविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -634,6 +729,11 @@ The angry man killeth even those that deserve not to be killed.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्रोधवन्नु बिट्ट पुरुषनु तन्न तेजस्सन्नु सरियागि पडॆयबहुदु. महाप्राज्ञॆ! यावागलू सिट्टु माडुववनिगॆ कालबंदाग तेजस्सिनिंद नडॆदुकॊळ्ळलु कष्टवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोधं त्यक्त्वा तु पुरुषः सम्यक् तेजोऽभिपद्यते।  
@@ -662,6 +762,11 @@ The angry man killeth even those that deserve not to be killed.
 <details><summary>Ganguli</summary>
 
 The man of wrath slayeth even his preceptors.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तिळियदे इरुववरु क्रोधवन्ने तेजस्सॆंदु तप्पु तिळियुत्तारॆ. लोकगळ नाशक्कागिये मनुष्यनिगॆ कोपवु विहितवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -705,6 +810,11 @@ The man of wrath slayeth even his preceptors.
 Therefore, the man possessing force of character should ever banish wrath to a distance. The man that is overwhelmed with wrath acquireth not with ease generosity, dignity, courage, skill, and other attributes belonging to real force of character. A man by forsaking anger can exhibit proper energy, whereas, O wise one, it is highly difficult for the angry man to exhibit his energy at the proper time!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद सरियागि नडॆदुकॊळ्ळुव पुरुषनु क्रोधवन्नु त्यजिसबेकु. स्वधर्मवन्नु अल्लगळॆदरू परवागिल्ल सिट्टागबारदे इरुवुदे श्रेयस्सु ऎन्नुवुदंतू निश्चयवे सरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माच्छश्वत् त्यजेत् क्रोधं पुरुषः सम्यगाचरन्।  
@@ -738,6 +848,11 @@ Therefore, the man possessing force of character should ever banish wrath to a d
 <details><summary>Ganguli</summary>
 
 The ignorant always regard anger as equivalent to energy. Wrath, however hath been given to man for the destruction of the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनिंदिते! बुद्धियिल्लदिरुववरु तिळुवळिकॆयिल्लदिरुववरु ऎल्लवन्नू मीरि नडॆयुत्तारॆंदादरॆ नन्नंथवनु हेगॆ ताने अदन्नु मीरि नडॆयलि?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -775,6 +890,11 @@ The ignorant always regard anger as equivalent to energy. Wrath, however hath be
 The man, therefore, who wisheth to behave properly, must ever forsake anger.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथ्विगॆ समान क्षमावंतरु जनरल्लि इल्लदे इद्दिद्दरॆ जनरल्लि शांतिये इरुत्तिरलिल्ल. याकॆंदरॆ क्रोधवे युद्दद मूल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि न स्युर्मानुषेषु क्षमिणः पृथिवीसमाः।  
@@ -806,6 +926,11 @@ The man, therefore, who wisheth to behave properly, must ever forsake anger.
 Even one who hath abandoned the excellent virtues of his own order, it is certain, indulgeth in wrath (if behaveth properly).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दब्बाळिकॆगॊळगादवरु दब्बाळिकॆ माडलु प्रारंभिसिदरॆ, गुरुविनिंद पॆट्टुतिंदवनु गुरुवन्ने हॊडॆयलु होदरॆ इरुववॆल्लवुगळ विनाश मत्तु अधर्मवु निश्चितवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिषक्तो ह्यभिषजेदाहन्याद् गुरुणा हतः।  
@@ -835,6 +960,11 @@ Even one who hath abandoned the excellent virtues of his own order, it is certai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बैयल्पट्ट ऎल्ल जनरू पुनः  बैयलु आगुत्तिद्दरॆ अथवा हॊडॆत तिंदवनु पुनः हॊडॆयलिक्कॆ होदरॆ, हिंसॆगॊळगादवनु हिंसाचारक्कॆ इळिदरॆ, तंदॆयरु मक्कळन्नू, मक्कळु तंदॆयंदिरन्नू हॊडॆयुवंतादरॆ, गंडंदिरु हॆंडंदिरन्नु मत्तु हॆंडिरु गंडंदिरन्नु हॊडॆयुवंतादरॆ, हीगॆ लोकदल्लि जनरु कोपदिंद इद्दिद्दरॆ जनरे हुट्टुत्तिरलिल्ल ऎंदु तिळि कृष्णे! एकॆंदरॆ, शुभानने! शांतिये प्रजॆगळ हुट्टिगॆ कारण ऎंदु तिळि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -934,6 +1064,11 @@ For, O thou of handsome face, know that the birth of creatures is due to peace!
 If the kings also, O Draupadi, giveth way to wrath, his subjects soon meet with destruction. Wrath, therefore, hath for its consequence the destruction and the distress of the people.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौपदि! अंथह लोकदल्लि प्रजॆगळॆल्लरू बेगनॆ सायुत्तारॆ. सिट्टे प्रजॆगळ विनाशक्कू, अवरु इल्लदंतॆ माडुवुदक्कू कारण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताः क्षिपेरन् प्रजाः सर्वाः क्षिप्रं द्रौपदि तादृशे।  
@@ -963,6 +1098,11 @@ If the kings also, O Draupadi, giveth way to wrath, his subjects soon meet with 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लि भूमिगॆ समनाद क्षमावंतरु काणिसिकॊळ्ळुवुदरिंदले जनरु हुट्टुत्तारॆ मत्तु इरुविकॆ मुंदुवरॆयुत्तिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -994,6 +1134,11 @@ If the kings also, O Draupadi, giveth way to wrath, his subjects soon meet with 
 And because it is seen that there are in the world men who are forgiving like the Earth, it is therefore that creatures derive their life and prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शोभने! ऎल्ल आपत्तुगळल्लियू पुरुषनु क्षमावंतनागिरबेकु. याकॆंदरॆ क्षमॆ ऎंदरॆ भूतगळ इरुविकॆ मत्तु जन्म ऎंदू करॆयल्पट्टिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षन्तव्यं पुरुषेणेह सर्वापत्सु सुशोभने।  
@@ -1018,6 +1163,11 @@ And because it is seen that there are in the world men who are forgiving like th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बलवंतर हीयाळिकॆगॊळल्पट्टु, हॊडॆततिंदु सिट्टिगॊळगागिद्दरू नित्यवू क्रोधवन्नु गॆद्दवनु विद्वांस मत्तु उत्तम पुरुष. तन्न प्रभावदिंद सनातन लोकगळू आ मनुष्यनदागुत्तवॆ. स्वल्ववन्ने तिळिदुकॊंडिरुववन कोपवु इदन्नू मत्तु इतर लोकगळन्नू नाशपडिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1084,6 +1234,11 @@ O beautiful one, one should forgive under every injury.
 It hath been said that the continuation of species is due to man being forgiving. He, indeed, is a wise and excellent person who hath conquered his wrath and who showeth forgiveness even when insulted, oppressed, and angered by a strong person. The man of power who controleth his wrath, hath (for his enjoyment) numerous everlasting regions; while he that is angry, is called foolish, and meeteth with destruction both in this and the other world. O Krishna, the illustrious and forgiving Kashyapa hath, in this respect, sung the following verses in honour of men that are ever forgiving, 'Forgiveness is virtue; forgiveness is sacrifice, forgiveness is the Vedas, forgiveness is the Shruti. He that knoweth this is capable of forgiving everything.
 
 Forgiveness is Brahma; forgiveness is truth; forgiveness is stored ascetic merit; forgiveness protecteth the ascetic merit of the future; forgiveness is asceticism; forgiveness is holiness; and by forgiveness is it that the universe is held together.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णे! आदुदरिंदले नित्यवू क्षमावंतरन्नु हॊगळि हाडुहेळि क्षमावत महात्म काश्यपनु उदाहरिसुत्तानॆ: “क्षमॆये धर्म. क्षमॆये यज्ञ. क्षमॆये वेद. क्षमॆये श्रुति. इदन्नु तिळिदवनु ऎल्लवनू क्षमिसबल्लनु. क्षमॆये ब्रह्म. क्षमॆये सत्य. क्षमॆये इरुवंथहुदु मत्तु मुंदॆ इरबहुदादंथुहुदु. क्षमॆये तपस्सु. क्षमॆये शौच. क्षमॆये जगत्तन्नु ऎत्ति हिडिदिरुवुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1183,6 +1338,11 @@ Persons that are forgiving attain to the regions obtainable by those that have p
 Those that perform Vedic sacrifices as also those that perform the meritorious rites of religion obtain other regions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मविदर, तपस्विगळ मत्तु यज्ञविदर लोकगळु क्षमावंतनिगॆ सेरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अति यज्ञविदां लोकान् क्षमिणः प्राप्नुवन्ति च।  
@@ -1240,6 +1400,11 @@ Men of forgiveness, however, obtain those much-adored regions that are in the wo
 forgiveness is quiet of mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तेजस्विगळ तेजस्से क्षमॆ, क्षमॆये तपस्विगळ ब्रह्म. सत्यवंतर सत्यवे क्षमॆ मत्तु क्षमॆये दान मत्तु क्षमॆये यशस्सु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षमा तेजस्विनां तेजः क्षमा ब्रह्म तपस्विनाम्।  
@@ -1259,6 +1424,11 @@ forgiveness is quiet of mind.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णे! ब्रह्म, सत्य, यज्ञ मत्तु लोकगळु नॆलॆमाडिरुव क्षमॆयन्नु नन्नंथवनु हेगॆ ताने बिट्टुबिडलि?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1283,6 +1453,11 @@ forgiveness is quiet of mind.
 <details><summary>Ganguli</summary>
 
 How, O Krishna, can one like us abandon forgiveness, which is such, and in which are established Brahma, and truth, and wisdom and the worlds? The man of wisdom should ever forgive, for when he is capable of forgiving everything, he attaineth to Brahma. The world belongeth to those that are forgiving; the other world is also theirs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याजिसुववरु लोकगळन्नु अनुभोगिसुत्तारॆ मत्तु हागॆये क्षमावंतरु नंतरद लोकगळन्नु अनुभोगिसुत्तारॆ. तिळिदिरुव पुरुषनु यावागलू क्षमिसुत्तानॆ. ऎल्लवन्नू क्षमिसुववने ब्रह्मनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1310,6 +1485,11 @@ How, O Krishna, can one like us abandon forgiveness, which is such, and in which
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई लोकवु क्षमावंतनद्दु, परलोकवू आ क्षमावंतनद्दे! क्षमावंतरु इल्लि सम्मानवन्नु पडॆयुत्तारॆ मत्तु परलोकदल्लि शुभगतियन्नु हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षमावतामयं लोकः परश्चैव क्षमावताम्।  
@@ -1333,6 +1513,11 @@ How, O Krishna, can one like us abandon forgiveness, which is such, and in which
 <details><summary>Ganguli</summary>
 
 The forgiving acquire honours here, and a state of blessedness hereafter. Those men that ever conquer their wrath by forgiveness, obtain the higher regions. Therefore hath it been said that forgiveness is the highest virtue.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कोपवन्नु क्षमॆयिंद सदा नियंत्रणदल्लिट्टुकॊंडिरुव मनुष्यनिगॆ उत्तम लोकगळु दॊरॆयुत्तवॆ. आदुदरिंद क्षमॆये श्रेष्ठवॆंदु अभिप्राय.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1365,6 +1550,11 @@ The forgiving acquire honours here, and a state of blessedness hereafter. Those 
 Those are the verses sung by Kashyapa in respect of those that are everforgiving. Having listened, O Draupadi, to these verses in respect of forgiveness, content thyself!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे नित्यवू क्षमावंतरागिरुववर कुरितु काश्यपनु हाडिद गीतॆ. द्रौपदि! ई गीतॆयन्नु केळिद नीनु ईगलादरू क्षमावंतळागिरु. सिट्टुमाडबेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति गीताः काश्यपेन गाथा नित्यं क्षमावताम्।  
@@ -1393,6 +1583,11 @@ Those are the verses sung by Kashyapa in respect of those that are everforgiving
 <details><summary>Ganguli</summary>
 
 Give not way to thy wrath!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शांतनव पितामहनु शमॆयन्नु पूजिसुत्तानॆ. आचार्य मत्तु विदुर क्षत्तरू शमॆयन्ने बॆंबलिसुत्तारॆ. कृप, संजयरू कूड शमॆयन्ने हॊगळुत्तारॆ. सोमदत्त, युयुत्सु, द्रोणपुत्र, पितामह व्यासनू कूड नित्यवू शमॆयन्ने प्रोत्साहिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1471,6 +1666,11 @@ And Somadatta and Yuyutshu and Drona's son and our grandsire Vyasa, every one of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु शमॆय कुरितागि नित्यवू अवनन्नु प्रचोदिसुत्तारिरुवुदरिंद राजनू कूड ननगॆ राज्यवन्नु कॊडुत्तानॆ. हागॆ बुद्धि माडदिद्दरॆ लोभदिंद विनाशवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतैर्हि राजा नियतं चोद्यमानः शमं प्रति।  
@@ -1506,6 +1706,13 @@ And Somadatta and Yuyutshu and Drona's son and our grandsire Vyasa, every one of
 <details><summary>Ganguli</summary>
 
 Ever urged by these towards peace, the king (Dhritarashtra) will, I think, return us our kingdom. If however, he yieldeth to temptation, he will meet with destruction. O lady, a crisis hath come in the history of Bharatas for plunging them into calamity! This hath been my certain conclusion from some time before! Suyodhana deserveth not the kingdom. Therefore hath he been unable to acquire forgiveness. I, however, deserve the sovereignty and therefore is it that forgiveness hath taken possession of me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतरु नाशहॊंदुव दारुण कालवु बंदिदॆ. भामिनि! इदे ननगॆ इदूवरॆगॆ इरुव मत्तु सदा इरुव निश्चय.
+
+सुयोधननिगॆ क्षमॆयॆंदरेने तिळिदिल्ल मत्तु अवनल्लि क्षमॆयन्नु काणुवुदक्कागुवुदिल्ल. नानादरो क्षमॆयेनॆंदु तिळिदिद्देनॆ मत्तु क्षमिसलु समर्थनिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1547,6 +1754,11 @@ Ever urged by these towards peace, the king (Dhritarashtra) will, I think, retur
 Forgiveness and gentleness are the qualities of the self-possessed. They represent eternal virtue. I shall, therefore, truly adopt those qualities."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षमॆ मत्तु मृदुत्व इवे आत्मवंतरु नडॆदुकॊळ्ळुव सनातन धर्म. अदरंतॆये नानू कूड नडॆदुकॊळ्ळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदात्मवतां वृत्तमेष धर्मः सनातनः।  
@@ -1556,6 +1768,11 @@ Forgiveness and gentleness are the qualities of the self-possessed. They represe
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 क्षमा और दया यही जितात्मा पुरुषोंका सदाचार है और यही सनातनधर्म है, अतः मैं यथार्थ रूपसे क्षमा और दयाको ही अपनाऊँगा॥५२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि कैरातपर्वदल्लि द्रौपदीपरितापवाक्यदल्लि मूवत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

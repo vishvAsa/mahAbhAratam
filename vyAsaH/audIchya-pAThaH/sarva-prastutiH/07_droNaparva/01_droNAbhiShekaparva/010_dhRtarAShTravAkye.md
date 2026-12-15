@@ -14,6 +14,11 @@ title_full = "010 राजा धृतराष्ट्रका शोकस
 
 राजा धृतराष्ट्रका शोकसे व्याकुल होना और संजयसे युद्धविषयक प्रश्न
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धृतराष्ट्रन प्रश्नॆगळु (1-73).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "010 राजा धृतराष्ट्रका शोकस
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Having addressed the Suta's son in this way, Dhritarashtra, afflicted with excessive grief of heart and hopeless of his son's victory, fell down on the ground.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ सूतपुत्रनन्नु केळि शोकदिंद तुंबा पीडितनागि पुत्रर जयद कुरितु निराशनागि धृतराष्ट्रनु नॆलद मेलॆ बिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Beholding him deprived of his senses and fallen down, his attendants sprinkled him with perfumed and cold water, fanning him the while.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ मूर्छितागि बिद्द अवनन्नु परिचारिकॆयरु बीसणिगॆयिंद गाळिबीसिदरु मत्तु सुगंधयुक्त शीतल नीरन्नु चुमुकिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं विसंज्ञं निपतितं सिषिचुः परिचारिकाः।  
@@ -87,6 +102,11 @@ Beholding him deprived of his senses and fallen down, his attendants sprinkled h
 <details><summary>Ganguli</summary>
 
 Seeing him fallen, the Bharata ladies O king, surrounded him on all sides and gently rubbed him with their hands.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु बिद्दुदन्नु तिळिदु अंतःपुरद स्त्रीयरु ऎल्लकडॆगळिंद बंदु महाराजनन्नु सुत्तुवरॆदु कैगळिंद सवरिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +134,11 @@ Seeing him fallen, the Bharata ladies O king, surrounded him on all sides and ge
 And slowly raising the king from the ground, those royal ladies, their voices chocked with tears, seated him on his seat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कंबनितुंबिद कण्णुगळिंदलू गद्गद कंठगळिंदलू कूडिद आ वरांगनॆयरु राजनन्नु नॆलदिंद मेलक्कॆत्ति सुखासदन मेलॆ कुळ्ळिरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्थाप्य चैनं शनकै राजानं पृथिवीतलात्।  
@@ -133,6 +158,11 @@ And slowly raising the king from the ground, those royal ladies, their voices ch
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आसनदल्लि कुळितुकॊंड नंतरवू राजनु मूर्छॆयिंद ऎच्चॆत्तुकॊळ्ळलिल्ल. हंदाडदे कुळितिद्दनु. सुत्तलू गाळि बीसुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -165,6 +195,11 @@ And slowly raising the king from the ground, those royal ladies, their voices ch
 Seated, the King continued to be under the influence of that swoon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॆल्लनॆ संज्ञॆगळन्नु पडॆद महीपतियु नडुगुत्ता पुनः गावल्गणि सूतनन्नु नडॆदुदर कुरितु केळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स लब्ध्वा शनकैः संज्ञां वेपमानो महीपतिः।  
@@ -193,6 +228,11 @@ Seated, the King continued to be under the influence of that swoon.
 <details><summary>Ganguli</summary>
 
 And he remained perfectly motionless, while they fanned him standing around.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कत्तलॆयन्नु कळॆयलु उदयिसुव आदित्यनंतिद्द द्रोणन समीपक्कॆ बरुत्तिद्द अजातशत्रुवन्नु यारु तडॆदरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -233,6 +273,15 @@ And a tremour then passed over the monarch's body and he slowly regained his sen
 "Dhritarashtra said, [That Ajatasatru] who, like the risen sun, dispelleth darkness by his own light; who rusheth against a foe as a swift and angry elephant with rent temples, incapable of being vanquished by hostile leaders of herds, rusheth against a rival proceeding with cheerful face towards a female of the species in rust, O, what warriors (of my army) resisted that Ajatasatru as he came, for keeping him away from Drona? That hero, that foremost of persons, who hath slain many brave warriors (of my army) in battle, that mighty-armed and intelligent and courageous prince of unbaffled prowess, who, unassisted by any one, can consume the entire host of Duryodhana by means of his terrible glances alone, that slayer by his sight, that one bent on winning victory, that bowman, that hero of unfading glory, that self-restrained monarch who is revered by the whole world, O, who were those heroes (of my army) that surrounded that warrior?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समागमदल्लि आसक्तियिरुवाग इन्नॊंदु गंडानॆयु बंदु गायगॊळिसिदरॆ सिट्टागुव मदोदकवन्नु सुरिसुत्तिद्द आनॆयंतॆ क्रुद्धनू, वेगवंतनू आद आ अजेयनन्नु यारु तडॆदरु?
+
+अनेक योधरन्नु रणदल्लि संहरिसिद, तन्न घोरदृष्टि मात्रदिंदले दुर्योधनन इडी सेनॆयन्नु दहिसिबिडबल्ल, वीर पुरुषसत्तम, धृतिमान् सत्यसंगरनन्नु यारु तडॆदरु?
+
+कण्णुगळिंदले कॊल्लबल्ल, जयदल्लि आसक्तियुळ्ळ, धनुर्धररिंद रक्षितनागिरुव, दांत मत्तु लोकदल्लि बहुमतवुळ्ळ अवनन्नु याव शूररु सुत्तुवरॆदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभिन्नमिव मातङ्गं यथा क्रुद्धं तरस्विनम्।  
@@ -271,6 +320,11 @@ And a tremour then passed over the monarch's body and he slowly regained his sen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎदुरिसलसाद्यनाद धनुर्धर, अच्युत, राज, नरव्याघ्र कौंतेयनन्नु अल्लि नन्नवरु यारु ऎदुरिसिदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 के दुष्प्रधर्षं राजानमिष्वासधरमच्युतम् ।  
@@ -296,6 +350,11 @@ And a tremour then passed over the monarch's body and he slowly regained his sen
 <details><summary>Ganguli</summary>
 
 That invincible prince, that bowman of unfading glory, that tiger among men, that son of Kunti, who advancing with great celerity came upon Drona, that mighty warrior who always achieves grand feats against the foe, that hero of gigantic fame and great courage, who in strength is equal to ten thousand elephants, O, what brave combatants of my army surrounded that Bhimasena as he rushed upon my host?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेगदिंद द्रोणनन्नु आक्रमणिसलु बरुत्तिद्द भीमसेननन्नु याव शूररु सुत्तुवरॆदु तडॆदरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -331,6 +390,17 @@ That invincible prince, that bowman of unfading glory, that tiger among men, tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गुडुगिनंतॆ मॊळगुव रथदल्लिद्द परमवीर्यवान् बीभत्सुवु पर्ज्यन्यनंतॆ वज्रायुधक्कॆ समान महास्त्रगळन्नु सृष्टिसुववनु.
+
+मघवतनंतॆ बाणगळ मळॆयन्नु सुरिसुत्तिद्द. धनुस्सिन टेंकारदिंदलू, रथचक्रगळ ध्वनियिंदलू दिक्कुगळन्नु शब्धायगॊळिसुत्ता कपिध्वजनु भयंकर मेघदंतॆये काणुत्तिद्दिरबहुदु.
+
+अवन धनुस्सु विद्युत्तिनंतॆ हॊळॆयुत्तिद्दिरबहुदु. रथगळ समूहवे कार्मुगिलिनंतिद्दु रथगळ चक्रगळ ध्वनियु बाणगळ मळॆय ध्वनियन्नु अनुकरिसुत्तिद्दिरबहुदु.
+
+अवनु रोषदिंद हुट्टिद मोड, मनोभिप्रायदंतॆ शीघ्रवागि होगबल्लवनु, मर्मगळन्नु हॊडॆयुव बाणगळ मळॆयन्नु सुरिसुववनु मत्तु रक्तवे अवनु सुरिसुव नीरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -375,6 +445,11 @@ That invincible prince, that bowman of unfading glory, that tiger among men, tha
 <details><summary>Ganguli</summary>
 
 When that car-warrior of exceeding energy, viz., Vibhatsu, looking like a mass of clouds, came, emitting thunderbolts like the clouds themselves, shooting showers of arrows like Indra pouring rain, and making all the points of the compass resound with the slaps of his palms and the rattle of his car-wheels, when that hero whose bow was like the lightning's flash and whose car resembled a cloud having for its roars the rattle of its wheels (when that hero came) the whizz of whose arrows made him exceedingly fierce, whose wrath resembles an awful cloud, and who is fleet as the mind or the tempest, who always pierces the foe deep into his very vitals, who, armed with shafts, is terrible to look at, who like Death himself bathes all the points of the compass with human blood in profusion, and who, with fierce uproar and awful visage, wielding the bow Gandiva incessantly pours on my warriors headed by Duryodhana shafts whetted on stone and furnished with vultures' feathers, alas, when that hero of great intelligence came upon you, what became the state of your mind?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूमियल्लॆल्ला मानवरन्नु हरडि, भयंकर गर्जनॆयन्नु माडुव आ धीमान् रौद्रनु युद्धदल्लि शिलाशित गार्ध्रपत्रगळिंद दुर्योधनादिगळन्नु तोयिसुवाग निम्म मनस्सु हेगिद्दितु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -440,6 +515,11 @@ When that warrior having the huge ape on his banner came, obstructing the welkin
 <details><summary>Ganguli</summary>
 
 Did Arjuna advance upon you, slaying your troops with the twang of the Gandiva and achieving fierce feats on the way?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याव सेनॆगळु कंपिसिदवु? याव वीररन्नु भयवु आवरिसितु? अल्लि यारु द्रोणनन्नु बिट्टुहोगलिल्ल? याव क्षुद्ररु भयदिंद ओडिहोदरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -537,6 +617,11 @@ Hearing only that he is stationed at the head of the (hostile) force, the heart 
 Who were they that, reckless of their lives met Death himself, standing face to face with them, in the shape of Dhananjaya, who hath vanquished even superhuman combatants in battle?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि अमानुषरिंदलू जयवन्नु पडॆयुव धनंजयनॆंब बॆळगुव मृत्युवन्नु यार्यारु तम्म देहगळन्नु त्यजिसि अप्पिकॊंडरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 के वा तत्र तनूंस्त्यक्त्वा प्रतीपं मृत्युमाव्रजन्।  
@@ -568,6 +653,11 @@ Who were they that, reckless of their lives met Death himself, standing face to 
 My troops are incapable of bearing the impetus of that warrior having white steeds yoked unto his car and the twang of Gandiva, that resembles the roll of the very clouds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्नवरु श्वेताश्वन वेगवन्नू, वर्षाकालद मेघगळ ध्वनियंतिरुव गांडीवद टेंकारवन्नू सहिसिकॊळ्ळलाररु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च वेगं सिताश्वस्य विसहिष्यन्ति मामकाः।  
@@ -591,6 +681,11 @@ My troops are incapable of bearing the impetus of that warrior having white stee
 <details><summary>Ganguli</summary>
 
 That car which has Vishnu himself for its driver and Dhananjaya for its warrior, that car I regard to be incapable of being vanquished by the very gods and the Asuras united together.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदर सारथियु विश्वक्सेननो यावुदरल्लिरुव योधनु धनंजयनो आ रथवन्नु देवासुररिंदलू जयिसलु अशक्यवॆंदु ननगन्निसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -620,6 +715,11 @@ That car which has Vishnu himself for its driver and Dhananjaya for its warrior,
 Delicate, young, and brave, and of a very handsome countenance, that son of Pandu who is gifted with intelligence and skill and wisdom and whose prowess incapable of being baffled in battle, when Nakula with loud noise and afflicting all hostile warriors, rushed at Drona, what heroes (of my army) surrounded him?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुकुमार, युवक, शूर, सुंदर पांडव, निपुण, धीमान्, युद्धदल्लि सत्यपराक्रमि, जोरागि गर्जिसुत्ता सर्व कौरवरन्नु व्यथॆगॊळिसुत्ता बरुत्तिद्द नकुलनन्नु याव शूररु सुत्तुवरॆदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुकुमारो युवा शूरो दर्शनीयश्च पाण्डवः।  
@@ -647,6 +747,11 @@ Delicate, young, and brave, and of a very handsome countenance, that son of Pand
 <details><summary>Ganguli</summary>
 
 When Sahadeva who resembles an angry snake of virulent poison, when that hero owning white steeds and invincible in battle, observant of laudable vows, incapable of being baffled in his purposes, gifted with modesty, and never vanquished in fight, came upon us, what heroes (of our army) surrounded him?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्पद विषदंतॆ क्रुद्धनागिद्द सहदेवनु आक्रमणिसि शत्रुगळॊडनॆ कदनवन्नु कादु युद्धदल्लि गॆल्लुत्ता मुंदॆ द्रोणाभिमुखनागि बरुवाग आर्यव्रतनू, अमोघ बाणगळुळ्ळवनू, ह्रीमंतनू अपराजितनू आद अवनन्नु याव शूररु सुत्तुवरॆदरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -680,6 +785,11 @@ When Sahadeva who resembles an angry snake of virulent poison, when that hero ow
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारु सौवीरराजन महा सेनॆयन्नु सदॆबडिदु सर्वांगशोभनॆ, कामिनी, भोजळन्नु राणियागि माडिकॊंडनो, यारल्लि सत्य- धृति-शौर्य-कैवल्य ब्रह्मचर्यगळु ऎल्लवू नित्यवागि इवॆयो आ बलिष्टनाद, सत्यपराक्रमियाद, अदीननाद, अपराजितनाद, युद्धदल्लि वासुदेवनिगॆ समाननाद, वासुदेवनिगिंत किरियवनाद, शूर धनंजयनन्नु आचार्यनागि पडॆद, अस्त्रगळल्लि पार्थनिगॆ समनाद पुरुषर्षभ युयुधाननु द्रोणनन्नु समीपिसलु यारु तडॆदरु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -736,6 +846,11 @@ That warrior who, having crushed the mighty host of the Sauvira king, took for h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वृष्णिवंशीयरल्लि श्रेष्ठनाद, सर्वधनुष्मतरल्लिये वीरनू शूरनू आद, अस्त्र-यशस्सु मत्तु विक्रमगळल्लि रामन समनाद, मूरुलोकगळु केशवनल्लिरुवंतॆ सत्य-धृति-धर्म-शौर्य-मत्तु अनुत्तम ब्रह्मचर्य इवॆल्ल गुणगळिंद संपन्ननाद, देवतॆगळिंदलू सोलिसलसाध्यनाद सात्वत महेष्वासनन्नु याव वीररु समीपिसि तडॆदरु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -822,6 +937,11 @@ The foremost hero among the Vrishnis, exceedingly brave among all bowmen, equal 
 The foremost among the Panchalas, possessed of heroism, high-born and the favourite of all high-born heroes, ever achieving good deeds in battle, viz., Uttamaujas, that Prince ever engaged in the welfare of Arjuna, born for only my evil, equal unto Yama, or Vaisaravana, or Aditya, or Mahendra, or Varuna, that prince regarded as a mighty car-warrior and prepared to lay down his life in the thick of battle, O, what heroes (of my army) surrounded him?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांचलरल्लिये उत्तमनाद, शूर, उत्तम कुलद, हिरियवरिगॆ प्रियनाद, नित्यवू उत्तम कर्मगळन्नु माडुव, आहवदल्लि तेजस्वियाद, धनंजयन हितदल्लिये निरतनागिरुव, नन्न अर्थक्कागिये हुट्टिरुव, यम-वैश्रवण-आदित्य-महेंद्र-वरुणरंतिरुव, महारथनॆंदु प्रसिद्धनागिरुव, युद्धदल्लि प्राणगळन्नु तॊरॆदु द्रोणनॊंदिगॆ होराडुव आ धृष्टद्युम्ननन्नु याव शूररु तडॆदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चालेषूत्तमं वीरमुत्तमाभिजनप्रियम् ।  
@@ -861,6 +981,11 @@ The foremost among the Panchalas, possessed of heroism, high-born and the favour
 Who (amongst my warriors) opposed Dhrishtaketu, that single warrior amongst the Chedis who, deserting them, hath embraced the side of the Pandavas, while he rushed upon Drona?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चेदिगळल्लि ऒब्बने पांडवरन्नु समाश्रयिसि बंदिरुव धृष्टकेतुवु द्रोणनन्नु समीपिसिदाग यारु तडॆदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकोऽपसृत्य चेदिभ्यः पाण्डवान् यः समाश्रितः।  
@@ -884,6 +1009,11 @@ Who (amongst my warriors) opposed Dhrishtaketu, that single warrior amongst the 
 <details><summary>Ganguli</summary>
 
 Who resisted the heroic Ketumat for keeping him away from Drona, the brave Ketumat who slew prince Durjaya while the latter had taken shelter in Girivraja?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अपरांत गिरिद्वारदल्लि राजपुत्र सुदर्शननन्नु संहरिसिद्द शूर केतुमाननु द्रोणनन्नु समीपिसिदाग यारु तडॆदरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -911,6 +1041,11 @@ Who resisted the heroic Ketumat for keeping him away from Drona, the brave Ketum
 <details><summary>Ganguli</summary>
 
 What heroes (of my army) surrounded Sikhandin, that tiger among men, who knows the merits and demerits (in his own person) of manhood and femininity, that son of Yajnasena, who is always cheerful in battle, that hero who became the cause of the high-souled Bhishma's death in battle, when he rushed towards Drona?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याव नरव्याघ्रनु मॊदलु स्त्री देहद गुणागुणगळन्नु स्वानुभवदिंद तिळिदुकॊंडिद्दनो, युद्धदल्लि उत्साहियागिरुव, समरदल्लि महात्म देवव्रतन मृत्युविगॆ कारणनाद याज्ञसेनि शिखंडियन्नु द्रोणन कडॆ होगुत्तिरुवाग याव वीररु तडॆदरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -944,6 +1079,11 @@ What heroes (of my army) surrounded Sikhandin, that tiger among men, who knows t
 That foremost hero of the Vrishni race, that chief of all bowmen, that brave warrior in whom all accomplishments exist in a greater degree than in Dhananajaya himself, in whom are ever weapons and truth and Brahmacharya, who is equal to Vasudeva in energy and Dhananjaya in strength, who in splendour is equal to Aditya and in intelligence to Vrihaspati, viz., the high-souled Abhimanyu, resembling Death himself with wide-open mouth, O what heroes (of my army) surrounded him when he rushed towards Drona?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव वीरनल्लि सर्व गुणगळू धनंजयनिगिंत अधिकवागिवॆयो, यारल्लि अस्त्रगळु, सत्य मत्तु ब्रह्मचर्यगळु नित्यवू नॆलॆसिवॆयो, वीर्यदल्लि वासुदेवन समनागिरुव, बलदल्लि धनंजयन समनागिरुव, तेजस्सिनल्लि आदित्यन सदृशनागिरुव, बुद्धियल्लि बृहस्पतिय समनागिरुव महात्म अभिमन्युवु बायिकळॆद अंतकनंतॆ द्रोणन कडॆ बरुत्तिरुवाग याव वीररु तडॆदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मिन्नभ्यधिका वीरे गुणाः सर्वे धनंजयात्।  
@@ -968,6 +1108,11 @@ That foremost hero of the Vrishni race, that chief of all bowmen, that brave war
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तरुणनू तरुणप्रज्ञनू आद परवीरह सौभद्रनु द्रोणनन्नु आक्रमणिसिदाग नम्मवर मनस्सु हेगिद्दितु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तरुणस्तरुणप्रज्ञः सौभद्रः परवीरहा ।  
@@ -991,6 +1136,11 @@ That foremost hero of the Vrishni race, that chief of all bowmen, that brave war
 <details><summary>Ganguli</summary>
 
 That youth of vigorous understanding, that slayer of hostile heroes, viz., Subhadra's son, O, when he rushed towards Drona, what became the state of your mind?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र द्रौपदेयरु समुद्रवन्नु सेरुव नदिगळंतॆ युद्धदल्लि द्रोणनन्नु आक्रमणिसिदाग याव वीररु अवरन्नु तडॆदरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1022,6 +1172,11 @@ That youth of vigorous understanding, that slayer of hostile heroes, viz., Subha
 <details><summary>Ganguli</summary>
 
 What heroes surrounded those tigers among men, viz., the sons of Draupadi, when they rushed in battle against Drona like rivers rushing towards the sea?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बालकरागिरुवाग यारु हन्नॆरडु वर्षगळु आटपाटगळन्नु तॊरॆदु अस्त्रगळन्नु कलियलु भीष्मनल्लिये उत्तम ब्रह्मचर्यव्रतवन्नु पालिसिकॊंडु उळिदुकॊंडिद्दरो आ धृष्टद्युम्नन वीर मक्कळाद क्षत्रंजय, क्षत्रदेव, मत्तु मानिनि क्षत्रधर्मरु द्रोणन मेलॆ आक्रमण माडुवाग अवरन्नु याव वीररु तडॆदरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1074,6 +1229,11 @@ Those children who, giving up all (childish) sports for twelve years, and observ
 He whom the Vrishnis regarded as superior in battle to a hundred car-warriors, O, who resisted that great bowman, viz., Chekitana, for keeping him away from Drona?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारन्नु वृष्णिगळु नूरु योधरिगिंतलू अधिकनॆंदु काणुत्तारो आ महेष्वास चेकिताननु द्रोणन समीप होगदंतॆ यारु तडॆदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शताद् विशिष्टं यं युद्धे सममन्यन्त वृष्णयः।  
@@ -1093,6 +1253,11 @@ He whom the Vrishnis regarded as superior in battle to a hundred car-warriors, O
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कलिंगरन्नु युद्धदल्लि सोलिसि कुमारियन्नु सॆळॆदुतंद अदीनात्म अनाधृष्टियु द्रोणन समीप होगदंतॆ यारु तडॆदरु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1127,6 +1292,11 @@ He whom the Vrishnis regarded as superior in battle to a hundred car-warriors, O
 Those five Kekaya brothers, virtuous and possessed of prowess, incapable of being baffled, resembling (in hue) the insects called Indragopakas, with red coats of mail, red weapons and red banners, those heroes that are the maternal cousins of the Pandavas and that always wish for victory unto the latter, O, what heroes (of my army) surrounded those valiant princes when they rushed towards Drona for slaying him?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऐवरु कैकेय सहोदररु धार्मिकरु मत्तु सत्यविक्रमिगळु. चिट्टॆय बण्णदवरु. कॆंपु बण्णद कवच मत्तु ध्वजवन्नुळ्ळवरु. आ वीररु पांडवर चिक्कम्मन (कुंतिय तंगिय) मक्कळु. आ जयार्थिगळु द्रोणनन्नु संहरिसलु बरुत्तिरुवाग याव वीररु तडॆदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातरः पञ्च कैकेया धार्मिकाः सत्यविक्रमाः।  
@@ -1154,6 +1324,11 @@ Those five Kekaya brothers, virtuous and possessed of prowess, incapable of bein
 <details><summary>Ganguli</summary>
 
 That lord of battle, that foremost of bowmen, that hero of unbaffled aim and great strength, that tiger among men, viz., Yuyutsu, whom many wrathful kings battling together for six months at Varanavata from desire of slaying him could not vanquish, and who in battle at Varanasi overthrew with a broad-headed arrow that mighty car-warrior, viz., the prince of Kasi, desirous of seizing (at a Swayamvara) a maiden for wife, O, what hero (of my army) resisted him?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वारणावतदल्लि आरु तिंगळ काल संरब्धरागि युद्धमाडिदरू यारन्नु राजरु गॆल्ललिक्कागलिल्लवो आ युधांपति धनुष्मतरल्लि श्रेष्ठ, शूर, सत्यसंध, महाबल नरव्याघ्र युयुत्सुवन्नु द्रोणनिंद यारु तडॆहिडिदरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1187,6 +1362,11 @@ That lord of battle, that foremost of bowmen, that hero of unbaffled aim and gre
 That mighty bowman, viz., Dhrishtadyumna, who is the chief counsellor of the Pandavas, who is engaged in doing evil to Duryodhana, who was created for Drona's destruction, O, what heroes (of my army) surrounded him when he came towards Drona, breaking through all my ranks and consuming all my warriors in battle?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयरल्लि आसक्ति हॊंदिद्द वारणासिय काशिराजन मग महारथनन्नु समरदल्लि भल्लदिंद संहरिसिद्द, महेष्वास, पार्थर मंत्रधरिणि, दुर्योधनन अनर्थदल्लि तॊडगिरुव, द्रोणन वधॆगागिये सृष्टनागिरुव, रथदल्लि ऎल्लकडॆगळिंद योधरन्नु सीळि दहिसुत्तिरुव धृष्टद्युम्ननु द्रोणाभिमुखनागि बरुत्तिरुवाग अवनन्नु याव वीररु तडॆदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः पुत्रं काशिराजस्य वाराणस्यां महारथम्।  
@@ -1216,6 +1396,11 @@ That mighty bowman, viz., Dhrishtadyumna, who is the chief counsellor of the Pan
 That foremost of all persons conversant with weapons, who has been reared almost on Drupada's lap, O, what warriors (of my army) surrounded that Sikhandin protected by (Arjuna's) weapons, for keeping him away from Drona?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अज्ज द्रुपदन तॊडॆयमेलॆये बॆळॆद अस्त्रविदरल्लि श्रेष्ठनाद, शिखंडिय मग क्षत्रदेवनन्नु द्रोणन समीप होगदंतॆ यारु तडॆदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्सङ्ग इव संवृद्धं द्रुपदस्यास्त्रवित्तमम्।  
@@ -1243,6 +1428,11 @@ That foremost of all persons conversant with weapons, who has been reared almost
 <details><summary>Ganguli</summary>
 
 He who encompassed this earth by the loud rattle of his car as by a leathern belt, that mighty car-warrior and foremost of all slayers of foes, who, as (a substitute for) all sacrifices, performed, without hindrance, ten Horse sacrifices with excellent food and drink and gifts in profusion, who ruled his subjects as if they were his children, that Usinara's son who in sacrifices gave away kine countless as the grains of sand in the Ganga's stream, whose feat none amongst men have been or will ever be able to imitate, after the performance of whose difficult feats the very gods had cried out, saying, 'We do not see in the three worlds with their mobile and immobile creatures a second person other than Usinara's son who, was, has ever been, or will ever be born, who hath attained to regions (in after-life) which are unattainable by human beings, O, who (amongst my army) resisted that Saivya, that grandson of that Usinara's son, while he came upon (Drona)?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चर्मवु देहवन्नु आवरिसिरुवंतॆ याव महारथनु तन्न मुख्य शत्रुगळन्नु संहरिसि महा रथघोषदिंद इडी पृथ्वियन्नु तुंबिसिदनो, यारु समृद्ध अन्न-पानीय-आप्तदक्षिणॆगळिंद हत्तु अश्वमेधगळन्नु नडॆसिदनो, यारु इतर ऎल्ल मेधगळन्नू निरर्गलवागि नॆरवेरिसि प्रजॆगळन्नु पुत्ररंतॆ पालिसिदनो, गंगा तीरदल्लि ऎष्टु मरळिन कणगळिवॆयो अष्टु संख्यॆय गोवुगळन्नु यागदल्लि यारु दक्षिणॆयन्नागि नीडिदनो आ उशीनरन मगनु दुष्कर कर्मगळन्नु माडिद बळिक देवतॆगळु “ई हिंदॆ मत्तु मुंदॆ इदन्नु याव मानवनू माडिरलिल्ल माडुवुदिल्ल” ऎंदु उद्गरिसिद्दरु. औशीनरनन्नु बिट्टु मूरु लोकगळल्लियू इंतह महायागगळ भारवन्नु वहिसिकॊळ्ळबल्ल ऎरडनॆयवनु ई मॊदलु हॊट्टिरलिल्ल मत्तु हुट्टुवुदिल्ल. लोकवासि मनुष्यरल्लि यारू शैब्यनु हॊंदिद गतियन्नु हॊंदलाररु. अंतह शैब्यन मगनु बाय्तॆरॆद अंतकनंतॆ द्रोणन कडॆ बरुत्तिरुवाग यारु तडॆदरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1358,6 +1548,11 @@ What heroes (of my army) surrounded the car-division of that slayer of foes, viz
 Virata, the king of the Matsyas, while it reached Drona in battle?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमित्रघाति विराट मत्स्यन रथसेनॆयु समरदल्लि द्रोणन बळि बंदाग अदन्नु याव वीररु तडॆदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विराटस्य रथानीकं मत्स्यस्यामित्रघातिनः ।  
@@ -1391,6 +1586,11 @@ Virata, the king of the Matsyas, while it reached Drona in battle?
 Who kept away from Drona the gigantic Ghatotkacha, that thorn (on the side), of my sons, that warrior who always wishes victory unto the Pandavas, that heroic Rakshasa, possessed of extensive powers of illusion, endued with great strength and great prowess, and born of Bhima in course of a single day, and of whom I entertain very great fears?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृकोदरन मग महाबलपराक्रमि, घोर राक्षस, ननगॆ महाभयवन्नुंटुमाडुववनु, पार्थर जयवन्नु बयसुव आदरॆ नन्न मक्कळिगॆ कंटकनागिरुव, महाबाहु घटोत्कचनु द्रोणन समीप होगदंतॆ यारु तडॆदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सद्यो वृकोदराज्जातो महाबलपराक्रमः ।  
@@ -1418,6 +1618,11 @@ Who kept away from Drona the gigantic Ghatotkacha, that thorn (on the side), of 
 What, O Srinjaya, can remain unconquered by them for whose sake these and many others are prepared to Jay down their lives in battle?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! इवरु मत्तु इन्नू अनेक योधरु अवरिगागि रणदल्लि प्राणगळन्नु त्यजिसलु सिद्धरागिरुवाग अवरन्नु यारु ताने सोलिसियारु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते चान्ये च बहवो येषामर्थाय संजय।  
@@ -1443,6 +1648,11 @@ What, O Srinjaya, can remain unconquered by them for whose sake these and many o
 How can the sons of Pritha meet with defeat, they, viz., that have the greatest of all beings, the wielder of the bow called Sarnga, for their refuge and benefactor? Vasudeva is, indeed, the great Master of all the worlds, the Lord of all, and Eternal!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यार आश्रयनागि हितार्थियागि पुरुषव्याघ्र शांर्ङ्रधन्वियिरुवनो अंतह पार्थरिगॆ हेगिन पराजय?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येषां च पुरुषव्याघ्रः शार्ङ्गधन्वा व्यपाश्रयः।  
@@ -1466,6 +1676,11 @@ How can the sons of Pritha meet with defeat, they, viz., that have the greatest 
 <details><summary>Ganguli</summary>
 
 Of celestial soul and infinite power, Narayana is the refuge of men in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोकगळ अत्यंत गुरुवागिरुव यार दिव्य कर्मगळ कुरितु मनीषिगळु हेळिकॊळ्ळुत्तिरुत्तारो आ सनातन, लोकनाथ, नारायण, रणदल्लि  नाथ, दिव्य, दिव्यात्मवान्, प्रभुवन्नु भक्तियिंद आत्मक्कॆ स्थैर्यवन्नु पडॆदुकॊळ्ळलु नानु कीर्तनॆमाडुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1502,6 +1717,11 @@ The wise recite his celestial feats. I also will recite them with devotion, for 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मनीषी पुरुष जिनके दिव्य कर्मोंका वर्णन करते हैं, मैं उन्हीं भगवान् श्रीकृष्णकी लीलाओंका अपने मनकी स्थिरताके लिये भक्तिपूर्वक वर्णन करूँगा॥७७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि द्रोणाभिषेक पर्वदल्लि धृतराष्ट्रवाक्य ऎन्नुव ऒंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

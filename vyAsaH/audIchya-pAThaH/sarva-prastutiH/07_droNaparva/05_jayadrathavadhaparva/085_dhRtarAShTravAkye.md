@@ -15,6 +15,11 @@ title_full = "085 धृतराष्ट्रका विलाप"
 
 धृतराष्ट्रका विलाप
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अभिमन्युविन वधॆय मरुदिनद युद्धद कुरितु धृतराष्ट्रनु संजयनन्नु प्रश्निसुत्ता शोकिसुवुदु (1-51).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -35,6 +40,11 @@ title_full = "085 धृतराष्ट्रका विलाप"
 (Jayadratha-Vadha Parva)
 
 "Dhritarashtra said, 'After Abhimanyu's slaughter when the next day came, what did the Pandavas, afflicted with grief and sorrow do? Who amongst my warriors fought with them?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “अभिमन्युविन वधॆय मरुदिन दुःखशोकसमन्वितराद अवरु एनु माडिदरु? नम्मवरल्लि यारु अल्लि अवरॊंदिगॆ युद्ध माडिदरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -67,6 +77,11 @@ _धृतराष्ट्रने कहा—_ संजय! अभिम�
 Knowing, as they did, the achievements of Savyasachin, O tell me, how the Kauravas, could, having perpetrated such a wrong, remain fearlessly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सव्यसाचिय साधनॆगळन्नु तिळिदिद्द नम्मवरु अंथह पापकृत्यवन्नु माडियू हेगॆ निर्भयरागिद्दरु हेळु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानन्तस्तस्य कर्माणि कुरवः सव्यसाचिनः।  
@@ -86,6 +101,11 @@ Knowing, as they did, the achievements of Savyasachin, O tell me, how the Kaurav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्रशोकाभिसंतप्तनागि क्रुद्धनागि मृत्यु-अंतकनंतॆ युद्धक्कॆ बरुत्तिद्द आ पुरुषव्याघ्रनन्नु हेगॆ नोडिदरु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -110,6 +130,11 @@ Knowing, as they did, the achievements of Savyasachin, O tell me, how the Kaurav
 <details><summary>Ganguli</summary>
 
 How could they in battle venture even to gaze at that tiger among men (viz., Arjuna), as he advanced like the all-destroying Death himself in fury, burning with grief on account of the slaughter of his son? Beholding that warrior having the prince of apes on his banner, that hero grieved on account of his son's death shaking his gigantic bow in battle, what did my warrior do?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कपिराजन ध्वजवुळ्ळ, महाधनुस्सन्नु टेंकरिसुत्तिद्द आ शत्रुवन्नु नोडि नन्न मक्कळु एनु माडिदरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -142,6 +167,11 @@ How could they in battle venture even to gaze at that tiger among men (viz., Arj
 What, O Sanjaya, hath befallen unto Duryodhana?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! संग्रामदल्लि दुर्योधनन कडॆयल्लि एनायितु? अल्लि महा परिवेदनॆयिद्दंतिदॆ! अवर हर्षद कूगु ननगॆ केळिसुत्तिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नु संजय संग्रामे वृत्तं दुर्योधनं प्रति।  
@@ -161,6 +191,11 @@ What, O Sanjaya, hath befallen unto Duryodhana?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+केळिदरॆ सुखवन्नु नीडुव, मनस्सिगॆ हिडियुव शब्धगळु आगुत्तिद्दवु. इंदु अवॆल्लवू सैंधवन मनॆयिंद केळिबरुत्तिल्लवल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -187,6 +222,11 @@ What, O Sanjaya, hath befallen unto Duryodhana?
 A great sorrow hath overtaken us today. I do not any longer hear the sounds of joy. Those charming sounds, highly agreeable to the ear, that were formerly heard in the abode of the Sindhu king, alas those sounds are no longer heard today.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु नन्न पुत्रर शिबिरदल्लि ऎल्लिंदलू सूत-मागधर गुंपुगळु स्तुतिसुव मत्तु नर्तकर शब्धगळु केळिबरुत्तिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्तुवतां नाद्य श्रूयन्ते पुत्राणां शिबिरे मम।  
@@ -210,6 +250,11 @@ A great sorrow hath overtaken us today. I do not any longer hear the sounds of j
 <details><summary>Ganguli</summary>
 
 Alas, in the camp of my sons, the sounds of countless bards and panegyrists singing their praises, and of dances are no longer heard.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलु आ नाद शब्धगळु ननगॆ ऒंदेसमनॆ केळिबरुत्तिद्दवु. आदरॆ इंदु दीनरागिरुव अवर शिबिरगळिंद आ शब्धवन्नु नानु केळुत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -242,6 +287,11 @@ Alas, in the camp of my sons, the sounds of countless bards and panegyrists sing
 Formerly, such sounds used to strike my ears incessantly. Alas, as they are plunged into grief I do not any longer hear those sounds uttered (in their camp). Formerly, O Sanjaya, while sitting in the abode of Somadatta who was devoted to truth, I used to hear such delightful sounds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! संजय! सत्यधृत सोमदत्तन मनॆयिंद हिंदॆ उत्तम शब्धवु केळिबरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवेशने सत्यधृतेः सोमदत्तस्य संजय।  
@@ -267,6 +317,11 @@ Formerly, such sounds used to strike my ears incessantly. Alas, as they are plun
 Alas, how destitute of (religious) merit I am, for I observe the abode of my sons today to be echoing with sounds of grief and lamentations and destitute of every noise betokening life and energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ इंदु पुण्यवन्नु कळॆदुकॊंडिरुव नानु आर्तस्वरवन्नु केळुत्तिद्देनॆ. नन्न मक्कळ मनॆगळु हताशवागिवॆयॆंदु ननगॆ काणुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदद्य पुण्यहीनोऽहमार्तस्वरनिनादितम् ।  
@@ -290,6 +345,11 @@ Alas, how destitute of (religious) merit I am, for I observe the abode of my son
 <details><summary>Ganguli</summary>
 
 In the houses of Vivinsati, Durmukha, Chitrasena, Vikarna, and other sons of mine, I do not hear the sounds I used to hear formerly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विविंशति, दुर्मुख, चित्रसेन, विकर्ण मत्तु नन्न इतर मक्कळ मनॆगळिंदलू ननगॆ अंथह ध्वनियु केळिसुत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -319,6 +379,11 @@ In the houses of Vivinsati, Durmukha, Chitrasena, Vikarna, and other sons of min
 <details><summary>Ganguli</summary>
 
 That great bowman, viz., the son of Drona, who was the refuge of my sons, upon him Brahmanas and Kshatriyas and Vaisyas, and a large number of disciples used to wait, who took pleasure day and night in controversial disputations, in talk, in conversation, in the stirring music of diverse instruments, and in various kinds of delightful songs, who was worshipped by many persons among the Kurus, the Pandavas, and the Satwatas, alas, O Suta, in the abode of that son of Drona no sound can be heard as formerly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूत! यारन्नु ब्राह्मण-क्षत्रिय-वैश्य शिष्यरु उपासिसुत्तिद्दरो आ द्रोणपुत्र, महेष्वास, नन्न मक्कळल्लि निरतनागिरुव, यारु हगलु-रात्रि वाद-विवाद, आलाप-सल्लापगळल्लि, विविध इष्ट गीतगळिंद रमिसुत्तिद्द, अनेक कुरु-पांडव-सात्वतरिंद गौरविसल्पडुव आ द्रौणिय मनॆयिंद मॊदलिनंतॆ आ शब्धगळु केळिबरुत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -355,6 +420,11 @@ That great bowman, viz., the son of Drona, who was the refuge of my sons, upon h
 Singers and dancers used, in a large number, to wait closely upon that mighty bowman, viz., the son of Drona. Alas, their sounds can no longer be heard in his abode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महेष्वास द्रोणपुत्रनन्नु गायकरु मत्तु नर्तकरु अनेक संख्यॆगळल्लि सेवॆगैयुत्तिद्दरु. अवर ध्वनियू केळि बरुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणपुत्रं महेष्वासं गायना नर्तकाश्च ये।  
@@ -380,6 +450,13 @@ Singers and dancers used, in a large number, to wait closely upon that mighty bo
 <details><summary>Ganguli</summary>
 
 That loud noise which rose in the camp of Vinda and Anuvinda every evening, alas, that noise is no longer heard there. Not in the camp of the Kaikeyas can that loud sound of song and slapping of palms be heard today which their soldiers, engaged in dance and revelry, used to make.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सायंकाल विंदानुविंदर शिबिरदल्लि मत्तु हागॆये केकयर मनॆयल्लि याव महाध्वनियु केळिबरुत्तित्तो अदु इंदु केळिबरुत्तिल्ल.
+
+अय्या! नित्यवू चप्पाळॆ-गीतगळ महा ध्वनियॊंदिगॆ संतोषपडुत्तिद्द, केळुत्ता कुणियुत्तिद्द आ गणगळ ध्वनियु इंदु केळिसुत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -418,6 +495,11 @@ Those priests competent in the performance of sacrifices who used to wait upon S
 The twang of the bowstring, the sounds of Vedic recitation, the whiz of lances and swords, and rattle of car-wheels, used incessantly to be heard in the abode of Drona.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारन्नु एळु ऎळॆगळन्नु हासुव याजकरु उपासिसुत्तारो आ श्रुतनिधि सौमदत्तिय मनॆयिंद ध्वनियु केळिबरुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्त तन्तून् वितन्वाना याजका यमुपासते ॥ १८ ॥  
@@ -449,6 +531,11 @@ The twang of the bowstring, the sounds of Vedic recitation, the whiz of lances a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणन मनॆयल्लि अविरतवागि केळिबरुत्तिद्द शिंजिनिय टेंकार, ब्रह्मघोष मत्तु खड्ग-तोमरगळ ध्वनियु ननगॆ केळुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्याघोषो ब्रह्मघोषश्च तोमरासिरथध्वनिः ॥ १९ ॥  
@@ -478,6 +565,11 @@ The twang of the bowstring, the sounds of Vedic recitation, the whiz of lances a
 <details><summary>Ganguli</summary>
 
 Alas, those sounds can no longer be heard there. That swell of songs of diverse realms, that loud noise of musical instruments, which used to arise there, alas, those can no longer be heard today.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि नडॆयुत्तिद्द नानादेशगळ गीतॆगळ मत्तु वाद्यवन्नु नुडिसुववर महान् ध्वनियु उंटागुत्तित्तु. अवु इंदु केळुत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -512,6 +604,11 @@ Alas, those sounds can no longer be heard there. That swell of songs of diverse 
 When Janardana of unfading glory came from Upaplavya, desirous of peace, from compassion for every creature, I then, O Suta, said unto the wicked Duryodhana: Obtaining Vasudeva as the means, make peace with the Pandavas, O son! I think the time has come (for making peace).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूत! सर्वभूतगळ मेलिन अनुकंपदिंदागि शांतियन्नु इच्छिसि उपप्लवदिंद हॊरटु अच्युत जनार्दननु बंदाग नानु मंदबुद्धि दुर्योधननिगॆ हेळिद्दॆ: “पुत्र! वासुदेवन मूलक पांडवरॊंदिगॆ शांतियन्नु पालिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा प्रभृत्युपप्लव्याच्छान्तिमिच्छञ्जनार्दनः ॥ २१ ॥  
@@ -544,6 +641,11 @@ When Janardana of unfading glory came from Upaplavya, desirous of peace, from co
 <details><summary>Ganguli</summary>
 
 Do not, O Duryodhana, transgress my command. If thou settest Vasudeva aside, who now begs thee for peace and addresses thee for my good, victory thou wilt never have in battle. Duryodhana, however, did set aside him of Dasarha's race, that bull among all bowmen, who then spoke what was for Duryodhana's good.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+समयवु बंदॊदगिदॆ ऎंदु ननगन्निसुत्तदॆ. नन्नन्नु मीरि नडॆयबेड! शांतियन्नु याचिसुत्तिरुव, नम्म हितक्कागि मातनाडुत्तिरुव केशवनन्नु दूरमाडिदरॆ निनगॆ पराजयवे सरि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -602,6 +704,11 @@ Do not, O Duryodhana, transgress my command. If thou settest Vasudeva aside, who
 By this, he embraced what was calamitous to himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अवनु ऒळ्ळॆयदन्ने हेळुत्तिद्द सर्वधन्विगळिगॆ वृषभनंतिद्द दाशार्हनन्नु तिरस्करिसिदनु. हीगॆ तनगॆ आपत्तन्ने तंदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्याचष्ट स दाशार्हमृषभं सर्वधन्विनाम्।  
@@ -657,6 +764,11 @@ Seized by Death himself, that wicked-souled son of mine, rejecting my counsels, 
 I myself did not approve of the game of dice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+साविनिंद सॆळॆयल्पट्टु आ दुर्मतियु नन्नन्नु तिरस्करिसि दुःशासन मत्तु कर्ण ई इब्बर मतवन्नु अनुसरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुःशासनस्यैव कर्णस्य च मतं द्वयोः।  
@@ -680,6 +792,11 @@ I myself did not approve of the game of dice.
 <details><summary>Ganguli</summary>
 
 Vidura did not approve of it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु द्यूतवन्नु बयसिरलिल्ल! विदुरनू अदु बेडवॆंदु हेळिद्दनु. सैंधवनु द्यूतवन्नु बयसिरलिल्ल. भीष्मनू द्यूतवन्नु बयसिरल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -707,6 +824,11 @@ Vidura did not approve of it.
 The ruler of the Sindhus did not, nor Bhishma; nor Salya; nor Bhurisravas; nor Purumitra; nor Jaya; nor Aswatthaman; nor Kripa; nor Drona, O Sanjaya!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! शल्य-भूरिश्रवरू, पुरुमित्र-जयरू, अश्वत्थाम-कृपरू द्रोणरू द्यूतवन्नु इच्छिसिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शल्यो भूरिश्रवाश्चैव पुरुमित्रो जयस्तथा।  
@@ -730,6 +852,11 @@ The ruler of the Sindhus did not, nor Bhishma; nor Salya; nor Bhurisravas; nor P
 <details><summary>Ganguli</summary>
 
 If my son had conducted himself according to the counsels of these persons, he would then, with his kinsmen and friends have lived for ever in happiness and peace.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ नन्न मगनु इवरॆल्लर अभिप्रायवन्नु तिळिदुकॊंडु नडॆदुकॊंडिद्दरॆ ज्ञातिमित्ररॊंदिगॆ, सुहृदरॊंदिगॆ दीर्घकाल आरोग्यवागि जीविसबहुदागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -757,6 +884,11 @@ If my son had conducted himself according to the counsels of these persons, he w
 Of sweet and delightful speech ever saying what is agreeable amid their kinsmen, high-born, loved by all, and possessed of wisdom, the sons of Pandu are sure to obtain happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मृदुवागि मधुरवागि मातनाडुव, कुटुंबदवरॊडनॆ प्रियवागि मातनाडुव, कुलीनरू, सम्मतरू, प्राज्ञरू आद पांडवरु सुखवन्नु पडॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्लक्ष्णा मधुरसम्भाषा ज्ञातिबन्धुप्रियंवदाः ।  
@@ -782,6 +914,11 @@ Of sweet and delightful speech ever saying what is agreeable amid their kinsmen,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मापेक्षनाद मनुष्यनु सदा सर्वत्र सुखवन्नु पडॆयुत्तानॆ. अवनु साविन नंतरवू कल्याण प्रसादवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मापेक्षी नरो नित्यं सर्वत्र लभते सुखम्।  
@@ -805,6 +942,11 @@ Of sweet and delightful speech ever saying what is agreeable amid their kinsmen,
 <details><summary>Ganguli</summary>
 
 The man who casteth his eye on righteousness, always and everywhere obtaineth happiness. Such a man after death, winneth benefit and grace.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु ई पृथ्वियन्नु भोगिसलु सामर्थ्यरागिद्दारॆ मत्तु अवरल्लि इदक्कॆ साधनवू इदॆ. समुद्रांतवागिरुव ई भूमियु अवर पितृ-पितामहरद्दू हौदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -835,6 +977,11 @@ The man who casteth his eye on righteousness, always and everywhere obtaineth ha
 <details><summary>Ganguli</summary>
 
 Possessed of sufficient might, the Pandavas deserve to enjoy half the earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! नियोजिसिद कॆलसगळन्नु पांडवरु माडि धर्मदल्लिये नडॆदुकॊळ्ळुत्तारॆ. ननगिद्द ज्ञातिबांधवरन्नु कूड पांडवरु केळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -870,6 +1017,11 @@ Possessed of sufficient might, the Pandavas deserve to enjoy half the earth.
 The earth girt by the seas is as much their ancestral possession (as of the Kurus). Possessed of sovereignty, the Pandavas will never deviate from the track of righteousness. O child, I have kinsmen to whose voice the Pandavas will ever listen, such, for instance, as Salya, Somadatta, the high-souled Bhishma, Drona, Vikarna, Valhika, Kripa, and others among the Bharatas that are illustrious and reverend in years. If they speak unto them on thy behalf the Pandavas will certainly act according to those beneficial recommendations. Or, who amongst these, thinkest thou, belongs to their party that will speak to them otherwise? Krishna will never abandon the path of righteousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! शल्य, सोमदत्त, महात्म भीष्म, द्रोण, विकर्ण, बाह्लिक, कृप मत्तु इतर महात्मा भारत वृद्धर, अवर ऒळितिगागि हेळुव हित वचनगळंतॆये माडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शल्यस्य सोमदत्तस्य भीष्मस्य च महात्मनः।  
@@ -900,6 +1052,11 @@ The earth girt by the seas is as much their ancestral possession (as of the Kuru
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नानु हेळिदुदक्कॆ विरोधवागि हेळुव बेरॆ यारन्नादरू नीनु केळिद्दीया? इल्लवे इल्ल. एकॆंदरॆ अवरॆल्लरू धर्मदल्लिये नडॆयुव कृष्णनन्नु अनुसरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कं वा त्वं मन्यसे तेषां यस्तान् ब्रूयादतोऽन्यथा।  
@@ -923,6 +1080,11 @@ The earth girt by the seas is as much their ancestral possession (as of the Kuru
 <details><summary>Ganguli</summary>
 
 The Pandavas are all obedient to him. Words of righteousness spoken by myself also, those heroes will never disobey, for the Pandavas are all of righteous soul.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मयुक्तवाद मातन्नु नाने हेळिदरू आ वीररु नन्न मातन्नु खंडितवागि तिरस्करिसुवुदिल्ल. एकॆंदरॆ पांडवरु धर्मात्मरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -950,6 +1112,11 @@ The Pandavas are all obedient to him. Words of righteousness spoken by myself al
 Piteously lamenting, O Suta, I spoke these and many such words unto my son.
 
 Foolish as he is, he listened not to me! I think all this to be the mischievous influence of Time!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूत! हीगॆ नानु विलपिसुत्ता मगनिगॆ बहळष्टन्नु हेळिद्दॆनु. आदरॆ आ मूढनु नन्नन्नु केळिसिकॊळ्ळलिल्ल. इदु कालद वैपरीत्यवॆंदे भाविसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -987,6 +1154,11 @@ Foolish as he is, he listened not to me! I think all this to be the mischievous 
 <details><summary>Ganguli</summary>
 
 There where Vrikodara and Arjuna are, and the Vrishni hero, Satyaki, and Uttamaujas of the Panchalas, and the invincible Yudhamanyu, and the irrepressible Dhrishtadyumna, and the unvanquished Sikhandin, the Asmakas, the Kekayas, and Kshatradharman of 'the Somakas, the ruler of the Chedis, and Chekitana, and Vibhu, the son of the ruler of the Kasi, the sons of Draupadi, and Virata and the mighty car-warrior Drupada, and those tigers among men viz., the twins (Nakula and Sahadeva), and the stayer of Madhu to offer counsel, who is there in this world that would fight these, expecting to live?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि वृकोदर-अर्जुनरु, वृष्णिवीर सात्यकि, पांचाल्य उत्तमौज, दुर्जय युधामन्यु, दुर्धर्ष धृष्टद्युम्न, अपराजित शिखंडी, अश्मकरु, केकयरु, क्षत्रधर्म, सौमकि, चैद्य, चेकितान, काश्यन मग अभिभु, द्रौपदेयरु, विराट, महारथ द्रुपद, पुरुषव्याघ्रराद यमळरु, मत्तु मंत्रि मधुसूदनरिरुवरो अवरॊडनॆ ई लोकदल्लि जीविस बयसुव यारुताने युद्धमाडियारु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1033,6 +1205,11 @@ There where Vrikodara and Arjuna are, and the Vrishni hero, Satyaki, and Uttamau
 Who else, again, is there, save Duryodhana, and Karna, and Sakuni, the son of Suvala, and Duhsasana as their fourth, for I do not see the fifth that would venture to resist my foes while the latter display their celestial weapons?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिव्यास्त्रगळन्नु प्रयोगिसि संहरिसुव ई अरिंदमरन्नु ऎदुरिसलु दुर्योधन, कर्ण, शकुनि सौबल मत्तु दुःशासन ई नाल्कुमंदियन्नु बिट्टु बेरॆ याव ऐदनॆयवनन्नू नानु काणॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्यमस्त्रं विकुर्वाणान् प्रसहेद् वा परान् मम।  
@@ -1063,6 +1240,11 @@ Who else, again, is there, save Duryodhana, and Karna, and Sakuni, the son of Su
 <details><summary>Ganguli</summary>
 
 They who have Vishnu himself on their car, clad in mail and reins in hand, they who have Arjuna for their warrior, they can never have defeat!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारकडॆ विष्वक्सेनने चावटियन्नु हिडिदु रथदल्लिरुवनो, यार योधनु सन्नद्धनाद अर्जुननो अवरिगॆ पराजयवॆन्नुवुदु इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1096,6 +1278,11 @@ They who have Vishnu himself on their car, clad in mail and reins in hand, they 
 Doth not Duryodhana now recollect those lamentations of mine? The tiger among men, Bhishma, thou hast said, has been slain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ नन्न विलापगळु दुर्योधननिगॆ नॆनपू इल्ल. पुरुषव्याघ्रराद भीष्म-द्रोणरु हतरादरॆंदु ननगॆ हेळिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामथ विलापानां नायं दुर्योधनः स्मरेत् ॥ ४५ ॥  
@@ -1126,6 +1313,11 @@ Doth not Duryodhana now recollect those lamentations of mine? The tiger among me
 <details><summary>Ganguli</summary>
 
 I think, beholding the fruits of the words uttered by the far-seeing Vidura, my sons are now indulging in lamentations! I think, beholding his army overwhelmed by Sini's grandson and Arjuna, beholding the terraces of his cars empty, my sons are indulging in lamentations.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दूरदृष्टिय विदुरनु हेळिद आ मातुगळु फलवन्नु नीडुत्तिरुवुदन्नु कंडु नन्न मक्कळु शोकिसुत्तिरबहुदॆंदु अनिसुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1169,6 +1361,11 @@ I think, beholding the fruits of the words uttered by the far-seeing Vidura, my 
 As a swelling conflagration urged by the winds consumes a heap of dry grass at the close of winter, even so will Dhananjaya consume my troops. O Sanjaya, thou art accomplished in narration.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+छळिगालद कॊनॆयल्लि ऒणगिद हुल्लुराशियन्नु भिरुगाळिय सहायदिंद अग्नियु हेगॆ दहिसुत्तानो हागॆ आ धनंजयनु नन्न सेनॆयन्नु दहिसुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शून्यान् दृष्ट्वा रथोपस्थान्‌ मन्ये शोचन्ति पुत्रकाः।  
@@ -1204,6 +1401,11 @@ As a swelling conflagration urged by the winds consumes a heap of dry grass at t
 Tell me everything that transpired after the doing of that great wrong to Partha in the evening. When Abhimanyu was slain, what became the state of your minds?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! नीनु कुशलनागिद्दीयॆ. अल्लि नडॆदुदॆल्लवन्नू ननगॆ हेळु. आ सायंकाल पार्थनिगॆ दुःखवन्नु कॊट्टु एनायितु? अय्या! अभिमन्युवु हतनाद नंतर निन्न मनस्सु हेगिद्दितु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदुपायात सायाह्ने कृत्वा पार्थस्य किल्बिषम्।  
@@ -1232,6 +1434,11 @@ Tell me everything that transpired after the doing of that great wrong to Partha
 <details><summary>Ganguli</summary>
 
 Having, O son, greatly offended the wielder of Gandiva, my warriors are incapable of bearing in battle his achievements.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! गांडीवधन्वियन्नु अपमानिसि नन्नवरु युद्धदल्लि अवन महा कर्मगळन्नु तडॆदुकॊळ्ळलु शक्यरागिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1264,6 +1471,11 @@ Having, O son, greatly offended the wielder of Gandiva, my warriors are incapabl
 What measures were resolved upon by Duryodhana and what by Karna? What also did Duhsasana and Suvala's son do? O Sanjaya, O son, that which has in battle befallen all my children assembled together, is certainly due to the evil acts of the wicked Duryodhana, who followeth in the path of avarice, who is of wicked understanding, whose judgment is perverted by wrath, who coveteth sovereignty, who is foolish, and who is deprived of reason by anger. Tell me, O Sanjaya, what measures were then adopted by Duryodhana? Were they ill-judged or well-judged?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु एनु माडिदनु? कर्णनु एनु हेळि माडिदनु? दुःशासन मत्तु सौबलरु एनु माडिदरु? अल्लि सेरिद्द नन्न पुत्ररॆल्लरू एनु माडिदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किन्नु दुर्योधनः कृत्यं कर्णः कृत्यं किमब्रवीत्।  
@@ -1292,6 +1504,11 @@ What measures were resolved upon by Duryodhana and what by Karna? What also did 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या संजय! संग्रामदल्लि आ मंदबुद्धि, तुंबा अन्यायगळन्नु माडिरुव, लोभि, दुर्बुद्धि, क्रोधदिंद मनस्सन्नु विकारमाडिकॊंडिरुव, राज्यकामि, मूढ, आसॆयिंद चेतनवन्ने कळॆदुकॊंडिरुव अवनु एनन्नु - सरियागिरलि अथवा तप्पागिरलि – माडिदनु ऎंदु ननगॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषां समवेतानां पुत्राणां मम संजय।  
@@ -1304,6 +1521,11 @@ What measures were resolved upon by Duryodhana and what by Karna? What also did 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तात संजय! युद्धमें मेरे मूर्ख पुत्र दुर्योधनके अत्यन्त अन्यायसे एकत्र हुए मेरे अन्य सभी पुत्रोंपर जो कुछ बीता था तथा लोभका अनुसरण करनेवाले, क्रोधसे विकृत चित्तवाले, रागसे दूषित हृदयवाले, राज्यकामी मूढ़ और दुर्बुद्धि दुर्योधनने जो न्याय अथवा अन्याय किया हो, वह सब मुझसे कहो॥५३-५४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि जयद्रथवध पर्वदल्लि धृतराष्ट्रवाक्य ऎन्नुव अरवत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

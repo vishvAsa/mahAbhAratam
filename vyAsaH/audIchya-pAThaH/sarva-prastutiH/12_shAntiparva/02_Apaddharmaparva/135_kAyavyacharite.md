@@ -14,6 +14,11 @@ title_full = "135 मर्यादाका पालन करने-कर�
 
 मर्यादाका पालन करने-करानेवाले कायव्य-नामक दस्युकी सद्‌गतिका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मर्यादॆयिंदिद्द दस्युवु दुर्गतियन्नु हॊंदुवुदिल्ल ऎन्नुवुदर कुरिताद कापव्यन कथॆ (1-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "135 मर्यादाका पालन करने-कर�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'In this connection is cited the old story of a robber who having in this would been observant of restraints did not meet with destruction in the next.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “मर्यादॆयिंदिद्द दस्युवु दुर्गतियन्नु हॊंदुवुदिल्ल ऎन्नुवुदर कुरितु ई पुरातन इतिहासवन्नु उदाहरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 There was a robber of the name of Kayavya, born of a Kshatriya father and a Nishada mother. Kayavya was a practiser of Kshatriya duties. Capable of smiting, possessed of intelligence and courage, conversant with the scriptures, destitute of cruelty, devoted to the Brahmanas, and worshipping his seniors and preceptors with reverence, he protected the ascetics in the observance of their practices. Though a robber, he still succeeded in winning felicity in heaven. Morning and evening he used to excite the wrath of the deer by chasing them. He was well conversant with all the practices of the Nishadas as also of all animals living in the forest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कापव्य[^bmr_12_133_133_1] ऎंब हॆसरिन नैषादियु दस्युवागिद्दरू सिद्धियन्नु हॊंदिदनु. अवनु प्रहारकुशलनू, बुद्धिवंतनू, शूरनू, शास्त्रज्ञनू, अक्रूरियू आगिद्दनु. आश्रमवासिगळ धर्मवन्नु रक्षिसुत्तिद्दनु. ब्रह्मण्यनू गुरुपूजकनू आगिद्दनु. अवनु क्षत्राणियल्लि निषादनिंद हुट्टिद्दनु. क्षत्रधर्मवन्नु पालिसुत्तिद्दनु.
+
+[^bmr_12_133_133_1]: कायव्य ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रहर्ता मतिमान् शूरः श्रुतवाननृशंसवान्।  
@@ -104,6 +121,11 @@ There was a robber of the name of Kayavya, born of a Kshatriya father and a Nish
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु सायंकाल मत्तु बॆळिग्गॆ अरण्यदल्लि मृगसमूहगळन्नु कुपितगॊळिसुत्तिद्दनु. अवनु मृगजातिगळ विधिगळन्नु तिळिदुकॊंडिद्दनु. निषादरल्लिये कोविदनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरण्ये सायं पूर्वाह्णे मृगयूथप्रकोपिता।  
@@ -129,6 +151,11 @@ There was a robber of the name of Kayavya, born of a Kshatriya father and a Nish
 <details><summary>Ganguli</summary>
 
 Well acquainted with the requirements of time and place, he roved over the mountains.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वकानन प्रदेशगळन्नू तिळिदुकॊंडिद्दनु. सदा पारियात्र पर्वतद मेलॆ संचरिसुत्तिद्द अवनु सर्वभूतगळ धर्मवन्नु तिळिदुकॊंडिद्दनु. दृढायुधनागिद्द अवन प्रहारवु ऎंदू व्यर्थवागुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -164,6 +191,11 @@ Well acquainted with the requirements of time and place, he roved over the mount
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनेक नूरु मंदिगळ सेनॆयन्नू ऒब्बने गॆल्लुत्तिद्दनु. अवनु आ महारण्यदल्लिद्द अंध वृद्ध तंदॆ-तायियर सेवॆगैयुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्यनेकशतां सेनामेक एव जिगाय सः।  
@@ -194,6 +226,11 @@ Well acquainted with the requirements of time and place, he roved over the mount
 <details><summary>Ganguli</summary>
 
 Acquainted as he was with the habits of all animals, his arrows never missed their aim, and his weapons were strong.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मधु, मांस, मूल, फलगळु मत्तु अन्य आहारपदार्थगळिंद अवरन्नु सत्करिसि भोजन माडिसि उत्तमवाद सेवॆयन्नु सल्लिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -229,6 +266,11 @@ Acquainted as he was with the habits of all animals, his arrows never missed the
 Alone, he could vanquish many hundreds of troops. He worshipped his old, blind, and deaf parents in the forest every day. With honey and flesh and fruits and roots and other kinds of excellent food, he hospitably entertained all persons deserving of honour and did them many good offices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वानप्रस्थाश्रमदल्लिद्दवरन्नू संन्यासि ब्राह्मणरन्नू परिपालिसुत्तिद्दनु. मृगगळन्नु बेटॆयाडि आ महावनदल्लिद्द अवरिगॆ कॊंडॊय्युत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरण्यकान् प्रव्रजितान् ब्राह्मणान् परिपूजयन्।  
@@ -256,6 +298,11 @@ Alone, he could vanquish many hundreds of troops. He worshipped his old, blind, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दस्युवित्त भोजनवन्नु तिन्नबारदॆंदु शंकिसि अवनित्त भोजनवन्नु स्वीकरिसदे इद्दवरिगॆ अवनु फल-मूलादि आहारगळन्नु बॆळिग्गॆये होगि इट्टु बरुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +336,11 @@ Alone, he could vanquish many hundreds of troops. He worshipped his old, blind, 
 He showed great respect for those Brahmanas that had retired from the world for taking up their residence in the woods. Killing the deer, he often took flesh to them. As regards those that were unwilling, from fear of others, to accept gifts from him because of the profession he followed, he used to go to their abodes before dawn and leave flesh at their doors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नडॆयुत्तिरलु ऒम्मॆ अनेक साविर दरोडॆकोररु कापव्यनन्नु तम्म अधिपतियन्नागि माडिकॊळ्ळबेकॆंब आशयदिंद अवनन्नु सुत्तुवरॆदु प्रार्थिसिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहूनि च सहस्राणि ग्रामणित्वेऽभिवव्रिरे।  
@@ -320,6 +372,13 @@ He showed great respect for those Brahmanas that had retired from the world for 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दस्युगळु हेळिदरु: “नीनु देश, काल मत्तु मुहूर्तगळन्नु तिळिदिरुवॆ. प्राज्ञनागिरुवॆ. शूरनू दृढायुधनू आगिरुवॆ. नम्मॆल्लरिगू नीनु सम्मतनागिरुवॆ. आदुदरिंद नीनु नमगॆ मुख्यनागु. [^bmr_12_133_133_2]
+
+[^bmr_12_133_133_2]: दृढव्रतः ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +418,11 @@ One day many thousands of robbers, destitute of compassion in their conduct and 
 "The robbers said, 'Thou art acquainted with the requirements of place and time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु याव याव रीतियल्लि हेळुवॆयो नावु हागॆये माडुत्तेवॆ. तंदॆ-तायिगळु मक्कळन्नु पालिसुवंतॆ यथान्यायवागि नम्मन्नु पालिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा यथा वक्ष्यसि नः करिष्यामस्तथा तथा।  
@@ -389,6 +453,11 @@ One day many thousands of robbers, destitute of compassion in their conduct and 
 <details><summary>Ganguli</summary>
 
 Thou hast wisdom and courage. Thy firmness also is great in everything thou undertakest. Be thou our foremost of leaders, respected by us all, We will do as thou wilt direct. Protect us duly, even as a father or mother.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कापव्यनु हेळिदनु: “नीवु स्त्रीयरवन्नागली, भयगॊंडिरुववरन्नागली, शिशुगळन्नागली, तपस्वियन्नागली कॊल्लबारदु. निम्मॊडने युद्धमाडदे इरुववरन्नू कॊल्लबारदु. स्त्रीयरन्नु बलात्कारवागि अपहरिसबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -430,6 +499,11 @@ _कायव्यने कहा—_ प्रिय बन्धुओ! त�
 "Kayavya said, 'Never kill ye a woman, or one that from fear keeps away from the fight, or one that is a child, or one that is an ascetic. One that abstains from fight should never be slain, nor should women be seized or brought away with force.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वजीविगळल्लि सर्वथा स्त्रीयरन्नु कॊल्लबारदु. नित्यवू ब्राह्मणर हितक्कागि युद्धमाडबेकु. अवश्यविद्दरॆ ब्राह्मणन सलुवागियू युद्धमाडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वथा स्त्री न हन्तव्या सर्वसत्त्वेषु केनचित्।  
@@ -456,6 +530,11 @@ _कायव्यने कहा—_ प्रिय बन्धुओ! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हॊलदल्लिद्द बॆळॆगळन्नु अपहरिसबारदु. विवाहादि समारंभगळिगॆ विघ्नवन्नुंटुमाडबारदु. देवतॆगळु, पितृगळु मत्तु अतिथिगळ पूजॆयागुत्तिरुवल्लि हल्लॆगळन्नु नडॆसबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -495,6 +574,11 @@ _कायव्यने कहा—_ प्रिय बन्धुओ! त�
 None of you should ever slay a woman amongst all creatures. Let Brahmanas be always blessed and you should always fight for their good. Truth should never be sacrificed. The marriages of men should never be obstructed. No injury should be inflicted on those houses in which the deities, the Pitris, and guests are worshipped.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळल्लियू ब्राह्मणनु नम्मिंद मुक्तनागलु अर्हनागिद्दानॆ. अवरन्नु बिट्टुबिडुवुदल्लदे नम्म सर्वस्वदिंदलू अवर अभिवृद्धिगॆ प्रयत्नपडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वभूतेष्वपि च वै ब्राह्मणो मोक्षमर्हति।  
@@ -521,6 +605,11 @@ None of you should ever slay a woman amongst all creatures. Let Brahmanas be alw
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारकुरितु ब्राह्मणरु रोषगॊंडु अवन पराभवक्कॆ योचिसुवरो अवनन्नु मूरु लोकगळल्लि यारू रक्षिसलिक्कागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -549,6 +638,13 @@ None of you should ever slay a woman amongst all creatures. Let Brahmanas be alw
 Amongst creatures, Brahmanas deserve to be exempted by you in your plundering excursions. By giving away even your all, you should worship them. He who incurs the wrath of the Brahmanas, he for whose discomfiture they wish, fails to find a rescuer in the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बाह्मणरन्नु काडुववनु मत्तु अवर विनाशवन्नु बयसुववन पराभववु अवश्यवागि सूर्योदयदष्टे निश्चितवादुदु. [^bmr_12_133_133_3]
+
+[^bmr_12_133_133_3]: सूर्योदय इव ध्वांते ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो ब्राह्मणान् परिवदेद् विनाशं चापि रोचयेत्।  
@@ -575,6 +671,15 @@ Amongst creatures, Brahmanas deserve to be exempted by you in your plundering ex
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लिये इद्दुकॊंडु शक्तियादष्टु फलवन्नु निरीक्षिसुत्तिरबेकु[^bmr_12_133_133_5]. यारु कॊडुवुदिल्लवो अंथवर मेलॆ मात्र आक्रमण माडबेकु. [^bmr_12_133_133_4]
+
+[^bmr_12_133_133_5]: इल्लिये इद्दुकॊंडु दारिहोकरिंद हणद सुलिगॆयन्नु माडबेकु (भातर दर्शन).
+
+[^bmr_12_133_133_4]: प्रत्याकांक्षेत सर्वशः ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -608,6 +713,13 @@ Amongst creatures, Brahmanas deserve to be exempted by you in your plundering ex
 He who speaks ill of the Brahmanas and wishes for their destruction, himself meets with destruction like darkness at sunrise. Residing here, ye shall acquire the fruits of your valour. Troops shall be sent against those that will refuse to give us our dues. The rod of chastisement is intended for the wicked. It is not intended for self-aggrandisement. They who oppress the god deserve death, it is said.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुष्टरन्नु शिक्षिसुव सलुवागिये दंडवु विहितवागिदॆ. वधॆगागि अदन्नु बळसबारदु. शिष्टरन्नु यारु बाधिसुत्तारो अवरन्नु वधिसुवुदे धर्मवॆंदु हेळिद्दारॆ. [^bmr_12_133_133_6]
+
+[^bmr_12_133_133_6]: न वृद्ध्यर्थं विनिश्चयः ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिष्ट्यर्थं विहितो दण्डो न वृद्ध्यर्थं विनिश्चयः।  
@@ -634,6 +746,13 @@ He who speaks ill of the Brahmanas and wishes for their destruction, himself mee
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राष्ट्रवन्नु हाळुमाडुव वृत्तियल्लिरुववरु हॆणक्कॆ मुत्तिरुव कृमिगळंतॆ नाशवागुत्तारॆ. [^bmr_12_133_133_7]
+
+[^bmr_12_133_133_7]: वृद्धिं ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -665,6 +784,11 @@ He who speaks ill of the Brahmanas and wishes for their destruction, himself mee
 <details><summary>Ganguli</summary>
 
 They who seek to aggrandise their fortunes by afflicting kingdoms in unscrupulous ways, very soon come to be regarded as vermin in a dead body. Those robbers again that would conduct themselves by conforming to these restraints of the scriptures, would soon win salvation although leading a plundering life.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दस्युगळागिद्दरू पुनः दर्मशास्त्रगळल्लिरुवंतॆ वर्तिसिदरॆ अवरु दस्युगळागिद्दुकॊंडू बेगनॆ सिद्धियन्नु हॊंदुत्तारॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -699,6 +823,13 @@ They who seek to aggrandise their fortunes by afflicting kingdoms in unscrupulou
 "Bhishma continued, 'Those robbers, thus addressed, obeyed all the commands of Kayavya. By desisting from sin, they obtained great prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अवरॆल्लरु कापव्यन अनुशासनदंतॆये नडॆदुकॊंडरु. अवरॆल्लरू वृत्तिगळन्नु पडॆदुकॊंडु पापगळिंदलू विमुक्तरादरु. [^bmr_12_133_133_8]
+
+[^bmr_12_133_133_8]: वृद्धिं ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते सर्वमेवानुचक्रुः कायव्यस्यानुशासनम् ।  
@@ -726,6 +857,11 @@ _भीष्मजी कहते हैं—_ राजन्! यह सु
 By behaving himself in such a way by thus doing good to the honest and by thus restraining the robbers from bad practices, Kayavya won great success (in the next world). He who always thinks of this narrative of Kayavya will not have any fear from the denizens of the forest, in fact, from any earthly creature.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कापव्यनु साधुगळिगॆ क्षेमवन्नुंटुमाडुत्तिद्दुदरिंद मत्तु दस्युगळन्नु पापकर्मगळिंद विमुखरन्नागि माडिद्दुदरिंद महा सिद्धियन्नु पडॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कायव्यः कर्मणा तेन महतीं सिद्धिमाप्तवान्।  
@@ -747,6 +883,11 @@ By behaving himself in such a way by thus doing good to the honest and by thus r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई कापव्यचरितवन्नु नित्यवू कीर्तनॆमाडुववनु अरण्यवासी प्राणिगळिंद किंचित्तू भयवुंटागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -775,6 +916,15 @@ By behaving himself in such a way by thus doing good to the honest and by thus r
 Such a man will have no fear from any creature, O Bharata! He will have no fear from wicked men. If such a man goes to the forest, he will be able to live there with the security of a king.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अवनिगॆ मर्त्यरिंदलू अमानुषरिंदलू ऎंदू भयविरुवुदिल्ल. राजन्! अंथवनु अरण्यक्के अधिपतियागबहुदु.” [^bmr_12_133_133_9] [^bmr_12_133_133_10]
+
+[^bmr_12_133_133_9]: न भयं तस्य भूतेभ्यः सर्वेभ्यश्चैव भारत।   ऎंब पाठांतरविदॆ (भारत दर्शन).
+
+[^bmr_12_133_133_10]: नासतो विद्यते ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न भयं तस्य भूतेभ्यः सर्वेभ्यश्चैव भारत।  
@@ -784,6 +934,11 @@ Such a man will have no fear from any creature, O Bharata! He will have no fear 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भारत! उसे सम्पूर्ण भूतोंसे भी भय नहीं होता। राजन्! किसी दुष्टात्मासे भी उसको डर नहीं लगता। वह तो वनका अधिपति हो जाता है॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि आपद्धर्म पर्वदल्लि  कापव्यचरित ऎन्नुव नूरामूवत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

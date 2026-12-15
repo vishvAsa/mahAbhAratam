@@ -18,6 +18,11 @@ title_full = "106 महर्षि माण्डव्यका शूली
 
 महर्षि माण्डव्यका शूलीपर चढ़ाया जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जनमेजयनु केळलु वैशंपायननु अणिमांडव्यनु धर्मनन्नु शूद्रयोनियल्लि जनिसुवंतॆ शपिसिद अणिमांडव्योपाख्यानवन्नु हेळिदुदु (1-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "106 महर्षि माण्डव्यका शूली
 (Sambhava Parva continued)
 
 "Janamejaya said, 'What did the god of justice do for which he was cursed? And who was the Brahmana ascetic from whose curse the god had to be born in the Sudra caste?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “ई शापवन्नु पडॆयलु धर्मनिंद याव कर्मवु नडॆदुहोयितु? ब्रह्मर्षि! यार शापदिंद अवनु शूद्रयोनियल्लि जनिसबेकायितु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! धर्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ऒम्मॆ मांडव्य ऎंब विशृत ब्राह्मणनिद्दनु. आ धृतिवंत सर्वधर्मज्ञनु सत्य मत्तु तपस्सिनल्लि निरतनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बभूव ब्राह्मणः कश्चिन्माण्डव्य इति विश्रुतः।  
@@ -90,6 +105,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ महातपस्वि महायोगियु तन्न आश्रमद बळिय ऒंदु वृक्षद कॆळगॆ बाहुगळन्नु मेलॆत्ति निंतु मौनव्रत ताळि तपस्सन्नु माडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स आश्रमपदद्वारि वृक्षमूले महातपाः।  
@@ -109,6 +129,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु बहळ कालदिंद हागॆ तपस्सिनल्लि निरतनागिद्दनु. भरतर्षभ! ऒम्मॆ बॆन्नट्टि बरुत्तिद्द बहळ सैनिकरिंद पलायनमाडुत्तिद्द दस्युगळु तावु कद्दिद्द संपत्तन्नु हॊत्तुकॊंडु आ आश्रमवन्नु तलुपिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +169,15 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'There was a Brahmana known by the name of Mandavya. He was conversant with all duties and was devoted to religion, truth and asceticism. The great ascetic used to sit at the entrance of his hermitage at the foot of a tree, with his arms upraised in the observance of the vow of silence. And as he sat there for years together, one day there came into his asylum a number of robbers laden with spoil. And, O bull in Bharata's race, those robbers were then being pursued by a superior body as guardians of the peace. The thieves, on entering that asylum, hid their booty there, and in fear concealed themselves thereabout before the guards came. But scarcely had they thus concealed themselves when the constables in pursuit came to the spot.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुसत्तम! अवरु आ द्रव्यगळन्नु अवन मनॆयल्लिये हुगिदिट्टु सेनॆय भयदिंद अल्लिये अडगिकॊंडरु.
+
+अवरु हॊरटु होद तक्षणवे कळ्ळरन्नु ओडिसिकॊंडु बंद सैनिकर बलवु अल्लिगॆ बंदु ऋषियन्नु नोडितु.
+
+राजन्! अदे रीति निंतिद्द आ तपोधनन्नु अवरु प्रश्निसिदरु: “द्विजसत्तम! दस्युगळु याव कडॆ होदरु? ब्रह्मन्! नावू कूड अवरु होद कडॆ बेग होगुत्तेवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -189,6 +223,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ तपोधननु कावलुगाररॊंदिगॆ ऒळ्ळॆयदागली कॆट्टद्दागली एनन्नू मातनाडलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तु रक्षिणां तेषां ब्रुवतां स तपोधनः।  
@@ -212,6 +251,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 <details><summary>Ganguli</summary>
 
 The latter, observing the Rishi sitting under the tree, questioned him, O king, saying, 'O best of Brahmanas, which way have the thieves taken? Point it out to us so that we may follow it without loss of time.' Thus questioned by the guardians of peace the ascetic, O king, said not a word, good or otherwise, in reply. The officers of the king, however, on searching that asylum soon discovered the thieves concealed thereabout together with the plunder. Upon this, their suspicion fell upon the Muni, and accordingly they seized him with the thieves and brought him before the king. The king sentenced him to be executed along with his supposed associates. And the officers, acting in ignorance, carried out the sentence by impaling the celebrated Rishi. And having impaled him, they went to the king with the booty they had recovered. But the virtuous Rishi, though impaled and kept without food, remained in that state for a long time without dying.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ राजपुरुषरु अवन आश्रमवन्नॆल्ला हुडुकाडि अल्लि अडगिद्द कळ्ळरन्नू मत्तु अवरु अडगिसिट्टिद्द द्रव्यवन्नू कंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -240,6 +284,11 @@ The latter, observing the Rishi sitting under the tree, questioned him, O king, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग कावलुगाररिगॆ आ मुनिय कुरितु अनुमानवुंटायितु. अवनन्नू दस्युगळन्नू हिडिदु राजनल्लिगॆ करॆतंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शङ्का समभवद् रक्षिणां तं मुनिं प्रति।  
@@ -264,6 +313,11 @@ The latter, observing the Rishi sitting under the tree, questioned him, O king, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु कळ्ळरॊडनॆ अवनिगू “इवरन्नु कॊल्लिरि!””ऎंदु तीर्मानवित्तनु. मुग्ध कॊलॆगाररु आ महातपस्वियन्नु शूलक्केरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -303,6 +357,11 @@ The latter, observing the Rishi sitting under the tree, questioned him, O king, 
 And the Rishi by his ascetic power not only preserved his life but summoned other Rishi to the scene.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ मुनियन्नु शूलक्केरिसि कावलुगाररु कद्दिद्द धनवन्नु राजनिगॆ तंदॊप्पिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते शूलमारोप्य तं मुनिं रक्षिणस्तदा।  
@@ -322,6 +381,11 @@ And the Rishi by his ascetic power not only preserved his life but summoned othe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ धर्मात्म विप्रर्षियु निराहारियागि आ शूलद मेलॆ बहळ कालदवरॆगॆ इद्दरू सायलिल्ल. तन्न प्राणवन्नु हिडिदुकॊंडे इद्द अवनु इतर ऋषिगळन्नु करॆयिसिकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -349,6 +413,11 @@ And the Rishi by his ascetic power not only preserved his life but summoned othe
 <details><summary>Ganguli</summary>
 
 And they came there in the night in the forms of birds, and beholding him engaged in ascetic meditation though fixed on that stake, became plunged into grief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! शूलद मेलॆये तपस्सन्नु माडुत्तिद्द आ महात्मनन्नु नोडिद अवरु परम संतप्तरागि हिंदिरुगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -393,6 +462,11 @@ And they came there in the night in the forms of birds, and beholding him engage
 <details><summary>Ganguli</summary>
 
 And telling that best of Brahmanas who they were, they asked him saying, 'O Brahmana, we desire to know what hath been thy sin for which thou hast thus been made to suffer the tortures of impalement!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू रात्रि बावलिगळागि ऎल्ल कडॆगळिंदलू बंदु यथाशक्ति तम्म बलवन्नु तोरिसि आ द्विजोत्तमनन्नु प्रश्निसिदरु: “ब्राह्मण! नीनु याव पापवन्नु माडिद्दीयॆ ऎंदु केळ बयसुत्तेवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

@@ -20,6 +20,11 @@ title_full = "019 देवताओंका अमृतपान, देव�
 
 देवताओंका अमृतपान, देवासुरसंग्राम तथा देवताओंकी विजय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सूर्य-चंद्रर सूचनॆयंतॆ मोसदिंद अमृतवन्नु कुडियुत्तिद्द राहुविन शिरवन्नु मोहिनी रूपदल्लिद्द नारायणनु कत्तरिसुवुदु (1-10). अमृतक्कागि देवासुरर संग्राम, नर-नारायणरु देवतॆगळिगॆ विजयवन्नु तंदुदु (11-25). देवतॆगळु अमृतक्कॆ कडुकावलन्निरिसुदुदु (26-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "019 देवताओंका अमृतपान, देव�
 <details><summary>Ganguli</summary>
 
 (Astika Parva continued)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “आग प्रमुख दैत्य-दानवरु कवच मत्तु नाना आयुधगळन्नु हिडिदु देवतॆगळन्नु बॆन्नट्टिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,13 @@ _उग्रश्रवाजी कहते हैं—_ अमृत ह�
 "Sauti said, 'Then the Daityas and the Danauas equipped with first-class armours and various weapons attacked the gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मध्यदल्लि वीर्यवान् प्रभु विष्णुदेवनु नरन जॊतॆगूडि दानवेंद्ररिंद अमृतवन्नु कॊंडॊय्दनु.
+
+आग देवगण सर्वरू विष्णुविनिंद अमृतवन्नु पडॆदु संभ्रम तुमुलगळिंदॊडगूडि कुडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तदमृतं देवो विष्णुरादाय वीर्यवान्।  
@@ -104,6 +121,11 @@ _उग्रश्रवाजी कहते हैं—_ अमृत ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु बहळ आसॆयिंद अमृतवन्नु कुडियुत्तिरुव समयदल्लि देवतॆगळ रूपदल्लिद्द दानव राहुवू अदन्नु कुडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पिबत्सु तत्कालं देवेष्वमृतमीप्सितम्।  
@@ -131,6 +153,11 @@ In the meantime the valiant Lord Vishnu in the form of an enchantress accompanie
 "And all the gods at that time of great fright drank the Amrita with delight, receiving it from Vishnu. And while the gods were partaking of it, after which they had so much hankered, a Danava named Rahu was also drinking it among them in the guise of a god. And when the Amrita had reached Rahu's throat only, Surya and Soma (recognised him and) intimated the fact to the gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमृतवु आ दानवन कंठवन्नु सेरुव समयदल्लिये सुर हितकामि चंद्र-सूर्यरु विषयवन्नु तिळिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य कण्ठमनुप्राप्ते दानवस्यामृते तदा।  
@@ -150,6 +177,11 @@ In the meantime the valiant Lord Vishnu in the form of an enchantress accompanie
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तक्षणवे भगवंतनु तन्न चक्रायुधदिंद अमृतवन्नु कुडियुत्तिद्द अवन अलंकृत शिरस्सन्नु तुंडरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -179,6 +211,11 @@ In the meantime the valiant Lord Vishnu in the form of an enchantress accompanie
 <details><summary>Ganguli</summary>
 
 And Narayana instantly cut off with his discus the well-adorned head of the Danava who was drinking the Amrita without permission. And the huge head of the Danava, cut off by the discus and resembling a mountain peak, then rose up to the sky and began to utter dreadful cries. And the Danava's headless trunk, falling upon the ground and rolling thereon, made the Earth tremble with her mountains, forests and islands.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ दानवन शैलशृंग समान महा शिरवु चक्रदिंद कत्तरिसल्पट्टु आकाशवन्नेरितु मत्तु शिररहित देहवु भूतलदल्लि बिद्दितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -226,6 +263,11 @@ And Narayana instantly cut off with his discus the well-adorned head of the Dana
 And from that time there is a long-standing quarrel between Rahu's head and Surya and Soma. And to this day it swalloweth Surya and Soma (during solar and lunar eclipses).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंदिनिंद राहुविन मुख मत्तु चंद्र-सूर्यर नडुवॆ शाश्वत वैरत्व बॆळॆयितु मत्तु अवरीर्वर ग्रहणगळु निरंतरवागि नडॆयुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वैरविनिर्बन्धः कृतो राहुमुखेन वै।  
@@ -256,6 +298,11 @@ And from that time there is a long-standing quarrel between Rahu's head and Sury
 "Then Narayana quitting his enchanting female form and hurling many terrible weapons at the Danavas, made them tremble.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर भगवान् हरियु सरिसाटियिल्लद स्त्रीरूपवन्नु तॊरॆदु नाना तरहद भीषण आयुधगळन्नु ऎसॆयुत्ता दानवरु तत्तरिसुवंतॆ माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विहाय भगवांश्चापि स्त्रीरूपमतुलं हरिः।  
@@ -281,6 +328,11 @@ And from that time there is a long-standing quarrel between Rahu's head and Sury
 And thus on the shores of the salt-water sea, commenced the dreadful battle of the gods and the Asuras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग लवणांभसद तीरदल्लि सुरासुरर सर्व घोरतर महा संग्राम[^bmr_01_017_17_1]वु प्रारंभवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रवृत्तः संग्रामः समीपे लवणाम्भसः।  
@@ -300,6 +352,11 @@ And thus on the shores of the salt-water sea, commenced the dreadful battle of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सहस्रारु प्रासगळु, तीक्ष्ण ईटिगळु, मॊनचाद तुदिगळ तोमरगळु मत्तु विविध शस्त्रगळन्नु ऎल्लॆडॆयिंद ऎसॆयलायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +388,13 @@ And thus on the shores of the salt-water sea, commenced the dreadful battle of t
 <details><summary>Ganguli</summary>
 
 And sharp-pointed javelins and lances and various weapons by thousands began to be discharged on all sides.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चक्रदिंद तुंडाद असुररु रक्तवन्नु कारिदरु मत्तु बहळष्टु मंदि खड्ग, ईटि मत्तु गदॆगळ प्रहारदिंद भूमिय मेलॆ उरुळि बिद्दरु.
+
+दारुण युद्धदल्लि बंगारद किरीटगळिंद अलंकृत हॊळॆयुत्तिरुव शिरगळु चक्रदिंद कत्तरिसल्पट्टु बीळुत्तले इद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -367,6 +431,11 @@ And sharp-pointed javelins and lances and various weapons by thousands began to 
 And mangled with the discus and wounded with swords, darts and maces, the Asuras in large numbers vomited blood and lay prostrate on the earth. Cut off from the trunks with sharp double-edged swords, heads adorned with bright gold, fell continually on the field of battle. Their bodies drenched in gore, the great Asuras lay dead everywhere. It seemed as if red-dyed mountain peaks lay scattered all around. And when the Sun rose in his splendour, thousands of warriors struck one another with weapons. And cries of distress were heard everywhere.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रक्तलिप्तांगरागि ऎल्लॆल्लियू सत्तु बिद्दिद्द महा असुररु रक्तदिंद बळियल्पट्ट पर्वत शिखरगळंतॆ काणुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुधिरेणानुलिप्ताङ्गा निहताश्च महासुराः ।  
@@ -392,6 +461,11 @@ And mangled with the discus and wounded with swords, darts and maces, the Asuras
 The warriors fighting at a distance from one another brought one another down by sharp iron missiles, and those fighting at close quarters slew one another with blows of their fists. And the air was filled with shrieks of distress.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूर्यास्तवागुत्तिद्दंतॆ अन्योन्यर शस्त्रगळ गायदिंद सायुत्तिरुव साविरारु असुरर हाहाकारवु ऎल्ल कडॆयिंदलू केळिबरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हाहाकारः समभवत् तत्र तत्र सहस्रशः।  
@@ -411,6 +485,11 @@ The warriors fighting at a distance from one another brought one another down by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+समरदल्लि ऒब्बरन्नॊब्बरु परिघगळिंद तुंडरिसुव मत्तु मुष्ठिगळिंद हॊडॆदाडुव शब्धवु आकाशवन्नेरितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -440,6 +519,11 @@ The warriors fighting at a distance from one another brought one another down by
 <details><summary>Ganguli</summary>
 
 Everywhere were heard the alarming sounds,--'cut', 'pierce', 'at them', 'hurl down', 'advance'.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कत्तरिसु! चुच्चु! बॆन्नट्टु! मुन्नुग्गु!” मॊदलाद महाघोर कदन कूगुगळु केळिबरुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -473,6 +557,13 @@ Everywhere were heard the alarming sounds,--'cut', 'pierce', 'at them', 'hurl do
 'And when the battle was raging fiercely, Nara and Narayana entered the field.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति भयानक युद्दवु नडॆयुत्तिरुवाग, देव नर मत्तु नारायणरु[^bmr_01_017_17_2] समरवन्नु प्रवेशिसिदरु.
+
+[^bmr_01_017_17_2]: नर-नारायणरु महाविष्णुविन अवळि अवतारगळॆंदु हेळुत्तारॆ. नारायणनु दैवत्वद प्रतीक मत्तु नरनु दैवत्वद सहायकनागिरुव मनुष्यत्वद प्रतीक. नर-नारायण ऋषिगळु बदरिकाश्रमदल्लि घोर तपस्सन्नु नडॆसिदरु. अवरिब्बरू दक्षन मगळाद मूर्ति अथवा अहिंसाळल्लि हुट्टिद धर्मन मक्कळु. द्वापरयुगदल्लि कृष्णार्जुनरे नर-नारायणरॆंब विषयवु महाभारतदल्लि आगाग बरुत्तिरुत्तदॆ. ऊर्वशियु नर-नारायणरिंद हुट्टिदळॆंदु भागवत पुराणवु हेळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सुतुमुले युद्धे वर्तमाने महाभये।  
@@ -496,6 +587,11 @@ Everywhere were heard the alarming sounds,--'cut', 'pierce', 'at them', 'hurl do
 <details><summary>Ganguli</summary>
 
 And Narayana seeing the celestial bow in the hand of Nara, called to mind his own weapon, the Danava-destroying discus.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरनल्लिरुव दिव्य धनुस्सन्नु नोडि दानवसूदन भगवान् विष्णुवु चक्रवन्नु स्मरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -523,6 +619,13 @@ And Narayana seeing the celestial bow in the hand of Nara, called to mind his ow
 <details><summary>Ganguli</summary>
 
 And lo! the discus, Sudarsana, destroyer of enemies, like to Agni in effulgence and dreadful in battle, came from the sky as soon as thought of.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु स्मरिसुत्तिद्दंतॆये आकाशदिंद शत्रुतापन, तेजस्सिनल्लि विभावसुविन सरिसमान, युद्ध भयंकर, महाप्रभॆय, उत्तम सुदर्शन चक्र[^bmr_01_017_17_3]वु आगमिसितु.
+
+[^bmr_01_017_17_3]: सुदर्शन (अर्थात् नोडलु शुभकरवादुदु) चक्रवु विष्णुविन आयुधगळल्लॊंदु. इदक्कॆ 108 अलगुगळिवॆ. पूजॆ-हवनगळल्लि कॆट्ट शक्तिगळन्नु दूरविडलु सुदर्शन चक्रवन्नु पूजिसुत्तारॆ. तन्न मगळु संजनाळु अवळ पति सूर्यन तापवन्नु तडॆयलारॆनॆंदाग देवशिल्पि विश्वकर्मनु सूर्यन तेजस्सन्नु कडिमॆमाडलोसुग अवन तेजस्सिन अंशगळिंद पुष्पक विमान, त्रिशूल मत्तु सुदर्शन चक्रगळन्नु निर्मिसिदनॆंदु पुराणगळु हेळुत्तवॆ. सुदर्शन चक्रवन्नु विष्णुवु सतिय मृतशरीरवन्नु कत्तरिसलु बळसिद्दनु. सुदर्शन चक्रवु विष्णु भक्त अंबरीषनन्नु दुर्वासन माया आसुरनिंद रक्षिसिद कथॆयु इदे महाभारतदल्लि बरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -559,6 +662,11 @@ And lo! the discus, Sudarsana, destroyer of enemies, like to Agni in effulgence 
 And when it came, Narayana of fierce energy, possessing arms like the trunk of an elephant, hurled with great force that weapon of extraordinary lustre, effulgent as blazing fire, dreadful and capable of destroying hostile towns.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु बंदकूडले प्रज्वलिसुत्तिरुव अग्निप्रभॆय भयंकर अच्युतनु आनॆय सॊंडिलिनंतिद्द बाहुगळिंद अति वेगदल्लि आ महाप्रभॆय शत्रुगळ नगरवन्निडी नाशपडिसबल्लंथह चक्रवन्नु ऎसॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदागतं ज्वलितहुताशनप्रभं  
@@ -588,6 +696,11 @@ And when it came, Narayana of fierce energy, possessing arms like the trunk of a
 And that discus blazing like the fire that consumeth all things at the end of Yuga, hurled with force from the hands of Narayana, and falling constantly everywhere, destroyed the Daityas and the Danavas by thousands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषश्रेष्ठनिंद ऎसॆयल्पट्ट प्रळयाग्निय हागॆ उरियुत्तिरुव आ चक्रवु सहस्रारु दैत्यरन्नु नाशपडिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदन्तकज्वलनसमानवर्चसं  
@@ -611,6 +724,11 @@ And that discus blazing like the fire that consumeth all things at the end of Yu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवॊम्मॆ अग्निय हागॆ उरिदु अवरॆन्नॆल्ला भस्ममाडुत्तित्तु, कॆलवॊम्मॆ क्षिपणियंतॆ अवर मेलॆ बिद्दु हॊडॆयुत्तित्तु, कॆलवॊम्मॆ पिशाचियंतॆ भूम्याकाशदल्लि तिरुगाडुत्ता कॆळगॆ बिद्दिद्द असुरर रक्तवन्नु कुडियुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -639,6 +757,11 @@ And that discus blazing like the fire that consumeth all things at the end of Yu
 <details><summary>Ganguli</summary>
 
 Sometimes it blazed like fire and consumed them all; sometimes it struck them down as it coursed through the sky; and sometimes, falling on the earth, it drank their life-blood like a goblin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीरिल्लद मेघगळंतॆ तोरुत्तिद्द महाबलशालि असुररु गगनवन्नेरि सहस्रारु पर्वतगळन्नु सुरगणगळ मेलॆ बीळिसि हिंसिसतॊडगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -675,6 +798,11 @@ Sometimes it blazed like fire and consumed them all; sometimes it struck them do
 "On the other hand, the Danavas, white as the clouds from which the rain hath dropped, possessing great strength and bold hearts, ascended the sky, and by hurling down thousands of mountains, continually harassed the gods. And those dreadful mountains, like masses of clouds, with their trees and flat tops, falling from the sky, collided with one another and produced a tremendous roar.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+काडु कणिवॆगळ आ महा पर्वतगळु आकाशदिंद कॆळगॆ बीळुवाग मेघगळंतॆ परस्परररिगॆ तागि महा घर्जनॆयन्ने उंटुमाडिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाम्बराद् भयजननाः प्रपेदिरे  
@@ -709,6 +837,11 @@ Sometimes it blazed like fire and consumed them all; sometimes it struck them do
 And when thousands of warriors shouted without intermission in the field of battle and mountains with the woods thereon began to fall around, the earth with her forests trembled.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहस्रारु योधरु रणभूमियल्लि घर्जनॆयिंद मत्तु काडुगळन्नॊडगूडिद पर्वतगळु बीळुत्तिरलु भूमियु तत्तरिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मही प्रविचलिता सकानना  
@@ -736,6 +869,11 @@ And when thousands of warriors shouted without intermission in the field of batt
 <details><summary>Ganguli</summary>
 
 Then the divine Nara appeared at the scene of the dreadful conflict between the Asuras and the Ganas (the followers of Rudra), and reducing to dust those rocks by means of his gold-headed arrows, he covered the heavens with dust.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग नरनु सुरासुररल्लि नडॆयुत्तिद्द आ महाभयंकर युद्धवन्नु प्रवेशिसि, श्रेष्ठ कनकाग्रदिंद अलंकृत शरगळिंद आ पर्वतगळन्नु पुडिपुडिमाडि अंतरिक्षवन्नु धूळिनिंद तुंबिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -774,6 +912,11 @@ Then the divine Nara appeared at the scene of the dreadful conflict between the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रणभूमियल्लि तिरुगुत्ता प्रज्वलिसुत्तिरुव बॆंकियंतॆ उरियुत्तिद्द परिकुपित सुदर्शनवन्नु नोडि सुररिंद पराभवगॊंड महा असुररु भूमि मत्तु उप्पुनीरिन समुद्रवन्नु प्रवेशिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -821,6 +964,11 @@ Thus discomfited by the gods, and seeing the furious discus scouring the fields 
 And so ends the nineteenth section in the Astika Parva of the Adi Parva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विजयि सुररु मंदरवन्नु अदर स्थळदल्लिये कॊंडॊय्दिट्टु पूजिसि, तम्म संतसभरित घोषगळिंद आकाश मत्तु स्वर्गवन्नु तुंबिसुत्ता तम्म तम्म स्थानगळन्नु सेरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुरैर्विजयमवाप्य मन्दरः  
@@ -850,6 +998,18 @@ And so ends the nineteenth section in the Astika Parva of the Adi Parva.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्वर्गवन्नु सेरि सुररु अत्यंत संतोषदिंद अमृतवन्नु जागृतॆयल्लि कादुकॊंडरु. इंद्र मत्तु इतर अमररु अदन्नु ऒंदु पात्रॆयल्लि इट्टु रक्षणॆगॆंदु किरीटि नरनिगॆ कॊट्टरु.”
+
+
+
+
+
+
+[^]: पुराणगळ प्रकार ऒट्टु 12 देवासुरर संग्रामगळु नडॆदवु. अमृतमंथनद कालदल्लि नडॆद ई देवासुर संग्रामवु एळनॆयदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽमृतं सुनिहितमेव चक्रिरे  
@@ -861,6 +1021,11 @@ And so ends the nineteenth section in the Astika Parva of the Adi Parva.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 देवताओंको इस विजयसे बड़ी भारी प्रसन्नता प्राप्त हुई। उन्होंने उस अमृतको बड़ी सुव्यवस्थासे रखा। अमरोंसहित इन्द्रने अमृतकी वह निधि किरीटधारी भगवान् नरको रक्षाके लिये सौंप दी॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि अमृतमंथनसमाप्ति ऎंब हदिनेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

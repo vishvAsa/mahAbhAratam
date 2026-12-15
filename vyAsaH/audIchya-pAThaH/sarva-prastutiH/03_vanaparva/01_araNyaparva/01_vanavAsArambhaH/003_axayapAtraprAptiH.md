@@ -34,6 +34,16 @@ title_full = "003 युधिष्ठिरके द्वारा अन्
 
 युधिष्ठिरके द्वारा अन्नके लिये भगवान् सूर्यकी उपासना और उनसे अक्षयपात्रकी प्राप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सूर्यनु प्रत्यक्षनागि युधिष्ठिरनिगॆ अक्षयपात्रॆयन्नु दयपालिसिदुदु (1-3). अदरिंद युधिष्ठिरनु तन्नन्नु अनुसरिसिबंद ब्राह्मणरन्नु पोषिसिद्दुदु (4-8). पांडवर काम्यकवनप्रवेश (9-10).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विप्ररन्नु पॊरॆयलु एनुमाडलॆंदु पुरोहितनन्नु केळलु धौम्यन सलहॆयंतॆ युधिष्ठिरनु सूर्यन कुरितु तपवन्नाचरिसिदुदु (1-17). सूर्याष्टोत्तरशतनामावळि (18-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -52,6 +62,11 @@ title_full = "003 युधिष्ठिरके द्वारा अन्
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Yudhishthira the son of Kunti, thus addressed by Saunaka, approached his priest and in the midst of his brothers said, 'The Brahmanas versed in the Vedas are following me who am departing for the forest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “शौनकनु ई रीति हेळलु कुंतीपुत्र युधिष्ठिरनु पुरोहितन बळि होगि सहोदरर मध्यॆ ई रीति हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -79,6 +94,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“वेदपारंगतराद ई ब्राह्मणरु हॊरडुवाग नन्नन्नु अनुसरिसि बंदिद्दारॆ. आदरॆ नानु अवरन्नु पालिसलु शक्तनागिल्ल ऎंदु बहळ दुःख समन्वितनागिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रस्थितं मानुयान्तीमे ब्राह्मणा वेदपारगाः।  
@@ -102,6 +122,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Afflicted with many calamities I am unable to support them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरन्नु त्यजिसलू शक्तनिल्ल मत्तु अवरिगॆ कॊडलू शक्तनिल्ल. इंथह परिस्थितियल्लि नानु एनु माडबेकु? भगवन्! अदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -132,6 +157,11 @@ Afflicted with many calamities I am unable to support them.
 <details><summary>Ganguli</summary>
 
 I cannot abandon them, nor have I the power to offer them sustenance: Tell me, O holy one, what should be done by me in such a pass.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मभृतरल्लि श्रेष्ठ धौम्यनु धर्ममार्गवन्नु हुडुकुत्ता ऒंदु क्षण योचिसि युधिष्ठिरनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -171,6 +201,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'After reflecting for a moment seeking to find out the (proper) course by his yoga powers, Dhaumya, that foremost of all virtuous men, addressed Yudhishthira, in these words, 'In days of old, all living beings that had been created were sorely afflicted with hunger. And like a father (unto all of them), Savita (the sun) took compassion upon them. And going first into the northern declension, the sun drew up water by his rays, and coming back to the southern declension, stayed over the earth, with his heat centered in himself. And while the sun so stayed over the earth, the lord of the vegetable world (the moon), converting the effects of the solar heat (vapours) into clouds and pouring them down in the shape of water, caused plants to spring up.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“हिंदॆ सृष्टिय समयदल्लि प्राणिगळु अत्यंत हसिवॆयल्लिद्दाग अवर मेलिन अनुकंपदिंद सवितनु अवरन्नु तंदॆयंतॆ पालिसिदनु.
+
+रवियु उत्तरायणदल्लि होगि तन्न किरणगळिंद तेजोरसवन्नु तॆगॆदु दक्षिणायनक्कॆ हिंदिरुगि भूमिय मेलॆ बित्तिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा सृष्टानि भूतानि पीड्यन्ते क्षुधया भृशम्।  
@@ -205,6 +242,11 @@ _धौम्य बोले—_ राजन्! सृष्टिके प�
 Thus it is the sun himself, who, drenched by the lunar influence, is transformed, upon the sprouting of seeds, into holy vegetable furnished with the six tastes. And it is these which constitute the food of all creatures upon the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु ई रीति क्षेत्रनादाग औषधिगळ अधिपतियु तन्न शीतल किरणगळिंद सूर्यन किरणगळल्लिद्द रसगळन्नु मोडगळन्नागि परिवर्तिसि, भूमिय मेलॆ मळॆगरॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षेत्रभूते ततस्तस्मिन्नोषधीरोषधीपतिः ।  
@@ -235,6 +277,11 @@ Thus it is the sun himself, who, drenched by the lunar influence, is transformed
 Thus the food that supporteth the lives of creatures is instinct with solar energy, and the sun is, therefore, the father of all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चंद्रन तेजस्सिनिंद ऒद्दॆयाद भूगत रवियु षड्रस औषधिगळागि मत्तु भूमियल्लि प्राणिगळ आहारवागि बॆळॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निषिक्तश्चन्द्रतेजोभिः स्वयोनौ निर्गते रविः।  
@@ -260,6 +307,11 @@ Thus the food that supporteth the lives of creatures is instinct with solar ener
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति भूतगळ प्राणधारक ई अन्नवु भानुमयवु. अवने सर्वभूतगळिगॆ पित. आदुदरिंद अवनिगे शरणु होगु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं भानुमयं ह्यन्नं भूतानां प्राणधारणम्।  
@@ -279,6 +331,11 @@ Thus the food that supporteth the lives of creatures is instinct with solar ener
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हुट्टु मत्तु कर्मगळिंद शुद्धराद महात्म राजरु पुष्कल तपस्सन्नु माडिये सर्व प्रजॆगळन्नू उद्धरिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -303,6 +360,11 @@ Thus the food that supporteth the lives of creatures is instinct with solar ener
 <details><summary>Ganguli</summary>
 
 Do thou, hence, O Yudhishthira, take refuge even in him. All illustrious monarchs of pure descent and deeds are known to have delivered their people by practising high asceticism. The great Karttavirya, and Vainya and Nahusha, had all, by virtue of ascetic meditation preceded by vows, delivered their people from heavy afflictions. Therefore, O virtuous one, as thou art purified by the acts do thou likewise, entering upon a file of austerities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीम, कार्तवीर्य, वैन्य, मत्तु नहुषरू कूड तपस्सु, योग मत्तु समाधिगळल्लिद्दुकॊंडु प्रजॆगळिगॊदगिद आपत्तन्नु निवारिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -334,6 +396,17 @@ Do thou, hence, O Yudhishthira, take refuge even in him. All illustrious monarch
 <details><summary>Ganguli</summary>
 
 O Bharata, virtuously support the regenerate ones.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मात्म! भारत! अवरंतॆ कर्मगळिंद शुद्धनाद नीनू कूड तपस्सन्नु माडि ई द्विजरन्नु परिपालिसु.”
+
+धौम्यनु हीगॆ समयक्कॆ सरियाद मातुगळन्नु हेळलु विशुद्धात्म धर्मराजनु उत्तम तपस्सिनल्लि निरतनादनु.
+
+आ धर्मात्म जितेंद्रियनु गाळियन्नु मात्र सेविसुत्त योगस्थनागि पुष्प, उपहार मत्तु बलिगळिंद दिवाकरनन्नु अर्चिसि गंगानदिय नीरन्नु मुट्टि प्राणायामदल्लि निरतनादनु[^bmr_03_003_3_1].”
+
+[^bmr_03_003_3_1]: कुंभकोणद प्रतियल्लि इल्लि युधिष्ठिरनु सूर्यदेवनन्नु आराधिसिद स्तोत्रविदॆ. साधारण अदे श्लोकगळु नीलकंठीय पाठदल्लि ई अध्यायद कॊनॆयल्लि बरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -371,6 +444,11 @@ O Bharata, virtuously support the regenerate ones.'
 "Janamejaya said, 'How did that bull among the Kurus, king Yudhishthira, for the sake of the Brahmanas adore the sun of wonderful appearance?"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “कुरुवृषभ राजा युधिष्ठिरनु विप्ररिगोस्करवागि हेगॆ अद्भुतविक्रमि सूर्यनन्नु आराधिसिदनु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं कुरूणामृषभः स तु राजा युधिष्ठिरः।  
@@ -395,6 +473,11 @@ _जनमेजयने पूछा—_ भगवन्! पुरुषश�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! राजेंद्र! मनस्सिट्टु केळु. शुचियागि समाहितनागि स्वल्प समयवन्नु तॆगॆदुकॊंडु केळु. ऎल्लवन्नू बिडदे हेळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -422,6 +505,11 @@ _वैशम्पायनजीने कहा—_ राजेन्द्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महामते! सुमहात्म पार्थनिगॆ धौम्यनु हेळिकॊट्ट पुण्यकर नूराऎंटु नामगळन्नु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +571,15 @@ _वैशम्पायनजीने कहा—_ राजेन्द्�
 "Vaisampayana said, 'Listen attentively, O king, purifying thyself and withdrawing thy mind from every other thing. And, O king of kings, appoint thou a time. I will tell thee everything in detail, And, O illustrious one, listen to the one hundred and eight names (of the sun) as they were disclosed of old by Dhaumya to the high-souled son of Pritha. Dhaumya said, 'Surya, Aryaman, Bhaga, Twastri, Pusha, Arka, Savitri. Ravi, Gabhastimat, Aja, Kala, Mrityu, Dhatri, Prabhakara, Prithibi, Apa, Teja, Kha, Vayu, the sole stay, Soma, Vrihaspati, Sukra, Budha, Angaraka, Indra, Vivaswat, Diptanshu, Suchi, Sauri, Sanaichara, Brahma, Vishnu, Rudra, Skanda, Vaisravana, Yama, Vaidyutagni, Jatharagni, Aindhna, Tejasampati, Dharmadhwaja, Veda-karttri, Vedanga, Vedavahana, Krita, Treta, Dwapara, Kali, full of every impurity, Kala, Kastha, Muhurtta, Kshapa, Yama, and Kshana; Samvatsara-kara, Aswattha, Kalachakra, Bibhavasu, Purusha, Saswata, Yogin, Vyaktavyakta, Sanatana, Kaladhyaksha, Prajadhyaksha, Viswakarma, Tamounda, Varuna, Sagara, Ansu, Jimuta, Jivana, Arihan, Bhutasraya, Bhutapati, Srastri, Samvartaka, Vanhi, Sarvadi, Alolupa, Ananta, Kapila, Bhanu, Kamada, Sarvatomukha, Jaya, Visala, Varada, Manas, Suparna, Bhutadi, Sighraga, Prandharana, Dhanwantari, Dhumaketu, Adideva, Aditisuta, Dwadasatman, Aravindaksha, Pitri, Matri, Pitamaha, Swarga-dwara, Prajadwara, Mokshadwara, Tripistapa, Dehakarti, Prasantatman, Viswatman, Viswatomukha, Characharatman, Sukhsmatman, the merciful Maitreya. These are the hundred and eight names of Surya of immeasurable energy, as told by the self-create (Brahma). For the acquisition of prosperity, I bow down to thee, O Bhaskara, blazing like unto gold or fire, who is worshipped of the gods and the Pitris and the Yakshas, and who is adored by Asuras, Nisacharas, and Siddhas. He that with fixed attention reciteth this hymn at sunrise, obtaineth wife and offspring and riches and the memory of his former existence, and by reciting this hymn a person attaineth patience and memory. Let a man concentrating his mind, recite this hymn. By doing so, he shall be proof against grief and forest-fire and ocean and every object of desire shall be his.'
 
 "Vaisampayana continued, 'Having heard from Dhaumya these words suitable to the occasion, Yudhishthira the just, with heart concentrated within itself and purifying it duly, became engaged in austere meditation, moved by the desire of supporting the Brahmanas. And worshipping the maker of day with offerings of flowers and other articles, the king performed his ablutions. And standing in the stream, he turned his face towards the god of day. And touching the water of the Ganges the virtuous Yudhishthira with senses under complete control and depending upon air alone for his sustenance, stood there with rapt soul engaged in pranayama.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्य, आर्यमा, भग, त्वष्ठा, पूष, अर्क, सविता, रवि, गभस्तिमान्, अज, काल, मृत्यु, धाता, प्रभाकर, पृथ्वि, आपस्, तेजस्, खं, वायु, परायण, सोम, बृहस्पति, शुक्र, बुध, अंगारक, इंद्र, विवस्वान्, दीप्तांशु, शुचि, शौरि, शनैश्चर, ब्रह्म, विष्णु, रुद्र, स्कंद, वैश्रवण, यम, वैद्युत, जठर, अग्नि, इंधन, तेजसांपति, धर्मध्वज, वेदकर्ता, वेदांग, वेदवाहन, कृत, त्रेत, द्वापर, कलि, सर्वामराश्रय, कला, काष्ठ, मुहूर्त, पक्ष, मास, ऋतु, संवत्सरकार, अश्वत्थ, कालचक्र, विभावसु, पुरुष, शाश्वत, योगि, व्यक्ताव्यक्त, सनातन, लोकाध्यक्ष, प्रजाध्यक्ष, विश्वकर्म, तमोनुद, वरुण, सागर, अंशु, जीमूत, जीवन, अरिह, भूताश्रय, भूतपति, सर्वभूतनिषेवित, मणि, सुवर्ण, भूतादि, कामद, सर्वतोमुख, जय, विशाल, वरद, शीघ्रग, प्राणधारण, धन्वंतरि, धूमकेतु, आदिदेव, आदित्य, द्वादशात्म, अरविंदाक्ष, पित, माता, पितामह, स्वर्गद्वार, प्रजाद्वार, मोक्षद्वार, त्रिविष्ठप, देहकर्तार, प्रशांतात्म, विश्वात्म, विश्वतोमुख, चराचरात्म, सूक्षात्म, मैत्रि, वपुशान्वित.
+
+इवु महात्म शक्रनु महात्म सूर्यन कीर्तनॆ माडिद पुण्यकर नूराऎंटु नामावळियु.
+
+शक्रनिंद इदन्नु नारदनु पडॆदनु मत्तु नंतर धौम्यनु पडॆदनु. धौम्यनिंद पडॆद युधिष्ठिरनु सर्व कामगळन्नू हॊंदिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -589,6 +686,11 @@ _धौम्य बोले—_ १ सूर्य, २ अर्यमा, �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुर, पितृगण मत्तु यक्षरिंद सेवित, असुर, निशाचर, सिद्धरिंद वंदित, श्रेष्ठ कनक मत्तु हुताशनन प्रभॆयुळ्ळ भास्करनन्नु नीनू कूड मनस्सिनल्लिये प्रार्थिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुरगणपितृयक्षसेवितं  
@@ -612,6 +714,11 @@ _धौम्य बोले—_ १ सूर्य, २ अर्यमा, �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्योदयदल्लि एकाग्रस्थनागि यारु इदन्नु पठिसुत्तारो अवरु पुत्रलाभवन्नू, धनरत्नसंचयवन्नू पडॆयुत्तारॆ. अंथह नरनु सदा हिंदिन जन्मद ज्ञानवन्नू, स्मृतियन्नू, बुद्धियन्नू, मत्तु श्रेष्ठ ज्ञानवन्नू पडॆयुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -642,6 +749,11 @@ _धौम्य बोले—_ १ सूर्य, २ अर्यमा, �
 And having purified himself and restrained his speech, he began to sing the hymn of praise (to the sun).' [^g3_3_3_5_n1]
 
 [^g3_3_3_5_n1]: A form of Yoga that is said to consist in the mingling of some of the air supposed to exist in every animal body. These airs are five: Prana, Apana, Samana, Udana, and Vyana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याव नरनु ई देववरन स्तुतियन्नु शुचिमनस्कनागि एकाग्रचित्तनागि हाडुत्तानो अवनु शोकदवाग्निसागरवन्नु दाटि मनस्सिनल्लि बयसिद इच्छॆयन्नु पडॆयुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1550,6 +1662,13 @@ I bow also to all those followers of thine that have taken refuge at thy feet--M
 "Vaisampayana said, 'Thus, O great king, was the sun that purifier of the world, adored (by Yudhishthira). And pleased with the hymn, the maker of day, self-luminous, and blazing like fire showed himself to the son of Pandu. And Vivaswan said, 'Thou shall obtain all that thou desirest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग दिवाकरनु प्रीतनागि पांडवनिगॆ हुताशननंतॆ उरिदु बॆळगुत्तिरुव तन्न स्वरूपवन्नु पांडवनिगॆ तोरिसिदनु. [^bmr_03_004_4_1]
+
+[^bmr_03_004_4_1]: गोरखपुरसंपुटदल्लि युधिष्ठिरनु सूर्यनन्नु प्रार्थिसिद ३४ श्लोकगळन्नु पुणॆय संपुटदल्लि तॆगॆदुहाकिद्दारॆ. ई श्लोकगळन्नु अनुबंधदल्लि नीडलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स्तुतो महाराज भास्करो लोकभावनः।  
@@ -1579,6 +1698,15 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 <details><summary>Ganguli</summary>
 
 I shall provide thee with food for five and seven years together. And, O king, accept this copper-vessel which I give unto thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“राजन्! नीनु बयसिदुदॆल्लवन्नू पडॆयुत्तीयॆ. हन्नॆरडु वर्षगळु नानु निनगॆ आहारवन्नु नीडुत्तेनॆ. निन्न अडुगॆमनॆयल्लि फल, गड्डॆगॆणसुगळु, तरकारि मत्तु पदार्थ ई नाल्कू[^bmr_03_004_4_3] तरहद अन्नवू अक्षयवागुत्तवॆ. विविध संपत्तू निन्नदागुत्तवॆ!” ऎंदु हेळि अंतर्धाननादनु. [^bmr_03_004_4_2]
+
+[^bmr_03_004_4_3]: मांसवु अक्षयवागुवुदॆन्नुवुदन्नु इल्लि हेळिल्ल. आदुदरिंद पांडवरु अवर वनवासद समयदल्लि आहारक्कागि आगाग जिंकॆगळन्नु बेटॆयाडुत्तिद्दरु.
+
+[^bmr_03_004_4_2]: कुंभकोण मत्तु नीलकंठीय संपुटगळल्लि ई श्लॊकगळ मध्यॆ सूर्यनु अक्षय पात्रॆयन्नु कॊडुवुदन्नु सूचिसुव ऒंदु श्लोकविदॆ - गृहीष्व पिठरं ताम्रं मया दत्त नराधिप! यावद् वर्त्स्यति पांचाली पात्रेणानेन सुव्रत।।   - ई ताम्रद पात्रॆयुल्लि पांचालियु अडुगॆ माडि बडिसि, तानू उंडु, कवुचि इडुवववरॆगॆ माडिदुदॆल्लवू अक्षयवागुत्तदॆयॆंदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1840,6 +1968,11 @@ Brahma himself had communicated this hymn to the illustrious Sakra, and from Sak
 And it leadeth the reciter from all sins, to the solar region.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मविदु अच्युत कौंतेयनु आ वरवन्नु पडॆदु नीरिनिंद मेलॆद्दु धौम्यन पादगळन्नु हिडिदनु मत्तु सहोदररन्नु बिगिदप्पिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लब्ध्वा वरं तु कौन्तेयो जलादुत्तीर्य धर्मवित्।  
@@ -1863,6 +1996,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Having obtained the boon, the virtuous son of Kunti, rising from the water, took hold of Dhaumya's feet and then embraced his brother's. And, O exalted one, wending then with Draupadi to the kitchen, and adored by her duly, the son of Pandu set himself to cook (their day's) food.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियॊडनॆ अवळु नोडुत्तिद्दंतॆये प्रभु पांडवनु अडुगॆमनॆयल्लि अडुगॆयन्नु तयारिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1893,6 +2031,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And the clean food, however little, that was dressed, furnished with the four tastes, increased and became inexhaustible.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वनपदार्थगळिंद तयाराद नाल्कू विधद अडुगॆयु अक्षयवायितु मत्तु आ आहारदिंद द्विजरिगॆल्ला भोजनवन्नित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1927,6 +2070,13 @@ And with it Yudhishthira began to feed the regenerate ones. And after the Brahma
 'And having thus obtained the boon from the maker of day, the son of Pandu, himself as resplendent as that celestial, began to entertain the Brahmanas agreeably to their wishes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्ररिगॆ भोजनवन्नित्तु तन्न अनुजरिगू उण्णिसि नंतर उळिद विघसवन्नु युधिष्ठिरनु सेविसिदनु. युधिष्ठिरनिगॆ नीडि उळिदुदन्नु पार्षतियु उंडळु. [^bmr_03_004_4_4]
+
+[^bmr_03_004_4_4]: कुंभकोण संपुटदल्लि ई श्लोकद नंतर द्रौपदियु ऊटमाडिद मेलॆ आहारवु क्षयवागुत्तदॆ ऎंदु सूचिसुव ई श्लोकार्धविदॆ - द्रौपद्यां भुज्यमानायां तदन्नं क्षयमेति च।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भुक्तवत्सु च विप्रेषु भोजयित्वानुजानपि।  
@@ -1954,6 +2104,13 @@ And with it Yudhishthira began to feed the regenerate ones. And after the Brahma
 <details><summary>Ganguli</summary>
 
 And obedient to their priest, the sons of Pritha, on auspicious lunar days and constellations and conjunctions, performed sacrifices according to the ordinance, the scriptures, and the Mantras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति दिवाकरसमद्युति प्रभुवु दिवाकरनिंद मनोभिलाषॆ कामगळन्नु पडॆदु ब्राह्मणरिगॆ नीडिदनु.
+
+पुरोहितन नेतृत्वदल्लि तिथि, नक्षत्र पर्वगळल्लि विधिमंत्रप्रमाणदंतॆ अवरु यज्ञार्थिगळादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2002,6 +2159,11 @@ And obedient to their priest, the sons of Pritha, on auspicious lunar days and c
 After the sacrifices, the sons of Pandu, blessed by the auspicious rites performed by Dhaumya and accompanied by him, and surrounded also by the Brahmanas set out for the woods of Kamyaka.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर द्विजरिंद परिवृतरागि, धौम्यनॊंदिगॆ पांडवरु मंगळकर प्रयाणमाडि काम्यकववन्नु तलुपिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कृतस्वस्त्ययना धौम्येन सह पाण्डवाः।  
@@ -2011,6 +2173,16 @@ After the sacrifices, the sons of Pandu, blessed by the auspicious rites perform
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर स्वस्तिवाचन कराकर ब्राह्मणसमुदायसे घिरे हुए पाण्डव धौम्यजीके साथ काम्यकवनको चले गये॥८६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि अरण्यकपर्वदल्लि काम्यकवनप्रवेश ऎन्नुव नाल्कनॆय अध्यायवु.
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि अरण्यकपर्वदल्लि काम्यकवनप्रवेश ऎन्नुव मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

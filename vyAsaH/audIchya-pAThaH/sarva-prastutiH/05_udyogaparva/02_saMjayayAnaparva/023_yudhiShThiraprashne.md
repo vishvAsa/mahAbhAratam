@@ -14,6 +14,11 @@ title_full = "023 संजयका युधिष्ठिरसे मिल
 
 संजयका युधिष्ठिरसे मिलकर उनकी कुशल पूछना एवं युधिष्ठिरका संजयसे कौरवपक्षका कुशल-समाचार पूछते हुए उससे सारगर्भित प्रश्न करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+संजयनु उपप्लव्यक्कॆ बंदु धृतराष्ट्रनु पांडवर कुशलवन्नु केळिद्दानॆंदु हेळलु (1-5), युधिष्ठिरनु कौरवर कुशलवन्नू (6-14), अवरु भीमार्जुनर पराक्रमवन्नु नॆनपिसिकॊळ्ळुत्तिद्दारॆये ऎंदु केळुवुदु (15-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "023 संजयका युधिष्ठिरसे मिल
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Having beard these words of king Dhritarashtra Sanjaya went to Upaplavya to see the Pandavas of immeasurable strength.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजा धृतराष्ट्रन मातन्नु केळि संजयनु अमितौजस पांडवरन्नु काणलु उपप्लव्यक्कॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And having approached king Yudhishthira, the son of Kunti, he made obeisance to him first and then spoke.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजा धर्मात्म युधिष्ठिरन बळिबंदु मॊदलिगॆ नमस्करिसि सूतपुत्रनु मातनाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु राजानमासाद्य कुन्तीपुत्रं युधिष्ठिरम्।  
@@ -96,6 +111,11 @@ And having approached king Yudhishthira, the son of Kunti, he made obeisance to 
 <details><summary>Ganguli</summary>
 
 And the son of Gavalgana, by name Sanjaya and by caste a Suta, cheerfully spoke unto Ajatasatru, 'How lucky, O king, that I see you hale, attended by friends and little inferior to the great Indra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गावल्गणि सूतसूनु संजयनु अजातशत्रुविगॆ संतोषदिंद हेळिदनु: “राजन्! ऒळ्ळॆयदायितु महेंद्र समनादवर सहायवन्नु पडॆदिरुव, आरोग्यदिंदिरुव निन्नन्नु नोडुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -132,6 +152,11 @@ And the son of Gavalgana, by name Sanjaya and by caste a Suta, cheerfully spoke 
 The aged and wise king Dhritarashtra, the son of Ambika, hath enquired about your welfare. I hope Bhimasena is well, and that Dhananjaya, that foremost of the Pandavas, and these two sons of Madri, are well.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंबिकेय, वृद्ध राजा मनीषी धृतराष्ट्रनु पांडवाग्रजन, भीमन, धनंजयन मत्तु माद्रीसुतर कुशलवन्नु केळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनामयं पृच्छति त्वाऽऽम्बिकेयो  
@@ -159,6 +184,11 @@ The aged and wise king Dhritarashtra, the son of Ambika, hath enquired about you
 <details><summary>Ganguli</summary>
 
 I hope princess Krishna also, the daughter of Drupada, is well,--she who never swerves from the path of truth, that lady of great energy, that wife of heroes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यार काम-इष्टगळन्नु नीनु पूरैसुत्तीयो आ कृष्णॆ, द्रौपदी, मनस्विनी, सत्यव्रतॆ, वीरपत्नियु कूड पुत्ररॊंदिगॆ चॆन्नागिद्दाळॆ ताने?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -208,6 +238,11 @@ I hope she is well with her sons,--she in whom are centred all your dearest joys
 "Yudhishthira said, 'O Sanjaya, the son of Gavalgana, hath thy journey here been safe? We are pleased with thy sight. I ask thee in return how thou art. I am, O learned man, in excellent health with my younger brothers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “गावल्गणि! संजय! निनगॆ स्वागत! निन्नन्नु नोडि नावु संतोषगॊंडिद्देवॆ. सूत! हिंदिरुगि निन्न कुशलवन्नु केळुत्तेनॆ. विद्वन्! नानु अनुजरॊंदिगॆ कुशलनागिद्देनॆ ऎंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गावल्गणे संजय स्वागतं ते  
@@ -237,6 +272,11 @@ _युधिष्ठिर बोले—_ गवल्गणकुमार 
 O Suta, after a long while do I now receive news of the aged king of the Kurus, that descendant of Bharata. Having seen thee, O Sanjaya, I feel as if I have seen the king himself, so pleased I am! Is our aged grandsire Bhishma, the descendant of Kuru, endued with great energy and the highest wisdom and always devoted to the practices of his own order, O sire, in health?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूत! बहळ समयद नंतर ईग आ भारत कुरुवृद्ध राजन कुशलतॆय कुरितु केळुत्तिद्देनॆ. संजय! निन्नन्नु नोडि आ नरेंद्रनन्ने नोडिद्देनो ऎन्नुवष्टु संतोषवागुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिरादिदं कुशलं भारतस्य  
@@ -264,6 +304,11 @@ O Suta, after a long while do I now receive news of the aged king of the Kurus, 
 <details><summary>Ganguli</summary>
 
 I hope he still retains all his former habits.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तात! पितामह, वृद्ध, मनस्वि, महाप्राज्ञ, सर्वधर्मोपपन्न, कौरव्य भीष्मनु कुशलनागिद्दानॆ ताने? मॊदलिनंतॆये ईगलू वृत्तिपरनागिद्दानॆये?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -300,6 +345,11 @@ I hope he still retains all his former habits.
 I hope the high-souled king Dhritarashtra, the so-n of Vichitravirya, is in health with his sons. I hope the great king Vahlika, the son of Pratipa, endued with great learning, is also in health.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म वैचित्रवीर्य, महाराज धृतराष्ट्रनु पुत्ररॊंदिगॆ कुशलनागिद्दानॆये? सूतपुत्र! महाराज बाह्लीक, प्रतीपन मग, विद्वाननु कुशलनागिद्दानॆये?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिद् राजा धृतराष्ट्रः सपुत्रो  
@@ -329,6 +379,11 @@ I hope the high-souled king Dhritarashtra, the so-n of Vichitravirya, is in heal
 I hope, O sire, that Somadatta is in health, and Bhurisravas, and Satyasandha, and Sala, and Drona with his son, and the Brahmana Kripa are also well. I hope all those mighty bowmen are free from disease.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तात! सोमदत्तनु कुशलनागिद्दानॆये? हागॆये भूरिश्रव, सत्यसंध, शल, महेष्वास विप्रराद द्रोण, अवन मग मत्तु कृपरु आरोग्यदिंदिद्दारॆ ताने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सोमदत्तः कुशली तात कच्चिद्  
@@ -356,6 +411,11 @@ I hope, O sire, that Somadatta is in health, and Bhurisravas, and Satyasandha, a
 <details><summary>Ganguli</summary>
 
 O Sanjaya, all those greatest and best of bowmen, endued with the highest intelligence and versed in letters, and occupying the very top of those who wield weapons, have attached themselves to the Kurus. I hope those bowmen receive their honours due.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तात! महाप्राज्ञरु, सर्वशास्त्रावदातरु, भूमियल्लिये धनुभृतरल्लि मुख्यतमरु गौरववन्नु पडॆयुत्तिद्दारॆये? ई धनुभृतरु आरोग्यदिंदारल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -398,6 +458,11 @@ O Sanjaya, all those greatest and best of bowmen, endued with the highest intell
 I hope they are free from disease. How happy are they in whose kingdom dwells the mighty and handsome bowman, the well-behaved son of Drona!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! इवरॆल्लरू कुरुगळिगॆ अंटिकॊंडिद्दारॆ. पृथ्विय धनुर्धर युवकरॆल्ला मत्तु नोडलु सुंदरनाद महेष्वास शीलवंत द्रोणपुत्रनु अवर राष्ट्रदल्लि वासिसुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिन्मानं तात लभन्त एते  
@@ -432,6 +497,11 @@ I hope they are free from disease. How happy are they in whose kingdom dwells th
 I hope Yuyutsu, the highly intelligent son of Dhritarashtra by his Vaisya wife is in health. I hope, O sire, the adviser Karna, whose counsels are followed by the dull-headed Suyodhana, is in health.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तात! वैश्यापुत्र, महाप्राज्ञ, राजपुत्र युयुत्सुवु कुशलनागिद्दानॆये? तात! मंद सुयोधन, मत्तु अवनिगॆ विधेयनागिरुव अमात्य कर्णरु कुशलरागिद्दारॆये?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैश्यापुत्रः कुशली तात कच्चि-  
@@ -459,6 +529,11 @@ I hope Yuyutsu, the highly intelligent son of Dhritarashtra by his Vaisya wife i
 <details><summary>Ganguli</summary>
 
 I hope, the aged ladies, the mothers of the Bharata race, and the kitchen-maidens, the bond-maids, the daughters-in-law, the boys, the sister's sons, and 'the sisters, and the daughters' sons of Dhritarashtra's house are all free from trouble. O sire, I hope the king still allows their former subsistence to the Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूत! भारतर वृद्ध स्त्रीयरु, जननियरु, अडुगॆमनॆय दासियरु, भार्यॆयर दासियरु, सॊसॆयंदिरु, मक्कळु, सहोदरियरु, सहोदरियर मक्कळु, मत्तु मगळ मक्कळु आरोग्यदिंद इद्दारॆये?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -495,6 +570,11 @@ I hope, the aged ladies, the mothers of the Bharata race, and the kitchen-maiden
 I hope, O Sanjaya, Dhritarashtra's son hath not seized those gifts to the Brahmanas that I made. I hope Dhritarashtra with his sons meets in a spirit of forbearance any over-bearing conduct on the part of the Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! तात! हिंदिनंतॆ राजनु ब्राह्मणर वृत्तियन्नु यथावत्तागि माडलु बिडुत्तानॆये? नन्न दायादिगळाद धार्तराष्ट्ररु द्विजातियवरिगॆ नानु नीडिद्द दानगळन्नु कसिदुकॊंडिल्ल ताने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिद् राजा ब्राह्मणानां यथावत्  
@@ -523,6 +603,11 @@ I hope, O Sanjaya, Dhritarashtra's son hath not seized those gifts to the Brahma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राज धृतराष्ट्रनु पुत्ररु ब्राह्मणरन्नु अतिक्रमिसुवुदन्नु उपेक्षिसुत्तानॆ ताने? अवरल्लि आ न्यूनवृत्तियन्नु उपेक्षिसबेकु. ऎकॆंदरॆ इदु स्वर्गक्किरुव ऒंदे मार्ग.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -556,6 +641,11 @@ I hope, O Sanjaya, Dhritarashtra's son hath not seized those gifts to the Brahma
 <details><summary>Ganguli</summary>
 
 I hope he never neglects to make provision for them, that being the sole highway to heaven. For this is the excellent and clear light that hath been provided by the Creator in this world of living beings. If like dull-headed persons, the sons of Kuru do not treat the Brahmanas in a forbearing spirit, wholesale destruction will overtake them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदे जीवलोकदल्लि विधात्रनु प्रजॆगळिगॆ विहिसिरुव उत्तम श्वेतवर्णद ज्योति. आ मंदरु अवरन्नु सरियागि नोडिकॊळ्ळदे इद्दरॆ कौरवर सर्वनाशवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -592,6 +682,11 @@ I hope he never neglects to make provision for them, that being the sole highway
 I hope king Dhritarashtra and his son try to provide for the functionaries of state. I hope there are no enemies for theirs, who, disguised as friends, are conspiring for their ruin. O sire, I hope none of these Kurus talk of our having committed any crimes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजा धृतराष्ट्रनु पुत्ररॊडनॆ अमात्यवर्गक्कॆ वृत्तिवेतनवन्नु कॊडुत्तिद्दानॆये? अमित्ररु सुहृदयरंतॆ वेषधरिसि अवरल्लि भेदवन्नु तरुव शत्रुगळ्यारू अवरिगिल्ल ताने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिद् राजा धृतराष्ट्रः सपुत्रो  
@@ -624,6 +719,11 @@ I hope king Dhritarashtra and his son try to provide for the functionaries of st
 <details><summary>Ganguli</summary>
 
 I hope Drona and his son and the heroic Kripa do not talk of our having been guilty in any way.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तात! कौरवरॆल्लरू पांडवर पापगळ कुरितु मातनाडिकॊळ्ळुवुदिल्ल ताने? दस्युगळ दंडन्नु नोडिदाग अवरु युद्धदल्लि प्रणीतनाद पार्थनन्नु स्मरिसिकॊळ्ळुत्तारॆ ताने?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -684,6 +784,11 @@ I hope all the Kurus look up to king Dhritarashtra and his sons as the protector
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तात! भुजद मेलेरिसि गांडीव धनुस्सिनिंद बिट्ट, गाळियल्लि नेरवागि, गुडुगिनंतॆ मॊळगुत्त सागुव बाणगळन्नु अवरु स्मरिसिकॊळ्ळुत्तारॆ ताने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मौर्वीभुजाग्रप्रहितान् स्म तात  
@@ -722,6 +827,11 @@ I hope all the Kurus look up to king Dhritarashtra and his sons as the protector
 <details><summary>Ganguli</summary>
 
 I hope when they see a horde of robbers, they remember the deeds of Arjuna, the leader in all fields of battle. I hope they remember the arrows shot from the Gandiva, which course through the air in a straight path, impelled onwards by the stretched bow-string in contact with the fingers of his hand, and making a noise loud as that of the thunder. I have not seen the warrior that excels or even rivals Arjuna who can shoot by a single effort of his hand sixty-one whetted and keen-edged shafts furnished with excellent feathers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदे ऒंदु हस्त चळकदल्लि अरवत्तॊंदु खड्गगळंतॆ तीक्ष्ण, गरिगळुळ्ळ, हरित बाणगळन्नु ऒट्टिगे बिडबल्ल अर्जुनन्नु होलुव अथवा मीरिसुववरन्नु ई भूमियल्लि नानु नोडिल्ल अथवा केळिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -764,6 +874,11 @@ I hope when they see a horde of robbers, they remember the deeds of Arjuna, the 
 Do they remember Bhima also, who, endued with great activity causeth hostile hosts arrayed in battle to tremble in dread, like an elephant with rent temples agitating a forest of reeds?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यूहगळल्लि रचितगॊंड शत्रुसंघगळन्नु भयदिंद कंपिसुवंतॆ माडुव, कपालगळु ऒडॆद आनॆयंतॆ संचरिसुव गदापाणी, तरस्वी भीमसेननन्नु अवरु स्मरिसिकॊळ्ळुत्तारॆ ताने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गदापाणिर्भीमसेनस्तरस्वी  
@@ -796,6 +911,11 @@ Do they remember Bhima also, who, endued with great activity causeth hostile hos
 <details><summary>Ganguli</summary>
 
 Do they remember the mighty Sahadeva, the son of Madri, who in Dantakura conquered the Kalingas, shooting arrows by both the left and right hand?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎड मत्तु बलगै ऎरडरिंदलू बाणगळन्नु प्रयोगिसुत्ता दंतकूरदल्लि सेरिद्द कलिंगरन्नु जयिसिद माद्रीपुत्र, महाबलि, सहदेवनन्नु स्मरिसिकॊळ्ळुत्तारॆ ताने?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -832,6 +952,11 @@ Do they remember the mighty Sahadeva, the son of Madri, who in Dantakura conquer
 Do they remember Nakula, who, O Sanjaya, was sent, under your eye, to conquer the Sivis and the Trigartas, and who brought the western region under my power?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गावल्गणे! संजय! नीनु नोडुत्तिद्दंते पूर्वदिक्किगॆ कळुहिसल्पट्ट, मत्तु ननगागि पूर्वदिक्कन्नु वशपडिसिकॊंडु बंद माद्रीसुत नकुलनन्नु स्मरिसिकॊळ्ळुत्तारॆ ताने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा जेतुं नकुलः प्रेषितोऽयं  
@@ -859,6 +984,11 @@ Do they remember Nakula, who, O Sanjaya, was sent, under your eye, to conquer th
 <details><summary>Ganguli</summary>
 
 Do they remember the disgrace that was theirs when under evil counsels they came to the woods of Dwaitavana on pretence of taking away their cattle?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆट्टदागि आलोचिसि घोषयात्रॆगॆंदु द्वैतवनक्कॆ बंदाग अल्लि आ मंदबुद्धिगळु शत्रुगळ वशवादाग भीमसेन मत्तु जयरु अवरन्नु बिडुगडॆगॊळिसिद्दुदन्नु, नानु अर्जुननन्नु हिंबालिसि, माद्रीपुत्ररु भीमसेनन रथचक्रवन्नु रक्षिसिदुदन्नु, गांडीवधरनु शत्रुसंघगळन्नु नाशपडिसि एनू तॊंदरॆगॊळगागदे हिंदिरुगि बंदिद्दुदन्नु अवरु नॆनपिसिकॊळ्ळुत्तारॆये?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -929,6 +1059,11 @@ Those wicked ones having been over-powered by their enemies were afterwards libe
 It is not by a single good deed, O Sanjaya, that happiness can here be attained, when by all our endeavours we are unable to win over the son of Dhritarashtra!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! नम्मॆल्लर आत्मगळिंदलू नावु धृतराष्ट्र पुत्रनन्नु गॆल्ललु शक्यरागिल्लदिरुवाग ऒंदे ऒंदु ऒळ्ळॆय कॆलसदिंद इदन्नु माडलु साद्यविल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कर्मणा साधुनैकेन नूनं  
@@ -940,6 +1075,11 @@ It is not by a single good deed, O Sanjaya, that happiness can here be attained,
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 संजय! यदि हम धृतराष्ट्रपुत्र दुर्योधनको सभी उपायोंसे नहीं जीत सकते तो केवल एक अच्छे व्यवहारसे ही उसे सुखपूर्वक जीतना हमारे लिये निश्चय ही सम्भव नहीं है॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि संजययान पर्वदल्लि युधिष्ठिरप्रश्नॆयल्लि इप्पत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

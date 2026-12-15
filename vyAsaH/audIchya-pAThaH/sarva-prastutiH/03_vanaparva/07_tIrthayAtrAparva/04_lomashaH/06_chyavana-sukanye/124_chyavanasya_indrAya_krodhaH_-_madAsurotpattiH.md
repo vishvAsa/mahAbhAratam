@@ -14,6 +14,11 @@ title_full = "124 शर्यातिके यज्ञमें च्यव
 
 शर्यातिके यज्ञमें च्यवनका इन्द्रपर कोप करके वज्रको स्तम्भित करना और उसे मारनेके लिये मदासुरको उत्पन्न करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+च्यवनन नेतृत्वदल्लि राजा शर्यातियु यागवन्नु नॆरवेरिसिद्दुदु; यागदल्लि च्यवननु अश्विनीकुमाररिगॆ सोमवन्नु नीडलु इंद्रनु तडॆदुदु (1-9). इंद्रनु च्यवनन मेलॆ वज्रवन्नु ऎसॆयुत्तिरुवाग अवनन्नु हागॆये निल्लिसिद्दुदु (10-17). इंद्रनन्नु नुंगलु च्यवननु मद ऎंब राक्षसनन्नु सृष्टिसिदुदु (18-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "124 शर्यातिके यज्ञमें च्यव
 <details><summary>Ganguli</summary>
 
 "Lomasa said, 'Now the news came to Saryati that Chyavana had been turned into a youth. And well pleased he came, accompanied by his troops, to the hermitage of the son of Bhrigu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “आग च्यवननु यौवनावस्थॆयन्नु पडॆदिद्दानॆ ऎंदु केळिद शर्यातियु संतोषगॊंडु सेनॆयॊंदिगॆ भार्गवाश्रमक्कॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,13 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! त�
 And he saw Chyavana and Sukanya, like two children sprung from celestials, and his joy and that of his wife were as great as if the king had conquered the entire world. And the ruler of earth together with his wife was received honourably by that saint. And the king seated himself near the ascetic, and entered into a delightful conversation of an auspicious kind. Then, O king, the son of Bhrigu spake to the king these words of a soothing nature: 'I shall, O king, officiate at a religious ceremony to be performed by thee: let the requisite articles, therefore, be procured.' Thereat, that protector of earth Saryati, experienced the very height of joy, and O great king, he expressed his approbation of the proposal made by Chyavana. And on an auspicious day, suitable for the commencement of a sacrificial ceremony, Saryati ordered the erection of a sacrificial shrine of an excellent description and splendidly furnished with all desirable things. There Chyavana, the son of Bhrigu, officiated for the king as his priest. Now listen to me relating the wonderful events which happened at that spot.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवसुतरंतिद्द च्यवन-सुकन्यॆयरन्नु नोडि महीप शर्यातियु इडी भूमियन्ने गॆद्दॆनो ऎन्नुवष्टु संतोषदिंद नलिदाडिदनु.
+
+ऋषियु पत्नीसमेत राजनन्नु सत्करिसि स्वागतिसिदनु. आ महात्मरॆल्लरू कुळितु शुभ समाचारगळ कुरितु मातनाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 च्यवनं च सुकन्यां च दृष्ट्‌वा देवसुताविव।  
@@ -87,6 +104,11 @@ And he saw Chyavana and Sukanya, like two children sprung from celestials, and h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग भार्गवनु राजनिगॆ परिसंतविसुत्ता हेळिदनु: “राजन्! निन्निंद ऒंदु यागवन्नु माडिसुत्तेनॆ. सामग्रिगळ व्यवस्थॆ माडु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -112,6 +134,11 @@ And he saw Chyavana and Sukanya, like two children sprung from celestials, and h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग परम हर्षदिंद राज शर्यातियु च्यवनन आ मातन्नु गौरविसि, प्रशस्त दिनदल्लि यज्ञभूमियन्नु रचिसि सर्वकामगळन्नू पूरैसुव अनुत्तम यज्ञवन्नु नॆरवेरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +180,11 @@ And he saw Chyavana and Sukanya, like two children sprung from celestials, and h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! च्यवन भार्गवनु माडिसिकॊट्ट अदे यज्ञदल्लि अद्भुतगळु नडॆदवु. अवुगळ कुरितु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रैनं च्यवनो राजन् याजयामास भार्गवः।  
@@ -176,6 +208,11 @@ And he saw Chyavana and Sukanya, like two children sprung from celestials, and h
 <details><summary>Ganguli</summary>
 
 Chyavana took up a quantity of the Soma juice, in order that he might offer the same to the Aswins, who were physicians to the celestials. And while the saint was taking up the intended offering for those celestial twins, Indra pronounced his interdiction, saying, These Aswins both of them in my opinion have no right to receive an offering of the Soma juice.' They are the physicians of the celestials in heaven,--this vocation of theirs hath disentitled them (in the matter of Soma). Thereupon Chyavana said, 'These two are of mighty enterprise, possessed of mighty souls, and uncommonly endued with beauty and grace.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग च्यवननु अश्विनी देवतॆगळिगॆ सोमवन्नु नीडिदनु. कॊडुत्तिद्द बट्टलन्नु इंद्रनु तडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -213,6 +250,11 @@ Chyavana took up a quantity of the Soma juice, in order that he might offer the 
 And they, O Indra, have converted me into an eternally youthful person, even like unto a celestial.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “ई इब्बरू नासत्यरु सोमक्कॆ अर्हरल्ल ऎंदु नन्न अभिप्राय. अवरु देवपुत्रर वैद्यरादुदरिंद, वृत्तियिंद अवरु इदक्कॆ अर्हरल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभावेतौ न सोमार्हौ नासत्याविति मे मतिः।  
@@ -246,6 +288,13 @@ _इन्द्र बोले—_ मुने! मेरा यह सिद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+च्यवननु हेळिदनु: “रूप मत्तु आर्थिक संपत्तुगळन्नु हॊंदिद ई महात्मरन्नु अपमानगॊळिसबेड! मघवन्! अवरु नन्नन्नु वृद्धाप्यवे इल्लद देवतॆगळंतॆ माडिद्दारॆ.
+
+एकॆ अवरु निन्न मत्तु इतर देवतॆगळ सालिनल्लि अर्हरल्ल? पुरंदर! देवेंद्र! अश्विनियरू कूड देवतॆगळॆन्नुवुदन्नु तिळि!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -284,6 +333,11 @@ _च्यवनने कहा—_ मघवन्! ये दोनों अ
 Why shouldst thou and the other celestials have a right to the distilled Soma juice, and not they?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “अवरु चिकित्सकरु. कर्मवन्नॆसगुववरु. कामरूपदिंदिरुववरु. मत्तु मर्त्यर लोकगळिगॆ तिरुगुत्तिरुत्तारॆ. अवरु हेगॆ सोमक्कॆ अर्हरागुत्तारॆ?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिकित्सकौ कर्मकरौ कामरूपसमन्वितौ ।  
@@ -308,6 +362,11 @@ _इन्द्र बोले—_ ये दोनों चिकित्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “वासवनु अदन्ने पुनः पुनः हेळुत्तिद्दरू, शक्रनन्नु अनादरिसि भार्गवनु सोमद पात्रॆयन्नु नीडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +398,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! ज�
 O lord of the celestials, O demolisher of hostile towns! be it known to thee that the Aswins also rank as gods.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अवनु पात्रॆयल्लि सोमवन्नु सुरुगलु हॊरडुत्तिद्दुदन्नु नोडिद बलदेव इंद्रनु ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ग्रहीष्यन्तं तु तं सोममश्विनोरुत्तमं तदा।  
@@ -363,6 +427,11 @@ O lord of the celestials, O demolisher of hostile towns! be it known to thee tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“स्वयं नीनागिये अवरिगॆ सोमवन्नु सुरियुत्तिद्दीयॆ ऎंदादरॆ नन्न ई घोररूपी, अनुत्तम वज्रवन्नु निन्न मेलॆ प्रहरिसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -391,6 +460,11 @@ At this, Indra spake saying, These two practise the healing art,--so they are bu
 "Lomasa said, 'When these very identical words were spoken again and again by the lord of celestials, the son of Bhrigu, setting Indra at naught, took up the offering he had intended to make. And as he was about to take up an excellent portion of the Soma juice with the object of offering it to the two Aswins, the destroyer of the demon Vala (Indra) observed his act, and thus spoke unto him, 'If thou take up the Soma with a view to offering it to those celestials, I shall hurl at thee my thunderbolt of awful form, which is superior to all the weapons that exist.' Thus addressed by Indra, the son of Bhrigu, cast at Indra a smiling glance, and took up in due form a goodly quantity of the Soma juice, to make an offering to the Aswins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु भार्गवनु मुगुळ्नक्कु इंद्रनन्ने नोडुत्ता उत्तम सोमवन्नु अश्विनी देवतॆगळ पात्रॆगॆ विधिवत्तागि सुरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स्मयन्निन्द्रमभिवीक्ष्य स भार्गवः।  
@@ -416,6 +490,11 @@ At this, Indra spake saying, These two practise the healing art,--so they are bu
 Then Sachi's lord hurled at him the thunderbolt of awful form. And as he was about to launch it, his arm was paralysed by Bhrigu's son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टरल्लिये शचीपति इंद्रनु घोररूपी वज्रवन्नु अवनॆडॆगॆ ऎसॆदनु मत्तु अवनु प्रहरिसुवाग भार्गवनु अवनन्नु हागॆये निल्लिसिबिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽस्मै प्राहरद् वज्रं घोररूपं शचीपतिः।  
@@ -439,6 +518,11 @@ Then Sachi's lord hurled at him the thunderbolt of awful form. And as he was abo
 <details><summary>Ganguli</summary>
 
 And having paralysed his arm, Chyavana recited sacred hymns, and made offering on the fire. His object gained, he now attempted to destroy that celestial.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु स्तंभनन्नागि माडि आ सुमहातेजस्वि च्यवननु मंत्रपूर्वक आहुतियन्नु अग्नियल्लि हाकि देव इंद्रनन्नु हिंसिसलु ऎदुरादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -468,6 +552,13 @@ And having paralysed his arm, Chyavana recited sacred hymns, and made offering o
 <details><summary>Ganguli</summary>
 
 Then by the virtue of that saint's ascetic energy, an evil spirit came into being,--a huge demon, Mada by name, of great strength and gigantic proportions. And his body was incapable of being measured either by demons or by gods. And his mouth was terrible and of huge size, and with teeth of sharpened edge. And one of his jaws rested on the earth, and the other stretched to heaven. And he had four fangs, each extending as far as one hundred yojanas, and his other fangs were extended to the distance of ten yojanas, and were of a form resembling towers on a palace, and which might be likened to the ends of spears. And his two arms were like unto hills, and extended ten thousand yojanas, and both were of equal bulk. And his two eyes resembled the sun and the moon; and his face rivalled the conflagration at the universal dissolution. And he was licking his mouth with his tongue, which, like lightning, knew no rest. And his mouth was open, and his glance was frightful, and seemed as if he would forcibly swallow up the world. The demon rushed at the celestial by whom a hundred sacrifices had been performed. And his intent was to devour that deity. And the world resounded with the loud and frightful sounds uttered by the Asura."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर कल्पनॆयो ऎंबंतॆ अवन तपोबलदिंद मद ऎंब हॆसरिन महावीर, महाकाय, महासुरनु हुट्टिदनु. अवन शरीरवन्नु नियंत्रिसलु सुररू असुररू अशक्तरागिद्दरु.
+
+अवन बायियु घोरवागित्तु. तीक्ष्णवागि उग्रवागि काणुत्तिरुव ऎरडु कोरॆदाडॆगळिद्दवु - ऒंदु भूमिय मेलिद्दरॆ ऎन्नॊंदु आकाशवन्नु मुट्टुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -503,6 +594,11 @@ Then by the virtue of that saint's ascetic energy, an evil spirit came into bein
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन नाल्कु नालिगॆगळु नूरु नूरु योजनॆगळिद्दवु, अवन इतर हल्लुगळु हत्तु योजनॆगळिद्दु कोटॆय गोपुरगळंतॆ मत्तु ईटिय मॊनचाद तुदियंतॆ काणुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतरे तस्य दशना बभूवुर्दशयोजनाः।  
@@ -527,6 +623,13 @@ Then by the virtue of that saint's ascetic energy, an evil spirit came into bein
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन बाहुगळु पर्वतसमानवागिद्दवु, ऒंदॊंदू अनंत योजनॆगळष्टु उद्दवागिद्दवु. अवन कण्णुगळु सूर्य-चंद्रगळंतॆ मत्तु मुखवु साविन हागॆ तोरुत्तिद्दवु.
+
+मिंचिनंतॆ हरिदाडुत्तिरुव नालिगॆगळिंद मुखवन्नु सवरुत्ता, बलात्कारवागि इडी जगत्तन्ने नुंगिबिडुत्तानो ऎंदु दॊड्डक्कॆ बायि कळॆदु, तन्न घोररूपद महा गर्जनॆयु लोकगळल्लि मॊळगुत्तिरलु, कोपदिंद शतक्रतु इंद्रनन्नु तिन्नलु ओडि बंदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाहू पर्वतसंकाशावायतावयुतं समौ ।  
@@ -540,6 +643,11 @@ Then by the virtue of that saint's ascetic energy, an evil spirit came into bein
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 दोनों भुजाएँ दो पर्वतोंके समान प्रतीत होती थीं। दोनोंकी लंबाई एक समान दस-दस हजार योजनकी थी। उसके दोनों नेत्र चन्द्रमा और सूर्यके समान प्रज्वलित हो रहे थे। उसका मुख प्रलयकालकी अग्निके समान जाज्वल्यमान जान पड़ता था। उसकी लपलपाती हुई चञ्चल जीभ विद्युत्‌के समान चमक रही थी और उसके द्वारा वह अपने जबड़ोंको चाट रहा था। उसका मुख खुला हुआ था और दृष्टि भयंकर थी; ऐसा जान पड़ता था, मानो वह सारे जगत्‌को बलपूर्वक निगल जायगा। वह दैत्य कुपित हो अपनी अत्यन्त भयंकर गर्जनासे सम्पूर्ण जगत्‌को गुँजाता हुआ इन्द्रको खा जानेके लिये उनकी ओर दौड़ा॥२३—२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि सौकन्यदल्लि नूराइप्पत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

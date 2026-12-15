@@ -14,6 +14,11 @@ title_full = "316 योगका वर्णन और उसके साध�
 
 योगका वर्णन और उसके साधनसे परब्रह्म परमात्माकी प्राप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+योगद वर्णनॆ (1-17); योगयुक्तर लक्षणगळु (18-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "316 योगका वर्णन और उसके साध�
 <details><summary>Ganguli</summary>
 
 "'Yajnavalkya said, That which is without attributes, O son, can never be explained by ascribing attributes to it. Listen, however, to me as I expound to thee what is possessed of attributes and what is devoid of them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याज्ञवल्क्यनु हेळिदनु: “नृपसत्तम! नानु निनगॆ सांख्यज्ञानद कुरितु हेळिदॆनु. ईग योगज्ञानद कुरितु नानु हेगॆ केळिरुवॆनो मत्तु हेगॆ अनुभवदल्लि कंडुकॊंडिरुवॆनो अदन्नु यथावत्तागि केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -61,6 +71,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नृपश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सांख्यसमनाद ज्ञानविल्ल मत्तु योगसमनाद बलविल्ल. इवॆरडर लक्ष्यवू ऒंदे मत्तु इवॆरडू मृत्युनिवारण कारकवॆंदु हेळिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्ति सांख्यसमं ज्ञानं नास्ति योगसमं बलम्।  
@@ -86,6 +101,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नृपश
 High-souled Munis conversant with the truth regarding all the topics or principles say that when Purusha seizes attributes like a crystal catching the reflection of a red flower, he comes to be called as possessed of attributes; but when freed from attributes like the crystal freed from reflection, he comes to be viewed in his real nature, that is, as beyond all attributes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्पबुद्धिरत नररु सांख्य मत्तु योगगळन्नु प्रत्येक प्रत्येकवागि नोडुत्तारॆ. राजन्! नानादरो इवॆरडू ऒंदे ऎंदु निश्चयिसिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथक् पृथक् प्रपश्यन्ति येऽप्यबुद्धिरता नराः।  
@@ -105,6 +125,11 @@ High-souled Munis conversant with the truth regarding all the topics or principl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+योगिगळु याव तत्त्वद साक्षात्कारवन्नु काणुत्तारो अदन्ने सांख्यदल्लियू नोडबहुदु. आदुदरिंद सांख्य मत्तु योगगळन्नु ऒंदे ऎंदु काणुववने तत्त्वविदुवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +154,11 @@ High-souled Munis conversant with the truth regarding all the topics or principl
 <details><summary>Ganguli</summary>
 
 Unmanifest Prakriti is by her nature endued with attributes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! योगसाधनॆयल्लि रुद्र अथवा प्राणवु प्रधानवु. इदन्नु चॆन्नागि तिळिदुको. प्राणवन्नु तन्न वशदल्लि इरिसिकॊंड योगियु तन्नदे शरीरदिंद हत्तू दिक्कुगळल्लि स्वच्छंदवागि संचरिसबल्लनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -162,6 +192,11 @@ Unmanifest Prakriti is by her nature endued with attributes.
 She cannot transcend them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! ऎल्लियवरिगॆ मृत्युवुंटागुवुदिल्लवो अल्लियवरॆगॆ योगियु योगबलदिंद स्थूल शरीरवन्नु इल्लिये बिट्टु अष्टविध ऐश्वर्ययुक्तनागि सूक्ष्मशरीरद मूलक लोक-लोकांतरगळल्लि सुखवागि विहरिसबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावद्धि प्रलयस्तात सूक्ष्मेणाष्टगुणेन ह।  
@@ -182,6 +217,13 @@ She cannot transcend them.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृपसत्तम! मनीषिणरु वेदगळल्लि स्थूल मत्तु सूक्ष्म ऎरडू प्रकारद योगगळ वर्णनॆयिदॆ ऎंदु हेळुत्तारॆ. इदरल्लि स्थूलयोगवु अणिमा मॊदलाद आरु प्रकारद सिद्धियन्नु कॊडुत्तदॆ. सूक्ष्मयोगवु ऎंटु गुणगळिंद[^bmr_12_304_304_1] युक्तवागिदॆ. बेरॆ एनिल्ल.
+
+[^bmr_12_304_304_1]: यम, नियम, आसन, प्राणायाम, प्रत्याहार, धारण, ध्यान मत्तु समाधि – अष्टांग योग (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदेषु चाष्टगुणिनं योगमाहुर्मनीषिणः ।  
@@ -201,6 +243,13 @@ She cannot transcend them.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+योगद मुख्य साधनवु ऎरडु प्रकारगळॆंदु हेळिद्दारॆ: सगुण मत्तु निर्गुण[^bmr_12_304_304_2]. इदे शास्त्रनिदर्शनवु.
+
+[^bmr_12_304_304_2]: सबीज मत्तु निर्बीज (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -227,6 +276,13 @@ She cannot transcend them.
 Destitute of intelligence by nature, she becomes attached to attributes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! मनस्सन्नु यावुदरल्लियादरू स्थापिसुवुदक्कॆ धारण ऎन्नुत्तारॆ. मनस्सिन धारणॆय जॊतॆ माडुव प्राणायामवु सगुण मत्तु देश-विशेषवन्नु आश्रयिसि मनस्सन्नु निर्बीज समाधियल्लि एकाग्रगॊळिसुव धारणॆयन्नु निर्गुण ऎंदु हेळुत्तारॆ. [^bmr_12_304_304_3]
+
+[^bmr_12_304_304_3]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: एकाग्रता च मनसः प्राणायामस्तथैव च।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धारणं चैव मनसः प्राणायामश्च पार्थिव।  
@@ -247,6 +303,11 @@ Destitute of intelligence by nature, she becomes attached to attributes.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मैथिलसत्तम! पूरक मॊदलाद समय नियत देवतादिगळन्नु ध्यानद मूलक साक्षात्कार माडिकॊळ्ळदे प्राणवायुविन रेचन माडुवुदरिंद शरीरदल्लि वायुविन प्रकोपवु अधिकवागुत्तदॆ. आदुदरिंद ध्यानरहित प्राणायामवन्नु माडबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +330,13 @@ Destitute of intelligence by nature, she becomes attached to attributes.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रात्रिय मॊदल प्रहरदल्लि वायुवन्नु धारणॆ माडुव हन्नॆरडु प्रेरणॆगळन्नु हेळिद्दारॆ. मध्यरात्रियल्लि रात्रिय हिंदिन ऎरडु प्रहरगळल्लि निद्रिसबेकु मत्तु पुनः अंतिम प्रहरदल्लि हन्नॆरडु प्रेरणॆगळ अभ्यासमाडबेकु[^bmr_12_304_304_4].
+
+[^bmr_12_304_304_4]: ऒंदु प्राणायामदल्लि पूरक, कुंभक मत्तु रेचकगळॆंब मूरु प्रेरणॆगळिवॆ. इल्लि हन्नॆरडु प्रेरणॆगळु अंदरॆ नाल्कु प्राणायामगळॆंदु तिळिदुकॊळ्ळबेकु. रात्रिय मॊदलनॆय मत्तु हिंदिन प्रहरगळल्लि ध्यानपूर्वक क्रमवागि नाल्कु-नाल्कु प्राणायमगळन्नु नित्यवू माडुवुदु योगिगॆ अत्यंत अवश्यकवादुदु (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निशायाः प्रथमे यामे चोदना द्वादश स्मृताः।  
@@ -290,6 +358,11 @@ Destitute of intelligence by nature, she becomes attached to attributes.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ प्राणायामद मूलक मनस्सन्नु वशमाडिकॊंडु शांत मत्तु जितेंद्रियनागि, एकांतवासदल्लिद्दुकॊंडु आत्माराम ज्ञानियु मनस्सन्नु परमात्मनल्लि नॆलॆसबेकु. इदरल्लि संशयविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -326,6 +399,11 @@ Unmanifest Prakriti cannot know anything, while Purusha, by his nature, is posse
 In consequence Purusha's lordship over the principles that flow from Prakriti, he is said to partake of the nature of those principles. In consequence also of his agency in the matter of creation, he is said to possess the attribute of creation. In consequence of his agency in the matter of Yoga, he is said to possess the attribute of Yoga. For his lordship over those particular principles known by the name of Prakriti, he is said to possess the nature of Prakriti. For his agency in the matter of creating the seeds (of all immobile objects), he is said to partake of the nature of those seeds. And because he causes the several principles or attributes to start into life, he is, therefore, said to be subject to decay and destruction (for those principles themselves are subject thereto). In consequence, again, of his being the witness of everything, and in consequence also of there being nothing else than he, as also for his consciousness of identity with Prakriti, Yatis crowned with ascetic success, conversant with Adhyatma, and freed from fever of every kind, regard him as existing by himself without a second, immutable, unmanifest (in the form of Cause), unstable, and manifest (in the form of effects). This is what has been heard by us. Those Sankhyas, however, that depend upon Knowledge only (for their Emancipation) and the practice of compassion for all creatures, say that it is Prakriti which is One but Purushas are many.
 
 As a matter of fact, Purusha is different from Prakriti which though unstable, still appears as stable. As a blade of reed is different from its outer cover, even so is Purusha different from Prakriti.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मैथिल! शब्ध, स्पर्श, रूप, रस, मत्तु गंध इवु पंचेंद्रियगळ ऐदु दोषगळु. ई दोषगळन्नु दूरीकरिसिकॊळ्ळबेकु. अनंतर लय मत्तु विक्षेपगळन्नु शांतगॊळिसि संपूर्ण इंद्रियगळन्नु मनस्सिनल्लि स्थिरीकरिसबेकु. नराधिप! अनंतर मनस्सन्नु अहंकारदल्लि, अहंकारवन्नु बुद्धियल्लि मत्तु बुद्धियन्नु प्रकृतियल्लि स्थापिसबेकु. ई रीति ऎल्लवन्नू लयगॊळिसि केवल रजोगुण रहित, निर्मल, नित्य, अनंत, शुद्ध, छिद्ररहित, कूटस्थ, अंतर्यामी, अभेद्य, अजर, अमर, अविकारी, ऎल्लर शासक, मत्तु सनातन ब्रह्मा, आ परमात्मन ध्यानमाडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -370,6 +448,11 @@ As a matter of fact, Purusha is different from Prakriti which though unstable, s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! ईग सामाधिस्थित योगिय लक्षणगळ कुरितु केळु. तृप्तनादवनु सुखवागि निद्रिसुवंतॆ योग युक्तन मनस्सु सदा प्रसन्नवागिरुत्तदॆ मत्तु अवनु समाधियिंद विरतनागलु बयसुवुदिल्ल. इदे अवन प्रसन्नतॆय गुरुतु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युक्तस्य तु महाराज लक्षणान्युपधारय।  
@@ -395,6 +478,11 @@ As a matter of fact, Purusha is different from Prakriti which though unstable, s
 Indeed, the worm that is ensconced within the Udumvara should be known as different from the Udumvara. Though existing with the Udumvara, the worm is not to be regarded as forming a portion of the Udumvara. The fish is distinct from the water in which it lives, and the water is distinct from the fish that lives in it. Though the fish and water exist together, yet it is never drenched by water. The fire that is contained in an earthen sauce pan is distinct from the earthen sauce pan, and the sauce pan is distinct from the fire it contains. Although the fire exists in and with the sauce pan, yet it is not to be regarded as forming any part of it. The lotus-leaf that floats on a piece of water is distinct from the piece of water on which it floats. Its co-existence with water does not make it a portion of the water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎण्णॆ तुंबिद दीपवु गाळियिल्लद स्थळदल्लि हेगॆ ऒंदे समनॆ अलुगाडदे उरियुत्तिरुत्तदॆयो मत्तु हेगॆ अदर ज्वालॆयु स्थिरभावदिंद मेल्मुखनागिये इरुत्तदॆयो हागॆ समाधिनिष्ठ योगियू कूड स्थिरनागिरुत्तानॆ ऎंदु मनीषिणरु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्वाते तु यथा दीपो ज्वलेत् स्नेहसमन्वितः।  
@@ -414,6 +502,11 @@ Indeed, the worm that is ensconced within the Udumvara should be known as differ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मोडगळु सुरिसिद मळॆय आघातदिंद पर्वतवु हेगॆ चंचलगॊळ्ळुवुदिल्लवो अदे रीतियल्लि अनेक प्रकारद विक्षेपगळू योगियन्नु विचलितगॊळिसलु साध्यविल्ल. इदे योगयुक्तन लक्षणवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +531,11 @@ Indeed, the worm that is ensconced within the Udumvara should be known as differ
 <details><summary>Ganguli</summary>
 
 The perennial existence of those objects in and with those mentioned, is never correctly understood by ordinary people.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन ऎदिरु नडॆयुव शंख-दुंदुभिगळ निर्घोषगळिंदलू, विविध गीत-वाद्यगळिंदलू योग युक्तनु हंदाडुवुदिल्ल. इदे योग युक्तन निदर्शनवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -477,6 +575,11 @@ They who behold Prakriti and Purusha in any other light are said to possess a vi
 Ascertaining the nature of Purusha and Prakriti in this way, the Sankhyas attain to Emancipation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनस्सन्नु संयमदल्लिरिसिकॊंडु सावधान चित्तनाद मनुष्यनु हेगॆ कैयल्लि ऎण्णॆतुंबिद पात्रॆयन्नु हिडिदु मॆट्टिलुगळन्नु एरुवाग ऎदुरिनिंद खड्गगळन्नु हिडिदु अवनन्नु कडियलु बंदरू हॆदरदे ऎण्णॆय ऒंदु हनियन्नू कॆळगॆ बीळिसुवुदिल्लवो हागॆ योगद उच्छस्थितियन्नु तलुपिद एकाग्रचित्त योगियु इंद्रियगळ स्थिरतॆ मत्तु मनस्सिन अविचल स्थितिय कारणदिंद समाधियिंद विचलितनागुवुदिल्ल. इदे योगसिद्ध मुनिय लक्षणवॆंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैलपात्रं यथा पूर्णं कराभ्यां गृह्य पूरुषः।  
@@ -501,6 +604,11 @@ Ascertaining the nature of Purusha and Prakriti in this way, the Sankhyas attain
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ योगयुक्तनादवनु महा अंधकारद मध्यॆ प्रकाशिसुव प्रज्वलित अग्नियंतॆ हृदयदल्लि नॆलॆसिरुव अविनाशी परब्रह्मनन्नु साक्षात्करिसिकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयुक्तः पश्यते ब्रह्म यत् तत्परममव्ययम्।  
@@ -524,6 +632,11 @@ Ascertaining the nature of Purusha and Prakriti in this way, the Sankhyas attain
 <details><summary>Ganguli</summary>
 
 I have also told thee of the systems of those others that are conversant with the great principles of the universe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई साधनॆयिंद मनुष्यनु दीर्घकालद नंतर ई आचेतन देहवन्नु परित्यजिसि केवल अंदरॆ प्रकृति संसर्ग रहित परब्रह्म परमात्मनन्नु सेरुत्तानॆ. हीगॆ सनातन शृतियिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -551,6 +664,11 @@ I have also told thee of the systems of those others that are conversant with th
 I shall now discourse to thee on the science of the Yogins.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे योगिगळ योगवु. इदल्लदे योगद बेरॆ याव लक्षणगळु इरबल्लवु? इदन्नु तिळिद मनिषिणरु तम्मन्नु तावु कृतकृत्यरॆंदु तिळियुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद्धि योगं योगानां किमन्यद् योगलक्षणम्।  
@@ -560,6 +678,11 @@ I shall now discourse to thee on the science of the Yogins.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यही योगियोंका योग है। इसके सिवा योगका और क्या लक्षण हो सकता है? इसे जानकर मनीषी पुरुष अपने-आपको कृतकृत्य मानते हैं॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि याज्ञवल्क्यजनकसंवाद ऎन्नुव मुन्नूरानाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

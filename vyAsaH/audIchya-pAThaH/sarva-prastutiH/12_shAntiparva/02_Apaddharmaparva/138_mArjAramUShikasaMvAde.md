@@ -14,6 +14,11 @@ title_full = "138 शत्रुओंसे घिरे हुए राज�
 
 शत्रुओंसे घिरे हुए राजाके कर्तव्यके विषयमें बिडाल और चूहेका आख्यान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शत्रुगळिंद मुत्तल्पट्ट  राजन कर्तव्यद कुरितु बॆक्कु मत्तु इलिय संवाद (1-211).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "138 शत्रुओंसे घिरे हुए राज�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Thou hast, O bull of Bharata's race, said that that intelligence which provides against the future, as well as that which can meet present emergencies, is everywhere superior, while procrastination brings about destruction.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भरतर्षभ! नीनु ऎल्ल संदर्भगळल्लि अनागत (संकटवु बरुवुदर मॊदले आत्मरक्षणॆय व्यवस्थॆयन्नु माडिकॊळ्ळुव) मत्तु प्रत्युत्पन्न (समय बंदाग तन्नन्नु उळिसिकॊळ्ळुव उपायवन्नु कंडुकॊळ्ळुव) बुद्धिये श्रेष्ठवॆंदु हेळिद्दीयॆ. मत्तु आलस्यदिंद कार्यकैगॊळ्ळुवुदरल्लि विलंबमाडुव बुद्धियु विनाशकारी ऎंदू हेळिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _युधिष्ठिर बोले—_ भरतश्रेष्ठ! �
 I desire, O grandsire, to hear of that superior intelligence aided by which a king, conversant with the scriptures and well versed with morality and profit, may not be stupefied even when surrounded by many foes. I ask thee this, O chief of Kuru's race!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! ईग नानु शत्रुगळिंद परिवारितनाद राजनन्नू कूड मोहगॊळिसदे इरुव परम बुद्धिय कुरितु केळ बयसुत्तेनॆ. धर्मार्थकुशल! प्राज्ञ! सर्वशास्त्रविशारद! कुरुश्रेष्ठ! निन्नन्नु केळुत्तिद्देनॆ. इदन्नु ननगॆ हेळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदिच्छामि परां श्रोतुं बुद्धिं ते भरतर्षभ।  
@@ -87,6 +102,11 @@ I desire, O grandsire, to hear of that superior intelligence aided by which a ki
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनेक शत्रुगळ आक्रमणक्कॊळगाद पार्थिवनु हेगॆ वर्तिसबेकु? इदन्नु संपूर्णवागि यथाविधियागि केळ बयसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -111,6 +131,11 @@ I desire, O grandsire, to hear of that superior intelligence aided by which a ki
 <details><summary>Ganguli</summary>
 
 It behoveth thee to discourse to me on I his. I desire to hear everything, comfortable to what has been laid down in the scriptures, about the manner in which a king should conduct himself when he is assailed by many foes. When a king falls into distress, a large number of foes, provoked by his past acts, range themselves against him and seek to vanquish him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु संकटदल्लि सिलुकिदाग अवनिंद हिंदॆ पीडितरागिद्द अनेक शत्रुगळु ऒंदागि आ असहायक राजनन्नु कित्तॊगॆयलु प्रयत्निसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -143,6 +168,11 @@ It behoveth thee to discourse to me on I his. I desire to hear everything, comfo
 How may, a king, weak and alone, succeed in holding up his head when he is challenged on all sides by many powerful kings leagued together? How does a king at such times make friends and foes?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनेक महाबलशाली शत्रुगळु ओर्व दुर्बल राजनन्नु ऎल्ल कडॆगळिंद मुत्तिगॆ हाकलु सिद्धरादाग एकमात्र आ असहायक राजनु हेगॆ अवरन्नु ऎदुरिसलु शक्यनागुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वत्र प्रार्थ्यमानेन दुर्बलेन महाबलैः।  
@@ -173,6 +203,11 @@ How may, a king, weak and alone, succeed in holding up his head when he is chall
 How should he, O bull of Bharata's race, behave at such a time towards both friends and foes?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! राजनादवनु हेगॆ तन्न मित्र मत्तु शत्रुवन्नु तन्न वशपडिसिकॊळ्ळुत्तानॆ? मत्तु आ शत्रु-मित्रर मध्यॆ अवनु हेगॆ वर्तिसबेकागुत्तदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं मित्रमरिं चापि विन्दते भरतर्षभ।  
@@ -192,6 +227,11 @@ How should he, O bull of Bharata's race, behave at such a time towards both frie
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! मॊदलु मित्रन लक्षणगळन्नु हॊंदिद्दवनु शत्रुवागि बंदरॆ अवनॊडनॆ यावुदे पुरुषनु हेगॆ नडॆदुकॊळ्ळबेकु? अथवा यावुदन्नु माडि अवनु सुखियागिरबल्लनु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -224,6 +264,11 @@ How should he, O bull of Bharata's race, behave at such a time towards both frie
 When those that have indications of friends really become his foes, what should the king then do if he is to obtain happiness? With whom should he make war and with whom should he make peace? Even if he be strong, how should he behave in the midst of foes? O scorcher of foes, this I regard to be the highest of all questions connected with the discharge of kingly duties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारॊंदिगॆ युद्धमाडबेकु? अथवा यारॊंदिगॆ संधियन्नु माडिकॊळ्ळबेकु? अथवा बलवान् पुरुषनु शत्रुगळ मध्यॆ सेरिकॊंडिद्दरॆ अवनॊंदिगॆ हेगॆ नडॆदुकॊळ्ळबेकु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विग्रहं केन वा कुर्यात् संधिं वा केन योजयेत्।  
@@ -254,6 +299,11 @@ When those that have indications of friends really become his foes, what should 
 <details><summary>Ganguli</summary>
 
 There are few men for listening to the answer of this question and none to answer it save Santanu's son, Bhishma, firmly wedded to truth and having all his senses under control. O thou that art highly blessed reflect upon it and discourse to me on it!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! महाबाहो! इदु सर्वकार्यगळल्लियू श्रेष्ठवादुदु. सत्यसंध जितेंद्रिय शांतनव भीष्मनल्लदे बेरॆ यारू इदर कुरितु हेळलाररु. इदन्नु केळुववरू दुर्लभवे सरि. आदुदरिंद अदन्नु अनुसंधान माडि सर्ववन्नू ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -290,6 +340,11 @@ There are few men for listening to the answer of this question and none to answe
 "Bhishma continued, 'There was a large banian in the midst of an extensive forest. Covered with many kinds of creepers, it was the resort of diverse kinds of birds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भारत! युधिष्ठिर! नीनु केळिद ई विस्तार प्रश्नॆयु गुणप्रदवागिदॆ. पुत्र! गुह्यवाद इदन्नु नन्निंद संपूर्णवागि केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वद्‌युक्तोऽयमनुप्रश्नो युधिष्ठिर सुखोदयः ।  
@@ -315,6 +370,13 @@ _भीष्मजीने कहा—_ भरतनन्दन बेटा
 It had a large trunk from which numerous branches extended in all directions. Delightful to look at, the shade it afforded was very refreshing. It stood in the midst of the forest, and animals of diverse species lived on it. A mouse of great wisdom, named Palita, lived at the foot of that tree, having made a hole there with a hundred outlets. On the branches of the tree there lived a cat, of the name of Lomasa, in great happiness, daily devouring a large number of birds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कार्यगळ सामर्थ्ययोगगळिंद अमित्रनु मित्रनागुत्तानॆ मत्तु मित्रनू कूड द्वेषियागुत्तानॆ. अदु सदा ऒंदे रीतियागिरुवुदिल्ल. [^bmr_12_136_136_1]
+
+[^bmr_12_136_136_1]: अनित्या वै सदा गतिः।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमित्रो मित्रतां याति मित्रं चापि प्रदुष्यति।  
@@ -335,6 +397,11 @@ It had a large trunk from which numerous branches extended in all directions. De
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद देश-कालगळन्नु तिळिदुकॊंडु कर्तव्य-अकर्तव्यगळन्नु निश्चयिसि कॆलवरॊंदिगॆ विश्वासवन्निडबेकु मत्तु इन्नु कॆलवरॊंदिगॆ युद्धमाडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् विश्वसितव्यं च विग्रहं च समाचरेत्।  
@@ -354,6 +421,11 @@ It had a large trunk from which numerous branches extended in all directions. De
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! हितार्थि विद्वांसरॊंदिगॆ संधि माडिकॊळ्ळबेकु. प्राणवन्नु रक्षिसिकॊळ्ळलु शत्रुगळॊंदिगू संधियन्नु माडिकॊळ्ळबेकागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -380,6 +452,11 @@ It had a large trunk from which numerous branches extended in all directions. De
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! तन्न शत्रुगळॊडनॆ ऎंदू संधियन्नु माडिकॊळ्ळदे इरुव अपंडित नरनु तन्न उद्देशगळन्नु पूरैसिकॊळ्ळलारनु मत्तु याव फलवन्नू पडॆदुकॊळ्ळलारनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो ह्यमित्रैर्नरो नित्यं न संदध्यादपण्डितः।  
@@ -403,6 +480,11 @@ It had a large trunk from which numerous branches extended in all directions. De
 <details><summary>Ganguli</summary>
 
 Some time after, a Chandala came into the forest and built a hut for himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्थयुक्तियन्नु नोडिकॊंडु यारु अमित्ररॊंदिगॆ संधियन्नु माडिकॊळ्ळुत्तानो मत्तु मित्ररन्नु विरोधिसुत्तानो अवनु महा फलवन्नु पडॆदुकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -430,6 +512,11 @@ Some time after, a Chandala came into the forest and built a hut for himself.
 Every evening after sunset he spread his traps. Indeed, spreading his nets made of leathern strings he went back to his hut, and happily passing the night in sleep, returned to the spot at the dawn of day. Diverse kinds of animals fell into his traps every night.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद ऒंदु वटवृक्षदल्लि वासिसुत्तिद्द बॆक्कु मत्तु इलिय संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -454,6 +541,11 @@ Every evening after sunset he spread his traps. Indeed, spreading his nets made 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदो ऒंदु महावनदल्लि विशाल वटवृक्षवॊंदित्तु. अदु लतासमूहगळिंद मुच्चित्तु मत्तु नाना पक्षिगणगळिंद सुशोभितवागित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -486,6 +578,13 @@ Every evening after sunset he spread his traps. Indeed, spreading his nets made 
 And it so happened that one day the cat, in a moment of heedlessness, was caught in the snare.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनेक रॆंबॆगळिंद कूडिद्द आ वृक्षवु मेघदंतॆ मनोरम नॆरळन्नु नीडुत्तित्तु. वनद समीपदल्लिद्द कारण अनेक सर्प मत्तु पशुगळिगॆ आश्रयवागित्तु. [^bmr_12_136_136_2]
+
+[^bmr_12_136_136_2]: अरण्यमभिमतो ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्कन्धवान् मेघसङ्काशः शीतच्छायो मनोरमः।  
@@ -509,6 +608,11 @@ And it so happened that one day the cat, in a moment of heedlessness, was caught
 <details><summary>Ganguli</summary>
 
 O thou of great wisdom, when his foe the cat who was at all times an enemy of the mouse species was thus caught in the net, the mouse Palita came out of his hole and began to rove about fearlessly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदर बुडवन्नु आश्रयिसि नूरु बागिलुगळ बिलवन्नु माडिकॊंडु पलित ऎंब हॆसरिन महाप्राज्ञ इलियु वासिसुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -536,6 +640,13 @@ O thou of great wisdom, when his foe the cat who was at all times an enemy of th
 While trustfully roving through the forest in search of food, the mouse after a little while saw the meat (that the Chandala had spread there as lure). Getting upon the trap, the little animal began to eat the flesh.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदर शाखॆगळन्नु आश्रयिसि मॊदलिनिंदले लोमश ऎंब हॆसरिन बॆक्कॊंदु सुखवागि वासिसुत्तित्तु. अदु अल्लिद्द पक्षिगळन्ने तिंदुकॊंडित्तु. [^bmr_12_136_136_3]
+
+[^bmr_12_136_136_3]: पक्षिसंघातखादकः ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शाखां तस्य समाश्रित्य वसति स्म सुखं पुरा।  
@@ -561,6 +672,11 @@ While trustfully roving through the forest in search of food, the mouse after a 
 <details><summary>Ganguli</summary>
 
 Laughing mentally, he even got upon his enemy entangled helplessly in the net.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदे वनदल्लि ओर्व चंडालनू मनॆमाडिकॊंडु वासिसुत्तिद्दनु. अवनु प्रतिदिन सूर्यास्तवाद बळिक अल्लि होगि बलॆयन्नु बीसुत्तिद्दनु मत्तु अदर हग्गगळन्नु यथावत्तागि बिगिदु मनॆगॆ बंदु सुखवागि रात्रि मलगुत्तिद्दनु मत्तु बॆळिग्गॆ अल्लिगॆ होगुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -603,6 +719,11 @@ Laughing mentally, he even got upon his enemy entangled helplessly in the net.
 Intent on eating the flesh, he did not mark his own danger, for as he suddenly cast his eyes he saw a terrible foe of his arrived at that spot.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रात्रियल्लि आ बलॆयल्लि नित्यवू बहुविधद मृगगळु सिक्किकॊळ्ळुत्तिद्दवु. ऒम्मॆ अप्रमत्तवागिद्द आ बॆक्कू बलॆयॊळगॆ सिक्किहाकिकॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र स्म नित्यं बध्यन्ते नक्तं बहुविधा मृगाः।  
@@ -622,6 +743,11 @@ Intent on eating the flesh, he did not mark his own danger, for as he suddenly c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू आततायि शत्रुविनंतिद्द आ बॆक्कु बलॆयॊळगॆ सिक्किहाकिकॊंडिदुदन्नु तिळिद महाप्राज्ञ पलितनु निर्भयनागि अल्लि संचरिसतॊडगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -660,6 +786,11 @@ Intent on eating the flesh, he did not mark his own danger, for as he suddenly c
 That foe was none else than a restless mongoose of coppery eyes, of the name of Harita. Living in underground holes, its body resembled the flower of a reed. Allured to that spot by the scent of the mouse, the animal came there with great speed for devouring his prey.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वनदल्लि विश्वस्तनागि आहारवन्नु हुडुकुत्ता तिरुगाडुत्तिद्द अदु बहळ समयद नंतर बलॆय मेलॆ हरडिद्द मांसवन्नु नोडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनानुचरता तस्मिन् वने विश्वस्तचारिणा।  
@@ -691,6 +822,11 @@ That foe was none else than a restless mongoose of coppery eyes, of the name of 
 And he stood on his haunches, with head upraised, licking the corners of his mouth with his tongue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ बलॆयन्नेरि अदु मांसवन्नु तिन्नतॊडगितु. अदर मेलेरि मांसवन्नु तिन्नुत्तिद्द अदु तन्न शत्रुविन कुरितु मनस्सिनल्लिये नगुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्योपरि सपत्नस्य बद्धस्य मनसा हसन्।  
@@ -715,6 +851,11 @@ And he stood on his haunches, with head upraised, licking the corners of his mou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अष्टरल्लिये अदर दृष्टियु बेरॊंदुकडॆ बिद्दितु. अदु इन्नॊंदु भयंकर शत्रुवु अल्लिगॆ बरुत्तिरुवुदन्नु नोडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -746,6 +887,13 @@ And he stood on his haunches, with head upraised, licking the corners of his mou
 The mouse beheld at the same time another foe living in the trees, then sitting on the branch of the banian.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सरकंडे हूविन बण्णद आ हरिक ऎंब हॆसरिन चपल मुंगुसियु नॆलदल्लि बिलवन्नु माडिकॊंडु मलगुत्तित्तु. अदर कण्णुगळु ताम्रदंतॆ कॆंपागिद्दवु.
+
+इलिय वासनॆयिंद अत्यंत अवसरदल्लि अदन्नु तिन्नलु नालिगॆयन्नु चप्परिसुत्ता आ मुंगुसियु मेलॆ मुखमाडिकॊंडु निंतितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलं हरिणं नाम चपलं ताम्रलोचनम्।  
@@ -774,6 +922,11 @@ It was a night-prowling owl of the name of Chandraka of sharp beaks. Having beco
 If I remain on this trap, the owl will surely seize me. If, again, that cat succeeds in disentangling himself from the net, he also is certain to devour me. It is not proper, however, that a person of our intelligence should lose his wits. I shall, therefore, strive my best to save my life, aided by proper means and intelligence. A person possessed of intelligence and wisdom and conversant with the science of policy never sinks, however great and terrible the danger that threatens him. At present, however, I do not behold any other refuge than this cat. He is an enemy. But he is in distress. The service that I can do him is very great. Sought to be made a prey by three foes, how should I now act for saving my life? I should now seek the protection of one of those foes, viz., the cat. Taking the aid of the science of policy, let me counsel the cat for his good, so that I may, with my intelligence, escape from all the three. The cat is my great foe, but the distress into which he has fallen is very great. Let me try whether I can succeed in making this foolish creature understand his own interests.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग इलियु मरद रॆंबॆयमेलॆ कॊटरॆयल्लि वासिसुत्तिद्द इन्नॊंदु शत्रु चंद्रक ऎंब हॆसरिन गूबॆयन्नु नोडितु. रात्रि संचरिसुत्तिद्द आ पक्षिय कॊक्कु तीक्ष्णवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भक्ष्यार्थं संलिहानं तं भूमावूर्ध्वमुखं स्थितम्।  
@@ -800,6 +953,11 @@ If I remain on this trap, the owl will surely seize me. If, again, that cat succ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मुंगुसि मत्तु गूबॆ इब्बरिगू आहारवागिद्द आ इलिगॆ अत्यंत भयवुंटायितु. अदु ई रीति चिंतिसतॊडगितु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -834,6 +992,11 @@ Having fallen into such distress, he may make peace with me. A person when affli
 As regards myself, my life now rests entirely in the hands of my enemy the cat. I shall now address the cat on the subject of his own liberation. Perhaps, at this moment, it would not be wrong to take the cat for an intelligent and learned foe.' Even thus did that mouse, surrounded by foes, pursue his reflections. Having reflected in this strain, the mouse, conversant with the science of Profit and well acquainted with occasions when war should be declared and peace made, gently addressed the cat, saying, 'I address thee in friendship, O cat! Art thou alive? I wish thee to live! I desire the good of us both.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अय्यो! ई अत्यंत कष्टदल्लि मरणवु समीपवागिबिट्टिदॆ! ऎल्ल कडॆगळिंदलू भयवु उत्पन्नवागिबिट्टिदॆ. ईग नन्न हितवन्नु बयसि नानु एनन्नु माडबेकु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आपद्यस्यां सुकष्टायां मरणे प्रत्युपस्थिते ॥ ३४ ॥  
@@ -859,6 +1022,13 @@ As regards myself, my life now rests entirely in the hands of my enemy the cat. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ऎल्ल कडॆगळिंद अदर मार्गवु मुच्चिकॊंडित्तु. सर्वत्र भयवॊंदे काणुत्तित्तु. आ भयदिंद संतप्तगॊंड आ इलियु ई परम गतियन्नु तलुपि योचिसितु: [^bmr_12_136_136_4]
+
+[^bmr_12_136_136_4]: च परमां मतिम्।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -891,6 +1061,11 @@ As regards myself, my life now rests entirely in the hands of my enemy the cat. 
 O amiable one, thou hast no cause for fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“आपत्तिनल्लि सिलुकिकॊंडु नाशवागबहुदाद परिस्थितियल्लियू कूड जीववन्नु उळिसिकॊळ्ळलु प्रयत्निसबेकु. इंदु ऎल्लकडॆगळिंदलू नन्न प्राणक्कॆ संशयवुंटागुत्तिदॆ. आदुदरिंद नानु अत्यंत भारी आपत्तिनल्लि सिलुकिकॊंडुबिट्टिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आपद्विनाशभूयिष्ठं गर्तः कार्यं हि जीवितम् ॥ ३६ ॥  
@@ -921,6 +1096,11 @@ O amiable one, thou hast no cause for fear.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆले नॆलद मेलॆ हारि होदरॆ मुंगुसियु नन्नन्नु हिडिदुकॊंडुबिडुत्तदॆ. इल्लिये निंतुकॊंडरॆ गूबॆयु हिडिदुकॊंडुबिडुत्तदॆ. ई बलॆयन्नु कत्तरिसि ऒळगॆ नुसुळिकॊंडरॆ बॆक्कु नन्नन्नु बिडुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -958,6 +1138,13 @@ O amiable one, thou hast no cause for fear.
 Thou shalt live in happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरू नन्नंतह प्राज्ञनु गाबरिगॊळ्ळबारदु. उसिराटवु इरुववरॆगॆ जीवितवागिरलु प्रयत्निसबेकु. [^bmr_12_136_136_5]
+
+[^bmr_12_136_136_5]: यावद्युक्त्या प्रतिग्रहात्।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वेवास्मद्विधः प्राज्ञः सम्मोहं गन्तुमर्हति ॥ ३८ ॥  
@@ -983,6 +1170,15 @@ Thou shalt live in happiness.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धिवंत, प्राज्ञ नीतिशास्त्रविशारदनु आपत्तु बंदॊदगिदाग, अदु एष्टे महा अनर्थकारियागिरलि, गाबरिगॊळ्ळुवुदिल्ल. [^bmr_12_136_136_6] [^bmr_12_136_136_7]
+
+[^bmr_12_136_136_6]: निमज्जत्यापदं ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+
+[^bmr_12_136_136_7]: महतीं दारुणामपि।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1016,6 +1212,11 @@ Thou shalt live in happiness.
 I shall rescue thee, if, indeed, thou dost not slay me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग ई बॆक्किन सहायवन्नु पडॆयुवुदन्नु बिट्टु ननगॆ बेरॆ याव मार्गवू काणुत्तिल्ल. नन्न कडु शत्रुवागिद्दरू ई प्राणियु स्वयं संकटदल्लि सिक्किकॊंडिदॆ. नन्निंद इदक्कू महा उपकारवागबल्लदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वन्यामिह मार्जाराद् गतिं पश्यामि साम्प्रतम्।  
@@ -1035,6 +1236,11 @@ I shall rescue thee, if, indeed, thou dost not slay me.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूरु शत्रुगळु नन्न मेलॆ गुरियन्निट्टिरुवाग इंदु नानु हेगॆ नन्न जीववन्नु उळिसिकॊळ्ळबहुदु? आदुदरिंद इंदु नानु नन्न शत्रु ई बॆक्कन्ने आश्रयिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1067,6 +1273,13 @@ I shall rescue thee, if, indeed, thou dost not slay me.
 There is an excellent expedient in this case, which suggests itself to me, and by which you may obtain your escape and I may obtain great benefit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रविद्यॆयन्नु आश्रयिसि इदर हितगळन्नु अथमाडिकॊळ्ळुत्तेनॆ. ई बुद्धियन्नुपयोगिसि शत्रुसमुदायवन्नु वंचिसि नन्नन्नु नानु उळिसिकॊळ्ळुत्तेनॆ. [^bmr_12_136_136_8]
+
+[^bmr_12_136_136_8]: नीतिशास्त्रं समाश्रित्य हितमस्योपवर्णये।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नीतिशास्त्रं समाश्रित्य हितमस्योपवर्णये ।  
@@ -1086,6 +1299,11 @@ There is an excellent expedient in this case, which suggests itself to me, and b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई बॆक्कु नन्न अत्यंत शत्रुवागिद्दरू ई समयदल्लि परम विषम परिस्थितियल्लि सिक्किकॊंडिदॆ. शक्यवादरॆ ई मूढनन्नु संगतिय मूलक स्वार्थवन्नु साधिसिकॊळ्ळलु ऒप्पिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1111,6 +1329,11 @@ There is an excellent expedient in this case, which suggests itself to me, and b
 <details><summary>Ganguli</summary>
 
 By reflecting earnestly I have hit upon that expedient for thy sake and for my sake, for it will benefit both of us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्यसनदल्लि सिलुकिदुदरिंद नन्नॊंदिगॆ संधियन्नू माडिकॊळ्ळबहुदेनो! आचार्यर हेळिकॆयंतॆ संकटवु बंदॊदगिदाग जीव रक्षणॆयन्नु बयसुववनु बलशालियागिद्दरू तन्न निकटवर्ती शत्रुविनॊंदिगॆ सेरिकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1139,6 +1362,11 @@ By reflecting earnestly I have hit upon that expedient for thy sake and for my s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विद्वान् शत्रुवू श्रेयस्सन्नुंटुमाडबल्लनु. मत्तु मूर्ख मित्रनू श्रेयस्करनागदे इरबहुदु. नन्न जीवितवादरो शत्रुवागिरुव ई बॆक्किन मेलॆये अवलंबिसिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1171,6 +1399,11 @@ By reflecting earnestly I have hit upon that expedient for thy sake and for my s
 There are the mongoose and the owl, both waiting with evil intent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सरि! ईग नानु इदक्कॆ आत्मरक्षणॆगॆ ऒंदु युक्तियन्नु हेळुत्तेनॆ. ई शत्रुवु ई समयदल्लि नन्न संगतियिंद पंडितनागुव संभवविदॆ. विवेकदिंद कार्यकैगॊळ्ळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्तास्मै सम्प्रवक्ष्यामि हेतुमात्माभिरक्षणे ॥ ४७ ॥  
@@ -1197,6 +1430,13 @@ There are the mongoose and the owl, both waiting with evil intent.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ अर्थगतितत्त्वज्ञ, संधि-विग्रह कालवन्नु तिळिदिद्द इलियु बॆक्किगॆ सांत्वपूर्वकवाद ई मातन्नाडितु: [^bmr_12_136_136_9]
+
+[^bmr_12_136_136_9]: गीता प्रॆस् नल्लि इदक्कॆ मॊदलु ई श्लोकार्धविदॆ: एवं विचिंतयामास मूषिकः शत्रुचेष्टितम्।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1232,6 +1472,11 @@ There are the mongoose and the owl, both waiting with evil intent.
 Only so long, O cat, as they do not attack me, is my life safe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“बॆक्के! नानु निन्नॊंदिगॆ सौहार्दतॆयिंद मातनाडुत्तिद्देनॆ. नीनु जीवितवागिद्दीयॆ ताने? नीनू जीवंतवागिरबेकॆंदे नानु इच्छिसुत्तेनॆ. एकॆंदरॆ इदरिंद नमगिब्बरिगू ऒंदे रीतियल्लि श्रेयस्सन्नुंटुमाडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौहृदेनाभिभाषे त्वां कच्चिन्मार्जार जीवसि।  
@@ -1257,6 +1502,13 @@ Only so long, O cat, as they do not attack me, is my life safe.
 There that wretched owl with restless glances and horrid cries is eyeing me from the branch of that tree.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सौम्य! विषादिसबेड. हिंदिनंतॆये नीनु बदुकबहुदु. नन्न प्राणगळन्नु नीनु तॆगॆदुकॊळ्ळदे इद्दरॆ नानु निन्नन्नु पारुगॊळिसुत्तेनॆ. [^bmr_12_136_136_10]
+
+[^bmr_12_136_136_10]: न ते सौम्य भयं कार्यं जीविष्यसि यथासुखम्।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ते सौम्य भयं कार्यं जीविष्यसि यथासुखम्।  
@@ -1280,6 +1532,13 @@ There that wretched owl with restless glances and horrid cries is eyeing me from
 <details><summary>Ganguli</summary>
 
 I am exceedingly frightened by it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नन्नु बिडुगडॆगॊळिसुव मत्तु ननगू श्रेयस्सन्नुंटुमाडुव ऒंदु पुष्कल उपायवु ननगॆ हॊळॆयुत्तिदॆ. [^bmr_12_136_136_11]
+
+[^bmr_12_136_136_11]: दुष्करः ऎंब पाठांतरविदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1308,6 +1567,11 @@ I am exceedingly frightened by it.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न मनस्सिनल्लिये विचारिसि ई उपायवन्नु कंडुकॊंडिद्देनॆ. इदरिंद ननगू मत्तु निनगू समानवाद श्रेयस्सुंटागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयाप्युपायो दृष्टोऽयं विचार्य मतिमात्मनः।  
@@ -1327,6 +1591,11 @@ I am exceedingly frightened by it.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बॆक्के! नोडु. ई मुंगुसि मत्तु गूबॆगळॆरडू पापबुद्धियिंद इल्लि निंतिवॆ. नन्न मेलॆये कण्णिट्टिवॆ. अवु नन्न मेलॆ आक्रमण माडदे इरुव वरॆगॆ नानु सुरक्षितनागिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1353,6 +1622,11 @@ I am exceedingly frightened by it.
 Friendship, as regards the good, is seven-paced.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई चंचल नेत्रगळ पापी उलूकवु मरद रॆंबॆयमेलॆ कुळितु हू हू ऎन्नुत्ता नन्नन्ने दुरुगुट्टि नोडुत्तिदॆ. इदरिंद ननगॆ अत्यंत भयवागुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कूजंश्चपलनेत्रोऽयं कौशिको मां निरीक्षते।  
@@ -1372,6 +1646,11 @@ Friendship, as regards the good, is seven-paced.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+एळु हॆज्जॆ जॊतॆयागि नडॆदरू सत्पुरुषरल्लि सख्यवागिहोगुत्तदॆ. नावादरो सदा जॊतॆगॆ इद्देवॆ. आदुदरिंद पंडितनाद नीनु ननगॆ मित्रने आगिरुवॆ. नानु मित्रोचित धर्मवन्नु अवश्यवागि आचरिसुत्तेनॆ. आदुदरिंद नीनु ईग यावुदक्कू भयपडबेकागिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1398,6 +1677,11 @@ Friendship, as regards the good, is seven-paced.
 Possessed of wisdom as thou art, thou art my friend.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बॆक्के! नन्न सहायविल्लदे नीनु ई बलॆय पाशवन्नु कडिदुकॊळ्ळलारॆ. नन्नन्नु नीनु हिंसिसदे इद्दरॆ नानु ई पाशवन्नु कडिदुहाकुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि शक्तोऽसि मार्जार पाशं छेत्तुं मया विना।  
@@ -1418,6 +1702,11 @@ Possessed of wisdom as thou art, thou art my friend.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु ई वृक्षद मेलॆ वासिस्तुत्तीयॆ मत्तु नानादरो इदर बुडदल्लि वासिसुत्तेनॆ. हीगॆ नाविब्बरू दीर्घकालदिंद ई वृक्षद आश्रयदल्लिद्देवॆ. इदु निनगू तिळिदिद्दे आगिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमाश्रितो द्रुमस्याग्रं मूलं त्वहमुपाश्रितः।  
@@ -1437,6 +1726,11 @@ Possessed of wisdom as thou art, thou art my friend.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यार मेलू विश्वासवन्निडदवनु मत्तु यारू विश्वासवन्निडदवनु इब्बरू नित्य उद्विग्नचेतसरु ऎंदु धीररु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1463,6 +1757,11 @@ Possessed of wisdom as thou art, thou art my friend.
 I, shall act towards thee as a friend.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नम्मॊळगॆ सदा प्रीतियिरलि मत्तु सत्य संगतियिरलि. आपत्तिन कालवु कळॆदुहोद नंतर पंडितरु इदर कुरितु मातनाडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् विवर्धतां प्रीतिर्नित्यं संगतमस्तु नौ।  
@@ -1482,6 +1781,11 @@ I, shall act towards thee as a friend.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नम्मिब्बर प्रयोजनकारियागुव ई युक्तियन्नु यथार्थरूपदल्लि केळु. नीनु जीवितविरबेकॆंदु बयसुत्तेनॆ. मत्तु नानू जीवितविरबेकॆंदु बयसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1508,6 +1812,11 @@ I, shall act towards thee as a friend.
 Thou needst have no fear now.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अत्यंत गंभीरवाद महानदियन्नु कट्टिगॆय तुंडिन मूलक दाटुववनू आ कट्टिगॆयन्नु दाटिसुत्तानॆ मत्तु आ कट्टिगॆयू अवनन्नु दाटिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कश्चित् तरति काष्ठेन सुगम्भीरां महानदीम्।  
@@ -1527,6 +1836,11 @@ Thou needst have no fear now.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नम्मिब्बर ई संयोगवु स्थिरवागिरुवुदु. नानु निन्नन्नु ई संकटदिंद पारुमाडुत्तेनॆ. नीनू कूड नन्नन्नु पारुमाडुत्तीयॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1553,6 +1867,11 @@ Thou needst have no fear now.
 Without my help, O cat, thou wilt not succeed in tearing the net.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ पलितनु इब्बरिगू हितकरवाद, युक्तियुक्तवाद मत्तु ऒप्पिकॊळ्ळलु योग्यवाद मातन्नु हेळि उत्तरक्कागि प्रतीक्षॆ माडुत्ता आ बॆक्कन्नु नोडतॊडगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तु पलितस्तमर्थमुभयोर्हितम् ।  
@@ -1572,6 +1891,11 @@ Without my help, O cat, thou wilt not succeed in tearing the net.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न आ शत्रुविन युक्तियुक्त मत्तु स्वीकरिसलु योग्यवाद सुंदर भाषणवन्नु केळि बॆक्कु मातनाडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1596,6 +1920,11 @@ Without my help, O cat, thou wilt not succeed in tearing the net.
 <details><summary>Ganguli</summary>
 
 I, however, shall cut the net for serving thee, if thou abstain from killing me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदु बुद्धिशालियागित्तु. वाक्यसंपन्नवागित्तु. मॊदले अदु तन्न मनस्सिनल्लिये इलिय मातन्नु मॆलकु हाकि नंतर तन्न दशॆयन्नु नोडिकॊंडु सामनीतियिंदले आ इलियन्नु प्रशंसिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1623,6 +1952,11 @@ I, however, shall cut the net for serving thee, if thou abstain from killing me.
 Thou hast lived on this tree and I have lived at its foot. Both of us have dwelt here for many long years. All this is known to thee. He upon whom nobody places his trust, and he who never trusts another, are never applauded by the wise. Both of them are unhappy. For this reason, let our love for each other increase, and let there be union amongst us two. Men of wisdom never applaud the endeavour to do an act when its opportunity has passed away. Know that this is the proper time for such an understanding amongst us. I wish that thou shouldst live, and thou also wishest that I should live. A man crosses a deep and large river by a piece of wood. It is seen that the man takes the piece of wood to the other side, and the piece of wood also takes the man to the other side.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर तीक्ष्णऎदुरुहल्लुगळिद्द वैडूर्यद मणियंथह कण्णुगळिद्द लोमश बॆक्कु इलियमेलॆ मंददृष्टियन्नु हायिसि हेळितु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तीक्ष्णाग्रदशनो मणिवैदूर्यलोचनः ।  
@@ -1642,6 +1976,11 @@ Thou hast lived on this tree and I have lived at its foot. Both of us have dwelt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“सौम्य! निनगॆ मंगळवागलि! नानु जीवंतवागिरबेकॆंदु नीनु इच्छिसुत्तीयॆ ऎन्नुवुदन्नु तिळिदु संतोषवागुत्तिदॆ. नम्म श्रेयस्सिन उपायविदॆयादरॆ अदन्नु माडु. अदरल्लि विचारिसबेड.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1666,6 +2005,13 @@ Thou hast lived on this tree and I have lived at its foot. Both of us have dwelt
 <details><summary>Ganguli</summary>
 
 Like this, our compact, also will bring happiness to both of us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु भारी विपत्तिनल्लि सिलुकिकॊंडिद्देनॆ मत्तु नीनू कूड महा संकटदल्लि बिद्दिद्दीयॆ. ई रीति आपत्तिनल्लिरुव नाविब्बरू संधिमाडिकॊळ्ळबेकु. अदरल्लि विचारिसबेकाद्दिल्ल. [^bmr_12_136_136_12]
+
+[^bmr_12_136_136_12]: मा चिराय च।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1694,6 +2040,13 @@ Like this, our compact, also will bring happiness to both of us.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कालवु प्राप्तवादाग निन्न अभीष्टगळ सिद्धिगागि एने कार्यविद्दरू अदन्नु नानु माडुत्तेनॆ. नानु ई संकटदिंद मुक्तनादरॆ नीनु माडिद ई उपकारवु नष्टवागिहोगुवुदिल्ल. नानु इदक्कॆ प्रत्युपकारवन्नु खंडिता माडुत्तेनॆ. [^bmr_12_136_136_13]
+
+[^bmr_12_136_136_13]: सिद्धिकरं विभो।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विधास्ये प्राप्तकालं यत् कार्यं सिद्धिकरं विभो।  
@@ -1717,6 +2070,11 @@ Like this, our compact, also will bring happiness to both of us.
 <details><summary>Ganguli</summary>
 
 I will rescue thee, and thou also wilt rescue me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई समयदल्लि नन्न मनस्सु भग्नवागिबिट्टिदॆ. नानु निन्न भक्त मत्तु शिष्यनागिबिट्टिद्देनॆ. निनगॆ हितवादुदन्ने माडुत्तेनॆ. मत्तु सदा निन्न आज्ञॆय अधीननागिरुत्तेनॆ. नानु ऎल्ल रीतियल्लियू निन्न शरणु बंदिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1746,6 +2104,11 @@ Having said these words that were beneficial to both of them, that were fraught 
 "'Hearing these well-chosen words, fraught with reason and highly acceptable, that the mouse said, the mouse's foe possessed of judgment and forethought, viz., the cat spoke in reply. Endued with great intelligence, and possessed of eloquence, the cat, reflecting upon his own state, praised the Words of the speaker and honoured him by gentle words in return. Possessed of sharp foreteeth and having eyes that resembled the stones called lapis lazuli, the cat called Lomasa, gentle eyeing the mouse, answered as follows: I am delighted with thee, O amiable one! Blessed be thou that wishest me to live!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बॆक्कु हीगॆ हेळलु तन्न उद्देशवन्नु चॆन्नागि अरितिद्द पलितनु अभिप्रायपूर्णवाद मत्तु हितवाद ई मातन्नाडितु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवमुक्तः पलितो मार्जारं वशमागतम्।  
@@ -1769,6 +2132,11 @@ Having said these words that were beneficial to both of them, that were fraught 
 <details><summary>Ganguli</summary>
 
 Do that, without hesitation, which thou thinkest to be of beneficial consequences.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नीनाडिद ई उदारतापूर्ण मातु निन्नंतह बुद्धिवंतनिगॆ हॊसतेनू अल्ल. नम्मिब्बर हितार्थवागि नानु याव मार्गवन्नु कंडुकॊंडिद्देनॆ अदन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1796,6 +2164,11 @@ Do that, without hesitation, which thou thinkest to be of beneficial consequence
 I am certainly in great distress. Thou art, if possible, in greater distress still. Let there be a compact between us without delay. I will do that which is opportune and necessary for the accomplishment of our business, O Puissant one! If thou rescuest me, the service will go for nothing I place myself in thy hands. I am devoted to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मुंगुसियिंद ननगॆ महा भयवागुत्तिदॆ. आदुदरिंद नानु निन्न जॊतॆगे ई बलॆयन्नु प्रवेशिसुत्तेनॆ. आदरॆ भो! नन्नन्नु नीनु कॊल्लबेड. जीवंतवागिरलु बिडु. एकॆंदरॆ जीवंतवागिद्दरॆ मात्र नानु निन्नन्नु रक्षिसलु समर्थनागुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं त्वानुप्रवेक्ष्यामि नकुलान्मे महद् भयम्।  
@@ -1821,6 +2194,11 @@ I am certainly in great distress. Thou art, if possible, in greater distress sti
 I shall wait upon and serve thee like a disciple.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि नीच गूबॆयू कूड नन्न प्राणगळ ग्राहकनागि निंतिद्दानॆ. इदरिंदलू नीनु नन्नन्नु उळिसु. सखा! नानु शपथमाडि निनगॆ हेळुत्तिद्देनॆ; नानु निन्न ई बंधनवन्नु कडिदु हाकुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उलूकाच्चैव मां रक्ष क्षुद्रः प्रार्थयते हि माम्।  
@@ -1844,6 +2222,11 @@ I shall wait upon and serve thee like a disciple.
 <details><summary>Ganguli</summary>
 
 I seek thy protection and shall always obey thy behests,' Thus addressed, the mouse Palita, addressing in return the cat who was completely under his control, said these words of grave import and high wisdom: 'Thou hast spoken most magnanimously. It could scarcely be unexpected from one like thee. Listen to me as I disclose the expedient I have hit upon for benefiting both of us. I will crouch myself beneath thy body. I am exceedingly frightened at the mongoose. Do thou save me. Kill me not. I am competent to rescue thee. Protect me also from the owl, for that wretch too wishes to seize me for his prey. I shall cut the noose that entangles thee. I swear by Truth, O friend!' Hearing these judicious words fraught with reason, Lomasa, filled with delight, cast his eyes upon Palita and applauded him with exclamations of welcome.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इलिय आ युक्तियुक्त अर्थपूर्ण सुसंगत मातन्नु केळि लोमशनु हर्षदिंद पलितनन्नु नोडि स्वागतिसि प्रशंसिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1873,6 +2256,11 @@ Having applauded Palita, the cat, disposed to friendliness, reflected for a mome
 "Bhishma continued, 'The mouse, having thus made the cat understand his own interests, trustfully crouched beneath his enemy's body. Possessed of learning, and thus assured by the cat, the mouse trustfully laid himself thus under the breast of the cat as if it were the lap of his father or mother. Beholding him thus ensconced within the body of the cat, the mongoose and the owl both became hopeless of seizing their prey. Indeed, seeing that close intimacy between the mouse and the cat, both Harita and Chandraka became alarmed and filled with wonder. Both of them had strength and intelligence. Clever in seizing their prey, though near, the mongoose and the owl felt unable to wean the mouse and the cat from that compact. Indeed, beholding the cat and the mouse make that covenant for accomplishing their mutual ends, the mongoose and the owl both left that spot and went away to their respective abodes. After this, the mouse Palita, conversant with the requirements of time and place, began, as he lay under the body of the cat, to cut strings of the noose slowly, waiting for the proper time to finish his work.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ पलितनन्नु प्रशंसिसि सौहार्दतॆयल्लिद्द धीर बॆक्कु चॆन्नागि योचिसि प्रीतनागि त्वरॆमाडि हीगॆ हेळितु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं सम्पूज्याथ पलितं मार्जारः सौहृदे स्थितः।  
@@ -1900,6 +2288,11 @@ Distressed by the strings that entangled him, the cat became impatient upon seei
 O slayer of foes, do thou cut these strings quickly. The hunter will soon come here.' Thus addressed by the cat who had become impatient, the mouse possessed of intelligence said these beneficial words fraught with his own good unto the cat who did not seem to possess much wisdom: 'Wait in silence, O amiable one! Expedition is not necessary. Drive all thy fears. We know the requirements of time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“बेगने बा. निनगॆ मंगळवागलि. नीनु नन्न प्राणसखनिगॆ समनागिरुवॆ. प्राज्ञ! निन्न प्रसाददिंद नानु बेगने जीवदिंद उळियबल्लॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शीघ्रमागच्छ भद्रं ते त्वं मे प्राणसमः सखा।  
@@ -1923,6 +2316,11 @@ O slayer of foes, do thou cut these strings quickly. The hunter will soon come h
 <details><summary>Ganguli</summary>
 
 We are not wasting time.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सखा! ई दशॆयल्लिरुव सेवकनाद नन्निंद निनगॆ आगबेकाद ऎल्ल कॆलसगळन्नू माडिसिकॊळ्ळबल्लॆ. ननगॆ आज्ञॆयन्नु नीडु. अवश्यवागि नानु अदन्नु नडॆसिकॊडुत्तेनॆ. नम्मिब्बरल्लि संधियु इरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1951,6 +2349,11 @@ We are not wasting time.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई संकटदिंद पाराद नंतर नानु नन्न ऎल्ल मित्र-बांधव गणगळॊंदिगॆ निनगॆ प्रियवाद मत्तु हितवाद ऎल्ल कार्यगळन्नू माडिकॊंडिरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मात् तु संकटान्मुक्तः समित्रगणबान्धवः।  
@@ -1970,6 +2373,13 @@ We are not wasting time.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सौम्य! ई विपत्तिनिंद पाराद नंतर नानू कूड निन्न हृदयदल्लि प्रीतियन्नुंटुमाडुत्तेनॆ. नीनु ननगॆ प्रियकरनु. अदक्कॆ नानू कूड प्रत्युपकारवन्नु माडुवंतागलि.” [^bmr_12_136_136_14]
+
+[^bmr_12_136_136_14]: प्रीतिकर्तुश्च सत्क्रियाम्।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2025,6 +2435,15 @@ We are not wasting time.
 When an act is begun at an improper time, it never becomes profitable when accomplished.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न स्वार्थद मातन्नु बॆक्कु स्वीकरिसुवंतॆ माडि आ इलियु बॆक्किन मेलॆ विश्वासवन्निट्टु तन्न उपायवन्नु कार्यगतगॊळिसितु. [^bmr_12_136_136_15] [^bmr_12_136_136_16]
+
+[^bmr_12_136_136_15]: गीता प्रॆस् नल्लि इदर मॊदलु ऒंदु अधिक श्लोकविदॆ: प्रत्युपकुर्वन् बह्वपि न भाति पूर्वोपकारिणा तुल्यः।   एकः करोति हि कृते निष्कारणमेव कुरुतेऽन्यः।।
+
+[^bmr_12_136_136_16]: प्रविवेश तु विश्रम्य क्रोडमस्य कृतागसः।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ग्राहयित्वा तु तं स्वार्थं मार्जारं मूषिकस्तथा।  
@@ -2051,6 +2470,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विद्वान् बॆक्किनिंद हीगॆ आश्वासितनाद इलियु तंदॆ-तायिय मडिलिनंतॆ आ बॆक्किन ऎदॆयमेलॆ निर्भयनागि मलगितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2081,6 +2505,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>Ganguli</summary>
 
 That act, on the other hand, which is begun at the proper time, always produces splendid fruits.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बॆक्किन अंगगळल्लि अडगिकॊंड इलियन्नु नोडि मुंगुसि मत्तु गूबॆ ऎरडू निराशगॊंडवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2179,6 +2608,13 @@ Therefore, do thou wait for the proper time.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृपते! बॆक्किन शरीरदल्लि अडगिकॊंड्द देशकालविदु कालाकांक्षी पलितनु मॆल्ल मॆल्लने बलॆय पाशगळन्नु कडिदुहाकिदनु. [^bmr_12_136_136_17]
+
+[^bmr_12_136_136_17]: गीता प्रॆस् नल्लि इदक्कॆ मॊदलु ई मूरु श्लोकगळिवॆ: तथैव तौ सुसंत्रस्तौ दृढमागततंद्रितौ।   दृष्ट्वा तयोः परां प्रीतिं विस्मयं परमं गतौ।।   बलिनौ मतिमंतौ च सुवृत्तौ चाप्युपासितौ।   अशक्तौ तु नयात्तस्मात्संप्रधर्षयितुं बलात्।।   कार्यार्थं कृतसंधी तौ दृष्ट्वा मार्जारमूषिकौ।   उलूकनकुलौ तूर्णं जग्मतुस्तौ स्वमालयम्।।   आदरॆ पुणॆय परिष्कृत संपुटदल्लि ई श्लोकगळु मुंदॆ बरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लीनः स तस्य गात्रेषु पलितो देशकालवित्।  
@@ -2206,6 +2642,11 @@ Therefore, do thou wait for the proper time.
 Do not be impatient, O friend!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ बंधनदिंद पीडितनागि बिडिसिकॊळ्ळुव अवसरदल्लिद्द बॆक्कु इलियु मॆल्ल मॆल्लने पाशगळन्नु कडियुत्तिरुवुदन्नु नोडितु. आग त्वरॆमाडदे पाशगळन्नु कडियुत्तिद्द इलि पलितनन्नु त्वरॆमाडलु प्रचोदिसुत्ता बॆक्कु हीगॆ हेळितु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ बन्धपरिक्लिष्टो मार्जारो वीक्ष्य मूषिकम्।  
@@ -2227,6 +2668,11 @@ Do not be impatient, O friend!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“सौम्य! नीनु एकॆ त्वरॆमाडुत्तिल्ल? निन्न कॆलसवु आयितॆंदु ईग नन्नन्नु अपमानिसुत्तिद्दीया? अमित्रघ्न! आ चंडालनु बरुव मॊदले ई पाशगळन्नु कत्तरिसु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2253,6 +2699,11 @@ Do not be impatient, O friend!
 When I shall see the hunter approach towards this spot armed with weapons, I shall cut the strings at that moment of fear to both of us. Freed then, thou wilt ascend the tree.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवसरल्लिद्द बॆक्किन ई मातन्नु केळि मतिमान् पलितनु अकृतप्रज्ञ आ बॆक्किगॆ तनगॆ हितकरवू लाभदायकवू आद ई मातन्नु हेळितु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तस्त्वरता तेन मतिमान् पलितोऽब्रवीत्।  
@@ -2272,6 +2723,11 @@ When I shall see the hunter approach towards this spot armed with weapons, I sha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“सौम्य! सुम्मनिरु. नीनु अवसर माडबारदु. गाबरिगॊळ्ळुवुदक्कॆ कारणवेनू इल्ल. नानु समयवन्नु चॆन्नागि बल्लॆ. सरियाद कालबंदाग नानु ऎंदू तप्पुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2296,6 +2752,11 @@ When I shall see the hunter approach towards this spot armed with weapons, I sha
 <details><summary>Ganguli</summary>
 
 At that time thou wilt not think of anything else save the safety of thy life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अकालदल्लि आरंभिसिद कार्यवु माडुववनिगॆ लाभदायकवागुवुदिल्ल मत्तु अदन्ने उपयुक्त समयदल्लि आरंभिसिदरॆ महा फलवु सिद्धिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2327,6 +2788,11 @@ Indeed, the cat, who had quickly and properly done his own part of the covenant,
 The person that does not protect himself after having made a covenant with a stronger individual, finds that covenant to be productive of injury instead of benefit. Nobody is anybody's friend; nobody is anybody's well-wisher; persons become friends or foes only from motives of interest. Interest enlists interest even as tame elephants catch wild individuals of their species. After, again, an act has been accomplished, the doer is scarcely regarded. For this reason, all acts should be so done that something may remain to be done. When I shall set thee free, thou wilt, afflicted by the fear of the hunter, fly away for thy life without ever thinking of seizing me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सखे! समयक्कॆ मॊदले नीनु ई बलॆयिंद विमुक्तनादरॆ ननगॆ निन्निंदले भयवु उत्पन्नवागबहुदु. आदुदरिंद इन्नू स्वल्प हॊत्तु प्रतीक्षॆयल्लिरु. एकॆ नीनु ई रीति अवसरमाडुत्तिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकाले विप्रमुक्तान्मे त्वत्त एव भयं भवेत्।  
@@ -2346,6 +2812,11 @@ The person that does not protect himself after having made a covenant with a str
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शस्त्रवन्नु हिडिदु चंडालनु बरुत्तिरुवुदन्नु नोडिद मत्तु ननगॆ निन्निंद भयवु कडिमॆयाद कूडले शीघ्रवागि नानु ई बंधनवन्नु कडिदु हाकुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2370,6 +2841,11 @@ The person that does not protect himself after having made a covenant with a str
 <details><summary>Ganguli</summary>
 
 Behold, all the strings of this net have been cut by me. Only one remains to be cut.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बिडुगडॆ हॊंदिद कूडले नीनु वृक्षवन्नेरुत्तीयॆ. निन्न जीवद रक्षणॆयल्लदे आग निनगॆ बेराव कार्यवन्नु माडुवुदू इरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2397,6 +2873,11 @@ Behold, all the strings of this net have been cut by me. Only one remains to be 
 I will cut that also with haste. Be comforted, O Lomasa!' While the mouse and the cat were thus talking with each other, both in serious danger, the night gradually wore away. A great fear, however, penetrated the heart of the cat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमश! भयदिंद नडुगि आक्रांतनागि नीनु ओडुवाग नानु बिलदल्लि नुसुळिकॊळ्ळुत्तेनॆ मत्तु नीनु मरद रॆंबॆगळन्नेरि कुळितुको!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भवत्यपक्रान्ते त्रस्ते भीते च लोमश।  
@@ -2416,6 +2897,11 @@ I will cut that also with haste. Be comforted, O Lomasa!' While the mouse and th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इलियु हीगॆ हेळलु वाक्यतत्त्वज्ञ मत्तु जीवितार्थी महामति बॆक्कु तनगॆ हितकरवाद मातन्नाडतॊडगितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2437,6 +2923,11 @@ I will cut that also with haste. Be comforted, O Lomasa!' While the mouse and th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न कॆलसवु बेगने आगबेकॆंदिद्द लोमशनु ऒळ्ळॆय विनयतॆयन्नु बळसि तडमाडुत्तिद्द इलिगॆ ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथात्मकृत्ये त्वरितः सम्यक् प्रश्रितमाचरन्।  
@@ -2456,6 +2947,11 @@ I will cut that also with haste. Be comforted, O Lomasa!' While the mouse and th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“साधु जनरु मित्रर कार्यगळन्नु अत्यंत प्रीति-प्रसन्नतॆगळिंद माडुत्तारॆ. निन्न हागॆ माडुवुदिल्ल. नानादरो त्वरॆमाडि निन्नन्नु संकटदिंद उळिसिद्दॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2483,6 +2979,11 @@ I will cut that also with haste. Be comforted, O Lomasa!' While the mouse and th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये ननगॆ हितवाद कार्यदल्लियू नीनु त्वरॆमाडबेकु. महाप्राज्ञ! नाविब्बरू सुरक्षितरागिरुवंतॆ प्रयत्नमाडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा हि त्वरमाणेन त्वया कार्यं हितं मम।  
@@ -2509,6 +3010,13 @@ I will cut that also with haste. Be comforted, O Lomasa!' While the mouse and th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा नम्म पूर्ववैरवन्नु स्मरिसिकॊंडु नीनु समय कळॆयुत्तिरुवॆयादरॆ निन्न ई दुष्कर्मदिंद नन्न आयस्सु क्षीणवागुत्तिरुवुदन्नु नोडु. [^bmr_12_136_136_18]
+
+[^bmr_12_136_136_18]: व्यक्तमायुःक्षयं तव।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा पूर्ववैरं त्वं स्मरन् कालं जिहीर्षसि।  
@@ -2528,6 +3036,11 @@ I will cut that also with haste. Be comforted, O Lomasa!' While the mouse and th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई मॊदलु अज्ञानदिंद निनगॆ अप्रियवादुदन्नु एनादरू नानु माडिदरॆ अदन्नु मनस्सिगॆ तॆगॆदुकॊळ्ळबारदु. अदन्नु क्षमिसि नन्न मेलॆ करुणॆतोरु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2554,6 +3067,11 @@ I will cut that also with haste. Be comforted, O Lomasa!' While the mouse and th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति मातनाडुत्तिद्द बॆक्किगॆ प्राज्ञ शास्त्रविदु बुद्धिसंमत इलियु ई श्रेष्ठ मातन्नाडितु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2586,6 +3104,11 @@ I will cut that also with haste. Be comforted, O Lomasa!' While the mouse and th
 When at last morning came, the Chandala, whose name was Parigha, appeared on the scene.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“बॆक्के! निन्न स्वार्थसिद्धियन्नु मनस्सिनल्लिट्टुकॊंडु एनॆल्ल नीनु हेळिदॆयो अदन्नु नानु केळिदॆ मत्तु नानू कूड नन्न ऒळितन्नु ऎदुरिट्टुकॊंडु एनॆल्ल हेळिदॆनो अदन्नु नीनू कूड चॆन्नागि अर्थमाडिकॊंडिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतं मे तव मार्जार स्वमर्थं परिगृह्णतः।  
@@ -2606,6 +3129,11 @@ When at last morning came, the Chandala, whose name was Parigha, appeared on the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भयगॊंडवनॊंदिगॆ मित्रनादवनु मत्तु स्वयं भयभीतनागि अवन मित्रनागिरुववनु – इवरिब्बर रक्षणॆयू आगबेकु. मत्तु हाविन हॆडॆय मुंदॆ कैयाडिसि अदन्नु आटवाडिसुवंतॆ इब्बर कार्यवन्नू सुरक्षितवागिद्दुकॊंडे माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यन्मित्रं भीतवत्साध्यं यन्मित्रं भयसंहितम्।  
@@ -2625,6 +3153,11 @@ When at last morning came, the Chandala, whose name was Parigha, appeared on the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बलशालियॊंदिगॆ संधिमाडिकॊंडु यारु तन्न रक्षणॆय कुरितु योचिसुवुदिल्लवो अवन आ संबंधवु अपथ्य आहारवन्नु सेविसिदंतॆ हितकरवागिरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2653,6 +3186,15 @@ When at last morning came, the Chandala, whose name was Parigha, appeared on the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यारू यार मित्रनू अल्ल मत्तु यारू यार असुहृदयनू अल्ल. साकिद आनॆयन्नु बळसि काडानॆयन्नु बंधिसुवंतॆ अर्थदिंदले अर्थवन्नु साधिसुत्तारॆ. [^bmr_12_136_136_19] [^bmr_12_136_136_20]
+
+[^bmr_12_136_136_19]: न कश्चित्कस्यचिन्मित्रं न कश्चित्कस्यचिद्रिपुः।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+
+[^bmr_12_136_136_20]: गीता प्रॆस् नल्लि इदक्कॆ मॊदलु ई श्लोकार्धविदॆ: अर्थतस्तु निबद्ध्यंते मित्राणि रिपवस्तथा।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कश्चित् कस्यचिन्मित्रं न कश्चित् कस्यचिद् रिपुः।  
@@ -2680,6 +3222,11 @@ When at last morning came, the Chandala, whose name was Parigha, appeared on the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कार्यवु मुगिद मेलॆ आ कार्यवन्नु माडिदवनन्नु यारू तिरुगि नोडुवुदिल्ल. आदुदरिंद ऎल्ल कार्यगळन्नू स्वल्प उळिसिये माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च कश्चित् कृते कार्ये कर्तारं समवेक्षते ॥ १११ ॥  
@@ -2706,6 +3253,11 @@ When at last morning came, the Chandala, whose name was Parigha, appeared on the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+चंडालनु बंद समयदल्लि नीनु अवन भयदिंद पीडितनागि ओडि होगुत्तीयॆ. आग नीनु नन्नन्नु हिडियलु शक्यनागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्‌ कालेऽपि च भवान् दिवाकीर्तिभयार्दितः ॥ ११२ ॥  
@@ -2731,6 +3283,11 @@ When at last morning came, the Chandala, whose name was Parigha, appeared on the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु अनेक तंतुगळन्नु कडिदुहाकिद्देनॆ. ऒंदे ऒंदु तंतुवन्नु बिट्टिद्देनॆ. अदन्नू कूड शीघ्रदल्लिये तुंडरिसुत्तेनॆ. आदुदरिंद लोमश! नीनु शांतियिंदिरु. गाबरिपडबेड.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2761,6 +3318,11 @@ When at last morning came, the Chandala, whose name was Parigha, appeared on the
 <details><summary>Ganguli</summary>
 
 His visage was frightful. His hair was black and tawny. His hips were very, large and his aspect was very fierce.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आपत्तिनल्लि सिलुकिद्द अवरिब्बर नडुवॆ संवादवु नडॆयुत्तिरलु आ रात्रियु कळॆयितु. आग लोमशनन्नु भयवु आवरिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2796,6 +3358,15 @@ His visage was frightful. His hair was black and tawny. His hips were very, larg
 Of a large mouth that extended from car to car, and exceedingly filthy, his ears were very long.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर प्रभात समयदल्लि परिघ ऎंब हॆसरिन चंडालनु शस्त्रगळन्नु हिडिदु काणिसिकॊंडनु. अवनु विकाररूपियू, कप्पु-हळदी वर्णदवनू, विशाल नितंबवुळ्ळवनू, बोळुमंडॆयवनू, क्रूरियू आगिद्दनु. नायिगळु अवनन्नु सुत्तुवरॆदु बरुत्तिद्दवु.  गूटदंतह किविगळिद्द, दॊड्ड तलॆय, बिळी मंडॆय अवनु घोरनागि काणुत्तिद्दनु. [^bmr_12_136_136_21] [^bmr_12_136_136_22]
+
+[^bmr_12_136_136_21]: स्थूलस्फिग् विकृतो ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+
+[^bmr_12_136_136_22]: मलिनो ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रभातसमये विकृतः कृष्णपिङ्गल ॥ ११५ ॥  
@@ -2825,6 +3396,11 @@ Of a large mouth that extended from car to car, and exceedingly filthy, his ears
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यमदूतनंतिद्द अवनन्नु नोडि बॆक्किन चित्तवु भयदिंद व्याकुलगॊंडितु. भीतनागि अदु पलितनिगॆ हेळिदनु: “ईग एनु माडुवॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2857,6 +3433,13 @@ Of a large mouth that extended from car to car, and exceedingly filthy, his ears
 Armed with weapons and accompanied by a pack of dogs, the grim-looking man appeared on the scene.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+घोरवागि काणुत्तिद्द अवनन्नु नोडि हॆदरिद मुंगुसि-गूबॆगळू कूड क्षणदल्लिये निराशरागि हॊरटुहोदवु. [^bmr_12_136_136_23]
+
+[^bmr_12_136_136_23]: घोरसंकुलं ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तावपि संत्रस्तौ तं दृष्ट्‌वा घोरसंकुलम् ॥ ११८ ॥  
@@ -2882,6 +3465,11 @@ Armed with weapons and accompanied by a pack of dogs, the grim-looking man appea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बलशालिगळू मतिमंतरू आगिद्द आ मुंगुसि-गूबॆगळॆरडू ऒट्टागि इलियन्नु आक्रमणिसलु अल्लिगॆ बंदिद्दवु. आदरॆ इलिय उत्तम उपायदिंद बलवन्नुपयोगिसि अदन्नु आक्रमणिसलु अवरिगॆ शक्यवागलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2912,6 +3500,11 @@ Armed with weapons and accompanied by a pack of dogs, the grim-looking man appea
 <details><summary>Ganguli</summary>
 
 Beholding the individual who resembled a messenger of Yama, the cat became filled with fear.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कार्यसिद्धिगागि बॆक्कु-इलिगळॆरडू संधियन्नु माडिकॊंडिद्दुदन्नु नोडि गूबॆ मत्तु मुंगुसिगळु तक्षणवे तम्म तम्म मनॆगळिगॆ तॆरळिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2945,6 +3538,15 @@ Beholding the individual who resembled a messenger of Yama, the cat became fille
 <details><summary>Ganguli</summary>
 
 Penetrated with fright, he addressed Palita and said, 'What shalt thou do now?' The mouse very quickly cut the remaining string that held fast the cat. Freed from the noose, the cat ran with speed and got upon the banian. Palita also, freed from that situation of danger and from the presence of a terrible foe, quickly fled and entered his hole. Lomasa meanwhile had climbed the high tree. The hunter, seeing everything, took tip his net. His hopes frustrated, he also quickly left that spot.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग इलियु बॆक्किन बलॆय तंतुवन्नु तुंडुमाडितु. विमुक्तनाद बॆक्कु कूडले ओडिहोगि मरवन्नेरितु.
+
+घोर शत्रुवाद बॆक्किन भयदिंदलू मुक्तनाद पलितनु बिलवन्नु हॊक्कितु. लोमशनु रॆंबॆयन्नेरिदनु. [^bmr_12_136_136_24]
+
+[^bmr_12_136_136_24]: लेभे ऎंब पाठांतरविदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2983,6 +3585,11 @@ Penetrated with fright, he addressed Palita and said, 'What shalt thou do now?' 
 Indeed, O bull of Bharata's race, the Chandala returned to his abode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! चंडालनु आ बलॆयन्नु मेलॆ कॆळगॆ माडि ऎल्लकडॆ नोडि, हताशनागि क्षणदल्लिये आ प्रदेशदिंद हॊरटु स्वभवनक्कॆ तॆरळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उन्माथमप्यथादाय चाण्डालो वीक्ष्य सर्वशः ॥ १२३ ॥  
@@ -3019,6 +3626,12 @@ Liberated from that great peril, and having obtained back his life which is so v
 Like disciples worshipping their preceptor, all the friends I have, all my relatives and kinsmen, will honour and worship thee. I myself too shall worship thee with all thy friends and kinsmen. What grateful person is there that will not worship the giver of his life?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ भयदिंद मुक्तनाद मत्तु दुर्लभवाद
+जीवितवन्नु पडॆदुकॊंड लोमशनु मरद मेलिनिंदले बिलदल्लिद्द इलिगॆ हेळितु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्माद् भयान्मुक्तो दुर्लभं प्राप्य जीवितम्।  
@@ -3038,6 +3651,11 @@ Like disciples worshipping their preceptor, all the friends I have, all my relat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नन्नॊडनॆ मातनाडदॆये नीनु एकॆ ऒम्मिंदॊम्मॆले हारि बिलवन्नु सेरिकॊंडुबिट्टॆ? नानादरो निनगॆ अत्यंत कृतज्ञनागिद्देनॆ. नानू कूड निनगॆ कल्याणवादुदन्ने माडिद्देनॆ. निनगॆ नन्न मेलॆ स्वल्पवू शंकॆयिल्ल ताने?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3064,6 +3682,11 @@ Like disciples worshipping their preceptor, all the friends I have, all my relat
 Be thou the lord of both my body and home.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आपत्तिन समयदल्लि नीनु नन्न मेलॆ विश्वासवन्निट्टु ननगॆ जीवितवन्नु कॊट्टॆ. मित्रत्वद सुखवन्नु पडॆयुव ई समयदल्लि नीनु नन्न बळि एकॆ बरुत्तिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गत्वा च मम विश्वासं दत्त्वा च मम जीवितम्।  
@@ -3083,6 +3706,11 @@ Be thou the lord of both my body and home.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलु मित्रनागि नंतर बदलुव दुर्मतिगॆ आपत्तिन समयदल्लि अवनिगॆ आ मित्ररु दॊरॆयुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3109,6 +3737,13 @@ Be thou the lord of both my body and home.
 Be thou the disposer of all my wealth and possessions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सखा! नीनु निन्न शक्त्यानुसार ननगॆ उपकारवन्नु माडिदॆ मत्तु नानु निन्न मित्रनागिबिट्टिद्देनॆ. आदुदरिंद नन्नॊडनॆ इद्दुकॊंडु नीनु ई मैत्रिय सुखवन्नु अनुभविसबेकु. [^bmr_12_136_136_25]
+
+[^bmr_12_136_136_25]: सत्कृतोऽहं ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्कृतोऽहं त्वया मित्र सामर्थ्यादात्मनः सखे।  
@@ -3128,6 +3763,11 @@ Be thou the disposer of all my wealth and possessions.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ननगिरुव ऎल्ल मित्ररू मत्तु बांधवरॆल्लरू निन्नन्नु प्रिय गुरुवन्नु शिष्यरंतॆ पूजिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3154,6 +3794,11 @@ Be thou the disposer of all my wealth and possessions.
 Be thou my honoured counsellor and do thou rule me like a father.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानू कूड मित्र-बांधव गणगळॊंदिगॆ निन्नन्नु पूजिसुत्तेनॆ. कृतज्ञनाद यारु ताने जीवितवन्नु नीडिदवनन्नु पूजिसुवुदिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं च पूजयिष्ये त्वां समित्रगणबान्धवम्।  
@@ -3173,6 +3818,11 @@ Be thou my honoured counsellor and do thou rule me like a father.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु नन्न शरीरद, गृहद, स्वत्तुगळ मत्तु ऎल्लवुगळ ईश्वरनागु. नीनु नन्न अनुशासकनू आगु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3197,6 +3847,11 @@ Be thou my honoured counsellor and do thou rule me like a father.
 <details><summary>Ganguli</summary>
 
 I swear by my life that thou hast no fear from us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्राज्ञ! नीनु नन्न अमात्यनागु. तंदॆयंतॆये नीनु ननगॆ उपदेशवन्नु नीडु. नानु नन्न जीवद मेलॆ आणॆयन्निट्टु हेळुत्तिद्देनॆ – निनगॆ नम्मिंद याव रीतिय भयवू इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3224,6 +3879,13 @@ I swear by my life that thou hast no fear from us.
 In intelligence thou art Usanas himself. By the power of thy understanding thou hast conquered us. Possessed of the strength of policy, thou hast given us our life.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बुद्धियल्लि नीनु साक्षात् शुक्राचार्यनंतिद्दीयॆ. बलदल्लि नीनु नन्नन्नू मीरिसिद्दीयॆ. निन्नल्लि मंत्रित्वद बलविदॆ. निन्नल्लि जयवू इदॆ.” [^bmr_12_136_136_26]
+
+[^bmr_12_136_136_26]: दत्वा जीवितमद्य मे।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बुद्ध्या त्वमुशना साक्षाद् बलेनाधिकृता वयम्।  
@@ -3249,6 +3911,11 @@ In intelligence thou art Usanas himself. By the power of thy understanding thou 
 Addressed in such soothing words by the cat, the mouse, conversant with all that is productive of the highest good, replied in these sweet words that were beneficial to himself: 'I have heard, O Lomasa, all that thou hast said.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति बॆक्कु परम सांत्वनद मातन्नाडलु परमार्थज्ञ इलियु मधुरवाणियल्लि तनगॆ हितवाद ई मातन्नाडितु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः परां शान्तिं मार्जारेण स मूषिकः।  
@@ -3269,6 +3936,11 @@ Addressed in such soothing words by the cat, the mouse, conversant with all that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“लोमश! नीनु हेळिदुदॆल्लवन्नू नानु केळिदॆ. ईग नन्न बुद्धिगॆ एनु हॊळॆयुत्तिदॆयो अदन्नु हेळुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद् भवानाह तत् सर्वं मया ते लोमश श्रुतम्।  
@@ -3288,6 +3960,11 @@ Addressed in such soothing words by the cat, the mouse, conversant with all that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मित्ररन्नु अर्थमाडिकॊळ्ळबेकु. मत्तु शत्रुगळन्नू तिळिदुकॊल्लबेकु. ई लोकदल्लि इदु सूक्ष्मवादुदु ऎंदु प्राज्ञर अभिप्रायविदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3316,6 +3993,13 @@ Listen now as I say what appears to me. Friends should be well examined. Foes al
 He who regards his own interests ensured as long as another person lives and thinks them endangered when that other person will cease to live, takes that other person for a friend and considers him so as long as those interests of his are not clashed against. There is no condition that deserves permanently the name either of friendship or hostility. Both friends and foes arise from considerations of interest and gain. Friendship becomes changed into enmity in the course of time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मित्ररु शत्रुगळागबहुदु मत्तु शत्रुगळु मित्ररागबहुदु. आदरॆ शांतिय समयदल्लि रागलोभवशराद अवरन्नु तिळिदुकॊळ्ळुवुदु कष्टवागुत्तदॆ. [^bmr_12_136_136_27]
+
+[^bmr_12_136_136_27]: संधितास्ते ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शत्रुरूपा हि सुहृदो मित्ररूपाश्च शत्रवः।  
@@ -3341,6 +4025,11 @@ He who regards his own interests ensured as long as another person lives and thi
 A foe also becomes a friend.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हुट्टिनिंद यारू शत्रुवॆंदागली अथवा मित्रनॆंदागली इरुवुदिल्ल. सामर्थ्ययोगदिंद मित्ररागुत्तारॆ मत्तु शत्रुगळू आगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्ति जातु रिपुर्नाम मित्रं नाम न विद्यते।  
@@ -3360,6 +4049,13 @@ A foe also becomes a friend.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारु मत्तॊब्बनु जीविसिरुववरॆगॆ तन्न स्वार्थवन्नु नोडिकॊंडु जीविसुत्तानो अवनु अवन मित्रनागिरुत्तानॆ. अदु व्यत्यासवादकूडले आ मैत्रियु अळिदुहोगुत्तदॆ. [^bmr_12_136_136_28]
+
+[^bmr_12_136_136_28]: पश्येत् पीडां न जीवति।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3390,6 +4086,11 @@ A foe also becomes a friend.
 <details><summary>Ganguli</summary>
 
 Self-interest is very powerful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मैत्रियु स्थिरवादुदल्ल. शत्रुत्ववू कूड सदा स्थिरवागिरुवंथहुदल्ल. स्वार्थद संबंधदिंद मित्ररु मत्तु शत्रुगळागुत्तिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3425,6 +4126,11 @@ He who reposes blind trust on friends and always behaves with mistrust towards f
 O thou that art possessed of great wisdom, his escape is very difficult who immediately after he is freed from danger seeks the means of his enemy's happiness. Thou camest down from the tree-top to this very spot. Thou couldst not, from levity of understanding, ascertain that a net had been spread here. A person, possessed of levity of understanding, fails to protect his own self. How can he protect others? Such a person, without doubt, ruins all his acts. Thou tellest me in sweet words that I am very dear to thee. Hear me, however, O friend, the reasons that exist on my side. One becomes dear from an adequate cause. One becomes a foe from an adequate cause. This whole world of creatures is moved by the desire of gain (in some form or other). One never becomes dear to another (without cause). The friendship between two uterine brothers, the love between husband and wife, depends upon interest. I do not know any kind of affection between any persons that does not rest upon some motive of self-interest. If, as is sometimes seen, uterine brothers or husband and wife having quarrelled reunite together from a natural affection, such a thing is not to be seen in persons unconnected with one another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालपर्यायदिंदागि कॆलवॊम्मॆ मित्रुवु शत्रुवागुत्तानॆ मत्तु शत्रुवू मित्रनागुत्तानॆ. एकॆंदरॆ स्वार्थवु बलवत्तरवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मित्रं च शत्रुतामेति कस्मिंश्चित् कालपर्यये।  
@@ -3449,6 +4155,15 @@ O thou that art possessed of great wisdom, his escape is very difficult who imme
 <details><summary>Ganguli</summary>
 
 One becomes dear for one's liberality.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्थयुक्तियन्नु तिळियदे केवल मित्ररल्लि विश्वासवन्निडुव मत्तु केवल शत्रुगळल्लि विश्वासविडदे इरुववन जीवनवु चंचलवागिरुत्तदॆ.
+
+अर्थयुक्तियन्नु तिळिदुकॊळ्ळदे यारु मित्ररल्लियागली शत्रुविनल्लियागली केवल शुभ विचारवन्ने इट्टुकॊंडिरुत्तानो अवन बुद्धियू चंचलवागिरुत्तदॆ. [^bmr_12_136_136_29]
+
+[^bmr_12_136_136_29]: ई ऎरडु श्लोकगळ पाठांतरवु ई रीतियिदॆ: यो विश्वसिति मित्रेषु न विश्वसिति शत्रुषु।   अर्थयुक्तिमविज्ञाय यः प्रीतौ कुरुते मनः।।   मित्रो वा यदि वा शत्रौ तस्यापि चलिता मतिः।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3477,6 +4192,11 @@ One becomes dear for one's liberality.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विश्वासपात्रनल्लदवनल्लि ऎंदू विश्वासवन्निडबारदु. मत्तु विश्वासपात्रनादवनल्लियू अधिकवागि विश्वासवन्निडबारदु. एकॆंदरॆ विश्वासदिंद उत्पन्नवागुव भयवु मूलवन्ने कडिदुहाकुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3507,6 +4227,11 @@ One becomes dear for one's liberality.
 <details><summary>Ganguli</summary>
 
 Another becomes dear for his sweet words.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆ-तायि, पुत्र, माव, अळिय मॊदलाद संबंधगळु मत्तु बंदु-बांधवरु इवरॆल्लरल्लि स्वार्थद संबंधदिंदले स्नेहवुंटागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3540,6 +4265,11 @@ Another becomes dear for his sweet words.
 A third becomes so in consequence of his religious acts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पतितनागिद्दरॆ तम्म प्रिय पुत्रनन्नू तंदॆ-तायिगळु त्यजिसुत्तारॆ. ऎल्लरू तम्म तम्म रक्षणॆयन्ने माडिकॊळ्ळलु बयसुत्तारॆ. नोडु. स्वार्थवे ई जगत्तिन सारवॆन्नबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रं हि मातापितरौ त्यजतः पतितं प्रियम् ॥ १४६ ॥  
@@ -3565,6 +4295,11 @@ A third becomes so in consequence of his religious acts.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बंधनदिंद बिडुगडॆ हॊंदिद नंतर नीनु एकॆ हीगॆ उपकारक्कॆ प्रत्युपकारवन्नु माडलु हॊरटिरुवॆ? नाविब्बरू परस्परर उपकारक्कॆ प्रतीकारवन्नु माडियागिदॆ. आदरू एकॆ ईग ननगॆ सुखवन्नुंटुमाडुवुदक्कॆ अवकाशवन्नु हुडुकुत्तिरुवॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3597,6 +4332,11 @@ A third becomes so in consequence of his religious acts.
 Generally, a person becomes dear for the purpose he serves.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु इदे स्थळदल्लि न्यग्रोध वृक्षदिंद इळिदु, मॊदले हासिद्द बलॆयल्लि, चपलतॆय कारणदिंद अदर कुरितु ध्यानवन्निडदे अदरल्लि सिक्किकॊंडॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन् निलय एव त्वं न्यग्रोधादवतारितः ॥ १४८ ॥  
@@ -3622,6 +4362,11 @@ Generally, a person becomes dear for the purpose he serves.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चपलनादवनु तनगॆ ऒळ्ळॆयदागुवुदन्ने माडदिरुवाग इन्नॊब्बनिगॆ हेगॆ ताने ऒळितन्नु माडुत्तानॆ? आदुदरिंद चपलनादवनु सर्वकार्यगळन्नू नाशगॊळिसुत्तानॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3655,6 +4400,11 @@ Generally, a person becomes dear for the purpose he serves.
 The affection between us arose from a sufficient cause.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ननगॆ नीनु अत्यंत प्रियनागिद्दीयॆ” ऎंदु नीनु हेळुत्तिरुवुदू नीनु माडुत्तिरुव मोडि. इदु हेगॆंदु विस्तारवागि नन्निंद केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रवीषि मधुरं यच्च प्रियो मेऽद्य भवानिति ॥ १५० ॥  
@@ -3684,6 +4434,13 @@ The affection between us arose from a sufficient cause.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कारणदिंदले प्रीतिपात्रनागुत्तानॆ मत्तु कारणदिंदले द्वेषवुंटागुत्तदॆ. ई जीव-जगत्तु स्वार्थदिंदले नडॆयुत्तदॆ. यारू यार प्रियनू अल्ल.
+
+सहोदरर नडुविन सख्य, मत्तु पति-पत्नियर परस्पर प्रेम इवू कूड स्वार्थवशवे आगिवॆ. ई जगत्तिनल्लि यार प्रीतियन्नू निष्कारणवॆंदु यारू तिळिदुकॊळ्ळुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3717,6 +4474,11 @@ The affection between us arose from a sufficient cause.
 That cause exists no longer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कारणांतरदिंद सहोदरनु अथवा पत्नियु कुपितरागबहुदु. आदरू अवरु स्वभावतः परस्पररल्लि प्रीतिमाडुवंतॆ इतररु अवरॊडनॆ प्रीतिमाडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यपि भ्रातरः क्रुद्धा भार्या वा कारणान्तरे ॥ १५३ ॥  
@@ -3748,6 +4510,11 @@ That cause exists no longer.
 On the other hand, from adequate reason, that affection between us has come to an end. What is that reason, I ask, for which I have become so dear to thee, besides thy desire of making me thy prey? Thou shouldst know that I am not forgetful of this. Time spoils reasons. Thou seekest thy own interests. Others, however, Possessed of wisdom, understand their own interests. The world rests upon the example of the wise. Thou shouldst not address such words to a person possessed of learning and competent to understand his own interests. Thou art powerful. The reason of this affection that thou showest for me now is ill-timed. Guided, however, by my own interests, I myself am firm in peace and war that are themselves very unstable. The circumstances under which peace is to be made or war declared are changed as quickly as the clouds change their form. This very day thou wert my foe. This very day, again, thou wert my friend. This very day thou hast once more become my enemy. Behold the levity of the considerations that move living creatures. There was friendship between us as long as there was reason for its existence. That reason, dependant upon time, has passed away.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॊडुवुदरिंद प्रियरागुत्तारॆ. प्रीतिय मातन्नाडुवुदरिंद प्रियरागुत्तारॆ. अन्यरु कार्यसिद्धिगागि मंत्रहोमजपगळिंद जनरन्नु प्रीतिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रियो भवति दानेन प्रियवादेन चापरः ॥ १५४ ॥  
@@ -3773,6 +4540,11 @@ On the other hand, from adequate reason, that affection between us has come to a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदो कारणदिंद उत्पन्नवाद प्रीतियु आ कारणवु मुगिद नंतर इरुवुदिल्ल. आ कारणद स्थाननष्टवादॊडनॆये अदरिंदागि माडिद प्रीतियू कूड स्वतः निवृत्तवागिबिडुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3803,6 +4575,11 @@ On the other hand, from adequate reason, that affection between us has come to a
 <details><summary>Ganguli</summary>
 
 Without it, that friendship also has passed away. Thou art by nature my foe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नु नन्नन्नु आहारवन्नागि तिन्नुवुदर हॊरतागि बेरॆ याव कारणवु उळिदुकॊंडिदॆयॆंदु नानु निनगॆ नन्न मेलॆ प्रीतियिंदॆयॆंदु तिळिदुकॊळ्ळलि? ईग निन्नल्लिरुव स्वार्थवन्नु नानु चॆन्नागि तिळिदुकॊंडिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3839,6 +4616,15 @@ From circumstances thou becomest my friend. That state of things has passed away
 Thoroughly conversant as I am with the dictates of policy that have been thus laid down, tell me, why I should enter today, for thy sake, the net that is spread for me. Through thy power I was freed from a great danger. Through my power thou hast been freed from a similar danger. Each of us has served the other. There is no need of uniting ourselves again in friendly intercourse. O amiable one, the object thou hadst hath been accomplished. The object I had has also been accomplished. Thou hast now no use for me except to make me your meal. I am thy food. Thou art the eater. I am weak. Thou art strong. There cannot be a friendly union between us when we are situated so unequally. I understand thy wisdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालवु कारणद स्वरूपवन्नु बदलायिसुत्तदॆ. मत्तु स्वार्थवु आ कालद अनुसरणॆयन्नु माडुत्तिरुत्तदॆ. प्राज्ञरु आ स्वार्थवन्नु अर्थमाडिकॊळ्ळुत्तारॆ मत्तु लोकवु प्राज्ञरन्नु अनुसरिसुत्तदॆ.
+
+प्राज्ञनाद नानु निन्न ई स्वार्थवन्नु चॆन्नागि तिळिदुकॊंडिद्देनॆ. आदुदरिंद नीनु नन्नल्लि इंतह मातुगळन्नाडबारदु. कष्टदल्लि सिलुकिकॊंडिरदे इद्दरू अकालदल्लि नीनु नन्न मेलॆ तोरिसुव ई प्रीतिगॆ स्वार्थवे कारणवु. [^bmr_12_136_136_30]
+
+[^bmr_12_136_136_30]: अकाले हि समर्थस्य ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालो हेतुं विकुरुते स्वार्थस्तमनुवर्तते ॥ १५७ ॥  
@@ -3868,6 +4654,11 @@ Thoroughly conversant as I am with the dictates of policy that have been thus la
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नानू कूड नन्न स्वार्थ्यदिंद विचलितनागुवुदिल्ल. संधि मत्तु विग्रहगळ विषयदल्लि नन्न विचारवु सुनिश्चितवागिदॆ. मित्रता मत्तु शत्रुत्वद रूपगळु मोडगळंतॆ क्षण क्षणक्कू बदलागुत्तिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकाले हि समर्थस्य स्नेहहेतुरयं तव।  
@@ -3888,6 +4679,11 @@ Thoroughly conversant as I am with the dictates of policy that have been thus la
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंदे नीनु नन्न शत्रुवागिद्दु पुनः इंदे नन्न मित्रनू आगबल्लॆ. मत्तु अदर नंतर इंदे पुनः नन्न शत्रुवू आगबल्लॆ. ई स्वार्थ्यद संबंधवु ऎष्टु चंचल ऎन्नुवुदन्नु नोडु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3919,6 +4715,11 @@ Thoroughly conversant as I am with the dictates of policy that have been thus la
 <details><summary>Ganguli</summary>
 
 Having been rescued from the net, thou applaudest me so that thou mayst succeed in easily making a meal of me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलु उपयुक्त कारणविद्दाग नम्मिब्बर नडुवॆ मैत्रियुंटागित्तु. आदरॆ कालवु उपस्थित गॊळिसिद्द आ कारणवु निवृत्तवादुदर जॊतॆगॆ नम्म मैत्रियू हॊरटु होयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3954,6 +4755,13 @@ Thou wert entangled in the net for the sake of food. Thou hast been freed from i
 I shall not, therefore, unite with thee in friendship. The reason no longer exists for such a union. If, indeed, thou dost not forget my good offices, think of what will be beneficial to me and be comfortable. What person is there possessed of any wisdom that will place himself under the power of a foe that is not distinguished for righteousness, that is in pangs of hunger, and that is on the look-out for a prey? Be happy then, I will presently leave thee. I am filled with alarm even if I behold thee from a distance. I shall not mingle with thee, cease in thy attempts, O Lomasa! If thou thinkest that I have done thee a service, follow then the dictates of friendship when I may happen to rove trustfully or heedlessly. Even that will be gratitude in thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न अत्यंत शत्रुवागिद्द नीनु विशेष प्रयोजनद कारणदिंद नन्न मित्रनागिद्दॆ. आ प्रयोजनवु सिद्धियाद नंतर निन्न प्रकृतियु पुनः सहज शत्रुभाववन्ने हॊंदिदॆ. [^bmr_12_136_136_31]
+
+[^bmr_12_136_136_31]: त्वं हि मे जातितः शत्रुः ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं हि मे जातितः शत्रुः सामर्थ्यान्मित्रतां गतः ॥ १६२ ॥  
@@ -3979,6 +4787,11 @@ I shall not, therefore, unite with thee in friendship. The reason no longer exis
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लदिद्दरॆ शास्त्रगळन्नु तत्त्वतः तिळिदुकॊंडिद्द नानु हेगॆ ताने निन्नॊडनॆ बलॆयन्नु प्रवेशिसुत्तिद्दॆ? नीने ननगॆ हेळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4006,6 +4819,11 @@ I shall not, therefore, unite with thee in friendship. The reason no longer exis
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न वीर्यदिंद नानु विमुक्तनागिद्देनॆ. नन्न वीर्यदिंद नीनू मुक्तनागिद्दीयॆ. अन्योन्यरिगॆ अनुग्रह माडि मुगिदमेलॆ मत्तॆ ऒंदागुवुदु बेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वद्‌वीर्येण प्रमुक्तोऽहं मद्‌वीर्येण तथा भवान् ॥ १६४ ॥  
@@ -4031,6 +4849,11 @@ I shall not, therefore, unite with thee in friendship. The reason no longer exis
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सौम्य! इंदु नीनु कृतार्थनागिद्दीयॆ. मत्तु नन्न उद्देशवू कूड सिद्धियायितु. आदुदरिंद नन्नन्नु तिन्नुवुदर हॊरतागि बेरॆ याव प्रयोजनवू निनगॆ ईग सिद्धियागुवंथहुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4063,6 +4886,11 @@ I shall not, therefore, unite with thee in friendship. The reason no longer exis
 A residence near a person possessed of strength and power is never applauded, even if the danger that existed be regarded to have passed away.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु अन्न मत्तु तिन्नुववनु नीनु. नानु दुर्बल मत्तु नीनु बलशालि. बलदल्लि व्यत्यासविरुव नम्मिब्बर नडुवॆ संधियु युक्तवादुदु ऎंदु अनिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमन्नं भवान् भोक्ता दुर्बलोऽहं भवान् बली ॥ १६६ ॥  
@@ -4088,6 +4916,11 @@ A residence near a person possessed of strength and power is never applauded, ev
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु निन्न विचारवन्नु तिळिदुकॊंडुबिट्टिद्देनॆ. निश्चयवागियू नीनु बलॆयिंद तप्पिसिकॊंड नंतरदिंद निनगॆ सहजवाद उपाय मत्तु प्रयत्नगळिंद आहारवन्नु हुडुकुत्तिद्दीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4116,6 +4949,11 @@ A residence near a person possessed of strength and power is never applauded, ev
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आहारवन्नु हुडुकुत्तिरुवागले नीनु आ बलॆयल्लि सिक्किहाकिकॊंडिद्दॆ मत्तु अदरिंद बिडुगडॆ हॊंदि ईग इन्नू हसिवॆयिंद पीडितनागिद्दीयॆ. निश्चयवागियू ईग निन्न शास्त्रीय बुद्धियन्नु उपयोगिसि नन्नन्नु तिंदुबिडुत्तीयॆ. निनगॆ हसिवॆयागिदॆ मत्तु इदु निन्न भोजनद समयवॆंदु ननगॆ गॊत्तिदॆ. आदुदरिंद पुनः नन्नॊंदिगॆ संधिमाडिकॊंडु निनगागि भोजनवन्नु हुडुकुत्तिद्दीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4146,6 +4984,11 @@ A residence near a person possessed of strength and power is never applauded, ev
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सखे! निन्न हॆंडति-मक्कळॊंदिगॆ नन्न शुश्रूषॆमाडुवॆयॆंदु एनु नीनु हेळुत्तिरुवॆयो अदु नन्न योगदल्लिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4178,6 +5021,11 @@ A residence near a person possessed of strength and power is never applauded, ev
 I should always stand in fear of one more powerful than myself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्नल्लि प्रीतियन्निट्टिरुव निन्न प्रिय पत्नि मत्तु मक्कळु निन्नॊंदिगॆ नन्नन्नु नोडि हर्षितरागि नन्नन्नु तिन्नदे हेगॆ इरुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया मां सहितं दृष्ट्वा प्रिया भार्या सुताश्च ते॥१७१॥  
@@ -4203,6 +5051,11 @@ I should always stand in fear of one more powerful than myself.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ईग नानु निन्नॊंदिगॆ बरुवुदिल्ल. नम्मिब्बर समागमद उद्देशवु पूर्तियागि होयितु. ऒंदुवेळॆ निनगॆ नन्न शुभ कर्मद स्मरणॆयिद्दरॆ नीनु स्वयं स्वस्थनागिद्दुकॊंडु नन्न कल्याणद कुरितू चिंतनॆयन्नु माडु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4235,6 +5088,11 @@ I should always stand in fear of one more powerful than myself.
 If thou dost not seek thy own interests (of the kind indicated), tell me then what is there that I should do for thee. I shall certainly give thee everything except my life. For protecting one's own self one should give up one's very children, and kingdom, and jewels, and wealth. One should sacrifice one's all for protecting one's own self. If a person lives he can recover all the affluence that he may have to give unto foes for protecting his life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुष्टनागिरुव, कष्टदल्लि सिलुकिरुव, हसिदिरुव मत्तु आहारवन्नु हुडुकुत्तिरुव मत्तु तन्न शत्रुवागिरुववन ऎदुरिगॆ बुद्धिवंतनादवनु हेगॆ ताने होगुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शत्रोरनार्यभूतस्य क्लिष्टस्य क्षुधितस्य च ॥ १७३ ॥  
@@ -4261,6 +5119,13 @@ If thou dost not seek thy own interests (of the kind indicated), tell me then wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोमश! निनगॆ मंगळवागलि. नानीग होगुत्तेनॆ. दूरदिंदलू ननगॆ निन्न भयवागुत्तिदॆ. नानु निन्नॊडनॆ बरुवुदिल्ल. नीनु निर्वृत्तनागु. [^bmr_12_136_136_32]
+
+[^bmr_12_136_136_32]: विश्वस्तं वा प्रमत्तं वा एदतेव कृतं भवेत्।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4318,6 +5183,15 @@ Indeed, one's own self should always be protected by, as I have already said, gi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्बलनिगॆ बलशालिय हत्तिर इरुवुदु ऎंदू चॆन्नागिरुवुदिल्ल. प्राज्ञ! प्रशांतनागिद्दरू बलशालियिंद ननगॆ सदा भयवागुत्तदॆ. [^bmr_12_136_136_33]
+
+[^bmr_12_136_136_33]: गीता प्रॆस् नल्लि इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: यदि त्वं सुकृतं वेत्सि तत्सख्यमनुसारय।
+
+निनगॆ नन्निंद एनादरू आगबेकादरॆ हेळु निनगॆ नानु एनु माडबेकु? बयसिद ऎल्लवन्नू कॊडुत्तेनॆ. आदरॆ नन्न प्राणवन्नु ऎंदू कॊडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रशान्तादपि मे पापाद् भेतव्यं बलिनः सदा।  
@@ -4348,6 +5222,11 @@ Indeed, one's own self should always be protected by, as I have already said, gi
 <details><summary>Ganguli</summary>
 
 Persons who are mindful of protecting their own selves and who do all their acts after a proper consideration and survey, never incur danger as the consequence of their acts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न रक्षणॆगागि संतति, राज्य, रत्न, धन ऎल्लवन्नू त्यजिसबहुदु. आदरॆ तन्न सर्वस्ववन्नु त्यजिसिदरू स्वयं तन्न रक्षणॆयन्नु माडिकॊळ्ळबेकागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4382,6 +5261,11 @@ Persons who are mindful of protecting their own selves and who do all their acts
 They that are weak always know him for a foe who is possessed of greater strength. Their understanding, firm in the truths of the scriptures, never loses its steadiness.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जीवंतवागिद्दरॆ शत्रुवु तन्न अधिकारदक्कॆ तॆगॆदुकॊंडिरुव ऐश्वर्य, धन-रत्नगळन्नु पुनः हिंतॆगॆदुकॊळ्ळबहुदु ऎंदु केळिद्देवॆ. इदन्नु प्रत्यक्षवागि नोडिद्देवॆ कूड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऐश्वर्यधनरत्नानां प्रत्यमित्रे निवर्तताम् ॥ १७९ ॥  
@@ -4407,6 +5291,11 @@ They that are weak always know him for a foe who is possessed of greater strengt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धन-रत्नगळंतॆ तन्न प्राणवन्नू शत्रुविगॆ कॊडुवुदु सरियल्ल. धन-रत्नगळन्नु नीडियादरू तन्न रक्षणॆयन्नु माडिकॊळ्ळबेकागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4434,6 +5323,11 @@ They that are weak always know him for a foe who is possessed of greater strengt
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आत्मरक्षणॆयल्लि तत्परनागिरुव मत्तु चॆन्नागि परीक्षापूर्वक निर्णयिसि कार्यमाडुववनिगॆ तन्नदे दोषदिंद उत्पन्नवागबहुदाद आपत्तुगळु प्राप्तवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मरक्षणतन्त्राणां सुपरीक्षितकारिणाम् ॥ १८१ ॥  
@@ -4459,6 +5353,11 @@ They that are weak always know him for a foe who is possessed of greater strengt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न बलशाली शत्रुवन्नु चॆन्नागि तिळिदुकॊंडिरुव दुर्बलन शास्त्रार्थज्ञानदिंद स्थिरवागिरुव बुद्धियु ऎंदू विचलितवागुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4493,6 +5392,11 @@ They that are weak always know him for a foe who is possessed of greater strengt
 "Lomasa said, 'Truly I swear by thee that to injure a friend is in my estimation very censurable. I know thy wisdom. I know also that thou art devoted to my good. Guided by the science of Profit, thou said that there is cause for a breach between thee and me. It doth not behove thee, however, O good friend, to take me for what I am not. I cherish a great friendship for thee in consequence of thy having granted me my life. I am, again, acquainted with duties. I am all appreciator of other people's merits. I am very grateful for services received. I am devoted to the service of friends. I am, again, especially devoted to thee. For these reasons, O good friend, it behoveth thee to reunite thyself with me. If I am commanded by thee, I can, with all my kinsmen and relatives, lay down my very life. They that are possessed of learning and wisdom see ample reason for placing their trust in persons of such mental disposition as ourselves. O thou that art acquainted with the truths of morality, it behoveth thee not to cherish any suspicion in respect of me.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पलितनु ई रीति स्वष्टरूपदल्लि तन्न कट्टुनिट्टिन अभिव्यक्तवन्नु हेळलु नाचिकॊंड बॆक्कु इलिगॆ हीगॆ हेळितु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्यभिव्यक्तमेवं स पलितेनाभिभर्त्सितः ॥ १८३ ॥  
@@ -4525,6 +5429,13 @@ They that are weak always know him for a foe who is possessed of greater strengt
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नन्न हितदल्लिये निरतनागिरुव निन्न प्रज्ञॆयन्नु नानु सम्मानिसुत्तेनॆ. नीनु यथार्थरूपदल्लि शास्त्रगळ सारवन्ने हेळिद्दीयॆ. नन्न मत्तु निन्न विचारगळल्लि संपूर्ण हॊंदाणिकॆयिदॆ. [^bmr_12_136_136_34]
+
+[^bmr_12_136_136_34]: गीता प्रॆस् नल्लि इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: सत्यं शपे त्वयाहं वै मित्रद्रोहो विगर्हितः।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं शपे त्वयाहं वै मित्रद्रोहो विगर्हितः।  
@@ -4550,6 +5461,11 @@ _लोमश बोला—_ भाई! मैं तुमसे सत्य
 Thus addressed by the cat, the mouse reflecting a little, said these words of grave import unto the former, 'Thou art exceedingly good.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+साधो! आदरॆ नीनु नन्नन्नु तप्पुतिळिदुकॊळ्ळबारदु. नानु निनगिंत भिन्नवागिल्ल. नन्न प्राणवन्नु नीडिद निन्न मेलॆ ननगॆ अत्यंत सौहार्दतॆयुंटागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तवानर्थतत्त्वेन मया सम्भिन्नदर्शनः ।  
@@ -4571,6 +5487,13 @@ Thus addressed by the cat, the mouse reflecting a little, said these words of gr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु धर्मवन्नु तिळिदुकॊंडिद्देनॆ मत्तु गुणगळन्नू तिळिदुकॊंडिद्देनॆ. विशेषवागि कृतज्ञनू आगिद्देनॆ. मित्ररल्लि, अदरल्लू विशेषवागि निन्नंथवरल्लि वात्सल्यवुळ्ळवनू आगिद्देनॆ. [^bmr_12_136_136_35]
+
+[^bmr_12_136_136_35]: त्वद्भक्तश्च ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4599,6 +5522,11 @@ Thus addressed by the cat, the mouse reflecting a little, said these words of gr
 I have heard all that thou hast said and am glad to hear thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+साधो! आदुदरिंद नीनु मॊदलिनंतॆये मत्तॊम्मॆ नन्नॊडनॆ वर्तिसु, नन्नॊट्टिगे बा. बेकादरॆ नानु बांधवरॊंदिगॆ निनगागि नन्न प्राणवन्नू त्यजिसबल्लॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया हि वाच्यमानोऽहं जह्यां प्राणान्‌ सबान्धवः।  
@@ -4618,6 +5546,13 @@ I have heard all that thou hast said and am glad to hear thee.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मतत्त्वज्ञ! विद्वांसरु नन्नंथह मनस्विगळिगॆ धिक्कार ऎंब शब्धवन्ने बळसुत्तारॆ. नन्निंद निनगॆ मरणवागुत्तदॆयॆंदु नीनु शंकिसबारदु.” [^bmr_12_136_136_36]
+
+[^bmr_12_136_136_36]: विश्रंभो हि ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदेतद् धर्मतत्त्वज्ञ न त्वं शंकितुमर्हसि।
@@ -4636,6 +5571,11 @@ I have heard all that thou hast said and am glad to hear thee.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मार्जारनिंद ई रीति संस्तुतिसल्पट्टरू इलियु मनस्सिनल्लि गंभीरभाववन्नु ताळि बॆक्किगॆ हेळितु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4663,6 +5603,11 @@ I have heard all that thou hast said and am glad to hear thee.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“अय्या! नीनु अत्यंत साधुस्वभावदवनु. निन्न ई मातन्नु नानु केळिदॆ. अदरिंद नानु प्रसन्ननागिद्देनॆ. आदरॆ निन्न मेलॆ विश्वासवन्निडलारॆ. नीनु नन्नन्नु ऎष्टे स्तुतिसिदरू धनवन्नित्तरू नानु ईग निन्नॊंदिगॆ ऒडनाडलारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4699,6 +5644,11 @@ I have heard all that thou hast said and am glad to hear thee.
 For all that, however, I cannot trust thee. It is impossible for thee, by such eulogies or by gifts of great wealth, to induce me to unite with thee again. I tell thee, O friend, that they who are possessed of wisdom never place themselves, when there is not sufficient reason, under the power of a foe. A weak person having made a compact with a stronger one when both are threatened by foes, should (when that common danger passes away) conduct himself heedfully and by considerations of policy. Having gained his object, the weaker of the two parties should not again repose confidence on the stronger. One, should never trust a person who does not deserve to be trusted. Nor should one repose blind confidence upon a person deserving of trust. One should always endeavour to inspire others with confidence in himself-. One should not, however, himself repose confidence in foes. For these reasons one should, under all circumstances, protect his own self. One's possessions and children and everything are so long valuable as one is alive. In brief, the highest truth of all treatises on policy is mistrust. For this reason, mistrust of all is productive of the greatest good. However weak people may be, if they mistrust their foes, the latter, even if strong, never succeed in getting them under power.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सखे! प्राज्ञनादवनु निष्कारणवागि तन्न शत्रुविन वशक्कॆ बरुवुदिल्ल. ई विषयदल्लि शुक्राचार्यनु ऎरडु गाथॆगळन्नु हेळिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन्नर्थे च गाथे द्वे निबोधोशनसा कृते।  
@@ -4725,6 +5675,11 @@ For all that, however, I cannot trust thee. It is impossible for thee, by such e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तानु मत्तु तन्न शत्रुवु ऒट्टिगे ऒंदे संकटदल्लि सिलुकिकॊंडाग निर्बलनु सबल शत्रुविनॊंदिगॆ कूडि अत्यंत सावधानदिंद मत्तु युक्तियिंद तन्न कॆलसवन्नु पूरैसिकॊळ्ळबेकु मत्तु कॆलसवाद नंतर आ शत्रुविन मेलॆ विश्वासवन्निडबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4755,6 +5710,13 @@ For all that, however, I cannot trust thee. It is impossible for thee, by such e
 <details><summary>Ganguli</summary>
 
 O cat, one like myself should always guard ones life from persons like thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद सर्वावस्थॆगळल्लियू तन्न जीववन्नु रक्षिसिकॊळ्ळबेकु. एकॆंदरॆ जीववॊंदिद्दरॆ संपत्तु मत्तु संतति ऎल्लवू दॊरॆयबहुदु. [^bmr_12_136_136_37]
+
+[^bmr_12_136_136_37]: गीता प्रॆस् नल्लि इदक्कॆ मॊदलु, शुक्राचार्यन ऎरडने गाथॆयन्नु सूचिसुव ई ऒंदु अधिक श्लोकविदॆ: न विश्वसेदविश्वस्ते विश्वस्ते नातिविश्वसेत्।   नित्यं विश्वासयेदन्यान्परेषां तु न विश्वसेत्।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4788,6 +5750,11 @@ O cat, one like myself should always guard ones life from persons like thee.
 Do thou also protect thy own life from the Chandala whose rage has been excited.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीतिशास्त्रगळन्नु संक्षिप्तवागि हेळबेकॆंदरॆ यारॊडनॆयू विश्वासवन्निडदे इरुवुदे उत्तमवु. आदुदरिंद इन्नॊब्बरॊंदिगॆ विश्वासवन्निडदे इरुवुदे तनगॆ पुष्कल हितवन्नीयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संक्षेपो नीतिशास्त्राणामविश्वासः परो मतः ॥ १९६ ॥  
@@ -4819,6 +5786,11 @@ Do thou also protect thy own life from the Chandala whose rage has been excited.
 While the mouse thus spake, the cat, frightened at the mention of the hunter, hastily leaving the branch of the tree, ran away with great speed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विश्वासवन्निडदे सावधानदिंदिरुववरु दुर्बलरादरू शत्रुविनिंद हतरागुवुदिल्ल. आदरॆ विश्वासविट्टिरुव बलवंतनन्नु दुर्बलरू वधिसबल्लरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वध्यन्ते न ह्यविश्वस्ताः शत्रुभिर्दुर्बला अपि ॥ १९७ ॥  
@@ -4845,6 +5817,11 @@ While the mouse thus spake, the cat, frightened at the mention of the hunter, ha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बॆक्के! निन्नंथवरिंद सदा नन्नन्नु रक्षिसिकॊळ्ळबेकु. मत्तु नीनू कूड निन्न जन्मजात शत्रु चंडालनिंद निन्नन्नु रक्षिसिको.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वद्विधेभ्यो मया ह्यात्मा रक्ष्यो मार्जार सर्वदा ॥ १९८ ॥  
@@ -4870,6 +5847,13 @@ While the mouse thus spake, the cat, frightened at the mention of the hunter, ha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इलियु हीगॆ हेळुत्तिद्दाग चंडालन हॆसरन्नु केळिद कूडले बॆक्कु भयभीतगॊंडितु मत्तु वेगदिंद तन्न मनॆयॆडॆगॆ ओडि होयितु. [^bmr_12_136_136_38]
+
+[^bmr_12_136_136_38]: शाखं हित्वा ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4906,6 +5890,11 @@ Having thus displayed his power of understanding, the mouse Palita also, convers
 "Bhishma continued, 'Even thus the mouse Palita, possessed of wisdom, though weak and alone, succeeded in baffling many powerful foes. One possessed of intelligence and learning should make peace with a powerful foe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर शास्त्रार्थतत्त्वज्ञ प्राज्ञ पलितनु तन्न बुद्धिसामार्थ्यवन्नु तोरिसि तन्न बिलक्कॆ हॊरटुहोयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शास्त्रार्थतत्त्वज्ञो बुद्धिसामर्थ्यमात्मनः ॥ २०० ॥  
@@ -4937,6 +5926,11 @@ Having thus displayed his power of understanding, the mouse Palita also, convers
 <details><summary>Ganguli</summary>
 
 The mouse and the cat owed their escape to their reliance upon each other's services.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति दुर्बलनू मत्तु ऒब्बंटिगनू आगिद्दू बुद्धिवंत पलित इलियु तन्न बुद्धि बलदिंद तनगिंतलू हॆच्चु प्रबलवागिद्द शत्रुगळन्नु दूरमाडिकॊंडितु. आदुदरिंद आपत्तिनल्लि पंडितनु शत्रुविनॊंदिगू संधियन्नु माडिकॊळ्ळबेकु. इलि मत्तु बॆक्कु अन्योन्यरन्नु आश्रयिसि आपत्तिनिंद मुक्तरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4974,6 +5968,11 @@ The mouse and the cat owed their escape to their reliance upon each other's serv
 I have thus pointed out to thee the course of Kshatriya duties at great length. Listen now to me in brief. When two persons who were once engaged in hostilities make peace with each other, it is certain that each of them has it in his heart to over-reach the other. In such a case he that is possessed of wisdom succeeds by the power of his understanding in over-reaching the other.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीपाल! ई दृष्टांतदिंद नानु निनगॆ क्षत्रधर्मद मार्गवन्नु विस्तारवागि तोरिसिकॊट्टिद्देनॆ. ईग संक्षिप्तवागि पुनः केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवं क्षत्रधर्मस्य मया मार्गो निदर्शितः ॥ २०३ ॥  
@@ -5005,6 +6004,11 @@ I have thus pointed out to thee the course of Kshatriya duties at great length. 
 He, on the other hand, who is destitute of wisdom suffers himself, in consequence of his heedlessness, to be over-reached by the wise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बॆक्कु मत्तु इलि अन्योन्यर बद्धवैरिगळागिद्दरू उत्तम प्रीतियिंदले नडॆदुकॊंडरु. अन्योन्यरॊडनॆ संधिमाडिकॊळ्ळुव बुद्धियु अवरल्लि हुट्टिकॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यकृतवैरौ तु चक्रतुः प्रीतिमुत्तमाम् ॥ २०४ ॥  
@@ -5030,6 +6034,11 @@ He, on the other hand, who is destitute of wisdom suffers himself, in consequenc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंतह समयदल्लि प्राज्ञनादवनु उत्तम बुद्धिबलद सहायदिंद शत्रुवन्नु दूरमाडिकॊळ्ळबेकु. इदे रीतियल्लि प्राज्ञनु सावधानदिंद इल्लदिद्दरॆ इन्नॊब्ब बुद्धिवंतनिंद नाशहॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5062,6 +6071,11 @@ He, on the other hand, who is destitute of wisdom suffers himself, in consequenc
 It is necessary, therefore, that, in fear one should seem to be fearless, and while really mistrusting others one should seem to be trustful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद भयभीतनागिद्दरू निर्भयनंतॆ मत्तु विश्वासविल्लदिद्दरू विश्वासवन्निट्टिरुववनंतॆ इरबेकु. ऎंदू असावधानतॆयिंद नडॆयबारदु. हागिद्दरॆ नष्टवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादभीतवद् भीतो विश्वस्तवदविश्वसन् ॥ २०६ ॥  
@@ -5087,6 +6101,13 @@ It is necessary, therefore, that, in fear one should seem to be fearless, and wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! कालक्कनुगुणवागि शत्रुविनॊंदिगू संधियन्नु माडिकॊळ्ळबेकु मत्तु मित्रनॊंदिगू युद्ध माडबेकु. तत्त्वज्ञरु सदा इदन्ने हेळुत्तारॆ. [^bmr_12_136_136_39]
+
+[^bmr_12_136_136_39]: संधिज्ञाः ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5119,6 +6140,11 @@ It is necessary, therefore, that, in fear one should seem to be fearless, and wh
 One who acts with such heedfulness never trips, or tripping, is never ruined.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! हीगॆ शास्त्रार्थवन्नु मनदट्टुमाडिकॊंडु अप्रमत्तनागिद्दुकॊंडु आपत्तु बरुव मॊदले भयविल्लदिद्दरू भयभीतनादंतॆ वर्तिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतज्ज्ञात्वा महाराज शास्त्रार्थमभिगम्य च ॥ २०८ ॥  
@@ -5144,6 +6170,11 @@ One who acts with such heedfulness never trips, or tripping, is never ruined.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बलशाली शत्रुविन मुंदॆ भयगॊंडवनंतॆ इरबेकु. अदे रीतियल्लि अवनॊंदिगॆ संधियन्नू माडिकॊळ्ळबेकु. सावधानदिंदिरुव पुरुषनु उद्योगशीलनागिद्दरॆ स्वयं अवनल्लि संकटदिंद पारागुव बुद्धियु उत्पन्नवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5174,6 +6205,11 @@ One who acts with such heedfulness never trips, or tripping, is never ruined.
 <details><summary>Ganguli</summary>
 
 When the time comes for it, one should make peace with an enemy; and when the time comes, one should wage war with even a friend.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! भयवुंटागुवुदक्कॆ मॊदले अदर कुरितु सशंकितनागिरुववनिगॆ प्रायशः भयद सन्निवेशवे बरुवुदिल्ल. आदरॆ निःशंकनागि इन्नॊब्बर मेलॆ विश्वासवन्निडुववनिगॆ ऒम्मिंदॊम्मॆले अति दॊड्ड भयवन्नु ऎदुरिसबेकागि बरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -5207,6 +6243,13 @@ When the time comes for it, one should make peace with an enemy; and when the ti
 Even thus should one conduct oneself, O king, as they have said that are conversant with the considerations of peace (and war).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तनगॆ भयविल्ल ऎंदु तिळिदिरुववनिगॆ यावुदे सलहॆयन्नु नीडबारदु. एकॆंदरॆ अवनु इन्नॊब्बर सलहॆयन्नु केळुवुदे इल्ल. भयवेनॆंदु तिळियदे इरुववनिगिंत भयवन्नु तिळिदवने सरि. एकॆंदरॆ अवनु अदरिंद तप्पिसिकॊळ्ळुव उपायवन्नु तिळियलु परिणामदर्शिगळ बळि होगुत्तानॆ. [^bmr_12_136_136_40]
+
+[^bmr_12_136_136_40]: अभीश्चरति यो नित्यं ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभीश्चरति यो नित्यं मन्त्रोऽदेयः कथंचन ॥ २११ ॥  
@@ -5236,6 +6279,11 @@ Even thus should one conduct oneself, O king, as they have said that are convers
 <details><summary>Ganguli</summary>
 
 Knowing this, O monarch, and bearing the truths of scripture in mind, one should, with all his senses about one and without heedfulness, act like a person in fear before the cause of fear actually presents itself. One should, before the cause of fear has actually come, act like a person in fear, and make peace with foes. Such fear and heedfulness lead to keenness of understanding. If one acts like a man in fear before the cause of fear is at hand, one is never filled with fear when that cause is actually present. From the fear, however, of a person who always acts with fearlessness, very great fear is seen to arise. 'Never cherish fear'--such a counsel should never be given to any one. The person that cherishes fear moved by a consciousness of his weakness, always seeks 'the counsel of wise and experienced men. For these reasons, one should, when in fear, seem to be fearless, and when mistrusting (others) should seem to be trustful. One should not, in view of even the gravest acts, behave towards others with falsehood.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद भीतनागिद्दरू भयविल्लदवंतॆ इरबेकागुत्तदॆ. विश्वासविल्लदिद्दरू विश्वासविरुववनंतॆ इरबेकागुत्तदॆ. एकॆंदरॆ कठिणतॆयन्नु नोडिकॊंडु यारू ऎंदू मिथ्याचरणॆयन्नु माडबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -5269,6 +6317,11 @@ Knowing this, O monarch, and bearing the truths of scripture in mind, one should
 Thus have I recited to thee, O Yudhishthira, the old story (of the mouse and the cat). Having listened to it, do thou act duly in the midst of thy friends and kinsmen. Deriving from that story a high understanding, and learning the difference between friend and foe and the proper time for war and peace, thou wilt discover means of escape when overwhelmed with danger.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! हीगॆ नानु निनगॆ ई इतिहासवन्नु हेळिद्देनॆ. इदन्नु केळि नीनु सुहृदयर मध्यॆ यथायोग्यवागि नडॆदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतन्मया प्रोक्तमितिहासं युधिष्ठिर ॥ २१३ ॥  
@@ -5298,6 +6351,11 @@ Thus have I recited to thee, O Yudhishthira, the old story (of the mouse and the
 <details><summary>Ganguli</summary>
 
 Making peace, at a time of common danger, with one that is powerful, thou shouldst act with proper consideration in the matter of uniting thyself with the foe (when the common danger has passed away).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+श्रेष्ठ बुद्धियन्नु आश्रयिसि शत्रु-मित्रर नडुविन भेद, संधि-विग्रहगळ काल मत्तु आपत्तिनल्लि बिडुगडॆहॊंदुव उपायवन्नु तिळिदुको.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -5331,6 +6389,11 @@ Making peace, at a time of common danger, with one that is powerful, thou should
 Indeed, having gained thy object, thou shouldst not trust the foe again. This path of policy is consistent with the aggregate of three (viz., Virtue, Profit, and Pleasure), O king!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न मत्तु शत्रुविन प्रयोजनवु ऒंदे समनागिद्दरॆ बलशाली शत्रुविनॊंदिगॆ संधियन्नु माडिकॊंडु अवनॊंदिगॆ सेरि युक्तिपूर्वकवागि तन्न कार्यवन्नु साधिसिकॊळ्ळबेकु मत्तु कार्यवु पूर्णवाद नंतर पुनः अवन मेलॆ ऎंदू विश्वासवन्नु इडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शत्रुसाधारणे कृत्ये कृत्वा संधिं बलीयसा ॥ २१५ ॥  
@@ -5362,6 +6425,11 @@ Indeed, having gained thy object, thou shouldst not trust the foe again. This pa
 Guided by this Sruti, do thou win prosperity by once more protecting thy subjects. O son of Pandu, always seek the companionship of Brahmanas in all thy acts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! ई नीतियु धर्म-अर्थ-काम ई त्रिवर्गगळिगॆ अनुकूलवागिदॆ. नीनु ई नीतियन्नु आश्रयिसु. नन्नन्नु केळि पुनः प्रजॆगळन्नु रंजिसलु ऎद्देळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविरुद्धां त्रिवर्गेण नीतिमेतां महीपते ॥ २१६ ॥  
@@ -5387,6 +6455,11 @@ Guided by this Sruti, do thou win prosperity by once more protecting thy subject
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! भारत! निन्न जीवन यात्रॆयु ब्राह्मणरॊंदिगॆ सागलि. ब्राह्मणरु इहदल्लि मत्तु परलोकदल्लि परम श्रेयस्सन्नु नीडुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -5417,6 +6490,13 @@ Guided by this Sruti, do thou win prosperity by once more protecting thy subject
 <details><summary>Ganguli</summary>
 
 Brahmans constitute the great source of benefit both in this world and the next. They are teachers of duty and morality.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! नराधिप! धर्मवन्नु तिळिदिरुव इवरु सततवू कृतज्ञरागिरुत्तारॆ. पूजिसिदरॆ अवरु निन्न शुभकारकरू शुभचिंतकरू आगुत्तारॆ. [^bmr_12_136_136_41]
+
+[^bmr_12_136_136_41]: पूजयेत् तान् ऎंब पाठांतरविदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -5452,6 +6532,11 @@ They are always grateful, O puissant one! If worshipped, they are sure to do the
 [^g12_12_138_8_n1]: The sense, of course, is that such a man, when filled with fear, becomes unable to ward off his dangers and calamities. Prudence requires that one should fear as long as the cause of fear is not at hand. When, however, that cause has actually presented itself, one should put forth one's courage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ब्राह्मणरनु सत्करिसुवुदरिंद नीनु यथान्यायवागि मत्तु यथाक्रमवागि राज्य, परम श्रेयस्सु, यशस्सु, कीर्ति मत्तु कुलद संततियन्नू पडॆदुकॊळ्ळुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्यं श्रेयः परं राजन्‌ यशः कीर्तिं च लप्स्यसे॥२१९॥  
@@ -5481,6 +6566,11 @@ They are always grateful, O puissant one! If worshipped, they are sure to do the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! नृप! ई सुभाषितवु संधि मत्तु विग्रहगळ ज्ञान मत्तु विशेष बुद्धियन्नु नीडुत्तदॆ. इदन्नु चॆन्नागि तिळिदुकॊंडु क्षितिपनु सर्वदा शत्रुमंडलदल्लि इदरंतॆ नडॆदुकॊळ्ळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वयोरिमं भारत संधिविग्रहं  
@@ -5492,6 +6582,11 @@ They are always grateful, O puissant one! If worshipped, they are sure to do the
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतनन्दन! नरेश्वर! चूहे और बिलावका जो यह सुन्दर उपाख्यान कहा गया है, यह संधि और विग्रहका ज्ञान तथा विशेष बुद्धि उत्पन्न करनेवाला है। भूपालको सदा इसीके अनुसार दृष्टि रखकर शत्रुमण्डलके साथ यथोचित व्यवहार करना चाहिये॥२२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि आपद्धर्म पर्वदल्लि  मार्जारमूषिकसंवाद ऎन्नुव नूरामूवत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

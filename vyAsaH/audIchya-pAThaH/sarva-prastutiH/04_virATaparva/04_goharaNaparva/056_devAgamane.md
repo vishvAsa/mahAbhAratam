@@ -14,6 +14,11 @@ title_full = "056 अर्जुन और कृपाचार्यका �
 
 अर्जुन और कृपाचार्यका युद्ध देखनेके लिये देवताओंका आकाशमें विमानोंपर आगमन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कौरवसेनॆयॊडनॆ अर्जुनन युद्धवन्नु वीक्षिसलु इंद्रनु देवगणगळॊडनॆ मत्तु विश्वेदेवतॆगळु, अश्विनिगळ हागू मरुतर समूहगळॊडनॆ बंदु आगसदल्लि नॆरॆदुदु (1-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "056 अर्जुन और कृपाचार्यका �
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'And the ranks of those fierce bowmen, the Kurus, looked like masses of clouds in the rainy season drifting before a gentle wind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आ उग्रधनुर्धर कौरवर सेनॆगळु बेसगॆय कडॆयल्लि मंदमारुतदिंद चलिसुव मोडगळंतॆ तोरिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -63,6 +73,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And close (to those ranks of foot-soldiers) stood the enemy's horses ridden by terrible warriors. And there were also elephants of terrible mien, looking resplendent in beautiful armour, ridden by skilled combatants and urged on with iron crows and hooks.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हत्तिरदल्लि योधरु एरिद्द कुदुरॆगळू तोमर मत्तु अंकुशगळिंद प्रचोदितवाद भयंकर रूपद आनॆगळू इद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -98,6 +113,11 @@ And close (to those ranks of foot-soldiers) stood the enemy's horses ridden by t
 And, O king, mounted on a beautiful car, Sakra came there accompanied by the celestials,--the Viswas and Maruts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज! अनंतर इंद्रनु सुदर्शन रथवन्नेरि देवगणगळॊडनॆ मत्तु विश्वेदेवतॆगळु, अश्विनिगळ हागू मरुतर समूहगळॊडनॆ आग अल्लिगॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शक्रः सुरगणैः समारुह्य सुदर्शनम्।  
@@ -126,6 +146,11 @@ And, O king, mounted on a beautiful car, Sakra came there accompanied by the cel
 <details><summary>Ganguli</summary>
 
 And crowded with gods, Yakshas, Gandharvas and Nagas, the firmament looked as resplendent as it does when bespangled with the planetary constellation in a cloudless night.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मोडगळिल्लद आकाशवु ग्रहगळिंद शोभिसुवंतॆ आ देव- यक्ष-गंधर्व-महोरगरिंद तुंबि शोभिसुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -159,6 +184,11 @@ And crowded with gods, Yakshas, Gandharvas and Nagas, the firmament looked as re
 And the celestials came there, each on his own car, desirous of beholding the efficacy of their weapons in human warfare, and for witnessing also the fierce and mighty combat that would take place when Bhishma and Arjuna would meet.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यरु प्रयोगिसुव तम्म अस्त्रगळ बलवन्नू, भीष्मार्जुनरु सेरिदाग नडॆयुव महायुद्धवन्नू नोडलु अवरु बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्राणां च बलं तेषां मानुषेषु प्रयुञ्जताम्।  
@@ -185,6 +215,11 @@ And the celestials came there, each on his own car, desirous of beholding the ef
 <details><summary>Ganguli</summary>
 
 And embellished with gems of every kind and capable of going everywhere at the will of the rider, the heavenly car of the lord of the celestials, whose roof was upheld by a hundred thousand pillars of gold with (a central) one made entirely of jewels and gems, was conspicuous in the clear sky.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग सुवर्णमय मत्तु मणिरत्नमय ऒंदु कोटि कंबगळिंद कूडिद प्रासादवुळ्ळ, इच्छॆयंतॆ ऎल्लिगॆ बेकादरू होगबल्ल, दिव्य, सर्वरत्न विभूषित, गगन संचारि, देवेंद्रन विमानवु शोभिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -223,6 +258,13 @@ And embellished with gems of every kind and capable of going everywhere at the w
 And there appeared on the scene three and thirty gods with Vasava (at their head), and (many) Gandharvas and Rakshasas and Nagas and Pitris, together with the great Rishis. And seated on the car of the lord of the celestials, appeared the effulgent persons of king, Vasumanas and Valakshas and Supratarddana, and Ashtaka and Sivi and Yayati and Nahusha and Gaya and Manu and Puru and Raghu and Bhanu and Krisaswa and Sagara and Nala.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनॊडनॆ मूवत्तमूरु देवतॆगळू, महर्षिगळॊंदिगॆ गंधर्व-राक्षस-सर्परू, पितृगळू अल्लिद्दरु.
+
+हागॆये राज वसुमन, बलाक्ष, सुप्रतर्दन, अष्टक, शिबि, ययाति, नहुष, गय, मनु, क्षुप, रघु, भानु, कृशाश्व, सगर, शल इवरु प्रकाशमानरागि देवेंद्रन विमानदल्लि काणिसिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र देवास्त्रयस्त्रिंशत् तिष्ठन्ति सहवासवाः।  
@@ -259,6 +301,11 @@ And there appeared on the scene three and thirty gods with Vasava (at their head
 And there shone in a splendid array, each in its proper place the cars of Agni and Isa and Soma and Varuna and Prajapati and Dhatri and Vidhatri and Kuvera and Yama, and Alamvusha and Ugrasena and others, and of the Gandharva Tumburu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नि, ईश, सोम, वरुण, प्रजापति, धातृ, विधातृ, कुबेर, यम, अलंबुस, उग्रसेन, गंधर्व तुंबुर इवर विमानगळु तक्क तक्क विभागस्थानगळल्लि कंगॊळिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्नेरीशस्य सोमस्य वरुणस्य प्रजापतेः।  
@@ -291,6 +338,11 @@ And there shone in a splendid array, each in its proper place the cars of Agni a
 And all the celestials and the Siddhas, and all the foremost of sages came there to behold that encounter between Arjuna and the Kurus. And the sacred fragrance of celestial garlands filled the air like that of blossoming woods at the advent of spring.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल देव समूहगळू, सिद्धरू, परम ऋषिगळू अर्जुनन मत्तु कौरवर युद्धवन्नु नोडलु बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वदेवनिकायाश्च सिद्धाश्च परमर्षयः ।  
@@ -310,6 +362,11 @@ And all the celestials and the Siddhas, and all the foremost of sages came there
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि दिव्यमालॆगळ पुण्यगंधवु वसंतागमनवादाग कुसुमिसुव वनगळ गंधदंतॆ ऎल्लॆडॆ हरडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -336,6 +393,11 @@ And all the celestials and the Siddhas, and all the foremost of sages came there
 And the red and reddish umbrellas and robes and garlands and chamaras of the gods, as they were stationed there, looked exceedingly beautiful. And the dust of the earth soon disappeared and (celestial) effulgence lit up everything. And redolent of divine perfumes, the breeze began to soothe the combatants. And the firmament seemed ablaze and exceedingly beautiful, decked with already arrived and arriving cars of handsome and various make, all illumined with diverse sorts of jewels, and brought thither by the foremost of the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिद्द देवतॆगळ कडुगॆंपाद कॊडॆगळू, वस्त्रगळू, मालॆगळू, चामरगळू, चॆन्नागि कंडुबंदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र रत्नानि देवानां समदृश्यन्त तिष्ठताम्।  
@@ -355,6 +417,11 @@ And the red and reddish umbrellas and robes and garlands and chamaras of the god
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नॆलद धूळॆल्ल अडगिहोयितु. ऎल्लॆडॆयू कांति व्यापिसि, दिव्यगंधवन्नु हॊत्त गाळि योधरन्नु तणिसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -385,6 +452,11 @@ And the red and reddish umbrellas and robes and garlands and chamaras of the god
 And surrounded by the celestials, and wearing a garland of lotuses and lilies the powerful wielder of the thunderbolt looked exceedingly beautiful on his car. And the slayer of Vala, although he steadfastly gazed at his son on the field of battle, was not satiated with such gazing,'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बरुत्तिद्द मत्तु आगले बंदिद्द, नाना रत्नगळिंद हॊळॆयुत्तिद्द देवश्रेष्ठरु तंदिद्द विविध विचित्र विमानगळिंद अलंकृत आकाशवु चित्ररूपवागि शोभिसुत्तित्तु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभासितमिवाकाशं चित्ररूपमलंकृतम् ।  
@@ -398,6 +470,11 @@ And surrounded by the celestials, and wearing a garland of lotuses and lilies th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 श्रेष्ठ देवताओंद्वारा लाये हुए भाँति-भाँतिके विचित्र विमान अनेकानेक रत्नोंसे उद्‌भासित थे। उनमेंसे कुछ स्थिर हो गये थे और कुछ (नीचे-ऊपर) उड़ रहे थे। उनके द्वारा उद्‌भासित होनेवाले आकाशकी विचित्र शोभा हो रही थी। वहाँ विमानस्थ देवताओंसे घिरे हुए वज्रधारी महातेजस्वी इन्द्र पद्म और उत्पलोंकी माला पहने सुशोभित हो रहे थे। वे अनेक वीरोंके साथ छिड़े हुए अर्जुनके उस महान् संग्रामको बार-बार देखते थे, तो भी तृप्त नहीं होते थे॥१७—१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि उत्तरगोग्रहदल्लि देवागमनदल्लि ऐवत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

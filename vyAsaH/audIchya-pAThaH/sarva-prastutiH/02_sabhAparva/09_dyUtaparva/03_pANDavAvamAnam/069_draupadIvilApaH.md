@@ -22,6 +22,11 @@ title_full = "069 द्रौपदीका चेतावनीयुक्�
 
 द्रौपदीका चेतावनीयुक्त विलाप एवं भीष्मका वचन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रौपदिय प्रलाप मत्तु प्रश्नॆ (1-13). द्रौपदिय प्रश्नॆगळिगॆ युधिष्ठिरने उत्तरिसबेकॆंदु भीष्मनु हेळुवुदु (14-21). युधिष्ठिरन उत्तरक्कॆ सभॆयु कायुवुदु (22-30). उत्तर बरदिद्दाग भीमनु कोपदिंद मातनाडिदुदु (31-38).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "069 द्रौपदीका चेतावनीयुक्�
 <details><summary>Ganguli</summary>
 
 Draupadi said,--'Wait a little, thou worst of men, thou wicked-minded Dussasana. I have an act to perform--a high duty that hath not been performed by me yet. Dragged forcibly by this wretch's strong arms, I was deprived of my senses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “बलशालियु बलात्कारवागि ऎळॆदु तरुवाग विह्वलळाद नानु मॊदले माडबेकागिद्द ऒंदु महोत्तर कार्यवु उळिदुबिट्टिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +87,11 @@ _द्रौपदी बोली—_ हाय! मेरा जो कार
 I salute these reverend seniors in this assembly of the Kurus. That I could not do this before cannot be my fault.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुसंसदियल्लिरुव ई गुरुगळ अभिवंदनॆयन्नु माडबेकागित्तु. इदु नन्न अपराध ऎंदु तिळियबेडि. इदन्नु मॊदले नानु माडलिल्ल!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवादं करोम्येषां कुरूणां कुरुसंसदि।  
@@ -105,6 +120,11 @@ I salute these reverend seniors in this assembly of the Kurus. That I could not 
 <details><summary>Ganguli</summary>
 
 Vaisampayana said,--"Dragged with greater force than before, the afflicted and helpless Draupadi, undeserving of such treatment, falling down upon the ground, thus wept in that assembly of the Kurus,--
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवनिंद सभॆगॆ ऎळॆदु तरल्पट्ट आ तपस्विनियु उचितवागिरद आ अनुभवदिंद दुःखितळागि बिद्दु विलपिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -137,6 +157,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "'Alas, only once before, on the occasion of the Swayamvara, I was beheld by the assembled kings in the amphitheatre, and never even once beheld afterwards. I am to-day brought before this assembly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “स्वयंवर रंगदल्लि समागमिसिद्द नृपरु नोडिद मॊदलु अथवा नंतर नोडदे इद्द नन्नन्नु इंदु सभॆगॆ ऎळॆदु तरलायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयंवरे यास्मि नृपैर्दृष्टा रङ्गे समागतैः।  
@@ -163,6 +188,11 @@ _द्रौपदीने कहा—_ हा! मैं स्वयंव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ मॊदलु नन्न मनॆयल्लि वायुवागली आदित्यनागली नोडदे इद्द नन्नन्नु कुरुसंसदियल्लि सभामध्यदल्लि ऎळॆदु तंदु प्रदर्शिसलागिदॆ. इदक्कॆ मॊदलु नन्न मनॆयल्लि वायु स्पर्षवन्नू सहिसलारद पांडवरु इंदु ई दुरात्मनु नन्नन्नु स्पर्षिसुवुदन्नु सहिसिकॊंडिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +255,11 @@ She whom even the winds and the sun had seen never before in her palace is to-da
 Alas, she whom the sons of Pandu could not, while in her palace, suffer to be touched even by the wind, is to-day suffered by the Pandavas to be seized and dragged by this wretch. Alas, these Kauravas also suffer their daughter-in-law, so unworthy of such treatment, to be thus afflicted before them. It seemeth that the times are out of joint. What can be more distressing to me, than that though high-born and chaste, I should yet be compelled to enter this public court? Where is that virtue for which these kings were noted? It hath been heard that the kings of ancient days never brought their wedded wives into the public court. Alas, that eternal usage hath disappeared from among the Kauravas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरवर कालवु मुगियलु बंदिदॆयॆंदु ननगन्निसुत्तदॆ. तम्म अनर्ह सॊसॆ मत्तु हॆण्णुमक्कळिगॆ कष्टकॊडुत्तिद्दारॆ. इल्लवादरॆ एकॆ सति मत्तु शुभॆयाद नन्नन्नु ई सभामध्यदल्लि ऎळॆदु तंदिद्दारॆ? महीक्षितर धर्मवे इल्लवायितॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृष्यन्ति कुरवश्चेमे मन्ये कालस्य पर्ययम्।  
@@ -270,6 +305,11 @@ Alas, she whom the sons of Pandu could not, while in her palace, suffer to be to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ ऎंदू धार्मिक स्त्रीयरन्नु सभॆगॆ करॆतंदिद्दुदन्नु केळिल्ल. ई सनातन धर्मवु कौरवरल्लि नशिसिहोदंतिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्म्यां स्त्रियं सभां पूर्वे न नयन्तीति नः श्रुतम्।  
@@ -300,6 +340,11 @@ Alas, she whom the sons of Pandu could not, while in her palace, suffer to be to
 <details><summary>Ganguli</summary>
 
 Else, how is it that the chaste wife of the Pandavas, the sister of Prishata's son, the friend of Vasudeva, is brought before this assembly?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवर भार्यॆ, पार्षतन तंगि, वासुदेवन सखि सतियन्नु पार्थिवर सभॆयल्लि एकॆ ऎळॆदु तरलायितु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -337,6 +382,11 @@ Else, how is it that the chaste wife of the Pandavas, the sister of Prishata's s
 Ye Kauravas, I am the wedded wife of king Yudhishthira the just, hailing from the same dynasty to which the King belonged. Tell me now if I am a serving-maid or otherwise. I will cheerfully accept your answer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मराजन भार्यॆ सदृशवर्णजळाद इवळु दासियो अथवा दासियल्लवो हेळि कौरवरे! निम्म हेळिकॆयंतॆ नडॆदुकॊळ्ळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामिमां धर्मराजस्य भार्यां सदृशवर्णजाम्।  
@@ -356,6 +406,11 @@ Ye Kauravas, I am the wedded wife of king Yudhishthira the just, hailing from th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौरवरे! ई कौरवर यशोहर क्षुद्रनु नन्न मानकळॆयुत्तिद्दानॆ. इन्नु इदन्नु नानु सहिसलारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -388,6 +443,11 @@ Ye Kauravas, I am the wedded wife of king Yudhishthira the just, hailing from th
 This mean wretch, this destroyer of the name of the Kurus, is afflicting me hard.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरवरे! नृपरे! निम्म अभिप्रायदल्लि नन्नन्नु गॆद्दिद्दारॆयो इल्लवो ऎन्नुवुदन्नु हेळि. नन्न प्रश्नॆगॆ उत्तरवन्नु बयसुत्तेनॆ मत्तु अदरंतॆ माडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जितां वाप्यजितां वापि मन्यध्वं मां यथा नृपाः।  
@@ -413,6 +473,11 @@ This mean wretch, this destroyer of the name of the Kurus, is afflicting me hard
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “कल्याणि! धर्मद नडॆयन्नु तिळियलसाध्य ऎंदु केळिद्देनॆ. लोकद महात्म विप्ररू अदन्नु हिंबालिसलु शक्यरिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तवानस्मि कल्याणि धर्मस्य परमा गतिः।  
@@ -432,6 +497,11 @@ _भीष्मजीने कहा—_ कल्याणि! मैं प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि धर्मवु प्रश्नॆयल्लिद्दागलॆल्ला बलशालि पुरुषरु एनन्नु धर्मवॆंदु काणुत्तारो अदन्ने इतररू कूड धर्मवॆंदु स्वीकरिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -457,6 +527,11 @@ _भीष्मजीने कहा—_ कल्याणि! मैं प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु ई प्रश्नॆयन्नु निश्चयवागि उत्तरिसलु शक्तनागिल्ल. याकॆंदरॆ इदु सूक्ष्मवादुदु, गहनवादुदु मत्तु इदॊंदु दॊड्ड साहसवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -493,6 +568,11 @@ _भीष्मजीने कहा—_ कल्याणि! मैं प�
 Ye Kauravas, I cannot bear it any longer. Ye kings, I desire ye to answer whether ye regard me as won or unwon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई कुलद अंत्यक्कॆ तडविल्लवॆंदु तोरुत्तदॆ. सर्व कुरुगळू लोभ-मोहपरायणरागिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नूनमन्तः कुलस्यायं भविता नचिरादिव।  
@@ -521,6 +601,11 @@ Ye Kauravas, I cannot bear it any longer. Ye kings, I desire ye to answer whethe
 <details><summary>Ganguli</summary>
 
 I will accept your verdict whatever it be.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कल्याणि! कुलवधु निन्नन्नु इल्लि करॆतंदंतॆ उत्तम कुलगळल्लि जनिसिदवरु व्यसनपीडितरागि धर्ममार्गवन्नु तॊरॆयुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -564,6 +649,11 @@ I will accept your verdict whatever it be.'
 "Hearing these words, Bhishma answered, I have already said, O blessed one that the course of morality is subtle. Even the illustrious wise in this world fail to understand it always. What in this world a strong man calls morality is regarded as such by others, however otherwise it may really be; but what a weak man calls morality is scarcely regarded as such even if it be the highest morality. From the importance of the issue involved, from its intricacy and subtlety, I am unable to answer with certitude the question thou hast asked. However, it is certain that as all the Kurus have become the slaves of covetousness and folly, the destruction of this our race will happen on no distant date. O blessed one, the family into which thou hast been admitted as a daughter-in-law, is such that those who are born in it, however much they might be afflicted by calamities, never deviate from the paths of virtue and morality. O Princess of Panchala, this conduct of thine also, viz. that though sunk in distress, thou still easiest thy eyes on virtue and morality, is assuredly worthy of thee. These persons, Drona and others, of mature years and conversant with morality, sit heads downwards like men that are dead, with bodies from which life hath departed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांचालि! कष्टशोकवन्नु हॊंदिद्दरू नीनु नडॆदुकॊंड रीतियु अंथहुदु. ईगलू नीनु धर्मवन्नु हुडुकुत्तिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपपन्नं च पाञ्चालि तवेदं वृत्तमीदृशम्।  
@@ -595,6 +685,13 @@ I will accept your verdict whatever it be.'
 <details><summary>Ganguli</summary>
 
 It seemeth to me, however, that Yudhishthira is an authority on this question. It behoveth him to declare whether thou art won or not won."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लिरुव द्रोण मॊदलाद धर्मविद वृद्ध जनरु सत्ववन्नु कळॆदुकॊंडु शून्य देहदल्लिरुववरंतॆ मुखवन्नु कॆळमाडि कुळितिद्दारॆ.
+
+नन्न प्रकार युधिष्ठिरनु मात्र ई प्रश्नॆगॆ प्रमाण. निन्नन्नु गॆद्दिद्दारॆयो अथवा इल्लवो ऎन्नुवुदन्नु स्वयं अवने हेळबेकु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

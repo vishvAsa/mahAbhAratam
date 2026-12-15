@@ -14,6 +14,11 @@ title_full = "323 व्यासजीकी पुत्रप्राप्�
 
 व्यासजीकी पुत्रप्राप्तिके लिये तपस्या और भगवान् शंकरसे वरप्राप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पुत्रप्राप्तिगागि व्यासनु तपस्सन्नु तपिसिदुदु (1-25). महादेवनिंद वरप्राप्ति (26-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,13 @@ title_full = "323 व्यासजीकी पुत्रप्राप्�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'If there is any efficacy in gifts, in sacrifices, in penances well-performed, and in dutiful services rendered to preceptors and other reverend seniors, do thou, O grandsire, speak of the same to me. "Bhishma said, 'An understanding associated with evil causes the mind to fall into sin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! व्यासनिगॆ धर्मात्मा महातपस्वि शुकनु हेगॆ हुट्टिदनु? अवनु परम सिद्धियन्नु हेगॆ पडॆदुकॊंडनु ऎन्नुवुदन्नु ननगॆ हेळु. [^bmr_12_310_310_1]
+
+[^bmr_12_310_310_1]: भारत दर्शनदल्लि ई अध्यायक्कॆ मॊदलु 20 श्लोकगळ इन्नॊंदु अध्यायविदॆ. युधिष्ठिर उवाच: यद्यस्ति दत्तमिष्टं वा तपस्तप्तं तथैव च।   गुरूणां वापि शुश्रूषा तन्मे ब्रूहि पितामह।।  1।।   भीष्म उवाच: आत्मनानर्थयुक्तेन पापे निविशते मनः स कम्र कलुषं कृत्वा क्लेशे महति धीयते।।  2।।   दुर्बिक्षादेव दुर्भिक्षं क्लेशात्क्लेशं भयाद्भयम्।   मृतेभ्यः प्रमृता यांति दरिद्राः पापकर्मिणः।।  3।।   उत्सवादुत्सवं यांति स्वर्गात्स्वर्गं सुखात्सुखम्।   श्रद्दधानाश्च दांताश्च धनस्थाः शुभकारिणः।।  4।।   व्यालकुंजरदुर्गेषु सर्पचौरभयेषु च।   हस्तावापेन गच्चंति नास्तिकाः किमतः परम्।।  5।।    प्रियदेवातिधेयाश्च वदान्याह प्रियसाधवः।   क्षेम्यमात्मवतां मार्गमास्थिता हस्तदक्षिणाः।।  6।।   पुलका इव धान्येषु पूत्यंडा इव पक्षिषु।   तद्विधास्ते मनुष्येषु येषां धर्मो न कारणम्।।  7।।   सुशीघ्रमपि धावंतं विधानमनुधावति।   शेते सह शयानेन येन येन यथा कृतम्।।  8।।   उपतिष्ठति तिष्टंतं गच्छंतमनुगच्छति।   करोति कुर्वतः कर्म च्छायेवानुविधीयते।।  9।।   येन येन यथा यद्यत्पुरा कर्म सुनिश्चितम्।   तत्तदेकतरो भुंक्ते नित्यं विहितमात्मना।।  10।।   स्वकर्मफलनिक्षेपं विधानपरिरक्षितम्।   भूतग्राममिमं कालः समंतादपकर्षति।।  11।।   अचोद्यमानानि यथा पुष्पाणि च फलानि च।   स्वं कालं नातिवर्तंते तथा कर्म पुरा कृतम्।।  12।।   सम्मानश्चावमानश्च लाभालाभौ क्षयोदयौ।   प्रवृत्ता विनिवर्तंते निधनांताः पदे पदे।।  13।।   आत्मना विहितं दुःखमात्मना विहितं सुखम्।   गर्भशय्यामुपादाय भुज्यते पौर्वदेहिकम्।।  14।।   बालो युवा वा वृद्धश्च यत्करोति शुभाशुभम्।   तस्यां तस्यामवस्थायां भुंक्ते जन्मनि जन्मनि।।  15।।   यथाधेनुसहस्रेषु वत्सो विंदति मातरम्।   तथा पूर्वकृतं कर्म कर्तारमनुगच्छति ।।  16।।   मलिनं हि यथा वस्त्रं पश्चाच्छुद्ध्ययति वारिणा।   उपवासैः प्रतप्तानां दीर्घं सुखमनंतकम्।।  17।।   दीर्घकालेन तपसा सेवितेन महामते।   धर्मनिर्धूतपापानां संसिध्यंते मनोरथाः।।  18।।   शकुनानामिवाकाशे मत्स्यानामिव चोदके।   पदंय था न दृश्येत तथा पुण्यकृतां गतिः।।  19।।   अलमन्यैरुपालब्धैः कीर्तितैश्च व्यतिक्रमैः।   पेशलं चानुरूपं च कर्तव्यं हितमात्मनः।।  20।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -57,6 +69,11 @@ _युधिष्ठिरने कहा—_ पितामह! व्य�
 <details><summary>Ganguli</summary>
 
 In this state one stains one's acts, and then falls into great distress.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तपोधन व्यासनु शुकनन्नु यारल्लि हुट्टिसिदनु? शुकन जननिय कुरितु तिळिदिल्ल मत्तु आ महात्मन जन्मवृत्तांतवन्नु तिळिदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -90,6 +107,11 @@ In this state one stains one's acts, and then falls into great distress.
 Those that are of sinful acts have to take birth as persons of very indigent circumstances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बालकनागिद्दागले शुकनिगॆ सूक्ष्मज्ञानदल्लि हेगॆ बुद्धियुंटायितु? ई लोकदल्लि बेरॆ यारिगू इंतह अद्वितीय सूक्ष्मबुद्धियिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं च बालस्य सतः सूक्ष्मज्ञाने गता मतिः।  
@@ -116,6 +138,11 @@ Those that are of sinful acts have to take birth as persons of very indigent cir
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाद्युते! इदन्नु विस्तारवागि केळबयसुत्तेनॆ. ई उत्तम अमृतवन्नु केळि ननगॆ तृप्तिये आगुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदिच्छाम्यहं श्रोतुं विस्तरेण महामते।  
@@ -135,6 +162,11 @@ Those that are of sinful acts have to take birth as persons of very indigent cir
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पितामह! शुकन महात्मॆ, आत्मयोग मत्तु विज्ञानगळन्नु मॊदलिनिंद यथावत्तागि ननगॆ हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -161,6 +193,11 @@ Those that are of sinful acts have to take birth as persons of very indigent cir
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “वयस्सिनिंद, कूदलु नॆरॆतुदरिंद, वित्तदिंद मत्तु बंधुगळिंद महात्मनॆनिसिकॊळ्ळुवुदिल्ल. वेदगळन्नु तिळिदिरुववने महात्मनॆंदु ऋषिगळु धर्मनियमवन्नु माडिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हायनैर्न पलितैर्न वित्तैर्न च बन्धुभिः।  
@@ -180,6 +217,11 @@ _भीष्मजीने कहा—_ राजन्! कोई अधि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! नीनु केळुत्तिरुव ऎल्लवक्कॆ तपस्से मूल. इंद्रियगळन्नु संयमदल्लिट्टुकॊंडाग तपस्सागुत्तदॆ. अन्यथा इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +246,11 @@ _भीष्मजीने कहा—_ राजन्! कोई अधि�
 <details><summary>Ganguli</summary>
 
 From famine to famine, from pain to pain, from fear to fear, is their change. They are more dead than those that are dead. Possessed of affluence, from joy to joy, from heaven to heaven, from happiness to happiness, proceed they that are possessed of faith, that are self-restrained, and that are devoted to righteous deeds. They that are unbelievers have to pass, with groping hands, through regions infested by beasts of prey and elephants and pathless tracts teeming with snakes and robbers and other causes of fear. What more need be said of these? They, on the other hand, that are endued with reverence for gods and guests, that are liberal, that have proper regard for persons that are good, and that make gifts in sacrifices, have for theirs the path (of felicity) that belongs to men of cleansed and subdued souls.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळ प्रसंगदिंद दोषवुंटागुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल. अवुगळन्नु हतोटियल्लिट्टुकॊळ्ळुवुदरिंदले मनुष्यनु सिद्धियन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -232,6 +279,11 @@ From famine to famine, from pain to pain, from fear to fear, is their change. Th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सहस्र अश्वमेध मत्तु नूरु वाजपेयगळ फलवु योगदिंद दॊरॆयुव फलद हदिनारनॆये ऒंदु भागक्कू समनागिरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वमेधसहस्रस्य वाजपेयशतस्य च ।  
@@ -257,6 +309,11 @@ From famine to famine, from pain to pain, from fear to fear, is their change. Th
 Those that are not righteous should not be counted among men even as grains without kernel are not counted among grain and as cockroaches are not counted among birds. The acts that one does, follow one even when one runs fast. Whatever acts one does, lie down with the doer who lays himself down.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग निनगॆ शुकन जन्म, योगफल मत्तु अकृतात्मरिगॆ दॊरॆयलु असाध्यवाद अग्र गतिय कुरितु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ते वर्तयिष्यामि जन्मयोगफलं तथा।  
@@ -276,6 +333,11 @@ Those that are not righteous should not be counted among men even as grains with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ कर्णिकारवनगळिंद कूडिद्द मेरु शृंगदल्लि महादेवनु भयंकर भूतगणगळिंद आवृतनागि विहरिसुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -297,6 +359,11 @@ Those that are not righteous should not be counted among men even as grains with
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग शैलराजसुतॆ देवियू कूड अवनॊडनिद्दळु. अल्लिये प्रभु कृष्णद्वैपायननु दिव्य तपस्सन्नु तपिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शैलराजसुता चैव देवी तत्राभवत् पुरा।  
@@ -316,6 +383,11 @@ Those that are not righteous should not be counted among men even as grains with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुसत्तम! आ योगधर्मपरायणनु पुत्रनिगागि योगदिंद आत्मनन्नु प्रवेशिसि आत्मनन्नु धरिसि तपस्सन्नु तपिसुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +409,11 @@ Those that are not righteous should not be counted among men even as grains with
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“ननगॆ अग्नि, भूमि, जल, वायु मत्तु आकाश इवुगळ वीर्यगळिंद सम्मितनाद पुत्रनागलि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्नेर्भूमेरपां वायोरन्तरिक्षस्य वा विभो।  
@@ -357,6 +434,11 @@ Those that are not righteous should not be counted among men even as grains with
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई संकल्पदिंद उत्तम तपस्सिनल्लि तॊडगिद्द अवनु अकृतात्मरिगॆ दॊरकलागद वरवन्नु देवेशनल्लि केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संकल्पेनाथ योगेन दुष्प्रापमकृतात्मभिः ।  
@@ -376,6 +458,11 @@ Those that are not righteous should not be counted among men even as grains with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नूरु वर्षगळ पर्यंत वायुवन्ने आहारवन्नागि सेविसुत्ता आ प्रभुवु बहुरूपी उमापति महादेवनन्नु आराधिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +487,11 @@ Those that are not righteous should not be counted among men even as grains with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि ब्रह्मर्षिगळॆल्लरू, देवर्षिगळू, लोकपालरू, वसुगळॊंदिगॆ साध्यरु, आदित्यरु, रुद्ररु, दिवाकर-निशाकररिब्बरू, मरुतनू, मारुतरू, सागर-सरित्तुगळू, अश्विनीदेवतॆगळिब्बरू, देव-गंधर्वरू, नारद-पर्वतरू, गंधर्व विश्वावसुवू, सिद्ध-अप्सरॆयर गणगळू लोकेशनन्नु प्रार्थिसुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -442,6 +534,13 @@ Those that are not righteous should not be counted among men even as grains with
 Indeed, the sins one does, sit when the doer sits, and run when he runs. The sins act when the doer acts, and, in fact follow the doer like his shadow. Whatever the acts one does by whatever means and under whatever circumstances, are sure to be enjoyed and endured (in respect of their fruits) by the doer in his next life. From every side Time is always dragging all creatures, duly observing the rule in respect of the distance to which they are thrown and which is commensurate with their acts. As flowers and fruits, without being urged, never suffer their proper time to pass away without making their appearance, even so the acts one has done in past life make their appearance at the proper time. Honour and dishonour, gain and loss, destruction and growth, are seen to set in. No one can resist them (when they come). One of them is enduring, for disappear it must after appearance. The sorrows one suffers is the result of one's acts. The happiness one enjoys flows from one's acts. From the time when one lies within the mother's womb one begins to enjoy and endure one's acts of a past life. Whatever acts good and bad one does in childhood, youth, or old age, one enjoys and endures their consequences in one's next life in similar ages. As the calf recognises its dam even when the latter may stand among thousands of her species, after the same manner the acts done by one in one's past life come to one n one's next life (without any mistake) although one may live among thousands of one's species. As a piece of dirty cloth is whitened by being washed in water, after the same manner, the righteous, cleansed by continuous exposure unto the fire of fasts and penances, at last attain to unending happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि महादेवनु शुभ कर्णिकारगळ हारवन्नु धरिसि बॆळदिंगळ चंद्रनंतॆ प्रकाशिसुत्तिद्दनु.
+
+देवदेवर्षिसंकुल दिव्य रम्य वनदल्लि ऋषियु पुत्रनिगागि परम योगदल्लिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र रुद्रो महादेवः कर्णिकारमयीं शुभाम्।  
@@ -464,6 +563,11 @@ Indeed, the sins one does, sit when the doer sits, and run when he runs. The sin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन बण्णवु कुंदलिल्ल. अवनिगॆ याव आयासवू उंटागलिल्ल. मूरु लोकगळल्लियू इदु अद्भुतवागि कंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चास्य हीयते प्राणो न ग्लानिरुपजायते।  
@@ -484,6 +588,11 @@ Indeed, the sins one does, sit when the doer sits, and run when he runs. The sin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ अमिततेजस्विय जटॆयु वैश्वानरन शिखॆयंतॆ तेजस्सिनिंद बॆळगुत्तिदुदु काणुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जटाश्च तेजसा तस्य वैश्वानरशिखोपमाः।  
@@ -503,6 +612,11 @@ Indeed, the sins one does, sit when the doer sits, and run when he runs. The sin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सदा ननगॆ देवचरितॆगळन्नु हेळुत्तिद्द भगवान् मार्कंडेयनु ननगॆ इदन्नु हेळिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -529,6 +643,13 @@ Indeed, the sins one does, sit when the doer sits, and run when he runs. The sin
 O thou of high intelligence, the desires and purposes of those whose sins have been washed off by long-continued penances well-performed, become crowned with fruition.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! आ तपस्सिनिंद उद्दीप्तवागिद्द महात्म व्यासन जटॆयु ईगलू कूड अग्निवर्णदिंद प्रज्वलिसुत्तिदॆ[^bmr_12_310_310_2].
+
+[^bmr_12_310_310_2]: भीष्मनु युधिष्ठिरनिगॆ ई कथॆयन्नु हेळुत्तिरुवाग व्यासनू अल्लिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एता अद्यापि कृष्णस्य तपसा तेन दीपिताः।  
@@ -548,6 +669,11 @@ O thou of high intelligence, the desires and purposes of those whose sins have b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अवन ई विधद तपस्सु मत्तु भक्तिगळिंद प्रसन्नात्मनाद महेश्वरनु अवनिगॆ ऒलियलु मनस्सु माडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -574,6 +700,11 @@ O thou of high intelligence, the desires and purposes of those whose sins have b
 The track of the righteous cannot be discerned even as that of birds in the, sky or that of fishes in the water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवान् त्र्यंबकनु नसुनगुत्ता अवनिगॆ हेळिदनु: “द्वैपायन! आ रीतिय तनयने निनगागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवाच चैवं भगवांस्त्र्यम्बकः प्रहसन्निव।  
@@ -593,6 +724,11 @@ The track of the righteous cannot be discerned even as that of birds in the, sky
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अग्नि, वायु, भूमि, जल मत्तु आकाशगळु ऎष्टु शुद्धवागिवॆयो अष्टे शुद्धात्मनाद महान् सुतनु निनगागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -623,6 +759,11 @@ There is no need of speaking ill of others, nor of reciting the instances in whi
 [^g12_12_323_1_n2]: Both the vernacular translators have misunderstood the first line of this verse although there is no difficulty in it. Apastamva says drishto dharma-vyatikrama; Sahasancha purvesham. What Bhishma says here is that one should not speak of those instances of Vyatikramah and Sahasam.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु अदर भावदल्लिये इरुत्तानॆ. अवन बुद्धियु आत्मनल्लिये लीनवागिरुत्तदॆ. अवनु आत्मनन्ने आश्रयिसिरुत्तानॆ. तन्न तेजस्सिनिंद मूरु लोकगळन्नू आवरिसि केवल यशस्सन्नु पडॆयुत्तानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद्भावभावी तद्‌बुद्धिस्तदात्मा तदपाश्रयः ।  
@@ -632,6 +773,11 @@ There is no need of speaking ill of others, nor of reciting the instances in whi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘वह भगवद्भावमें रँगा होगा, भगवान्‌में ही उसकी बुद्धि होगी, भगवान्‌में ही उसका मन लगा रहेगा और एकमात्र भगवान्‌को ही वह अपना आश्रय समझेगा। उसके तेजसे तीनों लोक व्याप्त हो जायँगे और तुम्हारा वह पुत्र महान् यश प्राप्त करेगा’॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि शुकोत्पत्ति ऎन्नुव मुन्नूराहत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

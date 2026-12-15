@@ -29,6 +29,11 @@ title_full = "034 जिन कर्मोंके करने और न क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! यावकर्मगळन्नु माडि मनुष्यनु प्रायश्चित्तवन्नु माडिकॊळ्ळबेकु? यावुदन्नु माडुवुदरिंद अवनिगॆ पापद बिडुगडॆयागुत्तदॆ? अदन्नु ननगॆ हेळु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कानि कृत्वेह कर्माणि प्रायश्चित्तीयते नरः।  
@@ -59,6 +64,11 @@ _युधिष्ठिरने पूछा—_ पितामह! कि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “विहित कर्मगळन्नु माडदिरुववनू, प्रतिषिद्ध कर्मगळन्नु माडुववनू, सुळ्ळागि नडॆदुकॊळ्ळुववनू प्रायश्चित्तवन्नु माडिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकुर्वन् विहितं कर्म प्रतिषिद्धानि चाचरन्।  
@@ -87,6 +97,11 @@ _व्यासजी बोले—_ राजन्! जो मनुष्�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'After doing what acts does a man become liable to perform expiation? And what are those acts which he must do for being freed from sin?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्योदय-सूर्यास्तम समयगळल्लि निद्रॆमाडुव ब्रह्मचारियू, हागॆये उगुरुगळु कप्पागिरुववनू, हल्लुगळु कप्पागिरुववनू प्रायश्चित्तक्कॆ भागियागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -129,6 +144,13 @@ _व्यासजी बोले—_ राजन्! जो मनुष्�
 Tell me this, O grandsire.'
 
 "Vyasa said, 'Having omitted to do those acts that have been ordained, and done those that have been interdicted, and having behaved deceitfully, a man becomes liable to perform expiation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तम्मनिगॆ विवाहवादरू विवाहितनादगे इरुव अण्ण, अण्णनिगॆ मदुवॆयागुव मॊदले विवाहवाद तम्म, ब्रह्महत्यॆ माडिदवनु, इतररन्नु निंदॆमाडिदवनु, ऎरडनॆय मदुवॆ माडिकॊंडवळु, उपपतियन्निट्टुकॊंडवळु, मत्तु ब्राह्मणनन्नु उपपतियन्निट्टुकॊंडवळु, व्रतभंगनाद ब्रह्मचारि, द्विजरन्नु कॊंदवनु, अपात्ररल्लि दानमाडिदवनु, सत्पात्ररल्लि दानमाडदवनु, ग्रामगळन्नु नाशगॊळिसिदवनु, मांसवन्नु मारुववनु, अग्नियन्नु तिरस्करिसिदवनु, वेदवन्नु मारुववनु, शूद्ररु अथवा स्त्रीयरन्नु वधिसिदवनु - इवरल्लि मॊदलिनवरु नंतरदवरिगिंथ हॆच्चु पापिष्ठरागिरुत्तारॆ.
+
+पशुगळन्नु वधिसिदवनु, वनक्कॆ बॆंकिहच्चिसिदवनु, सुळ्ळु हेळिकॊंडु जीवन नडॆसुववनु, गुरुवन्नु अपमानगॊळिसिदवनु, माडिद प्रतिज्ञॆयन्नु उल्लंघिसिदवनु, सदाचार-मर्यादॆगळन्नु उल्लंघिसिदवनु – इवरॆल्लरू प्रायश्चित्त माडिकॊळ्ळबेकागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -187,6 +209,11 @@ Tell me this, O grandsire.'
 The person in the observance of the Brahmacharya vow, who rises from bed after the sun has risen or goes to bed while the sun is setting, one who has a rotten nail or black teeth, one whose younger brother weds first, one who weds before his elder brother is wedded, one who has been guilty of the slaughter of a Brahmana, one who speaks ill of others, one who weds a younger sister before the elder sister has been wedded, one who weds an elder sister after having wedded a younger one, one who falls away from a vow, one who slays any one of the regenerate classes, one who imparts a knowledge of the Vedas to a person unworthy of it, one who does not impart a knowledge thereof to a person that is worthy of it, one who takes many lives, one who sells flesh, one who has abandoned his (sacred) fire, one who sells a knowledge of the Vedas, one who slays his preceptor or a woman, one born in a sinful family, one who slays an animal wilfully, one who sets fire to a dwelling house, one who lives by deceit, one who acts in opposition to his preceptor, and one who has violated a compact,--these all are guilty of sins requiring expiation. I shall now mention other acts that men should not do, viz., acts that are interdicted by both the world and the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोकक्कू वेदक्कू विरुद्धवागिरुव मत्तु माडबारदिरुव कार्यगळ कुरितु हेळुत्तेनॆ. अवुगळन्नु एकाग्रमनस्सिनिंद केळु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकार्याणि तु वक्ष्यामि यानि तानि निबोध मे।  
@@ -218,6 +245,11 @@ The person in the observance of the Brahmacharya vow, who rises from bed after t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वधर्मवन्नु बिडुवुदु, परधर्मवन्नु आचरिसुवुदु, यज्ञवन्नु माडिसबारदवनिंद यज्ञमाडिसुवुदु, तिन्न बारदवुगळन्नु तिन्नुवुदु, शरणागतरादवन्नु तॊरॆयुवुदु, सेवकर भरण-पोषणॆ माडदिरुवुदु, उप्पु-बॆल्ल मुंतादवुगळन्नु मारुवुदु, पशु-पक्षिगळन्नु कॊल्लुवुदु, शक्तियिद्दरू आधानवे मॊदलाद कर्मगळन्नु माडदे इरुवुदु, नित्यकर्मगळाद गोग्रास नीडुवुदु मुंतादवुगळन्नु माडदे इरुवुदु, ब्राह्मणरिगॆ दक्षिणॆगळन्नु कॊडदे इरुवुदु, ब्राह्मणर स्वत्तन्नु अपहरिसुवुदु – इवुगळु माडबारद कर्मगळु ऎंदु धर्मवन्नु तिळिदुकॊंडिरुववरु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -256,6 +288,11 @@ The person in the observance of the Brahmacharya vow, who rises from bed after t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆयिंद जगळवाडि बेरॆयागुव मग, गुरुपत्नियॊडनॆ मलगिद शिष्य, मत्तु अधर्मदिंद मक्कळन्नु पडॆयदे इरुववनु - इवरु अधार्मिक जनरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पित्रा विवदते पुत्रो यश्च स्याद् गुरुतल्पगः।  
@@ -286,6 +323,11 @@ The person in the observance of the Brahmacharya vow, who rises from bed after t
 Listen to me with concentrated attention.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदन्नु माडुवुदरिंद मत्तु माडदे इरुवुदरिंद जनरु प्रायश्चित्तक्कॆ भागियागुत्तारॆ ऎन्नुवुदन्नु विस्तारवागि हेळिद्दायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तान्येतानि कर्माणि विस्तरेणेतरेण च।  
@@ -310,6 +352,11 @@ Listen to me with concentrated attention.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ईग मानवनु यावुदे कर्मगळन्नु माडिदरू याव कारणगळिंद अवनिगॆ पापगळु अंटिकॊळ्ळुवुदिल्ल ऎन्नुवुदन्नु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +386,11 @@ Listen to me with concentrated attention.
 <details><summary>Ganguli</summary>
 
 The rejection of one's own creed, the practice of other people's creed, assisting at the sacrifice or the religious rites of one that is not worthy of such assistance, eating of food that is forbidden, deserting one that craves protection, neglect in maintaining servants and dependants, selling salt and treacle (and similar other substances), killing of birds and animals, refusal, though competent, to procreate upon a soliciting woman, omission to present the daily gifts (of handfuls of grass to kine and the like), omission to present the dakshina, humiliating a Brahmana,--these all have been pronounced by persons conversant with duty to be acts that no one should do.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदांति ब्राह्मणनु रणदल्लि शस्त्रवन्नु हिडिदु कॊल्ललु बंदाग अवनन्नु संहरिसिदरॆ ब्रह्महत्या दोषवु तगलुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -373,6 +425,11 @@ The son that quarrels with the father, the person that violates the bed of his p
 There is a mantra in the Vedas, O son of Kunti, that lays this down, I declare unto thee only those practices that are sanctioned by the authority of the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! इदर कुरितागि वेददल्लि मंत्रवॊंदु हेळल्पट्टिदॆ. वेदप्रमाणविहितवाद आ धर्मवन्ने नानु निनगॆ हेळुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति चाप्यत्र कौन्तेय मन्त्रो वेदेषु पठ्यते।  
@@ -397,6 +454,11 @@ There is a mantra in the Vedas, O son of Kunti, that lays this down, I declare u
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणोचित कर्मगळिंद भ्रष्टनागिरुव आततायियन्नु कॊल्लुवुदरिंद ब्रह्महंतकनागुवुदिल्ल. क्रोधवे क्रोधवन्नु ऎदुरिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -428,6 +490,11 @@ There is a mantra in the Vedas, O son of Kunti, that lays this down, I declare u
 One who slays a Brahmana that has fallen away from his own duties and that advances, weapon in hand, with intent to slaughter, does not truly become the slayer of a Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्राणहोगुव समयदल्लि मत्तु हागॆये अज्ञानदिंद मद्यवन्नु सेविसिदरू धर्मपरर प्रकार अवरिगॆ पुनः संस्कारवागलेबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणात्यये तथाज्ञानादाचरन्मदिरामपि ।  
@@ -453,6 +520,11 @@ One who slays a Brahmana that has fallen away from his own duties and that advan
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! तिन्नबहुदादुदर मत्तु तिन्नबारद विषयगळ कुरितु ऎल्लवन्नू हेळिद्दायितु. प्रायश्चित्त विधानदिंद ई ऎल्ल पापगळिंदलू शुद्धियागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते सर्वमाख्यातं कौन्तेयाभक्ष्यभक्षणम्।  
@@ -476,6 +548,11 @@ One who slays a Brahmana that has fallen away from his own duties and that advan
 <details><summary>Ganguli</summary>
 
 In such a case it is the wrath of the slayer that proceeds against the wrath of the slain. A person by drinking alcoholic stimulants in ignorance or upon the advice of a virtuous physician when his life is at peril, should have the regenerating ceremonies performed once more in his case. All that I have told thee, O son of Kunti, about the eating of interdicted food, may be cleansed by such expiatory rites. Connection with the preceptor's wife at the preceptor's command does not stain the pupil. The sage Uddalaka caused his son Swetaketu to be begotten by a disciple.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गुरुविन कार्यसिद्धिगागि गुरुपत्नियॊडनॆ संभोगिसिदरॆ मनुष्यनु दूषितनागुवुदिल्ल. उद्दालकनु श्वेतकेतुवन्नु शिष्यनिंदले पडॆदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -505,6 +582,11 @@ In such a case it is the wrath of the slayer that proceeds against the wrath of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुविगागि मत्तु आपत्तु बंदाग कळ्ळतन माडुवुदु निषेधवल्ल. मनस्सिनल्लि यावुदे कामनॆगळन्नु इट्टुकॊळ्ळदे, पुनः पुनः कळ्ळतन माडदे, ब्राह्मणरदल्लदवुगळन्नु कळ्ळतन माडुवुदरिंद मत्तु कळ्ळतन माडिदुदन्नु इतररिगॆ नीडुवुदरिंद दोषवॆनिसुवुदिल्ल. कदिद वस्तुवन्नु स्वंतक्कॆ उपयोगिसिकॊळ्ळदे इरुववनू पापलिप्तनागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्तेयं कुर्वंश्च गुर्वर्थमापत्सु न निषिध्यते।  
@@ -526,6 +608,11 @@ In such a case it is the wrath of the slayer that proceeds against the wrath of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न अथवा इतरर प्राणापत्तिन कालदल्लि, गुरुविगागि, स्त्रीयरल्लि मत्तु विवाहमाडिसुवल्लि सुळ्ळुहेळुववनु दोषियागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -552,6 +639,11 @@ In such a case it is the wrath of the slayer that proceeds against the wrath of 
 A person by committing theft for the sake of his preceptor in a season of distress is not stained with sin. One, however, that takes to thieving for procuring enjoyments for himself becomes stained. One is not stained by stealing from other than Brahmanas (in a season of distress and for the sake of one's preceptor). Only one that steals under such circumstances without himself appropriating any portion thereof is untouched by sin.
 
 A falsehood may be spoken for saving one's own life or that of another, or for the sake of one's preceptor, or for gratifying a woman, or for bringing about a marriage.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वप्नदल्लि वीर्यस्खलनवादरॆ ब्रह्मचारिय व्रतदल्लि भंगवायितॆनिसुवुदिल्ल. अदक्कॆ अग्नियल्लि समित्तु मत्तु तुप्पद होमवन्ने प्रायश्चित्तवॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -582,6 +674,11 @@ A falsehood may be spoken for saving one's own life or that of another, or for t
 <details><summary>Ganguli</summary>
 
 One's vow of Brahmacharya is not broken by having wet dreams.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अण्णनु पतितनागिद्दरॆ अथवा परिव्राजकनागिद्दरॆ तम्मनु मॊदलु विवाहमाडिकॊंडरू दूषितनागुवुदिल्ल. हागॆये इन्नॊब्बन स्त्रीयु संतानक्कागि भिक्षॆ बेडिदाग अवळॊडनॆ संगमाडिदरॆ अदु धर्मद दूषकवॆनिसिकॊळ्ळुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -620,6 +717,11 @@ One's vow of Brahmacharya is not broken by having wet dreams.
 In such cases the expiation laid down consists in the pouring of libations of clarified butter on the blazing fire. If the elder brother be fallen or has renounced the world, the younger brother does not incur sin by marrying.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुम्म सुम्मने व्यर्थवागि पशुवधॆयन्नु माडबारदु. विधिवत्तागि संस्कारसहितवागि पशुवधॆयन्नु माडिदरॆ अदु पशुगळिगॆ अनुग्रहवन्नु माडिद हागॆये आगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृथा पशुसमालम्भं नैव कुर्यान्न कारयेत्।  
@@ -653,6 +755,11 @@ In such cases the expiation laid down consists in the pouring of libations of cl
 Solicited by a woman, connection with her is not destructive of virtue. One should not slay or cause to be slain an animal except in a sacrifice. Animals have become sacred (fit for sacrifice) through the kindness manifested towards them by the Creator himself in the ordinance laid down by him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अज्ञानदिंद अनर्ह ब्राह्मणनिगॆ दानमादडिदरॆ अदरल्लि दोषविल्ल. अपात्रनॆंदु तिळिदू दानमाडबारदु. अथवा सत्पात्रनॆंदु तिळिदू दानकॊडदे इरबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनर्हे ब्राह्मणे दत्तमज्ञानात् तन्न दूषकम्।  
@@ -677,6 +784,11 @@ Solicited by a woman, connection with her is not destructive of virtue. One shou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+व्यभिचारिणियाद पत्नियन्नु तिरस्करिसुवुदु पापवल्ल. अदरिंद अवळू पवित्रळागुवळु मत्तु पतियू दोषविल्लदवनागुवनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -707,6 +819,11 @@ Solicited by a woman, connection with her is not destructive of virtue. One shou
 <details><summary>Ganguli</summary>
 
 By making a gift in ignorance to an undeserving Brahmana one does not incur sin. The omission (through ignorance) to behave with liberality towards a deserving person does not lead to sin. By casting off an adulterous wife one does not incur sin. By such treatment the woman herself may be purged while the husband may avoid sin. One who knows the true use of the Soma juice, does not incur sin by selling it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सोमद तत्त्ववन्नु तिळिदु अदन्नु मारिदरॆ अदरल्लि दोषविल्ल. असमर्थनाद सेवकनन्नु विसर्जिसुवुदरल्लि दोषविल्ल. गोवुगळ सलुवागि हुल्लु बरलॆंदु काडन्नु सुट्टरू अदु दोषवॆनिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -740,6 +857,11 @@ By making a gift in ignorance to an undeserving Brahmana one does not incur sin.
 By dismissing a servant who is incompetent to render service one is not touched by sin. I have now said unto thee those acts by doing which one does not incur sin. I shall now speak to thee of expiation in detail.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! याव कर्मगळन्नु माडिदरॆ दोषवॆल्लवॆंदु हेळिद्दायितु. ईग प्रायश्चित्तगळ कुरितु विस्तारवागि हेळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तान्येतानि कर्माणि यानि कुर्वन्न दुष्यति।  
@@ -749,6 +871,11 @@ By dismissing a servant who is incompetent to render service one is not touched 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतनन्दन! ये सब तो मैंने वे कर्म बताये हैं, जिन्हें करनेवाला दोषका भागी नहीं होता है। अब मैं विरतारपूर्वक प्रायश्चित्तोंका वर्णन करूँगा॥३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि प्रायश्चित्तीय ऎन्नुव मूवत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

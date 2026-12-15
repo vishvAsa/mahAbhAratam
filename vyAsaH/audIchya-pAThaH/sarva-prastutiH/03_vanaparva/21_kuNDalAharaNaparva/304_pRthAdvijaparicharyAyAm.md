@@ -14,6 +14,11 @@ title_full = "304 कुन्तीका पितासे वार्ता
 
 कुन्तीका पितासे वार्तालाप और ब्राह्मणकी परिचर्या
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुंतियु ऒप्पिकॊळ्ळलु राजनु अवळन्नु मुनिसेवॆगॆ नियोजिसिद्दु (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "304 कुन्तीका पितासे वार्ता
 <details><summary>Ganguli</summary>
 
 "Kunti said, 'According to thy promise, I will, O king, with concentrated mind, serve that Brahmana. O foremost of kings, I do not say this falsely. It is my nature to worship Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुंतियु हेळिदळु: “राजन्! राजेंद्र! प्रयत्निसि ब्राह्मणनन्नु निन्न प्रतिज्ञॆयंतॆ पूजिसि सेविसुत्तेनॆ. नानु सुळ्ळन्नाडुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _कुन्ती बोली—_ राजन्! मैं नियमो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजरन्नु पूजिसुवुदे नन्न स्वभाव. निनगॆ प्रियवादुदन्नु माडुवुदू नन्न परम श्रेयस्सु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष चैव स्वभावो मे पूजयेयं द्विजानिति।  
@@ -84,6 +99,11 @@ _कुन्ती बोली—_ राजन्! मैं नियमो�
 And, as in the present case, my doing so would be agreeable to thee, even this would be highly conducive to my welfare. Whether that worshipful one cometh in the evening, or in morning, or at night or even at midnight, he will have no reason to be angry with me! O foremost of kings, to do good by serving the twice-born ones, observing all thy commands, is what I consider to be highly profitable to me, O best of men!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई भगवाननु सायंकाल अथवा बॆळिग्गॆ अथवा रात्रि अथवा मध्यरात्रियल्लिये बरलि अवनु नन्न मेलॆ कुपितनागुवंतॆ माडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्येवैष्यति सायाह्ने यदि प्रातरथो निशि।  
@@ -103,6 +123,11 @@ And, as in the present case, my doing so would be agreeable to thee, even this w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! निन्न आदेशदंतॆ द्विजरन्नु पूजिसुवुदु नन्न लाभदल्लिदॆ. नरोत्तम! नानु हितवादुदन्ने माडलु निंतिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +158,11 @@ And, as in the present case, my doing so would be agreeable to thee, even this w
 <details><summary>Ganguli</summary>
 
 Do thou, therefore, O foremost of monarchs rely on me!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! चिंतॆयिल्लदवनागिरु. निन्न मनॆयल्लि वासिसिरुवाग ई द्विजोत्तमनु ऎंदू कडॆगणिसल्पडुवुदिल्ल. सत्यवन्ने निनगॆ हेळुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -171,6 +201,11 @@ Do thou, therefore, O foremost of monarchs rely on me!
 That best of Brahmanas, while residing in thy house, shall never have cause for dissatisfaction. I tell thee truly. I shall, O king, be always attentive to that which is agreeable to this Brahmana, and what is fraught also with good to thee. O sinless one! I know full well that Brahmanas that are eminently virtuous, when propitiated bestow salvation, and when displeased, are capable of bringing about destruction upon the offender.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! द्विजनिगॆ प्रियवादुदन्नू निनगॆ हितवादुदन्नू माडलु प्रयत्निसुत्तेनॆ. राजन्! निन्न ई मानसिक ज्वरवन्नु तॊरॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् प्रियं च द्विजस्यास्य हितं चैव तवानघ।  
@@ -197,6 +232,11 @@ That best of Brahmanas, while residing in thy house, shall never have cause for 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! महाभाग ब्राह्मणरु पूजितरादरॆ दाटिसलु मत्तु विपरीतवादरॆ वधिसलु समर्थरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणा हि महाभागाः पूजिताः पृथिवीपते।  
@@ -220,6 +260,11 @@ That best of Brahmanas, while residing in thy house, shall never have cause for 
 <details><summary>Ganguli</summary>
 
 Therefore, I shall please this foremost of Brahmanas. Thou wilt not, O monarch, come to any grief from that best of regenerate persons, owing to any act of mine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई विषयवन्नु तिळिदुकॊंडे नानु द्विजोत्तमनन्नु तृप्तिगॊळिसुत्तेनॆ. राजन्! नन्निंदागि ई द्विजसत्तमनिंद निनगॆ व्यथॆयन्नु तरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -253,6 +298,13 @@ Therefore, I shall please this foremost of Brahmanas. Thou wilt not, O monarch, 
 In consequence of the transgressions of monarchs, Brahmanas, O foremost of kings, became the cause of evil to them, as Chyavana had become, in consequence of the act of Sukanya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! हिंदॆ सुकन्यॆयिंद च्यवननु[^bmr_03_288_288_1] हेगो हागॆ अपराधदिंद द्विजरु राजरिगॆ अश्रेयस्सन्नु तरुत्तारॆ.
+
+[^bmr_03_288_288_1]: च्यवनन विषयदल्लि सुकन्यॆयु ऎसगिद अपराधद कुरितु आरण्यक पर्वद अध्याय 122रल्लि बंदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपराधेऽपि राजेन्द्र राज्ञामश्रेयसे द्विजाः।  
@@ -278,6 +330,11 @@ In consequence of the transgressions of monarchs, Brahmanas, O foremost of kings
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरेंद्र! नीनु ब्राह्मणनिगॆ मातुकॊट्टंतॆ नानु परम नियमदिंद ई द्विजोत्तमन सेवॆयन्नु माडुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -329,6 +386,11 @@ In consequence of the transgressions of monarchs, Brahmanas, O foremost of kings
 I will, therefore, O king, with great regularity, wait upon that best of Brahmanas according to thy instructions in that respect!' And when she had thus spoken at length, the king embraced and cheered her, and instructed her in detail as to what should be done by her. And the king said, 'Thou shall, O gentle maid, act even thus, without fear, for my good as also thy own, and for the good of thy race also, O thou of faultless limbs!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “भद्रे! नंदिनी! हौदु. नीनु शंकॆयिल्लदे ननगागि, नन्न कुलक्कागि मत्तु निनगागियू ई कर्तव्यवन्नु माडबेकु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतत् त्वया भद्रे कर्तव्यमविशङ्कया।  
@@ -354,6 +416,11 @@ _राजा बोले—_ भद्रे! अनिन्दिते! म
 And having said this the illustrious Kuntibhoja, who was devoted to the Brahmanas, made over the girl Pritha to that Brahmana, saying, 'This my daughter, O Brahmana, is of tender age and brought up in luxury.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ हेळि, सुतवत्सल महायश कुंतिभोजनु तन्न कन्यॆ पृथॆयन्नु आ द्विजनिगॆ दासियागि कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तु तां कन्यां कुन्तिभोजो महायशाः।  
@@ -373,6 +440,11 @@ And having said this the illustrious Kuntibhoja, who was devoted to the Brahmana
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ब्रह्मन्! इवळु नन्न मगळु बालकियु सुखदिंद बॆळॆयुत्तिद्दाळॆ. अवळिंद एनादरू अपराधवादरॆ निन्न हृदयक्कॆ तॆगॆदुकॊळ्ळबेड.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +472,11 @@ And having said this the illustrious Kuntibhoja, who was devoted to the Brahmana
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाभाग द्विजरु नित्यवू वृद्ध, बाल मत्तु तपस्विगळु विरुद्धवागि नडॆदुकॊंडरू अवर मेलॆ कोपगॊळ्ळुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विजातयो महाभागा वृद्धबालतपस्विषु ।  
@@ -419,6 +496,11 @@ And having said this the illustrious Kuntibhoja, who was devoted to the Brahmana
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! अपराधवु अती दॊड्डदादरू द्विजरु क्षमिसुत्तारॆ. यथाशक्तिय ई पूजॆयन्नु यथोत्साहदिंद स्वीकरिसु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -443,6 +525,11 @@ And having said this the illustrious Kuntibhoja, who was devoted to the Brahmana
 <details><summary>Ganguli</summary>
 
 If, therefore, she transgresses at any time, do thou not take that to heart! Illustrious Brahmanas are never angry with old men, children, and ascetics, even if these transgress frequently. In respect of even a great wrong forgiveness is due from the regenerate. The worship, therefore, O best of Brahmanas, that is offered to the best of one's power and exertion, should be acceptable!' Hearing these words of the monarch, the Brahmana said, 'So be it!' Thereupon, the king became highly pleased and assigned unto him apartments that were white as swans or the beams of the moon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“हागॆये आगलि!” ऎंदु अवनु हेळलु राजनु प्रीतनागि हंस मत्तु चंद्रन किरणगळिगॆ समान बण्णद गृहवन्नु निवेदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -476,6 +563,11 @@ If, therefore, she transgresses at any time, do thou not take that to heart! Ill
 And in the room intended for the sacrificial fire, the king placed a brilliant seat especially constructed for him. And the food and other things that were offered unto the Brahmana were of the same excellent kind. And casting aside idleness and all sense of self-importance, the princess addressed herself with right good will to wait upon the Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि अग्निय पक्कदल्लि अवनिगॆ सुंदर पीठवन्नु ऒदगिसिदनु. अहारादि सर्ववन्नू हागॆये ऒदगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राग्निशरणे क्लृप्तमासनं तस्य भानुमत्।  
@@ -504,6 +596,11 @@ And in the room intended for the sacrificial fire, the king placed a brilliant s
 <details><summary>Ganguli</summary>
 
 And the chaste Kunti, endued with purity of conduct, went thither for serving the Brahmana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजपुत्रियु आलस्य मत्तु जंबवन्नु बदिगिट्टु ब्राह्मणन आराधनॆयल्लि परम प्रयत्नदिंद तन्नन्नु तॊडगिसिकॊंडळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -542,6 +639,11 @@ And the chaste Kunti, endued with purity of conduct, went thither for serving th
 And duly waiting upon that Brahmana as if he were a very god, she gratified him highly."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि आ सती पृथाळु शुचियागिद्दुकॊंडु विधिवत्तागि देवनन्नु संतोषगॊळिसुवंतॆ अवन परिचारिकॆयागिद्दळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र सा ब्राह्मणं गत्वा पृथा शौचपरा सती।  
@@ -551,6 +653,11 @@ And duly waiting upon that Brahmana as if he were a very god, she gratified him 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 बाहर-भीतरसे शुद्ध हो सती-साध्वी पृथा उन पूजनीय ब्राह्मणके पास जाकर देवताकी भाँति उनकी विधिवत् आराधना करके उन्हें पूर्णरूपसे संतुष्ट रखने लगी॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि कुंडलाहरण पर्वदल्लि पृथाद्विजपरिचर्यॆयल्लि इन्नूराऎंभत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

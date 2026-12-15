@@ -21,6 +21,11 @@ title_full = "004 कथा-प्रवेश"
 
 कथा-प्रवेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नैमिषारण्यक्कॆ उग्रश्रवन आगमन, ऋषिगळु कथॆगळन्नु प्रारंभिसुव मॊदलु शौनकन बरवन्नु कायलु केळिकॊळ्ळुवुदु (1-7). आह्नीकगळन्नु मुगिसि शौनकनु सभॆगॆ बरुवुदु (8-11).
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -35,6 +40,13 @@ title_full = "004 कथा-प्रवेश"
 (Pauloma Parva)
 
 'UGRASRAVA SAUTI, the son of Lomaharshana, versed in the Puranas, while present in the forest of Naimisha, at the twelve years' sacrifice of Saunaka, surnamed Kulapati, stood before the Rishis in attendance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमहर्षण पुत्र उग्रश्रव सूत पौराणिकनु नैमिषारण्यदल्लि कुलपति शौनकन हन्नॆरडु वर्षगळ सत्रदल्लि सेरिद्द ऋषिगळ मध्यॆ आगमिसिदनु. [^bmr_01_004_4_1]
+
+[^bmr_01_004_4_1]: महाभारतद मॊदलने अध्यायद मॊदलने श्लोक मत्तु नाल्कनॆय अध्यायद मॊदलने श्लोक इवॆरडू ऒंदे आगिवॆ मत्तु इवॆरडू महाभारत कथॆय ऎरडु प्रारंभगळन्नु सूचिसुत्तवॆ ऎन्नुवुदन्नु गमनिसबेकु. ई रीतिय ऎरडु प्रारंभगळु आकस्मिकवागिल्ल मत्तु इदु महाभारतद आकार, वस्तु मत्तु कार्यद ऒंदु अविभाज्य अंग ऎंदु महाभारतद पंडितरल्लॊब्बराद विश्व पि. अड्लूरि अवरु वादिसिद्दारॆ (Vishwa P. Adluri, Frame Narratives and Forked Beginnings: Or, How to Read the Adiparvan, Journal of Vaishnava Studies)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +77,11 @@ title_full = "004 कथा-प्रवेश"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+श्रमपट्टु पुराणगळल्लि पांडित्यवन्नु पडॆदिद्द पौराणिकनु अंजलीबद्धनागि अवरन्नु केळिदनु: "नीवु एनन्नु केळलु बयसुत्तीरि? निमगॆ एनन्नु हेळलि?"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौराणिकः पुराणे कृतश्रमः स कृताञ्जलिस्तानुवाच । किं भवन्तः श्रोतुमिच्छन्ति किमहं ब्रवाणीति ॥ २ ॥
@@ -91,6 +108,15 @@ title_full = "004 कथा-प्रवेश"
 <details><summary>Ganguli</summary>
 
 Having studied Puranas with meticulous devotion and thus being thoroughly acquainted with them, he addressed them with joined hands thus, 'I have graphically described to you the history of Utanka which is one of the causes of King Janamejaya's Snake-sacrifice. What, revered Sirs, do ye wish to hear now?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु हेळिदरु: “लोमहर्षण! नीनु नमगॆ हेळुव उत्तम कथॆगळन्नु केळलु कातुररागिद्देवॆ.  आदरॆ सद्य शौनकनु अग्निपूजॆयल्लि निरतनागिद्दानॆ. [^bmr_01_004_4_2] [^bmr_01_004_4_3]
+
+[^bmr_01_004_4_2]: परमं लोमहर्षणे वक्ष्यमास्त्वां न प्रतिवक्ष्यसि वचःशुश्रूषतां कथायोगं नः कथायोगे। अर्थात्: "लोमहर्षणे! नावु योग्य कथॆयन्नु हेळुवुदक्के केळिकॊळ्ळुत्तेवॆ. योग्य कथॆगळन्नु केळलु उत्सुकरागिरुव नमगॆ अवुगळन्नु हेळुवॆयंतॆ."
+
+[^bmr_01_004_4_3]: तत्र भवान् कुलपतिस्तु शौनकोऽग्निशरणमध्यास्ते।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -150,6 +176,13 @@ What shall I relate to you?' The holy men replied, 'O son of Lomaharshana, we sh
 He is acquainted with those divine stories which relate to the gods and asuras. He adequately knoweth the histories of men, serpents, and Gandharvas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆ, असुर, मनुष्य, उरग, मत्तु गंधर्वर सर्व दिव्य कथॆगळन्नू अवनु तिळिदिद्दानॆ. [^bmr_01_004_4_4]
+
+[^bmr_01_004_4_4]: देवतासुरसंश्रिताः ।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽसौ दिव्याः कथा वेद देवतासुरसंश्रिताः।  
@@ -186,6 +219,11 @@ He is acquainted with those divine stories which relate to the gods and asuras. 
 Further, O Sauti, in this sacrifice that learned Brahmana is the chief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सौति! आ विद्वान् द्विजनु ई यज्ञद कुलपति. दक्षनू, धृतव्रतनू, धीमंतनू मत्तु शास्त्र अरण्यकगळ गुरुवू आद अवनु सत्यवादि, ताळ्मि, तपस्वि, मत्तु नियतव्रतनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चाप्यस्मिन् मखे सौते विद्वान् कुलपतिर्द्विजः।  
@@ -220,6 +258,11 @@ Further, O Sauti, in this sacrifice that learned Brahmana is the chief.
 <details><summary>Ganguli</summary>
 
 He is able, faithful to his vows, wise, a master of the Sastras and the Aranyaka, a speaker of truth, a lover of peace, a mortifier of the flesh, and an observer of the penances according to the authoritative decrees. He is respected by us all. It behoveth us therefore to wait for him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नमगॆल्लरिगू मान्यनाद अवन बरवन्नु कायबेकु. अवनु ई परमार्चित गुरुविन आसनदल्लि कुळितुकॊंडाग आ द्विजसत्तमनु एनन्नु केळुत्तानो अदन्ने हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -284,6 +327,11 @@ And when he is seated on his highly respected seat, thou wilt answer what that b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “हागॆये आगलि. ई गुरुपीठदल्लि आ महात्मनु कुळितुकॊंड नंतर अवनु विविध विषयगळ याव पुण्य कथॆयन्नु केळलु बयसुत्तानो अदन्ने हेळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमस्तु गुरौ तस्मिन्नुपविष्टे महात्मनि।  
@@ -309,6 +357,15 @@ _उग्रश्रवाजीने कहा—_ एवमस्तु (�
 <details><summary>Ganguli</summary>
 
 After a while that excellent Brahmana (Saunaka) having duly finished all his duties, and having propitiated the gods with prayers and the manes with oblations of water, came back to the place of sacrifice, where with Sauti seated before was the assembly of saints of rigid vows sitting at ease.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदे समयक्कॆ विप्रर्षभनु यथाक्रमवागि सर्व कार्यगळन्नु पूरैसि, देवतॆगळन्नु स्तुतिसि, पितृगळिगॆ तर्पणवन्नित्तु, सूतपुत्रनॊंदिगॆ ब्रह्मर्षि सिद्धरु कुळितिद्द यज्ञ शालॆगॆ बंदनु. ऋत्विकरु मत्तु सदस्यर मध्यदल्लि कुळितुकॊंड गृहपति शौनकनु इदन्नु हेळिदनु. [^bmr_01_004_4_5] [^bmr_01_004_4_6]
+
+[^bmr_01_004_4_5]: सोऽथ विप्रर्षभः सर्वं कृत्वा कार्यं यथाविधि।
+
+[^bmr_01_004_4_6]: यत्र ब्रह्मर्षयः सिद्धाः सुखासीना धृतव्रताः।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -360,6 +417,11 @@ And when Saunaka was seated in the midst of the Ritwiks and Sadhyas, who were al
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ऋत्विजों और सदस्योंके बैठ जानेपर कुलपति शौनकजी भी वहाँ बैठे और इस प्रकार बोले॥१२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि पौलोमपर्वदल्लि कथाप्रवेश ऎन्नुव नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

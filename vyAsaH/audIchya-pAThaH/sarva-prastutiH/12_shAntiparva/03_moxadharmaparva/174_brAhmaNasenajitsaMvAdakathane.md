@@ -15,6 +15,11 @@ title_full = "174 शोकाकुल चित्तकी शान्ति
 
 शोकाकुल चित्तकी शान्तिके लिये राजा सेनजित् और ब्राह्मणके संवादका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शोकाकुल चित्तद शांतिगागि राजा सेनजित् मत्तु ब्राह्मण संवाददल्लि पिंगलगीतॆ (1-53).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -29,6 +34,13 @@ title_full = "174 शोकाकुल चित्तकी शान्ति
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! पार्थिव! इदूवरॆगॆ नीनु राजधर्मवन्नु आश्रयिसिदवर शुभ धर्मगळ कुरितु हेळिदॆ. ईग आश्रमिगळ श्रेष्ठ धर्मद कुरितु हेळबेकु.” [^bmr_12_168_168_1]
+
+[^bmr_12_168_168_1]: सेनजित् मत्तु ब्राह्मणर संवादवु ई मॊदलु इदे शांतिपर्वद अध्याय 24रल्लि व्यासनु युधिष्ठिरनिगॆ उपदेशरूपदल्लि हेळिद्दिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -77,6 +89,11 @@ _राजा युधिष्ठिरने कहा—_ पितामह
 "Bhishma said, 'Religion hath many doors. The observance of (the duties prescribed by) religion can never be futile. Duties have been laid down with respect to every mode of life. (The fruits of those duties are invisible, being attainable in the next world.) The fruits, however, of Penance directed towards the soul are obtainable in this world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “सर्वत्र स्वर्गसंबंधी सत्यफलवन्नु नीडुव तपस्सिन उल्लेखविदॆ. धर्मक्कॆ अनेक द्वारगळिवॆ. इल्लि याव क्रियॆगळू विफलवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वत्र विहितो धर्मः स्वर्ग्यः सत्यफलं तपः।  
@@ -117,6 +134,13 @@ _भीष्मजी बोले—_ युधिष्ठिर! वेद�
 Whatever be the object to which one devotes oneself, that object, O Bharata, and nothing else, appears to one as the highest of acquisitions fraught with the greatest of blessings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! यार्यारु याव्याव विषयगळ कुरितु पूर्ण निश्चयवन्नु पडॆदिरुत्तारो अवन्ने अवरु कर्तव्यगळॆंदु तिळियुत्तारॆ. अन्यवन्नु कर्त्यव्यगळॆंदु तिळियुवुदिल्ल. [^bmr_12_168_168_2]
+
+[^bmr_12_168_168_2]: विषये ऎंब पाठांतरविदॆ (गीता प्रॆस्). ई अनुवाददल्लि विषये ऎन्नुवुदन्ने सरियॆंदु परिगणिसिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मिन् यस्मिंस्तु विषये यो यो याति विनिश्चयम्।  
@@ -145,6 +169,11 @@ Whatever be the object to which one devotes oneself, that object, O Bharata, and
 <details><summary>Ganguli</summary>
 
 When one reflects properly (one's heart being purified by such reflection), one comes to know that the things of this world are as valueless as straw. Without doubt, one is then freed from attachment in respect of those things.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संसारद विषयगळु सारहीनवॆंदु अरितुकॊंडु बंदंतॆ वैराग्यवु हुट्टिकॊळ्ळुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -181,6 +210,11 @@ When the world, O Yudhishthira, which is full of defects, is so constituted, eve
 "Yudhishthira said, 'Tell me, O grandsire, by what frame of soul should one kill one's grief when one loses one's wealth, or when one's wife, or son, or sire, dies.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! हीगॆ ई लोकदल्लि अनेक दोषगळिवॆ ऎंदु तिळिदुकॊंडु मनुष्यनु तन्न मोक्षक्कॆ प्रयत्निसबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं व्यवसिते लोके बहुदोषे युधिष्ठिर।  
@@ -210,6 +244,11 @@ When the world, O Yudhishthira, which is full of defects, is so constituted, eve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! धननष्टवादाग अथवा पत्नि, पुत्र अथवा तंदॆय मृत्युवादाग याव बुद्धियिंद मनुष्यनु तन्न शोकवन्नु निवारिसिकॊळ्ळबेकु. अदर कुरितु ननगॆ हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +285,11 @@ _युधिष्ठिरने पूछा—_ दादाजी! धन�
 "Bhishma said, 'When one's wealth is lost, or one's wife or son or sire is dead, one certainly says to oneself 'Alas, this is a great sorrow!' But then one should, by the aid of reflection, seek to kill that sorrow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “धनवु नष्टवादरॆ अथवा पत्नि, पुत्र अथवा तंदॆयु मृतरादरॆ “अय्यो दुःखवे!” ऎंदु योचिसि शोकवन्नु दूरगॊळिसुवंथद्दन्नु माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नष्टे धने वा दारे वा पुत्रे पितरि वा मृते।  
@@ -278,6 +322,11 @@ In this connection is cited the old story of the speech that a regenerate friend
 "Senajit said, 'What is that intelligence, what is that penance, O learned Brahmana, what is that concentration of mind, O thou that hast wealth of asceticism, what is that knowledge, and what is that learning, by acquiring which thou dost not yield to sorrow?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई विषयदल्लि पुरातन इतिहासवाद ओर्व विप्रनु सेनजितनिगॆ हेळिदुदन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -297,6 +346,11 @@ In this connection is cited the old story of the speech that a regenerate friend
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्रशोकाभिसंतप्तनाद मत्तु शोकविह्वलनाद हागू विषण्णवदननागिद्द राजनन्नु नोडि विप्रनु ई मातन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -328,6 +382,13 @@ In this connection is cited the old story of the speech that a regenerate friend
 "The Brahmana said, 'Behold, all creatures,--the superior, the middling, and the inferior,--in consequence of their respective acts, are entangled in grief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नीनु मूढनल्लवे? नीने शोचनीयनागिरुवाग यारिगागि शोकिसुत्तिरुवॆ? मुंदॆ ऒंदु दिन इन्नॊब्ब शोचनीय मनुष्यनु निनगोस्करवागि शोकिसुत्ता इदे गतियन्नु हॊंदुत्तानॆ. [^bmr_12_168_168_3]
+
+[^bmr_12_168_168_3]: किं नु मुह्यसि मूढस्त्वं ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नु मुह्यसि मूढस्त्वं शोच्यः किमनुशोचसि।  
@@ -352,6 +413,11 @@ In this connection is cited the old story of the speech that a regenerate friend
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नानु, नीनु मत्तु निन्न बळि इल्लि कुळितिरुव ऎल्लरू ऎल्लिंद नावॆल्लरू बंदिद्देवो अल्लिगे होगुत्तेवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +452,13 @@ In this connection is cited the old story of the speech that a regenerate friend
 <details><summary>Ganguli</summary>
 
 I do not regard even my own self to be mine. On the other hand, I regard the whole world to be mine. I again think that all this (which I see) is as much mine as it belongs to others. Grief cannot approach me in consequence of this thought. Having acquired such an understanding, I do not yield either to joy or to grief. As two pieces of wood floating on the ocean come together at one time and are again separated, even such is the union of (living) creatures in this world. Sons, grandsons, kinsmen, relatives are all of this kind. One should never feel affection for them, for separation with them is certain. Thy son came from an invisible region. He has departed and become invisible. He did not know thee. Thou didst not know him. Who art thou and for whom dost thou grieve?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सेनजितुवु हेळिदनु: “तपोधन! विप्र! निन्नल्लि याव बुद्धियिदॆ अथवा तपस्सिदॆ अथवा समाधि अथवा शास्त्रज्ञानविदॆ ऎंदु निनगॆ यावुदे तरहद विषादवू आगुत्तिल्ल?” [^bmr_12_168_168_4]
+
+[^bmr_12_168_168_4]: इदर नंतर इन्नॊंदु अधिक श्लोकविदॆ: हृष्यंतमवसीदंतं सुखदुःखविपर्यये। आत्मानमनुशोचामि ममैष हृदि संस्थितः।। (गीता प्रॆस्)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -443,6 +516,13 @@ Grieve arises from the disease constituted by desire.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “नोडु! ई पृथ्वियल्लि ऎल्ल भूतगळू दुःखग्रस्तरागुत्तिरुवुदन्नु नोडु. ई शरीरवू नन्नदल्ल अथवा इडी पृथ्वियू नन्नदल्ल. [^bmr_12_168_168_5]
+
+[^bmr_12_168_168_5]: इदक्कॆ मॊदलु ई अधिक श्लोकगळिवॆ: उत्तमाधममध्यानि तेषु तेष्विह कर्मसु। अहमेको न मे कश्चिन्नाहमन्यस्य कस्यचित्। न तं पश्यामि यस्याहं तं न पश्यामि यो मम।। (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य भूतानि दुःखेन व्यतिषिक्तानि सर्वशः।  
@@ -489,6 +569,11 @@ _ब्राह्मणने कहा—_ राजन्! देखो, इ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई ऎल्ल वस्तुगळु नन्नवु हेगो हागॆ इतररिगू सेरिवॆ. हीगॆ योचिसिदरॆ इवुगळिगागि नन्न मनस्सिनल्लि याव व्यथॆयू उंटागुवुदिल्ल. इदे विचारदिंद ननगॆ हर्षवागुत्तदॆये हॊरतु शोकवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मापि चायं न मम सर्वा वा पृथिवी मम।  
@@ -515,6 +600,11 @@ _ब्राह्मणने कहा—_ राजन्! देखो, इ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+समुद्रदल्लि हेगॆ ऒंदु कट्टिगॆय तुंडु इन्नॊंदु कट्टिगॆय तुंडन्नु सेरि मत्तॆ बेरागुवुदो हागॆ ई लोकदल्लि प्राणिगळ समागमवु नडॆयुत्तिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा काष्ठं च काष्ठं च समेयातां महोदधौ।  
@@ -539,6 +629,11 @@ _ब्राह्मणने कहा—_ राजन्! देखो, इ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆये पुत्ररु, पौत्ररु, ज्ञाति-बांधवरु सिगुत्तारॆ. अवर कुरितु ऎंदू हॆच्चिन आसक्तियन्नु तोरिसबारदु. एकॆंदरॆ ऒंदु दिन अवरु बिट्टुहोगुवुदु निश्चितवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -570,6 +665,11 @@ _ब्राह्मणने कहा—_ राजन्! देखो, इ
 Happiness again results from the disease of desire being cured.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न मगनु काणदल्लिंद बंदिद्दनु मत्तु पुनः काणदल्लिगे होगिद्दानॆ. अवनु निनगॆ परिचितनागिरलिल्ल मत्तु नीनु अवनिगॆ परिचितनागिरलिल्ल. आदरू नीनु अवनिगॆ एनॆंदु शोकिसुत्तिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदर्शनादापतितः पुनश्चादर्शनं गतः ।  
@@ -598,6 +698,13 @@ Happiness again results from the disease of desire being cured.
 <details><summary>Ganguli</summary>
 
 From joy also springs sorrow, and hence sorrow arises repeatedly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तृष्णॆयिंद दुःखवु हुट्टुत्तदॆ मत्तु दुःखद नाशवे सुखवु. सुखद नंतर दुःखवु हुट्टुत्तदॆ. हीगॆ पुनः पुनः दुःखवे आगुत्तिरुत्तदॆ. सुखद नंतर दुःखवुंटागुत्तदॆ मत्तु दुःखद नंतर सुखवुंटागुत्तदॆ. [^bmr_12_168_168_6]
+
+[^bmr_12_168_168_6]: इदर नंतर ई ऒंदु अधिक श्लोकार्धविदॆ: सुखदुःखे मनुष्याणां चक्रवत् परिवर्ततः।। (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -648,6 +755,11 @@ From joy also springs sorrow, and hence sorrow arises repeatedly.
 <details><summary>Ganguli</summary>
 
 Sorrow comes after joy, and joy after sorrow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग नीनु सुखदिंद दुःखवन्नु पडॆदुकॊंडिद्दीयॆ. पुनः निनगॆ सुखवुंटागुत्तदॆ. इल्लि यारिगू नित्यवू दुःखवु दॊरॆयुवुदिल्ल मत्तु नित्य सुखवू दॊरॆयुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -898,6 +1010,13 @@ Sorrow comes after joy, and joy after sorrow.
 The joys and sorrows of human beings are revolving on a wheel.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुहृदनु सुखवन्नु नीडलु समर्थनागिरुवुदिल्ल. शत्रुवु दुःखवन्नु नीडलु समर्थनागिरुवुदिल्ल. बुद्धियल्लि धनवन्नु नीडुव शक्तियिरुवुदिल्ल मत्तु धनक्कॆ सुखवन्नु नीडुव शक्तियिरुवुदिल्ल. [^bmr_12_168_168_7]
+
+[^bmr_12_168_168_7]: इदक्कॆ मॊदलु ई ८ अधिक श्लोकगळिवॆ: शरीरमेवायतनं सुखस्य दुःखस्य चाप्यायतनं शरीरम्। यद्यच्छरीरेण करोति कर्म तेनैव देही समुपाश्नुते तत्।। जीवितं च शरीरेण जात्यैव सह जायते। उभे सह विवर्तेते उभे सह विनश्यत।। स्नेहपाशैर्बहुविधैराविष्टविषया जनाः। अकृतार्थाश्च सीदंते जलैः सैकतसेतवः।। स्नेहेन तिलवत्सर्वं सर्गचक्रे निपीड्यते। तिलपीडैरिवाक्रम्य क्लेशैरज्ञानसंभवैः।। संचिनोत्यशुभं कर्म कलत्रापेक्षया नरः। एकः क्लेशानवाप्नोति परत्रेह च मानवः।। पुत्रदारकुटुंबेषु प्रसक्ताः सर्वमानवाः। शोकपंकार्णवे मग्ना जीर्णा वनगजा इव।। पुत्रनाशे वित्तनाशे ज्ञातिसंबंधिनामपि। प्राप्यते सुमहद्दुःखं दावाग्निप्रतिमं विभो। दैवायत्तमिदं सर्वं सुखदुःखे भवाभवौ।। असुहृत्ससुहृच्चापि सशत्रुर्मित्रवानपि। सप्रज्ञः प्रज्ञया हीनो दैवेन लभते सुखम्।। (गीता प्रॆस्)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नालं सुखाय सुहृदो नालं दुःखाय शत्रवः।  
@@ -922,6 +1041,11 @@ The joys and sorrows of human beings are revolving on a wheel.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धियु धनलाभक्कॆ कारणवल्ल मत्तु मूर्खतनवु बडतनक्कॆ कारणवल्ल. वास्तववागि संसारचक्रद गतिय वृत्तांतवन्नु प्राज्ञनु मात्र तिळिदिरुत्तानॆ. इतररिगॆ इदु तिळियुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -954,6 +1078,11 @@ The joys and sorrows of human beings are revolving on a wheel.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बुद्धिवंतनागिरलि, मूढनागिरलि, शूरनागिरलि, हेडियागिरलि, मूर्खनागिरलि, कवियागिरलि, दुर्बलनागिरलि मत्तु बलवंतनागिरलि – दैववु यारिगॆ अनुकूलवागिरुवुदो अवरिगॆ प्रयत्नविल्लदे सुखवु प्राप्तवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बुद्धिमन्तं च शूरं च मूढं भीरुं जडं कविम्।  
@@ -978,6 +1107,11 @@ The joys and sorrows of human beings are revolving on a wheel.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हालुनीडुव हसुवु अदर करुविनद्दो? अथवा अदर हालुकरॆयुववनद्दो? अदर मालीकनद्दो? अदन्नु कद्दुकॊंडु होदवनद्दो? वास्तववागि यारु अदर हालन्नु कुडियुत्तानो हसुवु अवनदागुत्तदॆ ऎंदु विद्वांसर निश्चयवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1007,6 +1141,11 @@ The joys and sorrows of human beings are revolving on a wheel.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लि अत्यंत मूढनागिरुववनु मत्तु अत्यंत बुद्धिवंतनागिरुववनु इवरिब्बरे सुखवन्नु अनुभविसुत्तारॆ. मध्यदल्लिरुव जनरु कष्टवन्ने अनुभविसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये च मूढतमा लोके ये च बुद्धेः परं गताः।  
@@ -1031,6 +1170,11 @@ The joys and sorrows of human beings are revolving on a wheel.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ज्ञानिगळु अंत्यदल्लि रमिसुत्तारॆ. मध्यदल्लि रमिसुवुदिल्ल. अंत्यप्राप्तियु सुखवॆंदु हेळुत्तारॆ मत्तु आदि मत्तु अंत्यगळ मध्यवु दुःखरूपवॆंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1077,6 +1221,13 @@ The joys and sorrows of human beings are revolving on a wheel.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ द्वंद्वातीतराद मत्तु विमत्सररादवरिगॆ ज्ञानजनित सुखवु प्राप्तवागुत्तदॆ. अंथवरन्नु अर्थ मत्तु अनर्थ ऎरडू ऎंदू पीडिसुवुदिल्ल. [^bmr_12_168_168_8]
+
+[^bmr_12_168_168_8]: इदक्कॆ मॊदलु दक्षिणात्य पाठवॆंदु ई ऒंदु श्लोकार्धविदॆ: सुखं स्वपिति दुर्मेधाः स्वानि कर्माण्यचिंतयन्। अविज्ञानेन महता कंबलेनेव संवृतः।। (गीता प्रॆस्)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये च बुद्धिसुखं प्राप्ता द्वन्द्वातीता विमत्सराः।  
@@ -1101,6 +1252,11 @@ The joys and sorrows of human beings are revolving on a wheel.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूढतॆयन्नु दाटिरुव आदरॆ इन्नू ज्ञानवन्नु पडॆदुकॊंडिरद जनरु सुखद परिस्थिति बंदाग अत्यंत हर्षदिंद बीगुत्तारॆ मत्तु दुःखद परिस्थिति बंदाग अतिशय संतापवन्नु अनुभविसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1127,6 +1283,13 @@ The joys and sorrows of human beings are revolving on a wheel.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मूढरु स्वर्गदल्लिरुव देवतॆगळंतॆ सदा विषयसुखदल्लि मग्नरागिरुत्तारॆ. एकॆंदरॆ अवर चित्तवु विषयासक्तिय कॆसरन्नु लेपिसिकॊंडु महा मोहितगॊंडिरुत्तदॆ. [^bmr_12_168_168_9]
+
+[^bmr_12_168_168_9]: परिभूत्या (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यं प्रमुदिता मूढा दिवि देवगणा इव।  
@@ -1151,6 +1314,11 @@ The joys and sorrows of human beings are revolving on a wheel.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदमॊदलु आलस्यवु सुखवॆंदॆनिसुत्तदॆ. आदरॆ अदु अंत्यदल्लि दुःखदायियागुत्तदॆ. कार्यकौशलवु दुःखकरवॆंदु तोरुत्तदॆ आदरॆ अदु सुखवन्नु नीडुत्तदॆ. कार्यकुशल पुरुषनल्लिये लक्ष्मीसहित ऐश्वर्यवु निवासिसुत्तदॆ; आलसियल्लल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1177,6 +1345,11 @@ The joys and sorrows of human beings are revolving on a wheel.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद सुखवागली, दुःखवागली, प्रियवागली, अप्रियवादुदागली, यावुदु प्राप्तवागुत्तदॆयो अदन्नु बुद्धिवंतनु हृदयपूर्वकवागि स्वागतिसबेकु. ऎंदू सोलबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखं वा यदि वा दुःखं प्रियं वा यदि वाप्रियम्।  
@@ -1201,6 +1374,15 @@ The joys and sorrows of human beings are revolving on a wheel.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शोकद साविरारु स्थानगळिवॆ मत्तु हर्षद नूरारु स्थानगळिवॆ. आदरॆ अवु प्रतिदिनवू मूर्खर मेलॆ प्रभाव बीरुत्तवॆये हॊरतु ज्ञानिय मेलल्ल. [^bmr_12_168_168_10] [^bmr_12_168_168_11]
+
+[^bmr_12_168_168_10]: भयस्थानशतानि (गीता प्रॆस्).
+
+[^bmr_12_168_168_11]: इदे श्लोकवु महाभारतदल्लि इतर नाल्कु कडॆ बरुत्तदॆ: अरण्यक पर्वद ऎरडने अध्यायदल्लि, स्त्रीपर्वद ऎरडने अध्यायदल्लि मत्तु इदे शांतिपर्वद अध्याय २६रल्लि मत्तु ३१७ने अध्यायदल्लि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1233,6 +1415,11 @@ The joys and sorrows of human beings are revolving on a wheel.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बुद्धिवंत, कृतप्रज्ञ, केळुव, अनसूयक, दांत, मत्तु जितेंद्रिय नरनन्नु शोकवु मुट्टुवुदू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बुद्धिमन्तं कृतप्रज्ञं शुश्रूषुमनसूयकम् ।  
@@ -1257,6 +1444,11 @@ The joys and sorrows of human beings are revolving on a wheel.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विद्वांसनु इदे बुद्धियन्नु आश्रयिसि काम-क्रोधादि शत्रुगळिंद चित्तवन्नु रक्षिसिकॊंडु वर्तिसबेकु. उत्पत्ति मत्तु विनाशगळन्नु तत्त्वतः तिळिदुकॊंडवनन्नु शोकवु मुट्टुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1288,6 +1480,13 @@ The joys and sorrows of human beings are revolving on a wheel.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदरिंद शोक, संकट अथवा दुःखवुंटागुवुदो अथवा आयासवागुवुदो अदर मूलवु देहद ऒंदु अंगवे आगिद्दरू अदन्नु त्यजिसबेकु. [^bmr_12_168_168_12]
+
+[^bmr_12_168_168_12]: भवेच्छोकस्तापो (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1339,6 +1538,11 @@ The joys and sorrows of human beings are revolving on a wheel.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+याव याव कामनॆगळन्नु त्यजिसुत्तेवो अवे सुखवन्नु नीडुवंथहुदागुत्तवॆ. कामनॆगळन्नु अनुसरिसि होगुव पुरुषनु कामनॆगळॊंदिगॆ नाशहॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद् यत् यजति कामानां तत् सुखस्याभिपूर्यते।  
@@ -1370,6 +1574,11 @@ The joys and sorrows of human beings are revolving on a wheel.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लागुव काम सुख मत्तु स्वर्गलोकदल्लि दॊरॆयुव महा सुख इवुगळु तृष्णाक्षयद सुखद हदिनारने ऒंदु भागक्कू होलुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च कामसुखं लोके यच्च दिव्यं महत् सुखम्।  
@@ -1395,6 +1604,11 @@ The joys and sorrows of human beings are revolving on a wheel.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु प्राज्ञनागिरलि, मूढनागिरलि अथवा शूरनागिरलि हिंदिन जन्मदल्लि माडिद शुभाशुभकर्मगळ फलवन्नु आ कर्मगळिगॆ तक्कंतॆ अनुभविसले बेकागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वदेहकृतं कर्म शुभं वा यदि वाशुभम्।  
@@ -1419,6 +1633,11 @@ The joys and sorrows of human beings are revolving on a wheel.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ जीविगळिगॆ प्रिय-अप्रिय मत्तु सुख-दुःखगळु मत्तॆ मत्तॆ क्रमबद्धवागि उंटागुत्तिरुत्तवॆ. इदरल्लि संदेहवे इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1450,6 +1669,13 @@ The joys and sorrows of human beings are revolving on a wheel.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदे बुद्धियन्नु आश्रयिसिदवनु गुणान्वितनागि सुखदिंद जीविसुत्तानॆ. आदुदरिंद सर्व कामनॆयगळन्नू जुगुप्सॆयिंद नोडि अदक्कॆ बॆन्नु तोरिसबेकु. हृदयदल्लि उत्पन्नवाद कामनॆगळु हृदयदल्लिये पुष्टिगॊंडु अदे मनस्सिनल्लि हुट्टिकॊळ्ळुव मृत्युवागुत्तदॆ. [^bmr_12_168_168_13]
+
+[^bmr_12_168_168_13]: इदर नंतर ई ऒंदु श्लोकार्धविदॆ: क्रोधो नाम शरीरस्थो देहिनां प्रोच्यते बुधैः।   (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1507,6 +1733,11 @@ The joys and sorrows of human beings are revolving on a wheel.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आमॆयु हेगॆ तन्न अंगागळन्नु ऎल्ल कडॆगळिंद ऒळगॆ सॆळॆदुकॊळ्ळुत्तदॆयो हागॆ ई जीववु तन्न ऎल्ल कामनॆगळन्नू संकोचगॊळिसिकॊंडाग तन्न विशुद्ध अंतःकरणदल्लिये स्वयं प्रकाशितवाद परमात्मन साक्षात्कारवन्नु माडिकॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा संहरते कामान् कूर्मोऽङ्गानीव सर्वशः।  
@@ -1531,6 +1762,13 @@ The joys and sorrows of human beings are revolving on a wheel.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदे विषयदल्लि ममत्ववन्नु कल्पिसिकॊंडाग मनुष्यने आ विषयक्कॆ समानवाद दुःखक्कॆ कारणनागुत्तानॆ.
+
+यावाग मनुष्यनिगॆ यारॊडनॆयू भयविल्लवो अथवा यारू अवनिगॆ हॆदरुवुदिल्लवो, यावाग अवनु यावुदन्नू बयसुवुदिल्लवो मत्तु यारन्नू द्वेषिसुवुदिल्लवो आग अवनु परब्रह्म परमात्मनन्नु सेरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1566,6 +1804,11 @@ The joys and sorrows of human beings are revolving on a wheel.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सत्य-असत्य, शोक-आनंद, भय-अभय मत्तु प्रिय-अप्रियवादवुगळन्नु परित्यजिदवनु प्रशांतात्मनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभे सत्यानृते त्यक्त्वा शोकानन्दौ भयाभये।  
@@ -1591,6 +1834,11 @@ The joys and sorrows of human beings are revolving on a wheel.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+याव धीरनु सर्वभूतगळिगू मनसा-वाचा मत्तु कर्मणा पापवन्नॆसगुवुदिल्लवो अवनु ब्रह्मनन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा न कुरुते धीरः सर्वभूतेषु पापकम्।  
@@ -1615,6 +1863,11 @@ The joys and sorrows of human beings are revolving on a wheel.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्मतिगळिगॆ त्यजिसलु कष्टसाध्यवाद, शरीरवु जीर्णवादरू जीर्णवागद, मत्तु प्राणांतिक रोगदंतिरुव तृष्णॆयन्नु त्यजिसुववनिगॆ सुखवुंटागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1656,6 +1909,11 @@ The very root of that for which grief, or heartburning, or sorrow is felt or for
 When a person succeeds in withdrawing all his desires like a tortoise withdrawing all its limbs, then his soul, which is self-luminous, succeeds in looking into itself. That object, whatever it may be, in respect of which the idea of meum is cherished, becomes a source of grief and heart-burning. When a person himself feels no fear, and is feared by no one, when he cherishes no desire and no aversion, he is then said to attain to the state of Brahma. Casting off both truth and falsehood, grief and joy, fear and courage, the agreeable and the disagreeable, thou mayst become of tranquil soul. When a person abstains from doing wrong to any creature, in thought, word, or deed, he is then said to attain to a state of Brahma. True happiness is his who can cast off that thirst which is incapable of being cast off by the misguided, which does not decay with decrepitude, and which is regarded as a fatal disease. In this connection, O king, are heard the verses sung by Pingala about the manner in which she had acquired eternal merit even at a time that had been very unfavourable. A fallen woman of the name of Pingala, having repaired to the place of assignation, was denied the company of her lover through an accident. At that time of great misery, she succeeded in acquiring tranquillity of soul.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! ई विषयदल्लि पिंगलॆयु हाडिद्द गाथॆगळु केळिबरुत्तवॆ. इदन्नु अनुसरिसि अवळु संकटकालदल्लियू सनातन धर्मवन्नु पडॆदुकॊंडिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र पिङ्गलया गीता गाथाः श्रूयन्ति पार्थिव।  
@@ -1684,6 +1942,11 @@ When a person succeeds in withdrawing all his desires like a tortoise withdrawin
 <details><summary>Ganguli</summary>
 
 "Pingala said, 'Alas, I have for many long years lived, all the while overcome by frenzy, by the side of that Dear Self in whom there is nothing but tranquillity. Death has been at my door.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ वेश्या पिंगलॆयु बहळ हॊत्तु संकेतिसिद स्थानदल्लि कुळितुकॊंडिद्दरू अवळ प्रियतमनु अवळ बळि बरलिल्ल. आग संकटदल्लिद्दरू शांतळागिद्दुकॊंडु अवळु हीगॆ योचिसतॊडगिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1716,6 +1979,11 @@ When a person succeeds in withdrawing all his desires like a tortoise withdrawin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पिंगलॆयु हेळिदळु: “नन्न निजवाद प्रियतमनु दीर्घकालदिंद नन्न हत्तिरवे इद्दानॆ. सदा नानु अवन जॊतॆये इद्देनॆ. अवनु ऎंदू उन्मत्तनागुवुदिल्ल. आदरॆ नानु ऎष्टु उन्मत्तळागिद्देनॆंदरॆ इदक्कू मॊदलु अवनन्नु नानु गुरुतिसले इल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उन्मत्ताहमनुन्मत्तं कान्तमन्ववसं चिरम् ।  
@@ -1746,6 +2014,11 @@ _पिङ्गला बोली—_ मेरे सच्चे प्र�
 Before this, I did not, however approach that Essence of Purity. I shall cover this house of one column and nine doors (by means of true Knowledge). What woman is there that regards that Supreme Soul as her dear lord, even when He comes near? I am now awake. I have been roused from the sleep of ignorance. I am no longer influenced by desire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदे कंभविरुव मत्तु ऒंभत्तु द्वारगळिरुव ई शरीरवॆंब मनॆयन्नु इंदिनिंद इतररिगॆ मुच्चिबिडुत्तेनॆ. इल्लिगॆ बंदिरुव आ सत्य प्रियतमनन्नु तिळिदू कूड याव नारियु बेरॆ यावुदो ऎलुबु-मांसगळ गॊंबॆयन्नु तन्न प्राणवल्लभनॆंदु स्वीकरिसियाळु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकस्थूणं नवद्वारमपिधास्याम्यगारकम् ।  
@@ -1773,6 +2046,11 @@ Before this, I did not, however approach that Essence of Purity. I shall cover t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ईग नानु मोहनिद्रॆयिंद ऎच्चॆत्तिद्देनॆ मत्तु निरंतरवागि ऎच्चॆत्ते इरुत्तेनॆ. कामनॆगळन्नू त्यजिसिद्देनॆ. आदुदरिंद आ नरकरूपी धूर्त मनुष्यरु कामद रूपवन्नु धरिसि इन्नु ननगॆ मोसमाडलाररु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1802,6 +2080,11 @@ Before this, I did not, however approach that Essence of Purity. I shall cover t
 <details><summary>Ganguli</summary>
 
 Human lovers, who are really the embodied forms of hell, shall no longer deceive me by approaching me lustfully. Evil produces good through the destiny or the acts of a former life. Roused (from the sleep of ignorance), I have cast off all desire for worldly objects. I have acquired a complete mastery over my senses. One freed from desire and hope sleeps in felicity. Freedom from every hope and desire is felicity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भाग्यदिंद अथवा पूर्वकृत शुभकर्मगळ प्रभावदिंद ऒम्मॊम्मॆ अनर्थवू अर्थरूपवागुत्तदॆ. निराशळाद नानु इंदु उत्तम ज्ञानवन्नु पडॆदुकॊंडिद्देनॆ. इंदु नानु अजितेंद्रियळागिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1836,6 +2119,11 @@ Having driven off desire and hope, Pingala sleeps in felicity.' [^g12_12_174_8_n
 [^g12_12_174_8_n1]: The house referred to is the body. The single column on which it is supported is the backbone, and the nine doors are the eyes, the ears, the nostrils, etc. etc.
 
 [^g12_12_174_8_n2]: The sense is that women always regard their human lovers as dear without regarding the Supreme Being to be so, although He is always with them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आशयगळिल्लदवनु सुखवागि निद्रिसुत्तानॆ. आशयगळिल्लदिरुवुदे परम सुखवु. आशयगळन्नु निराशयगळन्नागि माडिकॊंडु पिंगलॆयु सुखवागि निद्रिसुत्ताळॆ.”””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1873,6 +2161,11 @@ Having driven off desire and hope, Pingala sleeps in felicity.' [^g12_12_174_8_n
 "Bhishma continued, 'Convinced with these and other words uttered by the learned Brahmana, king Senajit (casting off his grief), experienced delight and became very happy.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ब्राह्मणन ई मत्तु अन्य युक्तियुक्त मातुगळिंद राजा सेतजितुविन चित्तवु स्थिरगॊंडितु. अवनु शोकवन्नु त्यजिसि सुखियादनु मत्तु प्रसन्ननागिरतॊडगिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतैश्चान्यैश्च विप्रस्य हेतुमद्भिः प्रभाषितैः।  
@@ -1882,6 +2175,11 @@ Having driven off desire and hope, Pingala sleeps in felicity.' [^g12_12_174_8_n
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _भीष्मजी कहते हैं—_ राजन्! ब्राह्मणके कहे हुए इन पूर्वोक्त तथा अन्य युक्तियुक्त वचनोंसे राजा सेनजित्‌का चित्त स्थिर हो गया। वे शोक छोड़कर सुखी हो गये और प्रसन्नतापूर्वक रहने लगे॥६३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि ब्राह्मणसेनजित्संवादकथन ऎन्नुव नूराअरवत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

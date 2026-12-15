@@ -14,6 +14,11 @@ title_full = "251 शकुनिके समझानेपर भी दु�
 
 शकुनिके समझानेपर भी दुर्योधनको प्रायोपवेशनसे विचलित होते न देखकर दैत्योंका कृत्याद्वारा उसे रसातलमें बुलाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शकुनियु दुर्योधननन्नु तडॆयुवुदु (1-9). यारन्नू केळदे, निराशनाद दुर्योधननु प्रायोपवेशक्कॆ कुळितुकॊळ्ळुवुदु (10-17). विषयवन्नु तिळिद पाताळवासी दैत्य-दानवरु मायॆयिंद दुर्योधनन्नु अपहरिसि करॆयिसिकॊंडिदुदु (18-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "251 शकुनिके समझानेपर भी दु�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Beholding king Duryodhana, incapable of putting up with an insult, seated with the resolution of giving up life by forgoing food, Sakuni, the son of Suvala, said these words to comfort him. Sakuni said, O son of the Kuru race, you have just heard what Kama hath said. His words are, indeed fraught with wisdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! आग प्रायोपविष्टनाद बेसत्त राज दुर्योधननन्नु संतविसुत्ता सौबल शकुनियु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“कौरव! नीनु केळिद कर्णन मातुगळु सरियागिये इवॆ. नृपवर! नानु अपहरिसिद संपत्तन्नु मोहदिंद तॊरॆदु अबुद्धियिंद एकॆ प्राणवन्ने तॊरॆयलु बयसिद्दीयॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +144,11 @@ Why wouldst thou abandoning from foolishness the high prosperity that I won for 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु वृद्धर सेवॆयन्ने माडिरलिक्किल्ल ऎंदु इंदु ननगन्निसुत्तिदॆ. अकस्मात्तागि बंद हर्ष अथवा दुःखवन्नु नियंत्रिसिकॊळ्ळलारदवनु पूर्ण सुट्टिरद मण्णिन कॊडवु नीरन्नु हेगो हागॆ संपत्तन्नु कळॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः समुत्पतितं हर्षं दैन्यं वा न नियच्छति।  
@@ -159,6 +179,11 @@ Why wouldst thou abandoning from foolishness the high prosperity that I won for 
 It seemeth to me to-day that thou hast never waited upon the old.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अतियागि नाचिकॊळ्ळुव, अतियागि हेडियाद, बहळष्टु आलोचिसुव, बुद्धियन्नु उपयोगिसदे इरुव, इंद्रिय सुखगळल्लिये आसक्ति हॊंदिरुव नृपनन्नु संपत्तु अनुसरिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिभीरुमतिक्लीबं दीर्घसूत्रं प्रमादिनम् ।  
@@ -187,6 +212,11 @@ It seemeth to me to-day that thou hast never waited upon the old.
 <details><summary>Ganguli</summary>
 
 He that cannot control sudden accession of joy or grief, is lost even though he may have obtained prosperity, like an unburnt earthen vessel in water. That king who is entirely destitute of courage, who hath no spark of manliness, who is the slave of procrastination, who always acts with indiscretion, who is addicted to sensual pleasures, is seldom respected by his subjects. Benefited as thou has been, whence is this unreasonable grief of thine?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल रीतियल्लियू सत्कृतनाद निनगॆ ई विपरीति शोकवु हेगुंटायितु? ई रीति शोकवन्नाचरिसि पार्थरु माडिद ई शुभकार्यवन्नु नाशगॊळिसबेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -225,6 +255,11 @@ He that cannot control sudden accession of joy or grief, is lost even though he 
 Do not undo this graceful act done by the sons of Pritha, by indulging in such grief. When thou shouldst joy and reward the Pandavas, thou art grieving, O king? Indeed, this behaviour of thine is inconsistent. Be cheerful, do not cast away thy life; but remember with a pleased heart the good they have done thee. Give back unto the sons of Pritha their kingdom, and win thou both virtue and renown by such conduct.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! ऎल्लि नीनु संतोषदिंद पांडवरन्नु सत्करिसबेकागित्तो अल्लि नीनु शोकिसुत्तिरुवॆ. इदे निन्न वैपरीत्य.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र हर्षस्त्वया कार्यः सत्कर्तव्याश्च पाण्डवाः।  
@@ -244,6 +279,11 @@ Do not undo this graceful act done by the sons of Pritha, by indulging in such g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संतोषगॊळ्ळु. निन्न जीववन्नु तॊरॆयबेड. अवरु निनगॆ माडिद ऒळ्ळॆयदन्नु नॆनपिसिको. पार्थर राज्यवन्नु हिंदिरुगिसु. यशस्सु मत्तु धर्मवन्नु हॊंदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -270,6 +310,11 @@ Do not undo this graceful act done by the sons of Pritha, by indulging in such g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ माडुवुदरिंद कृतघ्ननागुत्तीयॆ. पांडवरॊंदिगॆ संधियन्नु माडिकॊंडु सौभ्रातृत्ववन्नु स्थापिसु. अवरिगॆ पितृ राज्यवन्नु कॊट्टु सुखवन्नु हॊंदुत्तीयॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +355,11 @@ Do not undo this graceful act done by the sons of Pritha, by indulging in such g
 By acting in this way, thou mayst be grateful. Establish brotherly relations with the Pandavas by being friends, and give them their paternal kingdom, for then thou wilt be happy!'"
 
 Vaisampayana continued, "Hearing these words of Sakuni, and seeing the brave Dussasana lying prostrate before him unmanned by fraternal love, the king raised Dussasana and, clasping him in his well round arms, smelt his head from affection.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शकुनिय ई मातुगळन्नु केळि मत्तु भातृ सौहार्ददिंद पादगळल्लि साष्टांग बिद्दिद्द वीरनन्नु नोडि दुर्योधननु तन्न सुंदर बाहुगळिंद अरिंदम दुःशासननन्नु मेलॆत्ति प्रीतियिंद बिगिदप्पि नॆत्तियन्नु आघ्राणिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -354,6 +404,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 And hearing these words of Karna and Sauvala, king Duryodhana lost heart more than ever, and he was overwhelmed with shame and utter despair overtook his soul. And hearing all that his friends said, he answered with sorrow, 'I have nothing more to do with virtue, wealth, friendship, affluence, sovereignty, and enjoyments. Do not obstruct my purpose, but leave me all of you. I am firmly resolved to cast away my life by forgoing food.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्ण-सौबलर ई मातुगळन्नु केळि राजा दुर्योधननु परम वेदनॆयन्नु ताळिदनु. नाचिकॆयिंद तुंबिकॊंडु अवनल्लि परम निराशॆयु कवियितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णसौबलयोश्चापि संश्रुत्य वचनान्यसौ ॥ १२ ॥  
@@ -394,6 +449,13 @@ And hearing these words of Karna and Sauvala, king Duryodhana lost heart more th
 <details><summary>Ganguli</summary>
 
 Return to the city, and treat my superiors there respectfully.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुहृदयरन्नु केळि तुंबा दुःखदिंद हेळिदनु: “धर्म, धन, सख्य, ऐश्वर्य, अधिकार, भोग इवुगळ कुरितु नानु माडबेकादुदु एनू इल्ल. नन्नन्नु तडॆयबेडि. हॊरडि.
+
+प्रायोपवेशद ई निश्चयदल्लिये नन्न मनस्सु गट्टियागिदॆ. नीवॆल्लरू नगरक्कॆ होगि नन्न हिरियरन्नु पूजिसि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -440,6 +502,11 @@ Return to the city, and treat my superiors there respectfully.'
 "Thus addressed by him, they replied unto that royal grinder of foes, saying, 'O monarch, the course that is thine, is also ours, O Bharata. How can we enter the city without thee?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु अवरु राजा अरिमर्दननिगॆ उत्तरिसिदरु: “भारत! राजेंद्र! नीनु होगुव दारिये नम्मदु कूड. नीनिल्लदे नावु हेगॆ पुरवन्नु प्रवेशिसबल्लॆवु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त एवमुक्ताः प्रत्यूचू राजानमरिमर्दनम् ॥ १६ ॥  
@@ -484,6 +551,11 @@ Return to the city, and treat my superiors there respectfully.'
 Vaisampayana continued, "Though addressed in all manner of ways by his friends and counsellors and brothers and relatives, the king wavered not from his purpose.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्नेहितरु, अमात्यरु, सहोदररु मत्तु बांधवरु बहुप्रकारवागि हेळिदरू अवनु तन्न निश्चयदिंद विचलितनागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सुहृद्‌भिरमात्यैश्च भ्रातृभिः स्वजनेन च।  
@@ -515,6 +587,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And the son of Dhritarashtra in accordance with his purpose spread Kusa grass on the earth, and purifying himself by touching water, sat down upon that spot. And clad in rags and Kusa grass he set himself to observe the highest vow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग निश्चयिसिदंतॆ धृतराष्ट्रन मगनु दर्भॆगळन्नु हरडि नीरन्नु मुट्टि शुचियागि भूतलदल्लि कुळितुकॊंडनु.
+
+कुशचीर वस्त्रवन्नुट्टु परम नियमदल्लि कुळितुकॊंडनु. मातन्नु निल्लिसि आ राजशार्दूलनु स्वर्गद मार्गवन्नु बयसि, हॊरगिन क्रियॆगळन्नॆल्ला निल्लिसि मनस्सिनल्लिये पूजिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -563,6 +642,13 @@ And the son of Dhritarashtra in accordance with his purpose spread Kusa grass on
 And stopping all speech, that tiger among kings, moved by the desire of going to heaven, began to pray and worship internally suspending all external intercourse.
 
 "Meanwhile the fierce Daityas and the Danavas who had been defeated of old by the celestials and had been dwelling in the nether regions having ascertained Duryodhana's purpose and knowing that if the king died their party would be weakened, commenced a sacrifice with fire for summoning Duryodhana to their presence. And mantra knowing persons then commenced with the help of formulae declared by Brihaspati and Usanas, those rites that are indicated in the Atharva Veda and the Upanishads and which are capable of being achieved by mantras and prayers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवन निश्चयवन्नु तिळिद, हिंदॆ देवतॆगळिंद सोलिसल्पट्टु पातालदल्लि वासिसुत्तिद्द रौद्र दैत्य दानवरु अदरिंद तम्म पक्षवु क्षयवागुवुदॆंदु तिळिदु दुर्योधननन्नु तम्म मुंदॆ आह्वानिसलु अग्नियन्नु बळसि कार्यवन्नु प्रारंभिसिदरु.
+
+मंत्रविशारदरु बृहस्पति मत्तु उशनरु हेळिद्द मंत्रगळिंद मत्तु अथर्ववेद उपनिषत्तुगळल्लि हेळिरुव मंत्रजपगळिंद क्रियॆगळन्नु प्रारंभिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -616,6 +702,11 @@ And stopping all speech, that tiger among kings, moved by the desire of going to
 And Brahmins of rigid vows, well-versed in the Vedas and the branches, began, with rapt soul, to pour libations of clarified butter and milk into the fire, uttering mantras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदवेदांगपारंगतराद, सुधृढव्रतराद ब्राह्मणरु मंत्रोच्छारणॆ माडुत्ता अग्नियल्लि हालन्नु हविस्सागि हाकिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जुह्वत्यग्नौ हविः क्षीरं मन्त्रवत् सुसमाहिताः।  
@@ -635,6 +726,11 @@ And Brahmins of rigid vows, well-versed in the Vedas and the branches, began, wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ कृत्यवु पूरैसलु अल्लि कर्मसिद्धियागि विजृंभिसुत्ता महा अद्भुतवादवळु मेलॆद्दु “एनु माडलि?” ऎंदु केळिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,6 +768,11 @@ And Brahmins of rigid vows, well-versed in the Vedas and the branches, began, wi
 And after those rites were ended, a strange goddess, O king, with mouth wide open, arose (from the sacrificial fire), saying, 'What am I to do?' And the Daityas with well-pleased hearts, commanded her, saying, 'Bring thou hither the royal son of Dhritarashtra, who is even now observing the vow of starvation for getting rid of his life.' Thus commanded, she went away saying, 'So be it.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंतरात्मदल्लि संतुष्टराद दैत्यरु अवळिगॆ हेळिदरु: “प्रायोपविष्टनागिरुव राज धार्तराष्ट्रनन्नु इल्लिगॆ करॆदु ता!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहुर्दैत्याश्च तां तत्र सुप्रीतेनान्तरात्मना।  
@@ -695,6 +796,11 @@ And after those rites were ended, a strange goddess, O king, with mouth wide ope
 <details><summary>Ganguli</summary>
 
 And she went in the twinkling of an eye to that spot where Suyodhana was.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये आगलॆंदु उत्तरिसि अवळु निमिषमात्रदल्लि राजा सुयोधननिरुवल्लि बंदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -725,6 +831,13 @@ And she went in the twinkling of an eye to that spot where Suyodhana was.
 And taking up the king back to the nether regions, and having brought him thus in a moment, she apprised the Danavas of it. And the Danavas beholding the king brought into their midst in the night, united together, and all of them with well-pleased hearts and eyes expanded in delight addressed these flattering words to Duryodhana."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनन्नु ऎत्तिकॊंडु रसातळवन्नु प्रवेशिसिदळु. मुहूर्तदल्लिये अवनन्नु तंदिरुवुदन्नु दानवरिगॆ वरदिमाडिदळु.
+
+रात्रियल्लि करॆदु तंद नृपनन्नु नोडिद दानवरु ऎल्लरू संतोष मनस्करागि, अरळिद कण्णुगळिंद अभिमानदिंद कूडिद ई मातन्नु दुर्योधननिगॆ हेळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समादाय च राजानं प्रविवेश रसातलम्।  
@@ -737,6 +850,11 @@ And taking up the king back to the nether regions, and having brought him thus i
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 फिर राजाको साथ ले दो ही घड़ीमें रसातल आ पहुँची; और दानवोंको उसके लाये जानेकी सूचना दे दी। राजा दुर्योधनको लाया गया देख सब दानव रातमें एकत्र हुए। उनके मनमें प्रसन्नता भरी थी और नेत्र हर्षातिरेकसे कुछ खिल उठे थे। उन्होंने दुर्योधनसे अभिमानपूर्वक यह बात कही॥२९-३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि घोषयात्रा पर्वदल्लि दुर्योधनप्रायोपवेशदल्लि इन्नूरामूवत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

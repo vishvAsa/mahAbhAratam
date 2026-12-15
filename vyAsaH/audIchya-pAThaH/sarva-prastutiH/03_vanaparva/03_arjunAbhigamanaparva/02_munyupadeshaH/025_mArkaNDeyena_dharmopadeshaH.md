@@ -20,6 +20,11 @@ title_full = "025 महर्षि मार्कण्डेयका पा
 
 महर्षि मार्कण्डेयका पाण्डवोंको धर्मका आदेश देकर उत्तर दिशाकी ओर प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सरस्वती तीरद शालवनदल्लि वासिसुत्तिरुवाग यधिष्ठिरनन्नु काणलु मुनि मार्कंडेयनु आगमिसिद्दुदु (1-4). मुनियु पांडवरन्नु नोडि मुनियु मुगुळ्नक्किदुदु (5); युधिष्ठिरनु कारणवन्नु केळिदुदु (6). श्रीरामनन्नु नॆनपिसिकॊंडु मुगुळ्नक्कॆनॆंदू, बलविदॆयॆंदु अधर्मदल्लि नडॆदुकॊळ्ळबारदॆंदू मार्कंडेयनु हेळि हॊरटुहोदुदु (7-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "025 महर्षि मार्कण्डेयका पा
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Having fallen into distress, those princes thus obtained at last a pleasant habitation in that forest. And there in those woods abounding with Sala trees and washed by the Saraswati, they who were like so many Indras, began to sport themselves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हिंदॆ सुखजीवनक्कॆ हॊंदिकॊंडु ईग कष्टक्कॊळगाद आ इंद्रप्रतिम नरेंद्रपुत्ररु काननवन्नु सेरि मंगळकर सरस्वती तीरद शालवनदल्लि वासिसतॊडगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -78,6 +88,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And the illustrious king, that bull of the Kuru race, set himself to please all the Yatis and Munis and the principal Brahmanas in that forest, by offerings of excellent fruits and roots. And their priest, Dhaumya endued with great energy, like unto a father to those princes, began to perform the sacrificial rites of Ishti and Paitreya for the Pandavas residing in that great forest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ वनदल्लि कुरुवृषभ महानुभाव राजनु आरिसिद फलमूलगळिंद सर्व यतिगळन्नू, मुनिगळन्नू, द्विजातिप्रमुख्यरन्नू सत्करिसिदनु.
+
+आ महावनदल्लि पांडवरु वासिसुत्तिरुवाग सर्वसमृद्ध तेजस्वि, कुरुगळिगॆ तंदॆयंतिद्द पुरोहित धौम्यनु पितृकार्यगळन्नू, होमगळन्नू, अग्रियाणिगळन्नू माडिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -124,6 +141,11 @@ And the illustrious king, that bull of the Kuru race, set himself to please all 
 <details><summary>Ganguli</summary>
 
 And there came, as a guest, unto the abode of the accomplished Pandavas living in the wood after loss of their kingdom, the old Rishi Markandeya, possessed of intense and abundant energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु हीगॆ राष्ट्रदिंद हॊरगॆ वासिसुत्तिरलु श्रीमत पांडवरिगॆ अतिथियागि आ आश्रमक्कॆ तीव्र समृद्ध तेजस्वि पुरातन ऋषि मार्कंडेयनु आगमिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -194,6 +216,11 @@ And that bull of the Kuru race, the high-souled Yudhishthira, possessed of unriv
 And that illustrious and all-knowing Muni, of unrivalled energy, beholding Draupadi and Yudhishthira and Bhima and Arjuna, in the midst of the ascetics, smiled, recollecting Rama in his mind. And Yudhishthira the just, apparently grieved at this, asked him, saying, 'All these ascetics are sorry for seeing me here.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ सर्ववेदविदुवु द्रौपदि कृष्णॆयन्नु, युधिष्ठिर, भीमसेन मत्तु अर्जुनरन्नु नोडि महात्म रामनन्नु मनस्सिनल्लिये नॆनॆदुकॊंडु आ अमितौजस तपस्विगळ मध्यॆ मुगुळ्नक्कनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सर्वविद् द्रौपदीं वीक्ष्य कृष्णां  
@@ -222,6 +249,11 @@ And that illustrious and all-knowing Muni, of unrivalled energy, beholding Draup
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्सु कुंदिद धर्मराजनु हेळिदनु: "इल्लिरुव ऎल्ल तपस्विगळू नाचिकॆयिंद इद्दारॆ. इतरर ऎदुरिनल्लि, नन्नन्नु नोडुवाग संतोषगॊंडवनंतॆ नीनु एकॆ मुगुळ्नगुत्तिरुवॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +294,11 @@ And that illustrious and all-knowing Muni, of unrivalled energy, beholding Draup
 Why is it that thou alone smilest, as if an glee, in the presence of these?' Markandeya replied, 'O child', I too am sorry and do not smile in glee! Nor doth pride born of joy possess my heart! Beholding to-day the calamity, I recollect Rama, the son of Dasaratha, devoted to truth!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “मगू! नानु संतोषगॊळ्ळलू इल्ल, नानु नगुत्तलू इल्ल. नन्नन्नु हॊगळिकॊळ्ळुवुदरिंद अथवा दर्पदिंद ई हर्षवु हुट्टलिल्ल. इंदु निन्न दुःखवन्नु कंडु ननगॆ सत्यवत धाशरथि रामन नॆनपायितष्टे.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तात हृष्यामि न च स्मयामि  
@@ -291,6 +328,11 @@ _मार्कण्डेयजी बोले—_ तात! न तो म
 Even that Rama, accompanied by Lakshman, dwelt in the woods at the command of his father.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! हिंदॆ आ राजनू कूड लक्ष्मणनॊंदिगॆ तंदॆय आज्ञॆयंतॆ वनदल्लि वासिसि, धन्नुस्सन्नु हिडिदु संचरिसिसुत्तिरुवाग नानु अवनन्नु गिरि ऋष्यमूकदल्लि कंडिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चापि राजा सह लक्ष्मणेन  
@@ -318,6 +360,11 @@ Even that Rama, accompanied by Lakshman, dwelt in the woods at the command of hi
 <details><summary>Ganguli</summary>
 
 O son of Pritha, I beheld him in days of old ranging with his bow on the top of the Rishyamuka hills! The illustrious Rama was like unto Indra, the lord of Yama himself, and the slayer of Namuchi! Yet that sinless one had to dwell in the forest at the command of his father, accepting it as his duty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मयनन्नु गॆद्द मत्तु नमूचियन्नु संहरिसिद सहस्रनेत्रन सरिसाटियाद आ महात्म अनघ दाशरथियु तंदॆय निर्देशनदंतॆ वनवासवन्नु माडि स्वधर्मदंतॆ नडॆदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -359,6 +406,11 @@ O son of Pritha, I beheld him in days of old ranging with his bow on the top of 
 The illustrious Rama was equal unto Sakra in prowess, and invincible in battle. And yet he had to range the forest renouncing all pleasures! Therefore should no one act unrighteously, saying,--I am mighty!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभावदल्लि शक्रनिगॆ सरिसमनाद, समरदल्लि अजेयनाद आ महानुभावनू कूड भोगगळन्नु तॊरॆदु वनदल्लि संचरिसिदनु. नन्नल्लि बलविदॆयॆंदु अधर्मदल्लि नडॆदुकॊळ्ळबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चापि शक्रस्य समप्रभावो  
@@ -393,6 +445,11 @@ The illustrious Rama was equal unto Sakra in prowess, and invincible in battle. 
 Kings Nabhaga and Bhagiratha and others, having subjugated by truth this world bounded by the seas, (finally) obtained, O child, all the region hereafter. Therefore, should no one act unrighteously, saying,--I am mighty!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! नाभाग, भगीरथ मॊदलाद नृपरू कूड सागरांतदवरॆगिन ई भूमियन्नु मत्तु नंतर लोकगळन्नु सत्यदिंदले गॆद्दरु. नन्नल्लि बलविदॆ ऎंदु अधर्मदल्लि नडॆदुकॊळ्ळबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूपाश्च नाभागभगीरथादयो  
@@ -422,6 +479,11 @@ Kings Nabhaga and Bhagiratha and others, having subjugated by truth this world b
 And, O exalted of men, the virtuous and truthful king of Kasi and Karusha was called a mad dog for having renounced his territories and riches!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरवर्य! संत सत्यव्रत काशिकरूषगळ राजनु राष्ट्र मत्तु संपत्तन्नु तॊरॆदुदक्कॆ अलर्कनॆंदु करॆयल्पडुत्तानॆ. नन्नल्लि बलविदॆ ऎंदु अधर्मदल्लि नडॆदुकॊळ्ळबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलर्कमाहुर्नरवर्य सन्तं  
@@ -449,6 +511,11 @@ And, O exalted of men, the virtuous and truthful king of Kasi and Karusha was ca
 <details><summary>Ganguli</summary>
 
 Therefore, should no one act unrighteously, saying,--I am mighty! O best of men, O son of Pritha, the seven righteous Rishis, for having observed the ordinance prescribed by the Creator himself in the Vedas, blaze in the firmament. Therefore, should no one act unrighteously, saying,--I am mighty!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! नरवर्य! हिंदॆ धात्रनु निश्चयिसिद्द विधियन्नु गौरविसिद संत सप्त ऋषिगळु आकाशदल्लि हॊळॆयुत्तारॆ. नन्नल्लि बलविदॆ ऎंदु अधर्मदल्लि नडॆदुकॊळ्ळबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -483,6 +550,11 @@ Therefore, should no one act unrighteously, saying,--I am mighty! O best of men,
 <details><summary>Ganguli</summary>
 
 Behold, O king, the mighty elephants, huge as mountain cliffs and furnished with tusks, transgress not, O exalted of men, the laws of the Creator! Therefore, should none act unrighteously saying, Might is mine! And, O foremost of monarchs, behold all the creatures acting according to their species, as ordained by the Creator. Therefore, should none act unrighteously, saying, Might is mine. O son of Pritha, in truth, and virtue, and proper behaviour, and modesty, thou hast surpassed all creatures, and thy fame and energy are as bright as fire or the Sun! Firm in thy promises, O illustrious one, having passed in the woods thy painful exile, thou wilt again, O king, snatch from the Kauravas thy blazing prosperity with the help of thy own energy!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! पर्वत शिखरगळंतॆ इरुव, महाबलशालिगळागिद्दरू, धात्रुविन नियमगळन्नु पालिसुव आनॆगळन्नु नोडु. नन्नल्लि बलविदॆ ऎंदु अधर्मदल्लि नडॆदुकॊळ्ळबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -524,6 +596,11 @@ Behold, O king, the mighty elephants, huge as mountain cliffs and furnished with
 Vaisampayana continued, "Having spoken these words unto Yudhishthira (seated) in the midst of the ascetics with friends, the great Rishi having also saluted Dhaumya and all the Pandavas set out in a northerly direction!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरेंद्र! सर्व भूतगळन्नू नोडु. विधात्रनु माडिट्ट नियमगळंतॆ प्रभावशालिगळागिद्दरू स्वयं नियंत्रणदिंद नडॆयुत्तिवॆ. नन्नल्लि बलविदॆ ऎंदु अधर्मदल्लि नडॆदुकॊळ्ळबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वाणि भूतानि नरेन्द्र पश्य  
@@ -552,6 +629,11 @@ Vaisampayana continued, "Having spoken these words unto Yudhishthira (seated) in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! सत्यदिंद, धर्मदिंद, यथार्हवागि नडॆदुकॊळ्ळुत्ता, विनयतॆयिंद नीनू कूड सर्वभूतगळन्नू मीरिसि यशदल्लि, तेजस्सिनल्लि विभावसु भास्करनंतॆ बॆळगबल्लॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -587,6 +669,11 @@ Vaisampayana continued, "Having spoken these words unto Yudhishthira (seated) in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महानुभाव! प्रतिज्ञॆ माडिद्दंतॆ ई कष्टकर वनवासवन्नु संपूर्णवागि पूरैसु. पार्थिव! निन्नदे तेजस्सिनिंद नंतर नीनु कौरवरिंद संपत्तन्नु पडॆयुत्तीयॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाप्रतिज्ञं च महानुभाव  
@@ -621,6 +708,11 @@ Vaisampayana continued, "Having spoken these words unto Yudhishthira (seated) in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “तपस्विगळ मध्यदल्लि स्नेहितरॊंदिगिद्द अवनिगॆ ई मातुगळन्नु हेळिद महर्षियु धौम्य मत्तु पार्थरन्नु बीळ्कॊंडु उत्तर दिक्किनॆडॆगॆ हॊरटुहोदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमेवमुक्त्वा वचनं महर्षि-  
@@ -632,6 +724,11 @@ Vaisampayana continued, "Having spoken these words unto Yudhishthira (seated) in
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! तपस्वी महात्माओंके बीचमें अपने सुहृदोंके साथ बैठे हुए धर्मराज युधिष्ठिरसे पूर्वोक्त बातें कहकर महर्षि मार्कण्डेय धौम्य एवं समस्त पाण्डवोंसे विदा ले उत्तर दिशाकी ओर चल दिये॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि कैरातपर्वदल्लि द्वैतवनप्रवेशदल्लि इप्पत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

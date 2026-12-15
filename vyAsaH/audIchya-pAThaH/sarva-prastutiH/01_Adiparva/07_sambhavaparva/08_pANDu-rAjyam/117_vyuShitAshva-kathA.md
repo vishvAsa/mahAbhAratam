@@ -22,6 +22,11 @@ title_full = "117 राजा पाण्डुके द्वारा म�
 
 राजा पाण्डुके द्वारा मृगरूपधारी मुनिका वध तथा उनसे शापकी प्राप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जनमेजयनु पांडवर जननद कुरितु केळुवुदु (1-5). जिंकॆय रूपदल्लि रतिसुखवन्नु पडॆयुतिद्द मुनि किंदम दंपतिगळन्नु हॊडॆदुदक्कॆ, संभोगद समयदल्लि मृत्युवॆंदु पांडुविगॆ शाप (6-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "117 राजा पाण्डुके द्वारा म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “ब्रह्मवित्तम! मनुष्य धार्तराष्ट्रर घोर, उत्तम, अमानुष जन्मद कुरितु हेळिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -61,6 +71,11 @@ _जनमेजयने कहा—_ भगवन्! आपने धृत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवर हॆसरुगळन्नू कूड नीनु ननगॆ संपूर्णवागि तिळिसिद्दीयॆ. ब्रह्मन्! ईग पांडवर कुरितु हेळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -88,6 +103,11 @@ _जनमेजयने कहा—_ भगवन्! आपने धृत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई सर्व महात्मरू देवराजनंतॆ पराक्रमिगळागिद्दु देवतॆगळ अंशगळॆंदु अंशावतरणदल्लि नीने हेळिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते हि सर्वे महात्मानो देवराजपराक्रमाः।  
@@ -113,6 +133,11 @@ _जनमेजयने कहा—_ भगवन्! आपने धृत�
 (Sambhava Parva continued)
 
 "Janamejaya said, 'O utterer of Brahma, thou hast recited (everything about) the extraordinary birth among men, of the sons of Dhritarashtra in consequence of the Rishi's grace. Thou hast also said what their names are, according to the order of their birth. O Brahmana, I have heard all these from thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायन! ई अतिमानुषकर्मिगळ जननद कुरितु सर्ववन्नू केळबयसुत्तेनॆ. हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -145,6 +170,11 @@ _जनमेजयने कहा—_ भगवन्! आपने धृत�
 But tell me now all about the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ऒम्मॆ राज पांडुवु जिंकॆ मत्तु क्रूर मृगगळिंदॊडगूडिद महारण्यदल्लि संभोग निरत जिंकॆय जोडियन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा पाण्डुर्महारण्ये मृगव्यालनिषेविते ।  
@@ -168,6 +198,11 @@ _वैशम्पायनजी बोले—_ जनमेजय! एक �
 <details><summary>Ganguli</summary>
 
 While reciting the incarnations on earth of the celestial, the Asuras, and the beings of other classes, thou saidst that the Pandavas were all illustrious and endued with the prowess of gods, and that they were incarnate portion of the celestials themselves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग पांडुवु गंडु मत्तु हॆण्णुजिंकॆगळॆरडन्नू अतिवेगदल्लि चलिसुत्तिद्द, बंगारद बण्णद, ऐदु सुंदर तीक्ष्णबाणगळिंद हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -201,6 +236,11 @@ While reciting the incarnations on earth of the celestial, the Asuras, and the b
 I desire, therefore, to hear all about those beings of extraordinary achievements beginning from the moment of their birth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवनु तपोधन ऋषियोर्वन पुत्रनागिद्दु महातेजस्वियागिद्दनु. आ तेजस्वियु जिंकॆय रूपदल्लि तन्न पत्नियॊडनॆ कूडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च राजन् महातेजा ऋषिपुत्रस्तपोधनः।  
@@ -228,6 +268,11 @@ O Vaisampayana, recite thou their achievements.'
 "Vaisampayana said, 'O king, one day Pandu, while roaming about in the woods (on the southern slopes of the Himavat) that teemed with deer and wild animals of fierce disposition, saw a large deer, that seemed to be the leader of a herd, serving his mate. Beholding the animals, the monarch pierced them both with five of his sharp and swift arrows winged with golden feathers. O monarch, that was no deer that Pandu struck at, but a Rishi's son of great ascetic merit who was enjoying his mate in the form of a deer. Pierced by Pandu, while engaged in the act of intercourse, he fell down to the ground, uttering cries that were of a man and began to weep bitterly.
 
 "The deer then addressed Pandu and said, 'O king, even men that are slaves to lust and wrath, and void of reason, and ever sinful, never commit such a cruel act as this.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हॆण्णु जिंकॆयॊडनॆ कूडिकॊंडिद्द अवनु तक्षणवे भूमिय मेलॆ बिद्दु शक्तियु क्षीणिसुत्तिद्दंतॆये मानव ध्वनियल्लि विलपिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -268,6 +313,13 @@ O Vaisampayana, recite thou their achievements.'
 Individual judgment prevaileth not against the ordinance, the ordinance prevaileth against individual judgment. The wise never sanction anything discountenanced by the ordinance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मृगवु हेळितु: “पापदल्लिये रुचिहॊंदिद नररु बुद्धिरहितरादरू कूड काम-क्रोधगळिंद आवृतरादवरन्नु कॊल्लुवुदिल्ल.
+
+प्रज्ञॆयु विधियन्नु हिडितदल्लिट्टुकॊळ्ळुवुदिल्ल. विधिये प्रज्ञॆयन्नु हिडितदल्लिट्टुकॊंडिरुत्तदॆ. विधि निशेधिसिद एनन्नू प्रज्ञॆयु पडॆयलु साध्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काममन्युपरीता हि बुद्ध्या विरहिता अपि।  
@@ -300,6 +352,11 @@ _मृगने कहा—_ राजन्! जो मनुष्य का
 <details><summary>Ganguli</summary>
 
 Thou art born, O Bharata, in a race that hath ever been virtuous. How is it, therefore, that even thou, suffering thyself to be overpowered by passion and wrath losest thy reason?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! नीनु सद्धर्मात्मर मुख्य कुलदल्लि जनिसिदरू कूड हेगॆ निन्न बुद्धियन्नु कामलोभदल्लि तॊडगिसिदॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -343,6 +400,11 @@ Thou art born, O Bharata, in a race that hath ever been virtuous. How is it, the
 Hearing this, Pandu replied, 'O deer, kings behave in the matter of slaying animals of thy species exactly as they do in the matter of slaying foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडुवु हेळिदनु: “शतृगळन्नु वधिसुवंतॆ मृगगळन्नू वधिसुवुदु राज प्रवृत्तियॆंदे हेळुत्तारॆ. जिंकॆये! मोहदल्लिद्द नीनु नन्नन्नु दूरुवुदु सरियल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शत्रूणां या वधे वृत्तिः सा मृगाणां वधे स्मृता।  
@@ -371,6 +433,11 @@ _पाण्डु बोले—_ शत्रुओंके वधमें
 <details><summary>Ganguli</summary>
 
 It behoveth thee not, therefore, to reprove me thus from ignorance. Animals of thy species are slain by open or covert means. This, indeed, is the practice of kings. Then why dost thou reprove me?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मरॆयल्लिद्दुकॊंडु अथवा मायॆयिंद मृगगळन्नु कॊल्लबारदु ऎन्नुवुदु राजर धर्म. इदु निनगॆ तिळिदिदॆ. आदरू नन्नन्नु एकॆ दूरुत्तिरुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -407,6 +474,13 @@ Formerly, the Rishi Agastya, while engaged in the performance of a grand sacrifi
 "The deer then said, 'O king, men do not let fly their arrows at their enemies when the latter are unprepared. But there is a time for doing it (viz., after declaration of hostilities). Slaughter at such a time is not censurable.'
 
 "Pandu replied, 'It is well-known that men slay deer by various effective means without regarding whether the animals are careful or careless.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्रनिरत ऋषि अगस्त्यनु बेटॆयाडलु अरण्यक्कॆ होदनु. आ महावनदल्लि अवनु देवतॆगळिगागि ऎल्लॆडॆयल्लियू जिंकॆगळ प्रोक्षणॆयन्ने माडिदनु.
+
+प्रमाणदृष्ट धर्मद प्रकार नन्नन्नु हेगॆ दूरुत्तीयॆ? अगस्त्यन अभिचारणॆयिंद नीवॆल्लरू ईगागले आहुतिगळागिबिट्टिद्दीरि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -451,6 +525,11 @@ Formerly, the Rishi Agastya, while engaged in the performance of a grand sacrifi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मृगवु हेळितु: “बाणगळन्नु बिडुवुदर मॊदलु निन्न शत्रुविन कुरितु स्वल्प योचिसबेकित्तु. अवर शक्ति क्षीणिसुत्तिरुवाग कॊल्लुवुदु विशेष कालवॆंदु हेळुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न रिपून् वै समुद्दिश्य विमुञ्चन्ति नराः शरान्।  
@@ -491,6 +570,11 @@ _मृगने कहा—_ मनुष्य अपने शत्रु�
 <details><summary>Ganguli</summary>
 
 Therefore, O deer, why dost thou reprove me?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडुवु हेळिदनु: “प्रमत्तनागिरलि अथवा अप्रमत्तनागिरलि, हॊरगॆ कंडाग अवनन्नु बल-उपायगळॊंदिगॆ तीक्ष्ण बाणगळिंद कॊल्लुत्तारॆ. जिंकॆये! हीगिद्दाग नन्नन्नेकॆ दूरुत्तिद्दीयॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -535,6 +619,11 @@ _पाण्डु बोले—_ मृग! राजालोग नान�
 "The deer then said, 'O, king, I did not blame thee for thy having killed a deer, or for the injury thou hast done to me. But, instead of acting so cruelly, thou shouldst have waited till the completion of my act of intercourse. What man of wisdom and virtue is there that can kill a deer while engaged in such an act? The time of sexual intercourse is agreeable to every creature and productive of good to all. O king, with this my mate I was engaged in the gratification of my sexual desire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मृगवु हेळितु: “राजन्! नीनु मृगवन्नु कॊंदद्दक्कॆ नन्नन्ने कारणवनागिट्टुकॊंडु दूरुत्तिल्ल. संभोगदल्लि तॊडगिद्द नानु मुगिसुववरॆगॆ कादु नंतर हॊडॆयबहुदित्तल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं घ्नन्तं मृगान् राजन् विगर्हे चात्मकारणात्।  
@@ -561,6 +650,11 @@ _मृगने कहा—_ राजन्! मैं अपने मार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्व जीविगळिगू हितकरवाद मत्तु सर्व जीविगळू बयसुव मैथुन कालदल्लिरुव वन्य मृगगळन्नु तिळिद यारु तानॆ कॊंदारु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -617,6 +711,11 @@ But that effort of mine hath been rendered futile by thee.
 O king of the Kurus, as thou art born in the race of the Pauravas ever noted for white (virtuous) deeds, such an act hath scarcely been worthy of thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अक्लिष्टकर्मि ऋषि पौरवर वंशदल्लि हुट्टिद कौरव्य! ओर्वनु बयसिद पुरुषार्थफलवु दॊरॆयदंतॆ माडिद निन्न ई कृत्यवु निनगॆ अनुरूपवल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौरवाणां महाराज तेषामक्लिष्टकर्मणाम् ।  
@@ -640,6 +739,11 @@ O king of the Kurus, as thou art born in the race of the Pauravas ever noted for
 <details><summary>Ganguli</summary>
 
 O Bharata, this act must be regarded as extremely cruel, deserving of universal execration, infamous, and sinful, and certainly leading to hell.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! ई अस्वर्ग्य, अयशस्वि, अधर्मिष्ठ क्रूर कर्मवन्नु सर्वलोकवू अल्लगळॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -667,6 +771,11 @@ O Bharata, this act must be regarded as extremely cruel, deserving of universal 
 Thou art acquainted with the pleasures of sexual intercourse. Thou art acquainted also with the teaching of morality and dictates of duty. Like unto a celestial as thou art, it behoveth thee not to do such an act as leadeth to hell.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीभोगगळ कुरितु विशेषवागि तिळिद, शास्त्र-धर्मार्थगळ तत्वगळन्नु तिळिद, सुरसंकाश नीनु ई रीति अस्वर्ग्य कृत्यवन्नु माडबारदागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रीभोगानां विशेषज्ञः शास्त्रधर्मार्थतत्त्ववित् ।  
@@ -686,6 +795,11 @@ Thou art acquainted with the pleasures of sexual intercourse. Thou art acquainte
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिवश्रेष्ठ! नीने क्रूरकर्मि, पापाचारि मत्तु त्रिवर्गपरिवर्जित मनुष्यरन्नु निग्रहिसुववनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -717,6 +831,11 @@ Thou art acquainted with the pleasures of sexual intercourse. Thou art acquainte
 <details><summary>Ganguli</summary>
 
 O best of kings, thy duty is to chastise all who act cruelly, who are engaged in sinful practices and who have thrown to the winds religion, profit, and pleasure as explained in the scriptures. What hast thou done, O best of men, in killing me who have given thee no offence? I am, O king, a Muni who liveth on fruits and roots, though disguised as a deer. I was living in the woods in peace with all. Yet thou hast killed me, O king, for which I will curse thee certainly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरश्रेष्ठ! नृप! गड्डॆ-फलगळन्नु तिंदु नित्यवू शमपरायणनागि अरण्यदल्लि वासिसुव, मृगवेषधर, अनागस मुनि नन्नन्नु कॊंदु निनगॆ एनु दॊरॆयितु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -751,6 +870,11 @@ O best of kings, thy duty is to chastise all who act cruelly, who are engaged in
 As thou hast been cruel unto a couple of opposite sexes, death shall certainly overtake thee as soon as thou feelest the influence of sexual desire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मोहपरवशराद ई नम्म जोडियन्नु हेगॆ हिंसिसिद्दीयो हागॆ नीनू कूड काम मोहितनादाग निन्न जीववु कॊनॆगॊळ्ळुत्तदॆ. निस्संशयवागियू हीगॆये आगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वयोर्नृशंसकर्तारमवशं काममोहितम् ।  
@@ -783,6 +907,11 @@ As thou hast been cruel unto a couple of opposite sexes, death shall certainly o
 I am a Muni of the name of Kindama, possessed of ascetic merit. I was engaged in sexual intercourse with this deer, because my feelings of modesty did not permit me to indulge in such an act in human society. In the form of a deer I rove in the deep woods in the company of other deer. Thou hast slain me without knowing that I am a Brahmana, the sin of having slain a Brahmana shall not, therefore, be thine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु किंदम ऎंब हॆसरिन अप्रतिम तपस्वि मुनि. मनुष्यरिंद नाचिकॊंडु नानु मृगरूपदल्लि मैथुनदल्लि तॊडगिद्दॆ. जिंकॆयागि जिंकॆयॊडनॆ ई दट्ट वनदल्लि संचरिसुत्तेनॆ. जिंकॆय रूपवन्नु धरिसि काममोहितनाद नन्नन्नु तिळियदॆये नीनु कॊंदिद्दुदरिंद निनगॆ ब्रह्महत्या दोषवु तगलुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं हि किंदमो नाम तपसा भावितो मुनिः।  
@@ -804,6 +933,11 @@ I am a Muni of the name of Kindama, possessed of ascetic merit. I was engaged in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूढ! आदरॆ नीनू कूड इदे फलवन्नु पडॆयुत्तीयॆ. कामविमोहितनागि प्रियॆय जॊतॆ संभोग माडुवाग नीनू कूड इदे अवस्थॆयल्लि प्रेतलोकवन्नु सेरुत्तीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -858,6 +992,11 @@ When, approaching thy wife lustfully, thou wilt unite with her even as I had don
 "Vaisampayana continued, 'Saying this, that deer, afflicted with grief gave up the ghost; and Pandu also was plunged in woe at the sight.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मतिवंतरल्लि श्रेष्ठ! अंत्यकालदल्लि याव कांतॆयॊडनॆ संभोगदल्लि तॊडगिरुत्तीयो अवळू कूड निन्न मेलिन भक्तियिंदागि निन्नन्ने अनुसरिसि सर्वभूत दुरत प्रेतराजन वशवन्नु हॊंदुत्ताळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तकाले हि संवासं यया गन्तासि कान्तया।  
@@ -884,6 +1023,11 @@ When, approaching thy wife lustfully, thou wilt unite with her even as I had don
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुखवन्नु अनुभविसुत्तिरुवाग निन्निंद हेगॆ दुःखवन्नु हॊंदिदॆनो अदे रीति नीनु सुखवन्नु हॊंदिदाग इदे दुःखवु निनगू दॊरॆयुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्तमानः सुखे दुःखं यथाहं प्रापितस्त्वया।  
@@ -909,6 +1053,11 @@ When, approaching thy wife lustfully, thou wilt unite with her even as I had don
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “दुःखार्तनागि हीगॆ हेळिद आ मृगवु तन्न जीववन्नु त्यजिसितु. पांडुवादरू शोकार्तनागि ऒंदु क्षण हागॆये निंतुकॊंडनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा सुदुःखार्तो जीवितात् स व्यमुच्यत।  
@@ -918,6 +1067,11 @@ When, approaching thy wife lustfully, thou wilt unite with her even as I had don
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ यों कहकर वे मृगरूप-धारी मुनि अत्यन्त दुःखसे पीड़ित हो गये और उनका देहान्त हो गया तथा राजा पाण्डु भी क्षणभरमें दुःखसे आतुर हो उठे॥३४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि पांडुमृगशाप ऎन्नुव नूराऒंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

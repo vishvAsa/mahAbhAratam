@@ -14,6 +14,11 @@ title_full = "050 श्रीकृष्णद्वारा भीष्म�
 
 श्रीकृष्णद्वारा भीष्मजीके गुण-प्रभावका सविस्तर वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णवाक्य (1-36).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "050 श्रीकृष्णद्वारा भीष्म�
 <details><summary>Ganguli</summary>
 
 "Vasudeva said, 'Listen, O son of Kunti, to the story of Rama's energy and powers and birth as heard by me from great Rishis discoursing upon the subject. Listen to the story of how millions of Kshatriyas were slain by Jamadagni's son and how those that sprung again in the diverse royal. races in Bharata were again slaughtered. Jadu had a son named Rajas. Rajas had a son named Valakaswa. King Valakaswa had a son named Kusika of righteous behaviour. Resembling the thousand-eyed Indra on earth, Kusika underwent the austerest of penances from desire of attaining the chief of the three worlds for a son. Beholding him engaged in the austerest of penances and competent to beget a son, the thousand-eyed Purandara himself inspired the king (with his force). The great lord of the three worlds, the chastiser of Paka, O king, then became Kusika's son known by the name of Gadhi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “रामन आ कर्मद कुरितु केळिद राजा युधिष्ठिरनु परम विस्मितनागि जनार्दननल्लि पुनः केळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ Gadhi had a daughter, O monarch, of the name of Satyavati. The puissant Gadhi ga
 "Richika said, 'This was not intended by me, O blessed lady, in respect of thee. A son of fierce deeds has been conceived by thee simply in consequence of the substitution of the sanctified morsels.'
 
 "Satyavati replied saying, 'If thou wishest, O sage, thou canst create other worlds, what need then be said of a child?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“आहा महात्म रामन विक्रमवे! वार्ष्णेय! शक्रनंथह विक्रमविद्द अवनु क्रोधदिंद ई वसुधॆयन्नु निःक्षत्रियरन्नागि माडिदनु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -120,6 +135,11 @@ It behoveth thee not, O Rama, to reside within (what is) my dominion.' At these 
 "Vasudeva continued, 'The sage Kasyapa then, seeking out those Kshatriyas of great energy whom the goddess had indicated, installed them duly as kings (for protecting her). Those Kshatriya races that are now extent are the progeny of those princes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ रामन भयदिंद उद्विग्नरागिद्द क्षत्रियर कुलोद्धारकरन्नु गोवुगळु, समुद्र, गोलांगूल वानररु मत्तु करडिगळु रहस्यदिंद रक्षिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोभिः समुद्रेण तथा गोलाङ्‌गुलर्क्षवानरैः।  
@@ -151,6 +171,11 @@ It behoveth thee not, O Rama, to reside within (what is) my dominion.' At these 
 That which thou hast questioned me, O son of Panda, happened in days of yore even thus.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आहा! ई लोकवे धन्यवायितु! भुविय नररू भाग्यवंतरे! अच्युत! आ द्विजनु तन्न ई कर्मदिंद धर्मवन्नु स्थापिसिदनु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो धन्यो नृलोकोऽयं सभाग्याश्च नरा भुवि।  
@@ -174,6 +199,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Conversing thus with Yudhishthira, that foremost of righteous persons, the high-souled Yadava hero proceeded quickly on that car, illumining all the points of the compass like the divine Surya himself.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! हीगॆ अच्युत-युधिष्ठिररु परस्पररल्लि मातनाडिकॊळ्ळुत्ता प्रभु गांगेयनु शरतल्पतनागिद्दल्लिगॆ बंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -201,6 +231,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवरु शरशयनदल्लि मलगि तन्नदे रश्मिगळ जालदिंद प्रकाशिसुत्तिद्द सायंकालद सूर्यन तेजस्सिनिंद बॆळगुत्तिद्द भीष्मनन्नु नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते ददृशुर्भीष्मं शरप्रस्तरशायिनम् ।  
@@ -220,6 +255,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ओघवती नदिय तीरदल्लि, देवतॆगळिंद शतक्रतुवु हेगो हागॆ मुनिगळिंद उपासनॆगॊळ्ळुत्तिरुव आ परमधर्मिष्टनन्नु नोडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +282,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दूरदिंदले अवनन्नु नोडिद कृष्ण, राजा धर्मराज, नाल्वरु पांडवरु, मत्तु शारद्वतरे मॊदलादवरु, अवरवर वाहनगळिंद कॆळक्किळिदु, चंचल मनस्सन्नु नियंत्रिसिकॊंडु, इंद्रियग्रामगळन्नु एकीकरिसिकॊंडु आ महामुनिगळ बळिबंदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -278,6 +323,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासने मॊदलाद ऋषिगळन्नु अभिवादिसिद नंतर गोविंद, सात्यकि मत्तु कौरवरु गांगेयन बळिसारिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवाद्य तु गोविन्दः सात्यकिस्ते च पार्थिवाः।  
@@ -298,6 +348,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गांगेयन तपोवृद्धिय कुरितु केळि पुरुषर्षभ यदु-कौरवरु ऎल्लरू अवनन्नु सुत्तुवरॆदु कुळितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वृद्धं तथा दृष्ट्वा गाङ्गेयं यदुकौरवाः।  
@@ -317,6 +372,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग आरिहोगुत्तिरुव यज्ञेश्वरनंतिद्द गांगेयनन्नु नोडि केशवनु स्वल्प दीनमनस्कनागि “भीष्म!” ऎंदु हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +403,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“मातनाडुववरल्लि श्रेष्ठने! राजन्! निन्न ज्ञानगळॆल्लवू हिंदिनंतॆये प्रसन्नवागिवॆयल्लवे? निन्न बुद्धिगॆ यावुदे व्याकुलगळू इल्ल ताने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिज्ज्ञानानि सर्वाणि प्रसन्नानि यथा पुरा।  
@@ -363,6 +428,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शरगळ अभिघातदिंद निन्न शरीरवु नॊंदु दुःखिसुत्तिल्ल ताने? एकॆंदरॆ मानसिक दुःखक्किंतलू शारीरिक दुःखवे अधिकवागिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शराभिघातदुःखात् ते कच्चिद् गात्रं न दूयते।  
@@ -382,6 +452,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! धर्मशीलनाद निन्न तंदॆय वरदानदिंद नीनु इच्छामरणियागिरुवॆ! आदरॆ अदु निन्न शांतिगॆ कारणवागलारदु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -408,6 +483,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! मुळ्ळु अत्यंत सूक्ष्मवागिद्दरू शरीरवन्नु सेरिकॊंडु हॆच्चु नोवन्नुंटुमाडुत्तदॆ. हीगिरुवाग बाणगळ समूहगळिंदले चुच्चल्पट्टिरुव निन्न विषयदल्लि हेळतक्कद्देनिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुसूक्ष्मोऽपि तु देहे वै शल्यो जनयते रुजम्।  
@@ -427,6 +507,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! हुट्टु-सावुगळु प्राणिगळिगॆ इरतक्कवे ऎन्नुव उपदेशवन्नु निनगॆ नीडलु नानु बयसुत्तिल्ल. एकॆंदरॆ नीनु देवतॆगळिगू उपदेशनीडलु समर्थनागिरुवॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,6 +538,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! ज्ञानवृद्धनाद निन्नल्लि भूत-भविष्य-वर्तमानगळॆल्लवू, शास्त्र-वेद-पुराण-इतिहासगळॆल्लवू प्रतिष्ठितवागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च भूतं भविष्यं च भवच्च पुरुषर्षभ।  
@@ -478,6 +568,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञ! प्राणिगळ संसार मत्तु धर्मद फलानुभवगळन्नु नीनु अरितुकॊंडिद्दीयॆ. नीनु ब्रह्ममय निधियागिरुवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संहारश्चैव भूतानां धर्मस्य च फलोदयः।  
@@ -497,6 +592,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+समृद्ध राज्यदल्लि नीनु निन्न ऎल्ल अंगांगळू सदृढवागिद्दु, अरोगियागिद्दु, सहस्रारु स्त्रीयरिंद परिवृतनागिद्दरू, ऊर्ध्वरेतस्कनागि ब्रह्मचर्यॆयन्नु पालिसिदुदन्नु नानु कंडिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -524,6 +624,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! ई शरशयनदल्लि मलगिरुव सत्यसंध, महावीर्य, शूर. धर्मदल्लिये तत्परनागिरुव शांतनव भीष्मनॊब्बनन्नु बिट्टु मृत्युवन्नू तडॆदु निल्लिसबल्ल मत्तॊब्बनन्नु ई मूरुलोकगळल्लियू ऎल्लियादरू हुट्टिरुवनॆंबुदन्नु नानु इदूवरॆगू केळिरुवुदिल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -553,6 +658,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्य, तपस्सु, दान, यज्ञानुष्ठान, धनुर्वेद, वेद, नित्यवू प्रजॆगळ परिपालनॆ इवुगळल्लि निनगॆ समनाद दयावंत, शुचि, जितेंद्रिय, सर्वभूतहितरत, महारथन कुरितु इदूवरॆगॆ नानु केळिल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -584,6 +694,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु ऒंदे रथदल्लि गंधर्व-सुर-असुर-राक्षसरॊंदिगॆ देवतॆगळन्नु जयिसलु शक्तनॆन्नुवुदरल्लि संशयवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं हि देवान् सगन्धर्वानसुरान् यक्षराक्षसान्।  
@@ -603,6 +718,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्म! महाबाहो! वसुगळल्लि नीनु इंद्रसमाननु. विप्ररु नित्यवू निन्नन्नु अष्टवसुगळ अंशदिंद हुट्टिद ऒंभत्तनॆयवनॆंदू, गुणगळल्लि निन्न समनागिरुववरु यारू इल्लवॆंदू वर्णिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -635,6 +755,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषसत्तम! नीनु यारॆंदु नानु चॆन्नागि तिळिदुकॊंडिद्देनॆ. निन्न शक्ति मत्तु महाबलगळिंद नीनु देवतॆगळल्लियू विख्यातनागिरुवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं च त्वाभिजानामि यस्त्वं पुरुषसत्तम।  
@@ -654,6 +779,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्येंद्र! ई भूमिय मनुष्यरल्लि निन्न समान गुणगळुळ्ळ बेरॆ याव पुरुषनन्नू नानु नोडलू इल्ल मत्तु केळलू इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -675,6 +805,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नीनु सर्वगुणगळिंदलू देवतॆगळन्नू अतिशयिसिरुवॆ. निन्न तपस्सिनिंद नीनु लोकगळन्नू चराचरगळन्नू सृष्टिसलु शक्तनागिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं हि सर्वगुणै राजन् देवानप्यतिरिच्यसे।  
@@ -695,6 +830,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्म! ज्ञातिबांधवर संक्षयदिंद तपिसुत्तिरुव ई ज्येष्ठ पांडुपुत्रन शोकवन्नु नीनु निवारिसु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -723,6 +863,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! नाल्कु आश्रमधर्मगळिंद कूडिरुव चातुर्वर्णगळ धर्मगळॆल्लवू निनगॆ संपूर्णवागि तिळिदिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -753,6 +898,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! गांगेय! नाल्कु वेदगळल्लि हेळिरुव नाल्कु होतृगळ कर्तव्यगळन्नू, सांख्ययोगवन्नू, नाल्कू वर्णगळवरिगॆ नियमिसल्पट्टिरुव सनातन धर्मगळन्नू, आदरॆ यावुदक्कू विरुद्धवागिरद हागॆ नडॆदुकॊळ्ळुव एकैक धर्मवेनिदॆयो अदन्नू नीनु तिळिदिरुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -811,6 +961,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इतिहास-पुराणगळु संपूर्णवागि निनगॆ तिळिदिवॆ. सकल धर्मशास्त्रगळू निन्न मनस्सिनल्लि नॆलॆसिबिट्टिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतिहासपुराणार्थाः कार्त्स्न्येन विदितास्तव ।  
@@ -830,6 +985,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! संशयास्पदवाद यावुदादरू कॆलवु विषयगळु लोकदल्लिद्दरॆ अवुगळन्नू निवारिसलु ई लोकदल्लि निन्नन्नु बिट्टु बेरॆ यारू इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -853,6 +1013,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नरेंद्र! ई पांडवेयन मनस्सिनल्लि हुट्टिकॊंडिरुव शोकवन्नु निन्न बुद्धिशक्तियिंद दूरमाडु! मोहगॊंडिरुव जनरन्नु शांतगॊळिसलु निन्नंथह उत्तम विशाल बुद्धियुळ्ळवनिगॆ मात्र साध्य!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पाण्डवेयस्य मनःसमुत्थितं  
@@ -864,6 +1029,11 @@ That which thou hast questioned me, O son of Panda, happened in days of yore eve
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘नरेन्द्र! पाण्डुनन्दन युधिष्ठिरके हृदयमें जो शोक उमड़ आया है, उसे आप अपनी बुद्धिके द्वारा दूर कीजिये। आप-जैसे उत्तम बुद्धिके विस्तारवाले पुरुष ही मोहग्रस्त मनुष्यके शोकसंतापको दूर करके उसे शान्ति दे सकते हैं’॥३८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि कृष्णवाक्य ऎन्नुव ऐवत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

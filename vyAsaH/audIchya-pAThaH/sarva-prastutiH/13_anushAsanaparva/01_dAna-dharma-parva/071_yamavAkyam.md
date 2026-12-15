@@ -14,6 +14,11 @@ title_full = "071 पिताके शापसे नाचिकेतका
 
 पिताके शापसे नाचिकेतका यमराजके पास जाना और यमराजका नाचिकेतको गोदानकी महिमा बताना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तंदॆय शापदिंद नाचिकेतनु यमराजनल्लिगॆ होदुदु मत्तु यमराजनु नाचिकेतनिगॆ गोदानद महिमॆयन्नु हेळिदुदु (1-56).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "071 पिताके शापसे नाचिकेतका
 <details><summary>Ganguli</summary>
 
 ''Yudhishthira said, V sinless one, do thou discourse to me more in detail upon the merits that are attainable by making gifts of kine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “अनघ! महाबाहो! गोदानदिंद दॊरॆयुव फलगळ कुरितु इन्नू विस्तारवागि हेळु. निन्न मातिनिंद इन्नू तृप्तनागिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,13 @@ _युधिष्ठिरने पूछा—_ निष्पाप मह
 O thou of mighty arms, I am never satiated with thy words!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद ऋषि उद्दालक मत्तु नाचिकेत[^bmr_13_070_70_1]र नडुवॆ नडॆद संभाषणॆयन्नु उदाहरिसुत्तारॆ.
+
+[^bmr_13_070_70_1]: नचिकेत ऎंब उद्धालकन मगनु कठोपनिषत्तिनल्लियू बरुत्तानॆ. अवन हॆसरे इल्लि बहुषः नाचिकेत ऎंदु हेळिरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -92,6 +109,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'In this connection is recited the old history of the discourse between the Rishi Uddalaki and his son called Nachiketa. Once on a time the Rishi Uddalaki endued with great intelligence, approaching his son Nachiketa, said unto him, 'Do thou wait upon and serve me.' Upon the completion of the vow he had observed the great Rishi once more said unto his son, 'Engaged in performing my ablutions and deeply taken up with my Vedic study, I have forgotten to bring with me the firewood, the Kusa blades, the flowers, the water jar, and the potherbs I had gathered. Do thou bring me those things from the riverside.' The son proceeded to the spot indicated, but saw that all the articles had been washed away by the current. Coming back to his father, he said, 'I do not see the things!' Afflicted as he then was with hunger, thirst, and fatigue, the Rishi Uddalaki of high ascetic merit, in a sudden wrath, cursed his son, saying, 'Do thou meet with Yama today!' Thus struck by his sire with the thunder of his speech, the son, with joined palms, said, 'Be appeased with me!' Soon, however, he fell down on the earth, deprived of life. Beholding Nachiketa prostrated upon the earth, his sire became deprived of his senses through grief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ ऋषि उद्दालकनु यज्ञदीक्षॆयन्नु तॊट्टु तन्न मग नाचिकेतनिगॆ “नन्न बळियल्लि नन्न सेवॆयल्लिये इरु” ऎंदु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -121,6 +143,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 He, too, exclaiming, 'Alas, what have I done,' fell down on the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यज्ञद नियमगळु समाप्तवागलु आ महर्षियु मगनिगॆ हेळिदनु: “स्नान मत्तु स्वाध्यायदल्लि निरतनागिद्द नानु  मरॆतु नदी तीरदल्लिये समित्तु, कुश, हूवु, कलश मत्तु फल-मूलगळन्नु बिट्टुबंदिद्देनॆ. नदी तीरक्कॆ होगि अवुगळन्नु तॆगॆदुकॊंडु बा.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समाप्ते नियमे तस्मिन् महर्षिः पुत्रमब्रवीत्।  
@@ -148,6 +175,11 @@ He, too, exclaiming, 'Alas, what have I done,' fell down on the earth.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु अल्लिगॆ होगुवुदरॊळगॆ अवॆल्लवू नदिय प्रवाह वेगदल्लि तेलिहोगिद्दवु. आ मुनियु “अवुगळु ननगॆ काणिसलिल्ल” ऎंदु तंदॆगॆ बंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गत्वानवाप्य तत् सर्वं नदीवेगसमाप्लुतम्।  
@@ -173,6 +205,11 @@ He, too, exclaiming, 'Alas, what have I done,' fell down on the earth.
 Filled with grief, as he indulged in lamentations for his son, the rest or that day passed away and night came.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हसिवु-बायारिकॆगळिंद बळलिद्द मुनि महातपस्वि उद्दालकनु “यमनन्नु नोडु!” ऎंदु मगनन्नु शपिसिबिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षुत्पिपासाश्रमाविष्टो मुनिरुद्दालकिस्तदा ।  
@@ -192,6 +229,11 @@ Filled with grief, as he indulged in lamentations for his son, the rest or that 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆय मातिन वज्रदिंद हॊडॆयल्पट्ट अवनु कैमुगिदु “प्रसन्ननागु!” ऎंदु हेळुत्तिद्दंतॆये सत्त्ववन्नु कळॆदुकॊंडु भूमिय मेलॆ बिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -218,6 +260,11 @@ Filled with grief, as he indulged in lamentations for his son, the rest or that 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नाचिकेतनु बिद्दुदन्नु नोडिद तंदॆयु दुःख मूर्चितनागि “इदेनु माडिबिट्टॆ!” ऎंदु हेळुत्ता भूमिय मेलॆ बिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाचिकेतं पिता दृष्ट्‌वा पतितं दुःखमूर्च्छितः।  
@@ -237,6 +284,11 @@ Filled with grief, as he indulged in lamentations for his son, the rest or that 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुःखपरितप्तनागि अवनु हागॆ तन्न मगनिगागि शोकिसुत्तिरलु आ दिनवु कळॆदुहोयितु मत्तु उग्र रात्रियू आगि होयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -261,6 +313,11 @@ Filled with grief, as he indulged in lamentations for his son, the rest or that 
 <details><summary>Ganguli</summary>
 
 Then Nachiketa, O son of Kuru's race, drenched by the tears of his father, gave signs of returning life as he lay on a mat of Kusa grass. His restoration to life under the tears of his sire resembled the sprouting forth of seeds when drenched with auspicious showers. The son just restored to consciousness was still weak. His body was smeared with fragrant unguents and he looked like one just awaking from a deep slumber. The Rishi asked him, saying, 'Hast thou, O son, acquired auspicious regions by thy own acts? By good luck, thou hast been restored to me! Thy body does not seem to be human!' Thus asked by high-souled father, Nachiketa who had seen every thing with his own eyes, made the following answer unto him in the midst of the Rishis, 'In obedience to thy command I proceeded to the extensive region of Yama which is possessed of a delightful effulgence. There I beheld a palatial mansion which extended for thousands of Yojanas and emitted a golden splendour from every part. As soon as Yama beheld me approaching with face towards him, he commanded his attendants saying, 'Give him a good seat, verily, the king of the dead, for thy sake worshipped we with the Arghya and the other ingredients.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरूद्वह! मळॆयिंद सस्यवु पुनः चेतरिसिकॊळ्ळुवंतॆ दर्बॆगळ मेलॆ मलगिद्द नाचिकेतनु तंदॆय कण्णीरु बिद्दुदरिंद स्वल्प हंदाडतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -301,6 +358,11 @@ Thus worshipped by Yama and seated in the midst of his counsellors, I then said 
 Do thou assign me those regions which I deserve for my acts!' Yama then answered me, saying, 'Thou art not dead, O amiable one!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निद्दॆयिंद ऎच्चॆत्तवनंतॆ ऎच्चॆत्त दिव्य गंधगळिंद सूसुत्तिद्द पुनः हिंदिरुगिद श्लाघ्य पुत्रनन्नु अवनु केळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पर्यपृच्छत् तं पुत्रं क्षीणं पर्यागतं पुनः।  
@@ -326,6 +388,11 @@ Do thou assign me those regions which I deserve for my acts!' Yama then answered
 Endued with penances, thy father said unto thee, 'Do thou meet with Yama! The energy of thy sire is like that of a blazing fire. I could not possibly falsify that speech of his. Thou hast seen me. Do thou go hence, O child! The author of thy body is indulging in lamentations for thee. Thou art my dear guest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“मगने! नीनु निन्न शुभकर्मगळिंद लोकगळन्नु गॆद्दॆया? नन्न सौभाग्यदिंदले नीनु पुनः ननगॆ प्राप्तनागिरुवॆ! निन्न शरीरवु मानुष शरीरदंतिल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि पुत्र जिता लोकाः शुभास्ते स्वेन कर्मणा।  
@@ -345,6 +412,11 @@ Endued with penances, thy father said unto thee, 'Do thou meet with Yama! The en
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म तंदॆयु हीगॆ केळलु प्रत्यक्षदर्शी नाचिकेतनु तानु कंडद्दॆल्लवन्नू महर्षिगळ मध्यॆ तन्न तंदॆगॆ निवेदिसिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -371,6 +443,11 @@ Endued with penances, thy father said unto thee, 'Do thou meet with Yama! The en
 <details><summary>Ganguli</summary>
 
 What wish of thine cherished by thee in thy heart shall I grant thee?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“निन्न शासनदंतॆ माडलु तक्षणवे हॊरटु नानु ऒंदु मनोहर प्रभॆयिद्द विशाल यमपुरियन्नु तलुपि अल्लि सहस्र योजनॆगळ चिन्नदंतॆ हॊळॆयुत्तिद्द यमसभॆयन्नु नोडिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -407,6 +484,11 @@ What wish of thine cherished by thee in thy heart shall I grant thee?
 Solicit the fruition of whatever desire thou mayst cherish.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎदुरिनिंद बरुत्तिद्द नन्नन्नु नोडिदॊडनॆये वैवस्वतनु आसनवन्नु नीडलु आज्ञापिसिदनु. निन्नंतॆये अवनु नन्नन्नु अर्घ्य मत्तु पूजासंबंधि उपचारगळिंद अर्चिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्‌वैव मामभिमुखमापतन्तं  
@@ -436,6 +518,11 @@ Solicit the fruition of whatever desire thou mayst cherish.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सदस्यरिंद आवृतनागि नन्नन्नु पूजिसुत्तिद्द अवनिगॆ मॆल्लने नानु हीगॆ हेळिदॆ: “धर्मराज! नानु निन्न राज्यक्कॆ बंदिद्देनॆ. ननगॆ अर्ह लोकगळु यावुवॆंदु तिळिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्त्वहं तं शनकैरवोचं  
@@ -459,6 +546,11 @@ Solicit the fruition of whatever desire thou mayst cherish.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यमनु ननगॆ हेळिदनु: “सौम्य! नीनु मृतनागिल्ल. निन्न तपस्वी पितनु “यमनन्नु नोडु!” ऎंदु हेळिद्दनु. विप्र! निन्न तंदॆयु उरियुत्तिरुव अग्निय समान तेजस्सुळ्ळवनु. अवन मातन्नु सुळ्ळागिसलु साध्यविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -484,6 +576,11 @@ Solicit the fruition of whatever desire thou mayst cherish.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! नन्नन्नु नीनु नोडियायितु. हिंदिरुगि होगु. निन्न देहद कर्तनु शोकिसुत्तिद्दानॆ. प्रिय अतिथिये! निन्न याव मनोरथवन्नु पूरैसलि? निनगॆ इष्टवादुदन्नु केळिको!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्टस्तेऽहं प्रतिगच्छस्व तात  
@@ -507,6 +604,11 @@ Solicit the fruition of whatever desire thou mayst cherish.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हीगॆ हेळलु नानु ई रीति उत्तरिसिदॆनु: “हिंदिरुगि होगलु अत्यंत कठिणवागिरुव निन्न ई प्रदेशक्कॆ बंदुबिट्टिद्देनॆ. ऒंदु वेळॆ नानु ई वरक्कॆ अर्हनॆंदु निनगॆ अन्निसिदरॆ नानु पुण्यकर्मिगळिगॆ दॊरॆयुव समृद्ध लोकगळन्नु नोडलु बयसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -538,6 +640,11 @@ Solicit the fruition of whatever desire thou mayst cherish.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजेंद्र! आग आ देवनु वाहनयुक्त सुंदर प्रभॆय तेजस्वी रथदल्लि कुळ्ळिरिसिकॊंडु पुण्यात्मरिगॆ दॊरकुव लोकगळॆल्लवन्नू तोरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यानं समारोप्य तु मां स देवो  
@@ -565,6 +672,11 @@ Solicit the fruition of whatever desire thou mayst cherish.'
 Thus addressed by him, I replied unto the king of the dead, saying, 'I have arrived within thy dominions from which no traveller ever returns.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि नानु कृतात्मर नाना रूप-आकृतिगळ सर्ववू रत्नमयवागिद्द तेजस्वी भवनगळन्नु नोडिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपश्यं तत्र वेश्मानि तैजसानि महात्मनाम्।  
@@ -586,6 +698,11 @@ Thus addressed by him, I replied unto the king of the dead, saying, 'I have arri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒळगॆ नीरु-वनगळिद्द, सण्णगंटॆगळ मालॆगळिंद शोभितवाद, चंद्रमंडलदंतॆ बिळियागिद्द अनेक नूरु भवनगळन्नु नोडिदॆनु. अवुगळु वैडूर्य-सूर्यरंतॆ प्रकाशिसुत्तिद्दवु. बॆळ्ळि-चिन्नगळिंद माडल्पट्टिद्दवु. उदयिसुव सूर्यन बण्णद अवुगळल्लि कॆलवु स्थिरवागिद्दवु मत्तु कॆलवु चलिसुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -619,6 +736,11 @@ Thus addressed by him, I replied unto the king of the dead, saying, 'I have arri
 If I really be an object deserving of thy attentions, I desire, O king of the dead, to have a sight of those regions of high prosperity and happiness that have been reserved for doers of righteous deeds.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ भवनगळल्लि भक्ष्य-भोज्यगळ पर्वतगळिद्दवु. वस्त्र-शयनगळ राशिगळिद्दवु. सर्वकामफलगळन्नु नीडुव वृक्षगळु आ भवनगळल्लिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भक्ष्यभोज्यमयान् शैलान् वासांसि शयनानि च।  
@@ -644,6 +766,11 @@ If I really be an object deserving of thy attentions, I desire, O king of the de
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ दिव्य लोकगळल्लि अनेक नदिगळु, बीदिगळु, सभॆगळु, बाविगळु, कॆरॆगळु, मत्तु सहस्रारु वाहनयुक्त घोषयुक्त रथगळिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,6 +799,11 @@ If I really be an object deserving of thy attentions, I desire, O king of the de
 Thus addressed by me, Yama caused me to be mounted upon a vehicle of splendour as effulgent as that of the sun and unto which were harnessed many excellent steeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हालन्नु हरिसुत्तिद्द नदिगळु, तुप्पद पर्वतगळु, निर्मल नीरु, मत्तु वैवस्वतन अनुमतियंतॆ इन्नू अनेक मॊदलॆंदू कंडिरद प्रदेशगळन्नु नोडिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षीरस्रवा वै सरितो गिरींश्च  
@@ -695,6 +827,11 @@ Thus addressed by me, Yama caused me to be mounted upon a vehicle of splendour a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवॆल्लवन्नू नोडि नानु प्रभविष्णु पुराण धर्मराजनल्लि केळिदॆनु: “शाश्वतवागि हालु मत्तु तुप्पवन्नु हरिसुव ई नदिगळु यार भोगक्कागि माडल्पट्टिवॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -723,6 +860,11 @@ Thus addressed by me, Yama caused me to be mounted upon a vehicle of splendour a
 <details><summary>Ganguli</summary>
 
 Bearing me on that vehicle, he showed me, O foremost of regenerate persons, all those delightful regions that are reserved for the righteous.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यमनु हेळिदनु: “इवु गोरसवन्नु दानमाडुव साधुजनर भोजनक्कागिवॆ. गोदानदल्लि निरतरागिरुववरिगॆ शोकविल्लदे तुंबिरुव अन्य शाश्वत लोकगळू इवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -754,6 +896,11 @@ Bearing me on that vehicle, he showed me, O foremost of regenerate persons, all 
 I beheld in those regions many mansions of great resplendence intended for high-souled persons. Those mansions are of diverse forms and are adorned with every kind of gem. Bright as the disc of the moon, they are ornamented with rows of tinkling bells.
 
 Hundreds among them are of many storeys. Within them are pleasant groves and woods and transparent bodies of water. Possessed of the effulgence of lapis lazuli and the sun, and made of silver and gold, their complexion resembles the colour of the morning sun. Some of them are immovable and some movable. Within them are many hills of viands and enjoyable articles and robes and beds in abundance. Within them are many trees capable of granting the fruition of every wish. There are also many rivers and roads and spacious halls and lakes and large tanks. Thousands of cars with rattling wheels may be seen there, having excellent steeds harnessed unto them. Many rivers that run milk, many hills of ghee, and large bodies of transparent water occur there. Verily, I beheld many such regions, never seen by me before of happiness and joy, approved by the king of the dead.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विप्र! इल्लि वासिसुववर केवल दानवु प्रशंसनीयवल्ल. पात्र, काल, गोविन लक्षणगळु, गोदानद विधि इवॆल्लवन्नू तिळिदे गोवन्नु दानमाडबेकु. गोवुगळल्लिरुव व्यत्यासवन्नु तिळियुवुदु मत्तु अग्नि-सूर्यर समान तेजस्वियन्नु गुरुतिसि दानमाडुवुदु अत्यंत कठिणवादुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -788,6 +935,11 @@ Hundreds among them are of many storeys. Within them are pleasant groves and woo
 <details><summary>Ganguli</summary>
 
 Beholding all those objects, I addressed the ancient and puissant judge of the dead, saying, 'For whose use and enjoyment have these rivers with eternal currents of milk and ghee been ordained?' Yama answered me saying, 'These streams of milk and ghee, know thou, are for the enjoyment of those righteous persons, that make gifts in the world of men. Other eternal worlds there are which are filled with such mansions free from sorrow of every kind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वाध्यायनिरत, अत्यंत तपस्वी, यज्ञानुष्ठान निरत ब्राह्मणने गोदानगळिगॆ विशिष्ठ पात्रनु. कृच्च्रव्रतवन्नु पूरैसिद मत्तु परिवारद पुष्टिगागि गोदानवन्नु याचिसि बरुव ब्राह्मणनू गोदानक्कॆ उत्तम पात्रनु. ई सुयोग्य पात्ररन्नु उद्देशिसि माडिद उत्तम गोवुगळ दानवु प्रशंसनीयवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -832,6 +984,11 @@ or those that have been purchased for a price, or those that have been acquired 
 "Nachiketa continued, 'Hearing these words of Vaivaswata, I once more addressed him, saying, 'What are those objects by giving which, when kine are not procurable, givers may yet go to regions reserved for men making gifts of kine?' Questioned by me, the wise Yama answered, explaining further what the end is that is attainable by making gifts of kine. He said, 'In the absence of kine, a person by making gifts of what has been regarded as the substitute of kine, wins the merit of making gifts of kine. If, in the absence of kine, one makes a gift of a cow made of ghee, observant of a vow the while, one gets for one's use these rivers of ghee all of which approach one like an affectionate mother approaching her beloved child.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूरु रात्रि नीरुमात्र कुडियुत्ता उपवासविद्दुकॊंडु नॆलदमेलॆ मलगि, गोवुगळन्नु तिन्निसि-कुडिसि तृप्तिगॊळिसि, भोजनदिंद तृप्त ब्राह्मणनिगॆ कॊडबेकु. आ गोवु करुविनिंद संतोषगॊंडिरबेकु. उत्तम करुगळन्नु नीडुवंतिरबेकु. ऎल्ल उपचारगळू अदक्कॆ नडॆयुत्तिरबेकु. इंतह गोवन्नु दानमाडि मूरु दिन गोविन हालन्नु मात्र कुडिदुकॊंडिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिस्त्रो रात्र्यस्त्वद्भिरुपोष्य भूमौ  
@@ -867,6 +1024,11 @@ or those that have been purchased for a price, or those that have been acquired 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ओडिहोगदे इरुव सुव्रतॆ गोवन्नु हालुकरॆयुव कंचिन पात्रॆ, मत्तु कल्याणमयी करुविनॊंदिगॆ दानमाडि आ गोविन शरीरदल्लि ऎष्टु रोमगळिवॆयो अष्टु वर्षगळ वरॆगॆ स्वर्गलोकदल्लि सुधॆयन्नु सेविसुत्तिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दत्त्वा धेनुं सुव्रतां कांस्यदोहां  
@@ -890,6 +1052,11 @@ or those that have been purchased for a price, or those that have been acquired 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृषिकन कुलजीवनक्कॆ बरबहुदाद, पळगिसिद, भारवन्नु हॊरबल्ल, बलवंत युव वीर्यवंत दॊड्ड ऎत्तन्नु ब्राह्मणनिगॆ दानमाडि, हसुवन्नु दानमाडिदरॆ सिगुवष्टे लोकगळन्नु भोगिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -918,6 +1085,13 @@ or those that have been purchased for a price, or those that have been acquired 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गोवुगळिगॆ क्षमाशीलनाद, गोवुगळिगॆ आश्रयदातनागिरुव, कृतज्ञ, वृत्तियन्ने अवलंबिसिरद ब्राह्मणनु गोदानक्कॆ पात्रनॆंदु हेळुत्तारॆ. वृत्तियन्नु कळॆदुकॊंडवनिगॆ, पथ्यभोजनद अवश्यकतॆयिरुववनिगॆ, गाबरिगॊंडिरुववनिगॆ, धर्मकार्यक्कॆ धनवन्नु अरसुत्तिरुववनिगॆ, कृषिगॆ अवश्यकतॆयिरुववनिगॆ, होमद्रव्यगळ अवश्यकतॆयिरुववनिगॆ, मक्कळु हुट्टिदाग, गुरुदक्षिणॆगागि केळिकॊंडु बंद शिष्यनिगॆ, बालकन पुष्टिगॆ गोक्षीरद अवश्यकतॆयिद्दवनिगॆ गोदान माडबहुदु. परिशीलिसि खरीदिसिद उत्तम मत्तु समृद्द हालु कॊडुव, शील स्वभावद गोवुगळु, युद्धदल्लि गॆद्दुतंद गोवुगळु मत्तु विवाहद समयदल्लि बळुवळियागि पडॆद गोवुगळु दानकॊडलु योग्यवादवुगळु.”” [^bmr_13_070_70_2]
+
+[^bmr_13_070_70_2]: वृद्धे ग्लाने ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -962,6 +1136,11 @@ or those that have been purchased for a price, or those that have been acquired 
 If, in the absence of even a cow made of ghee, one makes a gift of a cow made of sesame seeds, observing a cow the while, one succeeds with the assistance of that cow to get over all calamities in this world and to enjoy great happiness hereafter from these rivers of milk that thou beholdest!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नाचिकेतनु हेळिदनु: “वैवस्वतनु हेळिदुदन्नु केळि पुनः नानु केळिदॆनु: “गोवुगळे सिक्कदे गोदान माडलु साध्यवागदवरु गोदान माडुववरिगॆ दॊरकुव लोकगळिगॆ हेगॆ होगुत्तारॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा वैवस्वतवचस्तमहं पुनरब्रुवम् ।  
@@ -981,6 +1160,11 @@ _नाचिकेत कहता है—_ वैवस्वत यमक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर यमनु गोदानदिंद दॊरकुव परम गति मत्तु गोदानक्कॆ समान फलगळन्नु कॊडुव अन्य दानगळ कुरितू विवरिसिदनु. गोविल्लदे गोदान माडिदवरु इद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1005,6 +1189,11 @@ _नाचिकेत कहता है—_ वैवस्वत यमक�
 <details><summary>Ganguli</summary>
 
 If in the absence of a cow made of sesame seeds, one makes a gift of a cow made of water one succeeds in coming to these happy regions and enjoying this river of cool and transparent water, that is, besides capable of granting the fruition of every wish.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“गोवु दॊरकदे इद्दवनु यतव्रतनागि तुप्पदिंद माडिद गोवन्नु दानमाडबहुदु. इल्लिरुव तुप्पद नदिगळु अवनिगॆ करुगळिंद कूडिद गोवुगळंतॆ तुप्पवन्नु सुरिसुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1033,6 +1222,11 @@ If in the absence of a cow made of sesame seeds, one makes a gift of a cow made 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तुप्पवू सिक्कदिद्दरॆ मनुष्यनु यतव्रतनागि ऎळ्ळिनिंद माडिद गोवन्नु दानमाडबहुदु. अवनु आ गोविन मूलकवे कष्टगळिंद पारागि इल्लि क्षीरनदियल्लि आनंदिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घृतालाभे तु यो दद्यात् तिलधेनुं यतव्रतः।  
@@ -1060,6 +1254,11 @@ The king of the dead explained to me all this while I was his guest, and, O thou
 I shall now tell thee what would certainly be agreeable to thee. I have now got a great sacrifice whose performance does not require much wealth. That sacrifice (constituted by gifts of kine) may be said to flow from me, O sire!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎळ्ळु सिक्कदिद्दरॆ मनुष्यनु यतव्रतनागि जलधेनुवन्नु दानमाडबहुदु. अवनु बेकाद्दन्नु प्रवहिसुव ई शीतल नदिय समीपदल्लि सुखियागिरुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिलालाभे तु यो दद्याज्जलधेनुं यतव्रतः।  
@@ -1083,6 +1282,11 @@ I shall now tell thee what would certainly be agreeable to thee. I have now got 
 <details><summary>Ganguli</summary>
 
 Others will obtain it also.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अच्युत! हीगॆ धर्मराजनु अल्लिद्द पुण्यलोकगळन्नु तोरिसिदनु. अदन्नु नोडि नानु परम हर्षितनादॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1110,6 +1314,11 @@ Others will obtain it also.
 <details><summary>Ganguli</summary>
 
 It is not inconsistent with the ordinances of the Vedas. The curse that thou hadst pronounced upon me was no curse but was in reality a blessing, since it enabled me to have a sight of the great king of the dead. There I have beheld what the rewards are that attach to gifts. I shall, henceforth, O thou of great soul, practise the duty of gift without any doubt lurking in my mind respecting its rewards. And, O great Rishi, the righteous Yama, filled with joy, repeatedly told me, 'One, who, by making frequent gifts, has succeeded in acquiring purity of mind should then make gifts of kine specially. This topic (about gifts) is fraught with sanctity. Do thou never disregard the duties in respect of gifts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अप्पा! निनगॆ प्रियवादुदन्नु हेळुत्तेनॆ. अत्यल्पधनदिंद साध्यवागुव महाक्रतुवन्नु माडुव विधानवन्नु तिळिदुकॊंडिद्देनॆ. अदु वेदविधिगॆ अनुसारवागि निन्निंद सर्वत्र प्रचलितवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1141,6 +1350,11 @@ It is not inconsistent with the ordinances of the Vedas. The curse that thou had
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न शापवु ननगॆ अनुग्रहवे आयितु. अदरिंदागि ननगॆ यमनन्नु नोडुवंतायितु. दानद महाफलगळन्नु अल्लि नोडिद नानु निःसंदिग्धनागि दानधर्मवन्नु आचरिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शापो ह्ययं भवतोऽनुग्रहाय  
@@ -1170,6 +1384,11 @@ It is not inconsistent with the ordinances of the Vedas. The curse that thou had
 Gifts, again, should be made unto deserving persons, when time and place are suitable. Do thou, therefore, always make gifts of kine. Never entertain any doubts in this respect. Devoted to the path of gifts, many high-souled persons in days of yore used to make gifts of kine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजर्षे! नन्निंद संप्रहृष्टनाद धर्मराजनु ननगॆ पुनः पुनः इदन्नु हेळिदनु: “मगू! दानमाडि पूतात्मनागलु बयसुववनु सदैव विशेषवागि गोदानवन्नु माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं च मामब्रवीद् धर्मराजः  
@@ -1197,6 +1416,11 @@ Gifts, again, should be made unto deserving persons, when time and place are sui
 <details><summary>Ganguli</summary>
 
 Fearing to practise austere penances, they made gifts according to the extent of their power.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गोधनवु शुद्धवादुदु. स्वधर्मगळन्नु अनादरिसबेड. देशकालगळु बंदॊदगिदाग पात्रनिगॆ गोवन्नु दानमाडु. आदुदरिंद नित्यवू गोदान माडबेकु. इदर कुरितु निनगॆ स्वल्पवू संशयविल्लदिरलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1230,6 +1454,11 @@ In time they cast off all sentiments of pride and vanity, and purified their sou
 Engaged in performing Sraddhas in honour of the Pitris and in all acts of righteousness, they used to make, according to the extent of their power, gifts of kine, and as the reward of those acts they have attained to heaven and are shining in effulgence for such righteousness. One should, on the eighth day of the moon that is known by the name of Kamyashtami, make gifts of kine, properly won, unto the Brahmanas after ascertaining the eligibility of the recipients (by the ordinances already laid down). After making the gift, one should then subsist for ten days together upon only the milk of kine, their dung and their urine (abstaining from all other food the while). The merit that one acquires by making a gift of a bull is equal to that which attaches to the divine vow. By making a gift of a couple of kine one acquires, as the reward thereof, a mastery of the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हिंदॆ शांतात्मरु दानपथवन्नु आश्रयिसि नित्यवू गोदानवन्नु माडुत्तिद्दरु. उग्र तपस्सुगळल्लि अवरिगॆ संशयविल्लदिद्दरू अवरु अति सुलभवॆनिसिद गोदानवन्नु माडुत्तले इद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एताः पुरा ह्यददन्नित्यमेव  
@@ -1253,6 +1482,11 @@ Engaged in performing Sraddhas in honour of the Pitris and in all acts of righte
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मत्सरवन्नु त्यजिसि शुद्धात्मरु श्रद्धाळुगळु मत्तु पुण्यशीलरु उचित कालदल्लि शक्त्यानुसार दानमाडि तपस्सन्नु तपिसि ई लोकवन्नु पडॆदु नाकदल्लि पुण्यशीलरागि देदीप्यमानरागि बॆळगुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1281,6 +1515,11 @@ Engaged in performing Sraddhas in honour of the Pitris and in all acts of righte
 <details><summary>Ganguli</summary>
 
 By making a gift of cars and vehicles with kine yoked thereto, one acquires the merit of baths in sacred waters.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+न्यायवागि पडॆदुकॊंड गोवन्नु परीक्षिसि पात्रनाद द्विजनिगॆ दानमाडि अवन मनॆगॆ कळुहिसिकॊडबेकु. इष्टवाद अष्टमियिंद प्रारंभिसि हत्तु दिनगळु गोरसगळ अथवा गोमूत्र अथवा गोमयगळ सेवनॆयन्नु माडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1321,6 +1560,11 @@ By making a gift of cars and vehicles with kine yoked thereto, one acquires the 
 <details><summary>Ganguli</summary>
 
 By making a gift of a cow of the Kapila species, one becomes cleansed of all one's sins.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु ऎत्तन्नु दानमाडुववनु वेदव्रतियागुत्तानॆ. ऎरडु ऎत्तुगळन्नु दानमाडुववनिगॆ वेदवु प्राप्तवागुत्तदॆ. ऎत्तुगळन्नु कट्टिद बंडियन्नु दानमाडिदरॆ तीर्थयात्रॆय फलवु प्राप्तवागुत्तदॆ. कपिलधेनुवन्नु दानमाडिदरॆ पापगळ निरसनवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1365,6 +1609,11 @@ Verily, by giving away even a single cow of the Kapila species that has been acq
 It is kine, again, that produce the food upon which creatures subsist. One, who, knowing the extent of the service that kine do, does not entertain in one's heart affection for kine, is a sinner that is certain to sink in hell.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+न्यायवागि पडॆदुकॊंड ऒंदु कपिल धेनुवन्नु दानमाडिदरू सकल पापगळिंद मुक्तनागुत्तानॆ. गोविन हालिगिंतलू श्रेष्ठवादुदु यावुदू इल्ल. आदुदरिंद गोदानवु महादानवॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गामप्येकां कपिलां सम्प्रदाय  
@@ -1392,6 +1641,11 @@ It is kine, again, that produce the food upon which creatures subsist. One, who,
 <details><summary>Ganguli</summary>
 
 If one gives a thousand or a hundred or ten or five kine, verily, if one gives unto a righteous Brahmana even a single cow which brings forth good calves at proper intervals, one is sure to see that cow approach one in heaven in the form of a river of sacred water capable of granting the fruition of every wish. In respect of the prosperity and the growth that kine confer, in the matter also of the protection that kine grant unto all creatures of the earth, kine are equal to the very rays of the sun that fall on the earth. The word that signifies the cow stands also for the rays of the sun.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हसुगळु हालन्नु सुरिसि लोकगळन्ने पालिसुत्तवॆ. गोवुगळु लोकदल्लि अन्नवन्नु बॆळॆसुत्तवॆ. इदन्नु तिळिदू गोवुगळन्नु पीडिसुव पापचेतननु नरकक्कॆ होगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1423,6 +1677,11 @@ If one gives a thousand or a hundred or ten or five kine, verily, if one gives u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒळ्ळॆय करुविनिंद कूडिद साविर, अथवा नूरु अथवा ऐवत्तु अथवा हत्तु अथवा ऒंदे ऒंदु गोवन्नु साधु ब्राह्मणनिगॆ दानमाडुववनिगॆ धेनुगळु परलोकदल्लि पुण्य तीर्थद नदिगळागि हरियुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यैस्तद् दत्तं गोसहस्रं शतं वा  
@@ -1450,6 +1709,11 @@ If one gives a thousand or a hundred or ten or five kine, verily, if one gives u
 <details><summary>Ganguli</summary>
 
 The giver of a cow becomes the progenitor of a very large race that extends over a large part of the earth. Hence, he that gives a cow shines like a second sun in resplendence. The disciple should, in the matter of making gifts of kine, select his preceptor. Such a disciple is sure to go to heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्राप्ति, पुष्टि मत्तु लोकसंरक्षणॆयल्लि गोवुगळु भूमिय मेलॆ सूर्यन किरणगळ समनागिवॆ. ऎरडक्कू गो ऎंब ऒंदु शब्धवन्नु बळसुत्तारॆ. ऎरडू संतति मत्तु उपभोगगळन्नु नीडुत्तवॆ. आदुदरिंद गोदानमाडिदवनु सूर्यनंतॆ बॆळगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1494,6 +1758,11 @@ The selection of a preceptor (in the matter of the performance of pious deeds) i
 Selecting, after examination, an eligible person among the Brahmanas, one should make unto him the gift of a cow that has been acquired by legitimate means, and having made the gift cause him to accept it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुवन्ने वरिसि अवनिगॆ गोदानमाडिद शिष्यनु निश्चयवागियू स्वर्गक्कॆ होगुत्तानॆ. विधिगळन्नु तिळिदिरुववरिगॆ इदु महा धर्म. गोदान विधियल्लिये ऎल्ल विधिगळू अंतर्गतवागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरुं शिष्यो वरयेद् गोप्रदाने  
@@ -1528,6 +1797,11 @@ Selecting, after examination, an eligible person among the Brahmanas, one should
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+न्यायवागि दॊरकिद गोवन्नु परीक्षिसि पात्र द्विजनिगॆ दानमाडि अवन मनॆगॆ तलुपिसबेकु. अमररू मानवरू मत्तु नावू विनीतनाद मत्तु पुण्यशीलनाद निन्निंद दानधर्मवन्नु अपेक्षिसुत्तेवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1569,6 +1843,11 @@ Selecting, after examination, an eligible person among the Brahmanas, one should
 The deities and men and ourselves also, in wishing good to other, say, 'Let the merits attaching to gifts be thine in consequence of thy righteousness!' Even thus did the judge of the dead speak unto me, O regenerate Rishi. I then bowed my head unto the righteous Yama. Obtaining his permission I left his dominions and have now come to the sole of thy feet.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महर्षे! धर्मराजनु ननगॆ हीगॆ हेळलु नानु आ धर्मात्मनन्नु शिरसा वंदिसि वैवस्वतनिंद अनुज्ञातनागि निन्न पादमूलक्कॆ हिंदिरुगिदॆनु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तोऽहं धर्मराजं द्विजर्षे  
@@ -1580,6 +1859,11 @@ The deities and men and ourselves also, in wishing good to other, say, 'Let the 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मर्षे! धर्मराजके ऐसा कहनेपर मैंने उन धर्मात्मा देवताको मस्तक झुकाकर प्रणाम किया और फिर उनकी आज्ञा लेकर मैं आपके चरणोंके समीप लौट आया॥५७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि यमवाक्य ऎन्नुव ऎप्पत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

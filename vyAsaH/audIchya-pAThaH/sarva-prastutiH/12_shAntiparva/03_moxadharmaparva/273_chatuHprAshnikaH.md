@@ -14,6 +14,11 @@ title_full = "273 धर्म, अधर्म, वैराग्य और �
 
 धर्म, अधर्म, वैराग्य और मोक्षके विषयमें युधिष्ठिरके चार प्रश्न और उनका उत्तर
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पाप-धर्म-वैराग्य मत्तु मोक्षगळ कुरिताद युधिष्ठिरन नाल्कु प्रश्नॆगळिगॆ भीष्मनु उत्तरिसिदुदु (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "273 धर्म, अधर्म, वैराग्य और �
 "Yudhishthira said, 'By what means doth a man become sinful, by what doth he achieve virtue, by what doth he attain to Renunciation, and by what doth he win Emancipation?'
 
 "Bhishma said, 'Thou knowest all duties.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “मनुष्यनु हेगॆ पापात्मनागुत्तानॆ? अथवा हेगॆ अवनु धर्माचरणॆयन्नु माडुत्तानॆ? यावुदरिंद वैराग्यवुंटागुत्तदॆ? अथवा यावुदरिंद मोक्षवन्नु हॊंदबहुदु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _युधिष्ठिरने पूछा—_ पितामह! मन�
 This question that thou askest is only for confirmation of thy conclusions. Listen now to Emancipation, and Renunciation, and Sin, and Virtue to their very roots. Perceiving any one of the five objects (viz., form, taste, scent, sound, and touch), desire runs after it at first.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “निनगॆ सर्वधर्मगळू तिळिदिवॆ. आदरू निर्दिष्टपडिसिकॊळ्ळुवुदक्कागि प्रश्निसुत्तिरुवॆ. मोक्ष, जॊतॆगॆ वैराग्य, पाप मत्तु धर्मगळ कुरितु मूलतः केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदिताः सर्वधर्मास्ते स्थित्यर्थं त्वं तु पृच्छसि।  
@@ -91,6 +106,11 @@ _भीष्मजीने कहा—_ राजन्! तुम्हे�
 Indeed, obtaining them within the purview of the senses, O chief of Bharata's race, desire or aversion springs up. One, then, for the sake of that object (i.e., for acquisition of what is liked and avoidance of what is disliked) strives and begins acts that involve much labour. One endeavours one's best for repeatedly enjoying those forms and scents (and the three other objects of the remaining three senses) that appear very agreeable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! मॊदलु पंच इंद्रियार्थगळन्नु अनुभविसलु इच्छॆयागुत्तदॆ. इंद्रियार्थगळन्नु अनुभविसुवुदरिंद काम अथवा द्वेषवु उत्पन्नवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विज्ञानार्थं हि पञ्चानामिच्छा पूर्वं प्रवर्तते।  
@@ -110,6 +130,11 @@ Indeed, obtaining them within the purview of the senses, O chief of Bharata's ra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव विषयद मेलॆ अनुरागवुंटागुवुदो अदर कुरितु मनुष्यनु कर्मगळन्नु प्रारंभिसुत्तानॆ. तनगिष्टवाद रूप-गंधगळन्नु पुनः पुनः सेविसुत्ता अदर अभ्यासवन्नु बॆळॆसिकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -142,6 +167,11 @@ Indeed, obtaining them within the purview of the senses, O chief of Bharata's ra
 Gradually, attachment, and aversion, and greed, and errors of judgment arise. The mind of one overwhelmed by greed and error and affected by attachment and aversion is never directed to virtue. One then begins with hypocrisy to do acts that are good.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदरिंद रागवुंटागुत्तदॆ. नंतर द्वेषवू उंटागुत्तदॆ. अनंतर लोभवुंटागुत्तदॆ मत्तु अदर नंतर मोह.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रागः प्रभवति द्वेषश्च तदनन्तरम्।  
@@ -165,6 +195,11 @@ Gradually, attachment, and aversion, and greed, and errors of judgment arise. Th
 <details><summary>Ganguli</summary>
 
 Indeed, with hypocrisy one then seeks to acquire virtue, and with hypocrisy one likes to acquire wealth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोभ-मोहगळिंद मत्तु राग-द्वेषगळिंद कूडिरुववनिगॆ धर्मद विषयदल्लि बुद्धियुंटागुवुदिल्ल. नॆपक्कॆ मात्र अवनु धर्मवन्नाचरिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -195,6 +230,13 @@ Indeed, with hypocrisy one then seeks to acquire virtue, and with hypocrisy one 
 When one succeeds, O son of Kuru's race, in winning wealth with hypocrisy, one sets one's heart to such acquisition wholly. It is then that one begins to do acts that are sinful, notwithstanding the admonitions of well-wishers and the wise, unto all which he makes answers plausibly consistent with reason and conformable to the injunctions of the scriptures.
 
 Born of attachment and error, his sins, of three kinds, rapidly increase, for he thinks sinfully, speaks sinfully, and acts sinfully.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! नॆपमात्रक्कॆ धर्माचरणॆयन्नु माडुत्तानॆ. नॆपवन्नु माडिकॊंडु हणसंपादनॆगॆ तॊडगुत्तानॆ. ऒंदु वेळॆ आ नॆपदिंद अर्थसंपादनॆयु सिद्धिसिदरॆ धनद हिंदॆये अवनु होगुत्तिरुत्तानॆ.
+
+भारत! अदरल्ले तन्न बुद्धियन्नु उपयोगिसि नंतर अवनु सुहृदयरु मत्तु पंडितरु तडॆदरू, पापकर्मगळन्नॆसगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -233,6 +275,11 @@ Born of attachment and error, his sins, of three kinds, rapidly increase, for he
 When he fairly starts on the way of sin, they that are good mark his wickedness. They, however, that are of a disposition similar to that of the sinful man, enter into friendship with him. He succeeds not in winning happiness even here.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रश्निसिदरॆ शास्त्रवाक्यगळन्नु आधरिसि न्यायबद्धवागि तोरुव उत्तरवन्ने नीडुत्तानॆ. अवनल्लि राग-मोहगळिंद हुट्टिद मूरु विधद अधर्मगळु वर्धिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मस्त्रिविधस्तस्य वर्धते रागमोहजः ॥ ९ ॥  
@@ -265,6 +312,13 @@ When he fairly starts on the way of sin, they that are good mark his wickedness.
 Whence then would he succeed in winning happiness hereafter? It is thus that one becomes sinful. Listen now to me as I speak to thee of one that is righteous. Such a man, inasmuch as he seeks the good of others, succeeds in winning good for himself. By practising duties that are fraught with other people's good, he attains at last to a highly agreeable end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पापकर्मगळ कुरिते चिंतिसुत्तिरुत्तानॆ. पापकर्मगळ कुरिते मातनाडुत्तिरुत्तानॆ. मत्तु पापकर्मगळन्ने माडुत्तिरुत्तानॆ. अंतह अधर्मप्रवृत्त मनुष्यनल्लि साधुगळु दोषगळन्नु काणुत्तारॆ.
+
+अदे नडतॆयुळ्ळवरु पापकर्मिगळ मित्रत्ववन्नु माडिकॊळ्ळुत्तारॆ. अंथवनु इल्लिये सुखवन्नु हॊंदुवुदिल्ल. इन्नु परलोकदल्लि याव सुखवन्नु पडॆयुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याधर्मप्रवृत्तस्य दोषान् पश्यन्ति साधवः ॥ १० ॥  
@@ -294,6 +348,11 @@ Whence then would he succeed in winning happiness hereafter? It is thus that one
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ मनुष्यनु पापात्मनागुत्तानॆ. इन्नु धर्मात्मन कुरितु नन्निंद केळु. कुशलधर्मवन्नाचरिसुववनु कुशलवन्ने पडॆदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -326,6 +385,11 @@ Whence then would he succeed in winning happiness hereafter? It is thus that one
 <details><summary>Ganguli</summary>
 
 He who, aided by his wisdom, succeeds beforehand in beholding the faults above adverted to, who is skilled in judging of what is happiness and what is sorrow and how each is brought about, and who waits with reverence upon those that are good, makes progress in achieving virtue, both in consequence of his habit and such companionship of the good. The mind of such a person takes delight in virtue, and he lives on, making virtue his support.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रज्ञॆयिंद राग-द्वेषगळ दोषगळन्नु मॊदले कंडुकॊंडिद्दवनु सुख-दुःखगळल्लि कुशलनागिरुत्तानॆ. साधुगळन्नु सेविसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -362,6 +426,13 @@ He who, aided by his wisdom, succeeds beforehand in beholding the faults above a
 If he sets his heart on the acquisition of wealth, he desires only such wealth as may be acquired in righteous ways.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+साधुगळ संग-समाचारगळिंद अवन धर्माभ्यासवु वर्धिसुत्तदॆ. अवन प्रज्ञॆयु धर्मदल्लि रमिसुत्तदॆ. धर्मवन्ने आश्रयिसिरुत्तदॆ.
+
+धर्मपूर्वकवागि पडॆद धनदल्लिये अवन मनस्सु नॆलॆसिरुत्तदॆ. अवनु तन्न मूलवन्नु ऎल्लि गुणगळन्नु काणुत्तानो अवुगळिंदले सिंपडिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रज्ञा धर्मे च रमते धर्मं चैवोपजीवति।  
@@ -387,6 +458,11 @@ If he sets his heart on the acquisition of wealth, he desires only such wealth a
 Indeed, he waters the roots of only those things in which he sees merit. In this way, doth one become righteous and acquires friends that are good.
 
 In consequence of his acquisition of friends, of wealth, and of children, he sports in happiness both here and hereafter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मात्मनिगॆ अवनंतह शुभ मित्रने दॊरॆयुत्तानॆ. आ मित्रधनलाभदिंद अवनु इहदल्लियू परदल्लियू आनंदिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -416,6 +492,11 @@ In consequence of his acquisition of friends, of wealth, and of children, he spo
 The mastery (in respect of enjoyment) that a living creature attains over sound, touch, taste, form, and scent, O Bharata, represents the fruit of virtue. Remember this. Having obtained the fruit of virtue, O Yudhishthira, such a man does not give himself up to joy. Without being contented with such (visible) fruits of virtue he betakes himself to Renunciation, led on by the eye of knowledge.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! शब्द, स्पर्श, रूप, रस मत्तु गंधगळ मेलॆ प्रभुत्ववन्नु पडॆदुकॊळ्ळुत्तानॆ. इदे जीविगॆ धर्मदिंद दॊरॆयुव फल ऎंदु तिळिदिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मित्रधनलाभात् तु प्रेत्य चेह च नन्दति।  
@@ -439,6 +520,13 @@ The mastery (in respect of enjoyment) that a living creature attains over sound,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! अवनु धर्मद फलवन्नु पडॆदु तृप्तनागुवुदिल्ल. शुभाशुभफलगळिंद तृप्तियन्नु हॊंददे ज्ञानचक्षुषुवु वैराग्यवन्नु हॊंदुत्तानॆ.
+
+प्रज्ञाचक्षुवु कामदल्लि दोषवन्ने यावाग काणुत्तानो आग अवनु कामदिंद मिमुक्तनागि धर्मवन्नु तॊरॆयुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -467,6 +555,13 @@ The mastery (in respect of enjoyment) that a living creature attains over sound,
 <details><summary>Ganguli</summary>
 
 When, having acquired the eye of knowledge, he ceases to take pleasure in the gratification of desire, in taste and in scent, when he does not allow his mind to run towards sound, touch and form, it is then that he succeeds in freeing himself from desire. He does not, however, even then cast off virtue or righteous acts. Beholding then all the worlds to be liable to destruction, he strives to cast off virtue (with its rewards in the form of heaven and its happiness) and endeavours to attain to Emancipation by the (well-known) means. Gradually abandoning all sinful acts he betakes himself to Renunciation, and becoming righteous-souled succeeds at last in attaining to Emancipation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षयात्मक लोकवन्नु नोडि सर्वत्यागक्कॆ प्रयत्निसुत्तानॆ. अनंतर उपायदिंदले मोक्षक्कॆ प्रयत्निसुत्तानॆ.
+
+निधानवागि वैराग्यवन्नु हॊंदि साधकनु पापकर्मगळन्नु नाशपडिसुत्तानॆ. धर्मात्मनू आगुत्तानॆ मत्तु परम मोक्षवन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -504,6 +599,11 @@ When, having acquired the eye of knowledge, he ceases to take pleasure in the gr
 I have now told thee, O son, of that about which thou hadst asked me, viz., the topics of Sin, Righteousness, Renunciation, and Emancipation, O Bharata!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अय्या! नीनु ननगॆ केळिद पाप, धर्म, मोक्ष मत्तु वैराग्यगळ कुरितु निनगॆ हेळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते कथितं तात यन्मां त्वं परिपृच्छसि।  
@@ -531,6 +631,11 @@ Thou shouldst, therefore, O Yudhishthira, adhere to virtue in all situations.
 Eternal is the success, O son of Kunti, of thee that adherest to righteousness.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! आदुदरिंद सर्वावस्थॆयल्लियू धर्मदल्लिये प्रवर्तिसबेकु. कौंतेय! धर्मदल्लि स्थितरागिरुववरिगॆ शाश्वत सिद्धियागुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् धर्मे प्रवर्तेथाः सर्वावस्थं युधिष्ठिर।  
@@ -540,6 +645,11 @@ Eternal is the success, O son of Kunti, of thee that adherest to righteousness.'
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अतः कुन्तीनन्दन युधिष्ठिर! तुम सभी अवस्थाओंमें धर्मका ही आचरण करो; क्योंकि जो लोग धर्ममें स्थित रहते हैं, उन्हें सदा रहनेवाली मोक्षरूप परम सिद्धि प्राप्त होती है॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि चतुःप्राश्निक ऎन्नुव इन्नूराअरवत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

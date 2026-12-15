@@ -33,6 +33,11 @@ title_full = "107 माण्डव्यका धर्मराजको श
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ मुनिशार्दूलनु तपोधनरिगॆ हेळिदनु: “नानु यारन्नु दोषितरॆंदु हेळलि? इदु नन्नदे अपराध.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स मुनिशार्दूलस्तानुवाच तपोधनान्।  
@@ -88,6 +93,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 "Vaisampayana said, 'Thus asked, the tiger among Munis then answered those Rishis of ascetic wealth, 'Whom shall I blame for this? In fact, none else (than my own self) hath offended against me!' After this, O monarch, the officers of justice, seeing him alive, informed the king of it. The latter hearing what they said, consulted with his advisers, and came to the place and began to pacify the Rishi. fixed on the stake. And the king said, 'O thou best of Rishis, I have offended against thee in ignorance. I beseech thee to pardon me for the same.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु ऋषियॆंदु केळिद राजनु मंत्रिगळन्नॊडगूडि शूलद मेलिद्द आ ऋषिसत्तमन बळि बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा च वचनं तेषां निश्चित्य सह मन्त्रिभिः।  
@@ -129,6 +139,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 It behoveth thee not to be angry with me.' Thus addressed by the king, the Muni was pacified. And beholding him free from wrath, the king took him up with the stake and endeavoured to extract it from his body. But not succeeding therein, he cut it off at the point just outside the body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ऋषिसत्तम! नन्न अज्ञान मत्तु मोहदिंद ई अपकृतवु नडॆदुहोयितु. नन्न मेलॆ सिट्टागबेड. नन्नन्नु अनुग्रहिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यन्मयापकृतं मोहादज्ञानादृषिसत्तम ।  
@@ -159,6 +174,11 @@ _राजाने कहा—_ मुनिवर! मैंने मोह 
 The Muni, with a portion of the stake within his body, walked about, and in that state practised the austerest of penances and conquered numberless regions unattainable by others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हीगॆ हेळिदाग मुनियु शांतनादनु. अनुग्रहित राजनु अवनन्नु कॆळक्किळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्ततो राज्ञा प्रसादमकरोन्मुनिः ।  
@@ -178,6 +198,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु शूलद मेलिनिंद कॆळगिळिसि अवनिंद आ शूलवन्नु कीळलु प्रयत्निसिदाग अदु बरले इल्ल. आग आ शूलवन्नु बुडदल्लिये कत्तरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +236,11 @@ And for the circumstances of a part of the stake being within his body, he came 
 "The god of justice, thus questioned, replied, 'O thou of ascetic wealth, a little insect was once pierced by thee on a blade of grass. Thou bearest now the consequence of the act.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आ मुनियु तन्न ऒळगॆ शूलवन्नु इट्टुकॊंडे ओडाडुत्तिद्दनु. मत्तु तन्न तपस्सिन मूलक दुर्लभ पर लोकवन्नु जयिसिदनु. अवनन्नु अणीमांडव्यनॆंदु लोकगळल्लि करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तथान्तर्गतेनैव शूलेन व्यचरन्मुनिः।  
@@ -239,6 +269,13 @@ And for the circumstances of a part of the stake being within his body, he came 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ परमार्थविदुषि विप्रनु धर्मसदनवन्नु सेरि आसनस्थ प्रभु धर्मनन्नु कंडु प्रश्निसिदनु:
+
+“ननगॆ तिळियद याव दुष्कृत्यवन्नु नानु माडिद्दॆनॆंदु ननगॆ अंथह फलवन्नु अनुभविसबेकायितु? शीघ्रदल्लिये इदक्कॆ उत्तरवन्नु नीडि नन्न तपोबलवन्नु नोडु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +326,11 @@ And for the circumstances of a part of the stake being within his body, he came 
 <details><summary>Ganguli</summary>
 
 O Rishi, as a gift, however small, multiplieth in respect of its religious merits, so a sinful act multiplieth in respect of the woe it bringeth in its train.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मनु हेळिदनु: “तपोधन! नीनु चिट्टॆगळ बालगळिगॆ हुल्लिन कड्डिगळन्नु सुच्चिद्दॆ. आ कर्मक्कॆ ई फलवु प्राप्तियागिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -409,6 +451,11 @@ _अणीमाण्डव्यने कहा—_ धर्मशास्�
 The punishment thou hast inflicted on me for such a venial offence hath been disproportionate in severity. The killing of a Brahmana involves a sin that is heavier than the killing of any other living being.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“धर्म! आ अल्प अपराधक्कॆ इष्टॊंदु विपुल दंडवन्नित्तिद्दीयॆ. आदुदरिंद नीनु शूद्रयोनियल्लि मनुष्यनागि जनिसुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अल्पेऽपराधेऽपि महान् मम दण्डस्त्वया कृतः।  
@@ -481,6 +528,11 @@ Thou shall, therefore, O god of justice, have to be born among men even in the S
 And from this day I establish this limit in respect of the consequence of acts that an act shall not be sinful when committed by one below the age of fourteen. But when committed by one above that age, it shall be regarded as sin.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु नानु धर्मफलगळ कुरितु ऒंदु नियमवन्नु हाकुत्तेनॆ. हदिनाल्कु वर्षगळ पर्यंत माडिदुदु पातकवॆनिसुवुदिल्ल. आदरॆ अदर नंतर माडिदुदॆल्लवू दोषवॆंदु परिगणिसल्पडुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आ चतुर्दशकाद् वर्षान्न भविष्यति पातकम्।  
@@ -522,6 +574,11 @@ And from this day I establish this limit in respect of the consequence of acts t
 "Vaisampayana continued, 'Cursed for this fault by that illustrious Rishi, the god of justice had his birth as Vidura in the Sudra order. And Vidura was well-versed in the doctrines of morality and also politics and worldly profit. And he was entirely free from covetousness and wrath. Possessed of great foresight and undisturbed tranquillity of mind, Vidura was ever devoted to the welfare of the Kurus.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई अपराधक्कागि महात्मनिंद शपित धर्मनु विदुरन रूपदल्लि शूद्रयोनियल्लि जनिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतेन त्वपराधेन शापात् तस्य महात्मनः।  
@@ -542,6 +599,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु धर्मार्थगळल्लि कुशलनागिद्दु लोभक्रोधगळिंद विवर्जितनागिद्दनु. दीर्घदर्शियू, शमपरनू आद अवनु कुरुगळ हितदल्लिये निरतनागिद्दनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मे चार्थे च कुशलो लोभक्रोधविवर्जितः।  
@@ -551,6 +613,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वे धर्मशास्त्र एवं अर्थशास्त्रके पण्डित, लोभ और क्रोधसे रहित, दीर्घदर्शी, शान्तिपरायण तथा कौरवोंके हितमें तत्पर रहनेवाले थे॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि अणिमांडव्योपाख्यान ऎन्नुव नूराऒंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

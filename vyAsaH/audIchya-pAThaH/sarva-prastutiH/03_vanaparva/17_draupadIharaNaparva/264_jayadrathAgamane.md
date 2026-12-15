@@ -14,6 +14,11 @@ title_full = "264 जयद्रथका द्रौपदीको देख
 
 जयद्रथका द्रौपदीको देखकर मोहित होना और उसके पास कोटिकास्यको भेजना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+काम्यकवनदल्लिरुवाग ऒंदुदिन द्रौपदियन्नु आश्रमदल्लिरिसि बेटॆयाडलु पांडवरु होदुदु (1-5). अदे समयदल्लि विवाहक्कागि बहु राजरॊंदिगॆ मत्तु सेनॆयॊंदिगॆ शाल्वद कडॆ प्रयाणिसुत्तिद्द जयद्रथनु द्रौपदियन्नु नोडि, काममोहितनागि, अवळ्यारॆंदु कंडुकॊंडु बा ऎंदु मित्र कोटिकाश्यनन्नु कळुहिसिदुदु (6-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "264 जयद्रथका द्रौपदीको देख
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "These great warriors of the race of Bharata sojourned like immortals in the great forest of Kamyaka, employed in hunting and pleased with the sight of numerous wild tracts of country and wide reaches of woodland, gorgeous with flowers blossoming in season.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महारथि भरतश्रेष्ठरु आ बहुमृगगळिद्द काम्यक अरण्यदल्लि अमररंतॆ विहरिसुत्ता रमिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु ऋतुकालवन्नु सूचिसुव सुपुष्पितवागिद्द वनराजिगळन्नू, सुत्तलू इद्द बहुविधद वनप्रदेशगळन्नु नोडुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -90,6 +105,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And the sons of Pandu, each like unto Indra and the terror of his enemies, dwelt there for some time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महावनदल्लि बेटॆयाडुत्ता इंद्रन सरिसमानरंतॆ आ अरिंदम पांडवरु स्वल्पसमयवन्नु कळॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवा मृगयाशीलाश्चरन्तस्तन्महद् वनम् ।  
@@ -115,6 +135,11 @@ And the sons of Pandu, each like unto Indra and the terror of his enemies, dwelt
 <details><summary>Ganguli</summary>
 
 And one day those valiant men, the conquerors of their foes, went about in all directions in search of game for feeding the Brahmanas in their company, leaving Draupadi alone at the hermitage, with the permission of the great ascetic Trinavindu, resplendent with ascetic grandeur, and of their spiritual guide Dhaumya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग ऒंदु दिन योगवो ऎंबंतॆ ब्राह्मणरिगोस्कर बेटॆयाडलु आ परंतप पुरुषव्याघ्ररॆल्लरू, द्रौपदियन्नु तृणबिंदुविन आश्रमदल्लिरिसि, महर्षि, दीप्ततपस्वि, पुरोहित धौम्यन अप्पणॆयन्नु पडॆदु, नाल्कु दिक्कुगळल्लि होदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -144,6 +169,13 @@ And one day those valiant men, the conquerors of their foes, went about in all d
 <details><summary>Ganguli</summary>
 
 Meanwhile, the famous king of Sindhu, the son of Vriddhakshatra was, with a view to matrimony, proceeding to the kingdom of Salwa, dressed in his best royal apparel and accompanied by numerous princes. And the prince halted in the woods of Kamyaka.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदे समयदल्लि वृद्धक्षत्रन मग महायशस्वि सिंधुराजनु विवाहार्थवागि शाल्वद कडॆ प्रयाणमाडुत्तिद्दनु.
+
+राजनिगॆ योग्यवादंतॆ अतिदॊड्ड परिचारक गणगळिंद सुत्तुवरॆयल्पट्टु बहळ राजरुगळॊंदिगॆ होगुत्तिद्द अवनु काम्यकवन्नु तलुपिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -186,6 +218,11 @@ Meanwhile, the famous king of Sindhu, the son of Vriddhakshatra was, with a view
 And in that secluded place, he found the beautiful Draupadi, the beloved and celebrated wife of the Pandavas, standing at the threshold of the hermitage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवनु आ निर्जन वनदल्लि आश्रमद्वारदल्लि निंतिद्द पांडवर प्रिय भार्यॆ यशस्विनि द्रौपदियन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रापश्यत् प्रियां भार्यां पाण्डवानां यशस्विनीम्।  
@@ -209,6 +246,11 @@ And in that secluded place, he found the beautiful Draupadi, the beloved and cel
 <details><summary>Ganguli</summary>
 
 And she looked grand in the superb beauty of her form, and seemed to shed a lustre on the woodland around, like lightning illuminating masses of dark clouds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तम रूपदिंद मत्तु विभ्राजमान शरीरदिंद बॆळगुत्तिद्द, कप्पुमोडगळिंद बंद विद्युत्तिनंतॆ वनोद्देशवन्नु बॆळगुत्तिद्द, अप्सरॆयो, देवकन्यॆयो अथवा देवनिर्मित मायॆयो ऎंबंतिद्द, कैमुगिदु निंतिद्द आ अनिंदितॆयन्नु ऎल्लरू नोडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -266,6 +308,11 @@ And they who saw her asked themselves, 'Is this an Apsara, or a daughter of the 
 And Jayadratha, the king of Sindhu, and the son of Vriddhakshatra, struck with amazement at the sight of that lady of faultless beauty, was seized with an evil intention.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग वार्धक्षत्रि सिंधुराज जयद्रथनु आ अनवद्यांगियन्नु नोडि विस्मितनागि संतोषगॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स राजा सिन्धूनां वार्द्धक्षत्रिर्जयद्रथः।  
@@ -291,6 +338,11 @@ And Jayadratha, the king of Sindhu, and the son of Vriddhakshatra, struck with a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+काममोहितनाद अवनु कोटिकाश्य राजनिगॆ हेळिदनु: “मनुष्यळे आगिद्दरॆ ई अनवद्यांगियु यारागिरबहुदु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +374,11 @@ And Jayadratha, the king of Sindhu, and the son of Vriddhakshatra, struck with a
 And inflamed with desire, he said to the prince named Kotika, 'Whose is this lady of faultless form? Is she of the human kind? I have no need to marry if I can secure this exquisitely beautiful creature.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई अतिसुंदरियन्नु नोडिद नंतर ननगॆ विवाहदल्लि अर्थविल्ल. इवळन्ने करॆदुकॊंडु नन्न मनॆगॆ हिंदिरुगुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विवाहार्थो न मे कश्चिदिमां प्राप्यातिसुन्दरीम्।  
@@ -345,6 +402,11 @@ And inflamed with desire, he said to the prince named Kotika, 'Whose is this lad
 <details><summary>Ganguli</summary>
 
 Taking her with me, I shall go back to my abode, Oh sir, and enquire who she is and whence she has come and why also that delicate being hath come into this forest beset with thorns. Will this ornament of womankind, this slender-waisted lady of so much beauty, endued with handsome teeth and large eyes, accept me as her lord?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सौम्य! होगि इवळु यारवळु? यारु मत्तु ऎल्लिंद बंदिद्दाळॆंदु तिळिदुको. याव कारणक्कागि ई सुंदर हुब्बिनवळु मुळ्ळिन ई वनक्कॆ बंदिद्दाळॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -378,6 +440,11 @@ Taking her with me, I shall go back to my abode, Oh sir, and enquire who she is 
 I shall certainly regard myself successful, if I obtain the hand of this excellent lady. Go, Kotika, and enquire who her husband may be.' Thus asked, Kotika, wearing a kundala, jumped out of his chariot and came near her, as a jackal approacheth a tigress, and spake unto her these words.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु ई वरारोहॆ, लोकसुंदरि, आयतपांगी, सुंदर हल्लिन तनुमध्यमॆयु नन्न प्रीतियल्लि पाल्गॊळ्ळुत्ताळॆये?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि नाम वरारोहा मामेषा लोकसुन्दरी।  
@@ -400,6 +467,13 @@ I shall certainly regard myself successful, if I obtain the hand of this excelle
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई वरस्त्रीयन्नु पडॆदु इंदु नानु नन्न कामवन्नु पूरैसिकॊळ्ळबहुदे? कोटिक! इवळ रक्षकरु यारु ऎन्नुवुदन्नू केळिकॊंडु बा.”
+
+इदन्नु केळिद कुंडलगळन्नु धरिसिद्द कोटिकनु रथदिंद हारि नरियु व्याघ्रद बळिसारुवंतॆ अवळ हत्तिर बंदु केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्यहं कृतकामः स्यामिमां प्राप्य वरस्त्रियम्।  
@@ -411,6 +485,11 @@ I shall certainly regard myself successful, if I obtain the hand of this excelle
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘यदि मैं इस सुन्दरीको पा जाऊँ तो कृतार्थ हो जाऊँगा। कोटिक! जाओ और पता लगाओ कि इसका पति कौन है?’ जयद्रथका यह वचन सुनकर कुण्डलमण्डित कोटिकास्य रथसे उतर पड़ा और जैसे गीदड़ बाघकी स्त्रीसे बात करे, उसी प्रकार उसने द्रौपदीके पास जाकर पूछा॥१६-१७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि द्रौपदीहरणपर्वदल्लि जयद्रथागमनदल्लि इन्नूरानल्वत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

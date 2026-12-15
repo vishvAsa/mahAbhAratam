@@ -14,6 +14,11 @@ title_full = "067 धृतराष्ट्रके पास व्यास
 
 धृतराष्ट्रके पास व्यास और गान्धारीका आगमन तथा व्यासजीका संजयको श्रीकृष्ण और अर्जुनके सम्बन्धमें कुछ कहनेका आदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नरेश्वररु सभॆयन्नु बिट्टु हॊरटु होगलु एकांतदल्लि धृतराष्ट्रनु संजयनन्नु “इब्बरल्लि यारु युद्धदल्लि नाशहॊंदुत्तारॆ?” ऎंदु प्रश्निसिदुदु (1-5). आग “एकांतदल्लि नानु निनगॆ एनन्नू हेळुवुदिल्ल. निन्न तंदॆयन्नू, गांधारियन्नू करॆयिसु” ऎंदु संजयनु केळिकॊळ्ळलु व्यासनु अल्लि काणिसिकॊंडु संजयनिगॆ तिळिदुदन्नु हेळलु अनुमतियन्नित्तुदुदु (6-9).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "067 धृतराष्ट्रके पास व्यास
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'When Duryodhana, the son of Dhritarashtra, showed little regard for the words spoken by Sanjaya, and when the rest remained silent, the assembled kings rose up and retired.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “धार्तराष्ट्र दुर्योधननु आ मातन्नु स्वीकरिसदे इरलु ऎल्लरू सुम्मनादरु. नरेश्वररु ऎद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And after all the kings of the earth had retired, king Dhritarashtra, who always followed the counsels of his son from affection, wishing success to the assembled kings, began to enquire in secret of Sanjaya about the resolve of his own party, and of the Pandavas who were hostile to him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! भूमिय सर्व राजरू एळलु राजनु, तानु यार वशदल्लिद्दनो आ तन्न मक्कळ विजयवन्नु बयसि, तन्न, इतरर मत्तु पांडवर कुरितु निश्चयमाडलु, एकांतदल्लि संजयनन्नु केळतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -105,6 +120,11 @@ And after all the kings of the earth had retired, king Dhritarashtra, who always
 And Dhritarashtra said, 'Tell me truly, O son of Gavalgana, in what consists the strength and weakness of our own host, Minutely acquainted as thou art with the affairs of the Pandavas, tell me in what lies their superiority and in what, their inferiority.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “गावल्गणे! नम्म सेनॆयल्लिरुवंथह बल-निर्बलगळ कुरितु हेळु. नीनु पांडवर निपुणतॆयॆल्लवन्नू तिळिदिद्दीयॆ. अवरु यावुदरल्लि मुंदिद्दारॆ? यावुदरल्लि हिंदिद्दारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गावल्गणे ब्रूहि नः सारफल्गु  
@@ -134,6 +154,11 @@ _धृतराष्ट्र बोले—_ गवल्गणपुत्�
 Thou are fully conversant with the strength of both parties, Thou knowest all things, and art well-versed in all matters of virtue and profit. Asked by me, O Sanjaya, say which of the parties, when engaged in battle, will perish?'
 
 "Sanjaya said, 'I will not say anything to thee in secret, O king, for then thou mayst entertain ill-feelings towards me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु इब्बर सारगळन्नू अरितिद्दीयॆ. धर्मार्थगळ निपुण निश्चयवन्नू तिळिदिद्दीयॆ. निन्नन्नु नानु केळुत्तिद्देनॆ संजय! ऎल्लवन्नू हेळु. इब्बरल्लि यारु युद्धदल्लि नाशहॊंदुत्तारॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -175,6 +200,11 @@ Thou are fully conversant with the strength of both parties, Thou knowest all th
 Bring thou hither, O Ajamida, thy father Vyasa of high vows and thy queen Gandhari. Conversant with morality, of keen perception, and capable of arriving at the truth, they will remove any ill-feelings thou mayst cherish against me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “अजमीढ! एकांतदल्लि नानु निनगॆ एनन्नू हेळुवुदिल्ल. राजन्! असूयॆयिंद नीनु नन्नन्नु सहिसुवुदिल्ल. संशितव्रतनाद निन्न तंदॆयन्नू, गांधारियन्नू करॆयिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वां ब्रूयां रहिते जातु किंचि-  
@@ -214,6 +244,11 @@ _संजयने कहा—_ राजन्! एकान्तमें �
 <details><summary>Ganguli</summary>
 
 In their presence, O king, I will tell thee everything about the intensions of Kesava and Partha.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरेंद्र! अवरिब्बरू असूयॆयिल्लदवरु, विनयरु. धर्मज्ञरु. निश्चयिसुवुदरल्लि निपुणरु. अवरिब्बर सन्निधियल्लि नानु निनगॆ वासुदेव-अर्जुनर मतवॆल्लवन्नू हेळुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -273,6 +308,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And understanding the intentions of both Sanjaya and his son, Krishna-Dwaipayana endued with great wisdom said, 'Say, O Sanjaya, unto the enquiring Dhritarashtra everything that he desireth to know.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग संजय मत्तु तन्न मगन इंगितवन्नु तिळिद महाप्राज्ञ कृष्ण द्वैपायननु अल्लि काणिसिकॊंडु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तन्मतमाज्ञाय संजयस्यात्मजस्य च ।  
@@ -305,6 +345,11 @@ And understanding the intentions of both Sanjaya and his son, Krishna-Dwaipayana
 Tell him truly all that thou knowest about Vasudeva and Arjuna.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“संजय! धृतराष्ट्रनु केळिद ऎल्लवन्नू हेळु. वासुदेव-अर्जुनर कुरितु निनगॆ तिळिदुदॆल्लवन्नू यथावत्तागि, यथातथ्यवागि हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्पृच्छते धृतराष्ट्राय संजय  
@@ -316,6 +361,11 @@ Tell him truly all that thou knowest about Vasudeva and Arjuna.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _व्यासजीने कहा—_ संजय! धृतराष्ट्र तुमसे जो कुछ जानना चाहते हैं, वह सब इन्हें बताओ। ये भगवान् श्रीकृष्ण तथा अर्जुनके विषयमें जो कुछ पूछते हैं, वह सब, जितना तुम जानते हो, उसके अनुसार यथार्थरूपसे कहो॥१०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि यानसंधि पर्वदल्लि व्यासगांधार्यागमनदल्लि अरवत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

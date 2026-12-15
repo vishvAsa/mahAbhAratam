@@ -20,6 +20,11 @@ title_full = "165 द्रोणके द्वारा द्रुपदक
 
 द्रोणके द्वारा द्रुपदके अपमानित होनेका वृत्तान्त
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रुपद-द्रोणर सख्य (1-7). द्रोणनु परशुरामनिंद अस्त्रगळन्नु पडॆदुदु (8-13). द्रुपदनिंद द्रोणन अपमान (१४-१६). द्रोणनु कौरव-पांडवरिंद गुरुदक्षिणॆयन्नागि द्रुपदनन्नु केळिदुदु (17-22). सॆरॆयागि बंद द्रुपदन अर्धराज्यवन्नु इट्टुकॊंडु उळिदर्धवन्नु हिंदिरुगि कॊट्टिद्दुदु (23-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "165 द्रोणके द्वारा द्रुपदक
 (Chaitraratha Parva continued)
 
 "The Brahmana said, 'At that region where the Ganga entered the plains there lived a great Rishi, devoted to the austerest of penances. Of rigid vows and great wisdom, he bore the name Bharadwaja.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “गंगाद्वारद बळियल्लि महातपस्वि, महानृषि, महाप्राज्ञ, सतत संशितव्रत भरद्वाजनिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ _आगन्तुक ब्राह्मणने कहा—_ गंगा
 One day, on coming to the Ganga to perform his ablutions, the Rishi saw the Apsara Ghritachi, who had come before, standing on the bank after her ablutions were over. And it so happened that a wind arose and disrobed the Apsara standing there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ अवनु गंगॆयल्लि स्नानक्कॆंदु होदाग अल्लिगॆ मॊदले बंदु अष्टे स्नानवन्नु मुगिसिद्द सति अप्सरॆ घृताचियन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽभिषेक्तुं गतो गङ्गां पूर्वमेवागतां सतीम्।  
@@ -96,6 +111,11 @@ One day, on coming to the Ganga to perform his ablutions, the Rishi saw the Apsa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नदीतीरदल्लि निंतिरुवाग वायुवु अवळ वस्त्रवन्नु हारिसिदनु मत्तु नग्नळादवळन्नु नोडि ऋषियु अवळन्नु कामिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -125,6 +145,11 @@ One day, on coming to the Ganga to perform his ablutions, the Rishi saw the Apsa
 <details><summary>Ganguli</summary>
 
 And the Rishi beholding her thus disrobed, felt the influence of desire. Though practising the vow of continence from his very youth, as soon as he felt the influence of desire, the Rishi's vital fluid came out. And as it came out, he held it in a pot (drana), and of that fluid thus preserved in a pot was born a son who came to be called Drona (the pot-born).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्सन्नु अवळल्ले अनुरक्तगॊळिसिद आ कौमार ब्रह्मचारियु हृष्टनागि रेतस्खलनवायितु. अदन्नु ऋषियु ऒंदु दॊन्नॆयल्लि इरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -157,6 +182,11 @@ And the Rishi beholding her thus disrobed, felt the influence of desire. Though 
 And Drona studied all the Vedas and their several branches.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिंदले अवनिगॆ धीमंत कुमार द्रोणनु हुट्टिदनु. अवनु वेद मत्तु वेदांगगळॆल्लवन्नू अध्ययन माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समभवद् द्रोणः कुमारस्तस्य धीमतः।  
@@ -182,6 +212,11 @@ And Drona studied all the Vedas and their several branches.
 And Bharadwaja had a friend named Prishata who was the king of Panchalas. And about the time that Drona was born, Prishata also obtained a son named Drupada.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृषत ऎंब हॆसरिन पार्थिवनु भरद्वाजन सखनागिद्दनु. अवनिगू द्रुपद ऎंब हॆसरिन सुतनिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भरद्वाजस्य तु सखा पृषतो नाम पार्थिवः।  
@@ -205,6 +240,11 @@ And Bharadwaja had a friend named Prishata who was the king of Panchalas. And ab
 <details><summary>Ganguli</summary>
 
 And that bull amongst Kshatriyas, Prishata's son, going every day to that asylum of Bharadwaja, played and studied with Drona.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ क्षत्रियर्षभ पार्षतनु नित्यवू आश्रमक्कॆ होगि द्रोणन सहित अध्ययन माडुत्तिद्दनु मत्तु आटवाडुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -239,6 +279,11 @@ And that bull amongst Kshatriyas, Prishata's son, going every day to that asylum
 And after Prishata's death, Drupada succeeded him on the throne. Drona about this time heard that (the great Brahmana hero) Rama (on the eve of his retiring into the weeds) was resolved to give away all his wealth. Hearing this, the son of Bharadwaja repaired unto Rama who was about to retire into the woods and addressing him, said, 'O best of Brahmanas, know me to be Drona who hath come to thee to obtain thy wealth.' Rama replied, saying, 'I have given away everything. All that I now have is this body of mine and my weapons. O Brahmana, thou mayest ask of me one of these two, either my body or my weapons.' Then Drona said, 'It behoveth thee, sir, to give me all thy weapons together with (the mysteries of) their use and withdrawal.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृषतन अतीतद नंतर द्रुपदनु राजनादनु. रामनु तन्न सर्व संपत्तन्नू कॊडुत्तिद्दानॆ ऎंदु केळिद भरद्वाजसुत द्रोणनु वनक्कॆ तॆरळुत्तिद्द रामनिगॆ हेळिदनु: “द्विजर्षभ! वित्तवन्नु अपेक्षिसि बंदिरुव नन्नन्नु द्रोणनॆंदु तिळि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु पृषतेऽतीते स राजा द्रुपदोऽभवत्।  
@@ -265,6 +310,11 @@ And after Prishata's death, Drupada succeeded him on the throne. Drona about thi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रामनु हेळिदनु: “नन्न ई देहवॊंदे इंदु उळिदिदॆ. ब्राह्मण! नन्न अस्त्रगळन्नु अथवा नन्न ई शरीरवन्नु वरवन्नागि केळिको.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -306,6 +356,11 @@ _परशुरामजीने कहा—_ ब्रह्मन्! अ�
 "The Brahmana continued, 'Then Rama of Bhrigu's race, saying, 'So be it,' gave all his weapons unto Drona, who obtaining them regarded himself as crowned with success.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु हेळिदनु: “निन्न सर्व अस्त्रगळन्नू नीडु. अवुगळ प्रयोग मत्तु संहारगळ कुरितु सर्ववन्नू ननगॆ नीडबेकु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्राणि चैव सर्वाणि तेषां संहारमेव च।  
@@ -331,6 +386,11 @@ _द्रोण बोले—_ भगवन्! आप मुझे सम्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “हागॆये आगलि ऎंदु आ भृगुनंदननु अवुगळन्नु नीडलु ऒप्पिदनु. द्रोणनु अवुगळन्नु पडॆदु कृतकृत्यनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्युक्त्वा ततस्तस्मै प्रददौ भृगुनन्दनः।  
@@ -354,6 +414,11 @@ _आगन्तुक ब्राह्मणने कहा—_ तब भ�
 <details><summary>Ganguli</summary>
 
 Drona obtaining from Rama the most exalted of all weapons, called the Brahma weapon, became exceedingly glad and acquired a decided superiority over all men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रामनिंद अवनु नररल्लिरुवुदॆल्लक्किंतलू अधिक परम सम्मत ब्रह्मास्त्रवन्नु संप्रहृष्टमनस्कनागि स्वीकरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -394,6 +459,11 @@ Then the son of Bharadwaja, endued with great prowess went to king Drupada, and 
 "The Brahmana continued, 'Drona, gifted with great intelligence, was extremely mortified at this, and settling in his mind some means of humiliating the king of the Panchala he went to the capital of the Kurus, called after the name of an elephant. Then Bhishma, taking with him his grandsons, presented them unto the wise son of Bharadwaja as his pupils for instruction, along with various kinds of wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर प्रतापि भारद्वाजनु द्रुपदन बळि होगि “पुरुषव्याघ्र! नन्नन्नु निन्न सखनॆंदु तिळि” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रुपदमासाद्य भारद्वाजः प्रतापवान्।  
@@ -418,6 +488,11 @@ Then the son of Bharadwaja, endued with great prowess went to king Drupada, and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्रुपदनु हेळिदनु: “अश्रोत्रियु श्रोत्रिय, अरथियु रथिय, मत्तु पार्थिवनोर्वनु राजनल्लदवन सखनागलु साध्यविल्ल. हळॆय सखनु यारिगॆ ताने बेकु?””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -449,6 +524,11 @@ _द्रुपदने कहा—_ जो श्रोत्रिय न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “आ बुद्धिवंतनु मनस्सिनल्लिये पांचाल्यन विरुद्ध निश्चयिसि कुरुमुख्यर नगर नागसाह्वयक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विनिश्चित्य मनसा पाञ्चाल्यं प्रति बुद्धिमान्।  
@@ -468,6 +548,11 @@ _आगन्तुक ब्राह्मणने कहा—_ बुद्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आगमिसिद धीमंत द्रोणनिगॆ भीष्मनु विविध संपत्तुगळन्नु कॊट्टु तन्न मॊम्मक्कळन्नु शिष्यरन्नागि ऒप्पिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -497,6 +582,11 @@ _आगन्तुक ब्राह्मणने कहा—_ बुद्
 <details><summary>Ganguli</summary>
 
 Then Drona, desirous of humiliating king Drupada, called together his disciples and addressed them, 'Ye sinless ones, it behoveth you, after you have been accomplished in arms, to give me as preceptorial fee something that I cherish in my heart.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रुपदनिगॆ केडन्नु बयसिद विद्वान् द्रोणनु ऎल्ल शिष्यरन्नू करॆदु ई मातुगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -531,6 +621,11 @@ Then Drona, desirous of humiliating king Drupada, called together his disciples 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“गुरुदक्षिणॆयागि पडॆयबेकॆंदु नन्न मनस्सिनल्लि ऒंदु विचारविदॆ. अनघरे! कृतास्त्ररादनंतर नीवु ननगॆ अदन्नु निजवागियू कॊडुत्तीरि ऎंदु भरवसॆयन्नु नीडि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचार्यवेतनं किंचिद् हृदि यद् वर्तते मम।  
@@ -559,6 +654,11 @@ Then Drona, desirous of humiliating king Drupada, called together his disciples 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरॆल्लरू कृतास्त्ररू कृतनिश्रमरू आद नंतर द्रोणनु पुनः वेतनद कुरितु केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा च पाण्डवाः सर्वे कृतास्त्राः कृतनिश्चयाः।  
@@ -582,6 +682,11 @@ Then Drona, desirous of humiliating king Drupada, called together his disciples 
 <details><summary>Ganguli</summary>
 
 Then Arjuna and others said unto their preceptor, 'So be it.'--After a time when the Pandavas became skilled in arms and sure aims, demanding of them his fee, he again told them these words, 'Drupada, the son of Prishata, is the king of Chhatravati.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“चत्रवतियल्लि पार्षत द्रुपदनॆंब हॆसरिन नरेश्वरनिद्दानॆ. शीघ्रदल्लिये अवन राज्यवन्नु अवनिंद गॆद्दु ननगॆ नीडि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -628,6 +733,11 @@ Then Arjuna and others said unto their preceptor, 'So be it.'--After a time when
 Take away from him his kingdom, and give it unto me.' Then the Pandavas, defeating Drupada in battle and taking him prisoner along with his ministers, offered him unto Drona, who beholding the vanquished monarch, said, 'O king, I again solicit thy friendship; and because none who is not a king deserveth to be the friend of a king, therefore, O Yajnasena, I am resolved to divide thy kingdom amongst ourselves. While thou art the king of the country to the south of Bhagirathi (Ganga), I will rule the country to the north.'
 
 "The Brahmana continued, 'The king of the Panchalas, thus addressed by the wise son of Bharadwaja, told that best of Brahmanas and foremost of all persons conversant with weapons, these words, 'O high-souled son of Bharadwaja, blest be thou, let it be so, let there be eternal friendship between us as thou desirest!' Thus addressing each other and establishing a permanent bond between themselves, Drona and the king of Panchala, both of them chastisers of foes, went away to the places they came from. But the thought of that humiliation did not leave the king's mind for a single moment. Sad at heart, the king began to waste away.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग पंच पांडुसुतरु द्रुपदनन्नु युद्धदल्लि निर्जयिसि सचिव सहित अवनन्नु बंधिसि द्रोणनल्लिगॆ करॆतंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -703,6 +813,13 @@ Take away from him his kingdom, and give it unto me.' Then the Pandavas, defeati
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु हेळिदनु: “नराधिप! निन्निंद सख्यवन्नु पुनः प्रार्थिसुत्तिद्देनॆ. याव राजनू राजनल्लदवन सख्यनागलार ऎंदु निनगॆ तिळिदे इदॆ.
+
+आदुदरिंद यज्ञसेन! नानु निन्न राज्यक्कागि प्रयत्निसिदॆ. नीनु भागीरथिय दक्षिणदल्लि राजनागिरु मत्तु नानु उत्तरदल्लि राजनागिरुत्तेनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -813,6 +930,11 @@ _आगन्तुक ब्राह्मण कहता है—_ बु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “अष्टु दॊड्ड अपमानवु अवन हृदयवन्नु ऒंदु क्षणवू बिडलिल्ल मत्तु राजनु दुर्मनस्कनू कृशनू आदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असत्कारः स तु महान् मुहूर्तमपि तस्य तु।  
@@ -822,6 +944,11 @@ _आगन्तुक ब्राह्मण कहता है—_ बु�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उस समय उनका जो महान् अपमान हुआ, वह दो घड़ीके लिये भी राजा द्रुपदके हृदयसे निकल नहीं पाया। वे मन-ही-मन बहुत दुःखी थे और उनका शरीर भी बहुत दुर्बल हो गया॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि चैत्रपर्वदल्लि द्रौपदीसंभवदल्लि नूराऐवत्त्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

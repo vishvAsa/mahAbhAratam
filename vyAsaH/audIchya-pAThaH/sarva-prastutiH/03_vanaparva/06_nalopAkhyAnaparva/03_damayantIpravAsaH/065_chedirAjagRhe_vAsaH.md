@@ -14,6 +14,11 @@ title_full = "065 जंगली हाथियोंद्वारा व्
 
 जंगली हाथियोंद्वारा व्यापारियोंके दलका सर्वनाश तथा दुःखित दमयन्तीका चेदिराजके भवनमें सुखपूर्वक निवास
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सरोवरवॊंदर बळि रात्रि मलगिरुवाग आनॆगळ हिंडॊंदु बंदु दंडन्नु नाशगॊळिदुदु (1-11). दमयंतियु विलपिसुत्ता ब्राह्मणरॊडगूडि प्रयाणिसि चेदिपुरवन्नु प्रवेशिसिदुदु (12-18). करॆयिसि केळिद राजमातॆगॆ दमयंतियु तन्न कष्टगळन्नु हेळिकॊंडिदुदु (19-34). दमयंतिय व्रत-निबंधनॆगळिगॆ ऒप्पिकॊंडु राजमातॆयु अवळन्नु तन्न मगळु सुनंदॆयल्लि इरिसुवुदु (35-43).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "065 जंगली हाथियोंद्वारा व्
 <details><summary>Ganguli</summary>
 
 "Vrihadaswa said, 'Having heard the words of the leader of that caravan, Damayanti of faultless limbs proceeded with that caravan itself anxious to behold her lord. And after having proceeded for many days the merchants saw a large lake fragrant with lotuses in the midst of that dense and terrible forest. And it was beautiful all over, and exceedingly delightful, (with banks) abounding in grass and fuel and fruits and flowers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “आ अनवद्यांगियु दंडिन नायकन मातुगळन्नु केळि तन्न पतियन्नु काणुव आसॆयिंद अवन जॊतॆ नडॆदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 And it was inhabited by various kinds of fowls and birds, and fall of water that was pure and sweet.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालानंतरदल्लि आ वर्तकरु दारुण महा वनदल्लि सर्वतोभद्रवाद, दडदल्लि साकष्टु हुल्लु, कट्टिगॆ, फल-गड्डॆगळन्नु हॊंदिद्द, नाना पक्षिगळु मत्तु पद्मसौगंधिकगळिंदॊडगूडिद ऒंदु विशाल, रम्य सरोवरवन्नु कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ काले बहुतिथे वने महति दारुणे।  
@@ -102,6 +117,11 @@ And it was inhabited by various kinds of fowls and birds, and fall of water that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संतोषवन्नु नीडुव आ मनोहर शुद्ध नीरन्नु नोडि, प्राणिगळु दणिदिद्दरिंद, अल्ले तंगलु निर्धरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्मलस्वादुसलिलं मनोहारि सुशीतलम् ।  
@@ -130,6 +150,11 @@ And it was inhabited by various kinds of fowls and birds, and fall of water that
 <details><summary>Ganguli</summary>
 
 And it was cool and capable of captivating the heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दंडिन नायकन अनुमतियंतॆ आ उत्तम वनवन्नु प्रवेशिसिद दंडु आ रात्रियन्नु अल्ले कळॆयलु तयारिमाडितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -162,6 +187,11 @@ And it was cool and capable of captivating the heart.
 <details><summary>Ganguli</summary>
 
 And the caravan, worn out with toil, resolved to halt there. And with the permission of their leader, they spread themselves around those beautiful woods. And that mighty caravan finding it was evening halted at that place.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्धरात्रिय समयदल्लि, निःशब्धरागि दंडिन ऎल्लरू मलगिरुव समयदल्लि, आनॆगळ गुंपॊंदु आ गिरिनदियल्लि नीरु कुडियलॆंदु बंदितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -237,6 +267,11 @@ And (it came to pass that) at the hour of midnight when everything was hushed an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पद्मगळिद्द सरोवरद मार्गवन्नु तडॆहिडिदु मलगिद्द आ उत्तम दंडन्नु अवुगळ गुंपु तुळिदाडितु. मत्तु मलगिद्दवरॆल्ल नॆलदमेलॆ ऒद्दाडतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्पन्दतामपि नागानां मार्गा नष्टा वनोद्भवाः।  
@@ -273,6 +308,11 @@ And (it came to pass that) at the hour of midnight when everything was hushed an
 <details><summary>Ganguli</summary>
 
 And the elephants all of a sudden, began to crush the men lying insensible on the ground.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हाहाकार माडुत्ता शरणार्थिगळाद वर्तकरु, इन्नू निद्दॆयिंद कुरुडरागि, महत्तर भयदिंद तप्पिसिकॊळ्ळलु वनदल्लिन गिडगंटिगळ हिंदॆ ओडिदरु. कॆलवरु दंतगळिंद सीळिहोदरु, इन्नु कॆलवरु तुळियल्पट्टु हतरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -312,6 +352,11 @@ And the elephants all of a sudden, began to crush the men lying insensible on th
 And uttering cries of 'Oh!' and 'Alas!' the merchants, blinded by sleep, fled, in order to escape that danger, to copses and woods for refuge. And some were slain by the tusks, and some by the trunks, and some by the legs of those elephants. And innumerable camels and horses were killed, and crowds of men on foot, running in fright, killed one another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎत्तु, कत्तॆ, ऒंटॆ, कुदुरॆ मत्तु काल्दाळुगळ संकुलवु भयदिंद ओडुत्तिद्दाग परस्पररन्नु कॊंदु हाकिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहतोष्ट्राश्वबहुलाः पदातिजनसंकुलाः ।  
@@ -345,6 +390,11 @@ And uttering cries of 'Oh!' and 'Alas!' the merchants, blinded by sleep, fled, i
 <details><summary>Ganguli</summary>
 
 And uttering loud cries some fell down on the ground, and some in fear climbed on trees, and some dropped down on uneven ground.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+घोरवागि कूगुत्ता धरणीतलदल्लि बिद्दरु. भग्नवाद अंगगळिंद वृक्षगळन्नु हिडिदु कणिवॆगळल्लि बिद्दरु. हीगॆ वर्तकर आ समृद्ध मंडलवॆल्लवू निहतवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -760,6 +810,11 @@ All this evil is her work, what need of doubts?
 If we again see that wicked destroyer of merchants, that giver of innumerable woes, we shall certainly slay that injurer of ours, with stones, and dust, and grass, and wood, and cuffs.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! बॆळकु हरियुत्तिद्दंतॆ साविनिंद बदुकिद जनरु गिड मट्टिगळिंद हॊरबंदु ऎल्लर हत्यॆयन्नु कंडु “सहोदर! तंदे! पुत्र! सखा!” ऎंदु शोकिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथापरेद्युः सम्प्राप्ते हतशिष्टा जनास्तदा ॥ ३५ ॥  
@@ -791,6 +846,11 @@ If we again see that wicked destroyer of merchants, that giver of innumerable wo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नानेनु दुष्कृतवन्नु माडिद्देनॆंदु ई निर्जन अरण्यदल्लि ई जनसागरवु आनॆगळिंद तुळियल्पट्टु नाशवायितु? इदु नन्न मंदभाग्यवे सरि!” ऎंदु आ वैदर्भियु शोकिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशोचत् तत्र वैदर्भी किं नु मे दुष्कृतं कृतम्।  
@@ -821,6 +881,11 @@ If we again see that wicked destroyer of merchants, that giver of innumerable wo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“निस्संशयवागियू ननगॆ मुंदॆ दुःखप्राप्तियागुवुदिदॆ. अकालदल्लि मृत्यु प्राप्तियागुवुदिल्ल ऎंदु वृद्धरु हेळिदुदन्नु केळिद्देनॆ. नानु आनॆगळिंद तुळियल्पट्टु सायलिल्ल. इदरिंद तिळियुवुदेनॆंदरॆ, विधियु निश्चयिसदे यावुदू आगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाप्राप्तकालो म्रियते श्रुतं वृद्धानुशासनम्।  
@@ -841,6 +906,11 @@ If we again see that wicked destroyer of merchants, that giver of innumerable wo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ नानु बाल्यदल्लियू कर्मदल्लियागली, मनस्सिनल्लियागली अथवा मातिनल्लियागली अपकृतवन्नु माडिल्ल. हागिद्दरॆ ई दुःखवु बरलु कारणवेनु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -884,6 +954,11 @@ And hearing these dreadful words of the merchants, Damayanti, in terror and sham
 "The next day, O king, the remnant of that caravan left the place bewailing the destruction that had overtaken them and lamenting for their dead brothers and fathers and sons and friends. And the princess of Vidarbha began to lament, saying, 'Alas! What misdeed have I perpetrated! The crowd of men that I obtained in this lone forest, hath been destroyed by a herd of elephants, surely as a consequence of my ill luck. Without doubt, I shall have to suffer misery for a long time. I have heard from old men that no person dieth ere his time; it is for this that my miserable self hath not been trodden to death by that herd of elephants. Nothing that befalleth men is due to anything else than Destiny, for even in my childhood I did not commit any such sin in thought, word, or deed, whence might come this calamity. Methinks, I suffer this severance from my husband through the potency of those celestial Lokapalas, who had come to the Swayamvara but whom I disregarded for the sake of Nala.' Bewailing thus, O tiger among kings, that excellent lady, Damayanti, devoted to her husband, went, oppressed with grief and (pale) as the autumnal moon, with those Brahmanas versed in the Vedas that had survived the slaughter of the caravan.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न योचनॆयंतॆ स्वयंवरदल्लि सेरिद्द देवतॆ लोकपालकरन्नु नलनिगोस्करवागि तिरस्करिसिद्दुदक्कागि, अवर प्रभावदिंद ई रीतिय वियोग प्राप्तियायितेनो!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्ये स्वयंवरकृते लोकपालाः समागताः ॥ ४१ ॥  
@@ -924,6 +999,11 @@ And hearing these dreadful words of the merchants, Damayanti, in terror and sham
 And departing speedily, towards evening, the damsel came to the mighty city of the truth-telling Suvahu, the king of the Chedis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरशार्दूल! ई रीति दुःखितळाद आ दीन वरांगनॆयु दुःखशोकपरायणळागि विलपिसुत्ता वेदपारंगत ब्राह्मणरॊडगूडि हॊरटळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतशेषैः सह तदा ब्राह्मणैर्वेदपारगैः।  
@@ -951,6 +1031,11 @@ And departing speedily, towards evening, the damsel came to the mighty city of t
 And she entered that excellent city clad in half a garment.
 
 And the citizens saw her as she went, overcome with fear, and lean, melancholy, her hair dishevelled and soiled with dust, and maniac-like.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बहळ दूर प्रयाणमाडिद नंतर अवळु ऒंदु दॊड्ड पट्टणक्कॆ आगमिसिदळु. सुबाहुवू सत्यवादियू आद चेदि राजन आ उत्तम पुरवन्नु अर्धवस्त्रवन्ने धरिसिद्द अवळु प्रवेशिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -991,6 +1076,11 @@ And the citizens saw her as she went, overcome with fear, and lean, melancholy, 
 And beholding her enter the city of the king of the Chedis, the boys of the city, from curiosity, began to follow her. And surrounded by them, she came before the palace of the king. And from the terrace the queen-mother saw her surrounded by the crowd. And she said to her nurse, 'Go and bring that woman before me. She is forlorn and is being vexed by the crowd.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विवर्णळू, कृशळू, दीनळू, बिच्चिद तलॆगूदलिनवळू, हॊलसु तुंबिदवळू, मत्तु हुच्चियंतॆ होगुत्तिरुव अवळन्नु पुरवासिगळु नोडिदरु. चेदिराजपुरवन्नु प्रवेशिसुत्तिरुव अवळन्नु नोडिद बालकरू ग्रामपुत्ररू कुतूहलदिंद अवळन्नु हिंबालिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उन्मत्तामिव गच्छन्तीं ददृशः पुरवासिनः।  
@@ -1024,6 +1114,11 @@ And beholding her enter the city of the king of the Chedis, the boys of the city
 <details><summary>Ganguli</summary>
 
 She hath fallen into distress and standeth in need of succour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळु राजभवनद समीप होगुत्तिद्दंतॆये अवरॆल्लरू अवळन्नु सुत्तुवरिदरु. जनरिंद सुत्तुवरियल्पट्टिद्द अवळन्नु राजमातॆयु अरमनॆय मेल्गच्चिनिंद नोडिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1078,6 +1173,11 @@ I find her beauty to be such that it illumineth my house. The fair one, though l
 Thus commanded, the nurse went out and dispersing the crowd brought Damayanti to that graceful terrace. And struck with wonder, O king, she asked Damayanti, saying, 'Afflicted though thou art with such distress, thou ownest a beautiful form.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! उत्तम पीठदल्लि कुळितिद्द अवळु विस्मितळागि जनरॆल्लरन्नू हिंदॆसरिसि दमयंतियन्नु प्रश्निसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उन्मत्तवेषा कल्याणी श्रीरिवायतलोचना ।  
@@ -1105,6 +1205,13 @@ Thus commanded, the nurse went out and dispersing the crowd brought Damayanti to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“दुःखाविष्टळागिद्दरू सुंदरवाद देहवन्नु धरिसिद्दीयॆ मत्तु मिंचिनिंदॊडगूडिद मोडदंतॆ हॊळॆयुत्तिरुवॆ. नीनु यारु मत्तु यारवळु ऎन्नुवुदन्नु हेळु!
+
+अमरप्रभॆ! भूषणगळिल्लदिद्दरू रूपदल्लि नीनु मनुष्यळॆंदु अन्निसुवुदिल्ल. असहायकळागिद्दरू निनगॆ ई जनर भयवागुत्तिल्लवल्ल!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1137,6 +1244,11 @@ Thus commanded, the nurse went out and dispersing the crowd brought Damayanti to
 Thou shinest like lightning in the midst of the clouds. Tell me who thou art, and whose. O thou possessed of celestial splendour, surely, thy beauty is not human, bereft though thou art of ornaments. And although thou art helpless, yet thou art unmoved under the outrage of these men.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळ ई मातुगळन्नु केळि भैमियु हेळिदळु: “पतिय अनुव्रतळाद ओर्व मानुषियॆंदु नन्नन्नु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा वचनं तस्या भैमी वचनमब्रवीत् ॥ ५४ ॥
@@ -1161,6 +1273,11 @@ Thou shinest like lightning in the midst of the clouds. Tell me who thou art, an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु इष्टविद्दल्लि वासिसुव, फलमूलगळन्नु सेविसुव, ऎकांगि. सायंकाल ऎल्लि आगुत्तदॆयो अल्लिये उळियुव, जातिसंपन्नळाद ओर्व सैरंध्री.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1198,6 +1315,11 @@ Thou shinest like lightning in the midst of the clouds. Tell me who thou art, an
 Hearing these words of the nurse, the daughter of Bhima said, Know that I am a female belonging to the human species and devoted to my husband.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+असंख्यगुणियाद नन्न पतियु नित्यवू नन्नल्लिये अनुव्रतनादवनु. नानू कूड नन्न वीर पतियन्नु नॆरळिनंतॆ हिंबालिसिकॊंडु बंदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 फलमूलाशनामेकां यत्रसायंप्रतिश्रयाम् ।  
@@ -1222,6 +1344,11 @@ Hearing these words of the nurse, the daughter of Bhima said, Know that I am a f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्दैववषात् अवनिगॆ जूजिनल्लि अतियाद चटवित्तु. द्यूतदल्लि ऎल्लवन्नू कळॆदुकॊंड अवनु ऒब्बने अरण्यक्कॆ हॊरटुहोदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1248,6 +1375,13 @@ Hearing these words of the nurse, the daughter of Bhima said, Know that I am a f
 <details><summary>Ganguli</summary>
 
 I am a serving woman of good lineage.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+एकवस्त्रनागि, हुच्चनंतॆ विह्वलनागिद्द आ वीर पतियन्नु अनुसरिसि नानू काडिगॆ बंदॆ.
+
+ऒंदुदिन वनदल्लि हसिवॆयिंद बळलिद्द आ वीरनु यावुदो कारणदिंदागि अवनल्लिद्द ऒंदु वस्त्रवन्नू कळॆदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1281,6 +1415,13 @@ I am a serving woman of good lineage.
 I live wherever I like, subsisting on fruit and roots, and whom a companion, and stay where evening overtaketh me. My husband is the owner of countless virtues and was ever devoted to me. And I also, on my part, was deeply attached to him, following him like his shadow. It chanced that once he became desperately engaged at dice. Defeated at dice, he came along into the forest. I accompanied my husband into the woods, comforting the hero clad in a single piece of cloth and maniac-like and overwhelmed with calamity. Once on a time for some cause, that hero, afflicted with hunger and thirst and grief, was forced to abandon that sole piece of covering in the forest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ नग्न, उन्मत्त, अरिवन्ने कळॆदुकॊंडिद्द एकवस्त्रधारियन्नु अनुसरिसुत्ता बहळष्टु रात्रिगळु नानु निद्दॆयन्ने माडलिल्ल.
+
+बहुदिनगळ नंतर यावागलो ऒम्मॆ नानु निद्दॆमाडुत्तिरुवाग नन्न वस्त्रवन्नु अर्ध कत्तरिसि अदन्ने सुत्तिकॊंडु तप्पन्नेनू माडिरद नन्नन्नु बिट्टु हॊरटु होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षुत्परीतस्तु विमनास्तदप्येकं व्यसर्जयत् ।  
@@ -1312,6 +1453,11 @@ Destitute of garment and maniac-like and deprived of his senses as he was, I fol
 "Unto Bhima's daughter thus lamenting with tearful eyes, and afflicted and speaking in accents choked in grief, the queen-mother herself said, 'O blessed damsel, do thou stay with me. I am well pleased with thee. O fair lady, my men shall search for thy husband. Or, perhaps he may come here of his own accord in course of his wanderings. And, O beautiful lady, residing here thou wilt regain thy (lost) lord.' Hearing these words of the queen mother, Damayanti replied, 'O mother of heroes, I may stay with thee on certain conditions. I shall not eat the leavings on any dish, nor shall I wash anybody's feet, nor shall I have to speak with other men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न मनस्सु दहिसुत्तिद्दंतॆ दिन रात्रियू पतियन्नु हुडुकुत्तिद्देनॆ. आदरॆ नन्न प्रियनन्नु, प्राणधनेश्वरनन्नु काणदागिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साहं कमलगर्भाभमपश्यन्ती हृदि प्रियम्।  
@@ -1333,6 +1479,13 @@ Destitute of garment and maniac-like and deprived of his senses as he was, I fol
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अश्रुपरिपूर्णाक्षियागि बहुवागि विलपिसुत्तिद्द आर्त भैमिगॆ ताने स्वतः दुःखदल्लिद्दाळो ऎन्नुवंतॆ राजमातॆयु हेळिदळु:
+
+“कल्याणि! नीनु नन्नल्लिये इरु. निन्न वर्तनॆयिंद नानु संतोषगॊंडिद्देनॆ. भद्रॆ! नन्न पुरुषरु निन्न पतियन्नु हुडुकुवरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1361,6 +1514,11 @@ Destitute of garment and maniac-like and deprived of his senses as he was, I fol
 And if anybody shall seek me (as a wife or mistress) he should be liable to punishment at thy hands. And, further, should he solicit me over and over again, that wicked one should be punished with death. This is the vow I have made. I intend to have an interview with those Brahmanas that will set out to search for my husband. If thou canst do all this, I shall certainly live with thee. If it is otherwise, I cannot find it in my heart to reside with thee.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा तानागिये इल्लि अल्लि सुत्ताडुत्ता अवने इल्लिगॆ बरबहुदु. भद्रॆ! नीनु इल्लि वासिसुत्तिरुवागले निन्न पतियन्नु पुनः हॊंदुवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि वा स्वयमागच्छेत् परिधावन्नितस्ततः।  
@@ -1384,6 +1542,11 @@ And if anybody shall seek me (as a wife or mistress) he should be liable to puni
 <details><summary>Ganguli</summary>
 
 The queen-mother answered her with a glad heart, saying, 'I will do all this.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजमातॆय वचनगळन्नु केळि दमयंतियु हेळिदळु: “वीरमातॆ! निन्नल्लि नानु इरुत्तेनॆ. आदरॆ कॆलवु नियमगळडियल्लि! नानु ऎंजलन्नु तिन्नुवुदिल्ल, बेरॆयवर पादगळन्नु तॊळॆयुवुदिल्ल, मत्तु अन्य पुरुषरॊंदिगॆ ऎंदू मातनाडुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1431,6 +1594,11 @@ The queen-mother answered her with a glad heart, saying, 'I will do all this.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यारादरू नन्नजॊतॆ सरियागि वर्तिसदे इद्दरॆ अवरिगॆ सरियाद दंडवु दॊरॆयबेकु. आदरॆ, पतियन्नु अन्वेषिसुव सलुवागि नानु ब्राह्मणरन्नु काणुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रार्थयेद् यदि मां कश्चिद् दण्ड्यस्ते स पुमान् भवेत्।  
@@ -1450,6 +1618,11 @@ The queen-mother answered her with a glad heart, saying, 'I will do all this.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति माडुवुदु साद्यवादरॆ नानु इल्लि वासिसुवुदक्कॆ संशयवे इल्ल. अन्यथा ननगॆ इल्लि वासिसलु स्वल्पवू मनस्सिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1481,6 +1654,11 @@ The queen-mother answered her with a glad heart, saying, 'I will do all this.
 Thou hast done well in adopting such a vow!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रहृष्टमनसळाद राजमातॆयु अवळिगॆ हेळिदळु: “निन्न व्रतद नियमगळ तक्कंतॆ ऎल्लवन्नू माडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतोऽन्यथा न मे वासो वर्तते हृदये क्वचित्।  
@@ -1508,6 +1686,11 @@ Thou hast done well in adopting such a vow!'"
 "Vrihadaswa continued, 'O king, having spoken so unto the daughter of Bhima, the queen-mother, O Bharata, said to her daughter named Sunanda, 'O Sunanda, accept this lady like a goddess as thy Sairindhri!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! भारत! भैमिगॆ ई रीति हेळिद नंतर राजमातॆयु सुनंद ऎंब हॆसरिन तन्न मगळिगॆ हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वमेतत् करिष्यामि दिष्ट्या ते व्रतमीदृशम्।  
@@ -1533,6 +1716,11 @@ Thou hast done well in adopting such a vow!'"
 <details><summary>Ganguli</summary>
 
 Let her be thy companion, as she is of the same age with thee. Do thou, with heart free from care, always sport with her in joy.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“सुनंद! ई देवरूपिणियु निन्न सैरंध्रियागि इरुवळु, गुरुतिट्टुको. इवळॊंदिगॆ याव उद्वेगवू इल्लदे स्वतः आनंदवागिरु!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1589,6 +1777,11 @@ And Sunanda cheerfully accepted Damayanti and led her to her own apartment accom
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सुनन्दा दमयन्तीके इच्छानुसार सब प्रकारकी व्यवस्था करके उसे बड़े आदर-सत्कारके साथ रखने लगी। इससे दमयन्तीको बड़ी प्रसन्नता हुई और वह वहाँ उद्वेगरहित हो रहने लगी॥७६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि नलोपाख्यानदल्लि दमयंतियु चेदिराजन मनॆयल्लि वासिसिदुदु ऎन्नुव अरवत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

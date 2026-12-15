@@ -14,6 +14,11 @@ title_full = "094 ब्रह्मसर तीर्थमें अगस्
 
 ब्रह्मसरतीर्थमें अगस्त्यजीके कमलोंकी चोरी होनेपर ब्रह्मर्षियों और राजर्षियोंकी धर्मोपदेशपूर्ण शपथ तथा धर्मज्ञानके उद्देश्यसे चुराये हुए कमलोंका वापस देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्रह्मसरस्तीर्थदल्लि अगस्त्यन कमलगळ अपहरण; शपथगळिंद कळुवागिद्द कमलगळ प्राप्ति (1-54).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,13 @@ title_full = "094 ब्रह्मसर तीर्थमें अगस्
 <details><summary>Ganguli</summary>
 
 "Bhishma said, "In this connection is cited the old history of the oaths (taken by many Rishis one after another) on the occasion of a sojourn to the sacred waters.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ई विषयदल्लि पुरातन इतिहासवाद तीर्थयात्रॆयल्लि नडॆद ई शपथवन्नु उदाहरिसुत्तारॆ. अदन्नु केळु. [^bmr_13_096_96_1]
+
+[^bmr_13_096_96_1]: ई अध्यायदल्लिरुव सुमारु हत्तु श्लोकगळु हिंदिन अध्यायदल्लिरुवंतॆये इवॆ. कथॆयल्लियू साम्यविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -57,6 +69,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>Ganguli</summary>
 
 O best of the Bharatas, the act of theft had been done by Indra, and the oaths were taken by many royal and regenerate Rishis. Once on a time, the Rishis, having assembled together, proceeded to the western Prabhasa.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! महाराज! हिंदॆ राजर्षिगळू द्विजर्षिगळू कमलवु कळुवादाग शपथगळन्नु माडिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -97,6 +114,11 @@ O best of the Bharatas, the act of theft had been done by Indra, and the oaths w
 They held a consultation there which resulted in a resolve on their part to visit all the sacred waters on earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पश्चिमदल्लिरुव प्रभासदल्लि ऋषिगळॆल्लरू ऒंदागि “पृथ्विय पुण्यतीर्थगळिगॆल्ला नावॆल्लरू संचरिसोण” ऎंदु आ कार्यद कुरितु समालोचनॆ नडॆसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषयः समेताः पश्चिमे वै प्रभासे  
@@ -132,6 +154,11 @@ They held a consultation there which resulted in a resolve on their part to visi
 <details><summary>Ganguli</summary>
 
 There were Sakra and Angiras and Kavi of great learning and Agastya and Narada and Pravata; and Bhrigu and Vasishtha and Kasyapa and Gautama and Viswamitra and Jamadagni, O king! There were also the Rishi Galava, and Ashtaka and Bharadwaja and Arundhati and the Valakhilyas; and Sivi and Dilipa and Nahusha and Amvarisha and the royal Yayati and Dhundhumara and Puru. These foremost of men, placing the high-souled Satakratu, the slayer of Vritra, at their head, went to all the sacred waters one after another, and at last reached the highly sacred Kausiki on the day of the full moon in the month of Magha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नरेंद्र! शुक्र, अंगिरस, विद्वान् कवि, अगस्त्य, नारद-पर्वतरु, भृगु, वसिष्ठ, कश्यप, गौतम, विश्वामित्र, जमदग्नि, ऋषि गालव, अष्टक, भरद्वाज, अरुंधती, वालखिल्यरु, शिबि, दिलीप, नहुष, अंबरीष, राजा ययाति, धुंधुमार, पूरु इवरॆल्लरू वृत्रहर शतक्रतुवन्नु मुंदॆमाडिकॊंडु सर्व तीर्थगळल्लियू सुत्ताडुत्ता माघमासदल्लि पुण्यतीर्थ कौशिकियन्नु तलुपिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -181,6 +208,11 @@ There were Sakra and Angiras and Kavi of great learning and Agastya and Narada a
 Having cleansed themselves of all sins by ablutions performed in all the sacred waters, they at last proceeded to the very sacred Brahmasara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर सर्व तीर्थगळल्लि पापगळन्नु तॊळॆदुकॊंडु अवरु पुण्यतरवाद ब्रह्मसर तीर्थक्कॆ होदरु. उरियुत्तिरुव अग्निय तेजस्सिद्द अवरु देवन आ तीर्थदल्लि मिंदु कमलद दंटुगळन्नु सेविसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषु तीर्थेष्ववधूतपापा  
@@ -208,6 +240,11 @@ Having cleansed themselves of all sins by ablutions performed in all the sacred 
 <details><summary>Ganguli</summary>
 
 Bathing in that lake, those Rishis endued with energy like that of fire began to gather and eat the stalks of the lotus. Amongst those Brahmanas, some had extracted the stalks of the lotus and some the stalks of the Nymphoea stellata.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग कॆलवु विप्ररु कमलगळन्नु कीळलु प्रारंभिसिदरु. अन्यरु कमलद दंटुगळन्नु कीळुत्तिद्दरु. अगस्त्यनू कूड कमलद दंटुगळन्नु कित्तु ऒंदु कडॆ राशिहाकुत्तिद्दनु. आदरॆ अवनु कित्तिद्द कमलद दंटुगळु अपहृतवादुदन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -239,6 +276,11 @@ Bathing in that lake, those Rishis endued with energy like that of fire began to
 Soon they found that the stalks extracted by Agastya (and deposited on the bank) had been taken away by somebody. The foremost of Rishis, Agastya, addressing them all, said, 'Who has taken away the good stalks which I had extracted and deposited here?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अगस्त्यनु सर्वऋषिमुख्यरिगू हेळिदनु: “नन्न सुंदर कमलगळन्नु कद्दवर्यारु? निम्मॆल्लर मेलू ननगॆ शंकॆयिदॆ. नन्न कमलगळन्नु कॊट्टुबिडि. निम्मंथवरिगॆ कमलगळन्नु कदियुवुदु योग्यवागिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानाह सर्वानृषिमुख्यानगस्त्यः  
@@ -266,6 +308,11 @@ Soon they found that the stalks extracted by Agastya (and deposited on the bank)
 <details><summary>Ganguli</summary>
 
 I suspect some one amongst you must have done the act.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कालवु धर्मद वीर्यवन्नु कुंठितगॊळिसुत्तदॆ ऎंदु केळिद्देनॆ. धर्मद पीडॆयन्नु वर्धिसुव कालवु प्राप्तवागिदॆ. अधर्मवु वर्धिसुव मॊदले नावु बेगने परलोकक्कॆ होगिबिडोण.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -297,6 +344,11 @@ I suspect some one amongst you must have done the act.
 Let him who has taken them away give them back to me. It behoves you not thus to misappropriate my stalks! It is heard that Time assails the energy of Righteousness. That Time has come upon us. Hence, Righteousness is afflicted. It is meet that I should go to heaven for good, before unrighteousness assails the world and establishes itself here! Before the time comes when Brahmanas, loudly uttering the fully Vedas, within the precincts of villages and inhabited places, cause the Sudras to hear them, before the time comes when kings often against the rules of Righteousness from motives of policy, I shall go to heaven for good!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरु ग्राममध्यदल्लि शूद्ररिगॆ केळुवंतॆ गट्टिस्वरदल्लि वेदगळन्नु हेळुव मॊदले मत्तु राजनु धर्मवन्नु व्यवहारदंतॆ आचरिसुवुदन्नु नोडुव मॊदले नानु परलोकक्कॆ होगुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा वेदान् ब्राह्मणा ग्राममध्ये  
@@ -320,6 +372,11 @@ Let him who has taken them away give them back to me. It behoves you not thus to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यरु महापुरुषरन्नू मध्यमरन्नू नीचपुरुषरंतॆ काणुव मत्तु ई प्रपंचवु संपूर्णवागि तमोगुणक्कॆ परिवर्तनॆयन्नु हॊंदुव कालवु बरुव मॊदले नानु चिरवासक्कागि परलोकक्कॆ होगुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +407,11 @@ Let him who has taken them away give them back to me. It behoves you not thus to
 Before men cease to regard the distinctions between the lower, the middle, and the higher classes, I shall go to heaven for good.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलिष्ठरादवरु दुर्बलरन्नु दासरन्नागि माडिकॊळ्ळुव कालवु बरुव सूचनॆयन्नु ईगागले काणुत्तिद्देनॆ. आदुदरिंद चिरवासक्कागि नानु परलोकक्कॆ होगुत्तेनॆ. हागॆ धर्मपीडितवाद ई भूलोकवन्नु नोडिकॊंडिरलु ननगॆ आसक्तियिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा प्रपश्यामि परेण मर्त्यान्  
@@ -377,6 +439,11 @@ Before men cease to regard the distinctions between the lower, the middle, and t
 <details><summary>Ganguli</summary>
 
 Before Ignorance assails the world and envelops all things in darkness, I shall go to heaven for good.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आर्तराद ऋषिगळु महर्षिगॆ हेळिदरु: “नावु निन्न कमलवन्नु कद्दिल्ल. नम्म मेलॆ मिथ्यापवादवन्नु हॊरिसुवुदु निनगॆ सरियल्ल. महर्षे! तीक्ष्ण शपथगळिंद नम्मन्नु शपिसिकॊळ्ळुत्तेवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -426,6 +493,11 @@ Before the time comes when the strong begin to lord it over the weak and treat t
 [^g13_13_94_5_n1]: To till the soil is a transgression for a Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरेंद्र! पार्थिव! हीगॆ निश्चयिसिद महर्षिगळु समालोचिसि इदे धर्मवॆंदु तिळिदु तम्म पुत्र-पौत्ररन्नू सेरिसि शपथमाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते निश्चितास्तत्र महर्षयस्तु  
@@ -452,6 +524,11 @@ Before the time comes when the strong begin to lord it over the weak and treat t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भृगुवु हेळिदनु: “निन्न कमलवन्नु अपहरिदवरु – बैगळगळिगॆ प्रतियागि बय्युववनिगॆ, हॊडॆतक्कॆ प्रतियागि हॊडॆयुववनिगॆ मत्तु बॆन्नमेलॆ हॊरॆयन्नु हॊरुव कुदुरॆ, ऎत्तु मत्तु ऒंटॆगळ मांसवन्नु तिन्नुववनिगॆ प्राप्तवागुव पापक्कॆ गुरियागलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +560,11 @@ _भृगु बोले—_ मुने! जिसने आपके कम
 "Angiras said, 'Let him who has stolen thy stalks be always impure!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठनु हेळिदनु: “निन्न कमलवन्नु कद्दवनु अध्ययनदिंद विमुखनादवनिगॆ, नायियन्नु ऎळॆदुकॊंडु तिरुगाडुत्तिरुववनिगॆ मत्तु संन्यासियागि पट्टणगळल्लि वासिसुत्तिरुववनिगॆ प्राप्तवागुव पापक्कॆ गुरियागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्वाध्यायपरो लोके श्वानं च परिकर्षतु।  
@@ -507,6 +589,11 @@ _वसिष्ठने कहा—_ जिसने आपके कमल �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कश्यपनु हेळिदनु: “निन्न कमलवन्नु कद्दवनु सर्वत्र सर्ववन्नू माराटमाडुववनिगॆ, निक्षेपवागिट्टिदुदन्नु अपहरिसलु बयसिदवनिगॆ मत्तु सुळ्ळुसाक्षियन्नु हेळुववनिगॆ प्राप्तवागुव पापक्कॆ गुरियागलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -533,6 +620,11 @@ _कश्यपने कहा—_ जो आपका कमल चुरा 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गौतमनु हेळिदनु: “निन्न कमलवन्नु अपहरिसिदवनु अहंकारियागि मूर्खनॊडनॆयू अयोग्यनॊडनॆयू सेरिरुववनिगॆ, ब्राह्मणनागिद्दू कृषिमाडुववनिगॆ, इतरर ऐश्वर्यवन्नु नोडि असूयॆपडुववनिगॆ प्राप्तवागुव पापक्कॆ गुरियागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जीवत्वहंकृतो बुद्‌ध्या विषमेणासमेन सः।  
@@ -558,6 +650,11 @@ _गौतम बोले—_ जिसने आपके कमलकी च�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अंगिरनु हेळिदनु: “निन्न कमलवन्नु कद्दवनु वेदगळ राशियन्ने अध्ययन माडियू अशुचियादवनिगॆ, नायियन्नु सदा ऎळॆदुकॊंडु होगुववनिगॆ, ब्रह्महत्यॆयन्नु माडि प्रायश्चित्तवन्नु माडिकॊळ्ळदवनिगॆ मत्तु वंचकनिगॆ प्राप्तवागुव पापक्कॆ गुरियागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशुचिर्ब्रह्मकूटोऽस्तु श्वानं च परिकर्षतु।  
@@ -582,6 +679,11 @@ _अंगिराने कहा—_ जो आपका कमल ले ग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धुंधुमारनु हेळिदनु: “निन्न कमलवन्नु कद्दवनु मित्ररु माडिद उपकारवन्नु मरॆयुववनिगॆ, शूद्रस्त्रीयल्लि मक्कळन्नु पडॆद ब्राह्मणनिगॆ, सिद्धवाद भोजनवन्नु ऒब्बने कुळितु तिन्नुववनिगॆ प्राप्तवागुव पापक्कॆ गुरियागलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -613,6 +715,11 @@ _धुन्धुमारने कहा—_ जिसने आपके �
 Let him be a censurable Brahmana (for his misdeeds). Let him leash hounds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पूरुवु हेळिदनु: “निन्न कमलवन्नु कद्दवनु वैद्यवृत्तियिंद जीविसुववनिगॆ, भार्यॆयु संपादिसिद हणदिंद जीविसुववनिगॆ, मावन आश्रयवन्नु पडॆदु जीविसुववनिगॆ प्राप्तवागुव पापक्कॆ गुरियागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिकित्सायां प्रचरतु भार्यया चैव पुष्यतु।  
@@ -637,6 +744,11 @@ _पूरु बोले—_ जों आपका कमल चुरा ल
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दिलीपनु हेळिदनु: “नदियन्नु दाटिसुव तॆप्पदंतॆ ऎल्लर उपयोगक्कॆ ऒंदे बावियिरुव ग्रामदल्लि वासिसुव, मत्तु शूद्रस्त्रीगॆ पतियाद ब्राह्मणनिगॆ प्राप्तवागुव लोकगळु निन्न कमलवन्नु कद्दवनिगू प्राप्तवागलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -666,6 +778,13 @@ _दिलीप बोले—_ जो आपका कमल चुराक�
 <details><summary>Ganguli</summary>
 
 Let him be guilty of Brahmanicide.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुक्रनु हेळिदनु: “निन्न कमलवन्नु अपहरिसिदवनु प्राणिय हिंबागद मांसवन्नु तिंदवनिगॆ, हगलिनल्लियू स्त्रीसमागमवन्नु माडुववनिगॆ मत्तु राजसेवकनिगॆ प्राप्तवागुव पापक्कॆ गुरियागलि.” [^bmr_13_096_96_2]
+
+[^bmr_13_096_96_2]: वृथा मांसं (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -712,6 +831,11 @@ Let him be averse to expiations after having committed transgressions!'"
 "Jamadagni said, 'Let him who has stolen thy stalks study the Vedas on forbidden days or occasions. Let him feed friends at Sraddhas performed by him! Let him eat at the Sraddha of a Sudra!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जमदग्नियु हेळिदनु: “निन्न कमलवन्नु कद्दवनु अनध्ययन दिनगळल्लि अध्ययनवन्नु माडिदवनिगॆ, श्राद्धदल्लि मित्रनन्ने निमंत्रिसि भोजनमाडिसुववनिगॆ, शूद्रनु माडुव श्राद्धदल्लि भोजनमाडुव ब्राह्मणनिगॆ प्राप्तवागुव पापक्कॆ गुरियागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनध्यायेष्वधीयीत मित्रं श्राद्धे च भोजयेत्।  
@@ -749,6 +873,11 @@ _जमदग्नि बोले—_ जिसने आपके कमल �
 "Sivi said, 'Let him who has stolen thy stalks die without having established a fire (for daily worship)! Let him be guilty of obstructing the performance of sacrifices by others! Let him quarrel with those that are observant of penances!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिबियु हेळिदनु: “निन्न कमलवन्नु कद्दवनु अग्निहोत्रवन्नु माडदॆये मरणहॊंदुववनिगॆ, यज्ञदल्लि विघ्नवन्नुंटुमाडुववनिगॆ, मत्तु तपस्विगळॊडनॆ विरोधवन्नु कट्टिकॊळ्ळुववनिगॆ प्राप्तवागुव पापक्कॆ गुरियागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनाहिताग्निर्म्रियतां यज्ञे विघ्नं करोतु च।  
@@ -779,6 +908,11 @@ _शिबिने कहा—_ जो आपका कमल चुरा ल
 "Yayati said, 'Let him who has stolen thy stalks be guilty of having sexual congress with his wife when she is not in her season and when he is himself in the observance of a vow and bears matted locks on his head! Let him also disregard the Vedas!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ययातियु हेळिदनु: “निन्न कमलवन्नु कद्दवनु व्रतवन्नु कैगॊंडिद्दरू ऋतुकालवल्लद समयदल्लि भार्यॆयॊडनॆ समागममाडि मक्कळन्नु पडॆयुववनिगॆ मत्तु वेदवन्नु तिरस्करिसुववनिगॆ प्राप्तवागुव पापक्कॆ गुरियागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनृतौ च व्रती चैव भार्यायां स प्रजायतु।  
@@ -807,6 +941,11 @@ _ययातिने कहा—_ जिसने आपके कमलो�
 <details><summary>Ganguli</summary>
 
 "Nahusha said, 'Let him who has stolen thy stalks live in domesticity after having betaken himself to the vow of mendicancy! Let him act in whatever way he pleases (and without restraint of any kind), after having undergone the initiatory rites in view of a sacrifice or some solemn observance!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नहुषनु हेळिदनु: “निन्न कमलवन्नु कद्दवनु अतिथियागिद्दू मनॆयल्लिये स्थिरवागि इरुववनिगॆ, यज्ञदीक्षितनागिद्दू स्वेच्छाप्रवृत्तियिरुववनिगॆ, मत्तु वेतनवन्नु पडॆदु विद्यॆयन्नु हेळिकॊडुववनिगॆ प्राप्तवागुव पापक्कॆ गुरियागलि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -854,6 +993,11 @@ Let him take pecuniary gratification for prelections to disciples (on any branch
 "Kavi said, 'Let him who has stolen thy stalks he guilty of striking a cow with his foot. Let him make water, facing the sun! Let him cast off the person that seeks shelter at his hands!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंबरीषनु हेळिदनु: “निन्न कमलवन्नु कद्दवनु स्त्रीयर विषयदल्लियू, ज्ञातिगळ विषयदल्लियू, गोवुगळ विषयदल्लियू क्रूरवागि वर्तिसुववनिगॆ, धर्महीननिगॆ मत्तु ब्राह्मणहंतकनिगॆ प्राप्तवागुव पापक्कॆ गुरियागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नृशंसस्त्यक्तधर्मोऽस्तु स्त्रीषु ज्ञातिषु गोषु च।  
@@ -882,6 +1026,11 @@ _अम्बरीषने कहा—_ जो आपका कमल ले 
 <details><summary>Ganguli</summary>
 
 "Viswamitra said, 'Let him who has stolen thy stalks become a servant that behaves with deceit towards his master! Let him be the priest of a king! Let him be the Ritwik of one that should not be assisted at his sacrifices!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “निन्न कमलवन्नु कद्दवनु देहवन्ने आत्मवॆंदु तिळिदवनिगॆ, मर्यादॆयन्नु उल्लंघिसि शास्त्रवन्नु अध्ययनमाडुववनिगॆ, स्वरविल्लदे वेदवन्नु हेळुववनिगॆ, मत्तु गुरुजनरन्नु तिरस्करिसुववनिगॆ प्राप्तवागुव पापक्कॆ गुरियागलि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -914,6 +1063,11 @@ _नारदजीने कहा—_ जिसने आपके कमल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नाभागनु हेळिदनु: “निन्न कमलवन्नु कद्दवनु यावागलू सुळ्ळुहेळुववनिगॆ, सत्पुरुषरॊडनॆ विरोधवन्नु कट्टिकॊंडवनिगॆ, मत्तु शुल्कवन्नु तॆगॆदुकॊंडु कन्यॆयन्नु दानमाडुववनिगॆ प्राप्तवागुव पापक्कॆ गुरियागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनृतं भाषतु सदा सद्‌भिश्चैव विरुध्यतु।  
@@ -939,6 +1093,11 @@ _नाभाग बोले—_ जिसने आपके कमल चु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कवियु हेळिदनु: “निन्न कमलवन्नु कद्दवनु गोवन्नु कालिनिंद ऒद्दवनिगॆ, सूर्यनिगॆ ऎदुरागि कुळितु मलविसर्जनॆ माडिदवनिगॆ मत्तु शरणागतनन्नु परित्यजिसिदवनिगॆ उंटागुव पापक्कॆ गुरियागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पद्‌भ्यां स गां ताडयतु सूर्यं च प्रतिमेहतु।  
@@ -963,6 +1122,11 @@ _कविने कहा—_ जिसने आपका कमल लिय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विश्वामित्रनु हेळिदनु: “निन्न कमलवन्नु कद्दवनु उत्तु-बित्तुवुदर मूलक मळॆगालद प्रयोजनवन्नु माडिकॊडदिरुव भृत्यनिगॆ, राजपुरोहितनिगॆ, मत्तु अनधिकारियादवनिगॆ यज्ञवन्नु माडिसुव ऋत्विजनिगॆ प्राप्तवागुव पापक्कॆ गुरियागलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -994,6 +1158,11 @@ _विश्वामित्र बोले—_ जो आपका कम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पर्वतनु हेळिदनु: “निन्न कमलवन्नु कद्दवनु ग्रामद मुख्यस्थनिगॆ, कत्तॆयन्नु कट्टिद गाडियल्लि प्रयाणिसुववनिगॆ, भिक्षावृत्तिगागि नायियन्नु जॊतॆयल्लि ऎळॆदुकॊंडु होगुववनिगॆ प्राप्तवागुव पापक्कॆ गुरियागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ग्रामे चाधिकृतः सोऽस्तु खरयानेन गच्छतु।  
@@ -1022,6 +1191,11 @@ _पर्वतने कहा—_ जो आपका कमल ले गय
 <details><summary>Ganguli</summary>
 
 "Parvata said, 'Let him who has stolen thy stalks be the chief of a village!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरद्वाजनु हेळिदनु: “निन्न कमलवन्नु कद्दवनु क्रूरकर्मिगॆ, निर्दयिगॆ, मत्तु असत्यवादिगॆ प्राप्तवागुव समस्तपापगळिगू भागियागलि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1054,6 +1228,11 @@ _भरद्वाजने कहा—_ जिसने आपके कम�
 Let him make journeys on asses!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टकनु हेळिदनु: “निन्न कमलवन्नु कद्दवनु मंदबुद्धियाद, स्वेच्छाचारियाद, पापात्मनाद मत्तु अधर्मदिंद आळुव राजनिगॆ प्राप्तवागुव पापक्कॆ गुरियागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजास्त्वकृतप्रज्ञः कामवृत्तश्च पापकृत्।  
@@ -1078,6 +1257,11 @@ _अष्टक बोले—_ जो आपका कमल ले गया
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गालवनु हेळिदनु: निन्न कमलवन्नु कद्दवनु पापिष्ठर मान्यतॆगू पात्रनाद अति पापिष्ठनिगॆ, स्वजनरिगू अपकारवॆसगुववनिगॆ, मत्तु दानवन्नु कॊट्टु अदन्नु ताने प्रशंसिसिकॊळ्ळुववनिगॆ प्राप्तवागुव पापक्कॆ गुरियागलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1114,6 +1298,11 @@ _गालव बोले—_ जो आपका कमल चुरा ले
 <details><summary>Ganguli</summary>
 
 Let him leash hounds for a living!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरुंधतियु हेळिदळु: “निन्न कमलवन्नु कद्दवळु अत्तॆयन्नु निंदिसुववळिगॆ, गंडन विषयदल्लि दुर्भावनॆयन्निट्टुकॊंडिरुववळिगॆ, रुचिकर तिंडि-तिनसुगळन्नु ऒब्बळे तिन्नुववळिगॆ प्राप्तवागुव पापक्कॆ गुरियागलि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1153,6 +1342,11 @@ _अरुन्धती बोलीं—_ जिस स्त्रीने
 "Bharadwaja said, 'Let him who has stolen thy stalks be guilty of all the demerits that become his who is cruel in his behaviour and untruthful in speech!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वालखिल्यरु हेळिदरु: “निन्न कमलवन्नु कद्दवनु जीविकॆगागि ग्रामद हॆब्बागिलिनल्लि ऒंदे कालमेल निंतवनिगॆ, धर्मवन्नु तिळिदवनागिद्दरू धर्माचरणॆयिंद हीननादवनिगॆ प्राप्तवागुव पापक्कॆ गुरियागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकपादेन वृत्त्यर्थं ग्रामद्वारे स तिष्ठतु।  
@@ -1178,6 +1372,11 @@ _बालखिल्य बोले—_ जो आपका कमल ले 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पशुसखनु हेळिदनु: “निन्न कमलवन्नु कद्दवनु अग्निहोत्रवन्नु अवहेळन माडुत्ता अदन्नु माडबेकाद समयदल्लि माडदे सुखवागि मलगिरुववनिगॆ, संन्यासियागिद्दू स्वेच्छाचारियागिरुववनिगॆ प्राप्तवागुव पापक्कॆ गुरियागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निहोत्रमनादृत्य स सुखं स्वपतु द्विजः।  
@@ -1202,6 +1401,11 @@ _शुनःसख बोले—_ जो आपका कमल ले गय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुरभियु हेळिदळु: “निन्न कमलवन्नु कद्दवळु करुवन्नु कट्टिहाकि अदु किरुचिकॊळ्ळुवाग कंचिन पात्रॆयल्लि हालन्नु करॆयुववळिगॆ, करुवु सत्तुहोगिद्दाग बेरॆय करुवन्नु हसुविन मुंदॆ निल्लिसि हालुकरॆयुववळिगॆ प्राप्तवागुव पापक्कॆ गुरियागलि.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1233,6 +1437,11 @@ _सुरभि बोली—_ जो गाय आपका कमल ले
 <details><summary>Ganguli</summary>
 
 "Ashtaka said, 'Let him who has stolen thy stalks be a king destitute of wisdom capricious and sinful in his behaviour, and disposed to rule the Earth unrighteously!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “कौरवेंद्र! हीगॆ अवरॆल्लरू नानाप्रकारवागि अनेकानेक शपथगळन्नु माडिद नंतर अवरॆल्लर शपथगळन्नू केळि संतोषगॊंड देवराजनु कोपगॊंडिद्द विप्रश्रेष्ठ अगस्त्यनिगॆ हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1268,6 +1477,11 @@ _भीष्मजी कहते हैं—_ कौरवेन्द्र
 <details><summary>Ganguli</summary>
 
 "Galava said, 'Let him who has stolen thy stalks be more infamous than a sinful man! Let him be sinful in his acts towards his kinsmen and relatives! Let him proclaim the gifts he makes to others!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ब्रह्मर्षि, देवर्षि मत्तु राजर्षिगळ मध्यॆ कुपितनागिद्द अगस्त्यमहर्षियन्नु संबोधिसि इंद्रनु हेळिद मातन्नु निनगू हेळुत्तेनॆ. केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1318,6 +1532,11 @@ _भीष्मजी कहते हैं—_ कौरवेन्द्र
 "Sakra said, 'Let him who has stolen thy stalks be possessed of the merit of him who bestows his daughter in marriage upon a Brahmana that has duly observed the vow of Brahmacharya or that has duly studied the Samans and the Yajuses! Let him also have the merit of one that undergoes the final bath after completing one's study of the Atharva Veda!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “निन्न कमलवन्नु कद्दवनु ब्रह्मचर्यव्रतवन्नु पूर्णगॊळिसि विद्वांसनागि बंदिरुव सामगनिगागली अथवा याजुषनिगागली तन्न मगळन्नु कॊट्टु मदुवॆ माडलि अथवा अवनु अथर्वणवेदवन्नु अध्ययनमाडि स्नातकनागलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अध्वर्यवे दुहितरं ददातु  
@@ -1343,6 +1562,11 @@ _इन्द्र बोले—_ ब्रह्मन्! जो आपक�
 <details><summary>Ganguli</summary>
 
 Let him who has stolen thy stalks have the merit of having studied all the Vedas. Let him be observant of all duties and righteous in his behaviour! Indeed, let him go to the region of Brahman!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न कमलवन्नु कद्दवनु संपूर्णवेदगळन्नु अध्ययन माडिदवनिगॆ प्राप्तवागुव पुण्यक्कॆ भागियागलि. पुण्यशीलनागलि. धार्मिकनागलि. अवसानानंतर ब्रह्मलोकक्कॆ होगलि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1373,6 +1597,11 @@ Let him who has stolen thy stalks have the merit of having studied all the Vedas
 <details><summary>Ganguli</summary>
 
 "Agastya said, 'Thou hast, O slayer of Vala, uttered a benediction instead of a curse!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अगस्त्यनु हेळिदनु: “बलसूदन! नीनु माडिद शपथवु शापरूपवागिल्ल. आशीर्वादरूपवागिदॆ. नन्न कमलवन्नु ननगॆ कॊट्टुबिडु. इदे सनातन धर्म.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1407,6 +1636,11 @@ _अगस्त्यने कहा—_ बलसूदन! आपने ज�
 "Indra said, 'O holy one, I did not remove thy stalks, led by cupidity! Indeed, I removed them from desire of hearing this conclave recite what the duties are that we should observe. It behoveth thee not to give way to anger!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “भगवन्! नानु लोभदिंद निन्न कमलवन्नु अपहरिसलिल्ल. निम्मॆल्लर धर्मवाक्यगळन्नु केळुव आसॆयिंदले अदन्नु माडिदॆनु. आदुदरिंद नन्न मेलॆ कुपितरागबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मया भगवल्लोँभाद्धृतं पुष्करमद्य वै।  
@@ -1438,6 +1672,11 @@ _इन्द्र बोले—_ भगवन्! मैंने लोभ�
 Duties are the foremost of Srutis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानिंदु निम्मॆल्लर मुखदिंद नित्यवू, अविकारियू, अनामयवू आद मत्तु संसारसागरवन्नु दाटलु सेतुवॆयंतिरुव ऋषिप्रणीत श्रुतिय श्रेष्ठतॆयन्नु सारिहेळुव धर्मवाक्यगळन्नु केळिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मश्रुतिसमुत्कर्षो धर्मसेतुरनामयः ।  
@@ -1457,6 +1696,11 @@ Duties are the foremost of Srutis.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मुनिसत्तम! भगवन्! विद्वन्! निन्न ई कमलवन्नु तॆगॆदुकॊळ्ळबेकु. अनिंदित! नन्न ई अतिक्रमवन्नु क्षमिसबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1483,6 +1727,11 @@ Duties are the foremost of Srutis.
 Duties constitute the eternal path (for crossing the sea of the world)!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महेंद्रनु हीगॆ हेळलु अत्यंत कोपगॊंडिद्द तपस्वी धीमान् अगस्त्य मुनियु प्रसन्ननागि कमलवन्नु स्वीकरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स महेन्द्रेण तपस्वी कोपनो भृशम्।  
@@ -1502,6 +1751,11 @@ Duties constitute the eternal path (for crossing the sea of the world)!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवरॆल्लरू अरण्यमार्गदल्लि होगुत्ता मत्तॆ तीर्थयात्रॆयल्लि तॊडगिदरु. पुण्यतीर्थगळल्लि स्नानमाडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1532,6 +1786,11 @@ I have listened to this discourse of the Rishis (on duties) that is eternal and 
 "Bhishma continued, 'Thus addressed by the chief of the deities, the ascetic, viz., Agastya, who had been very angry, took back his stalks. Endued with great intelligence, the Rishi became cheerful. After this, those denizens of the woods proceeded to diverse other sacred waters. Indeed, repairing to those sacred waters they performed their ablutions everywhere. The man who reads this narrative with close attention on every Parva day, will not have to become the progenitor of an ignorant and wicked son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पर्वपर्वगळल्लि ई आख्यानवन्नु एकाग्रचित्तनागि पठिसुववनिगॆ मूर्खमगनु हुट्टुवुदिल्ल मत्तु अवनु यारिंदलू तिरस्कृतनागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आख्यानं य इदं युक्तः पठेत् पर्वणि पर्वणि।  
@@ -1555,6 +1814,11 @@ I have listened to this discourse of the Rishis (on duties) that is eternal and 
 <details><summary>Ganguli</summary>
 
 He will never be destitute of learning. No calamity will ever touch him. He will, besides, be free from every kind of sorrow. Decrepitude and decay will never be his. Freed from stains and evil of every kind, and endued with merit, he is sure to attain to Heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याव विधद आपत्तू, मुप्पू मत्तु रजोगुणवू अवनन्नु मुट्टुवुदिल्ल. रजोगुणदिंद विमुक्तनागि श्रेयस्सन्नु पडॆदु मरणानंतर स्वर्गवन्नु पडॆदुकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1584,6 +1848,11 @@ He who studies this Sastra observed by the Rishis, is sure, O prince of men, to 
 [^g13_13_94_32_n1]: This discourse on duties delivered by the Rishis is called a Sastra. Literally, anything that governs men, i.e., regulates their behaviour, is called a Sastra. As such, the enumeration of duties occurring in this Lesson, although it has been made by a reference to their breaches, is therefore, a Sastra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरोत्तम!  ऋषिगळु रचिसिद ई शास्त्रवन्नु अध्ययनमाडुववनु अविनाशी ब्रह्मलोकवन्नु हॊंदुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्च शास्त्रमधीयीत ऋषिभिः परिपालितम्।  
@@ -1593,6 +1862,11 @@ He who studies this Sastra observed by the Rishis, is sure, O prince of men, to 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरश्रेष्ठ! जो ऋषियोंद्वारा सुरक्षित इस शास्त्रका अध्ययन करता है, वह अविनाशी ब्रह्मधामको प्राप्त होता है॥५४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि शपथविधि ऎन्नुव तॊंभत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "156 दुर्योधनके द्वारा भीष्
 
 दुर्योधनके द्वारा भीष्मजीका प्रधान सेनापतिके पदपर अभिषेक और कुरुक्षेत्रमें पहुँचकर शिविर-निर्माण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुर्योधननु भीष्मनिगॆ तन्न सेनापतियागॆंदु केळिकॊळ्ळुवुदु (1-16). ऎरडु नियमगळन्ननुसरिसि सेनाधिपत्यवन्नु नडॆसुत्तेनॆंदु - पांडवरन्नु कॊल्ललु मनस्सिल्लदिद्दरू प्रतिदिन हत्तु साविर योधरन्नु संहरिसुत्तेनॆंदु मत्तु “कर्णनु मॊदलु युद्धमाडुत्तानॆ अथवा नानु” ऎंदु भीष्मनु नुडिदुदु (17-24). भीष्मनु जीविसिरुववरॆगॆ तानु युद्धमाडुवुदिल्लवॆंदु कर्णनु हेळलु दुर्योधननु भीष्मनिगॆ सेनापत्यवन्नित्तुदु (25-35).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "156 दुर्योधनके द्वारा भीष्
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, Dhritarashtra's son, accompanied by all the kings, then addressed Bhishma, son of Santanu, and with joined hands said these words, 'Without a commander, even a mighty army is routed in battle like a swarm of ants.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग धृतराष्ट्रजनु सर्व महीपालरॊंदिगॆ अंजलीबद्धनागि शांतनव भीष्मनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 The intelligence of two persons can never agree.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“सेनाप्रणेतारनिल्लदे युद्धवन्नु ऎदुरिसुव अतिदॊड्ड सेनॆयू कूडा इरुवॆगळ गुंपिनंतॆ नाशगॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋते सेनाप्रणेतारं पृतना सुमहत्यपि।  
@@ -83,6 +98,11 @@ The intelligence of two persons can never agree.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धिवंतराद इब्बर बुद्धिगळु ऎंदू ऒप्पंददल्लिरुवुदिल्ल. तम्म तम्म शौर्यक्कागि परस्पररॊंदिगॆ स्पर्धिसुत्तिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +127,11 @@ The intelligence of two persons can never agree.
 <details><summary>Ganguli</summary>
 
 Different commanders, again, are jealous of one another as regards their prowess.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञ! कुशगळ गुच्छगळन्ने ध्वजगळन्नागिसिकॊंडु ब्राह्मणरु अमितोजस हैहयरन्नु ऎदुरिसिद्दरॆंदु केळिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -140,6 +165,11 @@ Different commanders, again, are jealous of one another as regards their prowess
 O thou of great wisdom, it is heard (by us) that (once on a time) the Brahmanas, raising a standard of Kusa grass, encountered in battle the Kshatriyas of the Haihaya clan endued with immeasurable energy. O grandsire, the Vaisyas and the Sudras followed the Brahmanas, so that all the three orders were on one side, while those bulls among the Kshatriyas were alone on the other.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पितामह! आग अवरन्नु वैश्यरु मत्तु शूद्ररू कूड अनुसरिसिद्दरु. मूरु वर्णदवरू ऒंदागिरलु क्षत्रियर्षभरु ऒब्बरे ऒंदु कडॆ इद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानभ्ययुस्तदा वैश्याः शूद्राश्चैव पितामह।  
@@ -163,6 +193,11 @@ O thou of great wisdom, it is heard (by us) that (once on a time) the Brahmanas,
 <details><summary>Ganguli</summary>
 
 In the battles, however, that ensued, the three orders repeatedly broke, while the Kshatriyas, though alone, vanquished large army that was opposed to them. Then those best of Brahmanas enquired of the Kshatriyas themselves (as to the cause of this).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धमाडुवाग आ मूरु वर्णदवरल्लि पुनः पुनः ऒडकुंटागुत्तित्तु.  आदरॆ क्षत्रियरु ऒब्बरे आगिद्दरू आ महा बलवन्नु जयिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -190,6 +225,11 @@ In the battles, however, that ensued, the three orders repeatedly broke, while t
 O grandsire, those that were virtuous among the Kshatriyas returned the true answer to the enquirers, saying, 'In battle we obey the orders of one person endued with great intelligence, while ye are disunited from one another and act according to your individual understanding.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पितामह! आग द्विजसत्तमरु क्षत्रियरन्नु केळिदरु. अवरल्लिये धर्मज्ञरागिद्दवरु सत्यवन्नु हेळिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते क्षत्रियानेव पप्रच्छुर्द्विजसत्तमाः ।  
@@ -213,6 +253,11 @@ O grandsire, those that were virtuous among the Kshatriyas returned the true ans
 <details><summary>Ganguli</summary>
 
 The Brahmanas then appointed one amongst themselves as their commander, who was brave and conversant with the ways of policy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“रणदल्लि नावु ऒब्बने महाबुद्धिमतनन्नु केळुत्तेवॆ. आदरॆ नीवु प्रतियॊब्बरू तम्मदे बुद्धियंतॆ नडॆदुकॊळ्ळुत्तीरि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -240,6 +285,11 @@ The Brahmanas then appointed one amongst themselves as their commander, who was 
 And they then succeeded in vanquishing the Kshatriyas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग ब्राह्मणरु शूरनाद न्यायगळल्लि कुशलनाद ऒब्ब द्विजनन्नु सेनापतियन्नागि माडिदरु. आग अवरु क्षत्रियरन्नु गॆद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते ब्राह्मणाश्चक्रुरेकं सेनापतिं द्विजम्।  
@@ -265,6 +315,11 @@ And they then succeeded in vanquishing the Kshatriyas.
 Thus people always conquer their foes in battle who appoint a skilled, brave, and sinless commander, observing the good of the forces under him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ कुशलनू, शूरनू, हितस्थितनू, अकल्मषनू आदवनन्नु सेनापतियन्नागि माडि रणदल्लि रिपुगळन्नु गॆल्लुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ये कुशलं शूरं हितेप्सितमकल्मषम्।  
@@ -288,6 +343,11 @@ Thus people always conquer their foes in battle who appoint a skilled, brave, an
 <details><summary>Ganguli</summary>
 
 As regards thee, thou art equal to Usanas himself, and always seekest my good. Incapable of being slain, thou art, again devoted to virtue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उशनसन समनागिरुव, सदा नन्न हितैषियागिरुव, संहारगॊळिसलागद, धर्मदल्लि नॆलॆसिरुव नीनु नम्म सेनापतियागु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -320,6 +380,11 @@ As regards thee, thou art equal to Usanas himself, and always seekest my good. I
 <details><summary>Ganguli</summary>
 
 Be thou, therefore, our commander. Like the sun among all luminaries, like the moon unto all delicious herbs, like Kuvera among the Yakshas, like Vasava among the gods, like Meru among mountains, Suparna among the birds, Kumara among the gods, Havyavaha among Vasus, thou art amongst ourselves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदित्यरिगॆ सूर्यनंतॆ, औषधगळिगॆ चंद्रनंतॆ, यक्षरिगॆ कुबेरनंतॆ, मरुतरिगॆ वासवनंतॆ, पर्वतगळिगॆ मेरुवंतॆ, पक्षिगळिगॆ गरुडनंतॆ, भूतगळिगॆ कुमारनंतॆ, वसुगळिगॆ अग्नियंतॆ नीनु नमगॆ. शक्रनिंद रक्षिसल्पट्ट दिवौकसरंतॆ नावू कूड निन्न रक्षणॆयल्लि खंडितवागि त्रिदशरिगॆ कूड अनाधृषरागुत्तेवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -385,6 +450,11 @@ Like the gods protected by Sakra, ourselves, protected by thee, will assuredly b
 Like Agni's son (Kumara) at the head of the gods, march thou at our head, and let us follow thee like calves following the lead of a mighty bull.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पावकियु देवतॆगळन्नु हेगो हागॆ नीनु नम्मन्नु मुंदिद्दुकॊंडु नडॆसु. वृषभनन्नु करुगळु हेगो हागॆ निन्नन्नु नावु हिंबालिसुत्तेवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रयातु नो भवानग्रे देवानामिव पावकिः।  
@@ -420,6 +490,11 @@ Like Agni's son (Kumara) at the head of the gods, march thou at our head, and le
 "Bhishma said, 'O mighty-armed one, it is even so, 'O Bharata, as thou sayest. But the Pandavas are as dear to me as ye yourselves.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “महाबाहो! भारत! नीनु हेळिदंतॆये आगलि. आदरॆ ननगॆ नीनु हेगो हागॆ पांडवरू कूड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतन्महाबाहो यथा वदसि भारत।  
@@ -443,6 +518,11 @@ _भीष्मने कहा—_ भारत! तुम जैसा कह
 <details><summary>Ganguli</summary>
 
 Therefore, O king, I should certainly seek their good as well, although I shall certainly fight for thee, having given thee a pledge (before) to that effect.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु अवर श्रेयस्सन्नू बयसुत्तेनॆ. नराधिप! आदरॆ निनगोस्कर होराडुत्तेनॆंदु मातुकॊडुत्तेनॆ. ऒप्पंददंतॆ माडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -470,6 +550,11 @@ Therefore, O king, I should certainly seek their good as well, although I shall 
 I do not see the warrior on earth that is equal to me, except that tiger among men, Dhananjaya, the son of Kunti. Endued with great intelligence, he is conversant with innumerable celestial weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ नरव्याघ्र कुंतीपुत्र धनंजयनन्नु बिट्टु ई भुवियल्लि नन्न समाननाद बेरॆ याव योद्धारनन्नू नानु कंडिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तु पश्यामि योद्धारमात्मनः सदृशं भुवि।  
@@ -493,6 +578,11 @@ I do not see the warrior on earth that is equal to me, except that tiger among m
 <details><summary>Ganguli</summary>
 
 That son of Pandu, however, will never fight with me openly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महाबाहुविगॆ ऎल्ल दिव्यास्त्रगळू तिळिदिवॆ. आदरॆ आ पांडवनु नन्नॊडनॆ मुक्तवागि युद्धमाडलु हिंजरियुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -525,6 +615,11 @@ That son of Pandu, however, will never fight with me openly.
 With the power of my weapons, I can, in a trice, destroy this universe consisting of gods, Asuras, Rakshasas, and human beings. The sons of Pandu, however, O king, are incapable of being exterminated by me. I shall, therefore, slay every day ten thousand warriors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न शस्त्रबलदिंदले ई ससुरासुरराक्षसरॊंदिगॆ ई जगत्तन्नु ऒंदे क्षणदल्लि निर्मनुष्यरन्नागिसबल्लॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं चैव क्षणेनैव निर्मनुष्यमिदं जगत्।  
@@ -546,6 +641,13 @@ With the power of my weapons, I can, in a trice, destroy this universe consistin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! आदरॆ पांडुविन पुत्ररन्नु नाशगॊळिसलु ननगॆ उत्साहविल्ल. आदुदरिंद प्रतिदिनवू नानु हत्तुसाविर योधरन्नु संहरिसुत्तेनॆ.
+
+कुरुनंदन! अवरु नन्नन्नु मॊदलु कॊल्लदे इद्दरॆ नानु अवर सेनॆयन्नु हीगॆ संहरिसुवुदन्नु मुंदुवरिसिकॊंडे इरुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -579,6 +681,11 @@ With the power of my weapons, I can, in a trice, destroy this universe consistin
 If, indeed, they do not slay me in battle first, I will continue to slaughter their forces thus. There is another understanding on which I may willingly become the commander of thy forces. It behoveth thee to listen to that. O lord of earth, either Karna should fight first, or I will fight first.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नानु स्वयं निन्न सेनापतियागबेकादरॆ नानु बयसुव इन्नॊंदु ऒप्पंदद विषयविदॆ. अदन्नू नीनु केळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सेनापतिस्त्वहं राजन् समये नापरेण ते।  
@@ -602,6 +709,11 @@ If, indeed, they do not slay me in battle first, I will continue to slaughter th
 <details><summary>Ganguli</summary>
 
 The Suta's son always boasts of his prowess in battle, comparing it with mine.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! कर्णनु मॊदलु युद्धमाडुत्तानॆ अथवा नानु. सूतपुत्रनु सदा रणदल्लि नन्नॊंदिगॆ स्पर्धिसुत्तिरुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -632,6 +744,11 @@ The Suta's son always boasts of his prowess in battle, comparing it with mine.'
 <details><summary>Ganguli</summary>
 
 "Karna said, 'As long as Ganga's son liveth, O king, I shall never fight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “राजन्! गांगेयनु जीविसिरुववरॆगॆ नानु युद्धमाडुवुदिल्ल. भीष्मनु हतनाद नंतरवे गांडीवधन्वियॊंदिगॆ युद्धमाडुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -666,6 +783,11 @@ After Bhishma is slain, I shall fight with the wielder of Gandiva.'
 "Vaisampayana continued, 'After this, Dhritarashtra's son duly made Bhishma the commander of his force, distributing large presents. And after, his installation in the command, he blazed forth with beauty. And at the king's behest, musicians cheerfully played upon drums and blew conchs by hundreds and thousands. And numerous leonine roars were sent forth and all the animals in the camp uttered their cries together.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग धृतराष्ट्रात्मजनु भूरिदक्षिण भीष्मनन्नु सेनापतियन्नागि माडिदनु. अभिषेकिसिसल्पट्ट भीष्मनु मिंचिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सेनापतिं चक्रे विधिवद् भूरिदक्षिणम्।  
@@ -691,6 +813,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And although the sky was cloudless, a bloody shower fell and made the ground miry.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजशासनदंतॆ नूरारु भेरी-शंखगळु निनादितगॊंडवु, वाद्यगाररु संतोषदिंद वाद्यगळन्नु नुडिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भेरीश्च शङ्खांश्च शतशोऽथ सहस्रशः।  
@@ -710,6 +837,11 @@ And although the sky was cloudless, a bloody shower fell and made the ground mir
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सिंहनादगळु मत्तु विविध वाहनगळ निस्वनगळू केळिबंदवु. आकाशवु तिळियागिद्दरू रक्तद मळॆसुरिदु कॆसरुमाडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -734,6 +866,11 @@ And although the sky was cloudless, a bloody shower fell and made the ground mir
 <details><summary>Ganguli</summary>
 
 And fierce whirl-winds, and earthquakes, and roars of elephants, occurring, depressed the hearts of all the warriors. Incorporeal voices and flashes of meteoric falls were heard and seen in the welkin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुंटरगाळिगळु, भूकंप मत्तु आनॆगळ घींकारगळु ऎल्ल योधर मनस्सुगळन्नु बीळिसिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -766,6 +903,11 @@ And fierce whirl-winds, and earthquakes, and roars of elephants, occurring, depr
 And jackals, howling fiercely, foreboded great calamity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आकाशदिंद अशरीरवाणिगळु केळिसिदवु. दिवदल्लि उल्कॆगळु बॆळगिदवु. नरिगळु भयदिंद कूगि बरलिरुव घोर घटनॆगळन्नु सूचिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाचश्चाप्यशरीरिण्यो दिवश्चोल्काः प्रपेदिरे ।  
@@ -789,6 +931,11 @@ And jackals, howling fiercely, foreboded great calamity.
 <details><summary>Ganguli</summary>
 
 And, O monarch, these and a hundred other kinds of fierce portents made their appearance when the king installed Ganga's son in the command of his troops.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! राजनु गांगेयनन्नु सेनापतियन्नागि अभिषेकिसिदाग इवु मत्तु इन्नू इतर नूरारु उग्ररूपि शकुनगळुंटादवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -825,6 +972,11 @@ And, O monarch, these and a hundred other kinds of fierce portents made their ap
 And after making Bhishma--that grinder of hostile hosts--his general, and having also caused by abundant gifts of kine and gold to the Brahmanas to pronounce benedictions on him, and glorified by those benedictions, and surrounded by his troops, and with Ganga's son in the van, and accompanied by his brothers, Duryodhana marched to Kurukshetra with his large host.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवनु परबलार्दन भीष्मनन्नु सेनापतियन्नागि माडि, गोवु, नाण्य मॊदलाद दक्षिणॆगळन्नित्तु द्विजश्रेष्ठरिंद आशीर्वचनगळन्नु हेळिसि, जयद कळॆयन्नु हॆच्चिसिकॊळ्ळुत्ता, सैनिकरिंद सुत्तुवरॆयल्पट्टु, नदिय मगनन्नु मुंदिरिसिकॊंडु, सहोदररॊंदिगॆ महा कुरुक्षेत्रक्कॆ हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सेनापतिं कृत्वा भीष्मं परबलार्दनम्।  
@@ -853,6 +1005,11 @@ And after making Bhishma--that grinder of hostile hosts--his general, and having
 And the Kuru king, going over the plain with Karna in his company, caused his camp to be measured out on a level part, O monarch, of that plain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनॊंदिगॆ कुरुक्षेत्रक्कॆ सुत्तुहाकि नराधिप कौरवनु सम प्रदेशदल्लि शिबिरवन्नु अळॆयिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिक्रम्य कुरुक्षेत्रं कर्णेन सह कौरवः।  
@@ -878,6 +1035,11 @@ And the Kuru king, going over the plain with Karna in his company, caused his ca
 And the camp, pitched on a delightful and fertile spot abounding with grass and fuel, shone like Hastinapura itself.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मधुरवाद विपुल प्रदेशदल्लि शिबिरगळन्नु निर्मिसलायितु. अदु हस्तिनापुरदष्टे सुंदरवागि तोरुत्तित्तु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मधुरानूषरे देशे प्रभूतयवसेन्धने ।  
@@ -887,6 +1049,11 @@ And the camp, pitched on a delightful and fertile spot abounding with grass and 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ऊसररहित मनोहर प्रदेशमें जहाँ घास और ईंधनकी बहुतायत थी, दुर्योधनकी सेनाका शिविर हस्तिनापुरकी भाँति सुशोभित होने लगा॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भीष्माभिषेचन पर्वदल्लि भीष्मसैनापत्यदल्लि नूराऐवत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

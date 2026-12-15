@@ -14,6 +14,11 @@ title_full = "084 शकुनिपुत्रकी पराजय"
 
 शकुनिपुत्रकी पराजय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शकुनिय मगनु अर्जुननॊंदिगॆ युद्धमाडिदुदु (1-18). सेनॆयु पराजयगॊळ्ळलु शकुनिय पत्नियु शरणागतळागि बंदुदु (19-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "084 शकुनिपुत्रकी पराजय"
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'The heroic son of Sakuni, who was a mighty car-warrior among the Gandharas, accompanied by a large force, proceeded against the Kuru hero of curly hair. That force was properly equipt with elephants and horses and cars, and was adorned with many flags and banners.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “शकुनिय मग, गांधारर वीर महारथनु पताक-ध्वज-मालॆगळिंद अलंकृतगॊंड आनॆ-कुदुरॆ-रथगळिंद परिपूर्णवाद महा सेनॆयॊंदिगॆ गुडाकेश अर्जुननॊडनॆ युद्धक्कॆ हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Unable to bear and, therefore, burning to avenge, the slaughter of their king Sakuni, those warriors, armed with bows, rushed together at Partha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपति शकुनिय वधॆयन्नु सहिसिकॊळ्ळलारदे आ योधरु धनुस्सुगळन्नु हिडिदुकॊंडु ऒंदागि पार्थनन्नु आक्रमणिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हस्त्यश्वरथयुक्तेन पताकाध्वजमालिना ।  
@@ -102,6 +117,11 @@ Unable to bear and, therefore, burning to avenge, the slaughter of their king Sa
 <details><summary>Ganguli</summary>
 
 The unvanquished Vibhatsu of righteous soul addressed them peacefully, but they were unwilling to accept the beneficial words of Yudhishthira (through Arjuna).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मात्म अपराजित बीभत्सुवु अवरिगॆ युधिष्ठिरन संदेशवन्नु तिळिसिदनु. आदरॆ अदन्नु अवरु स्वीकरिसलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -135,6 +155,11 @@ The unvanquished Vibhatsu of righteous soul addressed them peacefully, but they 
 Though forbidden by Partha with sweet words, they still gave themselves up to wrath and surrounded the sacrificial steed. At this, the son of Pandu became filled with wrath.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थनु सांत्वपूर्वकवागि अवरन्नु तडॆदरू कुपितराद अवरु कुदुरॆयन्नु सुत्तुवरॆदरु. आग पांडवनु अत्यंत क्रोधितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वार्यमाणाऽपि पार्थेन सान्त्वपूर्वममर्षिताः ॥ ४ ॥  
@@ -166,6 +191,11 @@ Though forbidden by Partha with sweet words, they still gave themselves up to wr
 Then Arjuna, carelessly shooting from Gandiva many shafts with razor-like heads that blazed with splendour, cut off the heads of many Gandhara warriors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव अर्जुननु हॆच्चिन प्रयत्नपडदे गांडीवदिंद प्रयोगिसल्पट्ट उरियुत्तिरुव क्षुरगळिंद अवर शिरगळन्नु कत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शिरांसि दीप्ताग्रैस्तेषां चिच्छेद पाण्डवः ॥ ५ ॥  
@@ -191,6 +221,11 @@ Then Arjuna, carelessly shooting from Gandiva many shafts with razor-like heads 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थनिंद वधिसल्पडुत्तिद्द अवरु शरगळिंद अत्यंत गायगॊंडु गाबरियिंद कुदुरॆयन्नु अल्लिये बिट्टु पलायनगैदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -221,6 +256,11 @@ Then Arjuna, carelessly shooting from Gandiva many shafts with razor-like heads 
 <details><summary>Ganguli</summary>
 
 While thus slaughtered by Partha, the Gandharas, O king, exceedingly afflicted, set free the horse, moved by fear and desisted from battle. Resisted, however, by those Gandhara combatants who still surrounded him on every side, the son of Pandu, possessed of great energy, felled the heads of many, previously naming those whom he thus despatched.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गांधाररु प्रहरिसुत्तिद्दरू पांडवर्षभ तेजस्वी अर्जुननु अवरन्नु करॆ करॆदु शिरगळन्नु कॆरगुरुळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -256,6 +296,11 @@ When the Gandhara warriors were thus being slain all around him in battle, the r
 Unto the Gandhara king who was fighting with him, impelled by Kshatriya duty, Arjuna said, 'I do not intend to slay the kings who fight with me, in consequence of the commands of Yudhishthira.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ऎल्ल कडॆगळल्लि गांधाररु वधिसल्पडुत्तिरलु शुकुनिय मग राजनु पांडवनन्नु आक्रमणिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वध्यमानेषु तेष्वाजौ गान्धारेषु समन्ततः ॥ ८ ॥  
@@ -286,6 +331,11 @@ Unto the Gandhara king who was fighting with him, impelled by Kshatriya duty, Ar
 <details><summary>Ganguli</summary>
 
 Cease, O hero, to fight with me. Do not court defeat.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षत्रधर्मदल्लि निरतनागिद्दु युद्धमाडुत्तिद्द राजनिगॆ पार्थनु हेळिदनु: “राजशासनदंतॆ नानु राजरन्नु वधिसुवुदिल्ल! वीर! निन्न युद्धवन्नु निल्लिसु! इंदु नीनु पराजयगॊळ्ळुवॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -322,6 +372,11 @@ Cease, O hero, to fight with me. Do not court defeat.'
 Thus addressed the son of Sakuni, stupefied by folly, disregarded that advice and covered with many swift arrows the Kuru hero who resembled Sakra himself in the feats he accomplished in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अज्ञानदिंद मोहितनागिद्द शकुनिय मगनु ई मातन्नु अनादरिसि, कर्मगळल्लि शक्रन समनाद अर्जुननन्नु सायकगळिंद मुसुकिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तस्तदनादृत्य वाक्यमज्ञानमोहितः ।  
@@ -345,6 +400,11 @@ Thus addressed the son of Sakuni, stupefied by folly, disregarded that advice an
 <details><summary>Ganguli</summary>
 
 Then Partha, with a crescent-shaped arrow, cut off the head-gear of his foe. Of immeasurable soul, he also caused that head-gear to be borne along a great distance like the head of Jayadratha (after he had cut it off in the battle of Kurukshetra).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गाभरिगॊळ्ळदे पार्थनु अर्धचंद्रद पत्रियिंद जयद्रथन शिरवन्नु हेगो हागॆ अवन शिरस्त्राणवन्नु अपहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -372,6 +432,11 @@ Then Partha, with a crescent-shaped arrow, cut off the head-gear of his foe. Of 
 Beholding this feat, all the Gandhara warriors became filled with wonder. That Arjuna voluntarily spared their king was well understood by them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु नोडि गांधाररु ऎल्लरू विस्मयगॊंडरु. उद्देशपूर्वकवागिये अवनु राजनन्नु कॊल्ललिल्लवॆंदु अर्थमाडिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्वा विस्मयं जग्मुर्गान्धाराः सर्व एव ते।  
@@ -395,6 +460,11 @@ Beholding this feat, all the Gandhara warriors became filled with wonder. That A
 <details><summary>Ganguli</summary>
 
 The prince of the Gandharas then began to fly away from the field, accompanied by all his warriors who resembled a flock of frightened deer. The Gandharas, through fear, lost their senses and wandered over the field, unable to escape. Arjuna, with his broad-headed shafts, cut off the heads of many. Many there were who lost their arms in consequence of Arjuna's arrows, but so stupefied were they with fear that they were not aware of the loss of that limb. Verity, the Gandhara army was exceedingly afflicted with those large shafts which Partha sped from Gandiva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गांधारराजन पुत्रनादरो अवकाशवन्नु हुडुकुत्तिद्दनु. सिंहवन्नु कंडु बॆदरिद क्षुद्र मृगगळंतॆ अनेकरु पलायनगैयुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -423,6 +493,11 @@ The prince of the Gandharas then began to fly away from the field, accompanied b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कूडले पार्थनु सन्नतपर्व भल्लगळिंद ओडिहोगुत्तिद्दवर शिरस्सुगळन्नु कत्तरिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तु तरसा पार्थस्तत्रैव परिधावताम्।  
@@ -446,6 +521,11 @@ The prince of the Gandharas then began to fly away from the field, accompanied b
 <details><summary>Ganguli</summary>
 
 That army, which then consisted of frightened men and elephants and horses, which lost many warriors and animals, and which had been reduced to a rabble and put to rout, began to wander and wheel about the field repeatedly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थनु गांडीवदिंद प्रयोगिसिद शरगळिंद भुजगळु तुंडागिद्दुदू अवरिगॆ स्वल्प समय तिळियुत्तले इरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -479,6 +559,11 @@ That army, which then consisted of frightened men and elephants and horses, whic
 Among those foes who were thus being slaughtered none could be seen standing in front of the Kuru hero famed for foremost of feats.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भ्रांतिगॊंड पदातिगळु, आनॆगळु मत्तु कुदुरॆगळ आ बलवु पलायनमाडुत्तित्तु मत्तु हतवागदे उळिदवरु पुनः पुनः संघटितरागि हिंदिरुगि आक्रमणिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्भ्रान्तनरनागाश्वमपतद् विद्रुतं बलम् ।  
@@ -510,6 +595,11 @@ Among those foes who were thus being slaughtered none could be seen standing in 
 No one could be seen who was able to bear the prowess of Dhananjaya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ महाशरगळिंद शत्रुगळु कॆळगुरुळुत्तिद्दुदरिंद आ अग्र्यकर्मि वीर अर्जुनन मुंदॆ अवर्यारू हॆच्चुहॊत्तु काणिसिकॊळ्ळलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाभ्यदृश्यन्त वीरस्य केचिदग्रेऽग्र्यकर्मणः ।  
@@ -533,6 +623,11 @@ No one could be seen who was able to bear the prowess of Dhananjaya.
 <details><summary>Ganguli</summary>
 
 Then the mother of the ruler of the Gandharas, filled with fear, and with all the aged ministers of state, came out of her city, bearing an excellent Arghya for Arjuna. She forbade her brave son of steady heart from fighting any longer, and gratified Jishnu who was never fatigued with toil. The puissant Vibhatsu worshipped her and became inclined to show kindness towards the Gandharas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग गांधारराजन जननियु भीतळागि मंत्रिगळन्नू वृद्धरन्नू मुंदिट्टुकॊंडु, उत्तम अर्घ्यवन्नु तॆगॆदुकॊंडु नगरिंद हॊरबंदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -560,6 +655,11 @@ Then the mother of the ruler of the Gandharas, filled with fear, and with all th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अव्यग्रळागिद्द अवळु युद्धदुर्मद मगनन्नु तडॆदळु मत्तु अक्लिष्टकारि जिष्णुवन्नु प्रसन्नगॊळिसिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -592,6 +692,11 @@ Then the mother of the ruler of the Gandharas, filled with fear, and with all th
 Comforting the son of Sakuni, he said, 'Thou hast not, O mighty-armed hero, done what is agreeable to me by getting thy heart upon these measures of hostility.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळन्नु गौरविसि कौंतेयनु प्रसन्ननादनु मत्तु शकुनिय मगनन्नु संतैसुत्ता ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां पूजयित्वा बीभत्सुः प्रसादमकरोत् प्रभुः।  
@@ -615,6 +720,11 @@ Comforting the son of Sakuni, he said, 'Thou hast not, O mighty-armed hero, done
 <details><summary>Ganguli</summary>
 
 O slayer of heroes, thou art my brother, O sinless one.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“महाबाहो! अमित्रघ्न! अनघ! नन्नॊडनॆ युद्धमाडबेकॆंब निन्न ई बुद्धियु ननगॆ हिडिसलिल्ल. एकॆंदरॆ नीनु नन्न सोदरने आगिरुवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -642,6 +752,11 @@ O slayer of heroes, thou art my brother, O sinless one.
 Recollecting my mother Gandhari, and for the sake of Dhritarashtra also, I have not taken thy life. It is for this, O king, that thou livest still. Many of thy followers, however, have been slain by me. Let not such a thing happen again.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! मातॆ गांधारियन्नु स्मरिसिकॊंडु मत्तु धृतराष्ट्रन सलुवागि निन्न अनुयायिगळन्नु संहरिसिदरू निन्नन्नु जीवदिंद उळिसिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गान्धारीं मातरं स्मृत्वा धृतराष्ट्रकृतेन च।  
@@ -667,6 +782,11 @@ Recollecting my mother Gandhari, and for the sake of Dhritarashtra also, I have 
 Let hostilities cease. Let not thy understanding again go astray. Thou shouldst go to the Horse-sacrifice of our king which comes off on the day of full moon of the month of Chaitra.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नु मुंदॆ हीगॆ नडॆदुकॊळ्ळबेड! वैरवु इल्लिगे उपशमनगॊळ्ळलि! बरुव चैत्रदल्लागुव नृपन अश्वमेधक्कॆ बरबेकु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मैवं भूः शाम्यतां वैरं मा ते भूद् बुद्धिरीदृशी।  
@@ -676,6 +796,11 @@ Let hostilities cease. Let not thy understanding again go astray. Thou shouldst 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘अब हमलोगोंमें ऐसा बर्ताव नहीं होना चाहिये। आपसका वैर शान्त हो जाय। अब तुम कभी इस प्रकार हमलोगोंके विरुद्ध युद्ध ठाननेका विचार न करना। ‘आगामी चैत्रमासकी पूर्णिमाको महाराज युधिष्ठिरका अश्वमेध यज्ञ होनेवाला है। उसमें तुम अवश्य आना’॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अश्वानुसरणे शकुनिपुत्रपराजय ऎन्नुव ऎंभत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

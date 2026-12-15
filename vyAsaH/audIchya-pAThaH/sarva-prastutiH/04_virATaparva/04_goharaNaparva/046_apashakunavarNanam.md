@@ -14,6 +14,11 @@ title_full = "046 उत्तरके रथपर अर्जुनको �
 
 उत्तरके रथपर अर्जुनको ध्वजकी प्राप्ति, अर्जुनका शंखनाद और द्रोणाचार्यका कौरवोंसे उत्पात-सूचक अपशकुनोंका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननु महाशंखवन्नु ऊदुवुदु (1-7). शंखद महास्वनवन्नु केळि उत्तरनु नडुगलु, अर्जुननु अवनिगॆ आश्वासनॆयन्नित्तु इन्नॊम्मॆ शंखवन्नु मॊळगिसुवुदु (8-17). शंखध्वनियन्नु केळि कौरव सेनॆयल्लिद्द द्रोणनु अदु अर्जुनन शंखध्वनिये हौदु ऎंदू, कुरुसेनॆगॆ आपत्तन्नु सूचिसुव शकुनगळु काणिसिकॊळ्ळुत्तिवॆ ऎंदू, ऎल्लरू सावधानरागिरबेकॆंदू ऎच्चरिसुवुदु (18-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "046 उत्तरके रथपर अर्जुनको �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “बळिक धनंजयनु ऎल्ल आयुधगळन्नू तॆगॆदुकॊंडु, उत्तरनन्नु सारथियन्नागि माडिकॊंडु, शमीवृक्षक्कॆ प्रदक्षिणॆ हाकि हॊरटनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -57,6 +67,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Making Uttara his charioteer, and circumambulating the Sami tree, the son of Pandu set out taking all his weapons with him. And that mighty car-warrior set out with Uttara as the driver of his car, having taken down that banner with the lion's figure and deposited it at the foot of the Sami tree.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ रथदिंद महारथनु सिंहध्वजवन्नु तॆगॆदु शमीवृक्षद बुडदल्लिरिसि आ उत्तर सारथियु हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -89,6 +104,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And he hoisted on that car his own golden banner bearing the figure of an ape with a lion's tail, which was a celestial illusion contrived by Viswakarman himself. For, as soon, indeed, as he had thought of that gift of Agni, than the latter, knowing his wish, ordered those superhuman creatures (that usually sat there) to take their place in that banner. And furnished with a beautiful flag of handsome make, with quivers attached to it, and adored with gold, that excellent flag-staff of celestial beauty than quickly fell from the firmament on his car.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु सिंहदंतॆ बालवुळ्ळ, वानरन चिह्नॆय तन्न कांचन ध्वजवन्नु – विश्वकर्मनिंद निर्मितवाद दैवमायॆयन्नु – आ रथक्कॆ कट्टि अग्निय कृपॆयन्नु मनस्सिनल्लि नॆनॆदनु. अग्नियु अवन बयकॆयन्नु अरितु ध्वजदल्लि नॆलॆसुवंतॆ भूतगळन्नु प्रेरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -133,6 +153,11 @@ And he hoisted on that car his own golden banner bearing the figure of an ape wi
 And beholding that banner arrived on his car, the hero circumambulated it (respectively).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महारथ बीभत्सु, श्वेतवाहन कुंतीपुत्रनु पताकॆ मत्तु ऎत्तर पीठदिंद कूडिद सुंदर रथदल्लि कुळितनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सपताकं विचित्राङ्गं सोपासङ्गं महाबलम्।  
@@ -160,6 +185,11 @@ And beholding that banner arrived on his car, the hero circumambulated it (respe
 And then the ape-bannered Vibhatsu, the son of Kunti, called also Swetavahana, with fingers cased in leathern fences of the Iguana skin, and taking up his bow and arrows set out in a northernly direction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आमेलॆ आ कपिवरध्वजनु खड्गवन्नु सॊंटक्कॆ बिगिदु, कवचवन्नु धरिसि, बिल्लन्नु हिडिदु उत्तर दिक्किगॆ हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथं तमागतं दृष्ट्वा दक्षिणं प्राकरोत् तदा।  
@@ -181,6 +211,11 @@ And then the ape-bannered Vibhatsu, the son of Kunti, called also Swetavahana, w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ शत्रुनाशक बलशालियु भारि शब्धमाडुव, शत्रुगळिगॆ रोमांचनवन्नुंटुमाडुव महाशंखवन्नु बलवन्नॆल्ल बिट्टु ऊदिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -238,6 +273,11 @@ And that grinder of foes, possessed of great strength, then forcibly blew his la
 And at the sound of that conch, those steeds endued with swiftness dropped down on the ground on their knees.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ वेगगामि कुदुरॆगळु नॆलक्कॆ मॊणकालूरिदवु. उत्तरनू हॆदरि रथदल्लि कुळितुबिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते जवना धुर्या जानुभ्यामगमन्महीम्।  
@@ -266,6 +306,11 @@ And at the sound of that conch, those steeds endued with swiftness dropped down 
 <details><summary>Ganguli</summary>
 
 And Uttara also, greatly affrighted, sat down on the car. And thereupon the son of Kunti took the reins himself and raising the steeds, placed them in their proper positions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुंतीपुत्र अर्जुननु कुदुरॆगळन्नु ऎब्बिसि निल्लिसि कडिवाणगळन्नु ऎळॆदु उत्तरनन्नु तब्बिकॊंडु हीगॆ समाधानगॊळिसिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -303,6 +348,11 @@ And Uttara also, greatly affrighted, sat down on the car. And thereupon the son 
 And embracing Uttara, he encouraged him also, saying, 'Fear not, O foremost of princes, thou art, O chastiser of foes, a Kshatriya by birth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“श्रेष्ठ राजपुत्र! हॆदरबेड! शत्रुनाशक! नीनु क्षत्रिय. पुरुषश्रेष्ठ! वैरिगळ नडुवॆ नीनु हेगॆ ऎदॆगुंदुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा भैस्त्वं राजपुत्राग्र्य क्षत्रियोऽसि परंतप।  
@@ -329,6 +379,11 @@ _अर्जुनने कहा—_ शत्रुओंको संता
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शंखगळ शब्धवन्नू, भेरिगळ शब्धवन्नू, सेनाव्यूहगळ नडुवॆ निंत आनॆगळ गर्जनॆयन्नू नीनू बेकादष्टु केळिद्दीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +414,11 @@ Why, O tiger among men, dost thou become so dispirited in the midst of foes? Tho
 "Uttara said, 'Heard have I the blare of many a conch and many a trumpet and the roar of many an elephant stationed in the battle-array, but never have I heard before the blare of such conch. Nor have I ever seen a banner like this. Never before have I heard also the twang of a bow such as this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंतह नीनु इल्लि हॆदरिद सामान्य मनुष्यनंतॆ हेगॆ ई शंखद शब्धदिंद भीतिगॊंडु विषण्णनागिरुवॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वं कथमिहानेन शङ्खशब्देन भीषितः।  
@@ -384,6 +444,11 @@ Why, O tiger among men, dost thou become so dispirited in the midst of foes? Tho
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तरनु हेळिदनु: “शंखगळ शब्धवन्नू भेरिगळ शब्धवन्नू सेनाव्यूहगळ मध्यॆ निंतिरुव आनॆगळ गर्जनॆयन्नू नानु बेकादष्टु केळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुता मे शङ्खशब्दाश्च भेरीशब्दाश्च पुष्कलाः।  
@@ -403,6 +468,11 @@ _उत्तरने कहा—_ वीरवर! इसमें संद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ इंतह शंखशब्धवन्नु हिंदॆ नानॆंदू केळिरलिल्ल. इंतह ध्वजरूपवन्नु हिंदॆंदू नानु कंडिल्ल. इंतह बिल्लिन घोषवन्नु हिंदॆ नानु ऎल्लियू केळिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -425,6 +495,11 @@ _उत्तरने कहा—_ वीरवर! इसमें संद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई शंखद शब्धदिंदलू बिल्लिन ध्वनियिंदलू रथद घोषदिंदलू नन्न मनस्सु बहळ दिग्भ्रमॆगॊळ्ळुत्तिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -451,6 +526,11 @@ _उत्तरने कहा—_ वीरवर! इसमें संद�
 <details><summary>Ganguli</summary>
 
 Truly, sir, with the blare of this conch, the twang of this bow, the superhuman cries of the creatures stationed on this banner, and the battle of this car, my mind is greatly bewildered. My perception of the directions also is confused, and my heart is painfully afflicted.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न पालिगॆ दिक्कुगळॆल्ल गॊंदलगॊंडिवॆ; नन्न हृदय व्यथॆगॊंडिदॆ; बावुटदिंद मुच्चिहोगि दिक्कुगळॆल्ल ननगॆ काणुत्तिल्ल. गांडीवद शब्धदिंद नन्न किविगळु किवुडागिवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -511,6 +591,11 @@ My ears also have been deafened by the twang of the Gandiva! [^g4_4_46_2_n1]
 [^g4_4_46_2_n1]: The Roy Press edition adds here a line which looks very much like an interpolation.
 
 "Arjuna said, 'Firmly stand thou on the car, pressing thy feet on it, and tightly catch hold of the bridles, for I will blow the conch again.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “नीनु रथवन्नु ऒंदुकडॆ निल्लिसिकॊंडु पादगळन्नु ऊरिकॊंडु निंतु कडिवाणगळन्नु बलवागि हिडिदुको. नानु मत्तॆ शंखवन्नूदुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -582,6 +667,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And with the blare of the conch and the rattle of the car-wheels, and the twang of the Gandiva, the earth itself seemed to tremble.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आ शंखद शब्धदिंदलू रथचक्रद ध्वनियिंदलू गांडीवद घोषदिंदलू भूमियु नडुगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य शङ्खस्य शब्देन रथनेमिस्वनेन च।  
@@ -648,6 +738,11 @@ And beholding Uttara's fight, Dhananjaya began to comfort him again.'
 "Meanwhile, Drona said, 'From the rattle of the car, and from the manner in which the clouds have enveloped the sky and the earth itself trembles, this warrior can be none else than Savyasachin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु हेळिदनु: “रथनिर्घोषद रीति, शंखशब्धद रीति, भूकंपनद रीति इवुगळिंद हेळुवुदादरॆ इवनु अर्जुननल्लदे बेरॆयल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा रथस्य निर्घोषो यथा मेघ उदीर्यते।  
@@ -675,6 +770,11 @@ _द्रोणाचार्यने कहा—_ जैसी यह र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शस्त्रगळु हॊळॆयुत्तिल्ल; कुदुरॆगळु हर्षिसुत्तिल्ल; चॆन्नागि हॊत्तिसिद बॆंकियू ज्वलिसुत्तिल्ल. इदु ऒळ्ळॆयदल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -707,6 +807,11 @@ _द्रोणाचार्यने कहा—_ जैसी यह र�
 Our weapons do not shine, our steeds are dispirited, and our fires, though fed with fuel, do not blare up. All this is ominous. All our animals are setting up a frightful howl, gazing towards the sun. The crows are perching on our banners. All this is ominous. Yon vultures and kites on our right portend a great danger. That jackal also, running through our ranks, waileth dismally.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नम्म प्राणिगळॆल्ल सूर्यनिगॆ ऎदुरागि घोरवागि कूगिकॊळ्ळुत्तिवॆ. कागॆगळु ध्वजगळ मेलॆ कुळितुकॊळ्ळुत्तिवॆ. इदु ऒळ्ळॆयदल्ल. बलक्कॆ होगुत्तिरुव पक्षिगळु महाभयवन्नु सूचिसुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्यादित्यं च नः सर्वे मृगा घोरप्रवादिनः।  
@@ -731,6 +836,11 @@ Our weapons do not shine, our steeds are dispirited, and our fires, though fed w
 <details><summary>Ganguli</summary>
 
 Lo, it hath escaped unstruck. All this portends a heavy calamity. The bristles also of ye all are on their ends.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई नरियु सेनॆय नडुवॆ ऒरलुत्त ओडिहोगुत्तिदॆ. हॊडॆतक्कॆ सिक्कदे तप्पिसिकॊंडु ओडुत्तिरुव अदु महाभयवन्नु सूचिसुत्तिदॆ. निम्म रोमगळु निमिरि निंतिरुवुदन्नु काणुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -901,6 +1011,11 @@ Thou shalt have to repent upon beholding thy army afflicted by Partha's arrows. 
 All our warriors are of pale face, and almost deprived of their senses. Sending the kine ahead we should stand here, ready to strike, with all our warriors arrayed in order of battle."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निम्म सेनॆ इदागले पराभवगॊंडंतिदॆ. यारू युद्धमाडलु इच्छिसुत्तिल्ल. ऎल्ल योधर मुखगळू अतियागि बिळिचिकॊंडिवॆ; भ्रांतरंतॆ आगिद्दारॆ. गोवुगळन्नु मुंदॆ कळुहिसि, व्यूहवन्नु रचिसि आयुधसन्नद्दरागि निल्लोण.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विवर्णमुखभूयिष्ठाः सर्वे योधा विचेतसः।  
@@ -910,6 +1025,11 @@ All our warriors are of pale face, and almost deprived of their senses. Sending 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 समस्त सैनिकोंके मुखपर भारी उदासी छा गयी है। सब अचेत—हतोत्साह हो रहे हैं। अतः हम गौओंको हस्तिनापुरकी ओर भेजकर सेनाकी व्यूहरचना करके शत्रुपर प्रहार करनेके लिये उद्यत हो जायँ॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि उत्तरगोग्रहदल्लि औत्पातिकदल्लि नल्वत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

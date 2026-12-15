@@ -14,6 +14,11 @@ title_full = "020 द्रौपदीद्वारा भीमसेनस�
 
 द्रौपदीद्वारा भीमसेनसे अपना दुःख निवेदन करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रौपदियु भीमनल्लि तन्न दुःखक्कॆ कारणवन्नु हेळिकॊळ्ळुवुदु (1-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "020 द्रौपदीद्वारा भीमसेनस�
 <details><summary>Ganguli</summary>
 
 "Draupadi said, 'Alas, on account of that desperate gambler, I am now under Sudeshna's command, living in the palace in the guise of a Sairindhri.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “आ कॆट्ट जूजाळिय कारणदिंद नानु सैरंध्रिय वेषवन्नु धरिसि अरमनॆयल्लि इद्दुकॊंडु सुदेष्णॆय परिचारिकॆ माडुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _द्रौपदी कहती है—_ परंतप! तुम्ह�
 And, O chastiser of foes, behold the plight of poignant woe which I, a princess, am now in. I am living in expectation of the close of this stated period. The extreme of misery, therefore, is mine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परंतप! राजपुत्रियाद नन्न ई अतीव असुखवन्नु नोडु. आर्तळंतॆ दुःखवॆल्ल मुगियुव समयवन्नु कायुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विक्रियां पश्य मे तीव्रां राजपुत्र्याः परंतप।  
@@ -83,6 +98,11 @@ And, O chastiser of foes, behold the plight of poignant woe which I, a princess,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यर संपत्तु, साधनॆगळु, जय अपजयगळु अनित्य ऎंदु तिळिदु पतिगळ पुनरोदयवन्नु कायुत्तिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -135,6 +155,11 @@ Success of purpose, victory, and defeat, as regards mortals, are transitory.
 It is in this belief that I am living in expectation of the return of prosperity to my husbands. Prosperity and adversity revolve like a wheel. It is in this belief that I am living in expectation of the return of prosperity to my husbands. That cause which bringeth on victory, may bring defeat as well. I live in this hope. Why dost thou not, O Bhimasena, regard me as one dead?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषन जयक्कॆ यावुदु कारणवो अदे पराजयक्कू कारणवागुवुदॆंदु कायुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य एव हेतुर्भवति पुरुषस्य जयावहः।  
@@ -164,6 +189,11 @@ It is in this belief that I am living in expectation of the return of prosperity
 <details><summary>Ganguli</summary>
 
 I have heard that persons that give may beg: that they who slay may be slain; and that they who over-throw others may themselves be overthrown by foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दाननीडुववरु बेडुत्तारॆ. कॊल्लुववरु इतररिंद कॊल्लिसिकॊळ्ळुत्तारॆ. बीळिसुववरु इतररिंद बीळिसिकॊळ्ळुत्तारॆ ऎंदु नानु केळिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -202,6 +232,11 @@ I have heard that persons that give may beg: that they who slay may be slain; an
 Nothing is difficult for Destiny and none can over-ride Destiny.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दैवक्कॆ यावुदू अति भारवल्ल. दैववन्नु मीरुवंतिल्ल ऎंदु तिळिदु अदृष्टद पुनरागमनवन्नु कायुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न दैवस्यातिभारोऽस्ति न चैवास्यातिवर्तनम्।  
@@ -227,6 +262,11 @@ Nothing is difficult for Destiny and none can over-ride Destiny.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नीरु ऎल्लि निल्लुत्तित्तो अल्लिये मत्तॆ निल्लुत्तदॆ ऎंदु तिळिदु बदलावणॆयन्नु बयसुत्ता पुनरुदयवन्नु प्रतीक्षिसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थितं पूर्वं जलं यत्र पुनस्तत्रैव गच्छति।  
@@ -251,6 +291,11 @@ Nothing is difficult for Destiny and none can over-ride Destiny.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चॆन्नागि नडॆसिदरू यार उद्देशवु दैवदिंद विपत्तिगीडागुत्तदॆयो अंथवनु विवेकियागि मत्तॆ दैववॊदगुवंतॆ प्रयत्निसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +327,11 @@ Nothing is difficult for Destiny and none can over-ride Destiny.
 It is for this that I am awaiting the return of favourable fortune. As a tank once dried, is filled up once again, so hoping for a change for the better, I await the return of prosperity. When one's business that hath been well-provided for is seen to be frustrated, a truly wise person should never strive for bringing back good fortune. Plunged as I am an sorrow, asked or unasked by thee to explain the purpose of these words spoken by me, I shall tell thee everything.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुःखितॆयागि नानु हेळुव मातुगळ प्रयोजनवेनॆंदु नीनु केळु अथवा केळदिरु. नानु हेळुव ई मातिन उद्देशवन्नु निनगॆ तिळिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् तु मे वचनस्यास्य कथितस्य प्रयोजनम्।  
@@ -307,6 +357,11 @@ It is for this that I am awaiting the return of favourable fortune. As a tank on
 Queen of the sons of Pandu and daughter of Drupada, who else, save myself, would wish to live, having fallen into such a plight?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडुपुत्रर राणियागिद्दु द्रुपदन मगळागिद्दु ई अवस्थॆयन्नु पडॆदिरुव नन्नंथह इन्न्यारु तानॆ जीविसिरलु बयसुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महिषी पाण्डुपुत्राणां दुहिता द्रुपदस्य च।  
@@ -330,6 +385,11 @@ Queen of the sons of Pandu and daughter of Drupada, who else, save myself, would
 <details><summary>Ganguli</summary>
 
 O represser of foes, the misery, therefore, that hath overtaken me, hath really humiliated the entire Kuru race, the Panchalas, and the sons of Pandu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! भारत! ननगॊदगिद ई क्लेशवु ऎल्ल कुरुगळन्नू, पांचालरन्नू मत्तु पांडवरन्नू अपमानगॊळिसिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -368,6 +428,11 @@ O represser of foes, the misery, therefore, that hath overtaken me, hath really 
 Surrounded by numerous brothers and father-in-law and sons, what other woman having such cause for joy, save myself, would be afflicted with such woe?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परवीरहन्! बहुजन सोदररिंदलू, मावंदिरिंदलू, पुत्ररिंदलू परिवृतळागि संतोषदिंदिरबेकाद बेरॆ यारु ताने हीगॆ दुःखपडुत्ताळॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातृभिः श्वशुरैः पुत्रैर्बहुभिः परिवारिता।  
@@ -398,6 +463,11 @@ Surrounded by numerous brothers and father-in-law and sons, what other woman hav
 Surely, I must, in my childhood, have committed act highly offensive to Dhatri through whose displeasure, O bull of the Bharata race, I have been visited with such consequences. Mark, O son of Pandu, the pallour that hath come over my complexion which not even a life in the woods fraught as it was with extreme misery, could bring about.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! बालॆयागिद्दाग नानु निश्चयवागियू विधिगॆ अपराधमाडिद्दिरबेकु. अदर प्रसाददिंद ई दुरवस्थॆगीडागिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नूनं हि बालया धातुर्मया वै विप्रियं कृतम्।  
@@ -426,6 +496,11 @@ Surely, I must, in my childhood, have committed act highly offensive to Dhatri t
 <details><summary>Ganguli</summary>
 
 Thou, O Pritha's son, knowest what happiness, O Bhima, was formerly mine. Even, I, who was such have now sunk into servitude. Sorely distressed, I can find no rest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! नन्न बण्णवु हेगागिदॆयॆंबुदन्नु नोडु. अंदु अल्लि परम दुःखदल्लियू हीगागिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -462,6 +537,13 @@ That the mighty-armed and terrible bowman, Dhananjaya the son of Pritha, should 
 Alas, she who hath you all, that resemble Indra himself to attend to her comforts--even she, so chaste and exalted, hath now to attend to the comforts of others, that are to her far inferior in rank. Behold, O Pandava, my plight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीम! पार्थ! हिंदिन नन्न सुखवन्नु नीनॊब्बने बल्लॆ. अंतह नानु दासियागिद्देनॆ. अवशळाद ननगॆ शांति ऎन्नुवुदे सिगुत्तिल्ल.
+
+भीमधन्वि महाबाहु पार्थ धनंजयनु तण्णगाद बॆंकियंतिरुवुदु दैववल्लदे बेरॆयल्ल ऎंदु भाविसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमेव भीम जानीषे यन्मे पार्थ सुखं पुरा।  
@@ -490,6 +572,11 @@ Alas, she who hath you all, that resemble Indra himself to attend to her comfort
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीम! जीविगळ गतियन्नु तिळियलु नररिगॆ साध्यविल्ल. निम्म ई पतनवु मॊदले तिळिदिरलिल्ल ऎंदु भाविसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -521,6 +608,11 @@ Alas, she who hath you all, that resemble Indra himself to attend to her comfort
 It is what I do not deserve. You are alive, yet behold this inversion of order that time hath brought.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रसमानराद नीवु अप्पणॆगागि सदा नन्न मुखवन्नु नोडुत्तिद्दिरि. अंथह श्रेष्ठ सति नाने इंदु अप्पणॆगागि कीळाद इतरर मुखवन्नु नोडुववळंतागिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्या मम मुखप्रेक्षा यूयमिन्द्रसमाः सदा।  
@@ -548,6 +640,13 @@ It is what I do not deserve. You are alive, yet behold this inversion of order t
 She who had the whole Earth to the verge of the sea under her control, is now under the control of Sudeshna and living in fear of her. She who had dependants to walk both before and behind her, alas, now herself walketh before and behind Sudeshna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! नन्न ई अवस्थॆयन्नु नोडु. नीवु बदुकिरुवाग ननगॆ इदु तक्कुदल्ल. कालविपर्यवन्नु नोडु.
+
+सागरपर्यंतवाद पृथ्वि यार वशवर्तिनियागित्तो आ नानु इंदु सुदेष्णॆय वशवर्तिनियागि अवळिगॆ हॆदरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य पाण्डव मेऽवस्थां यथा नार्हामि वै तथा।  
@@ -569,6 +668,11 @@ She who had the whole Earth to the verge of the sea under her control, is now un
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यार हिंदॆ मत्तु मुंदॆ अनुचररु इरुत्तिद्दरो आ नानु इंदु सुदेष्णेय हिंदॆ मुंदॆ तिरुगुत्तिद्देनॆ. कौंतेय! नन्न ई असह्य दुःखवन्नु अर्थमाडिको.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -595,6 +699,11 @@ She who had the whole Earth to the verge of the sea under her control, is now un
 <details><summary>Ganguli</summary>
 
 This, O Kaunteya, is another grief of mine that is intolerable. O, listen to it. She who had never, save for Kunti, pounded unguents even for her own use, now, good betide thee, poundeth sandal (for others). O Kaunteya, behold these hands of mine which were not so before.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारु कुंतिय हॊरतु तनगागि कूड सुगंधद्रव्यवन्नु तेयुत्तिरलिल्लवो आ नाने इंदु सुदेष्णेगागि चंदनवन्नु तेयुत्तिद्देनॆ. नन्न कैगळन्नु नोडु कौंतेय! हिंदॆ इवु हीगिरलिल्ल. निनगॆ मंगळवागलि!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -628,6 +737,11 @@ This, O Kaunteya, is another grief of mine that is intolerable. O, listen to it.
 <details><summary>Ganguli</summary>
 
 Saying this she showed him her hands marked with corns.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆंदु अवळु दड्डुगट्टिद ऎरडू कैगळन्नू अवनिगॆ तोरिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -665,6 +779,11 @@ Saying this she showed him her hands marked with corns.
 And she continued, she who had never feared Kunti herself nor thee and thy brothers, now standeth in fear before Virata as a slave, anxious of what that king of kings may say unto her regarding the proper preparation of the unguents, for Matsya liketh not sandal pounded by others.'
 
 "Vaisampayana continued, 'Relating her woes thus, O Bharata, unto Bhimasena, Krishna began to weep silently, casting her eyes on Bhima. And then, with words choked in tears, and sighing repeatedly, she addressed Bhima in these words, powerfully stirring his heart, 'Signal, O Bhima, must have been my offence of old unto the gods, for, unfortunate as I am.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “कुंतिगागली निमगागली ऎंदू हॆदरदिद्द नानु इंदु विराटन मुंदॆ सेवकियागि अनुलेपन चॆन्नागि सिद्धवागिदॆयो इल्लवो? ननगॆ दॊरॆयु एनॆन्नुत्तानो ऎंदु अळुकुत्ता निंतिरुत्तेनॆ. बेरॆयवरु तेय्द चंदनवु विराटनिगॆ हिडिसुवुदिल्ल.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -728,6 +847,11 @@ I am yet alive, when, O Pandava, I should die.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई रीति भीमसेनन भामिनि कृष्णॆयु तन्न दुःखगळन्नु हेळिकॊळ्ळुत्ता भीमसेनन मुखवन्ने नोडुत्ता मौनवागि अत्तळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा कीर्तयन्ती दुःखानि भीमसेनस्य भामिनी।  
@@ -747,6 +871,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवळु मत्तॆ मत्तॆ निट्टुसिरुबिडुत्ता भीमसेनन हृदयवन्नु कलकुत्ता बाष्पगद्गद मातुगळिंद हीगॆंदळु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -772,6 +901,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“भीम! पांडव! हिंदॆ नानु देवतॆगळिगॆसगिद अपराधवु अल्पवागिरलिक्किल्ल. सायबेकागिरुव अभाग्यळाद नानु बदुकिद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -808,6 +942,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 "Vaisampayana continued, 'Then that slayer of hostile heroes, Vrikodara, covering his face with those delicate hands of his wife marked with corns, began to weep.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक आ परवीरह वृकोदरनु कंपिसुत्तिद्द द्रौपदिय दड्डुगट्टि ऊदिकॊंडिद्द कैगळन्नु तन्न मुखद मेलिट्टुकॊंडु अत्तुबिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्याः करौ सूक्ष्मौ किणबद्धौ वृकोदरः।  
@@ -840,6 +979,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And that mighty son of Kunti, holding the hands of Draupadi in his, shed copious tears. And afflicted with great woe, he spoke these words.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पराक्रमियाद आ कौंतेयनु अवुगळन्नु हिडिदुकॊंडु परम दुःखार्तनागि कण्णीर्गरॆयुत्ता ई मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ गृहीत्वा च कौन्तेयो बाष्पमुत्सृज्य वीर्यवान्।  
@@ -849,6 +993,11 @@ And that mighty son of Kunti, holding the hands of Draupadi in his, shed copious
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 फिर पराक्रमी भीमने उन हाथोंको पकड़कर आँसू बहाते हुए अत्यन्त दुःखसे पीड़ित हो इस प्रकार कहा॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराटपर्वदल्लि कीचकवधपर्वदल्लि द्रौपदीभीमसंवाददल्लि हत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

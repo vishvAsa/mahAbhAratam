@@ -14,6 +14,11 @@ title_full = "029 संजयकी बातोंका प्रत्यु
 
 संजयकी बातोंका प्रत्युत्तर देते हुए श्रीकृष्णका उसे धृतराष्ट्रके लिये चेतावनी देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+आग कृष्णनु आसॆबुरुकनाद धृतराष्ट्रनिगू कष्टदल्लिद्दरू शांततॆयन्नु तोरिसुत्तिरुव युधिष्ठिरनिगू कलहवेकॆ आगुवुदिल्लवॆंदू, “तन्न कर्तव्यवन्नु पूरैसलु हॊरटिरुव, तन्न कुटुंबवन्नु सरियागि मार्गदर्शनदॊंदिगॆ नडॆसिकॊंडु होगुत्तिरुव, मॊदलिंदलू सरियागिये नडॆदुकॊंडु बंदिरुव ई पांडवनन्नु एकॆ निंदिसुत्तिरुवॆ” ऎंदू, “कौरवरन्नु नाशगॊळिसदे तम्म कर्मद दारियन्नु पार्थरु कंडरॆ अवरु धर्मवन्नु उळिसुव आ पुण्यकार्यवन्नु माडुत्तारॆ” ऎंदू, “पांडवर पित्रार्जित भागवु निर्दिष्ठवादुदु. इतररु अदन्नु एकॆ नम्मिंद कसिदुकॊळ्ळबेकु? ई विषयदल्लि नावु होराडि सत्तरू श्लाघनीय. एकॆंदरॆ परर राज्यक्किंत पितृराज्यवु विशिष्टवादुदु.” ऎंदु हेळि, द्यूतद सभॆयल्लि कौरवरु ऎसॆद अपचारगळन्नु संजयनिगॆ नॆनपिसिकॊट्टु “धर्मचारिगळाद महात्म पांडवरु शांतिगॆ कायुत्तिद्दारॆ. अवरु समृद्ध योधरू कूड” ऎंदु हेळुवुदु (1-51).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "029 संजयकी बातोंका प्रत्यु
 <details><summary>Ganguli</summary>
 
 "Krishna said, 'I desire, O Sanjaya, that the sons of Pandu may not be ruined; that they may prosper, and attain their wishes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “संजय! नानु पांडवर अविनाशवन्नु, अवरिगॆ प्रियवादुदन्नु, मत्तु अवर एळिगॆयन्नु बयसुत्तेनॆ. सूत! हागॆये राज धृतराष्ट्रन मत्तु अवन बहुमंदि मक्कळ वृद्धियन्नु सदा बयसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! नित्यवू नन्न बयकॆयु - अवरिगॆ नानु बेरॆ एनन्नू हेळलिल्ल- शांति ऎन्नुवुदु. राजनिगू कूड अदु बेकागिद्दुदॆंदु केळुत्तिद्देनॆ. अदु पांडवरिगू ऒळ्ळॆयदु ऎंदु तिळिदिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -97,6 +112,11 @@ _भगवान् श्रीकृष्णने कहा—_ सूत �
 <details><summary>Ganguli</summary>
 
 Similarly, I pray for the prosperity of king Dhritarashtra whose sons are many. For evermore, O Sanjaya, my desire hath been that I should tell them nothing else than that peace would be acceptable to king Dhritarashtra. I also deem it proper for the sons of Pandu. A peaceful disposition of an exceedingly rare character hath been displayed by Pandu's son in this matter. When Dhritarashtra and his sons, however, are so covetous, I do not see why hostility should not run high?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! पुत्ररॊंदिगॆ धृतराष्ट्रनु आसॆबुरुकनागिरुवाग पांडवरादरो तुंबा दुष्करवाद शांततॆयन्ने प्रदर्शिसिद्दारॆ. हेगॆताने इवरिब्बर नडुवॆ कलहवुंटागुवुदिल्ल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -135,6 +155,11 @@ Similarly, I pray for the prosperity of king Dhritarashtra whose sons are many. 
 <details><summary>Ganguli</summary>
 
 Thou canst not pretend, O Sanjaya, to be more versed than I am or Yudhishthira. is, in the niceties of right and wrong. Then why dost thou speak words of reproach with reference to the conduct of Yudhishthira who is enterprising, mindful of his own duty, and thoughtful, from the very beginning, of the welfare of his family, agreeably to the injunctions (of treatises of morality)?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मद तत्ववन्नु निर्धरिसुवाग इल्लि संजय! नीनु नन्निंद मत्तु युधिष्ठिरनिंद तिळिदुको! हीगिरुवाग संजय! नीनु तन्न कर्तव्यवन्नु पूरैसलु हॊरटिरुव, तन्न कुटुंबवन्नु सरियागि मार्गदर्शनदॊंदिगॆ नडॆसिकॊंडु होगुत्तिरुव, मॊदलिंदलू सरियागिये नडॆदुकॊंडु बंदिरुव ई पांडवनन्नु एकॆ अल्लगळॆयुत्तिरुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -185,6 +210,11 @@ Thou canst not pretend, O Sanjaya, to be more versed than I am or Yudhishthira. 
 With regard to the topic at hand, the Brahmanas have held opinions of various kinds. Some say that success in the world to come depends upon work. Some declare that action should be shunned and that salvation is attainable by knowledge. The Brahmanas say--that though one may have a knowledge of eatable things, yet his hunger will not be appeased unless he actually eats.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वर्तमानद विषयद कुरितु सरियाद मातन्नु विविधरीतिगळल्लि ब्राह्मणरु हेळिद्दारॆ. कर्मगळु परत्रदल्लि सिद्धियन्नु नीडुत्तवॆ ऎंदु कॆलवरु हेळुत्तारॆ. इतररु कर्मवन्नु तॊरॆदु विद्यॆयॊंदे सिद्धियन्नु नीडुत्तदॆ ऎन्नुत्तारॆ. भक्ष्य-भोज्यगळन्नु तिळिदिद्दरू अदन्नु तिन्नदे इरुववनु हसिविनिंद तृप्तनागुवुदिल्ल ऎंदू ब्राह्मणरिगॆ तिळिदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणाऽऽहुः सिद्धिमेके परत्र  
@@ -221,6 +251,11 @@ With regard to the topic at hand, the Brahmanas have held opinions of various ki
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कर्मगळन्नु साधिसुवंतह विद्यॆ मात्र फलवन्नु नीडुत्तदॆ. इतर विद्यॆगळल्ल! कर्मवे काणलिक्कागुव फलवन्नु नीडुत्तदॆ. बायारिकॆयु नीरन्नु कुडियुवुदरिंद शांतवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 या वै विद्याः साधयन्तीह कर्म  
@@ -253,6 +288,11 @@ With regard to the topic at hand, the Brahmanas have held opinions of various ki
 <details><summary>Ganguli</summary>
 
 Those branches of knowledge that help the doing of work, bear fruit, but not other kinds, for the fruit of work is of ocular demonstration.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! ई कर्मवे विधिविहितवादुदु. इल्लि कर्मवे नडॆयुवुदु. कर्मक्किंतलू उत्तमवादुदु एनो इदॆ ऎंदु तिळिदुकॊळ्ळुवुदु दुर्बल मत्तु प्रयोजनविल्लद्दु ऎंदु नन्न मत.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -289,6 +329,11 @@ Those branches of knowledge that help the doing of work, bear fruit, but not oth
 A thirsty person drinks water, and by that act his thirst is allayed. This result proceeds, no doubt, from work. Therein lies the efficacy of work. If anyone thinks that something else is better than work, I deem, his work and his words are meaningless. In the other world, it is by virtue of work that the gods flourish. It is by work that the wind blows. It is by virtue of work that the sleepless Surya rises every day and becomes the cause of day and night, and Soma passes through the months and the fortnights and the combinations of constellations. Fire is kindled of itself and burns by virtue of work, doing good to mankind. The sleepless goddess Earth, sustains by force this very great burden. The sleepless rivers, giving satisfaction to all (organised) beings, carry their waters with speed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्मगळिंदले अल्लि देवतॆगळु हॊळॆयुत्तारॆ. कर्मदिंदले वायुवु इल्लि बीसुत्तानॆ. कर्मदिंदले हगलु रात्रिगळन्नु निर्धरिसुत्ता सूर्यनु नित्यवू आयासगॊळ्ळदे उदयिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणामी भान्ति देवाः परत्र  
@@ -321,6 +366,11 @@ A thirsty person drinks water, and by that act his thirst is allayed. This resul
 <details><summary>Ganguli</summary>
 
 The sleepless Indra, possessed of a mighty force, pours down rain, resounding the heaven and the cardinal points. Desirous of being the greatest of the gods, he led a life of austerities such as a holy Brahmana leads. Indra gave up pleasure, and all things agreeable to the heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये आयासगॊळ्ळदे चंद्रमनु मास-पक्षगळल्लि नडॆदु नक्षत्र राशिगळल्लि संचरिसुत्तानॆ. जातवेदगळु कूड तम्म कर्मगळन्नु माडुत्त प्रजॆगळ ऒळितिगागि आयासगॊळ्ळदे निरंतरवागि उरियुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -358,6 +408,11 @@ The sleepless Indra, possessed of a mighty force, pours down rain, resounding th
 He sedulously cherished virtue and truth and self-control, and forbearance, and impartiality, and humanity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विश्रांतियिल्लदे ई महाभारवन्नु बलवन्नुपयोगिसि देवी पृथ्वियु हॊरुत्ताळॆ. निद्दॆयिल्लदे नदिगळु नीरन्नु हॊत्तु शीघ्रवागि हरिदु सर्वभूतगळन्नु संतृप्तगॊळिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतन्द्रिता भारमिमं महान्तं  
@@ -385,6 +440,11 @@ He sedulously cherished virtue and truth and self-control, and forbearance, and 
 <details><summary>Ganguli</summary>
 
 It was by work that he attained a position the highest (of all). Following the above course of life, Indra attained the high sovereignty over the gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आयासगॊळ्ळदे भूरितेजस्वियु अंतरिक्ष-स्वर्गगळल्लि गर्जिसि मळॆयन्नु सुरिसुत्तानॆ. अवनु आयासगॊळ्ळदे ब्रह्मचर्यवन्नु पालिसि देवतॆगळ श्रेष्ठत्ववन्नु बलवन्नू पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -422,6 +482,13 @@ It was by work that he attained a position the highest (of all). Following the a
 <details><summary>Ganguli</summary>
 
 Vrihaspati, intently and with self-control, led in a proper manner that life of austerities which a Brahmana leads. He gave up pleasure and controlled his senses and thereby attained the position of the preceptor of the celestials. Similarly, the constellations in the other world, by virtue of work, and the Rudras, the Adityas, the Vasus, king Yama, and Kuvera, and the Gandharvas, the Yakshas, and the celestial nymphs, all attained their present position by work.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुखवन्नू मनस्सिन आसॆगळन्नू तॊरॆदु शक्रनु कर्मगळिंद श्रेष्ठत्ववन्नु पडॆदनु. अप्रमत्तनागिद्दुकॊंडु सत्य धर्मगळन्नु पालिसुत्ता, दम, ताळ्मॆ, समतॆ मत्तु प्रीति ई एल्ल गुणगळन्नू अनुसरिसि मघवाननु देवराज्यद मुखंडत्ववन्नु पडॆदनु.
+
+बृहस्पतियु समाहितनागि, संशितात्मनागि यथावत्तागि ब्रह्मचर्यदल्लि नडॆयुत्तानॆ. सुखवन्नु तॊरॆदु, इंद्रियगळन्नु नियंत्रणदल्लिट्टुकॊंडु अवनु देवतॆगळ गुरुपदवियन्नु पडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -471,6 +538,11 @@ Vrihaspati, intently and with self-control, led in a proper manner that life of 
 In the other world, the saints shine, following a life of study, austerity and work (combined).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तम्म कर्मगळिंदले नक्षत्रगळु हॊळॆयुत्तवॆ; हागॆये रुद्र, आदित्य, वसुगळु मत्तु विश्वेदेवरु, यमराज, वैश्रवण कुबेर, गंधर्व-यक्षरु मत्तु शुभ्र अप्सरॆयरु. ब्रह्मचर्यॆ, वेदविद्यॆ मत्तु क्रियॆगळिंदले मुनिगळु आ लोकदल्लि हॊळॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमो राजा वैश्रवणः कुबेरो  
@@ -498,6 +570,11 @@ In the other world, the saints shine, following a life of study, austerity and w
 <details><summary>Ganguli</summary>
 
 Knowing, O Sanjaya, that this is the rule followed by the best of Brahmanas, and Kshatriyas, and Vaisyas, and thou being one of the wisest men,--why art thou making this endeavour on behalf of those sons of Kurus? Thou must know that Yudhishthira is constantly engaged in the study of the Vedas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! इदे सर्वलोकद - ब्राह्मण, क्षत्रिय मत्तु वैश्यर - धर्मवॆंदु तिळिदू, तिळिदवर तिळुवळिकॆयन्नु तिळिदू नीनु एकॆ कौरवनन्नु अर्थमाडिकॊळ्ळलु श्रमिसुत्तिरुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -538,6 +615,13 @@ Knowing, O Sanjaya, that this is the rule followed by the best of Brahmanas, and
 He is inclined to the horse-sacrifice and the Rajasuya. Again, he rides horses and elephants, is arrayed in armour, mounts a car, and takes up the bow and all kinds of weapons. Now, if the sons of Pritha can see a course of action not involving the slaughter of the sons of Kuru, they would adopt it. Their virtue would then be saved, and an act of religious merit also would be achieved by them, even if they would have then to force Bhima to follow a conduct marked by humanity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदगळल्लि अवनिगॆ नित्यवू मनस्सिरुवुदन्नु तिळिदुको! हागॆये अवनिगॆ अश्वमेध-राजसूयगळल्लि आसक्तियिदॆ. धनुस्सु कवचगळल्लियू, हस्तत्राण, रथगळु मत्तु अस्त्रगळल्लियू आसक्तियन्निट्टिद्दानॆ.
+
+कौरवरन्नु नाशगॊळिसदे तम्म कर्मद दारियन्नु पार्थरु कंडरॆ अवरु धर्मवन्नु उळिसुव आ पुण्यकार्यवन्नु माडुत्तारॆ. आग भीमसेननन्नु पळगिसि आर्यनंतॆ नडॆयुव हागॆ माडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आम्नायेषु नित्यसंयोगमस्य  
@@ -573,6 +657,11 @@ He is inclined to the horse-sacrifice and the Rajasuya. Again, he rides horses a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अवर पितृगळंतॆ माडि नडॆदुकॊंडु विधिवशदिंद मृत्युवन्नु पडॆदरू, तम्म कर्मवन्नु अवरु यथावत्तागि पूरैसलु तॊडगिदुदरिंद अदरल्लि अवर निधनवादरू अदु प्रशस्तवॆनिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते चेत् पित्र्ये कर्मणि वर्तमाना  
@@ -605,6 +694,11 @@ He is inclined to the horse-sacrifice and the Rajasuya. Again, he rides horses a
 <details><summary>Ganguli</summary>
 
 On the other hand, if in doing what their forefathers did, they should meet with death under inevitable destiny, then in trying their utmost to discharge their duty, such death would even be worthy of praise.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निनगॆ ऎल्लवू तिळिदिदॆयॆंदु अभिप्राय पडुत्तिरुवॆयादुदरिंद ई प्रश्नॆगॆ उत्तरवागि निन्न मातन्नु नानु केळुत्तेनॆ. हेळु! धर्मवु राजनिगॆ युद्धमाडलु हेळुत्तदॆयो अथवा धर्मवु राजनिगॆ युद्धमाडबारदु ऎंदु हेळुत्तदॆयो?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -647,6 +741,11 @@ On the other hand, if in doing what their forefathers did, they should meet with
 Supposing thou approvest of peace alone I should like to hear what thou mayst have to say to this question,--which way doth the injunction of religious law lie, viz., whether it is proper for the king to fight or not?--Thou must, O Sanjaya, take into thy consideration the division of the four castes, and the scheme of respective duties allotted to each. Thou must hear that course of action the Pandavas are going to adopt.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! मॊदलु नीनु नाल्कु वर्णगळ विभागवन्नू प्रतियॊंदक्किरुव कर्मगळन्नू गमनक्कॆ तॆगॆदुकॊळ्ळबेकु. नंतर पांडवर स्वकर्मवेनॆंदु केळि निनगिष्ट बंदंतॆ अवरन्नु प्रशंसिसबहुदु अथवा निंदिसबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चातुर्वर्ण्यस्य प्रथमं संविभाग-  
@@ -675,6 +774,11 @@ Supposing thou approvest of peace alone I should like to hear what thou mayst ha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु अध्ययन माडबेकु, याजिसबेकु, दानमाडबेकु, मुख्य तीर्थगळिगॆ होगबेकु, अर्हरादवरिगॆ कलिसबेकु, पुरोहितनागिरबेकु, मत्तु तनगॆ तिळिदिरुव दानगळन्नु स्वीकरिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -741,6 +845,11 @@ Then mayst thou praise or censure, just as it may please thee.
 A Brahmana should study, offer sacrifices, make charities, and sojourn to the best of all holy places on the earth; he should teach, minister as a priest in sacrifices offered by others worthy of such help, and accept gifts from persons who are known.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये राजरु धर्मदिंद प्रजॆगळ रक्षणॆयन्नु माडबेकु, दानमाडि यज्ञ-इष्टिगळन्नु कैगॊळ्ळबेकु, सर्व वेदगळन्नु तिळिदिरबेकु, मदुवॆयागि पुण्यकर गृहस्थनागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा राजन्यो रक्षणं वै प्रजानां  
@@ -778,6 +887,11 @@ A Brahmana should study, offer sacrifices, make charities, and sojourn to the be
 Similarly, a Kshatriya should protect the people in accordance with the injunctions of the law, diligently practise the virtue of charity, offer sacrifices, study the whole Veda, take a wife, and lead a virtuous householder's life. If he be possessed of a virtuous soul, and if he practise the holy virtues, he may easily attain the religion of the Supreme Being. A Vaisya should study and diligently earn and accumulate wealth by means of commerce, agriculture, and the tending of cattle.
 
 He should so act as to please the Brahmanas and the Kshatriyas, be virtuous, do good works, and be a householder.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैश्यनु अध्ययनदल्लि तॊडगबेकु; अप्रमत्तनागि कृषि-गोरक्षणॆगळ मूलक वित्तवन्नु संपादिसबेकु. ब्राह्मणरु मत्तु क्षत्रियरिगॆ प्रियवादुदन्नु माडिकॊंडु, धर्मशीलनागि, गृहस्थनागि पुण्यकर्मगळन्नु माडुत्तिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -820,6 +934,11 @@ He should so act as to please the Brahmanas and the Kshatriyas, be virtuous, do 
 The following are the duties declared for a Sudra from the olden times. He should serve the Brahmanas and submit to them; should not study; sacrifices are forbidden to him; he should be diligent and be constantly enterprising in doing all that is for his good. The king protects all these with (proper) care, and sets all the castes to perform their respective duties. He should not be given to sensual enjoyments. He should be impartial, and treat all his subjects on an equal footing. The King should never obey the dictates of such desires as are opposed to righteousness. If there be any body who is more praise-worthy than he, who is well-known and gifted with all the virtues, the king should instruct his subjects to see him. A bad (king), however, would not understand this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुराणगळल्लि हेळिरुव शूद्रधर्मवु इवु: ब्राह्मणरन्नु वंदिसि अवर परिचर्य माडुवुदु. इवरिगॆ यज्ञगळु अध्ययन ऎरडू निषिद्ध. आयासगॊळ्ळदे नित्यवू तन्न एळिगॆयल्लि तॊडगिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिचर्या वन्दनं ब्राह्मणानां  
@@ -856,6 +975,11 @@ The following are the duties declared for a Sudra from the olden times. He shoul
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इवरॆल्लरन्नू राजनु अप्रमत्तनागि, ऎल्ल वर्णदवरन्नू तम्म तम्म धर्मगळल्लि तॊडगिसिकॊंडु पालिसबेकु. कामगळल्लि तन्नन्नु तॊडगिसिकॊळ्ळबारदु. प्रजॆगळन्नु समदृष्टियिंद नोडिकॊळ्ळबेकु. अधार्मिक आसॆगळ हिंदॆ होगबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतान् राजा पालयन्नप्रमत्तो  
@@ -888,6 +1012,11 @@ The following are the duties declared for a Sudra from the olden times. He shoul
 <details><summary>Ganguli</summary>
 
 Growing strong, and inhuman and becoming a mark for destiny's wrath, he would cast covetous eye on the riches of others.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तनगिंतलू प्रशंसनीयनाद, प्रसिद्धनाद, सर्वधर्मोपपन्ननाद पुरुषनु यारादरू इद्दरॆ, अदन्नु तिळिदु दुष्टरन्नु अवनु शिक्षिसबेकु. आदरॆ अवन राज्यवन्नु कसिदुकॊळ्ळलु प्रयत्निसबारदु. अदु सरियल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -928,6 +1057,11 @@ Growing strong, and inhuman and becoming a mark for destiny's wrath, he would ca
 <details><summary>Ganguli</summary>
 
 Then comes war, for which purpose came into being weapons, and armour, and bows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नॊब्बर भूमियन्नु क्रूरवागि कसिदुकॊंडु, विधियन्नु प्रकोपगॊळिसि बलवन्नु कसिदुकॊंडरॆ, इदु राजर मध्यॆ नडॆयुव युद्धक्कॆ कारणवागुत्तदॆ. याकॆंदरॆ, दस्युगळ वधॆगागिये इंद्रनु ई कवच-शस्त्र-धनुस्सुगळन्नु सृष्टिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1064,6 +1198,11 @@ What is the difference between them and Dhritarashtra's sons? From avarice he re
 The shares of the Pandavas is, no doubt, fixed. Why should that share of theirs be seized by that fool? This being the state of things, it would be praiseworthy for us to be even killed in fight. A paternal kingdom is preferable to sovereignty received from a stranger. These time-honoured rules of law, O Sanjaya, thou must propound to the Kurus, in the midst of the assembled kings,--I mean those dull-headed fools who have been assembled together by Dhritarashtra's son, and who are already under the clutches of death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! यारिगू काणदे परर धनवन्नु कदियुववनु मत्तु ऎल्लरिगू काणुवंतॆ कसिदुकॊळ्ळुववनु इब्बरू निंदनीयरु. धृतराष्ट्रन पुत्ररु इवरिगिंत हेगॆ भिन्नरागिद्दारॆ? इवरु लोभवे धर्मवॆंदु तिळिदिद्दारॆ. कोपद वशक्कॆ बंदु अदन्ने माडलु बयसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्तेनो हरेद् यत्र धनं ह्यदृष्टः  
@@ -1092,6 +1231,11 @@ The shares of the Pandavas is, no doubt, fixed. Why should that share of theirs 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवर पित्रार्जित भागवु निर्दिष्ठवादुदु. इतररु अदन्नु एकॆ नम्मिंद कसिदुकॊळ्ळबेकु? ई विषयदल्लि नावु होराडि सत्तरू श्लाघनीय. एकॆंदरॆ परर राज्यक्किंत पितृराज्यवु विशिष्टवादुदु. संजय! ई पुराण धर्मगळन्नु राजर मध्यदल्लि कौरवरिगॆ तोरिसिकॊडु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1162,6 +1306,11 @@ The shares of the Pandavas is, no doubt, fixed. Why should that share of theirs 
 Look once more at that vilest of all their acts,--the conduct of the Kurus in the council-hall. That those Kurus, at whose head stood Bhishma did not interfere when the beloved wife of the sons of Pandu, daughter of Drupada, of fare fame, pure life, and conduct worthy of praise, was seized, while weeping, by that slave of lust. The Kurus all, including young and old, were present there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूढ धार्तराष्ट्रन जॊतॆ सेरिरुववरु मूढात्मरु मत्तु मृत्युविन वशक्कॆ सिलुकिद्दारॆ. मत्तॊम्मॆ सभामध्यदल्लि कुरुगळ पाप कर्मवन्नू नडतॆयन्नू नोडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते मदान्मृत्युवशाभिपन्नाः  
@@ -1191,6 +1340,11 @@ Look once more at that vilest of all their acts,--the conduct of the Kurus in th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवर प्रिय भार्यॆ यशस्विनी शीलनडतॆयिंद लक्षितळाद, रोदिसुत्तिरुव द्रौपदियन्नु आ कामानुगनु ऎळॆदु तरुवाग भीष्म मत्तु इतर कुरु मुख्यरु यारू विरोधिसलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1224,6 +1378,11 @@ Look once more at that vilest of all their acts,--the conduct of the Kurus in th
 <details><summary>Ganguli</summary>
 
 If they had then prevented that indignity offered to her, then I should have been pleased with Dhritarashtra's behaviour. It would have been for the final good of his sons also.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि सेरिद्द कुमार वृद्ध कुरुगळॆल्लरू अवनन्नु तडॆदिद्दरॆ धृतराष्ट्रनु ननगॆ प्रियवादुदन्नु माडिदंतॆ, तन्न पुत्ररिगू ऒळ्ळॆयदन्नु माडिदंतॆ आगुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1266,6 +1425,11 @@ If they had then prevented that indignity offered to her, then I should have bee
 Dussasana forcibly took Krishna into the midst of the public hall wherein were seated her fathers-in-law.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल धर्मगळन्नू तुळिदु दुःशासननु कृष्णॆयन्नु अवळ मावंदिरिरुव सभामध्यक्कॆ ऎळॆदु तंदनु. अल्लिगॆ ऎळॆदु तरल्पट्टाग अवळु करुणॆयिंद मातनाडलु क्षत्त विदुरन हॊरतागि बेरॆ याव रक्षकनन्नू अवळु काणलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनः प्रातिलोम्यान्निनाय  
@@ -1304,6 +1468,11 @@ Dussasana forcibly took Krishna into the midst of the public hall wherein were s
 <details><summary>Ganguli</summary>
 
 Carried there, expecting sympathy, she found none to take her part, except Vidura. The kings uttered not a word of protest, solely because they were a set of imbeciles. Vidura alone spoke words of opposition, from a sense of duty,--words conceived in righteousness addressed to that man (Duryodhana) of little sense. Thou didst not, O Sanjaya, then say what law and morality were, but now thou comest to instruct the son of Pandu!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सभॆयल्लिद्द राजरॆल्लरू कार्पण्यदिंद कूडिदवरागि उत्तरिसलु अशक्यरागिद्दरु. धर्मगळ अर्थवन्नु हेळबल्ल क्षत्तनॊब्बने आ अल्पबुद्धिगॆ धर्मवन्नु तिळिसि हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1346,6 +1515,13 @@ Carried there, expecting sympathy, she found none to take her part, except Vidur
 <details><summary>Ganguli</summary>
 
 Krishna, however, having repaired to the hall at that time made everything right, for like a vessel in the sea, she rescued the Pandavas as also herself, from that gathering ocean (of misfortunes)! Then in that hall, while Krishna stood, the charioteer's son addressed her in the presence of her fathers-in-law saying, 'O Daughter of Drupada thou hast no refuge. Better betake thyself as a bond-woman to the house of Dhritarashtra's son. Thy husbands, being defeated, no longer exist. Thou hast a loving soul, choose some one else for thy lord.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनू कूड आ सभॆयल्लि धर्मवेनॆंदु हेळलिल्ल. ईग पांडवरिगॆ उपदेशिसलु बयसुत्तिद्दीया? आदरॆ कृष्णॆये आ सभॆयल्लि सरियागिद्दुकॊंडु शुद्ध कर्मवन्नु माडिदळु. सागरदल्लि सिलुकिकॊंड दोणियंतिद्द पांडवरन्नू तन्नन्नू कष्टदिंद पारुमाडिदळु.
+
+आग आ सभॆयल्लि कृष्णॆयु तन्न मावंदिर समीप निंतिरुवाग सूतपुत्रनु हेळिदनु: “याज्ञसेनी! निनगॆ बेरॆ याव गतियू इल्लवागिदॆ. धार्तराष्ट्रन मनॆयन्नु सेरु. पराजितराद निन्न पतियंदिरु इन्निल्ल. भामिनी! बेरॆ यारन्नादरू निन्न पतियन्नागि आरिसिको!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1402,6 +1578,11 @@ Krishna, however, having repaired to the hall at that time made everything right
 This speech, proceeding from Karna, was a wordy arrow, sharp, cutting all hopes, hitting the tenderest parts of the organisation, and frightful. It buried itself deep in Arjuna's heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई भयंकरवाद, हृदयवन्नु खड्गदंतॆ कॊरॆयुव, मर्मवन्नु घातिगॊळिसुव, सुडुव, सुघोरवाद कर्णन मातुगळु अति तेजस्सुळ्ळ बाणगळंतॆ फल्गुनन हृदयदल्लि नाटि निंतिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो बीभत्सोर्हृदये प्रोत आसी-  
@@ -1437,6 +1618,11 @@ This speech, proceeding from Karna, was a wordy arrow, sharp, cutting all hopes,
 When the sons of Pandu were about to adopt the garments made of the skins of black deer, Dussasana spoke the following pungent words, 'These all are mean eunuchs, ruined, and damned for a lengthened time.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु कृष्णाजिनगळन्नु तॊडुत्तिरुवाग दुःशासननु कटुकाद ई मातुगळन्नाडिदनु: “इवरॆल्लरू पॊळ्ळु ऎळ्ळिनंतॆ विनष्टरागिद्दारॆ मत्तु क्षयरागि दीर्घकालद नरकक्कॆ होगिद्दारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णाजिनानि परिधित्समानान्  
@@ -1469,6 +1655,11 @@ When the sons of Pandu were about to adopt the garments made of the skins of bla
 <details><summary>Ganguli</summary>
 
 And Sakuni, the king of the Gandhara land, spoke to Yudhishthira at the time of the game of dice the following words by way of a wily trick, 'Nakula hath been won by me from you, what else have you got? Now you should better stake your wife Draupadi'.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्यूतकालदल्लि गांधारराज शकुनियु मोसदिंद पार्थरिगॆ हेळिद्दनु: “नकुलनन्नु सोतॆ! निन्नल्लि इन्नेनिदॆ? ईग कृष्णॆ याज्ञसेनियन्नु पणवागिडु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1511,6 +1702,11 @@ And Sakuni, the king of the Gandhara land, spoke to Yudhishthira at the time of 
 You know, O Sanjaya, all these words of an approbrious kind which were spoken at the time of the game of dice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! द्यूतदल्लि हेळबारदंत मातुगळन्नाडिदुदॆल्लवू आडिदंतॆ निनगॆ तिळिदे इदॆ. स्वयं नाने अल्लिगॆ होगि ई कष्टद विषयवन्नु, कैतप्पि होगुवुदरॊळगॆ समाधान पडिसलु होगुववनिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानासि त्वं संजय सर्वमेतद्  
@@ -1551,6 +1747,11 @@ You know, O Sanjaya, all these words of an approbrious kind which were spoken at
 I desire to go personally to the Kurus, in order to settle this difficult matter. If without injury to the Pandava cause I succeed in bringing about this peace with the Kurus, an act of religious merit, resulting in very great blessings, will then have been done by me; and the Kurus also will have been extricated from the meshes of death. I hope that when I shall speak to the Kurus words of wisdom, resting on rules of righteousness, words fraught with sense and free from all tendency to inhumanity, Dhritarashtra's son will, in my presence, pay heed to them. I hope that when I arrive, the Kurus will pay me due respect.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवर आसक्तिगॆ बाधकवागदंतॆ कुरुगळल्लि शांतियन्नु तरुवुदरल्लि यशस्वियादरॆ अदु अत्यंत विशेषवू पुण्यतरवू आगुत्तदॆ मत्तु कुरुगळन्नु मृत्युपाशदिंद बिडिसिदंतागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहापयित्वा यदि पाण्डवार्थं  
@@ -1583,6 +1784,11 @@ I desire to go personally to the Kurus, in order to settle this difficult matter
 <details><summary>Ganguli</summary>
 
 Else thou mayst rest assured that those vicious sons of Dhritarashtra, already scorched by their own vicious acts, will be burnt up by Arjuna and Bhima ready for battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ विवेकयुक्तवाद, धर्मयुक्तवाद, अर्थवत्ताद, अहिंसॆय मातुगळन्नु धार्तराष्ट्रर ऎदुरु मातनाडुवाग कुरुगळु स्वीकरिसुत्तारॆ मत्तु नन्नन्नु नोडि गौरविसुत्तारॆ ऎंदु आशिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1619,6 +1825,11 @@ Else thou mayst rest assured that those vicious sons of Dhritarashtra, already s
 When Pandu's sons were defeated (at the play), Dhritarashtra's sons spoke to them words that were harsh and rude.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लदिद्दरॆ रथदल्लि कुळित फल्गुन मत्तु भीमरु, ई मॊदले तम्मदे कर्मगळिंद दहिसि होगल्पडुव मंदबुद्धिय धार्तराष्ट्ररन्नु, सुट्टुहाकुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतोऽन्यथा रथिना फाल्गुनेन  
@@ -1651,6 +1862,11 @@ When Pandu's sons were defeated (at the play), Dhritarashtra's sons spoke to the
 <details><summary>Ganguli</summary>
 
 But when the time will come, Bhima will, no doubt, take care to remind Duryodhana of those words.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवेयरु सोताग धार्तराष्ट्रनु रौद्ररूपद मातुगळन्नाडिद्दनु. गदॆयन्नु हिडिद भीमसेननु अप्रमत्तनागि समय बंदाग दुर्योधननिगॆ अदन्नु नॆनपिसि कॊडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1687,6 +1903,13 @@ But when the time will come, Bhima will, no doubt, take care to remind Duryodhan
 Duryodhana is a big tree of evil passions; Karna is its trunk; Sakuni is its branches; Dussasana forms its abundant blossoms and fruits; (while) the wise king Dhritarashtra is its toots.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मन्युमय दुर्योधननु महावृक्ष, कर्णनु अदर कांड, शकुनियु अदर शाखॆगळु, दुःशासननु समृद्धवाद पुष्पफलगळु, राजा मनीषी धृतराष्ट्रनु अदर बेरुगळु. [^bmr_05_029_29_1]
+
+[^bmr_05_029_29_1]: इदे श्लोकवु आदिपर्वद मॊदलने अध्यायदल्लियू बंदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुयोधनो मन्युमयो महाद्रुमः  
@@ -1720,6 +1943,11 @@ Duryodhana is a big tree of evil passions; Karna is its trunk; Sakuni is its bra
 <details><summary>Ganguli</summary>
 
 Yudhishthira is a big tree of righteousness; Arjuna is its trunk; and Bhima is its branches; the sons of Madri are its abundant flowers and fruits; and its roots are myself and religion and religious men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्ममय युधिष्ठिरनु महावृक्ष, अर्जुननु अदर कांड, भीमसेननु अदर शाखॆगळु, माद्रीपुत्ररु समृद्धवाद पुष्पफलगळु, नानु, ब्रह्म, मत्तु ब्राह्मणरु अदर बेरुगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1776,6 +2004,11 @@ Yudhishthira is a big tree of righteousness; Arjuna is its trunk; and Bhima is i
 King Dhritarashtra with his sons constitutes a forest, while, O Sanjaya, the sons of Pandu are its tigers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! पुत्ररॊंदिगॆ राजा धृतराष्ट्रनु वन, पांडवेयरु वनदल्लिरुव हुलिगळु. व्याघ्रगळॊंदिगॆ वनवन्नु कडिदुरिळिसबेड! व्याघ्रगळन्नू वनदिंद ओडिसबेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वनं राजा धृतराष्ट्रः सपुत्रो  
@@ -1803,6 +2036,11 @@ King Dhritarashtra with his sons constitutes a forest, while, O Sanjaya, the son
 Do not, oh, cut down the forest with its tigers, and let not the tigers be driven away from the forest. The tiger, out of the woods, is easily slain; the wood also, that is without a tiger, is easily cut down. Therefore, it is the tiger that protects the forest and the forest that shelters the tiger.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+काडिल्लदे व्याघ्रगळु वधॆगॊळ्ळुत्तवॆ. व्याघ्रगळिल्लदे वनवु कडियल्पडुत्तदॆ. आदुदरिंद व्याघ्रगळु वनवन्नु रक्षिसबेकु. वनवु व्याघ्रगळन्नु पालिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्वनो वध्यते व्याघ्रो निर्व्याघ्रं छिद्यते वनम्।  
@@ -1826,6 +2064,11 @@ Do not, oh, cut down the forest with its tigers, and let not the tigers be drive
 <details><summary>Ganguli</summary>
 
 The Dhritarashtras are as creepers, while, O Sanjaya, the Pandavas are Sala trees. A creeper can never flourish unless it hath a large tree to twine round. The sons of Pritha are ready to wait upon Dhritarashtra as, indeed, those repressors of foes are ready for war. Let king Dhritarashtra now do what may be proper for him to do. The virtuous and the high-souled sons of Pandu, though competent to be engaged in fight, are yet now in place (with their cousins). O learned man, represent all this truly (to Dhritarashtra).'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! धार्तराष्ट्ररु लतॆगळंतिद्दरॆ पांडवरु शालवृक्षगळंतॆ. महावृक्षवन्नु आश्रयिसदे लतॆगळु बॆळॆयलारवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1853,6 +2096,11 @@ The Dhritarashtras are as creepers, while, O Sanjaya, the Pandavas are Sala tree
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थरु सेवॆमाडलू निंतिद्दारॆ, मत्तु ई अरिंदमरु युद्धमाडलू निंतिद्दारॆ. नराधिप धृतराष्ट्रनु एनु माडबेको अदन्नु माडलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थिताः शुश्रूषितुं पार्थाः स्थिता योद्धुमरिंदमाः।  
@@ -1873,6 +2121,11 @@ The Dhritarashtras are as creepers, while, O Sanjaya, the Pandavas are Sala tree
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मचारिगळाद महात्म पांडवरु शांतिगॆ कायुत्तिद्दारॆ. अवरु समृद्ध योधरू कूड. विद्वन्! इदन्नु यथावत्तागि अवरिगॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थिताः शमे महात्मानः पाण्डवा धर्मचारिणः।  
@@ -1882,6 +2135,11 @@ The Dhritarashtras are as creepers, while, O Sanjaya, the Pandavas are Sala tree
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 विद्वन् संजय! धर्मका आचरण करनेवाले महात्मा पाण्डव शान्तिके लिये भी तैयार हैं और युद्ध करनेमें भी समर्थ हैं। इन दोनों अवस्थाओंको समझकर तुम राजा धृतराष्ट्रसे यथार्थ बातें कहना॥५८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि संजययान पर्वदल्लि कृष्णवाक्यदल्लि इप्पत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -27,6 +27,11 @@ title_full = "033 युधिष्ठिरके शासनकी विश
 
 युधिष्ठिरके शासनकी विशेषता, श्रीकृष्णकी आज्ञासे युधिष्ठिरका राजसूययज्ञकी दीक्षा लेना तथा राजाओं, ब्राह्मणों एवं सगे-सम्बन्धियोंको बुलानेके लिये निमन्त्रण भेजना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरन अभिवृद्धिय वर्णनॆ (1-10). कृष्णन आगमन, राजसूयक्कॆ अनुमति (11-24). याग सिद्धतॆ-संभ्रम (25-54).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -139,6 +144,11 @@ And by reason of the equitable taxation and the virtuous rule of the monarch, cl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “धर्मराजन रक्षणॆ, सत्यपरिपालनॆ, मत्तु शत्रुगळ मर्दनदिंद प्रजॆगळु स्वकर्मनिरतरागिद्दरु. आ बलशालिगळ ऒळ्ळॆय दान धर्मगळिंदॊडगूडिद अनुशासनदिंद सकालदल्लि साकष्टु मळॆसुरिदु, ग्रामीण प्रदेशगळु अभिवृद्धि हॊंदिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्षणाद् धर्मराजस्य सत्यस्य परिपालनात्।  
@@ -206,6 +216,11 @@ Indeed as a consequence of the monarch's acts; every affair of the kingdom, espe
 O king, during those days even robbers and cheats never spoke lies amongst themselves, nor they that were the favourites of the monarch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोरक्षणॆ, कृषि, वाणिज्य ऎल्ल उद्दिमॆगळू अभिवृद्धि हॊंदिदवु. विशेषवागि इवॆल्लवू राजकर्म ऎंदु जनरु तिळिदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वारम्भाः सुप्रवृत्ता गोरक्षा कर्षणं वणिक्।  
@@ -230,6 +245,11 @@ O king, during those days even robbers and cheats never spoke lies amongst thems
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दस्युगळिंदागली, वंचकरिंदागली, राजवल्लभरिंदागली राजन कुरितु कॆट्ट मातु बरुत्तिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +279,11 @@ O king, during those days even robbers and cheats never spoke lies amongst thems
 <details><summary>Ganguli</summary>
 
 There were no droughts and floods and plagues and fires and premature deaths in those days of Yudhishthira devoted to virtue. And it was only for doing agreeable services, or for worshipping, or for offering tributes that would not impoverish, that other kings used to approach Yudhisthira (and not for hostility or battle.) The large treasure room of the king became so much filled with hoards of wealth virtuously obtained that it could not be emptied even in a hundred years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बरगालवागली, अतिवृष्टियागली, व्याधिगळागली, बॆंकियागली दंगॆयागली धर्मनिष्ठ युधिष्ठिरनल्लि सर्वथा इरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -297,6 +322,11 @@ There were no droughts and floods and plagues and fires and premature deaths in 
 And the son of Kunti, ascertaining the state of his treasury and the extent of his possessions, fixed his heart upon the celebration of a sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एनादरू ऒळ्ळॆयदन्नु माडलिक्कॆंदु, तम्म हाजरियन्नु हाकलु अथवा तावागिये कप्प कॊडबेकॆंदु नृपरु पुनः पुनः बरुत्तिद्दरे हॊरतु बेरॆ याव कारणक्कू बरुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रियं कर्तुमुपस्थातुं बलिकर्मं स्वभावजम्।  
@@ -331,6 +361,11 @@ And the son of Kunti, ascertaining the state of his treasury and the extent of h
 <details><summary>Ganguli</summary>
 
 His friends and officers, each separately and all together, approaching him said,--'The time hath come, O exalted one, for thy sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मदिंद संग्रहिसिद वित्तवु नूरु वर्षगळल्लियू खर्चु माडलिक्कागदष्टु वृद्धियायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -369,6 +404,11 @@ His friends and officers, each separately and all together, approaching him said
 Let arrangements, therefore, be made without loss of time.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न कोश मत्तु कोष्टगळ प्रमाणवन्नु तिळिद राज कौंतेयनु यज्ञद कुरितु मनस्सुमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वकोष्ठस्य परीमाणं कोशस्य च महीपतिः।  
@@ -393,6 +433,11 @@ Let arrangements, therefore, be made without loss of time.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन ऎल्ल सुहृदयरू ऒट्टिगॆ मत्तु प्रत्येकवागि “विभो! यज्ञद समय बंदिदॆ. अदक्कॆ तक्कुदन्नु माडु!” ऎंदु हेळिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -419,6 +464,11 @@ Let arrangements, therefore, be made without loss of time.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अवरु मातनाडिकॊळ्ळुत्तिरुवाग अल्लिगॆ ऋषि, पुराण, वेदात्म, तिळिदवरिगॆ मात्र काणिसिकॊळ्ळुव, श्रेष्ठरल्लि श्रेष्ठनाद, जगत्तिन हुट्टु मत्तु अंत्यनाद, हिंदॆ आगिद्दुदर, मुंदॆ आगुव मत्तु ईग आगुत्तिरुवुदक्कॆ ऒडॆयनाद, केशिसूदन, केशव, सर्व वृष्णिगळिगॆ कोटॆयंतिरुव, कष्टदल्लिरुववरिगॆ रक्षणॆयन्नु नीडुव शत्रुहर हरियु आगमिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -482,6 +532,11 @@ While they were thus talking, Hari (Krishna), that omniscient and ancient one, t
 Khandava, himself surrounded by a mighty host and filling the atmosphere with the rattle of his chariot-wheels. And Madhava, that tiger among men enhancing that limitless mass of wealth the Pandavas had by that inexhaustible ocean of gems he had brought, enhanced the sorrows of the enemies of the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनकदुंदुभियन्नु तन्न बलद नियंत्रणक्कॆ इरिसि धर्मराजनिगॆ बहळष्टु संपत्तन्नु तॆगॆदुकॊंड पुरुषव्याघ्र माधवनु महा सेनॆयॊंदिगॆ, आ अपरिमित अक्षय रत्नगळ सागरवे उक्किबंदहागॆ रथघोषद शब्धदॊडनॆ आ उत्तम पुरवन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राकारः सर्ववृष्णीनामापत्स्वभयदोऽरिहा ।  
@@ -541,6 +596,11 @@ Khandava, himself surrounded by a mighty host and filling the atmosphere with th
 The capital of the Bharata was gladdened by Krishna's presence just as a dark region is rendered joyful by the sun or a region of still air by a gentle breeze.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बॆळकिल्लदिद्दल्लि सूर्यनिंद हेगो हागॆ मत्तु गाळियिल्लदिद्दल्लि वायुविनिंद हेगो हागॆ भारत पुरवु कृष्णन आगमनवन्नु उत्साहिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्णमापूरयंस्तेषां द्विषच्छोकावहोऽभवत् ।  
@@ -576,6 +636,11 @@ Approaching him joyfully and receiving him with due respect, Yudhishthira enquir
 'O Krishna it is for thee that the whole earth is under my sway.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु संतोषदिंद अवनन्नु बरमाडिकॊंडु यथाविधियागि सत्करिसिदनु. कुशलवन्नु विचारिसि सुखासीननादनंतर आ पुरुषर्षभनु धौम्य-द्वैपायनर सम्मुखदल्लि ऋत्विजरु मत्तु भीमार्जुनर सहित कृष्णनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं मुदाभिसमागम्य सत्कृत्य च यथाविधि।  
@@ -608,6 +673,11 @@ Approaching him joyfully and receiving him with due respect, Yudhishthira enquir
 And, O thou of the Vrishni race, it is through thy grace that vast wealth had been got by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कृष्ण! निन्न कृपॆयिंद सर्व पृथ्वियू नन्न वशदल्लिदॆ. वार्ष्णेय! निन्न अनुग्रहदिंद बहळष्टु धनवन्नू ऒट्टुगूडिसिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वत्कृते पृथिवी सर्वा मद्वशे कृष्ण वर्तते।  
@@ -633,6 +703,11 @@ _युधिष्ठिरने कहा—_ श्रीकृष्ण! �
 And, O son of Devaki, O Madhava, I desire to devote that wealth according to the ordinance, unto superior Brahmanas and the carrier of sacrificial libations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवकीसुत! माधव! ईग नानु ई ऎल्लवन्नू विधिवत्तागि द्विजाग्रर मूलक हव्यवाहक्कॆ उपयोगिसलु बयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहमिच्छामि तत् सर्वं विधिवद् देवकीसुत।  
@@ -656,6 +731,11 @@ And, O son of Devaki, O Madhava, I desire to devote that wealth according to the
 <details><summary>Ganguli</summary>
 
 And, O thou of the Dasarha race, it behoveth thee, O thou of mighty arms, to grant me permission to celebrate a sacrifice along with thee and my younger brothers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! दाशार्ह! निन्नॊंदिगॆ मत्तु अनुजरॊंदिगॆ नानु यागिसलु बयसुत्तेनॆ. अदक्कॆ अप्पणॆयन्नु नीडबेकु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -688,6 +768,11 @@ And, O thou of the Dasarha race, it behoveth thee, O thou of mighty arms, to gra
 Therefore, O Govinda, O thou of long arms, install thyself at that sacrifice; for, O thou of the Dasarha race, if thou performed the sacrifice, I shall be cleansed of sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाभुज गॊविंद! दाशार्ह! नीनु ननगॆ इदक्कॆ दीक्षॆयन्नु नीडु. निन्न इष्टदंतॆ इदु नडॆदरॆ नानु दोषवन्नु हॊंदुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् दीक्षापय गोविन्द त्वमात्मानं महाभुज।  
@@ -712,6 +797,11 @@ Therefore, O Govinda, O thou of long arms, install thyself at that sacrifice; fo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! विभो! नीनु अनुज्ञॆयन्नित्तरॆ तम्मंदिरॊडनॆ उत्तम क्रतुवन्नु साधिसबल्लॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -750,6 +840,11 @@ Therefore, O Govinda, O thou of long arms, install thyself at that sacrifice; fo
 Or, O exalted one, grant permission for myself being installed at the sacrifice along with these my younger brothers, for permitted by thee, O Krishna. I shall be able to enjoy the fruit of an excellent sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन बहु गुणगळन्नु विस्तरिसुत्ता कृष्णनु उत्तरिसिदनु: “राजशार्दूल! नीनु साम्राटनागलु अर्हनागिद्दीयॆ. महाक्रतुवन्नू कैगॊळ्ळुत्तीयॆ. नीनु अदन्नु गळिसिदॆयादरॆ नावु कृतकृत्यरागुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं कृष्णः प्रत्युवाचेदं बहूक्त्वा गुणविस्तरम्।  
@@ -782,6 +877,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued,--"Unto Yudhisthira after he had said this, Krishna, extolling his virtues, said.--'Thou, O tiger among kings, deservest imperial dignity. Let, therefore, the great sacrifice be performed by thee. And if thou performest that sacrifice an obtainest its fruit we all shall regard ourselves as crowned with success. I am always engaged in seeking good. Perform thou then the sacrifice thou desirest. Employ me also in some office for that purpose, for I should obey all thy commands.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न श्रेयस्सिगॆ नानु बद्धनागिरुवाग निनगिष्टवाद यज्ञवन्नु याजिसु. नन्नन्नू ई कॆलसदल्लि तॊडगिसिको. नीनु हेळिदुदॆल्लवन्नू नानु माडुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -825,6 +925,11 @@ Vaisampayana continued,--"Unto Yudhisthira after he had said this, Krishna, exto
 Yudhisthira replied--O Krishna, my resolve is already crowned with fruit, and success also is surely mine, when thou, O Harishikesa, hast arrived here agreeably to my wish!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “कृष्ण! हृषीकेश! नीनु निनगिष्टबंदहागॆ नन्नॊडनिद्दीयॆयादरॆ नन्न संकल्पवु सफलवायितु मत्तु नन्न सिद्धियू निश्चयवायितु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सफलः कृष्ण संकल्पः सिद्धिश्च नियता मम।  
@@ -855,6 +960,11 @@ _युधिष्ठिर बोले—_ श्रीकृष्ण मे
 Vaisampayana continued,--"Commanded by Krishna, the son of Pandu along with his brothers set himself upon collecting the materials for the performance of the Rajasuya sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ कृष्णनिंद अनुमतियन्नु पडॆद पांडवनु भ्रातृगळ सहित राजसूयक्कॆ साधनगळ एर्पाडुमाडलु प्रारंभिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुज्ञातस्तु कृष्णेन पाण्डवो भ्रातृभिः सह।  
@@ -880,6 +990,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And that chastiser of all foes, the son of Pandu, then commanded Sahadeva that foremost of all warriors and all ministers also, saying,--Let persons be appointed to collect without loss of time, all those articles which the Brahmanas have directed as necessary for the performance of this sacrifice, and all materials and auspicious necessaries that Dhaumya may order as required for it, each of the kind needed and one after another in due order.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरिनिबर्हण पांडवनु योद्धरल्लि श्रेष्ठ सहदेव मत्तु ऎल्ल मंत्रिगळिगॆ आज्ञापिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्त्वाज्ञापयामास पाण्डवोऽरिनिबर्हणः ।  
@@ -901,6 +1016,11 @@ And that chastiser of all foes, the son of Pandu, then commanded Sahadeva that f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ई क्रतुविन यज्ञांगवागि द्विजरु एनॆल्ल मंगल उपकरणगळु बेकॆंदु हेळुत्तारो आ ऎल्लन्नू मत्तु धौम्यनु हेळुव अधियज्ञद पदार्थगळन्नॆल्लवन्नू बेगने योग्य पुरुषरु यथाक्रमवागि ऒट्टुगूडिसलि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -942,6 +1062,15 @@ And that chastiser of all foes, the son of Pandu, then commanded Sahadeva that f
 Let Indrasena and Visoka and Puru with Arjuna for his charioteer be engaged to collect food if they are to please me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रसेन[^bmr_02_030_30_1], विशोक[^bmr_02_030_30_2], अर्जुनसारथि पुरु इवरु नन्न प्रीति- इष्टदंतॆ आहार-ऊटद व्यवस्थॆयन्नु वहिसिकॊळ्ळबेकु.
+
+[^bmr_02_030_30_1]: युधिष्ठिरन सारथि.
+
+[^bmr_02_030_30_2]: भीमसेनन सारथि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रसेनो विशोकश्च पूरुश्चार्जुनसारथिः ।  
@@ -965,6 +1094,11 @@ Let Indrasena and Visoka and Puru with Arjuna for his charioteer be engaged to c
 <details><summary>Ganguli</summary>
 
 Let these foremost of the Kurus also gather every article of agreeable taste and smell that may delight and attract the hearts of the Brahmanas.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुसत्तम! द्विजरिगॆ प्रीतिकरवू मनोहरवू आद ऎल्ल बयकॆगळन्नू पूरैसुव रसगंधसमन्वित आहारवन्नु तरिसि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -995,6 +1129,11 @@ Let these foremost of the Kurus also gather every article of agreeable taste and
 <details><summary>Ganguli</summary>
 
 "Simultaneously with these words of king Yudhisthira the just, Sahadeva that foremost of warriors, having accomplished everything, represented the matter to the king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म धर्मराजन ई मातुगळन्नु केळिद तक्षणवे योद्धरल्लि श्रेष्ठ सहदेवनु अवॆल्लवन्नू एर्पडिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1028,6 +1167,11 @@ Let these foremost of the Kurus also gather every article of agreeable taste and
 And Dwaipayana, O king, then appointed as sacrificial priests exalted Brahmanas that were like the Vedas themselves in embodied forms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नंतर द्वैपायननु साक्षात् वेदगळे मूर्तिमत्तरागिद्दरो ऎन्नुव महाभाग द्विज ऋत्विजरन्नु करॆयिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्वैपायनो राजन्नृत्विजः समुपानयत्।  
@@ -1051,6 +1195,11 @@ And Dwaipayana, O king, then appointed as sacrificial priests exalted Brahmanas 
 <details><summary>Ganguli</summary>
 
 The son of Satyavati became himself the Brahma of that sacrifice. And that bull of the Dhananjaya race, Susaman, became the chanter of the Vedic (Sama) hymns.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वयं सत्यवतीसुतनु अदर ब्रह्मत्ववन्नु वहिसिकॊंडनु. धनंजयर ऋषभ सुसामनु सामगनादनु. ब्रह्मिष्ट सत्तम याज्ञवल्क्यनु अध्वर्युवादनु. धौम्यन सहित वसुपुत्र पैलनु होतारनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1108,6 +1257,11 @@ Yajnavalkya devoted to Brahma became the Adhyaryu, and Paila--the son of Vasu an
 And O bull of the Bharata race, the disciples and the sons of these men, all well-acquainted with the Vedas and the branches of the Vedas, became Hotragts. And all of them, having uttered benedictions and recited the object of the sacrifice, worshipped, according to the ordinance the large sacrificial compound. Commanded by the Brahmanas, builders and artificers erected numerous edifices there that were spacious and well-perfumed like unto the temples of the gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! वेद वेदांगपारगराद इवर शिष्यवर्ग मत्तु पुत्ररु ऎल्लरू होत्रगरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतेषां पुत्रवर्गाश्च शिष्याश्च भरतर्षभ।  
@@ -1138,6 +1292,11 @@ And O bull of the Bharata race, the disciples and the sons of these men, all wel
 After these were finished, that best of kings and that bull among men Yudhishthira. commanded his chief adviser Sahadeva, saying,--'Despatch thou, without loss of time, messengers endued with speed to invite all to the sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वाचन पुण्याहादिगळन्नु विधिवत्तागि पूरैसि आ महा देवयज्ञवन्नु शास्त्रोक्तवागि नियोजिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वाचयित्वा पुण्याहमूहयित्वा च तं विधिम्।  
@@ -1162,6 +1321,11 @@ After these were finished, that best of kings and that bull among men Yudhishthi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अप्पणॆय मेरॆगॆ शिल्पिगळु उळियलिक्कॆंदु देवतॆगळ मनॆगळंतिरुव रत्नगळिंद अलंकृत विशाल मनॆगळन्नु निर्मिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1197,6 +1361,13 @@ And Sahadeva, hearing these words of the king, despatched messengers telling the
 Vaisampayana continued,--"Endued with speed, these messengers then, thus commanded, invited everybody according to the orders of the Pandava, without losing any time, and brought with them many persons, both friends and strangers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कुरुसत्तम राजसत्तम राजनु तन्न सद्यद मंत्रि सहदेवनिगॆ आज्ञॆयन्नित्तनु:
+
+“आमंत्रणक्कॆंदु नीनु वेगवागि होगबल्ल दूतरन्नु कळुहिसु!” राजन ई मातुगळन्नु केळिद कूडले दूतरन्नु कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत आज्ञापयामास स राजा राजसत्तमः।  
@@ -1218,6 +1389,11 @@ Vaisampayana continued,--"Endued with speed, these messengers then, thus command
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“राष्ट्रगळन्नु, ब्राह्मणरन्नु मत्तु भूमिपरन्नु आमंत्रिसि! गौरवक्कॆ अर्ह ऎल्ल वैश्यरन्नू शूद्ररन्नू करॆदकॊंडु बन्नि!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1245,6 +1421,11 @@ Vaisampayana continued,--"Endued with speed, these messengers then, thus command
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवेयन शासनदंतॆ अवरु सर्व महीपालरन्नू आमंत्रिसिदरु. इन्नू इतररिगू कळुहिसलायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समाज्ञप्तास्ततो दूताः पाण्डवेयस्य शासनात्।  
@@ -1271,6 +1452,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Then, O Bharata, the Brahmanas at the proper time installed Yudhishthira the son of Kunti at the Rajasuya sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आ समयदल्लि यथाकालदल्लि विप्ररु राजसूयक्कॆंदु कुंतीपुत्र युधिष्ठिरनिगॆ दीक्षॆयन्नु नीडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते तु यथाकालं कुन्तीपुत्रं युधिष्ठिरम्।  
@@ -1290,6 +1476,11 @@ Then, O Bharata, the Brahmanas at the proper time installed Yudhishthira the son
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दीक्षितनाद नृपश्रेष्ठ धर्मात्म धर्मराज युधिष्ठिरनु सहस्रारु विप्ररिंद, भ्रातृगळिंद, बांधवरिंद, मित्ररिंद, सचिवरिंद, नाना देशगळिंद बंदु सेरिद्द क्षत्रिय मनुष्येंद्ररिंद, अमात्यरिंद, सुत्तुवरॆयल्पट्टु धर्मने मूर्तिमत्तागिरुवंतॆ यज्ञवेदिकॆयन्नु प्रवेशिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1349,6 +1540,11 @@ And after the ceremony of installation was over, that foremost of men, the virtu
 Numerous Brahmanas, well-skilled in all branches of knowledge and versed in the Vedas and their several branches, began to pour in from various countries. Thousands of craftsmen, at the command of king Yudhishthira the just, erected for those Brahmanas with their attendants separate habitations well-provided with food and clothes and the fruits and flowers of every season.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बेरॆ बेरॆ देशगळिंद सर्वविध्यॆगळल्लि निष्णात वेदवेदांगपारंगत ब्राह्मणरु अल्लिगॆ बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आजग्मुर्ब्राह्मणास्तत्र विषयेभ्यस्ततस्ततः ॥ ४६ ॥  
@@ -1375,6 +1571,11 @@ Numerous Brahmanas, well-skilled in all branches of knowledge and versed in the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरिगॆ उळिदुकॊळ्ळलु धर्मराजन शासनदंतॆ अवरॊंदिगॆ बंदवरिगू साकागुवष्टु आहार-शयनगळिंद सुसज्जित, सर्व ऋतुगळिगॆ युक्त सौलभ्यगळिंद कूडिद सहस्रारु प्रत्येक प्रत्येक वसतिगृहगळन्नु शिल्पिगळु निर्मिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1405,6 +1606,11 @@ Numerous Brahmanas, well-skilled in all branches of knowledge and versed in the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! चॆन्नागि सत्कृतरागि ब्राह्मणरु अल्लिये कथॆगळन्नु हेळुत्ता, नटनर्तकरन्नु नोडुत्ता वासिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषु ते न्यवसन् राजन् ब्राह्मणा नृपसत्कृताः।  
@@ -1428,6 +1634,11 @@ Numerous Brahmanas, well-skilled in all branches of knowledge and versed in the 
 <details><summary>Ganguli</summary>
 
 And, O king, duly worshipped by the monarch the Brahmanas continued to reside there passing their time in conversation on diverse topics and beholding the performances of actors and dancers. And the clamour of high-souled Brahmanas, cheerfully eating and talking, was heard there without intermission.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संतोषदिंद ऊटमाडुत्तिद्द मत्तु मातनाडुत्तिद्द आ महात्म विप्रर महा ध्वनियु हगलू रात्रि केळिबरुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1455,6 +1666,11 @@ And, O king, duly worshipped by the monarch the Brahmanas continued to reside th
 'Give,' and 'Eat' were the words that were heard there incessantly and every day.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“इदन्नु कॊडि! कॊडि! मत्तु भोजनमाडि! भोजन माडि!” ई प्रकारद मातुगळु अल्लि नित्यवू केळिबरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीयतां दीयतामेषां भुज्यतां भुज्यतामिति।  
@@ -1478,6 +1694,11 @@ And, O king, duly worshipped by the monarch the Brahmanas continued to reside th
 <details><summary>Ganguli</summary>
 
 And, O Bharata, king Yudhishthira the just gave unto each of those Brahmanas thousands of kine and beds and gold coins and damsels.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! धर्मराजनु अवरिगॆ प्रत्येकवागि ऒंदु लक्ष गोवुगळन्नु, शयनगळन्नु, चिन्न मत्तु दासियरन्नु नीडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1510,6 +1731,11 @@ And, O Bharata, king Yudhishthira the just gave unto each of those Brahmanas tho
 Thus commenced on earth the sacrifice of that unrivalled hero, the illustrious son of Pandu, like the sacrifice in heaven of Sakra himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति स्वर्गदल्लि शक्रनु हेगो हागॆ पृथ्वियल्लि एकैक वीर महात्म पांडवन यज्ञवु प्रारंभगॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रावर्ततैवं यज्ञः स पाण्डवस्य महात्मनः।  
@@ -1537,6 +1763,11 @@ Thus commenced on earth the sacrifice of that unrivalled hero, the illustrious s
 Then that bull among men, king Yudhishthira despatched Nakula the son of Pandu unto Hastinapura to bring Bhishma and Drona, Dhritarashtra and Vidura and Kripa and those amongst his cousins that were well-disposed towards him."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राज युधिष्ठिरनु पांडव नकुलनन्नु हस्तिनापुरक्कॆ भरतर्षभ भीष्म, द्रोण, धृतराष्ट्र, कृप, तम्मंदिरु, मत्तु युधिष्ठिरनल्लि अनुरक्तरागिद्द ऎल्लरन्नू आह्वानिसलु कळुहिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरो राजा प्रेषयामास पाण्डवम्।  
@@ -1548,6 +1779,11 @@ Then that bull among men, king Yudhishthira despatched Nakula the son of Pandu u
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर पुरुषोतम राजा युधिष्ठिरने भीष्म, द्रोणाचार्य, धृतराष्ट्र, विदुर, कृपाचार्य तथा दुर्योधन आदि सब भाइयों एवं अपनेमें अनुराग रखनेवाले अन्य जो लोग वहाँ रहते थे, उन सबको बुलानेके लिये पाण्डुपुत्र नकुलको हस्तिनापुर भेजा॥५४-५५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि राजसूयिकपर्वदल्लि राजसूयदीक्षॆ ऎन्नुव मूवत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

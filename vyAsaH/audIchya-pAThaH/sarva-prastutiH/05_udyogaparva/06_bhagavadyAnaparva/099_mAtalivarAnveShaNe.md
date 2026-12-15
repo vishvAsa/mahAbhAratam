@@ -14,6 +14,11 @@ title_full = "099 नारदजीके द्वारा पातालल
 
 नारदजीके द्वारा पाताललोकका प्रदर्शण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नारदनु मातलिगॆ नागलोकद नाभिस्थळवाद दैत्यर पातालपुरवन्नु तोरिसिदुदु (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "099 नारदजीके द्वारा पातालल
 <details><summary>Ganguli</summary>
 
 "Narada continued, 'Here in the very centre of the world of the Nagas is situated the city known by the name of Patalam. Celebrated over all the universe, it is worshipped by the Daityas and the Danavas. Creatures inhabiting the earth, if brought hither by force of the water's current, shriek loudly, afflicted with fear.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “इल्लि, नागलोकद नाभिस्थळदल्लि पातालवॆंदु विख्यात दैत्य-दानव सेवित पुरविदॆ.
+
+नीरिन प्रवाहदिंद ऎळॆदु तरल्पट्ट भूमिय जीविगळु भयपीडितरागि जोरागि चीरुत्ता इदन्नु प्रवेशिसुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +82,11 @@ _नारदजी बोले—_ मातले! यह जो नागल
 Here the fire known by the name of the Asura-fire and which is fed by water, continually blazeth forth. Held fast by the flat of the celestials, it moveth not, regarding itself as bound and confined. It was here that' the gods, having first vanquished and slain their foes, quaffed the Amrita and deposited the residue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीरन्ने उण्णुव असुरोग्नियु सततवू इल्लि उरियुत्तिरुत्तदॆ. धृतात्मर व्यापारदिंद निबद्धवागि चलिसदे निंतिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रासुरोऽग्निः सततं दीप्यते वारिभोजनः।  
@@ -100,6 +117,11 @@ Here the fire known by the name of the Asura-fire and which is fed by water, con
 It is from this place that the waning and waxing of the moon are seen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लिये सुररु शत्रुगळन्नु संहरिसि अमृतवन्नु कुडिदु, उळिदुदन्नु इट्टरु. इल्लिये चंद्रन हानि-वृद्धिगळु तोरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रामृतं सुरैः पीत्वा निहितं निहतारिभिः।  
@@ -128,6 +150,11 @@ It is from this place that the waning and waxing of the moon are seen.
 <details><summary>Ganguli</summary>
 
 It is here that son of Aditi, the Horse-headed (Vishnu), on the recurrence of every auspicious occasion, riseth, filling at such times the universe, otherwise called Suvarna, with the sound of Vedic hymns and Mantras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिये दिव्य हयशिरनु पर्व पर्वगळ कालगळल्लि मेलॆद्दु जगत्तन्नु सुवर्ण प्रकाशदिंद मत्तु वेदघोषदिंद तुंबिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -166,6 +193,11 @@ It is here that son of Aditi, the Horse-headed (Vishnu), on the recurrence of ev
 And because all watery forms such as the Moon and others shower their water on the region, therefore hath this excellent region been called Patala.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल जलमूर्तयगळु इल्लि नीरन्नु सुरिसुवुदरिंद ई उत्तम पुरवन्नु पातालवॆंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मादलं समस्तास्ताः पतन्ति जलमूर्तयः।  
@@ -196,6 +228,11 @@ And because all watery forms such as the Moon and others shower their water on t
 It is from here that the celestial elephant Airavata, for the benefit of the universe, taketh up cool water in order to impart it to the clouds, and it is that water which Indra poureth down as rain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लिंदले जगत्तिन हितक्कागि ऐरावतवु नीरन्नु हिडिदु मेघगळ मेलॆ चॆल्लुत्तदॆ. अदन्ने महेंद्रनु शीतल मळॆयागि सुरिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऐरावणोऽस्मात् सलिलं गृहीत्वा जगतो हितः।  
@@ -219,6 +256,11 @@ It is from here that the celestial elephant Airavata, for the benefit of the uni
 <details><summary>Ganguli</summary>
 
 Here dwell diverse kinds of aquatic animals, of various shapes such as the Timi and others, which subsist on the rays of the moon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि नाना विधद, आकारद, तिमि मॊदलाद जलचारिणिगळु सोमप्रभॆयन्नु कुडिदु नीरिनल्लि वासिसुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -246,6 +288,11 @@ Here dwell diverse kinds of aquatic animals, of various shapes such as the Timi 
 O charioteer, here are many kinds of creatures that die during the day, being pierced by the rays of the sun, but all of whom revive in the night, the reason being that the moon, rising here every day, laying those deceased creatures with Amrita by means of rays, that constitute his arms, resuscitate them by that touch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूत! अल्लि पातालतलदल्लि वासिसुववु सूर्यन किरणगळिंद सीळि हगलिनल्लि सायुत्तवॆ मत्तु अवु रात्रियल्लि पुनः जीविसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र सूर्यांशुभिर्भिन्नाः पातालतलमाश्रिताः ।  
@@ -270,6 +317,11 @@ O charioteer, here are many kinds of creatures that die during the day, being pi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू रात्रियल्लि उदयिसुव चंद्रनु तन्न रश्मिगळिंद अमृतवन्नु मुट्टि देहिगळन्नु मुट्टि अवुगळन्नु जीवंतगॊळिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +348,11 @@ O charioteer, here are many kinds of creatures that die during the day, being pi
 Deprived of their prosperity by Vasava, it is here that many sinful Danavas live confined, defeated by him and afflicted by Time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि अधर्मनिरत दैत्यरु कालनिंद कट्टल्पट्टु पीडितरागि, वासवनिंद श्रीयन्नु कळॆदुकॊंडु वासिसुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र तेऽधर्मनिरता बद्धाः कालेन पीडिताः।  
@@ -315,6 +372,11 @@ Deprived of their prosperity by Vasava, it is here that many sinful Danavas live
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि सर्वभूतमहेश्वर भूतपतियु सर्वभूतगळिगागि उत्तम तपस्सन्नु तपिसिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +401,11 @@ Deprived of their prosperity by Vasava, it is here that many sinful Danavas live
 <details><summary>Ganguli</summary>
 
 It was here that the Lord of creatures--that great Master of all created things--Mahadeva--had practised the severest of ascetic austerities for the benefit of all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि स्वाध्यायदिंद बडकलागि प्राणगळन्नु तॊरॆदु स्वर्गगळन्नु गॆद्द गोव्रति विप्र महर्षिगळु वासिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -371,6 +438,11 @@ It was here that the Lord of creatures--that great Master of all created things-
 Here dwell many regenerate and great Rishis observant of vows called 'Go' and emaciated with the recitation and study of the Vedas, and who, having suspended the vital air called Prana, have attained to heaven by force of their austerities. A man is said to adopt the vow called Go, when he sleepeth wherever he listeth, and when he subsisteth on anything that others place before him, and is clad with robes that others may supply.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लिरुवनो अल्लिये नित्यवू मलगुव, इतररु नीडिदुदन्नु तिन्नुव, इतररु नीडिदुदन्नु उट्टुकॊळ्ळुववनन्नु गोव्रत ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्रतत्रशयो नित्यं येन केनचिदाशितः।  
@@ -401,6 +473,11 @@ Here dwell many regenerate and great Rishis observant of vows called 'Go' and em
 Here in the race of the celebrated elephant Supratika were born those best of elephants known by the names of Airavata, Vamana, Kumuda and Anjana, the first being the king of his tribe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुप्रतीकन वंशदल्लि वारणसत्तमराद नागराज ऐरावत, वामन, कुमुद, मत्तु अंजनरु जनिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऐरावणो नागराजो वामनः कुमुदोऽञ्जनः।  
@@ -426,6 +503,11 @@ Here in the race of the celebrated elephant Supratika were born those best of el
 Look, O Matali, if there be any bridegroom here, that is distinguished by the possession of superior merits, for then I will go to him for respectfully soliciting him to accept thy daughter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातली! इल्लि यारादरू निनगिष्टनाद गुणवंत वरनिद्दानॆयो नोडु. अवनल्लिगॆ होगि निन्न मगळन्नु वरिसुवंतॆ प्रयत्निसोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य यद्यत्र ते कश्चिद् रोचते गुणतो वरः।  
@@ -445,6 +527,11 @@ Look, O Matali, if there be any bridegroom here, that is distinguished by the po
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई नीरिनल्लि श्रीयिंद बॆळगुत्तिरुव अंडवन्नु नोडु! सृष्टिय समयदिंद इदु इल्लिदॆ. ऒडॆयुवुदू इल्ल, चलिसुवुदू इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -476,6 +563,11 @@ Look, O Matali, if there be any bridegroom here, that is distinguished by the po
 Behold, here lieth an egg in these waters, blazing with beauty. From the commencement of the creation it is here. It moveth not, nor doth it burst. I have never heard any body speaking of its birth or nature.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदर हुट्टिन अथवा स्वभावद कुरितु मातनाडिद्दुदन्नु नानु केळलिल्ल. इदर तंदॆ-तायियरन्नु कूड यारू अरियरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्य जातिं निसर्गं वा कथ्यमानं शृणोमि वै।  
@@ -504,6 +596,11 @@ Behold, here lieth an egg in these waters, blazing with beauty. From the commenc
 <details><summary>Ganguli</summary>
 
 Nobody knoweth who its father or mother is.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मातली! अंतकालवु बंदाग इदरिंद महान् अग्नियु हॊरहॊम्मि, मूरु लोकगळल्लिरुव सर्व सचराचरगळन्नू सुडुत्तदॆ ऎंदु केळिद्देवॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -537,6 +634,11 @@ It is said, O Matali, that when the end of the world cometh, mighty fire burst f
 [^g5_5_99_1_n3]: Patauti Jalam sravantiti patalam. Thus Nilakantha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कण्वनु हेळिदनु: “नारदन मातुगळन्नु केळिद मातलियु “इल्लि ननगॆ यारू इष्टवागलिल्ल. बेरॆ ऎल्लियादरू बेगने होगोण!” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातलिस्त्वब्रवीच्छ्रुत्वा नारदस्याथ भाषितम् ।  
@@ -546,6 +648,11 @@ It is said, O Matali, that when the end of the world cometh, mighty fire burst f
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नारदजीका यह भाषण सुनकर मातलिने कहा—‘यहाँ मुझे कोई भी वर पसंद नहीं आया; अतः शीघ्र ही अन्यत्र कहीं चलिये’॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि मातलिवरान्वेषणॆयल्लि तॊंभत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

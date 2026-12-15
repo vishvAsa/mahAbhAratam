@@ -14,6 +14,11 @@ title_full = "156 अत्रि और च्यवन ऋषिके प्�
 
 अत्रि और च्यवन ऋषिके प्रभावका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अत्रिय महात्म्यॆ (1-14). च्यवनन महात्म्यॆ (15-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "156 अत्रि और च्यवन ऋषिके प्�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Thus addressed, Arjuna remained silent. The god of wind once more addressed him, saying, 'Hear me, O foremost one of the Haihayas, as I narrate to thee the achievement of the high-souled Atri.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “वायुवु हीगॆ हेळलु अर्जुननु सुम्मनादनु. नंतर वायुवु मुंदुवरिसि हेळिदनु: “हैहयश्रेष्ठ! सुमहात्म अत्रिय कर्मगळन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 Once on a time as the gods and Danavas were fighting each other in the dark, Rahu pierced both Surya and Soma with his arrows. The gods, overwhelmed by darkness, began to fall before the mighty Danavas, O foremost of kings!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राहुवु सोम-भास्कररन्नु शरगळिंद गायगॊळिसिदुदरिंद देव-दानवरु घोर अंधकारदल्लिये युद्धमाडबेकायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घोरे तमस्ययुध्यन्त सहिता देवदानवाः।  
@@ -78,6 +93,11 @@ Once on a time as the gods and Danavas were fighting each other in the dark, Rah
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृपतिशार्दूल! आग तमस्सिनिंद ग्रस्तरागिद्द देवतॆगळन्नु बलियॊंदिगिद्द दानवरु संहरिसुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -108,6 +128,17 @@ Once on a time as the gods and Danavas were fighting each other in the dark, Rah
 Repeatedly struck by the Asuras, the denizens of heaven began to lose their strength. They then beheld the learned Brahmana Atri, endued with wealth of penances, engaged in the observance of austerities. Addressing that Rishi who had conquered all his senses and in whom wrath had been extinguished, they said 'Behold, O Rishi, these two, viz., Soma and Surya, who have both been pierced by the Asuras with their arrows! In consequence of this, darkness has overtaken us, and we are being struck down by the foe. We do not see the end of our troubles! Do thou, O lord of great puissance, rescue us from this great fear.'
 
 "The Rishi said, 'How, indeed, shall I protect you?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+असुररिंद वधिसल्पट्टु क्षीणप्राणराद दिवौकसरु महावनदल्लि तपस्सन्नाचरिसुत्तिद्द विप्र अत्रियन्नु नोडिदरु.
+
+शांतक्रोधि[^bmr_13_141_141_1] जितेंद्रिय अत्रिगॆ देवतॆगळु हेळिदरु: “चंद्रादित्यरिब्बरन्नू असुररु बाणगळिंद हॊडॆदु गायगॊळिसिद्दारॆ.
+
+[^bmr_13_141_141_1]: अत्रिय क्रोधवू शांतवागित्तु.
+
+प्रभो! तमस्सिनिंद आवृतरागिरुव नम्मन्नू कूड शत्रुगळु वधिसुत्तिद्दारॆ. नमगॆ शांतियॆंबुदे इल्लदागिदॆ. ई भयदिंद नम्मन्नु कापाडु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -154,6 +185,11 @@ Repeatedly struck by the Asuras, the denizens of heaven began to lose their stre
 They answered, saying, 'Do thou thyself become Chandramas. Do thou also become the sun, and do thou begin to slay these robbers!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“निम्मन्नु नानु हेगॆ रक्षिसबेकु?” ऎंदु अत्रियु केळलु  देवतॆगळु “कत्तलॆयन्नु होगलाडिसुव चंद्रनागु. सूर्यनागु. मत्तु नम्म शत्रुगळन्नु कॊल्लुववनागु!” ऎंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं रक्षामि भवतस्तेऽब्रुवंश्चन्द्रमा भव।  
@@ -180,6 +216,15 @@ _अत्रिने कहा—_ मैं किस प्रकार आ�
 <details><summary>Ganguli</summary>
 
 Thus solicited by them, Atri assumed the form of the darkness-destroying Soma. Indeed, in consequence of his agreeable disposition, he began to look as handsome and delightful as Soma himself. Beholding that the real Soma and the real Surya had become darkened by the shafts of the foe, Atri, assuming the forms of those luminaries, began to shine forth in splendour over the field of battle, aided by the puissance of his penances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि अत्रियादरो सूर्यन सौम्यभाववन्नु नोडि अवनन्ने प्रतिबिंबिसुव कत्तलॆयन्नु होगलाडिसुव शशियादनु. [^bmr_13_141_141_2]
+
+[^bmr_13_141_141_2]: अपश्यत्सौम्यभावाच्च सोमवत्प्रियदर्शनः।।   (गीता प्रॆस्).
+
+पार्थिव! सोम मत्तु सूर्यरु प्रभॆयिंद इल्लदिरुवुदन्नु नोडि अत्रियु तन्न तपस्सिनिंद युद्धदल्लि प्रकाशवन्नित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -212,6 +257,17 @@ Thus solicited by them, Atri assumed the form of the darkness-destroying Soma. I
 Verily Atri made the universe blaze forth in light, dispelling all its darkness. By putting forth his puissance, he also subjugated the vast multitudes of those enemies of the deities. Beholding those great Asuras burnt by Atri, the gods also, protected by Atri's energy, began to despatch them quickly. Putting forth his prowess and mastering all his energy, it was even in this way that Atri illumined the god of day, rescued the deities, and slew the Asuras! Even this was the feat that regenerate one, aided by his sacred fire,--that silent reciter of Mantras, that one clad in deer-skins,--accomplished! Behold, O royal sage, that act achieved by that Rishi who subsisted upon fruits only!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जगत्तिन कत्तलॆयन्नु होगलाडिसि ऎल्लवन्नू बॆळगिसिदनु. तन्न तेजस्सिनिंद अवनु देवतॆगळ शत्रुसंघगळन्नू सोलिसिदनु.
+
+अत्रियु दहिसुत्तिद्द आ महासुररन्नु नोडि, अत्रिरक्षितराद देवतॆगळु पराक्रमदिंद अवरन्नु संहरिसिदरु.
+
+अवनु सूर्यनन्नु बॆळगुवंतॆ माडिदनु. देवतॆगळन्नु रक्षिसिदनु मत्तु असुररन्नु संहरिसिदनु. अत्रियु तन्न उत्तम तेजस्सिनिंद सोमत्ववन्नु पडॆदुकॊंडनु. [^bmr_13_141_141_3]
+
+[^bmr_13_141_141_3]: सामार्थ्यं (भारत दर्शन) .
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यजयच्छत्रुसंघांश्च देवानां स्वेन तेजसा।  
@@ -242,6 +298,13 @@ Verily Atri made the universe blaze forth in light, dispelling all its darkness.
 I have thus narrated to thee, in detail, the feat of the high-souled Atri. Shall I go on! Or, will you say anything? Is there a Kshatriya that is superior to this regenerate Rishi?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजर्षे! कृष्णाजिनवन्नु उट्टुकॊंडु फलगळन्ने तिन्नुत्ता जपमाडुव आ अद्वितीय मुनि अत्रियु माडिद कर्मवन्नादरू नोडु!
+
+सुमहात्मा अत्रिय कर्मगळन्नू विस्तारवागि हेळिद्देनॆ. अत्रिगिंतलू श्रेष्ठनाद क्षत्रियनिद्दरॆ हेळु अथवा नानु मुंदुवरिसि हेळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रिणा त्वथ सामर्थ्यं कृतमुत्तमतेजसा।  
@@ -268,6 +331,11 @@ I have thus narrated to thee, in detail, the feat of the high-souled Atri. Shall
 <details><summary>Ganguli</summary>
 
 "Thus addressed, Arjuna remained silent.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वायुवु हीगॆ हेळलु अर्जुननु सुम्मनिद्दनु. अनंतर वायुवु पुनः हेळिदनु: “राजन्! महात्म च्यवनन कर्मवन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -299,6 +367,11 @@ The god of wind once more spake unto him, 'Hear, O king, the feat achieved by th
 "Chyavana said, 'The twin Aswins shall drink Soma with all of you!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अश्विनियरन्नु केळिद च्यवननु पाकशासननिगॆ “देवतॆगळॊंदिगॆ अश्विनियरन्नू सोमपरन्नागि माडु!” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्विनोः प्रतिसंश्रुत्य च्यवनः पाकशासनम्।  
@@ -323,6 +396,11 @@ The god of wind once more spake unto him, 'Hear, O king, the feat achieved by th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “नम्मिंद वर्जितराद इवरु हेगॆ तानॆ सोमपरागबल्लरु? इवरु देवतॆगळॊंदिगॆ समानरागि बॆरॆयलाररु. आदुदरिंद इदन्नु ननगॆ हेळबेड!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -430,6 +508,13 @@ Let the gods do what I have said. By acting according to those words, the gods w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाव्रत! अश्विनियरॊंदिगॆ नावु सोमवन्नु कुडियलु बयसुवुदिल्ल. अन्यरु बयसिदरॆ अवरॊंदिगॆ बेकादरॆ सोमपानवन्नु माडलि. आदरॆ नानु मात्र इवरॊंदिगॆ सोमपानवन्नु माडुवुदिल्ल.” [^bmr_13_141_141_4]
+
+[^bmr_13_141_141_4]: अश्विभ्यां सह सोमं वै न पास्यामि द्विजोत्तम।   (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्विभ्यां सह सोमं वै न पास्यामि द्विजोत्तम।  
@@ -458,6 +543,11 @@ _इन्द्रने कहा—_ द्विजश्रेष्ठ! �
 <details><summary>Ganguli</summary>
 
 By acting otherwise, evil will overtake them.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+च्यवननु हेळिदनु: “बलसूदन! नन्न वचनदंतॆ माडदे इद्दरॆ यज्ञदल्लि नन्न पीडॆगॊळगागि ऒडनॆये इवरॊंदिगॆ सोमवन्नु कुडियुत्तीयॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -494,6 +584,11 @@ _च्यवनने कहा—_ बलसूदन! यदि तुम स
 "The god of wind said, 'Then Chyavana, taking the Aswins with him, commenced a great religious rite for their benefit. The gods all became stupefied by Chyavana with his Mantras. Beholding that feat commenced by Chyavana, Indra became incensed with wrath. Taking up a huge mountain he ran against that Rishi. The chief of the deities was also armed with the thunderbolt. Then the illustrious Chyavana, endued with penances, cast an angry glance upon Indra as he advanced. Throwing a little water at him, he paralysed the chief of the deities with his thunderbolt and mountain. As the result of the religious rite he had commenced, he created a terrible Asura hostile to Indra. Made of the libations he had poured on the sacred fire, that Asura was called Mada, of mouth gaping wide. Even such was the Asura that the great ascetic created with the aid of Mantras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर अश्विनियर हितार्थवागि च्यवननु यज्ञकर्मवन्नु प्रारंभिसिदनु. अवन मंत्रगळिंद सुररु अवशरागिबिट्टरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कर्म समारब्धं हिताय सहसाश्विनोः।  
@@ -513,6 +608,11 @@ _वायुदेवता कहते हैं—_ तदनन्तर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंतह यज्ञवन्नु प्रारंभिसिदुदन्नु नोडि भगवान् इंद्रनु क्रोधमूर्छितनागि सिट्टिनिंद भुगिलॆद्द कण्णुगळिंद दॊड्ड पर्वत मत्तु वर्जवन्नु ऎत्ति हिडिदु च्यवननन्नु आक्रमणिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -534,6 +634,11 @@ _वायुदेवता कहते हैं—_ तदनन्तर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न मेलॆ आक्रमणिसुत्तिद्द अवनन्नु नोडुत्तले तपसान्वित च्यवननु नीरन्नु सिंपडिसि वज्र मत्तु पर्वत समेत इंद्रनन्नु स्तंभगॊळिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -570,6 +675,15 @@ _वायुदेवता कहते हैं—_ तदनन्तर �
 <details><summary>Ganguli</summary>
 
 There were a thousand teeth in his mouth, extending for a hundred yojanas. Of terrible mien, his fangs were two hundred yojanas in length. One of his cheeks rested on the earth and the other touched the heavens. Indeed, all the gods with Vasava seemed to stand at the root of that great Asura's tongue, even as fishes when they enter into the wide open mouth of a leviathan. While standing within the mouth of Mada, the gods held a quick consultation and then addressing Indra, said, 'Do thou soon bend thy head in reverence unto this regenerate personage!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कूडले आ महामुनियु मंत्राहुतिमयनाद महाघोरनाद बायियन्नु कळॆदिद्द मदनॆंब इंद्रशत्रुवन्नू सृष्टिसिदनु.
+
+अवन सहस्रारु दंतगळु नूरु योजन विस्तीर्णवागिद्दवु. अवन परम दारुण कोरॆदाडॆगळु इन्नूरु योजनगळष्टु उद्दवागिद्दवु. अवन दवडॆगळु भूमि-आकाशगळन्नु स्पर्शिसुत्तिदवु.
+
+महासमुद्रदल्लि मीनुगळु तिमिंगिलद बायियन्नु सेरुवंतॆ इंद्रनॊंदिगॆ देवतॆगळॆल्लरू अवन नालिगॆय तुदियल्लि निंतिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -610,6 +724,11 @@ There were a thousand teeth in his mouth, extending for a hundred yojanas. Of te
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मदन बायिय बळि बंदिद्द देवतॆगळु समालोचिसि ऒट्टागि शक्रनिगॆ हेळिदरु: “ई ब्राह्मणनन्नु प्रसन्नगॊळिसु! विगतज्वररागि अश्विनियरॊंदिगॆ सोमवन्नु कुडियोण!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते सम्मन्त्र्य ततो देवा मदस्यास्यसमीपगाः।  
@@ -642,6 +761,13 @@ There were a thousand teeth in his mouth, extending for a hundred yojanas. Of te
 <details><summary>Ganguli</summary>
 
 Freed from every scruple, we shall drink Soma with the Aswins in our company! Then Sakra, bowing down his head unto Chyavana, obeyed his behest. Even thus did Chyavana make the Aswins drinkers of Soma with the other gods. Calling back Mada, the Rishi then assigned him the acts he was to do. That Mada was commanded to take up his residence in dice, in hunting, in drinking, and in women. Hence, O king, those men that betake themselves to these, meet with destruction, without doubt.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर शक्रनु च्यवननन्नु नमस्करिसिदनु. च्यवननू कूड आ अश्विनियरन्नु सोमपरन्नागि माडिदनु.
+
+अनंतर आ वीर्यवान् मुनियु मदनन्नु विभजिसि जूजु, बेटॆ, मद्यपान मत्तु स्त्रीयरल्लि हंचिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -679,6 +805,11 @@ Freed from every scruple, we shall drink Soma with the Aswins in our company! Th
 Hence, one should always cast off these faults to a great distance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नररु इवुगळिंद दूषितरागुत्तारॆ ऎन्नुवुदरल्लि संशयविल्ल. आदुदरिंद नित्यवू नररु इवुगळन्नु दूरदिंदले वर्जिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतैर्दोषैर्नरा राजन् क्षयं यान्ति न संशयः।  
@@ -711,6 +842,11 @@ Hence, one should always cast off these faults to a great distance.
 Thus, O king, I have narrated to thee the feat achieved by Chyavana. Shall I go on? Or, will you say anything in reply? Is there a Kshatriya that is higher than the Brahmana Chyavana?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हीगॆ च्यवनन कर्मवन्नू नानु वर्णिसिद्देनॆ. च्यवननिगिंतलू श्रेष्ठनाद क्षत्रियन्यारादरू इद्दरॆ हेळु. इल्लदिद्दरॆ नानु मुंदुवरिसि हेळुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते च्यवनस्यापि कर्म राजन् प्रकीर्तितम्।  
@@ -720,6 +856,11 @@ Thus, O king, I have narrated to thee the feat achieved by Chyavana. Shall I go 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरेश्वर! यह तुमसे च्यवन मुनिका महान् कर्म भी बताया गया। मैं कहता हूँ—ब्राह्मण श्रेष्ठ हैं अथवा तुम, बताओ कौन-सा क्षत्रिय ब्राह्मणसे श्रेष्ठ है?॥३५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि पवनार्जुनसंवाद ऎन्नुव नूरानल्वत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "071 राजा ऋतुपर्णका विदर्भद
 
 राजा ऋतुपर्णका विदर्भदेशको प्रस्थान, राजा नलके विषयमें वार्ष्णेयका विचार और बाहुककी अद्भुत अश्वसंचालन-कलासे वार्ष्णेय और ऋतुपर्णका प्रभावित होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दमयंतिय स्वयंवरक्कॆ होग बयसिद ऋतुपर्णनु बाहुकनन्नु मरुदिन सूर्योदयदॊळगॆ कुंडिनपुरक्कॆ करॆदुकॊंडु होगलु हेळि, वार्ष्णेयनॊंदिगॆ हॊरटिद्दुदु (1-16). बाहुकन अश्वकुशलतॆयन्नु नोडि अवनु नलनिरबहुदे ऎंदु वार्ष्णेयनु शंकिसुवुदु (17-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "071 राजा ऋतुपर्णका विदर्भद
 <details><summary>Ganguli</summary>
 
 "Vrihadaswa continued, 'Having heard the words of Sudeva king Rituparna, soothing Vahuka with gentle words, said, 'O Vahuka, thou art well-skilled in training and guiding horses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “सुदेवन मातुगळन्नु केळिद नराधिप ऋतुपर्णनु सांत्वन मत्तु श्लाघनीय मातुगळिंद बाहुकनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 If it pleases thee, I intend to go to Damayanti's Swayamvara in course of a single day.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“बाहुक! दमयंतिय स्वयंवरक्कॆ विदर्भक्कॆ होगलु इच्चिसुत्तेनॆ. नीनु अश्व तत्वज्ञ. ऒंदे दिनदल्लि अल्लिगॆ होगलिक्कागुवुदादरॆ हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदर्भान् यातुमिच्छामि दमयन्त्याः स्वयंवरम्।  
@@ -94,6 +109,11 @@ If it pleases thee, I intend to go to Damayanti's Swayamvara in course of a sing
 <details><summary>Ganguli</summary>
 
 Thus addressed, O son of Kunti, by that king, Nala felt his heart to be bursting in grief. And the high-souled king seemed to burn in sorrow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! राजन ई मातुगळन्नु केळिद नलन मनस्सु दुःखदिंद मुदुडिकॊंडितु मत्तु आ महामनस्कनु चिंतिसतॊडगिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -121,6 +141,11 @@ Thus addressed, O son of Kunti, by that king, Nala felt his heart to be bursting
 And he thought within himself, 'Perhaps Damayanti in doing this is blinded by sorrow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“दमयंतियु ई रीति माडुत्तिद्दाळॆ ऎंदरॆ अवळु दुःखदिंद मोहितळागिरबहुदु अथवा इदु ननगागिये अवळु योचिसिरुव ऒंदु महा उपायविरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमयन्ती वदेदेतत् कुर्याद् दुःखेन मोहिता।  
@@ -142,6 +167,11 @@ And he thought within himself, 'Perhaps Damayanti in doing this is blinded by so
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+क्षुद्र पापि बुद्धियिल्लद नानु अवळिगॆ मोस माडिद्देनॆ. आदुदरिंदले आ तपस्विनि वैदर्भियु ई क्रूर कृत्यवन्नु माडलु बयसिरबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -170,6 +200,11 @@ And he thought within himself, 'Perhaps Damayanti in doing this is blinded by so
 Or, perhaps, she hath conceived this magnificent scheme for my sake.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लि स्त्री स्वभाववु अचल; आदरॆ नन्न दोषवू दारुणवागिदॆ. इदॆल्लवू इरलि. आदरू ई तनुमद्यमळु, सौहार्दतॆयन्नु मरॆतु, नन्न मेलिन शोकदिंद निराशळागि, इंतह कॆलसवन्नु माडबहुदे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम शोकेन संविग्ना नैराश्यात् तनुमध्यमा।  
@@ -194,6 +229,11 @@ Or, perhaps, she hath conceived this magnificent scheme for my sake.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इल्ल अवळु ई रीति माडुववळल्ल. अदरल्लू विशेषवागि अवळ मक्कळिद्दारॆ. आद्दरिंद नाने अल्लिगॆ होगि निश्चयवागि तिळिदुकॊळ्ळुत्तेनॆ. ननगोस्कर ऋतुपर्णन इच्छॆयंतॆ माडुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -224,6 +264,13 @@ Alas, cruel is the deed that the innocent princess of Vidarbha intends to do, ha
 O king!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति मनस्सिनल्लि निश्चयिसि, दीनमनस्क बाहुकनु अंजलीबद्धनागि नराधिप ऋतुपर्णनन्नुद्देशिसि हेळिदनु:
+
+“नराधिप! पुरुषव्याघ्र! नृप! निनगॆ नन्न निजवाद मातुगळन्नु हेळुवुदादरॆ ऒंदे दिनदल्लि विदर्भनगरियन्नु तलुपबहुदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति निश्चित्य मनसा बाहुको दीनमानसः।  
@@ -251,6 +298,11 @@ O king!'
 Then, O monarch, at the command of the royal son of Bhangasura, Vahuka went to the stables and began to examine the horses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नृप भांगस्वरिय आज्ञॆयंतॆ बाहुकनु अश्वशालॆगॆ होगि अश्वगळन्नु परीक्षिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः परीक्षामश्वानां चक्रे राजन् स बाहुकः।  
@@ -275,6 +327,11 @@ Then, O monarch, at the command of the royal son of Bhangasura, Vahuka went to t
 <details><summary>Ganguli</summary>
 
 And repeatedly urged by Rituparna to make haste, Vahuka after much scrutiny and careful deliberation, selected some steeds that were lean-fleshed, yet strong and capable of a long journey and endued with energy and strength of high breed and docility, free from inauspicious marks, with wide nostrils and swelling cheeks, free from faults as regards the ten hairy curls, born in (the country of) Sindhu, and fleet as the winds. And seeing those horses, the king said somewhat angrily, 'What is this, that thou wishest to do? Thou shouldst not jest with us. How can these horses of mine, weak in strength and breath, carry us?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋतुपर्णनु बहळष्टु अवसरमाडलु, बाहुकनु नाल्कु तॆळ्ळगिन, मार्गदल्लि समर्थ, तेजोबलसमायुक्त, कुलशीलसमन्वित वायुवेगि सिंधुज अश्वगळन्नु आरिसिदनु. विशाल हॊरळॆ मत्तु बायिगळन्नु हॊंदिद्द आ अश्वगळु हीन लक्षणगळिंद वर्जितवागिद्दवु. हत्तु कुरुळुगळिंद शुद्धवागिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -339,6 +396,11 @@ And repeatedly urged by Rituparna to make haste, Vahuka after much scrutiny and 
 And how shall we be able to go this long way by help of these?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवुगळन्नु नोडिद राजनु स्वल्प सिट्टिगॆद्दु हेळिदनु: “इदेनु नीनु माडुत्तिरुवॆ? नन्नन्नु मोसगॊळिसलिक्कॆंदे नीनु ई रीति माडुत्तिरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूद्धान् दशभिरावर्तैः सिन्धुजान् वातरंहसः।  
@@ -370,6 +432,11 @@ And how shall we be able to go this long way by help of these?'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई अल्पबलप्राण हयगळु नन्न रथवन्नु ऎळॆयबल्लवे? हीगॆ काणुत्तिरुव ई तुरंगगळु हेगॆ अ महा दूरवन्नु गमिसबल्लवु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -444,6 +511,11 @@ _बाहुकने कहा—_ राजन्! ललाटमें ए�
 Without doubt, these steeds will be able to go to the country of the Vidarbhas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बाहुकनु हेळिदनु: “ई हयगळु विदर्भक्कॆ होगुववु ऎन्नुवुदरल्लि संशयवे इल्ल. आदरॆ राजन्! बेकॆंदरॆ निनगिष्टवाद याव कुदुरॆगळन्नु कट्टबेकॆंदु हेळु. अवुगळन्ने कट्टुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते हया गमिष्यन्ति विदर्भान् नात्र संशयः।  
@@ -474,6 +546,11 @@ Without doubt, these steeds will be able to go to the country of the Vidarbhas.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऋतुपर्णनु हेळिदनु: “बाहुक! नीने हय तत्वज्ञ मत्तु कुशल. इवुगळु आगुत्तवॆ ऎंदु नीनॆंदरॆ बेग अवुगळन्नु कट्टु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमेव हयतत्त्वज्ञः कुशलो ह्यसि बाहुक।  
@@ -499,6 +576,11 @@ _ऋतुपर्ण बोले—_ बाहुक! तुम अश्व�
 If, O king, thou thinkest of choosing others, point them out and I shall yoke them for thee.' Rituparna rejoined, 'O Vahuka, thou art versed in the science of horses and art also skillful (in guiding them). Do thou speedily yoke those that thou thinkest to be able.' Thereupon the skillful Nala yoked upon the car four excellent steeds of good breed that were, besides, docile and fleet.
 
 And after the steeds had been yoked, the king without loss of time mounted upon the car, when those best of horses fell down upon the ground on their knees. Then, O king, that foremost of men, the blessed king Nala began to soothe horses endued with energy and strength.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “नंतर नलनु कुशलतॆयिंद आ नाल्कु कुलशीलसमन्वित अश्वगळन्नु रथक्कॆ कट्टिदनु. राजनु तयारिद्द रथवन्नु बेगने एरिदनु मत्तु आ उत्तम हयगळु भूमियमेलॆ कालुगळन्नूरिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -541,6 +623,11 @@ And after the steeds had been yoked, the king without loss of time mounted upon 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! नरवर श्रीमान् नलराजनु सूत वार्ष्णेयनन्नु रथदल्लि कूरिसिकॊंडु तेजोबलसमन्वित आ अश्वगळन्नु संतविसि, हग्गगळिंद अवुगळन्नु नियंत्रिसुत्ता हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो नरवरः श्रीमान् नलो राजा विशाम्पते।  
@@ -566,6 +653,11 @@ And after the steeds had been yoked, the king without loss of time mounted upon 
 <details><summary>Ganguli</summary>
 
 And raising them up with the reins and making the charioteer Varshneya sit on the car, he prepared to set out with great speed. And those best of steeds, duly urged by Vahuka, rose to the sky, confounding the occupant of the vehicle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बाहुकनिंद विधिवत्तागि चोदितगॊंड आ उत्तम हयगळु रथदल्लि कुळितवरन्नु मूर्छॆगॊळिसुवंतॆ आकाशदल्लि हारिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -600,6 +692,11 @@ And raising them up with the reins and making the charioteer Varshneya sit on th
 And beholding those steeds gifted with the speed of the wind thus drawing the car, the blessed king of Ayodhaya was exceedingly amazed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वायुवेगदल्लि ओडुत्तिद्द आ अश्वगळन्नु नोडिद अयोध्याधिपति धीमंतनु परम विस्मितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तु दृष्ट्वा तानश्वान् वहतो वातरंहसः।  
@@ -627,6 +724,13 @@ And beholding those steeds gifted with the speed of the wind thus drawing the ca
 And noticing the rattle of the car and also the management of the steeds, Varshneya reflected upon Vahuka's skill in guiding horses. And he thought, 'Is he Matali, the charioteer of the king of the celestials? I find the same magnificent indications in the heroic Vahuka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रथघोषवन्नु केळि मत्तु हयगळ नियंत्रणवन्नु नोडि वार्ष्णेयनु बाहुकन हयविद्यॆय कुरितु योचिसतॊडगिदनु.
+
+“इवनु देवराजन सारथि मातलियिरबहुदे? याकॆंदरॆ ई वीर बाहुकनल्लि अदे माहा लक्षणगळु काणुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथघोषं तु तं श्रुत्वा हयसंग्रहणं च तत्।  
@@ -652,6 +756,11 @@ And noticing the rattle of the car and also the management of the steeds, Varshn
 <details><summary>Ganguli</summary>
 
 Or, hath Salihotra versed in the science of horses taken this human shape so beautiful?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा इवनु अश्वगळ कुलतत्ववन्नु अरित, ईग इष्टु कुरूपियाद मनुष्यन देहवन्नु हॊंदिरुव शालिहोत्रने?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -684,6 +793,11 @@ Or, hath Salihotra versed in the science of horses taken this human shape so bea
 Or, is it king Nala the reducer of hostile towns that hath come here?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा इवनु परपुरंजय राज नलनागिरबहुदे? आ नृपतियु इल्लिगॆ बंदिरबहुदे?” ऎंदु अवनु योचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उताहोस्विद् भवेद् राजा नलः परपुरंजयः।  
@@ -707,6 +821,11 @@ Or, is it king Nala the reducer of hostile towns that hath come here?
 <details><summary>Ganguli</summary>
 
 Or, it may be that this Vahuka knoweth the science that Nala knoweth, for I perceive that the knowledge of Vahuka is equal to that of Nala.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नलनिगॆ तिळिदिद्द विद्यॆ बाहुकनिगू तिळिदंतिदॆ. बाहुक मत्तु नलन ज्ञानवु सरिसमनागि तोरुत्तिदॆ. इवन मत्तु नलन वयस्सु कूड ऒंदे इरबहुदु ऎंदु ननगन्निसुत्तदॆ. इवनु महावीर नलनल्ल; आदरू इवनल्लि आ विद्वत्तु इदॆ. शास्त्रगळल्लि हेळिरुवंतॆ महात्मरु दैव विधिगळॆरडरिंदलू कूडि ई पृथिवियन्नु तिरुगिसुत्तिरुत्तारॆ ऎंदु केळिद्देनॆ. आदरू ई अकार विरूपगळ कुरितु संदिग्धनागिद्देनॆ. नन्न मतक्कॆ प्रमाणगळिल्ल ऎंदन्निसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -804,6 +923,11 @@ Illustrious persons, however, walk this earth in disguise in consequence of misf
 That this person is of unsightly appearance need not change my opinion; for Nala, I think, may even be despoiled of his personal features. In respect of age this one equals Nala. There is difference, however, in personal appearance. Vahuka, again is endued with every accomplishment. I think, therefore, he is Nala.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वयस्सिनल्लि अवन सरिसमाननागिद्दानॆ आदरॆ रूपदल्लि विपर्यनागिद्दानॆ. आदरू कॊनॆयल्लि बाहुकने सर्वगुणयुक्त नलनॆंदु तीर्मानिसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयःप्रमाणं तत्तुल्यं रूपेण तु विपर्ययः।  
@@ -832,6 +956,11 @@ That this person is of unsightly appearance need not change my opinion; for Nala
 <details><summary>Ganguli</summary>
 
 Having thus reasoned long in his mind, O mighty monarch, Varshneya, the (former) charioteer of the righteous Nala, became absorbed in thought.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति महाराज पुण्यश्लोकन सारथि वार्ष्णेयनु बहळष्टु विचारिसि तन्न हृदयदल्लि चिंतिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -865,6 +994,11 @@ Having thus reasoned long in his mind, O mighty monarch, Varshneya, the (former)
 And that foremost of kings Rituparna, also, beholding the skill of Vahuka in equestrian science experienced great delight, along with his charioteer Varshneya. And thinking of Vahuka's application and ardour and the manner of his holding the reins, the king felt exceedingly glad.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ राजेंद्र ऋतुपर्णनु बाहुकन हयज्ञानद कुरितु योचिसि सारथि वार्ष्णेयनॊंदिगॆ हर्षितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋतुपर्णश्च राजेन्द्रो बाहुकस्य हयज्ञताम्।  
@@ -885,6 +1019,11 @@ And that foremost of kings Rituparna, also, beholding the skill of Vahuka in equ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन बल, वीर्य, उत्साह, हयगळ मेलिद्द नियंत्रण मत्तु परम यत्नवन्नु नोडि अवनु अतीव संतसगॊंडनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऐकाग्र्यं च तथोत्साहं हयसंग्रहणं च तत्।  
@@ -894,6 +1033,11 @@ And that foremost of kings Rituparna, also, beholding the skill of Vahuka in equ
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उसकी वह एकाग्रता, वह उत्साह, घोड़ोंको काबूमें रखनेकी वह कला और वह उत्तम प्रयत्न देखकर उन्हें बड़ी प्रसन्नता प्राप्त हुई॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि नलोपाख्यानदल्लि ऋतुपर्णन विदर्भगमन ऎन्नुव अरवत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

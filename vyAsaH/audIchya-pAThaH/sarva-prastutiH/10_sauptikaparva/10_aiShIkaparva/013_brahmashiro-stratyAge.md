@@ -14,6 +14,11 @@ title_full = "013 श्रीकृष्ण, अर्जुन और यु�
 
 श्रीकृष्ण, अर्जुन और युधिष्ठिरका भीमसेनके पीछे जाना, भीमका गंगातटपर पहुँचकर अश्वत्थामाको ललकारना और अश्वत्थामाके द्वारा ब्रह्मास्त्रका प्रयोग
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीमसेन मत्तु अवनन्नु हिंबालिसि होद कृष्ण-अर्जुन-युधिष्ठिररु अश्वत्थामनिद्दल्लिगॆ होदुदु (1-12). आयुधधारिगळागिद्द अवरन्नु कंडु व्यासनॊंदिगिद्द ऋषिगळ गुंपिनल्लिद्द अश्वत्थामनु जॊंडुहुल्लिगॆ ब्रह्मशिरास्त्रवन्नु अभिमंत्रिसि “अपांडवाय” ऎंदु हेळि प्रयोगिसिदुदु (13-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "013 श्रीकृष्ण, अर्जुन और यु�
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "Having said these words, that foremost of all wielders of weapons, that delighter of all the Yadavas, mounted upon his excellent car equipped with every kind of powerful weapons. Unto that vehicle were yoked two pairs of foremost steeds of the Kamboja breed, that were adorned with garlands of gold. The dhur of that best of cars was of the hue of the morning sun.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ हेळि योद्धरल्लि श्रेष्ठ सर्वयादव नंदननु हेममालॆगळिंद अलंकृतगॊंडिद्द परम कांबोजद तुरगगळन्नु कट्टिद्द, सर्व श्रेष्ठ आयुधगळिंद भरितवागिद्द महारथवन्नेरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 On the right was yoked the steed known as Shaibya; on the left was placed Sugriva; the Parshni was borne by two others called Meghapushpa and Balahaka. There was seen on that car a celestial standard decked with gems and gold and created by the divine Artificer, and standing high like the Maya (of Vishnu himself).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उदयिसुव सूर्यन ऎणॆगॆंपिन बण्णद आ श्रेष्ठ रथद बलभागक्कॆ सैन्यवन्नु ऎडभागक्कॆ सुग्रीववन्नू कट्टलागित्तु. अवुगळ हिंदॆ मेघपुष्प मत्तु बलाहकगळन्नु कट्टलागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युक्तं परमकाम्बोजैस्तुरगैर्हेममालिभिः ।  
@@ -88,6 +103,11 @@ On the right was yoked the steed known as Shaibya; on the left was placed Sugriv
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ रथद मेलॆ विश्वकर्मनिंद निर्मितवाद नानारत्नविभूषित दिव्य माया ध्वजवु मेलॆद्दु काणुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वकर्मकृता दिव्या रत्नधातुविभूषिता ।  
@@ -107,6 +127,11 @@ On the right was yoked the steed known as Shaibya; on the left was placed Sugriv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ ध्वजदल्लि प्रभामंडलरश्मिवंत, सर्पगळ शत्रु सत्यवत वैनतेयनु प्रकाशिसुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -135,6 +160,11 @@ Upon that standard was Vinata's son (Garuda) shining with great splendour. Indee
 Then Hrishikesha, that foremost of all bowmen, mounted on that car. After him Arjuna of irresistible feats and Yudhishthira, the king of the Kurus, ascended the same vehicle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वधनुष्मतर केतुप्रायनाद हृषीकेश, सत्यकर्मि अर्जुन मत्तु कुरुराज युधिष्ठिररु आ रथवन्नेरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथारोहद्‌धृषीकेशः केतुः सर्वधनुष्मताम् ।  
@@ -160,6 +190,11 @@ Then Hrishikesha, that foremost of all bowmen, mounted on that car. After him Ar
 Seated on that car, by the side of him of Dasharha's race who wielded the bow called sharnga, the two sons of Pandu looked exceedingly beautiful, like the twin Ashvinis seated by the side of Vasava.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रथस्थनागिद्द शांङ्रधन्वि दाशार्हन ऎरडू कडॆगळल्लि कुळितिद्द आ इब्बरु महात्मरु वासवन पक्कगळल्लिद्द अश्विनी कुमाररंतॆ तोरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशोभेतां महात्मानौ दाशार्हमभितः स्थितौ।  
@@ -183,6 +218,11 @@ Seated on that car, by the side of him of Dasharha's race who wielded the bow ca
 <details><summary>Ganguli</summary>
 
 Causing them to ascend on that car of his which was adored by all the world, he of Dasharha's race urged those foremost of steeds endued with great fleetness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बरन्नू कुळ्ळिरिसिकॊंडु दाशार्हनु आ लोकपूजित रथक्कॆ हूडिद्द वेगशाली श्रेष्ठ कुदुरॆगळन्नु तिविदु प्रचोदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -216,6 +256,11 @@ Causing them to ascend on that car of his which was adored by all the world, he 
 Those steeds then suddenly flew, taking after them that excellent vehicle ridden by the two sons of Pandu and by that bull of Yadu's race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरिब्बरु मत्तु यदुगळ ऋषभनु कुळितिद्द आ उत्तम स्यंदनवन्नु कुदुरॆगळु ऎळॆयुत्ता हारि-कुप्पळिसि ओडतॊडगिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते हयाः सहसोत्पेतुर्गृहीत्वा स्यन्दनोत्तमम्।  
@@ -239,6 +284,11 @@ Those steeds then suddenly flew, taking after them that excellent vehicle ridden
 <details><summary>Ganguli</summary>
 
 Endued with great speed, as those animals bore away the wielder of sharnga, loud became the noise caused by their rush, like that of birds coursing through the air.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शांङ्रधन्वियन्नु ऎत्तिकॊंडु होगुत्तिद्द आ शीघ्रगामी कुदुरॆगळ खुरपुटगळिंद पर्वतगळु बीळुत्तिरुववो ऎन्नुवंतॆ महाशब्धवुंटायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -266,6 +316,11 @@ Endued with great speed, as those animals bore away the wielder of sharnga, loud
 Proceeding with great speed, they soon came up, O bull of Bharata's race, with the mighty bowman Bhimasena in whose wake they had followed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आ नरव्याघ्ररु वेगदिंद होगि क्षणदल्लिये महेष्वास भीमसेननन्नु समीपिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते समार्च्छन्नरव्याघ्राः क्षणेन भरतर्षभ।  
@@ -289,6 +344,11 @@ Proceeding with great speed, they soon came up, O bull of Bharata's race, with t
 <details><summary>Ganguli</summary>
 
 Although those great car-warriors met Bhima, they failed however to stop that son of Kunti, as filled with wrath he proceeded fiercely towards the foe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कोपदिंद उरियुत्ता शत्रुविगागि मुन्नुग्गुत्तिद्द कौंतेयनन्नु तडॆयलु आ महारथरिगॆ साध्यवागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -315,6 +375,11 @@ Although those great car-warriors met Bhima, they failed however to stop that so
 <details><summary>Ganguli</summary>
 
 In the very sight of those illustrious and firm bowmen, Bhima, by means of his very fleet steeds, proceeded towards the bank of the river brought down by Bhagiratha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+श्रीमंत दृढधन्वि कृष्ण-अर्जुन-युधिष्ठिररु नोडुत्तिद्दंतॆये भीमसेननु अत्यंतवेगवागि कुदुरॆगळन्नु ओडिसुत्ता महात्मर पुत्रहंतक द्रौणियु ऎल्लि इरुवनॆंदु केळिद्दनो आ भागीरथीतीरवन्नु तलुपिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -356,6 +421,13 @@ In the very sight of those illustrious and firm bowmen, Bhima, by means of his v
 He beheld the high-souled and illustrious and dark-complexioned and island-born Vyasa sitting near the edge of the water in the midst of many rishis. And he also saw Drona's son of wicked deeds sitting beside them, covered with dust, attired in a piece of cloth made of kusha grass, and smeared all over with clarified butter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि नदीतीरदल्लि ऋषिगळॊंदिगॆ कुळितिद्द यशस्वि, महात्म, कृष्णद्वैपायन व्यासनन्नु कंडनु.
+
+अल्ले हत्तिरदल्लि तुप्पवन्नु बळिदुकॊंडिद्द, कुशचीरणवन्नु धरिसिद्द, धूळिनिंद तुंबिकॊंडिद्द, कॆदरिद कूदलिद्द क्रूरकर्मि द्रौणियन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ददर्श महात्मानमुदकान्ते यशस्विनम् ॥ १४ ॥  
@@ -391,6 +463,11 @@ He beheld the high-souled and illustrious and dark-complexioned and island-born 
 The mighty-armed Bhimasena, the son of Kunti, taking up his bow with shaft fixed on it, rushed towards Ashvatthama, and said, ‘Wait, wait!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शरवन्नु हूडिद धनुस्सन्नु हिडिदु महाबाहु कौंतेय भीमसेननु अवनन्नु ऎदुरिसि निल्लु निल्लॆंदु कूगि हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमभ्यधावत् कौन्तेयः प्रगृह्य सशरं धनुः ॥ १६ ॥  
@@ -421,6 +498,11 @@ The mighty-armed Bhimasena, the son of Kunti, taking up his bow with shaft fixed
 <details><summary>Ganguli</summary>
 
 Drona's son, beholding that terrible bowman coming towards him bow in hand, and the two brothers on Janardana's car, became exceedingly agitated and thought his hour had come. Of soul incapable of being depressed, he called to his mind that high weapon (which he had obtained from his sire).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बाणवन्नु हूडि धनुस्सन्नु हिडिदिद्द भीमनन्नु मत्तु हिंदॆ रथदल्लि निंतिद्द सहोदररीर्वरु मत्तु जनार्दनरन्नु नोडि द्रौणियु व्यथितात्मनागि कालवु सन्निहितयितॆंदु भाविसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -457,6 +539,11 @@ Drona's son, beholding that terrible bowman coming towards him bow in hand, and 
 He then took up a blade of grass with his left hand. Fallen into great distress, he inspired that blade of grass with proper mantras and converted it into that powerful celestial weapon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अदीनात्म द्रौणियु दिव्य परमास्त्रवन्नु ध्यानिसि, ऎडगैयिंद जॊंडुहुल्लन्नु हिडिदुकॊंडु अदर मेलॆ दिव्यास्त्रवन्नु मंत्रिसि प्रयोगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तद् दिव्यमदीनात्मा परमास्त्रमचिन्तयत्।  
@@ -489,6 +576,11 @@ He then took up a blade of grass with his left hand. Fallen into great distress,
 Unable to brook the arrows (of the Pandavas) and the presence of those wielders of celestial weapons, he uttered in wrath these terrible words: ‘For the destruction of the Pandavas.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिव्यायुधधारिगळागि निंतिरुव आ शूररन्नु सहिसिकॊळ्ळलारदे अश्वत्थामनु रोषदिंद “अपांडवाय!” ऎंब दारुण वचनवन्नु हेळि अदन्नु प्रयोगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तामापदमासाद्य दिव्यमस्त्रमुदैरयत् ।  
@@ -515,6 +607,11 @@ Unable to brook the arrows (of the Pandavas) and the presence of those wielders 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजशार्दूल! हीगॆ हेळि प्रतापवान् द्रोणपुत्रनु सर्वलोकवन्नु प्रमोहगॊळिसलु आ अस्त्रवन्नु प्रयोगिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -552,6 +649,11 @@ Unable to brook the arrows (of the Pandavas) and the presence of those wielders 
 Having said these words, O tiger among kings, the valiant son of Drona let off that weapon for stupefying all the worlds. A fire then was born in that blade of grass, which seemed capable of consuming the three worlds like the all-destroying Yama at the end of the yuga."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ जॊंडुहुल्लिनल्लि अग्नियु हुट्टिकॊंडितु. कालांतकयमनिगॆ समान आ अग्नियु मूरु लोकगळन्नू दहिसिबिडुवुदो ऎंबंतॆ काणुत्तित्तु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्यामिषीकायां पावकः समजायत ।  
@@ -561,6 +663,11 @@ Having said these words, O tiger among kings, the valiant son of Drona let off t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर उस सींकमें काल, अन्तक और यमराजके समान भयंकर आग प्रकट हो गयी। उस समय ऐसा जान पड़ा कि वह अग्नि तीनों लोकोंको जलाकर भस्म कर डालेगी॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि सौप्तिकपर्वदल्लि ऐषीकपर्वदल्लि ब्रह्मशिरोस्त्रत्याग ऎन्नुव हदिमूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

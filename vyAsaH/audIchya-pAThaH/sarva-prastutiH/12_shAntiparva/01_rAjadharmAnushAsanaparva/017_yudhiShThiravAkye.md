@@ -14,6 +14,11 @@ title_full = "017 युधिष्ठिरद्वारा भीमकी 
 
 युधिष्ठिरद्वारा भीमकी बातका विरोध करते हुए मुनिवृत्तिकी और ज्ञानी महात्माओंकी प्रशंसा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनु भीमसेनन मातन्नु विरोधिसुत्ता मुनिवृत्तिय मत्तु ज्ञानी महात्मरन्नु प्रशंसिसुवुदु (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "017 युधिष्ठिरद्वारा भीमकी 
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Discontent, heedless attachment to earthly goods, the absence of tranquillity, might, folly, vanity, and anxiety,--affected by these sins, O Bhima, thou covetest sovereignty. Freed from desire, prevailing over joy and grief and attaining to tranquillity, strive thou to be happy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “असंतोष, प्रमाद, मद, राग, अप्रशांततॆ, बल, मोह, अभिमान, उद्वेग ई ऎल्ल पापगुणगळिंद नीनु आविष्टनागिरुवॆ. आदुदरिंदले नीनु राज्यद कुरितु आसॆपडुत्तिद्दीयॆ! आसॆगळन्नु तॊरॆदु संसारबंधनदिंद[^bmr_12_017_17_1] विमुक्तनागि प्रशांतनागि सुखदिंद बाळु!
+
+[^bmr_12_017_17_1]: आमिषं बंधनं लोके कर्मेहोक्तं तथामिषम्। ताभ्यां विमुक्तः पापाभ्यां पदमाप्नोति तत्परम्।। (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +86,11 @@ _युधिष्ठिर बोले—_ भीमसेन! असंत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इडी भूमंडलवन्नॆ आळुव महीपतिगू इरुवुदु ऒंदे हॊट्टॆ. हीगिद्दरू नीनु एकॆ चक्राधिपत्यवन्नु प्रशंसिसुत्तिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य इमामखिलां भूमिं शिष्यादेको महीपतिः।  
@@ -97,6 +114,11 @@ _युधिष्ठिर बोले—_ भीमसेन! असंत�
 <details><summary>Ganguli</summary>
 
 That peerless monarch who will govern this unbounded earth, will have but one stomach. Why dost thou then applaud this course of life?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरर्षभ! मनुष्यन आसॆगळन्नु ऒंदु दिनदल्लि अथवा ऒंदु तिंगळिनल्लि पूरैसलु साध्यविल्ल. अपूर्णवागिये इरुव ई इच्छॆगळन्नु पूरैसलु इडी जीवमानवे साकागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -124,6 +146,11 @@ That peerless monarch who will govern this unbounded earth, will have but one st
 One's desires, O bull of Bharata's race, are incapable of being filled in a day, or in many months.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रज्वलिसुत्तिरुव अग्नियल्लि समिद्धवन्नु हाकदे हेगॆ प्रशांतगॊळिसबहुदो हागॆ अल्पाहारदिंद हॊट्टॆयल्लि उरियुव हसिवॆयॆंब अग्नियन्नु शमनगॊळिसबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथेद्धः प्रज्वलत्यग्निरसमिद्धः प्रशाम्यति ।  
@@ -148,6 +175,11 @@ One's desires, O bull of Bharata's race, are incapable of being filled in a day,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हॊट्टॆयन्नु गॆल्लुवुदु भूमियन्नु गॆल्लुवुदक्किंतलू श्रेयस्करवादुदु. मनुष्यलोकक्कॆ संबंधिसिद भोगैश्वर्यगळन्नु नीनु प्रशंसिसुत्तिरुवॆ! आदरॆ भोगिसदिरुववरु मत्तु अबलरू कूड उत्तम स्थानगळिगॆ होगुत्तारॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -217,6 +249,11 @@ The acquisition and preservation of kingdom is attended with both righteousness 
 Other animals destitute of strength and moved by covetousness live upon the tiger's prey.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राष्ट्रद योग-क्षेमगळू, धर्माधर्मगळू निन्नल्लिये नॆलसिवॆ. त्यागवन्नवलंबिसि ई महाभारद हॊरॆयिंद मुक्तिहॊंदु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योगः क्षेमश्च राष्ट्रस्य धर्माधर्मौ त्वयि स्थितौ।  
@@ -241,6 +278,11 @@ Other animals destitute of strength and moved by covetousness live upon the tige
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदे हॊट्टॆयुळ्ळद्दादरू हुलियु बहळष्टु ऎंजलन्नु चॆल्लुत्तदॆ. अन्य मृगगळु निधानवागि अदन्ने अनुसरिसि होगि, अदु चॆल्लिरुव आहारवन्नु तिंदु तम्म जीवनवन्नु नडॆसिकॊळ्ळुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -270,6 +312,11 @@ Other animals destitute of strength and moved by covetousness live upon the tige
 <details><summary>Ganguli</summary>
 
 If kings, accepting earthly possessions, practise renunciation, they can never have contentment. Behold the loss of understanding that is noticeable in them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विषयगळिंद तन्न मनस्सन्नु सॆळॆदुकॊंडु यतियु संन्यासदल्लिरुत्तानॆ. आदरॆ राजनु विषयगळिंद तृप्तने आगुवुदिल्ल. इवरीर्वर बुद्धिगळल्लिरुव अंतरवन्नादरू नोडु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -308,6 +355,11 @@ If kings, accepting earthly possessions, practise renunciation, they can never h
 As a matter of fact, however, they who subsist on leaves of trees, or use two stones only or their teeth alone for husking their grain, or live upon water only or air alone, succeed in conquering hell. That king who rules this wide unbounded earth, and that person who regards gold and pebbles equally, amongst these two, the latter is said to have attained the object of his life and not the former.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎलॆगळन्नु तिन्नुववरु, कल्लमेलिट्टु कुट्टिद धान्यवन्नु तिन्नुववरु, हल्लिनिंद कच्चि तिन्नुवुदन्नु मात्र तिन्नुववरु, नीरन्ने कुडिदु जीविसिरुववरु, मत्तु गाळियन्ने सेविसि जीविसिरुववरु इवरु नरकवन्नु गॆद्दवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पत्राहारैरश्मकुट्टैर्दन्तोलूखलिकैस्तथा ।  
@@ -332,6 +384,11 @@ As a matter of fact, however, they who subsist on leaves of trees, or use two st
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अखिल भूमंडलवन्नू आळुव नृप मत्तु कल्लु-कांचनगळन्नु ऒंदागिये काणुव यति इवरिब्बरल्लि राजनु ऎंदू कृतार्थनॆनिसिकॊळ्ळलार!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -358,6 +415,11 @@ As a matter of fact, however, they who subsist on leaves of trees, or use two st
 Depending, therefore, upon that which is the eternal refuge of joy both here and hereafter, cease thou to act and hope with respect to thy wishes and cease to bear attachment to them. They that have given up desire and enjoyment have never to grieve. Thou, however, grievest for enjoyments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संकल्पगळन्नु आरंभिसबेड. आसॆ मत्तु ममतॆगळिल्लदवनागु. शोकविल्लद अव्ययवाद परलोकद स्थानवन्नु हॊंदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संकल्पेषु निरारम्भो निराशो निर्ममो भव।  
@@ -377,6 +439,11 @@ Depending, therefore, upon that which is the eternal refuge of joy both here and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आसॆगळिल्लदवरु शोकिसुवुदिल्ल. नीनेकॆ आसॆगळिगागि शोकिसुत्तिरुवॆ? आसॆगळॆल्लवन्नू त्यजिसिदरॆ मिथ्यावाददिंद मुक्तनागुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +473,11 @@ Depending, therefore, upon that which is the eternal refuge of joy both here and
 <details><summary>Ganguli</summary>
 
 Discarding desire and enjoyment, thou mayst succeed in liberating thyself from false speech. There are two well-known paths (for us), viz., the path of the Pitris and the path of the gods. They that perform sacrifices go by the Pitri-path, while they that are for salvation, go by the god-path.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितृयान मातु देवयानगळॆंब ऎरडु दारिगळिवॆ ऎंदु केळिद्देवॆ. यज्ञगळन्नु माडिदवरु पितृयानदल्लियू, मोक्षवन्नु पडॆदवरु देवयानदल्लियू होगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -438,6 +510,11 @@ Discarding desire and enjoyment, thou mayst succeed in liberating thyself from f
 By penances, by Brahmacharya, by study (of the Vedas), the great Rishis, casting off their bodies, proceeded to regions that are above the power of Death. Worldly enjoyments have been styled as bonds, They have also been called Action.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपस्सु, ब्रह्मचर्य मत्तु स्वाध्यायगळिंद पवित्ररादवरु देहगळन्नु तॊरॆदु मृत्युविगॆ तुत्तागदे हॊळॆयुत्ता ब्रह्मलोकवन्नु सेरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसा ब्रह्मचर्येण स्वाध्यायेन महर्षयः।  
@@ -461,6 +538,11 @@ By penances, by Brahmacharya, by study (of the Vedas), the great Rishis, casting
 <details><summary>Ganguli</summary>
 
 Liberated from those two sins (viz., bonds and action), one attains to the highest end.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि आसॆयु ऒंदु बंधन. फलसंबंधित कर्मगळू आसॆगळे. ई ऎरडर पाशगळिंद विमुक्तनादवनु श्रेष्ठ परमपदवन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -491,6 +573,11 @@ Liberated from those two sins (viz., bonds and action), one attains to the highe
 <details><summary>Ganguli</summary>
 
 Mention is made of a verse sung (of old) by Janaka who was freed from the pairs of opposites, liberated from desire and enjoyments, and observant of the religion of Moksha. That verse runs thus: 'My treasures are immense, yet I have nothing!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्वंद्वगळिंद मुक्तनागि, मोक्षवन्नु चॆन्नागि तिळिदुकॊंडिद्द जनकनु इदर कुरितु हेळिद ई श्लोकगळन्नु उदाहरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -529,6 +616,11 @@ Mention is made of a verse sung (of old) by Janaka who was freed from the pairs 
 If again the whole of Mithila were burnt and reduced to ashes, nothing of mine will be burnt!' As a person on the hill-top looketh down upon men on the plain below, so he that has got up on the top of the mansion of knowledge, seeth people grieving for things that do not call for grief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नन्नल्लिरुव संपत्तु अनंतवादुदु ऎंदु हेळुत्तारॆ. आदरॆ नन्नल्लि एनू इल्ल. मिथिलॆये हत्ति उरिदुहोदरू यावुदू नन्नन्नु सुडुवुदिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनन्तं बत मे वित्तं यस्य मे नास्ति किंचन।  
@@ -552,6 +644,11 @@ If again the whole of Mithila were burnt and reduced to ashes, nothing of mine w
 <details><summary>Ganguli</summary>
 
 He, however, that is of foolish understanding, does not see this. He who, casting his eyes on visible things, really seeth them, is said to have eyes and understanding. The faculty called understanding is so called because of the knowledge and comprehension it gives of unknown and incomprehensible things.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पर्वतद मेलॆ निंतु कॆळगिन जगत्तन्नु नोडुवंतॆ प्रज्ञॆयॆंब प्रासादवन्नेरि शोकरहितनाद ज्ञानियु शोकिसुत्तिरुव मंदबुद्धिय जनरन्नु नोडुत्तिरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -590,6 +687,11 @@ He, however, that is of foolish understanding, does not see this. He who, castin
 He who is acquainted with the words of persons that are learned, that are of cleansed souls, and that have attained to a state of Brahma, succeeds in obtaining great honours.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नोडि अदन्नु अर्थमाडिकॊंडवने कण्णुगळुळ्ळवनु मत्तु बुद्धिवंतनु. तिळियदे इरुवुदन्नु अनुभव पूर्वकवागि तिळिसुवुदे बुद्धि ऎंदॆनिसिकॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृश्यं पश्यति यः पश्यन् स चक्षुष्मान्‌ स बुद्धिमान्।  
@@ -626,6 +728,11 @@ He who is acquainted with the words of persons that are learned, that are of cle
 When one seeth creatures of infinite diversity to be all one and the same and to be but diversified emanations from the same essence, one is then said to have attained Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारु ब्रह्मभाववन्नु हॊंदिरुव, वैद्यर मत्तु भावितात्मर मातुगळन्नु तिळिदुकॊळ्ळुत्तारो अवरु हॆच्चु गौरवक्कॆ पात्ररु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु वाचं विजानाति बहुमानमियात् स वै।  
@@ -654,6 +761,11 @@ When one seeth creatures of infinite diversity to be all one and the same and to
 <details><summary>Ganguli</summary>
 
 Those who reach this high state of culture attain to that supreme and blissful end, and not they who are without knowledge, or they who are of little and narrow souls, or they who are bereft of understanding, or they who are without penances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यावाग इरुववुगळ प्रत्येकतॆगळु ऒंदरल्लिये नॆलॆगॊंडिवॆयॆन्नुवुदन्नु काणुत्तानो आगले विस्तारवाद ब्रह्मद अनुभववुंटागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -686,6 +798,11 @@ Those who reach this high state of culture attain to that supreme and blissful e
 Indeed, everything rests on the (cultivated) understanding!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विद्वांसनल्लदवनु, सण्णबुद्धियुळ्ळवनु, तिळियदवनु, तपस्सु माडदवनु आ गतियन्नु हॊंदलार. ऎल्लवू बुद्धियल्लिये प्रतिष्ठितवागिवॆ!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते जनास्तां गतिं यान्ति नाविद्वांसोऽल्पचेतसः।  
@@ -695,6 +812,11 @@ Indeed, everything rests on the (cultivated) understanding!'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 बुद्धिमान् और तपस्वी ही उस गतिको प्राप्त होते हैं। जो अज्ञानी, मन्दबुद्धि, शुद्धबुद्धिसे रहित और तपस्यासे शून्य हैं—वे नहीं। क्योंकि सब कुछ बुद्धिमें ही प्रतिष्ठित है॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि युधिष्ठिरवाक्य ऎन्नुव हदिनेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

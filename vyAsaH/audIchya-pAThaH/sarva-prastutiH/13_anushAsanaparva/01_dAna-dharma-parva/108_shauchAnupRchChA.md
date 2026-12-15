@@ -14,6 +14,11 @@ title_full = "108 मानस तथा पार्थिव तीर्थ�
 
 मानस तथा पार्थिव तीर्थकी महत्ता
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शरीर मत्तु तीर्थशौचगळ महत्व (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "108 मानस तथा पार्थिव तीर्थ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! सर्वतीर्थगळल्लियू श्रेष्ठवादुदु यावुदु ऎन्नुवुदन्नु हेळु. यावुदु परम पवित्रवादुदु? अदन्नु ननगॆ हेळबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,11 @@ _युधिष्ठिरने पूछा—_ पितामह! जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “विद्वांसरिगॆ सर्व तीर्थगळू गुणयुक्तवे आगिवॆ. आदरू पवित्र तीर्थवु यावुदु ऎन्नुवुदन्नु समाहितनागि केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वाणि खलु तीर्थानि गुणवन्ति मनीषिणः।  
@@ -78,6 +93,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अगाधवू, विमलवू, शुद्धवू, सत्यवॆंब नीरिरुव मत्तु धैर्यवॆंब मडुविरुव अगाधवू, विमलवू, शुद्धवू आद मानस तीर्थदल्लि शाश्वत सत्त्ववन्नु अवलंबिसि स्नानमाडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -105,6 +125,13 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+याचनॆ माडदे इरुवुदु, मृदुत्व, सत्यनिष्ठॆ, सरळतॆ, सर्वभूतगळ कुरितु अहिंसॆ, दयॆ, इंद्रिय निग्रह मत्तु मनोनिग्रह – इवुगळु मानसतीर्थस्नानदिंद प्राप्तवागुव शौचगुणगळु. [^bmr_13_111_111_1]
+
+[^bmr_13_111_111_1]: आर्जवं सत्यमार्दवम्।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तीर्थशौचमनर्थित्वमार्जवं सत्यमार्दवम् ।  
@@ -124,6 +151,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ममकारविल्लद, निरहंकार निर्द्वंद्व निष्परिग्रहरु मत्तु भिक्षवन्ने सेविसुववरु शुद्ध तीर्थस्वरूपरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +185,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 [^g13_13_108_1_n1]: The word Tirtha as already explained (in the Santi Parva) means a sacred water. There can be no Tirtha without water, be it a river, a lake, or even a well. Bhishma, however, chooses to take the word in a different sense.
 
 "Bhishma said, 'Without doubt, all Tirthas are possessed of merit. Listen, however, with attention to me as I tell thee what the Tirtha, the cleanser, is of men endued with wisdom. Adhering to eternal Truth, one should bathe in the Tirtha called Manasa, which is unfathomable (for its depth), stainless, and pure, and which has Truth for its waters and the understanding for its lake. The fruits in the form of cleansing, that one acquires by bathing in that Tirtha, are freedom from cupidity, sincerity, truthfulness, mildness (of behaviour), compassion, abstention from injuring any creature, self-restraint, and tranquillity. Those men that are freed from attachments, that are divested of pride, that transcend all pairs of opposites (such as pleasure and pain, praise and blame, heat and cold, etc.), that have no spouses and children and houses and gardens, etc., that are endued with purity, and that subsist upon the alms given to them by others, are regarded as Tirthas. He who is acquainted with the truths of all things and who is freed from the idea of meum, is said to be the highest Tirtha. In searching the indications of purity, the gaze should ever be directed towards these attributes (so that where these are present, thou mayst take purity to be present, and where these are not, purity also should be concluded to be not).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अहंकारद कुरुहू इल्लद तत्त्वविदुवन्नु परम तीर्थवॆंदु हेळुत्तारॆ. इवर शौचलक्षणगळ कुरितु ऎल्लवन्नू इदागले हेळिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -189,6 +226,13 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 Those persons from whose souls the attributes of Sattwa and Rajas and Tamas have been washed off, they who, regardless of (external) purity and impurity pursue the ends they have proposed to themselves, they who have renounced everything, they who are possessed of omniscience and endued with universal sight, and they who are of pure conduct, are regarded as Tirthas possessing the power of cleansing.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यार आत्मवु सत्त्वरजस्तमोगुणगळन्नु तॊळॆदुकॊंडिदॆयो, यारु शौच-अशौचगळल्लि आसक्तरागिरदे स्वकार्यपरिमार्गिगळागिरुवरो, सर्ववन्नू त्यजिसुवुदरल्लिये तॊडगिरुवरो, मत्तु शौचाचारगळ पालनॆयिंद आत्मशुद्धियन्नु साधिसिरुव सर्वज्ञ समदर्शिगळु परमतीर्थ स्वरूपरु. अवरे शुचिगळु. [^bmr_13_111_111_2]
+
+[^bmr_13_111_111_2]: शौचाशौचसमायुक्ताः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रजस्तमः सत्त्वमथो येषां निर्धौतमात्मनः।  
@@ -218,6 +262,11 @@ Those persons from whose souls the attributes of Sattwa and Rajas and Tamas have
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+केवल नीरिनिंद शरीरवन्नु तॊळॆदवनन्नु स्नानमाडिदवनॆंदु हेळलिक्कागुवुदिल्ल. इंद्रियनिग्रहवॆंब नीरिनल्लि स्नानमाडिदवने हॊरगिनिंदलू मत्तु ऒळगिनिंदलू स्नानमाडिदवनु ऎन्नबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -250,6 +299,11 @@ Those persons from whose souls the attributes of Sattwa and Rajas and Tamas have
 That man whose limbs only are wet with water is not regarded as one that is washed. He, on the other hand, is regarded as washed who has washed himself by self-denial. Even such a person is said to be pure both inwardly and outwardly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कळॆदुहोदुदक्कॆ अथवा नष्टवादुदक्कॆ अपेक्षॆपडद, प्राप्तवाद पदार्थगळल्लि ममकारविल्लद मत्तु बयकॆये हुट्टदवनल्लि परम शौचविरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतीतेष्वनपेक्षा ये प्राप्तेष्वर्थेषु निर्ममाः।  
@@ -273,6 +327,13 @@ That man whose limbs only are wet with water is not regarded as one that is wash
 <details><summary>Ganguli</summary>
 
 They who never concern themselves with what is past, they who feel no attachment to acquisitions that are present, indeed, they who are free from desire, are said to be possessed of the highest purity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लि प्रज्ञानवे शरीरद विशेष शौचवु. हागॆये निष्किंचनत्व[^bmr_13_111_111_3] मत्तु मनस्सिन प्रसन्नतॆगळु शरीर शुचिगॆ साधनगळु.
+
+[^bmr_13_111_111_3]: तन्नदॆंबुदु यावुदू इल्लदिरुवुदु (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -300,6 +361,13 @@ They who never concern themselves with what is past, they who feel no attachment
 Knowledge is said to constitute the especial purity of the body. So also freedom from desire, and cheerfulness of mind. Purity of conduct constitutes the purity of the mind. The purity that one attains by ablutions in sacred waters is regarded as inferior. Verily, that purity which arises from knowledge, is regarded as the best.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आचारशुद्धि, मनःशुद्धि, मत्तु तीर्थशुद्धिगळु परम हितवादवुगळु. आदरॆ ज्ञानोत्पत्तियिंद दॊरॆयुव शुचित्ववु इवॆल्लवुगळिगिंत श्रेष्ठवॆंब मतविदॆ. [^bmr_13_111_111_4]
+
+[^bmr_13_111_111_4]: तीर्थशौचमतः परम्।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृत्तशौचं मनःशौचं तीर्थशौचमतः परम्।  
@@ -323,6 +391,13 @@ Knowledge is said to constitute the especial purity of the body. So also freedom
 <details><summary>Ganguli</summary>
 
 Those ablutions which one performs with a blazing mind in the waters of the knowledge of Brahma in the Tirtha called Manasa, are the true ablutions of those that are conversant with Truth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मज्ञानबलदिंद मनस्सन्नु प्रदीप्तगॊळिसि मानस तीर्थदल्लि स्नानमाडुववनु ज्ञानियु. क्षेत्रज्ञदर्शियु. [^bmr_13_111_111_5]
+
+[^bmr_13_111_111_5]: मनसा च प्रदीप्तेन ब्रह्मज्ञानजलेन च।   स्नाति यो मानसे तीर्थे तत्स्नानं तत्त्वदर्शिनः।।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -350,6 +425,11 @@ Those ablutions which one performs with a blazing mind in the waters of the know
 That man who is possessed of true purity of conduct and who is always devoted to the preservation of a proper attitude towards all, indeed, he who is possessed of (pure) attributes and merit, is regarded as truly pure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शौचाचारसंपन्ननागिरुव नित्यवू विशुद्धभावदिंदिरुव मत्तु सकल गुणसंपन्ननागिरुव नरनु सदा शुचियॆंदे तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समारोपितशौचस्तु नित्यं भावसमाहितः ।  
@@ -373,6 +453,11 @@ That man who is possessed of true purity of conduct and who is always devoted to
 <details><summary>Ganguli</summary>
 
 These that I have mentioned have been said to be the Tirthas that inhere to the body. Do thou listen to me as I tell thee what those sacred Tirthas are that are situate on the earth also.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! ईग नानु हेळिदवु शरीरदल्लिरुव तीर्थगळु. पृथ्वियल्लिरुव पुण्य तीर्थगळ कुरितू केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -400,6 +485,11 @@ These that I have mentioned have been said to be the Tirthas that inhere to the 
 Even as especial attributes that inhere to the body have been said to be sacred, there are particular spots on earth as well, and particular waters, that are regarded as sacred.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शरीरदल्लि हेगॆ कॆलवु स्थळगळु पवित्रवादवुगळॆंदु हेळिद्दारो हागॆ भूमिय कॆलवु भागगळ तीर्थगळन्नू पवित्रवॆंदु हेळिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरीरस्य यथोद्देशाः शुचयः परिकीर्तिताः।  
@@ -423,6 +513,13 @@ Even as especial attributes that inhere to the body have been said to be sacred,
 <details><summary>Ganguli</summary>
 
 By reciting the names of the Tirthas, by performing ablutions there, and by offering oblations to the Pitris in those places, one's sins are washed off. Verily, those men whose sins are thus washed off succeed in attaining to heaven when they leave this world. In consequence of their association with persons that are righteous, through the especial efficacy of the earth itself of those spots and of particular waters, there are certain portions of the earth that have come to be regarded as sacred. The Tirthas of the mind are separate and distinct from those of the earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ तीर्थगळन्नु प्रार्थिसुवुदरिंद, अवुगळल्लि स्नानमाडुवुदरिंद मत्तु पितृतर्पणगळन्नु नीडुवुदरिंद पापगळन्नु तॊळॆदु पवित्रनागि स्वर्गसुखवन्नु पडॆयुत्तारॆ. [^bmr_13_111_111_6]
+
+[^bmr_13_111_111_6]: कीर्तनाच्चैव (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -451,6 +548,11 @@ By reciting the names of the Tirthas, by performing ablutions there, and by offe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि साधुगळु स्नानमाडुवुदरिंदलू मत्तु अल्लिय भूमि मत्तु नीरिन तेजस्सुगळिंद अल्लि स्नानमाडिदवरु अतीव पुण्यगळिगॆ भागिगळागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिग्रहाच्च साधूनां पृथिव्याश्चैव तेजसा।  
@@ -474,6 +576,11 @@ By reciting the names of the Tirthas, by performing ablutions there, and by offe
 <details><summary>Ganguli</summary>
 
 That person who bathes in both attains to success without any delay.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ मनस्सिनल्लियू मत्तु पृथ्वियल्लियू अनेक पुण्य तीर्थगळिवॆ. इवॆरडरल्लियू स्नानमाडुववनु शीघ्रदल्लिये सिद्धियन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -503,6 +610,13 @@ That person who bathes in both attains to success without any delay.
 As strength without exertion, or exertion without strength can never accomplish anything, singly, and as these, when combined, can accomplish all things, even so one that becomes endued with the purity that is contributed by the Tirthas in the body as also by that which is contributed by the Tirthas on the earth, becomes truly pure and attains to success. That purity which is derived from both sources is the best.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रियाहीन बलदिंदागली अथवा बलविल्लद क्रियॆयिंदागली याव कार्यवू सिद्धिसुवुदिल्ल. इवॆरडू सेरिदरॆ कार्यसिद्धियागुत्तदॆ.
+
+हागॆये शरीरशौच मत्तु तीर्थशौच ई ऎरडु विधद उत्तम शौचगळिंद कूडिदवनु सिद्धियन्नु पडॆयुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा बलं क्रियाहीनं क्रिया वा बलवर्जिता।  
@@ -514,6 +628,11 @@ As strength without exertion, or exertion without strength can never accomplish 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जैसे क्रियाहीन बल अथवा बलरहित क्रिया इस जगत्‌में कार्यका साधन नहीं कर सकती। बल और क्रिया दोनोंके संयुक्त होनेपर ही कार्यकी सिद्धि होती है, इसी प्रकार शरीरशुद्धि और तीर्थशुद्धिसे युक्त पुरुष ही पवित्र होकर परमात्मप्राप्तिरूप सिद्धि प्राप्त करता है। अतः दोनों प्रकारकी शुद्धि ही उत्तम मानी गयी है॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि शौचानुपृच्छ ऎन्नुव नूराहन्नॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

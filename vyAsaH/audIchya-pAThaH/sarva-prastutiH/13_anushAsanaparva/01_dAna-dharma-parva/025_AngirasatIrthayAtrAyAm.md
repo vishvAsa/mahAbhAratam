@@ -14,6 +14,11 @@ title_full = "025 विभिन्न तीर्थोंके माहा
 
 विभिन्न तीर्थोंके माहात्म्यका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनु तीर्थगळ कुरितु केळलु भीष्मनु – तीर्थगळल्लि स्नानमाडुवुदरिंद मरणानंतरदल्लि याव फलगळु दॊरॆयुत्तवॆ? ऎंब गौतमन प्रश्नॆगॆ अंगिरसनु उत्तरवागि हेळिद तीर्थवंशवन्नु हेळिदुदु (1-66).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "025 विभिन्न तीर्थोंके माहा
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'It has been said that sojourns to sacred waters as fraught with merit; that ablutions in such waters is meritorious; and that listening to the excellence of such waters is also meritorious. I desire to hear thee expatiate on this subject, O grandsire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भरतर्षभ! महाप्राज्ञ! तीर्थगळ दर्शन, अवुगळल्लि स्नान मत्तु अवुगळ महात्म्यश्रवणगळु श्रेयस्करवु. अदर कुरितु तत्त्वतः केळबयसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _युधिष्ठिरने पूछा—_ महाज्ञानी 
 It behoveth thee, O chief of Bharata's race, to mention to me the sacred waters that exist on this earth. I desire, O thou of great puissance, to hear thee discourse on this topic.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! प्रभो! पृथ्वियल्लि याव पुण्य तीर्थगळिवॆयो अवुगळ कुरितु हेळबेकु. नियतनागि केळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथिव्यां यानि तीर्थानि पुण्यानि भरतर्षभ।  
@@ -94,6 +109,11 @@ It behoveth thee, O chief of Bharata's race, to mention to me the sacred waters 
 "Bhishma said, 'O thou of great splendour, the following enumeration of the sacred waters on the Earth was made by Angiras. Blessed be thou, it behoveth thee to listen to it for thou shalt then earn great merit. Once on a time, Gautama of rigid vows, approaching the great and learned Rishi Angiras endued with tranquillity of soul, while he was dwelling in a forest, questioned him, saying,--O illustrious one, I have some doubts regarding the merits attaching to sacred waters and shrines. So I desire to hear thee discourse on that topic. Do thou, therefore, O ascetic, discourse to me. What merits are earned by a person in respect of the next world, by bathing in the sacred waters on the Earth, O thou of great wisdom? Do thou expound to me this truly and according to the ordinance.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “महाद्युते! निनगॆ मंगळवागलि! अंगिरसनु हेळिरुव ई तीर्थवंशवन्नु नीनु केळलु अर्हनागिरुवॆ. इदरिंद उत्तम धर्मवन्नु हॊंदुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इममङ्गिरसा प्रोक्तं तीर्थवंशं महाद्युते।  
@@ -119,6 +139,11 @@ _भीष्मजीने कहा—_ महातेजस्वी नर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! संशितव्रत गौतमनु तपोवनक्कॆ होगि महामुनि विप्र अंगिरसन बळिसारि अवनल्लि केळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपोवनगतं विप्रमभिगम्य महामुनिम् ।  
@@ -138,6 +163,11 @@ _भीष्मजीने कहा—_ महातेजस्वी नर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“महामुने! भगवन्! तीर्थगळ कुरितु नन्नल्लि कॆलवु धर्मसंशयगळिवॆ. अवॆल्लवन्नू केळबयसुत्तेनॆ. अदन्नु ननगॆ हेळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -163,6 +193,11 @@ _भीष्मजीने कहा—_ महातेजस्वी नर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मुने! महाप्राज्ञ! आ तीर्थगळल्लि स्नानमाडुवुदरिंद मरणानंतरदल्लि याव फलगळु दॊरॆयुत्तवॆ? ई विषयद कुरितु इद्दहागॆ हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +234,15 @@ _भीष्मजीने कहा—_ महातेजस्वी नर
 "Angiras said, 'A person by bathing for seven days in succession in the Chandrabhaga or the Vitasta whose waters are always seen to dance in waves, observing a fast the while, is sure to become cleansed of all his sins and endued with the merit of an ascetic.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंगिरसनु हेळिदनु: “चंद्रभागा[^bmr_13_026_26_1] मत्तु अलॆगळन्ने मालॆगळन्नागि धरिसिरुव वितस्ता[^bmr_13_026_26_2] नदिगळल्लि एळु दिनगळु निराहारनागि स्नानमाडिदरॆ निर्मल मुनियंतॆये आगुत्तानॆ.
+
+[^bmr_13_026_26_1]: चीनाब् (भारत दर्शन).
+
+[^bmr_13_026_26_2]: जीलं (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्ताहं चन्द्रभागां वै वितस्तामूर्मिमालिनीम्।  
@@ -227,6 +271,11 @@ _अंगिराने कहा—_ मुने! मनुष्य उप�
 <details><summary>Ganguli</summary>
 
 The very many rivers that flowing through Kasmira, fall into the great river called Sindhu (Indus). By bathing in these rivers one is sure to become endued with good character and to ascend to heaven after departing from this world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+काश्मीरमंडलदल्लिरुव याव नदिगळु महानदि सिंधुवन्नु सेरुववो आ नदिगळल्लि मत्तु सिंधुविनल्लि स्नानमाडिद शीलवंतनु स्वर्गवन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -258,6 +307,11 @@ The very many rivers that flowing through Kasmira, fall into the great river cal
 <details><summary>Ganguli</summary>
 
 By bathing in Pushkara, and Prabhasa, and Naimisha, and the ocean, and Devika, and Indramarga, and Swarnavindu, one is sure to ascend to heaven being seated on a celestial car, and filled with transports of joy at the adorations of Apsara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुष्कर, प्रभास, नैमिष, समुद्र, देविका, इंद्रमार्ग मत्तु स्वर्णबिंदुगळल्लि स्नानमाडिदवनु विमानस्थनागि अप्सरॆयरिंद स्तुतिसल्पट्टु स्वर्गक्कॆ होगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -292,6 +346,11 @@ By bathing in Pushkara, and Prabhasa, and Naimisha, and the ocean, and Devika, a
 By plunging in the waters of Hiranyavindu with a concentrated mind and reverencing that sacred stream, and bathing next at Kusesaya and Devendra, one becomes cleansed of all one's sins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रयतात्मनागिद्दुकॊंडु हिरण्यबिंदुविनल्लि स्नानमाडि अल्लिद्द देवतॆ कुशेशयनन्नु पूजिसिदवन पापगळु दूरवागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यबिन्दुं विक्षोभ्य प्रयतश्चाभिवाद्य च ॥ १० ॥  
@@ -322,6 +381,11 @@ By plunging in the waters of Hiranyavindu with a concentrated mind and reverenci
 <details><summary>Ganguli</summary>
 
 Repairing to Indratoya in the vicinity of the mountains of Gandhamadana and next to Karatoya in the country called Kuranga, one should observe a fast for three days and then bathe in those sacred waters with a concentrated heart and pure body. By doing this, one is sure to acquire the merit of a Horse-sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंधमादनद बळियल्लिरुव इंद्रतोयक्कॆ होगि मत्तु कुरंगदल्लिरुव करतोया नदिगॆ होगि अल्लि नियतनागि शुचियागि स्नानमाडि मूरुरात्रिगळु उपवासदल्लिरुववनु अश्वमेधयागद फलवन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -358,6 +422,11 @@ Repairing to Indratoya in the vicinity of the mountains of Gandhamadana and next
 Bathing in Gangadwara and Kusavarta and Vilwaka in the Nita mountains, as also in Kankhala, one is sure to become cleansed of all one's sins and then ascend to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंगाद्वार, कुशावर्त, नेमिपर्वतदल्लिरुव बिल्वक मत्तु कनखलगळल्लि स्नानमाडिदवनु पापगळन्नु कळॆदुकॊंडु दिवक्कॆ होगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गङ्गाद्वारे कुशावर्ते बिल्वके नीलपर्वते।  
@@ -388,6 +457,11 @@ Bathing in Gangadwara and Kusavarta and Vilwaka in the Nita mountains, as also i
 If one becomes a Brahmacharin and subdues one's wrath, devotes oneself to truth and practises compassion towards all creatures, and then bathes in the Jala parda (Lake of Waters), one is sure to acquire the merit of a Horse-sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अपांह्रददल्लि स्नानमाडिद ब्रह्मचारि जितक्रोध सत्यसंध अहिंसकनिगॆ वाजपेयद फलवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपां ह्रद उपस्पृश्य वाजिमेधफलं लभेत्।  
@@ -412,6 +486,13 @@ If one becomes a Brahmacharin and subdues one's wrath, devotes oneself to truth 
 <details><summary>Ganguli</summary>
 
 That part where Bhagirathi-Ganga flows in a northward direction is known as the union of heaven, earth, and the nether regions. Observing a fast for one month and bathing in that sacred Tirtha which is known to be acceptable to Maheswara, one becomes competent to behold the deities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भागीरथियु बीळुव उत्तरदिक्किनल्लिरुव महेश्वरन सन्निधानदल्लि याव नरनु स्नानमाडि ऒंदु मास निराहारनागिरुत्तानो अवनु स्वयं महादेवनन्नु काणुत्तानॆ. [^bmr_13_026_26_3]
+
+[^bmr_13_026_26_3]: त्रिस्थाने ऎंब पाठांतरविदॆ (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -451,6 +532,11 @@ That part where Bhagirathi-Ganga flows in a northward direction is known as the 
 One who gives oblations of water unto one's Pitris at Saptaganga and Triganga and Indramarga, obtains ambrosia for food, if one has still to undergo rebirth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सप्तगंगॆ, त्रिगंगॆ मत्तु इंद्रमार्गगळल्लि तर्पणगळन्नित्त नरनु पुनः हुट्टिदरॆ भुंजिसलु अमृतवन्ने पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्तगङ्गे त्रिगङ्गे च इन्द्रमार्गे च तर्पयन् ॥ १६ ॥  
@@ -480,6 +566,11 @@ One who gives oblations of water unto one's Pitris at Saptaganga and Triganga an
 <details><summary>Ganguli</summary>
 
 The man who in a pure state of body and mind attends to his daily Agnihotra and observes a fast for one month and then baths in Mahasrama, is sure to attain success in one month.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाश्रमदल्लि स्नानमाडि अग्निहोत्रपरनागियू शुचियागियू इद्दु ऒंदु मास निराहारनागिरुववनिगॆ ऒंदे मासदल्लि सिद्धियागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -513,6 +604,11 @@ The man who in a pure state of body and mind attends to his daily Agnihotra and 
 By bathing, after a fast of three days and purifying the mind of all evil passions, in the large lake of Bhrigu Kunda, one becomes cleansed of even the sin of Brahmanicide.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुतुंगदल्लिरुव महाह्रददल्लि स्नानमाडि अलोलुपनागि मूरु रात्रि उपवासदल्लिरुववनु ब्रह्महत्यादोषदिंद मुक्तनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाह्रद उपस्पृश्य भृगुतुङ्गे त्वलोलुपः ॥ १८ ॥  
@@ -542,6 +638,11 @@ By bathing, after a fast of three days and purifying the mind of all evil passio
 <details><summary>Ganguli</summary>
 
 By bathing in Kanyakupa and performing one's ablutions in Valaka, one acquires great fame among even the deities and shines in glory.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कन्याकूपदल्लि स्नानमाडि बलाकॆयल्लि उदक क्रियॆगळन्नु माडुववनु देवतॆगळल्लियू कीर्तियन्नु पडॆदु यशस्सिनिंद विराजिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -576,6 +677,13 @@ By bathing in Kanyakupa and performing one's ablutions in Valaka, one acquires g
 Bathing in Devika and the lake known by the name of Sundarika as also in the Tirtha called Aswini, one acquires, in one's next life, great beauty of form.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देशकाल मत्तु सुंदरिकाह्रदगळल्लि स्नानमाडिद नरनु मरणानंतर अश्विनियर रूपवर्चस्सुगळन्नु पडॆयुत्तानॆ. [^bmr_13_026_26_4]
+
+[^bmr_13_026_26_4]: देविकायामुपस्पृश्य ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देविकायामुपस्पृश्य तथा सुन्दरिकाह्रदे ।  
@@ -606,6 +714,11 @@ Bathing in Devika and the lake known by the name of Sundarika as also in the Tir
 By fasting for a fortnight and bathing in Mahaganga and Krittikangaraka, one becomes cleansed of all one's sins and ascends to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महागंगॆ, मत्तु कृत्तिक-अंगारकगळल्लि स्नानमाडि ऒंदु पक्ष निराहारनागिद्द निर्मलनु स्वर्गवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महागङ्गामुपस्पृश्य कृत्तिकाङ्गारके तथा ।  
@@ -631,6 +744,11 @@ By fasting for a fortnight and bathing in Mahaganga and Krittikangaraka, one bec
 Bathing in Vaimanika and Kinkinika, one acquires the power of repairing everywhere at will and becomes an object of great respect in the celestial region of the Apsaras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैमानिक मत्तु किंकिणीकाश्रमगळल्लि स्नानमाडिदवनु दिव्य अप्सरॆयर निवासगळल्लि कामचारियागि मॆरॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैमानिक उपस्पृश्य किङ्किणीकाश्रमे तथा।  
@@ -654,6 +772,11 @@ Bathing in Vaimanika and Kinkinika, one acquires the power of repairing everywhe
 <details><summary>Ganguli</summary>
 
 If a person, subduing his wrath and observing the vow of Brahmacharyya for three days, bathes in the river Vipasa at the retreat called Kalika, he is sure to succeed in transcending the obligation of rebirth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कालिकाश्रमक्कॆ होगि विपाशादल्लि मूरु रात्रिगळु उदकक्रियॆगळन्नु माडुव ब्रह्मचारी जितक्रोधनु भवबंधनदिंद मुक्तनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -687,6 +810,11 @@ If a person, subduing his wrath and observing the vow of Brahmacharyya for three
 Bathing in the asylum that is sacred to the Krittakas and offering oblations of water to the Pitris, and then gratifying Mahadeva, one becomes pure in body and mind and ascends to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृत्तिकर आश्रमदल्लि स्नानमाडि पितृगळिगॆ तर्पणगळन्नु नीडुव निर्मलनु महादेवनन्नु संतुष्टगॊळिसि स्वर्गवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्रमे कृत्तिकानां तु स्नात्वा यस्तर्पयेत्‌ पितॄन्।  
@@ -716,6 +844,11 @@ Bathing in the asylum that is sacred to the Krittakas and offering oblations of 
 <details><summary>Ganguli</summary>
 
 If one, observing a fast for three days with a purified body and mind, bathes in Mahapura, one becomes freed from the fear of all mobile and immobile animals as also of all animals having two feet.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महापुरदल्लि स्नानमाडि मूरु रात्रि उपवासदिंदिरुव नरनु चराचरगळिंदलू मत्तु मनुष्यरिंदलू उंटागुव भयवन्नु तॊरॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -754,6 +887,11 @@ If one, observing a fast for three days with a purified body and mind, bathes in
 By bathing in the Devadaru forest and offering oblations of water to the Pitris and dwelling there for seven nights with a pure body and mind, one attains to the region of the deities on departing from this world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवदारुवनदल्लि स्नानमाडि पापगळन्नु तॊळॆदुकॊंडु उदकक्रियॆगळन्नु माडि एळु रात्रिगळु उपवासदिंदिरुव शुचियु देवलोकवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवदारुवने स्नात्वा धूतपाप्मा कृतोदकः।  
@@ -777,6 +915,13 @@ By bathing in the Devadaru forest and offering oblations of water to the Pitris 
 <details><summary>Ganguli</summary>
 
 Bathing in the waterfalls at Sarastamva and Kusastambha and Dronasarmapada, one is sure to attain to the region of the Apsaras where one is waited upon with dutiful services by those superhuman beings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौशांत, कुशस्तंब मत्तु द्रोणशर्मपदगळल्लि धुमुकुव जलपातगळल्लि स्नानमाडिदवनन्नु अप्सरगणगळु सेविसुत्तवॆ. [^bmr_13_026_26_5]
+
+[^bmr_13_026_26_5]: शरस्तंभे (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -806,6 +951,11 @@ If one, observing a fast, bathes at Chitrakuta and Janasthana and the waters of 
 By repairing to the retreat that is known by the name of Samya and residing there for a fortnight and bathing in the sacred water that exists there, one acquires the power of disappearing at will (and enjoy the happiness that has been ordained for the Gandharvas).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चित्रकूट, जनस्थान मत्तु मंदाकिनी जलगळल्लि निराहारनागिद्दुकॊंडु स्नानमाडिदवनु राजलक्ष्मियन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चित्रकूटे जनस्थाने तथा मन्दाकिनीजले।  
@@ -825,6 +975,15 @@ By repairing to the retreat that is known by the name of Samya and residing ther
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्यामाश्रमक्कॆ होगि अल्लि उळिदु स्नानमाडि मूरु रात्रिगळु कळॆदवनु गंधर्वनगरदल्लि वासिसुत्तानॆ. [^bmr_13_026_26_6]
+
+[^bmr_13_026_26_6]: एकपक्षं न्राहारस्तंर्धानफलं लभेत्।   (भारत दर्शन).
+
+रमणि मत्तु गंधतारिकॆगळल्लि स्नानमाडि ऒंदु तिंगळु निराहारनागिरुववनिगॆ अंतर्धानफलवु दॊरॆयुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -859,6 +1018,11 @@ By repairing to the retreat that is known by the name of Samya and residing ther
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौशिकीद्वारक्कॆ होगि वायुभक्षकनागि अलोलुपनागिरुव नरनु इप्पत्तॊंदु रात्रिगळल्लि स्वर्गवन्नेरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कौशिकीं तु समासाद्य वायुभक्षस्त्वलोलुपः।  
@@ -884,6 +1048,11 @@ By repairing to the retreat that is known by the name of Samya and residing ther
 <details><summary>Ganguli</summary>
 
 Repairing to the tirtha known by the name of Kausiki and residing there with a pure heart and abstaining from all food and drink for three days, one acquires the power of dwelling (in one's next life) in the happy region of the Gandharvas. Bathing in the delightful tirtha that goes by the name of Gandhataraka and residing there for one month, abstaining all the while from food and drink, one acquires the power of disappearing at pleasure and, then one and twenty days, of ascending to heaven. He that bathes in the lake known by the name of Matanga is sure to attain to success in one night. He that bathes in Analamva or in eternal Andhaka, or in Naimisha, or the tirtha called Swarga, and offers oblations of water to the Pitris, subduing his senses the while, acquires the Merit of a human sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मतंगवापियल्लि स्नानमाडुवुदरिंद ऒंदे रात्रियल्लि सिद्धियागुत्तदॆ. अनालंब, अंधक, सनातन मत्तु नैमिषारण्यद स्वर्गतीर्थगळल्लि ऒंदु तिंगळु स्नानमाडि उदकक्रियॆगळन्नु माडिद जितेंद्रियनिगॆ पुरुषमेधद फलवु दॊरकुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -915,6 +1084,11 @@ Bathing in Ganga hrada and the tirtha known by the name of Utpalavana and daily 
 Bathing in the confluence of the Ganga and the Yamuna as also at the tirtha in the Kalanjara mountains and offering every day oblations of water to the Pitris for a full month, one acquires the merit that attaches to ten Horse-sacrifices. Bathing in the Shashthi lake one acquires merit much greater than what is attached to the gift of food.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंगाह्रद मत्तु उत्पलावनगळल्लि ऒंदु तिंगळु स्नानमाडि उदकक्रियॆगळन्नु माडिदवनिगॆ अश्वमेधद फलवु दॊरकुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गङ्गाह्रद उपस्पृश्य तथा चैवोत्पलावने।  
@@ -934,6 +1108,13 @@ Bathing in the confluence of the Ganga and the Yamuna as also at the tirtha in t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गंगा-यमुनॆयर तीर्थगळल्लि मत्तु कालंजर गिरियल्लिन षष्टिह्रददल्लि स्नानमाडिदरॆ याव दानक्किंतलू हॆच्चिन पुण्यवु दॊरॆयुत्तदॆ. [^bmr_13_026_26_7]
+
+[^bmr_13_026_26_7]: इदर नंतर ई ऒंदु अधिक श्लोकार्धविदॆ: दशाश्वमेधानाप्नोति तत्र मासं कृतोदकः।।   (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -965,6 +1146,11 @@ Bathing in the confluence of the Ganga and the Yamuna as also at the tirtha in t
 <details><summary>Ganguli</summary>
 
 Ten thousand tirthas and thirsty millions of other tirthas come to Prayaga (the confluence of Ganga and Yamuna), O chief of Bharata's race in the month of Magha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! माघमासदल्लि प्रयागदल्लि मूरु कोटि हत्तु साविरक्किंतलू हॆच्चु तीर्थगळु बंदु सेरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -999,6 +1185,11 @@ Ten thousand tirthas and thirsty millions of other tirthas come to Prayaga (the 
 He who bathes in Prayaga, with a restrained soul and observing rigid vows the while, in the month of Magha, becomes cleansed of all his sins, O chief of Bharata's race, and attains to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! माघमासदल्लि प्रयागदल्लि स्नानमाडिद नियत, संशितव्रत निर्मलनु स्वर्गक्कॆ होगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माघमासं प्रयागे तु नियतः संशितव्रतः ॥ ३७ ॥  
@@ -1030,6 +1221,11 @@ He who bathes in Prayaga, with a restrained soul and observing rigid vows the wh
 Bathing in the tirtha that is sacred to the Maruts, as also in that which is situate in the retreat of the Pitris, and also in that which is known by the name of Vaivaswata, one becomes cleansed of all one's sins and becomes as pure and sanctified as a tirtha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मरुद्गणदल्लि, पितृगळ आश्रमदल्लि मत्तु वैवस्वत तीर्थगळल्लि स्नानमाडिद शुचि नरनु तीर्थभूतनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मरुद्‌गण उपस्पृश्य पितॄणामाश्रमे शुचिः ॥ ३८ ॥  
@@ -1055,6 +1251,11 @@ Bathing in the tirtha that is sacred to the Maruts, as also in that which is sit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये ब्रह्मशिरक्कॆ होगि भागीरथियल्लि उदक क्रियॆगळन्नु माडि ऒंदु तिंगळु निराहारियागिरुववनु सोमलोकवन्नु पडॆयुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1088,6 +1289,11 @@ Bathing in the tirtha that is sacred to the Maruts, as also in that which is sit
 Repairing to Brahmasaras as also to the Bhagirathi and bathing there and offering oblations to the Pitris every day for a full month, abstaining from food all the while, one is sure to attain to the region of Soma, Bathing in Utpataka and then in Ashtavakra and offering oblations of water to the Pitris every day for twelve days in succession, abstaining the while from food, one acquires the merits of a Horse-sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कपोतकदल्लि स्नानमाडि अष्टावक्रदल्लि उदकक्रियॆगळन्नु माडि हन्नॆरडु दिन निराहारनागिरुववनिगॆ नरमेधद फलवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पातके नरः स्नात्वा अष्टावक्रे कृतोदकः।  
@@ -1111,6 +1317,11 @@ Repairing to Brahmasaras as also to the Bhagirathi and bathing there and offerin
 <details><summary>Ganguli</summary>
 
 Bathing in Asmaprishtha and Niravinda mountains and Kraunchapadi,--all three in Gaya--one becomes cleansed of the sin of Brahmanicide. A bath in the first place cleanses one of a single Brahmanicide; a bath in the second cleanses one of two offences of that character; and a bath in the third cleanses one of three such offences.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गयॆयल्लिरुव मुंजपृष्ठ, निरृतियल्लिरुव देवपर्वत मत्तु मूरनॆयदाद क्रौंचपादी तीर्थगळल्लि स्नानमाडुवुदरिंद ब्रह्महत्यादोषवन्नू कळॆदुकॊंडु शुद्धनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1174,6 +1385,11 @@ Bathing in Kalavinga, one acquires a large quantity of water (for use in the nex
 Bathing in Visala in Karavirapura and offering oblations of water unto one's Pitris, and performing one's ablutions in Devahrada too, one becomes identified with Brahma and shines in glory as such.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कलशद नीरिनल्लि स्नानमाडिदरॆ अनेक तीर्थगळल्लि स्नानमाडिद फलवु दॊरॆयुत्तदॆ. अग्निपुरदल्लिन विशालातीर्थदल्लि स्नानमाडि उदकक्रियॆगळन्नु माडिदवनु मत्तु देवह्रददल्लि स्नानमाडिदवनु ब्रह्मभूतनागि विराजिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 करवीरपुरे स्नात्वा विशालायां कृतोदकः।  
@@ -1199,6 +1415,11 @@ Bathing in Visala in Karavirapura and offering oblations of water unto one's Pit
 Bathing in Punaravarta-nanda as also Mahananda, a man of restrained senses and universal compassion repairs to the celestial gardens called Nandana of Indra and is waited upon there by Apsaras of diverse tribes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर्तन, नंदा मत्तु महानंदगळल्लि स्नानमाडि दांतनागिरुव अहिंसकनु नंदनदल्लि अप्सरॆयरिंद सेविसल्पडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनरावर्तनन्दां च महानन्दां च सेव्य वै।  
@@ -1222,6 +1443,11 @@ Bathing in Punaravarta-nanda as also Mahananda, a man of restrained senses and u
 <details><summary>Ganguli</summary>
 
 Bathing with concentrated soul in the tirtha that is called after the name of Urvasi and that is situate in the river Lohitya, on the day of full moon of the month of Kartika, one attains to the merits that attach to the sacrifice called Pundarika.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कार्तीक हुण्णिमॆयंदु कृत्तिका योगदल्लि सुसमाहितनागि उर्वशी तीर्थदल्लि स्नानमाडिदरॆ पुंडरीकयागद फलवु दॊरॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1254,6 +1480,11 @@ Bathing with concentrated soul in the tirtha that is called after the name of Ur
 Bathing in Ramahrada and offering oblations of water to the Pitris in the river Vipasa (Beas), and observing a fast for twelve days, one becomes cleansed of all sins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रामह्रददल्लि स्नानमाडि विशालादल्लि उदक क्रियॆगळन्नु माडुत्ता हन्नॆरडु दिन निराहारियागिरुववनु पापगळिंद मुक्तनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामह्रद उपस्पृश्य विपाशायां कृतोदकः।  
@@ -1279,6 +1510,11 @@ Bathing in Ramahrada and offering oblations of water to the Pitris in the river 
 Bathing in the tirtha called Maha-hrada with a purified heart and after observing a fast for one month, one is sure to attain to the end which was the sage Jamadagni's.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुद्धमनस्सिनिंद महाह्रददल्लि स्नानमाडि ऒंदु तिंगळु निराहारियागिरुववनु जमदग्निगतियन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाह्रद उपस्पृश्य शुद्धेन मनसा नरः।  
@@ -1302,6 +1538,11 @@ Bathing in the tirtha called Maha-hrada with a purified heart and after observin
 <details><summary>Ganguli</summary>
 
 By exposing oneself to heat in the tirtha called Vindhya, a person devoted to truth and endued with compassion for all creatures should then betake himself to austere penances, actuated by humility. By so doing, he is sure to attain to ascetic success in course of a single month.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विंध्यदल्लि व्रतादिगळिंद शरीरवन्नु संतापगॊळिसि तपस्सन्नु माडुववनु ऒंदे तिंगळिनल्लि सिद्धियन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1335,6 +1576,11 @@ By exposing oneself to heat in the tirtha called Vindhya, a person devoted to tr
 Bathing in the Narmada as also in the tirtha known by the name of Surparaka, observing a fast for a full fortnight, one is sure to become in one's next birth a prince of the royal line.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नर्मदॆयल्लि मत्तु सूर्पारकोदकदल्लि स्नानमाडि ऒंदु पक्ष निराहारियागिरुवनु राजपुत्रनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नर्मदायामुपस्पृश्य तथा शूर्पारकोदके ।  
@@ -1366,6 +1612,11 @@ Bathing in the Narmada as also in the tirtha known by the name of Surparaka, obs
 If one proceeds with restrained senses and a concentrated soul to the tirtha known under the name of Jamvumarga, one is sure to attain to success in course of a single day and night.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जंबूमार्गदल्लि संयतनागि सुसमाहितनागि अनुदिनवू स्नानमाडुत्तिद्दरॆ मूरु तिंगळुगळल्लिये सिद्धियन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जम्बूमार्गे त्रिभिर्मासैः संयतः सुसमाहितः।  
@@ -1391,6 +1642,13 @@ If one proceeds with restrained senses and a concentrated soul to the tirtha kno
 <details><summary>Ganguli</summary>
 
 By repairing to Chandalikasrama and bathing in the tirtha called Kokamukha, having subsisted for sometime on potherbs alone and worn rags for vestments, one is sure to obtain ten maidens of great beauty for one's spouses. One who lives by the side of the tirtha known by the name of Kanya-hrada has never to go to the regions of Yama.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कोकामुखदल्लि स्नानमाडि चंडालिकाश्रमक्कॆ होगि नारुमडियन्नुट्टु शाकाहारियागिरुववनु कुमारीतीर्थदल्लि हत्तु बारि स्नानमाडिद फलवन्नु पडॆयुत्तानॆ.
+
+अनंतर अवनु ऎंदू वैवस्वत सदनक्कॆ होगबेकागुवुदिल्ल. कन्याह्रददल्लि वासिसुववनु देवलोकक्कॆ होगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1433,6 +1691,11 @@ By repairing to Chandalikasrama and bathing in the tirtha called Kokamukha, havi
 Such a person is sure to ascend to the regions of felicity that belong to the celestials. One who bathes with restrained senses on the day of the new moon in the tirtha known by the name of Prabhasa, is sure, O thou of mighty arms, of at once attaining to success and immortality.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! प्रभासदल्लि अमवास्यॆयंदु सुसमाहितनागिरुववनिगॆ ऒंदु रात्रियल्लिये सिद्धियागुत्तदॆ. अ नरनु पुनः हुट्टबेकागिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभासे त्वेकरात्रेण अमावास्यां समाहितः।  
@@ -1464,6 +1727,11 @@ Such a person is sure to ascend to the regions of felicity that belong to the ce
 Bathing in the tirtha known by the name of Ujjanaka which occurs in the retreat of Arshtisena's son, and next in the tirtha that is situate in the retreat of Pinga, one is sure to be cleansed of all one's sins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आर्ष्टिषेणन आश्रमदल्लि उज्जानकदल्लि स्नानमाडि पिंगाश्रमदल्लि स्नानमाडिदवनु सर्वपापगळिंद मुक्तनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उज्जानक उपस्पृश्य आर्ष्टिषेणस्य चाश्रमे।  
@@ -1487,6 +1755,11 @@ Bathing in the tirtha known by the name of Ujjanaka which occurs in the retreat 
 <details><summary>Ganguli</summary>
 
 Observing a fast for three days and bathing in the tirtha known as Kulya and reciting the sacred mantras that go by the name of Aghamarshana, one attains the merit of a horse-sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अघमर्षणवन्नु जपिसुत्ता कुल्यदल्लि स्नानमाडि अल्लि मूरुरात्रि उपवासदिंदिरुव शुचिगॆ अश्वमेधद फलवु दॊरॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1514,6 +1787,11 @@ Observing a fast for three days and bathing in the tirtha known as Kulya and rec
 Observing a fast for one night and bathing in Pindaraka, one becomes purified on the dawn of the next day and attains to the merit of an Agnishtoma sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पिंडारकदल्लि स्नानमाडि ऒंदु रात्रि उपवासदिंदिरुव शुचि नरनु रात्रिकळॆदु प्रभातवागुत्तले अग्निष्टोमयागद फलवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिण्डारक उपस्पृश्य एकरात्रोषितो नरः।  
@@ -1539,6 +1817,11 @@ Observing a fast for one night and bathing in Pindaraka, one becomes purified on
 One who repairs to Brahmasara which is adorned by the woods called Dharmaranya, becomes cleansed of all one's sins and attains to the merit of the Pundarika sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये धर्मारण्यदल्लि शोभिसुव ब्रह्मसरक्कॆ होदवनु रात्रिकळॆदु प्रभातवागुत्तले पुंडरीक यागद फलवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा ब्रह्मसरो गत्वा धर्मारण्योपशोभितम्।  
@@ -1562,6 +1845,11 @@ One who repairs to Brahmasara which is adorned by the woods called Dharmaranya, 
 <details><summary>Ganguli</summary>
 
 Bathing in the waters of the Mainaka mountain and saying one's morning and evening prayers there and living at the spot for a month, restraining desire, one attains to the merit of all the sacrifices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मैनाक पर्वतदल्लि स्नानमाडि संध्योपासनॆयन्नु माडि कामवन्नु गॆद्द ऒंदु मासदल्लिये सर्वमेधयागद फलवु दॊरॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1651,6 +1939,11 @@ Bathing in the tirtha called Swargamarga one is sure to proceed to the regions o
 That prince of mountains is the father-in-law of Sankara. He is a mine of all jewels and gems and is the resort of the Siddhas and Charanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वरत्नगळ आकरवाद, सिद्धचारण सेवितवाद मत्तु शंकरन मावनाद पुण्य हिमवान् गिरियु विख्यातवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विख्यातो हिमवान् पुण्यः शङ्करश्वशुरो गिरिः।  
@@ -1676,6 +1969,11 @@ That prince of mountains is the father-in-law of Sankara. He is a mine of all je
 <details><summary>Ganguli</summary>
 
 That regenerate person who is fully conversant with the Vedas and who, regarding this life to be exceedingly unstable, casts off his body on those mountains, abstaining from all food and drink in accordance with the rites laid down in the scriptures, after having adored the deities and bent his head in worship of the ascetics, is sure to attain to success and proceed to the eternal regions of Brahman.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जीवितवु अनिश्चितवॆंदु तिळिद वेदांतग द्विजनु अल्लि देवतॆगळन्नु अर्चिसि, मुनिगळन्नु नमस्करिसि विधिपूर्वकवागि निराहारियागिद्दु शरीरवन्नु तॊरॆदरॆ सिद्धनागि सनातन ब्रह्मलोकक्कॆ होगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1710,6 +2008,11 @@ That regenerate person who is fully conversant with the Vedas and who, regarding
 There is nothing unattainable to him who resides in a tirtha, restraining lust and subjugating wrath, in consequence of such residence. For the purpose of repairing to all the tirthas in the world, one should mentally think of those amongst them that are almost inaccessible or sojourns to which are attended with insurmountable difficulties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+काम, क्रोध, लोभगळन्नु जयिसि अल्लिरुव तीर्थगळल्लि वासिसुववनिगॆ तीर्थयात्रॆगळिंद पडॆयबेकागुव याव पुण्यवू बेकागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामं क्रोधं च लोभं च यो जित्वा तीर्थमावसेत्।  
@@ -1735,6 +2038,11 @@ There is nothing unattainable to him who resides in a tirtha, restraining lust a
 Sojourns to tirthas is productive of the merits of sacrifices. They are competent to cleanse everybody of sin. Fraught with great excellence, they are capable of leading to heaven. The subject is truly a great mystery. The very deities should bathe in tirthas. To them also they are sin-cleansing. This discourse on tirthas should be imparted to Brahmanas, and to such honest or righteous persons as are bent upon achieving what is for their own good.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव तीर्थगळिगॆ होगलिक्कागुवुदिल्लवो, दुर्गमवागिवॆयो मत्तु दारियु कष्टकरवागिरुवुदो अवुगळिगॆ मनस्सिनल्लिये होदरू सर्वतीर्थगळिगॆ होदंतागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यान्यगम्यानि तीर्थाणि दुर्गाणि विषमाणि च।  
@@ -1754,6 +2062,11 @@ Sojourns to tirthas is productive of the merits of sacrifices. They are competen
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई तीर्थगळ महात्मॆयु धन्यतॆयन्नु नीडुत्तदॆ. स्वर्गसुखवन्नु नीडुत्तदॆ. देवतॆगळ ई तीर्थगळ रहस्यवु पावनवादुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1791,6 +2104,11 @@ Sojourns to tirthas is productive of the merits of sacrifices. They are competen
 It should also be recited in the hearing of one's well-wishers and friends and of one's obedient and devoted disciples.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु द्विजातियवरिगू, साधुगळिगू, मक्कळिगू, सुहृदयरिगू, अनुयायि शिष्यरिगू किवियल्लि हेळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं दद्याद् द्विजातीनां साधोरात्महितस्य च।  
@@ -1816,6 +2134,11 @@ It should also be recited in the hearing of one's well-wishers and friends and o
 Angiras possessed of great ascetic merit, had imparted this discourse to Gautama. Angiras himself had obtained it from Kasyapa of great intelligence.
 
 The great Rishi regard this discourse as worthy of constant repetition. It is the foremost of all cleansing things. If one recites it regularly every day, one is sure to become cleansed of every sin and to proceed to heaven after the termination of this life. One who listens to this discourse recited in his hearing,--this discourse, viz., of Angiras, that is regarded as a mystery,--is sure to attain in one's next life to be born in a good family and, what is more, one would become endued with the memory of one's previous existence.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महातपस्वि अंगिरसनु इदन्नु गौतमनिगॆ उपदेशवन्नागित्तनु. इदक्कॆ मॊदलु गुरु धीमत काश्यपनिंद इदन्नु पडॆदुकॊंडिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1849,6 +2172,11 @@ The great Rishi regard this discourse as worthy of constant repetition. It is th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई पावनतीर्थगळ आख्यानवु महर्षिगळिगू जपिसलु उत्तमवागिदॆ. प्रातःकालदल्लि इदन्नु जपिसुववनु निर्मल स्वर्गवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महर्षीणामिदं जप्यं पावनानां तथोत्तमम्।  
@@ -1869,6 +2197,11 @@ The great Rishi regard this discourse as worthy of constant repetition. It is th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अंगिरसन ई मतद रहस्यवन्नु केळुवुदरिंद उत्तम कुलदल्लि जन्मवू पूर्वजन्मगळ संस्मरणॆयू दॊरॆयुत्तवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं यश्चापि शृणुयाद् रहस्यं त्वङ्गिरोमतम्।  
@@ -1878,6 +2211,11 @@ The great Rishi regard this discourse as worthy of constant repetition. It is th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो अङ्गिरामुनिके इस रहस्यमय मतको सुनता है, वह उत्तम कुलमें जन्म पाता और पूर्वजन्मकी बातोंको स्मरण करता है॥७१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि आंगिरसतीर्थयात्रा ऎन्नुव इप्पत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

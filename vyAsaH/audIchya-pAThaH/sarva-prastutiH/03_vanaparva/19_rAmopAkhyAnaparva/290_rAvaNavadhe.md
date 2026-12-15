@@ -14,6 +14,11 @@ title_full = "290 राम और रावणका युद्ध तथा 
 
 राम और रावणका युद्ध तथा रावणका वध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राम-रावणर घोर युद्धवु नडॆयुत्तिरुवाग इंद्रनु कळुहिसिद रथवन्नु रामनु एरिदुदु (1-17). ब्रह्मास्त्रवन्नुपयोगिसि रामनु रावणनन्नु वधिसिदुदु (18-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "290 राम और रावणका युद्ध तथा 
 <details><summary>Ganguli</summary>
 
 "Markandeya said, The Ten-necked (Ravana), excited to fury at the death of his beloved son, ascended his car decked with gold and gems. And surrounded by terrible Rakshasas with various kinds of weapons in their hands, Ravana rushed towards Rama, fighting with numerous monkey-chief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “प्रिय पुत्रनु संहरिसल्पट्टाग कृद्धनाद दशग्रीवनु हेमरत्न विभूषित रथदल्लि  निंतु हॊरटनु.
+
+विविध आयुधगळन्नु हिडिद घोर राक्षसरिंद संवृतनागि  कपिसेनॆय मुखंडरन्नु पुडिमाडुत्ता रामन मेलॆ ऎरगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +80,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 And beholding him rushing in wrath towards the monkey army, Mainda and Nila and Nala and Angada, and Hanuman and Jamvuman, surrounded him with all their troops.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संकृद्धनागि वेगवागि मुंदुवरॆयुत्तिद्द अवनन्नु मैंद, नील, अंगद, हनूमान्, मत्तु जांबवनु तम्म सेनॆगळॊंदिगॆ तडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमाद्रवन्तं संक्रुद्धं मैन्दनीलनलाङ्गदाः ।  
@@ -91,6 +108,11 @@ And beholding him rushing in wrath towards the monkey army, Mainda and Nila and 
 <details><summary>Ganguli</summary>
 
 And those foremost of monkeys and bears began to exterminate with trunks of trees, the soldiers of the Ten-necked (Ravana), in his every sight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+करडि-वानरर सेनॆगळ मुखंडरु आ दशग्रीवन सैन्यवन्नु दशग्रीवनु नोडुत्तिद्दंतॆये वृक्षगळिंद ध्वंसमाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -118,6 +140,11 @@ And those foremost of monkeys and bears began to exterminate with trunks of tree
 And beholding the enemy slaughtering his troops, the Rakshasa king, Ravana, possessed of great powers of illusion, began to put them forth. And forth from his body began to spring hundreds and thousands of Rakshasas armed with arrows and lances and double-edged swords in hand.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग तन्न सेनॆयन्नु शत्रुगळु वधिसुत्तिरुवुदन्नु नोडि मायावी राक्षसेश्वर रावणनु माया युद्धवन्नु प्रदर्शिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स सैन्यमालोक्य वध्यमानमरातिभिः।  
@@ -143,6 +170,11 @@ And beholding the enemy slaughtering his troops, the Rakshasa king, Ravana, poss
 Rama, however, with a celestial weapon slew all those Rakshasas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन देहदिंद नूरारु सहस्रारु राक्षसरु शर, शक्ति मत्तु ईटिगळन्नु हिडिदु हॊरबरुवुदु कंडुबंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य देहविनिष्क्रान्ताः शतशोऽथ सहस्रशः।  
@@ -166,6 +198,11 @@ Rama, however, with a celestial weapon slew all those Rakshasas.
 <details><summary>Ganguli</summary>
 
 The king of the Rakshasas then once more put forth his prowess of illusion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ राक्षसरॆल्लरन्नू रामनु दिव्यास्त्रगळिंद सायिसिदनु. आग राक्षसनु मत्तॊम्मॆ मायायुद्धवन्नु माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -199,6 +236,11 @@ The king of the Rakshasas then once more put forth his prowess of illusion.
 The Ten-faced, producing from his body numerous warriors resembling, O Bharata, both Rama and Lakshmana, rushed towards the two brothers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! रामन मत्तु लक्ष्मणन रूपगळन्नु रचिसि दशानननु राम-लक्ष्मणर मेलॆ ऎरगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वा रामस्य रूपाणि लक्ष्मणस्य च भारत।  
@@ -223,6 +265,11 @@ The Ten-faced, producing from his body numerous warriors resembling, O Bharata, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग राम-लक्ष्मणर बळिसारि निशाचररु ऎत्तरवागिद्द धनुस्सुगळन्नु हिडिदु आक्रमण माडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,6 +302,11 @@ The Ten-faced, producing from his body numerous warriors resembling, O Bharata, 
 And then those Rakshasas, hostile to Rama and Lakshmana and armed with bows and arrows, rushed towards Rama, and beholding that power of illusion put forth by the king of Rakshasas, that descendant of Ikshwaku's race, the son of Sumitra, addressed Rama in these heroic words, 'Slay those Rakshasas, those wretches with forms like thy own!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राक्षसेंद्रन आ मायॆयन्नु नोडि इक्ष्वाकुनंदन सौमित्रियु संभ्रांतनागदे रामनिगॆ ई महा मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां दृष्ट्वा राक्षसेन्द्रस्य मायामिक्ष्वाकुनन्दनः।  
@@ -280,6 +332,11 @@ And then those Rakshasas, hostile to Rama and Lakshmana and armed with bows and 
 And Rama, thereupon slew those and other Rakshasas of forms resembling his own.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“निन्न प्रतिरूपराद पापि राक्षसरन्नु कॊल्लु!” आग रामनु तन्न प्रतिरूपराद राक्षसरन्नु कॊंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जहीमान् राक्षसान् पापानात्मनः प्रतिरूपकान्।  
@@ -303,6 +360,11 @@ And Rama, thereupon slew those and other Rakshasas of forms resembling his own.
 <details><summary>Ganguli</summary>
 
 And that time Matali, the charioteer of Indra, approached Rama on the field of battle, with a car effulgent as the Sun and unto which were yoked horses of a tawny hue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग हर्यश्वगळन्नु कट्टिद आदित्यवर्चस रथदॊंदिगॆ शक्रसारथि मातलियु रणदल्लिरुव रामनल्लिगॆ आगमिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -338,6 +400,13 @@ And that time Matali, the charioteer of Indra, approached Rama on the field of b
 And Matali said, 'O son of Kakutstha's race, this excellent and victorious car, unto which have been yoked this pair of tawny horses, belonging to the Lord of celestials! It is on this excellent car, O tiger among men, that Indra hath slain in battle hundreds of Daityas and Danavas! Therefore, O tiger among men, do thou, riding on the car driven by me, quickly slay Ravana in battle! Do not delay in achieving this!' Thus addressed by him, the descendant of Raghu's race, however, doubted the truthful words of Matali, thinking this is another illusion produced by the Rakshasas--Vibhishana then addressed him saying, 'This, O tiger among men, is no illusion of the wicked Ravana! Ascend thou this chariot quickly, for this, O thou of great effulgence, belongeth to Indra!' The descendant of Kakutstha then cheerfully said unto Vibhishana, 'So be it', and riding on that car, rushed wrathfully upon Ravana.
 
 And when Ravana, too, rushed against his antagonist, a loud wail of woe was set up by the creatures of the Earth, while the celestials in heaven sent forth a leonine roar accompanied by beating of large drums.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मातलियु हेळिदनु: “काकुत्स्थ! पुरुषव्याघ्र! इदु हर्यश्वगळन्नु कट्टिद जैत्र ऎन्नुव मघोनन उत्तम रथ. ई रथदल्लि शक्रनु समरदल्लि नूरारु दैत्य दानवरन्नु संहरिसिद्दानॆ.
+
+नरव्याघ्र! क्षिप्रवागि नानु सहायकनागिरुव ई रथवन्नेरि रावणनन्नु कॊल्लु. तडमाडबेड!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -378,6 +447,11 @@ _मातलि बोला—_ पुरुषसिंह श्रीरा
 The encounter then that took place between the Ten-necked Rakshasa and that prince of Raghu's race, was fierce in the extreme.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद राघवनु मातलिय मiतुगळन्नु सुळ्ळॆंदु इदु राक्षसन मायॆयॆंदु तिळियलु विभीषणनु अवनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तो राघवस्तथ्यं वचोऽशङ्कत मातलेः ॥ १५ ॥  
@@ -407,6 +481,13 @@ The encounter then that took place between the Ten-necked Rakshasa and that prin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नरव्याघ्र! इदु दुरात्म रावणन मायॆयल्ल. महाद्युते! शीघ्रवागि इंद्रन ई रथवन्नु एरु.”
+
+आग काकुत्स्थनु संतोषदिंद हागॆये माडुत्तेनॆ ऎंदु विभीषणनिगॆ हेळि रोषदिंद रथदल्लि दशग्रीवन कडॆ बेगने मुंदुवरॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -439,6 +520,11 @@ The encounter then that took place between the Ten-necked Rakshasa and that prin
 <details><summary>Ganguli</summary>
 
 Indeed, that combat between them hath no parallel elsewhere.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रावणनिंद सदॆबडियल्पट्ट भूतगळु हाहाकार माडुत्तिरलु दिवियल्लि नगारिय हॊडॆतदॊंदिगॆ सिंहनादगळु केळिबंदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -477,6 +563,11 @@ Indeed, that combat between them hath no parallel elsewhere.
 And Rakshasa hurled at Rama a terrible javelin looking like Indra's thunderbolt and resembling a Brahmana's curse on the point of utterance. Rama, however, quickly cut into fragments that javelin by means of his sharp arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ निशाचरनु रामन मेलॆ महाघोरवाद, मेलॆत्ति हिडिद ब्रह्मदंडदंतिरुव, मॊनॆगळुळ्ळ इंद्रन वज्रवन्नु बिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलब्धोपममन्यत्र तयोरेव तथाभवत् ।  
@@ -502,6 +593,11 @@ And Rakshasa hurled at Rama a terrible javelin looking like Indra's thunderbolt 
 <details><summary>Ganguli</summary>
 
 And beholding that most difficult feat, Ravana was struck with fear.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ शूलवन्नु मध्यदल्लिये रामनु हरित बाणगळिंद तुंडरिसिदनु. आ दुष्कर कर्मवन्नु नोडिद रावणनल्लि भयवु आवेशगॊंडितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -536,6 +632,11 @@ And beholding that most difficult feat, Ravana was struck with fear.
 But soon his wrath was excited and the Ten-necked hero began to shower on Rama whetted arrows by thousands and tens of thousands and countless weapons of various kinds, such as rockets and javelins and maces and battle-axes and darts of various kinds and Shataghnis and whetted shafts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कृद्धनाद दशग्रीवनु रामन मेलॆ हरित बाणगळन्नु सहस्रारु संख्यॆगळल्लि मत्तु विविध शस्त्रगळन्नु – भुशुंडि, शूल, मुसल, परशु, विविधाकरद शक्तिगळन्नु, मत्तु नूरारु हरित खड्गगळन्नु - बिसुटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रायुतशो रामे शस्त्राणि विविधानि च।  
@@ -566,6 +667,11 @@ But soon his wrath was excited and the Ten-necked hero began to shower on Rama w
 <details><summary>Ganguli</summary>
 
 And beholding that terrible form of illusion displayed by the Ten-necked Rakshasa, the monkeys fled in fear in all directions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राक्षस दशग्रीवन आ विकृत मायॆयन्नु नोडि भयदिंद सर्व वानररू ऎल्लदिक्कुगळिगू ओडिहोदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -610,6 +716,15 @@ Then the descendant of Kakutstha, taking out of his quiver an excellent arrow fu
 And the gods and the Danavas and the Kinnaras were led by the display of that Brahma weapon to regard the life of their Rakshasa foe almost closed. Then Rama shot that terrible weapon of unrivalled energy, destined to compass Ravana's death, and resembling the curse of a Brahmana on the point of utterance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग काकुत्स्थनु उत्तम पंखगळन्नुळ्ळ, उत्तम मुखवुळ्ळ, बंगारद रॆक्कॆगळन्नुळ्ळ उत्तम शरवन्नु बत्तळिकॆयिंद तॆगॆदु अदन्नु ब्रह्मास्त्रदिंद मंत्रिसिदनु.
+
+आ श्रेष्ठ बाणवन्नु रामनु ब्रह्मास्त्रदिंद अभिमंत्रिसिदुदन्नु नोडि, शक्रन नेतृत्वदल्लि देव-गंधर्वरु हर्षितरादरु.
+
+ब्रह्मास्त्रवन्नु बळसिदुदरिंद आ राक्षस शत्रुविन आयुस्सु स्वल्पमात्रवे इदॆ ऎंदु देव- गंधर्व-किन्नररु अंदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुपत्रं सुमुखं हेमपुङ्खं शरोत्तमम् ॥ २५ ॥  
@@ -644,6 +759,11 @@ And the gods and the Danavas and the Kinnaras were led by the display of that Br
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎत्तिहिडिद ब्रहदंडदंतिरुव आ अप्रतिम ओजस्सिन घोर शरवन्नु रावणनन्नु मुगिसलु रामनु बिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः ससर्ज तं रामः शरमप्रतिमौजसम् ॥ २८ ॥  
@@ -674,6 +794,11 @@ And the gods and the Danavas and the Kinnaras were led by the display of that Br
 <details><summary>Ganguli</summary>
 
 And as soon, O Bharata, as that arrow was shot by Rama from his bow drawn to a circle, the Rakshasa king with his chariot and charioteer and horses blazed up, surrounded on all sides by a terrific fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अग्निय महाज्वालॆयंतॆ उरियुत्तिद्द अदु राक्षसश्रेष्ठनन्नु, रथ मत्तु सारथिगळॊंदिगॆ सुट्टुहाकितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -710,6 +835,11 @@ And as soon, O Bharata, as that arrow was shot by Rama from his bow drawn to a c
 And beholding Ravana slain by Rama of famous achievements, the celestials, with the Gandharvas and the Charanas, rejoiced exceedingly. And deprived of universal dominion by the energy of the Brahma weapon, the five elements forsook the illustrious Ravana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अक्लिष्टकर्मि रामनिंद रावणनु हतनादुदन्नु नोडि गंधर्व-चारणरॊंदिगॆ त्रिदशरु हर्षितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रहृष्टास्त्रिदशाः सहगन्धर्वचारणाः ।  
@@ -733,6 +863,11 @@ And beholding Ravana slain by Rama of famous achievements, the celestials, with 
 <details><summary>Ganguli</summary>
 
 And were consumed by the Brahma weapon, the physical ingredients of Ravana's body.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मास्त्रद तेजस्सिनिंद सर्वलोकगळिंदलू भ्रंशितनाद आ महाभाग रावणनिंद पंचभूतगळु हॊरबिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -771,6 +906,11 @@ And were consumed by the Brahma weapon, the physical ingredients of Ravana's bod
 His flesh and blood were all reduced to nothingness,--so that the ashes even could not be seen.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन शरीरद धातुगळु, मांस, रुधिरगळु ब्रह्मास्त्रदिंद सुट्टु, भस्ववू उळियदंतॆ मायवादवु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरीरधातवो ह्यस्य मांसं रुधिरमेव च।  
@@ -780,6 +920,11 @@ His flesh and blood were all reduced to nothingness,--so that the ashes even cou
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उसके शरीरके धातु, मांस तथा रक्त भी ब्रह्मास्त्रसे दग्ध होकर नष्ट हो गये। उसकी राखतक नहीं दिखायी दी॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि द्रौपदीहरण पर्वदल्लि रामोपाख्यानदल्लि रावणवधॆयल्लि इन्नूराऎप्पत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

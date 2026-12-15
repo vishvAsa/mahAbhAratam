@@ -14,6 +14,11 @@ title_full = "069 संजयका धृतराष्ट्रको श्
 
 संजयका धृतराष्ट्रको श्रीकृष्ण-प्राप्ति एवं तत्त्वज्ञानका साधन बताना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धृतराष्ट्र-गांधारियरु हेळिदरू दुर्योधननु ऒप्पिकॊळ्ळदिरलु (1-10), व्यासनु धृतराष्ट्रनिगॆ संजयन मातन्नु केळु ऎंदु उपदेशिसुवुदु (11-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "069 संजयका धृतराष्ट्रको श्
 "Dhritarashtra said, 'How hast thou, O Sanjaya, been able to know Madhava as the Supreme Lord of the universe? And how is it that I am unable to know Him as such? Tell me this, O Sanjaya.'
 
 "Sanjaya said, 'Listen, O king! Thou hast no Knowledge, whereas my Knowledge hath suffered no diminution.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! नीनु हेगॆ सर्वलोकमहेश्वर माधवनन्नु तिळिदिरुवॆ? नानु हेगॆ अवनन्नु तिळिदिल्ल ऎन्नुवुदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -75,6 +85,11 @@ _धृतराष्ट्रने पूछा—_ संजय! मधु�
 He that is without Knowledge and is shrouded with the darkness of ignorance, knoweth not Kesava.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! निनगॆ विद्यॆ-तिळुवळिकॆयिल्ल. नन्न विद्यॆ-तिळुवळिकॆयल्लि कडिमॆयिल्ल. विद्याहीननागि, कत्तलॆयिंद आवरिसिदवनागि निनगॆ केशवनु अर्थवागुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन् न ते विद्या मम विद्या न हीयते।  
@@ -101,6 +116,11 @@ _संजयने कहा—_ राजन्! सुनिये, आपक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! विद्यॆयिंदले नानु मूरू युगगळ मधुसूदननन्नु, स्वतः पाडल्पट्टिल्लदिद्दरू बेरॆ ऎल्लवन्नू माडुव, इरुव ऎल्लवक्कू ऒडॆयनाद, प्रभु अप्ययनन्नु तिळिदिद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -141,6 +161,11 @@ Aided by my knowledge, O sire, I know the slayer of Madhu to be the union of the
 "Dhritarashtra said, 'O son of Gavalgana, what is the nature of that Faith which thou hast in Janardana and in consequence of which thou knowest the slayer of Madhu to be the union of the Gross, the Subtle, and the Cause?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “गावल्गणे! जनार्दननल्लि नित्यवू नीनु तोरिसुव ई भक्ति - यावुदरिंद नीनु त्रियुगगळ मधुसूदननन्नु तिळिदिद्दीयो - आ भक्तियेनु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गावल्गणेऽत्र का भक्तिर्या ते नित्या जनार्दने।  
@@ -172,6 +197,11 @@ _धृतराष्ट्रने पूछा—_ संजय! भगव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “निनगॆ मंगळवागलि! मायॆयन्नु नानु सेविसुवुदिल्ल. नानु स्वल्पवू अधर्मवन्नु आचरिसुवुदिल्ल. शुद्ध भक्ति भावदिंद नडॆयुत्तेनॆ. शास्त्रगळिंद जनार्दननन्नु तिळिदिद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -212,6 +242,11 @@ _संजयने कहा—_ महाराज! आपका कल्य�
 "Dhritarashtra said, 'O Duryodhana, seek thou the protection of Janardana, otherwise called Hrishikesa. O child, Sanjaya is one of our trustiest friends.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “दुर्योधन! हृषीकेश जनार्दननन्नु मॆच्चिसु. मगू! संजयनष्टु आप्तरिल्ल. केशवनन्नु शरणु होगु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधन हृषीकेशं प्रपद्यस्व जनार्दनम्।  
@@ -244,6 +279,11 @@ _यह सुनकर धृतराष्ट्रने दुर्यो�
 Seek refuge with Kesava.'
 
 "Duryodhana said, 'If the divine son of Devaki united in friendship with Arjuna, were to slay all mankind, I cannot, even then, resign myself to Kesava.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “अर्जुनन सखनॆंदु हेळिकॊंडु आ भगवान् देवकिपुत्रनु लोकवन्नु नाशपडिसुववनादरॆ, नानु केशवन मॊरॆहोगुवुदिल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -285,6 +325,11 @@ _दुर्योधन बोला—_ पिताजी! माना क�
 "Vyasa said, 'Listen to me, O king!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “इगो गांधारी! निन्न ई सुदुर्मति दुरात्म मगनु तन्न ईर्ष्यॆ, अभिमानगळिंदागि श्रेयस्कर मातुगळंतॆ नडॆदुकॊळ्ळदे अधोगतिगिळियुत्तिद्दानॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवाग् गान्धारि पुत्रस्ते गच्छत्येष सुदुर्मतिः।  
@@ -322,6 +367,11 @@ _तब धृतराष्ट्रने गान्धारीसे क�
 Thou, O Dhritarashtra, art the beloved of Krishna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गांधारियु हेळिदळु: “ऐश्वर्यकामी! दुष्टात्म! वृद्धर शासनवन्नु अल्लगळॆयुववने! मूढ! ऐश्वर्य-जीवगळन्नु, तंदॆ तायियरन्नु तॊरॆदवने! शत्रुगळ संतोषवन्नु हॆच्चिसुववने! नन्न शोकवन्नु हॆच्चिसुववने! भीमसेनन पॆट्टु तिंदाग निन्न तंदॆय मातन्नु नॆनपिसिकॊळ्ळुवॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऐश्वर्यकाम दुष्टात्मन् वृद्धानां शासनातिग।  
@@ -354,6 +404,11 @@ _गान्धारी बोली—_ दुष्टात्मा दु
 When Sanjaya hath been thy envoy, he will verily lead thee to thy good.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “राजन्! नीनु कृष्णनिगॆ बेकादवनु. धृतराष्ट्र! नन्नन्नु केळु. निन्न दूतनागिरुव संजयनु निन्नन्नु श्रेयस्सिनॆडॆगॆ कॊंडॊय्युत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रियोऽसि राजन् कृष्णस्य धृतराष्ट्र निबोध मे।  
@@ -377,6 +432,11 @@ _तदनन्तर व्यासजीने कहा—_ राजा �
 <details><summary>Ganguli</summary>
 
 He knoweth Hrishikesa,--that ancient and exalted One. If thou listenest to him with attention, he will certainly save thee from the great danger that hangs upon thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु ई हृषीकेशनन्नु – अवन पुरातन मत्तु हॊस रूपगळल्लि – तिळिदुकॊंडिद्दानॆ. अवनन्नु एकाग्रनागि केळुवुदरिंद महा भयदिंद मुक्तनागुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -417,6 +477,13 @@ He knoweth Hrishikesa,--that ancient and exalted One. If thou listenest to him w
 O son of Vichitravirya, subject to wrath and joy, men are entangled in various snares.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैचित्रवीर्य! क्रोध-हर्षगळ कत्तलॆयिंद आवृतरागि, बहुविधद पाशगळ बंधनक्कॊळगागि, तम्मल्लिरुव धनगळिंद संतुष्टरागिरुवुदिल्ल.
+
+काममूढरु कुरुडनु कुरुडनिंद करॆदॊय्यल्पडुवंतॆ तावे माडिद कर्मगळिंद पुनः पुनः यमन वशदल्लि बरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैचित्रवीर्य पुरुषाः क्रोधहर्षसमावृताः ।  
@@ -449,6 +516,11 @@ O son of Vichitravirya, subject to wrath and joy, men are entangled in various s
 <details><summary>Ganguli</summary>
 
 They that are not contented with their own possessions, deprived of sense as they are by avarice and desire, they repeatedly become subject to Death in consequence of their own acts, like blind men (falling into pits) when led by the blind. The path that is trod by the wise is the only one (that leadeth to Brahma). They that are superior, keeping that path of view, overcome death and reach the goal by it.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनीषिगळु होगुव ऒंदे ऒंदु मार्गविदॆ. अदन्नु नोडि मृत्युवन्नु जयिसुत्तारॆ. महात्मरु अल्लि अंटिकॊळ्ळुवुदिल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -486,6 +558,11 @@ They that are not contented with their own possessions, deprived of sense as the
 "Dhritarashtra said, 'Tell me, O Sanjaya, of that path without terrors by which, obtaining Hrishikesa, salvation may be mine.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! भयवन्नु होगलाडिसुव, यावुदर मूलक हृषीकेशनन्नु तलुपि उत्तम शांतियन्नु  पडॆयबल्लॆनो आ मार्गद कुरितु हेळु बा!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अङ्ग संजय मे शंस पन्थानमकुतोभयम्।  
@@ -521,6 +598,11 @@ _धृतराष्ट्र बोले—_ वत्स संजय! त�
 "Sanjaya said, 'A man of uncontrolled mind can by no means know Janardana whose soul is under perfect command.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “अकृतात्मनु कृतात्मनाद जनार्दननन्नु तिळियलिक्कागुवुदिल्ल. इंद्रियनिग्रहविल्लदे तन्न क्रियॆगळन्नु माडुवुदु उपायवल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाकृतात्मा कृतात्मानं जातु विद्याज्जनार्दनम्।  
@@ -551,6 +633,11 @@ _संजयने कहा—_ महाराज! जिसने अपन�
 The performance of sacrifices without controlling one's senses is even no means to that end. Renunciation of the objects of our excited senses is due to spiritual light; both spiritual light and abstention from injury arise doubtless from true wisdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तेजनगॊंड इंद्रियगळु बयसुव वस्तुगळन्नु अप्रमादनागिद्दुकॊंडु त्यजिसुवुदु, अप्रमादनागिरुवुदु, मत्तु अहिंसॆ इवु ज्ञानवन्नु हुट्टिसुत्तवॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणामुदीर्णानां कामत्यागोऽप्रमादतः ।  
@@ -575,6 +662,11 @@ The performance of sacrifices without controlling one's senses is even no means 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! यावागलू आयासगॊळ्ळदे इंद्रियगळन्नु नियंत्रिसु. निन्न बुद्धियु दारितप्पदिरलि. प्रतिसारियू निर्दिष्टपडिसिको.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -604,6 +696,11 @@ The performance of sacrifices without controlling one's senses is even no means 
 <details><summary>Ganguli</summary>
 
 Therefore, O king, resolve to subdue thy senses with all possible vigour; let not thy intellect deviate from true knowledge; and restrain thy heart from worldly temptations that surround it. Learned Brahmanas describe this subjugation of the senses to be true wisdom; and this wisdom is the path by which learned men proceed to their goal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई इंद्रिय धारणॆयन्नु विप्ररु निश्चितवागियू ज्ञानवन्नु नीडुत्तदॆयॆंदु तिळिदिद्दारॆ. इदे मनीषिगळु होगुव ज्ञानद मार्ग.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -636,6 +733,11 @@ Therefore, O king, resolve to subdue thy senses with all possible vigour; let no
 O king, Kesava is not obtainable by men who have not subdued their senses. He that hath subdued his senses, desireth spiritual knowledge, awakened by the knowledge of scriptures and the pleasure of Yaga-absorption.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इंद्रियगळन्नु गॆल्लदे केशवनन्नु मनुष्यरु तलुपुवुदिल्ल. इंद्रियगळन्नु वशदल्लिट्टुकॊंडु, आगमगळन्नु तिळिदुकॊंडिरुववनु योगद मूलक तत्वदल्लि शांतनागुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्राप्यः केशवो राजन्निन्द्रियैरजितैर्नृभिः ।  
@@ -645,6 +747,11 @@ O king, Kesava is not obtainable by men who have not subdued their senses. He th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! मनुष्य अपनी इन्द्रियोंपर विजय प्राप्त किये बिना भगवान् श्रीकृष्णको नहीं पा सकते। जिसने शास्त्रज्ञान और योगके प्रभावसे अपने मन और इन्द्रियोंको वशमें कर रखा है, वही तत्त्वज्ञान पाकर प्रसन्न होता है॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योगपर्वदल्लि यानसंधिपर्वदल्लि संजयवाक्यदल्लि अरवत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

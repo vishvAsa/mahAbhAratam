@@ -14,6 +14,11 @@ title_full = "196 जपयज्ञके विषयमें युधिष
 
 जपयज्ञके विषयमें युधिष्ठिरका प्रश्न, उसके उत्तरमें जप और ध्यानकी महिमा और उसका फल
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जपयज्ञद कुरितु युधिष्ठिरन प्रश्नॆ मत्तु अदक्कुत्तरवागि जप-ध्यानगळ महिमॆ-फलगळु (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "196 जपयज्ञके विषयमें युधिष
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Thou hast discoursed on the four modes of life and their duties. Thou hast also spoken of the duties of kings. Thou hast recited many histories of diverse kinds and connected with diverse topics.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “नाल्कु आश्रमगळु मत्तु राजधर्मगळ कुरितु नीनु हेळिद्दीयॆ मत्तु नाना विषयगळन्नॊळगॊंडिरुव प्रत्येक विधद अनेक इतिहासगळन्नू हेळिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _युधिष्ठिरने पूछा—_ पितामह! आप�
 I have also heard from thee, O thou of great intelligence, many discourses connected with morality. I have, however, one doubt. It behoveth thee to resolve it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महामते! नानु निन्निंद धर्मयुक्त कथॆगळन्नू केळिदॆ. आदरू नन्नल्लि कॆलवु संदेहगळिवॆ. अदर कुरितु नीनु हेळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतास्त्वत्तः कथाश्चैव धर्मयुक्ता महामते।  
@@ -98,6 +113,11 @@ I have also heard from thee, O thou of great intelligence, many discourses conne
 <details><summary>Ganguli</summary>
 
 I wish, O Bharata, to hear of the fruits that silent Reciters of sacred mantras acquire (by their practice). What are the fruits that have been indicated for such men? What is that region to which they go after death? It behoveth thee also, O sinless one, to tell me all the rules that have been laid down in respect of such silent recitation? When the word Reciter is uttered, what shall I understand by it?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! जपमाडुववरिगॆ दॊरॆयुव फलवु ऎंथहुदु? जापकरिगॆ जपद फलवु यावुदु अथवा जप माडुववरु याव लोकगळन्नु पडॆयुत्तारॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -133,6 +153,11 @@ I wish, O Bharata, to hear of the fruits that silent Reciters of sacred mantras 
 Is such a man to be regarded as following the ordinances of Sankhya or yoga or work?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! जपद विधियन्नु संपूर्णवागि हेळबेकु. “जापक” पदद तात्पर्यवेनु? इदु सांख्ययोग, ध्यानयोग अथवा क्रियायोग यावुदर अनुष्ठानवु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जप्यस्य च विधिं कृत्स्नं वक्तुमर्हसि मेऽनघ।  
@@ -159,6 +184,11 @@ Is such a man to be regarded as following the ordinances of Sankhya or yoga or w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा ई जपवू ऒंदु यज्ञविधिये? यावुदर कुरितु जपवन्नु माडुत्तारॆ? इवॆल्लवन्नू ननगॆ हेळु. नीनु सर्वज्ञनॆंदे नन्न मत.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -197,6 +227,11 @@ Is such a man to be regarded as following the ordinances of Sankhya or yoga or w
 Or, is such a man to be regarded as observing the ordinances about (mental) sacrifices? How is the path of the Reciters to be called?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “इदर कुरितु पुरातन इतिहासवाद यम, काल मत्तु ब्राह्मणर नडुवॆ हिंदॆ नडॆद ई घटनॆयन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -231,6 +266,19 @@ Thou art, as I think, of universal knowledge. Tell me all this.' [^g12_12_196_1_
 [^g12_12_196_1_n1]: Sankhya is understood by the commentator as implying Vedanta-vichara.
 
 "Bhishma said, 'In this connection is cited the old history of what transpired between Yama, Time, and a certain Brahmana. Sages conversant with the means of attaining to Emancipation have spoken of two methods, viz., the Sankhya and the yoga. Amongst these, in the former, which is otherwise called the Vedanta, Renunciation has been preached with respect to silent recitation. The declarations of the Vedas preach Abstention (from rites), are fraught with tranquillity, and are concerned with Brahma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदांतदल्लि जपद विषयदल्लि संन्यासवन्ने हेळिद्दारॆ. वेदवादगळु निर्वृत्ति, शांति मत्तु ब्रह्मनिष्ठॆय ज्ञानवन्नुंटुमाडुत्तवॆ.[^bmr_12_189_189_3] सांख्ययोग मत्तु ध्यानयोग इवॆरडु मार्गगळू जपवन्नु आश्रयिसियू इवॆ, आश्रयिसदॆयू इवॆ[^bmr_12_189_189_4]. [^bmr_12_189_189_1] [^bmr_12_189_189_2]
+
+[^bmr_12_189_189_3]: आदुदरिंद अल्लि जपद अवश्यकतॆयिरुवुदिल्ल (गीता प्रॆस्/भारत दर्शन).
+
+[^bmr_12_189_189_4]: आ ऎरडु मार्गगळू चित्तशुद्धियागुववरॆगॆ जपवन्नु आश्रयिसिरुत्तवॆ. चित्तशुद्धियाद नंतर जपवन्नु आश्रयिसिरुवुदिल्ल (गीता प्रॆस्/भारत दर्शन).
+
+[^bmr_12_189_189_1]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: सांख्ययोगौ तु यावुक्तौ मुनिभिर्मोक्षदर्शिभिः।   (गीता प्रॆस्/भारत दर्शन).
+
+[^bmr_12_189_189_2]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: सांख्ययोगौ तु यावुक्तौ मुनिभिः समदर्शिभिः।   (गीता प्रॆस्/भारत दर्शन)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -306,6 +354,11 @@ Indeed, the two paths spoken of by sages bent on achieving what is for their goo
 In both as in the case of silent recitation, are needed the subduing of the senses and the fixing of the mind (after withdrawal from external objects); as also truth keeping up of the (sacred) fire, residence in solitude, meditation, penance, self-restraint, forgiveness, benevolence, abstemiousness in respect of food, withdrawal from worldly attachments, the absence of talkativeness, and tranquillity. These constitute a sacrifice in acts (leading to the fruition of desire about heaven or felicity in next life). Listen now to the course that consists of abstention (from acts).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इदक्कॆ कारणवन्नु हेगॆ केळिद्देवो हागॆये हेळुत्तेनॆ. सांख्य मत्तु योग – इवॆरडू मार्गगळल्लियू मनोनिग्रह मत्तु इंद्रिय संयमगळु अवश्यकवागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा संश्रूयते राजन् कारणं चात्र वक्ष्यते ॥ ९ ॥  
@@ -349,6 +402,11 @@ In both as in the case of silent recitation, are needed the subduing of the sens
 <details><summary>Ganguli</summary>
 
 The manner in which the acts of the Reciter observing the vow of Brahmacharya may cease, I will presently declare.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्य, अग्निहोत्र, एकांतवास, ध्यान, तपस्सु, दम, क्षमॆ, असूयॆयिल्लदिरुवुदु, मिताहार, विषयगळन्नु संकुचितगॊळिसुवुदु, मितभाषण मत्तु शमॆ – इवु योगदल्लि तॊडगुवंतॆ माडुव प्रवर्तक यज्ञगळु. ईग योगविरुद्धकार्यगळल्लि तॊडगिसदे इरुव निवृत्तक यज्ञद कुरितु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -400,6 +458,15 @@ The manner in which the acts of the Reciter observing the vow of Brahmacharya ma
 Such a person should conduct himself in every way according to what has been (already) said by me. Betaking himself to the path of abstention, he should seek to extinguish his dependence on both the External and the Internal.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जपवन्नु माडुव ब्रह्मचारिगॆ कर्मगळु निवृत्तिहॊंदुत्तवॆ. व्यक्त, अव्यक्त मत्तु अनाश्रय ऎंब ई त्रिविध निवृत्तिमार्गवन्ननुसरिसि हिंदॆ हेळिदुदॆल्लवन्नू परित्यजिसबेकु. [^bmr_12_189_189_5] [^bmr_12_189_189_6]
+
+[^bmr_12_189_189_5]: परिवर्तयेत्।   (गीता प्रॆस्/भारत दर्शन).
+
+[^bmr_12_189_189_6]: निवृत्तं (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् सर्वमशेषेण यथोक्तं परिवर्तयेत्।  
@@ -437,6 +504,11 @@ Such a person should conduct himself in every way according to what has been (al
 Sitting on kusa grass, with kusa in hand, and binding his coronal locks with kusa, he should surround himself with kusa and have kusa for robes. Bowing unto all earthly concerns, he should take leave of them and never think of them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निवृत्तिमार्गदल्लि होगुववनु दर्बॆगळन्नु हासि अदर मेलॆ कुळितुकॊळ्ळबेकु. तन्न कैयल्लियू दर्बॆगळन्नु हिडिदिरबेकु. शिखॆयन्नू दर्बॆगळिंद कट्टिकॊळ्ळबेकु. दर्बॆगळन्नु सुत्तलू मुच्चिकॊंडु मध्यदल्लि कुळितिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुशोच्चयनिषण्णः सन् कुशहस्तः कुशैः शिखी।  
@@ -469,6 +541,11 @@ Sitting on kusa grass, with kusa in hand, and binding his coronal locks with kus
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दूरदिंदले विषयगळन्नु नमस्करिसि विषयगळ कुरितु मनस्सिनल्लि योचिसबारदु. मनस्सिनल्लि साम्यतॆयन्नु तंदुकॊंडु मनस्सन्नु मनस्सिनल्लिये लयगॊळिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विषयेभ्यो नमस्कुर्याद् विषयान्न च भावयेत्।  
@@ -499,6 +576,13 @@ Sitting on kusa grass, with kusa in hand, and binding his coronal locks with kus
 <details><summary>Ganguli</summary>
 
 Assuming equability by the aid of his mind, he should fix his mind on the mind itself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर हितवाद संहितॆयन्नु[^bmr_12_189_189_7] जपिसुत्ता बुद्धियल्लि परब्रह्मपरमात्मनन्नु ध्यानिसबेकु. समाधिस्थनाद नंतर आ संहितॆय जपवन्नु निल्लिसबहुदु.
+
+[^bmr_12_189_189_7]: उपनिषत्संहितॆ (भारत दर्शन), वेदसंहितॆय प्रणव मत्तु गायत्री मंत्र (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -537,6 +621,11 @@ Assuming equability by the aid of his mind, he should fix his mind on the mind i
 Reciting the highly beneficial composition (viz., the Gayatri), he meditates with the aid of his intellect on Brahma alone. Afterwards he leaves off even that, being then absorbed in concentrated contemplation. In consequence of his dependence on the strength of the Gayatri which he recites, this concentrated contemplation will come of itself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संहितॆय जपदिंद दॊरॆयुव बलवन्नुपयोगिसिकॊंडु साधकनु तन्न ध्यानद सिद्धियन्नु पडॆयुत्तानॆ. तपस्सिनिंद शुद्धात्मनू जितेंद्रियनू आगुत्तानॆ. काम-क्रोध-राग-मोह रहितनागुत्तानॆ. द्वेष-कामनॆगळिंद निवृत्तनागुत्तानॆ. निर्द्वंद्वनागि शोकिसुवुदू इल्ल मत्तु यावुदरल्लियू आसक्तनू आगुवुदिल्ल. कर्मगळिगॆ कारणनॆंदागली कर्तृवॆंदागली भाविसुवुदिल्ल. ऎल्ल कार्यगळन्नू अभिमानरहितनागि माडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्यानमुत्पादयत्यत्र संहिताबलसंश्रयात् ।  
@@ -573,6 +662,13 @@ Reciting the highly beneficial composition (viz., the Gayatri), he meditates wit
 By penances he attains to purity of soul, and self-restraint, and cessation of aversion and desire. Freed from attachment and delusion, above the influence of all pairs of opposites (such as heat and cold, joy and sorrow, etc.), he never grieves and never suffers himself to be drawn towards worldly objects. He does not regard himself as the actor nor as the enjoyer or sufferer of the consequences of his acts. He never, through selfishness, fixes his mind on anything.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु ऎंदू मनस्सिनॊंदिगॆ अहंकारवन्नु जोडिसुवुदिल्ल. अवनु स्वार्थसादनॆयल्लि तॊडगुवुदिल्ल, यारन्नू अपमानिसुवुदिल्ल मत्तु अकर्मण्यनू आगिरुवुदिल्ल. [^bmr_12_189_189_8]
+
+[^bmr_12_189_189_8]: चार्थग्रहणे (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चाहङ्कारयोगेन मनः प्रस्थापयेत् क्वचित्।  
@@ -603,6 +699,11 @@ By penances he attains to purity of soul, and self-restraint, and cessation of a
 <details><summary>Ganguli</summary>
 
 Without being employed in the acquisition of wealth, he abstains also from disregarding or insulting others, but not from work. The work in which he is employed is that of meditation; he is devoted to meditation, and seeks meditation unalterably. By meditation he succeeds in bringing about concentrated contemplation, and then gradually leaves off meditation itself. In that state he enjoys the felicity which attaches to the abandonment of all things.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ध्यानक्रियापरनागिद्दुकॊंडु ध्याननिष्ठनागि ध्यानद मूलकवे तत्त्ववन्नु अरितुकॊळ्ळुत्तानॆ. ध्यानद मूलक समाधिस्थितियन्नु हॊंदि अनुक्रमवागि जपवन्नू ध्यानकर्मवन्नू परित्यजिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -637,6 +738,13 @@ Without being employed in the acquisition of wealth, he abstains also from disre
 Having thoroughly mastered the principle of desire he casts off his life-breaths and then enters into the Brahmic body. Or, if he does not desire to enter into the Brahmic body, he at once goes upwards into the region of Brahma and has never to undergo rebirth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अवस्थॆयल्लि अवनु सर्ववन्नू त्यागमाडि सुखियागिरुत्तानॆ. एनन्नू बयसदे प्राणगळन्नु त्यजिसि विशुद्ध परब्रह्म परमात्मन स्वरूपवन्नु प्रवेशिसुत्तानॆ. [^bmr_12_189_189_9]
+
+[^bmr_12_189_189_9]: निरिच्छस्त्यजति (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वै तस्यामवस्थायां सर्वत्यागकृतः सुखम्।  
@@ -669,6 +777,11 @@ Having thoroughly mastered the principle of desire he casts off his life-breaths
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मकायवन्नु प्रवेशिसलु इष्टविल्लदिद्दरॆ देवयानद मार्गदल्लि उत्क्रमिसि मेलिन लोकगळिगॆ होगुत्तानॆ. अंथवरु पुनः हुट्टुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -712,6 +825,11 @@ Having become tranquillity's self, and being freed from all kinds of calamity, s
 [^g12_12_196_2_n5]: Samadhi is that meditation in which the senses having been all withdrawn into the mind, the mind, as explained previously, is made to dwell on Brahma alone.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आत्मसमाधियन्नु हॊंदि योगियु रजोगुणरहितनागि निर्मलनागि शांतस्वरूपनागि अमृतस्वरूपवाद विशुद्ध आत्मनन्नु हॊंदुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मबुद्ध्या समास्थाय शान्तीभूतो निरामयः।  
@@ -721,6 +839,11 @@ Having become tranquillity's self, and being freed from all kinds of calamity, s
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 आत्मस्वरूपका बोध हो जानेसे वह रजोगुणसे रहित निर्मल शान्तस्वरूप योगी अमृतस्वरूप विशुद्ध आत्माको प्राप्त होता है॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि जापकोपाख्यान ऎन्नुव नूराऎंभत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

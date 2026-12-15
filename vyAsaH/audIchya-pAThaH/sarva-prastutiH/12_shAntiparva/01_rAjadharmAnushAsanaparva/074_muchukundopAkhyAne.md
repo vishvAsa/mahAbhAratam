@@ -14,6 +14,11 @@ title_full = "074 ब्राह्मण और क्षत्रियके
 
 ब्राह्मण और क्षत्रियके मेलसे लाभका प्रतिपादन करनेवाला मुचुकुन्दका उपाख्यान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्रह्म-क्षत्रर संबंधद कुरिताद मुचुकुंदोऽपाख्यान (1-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "074 ब्राह्मण और क्षत्रियके
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'It is said that the preservation and growth of the kingdom rest upon the king. The preservation and growth of the king rest upon the king's priest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राष्ट्रद योग-क्षेमगळु राजनन्नु अवलंबिसिदॆ ऎंदु हेळुत्तारॆ. राजन योग-क्षेमगळु पुरोहितन मेलॆ अवलंबिसिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _भीष्मजी कहते हैं—_ राजन्! राष्�
 That kingdom enjoys true felicity where the invisible fears of the subjects are dispelled by the Brahmana and all visible fears are dispelled by the king with the might of his arms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजॆगळ काणद भयवन्नु ब्राह्मणनु शांतगॊळिसिदरॆ मत्तु काणुव भयवन्नु तन्न बाहुगळिंद शांतगॊळिसिदरॆ आ राष्ट्रवु सुखवन्नु पडॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्रादृष्टं भयं ब्रह्म प्रजानां शमयत्युत।  
@@ -94,6 +109,11 @@ That kingdom enjoys true felicity where the invisible fears of the subjects are 
 In this connection is cited the old narrative of the discourse between king Muchukunda and Vaisravana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद राजा मुचुकुंद मत्तु वैश्रवणर संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -117,6 +137,11 @@ In this connection is cited the old narrative of the discourse between king Much
 <details><summary>Ganguli</summary>
 
 King Muchukunda, having subjugated the whole earth, repaired to the lord of Alaka for testing his strength.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपति मुचुकुंदनु ई पृथ्वियन्नु गॆद्दु तन्न सेनाबलद कुरितु जिज्ञासॆ माडुत्ता अलकाधिप कुबेरन बळि होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -150,6 +175,11 @@ King Muchukunda, having subjugated the whole earth, repaired to the lord of Alak
 King Vaisravana created (by ascetic power) a large force of Rakshasas. These ground the forces led by Muchukunda. Beholding the slaughter of his army, king Muchukunda, O chastiser of foes, began to rebuke his own learned priest (Vasishtha). Thereupon that foremost of righteous persons viz., Vasishtha, underwent very severe penances and, causing those Rakshasas to be slain, ascertained the true course upon which Muchukunda was bent. When king Vaisravana's troops were being slaughtered, he showed himself unto Muchukunda and said these words.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजा वैश्रवणनु राक्षसरन्नु सृष्टिसिदनु. आ नैरृतरु मुचुकुंदन सेनॆयन्नु क्षणमात्रदल्लि सदॆबडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वैश्रवणो राजा राक्षसानसृजत् तदा।  
@@ -181,6 +211,11 @@ King Vaisravana created (by ascetic power) a large force of Rakshasas. These gro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न सेनॆयु नाशवागुत्तिरलु नराधिप अरिंदम मुचुकुंदनु तन्न पुरोहित विद्वांसनन्नु निंदिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हन्यमाने सैन्ये स्वे मुचुकुन्दो नराधिपः।  
@@ -204,6 +239,11 @@ King Vaisravana created (by ascetic power) a large force of Rakshasas. These gro
 <details><summary>Ganguli</summary>
 
 "The Lord of treasures said, 'Many kings of old, more powerful than thou art, aided by their priests, had never approached me thus? All of them were skilled in weapons and all of them were possessed of might. Regarding me as the grantor of weal and woe, they approached me for offering worship.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग ब्रह्मवित्तम वसिष्ठनु उग्र तपस्सन्नु तपिसि राक्षससेनॆयन्नु ध्वंसमाडि मुचुकुंदन विजयक्कॆ अवकाशमाडिकॊट्टरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -230,6 +270,11 @@ King Vaisravana created (by ascetic power) a large force of Rakshasas. These gro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग राजा वैश्रवणनु मुचुकुंदनन्नु कंडनु. तन्न सेनॆगळु वधिसल्पडुत्तिरलु ई मातन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -261,6 +306,11 @@ King Vaisravana created (by ascetic power) a large force of Rakshasas. These gro
 In truth, if thou hast might of arms, it behoves thee to display it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ई हिंदॆयू अनेक बलशाली राजरु तम्म पुरोहितरॊंदिगॆ इल्लिगॆ बंदिद्दरु. आदरॆ नीनु ईग वर्तिसिद रीतियल्लि वर्तिसलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलवन्तस्त्वया पूर्वे राजानः सपुरोहिताः।  
@@ -280,6 +330,11 @@ _कुबेर बोले—_ राजन्! पहले भी तुम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ भूमिपरु कृतास्त्ररू बलवंतरागिद्दरू इल्लिगॆ बंदु नन्नन्नु सुखदुःखगळ ईशनॆंदु आराधिसुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -312,6 +367,11 @@ _कुबेर बोले—_ राजन्! पहले भी तुम
 Why dost thou act so proudly, aided by Brahmana might?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ नीनु निन्न बाहुबलवन्नु ननगॆ प्रदर्शिसलु बयसुवॆयादरॆ ब्राह्मणबलदल्लि नीनु ननगिंत हॆच्चिनवनॆंदु ऎंदु एकॆ नडॆदुकॊळ्ळुत्तिरुवॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यस्ति बाहुवीर्यं ते तद् दर्शयितुमर्हसि।  
@@ -335,6 +395,11 @@ Why dost thou act so proudly, aided by Brahmana might?'
 <details><summary>Ganguli</summary>
 
 Enraged at these words, Muchukunda, without pride and fear, said unto the lord of treasures these words fraught with reason and justice, 'The self-born Brahman created the Brahmana and the Kshatriya. They have a common origin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग क्रुद्ध मुचुकुंदनु धनेश्वरनिगॆ न्यायपूर्वकवू, क्रोधरहितवू, मत्तु गाभरिगॊळ्ळदे ई मातन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -362,6 +427,13 @@ Enraged at these words, Muchukunda, without pride and fear, said unto the lord o
 If they apply their forces separately, they would never be able to uphold the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ब्राह्मण-क्षत्रियर जन्मस्थानवु स्वयंभु ब्रह्मनॊब्बने. ई ऎरडू बलगळु बेरॆबेरॆयादरॆ लोकगळन्नु रक्षिसलारवु. [^bmr_12_075_75_1]
+
+[^bmr_12_075_75_1]: पृथग्बलविधानं तन्न। ऎंब पाठांतरविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मक्षत्रमिदं सृष्टमेकयोनि स्वयम्भुवा ।  
@@ -385,6 +457,11 @@ If they apply their forces separately, they would never be able to uphold the wo
 <details><summary>Ganguli</summary>
 
 The power of penances and mantras was bestowed upon Brahmanas; the might of arms and of weapons was bestowed upon Kshatriyas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तपोमंत्रबलवु नित्यवू ब्राह्मणरल्लि इरुत्तदॆ. अस्त्रबाहुबलवु नित्यवू क्षत्रियरल्लि इरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -412,6 +489,11 @@ The power of penances and mantras was bestowed upon Brahmanas; the might of arms
 Aggrandised by both kinds of might, kings should protect their subjects. I am acting in that way. Why dost thou, O lord of Alaka, rebuke me then?' Thus addressed, Vaisravana said unto Muchukunda and his priest, 'I never, without being ordered by the (self-created) bestow sovereignty upon any one. Nor do I ever, without being ordered, take it away from any one. Know this, O king!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अलकाधिप! अवरिब्बरू कूडिकॊंडे प्रजॆगळ परिपालनॆयन्नु माडबेकु. अदरंतॆये नडॆदुकॊळ्ळुत्तिरुव नन्नन्नु एकॆ निंदिसुत्तिद्दीयॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताभ्यां सम्भूय कर्तव्यं प्रजानां परिपालनम्।  
@@ -434,6 +516,13 @@ Aggrandised by both kinds of might, kings should protect their subjects. I am ac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बळिक वैश्रवणनु पुरोहितनॊंदिगिद्द राजनिगॆ हेळिदनु: “नानु ई राज्यवन्नु अनिर्दिष्ट यारिगादरू ऎंदू कॊडुवुदिल्ल.
+
+पार्थिव! आदरू निनगॆ निर्दिष्टवाद ई अखिल भूमियन्नु निनगॆ नीडुत्तिद्देनॆ. वीर! ई भूमियन्नु आळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -475,6 +564,11 @@ Aggrandised by both kinds of might, kings should protect their subjects. I am ac
 Do thou rule then the whole earth without bounds.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुचुकुंदनु हेळिदनु: “पार्थिव! नीनु दान माडिद भूमियन्नु भोगिसलु बयसुवुदिल्ल. बाहुवीर्यदिंदले जयिसल्पट्ट राज्यवन्नु भोगिसलु बयसुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं राज्यं भवद्‌दत्तं भोक्तुमिच्छामि पार्थिव।  
@@ -507,6 +601,11 @@ Thus addressed, king Muchukunda replied, saying, 'I do not, O king, desire to en
 "Bhishma continued, 'At these words of Muchukunda, Vaisravana, seeing the king fearless in the observance of Kshatriya duties, became filled with surprise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आग राजा वैश्रवणनु व्याकुलविल्लदे क्षत्रधर्मदल्लि स्थितनागिद्द मुचुकुंदनन्नु नोडि परम विस्मितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वैश्रवणो राजा विस्मयं परमं ययौ।  
@@ -530,6 +629,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>Ganguli</summary>
 
 King Muchukunda, devoted to Kshatriya duties, continued to rule the entire earth obtained by the might of his own arms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बळिक उत्तम क्षत्रधर्मदल्लि निरतनागिद्द राजा मुचुकुंदनु तन्न बाहुवीर्यगळिंद गॆद्द वसुंधरॆयन्नु आळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -557,6 +661,11 @@ King Muchukunda, devoted to Kshatriya duties, continued to rule the entire earth
 That virtuous king who rules his kingdom, aided by and yielding precedence to the Brahmana, succeeds in subjugating the whole earth and achieving great fame.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ मॊदलु ब्राह्मणन आश्रयवन्नु पडॆदु अवन सहायदिंद राजकार्यदल्लि प्रवृत्तनागुव राजनु हिंदॆ जयिसलसाध्यवागिद्द राज्यवन्नू जयिसुत्तानॆ मत्तु महा यशस्सन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं यो धर्मविद् राजा ब्रह्मपूर्वं प्रवर्तते।  
@@ -582,6 +691,11 @@ That virtuous king who rules his kingdom, aided by and yielding precedence to th
 The Brahmana should every day perform his religious rites and the Kshatriya should always be armed with weapons. Between them they are the rightful owners of everything in the universe.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु नित्यवू उदकपात्रॆयन्नु धरिसिरबेकु. क्षत्रियनु नित्यवू शस्त्रधारियागिरबेकु. ई जगत्तिनल्लि एनॆल्ल इवॆयो अवॆल्लवू अवरिब्बर अधीनदल्लिये इरुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्योदकी ब्राह्मणःस्यान्नित्यशस्त्रश्च क्षत्रियः ।  
@@ -591,6 +705,11 @@ The Brahmana should every day perform his religious rites and the Kshatriya shou
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणको प्रतिदिन स्नान करके जलसम्बन्धी कृत्य—संध्या-वन्दन, तर्पण आदि कर्म करने चाहिये और क्षत्रियको सदा शस्त्रविद्याका अभ्यास बढ़ाना चाहिये। इस भूतलपर जो कोई भी वस्तु है, वह सब इन्हीं दोनोंके अधीन है॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि मुचुकुंदोपाख्यान ऎन्नुव ऎप्पत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

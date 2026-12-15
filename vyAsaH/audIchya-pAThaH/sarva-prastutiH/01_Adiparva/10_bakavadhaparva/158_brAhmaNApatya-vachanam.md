@@ -22,6 +22,11 @@ title_full = "158 ब्राह्मण-कन्याके त्याग
 
 ब्राह्मण-कन्याके त्याग और विवेकपूर्ण वचन तथा कुन्तीका उन सबके पास जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्राह्मणन मगळु ताने सायुवुदु लेसॆंदु हेळुवुदु (1-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "158 ब्राह्मण-कन्याके त्याग
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “दुःखितरागिद्द अवर आ मातुगळन्नु केळिद मगळु दुःखपरितांगियागि ई मातुगळन्नु हेळिदळु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -62,6 +72,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“अत्यंत दुःखार्तरागि अनाथरंतॆ ई रीति एकॆ अळुत्तिरुविरि? नन्न मातुगळन्नू स्वल्प केळि. नंतर सरियॆनिसिदुदन्नु माडुविरंतॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमेवं भृशदुःखार्तौ रोरूयेतामनाथवत् ।  
@@ -87,6 +102,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 (Vaka-vadha Parva continued)
 
 "Vaisampayana said, 'On hearing these words of her afflicted parents, the daughter was filled with grief, and she addressed them, saying, 'Why are you so afflicted and why do you so weep, as if you have none to look after you? O, listen to me and do what may be proper. There is little doubt that you are bound in duty to abandon me at a certain time. Sure to abandon me once, O, abandon me now and save every thing at the expense of me alone.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मद प्रकार यौवनक्कॆ बंदनंतर नन्नन्नु नीवु परित्यजिसले बेकु. इदरल्लि संशयविल्ल. परित्यजिसले बेकाद नन्नन्नु ईगले परित्यजिसि नन्नॊब्बळिंद नीवु मूवरू उळिदुकॊळ्ळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -119,6 +139,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Men desire to have children, thinking that children would save them (in this world as well as in the region hereafter). O, cross the stream of your difficulties by means of my poor self, as if I were a raft.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मक्कळु नम्मन्नु पारुमाडुत्तारॆ ऎन्नुव उद्देशदिंदले मक्कळन्नु बयसुत्तारॆ. अंतह कालवु बंदिरुवाग नन्नन्नु दोणियन्नागिसि पारुमाडि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्यर्थमिष्यतेऽपत्यं तारयिष्यति मामिति ।  
@@ -149,6 +174,11 @@ Men desire to have children, thinking that children would save them (in this wor
 A child rescueth his parents in this and the other regions; therefore is the child called by the learned Putra (rescuer). The ancestors desire daughter's sons from me (as a special means of salvation).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रनु ऎल्ल रीतियल्लू पारुमाडुत्तानॆ - इल्लि ई जीवनदल्लि आपत्तिनिंद पारु माडुत्तानॆ अथवा मरणद नंतर आत्मवन्नु पारुमाडुत्तानॆ. आदुदरिंदले तिळिदवरु अवनिगॆ पुत्र ऎंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इह वा तारयेद् दुर्गादुत वा प्रेत्य भारत।  
@@ -172,6 +202,11 @@ A child rescueth his parents in this and the other regions; therefore is the chi
 <details><summary>Ganguli</summary>
 
 But (without waiting for my children) I myself will rescue them by protecting the life of my father.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितामहरु नित्य मगळ मक्कळन्नू सह बयसुत्तारॆ. नन्न तंदॆय जीववन्नु उळिसि नानु अवरन्नू सह पारुमाडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -199,6 +234,11 @@ But (without waiting for my children) I myself will rescue them by protecting th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु ई लोकदिंद हॊरटु होदरॆ ई नन्न बालक तम्मनु स्वल्प समयदल्लिये नाशहॊंदुत्तानॆ ऎन्नुवुदरल्लि संशयवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्राता च मम बालोऽयं गते लोकममुं त्वयि।  
@@ -224,6 +264,11 @@ But (without waiting for my children) I myself will rescue them by protecting th
 This my brother is of tender years, so there is little doubt that he will perish if thou diest now.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆयू स्वर्गवासियागि, नन्न तम्मनू नाशवागि पितृगळ पिंडवु निंतुहोदरॆ अवरिगॆ ऒळ्ळॆयदागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तातेऽपि हि गते स्वर्गं विनष्टे च ममानुजे।  
@@ -247,6 +292,11 @@ This my brother is of tender years, so there is little doubt that he will perish
 <details><summary>Ganguli</summary>
 
 If thou, my father, diest and my brother followeth thee, the funeral cake of the Pitris will be suspended and they will be greatly injured. Left behind by my father and brother, and by my mother also (for she will not survive her husband and son) I shall be plunged deeper and deeper in woe and ultimately perish in great distress.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆ, तायि, हागू तम्मनिंद त्यक्तळाद नानादरू दुःखदिंद अतिदुःखवन्नु हॊंदि नाशवागुत्तेनॆ ऎन्नुवुदरल्लि संशयविल्ल. आदरॆ हीगागुवुदु सरियॆंदु ननगॆ काणुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -280,6 +330,11 @@ If thou, my father, diest and my brother followeth thee, the funeral cake of the
 There can be little doubt that if thou escape from this danger as also my mother and infant brother, then thy race and the (ancestral) cake will be perpetuated. The son is one's own self; the wife is one's friend; the daughter, however, is the source of trouble. Do thou save thyself, therefore, by removing that source of trouble, and do thou thereby set me in the path of virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनॊब्बनु आरोग्यदिंद बिडुगडॆयादॆयॆंदरॆ नन्न तायि, इन्नू बालकनागिरुव नन्न तम्म, वंश, पिंड ऎल्लवू निस्संशयवागि नॆलॆगॊळ्ळुववु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वयि त्वरोगे निर्मुक्ते माता भ्राता च मे शिशुः।  
@@ -299,6 +354,11 @@ There can be little doubt that if thou escape from this danger as also my mother
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्रनु आत्म, भार्यॆयु सखि मत्तु मगळु आपत्तु ऎन्नुवुदिल्लवे? निन्न ई आपत्तिनिंद पारागु मत्तु नन्नन्नु धर्मदॊडनॆ जोडिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +391,11 @@ There can be little doubt that if thou escape from this danger as also my mother
 As I am a girl, O father, destitute of thee, I shall be helpless and plunged in woe, and shall have to go everywhere.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तंदे! बालॆयाद नानु नीनिल्लदे अनाथळू, करुणास्पदळू आगि ऎल्लॆल्लियो तिरुगाडबेकागि दीनळागुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनाथा कृपणा बाला यत्रक्वचनगामिनी।  
@@ -350,6 +415,11 @@ As I am a girl, O father, destitute of thee, I shall be helpless and plunged in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु कुलवन्नु ई कष्टदिंद पारुमाडि बहळ दुष्कर कार्यवन्नु माडिद फलवन्नु अनुभविसुत्तेनॆ. अथवा द्विजसत्तम! नन्नन्नु बिट्टु नीनु अवनल्लिगॆ होदरॆ नानु विपत्तिगॊळगागुवॆनु. नन्न कुरितू योचिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +481,11 @@ It is therefore that I am resolved to rescue my father's race and share the meri
 If thou, O best of Brahmanas, goest thither (unto the Rakshasa), leaving me here, then I shall be very much pained.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद सत्तम! नमगागि, धर्मक्कागि, मत्तु संतानक्कागि निन्नन्नु नीनु परिरक्षिसु. त्यक्तव्यळाद नन्नन्नु परित्यजिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदस्मदर्थं धर्मार्थं प्रसवार्थं स सत्तम।  
@@ -444,6 +519,15 @@ If thou, O best of Brahmanas, goest thither (unto the Rakshasa), leaving me here
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवश्यक कार्यवन्नु कैगॊळ्ळुवुदरल्लि विळंब माडबेड. नीनु ननगॆ कॊडुव तर्पणवे ननगॆ हितवन्नु तरुत्तदॆ.
+
+नीनु स्वर्गस्थनागि नावु बेरॆयवरिंद अन्नवन्नु बेडुत्ता नायिगळंतॆ अलॆयुवुदक्किंत हॆच्चिन दुःखवादरू एनिदॆ?
+
+ई कष्टदिंद बंधुगळ समेत नीनु आरोग्यवागि निर्मुक्तनादॆयॆंदरॆ अमृतलोकदल्लि वासिसुव नानू सुखदिंदिरुवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -519,6 +603,11 @@ Therefore, O father, be kind to me.
 O thou best of men, for our sake, for that of virtue and also thy race, save thyself, abandoning me, whom at one time thou shall be constrained to part from. There need be no delay, O father, in doing that which is inevitable. What can be more painful than that, when thou hast ascended to heaven, we shall have to go about begging our food, like dogs, from strangers. But if thou art rescued with thy relations from these difficulties, I shall then live happily in the region of the celestials. It hath been heard by us that if after bestowing thy daughter in this way, thou offerest oblations to the gods and the celestials, they will certainly be propitious.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीतिय बहुविध परिवेदनॆयन्नु नोडिद तंदॆ, तायि मत्तु आ कन्यॆ मूवरू बहळ रोदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं बहुविधं तस्या निशम्य परिदेवितम्।  
@@ -542,6 +631,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'The Brahmana and his wife, hearing these various lamentations of their daughter, became sadder than before and the three began to weep together. Their son, then, of tender years, beholding them and their daughter thus weeping together, lisped these words in a sweet tone, his eyes having dilated with delight, 'Weep not, O father, nor thou, O mother, nor thou O sister!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरू रोदिसुत्तिरुवुदन्नु नोडिद अवर बालक मगनु कण्णुगळन्नु अगलवागि तॆरॆदु तॊदलु नुडिगळिंद ई मुद्दु मातुगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -576,6 +670,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And smilingly did the child approach each of them, and at last taking up a blade of grass said in glee, 'With this will I slay the Rakshasa who eateth human beings!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुगुळ्नगॆयिंद “अळबेड अप्पा! अळबेड अम्मा! अळबेड अक्का!” ऎन्नुत्ता प्रतियॊब्बर बळियू अंबॆगालिडुत्ता होदनु.
+
+आग अवनु ऒंदु हुल्लुकड्डियन्नु हिडिदु संतोषदिंद हेळिदनु: “इदरिंद आ नरभक्षक राक्षसनन्नु संहरिसुत्तेनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा पिता रुद मा मातर्मा स्वसस्त्विति चाब्रवीत्।  
@@ -608,6 +709,11 @@ And smilingly did the child approach each of them, and at last taking up a blade
 Although all of them had been plunged in woe, yet hearing what the child lisped so sweetly, joy appeared on their faces.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुःखदिंद आवृतरागिद्दरू सह आ बालकन तॊदलु मातुगळन्नु केळिद अवरिगॆ महा हर्षवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथापि तेषां दुःखेन परीतानां निशम्य तत्।  
@@ -633,6 +739,11 @@ Although all of them had been plunged in woe, yet hearing what the child lisped 
 Then Kunti thinking that to be the proper opportunity, approached the group and said these words. Indeed, her words revived them as nectar reviveth a person that is dead.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे सरियाद समयवॆंदु तिळिदु कुंतियु अवरन्नु समीपिसि सत्तवरन्नु बदुकिसबल्ल अमृतदंतिरुव ई मातुगळन्नाडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं काल इति ज्ञात्वा कुन्ती समुपसृत्य तान्।  
@@ -642,6 +753,11 @@ Then Kunti thinking that to be the proper opportunity, approached the group and 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘अब यही अपनेको प्रकट करनेका अवसर है’ यह जानकर कुन्तीदेवी उन सबके निकट गयीं और अपनी अमृतमयी वाणीसे उन मृतक (तुल्य) मानवोंको जीवन प्रदान करती हुई-सी बोलीं॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि बकवधपर्वदल्लि नूरानल्वत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

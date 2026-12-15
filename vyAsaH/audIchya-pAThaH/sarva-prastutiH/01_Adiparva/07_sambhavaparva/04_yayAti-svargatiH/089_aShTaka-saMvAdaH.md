@@ -18,6 +18,11 @@ title_full = "089 ययाति और अष्टकका संवाद"
 
 ययाति और अष्टकका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ययातियु तन्न परिचयवन्नु, विधिय मॆल्गैयन्नु हेळिकॊळ्ळुवुदु (1-11). अवनु अनुभविसिद लोकगळ कुरितु अष्टकन प्रश्नॆगॆ उत्तरिसिदुदु (12-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -44,6 +49,11 @@ title_full = "089 ययाति और अष्टकका संवाद"
 "Ashtaka then replied, 'Thou sayest, O monarch, that he who is older in years is worthy of regard. But it is said that he is truly worthy of worship who is superior in learning and ascetic merit.'
 
 "Yayati replied to this, 'It is said that sin destroyeth the merits of four virtuous acts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ययातियु हेळिदनु: “नानु ययाति. नहुषन पुत्र मत्तु पूरुविन पित. सर्वभूतगळन्नु अवमानिसिदुदरिंद सुर-सिद्ध-ऋषिलोकगळिंद हॊरगोडिसल्पट्टु, पुण्यवु कडिमॆयागि कळचि बिद्दिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +84,11 @@ _ययातिने कहा—_ महात्मन्! मैं नह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वयस्सिनल्लि नानु निम्मॆल्लरिगिंत हिरियवनादुदरिंद नाने निम्मन्नु मॊदलु अभिवादिसलिल्ल. विद्यॆयल्लि, तपस्सिनल्लि अथवा जन्मदल्लि वृद्दनादवनु द्विजरिगॆ पूज्यनागुत्तानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +129,11 @@ _ययातिने कहा—_ महात्मन्! मैं नह�
 Vanity containeth the element of that which leadeth to hell.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टकनु हेळिदनु: “राजन्! वयस्सिनल्लि नमगिंत वृद्धनागिद्दुदरिंद नीनु नम्मन्नु मॊदलु अभिवादिसलिल्लवॆंदु हेळिदॆयल्ल! विद्यॆयल्लि वयस्सिनल्लि वृद्धनादवनु द्विजरिगॆ पूजनीयनागुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवादीस्त्वं वयसा यः प्रवृद्धः  
@@ -150,6 +170,11 @@ _अष्टक बोले—_ राजन्! आपने कहा है
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ययातियु हेळिदनु: “पापवु कर्मगळन्नु नाशपडिसुत्तदॆ मत्तु निधानवागि पापलोकक्कॆ ऒय्युत्तदॆ ऎंदु हेळुत्तारॆ. ऒळ्ळॆयदु ऎंदू कॆट्टद्दन्नु अनुसरिसुवुदिल्ल. अदरिंद अवर आत्मगळु अदक्कॆ अनुकूलवादुदन्ने हेळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिकूलं कर्मणां पापमाहु-  
@@ -182,6 +207,11 @@ _ययातिने कहा—_ पापको पुण्यकर्म
 <details><summary>Ganguli</summary>
 
 The virtuous never follow in the footsteps of the vicious. They act in such a way that their religious merit always increaseth. I myself had great religious merit, but all that, however, is gone. I will scarcely be able to regain it even by my best exertions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्नल्लिद्द धनवु विपुलवू महत्तरवू आगित्तु. प्रयत्नपट्टरू ईग अदन्नु हिंदॆ पडॆयलागुत्तिल्ल. हीगॆ आत्महितदल्लि निरतनागि हागॆये नडॆदुकॊळ्ळुववनु बदुकिरुवागले तिळिदवनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -264,6 +294,11 @@ Beholding my fate, he that is bent upon (achieving) his own good, will certainly
 He who having acquired great wealth performeth meritorious sacrifices, who having acquired all kinds of learning remaineth humble, and who having studied the entire Vedas devoteth himself to asceticism with a heart withdrawn from all mundane enjoyments, goeth to heaven. None should exult in having acquired great wealth. None should be vain of having studied the entire Vedas. In the world men are of different dispositions. Destiny is supreme. Both power and exertion are all fruitless. Knowing Destiny to be all-powerful, the wise, whatever their portions may be, should neither exult nor grieve. When creatures know that their weal and woe are dependent on Destiny and not on their own exertion or power, they should neither grieve nor exult, remembering that Destiny is all powerful. The wise should ever live contented, neither grieving at woe nor exulting at weal. When Destiny is supreme, both grief and exultation are unbecoming. O Ashtaka, I never suffer myself to be overcome by fear, nor do I ever entertain grief, knowing for certain that I shall be in the world what the great disposer of all hath ordained. Insects and worms, all oviparous creatures, vegetable existences, all crawling animals, vermin, the fish in the water, stones, grass, wood--in fact, all created things, when they are freed from the effects of their acts, are united with the Supreme Soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जीवलोकदल्लि बहुजीविगळु दैवाधीनरागिद्दु अधिकारदिंदिरुवरॆंदु नष्टवागि नडॆदुकॊळ्ळुत्तारॆ. एनन्नु पडॆदरू धीरनु विचलितनागुवुदिल्ल. विधिये बलवादुदॆंदु अत्मबुद्धियु तिळिदुकॊंडिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न जातु हृष्येन्महता धनेन  
@@ -313,6 +348,11 @@ He who having acquired great wealth performeth meritorious sacrifices, who havin
 Happiness and misery are both transient.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जंतुवु सुखवन्नु पडॆयलि अथवा दुःखवन्नु पडॆयलि. अदु दैवाधीनदिंदल्लदे आत्मशक्तियिंदल्लवॆंबुदन्नु तिळिदिरुत्तारॆ. आदुदरिंद विधिये बलवादुदॆंदु तिळिदु अवरु ऎंदू दुःखिसुवुदिल्ल अथवा हर्षिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखं हि जन्तुर्यदि वापि दुःखं  
@@ -347,6 +387,11 @@ Happiness and misery are both transient.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दुःखदल्लि तपिसुवुदिल्ल; सुखदल्लि हर्षिसुवुदिल्ल; धीरनु सदैव समनागि वर्तिसुत्तानॆ. विधिये बलवादुदॆंदु तिळिदु अवनु ऎंदू दुःखिसुवुदिल्ल अथवा हर्षिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःखैर्न तप्येन्न सुखैः प्रहृष्येत्  
@@ -370,6 +415,11 @@ Happiness and misery are both transient.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अष्टक! भयवु ऎंदू नन्नन्नु मोहिसुवुदिल्ल. संतापवु ऎंदू नन्न मनस्सिनल्लिरुवुदिल्ल. धातनु ननगॆ लोकदल्लि हेगॆ विधिसिद्दानो अदु खंडितवागि हागॆये आगुत्तदॆ ऎंदु तिळिदुकॊंडिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -408,6 +458,11 @@ Happiness and misery are both transient.
 <details><summary>Ganguli</summary>
 
 Therefore, O Ashtaka, why should I grieve?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बॆवरिनिंद हुट्टिदवु, अंडदल्लि हुट्टिदवु, सरीसृपगळु, क्रिमिगळु, नीरिनल्लिरुव मीनुगळु, कल्लु, तृण-काष्ठगळॆल्लवू नोडुत्तिरुवंतॆये क्षयहॊंदि तम्म तम्म प्रकृतिगळन्नु सेरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -449,6 +504,11 @@ Therefore, O Ashtaka, why should I grieve?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुखदुःखगळु अनित्यवॆंदु तिळिदुकॊंडिद्देनॆ. आदुदरिंद अष्टक! अवुगळु नन्नल्लि हेगॆ संतापवन्नुंटुमाडुत्तवॆ? एनु माडबेकु, एनन्नु माडबारदु इवु नन्नन्नु काडुवुदिल्ल. हीगॆ अप्रमत्तनागिद्दुकॊंडु संतापवन्नु वर्जिसिद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -571,6 +631,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टकनु हेळिदनु: “पार्थिवेंद्र! नीनु भोगिसिद याव याव प्रधान लोकगळिवॆयो अवुगळ काल रीतिगळिगनुगुणवागि ऎल्लवन्नू इद्दहागॆ नमगॆ हेळु. एकॆंदरॆ नीनु धर्मगळ कुरितु क्षेत्रवन्नु चॆन्नागि तिळिदुकॊंडवनंतॆ मातनाडुत्तिरुवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये ये लोकाः पार्थिवेन्द्र प्रधाना-  
@@ -615,6 +680,11 @@ _अष्टक बोले—_ महाराज! आपने जिन-ज
 Leaving it, I acquired by dint of religious merit many high regions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ययातियु हेळिदनु: “नानु इल्लि सार्वभौम राजनागिद्दॆ. अनंतर महत्तरवाद अजय लोकगळन्नु पडॆदॆ. अवुगळल्लि नानु ऒंदॊंदु साविर वर्षगळु नॆलॆसिदनु. अनंतर अवुगळिगिंतलू मेलिन लोकगळन्नु पडॆदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजाहमासमिह सार्वभौम-  
@@ -649,6 +719,11 @@ _ययातिने कहा—_ अष्टक! मैं पहले स
 There I dwelt for a full thousand years, and then I attained to a very high region the abode of Indra, of extraordinary beauty having a thousand gates, and extending over a hundred yojanas all round. There too, I dwelt a full thousand years and then attained to a higher region still. That is the region of perfect beatitude, where decay never exists, the region, viz., that of the Creator and the Lord of Earth, so difficult of attainment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर सहस्र द्वारगळिरुव, नूरु योजन विस्तीर्णद पुरुहूतन रम्य पुरियल्लि ऒंदु साविर वर्षगळु वासिसिदॆ. अनंतर अदक्कू उन्नत लोकक्कॆ होदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पुरीं पुरुहूतस्य रम्यां  
@@ -677,6 +752,11 @@ There I dwelt for a full thousand years, and then I attained to a very high regi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरे पडॆयबल्ल, दिव्य अजर प्रजापतिय लोकवन्नु पडॆदॆ. अल्लि ऒंदु साविर वर्षविद्दु नंतर अदक्कू मेलिन लोकक्कॆ होदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -713,6 +793,11 @@ There I dwelt for a full thousand years, and then I attained to a very high regi
 There also I dwelt for a full thousand years, and then attained to another very high region viz., that of the god of gods (Vishnu) where, too, I had lived in happiness. Indeed, I dwelt in various regions, adored by all the celestials, and possessed of prowess and splendour equal unto those of the celestials themselves.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ लोकगळन्नु गॆद्दु देव देवन निवेशनदल्लि यथेष्टवागि वासिसिदॆ. समस्त त्रिदशरिंद संपूजितनागि, आ ईश्वरर प्रभाव-द्युतिगळल्लि आ ईश्वरर समनागिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स देवदेवस्य निवेशने च  
@@ -742,6 +827,11 @@ There also I dwelt for a full thousand years, and then attained to another very 
 Capable of assuming any form at will, I lived for a million years in the gardens of Nandana sporting with the Apsaras and beholding numberless beautiful trees clad in flowery vesture and sending forth delicious perfume all round.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये नंदनदल्लि, बेकाद रूपगळन्नु तळॆदु, नूरारु साविरारु वर्षगळु अप्सरॆयरॊडनॆ पुण्य गंधगळन्नु सेविसुत्ता, अनुरूप पुष्टिगळन्नु नोडुत्ता कळॆदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथावसं नन्दने कामरूपी  
@@ -769,6 +859,11 @@ Capable of assuming any form at will, I lived for a million years in the gardens
 <details><summary>Ganguli</summary>
 
 And after many, many years had elapsed, while still residing there in enjoyment of perfect beatitude, the celestial messenger of grim visage, one day, in a loud and deep voice, thrice shouted to me--Ruined! Ruined! Ruined!--O lion among kings, this much do I remember.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ देवसुखदल्लि नानु सक्तनागिरलु महा कालवु अतिमात्रदल्लि उरुळितु. आग उग्ररूपी देवदूतनु “बीळु” ऎंदू मूरुबारि दीर्घस्वरदल्लि हेळलु इवॆल्लवू ध्वंसवादवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -803,6 +898,11 @@ And after many, many years had elapsed, while still residing there in enjoyment 
 <details><summary>Ganguli</summary>
 
 I was then fallen from Nandana, my religious merits gone! I heard in the skies, O king, the voices of the celestials exclaiming in grief,--Alas! What a misfortune!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजसिंह! इदिष्टे ननगॆ तिळिदिदॆ. आग क्षीणपुण्यनागि नंदनदिंद भ्रष्टनागि बिद्दॆ. मानवेंद्र! अंतरिक्षदल्लि सुररु बीळुत्तिरुव नन्नन्नु नोडि अनुक्रोशरागि मातनाडिकॊळ्ळुत्तिरुवुदन्नु केळिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -840,6 +940,11 @@ I was then fallen from Nandana, my religious merits gone! I heard in the skies, 
 Yayati, with his religious merits destroyed, though virtuous and of sacred deeds, is falling!--And as I was falling, I asked them loudly, 'Where, ye celestials, are those wise ones amongst whom I am to fall?' They pointed out to me this sacred sacrificial region belonging to you.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अय्यो कष्टवे! क्षीणपुण्यनागि ई पुण्यकर्मि, पुण्यकीर्ति ययातियु बीळुत्तिद्दानल्ल!” बीळुत्तिरुव नानु केळिकॊंडॆ - “हेगादरू सत्यवंतर मध्यॆ बीळुवंतागलि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो कष्टं क्षीणपुण्यो ययातिः  
@@ -869,6 +974,11 @@ Yayati, with his religious merits destroyed, though virtuous and of sacred deeds
 Beholding the curls of smoke blackening the atmosphere and smelling the perfume of clarified butter poured incessantly upon fire, and guided thereby, I am approaching this region of yours, glad at heart that I come amongst you.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु निम्म यज्ञभूमियन्नु तोरिसिदरु. अदन्नु नोडि त्वरितवागि इल्लिगॆ बंदॆ. यज्ञभूमिय हविस्सिन गंधवन्नु मूसिदॆ. हॊगॆय दारियन्ने हिडिदु बंदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैराख्याता भवतां यज्ञभूमिः  
@@ -880,6 +990,11 @@ Beholding the curls of smoke blackening the atmosphere and smelling the perfume 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब देवताओंने मुझे आपकी यज्ञभूमिका परिचय दिया। मैं इसीको देखता हुआ तुरंत यहाँ आ पहुँचा हूँ। यज्ञभूमिका परिचय देनेवाली हविष्यकी सुगन्धका अनुभव तथा धूमप्रान्तका अवलोकन करके मुझे बड़ी प्रसन्नता और सान्त्वना मिली है॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि ययाति-उपाख्यानदल्लि ऎंभत्तनाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

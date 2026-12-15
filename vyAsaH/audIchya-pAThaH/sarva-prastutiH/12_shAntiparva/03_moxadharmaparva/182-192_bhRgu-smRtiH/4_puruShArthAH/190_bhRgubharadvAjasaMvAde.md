@@ -14,6 +14,11 @@ title_full = "190 सत्यकी महिमा, असत्यके द�
 
 सत्यकी महिमा, असत्यके दोष तथा लोक और परलोकके सुख-दुःखका विवेचन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सत्यद महिमॆ, असत्यद दोष मत्तु इहलोक-परलोकगळ सुख-दुःखगळ विवेचनॆ (1-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "190 सत्यकी महिमा, असत्यके द�
 <details><summary>Ganguli</summary>
 
 "Bhrigu said, 'Truth is Brahma; Truth is Penance; it is Truth that creates all creatures. It is by Truth that the whole universe is upheld; and it is with the aid of Truth that one goes to heaven. Untruth is only another form of Darkness. It is Darkness that leads downwards.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भृगुवु हेळिदनु: “सत्यवे ब्रह्म. सत्यवे तपस्सु. सत्यवे प्रजॆगळन्नु सृष्टिसुत्तदॆ. सत्यवे लोकवन्नु धरिसिदॆ मत्तु सत्यदिंदले मनुष्यनु स्वर्गक्कॆ होगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _भृगुजी कहते हैं—_ मुने! सत्य ही
 <details><summary>Ganguli</summary>
 
 Those who are afflicted by Darkness and covered by it fail to behold the lighted regions of heaven. It has been said that Heaven is Light and that Hell is Darkness. The creatures that dwell in the universe may obtain both heaven and hell.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+असत्यवु अंधकार रूपवु. तमस्सु मनुष्यनन्नु कॆळगॆ ऎळॆदुकॊंडु होगुत्तदॆ. अज्ञानवॆंब अंधकारदिंद आवृतनादवनु बॆळकन्नु काणुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -100,6 +115,11 @@ Those who are afflicted by Darkness and covered by it fail to behold the lighted
 In this world also, truth and untruth lead to opposite courses of conduct and opposite indications, such as Righteousness and Unrighteousness, light and darkness, pleasure and pain. Amongst these, that which is Truth is Righteousness; that which is Righteousness is Light; and that which is Light is Happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वर्गवन्नु प्रकाशवॆंदू नरकवन्नु अंधकारवॆंदू हेळुत्तारॆ. सत्य मत्तु असत्य इवॆरडन्नू हॊंदिरुव मनुष्ययोनियु ज्ञान मत्तु अज्ञान इवॆरडर सम्मिश्रणदिंद जगत्तिन जीवगळिगॆ दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वर्गः प्रकाश इत्याहुर्नरकं तम एव च।  
@@ -124,6 +144,11 @@ In this world also, truth and untruth lead to opposite courses of conduct and op
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई विधदल्लि सत्य मत्तु असत्यगळु लोकद वृत्तियॆंदु तिळियबेकु. अवे धर्म-अधर्मगळु, प्रकाश-अंधकारगळु मत्तु सुख-दुःखगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +185,11 @@ In this world also, truth and untruth lead to opposite courses of conduct and op
 Similarly, that which is Untruth is Unrighteousness; that which is Unrighteousness is Darkness; and that which is Darkness is Sorrow or Misery.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि सत्यविदॆयो अदे धर्म. ऎल्लि धर्मविदॆयो अदे प्रकाश. प्रकाशवे सुख. इदे रीति ऎल्लि अनृतविदॆयो अदु अधर्म. यावुदु अधर्मवो अदु अंधकार. मत्तु अंधकारवे दुःख.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र यत् सत्यं स धर्मो यो धर्मः स प्रकाशो यः प्रकाशस्तत् सुखमिति। तत्र यदनृतं सोऽधर्मो योऽधर्मस्तत् तमो यत् तमस्तद् दुःखमिति॥५॥
@@ -184,6 +214,11 @@ Similarly, that which is Untruth is Unrighteousness; that which is Unrighteousne
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई विषयदल्लि हीगॆ हेळुत्तारॆ: शारीरिक मत्तु मानसिक दुःखगळिंद कूडिरुव, सुखकरवागि कंडरू कॊनॆयल्लि दुःखवन्ने उंटुमाडुव ई लोकसृष्टियन्नु वीक्षिसुत्तिरुव विद्वांसरु प्रापंचिक विषयगळल्लि मोहगॊळ्ळुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -212,6 +247,11 @@ Similarly, that which is Untruth is Unrighteousness; that which is Unrighteousne
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद विचक्षणरु दुःखविमोचनॆगागि सदा प्रयत्निसुत्तिरबेकु. आदरॆ इहलोक मत्तु परलोकगळॆरडरल्लियू प्राणिगळिगॆ सिगुव सुखवु अनित्यवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र दुःखविमोक्षार्थं प्रयतेत विचक्षणः।  
@@ -236,6 +276,11 @@ Similarly, that which is Untruth is Unrighteousness; that which is Unrighteousne
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राहुग्रस्तनाद चंद्रन बॆळदिंगळु हेगॆ प्रकाशिसुवुदिल्लवो हागॆ तमस्सिनिंद आवरिसल्पट्ट प्राणिगळ सुखवू नशिसिहोगुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +317,15 @@ In this respect it is said that they that are possessed of wisdom, beholding tha
 [^g12_12_190_1_n3]: The sense seems to be that Vedas declare those fruits in order that men may strive for them when they lead to happiness.
 
 "Bharadwaja said, 'You have said that happiness is the highest object, I do not comprehend this.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुखवु ऎरडु प्रकारदवुगळॆंदु हेळिद्दारॆ: शारीरक मत्तु मानसिक. ई लोकदल्लि सर्वारंभ प्रवृत्तिगळू सुखक्कागिये ऎंदु हेळुत्तारॆ. ई सुखवल्लदे धर्म-अर्थ-कामवॆंब त्रिवर्गक्कॆ विशेषवाद बेरॆ याव फलवू इल्ल. इदे प्राणिगळ काम्य गुणविशेषवु. धर्म-अर्थगळु यावुदर अंगवो आ सुखक्कागिये कर्मगळन्नु प्रारंभिसुत्तेवॆ. एकॆंदरॆ सुखवन्नुंटुमाडुवुदे उद्यमॆगळ उद्देश. आदुदरिंद सुखद उद्देशक्कागिये कर्मगळन्नु आरंभिसुत्तेवॆ.” [^bmr_12_183_183_1] [^bmr_12_183_183_2]
+
+[^bmr_12_183_183_1]: वस्तुप्रवृत्तयः (गीता प्रॆस्).
+
+[^bmr_12_183_183_2]: सुखप्रयोजनार्थं आरंभः।। (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -316,6 +370,11 @@ _भरद्वाजने पूछा—_ प्रभो! आपने ज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भरद्वाजनु हेळिदनु: “सुखक्के उच्छस्थानविदॆ मत्तु सुखक्किंतलू हॆच्चिनदाद फलवु त्रिवर्गगळिगिल्ल ऎंदु नीनु हेळिद ई मातु ननगॆ सरियॆंदु तोरुवुदिल्ल. एकॆंदरॆ महा तपस्सिनल्लि निरतरागिरुव ऋषिगळिगॆ ई वांछनीय गुणविशेष सुखवु प्राप्तवादरू अवरु अदन्नु बयसुवुदिल्ल. मूरूलोकगळ सृष्टिकर्ता भगवान् ब्रह्मनु ऒब्बंटिगनागि ब्रह्मचर्यवन्नु पालिसुत्तानॆ मत्तु कामसुखदल्लि ऎंदू मनस्सन्नु तॊडगिसिकॊळ्ळुवुदिल्ल ऎंदु केळिद्देवॆ. भगवती उमॆय प्राणवल्लभ भगवान् विश्वेश्वरनू कूड तन्न ऎदिरु बंद कामनन्नु सुट्टु शांतगॊळिसि अवनन्नु अनंगनन्नागिसिदनु. आदुदरिंद महात्मपुरुषरु इदन्नु ऎंदू स्वीकरिसुवुदिल्ल ऎंदु नन्न मत. अवरिगॆ ई काम सुखवु ऎल्लक्किंतलू हॆच्चिन सुखविशेषवल्ल. आदरॆ निन्न मातिनिंद ननगॆ इदे प्रतीतवागुत्तदॆ. नीनादरो ई सुखक्किंतलू दॊड्डदाद बेरॆ याव फलवू इल्लवॆंदु हेळिद्दीयॆ. पुण्यकर्मदिंद सुखवुंटागुत्तदॆ मत्तु पापकर्मदिंद दुःखवुंटागुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 भरद्वाज उवाच।  
@@ -357,6 +416,11 @@ This attribute of the soul that (you say) is so desirable is not sought by the R
 "Bhrigu said, 'On this it is said as follows: from Untruth springs Darkness. They that are overwhelmed by Darkness pursue only Unrighteousness and not Righteousness, being overmastered by wrath, covetousness, malice, falsehood, and similar evils. They never obtain happiness either here or hereafter, On the other hand, they are afflicted by various kinds of disease and pain and trouble.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुवु हेळिदनु: “असत्यदिंद अज्ञानद उत्पत्तियागिदॆ. आदुदरिंद तमोग्रस्त मनुष्यनु अधर्मवन्ने अनुसरिसुत्तानॆ. धर्मवन्नु अनुसरिसुवुदिल्ल. क्रोध, लोभ, हिंसॆ मत्तु असत्य मॊदलादवुगळिंद आच्छादितरादवरु ई लोकदल्लियू सुखियागिरुवुदिल्ल मत्तु परलोकदल्लियू सुखियागिरुवुदिल्ल. अवरु नाना विधद रोग, व्याधि मत्तु तापगळिंद संतप्तरागुत्तिरुत्तारॆ. वधॆ-बंधन मॊदलाद क्लेशगळिंद हागू हसिवु-बायारिकॆ-आयासगळ संतापदिंदलू पीडितरागुत्तिरुत्तारॆ. इष्टे अल्लदे अवरिगॆ भिरुगाळि, प्रवाह, अतियाद बेसगॆ मत्तु अतियाद छळिगळिंद उंटागुव भयंकर शारीरिक कष्टवन्नू सहिसबेकागुत्तदॆ. बंधु-बांधवर मृत्यु, धननाश, मत्तु प्रेमिगळ वियोगगळिंद आगुव मानसिक शोकगळन्नू सहिसबेकागुत्तदॆ. वृद्धाप्य मत्तु मृत्युगळिंदागुव इन्नू अनेक क्लेशगळन्नू अवरिगॆ अनुभविसबेकागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रोच्यते-अनृतात् खलु तमः प्रादुर्भूतं ततस्तमो-ग्रस्ता अधर्ममेवानुवर्तन्ते न धर्मं क्रोधलोभहिंसानृता-दिभिरवच्छन्ना न खल्वस्मिल्ँलोके नामुत्र सुखमाप्नु-वन्ति। विविधव्याधिरुजोपतापैरवकीर्यन्ते। वधबन्धन-परिक्लेशादिभिश्च क्षुत्पिपासाश्रमकृतैरुपतापैरुप-तप्यन्ते। वर्षवातात्युष्णातिशीतकृतैश्च प्रतिभयैः शारीरैर्दुःखैरुपतप्यन्ते। बन्धुधनविनाशविप्रयोगकृतैश्च मानसैः शोकैरभिभूयन्ते जरामृत्युकृतैश्चान्यैरिति॥११॥
@@ -389,6 +453,11 @@ _भृगुजीने कहा—_ मुने! असत्यसे अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीतिय शारीरिक मत्तु मानसिक दुःखरहितरागिरुववरिगे सुखद अनुभववागुत्तदॆ. स्वर्गलोकदल्लि इंतह दुःखरूप दोषगळु उंटागुवुदिल्ल. अल्लि ईग हेळुव विषयगळु आगुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -425,6 +494,11 @@ _भृगुजीने कहा—_ मुने! असत्यसे अ�
 They are also tortured by Death, imprisonment, and diverse other griefs of that kind, and by the sorrows, attending on hunger and thirst and toil. They are also pained by the numerous bodily griefs that arise from rain and wind and burning heat and exceeding cold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वर्गदल्लि सुखकरवाद गाळियु बीसुत्तदॆ. मनोहर सुगंधवू पसरिसिरुत्तदॆ. हसिवु, बायारिकॆ, आयास, वृद्धाप्य मत्तु पापद फलगळ कष्टवन्नु अल्लि ऎंदू भोगिसबेकागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुमुखः पवनः स्वर्गे गन्धश्च सुरभिस्तथा।  
@@ -456,6 +530,11 @@ They are also tortured by Death, imprisonment, and diverse other griefs of that 
 They are also overwhelmed by numerous mental griefs caused by loss of wealth and separation from friends, as also by griefs caused by decrepitude and death. They that are not touched by these diverse kinds of physical and mental afflictions, know what happiness is. These evils are never found in heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वर्गदल्लि सदा सुखवे आगुत्तदॆ. ई मर्त्यलोकदल्लि सुख-दुःख ऎरडू आगुत्तिरुत्तदॆ. नरकदल्लि केवल दुःखवॆंदु हेळिद्दरॆ. वास्तवदल्लि सुखवादरो परमपदस्वरूप परब्रह्म परमात्मने.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यमेव सुखं स्वर्गे सुखं दुःखमिहोभयम्।  
@@ -479,6 +558,11 @@ They are also overwhelmed by numerous mental griefs caused by loss of wealth and
 <details><summary>Ganguli</summary>
 
 There delicious breezes blow. In heaven there is also perpetual fragrance. In heaven there is no hunger, no thirst, no decrepitude, no sin. In this world there is both happiness and misery. In hell there is only misery. Therefore, happiness is the highest object of acquisition. The Earth is the progenitrix of all creatures. Females partake of her nature. The male animal is like Prajapati himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथ्वियु सर्वभूतगळ जननियु. संसारद स्त्रीयरू कूड पृथ्वियंतॆ संतानगळ जननियरु. पुरुषने अल्लि प्रजापति समाननु. पुरुषन वीर्यवु तेजःस्वरूपवॆंदु तिळियबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -519,6 +603,11 @@ The vital seed, it should be known, is the creative energy. In this way did Brah
 [^g12_12_190_3_n1]: Nearly the whole of this section is prose.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पूर्वकालदल्लि ब्रह्मने ई स्त्री-पुरुषस्वरूप जगत्तन्नु सृष्टिसिदनु. इल्लि समस्त प्रजॆगळू तम्म तम्म कामगळिंद आवृतगॊंडु सुख-दुःखगळन्नु अनुभविसुत्तिरुत्तवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येतल्लोकनिर्माणं ब्रह्मणा विहितं पुरा।  
@@ -528,6 +617,11 @@ The vital seed, it should be known, is the creative energy. In this way did Brah
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पूर्वकालमें ब्रह्माजीने इस स्त्री-पुरुषस्वरूप जगत्‌की सृष्टि की थी। यहाँ समस्त प्रजा अपने-अपने कर्मोंसे आवृत होकर सुख-दुःखका अनुभव करती है॥१६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि भृगुभरद्वाजसंवाद ऎन्नुव नूराऎंभत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

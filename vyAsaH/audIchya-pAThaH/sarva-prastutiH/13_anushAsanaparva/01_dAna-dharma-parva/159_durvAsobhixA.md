@@ -14,6 +14,11 @@ title_full = "159 श्रीकृष्णका प्रद्युम्�
 
 श्रीकृष्णका प्रद्युम्नको ब्राह्मणोंकी महिमा बताते हुए दुर्वासाके चरित्रका वर्णन करना और यह सारा प्रसंग युधिष्ठिरको सुनाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु युधिष्ठिरनिगॆ तानु प्रद्युम्ननिगॆ हेळिद दुर्वासन महात्मॆयन्नु तिळिसिदुदु (1-51).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "159 श्रीकृष्णका प्रद्युम्�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Do thou tell us, O slayer of Madhu, what the prosperity is that attaches to the worship of the Brahmanas. Thou art well-conversant with this topic. Verily, our grandsire knows thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “मधुसूदन! ब्राह्मणपूजॆय फलद कुरितु हेळु. नीनु इदर अर्थवन्नु चॆन्नागि तिळिदुकॊंडिरुवॆ. इदु पितामहनिगू गॊत्तु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _युधिष्ठिरने पूछा—_ मधुसूदन! ब�
 "Vasudeva said, 'Hear, O king, with rapt attention to me, O chief of Bharata's race, as I recite to thee what the merits of the Brahmanas are, in accordance with truth, O foremost one of Kuru's race!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “राजन्! भरतर्षभ! कुरुसत्तम! एकाग्रचित्तनागि ब्राह्मणर गुणगळन्नु केळु. यथातत्त्ववागि हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणुष्वावहितो राजन् द्विजानां भरतर्षभ।  
@@ -98,6 +113,11 @@ _भगवान् श्रीकृष्णने कहा—_ कुरु
 <details><summary>Ganguli</summary>
 
 Once on a time while I was seated at Dwaravati, O delighter of the Kurus, my son Pradyumna, enraged by certain Brahmanas, came to me and said, 'O slayer of Madhu, what merit attaches to the worship of the Brahmanas? Whence is their lordship derived both here and hereafter? O giver of honours, what rewards are won by constantly Worshipping the Brahmanas? Do thou kindly explain this clearly to me, for my mind is disturbed by doubts in respect of this.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरिंद परिकोपितनाद प्रद्युम्ननु केळिद्दनु: “मधुसूदन! ब्राह्मणरन्नु पूजिसुवुदरिंद एनु फल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -140,6 +160,13 @@ Once on a time while I was seated at Dwaravati, O delighter of the Kurus, my son
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मानद! इहदल्लि मत्तु परदल्लि अवर ईश्वरत्ववु हेगॆ? सदा ब्राह्मणरन्नु पूजिसुवुदरिंद फलवेनु? तंदॆये! इदर कुरितु सर्ववन्नू हेळु. इदरल्लि ननगॆ महा संशयवुंटागिदॆ.” [^bmr_13_144_144_1]
+
+[^bmr_13_144_144_1]: ईश्वरत्वं कुतस्तेषामिहैव च परत्र च।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदा द्विजातीन् सम्पूज्य किं फलं तत्र मानद।  
@@ -166,6 +193,13 @@ Once on a time while I was seated at Dwaravati, O delighter of the Kurus, my son
 <details><summary>Ganguli</summary>
 
 When these words were addressed to me by Pradyumna, I answered him as follows, Do thou hear, O king, with close attention, what those words were, 'O child of Rukmin, listen to me as I tell thee what the prosperity is that one may win by worshipping the Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रद्युम्ननु हीगॆ हेळलु नानु अवनिगॆ उत्तरिसिदॆ. महाराज! समाहितनागि अदन्नु केळु.
+
+“रौक्मिणेय! ब्राह्मणपूजॆय फलवन्नु केळु. रौक्मिणेय! पुत्रक! सोमनन्नु राजनन्नागि पडॆदिरुव ब्राह्मणरु ई लोकदल्लि मत्तु पर लोकदल्लि सुख-दुःखगळ ईश्वररु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -203,6 +237,17 @@ When these words were addressed to me by Pradyumna, I answered him as follows, D
 <details><summary>Ganguli</summary>
 
 When one sets oneself to the acquisition of the well-known aggregate of three (viz., Righteousness, Wealth, and Pleasure), or to the achievement of Emancipation, or to that of fame and prosperity, or to the treatment and cure of disease, or to the worship of the deities and the Pitris, one should take care to gratify the regenerate ones.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुखदल्लि ब्राह्मणरे प्रमुखरु. अदरल्लि विचारिसुवुदेनू इल्ल. ब्राह्मणरन्नु प्रमुखदल्लिट्टुकॊळ्ळुववनु वीर्य, आयस्सु, कीर्ति, यशस्सु मत्तु बलगळन्नु पडॆदुकॊळ्ळुत्तानॆ. लोकदवरू मत्तु लोकेश्वररू ऎल्लरू ब्राह्मणरन्ने मुंदिडुत्तारॆ. [^bmr_13_144_144_2] [^bmr_13_144_144_3] [^bmr_13_144_144_4]
+
+[^bmr_13_144_144_2]: सौम्यं (भारत दर्शन).
+
+[^bmr_13_144_144_3]: ब्राह्मणप्रतिपूजायामायुः (भारत दर्शन).
+
+[^bmr_13_144_144_4]: ब्राह्मणपूजकाः (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -266,6 +311,13 @@ I have no doubt in this! From the worship of the Brahmanas flow mighty achieveme
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रक! महाबाहो! अवरन्नु नानु हेगॆ आदरिसदे इरलि? नानु ईश्वर ऎंब भावनॆयिंद निनगॆ द्विजर मेलॆ कोपवुंटागदिरलि. [^bmr_13_144_144_5]
+
+[^bmr_13_144_144_5]: भारत दर्शनदल्लि इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: त्रिवर्गे चापवर्गे च यशःस्त्रीरोगशांतिषु।   देवतापितृपूजासु संतोष्याश्चैव नो द्विजाः।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्कथं वै नाद्रियेयमीश्वरोऽस्मीति पुत्रक।  
@@ -285,6 +337,11 @@ I have no doubt in this! From the worship of the Brahmanas flow mighty achieveme
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लि मत्तु परलोकदल्लि ब्राह्मणने ऒंदु महाभूत. प्रत्यक्षदर्शिगळाद अवरु क्रुद्धरादरॆ ई जगत्तने भस्ममाडबल्लरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +372,11 @@ I have no doubt in this! From the worship of the Brahmanas flow mighty achieveme
 <details><summary>Ganguli</summary>
 
 Why then should not persons who are possessed of energy and correct knowledge behave with obedience and respect towards them?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु बेरॆये लोकगळन्नु मत्तु लोकेश्वररन्नु सृष्टिसबल्लरु. अवर तेजस्सन्नु तिळिदवरु हेगॆ ताने अवरॊंदिगॆ सरियागि नडॆदुकॊळ्ळदे इरुवरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -348,6 +410,11 @@ Why then should not persons who are possessed of energy and correct knowledge be
 Formerly, in my house, O son, dwelt the Brahmana Durvasa whose complexion was green and tawny. Clad in rags, he had a stick made of the Vilwa tree.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! हिंदॊम्मॆ नन्न मनॆयल्लि कंदु-हळदी बण्णद ब्राह्मणनु वासिसुत्तिद्दनु. नारुबट्टॆयन्नुट्टु बिल्वदंडवन्नु हिडिदिद्द अवन मीसॆ-गड्डगळु नीळवागिद्दवु मत्तु अवनु अत्यंत कृशनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवसन्मद्‌गृहे तात ब्राह्मणो हरिपिङ्गलः।  
@@ -371,6 +438,11 @@ Formerly, in my house, O son, dwelt the Brahmana Durvasa whose complexion was gr
 <details><summary>Ganguli</summary>
 
 His beard was long and he was exceedingly emaciated. He was taller in stature than the tallest man on earth. Wandering over all the worlds, viz., that which belongs to human beings and those that are for the deities and other superior beings, even this was the verse which he sang constantly among assemblies and in public squares.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भुवियल्लिरुव अति ऎत्तर मनुष्यरगिंतलू अधिक ऎत्तरदवनागिद्दनु. दिव्यलोकगळन्नू मनुष्य लोकगळन्नू संचरिसुत्तिद्द अवनु नाल्कु बीदिगळु कूडुवल्लि मत्तु सभॆगळल्लि ई मातन्नु हेळुत्तिद्दनु: “ब्राह्मणनाद ई दुर्वासनन्नु तन्न मनॆयल्लिट्टुकॊंडु सत्करिसुववरु यारिद्दारॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -419,6 +491,13 @@ His beard was long and he was exceedingly emaciated. He was taller in stature th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न ई मातन्नु केळियू कूड यारु ननगॆ आश्रयवन्नु नीडबल्लरु? यारु नन्नन्नु तम्म मनॆयल्लि वासिसलु बयसुत्तारो अवरु ननगॆ कोपबरुवंतॆ नडॆदुकॊळ्ळबारदु.” [^bmr_13_144_144_6]
+
+[^bmr_13_144_144_6]: भारत दर्शनदल्लि इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: रोषणः सर्वभूतानां सूक्ष्मेऽप्यपकृते कृते।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रोषणः सर्वभूतानां सूक्ष्मेऽप्यपकृते कृते।  
@@ -452,6 +531,13 @@ His beard was long and he was exceedingly emaciated. He was taller in stature th
 Hearing this regarding my disposition, who is there that will give me refuge? Indeed, he that would give me shelter as a guest should not do anything to anger me!' When I saw that no one ventured to give him shelter in his house. I invited him and caused him to take up his residence in my abode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारू अवनन्नु सत्करिसदे इद्दाग नानु अवनिगॆ नम्म मनॆयल्लि वासिसलु व्यवस्थॆ माडिदॆनु.
+
+अवनु ऒम्मॆ अनेक सहस्रारु जनर ऊटवन्नु ऒंदे सारि उण्णुत्तिद्दनु. इन्नॊम्मॆ अल्पवन्ने तिन्नुत्तिद्दनु. ऒम्मॆ मनॆयन्नु बिट्टुहोदनॆंदरॆ पुनः अनेक दिवसगळ वरॆगॆ मनॆगॆ हिंदिरुगुत्तले इरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मान्नाद्रियते कश्चित् ततोऽहं समवासयम् ॥ १८ ॥  
@@ -481,6 +567,11 @@ Hearing this regarding my disposition, who is there that will give me refuge? In
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अकस्मात्तागि नगुत्तिद्दनु. अकस्मात्तागि रोदिसुत्तिदनु. आग पृथ्वियल्लि अवन समवयस्करु यारू इरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकस्माच्च प्रहसति तथाकस्मात् प्ररोदिति।  
@@ -506,6 +597,11 @@ Hearing this regarding my disposition, who is there that will give me refuge? In
 On certain days he would eat the food sufficient for the needs of thousands of persons. On certain other days he would eat very little. On some days he would go out of my house and would not return. He would sometimes laugh without any ostensible reason and sometimes cry as causelessly. At that time there was nobody on earth that was equal to him in years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बहुदिनगळ वरॆगॆ हॊरगॆ होगिद्द अवनु ऒंदु दिन तन्न बिडारक्कॆ होगि अल्लिद्द हासिगॆयन्नू, हच्चडवन्नू, आभरगळिंद अलंकृतॆयरागि सेवॆगॆ सिद्धरागिद्द कन्यॆयरन्नू सुट्टु भस्ममाडि पुनः हॊरटुहोदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ स्वावसथं गत्वा स शय्यास्तरणानि च।  
@@ -529,6 +625,11 @@ On certain days he would eat the food sufficient for the needs of thousands of p
 <details><summary>Ganguli</summary>
 
 One day, entering the quarters assigned to him he burnt all the beds and coverlets and all the well-adorned damsels that were there for serving him. Doing this, he went out. Of highly praiseworthy vows, he met me shortly after this and addressing me, said, 'O Krishna, I wish to eat frumenty without delay!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मत्तॊम्मॆ नन्न बळिबंदु आ संशितव्रत मुनियु “कृष्ण! ईगले नानु पायसवन्नु तिन्नलु बयसुत्तेनॆ” ऎंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -558,6 +659,11 @@ One day, entering the quarters assigned to him he burnt all the beds and coverle
 Having understood his mind previously, I had set my servants to prepare every kind of food and drink.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन मनस्सन्नु तिळिदिद्द नानु नन्न मनॆय जनरिगॆ सर्व अन्न-पानीयगळन्नू, भक्ष्यगळन्नू माडिरबेकॆंदु हेळिद्दॆनु. नानु हेळिद्दंतॆये अवॆल्लवू सिद्धवागिये इद्दवु. आदुदरिंद नानु अवनिगॆ बिसि बिसि पायसवन्नु अर्पिसिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदैव तु मया तस्य चित्तज्ञेन गृहे जनः।  
@@ -583,6 +689,11 @@ Having understood his mind previously, I had set my servants to prepare every ki
 <details><summary>Ganguli</summary>
 
 Indeed, many excellent viands had been kept ready.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बेगने आ पायसवन्नु कुडिदु अवनु ननगॆ ई मातन्नाडिदनु: “बेगने ई पायसवन्नु लेपिसिको!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -618,6 +729,11 @@ As soon as I was asked, I caused hot frumenty to be brought and offered to the a
 The ascetic at that time saw thy mother of sweet face standing near. Laughing the while, he smeared her body also with that frumenty. The ascetic then caused thy mother, whose body was smeared over with frumenty, to be yoked unto a car without any delay. Ascending that car he set out of my house. Endued with great intelligence, that Brahmana blazed with effulgence like fire, and struck, in my presence, my Rukmini endued with youth, as if she were an animal destined to drag the cars of human beings. Beholding this, I did not feel the slightest grief born of malice or the desire to injure the Rishi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु माडबेको बेडवो ऎंदु विमर्शिसदे नानु आ ऎंजलन्नु नन्न शरीरक्कू तलॆगू लेपिसिकॊंडॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविमृश्यैव च ततः कृतवानस्मि तत् तथा।  
@@ -638,6 +754,11 @@ The ascetic at that time saw thy mother of sweet face standing near. Laughing th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पक्कदल्लिये इद्द निन्न तायि शुभाननॆयन्नु अवनु नोडिदनु. नसुनगुत्ता अवनु आ पायसवन्नु अवळिगू कूड लेपिसुवंतॆ माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ददर्श तदाभ्याशे मातरं ते शुभाननाम्।  
@@ -657,6 +778,11 @@ The ascetic at that time saw thy mother of sweet face standing near. Laughing th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ मुनियु कूडले पायसदिंद नॆनॆदु होगिद्द अवळन्नु रथक्कॆ कट्टिदनु. आ रथवन्नेरि नन्न मनॆयिंद अवनु हॊरटनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -683,6 +809,11 @@ The ascetic at that time saw thy mother of sweet face standing near. Laughing th
 Indeed, having yoked Rukmini to the car, he went out, desirous of proceeding along the high road of the city.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्निवर्णदिंद प्रज्वलिसुत्तिद्द आ दीमान् द्विजनु रथवन्नु नडॆसुत्ता बालॆ रुक्मिणियन्नु चावटियिंद हॊडॆयुत्तिद्दुदन्नु नानु नोडिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निवर्णो ज्वलन् धीमान्‌ स द्विजो रथधुर्यवत्।  
@@ -702,6 +833,11 @@ Indeed, having yoked Rukmini to the car, he went out, desirous of proceeding alo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग ननगॆ अवनु माडिद कार्यदिंद दुःखवागली ईर्षॆयागली उंटागलिल्ल. अनंतर अवनु महा राजमार्गदिंद हॊरक्कॆ होदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -732,6 +868,13 @@ Seeing that extraordinary sight, some Dasarhas, filled with wrath, addressed one
 At last, filled with a towering passion, the Brahmana leapt down from the car, and fled towards the south, running on foot, over a pathless ground.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महदाश्चर्यवन्नु नोडि दाशार्हरु कुपितरादरु. अवरल्लि कॆलवरु परस्पर मातनाडिकॊंडरु:
+
+“ब्राह्मणरागि मात्र हुट्टबेकु. बेरॆ याव वर्णदवरागियू हुट्टबारदु. इवनल्लदे बेरॆ यारु ताने आ रथवन्नेरि जीविसियिद्दानु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् दृष्ट्वा महदाश्चर्यं दाशार्हा जातमन्यवः।  
@@ -754,6 +897,13 @@ At last, filled with a towering passion, the Brahmana leapt down from the car, a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्पद विषवु तीक्ष्ण. विषक्किंतलू तीक्ष्णनु ब्राह्मण. ब्राह्मणरूपी विषसर्पदिंद सुडल्पट्टवनिगॆ याव चिकित्सॆयू इल्ल.” [^bmr_13_144_144_7]
+
+[^bmr_13_144_144_7]: ततस्तीक्ष्णतरो द्विजः।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आशीविषविषं तीक्ष्णं ततस्तीक्ष्णतरो द्विजः।  
@@ -773,6 +923,11 @@ At last, filled with a towering passion, the Brahmana leapt down from the car, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ दुर्धर्षनु हेगॆ प्रयाणिसुत्तिरुवाग दारियल्लि रुक्मिणियु ऎडविदळु. अदन्नु सहिसिकॊळ्ळलारदे आ श्रीमाननु तक्षणवे अवळन्नु चावटियिंद हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -799,6 +954,11 @@ At last, filled with a towering passion, the Brahmana leapt down from the car, a
 Beholding that foremost of Brahmanas flying along the pathless ground, we followed him, although we were smeared with frumenty, exclaiming behind him, 'Be gratified with us, O holy one!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर परमसंक्रुद्धनाद आ द्विजनु रथदिंद हारि पदातियागिये दक्षिणामुखवागि ओडतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः परमसंक्रुद्धो रथात् प्रस्कन्द्य स द्विजः।  
@@ -818,6 +978,11 @@ Beholding that foremost of Brahmanas flying along the pathless ground, we follow
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ओडि होगुत्तिरुव आ द्विजोत्तमनन्नु पायसदिंद ऒद्दॆयागिद्द नानू कूड ओडुत्ता हिंबालिसि होगि “भगवन्! प्रसीदनागु!” ऎंदु हेळिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -852,6 +1017,13 @@ Beholding that foremost of Brahmanas flying along the pathless ground, we follow
 Endued with great energy, the Brahmana, seeing me, said, 'O mighty-armed Krishna, thou hast subdued wrath by the strength of thy nature? O thou of excellent vows, I have not found the slightest fault in thee! O Govinda, I have been highly gratified with thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ तेजस्वी ब्राह्मणनु हिंदॆ नोडि ननगॆ हेळिदनु: “महाभुज! कृष्ण! स्वाभाविकवागिये नीनु क्रोधवन्नु गॆद्दिद्दीयॆ.
+
+सुव्रत! निन्नल्लि नानु याव अपराधवन्नू काणलिल्ल. गोविंद! निन्न मेलॆ नानु प्रीतनागिद्देनॆ. बयसिद वरवन्नु केळिको! अय्या! नानु प्रसन्ननागिरुवुदरिंद निनगॆ याव विधवाद फलवु दॊरॆयुत्तदॆ ऎन्नुवुदन्नु नोडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विलोक्य तेजस्वी ब्राह्मणो मामुवाच ह।  
@@ -874,6 +1046,11 @@ Endued with great energy, the Brahmana, seeing me, said, 'O mighty-armed Krishna
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लियवरॆगॆ मनुष्यरल्लि अन्नद मेलॆ प्रीतियिरुत्तदॆयो अल्लियवरॆगॆ अन्नदंतॆ निन्न मेलॆयू प्रीतियन्निडुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -906,6 +1083,11 @@ Endued with great energy, the Brahmana, seeing me, said, 'O mighty-armed Krishna
 <details><summary>Ganguli</summary>
 
 Do thou solicit the fruition of such wishes as thou pleasest! Behold duly, O son, what the puissance is of myself when I become gratified with any one. As long as deities and human beings will continue to entertain a liking for food, so long will every one among them cherish the same liking for thee that they cherish for their food! As long, again, as there will be Righteousness in the several world, so long will the fame of thy achievements last! Indeed, thy distinction will last so long in the three worlds! O Janardana, agreeable thou shalt be to all persons!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! ऎल्लियवरॆगॆ पुण्य लोकगळल्लि निन्न कीर्तियु इरुत्तदॆयो अल्लियवरॆगॆ नीनु मूरु लोकगळल्लि वैशिष्ट्यतॆयन्नु पडॆदुकॊळ्ळुत्तीयॆ. सर्वलोकद सुप्रियनागुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -944,6 +1126,11 @@ Whatever articles of thine have been broken or burnt or otherwise destroyed (by 
 As long, again, O thou of unfading glory, as thou wilt wish to live, so long wilt thou have no fear of death assailing thee through such parts of thy body as have been smeared with the frumenty I gave thee! O son, why didst thou not smear that frumenty on the soles of thy feet as well? By not doing it, thou have acted in a way that is not approved by me!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! यावुदु ऒडॆदुहोगिदॆयो, सुट्टुहोगिदॆयो मत्तु विनाशवागिदॆयो अवॆल्लवन्नू हागॆये मत्तु इन्नू विशिष्टवागिरुवुदन्नु नीनु नोडुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्ते भिन्नं च दग्धं च यच्च किंचिद् विनाशितम्।  
@@ -969,6 +1156,11 @@ As long, again, O thou of unfading glory, as thou wilt wish to live, so long wil
 Even these were the words that he said, well-pleased with me on that occasion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! नीनु इदन्नु निन्न शरीरदल्लि बळिदुकॊंडिरुवरिंद निनगॆ मृत्युभयविरुवुदिल्ल. अच्युत! निनगॆ इच्छॆयादाग मृत्युवन्नु हॊंदुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावदेतत् प्रलिप्तं ते गात्रेषु मधुसूदन।  
@@ -989,6 +1181,13 @@ Even these were the words that he said, well-pleased with me on that occasion.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ पुत्रक! इंदु नीनु एकॆ इदन्नु अंगालुगळिगॆ लेपिसिकॊळ्ळलिल्ल?[^bmr_13_144_144_8]” इदन्नु ननगॆ प्रीतनाद अवनु प्रीतियिंदले हेळिदनु. इदन्नु हेळिदॊडनॆये नन्न शरीरवु अत्यंत कांतियुक्तवादुदन्नु नोडिदॆनु.
+
+[^bmr_13_144_144_8]: दुर्वासन ई वरदिंद मैतुंबा पायसवन्नु बळिदुकॊंडिद्द कृष्णन शरीरवु वज्रमयवायितॆंदू, अंगालुगळिगॆ पायसवन्नु बळिदुकॊळ्ळदे इद्दुदरिंद मुंदॆ अवन अंगालुगळिगॆ तागिद बाणदिंदले अवनु मृत्युवन्नु हॊंदिदनॆंदू प्रतीतियिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1022,6 +1221,13 @@ Even these were the words that he said, well-pleased with me on that occasion.
 <details><summary>Ganguli</summary>
 
 After he had ceased speaking, I saw that my body became endued with great beauty and splendour. Unto Rukmini also, the Rishi, well-pleased with her, said, 'O beautiful lady, thou shalt be the foremost one of thy sex in fame, and great glory and achievements will be thine. Decrepitude or disease or loss of complexion will never be thine! Every one will see thee engaged in waiting upon Krishna, possessed as thou already art with a fragrant odour which is always present in thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रीतनागि सर्वस्त्रीयरल्लि श्रेष्ठळाद रुक्मिणिगॆ हेळिदनु: “शोभने! यशस्सु, कीर्ति मत्तु उत्तम लोकवन्नु पडॆयुत्तीयॆ.
+
+भामिनी! मुप्पागली, रोगवागली मत्तु वैवर्ण्यवागली निन्न बळि बरुवुदिल्ल. पुण्यगंधयुक्तळागि कृष्णनन्नु आराधिसुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1059,6 +1265,13 @@ After he had ceased speaking, I saw that my body became endued with great beauty
 Thou shalt become the foremost of all spouses, numbering sixteen thousand, O Kesava. At last, when the time comes for thy departure from the world, thou shalt attain to the inseparable companionship of Krishna hereafter!' Having said these words unto thy mother, the Rishi once more addressed me and uttering following words, left the spot.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशवन हदिनारु साविर पत्नियरल्लि नीनु श्रेष्ठळू सहलोकळू आगुवॆ.” [^bmr_13_144_144_9]
+
+[^bmr_13_144_144_9]: वरिष्ठा च सलोक्या च (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षोडशानां सहस्राणां वधूनां केशवस्य ह ॥ ४७ ॥  
@@ -1089,6 +1302,11 @@ Thou shalt become the foremost of all spouses, numbering sixteen thousand, O Kes
 <details><summary>Ganguli</summary>
 
 Indeed, the Rishi Durvasa, blazing like a fire, said, 'O Kesava, let thy understanding be always disposed even thus towards the Brahmana!' Verily after uttering these words, that Brahmana disappeared there and then before my eyes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न तायिगॆ हीगॆ हेळि अग्नियंतॆ प्रज्वलिसुत्तिद्द महातेजस्वी दुर्वासनु हॊरडुवाग पुनः ननगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1126,6 +1344,13 @@ Indeed, the Rishi Durvasa, blazing like a fire, said, 'O Kesava, let thy underst
 After his disappearance I took to the observance of the vow of uttering certain Mantras silently without being heard by anybody.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“केशव! ब्राह्मणरॊडनॆ निनगॆ इदे बुद्धियु इरलि!” पुत्र! हीगॆ हेळि अवनु अल्लिये अंतर्धाननादनु.
+
+अंदिनिंद नानु रहस्यवागि “यावुदे ब्राह्मणनु एने हेळिदरू अवॆल्लवन्नू माडुत्तेनॆ” ऎंब ई व्रतवन्नु कैगॊंडॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा स तदा पुत्र तत्रैवान्तरधीयत।  
@@ -1152,6 +1377,11 @@ After his disappearance I took to the observance of the vow of uttering certain 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्रक! हीगॆ व्रतवन्नु कैगॊंडु निन्न मातॆयॊंदिगॆ परम हृष्टात्मनागि नन्न मनॆयन्नु प्रवेशिसिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1182,6 +1412,11 @@ After his disappearance I took to the observance of the vow of uttering certain 
 <details><summary>Ganguli</summary>
 
 Verily, from that day I resolved to accomplish whatever behests I should receive from the Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्रक! मनॆयन्नु प्रवेशिसिद कूडले आ विप्रनु ऒडॆदुहाकिद्द मत्तु सुट्टुहाकिद्द ऎल्लवू हॊसतागिरुवुदन्नु नानु नोडिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1215,6 +1450,11 @@ Verily, from that day I resolved to accomplish whatever behests I should receive
 Having adopted this vow, O son, along with thy mother, both of us, with hearts filled with joy re-entered our palace, Entering our house I saw that everything which the Rishi had broken or burnt had reappeared and become new. Beholding those new articles, which had besides become more durable, I became filled with wonder. Verily, O son of Rukmini, from that day forth I have always worshipped the Brahmanas in my mind!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवॆल्लवू दृढवागिरुवुदन्नू हॊसदागिरुवुदन्नू नोडि विस्मितनादॆनु. रौक्मिणेय! आग मनस्सिनल्लिये नानु आ द्विजनन्नु पूजिसिदॆनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहं विस्मयं प्राप्तः सर्वं दृष्ट्वा नवं दृढम् ॥ ५३ ॥  
@@ -1244,6 +1484,11 @@ Having adopted this vow, O son, along with thy mother, both of us, with hearts f
 <details><summary>Ganguli</summary>
 
 Even this, O chief of Bharata's race, is what I said on that occasion regarding the greatness of those Brahmanas who are the foremost of their order.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! रौक्मिणेयनु केळिदुदक्कॆ नानु इदन्नु हेळिदॆनु. द्विजमुख्यन माहात्म्यॆयॆल्लवन्नू आग हेळिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1277,6 +1522,11 @@ Even this, O chief of Bharata's race, is what I said on that occasion regarding 
 Do thou also, O son of Kunti, worship the highly blessed Brahmanas every day with gifts of wealth and kine, O puissant one! It was in this way that I acquired the prosperity I enjoy, the prosperity that is born of the grace of Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! प्रभो! हागॆये नीनू कूड सततवू महाभाग ब्राह्मणरन्नु नित्यवू मातु-दानगळिंद पूजिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा त्वमपि कौन्तेय ब्राह्मणान् सततं प्रभो ॥ ५५ ॥  
@@ -1308,6 +1558,11 @@ Do thou also, O son of Kunti, worship the highly blessed Brahmanas every day wit
 Whatever, again, Bhishma has said of me, O chief of the Bharatas, is all true!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! ई रीति नानु ब्राह्मणर प्रसन्नतॆयिंद हुट्टिद फलवन्नु पडॆदुकॊंडिद्देनॆ. भीष्मनु हेळिरुवुदु सत्य.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं व्युष्टिमहं प्राप्तो ब्राह्मणस्य प्रसादजाम्।  
@@ -1317,6 +1572,11 @@ Whatever, again, Bhishma has said of me, O chief of the Bharatas, is all true!'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतश्रेष्ठ! इस प्रकार ब्राह्मणके प्रसादसे मुझे उत्तम फल प्राप्त हुआ। ये भीष्मजी मेरे विषयमें जो कुछ कहते हैं, वह सब सत्य है॥५६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि दुर्वासोभिक्षा ऎन्नुव नूरानल्वत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

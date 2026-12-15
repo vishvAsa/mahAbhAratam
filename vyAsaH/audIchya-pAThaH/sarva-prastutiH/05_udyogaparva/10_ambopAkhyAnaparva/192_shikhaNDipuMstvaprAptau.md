@@ -14,6 +14,11 @@ title_full = "192 शिखण्डीको पुरुषत्वकी प
 
 शिखण्डीको पुरुषत्वकी प्राप्ति, द्रुपद और हिरण्यवर्माकी प्रसन्नता, स्थूणाकर्णको कुबेरका शाप तथा भीष्मका शिखण्डीको न मारनेका निश्चय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कॆलवु समयद वरॆगॆ तन्न पुरुषलिंगवन्नु कॊडुत्तेनॆंदू नंतर अदन्नु पुनः हिंदिरुगिसबल्लळॆंदू यक्षनु शिखंडिगॆ हेळलु, अदरंतॆये अवळु पुरुषत्ववन्नु पडॆदु नगरक्कॆ मरळिदुदु (1-9). तन्न अळियनु गंडु ऎंदु खात्रि माडिकॊंड दाशार्णकनु सेनॆयॊंदिगॆ हिंदिरुगिदुदु (10-29). स्थूणकर्णनन्नु भेटियागलु बंदिद्द कुबेरनन्नु हॊरबंदु स्वागतिसदे इद्द अवन नाचिकॆय कारणवन्नु तिळिद कुबेरनु अवनिगॆ शिखंडियु युद्धदल्लि सायुववरॆगॆ नीनु हॆण्णागिये इरुत्तीयॆ ऎंदु शपिसिदुदु (30-47). लिंगवन्नु हिंदिरुगिसलु बंदिद्द शिखंडियु विषयवन्नु तिळिदु संतोषदिंद हिंदिरुगिदुदु (48-59). हॆण्णागि हुट्टि नंतर गंडाद शिखंडियन्नु तानु संहरिसुवुदिल्लवॆंदु दुर्योधननिगॆ हेळि भीष्मनु अंबॆय कथॆयन्नु पूर्णगॊळिसिदुदु (60-66).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -37,6 +42,13 @@ title_full = "192 शिखण्डीको पुरुषत्वकी प
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Hearing, O bull of Bharata's race, those words of Sikhandini, afflicted by destiny, that Yaksha, said after reflecting in his mind, these words, 'Indeed, it was ordained to be so, and, O Kaurava, it was ordained for my grief!' The Yaksha said, 'O Blessed lady, I will certainly do what thou wishest! Listen, however, to the condition I make. For a certain period I will give thee my manhood. Thou must, however, come back to me in due time. Pledge thyself to do so!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भरतर्षभ! कौरव! शिखंडिय मातन्नु केळि दैवदिंद पीडितनाद यक्षनु मनस्सिनल्लिये चिंतिसि उत्तरिसिदनु. कौरव! नन्न दुःखक्कॆ अदु हागॆये आगबेकित्तु.
+
+“भद्रे! निनगिष्टवादुदन्नु माडुत्तेनॆ. आदरॆ नन्न करारन्नु केळु. कॆलवे कालदवरॆगॆ नानु निनगॆ नन्न ई पुरुषन लिंगवन्नु नीडुत्तेनॆ. नंतर नीनु बरबेकु. सत्यवन्नु हेळुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -85,6 +97,11 @@ _भीष्म कहते हैं—_ भरतश्रेष्ठ क�
 Possessed of immense power, I am a ranger of the skies, wandering at my pleasure, and capable of accomplishing whatever I intend. Through my grace, save the city and thy kinsmen wholly! I will bear thy womanhood, O princess! Pledge thy truth to me, I will do what is agreeable to thee!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संकल्पिसिदुदन्नु सिद्धियागिसुवुदरल्लि नानु प्रभु. कामरूपि विहंगम. नन्न प्रसाददिंद निन्न बंधुगळन्नू पुरवन्नू उळिसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभुः संकल्पसिद्धोऽस्मि कामचारी विहङ्गमः।  
@@ -115,6 +132,11 @@ Possessed of immense power, I am a ranger of the skies, wandering at my pleasure
 Thus addressed, Sikhandini said unto him, 'O holy one of excellent vows, I will give thee back thy manhood!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिवात्मजे! निन्न ई स्त्रीलिंगवन्नु धरिसुत्तेनॆ. सत्यवागि भरवसॆयन्नु नीडु. निनगॆ प्रियवादुदन्नु माडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रीलिङ्गं धारयिष्यामि तदेवं पार्थिवात्मजे।  
@@ -143,6 +165,11 @@ Thus addressed, Sikhandini said unto him, 'O holy one of excellent vows, I will 
 <details><summary>Ganguli</summary>
 
 O wanderer of the night, bear thou my womanhood for a short time!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शिखंडियु हेळिदळु: “निन्न ई लिंगवन्नु पुनः निनगॆ कॊडुत्तेनॆ. निशाचर! कॆलवु कालद स्त्रीत्ववन्नु धरिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -179,6 +206,11 @@ After the ruler of the Dasarnakas who is cased in a golden mail will have depart
 "Bhishma continued, 'Having said this (unto each other), they both. O king, made a covenant, and imparted unto each other's body their sexes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव हेमवर्मणि दाशार्णनु हिंदिरुगिद नंतर नानु कन्यॆयागुत्तेनॆ. नीनु पुरुषनागुत्तीयॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतियाते दशार्णे तु पार्थिवे हेमवर्मणि।  
@@ -209,6 +241,13 @@ After the ruler of the Dasarnakas who is cased in a golden mail will have depart
 <details><summary>Ganguli</summary>
 
 And the Yaksha Sthuna, O Bharata, became a female, while Sikhandini obtained the blazing form of the Yaksha. Then, O king, Sikhandini of Panchala's race, having obtained manhood, entered his city in great joy and approached his father.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “नृप! हीगॆ हेळि अवरिब्बरू अल्लि ऒप्पंदवन्नु माडिकॊंडरु. अन्योन्यर लिंगगळन्नु बदलायिसिकॊंडरु.
+
+नराधिप! यक्ष स्थूणनु स्त्रीलिंगवन्नु धरिसिदनु. शिखंडियु यक्षन दीप्त रूपवन्नु पडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -247,6 +286,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! इस 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! आग पांचाल्य शिखंडियु पुंसत्ववन्नु पडॆदु हृष्टनागि नगरवन्नु प्रवेशिसि तंदॆय बळि होदनु. नडॆदुदॆल्लवन्नू द्रुपदनिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शिखण्डी पाञ्चाल्यः पुंस्त्वमासाद्य पार्थिव।  
@@ -270,6 +314,11 @@ _भीष्मजी कहते हैं—_ नरेश्वर! इस 
 <details><summary>Ganguli</summary>
 
 And he represented unto Drupada everything that had happened. And Drupada, bearing it all became highly glad.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदन्नु केळि द्रुपदनु परम हर्षवन्नु ताळिदनु. पत्नियॊंदिगॆ महेश्वरन मातन्नु स्मरिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -296,6 +345,11 @@ And he represented unto Drupada everything that had happened. And Drupada, beari
 <details><summary>Ganguli</summary>
 
 And along with his wife the king recollected the words of Maheswara. And he forthwith sent, O king, messenger unto the ruler of the Dasarnakas, saying, 'This my child is a male. Let it be believed by thee!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग नृपनु दशार्णाधिपतिगॆ “नन्न ई मगनु पुरुषने. नन्नन्नु नीनु नंबबेकु!” ऎंदु हेळि कळुहिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -330,6 +384,11 @@ And along with his wife the king recollected the words of Maheswara. And he fort
 The king of the Dasarnakas meanwhile, filled with sorrow and grief, suddenly approached Drupada, the ruler of the Panchalas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टरल्लिये दुःख मत्तु कोप समन्वित दाशार्णक राजनु पांचालराज द्रुपदनल्लिगॆ बंदुबिट्टिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ दाशार्णको राजा सहसाभ्यागमत् तदा ॥ १३ ॥  
@@ -361,6 +420,11 @@ The king of the Dasarnakas meanwhile, filled with sorrow and grief, suddenly app
 And arrived at Kampilya, the Dasarnaka king despatched, after paying him proper honours, an envoy who was one of the foremost of those conversant with the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कांपिल्यवन्नु सेरि दशर्णाधिपतियु ब्रह्मविदरल्लि श्रेष्ठनोर्वनन्नु सत्करिसि दूतनन्नागि कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः काम्पिल्यमासाद्य दशार्णाधिपतिस्ततः ॥ १४ ॥  
@@ -387,6 +451,11 @@ And arrived at Kampilya, the Dasarnaka king despatched, after paying him proper 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नन्न वचनदंतॆ दूत! नृपाधम पांचाल्यनिगॆ हेळु. “दुर्मते! नन्न कन्यॆयन्नु निन्न कन्यॆगॆ तॆगॆदुकॊंडिरुवॆयल्ल अदर फलवन्नु इंदु नीनु पडॆयुत्तीयॆ ऎन्नुवुदरल्लि संशयविल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -416,6 +485,11 @@ And arrived at Kampilya, the Dasarnaka king despatched, after paying him proper 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! हीगॆ हेळलु दाशार्णनृपतिय हेळिकॆयंतॆ आ दूतनु नगरक्कॆ हॊरटनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +526,13 @@ And he addressed the envoy, saying, 'Instructed by me, O messenger, say unto tha
 The king of the Panchalas then, with Sikhandin, offered the envoy, O king, a cow and honey.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पुरोहितनु द्रुपदन पुरवन्नु सेरिदनु. आग राजा पांचालकनु शिखंडियॊडनॆ अवनन्नु गोवु-अर्घ्यगळन्नित्तु सत्करिसतॊडगिदनु.
+
+आ पूजॆगळन्नु स्वीकरिसदे अवनु इदन्नु हेळिदनु: “वीर राज कांचनवर्मनु निनगॆ इदन्नु हेळि कळुहिसिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत आसादयामास पुरोधा द्रुपदं पुरे।  
@@ -480,6 +561,13 @@ The king of the Panchalas then, with Sikhandin, offered the envoy, O king, a cow
 <details><summary>Ganguli</summary>
 
 The Brahmana, however, without accepting that worship, said unto him these words that had been communicated through him by the brave ruler of the Dasarnakas who was cased in a golden mail. And he said, 'O thou of vile behaviours, I have been deceived by thee through thy daughter (as the means)! I will exterminate thee with thy counsellors and sons and kinsmen!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“दुर्मते! निन्न मगळिगागि नीनु नडॆसिद ई अधमाचार वंचनॆगळ पापगळन्नु माडिद्दुदर फलवन्नु हॊंदुत्तीयॆ.
+
+नरपते! इंदु रणमूर्धनियल्लि ननगॆ युद्धवन्नु नीडु. सद्य निन्नन्नु अमात्य-सुत-बांधवरॊंदिगॆ मुगिसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -513,6 +601,11 @@ The Brahmana, however, without accepting that worship, said unto him these words
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दशार्णपतिय दूतनु मंत्रिगळ मध्यदल्लि हेळिद आ निंदनॆय मातुगळन्नु पार्थिवनु बलात्कारवागि केळबेकायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदुपालम्भसंयुक्तं श्रावितः किल पार्थिवः ॥ २२ ॥  
@@ -543,6 +636,11 @@ The Brahmana, however, without accepting that worship, said unto him these words
 <details><summary>Ganguli</summary>
 
 Having, in the midst of his counsellors, been made by that priest to hear those words fraught with censure and uttered by the ruler of the Dasarnakas, king Drupada then, O chief of Bharata's race, assuming a mild behaviour from motives of friendship, 'said, The reply to these words of my brother that thou hast said unto me, O Brahmana, will be carried to that monarch by my envoy!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! आग द्रुपदनु शिरबागि हेळिदनु: “ब्रह्मन्! नीनु हेळिद नन्न संबंधिय मातुगळिगॆ उत्तरवन्नु नम्म दूतने प्रतियागि हेळुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -584,6 +682,11 @@ Having, in the midst of his counsellors, been made by that priest to hear those 
 And king Drupada then, sent unto the high-souled Hiranyavarman a Brahmana learned in the Vedas as his envoy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग द्रुपदनू कूड महात्म हिरण्यवर्मणनल्लिगॆ वेदपारंगत ब्राह्मणनन्नु दूतनन्नागि कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सम्प्रेषयामास द्रुपदोऽपि महात्मने।  
@@ -609,6 +712,11 @@ And king Drupada then, sent unto the high-souled Hiranyavarman a Brahmana learne
 And that envoy, going unto king Hiranyavarman, the ruler of the Dasarnakas, said unto him, 'O monarch, the word that Drupada had entrusted him with.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवनु राज दशार्णपतिय बळि बंदु द्रुपदनु हेळि कळुहिसिदुदन्नु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमागम्य तु राजानं दशार्णाधिपतिं तदा।  
@@ -632,6 +740,11 @@ And that envoy, going unto king Hiranyavarman, the ruler of the Dasarnakas, said
 <details><summary>Ganguli</summary>
 
 And he said, 'This my child is really a male. Let it be made clear by means of witness! Somebody has spoken falsely to thee. That should not be believed!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नन्न मगनु निजवागियू कुमारनु. शोधनॆयागलि. यारो सुळ्ळुहेळिद्दारॆ. अवरु हेळिदुदन्नु नंबबारदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -668,6 +781,11 @@ Then the king of the Dasarnakas, having heard the words of Drupada, was filled w
 Despatched by him, those ladies, having ascertained (the truth) joyfully told the king of the Dasarnakas everything, viz., that Sikhandin, O chief of the Kurus, was a powerful person of the masculine sex. Hearing that testimony, the ruler of the Dasarnakas was filled with great joy, and wending then unto his brother Drupada, passed a few days with him in joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रुपदनन्नु केळि आ राजनु विमर्शिसि सुंदर रूपिन उत्तम युवतियरन्नु शिखंडियु स्त्रीयो पुरुषनो ऎंदु तिळियलु कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स राजा द्रुपदस्य श्रुत्वा  
@@ -691,6 +809,11 @@ Despatched by him, those ladies, having ascertained (the truth) joyfully told th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौरवेंद्र! कळुहिसल्पट्ट अवरु सत्यवेनॆंदु तिळिदु संतोषदिंद अवॆल्लवन्नू – शिखंडियु पुरुषनॆंदु- महानुभाव दशार्णराज राजनिगॆ वरदिमाडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -719,6 +842,11 @@ Despatched by him, those ladies, having ascertained (the truth) joyfully told th
 And the king, rejoiced as he was, gave unto Sikhandin much wealth, many elephants and steeds and kine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि राजनु अत्यंत हर्षितनादनु. तन्न संबंधियन्नु भेटिमाडि संतोषदल्लि अल्लि तंगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कृत्वा तु राजा स आगमं प्रीतिमानथ।  
@@ -738,6 +866,11 @@ And the king, rejoiced as he was, gave unto Sikhandin much wealth, many elephant
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ जनेश्वरनु संतोषदिंद शिखंडिगॆ बहु संपत्तन्नु-आनॆगळु, कुदुरॆगळु, गोवुगळु मत्तु दासियरन्नु बहु नूरु संख्यॆगळल्लि कॊट्टु, गौरविसल्पट्टु, तन्न मगळन्नु हिंदिरुगिसि, मरळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -763,6 +896,11 @@ And the king, rejoiced as he was, gave unto Sikhandin much wealth, many elephant
 <details><summary>Ganguli</summary>
 
 And worshipped by Drupada (as long as he stayed), the Dasarnaka king then departed, having rebuked his daughter. And after king Hiranyavarman, the ruler of the Dasarnakas had departed in joy and with his anger quelled, Sikhandin began to rejoice exceedingly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न मेलिद्द आरोपवन्नु कळॆदुकॊंड शिखंडियु पार्थिव हेमवर्म दाशार्णनु हिंदिरुगलु संतोषगॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -797,6 +935,11 @@ And worshipped by Drupada (as long as he stayed), the Dasarnaka king then depart
 Meanwhile, sometime after (the exchange of sexes had taken place) Kuvera, who was always borne on the shoulders of human beings, in course of a journey (through the earth), came to the abode of Sthuna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टरल्लिये स्वल्प कालद नंतर लोकानुयात्रॆयन्नु माडुत्ता नरवाहन कुबेरनु स्थूणन मनॆगॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्यचित् त्वथ कालस्य कुबेरो नरवाहनः।  
@@ -829,6 +972,13 @@ Meanwhile, sometime after (the exchange of sexes had taken place) Kuvera, who wa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन मनॆय मेलॆ हाराडुत्ता आ धनाधिगोप्तनु अवलोकिसिदनु. ई स्वलंकृतवाद विचित्र मालॆगळिंद कूडिद इदु यक्ष स्थूणन मनॆयॆंदु गुरुतिसिदनु.
+
+लाज, गंध, चप्परगळिंद, अभ्यर्चिसिद धूपद कंपिनिंद तुंबिद, ध्वज-पताकॆगळिंद अलंकृतवाद आ भवनदल्लि भक्षान्न, पानीयगळ हॊळॆये हरिदित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -872,6 +1022,13 @@ Staying (in the welkin) above that mansion, the protector of all the treasures s
 And beholding that beautiful abode of the Yaksha decked all over, and filled also with garlands of jewels and gems and perfumed with the fragrance of diverse kinds of flowers, and well-watered, and well-swept, the lord of the Yakshas addressed the Yakshas that followed him, saying, 'Ye that are endued with immeasurable prowess, this mansion of Sthuna is well-adorned! Why, however, doth not that wight of wicked understanding come to me? And since that wicked-souled one, knowing I am here, approacheth me not, therefore, some severe punishment should be inflicted on him! Even this is my intention!' Hearing these words of his, the Yakshas said, 'O king, the royal Drupada had a daughter born unto him, of the name of Sikhandini!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वतवू समलंकृतवाद अवन आ स्थानवन्नु नोडि यक्षपतियु अनुसरिसि बंद यक्षरिगॆ हेळिदनु:
+
+“अमितविक्रमिगळे! ई स्वलंकृत मनॆयु स्थूणनदु. आदरॆ आ महामंदबुद्धियु हॊरबंदु नन्न मुंदॆ हॊरळुवुदिल्लवल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् स्थानं तस्य दृष्ट्वा तु सर्वतः समलंकृतम्।  
@@ -901,6 +1058,11 @@ And beholding that beautiful abode of the Yaksha decked all over, and filled als
 Unto her, for some reason, Sthuna had given his own manhood, and having taken her womanhood upon him, he stayeth within his abode having become a woman! Bearing as he doth a feminine form, he doth not, therefore, approach thee in shame! It is for this reason, O king, that Sthuna cometh not to thee!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु इल्लिद्देनॆंदु तिळिदू आ सुमंदात्मनु नन्न मुंदॆ हरिदु बरुत्तिल्ल. आदुदरिंद अवनिगॆ महादंडवन्नु विधिसबेकॆंदु ननगन्निसुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्माज्जानन् स मन्दात्मा मामसौ नोपसर्पति।  
@@ -927,6 +1089,13 @@ Unto her, for some reason, Sthuna had given his own manhood, and having taken he
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यक्षरु हेळिदरु: “राजन्! राज द्रुपदनिगॆ शिखंडिनी ऎंब मगळु जनिसिद्दळु. यावुदो कारणदिंद इवनु अवळिगॆ तन्न पुरुषलक्षणवन्नु कॊट्टिद्दानॆ.
+
+अवळ स्त्रीलक्षणवन्नु स्वीकरिसि स्त्रीयंतॆ अवनु मनॆय ऒळगॆये इरुत्तानॆ. स्त्रीरूपवन्नु धरिसिरुव अवनु नाचिकॊंडु निन्न ऎदिरु बरुत्तिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -968,6 +1137,11 @@ _यक्षोंने कहा—_ राजन्! राजा द्र�
 Hearing all this, do what may be proper!' Let the car be stopped here!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इदे कारणदिंद स्थूणनु इंदु निनगॆ काणुत्तिल्ल. इदन्नु केळि विमानदल्लिद्दुकॊंडे न्यायवादुदन्नु माडु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मात् कारणाद् राजन् स्थूणो न त्वाद्य सर्पति।  
@@ -998,6 +1172,11 @@ Hearing all this, do what may be proper!' Let the car be stopped here!
 Let Sthuna be brought to me,--were the words that the lord of the Yakshas uttered, and repeatedly said,--I will punish him!--Summoned then by the Lord of Yakshas, Sthuna bearing a feminine form came thither, O king, and stood before him in shame.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: ““स्थूणनन्नु करॆतन्नि! अवनन्नु शिक्षिसुत्तेनॆ!” ऎंदु यक्षाधिपनु पुनः पुनः हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आनीयतां स्थूण इति ततो यक्षाधिपोऽब्रवीत्।  
@@ -1017,6 +1196,11 @@ Let Sthuna be brought to me,--were the words that the lord of the Yakshas uttere
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! पृथिवीपते! यक्षेंद्रनु करॆयिसिकॊळ्ळलु अवनु स्त्रीस्वरूपदल्लि बंदु बहुनाचिकॆयिंद निंतुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1041,6 +1225,11 @@ Let Sthuna be brought to me,--were the words that the lord of the Yakshas uttere
 <details><summary>Ganguli</summary>
 
 Then, O thou of Kuru's race, the giver of wealth cursed him in anger, saying, 'Ye Guhyakas, let the femininity of the wretch remain as it is!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! संकृद्धनाद धनदनु अवनिगॆ शपिसिदनु: “गुह्यकरे! ई पापियु स्त्रीयागिये इरलि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1078,6 +1267,13 @@ Then, O thou of Kuru's race, the giver of wealth cursed him in anger, saying, 'Y
 And the high-souled lord of the Yakshas also said, 'Since humiliating all the Yakshas, thou hast, O thou of sinful deeds, given away thy own sex to Sikhandini and taken from her, O thou of wicked understanding, her femininity,--since, O wicked wretch, thou hast done what hath never been done by anybody,--therefore from this day, thou shalt remain a woman and she shall remain a man!' At these words of his, all the Yakshas began to soften Vaisravana for the sake of Sthunakarna repeatedly saying, 'Set a limit to thy curse!' The high-souled lord of the Yakshas then said unto all these Yakshas that followed him, from desire of setting a limit to his curse, these words, viz.,--After Sikhandin's death, ye Yakshas, this one will regain his own form!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग महात्म यक्षपतियु हीगॆ हेळिदनु: “पापबुद्धॆ! पापकर्मि! शिखंडियिंद स्त्रीलक्षणवन्नु तॆगॆदुकॊंडु नीनु यक्षरन्नु अपमानिसिरुवॆ.
+
+सुदुर्बुद्धे! इदूवरॆगू यारू माडदिरुवुदन्नु नीनु माडिद्दीयॆ. आदुदरिंद इंदिनिंद नीनु स्त्रीयागियू अवनु पुरुषनागियू इरुत्तीरि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीद् यक्षपतिर्महात्मा  
@@ -1110,6 +1306,11 @@ And the high-souled lord of the Yakshas also said, 'Since humiliating all the Ya
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवन शापक्कॆ अंत्यवन्नु माडबेकॆंदु स्थूणन परवागि यक्षरु पुनः पुनः वैश्रवणनन्नु बेडिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रसादयामासुर्यक्षा वैश्रवणं किल।  
@@ -1133,6 +1334,11 @@ And the high-souled lord of the Yakshas also said, 'Since humiliating all the Ya
 <details><summary>Ganguli</summary>
 
 Therefore, let this high-souled Yaksha Sthuna be freed from his anxiety!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग महात्म यक्षेंद्रनु तन्न अनुगामि ऎल्ल यक्षगणगळिगॆ शापद अंत्यद कुरितु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1164,6 +1370,13 @@ Having said this, the illustrious and divine king of the Yakshas, receiving due 
 And approaching his presence he said, It have come to thee, O holy one!' Sthuna then repeatedly said unto him, 'I am pleased with thee!' Indeed, beholding that prince return to him without guile, Sthuna told Sikhandin everything that had happened. Indeed, the Yaksha said, 'O son of a king, for thee I have been cursed by Vaisravana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“रणदल्लि शिखंडिनियु सत्त नंतर यक्ष स्थूणनु स्वरूपवन्नु पडॆयुत्तानॆ. महामनस्वि स्थूणनु उद्वेगपडदिरलि.”
+
+हीगॆ हेळि भगवान देव यक्षपूजितनु आ ऎल्ल निमेषांतरचारिगळॊंदिगॆ हॊरटु होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिखण्डिनि हते यक्षाः स्वं रूपं प्रतिपत्स्यते।  
@@ -1186,6 +1399,11 @@ And approaching his presence he said, It have come to thee, O holy one!' Sthuna 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्थूणनादरो शापवन्नु पडॆदु अल्लिये वासिसिदनु. स्वल्प समयदल्लिये शिखंडियु आ क्षपाचरनल्लिगॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थूणस्तु शापं सम्प्राप्य तत्रैव न्यवसत् तदा।  
@@ -1206,6 +1424,11 @@ And approaching his presence he said, It have come to thee, O holy one!' Sthuna 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन बळिबंदु “भगवन्! बंदिद्देनॆ!” ऎंदु हेळिदनु. अवनिगॆ स्थूणनु “संतोषवायितु!” ऎंदु पुनः पुनः हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽभिगम्याब्रवीद् वाक्यं प्राप्तोऽस्मि भगवन्निति।  
@@ -1225,6 +1448,11 @@ And approaching his presence he said, It have come to thee, O holy one!' Sthuna 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रामाणिकनागि बंदिरुव राजपुत्र शिखंडियन्नु नोडि अवनु नडॆद वृत्तांतवॆल्लवन्नू शिखंडिगॆ हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1256,6 +1484,11 @@ And approaching his presence he said, It have come to thee, O holy one!' Sthuna 
 Go now, and live happily amongst men as thou choosest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “पार्थिवात्मज! निन्निंदागि नानु वैश्रवणनिंद शपिसल्पट्टिद्देनॆ. हॊरटु होगु! निनगिच्छॆबंदंतॆ सुखवागुव हागॆ लोकगळन्नु संचरिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शप्तो वैश्रवणेनाहं त्वत्कृते पार्थिवात्मज।  
@@ -1279,6 +1512,11 @@ _यक्षने कहा—_ राजकुमार! तुम्हा�
 <details><summary>Ganguli</summary>
 
 Thy coming here and the arrival of Pulastya's son were, I think, both ordained from beforehand.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लिगॆ नीनु बंदिरुवुदु मत्तु पौलस्त्यन दर्शन ऎल्लवू हिंदॆ विधि निर्मितवादुदॆंदु अनिसुत्तदॆ. अदन्नु तप्पिसलु साध्यविल्ल.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1305,6 +1543,11 @@ Thy coming here and the arrival of Pulastya's son were, I think, both ordained f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भारत! यक्ष स्थूणनु हीगॆ हेळलु शिखंडियु महाहर्षदिंद नगरक्कॆ हिंदिरुगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1335,6 +1578,13 @@ All this was incapable of being prevented!'
 "Bhishma continued, 'Thus addressed by the Kaksha, Sthuna, Sikhandin, O Bharata, came to his city, filled with great joy. And he worshipped with diverse scents and garlands of flower and costly presents persons of the regenerate class, deities, big trees and crossways. And Drupada, the ruler of the Panchalas, along with his son Sikhandin whose wishes had been crowned with success, and with also his kinsmen, became exceedingly glad.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विविध गंध-मालॆ-महाधनगळिंद द्विजातियवरन्नू, देवतॆगळन्नू चैत्यगळल्लियू चौराहगळल्लियू पूजिसिदनु.
+
+पांचाल्य द्रुपदनू सह बांधवरॊंदिगॆ शिखंडिय सिद्धि-एळिगॆगळिंद परम संतोषवन्नु हॊंदिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूजयामास विविधैर्गन्धमाल्यैर्महाधनैः ।  
@@ -1362,6 +1612,11 @@ All this was incapable of being prevented!'
 And the king then, O bull of Kuru's race, gave his son, Sikhandin, who had been a woman, as a pupil, O monarch, to Drona.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुपुंगव! महाराज! मॊदलु स्त्रीयागिद्द पुत्र शिखंडियन्नु अवनु शिष्यनन्नागि द्रोणनिगॆ कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिष्यार्थं प्रददौ चाथ द्रोणाय कुरुपुङ्गव।  
@@ -1385,6 +1640,11 @@ And the king then, O bull of Kuru's race, gave his son, Sikhandin, who had been 
 <details><summary>Ganguli</summary>
 
 An prince Sikhandin obtained, along with yourselves, the whole science of arms with its four divisions. And (his brother) Dhrishtadyumna of Prishata's race also obtained the same.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निम्मॊंदिगॆ नृपात्मज शिखंडियू पार्षत धृष्टद्युम्ननू नाल्कु भागगळ धनुर्वेदवन्नु कलितरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1412,6 +1672,11 @@ An prince Sikhandin obtained, along with yourselves, the whole science of arms w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! नानु द्रुपदनल्लि नियोजिसिद्द जड, कुरुड, किवुडरंतॆ नटिसुत्तिद्द चाररु ननगॆ नडॆद इवॆल्लवन्नू हेळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम त्वेतच्चरास्तात यथावत् प्रत्यवेदयन्।  
@@ -1437,6 +1702,11 @@ An prince Sikhandin obtained, along with yourselves, the whole science of arms w
 Indeed, all this way represented unto me, O sire, by the spies, disguised as idiots and as persons without the senses of vision, and hearing whom I had set upon Drupada.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! कौरवश्रेष्ठ! हीगॆ द्रुपदात्मज शिखंडी रथसत्तमनु हॆण्णागिद्दु गंडादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेष महाराज स्त्रीपुमान् द्रुपदात्मजः।  
@@ -1460,6 +1730,11 @@ Indeed, all this way represented unto me, O sire, by the spies, disguised as idi
 <details><summary>Ganguli</summary>
 
 It is thus, O king, that that best of Rathas. Sikhandin, the son of Drupada, having first been born a female, subsequently became a person of the other sex. And it was the eldest daughter of the ruler of Kasi, celebrated by the name of Amva, who was, O bull of Bharata's race, born in Drupada's line as Sikhandin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अंबा ऎंब हॆसरिनिंद विश्रुतळाद काशिपतिय जेष्ठ कन्यॆयु द्रुपदन कुलदल्लि शिखंडियागि हुट्टिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1488,6 +1763,11 @@ It is thus, O king, that that best of Rathas. Sikhandin, the son of Drupada, hav
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु धनुस्सन्नु हिडिदु नन्नॊडनॆ युद्धमाडलु बंदरॆ नानु अवनन्नु ऒंदु क्षणवू नोडुवुदिल्ल, अवनन्नु हॊडॆयुवुदू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहमेनं धनुष्पाणिं युयुत्सुं समुपस्थितम्।  
@@ -1512,6 +1792,13 @@ It is thus, O king, that that best of Rathas. Sikhandin, the son of Drupada, hav
 <details><summary>Ganguli</summary>
 
 If he approacheth me bow in hand and desirous of fight, I will not look at him even for a moment nor smite him, O thou of unfading glory! Even--this is my vow, known over all the world, viz., that I will not, O son of Kuru's race, shoot weapons upon a woman, or one that was a woman before or one bearing a feminine name, or one whose form resembleth a woman's.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरवनंदन! स्त्रीयर, हिंदॆ स्त्रीयागिद्दवर, स्त्रीयर हॆसरिद्दवर, स्त्रीयर रूपदल्लिद्दवर मेलॆ नानु बाणप्रयोग माडुवुदिल्ल ऎन्नुव, सदा नडॆसिकॊंडु बरुत्तिरुव नन्न ई व्रतवु भूमियल्लिये विश्रुतवागिदॆ[^bmr_05_193_193_1].
+
+[^bmr_05_193_193_1]: भीष्मनु ई व्रतवन्नु याव संदर्भदल्लि तॆगॆदुकॊंडिद्दनु ऎन्नुवुदु स्पष्टवागुत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1545,6 +1832,11 @@ If he approacheth me bow in hand and desirous of fight, I will not look at him e
 <details><summary>Ganguli</summary>
 
 I will not, for this reason, slay Sikhandin. Even this, O sire, is the story that I have ascertained of Sikhandin's birth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई कारणदिंदले नानु शिखंडियन्नु हॊडॆयुवुदिल्ल. मगू! शिखंडिय महा जन्मवेनॆंदु निनगॆ तिळिसिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1581,6 +1873,11 @@ I will not, for this reason, slay Sikhandin. Even this, O sire, is the story tha
 I will not, therefore, slay him in battle even if he approacheth me weapon in hand. If Bhishma slayeth a woman the righteous will all speak ill of him. I will not, therefore, slay him even if I behold him waiting for battle!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समरदल्लि आ आततायियन्नु नानु संहरिसुवुदिल्ल. स्त्रीयन्नु कॊल्लुवुदर मॊदलु भीष्मनु तन्नन्नु कॊंदुकॊळ्ळुत्तानॆ. आदुदरिंद अवनु समरदल्लि निंतिरुवुदन्नु नोडियू नानु अवनन्नु कॊल्लुवुदिल्ल.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि भीष्मः स्त्रियं हन्यात् सन्तः कुर्युर्विगर्हणम्।  
@@ -1611,6 +1908,11 @@ I will not, therefore, slay him in battle even if he approacheth me weapon in ha
 "Sanjaya continued, 'Hearing these words of Bhishma, king Duryodhana of Kuru's race, reflecting for a moment, thought even that behaviour was proper for Bhishma.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “इदन्नु केळिद कौरव्य राजा दुर्योधननु ऒंदु क्षण योचिसि अदु भीष्मनिगॆ युक्तवादुदु ऎंदु तीर्मानिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा तु कौरव्यो राजा दुर्योधनस्तदा।  
@@ -1620,6 +1922,11 @@ I will not, therefore, slay him in battle even if he approacheth me weapon in ha
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! यह सब सुनकर कुरुवंशी राजा दुर्योधनने दो घड़ीतक कुछ सोच-विचारकर भीष्मके लिये शिखण्डीका वध न करना उचित ही मान लिया॥७०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि अंबोऽपाख्यान पर्वदल्लि शिखंडिपुंसप्राप्तियल्लि नूरातॊंभत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

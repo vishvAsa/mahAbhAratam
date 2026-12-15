@@ -20,6 +20,11 @@ title_full = "142 धृतराष्ट्रके आदेशसे पा
 
 धृतराष्ट्रके आदेशसे पाण्डवोंकी वारणावत-यात्रा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुर्योधनन प्रेरणॆयंतॆ पुरजनरु वारणावतद कुरितु पांडवरल्लि आसक्तियन्नु हुट्टिसिदुदु (1-5). धृतराष्ट्रनु पांडवरिगॆ तायियॊंदिगॆ वारणावतक्कॆ होगलु सूचिसुवुदु (6-10). पांडवरु वारणावतक्कॆ हॊरटिदुदु (11-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -44,6 +49,15 @@ title_full = "142 धृतराष्ट्रके आदेशसे पा
 (Jatugriha Parva continued)
 
 "Vaisampayana said, Then prince Duryodhana, along with his brothers began to gradually win over the people to his side by grants of wealth and honours. Meanwhile, some clever councillors, instructed by Dhritarashtra, one day began to describe (in court) the town of Varanavata as a charming place. And they said, The festival of Pasupati (Siva) hath commenced in the town of Varanavata. The concourse of people is great and the procession is the most delightful of all ever witnessed on earth. Decked with every ornament, it charmed the hearts of all spectators.' Thus did those councillors, instructed by Dhritarashtra, speak of Varanavata, and whilst they were so speaking, the Pandavas, O king, felt the desire of going to that delightful town. And when the king (Dhritarashtra) ascertained that the curiosity of the Pandavas had been awakened, the son of Ambika addressed them, saying, 'These men of mine often speak of Varanavata as the most delightful town in the world. If therefore, ye children, ye desire to witness that festival, go to Varanavata with your followers and friends and enjoy yourselves there like the celestials.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नंतर दुर्योधननु तन्न तम्मंदिरॊडगूडि हण मत्तु गौरवगळन्नु नीडुत्ता क्रमेणवागि ऎल्ल प्रजॆगळन्नू गॆल्ल तॊडगिदनु.
+
+धृतराष्ट्रन आदेशदंतॆ कॆलवु कुशलमंत्रिगळु वारणावत नगरद रम्यतॆय कुरितागि कथॆगळन्नु कट्टि हेळ तॊडगिदरु.
+
+“भुवियल्लॆ रमणीयतम पशुपतिय नगर वारणावतदल्लि अति दॊड्ड सम्मेळनवु नडॆयलिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -88,6 +102,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनोरमॆ आ श्रेष्ठ नगरवु सर्वरत्न समाकीर्णवागिदॆ.” हीगॆंदु धृतराष्ट्रन जनरु कथॆगळन्नु हरडिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वरत्नसमाकीर्णे पुंसां देशे मनोरमे।  
@@ -108,6 +127,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! ई रीति रम्य वारणावत नगरद कुरितु हेळिद्दुदन्नु केळिद पांडुपुत्ररल्लि अल्लिगॆ होगुव अभिप्रायवुंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथ्यमाने तथा रम्ये नगरे वारणावते।  
@@ -127,6 +151,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरल्लि कुतूहल मूडिदॆ ऎंदु तिळिद नृप अंबिकासुतनु पांडवरन्नु करॆयिसि अवरिगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -156,6 +185,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नन्न जनरु नित्यवू पुनः पुनः वाराणावत नगरवु लोकदल्ले रमणीयतरवादुदु ऎंदु हेळुत्तिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -192,6 +226,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And give ye away pearls and gems unto the Brahmanas and the musicians (that may be assembled there).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगने! वारणावत उत्सववन्नु नोडुव मनस्सिद्दरॆ निन्न अनुयायि गणदॊंदिगॆ अल्लि अमररंतॆ विहरिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते ताता यदि मन्यध्वमुत्सवं वारणावते।  
@@ -222,6 +261,13 @@ And give ye away pearls and gems unto the Brahmanas and the musicians (that may 
 <details><summary>Ganguli</summary>
 
 And sporting there for some time as ye please like the resplendent celestials and enjoying as much pleasure as ye like, return ye to Hastinapura again.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुवर्चस देवतॆगळंतॆ निनगिष्टबंद हागॆ ब्राह्मणरिगॆ मत्तु गायकरॆल्लरिगू रत्नगळन्नु कॊडु.
+
+स्वल्प काल अल्लिद्दु संपूर्ण संतोषवन्नु हॊंदियाद नंतर नीनु सुखदिंद पुनः ई हस्तिनापुरक्कॆ बरबहुदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -264,6 +310,11 @@ And sporting there for some time as ye please like the resplendent celestials an
 "Vaisampayana continued, 'Yudhishthira, fully understanding the motives of Dhritarashtra and considering that he himself was weak and friendless, replied unto the king, saying, 'So be it.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदु धृतराष्ट्रन आसॆ ऎंदु तिळिद युधिष्ठिरनु तन्न असहायकतॆयन्नु तिळिदु हागॆये आगलॆंदु उत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रस्य तं काममनुबुध्य युधिष्ठिरः।  
@@ -300,6 +351,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Then addressing Bhishma, the son of Santanu, the wise Vidura, Drona, Valhika, the Kaurava, Somadatta, Kripa, Aswatthaman, Bhurisravas, and the other councillors, and Brahmanas and ascetics, and the priests and the citizens, and the illustrious Gandhari, he said slowly and humbly, 'With our friends and followers we go to the delightful and populous town of Varanavata at the command of Dhritarashtra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर युधिष्ठिरनु दीननागि मॆल्लगॆ महाप्राज्ञ भीष्म, महामति विदुर, द्रोण, बाह्लीक, कौरव सोमदत्त, कृप, आचार्य पुत्र मत्तु यशस्विनि गांधारियल्लि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भीष्मं शांतनवं विदुरं च महामतिम्।  
@@ -334,6 +390,11 @@ Then addressing Bhishma, the son of Santanu, the wise Vidura, Drona, Valhika, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“धृतराष्ट्रन आदेशदंतॆ नावु नम्मवरॊंदिगॆ जनसंधणिय रमणीय वारणावत नगरदल्लि होगि वासिसुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रमणीये जनाकीर्णे नगरे वारणावते।  
@@ -357,6 +418,11 @@ Then addressing Bhishma, the son of Santanu, the wise Vidura, Drona, Valhika, th
 <details><summary>Ganguli</summary>
 
 Cheerfully give us your benedictions so that acquiring prosperity, therewith we may not be touched by sin.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरू प्रसन्न मनस्करागि पुण्य मातुगळिंद नीवु नीडिद आशीर्वादद बलदिंद नमगॆ यावुदे रीतिय कष्टवू बरुवुदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -399,6 +465,13 @@ Thus addressed by the eldest of Pandu's sons, the Kaurava chiefs all cheerfully 
 "The Pandavas, having performed propitiatory rites for obtaining (their share of) the kingdom, and finishing their preparations, set out for Varanavata.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडुपुत्रन ई मातुगळिगॆ सर्व कौरवरू प्रसन्नवदनरागि पांडवरन्नु बीळ्कॊट्टरु.
+
+“निन्न दारियल्लि ऎल्ल भूतगळिंदलू मंगळवुंटागलि. पांडुनंदन! याव कडॆयिंदलू यावुदरिंदलू निनगॆ अशुभवु बारदिरलि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तास्तु ते सर्वे पाण्डुपुत्रेण कौरवाः।  
@@ -421,6 +494,11 @@ Thus addressed by the eldest of Pandu's sons, the Kaurava chiefs all cheerfully 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर शुभ प्रयाणद आशीर्वादगळन्नु हॊत्त पांडवरु राज्यलाभक्कॆंदु बेकाद ऎल्ल कार्यगळन्नू नॆरवेरिसि वारणावतक्कॆ हॊरटरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कृतस्वस्त्ययना राज्यलम्भाय पार्थिवाः।  
@@ -430,6 +508,11 @@ Thus addressed by the eldest of Pandu's sons, the Kaurava chiefs all cheerfully 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब राज्य-लाभके लिये स्वस्तिवाचन करा समस्त आवश्यक कार्य पूर्ण करके राजकुमार पाण्डव वारणावत नगरको गये॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि जतुगृहदाह पर्वदल्लि वारणावतयात्र ऎन्नुव नूरामूवत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

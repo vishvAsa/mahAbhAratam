@@ -31,6 +31,13 @@ title_full = "065 मरीचि आदि महर्षियों तथ�
 
 मरीचि आदि महर्षियों तथा अदिति आदि दक्षकन्याओंके वंशका विवरण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+आदिवंशावळि (1-54)[^bmr_01_059_59_s_1].
+
+[^bmr_01_059_59_s_1]: बिबेक् दॆब्रोय् ई अध्याय मत्तु मुंदिन 3 अध्यायगळन्नु संभव पर्वदल्लि सेरिसिद्दारॆ. आदरॆ पुणॆय विमर्शात्मक आवृत्तियल्लि ई पर्वगळु अंशावतरण पर्वदल्लिये इवॆ.
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -45,6 +52,11 @@ title_full = "065 मरीचि आदि महर्षियों तथ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग इंद्रनु नारायणनल्लि “सुररॊंदिगॆ स्वर्गदिंद भूमिगिळिदु नम्म नम्म अंशगळिंद अवतरिसितोण!” ऎंदु ऒप्पंद माडिकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -85,6 +97,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 "Vaisampayana said, 'Then Indra had a consultation with Narayana about the latter's descent on the earth from heaven with all the gods according to their respective parts. And, having commanded all the dwellers in heaven, Indra returned from the abode of Narayana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वयं शक्रने सर्व दिवौकसरिगॆ आदेशवन्नित्तु नारायणन निवासदिंद हिंदिरुगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदिश्य च स्वयं शक्रः सर्वानेव दिवौकसः।  
@@ -120,6 +137,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 And the dwellers in heaven gradually became incarnate on earth for the destruction of the Asuras and for the welfare of the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमर शत्रुगळ विनाशक्कागि मत्तु सर्वलोकहितक्कागि दिवौकसरु क्रमेणवागि स्वर्गदिंद भूमिगिळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽमरारिविनाशाय सर्वलोकहिताय च ।  
@@ -143,6 +165,11 @@ And the dwellers in heaven gradually became incarnate on earth for the destructi
 <details><summary>Ganguli</summary>
 
 And then, O tiger among kings, the celestials had their births, according as they pleased, in the races of Brahmarshis and royal sages.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजशार्दूल! दिवौकसरु अवरिगिष्टवादंतॆ ब्रह्मर्षि वंशगळल्लि मत्तु राजर्षि कुलगळल्लि जन्मताळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -170,6 +197,13 @@ And then, O tiger among kings, the celestials had their births, according as the
 <details><summary>Ganguli</summary>
 
 And they slew the Danavas, Rakshasas, Gandharvas and Snakes, other man-eaters, and many other creatures. And, O bull in the Bharata race, the Danavas, Rakshasas and Gandharvas and Snakes, could not slay the incarnate celestials even in their infancy, so strong they were.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु अनेक संख्यॆगळल्लि दानव, राक्षस, गंधर्व, नाग मत्तु इतर नरभक्षकरन्नु संहरिसिदरु.
+
+भरतसत्तम! दानवरिगागली राक्षसरिगागली गंधर्वरिगागली अथवा नागगळिगागली बलशालिगळाद अवरन्नु बाल्यदल्लियू कॊल्ललिक्कागलिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -220,6 +254,11 @@ And they slew the Danavas, Rakshasas, Gandharvas and Snakes, other man-eaters, a
 "Janamejaya said, 'I desire to hear from the beginning of the births of the gods, the Danavas, the Gandharvas, the Apsaras, men, Yakshas and Rakshasas. Therefore, it behoveth thee to tell me about the births of all creatures.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “देवदानवर गुंपुगळ, गंधर्व-अप्सरॆयर, मानवर, यक्षराक्षसर मत्तु सर्व पाणिगळॆल्लर हुट्टन्नु प्रारंभदिंद - ऎल्लर ऎल्लवन्नू तिळिद निन्निंद केळलु बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवदानवसङ्घानां गन्धर्वाप्सरसां तथा ।  
@@ -252,6 +291,11 @@ _जनमेजय बोले—_ भगवन्! मैं देवता,
 "Vaisampayana said, 'Indeed, I shall, having bowed down to the Self-create, tell thee in detail the origin of the celestials and other creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “स्वयंभुविगॆ नमस्करिसि सुररे मॊदलागि लोकद ऎल्लर हुट्टन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्त ते कथयिष्यामि नमस्कृत्य स्वयम्भुवे।  
@@ -282,6 +326,13 @@ _वैशम्पायनजीने कहा—_ अच्छा, मै�
 It is known that Brahman hath six spiritual sons, viz., Marichi, Atri, Angiras, Pulastya, Pulaha and Kratu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मरीचि, अत्रि, अंगीरस, पुलस्त्य, पुलह मत्तु क्रतु ई आरु महर्षिगळु ब्रह्मन मानसपुत्ररॆंदु हेळुत्तारॆ[^bmr_01_059_59_2].
+
+[^bmr_01_059_59_2]: विष्णुपुराणद मॊदलने अंशद एळने अध्यायदल्लि भृगु, दक्ष मत्तु वसिष्ठरन्नू सेरिसि ब्रह्मन मानस पुत्ररु ऒट्टु ऒंभत्तु  ऎंदु सूचिसुव श्लोकविदॆ: भृगुं पुलस्त्यं पुलहं क्रतुमंगिरसं तथा। मरीचिं दक्षमत्रिं च वसिष्ठं चैव मानसान्। नव ब्रह्माणि इत्येते पुराणे निश्चयं गताः।। अर्थात्: भृगु, पुलस्त्य, पुलह, क्रतु, अंगीरस, मरीचि, दक्ष, अत्रि मत्तु वसिष्ठ ई ऒंभत्तु जनरु बह्ममानसपुत्ररॆंदू नवब्रह्मरॆंदू पुराणगळल्लि प्रसिद्धरागिरुवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मणो मानसाः पुत्रा विदिताः षण्महर्षयः।  
@@ -305,6 +356,11 @@ It is known that Brahman hath six spiritual sons, viz., Marichi, Atri, Angiras, 
 <details><summary>Ganguli</summary>
 
 And Marichi's son is Kasyapa, and from Kasyapa have sprung these creatures. Unto Daksha (one of the Prajapatis) were born thirteen daughters of great good fortune.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मरीचिय पुत्र कश्यप. कश्यपनिंद महाभाग दक्षन हदिमूरु कन्यॆयरल्लि ऎल्ल प्रजॆगळू हुट्टिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -334,6 +390,15 @@ And Marichi's son is Kasyapa, and from Kasyapa have sprung these creatures. Unto
 The daughters of Daksha are, O tiger among men and prince of the Bharata race, Aditi, Diti, Danu, Kala, Danayu, Sinhika, Krodha, Pradha, Viswa, Vinata, Kapila, Muni, and Kadru. The sons and grandsons of these, gifted with great energy, are countless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुजव्याघ्र! भारत! अदिति, दिति, दनु, काला, अनायु, सिंहिका, मुनि, क्रोधा, प्रावा, अरिष्टा, विनता, कपिल, मत्तु कद्रु इवरु कश्यप पत्नियराद दक्षकन्यॆयरु[^bmr_01_059_59_4]. इवरल्लि अनंत संख्यॆगळल्लि वीर्यसंपन्न पुत्र पौत्ररादरु. [^bmr_01_059_59_3]
+
+[^bmr_01_059_59_4]: कश्यपनन्नु विवाहवाद दक्षन हदिमूरु पुत्रियर हॆसरुगळल्लि पाठांतरगळिवॆ. उदाहरणॆगॆ, पद्मपुराणद प्रकार ई हदिमूरु दक्षकन्यॆयर हॆसरुगळु: अदिति, दिति, दनु, अरिष्टा, सुरसा, सुरभि, विनता, ताम्र, क्रोधवशा, इरा, कद्रु, शुक्रि मत्तु शुनि. महाभारत खिलभाग हरिवंशद हरिवंशपर्वद मूरने अध्यायदल्लि कश्यप पत्नियर कुरिताद ई श्लोकगळिवॆ: लोका भरतशार्दूल  कश्यपस्य निबोध मे। अदितिर्दितिर्दनुश्चैव अरिष्टा सुरसा खशा।। सुरभिर्विनता चैव ताम्रा क्रोधवशा इरा। कद्रुर्मुनिश्च राजेंद्र  तास्वपत्यानि मे शृणु।। अर्थात्: भरतशार्दूल! ईग कश्यपन पत्नियर कुरितु नन्निंद केळु. अदिति, दिति, दनु, अरिष्टा, सुरसा, खशा, सुरभि, विनता, ताम्रा, क्रोधवशा, इरा, कद्रु मत्तु मुनि इवरु कश्यपन पत्नियरु. अवर संतानगळ कुरितु नन्निंद केळु.
+
+[^bmr_01_059_59_3]: प्राधा च विश्वा च ऎंब पाठांतरविदॆ (नीलकंठ).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदितिर्दितिर्दनुः काला दनायुः सिंहिका तथा।  
@@ -361,6 +426,11 @@ The daughters of Daksha are, O tiger among men and prince of the Bharata race, A
 From Aditi have sprung the twelve Adityas who are the lords of the universe. And, O Bharata, as they are according to their names, I shall recount them to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हन्नॆरडु भुवनेश्वर आदित्यरु अदितियल्लि जनिसिदरु. भारत! राजन्! अवर हॆसरुगळन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदित्यां द्वादशादित्याः सम्भूता भुवनेश्वराः।  
@@ -386,6 +456,13 @@ From Aditi have sprung the twelve Adityas who are the lords of the universe. And
 <details><summary>Ganguli</summary>
 
 They are Dhatri, Mitra, Aryaman, Sakra, Varuna, Ansa, Vaga, Vivaswat, Usha, Savitri, Tvashtri, and Vishnu. The youngest, however, is superior to them all in merit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदल हत्तु मंदि - धात, मित्र, आर्यम, शक्र, वरुण, अंश, भग, विवस्वत, पूष मत्तु सवित.
+
+हन्नॊंदनॆयवनु त्वष्ट मत्तु हन्नॆरडनॆयवनु विष्णु ऎंदु हेळुत्तारॆ. कॊनॆयवनु सर्व आदित्यरल्लि अधिक गुणवंतनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -420,6 +497,13 @@ They are Dhatri, Mitra, Aryaman, Sakra, Varuna, Ansa, Vaga, Vivaswat, Usha, Savi
 Diti had one son called Hiranyakasipu. And the illustrious Hiranyakasipu had five sons, all famous throughout the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दितिगॆ हिरण्यकशिपुवॆंब हॆसरिनिंद ख्यात ऒब्बने मगनिद्दनॆंदु केळिद्देवॆ[^bmr_01_059_59_5]. आ महात्मनिगॆ ऐवरु पुत्ररिद्दरु.
+
+[^bmr_01_059_59_5]: दितिय मक्कळ संख्यॆय कुरितु पाठांतरगळिवॆ. उदाहरणॆगॆ महाभारतद खिलभाग हरिवंशद हरिवंशपर्वद मूरने अध्यायदल्लि ई श्लोकविदॆ: दित्याः पुत्रद्वयं जज्ञे कश्यपादिति नः श्रुतम्। हिरण्यकशिपुश्चैव हिरण्याक्षश्च वीर्यवान्।। अर्थात्: कश्यपनिंद दितियल्लि ईर्वरु पुत्ररु जनिसिद्दरॆंदु केळिद्देवॆ: हिरण्यकशिपु मत्तु वीर्यवान् हिरण्याक्ष.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एक एव दितेः पुत्रो हिरण्यकशिपुः स्मृतः।  
@@ -443,6 +527,13 @@ Diti had one son called Hiranyakasipu. And the illustrious Hiranyakasipu had fiv
 <details><summary>Ganguli</summary>
 
 The eldest of them all was Prahlada, the next was Sahradha; the third was Anuhrada; and after him were Sivi and Vashkala.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरल्लि मॊदलनॆयवनु प्रह्राद, अवन नंतर संह्लाद, मूरनॆयवनु अनुह्लाद, मत्तु नंतर शिबि मत्तु बाष्कल. [^bmr_01_059_59_6]
+
+[^bmr_01_059_59_6]: प्रह्लादः ऎंब पाठांतरविदॆ (नीलकंठ).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -476,6 +567,13 @@ The eldest of them all was Prahlada, the next was Sahradha; the third was Anuhra
 And, O Bharata, it is known everywhere that Prahlada had three sons. They were Virochana, Kumbha, and Nikumbha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! विरोचन, कुंभ मत्तु निकुंभरॆंदु विश्रुतरागिद्द प्रह्रादन मूवरु पुत्ररु ऎल्लॆल्लियू ख्यातरागिद्दरु. [^bmr_01_059_59_7]
+
+[^bmr_01_059_59_7]: प्रह्लादस्य ऎंब पाठांतरविदॆ (नीलकंठ).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रह्रादस्य त्रयः पुत्राः ख्याताः सर्वत्र भारत।  
@@ -507,6 +605,13 @@ And, O Bharata, it is known everywhere that Prahlada had three sons. They were V
 And unto Virochana was born a son, Vali, of great prowess. And the son of Vali is known to be the great Asura, Vana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रतापि बलियॊब्बने विरोचनन पुत्र. बाण ऎंब हॆसरिन महासुरनु बलिय पुत्रनॆंदु प्रथितदल्लिदॆ. [^bmr_01_059_59_8]
+
+[^bmr_01_059_59_8]: नीलकंठीयदल्लि इदर नंतर ई श्लोकार्धविदॆ: रुद्रभ्यानुचरः श्रीमान्महाकालेति यं विदुः।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विरोचनस्य पुत्रोऽभूद् बलिरेकः प्रतापवान्।  
@@ -530,6 +635,13 @@ And unto Virochana was born a son, Vali, of great prowess. And the son of Vali i
 <details><summary>Ganguli</summary>
 
 And blessed with good fortune, Vana was a follower of Rudra, and was known also by the name of Mahakala. And Danu had forty sons, O Bharata!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! दनुविन नलवत्तु पुत्ररू सर्वत्र ख्यातरागिद्दरु. अवरल्लि मॊदलु हुट्टिदवनु महायशस्वि राजा विप्रचित्ति. [^bmr_01_059_59_9]
+
+[^bmr_01_059_59_9]: चतुस्त्रिंशद्दनोः ऎंब पाठांतरविदॆ (नीलकंठ). विप्रचित्ति मत्तु मुंदिन श्लोकगळल्लि हेळिरुव दानवर ऒट्टु संख्यॆ मूवत्नाल्कु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -570,6 +682,15 @@ And blessed with good fortune, Vana was a follower of Rudra, and was known also 
 <details><summary>Ganguli</summary>
 
 The eldest of them all was Viprachitti of great fame Samvara, and Namuchi and Pauloman; Asiloman, and Kesi and Durjaya; Ayahsiras, Aswasiras, and the powerful Aswasanku; also Gaganamardhan, and Vegavat, and he called Ketumat; Swarbhanu, Aswa, Aswapati, Vrishaparvan, and then Ajaka; and Aswagriva, and Sukshama, and Tuhunda of great strength, Ekapada, and Ekachakra, Virupaksha, Mahodara, and Nichandra, and Nikumbha, Kupata, and then Kapata; Sarabha, and Sulabha, Surya, and then Chandramas; these in the race of Danu are stated to be well-known.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शंबर, नमुचि, पुलोम, असिलोम. केशि, दुर्जय, अयःशिर, अश्वशिर, अयःशंकु, गगनमूर्धा, वेगवान, केतुमान्, स्वर्भानु, अश्व, अश्वपति, वृशपर्व, अजक, अश्वग्रीव, सूक्ष्म, तुहुंड, इसृप, एकचक्र, विरूपाक्ष, हर, अहर, निचंद्र, निकुंभ, कुपठ, कापठ, शरभ, शलभ, सूर्य, चंद्र, इवरॆल्लरू दानव वंशदल्लि ख्यातरॆंदु हेळुत्तारॆ. देवतॆगळाद सूर्य मत्तु चंद्ररे बेरॆ ऎंदू केळिद्देवॆ. [^bmr_01_059_59_10] [^bmr_01_059_59_11]
+
+[^bmr_01_059_59_10]: अश्वशंकुश्च ऎंब पाठांतरविदॆ (नीलकंठ).
+
+[^bmr_01_059_59_11]: ईषुपादेकचक्रश्च ऎंब पाठांतरविदॆ (नीलकंठ).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -641,6 +762,11 @@ The Surya and Chandramas (the Sun and the Moon) of the celestials are other pers
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! इवु सत्ववंत मत्तु महाबल दानव वंशगळॆंदु प्रथितगॊंडिवॆ. दनुविन वंशदल्लि हुट्टिद ई हत्तु दानवरु मुख्यरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमे च वंशाः प्रथिताः सत्त्ववन्तो महाबलाः।  
@@ -672,6 +798,13 @@ The Surya and Chandramas (the Sun and the Moon) of the celestials are other pers
 <details><summary>Ganguli</summary>
 
 The following ten, gifted with great strength and vigour, were also, O king, born in the race of Danu;--Ekaksha, Amritapa of heroic courage, Pralamva and Naraka, Vatrapi, Satrutapana, and Satha, the great Asura; Gavishtha, and Vanayu, and the Danava called Dirghajiva. And, O Bharata, the sons and the grandsons of these were known to be countless.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! एकाक्ष, वीर मृतप, प्रलंब, नरक, वातापि, शत्रुतपन, महासुर शठ, गविष्ठ, दनायु, दानव दीर्घजिह्व, मत्तु इवर पुत्र-पौत्ररु असंख्यरु ऎंदु केळिद्देवॆ! [^bmr_01_059_59_12]
+
+[^bmr_01_059_59_12]: वनायुश्च ऎंब पाठांतरविदॆ (नीलकंठ).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -709,6 +842,11 @@ The following ten, gifted with great strength and vigour, were also, O king, bor
 And Sinhika gave birth to Rahu, the persecutor of the Sun and the Moon, and to three others, Suchandra, Chandrahantri, and Chandrapramardana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सिंहिकॆयु चंद्र मत्तु सूर्यर मानमर्दन राहु, हागू सुचंद्र, चंद्रहंतार हागू चंद्रविमर्दनरॆंब पुत्ररिगॆ जन्मवित्तळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिंहिका सुषुवे पुत्रं राहुं चन्द्रार्कमर्दनम्।  
@@ -732,6 +870,11 @@ And Sinhika gave birth to Rahu, the persecutor of the Sun and the Moon, and to t
 <details><summary>Ganguli</summary>
 
 And the countless progeny of Krura (krodha) were as crooked and wicked as herself. And the tribe was wrathful, of crooked deeds, and persecutors of their foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्रूरळ असंख्य पुत्र पौत्ररु क्रूर स्वभावदवरागिद्दरु. आ क्रूर कर्मि अरिमर्दन गुंपिगॆ क्रोधवश ऎन्नुव हॆसरिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -764,6 +907,11 @@ And the countless progeny of Krura (krodha) were as crooked and wicked as hersel
 And Danayu also had four sons who were bulls among the Asuras. They were Vikshara, Vala, Vira, and Vritra the great Asura.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनायुविगॆ नाल्वरु असुरपुंगव पुत्ररादरु: विक्षर, बल, वीर, मत्तु महासुर वृत्र.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दनायुषः पुनः पुत्राश्चत्वारोऽसुरपुङ्गवाः ।  
@@ -787,6 +935,11 @@ And Danayu also had four sons who were bulls among the Asuras. They were Vikshar
 <details><summary>Ganguli</summary>
 
 And the sons of Kala were all like Yama himself and smiter of all foes. And they were of great energy, and oppressors of all foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कालाळ पुत्ररु कालनंतॆ प्रहारिगळिद्दरॆंदु हेळुत्तारॆ. अवरु भूमिय दानवरल्लिये महावीर शत्रुतापनरॆंदु ख्यातरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -814,6 +967,13 @@ And the sons of Kala were all like Yama himself and smiter of all foes. And they
 And the sons of Kala were Vinasana and Krodha, and then Krodhahantri, and Krodhasatru. And there were many others among the sons of Kala.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई नाल्वर हॆसरु: विनाशन, क्रोध, हंत, क्रोधशत्रु. कालेयरॆंदु विशृत अन्यरू क्रोधळ वंशदवरे. [^bmr_01_059_59_13]
+
+[^bmr_01_059_59_13]: कालकेया ऎंब पाठांतरविदॆ (नीलकंठ).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विनाशनश्च क्रोधश्च क्रोधहन्ता तथैव च।  
@@ -837,6 +997,11 @@ And the sons of Kala were Vinasana and Krodha, and then Krodhahantri, and Krodha
 <details><summary>Ganguli</summary>
 
 And Sukra, the son of a Rishi, was the chief priest of the Asuras. And the celebrated Sukra had four sons who were priests of the Asuras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+असुरर उपाध्याय शुक्रनु भृगुऋषिय मगनु. अवनु उशन ऎंदू ख्यातनागिद्दनु. अवन नाल्वरु पुत्ररू असुर याजकरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -875,6 +1040,11 @@ And Sukra, the son of a Rishi, was the chief priest of the Asuras. And the celeb
 And they were Tashtadhara and Atri, and two others of fierce deeds. They were like the Sun himself in energy, and set their hearts on acquiring the regions of Brahman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवरल्लदे अवनिगॆ त्वष्टावर मत्तु अत्रि ऎंब इब्बरु मंत्रकर्मि पुत्ररादरु. तेजदल्लि अवरु सूर्यसंकाशरू ब्रह्मलोक प्रभावनरू आगिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वष्टाधरस्तथात्रिश्च द्वावन्यौ रौद्रकर्मिणौ ।  
@@ -905,6 +1075,11 @@ And they were Tashtadhara and Atri, and two others of fierce deeds. They were li
 "Thus hath been recited by me, as heard in the Purana, of progeny of the gods and the Asuras, both of great strength and energy. I am incapable, O king, of counting the descendants of these, countless as they are, are not much known to fame.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति पुराणगळिंद नानु केळिद हागॆ असुररु मत्तु सुरर वंशोत्मत्ति मत्तु कुलगळन्नु हेळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येष वंशप्रभवः कथितस्ते तरस्विनाम्।  
@@ -930,6 +1105,13 @@ And they were Tashtadhara and Atri, and two others of fierce deeds. They were li
 <details><summary>Ganguli</summary>
 
 "And the sons of Vinata were Tarkhya and Arishtanemi, and Garuda and Aruna, and Aruni and Varuni.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवरल्लि जनिसिद पीळिगॆगळॆल्लवन्नू ऎणिसुवुदु अशक्य. महीपाल! अवर संख्यॆ अनंत.
+
+तार्क्ष्य, अरिष्टनेमि, गरुड, अरुण, आरुणि मत्तु वारुणियरु विनतॆय मक्कळॆंदु केळिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -959,6 +1141,11 @@ And they were Tashtadhara and Atri, and two others of fierce deeds. They were li
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शेष, अनंत, वासुकि, तक्षक, कूर्म, कुलिक ई ऎल्ल महा बलशालि नागगळु कद्रुविन मक्कळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शेषोऽनन्तो वासुकिश्च तक्षकश्च भुजङ्गमः।  
@@ -987,6 +1174,17 @@ And they were Tashtadhara and Atri, and two others of fierce deeds. They were li
 <details><summary>Ganguli</summary>
 
 And Sesha or Ananta, Vasuki, Takshaka, Kumara, and Kulika are known to be the sons of Kadru; and Bhimasena, Ugrasena, Suparna, Varuna, Gopati, and Dhritarashtra, and Suryavarchas the seventh, Satyavachas, Arkaparna, Prayuta, Bhima, and Chitraratha known to fame, of great learning, and a controller of his passions, and then Kalisiras, and, O king, Parjanya, the fourteenth in the list, Kali, the fifteenth, and Narada, the sixteenth--these Devas and Gandharvas are known to be the sons of Muni (Daksha's daughter as mentioned before). I shall recount many others, O Bharata!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेन, उग्रसेन, सुपर्ण, वरुण, गोपति, धृतराष्ट्र, मत्तु एळनॆयवनु सूर्यवर्च; पत्रवान, अर्कपर्ण, प्रख्यात प्रयुत, विख्यात मत्तु सर्ववन्नु तिळिद भीम मत्तु चित्ररथरु; शालिशिर मत्तु हदिनाल्कनॆयवनु प्रद्युम्न, हदिनैदनॆयवनु कलि, हदिनारनॆयवनु नारद[^bmr_01_059_59_16], इवरॆल्ल देव-गंधर्वरू मुनिय मक्कळॆंदु हेळिद्दारॆ. [^bmr_01_059_59_14] [^bmr_01_059_59_15]
+
+[^bmr_01_059_59_16]: नारदनु मॊदलु ब्रह्मन मगनागिद्दनु. दक्षन पुत्रराद हर्यश्वरन्नु आध्यात्मिक मार्गदल्लि करॆदॊय्दुदक्कागि दक्षनु अवन मेलॆ कोपगॊंडाग ब्रह्ममुखेन माडिकॊंड ऒप्पंददंतॆ नारदनु पुनः दक्षन मगळिगॆ मगनागि जनिसिदनु (महाभारत खिलभाग हरिवंश, हरिवंश पर्व, अध्याय ३).
+
+[^bmr_01_059_59_14]: सत्यवागर्कपर्णश्च ऎंब पाठांतरविदॆ (नीलकंठ).
+
+[^bmr_01_059_59_15]: पर्जन्यश्च ऎंब पाठांतरविदॆ (नीलकंठ).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1036,6 +1234,19 @@ And Sesha or Ananta, Vasuki, Takshaka, Kumara, and Kulika are known to be the so
 Anavadya Manu, Vansa, Asura, Marganapria, Anupa, Subhaga, Vasi, were the daughters brought forth by Pradha, Siddha, and Purna, and Varhin, and Purnayus of great fame, Brahmacharin, Ratiguna, and Suparna who was the seventh; Viswavasu, Bhanu, and Suchandra who was the tenth, were also the sons of Pradha. All these were celestial Gandharvas. And it is also known that this Pradha of great fortune, through the celestial Rishi (Kasyapa, her husband), brought forth the sacred of the Apsaras, Alamvusha, Misrakesi, Vidyutparna, Tilottama, Aruna, Rakshita, Rambha, Manorama, Kesini, Suvahu, Surata, Suraja, and Supria were the daughters, and Ativahu and the celebrated Haha and Huhu, and Tumvuru were the sons--the best of Gandharvas--of Pradha and Amrita.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ईग नानु अन्य जीविगळ कुरितु हेळुत्तेनॆ. अनवद्य, अमनु, अवश, अनूना, अरुणा, प्रिया, अनूपा, सुभगा मत्तु भासी इवरु दक्षकन्यॆ प्रावळल्लि जनिसिदरु. [^bmr_01_059_59_17]
+
+[^bmr_01_059_59_17]: अनवद्यां मनुं वंशामसुरां मार्गणप्रियाम्। अरूपां सुभगां भासीमिति प्राधा व्यजायत।। ऎंब पाठांतरविदॆ (नीलकंठ).
+
+सिद्ध, पूर्ण, बर्हि, महायश पूर्णाश, ब्रह्मचारी, रतिगुण, एळनॆयवनु सुपर्ण, विश्वावसु, भानु, मत्तु हत्तनॆयवनु सुचंद्र ई ऎल्ल देव-गंधर्वरू प्रावळ मक्कळॆंदु हेळुत्तारॆ.
+
+इदक्कॆ मॊदलु ई महाभागॆ देवि प्राहाळल्लि देवर्षि कश्यपनिंद पुण्यलक्षणगळिंदॊडगूडिद अप्सरॆयर वंशवु उत्पन्नवायितॆंदु हेळुत्तारॆ. अलंबुसा, मिश्रकेशी, विद्युत्पर्णा, अनघॆ तुला, अरुणा, रक्षिता, रंभा, मनोरमा, असित, सुबाहु, सुव्रता, सुभुजा, सुप्रिया. अतिबाहु, विख्यातराद हाहा, हुहु, तुंबुरु ई नाल्वरु गंधर्वसत्तमरू कूड प्राहाळ मक्कळु. [^bmr_01_059_59_18]
+
+[^bmr_01_059_59_18]: तिलोत्तमा ऎन्नुव पाठांतरविदॆ (नीलकंठ).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ प्रभूतान्यन्यानि कीर्तयिष्यामि भारत।  
@@ -1080,6 +1291,11 @@ Anavadya Manu, Vansa, Asura, Marganapria, Anupa, Subhaga, Vasi, were the daughte
 The Brahmanas, kine, Gandharvas, and Apsaras, were born of Kapila as stated in the Purana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमृत, ब्राह्मण, गोवुगळु, गंधर्वरु मत्तु अप्सरॆयरु कपिलळ मक्कळॆंदु पुराणगळु हेळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमृतं ब्राह्मणा गावो गन्धर्वाप्सरसस्तथा।  
@@ -1107,6 +1323,11 @@ The Brahmanas, kine, Gandharvas, and Apsaras, were born of Kapila as stated in t
 "Thus hath been recited to thee by me the birth of all creatures duly--of Gandharvas and Apsaras, of Snakes, Suparnas, Rudras, and Maruts; of kine and of Brahmanas blessed with great good fortune, and of sacred deeds. And this account (if read) extendeth the span of life, is sacred, worthy of all praise, and giveth pleasure to the ear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति नानु सर्वभूतगळ - अप्सरॆयर, गंधर्वर, सर्पगळ, पक्षिगळ, रुद्रर, मरुतर, गोवुगळ मत्तु पुण्यकर्मि सुमति ब्राह्मणर - हुट्टिन कुरितु यथावत्तागि, साकष्टु हेळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति ते सर्वभूतानां सम्भवः कथितो मया।  
@@ -1128,6 +1349,11 @@ The Brahmanas, kine, Gandharvas, and Apsaras, were born of Kapila as stated in t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु सततवागि केळुववरु, याव असूयॆयू इल्लदे केळुववरु मत्तु सुखमनसिनिंद केळुववरु आयुष्य-पुण्यगळन्नु हॊंदि धन्यरागुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1158,6 +1384,11 @@ It should be always heard and recited to others, in a proper frame of mind.
 "He who duly readeth this account of the birth of all high-souled creatures in the presence of the gods and Brahmanas, obtaineth large progeny, good fortune, and fame, and attaineth also to excellent worlds hereafter.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म ब्राह्मण मत्तु देवसन्निधिगळल्लि यारु ई वंशावळियन्नु नियमदिंद पठिसुत्तारो अवरिगॆ पुष्कल संपत्तु, यशस्सु, शुभ गति मत्तु संतानलाभवु दॊरॆयुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमं तु वंशं नियमेन यः पठेत्  
@@ -1169,6 +1400,11 @@ It should be always heard and recited to others, in a proper frame of mind.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो ब्राह्मण और देवताओंके समीप महात्माओंकी इस वंशावलीका नियमपूर्वक पाठ करता है, वह प्रचुर संतान, सम्पत्ति और यश प्राप्त करता है तथा मृत्युके पश्चात् उत्तम गति पाता है॥५६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आदिवंशावतरण पर्वदल्लि आदित्यादिवंशकथन ऎन्नुव ऐवत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -38,6 +38,13 @@ title_full = "027 सभी स्त्री-पुरुषोंका अ�
 Vaishampayana said, "Arrived at the auspicious Ganga full of sacred water, containing many lakes, adorned with high banks and broad shores, and having a vast bed, they cast off their ornaments, upper garments, and belts and girdles. The Kuru ladies, crying and afflicted with great grief, offered oblations of water unto their sires and grandsons and brothers and kinsmen and sons and reverend seniors and husbands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पुण्यजनरिगॆ उचितवाद, अनेक मडुगळिद्द, महारण्यगळिंद कूडिद्द प्रसन्नवू विशालवू आद मंगळकर गंगॆयन्नु अवरु तलुपिदरु.
+
+अत्यंत दुःखितरागिद्द कुरुस्त्रीयरु ऎल्लरू रोदिसुत्तले भूषणगळन्नू, उत्तरीयगळन्नू, शिरोवेष्टिगळन्नू कळचिट्टु पितृगळिगॆ, मक्कळु-मॊम्मक्कळिगॆ, सहोदररिगॆ, बंधुगळिगॆ, मावंदिरिगॆ, मत्तु पतियंदिरिगॆ उदक क्रियॆगळन्नु माडिदरु. आ दर्मज्ञरु स्नेहितरिगू जलतर्पणगळन्नित्तरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते समासाद्य गङ्गां तु शिवां पुण्यजलोचिताम्।  
@@ -85,6 +92,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Conversant with duties, they also performed the water-rite in honour of their friends.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीरपत्नियरु वीररिगॆ तर्पणगळन्नु नीडुवाग तीर्थॆ गंगॆय तीरवु इन्नू विस्तारवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुहृदां चापि धर्मज्ञाः प्रचक्रुः सलिलक्रियाः।  
@@ -115,6 +127,11 @@ Conversant with duties, they also performed the water-rite in honour of their fr
 <details><summary>Ganguli</summary>
 
 While those wives of heroes were performing this rite in honour of their heroic lords, the access to the stream became easy, although the paths (made by the tread of many feet) disappeared afterwards.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि सेरिद्द वीरपत्नियर गुंपुगळल्लि आनंदवागली उत्सववागली इल्लदिद्दरू आ गंगातीरवु महासागरदंतॆ तोरितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -151,6 +168,11 @@ While those wives of heroes were performing this rite in honour of their heroic 
 <details><summary>Ganguli</summary>
 
 The shores of the stream, though crowded with those spouses of heroes, looked as broad as the ocean and presented a spectacle of sorrow and cheerlessness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! आग ऒडनॆये शोककर्शित कुंतियु रोदिसुत्ता तन्न पुत्ररिगॆ मॆलुदनियल्लि ई मातन्नाडिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -192,6 +214,11 @@ The shores of the stream, though crowded with those spouses of heroes, looked as
 <details><summary>Ganguli</summary>
 
 Then Kunti, O king, in a sudden paroxysm of grief, weepingly addressed her sons in these soft words, ‘That hero and great bowman, that leader of leaders of car-divisions, that warrior distinguished by every mark of heroism, who hath been slain by Arjuna in battle, that warrior whom, ye sons of Pandu, ye took forth, Suta’s child born of Radha, that hero who shone in the midst of his forces like the lord Surya himself, who battled with all of you and your followers, who looked resplendent as he commanded the vast force of the Duryodhana, who had no equal on earth for energy, that hero who preferred glory to life, that unretiring warrior firm in truth and never fatigued with exertion, was your eldest brother. Offer oblations of water unto that eldest brother of yours who was born of me by the god of day. That hero was born with a pair of earrings and clad in armour, and resembled Surya himself in splendour!’ Hearing these painful words of their mother, the Pandavas began to express their grief for Karna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“पांडवरे! रणदल्लि अर्जुननिंद हतनाद आ शूर महेष्वास रथयूथपयूथप वीरलक्षणगळिंद कूडिद्द, यारन्नु सूतपुत्रनॆंदू राधेयनॆंदु तिळिदिद्दरो, यारु सेनॆगळ मध्यॆ प्रभु दिवाकरनंतॆ प्रकाशिसुत्तिद्दनो, अनुचररॊंदिगॆ निम्मॆल्लरन्नू ऎदुरिसि यारु युद्धमाडिदनो, दुर्योधनन सर्वसेनॆगळन्नू सॆळॆदु बॆळगुत्तिद्द, वीर्यदल्लि यार समनागिरुववनु ई भूमियल्लिये इल्लवो आ सत्यसंध शूर संग्रामदल्लि पलयानमाडदिद्द निम्म सहोदर अक्लिष्टकर्मिगॆ उदक कार्यगळन्नु माडि. कुंडल-कवचगळन्नु धरिसिये दिवाकरसम प्रभॆयन्नु हॊंदि हुट्टिद्द अवनु निमगिंतलू मॊदलु भास्करनिंद नन्नल्लि हुट्टिद्द निम्म हिरियण्ण!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -240,6 +267,11 @@ Then Kunti, O king, in a sudden paroxysm of grief, weepingly addressed her sons 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तायिय आ अप्रिय मातन्नु केळि पांडवरॆल्लरू कर्णन कुरितु शोकिसुत्ता इन्नू हॆच्चु आर्तरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा तु पाण्डवाः सर्वे मातुर्वचनमप्रियम् ॥ १३ ॥  
@@ -269,6 +301,11 @@ Then Kunti, O king, in a sudden paroxysm of grief, weepingly addressed her sons 
 <details><summary>Ganguli</summary>
 
 Indeed, they became more afflicted than ever.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ पुरुषव्याघ्र वीर कुंतीपुत्र युधिष्ठिरनु हाविनंतॆ दीर्घ निट्टुसिरु बिडुत्ता तायिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -309,6 +346,11 @@ Indeed, they became more afflicted than ever.
 Then that tiger among men, the heroic Yudhishthira, sighing like a snake, asked his mother, ‘That Karna who was like an ocean having shafts for his billows, his tall standard for his vortex, his own mighty arms for a couple of huge alligators, his large car for his deep lake, and the sound of his palms for his tempestuous roar, and whose impetuosity none could withstand save Dhananjaya, O mother, wert thou the authoress of that heroic being?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“यार बाणगळन्नु धनंजयनल्लदे बेरॆ यारू ऎदुरिसबल्लवरागिद्दरो अंथह देवगर्भनु हिंदॆ हेगॆ निन्न पुत्रनागि जनिसिदनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः शरोर्मिर्ध्वजावर्तो महाभुजमहाग्रहः ॥ १५ ॥  
@@ -338,6 +380,11 @@ Then that tiger among men, the heroic Yudhishthira, sighing like a snake, asked 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन बाहुप्रतापदिंद नावु ऎल्लकडॆगळिंद सुट्टुहोगुत्तिद्दरू हेगॆ ताने नीनु अग्नियन्नु बट्टॆयल्लि मुच्चिट्टुकॊळ्ळुवंतॆ अदन्नु गुट्टागिये इट्टुकॊंडिद्दॆ? धार्तराष्ट्ररु अवन घोर बाहुबलवन्नु आश्रयिसिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -427,6 +474,11 @@ How was that son, resembling a very celestial, born of thee in former days? The 
 How was that foremost of mighty men, that first of car-warriors, who endured the united force of all lords of earth in battle, how was he a son of thine?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रथिगळल्लि श्रेष्ठनागिद्द कुंतीसुत कर्णनल्लदे बेरॆ यारू सेनॆयन्नु ऎदुरिसि निल्लुत्तिरलिल्ल! आ सर्वशस्त्रधारिगळल्लि श्रेष्ठनु मॊदलु हुट्टिद्द नम्म अण्ण! अंथह अद्भुतविक्रमियन्नु नम्मॆल्लरिगॆ मॊदले नीनु हेगॆ हॆत्तॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स नः प्रथमजो भ्राता सर्वशस्त्रभृतां वरः ॥ २० ॥  
@@ -452,6 +504,11 @@ How was that foremost of mighty men, that first of car-warriors, who endured the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्यो! नीनु ई रहस्यवन्नु मुच्चिट्टिदुदरिंद नावॆल्लरू हतरादंतॆये! कर्णन निधनदिंद बांधवरॊंदिगॆ नावॆल्लरू पीडितरागिद्देवॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +540,11 @@ How was that foremost of mighty men, that first of car-warriors, who endured the
 <details><summary>Ganguli</summary>
 
 Was that foremost of all wielders of weapons our eldest brother? How didst thou bring forth that child of wonderful prowess?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई दुःखवु अभिमन्युविन विनाश, द्रौपदेयर वधॆ, पांचालर नाश मत्तु कुरुगळ पतनक्किंतलू नूरु पट्टु हॆच्चागि नन्नन्नु संकटक्कीडुमाडिदॆ. कर्णन कुरिते दुःखिसि नानु उरियुत्तिरुव बॆंकियन्नु प्रवेशिसिदवनंतागिद्देनॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -518,6 +580,11 @@ Was that foremost of all wielders of weapons our eldest brother? How didst thou 
 <details><summary>Ganguli</summary>
 
 Alas, in consequence of the concealment of this affair by thee, we have been undone!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु नम्म अण्णनॆंदु मॊदले तिळिदिद्दरॆ नमगॆ प्राप्तवागदिरुवुदु यावुदू इरलिल्ल, स्वर्गदल्लिये इद्दरू अदन्नु नावु पडॆदुकॊळ्ळुत्तिद्दॆवु. ई घोर दुःखकर कौरवर अंत्यवू नडॆयुत्तिरलिल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -563,6 +630,13 @@ Thinking of Karna, I am burning with grief, like a person thrown into a blazing 
 The end of Stri-parva
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ धर्मराज युधिष्ठिरनु बहळवागि विलपिसिदनु. राजन्! मॆल्लने अळुत्तले आ प्रभुवु कर्णनिगॆ उदक क्रियॆगळन्नु माडिदनु.
+
+अवनु उदकक्रियॆगळन्नु माडुवाग सुत्तलू निंतिद्द स्त्री-पुरुषरॆल्लरू ऒडनॆये जोरागि रोदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विलप्य बहुलं धर्मराजो युधिष्ठिरः ॥ २५ ॥  
@@ -594,6 +668,11 @@ The end of Stri-parva
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर भ्रातृ प्रेमदिंद कुरुपति युधिष्ठिरनु कर्णन स्त्रीयरन्नु अवर परिवारसमेतरागि करॆयिसिकॊंडनु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -660,6 +739,14 @@ The end of Stri-parva
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ऐसा कहकर व्याकुल इन्द्रियोंवाले राजा युधिष्ठिर गंगाजीके जलसे निकले और समस्त भाइयोंके साथ तटपर आये॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि स्त्रीपर्वदल्लि जलप्रदानिकपर्वदल्लि कर्णगूढजत्वकथन ऎन्नुव इप्पत्तेळने अध्यायवु.  
+इदु श्री महाभारतदल्लि स्त्रीपर्वदल्लि जलप्रदानिकपर्ववु.  
+इदु श्री महाभारतदल्लि स्त्रीपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळू – 11/18, उपपर्वगळु-83/100, अध्यायगळु-1328/1995, श्लोकगळु-50010/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -22,6 +22,11 @@ title_full = "056 राजाका आस्तीकको वर देन�
 
 राजाका आस्तीकको वर देनेके लिये तैयार होना, तक्षक नागकी व्याकुलता तथा आस्तीकका वर माँगना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तक्षकनु बरुववरॆगॆ वरवन्नु नीडबारदॆंदु पुरोहितरु सूचिसुवुदु (1-5). इंद्रनिंद तक्षकनु जारि बीळुवुदु (6-10). आस्तीकनु वरवनु वरवन्नु केळुवुदु, जनमेजयनु बेरॆ वरवन्नु केळलु हेळुवुदु (11-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "056 राजाका आस्तीकको वर देन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “बालकनागिद्दरू अवनु हिरियवरंतॆ मातनाडुत्तिद्दानॆ. नन्न मतदल्लि इवनु बालकनल्ल. इवनोर्व स्थाविर. इवनिगॆ ऒंदु वरवन्नु कॊडलु बयसुत्तेनॆ. विप्ररे! ननगॆ निम्म सम्मतियन्नु नीडि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -80,6 +90,11 @@ _जनमेजयने कहा—_ ब्राह्मणो! यह ब�
 Janamejaya said, 'Though this one is but a boy, he speaks yet like a wise old man. He is not a boy but one wise and old. I think, I desire to bestow on him a boon. Therefore, ye Brahmanas, give me the necessary permission.'
 
 "The Sadasyas said, 'A Brahmana, though a boy, deserves the respect of kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सदस्यरु हेळिदरु: “बालकनागिद्दरू विप्रनु राजन मान्यतॆगॆ अर्हनु. विद्वांसनागिद्दरॆ इन्नू हॆच्चु. अवन ऎल्ल बयकॆगळू पूरैसलु अर्हवे सरि. आदरॆ तक्षकनु इल्लिगॆ बंद कूडले.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -126,6 +141,11 @@ _सदस्योंने कहा—_ ब्राह्मण यदि �
 The learned ones do more so.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “आ द्विजनिगॆ वरवन्नु नीडलु बयसिद राजनु “वरवन्नु केळु” ऎंदाग होतनु असंतोषदिंद “तक्षकनु इन्नू यज्ञकुंडक्कॆ बंदिल्ल” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्याहर्तुकामे वरदे नृपे द्विजं  
@@ -169,6 +189,11 @@ This boy deserves every desire of his being fulfilled by thee, but not before Ta
 "Janamejaya replied, 'Exert ye to the best of your might, so that this sacrifice of mine may attain completion, and Takshaka also may soon come here. He is my enemy.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “तक्षकनु शीघ्रवागि बंदु नन्न ई कर्मवु समाप्तियागुवंतॆ प्रयत्निसु. निन्न ऎल्ल शक्तियन्नू सेरिसि नन्न आ शत्रुवु तडमाडदे इल्लिगॆ बरुव हागॆ माडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा चेदं कर्म समाप्यते मे  
@@ -204,6 +229,11 @@ _जनमेजयने कहा—_ ब्राह्मणो! जैस�
 <details><summary>Ganguli</summary>
 
 "The Ritwiks replied, 'As the scriptures declare unto us, and as the fire also saith, O monarch, (it seems that) Takshaka is now staying in the abode of Indra, afflicted with fear.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋत्विजरु हेळिदरु: “भयपीडित राज तक्षकनु इंद्रन भवनदल्लिद्दानॆ ऎंदु शास्त्रगळु हेळुत्तिवॆ मत्तु पावकनु तोरिसुत्तिद्दानॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -245,6 +275,11 @@ _ऋत्विज बोले—_ राजन्! हमारे शास�
 "Sauti continued, 'The illustrious Suta named Lohitaksha also, conversant with the Puranas, had said so before.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “राजनु ई रीति हेळिदाग ऎल्लवन्नू मॊदले तिळिदिद्द पौराणिक महात्म सूत लोहिताक्षनु हेळिदनु: “देव! विप्रनु हेळिद्दुदु सरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा सूतो लोहिताक्षो महात्मा  
@@ -272,6 +307,11 @@ _ऋत्विज बोले—_ राजन्! हमारे शास�
 <details><summary>Ganguli</summary>
 
 "Asked by the king on the present occasion he again told the monarch, 'Sire, it is even so as the Brahmanas have said--Knowing the Puranas, I say, O monarch, that Indra hath granted him this boon, saying, 'Dwell with me in concealment, and Agni shall not burn thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुराणगळन्नु अध्ययन माडिद्देनादुदरिंद राज! नानु निनगॆ हेळुत्तिद्देनॆ. इंद्रनु “नन्न पक्कदल्लिये नीनु अडगि वासिसु. इल्लि अग्नियु निन्नन्नु सुडुवुदिल्ल” ऎंदु अवनिगॆ ऒंदु वरवन्नु कॊट्टिद्दानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -315,6 +355,13 @@ _ऋत्विज बोले—_ राजन्! हमारे शास�
 <details><summary>Ganguli</summary>
 
 'Sauti continued, 'Hearing this, the king installed in the sacrifice became very sorry and urged the Hotri to do his duty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद दीक्षितनु उरिदॆद्दु अल्लिरुव होतारनन्नु आ कालक्कॆ तक्क कर्मगळन्नु माडलु चोदिसिदनु. होतारनु मंत्रगळन्नु उच्छरिसुत्ता हविस्सन्नु हाकिदाग स्वयं इंद्रने अल्लिगॆ बंदनु.
+
+विमानारूढनागिद्द आ महानुभावनन्नु सर्वदेवतॆगळू सुत्तुवरॆदिद्दरु; महत्तर मोडगळु हिंबालिसुत्तिद्दवु; विद्याधर-अप्सर गणगळु जॊतॆगूडिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -362,6 +409,11 @@ _ऋत्विज बोले—_ राजन्! हमारे शास�
 And as the Hotri, with mantras, began to pour clarified butter into the fire Indra himself appeared on the scene.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन उत्तरीयदल्लि बेरॆल्लू होगलु स्थळविल्लदे भयोद्विग्न नागनु अडगिद्दनु. आग तक्षकन अंत्यवन्नु इच्छिसुत्तिद्द राजनु पुनः मंत्रविदरल्लि ई कोपद मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्योत्तरीये निहितः स नागो  
@@ -392,6 +444,11 @@ And as the Hotri, with mantras, began to pour clarified butter into the fire Ind
 <details><summary>Ganguli</summary>
 
 And the illustrious one came in his car, adorned by all the gods standing around, followed by masses of clouds, celestial singers, and the several bevies of celestial dancing girls. And Takshaka anxious with fear, hid himself in the upper garment of Indra and was not visible. Then the king in his anger again said unto his mantra-knowing Brahmanas these words, bent upon the destruction of Takshaka, 'If the snake Takshaka be in the abode of Indra, cast him into the fire with Indra himself.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“विप्ररे! नाग तक्षकनु इंद्रन भवनदल्लिद्दरॆ इंद्रन समेत अवनन्नु अग्नियल्लि बीळिसिरि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -559,6 +616,11 @@ It behoveth thee, O Lord, to grant a boon now to this first of Brahmanas.'
 "Janamejaya then said, 'Thou immeasurable one of such handsome and child-like features, I desire to grant thee a worthy boon. Therefore, ask thou that which thou desirest in thy heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! निन्न ई कर्मवु विधिवत्तागि कॊनॆगॊळ्ळुत्तिदॆ. इन्नु नीनु आ द्विजमुख्यनिगॆ वरवन्नु नीडबहुदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्तते तव राजेन्द्र कर्मैतद् विधिवत् प्रभो।  
@@ -594,6 +656,11 @@ _ऋत्विजोंने कहा—_ राजेन्द्र! आ�
 <details><summary>Ganguli</summary>
 
 I promise thee, that I will grant it even if it be ungrantable.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “बालकरूपि श्रेष्ठ! अप्रमेय! निनगॆ अनुरूप वरवॊंदन्नु नीडलु बयसुत्तेनॆ. निन्न हृदयदल्लि नॆलॆसिरुव अभिमतवेनिद्दरू केळु. अदेयवागिद्दरू नानु अदन्नु निनगॆ प्रदानिसुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -705,6 +772,11 @@ His body being disabled by your mantras, he is falling from heaven. Even now, ro
 'Sauti continued, 'While Takshaka, the prince of snakes was about to fall into the sacrificial fire, during those few moments Astika spoke as follows, 'O Janamejaya, if thou wouldst grant me a boon, let this sacrifice of thine come to an end and let no more snakes fall into the fire.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “नागेंद्र तक्षकनु इन्नेनु अग्नियल्लि बीळुत्तिद्दानॆ ऎन्नुवाग, आ ऒंदु अंतरदल्लिये आस्तीकनु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतिष्यमाणे नागेन्द्रे तक्षके जातवेदसि।  
@@ -737,6 +809,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! न�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“जनमेजय! ननगॆ वरवन्नु कॊडलु बयसुवॆयादरॆ ई सत्रवन्नु निल्लिसु मत्तु इन्नु याव नागगळू ई अग्नियल्लि बीळदिरलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरं ददासि चेन्मह्यं वृणोमि जनमेजय।  
@@ -762,6 +839,11 @@ _आस्तीकने कहा—_ राजा जनमेजय! यद�
 'O Brahmana, the son of Parikshit, being thus addressed by Astika, became exceedingly sorry and replied unto Astika thus, 'O illustrious one, gold, silver, kine, whatever other possessions thou desirest I shall give unto thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण! ई मातुगळन्नु केळिद राज पारिक्षितनु स्वल्पवू संतसगॊळ्ळदे आस्तीकनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तदा तेन ब्रह्मन् पारिक्षितस्तु सः।  
@@ -781,6 +863,11 @@ _आस्तीकने कहा—_ राजा जनमेजय! यद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“विभो! विप्र! सुवर्ण, रजत, गोवुगळु, अथवा इन्नेनन्नादरू निनगिष्टवादद्दन्नु केळु. ई क्रतुवन्नु निल्लिसबेड!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -810,6 +897,11 @@ _आस्तीकने कहा—_ राजा जनमेजय! यद�
 <details><summary>Ganguli</summary>
 
 But let not my sacrifice come to an end.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आस्तीकनु हेळिदनु: “राजन्! सुवर्ण, रजत अथवा गोवुगळु इव्यावुवू ननगॆ बेड. निन्न ई सत्रवन्नु निल्लिसि नन्न मातृकुलक्कॆ मंगळवन्नुंटुमाडु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -844,6 +936,13 @@ _आस्तीकने कहा—_ राजन्! मैं तुमस�
 "Astika thereupon replied, 'Gold, silver or kine, I do not ask of thee, O monarch! But let thy sacrifice be ended so that my maternal relations be relieved.'
 
 "Sauti continued, 'The son of Parikshit, being thus addressed by Astika, repeatedly said this unto that foremost of speakers, 'Best of the Brahmanas, ask some other boon. O, blessed be thou!' But, O thou of Bhrigu's race, he did not beg any other boon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “आस्तीकनु हीगॆ हेळलु राज पारिक्षितनु पुनः पुनः मातुगाररल्लि श्रेष्ठ आस्तीकनल्लि केळिकॊंडनु.
+
+“द्विजवरोत्तम! अन्य यावुदादरू ऒळ्ळॆय वरवन्नु केळिको!” भृगुनंदन! आदरॆ अवनु बेरॆ याव वरवन्नू केळलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -882,6 +981,11 @@ _उग्रश्रवाजी कहते हैं—_ भृगुनन
 Then all the Sadasyas conversant with the Vedas told the king in one voice, 'Let the Brahmana receive his boon!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अल्लिरुव ऎल्ल वेदविदित सदस्यरू सेरि “ब्राह्मणनिगॆ वरवन्नु नीडु!” ऎंदु केळिकॊंडरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वेदविदस्तात सदस्याः सर्व एव तम्।  
@@ -891,6 +995,11 @@ Then all the Sadasyas conversant with the Vedas told the king in one voice, 'Let
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब सम्पूर्ण वेदवेत्ता सभासदोंने एक साथ संगठित होकर राजासे कहा—‘ब्राह्मणको (स्वीकार किया हुआ) वर मिलना ही चाहिये’॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि आस्तीकवरप्रदानदल्लि ऐवत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

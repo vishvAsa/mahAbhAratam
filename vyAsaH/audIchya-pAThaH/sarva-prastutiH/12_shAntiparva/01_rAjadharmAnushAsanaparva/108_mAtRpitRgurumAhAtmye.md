@@ -15,6 +15,11 @@ title_full = "108 माता-पिता तथा गुरुकी से�
 
 माता-पिता तथा गुरुकी सेवाका महत्त्व
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तंदॆ-तायि मत्तु गुरुगळ सेवॆय महत्व (1-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +38,11 @@ title_full = "108 माता-पिता तथा गुरुकी से�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'The path of duty is long. It has also, O Bharata, many branches. What, however, according to thee, are those duties that most deserve to be practised? What acts, according to thee, are the most important among all duties, by the practice of which I may earn the highest merit both here and hereafter?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भारत! ई धर्ममार्गवु अति दॊड्डदु मत्तु अदक्कॆ अनेक कवलुदारिगळिवॆ. इवुगळल्लि अनुष्ठानमाडले बेकाद धर्मवु यावुदु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _युधिष्ठिरने पूछा—_ भारत! धर्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषनिगॆ इह मत्तु परगळल्लि धर्मवन्नु हॊंदिसुव सर्वधर्मगळल्लियू अति श्रेष्ठवाद कार्यवु यावुदु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -90,6 +105,11 @@ _युधिष्ठिरने पूछा—_ भारत! धर्म�
 "Bhishma said, 'The worship of mother, father, and preceptor is most important according to me. The man who attends to that duty here, succeeds in acquiring great fame and many regions of felicity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “मातापितृगळ मत्तु गुरुगळ पूजॆये अति महत्तर कार्यवॆंदु नन्न मतवागिदॆ. अदन्नु अनुष्ठानमाडिद नरनु मरणानंतर महा लोकगळन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातापित्रोर्गुरूणां च पूजा बहुमता मम।  
@@ -113,6 +133,11 @@ _भीष्मजीने कहा—_ राजन्! मुझे तो 
 <details><summary>Ganguli</summary>
 
 Worshipped with respect by thee, whatever they will command thee, be it consistent with righteousness or in consistent with it, should be done unhesitatingly, O Yudhishthira! One should never do what they forbid. Without doubt, that which they command should always be done.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! युधिष्ठिर! सुपूजितराद अवरु यावुदे कॆलसवन्नु माडहेळिदरू, अदु धर्मकार्यवागिरलि अथवा धर्मद विरुद्धकार्यवागिरलि, माडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -140,6 +165,11 @@ Worshipped with respect by thee, whatever they will command thee, be it consiste
 They are the three worlds. They are the three modes of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर आज्ञॆगळन्नु पालिसुववनु अन्य धर्मगळन्नु पालिसबेकागिल्ल. अवरु यावुदन्नु माडलु आज्ञापिसुवरो अदे धर्मवॆंदु निश्चयिसल्पडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च तैरभ्यनुज्ञातो धर्ममन्यं समाचरेत्।  
@@ -163,6 +193,11 @@ They are the three worlds. They are the three modes of life.
 <details><summary>Ganguli</summary>
 
 They are the three Vedas. They are the three sacred fires.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+माता-पितृ-गुरुगळे मूरु लोकगळु. इवरे मूरु आश्रमगळु. इवरे मूरु वेदगळु मत्तु इवरे मूरु अग्निगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -190,6 +225,11 @@ They are the three Vedas. They are the three sacred fires.
 The father is said to be the Garhapatya fire; the mother, the Dakshina fire, and the preceptor is that fire upon which libations are poured. These three fires are, of course, the most eminent. If thou attendest with heedfulness to these three fires, thou wilt succeed in conquering the three worlds. By serving the father with regularity, one may cross this world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆयु गार्हपत्य अग्नि. मातॆयु दक्षिणाग्नि. गुरुवु आहवनीयाग्नि. ई मूरु अग्निगळू श्रेष्ठवादवुगळॆंदु स्मृतिवाक्यविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिता वै गार्हपत्योऽग्निर्माताग्निर्दक्षिणः स्मृतः।  
@@ -210,6 +250,11 @@ The father is said to be the Garhapatya fire; the mother, the Dakshina fire, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अप्रमत्तनागि ई मूवर सेवॆयन्नु माडिदरॆ मूरु लोकगळन्नू जयिसुत्तीयॆ. पितृशुश्रूषॆयिंद ई लोकवन्नू, मातृशुश्रूषॆयिंद परलोकवन्नू, मत्तु गुरुशुश्रूषॆयिंद ब्रह्मलोकवन्नू जयिसुत्तीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -248,6 +293,11 @@ The father is said to be the Garhapatya fire; the mother, the Dakshina fire, and
 By serving the mother in the same way, one may attain to regions of felicity in the next.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! निनगॆ मंगळवागलि! तंदॆ-तायि-गुरुगळल्लि सद्व्यवहारदिंद वर्तिसुत्तिरु. अदरिंद मूरुलोकगळल्लियू यशस्सन्नु पडॆदुकॊळ्ळुत्तीयॆ. महाफलदायकवाद धर्मवन्नू साधिसुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्यगेतेषु वर्तस्व त्रिषु लोकेषु भारत ॥ ९ ॥  
@@ -278,6 +328,13 @@ By serving the mother in the same way, one may attain to regions of felicity in 
 <details><summary>Ganguli</summary>
 
 By serving the preceptor with regularity one may obtain the region of Brahma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! इवरन्नु मीरि नडॆयबारदु. अवर आहारक्किंतलू उत्तम आहारवन्नु सेविसबारदु. अवरन्नु दूषिसबारदु. नित्यवू अवर परिचरियन्नु माडबेकु. अदे उत्तम सुकृतवु. अदरिंद कीर्ति, पुण्य, यशस्सु मत्तु पुण्य लोकगळन्नु पडॆदुकॊळ्ळुत्तीयॆ. [^bmr_12_109_109_1]
+
+[^bmr_12_109_109_1]: राजसत्तम (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -314,6 +371,11 @@ By serving the preceptor with regularity one may obtain the region of Brahma.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई मूवरन्नू आदरिसिदरॆ मूरु लोकगळन्नू आदरिसिदंतागुत्तदॆ. इवरन्नु अनादरिसिदवरु माडुव क्रियॆगळॆल्लवू असफलवागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे तस्यादृता लोका यस्यैते त्रय आदृताः।  
@@ -333,6 +395,11 @@ By serving the preceptor with regularity one may obtain the region of Brahma.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! नित्यवू ई मूवरु गुरुगळन्नु अपमानिसुववनिगॆ ई लोकदल्लियू सुखविरुवुदिल्ल मत्तु उत्तम लोकगळू दॊरकुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -365,6 +432,11 @@ By serving the preceptor with regularity one may obtain the region of Brahma.
 Behave properly towards these three, O Bharata, thou shalt then obtain great fame in the three worlds, and blessed be thou, great will be thy merit and reward.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंथवन यशस्सु इहदल्लादली परदल्लागली प्रकाशिसुवुदिल्ल. इतर कर्मगळिंद परलोकदल्लि दॊरॆयुव सुखवू अंथवनिगॆ दुर्लभवे सरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चास्मिन्नपरे लोके यशस्तस्य प्रकाशते।  
@@ -391,6 +463,11 @@ Behave properly towards these three, O Bharata, thou shalt then obtain great fam
 Never transgress them in any act. Never eat before they eat, nor eat anything that is better than what thy eat. Never impute any fault to them. One should always serve them with humility.
 
 That is an act of high merit. By acting in that way, O best of kings, thou mayst obtain fame, merit, honour, and regions of felicity hereafter. He who honours these three is honoured in all the worlds. He, on the other hand, who disregards these three, falls to obtain any merit from any of his acts. Such a man, O scorcher of foes, acquires merit neither in this world nor in the next. He who always disregards these three seniors never obtains fame either here or hereafter. Such a man never earns any good in the next world. All that I have given away in honour of those three has become a hundredfold or a thousandfold of its actual measure. It is in consequence of that merit that even now, O Yudhishthira, the three worlds are clearly before my eyes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानादरो ऎल्ल पुण्य कर्मगळन्नू माडि अवुगळन्नु गुरुत्रयरिगे समर्पिसुत्तिद्दॆनु. आदुदरिंद आ पुण्यकर्मगळ फलवु ननगॆ नूरु पट्टु मत्तु साविरपट्टु दॊरकिदवु. युधिष्ठिर! इदरिंदले मूरू लोकगळु नन्न कण्मुंदॆ प्रकाशिसुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -425,6 +502,11 @@ That is an act of high merit. By acting in that way, O best of kings, thou mayst
 <details><summary>Ganguli</summary>
 
 One Acharya is superior to ten Brahmanas learned in the Vedas. One Upadhyaya is again superior to ten Acharyas. The father, again, is superior to ten Upadhyayas. The mother again, is superior to ten fathers, or perhaps, the whole world, in importance. There is no one that deserves such reverence as the mother. In my opinion, however, the preceptor is worthy of greater reverence than the father or even the mother.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आचार्यनु सदा श्रोत्रिगळिगिंतलू हत्तुपट्टु अधिकनादवनु. उपाध्यायनु हत्तु आचार्यरिगिंतलू मत्तु तंदॆयु हत्तु उपाध्यायरिगिंतलू अधिकनादवनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -462,6 +544,11 @@ One Acharya is superior to ten Brahmanas learned in the Vedas. One Upadhyaya is 
 The father and the mother are authors of one's being.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तायियु हत्तु पितृगळिगिंतलू अधिकवादवळु. अवळॊब्बळे इडी पृथ्विगिंतलू अधिकळु. गुरुत्वदल्लियू तायियु भूमियन्नु मीरिसुत्ताळॆ. मातृसम गुरुविल्ल. आदरॆ नन्न अभिप्रायदल्लि माता-पितृगळिगिंतलू गुरुवे अधिकनादवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरुर्गरीयान् पितृतो मातृतश्चेति मे मतिः ॥ १८ ॥  
@@ -495,6 +582,11 @@ The father and the mother, O Bharata, only create the body. The life, on the oth
 By not punishing a father and a mother, (even if they deserve punishment), one does not incur sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ मातापितृगळु जन्मपडॆयुवुदरल्लि उपयोगक्कॆ बरुत्तारॆ. भारत! माता-पितृगळे ई शरीरवन्नु सृष्टिसुत्तारॆ. आदरॆ आचार्यन उपदेशदिंद याव जन्मवु प्राप्तवागुवुदो अदु दिव्यवादुदु. अदक्कॆ मुप्पिल्ल. अमरवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरीरमेव सृजतः पिता माता च भारत ॥ १९ ॥  
@@ -525,6 +617,11 @@ By not punishing a father and a mother, (even if they deserve punishment), one d
 <details><summary>Ganguli</summary>
 
 Indeed, such reverend persons, by enjoying impunity, do not stain the king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मातापितृगळु अपकारवन्नॆसगिदरू सदा अवध्यरु. एकॆंदरॆ अपकार माडिद मगनन्नागली शिष्यनन्नागली माता-पितृ-गुरुगळु अपराधियॆंदु परिगणिसुवुदिल्ल. तंदॆ-तायियरु दुष्टरागिद्दरू धर्मद कारणदिंद अवर शुश्रूषॆयन्नु प्रयत्नपट्टु माडुववरन्नु देवतॆगळू महर्षिगळू अनुग्राह्यवॆंदे भाविसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -565,6 +662,13 @@ Indeed, such reverend persons, by enjoying impunity, do not stain the king.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सत्य-धर्मद मूलक शिष्यनन्नु अनुग्रहिसुव, मत्तु सत्यस्वरूप वेदोपदेशवन्नु माडि असत्यवन्नु तडॆयुव परम गुरुवे तंदॆ-तायियॆंदु तिळियबेकु. गुरुवु माडिद उपकारवन्नु स्मरिसुत्ता अवन विषयदल्लि ऎंदू द्रोहवन्नॆसगबारदु. [^bmr_12_109_109_2]
+
+[^bmr_12_109_109_2]: कर्मणा ऋतं (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्चावृणोत्यवितथेन कर्मणा  
@@ -601,6 +705,13 @@ Indeed, such reverend persons, by enjoying impunity, do not stain the king.
 The gods and the Rishis do not withhold their favours from such persons as strive to cherish even their sinful fathers with reverence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुविगॆ शिष्यन मेलॆ याव भावविरुत्तदॆयो हागॆ शिष्यनू गुरुवन्नु अर्चिसबेकु. विद्यॆयन्नु केळि गुरुवन्नु आदरिसदे इरबारदु. हत्तिरविद्दु मनसा मत्तु कर्मपूर्वकवागि अवन शुश्रूषॆयन्नु माडबेकु. [^bmr_12_109_109_3]
+
+[^bmr_12_109_109_3]: भारत दर्शनदल्लि इदक्कॆ मॊदलु ई श्लोकार्धविदॆ: तेषां पापं भ्रूणहत्याविशिष्टं नान्यस्तेभ्यः पापकृदस्ति लोके।   ई श्लोकार्धविल्लदे इदर अर्थदल्लि व्यत्यास बरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्यां श्रुत्वा ये गुरुं नाद्रियन्ते  
@@ -635,6 +746,11 @@ The gods and the Rishis do not withhold their favours from such persons as striv
 He who favours a person by imparting to him true instruction, by communicating the Vedas, and giving knowledge which is immortal, should be regarded as both a father and a mother. The disciple, in grateful recognition of what the instructor has done, should never do anything that would injure the latter. They that do not reverence their preceptors after receiving instruction from them by obeying them dutifully in thought and deed, incur the sin of killing a foetus. There is no sinner in this world like them. Preceptors always show great affection for their disciples. The latter should, therefore, show their preceptors commensurate reverence. He, therefore, that wishes to earn that high merit which has existed from ancient days, should worship and adore his preceptors and cheerfully share with them every object of enjoyment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद पुराणधर्मवन्नु इच्छिसुववरु गुरुत्रयरन्नु अर्चिसबेकु. पूजिसबेकु. प्रयत्नपूर्वकवागि अवरिगॆ बेकादुदन्नु ऒदगिसिकॊडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् पूजयितव्याश्च संविभज्याश्च यत्नतः।  
@@ -666,6 +782,13 @@ He who favours a person by imparting to him true instruction, by communicating t
 With him who pleases his father is pleased Prajapati himself. He who pleases his mother gratifies the earth herself. He who pleases his preceptor gratifies Brahma by his act.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆयन्नु संतोषगॊळिसुववन मेलॆ पितामह ब्रह्मनू प्रीतनागुत्तानॆ. तायियन्नु संतोषगॊळिसुववन मेलॆ पृथ्वियु सुप्रीतळागुत्ताळॆ. [^bmr_12_109_109_4]
+
+[^bmr_12_109_109_4]: येन प्रीणाति पितरं तेन प्रीतः प्रजापति।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन प्रीणाति पितरं तेन प्रीतः प्रजापतिः।  
@@ -685,6 +808,13 @@ With him who pleases his father is pleased Prajapati himself. He who pleases his
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उपाध्यायनन्नु पूजिसुववनु ब्रह्मवस्तुवन्ने पूजिसिदंतॆ. आदुदरिंद तंदॆ-तायियरिगिंतलू गुरुवे अधिक पूजार्हनु. गुरुवन्नु पूजिसिदरॆ पितृगळॊंदिगॆ ऋषिगळू देवतॆगळू प्रीतरागुत्तारॆ. [^bmr_12_109_109_5]
+
+[^bmr_12_109_109_5]: इदर नंतर ई ऒंदु अधिक श्लोकार्धविदॆ: पूज्यमानेषु गुरुषु तस्मात् पूज्यतमो गुरुः।।   (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -733,6 +863,13 @@ If preceptors are worshipped, the very Rishis, and the gods, together with the P
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदो व्यवहारदल्लि तॊडगि गुरुवन्नु मरॆयबारदु. गुरुवु हेगो हागॆ तंदॆ-तायंदिरू कूड. [^bmr_12_109_109_6]
+
+[^bmr_12_109_109_6]: केनचिन्न च (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केनचिन्न च वृत्तेन ह्यवज्ञेयो गुरुर्भवेत्।  
@@ -756,6 +893,11 @@ If preceptors are worshipped, the very Rishis, and the gods, together with the P
 <details><summary>Ganguli</summary>
 
 Neither the mother nor the father deserves such regard as the preceptor. The father, the mother, and the preceptor, should never be insulted. No act of theirs should be found fault with. The gods and the great Rishis are pleased with him that behaves with reverence towards his preceptors.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु अपमानक्कॆ अर्हरल्ल. अवरन्नु दूषिसबारदु. गुरुत्रयरिगॆ माडिद सत्कारवु तमगे माडिद सत्कारवॆंदु देवतॆगळु ऋषिगळु तिळियुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -783,6 +925,11 @@ Neither the mother nor the father deserves such regard as the preceptor. The fat
 <details><summary>Ganguli</summary>
 
 They that injure in thought and deed their preceptors, or fathers, or mothers, incur the sin of killing a foetus. There is no sinner in the world equal to them. That son of the sire's loins and the mother's womb, who, being brought up by them and when he comes to age, does not support them in his turn, incurs the sin of killing a foetus.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उपाध्याय, तंदॆ मत्तु तायिगॆ मनसा अथवा कर्मदिंद यारु द्रोहवन्नॆसगुत्तारो अवरिगॆ भ्रूणहत्यॆगिंतलू हॆच्चिन पापवु तगलुत्तदॆ. अवरिगिंत हॆच्चिन पापियु ई लोकदल्लि बेरॆ यारू इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -842,6 +989,15 @@ They that injure in thought and deed their preceptors, or fathers, or mothers, i
 There is no sinner in the world like unto him. We have never heard that these four, viz., he who injures a friend, he who is ungrateful, he who slays a woman, and he who slays a preceptor, ever succeed in cleansing themselves. I have now told thee generally all that a person should do in this world. Besides those duties that I have indicated, there is nothing productive of greater felicity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मित्रद्रोही, कृतघ्न, स्त्रीहंतक मत्तु चाडिकोर ई नाल्वरिगॆ प्रायश्चित्तवे इल्लवॆंदु नावु केळिद्देवॆ. [^bmr_12_109_109_7] [^bmr_12_109_109_8]
+
+[^bmr_12_109_109_7]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: भृतो वृद्धो यो न बिभर्ति पुत्रः स्वयोनिजः पितरं मातरं च।   तद्वै पापं भ्रूणहत्याविशिष्टं तस्मान्नान्यः पापकृदस्ति लोके।।   (गीता प्रॆस्).
+
+[^bmr_12_109_109_8]: गुरुघातिनः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मित्रद्रुहः कृतघ्नस्य स्त्रीघ्नस्य गुरुघातिनः।  
@@ -869,6 +1025,13 @@ There is no sinner in the world like unto him. We have never heard that these fo
 Thinking of all duties, I have told thee their essence.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लि पुरुषनिगॆ यावुदु कर्तव्यवॆनिसिदॆयो अवॆल्लवन्नू हेळलागिदॆ. गुरुत्रयर शुश्रूषॆयु ऎल्लकर्त्यव्यगळिगिंतलू श्रेष्ठवादुदु. इदक्किंतलू मिगिलादुदु बेरॆ यावुदू इल्ल. ऎल्ल धर्मगळन्नू अनुसरिसिये इदन्नु हेळलागिदॆ.” [^bmr_12_109_109_9]
+
+[^bmr_12_109_109_9]: एतत्सर्वमनिर्देशेनैवमुक्तं।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत्सर्वमनिर्देशेनैवमुक्तं  
@@ -880,6 +1043,11 @@ Thinking of all duties, I have told thee their essence.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ये सारी बातें जो इस जगत्‌में पुरुषके द्वारा पालनीय हैं, यहाँ विस्तारके साथ बतायी गयी हैं। यही कल्याणकारी मार्ग है। इससे बढ़कर दूसरा कोई कर्तव्य नहीं है। सम्पूर्ण धर्मोंका अनुसरण करके यहाँ सबका सार बताया गया है॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि शांति पर्वदल्लि राजधर्म पर्वदल्लि मातृपितृगुरुमहात्म्यॆ ऎन्नुव नूराऒंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

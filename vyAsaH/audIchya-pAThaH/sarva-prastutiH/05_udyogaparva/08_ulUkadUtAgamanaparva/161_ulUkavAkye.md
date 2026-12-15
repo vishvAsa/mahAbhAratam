@@ -14,6 +14,11 @@ title_full = "161 पाण्डवोंके शिविरमें पह
 
 पाण्डवोंके शिविरमें पहुँचकर उलूकका भरी सभामें दुर्योधनका संदेश सुनाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+उलूकनु युधिष्ठिरनिगू (1-21), अर्जुननिगू (22-41) दुर्योधनन संदेशवन्नु हेळुवुदु.
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "161 पाण्डवोंके शिविरमें पह
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Having reached the Pandava camp, the gambler's son (Uluka) presented himself before the Pandavas, and addressing Yudhishthira said, 'Thou art fully conversant with what envoys say!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “पांडवर सेनानिवेशनवन्नु तलुपि कैतव्यनु पांडव युधिष्ठिरनन्नु भेटिमाडि हीगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ It behoveth thee not, therefore, to be angry with me if I repeat those words onl
 "Uluka said, 'Even this is what the high-souled king Duryodhana hath in the presence of all the Kuru heroes, said unto thee!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“दूतवाक्यवन्नु हेगॆ हेळबेकॆंदु ननगॆ तिळिदिल्ल. दुर्योधनन संदेशवन्नु हेळुत्तेनॆ. केळि क्रोधितनागबारदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिज्ञो दूतवाक्यानां यथोक्तं ब्रुवतो मम।  
@@ -99,6 +114,11 @@ It behoveth thee not, therefore, to be angry with me if I repeat those words onl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “उलूक! नीनु भयपडबेकागिल्ल. अ लुब्धनू दूरदृष्टियिल्लदवनू आद धार्तराष्ट्रन मतवेनॆन्नुवुदन्नु भयपट्टुकॊळ्ळदे हेळु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उलूक न भयं तेऽस्ति ब्रूहि त्वं विगतज्वरः।  
@@ -120,6 +140,11 @@ _युधिष्ठिरने कहा—_ उलूक! तुम्ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “आग महात्म पांडवर, सृंजयर मत्तु यशस्वि कृष्ण ई ऎल्ल द्युतिमतर मध्यॆ, पुत्ररॊंदिगिद्द द्रुपद मत्तु विराटर सन्निधियल्लि, ऎल्ल भूमिपर मध्यॆ अवनु ई मातन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +176,11 @@ _(संजय कहते_  हैं—) तब वहाँ बैठे ह
 <details><summary>Ganguli</summary>
 
 Listen to those words, O Yudhishthira! Thou wert defeated at dice, and Krishna was brought into the assembly!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“राज महामनस्वि धार्तराष्ट्रनु कुरुवीररु केळिसिकॊळ्ळुवंतॆ निनगॆ इदन्नु हेळिद्दानॆ. नराधिप! केळु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -185,6 +215,11 @@ _उलूक बोला—_ महाराज युधिष्ठिर! �
 At this, a person who regardeth himself a man would be justified in giving way to wrath! For twelve years wert thou banished from home into the woods!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“द्यूतदल्लि नीनु सोतॆ. सभॆगॆ कृष्णॆयन्नु तरलायितु. इष्टे मनुष्यनु, पुरुष मानिनियु सिट्टागुवंतॆ माडलु शक्य.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पराजितोऽसि द्यूतेन कृष्णा चानायिता सभाम्।  
@@ -208,6 +243,11 @@ At this, a person who regardeth himself a man would be justified in giving way t
 <details><summary>Ganguli</summary>
 
 For one whole year didst thou live in Virata's service. Remembering the reason there is for wrath, thy exile, and the persecution of Krishna, be a man, O son of Pandu!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हन्नॆरडु वर्षगळु हॊरगट्टल्पट्टु वनदल्लि वासिसिदिरि. ऒंदु वर्षवन्नु विराटन दासरागिद्दुकॊंडु कळॆदिरि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -235,6 +275,11 @@ For one whole year didst thou live in Virata's service. Remembering the reason t
 Though weak, Bhima yet, O Pandava, made a vow!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! क्रूरवाद राज्यहरण, वनवास, मत्तु द्रौपदिय परिक्लेशगळन्नु स्मरिसिकॊंडु पुरुषरागिरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमर्षं राज्यहरणं वनवासं च पाण्डव।  
@@ -258,6 +303,11 @@ Though weak, Bhima yet, O Pandava, made a vow!
 <details><summary>Ganguli</summary>
 
 Let him, if able, drink the blood of Dussasana! Thy weapons have been properly worshipped and their presiding deities have been invoked!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अशक्ततॆयिंद शपिसिद पांडव भीमसेननु साध्यवादरॆ दुःशासनन रक्तवन्नु कुडियलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -288,6 +338,11 @@ Let him, if able, drink the blood of Dussasana! Thy weapons have been properly w
 <details><summary>Ganguli</summary>
 
 The field of Kurukshetra also is without mire. The roads are even. Thy steeds are well-fed. Engage in battle, therefore, on the morrow, with Kesava as thy ally! Without having yet approached Bhishma in battle, why dost thou indulge in boasts?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आयुधगळु सिद्धवागिवॆ, कुरुक्षेत्रवु अकर्दमवागिदॆ. रस्तॆगळु समनागिवॆ, योधरू-कुदुरॆगळू सिद्धवागिवॆ. केशवनन्नॊडगूडि युद्धमाडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -321,6 +376,11 @@ The field of Kurukshetra also is without mire. The roads are even. Thy steeds ar
 Like a fool that boasteth of his intention to ascend the mountains of Gandhamadana, thou, O son of Kunti, art indulging in a vain boast.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि बीष्मनन्नु इन्नू ऎदुरागदे, गंधमादन पर्वतवन्नु एरबल्लॆ ऎंदु हेळिकॊळ्ळुव मंदनंतॆ एकॆ कॊच्चिकॊळ्ळुत्तिद्दीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असमागम्य भीष्मेण संयुगे किं विकत्थसे।  
@@ -352,6 +412,11 @@ Like a fool that boasteth of his intention to ascend the mountains of Gandhamada
 <details><summary>Ganguli</summary>
 
 Without having vanquished in battle the Suta's son (Karna) who is invincible, and Salya, that foremost of mighty persons, and that first of all warriors and equal unto Sachi's lord himself in combat, why, O son of Pritha, dost thou wish for sovereignty?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! युद्धदल्लि शचीपतिय समनागिरुव श्रेष्ठ द्रोणनॊंदिगॆ युद्धमाडि संयुगदल्लि गॆल्लदे हेगॆ ताने राज्यवन्नु बयसुत्तीयॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -390,6 +455,13 @@ Without having vanquished in battle the Suta's son (Karna) who is invincible, an
 A preceptor in both the Vedas and the bow, he hath reached the end of both these branches of learning. Thou desirest in vain, O son of Pritha, to vanquish that leader of troops, the illustrious Drona, who fightest in the van, is incapable of being agitated, and whose strength knows no diminution. Never have we heard that the mountains of Sumeru have been crushed by the wind!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्म मत्तु धनुर्विद्यॆ इवॆरडर कॊनॆयन्नू आचार्यनु तलुपिद्दानॆ. युद्धदल्लि अवनु गॆल्ललसाध्यनु, अक्षोभ्यनु, अनीकधरनु मत्तु अच्युतनु.
+
+पार्थ! अंथह द्रोणनन्नु युद्धदल्लि गॆल्लुत्तेनॆ ऎन्नुव ऒण मोहवन्नु हॊंदिरुवॆयल्ल अदागुवुदु सुळ्ळु. गाळियिंद मेरुपर्वतवु पुडियायितॆंदु नावु केळिल्लवल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मे धनुषि चाचार्यं वेदयोरन्तगं द्वयोः।  
@@ -417,6 +489,11 @@ A preceptor in both the Vedas and the bow, he hath reached the end of both these
 But the wind will bear away Sumeru, heaven itself will fall down on the earth, the very Yugas will be reversed if what thou hast said unto me really taketh place!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ नीनु हेळुवुदु सत्यवादरॆ गाळियू मेरुवन्नु हारिसिद्दीतु, आकाशवु भूमिय मेलॆ बिद्दीतु, युगवु बदलादीतु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिलो वा वहेन्मेरुं द्यौर्वापि निपतेन्महीम्।  
@@ -437,6 +514,11 @@ But the wind will bear away Sumeru, heaven itself will fall down on the earth, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ अस्त्रधारी अरिमर्दननन्नु ऎदुरिसि जीविताकांक्षियाद यारु तानॆ, आनॆयिरलि, कुदुरॆयागिरलि अथवा मनुष्यनागिरली पुनः ऒळ्ळॆयदागिद्दुकॊंडु मनॆगॆ हिंदिरुगुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 को ह्यस्ति जीविताकाङ्क्षी प्राप्येममरिमर्दनम्।  
@@ -456,6 +538,11 @@ But the wind will bear away Sumeru, heaven itself will fall down on the earth, t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भूमिय मेलॆ नडॆयुव यारुताने हेगॆ अवरिब्बरन्नू ऎदुरिसि दारुणवाद रणदिंद जीवंतनागि बिडुगडॆ हॊंदुत्तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -488,6 +575,13 @@ But the wind will bear away Sumeru, heaven itself will fall down on the earth, t
 Who is there fond of life, fighting from the back of an elephant or of a horse or from a car, that would return home (safe and sound), after having encountered that grinder of foes? What creature treading the earth with his feet, would escape with life from battle, having been attacked by Drona and Bhishma, or pierced with their terrible shafts? Like a frog within a well, why dost thou not realise the strength of this assembled host of monarchs, which resembleth the very celestial host, and which is protected by these kings like the gods protecting theirs in heaven, and which, swarming with the kings of the East, West, South, and North, with Kamvojas, Sakas, Khasas, Salwas, Matsyas, Kurus of the middle country, Mlechchhas, Pulindas, Dravidas, Andhras, and Kanchis, indeed, with many nations, all addressed for battle, is uncrossable like the swollen tide of Ganga? O fool of little understanding, how wilt thou fight with me while I am stationed in the midst of my elephant force?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बावियल्लिरुव कप्पॆयंतॆ एकॆ नीनु सेरिरुव राजर गुंपन्नु – दुराधर्षराद, देवसेनॆयंतॆ प्रकाशितराद, दिवियल्लि रक्षिसल्पट्टिरुव त्रिदशरंतिरुव नरेंद्ररन्नु अर्थमाडिकॊळ्ळुत्तिल्ल?
+
+पूर्वदिंद, पश्चिमदिंद, दक्षिणदिंद, उत्तरदिंद बंदिरुव कांबोजरु, शकरु, खशरु, शाल्वरु, मत्स्यरु, कुरुगळु, मध्यदेशदवरु, म्लेच्छरु, पुलिंदरु, द्रविडरु, आंद्ररु मत्तु कांचियवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं दर्दुरः कूपशयो यथेमां  
@@ -516,6 +610,11 @@ Who is there fond of life, fighting from the back of an elephant or of a horse o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि सॊक्कि बॆळॆयुव ई नाना जनौघवु वेगवागि हरियुव गंगॆयंतॆ दाटलसाध्यवादुदु. अल्पबुद्धे! मंद! आनॆगळ सेनॆगळ मध्य निंतिरुव नन्नन्नु हेगॆ होराडुत्तीयॆ?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानाजनौघं युधि सम्प्रवृद्धं  
@@ -541,6 +640,11 @@ Who is there fond of life, fighting from the back of an elephant or of a horse o
 <details><summary>Ganguli</summary>
 
 'Having said these words unto king Yudhishthira, the son of Dharma, Uluka, turning his face then towards Jishnu, said unto him these words, 'Fight without bragging, O Arjuna!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राज धर्मपुत्र युधिष्ठिरनिगॆ हीगॆ हेळि उलूकनु पुनः जिष्णुविन कडॆ तिरुगि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -569,6 +673,11 @@ Who is there fond of life, fighting from the back of an elephant or of a horse o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+““अर्जुन! कॊच्चिकॊळ्ळदॆये युद्धमाडु! अष्टेकॆ कॊच्चिकॊळ्ळुत्तिद्दीयॆ? उपायदिंद सिद्धि दॊरॆयुत्तदॆये हॊरतु कॊच्चिकॊळ्ळुवुदरिंद सिद्धियु दॊरॆयुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकत्थमानो युध्यस्व कत्थसेऽर्जुन किं बहु।  
@@ -592,6 +701,11 @@ Who is there fond of life, fighting from the back of an elephant or of a horse o
 <details><summary>Ganguli</summary>
 
 Why dost thou brag so much? Success resulteth from the application of method. A battle is never won by bragging. If acts in this world, O Dhananjaya, succeeded in consequence only of boasts, then all men would have succeeded in their objects, for who is there that is not competent to brag?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनंजय! जंब कॊच्चिकॊळ्ळुवुदरिंदले लोकदल्लि कर्मगळु फलवन्नु कॊडुत्तवॆयंतागिद्दरॆ ऎल्लरू बहुवागि कॊच्चिकॊळ्ळुव कॆट्ट दारियल्लि होगि यशस्विगळागुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -621,6 +735,11 @@ Why dost thou brag so much? Success resulteth from the application of method. A 
 I know that thou hast Vasudeva for thy ally.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निनगॆ वासुदेवन सहायविदॆयॆंदु बल्लॆ. निन्न गांडीववु आरु अडि उद्दविदॆयॆंदु बल्लॆ. निन्न सदृशनाद योद्धनु इल्ल ऎन्नुवुदन्नू बल्लॆ. आदरू निन्न राज्यवन्नु निनगॆ अरिविद्दंतॆये अपहरिसिकॊंडिद्देनॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानामि ते वासुदेवं सहायं  
@@ -642,6 +761,11 @@ I know that thou hast Vasudeva for thy ally.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+केवल पर्यायधर्मदिंद जीविगळु सिद्धियन्नु पडॆयुवुदिल्ल. धातारने भूतगळ मनस्सन्नु दासनन्नागि अथवा ऒडॆयनन्नागि माडुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -666,6 +790,11 @@ I know that thou hast Vasudeva for thy ally.
 <details><summary>Ganguli</summary>
 
 I know that thy Gandiva is full six cubits long. I know that there is no warrior equal to thee. Knowing all this, I retain thy kingdom yet!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई हदिमूरु वर्षगळु नीनु अळुत्तिरुवाग नानु राज्यवन्नु भोगिसिदॆ. बांधवरॊंदिगॆ निन्नन्नु संहरिसि नानु मुंदॆयू कूड प्रशासन माडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -693,6 +822,11 @@ I know that thy Gandiva is full six cubits long. I know that there is no warrior
 A man never winneth success in consequence of the attribute of lineage. It is the Supreme Ordainer alone who by his fiat maketh (things hostile) friendly and subservient. For these thirteen years have I enjoyed sovereignty, while ye were weeping! I shall continue to rule in the same way, slaying thee with thy kinsmen! Where was thy Gandiva then when thou wert made a slave won at dice? Where, O Falguni, was Bhimasena's might then?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+फल्गुन! पणदल्लि गॆद्दु निन्नन्नु दासनन्नागि माडिदाग निन्न गांडीववु ऎल्लित्तु? आग भीमसेनन बलवादरू ऎल्लित्तु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्व तदा गाण्डिवं तेऽभूद् यत् त्वं दास पणैर्जितः।  
@@ -718,6 +852,11 @@ A man never winneth success in consequence of the attribute of lineage. It is th
 Your deliverance then came neither from Bhimasena armed with mace, nor from you armed with Gandiva, but from faultless Krishna. It was she, the daughter of Prishata's house, that delivered you all, sunk in slavery, engaged in occupations worthy only of the low, and working as servitors! I characterised ye as sesame seeds without kernel. That is very true, for, did not Partha bear a braid while living in Virata's city? In the cooking apartments of Virata, Bhimasena was fatigued with doing the work of a cook.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग निमगॆ मोक्षवु भीमसेनन गदॆयिंदागली पार्थन गांडीवदिंदागली दॊरॆयलिल्ल. अनिंदितॆ कृष्णॆयिंदायितु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सगदाद्‌ भीमसेनाद् वा पार्थाद् वापि सगाण्डिवात्।  
@@ -737,6 +876,11 @@ Your deliverance then came neither from Bhimasena armed with mace, nor from you 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ भामिनियु दास्यकर्मगळल्लि व्यवस्थितरागिद्द, अमानुषरागिद्द निम्म दासत्ववन्नु कॊनॆगॊळिसि बिडिसिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -761,6 +905,11 @@ Your deliverance then came neither from Bhimasena armed with mace, nor from you 
 <details><summary>Ganguli</summary>
 
 Even this, O son of Kunti, is (evidence of) thy manliness!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग नानु निम्मन्नु षंडतिलक्कॆ होलिसि मातनाडिद्दॆ. अदरंतॆये पार्थनु विराटनगरदल्लि जडॆयन्नु कट्टलिल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -788,6 +937,11 @@ Even this, O son of Kunti, is (evidence of) thy manliness!
 Flying from an encounter with braids and waist-bands thyself binding thy hair into a braid, thou wert employed in teaching the girls to dance!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विराटन अडुगॆमनॆयल्लि अडुगॆ माडुत्त भीमसेननु सोतुहोगिद्द. कौंतेय! इदू कूड निन्न पौरुषवन्नु ऎत्ति तोरिसुत्तदॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूदकर्मणि च श्रान्तं विराटस्य महानसे।  
@@ -811,6 +965,11 @@ Flying from an encounter with braids and waist-bands thyself binding thy hair in
 <details><summary>Ganguli</summary>
 
 It is thus that Kshatriyas always inflict punishment on a Kshatriya!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+होराटदल्लि जडॆयन्नु कट्टि, सॊंटबंदियन्नु कट्टि, पलायन माडिद्दॆयल्ल! इदे क्षत्रियरु क्षत्रियरिगॆ सदा नीडुव दंड!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -838,6 +997,11 @@ It is thus that Kshatriyas always inflict punishment on a Kshatriya!
 From fear of Vasudeva, or from fear of thyself, O Falguni, I will not give up the kingdom. Fight, with Kesava as thy ally!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवन भयदिंदागली फल्गुन! निन्न भयदिंदागली नानु राज्यवन्नु हिंदिरुगिसुवुदिल्ल. केशवनॊंदिगॆ युद्ध माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न भयाद् वासुदेवस्य न चापि तव फाल्गुन।  
@@ -861,6 +1025,11 @@ From fear of Vasudeva, or from fear of thyself, O Falguni, I will not give up th
 <details><summary>Ganguli</summary>
 
 Neither deception, nor conjuror's tricks, nor jugglery can terrify an armed man ready for fight. On the other hand, all this provokes only his wrath!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मायॆयागली, इंद्रजालवागली अथवा कुहकवागली शस्त्रवन्नु हिडिदु युद्धमाडुववनन्नु बॆदरिसलारदु. अदु अवन कोपवन्नु मात्र हॆच्चिसबल्लदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -888,6 +1057,11 @@ Neither deception, nor conjuror's tricks, nor jugglery can terrify an armed man 
 A thousand Vasudevas, a hundred Falgunis, approaching me whose aim and weapons never go for nothing, will fly away in all directions, Encounter Bhishma in combat, or pierce the hills with thy head, or cross with the aid of thy two arms the vast and deep main!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहस्र वासुदेवरागली नूरु फल्गुनिगळागली नन्न रभसक्कॆ सिलुकि दिक्कु दिक्कुगळल्लि हारि होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवसहस्रं वा फाल्गुनानां शतानि वा।  
@@ -907,6 +1081,11 @@ A thousand Vasudevas, a hundred Falgunis, approaching me whose aim and weapons n
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युद्ददल्लि भीष्मनन्नु ऎदुरिसु. तलॆकुट्टि गिरियन्नु ऒडॆ. ऎरडु बाहुगळिंद महा आळवाद पुरुषर सागरवन्नु दाटलु प्रयत्निसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -931,6 +1110,11 @@ A thousand Vasudevas, a hundred Falgunis, approaching me whose aim and weapons n
 <details><summary>Ganguli</summary>
 
 As regards my army, it is a veritable ocean with Saradwat's son as its large fish; Vivingsati, its smaller fish; Vrihadvala its waves; Somadatta's son its whale; Bhishma its mighty force; Drona its unconquerable alligator; Karna and Salya, its fishes and whirlpools; Kamvoja its equine head vomiting fire, Jayadratha its (submarine) rock, Purumitra its depth, Durmarshana its waters, and Sakuni its shores!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शारद्वतनु अदर दॊड्ड मीनु. विविंशतियु सण्ण मीनुगळ संकुल. बृहद्बलनु अलॆगळु. मत्तु सौमदत्तियु तिमिंगिल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -986,6 +1170,11 @@ When having plunged into this swelling ocean with its inexhaustible waves of wea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दुःशासननु भिरुगाळि. शल्यनु मीनु. चित्रायुधगळ सुषेणनु नाग. जयद्रथनु गिरि. पुरुमित्रनु गाध. दुर्मर्षणनु नीरु. शकुनियु प्रपात.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनौघं शलशल्यमत्स्यं  
@@ -1009,6 +1198,11 @@ When having plunged into this swelling ocean with its inexhaustible waves of wea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अक्षय शस्त्रगळ भिरुगाळियिंद मेलेळुव ई समुद्रदल्लि नीनु बीळलु आयासगॊंडु चेतनवन्नु कळॆदुकॊळ्ळुत्तीयॆ. सर्व बांधवरन्नू कळॆदुकॊंडु नीनु आग परिताप पडुत्तीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1039,6 +1233,11 @@ When having plunged into this swelling ocean with its inexhaustible waves of wea
 Then will thy heart turn away, O Partha, from the thought of ruling the earth like the heart of a person of impure deeds turning away from (hope of) heaven. Indeed, for thee to win a kingdom to rule is as impossible as for one not possessed of ascetic merit to obtain heaven!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अशुचिय मनस्सु त्रिदिवदिंद हेगॆ हिंदॆसरियुत्तदॆयो हागॆ निन्न मनस्सु भूमियन्नु आळबेकॆन्नुवुदरिंद हिंदॆ सरियुत्तदॆ. तपस्वियल्लदवनिगॆ स्वर्गवु हेगो हागॆ राज्य प्रशासनॆयु निनगॆ दुर्लभवागुत्तदॆ.”””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदा मनस्ते त्रिदिवादिवाशुचे-  
@@ -1050,6 +1249,11 @@ Then will thy heart turn away, O Partha, from the thought of ruling the earth li
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘पार्थ! जैसे अपवित्र मनुष्यका मन स्वर्गकी ओरसे निवृत्त हो जाता है, क्योंकि उसके लिये स्वर्गकी प्राप्ति असम्भव है, उसी प्रकार तुम्हारा मन भी उस समय इस पृथ्वीके राज्य-शासनसे निराश होकर निवृत्त हो जायगा। अर्जुन! शान्त होकर बैठ जाओ। राज्य तुम्हारे लिये अत्यन्त दुर्लभ है। जिसने तपस्या नहीं की है, वह जैसे स्वर्ग पाना चाहे, उसी प्रकार तुमने भी राज्यकी अभिलाषा की है’॥४३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि उलूकदूतागमन पर्वदल्लि उलूकवाक्यदल्लि नूराऐवत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

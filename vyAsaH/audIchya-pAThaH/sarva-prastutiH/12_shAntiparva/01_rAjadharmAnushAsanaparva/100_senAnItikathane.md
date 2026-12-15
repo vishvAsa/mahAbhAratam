@@ -15,6 +15,11 @@ title_full = "100 सैन्यसंचालनकी रीति-नीत
 
 सैन्यसंचालनकी रीति-नीतिका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सेनानीतिवर्णनॆ (1-47).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -29,6 +34,11 @@ title_full = "100 सैन्यसंचालनकी रीति-नीत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भरतर्षभ! पितामह! जयार्थिगळु हेगॆ युद्धदर्मवन्नु स्वल्पमात्रवे उल्लंघिसि तम्म सेनॆयन्नु मुंदॊय्युत्तारॆ ऎन्नुवुदन्नु हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -67,6 +77,11 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 "Bhishma said: 'Some say that righteousness is made stable by truth; some, by reasoning: so me, by good behaviour; and some, by the application of means and contrivances. I shall presently tell thee what the means and contrivances, productive of immediate fruit, are. Robbers, transgressing all wholesome bounds, very often become destroyers of property and religious merit. For resisting and restraining them. I shall tell thee what the contrivances are, as indicated in the scriptures. Listen to me as I speak of those means for the success of all acts. Both kinds of wisdom, straight and crooked, should be within call of the king. Though acquainted with it, he should not, however, apply that wisdom which is crooked (for injuring others). He may use it for resisting the dangers that may overtake him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “क्षत्रिय धर्मवु सत्यद मेलॆये प्रतिष्ठितवागिरुवुदॆंदु कॆलवरु हेळिदरॆ युक्तिय मेलॆ अदु प्रतिष्ठितवागिरुवुदॆंदु इन्नु कॆलवरु हेळुत्तारॆ. कॆलवरु साधु आचारगळिंद धर्मद परिपालनॆयागुत्तदॆ ऎंदरॆ इन्नु कॆलवरु साम-दानादि उपायगळिंद धर्मद परिपालनॆयागुत्तदॆ ऎन्नुत्तारॆ. ईग नानु अर्थ-धर्मगळ सिद्धिगॆ साधकवाद उपाय धर्मद कुरितु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्येन हि स्थितो धर्म उपपत्त्या तथा परे।  
@@ -93,6 +108,11 @@ _भीष्मजीने कहा—_ राजन्! किन्ही�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मर्यादॆगळन्नु मीरिद दस्युगळु शत्रुगळादाग अवर प्रतिघातार्थवागि इरुव शास्त्रोक्त उपायगळन्नु हेळुत्तेनॆ. कार्यगळ संप्रसिद्धिगागि इरुव आ उपायगळ कुरितु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -130,6 +150,11 @@ Enemies frequently injure a king by producing disunion (among his ministers or t
 The soldiers should be inspired with courage and resolution.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! राजनादवनु ऎरडु प्रकारद बुद्धिगळन्नु – सरळ मत्तु वक्र –तिळिदिरबेकु. तानागिये वक्रबुद्धियन्नु बळसबारदु. आदरॆ इतररु वक्रबुद्धियन्नु बळसिदाग तानू अदन्ने बळसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभे प्रज्ञे वेदितव्ये ऋज्वी वक्रा च भारत।  
@@ -160,6 +185,11 @@ The soldiers should be inspired with courage and resolution.
 It is proper to set the troops in motion in the month of Chaitra or Agrahayana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+साधारणवागि मित्ररल्लदवरे भेदोपायगळिंद राजनन्नु वंचिसुत्तिरुत्तारॆ. अवर वंचनॆयन्नु तिळिदुकॊंडु राजनु अमित्ररन्नु नाशगॊळिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमित्रा एव राजानं भेदेनोपचरन्त्युत।  
@@ -188,6 +218,11 @@ It is proper to set the troops in motion in the month of Chaitra or Agrahayana.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आनॆगळन्नु रक्षिसलु ऎत्तु मत्तु हॆब्बावुगळ चर्मगळ कवचगळन्नु अवक्कॆ हॊदिसबेकु. शल्य, कंटक, लोह, कवच, चामर, बिळियाद मत्तु हॊंबण्णद शस्त्रगळु, कॆंपुबण्णद मत्तु हळदी बण्णद कवचगळु, नाना वर्णद पताकॆगळु मत्तु ध्वजगळु, ऋष्टिगळु, तोमरगळु, निशित खड्गगळु, गंडुगॊडलिगळु, फलकगळु मत्तु गुराणिगळु इवॆल्लवन्नू राजनु अपार संख्यॆगळल्लि संग्रहिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -233,6 +268,11 @@ It is proper to set the troops in motion in the month of Chaitra or Agrahayana.
 The crops ripen about that time and water also does not become scarce.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शस्त्रगळु सिद्धवागिद्दरॆ, योधरॆल्लरू शत्रुगळ मेलॆ बीळुव दृढनिश्चय माडिद्दरॆ, चैत्र अथवा मार्गशीर्ष्य मासगळल्लि सेनाप्रस्थानवु प्रशस्तवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिनीतानि शस्त्राणि योधाश्च कृतनिश्चयाः।  
@@ -258,6 +298,11 @@ The crops ripen about that time and water also does not become scarce.
 That time of the year, O Bharata, is neither very cold nor very hot.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवियु बॆळॆद ससिगळिंद तुंबिरुव, बॆळॆयु कटाविगॆ बंदिरुव, जलसमृद्धियिरुव, मत्तु अतियाद शीत-उष्णगळिल्लदिरुव आ कालवु युद्धक्कॆ प्रशस्तवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पक्वसस्या हि पृथिवी भवत्यम्बुमती तदा।  
@@ -277,6 +322,11 @@ That time of the year, O Bharata, is neither very cold nor very hot.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद आ तिंगळुगळल्लि शत्रुविनॊडनॆ युद्धवन्नु प्रारंभिसबेकु. अथवा शत्रुवु तॊंदरॆयल्लिद्दागलू युद्धवन्नु प्रारंभिसबहुदु. शत्रुगळॊडनॆ होराडलु सेनॆगळु हॊरडुवुदक्कॆ इवे प्रशस्त योगगळॆंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -298,6 +348,11 @@ That time of the year, O Bharata, is neither very cold nor very hot.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धक्कॆ हॊरडुव मार्गवु नीरु-हुल्लुगळिंद कूडिद्दु समतलवागिरबेकु. कुशल वनगोचररु मत्तु चाररु आ मार्गद कुंदु कॊरतॆगळन्नु चॆन्नागि तिळिदुकॊंडिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जलवांस्तृणवान् मार्गः समो गम्यः प्रशस्यते।  
@@ -318,6 +373,11 @@ That time of the year, O Bharata, is neither very cold nor very hot.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मृगगणगळंतॆ अरण्यगळल्लि आ सेनॆगळु होगलु साध्यवागुवुदिल्ल. आदुदरिंद जयार्थियादवनु सेनॆगळल्लि गुप्तचाररन्नु नियमिसिकॊंडिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्यरण्येन शक्येत गन्तुं मृगगणैरिव।  
@@ -337,6 +397,13 @@ That time of the year, O Bharata, is neither very cold nor very hot.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मार्गदल्लि सेनॆगळु तंगलु ऎत्तर प्रदेशद दुर्गवन्नु आरिसिकॊळ्ळबेकु. सुत्तलू बयलु प्रदेशविरबेकु. नीरिन सौलभ्यविरबेकु. मेलॆ हरिदु बरुत्तिरुव शत्रुगळन्नु ऎदुरिसुवंतिरबेकु. [^bmr_12_101_101_1]
+
+[^bmr_12_101_101_1]: भारत दर्शनदल्लि इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: अग्रतः पुरुषानीकं शक्तं चापि कुलोद्भवम्।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +426,13 @@ That time of the year, O Bharata, is neither very cold nor very hot.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आकाशवे चावणियागिरुव मैदानक्किंतलू अरण्यद समीपदल्लि तंगुवुदु उत्तमवॆंदु अनेक गुणयुक्तराद युद्धकुशल जनरु हेळुत्तारॆ. [^bmr_12_101_101_2]
+
+[^bmr_12_101_101_2]: भारत दर्शनदल्लि इदर नंतर ई ऒंदु श्लोकार्धविदॆ: उपन्यासो भवेत्तत्र बलानां नातिदूरतः।।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -397,6 +471,13 @@ Troops should, therefore, be moved at that time. If the enemy, however, be overt
 The camp should be pitched for the troops not far from such a wood. Pitching the camp at such a place, planting the foot-soldiers in a position of safety, and collision with the foe as soon as he comes, are the means for warding off danger and distress. Keeping the constellation called Ursa Major behind them, the troops should fight taking up their stand like hills.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरण्यद समीपदल्लि बिडारमाडुवुदु, पदातिगळन्नु अडगिसिट्टिरुवुदु, निगूढवागिद्दुकॊंडे शत्रुगळ मेलॆ हल्लॆमाडुवुदु इवु आपत्कालदल्लि आश्रयिसबेकाद विधानगळु. [^bmr_12_101_101_3]
+
+[^bmr_12_101_101_3]: उपन्यासावतरणं (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपन्यासावतरणं पदातीनां च गूहनम्।  
@@ -427,6 +508,11 @@ The camp should be pitched for the troops not far from such a wood. Pitching the
 By this means, one may vanquish even foes that are irresistible.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सप्तर्षिमंडलवन्नु हिंदक्कॆ बिट्टुकॊंडु पर्वतगळंतॆ अचलवागि निंतु युद्धमाडबेकु. राजन्! ई विधानदिंद दुर्जयरन्नू जयिसबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्तर्षीन् पृष्ठतः कृत्वा युध्येयुरचला इव।  
@@ -450,6 +536,11 @@ By this means, one may vanquish even foes that are irresistible.
 <details><summary>Ganguli</summary>
 
 The troops should be placed in such a position that the wind, the sun, and the planet Sukra should blow and shine from behind them. As means for ensuing victory the wind is superior to the Sun, and the Sun is superior to Sukra, O Yudhishthira.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! याव सैन्यद हिंदिनिंद वायुवु बीसुत्तिरुत्तदॆयो, मत्तु याव सेनॆय हिंदॆ सूर्य-शक्ररु प्रकाशवागिरुवरो आ पक्षक्के विजयवुंटागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -477,6 +568,11 @@ The troops should be placed in such a position that the wind, the sun, and the p
 Men conversant with war approve of a region that is not miry, not watery, not uneven, and not abounding with bricks and stone, as well-fitted for the operations of cavalry.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆसरिल्लदिरुव, हळ्ळगळिल्लदिरुव, मण्णु हॆंटॆगळिल्लदिरुव समप्रदेशवु कुदुरॆगळन्नु तंगिसलु प्रशस्तवादुदु ऎंदु युद्धकुशल जनरु प्रशंसिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकर्दमामनुदकाममर्यादामलोष्टकाम् ।  
@@ -502,6 +598,13 @@ Men conversant with war approve of a region that is not miry, not watery, not un
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+समनाद बयलु प्रदेशवु रथगळन्नु निल्लिसलु प्रशस्तवादुदु. कुरुचलु गिडगळिरुव, विशेषवागि हुल्लु बॆळॆदिरुव मत्तु नीरिनिंद कूडिरुव स्थळवु गजयोधिगळु इळिदुकॊळ्ळलु अनुकूल स्थळवागिदॆ. [^bmr_12_101_101_4]
+
+[^bmr_12_101_101_4]: अपंका गर्तरहिता रथभूमिः प्रशस्यते। (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपङ्का गर्तरहिता रथभूमिः प्रशस्यते।  
@@ -525,6 +628,13 @@ Men conversant with war approve of a region that is not miry, not watery, not un
 <details><summary>Ganguli</summary>
 
 A field that is free from mire and holes is fitted for car-warriors. A region that is overgrown with bushes and large trees and that is under water is fitted for elephant-warriors. A region that has many inaccessible spots, that is overgrown with large trees and topes of cane bushes, as also a mountainous or woody tract, is well-fitted for the operations of infantry.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महा वृक्षगळिरुव बिदिरु-बॆत्तगळ मॆळॆगळिंद कूडिरुव अति दुर्गम पर्वत-उपवनगळु पदातिगळु तंगलु उत्तम स्थळगळु. [^bmr_12_101_101_5]
+
+[^bmr_12_101_101_5]: महाकक्षा (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -552,6 +662,11 @@ A field that is free from mire and holes is fitted for car-warriors. A region th
 An army, O Bharata, which has a large infantry force, is regarded very strong.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! पदातिगळु हॆच्चागिरुव सेनॆयु दृढवागिरुत्तदॆ. रथ-कुदुरॆगळु हॆच्चागिरुव सेनॆयु उत्तम दिनगळल्लि प्रशस्तवागिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पदातिबहुला सेना दृढा भवति भारत।  
@@ -576,6 +691,11 @@ An army, O Bharata, which has a large infantry force, is regarded very strong.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वर्षाकालदल्लि पदाति-आनॆगळ अधिक्यवु प्रशस्तवु. ई गुणगळन्नु देश-कालगळ दृष्टियिंद विचारिसि बळसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -610,6 +730,11 @@ An army in which cars and horsemen predominate is regarded to be very effective 
 in which footsoldiers and elephants predominate becomes effective in the rainy season.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु आलोचिसि श्रेष्ठ तिथि-नक्षत्रगळल्लि युद्धक्कॆ हॊरडुव मत्तु सेनॆयन्नु उत्तमवागि उपयोगिसिकॊळ्ळुव राजनु नित्यवू विजयवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं संचिन्त्य यो याति तिथिनक्षत्रपूजितः।  
@@ -636,6 +761,11 @@ in which footsoldiers and elephants predominate becomes effective in the rainy s
 <details><summary>Ganguli</summary>
 
 Having attended to these points (about the characters of the different kinds of forces and the manner of marching, quartering, and leading them), the king should turn his attention to the characteristics of place and time.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मलगिरुववरन्नू, बायारिकॆयिंद संकटपडुत्तिरुववरन्नू, बळलिरुववरन्नू, चदुरिहोगिरुववरन्नू संहरिसबारदु. शस्त्र-कवचगळन्नु बिच्चि प्रयाणिसुत्तिरुवाग, आत्तित्त तिरुगाडुत्तिरुवाग, जलपान-भोजनगळन्नु माडुत्तिरुवाग यारन्नू कॊल्लबारदु. हीगॆये बहळवागि गाबरिगॊंडिरुववरन्नू, हुच्चरागिरुववरन्नू, मत्त्यावुदो कॆलसदल्लि तॊडगिरुववरन्नु, गायगळिंद संतप्तरादवरन्नू, शिबिरद हॊरगॆ तिरुगाडुत्तिरुववरन्नू, शिबिरद कडॆगॆ ओडुत्तिरुववरन्नू संहरिसबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -673,6 +803,11 @@ Having attended to these points (about the characters of the different kinds of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पारंपरागतरागि इरुव द्वारपालकरन्नू सेवकरन्नू, समुदायाधिपतिगळन्नू संहरिसबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पारम्पर्यागते द्वारे ये केचिदनुवर्तिनः।  
@@ -697,6 +832,11 @@ Having attended to these points (about the characters of the different kinds of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुसेनॆयन्नु ऒडॆयुव मत्तु ऒडॆदुहोद स्व-सेनॆयन्नु ऒंदुगूडिसुवरु राजोपभोग्यवाद पान-भोजनादिगळिगॆ योग्यरागुत्तारॆ. अवरिगॆ द्विगुणित वेतनवन्नु कॊडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -729,6 +869,11 @@ Having attended to these points (about the characters of the different kinds of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हत्तु सैनिकरिगॆ नायकरन्नू मत्तु नूरु सैनिकरिगॆ अधिपतिगळन्नू नियोजिसबेकु. अवरल्ले शूरनू आलसनल्लदवनू आदवनन्नु सहस्राधिपतियन्नागि माडिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशाधिपतयः कार्याः शताधिपतयस्तथा ।  
@@ -748,6 +893,11 @@ Having attended to these points (about the characters of the different kinds of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर सेनाप्रमुखरन्नु सेरिसि अवरिंद ई शपथवन्नु माडिसिकॊळ्ळबेकु: “विजयक्कागि संग्रामदल्लि परस्पररन्नु संहरिसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -781,6 +931,13 @@ That king, who having attended to all these considerations, sets out under a pro
 Those amongst thy warriors that break the rank of foes, or rally thy retreating troops, should have their pay doubled and should be honoured by thee with food, drink, and seats equal to thy own.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हेडिगळागिरुववरु इल्लिंदले हिंदिरुगबेकु. युद्धदल्लि शत्रुपक्षद प्रमुखरन्नु कॊल्ललु यारु समर्थरो अवरु मात्र इल्लि निल्ललि.” [^bmr_12_101_101_6]
+
+[^bmr_12_101_101_6]: प्रवरं (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इहैव ते निवर्तन्तां ये च केचन भीरवः।  
@@ -800,6 +957,15 @@ Those amongst thy warriors that break the rank of foes, or rally thy retreating 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वीररु तम्मन्नू तम्म पक्षदवरन्नू रक्षिसि युद्धदल्लि शत्रुगळन्नु संहरिसुत्तारॆ. पलायनदल्लि द्रव्यनाश, वधॆ, अकीर्ति मत्तु अयशस्सु सेरिवॆ. [^bmr_12_101_101_7] [^bmr_12_101_101_8]
+
+[^bmr_12_101_101_7]: भारतदर्शनदल्लि इदक्कॆ मॊदलु ई श्लोकार्धविदॆ: न संनिपाते प्रदरं वधं वा कुर्युरीदृशाः।
+
+[^bmr_12_101_101_8]: पालयन् (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -851,6 +1017,13 @@ Those amongst such that are chiefs of ten soldiers should be made chiefs of a hu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषनु पलायन माडिदरॆ मनस्सिगॆ सुखवॆंबुदे इरुवुदिल्ल. जनरु मातनाडिकॊळ्ळुत्तारॆ. हल्लुगळन्नु मुरिसिकॊंडु आयुधगळन्नु कॆळगिट्टु रणवन्नु बिट्टु पलायनमाडुवरु यावागलू नम्म शत्रुगळ पक्षदल्लिरलि. [^bmr_12_101_101_9]
+
+[^bmr_12_101_101_9]: ई श्लोकार्धवु भारत दर्शनदल्लिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिध्वस्तोष्ठदन्तस्य न्यस्तसर्वायुधस्य च ।  
@@ -881,6 +1054,11 @@ Those amongst such that are chiefs of ten soldiers should be made chiefs of a hu
 That heedful hero again (amongst them) who is the chief of a hundred soldiers should be made the chief of a thousand.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पराङ्मुखरागुववरु मनुष्याधमरे सरि. अवरु सैन्य संख्यॆयन्नु हॆच्चिसलु मात्रवे इरुत्तारॆये विनः अवरिगॆ इहवू इल्ल परवू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनुष्यापसदा ह्येते ये भवन्ति पराङ्‌मुखाः।  
@@ -909,6 +1087,13 @@ That heedful hero again (amongst them) who is the chief of a hundred soldiers sh
 <details><summary>Ganguli</summary>
 
 Collecting together the principal warriors, they should be addressed, thus: 'Let us swear to conquer, and never to desert one another. Let those that are inspired with fear stay here. Let those also stay here that would cause their chiefs to be slain by themselves neglecting to act heroically in the press of battle. Let such men come as would never break away from battle or cause their own comrades to be slain. Protecting their own selves as also their comrades, they are certain to slay the enemy in fight. The consequence of flying away from battle are loss of wealth, death, infamy, and reproach.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पलायन माडुत्तिरुववरन्नु संतोषदिंद शत्रुगळु हिंबालिसुत्तारॆ. अय्या! विजयियादवरन्नु सुहृदरु वंदन-मंगलगळिंद पूजिसुत्तारॆ. [^bmr_12_101_101_10]
+
+[^bmr_12_101_101_10]: जयिनस्तु नरास्तात चंदनैर्मंडनेन च। (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -943,6 +1128,13 @@ Disagreeable and cutting speeches have to be heard by that man who flies away fr
 Victorious foes, O sire, proceed cheerfully. Their praises recited the while by bards, in pursuit of the flying combatants. When enemies, coming to battle tarnish the fame of a person, the misery the latter feels is more poignant, I think, than that of death itself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! व्यसनदल्लिरुववन राजनन्नु शत्रुगळु अपमानिसुवुदु अवनिगॆ मधॆगिंतलू हॆच्चिन असहनीय दुःखवॆंदु ननगन्निसुत्तदॆ. [^bmr_12_101_101_11]
+
+[^bmr_12_101_101_11]: यस्य स्म संग्रामगता यशो वै घ्नंति शत्रवः। (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य स्म संग्रामगता यशो वै घ्नन्ति शत्रवः।  
@@ -962,6 +1154,17 @@ Victorious foes, O sire, proceed cheerfully. Their praises recited the while by 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संपत्तु धर्मद मत्तु सर्वसुखद मूलवॆंदु तिळियबेकु. श्रीयु हेडिगळन्नु तॊरॆयुत्ताळॆ मत्तु शूरर बळिसारुत्ताळॆ. [^bmr_12_101_101_12] [^bmr_12_101_101_13] [^bmr_12_101_101_14]
+
+[^bmr_12_101_101_12]: जयं (भारत दर्शन).
+
+[^bmr_12_101_101_13]: या (भारत दर्शन).
+
+[^bmr_12_101_101_14]: परा ग्लानिः (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -993,6 +1196,13 @@ Victorious foes, O sire, proceed cheerfully. Their praises recited the while by 
 Know that victory is the root of religious merit and of every kind of happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नावु क्षत्रियरु स्वर्गवन्नु बयसि जीवितद आशॆयन्नू बिट्टु होराडुत्तेवॆ. जयवागलि अथवा हतरागलि महा सद्गतियन्नु पडॆदुकॊळ्ळुत्तेवॆ. [^bmr_12_101_101_15]
+
+[^bmr_12_101_101_15]: प्राप्नुयाम च (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वयं स्वर्गमिच्छन्तः संग्रामे त्यक्तजीविताः।  
@@ -1018,6 +1228,11 @@ Know that victory is the root of religious merit and of every kind of happiness.
 That which is regarded as the highest misery by cowards is cheerfully borne by those that are heroes. Resolved upon acquiring heaven, we should fight, regardless of life itself, and determined to conquer or die, attain a blessed end in heaven. Having taken such an oath, and prepared to throwaway life itself, heroes should courageously rush against the enemy's ranks. In the van should be placed a division of men armed with swords and shields. In the rear should be placed the car-division.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीतिय शपथवन्नु माडि जीवद हंगन्नू तॊरॆदु धैर्यशाली वीररु शत्रुसैन्यद मध्यॆ नुग्गिहोगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं संशप्तशपथाः समभित्यक्तजीविताः ।  
@@ -1041,6 +1256,11 @@ That which is regarded as the highest misery by cowards is cheerfully borne by t
 <details><summary>Ganguli</summary>
 
 In the space intervening should be placed other classes of combatants.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सेनॆगळु होगुवाग ऎदिरु कवच-खड्गगळन्नु धरिसिद पदातिगळिरबेकु. हिंदिनिंद रथसेनॆयिरबेकु. राजस्त्रीयरु मध्यदल्लिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1071,6 +1291,17 @@ In the space intervening should be placed other classes of combatants.
 <details><summary>Ganguli</summary>
 
 This should be the arrangement made for assailing the foe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆये सत्त्ववंतरॆंदू जितेंद्रियरॆंदू प्रसिद्धरागिद्दवरे सैन्यद मुंभागदल्लिरबेकु. उळिदवरु अवरन्नु अनुसरिसि होगबेकु. [^bmr_12_101_101_16] [^bmr_12_101_101_17] [^bmr_12_101_101_18]
+
+[^bmr_12_101_101_16]: बृंहणम् (भारत दर्शन).
+
+[^bmr_12_101_101_17]: तस्मिन्पुरे वृद्धा (भारत दर्शन).
+
+[^bmr_12_101_101_18]: पूर्ववभिवरेरंश्चैतानेवेतरे (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1128,6 +1359,11 @@ Those combatants in the army that are veterans should fight in the van. They wou
 The others should stand behind them. They that are inspired with fear should, with care, be comforted and encouraged.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हेडिगळन्नू कूड प्रयत्नपूर्वकवागि युद्धमाडलु प्रोत्साहिसबेकु अथवा सैन्यद बाहुबलवन्नु तोरिसुवुदक्कागि अवरु समीपदल्लादरू इरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि चोद्धर्षणं कार्यं भीरूणामपि यत्नतः।  
@@ -1158,6 +1394,11 @@ The others should stand behind them. They that are inspired with fear should, wi
 These weaker combatants should be placed on the field (without being withdrawn) for at least showing the number of the army (to the foe).
 
 If the troops are few, they should be drawn close together for the fight. At times, if their leader wishes, the close array may be extended wide. When a small number of troops is to fight with a great army, the array called Suchimukha should be formed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्पसंख्यॆयल्लिद्दरॆ ऒट्टागि युद्धमाडलु प्रयत्निसबेकु. बहुसंख्यातरागिद्दरॆ विस्तार स्थळदल्लि इच्छानुसार युद्धमाडलु बिडबेकु. अल्पसंख्यातरु बहुसंख्यातरॊंदिगॆ युद्धमाडुवाग सूचीमुख व्यूहवन्नु रचिसिकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1191,6 +1432,11 @@ If the troops are few, they should be drawn close together for the fight. At tim
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धमाडुत्तिरुवाग तन्न सैन्यदल्लि उत्साहविरलि अथवा इल्लदिरलि, सत्यवागिरलि अथवा सुळ्ळागिरलि, बाहुगळन्नु मेलक्कॆत्ति “शत्रुगळु भग्नरागि होदरु! मित्रबलवु नम्म सहायक्कॆ बंदिदॆ. भयविल्लदे प्रहरिसि!” ऎंदु कूगुत्तिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1253,6 +1499,11 @@ When a small force is engaged with a large one, the leader of the former may sha
 Those that are in advance of the rest should utter loud shouts and make diverse kinds of noises, and should blow and beat Krakachas, cow-horns, drums, cymbals, and kettle-drums.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई शब्दवन्नु केळिदॊडनॆये  अवरु भैरव कूगन्नु कूगुत्ता शत्रुगळ मेलॆ बीळुत्तारॆ. सैन्यद मुंभागदल्लिरुववरु गर्जन-तर्जनगळन्नु माडुत्तले इरबेकु. वीरगर्जनॆगळॊंदिगॆ क्रकच, कॊंबु, भेरी, मृदंग, नगारि – मॊदलाद वाद्यगळन्नु बारिसुव व्यवस्थॆयिरबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्ष्वेडाः किलकिलाशब्दाः क्रकचा गोविषाणिकाः।  
@@ -1262,6 +1513,11 @@ Those that are in advance of the rest should utter loud shouts and make diverse 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो लोग सेनाके आगे हों, उन्हें गर्जन-तर्जन करते और किलकारियाँ भरते हुए क्रकच, नरसिंहे, भेरी, मृदंग और ढोल आदि बाजे बजाने चाहिये॥५०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि शांति पर्वदल्लि राजधर्म पर्वदल्लि सेनानीतिकथन ऎन्नुव नूराऒंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

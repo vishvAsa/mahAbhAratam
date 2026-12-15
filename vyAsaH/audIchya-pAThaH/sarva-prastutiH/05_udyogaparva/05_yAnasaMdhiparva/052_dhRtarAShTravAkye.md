@@ -14,6 +14,11 @@ title_full = "052 धृतराष्ट्रद्वारा अर्ज�
 
 धृतराष्ट्रद्वारा अर्जुनसे प्राप्त होनेवाले भयका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुनन कुरितु तनगिद्द भयवन्नु धृतराष्ट्रनु सभॆयल्लि हेळिकॊंडिदुदु (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "052 धृतराष्ट्रद्वारा अर्ज�
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, 'He whom we have never heard to speak a falsehood, he who hath Dhananjaya to fight for him, may have the sovereignty of even the three worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “यार तुटिगळिंद नावु ऒंदादरू सुळ्ळु मातन्नु केळिरद मत्तु यार योधनु धनंजयनो अवनु त्रिलोकगळन्नू आळबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _धृतराष्ट्र बोले—_ संजय! जिनके �
 Reflecting from day to day I do not find the warrior who may, on his car, advance in battle against the wielder of Gandiva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हगलू रात्रि नानु चिंतिसिदरू युद्धदल्लि आ गांडीव धन्वियन्नु रथदल्लि ऎदुरिसुव यारन्नू काणलारॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यैव च न पश्यामि युधि गाण्डीवधन्वनः।  
@@ -101,6 +116,11 @@ Reflecting from day to day I do not find the warrior who may, on his car, advanc
 When that wielder of Gandiva will shoot winged arrows and Nalikas and shafts capable of piercing the breast of warriors, there is no rival of his in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि गांडीवधन्वियु हृदयगळन्नु भेदिसुव कर्णि-नालीकगळन्नु मत्तु मार्गणगळन्नु प्रतिद्वंदिसुव सरिसमनु यारू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्यतः कर्णिनालीकान् मार्गणान् हृदयच्छिदः।  
@@ -126,6 +146,11 @@ When that wielder of Gandiva will shoot winged arrows and Nalikas and shafts cap
 <details><summary>Ganguli</summary>
 
 If those bulls among men, those heroes,--Drona and Karna,--those foremost of mighty men, versed in weapons and invincible in battle, withstand him, the result may be very doubtful, but I am sure that the victory will not be mine. Karna is both compassionate and heedless, and preceptor is aged and hath affection for this pupil.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ वीर नरर्षभराद द्रोण-कर्णरु अवनन्नु ऎदुरिसिनिंतरू महात्मराद अवरिगॆ अल्पवे अवकाशविरबहुदु. ननगॆ विजयवु इल्लवॆंबुदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -160,6 +185,11 @@ If those bulls among men, those heroes,--Drona and Karna,--those foremost of mig
 Partha, however, is able and mighty, of firm grasp (of the bow).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनु कनिकरवुळ्ळवनु मत्तु प्रमादक्कॊळगागुवनु. आचार्यनु वृद्ध मत्तु गुरु. बलवान् पार्थनु दृढधन्वि मत्तु इब्बरन्नू गॆल्ललु समर्थ. नडॆयुव तुमल युद्धदल्लि ऎल्लरिगू पराजयवे आगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समर्थो बलवान् पार्थो दृढधन्वा जितक्लमः।  
@@ -190,6 +220,11 @@ Partha, however, is able and mighty, of firm grasp (of the bow).
 Terrible will be the encounter between them, without resulting in any one's defeat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरू अस्त्रविदरु, शूररु मत्तु ऎल्लरू महा यशस्सन्नु पडॆदिद्दारॆ. ऎल्लरू अमर ऐश्वर्यवन्नु त्यजिसियारु आदरॆ जयवन्नल्ल. इवरिब्बर अथवा अर्जुनन वधॆयादरॆ मात्र शांतियुंटागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे ह्यस्त्रविदः शूराः सर्वे प्राप्ता महद् यशः।  
@@ -214,6 +249,11 @@ Terrible will be the encounter between them, without resulting in any one's defe
 <details><summary>Ganguli</summary>
 
 Conversant with weapons and endued with heroism, all of them have earned great fame. They may relinquish the very sovereignty of the gods, but not the chance of winning victory. There would be peace, without doubt, upon the fall of either of these two (Drona and Karna) or of Falguna, There is none, however, who can either slay or vanquish Arjuna. Alas, how may his wrath that hath been excited against my foolish sons be pacified. Others there are acquainted with the use of weapons, that conqueror are conquered; but it is heard that Falguna always conquereth. Three and thirty years have passed away since the time, when Arjuna, having invited Agni, gratified him at Khandava, vanquishing all the celestials. We have never heard of his defeat anywhere, O child. Like the case of Indra, victory is always Arjuna's, who hath for his charioteer in battle Hrishikesa, endued with the same character and position.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरू अर्जुनन्नु गॆल्लुववनागली कॊल्लुववनागली इल्लिरुवुदु तिळिदिल्ल. नन्न मंदबुद्धियवर प्रति हॆच्चागिरुव अवन कोपवन्नु हेगॆ तणिसबहुदु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -248,6 +288,11 @@ Conversant with weapons and endued with heroism, all of them have earned great f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इतररू कूड अस्त्रगळन्नु तिळिदिद्दारॆ. अवरु गॆद्दिद्दारॆ मत्तु सोतिद्दारॆ कूड. आदरॆ फल्गुननिगॆ विजयवॊंदन्ने केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्येऽप्यस्त्राणि जानन्ति जीयन्ते च जयन्ति च ॥ ९ ॥  
@@ -277,6 +322,11 @@ Conversant with weapons and endued with heroism, all of them have earned great f
 <details><summary>Ganguli</summary>
 
 We hear that the two Krishnas on the same car and the stringed Gandiva,--these three forces,--have been united together.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु मूवत्त्मूरु देवतॆगळन्नु ऎदुरिसि खांडवदल्लि अग्नियन्नु तृप्तपडिसिदनु. अवनु सुररॆल्लरन्नू गॆद्दनु. अवनिगॆ पराजयवादुदु ननगॆ तिळिदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -312,6 +362,11 @@ We hear that the two Krishnas on the same car and the stringed Gandiva,--these t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! युद्धदल्लि यार सारथियु शील, नडतॆगळल्लि सरिसमनागिरुव हृषीकेशनो अवन जयवु, इंद्रनिगॆ जयवु हेगो हागॆ निश्चयवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य यन्ता हृषीकेशः शीलवृत्तसमो युधि ॥ ११ ॥  
@@ -341,6 +396,11 @@ We hear that the two Krishnas on the same car and the stringed Gandiva,--these t
 <details><summary>Ganguli</summary>
 
 As regards ourselves, we have not a bow of that kind, or a warrior like Arjuna, or a charioteer like Krishna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णरिब्बरु मत्तु गांडीव धनुस्सु ई मूरू तेजस्सुगळू ऒंदे रथदल्लि सेरिकॊंडिवॆ ऎंदु केळिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -374,6 +434,11 @@ As regards ourselves, we have not a bow of that kind, or a warrior like Arjuna, 
 The foolish followers of Duryodhana are not aware of this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदरंथह धनुस्सागली अवरंथह सारथियागली योधनागली नम्मल्लिल्ल. इदु मंदबुद्धि दुर्योधननिगॆ मत्तु अवन अनुयायिगळिगॆ तिळिदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैवास्ति नो धनुस्तादृक् न योद्धा न च सारथिः॥१३॥  
@@ -405,6 +470,11 @@ The foolish followers of Duryodhana are not aware of this.
 O Sanjaya, the blazing thunderbolt falling on the head leaveth something undestroyed, but the arrows, O child, shot by Kiritin leave nothing undestroyed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मेलिंद बिद्द सिडिलु तलॆय मेलॆ स्वल्पवन्नादरू उळिसीतु. आदरॆ संजय! किरीटियु प्रयोगिसिद बाणवु एनन्नू उळिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शेषयेदशनिर्दीप्तो विपतन् मूर्ध्नि संजय ॥ १४ ॥  
@@ -434,6 +504,11 @@ O Sanjaya, the blazing thunderbolt falling on the head leaveth something undestr
 <details><summary>Ganguli</summary>
 
 Even now I behold Dhanajaya shooting his arrows and committing a havoc around, picking off heads from bodies with his arrowy showers!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+फल्गुननु ईगले कॊल्लुत्तिरुवंतॆ, तन्न शरवृष्टियिंद कायगळिंद तलॆगळन्नु कत्तरिसुत्तिरुवुदु कंडुबरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -472,6 +547,11 @@ Even now I behold Dhanajaya shooting his arrows and committing a havoc around, p
 Even now I behold the arrowy conflagration, blazing all around, issuing from the Gandiva, consuming in battle the ranks of my sons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लॆडॆयू सुडुत्तिरुव तेजस्सिनिंद उरियुत्तिरुव अवन गांडीवदिंद हॊरबंद बाणगुंपुगळु नन्न मक्कळ सेनॆयन्नु सुडदॆये इरुत्तदॆये?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि बाणमयं तेजः प्रदीप्तमिव सर्वतः ॥ १६ ॥  
@@ -503,6 +583,11 @@ Even now I behold the arrowy conflagration, blazing all around, issuing from the
 Even now it seemeth to me that, struck with panic at the rattle of Savyasachin's car, my vast army consisting of diverse forces is running away in all directions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ सव्यसाचिय रथघोषदिंदले भयार्तरागि भारत सेनॆयु बहुसंख्यॆगळल्लि नडुगुत्तिरुवंतॆ ननगॆ तोरुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि सारथ्यघोषेण भयार्ता सव्यसाचिनः ॥ १७ ॥  
@@ -532,6 +617,11 @@ Even now it seemeth to me that, struck with panic at the rattle of Savyasachin's
 <details><summary>Ganguli</summary>
 
 As a tremendous conflagration, wandering in all directions, of swelling flames and urged by the wind, consumeth dry leaves and grass, so will the great fame of Arjuna's weapons consume all my troops.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒणगिद मरगळन्नु सुट्टु हॆच्चागि ऎल्लकडॆ पसरिसुवंतॆ, गाळियिंद बॆंकियु भुगिलॆद्दु सुडुवंतॆ अवनु नन्नवरन्नु सुट्टु हाकुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -568,6 +658,11 @@ As a tremendous conflagration, wandering in all directions, of swelling flames a
 Kiritin, appearing as a foe in battle, will vomit innumerable arrows and become irresistible like all destroying Death urged forward by the Supreme Ordainer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निशित बाणसंघगळन्नु उगुळुत्ता समरक्कॆ सन्नद्धनागि निंत किरीटियु, विधात्रनु सृष्टिसिद, सर्ववन्नू कळॆयुव अंतकनंतॆ तप्पिसिकॊळ्ळलारदंतॆ इरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदोद्वमन् निशितान् बाणसंघां-  
@@ -597,6 +692,11 @@ Kiritin, appearing as a foe in battle, will vomit innumerable arrows and become 
 When I shall constantly hear of evil omens of diverse kinds happening in the homes of the Kurus. and around them and on the field of battle, then will destruction, without doubt, overtake the Bharats.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग कुरुगळिरुवल्लि, अवरु सेरिरुवल्लि, रणद मॊदलु बहळ प्रकारद कुरुहगळ कुरितु केळिदाग, भरतर क्षयवु बंदिदॆ ऎंदु ननगन्निसुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदा ह्यभीक्ष्णं सुबहून् प्रकारान्  
@@ -608,6 +708,11 @@ When I shall constantly hear of evil omens of diverse kinds happening in the hom
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उस समय मैं महलोंमें बैठा हुआ बार-बार कौरवोंकी विविध अवस्थाओंकी कथा सुनता रहूँगा। अहो! युद्धके मुहानेपर निश्चय ही सब ओरसे यह भरतवंशका विनाश आ पहुँचा है॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि यानसंधि पर्वदल्लि धृतराष्ट्रवाक्यदल्लि ऐवत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

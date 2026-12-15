@@ -14,6 +14,11 @@ title_full = "007 उत्तर कुरु, भद्राश्ववर�
 
 उत्तर कुरु, भद्राश्ववर्ष तथा माल्यवान्‌का वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+संजयनु धृतराष्ट्रनिगॆ माल्यवतवन्नु वर्णिसुवुदु (1-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "007 उत्तर कुरु, भद्राश्ववर�
 [^g6_6_7_1_n1]: Many of the Bengal texts incorrectly read Merorapyyantaram for Merorathottaram.
 
 "Sanjaya said,--'On the south of the Nila mountain and the northern side of Meru are the sacred Northern Kurus, O king, which are the residence of the Siddhas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! महाबुद्धे! मेरुविन उत्तर मत्तु पूर्व पार्श्वगळल्लिरुववुगळ कुरितु मत्तु पर्वत माल्यवंतद कुरितु संपूर्णवागि तिळिसि हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _धृतराष्ट्रने कहा—_ परमबुद्धि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! नीलपर्वतद दक्षिणदल्लि मत्तु मेरु पर्वतद उत्तर पार्श्वदल्लि सिद्धनिषेवित पुण्य उत्तर कुरुविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दक्षिणेन तु नीलस्य मेरोः पार्श्वे तथोत्तरे।  
@@ -91,6 +106,11 @@ _संजयने कहा—_ राजन्! नीलगिरिसे �
 <details><summary>Ganguli</summary>
 
 The trees there bear sweet fruits, and are always covered with fruits and flowers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिय सिहिहण्णिन मरगळु नित्यवू पुष्प-फलगळन्नु हॊंदिद्दु, पुष्पगळु सुगंधयुक्तवू फलगळु रसवत्तागियू इरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -125,6 +145,13 @@ The trees there bear sweet fruits, and are always covered with fruits and flower
 All the flowers (there) are fragrant, and the fruits of excellent taste. Some of the trees, again, O king, yield fruits according to (the) will (of the plucker).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! अल्लिरुव कॆलवु वृक्षगळु सर्वकामगळन्नु कॊडुववु. नराधिप! अल्लि क्षीरी ऎंब हॆसरिन बेरॆ वृक्षगळू इवॆ.
+
+अवु सदा षड्रस, अमृतोपम हालन्नु, फलगळागि वस्त्र-आभरणगळन्नू कॊडुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वकामफलास्तत्र केचिद् वृक्षा जनाधिप।  
@@ -156,6 +183,11 @@ All the flowers (there) are fragrant, and the fruits of excellent taste. Some of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! अल्लिय भूमियॆल्ला मणिमयवादुदु, मत्तु सूक्ष्मवाद बंगारद मरळिनिंद कूडिदॆ. ऎल्लॆल्लियू सुखसंस्पर्षविदॆ. कॆसरॆंबुदे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वा मणिमयी भूमिः सूक्ष्मकाञ्चनवालुका।  
@@ -180,6 +212,11 @@ All the flowers (there) are fragrant, and the fruits of excellent taste. Some of
 <details><summary>Ganguli</summary>
 
 There are again some other trees, O king, that are called milk-yielding.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवलोकदिंद च्युतराद मानवरॆल्लरू अल्लि हुट्टुत्तारॆ. सम-विषमगळल्लि अवरु सरिसाटियाद रूपगुणगळन्नु हॊंदिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -212,6 +249,13 @@ There are again some other trees, O king, that are called milk-yielding.
 These always yield milk and the six different kinds of food of the taste of Amrita itself. Those trees also yield cloths and in their fruits are ornaments (for the use of man). The entire land abounds with fine golden sands. A portion of the region there, extremely delightful, is seen to be possessed of the radiance of the ruby or diamond, or of the lapis lazuli or other jewels and gems. All the seasons there are agreeable and nowhere does the land become miry, O king. The tanks are charming, delicious, and full of crystal water. The men born there have dropped from the world of the celestials. All are of pure birth and all are extremely handsome in appearance. There twins (of opposite sexes) are born and the women resemble Apsaras in beauty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवळि-जवळि मक्कळु[^bmr_06_008_8_1] हुट्टुत्तारॆ. अवरल्लि हुट्टुव स्त्रीयरु अप्सरॆयरंतिरुत्तारॆ. अवरु अल्लि आ क्षीरिगळ अमृतसन्निभ क्षीरवन्नु कुडियुत्तारॆ.
+
+[^bmr_06_008_8_1]: ऒंदु गंडु मत्तु ऒंदु हॆण्णु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मिथुनानि च जायन्ते स्त्रियश्चाप्सरसोपमाः।  
@@ -231,6 +275,11 @@ These always yield milk and the six different kinds of food of the taste of Amri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! मिथुनरागि हुट्टिदवरु अल्लि सम समवागिये बॆळॆयुत्तारॆ, सरिसमनाद रूप-गुणगळन्नु हॊंदिरुत्तारॆ. अवर वेषभूषणगळू ऒंदे आगिरुत्तवॆ. मत्तु चक्रवाक पक्षिगळंतॆ परस्पररल्लि अनुरक्तरागिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -288,6 +337,13 @@ They drink the milk, sweet as Amrita, of those milk-yielding trees (already ment
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! निरामयरागि, वीतशोकरागि, नित्यवू मुदित मानसरागि अवरु हत्तु साविरद हत्तु नूरु वर्षगळु जीविसुत्तारॆ मत्तु अन्योन्यरन्नु तॊरॆयुवुदिल्ल[^bmr_06_008_8_2].
+
+[^bmr_06_008_8_2]: अवळि-जवळिगळु ऒट्टिगे सायुत्तारॆ कूड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दश वर्षसहस्राणि दश वर्षशतानि च।  
@@ -322,6 +378,11 @@ The people of that country are free from illness and are always cheerful. Ten th
 [^g6_6_7_2_n2]: i.e. "have fallen away from a celestial state."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु मृतरादाग भारुंड ऎंब हॆसरिन, तीक्ष्ण कॊक्कुगळन्नुळ्ळ महाबलशाली पक्षिगळु अवरन्नु ऎत्ति पर्वत कणिवॆगळल्लि ऎसॆयुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भारुण्डा नाम शकुनास्तीक्ष्णतुण्डा महाबलाः।  
@@ -347,6 +408,11 @@ The people of that country are free from illness and are always cheerful. Ten th
 "I will now describe to thee the eastern side of Meru duly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ईग नानु निनगॆ संक्षिप्तवागि उत्तर कुरुविन कुरितु हेळिद्देनॆ. ईग नानु मेरुविन पूर्वभागवन्नु यथातथवागि वर्णिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तराः कुरवो राजन् व्याख्यातास्ते समासतः।  
@@ -370,6 +436,11 @@ The people of that country are free from illness and are always cheerful. Ten th
 <details><summary>Ganguli</summary>
 
 Of all the regions there, the foremost, O king, is called Bhadraswa, where there is a large forest of Bhadra-salas, as also a huge tree called Kalamra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अदर पूर्वदल्लिरुववुगळल्लि भद्रसालवृक्षगळन्नु कूडिद भद्राश्ववॆंब वनविदॆ. अल्लि कालाम्रवॆंब महा वृक्षवू इदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -402,6 +473,11 @@ Of all the regions there, the foremost, O king, is called Bhadraswa, where there
 This Kalamra, O king, is always graced with fruits and flowers. That tree again is a Yojana in height and is adored by Siddhas and the Charanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! कालाम्रवू नित्य शुभ पुष्पफलगळिंद कूडिरुत्तदॆ. आ वृक्षवु ऎत्तरदल्लि ऒंदु योजनदष्टिद्दु, अदन्नु सिद्धचारणरु सेविसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालाम्रस्तु महाराज नित्यपुष्पफलः शुभः।  
@@ -421,6 +497,13 @@ This Kalamra, O king, is always graced with fruits and flowers. That tree again 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिय पुरुषरु श्वेतवर्णदवरागियू, तेजोयुक्तरागियू, महाबलशालिगळागियू इरुत्तारॆ. स्त्रीयरु कुमुद[^bmr_06_008_8_3] वर्णदवरागिद्दु, सुंदरियरू प्रियदर्शनॆयरू, चंद्रप्रभॆयुळ्ळवरू, चंद्रवर्णदवरू, पूर्णचंद्रनंतह मुखवुळ्ळवरू, चंद्रनंतॆ शीतल देहवुळ्ळवरू नृत्य-गीत विशारदरू आगिरुत्तारॆ.
+
+[^bmr_06_008_8_3]: बिळी नैदिलॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +561,11 @@ The men there are all of a white complexion, endued with great energy, and posse
 The period of human life there, O bull of the Bharata's race, is ten thousand years. Drinking the juice of the Kalamra they continue youthful for ever.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अल्लि आयुस्सु हत्तु साविर वर्षगळु. कालाम्रद रसवन्नु कुडिदु अवरु नित्यवू यौवनदल्लिये इरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दश वर्षसहस्राणि तत्रायुर्भरतर्षभ ।  
@@ -501,6 +589,13 @@ The period of human life there, O bull of the Bharata's race, is ten thousand ye
 <details><summary>Ganguli</summary>
 
 On the south of Nila and the north of Nishadha, there is a huge Jamvu tree that is eternal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीलपर्वतद दक्षिणदल्लि, निषधद उत्तरदल्लि सुदर्शन ऎंब हॆसरिन सनातन जंबू[^bmr_06_008_8_4]वृक्षविदॆ.
+
+[^bmr_06_008_8_4]: नेरळे मर?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -528,6 +623,13 @@ On the south of Nila and the north of Nishadha, there is a huge Jamvu tree that 
 Adored by the Siddhas and Charanas, that sacred tree granteth every wish. After the name of that tree this division hath ever been called Jamvudwipa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वकामफलगळन्नू नीडुव, पुण्य, सिद्धचारण सेवित, सनातन वृक्षदिंदागि अदन्नु जंबूद्वीपवॆंब हॆसरिनिंदलू करॆयुत्तारॆ[^bmr_06_008_8_5].
+
+[^bmr_06_008_8_5]: ई नेरळॆय मरक्कॆ सुदर्शन ऎंब हॆसरिरुवुदरिंद जंबूखंडक्कॆ सुदर्शनखंड अथवा सुदर्शनद्वीप ऎन्नुव हॆसरू इदॆ. सुदर्शनद्वीपद वर्णनॆयु अध्याय 6रल्लिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वकामफलः पुण्यः सिद्धचारणसेवितः ।  
@@ -551,6 +653,11 @@ Adored by the Siddhas and Charanas, that sacred tree granteth every wish. After 
 <details><summary>Ganguli</summary>
 
 O bull of Bharata race, a thousand and a hundred Yojanas is the height of that prince of trees, which touches the very heavens, O king of men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! मनुजेश्वर! दिववन्नु मुट्टुव आ वृक्षराजन ऎत्तरवु ऒंदु साविरद ऒंदु नूरु योजनविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -584,6 +691,13 @@ O bull of Bharata race, a thousand and a hundred Yojanas is the height of that p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒडॆदु रसवन्नु सुरिसुव आ वृक्षद फलगळ परिधियु ऒंदु साविरद ऐदु नूरु अरत्नि[^bmr_06_008_8_6]गळु.
+
+[^bmr_06_008_8_6]: अरत्निः ऎंदरॆ किरुबॆरळु नीडिद ऒंदु गुद्दुमॊळ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरत्नीनां सहस्रं च शतानि दश पञ्च च।  
@@ -616,6 +730,11 @@ O bull of Bharata race, a thousand and a hundred Yojanas is the height of that p
 Two thousand and five hundred cubits measure the circumference of a fruit of that tree which bursts when ripe. In falling upon the earth these fruits make a loud noise, and then pour out, O king, a silvery juice on the ground.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई हण्णुगळु नॆलद मेलॆ बीळुवाग दॊड्ड शब्धवन्नु माडुत्तवॆ मत्तु बॆळ्ळियंतिरुव रसवन्नु सुरिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतमानानि तान्युर्वीं कुर्वन्ति विपुलं स्वनम्।  
@@ -639,6 +758,11 @@ Two thousand and five hundred cubits measure the circumference of a fruit of tha
 <details><summary>Ganguli</summary>
 
 That juice of the Jamvu, becoming, O king, a river, and passing circuitously round Meru, cometh to the (region of the) Northern Kurus. If the juice of that fruit is quaffed, it conduces to peace of mind. No thirst is felt ever after, O king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! आ जंबू फलगळ रसवु नदियागि मेरुवन्नु प्रदक्षिणॆमाडि उत्तर कुरुगळल्लिगॆ बरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -666,6 +790,11 @@ That juice of the Jamvu, becoming, O king, a river, and passing circuitously rou
 Decrepitude never weakens them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! नित्यवु आ रसवन्नु हृष्ट जनरु कुडियुत्तारॆ. आ फलद रसवन्नु कुडिदवरिगॆ मुप्पु बाधिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तेषां मनःशान्तिर्न पिपासा जनाधिप।  
@@ -689,6 +818,11 @@ Decrepitude never weakens them.
 <details><summary>Ganguli</summary>
 
 And there a species of gold called Jamvunada and used for celestial ornaments, very brilliant and like the complexion of Indragopoka insects, is produced.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि जांबूनदरॆंब हॆसरिन बंगारद, देवभूषणगळ, तरुण आदित्यवर्णद मानवरु हुट्टुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -720,6 +854,11 @@ The men born there are of the complexion of the morning sun. [^g6_6_7_3_n1] [^g6
 [^g6_6_7_3_n2]: The Bengal texts have Chandrabhasa for Chandraprabha. The difference is not material.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! माल्यवतद शृंगदल्लि संवर्तक ऎंब हॆसरिन अग्नि कालाग्नियु उरियुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तरुणादित्यवर्णाश्च जायन्ते तत्र मानवाः।  
@@ -749,6 +888,11 @@ The men born there are of the complexion of the morning sun. [^g6_6_7_3_n1] [^g6
 <details><summary>Ganguli</summary>
 
 "'On the summit of Malyavat is always seen, O bull of Bharata's race, the fire called Samvataka which blazeth forth at the end of the Yuga for the destruction of the universe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये माल्यवतद शृंगद पूर्वदल्लि हलवारु सण्ण सण्ण पर्वतगळिवॆ. माल्यवतवु ऐदु साविर योजनॆ विस्तीर्णदल्लि निंतिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -787,6 +931,11 @@ The men born there are of the complexion of the morning sun. [^g6_6_7_3_n1] [^g6
 On Malyavat's summit towards the east are many small mountains and Malyavat, O king, measures eleven thousand Yojanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मलोकदिंद च्युतरादवरॆल्लरू, ऎल्ल ब्रह्मवादिगळू अल्लि महारजत संकाशराद मानवरागि जनिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योजनानां सहस्राणि पञ्चषण्माल्यवानथ ।  
@@ -816,6 +965,11 @@ On Malyavat's summit towards the east are many small mountains and Malyavat, O k
 <details><summary>Ganguli</summary>
 
 The men born there are of the complexion of gold. And they are all fallen from the region of Brahman and are utterers of Brahma. They undergo the severest of ascetic austerities, and their vital seed is drawn up.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तपस्सन्नु तपिसि अवरु ऊर्ध्वरेतसरागिरुत्तारॆ. भूतगळ रक्षणॆगोस्कर दिवाकरनन्नु प्रवेशिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -851,6 +1005,11 @@ The men born there are of the complexion of gold. And they are all fallen from t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अरवत्तारु साविर संख्यॆगळ अवरु अरुणन मुंदॆ नडॆदु दिवाकरनन्नु सुत्तुवरॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्टिस्तानि सहस्राणि षष्टिमेव शतानि च।  
@@ -884,6 +1043,11 @@ For the protection of creatures they all enter the sun. Numbering sixty-six thou
 [^g6_6_7_4_n1]: Both the Burdwan and the Bombay editions read Panchashat (five and six). The Bengal texts generally have panchasat (fifty).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरवत्तारु साविर वर्षगळु आदित्यनन्नु तपिसि अवरु शशिमंडलवन्नु प्रवेशिसुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्टिं वर्षसहस्राणि षष्टिमेव शतानि च।  
@@ -893,6 +1057,11 @@ For the protection of creatures they all enter the sun. Numbering sixty-six thou
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वे छाछठ हजार वर्षोंतक ही सूर्यदेवके तापमें तपकर अन्तमें चन्द्रमण्डलमें प्रवेश कर जाते हैं॥३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि जंबूखंडविनिर्माण पर्वदल्लि माल्यवद्वर्णन ऎन्नुव ऎंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

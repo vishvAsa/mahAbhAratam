@@ -14,6 +14,11 @@ title_full = "029 अर्जुन और भगदत्तका युद�
 
 अर्जुन और भगदत्तका युद्ध, श्रीकृष्णद्वारा भगदत्तके वैष्णवास्त्रसे अर्जुनकी रक्षा तथा अर्जुनद्वारा हाथीसहित भगदत्तका वध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भगदत्तवधॆ (1-44).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "029 अर्जुन और भगदत्तका युद�
 "Dhritarashtra said, 'Filled with rage, what did Partha, the son of Pandu, do to Bhagadatta? What also did the king of the Pragjyotishas do to Partha? Tell me all this, O Sanjaya!'
 
 "Sanjaya said, 'While Partha and Krishna were thus engaged with the ruler of the Pragjyotishas, all creatures regarded them to be very near the jaws of Death. Indeed, O monarch, from the neck of his elephant, Bhagadatta scattered showers of shafts on the two Krishnas, staying upon their car.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “आग क्रुद्ध पांडवनु भगदत्तनिगॆ एनु माडिदनु? अथवा प्राग्ज्योतिषनु पार्थनिगॆ एनु माडिदनु? अदन्नु ननगॆ नडॆदहागॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _धृतराष्ट्रने पूछा—_ संजय! उस स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “प्राग्ज्योतिषनॊडनॆ युद्धमाडुत्तिद्द दाशार्ह-पांडवरिब्बरू मृत्युविन बळि होगुत्तिद्दारॆंदु सर्व भूतगळू अंदुकॊंडवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राग्ज्योतिषेण संसक्तावुभौ दाशार्हपाण्डवौ ।  
@@ -85,6 +100,11 @@ _संजयने कहा—_ राजन्! भगदत्तसे य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये प्रभु भगदत्तनु आनॆय भुजद मेलिंद रथदल्लि कुळितिद्द इब्बरु कृष्णर मेलू तडॆयिल्लदे शरवर्षवन्नु सुरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -111,6 +131,11 @@ _संजयने कहा—_ राजन्! भगदत्तसे य�
 He pierced Devaki's son with many arrows made wholly of black iron, equipped with wings of gold, whetted on stone, and shot from his bow, drawn to the fullest stretch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कप्पु उक्किन हेमपुंखद शिलाशित बाणवन्नु हूडि बिल्लन्नु अकर्णांतवागि ऎळॆदु देवकीपुत्रनन्नु हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ कार्ष्णायसैर्बाणैः पूर्णकार्मुकनिःसृतैः ।  
@@ -134,6 +159,11 @@ He pierced Devaki's son with many arrows made wholly of black iron, equipped wit
 <details><summary>Ganguli</summary>
 
 Those shafts whose touch resembled that of fire, equipped with beautiful feathers, and shot by Bhagadatta, passing through Devaki's son, entered the earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगदत्तनु प्रयोगिसिद, मुट्टलु अग्नियंतॆ तीक्ष्णवागिद्द आ बाणवु देवकीपुत्रनन्नु बेधिसि भूमियन्नु प्रवेशिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -167,6 +197,11 @@ Those shafts whose touch resembled that of fire, equipped with beautiful feather
 Partha then cut off Bhagadatta's bow and slaying next the warrior that protected his elephant from the flank, began to fight with him as if in sport. Then Bhagadatta hurled at him fourteen lances of sharp points, that were bright as the rays of the sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग पार्थनु अवन धनुस्सन्नु कत्तरिसि, अंगरक्षकरन्नू संहरिसि, राजा भगदत्तनन्नु अणगिसुव रीतियल्लि हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पार्थो धनुश्छित्त्वा परिवारं निहत्य च।  
@@ -187,6 +222,11 @@ Partha then cut off Bhagadatta's bow and slaying next the warrior that protected
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवनु हदिनाल्कु तीक्ष्ण सूर्यन रश्मिगळंतह तोमरगळन्नु प्रयोगिसलु, सव्यसाचियु आ ऒंदॊंदन्नू ऎरॆडॆरॆडन्नागि माडि कत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽर्करश्मिनिभांस्तीक्ष्णांस्तोमरान् वै चतुर्दश ।  
@@ -206,6 +246,11 @@ Partha then cut off Bhagadatta's bow and slaying next the warrior that protected
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग पाकशासनियु शरजालदिंद आनॆय कवचवन्नु बेधिसिदनु. अदु मोडगळिल्लद पर्वतदंतॆ कंडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -258,6 +303,11 @@ Partha then cut off Bhagadatta's bow and slaying next the warrior that protected
 Arjuna, however, cut each of those lances into three fragments. Then Indra's son cut open the armour in which that elephant was eased, by means of a thick shower of arrows. The armour thus cut off, fell down on the earth. Exceedingly afflicted with arrows shot by Arjuna, that elephant, deprived of its coat of mail, looked like a prince of mountains destitute of its cloudy robes and with streaks of water running down its breast. Then the ruler of the Pragjyotishas hurled at Vasudeva a dart made wholly of iron and decked with gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग प्राग्ज्योतिषनु उक्किनिंद रचितवाद हेमदंडद शक्तियन्नु वासुदेवन मेलॆ ऎसॆयलु अर्जुननु अदन्नु ऎरडागि तुंडरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्राग्ज्योतिषः शक्तिं हेमदण्डामयस्मयीम्।  
@@ -278,6 +328,11 @@ Arjuna, however, cut each of those lances into three fragments. Then Indra's son
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग अर्जुननु शरगळिंद राजन चत्र-ध्वजगळन्नु कत्तरिसि, तक्षणवे नसुनगुत्ता हत्तु बाणगळिंद पर्वताधिपनन्नु गायगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततश्छत्रं ध्वजं चैव छित्त्वा राज्ञोऽर्जुनः शरैः।  
@@ -297,6 +352,11 @@ Arjuna, however, cut each of those lances into three fragments. Then Indra's son
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुनन आ सुंदर पुंखगळ कंकपत्रिगळिंद गायगॊंडु क्रुद्धनाद भगदत्तनु महात्म श्वेताश्व अर्जुनन तलॆगॆ गुरियिट्टु तोमरगळन्नु ऎसॆदु जोरागि गर्जिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -345,6 +405,11 @@ Then cutting off the king's standard and umbrella by means of his arrows Arjuna 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवु अर्जुनन किरीटवन्नु तलॆकॆळगॆ माडिदवु. किरीटवन्नु सरिमाडिकॊळ्ळुत्ता फल्गुननु राजनिगॆ “लोकवॆल्लवन्नू ऒम्मॆ नोडिकॊंडुबिडु!” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिवृत्तं किरीटं तद् यमयन्नेव पाण्डवः।  
@@ -370,6 +435,11 @@ Then cutting off the king's standard and umbrella by means of his arrows Arjuna 
 Thus addressed by him, Bhagadatta became filled with rage, and taking up a bright bow showered upon both the Pandava and Govinda his arrowy down-pours.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु संक्रुद्धनागि प्रकाशमानवाद धनुस्सन्नु ऎत्तिकॊंडु गोविंदनॊंदिगॆ पांडवन मेलॆ शरवर्षवन्नु सुरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु संक्रुद्धः शरवर्षेण पाण्डवम्।  
@@ -390,6 +460,11 @@ Thus addressed by him, Bhagadatta became filled with rage, and taking up a brigh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थनु अवन धनुस्सन्नु कत्तरिसि भत्तळिकॆयन्नु पुडिमाडिदनु. त्वरॆमाडि इप्पत्तॆरडु बाणगळिंद अवन सर्व मर्मगळिगू हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पार्थो धनुश्छित्त्वा तूणीरान् संनिकृत्य च।  
@@ -409,6 +484,11 @@ Thus addressed by him, Bhagadatta became filled with rage, and taking up a brigh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदरिंद गायगॊंडु व्यथितनाद अवनु क्रुद्धनागि वैष्णवास्त्रवन्नु स्मरिसिकॊंडु अंकुशवन्नु अभिमंत्रिसि पांडवन ऎदॆगॆ गुरियिट्टु ऎसॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -433,6 +513,11 @@ Thus addressed by him, Bhagadatta became filled with rage, and taking up a brigh
 <details><summary>Ganguli</summary>
 
 Partha then cutting off his bow and quivers, quickly struck him with two and seventy shafts, afflicting his vital limbs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगदत्तनिंद प्रयोगिसल्पट्ट आ सर्वघातक अस्त्रवन्नु केशवनु पार्थनिगॆ आवरणवागि निंतु तन्न वक्षःस्थळदल्लि धरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -463,6 +548,11 @@ Partha then cutting off his bow and quivers, quickly struck him with two and sev
 <details><summary>Ganguli</summary>
 
 Thus pierced, he was excessively pained.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ अस्त्रवु केशवन ऎदॆयमेलॆ वैजयंति मालॆयायितु. आग अर्जुननु आयासगॊंड मनस्सिनिंद केशवनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -508,6 +598,13 @@ Filled then with rage, he with Mantras, turned his hook into the Vaishnava weapo
 If I sink in distress, or become unable to baffle, or resist a foe or weapon, then mayst thou act so, but not when I am standing thus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पुंडरीकाक्ष! जनार्दन! युद्धवन्नु माडदे कुदुरॆगळन्नू मात्र नडॆसुत्तेनॆ ऎंदु माडिद्द प्रतिज्ञॆयन्नु नीनु रक्षिसुत्तिल्ल.
+
+ऒंदुवेळॆ नानु व्यसनदिंदिद्दरॆ अथवा इदन्नु निवारिसलु अशक्तनागिद्दरॆ नीनु इदन्नु माडबहुदागित्तु. आदरॆ नानु इल्लि शक्यनागिरुवाग नीनु हीगॆ माडबारदागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनः क्लान्तमनाः केशवं प्रत्यभाषत ॥ २१ ॥  
@@ -546,6 +643,11 @@ If I sink in distress, or become unable to baffle, or resist a foe or weapon, th
 Thou knowest that with my bow and arrows I am competent to vanquish these worlds with the gods, the Asuras, and men.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनुर्बाणसहितनाद नानु सुरासुर मानवरॊंदिगॆ ई लोकवन्नु गॆल्लनु शक्य ऎन्नुवुदू कूड निनगॆ तिळिदे इदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सबाणः सधनुश्चाहं ससुरासुरमानुषान् ।  
@@ -571,6 +673,11 @@ Thou knowest that with my bow and arrows I am competent to vanquish these worlds
 Hearing these words of Arjuna, Vasudeva replied unto him, saying, 'Listen, O Partha, to this secret and ancient history as it is, O sinless one!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग वासुदेवनु अर्जुननिगॆ अर्थवत्ताद मातुगळिंद उत्तरिसिदनु: “अनघ! पार्थ! हिंदॆ नडॆद ई गुह्य वृत्तांतवन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनं वासुदेवः प्रत्युवाचार्थवद् वचः।  
@@ -590,6 +697,11 @@ Hearing these words of Arjuna, Vasudeva replied unto him, saying, 'Listen, O Par
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चतुर्मूर्तियाद नानु शाश्वतवागि लोकोद्धारदल्लि तॊडगिद्देनॆ. लोकगळ हितक्कागि नन्नन्नु नाने विभजन माडिकॊंडिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -614,6 +726,11 @@ Hearing these words of Arjuna, Vasudeva replied unto him, saying, 'Listen, O Par
 <details><summary>Ganguli</summary>
 
 I have four forms, eternally engaged as I am in protecting the worlds. Dividing my own Self, I ordain the good of the worlds. One form of mine, staying on the earth, is engaged in the practice of ascetic austerities. Another beholdeth the good and the evil deeds in the world. My third form, coming into the world of men, is engaged in action.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न ऒंदु मूर्तियु भूमिय मेलिद्दुकॊंडु तपश्चर्यवन्नु माडुत्तिदॆ. इन्नॊंदु जगत्तिनल्लि नडॆयुव ऒळ्ळॆयदु-कॆट्टवुगळन्नु नोडुत्तिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -644,6 +761,11 @@ I have four forms, eternally engaged as I am in protecting the worlds. Dividing 
 <details><summary>Ganguli</summary>
 
 My fourth form lieth down in sleep for a thousand years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नॊंदु मनुष्य लोकवन्नाश्रयिसि कर्मगळन्नु माडुत्तिरुत्तदॆ. नाल्कनॆय इन्नॊंदु सहस्रवर्षगळ पर्यंत निद्रावस्थॆयल्लि मलगिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -682,6 +804,11 @@ My fourth form lieth down in sleep for a thousand years.
 The form of mine which awaketh from sleep at the end of a thousand years, granteth, upon awakening, excellent boons to persons deserving of them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न ई मूर्तियु सहस्र वर्षगळ अंत्यदल्लि एळुत्तदॆ. आ कालदल्लि वरगळिगॆ अर्हरादवरु केळिद श्रेष्ठ वरगळन्नु अदु करुणिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यासौ वर्षसहस्रान्ते मूर्तिरुत्तिष्ठते मम।  
@@ -705,6 +832,11 @@ The form of mine which awaketh from sleep at the end of a thousand years, grante
 <details><summary>Ganguli</summary>
 
 The earth, knowing (on one occasion) that that time had come, asked of me a boon for (her son) Naraka. Hear, O Partha, what that boon was.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंतह ऒंदु कालवु बंदॊदगिदाग तिळिदु पृथ्वियु नरकनिगागि नन्निंद ऒंदु वरवन्नु केळिद्दळु. अदन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -732,6 +864,11 @@ The earth, knowing (on one occasion) that that time had come, asked of me a boon
 Possessed of the Vaishnava weapon, let my son become incapable of being slain by the gods and the Asuras. It behoveth thee to grant me that weapon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नन्न मगनु देव मत्तु असुररिंद अवध्यनागलि. अवनु वैष्णवास्त्रवन्नु हॊंदिरबेकु. ननगॆ इदन्नु दयपालिसबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवानां दानवानां च अवध्यस्तनयोऽस्तु मे।  
@@ -757,6 +894,11 @@ Possessed of the Vaishnava weapon, let my son become incapable of being slain by
 Hearing this prayer, I then gave, in days of old, the supreme and infallible Vaishnava weapon to the Earth's son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीतिय वरवन्नु केळि नानु भूमिय तनयनिगॆ अमोघवाद ई वैष्णवास्त्रवन्नु हिंदॆ नीडिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं वरमहं श्रुत्वा जगत्यास्तनये तदा।  
@@ -780,6 +922,11 @@ Hearing this prayer, I then gave, in days of old, the supreme and infallible Vai
 <details><summary>Ganguli</summary>
 
 I said also at that time these words, 'O Earth, let this weapon be infallible for the protection of Naraka.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळिगॆ हेळिद्दॆ: “ई अमोघ अस्त्रवु नरकनन्नु रक्षिसुत्तदॆ. इदु अवनल्लि इरुवाग यारू अवनन्नु वधिसलाररु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -809,6 +956,11 @@ None will be able to slay him.
 Protected by this weapon, thy son will always, in all the worlds, be invincible and crush all hostile hosts.' Saying, So be it! the intelligent goddess went away, her wishes fulfilled.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई अस्त्रदिंद निन्न मग परबलार्दननु सर्वलोकगळल्लि सर्वरिंद जयिसलसाध्यनागिरुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेनास्त्रेण ते गुप्तः सुतः परबलार्दनः।  
@@ -832,6 +984,11 @@ Protected by this weapon, thy son will always, in all the worlds, be invincible 
 <details><summary>Ganguli</summary>
 
 And Naraka also became invincible and always scorched his foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये आगलॆंदु हेळि बयसिदुदन्नु पडॆदु आ मनस्विनी देवियु होदळु. शत्रुतापन नरकनादरो अदरिंदागि दुराधर्षनागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -859,6 +1016,11 @@ And Naraka also became invincible and always scorched his foes.
 It was from Naraka, O Partha, that the ruler of the Pragjyotishas got this weapon of mine. There is none, in all the world, O sire, including even Indra and Rudra, who is unslayable by this weapon. It was for thy sake, therefore, that I baffled it, violating my promise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! अवनिंद नन्न आ अस्त्रवन्नु प्राग्ज्योतिषनु पडॆदनु. मारिष! अदरिंद इवनु लोकदल्लि इंद्र रुद्ररिगू अवध्यनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् प्राग्ज्योतिषं प्राप्तं तदस्त्रं पार्थ मामकम्।  
@@ -882,6 +1044,11 @@ It was from Naraka, O Partha, that the ruler of the Pragjyotishas got this weapo
 <details><summary>Ganguli</summary>
 
 The great Asura hath now been divested of that supreme weapon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निनगागिये हॊरतु बेरॆ याव कारणदिंदलू नानु अदन्नु नाशगॊळिसलिल्ल. पार्थ! हिंदॆ नानु लोक हितार्थक्कागि हेगॆ नरकनन्नु संहरिसिदॆनो हागॆ परमास्त्रवन्नु प्रयोगिसि युद्धदल्लि वैरि दुर्धर्ष सुरद्वेषी भगदत्तनन्नु संहरिसु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -939,6 +1106,11 @@ Slay now, O Partha, that invincible foe of thine, viz., Bhagadatta, enemy of the
 Thus addressed by the high-souled Kesava, Partha suddenly overwhelmed Bhagadatta with clouds of whetted arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म केशवनु हीगॆ हेळलु पार्थनु तक्षणवे भगदत्तनन्नु निशित बाणगळिंद मुच्चिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तदा पार्थः केशवेन महात्मना।  
@@ -958,6 +1130,11 @@ Thus addressed by the high-souled Kesava, Partha suddenly overwhelmed Bhagadatta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग महामन महाबाहु पार्थनु असंभ्रांतनागि नाराचदिंद आनॆय कुंभस्थळद मध्यदल्लि हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -982,6 +1159,11 @@ Thus addressed by the high-souled Kesava, Partha suddenly overwhelmed Bhagadatta
 <details><summary>Ganguli</summary>
 
 Then, the mighty-armed and high-souled Arjuna fearlessly struck a long arrow between the frontal globes of his enemy's elephant.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ बाणवु वज्रवु पर्वतवन्नु हॊगुवंतॆ मत्तु सर्पवु बिलवन्नु हॊगुवंतॆ पुंखगळॊंदिगॆ आनॆय ऒळ हॊक्कितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1033,6 +1215,11 @@ That arrow, splitting the elephant like the thunder splitting a mountain, penetr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महागजवु तन्न अंगांगगळन्नु निष्क्रियगॊळिसि ऎरडू दंतगळन्नु भूमिगॆ ऊरिकॊंडु, आर्तस्वरदल्लि कूगि प्राणगळन्नु तॊरॆयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1114,6 +1301,11 @@ Uttering a cry of distress, that huge elephant gave up the ghost.
 The son of Pandu then, with a straight shaft furnished with a crescent-shaped head, pierced the bosom of king Bhagadatta. His breast, being pierced through by the diadem-decked (Arjuna), king Bhagadatta, deprived of life, threw down his bow and arrows. Loosened from his head, the valuable piece of cloth that had served him for a turban, fell down, like a petal from a lotus when its stalk is violently struck.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग पांडवनु अर्धचंद्रद बिंबवुळ्ळ नतपर्व शरदिंद राजा भगदत्तन हृधयवन्नु बेधिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमोमयं जगन्मेने भगदत्तः प्रतापवान्।  
@@ -1148,6 +1340,13 @@ The son of Pandu then, with a straight shaft furnished with a crescent-shaped he
 And he himself, decked with golden garlands, fell down from his huge elephant adorned with golden housings, like flowering Kinsuka broken by the force of the wind from the mountain-top.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+किरीटियिंद भिन्नहृदयनाद राजा भगदत्तनु ऒडनॆये असु नीगिदनु. अवन कैयल्लिद्द बाण भत्तळिकॆगळु कॆळगॆ बिद्दवु.
+
+कमलद नाळवन्नु हॊडॆदरॆ कमलवु बीळुवंतॆ अवन शिरस्त्राण मत्तु श्रेष्ठ अंकुशगळु कॆळगॆ उरुळिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भिन्नहृदयो राजा भगदत्तः किरीटिना ॥ ४८ ॥  
@@ -1180,6 +1379,11 @@ And he himself, decked with golden garlands, fell down from his huge elephant ad
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हूगळिंद समृद्ध बॆट्टद कणगिलॆ मरवु भिरुगाळिय बडितक्कॆ सिलुकि बुडमेलागि बॆट्टद तुदियिंद कॆळक्कॆ बीळुवंतॆ सुवर्णमालॆयिंद अमलंकृतनागिद्द भगदत्तनु सुवर्णाभरण विभूषित पर्वतोपम आनॆय मेलिंद कॆळगॆ बिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1216,6 +1420,11 @@ And he himself, decked with golden garlands, fell down from his huge elephant ad
 The son of Indra then, having slain in battle that monarch who resembled Indra himself in prowess and who was Indra's friend, broke the other warriors of thy army inspired with hope of victory like the mighty wind breaking rows of trees.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति नरपति इंद्रविक्रमि इंद्रन सखनन्नु आहवदल्लि संहरिसि ऐंद्रियु विजयद आकांक्षॆयिंदिद्द निन्न कडॆय योधरन्नु चंडमारुतवु वृक्षगळन्नु ध्वंसमाडुवंतॆ ध्वंसमाडिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहत्य तं नरपतिमिन्द्रविक्रमं  
@@ -1227,6 +1436,11 @@ The son of Indra then, having slain in battle that monarch who resembled Indra h
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! इस प्रकार इन्द्रकुमार अर्जुनने इन्द्रके सखा तथा इन्द्रके समान ही पराक्रमी राजा भगदत्तको युद्धमें मारकर आपकी सेनाके अन्य विजयाभिलाषी वीर पुरुषोंको भी उसी प्रकार मार गिराया, जैसे प्रबल वायु वृक्षोंको उखाड़ फेंकती है॥५१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि संशप्तकवध पर्वदल्लि भगदत्तवध ऎन्नुव इप्पत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

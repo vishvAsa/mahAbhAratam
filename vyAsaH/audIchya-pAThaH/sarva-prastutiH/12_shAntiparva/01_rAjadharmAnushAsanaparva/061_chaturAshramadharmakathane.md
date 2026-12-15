@@ -14,6 +14,11 @@ title_full = "061 आश्रम-धर्मका वर्णन"
 
 आश्रम-धर्मका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+चतुराश्रमधर्मकथन (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "061 आश्रम-धर्मका वर्णन"
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'O mighty-armed one, listen now to me, O thou of prowess incapable of being baffled, as I mention the names of the four modes of life and the duties in respect of each.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “सत्यपराक्रमि! महाबाहो! युधिष्ठिर! नाल्कु आश्रमगळु मत्तु अवुगळल्लि नाल्कु वर्णदवर कर्मगळु एनु ऎन्नुवुदन्नु केळु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _भीष्मजी कहते हैं—_ सत्यपराक्र
 The four modes are Vanaprastha, Bhaikshya, Garhasthya of great merit, and Brahmacharya which is adopted by Brahmanas. Undergoing the purificatory rite in respect of bearing matted locks, after having gone through the rite of regeneration and performed for some time the rites in respect of the sacred fire and studied the Vedas, one should, with cleansed soul and senses under restraint, having first carefully performed all the duties of the mode called Garhasthya, proceed, with or without his wife, to the woods for adoption of the mode called Vanaprastha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मचर्य, महाश्रम गार्हस्थ्य, वानप्रस्थ, मत्तु भैक्षचर्यगळॆंब नाल्कु आश्रमगळिवॆ. नाल्कनॆयदन्नु केवल ब्राह्मणरु नडॆसुवंथद्दागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वानप्रस्थं भैक्ष्यचर्यं गार्हस्थ्यं च महाश्रमम्।  
@@ -94,6 +109,13 @@ The four modes are Vanaprastha, Bhaikshya, Garhasthya of great merit, and Brahma
 <details><summary>Ganguli</summary>
 
 Having studied the scriptures called Aranyakas, having drawn up his vital fluid and having retired from all worldly affairs, the virtuous recluse may then attain to an absorption with the eternal Soul knowing no decay.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जटाकरणसंस्कार मत्तु द्विजातित्ववन्नु पडॆदु, वेदगळन्नु तिळिदुकॊंडु, अधानादिकर्मगळन्नु[^bmr_12_061_61_1] मुगिसि, गृहस्थाश्रमदल्लि कृतकृत्यनागि, इंद्रियगळन्नु नियंत्रिसिकॊंडु पत्नियॊडनॆ अथवा पत्नियिल्लदे तानॊब्बने वानप्रस्थाश्रमक्कॆ तॆरळबेकु.
+
+[^bmr_12_061_61_1]: विवाहितनागि औपसनाग्निहोग्रवैश्वदेवादिगळन्नु माडुवुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -131,6 +153,11 @@ Having studied the scriptures called Aranyakas, having drawn up his vital fluid 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मविदनाद अवनु अल्लि अरण्यकशास्त्रगळन्नु चॆन्नागि तिळिदुकॊंडु ऊर्ध्वरेतस्कनागिद्दुकॊंडु आत्मनल्लि अविनाशी ब्रह्मस्वभाववन्नु हॊंदुवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रारण्यकशास्त्राणि समधीत्य स धर्मवित्।  
@@ -159,6 +186,11 @@ Having studied the scriptures called Aranyakas, having drawn up his vital fluid 
 <details><summary>Ganguli</summary>
 
 These are the indications of Munis that have drawn up their vital fluid. A learned Brahmana, O king, should first practise and perform them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! इवे ऊर्ध्वरेतस मुनिगळ लक्षणगळु. इवुगळु विप्रनु तप्पदे माडुव कर्तव्यगळु कूड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -193,6 +225,11 @@ The Brahmana, O king, that is desirous of emancipation, it is well known, is com
 Sleeping at that place (in the course of the wanderings) where evening overtakes him, without desire of bettering his situation, without a home, subsisting on whatever food is obtained (in charity), given to contemplation, practising self-restraint, with the senses under control, without desire, regarding all creatures equally, without enjoyments, without dislike to anything, the Brahmana possessed of learning, by adopting this mode of life, attains to absorption with the eternal Soul that knows no decay.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! ब्रह्मचर्यदल्लिद्द ब्राह्मणनु मोक्षवन्नु बयसिदरॆ अवनिगॆ भैक्षचर्यॆयन्नु स्वीकरिसुव अधिकारविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चरितब्रह्मचर्यस्य ब्राह्मणस्य विशाम्पते ।  
@@ -218,6 +255,11 @@ Sleeping at that place (in the course of the wanderings) where evening overtakes
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मुनियु जितेंद्रियनागिरबेकु. आसॆगळन्निट्टुकॊंडिरबारदु. मठ-कुटीरगळ्यावुवू इरबारदु. यावागलू संचारमाडुत्तले इरबेकु. सायंकालवु ऎल्लि आगुत्तदॆयो अल्लि तंगबेकु. दैवेच्छॆयिंद याव आहारवु ऎष्टु लभ्यवागुवुदो अष्टन्ने तिंदु जीवनिर्वहिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्रास्तमितशायी स्यान्निराशीरनिकेतनः ।  
@@ -237,6 +279,11 @@ Sleeping at that place (in the course of the wanderings) where evening overtakes
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आशारहितनागिद्दुकॊंडु, सर्ववन्नू समनागि काणुत्ता, निर्भोगियागि, निर्विकारनागि विप्रनु क्षेमाश्रमवन्नु पडॆदु अविनाशि ब्रह्मनॊडनॆ एकतॆयन्नु हॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -270,6 +317,11 @@ Sleeping at that place (in the course of the wanderings) where evening overtakes
 The person leading the Garhasthya mode of life should, after studying the Vedas, accomplish all the religious acts laid down for him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदगळन्नु अध्ययन माडि, सर्व कर्तव्यगळन्नू माडि, संतानवन्नु पडॆदु, सुखगळन्नु भोगिसि, समाहितनागि मुनिगळु कंड, पालिसलु कष्टकर धर्मवाद गार्हस्थ्यधर्मवन्नु पालिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधीत्य वेदान् कृतसर्वकृत्यः  
@@ -299,6 +351,11 @@ The person leading the Garhasthya mode of life should, after studying the Vedas,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गृहस्थनु तन्न पत्नियल्लिये तृप्तियन्नु हॊंदबेकु. ऋतुसमयदल्लि मात्र पत्नियॊडनॆ समागमिसबेकु. शठनू वंचकनू आगिरदे नित्यवू योगियागिरबेकु. मिताहारियागिद्दुकॊंडु देवताराधनॆयल्लि तत्परनागिरबेकु. कृतज्ञनागिरबेकु. सत्यवंतनू, मृदुस्वभावदवनू, दयाळुवू मत्तु क्षमाशीलनू आगिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वदारतुष्टस्त्वृतुकालगामी  
@@ -327,6 +384,11 @@ The person leading the Garhasthya mode of life should, after studying the Vedas,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गृहस्थाश्रमियु इंद्रियगळन्नु निग्रहिसिकॊंडु, विधेयनू जागरूकनू आगि हव्य-कव्यगळन्नु माडबेकु. सततवू द्विजरिगॆ अन्नदातनागिरबेकु. मात्सर्यविल्लदे सर्ववर्णदवरिगू नीडुववनागिरबेकु. नित्यवू यज्ञ-यागादिगळल्लि निरतनागिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +424,11 @@ The person leading the Garhasthya mode of life should, after studying the Vedas,
 He should beget children and enjoy pleasures and comforts. With careful attention he should accomplish all the duties of this mode of life that is applauded by ascetics and that is extremely difficult to go through (without transgressions).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! इदक्कॆ संबंधिसिदंतॆ महानुभाव महर्षिगळु नारायण गीतॆयन्नु उदाहरिसुत्तारॆ. महा अर्थवुळ्ळ, बहळ तपश्चरणॆयिंद प्रेरितवाद अदन्नु नानु हेळुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथात्र नारायणगीतमाहु-  
@@ -391,6 +458,11 @@ He should beget children and enjoy pleasures and comforts. With careful attentio
 He should be satisfied with his own wedded wife and should never approach her except her season. He should observe the ordinances of the scriptures, should not be cunning and deceitful. He should be abstemious in diet, devoted to the gods, grateful, mild, destitute of cruelty, and forgiving. He should be of a tranquil heart, tractable and attentive in making offerings to the gods and the Pitris.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“सत्य, सरळतॆ, अतिथिपूजन, धर्म-अर्थ मत्तु पत्नियॊंदिगॆ रतिसुख – हीगॆ लोकगळल्लि सुखगळन्नु अनुभविसुववनु परलोकदल्लियू सुखवन्नु अनुभविसुवनॆंदु नन्न अभिप्राय!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यार्जवं चातिथिपूजनं च  
@@ -412,6 +484,11 @@ He should be satisfied with his own wedded wife and should never approach her ex
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पत्नि-पुत्रर भरण-पोषणॆ, वेदगळ पारायण इवु गृहस्थाश्रमवन्नु आश्रयिसिरुव साधुगळ श्रेष्ठ कर्तव्यगळॆंदु परम ऋषिगळु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +515,11 @@ He should be satisfied with his own wedded wife and should never approach her ex
 <details><summary>Ganguli</summary>
 
 He should always be hospitable to the Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ याव ब्राह्मणनु यज्ञशीलनागि गार्हस्थ्यधर्मदल्लिद्दुकॊंडु गृहस्थवृत्तियन्नु यथावत्तागि शुद्धिगॊळिसुवनो अवनु स्वर्गलोकदल्लियू विशुद्ध फलवन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -474,6 +556,11 @@ He should be without pride, and his charity should not be confined to any one se
 In this connection, the illustrious and great Rishis cite a verse sung by Narayana himself, of grave import and endued with high ascetic merit. Listen to me as I repeat it.--'By truth, simplicity, worship of guests, acquisition of morality and profit, and enjoyment of one's own wedded wives, one should enjoy diverse kinds of happiness both here and hereafter.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु देहपरित्याग माडिदाग अवन इष्टकामगळॆल्लवू अक्षयवागुत्तवॆ. आ कामनॆगळु कण्णु-शिर-मुखगळन्नु पडॆदु अनंतकालदवरॆगॆ ऎल्ल रीतिय सेवॆगळन्नु माडुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य देहपरित्यागादिष्टाः कामाक्षया मताः।  
@@ -505,6 +592,11 @@ In this connection, the illustrious and great Rishis cite a verse sung by Naraya
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! कॆसरु-कॊळॆगळिंद युक्तनाद ब्रह्मचारियु एकांगियागि ऊटमाडबेकु. एकांगियागि जपवन्नाचरिसबेकु. एकांगियागि मलगिकॊळ्ळबेकु. ऒब्बनन्ने आचार्यनन्नागि आरिसिकॊंडु अवन सेवॆयल्लिये सदा निरतनागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्मरन्नेको जपन्नेकः सर्वानेको युधिष्ठिर।  
@@ -535,6 +627,11 @@ In this connection, the illustrious and great Rishis cite a verse sung by Naraya
 The great Rishis have said that support of sons and wives, and study of the Vedas, form the duties of those that lead this high mode of life. That Brahmana who, always engaged in the performance of sacrifices, duly goes through this mode of life and properly discharges all its duties, obtains blessed rewards in heaven. Upon his death, the rewards desired by him became deathless. Indeed, these wait upon him for eternity like menials ever on the alert to execute the commands of their master. Always attending to the Vedas, silently reciting the mantras obtained from his preceptor, worshipping all the deities, O Yudhishthira, dutifully waiting upon and serving his preceptor with his own body smeared with clay and filth, the person leading the Brahmacharya mode of life should always observe rigid vows and, with senses under control, should always pay attention to the instructions he has received. Reflecting on the Vedas and discharging all the duties (in respect of contemplation and overt acts), he should live, dutifully waiting upon his preceptor and always bowing unto him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मचारियु नित्यवू व्रतियागिद्दु, नित्यवू दीक्षापरनागि वेदाध्ययवन्नु माडुत्ता कर्तव्यकर्मगळन्नॆसगुत्ता गुरुविन मनॆयल्लिये सदा वासवागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मचारी व्रती नित्यं नित्यं दीक्षापरो वशी।  
@@ -559,6 +656,13 @@ The great Rishis have said that support of sons and wives, and study of the Veda
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गुरुवन्नु नमस्करिसुत्ता सततवू अवन शुश्रूषॆयन्नु माडुत्तिरबेकु. षट्कर्मगळन्नु[^bmr_12_061_61_2] बिडदे माडुत्तिरबेकु. आदरॆ गुरुशुश्रूषॆगॆ विरोधवागदंतॆ यावागलू अवुगळल्लिये निरतनागिरबारदु.
+
+[^bmr_12_061_61_2]: यजन, याजन, अध्ययन, अध्यापन, दान मत्तु प्रतिग्रहगळे षट्कर्मगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -590,6 +694,11 @@ The great Rishis have said that support of sons and wives, and study of the Veda
 Unengaged in the six kinds of work (such as officiating in the sacrifices of others), and never engaged with attachment to any kind of acts, never showing favour or disfavour to any one, doing good even unto his enemies, these, O sire, are the duties laid down for a Brahmacharin!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अधिकारदिंद नडॆदुकॊळ्ळबारदु. द्वेषिगळ सहवास माडबारदु. मगू! ब्रह्मचारि आश्रमगळिगॆ ई धर्मवु हेळल्पट्टिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चरत्यधिकारेण सेवेत द्विषतो न च।  
@@ -599,6 +708,11 @@ Unengaged in the six kinds of work (such as officiating in the sacrifices of oth
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अपने अधिकारका प्रदर्शन करते हुए व्यवहार न करे; द्वेष रखनेवालोंका सङ्ग न करे। वत्स युधिष्ठिर! ब्रह्मचारीके लिये यही आश्रम-धर्म अभीष्ट है॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि चतुराश्रमधर्मकथन ऎन्नुव अरवत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

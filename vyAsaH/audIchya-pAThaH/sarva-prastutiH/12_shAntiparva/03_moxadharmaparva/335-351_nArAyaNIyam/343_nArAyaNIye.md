@@ -14,6 +14,11 @@ title_full = "343 जनमेजयका प्रश्न, देवर्�
 
 जनमेजयका प्रश्न, देवर्षि नारदका श्वेतद्वीपसे लौटकर नर-नारायणके पास जाना और उनके पूछनेपर उनसे वहाँके महत्त्वपूर्ण दृश्यका वर्णन करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नारदनु श्वेतद्वीपक्कॆ होगि नर-नारायणरन्नु संधिसिदुदु (1-52).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "343 जनमेजयका प्रश्न, देवर्�
 "Arjuna said, 'How did Agni and Shoma, in days of yore, attain to uniformity in respect of their original nature? This doubt has arisen in my mind. Do thou dispel it, O slayer of Madhu!'
 
 "The highly and holy one said, 'I shall recite to thee, O son of Pandu, an ancient story of incidents originating from my own energy. Do thou listen to it with rapt attention! When four thousand Yugas according to the measure of the celestials elapse, the dissolution of the universe comes. The Manifest disappears into the Unmanifest. All creatures, mobile and immobile, meet with destruction. Light, Earth, Wind, all disappear. Darkness spreads over the universe which becomes one infinite expanse of water. When that infinite waste of water only exists like Brahma without second, it is neither day nor night. Neither aught nor naught exists; neither manifest nor unmanifest. Then only undifferentiated Brahman existed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “ब्रह्मन्! महदाख्यानवन्नु नीवु हेळिरुविरि. इदन्नु केळि सर्वमुनिगळू विस्मितरागिद्दारॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -301,6 +311,13 @@ _जनमेजय बोले—_ भगवन्! भगवान् ना�
 In consequence of his licentious assault on Ahalya, Indra was cursed by Gautama, her husband, through which Indra got a green beard on his face.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु लक्ष श्लोकगळिंद कूडिरुव विस्तार भारताख्यानदिंद उद्धरिसि नीनु हेळुत्तिरुव ई कथासमुदायवु बुद्धियॆंब कडॆगोलिनिंद ज्ञानवॆंब समुद्रवन्नु कडॆदु हॊरतॆगॆद अमृतदंतॆये इदॆ. मॊसरिनिंद बॆण्णॆयन्नु तॆगॆयुवंतॆ मत्तु मलय पर्वतदिंद गंधवन्नु तॆगॆयुवंतॆ मत्तु वेदगळिंद अरण्यकवन्नु उद्धरिसिदंतॆ मत्तु ओषधिगळिंद अमृतवन्नु तॆगॆयुवंतॆ भारतकथाभागरूपद ई अमृतवु समुद्धृतवागिदॆ. [^bmr_12_331_331_1]
+
+[^bmr_12_331_331_1]: इदक्कॆ मॊदलु भारतदर्शनदल्लि ई अधिक श्लोकगळिवॆ: शौनक उवाच।   सौते सुमहाख्यानं भवता परिकीर्तितम्।   यच्च्रुत्वा मुनयः सर्वे विस्मयं परमं गताः।।   सर्वाश्रमाभिगमनं सर्वतीर्थावगाहनम्।   न तथा फलदं सौते नारायणकथा यथा।।   पावितांग स्म संवृत्ताः श्रुत्वेमामादितः कथाम्।   नारायणाश्रयां पुण्यां सर्वपापप्रमोचनीम्।।   दुर्दर्शो भगवान्देवः सर्वलोकनमस्कृतः।   स ब्रह्मकैः सुरैः कृत्सैरन्न्यैश्चैव महर्षिभिः।।   दृष्टवान्नारदो यत्तु देवं नारायणं हरिम्।   नूनमेतद्ध्यनुमतं तस्य देवस्य सूतज।   यदृष्टवान् जगन्नाथमनिरुद्धतनौ स्थितम्।   यत्राद्रवत्पुनर्भूयो नारदो देवसत्तमौ।   नरनारायणौ द्रष्टुं करणं तद्ब्रवीहि मे।।   सूत उवाच।   तस्मिन्यज्ञे वर्तमाने राज्ञः पारिक्षितस्य वै।   कर्मांतरेषु विधिवद्वर्तमानेषु शौनक।।   कृष्णद्वैपायनं ऋषिं वेदनिधिं प्रभुम्।   परिपप्रच्च राजेंद्रः पितामहपितामहम्।।   स्वेतद्वीपान्निवृत्तेन नारदेन सुरर्षिणा।   ध्यायता भगवद्वाक्यं चेष्टितं किमतः परम्।।   बदर्याश्रमागम्यसमा गम्यच  तावृषी।   कियंतं कालमवसत्यां कथां पृष्टवांश्चसः ।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं शतसहस्राद्धि भारताख्यानविस्तरात् ॥ ११ ॥  
@@ -362,6 +379,11 @@ In consequence of his licentious assault on Ahalya, Indra was cursed by Gautama,
 Through that curse of Kausika Indra lost, also, his own testicles, which loss was afterwards (through the kindness of the other deities) made up by the substitution of the testicles of a ram.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपोनिधे! नारायण कथाश्रयवन्ने नीवु हेळिद्दीरि. आ भगवान् देव सर्वभूतात्मभावनने ईश.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपोनिधे त्वयोक्तं हि नारायणकथाश्रयम्।  
@@ -391,6 +413,11 @@ When in the sacrifice of king Sarjiati, the great Rishi Chyavana became desirous
 The Rishi paralysed Indra's arms. Incensed at the destruction of his sacrifice by Rudra, Daksha once more set himself to the practice of severe austerities and attaining to high puissance caused something like a third eye to appear on the forehead of Rudra for the destruction of Tripurasura. When Rudra addressed himself for the destruction of the triple city belonging to the Asuras, the preceptor of the Asuras, viz., Usanas, provoked beyond endurance, tore a matted lock from his own head and hurled it at Rudra. From that matted lock of Usanas sprang many serpents. Those serpents began to bite Rudra, at which his throat became blue. During a bygone period, viz., that connected with the Self-born Manu, it is said that Narayana had seized Rudra by the throat and hence did Rudra's throat become blue. On the occasion of churning the Ocean for raising the amrita, Vrihaspati of Angiras race sat on the shores of the Ocean for performing the rite of Puruscharana. When he took up a little water for the purpose of the initial achamana, the water seemed to him to be very muddy. At this Vrihaspati became angry and cursed the Ocean, saying,--Since thou continuest to be so dirty regardless of the fact of my having come to thee for touching thee, since thou hast not become clear and transparent, therefore from this day thou shalt be tainted with fishes and sharks and tortoises and other aquatic animals.
 
 From that time, the waters of the ocean have become infested with diverse kinds of sea-animals and monsters. Viswarupa, the son of Tashtri, formerly became the priest of the deities. He was, on his mother's side, related to the Asuras, for his mother was the daughter of an Asura. While publicly offering unto the deities their shares of sacrificial offerings, he privately offered shares thereof unto the Asuras. The Asuras, with their chief Hiranyakasipu at their head, then repaired to their sister, the mother of Viswarupa, and solicited a boon from her, saying,--The son Viswarupa by Tashtri, otherwise called Trisiras, is now the priest of the deities. While he gives unto the deities their shares of sacrificial offerings publicly, he gives us our shares of the same privately. In consequence of this, the deities are being aggrandised, and we are being weakened. It behoveth thee, therefore, to prevail upon him that he may take up our cause. Thus addressed by them, the mother of Viswarupa repaired to her son who was then staying in the Nandana woods (of Indra) and said unto him,--How is it, O son, that thou art engaged in aggrandising the cause of thy foes and weakening that of thy maternal uncles?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! अहो! नारायणन तेजस्सु दुर्दर्शवादुदु. कल्पद अंत्यदल्लि ब्रह्मादि सुररॆल्लरू, ऋषिगळू, गंधर्वरॊडनॆ चराचरगळॆल्लवू अवनन्ने प्रवेशिसुत्तवॆ. इल्लि अथवा दिवियल्लि इदक्किंत परम पावन तेजस्सु इल्ल ऎंदु तिळियुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -423,6 +450,11 @@ From that time, the waters of the ocean have become infested with diverse kinds 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल आश्रमगळिगॆ होगुवुदागली सर्वतीर्थगळिगॆ होगुवुदागली नारयणकथॆयु नीडुवष्टु फलवन्नु नीडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वाश्रमाभिगमनं सर्वतीर्थावगाहनम् ।  
@@ -448,6 +480,11 @@ From that time, the waters of the ocean have become infested with diverse kinds 
 It behoveth thee not to act in this way.--Viswarupa, thus solicited by his mother, thought that he should not disobey her words, and as the consequence of that reflection he went over to the side of Hiranyakasipu, after having paid proper respects to his mother.
 
 King Hiranyakasipu, upon the arrival of Trisiras, dismissed his old Hotri, viz., Vasishtha, the son of Brahma, and appointed Trisiras to that office. Incensed at this, Vasishtha cursed Hiranyakasipu, saying,--Since thou dismissest me and appointest another person as thy Hotri, this sacrifice of thine shall not be completed, and some Being the like of whom has not existed before will slay thee!--In consequence of this curse, Hiranyakasipu was slain by Vishnu in the form of a man-lion, Viswarupa, having adopted the side of his maternal relations, employed himself in severe austerities for aggrandising them. Impelled by the desire of causing him to swerve from his vows, Indra despatched to him many beautiful Apsaras. Beholding those celestial nymphs of transcendent beauty, the heart of Viswarupa became agitated. Within a very short time he became exceedingly attached to them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वपापप्रणाशन विश्वेश्वर हरिय ई कथॆयन्नु मॊदलिनिंदलू केळि नावॆल्लरू पावनरागिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -481,6 +518,11 @@ King Hiranyakasipu, upon the arrival of Trisiras, dismissed his old Hotri, viz.,
 Understanding that he had become attached to them, the celestial nymphs said unto him one day,--We shall not tarry here any longer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न आर्य धनंजयनु वासुदेवन सहायदिंद उत्तम जयवन्नु पडॆदनु. इदरल्लि अवनु अत्यंत अद्भुतवाद कार्यवन्नेनू माडिदंतागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चित्रं कृतवांस्तत्र यदार्यो मे धनंजयः।  
@@ -500,6 +542,11 @@ Understanding that he had become attached to them, the celestial nymphs said unt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+त्रैलोक्यनाथ विष्णुवु यारिगॆ सखनागि सहायवन्नु माडुत्तानो अवनिगॆ मूरु लोकगळल्लियू यावुदू अप्राप्यवल्लवॆंदु नन्न मत.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -524,6 +571,11 @@ Understanding that he had become attached to them, the celestial nymphs said unt
 <details><summary>Ganguli</summary>
 
 In fact, we shall return to that place whence we came.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! यार हित मत्तु श्रेयस्सिगॆ जनार्दननिद्दनो आ नन्न पूर्वजरु ऎल्लरू धन्यरे ऎंदु नन्न मत.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -563,6 +615,13 @@ The deities with Indra at their head addressed the sage, saying,--O holy one, yo
 In consequence of the Yoga attribute of Anima, he became very minute and entered the fibres of that lotus stalk. When the lord of the three worlds, the husband of Sachi, had thus disappeared from sight through fear of the sin of Brahmanicide, the universe became lordless. The attributes of Rajas and Tamas assailed the deities. The Mantras uttered by the great Rishis lost all efficacy. Rakshasas appeared everywhere The Vedas were about to disappear. The inhabitants of all the worlds, being destitute of a king, lost their strength and began to fall an easy prey to Rakshasas and other evil Beings. Then the deities and the Rishis, uniting together, made Nahusha, the son of Ayusha, the king of the three worlds and duly crowned him as such.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ भगवान् लोकपूजितनु तपस्सिनिंदलू नोडलु दॊरकुववनल्ल. अंथह श्रीवत्सांकविभूषणनन्नु अवरु साक्षात् कंडिद्दरु. [^bmr_12_331_331_2]
+
+[^bmr_12_331_331_2]: सुदृश्यो (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसाथ सुदृश्यो हि भगवान् लोकपूजितः।  
@@ -588,6 +647,13 @@ In consequence of the Yoga attribute of Anima, he became very minute and entered
 <details><summary>Ganguli</summary>
 
 Nahusha had on his forehead full five-hundred luminaries of blazing effulgence, which had the virtue of despoiling every creature of energy. Thus equipt Nahusha continued to rule heaven. The three worlds were restored to their normal condition.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिगिंतलू हॆच्चु धन्यनागिद्दवनु परमेष्ठिय मग नारदने सरि. नारद अव्ययनु अल्पतेजस्सिरुव ऋषियॆंदु ननगनिसुवुदिल्ल. श्वेतद्वीपक्कॆ होगि स्वयं हरियन्नु कंडनु.
+
+अल्लि निंतिद्द देव मत्तु अनिरुद्धरिब्बरन्नू नोडिद नारदनिगॆ अवर दर्शनवु देवप्रसाददिंदले दॊरकिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -618,6 +684,11 @@ Nahusha had on his forehead full five-hundred luminaries of blazing effulgence, 
 The inhabitants of the universe once more became happy and cheerful. Nahusha then said,--Everything that Indra used to enjoy is before me. Only, his spouse Sachi is not by. Having said this, Nahusha proceeded to where Sachi was and, addressing her, said,--O blessed lady, I have become the lord of the deities. Do thou accept me. Unto him Sachi replied, saying--Thou art, by nature, wedded to righteousness of behaviour. Thou belongest, again, to the race of Shoma.
 
 It behoveth thee not to assail another person's wife.--Nahusha, thus addressed by her, said,--The position of Indra is now being occupied by me. I deserve to enjoy the dominions and all the precious possessions of Indra. In desiring to enjoy thee there can be no sin. Thou wert Indra's and, therefore, should be mine. Sachi then said unto him,--I am observing a vow that has not yet been completed. After performing the final ablutions I shall come to thee within a few days. Extracting this promise from Indra's spouse, Nahusha left her presence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मुने! पुनः नारदनु नरनारायणरन्नु नोडलु बदरिकाश्रमक्कॆ एकॆ होदनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -651,6 +722,11 @@ It behoveth thee not to assail another person's wife.--Nahusha, thus addressed b
 <details><summary>Ganguli</summary>
 
 Meanwhile Sachi, afflicted with pain and grief, anxious to find her lord and assailed by her fear of Nahusha proceeded to Vrihaspati (the chief priest of the celestials). At the first sight Vrihaspati understood her to be struck with anxiety. He immediately had recourse to Yoga-meditation and learnt that she was intent upon doing what was necessary for restoring her husband to his true position. Vrihaspati then addressed her, saying,--Equipt with penances and the merit that will be thine in consequence of this vow that thou art observing, do thou invoke the boon-giving goddess Upasruti.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परमेष्ठिज नारदनु श्वेतद्वीपदिंद हिंदिरुगि बदरिकाश्रमवन्नु तलुपि आ ऋषिगळन्नु संदर्शिसि ऎष्टु समयदवरॆगॆ अल्लिद्दनु? अवनु एनन्नु केळिदनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -688,6 +764,11 @@ Meanwhile Sachi, afflicted with pain and grief, anxious to find her lord and ass
 Invoked by thee, she will appear and show thee where thy husband is dwelling.--While in the observance of that very austere vow, she invoked with the aid of proper Mantras the boon-giving goddess Upasruti. Invoked by Sachi, the goddess presented herself before her and said,--I am here at thy bidding. Invoked by thee I have come.
 
 What cherished wish of thine shall I accomplish? Bowing unto her with a bend of the head, Sachi said,--O blessed lady, it behoveth thee to show me where my husband is. Thou art Truth. Thou art Rita. Thus addressed, the goddess Upasruti took her to the lake Manasa. Arrived there, she pointed out to Sachi her lord Indra residing within the fibres of a lotus stalk. Beholding his spouse pale and emaciated, Indra became exceedingly anxious. And the lord of heaven said unto himself, Alas, great is the sorrow that has overtaken me. I have fallen off from the position that is mine. This my spouse, afflicted with grief on my account, finds out my lost self and comes to me here. Having reflected in this strain, Indra addressed his dear spouse and said,--In what condition art thou now? She answered him,--Nahusha invites me to make me his wife. I have obtained a respite from him, having fixed the time when I am to go to him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा श्वेतद्वीपदिंद हिंदिरुगिद आ महात्मनिगॆ महात्मराद नरनारायण ऋषिगळु अवनिगॆ एनन्नु हेळिदरु? इवॆल्लवन्नू नीनु हेळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -729,6 +810,11 @@ Unto her Indra then said, Go and say unto Nahusha that he should come to thee on
 Beholding the Queen of Indra come back to heaven, Nahusha addressed her saying, The time thou hadst fixed is over. Unto him Sachi said what Indra had directed her to say. Harnessing a number of great Rishis unto the vehicle he rode, Nahusha set out from his place for coming to where Sachi was living.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “यार प्रसाददिंद ई नारायणकथॆयन्नु हेळुत्तिद्देनो आ अमिततेजस्वी भगवंत व्यासनिगॆ समस्कारवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नमो भगवते तस्मै व्यासायामिततेजसे ॥ २९ ॥  
@@ -760,6 +846,11 @@ _वैशम्पायनजीने कहा—_ अमिततेजस�
 <details><summary>Ganguli</summary>
 
 The foremost of Rishis, viz., Agastya, born within a jar, of the vital seed of Maitravaruna, beheld those foremost of Rishis insulted by Nahusha in that way. Him Nahusha struck with his foot. Unto him, Agastya said,--Wretch, as thou hast betaken thyself to a highly improper act, do thou fall down on the Earth. Be transformed into a snake and do thou continue to live in that form as long as the Earth and her hills continue. As soon as these words were uttered by the great Rishi, Nahusha fell down from that vehicle. The three worlds once more became master-less. The deities and the Rishis then united together and proceeded to where Vishnu was and appealed to him for bringing about the restoration of Indra. Approaching him, they said,--O holy one, it behoveth thee to rescue Indra who is overwhelmed by the sin of Brahmanicide. The boon-giving Vishnu replied unto them, saying,--Let Sakra perform a Horse-sacrifice in honour of Vishnu. He will then be restored to his former position. The deities and the Rishis began to search for Indra, but when they could not find him, they went to Sachi and said unto her,--O blessed lady, go unto Indra and bring him here.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! महाद्वीप श्वेतवन्नु तलुपि अव्यय हरियन्नु कंडु परमात्मनु हेळिद कार्यभारवन्ने हृदयदल्लि हॊत्तु नारदनु हिंदिरुगि मेरु पर्वतक्कॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -796,6 +887,11 @@ The foremost of Rishis, viz., Agastya, born within a jar, of the vital seed of M
 Requested by them, Sachi once more proceeded to the lake Manasa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नंतर अवनु अष्टॊंदु दूर प्रयाणमाडियू क्षेमियागि पुनः अल्लिगॆ बंदुदु ऒळ्ळॆयदे आयितु ऎंदु तिळिदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्चादस्याभवद् राजन्नात्मनः साध्वसं महत्।  
@@ -819,6 +915,11 @@ Requested by them, Sachi once more proceeded to the lake Manasa.
 <details><summary>Ganguli</summary>
 
 Indra, rising from the lake, came to Vrihaspati. The celestial priest Vrihaspati then made arrangements for a great Horse-sacrifice, substituting a black antelope for a good steed every way fit to be offered up in sacrifice. Causing Indra, the lord of the Maruts, to ride upon that very steed (which was saved from slaughter) Vrihaspati led him to his own place. The lord of heaven was then adored with hymns by all the deities and the Rishis. He continued to rule in heaven, cleansed of the sin of Brahmanicide which was divided into four portions and ordained to reside in woman, fire, trees, and kine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर मेरुवन्नु बिट्टु गंधमादन पर्वतक्कॆ बंदु कूडले अल्लि विशाल बदरिकाश्रमदल्लि आकाशदिंद कॆळगिळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -848,6 +949,11 @@ It was thus that Indra, strengthened by the energy of a Brahmana, succeeded in s
 "'In days of yore, while the great Rishi Bharadwaja was saying his prayers by the side of the celestial Ganga, one of the three feet of Vishnu, when he assumed his three-footed form, reached that spot.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवनु पुराण ऋषिसत्तम देवरिब्बरू, महा आत्मनिष्ठ महाव्रतरु तपस्सन्नु नडॆसुत्तिद्दुदन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स ददृशे देवौ पुराणावृषिसत्तमौ।  
@@ -871,6 +977,11 @@ It was thus that Indra, strengthened by the energy of a Brahmana, succeeded in s
 <details><summary>Ganguli</summary>
 
 Beholding that strange sight, Bharadwaja assailed Vishnu with a handful of water, upon which Vishnu's bosom received a mark (called Sreevatsa). Cursed by that foremost of Rishis, viz., Bhrigu, Agni was obliged to become a devourer of all things. Once on a time, Aditi, the mother of the deities, cooked some food for her sons. She thought that, eating that food and strengthened by it, the deities would succeed in slaying the Asuras. After the food had been cooked. Vudha (the presiding deity of the luminary known by that name), having completed the observance of an austere vow, presented himself before Aditi and said unto her,--Give me alms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वलोकवन्नू बॆळगिसुव सूर्यनिगिंतलू अधिक तेजस्सिनिंद अवरिब्बरू कूडिद्दरु. श्रीवत्सलक्षणदिंद कूडिद्द आ पूज्यरिब्बरू जटामंडलगळन्नु धरिसिद्दरु. भुजगळल्लि हंसपक्षिय गुरुतुगळन्नू, कालुगळल्लि चक्रद गुरुतुगळन्नू हॊंदिद्दरु. विशालवक्षस्थळ मत्तु दीर्घभुजळिद्द अवरिगॆ नाल्कु वृषणगळिद्दवु. अरवत्तु हल्लुगळिद्दवु. ऎंटु कोरॆहल्लुगळिद्दवु. मेघसमूहगळिंद बरुव गुडुगिन ध्वनियुळ्ळवरागिद्दरु. सुंदर वदनवुळ्ळवरागिद्दरु. विशाल हणॆयुळ्ळवरागिद्दरु. सुंदर हल्लुगळू सुंदर नासिकवू अवरद्दागित्तु. आ देवर शिरगळु छत्रसदृशवागिद्दवु. इंथह लक्षणसंपन्नराद महापुरुषरॆंदु ख्यातराद अवरन्नु नारदनु  नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -935,6 +1046,11 @@ Repairing to that sacred water, do thou bathe there.--Counselled by the Rishi, S
 While he was thus gratified with the delicious breeze that fanned him, the trees around him (moved by jealousy) put forth their flowers for making a display and extorting his praise. Displeased at this conduct of the trees because it was dictated by jealousy, the Rishi cursed them, saying,--Henceforth, ye shall not be able to put forth your flowers at all times.--In days of yore, for doing good to the world, Narayana took birth as the great Rishi Vadavamukha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बरन्नू नोडि नारदनु हृष्टनादनु. अवरु अवनन्नु प्रतियागि पूजिसिदरु, स्वागतवॆंदरु मत्तु कुशलवन्नु केळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आतपत्रेण सदृशे शिरसी देवयोस्तयोः।  
@@ -957,6 +1073,11 @@ While he was thus gratified with the delicious breeze that fanned him, the trees
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ पुरुषोत्तमरिब्बरन्नू नोडि मनस्सिनल्लिये “श्वेतद्वीपदल्लि नानु नोडिद सर्वभूतनमस्कृत ऋषिसत्तमरे इवरु” ऎंदु योचिसिदनु. हीगॆ मनस्सिनल्ले योचिसि प्रदक्षिणॆ माडि शुभ कुशमय पीठदल्लि नारदनु कुळितुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1024,6 +1145,11 @@ Incensed at this, the Rishi, with the heat of his body, caused the waters of the
 Himavat replied unto him, saying,--Rudra is the bridegroom already selected by me for my daughter.--Angry at this reply, Bhrigu said,--Since thou refusest my suit for the hand of thy daughter and insultest me thus, thou shalt no longer abound with jewels and gems. To this day, in consequence of the Rishi's words, the mountains of Himavat have not any jewels and gems. Even such is the glory of the Brahmanas. It is through the favour of the Brahmanas that the Kshatriyas are able to possess the eternal and undeteriorating Earth as their wife and enjoy her.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपस्सु, यशस्सु मत्तु तेजस्सुगळ वासस्थानरागिद्द अवरिब्बरु शमदमोपेत ऋषिगळू विधिवत्तागि पूर्वाह्णिक कर्मगळन्नु पूरैसि अनंतर अव्यग्ररिब्बरू नारदनन्नु पाद्य-अर्घ्यगळिंद पूजिसिदरु. नृप! आह्निक क्रियॆयगळन्नु माडि मुगिसिद्द अवरिब्बरू पीठगळल्लि कुळितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तौ तपसां वासौ यशसां तेजसामपि ॥ ४२ ॥  
@@ -1059,6 +1185,11 @@ Himavat replied unto him, saying,--Rudra is the bridegroom already selected by m
 The power of the Brahmanas, again, is made up of Agni and Shoma. The universe is upheld by that power and, therefore, is upheld by Agni and Shoma united together.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु अल्लि कुळितिरलु आ प्रदेशवु आज्याहुतिगळिंद उंटाद महाज्वालॆगळिंद युक्तवाद अग्निगळिंद प्रकाशिसुवंतॆ प्रकाशिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पीठयोश्चोपविष्टौ तौ कृतातिथ्याह्निकौ नृप।  
@@ -1089,6 +1220,11 @@ The power of the Brahmanas, again, is made up of Agni and Shoma. The universe is
 <details><summary>Ganguli</summary>
 
 It is said that Surya and Chandramas are the eyes of Narayana. The rays of Surya constitute my eyes. Each of them, viz., the Sun and the Moon, invigorate and warm the universe respectively. And because of the Sun and the Moon thus warming and invigorating the universe, they have come to be regarded as the Harsha (joy) of the universe. It is in consequence of these acts of Agni and Shoma that uphold the universe that I have come to be called by the name of Hrishikesa, O son of Pandu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बळिक आतिथ्यवन्नु पडॆदु सुखासीनरागि विश्रांतिहॊंदिद नारदनिगॆ नारायणनु ई मातन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1129,6 +1265,11 @@ Indeed, I am the boon-giving Isana, the Creator of the universe. Through virtue 
 My complexion also is of that foremost of gems called Harit. It is for these reasons that I am called by the name of Hari. I am the highest abode of all creatures and am regarded by persons conversant with the scriptures to be identical with Truth or Nectar. I am, for this reason, called by learned Brahmanas by the name of Ritadhama (abode of Truth or Nectar). When in days of yore the Earth became submerged in the waters and lost to the view, I found her out and raised her from the depths of the Ocean. For this reason the deities adore me by the name of Govinda.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नम्म पराप्रकृतियाद पूज्य सनातन परमात्मनन्नु नीनु श्वेतद्वीपदल्लि ईगताने नोडि बंदॆयल्लवे?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपीदानीं स भगवान् परमात्मा सनातनः ॥ ४६ ॥  
@@ -1166,6 +1307,11 @@ _नर-नारायण बोले—_ देवर्षे! क्या 
 Sipivishta is another name of mine. The word Sipi indicates a person that has no hair on his body. He who pervades all things in the form of Sipi is known by the name of Sipivishta. The Rishi Yaksha, with tranquil soul, in many a sacrifice invoked me by the name Sipivishta. It is for this reason that I came to bear this secret name.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “नानु पुरुष, श्रीमान्, विश्वरूपधर, अव्ययनन्नु नोडिदॆनु. सर्व लोकगळू ऋषिगळॊंदिगॆ देवतॆगळू अवनल्लिये इवॆ. सनातनराद निम्मन्नु नोडि अवनन्नु नोडुत्तिरुवंतॆये भासवागुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्टो मे पुरुषः श्रीमान् विश्वरूपधरोऽव्ययः ॥ ४७ ॥  
@@ -1199,6 +1345,11 @@ _नारदजीने कहा—_ भगवन्! मैंने वि�
 Yaksha of great intelligence, having adored me by the name Sipivishta, succeeded in restoring the Niruktas which had disappeared from the surface of the Earth and sunk into nether regions. I was never born. I never take birth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अव्यक्तरूपवन्नु धरिसिरुव हरियु याव लक्षणगळिंद कूडिरुवनो अवे लक्षणगळिंद व्यक्तरूपधरराद नीविब्बरू कूडिद्दीरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्यापि चैनं पश्यामि युवां पश्चन् सनातनौ ॥ ४८ ॥  
@@ -1227,6 +1378,11 @@ Yaksha of great intelligence, having adored me by the name Sipivishta, succeeded
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि आ देवन पक्कदल्लिये निम्मिब्बरन्नू नोडिद्दॆ. परमात्मनिंद कळुहिसल्पट्ट नानु नेरवागि इल्लिगे आगमिसिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1259,6 +1415,11 @@ Yaksha of great intelligence, having adored me by the name Sipivishta, succeeded
 Nor shall I ever be born.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मन मक्कळाद निम्मिब्बरन्नु बिट्टु तेजस्सु, यशस्सु मत्तु श्रीगळिंद कूडिरुव अवन सदृशरादवरु ई मूरु लोकगळल्लियू बेरॆ यारिद्दारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 को हि नाम भवेत् तस्य तेजसा यशसा श्रिया।  
@@ -1282,6 +1443,11 @@ Nor shall I ever be born.
 <details><summary>Ganguli</summary>
 
 I am the Kshetrajna of all creatures. Hence am I called by the name of Aja (unborn). I have never uttered anything base or anything that is obscene.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलु अवनु ननगॆ क्षेत्रज्ञ ऎंदु करॆयल्पडुवुदर कुरितु हेळिदनु. हागॆये अवनु अवन हिंदिन मत्तु मुंदॆ आगुव अवतारगळ कुरितु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1309,6 +1475,11 @@ I am the Kshetrajna of all creatures. Hence am I called by the name of Aja (unbo
 The divine Saraswati who is Truth's self, who is the daughter of Brahma and is otherwise called by the name of Rita, represents my speech and always dwells in my tongue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिरुव पुरुषरु श्वेतवर्णदवरु मत्तु पंचेंद्रियगळन्नु वर्जिसिदवरु. अवरॆल्लरू ज्ञानिगळु मत्तु पुरुषोत्तमन भक्तरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र ये पुरुषाः श्वेताः पञ्चेन्द्रियविवर्जिताः।  
@@ -1328,6 +1499,11 @@ The divine Saraswati who is Truth's self, who is the daughter of Brahma and is o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु सदा देवनन्नु अर्चिसुत्तारॆ. अवनू कूड अवरॊंदिगॆ रमिसुत्तानॆ. द्विजप्रियनाद भगवान् परमात्मनु भक्तप्रियनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1352,6 +1528,11 @@ The divine Saraswati who is Truth's self, who is the daughter of Brahma and is o
 <details><summary>Ganguli</summary>
 
 The existent and the non-existent have been merged by me in my Soul.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ विश्वभुक् सर्वग बांधव भक्तवत्सल देवनु सदा भागवतप्रियनु. अर्चिसिदरॆ रमिसुववनु. अवने कर्त, कारण मत्तु कार्य. अवनु अतिबल. द्युति.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1404,6 +1585,11 @@ The Rishis dwelling in Pushkara, which is regarded as the abode of Brahman, call
 The cessation of separate conscious existence by identification with Supreme Brahman is the highest attribute or condition for a living agent to attain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्वेतद्वीपद आचॆ स्वप्रकाशदिंदले प्रकाशितवाद तेजःपुंजवाद तेजस्सॆंदे विख्यात प्रदेशदल्लि अवनु तन्नन्नु तपस्सिनल्लि तॊडगिसिकॊंडिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसा योज्य सोऽऽत्मानं श्वेतद्वीपात् परं हि यत्।  
@@ -1429,6 +1615,11 @@ The cessation of separate conscious existence by identification with Supreme Bra
 And since I have never swerved from that attribute or condition, I am, therefore, called by the name of Achyuta. The Earth and the Firmament are known to extend in all directions. And because I uphold them both, therefore am I called by the name of Adhokshaja.
 
 Persons conversant with the Vedas and employed in interpreting the words used in those scriptures adore me in sacrifices by calling upon me by the same name. In days of yore, the great Rishis, while engaged in practising severe austerities, said,--No one else in the universe than the puissant Narayana, is capable of being called by the name of Adhokshaja. Clarified butter which sustains the lives of all creatures in the universe constitutes my effulgence. It is for this reason that Brahmanas conversant with the Vedas and possessed of concentrated souls call me by the name of Ghritarchis. There are three well-known constituent elements of the body. They have their origin in action, and are called Bile, Phlegm, and Wind. The body is called a union of these three. All living creatures are upheld by these three, and when these three become weakened, living creatures also become weakened. It is for this reason that all persons conversant with the scriptures bearing on the science of Life call me by the name of Tridhatu. The holy Dharma is known among all creatures by the name of Vrisha, O Bharata. Hence it is that I am called the excellent Vrisha in the Vedic lexicon called Nighantuka. The word 'Kapi' signifies the foremost of boars, and Dharma is otherwise known by the name of Vrisha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मूरु लोकगळल्लियू अवनु शांतियन्नु स्थापिसिद्दानॆ. सिद्धर भावितात्मर शुभ बुद्धियिंद नैष्ठिक व्रतवन्नु आश्रयिसिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1458,6 +1649,11 @@ It is for this reason that that lord of all creatures, viz., Kasyapa, the common
 The deities and the Asuras have never been able to ascertain my beginning, my middle, or my end. It is for this reason that I am sung as Anadi, Amadhya and Ananta. I am the Supreme Lord endued with puissance, and I am the eternal witness of the universe (beholding as I do its successive creations and destructions). I always hear words that are pure and holy, O Dhananjaya, and never hold anything that is sinful. Hence am I called by the name of Suchisravas. Assuming, in days of old, the form of a boar with a single tusk, O enhancer of the joys of others, I raised the submerged Earth from the bottom of the ocean. From this reason am I called by the name of Ekasringa. While I assumed the form of mighty boar for this purpose, I had three humps on my back. Indeed, in consequence of this peculiarity of my form at that time that I have come to be called by the name of Trikakud (three-humped). Those who are conversant with the science propounded by Kapila call the Supreme Soul by the name of Virincha. That Virincha is otherwise called the great Prajapati (or Brahman). Verily I am identical with Him, called Virincha, in consequence of my imparting animation to all living creatures, for I am the Creator of the universe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि सूर्यनु सुडुवुदिल्ल. सोमनु बॆळगुवुदिल्ल. देवेशन दुश्चर तपस्सु नडॆयुत्तिरुव अल्लि वायुवू बीसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तत्र सूर्यस्तपति न सोमोऽभिविराजते।  
@@ -1481,6 +1677,11 @@ The deities and the Asuras have never been able to ascertain my beginning, my mi
 <details><summary>Ganguli</summary>
 
 The preceptors of Sankhya philosophy, possessed of definite conclusions (regarding all topics), call me the eternal Kapila staying in the midst of the solar disc with but Knowledge for my companion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विश्वभुक् देवनु भूमियिंद ऎंटु अंगुलगळष्टु ऎत्तरवागिरुव वेदियल्लि तोळुगळन्नु मेलक्कॆत्ति उत्तराभिमुखनागि ऒंदे कालिनल्लि निंतु षडंगयुक्त वेदगळन्नु आवर्तनॆमाडुत्ता अत्यंत कठोर तपस्सन्नु तपिसुत्तिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1528,6 +1729,11 @@ In consequence of that weapon thus breaking into pieces, I came to be called by 
 "The blessed and holy one said, 'When Rudra and Narayana became thus engaged in battle, all the universe became suddenly filled with anxiety. The deity of fire ceased to accept libations of even the purest clarified butter duly poured in sacrifices with the aid of Vedic Mantras. The Vedas no longer shone by inward light in the minds of the Rishis of cleansed souls. The attributes of Rajas and Tamas possessed the deities. The Earth trembled.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्म, ऋषिगळु, स्वयं पशुपति, उळिद विबुधश्रेष्ठरु, दैत्य-दानव-राक्षसरु, नागरु, सुपर्णरु, गंधर्वरु, सिद्धरु, राजर्षिगळु ऎल्लरू विधियुक्तवाद हव्य-कव्यगळन्नु सततवागि अर्पिसुत्तले इरुत्तारॆ. अवॆल्लवू देवन चरणगळन्ने हॊंदुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साङ्गानावर्तयन् वेदांस्तपस्तेपे सुदुश्चरम् ।  
@@ -1567,6 +1773,11 @@ In consequence of that weapon thus breaking into pieces, I came to be called by 
 The vault of the firmament seemed to divide in twain. All the luminaries became deprived of their splendour. The Creator, Brahman, himself fell from his seat. The Ocean itself became dry. The mountains of Himavat became riven. When such dire omens appeared everywhere, O son of Pandu, Brahma surrounded by all the deities and the high-souled Rishis, soon arrived at that spot where the battle was raging. The four-faced Brahma, capable of being understood with the aid of only the Niruktas, joined his hands and addressing Rudra, said,--Let good happen to the three worlds. Throw down thy weapons, O lord of the universe, from desire of benefiting the universe. That which is unmanifest, indestructible, immutable, supreme, the origin of the universe, uniform, and the supreme actor, that which transcends all pairs of opposites, and is inactive, has, choosing to be manifested, been pleased to assume this one blessed form, (for though double, the two but represent the same form). This Nara and Narayana (the displayed forms of Supreme Brahman) have taken birth in the race of Dharma. The foremost of all deities, these two are observers of the highest vows and endued with the severest penances. Through some reason best known to Him, I myself have sprung from the attribute of His Grace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एकांतगतबुद्धियिंद ऒप्पिसुव क्रियॆगळॆल्लवन्नू स्वयं देवनु शिरसा प्रतिग्रहिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 याः क्रियाः सम्प्रयुक्ताश्च एकान्तगतबुद्धिभिः।  
@@ -1590,6 +1801,11 @@ The vault of the firmament seemed to divide in twain. All the luminaries became 
 <details><summary>Ganguli</summary>
 
 Eternal as thou art, for thou hast ever existed since all the past creations, thou too hast sprung from His Wrath.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ज्ञानिगळाद महात्मगळिगू प्रियतररादवरु मूरु लोकगळल्लियू अवनिगॆ बेरॆ यारू इल्ल ऎंदु तिळिदिद्देनॆ. आदुदरिंद नानु एकांतिकवन्नु नडॆसिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1628,6 +1844,11 @@ With myself then, these deities, and all the great Rishis, do thou adore this di
 [^g12_12_343_6_n3]: The sense is that Arjuna was only the ostensible instrument.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परमात्मनिंद कळुहिसल्पट्ट नानु नेरवागि इल्लिगे बंदॆनु. स्वयं भगवान् देव हरिये ननगॆ इदन्नु हेळिदनु. ईग नानु अवनल्लिये तत्परनागि निम्मॊडनॆ इल्लिये इद्दुबिडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इह चैवागतस्तेन विसृष्टः परमात्मना।  
@@ -1638,6 +1859,11 @@ With myself then, these deities, and all the great Rishis, do thou adore this di
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यहाँ भी मैं उन्हीं परमात्माके भेजनेसे आया हूँ। स्वयं भगवान् श्रीहरिने मुझसे ऐसा कहा था। अब मैं उन्हींकी आराधनामें तत्पर हो आप दोनोंके साथ यहाँ नित्य निवास करूँगा॥६६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि नारायणीय ऎन्नुव मुन्नूरामूवत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

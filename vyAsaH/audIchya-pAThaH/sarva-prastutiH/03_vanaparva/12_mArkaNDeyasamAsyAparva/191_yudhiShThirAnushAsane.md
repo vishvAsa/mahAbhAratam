@@ -14,6 +14,11 @@ title_full = "191 भगवान् कल्किके द्वारा �
 
 भगवान् कल्कीके द्वारा सत्ययुगकी स्थापना और मार्कण्डेयजीका युधिष्ठिरके लिये धर्मोपदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कल्कियिंद कृतयुगद प्रारंभ (1-16). आत्मवन्नु धर्मदल्लि तॊडगिसिकॊळ्ळबेकॆंदु मार्कंडेयनु युधिष्ठिरनिगॆ उपदेशिसुवुदु (17-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "191 भगवान् कल्किके द्वारा �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “चोररन्नु नाशमाडि अवनु महायज्ञ अश्वमेधदल्लि विधिवत्तागि ई भूमियन्नु द्विजरिगॆ ऒप्पिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -53,6 +63,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु स्वयंभुविनिंद विहितवाद मर्यादॆगळन्नु पुनः स्थापनॆमाडि पुण्यकरवू यशकरवू आद कर्मगळन्नु माडि वृद्धाप्यदल्लि वनदल्लि वासिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -82,6 +97,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 <details><summary>Ganguli</summary>
 
 "Markandeya continued, 'Having exterminated the thieves and robbers, Kalki will, at a great Horse-sacrifice, duly give away this earth to the Brahmanas, and having established anew the blessed rectitude ordained by the Self-create, Kalki, of sacred deeds and illustrious reputation, will enter a delightful forest, and the people of this earth will imitate his conduct, and when the Brahmanas will have exterminated the thieves and robbers, there will be prosperity everywhere (on earth).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन शीलवन्ने लोकवासिगळाद मनुष्यरु अनुसरिसुवरु. विप्ररिंद चोररु नाशगॊळ्ळलु कृतयुगदल्लि क्षेमवुंटागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -120,6 +140,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 <details><summary>Ganguli</summary>
 
 And as the countries of the earth will one after another be subjugated, that tiger among Brahmanas, Kalki, having placed deer skins and lances and tridents there, will roam over the earth, adored by foremost Brahmanas and showing his regard for them and engaged all the while in slaughtering thieves and robbers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ विप्रशार्दूल कल्कियु जयिसिद देशगळल्लि कृष्णाजिन, शक्ति, त्रिशूल मत्तु आयुधगळन्नु स्थापिसि, मानिनिगळाद द्विजोत्तम विप्रेंद्ररिंद स्तुतिसल्पट्टु, सदा दस्युगळ वधॆयल्लि निरतनागि भूमियल्लि संचरिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -169,6 +194,13 @@ And as the countries of the earth will one after another be subjugated, that tig
 And he will exterminate the thieves and robbers amid heart-rending cries of 'Oh, father--' 'Oh, mother!--'O son!' and the like, and O Bharata, when sin will thus have been rooted out and virtue will flourish on arrival of the Krita age, men will once more betake themselves to the practice of religious rites.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवनु दस्युगळ नाशवन्नु नडॆसुत्तिरुवाग अवरु हा तंदे! हा मगने! ऎंदु दारुणवागि कूगि करॆयुत्तिरुवुदु केळिबरुत्तदॆ.
+
+भारत! कृतवु प्राप्तवादाग अधर्मवु विनाशवागि धर्ववु वृद्धियागुत्तदॆ. आग जनरु क्रियाशालिगळागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हा मातस्तात पुत्रेति तास्ता वाचः सुदारुणाः।  
@@ -203,6 +235,11 @@ And he will exterminate the thieves and robbers amid heart-rending cries of 'Oh,
 And in the age that will set in, viz., the Krita, well-planted gardens and sacrificial compounds and large tanks and educational centres for the cultivation of Brahmanic lore and ponds and temples will re-appear everywhere.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृतयुगदल्लि उद्यानगळु, चैत्यगळु, तटाकगळु, मत्तु वटगळु मत्तु विविध यज्ञक्रियॆगळु नडॆयुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरामाश्चैव चैत्याश्च तटाकावसथास्तथा ।  
@@ -228,6 +265,11 @@ And in the age that will set in, viz., the Krita, well-planted gardens and sacri
 <details><summary>Ganguli</summary>
 
 And the ceremonies and rites of sacrifices will also begin to be performed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरु साधुगळागिरुत्तारॆ; मुनिगळु तपस्विगळागुत्तारॆ; पाषंडगळागिद्द आश्रमगळु सत्यदल्लि नॆलॆगॊळ्ळुत्तवॆ मत्तु जनरु प्रजॆगळागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -271,6 +313,11 @@ And the ceremonies and rites of sacrifices will also begin to be performed.
 And the Brahmanas will become good and honest, and the regenerate ones, devoted to ascetic austerities, will become Munis and the asylums of ascetics, which had before been filled with wretches will once more be homes of men devoted to truth, and men in general will begin to honour and practise truth. And all seeds, sown on earth, will grow, and, O monarch, every kind of crop will grow in every season. And men will devotedly practise charity and vows and observances, and the Brahmanas devoted to meditation and sacrifices will be of virtuous soul and always cheerful, and the rulers of the earth will govern their kingdoms virtuously, and in the Krita age, the Vaisyas will be devoted to the practices of their order.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! बित्तिद बीजगळॆल्लवू बॆळॆयुत्तवॆ मत्तु ऎल्ल ऋतुगळल्लियू बॆळॆगळु बॆळॆयुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेष्वृतुषु राजेन्द्र सर्वं सस्यं भविष्यति।  
@@ -290,6 +337,11 @@ And the Brahmanas will become good and honest, and the regenerate ones, devoted 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नररु दानगळल्लि व्रतगळल्लि नियमगळल्लि निरतरागिरुत्तारॆ. विप्ररु जप-यज्ञपररागि, धर्मवन्ने बयसि संतोषदिंदिरुत्तारॆ. राजरु ई वसुंधरॆयन्नु धर्मदिंद पालिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -321,6 +373,13 @@ And the Brahmanas will become good and honest, and the regenerate ones, devoted 
 <details><summary>Ganguli</summary>
 
 And the Brahmanas will be devoted to their six-fold duties (of study, teaching, performance of sacrifices on their own account, officiating at sacrifices performed by others, charity and acceptance of gifts), and the Kshatriyas will be devoted to feats of prowess. And Sudras will be devoted to service of the three (high) orders,
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृतयुगदल्लि वैश्यरु व्यवहारदल्लि निरतरागिरुत्तारॆ; विप्ररु षट्कर्म निरतरागिरुत्तारॆ; क्षत्रियरु रक्षणॆयल्लि तॊडगिरुत्तारॆ मत्तु शूद्ररु ई मूरु वर्णदवर शुश्रूषॆयल्लि निरतरागिरुत्तारॆ[^bmr_03_189_189_1].
+
+[^bmr_03_189_189_1]: कृतयुगदल्लि वर्णबेधविरुवुदिल्लवॆंदु हिंदिन श्लोकगळल्लि हेळलागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -356,6 +415,11 @@ And the Brahmanas will be devoted to their six-fold duties (of study, teaching, 
 "These, O Yudhishthira, are the courses of the Krita, the Treta, the Dwapara and the succeeding age.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु वर्णिसिद इदु कृतयुग, त्रेत, मत्तु द्वापर हागू युगद अंत्यकालगळ धर्म.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष धर्मः कृतयुगे त्रेतायां द्वापरे तथा ॥ १४ ॥  
@@ -385,6 +449,13 @@ And the Brahmanas will be devoted to their six-fold duties (of study, teaching, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! युगगळ संख्यॆगळन्नु सर्वलोकगळिगू तिळिदिदॆ. ननगॆ नॆनपिद्दष्टु कळॆद मत्तु मुंदादवुगळॆल्लवन्नू नानु हेळिद्देनॆ. वायुवु हेळिद्द इदन्नु ऋषिगळु पुराणदल्लि संग्रहिसिद्दारॆ[^bmr_03_189_189_2].
+
+[^bmr_03_189_189_2]: वायुपुराण .
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते सर्वमाख्यातमतीतानागतं तथा।  
@@ -404,6 +475,11 @@ And the Brahmanas will be devoted to their six-fold duties (of study, teaching, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चिरंजीवियाद नानु बहळ बारि ई संसारमार्गवन्नु नोडिद्देनॆ अनुभविसिद्देनॆ. अवुगळन्नु नानु निनगॆ हेळिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -425,6 +501,11 @@ And the Brahmanas will be devoted to their six-fold duties (of study, teaching, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ईग अच्युत! भ्रातृगळॊंदिगॆ धर्मसंशयवन्नु होगलाडिसुव नन्न ई मातुगळन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं चैवापरं भूयः सह भ्रातृभिरच्युत।  
@@ -444,6 +525,11 @@ And the Brahmanas will be devoted to their six-fold duties (of study, teaching, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मभृतरल्लि श्रेष्ठ! निन्न आत्मवन्नु धर्मदॊडनॆ जोडिसिको! राज! धर्मात्मने इल्लिय मत्तु नंतरद सुखवन्नु अनुभविसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -469,6 +555,11 @@ And the Brahmanas will be devoted to their six-fold duties (of study, teaching, 
 <details><summary>Ganguli</summary>
 
 I have now narrated to thee everything. I have also told thee, O son of Pandu, the periods embraced by the several Yugas as generally known.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! नानु निनगॆ हेळुव ई शुभ वाणियन्नु केळु. ऎंदू ब्राह्मणनन्नु सोलिसुव कर्तव्यवन्नु माडबेड! कोपगॊंड ब्राह्मणनु प्रतिज्ञॆयिंद लोकगळन्ने नाशपडिसुत्तानॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -512,6 +603,11 @@ Vaisampayana continued, "Hearing these words of Markandeya, the royal head of th
 "Markandeya, hearing this, answered, 'Be merciful to all creatures, and devoted to their good.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “मार्कंडेयन मातन्नु केळि कुरुगळ प्रवर नृप धीमंत परमद्युतियु श्रेष्ठवाद ई मातन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मार्कण्डेयवचः श्रुत्वा कुरूणां प्रवरो नृपः ॥ २१ ॥  
@@ -538,6 +634,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“मुने! नानु प्रजॆगळन्नु संरक्षिसबेकादरॆ याव धर्मवन्नु पालिसबेकु? स्वधर्मदिंद च्युतिहॊंददे नानु हेगॆ नडॆदुकॊळ्ळलि?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -576,6 +677,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Love all creatures, scorning none. Be truthful in speech, humble, with passions under complete control, and always devoted to the protection of thy people.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “सर्वभूतगळिगॆ दयावंतनागिरु. अनसूयकनागि अवर हितगळल्लि निरतनागिरु. निन्नदे मक्कळंतॆ प्रजॆगळ रक्षणॆयल्लि निरतनागिरु. अधर्मवन्नु तॊरॆदु धर्मदल्लि नडॆ. पितृगळन्नु मत्तु देवतॆगळन्नु पूजिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दयावान् सर्वभूतेषु हितो रक्तोऽनसूयकः ॥ २३ ॥  
@@ -611,6 +717,11 @@ _मार्कण्डेयजीने कहा—_ राजन्! त�
 Practise virtue and renounce sin, and worship thou the manes and the god and whatever thou mayst have done from ignorance or carelessness, wash them off and expiate them by charity. Renouncing pride and vanity, be thou possessed to humility and good behaviour. And subjugating the whole earth, rejoice thou and let happiness be thine. This is the course of conduct that accords with virtue. I have recited to thee all that was and all that will be regarded as virtuous.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अप्रमाददिंद माडिदवुगळन्नु उत्तम दानगळिंद जयिसु. मानवन्नु तॊरॆ. विनीतनागु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रमादाद् यत् कृतं तेऽभूत् सम्यग् दानेन तज्जय।  
@@ -632,6 +743,13 @@ Practise virtue and renounce sin, and worship thou the manes and the god and wha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्व पृथिवियन्नू गॆद्दु संतोषगॊंडु सुखियागु. हिंदिन मत्तु मुंदिन ई धर्मवन्नु नानु निनगॆ हेळिद्देनॆ.
+
+भुवियल्लि हिंदिन मुंदिनवुगळॆल्लवू निनगॆ तिळिदिवॆ. आदुदरिंद मगू! निन्न हृदयदल्लिरुव ई परिक्लेशवन्नु तॊरॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -668,6 +786,11 @@ Practise virtue and renounce sin, and worship thou the manes and the god and wha
 There is nothing appertaining to the past or the future that is unknown to thee. Therefore, O son, take not to heart this present calamity of thine. They that are wise are never overwhelmed when they are persecuted by Time. O thou of mighty arms, the very dwellers of heaven cannot rise superior to Time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! मगू! कालदिंद प्रचोदितरागि ई कालदल्लि सर्व दिवौकसरू प्रजॆगळू गॊंदलगळल्लिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राज्ञास्तात न मुह्यन्ति कालेनापि प्रपीडिताः।  
@@ -698,6 +821,11 @@ There is nothing appertaining to the past or the future that is unknown to thee.
 Time afflicts all creatures. O sinless one, let not doubt cross thy mind regarding the truth of what I have told thee, for, if thou sufferest doubt to enter thy heart, thy virtue will suffer diminution!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! नानु निनगॆ हेळिदुदर कुरितु तुंबा विचारमाडबेड. नन्न वचनगळ मेलॆ अतियाद शंकॆये निन्न धर्मलोपक्कॆ कारणवागबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुह्यन्ति हि प्रजास्तात कालेनापि प्रचोदिताः।  
@@ -722,6 +850,11 @@ Time afflicts all creatures. O sinless one, let not doubt cross thy mind regardi
 <details><summary>Ganguli</summary>
 
 O bull of the Bharata race, thou art born in the celebrated family of the Kurus. Thou shouldst practise that which I have told thee, in thought, word and deed.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! प्रथितवाद कुरुगळ वंशदल्लि जनिसिरुवॆ. ईग कर्मदल्लि, मनस्सिनल्लि मत्तु मातिनल्लि ऎल्लवन्नू आचरिसु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -768,6 +901,13 @@ O bull of the Bharata race, thou art born in the celebrated family of the Kurus.
 Yudhishthira answered, "O thou foremost of the regenerate ones, at thy command I will certainly act according to all the instructions thou hast given me, and which, O lord, are all so sweet to the ear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “विभो! द्विजश्रेष्ठ! नीनु हेळिद मातुगळु केळलु मनोहरवागिवॆ. निन्न शासनदंतॆ माडलु प्रयत्निसुत्तेनॆ.
+
+विप्रेंद्र! नन्नल्लि लोभविल्ल, भयविल्ल मत्तु मत्सरविल्ल. प्रभो! नीनु ननगॆ हेळिदुदॆल्लवन्नु माडुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् त्वयोक्तं द्विजश्रेष्ठ वाक्यं श्रुतिमनोहरम् ॥ ३१ ॥  
@@ -812,6 +952,11 @@ O foremost of Brahmanas, avarice and lust I have none, and neither fear nor prid
 Vaisampayana continued, "Having listened to the words of the intelligent Markandeya, the sons of Pandu, O king, along with the wielder of the bow called Saranga, and all those bulls among Brahmanas, and all others that were there, became filled with joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! आ महात्म पांडवन मातुगळन्नु केळि शांर्ङ्गधन्विय सहित पांडवरु हर्षितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा तु वचनं तस्य मार्कण्डेयस्य धीमतः ॥ ३३ ॥  
@@ -847,6 +992,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 And having heard those blessed words appertaining to olden time, from Markandeya gifted with wisdom, their hearts were filled with wonder."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धीमंत मार्कंडेयनिंद शुभ कथनगळन्नु, पुराणद वर्णनॆगळन्नु केळि अवरु विस्मितरादरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा कथां शुभां श्रुत्वा मार्कण्डेयस्य धीमतः।  
@@ -856,6 +1006,11 @@ And having heard those blessed words appertaining to olden time, from Markandeya
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 बुद्धिमान् मार्कण्डेयजीके मुखसे वह मंगलमयी कथा सुनकर पुराणोक्त बातोंका ज्ञान हो जानेसे सब लोग बड़े ही विस्मित और प्रसन्न हुए॥३५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि मार्कंडेयसमस्यापर्वदल्लि युधिष्ठिरानुशासनदल्लि नूराऎंभत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "021 दस होताओंसे सम्पन्न हो�
 
 दस होताओंसे सम्पन्न होनेवाले यज्ञका वर्णन तथा मन और वाणीकी श्रेष्ठताका प्रतिपादन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ ब्राह्मण दंपतिगळ संवादवन्नु मुंदुवरॆसि हेळिदुदु (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "021 दस होताओंसे सम्पन्न हो�
 <details><summary>Ganguli</summary>
 
 "The Brahmana said, 'In this connection is cited the following ancient story.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “ई विषयदल्लि पुरातन इतिहासवॊंदन्नु उदाहरिसुत्तारॆ. हत्तु होतृगळु याव रीतियल्लि यज्ञमाडिदरॆंबुवुदन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -200,6 +210,11 @@ The knower (or Jiva), encased in subtle form, lives within the gross body that i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तिळियबेकागिरुव ऎल्लवू चित्तरूपवागिवॆ. ई चित्तवु ज्ञानवन्नु अपेक्षिसुत्तदॆ. वीर्यदिंद हुट्टुव ई शरीरदल्लिरुव शरीरधारियु ई चित्तवन्नु तिळिदिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वमेवाथ विज्ञेयं चित्तं ज्ञानमवेक्षते।  
@@ -228,6 +243,11 @@ The knower (or Jiva), encased in subtle form, lives within the gross body that i
 <details><summary>Ganguli</summary>
 
 The bearer of the body is the Garhapatya fire. From that is produced another. Mind is the Ahavaniya fire. Into it is poured the oblation. From that was produced the Veda (or Word); (then was born Mind); Mind (desirous of creation) sets itself on the Veda (or the Word). Their arises form (or colour) undistinguished by particular colours.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शरीरधारि जीवने गार्हपत्याग्नियु. अदरिंद इन्नॊंदु अग्नियु हुट्टिकॊळ्ळुत्तदॆ. अदे आहवनीय अग्नियाद मनस्सु. अदरल्लि हविस्सन्नु हाकुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -266,6 +286,11 @@ It runs towards the Mind.'" [^g14_14_21_1_n1] [^g14_14_21_1_n2]
 "The Brahmana's wife said, 'Why did Word first arise and why did Mind arise afterwards, seeing that Word starts into existence after having been thought upon by Mind? Upon that authority can it be said that Mati (Prana) takes refuge in Mind. Why, again, in dreamless slumber, though separated from Mind, does not Prana apprehend (all objects)?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग वाचस्पतियु हुट्टुत्तानॆ. अवनन्नु समान वायुवु नोडुत्तदॆ. आग रूपवु हुट्टिकॊळ्ळुत्तदॆ. अदु मनस्सिन कडॆ ओडुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वाचस्पतिर्जज्ञे तं मनः पर्यवेक्षते।  
@@ -295,6 +320,11 @@ It runs towards the Mind.'" [^g14_14_21_1_n1] [^g14_14_21_1_n2]
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणियु हेळिदळु: “मॊदलु वाक्कु हेगॆ हुट्टिकॊंडितु? हेगॆ तानॆ अदर नंतर मनस्सु हुट्टिकॊंडितु? मनस्सु योचिसिद नंतरवे मातु हॊरबरुत्तदॆयल्लवे?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -326,6 +356,11 @@ _ब्राह्मणी बोली—_ प्रियतम! किस �
 What is that which restrains it then?'" [^g14_14_21_2_n1]
 
 [^g14_14_21_2_n1]: The last question seems to be this: in dreamless slumber, the mind disappears totally. If it is the mind upon which Prana rests, why does not Prana also disappear? It is seen to separate itself from mind, for it continues to exist while mind does not exist. If so, i.e., if existing, as it must be admitted to do, why does it not apprehend objects? What is it that restrains its powers of apprehension?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याव विज्ञानयोगदिंद बुद्धियु चित्तवन्नु आश्रयिसिदॆ? बुद्धियु सुषुप्तवागिरुवाग अदु विषयगळ कडॆ होगदंतॆ यारु तडॆयुत्तारॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -363,6 +398,11 @@ What is that which restrains it then?'" [^g14_14_21_2_n1]
 "The Brahmana said, 'The Apana breath, becoming the lord (i.e., bringing the Prana under its control), in consequence of such lordship over it, makes it identical with itself. That restrained motion of the Prana breath (which for the time becomes identical with that of the Apana) has been said to be the motion of the mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “अपानवु बुद्धिय पतियागि अदन्नु अपानद कडॆगे सॆळॆदॊय्युत्तदॆ. अपानद कडॆ होगुव बुद्धियन्ने मनस्सॆंदु हेळुत्तारॆ. आदुदरिंदले मनस्सु वाक्कन्नु नोडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामपानः पतिर्भूत्वा तस्मात् प्रेषत्यपानताम्।  
@@ -388,6 +428,11 @@ _ब्राह्मणने कहा—_ प्रिये! अपान �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वाक्कु मत्तु मनस्सुगळ कुरितु नीनु केळिद प्रश्नॆगॆ अवॆरडर नडुवॆ नडॆद संवादवन्नु हेळुत्तेनॆ. अदरल्लिये निनगॆ उत्तरवु सिक्कुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रश्नं तु वाङ्‌मनसोर्मां यस्मात् त्वमनुपृच्छसि।  
@@ -412,6 +457,11 @@ _ब्राह्मणने कहा—_ प्रिये! अपान �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वाक्कु मत्तु मनस्सु ऎरडू जीवात्मन बळि होगि केळिदवु: “विभो! नम्मिब्बरल्लि यारु श्रेष्ठरॆंदु हेळु. नम्म ई संशयवन्नु निवारिसु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -443,6 +493,11 @@ _ब्राह्मणने कहा—_ प्रिये! अपान �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्से श्रेष्ठवॆंदु भगवंतनु हेळलु, सरस्वतियु “नाने निनगॆ कामधेनुवंतॆ ऎल्लवन्नू ऒदगिसिकॊडुत्तिद्देनॆ” ऎंदळु. अदक्कॆ जीवात्मनु हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -485,6 +540,11 @@ Hence the mind is dependent upon Prana, not Prana upon the mind. Therefore, in d
 "The Brahmana said, 'Know that I have two minds, immovable and movable. That which is immovable is, verily, with me; the movable is in your dominion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“स्थावर-जंगमगळॆरडू नन्न मनस्सु ऎन्नुवुदन्नु तिळिदुको. ग्रहिसबहुदाद स्थावर जगत्तॆल्लवू नन्न बळियल्लिदॆ. इंद्रियातीतवाद स्वर्गादि जंगम विषयगळॆल्लवू निन्न अधीनदल्लिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थावरं जङ्गमं चैव विद्ध्युभे मनसी मम।  
@@ -515,6 +575,11 @@ _ब्राह्मण देवता कहते हैं—_ प्र�
 That mind is verily called movable which, in the form of Mantra, letter, or voice, is referable to your dominion. Hence, thou art superior (to the other mind which concerns itself with only the external world).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न विषयवाद मंत्र, वर्ण, अथवा स्वरगळु जंगमद कुरितादरॆ मनस्सू अदन्ने हिंबालिसि होगुत्तदॆ. आदुदरिंद नीने श्रेष्ठळागिरुवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु तं विषयं गच्छेन्मन्त्रो वर्णः स्वरोऽपि वा।  
@@ -543,6 +608,11 @@ That mind is verily called movable which, in the form of Mantra, letter, or voic
 <details><summary>Ganguli</summary>
 
 But since, coming of thy own accord, O beautiful one, thou enterest into the engagement (about the fruition of all wishes), therefore, filling myself with breath, I utter thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शोभने! सरस्वति! स्वयं नीने बंदु ननगॆ हीगॆ हेळिदुदरिंद नीनु उच्छ्वासद समयदल्लि मातनाडलारॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -594,6 +664,11 @@ The goddess Word used always to dwell between Prana and Apana. But, O blessed on
 "The Brahmana said, 'The Word that is generated in the body by Prana, then attains to Apana from Prana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाभागे! देवी! प्राण-अपानगळ मध्यॆ नीनु नित्यवू नॆलसिरुवॆ. प्राणद प्रेरणॆयिल्लदे नीनु अपानद कडॆगॆ होदाग प्रजापतिय बळिसारि भगवंतने प्रसन्ननागु ऎंदु प्रार्थिसुवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणापानान्तरे देवी वाग् वै नित्यं स्म तिष्ठति।  
@@ -620,6 +695,11 @@ The goddess Word used always to dwell between Prana and Apana. But, O blessed on
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग प्राणवु वाणिगॆ पुष्टियन्नु कॊडुव सलुवागि पुनः प्रकटवागुत्तदॆ. आदुदरिंद उसिरन्नु ऎळॆदुकॊळ्ळुवाग यावुदे मातु हॊरडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्राणः प्रादुरभूद् वाचमाप्याययन् पुनः।  
@@ -644,6 +724,11 @@ The goddess Word used always to dwell between Prana and Apana. But, O blessed on
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वाणियु नित्यवू ऎरडु प्रकारगळल्लि इरुत्तदॆ: घोषयुक्तवागि मत्तु निर्घोषवागि. घोषयुक्त वाणिगिंतलू घोषरहित वाणिये श्रेष्ठवादुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -671,6 +756,13 @@ The goddess Word used always to dwell between Prana and Apana. But, O blessed on
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई उत्तम निर्घोष वाणियु हसुविनंतॆ हालन्नीयुत्तदॆ मत्तु ब्रह्मवादिनियाद इदु सततवू शाश्वतवादुदन्ने नीडुत्तदॆ.
+
+शुचिस्मिते! हसुविनंथह ई मातु दिव्यप्रभावगळिंद कूडिद्दु दिव्यवादुदु. सूक्ष्मवागि हरिदुबरुव इवॆरडर नडुविन अंतरवन्नु नोडु!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -714,6 +806,11 @@ The goddess Word used always to dwell between Prana and Apana. But, O blessed on
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणियु हेळिदळु: “हिंदॆ माते हॊरडदिद्दाग मातनाड बयसिद सरस्वती देवियु याव मातन्नाडिदळु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुत्पन्नेषु वाक्येषु चोद्यमाना विवक्षया।  
@@ -755,6 +852,13 @@ _ब्राह्मणीने पूछा—_ नाथ! जब वाक�
 Then transformed into Udana and issuing out of the body, envelops all the quarters, with Vyana. After that, she dwells in Samana. Even in this way did Word formerly speak. Hence Mind, in consequence of being immovable, is distinguished, and the goddess Word, in consequence of being movable, is also distinguished."'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “वाणियु शरीरदल्लिन प्राणदिंद हुट्टुत्तदॆ. प्राणदिंद अपानवन्नु सेरुत्तदॆ. नंतर उदानवागि देहवन्नु त्यजिसि व्यानदिंद दिववॆल्लवन्नू आवरिसुत्तदॆ.
+
+अनंतर समानदल्लि अदु नॆलॆसुत्तदॆ. हीगॆ हिंदॆ देवियु हेळिदळु. आदुदरिंद मनस्सु अदर स्थावरत्वदिंद विशिष्टवादुदु. हागॆये वाग्देवियु अवळ जंगमत्वदिंद विशिष्टळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणेन या सम्भवते शरीरे  
@@ -772,6 +876,11 @@ Then transformed into Udana and issuing out of the body, envelops all the quarte
 _ब्राह्मणने कहा—_ प्रिये! वह वाक् प्राणके द्वारा शरीरमें प्रकट होती है, फिर प्राणसे अपानभावको प्राप्त होती है। तत्पश्चात् उदानस्वरूप होकर शरीरको छोड़कर व्यानरूपसे सम्पूर्ण आकाशको व्याप्त कर लेती है। तदनन्तर समान वायुमें प्रतिष्ठित होती है। इस प्रकार वाणीने पहले अपनी उत्पत्तिका प्रकार बताया था।[*] इसलिये स्थावर होनेके कारण मन श्रेष्ठ है और जंगम होनेके कारण वाग्देवी श्रेष्ठ हैं॥२५-२६॥
 
 [*]: इस श्लोकका सारांश इस प्रकार समझना चाहिये—पहले आत्मा मनको उच्चारण करनेके लिये प्रेरित करता है, तब मन जठराग्निको प्रज्वलित करता है। जठराग्निके प्रज्वलित होनेपर उसके प्रभावसे प्राणवायु अपानवायुसे जा मिलता है। उसके बाद वह वायु उदानवायुके प्रभावसे ऊपर चढ़कर मस्तकमें टकराता है और फिर व्यानवायुके प्रभावसे कण्ठ-तालु आदि स्थानोंमें होकर वेगसे वर्ण उत्पन्न कराता हुआ वैखरीरूपसे मनुष्योंके कानमें प्रविष्ट होता है। जब प्राणवायुका वेग निवृत्त हो जाता है, तब वह फिर समानभावसे चलने लगता है।
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अनुगीतायां ब्राह्मणगीता ऎन्नुव इप्पत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

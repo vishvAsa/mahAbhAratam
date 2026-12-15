@@ -14,6 +14,11 @@ title_full = "235 ब्राह्मणके कर्तव्यका प
 
 ब्राह्मणके कर्तव्यका प्रतिपादन करते हुए कालरूप नदको पार करनेका उपाय बतलाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्राह्मणर कर्तव्यगळ प्रतिपादनॆ; कालस्वरूप नदियन्नु दाटुव उपाय (1-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +38,11 @@ title_full = "235 ब्राह्मणके कर्तव्यका प
 <details><summary>Ganguli</summary>
 
 "Vyasa said, 'The knowledge called Trayi which occurs in the Vedas and their branches should be acquired. That knowledge is to be derived from the Richs, the Samans, and the sciences called Varna and Akshara. There are besides, the Yajuses and the Atharvans. In the six kinds of acts indicated in these, dwells the Divine Being.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “ब्राह्मणनु वेददल्लि हेळिरुव त्रयीविद्यॆयन्नु अंगगळ समेत अध्ययन माडबेकु. ऋक्, साम, वर्ण, अक्षर, यजुस् मत्तु अथर्व ई षट्कर्मगळल्लि पांडित्यविरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _व्यासजी कहते हैं—_ बेटा! ब्राह�
 They that are well-versed in the declarations of the Vedas, that have knowledge of the Soul, that are attached to the quality of Goodness, and that are highly blessed, succeed in understanding the origin and the end of all things. A Brahmana should live in the observance of the duties laid down in the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदवाददल्लि कुशलरागिरुव, अध्यात्मविषयदल्लि कुशलरागिरुव सत्त्ववंत महाभागरु सृष्टि-लयगळन्नु काणुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदवादेषु कुशला ह्यध्यात्मकुशलाश्च ये ॥ २ ॥  
@@ -103,6 +118,11 @@ They that are well-versed in the declarations of the Vedas, that have knowledge 
 He should do all his acts like a good man of restrained soul. He should earn his livelihood without injuring any creature. Having derived knowledge from the good and wise, he should control his passions and propensities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ धर्मदिंद नडॆदुकॊंडु शिष्टाचार क्रियॆगळन्नु आचरिसबेकु. भूतगळिगॆ विरुद्धवागद वृत्तियल्लि द्विजनु तॊडगिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंरोधेन भूतानां वृत्तिं लिप्सेत वै द्विजः।  
@@ -122,6 +142,11 @@ He should do all his acts like a good man of restrained soul. He should earn his
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शिष्ट शास्त्रविचक्षण सत्पुरुषरिंद शास्त्रज्ञानवन्नु पडॆदुकॊळ्ळबेकु. लोकदल्लि स्वधर्मद क्रियॆगळन्ने माडुत्ता सत्यसंगरनागिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +179,15 @@ He should do all his acts like a good man of restrained soul. He should earn his
 Well-versed in the scriptures, he should practise those duties that have been laid down for him, and do all acts in this world guided by the quality of goodness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गृहस्थ द्विजनु ई आरु कर्मगळल्लिये तॊडगिरबेकु. शद्धदाननागि सततवू ऐदु यज्ञगळिंद[^bmr_12_227_227_1] आराधिसबेकु.
+
+[^bmr_12_227_227_1]: ब्रह्मयज्ञ, देवयज्ञ, पितृयज्ञ, भूतयज्ञ मत्तु मनुष्ययज्ञ. अध्यापनं ब्रह्मयज्ञः पितृयज्ञस्तु तर्पणम्।   होम दैवो बलिर्भौतो नृयज्ञोऽतिथिपूजनम्।।   (मनुस्मृति) वेदगळन्नु हेळुवुदु ब्रह्मयज्ञ, तर्पणकॊडुवुदु पितृयज्ञ, होममाडुवुदु देवयज्ञ, वैश्वदेवबलियन्नु कॊडुवुदु भूतयज्ञ मत्तु अतिथिसत्कारवु मनुष्ययज्ञ. (भारत दर्शन)
+
+धृतिमाननू, अप्रमत्तनू, दांतनू, धर्मविदुवू, आत्मवंतनू आगिरबेकु. हर्ष-भय-क्रोधगळन्नु तॊरॆदिरुव ब्राह्मणनु नाशहॊंदुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चभिः सततं यज्ञैः श्रद्दधानो यजेत च।  
@@ -180,6 +214,11 @@ Well-versed in the scriptures, he should practise those duties that have been la
 Leading even the domestic mode of life., the Brahmana should be observant of the six acts already spoken of. His heart full of faith, he should worship the deities in the five well-known sacrifices. Endued with patience, never heedless, having self-control, conversant with duties, with a cleansed soul, divested of joy, pride, and wrath, the Brahmana should never sink in languor.
 
 Gifts, study of the Vedas, sacrifices, penances, modesty, guilelessness, and self-restraint,--these enhance one's energy and destroy one's sins. One endued with intelligence should be abstemious in diet and should conquer one's senses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दान, अध्ययन, यज्ञ, तपस्सु, लज्जॆ, सरळतॆ, इंद्रिय निग्रह – इवु तेजस्सन्नु वर्धिसुत्तवॆ मत्तु पापगळन्नु नाशगॊळिसुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -214,6 +253,11 @@ Gifts, study of the Vedas, sacrifices, penances, modesty, guilelessness, and sel
 Indeed, having subdued both lust and wrath, and having washed away all his sins, he should strive for attaining to Brahma. He should worship the Fire and Brahmanas, and bow to the deities. He should avoid all kinds of inauspicious discourse and all acts of unrighteous injury. This preliminary course of conduct is first laid down for a Brahmana. Subsequently, when knowledge comes, he should engage himself in acts, for in acts lies success.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मेधावियु हीगॆ पापगळन्नु कळॆदुकॊंडु अल्पाहारियू जितेंद्रियनू आगिद्दु, काम-क्रोधगळन्नु वशपडिसिकॊंडु ब्रह्मपदवन्नु बयसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धूतपाप्मा च मेधावी लघ्वाहारो जितेन्द्रियः ॥ ८ ॥  
@@ -240,6 +284,11 @@ Indeed, having subdued both lust and wrath, and having washed away all his sins,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अग्निगळन्नु, ब्राह्मणरन्नु, मत्तु देवतॆगळन्नु अर्चिसबेकु मत्तु नमस्करिसबेकु. हिंसॆ मत्तु अधर्मयुक्त कटुवाणियन्नु वर्जिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -277,6 +326,13 @@ Indeed, having subdued both lust and wrath, and having washed away all his sins,
 The Brahmana who is endued with intelligence succeeds in crossing the stream of life that is so difficult to cross and that is so furious and terrible, that has the five senses for its waters that has cupidity for its source, and wrath for its mire. He should never shut his eyes to the fact that Time stands behind him in a threatening attitude.--Time who is the great stupefier of all things, and who is armed with very great and irresistible force, issuing from the great Ordainer himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे हिंदिनिंद नडॆदुकॊंडु बंदिरुव वृत्तियन्नु ब्राह्मणनिगॆ विधिसलागिदॆ. ज्ञानमार्गदिंद कर्मगळन्नु माडुवुदरिंद कर्मगळु सिद्धिसुत्तवॆ.
+
+पंचेंद्रियगळे घोर नीरागिरुव, लोभवे दुस्तर तीरगळागिरुव, कोपवे कॆसरागिरुव मत्तु दाटलु कष्टकरवागिरुव ई संसारवॆंब नदियन्नु बुद्धिवंतने दाटबल्लनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानागमेन कर्माणि कुर्वन् कर्मसु सिध्यति।  
@@ -302,6 +358,11 @@ The Brahmana who is endued with intelligence succeeds in crossing the stream of 
 <details><summary>Ganguli</summary>
 
 Generated by the current of Nature, the universe is being ceaselessly carried along.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+काम-क्रोधगळिंद हुट्टुव आ नदियु अत्यंत मोहगॊळिसुवंथहुदु. आ विधिधृष्ट महाबलशाली प्रवाहवु जगत्तन्नु सततवू तन्न सुळिगळल्लि सिलुकिसिकॊंडु मोहगॊळिसि तन्नदे प्रवाहदल्लि कॊंडॊय्युत्तिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -333,6 +394,17 @@ Generated by the current of Nature, the universe is being ceaselessly carried al
 <details><summary>Ganguli</summary>
 
 The mighty river of Time, overspread with eddies constituted by the years, having the months for its waves and the seasons for its current, the fortnights for its floating straw and grass, and the rise and fall of the eyelids for its froth, the days and the nights for its water, and desire and lust for its terrible crocodiles, the Vedas and sacrifices for its rafts, and the righteousness of creatures for its islands, and Profit and Pleasure for its springs, truthfulness of speech and Emancipation for its shores, benevolence for the trees that float along it, and the yugas for the lakes along its course,--the mighty river of Time,--which has an origin as inconceivable as that of Brahma itself, is ceaselessly bearing away all beings created by the great Ordainer towards the abode of Yama.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कालवे महानदवु. वर्षगळे सुळिगळु. मासगळु अलॆगळु. ऋतुगळु अदर वेग. पक्षगळु तीरदल्लि बॆळॆयुव सस्यगळु.
+
+निमेष-उन्मेषगळु अदर नॊरॆ. हगलु-रात्रिगळु अदर वेगवु. कामगळु घोर मॊसळॆगळु. वेद-यज्ञगळु तॆप्प.
+
+भूतगळिगॆ धर्मवु द्वीपविद्दंतॆ. अर्थ-कामगळु चिलुमॆगळु. सत्यवु तीरदल्लिरुव सोपान. मत्तु अहिंसॆयु तीरदल्लिरुव मरगळु.
+
+युगगळु मध्यदल्लिरुव कॊळगळु. ब्रह्मवॆंब पर्वतदल्लि आ कालनदवु हुट्टि हरियुत्तदॆ. ब्रह्मनु सृष्टिसिद ऎल्लप्राणिगळू आ कालनददल्लि बिद्दु यमलोकद कडॆ सॆळॆयल्पडुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -373,6 +445,11 @@ The mighty river of Time, overspread with eddies constituted by the years, havin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धीर मनीषिणरु इदन्नु प्रज्ञॆयॆंब नौकॆयिंद दाटुत्तारॆ. अंतह नौकॆगळिल्लद अज्ञानिगळु एनु माडबल्लरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् प्रज्ञामयैर्धीरा निस्तरन्ति मनीषिणः।  
@@ -396,6 +473,11 @@ The mighty river of Time, overspread with eddies constituted by the years, havin
 <details><summary>Ganguli</summary>
 
 Persons possessed of wisdom and patience always succeed in crossing this awful river by employing the rafts of knowledge and wisdom. What, however, can senseless fools, destitute of similar rafts do (when thrown into that furious stream)?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्राज्ञनु इदन्नु दाटुत्तानॆ मत्तु इतररु इदन्नु दाटलाररु ऎन्नुवुदु युक्तिसंगतवागिये इदॆ. एकॆंदरॆ, प्राज्ञनु ऎल्लदर गुण-दोषगळन्नु दूरदिंदले विवेचिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -423,6 +505,11 @@ Persons possessed of wisdom and patience always succeed in crossing this awful r
 That only the man of wisdom succeeds in crossing this stream and not he that is unwise, is consistent with reason.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अप्राज्ञनु अल्पचेतननू, संशयात्मनू, कामात्मनू, चंचलचित्तनू आगिरुवुदरिंद कालनदवन्नु दाटलु अवनिगॆ साध्यवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संशयं स तु कामात्मा चलचित्तोऽल्पचेतनः।  
@@ -443,6 +530,11 @@ That only the man of wisdom succeeds in crossing this stream and not he that is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ज्ञानद नौकॆयिल्लदवनु विमोहगॊंडु महादोषवन्नु हॊंदुत्तानॆ. कामवॆंब मॊसळॆयिंद हिडियल्पट्टवनिगॆ ज्ञानवू नौकॆयागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्लवो हि महादोषं मुह्यमानो नियच्छति।  
@@ -462,6 +554,11 @@ That only the man of wisdom succeeds in crossing this stream and not he that is 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद आ कालनदवन्नु दाटलु सततवागि प्रयत्निसबेकु. इदरिंद पारागुववनु ब्राह्मणनागबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -490,6 +587,15 @@ The former beholds from a distance the merits and faults of everything. (Accordi
 Hence the man destitute of wisdom never succeeds in crossing that river. He also who sits inactively (in doubt) can never pass it over. The man destitute of the raft of wisdom, in consequence of his having to bear the heavy weight of great faults, sinks down. One that is seized by the crocodile of desire, even if possessed of knowledge, can never make knowledge one's raft. For these reasons, the man of wisdom and intelligence should strive to float over the stream of Time (without sinking in it). He indeed, succeeds in keeping himself afloat who becomes conversant with Brahma. One born in a noble race, abstaining from the three duties of teaching, officiating at other's sacrifices and accepting gifts, and doing only the three other acts, viz., studying, sacrificing, and giving, should, for those reasons, strive to float over the stream.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूरु विषयगळ कुरितु मातनाडुव[^bmr_12_227_227_2], उत्तम कुलदल्लि जनिसिद, संदेहगळिल्लद, मूरु कर्मगळन्नु माडुववनु[^bmr_12_227_227_3] कालनददल्लि मुळुगुवुदिल्ल मत्तु प्रज्ञॆयिंद दाटुत्तानॆ.
+
+[^bmr_12_227_227_2]: मूरु वेदगळन्नु हेळुव.
+
+[^bmr_12_227_227_3]: वेदगळिगॆ संबंधिसिदंतॆ अध्ययन, यज्ञ मत्तु दानकर्मगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवदातेषु संजातस्त्रिसंदेहस्त्रिकर्मकृत् ।  
@@ -516,6 +622,11 @@ Hence the man destitute of wisdom never succeeds in crossing that river. He also
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संस्कारसंपन्ननागिरुव दांत नियत कृतात्म प्राज्ञनिगॆ इहदल्लियू परदल्लियू सिद्धियुंटागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संस्कृतस्य हि दान्तस्य नियतस्य यतात्मनः।  
@@ -539,6 +650,11 @@ Hence the man destitute of wisdom never succeeds in crossing that river. He also
 <details><summary>Ganguli</summary>
 
 Such a man is sure to cross it aided by the raft of wisdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गृहस्थब्राह्मणनु क्रोधरहितनागि अनसूयकनागि सततवू पंचयज्ञगळिंद पूजिसुत्त विघसाशियागिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -567,6 +683,11 @@ Such a man is sure to cross it aided by the raft of wisdom.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सत्पुरुषर नडतॆयंतॆ नडॆदुकॊळ्ळबेकु. शिष्टर आचारगळन्नु पालिसबेकु. धर्मवन्नु विरोधिसद निंदनीयवल्लद वृत्तियन्नु कैगॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सतां धर्मेण वर्तेत क्रियां शिष्टवदाचरेत्।  
@@ -586,6 +707,11 @@ Such a man is sure to cross it aided by the raft of wisdom.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्रुतिविज्ञानतत्त्वज्ञ, शिष्टाचारी विचक्षणनु स्वधर्मद प्रकारवे क्रियॆगळन्नु माडबेकु. कर्मगळल्लि संकरगळन्नुंटुमाडबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -614,6 +740,11 @@ One who is pure in conduct, who is self-restrained and observant of good vows, w
 and he should, without injuring any creature, draw his substance by adopting a course that is not censurable. One who is well-versed in the truths of the Vedas and the other branches of knowledge, whose behaviour is like that of a person of well-governed soul, who is endued with a clear vision, who observes those duties that are laid down for his order, who does not, by his acts, produce an inter-mixture of duties, who attends to the observances set down in the scriptures, who is full of faith, who is self-restrained, who is possessed of wisdom, who is destitute of envy and malice, and who is well-conversant with the distinctions between righteousness and inequity, succeeds in crossing all his difficulties. That Brahmana who is possessed of fortitude, who is always heedful, who is self-restrained, who is conversant with righteousness, whose soul is under control, and who has transcended joy, pride, and wrath, has never to languish in grief. This is the course of conduct that was ordained of old for a Brahmana. He should strive for the acquisition of Knowledge, and do all the scriptural acts. By living thus, he is sure to obtain success. One who is not possessed of clear vision does wrong even when one wishes to do right.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रियावंत, श्रद्धदान, दात, प्राज्ञ, अनसूयक, मत्तु धर्माधर्मगळ अंतरवन्नु तिळिदिरुववनु दाटलु कष्टवाद ऎल्लवन्नू दाटुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रियावान् श्रद्दधानो हि दान्तः प्राज्ञोऽनसूयकः।  
@@ -640,6 +771,11 @@ and he should, without injuring any creature, draw his substance by adopting a c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धृतिमान, अप्रमत्त, दांत, धर्मविदु, आत्मवान्, मत्तु हर्ष-भय-क्रोधरहितनाद ब्राह्मणनु नाशहॊंदुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतिमानप्रमत्तश्च दान्तो धर्मविदात्मवान् ।  
@@ -663,6 +799,11 @@ and he should, without injuring any creature, draw his substance by adopting a c
 <details><summary>Ganguli</summary>
 
 Such a person, by even exercising his judgment, does such acts of virtue as partake of the nature of inequity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदिनिंदलू नडॆदुकॊंडु बंदिरुव ई वृत्तियु ब्राह्मणनिगॆ विधिसल्पट्टिदॆ. ज्ञानपूर्वकवागि माडिद कर्मगळॆल्लवू सिद्धिसुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -702,6 +843,13 @@ Desiring to do what is right, one does what is wrong. Similarly, desiring to do 
 Not knowing, the two kinds of acts, one has to undergo repeated rebirths and deaths.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूढनादवनु धर्मकार्यवन्नु माडलिच्छिसि अधर्मवन्ने माडुत्तानॆ. अथवा शोकिसुत्तिरुववनंतॆ अधर्मसदृशवाद धर्मवन्नु माडुत्तानॆ.
+
+धर्मवन्नु माडुत्तेनॆंदु अधर्मवन्नु माडुवनु मत्तु अधर्मवन्नु बयसि धर्मवन्नु माडुववनु ई इब्बरू अविवेकदिंद कार्यमाडुत्ता हुट्टुत्तिरुत्तारॆ मत्तु सायुत्तिरुत्तारॆ. अंथवरिगॆ मोक्षवॆंबुदे इल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मं धर्मकामो हि करोति ह्यविचक्षणः।  
@@ -715,6 +863,11 @@ Not knowing, the two kinds of acts, one has to undergo repeated rebirths and dea
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो मूढ़ है, वह धर्मकी इच्छा रखकर भी अधर्म करता है अथवा शोकमग्न-सा होकर अधर्मतुल्य धर्मका सम्पादन करता है। मूर्ख या अविवेकी मनुष्य न जाननेके कारण ‘मैं धर्म कर रहा हूँ’ ऐसा समझकर अधर्म करता है और अधर्मकी इच्छा रखकर धर्म करता है, इस प्रकार अज्ञानपूर्वक दोनों तरहके कर्म करनेवाला देहधारी मनुष्य बारंबार जन्म लेता और मरता है॥३१-३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि शुकानुप्रश्न ऎन्नुव इन्नूराइप्पत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -22,6 +22,11 @@ title_full = "061 जूएमें शकुनिके छलसे प्�
 
 जूएमें शकुनिके छलसे प्रत्येक दाँवपर युधिष्ठिरकी हार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मुंदिन आरु पणगळन्नू युधिष्ठिरनु सोतुदु (1-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "061 जूएमें शकुनिके छलसे प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “निन्न चाकचक्यतॆयिंद नन्नन्नु मोहगॊळिसि नीनु ई आटवन्नु गॆद्दिद्दीयॆ शकुनि! आगलि. ईग जूजाडोण. साविरारु बारि दाळगळन्नु हिडियोण.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -69,6 +79,11 @@ _युधिष्ठिरने कहा—_ शकुने! तुमन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रतियॊंदरल्लियू ऒंदॊंदु साविर चिन्नद नाण्यगळिंद तुंबिरुव नूरु कुंडिगळिवॆ. नन्न कोशवु अक्षय हिरण्यवन्नू अनेक चिन्नवन्नू हॊंदिदॆ. राजन्! नन्न ई धनवन्नु निनगागि पणवन्निट्टु आडुत्तेनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -108,6 +123,11 @@ _युधिष्ठिरने कहा—_ शकुने! तुमन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवनु हीगॆ हेळलु शकुनियु नृपनिगॆ “इदन्नू गॆद्दॆ!” ऎंदु कूगि हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कौरवाणां कुलकरं ज्येष्ठं पाण्डवमच्युतम्।  
@@ -137,6 +157,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “इदो नन्न सहस्र समित, वैयाग्र, सुप्रवर्तित, सुंदर चक्रगळिंद नडॆयुव, प्रसिद्ध, गंटॆगळ मालॆगळिंद अलंकृत, नम्मन्नु इल्लिगॆ करॆदुतंद गुडुगिन ध्वनिय विजयशालि, पुण्य, मेघसागरगळंतॆ घर्जिसुव, बूदुबण्णद राष्ट्रदल्लिये प्रशंसॆगॊंड, भूमिय मेलॆ नडॆयुव यारू इवरिंद तप्पिसिकॊळ्ळद, ऒळ्ळॆय ऎंटु अश्वगळिंद ऎळॆयल्पडुव, राजरथ. राजन्! नन्न ई धनवन्नु नानु निनगॆ कॊडुत्तिद्देनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +216,11 @@ Vaisampayana continued,--"Thus addressed, Sakuni said unto the chief of the perp
 Yudhishthira said,--'This my sacred and victorious and royal car which gladdeneth the heart and hath carried us hither, which is equal unto a thousand cars, which is of symmetrical proportions and covered with tiger-skin, and furnished with excellent wheels and flag-staffs which is handsome, and decked with strings of little bells, whose clatter is even like the roar of the clouds or of the ocean, and which is drawn by eight noble steeds known all over the kingdom and which are white as the moon-beam and from whose hoofs no terrestrial creature can escape--this, O king, is my wealth with which I will stake with thee!'"
 
 Vaisampayana continued,--"Hearing these words, Sakuni ready with the dice, and adopting unfair means, said unto Yudhishthira, 'Lo, I have won!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु केळि मॊदले निश्चयिसिदंतॆ मोसदिंद आटवाडिद शकुनियु “इदन्नू गॆद्दॆ!” ऎंदु युधिष्ठिरनिगॆ हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -408,6 +438,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 'Lo, I have won!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “सौबल! नन्नल्लि मदिसिद आनॆगळु सहस्रसंख्यॆयल्लिवॆ. इवुगळु बंगारद फलकगळन्नु बंगारद मालॆगळन्नु मत्तु अल्लल्लि कमलगळन्नु धरिसिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रसंख्या नागा मे मत्तास्तिष्ठन्ति सौबल।  
@@ -450,6 +485,11 @@ _युधिष्ठिरने कहा—_ सुबलकुमार! �
 Yudhishthira said,--"I have thousands of serving-men, skilled in waiting upon guests, always attired in silken robes, endued with wisdom and intelligence, their senses under control though young, and decked with ear-rings, and who serve all guests night and day with plates and dishes in hand.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजवाहनगळाद अवु चॆन्नागि पळगिसल्पट्टिवॆ मत्तु रणरंगदल्लि सर्व शब्धगळन्नू सहिसबल्लवु. आ महाकायगळ दंतगळु कब्बिनष्टु उद्दगिवॆ, मत्तु प्रतियॊंदक्कू ऎंटु हॆण्णानॆगळ हिंडिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुदान्ता राजवहनाः सर्वशब्दक्षमा युधि।  
@@ -483,6 +523,11 @@ Yudhishthira said,--"I have thousands of serving-men, skilled in waiting upon gu
 <details><summary>Ganguli</summary>
 
 With this wealth, O king, I will stake with thee!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवॆल्लवू मुंदिरुवुदन्नु उरुळिसबल्ल पर्वत मत्तु मोडगळिंतिरुव आनॆगळु. राजन्! नन्न ई धनवन्नु नानु निनगॆ कॊडुत्तिद्देनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -519,6 +564,23 @@ Vaisampayana continued,--"Hearing these words, Sakuni, ready with the dice, adop
 Vaisampayana continued,--"Unto Yudhishthira who had said so, Sakuni, the son of Suvala, laughingly said, 'Lo, I have won it!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पार्थन ई मातिगॆ शकुनि सौबलनु नक्कु “इदन्नू गॆद्दॆ!” ऎंदु युधिष्ठिरनिगॆ हेळिदनु.
+
+युधिष्ठिरनु हेळिदनु: “नन्नल्लि नूरु साविर बळॆ मत्तु तोळुबंदिगळन्नु धरिसिद, बंगारद हारगळिंद अलंकृतगॊंड अतिसुंदर तरुणि दासियरिद्दारॆ.
+
+अवरॆल्लरू बॆलॆबाळुव माल्याभरणगळन्नू, सुंदर वस्त्रगळन्नू, चंदनलेपनगळन्नू, हेम मणिगळन्नू, मत्तु सूक्ष्म वस्त्रगळन्नू धरिसिद्दारॆ.
+
+नृत्यगानदल्लि कुशलराद इवरु नन्न शासनदंतॆ स्नातकरु, अमात्यरु मत्तु राजरुगळ सेवॆयल्लि निरतरागिरुत्तारॆ. राजन्! नन्न ई धनवन्नु नानु निनगॆ कॊडुत्तिद्देनॆ.””
+
+वैशंपायननु हेळिदनु: “इदन्नु केळि मॊदले निश्चयिसिदंतॆ मोसदिंद आटवाडिद शकुनियु “इदन्नू गॆद्दॆ!” ऎंदु युधिष्ठिरनिगॆ हेळिदनु.
+
+युधिष्ठिरनु हेळिदनु: “नन्नल्लि अष्टे सहस्र संख्यॆयल्लि दासरिद्दारॆ. इवरु कुशलरु मत्तु हेळिद हागॆ नडॆदुकॊळ्ळुववरु. सदा सुंदर वस्त्रगळन्नु धरिसिरुत्तारॆ. प्रज्ञावंतरु, मेधाविगळु, दक्षरू आद ई युवकरु नुणुपाद कुंडलगळन्नु धरिसिरुत्तारॆ. इवरु पात्रॆगळन्नु हिडिदु दिनरात्रियू अतिथिगळिगॆ भोजनवन्नु नीडुत्तारॆ. राजन्! ई नन्न धनवन्नु निनगॆ नानु कॊडुत्तिद्देनॆ.””
+
+वैशंपायननु हेळिदनु: “इदन्नु केळि मॊदले निश्चयिसिदंतॆ मोसदिंद आटवाडिद शकुनियु “इदन्नू गॆद्दॆ!” ऎंदु युधिष्ठिरनिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवंवादिनं पार्थं प्रहसन्निव सौबलः।  
@@ -546,6 +608,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “अष्टे संख्यॆय बंगारदिंद माडल्पट्ट, ध्वजगळन्नु हॊंदिद, विनीत हय, सारथि मत्तु योधरिंद संपन्न रथगळु नन्नल्लिवॆ. ऒब्बॊब्ब योधनिगू युद्धविरलि युद्धविल्लदिरलि ऒंदु तिंगळिगॆ साविरक्कू हॆच्चु संबळवु दॊरॆयुत्तदॆ. राजन्! ई नन्न धनवन्नु नानु निनगॆ पणवागि इडुत्तिद्देनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -596,6 +663,11 @@ Yudhishthira said,--'I have as many cars as elephants, all furnished with golden
 Vaisampayana continued,--"When these words had been spoken, the wretch Sakuni, pledged to enmity, said unto Yudhishthira, 'Lo, I have won it.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पार्थन ई मातुगळिगॆ कृतवैरि दुरात्म शकुनियु युधिष्ठिरनिगॆ “इदन्नू गॆद्दॆ!” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवमुक्ते वचने कृतवैरो दुरात्मवान्।  
@@ -633,6 +705,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Yudhishthira said.--'The steeds of the Tittiri, Kalmasha, and Gandharva breeds, decked with ornaments, which Chitraratha having been vanquished in battle and subdued cheerfully gave unto Arjuna, the wielder of the Gandiva. With this wealth, O king, I will stake with thee."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “गांडीवधन्वनिगॆ संतुष्टनाद चित्ररथनु नीडिद त्तित्तिरि बण्णद हेममालिनि गंधर्व अश्वगळिवॆ. राजन्! नन्न ई धनवन्नु नानु निनगॆ पणवागि नीडुत्तिद्देनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वांस्तित्तिरिकल्माषान् गान्धर्वान् हेममालिनः ।  
@@ -667,6 +744,11 @@ Vaisampayana continued, "Hearing this, Sakuni, ready at dice, adopting unfair me
 Yudhishthira said,--'I have ten thousand cars and vehicles unto which are yoked draught animals of the foremost breed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु केळि मॊदले निश्चयिसिदंतॆ मोसदिंद आटवाडिद शकुनियु “इदन्नू गॆद्दॆ!” ऎंदु युधिष्ठिरनिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा व्यवसितो निकृतिं समुपाश्रितः।  
@@ -695,6 +777,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And I have also sixty thousand warriors picked from each order by thousands, who are all brave and endued with prowess like heroes, who drink milk and eat good rice, and all of whom have broad chests.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “नन्नल्लि लॆख्कविल्लदष्टु रथगळु, बंडिगळु मत्तु ननगागि कट्टिद कुदुरॆगळिवॆ. इवुगळ सुत्तलू बेरॆ बेरॆ रीतिय पशुप्राणिगळिवॆ. इवुगळॊंदिगॆ नन्नल्लि हालुकुडिदु पायसवन्नु तिंदु विशाल वक्षस्थराद बेरॆ बेरॆ वर्णगळिंद साविर साविर आरिसिद अरवत्तु साविर पुरुषरिद्दारॆ. राजन्! नन्न ई धनवन्नु निनगॆ नानु कॊडुत्तिद्देनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -781,6 +868,11 @@ Vaisampayana continued,--"Hearing this, Sakuni ready at dice, adopting unfair me
 Yudhishthira said,--'I have four hundred Nidis (jewels of great value) encased in sheets of copper and iron.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु केळि मॊदले निश्चयिसिदंतॆ मोसदिंद आटवाडिद शकुनियु “इदन्नू गॆद्दॆ!” ऎंदु युधिष्ठिरनिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा व्यवसितो निकृतिं समुपाश्रितः।  
@@ -820,6 +912,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Each one of them is equal to five draunikas of the costliest and purest leaf gold of the Jatarupa kind. With this wealth, O king, I will stake with thee.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “नन्नल्लि ताम्र मत्तु कब्बिणगळिंद माडिद नाल्कु नूरु निधिगळिवॆ. इवुगळॊंदॊंदरल्लियू ऐदु द्रौणि गट्टि बंगारविदॆ. राजन्! नन्न ई धनवन्नु नानु निनगॆ पणवागि इडुत्तिद्देनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताम्रलोहैः परिवृता निधयो ये चतुःशताः।  
@@ -857,6 +954,11 @@ _युधिष्ठिरने कहा—_ मेरे पास ता�
 Vaisampayana continued,--"Hearing this, Sakuni ready at dice, adopting foul means, said unto Yudhishthira, 'Lo, I have won it!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु केळि मॊदले निश्चयिसिदंतॆ मोसदिंद आटवाडिद शकुनियु “इदन्नू गॆद्दॆ!” ऎंदु युधिष्ठिरनिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा व्यवसितो निकृतिं समुपाश्रितः।  
@@ -866,6 +968,11 @@ Vaisampayana continued,--"Hearing this, Sakuni ready at dice, adopting foul mean
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! ऐसा सुनकर छलका आश्रय लेनेवाले शकुनिने पूर्ववत् पूर्ण निश्चयके साथ युधिष्ठिरसे कहा—‘यह दाँव भी मैंने ही जीता’॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि द्यूतपर्वदल्लि देवनॆ ऎन्नुव ऐवत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "068 ब्रह्मभूतस्तोत्र तथा श
 
 ब्रह्मभूतस्तोत्र तथा श्रीकृष्ण और अर्जुनकी महत्ता
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्रह्मभूतस्तव (1-10). “देवराद नर-नारायणरन्नु अपमानिसि नाशवागुत्तीयॆ” ऎंदु हेळि भीष्मनु दुर्योधननन्नु कळुहिसिदुदु (11-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "068 ब्रह्मभूतस्तोत्र तथा श
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Hear from me, O king, this hymn that was uttered by Brahman himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “महाराज! हिंदॆ भुवियल्लि ब्रह्मर्षि-देवतॆगळु हेळिद ई ब्रह्मभूतस्तववन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _भीष्मजी कहते हैं—_ महाराज दुर�
 This hymn was in days of old communicated by regenerate Rishis and the gods (to men) on Earth-Narada described thee as the Master and the Lord of the god of gods and all the Sadhyas and the celestials, and as one acquainted with the nature of the Creator of the worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नीनु साध्यर, देवतॆगळ देवदेवेश्वर प्रभु मत्तु लोकभावन भावज्ञनॆंदु नारदनु हेळिदनु. भूत, भव्य, भविष्यवॆंदु मार्कंडेयनु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साध्यानामपि देवानां देवदेवेश्वरः प्रभुः।  
@@ -87,6 +102,11 @@ This hymn was in days of old communicated by regenerate Rishis and the gods (to 
 <details><summary>Ganguli</summary>
 
 Markandeya spoke of thee as the Past, the Present, and the Future, and the sacrifice of sacrifices, and the austerity of austerities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु यज्ञगळ यज्ञ, तापसर तपस्सु, मत्तु देवतॆगळिगू देवनॆंदु भगवान् भृगुवु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -139,6 +159,11 @@ The illustrious Bhrigu said of thee that thou art the God of the gods, that thin
 Dwaipayana said of thee that thou art Vasudeva of the Vasus, the establisher of Sakra, and the God of gods and all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुराणदल्लि भैरव रूपनॆंदू, विष्णु-भूतपतियॆंदू, वसुगळल्लि वासुदेवनॆंदू, शक्रन स्थापकनॆंदू, देवतॆगळ देवर देवनॆंदू द्वैपायननु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवो वसूनां त्वं शक्रं स्थापयिता तथा।  
@@ -162,6 +187,11 @@ Dwaipayana said of thee that thou art Vasudeva of the Vasus, the establisher of 
 <details><summary>Ganguli</summary>
 
 In days of old on the occasion of procreating creatures, the sages spoke of thee as Daksha, the Father of creation. Angiras said that thou art the creator of all beings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ प्रजासृष्टिय कालदल्लि नीने प्रजापति दक्षनॆंदू, सर्वभूतगळ सृष्टारनॆंदू अंगिरसनु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -195,6 +225,11 @@ In days of old on the occasion of procreating creatures, the sages spoke of thee
 Devala said of thee that the unmanifest all is thy body, and the manifest is in thy mind, and that the gods are all the result of thy breath. With thy heads is pervaded the heavens, and thy two arms support the Earth. In thy stomach are three worlds and thou art the Eternal Being. Even thus do men exalted by asceticism know thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अव्यक्तवादुदु निन्न शरीरदिंद मेलॆद्दु बंतॆंदू व्यक्तवादुदु निन्न मनस्सिनल्लिये नॆलॆसिरुवुदॆंदू, निन्न मातिनिंद देवतॆगळु संभविसिदरॆंदू देवलनु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्यक्तं ते शरीरोत्थं व्यक्तं ते मनसि स्थितम्।  
@@ -216,6 +251,13 @@ Devala said of thee that the unmanifest all is thy body, and the manifest is in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न शिरवु दिववन्नु व्यापिसिदॆ. ऎरडू बाहुगळु पृथ्वियन्नु धरिसिवॆ. निन्न जठरदल्लि मूरू लोकगळिवॆ. सनातन पुरुषनु नीनॆ.
+
+हीगॆ तपस्सिनिंद भावितराद नररु, आत्मदर्शनतृप्तराद ऋषिगळू सत्तमरू तिळिदुकॊंडिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +284,11 @@ Devala said of thee that the unmanifest all is thy body, and the manifest is in 
 <details><summary>Ganguli</summary>
 
 Thou art the Sat of Sat, with Rishis gratified with sight of Self. With royal sages of liberal minds, never retreating from battle and having morality for their highest end, thou, O slayer of Madhu, art, the sole refuse.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! उदारराद, युद्धदिंद पलायन माडदिरुव, सर्वधर्म प्रधानराद राजर्षिगळ गतियु नीनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -289,6 +336,11 @@ Even thus is that illustrious and Supreme Being, viz., Hari, adored and worshipp
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! ई रीति विस्तारवाद केशवन यथातत्त्ववन्नु संक्षिप्तवागि हेळिद्देनॆ. केशवनॊडनॆ सुप्रीतनागु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष ते विस्तरस्तात संक्षेपश्च प्रकीर्तितः।  
@@ -325,6 +377,11 @@ The truth about Kesava, O sire, is now narrated to thee, both in brief and detai
 Sanjaya continued, "Hearing this sacred story, thy son, O great king, began to regard highly both Kesava and these mighty car-warriors, viz., the sons of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “महाराज! ई पुण्य आख्यानवन्नु केळि निन्न मगनु केशवनन्नू महारथ पांडवरन्नू महात्मरॆंदु अभिप्रायपट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्यं श्रुत्वैतदाख्यानं महाराज सुतस्तव।  
@@ -349,6 +406,11 @@ _संजय कहते हैं—_ महाराज! भीष्मज�
 <details><summary>Ganguli</summary>
 
 Then, O monarch, Bhishma the son of Santanu once more addressed thy son, saying, 'Thou hast now heard truly, O king, about the glory of the high-souled Kesava and of Nara about which thou hadst asked me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! भीष्म शांतनवनु पुनः अवनिगॆ हेळिदनु: “राजन्! नीनु नन्नन्नु केळिदुदक्कॆ महात्म केशवन मत्तु नरन यथातत्त्व महात्मॆयन्नु मत्तु याव कारणक्कागि आ नर-नारायणरिब्बरू नररल्लि अवतरिसिद्दारॆ, हेगॆ आ वीररिब्बरू युद्धदल्लि अपराजितरागिद्दरू अवध्यरू आगिद्दारॆ, मत्तु हेगॆ पांडवरु युद्धदल्लि यारिंदलू अगम्यरु ऎन्नुवुदन्नु नीनु केळिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -408,6 +470,11 @@ Then, O monarch, Bhishma the son of Santanu once more addressed thy son, saying,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यशस्विगळाद पांडवरल्लि कृष्णनु दृढ प्रीतियन्निट्टिद्दानॆ. आदुदरिंद राजेंद्र! निनगॆ हेळुत्तिद्देनॆ. पांडवरॊंदिगॆ शांतियिरलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीतिमान् हि दृढ़ कृष्णः पाण्डवेषु यशस्विषु।  
@@ -439,6 +506,11 @@ Then, O monarch, Bhishma the son of Santanu once more addressed thy son, saying,
 Thou hast also heard about the object for which both Nara and Narayana have taken their births among men. Thou hast also been told the reason why those heroes are invincible and have never been vanquished in battle, and why also, O king, the sons of Pandu are incapable of being slain in battle, by anybody. Krishna beareth great love for the illustrious sons of Pandu. It is for this, O king of kings, that I say, 'Let peace be made with the Pandavas.' Restraining thy passions enjoy thou the Earth with thy mighty brothers (around thee). By disregarding the divine Nara and Narayana, thou shalt certainly be destroyed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलशालिगळाद, वशिगळाद सहोदररॊंदिगॆ पृथ्वियन्नु भोगिसु. देवराद नर-नारायणरन्नु अपमानिसि नाशवागुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथिवीं भुङ्‌क्ष्व सहितो भ्रातृभिर्बलिभिर्वशी।  
@@ -462,6 +534,11 @@ Thou hast also heard about the object for which both Nara and Narayana have take
 <details><summary>Ganguli</summary>
 
 Having said these words, thy sire, became silent, O monarch, and dismissing the king, entered his tent. And the king also came back to his (own) tent, having worshipped the illustrious grandsire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! हीगॆ हेळि निन्न तंदॆ पितामहनु सुम्मनादनु. राजनन्नु कळुहिसि, शयनवन्नु प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -489,6 +566,11 @@ Having said these words, thy sire, became silent, O monarch, and dismissing the 
 And then, O bull of Bharata's race, he laid himself down on his white bed for passing the night in sleep."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! राजनू कूड महात्मनिगॆ नमस्करिसि शिबिरक्कॆ होदनु. शुभ्र हासिगॆयल्लि रात्रियन्नु कळॆदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा च शिबिरं प्रायात् प्रणिपत्य महात्मने।  
@@ -498,6 +580,11 @@ And then, O bull of Bharata's race, he laid himself down on his white bed for pa
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतश्रेष्ठ! राजा दुर्योधन भी महात्मा भीष्मको प्रणाम करके अपने शिविरमें चला आया और अपनी शुभ्र शय्यापर सो गया॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भीष्मवध पर्वदल्लि विश्वोपाख्यान ऎन्नुव अरवत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

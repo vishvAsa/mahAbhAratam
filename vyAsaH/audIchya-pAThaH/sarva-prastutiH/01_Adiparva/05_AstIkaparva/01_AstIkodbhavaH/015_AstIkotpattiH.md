@@ -33,6 +33,11 @@ title_full = "015 आस्तीकका जन्म तथा मातृ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “ब्रह्मविदरल्लि श्रेष्ठ! पूर्वदल्लि सर्पगळु "जनमेजयन यज्ञदल्लि अनिलसारथि अग्नियिंद सुट्टुहोगि” ऎंदु अवर मातॆयिंदले शपिसल्पट्टिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मात्रा हि भुजगाः शप्ताः पूर्वं ब्रह्मविदां वर।  
@@ -67,6 +72,13 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 "Sauti said, 'O foremost of persons acquainted with Brahma, the mother of the snakes had cursed them of old, saying, 'He that hath the Wind for his charioteer (viz., Agni) shall burn you all in Janamejaya's sacrifice!' It was to neutralise that curse that the chief of the snakes married his sister to that high-souled Rishi of excellent vows. The Rishi wedded her according to the rites ordained (in the scriptures), and from them was born a high-souled son called Astika.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ शापवन्नु शांतगॊळिसलु पन्नगोत्तम वासुकियु तन्न तंगियन्नु आ सुव्रत तपस्वि ऋषिगॆ कॊट्टनु.
+
+विधिवत्ताद कर्मगळिंद आ महात्मनु अवळन्नु स्वीकरिसिदनु मत्तु अवळल्लि आस्तीक ऎंब हॆसरिन पुत्रनन्नु पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य शापस्य शान्त्यर्थं प्रददौ पन्नगोत्तमः।  
@@ -97,6 +109,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 <details><summary>Ganguli</summary>
 
 An illustrious ascetic; versed in the Vedas and their branches, he regarded all with an even eye, and removed the fears of both his parents.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु तपस्वियू, महात्मनू, वेदवेदांग पारंगतनू, लोकद सर्ववन्नू समवागि काणुववनू, तंदॆतायिगळ भयवन्नु दूरपडिसुववनू आगिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -131,6 +148,13 @@ An illustrious ascetic; versed in the Vedas and their branches, he regarded all 
 "Then, after a long space of time, a king descending from the Pandava line celebrated a great sacrifice known as the Snake-sacrifice, After that sacrifice had commenced for the destruction of the snakes, Astika delivered the Nagas, viz., his brothers and maternal uncles and other snakes (from a fiery death). And he delivered his fathers also by begetting offspring. And by his austerities, O Brahmana, and various vows and study of the Vedas, he freed himself from all his debts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बहळ कालद नंतर पांडवर वंशदल्लि जनिसिद नराधिपनु सर्पसत्रवॆंदु ख्यातियाद महायज्ञवन्नु कैगॊंडनु.
+
+आ सत्रदल्लि सर्पगळ विनाशवु नडॆयुत्तिरुवाग सुमहायश आस्तीकनु अवुगळन्नु शापदिंद मुक्तगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ दीर्घस्य कालस्य पाण्डवेयो नराधिपः।  
@@ -161,6 +185,13 @@ An illustrious ascetic; versed in the Vedas and their branches, he regarded all 
 <details><summary>Ganguli</summary>
 
 By sacrifices, at which various kinds of offerings were made, he propitiated the gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न स्वाध्याय, विविध व्रत-तपस्सुगळ मूलक आ ब्राह्मणनु नागगळन्नु, सोदर मावनन्नु, इतर बांधवरन्नु, पितृगळन्नु मत्तु मुंदिन संततियन्नु उद्धारमाडि अवरिंद ऋण[^bmr_01_013_13_6]मुक्तनादनु.
+
+[^bmr_01_013_13_6]: मनुष्यनिगॆ मूरु ऋणगळिवॆयॆंदु हेळुत्तारॆ: देव ऋण, ऋषि ऋण मत्तु पितृ ऋण. देवऋणवन्नु पूजॆ-व्रत-यागगळिंदलू, ऋषि ऋणवन्नु ब्रह्मचर्य-स्वाध्याय-तपस्सुगळ मूलकवू, पितृ ऋणवन्नु संततियिंदलू पूरैसबहुदॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -204,6 +235,17 @@ By practising the Brahmacharya mode of life he conciliated the Rishis; and by be
 So ends the fifteenth section in the Astika Parva of the Adi Parva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दक्षिणॆगळिंदॊडगूडिद विविध यज्ञगळिंद देवतॆगळन्नु, ब्रह्मचर्यदिंद ऋषिगळन्नु मत्तु संततियिंद पितामहरन्नु तृप्तिपडिसिदनु.
+
+ई रीति पितृगळ दॊड्ड ऋणवन्नु तीरिसि जरत्कारुवु तन्न पितामहर सहित स्वर्गवन्नु सेरिदनु.
+
+आस्तीकनन्नु मगनन्नागि पडॆद धार्मिक मुनिगळल्लि उत्तम जरत्कारुवु बहळ समयद नंतर स्वर्गवन्नु सेरिदनु.
+
+नानु ईग हेळिदुदु आस्तीकन आख्यान. भृगुशार्दूल! इन्नु याव कथॆयन्नु हेळलि?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्रतैश्च विविधैर्ब्रह्मन् स्वाध्यायैश्चानृणोऽभवत् ।  
@@ -220,6 +262,11 @@ So ends the fifteenth section in the Astika Parva of the Adi Parva.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मन्! भाँति-भाँतिके व्रतों और स्वाध्यायोंका अनुष्ठान करके वे सब प्रकारके ऋणोंसे उऋण हो गये। अनेक प्रकारकी दक्षिणावाले यज्ञोंका अनुष्ठान करके उन्होंने देवताओं, ब्रह्मचर्यव्रतके पालनसे ऋषियों और संतानकी उत्पत्तिद्वारा पितरोंको तृप्त किया। कठोर व्रतका पालन करनेवाले जरत्कारु मुनि पितरोंकी चिन्ताका भारी भार उतारकर अपने उन पितामहोंके साथ स्वर्गलोकको चले गये। आस्तीक-जैसे पुत्र तथा परम धर्मकी प्राप्ति करके मुनिवर जरत्कारुने दीर्घकालके पश्चात् स्वर्गलोककी यात्रा की। भृगुकुलशिरोमणे! इस प्रकार मैंने आस्तीकके उपाख्यानका यथावत् वर्णन किया है। बताइये, अब और क्या कहा जाय?॥८—११॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि जरत्कारुतत्पितृसंवादवॆंब हदिमूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

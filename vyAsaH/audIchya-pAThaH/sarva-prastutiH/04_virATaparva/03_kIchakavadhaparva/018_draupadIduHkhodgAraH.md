@@ -14,6 +14,11 @@ title_full = "018 द्रौपदीका भीमसेनके प्र
 
 द्रौपदीका भीमसेनके प्रति अपने दुःखके उद्गार प्रकट करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रौपदियु भीमनल्लि तन्न दुःखक्कॆ कारणवन्नु हेळिकॊळ्ळुवुदु (1-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -86,6 +91,11 @@ _प्रियं प्रिये वारणखेलगामिनि �
 "Draupadi said, 'What grief hath she not who hath Yudhishthira for her husband? Knowing all my griefs, why dost thou ask me?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “युधिष्ठिरनिगॆ पत्नियागिरुववळिगॆ यावाग ताने शोकवॆन्नुवुदिरुवुदिल्ल? नन्न दुःखद कुरितु ऎल्लवन्नु तिळिदू नन्नन्नु एकॆ प्रश्निसुत्तिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशोच्यत्वं कुतस्तस्य यस्या भर्ता युधिष्ठिरः।  
@@ -116,6 +126,11 @@ _द्रौपदी बोली_ —जिस स्त्रीके प�
 <details><summary>Ganguli (vv. 2–6)</summary>
 
 The Pratikamin dragged me to the court in the midst of an assembly of courtiers, calling me a slave. That grief, O Bharata, consumeth me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अंदु नन्नन्नु सेवक प्रतिकामियु दासी ऎंदु करॆयुत्ता सभॆय मध्यॆ ऎळॆदुकॊंडु होदनल्ल अदु नन्नन्नु सुडुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -198,6 +213,11 @@ _केशे गृहीत्वैव सभां नीता जीवत
 What other princess, save Draupadi, would live having suffered such intense misery?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! ई द्रौपदियल्लदे बेरॆ याव राजपुत्रियु ताने नन्न हागॆ रोषवन्नु अनुभविसि जीविसिद्दाळु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थिवस्य सुता नाम का नु जीवति मादृशी।  
@@ -229,6 +249,11 @@ What other princess, save Draupadi, would live having suffered such intense mise
 <details><summary>Ganguli (vv. 4–11)</summary>
 
 Who else, save myself, could bear such second insult as the wicked Saindhava offered me while residing in the forest?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎरडनॆय बारि, वनवासदल्लिद्दाग दुरात्म सैंधवनु माडिद्दुदन्नू सहिसिकॊंडु यारुताने इद्दाळु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -352,6 +377,11 @@ Who else, save myself, could bear such second insult as the wicked Saindhava off
 Who else of my position, save myself, could live, having been kicked by Kichaka in the very sight of the wicked king of the Matsyas?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मत्स्यराजन समक्षमदल्लिये, आ दूर्तनु नोडुत्तिद्दंतॆये, कीचकन कालिनिंद ऒदॆसिकॊंड यारुताने नन्नहागॆ जीविसिद्दाळु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्स्यराजसमक्षं तु तस्य धूर्तस्य पश्यतः।  
@@ -377,6 +407,11 @@ Who else of my position, save myself, could live, having been kicked by Kichaka 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! हीगॆ बहुविधद दुःखगळिंद बाधितळाद नानु निनगॆ अर्थवागुत्तिल्ल. कौंतेय! नानु बदुकिद्दु फलवेनु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -410,6 +445,11 @@ Who else of my position, save myself, could live, having been kicked by Kichaka 
 Of what value is life, O Bharata, when thou, O son of Kunti, dost not think me miserable, although I am afflicted with such woes? That vile and wicked wretch, O Bharata, known by the name of Kichaka, who is the brother-in-law of king Virata and the commander of his forces, every day, O tiger among men, addresses me who am residing in the palace as a Sairindhri, saying, 'Do thou become my wife.'--Thus solicited, O slayer of foes, by that wretch deserving to be slain, my heart is bursting like a fruit ripened in season. Censure thou that elder brother of thine addicted to execrable dice, through whose act alone I have been afflicted with such woe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! पुरुषव्याघ्र! ई राज विराटन सेनानियू भावमैदुननू आद कीचक ऎंब हॆसरिन परम दुर्मति दुष्टनु राजभवनदल्लि सैरंध्रिय वेषदल्लि वासिसुत्तिरुव नन्नन्नु नित्यवू ननगॆ हॆंडतियागु ऎंदु काडुत्तिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽयं राज्ञो विराटस्य कीचको नाम भारत।  
@@ -431,6 +471,11 @@ Of what value is life, O Bharata, when thou, O son of Kunti, dost not think me m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुनाशकने! वधार्हनाद अवनिंद हीगॆ ऒत्तायक्कॊळपट्ट नन्न हृदयवु बहुकालदिंद पक्ववागिरुव फलदंतॆ बिरिदुहोगिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -539,6 +584,11 @@ If he had gambled morning and evening for many years together, staking nishkas b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाजूजुकोरनाद निन्न अण्णनन्नु निंदिसु. अवन कॆलसदिंदले नानु ई कॊनॆयिल्लद दुःखवन्नु अनुभविसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातरं च विगर्हस्व ज्येष्ठं दुर्द्यूतदेविनम्।  
@@ -562,6 +612,11 @@ If he had gambled morning and evening for many years together, staking nishkas b
 <details><summary>Ganguli (vv. 11–13)</summary>
 
 But now deprived of prosperity by the rivalry of dice, he sits dumb like a fool, reflecting on his own misdeeds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ जूजाळिय हॊरतु बेरॆ यारु ताने तन्नन्नू, राज्यवन्नू, सर्वस्ववन्नू तॊरॆदु वनवासक्कागिये जूजाडुत्तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -595,6 +650,11 @@ But now deprived of prosperity by the rivalry of dice, he sits dumb like a fool,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+साविर नाण्यगळन्नू मत्तु इन्नू सारवत्ताद धनवन्निट्टु अनेक वर्षगळ वरॆगॆ बॆळिग्गॆ-संजॆ जूजाडुत्तिद्दरू अवन चिन्न, बॆळ्ळि, वस्त्र, वाहन, रथ, मेकॆ हिंडु, कुदुरॆ, मत्तु हेसरगत्तॆगळ समूहगळु करगुत्तिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -637,6 +697,11 @@ But now deprived of prosperity by the rivalry of dice, he sits dumb like a fool,
 Alas, he who, while sojourning, was followed by ten thousand elephants adorned with golden garlands now supports himself by casting dice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जूजिन हुच्चिनल्लि संपत्तन्नु कळॆदुकॊंडु तानु माडिद्दुदर कुरितु चिंतिसुत्ता ईग मूढनंतॆ सुम्मनॆ कुळितिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽयं द्यूतप्रवादेन श्रियः प्रत्यवरोपितः।  
@@ -656,6 +721,11 @@ Alas, he who, while sojourning, was followed by ten thousand elephants adorned w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तानु हॊरटाग चिन्नद हारगळिंद मत्तु तावरॆगळिंद अलंकृतवाद हत्तु साविर आनॆगळिंद हिंबालिसल्पडुत्तिद्दवनु इंदु जूजाडिकॊंडु अदरिंद जीविसुत्तिद्दानॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -690,6 +760,15 @@ Alas, he who, while sojourning, was followed by ten thousand elephants adorned w
 <details><summary>Ganguli (vv. 16–19)</summary>
 
 That Yudhishthira who at Indraprastha was adored by kings of incomparable prowess by hundreds of thousands, that mighty monarch in whose kitchen a hundred thousand maid-servants, plate in hand, used every day to feed numerous guests day and night, that best of liberal men, who gave (every day) a thousand nishkas, alas, even he overwhelmed with woe in consequence of gambling which is the root of all evil, now supporteth himself by casting dice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रप्रस्थदल्लि महाराज युधिष्ठिरनन्नु नूरारु साविरारु अमिततेजस जनरु पूजिसुत्तिद्दरु.
+
+अवन अडुगॆ मनॆयल्लि नित्यवू सहस्र दासियरु कैयल्लि पात्रॆगळन्नु हिडिदु हगलिरुळु अतिथिगळिगॆ ऊट बडिसुत्तिद्दरु.
+
+सहस्रनाण्यगळन्नु दानमाडुत्तिद्द श्रेष्ठ दानियु इंदु द्यूतदिंदाद दॊड्ड अनर्थक्कॆ सिलुकिकॊंडिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -735,6 +814,11 @@ That Yudhishthira who at Indraprastha was adored by kings of incomparable prowes
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विमल मणिकुंडलगळन्नु धरिसिद्द स्वरसंपन्नराद बहुमंदि हॊगळु भटरु अवनन्नु संजॆ मत्तु मुंजानॆगळल्लि सेवॆ सल्लिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एनं हि स्वरसम्पन्ना बहवः सूतमागधा।  
@@ -769,6 +853,11 @@ That Yudhishthira who at Indraprastha was adored by kings of incomparable prowes
 <details><summary>Ganguli</summary>
 
 Bards and encomiasts by thousands decked with ear-rings set with brilliant gems, and gifted with melodious voice, used to pay him homage morning and evening.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तपःस्संपन्नरू वेदसंपन्नरू ऎल्ल बयकॆगळ सिद्धिसिद्धरू आद सहस्र ऋषिगळु नित्यवू अवन सभासदरागिरुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -884,6 +973,11 @@ Alas, that Yudhishthira, who was daily waited upon by a thousand sages of asceti
 Possessed of firmness and unbaffled prowess, with heart disposed to give every creature his due, king Yudhishthira, moved by compassion, constantly maintained in his kingdom the blind, the old, the helpless, the parentless and all others in his dominions in such distress.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु राष्ट्रदल्लिद्द ऎल्ल कुरुडरन्नू, वृद्धरन्नू, अनाथरन्नू मत्तु दुर्गतिकरन्नु विमनस्कनागदे करुणॆयिंद नित्यवू पोषिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्धान्‌ वृद्धांस्तथानाथान् बालान् राष्ट्रेषु दुर्गतान्।  
@@ -908,6 +1002,11 @@ Possessed of firmness and unbaffled prowess, with heart disposed to give every c
 <details><summary>Ganguli</summary>
 
 Alas, that Yudhishthira becoming a dependant and a servant of Matsya, a caster of dice in his court, now calls himself Kanka.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदे राज युधिष्ठिरनु ईग दुरवस्थॆगीडागि मत्स्यराजन परिचारकनागि अवनॊंदिगॆ सभॆयल्लि द्यूतवाडुत्ता कंकनॆंदु करॆयल्पडुत्तिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -953,6 +1052,11 @@ Alas, that Yudhishthira becoming a dependant and a servant of Matsya, a caster o
 He unto whom while residing at Indraprastha, all the rulers of earth used to pay timely tribute,--alas, even he now begs for subsistence at another's hands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रप्रस्थदल्लि वासिसुत्तिद्द समयदल्लि राजरॆल्लरू यारिगॆ कप्पवन्नु कॊडुत्तिद्दरो अवने इंदु इतरर आश्रयवन्नु केळिकॊंडिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रप्रस्थे निवसतः समये यस्य पार्थिवाः।  
@@ -984,6 +1088,11 @@ He unto whom while residing at Indraprastha, all the rulers of earth used to pay
 He to whom the kings of the earth were in subjection,--alas, even that king having lost his liberty, liveth in subjection to others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपालराद दॊरॆगळु यार वशवर्तिगळागिद्दरो आ राजने इंदु अस्वतंत्रनागि इतरर वशदल्लिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थिवाः पृथिवीपाला यस्यासन् वशवर्तिनः।  
@@ -1009,6 +1118,11 @@ He to whom the kings of the earth were in subjection,--alas, even that king havi
 Having dazzled the entire earth like the sun by his energy, that Yudhishthira, alas, is now a courtier of king Virata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समस्त पृथ्वियन्नु सूर्यनंतॆ तेजस्सिनिंद बॆळगिद आ युधिष्ठिरनु इंदु विराटराजन सभासदनागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रताप्य पृथिवीं सर्वां रश्मिमानिव तेजसा।  
@@ -1032,6 +1146,11 @@ Having dazzled the entire earth like the sun by his energy, that Yudhishthira, a
 <details><summary>Ganguli</summary>
 
 O Pandu's son, that Pandava who was respectfully waited upon in court by kings and sages, behold him now waiting upon another.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! सभॆयल्लि यारन्नु राजरु मत्तु ऋषिगळु पूजिसुत्तिद्दरो आ पांडवने ईग इतररन्नु पूजिसुत्तिरुवुदन्नु नोडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1090,6 +1209,11 @@ Alas, beholding Yudhishthira a courtier sitting beside another and breathing adu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जीवितार्थक्कागि इतरर आश्रयदल्लिरुव महाप्राज्ञ धर्मात्म युधिष्ठिरनन्नु नोडि यारिगॆ ताने दुःखवागलारदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतदर्हं महाप्राज्ञं जीवितार्थेऽभिसंस्थितम् ।  
@@ -1115,6 +1239,11 @@ Alas, beholding Yudhishthira a courtier sitting beside another and breathing adu
 And, O hero, that Bharata who was worshipped in court by the entire earth, do thou now behold him worshipping another. Why then, O Bharata, dost thou not regard me as one afflicted with diverse miseries, like one forlorn and immersed in a sea of sorrow?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! भारत! सभॆयल्लि यारन्नु इडी भूमिये पूजिसुत्तित्तो आ भारतने इतररन्नु उपासिसुत्तिरुवुदन्नु नोडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपास्ते स्म सभायां यं कृत्स्ना वीर वसुन्धरा।  
@@ -1135,6 +1264,11 @@ And, O hero, that Bharata who was worshipped in court by the entire earth, do th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीम! ई रीतियल्लिबहुविधद दुःखगळिंद शोकसागरद मध्यदल्लि निंतु अनाथळंतॆ पीडॆपडुत्तिरुवुदु निनगॆ काणुत्तिल्लवे?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं बहुविधैर्दुःखैः पीड्यमानामनाथवत् ।  
@@ -1144,6 +1278,11 @@ And, O hero, that Bharata who was worshipped in court by the entire earth, do th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भीमसेन! इस प्रकार अनेक दुःखोंसे अनाथकी भाँति पीड़ित होती हुई मैं शोकके महासागरमें डूब रही हूँ, क्या तुम मेरी यह दुर्दशा नहीं देखते?॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराटपर्वदल्लि कीचकवधपर्वदल्लि द्रौपदीभीमसंवाददल्लि हदिनेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

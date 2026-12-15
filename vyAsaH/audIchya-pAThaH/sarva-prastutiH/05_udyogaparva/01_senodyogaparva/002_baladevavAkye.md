@@ -14,6 +14,11 @@ title_full = "002 बलरामजीका भाषण"
 
 बलरामजीका भाषण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बलरामनु दूतनन्नु कळुहिसबेकॆंब कृष्णन सूचनॆयन्नु ऒप्पिकॊंडरू, युधिष्ठिरने सौबलनन्नु आह्वानिसि अवनॊंदिगॆ द्यूतवाडि सोतुदरिंद दूतनादवनु विनयनागि, कुरुगळन्नु सिट्टिगेळिसद रीतियल्लि युधिष्ठिरन हितदल्लिरुव मातुगळन्नु हेळबेकॆंदु सूचिसुवुदु (1-13).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "002 बलरामजीका भाषण"
 <details><summary>Ganguli</summary>
 
 "Baladeva said, 'You have all listened to the speech of him who is the elder brother of Gada, characterised as it is by a sense of virtue and prudence, and salutary alike to Yudhishthira and king Duryodhana. These valiant sons of Kunti are ready to give up half their kingdom, and they make this sacrifice for the sake of Duryodhana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बलदेवनु हेळिदनु: “नीवॆल्लरू गदन अण्णन धर्मार्थवत्ताद अजातशत्रुविगू हितवागुवंतह मत्तु राजा दुर्योधननिगू हितवागुवंतह मातुगळन्नु केळिदिरि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _बलदेवजी बोले—_ सज्जनो! गदाग्र�
 The sons of Dhritarashtra, therefore, should give up half of the kingdom, and should rejoice and be exceedingly happy with us that the quarrel can be so satisfactorily settled.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंतिय वीर मक्कळु अर्ध राज्यवन्नू बिडलु सिद्धरिद्दारॆ. धृतराष्ट्र पुत्रनु अवरिगॆ अर्धवन्नु कॊट्टु नम्मॊंदिगॆ सुखिगळागि मोददिंदिरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्धं हि राज्यस्य विसृज्य वीराः  
@@ -102,6 +117,11 @@ The sons of Dhritarashtra, therefore, should give up half of the kingdom, and sh
 <details><summary>Ganguli</summary>
 
 These mighty persons having obtained the kingdom would, no doubt, be pacified and happy, provided the opposite party behave well. For them to be pacified will redound to the welfare of men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राज्यवन्नु पडॆदु ई पुरुषप्रवीररु, विरुद्ध पक्षदवरु सरियागि नडॆदुकॊंडिद्दारॆंदरॆ, प्रशांतरागि सुखदिंदिरुवुदु निश्चय. अवरु शांतरागिरुवुदु प्रजॆगळिगॆ हितवे सरि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -144,6 +164,11 @@ These mighty persons having obtained the kingdom would, no doubt, be pacified an
 And I should be well-pleased if somebody from here, with the view of pacifying both the Kurus and the Pandavas, should undertake a journey and ascertain what is the mind of Duryodhana and explain the views of Yudhishthira.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधनन मतवन्नु तिळियलु मत्तु युधिष्ठिरन मातुगळन्नु हेळलु कुरुपांडवर हितवन्नु बयसुव यारादरन्नु अल्लिगॆ कळुहिसुवुदु ननगू सरियॆनिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनस्यापि मतं च वेत्तुं  
@@ -179,6 +204,11 @@ And I should be well-pleased if somebody from here, with the view of pacifying b
 <details><summary>Ganguli</summary>
 
 Let him respectfully salute Bhishma the heroic scion of Kuru's race, and the magnanimous son of Vichitravirya, and Drona along with his son, and Vidura and Kripa, and the king of Gandhara, along with the Suta's son. Let him also pay his respects to all the other sons of Dhritarashtra, to all who are renowned for strength and learning, devoted to their proper duties, heroic, and conversant with signs of the times.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु कुरुप्रवीर भीष्म, महानुभाव वैचित्रवीर्य, मगनॊंदिगॆ द्रोण, विदुर, कृप, गांधारराजनॊंदिगॆ सूतपुत्र, इतर ऎल्ल धृतराष्ट्रन मक्कळु, सेनाधिपतिगळु, कोशाधिकारिगळु, धर्मदल्लि मत्तु स्वकर्मगळल्लि निरत लोकप्रवीररू, कालवन्नु तिळिद वृद्धरू मत्तु अल्लि सेरिरुव ऎल्लरिगू कैमुगिदु गौरवदिंद संबोधिसि कुंतीसुतनिगॆ बेकागुव मातुगळन्नु विनयदिंद हेळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -225,6 +255,11 @@ Let him respectfully salute Bhishma the heroic scion of Kuru's race, and the mag
 When all these persons are gathered together and when also the elderly citizens are assembled, let him speak words full of humility and likely to serve the interests of Yudhishthira, At all events, let them not be provoked, for they have taken possession of the kingdom with a strong hand.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदे संदर्भदल्लियू अवनु चुच्चुमातुगळन्नाडदिरलि. याकॆंदरॆ अवरु बलवन्ने आश्रयिसि संपत्तन्नु हिडिदिट्टुकॊंडिद्दारॆ. युधिष्ठिरनिगॆ अभ्युदयवागि सुखविद्दाग अवनु प्रमत्तनागि द्यूतदल्लि राज्यवन्नु कळॆदुकॊंड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वास्ववस्थासु च ते न कोप्या  
@@ -263,6 +298,13 @@ When all these persons are gathered together and when also the elderly citizens 
 <details><summary>Ganguli</summary>
 
 When Yudhishthira had his throne, he forgot himself by being engaged in gambling and was dispossessed by them of his kingdom. This valiant Kuru, this descendant of Ajamida, Yudhishthira, though not skilled in dice and though dissuaded by all his friends, challenged the son of the king of Gandhara, an adept at dice, to the match. There were then at that place thousands of dice-players whom Yudhishthira could defeat in a match. Taking however, no notice of any of them, he challenged Suvala's son of all men to the game, and so he lost.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई आजमीढनु कुरुप्रवीररु मत्तु ऎल्ल सुहृदयिगळु बेडवॆंदरू आट गॊत्तिल्लदिद्दरू जूजन्नु तिळिदिद्द गांधारराजन मगनॊंदिगॆ पगडॆयाटद जूजिनल्लि पणविट्टिद्द.
+
+अल्लि सोलिसबहुदाद सहस्रारु इतररिद्दरु. आदरॆ युधिष्ठिरनु अवरॆल्लरन्नु बिट्टु सौबलनन्ने आरिसि अह्वानिसि अवनॊंदिगॆ जूजाडि सोतनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -313,6 +355,11 @@ When Yudhishthira had his throne, he forgot himself by being engaged in gambling
 And although the dice constantly went against him, he would still have Sakuni alone for his opponent. Competing with Sakuni in the play, he sustained a crushing defeat. For this, no blame can attach to Sakuni.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आटवु सदा अवन विरुद्ध होगुतिद्दरू अवनन्ने तन्न प्रतिस्पर्धियन्नागि मुंदुवरिसिदनु. आटदल्लि अवनिंद सरियागिये गॆल्लल्पट्टिद्दानॆ. इदरल्लि शकुनिय अपरादवेनू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स दीव्यमानः प्रतिदेवनेन  
@@ -346,6 +393,11 @@ And although the dice constantly went against him, he would still have Sakuni al
 <details><summary>Ganguli</summary>
 
 Let the messenger make use of words characterised by humility, words intended to conciliate Vichitravirya's son. The messenger may thus bring round Dhritarashtra's son to his own views.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद प्रीतियल्लि मातनाडि वैचित्रवीर्यन मनवॊलिसलि. इदरिंद धृतराष्ट्रपुत्रन उद्देशवेनॆंदु तिळिदुकॊळ्ळबहुदु. पौरुषदिंद साद्यविल्ल.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -434,6 +486,11 @@ Do not seek war with the Kurus; address Duryodhana in only a conciliatory tone, 
 "Vaisampayana continued, 'While that valiant scion of Madhu's race was even continuing his speech, the gallant son of the race of Sini suddenly rose up and indignantly condemned the words of the former by these words of his.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “मधुप्रवीरनु हीगॆ हेळलु शिनिप्रवीरनु ऒम्मॆले ऎद्दु अवन मातुगळन्नु निंदिसुत्ता कोपदिंद ई मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवत्येव मधुप्रवीरे  
@@ -445,6 +502,11 @@ Do not seek war with the Kurus; address Duryodhana in only a conciliatory tone, 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! मधुवंशके प्रमुख वीर बलदेवजी इस प्रकार कह ही रहे थे कि शिनिवंशके श्रेष्ठ शूरमा सात्यकि सहसा उछलकर खड़े हो गये। उन्होंने कुपित होकर बलभद्रजीके भाषणकी कड़ी आलोचना करते हुए इस प्रकार कहना आरम्भ किया॥१५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि उद्योग पर्वदल्लि बलदेववाक्य ऎन्नुव ऎरडनॆय अध्यायवु।
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

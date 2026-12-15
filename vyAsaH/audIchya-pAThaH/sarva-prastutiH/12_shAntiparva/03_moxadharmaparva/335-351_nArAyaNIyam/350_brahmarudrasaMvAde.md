@@ -14,6 +14,11 @@ title_full = "350 वैजयन्त पर्वतपर ब्रह्म
 
 वैजयन्त पर्वतपर ब्रह्मा और रुद्रका मिलन एवं ब्रह्माजीद्वारा परम पुरुष नारायणकी महिमाका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वैजयंत पर्वतद मेलॆ पुरुषन कुरितु ब्रह्म-रुद्रर संवाद (1-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "350 वैजयन्त पर्वतपर ब्रह्म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “ब्रह्मन्! पुरुषरु अनेकरिरुवरे? अथवा ऒब्बने इरुवने? अनेकरिरुवुदादरॆ ऎल्लरिगिंतलू श्रेष्ठनाद मत्तु ऎल्लवक्कू उत्पत्तिस्थाननाद पुरुषनु यारु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! पुर�
 Janamejaya said, "The Sankhya system, the Pancharatra scriptures, and the Aranyaka-Vedas,--these different systems of knowledge or religion,--O regenerate Rishi, are current in the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कुरुकुलोद्वह! सांख्य-योगगळ विचारदल्लि लोकदल्लि अनेक पुरुषरिद्दारॆ. अवरु पुरुषनु ऒब्बने ऎन्नुवुदन्नु मन्निसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहवः पुरुषा लोके सांख्ययोगविचारणे।  
@@ -87,6 +102,11 @@ _वैशम्पायनजीने कहा—_ कुरुकुलक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अमिततेजस्वि, तपोयुक्त, दांत, वंद्य, परम ऋषि गुरु व्यासनिगॆ नमस्करिसि अनेक पुरुषरिगू यारन्नु ऒब्बने मूलवॆंदु हेळुत्तारो अंतह अधिकगुणगळिरुव विश्वात्म पुरुषनन्नु वर्णिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -123,6 +143,11 @@ _वैशम्पायनजीने कहा—_ कुरुकुलक�
 Do all these systems preach the same course of duties, or are the courses of duties preached by them, O ascetic, different from one another?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! इदे नारायण ऋषिसिंहनु चिंतिसिद पुरुषसूक्तवु सर्ववेदगळल्लि ऋत मत्तु सत्यवॆंदु विख्यातवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं पुरुषसूक्तं हि सर्ववेदेषु पार्थिव।  
@@ -142,6 +167,11 @@ Do all these systems preach the same course of duties, or are the courses of dut
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! कपिलने मॊदलाद ऋषिगळु सामान्य मत्तु विशेष शास्त्रगळ हिन्नलॆयल्लि आध्यात्मतत्त्ववन्नु चिंतनॆमाडि अदक्कॆ संबंधिसिदंतॆ अनेक शास्त्रगळन्नु हेळिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -166,6 +196,11 @@ Do all these systems preach the same course of duties, or are the courses of dut
 <details><summary>Ganguli</summary>
 
 Questioned by me, do thou discourse to me on Pravritti in due order!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ नानु निनगॆ पुरुषन एकत्ववु हेगॆ ऎंदु अमितौजस गुरुविन प्रसाददिंद संक्षिप्तवागि हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -193,6 +228,11 @@ Questioned by me, do thou discourse to me on Pravritti in due order!"
 Vaisampayana said, "I bow unto that great Rishi who is the dispeller of darkness, and whom Satyavati bore to Parasara in the midst of an island, who is possessed of great knowledge and who is endued with great liberality of soul. The learned say that he is the origin of the Grandsire Brahma; that he is the sixth form of Narayana; that he is the foremost of Rishis; that he is endued with the puissance of Yoga; that as the only son of his parents he is an incarnate portion of Narayana; and that, born under extraordinary circumstances on an Island, he is the inexhaustible receptacle of the Vedas. In the Krita age, Narayana of great puissance and mighty energy, created him as his son. Verily, the high-souled Vyasa is unborn and ancient and is the inexhaustible receptacle of the Vedas!"
 
 Janamejaya said, "O best of regenerate persons, it was thou that saidst before this that the Rishi Vasishtha had a son of the name of Saktri and that Saktri had a son of the name of Parasara, and that Parasara begot a son named the Island-born Krishna endued with great ascetic merit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद ब्रह्मनॊंदिगॆ त्र्यंबकन संवादवन्नु उदाहरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -224,6 +264,11 @@ Vaisampayana said, "Desirous of understanding the meaning of the Srutis, my prec
 "Vyasa said, 'Listen, ye disciples, to this foremost of narratives, to this best of histories that relates again to the birth of a Rishi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! क्षीरसमुद्रद मध्यॆ सुवर्णप्रभॆयिंद हॊळॆयुत्तिरुव वैजयंतवॆंब ख्यात पर्वतविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षीरोदस्य समुद्रस्य मध्ये हाटकसप्रभः।  
@@ -243,6 +288,11 @@ Vaisampayana said, "Desirous of understanding the meaning of the Srutis, my prec
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आध्यात्म गतिय कुरिते चिंतिसुत्तिद्द देव ब्रह्मनु एकाकियागि नित्यवू ब्रह्मलोकदिंद वैजयंत पर्वतक्कॆ बंदु सेविसुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -273,6 +323,11 @@ Appertaining to the Krita age, this narrative has become known to me through my 
 Himself transcending all Yoga, Narayana then, by dint of Yoga, applied the Goddess of Intelligence properly. The illustrious and puissant and immutable Hari, addressing the Goddess of Intelligence who was endued with activity and goodness and all the puissance of Yoga, said unto her these words:--For the accomplishment of the task of creating all the worlds do thou enter into Brahma. Commanded thus by the Supreme Lord, Intelligence forthwith entered Brahma. When Hari beheld that Brahma had become united with Intelligence. He once more addressed him, saying--Do thou now create diverse kinds of creatures.--Replaying unto Narayana by uttering the word 'Yes,' Brahma reverently accepted the command of his progenitor. Narayana then disappeared from Brahma's presence, and in a moment repaired to his own place, known by the name of Deva (Light or Effulgence). Returning to His own disposition (of Uumanifestness), Hari remained in that state of oneness. After the task of creation, however, had been accomplished by Brahma, another thought arose in the mind of Narayana. Indeed, he reflected in this strain:--Brahma, otherwise called Parameshthi, has created all these creatures, consisting of Daityas and Danavas and Gandharvas and Rakshasas. The helpless Earth has become burthened with the weight of creatures. Many among the Daityas and Danavas and Rakshasas on Earth will become endued with great strength.
 
 Possessed of penances, they will at diverse times succeed in acquiring many excellent boons. Swelling with pride and might in consequence of those boons that they will succeed in obtaining, they will oppress and afflict the deities and the Rishis possessed of ascetic might. It is, therefore, meet that I should now and then lighten the burthen of the Earth, by assuming diverse forms one after another as occasion would require. I shall achieve this task by chastising the wicked and upholding the righteous. (Thus looked after by me), the Earth, which is the embodiment of Truth, will succeed in bearing her load of creatures. Assuming the form of a mighty snake I myself have to uphold the Earth in empty space. Upheld by me thus, she will uphold the entire creation, mobile and immobile. Incarnated on the Earth, therefore, in different forms, I shall have to rescue her at such times from peril. Having reflected in this way, the illustrious slayer of Madhu created diverse forms in his mind in which to appear from time to time for accomplishing the task in view.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ ऒम्मॆ धीमत चतुर्वक्त्रनु अल्लिद्दाग आकाशदल्लि होगुत्तिद्द ललाटदिंद हुट्टिद पुत्र योगीश त्रिनयन प्रभुवु अल्लिगॆ होगलु बयसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -308,6 +363,15 @@ The son, thus born of the Speech of Narayana, came to be, also called by the nam
 Born of thee, dissensions will break out among them ending in their destruction at one another's hands excepting yourself. O foremost of regenerate persons, in that age also, endued with austere penances, thou wilt distribute the Vedas into diverse classes. Indeed, in that dark age, thy complexion will become dark. Thou shalt cause diverse kinds of duties to flow and diverse kinds of knowledge also. Although endued with austere penances, yet thou shalt never be able to free thyself from desire and attachment to the world. Thy son, however, will be freed from every attachment like unto the Supreme Soul, through the grace of Madhava. It will not be otherwise. He whom learned Brahmanas call the mind-born son of the Grandsire, viz., Vasishtha endued with great intelligence and like unto an ocean of penances, and whose splendour transcends that of the Sun himself, will be the progenitor of a race in which a great Rishi of the name of Parasara, possessed of mighty energy and prowess, will take his birth. That foremost of persons, that ocean of Vedas, that abode of penances, will become thy sire (when thou wilt take birth in the Kali age).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आकाशदिंद पर्वतद शिखरद मेलॆ इळिदु रुद्रनु ऎदुरिगिद्दवन पादगळिगॆ प्रीतियिंद वंदिसिदनु.
+
+पादगळिगॆ बिद्द अवनन्नु नोडि एकैक प्रभु प्रजापतियु तन्न ऎडगैयिंद अवनन्नु मेलॆत्तिदनु.
+
+बहळ समयद नंतर बंदिद्द तन्न पुत्रनिगॆ भगवाननु हेळिदनु: “महाबाहो! निनगॆ स्वागत! नीनु नन्न बळि बंदिरुवुदु ऒळ्ळॆयदे आयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्रतश्चाभवत् प्रीतो ववन्दे चापि पादयोः।  
@@ -335,6 +399,11 @@ Born of thee, dissensions will break out among them ending in their destruction 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्र! नीनु कुशलियागिद्दीया? स्वाध्याय तपस्सुगळु चॆन्नागि नडॆयुत्तिवॆये? नीनु नित्यवू उग्र तपस्सिनल्लिये तॊडगिरुत्तीयॆ. आदुदरिंद पुनः केळुत्तिद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -367,6 +436,11 @@ _ब्रह्माजी बोले—_ महाबाहो! तुम�
 Thou shalt take thy birth as the son of a maiden residing in the house of her sire, through an act of congress with the great Rishi Parasara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रुद्रनु हेळिदनु: “भगवन्! निन्न कृपॆयिंद नन्न स्वाध्याय मत्तु तपस्सुगळु कुशलवागि नडॆयुत्तिवॆ. सर्व जगत्तू अव्ययवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वत्प्रसादेन भगवन् स्वाध्यायतपसोर्मम ।  
@@ -386,6 +460,11 @@ _रुद्रने कहा—_ भगवन्! आपकी कृपा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन्! ब्रह्मसदनदल्लि निन्नन्नु नोडि बहळ समयवायितु. आदुदरिंद निन्न पादसेवितवाद ई पर्वतक्कॆ बंदिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -410,6 +489,11 @@ _रुद्रने कहा—_ भगवन्! आपकी कृपा�
 <details><summary>Ganguli</summary>
 
 Doubts thou wilt have none with respect to the imports of things past, present, and future.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितामह! इल्लि नीनु एकांतदल्लिरुवुदन्नु नोडि ननगॆ कुतूहलवू उंटागिदॆ. इदक्कॆ कारणवु अल्पवागिरलिक्किल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -437,6 +521,11 @@ Doubts thou wilt have none with respect to the imports of things past, present, 
 <details><summary>Ganguli</summary>
 
 Endued with penances and instructed by me, thou wilt behold the incidents of thousands and thousands of ages long past away. Thou wilt see through thousands and thousands of ages also in the future. Thou shalt, in that birth, behold me, O ascetic,--me that am without birth and death,--incarnated on Earth (as Krishna of Yadu's race), armed with the discus. All this will happen to thee, O ascetic, through the merit that will be thine in consequence of thy ceaseless devotion to me. These words of mine will never be otherwise. Thou shalt be one of the foremost of creatures. Great shall be thy fame. Surya's son Sani (Saturn) will, in a future Kalpa, take birth as the great Manu of that period. During that Manwantara, O son, thou shalt, in respect of merits, be superior to even the Manus of the several periods. Without doubt, thou shalt be so through my grace.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हसिवु-बायारिकॆगळिंद विवर्जितवागिरुव, सुरासुररिंद मत्तु अमितप्रभॆय ऋषिगळिंद सेवितवागिरुव, सततवू गंधर्व-अप्सरॆयरिंद सेविसल्पडुव आ श्रेष्ठ सदनवन्नु बिट्टु ई गिरिवरक्कॆ एकॆ एकांगियागि बंदिरुवॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -471,6 +560,11 @@ Endued with penances and instructed by me, thou wilt behold the incidents of tho
 Whatever exists in the world represents the result of my exertion. The thoughts of others may not correspond with their acts. As regards myself, however, I always ordain what I think, without the least impediment!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “नानु ई गिरिवर वैजयंतक्कॆ सततवू बरुत्तिरुत्तेनॆ. इल्लि एकाग्र मनस्सिनिंद विराट् पुरुषनन्नु ध्यानिसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैजयन्तो गिरिवरः सततं सेव्यते मया।  
@@ -501,6 +595,11 @@ _ब्रह्माजीने कहा—_ वत्स! मैं इन 
 Having said these words unto the Rishi Apantaratamas, otherwise called by the name of Saraswat, the Supreme Lord dismissed him, saying unto him.--Go. I am he that was born as Apantaratamas through the command of Hari. Once more have I taken birth as the celebrated Krishna-Dwaipayana, a delighter of the race of Vasishtha.
 
 I have thus told you, my dear disciples, the circumstances, of my own former birth which was due to the grace of Narayana in so much that I was a very portion of Narayana himself. Ye foremost of intelligent persons, I underwent, in days of yore, the austerest penances, with the aid of the highest abstraction of the mind. Ye sons, moved by my great affection for yourselves that are devoted to me with reverence, I have told you everything relating to what you wished to know from me, viz., my first birth in days of remote antiquity and that other birth subsequent to it (viz., the present one)!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रुद्रनु हेळिदनु: “ब्रह्मन्! स्वयंभुवाद नीनु अनेक पुरुषरन्नु सृष्टिसिद्दीयॆ. ब्रह्मन्! इन्नू इतर पुरुषरन्नू सृष्टिसुत्तिरुत्तीयॆ. अवरल्लि विराट् पुरुषनू ऒब्बनागिरबेकु. ब्रह्मन्! नीनु ध्यानिसुत्तिरुव ई पुरुषोत्तमनु यारु? इदर कुरितु नन्नल्लि संशयवू कुतूहलवू उंटागिदॆ. हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -565,6 +664,11 @@ Vaisampayana continued, "I have thus narrated to thee, O monarch, the circumstan
 Madhava never resides in the hearts of those that are under the sway of doubts and that would dispute away everything with the aid of false dialectics.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “पुत्र! नीनु हेळिदंतॆ नानु अनेक पुरुषरन्नु सृष्टिसिद्देनॆ. आदरॆ अवरन्नु हीगॆ ध्यानद मूलक नोडबेकादुदेनू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहवः पुरुषाः पुत्र त्वया ये समुदाहृताः।  
@@ -584,6 +688,11 @@ _ब्रह्माजीने कहा—_ बेटा! तुमने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु निनगॆ ऎल्लक्कू आधारभूतनागिरुव, अनेक पुरुषरिगू उत्पत्तिस्थाननागिरुव एकमात्र पुरुषन कुरितु हेळुत्तिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -610,6 +719,11 @@ _ब्रह्माजीने कहा—_ बेटा! तुमने �
 They that are conversant with the Pancharatra scriptures, that are duly observant of the duties laid down therein, and that are devoted to Narayana with their whole souls, succeed in entering into Narayana. The Sankhya and the Yoga systems are eternal. All the Vedas, again, O monarch, are eternal. The Rishis, in all these systems of cult, have declared that this universe existing from ancient times is Narayana's self. Thou shouldst know that whether acts, good or bad, are laid down in the Vedas and occurrence in heaven and Earth, between the sky and the waters, are all caused by and flow from that ancient Rishi Narayana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लवू निर्गुणवागि आ विश्व परम महत्तत्त्व निर्गुण सनातन पुरुषनन्नु सेरुत्तवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तं पुरुषं विश्वं परमं सुमहत्तमम्।  
@@ -619,6 +733,11 @@ They that are conversant with the Pancharatra scriptures, that are duly observan
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो लोग साधन करते-करते गुणातीत हो जाते हैं, वे ही उस विश्वरूप, अत्यन्त महान्, सनातन एवं निर्गुण परम पुरुषमें प्रवेश करते हैं॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि द्वैपायनोत्पत्ति ऎन्नुव मुन्नूरामूवत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

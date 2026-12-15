@@ -14,6 +14,11 @@ title_full = "359 नागराजका घर लौटना, पत्न�
 
 नागराजका घर लौटना, पत्नीके साथ उनकी धर्मविषयक बातचीत तथा पत्नीका उनसे ब्राह्मणको दर्शन देनेके लिये अनुरोध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नागराजनु मनॆगॆ हिंदिरुगिदुदु, पत्नियॊडनॆ धर्मविषयद मातुकथॆ मत्तु पत्नियु ब्राह्मणनिगॆ दर्शनवन्नु नीडबेकॆंदु नागराजनन्नु उत्तायिसिदुदु (1-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "359 नागराजका घर लौटना, पत्न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “बहुदिनगळ कालवु पूर्णवागलु भुजंगमनु तन्न कॆलसवन्नु मुगिसि विवस्वतन अनुज्ञॆयन्नु पडॆदु तन्न मनॆगॆ हिंदिरुगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -52,6 +62,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Upon the expiry of the period of full fifteen days, the Naga chief (Padmanabha), having finished his task of dragging the car of Surya and obtained the latter's permission, came back to his own house. Beholding him come back, his spouse approached him quickly for washing his feet and dutifully discharging other tasks of a similar nature. Having gone through these tasks, she took her seat by his side, The Naga then, refreshed from fatigue, addressed his dutiful and chaste wife, saying, I hope, my dear wife, that during my absence thou hast not been unmindful of worshipping the deities and guests agreeably to the instructions I gave thee, and according to the ordinances laid down in the scriptures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पत्नियु अवनन्नु ऎदुरुगॊंडु पादशौचादि सेवॆगळिंद अवनन्नु स्वागतिसलु पन्नगनु आ साध्वियन्नु केळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -79,6 +94,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 I hope, without yielding to that uncleansed understanding which is natural to persons of thy sex, thou hast, during my absence from home, been firm in the observance of the duties of hospitality.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कल्याणि! नानु हिंदॆ हेळिदंतॆये नीनु देवतातिथिपूजनदल्लि विधिवत्तागि निरतळागिरुवॆयल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ त्वमसि कल्याणि देवतातिथिपूजने।  
@@ -98,6 +118,11 @@ I hope, without yielding to that uncleansed understanding which is natural to pe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुश्रोणि! नानु इल्लवॆंदु नीनु स्त्रीबुद्धिय कारणदिंद धर्मसेतुवॆयन्नु मुरिदुहाकिल्ल ताने?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -131,6 +156,11 @@ I trust that thou hast not transcended the barriers of duty and righteousness.'
 "The wife of the Naga said, 'The duty of disciples is to wait with reverence upon their preceptor accomplishing his bidding; that of Brahmanas is to study the Vedas and bear them in memory; that of servants is to obey the commands of their masters; that of the king is to protect his people by cherishing the good and chastising the wicked.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नागभार्यॆयु हेळिदळु: “शिष्यरिगॆ गुरुशुश्रूषॆ, विप्ररिगॆ वेदपारायण, सेवकरिगॆ स्वामिवचनवन्नु पालिसुवुदु मत्तु राजरिगॆ लोकपालनॆयु कर्तव्यगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिष्याणां गुरुशुश्रूषा विप्राणां वेदधारणम्।  
@@ -150,6 +180,11 @@ _नागपत्नीने कहा—_ शिष्योंका धर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळन्नू रक्षिसुवुदु क्षत्रधर्मवॆंदु हेळुत्तारॆ. अतिथिसत्कारगळॊंदिगॆ यज्ञवन्नु नडॆसुवुदु वैश्यर धर्मवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -176,6 +211,11 @@ _नागपत्नीने कहा—_ शिष्योंका धर
 It is said that the duties of a Kshatriya embrace the protection of all creatures from wrong and oppression. The duty of the Sudra is to serve with humility persons of the three regenerate orders, viz., Brahmanas, Kshatriyas and Vaisyas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्र-क्षत्रिय-वैश्यर शुश्रूषॆयु शूद्रकर्मवु. नागेंद्र! सर्वप्राणिगळिगू हितवन्नु बयसुवुदे गृहस्थधर्मवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विप्रक्षत्रियवैश्यानां शुश्रूषा शूद्रकर्म तत्।  
@@ -195,6 +235,11 @@ It is said that the duties of a Kshatriya embrace the protection of all creature
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू नियताहारवन्नु सेविसि यथाक्रमवागि व्रतचर्यनागिरुवुदु ऎल्लर धर्मवू आगिदॆ. एकॆंदरॆ विशेषवागि इंद्रियगळन्नु धर्मसंबंधदल्लिरिसिकॊळ्ळलु इदु साधकवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +264,11 @@ It is said that the duties of a Kshatriya embrace the protection of all creature
 <details><summary>Ganguli</summary>
 
 The religion of the house-holder, O chief of the Nagas, consists in doing good to all creatures. Frugality of fare and observance of vow in due order, constitute merit (for persons of all classes) in consequence of the connection that exists between the senses and the duties of religion. Who am I? Whence have I come?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नानु यारवनु? ऎल्लिंद बंदिद्देनॆ? नन्नवरु यारिद्दारॆ? ई जीवनद प्रयोजनवेनु?” इत्यादि विषयगळन्नु मोक्षाश्रमियु विचारमाडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -246,6 +296,11 @@ The religion of the house-holder, O chief of the Nagas, consists in doing good t
 What are others to me and what am I to others?--these are the thoughts to which the mind should ever be directed by him who leads that course of life which leads to Emancipation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नागेंद्र! पातिव्रत्यवे भार्यॆयर परम धर्मवॆंदु हेळलागिदॆ. निन्न उपदेशदिंद अदन्नु नानु यथावत्तागि तिळिदिरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतिव्रतात्वं भार्यायाः परमो धर्म उच्यते।  
@@ -271,6 +326,11 @@ What are others to me and what am I to others?--these are the thoughts to which 
 Chastity and obedience to the husband constitute the highest duty of the wife. Through thy instruction, O chief of the Nagas, I have learnt this well.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू नीनु धर्मदल्लिये इरुवाग आ धर्मवन्नु तिळिदुकॊंडिरुव नानु सन्मार्गवन्नु परित्यजिसि हेगॆ ताने दुर्मार्गवन्नु अवलंबिसुवॆनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साहं धर्मं विजानन्ती धर्मनित्ये त्वयि स्थिते।  
@@ -290,6 +350,11 @@ Chastity and obedience to the husband constitute the highest duty of the wife. T
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाभाग! देवतॆगळ कुरिताद धर्मचर्यॆयल्लि याव लोपवू उंटागिल्ल. अतिथिगळ सत्कारदल्लियू नानु आलस्यविल्लदे नित्यवू युक्तळागिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +387,11 @@ Chastity and obedience to the husband constitute the highest duty of the wife. T
 I, therefore, that am well conversant with my duty, and that have thee for my husband--thee that art devoted to righteousness,--O, why shall I, swerving from the path of duty, tread along the path of disobedience and sin? During thy absence from home, the adorations to the deities have not fallen off in any respect. I have also, without the slightest negligence, attended to the duties of hospitality towards persons arrived as guests in thy abode. Fifteen days ago a Brahmana has come here. He has not disclosed his object to me. He desires to have an interview with thee. Dwelling the while on the banks of the Gomati he is anxiously expecting thy return.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ इंदिगॆ हदिनैदु दिनगळ हिंदॆ विप्रनोर्वनु इल्लिगॆ आगमिसिद्दनु. अवनु नन्नल्लि कार्यवेनॆंदु हेळलिल्ल. निन्न दर्शनवन्नु अपेक्षिसिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्ताष्टदिवसास्त्वद्य विप्रस्येहागतस्य वै ।  
@@ -341,6 +411,11 @@ I, therefore, that am well conversant with my duty, and that have thee for my hu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ संशितव्रत ब्राह्मणनु वेदपारायणनागि निन्न दर्शनवन्ने कायुत्ता गोमती तीरद मरळुदिण्णॆय मेलॆ कुळितिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -365,6 +440,11 @@ I, therefore, that am well conversant with my duty, and that have thee for my hu
 <details><summary>Ganguli</summary>
 
 Of rigid vows, that Brahmana is sitting there, engaged in the recitation of the Vedas. O chief of the Nagas, I have made a promise to him to the effect that I would despatch thee to him as soon as thou wouldst come back to thy abode.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नागेंद्र! भुजगोत्तमनु बंदॊडनॆये तन्न बळिगॆ कळुहिसबेकॆंब सत्यप्रतिज्ञॆयन्नु नन्निंद अवनु माडिसिकॊंडिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -396,6 +476,11 @@ Hearing these words of mine, O best of Nagas, it behoveth thee to repair thither
 [^g12_12_359_2_n2]: Darsana-sravas means one who hears with the eye. The Nagas or snakes are believed to have no ears, but to use their eyes both for seeing and hearing. Who the Nagas of the Mahabharata or the Puranas were, it is difficult to determine. They seem to have been a superior order of beings, having their abode in the nether regions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञ! इदन्नु केळि नीनु अल्लिगॆ होगबेकु. कण्णुगळन्ने किवियागुळ्ळवने! अवनिगॆ दर्शनवन्नु नीडबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा महाप्राज्ञ तत्र गन्तुं त्वमर्हसि।  
@@ -405,6 +490,11 @@ Hearing these words of mine, O best of Nagas, it behoveth thee to repair thither
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाप्राज्ञ नागराज! मेरी यह बात सुनकर अब आपको वहाँ जाना चाहिये और ब्राह्मणदेवताको दर्शन देना चाहिये॥१६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि उंचवृत्युपाख्यान ऎन्नुव मुन्नूरानल्वत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

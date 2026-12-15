@@ -14,6 +14,11 @@ title_full = "088 दुर्योधनका श्रीकृष्णक�
 
 दुर्योधनका श्रीकृष्णके विषयमें अपने विचार कहना एवं उसकी कुमन्त्रणासे कुपित हो भीष्मजीका सभासे उठ जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनिगॆ सत्कारवागि संपत्तन्नु सर्वथा कॊट्टरॆ तनगॆ हॆदरि कॊडुत्तिद्दारॆंदु आतनु तिळिदुकॊळ्ळुत्तानॆंदू, “युद्धवन्नु निश्चयिसिद नंतर आतिथ्यवन्नित्तु होराटक्कॆ शांतियन्नु तरबारदु” ऎंदू दुर्योधननु नुडिदुदु (1-6). आग भीष्मनु “कृष्णनु एनन्नु हेळुत्तानो अदन्नु माडु” ऎंदु धृतराष्ट्रनिगॆ हेळलु (7-11), दुर्योधननु तानु कृष्णनन्नु सॆरॆहिडियुत्तेनॆ ऎन्नुवुदु (12-15). धृतराष्ट्रनु मगनिगॆ हागॆ माडबारदॆंदु हेळलु (16-18), भीष्मनु तंदॆ-मग इब्बरन्नू निंदिसि सभात्याग माडिदुदु (18-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "088 दुर्योधनका श्रीकृष्णक�
 <details><summary>Ganguli</summary>
 
 "Duryodhana said, 'All that Vidura hath said about Krishna, hath indeed, been truly said; for Janardana is greatly devoted to the Pandavas and can never be separated from them. All the diverse kinds of wealth, O foremost of kings, that are proposed to be bestowed upon Janardana ought never to be bestowed upon him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “कृष्णन कुरितु विदुरननु हेळिदुदॆल्लवू सत्य. जनार्दननु पार्थरल्लि बिडिसलसाध्यवादष्टु अनुरक्तनागिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _दुर्योधन बोला—_ पिताजी! अपनी म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! जनार्दननिगॆ सत्कारवागि एनु अनेक रूपद संपत्तन्नु कॊडुवॆयॆंदु नीनु हेळिदॆयो अदन्नु सर्वथा कॊडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् तत् सत्कारसंयुक्तं देयं वसु जनार्दने।  
@@ -82,6 +97,11 @@ _दुर्योधन बोला—_ पिताजी! अपनी म�
 <details><summary>Ganguli</summary>
 
 Kesava is, of course, not unworthy of our worship, but both time and place are against it, for he (Krishna), O king, on receiving our worship, will very likely think that we are worshipping him out of fear.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदु अदक्कॆ तक्कुदाद स्थळवू अल्ल, समयवू अल्ल. केशवनु अवॆल्लवक्कू अर्हनिरबहुदु. आदरॆ राजन्! नन्नन्नु भयपट्टुकॊंडु पूजिसुत्तिद्दानॆ ऎंदु अधोक्षजनु तिळिदुकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +134,11 @@ Kesava is, of course, not unworthy of our worship, but both time and place are a
 This is my certain conviction, O king, that an intelligent Kshatriya must not do that which may bring disgrace upon him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! बुद्धिवंत क्षत्रियनु अवमानहॊंदुव कार्यवन्नु माडबारदु ऎंदु नन्न अभिप्राय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवमानश्च यत्र स्यात् क्षत्रियस्य विशाम्पते।  
@@ -134,6 +159,11 @@ This is my certain conviction, O king, that an intelligent Kshatriya must not do
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कमललोचन देव कृष्णनु मूरु लोकगळल्लियू सर्वथा अत्यंत पूजनीय ऎन्नुवुदन्नु नानु तिळिदुकॊंडिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि पूज्यतमो लोके कृष्णः पृथुललोचनः।  
@@ -153,6 +183,11 @@ This is my certain conviction, O king, that an intelligent Kshatriya must not do
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद प्रभो! अवनिगॆ ईग एनन्नू कॊडुवुदु सरियल्ल. युद्धवन्नु निश्चयिसिद नंतर आतिथ्यवन्नित्तु होराटक्कॆ शांतियन्नु तरबारदु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +226,11 @@ It is well-known to me that the large-eyed Krishna deserveth the most reverentia
 "Vaisampayana. continued, 'Hearing these words of his, the Grandsire of the Kurus spoke these words unto the royal son of Vichitravirya, 'Worshipped or not worshipped, Janardana never becometh angry.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवन आ मातन्नु केळि कुरुपितामह भीष्मनु राज वैचित्रवीर्यनिगॆ ई मातन्नु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा भीष्मः कुरुपितामहः।  
@@ -223,6 +263,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 None, however, can treat him with disrespect, for Kesava is not contemptible.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“सत्कारवन्नु माडुवुदरिंद अथवा माडदे इरुवुदरिंद जनार्दननु सिट्टागुववनल्ल. यावुदू अवनन्नु कडॆगणिसलारदु. एकॆंदरॆ केशवनु कडॆगणिसलागुववनल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्कृतोऽसत्कृतो वापि न क्रुद्ध्येत जनार्दनः।  
@@ -253,6 +298,11 @@ None, however, can treat him with disrespect, for Kesava is not contemptible.
 Whatever, O mighty one, he purposeth to do is incapable of being frustrated by anybody by every means in his power.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! यावकार्यवन्नु माडबेकॆंदु अवनु मनस्सुमाडुत्तानो अदन्नु बेरॆयदागि माडुवुदक्कॆ ऎल्ल उपायगळन्नु बळसिदरू यारिंदलू साध्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् तु कार्यं महाबाहो मनसा कार्यतां गतम्।  
@@ -276,6 +326,11 @@ Whatever, O mighty one, he purposeth to do is incapable of being frustrated by a
 <details><summary>Ganguli</summary>
 
 Do without hesitation what Krishna of mighty arms sayeth and bring about peace with the Pandavas through Vasudeva as the means.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+एनन्नू शंकिसदे आ महाबाहुवु एनन्नु हेळुत्तानो अदन्नु माडु. वासुदेवन मूलक पांडवरॊंदिगॆ बेग शांतियन्नु ता.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -310,6 +365,11 @@ Truly Janardana, possessed of virtuous soul, will say what is consistent with re
 "Duryodhana said, 'O Grandsire, I can, by no means, live by sharing this swelling prosperity of mine with the Pandavas. Listen, this, indeed, is a great resolution which I have formed. I will imprison Janardana who is the refuge of the Pandavas. He will come here tomorrow morning; and when he is confined, the Vrishnis and the Pandavas, aye, the whole earth, will submit to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ धर्मात्म जनार्दननु निश्चयवागियू धर्म मत्तु अर्थगळ कुरिते हेळुत्तानॆ. अवनिगॆ प्रियवागुव मातुगळन्ने नीनू कूड बांधवरॊंदिगॆ मातनाडबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्म्यमर्थ्यं च धर्मात्मा ध्रुवं वक्ता जनार्दनः।  
@@ -334,6 +394,11 @@ Truly Janardana, possessed of virtuous soul, will say what is consistent with re
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “पितामह! केवल नन्नदागिरुव ई श्री-राज्यवन्नु अवरॊंदिगॆ हंचिकॊंडु जीविसलु साध्यविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -365,6 +430,11 @@ _दुर्योधन बोला—_ पितामह! नरेश्�
 What may be the means for accomplishing it, so that Janardana may not guess our purpose, and so that no danger also may overtake us, it behoveth thee to say.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु निश्चयिसिदंतॆ मुख्यवागि माडबेकाद कार्यवेनॆन्नुवुदन्नु केळि: पांडवर परायणनाद जनार्दननन्नु सॆरॆहिडियुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं तु सुमहत् कार्यं शृणु मे यत् समर्थितम्।  
@@ -384,6 +454,11 @@ What may be the means for accomplishing it, so that Janardana may not guess our 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु बंधिसिदरॆ वृष्णिगळु, इडी भूमि मत्तु पांडवरु कूड नन्न विधेयरागुत्तारॆ. नाळॆ बॆळिग्गॆ अवनु इल्लिगॆ बरुत्तिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -408,6 +483,11 @@ What may be the means for accomplishing it, so that Janardana may not guess our 
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Hearing these fearful words of his son about imprisoning Krishna, Dhritarashtra, with all his counsellors, was very much pained and became deeply afflicted.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याव रीतियल्लि ई उपायवु जनार्दननिगॆ तिळियदंतॆ माडबहुदु ऎन्नुवुदन्नु नीवु ननगॆ हेळि.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -435,6 +515,11 @@ What may be the means for accomplishing it, so that Janardana may not guess our 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कृष्णनिगॆ केडन्नु बयसुव अवन आ घोर मातुगळन्नु केळि अमात्यरॊंदिगॆ धृतराष्ट्रनु व्यतिथनादनु, विमनस्कनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा घोरं कृष्णाभिसंहितम्।  
@@ -460,6 +545,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 King Dhritarashtra then spoke those words unto Duryodhana, 'O ruler of men, never say this again, this is not immemorial custom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग धृतराष्ट्रनु दुर्योधननिगॆ हेळिदनु: “नीनु प्रजापालकनागिद्दरॆ ई रीति मातनाडबेड! इदु सनातन धर्मवल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनमिदं धृतराष्ट्रोऽब्रवीद् वचः।  
@@ -483,6 +573,11 @@ King Dhritarashtra then spoke those words unto Duryodhana, 'O ruler of men, neve
 <details><summary>Ganguli</summary>
 
 Hrishikesa cometh here as an ambassador. He is, besides, related to and is dear to us. He hath done us no wrong; how then doth he deserves imprisonment?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हृषीकेशनु दूतनू नम्म प्रिय संबंधियू हौदु. कौरवर कुरितु कॆट्टद्दन्नु बयसद अवनु हेगॆ बंधिसलु अर्हनागबहुदु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -515,6 +610,11 @@ Hrishikesa cometh here as an ambassador. He is, besides, related to and is dear 
 "Bhishma said, 'This wicked son of thine, O Dhritarashtra, hath his hour come. He chooseth evil, not good, though entreated by his well-' wishers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “धृतराष्ट्र! निन्न ई मूढ मगनन्नु भूत अवरिसिदॆ. सुहृदयरु ऒळ्ळॆयदन्नु हेळिदरू अवनु अनर्थवन्ने आरिसिकॊळ्ळुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परीतस्तव पुत्रोऽयं धृतराष्ट्र सुमन्दधीः।  
@@ -540,6 +640,11 @@ _यह सुनकर भीष्मजीने कहा—_ धृतर�
 Thou also followest in the wake of this wicked wretch of sinful surroundings, who treadeth a thorny path setting at naught the words of his well-wisher.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु कूड पापिष्टरन्नु कट्टिकॊंडु पापिगळंतॆ वर्तिसुत्तिरुववनन्नु सुहृदयर मातुगळन्नु तॊरॆदु अनुसरिसुत्तिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इममुत्पथि वर्तन्तं पापं पापानुबन्धिनम्।  
@@ -560,6 +665,11 @@ Thou also followest in the wake of this wicked wretch of sinful surroundings, wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न ई तुंबा कॆट्ट मगनु अमात्यरॊंदिगॆ अक्लिष्टकर्मि कृष्णनन्नु ठक्करिसि क्षणदल्लिये इल्लदंतागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णमक्लिष्टकर्माणमासाद्यायं सुदुर्मतिः ।  
@@ -579,6 +689,11 @@ Thou also followest in the wake of this wicked wretch of sinful surroundings, wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई पापिय, सुळ्ळुबुरुकन, धर्मवन्नु त्यजिसिद दुर्मतियु हेळुत्तिरुव मातुगळन्नु केळलु ननगॆ ऎंदू उत्साहविल्ल.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -607,6 +722,11 @@ This exceedingly wicked son of thine with all his counsellors coming in contact 
 'Having said this, that aged chief of the Bharata race, Bhishma of unbaffled prowess, inflamed with rage rose and left that place.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ हेळि भरतश्रेष्ठ, वृद्ध, सत्यपराक्रमि, भीष्मनु परम कुपितनागि ऎद्दु अल्लिंद हॊरटु होदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा भरतश्रेष्ठो वृद्धः परममन्युमान्।  
@@ -616,6 +736,11 @@ This exceedingly wicked son of thine with all his counsellors coming in contact 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ऐसा कहकर भरतश्रेष्ठ सत्यपराक्रमी वृद्ध पितामह भीष्म अत्यन्त कुपित हो उस सभाभवनसे उठकर चले गये॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि दुर्योधनवाक्य ऎन्नुव ऎंभत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

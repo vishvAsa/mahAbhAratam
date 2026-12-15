@@ -14,6 +14,11 @@ title_full = "031 चारों पाण्डवोंसहित राज
 
 चारों पाण्डवोंसहित राजा विराटकी सेनाका युद्धके लिये प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सुशर्मनन्नु ऎदुरिसलु मत्स्यसेनॆयु सिद्धवादुदु (1-18). वेष मरॆसिकॊंडिद्द पांडवरू सेनॆयन्नु सेरबेकॆंदु विराटनु आज्ञापिसिदुदु (19-25). मत्स्यसेनॆयु त्रिगर्तसेनॆयन्नु बॆन्नट्टि होदुदु (26-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "031 चारों पाण्डवोंसहित राज
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'O mighty king, entering into king Virata's service, and dwelling in disguise in his excellent city, the high-souled Pandavas of immeasurable prowess, completed the promised period of non-discovery.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महाराज! बळिक वेषमरॆसिकॊंडु विराटनगरवन्नु प्रवेशिसि आ श्रेष्ठ नगरदल्लि विराटराजन कॆलसगळन्नु माडुत्त वासिसुत्तिद्द अमिततेजस्वि महात्म पांडवर अज्ञातवासद अवधियु कळॆयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -98,6 +108,11 @@ And after Kichaka had been slain, that slayer of hostile heroes, the mighty king
 <details><summary>Ganguli</summary>
 
 And it was on the expiry of the thirteenth year of their exile, O Bharata, that Susarman seized Virata's cattle by thousands.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आग आ हदिमूरनॆय वर्षद कॊनॆयल्लि सुशर्मनु विराटन गोधनवन्नु विपुल संख्यॆयल्लि शीघ्रवागि हिडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -227,6 +242,11 @@ And appearing before that enhancer of his dominion--King Virata seated in court-
 Oh, see that they are not lost to thee.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग गोपालकरु महावेगदिंद नगरक्कॆ बंदरु. कुंडलधारियाद ऒब्बनु रथदिंद कॆळक्कॆ नॆगॆदु अंगद कुंडलगळन्नु धरिसिद शूर योधरिंदलू, सज्जन मंत्रिगळिंदलू, नरश्रेष्ठ पांडवरिंदलू परिवृतनागिद्द मत्स्यराजनन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो जवेन महता गोपः पुरमथाव्रजत्।  
@@ -251,6 +271,11 @@ Oh, see that they are not lost to thee.'
 <details><summary>Ganguli</summary>
 
 Hearing these words, the king arrayed for battle the Matsya force abounding in cars and elephants and horses and infantry and standards.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ बळिक अवनु सभॆयल्लि कुळितिद्द राष्ट्रवर्धन आ विराट महाराजन बळिगॆ बंदु नमस्करिसि हीगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -280,6 +305,11 @@ Hearing these words, the king arrayed for battle the Matsya force abounding in c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“राज! त्रिगर्तरु नम्म बांधवरॊडनॆ नम्मन्नु युद्धदल्लि सोलिसि अवमानिसि निन्न नूरारु साविरारु गोवुगळन्नु हिडियुत्तिद्दारॆ. अवुगळन्नु रक्षिसु. निन्न गोवुगळु नष्टवागदिरलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +345,11 @@ Hearing these words, the king arrayed for battle the Matsya force abounding in c
 And kings and princes speedily put on, each in its proper place, their shining and beautiful armour worthy of being worn by heroes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु केळि दॊरॆयु रथ, आनॆ, कुदुरॆगळिंदलू पदाति ध्वजगळिंदलू तुंबिद मत्स्यसेनॆयन्नु सज्जुगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् परीप्सस्व राजेन्द्र मा नेशुः पशवस्तव।  
@@ -339,6 +374,11 @@ And kings and princes speedily put on, each in its proper place, their shining a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजरु मत्तु राजपुत्ररु प्रकाशमानवू सुंदरवू धरिसलु योग्यवू आद कवचगळन्नु स्थानोचितवागि धरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,6 +409,11 @@ And kings and princes speedily put on, each in its proper place, their shining a
 <details><summary>Ganguli</summary>
 
 And Virata's beloved brother, Satanika, put on a coat of mail made of adamantine steel, adorned with burnished gold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विराटन प्रिय सोदर शतानीकनु वज्रसहितवाद उक्किन ऒळभागवन्नुळ्ळ पुटविट्ट चिन्नद कवचवन्नु धरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -408,6 +453,11 @@ And Virata's beloved brother, Satanika, put on a coat of mail made of adamantine
 And Madirakshya, next in birth to Satanika, put on a strong coat of mail plated with gold and capable of resisting every weapon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शतानीकन तम्म मदिराश्वनु सुंदर हॊदिकॆयन्नुळ्ळ, पूर्तियागि उक्किनिंद माडिद्द गट्टि कवचवन्नु धरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वपारसवं वर्म कल्याणपटलं दृढम् ॥ १२ ॥  
@@ -443,6 +493,13 @@ And Madirakshya, next in birth to Satanika, put on a strong coat of mail plated 
 <details><summary>Ganguli</summary>
 
 And the coat of mail that the king himself of the Matsyas put on was invulnerable and decked with a hundred suns, a hundred circles, a hundred spots, and a hundred eyes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मत्स्यराजनु नूरु सूर्य, नूरु सुळि, नूरु चुक्कि, मत्तु नूरु कण्णिन आकृतिगळिंद कूडिद अभेद्य कवचवन्नु धरिसिदनु.
+
+उब्बिद भागदल्लि नूरु सौगंधिक कमलपुष्पगळन्नु हॊंदिद्द, सुवर्ण खचितवू सूर्यसमानवू आद कवचवन्नु सूर्यदत्तनु तॊट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -487,6 +544,11 @@ And the coat of mail that the king himself of the Matsyas put on was invulnerabl
 And the coat of mail that Suryadatta put on was bright as the sun, plated with gold, and broad as a hundred lotuses of the fragrant (Kahlara) species. And the coat of mail that Virata's eldest son, the heroic Sanksha, put on was impenetrable and made of burnished steel, and decked with a hundred eyes of gold. And it was thus that those god-like and mighty warriors by hundreds, furnished with weapons, and eager for battle, each donned his corselet.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विराटन हिरिय मग वीर शंखनु दृढवू, उक्किनिंद निर्मितवू, नूरु कण्णुगळुळ्ळद्दू आद बिळिय कवचवन्नु तॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुवर्णपृष्ठं सूर्याभं सूर्यदत्तोऽभ्यहारयत् ।  
@@ -513,6 +575,11 @@ And the coat of mail that Suryadatta put on was bright as the sun, plated with g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आ नूरारु देवसदृश महारथि योधरु युद्धोत्साहवुळ्ळवरागि तमतमगॆ तक्क कवचगळन्नु तॊट्टरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -543,6 +610,11 @@ And the coat of mail that Suryadatta put on was bright as the sun, plated with g
 <details><summary>Ganguli</summary>
 
 And then they yoked unto their excellent cars of white-hue steeds equipped in mail.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महारथरु युद्ध सामग्रिगळिंद तुंबिद शुभ्र, श्रेष्ठ रथगळिगॆ चिन्नद कवचगळ कुदुरॆगळन्नु हूडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -581,6 +653,11 @@ And then they yoked unto their excellent cars of white-hue steeds equipped in ma
 And then was hoisted--Matsya's glorious standard on his excellent car decked with gold and resembling the sun or the moon in its effulgence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग विराटन दिव्य रथद मेलॆ सूर्य-चंद्र समान श्रेष्ठ चिन्नद बावुटवन्नु हारिसलायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूर्यचन्द्रप्रतीकाशे रथे दिव्ये हिरण्मये ॥ १८ ॥  
@@ -610,6 +687,11 @@ And then was hoisted--Matsya's glorious standard on his excellent car decked wit
 <details><summary>Ganguli</summary>
 
 And other Kshatriya warriors also raised on their respective cars gold-decked standards of various shapes and devices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बळिक आ क्षत्रिय शूररु चिन्नदिंद अलंकृतवाद विविधाकारगळ इतर तम्म तम्म बावुटगळन्नु रथगळ मेलॆ कट्टिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -687,6 +769,11 @@ Give thou unto them cars furnished with banners and let them case their persons 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर मत्स्यराजनु तम्म शतानीकनिगॆ हेळिदनु: “कंक, वल्लव, गोपाल, वीर्यवंत दामग्रंथि इवरू कूड युद्धमाडुववरॆंदु नन्न बुद्धिगॆ तोरुत्तदॆ. इदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कङ्कबल्लवगोपाला दामग्रन्थिश्च वीर्यवान् ।  
@@ -719,6 +806,11 @@ Give thou unto them cars furnished with banners and let them case their persons 
 And those repressers of foes then donned those beautiful coats of mail, invulnerable and easy to wear, that Virata had ordered for those heroes of spotless fame.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ध्वजपताकॆगळिंद कूडिद रथगळन्नु अवरिगू कॊडु. सुंदरवू दृढवू मृदुवू आद कवचगळन्नु अवरु शरीरगळल्लि धरिसिकॊळ्ळलि. अवरिगॆ आयुधगळन्नू कॊडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतेषामपि दीयन्तां रथा ध्वजपताकिनः।  
@@ -747,6 +839,13 @@ And those repressers of foes then donned those beautiful coats of mail, invulner
 And mounted on cars yoked with good steeds, those smiters of hostile ranks, those foremost of men, the sons of Pritha, set out with cheerful hearts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीरोचितवाद अंग मत्तु रूपवुळ्ळवरू, गजराजन सॊंडिलिनंतह तोळुगळुळ्ळवरू आद आ पुरुषरु युद्धमाडलाररॆंदु नन्न बुद्धिगॆ तोरुवुदिल्ल.”
+
+राज! दॊरॆय आ मातन्नु केळिद शीघ्रबुद्धि शतानीकनु पांडवरिगॆ - सहदेव, राज युधिष्ठिर, भीम मत्तु नकुलरिगॆ रथगळन्नु कॊडुवंतॆ आज्ञापिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेमे जातु न युध्येरन्निति मे धीयते मतिः।  
@@ -769,6 +868,11 @@ And mounted on cars yoked with good steeds, those smiters of hostile ranks, thos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बळिक सूतरु हर्षितरागि, राजभक्तिपुरस्सरवागि, दॊरॆयु निर्दिष्टपडिसिद रथगळन्नु बेग सज्जुगॊळिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -797,6 +901,11 @@ And mounted on cars yoked with good steeds, those smiters of hostile ranks, thos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुंदरवू दृढवू मृदुवू आद कवचगळन्नु अनायासवागि कॆलसमाडबल्लंथ आ पांडवरिगॆ कॊडुवंतॆ विराटनु अप्पणॆ माडिदनु. अवुगळन्नु बिच्चि आ शत्रुनाशकर मैगळिगॆ तॊडिसलायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -852,6 +961,11 @@ And mounted on cars yoked with good steeds, those smiters of hostile ranks, thos
 <details><summary>Ganguli</summary>
 
 Indeed, those mighty warriors skilled in fight, those bulls of the Kuru race and sons of Pandu, those four heroic brothers possessed of prowess incapable of being baffled, mounting on cars decked with gold, together set out, following Virata's wake.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेष मरॆसिकॊंडवरू, शक्तरू, युद्धविशारदरू, कुरुश्रेष्ठरू, शूररू, सत्यविक्रमरू आद आ ऎल्ल नाल्वरु पांडव सहोदररु ऒट्टिगॆ विराटनन्नु हिंबालिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -911,6 +1025,11 @@ Indeed, those mighty warriors skilled in fight, those bulls of the Kuru race and
 And infuriate elephants of terrible mien, full sixty years of age, with shapely tusks and rent temples and juice trickling down and looking (on that account) like cloud pouring rain and mounted by trained warriors skilled in fight, followed the king like unto moving hills.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आमेलॆ, भयंकरवाद, ऒळ्ळॆय दंतगळन्नुळ्ळ, अरुवत्तु वर्ष तुंबिद, ऒडॆद कपोलगळ मद्दानॆगळु मोडगळंतॆ मदोदकवन्नु सुरिसुत्त तम्म मेलेरिद युद्धकुशलरिंदलू सुशिक्षितराद मावटिगरिंदलू कूडि चलिसुव पर्वतगळंतॆ राजनन्नु अनुसरिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमाश्च मत्तमातङ्गाः प्रभिन्नकरटामुखाः ।  
@@ -953,6 +1072,13 @@ And infuriate elephants of terrible mien, full sixty years of age, with shapely 
 And the principal warriors of Matsya who cheerfully followed the king had eight thousand cars, a thousand elephants and sixty thousand horses. And, O bull among the Bharatas, that force of Virata, O king, as it marched forth marking the footprints of the cattle looked exceedingly beautiful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशारदरू, विधेयरू, संतुष्टरू आद मत्स्यन अनुयायिगळिगॆ सेरिद ऎंटुसाविर रथगळू, ऒंदु साविर आनॆगळू, अरवत्तु साविर कुदुरॆगळू हिंदॆ सागिदवु.
+
+भरतर्षभ! महाराज! गोवुगळ हॆज्जॆगळन्नु अनुसरिसुत्ता सागुत्तिद्द विराटन आ सैन्यवु शोभिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशारदानां मुख्यानां हृष्टानां चारुजीविनाम्।  
@@ -989,6 +1115,11 @@ And the principal warriors of Matsya who cheerfully followed the king had eight 
 And on its march that foremost of armies owned by Virata, crowded with soldiers armed with strong weapons, and abounding in elephants, horses and cars, looked really splendid.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुंदॆ सागुत्तिद्द विराटन आ श्रेष्ठ सैन्यवु दृढ आयुधगळन्नु हिडिद जनरिंदलू आनॆ कुदुरॆ रथगळिंदलू तुंबि कंगॊळिसुत्तित्तु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रयातं तदा राजन् निरीक्षन्तं गवां पदम्।  
@@ -999,6 +1130,11 @@ And on its march that foremost of armies owned by Virata, crowded with soldiers 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! उस समय गौओंके पदचिह्न देखती युद्धके लिये प्रस्थित हुई विराटकी वह श्रेष्ठ सेना अपूर्व शोभा पा रही थी। उसमें ऐसे पैदल सैनिक भरे थे, जिनके हाथोंमें मजबूत हथियार थे। साथ ही हाथी, घोड़े तथा रथके सवारोंसे भी वह सेना परिपूर्ण थी॥३५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि दक्षिणगोग्रहदल्लि मत्स्यराजरणोद्योगदल्लि मूवत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

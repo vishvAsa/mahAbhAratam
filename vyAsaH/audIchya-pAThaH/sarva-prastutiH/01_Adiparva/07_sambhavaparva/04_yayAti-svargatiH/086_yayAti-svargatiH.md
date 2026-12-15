@@ -18,6 +18,11 @@ title_full = "086 वनमें राजा ययातिकी तपस�
 
 वनमें राजा ययातिकी तपस्या और उन्हें स्वर्गलोककी प्राप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ययातियु स्वर्गदिंद बिद्दुदन्नु हेळलु जनमेजयनु उत्तर ययाति चरितॆयन्नु विस्तारवागि हेळुवंतॆ वैशंपायननल्लि केळिकॊळ्ळुवुदु (1-9). ययातियु वानप्रस्थदल्लि हलवारु कठिण व्रत तपस्सुगळन्नु कैगॊंडु तन्न पुण्यदिंद स्वर्गवन्नेरिदुदु (10-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "086 वनमें राजा ययातिकी तपस�
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'King Yayati, the son of Nahusha, having thus installed his dear son on the throne, became exceedingly happy, and entered into the woods to lead the life of a hermit. And having lived for some time into forest in the company of Brahmanas, observing many rigid vows, eating fruits and roots, patiently bearing privations of all sorts, the monarch at last ascended to heaven. And having ascended to heaven he lived there in bliss. But soon, however, he was hurled down by Indra. And it hath been heard by me, O king, that, though hurled from heaven, Yayati, without reaching the surface of the Earth, stayed in the firmament.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई रीति नाहुष राज ययातियु प्रियपुत्रनिगॆ राज्याभिषेक माडि संतोषदिंद वानप्रस्थाश्रमवन्नु स्वीकरिसि मुनियादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +75,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्नॊडनॆ बंदिद्द ब्राह्मणरॊंदिगॆ वनदल्लि वासिसि, फलमूलगळन्नु तिन्नुत्ता संश्रितनागि स्वर्गवन्नु सेरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उषित्वा च वने वासं ब्राह्मणैः संशितव्रतः।  
@@ -86,6 +101,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु स्वर्गदल्लि सुख संतोषगळिंद वासिसिदनु. आदरॆ इन्नू हॆच्चु समय कळॆयुवुदरॊळगे शक्रनिंद पुनः कॆळगुरुळिसल्पट्टनु.
+
+अवनु स्वर्गवन्नु बिट्टु कॆळगॆ बिद्दु मेदिनितलवु सिक्कदे अंतरिक्षदल्लिये निंतुबिट्ट ऎंदु केळिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -128,6 +150,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 I have heard that some time after he again entered the region of the celestials in company with Vasuman, Ashtaka, Pratarddana, and Sivi.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर पुनः आ वीर्यवंतनु वसुमति, अष्टक, शिबि मत्तु प्रतर्दन1 मॊदलाद राजर संघदिंद अवर जॊतॆगे स्वर्गवन्नु सेरिदनु ऎंदू केळिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत एव पुनश्चापि गतः स्वर्गमिति श्रुतम्।  
@@ -158,6 +185,11 @@ I have heard that some time after he again entered the region of the celestials 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “आ महीपतियु याव कर्मगळिंद पुनः स्वर्गवन्नु पडॆदनु? विप्र! अवॆल्लवन्नू संपूर्णवागि ई विप्रर्षिगणसन्निधियल्लि नीनु हेळुवुदन्नु केळलु बयसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -217,6 +249,11 @@ _जनमेजयने पूछा—_ मुने! किस कर्म�
 "Vaisampayana said, 'Indeed, I shall recite to thee the excellent story of Yayati's adventures on Earth and in heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपति ययातियु देवराजसमनागिद्दनु मत्तु द्युतियल्लि विभावसुवंतॆ कुरुवंशवन्नु वर्धिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवराजसमो ह्यासीद् ययातिः पृथिवीपतिः।  
@@ -236,6 +273,11 @@ _जनमेजयने पूछा—_ मुने! किस कर्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ विस्तीर्णयशस्वि सत्यकीर्ति महात्मन इल्लिय मत्तु दिवियल्लिय चरितवॆल्लवन्नू केळलु बयसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -265,6 +307,11 @@ _जनमेजयने पूछा—_ मुने! किस कर्म�
 <details><summary>Ganguli</summary>
 
 That story is sacred and destroyeth the sins of those that hear it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हागिद्दरॆ निनगॆ इल्लियू मत्तु दिवियल्लियू पुण्यवन्नु नीडुव, सर्वपापवन्नू नाशपडिसबल्ल ययातिय उत्तर कथॆयन्नु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -299,6 +346,11 @@ _वैशम्पायनजी बोले—_ जनमेजय! यय�
 <details><summary>Ganguli</summary>
 
 "King Yayati, the son of Nahusha, having installed his youngest son, Puru, on the throne after casting his sons with Yadu for their eldest amongst the Mlechchhas, entered the forest to lead the life of a hermit. And the king eating fruits and roots lived for some time in the forest. Having his mind and passions under complete control, the king gratified by sacrifices the Pitris and the gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नाहुष राजा ययातियु तन्न किरिय मग पूरुविगॆ राज्याभिषेकवन्नु माडि संतोषगॊंडु वनक्कॆ तॆरळिदनु. यदुवे मॊदलाद मक्कळन्नु गडियिंद हॊरहाकिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -341,6 +393,11 @@ _वैशम्पायनजी बोले—_ जनमेजय! यय�
 And he poured libations of clarified butter upon the fire according to the rites prescribed for those leading the Vanaprastha mode of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वनदल्लि राजनु वानप्रस्थविधानदंतॆ फलमूलगळन्नु सेविसुत्ता, संशितात्मनागि, जितक्रोधनागि, पितृ-देवतॆगळन्नु तृप्तिगॊळिसुत्ता, विधिवत्तागि अग्नियल्लि होममाडुत्ता बहळ समय वासिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शंसितात्मा जितक्रोधस्तर्पयन् पितृदेवताः ।  
@@ -360,6 +417,11 @@ And he poured libations of clarified butter upon the fire according to the rites
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वन्य वस्तुगळिंद विभुवु अतिथिगळन्नु पूजिसिदनु. भिक्षुकन वृत्तियन्नु अनुसरिसि इतरर भोजनदिंद उळिद आहारवन्नु सेविसुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -397,6 +459,11 @@ And he poured libations of clarified butter upon the fire according to the rites
 And the illustrious one entertained guests and strangers with the fruit of the forest and clarified butter, while he himself supported life by gleaning scattered corn seeds. And the king; led this sort of life for a full thousand years. And observing the vow of silence and with mind under complete control he passed one full year, living upon air alone and without sleep.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई वृत्तियन्ननुसरिसि नृपनु ऒंदु साविर वर्षगळन्नु पूर्णगॊळिसिदनु. मूरु शरदगळन्नु मातु मत्तु मनस्सुगळन्नु नियंत्रणदलिट्टुकॊंडु केवल नीरन्नु सेविसि वासिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्णं वर्षसहस्रं च एवंवृत्तिरभून्नृपः।  
@@ -422,6 +489,11 @@ And the illustrious one entertained guests and strangers with the fruit of the f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आयासगॊळ्ळदे अवनु ऒंदु वर्ष केवल वायुसेवनॆयिंद जीविसिदनु. इन्नॊंदु वर्ष आ नृपनु पंचाग्निगळ मध्यॆ तपस्सन्नु तपिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -459,6 +531,11 @@ And the illustrious one entertained guests and strangers with the fruit of the f
 And he passed another year practising the severest austerities in the midst of four fires around and the Sun overhead. And, living upon air alone, he stood erect upon one leg for six months. And the king of sacred deeds ascended to heaven, covering heaven as well as the Earth (with the fame of his achievements).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आरु तिंगळु अवनु वायुवन्नु सेविसुत्ता ऒंदे कालमेलॆ निंतिद्दनु. हीगॆ भूमि स्वर्गगळन्नु तन्न पुण्यकीर्तियिंद तुंबिसि अवनु स्वर्गवन्नेरिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकपादः स्थितश्चासीत् षण्मासाननिलाशनः ।  
@@ -468,6 +545,11 @@ And he passed another year practising the severest austerities in the midst of f
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इसके बाद छः महीनोंतक हवा पीकर वे एक पैरसे खड़े रहे। तदनन्तर पुण्यकीर्ति महाराज ययाति पृथ्वी और आकाशमें अपना यश फैलाकर स्वर्गलोकमें चले गये॥१७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि ययाति-उपाख्यानदल्लि ऎंभत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -18,6 +18,11 @@ title_full = "042 शमीकका अपने पुत्रको सम�
 
 शमीकका अपने पुत्रको समझाना और गौरमुखको राजा परीक्षित्‌के पास भेजना, राजाद्वारा आत्मरक्षाकी व्यवस्था तथा तक्षक नाग और काश्यपकी बातचीत
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मगनु शापवन्नु हिंतॆगॆदु कॊळ्ळदिरलु ऋषियु परिक्षितनिगॆ ऎच्चरदिंदिरलु हेळिकळुहिसिदुदु (1-20). परिक्षितनु तन्न रक्षणॆगॆ क्रम कैगॊंडिदुदु (21-30). परिक्षितनन्नु उळिसलु बरुत्तिद्द काश्यपनन्नु तक्षकनु तडॆदुदु (31-39).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "042 शमीकका अपने पुत्रको सम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शृंगियु हेळिदनु: “तंदॆ! नानु माडिद कॆलसवु आतुरदल्लिद्दिरबहुदु अथवा कॆट्टद्दागिरबहुदु. अदु प्रियवागिरलि अथवा अप्रियवागिरलि नानु आडिद मातु सुळ्ळागलारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -57,6 +67,11 @@ _शृंगी बोला—_ तात! यदि यह साहस ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆ! नानु निनगॆ हेळुत्तेनॆ, इदु अन्यथा अगुवुदिल्ल. शाप कॊडुवाग बिडु, हास्यदल्लियू नानु सुळ्ळन्नु हेळुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -88,6 +103,11 @@ _शृंगी बोला—_ तात! यदि यह साहस ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शमीकनु हेळिदनु: “पुत्र! नीनु उग्रप्रभावि मत्तु सत्यवादि ऎन्नुवुदन्नु नानु तिळिदिद्देनॆ. ई हिंदॆ नीनु असत्यवन्नु नुडियले इल्ल मत्तु इदु सुळ्ळागुवुदे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानाम्युग्रप्रभावं त्वां तात सत्यगिरं तथा।  
@@ -107,6 +127,11 @@ _शमीकने कहा—_ बेटा! मैं जानता हू
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ वयस्कनादरू सद्गुणसंयुक्तनागि महा यशस्सन्नु हॊंदबेकॆंदु मगनिगॆ तंदॆयादवनु सतत सलहॆगळन्नु कॊडुत्तिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -148,6 +173,11 @@ _शमीकने कहा—_ बेटा! मैं जानता हू
 "And Samika said, 'Dear child, I know that thou art of great prowess, and truthful in speech. Thou hast never spoken falsehood before, so that thy curse shall never be falsified. The son, even when he attaineth to age, should yet be always counselled by the father, so that crowned with good qualities he may acquire great renown.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनादरू इन्नू बालकनल्लवे? निन्न तपस्सिनिंद प्रभावितनागिद्दीयॆ. तेजस्सु वृद्धियादंतॆ कोपवू अतीववागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं पुनर्बाल एव त्वं तपसा भावितः सदा।  
@@ -172,6 +202,11 @@ _शमीकने कहा—_ बेटा! मैं जानता हू
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धार्मिकरल्लि श्रेष्ठ! नीनु नन्न मग मत्तु इन्नू बालकनॆंदु तिळिदु, दुडुकिद निन्नन्नु कंडु निनगॆ सलहॆ नीडबेकॆंदु अन्निसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -201,6 +236,11 @@ _शमीकने कहा—_ बेटा! मैं जानता हू
 <details><summary>Ganguli</summary>
 
 A child as thou art, how much more dost thou stand in need of counsel?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु शमयुतनागि वनदल्लिरुव आहारगळन्नु सेविसु. ई क्रोधवन्नु तॊरॆदु धर्मवन्नु तॊरॆयदे नडॆदुको.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -234,6 +274,11 @@ A child as thou art, how much more dost thou stand in need of counsel?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यतिगळु बहु कष्ट पट्टु पडॆद धर्मवन्नु क्रोधवु नाशमाडुत्तदॆ. धर्मविहीनरिगॆ अवर मार्गद गुरिय अरिवे इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोधो हि धर्मं हरति यतीनां दुःखसंचितम्।  
@@ -264,6 +309,11 @@ A child as thou art, how much more dost thou stand in need of counsel?
 Thou art ever engaged in ascetic penances. The wrath of even the illustrious ones possessing the six attributes increaseth greatly. O thou foremost of ordinance-observing persons, seeing that thou art my son and a minor too, and beholding also thy rashness, I see that I must counsel thee. Live thou, O son, inclined to peace and eating fruits and roots of the forest. Kill this thy anger and destroy not the fruit of thy ascetic acts in this way. Wrath surely decreaseth the virtue that ascetics acquire with great pains. And then for those deprived of virtue, the blessed state existeth not. Peacefulness ever giveth success to forgiving ascetics. Therefore, becoming forgiving in thy temper and conquering thy passions, shouldst thou always live. By forgiveness shalt thou obtain worlds that are beyond the reach of Brahman himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षमिसुव यतिगळिगॆ शांतिये सिद्धकारकवु. क्षमावंतरिगॆ ई लोक मत्तु परलोक ऎरडरल्लियू ऒळ्ळॆयदागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शम एव यतीनां हि क्षमिणां सिद्धिकारकः।  
@@ -287,6 +337,11 @@ Thou art ever engaged in ascetic penances. The wrath of even the illustrious one
 <details><summary>Ganguli</summary>
 
 Having adopted peacefulness myself, and with a desire also for doing good as much as lies in my power, I must do something; even must I send to that king, telling him, 'O monarch, thou hast been cursed by my son of tender years and undeveloped intellect, in wrath, at seeing thy act of disrespect towards myself.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नीनु सततवू क्षमाशीलनागि मत्तु जितेंद्रियनागि नडॆदुकॊळ्ळबेकु. ब्राह्मणरू पडॆयलसाध्यवाद लोकवन्नु क्षमॆयिंदले पडॆयुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -315,6 +370,13 @@ Having adopted peacefulness myself, and with a desire also for doing good as muc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मगने! शांतिमार्गवन्नु आरिसिद नानु ननगॆ शक्यवादुदन्नु माडुत्तेनॆ. नृपनिगॆ नानु ई संदेशवन्नु कळुहिसुत्तेनॆ:
+
+“राजन्! नीनु ननगॆ माडिद अपमानवन्नु नोडि कोपगॊंड, बुद्धियु इन्नू बॆळॆयद बालक नन्न पुत्रनिंद नीनु शपिसल्पट्टिद्दीयॆ.”””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -363,6 +425,13 @@ Having adopted peacefulness myself, and with a desire also for doing good as muc
 "Sauti continued, 'And that great ascetic, observer of vows, moved by kindness, sent with proper instructions a disciple of his to king Parikshit. And he sent his disciple Gaurmukha of good manners and engaged also in ascetic penances, instructing him to first enquire about the welfare of the king and then to communicate the real message.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “आ सुव्रत दयावंत महातपस्वियु तन्न शिष्यनॊब्बनिगॆ ई रीतिय आदेशवन्नित्तु नृपति परिक्षितन बळि कळुहिसिदनु.
+
+कुशलप्रश्नॆ मत्तु कार्य वृत्तांतगळन्नॊळगॊंड संदेशदॊंदिगॆ शीलवंतनाद गौरमुख ऎंब हॆसरिन शिष्यनन्नु कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमादिश्य शिष्यं स प्रेषयामास सुव्रतः।  
@@ -392,6 +461,11 @@ And that disciple soon approached that monarch, the head of the Kuru race. And h
 "And the twice-born Gaurmukha was duly worshipped by the monarch. And after resting for a while, he detailed fully to the king, in the presence of his ministers, the words of Samika, of cruel import, exactly as he had been instructed.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हॊरटु शीघ्रवागि कुरुवर्धक नरेंद्रन भवनवन्नु प्रवेशिसि द्वारपालकर मूलक पूर्व संदेशवन्नु कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽभिगम्य ततः शीघ्रं नरेन्द्रं कुरुवर्धनम्।  
@@ -418,6 +492,11 @@ And that disciple soon approached that monarch, the head of the Kuru race. And h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरेंद्रनिंद सत्करिसल्पट्ट द्विज गौरमुखनु स्वल्प विश्रांतियन्नु पडॆदु शमीकन आ घोर मातुगळन्नु इद्दहागॆ एनन्नू बिडदे सर्ववन्नु मंत्रिगळ सन्निधियल्लि राजनिगॆ हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -464,6 +543,13 @@ And that disciple soon approached that monarch, the head of the Kuru race. And h
 "And Gaurmukha said, 'O king of kings, there is a Rishi, Samika, by name, of virtuous soul, his passions under control, peaceful, and given up to hard ascetic devotions, living in thy dominions! By thee, O tiger among men, was placed on the shoulders of that Rishi observing at present the vow of silence, a dead snake, with the end of thy bow! He himself forgave thee that act. But his son could not.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राजेंद्र! निन्न राज्यदल्लि शमीक ऎंब हॆसरिन परम धर्मात्म, तन्न भावोद्वेगगळन्नु हिडितदल्लिट्टुकॊंड, शांत महा तपस्वि ऋषियु वासिसुत्तिद्दानॆ.
+
+नरव्याघ्र! भरतसत्तम! अवन भुजगळ मेलॆ नीनु धनुस्सिन तुदियिंद सत्तुहोगिद्द ऒंदु सर्पवन्नु एरिसिद्दॆ. अवनु ई कार्यगैद निन्नन्नु क्षमिसिद्दरू अवन मगनु निन्नन्नु क्षमिसलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शमीको नाम राजेन्द्र वर्तते विषये तव ॥ १७ ॥  
@@ -508,6 +594,11 @@ _गौरमुख बोला—_ महाराज! आपके राज�
 And by the latter hast thou today been cursed, O king of kings, without the knowledge of his father, to the effect that within seven nights hence, shall (the snake) Takshaka cause thy death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अवन तंदॆगॆ तिळिसदॆये अवनु मुंदिन एळु रात्रिगळल्लि तक्षकनिंद निन्न मृत्युवागुत्तदॆ ऎंदु शपिसिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन शप्तोऽसि राजेन्द्र पितुरज्ञातमद्य वै।  
@@ -538,6 +629,11 @@ And by the latter hast thou today been cursed, O king of kings, without the know
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न रक्षणॆयन्नु माडु ऎंदु पुनः पुनः केळिकॊंडरू अवन ई मातुगळन्नु यारिंदलू सुळ्ळागिसलु साध्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र रक्षां कुरुष्वेति पुनः पुनरथाब्रवीत्।  
@@ -557,6 +653,11 @@ And by the latter hast thou today been cursed, O king of kings, without the know
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न कोपसमन्वित पुत्रनन्नु संयमिसलु अशक्तनाद अवनु निन्न हितवन्ने बयसि नन्नन्नु निन्नल्लिगॆ कळुहिसिद्दानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -594,6 +695,11 @@ And by the latter hast thou today been cursed, O king of kings, without the know
 And Samika repeatedly asked his son to save thee, but there is none to falsify his son's curse.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीतिय घोर मातुगळन्नु केळिद कुरुनंदन महातपस्वि राजनु तानु माडिद कॆलसक्कागि बहळष्टु नॊंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति श्रुत्वा वचो घोरं स राजा कुरुनन्दनः।  
@@ -626,6 +732,11 @@ _उग्रश्रवाजी कहते हैं—_ यह घोर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अंदु मुनिवरनु मौनव्रतवन्नु पालिसुत्तिद्दनॆंदु केळि राजनु इन्नू हॆच्चु शोकसंतप्तनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं च मौनव्रतं श्रुत्वा वने मुनिवरं तदा।  
@@ -654,6 +765,11 @@ _उग्रश्रवाजी कहते हैं—_ यह घोर �
 <details><summary>Ganguli</summary>
 
 And because he hath been unable to pacify his son possessed by anger, therefore have I been sent to thee, O king, for thy good!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न मेलॆ शमीकनु तोरिद अनुकंपवन्नु मत्तु अंदु तानु आ मुनिगॆ माडिद पाप कृत्यवन्नु नॆनॆसिकॊंडु राजनु परितापगॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -686,6 +802,11 @@ And because he hath been unable to pacify his son possessed by anger, therefore 
 "And that king of the Kuru race, himself engaged in ascetic practices, having heard these cruel words and recollecting his own sinful act, became exceedingly sorry. And the king, learning that foremost of Rishis in the forest had been observing the vow of silence, was doubly afflicted with sorrow and seeing the kindness of the Rishi Samika, and considering his own sinful act towards him, the king became very repentant.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमरनंतॆ तोरुत्तिद्द आ राजनु तानु गैद कर्मद कुरितु दुःखिसुवष्टु तन्न मृत्युविन कुरितु केळिदुदक्कॆ शोकिसलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि मृत्युं तथा राजा श्रुत्वा वै सोऽन्वतप्यत।  
@@ -705,6 +826,11 @@ And because he hath been unable to pacify his son possessed by anger, therefore 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“भगवान् मुनियु ननगॆ तोरिसिद दयॆयु ननगॆ प्रसादवागलि” ऎंदु हेळि राजनु गौरमुखनन्नु कळुहिसिकॊट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -733,6 +859,11 @@ And the king looking like a very god, did not grieve so much for hearing of his 
 "And then the king sent away Gaurmukha, saying, 'Let the worshipful one (Samika) be gracious to me!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गौरमुखनु हॊरटुहोदॊडनॆये राजनु संविग्न मनस्कनागि मंत्रिगळॊंदिगॆ समालोचनॆ नडॆसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंश्च गतमात्रेऽथ राजा गौरमुखे तदा।  
@@ -756,6 +887,11 @@ And the king looking like a very god, did not grieve so much for hearing of his 
 <details><summary>Ganguli</summary>
 
 And when Gaurmukha had gone away, the king, in great anxiety, without loss of time, consulted his ministers. And having consulted them, the king, himself wise in counsels, caused a mansion to be erected upon one solitary column. It was well-guarded day and night.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मंत्रिगळॊंदिगॆ समालोचिसि ऒंदु स्तंभदमेलॆ सुरक्षित भवनवन्नु कट्टलु निश्चयिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -788,6 +924,11 @@ And when Gaurmukha had gone away, the king, in great anxiety, without loss of ti
 And for its protection were placed there physicians and medicines, and Brahmanas skilled in mantras all around.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न रक्षणॆगॆंदु सुत्तलू वैद्यरु, औषधगळु, ब्राह्मणरु मत्तु मंत्रसिद्धियादवरन्नु इरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्षां च विदधे तत्र भिषजश्चौषधानि च।  
@@ -807,6 +948,11 @@ And for its protection were placed there physicians and medicines, and Brahmanas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति ऎल्ल कडॆयिंदलू रक्षणॆयन्नु पडॆदु अवनु अल्लिये ऎल्ल मंत्रिगळु मत्तु धर्मज्ञरिंद सुत्तुवरॆयल्पट्टु राजकार्यगळन्नु नॆरवेरिसुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -863,6 +1009,11 @@ And the monarch, protected on all sides, discharged his kingly duties from that 
 "And when the seventh day had arrived, that best of Brahmanas, the learned Kasyapa was coming (towards the king's residence), desirous of treating the king (after the snake-bite).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ एळनॆयु दिनवु प्राप्तवादाग द्विजसत्तमनू विद्वांसनू आद काश्यपनोर्वनु राजनिगॆ चिकित्सॆकॊडुव उद्देशदिंद बरुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्ते च दिवसे तस्मिन् सप्तमे द्विजसत्तमः।  
@@ -893,6 +1044,11 @@ And the monarch, protected on all sides, discharged his kingly duties from that 
 He had heard all that had taken place, viz., that Takshaka, that first of snakes, would send that best of monarchs to the presence of Yama (Death). And he thought, I would cure the monarch after he is bit by that first of snakes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पन्नगश्रेष्ट तक्षकनु आ राजसत्तमनन्नु यमसादनक्कॆ ऒय्युत्तानॆ ऎन्नुवुदन्नु मत्तु अल्लियवरॆगॆ नडॆदुदॆल्लवन्नू अवनु केळिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतं हि तेन तदभूद् यथा तं राजसत्तमम्।  
@@ -916,6 +1072,11 @@ He had heard all that had taken place, viz., that Takshaka, that first of snakes
 <details><summary>Ganguli</summary>
 
 By that I may have wealth and may acquire virtue also.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पन्नगेंद्रनु कच्चिदाग अवनन्नु नानु गुणपडिसुत्तेनॆ मत्तु इदरिंद नानु धर्म मत्तु अर्थ इवॆरडन्नू गळिसबल्लॆ ऎंदु अवनु योचिसिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -952,6 +1113,13 @@ But that prince of snakes, Takshaka, in the form of an old Brahmana, saw Kasyapa
 "And Kasyapa, thus addressed, replied, 'Takshaka, by his poison, will today burn king Parikshit of the Kuru race, that oppressor of all enemies. I go with speed, O amiable one, to cure, without loss of time, the king of immeasurable prowess, the sole representative of the Pandava race, after he is bit by the same Takshaka like to Agni himself in energy.' And Takshaka answered, 'I am that Takshaka, O Brahmana, who shall burn that lord of the earth. Stop, for thou art unable to cure one bit by me.' And Kasyapa rejoined, 'I am sure that, possessed (that I am) of the power of learning, going thither I shall cure that monarch bit by thee.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एकमनस्कनागि होगुत्तिद्द काश्यपनन्नु नोडिद नागेंद्र तक्षकनु ओर्व ब्राह्मणन रूपताळि अवन ऎदिरु बंदनु.
+
+पन्नगेंद्रनु मुनिपुंगव काश्यपनिगॆ केळिदनु: “इष्टॊंदु वेगदल्लि ऎल्लिगॆ होगुत्तिरुवॆ मत्तु अल्लि होगि एनु माडुत्तीयॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं ददर्श स नागेन्द्रस्तक्षकः काश्यपं पथि।  
@@ -979,6 +1147,11 @@ But that prince of snakes, Takshaka, in the form of an old Brahmana, saw Kasyapa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+काश्यपनु हेळिदनु: “कुरुकुलोत्मन्न अरिंदम नृप परिक्षितनन्नु इंदु पन्नगश्रेष्ठ तक्षकनु कच्चलिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नृपं कुरुकुलोत्पन्नं परिक्षितमरिन्दमम् ।  
@@ -999,6 +1172,11 @@ _काश्यपने कहा—_ कुरुकुलमें उत्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सौम्य! अग्निसमान तेजस्सन्नुळ्ळ पन्नगेंद्रनिंद कच्चल्पडुव पांडवर कुलकर, अमिततेजस राजनन्नु उळिसलोसुग नानु ई अवसरदल्लि होगुत्तिद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1033,6 +1211,11 @@ _काश्यपने कहा—_ कुरुकुलमें उत्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तक्षकनु हेळिदनु: “ब्राह्मण! आ महीपतियन्नु सायिसुव तक्षकने नानु. हिंदिरुगु. नन्निंद कच्चल्पट्टवरिगॆ नीनु चिकित्सॆ नीडलारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं स तक्षको ब्रह्मंस्तं धक्ष्यामि महीपतिम्।  
@@ -1058,6 +1241,11 @@ _तक्षक बोला—_ ब्रह्मन्! मैं ही व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+काश्यपनु हेळिदनु: “नाग! विद्याबलनाद नानु नीनु कच्चुव आ नृपतिगॆ उपचार नीडबल्लॆ ऎंदु नानु धृढवागि नंबिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं तं नृपतिं गत्वा त्वया दष्टमपज्वरम्।  
@@ -1067,6 +1255,11 @@ _तक्षक बोला—_ ब्रह्मन्! मैं ही व
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _काश्यपने कहा—_ मैं तुम्हारे डँसे हुए राजाको वहाँ जाकर विषसे रहित कर दूँगा। यह विद्याबलसे सम्पन्न मेरी बुद्धिका निश्चय है॥४१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि कश्यपागमन ऎन्नुव मूवत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

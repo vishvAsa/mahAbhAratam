@@ -14,6 +14,11 @@ title_full = "012 पाण्डवोंका धृतराष्ट्र�
 
 पाण्डवोंका धृतराष्ट्रसे मिलना, धृतराष्ट्रके द्वारा भीमकी लोहमयी प्रतिमाका भंग होना और शोक करनेपर श्रीकृष्णका उन्हें समझाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+हस्तिनापुरदिंद धृतराष्ट्रनु रणभूमिय कडॆ बरुत्तिद्दानॆंदु तिळिद युधिष्ठिरनु तम्मंदिरु, कृष्ण, सात्यकि, द्रौपदि मत्तु इतर स्त्रीयरॊडनॆ हॊरटु मार्गदल्लि धृतराष्ट्रनन्नु कंडु नमस्करिसिदुदु (1-10). कृष्णनु लोहद प्रतिमॆयन्नु मुंदिट्टु भीमसेननन्नु धृतराष्ट्रन अप्पुगॆयिंद विनाशहॊंददंतॆ रक्षिसिदुदु (11-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "012 पाण्डवोंका धृतराष्ट्र�
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "After all the warriors had been slaughtered, king Yudhishthira the just heard that his uncle Dhritarashtra had set out from the city called after the elephant. Afflicted with grief on account of the death of his sons, Yudhishthira, O king, accompanied by his brothers, set out for meeting his uncle, filled with sorrow and overwhelmed with grief for the slaughter of his (hundred) sons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “सर्वसेनॆगळू हतगॊळ्ळलु धर्मराज युधिष्ठिरनु तन्न वृद्ध दॊड्डप्पनु हस्तिनापुरदिंद हॊरटिरुवनॆंदु केळिदनु.
+
+आ पुत्रशोकार्तनु पुत्रशोकदल्लि मुळुगि शोकिसुत्तिद्द महाराजनन्नु नोडलु भ्रातृगळॊंदिगॆ हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -76,6 +88,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 The son of Kunti was followed by the high-souled and heroic Krishna of Dasharha’s race, and by Yuyudhana, as also by Yuyutsu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म वीर दाशार्हनू, युयुधान मत्तु युयुत्सुवू अवनन्नु हिंबालिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्वीयमानो वीरेण दाशार्हेण महात्मना।  
@@ -99,6 +116,11 @@ The son of Kunti was followed by the high-souled and heroic Krishna of Dasharha�
 <details><summary>Ganguli</summary>
 
 The princess Draupadi also, burning with grief, and accompanied by those Pancala ladies that were with her, sorrowfully followed her lord.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि बंदु सेरिद्द अतीव दुःखार्तळू शोककर्शितळू आगिद्द द्रौपदियु पांचाल सखियरॊंदिगॆ अवरन्नु अनुसरिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -126,6 +148,11 @@ The princess Draupadi also, burning with grief, and accompanied by those Pancala
 Yudhishthira beheld near the banks of the Ganga, O king, the crowd of Bharata ladies afflicted with woe and crying like a flight of she-ospreys.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! अवनु गंगानदी तीरदल्लि कुररी पक्षिगळंतॆ कूगिकॊळ्ळुत्ता रोदिसुत्तिद्द कुरुस्त्रीयर गुंपुगळन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गङ्गामनु वृन्दानि स्त्रीणां भरतसत्तम।  
@@ -145,6 +172,11 @@ Yudhishthira beheld near the banks of the Ganga, O king, the crowd of Bharata la
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रिय मत्तु अप्रिय मातुगळन्नाडुत्ता तोळुगळन्नु मेलॆत्ति बहळवागि आर्तनादगैदु रोदिसुत्तिद्द सहस्रारु स्त्रीयरु राजा युधिष्ठिरनन्नु मुत्तिकॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -176,6 +208,11 @@ Yudhishthira beheld near the banks of the Ganga, O king, the crowd of Bharata la
 The king was soon surrounded by those thousands of ladies who, with arms raised aloft in grief, were indulging in loud lamentations and giving expression to all kinds of words, agreeable and disagreeable: ‘Where, indeed, is that righteousness of the king, where is truth and compassion, since he has slain sires and brothers and preceptors and sons and friends?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पितृगळन्नू, भ्रातृगळन्नू, गुरुगळन्नू, पुत्ररन्नू, स्नेहितरन्नू वधिगीडुमाडिद राजन आ धर्मज्ञतॆ, दयॆ मत्तु अहिंसॆगळु ईग ऎल्लिहोदवु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्व नु धर्मज्ञता राज्ञः क्व नु साद्यानृशंसता।  
@@ -199,6 +236,11 @@ The king was soon surrounded by those thousands of ladies who, with arms raised 
 <details><summary>Ganguli</summary>
 
 How, O mighty-armed one, hath thy heart become tranquil after causing Drona, and thy grandsire Bhishma, and Jayadratha, to be slaughtered?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! द्रोण, पितामह भीष्म मत्तु जयद्रथरन्नु संहरिसि निन्न मनस्सु ईग हेगिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -226,6 +268,11 @@ How, O mighty-armed one, hath thy heart become tranquil after causing Drona, and
 What need hast thou of sovereignty, after having seen thy sires and brothers, O Bharata, and the irresistible Abhimanyu and the sons of Draupadi, thus slaughtered?’
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! पितृगळन्नू, भ्रातृगळन्नू, दुर्धर्ष अभिमन्युवन्नू मत्तु द्रौपदेयरन्नु इन्नु नोडलिक्कागदिरुवाग ई राज्यवन्निट्टुकॊंडु नीनु एनु माडुवॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नु राज्येन ते कार्यं पितॄन् भ्रातॄनपश्यतः।  
@@ -249,6 +296,11 @@ What need hast thou of sovereignty, after having seen thy sires and brothers, O 
 <details><summary>Ganguli</summary>
 
 Passing over those ladies crying like a flight of she-ospreys, the mighty-armed king Yudhishthira the just saluted the feet of his eldest uncle. Having saluted their sire according to custom, those slayers of foes, the Pandavas, announced themselves to him, each uttering his own name. Dhritarashtra, exceedingly afflicted with grief on account of the slaughter of his sons, then reluctantly embraced the eldest son of Pandu, who was the cause of that slaughter. Having embraced Yudhishthira the just and spoken a few words of comfort to him, O Bharata, the wicked-souled Dhritarashtra sought for Bhima, like a blazing fire ready to burn everything that would approach it. Indeed, that fire of his wrath, fanned by the wind of his grief, seemed then to be ready to consume the Bhima-forest. Ascertaining the evil intentions cherished by him towards Bhima, Krishna, dragging away the real Bhima, presented an iron statue of the second son of Pandu to the old king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुररी पक्षिगळंतॆ अळुत्तिरुव आ स्त्रीयरन्नु सरिसि मुंदॆहोगि महाबाहु धर्मराज युधिष्ठिरनु तन्न दॊड्डप्पनिगॆ वंदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -276,6 +328,11 @@ Passing over those ladies crying like a flight of she-ospreys, the mighty-armed 
 Possessed of great intelligence, Krishna had, at the very outset, understood the intentions of Dhritarashtra, and had, therefore, kept such a contrivance ready for baffling them. Seizing with his two arms that iron Bhima, king Dhritarashtra, possessed of great strength, broke into pieces, thinking it to be Bhima himself in flesh and blood.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ अमित्रकर्शन पांडवरॆल्लरू तम्म तम्म नामधेयगळन्नु हेळिकॊंडु दॊड्डप्पनिगॆ नमस्करिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभिवाद्य पितरं धर्मेणामित्रकर्षणाः ।  
@@ -295,6 +352,11 @@ Possessed of great intelligence, Krishna had, at the very outset, understood the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्रवधॆयिंद पीडितनागि शोकार्तनागिद्द आ तंदॆयु अंतःकरणदल्लि प्रीतिसदिद्दरू पांडवनन्नु आलंगिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -319,6 +381,11 @@ Possessed of great intelligence, Krishna had, at the very outset, understood the
 <details><summary>Ganguli</summary>
 
 Endued with might equal to that of 10,000 elephants, the king reduced that statue into fragments. His own breast, however, became considerably bruised and he began to vomit blood. Covered with blood, the king fell down on the ground like a parijata tree topped with its flowery burden. His learned charioteer Sanjaya, the son of Gavalgana, raised the monarch and soothing and comforting him, said, ‘Do not act so.’ The king then, having cast off his wrath and returned to his normal disposition, became filled with grief and began to weep aloud, saying, ‘Alas, oh Bhima, alas, oh Bhima!’
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! धर्मराजनन्नु बिगिदप्पि संतविसिद आ दुष्टात्मनु भस्मीभूतनन्नागिसुव पावकनंतॆ भीमनन्नु आलंगिसलु बयसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -346,6 +413,11 @@ Endued with might equal to that of 10,000 elephants, the king reduced that statu
 Understanding that he was no longer under the influence of wrath, and that he was truly sorry for having (as he believed) killed Bhima, Vasudeva, that foremost of men, said these words, ‘Do not grieve, O Dhritarashtra, for thou hast not slain Bhimasena!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शोकवॆंब वायुविनिंद भुगिलॆद्द अवन कोपाग्नियु भीमसेननन्नु सुट्टुबिडुत्तदॆयो ऎन्नुवंतॆ काणुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कोपपावकस्तस्य शोकवायुसमीरितः ।  
@@ -365,6 +437,11 @@ Understanding that he was no longer under the influence of wrath, and that he wa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन संकल्पवन्नु तिळिद हरियु कैगळिंद भीमनन्नु हिंदक्कॆळॆदुकॊंडु भीमन आकारद लोहद मूर्तियॊंदन्नु मुंदिट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -396,6 +473,11 @@ Understanding that he was no longer under the influence of wrath, and that he wa
 That is an iron statue, O king, which has been broken by thee! Understanding that thou wert filled with rage, O bull of Bharata’s race, I dragged the son of Kunti away from within the jaws of Death. O tiger among kings, there is none equal to thee in strength of body. What man is there, O mighty-armed one, that would endure pressure of thy arms? Indeed, as no one can escape with life from an encounter with the Destroyer himself, even so no body can come out safe from within thy embrace. It was for this that yonder iron statue of Bhima, which had been caused to be made by thy son, had been kept ready for thee.
 
 Through grief for the death of thy sons, thy mind has fallen off from righteousness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदले अवन इंगितवन्नु अरितिद्द महाबुद्धि महाप्राज्ञ हरि जनार्दननु अदर व्यवस्थॆयन्नु माडिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -432,6 +514,11 @@ Section 13
 Vaishampayana said, "Certain maid-servants then came to the king for washing him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृकोदरनॆंदु तिळिदु भीमसेनन आ लोहद मूर्तियन्नु तोळुगळिंद हिडियुत्तले आ बलवान् राजनु अदन्नु पुडिपुडि माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं गृहीत्वैव पाणिभ्यां भीमसेनमयस्मयम्।  
@@ -451,6 +538,11 @@ Vaishampayana said, "Certain maid-servants then came to the king for washing him
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हत्तुसाविर आनॆगळ बलवन्नु हॊंदिद्दरू भीमन लोहद मूर्तियन्नु तोळिनिंद अप्पिकॊंडु ऒडॆदु हाकिदुदरिंद अवन मुखदिंद रक्तवु सोरतॊडगितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +575,11 @@ Vaishampayana said, "Certain maid-servants then came to the king for washing him
 After he had been duly washed, the slayer of Madhu again addressed him, saying, ‘Thou hast, O king, read the Vedas and diverse scriptures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रक्तदिंद तोय्दु होगिद्द अवनु पुष्पगळिंद तुंबिहोगिद्द पारिजात वृक्षदंतॆ भूमिय मेलॆ बिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पपात मेदिन्यां तथैव रुधिरोक्षितः।  
@@ -502,6 +599,11 @@ After he had been duly washed, the slayer of Madhu again addressed him, saying, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग विद्वान् सूत गावल्गणियु अवनन्नु हिडिदॆत्ति संतविसुत्ता, शांतगॊळिसुत्ता “हीगॆ माडबारदागित्तु!” ऎंदु हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -528,6 +630,11 @@ After he had been duly washed, the slayer of Madhu again addressed him, saying, 
 Thou hast heard all old histories, and everything about the duties of kings. Thou art learned, possessed of great wisdom, and indifferent to strength and weakness. Why then dost thou cherish such wrath when all that has overtaken thee is the result of thy own fault?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महामनस्वि धृतराष्ट्रनु कोपवन्नु तॊरॆदु सिट्टिल्लदवनागि “अय्यो भीम!” ऎंदु पुनः शोकसमन्वितनागि कूगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु कोपं समुत्सृज्य गतमन्युर्महामनाः।  
@@ -547,6 +654,11 @@ Thou hast heard all old histories, and everything about the duties of kings. Tho
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेननन्नु कॊंदॆनॆंब कारणदिंद राजनु संकटपडुत्तिरुवुदन्नू मत्तु अवन क्रोधवु हॊरटुहोदुदन्नू नोडिद पुरुषश्रेष्ठ वासुदेवनु इंतॆंदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -571,6 +683,11 @@ Thou hast heard all old histories, and everything about the duties of kings. Tho
 <details><summary>Ganguli</summary>
 
 I spoke to thee before the battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“राजन्! धृतराष्ट्र! शोकिसदिरु! नीनु भीमनन्नु कॊल्ललिल्ल! नीनु कॆळगुरुळिसिदुदु ऒंदु लोहद प्रतिमॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -600,6 +717,11 @@ Both Bhishma and Drona, O Bharata, did the same, as also Vidura and Sanjaya. Tho
 Vaishampayana continued, "After he had thus been told nothing but the truth by Krishna, O monarch, king Dhritarashtra replied unto Devaki’s son, saying, ‘It is even so, O thou of mighty arms! What thou sayest, O Madhava, is perfectly true. It is parental affection, O thou of righteous soul, that caused me to fall away from righteousness. By good luck, that tiger among men, the mighty Bhima of true prowess, protected by thee, came not within my embrace. Now, however, I am free from wrath and fever. I desire eagerly, O Madhava, to embrace that hero, the second son of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! नीनु क्रोधवशनागिद्दीयॆ ऎंदु तिळिदु नानु मृत्युविन दवडॆगळ मध्यॆ होगुत्तिद्द कौंतेय भीमनन्नु हिंदक्कॆळॆदुकॊंडॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वां क्रोधवशमापन्नं विदित्वा भरतर्षभ।  
@@ -620,6 +742,11 @@ Vaishampayana continued, "After he had thus been told nothing but the truth by K
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजशार्दूल! महाबाहो! बलदल्लि निन्न समानरु यारू इल्ल. निन्न बाहुबंधनवन्नु यारु ताने सहिसिकॊळ्ळबल्लरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि ते राजशार्दूल बले तुल्योऽस्ति कश्चन।  
@@ -639,6 +766,11 @@ Vaishampayana continued, "After he had thus been told nothing but the truth by K
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यमन बळिहोदवनु ऎंदू जीवंत बिडुगडॆहॊंददंतॆ निन्न बाहुगळ मध्यॆ सिलुकिदवरु यारू जीवितरागिरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -663,6 +795,11 @@ Vaishampayana continued, "After he had thus been told nothing but the truth by K
 <details><summary>Ganguli</summary>
 
 When all the kings have been dead, when my children are no more, upon the sons of Pandu depend my welfare and happiness.’
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! आदुदरिंद भीमसेननॊडनॆ युद्धद अभ्यासक्कागि निन्न पुत्रनु माडिसिट्टुकॊंडिद्द उक्किन प्रतिमॆयन्नु नानु अपहरिसिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -690,6 +827,11 @@ When all the kings have been dead, when my children are no more, upon the sons o
 Having said these words, the old king then embraced those princes of excellent frames, Bhima and Dhananjaya, and those two foremost of men, the two sons of Madri, and wept, and comforted and pronounced blessings upon them."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! पुत्रशोकदिंद संतप्तनाद निन्न मनस्सु धर्मदिंद विचलितगॊंडिदॆ. आदुदरिंदले नीनु भीमसेननन्नु कॊल्ललु बयसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रशोकाभिसंतप्तं धर्मादपकृतं मनः ।  
@@ -714,6 +856,11 @@ Having said these words, the old king then embraced those princes of excellent f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! निन्नंथवनिगॆ अदु सरियॆनिसुवुदिल्ल! ऒंदु वेळॆ नीनु वृकोदरनन्नु कॊंदिद्दरू निन्न पुत्ररु यावुदे कारणदिंदलू जीवंतरागि हिंदॆ बरुत्तिरलिल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -740,6 +887,11 @@ Having said these words, the old king then embraced those princes of excellent f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद शांतिय सलुवागि नावु माडिदुदॆल्लक्कू नीनु अनुमतिनीडु. वृथा निन्न मनस्सन्नु शोकदल्लि तॊडगिसबेड!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् यत् कृतमस्माभिर्मन्यमानैः शमं प्रति।  
@@ -749,6 +901,11 @@ Having said these words, the old king then embraced those princes of excellent f
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘अतः हमलोगोंने सर्वत्र शान्ति स्थापित करनेके उद्देश्यसे जो कुछ किया है, उन सब बातोंका आप भी अनुमोदन करें। मनको व्यर्थ शोकमें न डालें’॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि स्त्रीपर्वदल्लि आयसभीमभंग ऎन्नुव हन्नॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

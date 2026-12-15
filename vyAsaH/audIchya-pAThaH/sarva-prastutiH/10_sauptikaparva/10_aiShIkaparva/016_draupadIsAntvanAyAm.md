@@ -14,6 +14,11 @@ title_full = "016 श्रीकृष्णसे शाप पाकर अ�
 
 श्रीकृष्णसे शाप पाकर अश्वत्थामाका वनको प्रस्थान तथा पाण्डवोंका मणि देकर द्रौपदीको शान्त करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु उत्तरॆय गर्भक्कॆ 60 वर्षगळ आयुस्सन्नित्तु अश्वत्थामनन्नु शपिसिदुदु (1-15). अश्वत्थामनु पांडवरिगॆ तन्न मणियन्नित्तु वनक्कॆ तॆरळिदुदु (16-19). अश्वत्थामन मणियन्नु द्रौपदिगित्तु संतविसिदुदु (20-36).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "016 श्रीकृष्णसे शाप पाकर अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आ पापकर्मियु अस्त्रवन्नु विसृजिसुदुदन्नु तिळिदु हृषीकेशनु हर्षगॊंडु द्रौणिगॆ ई मातन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Vaishampayana said, "Understanding that that weapon was thrown (into the wombs of the Pandava women) by Drona's son of sinful deeds, Hrishikesha, with a cheerful heart, said these words unto him: ‘A certain brahmana of pious vows, beholding Virata's daughter who is now daughter-in-law to Arjuna, while she was at Upaplavya, said, "While the Kuru line will become extinct, a son will be born to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“गांडीवधन्विय सॊसॆ विराटन मगळु हिंदॆ उपप्लव्यक्कॆ होदाग व्रतवंत ब्राह्मणनोर्वनु अवळन्नु नोडि हेळिद्दनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विराटस्य सुतां पूर्वं स्नुषां गाण्डीवधन्वनः।  
@@ -82,6 +97,11 @@ Vaishampayana said, "Understanding that that weapon was thrown (into the wombs o
 <details><summary>Ganguli</summary>
 
 This thy son for that reason, will be called by the name of Parikshit." The words of that pious man shall become true: the Pandavas shall have a son called Parikshit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कुरुगळु क्षीणिसिहोगुवाग निन्न मगनु हुट्टुत्तानॆ. गर्भस्थनागिरुव इवन हॆसरु परिक्षितनॆंदे आगुत्तदॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -110,6 +130,11 @@ This thy son for that reason, will be called by the name of Parikshit." The word
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ साधुविन मातु सत्यवे आगुत्तदॆ. अवळ मग परिक्षितनु पुनः वंशकरनागुवनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं साधोः सत्यमेतद् भविष्यति।  
@@ -133,6 +158,11 @@ This thy son for that reason, will be called by the name of Parikshit." The word
 <details><summary>Ganguli</summary>
 
 Unto Govinda, that foremost one of the Satvata race, while he was saying these words, Drona's son, filled with wrath, replied, saying, ‘This, O Keshava, that thou sayest from thy partiality for the Pandavas, shall not happen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळिद सात्वतश्रेष्ठ गोविंदनिगॆ परमकुपित द्रौणियु ई उत्तरवन्नित्तनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -160,6 +190,11 @@ Unto Govinda, that foremost one of the Satvata race, while he was saying these w
 O thou of eyes like lotus-petals, my words cannot but be fulfilled.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पुंडरीकाक्ष! केशव! पक्षपातदिंद इदेनु नीनु हेळुत्तिरुवॆयो अदु हागॆ आगुवुदिल्ल! नन्न मातु अन्यथा आगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतदेवं यथाऽऽत्थ त्वं पक्षपातेन केशव।  
@@ -185,6 +220,11 @@ O thou of eyes like lotus-petals, my words cannot but be fulfilled.
 Uplifted by me, this weapon of mine shall fall on the foetus that is in the womb of Virata's daughter, upon that foetus which thou, O Krishna, art desirous of protecting.'
 
 The holy one said, "The fall of this mighty weapon will not be fruitless. The foetus will die. But being dead, it will live again and have a long life! As regards thyself, all wise men know thee for a coward and a sinful wretch! Always engaged in sinful acts, thou art the slayer of children.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! नीनु यारन्नु रक्षिसलु इच्छिसुत्तिरुवॆयो आ विराटपुत्रिय गर्भद मेलॆ नानु प्रयोगिसिद अस्त्रवु ईगागले बिद्दिदॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -223,6 +263,11 @@ The holy one said, "The fall of this mighty weapon will not be fruitless. The fo
 For this reason, thou must have to bear the fruit of these thy sins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “परमास्त्रद पतनवु अमोघवागुत्तदॆ. मृतनागि हुट्टुव आ गर्भवु दीर्घ आयुस्सन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमोघः परमास्त्रस्य पातस्तस्य भविष्यति।  
@@ -250,6 +295,13 @@ _श्रीभगवान् बोले—_ द्रोणकुमार!
 <details><summary>Ganguli</summary>
 
 For 3,000 years thou shalt wander over this earth, without a companion and without being able to talk with anyone. Alone and without anybody by thy side, thou shalt wander through diverse countries, O wretch, thou shalt have no place in the midst of men. The stench of pus and blood shall emanate from thee, and inaccessible forests and dreary moors shall be thy abode! Thou shalt wander over the Earth, O thou of sinful soul, with the weight of all diseases on thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नन्नादरो सर्व मनीषिणरु कापुरुष, पापि, पापकर्मगळन्नु माडिदव मत्तु बालजीवितघातकनॆंदू तिळियुत्तारॆ.
+
+आदुदरिंद नीनु निन्न पापकर्मद फलवन्नु हॊंदुत्तीयॆ. मूरु साविर वर्षगळु ई भूमियल्लि अलॆयुत्तीयॆ. आग निन्नॊडनॆ यारू एनन्नू मातनाडुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -292,6 +344,13 @@ For 3,000 years thou shalt wander over this earth, without a companion and witho
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निर्जनप्रदेशगळल्लि असहायकनागि नीनु अलॆदाडुत्तीयॆ. क्षुद्र! इन्नु मुंदॆ नीनु जनर मध्यॆ वासमाडलारॆ!
+
+पापात्मन्! कीवु मत्तु रक्तद दुर्गंधदिंद कूडिद नीनु दुर्ग-कांतारगळल्लि वासिसुवॆ. सर्वव्याधिसमन्वितनागि संचरिसुत्तिरुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवित्री न हि ते क्षुद्र जनमध्येषु संस्थितिः।  
@@ -322,6 +381,11 @@ For 3,000 years thou shalt wander over this earth, without a companion and witho
 <details><summary>Ganguli</summary>
 
 The heroic Parikshit, attaining to age and a knowledge of the Vedas and the practice of pious vows, shall obtain all weapons from the son of Sharadvata.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वीर परिक्षितनादरो वयस्कनागि वेदव्रतगळन्नु पडॆयुत्तानॆ. शारद्वत कृपनिंद सर्वास्त्रगळन्नु पडॆदुकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -355,6 +419,11 @@ The heroic Parikshit, attaining to age and a knowledge of the Vedas and the prac
 Having obtained a knowledge of all high weapons, and observant of all kshatriya duties, that righteous-souled king shall rule the earth for sixty years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परमास्त्रगळन्नु तिळिदुकॊंडु क्षत्रधर्मदल्लिद्दुकॊंडु आ धर्मात्मनु अरवत्तु वर्षगळु वसुधॆयन्नु पालिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदित्वा परमास्त्राणि क्षत्रधर्मव्रते स्थितः ॥ १४ ॥  
@@ -384,6 +453,11 @@ Having obtained a knowledge of all high weapons, and observant of all kshatriya 
 <details><summary>Ganguli</summary>
 
 More than this, that boy shall become the mighty-armed king of the Kurus, known by the name of Parikshit, before thy very eyes, O thou of wicked soul! Though burnt by the energy of thy weapon's fire, I shall revive him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नुमुंदॆ आ महाबाहुवे कुरुराजनागुत्तानॆ. सुदुर्मते! नीनु नोडुत्तिरुवंतॆये इवनु परिक्षितनॆंब हॆसरिन नृपतियागुत्तानॆ. नराधम! नन्न तपस्सिन मत्तु सत्यद वीर्यवन्नु नोडु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -456,6 +530,13 @@ O lowest of men, behold the energy of my austerities and my truth."
 Vyasa said, "Since, disregarding us, thou hast perpetrated this exceedingly cruel act, and since thy behaviour is such although thou art a good brahmana (by birth), therefore, those excellent words that Devaki's son has said, will, without doubt, be realised in thy case, an adopter as thou hast been of kshatriya usages!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “नम्मॆल्लरन्नु अनादरिसि नीनु ई दारुणकर्मवन्नॆसगिदॆ! सद्ब्राह्मणनागिद्दु नीनु ई रीति नडॆदुकॊंडॆ!
+
+क्षुद्रकर्मिये! आदुदरिंद देवकीपुत्रनाडिद उत्तम वचनदंतॆये नडॆयुत्तदॆ. अदरल्लि संशयवे इल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मादनादृत्य कृतं त्वयास्मान् कर्म दारुणम्।  
@@ -488,6 +569,11 @@ _व्यासजीने कहा—_ द्रोणकुमार! त�
 Ashvatthama said, "With thyself among all men, O holy one, I shall live!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अश्वत्थामनु हेळिदनु: “ब्रह्मन्! नानु इन्नु मुंदॆ मनुष्यरल्लि निन्नॊडनॆ मात्र इद्दुबिडुत्तेनॆ. भगवान् पुरुषोत्तमनु हेळिदुदु सत्यवागलि!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहैव भवता ब्रह्मन् स्थास्यामि पुरुषेष्विह।  
@@ -518,6 +604,11 @@ _अश्वत्थामा बोला—_ ब्रह्मन्! अ�
 Let the words of this illustrious and foremost of men become true!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग द्रौणियु महात्म पांडवरिगॆ मणियन्नित्तु, अवरॆल्लरू नोडुत्तिरलु विमनस्कनागि वनक्कॆ तॆरळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रदायाथ मणिं द्रौणिः पाण्डवानां महात्मनाम्।  
@@ -543,6 +634,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 Vaishampayana continued, "Drona's son, then, having made over his gem to the high-souled Pandavas, cheerlessly proceeded, before their eyes, to the forest. The Pandavas who had killed and chastised all their foes, placed Govinda and the island-born Krishna and the great ascetic Narada at their head, and taking the gem that was born with Ashvatthama, quickly came back to the intelligent Draupadi who was sitting in observance of the praya vow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवरादरो शत्रुवन्नु नाशपडिसि, द्रोणपुत्रन सहज मणियन्नु तॆगॆदुकॊंडु, गोविंदनन्नु मुंदिरिसिकॊंडु कृष्णद्वैपायन मत्तु महामुनि नारदरॊंदिगॆ, प्रायोपवेशमाडिद्द द्रौपदिय बळिगॆ त्वरॆमाडि धाविसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -590,6 +686,11 @@ Vaishampayana continued, "Drona's son, then, having made over his gem to the hig
 Those tigers among men, borne by their excellent steeds resembling the wing in fleetness, came back with him of Dasharha's race to their encampment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ पुरुषव्याघ्ररु अनिलोपम अश्वगळॊंदिगॆ दाशार्हनॊडगूडि पुनः शिबिरक्कॆ बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते पुरुषव्याघ्राः सदश्वैरनिलोपमैः ।  
@@ -613,6 +714,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 Speedily alighting from their cars, those great car-warriors, themselves much more afflicted, beheld, Drupada's daughter Krishna afflicted with woe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+त्वरॆमाडि आ ऎरडू रथगळिंदिळिदु स्वयं आर्तरागिद्द महारथरु अत्यंत आर्तळागिद्द द्रौपदि कृष्णॆयन्नु नोडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -651,6 +757,11 @@ Speedily alighting from their cars, those great car-warriors, themselves much mo
 Approaching the cheerless princess stricken with sorrow and grief, the Pandavas with Keshava, sat round her.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आनंदरहितळागि दुःखशोखसमन्वितळागिद्द अवळन्नु सुत्तुवरॆदु पांडवरु केशवनॊंदिगॆ कुळितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामुपेत्य निरानन्दां दुःखशोकसमन्विताम् ।  
@@ -674,6 +785,11 @@ Approaching the cheerless princess stricken with sorrow and grief, the Pandavas 
 <details><summary>Ganguli</summary>
 
 Then the mighty Bhimasena, desired by the king, gave that celestial gem unto her and said these words: "This gem, O amiable lady, is thine. The slayer of thy sons hath been vanquished.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग राजन अनुज्ञॆयंतॆ महाबल भीमसेननु अवळिगॆ आ दिव्य मणियन्नित्तु ई मातन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -701,6 +817,11 @@ Then the mighty Bhimasena, desired by the king, gave that celestial gem unto her
 Rise, casting off thy sorrow, and recollect the duties of a kshatriya lady.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भद्रे! पुत्रहंतकनन्नु गॆद्दु निनगोस्कर तंदिरुव इदो ई मणि! शोकवन्नु तॊरॆदु ऎद्देळु! क्षत्रधर्मवन्नु स्मरिसिको!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं भद्रे तव मणिः पुत्रहन्तुर्जितः स ते।  
@@ -724,6 +845,11 @@ Rise, casting off thy sorrow, and recollect the duties of a kshatriya lady.
 <details><summary>Ganguli</summary>
 
 O thou of black eyes, when Vasudeva was about to set out (from Upaplavya) on his mission of peace, thou hadst, O timid lady, said even these words unto the slayer of Madhu, "I have no husbands! I have no sons, nor brothers!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+असितेक्षणे! भीरु! संधिगागि वासुदेवनु प्रयाणमाडुवाग नीनु मधुघातिनिगॆ ई मातुगळन्नु हेळिद्दॆ:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -758,6 +884,11 @@ O thou of black eyes, when Vasudeva was about to set out (from Upaplavya) on his
 Nor art thou alive, O Govinda, since the king desires for peace!" Those bitter words were addressed by thee to Krishna, that foremost of persons! It behoveth thee to recollect those words of thine that were so consistent with kshatriya usages.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ननगॆ पतिगळिल्ल! पुत्ररिल्ल! सहोदररू इल्ल! राजनॊंदिगॆ शांतियन्नु बयसुव गोविंद नीनू कूड नन्न पालिगिल्ल!” क्षत्रधर्मक्कॆ अनुरूप ई धीर वाक्यगळन्नु नीनु पुरुषोत्तमनॊडनॆ हेळिद्दॆ. अदन्नु स्मरिसिको!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव मे पतयः सन्ति न पुत्रा भ्रातरो न च।  
@@ -785,6 +916,13 @@ Nor art thou alive, O Govinda, since the king desires for peace!" Those bitter w
 <details><summary>Ganguli</summary>
 
 The wretched Duryodhana, that obstacle on the way of our sovereignty, has been slain. I have quaffed the blood of the living Duhshasana. We have paid off the debt we owed to our enemy. People, while talking, will not be able to censure us any longer.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राज्यवन्नु अपहरिसिद्द पापि दुर्योधननु हतनागिद्दानॆ. चडपडिसुत्तिद्द दुःशासनन रक्तवन्नु नानु कुडिदिद्देनॆ.
+
+वैरद ऋणवन्नु नावु पूरैसिद्देवॆ. नम्म मेलॆ निंदनीय मातुगळ्यावुवू इल्ल. द्रोणपुत्रनन्नु गॆद्दु ब्राह्मणनॆन्नुव गौरवदिंद अवनन्नु बिट्टुबिट्टॆवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -821,6 +959,11 @@ Having vanquished Drona's son, we have set him free for the sake of his being a 
 Draupadi said, "I desired to only pay off our debt for the injury we have sustained. The preceptor's son is worthy of my reverence as the preceptor himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवी! मणियन्नु त्यजिसिद मत्तु आयुधवन्नु भूमियमेलिट्ट अवन यशस्सु बिद्दुहोगि शरीरमात्र उळिदुकॊंडिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यशोऽस्य पतितं देवि शरीरं त्ववशेषितम्।  
@@ -851,6 +994,11 @@ Draupadi said, "I desired to only pay off our debt for the injury we have sustai
 Let the king bind this gem on his head, O Bharata!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “पुत्रऋणदिंद मुक्तळागिद्देनॆ. आ गुरुपुत्रनु ननगू गुरुवे. भारत! राजनु ई मणियन्नु धरिसलि!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केवलानृण्यमाप्तास्मि गुरुपुत्रो गुरुर्मम ।  
@@ -870,6 +1018,11 @@ _द्रौपदी बोली—_ भरतनन्दन! गुरु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग राजनु द्रौपदिय वचनदंतॆ गुरुविन प्रसादवॆंदु अदन्नु स्वीकरिसि तन्न शिरदल्लि धरिसिकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -894,6 +1047,11 @@ _द्रौपदी बोली—_ भरतनन्दन! गुरु�
 <details><summary>Ganguli</summary>
 
 The king then, taking that gem, placed it on his head, at the desire of Draupadi and regarding it as a gift from the preceptor. Holding on his head that excellent and celestial gem, the puissant king looked beautiful like a mountain with the moon above it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभु महाराजनु आ दिव्य श्रेष्ठ मणियन्नु शिरदल्लि धरिसि मेलॆ चंद्रनिरुव पर्वतदंतॆ शोभिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -921,6 +1079,11 @@ The king then, taking that gem, placed it on his head, at the desire of Draupadi
 Though stricken with grief on account of the death of her sons, the princess Draupadi, possessed of great mental strength, gave up her vow. Then king Yudhishthira enquired of the mighty-armed Krishna, saying the following words."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग पुत्रशोकार्तळागिद्द मनस्विनी कृष्णॆयु मेलॆद्दळु. धर्मराजनादरो महाबाहु कृष्णनन्नु प्रश्निसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तस्थौ पुत्रशोकार्ता ततः कृष्णा मनस्विनी।  
@@ -930,6 +1093,11 @@ Though stricken with grief on account of the death of her sons, the princess Dra
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब पुत्रशोकसे पीड़ित हुई मनस्विनी कृष्णा अनशन छोड़कर उठ गयी और महाबाहु धर्मराजने भगवान् श्रीकृष्णसे एक बात पूछी॥३७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि सौप्तिकपर्वदल्लि ऐषीकपर्वदल्लि द्रौपदीसांत्वन ऎन्नुव हदिनारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

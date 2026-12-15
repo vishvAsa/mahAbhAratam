@@ -28,6 +28,11 @@ title_full = "022 जरासंध और श्रीकृष्णका �
 
 जरासंध और श्रीकृष्णका संवाद तथा जरासंधकी युद्धके लिये तैयारी एवं जरासंधका श्रीकृष्णके साथ वैर होनेके कारणका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+एनू तप्पु माडिरद तानु अवरिगॆ हेगॆ शत्रुवागुत्तानॆ ऎंदु जरासंधनु केळुवुदु (1-5). राजरन्नु बंधिसिरुवुदे अपराधवॆंदु हेळि कृष्णनु तम्म निजपरिचयवन्नु हेळिकॊंडु जरासंधनन्नु युद्धक्कॆ आह्वानिसिदुदु (6-24). जरासंधनु युद्धक्कॆ सिद्धनादुदु (25-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "022 जरासंध और श्रीकृष्णका �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जरासंधनु हेळिदनु: “निमगॆ नानु ऎंदू वैरत्वदिंद एनन्नू माडिद नॆनपिल्ल. निम्म कुरितु कॆट्टद्दागि योचिसिद्दू नन्न गमनक्किल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -67,6 +77,11 @@ _जरासंध बोला—_ ब्राह्मणो! मुझे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैरत्ववन्ने तोरिसदिद्द अनागस नन्नन्नु नीवु हेगॆ शत्रुवॆंदु तिळियुत्तीरि. हेळि विप्ररे! इदु सात्विकर नियमवे?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +114,15 @@ _जरासंध बोला—_ ब्राह्मणो! मुझे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनागसन विरुद्धवादरॆ क्षत्रियनागिद्दरू अवनु धर्मलोपियागुत्तानॆ ऎन्नुवुदरल्लि संशयविल्ल[^bmr_02_020_20_1].
+
+[^bmr_02_020_20_1]: क्षत्रियनिगॆ दंडिसुवुदु धर्मवागिद्दरू कूड ओर्व मुग्धनन्नु दंडिसुवुदरिंद अवनु धर्मघातियागुत्तानॆ. क्षत्रियनाद मात्रक्कॆ अवनिगॆ मुग्धनन्नु (अंदरॆ तन्न तप्पु एनॆंदु तिळियदिद्दवनन्नु) दंडिसुवुदु सरियल्ल.
+
+अवनु ऎष्टे धर्मज्ञनागिरलि अथवा महात्मनागिरलि, इदक्कॆ विरुद्धवागि लोकदल्लि नडॆदुकॊंडरॆ वृजिगळ गतियन्नु हॊंदुत्तानॆ मत्तु तन्न श्रेयस्सन्नु कळॆदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +171,13 @@ _जरासंध बोला—_ ब्राह्मणो! मुझे �
 <details><summary>Ganguli</summary>
 
 "Jarasandha said,--'I do not recollect if I ever acted injuriously towards ye! Even upon a careful mental scrutiny I fail to see the injury I did unto ye. When I have never done ye an injury, why, ye Brahmanas do ye regard me, who am innocent, as your foe? O, answer me truly, for this, indeed, is the rule followed by the honest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+त्रैलोक्यदल्लिये क्षत्रधर्मवन्नु पालिसिकॊंडु साधुचारिगळल्लि श्रेष्ठनाद, अनागसनाद, प्रजापालकनाद, नन्नन्नु नीवु प्रमाददिंद शत्रुवॆंदु तिळिदिरुविरि[^bmr_02_020_20_2].”
+
+[^bmr_02_020_20_2]: गोरखपुर संपुटदल्लि ई श्लोकगळिगॆ इन्नॆरडु श्लोकगळन्नु सेरिसि ई रीति नीडलागिदॆ: त्रैलोक्येक्षत्रधर्मोहि श्रेयान् वै साधुचारिणां।   नान्यं धर्मं प्रशंसंति ये च धर्मविदो जनाः।।   तस्य मेऽद्य स्थितस्येह स्वधर्मे नियतात्मनः।   अनागसं प्रजानां च प्रमादादिव जल्पथ।।   अर्थात् साधुचारिणरिगॆ मूरू लोकदल्लि क्षत्रियधर्मवे अति श्रेष्ठवादुदु. धर्मविद जनरु बेरॆ याव धर्मवन्नू प्रशंसिसुवुदिल्ल. नियतात्मनाद नानु स्वधर्मदल्लिये निरतनागिद्देनॆ. अनागसनू प्रजापालकनू आद नन्नन्नु प्रमाददिंद नीवु शत्रुवॆंदु तिळिदिरबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -209,6 +240,11 @@ _जरासंध बोला—_ ब्राह्मणो! मुझे �
 The mind is pained at the injury to one's pleasure and morality.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “महाबाहो! कुलकार्यनाद कुलोद्धहनाद ओर्व महाराजनिद्दानॆ. अवन नियोगदिंदले नावु मूवरु इल्लि उपस्थितरिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलकार्यं महाबाहो कश्चिदेकः कुलोद्वहः।  
@@ -248,6 +284,11 @@ That Kshatriya who injures an innocent man's (sources of) pleasure and morality 
 "Krishna said,--'O thou of mighty arms, there is a certain person of the head of a (royal) line who upholdeth the dignity of his race At his command have we come against thee. Thou hast brought, O king, many of the Kshatriyas of the world as captives (to thy city.) Having perpetrated that wicked wrong how dost thou regard thyself as innocent? O best of monarchs, how can a king act wrongfully towards other virtuous kings?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! लोकवासिगळाद क्षत्रियरन्नु नीनु अपहरिसिद अति दॊड्ड क्रूरकार्यवन्नु माडिद्दरू नीनु निन्नन्नु अनागसनॆंदु हेगॆ कल्पिसिकॊंडिद्दीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया चोपहृता राजन् क्षत्रिया लोकवासिनः।  
@@ -273,6 +314,11 @@ That Kshatriya who injures an innocent man's (sources of) pleasure and morality 
 But thou, O king, treating other kings with cruelty, seekest to offer them as sacrifice unto the god Rudra!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपतिसत्तम! ऒब्ब राजनु इतर साधु राजरुगळन्नु हेगॆ तानॆ हिंसिसबहुदु? सॆरॆहिडिद राजरुगळन्नु नीनु रुद्रनिगॆ बलियागि नीडलु बयसुत्तिरुवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा राज्ञः कथं साधून् हिंस्यान्नृपतिसत्तम।  
@@ -296,6 +342,11 @@ But thou, O king, treating other kings with cruelty, seekest to offer them as sa
 <details><summary>Ganguli</summary>
 
 O son of Vrihadratha, this sin committed by thee may touch even us, for as we are virtuous in our practices, we are capable of protecting virtue. The slaughter of human being as sacrifice unto the gods is never seen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बार्हद्रथ! नीनु माडिद ई पापकृत्यवु नम्म मेलॆयू परिणाम बीरुत्तिदॆ. एकॆंदरॆ, धर्मचारिणराद नावु धर्मद रक्षणॆगॆ शक्तरागिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -333,6 +384,11 @@ O son of Vrihadratha, this sin committed by thee may touch even us, for as we ar
 Why dost thou, therefore, seek to perform a sacrifice unto god Sankara by slaughtering human beings? Thou art addressing persons belonging to thy own order as animals (fit for sacrifice)!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यरन्नु बलिकॊडुवुदन्नु ऎंदू नोडिद्दिल्ल. नीनु हेगॆ देव शंकरनिगॆ मनुष्यरन्नु बलिकॊडलु योचिसुत्तिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनुष्याणां समालम्भो न च दृष्टः कदाचन।  
@@ -361,6 +417,15 @@ Why dost thou, therefore, seek to perform a sacrifice unto god Sankara by slaugh
 <details><summary>Ganguli</summary>
 
 Fool as thou art, who else, O Jarasandha, is capable of behaving in this way?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सवर्णियाद नीनु सवर्णदवरन्ने पशुगळंतॆ बलिकॊडलु बयसुत्तिद्दीयॆ[^bmr_02_020_20_3]. जरासंध! निनगिंतलू वृथामत[^bmr_02_020_20_4]याद इन्नॊब्बनु यारिद्दानॆ?
+
+[^bmr_02_020_20_3]: क्षत्रियनाद नीनु इतर क्षत्रियरन्नु पशुगळोपादियल्लि कॊडुत्तिद्दीयॆ ऎंदर्थ.
+
+[^bmr_02_020_20_4]: मतिगॆट्ट .
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -429,6 +494,11 @@ One always obtaineth the fruits of whatever acts one performeth under whatever c
 Therefore, desirous as we are of helping all distressed people, we have, for the prosperity of our race, come hither to slay thee, the slaughterer of our relatives.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आर्तानुसारिगळाद नावु ज्ञतिक्षयकारक निन्नन्नु विनीतनन्नागिसि ज्ञातिजर वृद्धिगोस्करवागि इल्लिगॆ बंदिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते त्वां ज्ञातिक्षयकरं वयमार्तानुसारिणः।  
@@ -454,6 +524,13 @@ Therefore, desirous as we are of helping all distressed people, we have, for the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! लोकद क्षत्रियरल्लि अन्य पुरुषरु यारू इल्लवॆंदु नीनु तिळिदिद्दरॆ अदॊंदु दॊड्ड बुद्धिविप्लवतॆ[^bmr_02_020_20_5] ऎंदु तिळि.
+
+[^bmr_02_020_20_5]: बुद्धियु सरियागि कॆलसमाडुत्तिल्ल
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्ति लोके पुमानन्यः क्षत्रियेष्विति चैव तत्।  
@@ -478,6 +555,13 @@ Therefore, desirous as we are of helping all distressed people, we have, for the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! तन्न उत्तम जन्मवन्नु तिळिद याव क्षत्रियनु तानॆ रणदल्लि तीरिकॊंड नंतर अव्ययवू अतुलवू आद स्वर्गवन्नु हॊंदुवुदिल्ल[^bmr_02_020_20_6]?
+
+[^bmr_02_020_20_6]: ई श्लोकद इन्नॊंदु अर्थ हीगिरबहुदु: तन्नवर श्रेयस्सिगागि रणदल्लि मरणहॊंदिद याव क्षत्रियनु अव्ययवू अतुलवू आद स्वर्गवन्नु हॊंदुवुदिल्ल?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -509,6 +593,13 @@ Therefore, desirous as we are of helping all distressed people, we have, for the
 Thou thinkest that there is no man among the Kshatriyas (equal to thee). This, O king, is a great error of judgment on thy part. What Kshatriya is there, O king, who endued with greatness of soul and recollecting the dignity of his own parentage, would not ascend to eternal heaven that hath not its like anywhere, falling in open fight? Know O bull among men, that Kshatriyas engage themselves in battle, as persons installed in sacrifices, with heaven in view, and vanquish the whole world!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगधाधिप! स्वर्गवन्ने गुरियनागिट्टुकॊंडु रणयज्ञदल्लि दीक्षितरादवरन्नु लोकद क्षत्रियरु पूजिसुत्तारॆ[^bmr_02_020_20_7] ऎन्नुवुदन्नु तिळि.
+
+[^bmr_02_020_20_7]: गोरखपुरद संपुटदल्लि “यजंते” ऎंब शब्धद बदलागि “जयंति” ऎंब पदविदॆ. ई पददिंद इडी श्लोकद अर्थ बदलागुत्तदॆ. स्वर्गवन्ने गुरियन्नागिट्टुकॊंडु रणयज्ञद दीक्षॆयन्नु पडॆद क्षत्रियरु लोकदलि विजयवन्नुहॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वर्गं ह्येव समास्थाय रणयज्ञेषु दीक्षिताः।  
@@ -537,6 +628,13 @@ Thou thinkest that there is no man among the Kshatriyas (equal to thee). This, O
 <details><summary>Ganguli</summary>
 
 Study of the Vedas, great fame, ascetic penances, and death in battle, are all acts that lead to heaven. The attainment of heaven by the three other acts may be uncertain, but death in battle hath that for its certain consequence. Death in battle is the sure cause of triumph like Indra's. It is graced by numerous merits.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! जयवु स्वर्गयोनि, यशस्सू स्वर्गयोनि, तपस्सू स्वर्गयोनि. हागॆये युद्धवू नेरवाद मार्गवु[^bmr_02_020_20_8].
+
+[^bmr_02_020_20_8]: गोरखपुरद संपुटदल्लि स्वर्गयोनिर्जयो ऎन्नुवुदर बदलागि स्वर्गयोनिर्महद् ब्रह्म ऎंदिदॆ. इदक्कॆ ई कॆळगिन अर्थवन्नू कॊडलागिदॆ: वेदाध्ययन, यशस्सु मत्तु तपस्सु ई मूरू स्वर्गप्राप्तिगॆ कारणगळॆंदादरॆ क्षत्रियरिगॆ युद्धदल्लि मृत्युवु स्वर्गप्राप्तिगॆ कारण.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -580,6 +678,11 @@ Study of the Vedas, great fame, ascetic penances, and death in battle, are all a
 It is for this reason that he of a hundred sacrifices (Indra) hath become what he is, and by vanquishing the Asuras he ruleth the universe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याकॆंदरॆ इदे गुणदिंदले नित्य समाहित वैजयंत जगत्पति शतक्रतु इंद्रनु असुररन्नु पराजितगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष ह्यैन्द्रो वैजयन्तो गुणैर्नित्यं समाहितः।  
@@ -606,6 +709,13 @@ It is for this reason that he of a hundred sacrifices (Indra) hath become what h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विपुल मागध सैन्यवन्नु हॊंदि बाहुबलदर्पितनाद निन्नन्नु सोलिसदे बेरॆ हेगॆ तानॆ स्वर्गवन्नु पडॆयबहुदु?
+
+राजन्! इतररन्नु कडॆगणिसबेड! याव नरनल्लियू वीर्यविल्लवे? मनुजेश्वर! निन्न तेजस्सिगॆ समनादवनु यारू इल्लवे?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -646,6 +756,11 @@ It is for this reason that he of a hundred sacrifices (Indra) hath become what h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नानु निनगॆ हेळुत्तेनॆ. नावु निन्न सरिसाटिगळागिद्देवॆ. मागध! निन्न दर्पवन्नु तॊरॆ. मक्कळु, अमात्यरु मत्तु सेनॆयॊंदिगॆ यमक्षयक्कॆ होगबेड.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -707,6 +822,13 @@ Hostility with whom else than thee is so sure of leading to heaven, proud as tho
 Damvodhava, Kartavirya, Uttara, and Vrihadratha, were kings that met with destruction, along with all their forces, for having disregarded their superiors. Desirous of liberating the captive monarchs from thee, know that we are certainly not Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरिगिंथ उत्तमरन्नु कडॆगणिसिदुदरिंदले इल्लि दंभोद्भव[^bmr_02_020_20_9], कार्तवीर्य, उत्तर मत्तु बृहद्रथ मॊदलाद नृपरु सेनॆगळॊंदिगॆ विनाशहॊंदिदरु.
+
+[^bmr_02_020_20_9]: दंबोद्भवन चरित्रॆयन्नु भीष्मनु मुंदॆ उद्योगपर्वदल्लि दुर्योधननिगॆ हेळुवुदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दम्भोद्भवः कार्तवीर्य उत्तरश्च बृहद्रथः।  
@@ -738,6 +860,11 @@ Damvodhava, Kartavirya, Uttara, and Vrihadratha, were kings that met with destru
 I am Hrishesha otherwise called Sauri, and these two heroes among men are the sons of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्निंद राजरुगळन्नु बिडुगडॆमाडलु बयसुव नावु ब्राह्मणरल्ल. नानु शौरि हृषीकेश मत्तु ई ईर्वरु वीररु पांडवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युयुक्षमाणास्त्वत्तो हि न वयं ब्राह्मणा ध्रुवम्।  
@@ -767,6 +894,11 @@ I am Hrishesha otherwise called Sauri, and these two heroes among men are the so
 <details><summary>Ganguli</summary>
 
 O king of Magadha, we challenge thee. Fight standing before us. Either set free all the monarchs, or go thou to the abode of Yama.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! मागध! नावु निन्नन्नु आह्वानिसुत्तिद्देवॆ. स्थिरनागि युद्ध माडु. सर्व नृपतिगळन्नू बिडुगडॆमाडु अथवा यमक्षयक्कॆ होगु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -805,6 +937,11 @@ O king of Magadha, we challenge thee. Fight standing before us. Either set free 
 "Jarasandha said,--'I never make a captive of a king without first vanquishing him. Who hath been kept here that hath not been defeated in war?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जरासंधनु हेळिदनु: “नानु ऎंदू सोलिसदे याव राजनन्नू हिडिदिल्ल. सोतवरु यारुतानॆ नन्नन्नु ऎदुरिसिद्दारॆ? मत्तु नानु यारन्नु ताने सोलिसलिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाजितान् वै नरपतीनहमादद्मि कांश्चन।  
@@ -840,6 +977,11 @@ _जरासंधने कहा—_ श्रीकृष्ण! मैं �
 This, O Krishna, it hath been said, is the duty that should be followed by the Kshatriyas, viz., to bring others under sway by the exhibition of prowess and then to treat them as slaves. Having gathered these monarchs with the intention of offering them as sacrifices unto the god, how shall I, O Krishna, from fear liberate them to-day, when I recollect also the duty I have recited of a Kshatriya?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! विक्रमदिंद वशमाडिकॊळ्ळुवुदु मत्तु तनगिष्टबंदंतॆ नडॆदुकॊळ्ळुवुदे क्षत्रियन धर्मवॆंदु हेळिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियस्यैतदेवाहुर्धर्म्यं कृष्णोपजीवनम् ।  
@@ -864,6 +1006,11 @@ This, O Krishna, it hath been said, is the duty that should be followed by the K
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! क्षत्रियधर्मवन्नु तिळिदिरुव नानु देवनिगॆंदु हिडिदिट्टिरुव ई राजरुगळन्नु इंदु भयदिंद हेगॆ बिडुगडॆमाडबल्लॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -894,6 +1041,11 @@ This, O Krishna, it hath been said, is the duty that should be followed by the K
 <details><summary>Ganguli</summary>
 
 With troops against troops arrayed in order of battle, or alone against one, or against two, or against three, at the same time or separately, I am ready to fight.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सैन्यदॊंदिगॆ सेरिरुव सैन्यवन्नु अथवा ऒब्बने ऒब्बनॊंदिगॆ, अथवा इब्बरॊंदिगॆ अथवा ऒब्बॊब्बरागि अथवा ऒट्टिगे मूवरॊंदिगॆ युद्धमाडबल्लॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -937,6 +1089,11 @@ With troops against troops arrayed in order of battle, or alone against one, or 
 Vaisampayana said,--"Having spoken thus, and desiring to fight with those heroes of terrible achievements, king Jarasandha ordered (his son) Sahadeva to be installed on the throne.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ हेळि जरासंधनु सहदेवन अभिषेकवन्नु आज्ञापिसि भयंकर युद्धमाडलु सिद्धनागि निंतनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा जरासंधः सहदेवाभिषेचनम् ।  
@@ -967,6 +1124,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Then, O bull of the Bharata race, the king, on the eve of battle, thought of his two generals Kausika and Chitrasena.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आ युद्धवु प्रारंभवागुवाग राजनु तन्न सेनापतिगळाद, लोकदल्लि हंस-डिभकरॆंब हॆसरिनिंद करॆयल्पडुत्तिद्द, मनुष्यलोकदल्लि हिंदॆ श्रेष्ठरॆंदु करॆयल्पट्टु लोकसत्कृतरागिद्द, कौशिक-चित्रसेनरन्नु नॆनॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1031,6 +1193,11 @@ These two, O king, were formerly called by everybody in the world of men by the 
 <details><summary>Ganguli</summary>
 
 And, O monarch, that tiger among men, the lord Sauri ever devoted to truth, the slayer of Madhu, the younger brother of Haladhara, the foremost of all persons having their senses under complete control, keeping in view the command of Brahma and remembering that the ruler of Magadha was destined to be slain in battle by Bhima and not by the descendant of Madhu (Yadavas), desired not to slay himself king Jarasandha, that foremost of all men endued with strength, that hero possessed of the prowess of a tiger, that warrior of terrible valour."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! पुरुषशार्दूल! अच्युत शौरियू कूड आ राजनु बलशालिगळल्लि श्रेष्ठ, विक्रमदल्लि शार्दूल समनागिद्दानॆ, सत्यसंध जरासंधनु भुवियल्लि भीमपराक्रमियागिद्दानॆ मत्तु अवन वधॆयु बेरॆयवन पालॆंदु निर्दिष्टवागिदॆ ऎन्नुवुदन्नु नॆनपिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1479,6 +1646,15 @@ _वैशम्पायनजीने कहा—_ राजन्! यद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हलधरन अनुज मधुसूदननु तन्नन्नु ताने मुख्यनॆंदु परिगणिसदे ब्रह्मन योचनॆयन्नु पुरस्करिसि[^bmr_02_020_20_10] अवनन्नु कॊल्ललु मुंदादनु[^bmr_02_020_20_11].”
+
+[^bmr_02_020_20_10]: दैववे जरासंधन संहारकनन्नु आरिसिकॊळ्ळलि ऎंदु कृष्णनु जरासंधनिगॆ “नावु मूवरल्लि यारॊडनॆ युद्धमाडलु बयसुत्तीयॆ?” ऎंदु केळिद्दुदु.
+
+[^bmr_02_020_20_11]: जरासंध मत्तु कृष्णर नडुवॆ इरुव वैरत्वद कुरिताद विवरणॆयु कुंभकोण संपुटदल्लिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनस्तस्यां समभवदष्टमो मधुसूदनः ।  
@@ -1730,6 +1906,11 @@ _वैशम्पायनजीने कहा—_ राजन्! यद�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजेन्द्र! समृद्धिशाली जरासंध कृत्तिवासा और त्र्यम्बक नामोंसे प्रसिद्ध देवश्रेष्ठ महादेवजीको भूमण्डलके राजाओंकी बलि देकर उनका यजन करना चाहता था और इसी मनोवांछित प्रयोजनकी सिद्धिके लिये उसने अपने जीते हुए समस्त राजाओंको कैदमें डाल रखा था। भरतश्रेष्ठ! यह सब वृत्तान्त तुम्हें यथावत् बताया गया। अब जिस प्रकार भीमसेनने राजा जरासंधका वध किया, वह प्रसंग सुनो।
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि जरासंधवधपर्वदल्लि जरासंधयुद्धोद्योग ऎन्नुव इप्पत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

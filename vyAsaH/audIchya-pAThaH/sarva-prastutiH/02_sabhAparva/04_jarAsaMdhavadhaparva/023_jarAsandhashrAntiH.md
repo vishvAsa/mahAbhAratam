@@ -20,6 +20,11 @@ title_full = "023 जरासंधका भीमसेनके साथ �
 
 जरासंधका भीमसेनके साथ युद्ध करनेका निश्चय, भीम और जरासंधका भयानक युद्ध तथा जरासंधकी थकावट
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जरासंधनु युद्धमाडलु भीमनन्नु आरिसिकॊळ्ळुवुदु (1-2). भीम-जरासंधर हदिनाल्कु दिनगळ युद्ध (3-19). कृष्णनु भीमसेननिगॆ सलहॆ नीडि हुरिदुंबिसुवुदु (20-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "023 जरासंधका भीमसेनके साथ �
 <details><summary>Ganguli</summary>
 
 Vaisampayana said,--'then that foremost of all speakers, Krishna of the Yadava race, addressing king Jarasandha who was resolved upon fighting, said,--'O king, with whom amongst us three dost thou desire to fight?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नंतर यदुनंदन अधोक्षजनु युद्धक्कॆ निर्धरिसिद वाग्मि राजनन्नु कुरितु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -75,6 +85,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Who amongst us shall prepare himself for battle (with thee)?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! नम्म ई मूवरल्लि यारॊंदिगॆ युद्धमाडलु बयसुत्तीयॆ? नम्मल्लि यारु निन्नॊंदिगॆ युद्धमाडलु अणियागबेकु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयाणां केन ते राजन् योद्‌धुमुत्सहते मनः।  
@@ -107,6 +122,11 @@ _श्रीकृष्णने पूछा—_ राजन्! हम त�
 Thus addressed, the ruler of Magadha, king Jarasandha of great splendour, expressed his desire for fighting with Bhima.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कृष्णनु ई रीति हेळलु मागध महाद्युति जरासंधनु युद्धमाडलु भीमसेननन्नु आरिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स नृपतिर्युद्धं वव्रे महाद्युतिः।  
@@ -131,6 +151,11 @@ Thus addressed, the ruler of Magadha, king Jarasandha of great splendour, expres
 <details><summary>Ganguli</summary>
 
 The priest then, bringing with him the yellow pigment obtained from the cow and garlands of flowers and other auspicious articles, as also various excellent medicines for restoring lost consciousness and alleviating pain, approached Jarasandha, panting for battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जरासंधन बळियल्लि अवन पुरोहितरु वेदनॆयन्नु होगलाडिसुव, पुनःश्चेतनगॊळिसुव श्रेष्ठ गिडमूलिकॆगळन्नु हिडिदु निंतरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -162,6 +187,11 @@ The priest then, bringing with him the yellow pigment obtained from the cow and 
 <details><summary>Ganguli</summary>
 
 The king Jarasandha, on whose behalf propitiatory ceremonies with benedictions were performed by a renowned Brahmana, remembering the duty of a Kshatriya dressed himself for battle. Taking off his crown and binding his hair properly, Jarasandha stood up like an ocean bursting its continents. Then the monarch possessed of terrible prowess, addressing Bhima. said, 'I will fight with thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विद्वान् ब्राह्मणरु यशस्सिगागि आशिर्वचनगळन्नु नीडलु, समनर्ह क्षत्रधर्म पालक जरासंधनु तन्न किरीटवन्नु कॆळगिट्टु, तलॆगूदलन्नु बाचि, अलॆगळॊंदिगॆ मेलेरुव समुद्रदंतॆ मेलॆद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -214,6 +244,11 @@ The king Jarasandha, on whose behalf propitiatory ceremonies with benedictions w
 It is better to be vanquished by a superior person.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ मतिवंत राजनु भीमपराक्रमि भीमनल्लि हेळिदनु: “भीम! नानु निन्नॊंदिगॆ युद्ध माडुत्तेनॆ. एकॆंदरॆ तनगिंथ श्रेष्ठनादवनिंद सोलुवुदु ऒळ्ळॆयदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवाच मतिमान् राजा भीमं भीमपराक्रमः।  
@@ -244,6 +279,11 @@ It is better to be vanquished by a superior person.'
 And saying this, Jarasandha, that represser of all foes endued, rushed with great energy at Bhimasena like the Asura Vala or old who rushed at the chief of the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि अरिंदम महातेजस्वि जरासंधनु हिंदॆ असुर बलियु शक्रनन्नु हेगो हागॆ भीमसेनन मेलॆ ऎरगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा जरासंधो भीमसेनमरिंदमः ।  
@@ -269,6 +309,11 @@ And saying this, Jarasandha, that represser of all foes endued, rushed with grea
 And the mighty Bhimasena, on whose behalf the gods had been invoked by Krishna, that cousin of his, having consulted with advanced towards Jarasandha, impelled by the desire of fight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग बलशालि भीमसेननु कृष्णनिंद सलहॆ पडॆदु अवनिंद हरसल्पट्टु जरासंधनॊडनॆ युद्धमाडलु मुंदादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सम्मन्त्र्य कृष्णेन कृतस्वस्त्ययनो बली।  
@@ -292,6 +337,11 @@ And the mighty Bhimasena, on whose behalf the gods had been invoked by Krishna, 
 <details><summary>Ganguli</summary>
 
 Then those tigers among men, those heroes of great prowess, with their bare arms as their only weapons, cheerfully engaged themselves in the encounter, each desirous of vanquishing the other. And seizing each other's arms and twining each other's legs, (at times) they slapped their arm-pits, causing the enclosure to tremble at the sound. And frequently seizing each other's necks with their hands and dragging and pushing it with violence, and each pressing every limb of his body against every limb of the other, they continued, O exalted one, to slap their arm-pits (at time). And sometimes stretching their arms and sometimes drawing them close, and now raising them up and now dropping them down, they began to seize each other. And striking neck against neck and forehead against forehead, they caused fiery sparks to come out like flashes of lightning.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ इब्बरु वीर नरशार्दूलरु बाहुगळन्ने शस्त्रगळन्नागिसि परमसंहृष्टरागि अन्योन्यरन्नु सोलिसुव उद्देशदिंद परस्परर मेलॆरगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -646,6 +696,11 @@ The citizens consisting of thousands, of Brahmanas, Kshatriyas and Vaisyas and S
 And the crowd became so great that it was one solid mass of humanity with no space between body and body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर भुजगळ हॊडॆतदिंद, निग्रह प्रग्रहगळ शब्धवु मिंचु बडिद पर्वतगळ गर्जनॆयंतॆ केळिबंदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोरथ भुजाघातान्निग्रहप्रग्रहात् तथा ।  
@@ -678,6 +733,11 @@ And the crowd became so great that it was one solid mass of humanity with no spa
 The sound the wrestlers made by the slapping of their arms, the seizing of each other's necks for bringing each other down, and the grasping of each other's legs for dashing each other to the ground, became so loud that it resembled the roar of thunder or of falling cliffs. Both of them were foremost of mighty men, and both took great delight in such encounter. Desirous of vanquishing the other, each was on the alert for taking advantage of the slightest lapse of the other.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बरू परमसंहृष्टरागिद्दरु. इब्बरू बलदल्लि अतिबलरागिद्दरु मत्तु परस्पररन्नु बीळिसुव उद्देशदिंद अन्योन्यरल्लिरुव न्यूनतॆगळन्नु हुडुकुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभौ परमसंहृष्टौ बलेन बलिनां वरौ।  
@@ -697,6 +757,11 @@ The sound the wrestlers made by the slapping of their arms, the seizing of each 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! वृत्र मत्तु वासवर युद्धदंतिद्द ई बलिगळ नडुविन युद्धवु बहळष्टु प्रेक्षकरन्नु हिंजरियुवंतॆ माडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -727,6 +792,11 @@ The sound the wrestlers made by the slapping of their arms, the seizing of each 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रकर्षण आकर्षणगळिंद मत्तु बिगि हिडिद मुष्टिगळिंद अन्योन्यरन्नु ऎळॆदाडि कालुगळन्नु मेलॆत्ति बडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -763,6 +833,11 @@ The sound the wrestlers made by the slapping of their arms, the seizing of each 
 And, O monarch, the mighty Bhima and Jarasandha fought terribly on in those lists, driving the crowd at times by the motions of their hands like Vritra and Vasava of old. Thus two heroes, dragging each other forward and pressing each other backward and with sudden jerks throwing each other face downward and sideways, mangled each other dreadfully.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर दॊड्ड ध्वनियिंद परस्पररन्नु हीयाळिसुत्ता कल्लिन मेलॆ कल्लिन प्रहारवागुत्तिदॆयो ऎन्नुवंतॆ इब्बरू परस्पररन्नु गुद्दिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शब्देन महता भर्त्सयन्तौ परस्परम्।  
@@ -786,6 +861,11 @@ And, O monarch, the mighty Bhima and Jarasandha fought terribly on in those list
 <details><summary>Ganguli</summary>
 
 And at times they struck each other with their knee-joints. And addressing each other loudly in stinging speeches, they struck each other with clenched fists, the blows descending like a mass of stone upon each other. With broad shoulders and long arms and both well-skilled in wrestling encounters, they struck each other with those long arms of theirs that were like maces of iron.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशाल ऎदॆय, नीळबाहुगळ, इब्बरु युद्धकुशलरू कब्बिणद परिघगळंतिरुव बाहुगळिंद शरीरदमेलॆ हॊडॆतगळ मळॆसुरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -824,6 +904,11 @@ And at times they struck each other with their knee-joints. And addressing each 
 That encounter of the heroes commenced on the first (lunar) day of the month of Kartic (October) and the illustrious heroes fought on without intermission and food, day and night, till the thirteenth lunar day.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कार्तीक मासद प्रथम दिन प्रारंभवाद आ स्पर्धॆयु दिन-रात्रिगळॆन्नदे अनवरतवागि अविश्रांतवागि नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्तिकस्य तु मासस्य प्रवृत्तं प्रथमेऽहनि।  
@@ -852,6 +937,11 @@ That encounter of the heroes commenced on the first (lunar) day of the month of 
 <details><summary>Ganguli</summary>
 
 It was on the night of the fourteenth of the lunar fortnight that the monarch of Magadha desisted from fatigue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हदिमूरनॆय दिनवू इब्बरु महात्मरू युद्धदल्लि तॊडगिद्दरु. आदरॆ, हदिनाल्कनॆय रात्रि, मागधनु आयासगॊंडु हिंदॆ सरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -884,6 +974,11 @@ It was on the night of the fourteenth of the lunar fortnight that the monarch of
 And O king, Janardana beholding the monarch tired, addressed Bhima of terrible deeds, and as if to stimulate him said,--'O son of Kunti, a foe that is fatigued cannot be pressed for if pressed at such a time he may even die.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! राजनु आयासगॊंडिद्दुदन्नु नोडिद जनार्दननु भीमकर्मिणि भीमनन्नु संबोधिसुत्तिद्दानो ऎन्नुवंतॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं राजानं तथा क्लान्तं दृष्ट्वा राजञ्जनार्दनः।  
@@ -914,6 +1009,11 @@ And O king, Janardana beholding the monarch tired, addressed Bhima of terrible d
 Therefore, O son of Kunti, this king should not be oppressed by thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कौंतेय! आयासगॊंड शत्रुवन्नु रणदल्लि अप्पळिसबारदु. हागॆ अप्पळिसिदरॆ अवनु संपूर्णवागि जीव तॊरॆयबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्लान्तः शत्रुर्न कौन्तेय लभ्यः पीडयितुं रणे।  
@@ -937,6 +1037,11 @@ Therefore, O son of Kunti, this king should not be oppressed by thee.
 <details><summary>Ganguli</summary>
 
 On the other hand, O bull of the Bharata race, fight with him With thy arms, putting forth as much strength only as thy antagonist hath now left!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! आदुदरिंद नराधिपनन्नु पीडिसबेड. भरतर्षभ! मॊदलिनंतॆ ऒंदे समनॆ बाहुगळिंदले युद्धमाडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -969,6 +1074,11 @@ On the other hand, O bull of the Bharata race, fight with him With thy arms, put
 Then that slayer of hostile heroes, the son of Pandu, thus addressed by Krishna, understood the plight of Jarasandha and forthwith resolved upon taking his life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णनु ई रीति हेळलु परवीरह पांडवनु जरासंधन रंध्रवन्नु तिळिदु अवनन्नु वधिसुव मनस्सुमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स कृष्णेन पाण्डवः परवीरहा।  
@@ -999,6 +1109,11 @@ Then that slayer of hostile heroes, the son of Pandu, thus addressed by Krishna,
 And that foremost of all men endued with strength, that prince of the Kuru race, desirous of vanquishing the hitherto unvanquished Jarasandha, mustered all his strength and courage."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जयिसलाध्य जरासंधनन्नु बलिगळ मुख्य वृकोदर कुरुनंदननु गट्टियागि हिडिदुकॊंडनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तमजितं जेतुं जरासंधं वृकोदरः।  
@@ -1008,6 +1123,11 @@ And that foremost of all men endued with strength, that prince of the Kuru race,
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर कुरुकुलको आनन्दित करनेवाले बलवानोंमें श्रेष्ठ वृकोदरने उस अपराजित शत्रु जरासंधको जीतनेके लिये भारी क्रोध धारण किया॥३५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि जरासंधवधपर्वदल्लि जरासंधन सोलु ऎन्नुव इप्पत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

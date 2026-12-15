@@ -20,6 +20,11 @@ title_full = "191 धृष्टद्युम्नका गुप्तर�
 
 धृष्टद्युम्नका गुप्तरूपसे वहाँका सब हाल देखकर राजा द्रुपदके पास आना तथा द्रौपदीके विषयमें द्रुपदका प्रश्न
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धृष्टद्युम्ननु हिंबालिसि कुंबारन मनॆगॆ बंदु अडगि कुळितु नडॆदुदॆल्लवन्नू नोडिदुदु (1-2). पांडवरु ऊटमाडिदुदन्नु, मलगिकॊंडिदुदन्नु नोडिद धृष्टद्युम्ननु तंदॆगॆ वरदिमाडलु हॊरटुहोदुदु (3-13). द्रौपदियन्नु गॆद्दवनु अर्जुनने ऎंदु द्रुपदनु मगनन्नु प्रश्निसुवुदु (14-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "191 धृष्टद्युम्नका गुप्तर�
 (Swayamvara Parva continued)
 
 "Vaisampayana said, 'When the Kuru princes (Bhima and Arjuna) were wending towards the abode of the potter, Dhrishtadyumna, the Panchala prince followed them. And sending away all his attendants, he concealed himself in some part of the potter's house, unknown to the Pandavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कुंबारन मनॆगॆ होगुवाग कुरुनंदनरन्नु पांचाल्य धृष्टद्युम्ननु हिंबालिसिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु तन्न जनरन्नु अडगि कुळितुकॊळ्ळुवंतॆ माडि स्वयं आ कुंबारन मनॆय हत्तिरदल्लि यारिगू काणदंतॆ अडगि कुळितनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -97,6 +112,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Then Bhima, that grinder of all foes, and Jishnu, and the illustrious twins, on returning from their eleemosynary round in the evening, cheerfully gave everything unto Yudhishthira.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सायंकाल रिपुप्रमथि भीम, जिष्णु मत्तु महानुभाव अवळिगळु अवर भिक्षवन्नु मुगिसि संतोषदिंद तमगॆ दॊरॆतिद्दुदॆल्लवन्नू युधिष्ठिरनिगॆ कॊट्टरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -132,6 +152,11 @@ Then Bhima, that grinder of all foes, and Jishnu, and the illustrious twins, on 
 <details><summary>Ganguli</summary>
 
 Then the kind-hearted Kunti addressing the daughter of Drupada said, 'O amiable one, take thou first a portion from this and devote it to the gods and give it away to Brahmanas, and feed those that desire to eat and give unto those who have become our guests. Divide the rest into two halves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग सिहिमातुगळन्नाडुव कुंतियु दृपदात्मजॆयन्नु उद्देशिसि हेळिदळु: “भद्रे! इदन्नु मॊदलु नीनु तॆगॆदुको; देवरिगॆ, मत्तु विप्ररिगॆ भिक्षवन्नु कॊडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -171,6 +196,11 @@ Then the kind-hearted Kunti addressing the daughter of Drupada said, 'O amiable 
 <details><summary>Ganguli</summary>
 
 Give one of these unto Bhima, O amiable one, for this strong youth of fair complexion--equal unto a king of elephants--this hero always eateth much. And divide the other half into six parts, four for these youths, one for myself, and one for thee.' Then the princess hearing those instructive words of her mother-in-law cheerfully did all that she had been directed to do. And those heroes then all ate of the food prepared by Krishna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लि सुत्तमुत्त इरुव मनुष्यरल्लि अन्न बेकॆन्नुववरिगॆ स्वल्प कॊडु; अदरल्लि उळिदिरुवुदन्नु ऎरडु भागगळागि माडु - अर्ध भाग आ नाल्वरिगॆ, ननगॆ मत्तु निनगॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -213,6 +243,11 @@ Give one of these unto Bhima, O amiable one, for this strong youth of fair compl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भद्रे! इन्नॊंदु अर्धवन्नु मत्तर्षभतुल्यरूपि, श्याम युवक लोहदंत देहवन्नु हॊंदिरुव भीमनिगॆ कॊडु, याकॆंदरॆ ई वीरनु यावागलू हॆच्चु तिन्नुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्धं तु भीमाय च देहि भद्रे  
@@ -246,6 +281,11 @@ Give one of these unto Bhima, O amiable one, for this strong youth of fair compl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ राजपुत्रियु संतोषदिंदले साध्विय आ मातुगळन्नु स्वल्पवू शंकिसदे हेळिद हागॆये माडिदळु. मत्तु सर्वरू अन्नवन्नु ऊटमाडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +325,11 @@ Give one of these unto Bhima, O amiable one, for this strong youth of fair compl
 <details><summary>Ganguli</summary>
 
 Then Sahadeva, the son of Madri, endued with great activity, spread on the ground a bed of kusa grass. Then those heroes, each spreading thereon his deer-skin, laid themselves down to sleep.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर माद्रीसुत सहदेवनु भूमियमेलॆ कुशद हासिगॆयन्नु हासिदनु. प्रतियॊब्बरू तम्म तम्म जिनवन्नु हासिकॊंडु, ऎल्ला वीररू नॆलद मेलॆ मलगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -329,6 +374,13 @@ Then Sahadeva, the son of Madri, endued with great activity, spread on the groun
 <details><summary>Ganguli</summary>
 
 And those foremost of the Kuru princes lay down with heads towards the south. And Kunti laid herself down along the line of their heads, and Krishna along that of their feet. And Krishna though she lay with the sons of Pandu on that bed of kusa grass along the line of their feet as if she were their nether pillow, grieved not in her heart nor thought disrespectfully of those bulls amongst the Kurus.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अगस्त्यमुनियु हरसिद दिक्किनल्लि आ कुरुसत्तमरु तम्म शिरवन्नु इट्टिद्दरु, अवर तलॆगळ पक्कदल्लि कुंतियु मलगिद्दळु, मत्तु कृष्णॆयु अवर कालुगळ पक्कदल्लि मलगिदळु.
+
+ई रीति कुशवन्ने कालुदिंबन्नागि माडि अवळु पांडुपुत्रर सह भूमियमेलॆ मलगिदळु; अवळल्लि स्वल्पवू दुःखविरलिल्ल मत्तु कुरुपुंगवर कुरितु यावरीतियू असह्यवू अन्निसलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -390,6 +442,11 @@ And those foremost of the Kuru princes lay down with heads towards the south. An
 Then those heroes began to converse with one another. And the conversations of those princes, each worthy to lead an army, was exceedingly interesting they being upon celestial cars and weapons and elephants, and swords and arrows, and battle-axes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ शूररु युद्द, दिव्यास्त्रगळु, रथगळु, आनॆगळु, खड्गगळु, गदॆगळु मत्तु परशुगळ संबंदिसिद विचित्र कथॆगळन्नु कट्टलु प्रारंभिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तत्र शूराः कथयाम्बभूवुः  
@@ -433,6 +490,11 @@ Then those heroes began to converse with one another. And the conversations of t
 And the son of the Panchala king listened (from his place of concealment) unto all they said. And all those who were with him beheld Krishna in that state.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांचालराज सुतनु अवरु ऒब्बरिगॊब्बरु हेळिकॊळ्ळुत्तिरुव कथॆगळन्नु केळिदनु; मत्तु अवरॆल्लरू मत्तु कृष्णॆयू निषण्णळागि अल्लि हेगॆ मलगिकॊंदिद्दारॆ ऎन्नुवुदन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां कथास्ताः परिकीर्त्यमानाः  
@@ -473,6 +535,11 @@ And the son of the Panchala king listened (from his place of concealment) unto a
 "When morning came, the prince Dhristadyumna set out from his place of concealment with great haste in order to report to Drupada in detail all that had happened at the potter's abode and all that he had heard those heroes speak amongst themselves during the night.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजपुत्र दृष्टद्युम्ननु रात्रियल्लि नडॆदुदॆल्लवन्नू राज द्रुपदनिगॆ हेळबेकॆंदु अल्लिंद त्वरितवागि हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नो राजपुत्रस्तु सर्वं  
@@ -500,6 +567,11 @@ And the son of the Panchala king listened (from his place of concealment) unto a
 <details><summary>Ganguli</summary>
 
 The king of Panchala had been sad because he knew not the Pandavas as those who had taken away his daughter. And the illustrious monarch asked Dhristadyumna on his return, 'Oh, where hath Krishna gone? Who hath taken her away?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म पांचालराजनु पांडवरन्नु काणदे विषण्णनागि दृष्टद्युम्ननन्नु केळिदनु: “अवळु ऎल्लिगॆ होदळु? कृष्णॆयन्नु यारु तॆगॆदुकॊंडु होदरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -536,6 +608,11 @@ The king of Panchala had been sad because he knew not the Pandavas as those who 
 Hath any Sudra or anybody of mean descent, or hath a tribute-paying Vaisya by taking my daughter away, placed his dirty foot on my head?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीन जन शूद्ररवळागिद्दाळा? अथवा ननगॆ तॆरिगॆयन्नु कॊडुव वैश्यरवळागिद्दाळा? नन्न तलॆय मेलॆ यारादरू कालिट्टहागायिते? अथवा श्मशानदल्लि मालॆ बिद्दहागॆ आयिते?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिन्न शूद्रेण न हीनजेन  
@@ -564,6 +641,11 @@ Hath any Sudra or anybody of mean descent, or hath a tribute-paying Vaisya by ta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा सवर्ण प्रवर मनुष्यनो? अथवा अकस्मात् उद्रिक्तवर्णदवरु यारादरो? अथवा यारादरू कृष्णॆयन्नु कॆडिसि नन्न तलॆय मेलॆ तम्म ऎड कालन्नु इत्तिद्दारॆयो, पुत्र?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -597,6 +679,11 @@ Hath any Sudra or anybody of mean descent, or hath a tribute-paying Vaisya by ta
 <details><summary>Ganguli</summary>
 
 O son, hath that wreath of flowers been thrown away on a grave-yard?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा नरर्षभ पार्थन जॊतॆगूडिदळु ऎंदु निश्चिंतॆयिंद इरबहुदे? याव महानुभावनिंद नन्न मगळु इंदु गॆल्लल्पट्टिद्दाळॆ ऎंब निजवन्नु हेळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -633,6 +720,11 @@ O son, hath that wreath of flowers been thrown away on a grave-yard?
 Hath any Kshatriya of high birth, or any one of the superior order (Brahmana) obtained my daughter? Hath any one of mean descent, by having won Krishna, placed his left foot on my head? I would not, O son, grieve but feel greatly happy, if my daughter hath been united with Partha that foremost of men! O thou exalted one, tell me truly who hath won my daughter today? O, are the sons of that foremost of Kurus, Vichitravirya's son alive? Was it Partha (Arjuna) that took up the bow and shot the mark?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विचित्रवीर्य कुरुप्रवीरन पुत्ररु जीवंतविद्दारॆ मत्तु किरिय पार्थनु इंदु धनुवन्नु हिडिदु लक्ष्यवन्नु हॊडॆयलु साद्यविदॆये?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विचित्रवीर्यस्य सुतस्य कच्चित्  
@@ -644,6 +736,11 @@ Hath any Kshatriya of high birth, or any one of the superior order (Brahmana) ob
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘क्या कुरुकुलके श्रेष्ठ वीर विचित्रवीर्यकुमार पाण्डुके शूरवीर पुत्र अभी जीवित हैं? क्या आज कुन्तीके सबसे छोटे पुत्र अर्जुनने ही उस धनुषको उठाया और लक्ष्यको मार गिराया था?’॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि स्वयंवरपर्वदल्लि धृष्टध्युम्नप्रत्यागमनदल्लि नूराऎंभत्त्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

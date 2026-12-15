@@ -26,6 +26,16 @@ title_full = "129 कृपाचार्य, द्रोण और अश्�
 
 कृपाचार्य, द्रोण और अश्वत्थामाकी उत्पत्ति तथा द्रोणको परशुरामजीसे अस्त्र-शस्त्रकी प्राप्तिकी कथा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अप्सरॆ घृताचियन्नु नोडि ऋषि भरद्वाजन रेतस्खलनवादु, स्खलित रेतवन्नु द्रोणदल्लिरिसलु अदरिंद द्रोणन जनन (1-8). भरद्वाजन सख पृषतन मग द्रुपदनु द्रोणनॊंदिगॆ आट-पाठगळन्नाडिदुदु (9-10). द्रुपदनु राजनादुदु, द्रोणनु कृपियन्नु विवाहवादुदु (11-12). द्रोण-कृपियरल्लि अश्वत्थामन जनन (13-15). भार्गव परशुरामनिंद द्रोणनु दिव्यास्त्रगळन्नु पडॆदुदु (16-23).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गौतमि शरद्वतनन्नु इंद्रन आदेशदंतॆ देवकन्यॆ जालपदियु मोहिसुवुदु (1-10). स्खलित रेतवन्नु दर्बॆगळ मेलॆ इडलु अदरिंद अवळि मक्कळ जनन (11-13). बेटॆयाडलु बंदिद्द शंतनुवु अवरिगॆ कृप-कृपियरॆंदु हॆसरित्तु साकिदुदु (14-18). शरद्वतनु बंदु कृपनिगॆ धनुर्विद्यॆयन्नु कलिसिदुदु, कृपनु कौरव-पांडवर गुरुवादुदु (19-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +50,11 @@ title_full = "129 कृपाचार्य, द्रोण और अश्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “महाब्राह्मण! कृपनु शरस्तंभगळिंद हेगॆ जनिसिदनु मत्तु अवनु हेगॆ अस्त्रगळन्नु हॊंदिदनु ऎंदु हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -72,6 +87,13 @@ _जनमेजयने पूछा—_ ब्रह्मन्! कृप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महर्षि गौतमनिगॆ शरद्वत ऎन्नुव हॆसरिन मगनिद्दनु. महाराज! आ मगनु शरगळन्नु पडॆदे हुट्टिद्दनु.
+
+आ परंतपनिगॆ धनुर्वेददल्लि ऎष्टु बुद्धियित्तो अष्टु बुद्धि वेदाध्ययनदल्लि इरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -109,6 +131,11 @@ _वैशम्पायनजीने कहा—_ महाराज! म�
 (Sambhava Parva continued)
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मवादिगळु हेगॆ तपस्सिनिंद परिश्रमिसि वेदगळन्नु पडॆयुत्तारो हागॆ अवनू कूड तपस्सिनिंदले सर्व अस्त्रगळन्नू पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधिजग्मुर्यथा वेदांस्तपसा ब्रह्मचारिणः ।  
@@ -128,6 +155,11 @@ _वैशम्पायनजीने कहा—_ महाराज! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ गौतमन विपुल तपस्सु मत्तु धनुर्वेद पांडित्यवु देवराजनन्नु साकष्टु काडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -152,6 +184,11 @@ _वैशम्पायनजीने कहा—_ महाराज! म�
 <details><summary>Ganguli (vv. 6–7)</summary>
 
 "Janamejaya said, 'O Brahmana, it behoveth thee to relate to me everything about the birth of Kripa.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव! आग सुरेश्वरनु जालपदी ऎंब देवकन्यॆयन्नु करॆदु “अवन तपस्सिगॆ विघ्नवन्नुंटुमाडु!””ऎंदु कळुहिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -186,6 +223,11 @@ _वैशम्पायनजीने कहा—_ महाराज! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ बालॆयु शरद्वतन रमणीय आश्रमपदवन्नु सेरि, धनुर्बाणधर गौतमनल्लि आसॆहुट्टिसलु प्रयत्निसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा हि गत्वाऽऽश्रमं तस्य रमणीयं शरद्वतः।  
@@ -216,6 +258,11 @@ _वैशम्पायनजीने कहा—_ महाराज! म�
 How did he spring from a clump of heath?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वनदल्लि ऒंदे ऒंदु वस्त्रवन्नु उट्टु लोकदल्लिये अप्रतिम निलुवन्नु हॊंदिद्द अप्सरॆयन्नु गौतमनु तॆरॆद कण्णुगळिंद नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामेकवसनां दृष्ट्‌वा गौतमोऽप्सरसं वने।  
@@ -235,6 +282,11 @@ How did he spring from a clump of heath?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धनुस्सु मत्तु बाणगळु अवन कैगळिंद नॆलक्कॆ बिद्दवु मत्तु अवळन्नु नोडि अवन शरीरदल्लि कंपनवुंटायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +311,11 @@ How did he spring from a clump of heath?
 <details><summary>Ganguli (vv. 10–13)</summary>
 
 Whence also did he obtain his weapons?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरू अवन ज्ञान ऎष्टु मेल्मट्टद्दित्तु मत्तु तपस्सु ऎष्टित्तॆंदरॆ आ महाप्राज्ञनु परम धैर्यदिंद तन्नन्नु ताने गट्टियागिरिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -286,6 +343,11 @@ Whence also did he obtain his weapons?'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदरू राजन्! अवनल्लि ऒम्मिंदॊम्मले विकारवुंटागि अवनिगॆ तिळियदॆये अवन रेतवु हॊरबिद्दितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तस्य सहसा राजन् विकारः समदृश्यत।  
@@ -307,6 +369,11 @@ Whence also did he obtain his weapons?'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ मुनियु आ आश्रमवन्नू अप्सरॆयन्नू बिट्टु हॊरटुहोदनु. अवन रेतवु दर्बॆगळ मेलॆ बिद्दितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +406,15 @@ Whence also did he obtain his weapons?'
 <details><summary>Ganguli (vv. 14–17)</summary>
 
 "Vaisampayana said, 'O king, the great sage Gautama had a son named Saradwat. This Saradwat was born with arrows (in hand). O oppressor of foes, the son of Gautama exhibited great aptitude for the study of the science of weapons, but none for the other sciences. Saradwat acquired all his weapons by those austerities by which Brahmanas in student life acquire the knowledge of Vedas. Gautama (the son of Gotama) by his aptitude for the science of weapons and by his austerities made Indra himself greatly afraid of him. Then, O thou of Kuru's race, the chief of the gods summoned a celestial damsel named Janapadi and sent her unto Gautama, saying, 'Do thy best to disturb the austerities of Gautama.' Repairing unto the charming asylum of Saradwat, the damsel began to tempt the ascetic equipped with bow and arrows. Beholding that Apsara, of figure unrivalled on earth for beauty, alone in those woods and clad in a single piece of cloth, Saradwat's eyes expanded with delight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दर्बॆगळ मेलॆ बिद्द तक्षणवे अदु ऎरडागि ऒडॆयितु मत्तु अवुगळिंद गौतम शरद्वतनिगॆ इब्बरु अवळि मक्कळु जनिसिदरु.
+
+राज शंतनुवु बेटॆयाडलु अल्लिगॆ होगिद्दाग अवन ओर्व सेनाचरनु अरण्यदल्लि ई अवळि मक्कळन्नु नोडिदनु.
+
+अवर पक्कदल्लि धनुर्बाणगळन्नु मत्तु कृष्णाजिनगळन्नु नोडि अवरु धनुर्वेदांतग ओर्व ब्राह्मणन मक्कळिरबेकॆंदु योचिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -384,6 +460,11 @@ Whence also did he obtain his weapons?'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु बाणगळॊंदिगॆ आ अवळि मक्कळन्नु राजनिगॆ तोरिसिदनु. कृपयान्वित राजनु आ अवळि मक्कळन्नु “इवरु नन्न पुत्ररु. मनॆगॆ कॊंडॊय्युत्तेनॆ” ऎंदु तन्नदागि स्वीकरिसिदनु. अवरिगॆ संस्कारगळन्नॆल्ल नॆरवेरिसि बॆळॆसिदनु. गौतमनु धनुर्वेद पारंगतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः संवर्धयामास संस्कारैश्चाप्ययोजयत् ।  
@@ -416,6 +497,11 @@ Whence also did he obtain his weapons?'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महीपति! “ई बालकरीर्वरन्नू नानु कृपॆयिंद बॆळॆसिद्देनॆ आदुदरिंद अवर हॆसरू अदे आगलि!” ऎंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -454,6 +540,11 @@ Whence also did he obtain his weapons?'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न तपोबलदिंद गौतमनु अवरु ऎल्लिद्दारॆंदु तिळिदुकॊंडु अल्लिगॆ बंदु राजनिगॆ अवर गोत्र मॊदलाद ऎल्लवन्नू तिळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आगत्य तस्मै गोत्रादि सर्वमाख्यातवांस्तदा।  
@@ -490,6 +581,11 @@ Whence also did he obtain his weapons?'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु कृपनिगॆ चतुर्विध धनुर्वेद मत्तु विविध अस्त्रगळ कुरितु ऎल्लवन्नू मत्तु अदर गुट्टुगळॆल्लवन्नू हेळिकॊट्टनु. स्वल्पवे समयदल्लि अवनु परमाचार्यनॆनिसिकॊंडनु. ऎल्ल महारथिगळू-धृतराष्ट्रन मक्कळु, पांडवरु, महाबलशालि वृष्णिगळु मत्तु अन्य नाना देशगळिंद बंदवरॆल्लरू धनुर्वेदवन्नु अवनिंदले कलितुकॊंडरु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -542,6 +638,11 @@ Whence also did he obtain his weapons?'
 <details><summary>Ganguli (vv. 24–31)</summary>
 
 At the sight of the damsel, his bow and arrows slipped from his hand and his frame shook all over with emotion; but possessed of ascetic fortitude and strength of soul, the sage mustered sufficient patience to bear up against the temptation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “मॊम्मक्कळल्लि विशेषतॆ मत्तु विनयतॆयन्नु बयसिद भीष्मनु वीर्यवंत प्रसिद्ध अस्त्रज्ञर कुरितु विचारिसिदनु. याकॆंदरॆ अल्प ज्ञान, हिरितन मत्तु अस्त्रकोविदरिंद अथवा अल्प देवसत्ववुळ्ळवरिंद महाबलशालि कुरुगळन्नु विधेयरन्नागि माडलागुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -725,6 +826,11 @@ The suddenness, however, of his mental agitation, caused an unconscious emission
 Leaving his bow and arrows and deer-skin behind, he went away, flying from the Apsara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ हविर्धानदल्लि स्नान माडुत्तिद्द महर्षि ऋषि भरद्वाजनु साक्षात् अप्सरॆ घृताचियन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गङ्गाद्वारं प्रति महान् बभूव भगवानृषिः।  
@@ -774,6 +880,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆले गाळियु अवळ वस्त्रवन्नु हारिसिकॊंडु होयितु. अदन्नु नोडिद ऋषिय रेतस्खलनवायितु मत्तु अवनु अदन्नु ऒंदु द्रोणदल्लि इरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र संसक्तमनसो भरद्वाजस्य धीमतः।  
@@ -804,6 +915,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ कलशदल्लिये अवनिगॆ द्रोण ऎंब धीमंत मगनु जनिसिदनु मत्तु अवनु ऎल्ल वेद वेदांगगळन्नू कलितुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समभवद् द्रोणः कलशे तस्य धीमतः।  
@@ -828,6 +944,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मभृतरल्लि श्रेष्ठ प्रतापि भरद्वाजनु महाभाग अग्निवेश्यनिगॆ आग्नेयास्त्रवन्नु नीडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -865,6 +986,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! अग्निष्टुज्जात आ मुनियु महास्त्र आग्नेयवन्नु भरद्वाजन मगनिगॆ नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्नेस्तु जातः स मुनिस्ततो भरतसत्तम।  
@@ -884,6 +1010,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरद्वाजनिगॆ पृषत ऎंब हॆसरिन राजनु सखनागिद्दनु. अवनिगॆ द्रुपद ऎंब हॆसरिन मगनिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -911,6 +1042,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ क्षत्रियर्षभ पार्षतनु नित्यवू अवन आश्रमक्कॆ होगि द्रोणनॊंदिगॆ आट-अध्ययनगळन्नु माडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स नित्यमाश्रमं गत्वा द्रोणेन सह पार्थिवः।  
@@ -930,6 +1066,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पृषतन अवसानद नंतर नरेश्वर महाबाहु द्रुपदनु उत्तर पांचालद राजनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -957,6 +1098,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भगवान् भरद्वाजनू स्वर्गवासियादनु. तन्न तंदॆय हेळिकॆयंतॆ मत्तु महायशस्वी पुत्रनन्नु पडॆयलोसुग द्रोणनु शारद्वती कृपियन्नु पत्नियन्नागि स्वीकरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भरद्वाजोऽपि भगवानारुरोह दिवं तदा।  
@@ -978,6 +1124,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सततवू धर्म मत्तु दमदल्लि निरतळागिद्द अग्निहोत्रि गौतमियु अश्वत्थाम ऎंब हॆसरिन पुत्रनन्नु पडॆदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1006,6 +1157,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हुट्टिदाक्षणवे उच्छैश्रव कुदुरॆयंतॆ रोदिसिदनु. इदन्नु केळिद अंतरिक्षदिंद अंतर्हित भूतवॊंदु हेळितु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलभद् गौतमी पुत्रमश्वत्थामानमेव च।  
@@ -1031,6 +1187,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! ग�
 <details><summary>Ganguli</summary>
 
 His vital fluid, however, having fallen upon a clump of heath, was divided into two parts, whence sprang two children that were twins.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“इवन अळुविन नादवु अश्वद नाददंतॆ ऎल्लकडॆयू पसरिसिद्दुदरिंद ई बालकन हॆसरु अश्वत्थाम ऎंदे आगलि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1070,6 +1231,11 @@ His vital fluid, however, having fallen upon a clump of heath, was divided into 
 <details><summary>Ganguli (vv. 50–52)</summary>
 
 "And it happened that a soldier in attendance upon king Santanu while the monarch was out a-hunting in the woods, came upon the twins. And seeing the bow and arrows and deer-skin on the ground, he thought they might be the offspring of some Brahmana proficient in the science of arms. Deciding thus, he took up the children along with the bow and arrows, and showed what he had to the king. Beholding them the king was moved with pity, and saying, 'Let these become my children,' brought them to his palace. Then that first of men, Santanu, the son of Pratipa having brought Gautama's twins into his house, performed in respect of them the usual rites of religion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धीमंत भारद्वाजनु तन्न मगनिंद सुप्रीतनादनु मत्तु अल्लिये इद्दुकॊंडु धनुर्वेदपारंगतनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1199,6 +1365,11 @@ By his spiritual insight he learnt that his son and daughter were in the palace 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! महात्म परंतपस्वि जामदग्न्यनु तन्न ऎल्ल संपत्तन्नू ब्राह्मणरिगॆ कॊडुत्तिद्दानॆ ऎंदु अवनु केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवेद्य शिरसा भूमौ पादौ चैवाभ्यवादयत्।  
@@ -1232,6 +1403,11 @@ By his spiritual insight he learnt that his son and daughter were in the palace 
 <details><summary>Ganguli</summary>
 
 He thereupon went to the monarch and represented everything about his lineage.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वनक्कॆ हॊरटिद्द रामनिगॆ भारद्वाजनु हेळिदनु: “द्विजर्षभ! नानु द्रोण. संपत्तन्नु बयसि निन्नल्लिगॆ बंदिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1295,6 +1471,13 @@ He then taught Kripa the four branches of the science of arms, and various other
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रामनु हेळिदनु: “तपोधन! नन्नल्लिरुव हिरण्य मत्तु इतर संपत्तु ऎल्लवन्नू ब्राह्मणरिगॆ कॊट्टुबिट्टिद्देनॆ.
+
+इदे रीति सागरगळिंद सुत्तुवरॆयल्पट्ट ई नगरमालिनी देवि धरित्रि सर्ववन्नू कश्यपनिगॆ कॊट्टुबिट्टिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यं मम यच्चान्यद् वसु किंचिदिह स्थितम्।  
@@ -1316,6 +1499,11 @@ _परशुरामजी बोले—_ तपोधन! मेरे प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ईग नन्नल्लि ई शरीर, महा अस्त्रगळु, विविध शस्त्रगळु मात्र नन्नदागि उळिदुकॊंडिवॆ. द्रोण! इवुगळल्लि यावुदन्नु नीनु केळुत्तीयॆ, तक्षण केळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1378,6 +1566,11 @@ In a short time Kripa became an eminent professor of the science (of arms).
 And the hundred sons of Dhritarashtra, and the Pandavas along with the Yadavas, and the Vrishnis, and many other princes from various lands, began to receive lessons from him in that science.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु हेळिदनु: “भार्गव! निन्नल्लिरुव ऎल्ल अस्त्र शस्त्रगळन्नू अवुगळन्नु बळसुव रहस्यगळ जॊतॆ ऒंदन्नू बिडद हागॆ ननगॆ कॊडु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्राणि मे समग्राणि ससंहाराणि भार्गव।  
@@ -1397,6 +1590,11 @@ _द्रोणने कहा—_ भृगुनन्दन! आप मु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हागॆये आगलॆंदु भार्गवनु अवनिगॆ अवुगळन्नु बळसुव रहस्यगळ जॊतॆगॆ अस्त्रगळन्नु मत्तु संपूर्ण धनुर्वेदवन्नु इत्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1418,6 +1616,11 @@ _द्रोणने कहा—_ भृगुनन्दन! आप मु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवॆल्लवन्नू स्वीकरिसि कृतास्त्रनाद द्विजसत्तमनु सुप्रीतनागि तन्न प्रिय सख द्रुपदनल्लिगॆ होदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिगृह्य तु तत्सर्वं कृतास्त्रो द्विजसत्तमः।  
@@ -1427,6 +1630,16 @@ _द्रोणने कहा—_ भृगुनन्दन! आप मु�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वह सब ग्रहण करके द्विजश्रेष्ठ द्रोण अस्त्र-विद्याके पूरे पण्डित हो गये और अत्यन्त प्रसन्न हो अपने प्रिय सखा द्रुपदके पास गये॥६७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभवपर्वदल्लि द्रोणनिगॆ भार्गवनिंद अस्त्रप्राप्ति ऎन्नुव नूराइप्पत्तॊंदनॆय अध्यायवु.
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि कृपाचार्यजन्म ऎन्नुव नूराइप्पत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

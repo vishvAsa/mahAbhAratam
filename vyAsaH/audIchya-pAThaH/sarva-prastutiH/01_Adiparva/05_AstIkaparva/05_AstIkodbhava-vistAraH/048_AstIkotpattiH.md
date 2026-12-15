@@ -18,6 +18,11 @@ title_full = "048 वासुकि नागकी चिन्ता, बह�
 
 वासुकि नागकी चिन्ता, बहिनद्वारा उसका निवारण तथा आस्तीकका जन्म एवं विद्याध्ययन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अण्ण वासुकिगॆ जरत्कारुवु नडॆदुदन्नु वरदिमाडिदुदु (1-10). आस्तीकन जनन, विद्याभ्यास (11-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "048 वासुकि नागकी चिन्ता, बह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “तपोधन! पतियु हॊरटुहोद नंतर जरत्कारुवु तक्षणवे तन्न अण्णनल्लिगॆ होगि नडॆदुदॆल्लवन्नू वरदिमाडिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -65,6 +75,11 @@ _उग्रश्रवाजी कहते हैं—_ तपोधन �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई महदप्रिय मातुगळन्नु केळिद भुजगश्रेष्ठनु स्वयं दीनतरनागि दीनळागिद्द तंगिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स भुजगश्रेष्ठः श्रुत्वा सुमहदप्रियम्।  
@@ -90,6 +105,11 @@ _उग्रश्रवाजी कहते हैं—_ तपोधन �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“भद्रे! निन्नन्नु अवनिगॆ याव कारणक्कागि कॊट्टिद्दॆवॆंदु निनगॆ तिळिदिदॆ. नागगळ हितक्कोस्करवागि अवनिंद निन्नल्लि पुत्रनागबेकित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानासि भद्रे यत् कार्यं प्रदाने कारणं च यत्।  
@@ -109,6 +129,11 @@ _वासुकिने कहा—_ भद्रे! सर्पोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ वीर्यवंतनु सर्पसत्रदिंद नम्मन्नॆल्ल मोक्षगॊळिसुवनु ऎंदु हिंदॆ नानु सुररॊंदिगिद्दाग पितामहनु हेळिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -135,6 +160,13 @@ _वासुकिने कहा—_ भद्रे! सर्पोंक�
 <details><summary>Ganguli</summary>
 
 (Astika Parva continued)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुभगे! आ मुनिसत्तमनिंद नीनु गर्भवन्नु धरिसिद्दीया? निन्न ई मदुवॆयु निष्फलवागबारदु ऎन्नुवुदे नन्न इच्छॆ.
+
+ई विषयद कुरितु ई रीति निन्नन्नु प्रश्निसुवुदु निजवागियू सरियल्ल. आदरू विषयवु महत्तरवादुदरिंद निन्नल्लि ई रीति केळबेकागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -172,6 +204,11 @@ _वासुकिने कहा—_ भद्रे! सर्पोंक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न अतितपस्वि पतियु बेग सिट्टिगेळुत्तानॆ ऎन्नुवुदन्नु नानु तिळिदिद्देनॆ. आदुदरिंद अवन हिंदॆ होगलु आगुवुदिल्ल. अवनु ननगॆ शापवन्नू कॊडबल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्वार्यतां विदित्वा च भर्तुस्तेऽतितपस्विनः।  
@@ -191,6 +228,11 @@ _वासुकिने कहा—_ भद्रे! सर्पोंक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भद्रे! निन्न मत्तु निन्न पतिय नडुवॆ नडॆदुदॆल्लवन्नू हेळि नन्न हृदयदल्लि बहळ कालदिंद हुदुगिरुव घोर शूलवन्नु कित्तॊगॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -215,6 +257,11 @@ _वासुकिने कहा—_ भद्रे! सर्पोंक�
 <details><summary>Ganguli</summary>
 
 "Sauti said, 'O thou of ascetic wealth, soon after her lord had left her, Jaratkaru went to her brother.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई मातुगळन्नु केळिद जरत्कारुवु संतप्त पन्नगेश्वर वासुकियन्नु संतविसुत्ता उत्तरिसिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -252,6 +299,11 @@ _वासुकिने कहा—_ भद्रे! सर्पोंक�
 And she told him everything that had happened.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“मगुविन कुरितु नानु केळिदाग आ महातपस्वि महात्मनु नन्न उदरवन्नु तोरिसि, “अल्लि इदॆ!” ऎंदु हेळि हॊरटु होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृष्टो मयापत्यहेतोः स महात्मा महातपाः।  
@@ -286,6 +338,15 @@ _जरत्कारुने कहा—_ भाई! मैंने सं�
 And the prince of snakes, hearing the calamitous news, spake unto his miserable sister, himself more miserable still.'
 
 "And he said, 'Thou knowest, 'O amiable one, the purpose of thy bestowal, the reason thereof. If, from that union, for the welfare of the snakes, a son be born, then he, possessed of energy, will save us all from the snake-sacrifice. The Grandsire had said so, of old, in the midst of the gods. O fortunate one, hast thou conceived from thy union with that best of Rishis? My heart's desire is that my bestowal of thee on that wise one may not be fruitless. Truly, it is not proper for me to ask thee about this. But from the gravity of the interests I ask thee this. Knowing also the obstinacy of thy lord, ever engaged in severe penances, I shall not follow him, for he may curse me. Tell me in detail all that thy lord, O amiable one, hath done, and extract that terribly afflicting dart that lies implanted for a long time past in my heart.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तमाषॆयल्लियू अवनु हुसिमातन्नाडिद्दुदु नॆनपिल्ल. हागिद्दाग राजन्! ई महत्तर विषयद कुरितु अवनु एकॆ सुळ्ळाडुत्तानॆ?
+
+अवनु “भुजंगमे! निन्न कार्यद कुरितु संतापपडबेड. अग्नि-सूर्यर समान प्रभॆयन्नुळ्ळ पुत्रनोर्वनु निन्नल्लि जनिसुत्तानॆ” ऎंदनु.
+
+अण्ण! हीगॆ हेळि नन्न पतियु तपोवनक्कॆ हॊरटुहोदनु. आदुदरिंद निन्न मनस्सिनल्लिरुव परम दुःख वेदनॆयन्नु तॆगॆदुहाकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -329,6 +390,11 @@ And the prince of snakes, hearing the calamitous news, spake unto his miserable 
 "Sauti continued, 'Thus addressed, Vasuki, the king of the snakes, accepted those words of his sister, and in great joy said, 'Be it so!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद नागेंद्र वासुकियु परम हर्षितनागि “हागॆये आगलि” ऎंदु तंगिय मातुगळन्नु स्वीकरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा स नागेन्द्रो वासुकिः परया मुदा।  
@@ -348,6 +414,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ पन्नगोत्तमनु तन्न सोदरियन्नु संतविसि, गौरविसि, उडुगॊरॆ, मत्तु इन्नू इतर पूजा वस्तुगळिंद सत्करिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -382,6 +453,11 @@ And the chief of the snakes then adored his sister with his best regards, gift o
 And in due time, the sister of the snakes, O Brahmana, gave birth to a son of the splendour of a celestial child, who became the reliever of the fears of his ancestors and maternal relatives.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळल्लिरुव रविप्रभ महातेजस्वि द्विजश्रेष्ठनु आकाशदल्लि शुक्लपक्षद चंद्रनंतॆ बॆळॆयतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रववृधे गर्भो महातेजा महाप्रभः।  
@@ -405,6 +481,11 @@ And in due time, the sister of the snakes, O Brahmana, gave birth to a son of th
 <details><summary>Ganguli</summary>
 
 The child grew up there in the house of the king of the snakes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+समय प्राप्तियादाग नागन सहोदरियु देवगर्भदंतॆ हॊळॆयुत्तिद्द पितृ मत्तु मातृ भयापह ब्राह्मण कुमारनिगॆ जन्मवित्तळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -435,6 +516,11 @@ The child grew up there in the house of the king of the snakes.
 <details><summary>Ganguli</summary>
 
 He studied the Vedas and their branches with the ascetic Chyavana, the son of Bhrigu. And though but a boy, his vows were rigid. And he was gifted with great intelligence, and with the several attributes of virtue, knowledge, freedom from the world's indulgences, and saintliness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नागराजन मनॆयल्लिये अवनु बॆळॆदनु मत्तु च्यवनात्मज भार्गवनिंद वेद-वेदांगगळन्नु कलितनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -468,6 +554,11 @@ He studied the Vedas and their branches with the ascetic Chyavana, the son of Bh
 And the name by which he was known to the world was Astika. And he was known by the name of Astika (whoever is) because his father had gone to the woods, saying.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बालकनागिद्दरू व्रतगळन्नु अनुसरिसुत्तिद्द आ बुद्धिवंत सत्वगुणान्वितनु आस्तीक ऎन्नुव हॆसरिनिंद लोकगळल्लॆल्ला ख्यातनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चीर्णव्रतो बाल एव बुद्धिसत्त्वगुणान्वितः।  
@@ -498,6 +589,11 @@ And the name by which he was known to the world was Astika. And he was known by 
 'There is', when he was in the womb. Though but a boy, he had great gravity and intelligence. And he was reared with great care in the palace of the snakes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु इन्नू गर्भदल्लिरुवाग अवन तंदॆयु “अस्ति” ऎंदु हेळि हॊरटु होगिद्दनु. आदुदरिंदले अवनु आस्तीक ऎंब हॆसरिनिंद करॆयल्पट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्तीत्युक्त्वा गतो यस्मात् पिता गर्भस्थमेव तम्।  
@@ -525,6 +621,13 @@ And the name by which he was known to the world was Astika. And he was known by 
 And he was like the illustrious lord of the celestials, Mahadeva of the golden form, the wielder of the trident. And he grew up day by day, the delight of all the snakes.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बालकनागिद्दरू धृढनागि अति बुद्धिवंतनागिद्द अवनु पन्नगराजन मनॆयल्लि अत्यंत जागरूकतॆयिंद रक्षणॆ पडॆदिद्दनु.
+
+अवनु शूलपाणि हिरण्य देवेश भगवंतनंतॆ तोरुत्तिद्दु आ नागगळिगॆल्ल संतसवन्नु नीडुत्ता बॆळॆदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स बाल एव तत्रस्थश्चरन्नमितबुद्धिमान्।  
@@ -536,6 +639,11 @@ And he was like the illustrious lord of the celestials, Mahadeva of the golden f
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अमित बुद्धिमान् आस्तीक बाल्यावस्थामें ही वहाँ रहकर ब्रह्मचर्यका पालन एवं धर्मका आचरण करने लगा। नागराजके भवनमें उसका भलीभाँति यत्नपूर्वक लालन-पालन किया गया। सुवर्णके समान कान्तिमान् शूलपाणि देवेश्वर भगवान् शिवकी भाँति वह बालक दिनोदिन बढ़ता हुआ समस्त नागोंका आनन्द बढ़ाने लगा॥२१-२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि अस्तीकोत्पत्तौ ऎन्नुव नल्वत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

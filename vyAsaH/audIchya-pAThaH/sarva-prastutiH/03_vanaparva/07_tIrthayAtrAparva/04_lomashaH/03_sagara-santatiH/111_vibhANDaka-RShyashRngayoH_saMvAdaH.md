@@ -14,6 +14,11 @@ title_full = "111 वेश्याका ऋष्यशृंगको लु
 
 वेश्याका ऋष्यशृंगको लुभाना और विभाण्डक मुनिका आश्रमपर आकर अपने पुत्रकी चिन्ताका कारण पूछना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विभांडकनिल्लदिरुवुदन्नु नोडिकॊंडु वैश्यॆयु ऋष्यशृंगनन्नु भेटियागि अवन कामवन्नु हॆच्चिसलु प्रयत्निसि हिंदिरुगिदुदु (1-17). विभांडकनु हिंदिरुगि बंदु मंकागि कुळितिद्द मगनन्नु प्रश्निसिदुदु (18-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "111 वेश्याका ऋष्यशृंगको लु
 <details><summary>Ganguli</summary>
 
 "Lomasa said, 'O descendant of Bharata! she in order to compass the object of the king, prepared a floating hermitage, both because the king had ordered so, and also because it exactly accorded with her plan.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “भारत! राजकार्यवन्नु यशस्विगॊळिसलोसुग नृपतिय आदेशदंतॆ मत्तु स्वंत बुद्धियन्नु ओडिसि अवळु ऒंदु दोणियल्लि आश्रमवॊंदन्नु निर्मिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _लोमशजी कहते हैं—_ भरतनन्दन! उस 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदु कृत्रिमवाद नाना हूवु-हण्णुगळ मरगळिंद, नानातरहद गॊंचलु हूवुगळिरुव बळ्ळिगळिंद, ऎल्ल तरहद रुचिगळिरुव हण्णुगळिंद तुंबित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानापुष्पफलैर्वृक्षैः कृत्रिमैरुपशोभितैः ।  
@@ -82,6 +97,11 @@ _लोमशजी कहते हैं—_ भरतनन्दन! उस 
 <details><summary>Ganguli</summary>
 
 And the floating hermitage, containing artificial trees adorned with various flowers and fruits, and surrounded by diverse shrubs and creeping plants and capable of furnishing choice and delicious fruits, was exceedingly delightful, and nice, and pleasing, and looked as if it had been created by magic.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ दोणिय मेलिन आश्रमवु अतीव रमणीयवागियू, अतीव मनोहरवागियू इद्दु नोडलु अद्भुतवू रम्यवू आगित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +129,11 @@ And the floating hermitage, containing artificial trees adorned with various flo
 Then she moored the vessel at no great distance from the hermitage of Kasyapa's son, and sent emissaries to survey the place where that same saint habitually went about.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ नावॆयन्नु काश्यपाश्रमद स्वल्पवे दूरदल्लि निल्लिसि, पुरुषरु आ मुनिय आश्रमदल्लि तिरुगाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निबध्य तां नावमदूरे काश्यपाश्रमात्।  
@@ -133,6 +158,11 @@ Then she moored the vessel at no great distance from the hermitage of Kasyapa's 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग वेश्यॆयु माडबेकाद कॆलसवन्ने मनस्सिनल्लिट्टुकॊंडु अवकाश हुडुकि बुद्धिवंतॆ मगळन्नु काश्यपन हत्तिर कळुहिसिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -168,6 +198,11 @@ And then she saw an opportunity; and having conceived a plan in her mind, sent f
 Rishyasringa said, 'Thou art shining with lustre, as if thou wert a (mass) of light.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ कुशलॆयु तपोनित्यन सन्निधिगॆ होगि, अवन आश्रमक्कॆ होगि, अल्लि ऋषिसुतनन्नु कंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तत्र गत्वा कुशला तपोनित्यस्य संनिधौ।  
@@ -200,6 +235,11 @@ Rishyasringa said, 'Thou art shining with lustre, as if thou wert a (mass) of li
 And I deem thee worthy of obeisance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैश्यॆयु हेळिदळु: “तापसि मुनियु कुशलदिंदिद्दानॆये? साकष्टु फलमूलगळु दॊरॆयुत्तवॆये? ई आश्रमदल्लि निनगॆ संतोषवागुत्तिदॆये? निन्नन्नु भेटियागलु इंदु नानु इल्लिगॆ बंदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिन्मुने कुशलं तापसानां  
@@ -227,6 +267,11 @@ _‘तत्पश्चात्’ वेश्याने कहा—_ म
 <details><summary>Ganguli</summary>
 
 Verily I shall give thee water for washing thy feet and such fruits and roots also as may be liked by thee, for this is what my religion hath prescribed to me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तापसर तपस्सु वृद्धियागुत्तिदॆये? निन्न तंदॆयु तन्न तेजस्सन्नु कळॆदुकॊळ्ळलिल्ल ताने? आ विप्रनु निन्निंद संतोषगॊंडिद्दानॆ ताने? ऋष्यशृंग! नीनु आध्यायनवन्नु माडिमुगिसिद्दीया?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -269,6 +314,11 @@ Verily I shall give thee water for washing thy feet and such fruits and roots al
 Be thou pleased to take at thy pleasure thy seat on a mat made of the sacred grass, covered over with a black deer-skin and made pleasant and comfortable to sit upon. And where is thy hermitage? O Brahmana! thou resemblest a god in thy mien. What is the name of this particular religious vow, which thou seemest to be observing now?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋष्यशृंगनु हेळिदनु: “नीनु अति दॊड्ड दीपदंतॆ बॆळगुत्तिद्दीयॆ! निनगॆ समस्करिसुवुदु सरि ऎंदु ननगन्निसुत्तिदॆ. नानु बयसिदंतॆ निनगॆ पाद्यवन्नु नीडुत्तेनॆ मत्तु यथाधर्मवागि फलमूलगळन्नु अर्पिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋद्ध्या भवाञ्ज्योतिरिव प्रकाशते  
@@ -299,6 +349,11 @@ _ऋष्यशृंग बोले—_ ब्रह्मन्! आप अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णाजिनवन्नु हासि सुखवन्नु नीडुव दर्भॆय आसनदल्लि सुखासीननागु. निन्न आश्रमवु ऎल्लिदॆ मत्तु ब्रह्मन्! देवतॆगळंतॆ आचरिसुत्तिरुव ई व्रतद हॆसरेनु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +398,11 @@ _ऋष्यशृंग बोले—_ ब्रह्मन्! आप अ�
 <details><summary>Ganguli</summary>
 
 "The courtesan said, O son of Kasyapa! on the other side of yonder hill, which covers the space of three Yojanas, is my hermitage--a delightful place. There, not to receive obeisance is the rule of my faith nor do I touch water for washing my feet. I am not worthy of obeisance from persons like thee; but I must make obeisance to thee. O Brahmana! This is the religious observance to be practised by me, namely, that thou must be clasped in my arms.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैश्यॆयु हेळिदळु: “सुंदर काश्यपपुत्र! नन्न आश्रमवु ई बॆट्टवन्नु दाटि मूरु योजन दूरदल्लिदॆ. अल्लि नम्म धर्मद प्रकार इन्नॊब्बरिगॆ नमस्करिसुवुदिल्ल मत्तु कालु तॊळॆयलु नीरन्नु बळसुवुदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -401,6 +461,11 @@ _वेश्या बोली—_ काश्यपनन्दन! मे�
 Lomasa said, "She, however, threw aside all those edible things and then gave him unsuitable things for food. And these were exceedingly nice and beautiful to see and were very much acceptable to Rishyasringa. And she gave him garlands of an exceedingly fragrant scent and beautiful and shining garments to wear and first-rate drinks; and then played and laughed and enjoyed herself. And she at his sight played with a ball and while thus employed, looked like a creeping plant broken in two.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋष्यशृंगनु हेळिदनु: “नानु भल्लातक, परूषक, इंगुध, धन्वन, प्रियाल, मॊदलाद गळित हण्णुगळन्नु मत्तु बीजगळन्नु निनगॆ ऋचियन्नु सविदु संतोषपडलु कॊडुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 फलानि पक्वानि ददानि तेऽहं  
@@ -442,6 +507,11 @@ _ऋष्यशृंगने कहा—_ ब्रह्मन्! मै�
 And she touched his body with her own and repeatedly clasped Rishyasringa in her arms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “आ ऎल्लवन्नू तिरस्करिसि अवळु अवनिगॆ बॆलॆबाळुव, अत्यंत रुचिकर मत्तु नोडलु सुंदरवागिद्द तिंडिगळन्नु कॊट्टळु. अवुगळु ऋष्यशृंगनिगॆ महा आनंदवन्नु नीडिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तानि सर्वाणि विवर्जयित्वा  
@@ -481,6 +551,13 @@ _लोमशजी कहते हैं—_ राजन्! तदनन्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुगंधयुक्त मालॆगळन्नू, बण्णबण्णद हॊळॆयुव बट्टॆगळन्नू, मत्तु उत्तम मादक पानीयगळन्नू कॊट्टु, नगुनगुत्ता आटवाडुत्ता अवनन्नु रंजिसिदळु.
+
+अवन हत्तिर ऒंदु चॆंडन्निट्टु, अरळुव हूगळ बळ्ळियंतॆ अवन अंगांगगळिगॆ तन्न अंगांगळन्नु मुट्टिसुत्ता ऋष्यशृंगनन्नु मत्तॆ मत्तॆ आलंगिसिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -528,6 +605,11 @@ _लोमशजी कहते हैं—_ राजन्! तदनन्�
 Then she bent and break the flowery twigs from trees, such as the Sala, the Asoka and the Tilaka. And overpowered with intoxication, assuming a bashful look, she went on tempting the great saint's son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळु सर्जा, अशोक मत्तु तिलक वृक्षगळ रॆंबॆगळन्नु बग्गिसि हूवन्नु कित्तळु. मत्तेरिदवळागि नाचिकॆये इल्लवो ऎन्नुवंतॆ आ महर्षिय मगन कामवन्नु हॆच्चिसलु प्रयत्निसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्जानशोकांस्तिलकांश्च वृक्षान्  
@@ -555,6 +637,11 @@ Then she bent and break the flowery twigs from trees, such as the Sala, the Asok
 <details><summary>Ganguli</summary>
 
 And when she saw that the heart of Rishyasringa had been touched, she repeatedly pressed his body with her own and casting glances, slowly went away under the pretext that she was going to make offerings on the fire. On her departure, Rishyasringa became over-powered with love and lost his sense.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग ऋष्यशृंगन देहदल्लि बदलावणॆगळन्नु कंडु अवन देहवन्नु पुनः पुनः अप्पि हिंडिदळु. आग निधानवागि अग्निहोत्रद नॆपवन्नु हेळि, अवनन्ने नोडुत्ता, हिंदॆ होदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -597,6 +684,11 @@ And when she saw that the heart of Rishyasringa had been touched, she repeatedly
 His mind turned constantly to her and felt itself vacant. And he began to sigh and seemed to be in great distress.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळु होदनंतर मदननिंद मत्तनाद ऋष्यशृंगनु तन्न मनस्सन्नु कळॆदुकॊंडवनंतादनु. अवळु होद कडॆयल्लिये शून्य दृष्टियिट्टु नोडुत्ता, निट्टिसुरु बिडुत्ता, अवन मुखवु आर्तरूपवन्नु ताळितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां गतायां मदनेन मत्तो  
@@ -635,6 +727,11 @@ His mind turned constantly to her and felt itself vacant. And he began to sigh a
 <details><summary>Ganguli</summary>
 
 At that moment appeared Vibhandaka, Kasyapa's son, he whose eyes were tawny like those of a lion, whose body was covered with hair down to the tip of the nails, who was devoted to studies proper for his caste, and whose life was pure and was passed in religious meditation. He came up and saw that his son was seated alone, pensive and sad, his mind upset and sighing again and again with upturned eyes. And Vibhandaka spake to his distressed son, saying, 'My boy! why is it that thou art not hewing the logs for fuel. I hope thou hast performed the ceremony of burnt offering today.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग स्वल्पवे क्षणदल्लि सिंहदंतिद्द पिंगलाक्ष, उगुरुगळ वरॆगॆ तलॆकूदलन्नु बिट्टिद्द, स्वाध्यायदल्लि निरतनाद, समाधियुक्तनाद, काश्यप विभांडकनु हत्तिर बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -679,6 +776,15 @@ At that moment appeared Vibhandaka, Kasyapa's son, he whose eyes were tawny like
 I hope thou hast polished the sacrificial ladles and spoons and brought the calf to the milch cow whose milk furnisheth materials for making offerings on the fire. Verily thou art not in thy wonted state, O son! Thou seemest to be pensive, and to have lost thy sense. Why art thou so sad today? Let me ask thee, who hath been to this place today?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु विपरीतचित्तनागि ऒब्बने योचिसुत्ता कुळितिरुव मगनन्नु नोडिदनु. मत्तॆ मत्तॆ निट्टुसिरु बिडुत्ता मेलॆ नोडुत्ता दीननागिद्द मगनिगॆ विभांडकनु हेळिदनु.
+
+“मगू! इन्नू समिधॆगळन्नु तरलिल्ल एकॆ? इन्नू इंदिन अग्निहोत्रवन्नु नडॆसलिल्लवे? होमद हुट्टुगळन्नु तॊळॆदिट्टिद्दीया? होमक्कॆ करुविनॊंदिगॆ हसुवन्नु तंदिद्दीया?
+
+मगा! मॊदलिनंतॆ नीनिल्ल! चेतनवन्नु कळॆदुकॊंडु चिंतापरनागि मनस्सन्नु कळॆदुकॊंडिद्दीयॆ. इंदु नीनु तुंबा दुःखक्कॊळगाद हागिदॆ. आदरॆ एकॆ? इंदु इल्लिये इद्द निन्नन्नु केळुत्तिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽपश्यदासीनमुपेत्य पुत्रं  
@@ -698,6 +804,11 @@ I hope thou hast polished the sacrificial ladles and spoons and brought the calf
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 निकट आनेपर उन्होंने अपने पुत्रको अकेला उदासीन भावसे चिन्तामग्न होकर बैठा देखा। उसके चित्तकी दशा विपरीत थी। वह बार-बार ऊपरकी ओर दृष्टि किये उच्छ्‌वास ले रहा था। इस दयनीय दशामें पुत्रको देखकर विभाण्डक मुनिने पूछा—‘तात! आज तुम अग्निकुण्डमें समिधाएँ क्यों नहीं रख रहे हो! क्या तुमने अग्निहोत्र कर लिया? स्रुक् और स्रुवा आदि यज्ञपात्रोंको भलीभाँति शुद्ध करके रखा है न? कहीं ऐसा तो नहीं हुआ कि तुमने हवनके लिये दूध देनेवाली गायका बछड़ा खोल दिया हो जिससे वह सारा दूध पी गया हो। बेटा! आज तुम पहले-जैसे दिखायी नहीं देते। किसी भारी चिन्तामें निमग्न हो, अपनी सुध-बुध खो बैठे हो। क्या कारण है जो आज तुम अत्यन्त दीन हो रहे हो। मैं तुमसे पूछता हूँ, बताओ, आज यहाँ कौन आया था?’॥२१—२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि ऋष्यशृंगोपाख्यानदल्लि नूराहन्नॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

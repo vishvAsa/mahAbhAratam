@@ -64,6 +64,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And it came to pass that all of a sudden there blew a wind from the north-east and brought a celestial lotus of a thousand petals and effulgent as the sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग पूर्वोत्तर गाळियु बीसतॊडगितु मत्तु अदु सहस्र दळगळ प्रभॆयन्नु हॊंदिद्द दिव्य पद्मवन्नु हॊत्तु तंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पूर्वोत्तरे वायुः प्लवमानो यदृच्छया।  
@@ -102,6 +107,13 @@ And it came to pass that all of a sudden there blew a wind from the north-east a
 And Panchali saw that pure and charming lotus of unearthly fragrance, brought by the wind and left on the ground. And having obtained that excellent and beautiful lotus, that blessed one became exceedingly delighted, O king, and addressed Bhimasena in the following words, 'Behold, O Bhima, this most beautiful unearthly flower having within it the very source of fragrance. It gladdenth my heart, O represser of foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गाळियु हॊत्तु तंदु नॆलद मेलॆ बीळुत्तिद्द शुचियागिद्द मनोरमवागिद्द दिव्यसुवासनॆयन्नु हॊंदिद्द आ कमलवन्नु पांचालि द्रौपदियु नोडिदळु.
+
+राजन्! आ शुभॆयु आ शुभ अनुत्तम सौगंधिका पुष्पवन्नु पडॆदु अतीव संतोषगॊंडळु मत्तु भीमसेननिगॆ हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदवैक्षत पाञ्चाली दिव्यगन्धं मनोरमम्।  
@@ -134,6 +146,13 @@ And Panchali saw that pure and charming lotus of unearthly fragrance, brought by
 <details><summary>Ganguli</summary>
 
 This one shall be presented to Yudhishthira the just.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भीम! ई दिव्य सुंदर अनुत्तम ऒळ्ळॆय सुगंधवन्नु हॊंदि नन्न मनस्सिगॆ आनंदवन्नु नीडुत्तिरुव ई पुष्पवन्नु नोडु!
+
+परंतप! इदन्नु धर्मराजनिगॆ ऒप्पिसुत्तेनॆ मत्तु नन्न संतोषक्कागि इदन्नु काम्यकदल्लिरुव नम्म आश्रमक्कू कॊंडॊय्युत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -170,6 +189,11 @@ This one shall be presented to Yudhishthira the just.
 Do thou, therefore, procure others for my satisfaction--in order that I may carry them to our hermitage in the Kamyaka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! नीनु नन्नन्नु प्रीतिसुवॆयादरॆ इन्नू अनेक हूवुगळन्नु तंदुकॊडु. अवुगळन्नु नानु नम्म काम्यकवनद आश्रमक्कॆ तॆगॆदुकॊंडु होगलु बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि तेऽहं प्रिया पार्थ बहूनीमान्युपाहर।  
@@ -189,6 +213,11 @@ Do thou, therefore, procure others for my satisfaction--in order that I may carr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेननिगॆ हीगॆ हेळि अनिंदॆतॆ पांचालियु धर्मराजनल्लिगॆ होगि आ पुष्पवन्नु अवनिगॆ ऒप्पिसिदळु. राणिय अभिप्रायवन्नु तिळिद पुरुषर्षभ भीमनु, प्रियरिगॆ प्रीतियागुवुदन्नु माडुव आ भीमपराक्रम भीमनु, आ पुष्पवन्नु हॊत्तु तंद गाळियु बरुव कडॆ मुखमाडि, बंगारद कॊनॆयिरुव धनुस्सन्नु मत्तु सर्पगळंतिरुव शरगळन्नु ऎत्तिकॊंडु, कृद्धनाद सिंहनंतॆ मत्तु मदवेरिद आनॆयंतॆ, इन्नू अनेक पुष्पगळन्नु तरलॆंदु तक्षणवे हॊरटनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -333,6 +362,15 @@ And taking the bow inlaid with gold on the back as also arrows like unto venomou
 And neither exhaustion, nor langour, neither fear nor confusion, ever possessed the son of Pritha and the offspring of Vayu (wind). And desirous of pleasing Draupadi the mighty one, free from fear or confusion, ascended the peak depending on the strength of his arms. And that slayer of foes began to range that beautiful peak covered with trees, creepers and of black rocky base; and frequented by Kinnaras; and variegated with minerals, plants, beasts, and birds of various hues; and appearing like an upraised arm of the Earth adorned with an entire set of ornaments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौपदिय संतोषद कुरितु योचिसुत्ता मत्तु तन्न बलवन्नु आश्रयिसि आ बलियु भय सम्मोहगळन्नु तॊरॆदु पर्वतद कडॆ नडॆदनु.
+
+अरिहरनु किन्नररु संचरिसुत्तिद्द, नीलि कल्लुगळ नॆलद, मर मत्तु बळ्ळिगळिंद तुंबिद आ सुंदर गिरियल्लि संचरिसिदनु.
+
+बण्णबण्णद धातुगळिंद, मरगळिंद, मृगगळिंद मत्तु पक्षिगळिंद कूडिद आ पर्वतवु भूमिय सर्वाभरण भूषित तोळिनंतॆ तोरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपद्याः प्रियमन्विच्छन् स बाहुबलमाश्रितः ॥ १३ ॥  
@@ -371,6 +409,13 @@ And neither exhaustion, nor langour, neither fear nor confusion, ever possessed 
 <details><summary>Ganguli</summary>
 
 And that one of matchless prowess proceeded, fixing his look at the slopes of the Gandhamadana,--beautiful with flowers of every season--and revolving various thoughts in his mind and with his ears, eyes and mind rivetted to the spots resounding with the notes of male kokilas and ringing with the hum of black bees. And like an elephant in rut ranging mad in a forest that one of mighty prowess smelt the rare odour proceeding from the flowers of every season.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल ऋतुगळल्लियू रमणीयवागिद्द गंधमादन शिखरद मेलॆ अवन कण्णु अभिप्रायगळॆरडन्नू इट्टु हृदयदल्लि चिंतिसिदनु.
+
+गंडुकोकिलगळ निनाददिंद मत्तु दुंबिगळ झेंकारदिंद तुंबिद्द आ पर्वतदॆडॆगॆ तन्न किवि-कण्णुगळन्निरिसि आ अमितविक्रमनु नडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -417,6 +462,13 @@ And that one of matchless prowess proceeded, fixing his look at the slopes of th
 And he was fanned by the fresh breeze of the Gandhamadana bearing the perfumes of various blossoms and cooling like unto a father's touch. On his fatigue being removed the down on his body stood on end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वऋतुगळल्लिरुव आ पुष्पदिंद हॊरहॊम्मुत्तिद्द सुवासनॆय मार्गवन्नु हिंबालिसुत्ता आ महातेजस्वियु मदवेरिद आनॆयंतॆ मूसुत्ता गंधमादनद कडॆ हॊरटनु.
+
+अवन तंदॆयु गंधमादनदिंद बीसुव छळि गाळिय मूलक अवन आयासवन्नु कडिमॆमाडिदनु मत्तु मै नविरेळिसि संतोषगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आजिघ्रन् स महातेजाः सर्वर्तुकुसुमोद्भवम् ॥ १८ ॥  
@@ -460,6 +512,11 @@ And he was fanned by the fresh breeze of the Gandhamadana bearing the perfumes o
 And in this state that represser of foes for the flowers began to survey all the mountain, inhabited by Yakshas and Gandharvas and celestials and Brahmarshis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ पुष्पद कारणदिंदागि अरिंदमनु आ यक्ष-गंधर्व-सुर-ब्रह्मर्षिगणगळु पूजिसुव जागगळिंद हादु होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स यक्षगन्धर्वसुरब्रह्मर्षिगणसेवितम् ।  
@@ -484,6 +541,11 @@ And in this state that represser of foes for the flowers began to survey all the
 <details><summary>Ganguli</summary>
 
 And brushed by the leaves of Saptachchada tree, besmeared with fresh red, black and white minerals, he looked as if decorated with lines of holy unguents drawn by fingers. And with clouds stretching at its sides, the mountain seemed dancing with outspread wings. And on account of the trickling waters of springs, it appeared to be decked with necklaces of pearls.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विविध वर्णगळ - कप्पु, चिन्न, मत्तु बॆळ्ळि बण्णगळ धातुगळु, सम प्रकारगळल्लि हॊळॆयुत्तिरलु आ शैलक्कॆ बॆरळुगळिंद बण्ण हच्चलागिदॆयो ऎंदु तोरुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -515,6 +577,11 @@ And brushed by the leaves of Saptachchada tree, besmeared with fresh red, black 
 <details><summary>Ganguli</summary>
 
 And it contained romantic caverns and groves and cascades and caves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎरडू पक्कगळल्लि मोडगळु तागिकॊंडु अदु रॆक्कॆगळॊंदिगॆ कुणियुत्तिदॆयो ऎंदु तोरुत्तित्तु. धुमुकुत्तिरुव नदी धारॆगळु मुत्तिन हारगळंतॆ तोरुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -553,6 +620,13 @@ And it contained romantic caverns and groves and cascades and caves.
 And there were excellent peacocks dancing to the jingling of the bangles of the Apsaras. And its rocky surface was worn away by the end of tusks of the elephants presiding over the cardinal points. And with the waters of rivers falling down, the mountain looked as if its clothes were getting loosened. And that graceful son of the wind-god playfully and cheerfully went on, pushing away by his force countless intertwisted creepers. And stags in curiosity gazed at him, with grass in their mouths.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदर नदिगळु, वनगळु, जलपातगळु मत्तु कंदरगळु सुंदरवागिद्दवु मत्तु नविलुगळु अप्सरॆयर काल्गॆज्जॆय नादक्कॆ कुणियुत्तिद्दवु.
+
+दिक्कुगळन्नु कायुव दिग्गजगळु तम्म सॊंडिलुगळ तुटिगळिंद शिलातलवन्नु तिक्कलु अदरिंद हॊरचिम्मिद नदियु पर्वतद कॆळगॆ हरिदुबंदु तन्न शुद्ध जलदिंद पर्वतद पक्कॆगळन्नु तॊळॆयुत्तिरुवंतॆ काणुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्सरोनूपुररवैः प्रनृत्तवरबर्हिणम् ।  
@@ -585,6 +659,11 @@ And there were excellent peacocks dancing to the jingling of the bangles of the 
 <details><summary>Ganguli</summary>
 
 And not having experienced fear (ever before), they were unalarmed, and did not flee away. And being engaged in fulfilling the desire of his love, the youthful son of Pandu, stalwart and of splendour like unto the hue of gold; and having a body strong as a lion; and treading like a mad elephant; and possessing the force of a mad elephant; and having coppery eyes like unto those of a mad elephant;
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भयवन्ने अरियद आरोग्यदिंदिद्द जिंकॆगळु बायितुंबा हुल्लन्नु तिन्नुत्ता कुतूहलदिंद अवनन्नु हत्तिरदिंदले नोडुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -626,6 +705,11 @@ And not having experienced fear (ever before), they were unalarmed, and did not 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न तॊडॆगळ बलदिंद बळ्ळिगळ गंटुगळन्नु हरिदु आटवाडुत्ता प्रियॆय मनोरथवन्नु पूरैसलोसुग मदिसिद आनॆय नडुगॆयल्लि, मदिसिद आनॆय वेगदल्लि, मदिसिद आनॆयंतॆ ताम्रद बण्णद कण्णुगळिरुव अवनु इन्नॊंदु मदिसिद आनॆयन्नु ऎदुरिसबल्लनो ऎन्नुवंतॆ मुदुवरॆयुत्तिद्द आ सुंदर कण्णिन, तरुण सिंहदंतॆ देहवन्नु हॊंदिद्द, बंगारद ताळवृक्षदंतॆ ऎत्तरवागिद्द, वायुपुत्र श्रीमान् कौंतेयनन्नु अदृश्यरागि तम्म संगातिगळॊडनॆ कुळितु कामचेष्टॆगळल्लि तॊडगिद्द यक्षरू गंधर्वरू नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रांशुः कनकवर्णाभः सिंहसंहननो युवा।  
@@ -666,6 +750,17 @@ And not having experienced fear (ever before), they were unalarmed, and did not 
 <details><summary>Ganguli</summary>
 
 and capable of checking a mad elephant began to range the romantic sides of the Gandhamadana with his beautiful eyes uplifted; and displaying as it were a novel type of beauty. And the wives of Yakshas and Gandharvas sitting invisible by the side of their husbands, stared at him, turning their faces with various motions. Intent upon gratifying Draupadi exiled unto the woods, as he was ranging the beautiful Gandhamadana, he remembered the many and various woes caused by Duryodhana. And he thought, 'Now that Arjuna sojourn in heaven and that I too have come away to procure the flowers, what will our brother Yudhishthira do at present? Surely, from affection and doubting their prowess, that foremost of men, Yudhishthira, will not let Nakula and Sahadeva come in search of us. How, again, can I obtain the flowers soon?' Thinking thus, that tiger among men proceeded in amain like unto the king of birds, his mind and sight fixed on the delightful side of the mountain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रूपद हॊस अवतारवन्ने माराटक्किट्टिद्दानो ऎन्नुवंतॆ आ पांडवनु रमणीय गंधमादनद कणिवॆगळल्लि मुंदुवरॆदनु.
+
+वनवासिनियागिद्द द्रौपदिगॆ प्रियवादुदन्नु माडलोसुग हॊरट अवनु दुर्योधननु नीडिद्द हलवारु कष्टगळन्नु नॆनपिसिकॊंडनु.
+
+हागॆये चिंतिसतॊडगिदनु: “अर्जुननु स्वर्गक्कॆ होदमेलॆ मत्तु नानू कूड ई हूविन कारणदिंद होदनंतर आर्य युधिष्ठिरनु एनु माडुत्तानॆ?
+
+अवरिब्बर मेलिन प्रीतियिंद मत्तु वनद कुरितु अवनिगिद्द अविश्वासदिंद नरवर युधिष्ठिरनु नकुल सहदेवरन्नू कळुहिसिकॊडलार!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -735,6 +830,11 @@ and capable of checking a mad elephant began to range the romantic sides of the 
 And having for his provisions on the journey the words of Draupadi, the mighty son of Pandu, Vrikodara Bhima, endued with strength and the swiftness of the wind, with his mind and sight fixed on the blooming slopes of the mountain, proceeded speedily, making the earth tremble with his tread, even as doth a hurricane at the equinox;
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अति शीघ्रदल्लि ई हूवुगळन्नु हेगॆ पडॆयलि?” ऎंदु चिंतिसुत्ता आ नरशार्दूलनु पक्षिराजनंतॆ वेगदिंद, तन्न हॆज्जॆगळ हॊडॆतक्कॆ सिलुकि पर्वकालवो ऎन्नुवंतॆ भूमियन्नु नडुगिसुत्ता, आनॆगळ हिंडुगळन्नु बॆदरिसुत्ता नडॆदनु. हुलि-सिंहगळन्नु हॊडॆयुत्ता, तन्न ऎदॆयॊड्डि महा मरगळन्नु कित्तॆसॆयुत्ता, बळ्ळिगळन्नु हरियुत्ता वेगदिंद आ महाबलि पांडुनंदन वृकोदरनु, पर्वतद तुदिगॆ होगलु मेलिंद मेलॆ हत्तुत्तिद्द मिंचिन अंचुगळ मोडदंतॆ घर्जिसुत्ता मुंदुवरॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपदीवाक्यपाथेयो भीमः शीघ्रतरं ययौ।  
@@ -768,6 +868,17 @@ And having for his provisions on the journey the words of Draupadi, the mighty s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! अवन आ घोर शब्ध मत्तु धनुर्घोषवन्नु केळि मृगगळ हिंडुगळु हॆदरि चॆल्लापिल्लियागि ओडिदवु.
+
+आग आ महाबाहुवु गंधमादन पर्वतद कंदरदल्लि सुंदरवागिद्द बहुयोजन विस्तारवागिद्द ऒंदु बाळॆय वनवन्नु कंडनु.
+
+महाबलि भीमनु अदन्नु नाशगॊळिसलु वेगदिंद अल्लिगॆ होगि कॆन्नॆयॊडॆद महा आनॆयंतॆ हलवारु बाळॆय मरगळन्नु तुळिदु ध्वंस माडिदनु.
+
+बलशालिगळल्लिये श्रेष्ठ भीमनु ताळॆय मरगळंतॆ ऎत्तरवागिद्द हलवारु बाळॆय मरगळन्नु कित्तु ऎल्लॆडॆयल्लियू ऎसॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -849,6 +960,11 @@ And having for his provisions on the journey the words of Draupadi, the mighty s
 and frightening herds of elephants and grinding lions and tigers and deer and uprooting and smashing large trees and tearing away by force plants and creepers, like unto an elephant ascending higher and higher the summit of a mountain; and roaring fiercely even as a cloud attended with thunder.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अल्लिंद हलवारु महा मृगगळु - रुरु जिंकॆगळु, ऎम्मॆगळु, मंगगळु मत्तु नीरिनल्लिरुव प्राणिगळु - हॊरगॆ ओडिबंदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वराहमृगसंघाश्च महिषाश्च वनेचराः ।  
@@ -881,6 +997,11 @@ and frightening herds of elephants and grinding lions and tigers and deer and up
 <details><summary>Ganguli</summary>
 
 And awakened by that mighty roaring of Bhima, tigers came out of their dens, while other rangers of the forest hid themselves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सिट्टिगॆद्द हुलि-सिंहगळु महारौद्रवागि घर्जिसुत्त अतिभीषणरागि भीमसेनन मेलॆ ऎरगिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -918,6 +1039,13 @@ And awakened by that mighty roaring of Bhima, tigers came out of their dens, whi
 <details><summary>Ganguli</summary>
 
 And the coursers of the skies sprang up (on their wing) in fright.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग वायुसुत भीमनु सिट्टिनिंद तन्न बाहुबलदिंद आनॆगळन्नु आनॆगळिंद हॊडॆदु, सिंहगळन्नु सिंहगळिंद हॊडॆदु मत्तु इतर प्राणिगळन्नु तन्न अंगैगळिंद हॊडॆदु सायिसिदनु.
+
+ई रीति सायिसुत्तिद्द भीमनन्नु नोडि सिंह, हुलि मत्तु हयीनगळॆल्लवू भयदिंद मलमूत्रगळन्नु विसर्जिसुत्ता हिंदॆसरिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1023,6 +1151,11 @@ And seeing these fowls of water, that bull among the Bharatas proceeded in that 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अवुगळन्नु अल्लिंद ओडिसिद नंतर आ महाबलि श्रीमान् पांडुविन मगनु आ वनद ऎल्ल दिक्कुगळल्लियू मॊळगुवंतॆ जोरागि गर्जिसिदनु. नरवर भीमसेनन आ उग्र शब्धवु वनदल्लिद्द सर्व मृग-पक्षिगळन्नू हॆदरिसितु. आ शब्धवन्नु केळि तक्षणवे मृग-पक्षिगळु, नीरिनल्लिद्द पक्षिगळू सेरि सहस्रारु संख्यॆगळल्लि तम्म ऒद्दॆ रॆक्कॆगळॊडनॆ मेलक्कॆ हारिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं शब्दं सहसा श्रुत्वा मृगपक्षिसमीरितम्।  
@@ -1042,6 +1175,11 @@ And seeing these fowls of water, that bull among the Bharatas proceeded in that 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ जलपक्षिगळन्नु कंड भरतर्षभनु अवुगळन्ने अनुसरिसि होगि अति दॊड्ड रम्य सरोवरवन्नु कंडनु. दडद मेलॆ बॆळॆदिद्द बाळॆय मरद ऎलॆगळु गाळियन्नु बीसुत्तिरलु निधानवागि अलॆगळु आ सरोवरदल्लि काणुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1088,6 +1226,11 @@ Then the Pandava winded with all his might his loud-blowing shell.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तक्षणवे अवनु कॆंपु मत्तु नीलि कमलगळुळ्ळ आ सरोवरक्कॆ धुमुकिदनु मत्तु आ महाबलशालियु, बंधनविल्लद महागजदंतॆ नीरन्नु सोकि बहळ हॊत्तु आडि सरोवरदिंद मेलॆद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् सरोऽथावतीर्याशु प्रभूतनलिनोत्पलम् ।  
@@ -1116,6 +1259,11 @@ Then the Pandava winded with all his might his loud-blowing shell.
 <details><summary>Ganguli</summary>
 
 And striking his arms with his hands, the mighty Bhima made all the points of heaven resound.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर वेगदल्लि आ दट्ट अरण्यवन्नु हॊक्कु पांडवनु जोरागि तन्न शंखवन्नु ऊदिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1156,6 +1304,11 @@ And striking his arms with his hands, the mighty Bhima made all the points of he
 And filled with the sounds of the shell, and with the shouts of Bhimasena, and also with the reports produced by the striking of his arms, the caves of the mountain seemed as if they were roaring.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमसेनन शंखद ध्वनि मत्तु कूगु बहळष्टु ध्वनिगळागि आ गिरिय गुहॆगळिंद प्रतिध्वनिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दध्मौ च शङ्खं स्वनवत् सर्वप्राणेन पाण्डवः।  
@@ -1181,6 +1334,11 @@ And filled with the sounds of the shell, and with the shouts of Bhimasena, and a
 <details><summary>Ganguli</summary>
 
 And hearing those loud arm-strokes, like unto the crashing of thunder, the lions that were slumbering in the caves, uttered mighty howls.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वज्रायुधदिंद तट्टुत्तिरुवंतिद्द आ गुडुगिन शब्धवन्नु केळि गुहॆगळल्लि मलगिद्द सिंहगळु ऎच्चॆत्तु जोरागि गर्जिसिदवु. आ सिंहगळ गर्जनॆयु आनॆगळन्नु हॆदरिसलु, भारत, आनॆगळ घीळिन ध्वनियु पर्वतवन्नु तुंबितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1236,6 +1394,11 @@ And being terrified by the yelling of the lions, the elephants, O Bharata, sent 
 <details><summary>Ganguli</summary>
 
 And hearing those sounds emitted, and knowing also Bhimasena to be his brother, the ape Hanuman, the chief of monkeys, with the view of doing good to Bhima, obstructed the path leading to heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवन आ नादवन्नु केळि मलगिद्द महाकाय, हनूमान् ऎंब हॆसरिन वानर पुंगव वानरनु आकळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1301,6 +1464,11 @@ And thinking that he (Bhima) should not pass that way,(Hanuman) lay across the n
 <details><summary>Ganguli</summary>
 
 And he began to yawn, lashing his long tail, raised like unto the pole consecrated to Indra, and sounding like thunder.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बाळॆय मरगळ मध्यॆ मलगिद्द इंद्रन ध्वजदष्टु ऎत्तरवागिद्द आ अति दॊड्ड वानरनु आकळिसि वज्रदंतिरुव तन्न बालवन्नु नॆलक्कॆ हॊडॆदनु. हीगॆ अवनु बालवन्नु हॊडॆदिद्दुदर ध्वनियु पर्वतद कणिवॆगळलॆल्ल प्रतिध्वनिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1374,6 +1542,11 @@ And he began to yawn, lashing his long tail, raised like unto the pole consecrat
 And on all sides round, the mountains by the mouths of caves emitted those sounds in echo, like a cow lowing.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मदिसिद आनॆगळ घीळन्नू मुच्चिसुव अवन बालद हॊडॆतद गुडुगिन ध्वनियु बण्ण बण्णद गिरिशिखरगळल्लि मॊळगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लाङ्गूलास्फोटशब्दाच्च चलितः स महागिरिः।  
@@ -1395,6 +1568,11 @@ And on all sides round, the mountains by the mouths of caves emitted those sound
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदन्नु केळिद भीमसेनन देहदमेलिन कूदलुगळु ऎद्दुनिंतवु. आ शब्धवु ऎल्लिंद बंदितॆंदु अवनु इडी बाळॆय वनवन्नु हुडुकाडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1419,6 +1597,11 @@ And on all sides round, the mountains by the mouths of caves emitted those sound
 <details><summary>Ganguli</summary>
 
 And as it was being shaken by the reports produced by the lashing of the tail, the mountain with its summits tottering, began to crumble all around.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ महाबाहुवु बाळॆय वनद मध्यदल्लि ऒंदु कल्लिन गसॆय मेलॆ कण्णु कोरॆगॊळिसुव मिंचिनंतॆ हॊळॆयुत्ता, मिंचिनंतॆ हळदी बण्णद, मिंचिनंतॆ काणुत्तिद्द, मिंचिनंतॆ चंचलनागि कुळितिद्द वानराधिपतियन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1474,6 +1657,11 @@ And overcoming that roaring of mad elephants, the sounds of his tail spread over
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन बलिष्ठ कुळ्ळगिन कत्तु तोळुगळ मेलॆ निंतित्तु, अवन विशाल बाहुगळ कॆळगॆ सॊंटवु अत्यंत सण्णदागित्तु मत्तु उद्दवाद कूदलुगळिंद कूडिद बालवु तुदियल्लि स्वल्प बागिद्दु, ऎत्तरद बावुटदंतॆ हॊळॆयुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाहुस्वस्तिकविन्यस्तपीनह्रस्वशिरोधरम् ।  
@@ -1508,6 +1696,11 @@ And overcoming that roaring of mad elephants, the sounds of his tail spread over
 <details><summary>Ganguli</summary>
 
 "On those sounds being heard the down of Bhima's body stood on end; and he began to range that plantain wood, in search of those sounds. And that one of mighty arms saw the monkey-chief in the plantain wood, on an elevated rocky base.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चंद्रनंतॆ हॊळॆयुत्तिद्द अवन मुखदल्लि कॆंपु तुटिगळु, ताम्रदंतॆ कॆंपागिद्द नालिगॆगळु, गुलाबि बण्णद किविगळु, मॊनचाद हुब्बुगळु, मत्तु मॊंडाद हॊरचाचिद कोरॆदाडॆगळिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1550,6 +1743,11 @@ And overcoming that roaring of mad elephants, the sounds of his tail spread over
 And he was hard to be looked at even as the lightning-flash; and of coppery hue like that of the lightning-flash: and endued with the voice of the lightning-flash; and quick moving as the lightning-flash; and having his short flesh neck supported on his shoulders; and with his waist slender in consequence of the fullness of his shoulders.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन बायियॊळगिद्द हल्लुगळु हॊळॆयुत्तिद्दवु मत्तु अशोक पुष्पगळंतॆ अवन कित्तळॆ बण्णद कूदलु मुखद मेलॆ राराजिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केसरोत्करसम्मिश्रमशोकानामिवोत्करम् ।  
@@ -1578,6 +1776,11 @@ And he was hard to be looked at even as the lightning-flash; and of coppery hue 
 <details><summary>Ganguli</summary>
 
 And his tail covered with long hair, and a little bent at the end, was raised like unto a banner. And (Bhima) saw Hanuman's head furnished with small lips, and coppery face and tongue, and red ears, and brisk eyes, and bare white incisors sharpened at the edge.' And his head was like unto the shining moon; adorned with white teeth within the mouth; and with mane scattered over, resembling a heap of asoka flowers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बंगारद बण्णद बाळॆय वनद मध्यदल्लि उरियुत्तिरुव बॆंकियंतॆ तन्न देहद बॆळकिनिंदले बॆळगुत्ता जेनुहनिय बण्णद कण्णुगळिंद यारन्नो निरीक्षिसुत्तिरुवंतॆ अल्लि कुळितुकॊंडिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1609,6 +1812,11 @@ And his tail covered with long hair, and a little bent at the end, was raised li
 And amidst the golden plantain trees, that one of exceeding effulgence was lying like unto a blazing fire, with his radiant body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग भीम पराक्रमि भीमनु बेगने आ वानरश्रेष्ठ, वीर, अतिकाय, महाबलन हत्तिर होगि आ कपिगॆ केळुवंतॆ जोरागि सिंहनादवन्नु माडिदनु. आ भीमन शब्धदिंद मृगपक्षिगळु गडगडनॆ नडुगिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं वानरवरं धीमानतिकायं महाबलम्।  
@@ -1633,6 +1841,11 @@ And amidst the golden plantain trees, that one of exceeding effulgence was lying
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महासत्वशालि हनुमंतनु कण्णन्नु स्वल्पवे तॆरॆदु तन्न जेनिन बण्णद कण्णुगळिंद तिरस्कारभावदिंद दृष्टियन्नु कॆळमाडि नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1663,6 +1876,11 @@ And amidst the golden plantain trees, that one of exceeding effulgence was lying
 <details><summary>Ganguli</summary>
 
 And that slayer of foes as casting glances with his eyes reddened with intoxication. And the intelligent Bhima saw that mighty chief of monkeys, of huge body, lying like unto the Himalaya, obstructing the path of heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मुगुळ्नगुत्ता आ वानरनु नर कौंतेयनिगॆ हेळिदनु: “आरोग्य चॆन्नागिल्लदे सुख निद्दॆयन्नु माडुत्तिरुव नन्नन्नु नीनु एकॆ ऎब्बिसिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1702,6 +1920,11 @@ _हनुमान्‌जी बोले—_ भाई! मैं तो र
 And seeing him alone in that mighty forest, the undaunted athletic Bhima, of long arms, approached him with rapid strides, and uttered a loud shout like unto the thunder. And at that shout of Bhima, beasts and birds became all alarmed. The powerful Hanuman, however, opening his eyes partially looked at him (Bhima) with disregard, with eyes reddened with intoxication. And then smilingly addressing him, Hanuman said the following words, 'Ill as I am, I was sleeping sweetly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तिळिदिरुव नीनु ऎल्ल जीविगळिगू दयॆयन्नु तोरबारदे? प्राणियोनियल्लि हुट्टिद नमगॆ धर्मवेनॆंदु तिळियदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयं धर्मं न जानीमस्तिर्यग्योनिमुपाश्रिताः।  
@@ -1725,6 +1948,11 @@ And seeing him alone in that mighty forest, the undaunted athletic Bhima, of lon
 <details><summary>Ganguli</summary>
 
 Why hast thou awakened me? Thou shouldst show kindness to all creatures, as thou hast reason. Belonging to the animal species, we are ignorant of virtue. But being endued with reason, men show kindness towards creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ बुद्धिसंपन्नराद मनुष्यरु जीविगळिगॆ दयॆयन्नु तोरिसुत्तारॆ. बुद्धिवंतनाद नीनु हेगॆ तानॆ देह, मातु मत्तु मनस्सुगळन्नु कलुषितगॊळिसुव क्रूरकर्मवन्नॆसगि धर्मवन्नु घातिगॊळिसुत्तिरुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1752,6 +1980,11 @@ Why hast thou awakened me? Thou shouldst show kindness to all creatures, as thou
 Why do then reasonable persons like thee commit themselves to acts contaminating alike body, speech, and heart, and destructive of virtue?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निनगॆ धर्मवॆन्नुवुदेनॆंदु तिळिदिल्ल मत्तु नीनु वृद्धर सेवॆयन्नु माडिदंतिल्ल. निन्न अल्पबुद्धियिंद वनदल्लि वासिसुव मृगगळन्नु मेलॆब्बिसुत्तिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वं धर्मं विजानासि बुधा नोपासितास्त्वया।  
@@ -1777,6 +2010,11 @@ Why do then reasonable persons like thee commit themselves to acts contaminating
 Thou knowest not what virtue is, neither hast thou taken council of the wise. And therefore it is that from ignorance, and childishness thou destroyest the lower animals.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हेळु! नीनु यारु? मत्तु मनुष्यरु बारदे इरुव ई वनक्कॆ एकॆ बंदिद्दीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रूहि कस्त्वं किमर्थं वा किमिदं वनमागतः।  
@@ -1796,6 +2034,11 @@ Thou knowest not what virtue is, neither hast thou taken council of the wise. An
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लिंद मुंदॆ ई पर्वतवन्नेरलु साध्यविल्ल. वीर! सिद्धरिगल्लदे बेरॆ यारिगू होगलिक्कॆ आगुवुदिल्ल. निनगॆ मुंदॆ होगलिक्कॆ एनू इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1847,6 +2090,11 @@ Say, who art thou, and what for hast thou come to the forest devoid of humanity 
 This is the path of the celestials; it is ever impassable by mortals. Out of kindness, O hero, do I dissuade thee. Do thou hearken unto my words. Thou canst not proceed further from this place. Therefore, O lord, do thou desist. O chief of men, to-day in very way thou art welcome to this place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबलशालिये! निन्न मेलिन करुणॆयिंदागि मत्तु मित्रत्वदिंदागि नानु निन्नन्नु तडॆयुत्तिद्देनॆ. प्रभो! इल्लिंद मुंदॆ निनगॆ होगलु साध्यविल्ल. इल्लिये निल्लु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कारुण्यात् त्वामहं वीर वारयामि निबोध मे।  
@@ -1879,6 +2127,11 @@ This is the path of the celestials; it is ever impassable by mortals. Out of kin
 If thou think it proper to accept my words, do thou then, O best of men, rest here, partaking of fruits and roots, sweet as ambrosia, and do not have thyself destroyed for naught."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न मातन्नु स्वीकरिसुवॆ ऎंदादरॆ अमृतक्कॆ समानवाद ई फल मूलगळन्नु तिंदु हिंदिरुगु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वागतं सर्वथैवेह तवाद्य मनुजर्षभ।  
@@ -1890,6 +2143,11 @@ If thou think it proper to accept my words, do thou then, O best of men, rest he
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मानवशिरोमणे! आज यहाँ सब प्रकारसे तुम्हारा स्वागत है। ये अमृतके समान मीठे फल-मूल खाकर यहींसे लौट जाओ, अन्यथा व्यर्थ ही तुम्हारे प्राण संकटमें पड़ जायँगे। नरपुंगव! यदि मेरा कथन हितकर जान पड़े तो इसे अवश्य मानो॥९५-९६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि भीमकदलीशंडप्रवेशवॆंब नूरानल्वत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

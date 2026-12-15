@@ -14,6 +14,11 @@ title_full = "005 भगवान् श्रीकृष्णका द्व
 
 भगवान् श्रीकृष्णका द्वारकागमन, विराट और द्रुपदके संदेशसे राजाओंका पाण्डवपक्षकी ओरसे युद्धके लिये आगमन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+आग कृष्णनु “अवरु पांडवरॊंदिगॆ वर्तमानदल्लि हेगॆ नडॆदुकॊंडरू कुरु मत्तु पांडवरॊंदिगॆ नम्म संबंधवु समनादुदु” मत्तु “ऒंदुवेळॆ कुरुगळु न्यायदिंद शांतिगागि नडॆदुकॊंडरॆ ऒळ्ळॆयदु, इल्लवादरॆ दुर्योधनननु अमात्य-बांधवरॊडनॆ कृद्ध गांडीवधनुस्सिनिंद कॊनॆयन्नु काणुत्तानॆ” ऎंदु हेळि द्वारकॆगॆ तॆरळिदुदु (1-11). उळिद राजरू हिंदिरुगिदुदु (12-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "005 भगवान् श्रीकृष्णका द्व
 <details><summary>Ganguli</summary>
 
 "Krishna said, 'These worlds are worthy of the chief of the Somaka tribe, and are calculated to promote the interests of Pandu's son of immeasurable strength.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “सोमकर धुरंधर! राजरिगॆ तक्कुदाद मातिदु. महौजस पांडवन अर्थसिद्धिकरवादुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _(तत्पश्चात् भगवान्) श्रीकृष्ण
 <details><summary>Ganguli</summary>
 
 As we are desirous of adopting a politic course, this is, no doubt, our first duty; a man acting otherwise would be a great fool.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुनीतमार्गवन्नु बयसुववरिगॆ इदे मॊदलु माडबेकाद कार्य. अन्यथा नडॆदुकॊळ्ळुव मत्तु माडुव पुरुषनु बालिशने सरि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -95,6 +110,11 @@ As we are desirous of adopting a politic course, this is, no doubt, our first du
 But our relationship to both the Kurus and the Pandus is equal, howsoever these two parties may behave with each other.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु पांडवरॊंदिगॆ वर्तमानदल्लि हेगॆ नडॆदुकॊंडरू कुरु मत्तु पांडवरॊंदिगॆ नम्म संबंधवु समनादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं तु सम्बन्धकं तुल्यमस्माकं कुरुपाण्डुषु।  
@@ -120,6 +140,11 @@ But our relationship to both the Kurus and the Pandus is equal, howsoever these 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्नंतॆ नावॆल्लरू इल्लिगॆ विवाहार्थवागि आह्वानितरागि बंदिद्देवॆ. विवाहवु मुगिदु संतोषगॊंडु मनॆगळिगॆ होगोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते विवाहार्थमानीता वयं सर्वे तथा भवान्।  
@@ -143,6 +168,11 @@ But our relationship to both the Kurus and the Pandus is equal, howsoever these 
 <details><summary>Ganguli</summary>
 
 Both you and we have been invited here on the occasion of a marriage. The marriage having now been celebrated, let us go home well-pleased. You are the foremost of kings, both in years and learning; and here we all, no doubt are as if your pupils.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनादरो वयस्सिनल्लि मत्तु तिळुवळिकॆयल्लि राजरल्लॆल्ला हिरियवनु. आदुदरिंद इल्लिरुव नावॆल्लरू निन्न शिष्यरंतॆ ऎन्नुवुदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -170,6 +200,11 @@ Both you and we have been invited here on the occasion of a marriage. The marria
 Dhritarashtra has always entertained a great respect for you; and you are also a friend of the preceptors Drona and Kripa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु निन्नन्नु सततवागि बहळष्टु गौरविसुत्तानॆ. आचार्य द्रोण मत्तु कृपर गॆळॆयनू आगिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवन्तं धृतराष्ट्रश्च सततं बहु मन्यते।  
@@ -189,6 +224,11 @@ Dhritarashtra has always entertained a great respect for you; and you are also a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद इंदु पांडवार्थवागि संदेशवन्नु अवरिगॆ कळुहिसबेकॆंदु नानु निन्नल्लि केळिकॊळ्ळुत्तेनॆ. नीनु संदेशवन्नु कळुहिसबेकॆंदु नम्मॆल्लर निर्धार.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -220,6 +260,11 @@ Dhritarashtra has always entertained a great respect for you; and you are also a
 I, therefore, ask you to send a message (to the Kurus) in the interests of the Pandavas. We all resolve even upon this that you should send a message unto them. If that chief of the Kuru race should make peace on equitable terms, then the brotherly feelings between the Kuras and the Pandus will sustain no injury.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ कुरुपुंगवरु न्यायदिंद शांतिगागि नडॆदुकॊंडरॆ कुरु-पांडवर नडुविन सौभ्रातृत्ववु महा क्षयवन्नु हॊंदुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि तावच्छमं कुर्यान्न्यायेन कुरुपुङ्गवः।  
@@ -249,6 +294,11 @@ I, therefore, ask you to send a message (to the Kurus) in the interests of the P
 <details><summary>Ganguli</summary>
 
 If on the other hand, the son of Dhritarashtra should wax haughty and from folly refuse to make peace, then, having summoned others, summon us too.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लवादरॆ आ मंदबुद्धि मूढ दुर्योधनननु अमात्य-बांधवरॊडनॆ कृद्ध गांडीवधनुस्सिनिंद कॊनॆयन्नु काणुत्तानॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -322,6 +372,11 @@ The holder of Gadiva then will be fired with wrath and the dull-headed and wicke
 "Vaisampayana said, 'King Virata, then having honoured Krishna, sent him home with his followers and relatives.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर राज विराटनु वार्ष्णेयनन्नु सत्करिसि अवन गण बांधवरॊडनॆ मनॆगळिगॆ कळुहिसिकॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सत्कृत्य वार्ष्णेयं विराटः पृथिवीपतिः।  
@@ -345,6 +400,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And after Krishna had set out for Dwaraka, Yudhishthira and his followers, with king Virata, began to make preparations for war.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णनु द्वारकॆगॆ होद नंतर युधिष्ठिरनु तन्न अनुयायिगळॊंदिगॆ मत्तु राज विराटनॊंदिगॆ युद्धद ऎल्ल तयारिगळन्नू नडॆसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -372,6 +432,11 @@ And after Krishna had set out for Dwaraka, Yudhishthira and his followers, with 
 And Virata and his relatives sent word to all the monarchs, and king Drupada also did the same.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर विराटनु ऎल्ल भूमिपालरन्नू महीपति द्रुपदनन्नू बांधवरॊंदिगॆ कळुहिसिकॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सम्प्रेषयामास विराटः सह बान्धवैः।  
@@ -395,6 +460,11 @@ And Virata and his relatives sent word to all the monarchs, and king Drupada als
 <details><summary>Ganguli</summary>
 
 And at the request of those lions of the Kuru race, as also of the two kings of the Matsyas and the Panchalas, many lords of the earth possessed of great strength, came to the place with cheerful hearts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुसिंहर मत्तु मत्स्य-पांचालर मातिनंतॆ संतोषगॊंडु महाबल महीपालरु बंदु सेरिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -422,6 +492,11 @@ And at the request of those lions of the Kuru race, as also of the two kings of 
 And when the sons of Dhritarashtra heard that the Pandavas had collected a large army, they also assembled many rulers of the earth. And, O king, at that time the whole land became thronged with the rulers of the earth who were marching to espouse the cause of either the Kurus or the Pandavas. And the land was full of military bands composed of four kinds of forces.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडुपुत्ररु महाबलवन्नु ऒट्टुगूडिसिद्दारॆ ऎंदु केळिद धृतराष्ट्रपुत्रनू कूड महीपतिगळन्नु ऒट्टुगूडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा पाण्डुपुत्राणां समागच्छन्महद् बलम्।  
@@ -442,6 +517,11 @@ And when the sons of Dhritarashtra heard that the Pandavas had collected a large
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग कुरु-पांडवर कारणदिंद प्रयाणिसुत्तिद्द महीक्षितरिंद इडी भूमियु तुंबिहोयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -475,6 +555,11 @@ And when the sons of Dhritarashtra heard that the Pandavas had collected a large
 And from all sides the forces began to pour in. And the goddess Earth with her mountains and forests seemed to tremble beneath their tread.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लॆडॆयिंद बरुत्तिरुव आ वीरर नडुगॆयिंद पर्वत वनगळिंद कूडिद इडी भूमिदेवियु नडुगुत्तिरुवंतॆ तोरितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलानि तेषां वीराणामागच्छन्ति ततस्ततः ॥ १७ ॥  
@@ -506,6 +591,11 @@ And from all sides the forces began to pour in. And the goddess Earth with her m
 And the king of the Panchalas, having consulted the wishes of Yudhishthira, despatched to the Kurus his own priest, who was old both in years and understanding.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर युधिष्ठिरन मतदंतॆ पांचलनु प्रज्ञावंतनू वयोवृद्धनू आद तन्न पुरोहितनन्नु कुरुगळल्लिगॆ कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रज्ञावयोवृद्धं पाञ्चाल्यः स्वपुरोहितम्।  
@@ -515,6 +605,11 @@ And the king of the Panchalas, having consulted the wishes of Yudhishthira, desp
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर पांचालनरेशने युधिष्ठिरकी सम्मतिके अनुसार बुद्धि और अवस्थामें भी बढ़े-चढ़े अपने पुरोहितको कौरवोंके पास भेजा॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि उद्योग पर्वदल्लि पुरोहितयान ऎन्नुव ऐदनॆय अध्यायवु।
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

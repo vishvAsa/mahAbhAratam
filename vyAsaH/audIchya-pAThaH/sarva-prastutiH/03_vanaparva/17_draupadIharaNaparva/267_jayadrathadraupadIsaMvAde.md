@@ -14,6 +14,11 @@ title_full = "267 जयद्रथ और द्रौपदीका सं�
 
 जयद्रथ और द्रौपदीका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रौपदियन्नु बयसिद जयद्रथने मॊदलाद आ एळु मंदि राजरु पांडवर आश्रमवन्नु प्रवेशिसिदुदु (1-8). परस्परर कुशलवन्नु केळिद नंतर द्रौपदियु स्वयं युधिष्ठिरनु अवनिगॆ बॆळगिन ऊटवन्नु कॊडिसुत्तानॆंदु हेळलु, जयद्रथनु अवळिगॆ “नन्न रथवन्नेरि केवल सुखवन्ने हॊंदु” ऎंदू “अरण्यवासिगळाद पांडवरन्नु अनुमोदिसुवुदु निनगॆ तक्कुदल्ल” ऎंदू, मत्तु तन्न भार्यॆयागॆंदू हेळुवुदु (9-19). द्रौपदियु सिट्टिगॆद्दु हुब्बुगंटिक्कि, दूर सरिदु, नाचिकॆपडॆंदु हेळि गंडंदिरु बरुववरॆगॆ बंदवर चित्तवन्नु मोहगॊळिसलु मातुगळन्नु पोणिसुवुदु (20-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "267 जयद्रथ और द्रौपदीका सं�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "O Bharata, Kotikakhya related to those princes who had been waiting, all that had passed between him and Krishna. And hearing Kotikakhya's words, Jayadratha said to that scion of the race of Sivi, 'Having listened only to her speech, my heart has been lovingly inclined towards that ornament of womankind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! ऎल्ल राजरू कुळितल्लिगॆ होगि कोटिकाश्यनु हेळलु अवन मातुगळन्नु केळि सौवीरकनु शैब्यनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -67,6 +77,15 @@ _वैशम्पायनजी कहते हैं—_ भारत! प�
 <details><summary>Ganguli</summary>
 
 Why therefore, hast thou returned (thus unsuccessful)? I tell thee truly, O thou of mighty arms, that having once seen this lady, other women now seem to me like so many monkeys. I having looked at her, she has captivated my heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“सीमंतिनियर मुख्यळाद इवळल्लि नन्न मनस्सु रमिसुत्तिरलु नीनु हेगॆ ताने उत्तरिसिद अवळन्नु बिट्टु हिंदिरुगिदॆ?
+
+ई स्त्रीयन्नु नोडिद नंतर ननगॆ अन्य स्त्रीयरु मंगगळंतॆ तोरुत्तारॆ. महाबाहो! नानु निनगॆ सत्यवन्नु हेळुत्तिद्देनॆ.
+
+अवळ दर्शनदिंदले नन्न मनस्सु अवळिंद अपहृतवागिदॆ. शैब्य! अवळन्नु नोडिद नीनु आ कल्याणियु मनुष्यळो ऎन्नुवुदन्नु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -123,6 +142,13 @@ Why therefore, hast thou returned (thus unsuccessful)? I tell thee truly, O thou
 Do tell me, O Saivya, if that excellent lady is of the human kind.' Kotika replied, 'This lady is the famous princess Krishna, the daughter of Drupada, and the celebrated wife of the five sons of Pandu. She is the much esteemed and beloved and chaste wife of the sons of Pritha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कोटिकाश्यनु हेळिदनु: “इवळु राजपुत्रि द्रौपदि यशस्विनी कृष्णॆ. ऒट्टागि पडॆदिरुव पंच पांडवर महिषि.
+
+आ सर्व पार्थर बहु प्रियळाद सतियवळु. सौवीर! अवळन्नु नीनु नोडियायितु. ईग सुखियागि सुवीरक्कॆ हॊरडु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा वै द्रौपदी कृष्णा राजपुत्री यशस्विनी ॥ ५ ॥  
@@ -166,6 +192,11 @@ Taking her with thee, do thou proceed towards Sauvira!'"
 Vaisampayana continued, 'Thus addressed, the evil-minded Jayadratha, the king of Sindhu, Sauvira and other countries, said, 'I must see Draupadi.' And with six other men he entered that solitary hermitage, like a wolf entering the den of a lion. And he said unto Krishna, 'Hail to thee, excellent lady! Are thy husbands well and those, besides, whose prosperity thou always wishest.' Draupadi replied, 'Kunti's son king Yudhishthira of the race of Kuru, his brothers, myself, and all those of whom thou hast enquired of, are well. Is everything right with thy kingdom, thy government, exchequer, and thy army? Art thou, as sole ruler, governing with justice the rich countries of Saivya, Sivi, Sindhu and others that thou hast brought under thy sway? Do thou, O prince, accept this water for washing thy feet. Do thou also take this seat. I offer thee fifty animals for thy train's breakfast. Besides these, Yudhishthira himself, the son of Kunti, will give thee porcine deer and Nanku deer, and does, and antelopes, and Sarabhas, and rabbits, and Ruru deer, and bears, and Samvara deer and gayals and many other animals, besides wild boars and buffaloes and other animals of the quadruped tribe.' Hearing this Jayadratha replied, saying, 'All is well with me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु केळिद सौवीर-सिंधुगळ राज दुष्टभाव जयद्रथनु “द्रौपदियन्नु नोडोण” ऎंदु उत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः प्रत्युवाच पश्यामि द्रौपदीमिति ॥ ७ ॥  
@@ -194,6 +225,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु ऒंदु तोळवु सिंहद गुहॆयन्नु हॊगुवंतॆ एळु जनर जॊतॆ आ शून्य आश्रमवन्नु प्रवेशिसि कृष्णॆगॆ ई मातुगळन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -243,6 +279,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 By offering to provide our breakfast, thou hast in a manner actually done it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“वरारोहे! निनगॆ कुशलवागलि. निन्न पतिगळु आरोग्यदिंदिरुवरे? नीनु कुशलदिंदिरबेकॆंबुववरू कूड अनामयरागिद्दारॆये?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि ते कुशलं राजन् राष्ट्रे कोशे बले तथा॥१०॥  
@@ -279,6 +320,13 @@ _द्रौपदी बोली—_ राजन्! तुम स्वय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “राज! कौरव्य कुंतीपुत्र युधिष्ठिरनु, अवन तम्मंदिरु, नानू कूड मत्तु नीनु केळुव इतररू कुशलनागिद्दारॆ.
+
+नृपात्मज! ई पाद्यवन्नु मत्तु आसनवन्नु स्वीकरिसु. ई ऐदु जिंकॆगळन्नु निनगॆ बॆळगिन ऊटवन्नागि कॊडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कौरव्यः कुशली राजा कुन्तीपुत्रो युधिष्ठिरः।  
@@ -307,6 +355,11 @@ _द्रौपदी बोली—_ राजन्! तुम स्वय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वयं कुंतीपुत्र युधिष्ठिरनु निनगॆ कृष्णमृग, चुक्कॆगळन्नुळ्ळ जिंकॆ, शरभ, कोळि, मॊल, बिळीकालिन जिंकॆ, रुरु, संबर, हसुगळु, बहळ जिंकॆगळु, वराह, काडॆम्मॆ, मत्तु इतर मृगजातिगळन्नु कॊडुत्तानॆ.”
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -351,6 +404,15 @@ _द्रौपदी बोली—_ राजन्! तुम स्वय�
 Come now and ride my chariot and be completely happy. For it becomes not thee to have any regard for the miserable sons of Pritha who are living in the woods, whose energies have been paralysed, whose kingdom hath been snatched and whose fortunes are at the lowest ebb. A woman of sense like thee doth not attach herself to a husband that is poor. She should follow her lord when he is in prosperity but abandon him when in adversity. The sons of Pandu have for ever fallen away from their high state, and have lost their kingdom for all time to come. Thou hast no need, therefore, to partake of their misery from any regard for them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जयद्रथनु हेळिदनु: “इदागले नीनु बॆळगिन ऊटद ऎल्ल गौरववन्नू नीडिद्दीयॆ. बा. नन्न रथवन्नेरि केवल सुखवन्ने हॊंदु.
+
+गतचेतसराद, कृपणराद, संपत्तन्नु कळॆदुकॊंड अरण्यवासिगळाद पार्थरन्नु अनुमोदिसुवुदु निनगॆ तक्कुदल्ल.
+
+याव प्राज्ञ स्त्रीयू संपत्तन्नु कळॆदुकॊंडवरन्नु गंडंदिरागि सुखिसुवुदिल्ल. अवनु ऎत्तरक्कॆ होगुवाग ऎत्तरक्कॆ होगबेकु. मत्तु अवन संपत्तु कडॆमॆयादाग अवनॊंदिगॆ वासिसबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एहि मे रथमारोह सुखमाप्नुहि केवलम् ॥ १३ ॥  
@@ -390,6 +452,11 @@ _जयद्रथने कहा—_ आओ चलो, मेरे रथप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु संपत्तन्नु कळॆदुकॊंडिद्दारॆ. राज्यवन्नू कूड शाश्वतवागि कळॆदुकॊंडिद्दारॆ. पांडुपुत्रर मेलिन प्रेमदिंदागि नीनु क्लेशवन्नु अनुभविसुत्तिरुवॆया?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रिया विहीना राष्ट्राच्च विनष्टाः शाश्वतीः समाः।  
@@ -420,6 +487,11 @@ _जयद्रथने कहा—_ आओ चलो, मेरे रथप
 Therefore, O thou of beautiful hips, forsaking the sons of Pandu, be happy by becoming my wife, and share thou with me the kingdoms of Sindhu and Sauvira.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुश्रोणी! नन्न भार्यॆयागु. अवरन्नु त्यजिसि सुखवन्नु हॊंदु. नन्नॊंदिगॆ अखिल सिंधु सौवीरगळन्नु पडॆयुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भार्या मे भव सुश्रोणि त्यजैनान् सुखमाप्नुहि।  
@@ -445,6 +517,11 @@ Therefore, O thou of beautiful hips, forsaking the sons of Pandu, be happy by be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हृदयवन्नु कंपिसुव सिंधुराजन ई मातुगळन्नु केळि कृष्णॆयु तन्न हुब्बुगळन्नु गंटिक्कि दूर होदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्ता सिन्धुराजेन वाक्यं हृदयकम्पनम्।  
@@ -464,6 +541,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अपमानिसुवंतॆ अवन आ मातन्नु कडॆगणिसि सुमध्यमॆयु सैंधवनिगॆ हेळिदळु: “हागॆ मातनाडबेड! नाचिकॆपडु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -488,6 +570,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, "Hearing these frightful words of the king of Sindhu, Krishna retired from that place, her face furrowed into a frown owing to the contraction of her eye-brows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पतियंदिरु ईगले बरलि ऎंदु बयसुत्ता आ अनिंदितॆयु पररन्नु विलोभगॊळिसलु मातल्लि मातुगळन्नु पोणिसतॊडगिदळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -588,6 +675,11 @@ Art thou not ashamed? Be on thy guard!' And that lady of irreproachable characte
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _जयद्रथ बोला—_ कृष्णे! तुम राजाओंका धर्म नहीं जानती। मनीषी पुरुषोंका कथन है कि इस संसारमें स्त्रियाँ तथा रत्न सर्वसाधारणकी वस्तुएँ हैं॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि द्रौपदीहरणपर्वदल्लि जयद्रथद्रौपदीसंवाददल्लि इन्नूराऐवत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

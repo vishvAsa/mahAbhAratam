@@ -14,6 +14,11 @@ title_full = "005 पंचमहाभूतों तथा सुदर्श
 
 पंचमहाभूतों तथा सुदर्शनद्वीपका संक्षिप्त वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+संजयनु पंचभूतगळन्नु वर्णिसि (1-11), सुदर्शन द्वीपवन्नु संक्षिप्तवागि वर्णिसुवुदु (12-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,13 @@ title_full = "005 पंचमहाभूतों तथा सुदर्श
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said,--'The names of rivers and mountains, O Sanjaya, as also of provinces, and all other things resting on the earth, and their dimensions, O thou that are acquainted with the measures of things of the earth in its entirety and the forests, O Sanjaya, recount to me in detail.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! प्रमाणज्ञ! भूमियन्नु आश्रयिसिरुव नदिगळ, पर्वतगळ, जनपदगळ मत्तु अन्यर हॆसरुगळन्नू, पृथ्वियल्लिरुव ऎल्लवुगळ निखिल काननगळ प्रमाणगळन्नू हेळु संजय!” [^bmr_06_006_6_1]
+
+[^bmr_06_006_6_1]: ई अध्यायद विषयवन्नु साधारण इल्लि इद्दंतॆये पद्म महा पुराणद आदिखंडद ३नॆय अध्यायदल्लियू बरुत्तदॆ. (श्री जयचामराजेंद्र ग्रंथमाला, नं. 16, पद्म महा पुराणं - संस्कृतदल्लि मूल, कन्नड अर्थानुवाद, आदिखंड, अनुवादकरु - बेलद कॆरॆ सूर्यनारायण शास्त्रि, मैसूरु, बॆंगळूरु प्रॆस् ब्रांच्, 1944).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -89,6 +101,11 @@ _धृतराष्ट्र बोले—_ संजय! नदियो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “महाराज! ई ऐदु समान महाभूतगळु कूडि जगत्तिन सर्ववू इवॆयॆंदु मनीषिणरु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चेमानि महाराज महाभूतानि संग्रहात्।  
@@ -121,6 +138,13 @@ _संजय बोले—_ महाराज! इस पृथ्वीप�
 These elements, are space, air, fire, water, and earth. Their (respective) attributes are sound, touch, vision, taste, and scent. Every one of these elements possesses (in addition to what is especially its own) the attribute or attributes of that or those coming before it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमि, नीरु, वायु, अग्नि, आकाश इवु तुदियिंद ऒंदॊंदु गुणदिंद अधिकवादवुगळु[^bmr_06_006_6_2]. मॊदलु भूमियन्नु हेळलु कारणवेनॆंदरॆ अदु समस्तगुणगळिंदलू कूडिदॆ.
+
+[^bmr_06_006_6_2]: भूमियिंद प्रारंभिसि इवुगळल्लि मॊदलनॆयदु ऎरडनॆयदक्किंत, ऎरडनॆयदु मूरनॆयदक्किंत, मूरनॆयदु नाल्कनॆयदक्किंत मत्तु नाल्कनॆयदु ऐदनॆयदक्किंत हॆच्चु गुणवुळ्ळद्दागिरुत्तदॆ. इदन्नु हीगू विवरिसबहुदु - आकाशाद्वायुः; वायोरग्निः; अग्नेरापः; अद्भैः पृथिवी। ऎंबुदु श्रुतिवचन. आकाशदिंद वायुविन उत्पत्तियागुत्तदॆ. आकाशक्कॆ ऒंदु गुणविद्दरॆ वायुविगॆ ऎरडु गुणगळिवॆ. हीगॆ भूमियल्लि ऐदु गुणगळिवॆ. आदुदरिंद भूमिये अधिकवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूमिरापस्तथा वायुरग्निराकाशमेव च ।  
@@ -145,6 +169,11 @@ These elements, are space, air, fire, water, and earth. Their (respective) attri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तत्ववेदि ऋषिगळु भूमिगॆ शब्ध, स्पर्ष, रूप, रस, मत्तु ऐदनॆयदागि गंध - ई ऎल्ल गुणगळू इवॆयॆंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -177,6 +206,13 @@ These elements, are space, air, fire, water, and earth. Their (respective) attri
 The earth, therefore, is the foremost of them all, possessing as it does the attributes of all the other four, besides what is specially its own, as said by Rishis acquainted with truth. There are four attributes, O king, in water. Scent does not exist in it. Fire has three attributes viz., sound, touch, and vision. Sound and touch belong to air, while space has sound alone.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! जलदल्लि नाल्कु गुणगळिवॆ. अदरल्लि गंधविल्ल. तेजस्सिगॆ शब्ध, स्पर्श मत्तु रूप ई मूरु गुणगळिवॆ. वायुविगॆ शब्ध मत्तु स्पर्शगळु गुणगळु. आकाशदल्लि शब्ध मात्र इदॆ[^bmr_06_006_6_3].
+
+[^bmr_06_006_6_3]: आकाशवन्नु वायुविनिंद प्रत्येकिसबहुदु. आदरॆ वायुवन्नु आकाशदिंद प्रत्येकिसलु साध्यविल्ल. वायुवु आकाशजन्मवादुदु. वायुवु आकाशद गुणवन्नु हॊंदिरुत्तदॆ. जॊतॆगॆ तन्नदे गुणवन्नू हॊंदिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चत्वारोऽप्सु गुणा राजन् गन्धस्तत्र न विद्यते।  
@@ -205,6 +241,13 @@ The earth, therefore, is the foremost of them all, possessing as it does the att
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इवु ई ऐदु महाभूतगळल्लिरुव ऐदु गुणगळु. इवुगळन्नु आधरिसिये लोकगळु इवॆ मत्तु सर्व लोकगळु इवुगळ मूलकवे नडॆदुकॊळ्ळुत्तवॆ[^bmr_06_006_6_4].
+
+[^bmr_06_006_6_4]: महाभूतेषु पंचभूत्मकेषु सर्वेषु लोकेषु भोग्य वस्तुषु शरीरादि घटांतेषु एते पंचगुणाः संति। पंचभूतात्मकवाद सर्वलोकगळल्लियू, घटांतवाद शरीरादि भोग्य वस्तुगळल्लियू ई ऐदु गुणगळिवॆ. एते के? इवुगळु यावुवु? येषु गुणेषु भोक्तारो भूताः नित्यनिर्वृत्ताश्चेतनाः पुरुषाः प्रतिष्ठिताः। ई गुणगळल्लिये इरुववुगळ भोक्तार पुरुषनु चेतननागि नित्य निवृत्तनागि प्रतिष्ठितनागिरुत्तानॆ. देहेंद्रियादीन् भोग्यानधिष्ठाय चेतनाः शब्धादीनि भोग्यंतराणि भुंजते। भोग्यवस्तुगळाद देहेंद्रियगळल्लि नॆलॆसिरुव चेतनगळु भोग्यगगळन्नु भोगिसुत्तवॆ. देहादीनामपि भोगोपकरणत्वात् भोग्यत्वमेव न भोक्तत्वं।। देहगळू भोगक्कॆ उपकरणगळादुदरिंद भोग्यवस्तुगळे. पंचभूतगळ भोक्तृवे चेतन.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते पञ्च गुणा राजन् महाभूतेषु पञ्चसु।  
@@ -232,6 +275,13 @@ The earth, therefore, is the foremost of them all, possessing as it does the att
 <details><summary>Ganguli</summary>
 
 These five attributes, O king, exist (in this way) in the five principal elements depending on which all creatures in the universe exist.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यावाग ई पंचभूतगळु समानरूपदल्लिरुत्तवॆयो आग अवुगळु परस्पर कूडुवुदिल्ल[^bmr_06_006_6_5]. ई पंचभूतगळु न्यूनाधिक भावगळन्नु हॊंदिदाग अवु परस्पर सेरुववु. आग प्राणिगळु देहधारणॆ माडुववु. हागागदे देहवे उत्पन्नवागुवुदिल्ल.
+
+[^bmr_06_006_6_5]: समस्य भावः साम्यं ब्रह्मभावः। सर्वसमत्वद भाववे ब्रह्मभाव. सम आत्मेति विद्यात्। निर्दोषं हि समः ब्रह्म। भोक्तृ भोग्ययोर्यदा सुषुप्तिप्रलयसमाधिमोक्षेषु ब्रह्मभावो भवति तदा ते उभे अन्योन्यं नाभिवर्तंते।। भोक्तृ मत्तु भोग्यगळिगॆ अंदरॆ पंचभूतात्मकवाद शरीर वुत्तु चेतनगळिगॆ यावाग सुषुप्ति-प्रलय-समाधि-मोक्षगळ ब्रह्मभाववु बरुत्तदॆयो आग अवुगळ नडुवॆ भोग्य-भोक्तृगळ संबंधविरुवुदिल्ल. व्यवहारतो विद्यमानपि भोग्यं भोक्तारं नोपसर्पति। व्यवहारिकवागि चेतनवु शरीरदल्लि नॆलॆसिकॊंडिद्दरू भोग्यगळु (विषयेंद्रियगळु) चेतनद समीप सरियुवुदिल्ल. नापिभोक्ताऽलुप्तदृगपि भोगाय तनस्य देहेंद्रियादेरभावात् भोग्यजातमुपसर्पतीत्यर्थः।। शरीरक्कॆ कण्णुगळिद्दरू कूड समाधिस्थितियल्लि देहेंद्रियगळ अभावविरुवुदरिंद चेतनवु भोग्यवस्तुगळ कडॆ होगुवुदिल्ल. सर्वः खल्विदं ब्रह्म ऎंबंतॆ इंद्रिय सहितवाद शरीरवू ब्रह्मवागिबिडुत्तदॆ. भोज्य-भोक्तृगळ व्यत्यासवे इरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -288,6 +338,15 @@ They exist separately and independently when there is homogeneity in the univers
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इवु क्रमवागि नाश हॊंदि अदर हिंदिनदन्नु होगि सेरिकॊळ्ळुत्तवॆ[^bmr_06_006_6_6]. आकाशद कडॆयिंद प्रतियॊंदू तम्म हिंदिनवुगळिंद हुट्टिकॊळ्ळुत्तवॆ. इवॆल्लवुगळ अपरिमित रूपगळु ईश्वरनिंदले हुट्टुत्तवॆ[^bmr_06_006_6_7].
+
+[^bmr_06_006_6_6]: पृथ्वियु जलदल्लि, जलवु तेजस्सिनल्लि, तेजस्सु वायुविनल्लि मत्तु वायुवु आकाशदल्लि.
+
+[^bmr_06_006_6_7]: ब्रह्म (ईश्वर) निंद आकाश, आकाशदिंद वायु, वायुविनिंद तेजस्सु, तेजस्सिनिंद जल, जलदिंद भूमि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आनुपूर्व्या विनश्यन्ति जायन्ते चानुपूर्वशः।  
@@ -316,6 +375,13 @@ They exist separately and independently when there is homogeneity in the univers
 <details><summary>Ganguli</summary>
 
 All of these are immeasurable, their forms being Brahma itself. In the universe are seen creatures consisting of the five elements. Men endeavour to ascertain their proportions by exercising their reason. Those matters, however, that are inconceivable, should never be sought to be solved by reason.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भिन्न-भिन्न लोकगळल्लि पांचभौतिक धातुगळु कंडुबरुत्तवॆ. अवुगळ प्रमाणवॆष्टॆंदु मनुष्यनु तर्कदिंद मात्र ऊहिसिकॊळ्ळबहुदु[^bmr_06_006_6_8].
+
+[^bmr_06_006_6_8]: सिद्धा अपि यत्र ब्रह्मांडं भित्वा गच्छंति तत्रापि वासनामयधातवो व्यक्तयः पांचभौतिका दृश्यंते अतः अपरिमेया एव ते।। सिद्ध पुरुषरु ब्रह्मांडवन्नु भेदिसिकॊंडु होदरू अल्लि कूड पंचभूतात्मिक वासनामय धातुगळु काणुत्तवॆ. आदुदरिंदले अवरु पंचभूतगळु अपरिमेयवॆंदु वर्णिसिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -354,6 +420,13 @@ That which is above (human) nature is an indication of the inconceivable. [^g6_6
 [^g6_6_5_2_n3]: The order of destruction is that earth merges into water, water into fire, fire into air, and air into space. And so the order of birth is that from space arises air, from air arises fire, from fire arises water, and from water arises earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अचिंत्यवागिरुव भाव[^bmr_06_006_6_9]गळन्नु तर्कदिंद साधिसबारदु. प्रकृतिगू आचॆयिरुवुदु, भिन्नवादुदु अचिंत्यद लक्षण.
+
+[^bmr_06_006_6_9]: भावाः ऎन्नुवुदक्कॆ व्याख्यानकाररु जगज्जन्मोपादननिमित्तपरिमाणधर्माधर्मादयः। - जगत्तु, जन्म, मूलकारण, निमित्त, परिमाण, धर्म मत्तु अधर्मगळु - ऎंदु अर्थमाडिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अचिन्त्याः खलु ये भावा न तांस्तर्केण साधयेत्।  
@@ -382,6 +455,13 @@ That which is above (human) nature is an indication of the inconceivable. [^g6_6
 <details><summary>Ganguli</summary>
 
 "'O son of Kuru's race, I will, however, describe to thee the island called Sudarsana. This island, O king, is circular and of the form of a wheel. It is covered with rivers and other pieces of water and with mountains looking like masses of clouds, and with cities and many delightful provinces. It is also full of trees furnished with flowers and fruits, and with crops of diverse kinds and other wealth. And it is surrounded on all sides with the salt ocean. As a person can see his own face in a mirror, even so is the island called Sudarsana seen in the lunar disc.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरू कुरुनंदन! निनगॆ सुदर्शन द्वीपद कुरितु हेळुत्तेनॆ. ई द्वीपवु चक्रदंतॆ गुंडागिरुवुदु[^bmr_06_006_6_10].
+
+[^bmr_06_006_6_10]: सुदर्शनो नाम जंबूवृक्षविशेषः तन्नामांकितोऽयं द्वीपः - ऒंदु जातिय जंबूवृक्षक्कॆ सुदर्शन ऎंदु हॆसरु. ई हॆसरिन द्वीप ऎंदु वाख्यानकाररु अर्थमाडिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -414,6 +494,11 @@ That which is above (human) nature is an indication of the inconceivable. [^g6_6
 <details><summary>Ganguli</summary>
 
 Two of its parts seem to be a peepul tree, while two others look like a large hare. It is surrounded on all sides with an assemblage of every kind of deciduous plants. Besides these portions, the rest is all water.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदु नदीजलगळिंद, मोडगळंतिरुव पर्वतगळिंद, विविधाकारद पुरगळिंद, रम्य जनपदगळिंद, पुष्पफलगळन्नु नीडुव वृक्षगळिंद तुंबिकॊंडिदॆ. धन-धान्यगळिंद संपन्नवागिदॆ. ऎल्ल कडॆगळिंदलू लवण समुद्रदिंद सुत्तुवरॆयल्पट्टिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -451,6 +536,11 @@ Two of its parts seem to be a peepul tree, while two others look like a large ha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कन्नडियल्लि मनुष्यनु तन्न मुखवन्नु हेगॆ काणुत्तानो हागॆ सुदर्शन द्वीपवु चंद्रमंडलदल्लि काणुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा हि पुरुषः पश्येदादर्शे मुखमात्मनः।  
@@ -479,6 +569,11 @@ Two of its parts seem to be a peepul tree, while two others look like a large ha
 <details><summary>Ganguli</summary>
 
 What remains I will describe to thee shortly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदर ऎरडु भागगळ ऒंदरल्लि अश्वत्थवृक्षविदॆ. इन्नॊंदरल्लि दॊड्ड मॊलविदॆ. ई खंडगळु ऎल्ल औषधिगळिंद तुंबिकॊंडिवॆ. ई भागगळन्नु बिट्टरॆ उळिद भागगळल्लि केवल नीरिदॆ. संक्षिप्तवागि हेळिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -528,6 +623,11 @@ The rest I will speak of afterwards. Listen now to this that I describe in brief
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इन सबको छोड़कर शेष स्थान जलमय समझना चाहिये। इससे भिन्न संक्षिप्त भूमिखण्ड बताया जाता है। उस खण्डका मैं संक्षेपसे वर्णन करता हूँ, उसे सुनिये॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्मपर्वदल्लि जंबूखंडविनिर्माणपर्वदल्लि सुदर्शनद्वीपवर्णन ऎन्नुव आरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

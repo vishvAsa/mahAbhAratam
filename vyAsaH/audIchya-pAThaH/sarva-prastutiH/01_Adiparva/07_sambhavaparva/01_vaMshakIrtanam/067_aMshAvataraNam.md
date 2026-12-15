@@ -32,6 +32,11 @@ title_full = "067 देवता और दैत्य आदिके अं�
 
 देवता और दैत्य आदिके अंशावतारोंका दिग्दर्शन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अंशावतरण (1-102).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -55,6 +60,11 @@ title_full = "067 देवता और दैत्य आदिके अं�
 (Sambhava Parva continued)
 
 "Janamejaya said, 'O worshipful one, I wish to hear from thee in detail about the birth, among men, of the gods, the Danavas, the Gandharvas, the Rakshasas, the lions, the tigers, and the other animals, the snakes, the birds, and in fact, of all creatures. I wish also to hear about the acts and achievements of those, in due order, after they became incarnate in human forms.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “भगवन्! देव, दानव, यक्ष, राक्षस मत्तु अन्य ऎल्ल महात्मर तत्वगळिंद मनुष्यरल्लि जन्म-कर्मगळु नडॆदिद्दुदर कुरितु केळ बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -104,6 +114,15 @@ _जनमेजयने कहा—_ भगवन्! मैं मनुष�
 "Vaisampayana said, 'O king of men, I shall first tell thee all about those celestials and Danavas that were born among men--The first of Danavas, who was known by the name of Viprachitti, became that bull among men, noted as Jarasandha. And, O king, that son of Diti, who was known as Hiranyakasipu, was known in this world among men as the powerful Sisupala.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “मनुष्येंद्र! मनुष्यरल्लि अवतरिसिद देवतॆगळु मत्तु दानवर कुरितु ऎल्लवन्नू हेळुत्तेनॆ. मॊदलु दानवर कुरितु हेळुत्तेनॆ.
+
+विप्रचित्ति ऎंदु ख्यातनागिद्द दानवर्षभनु मनुजर्षभ जरासंधनॆंदु विख्यातनादनु.
+
+राजन्! दितिय पुत्र हिरण्यकशिपुवु मनुष्यलोकदल्लि नरर्षभ शिशुपालनागि जनिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मानुषेषु मनुष्येन्द्र सम्भूता ये दिवौकसः।  
@@ -146,6 +165,25 @@ _वैशम्पायनजी बोले—_ नरेन्द्र! �
 He who had been known as Samhlada, the younger brother of Prahlada, became among men the famous Salya, that bull amongst Valhikas. The spirited Anuhlada who had been the youngest became noted in the world as Dhrishtaketu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संह्लादनॆंदु विख्यात प्रह्लादन अनुजनु बाह्लीकपुंगव शल्यनागि जनिसिदनु.
+
+सहोदररल्लि किरियव तेजस्वि अनुह्लादनु मनुजेश्वर धृष्टकेतुवॆंदु ख्यातनादनु.
+
+राजन्! शिबि ऎंब हॆसरिनिंद करॆयल्पट्ट दितिय मगनु भूमिय मेलॆ द्रुम ऎंब पार्थिवनागि विख्यातनादनु.
+
+बाष्कल ऎंब हॆसरिन असुरसत्तमनु भगदत्तनॆंब मनुजेश्वरनागि ख्याति हॊंदिदनु.
+
+राजन्! अयःशिर, अश्वशिर, वीर्यवान् अयःशंकु, गगनमूर्धा मत्तु ऐदनॆयवनु वेगवान् ई ऐवरु वीर्यवंत महासुररु केकयरल्लि महात्म पार्थिवर्षभसत्तमरागि जनिसिदरु.
+
+इन्नॊब्ब प्रतापवान् केतुमाननॆंदु विख्यात असुरनु पृथ्वियल्लि अमितौजनॆंब राजनागि ख्यातनादनु.
+
+श्रीमान् स्वर्भानुवॆंदु विख्यात महासुरनु उग्रकर्मि उग्रसेननॆंब नराधिपनागि ख्यातनादनु.
+
+अश्व ऎंदु विख्यात श्रीमान् महासुरनु महा वीर्यपराक्रमि अशोक ऎंब हॆसरिन राजनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संह्राद इति विख्यातः प्रह्रादस्यानुजस्तु यः।  
@@ -181,6 +219,25 @@ He who had been known as Samhlada, the younger brother of Prahlada, became among
 And, O king, that son of Diti who had been known as Sivi became on earth the famous monarch Druma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ दैत्यन तम्म राज अश्वपतियु मनुजर्षभ हार्दिक्य राजनादनु.
+
+वृशपर्वनॆंदु विख्यात श्रीमान् महासुरनु पृथ्वियल्लि दीर्घप्रज्ञनॆंब राजनागि ख्यातिगॊंडनु.
+
+राजन्! वृषपर्वन अनुज अजकनु पृथ्वियल्लि नृप मल्लनागि विख्यातनादनु.
+
+अश्वग्रीवनॆंदु ख्यात सत्ववान् महासुरनु पृथ्वियल्लि नृप रोचमाननागि ख्याति हॊंदिदनु.
+
+राजन्! मतिवंतनू कीर्तिवंतनू आद सूक्ष्मनु बृहंत ऎन्नुव पार्थिवनागि विख्यातनादनु.
+
+तुहुंडनॆंदु विख्यात असुरोत्तमनु नराधिप सेनाबिंदुवॆंदु ख्यातनादनु.
+
+इसृपा ऎंब अधिक बलशालि असुरनु भूमियल्लि अतिविक्रम पापजि ऎंब हॆसरिन राजनागि विख्यातनादनु.
+
+एकचक्र ऎंदु ख्यात महासुरनु क्षितियल्लि प्रतिविंद्य ऎंब हॆसरिनल्लि ख्यातनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु राजञ्छिबिर्नाम दैतेयः परिकीर्तितः।  
@@ -210,6 +267,23 @@ And, O king, that son of Diti who had been known as Sivi became on earth the fam
 <details><summary>Ganguli</summary>
 
 And he who was known as the great Asura Vashkala became on earth the great Bhagadatta.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिहरनू वीरनू दानवोत्तमनू आद हरनु मनुजर्षभ सुवास्तुवागि जनिसि विख्यातनादनु.
+
+शत्रुपक्षक्षयंकरनू महातेजस्वियू आद अहरनु भूमियल्लि बाह्लीक ऎंब हॆसरिन राजनादनु.
+
+असुरोत्तम चंद्रवक्षस निचंद्रनु मुंजकेशनॆंब श्रीमान पार्थिवनागि ख्यातिहॊंदिद्दनु.
+
+युद्धदल्लि अजेयनाद निकुंभनु भूमियल्लि महामति, श्रेष्ठ भूमिपति देवाधिपनॆंदु हुट्टि विश्रुतनादनु.
+
+दैत्यरल्लि शरभ ऎंब हॆसरिन महासुरनु नररल्लि पौरव ऎंब हॆसरिन राजर्षियादनु.
+
+असुररल्लि ऎरडनॆय शलभनु प्रह्राद ऎंब हॆसरिनल्लि बाह्लीक नराधिपनादनु.
+
+लोकगळल्लि दितिजश्रेष्ठ ताराधिपनंतिद्द चंद्रनु नृपसत्तम राजर्षि ऋषिक ऎंब हॆसरन्नु पडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -309,6 +383,25 @@ The great and fortunate Asura who was known as Vrishaparvan became noted on eart
 And, O king, the great Asura of exceeding energy, the fortunate Kupatha, was born on earth as the famous monarch Suparswa. The great Asura, O king, who was called Kratha, was born on earth as the royal sage Parvateya of form resplendent like a golden mountain. He amongst the Asura who was known as Salabha the second, became on earth the monarch Prahlada in the country of the Valhikas. The foremost, among the sons of Diti known by the name of Chandra and handsome as the lord of the stars himself, became on earth noted as Chandravarman, the king of the Kamvojas. That bull amongst the Danavas who was known by the name of Arka became on earth, O king, the royal sage Rishika. That best of Asuras who was known as Mritapa became on earth, O best of kings, the monarch, Pascimanupaka. That great Asura of surpassing energy known as Garishtha became noted on earth as king Drumasena. The great Asura who was known as Mayura became noted on earth as the monarch Viswa. He who was the younger brother of Mayura and called Suparna became noted on earth as the monarch, Kalakirti. The mighty Asura who was known as Chandrahantri became on earth the royal sage Sunaka. The great Asura who was called Chandravinasana became noted on earth as the monarch, Janaki. That bull amongst the Danavas, O prince of the Kuru race, who was called Dhirghajihva, became noted on earth as Kasiraja.
 
 The Graha who was brought forth by Sinhika and who persecuted the Sun and the Moon became noted on earth as the monarch Kratha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मृतप ऎंदु विख्यात असुरोत्तमनु नृपसत्तम नृप पश्चिमानूपकनॆंदु तिळि.
+
+महासुररल्लि प्रख्यात महातेजस्वि गविष्ठनु पृथ्वियल्लि द्रुमसेननॆंब नृपनागि ख्यातिहॊंदिदनु.
+
+महासुररल्लि विख्यात श्रिमान् मयूरनु पृथ्विवीपति विश्व ऎंदु विख्यातनादनु.
+
+सुपर्णनॆंदु विख्यात अवन तम्मनु पृथ्वियल्लि कालकीर्ति ऎंब राजनागि ख्यातनादनु.
+
+असुरप्रवररल्लि चंद्रहंतनॆंदु कीर्तितनादवनु शुनक ऎंब हॆसरिन नराधिप राजर्षियादनु.
+
+चंद्रविनाशननॆंदु ख्यातिहॊंदिद्द महासुरनु जानकि ऎंब हॆसरिन नराधिप राजर्षियादनु.
+
+कौरव्य! दानवर्षभनॆंदु करॆयल्पट्ट दीर्घजिह्वनु पृथ्वियल्लि पृथ्वीपति काशिराजनॆंदु ख्यातनादनु.
+
+सिंहिकॆयल्लि हुट्टि सूर्यचंद्रर मर्दनमाडिद ग्रहवु मनुजाधिप क्राथ ऎंदु विख्यातनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -473,6 +566,11 @@ The Graha who was brought forth by Sinhika and who persecuted the Sun and the Mo
 The eldest of the four sons of Danayu, who was known by the name of Vikshara, became known on earth the spirited monarch, Vasumitra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनायुविन नाल्वरु मक्कळल्लि हिरियवनाद वसुमित्रनु विक्षरनॆंब हॆसरिन तेजस्वि नृपनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दनायुषस्तु पुत्राणां चतुर्णां प्रवरोऽसुरः।  
@@ -496,6 +594,11 @@ The eldest of the four sons of Danayu, who was known by the name of Vikshara, be
 <details><summary>Ganguli</summary>
 
 The second brother of Vikshara, the great Asura, was born on earth as the king of the country, called Pandya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! विक्षर महासुरन ऎरडनॆय तम्मनु नृप पांसुराष्ट्राधिपनागि विशृतनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -523,6 +626,11 @@ The second brother of Vikshara, the great Asura, was born on earth as the king o
 That best of Asuras who was known by the name of Valina became on earth the monarch Paundramatsyaka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलवीरनॆंदु ख्यात असुरोत्तमनु पौंड्रमत्स्यकनॆंब नराधिपनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बली वीर इति ख्यातो यस्त्वासीदसुरोत्तमः।  
@@ -546,6 +654,11 @@ That best of Asuras who was known by the name of Valina became on earth the mona
 <details><summary>Ganguli</summary>
 
 And, O king, that great Asura who was known as Vritra became on earth the royal sage known by the name of Manimat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! वृत्र ऎंदु विख्यात महासुरनु मणिमान् ऎंब हॆसरिन राजर्षि नराधिपनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -573,6 +686,11 @@ And, O king, that great Asura who was known as Vritra became on earth the royal 
 That Asura who was the younger brother of Vritra and known as Krodhahantri became noted on earth as king Danda.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन तम्म क्रोधहंतनु भूमियल्लि नृपति दंडनॆंदु अभिविख्यातनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोधहन्तेति यस्तस्य बभूवावरजोऽसुरः ।  
@@ -596,6 +714,11 @@ That Asura who was the younger brother of Vritra and known as Krodhahantri becam
 <details><summary>Ganguli</summary>
 
 That other Asura who was known by the name Krodhavardhana became noted on earth as the monarch, Dandadhara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्रोधवर्धननॆन्नुववनु दंडधारनॆंब मनुजेश्वरनागि ख्यातनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -623,6 +746,11 @@ That other Asura who was known by the name Krodhavardhana became noted on earth 
 The eight sons of the Kaleyas that were born on earth all became great kings endued with the prowess of tigers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालकायन ऎंटु पुत्ररु शार्दूलसमविक्रम नराधिप राजशार्दूलरागि जनिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालेयानां तु ये पुत्रास्तेषामष्टौ नराधिपाः।  
@@ -646,6 +774,11 @@ The eight sons of the Kaleyas that were born on earth all became great kings end
 <details><summary>Ganguli</summary>
 
 The eldest of them all became king Jayatsena in Magadha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई ऎंटु कालकेय महासुररल्लि मॊदलनॆयवनु मगधद श्रीमान् राज जयत्सेननादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -679,6 +812,11 @@ The eldest of them all became king Jayatsena in Magadha.
 The second of them, in prowess, like Indra, became noted on earth as Aparajita.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरल्लि ऎरडनॆयवनु श्रीमान् इंद्रन सम नराधिप अपराजितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वितीयस्तु ततस्तेषां श्रीमान् हरिहयोपमः।  
@@ -702,6 +840,11 @@ The second of them, in prowess, like Indra, became noted on earth as Aparajita.
 <details><summary>Ganguli</summary>
 
 The third of them, endued with great energy and power of producing deception, was born on earth as the king of the Nishadas gifted with great prowess.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! महाबाहुवाद मूरनॆय महासुरनु भुवियल्लि भीमपराक्रमि निषादाधिपतियागि जनिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -729,6 +872,11 @@ The third of them, endued with great energy and power of producing deception, wa
 That other amongst them who was known as the fourth was noted on earth as Srenimat, that best of royal sages.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरल्लि इन्नॊब्ब नाल्कनॆयवनु भूमियल्लि राजर्षिसत्तम श्रेणिमान् ऎंदु विख्यातनागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामन्यतमो यस्तु चतुर्थः परिकीर्तितः।  
@@ -752,6 +900,11 @@ That other amongst them who was known as the fourth was noted on earth as Srenim
 <details><summary>Ganguli</summary>
 
 That great Asura amongst them who was the fifth, became noted on earth as king Mahanjas, the oppressor of enemies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवरल्लि ऐदनॆय महासुरनु परंतप महौज ऎंदु विख्यातनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -779,6 +932,11 @@ That great Asura amongst them who was the fifth, became noted on earth as king M
 That great Asura possessing great intelligence who was the sixth of them became noted on earth as Abhiru, that best of royal sages.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आरनॆय मतिवंत महासुरनु भूमियल्लि राजर्षिसत्तम अभीरु ऎंदु विख्यातनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्ठस्तु मतिमान् यो वै तेषामासीन्महासुरः।  
@@ -804,6 +962,11 @@ That great Asura possessing great intelligence who was the sixth of them became 
 The seventh of them became known throughout earth, from the centre to the sea, as king Samudrasena well acquainted with the truths of the scriptures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदे गणदल्लिद्द ऒब्बनु भूमियल्लि सागर पर्यंतवू प्रसिद्ध धर्मार्थतत्ववन्नु तिळिदिद्द नृपति समुद्रसेननादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुद्रसेनस्तु नृपस्तेषामेवाभवद् गणात् ।  
@@ -827,6 +990,11 @@ The seventh of them became known throughout earth, from the centre to the sea, a
 <details><summary>Ganguli</summary>
 
 The eighth of the Kaleyas known as Vrihat became on earth a virtuous king ever engaged in the good of all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ कालेयरल्लि ऎंटनॆय परंतप बृहननु सर्वभूतहितोरत धर्मात्म राजनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -929,6 +1097,11 @@ The great Asura of handsome features known by the name of Surya, became on earth
 And, O king, from the tribe of Asuras called Krodhavasa, of whom I have already spoken to thee, were born many heroic kings on earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! क्रोधवश ऎंब हॆसरिनिंद करॆयल्पट्ट गणदिंद ई क्षितियल्लि बहळष्टु वीररु नराधिपरागि जन्मताळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गणः क्रोधवशो नाम यस्ते राजन् प्रकीर्तितः।  
@@ -962,6 +1135,11 @@ And, O king, from the tribe of Asuras called Krodhavasa, of whom I have already 
 <details><summary>Ganguli</summary>
 
 Madraka, and Karnaveshta, Siddhartha, and also Kitaka; Suvira, and Suvahu, and Mahavira, and also Valhika, Kratha, Vichitra, Suratha, and the handsome king Nila; and Chiravasa, and Bhumipala; and Dantavakra, and he who was called Durjaya; that tiger amongst kings named Rukmi; and king Janamejaya, Ashada, and Vayuvega, and also Bhuritejas; Ekalavya, and Sumitra, Vatadhana, and also Gomukha; the tribe of kings called the Karushakas, and also Khemadhurti; Srutayu, and Udvaha, and also Vrihatsena; Kshema, Ugratirtha, the king of the Kalingas; and Matimat, and he was known as king Iswara;
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! अवर हॆसरुगळु इंतिवॆ: नंदिक, कर्णवेष्ट, सिद्धार्थ, कीटक, सुवीर, सुबाहु, महावीर, बाह्लीक, क्रोध, विचित्य, सुरस, भूमिप श्रीमान् नील, मत्तु वीरधाम. जनमेजय! इन्नू इतररु भूमिपाल, दंतवक्त्र, दुर्जय, नृपशार्दूल राजा रुक्मि, आशाढ, वायुवेग, भूरितेज, एकलव्य, सुमित्र, वाटदान, गोमुख, कारूषक, राज क्षेमधूर्ति, शृतायु, उद्धव, बृहत्सेन, क्षेम, उग्रतीर्थ, कुहर, कलिंग नराधिप, मतिमान्, ईश्वरनॆंदु प्रसिद्धनाद मनुष्येंद्र, इवरॆल्लरू क्रोधवश गणक्कॆ सेरिद्दु भूमियल्लि महाकीर्तिवंतराद महाबलशालिगळाद राजरागि हुट्टिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1049,6 +1227,11 @@ these first of kings were all born of the Asura class called Krodhavasa.
 And he who was known among the Asuras by the name of Devaka and was besides in splendour like unto Indra himself, was born on earth as the foremost king of the Gandharvas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! देवराजसमद्युति देवक ऎंब हॆसरिनवनु भूमियल्लि गंधर्वपति मुख्यनागि जनिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्त्वासीद् देवको नाम देवराजसमद्युतिः।  
@@ -1072,6 +1255,11 @@ And he who was known among the Asuras by the name of Devaka and was besides in s
 <details><summary>Ganguli</summary>
 
 And, O monarch, know thou that Drona, the son of Bharadwaja, not born of any woman, sprung from a portion of the celestial Rishi Vrihaspati of grand achievements.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अयोनिज भरद्वाजन मग द्रोणनु महा कीर्तिवंत देवर्षि बृहस्पतिय ऒंदु अंशदिंद उत्पन्ननादनॆंदु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1099,6 +1287,11 @@ And, O monarch, know thou that Drona, the son of Bharadwaja, not born of any wom
 And he was the prince of all bowmen, conversant with all weapons, of mighty achievements, of great energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपशार्दूल! अवनु धन्विगळल्लॆल्ल श्रेष्ठनागिद्दु सर्वास्त्र वित्तमनू महाकीर्तिवंतनू महातेस्वियू आगि इल्लि मनुष्यरल्लि जनिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धन्विनां नृपशार्दूल यः सर्वास्त्रविदुत्तमः।  
@@ -1122,6 +1315,11 @@ And he was the prince of all bowmen, conversant with all weapons, of mighty achi
 <details><summary>Ganguli</summary>
 
 Thou shouldst know he was also well-acquainted with the Vedas and the science of arms. And he was of wonderful deeds and the pride of his race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनुर्वेददल्लियू वेदगळल्लियू पंडितनॆंदु तिळियल्पट्टिद्द आ द्रोणनु महा अद्भुत कार्यगळन्नॆसगि तन्न कुलद कीर्तियन्नु वृद्धिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1149,6 +1347,11 @@ Thou shouldst know he was also well-acquainted with the Vedas and the science of
 <details><summary>Ganguli</summary>
 
 And, O king, his son the heroic Aswatthaman, of eyes like the lotus-petals, gifted with surpassing energy, and the terror of all foes, the great oppressor of all enemies, was born on earth, of the united portions of Mahadeva, Yama, Kama, and Krodha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप भारत! महादेव, अंतक यम, काम मत्तु क्रोधगळ एकत्वदिंद शूरनू परंतपनु महावीर्यनू शत्रुपक्ष क्षयंकरनू कमलपत्राक्षनू वीरनू आद अश्वत्थामनु भूमियल्लि जनिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1191,6 +1394,11 @@ And, O king, his son the heroic Aswatthaman, of eyes like the lotus-petals, gift
 And from the curse of Vasishtha and the command also of Indra, the eight Vasus were born of Ganga by her husband Santanu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठन शाप मत्तु वासवन निर्देशनदंतॆ अष्ट वसुगळु गंगॆयल्लि शंतनुविन सुतरागि जनिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जज्ञिरे वसवस्त्वष्टौ गङ्गायां शान्तनोः सुताः।  
@@ -1222,6 +1430,11 @@ And from the curse of Vasishtha and the command also of Indra, the eight Vasus w
 The youngest of them was Bhishma, the dispeller of the fears of the Kurus, gifted with great intelligence, conversant with the Vedas, the first speakers, and the thinner of the enemy's ranks.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरल्लि किरियवने कुरुगळिगॆ अभयकारक, मतिवंत, वेदविदु, वाग्मि, शत्रुपक्ष क्षयंकर भीष्म.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामवरजो भीष्मः कुरूणामभयंकरः ।  
@@ -1245,6 +1458,11 @@ The youngest of them was Bhishma, the dispeller of the fears of the Kurus, gifte
 <details><summary>Ganguli</summary>
 
 And possessed of mighty energy and the first of all persons acquainted with weapons, he encountered the illustrious Rama himself, the son of Jamadagni of the Bhrigu race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ सर्वविदरल्लि श्रेष्ठनु महातेजस्वि, महात्म भार्गव जमदग्निय मग रामनॊंदिगॆ युद्धगैदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1278,6 +1496,11 @@ And possessed of mighty energy and the first of all persons acquainted with weap
 And, O king, that Brahman sage who, on earth, was known by the name of Kripa and was the embodiment of all manliness was born of the tribe of the Rudras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! क्षितियल्लि हुट्टिद अतिपौरुषनाद कृप ऎंब हॆसरिन ब्रह्मर्षियु रुद्रर गणगळिंद हुट्टिदनॆंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु राजन् कृपो नाम ब्रह्मर्षिरभवत् क्षितौ।  
@@ -1301,6 +1524,11 @@ And, O king, that Brahman sage who, on earth, was known by the name of Kripa and
 <details><summary>Ganguli</summary>
 
 And the mighty chariot-fighter and king who on earth was known by the name of Sakuni, that crusher of foes, thou shouldst know, O king, was Dwapara himself (the third yuga).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! लोकदल्लि महारथि शकुनि ऎंब हॆसरिन याव राजनिद्दनो अवनु अरिमर्दन द्वापरनिंद संभविसिदनॆंदु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1328,6 +1556,11 @@ And the mighty chariot-fighter and king who on earth was known by the name of Sa
 And he who was Satyaki of sure aim, that upholder of the pride of Vrishni race, that oppressor of foes, begotten of the portion of gods called the Maruts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृष्णिकुलोद्वह, सत्यसंध अरिमर्दन सात्यकियु देवतॆगळाद मरुतर अंशदिंद हुट्टिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सात्यकिः सत्यसन्धश्च योऽसौ वृष्णिकुलोद्वहः।  
@@ -1353,6 +1586,11 @@ And he who was Satyaki of sure aim, that upholder of the pride of Vrishni race, 
 And that royal sage Drupada who on earth was a monarch, the first among all persons bearing arms, was also born of the same tribe of the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! ई मनुष्य लोकदल्लि सर्व शस्त्रभृतरल्लि श्रेष्ठ राजर्षि द्रुपदनू कूड अदे गणगळ अंशदिंद संभविसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रुपदश्चैव राजर्षिस्तत एवाभवद् गणात्।  
@@ -1376,6 +1614,11 @@ And that royal sage Drupada who on earth was a monarch, the first among all pers
 <details><summary>Ganguli</summary>
 
 And, O king, thou shouldst also know that Kritavarman, that prince among men, of deeds unsurpassed by any one, and the foremost of all bulls amongst Kshatriyas, was born of the portion of the same celestials.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अप्रतिम कर्मणि, क्षत्रियर्षभ, सत्तम, जनाधिप कृतवर्मनू मत्तु अरिमर्दन, परराष्ट्रप्रतापि, विराटनॆंब हॆसरिन राजर्षियू आ मरुत गणगळिंदले संभविसिदरॆंदु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1431,6 +1674,11 @@ And that royal sage also, Virata by name, the scorcher of the kingdoms of others
 That son of Arishta who was known by the name of Hansa, was born in the Kuru race and became the monarch of the Gandharvas.
 
 He who was known as Dhritarashtra born of the seed of Krishna-Dwaipayana, and gifted with long arms and great energy, also a monarch, of the prophetic eye, became blind in consequence of the fault of his mother and the wrath of the Rishi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हंसनॆंदु विख्यात गंधर्वपति अरिष्टन पुत्रनु कृष्णद्वैपायननिंद धृतराष्ट्रनॆंदु ख्यात कुरुवंश विवर्धननागि जनिसिदनु. तायिय दोष मत्तु ऋषिय कोपदिंद आ दीर्घबाहु महातेजस्वि प्रज्ञाचक्षु नराधिपनु कुरुडनागि हुट्टिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1501,6 +1749,11 @@ _अत्रेस्तु_ [*]_ सुमहाभागं पुत्र�
 And, O king, thou shouldst know that he who was known on earth as Vidura, who was the first of all virtuous men, who was the god of Justice himself, was the excellent and greatly fortunate son of the Rishi Atri.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लि हुट्टिद बद्धिवंतरल्लॆल्ला श्रेष्ठ विदुरनु पुत्रवंतरल्लॆल्ला श्रेष्ठ अत्रिय सुमहाभाग पुत्रनॆंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुरं विद्धि तं लोके जातं बुद्धिमतां वरम् ॥ ८६ ॥
@@ -1532,6 +1785,11 @@ And, O king, thou shouldst know that he who was known on earth as Vidura, who wa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्बुद्धियू दुर्मतियू, कुरुगळन्नु अपकीर्तिगॊळिसिद नृप दुर्योधननु भुवियल्लि कलिय अंशदिंद जनिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कलेरंशस्तु संजज्ञे भुवि दुर्योधनो नृपः।  
@@ -1551,6 +1809,11 @@ And, O king, thou shouldst know that he who was known on earth as Vidura, who wa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जगत्तिन सर्वस्ववन्नु नाशपडिसिद आ कलिपुरुष पुरुषाधमनु पृथ्विय सर्ववन्नू संहरिसिदनु. अवनिंद किच्चॆब्बिसिद वैरद महा बॆंकियु सर्व भूतगळ अंत्यक्कॆ कारणवायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1602,6 +1865,11 @@ And, O king, thou shouldst know that he who was known on earth as Vidura, who wa
 <details><summary>Ganguli</summary>
 
 The evil-minded and wicked king Duryodhana, the destroyer of the fair fame of the Kurus, was born of a portion of Kali on earth. He it was who caused all creatures to be slain and the earth to be wasted; and he it was who fanned the flame of hostility that ultimately consumed all. They who had been the sons of Pulastya (the Rakshasas) were born on earth among men of Duryodhana's brothers, that century of wicked individuals commencing with Duhasasana as their first. And, O bull among the Bharata princes, Durmukha, Duhsaha, and others whose names I do not mention, who always supported Duryodhana (in all his schemes), were, indeed, the sons of Pulastya. And over and above these hundred, Dhritarashtra had one son named Yuyutsu born of a Vaisya wife.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुलस्त्यन पुत्ररॆल्लरू इल्लि मनुष्यरॊडनॆ दुःशासनने मॊदलागि दुर्मुख, दुःसह मत्तु इल्लि हॆसरिसदे इद्द अवन इतर नूरु सहोदररागि जनिसिदरु. भरतर्षभ! ऎल्लरू क्रूरकर्मिगळागिद्दु दुर्योधनन सहायक्कॆंदु जनिसिद्द पौलस्त्यरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1856,6 +2124,11 @@ Besides, all of them were versed in the Vedas, and, O king, all of them had got 
 And, O king, when the time came, the Kaurava monarch bestowed his daughter Duhsala on Jayadratha, the king of the Sindhus, agreeably to the counsels of Sakuni.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! राज युधिष्ठिरनु धर्म, भीमसेननु वायु मत्तु अर्जुननु देवराजन अंशगळॆंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषामनुरूपाश्च कृता दारा महीपते।  
@@ -1893,6 +2166,11 @@ And, O king, when the time came, the Kaurava monarch bestowed his daughter Duhsa
 <details><summary>Ganguli</summary>
 
 "And, O monarch, learn that king Yudhishthira was a portion of Dharma; that Bhimasena was of the deity of wind; that Arjuna was of Indra, the chief of the celestials; and that Nakula and Sahadeva, the handsomest beings among all creatures, and unrivalled for beauty on earth, were similarly portions of the twin Aswins. And he who was known as the mighty Varchas, the son of Soma, became Abhimanyu of wonderful deeds, the son of Arjuna. And before his incarnation, O king, the god Soma had said these words to the celestials, 'I cannot give (part with) my son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये भूमियल्लि रूपदल्लि अप्रतिम, सर्वलोकमनोहर नकुल सहदेवरु अश्विनी देवतॆगळ अंशगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1972,6 +2250,11 @@ The destruction of the Asuras on earth is the work of the celestials, and, there
 <details><summary>Ganguli</summary>
 
 Nara, whose companion is Narayana, will be born as Indra's son and indeed, will be known as Arjuna, the mighty son of Pandu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रतापवान्, सुवर्चनॆंदु ख्यात सोमपुत्रनु अर्जुनन बृहत्कीर्तिवंत मगनागि जनिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2114,6 +2397,11 @@ The boy of mighty arms having penetrated the impenetrable array, shall range wit
 "Know also, O monarch, that the mighty car-warrior Dhrishtadyumna was a portion of Agni. And know also that Sikhandin, who was at first a female, was (the incarnation of) a Rakshasa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! महारथि दृष्टध्युम्ननु अग्निय अंशवॆंदु तिळि. मॊदलु स्त्रीयागि हुट्टिद्द शिखंडियु राक्षसन अंशवॆंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्नेर्भागं तु विद्धि त्वं धृष्टद्युम्नं महारथम्।  
@@ -2137,6 +2425,11 @@ The boy of mighty arms having penetrated the impenetrable array, shall range wit
 <details><summary>Ganguli</summary>
 
 And, O bull in Bharata's race, they who became the five sons of Draupadi, those bulls amongst the Bharata princes, were the celestials known as the Viswas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! भरतर्षभ! द्रौपतिय ऐवरु मक्कळु विश्वेदेव गणगळिंद ऎंदु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2689,6 +2982,11 @@ And, O best of kings, the hero began to grow up in the Suta caste.
 And, O king, know thou that Kama--the first of all exalted men--the foremost of all wielders of weapons--the slayer of foes--and the best portion of the maker of day--was the friend and counsellor of Duryodhana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आमुक्तकवच मत्तु कुंडलगळॊंदिगॆ जनिसिद महारथियु देवतॆ दिवाकरन अनुत्तम अंशदिंद ऎंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनस्य सचिवं मित्रं शत्रुविनाशनम्।  
@@ -2712,6 +3010,11 @@ And, O king, know thou that Kama--the first of all exalted men--the foremost of 
 <details><summary>Ganguli</summary>
 
 And he, called Vasudeva, endued with great valour, was among men a portion of him called Narayana--the god of gods--eternal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारायणनॆंब हॆसरिन याव सनातन देवदेवनिद्दानो अवन अंशवे मनुष्यरल्लि हुट्टिद प्रतापि वासुदेव.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2739,6 +3042,11 @@ And he, called Vasudeva, endued with great valour, was among men a portion of hi
 And Valadeva of exceeding strength was a portion of the Naga, Sesha. And, O monarch, know that Pradyumna of great energy was Sanatkumara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबलि बलदेवनु नाग शेषन अंश मत्तु राजन्! महौजस प्रद्युम्ननु सनत्कुमार ऎंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शेषस्यांशश्च नागस्य बलदेवो महाबलः।  
@@ -2764,6 +3072,11 @@ And Valadeva of exceeding strength was a portion of the Naga, Sesha. And, O mona
 And in this way the portion of various other dwellers in heaven became exalted men in the race of Vasudeva, increasing the glory thereof. And, O king, the portions of the tribe of Apsaras which I have mentioned already, also became incarnate on earth according to Indra's commands--And sixteen thousand portions of those goddesses became, O king, in this world of men, the wives of Vasudeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति दिवौकसर बहळष्टु अंशगळु वासुदेवन कुलदल्लि अन्य कुलविवर्धन मनुष्येंद्ररागि जनिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमन्ये मनुष्येन्द्रा बहवोंऽशा दिवौकसाम्।  
@@ -2783,6 +3096,11 @@ And in this way the portion of various other dwellers in heaven became exalted m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! वासवन नियोगदंतॆ ई मॊदले नानु विवरिसिद अप्सरगणगळ अंशगळू क्षितियल्लि जन्मताळिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2807,6 +3125,11 @@ And in this way the portion of various other dwellers in heaven became exalted m
 <details><summary>Ganguli</summary>
 
 And a portion of Sri herself became incarnate on earth, for the gratification of Narayana, in the line of Bhishmaka.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! अवरॆल्लरू हदिनारु साविर देवियरागि मनुष्यलोकदल्लि नारायणन पत्नियरागि जनिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2837,6 +3160,11 @@ And a portion of Sri herself became incarnate on earth, for the gratification of
 <details><summary>Ganguli</summary>
 
 And she was by name the chaste Rukmini.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनिंदिता श्रीय ऒंदंशवु भूमियमेलॆ आडलोसुग द्रुपदन कुलदल्लि मगळागि वेदिमध्यदिंद जनिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2900,6 +3228,11 @@ And the faultless Draupadi, slender-waisted like the wasp, was born of a portion
 And she was neither low nor tall in stature.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळु सण्णवळागियू इरलिल्ल. दॊड्डवळागियू इरलिल्ल. नीलिय कमलद सुगंधवन्नु हॊंदिद्दळु. पद्मायताक्षियाद, सुंदर कूदलुगळन्नु हॊंदिद्द, दुंडागिरुव सुंदर तॊडॆगळन्नुळ्ळ, वैडूर्य मणिसन्निभळाद, सर्वलक्षणसंपन्नळाद अवळु ऐदू पुरुषेंद्रर चित्तगळन्नु कडॆयुवंतिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नातिह्रस्वा न महती नीलोत्पलसुगन्धिनी।  
@@ -2950,6 +3283,11 @@ And she was of the fragrance of the blue lotus, of eyes large as lotus-petals, o
 And the two goddesses Siddhi and Dhriti became the mothers of those five, and were called Kunti and Madri. And she who was Mati became the daughter (Gandhari) of Suvala.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सिद्धि मत्तु धृति देवियरु आ ऐवरुगळ तायियराद कुंति मत्तु माद्रियरागि जनिसिदरु. देवि मतियु सुबलन मगळागि जनिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिद्धिर्धृतिश्च ये देव्यौ पञ्चानां मातरौ तु ते।  
@@ -2983,6 +3321,15 @@ And the two goddesses Siddhi and Dhriti became the mothers of those five, and we
 <details><summary>Ganguli</summary>
 
 "Thus, O king, have I recited to thee all about the incarnation, according to their respective portions, of the gods, the Asuras, the Gandharvas, the Apsaras, and of the Rakshasas. They who were born on earth as monarchs invincible in battle, those high-souled ones who were born in the wide extended line of the Yadus, they who were born as mighty monarchs in other lines, they who were born as Brahmanas and Kshatriyas and Vaisyas, have all been recited by me duly. And this account of the incarnation (of superior beings according to their respective portions) capable of bestowing wealth, fame, offspring, long life, and success, should always be listened to in a proper frame of mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई रीति देवासुररु मत्तु गंधर्व अप्सरॆयरु हागू राक्षसर अंशावतरणवन्नु हेळिद्देनॆ.
+
+ई पृथ्वियल्लि समुद्भूत युद्धदुर्मद यदुविन कुलदल्लि हुट्टिद हलवारु महात्मर कुरितु हेळिद्देनॆ.
+
+ई अंशावतरणवन्नु गमनविट्टु यारु केळुत्तारो अवरिगॆ धन, यशस्सु, पुत्ररु, आयुष्य, मत्तु विजयगळु दॊरॆयुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3020,6 +3367,11 @@ And the two goddesses Siddhi and Dhriti became the mothers of those five, and we
 And having listened to this account of incarnation, according to their portions, of gods, Gandharvas, and Rakshasas, the hearer becoming acquainted with the creation, preservation, and destruction of the universe and acquiring wisdom, is never cast down even under the most engrossing sorrows.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवगंधर्व राक्षसर अंशावतरणवन्नु केळि सृष्टिय गुट्टन्नु अरितवरु याव दॊड्ड कष्टवन्नू पारुमाड बल्लवरागुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अंशावतरणं श्रुत्वा देवगन्धर्वरक्षसाम् ।  
@@ -3029,6 +3381,13 @@ And having listened to this account of incarnation, according to their portions,
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 देवता, गन्धर्व तथा राक्षसोंके इस अंशावतरणको सुनकर विश्वकी उत्पत्ति और प्रलयके अधिष्ठान परमात्माके स्वरूपको जाननेवाला प्राज्ञ पुरुष बड़ी-बड़ी विपत्तियोंमें भी दुःखी नहीं होता॥१६४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आदिवंशावतरणपर्वदल्लि अंशावतरणसमाप्ति ऎन्नुव अरवत्तॊंदनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आदिवंशावतरणपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-0/18, उपपर्वगळु-6/100, अध्यायगळु-61/1995, श्लोकगळु-2305/23784
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

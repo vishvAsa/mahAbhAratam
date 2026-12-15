@@ -32,6 +32,11 @@ title_full = "051 युधिष्ठिरको भेंटमें मि
 
 युधिष्ठिरको भेंटमें मिली हुई वस्तुओंका दुर्योधनद्वारा वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भूमिपालरु पांडवरिगागि तंद मुख्य ऐश्वर्यगळन्नु दुर्योधननु वर्णिसिदुदु (1-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -46,6 +51,11 @@ title_full = "051 युधिष्ठिरको भेंटमें मि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “भारत! पांडवरल्लि नानु कंड भूमिपालरु तंद मुख्य ऐश्वर्यगळन्नु हेळुत्तेनॆ. केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -75,6 +85,11 @@ _दुर्योधन बोला—_ भारत! मैंने पा�
 <details><summary>Ganguli</summary>
 
 Duryodhana said,--'Listen now, O Bharata, about all the most costly articles I saw, belonging unto the sons of Pandu, and brought one after another by the kings of the earth. Beholding that wealth of the foe, I lost my reason and scarcely knew myself. And, O Bharata, listen as I describe that wealth consisting of both manufactures and the produce of the land. The king of Kamboja gave innumerable skins of the best king, and blankets made of wool, of the soft fur of rodents and other burroughers, and of the hair of cats,--all inlaid with threads of gold. And he also gave three hundred horses of the Titteti and the Kalmasha species possessing noses like parrots.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न शत्रुगळ बॆळॆद अथवा अगॆद आ धनवन्नु नोडिद नन्न मनस्सन्नु धृढवागिरिसलु तिळिदिल्ल. भारत! केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -107,6 +122,11 @@ Duryodhana said,--'Listen now, O Bharata, about all the most costly articles I s
 <details><summary>Ganguli</summary>
 
 And he also gave three hundred camels and an equal number of she-asses, all fattened with the olives and the Pilusha. And innumerable Brahmanas engaged in rearing cattle and occupied in low offices for the gratification of the illustrious king Yudhishthira the just waited at the gate with three hundred millions of tribute but they were denied admission into the palace.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कांबोजरु बंगारद कसूतिमाडिद एडा कुरिय राशि राशि कंबळिगळन्नु, जिंकॆय चर्मद अंगिगळन्नु, मुन्नूरु चूपाद मूगिरुव सिंगरिसिद बूदुबण्णद कुदुरॆगळन्नु, मत्तु मूरु नूरु खर्जूर शमि मत्तु इंगुडगळन्नु तिन्निसि बॆळसिद ऒंटॆगळन्नु काणिकॆयागि नीडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -158,6 +178,11 @@ And he also gave three hundred camels and an equal number of she-asses, all fatt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाभाग महात्म धर्मराजन मेलिन प्रीतियिंद अवनिगॆ मूरु कोटि काणिकॆगळन्नु तंदु द्वारदल्लि निंतिद्द गोवासन मत्तु दासमीय ब्राह्मणरॆल्लरिगॆ ऒळबरलु अवकाशविरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -679,6 +704,11 @@ And though they had brought such tribute, they were refused admission into the p
 And the Sudra kings that dwelt in the regions on the seacoast, brought with them, O king, hundred thousands of serving girls of the Karpasika country, all of beautiful features and slender waist and luxuriant hair and decked in golden ornaments; and also many skins of the Ranku deer worthy even of Brahmanas as tribute unto king Yudhishthira.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बंगारद सुंदर कमंडलुगळन्नु अवरु काणिकॆयागि तंद नंतरवे अवरिगॆ प्रवेशवु दॊरॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतं दासीसहस्राणां कार्पासिकनिवासिनाम् ॥ ८ ॥  
@@ -710,6 +740,11 @@ And the Sudra kings that dwelt in the regions on the seacoast, brought with them
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! भरूकच्छ निवासि शूद्ररु कार्पासिकनिवासि नूरु साविर श्यामवर्णद, तॆळुदेहद, उद्द कूदलिन, हेमाभरणभूषित दासियरन्नु, विप्रोत्तमरिगॆ तक्कुदाद रांकजिंकॆय जिनगळन्नु, भरूकनिवासि ऒंटॆगळन्नु मत्तु गांधारदेशदल्लि जनिसिद कुदुरॆगळन्नु काणिकॆगळन्नागि तंदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -752,6 +787,11 @@ And the Sudra kings that dwelt in the regions on the seacoast, brought with them
 <details><summary>Ganguli</summary>
 
 And the tribes Vairamas, Paradas, Tungas, with the Kitavas who lived upon crops that depended on water from the sky or of the river and also they who were born in regions on the sea-shore, in woodlands, or countries on the other side of the ocean waited at the gate, being refused permission to enter, with goats and kine and asses and camels and vegetable, honey and blankets and jewels and gems of various kinds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रकृष्टदल्लिरुव, नदीमुखगळल्लि वासिसुव, समुद्रनिष्कृटगळल्लि हुट्टिद्द मत्तु सिंधुविन बळि वासिसुव मानव वैरमरु, पारदरु, वंगरु मत्तु कितवरु विविध रत्न, आडु, कुरि, गोवु, हिरण्य, कत्तॆ, ऒंटॆ, मादक पानीय, विविध कंबळि, मुंताद विविध काणिकॆगळन्नु तंदिद्दरू प्रवेश दॊरॆयदे द्वारदल्लिये निंतिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -808,6 +848,11 @@ And the tribes Vairamas, Paradas, Tungas, with the Kitavas who lived upon crops 
 And that great warrior king Bhagadatta, the brave ruler of Pragjyotisha and the mighty sovereign of the mlechchas, at the head of a large number of Yavanas waited at the gate unable to enter, with a considerable tribute comprising of horses of the best breed and possessing the speed of the wind. And king Bhagadatta (beholding the concourse) had to go away from the gate, making over a number of swords with handles made of the purest ivory and well-adorned with diamonds and every kind of gems.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्राग्ज्योतिषाधिप शूर म्लेच्छाधिप बलि महारथि राजा भगदत्तनु यनवर सहित गाळियंतॆ शीघ्रवागि ओडबल्ल उत्तम थळिय कुदुरॆगळॊंदिगॆ बंदनु. बहळष्टु काणिकॆगळन्नु तॆगॆदुकॊंडु बंदिद्दरू प्रवेश दॊरॆयदे द्वारदल्लिये निंतिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राग्ज्योतिषाधिपः शूरो म्लेच्छानामधिपो बली।  
@@ -841,6 +886,11 @@ And that great warrior king Bhagadatta, the brave ruler of Pragjyotisha and the 
 <details><summary>Ganguli</summary>
 
 And many tribes coming from different regions, of whom some possess two eyes, some three and some had eyes on their foreheads, and those also called Aushmikas, and Nishadas, and Romakas, some cannibals and many possessing only one leg.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अश्मसारमय कुंड मत्तु शुद्ध दंतद हिडियिरुव खड्गगळन्नु कॊट्टु प्राग्ज्योतिषद भगदत्तनु प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -881,6 +931,11 @@ And many tribes coming from different regions, of whom some possess two eyes, so
 <details><summary>Ganguli</summary>
 
 I say, O king, standing at the gate, being refused permission to enter. And these diverse rulers brought as tribute ten thousand asses of diverse hues and black necks and huge bodies and great speed and much docility and celebrated all over the world. And these asses were all of goodly size and delightful colour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नू बेरॆ बेरॆ प्रदेशगळिंद बेरॆ बेरॆ रीतिय जनरु - ऎरडु कण्णुळ्ळवरु, मूरु कण्णुळ्ळवरु, हणॆय मेलॆ ऒंदे कण्णिरुववरु, मुंडास सुत्तिदवरु, बाहुकरु, नरभक्षकरु, ऒंदे कालिद्दवरु, मुंतादवरु साकष्टु चिन्न बॆळ्ळिगळ काणिकॆगळन्नु तॆगॆदुकॊंडु बंदिद्दरू प्रवेश दॊरॆयदे द्वारदल्लिये निंतिद्दुदन्नु नानु नोडिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -980,6 +1035,11 @@ And possessed of symmetrical proportion and excellent colour, their skins were p
 And they also gave thousands of other clothes not made of cotton, possessing the colour of the lotus. And these were all of smooth texture. And they also gave soft sheep-skins by thousands. And they also gave many sharp and long swords and scimitars, and hatchets and fine-edged battle-axes manufactured in the western countries.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदे कालिनवरु इंद्रगोपकवर्णद, शुकवर्णद, मनोवेगद, इंद्रायुधदंतॆ हॊळॆयुव, संध्यॆय आकाशदंतिरुव अनेकवर्णद मनोवेगद हलवारु अश्वगळन्नु अमूल्य चिन्नगळॊंदिगॆ अवनिगॆ तंदॊप्पिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रगोपकवर्णाभाञ्छुकवर्णान् मनोजवान् ॥ २१ ॥  
@@ -1017,6 +1077,11 @@ And they also gave thousands of other clothes not made of cotton, possessing the
 <details><summary>Ganguli</summary>
 
 And having presented perfumes and jewels and gems of various kinds by thousands as tribute, they waited at the gate, being refused admission into the palace.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चीनरु, हूणरु, शकानरु, पर्वतगळल्लि वासिसुववरु, वार्ष्णेयरु, हारहूणरु, कप्पु जनरु, हिमालयदल्लि वासिसुववरु, मॊदलाद ऎष्टो मंदि जनरु प्रवेश दॊरॆयदिद्दरू बेरॆ बेरॆ रूपद अनेक काणिकॆगळन्नु नीडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1066,6 +1131,11 @@ And having presented perfumes and jewels and gems of various kinds by thousands 
 And the Sakas and Tukhatas and Tukharas and Kankas and Romakas and men with horns bringing with them as tribute numerous large elephants and ten thousand horses, and hundreds and hundreds of millions of gold waited at the gate, being refused permission to enter.
 
 And the kings of the eastern countries having presented numerous valuable articles including many costly carpets and vehicles and beds, and armours of diverse hues decked with jewels and gold and ivory, and weapons of various kinds, and cars of various shapes and handsome make and adorned with gold, with well-trained horses trimmed with tiger skins, and rich and variegated blankets for caprisoning elephants, and various kinds of jewels and gems, arrows long and short and various other kinds of weapons, obtained permission to enter the sacrificial palace of the illustrious Pandava!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नूरारन्नु कॊल्लुवंथ पळगिद कप्पु कॊरळिन महाकायद दिक्कुगळल्लि विश्रुत नूरु साविर कत्तॆगळु; बाह्लीक मत्तु चीनदल्लि तयारिसिद प्रमाण बण्ण मत्तु स्पर्षदल्लि समृद्धवाद, कॆंपु कमलगळ बण्णद उण्णॆ, रंकु चर्म, रेष्मॆ, सॆणबु मत्तु हत्तिय साविरारु दारद उंडॆगळु; हत्तियल्लद बट्टॆ, मृदु चर्म, पूर्वप्रदेशगळ® हरिताद कत्तिगळु, मद्य, सुगंध द्रव्यगळु मत्तु साविरारु बेरॆ बेरॆ रत्नगळु ऎल्लवन्नू काणिकॆयागि तंदवरु प्रवेश दॊरॆयदॆ द्वारदल्लिये निंतिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1129,6 +1199,11 @@ And the kings of the eastern countries having presented numerous valuable articl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अति वेगदल्लि अति दूर चलिसबल्ल अर्बुद संख्यॆय कुदुरॆगळु, कोटिगट्टलॆ लॆक्कविल्लदष्टु बहळष्टु सुवर्णगळन्नु काणिकॆयागि तंदिद्द शकरु, तुखाररु, कंकरु, रोमशरु, मत्तु कोडुगळुळ्ळ मनुष्यरु प्रवेश दॊरॆयदे द्वारदल्लिये निंतिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महागजान् दूरगमान् गणितानर्बुदान् हयान् ॥ ३० ॥  
@@ -1170,6 +1245,11 @@ And the kings of the eastern countries having presented numerous valuable articl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बॆलॆबाळुव आसनगळू, पल्लक्किगळु, हासिगॆगळु, मणिकांचन अलंकृत गजदंतनिर्मित, चिन्नदिंद परिष्कृत, हुलिय चर्मगळन्नु हॊद्द संपन्न कुदुरॆगळिंद ऎळॆयल्पट्ट, मॆत्तनॆय दिंबुगळिंद कूडिद्द विविधाकारद सहस्रारु रथगळु, सहस्रारु रत्नगळु, कब्बिण मत्तु अर्ध कब्बिणदिंद तयारिसिद नाना प्रकारद शस्त्रगळु ई ऎल्ल महा द्रव्यगळन्नु पूर्वदेशाधिप नृपनु महात्म पांडवन यज्ञसदनवन्नु प्रवेशिसुवाग काणिकॆयागि तंदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसनानि महार्हाणि यानानि शयनानि च।  
@@ -1186,6 +1266,11 @@ And the kings of the eastern countries having presented numerous valuable articl
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 बहुमूल्य आसन, वाहन, रत्न तथा सुवर्णसे जटित हाथीदाँतकी बनी हुए शय्याएँ, विचित्र कवच, भाँति-भाँतिके शस्त्र, सुवर्णभूषित, व्याघ्रचर्मसे आच्छादित और सुशिक्षित घोड़ोंसे जुते हुए अनेक प्रकारके रथ, हाथियोंपर बिछाने योग्य विचित्र कम्बल, विभिन्न प्रकारके रत्न, नाराच, अर्धनाराच तथा अनेक तरहके शस्त्र—इन सब बहुमूल्य वस्तुओंको देकर पूर्वदेशके नरपतिगण महात्मा पाण्डुनन्दन युधिष्ठिरके यज्ञमण्डपमें प्रविष्ट हुए थे॥३२—३५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि द्यूतपर्वदल्लि दुर्योधनसंताप ऎन्नुव नलवत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

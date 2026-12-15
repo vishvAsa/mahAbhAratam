@@ -18,6 +18,11 @@ title_full = "109 राजा धृतराष्ट्रका विवा
 
 राजा धृतराष्ट्रका विवाह
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीष्म-विदुररु धृतराष्ट्र मत्तु पांडुविन विवाहद कुरितु योचिसिदुदु (1-8). नूरु मक्कळ तायियागुव वरवन्नु पडॆद सौबलन मगळु गांधारियॊंदिगॆ धृतराष्ट्रन विवाह (9-12). गांधारियु कण्णिगॆ पट्टियन्नु कट्टिकॊंडु पातिव्रत्यवन्नु पालिसिदुदु (13-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "109 राजा धृतराष्ट्रका विवा
 (Sambhava Parva continued)
 
 "Bhishma said, 'This our celebrated race, resplendent with every virtue and accomplishment, hath all along sovereignty over all other monarchs on earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “सुगुणगळिंद समुदित ई प्रख्यात कुलवु भूमियल्लिन अन्य ऎल्ल पृथ्वीपालरमेलॆ प्रभुत्ववन्नु स्थापिसिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _भीष्मजीने कहा—_ बेटा विदुर! हम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पूर्वदल्लि महात्म धर्मविद्वांस राजरिंद रक्षिसिकॊंडु बंद ई कुलवु ऎंदू अधोगतियन्नु हॊंदिल्ल. इदन्नु कुलतंतुगळाद निम्म मेलॆ सत्यवति, महात्म कृष्ण मत्तु नानु हॊरिसिद्देवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -115,6 +130,11 @@ Its glory maintained and itself perpetuated by many virtuous and illustrious mon
 It hath been heard by me that there are three maidens worthy of being allied to our race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र! ई कुलवु सागरदंतॆ वर्धिसलु, ननगिंथ हॆच्चु, नीनु विशेषवाद काळजियन्नु तॆगॆदुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्चैतद् वर्धते भूयः कुलं सागरवद् यथा।  
@@ -138,6 +158,11 @@ It hath been heard by me that there are three maidens worthy of being allied to 
 <details><summary>Ganguli</summary>
 
 One is the daughter of (Surasena of) the Yadava race; the other is the daughter of Suvala; and the third is the princess of Madra. O son, all these maidens are of course of blue blood. Possessed of beauty and pure blood, they are eminently fit for an alliance with our family. O thou foremost of intelligent men, I think we should choose them for the growth of our race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नम्म कुलक्कॆ अनुरूप यादवी कन्यॆयॊब्बळु, सुबलन मगळु मत्तु मद्रेश्वरन मगळ कुरितु केळिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -170,6 +195,11 @@ One is the daughter of (Surasena of) the Yadava race; the other is the daughter 
 Tell me what thou thinkest.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवरॆल्लरू कुलीनरू, रूपवतियरू, रक्षणॆयल्लिद्दवरू आगिद्दु आ ऎल्ल क्षत्रियर्षभरू नम्मॊडनॆ संबंधवन्नु कल्पिसिकॊळ्ळलु सरियादवरे आगिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलीना रूपवत्यश्च ताः कन्याः पुत्र सर्वशः।  
@@ -193,6 +223,11 @@ Tell me what thou thinkest.'
 <details><summary>Ganguli</summary>
 
 Thus addressed, Vidura replied, 'Thou art our father and thou art our mother, too. Thou art our respected spiritual instructor. Therefore, do thou what may be best for us in thy eyes.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई कुलद संतानार्थवागि इवरन्नु वरिसबेकॆंदु नन्न मत. धीमंतरल्लि श्रेष्ठ विदुर, इदर कुरितु निन्न मतवेनु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -219,6 +254,11 @@ Thus addressed, Vidura replied, 'Thou art our father and thou art our mother, to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “नीनु नम्मॆल्लर पित, मात मत्तु परम गुरु. नम्म ई कुलक्कॆ हितवादद्दन्नु नीने स्वयं विचारिसि नॆरवेरिसिकॊडु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -261,6 +301,13 @@ _विदुर बोले—_ प्रभो! आप हमारे पि
 "Vaisampayana continued, 'Soon after Bhishma heard from the Brahmanas that Gandhari, the amiable daughter of Suvala, having worshipped Hara (Siva) had obtained from the deity the boon that she should have a century of sons. Bhishma, the grandfather of the Kurus, having heard this, sent messengers unto the king of Gandhara. King Suvala at first hesitated on account of the blindness of the bridegroom, but taking into consideration the blood of the Kurus, their fame and behaviour, he gave his virtuous daughter unto Dhritarashtra and the chaste Gandhari hearing that Dhritarashtra was blind and that her parents had consented to marry her to him, from love and respect for her future husband, blindfolded her own eyes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग सुबलात्मजॆ शुभॆ गांधारियु वरद देव भगनेत्रहर हरनन्नु आराधिसि नूरु मक्कळ वरवन्नु पडॆदिद्दाळॆ ऎंदु विप्रर मूलक केळिदनु.
+
+भारत! इदन्नु केळिद कुरुपितामह भीष्मनु दूतनोर्वनन्नु गांधारराजनल्लिगॆ कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ शुश्राव विप्रेभ्यो गान्धारीं सुबलात्मजाम्।  
@@ -289,6 +336,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुडनॆंदु चिंतिसि सुबलनु हिंजरिदनु. आदरू कुल, ख्याति, इतिहासवन्नु बुद्धिपूर्वक समीक्षिसि अवनु धर्मचारिणि गांधारियन्नु धृतराष्ट्रनिगॆ कॊट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -326,6 +378,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Sakuni, the son of Suvala, bringing unto the Kurus his sister endued with youth and beauty, formally gave her away unto Dhritarashtra. And Gandhari was received with great respect and the nuptials were celebrated with great pomp under Bhishma's directions. And the heroic Sakuni, after having bestowed his sister along with many valuable robes, and having received Bhishma's adorations, returned to his own city. And, O thou of Bharata's race, the beautiful Gandhari gratified all the Kurus by her behaviour and respectful attentions. And Gandhari, ever devoted to her husband, gratified her superiors by her good conduct; and as she was chaste, she never referred even by words to men other than her husband or such superiors.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! गांधारियादरू धृतराष्ट्रनु कुरुड मत्तु तंदॆ तायियरु तन्नन्नु अवनिगॆ कॊडलु बयसुत्तिद्दारॆंदु केळिदळु.
+
+राजन्! आग आ पतिव्रतापरायणॆ शुभॆयु ऒंदु पट्टियन्नु तॆगॆदुकॊंडु अदरल्लि हलवु मडिकॆगळन्नु माडि तन्न कण्णुगळन्नु कट्टिकॊंडु तन्न पतिगिंथ अधिक अनुभववु तनगॆ बेड ऎंब दृढनिश्चय माडिदळु.
+
+नंतर गांधारराज पुत्र शकुनियु अत्यंत संपत्तिनॊडनॆ तन्न अक्कनन्नु कौरवनिगोस्कर करॆतंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -377,6 +438,11 @@ Sakuni, the son of Suvala, bringing unto the Kurus his sister endued with youth 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तक्कुदाद बळुवळिगळॊंदिगॆ तन्न अक्कनन्नित्तु भीष्मनिंद सत्करिसल्पट्टु आ वीरनु तन्न नगरक्कॆ हिंदिरुगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दत्त्वा स भगिनीं वीरो यथार्हं च परिच्छदम्।  
@@ -396,6 +462,11 @@ Sakuni, the son of Suvala, bringing unto the Kurus his sister endued with youth 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! वरारोहॆ गांधारियु शीलाचार विचेष्टॆगळिंद कुरुगळॆल्लरन्नू संतुष्टगॊळिसिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -423,6 +494,11 @@ Sakuni, the son of Suvala, bringing unto the Kurus his sister endued with youth 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरन्नू तन्न नडवळिकॆयिंद आराधिसिदळु. अवळु ऎष्टु पतिव्रतॆयागिद्दळॆंदरॆ आ सुव्रतॆयु अन्य पुरुषर कुरितु मातन्नू आडुत्तिरलिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृत्तेनाराध्य तान् सर्वान् गुरून् पतिपरायणा।  
@@ -432,6 +508,11 @@ Sakuni, the son of Suvala, bringing unto the Kurus his sister endued with youth 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार सुन्दर बर्तावसे समस्त गुरुजनोंकी प्रसन्नता प्राप्त करके उत्तम व्रतका पालन करनेवाली पतिपरायणा गान्धारीने कभी दूसरे पुरुषोंका नामतक नहीं लिया॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि धृतराष्ट्रविवाह ऎन्नुव नूरामूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

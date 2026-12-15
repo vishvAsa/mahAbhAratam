@@ -20,6 +20,11 @@ title_full = "209 सुन्द और उपसुन्दद्वारा
 
 सुन्द और उपसुन्दद्वारा क्रूरतापूर्ण कर्मोंसे त्रिलोकीपर विजय प्राप्त करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सुंदोपसुंदरु त्रैलोकगळन्नू गॆद्दु, तपस्सु-अग्निकार्यगळन्नु निल्लिसिद्दुदु (1-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "209 सुन्द और उपसुन्दद्वारा
 <details><summary>Ganguli</summary>
 
 (Rajya-labha Parva continued)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “उत्सवगळु नडॆयुत्तिरुवाग त्रैलोक्यद आकांक्षिगळाद आ ईर्वरु समालोचनॆ नडॆसि तम्म सेनॆगॆ आज्ञॆयित्तरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवर सुहृदयरु, दैत्य वृद्धरु मत्तु मंत्रिगळु अवरिगॆ अनुज्ञॆयन्नु नीडलु प्रास्थानिकवन्नु पूरैसि मघानक्षत्रद रात्रियल्लि हॊरटरु13. गदॆ, पट्टिशगळन्नु हिडिदु शूलमुद्गरगळन्नॆत्ति सहधर्मि14 महा दैत्यसेनॆयॊंदिगॆ नडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुहृद्भिरप्यनुज्ञातौ दैत्यैर्वृद्धैश्च मन्त्रिभिः ।  
@@ -98,6 +113,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चारणरु मंगलस्तुतिगळन्नु, विजयप्रतिसंहितगळन्नु स्तुतिसुत्तिरलु ईर्वरू परम संतोषदिंद हॊरटरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +154,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धद मददल्लिद्द कामगामि आ इब्बरु दैत्यरु अंतरिक्षवन्नेरि देवतॆगळ भवनक्कॆ धाळियिट्टरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावन्तरिक्षमुत्प्लुत्य दैत्यौ कामगमावुभौ ।  
@@ -165,6 +190,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 'Narada continued, 'As soon as those festivities came to an end, the brothers Sunda and Upasunda, desirous of the Sovereignty of the three worlds, took counsel and commanded their forces to be arranged.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर आगमनवन्नु मत्तु प्रभुवु अवरिगित्त वरवन्नु तिळिदिद्द सुररु स्वर्गवन्नु बिट्टु ब्रह्मलोकवन्नु सेरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोरागमनं ज्ञात्वा वरदानं च तत् प्रभोः।  
@@ -188,6 +218,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! उ�
 <details><summary>Ganguli</summary>
 
 Obtaining the assent of their friends and relatives, of the elders of the Daitya race and of their ministers of state, and performing the preliminary rites of departure, they set out in the night when the constellation Magha was in the ascendant. The brothers set out with a large Daitya force clad in mail and armed with maces and axes and lances and clubs. The Daitya heroes set out on their expedition with joyous hearts, the charanas (bards) chanting auspicious panegyrics indicative of their future triumphs. Furious in war, the Daitya brothers, capable of going everywhere at will, ascended the skies and went to the region of the celestials. The celestials knowing they were coming and acquainted also with the boons granted unto them by the Supreme Deity left heaven and sought refuge in the region of Brahman. Endued with fierce prowess, the Daitya heroes soon subjugated the region of Indra, and vanquishing the diverse tribes of Yakshas and Rakshasas and every creature ranging the skies, came away.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ तीव्रविक्रमिगळु इंद्रलोकवन्नु जयिसि यक्ष-रक्षगणगळन्नू खेचरगणगळन्नु भूतगळन्नु जयिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -215,6 +250,11 @@ Obtaining the assent of their friends and relatives, of the elders of the Daitya
 Those mighty car-warriors next subjugated the Nagas of the nether region, and then the inmates of the ocean and then all the tribes of the Mlechchhas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंतर्भूमिगॆ होगि नागगळन्नु गॆद्दु आ महासुररु सर्व समुद्रवासिगळन्नू म्लेच्छजातियवरन्नू गॆद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तर्भूमिगतान् नागाञ्जित्वा तौ च महारथौ।  
@@ -234,6 +274,11 @@ Those mighty car-warriors next subjugated the Nagas of the nether region, and th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ इब्बरु उग्रशासकरु सर्व महियन्नू गॆल्ललु तॊडगि सैनिकरन्नु ऒट्टुगूडिसि ई सुतीक्ष्ण मातुगळन्नाडिदरु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -258,6 +303,11 @@ Those mighty car-warriors next subjugated the Nagas of the nether region, and th
 <details><summary>Ganguli</summary>
 
 Desirous next of subjugating the whole earth, those heroes of irresistible sway, summoning their soldiers, issued these cruel commands, 'Brahmanas and royal sages (on earth) with their libations and other food offered at grand sacrifices, increase the energy and strength of the gods, as also their prosperity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“राजर्षिगळु मत्तु द्विजरु महायज्ञ मत्तु हव्यकव्यगळिंद देवतॆगळ बल मत्तु श्रियन्नु वृद्धिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -285,6 +335,11 @@ Desirous next of subjugating the whole earth, those heroes of irresistible sway,
 Engaged in such acts, they are the enemies of the Asuras. All of us, therefore, mustering together should completely slaughter them off the face of the earth!' Ordering their soldiers thus on the eastern shore of the great ocean, and entertaining such a cruel resolution, the Asura brothers set out in all directions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+असुरर वैरिगळाद देवतॆगळॆल्लरिगॆ इवरे तेजोबलवन्नु हॆच्चिसुत्तिरुवुदरिंद अवरू नमगॆ शत्रुगळागुत्तारॆ. देवतॆगळ तेजोबलगळन्नु नीडुववरन्नु तीरिसिबिट्टरॆ देवतॆगळू शक्ति हीनरागुवरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामेवंप्रवृत्तानां सर्वेषामसुरद्विषाम् ।  
@@ -304,6 +359,11 @@ Engaged in such acts, they are the enemies of the Asuras. All of us, therefore, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति महोदधिय पूर्वतीरदल्लि सर्वरिगू आदेशवन्नित्तु क्रूरमतियन्नु तळॆद अवरु सर्वतोमुखवागि हॊरटरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -328,6 +388,11 @@ Engaged in such acts, they are the enemies of the Asuras. All of us, therefore, 
 <details><summary>Ganguli</summary>
 
 And those that were performing sacrifices and the Brahmanas that were assisting at those sacrifices, the mighty brothers instantly slew. And slaughtering them with violence they departed for some other place.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ बलिगळिब्बरू यारु यारु यज्ञगळन्नु माडुत्तिद्दरो मत्तु याव याव द्विजरु यज्ञगळन्नु माडिसुत्तिद्दरो आ ऎल्लरन्नू हुडुकि बलात्कारवागि संहरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -355,6 +420,11 @@ And those that were performing sacrifices and the Brahmanas that were assisting 
 Whilst their soldiers threw into the water the sacrificial fires that were in the asylums of Munis with souls under complete control, the curses uttered by the illustrious Rishis in wrath, rendered abortive by the boons granted (by Brahman), affected not the Asura brothers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर निर्भीत सैनिकरु आश्रमगळल्लि भावितात्म ऋषिगळ अग्निहोत्रगळन्नु तॆगॆदु नीरिनल्लि ऎसॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्रमेष्वग्निहोत्राणि मुनीनां भावितात्मनाम् ।  
@@ -374,6 +444,11 @@ Whilst their soldiers threw into the water the sacrificial fires that were in th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म तपोधनरु क्रुद्धरागि नीडिद शापगळू कूड वरदानदिंद मॆरॆयुत्तिद्द अवरन्नु मुट्टलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -405,6 +480,11 @@ Whilst their soldiers threw into the water the sacrificial fires that were in th
 When the Brahmanas saw that their curses produced not the slightest effect like shafts shot at stones they fled in all directions, forsaking their rites and vows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिलॆगळ मेलॆ बिट्ट बाणगळु हेगो हागॆ शापगळु अवरन्नु मुट्टदिरलु द्विजरु तम्म तम्म व्रत नियमगळन्नु परित्यजिसि ओडि होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाक्रामन्त यदा शापा बाणा मुक्ताः शिलास्विव।  
@@ -428,6 +508,11 @@ When the Brahmanas saw that their curses produced not the slightest effect like 
 <details><summary>Ganguli</summary>
 
 Even those Rishis on earth that were crowned with ascetic success, and had their passions under complete control and were wholly engrossed in meditation of the Deity, from fear of the Asura brothers, fled like snakes at the approach of Vinata's son (Garuda the snake-eater). The sacred asylums were all trodden down and broken.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैनतेयन भयदिंद उरगगळु ओडुवंतॆ अवरिब्बर भयदिंद पृथ्विय ऎल्ल तपःसिद्धरू, जितेंद्रियरू, शमपरायणरू ओडिहोदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -455,6 +540,11 @@ Even those Rishis on earth that were crowned with ascetic success, and had their
 The sacrificial jars and vessels being broken, their (sacred) contents were scattered over the ground. The whole universe became empty, as if its creatures had all been stricken down during the season of general dissolution.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हाळुबिद्दिद्द आश्रमगळु मत्तु अल्लल्लि हरडि बिद्दिद्द कलश-सट्टुगगळिंद जगत्तॆल्लवू कालनिंद हतवादवो ऎंबंतॆ बरिदागि तोरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मथितैराश्रमैर्भग्नैर्विकीर्णकलशस्रुवैः ।  
@@ -478,6 +568,11 @@ The sacrificial jars and vessels being broken, their (sacred) contents were scat
 <details><summary>Ganguli</summary>
 
 And, O king, after the Rishis had all disappeared and made themselves invisible both the great Asuras, resolved upon their destruction, began to assume various forms. Assuming the forms of maddened elephants with temples rent from excess of juice, the Asura pair, searching out the Rishis who had sheltered themselves in caves, sent them to the region of Yama.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजर्षि मत्तु ऋषिगळु अदृश्यरागलु अवरन्नु वधिसलु निश्चयिसिद आ ईर्वरु महासुररू बेरॆ बेरॆ रूपगळन्नु धरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -508,6 +603,11 @@ And, O king, after the Rishis had all disappeared and made themselves invisible 
 <details><summary>Ganguli</summary>
 
 Sometimes becoming as lions and again as tigers and disappearing the next moment, by these and other methods the cruel couple, seeing the Rishis, slew them instantly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मदजल सोरुत्तिरुव कुंभस्थलद मत्तगजगळ रूपवन्नु ताळि दुर्गम पदेशगळल्लि अडगिकॊंडिद्दवरन्नु यमालयक्कॆ कळुहिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -542,6 +642,13 @@ Sometimes becoming as lions and again as tigers and disappearing the next moment
 Sacrifice and study ceased, and kings and Brahmanas were exterminated.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सिंहगळागि, पुनः व्याघ्रगळागि, पुनः अंतर्हितरागि, हीगॆ अनेक उपायगळिंद आ क्रूररु ऋषिगळन्नु हुडुकि संहरिसिदरु.
+
+आग वसुधॆयल्लि यज्ञ-स्वाध्यायगळु निंतुहोदवु. नृपतिद्विजरु नष्टरादरु. यज्ञ-उत्सवगळु निंतुहोदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिंहौ भूत्वा पुनर्व्याघ्रौ पुनश्चान्तर्हितावुभौ।  
@@ -572,6 +679,11 @@ Sacrifice and study ceased, and kings and Brahmanas were exterminated.
 <details><summary>Ganguli</summary>
 
 The earth became utterly destitute of sacrifices and festivals.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूमियु भयपीडितवागि हाहाकरिसितु. अंगडि-व्यापारगळु निंतुहोदवु. देवताकार्यगळु निंतुहोदवु. पुण्यकार्यगळू विवाहगळू इल्लवादवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -606,6 +718,11 @@ And the terrified people uttered cries of Oh and Alas and all buying and selling
 And scattered over with bones and skeletons, the earth assumed a frightful aspect.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृषि-गोपालनॆगळु निंतुहोदवु. नगर-आश्रमगळु विध्वंसवादवु. ऎलुबु मत्तु अस्तिपंजरगळिंद तुंबिहोद भूमियु भयंकरवागि तोरितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवृत्तकृषिगोरक्षा विध्वस्तनगराश्रमा ।  
@@ -636,6 +753,11 @@ And scattered over with bones and skeletons, the earth assumed a frightful aspec
 All ceremonies in honour of the Pitris were suspended, and the sacred sound of Vashat and the whole circle of auspicious rites ceased. The earth became frightful to behold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पितृकार्यगळु निंतुहोदवु. मंगल वषट्कारगळु निंतुहोदवु. जगत्तु नोडलिक्कागदष्टु भयाकारवागि तोरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवृत्तपितृकार्यं च निर्वषट्‌कारमङ्गलम् ।  
@@ -659,6 +781,11 @@ All ceremonies in honour of the Pitris were suspended, and the sacred sound of V
 <details><summary>Ganguli</summary>
 
 The Sun and the Moon, the Planets and Stars, and Constellations, and the other dwellers in the firmament, witnessing these acts of Sunda and Upasunda, grieved deeply.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुंदोपसुंदर ई कृत्यगळिंद चंद्रादित्यरु, ग्रहतारॆगळु, नक्षत्रगळु मत्तु दिवौकसरु विषादितरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -691,6 +818,11 @@ The Sun and the Moon, the Planets and Stars, and Constellations, and the other d
 Subjugating all the points of heaven by means of such cruel acts, the Asura brothers took up their abode in Kurukshetra, without a single rival.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति क्रूरकर्मगळिंद सर्वदिशगळन्नु जयिसि आ दैत्यरु यावुदे विरोधविल्लदे कुरुक्षेत्रदल्लि वासिसतॊडगिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सर्वा दिशो दैत्यौ जित्वा क्रूरेण कर्मणा।  
@@ -700,6 +832,11 @@ Subjugating all the points of heaven by means of such cruel acts, the Asura brot
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार वे दोनों दैत्य अपने क्रूर कर्मद्वारा सम्पूर्ण दिशाओंको जीतकर शत्रुओंसे रहित हो कुरुक्षेत्रमें निवास करने लगे॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतद आदिपर्वदल्लि अर्जुनवनवासपर्वदल्लि सुंदोपसुंदोपाख्यानदल्लि इन्नूर ऎरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

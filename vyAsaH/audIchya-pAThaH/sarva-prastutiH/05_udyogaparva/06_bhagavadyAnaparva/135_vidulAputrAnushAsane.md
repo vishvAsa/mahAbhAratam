@@ -14,6 +14,11 @@ title_full = "135 विदुला और उसके पुत्रका �
 
 विदुला और उसके पुत्रका संवाद—विदुलाके द्वारा कार्यमें सफलता प्राप्त करने तथा शत्रुवशीकरणके उपायोंका निर्देश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विदुलॆयु तन्न मगनिगॆ मुंदुवरिसि हेळुवुदु (1-37).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "135 विदुला और उसके पुत्रका �
 <details><summary>Ganguli</summary>
 
 "Kunti said, 'Hearing these words of his mother the son said, O ruthless and wrathful mother, O thou that thinkest highly of martial heroism, thy heart is surely made of steel beat into that shape.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगनु हेळिदनु: “माता! नन्नॊडनॆ ई रीति करुणॆयिल्लदे वैरबुद्धियिंद क्रूरवागि मातनाडुत्तिरुवॆ ऎंदरॆ निन्न हृदयवु कब्बिणद गुंडिनिंद माडिद्दागिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _पुत्र बोला—_ माँ! तेरा हृदय तो �
 Fie on Kshatriya practices, in accordance with which thou urgest me to battle, as if I were a stranger to thee, and for the sake of which thou speakest to me--thy only son--such words as if thou wert not my mother.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्यो! नानॊब्ब बेरॆयवनॆंबंतॆ ई क्षत्रसमाचारगळन्नु, ऒब्बने मगनन्नु हॊंदिरुव नीनु हेळुत्तिद्दीयॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो क्षत्रसमाचारो यत्र मामितरं यथा।  
@@ -87,6 +102,11 @@ Fie on Kshatriya practices, in accordance with which thou urgest me to battle, a
 <details><summary>Ganguli</summary>
 
 If thou beholdest me not, if thou art dissociated with me--thy son, of what use then would the whole earth be to thee, of what use all thy ornaments and all the means of enjoyment, indeed, of what use would life itself be to thee?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नाने काणद निनगॆ ई सर्व पृथ्वियादरू एकॆ? निनगॆ आभरणगळु एकॆ? भोगजीवनवादरू एकॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -149,6 +169,11 @@ If thou beholdest me not, if thou art dissociated with me--thy son, of what use 
 Eyeing these (virtue and profit) only, I urge thee, O Sanjaya, to battle. The fit hour hath come for exhibiting thy prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातॆयु हेळिदळु: “संजय! मगू! विदुषर सर्व कार्यगळू धर्मार्थकारणगळिंदागि. ई समयदल्लि अदन्ने परिशीलिसि नानु निन्नन्नु प्रचोदिसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वावस्था हि विदुषां तात धर्मार्थकारणात्।  
@@ -181,6 +206,11 @@ _माता बोली—_ तात संजय! विद्वानो�
 <details><summary>Ganguli</summary>
 
 If at such a time thou dost not resort to action, then disrespected by the people thou wouldst do that which would be most disagreeable to me. If, O Sanjaya, thou art about to be stained with infamy and I do not (from affection) tell thee anything, then that affection, worthless and unreasonable, would be like that of the she-ass's for her young.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+समयवु प्राप्तवागिरुवागलू नीनु मुख्यवाद कॆलसवन्नु माडदिद्दरॆ, अस्वाभाविक बुद्धियन्नु हॊंदि कुळितिरुव नीनु शत्रुविन विषयदल्लि क्रौर्यदिंद वर्तिसदे इद्दरॆ निनगॆ सर्वतः अपयशस्सु उंटागुत्तदॆ. संजय! इंतह परिस्थितियल्लि नानेनादरू निनगॆ सरियाद तिळुवळिकॆयन्नु कॊडदिद्दरॆ ननगॆ निन्नमेलिरुव वात्सल्यवन्नु गार्दभि (हॆण्णुकत्तॆ) य वात्सल्यदंतॆ सामर्थ्यरहितवू अकारणवू ऎंदॆन्नुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -229,6 +259,11 @@ If at such a time thou dost not resort to action, then disrespected by the peopl
 <details><summary>Ganguli</summary>
 
 Do not tread the path that is disapproved by the wise and adopted by the fool. Great is the ignorance here. Innumerable creatures of the world have taken refuge in it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मूर्खरिंद सेविसल्पडुव मत्तु सत्पुरुषरिंद निंदिसल्पडुव मार्गवन्नु परित्यजिसु. अविद्यॆयु महत्तरवादुदु. प्रजॆगळु इदन्ने आश्रयिसिरुत्तारॆ. सद्विद्यॆविदॆयॆंदादरॆ, धर्मार्थगुणगळिद्दरॆ, दैव-मानुषयुक्तनागिद्दरॆ, सत्पुरुषर आचरणॆयल्लिद्दरॆ मात्र नीनु ननगॆ प्रियनागुवॆ. अन्यथा इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -294,6 +329,13 @@ If thou, however, adoptest the behaviour of the wise, thou wilt then be dear to 
 Indeed, if thou hast recourse to virtue and profit, if with God above thou reliest upon human exertion, if thy conduct becometh like that of the good, then it is by this and not by any other means that thou wilt become dear to me. He that taketh delight in sons and grandsons that are well-instructed (enjoyeth a delight that is real). He, on the other hand, that taketh delight in a son who is destitute of exertion, refractory, and wicked minded, hath not the very object accomplished for which a son is desired. Those worst of men that never do what is proper and always do what is censurable, do not obtain happiness here or hereafter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारु ई रीति अविनीतनागिरुव मग अथव मॊम्मॊगनॊंदिगॆ रमिसुत्तानो अवनिगॆ प्रजाफलद अनुत्थ अवनतगळु व्यर्थवागुत्तवॆ.
+
+माडबेकादुदन्नु माडदे निंदनीयवादवुगळन्नु माडुव पुरुषाधमरु इल्लियू अल्लियू सुखवन्नु हॊंदुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो ह्येवमविनीतेन रमते पुत्र नप्तृणा।  
@@ -332,6 +374,13 @@ Indeed, if thou hast recourse to virtue and profit, if with God above thou relie
 A Kshatriya, O Sanjaya, hath been created for battle and victory. Whether he winneth or perisheth, he obtaineth the region of Indra. The happiness that a Kshatriya obtaineth by reducing his foes to subjection is such that the like of it doth not exist in heaven in the sacred region of Indra. Burning with wrath, a Kshatriya of great energy, if vanquished many times, should wait desiring to vanquish his foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! इल्लि क्षत्रियनु युद्धक्कागि मत्तु जयक्कागि, नित्यवू क्रूर कर्मगळन्नु माडि प्रजॆगळन्नु परिपालनॆ माडलॆंदे सृष्टिसल्पट्टिद्दानॆ. जयगळिसि अथवा वधिसल्पट्टु अवनु इंद्रलोकवन्नु पडॆयुत्तानॆ.
+
+आदरॆ अमित्ररन्नु वशपडिसिकॊंडु इल्लि क्षत्रियनु याव सुखवन्नु अनुभविसुत्तानो अदु पुण्य दिवियल्लिरुव शक्रभवनदल्लियू दॊरॆयुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युद्धाय क्षत्रियः सृष्टः संजयेह जयाय च ॥ १३ ॥  
@@ -365,6 +414,11 @@ A Kshatriya, O Sanjaya, hath been created for battle and victory. Whether he win
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सिट्टिनिंद उरियुत्तिरुव मनस्वि पुरुषनु, बहळ बारि सोलिसल्पट्टाग, शत्रुवन्नु प्रतियागि सोलिसलु समय कायबेकु. तन्नन्ने परित्यजिसि अथवा शत्रुवन्नु बीळिसदे इन्नु बेरॆ याव रीतियिंद शांति दॊरॆयबहुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्युना दह्यमानेन पुरुषेण मनस्विना।  
@@ -397,6 +451,11 @@ A Kshatriya, O Sanjaya, hath been created for battle and victory. Whether he win
 Without either casting away his own life or slaying his foes, how can he obtain peace of mind by any other course? He that is possessed of wisdom regardeth anything little as disagreeable. Unto that person to whom anything little becomes agreeable, that little (ultimately) becometh a source of pain. The man that hath not what is desirable soon becometh wretched.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्राज्ञ पुरुषनु अल्पवाद एनन्नू इष्टपडुवुदिल्ल. यारिगॆ लोकदल्लि स्वल्पवे प्रियवागुत्तदॆयो आ स्वल्पवे निश्चितवागि अप्रियवॆनिसिकॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इह प्राज्ञो हि पुरुषः स्वल्पमप्रियमिच्छति।  
@@ -425,6 +484,11 @@ Without either casting away his own life or slaying his foes, how can he obtain 
 <details><summary>Ganguli</summary>
 
 Indeed, he soon feeleth every want and is lost like the Ganga on entering the ocean.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रियवादुदर अभावदिंद पुरुषनु शोभिसुवुदिल्ल. अभाववादवुगळु बेकॆंदु अवनु निश्चितवागि सागरवन्नु हॊगुव गंगॆयंतॆ कळॆदुहोगुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -456,6 +520,11 @@ Indeed, he soon feeleth every want and is lost like the Ganga on entering the oc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मगनु हेळिदनु: “अम्मा! विशेषवागि निन्न मगन ऎदिरु निन्न मनस्सिनल्लिरुव इदन्नु हेळबारदु. जड मूकनंतॆ इरुववनन्नु कारुण्यदिंद नोडु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -494,6 +563,11 @@ _पुत्रने कहा—_ माँ! तुझे अपने मु
 "The mother said, 'Great is my gratification since thou sayest so. I who may be urged (by thee to what is my duty) am thus urged by thee. I shall, therefore, urge thee more (for doing what thou shouldst do).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातॆयु हेळिदळु: “ऒळ्ळॆयदु. इदन्नु नीनु हागॆ काणुत्तिद्दीयॆ. नन्नन्नु प्रचोदिसुत्तिरुव निन्नन्नु इन्नू हॆच्चु प्रचोदिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतो मे भूयसी नन्दिर्यदेवमनुपश्यसि।  
@@ -522,6 +596,11 @@ _माता बोली—_ तेरे इस कथनसे मुझे 
 <details><summary>Ganguli</summary>
 
 I will, indeed, honour thee then when I will behold thee, crowned with complete success after the slaughter of all the Saindhavas.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्व सैंधवरन्नु कॊंदु विजयियादुदन्नु नोडिद नंतरवे नानु निन्नन्नु तुंबा प्रीतिसुत्तेनॆ मत्तु गौरविसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -561,6 +640,11 @@ I will, indeed, honour thee then when I will behold thee, crowned with complete 
 "The son said, 'Without wealth, without allies, how can success and victory be mine? Conscious of this exceedingly miserable state of mine, I have myself abstained from desire of kingdom, like an evil-doer abstaining from desire of heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगनु हेळिदनु: “धनविल्लदे सहायविल्लदे ननगॆ जयवु ऎल्लिंद सिगबेकु? कॆट्ट कॆलसवन्नु माडिदवनु स्वर्गदिंद हेगॆ निवृत्तनागुत्तानो हागॆ नन्न ई दारुण अवस्थॆयन्नु नोडि नानु राज्यद आसॆयिंद निवृत्तनागिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकोशस्यासहायस्य कुतः सिद्धिर्जयो मम।  
@@ -597,6 +681,11 @@ _पुत्र बोला—_ माँ! मेरे पास न तो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगिरुवाग नीनु याव उपायवन्नु कंडिरुवॆ? परिणतप्रज्ञे! केळुव ननगॆ अदन्नु संपूर्णवागि हेळु. निन्न अनुशासनदंतॆ अदॆल्लवन्नू माडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तन्मे परिणतप्रज्ञे सम्यक् प्रब्रूहि पृच्छते।  
@@ -626,6 +715,11 @@ _पुत्र बोला—_ माँ! मेरे पास न तो �
 <details><summary>Ganguli</summary>
 
 If, therefore, O thou of mature wisdom, thou seest any means (by which all this can be effected), speak fully of it to me as I ask thee, for I shall do all that thou mayst command me to do.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मातॆयु हेळिदळु: “मगू! सोलिन कुरितु मॊदले योचिसि निन्नन्नु नीने अपमानिसबेड. इदरिंद आगबारदुदु आगुत्तदॆ. इद्दुदू नाशवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -667,6 +761,13 @@ _माता बोली—_ बेटा! पहलेकी सम्पत�
 "The mother said, 'Do not disgrace thy soul, O son, by anticipations of failure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उद्देशगळन्नु कोपदिंद अथवा बालिशरागि प्रयत्निसबारदु. मगू! ऎल्ल कॆलसगळल्लि फलितांशवु अनिश्चितवादुदु.
+
+अनिश्चितवॆंदु तिळिदू जनरु कॆलस माडि कॆलवॊम्मॆ यशस्वियागुत्तारॆ. कॆलवॊम्मॆ यशस्वियागुवुदिल्ल. आदरॆ एनू माडदिरुववनिगॆ एनू दॊरॆयुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषां कर्मणां तात फले नित्यमनित्यता।  
@@ -696,6 +797,11 @@ _माता बोली—_ बेटा! पहलेकी सम्पत�
 <details><summary>Ganguli</summary>
 
 Objects unattained have been attained; while those attained have been lost. The accomplishment of objects should never be sought with wrath and folly. In all acts, O son, the attainment of success is always uncertain. Knowing that success is uncertain, people still act, so that they sometimes succeed, and sometimes do not. They, however, who abstain from action, never obtain success. In the absence of exertion, there is but one result, viz., the absence of success. There are, however, two results in the case of exertion, viz., the acquisition of success or its non-acquisition. He, O prince, who hath settled beforehand that all acts are uncertain in respect of their results, maketh both success and prosperity unattainable by himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदे अदर एकैक परिणाम. आदरॆ तानु माडबेकादुदन्नु उत्साहदिंद माडि मुगिसुववनिगॆ ऎरडु परिणामगळागबहुदु: फलवु दॊरॆयबहुदु अथवा दॊरॆयदे इरबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -729,6 +835,11 @@ Objects unattained have been attained; while those attained have been lost. The 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृपात्मज! यारिगॆ मॊदले फलवु सर्वथा दॊरॆयलारदॆंदु तिळिदिरुत्तदॆयो अवनु प्रतिकूलन असमृद्धियन्नुंटुमाडलु प्रयत्निसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -766,6 +877,11 @@ Objects unattained have been attained; while those attained have been lost. The 
 This will be,--with such a belief should one, casting off all sloth, exert and wake up and address himself to every act. That wise king, who, O son, engageth in acts, having performed all auspicious rites and with the gods and the Brahmanas on his side, soon winneth success.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु प्रारंभिसुव कार्यवु सिद्धियागे आगुत्तदॆ ऎंब दृढतॆयिंद शंकॆगळिल्लदॆये उत्साहदिंद एळबेकु, सज्जागबेकु मत्तु कॊनॆयवरॆगॆ कार्यनिरतनागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्थातव्यं जागृतव्यं योक्तव्यं भूतिकर्मसु ॥ २९ ॥  
@@ -797,6 +913,11 @@ This will be,--with such a belief should one, casting off all sloth, exert and w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्र! देव-ब्राह्मणरन्नु पूजिसि मंगलकार्यगळन्नु प्रारंभिसुव प्राज्ञ नृपतिगॆ शीघ्रदल्लि उन्नतियागुत्तदॆ. पूर्वदिक्किनल्लिरुव दिवाकरनंतॆ अवन लक्ष्मियु वृद्धियागुत्ताळॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -835,6 +956,11 @@ This will be,--with such a belief should one, casting off all sloth, exert and w
 <details><summary>Ganguli</summary>
 
 Like the sun embracing the east, the goddess of prosperity embraceth him. I see thou hast shown thyself fit for the various suggestions and means and encouraging speeches thou hast had from me. Display (now) thy prowess.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निदर्शनगळन्नु नीडिद्देनॆ. बहळ उपायगळन्नू तोरिसिद्देनॆ. अनुदर्शित रूपनागिरुवॆ. पौरुषवन्नु माडि तोरिसु. पुरुषार्थवन्नु साधिसलु नीनु अर्हनागिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -876,6 +1002,13 @@ Like the sun embracing the east, the goddess of prosperity embraceth him. I see 
 It behoveth thee to win, by every exertion, the object thou hast in view. Bring together to thy own side those that are angry (with thy foes), those that are covetous, those that have been weakened (by thy foes), those that are jealous (of thy foes), those that have been humiliated (by them), those that always challenge (them) from excess of pride, and all others of this class.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुविन कुरितु सिट्टागिरुव, अवरिंदागि सर्वस्ववन्नू कळॆदुकॊंडिरुव, गर्वितरागिरुव, अवरिंद अवमानितरागिरुव, अवरॊंदिगॆ स्पर्धिसुत्तिरुव यारॆल्ला इद्दारो अवरॆल्लरन्नू युक्तियिंद ऒंदुगूडिसु.
+
+ई प्रकारदल्लि नीनु महा सेनॆयन्नु ऒट्टुमाडिदुदे आदरॆ महावेगद भिरुगाळियु मोडगळन्नु हेगो हागॆ शत्रुसेनॆगळन्नु भेदिसबल्लॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरुषार्थमभिप्रेतं समाहर्तुमिहार्हसि ।  
@@ -906,6 +1039,11 @@ It behoveth thee to win, by every exertion, the object thou hast in view. Bring 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मॊद मॊदलु नीनु अवरिगॆ अग्रस्थानवन्नित्तु, ऎद्दॊडनॆये अवरॊंदिगॆ प्रिय मातुगळन्नाडु. आग अवरु निनगॆ प्रियवादुदन्नु माडुववरल्लदे निन्नन्नु नायकनन्नागियू स्वीकरिसुवुदु निश्चित.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -943,6 +1081,11 @@ It behoveth thee to win, by every exertion, the object thou hast in view. Bring 
 By this means thou wilt be able to break the mighty host (of thy enemy) like an impetuous and fierce-rising tempest scattering the clouds. Give them (thy would be allies) wealth before it is due, seek their food, be up and doing, and speak sweetly unto them all. They will then do the good, and place thee at their head. When the enemy cometh to know that his foe hath become reckless of his life, then is he troubled on the latter's account, from a snake living in his chamber? If, knowing one to be powerful, one's enemy doth not strive to subjugate him, he should at least make one friendly by the application of the arts of conciliation, gift, and the like. Even that would be tantamount to subjugation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावाग निन्न शत्रुवु प्राणवन्नू तॊरॆयलु सिद्धनागि इवनु सिद्धतॆगळन्नु माडिकॊळ्ळुत्तिद्दानॆ ऎंदु तिळिदुकॊळ्ळुत्तानॆयो आगले अवनु मनॆयल्लि सेरिकॊंडिरुव सर्पक्कॆ हॆदरुवंतॆ उद्विग्ननागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदैव शत्रुर्जानीयात् सपत्नं त्यक्तजीवितम्।  
@@ -975,6 +1118,11 @@ By this means thou wilt be able to break the mighty host (of thy enemy) like an 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न पराक्रमवन्नु तिळिदु ऒंदु वेळॆ निन्नन्नु वशमाडिकॊळ्ळदे इद्दरॆ निर्वाददिंद अथवा निवेदनॆयिंद कॊनॆयल्लि अवनु निन्नवनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं विदित्वा पराक्रान्तं वशे न कुरुते यदि।  
@@ -1003,6 +1151,11 @@ By this means thou wilt be able to break the mighty host (of thy enemy) like an 
 <details><summary>Ganguli</summary>
 
 Obtaining a respite by means of the art of conciliation, one's wealth may increase.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संधियन्नु माडिकॊंडरॆ धनवृद्धियागुत्तदॆ. धनवंतनन्नु मित्ररु प्रीतिसुत्तारॆ. आश्रयिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1035,6 +1188,11 @@ Obtaining a respite by means of the art of conciliation, one's wealth may increa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! अर्थविहीननन्नु बांधवरु त्यजिसुत्तारॆ. अवनन्नु यारू आश्रयिसुवुदिल्ल. मत्तु अंथवनन्नु जुगुप्सॆयिंद काणुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1072,6 +1230,11 @@ Obtaining a respite by means of the art of conciliation, one's wealth may increa
 And if one's wealth increaseth, one is worshipped and sought as a refuge by one's friends. If, again, one is deprived of wealth, one is abandoned by friends and relatives, and more than that mistrusted and even despised by them. It is perfectly impossible for him to ever regain his kingdom, who, having united himself with his foe, liveth confidently.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुविन शत्रुविनॊंदिगॆ स्नेहबॆळसि अवन सहायदिंद कळॆदुकॊंड राज्यवन्नु पुनः पडॆदुकॊळ्ळलु साध्यविदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शत्रुं कृत्वा यः सहायं विश्वासमुपगच्छति।  
@@ -1081,6 +1244,11 @@ And if one's wealth increaseth, one is worshipped and sought as a refuge by one'
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो शत्रुको सहायक बनाकर उसका विश्वास करता है, वह राज्य प्राप्त कर लेगा, इसकी कभी सम्भावना ही नहीं करनी चाहिये॥४०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि विदुलापुत्रानुशासनदल्लि नूरामूवत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

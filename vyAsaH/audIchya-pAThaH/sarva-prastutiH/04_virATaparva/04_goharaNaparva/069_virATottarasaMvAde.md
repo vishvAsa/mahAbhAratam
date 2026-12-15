@@ -34,6 +34,11 @@ title_full = "069 राजा विराट और उत्तरकी व�
 "Uttara said, 'The kine have not been recovered by me, nor have the foe been vanquished by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तरनु हेळिदनु: “नानु हसुगळन्नु गॆल्ललिल्ल. शत्रुगळन्नु नानु सोलिसलिल्ल. आ कार्यवन्नॆल्ल यावनो ऒब्ब देवपुत्रनु माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मया निर्जिता गावो न मया निर्जिताः परे।  
@@ -62,6 +67,11 @@ _उत्तरने कहा—_ पिताजी! मैंने गौ�
 <details><summary>Ganguli</summary>
 
 All that hath been accomplished by the son of a deity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवेंद्र समाननाद आ तरुण देवपुत्रनु हॆदरि ओडिहोगुत्तिद्द नन्नन्नु तडॆदु रथदल्लि कुळितनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -95,6 +105,11 @@ All that hath been accomplished by the son of a deity.
 Capable of striking like a thunderbolt, that youth of celestial origin, beholding me running away in fear, stopped me and himself mounted on my car. It was by him that the kine have been recovered and the Kauravas vanquished. The deed, O father, is that hero's and not mine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु आ हसुगळन्नु गॆद्दु आ कौरवरन्नु सोलिसिदनु. तंदे! अदु आ वीरन कार्य. नानु अदन्नु माडलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन ता निर्जिता गावः कुरवश्च पराजिताः।  
@@ -122,6 +137,13 @@ Capable of striking like a thunderbolt, that youth of celestial origin, beholdin
 It was he that repulsed with arrows Kripa and Drona and Drona's son of powerful energy, and the Suta's son and Bhishma. That mighty hero then spoke unto the affrighted prince Duryodhana who was running away like the leader of a head of elephants, these words, 'O prince of the Kuru race, I do not see that thou art safe by any means even at Hastinapura. Protect thy life by putting forth thy might. Thou shalt not escape me by flight. Therefore, make up thy mind for fight. If victorious, the sovereignty of the earth will be thine, or if slain, heaven itself will be thine.'
 
 'Thus addressed, king Duryodhana--that tiger among men surrounded by his counsellors,--sighing on his car like a snake turned back, showered arrows endued with the speed and force of thunderbolts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बाणगळिंद कृप, द्रोण, पराक्रमशालि अश्वत्थाम, कर्ण, भीष्मरन्नु अवनु मुख तिरुगिसुवंतॆ माडिदनु.
+
+आनॆगळॊळगूडिद सलगदंतॆ युद्धदल्लि भीतनू भग्ननू आगिद्द महाबलशालि राजपुत्र दुर्योधननिगॆ अवनु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -154,6 +176,11 @@ It was he that repulsed with arrows Kripa and Drona and Drona's son of powerful 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“कौरवात्मज! निनगॆ हस्तिनापुरदल्लि एनेनू रक्षणॆयिरुवंतॆ ननगॆ तोरुवुदिल्ल. आद्दरिंद होराटदिंद प्राणवन्नु रक्षिसिको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हास्तिनपुरे त्राणं तव पश्यामि किंचन।  
@@ -184,6 +211,11 @@ It was he that repulsed with arrows Kripa and Drona and Drona's son of powerful 
 Beholding all this, venerable sire, my thighs began to quake. Then that celestial youth pierced with arrows the Kuru army consisting of leonine warriors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नीनु पलायन माडि तप्पिसिकॊळ्ळलारॆ. युद्धक्कॆ मनस्सु माडु. गॆद्दरॆ भूमियन्नु आळुत्तीयॆ. सत्तरॆ स्वर्गवन्नु पडॆयुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मोक्ष्यसे पलायंस्त्वं राजन् युद्धे मनः कुरु।  
@@ -203,6 +235,11 @@ Beholding all this, venerable sire, my thighs began to quake. Then that celestia
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरश्रेष्ठ आ राजनु आग वज्रसदृश बाणगळन्नु बिडुत्त सर्पदंतॆ बुसुगुट्टुत्त सचिवरॊडगूडि रथदल्लि हिंदिरुगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -233,6 +270,11 @@ Beholding all this, venerable sire, my thighs began to quake. Then that celestia
 <details><summary>Ganguli</summary>
 
 And having pierced and afflicted that crowd of cars, that youth, stout as the lion, laughed at them and robbed them of their clothes and attires.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अप्पा! आग ननगॆ रोमांचनवुंटायितु. नन्न तॊडॆगळु मरगट्टिदवु. एकॆंदरॆ आ देवपुत्रनु आ दट्ट सेनॆयन्नु बाणगळिंद भेदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -267,6 +309,13 @@ And having pierced and afflicted that crowd of cars, that youth, stout as the li
 Indeed, the six great car-warriors of the Kurus were vanquished by that hero alone, even like herds of animals ranging in the forest by a single tiger in rage.'
 
 "Virata said, 'Where is that mighty-armed and famous youth of celestial origin, that hero who recovered in battle my wealth that had been seized by the Kurus?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! सिंहदंतह शरीरवुळ्ळ आ बलशालि युवकनु रथसमूहवन्नु चदुरिसि, नगुनगुत्तले कौरवर वस्त्रगळन्नु तॆगॆदुकॊंडनु.
+
+काडिनल्लि हुल्लुतिन्नुव जिंकॆगळन्नु मदिसिद ऒंदे हुलियु आक्रमिसुवंतॆ ऒंटियागिये आ वीरनु षड्रथरन्नु मुत्तिदनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -311,6 +360,13 @@ Indeed, the six great car-warriors of the Kurus were vanquished by that hero alo
 I am anxious to behold and worship that mighty warrior of celestial origin who hath saved thee and my kine also.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विराटनु हेळिदनु: “युद्धदल्लि कौरवरु हिडिदिद्द नन्न गोधनवन्नु गॆद्दु तंद आ वीर महाबाहु महायशस्वि देवपुत्रनॆल्लि?
+
+हसुगळन्नू निन्नन्नू रक्षिसिद आ महाबलशालि देवपुत्रनन्नु नोडलु मत्तु गौरविसलु बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्व स वीरो महाबाहुर्देवपुत्रो महायशाः।  
@@ -347,6 +403,11 @@ _विराटने पूछा—_ बेटा! वह महायशस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तरनु हेळिदनु: “तंदे! आ प्रतापशाली देवपुत्रनु अदृश्यनागिबिट्टनु. आदरॆ नाळॆयो अथवा नाडिद्दो अवनु काणिसिकॊळ्ळुत्तानॆंदु नानु भाविसुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तर्धानं गतस्तत्र देवपुत्रो महाबलः।  
@@ -372,6 +433,11 @@ _उत्तरने कहा—_ पिताजी! वह महाबल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ वर्णिसुत्तिरलु वेषमरॆसिकॊंडु अल्लि वासिसुत्तिरुव आ पांडुपुत्र कुंतीसुत अर्जुननन्नु विराटनु गुरुतिसले इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमाख्यायमानं तु छन्नं सत्रेण पाण्डवम्।  
@@ -396,6 +462,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग महात्म विराटन अप्पणॆ पडॆद पार्थनु आ वस्त्रगळन्नु विराटन मगळिगॆ स्वतः कॊट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -428,6 +499,15 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana continued, 'Virata, that owner of a large army, remained ignorant of the son of Pandu who was thus described unto him by Uttara, and who was living in the palace in disguise. And permitted by the high-souled Virata, Partha presented with his own hands the garments he had brought, unto Virata's daughter. And the beautiful Uttara, obtaining those new and costly clothes of diverse kinds, became highly glad, along with the son of the Matsya king.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ भामिनि उत्तरॆयादरो नविराद आ अमूल्य विविध वस्त्रगळन्नु तॆगॆदुकॊंडु संतोषपट्टळु.
+
+आग अर्जुननु महाराज युधिष्ठिरनिगॆ संबंधिसिदंतॆ माडबेकाद ऎल्लवन्नू उत्तरनॊडगूडि रहस्यवागि योजिसिदनु.
+
+पुरुषश्रेष्ठ! आमेलॆ आ भरतश्रेष्ठनु मत्स्यराजन मगनॊडनॆ हागॆये अदन्नु संतसदिंद नॆरवेरिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तरा तु महार्हाणि विविधानि नवानि च।  
@@ -441,6 +521,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भामिनी उत्तरा उन भाँति-भाँतिके नवीन एवं बहुमूल्य वस्त्रोंको लेकर बहुत प्रसन्न हुई। जनमेजय! कुन्तीनन्दन अर्जुनने महामना उत्तरके साथ राजा युधिष्ठिरको प्रकट करनेके विषयमें सलाह की और क्या-क्या करना चाहिये, इन सब बातोंका निश्चय कर लिया। नरश्रेष्ठ! तदनन्तर उन्होंने उसी निश्चयके अनुसार सब कार्य ठीक-ठीक किया। भरतकुलशिरोमणि पाण्डव मत्स्यनरेशके पुत्र उत्तरके साथ वह सब व्यवस्था करके बड़े प्रसन्न हुए॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि वैवाहिक पर्वदल्लि विराटोत्तरसंवाददल्लि अरवत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

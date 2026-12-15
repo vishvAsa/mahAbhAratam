@@ -14,6 +14,11 @@ title_full = "144 सात्यकिके भूरिश्रवाद्�
 
 सात्यकिके भूरिश्रवाद्वारा अपमानित होनेका कारण तथा वृष्णिवंशी वीरोंकी प्रशंसा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सात्यकि-भूरिश्रवसर उत्पत्ति; वृष्णिगळ प्रशंसॆ (1-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "144 सात्यकिके भूरिश्रवाद्�
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, 'Unvanquished by Drona, and Radha's son and Vikarna and Kritavarman, how could the heroic Satyaki, never before checked in battle, having after his promise to Yudhishthira crossed the ocean of the Kaurava troops, being humiliated by the Kuru warrior Bhurisravas and forcibly thrown on the ground?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “युधिष्ठिरनिगॆ प्रतियागि हेळि आ वीरनु द्रोण-राधेय-विकर्ण-कृतवर्मरिगू सोलदे आ सैन्यवॆंब सागरवन्नु दाटिदनु.
+
+समरदल्लि कौरवेयर्यारिंदलू तडॆयल्पडद अवनु हेगॆ ताने भूरिश्रवसन हिडितक्कॆ बंदु बलात्कारवागि भूमिय मेलॆ कॆडवल्पट्टनु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -82,6 +94,11 @@ _धृतराष्ट्रने पूछा—_ संजय! जो व�
 "Sanjaya said, 'Hear, O king, about the origin, in the past times, of Sini's grandson, and of how Bhurisravas also came to be descended. This will clear thy doubts. Atri had for son Soma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! नृप! निनगॆ एनु संशयविदॆयो अदन्नु हिंदॆ नडॆद शैनेयन मत्तु भूरिश्रवसन उत्पत्तिय कुरितु हेळि होगलाडिसुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन्निहोत्पत्तिं शैनेयस्य यथा पुरा।  
@@ -107,6 +124,11 @@ _संजयने कहा—_ राजन्! जिस विषयमे�
 Soma's son was called Vudha. Vudha had one son, of the splendour of the great Indra, called Pururavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अत्रिय मगनु सोम. सोमन मग बुधनॆंदु केळिद्देवॆ. बुधनिगॆ महेंद्र प्रकाशद पुरूरवनॆंब ऒब्ब मगनिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रेः पुत्रोऽभवत् सोमः सोमस्य तु बुधः स्मृतः।  
@@ -130,6 +152,11 @@ Soma's son was called Vudha. Vudha had one son, of the splendour of the great In
 <details><summary>Ganguli</summary>
 
 Pururavas had a son called Ayus. Ayus had for his son Nahusha. Nahusha had for his son Yayati who was a royal sage equal to a celestial.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरूरवन मग आयु. आयुविन मग नहुषनॆंदु हेळुत्तारॆ. नहुषनिगॆ ययाति – राजर्षि देवसम्मित - मगनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -159,6 +186,13 @@ Pururavas had a son called Ayus. Ayus had for his son Nahusha. Nahusha had for h
 Yayati had by Devayani Yadu for his eldest son. In Yadu's race was born a son of the name of Devamidha of Yadu's race had a son named Sura, applauded in the three worlds. Sura had for his son that foremost of men, viz., the celebrated Vasudeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ययातिगॆ देवयानियल्लि यदुवॆंब ज्येष्ठमगनादनु. यदुविन वंशदल्लि देवमीढनॆंब प्रसिद्धनादवनु हुट्टिदनु.
+
+यादवनाद अवन मगने त्रैलोक्यसम शूर. शूरन मग शौरि - वासुदेवनॆंदू प्रसिद्धनादवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ययातेर्देवयान्यां तु यदुर्ज्येष्ठोऽभवत् सुतः।  
@@ -186,6 +220,11 @@ Yayati had by Devayani Yadu for his eldest son. In Yadu's race was born a son of
 Foremost in bowmanship, Sura was equal to Kartavirya in battle. In Sura's race and equal unto Sura in energy was, born Sini, O king!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु धनुर्विद्यॆयल्लि श्रेष्ठनू, युद्धदल्लि कार्तवीर्यसमनू आगिद्दनु. अदे वीर्य कुलदल्लि शिनियॆंब राजनू हुट्टिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनुष्यनवरः शूरः कार्तवीर्यसमो युधि।  
@@ -209,6 +248,11 @@ Foremost in bowmanship, Sura was equal to Kartavirya in battle. In Sura's race a
 <details><summary>Ganguli</summary>
 
 About this time, O king, occurred the Swayamvara. of the high-souled Devaka's daughter, in which all the Kshatriyas were present.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! इदे समयदल्लि महात्म देवकन मगळ स्वयंवरक्कॆ सर्व क्षत्रियरू बंदु सेरिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -236,6 +280,11 @@ About this time, O king, occurred the Swayamvara. of the high-souled Devaka's da
 In that self-choice, Sini vanquishing all the kings, quickly took up on his car the princess Devaki for the sake of Vasudeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि देवी देवकियन्नु वसुदेवनिगोस्करवागि शिनियु सर्व पार्थिवरन्नू सोलिसि तन्न रथद मेलॆ एरिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र वै देवकीं देवीं वसुदेवार्थमाशु वै।  
@@ -261,6 +310,11 @@ In that self-choice, Sini vanquishing all the kings, quickly took up on his car 
 Beholding the princess Devaki on Sini's car, that bull among men, viz., the brave Somadatta of mighty energy could not brook the sight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शौरि शिनिय रथदल्लि देवकियन्नु कंडु पुरुषर्षभ  महातेजस्वि नृप सोमदत्तनु सहिसिकॊळ्ळलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां दृष्ट्वा देवकीं शूरो रथस्थां पुरुषर्षभ।  
@@ -284,6 +338,11 @@ Beholding the princess Devaki on Sini's car, that bull among men, viz., the brav
 <details><summary>Ganguli</summary>
 
 A battle, O king, ensued between the two which lasted for half a day and was beautiful and wonderful to behold. The battle that took place between those two mighty men was a wrestling encounter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवरिब्बरु बलशालिगळ नडुवॆ शक्र-प्रह्रादर नडुवॆ हेगो हागॆ अर्धदिनद विचित्रवू अद्भुतवू आद बाहुयुद्धवु नडॆयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -319,6 +378,11 @@ That bull among men, viz., Somadatta, was forcibly thrown down on the earth by S
 Uplifting his sword and seizing him by the hair, Sini struck his foe with his foot, in the midst of many thousands of kings who stood as spectators all around.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिनियु जोरागि नगुत्ता सोमदत्तनन्नु नॆलद मेलॆ कॆडवि कूदलुगळन्नु हिडिदु खड्गवन्नॆत्ति कालिनिंद ऒदॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिनिना सोमदत्तस्तु प्रसह्य भुवि पातितः।  
@@ -338,6 +402,11 @@ Uplifting his sword and seizing him by the hair, Sini struck his foe with his fo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुत्तलू नॆरॆदिद्द सहस्रारु राजरुगळु नोडुत्तिरलु मध्यदल्लिद्द अवनन्नु “पुनः जीविसु!” ऎंदु हेळि बिट्टुबिट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +428,11 @@ Uplifting his sword and seizing him by the hair, Sini struck his foe with his fo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मारिष! अवनिंद आ अवस्थॆगॆ तरिसल्पट्ट सोमदत्तनु कोपाविष्टनागि महादेवनन्नु ऒलिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदवस्थः कृतस्तेन सोमदत्तोऽथ मारिष।  
@@ -379,6 +453,11 @@ Uplifting his sword and seizing him by the hair, Sini struck his foe with his fo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग वरगळ वरद प्रभु महादेवनु अवन मेलॆ तुष्टनागि वरवन्नु नीडलु आ नृपनु ई वरवन्नु बेडिकॊंडनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तुष्टो महादेवो वराणां वरदः प्रभुः।  
@@ -398,6 +477,11 @@ Uplifting his sword and seizing him by the hair, Sini struck his foe with his fo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! राजसहस्रर मध्यॆ शिनिय मगनन्नु संयुगदल्लि कालिनिंद ऒदॆदु संहरिसुवंथह मगनन्नु बयसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +513,11 @@ Uplifting his sword and seizing him by the hair, Sini struck his foe with his fo
 <details><summary>Ganguli</summary>
 
 At last, from compassion, he let him off, saying, 'Live!' Reduced to that plight by Sini, Somadatta, O sire, under the influence of wrath began to pay his adorations to Mahadeva for inducing the latter to bless him. That great lord of all boon-giving deities viz., Mahadeva, became gratified with him and asked him to solicit the boon he desired. The royal Somadatta then solicited the following boon, 'I desire a soon, O divine lord, who will strike Sini's son in the midst of thousands of kings and who will in battle strike him with his foot.' Hearing these words, O king, of Somadatta, the god saying, 'So be it,' disappeared then and there. It was in consequence of the gift of that boon that Somadatta subsequently obtained the highly charitable Bhurisravas for son, and it was for this, Somadatta's son threw down Sini's descendant in battle and struck him, before the eyes of the whole army, with his foot.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! सोमदत्तन आ मातन्नु केळि “हीगॆये आगलि!” ऎंदु हेळि देवनु अंतर्धाननादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -464,6 +553,11 @@ At last, from compassion, he let him off, saying, 'Live!' Reduced to that plight
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदे वरदानदिंद अवनु भूरिदक्षिणनन्नु पडॆदनु. मत्तु समरदल्लि सौमदत्तियु शिनिय मगनन्नु कॆडविदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेन वरदानेन लब्धवान् भूरिदक्षिणम्।  
@@ -495,6 +589,11 @@ At last, from compassion, he let him off, saying, 'Live!' Reduced to that plight
 I have now told thee, O king, what thou hadst asked me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! केळिदॆयॆंदु नानु निनगॆ ई कथॆयन्नु हेळिद्देनॆ. मनुजर्षभ! रणदल्लि सात्वतनन्नु गॆल्लुवुदु शक्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यतां सर्वसैन्यानां पदा चैनमताडयत्।  
@@ -518,6 +617,11 @@ I have now told thee, O king, what thou hadst asked me.
 <details><summary>Ganguli</summary>
 
 Indeed, the Satwata hero is incapable of being vanquished in battle by even the foremost of men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संग्रामदल्लि लक्ष्यवन्नु हिडिदिट्टुकॊळ्ळुववरू, बहळ विचित्र योधिगळू आद इवरु देव-दानव-गंधर्वरिगू अजेयरु. आदरू इवरल्लि गर्वविल्ल. तम्मदे वीर्यवन्नु बळसि विजयहॊंदुववरु. पराधीनरागतक्कवरल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -577,6 +681,11 @@ They are never dependent on others. None, O lord, are seen in this world to be e
 None, O bull of Bharata's race, have been, are, or will be equal in might to the Vrishni's. They never show disrespect to their kinsmen. They are always obedient to the commands of those that are reverend in years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! प्रभो! बलदल्लि वृष्णिगळिगॆ समानरादवरु यारू इरलिल्ल, इल्ल मत्तु इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तुल्यं वृष्णिभिरिह दृश्यते किंचन प्रभो।  
@@ -601,6 +710,11 @@ None, O bull of Bharata's race, have been, are, or will be equal in might to the
 <details><summary>Ganguli</summary>
 
 The very gods and Asuras and Gandharvas, the Yakshas, the Uragas and the Rakshasas cannot vanquish the Vrishni heroes, what need be said of men, therefore, in battle?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तम्मवरन्नु अपमानिसद, वृद्धर शासनदल्लि नडॆदुकॊळ्ळुव वृष्णिवीररन्नु जयिसुववरु देव-असुर-गंधर्व-यक्ष-उरग-राक्षसरल्लि इल्ल. इन्नु मनुष्यर रणदल्लियू इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -634,6 +748,11 @@ The very gods and Asuras and Gandharvas, the Yakshas, the Uragas and the Rakshas
 <details><summary>Ganguli</summary>
 
 They never covet also the possessions of those that ever render them aid on any occasion of distress. Devoted to the Brahmanas and truthful in speech, they never display any pride although they are wealthy. The Vrishnis regard even the strong as weak and rescue them from distress.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण-गुरु-दायादिगळ आस्तिगॆ असॆपट्टु हिंसॆमाडुववरल्ल. बदलागि इवरन्नु रक्षिसुववरु. आपत्तिनल्लि सहायमाडुववरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -670,6 +789,13 @@ They never covet also the possessions of those that ever render them aid on any 
 Always devoted to the gods, the Vrishnis are self-restrained, charitable, and free from pride.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनवंतरागिद्दरू अभिमानवुळ्ळदवरु. ब्रह्मण्यरु. सत्यवादिगळु. समर्थरन्नु अपमानिसदवरु. दीनरन्नु अभिवृद्धिगॊळिसुववरु.
+
+नित्यवू देवपररु. दांतरु. दाताररु. कॊच्चिकॊळ्ळदवरु. आ वृष्णिप्रवीररु नाशहॊंददवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समर्थान् नावमन्यन्ते दीनानभ्युद्धरन्ति च।  
@@ -694,6 +820,11 @@ Always devoted to the gods, the Vrishnis are self-restrained, charitable, and fr
 <details><summary>Ganguli</summary>
 
 It is for this that the prowess, of the Vrishnis is never baffled. A person may remove the mountains of Meru or swim across the ocean but cannot defeat the Vrishnis. I have told thee everything about which thou hadst thy doubts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! मेरु पर्वतवन्नादरू ऎत्तिबिडबहुदु. समुद्रवन्नादरू ईजि दाटबहुदु. आदरॆ वृष्णिप्रवीरर संघवन्नु गॆल्ललागदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -733,6 +864,11 @@ It is for this that the prowess, of the Vrishnis is never baffled. A person may 
 All this, however, O king of the Kurus, that is happening is due to thy evil policy, O best of men!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! कुरुराज! नरश्रेष्ठ! निनगॆ संशविरुवल्लि ऎल्लवन्नू हेळिद्देनॆ. एकॆंदरॆ इदु निन्न दॊड्ड तप्पु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते सर्वमाख्यातं यत्र ते संशयः प्रभो।  
@@ -742,6 +878,11 @@ All this, however, O king of the Kurus, that is happening is due to thy evil pol
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 प्रभो! जहाँ आपको संदेह था, वह सब मैंने अच्छी तरह बता दिया है। कुरुराज नरश्रेष्ठ! इस युद्धको चालू करनेमें आपका महान् अन्याय ही कारण है॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि जयद्रथवध पर्वदल्लि सात्यकिप्रशंसा ऎन्नुव नूराहत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

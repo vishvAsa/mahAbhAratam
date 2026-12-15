@@ -14,6 +14,11 @@ title_full = "185 दुर्योधनका उपालम्भ और �
 
 दुर्योधनका उपालम्भ और द्रोणाचार्यका व्यंगपूर्ण उत्तर
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+“नीवु पांडवरॊंदिगॆ विशेष सहनॆयन्नु तोरिसुत्तिद्दीरि!” ऎंदु दुर्योधननु द्रोणनन्नु निंदिसिदुदु (1-8). सर्वपांचालरन्नु संहरिसिद नंतरवे तन्न कवचवन्नु बिच्चुत्तेनॆंदु हेळि द्रोणनु दुर्योधननिगॆ अर्जुनन पराक्रमगळन्नु वर्णिसिदुदु (9-20). कर्ण-दुःशासन-शकुनियरॊडनॆ सेरिकॊंडु ताने अर्जुननन्नु संहरिसुत्तेनॆंदु दुर्योधननु हेळलु द्रोणनु व्यंग्यमातुगळन्नाडि कळुहिसिदुदु (21-37).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "185 दुर्योधनका उपालम्भ और �
 "Sanjaya said, 'At this time Duryodhana, under the influence of wrath, approached Drona and addressing him said these words, for inspiring him with joy and provoking his anger.'
 
 "Duryodhana said, 'No mercy should have been shown to our foes while they were heartless and worn out with toil and taking rest, especially when they are all of sure aim.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “अनंतर क्रोधाविष्ट दुर्योधननु द्रोणन बळिबंदु हर्षवन्नू तेजस्सन्नू हुट्टिसुत्ता ई मातन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +75,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“संग्रामदल्लि बळलि विश्रमिसुत्तिरुव, उत्साहहीनरागिरुववर मेलॆ – अदरल्लू विशेषवागि लक्ष्यवन्नु भेदिसबल्ल शत्रुगळ मेलॆ - क्षमॆयन्नु तोरिसले बारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +113,11 @@ _दुर्योधन बोला—_ आचार्य! युद्ध�
 Desirous of doing what is agreeable to thee, we showed them kindness by then letting them alone.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निमगॆ प्रियवादुदन्नु माडलोसुगवे नावु ईग ताळ्मॆयिंद इद्देवॆ. निश्चिंतरागि विश्रांतियन्नु पडॆद ई पांडवरु ईग इन्नू हॆच्चिन बलवुळ्ळवरागिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् तु मर्षितमस्माभिर्भवतः प्रियकाम्यया।  
@@ -117,6 +137,11 @@ Desirous of doing what is agreeable to thee, we showed them kindness by then let
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नावादरो तेजस्सु बलगळल्लि सर्वथा हीनरागुत्तिद्देवॆ. निम्मिंद परिपालिसल्पट्टिरुव अवरु पुनः पुनः वर्धिसुत्तले इद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -138,6 +163,11 @@ Desirous of doing what is agreeable to thee, we showed them kindness by then let
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मास्त्रवे मॊदलाद ऎल्ल दिव्यास्त्रगळू विशेषवागि निम्मल्लिये प्रतिष्ठितवागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्यान्यस्त्राणि सर्वाणि ब्राह्मादीनि च यानि ह।  
@@ -158,6 +188,11 @@ Desirous of doing what is agreeable to thee, we showed them kindness by then let
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरागली, नावागली मत्तु लोकदल्लिन अन्य धनुर्धररागली युद्धदल्लि तॊडगिरुव निमगॆ समानरागुवुदिल्ल. निमगॆ ई मातन्नु नानु सत्यवागि हेळुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न पाण्डवेया न वयं नान्ये लोके धनुर्धराः।  
@@ -177,6 +212,11 @@ Desirous of doing what is agreeable to thee, we showed them kindness by then let
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! सर्वास्त्रगळन्नु तिळिदुकॊंडिरुव नीवु सुरासुरगंधर्वरिंद कूडिद ई सर्व लोकगळन्नू दिव्यास्त्रगळिंद नाशगॊळिसबल्लिरि. अदरल्लि संशयवे इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +249,11 @@ Desirous of doing what is agreeable to thee, we showed them kindness by then let
 The tired Pandavas, however (having taken rest), have become stronger. As regards ourselves, we are, in every respect, losing in energy and strength. The Pandavas, protected by thee, are constantly gaining prosperity. All weapons that are celestial and all those that appertain to Brahma exist in thee. I tell thee truly, that neither the Pandavas, nor ourselves, nor any other bowmen in the world, can be a match for thee while thou art engaged in battle. O foremost of regenerate ones, thou art acquainted with all weapons. Without doubt, by means of thy celestial weapons thou art capable of destroying the (three) worlds with the gods, the Asuras, and the Gandharvas. The Pandavas are all afraid of thee. Thou, however, forgivest them, remembering that they were thy pupils, or, perhaps, owing to my ill luck.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु निमगॆ हॆदरिद्दरू अवर शिष्यत्ववन्नु मुंदिरिसिकॊंडो अथवा नन्न मंदभाग्यदिंदलो नीवु अवरल्लि विशेष सहनॆयन्ने तोरिसुत्तिरुविरि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भवान् मर्षयत्येतांस्त्वत्तो भीतान् विशेषतः।  
@@ -239,6 +284,11 @@ The tired Pandavas, however (having taken rest), have become stronger. As regard
 "Sanjaya continued, 'Thus rebuked and angered by thy son, Drona, O king, wrathfully addressed Duryodhana and said these words: 'Although I am so old, O Duryodhana, I am still exerting myself in battle to the utmost extent of might. All these men are unacquainted with weapons. I am, however, well-versed in them. If, from desire of victory, I slay these men, there can be no more ignoble act for me to do. That, however, which is in thy mind, be it good or bad, I will accomplish, O Kaurava, at thy command.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! युद्धोत्साहवन्नु तुंबबेकॆंदु बयसि निन्न मगनु हेळिद ई मातिनिंद कुपितनाद द्रोणनु कोपवशनागि दुर्योधननिगॆ हीगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुद्धर्षितो द्रोणः कोपितश्च सुतेन ते।  
@@ -258,6 +308,11 @@ _संजय कहते हैं—_ राजन्! जब इस प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“दुर्योधन! वृद्धनागिद्दरू नानु नन्न परम शक्तियन्नुपयोगिसि युद्धदल्लि होराडुत्तिद्देनॆ. विजयद आसॆयिंद नानु नीचकार्यवन्नु माडबेके? इल्लिरुव ऎल्लरिगू अस्त्रगळु तिळिदिल्ल ऎंदु अंदुकॊंडु अस्त्रविदनाद नानु ऎल्लरन्नू संहरिसबेके?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -283,6 +338,11 @@ _संजय कहते हैं—_ राजन्! जब इस प्�
 <details><summary>Ganguli</summary>
 
 It will not be otherwise.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! शुभवो अशुभवो नीनु हेळिदंतॆये नानु माडुत्तेनॆ. निन्न मातिगॆ हॊरतागि नानु एनन्नू माडुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -317,6 +377,11 @@ It will not be otherwise.
 Putting forth my prowess in battle and slaying all the Panchalas, I will doff my armour, O king! I swear this to thee truly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! युद्धदल्लि पराक्रमदिंद होराडि सर्व पांचालरन्नू संहरिसिद नंतरवे नानु ई कवचवन्नु कळचुत्तेनॆ. ई मातन्नु नानु नन्न आयुधगळ मेलॆ आणॆयिट्टु हेळुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहत्य सर्वपञ्चालान् युद्धे कृत्वा पराक्रमम् ॥ १२ ॥  
@@ -346,6 +411,11 @@ Putting forth my prowess in battle and slaying all the Panchalas, I will doff my
 <details><summary>Ganguli</summary>
 
 Thou thinkest that Arjuna, the son of Kunti, was worn out in battle. O mighty-armed Kaurava! Listen to what I truly say regarding his prowess.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! कौरव! युद्धदल्लि बळलिरुव अर्जुननन्नु संहरिसिबिडबहुदॆंदु निनगन्निसुत्तदॆयल्लवे? अवन वीर्यद कुरिताद सत्यवन्नु निनगॆ हेळुत्तेनॆ. केळु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -379,6 +449,11 @@ Thou thinkest that Arjuna, the son of Kunti, was worn out in battle. O mighty-ar
 If Savyasachin's wrath is excited, neither Gandharvas, nor Yakshas nor Rakshasas can venture to bear him. At Khandavas, he encountered the divine chief of the celestials himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि कुपित सव्यसाचियन्नु देवतॆगळागली, गंधर्वरागली, यक्षरागली मत्तु राक्षसरागली ऎदुरिसलु उत्साहिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं न देवा न गन्धर्वा न यक्षा न च राक्षसाः॥१४॥  
@@ -408,6 +483,11 @@ If Savyasachin's wrath is excited, neither Gandharvas, nor Yakshas nor Rakshasas
 <details><summary>Ganguli</summary>
 
 The illustrious Arjuna, with his shafts baffled the pouring Indra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+खांडवदल्लि अद्भुत मळॆसुरिसुत्तिद्द भगवान् सुरेश्वरनन्ने महात्म अर्जुननु सायकगळिंद निल्लिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -441,6 +521,11 @@ The illustrious Arjuna, with his shafts baffled the pouring Indra.
 Yakshas, and Nagas, and Daityas, and all others proud of their might, were slain by that foremost of men. That also is known to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलगर्वित यक्षरु, नागरु, दैत्यरु मत्तु अन्यरु ई पुरुषेंद्रनिंद नाशगॊंडिरुवुदु निनगॆ तिळिदे इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यक्षा नागास्तथा दैत्या ये चान्ये बलगर्विताः ॥ १६ ॥  
@@ -470,6 +555,11 @@ Yakshas, and Nagas, and Daityas, and all others proud of their might, were slain
 <details><summary>Ganguli</summary>
 
 On the occasion of the tale of cattle, the Gandharvas headed by Chitrasena and others were vanquished by him. That firm bowman rescued you, while you were being carried away by those Gandharvas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+घोषयात्रॆय समयदल्लि गंधर्व चित्रसेनने मॊदलादवरन्नु गॆद्दु ई दृढधन्वियु निन्नन्नु बिडुगडॆगॊळिसि नाचिकॆगीडुमाडलिल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -503,6 +593,11 @@ On the occasion of the tale of cattle, the Gandharvas headed by Chitrasena and o
 Nivatakavachas also, those enemies of the celestials, that were unslayable in battle by the celestials, themselves, were vanquished by that hero.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई वीरनु संग्रामदल्लि देवतॆगळ शत्रुगळाद सुररिगू अवध्य निवातकवचरन्नू सोलिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवातकवचाश्चापि देवानां शत्रवस्तथा ॥ १८ ॥  
@@ -534,6 +629,11 @@ Nivatakavachas also, those enemies of the celestials, that were unslayable in ba
 Thousands of Danavas dwelling in Hiranyapura, that tiger among men vanquished.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहस्रारु हिरण्यपुरवासि दानवरन्नु ई पुरुषव्याघ्रनु गॆद्दनु. इदु मनुष्यरिगॆ हेगॆ साध्य?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानवानां सहस्राणि हिरण्यपुरवासिनाम् ॥ १९ ॥  
@@ -559,6 +659,11 @@ Thousands of Danavas dwelling in Hiranyapura, that tiger among men vanquished.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! नावॆष्टे प्रयत्नपट्टु होराडुत्तिद्दरू निन्न ई सेनॆयु निन्न कण्णुमुंदे पांडुपुत्रनिंद नाशवागुत्तिल्लवे?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -596,6 +701,11 @@ Thousands of Danavas dwelling in Hiranyapura, that tiger among men vanquished.
 How can human beings then withstand him?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हीगॆ अर्जुननन्नु प्रशंसिसुत्तिद्द द्रोणनिगॆ कुपितनाद निन्न मगनु पुनः हीगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तदाभिप्रशंसन्तमर्जुनं कुपितस्तदा ॥ २१ ॥  
@@ -631,6 +741,11 @@ O monarch, thou hast seen with thy own eyes how this host of thine, although exe
 "Sanjaya continued, 'Unto Drona who was thus applauding Arjuna, thy son, O king, angered thereat, once more said these words: 'Myself and Duhsasana, and Karna, and my maternal uncle, Sakuni, dividing this Bharata host into two divisions (and taking one with us), shall to-day slay Arjuna in battle.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“युद्धदल्लि इंदु भारतीसेनॆयन्नु ऎरडु भागगळन्नागिसिकॊंडु नानु, दुःशासन, कर्ण मत्तु सोदरमाव शकुनि – अर्जुननन्नु संहरिसुत्तेवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं दुःशासनः कर्णः शकुनिर्मातुलश्च मे ॥ २२ ॥  
@@ -661,6 +776,11 @@ O monarch, thou hast seen with thy own eyes how this host of thine, although exe
 <details><summary>Ganguli</summary>
 
 'Hearing these words of his, Bharadwaja's son, laughing, sanctioned that speech of the king and said, 'Blessings to thee!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन आ मातन्नु केळि नसुनगुत्ता भारद्वाजनु “निनगॆ मंगळवागलि!” ऎंदु हेळि राजनन्नु कळुहिसिकॊडुत्ता इन्नू हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -694,6 +814,11 @@ O monarch, thou hast seen with thy own eyes how this host of thine, although exe
 What Kshatriya is there that would slay that bull amongst Kshatriyas, that unslayable one, viz., the bearer of Gandiva, that hero blazing forth with energy?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“तेजस्सिनिंद प्रज्वलिसुत्तिरुव अक्षय क्षत्रियर्षभ गांडीवधन्वियन्नु याव क्षत्रियनु विनाशमाडबल्लनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 को हि गाण्डीवधन्वानं ज्वलन्तमिव तेजसा ॥ २४ ॥  
@@ -723,6 +848,11 @@ What Kshatriya is there that would slay that bull amongst Kshatriyas, that unsla
 <details><summary>Ganguli</summary>
 
 Neither the Lord of treasures, nor Indra, nor Yama, nor the Asuras, the Uragas, and the Rakshasas can stay Arjuna armed with weapons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दिक्पालक वित्तपति कुबेरनागली, इंद्रनागली, यमनागली, जलेश्वर वरुणनागली अथवा असुर-उरग-राक्षसरू कूड आयुधपाणि अर्जुननन्नु नाशगॊळिसलाररु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -756,6 +886,11 @@ Neither the Lord of treasures, nor Indra, nor Yama, nor the Asuras, the Uragas, 
 Only they that are fools say such words as those thou hast said, O Bharata! Who is there that would return home in safety, having encountered Arjuna in battle? As regards thyself, thou art sinful and cruel and suspicious of everybody. Even them that are employed in thy welfare, thou art ready to rebuke in this way.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! नीनाडिद ई मातुगळन्नु केवलु मूढरु आडुत्तारॆ. युद्धदल्लि अर्जुननन्नु ऎदुरिसिद यारु ताने कुशलिगळागि मनॆगॆ हिंदिरुगुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मूढास्त्वेतानि भाषन्ते यानीमान्यात्थ भारत ॥ २६ ॥  
@@ -785,6 +920,11 @@ Only they that are fools say such words as those thou hast said, O Bharata! Who 
 <details><summary>Ganguli</summary>
 
 Go thou against the son of Kunti, for withstanding him for thy own sake.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनादरो ऎल्लरन्नू अतियागि शंकिसुववनु. निष्ठुरवागि मातनाडुत्तीयॆ. पापभरित निश्चयगळन्नु कैगॊळ्ळुत्तीयॆ. निनगॆ श्रेयस्कररादवर मत्तु निन्न हितदल्लिये निरतरादवर मेलॆ कूड नीनु निष्ठुरवागि मातनाडबयसुत्तीयॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -817,6 +957,11 @@ Go thou against the son of Kunti, for withstanding him for thy own sake.
 <details><summary>Ganguli</summary>
 
 Thou art a well-born Kshatriya. Thou seekest battle. Why dost thou cause all these unoffending Kshatriyas to be slain? Thou art the root of this hostility.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेयन समीपक्कॆ नीने होगु! निनगोस्करवागि बेगनॆ अवनन्नु संहरिसु! कुलजनू क्षत्रियनू आगिरुव नीनु युद्धमाडलु एकॆ शंकिसुत्तिरुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -854,6 +999,13 @@ Thou art a well-born Kshatriya. Thou seekest battle. Why dost thou cause all the
 Therefore, go thou against Arjuna. This thy maternal uncle is possessed of wisdom and observant of Kshatriya duties. O son of Gandhari, let this one addicted to gambling proceed against Arjuna in battle. This one, skilled in dice, wedded to deception, addicted to gambling, versed in cunning and imposture, this gambler conversant with the ways of deceiving, will vanquish the Pandavas in battle!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निरपराधि ई पार्थिवसर्वरन्नू एकॆ सुम्मने नाशगॊळिसुत्तिरुवॆ? ई वैरत्वक्कॆ मूलकारणनाद नीने अर्जुननन्नु ऎदुरिसुवुदु सरियागिदॆ.
+
+तिळिदवनाद, क्षत्रधर्मवन्नु अनुसरिसुव, मोसद द्यूतदल्लि निपुणनागिरुव गांधारदेशद ई निन्न सोदरमावनन्नू अर्जुननॊडनॆ युद्धमाडलु कळुहिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमस्य मूलं वैरस्य तस्मादासादयार्जुनम्।  
@@ -880,6 +1032,11 @@ Therefore, go thou against Arjuna. This thy maternal uncle is possessed of wisdo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अक्षविद्यॆयल्लि महाकुशलनागिरुव, वक्रबुद्धियुळ्ळ, जूजिन जालवन्नु व्यवस्थापिसुव, शठ, जूजुकोर, मोसदल्लि महाप्राज्ञनाद इवनु युद्धदल्लि पांडवरन्नु जयिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -913,6 +1070,13 @@ Therefore, go thou against Arjuna. This thy maternal uncle is possessed of wisdo
 <details><summary>Ganguli</summary>
 
 With Karna in thy company, thou hadst often joyfully boasted, from folly and emptiness of understanding, in the hearing of Dhritarashtra, saying, 'O sire, myself, and Karna, and my brother Duhsasana, these three, uniting together, will slay the sons of Pandu in battle.' This thy boast was heard in every meeting of the court. Accomplish thy vow, be truthful in speech, with them. There thy mortal foe, the son of Pandu, is staying before thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनॊडनॆ सेरिकॊंडु अत्यंत संतोषगॊंडवनंतॆ मोहदिंद नीनु एकांतदल्लि धृतराष्ट्रनिगॆ कॊच्चिकॊळ्ळुत्तिद्दुदन्नु नानु केळिद्देनॆ:
+
+“अप्पा! नानु, कर्ण, भ्रात दुःशासन ई मूवरे सेरि पांडुपुत्ररन्नु समरदल्लि संहरिसबल्लॆवु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -954,6 +1118,13 @@ With Karna in thy company, thou hadst often joyfully boasted, from folly and emp
 Observe the duties of a Kshatriya. Thy slaughter at the hands of Jaya would be worthy of every praise. Thou hast practised charity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नीनु गळहुत्तिरुवुदन्नु प्रति सभॆयल्लियू केळुत्तले बंदिद्देवॆ. आ प्रतिज्ञॆगळु सत्यवागुवंतॆ अवरॊंदिगॆ नीनु नडॆदुको!
+
+आ निन्न शत्रु अर्जुननु याव शंकॆयू इल्लदे निन्न मुंदॆ निंतिद्दानॆ. क्षत्रियधर्मवन्नु मनस्सिनल्लिट्टुकॊंडु युद्धमाडु. विजयियादरू वधिसल्पट्टरू नीनु श्लाघनीयनागुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुतिष्ठ प्रतिज्ञां तां सत्यवाग् भव तैः सह।  
@@ -984,6 +1155,11 @@ Observe the duties of a Kshatriya. Thy slaughter at the hands of Jaya would be w
 <details><summary>Ganguli</summary>
 
 Thou hast eaten (everything ever desired by thee). Thou hast obtained wealth to the measure of thy wish.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दानगळन्नित्तिद्दीयॆ. चॆन्नागि भोगिसिरुवॆ. वेदाध्ययन माडिरुवॆ. बयसिदष्टु ऐश्वर्यवन्नु हॊंदिरुवॆ. ऋणगळिंद मुक्तनागिरुवॆ. पांडवनॊडनॆ युद्धमाडु. भयपडबेड!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1017,6 +1193,11 @@ Thou hast eaten (everything ever desired by thee). Thou hast obtained wealth to 
 Thou hast no debts. Thou hast done all that one should do. Do not fear. Fight now with the son of Pandu.' These words said, the battle commenced.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समरदल्लि हीगॆ हेळि द्रोणनु शत्रुगळिरुवल्लिगॆ तॆरळिदनु. अनंतर सेनॆयु ऎरडु भागगळागि विंगडिसल्पट्टु युद्धवु प्रारंभवायितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा समरे द्रोणो न्यवर्तत यतः परे।  
@@ -1026,6 +1207,11 @@ Thou hast no debts. Thou hast done all that one should do. Do not fear. Fight no
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ऐसा कहकर द्रोणाचार्य समरभूमिमें जिस ओर शत्रुओंकी सेना थी, उधर ही लौट पड़े। तत्पश्चात् सेनाके दो विभाग करके उसी क्षण युद्ध आरम्भ हो गया॥३७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि द्रोणवध पर्वदल्लि द्रोणदुर्योधनभाषण ऎन्नुव नूराअरवत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

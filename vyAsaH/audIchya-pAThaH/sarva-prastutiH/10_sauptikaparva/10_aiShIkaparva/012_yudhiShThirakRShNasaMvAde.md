@@ -14,6 +14,11 @@ title_full = "012 श्रीकृष्णका अश्वत्थाम�
 
 श्रीकृष्णका अश्वत्थामाकी चपलता एवं क्रूरताके प्रसंगमें सुदर्शनचक्र माँगनेकी बात सुनाते हुए उससे भीमसेनकी रक्षाके लिये प्रयत्न करनेका आदेश देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अश्वत्थामन मेलॆ प्रतीकारवन्नॆसगलु भीमसेननु हॊरटुहोगलु कृष्णनु युधिष्ठिरनिगॆ हिंदॆ अश्वत्थामनु ब्रह्मशिर अस्त्रद बदलिगागि सुदर्शन चक्रवन्नु केळिद्दनु ऎंब कथॆयन्नु हेळि अश्वत्थामनिंद भीमसेननन्नु उळिसबेकु ऎंदु सूचिसिदुदु (1-40).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "012 श्रीकृष्णका अश्वत्थाम�
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "After the irresistible Bhimasena had set out, that bull of Yadu's race, possessed of eyes like lotus-petals, addressed Kuru's son Yudhishthira, saying, ‘O son of Pandu, this brother of thine, overwhelmed with grief at the slaughter of his sons, proceedeth alone to battle, from desire of slaying the son of Drona.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आ दुर्धर्षनु हॊरटुहोगलु यदुगळ ऋषभ पुंडरीकाक्षनु कुंतीपुत्र युधिष्ठिरनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“भारत! निन्न ई भ्राता पांडव भारतनु पुत्रशोकद भारवन्नु हॊत्तु युद्धदल्लि द्रौणियन्नु संहरिसलु बयसि होगुत्तिद्दानॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -95,6 +110,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 O bull of Bharata's race, of all thy brothers, Bhima is thy dearest! Beholding him fallen into a great danger why dost thou not stir thyself?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! निन्न ऎल्ल सहोदररल्लि भीमनु निनगॆ अत्यंत प्रियनादवनु. इंदु अवनु कष्टक्कॆ सिलुकलिद्दानॆ. अवन सहायक्कॆ नीनु एकॆ एनन्नू माडुत्तिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमः प्रियस्ते सर्वेभ्यो भ्रातृभ्यो भरतर्षभ।  
@@ -118,6 +138,11 @@ O bull of Bharata's race, of all thy brothers, Bhima is thy dearest! Beholding h
 <details><summary>Ganguli</summary>
 
 The weapon called brahmashira, which that subjugator of hostile towns, Drona, communicated to his son, is capable of consuming the whole world. The illustrious and highly blessed preceptor, that foremost of all wielders of bows, delighted with Dhananjaya, had given him that very weapon. Unable to endure it, his only son then begged it of him. Unwillingly he imparted the knowledge of that weapon to Ashvatthama. The illustrious Drona knew the restlessness of his son. Acquainted with all duties, the preceptor laid this command on him, saying, "Even when overtaken by the greatest danger, O child in the midst of battle, thou shouldst never use this weapon, particularly against human beings." Even thus the preceptor Drona spoke unto his son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परपुरंजय द्रोणनु तन्न मगनिगॆ नीडिद्द ब्रह्मशिर ऎंब हॆसरिन अस्त्रवु इडी भूमियन्ने दहिसिबिडबल्लदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -145,6 +170,11 @@ The weapon called brahmashira, which that subjugator of hostile towns, Drona, co
 A little while after he again spoke, saying, "O bull among men, thou wilt not, it seems, walk in the path of the righteous."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वधनुष्मतरल्लि केतुप्रायनाद आ महाभाग आचार्यनु प्रीतियिंद धनंजयनिगॆ आ अस्त्रवन्नु प्रतिपालिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तन्महात्मा महाभागः केतुः सर्वधनुष्मताम्।  
@@ -170,6 +200,11 @@ A little while after he again spoke, saying, "O bull among men, thou wilt not, i
 Hearing those bitter words of his sire, the wicked-souled Ashvatthama, in despair of obtaining every kind of prosperity, began in grief to wander over the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु सहिसिकॊळ्ळलारद अवन पुत्रनु आ अस्त्रवन्नु केळिकॊळ्ळलु द्रोणनु असंतोषनागिये अदन्नु तन्न मगनिगॆ उपदेशिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं पुत्रोऽप्येक एवैनमन्वयाचदमर्षणः ।  
@@ -189,6 +224,11 @@ Hearing those bitter words of his sire, the wicked-souled Ashvatthama, in despai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न मगनु चपलनॆंदु तिळिदिद्द आ महात्म सर्वधर्मविदु आचार्यनु मगनिगॆ सततवू ई अनुशासनवित्तिद्दनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -210,6 +250,11 @@ Hearing those bitter words of his sire, the wicked-souled Ashvatthama, in despai
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“मगू! रणदल्लि परम आपत्तिनल्लि सिलुकिकॊंडिद्दागलू नीनु ई अस्त्रवन्नु उपयोगिसकूडदु. अदरल्लू विशेषवागि मनुष्यर मेलॆ प्रयोगिसबारदु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परमापद‌्गतेनापि न स्म तात त्वया रणे।  
@@ -229,6 +274,11 @@ Hearing those bitter words of his sire, the wicked-souled Ashvatthama, in despai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! इदन्नु हेळिद गुरुद्रोणनु नंतर मगनिगॆ “नीनु यावागलू सत्पुरुषर मार्गदल्लि नडॆयुववनल्ल ऎंदु ननगॆ तिळिदिदॆ!” ऎंदू हेळिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,6 +305,11 @@ Hearing those bitter words of his sire, the wicked-souled Ashvatthama, in despai
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆय आ अप्रिय मातन्नु स्वीकरिसि दुष्टात्म अश्वत्थामनु सर्वकल्याणगळिंद निराशनागि शोकिसुत्ता भूमियल्लि अलॆयतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तदाज्ञाय दुष्टात्मा पितुर्वचनमप्रियम्।  
@@ -280,6 +335,11 @@ Hearing those bitter words of his sire, the wicked-souled Ashvatthama, in despai
 Then, O chief of the Kurus, while you were living in the woods, O Bharata, he came to Dvaraka and took up his abode there, worshipped by the Vrishnis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुश्रेष्ठ! भारत! नीवु वनदल्लिद्दाग अवनु द्वारकॆगू बंदिद्द मत्तु वृष्णिगळु अवनन्नु परम गौरवदिंद सत्करिसिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तदा कुरुश्रेष्ठ वनस्थे त्वयि भारत।  
@@ -299,6 +359,11 @@ Then, O chief of the Kurus, while you were living in the woods, O Bharata, he ca
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ अवनु द्वारवतिय हत्तिर समुद्रतीरदल्लि वासिसुत्तिद्दाग एकांगियागिद्द नन्नन्नु ऒंटियागि संधिसि नगुत्ता इदन्नु हेळिद्दनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +396,13 @@ One day, after he had taken up his abode in Dvaraka, he came to me, without a co
 While he with joined palms and great importunity thus begged of me my discus, myself, O bull of Bharata's race, from desire of gladdening him, told him these words: "Gods, danavas, gandharvas, men, birds and snakes, assembled together, are not equal to even a hundredth part of my energy. I have this bow, this dart, this discus, and this mace. I will give thee whichever amongst these thou desirest to have from me. Without giving me the weapon thou wishest to give, take from among these weapons of mine whichever thou mayest be able to wield and use in battle."
 
 Thus addressed, the illustrious son of Drona, as if challenging me, solicited at my hands my discus of excellent nave and hard as thunder, possessed of a 1,000 spokes, and made of iron "Take it." I said unto him. Thus addressed, he rose suddenly and seized the discus with his left hand. He failed, however, to even move the weapon from the spot on which it lay. He then made preparations for seizing it with his right hand.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कृष्ण! दाशार्ह! सत्यपराक्रमि मत्तु भारतर आचार्य नन्न तंदॆयु उग्रतपस्सन्नु आचरिसि अगस्त्यनिंद देवगंधर्व पूजित ब्रह्मशिर ऎंब हॆसरिन अस्त्रवन्नु पडॆदुकॊंडिद्दनु. तंदॆयल्लिद्द आ अस्त्रवु इंदु नन्नल्लियू इदॆ.
+
+यदूत्तम! नन्निंद ई दिव्यास्त्रवन्नु पडॆदुकॊंडु नीनु ननगॆ रणदल्लि रिपुहरणमाडबल्ल चक्रवन्नु दयपालिसु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -367,6 +439,11 @@ Thus addressed, the illustrious son of Drona, as if challenging me, solicited at
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! भरतर्षभ! हीगॆ कैमुगिदु नन्न अस्त्रवन्नु केळुत्तिद्द अवनिगॆ प्रयत्नपट्टु प्रीतियिंदले नानु हेळिदॆ:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजन् प्रीयमाणेन मयाप्युक्तः कृताञ्जलिः।  
@@ -387,6 +464,11 @@ Thus addressed, the illustrious son of Drona, as if challenging me, solicited at
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“देव-दानव-गंधर्व-मनुष्य-पक्षि-उरगगळल्लि नन्न वीर्यद नूरनॆय ऒंदु भागदष्टु समनादवरु यारू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवदानवगन्धर्वमनुष्यपतगोरगाः ।  
@@ -406,6 +488,11 @@ Thus addressed, the illustrious son of Drona, as if challenging me, solicited at
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदु नन्न धनुस्सु. इदु शक्ति. इदु चक्र. इदु गदॆ. नीनु नन्निंद याव अस्त्रवन्नु पडॆयलिच्छिसुवॆयो आ अस्त्रवन्नु नानु निनगॆ कॊडुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -430,6 +517,11 @@ Thus addressed, the illustrious son of Drona, as if challenging me, solicited at
 <details><summary>Ganguli</summary>
 
 Having seized it then very firmly and having put forth all his strength, he still failed to either wield or move it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदन्नु ऎत्तिकॊळ्ळलु अथवा रणदल्लि प्रयोगिसलु निनगॆ साध्यवागुवुदो अदन्नु नीनु, ननगॆ कॊडबेकॆंदु बयसिरुव आ अस्त्रवन्नु कॊडदे, नन्निंद पडॆदुकॊळ्ळबहुदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -457,6 +549,11 @@ Having seized it then very firmly and having put forth all his strength, he stil
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! नन्नॊडनॆ स्पर्धिसुत्तिद्द अवनु सुंदर नाभियिंद कूडिद्द, वज्रमय नाभियन्नु हॊंदिद्द, सहस्र अरॆगळुळ्ळ चक्रवन्नु आरिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सुनाभं सहस्रारं वज्रनाभमयस्मयम्।  
@@ -482,6 +579,11 @@ Having seized it then very firmly and having put forth all his strength, he stil
 At this, Drona's son became filled with sorrow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चक्रवन्नु ऎत्तिको ऎंदु नानु हेळिद नंतर बेगने हारिबंदु अवनु ऎडगैयिंद चक्रवन्नु हिडिदुकॊंडनु. अच्युत! आदरॆ अवनिगॆ अदन्नु ऎत्तुवुदिरलि अदिद्द स्थळदिंद अलुगिसलु कूड अवनिगॆ साध्यवागलिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहाण चक्रमित्युक्तो मया तु तदनन्तरम्।  
@@ -501,6 +603,11 @@ At this, Drona's son became filled with sorrow.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवनु बलगैयन्नू मुंदॆ चाचि ऎरडू कैगळिंद चक्रवन्नु मेलॆत्तलु प्रयत्निसिदनु. सर्व प्रयत्नदिंदलू अवनिगॆ अदन्नु हिडिदॆत्तलु साध्यवागलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -529,6 +636,11 @@ At this, Drona's son became filled with sorrow.
 After he was tired with the exertions he made, he ceased, O Bharata!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! हीगॆ सर्वबलवन्नुपयोगिसियू अदन्नु अलुगाडिसलु अथवा ऎत्तलु साध्यवागदिद्दाग परम दुर्मननाद द्रौणियु परम यत्नवन्नु माडि आयासगॊंडु हिंदॆ सरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वयत्नबलेनापि गृह्णन्नेवमिदं ततः ।  
@@ -550,6 +662,11 @@ After he was tired with the exertions he made, he ceased, O Bharata!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆसरिद मत्तु अदरिंदागि मनस्सन्नु कॆडिसिकॊंडिद्द उद्विग्न अश्वत्थामनिगॆ नानु हीगॆ हेळिद्दॆनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -586,6 +703,13 @@ After he was tired with the exertions he made, he ceased, O Bharata!
 <details><summary>Ganguli</summary>
 
 When he withdrew his heart from that purpose, I addressed the anxious and senseless Ashvatthama and said, "He who is always regarded as the foremost of all human beings, that wielder of gandiva, that warrior having white steeds yoked unto his car, that hero owning the prince of apes for the device on his standard, that hero who, desirous of vanquishing in a wrestling encounter the god of gods, the blue-throated lord of Uma, gratified the great Shankara himself, that Phalguna than whom I have no dearer friend on earth, that friend to whom there is nothing that I cannot give including my very wives and children, that dear friend Partha of unstained acts, never said unto me, O brahmana, such words as these which thou hast uttered.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“देव-मनुष्यरल्लि अत्यंत प्रामाणिकनॆंदु ख्यातिगॊंडिरुव, गांडीवधन्वि, श्वेताश्व, कपिप्रवरननन्नु ध्वजदल्लिट्टिकॊंडिरुव, साक्षात् देवदेवेश शितिकंठ उमापति शंकरनन्नु द्वंद्वयुद्धदल्लि पराजयगॊळिसलु प्रयत्निसि तृप्तिगॊळिसिद अर्जुननिगिंत हॆच्चिन प्रिय पुरुषनु ई भुवियल्लि बेरॆ यारू इल्ल. नन्न पत्नियरु मत्तु मक्कळल्लिकूड अवनिगॆ नानु कॊडलारदवरु यारू इल्ल.
+
+ब्राह्मण! ननगॆ अत्यंत सुहृदनाद अक्लिष्टकर्मि पार्थनू कूड नीनु नन्नॊडनॆ केळिदंतॆ इदूवरॆगू केळिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -635,6 +759,13 @@ When he withdrew his heart from that purpose, I addressed the anxious and sensel
 That son whom I obtained through ascetic penances and observances of austere brahmacarya for twelve years on the breast of Himavati whither I had gone for the purpose, that son of mine, Pradyumna, of great energy and a portion of Sanat-kumara himself, begotten by me upon my wife Rukmini who had practised vows as austere as mine, that hero even never solicited this best of objects, this unrivalled discus, which thou of little understanding had solicited!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हन्नॆरडु वर्षगळु हिमवत्पर्वतदल्लि ब्रह्मचर्यदिंद घोर तपस्सन्नु माडिद नन्निंद समानव्रतचारिणि रुक्मिणियल्लि जनिसिद सनत्कुमारन तेजस्सुळ्ळ प्रद्युम्ननॆंब नन्न मगनिद्दानॆ.
+
+मूढ! आ नन्न मगनू कूड इंदु नीनु नन्निंद केळिद ई दिव्यवाद अप्रतिम चक्रवन्नु इदूवरॆगॆ केळलिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मचर्यं महद् घोरं तीर्त्वा द्वादशवार्षिकम्।  
@@ -664,6 +795,11 @@ That son whom I obtained through ascetic penances and observances of austere bra
 Rama of great might never said such words to me! Neither Gada nor Samba has ever asked that of me which thou hast asked!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु केळिद इदन्नु ऎंदू अतिबलनाद रामनू, गदनू, सांबनू नन्नन्नु केळलिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामेणातिबलेनैतन्नोक्तपूर्वं कदाचन ।  
@@ -689,6 +825,11 @@ Rama of great might never said such words to me! Neither Gada nor Samba has ever
 No one among the other great car-warriors of the Vrishni and the Andhaka race residing in Dvaraka has ever asked this of me which thou hast asked!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु केळुव इदन्नु द्वारकावासिगळल्लि मत्तु वृष्णि-अंधक महारथरल्लि बेरॆ यारू मॊदलु केळिरलिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वारकावासिभिश्चान्यैर्वृष्ण्यन्धकमहारथैः ।  
@@ -712,6 +853,11 @@ No one among the other great car-warriors of the Vrishni and the Andhaka race re
 <details><summary>Ganguli</summary>
 
 Thou art the son of the preceptor of the Bharatas, thou art held in high respect by all the Yadavas. Let me ask thee, O foremost of car-warriors, with whom wouldst thou fight using this weapon?"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! भारताचार्यपुत्र! सर्वयादवरिंद सन्मानितनागिरुव रथिगळल्लि श्रेष्ठनाद नीनु यारॊडनॆ युद्धमाडलु बयसुत्तिरुवॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -741,6 +887,13 @@ Thou art the son of the preceptor of the Bharatas, thou art held in high respect
 Thus addressed by me, Drona's son replied, saying, "After offering worship to thee, O Krishna, it was my intention to fight thee, O thou of unfading glory! It was for this, O Krishna that I solicited thee for thy discus which is adored by gods and danavas. If I had got it I would then become invincible in the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु इदन्नु केळलु द्रौणियु ननगॆ उत्तरिसिद्दनु: “कृष्ण! निन्नन्नु पूजिसि निन्नॊडनॆये युद्धमाडलु बयसिद्दॆ.
+
+अजेयनॆनिसिकॊळ्ळबेकॆंदे नानु निन्न देवदानवपूजित चक्रवन्नु केळिदॆनु. विभो! नानु निनगॆ सत्यवन्ने हेळुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो मया द्रौणिर्मामिदं प्रत्युवाच ह।  
@@ -768,6 +921,11 @@ Thus addressed by me, Drona's son replied, saying, "After offering worship to th
 Having failed, O Keshava, in obtaining my almost unattainable wish, I am about to leave thee, O Govinda!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशव! निन्निंद नानु ई दुर्लभ कामनॆयन्नु पडॆयदे हिंदिरुगुत्तेनॆ. गोविंद! नन्नन्नु मंगळकर मातिनिंद बीळ्कॊडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वत्तोऽहं दुर्लभं काममनवाप्यैव केशव।  
@@ -787,6 +945,11 @@ Having failed, O Keshava, in obtaining my almost unattainable wish, I am about t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुंदर नाभियुळ्ळ इदन्नु वृष्णिगळल्लि ऋषभनाद नीने धरिसबेकु. ई अप्रतिम चक्रवन्नु तिरुगिसलु भुवियल्लि बेरॆ यारिगू साध्यवागलारदु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -819,6 +982,11 @@ Having failed, O Keshava, in obtaining my almost unattainable wish, I am about t
 Address me in fair words now. This terrible weapon is held by thee that art the foremost of all terrible persons. Unrivalled art thou for this weapon!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ननगॆ हीगॆ हेळि बालक द्रौणियु ऎरडु कुदुरॆगळन्नू, धनवन्नू, विविधरत्नगळन्नू तॆगॆदुकॊंडु हॊरटु होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावदुक्त्वा द्रौणिर्मां युग्यानश्वान् धनानि च।  
@@ -846,6 +1014,11 @@ There is none else in this world capable of possessing it."
 Having said these words unto me, the son of Drona, taking many couples of steeds and much wealth and diverse kinds of gems, left Dvaraka. He is wrathful, wicked-souled, restless, and very cruel. He knows the weapon called brahmashira. Vrikodara should be protected from him!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु महाकोपिष्ट. दुरात्मि. चपल मत्तु क्रूरि कूड. ब्रह्मशिरास्त्रवन्नु तिळिदिरुव अवनिंद वृकोदरनन्नु रक्षिसु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स संरम्भी दुरात्मा च चपलः क्रूर एव च।  
@@ -855,6 +1028,11 @@ Having said these words unto me, the son of Drona, taking many couples of steeds
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘वह क्रोधी, दुष्टात्मा, चपल और क्रूर है। साथ ही उसे ब्रह्मास्त्रका भी ज्ञान है; अतः उससे भीमसेनकी रक्षा करनी चाहिये’॥४१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि सौप्तिकपर्वदल्लि ऐषीकपर्वदल्लि युधिष्ठिरकृष्णसंवाद ऎन्नुव हन्नॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -18,6 +18,11 @@ title_full = "026 इन्द्रद्वारा की हुई वर�
 
 इन्द्रद्वारा की हुई वर्षासे सर्पोंकी प्रसन्नता
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+इंद्रनु मळॆसुरिसि सर्पगळन्नु पुनःश्चेतरिसिदुदु (1-5).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "026 इन्द्रद्वारा की हुई वर�
 (Astika Parva continued)
 
 "Sauti said, 'And then Indra, the king of gods, having the best of horses for his bearer, thus adored by Kadru, covered the entire firmament with masses of blue clouds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “ई रीति कद्रुविनिंद स्तुतिसल्पट्ट भगवान् हरिवाहननु आकाशवन्नु कप्पु मोडगळिंद तुंबिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _उग्रश्रवाजी कहते हैं—_ नागमात
 And he commanded the clouds, saying, Pour ye, your vivifying and blessed drops!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“मळॆ सुरिसि” ऎंदु अज्ञापिसलु आ मेघगळु आकाशदल्लि सततवागि परस्पररन्नु तागि मिंचिनिंद बॆळगि गुडुगिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मेघानाज्ञापयामास वर्षध्वममृतं शुभम् ।  
@@ -95,6 +110,11 @@ And he commanded the clouds, saying, Pour ye, your vivifying and blessed drops!'
 <details><summary>Ganguli</summary>
 
 And those clouds, luminous with lightning, and incessantly roaring against each other in the welkin, poured abundant water. And the sky, in consequence of those wonderful and terribly-roaring clouds that were incessantly begetting vast quantities of water, looked as if the end of Yuga had come. And in consequence of the myriads of waves caused in the falling torrents, the deep roar of the clouds, the flashes of lightning, the violence of the wind, and the general agitation, the sky looked as if dancing in madness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हॊडॆदाडुत्तिवॆयो ऎन्नुवहागॆ सुमहाद्भुत अतुल नीरन्नु मळॆयन्नागि सुरिसिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -131,6 +151,11 @@ And those clouds, luminous with lightning, and incessantly roaring against each 
 The sky became overcast, and the rays of the Sun and the Moon totally disappeared in consequence of that incessant downpour.
 
 "And upon Indra's causing that downpour, the Nagas became exceedingly delighted.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनेक मिंचु गुडुगुगळिंद मळॆयन्नु सुरिसुत्तिरलु अंबरवु हुच्चागि कुणियुत्तिरुवंतॆ तोरुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -173,6 +198,11 @@ The sky became overcast, and the rays of the Sun and the Moon totally disappeare
 And the Earth was filled with water all around. And the cool, clear water reached even the nether regions. And there were countless waves of water all over the Earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासवनु मळॆ सुरिसुत्तिद्दंतॆ नागगळु तुंबा हर्षितगॊंडवु मत्तु महियू कूड शीतल शुद्ध नीरिनिंद तुंबिकॊंडितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आपूर्यत मही चापि सलिलेन समन्ततः।  
@@ -209,6 +239,11 @@ And so ends the twenty-sixth section in the Astika Parva of the Adi Parva.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उस समय सारा भूतल जलकी असंख्य तरंगोंसे आच्छादित हो गया था। इस प्रकार वर्षासे संतुष्ट हुए सर्प अपनी माताके साथ रामणीयक द्वीपमें आ गये॥८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि सौपर्णदल्लि इप्पत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

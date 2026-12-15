@@ -14,6 +14,11 @@ title_full = "259 धर्माधर्मके स्वरूपका न
 
 धर्माधर्मके स्वरूपका निर्णय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धर्माधर्मगळ स्वरूप निर्णय (1-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "259 धर्माधर्मके स्वरूपका न
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! मानवरॆल्लरू साधारणवागि धर्मद कुरितु शंकिसुत्तिरुत्तारॆ. ई धर्मवु यावुदु मत्तु धर्मवु ऎल्लिंद बंदितु ऎन्नुवुदन्नु हेळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -48,6 +58,11 @@ _युधिष्ठिरने पूछा—_ पितामह! ये �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पितामह! ऐहिक प्रयोजनवन्नु नीडुवुदु धर्मवे अथवा पारलौकिक प्रयोजनवन्नु नीडुवुदु धर्मवे अथवा ऎरडू कडॆगळल्लि प्रयोजनवन्नु नीडुवुदु धर्मवे? इदर कुरितु ननगॆ हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -85,6 +100,11 @@ _युधिष्ठिरने पूछा—_ पितामह! ये �
 "Yudhishthira said, 'All men that inhabit this earth are filled with doubts in respect of the nature of righteousness. Who is this that is called Righteousness?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु”: “सदाचार, स्मृति मत्तु वेदगळु – इवु मूरु धर्मद लक्षणगळु. विद्वांसरु अर्थवू धर्मद नाल्कनॆय लक्षणवॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदाचारः स्मृतिर्वेदास्त्रिविधं धर्मलक्षणम् ।  
@@ -108,6 +128,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>Ganguli</summary>
 
 Whence also does Righteousness come?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शास्त्रगळल्लि हेळिरुव कर्मगळल्लियू प्रधानवादवुगळु मत्तु अष्टु प्रधानवल्लदवुगळु इवॆ. लोकयात्रॆगॆंदे धर्मद नियमगळन्नु माडलागिदॆ. धर्मवन्नु पालिसुववनिगॆ इह मत्तु पर ऎरडरल्लियू सुखोदयवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -137,6 +162,11 @@ Tell me this, O Grandsire! Is Righteousness for service in this world or is it f
 "Bhishma said, 'The practices of the good, the Smritis, and the Vedas, are the three indications (sources) of righteousness. Besides these, the learned have declared that the purpose (for which an act is accomplished) is the fourth indication of righteousness. The Rishis of old have declared what acts are righteous and also classified them as superior or inferior in point of merit. The rules of righteousness have been laid down for the conduct of the affairs of the world. In both the worlds, that is, here and hereafter, righteousness produces happiness as its fruits. A sinful person unable to acquire merit by subtile ways, becomes stained with sin only. Some are of opinion that sinful persons can never be cleansed of their sins. In seasons of distress, a person by even speaking an untruth acquires the merit of speaking the truth, even as a person who accomplishes an unrighteous act acquires by that very means the merit of having done a righteous act. Conduct is the refuge of righteousness. Thou shouldst know what righteousness is, aided by conduct. (It is the nature of man that he neither sees nor proclaims his own faults but notices and proclaims those of others). The very thief, stealing what belongs to others, spends the produce of his theft in acts of apparent virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मद नैपुण्यतॆयन्नु हॊंदिरदवनु पापदिंद पापगळन्नु हुट्टिसुत्तिरुत्तानॆ. पापियु आपत्तिनल्लियू पापकर्मवन्नु माडुवुदन्नु बिडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभयत्र सुखोदर्क इह चैव परत्र च।  
@@ -157,6 +187,11 @@ Tell me this, O Grandsire! Is Righteousness for service in this world or is it f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मविदुवादाग अपापवादियागुत्तानॆ. धर्मद निष्ठॆयु अवन आचारवन्ने आश्रयिसिरुत्तदॆ; अवन मातन्नल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +219,11 @@ Tell me this, O Grandsire! Is Righteousness for service in this world or is it f
 During a time of anarchy, the thief takes great pleasure in appropriating what belongs to others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मसमाविष्टनागिद्दरू कळ्ळनु इतरर स्वत्तन्नु अपहरिसुत्तानॆ. अराजकतॆयिरुवल्लि परर स्वत्तन्नु अपहरिसियू कळ्ळनु सुखवागिये इरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा धर्मसमाविष्टो धनं गृह्णाति तस्करः।  
@@ -203,6 +243,11 @@ During a time of anarchy, the thief takes great pleasure in appropriating what b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ कळ्ळन धनवन्ने बेरॆ यारादरू अपहरिसिदरॆ आ कळ्ळने रक्षणॆगागि राजनन्नु अपेक्षिसुत्तानॆ. आग अवनु तन्न धनदिंदले तुष्टरागिरुववरन्नु बयसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -229,6 +274,11 @@ During a time of anarchy, the thief takes great pleasure in appropriating what b
 When others, however, rob him of what he has acquired by robbery, he then wishes forthwith for a Icing (for invoking punishment on the head of the offenders). At even such a time, when his indignation for offended rights of property is at its highest, he secretly covets the wealth of those that are contended with their own.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुचियागिद्दवनु भयविल्लदे शंकॆगळिल्लदे राजद्वारक्कॆ होगुत्तानॆ. एकॆंदरॆ अवनु तन्न अंतरात्मनल्लि किंचित्तादरू दोषवन्नु काणुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभीतः शुचिरभ्येति राजद्वारमशङ्कितः ।  
@@ -248,6 +298,11 @@ When others, however, rob him of what he has acquired by robbery, he then wishes
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्यवचनवे साधुवु. सत्यक्किंत श्रेष्ठवादुदिल्ल. सत्यवे सर्ववन्नू धरिसिदॆ. सर्ववू सत्यदल्लि प्रतिष्ठितवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +327,11 @@ When others, however, rob him of what he has acquired by robbery, he then wishes
 <details><summary>Ganguli</summary>
 
 Fearlessly and without a doubt in his mind (when he is himself the victim of a robbery) he repairs to the king's palace with a mind cleansed of every sin. Within even his own heart he does not see the stain of any evil act. To speak the truth is meritorious. There is nothing higher than truth. Everything is upheld by truth, and everything rests upon truth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रौद्र पापकृतरू कूड प्रत्येकवागि सत्यशपथमाडि सत्यवन्ने आश्रयिसि नडॆदुकॊळ्ळुत्तारॆ. कॆलवॊम्मॆ सत्यवन्ने आश्रयिसि अनंतर सत्यक्कॆ द्रोहवॆसगि तम्म दुष्कार्यगळल्लि प्रवृत्तरागुत्तारॆ. हीगॆ परस्पर माडिकॊंड सत्यप्रतिज्ञॆगळन्नु मुरिदुकॊंडु परस्पर कादाडि विनाशहॊंदुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -325,6 +385,11 @@ Fearlessly and without a doubt in his mind (when he is himself the victim of a r
 Even the sinful and ferocious, swearing to keep the truth amongst themselves, dismiss all grounds of quarrel and uniting with one another set themselves to their (sinful) tasks, depending upon truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परर धनवन्नु अपहरिसबारदु ऎन्नुवुदु सनातन धर्मवु. बलवंतरु कॆलवरु धर्मवु केवल दुर्बलरु अनुसरिसुवुदु ऎंदु तिळिदिरुत्तारॆ. आदरॆ दैवबलदिंद अवरु दुर्बलरादरॆ आग अवरिगॆ धर्मवन्नु पालिसुवुदे रुचिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्यन्ते बलवन्तस्तं दुर्बलैः सम्प्रवर्तितम्।  
@@ -350,6 +415,11 @@ Even the sinful and ferocious, swearing to keep the truth amongst themselves, di
 If they behaved falsely towards one another, they would then be destroyed without doubt. One should not take what belongs to others. That is an eternal obligation. Powerful men regard it as one that has been introduced by the weak. When, however, the destiny of these men becomes adverse, this injunction then meets with their approval. Then again they that surpass others in strength or prowess do not necessarily become happy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अत्यंत बलयुतरादवरु सुखिगळागिरुत्तारॆ ऎन्नुवुदक्कागुवुदिल्ल. आदुदरिंद निन्न बुद्धियु यावागलू कुटिलतॆय कडॆ होगदिरलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्यत्यन्तं बलवन्तो भवन्ति सुखिनोऽपि वा।  
@@ -369,6 +439,11 @@ If they behaved falsely towards one another, they would then be destroyed withou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारु यारिगू कॆट्टद्दन्नु बयसुवुदिल्लवो मत्तु माडुवुदिल्लवो अवनिगॆ दुष्टरिंदागली, कळ्ळरिंदागली, राजनिंदागली भयविरुवुदिल्ल. शुद्ध आचार-विचारगळुळ्ळवनु यावागलू निर्भयनागिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -397,6 +472,11 @@ Therefore, do not ever set thy heart on any act that is wrong. One behaving in t
 Not having done any injury to any one, such a man lives fearlessly and with a pure heart. A thief fears everybody, like a deer driven from the woods into the midst of an inhabited village. He thinks other people to be as sinful as himself. One that is of pure heart is always filled with cheerfulness and hath no fear from any direction. Such a person never sees his own misconduct in others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ग्रामक्कॆ बंद जिंकॆयंतॆ कळ्ळनु यावागलू ऎल्लर विषयदल्लियू संशयपडुत्तानॆ. इतरर विषयदल्लि तानु हेगॆ पापबुद्धियन्निट्टुकॊंडिरुवनो अंतॆये इतररू तन्न विषयदल्लि पापबुद्धियन्निट्टुकॊंडिरुवरॆंदु अवनु भाविसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वतः शङ्कते स्तेनो मृगो ग्राममिवेयिवान्।  
@@ -422,6 +502,11 @@ Not having done any injury to any one, such a man lives fearlessly and with a pu
 Persons engaged in doing good to all creatures have said that the practice of charity is another high duty. They that are possessed of wealth think that this duty has been laid down by those that are indigent. When, however, those wealthy men meet with poverty in consequence of some turn of fortune, the practice of charity then recommends itself to them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आचार-विचारगळल्लि शुचियागिरुववनु ऎल्लरिंदलू गौरवन्नु पडॆदुकॊळ्ळुत्तानॆ. सदा प्रसन्नचित्तनागियू निर्भयनागियू इरुत्तानॆ. तन्नल्लिरुव किंचित्तु दुश्चरितवू बेरॆयवरल्लिदॆयॆंदु भाविसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुदितः शुचिरभ्येति सर्वतो निर्भयः सदा।  
@@ -442,6 +527,11 @@ Persons engaged in doing good to all creatures have said that the practice of ch
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भूतहितरतरु दानमाडबेकु मत्तु अदे धर्म ऎंदु हेळिद्दारॆ. आदरॆ धनयुतरु ई धर्मवन्नु दरिद्ररु प्रारंभिसिद्दारॆ ऎन्नुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दातव्यमित्ययं धर्म उक्तो भूतहिते रतैः।  
@@ -461,6 +551,11 @@ Persons engaged in doing good to all creatures have said that the practice of ch
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ दैववशात् अवरे दरिद्ररागिबिट्टरॆ आग अवरिगॆ दानधर्मवे चॆन्नागि काणुत्तदॆ. मेलागि अत्यंत धनवंतरू सुखिगळू आगिरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -493,6 +588,11 @@ Persons engaged in doing good to all creatures have said that the practice of ch
 Men that are exceedingly wealthy do not necessarily meet with happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तनगॆ अप्रियवादुदॆंदु तिळिदु यावुदन्नु इतररु तन्न विषयदल्लि माडबारदॆंदु भाविसुत्तीवो अदन्नु नावू इन्नॊब्बर विषयदल्लि माडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदन्यैर्विहितं नेच्छेदात्मनः कर्म पूरुषः।  
@@ -519,6 +619,11 @@ Men that are exceedingly wealthy do not necessarily meet with happiness.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒब्ब विवाहित स्त्रीगॆ उपपतियागि व्यभिचारदल्लि तॊडगिरुववनु मत्तॊब्बन विषयदल्लि एनु हेळुत्तानॆ? ताने व्यभिचारियागिद्दुकॊंडु मत्तॊब्बनन्नु व्यभिचारि ऎंदु निंदिसिदरॆ आ निंदॆयन्नु अवनु खंडितवागियू सहिसिकॊळ्ळुवुदिल्ल ऎंदु नन्न अभिप्राय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽन्यस्य स्यादुपपतिः स कं किं वक्तुमर्हति।  
@@ -544,6 +649,11 @@ Men that are exceedingly wealthy do not necessarily meet with happiness.
 Knowing how painful it is to himself, a person should never do that to others which he dislikes when done to him by others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वयं जीविसलु इच्छिसुववनु अन्यरन्नु हेगॆताने कॊंदानु? तनगॆ याव सुखसंतोषगळन्नु बयसुत्तानो अदे सुखसंतोषगळु इतररिगू आगबेकॆंदु योचिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जीवितुं यः स्वयं चेच्छेत्‌ कथं सोऽन्यं प्रघातयेत्।  
@@ -563,6 +673,11 @@ Knowing how painful it is to himself, a person should never do that to others wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न अवश्यकतॆगिंतलू हॆच्चागिरुव धन-भोगादिगळन्नु दरिद्ररिगॆ हंचिकॊडबेकु. दरिद्ररिगॆ धनवन्नु हंचिकॊडबेकॆंब कारणदिंदले ब्रह्मनु बड्डिगागि हणकॊडुव वृत्तियन्नु सृष्टिसिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -589,6 +704,11 @@ Knowing how painful it is to himself, a person should never do that to others wh
 What can one who becomes the lover of another man's wife say to another man (guilty of the same transgression)? it is seen, however, that even such a one, when he sees his lady with another lover, becomes unable to forgive the act. How can one who, to draw breath himself think of preventing another by a murderous act, from doing the same? Whatever wishes one entertains with respect to one's ownself, one should certainly cherish with respect to another. With the surplus wealth one may happen to own one should relieve the wants of the indigent.
 
 It is for this reason that the Creator ordained the practice of increasing one's wealth (by trade or laying it out at interest). One should walk alone that path by proceeding along which one may hope to meet with the deities; or, at such times when wealth is gained, adherence to the duties of sacrifice and gift is laudable. The sages have said that the accomplishment of the objects by means of agreeable (pacific) means is righteousness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बड्डिगागि हणवन्नु कॊट्टु तॆगॆदुकॊळ्ळुव समयदल्लि देवतॆगळे साक्षिगळागिरुत्तारॆ. अदु हागॆये निबंधनॆगळिगनुगुणवागि नडॆयबेकु. बड्डिय लाभवन्नु यज्ञ-यागादि धर्मकार्यगळल्लि तॊडगिसिकॊळ्ळुवुदु शुभदायकवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -622,6 +742,11 @@ It is for this reason that the Creator ordained the practice of increasing one's
 See, O Yudhishthira, that even this is the criterion that has been kept in view in declaring the indications of righteousness and iniquity. In days of old the Creator ordained righteousness endowing it with the power of holding the world together. The conduct of the good, that is fraught with excellence, is subjected to (numerous) restraints for acquiring righteousness which depends upon many delicate considerations. The indications of righteousness have now been recounted to thee, O foremost one of Kuru's race! Do not, therefore, at any time set thy understanding upon any act that is wrong.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! ऎल्लरॊडनॆयू प्रीतियिंद व्यवहरिसुवुदु धर्मवॆंदु मनीषिणरु हेळुत्तारॆ. इदक्कॆ विपरीतवादुदु अधर्म. धर्माधर्मगळिगॆ संक्षेपरूपदल्लिरुव ई लक्षणवन्नु नीनु गमनिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वं प्रियाभ्युपगतं धर्ममाहुर्मनीषिणः ।  
@@ -641,6 +766,11 @@ See, O Yudhishthira, that even this is the criterion that has been kept in view 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ विधातृवु लोकसंग्रहसंयुक्तवाद सूक्ष्मधर्मार्थनियत उत्तम सदाचारगळन्नु विहिसिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -662,6 +792,11 @@ See, O Yudhishthira, that even this is the criterion that has been kept in view 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुसत्तम! धर्मलक्षणगळन्नु निनगॆ हेळिद्देनॆ. आदुदरिंद निन्न बुद्धियु यावुदे कारणदिंदलू कुटिलतॆय कडॆगॆ होगदिरलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मलक्षणमाख्यातमेतत् ते कुरुसत्तम ।  
@@ -671,6 +806,11 @@ See, O Yudhishthira, that even this is the criterion that has been kept in view 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कुरुश्रेष्ठ! यह मैंने तुमसे धर्मका लक्षण बताया है; अतः तुम्हें किसी तरह कुटिल मार्गमें अपनी बुद्धिको नहीं ले जाना चाहिये॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि धर्मलक्षण ऎन्नुव इन्नूराऐवत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

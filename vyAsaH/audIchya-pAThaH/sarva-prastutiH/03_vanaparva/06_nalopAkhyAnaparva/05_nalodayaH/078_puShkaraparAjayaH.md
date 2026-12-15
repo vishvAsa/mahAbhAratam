@@ -14,6 +14,11 @@ title_full = "078 राजा नलका पुष्करको जुए�
 
 राजा नलका पुष्करको जूएमें हराना और उसको राजधानीमें भेजकर अपने नगरमें प्रवेश करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नलनु तन्न राज्यक्कॆ तॆरळि पुष्करनन्नु पुनः दूतक्कॆ आह्वानिसुवुदु (1-7); पुष्करनु ऒप्पिकॊळ्ळुवुदु (8-17). द्यूतदल्लि राज्यवन्नु गॆद्दु, गॆलुवु-सोलुगळिगॆ कारणगळन्नु हेळि पुष्करनन्नु प्रीतियिंद बीळ्कॊंडिदुदु (18-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "078 राजा नलका पुष्करको जुए�
 <details><summary>Ganguli</summary>
 
 "Vrihadaswa said, 'O son of Kunti, the ruler of the Nishadhas having dwelt there for a month, set out from that city with Bhima's permission and accompanied by only a few (followers) for the country of the Nishadhas. With a single car white in hue, sixteen elephants, fifty horses, and six hundred infantry, that illustrious king, causing the earth itself to tremble, entered (the country of the Nishadhas) without loss of a moment and swelling with rage.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “ऒंदु तिंगळ नंतर नैषधनु भीमन अनुज्ञॆयन्नु पडॆदु, कॆलवे जनरिंदॊडगूडि, ऒंदे शुभ्र रथदल्लि, हदिनारु आनॆगळु, ऐवत्तु कुदुरॆगळु, मत्तु आरुनूरु पदसैनिकरिंदॊडगूडि नगरदिंद निषधद कडॆ हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -85,6 +95,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महियन्ने नडुगिसुत्ता महामन महीपतियु शीघ्रदल्लिये पुरवन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कम्पयन्निव महीं त्वरमाणो महीपतिः।  
@@ -112,6 +127,15 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 <details><summary>Ganguli</summary>
 
 And the mighty son of Virasena, approaching his brothers Pushkara said unto him, 'We will play again, for I have earned vast wealth. Let Damayanti and all else that I have be my stake, let, O Pushkara, thy kingdom be thy stake. Let the play begin again. This is my certain determination. Blessed be thou, let us stake all we have along with our lives. Having won over and acquired another's wealth or kingdom, it is a high duty, says the ordinance, to stake it when the owner demands. Or, if thou dost not relish play with dice, let the play with weapons begin. O king, let me or thyself have peace by a single combat. That this ancestral kingdom should, under all circumstances and by any means, be recovered, there is the authority of sages for holding. And, O Pushkara, choose thou one of these two things--gambling with dice or bending the bow in battle!' Thus addressed by Nishadha, Pushkara, sure of his own success, laughingly answered that monarch, saying, 'O Naishadha, it is by good fortune that thou hast earned wealth again to stake. It is by good fortune also that Damayanti's ill-luck hath at last come to an end. And O king, it is by good fortune that thou art still alive with thy wife, O thou of mighty arms! It is evident that Damayanti, adorned with this wealth of thine that I will win, will wait upon me like an Apsara in heaven upon Indra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वीरसेनसुत नलनु पुष्करन बळि होगि हेळिदनु: “पुनः जूजाडोण! ईग नानु बहु संपत्तन्नु गळिसिद्देनॆ.
+
+दमयंति मत्तु नानु एनॆल्ल संपत्तन्नु अर्जिसिद्दीनो आ ऎल्लवन्नू पणविडुत्तेनॆ. पुष्कर! नीनु राज्यवन्नु पणवागिडु.
+
+ऒंदे ऒंदु पणवन्निट्टु पुनः द्यूतवन्नु मुंदुवरिसबेकॆंदु नानु सिश्चयिसिद्देनॆ. नम्म प्राणगळन्ने पणवन्नागिडोण. निनगॆ ऒळ्ळॆयदागलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -145,6 +169,11 @@ And the mighty son of Virasena, approaching his brothers Pushkara said unto him,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यारादरू इन्नॊब्बन राज्यवन्नागली अथवा संपत्तन्नागली गॆद्दु तॆगॆदुकॊंडरॆ, अदक्कॊंदु प्रति पणवन्नु इडबेकागुत्तदॆ; इदन्ने कॊनॆय पणवॆंदु हेळलागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जित्वा परस्वमाहृत्य राज्यं वा यदि वा वसु।  
@@ -164,6 +193,11 @@ And the mighty son of Virasena, approaching his brothers Pushkara said unto him,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राज! नीनु द्यूतवन्नाडलु इच्छिसदिद्दरॆ, निनगॆ अथवा ननगॆ चिरशांति दॊरॆयुववरॆगॆ ऎरडु रथगळ मेलॆ युद्धद द्यूतवादरू प्रारंभवागबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +225,11 @@ And the mighty son of Virasena, approaching his brothers Pushkara said unto him,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वंशीयवागि पडॆदुकॊंड ई राज्यवन्नु याव मार्गवन्नादरू अनुसरिसि पुनः पडॆदुकॊळ्ळबहुदु ऎंदु वृद्धरु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वंशभोज्यमिदं राज्यमर्थितव्यं यथा तथा।  
@@ -210,6 +249,11 @@ And the mighty son of Virasena, approaching his brothers Pushkara said unto him,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुष्कर! ई ऎरडरल्लि ऒंदन्नु ईग निश्चयमाडु. द्यूतदल्लि दाळगळन्नादरू ऎसॆ अथवा युद्धदल्लि धनुस्सन्नादरू ऎळॆदु बिडु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -237,6 +281,11 @@ And the mighty son of Virasena, approaching his brothers Pushkara said unto him,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नैषधन ई मातुगळिगॆ पुष्करनु नक्कनु. तनगे जय निश्चय ऎंदु तिळिदु पृथिवीपतिगॆ उत्तरिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैषधेनैवमुक्तस्तु पुष्करः प्रहसन्निव ।  
@@ -260,6 +309,11 @@ And the mighty son of Virasena, approaching his brothers Pushkara said unto him,
 <details><summary>Ganguli</summary>
 
 O Naishadha, I daily recollect thee and am even waiting for thee, since I derive no pleasure from gambling with those that are not connected with me by blood. Winning over to-day the beauteous Damayanti of faultless features, I shall regard myself fortunate, indeed, since she it is that hath ever dwelt in my heart.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नैषध! प्रतियागि पणवन्निडलु नीनु संपत्तन्नु गळिसिद्दीयॆ ऎंदरॆ ऎष्टु संतोषद विषय! दमयंतिय दुष्कृत कर्मगळॆल्ल नाशवादवु ऎंदरॆ ऎष्टु संतोषद विषय! अरिनाशक! हॆंडतियॊंदिगॆ नीनू जीवंतवागिद्दीयल्ल इदु इन्नू संतोषद विषय!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -289,6 +343,11 @@ O Naishadha, I daily recollect thee and am even waiting for thee, since I derive
 Hearing these words of that incoherent braggart, Nala in anger desired to cut off his head with a scimitar. With a smile, however, though his eyes were red in anger, king Nala said, 'Let us play.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु  गॆल्लुव ई संपत्तिनिंद स्वर्गदल्लि समलंकृत अप्सरॆयरु शक्रनन्नु सेविसुवंतॆ नन्नन्नु वैदर्भियु सेविसुवळु ऎन्नुवुदु निजवागुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या च ध्रियसे राजन् सदारोऽद्य महाभुज।  
@@ -311,6 +370,13 @@ Hearing these words of that incoherent braggart, Nala in anger desired to cut of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नैषध! निन्नन्नु नित्यवू स्मरिसुत्तिद्दॆ मत्तु निन्न प्रतीक्षॆ माडुत्तिद्दॆ. नन्न सुहृदयरल्लदवर जॊतॆ द्यूतवन्नाडलु ननगॆ मनसे इरलिल्ल.
+
+इंदु अनिंदितॆ वरारोहॆ दमयंतियन्नु गॆद्दु नानु कृतकृत्यनागुत्तेनॆ; एकॆंदरॆ अवळु नित्यवू नन्न हृदयदल्लि इद्दवळु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -343,6 +409,11 @@ Hearing these words of that incoherent braggart, Nala in anger desired to cut of
 <details><summary>Ganguli</summary>
 
 Why do you speak so now? Having vanquished me, you can say anything you like.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन ई बालिश मातुगळन्नु केळिद नलनु खड्गदिंद अवन शिरवन्नु छेधिसबेकॆन्नुवष्टु कुपितनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -379,6 +450,13 @@ Why do you speak so now? Having vanquished me, you can say anything you like.'
 <details><summary>Ganguli</summary>
 
 Then the play commenced between Pushkara and Nala. And blessed be Nala who at a single throw won his wealth and treasures back along with the life of his brother that also had been staked.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग नृपनु सिट्टिनिंद कण्णुगळु कॆंपागिद्दरू नगुत्ता हेळिदनु: “आडोण बा! मातनाडुवुदु याकॆ? गॆद्दु मातनाडुवॆयॆंतॆ!”
+
+हीगॆ नल-पुष्करर द्यूतवु पुनः प्रारंभवायितु. ऒंदे ऒंदु पणदल्लि अवनु नलनिंद पराजितनादनु. तन्न रत्नकोशगळ राशियन्नु मत्तु तन्न प्राणवन्नू पणविट्टु सोतनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -418,6 +496,13 @@ Then the play commenced between Pushkara and Nala. And blessed be Nala who at a 
 And the king, having won, smilingly said unto Pushkara, 'This whole kingdom without a thorn in its side is now undisturbedly mine. And, O worst of kings, thou canst not now even look at the princess of Vidarbha. With all thy family, thou art now, O fool, reduced to the position of her slave. But my former defeat at thy hands was not due to any act of thine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुष्करनन्नु गॆद्द राजनु मुगुळ्नगुत्ता हेळिदनु: “हतकंटक! ई ऎल्ल राज्यवू नन्नदु. इदक्कॆ स्पर्धिगळु यारू इल्ल.
+
+राजभ्रष्ठ! नीनु इन्नु वैदर्भियमेलॆ कण्णन्नु इडलु शक्यनल्ल. मूढने नीनु मत्तु निन्न परिवारवॆल्लवू दासत्ववन्नु पडॆदवरागिद्दीरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जित्वा च पुष्करं राजा प्रहसन्निदमब्रवीत्।  
@@ -451,6 +536,11 @@ And the king, having won, smilingly said unto Pushkara, 'This whole kingdom with
 <details><summary>Ganguli</summary>
 
 Thou knowest it not, O fool, that it was Kali who did it all. I shall not, therefore, impute to thee the faults of others.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नानु सोतिद्दुदु निन्निंदागि अल्ल. अदु कलियु माडिद कर्मवागित्तु. आदरॆ मूढ! अदु निनगॆ तिळिदिरलिल्ल. पररु माडिद दोषक्कॆ नानादरू निन्नन्नु हेगॆ निंदिसलि?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -498,6 +588,11 @@ Thou knowest it not, O fool, that it was Kali who did it all. I shall not, there
 Live happily as thou choosest, I grant thee thy life. I also grant thee thy portion (in the paternal kingdom) along with all necessaries. And, O hero, without doubt, my affection towards thee is now the same as before. My fraternal love also for thee will never know any diminution.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु निनगिष्टविद्दंतॆ जीविसु. निन्न प्राणवन्नु निनगे हिंदिरुगिसुत्तिद्देनॆ. हागॆये वीर! निन्न मेलॆ नन्न प्रीतियिरुत्तदॆ ऎन्नुवुदरल्लि संशयवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव सर्वसम्भारं स्वमंशं वितरामि ते।  
@@ -521,6 +616,11 @@ Live happily as thou choosest, I grant thee thy life. I also grant thee thy port
 <details><summary>Ganguli</summary>
 
 O Pushkara, thou art my brother, live thou for a hundred years!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न भ्रातृ प्रेमवु निन्नन्नु इंदू वंचिसुवुदिल्ल. पुष्कर! नीनु नन्न भ्रातृ.  नूरु वर्ष जीविसु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -548,6 +648,11 @@ O Pushkara, thou art my brother, live thou for a hundred years!'"
 "And Nala of unbaffled prowess, having comforted his brother thus gave him permission to go to his own town, having embraced him repeatedly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति सत्यविक्रम नलनु भ्रातनन्नु संतविसि, पुनः पुनः अप्पिकॊळ्ळुत्ता अवन पुरक्कॆ बीळ्कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं नलः सान्त्वयित्वा भ्रातरं सत्यविक्रमः।  
@@ -573,6 +678,13 @@ O Pushkara, thou art my brother, live thou for a hundred years!'"
 <details><summary>Ganguli</summary>
 
 And Pushkara himself, thus comforted by the ruler of the Nishadhas saluted that righteous king, and addressed him, O monarch, saying these words with joined hands, 'Let thy fame be immortal and live thou happily for ten thousand years, thou who grantest me, O king, both life and refuge.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नैषधनिंद सांत्वनगॊंड पुष्करनु आ पुण्यश्लोकनिगॆ कृतांजलियागि अभिवंदिसि उत्तरिसिदनु:
+
+“नन्न प्राण मत्तु अधिष्ठानवन्नु हिंदिरुगिसिद पार्थिव! नीनु अनेक वर्षगळ पर्यंत जीविसु मत्तु निन्न कीर्तियु अक्षयवागिरलि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -607,6 +719,11 @@ And Pushkara himself, thus comforted by the ruler of the Nishadhas saluted that 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! राज पुष्करनु नृपन अतिथियागि ऒंदु तिंगळु अल्लिये इद्दु नंतर संतसदिंद स्वजनरॊन्नॊडगूडि, महत्तर सेनॆयॊंदिगॆ, विनीत परिचारकरॊंदिगॆ, रूपदल्लि आदित्यनंतॆ बॆळगुत्ता स्वपुरक्कॆ प्रयाणिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तथा सत्कृतो राज्ञा मासमुष्य तदा नृप।  
@@ -640,6 +757,11 @@ And Pushkara himself, thus comforted by the ruler of the Nishadhas saluted that 
 <details><summary>Ganguli</summary>
 
 And entertained by the king, Pushkara dwelt there for a month and then went to his own town accompanied by large force and many obedient servants and his own kindred, his heart filled with joy. And that bull among men all the while blazed forth in beauty of person like a second Sun. And the blessed ruler of the Nishadhas, having established Pushkara and made him wealthy and freed him from troubles, entered his richly decorated palace.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वित्तवंत अनामय पुष्करनन्नु कळुहिसि, राजनु अद्भुतवागि अलंकृतवागिद्द तन्न पुरवन्नु प्रवेशिसिदनु. प्रवेशिसि निषधाधिपनु पुरजनरन्नु सांत्वयिसिदनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -709,6 +831,11 @@ And the people headed by the officers of state said with joined hands, 'O king, 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मन्त्री आदि सब लोगोंने हाथ जोड़कर कहा—‘महाराज! आज हम नगर और जनपदके निवासी संतोषसे साँस ले सके हैं। जैसे देवता देवराज इन्द्रकी सेवामें उपस्थित होते हैं, उसी प्रकार अब हमें पुनः आपकी उपासना करने—आपके पास बैठनेका शुभ अवसर प्राप्त हुआ है’॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि नलोपाख्यानदल्लि पुष्कर पराभव मत्तु राज्यप्राप्ति ऎन्नुव ऎप्पत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

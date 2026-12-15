@@ -14,6 +14,11 @@ title_full = "093 वामदेवजीके द्वारा राजो
 
 वामदेवजीके द्वारा राजोचित बर्तावका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वामदेवनु वसुमनसनिगॆ राजोचित व्यवहारगळन्नु वर्णिसिदुदु (1-38)
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "093 वामदेवजीके द्वारा राजो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वामदेवनु हेळिदनु: “याव राज्यदल्लि बलशाली राजनु दुर्बलर मेलॆ बलात्कारवागि अधर्मदिंद वर्तिसुवनो अवन वृत्तियन्नु अवन अनुयायिगळू  कुटुंबदवरू अनुसरिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -61,6 +71,11 @@ _वामदेवजी कहते हैं—_ राजन्! जिस 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनुयायिगळु पापप्रवर्तकनाद राजनन्ने अनुसरिसुत्तारॆ. ई रीतिय उद्दंड मनुष्यरिंदले राष्ट्रवु क्षिप्रवागि विनाश हॊंदुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजानमनुवर्तन्ते तं पापाभिप्रवर्तकम् ।  
@@ -91,6 +106,11 @@ _वामदेवजी कहते हैं—_ राजन्! जिस 
 "Vamadeva continued, 'When the king, who is powerful, acts unrighteously towards the weak, they who take their birth in his race imitate the same conduct.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु सुखदिंदिरुवाग अवन अधर्मकार्यगळन्नु प्रोत्साहिसि जीविसुत्तिद्द मानवरु अदे राजनु विषमस्थितियन्नु पडॆदाग, कुटुंबदवरे आगिद्दरू, अवनन्नु सहिसिकॊळ्ळुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद् वृत्तमुपजीवन्ति प्रकृतिस्थस्य मानवाः।  
@@ -115,6 +135,11 @@ _वामदेवजी कहते हैं—_ राजन्! जिस 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+साहस प्रकृतियुळ्ळ मतु शास्त्रगळंतॆ नडॆदुकॊळ्ळदे इरुव राजनु स्वल्पवे साहसवन्नु तोरिसिदरू क्षिप्रवागि नाशहॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -141,6 +166,11 @@ _वामदेवजी कहते हैं—_ राजन्! जिस 
 Others, again, imitate that wretch who sets sin agoing. Such imitation of the man ungoverned by restraints soon brings destruction upon the kingdom. The conduct of a king who is observant of his proper duties, is accepted by men in general as a model for imitation. The conduct, however, of a king who falls away from his duties, is not tolerated by his very kinsfolk. That rash king who, disregarding the injunctions laid down in the scriptures, acts with highhandedness in his kingdom, very soon meets with destruction. That Kshatriya who does not follow the conduct observed from days of old by other Kshatriyas. conquered or unconquered, is said to fall away from Kshatriya duties. Having seized in battle a royal foe that did some good to the conqueror on a former occasion, that king who does not, actuated by malice, pay him honours, is said to fall away from Kshatriya duties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गॆद्द मत्तु गॆल्लदे इद्दवरॊडनॆ अत्यंतवागि आचरिसबेकाद क्षत्रिय वृत्तियन्नु यारु अनुसरिसुवुदिल्लवो अवनु क्षत्रियधर्मदिंद च्युतनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽत्यन्ताचरितां वृत्तिं क्षत्रियो नानुवर्तते।  
@@ -165,6 +195,11 @@ Others, again, imitate that wretch who sets sin agoing. Such imitation of the ma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ उपकार माडिदवनु ईग शत्रुवागि रणदल्लि सॆरॆहिडियल्पट्टरॆ याव नृपतियु अवनन्नु द्वेषद कारणदिंद गौरविसुवुदिलवो अवनु क्षत्रियधर्मदिंद च्युतनादंतॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -202,6 +237,13 @@ Others, again, imitate that wretch who sets sin agoing. Such imitation of the ma
 The king should display his power, live cheerfully, and do what is necessary in seasons of danger. Such a ruler becomes the beloved of all creatures and never falls away from prosperity. If thou doest disservice to any person, thou shouldst, when the turn comes, do him service. One who is not loved becomes an object of love, if he does what is agreeable. Untruthful speeches should be avoided.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनादवनु शक्तनागिरबेकु. सुमुखनागिरबेकु. आपत्तु ऒदगिदवरिगॆ करुणॆयन्नु तोरिसबेकु. इरुव जीविगळिगॆ प्रियनागिरबेकु. अंथवनु राज्यश्रीयिंद भ्रष्टनागुवुदिल्ल. [^bmr_12_094_94_1]
+
+[^bmr_12_094_94_1]: अथ मानयितुर्दाम्नः श्लक्ष्णस्य वशवर्तिनः। (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्तः स्यात् सुसुखो राजा कुर्यात् करणमापदि।  
@@ -226,6 +268,11 @@ The king should display his power, live cheerfully, and do what is necessary in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ यारिगॆ अप्रियवादुदन्नु माडिद्दनो अवनिगॆ पुनः प्रियवादुदन्नु माडबेकु. हागॆ माडुवुदरिंद स्वल्पवे समयदल्लि अप्रियनादवनू प्रियनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +306,11 @@ Thou shouldst do good to others without being solicited.
 Thou shouldst never abandon righteousness from lust or wrath or malice. Do not give harsh answers when questioned by anybody. Do not utter undignified speeches. Never be in a hurry to do anything. Never indulge in malice. By such means is a foe won over.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुळ्ळुहेळुवुदन्नु संपूर्णवागि बिडबेकु. याचनॆ माडदिद्दरू प्रियवादुदन्ने माडबेकु. कामदिंदागली क्रोधदिंदागली अथवा द्वेषदिंदागली धर्मवन्नु बिडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृषावादं परिहरेत् कुर्यात् प्रियमयाचितः।  
@@ -280,6 +332,13 @@ Thou shouldst never abandon righteousness from lust or wrath or malice. Do not g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रश्निसिदाग उत्तरिसलु संकोचपडबारदु. असंभववाद मातुगळन्नु आडबारदु. अवसर माडबारदु. असूयॆपडबारदु. आग शत्रुवन्नू वशपडिसिकॊळ्ळबहुदु. [^bmr_12_094_94_2]
+
+[^bmr_12_094_94_2]: शक्तः स्यात्सुसुखो राजा कुर्यात्करणमापदि। (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -319,6 +378,11 @@ Thou shouldst never abandon righteousness from lust or wrath or malice. Do not g
 Do not give way to exclusive joy when anything agreeable occurs, nor suffer thyself to be overwhelmed with sorrow when anything disagreeable occurs. Never indulge in grief when thy pecuniary resources are exhausted, and always remember the duty of doing good to thy subjects. That king who always does what is agreeable by virtue of his disposition achieves success in all his measures and is never shorn of prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रियवादुदु नडॆदाग अतियागि हर्षिसबारदु. अप्रियवादुदु नडॆदाग हॆच्चागि चिंतिसबारदु कूड. हणद मुग्गट्टु ऒदगि बंदागि प्रजाहितवन्नु स्मरिसिकॊंडु मोहितनागबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रिये नातिभृशं हृष्येदप्रिये न च संज्वरेत्।  
@@ -338,6 +402,11 @@ Do not give way to exclusive joy when anything agreeable occurs, nor suffer thys
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गुणवंतनाद याव वसुधाधिपनु नित्यवू प्रियवादुदन्ने माडुत्तानो अवन कर्मगळु सिद्धिसुत्तवॆ. मत्तु श्रीयु अवनन्नु त्यजिसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,6 +438,11 @@ Do not give way to exclusive joy when anything agreeable occurs, nor suffer thys
 The king should always, with heedfulness, cherish that devoted servant who abstains from doing what is injurious to his master and who always does what is for his good.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तनगॆ प्रतिकूलवादन्ने माडुव मत्तु नित्यवू प्रियवन्ने माडुव सेवकन कुरितु नृपतियादवनु गमनविट्टु अनुरक्तनागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवृत्तं प्रतिकूलेषु वर्तमानमनुप्रिये ।  
@@ -396,6 +470,11 @@ He should appoint in all great affairs persons that have subjugated their senses
 On the other hand, the king becomes divested of prosperity by appointing to important offices men that are fools and slaves of their senses, that are covetous and of disrespectable conduct, that are deceitful and hypocritical, that are malicious, wicked-souled, and ignorant, that are low-minded, and addicted to drink, gambling, women, and hunting. That king, who, first protecting his own self, protects others that deserve protection, feels the satisfaction of finding his subjects growing in prosperity. Such a king succeeds also in obtaining greatness. A king should, by secret agents that are devoted to him, watch the conduct and acts of other kings. By such means can he obtain superiority. Having injured a powerful king, one should not comfort himself with the thought that he (the injurer) lives at a great distance from the injured.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनादवनु तन्नन्नु अतियागि अनुसरिसि नडॆयुत्तिरुव मत्तु तन्नल्लिये अनुरक्तनागिरुव जितेंद्रियनू प्राज्ञनू मत्तु शुचियू आदवनन्नु दॊड्ड दॊड्ड कॆलसगळिगॆ नियोजिसबेकु,
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्रकीर्णेन्द्रियग्राममत्यन्तानुगतं शुचिम् ।  
@@ -419,6 +498,11 @@ On the other hand, the king becomes divested of prosperity by appointing to impo
 <details><summary>Ganguli</summary>
 
 Such a king when injured falls upon the injurer like the hawk swooping down upon its prey, in moments of heedlessness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई गुणगळिंद कूडिरुव, भूमिपनन्नु रंजिसलु समर्थनागिरुव, ऒडॆयन आर्थिक विषयदल्लि अप्रमत्तनागिरदवनन्नु धनद व्यवस्थॆगॆ नियोजिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -453,6 +537,11 @@ Such a king when injured falls upon the injurer like the hawk swooping down upon
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूढ, इंद्रियलोलुप, लोभि, दुराचारि, शठ, कपटि, हिंसक, दुर्बुद्धि, शास्त्रज्ञानशून्य, स्वभावतः उदात्तनागिल्लदवनु, मद्यपानासक्त, जूजाडुव स्त्रीलंपट मत्तु बेटॆयाडुवुदरल्लिये आसक्तियिरुववनन्नु महत्वद कार्यगळल्लि नियमिसुव राजनु बहळ बेग लक्ष्मियिंद विहीननागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -494,6 +583,11 @@ Such a king when injured falls upon the injurer like the hawk swooping down upon
 A king whose power has been consolidated and who is confident of his own strength, should assail a neighbour who is weaker than himself but never one that is stronger.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव राजनु तन्नन्नु रक्षिसिकॊळ्ळुत्ता प्रजॆगळन्नु रक्षिसुवनो अवन प्रजॆगळु अभिवृद्धि हॊंदुत्तारॆ. राजनु महत्ताद फलवन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्षितात्मा च यो राजा रक्ष्यान् यश्चानुरक्षति।  
@@ -518,6 +612,11 @@ A king whose power has been consolidated and who is confident of his own strengt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव राजनु तन्न अज्ञातरागिरुव सुहृदर मूलक समस्त भूपतिगळ विषयगळन्नू तिळिदुकॊळ्ळुवनो अवनु ऎल्ल राजरन्नू अतिशयिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -555,6 +654,11 @@ A king whose power has been consolidated and who is confident of his own strengt
 A king who is devoted to virtue, having acquired the sovereignty of the earth by prowess, should protect his subjects righteously and slaughter foes in battle. Everything belonging to this world is destined to destruction. Nothing here is durable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलिष्ठ शत्रुविगॆ तॊंदरॆ कॊट्टु अवनु ननगेनू माडलार ऎंदु नंबि राजनु निश्चिंतनागिरबारदु. अवरु गिडुगदंतॆ अवनु अजागरूकनागिरुवागले ऎरगि बीळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपकृत्य बलस्थस्य दूरस्थोऽस्मीति नाश्वसेत्।  
@@ -574,6 +678,11 @@ A king who is devoted to virtue, having acquired the sovereignty of the earth by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदुष्टात्म राजनु राष्ट्रदल्लि तन्न अधिकारवन्नु भद्रपडिसिकॊंडु तन्न बलवेनु ऎंदु चॆन्नागि अरितुकॊंडु तनगिंतलू दुर्बलरादवन्नु मात्र आक्रमिसबेकु. तनगिंतलू बलिष्ठनादवन मेलॆ युद्धक्कॆ होगले बारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -598,6 +707,11 @@ A king who is devoted to virtue, having acquired the sovereignty of the earth by
 <details><summary>Ganguli</summary>
 
 For this reason, the king, adhering to righteousness, should protect his subjects righteously.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विक्रमदिंद महियन्नु पडॆदुकॊंडु, धर्मदिंद प्रजॆगळन्नु पालिसि, युद्धदल्लि निधनहॊंदुव राजनु धर्मपरायणनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -625,6 +739,11 @@ For this reason, the king, adhering to righteousness, should protect his subject
 The defence of forts, battle, administration of justice, consultations on questions of policy, and keeping the subjects in happiness, these five acts contribute to enlarge the dominions of a king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई प्रपंचदल्लि ऎल्लरू मरणदल्लिये अंत्यरागुत्तारॆ. यारू रोगरहितरागिरुवुदिल्ल अथवा अविनाशियागिरुवुदिल्ल. आदुदरिंद राजनादवनु धर्ममार्गदल्लिद्दुकॊंडे प्रजॆगळन्नु धर्मदिंद परिपालनॆ माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मरणान्तमिदं सर्वं नेह किञ्चिदनामयम्।  
@@ -649,6 +768,11 @@ The defence of forts, battle, administration of justice, consultations on questi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रक्षणॆगॆ बेकादुदन्नु माडुवुदु, युद्ध, धर्मानुशासन, मंत्रालोचनॆ, यथाकालदल्लि ऎल्लरिगू सुखवन्नु नीडुवुदु – ई ऐदु कार्यगळिंद राज्यवु अभिवृद्धिहॊंदुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -678,6 +802,13 @@ The defence of forts, battle, administration of justice, consultations on questi
 <details><summary>Ganguli</summary>
 
 That king who takes proper care of these is regarded to be the best of kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवुगळन्नु गुप्तवागि यारु माडुत्तानो आ राजने साजसत्तमनागुत्तानॆ. ई ऐदु कार्यगळन्नू माडुव राजनु ई महियन्नु भोगिसुत्तानॆ. [^bmr_12_094_94_3]
+
+[^bmr_12_094_94_3]: दक्षिणात्य पाठदल्लि इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: अमाययैव वर्तेत न च सत्यं त्यजेद्बुधः। दमं धर्मं च शीलंच क्षत्रधर्म प्रजाहितम्।। (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -711,6 +842,11 @@ That king who takes proper care of these is regarded to be the best of kings.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजनॊब्बने इवॆल्लवन्नू माडलु शल्यनिल्ल. आदुदरिंद अवनु ऎल्ल अधिकारगळन्नू योग्य अधिकारिगळल्लि प्रतिष्ठापिसिद राजनु चिरकालद वरॆगॆ राज्यवन्नु भोगिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतान्येकेन शक्यानि सातत्येनानुवीक्षितुम् ।  
@@ -741,6 +877,11 @@ That king who takes proper care of these is regarded to be the best of kings.
 By always attending to these, a king succeeds in protecting his kingdom. It is impossible, however, for one man to supervise all these matters at all times. Making over such supervision to his ministers, a King may govern the earth for ever. The people make such a person their king who is liberal, who shares all objects of enjoyment with others, who is possessed of a mild disposition, who is of pure behaviour, and who will never abandon his subjects.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दानशीलनाद, सरियागि विभजिसि भोगिसुव, मृदुस्वभावद, शुचियाद मत्तु यावुदे कारणगळिम्दलू प्रजॆगळन्नु त्यागमाडद राजनन्नु जनरु प्रीतिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दातारं संविभक्तारं मार्दवोपगतं शुचिम्।  
@@ -764,6 +905,11 @@ By always attending to these, a king succeeds in protecting his kingdom. It is i
 <details><summary>Ganguli</summary>
 
 He is obeyed in the world who, having listened to counsels of wisdom, accepts them, abandoning his own opinions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कल्याणमय उपदेशवन्नु केळिदनंतरवू तन्न अभिप्रायवे सरि ऎंब दुराग्रहवन्नु तॊरॆदु निजवाद ज्ञानवन्नु पडॆदुकॊळ्ळुव राजनन्नु लोकवे अनुसरिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -796,6 +942,11 @@ He is obeyed in the world who, having listened to counsels of wisdom, accepts th
 <details><summary>Ganguli</summary>
 
 That king who does not tolerate the counsels of a well-wisher in consequence of their opposition to his own views, who listens with inattention to what is said unto him in opposition to his views, and who does not always follow the conduct of high and noble persons conquered or unconquered, is said to fall away from the duties of Kshatriyas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न अभिप्रायक्कॆ विरोधवागिदॆ ऎंब कारणदिंद तन्न अर्थसिद्धियन्नु अपेक्षिसुव सुहृदन मातन्नु याव राजनु सहिसुवुदिल्लवो, तन्न अर्थसिद्धिगॆ प्रतिकूल मातुगळन्ने केळुवनो, सर्वकालदल्लियू विमनस्कनागिरुवनो, विद्वांसरिंदलू-शिष्टरिंदलू आचरिसल्पट्ट सद्वृत्तियन्नु यारु नित्यवू सेविसुवुदिल्लवो, मत्तु तानु गॆद्द मत्तु तानु सोत राजरुगळॊडनॆ परंपरागतवाद संप्रदायगळन्नु अनुष्ठानक्कॆ तरुवुदिल्लवो आ राजनु क्षत्रियधर्मदिंद च्युतनादंतॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -854,6 +1005,11 @@ From ministers that have once been chastised, from women in especial, from mount
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मुख्य अमात्यरन्नु त्यजिसि हीनरॊंदिगॆ स्नेहबॆळॆसुव राजनु संकटवॆंब समुद्रदल्लि बिद्दु यार आश्रयवू इल्लदे पीडितरागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुख्यानमात्यान्‌ यो हित्वा निहीनान् कुरुते प्रियान्।  
@@ -884,6 +1040,11 @@ From ministers that have once been chastised, from women in especial, from mount
 That king who, abandoning his chief ministers, makes favourites of low persons, soon falls into distress, and never succeeds in compassing the (intended) ends of his measures. That king of infirm soul, who, yielding to the influence of wrath and malice, does not love and honour those amongst his kinsmen that are possessed of good qualities, is said to live on the very verge of destruction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कल्याणगुणसंपन्नराद ज्ञातिबांधवरन्नु द्वेषिसि सम्मानिसदिरुव, चंचल चित्तनू दृढवाद रोषवुळ्ळवनू आगिरुव राजनु मृत्युविन समीपदल्लिये इरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः कल्याणगुणान् ज्ञातीन् प्रद्वेषान्नो बुभूषति।  
@@ -903,6 +1064,11 @@ That king who, abandoning his chief ministers, makes favourites of low persons, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न हृदयक्कॆ अप्रियरॆंदु कंडरू गुणसंपन्नरादवरन्नु प्रीतिपूर्वकवागि तन्नवरन्नागिरिसिकॊंड राजनु बहुकालद वरॆगॆ यशस्वियागिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -935,6 +1101,11 @@ That king who, abandoning his chief ministers, makes favourites of low persons, 
 That king, who attaches to himself accomplished persons by doing good to them even though he may not like them at heart, succeeds in enjoying fame for ever. Thou shouldst never impose taxes unseasonably. Thou shouldst not be grieved at the occurrence of anything disagreeable, nor rejoice exceedingly at anything agreeable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनादवनु अकालदल्लि धनसंग्रहक्कॆ प्रयत्निसबारदु. अप्रियवादद्दु नडॆदुहोदरू अदर कुरितु चिंतामग्ननागिरबारदु. प्रियवादुदु नडॆदरॆ अतियागि हिग्गलू बारदु. निरोगियागि सुदृढनागिरलु प्रयत्निसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाकाले प्रणयेदर्थान्नाप्रिये जातु संज्वरेत्।  
@@ -958,6 +1129,11 @@ That king, who attaches to himself accomplished persons by doing good to them ev
 <details><summary>Ganguli</summary>
 
 Thou shouldst always set thyself to the accomplishment of good acts. Who amongst the dependent kings is truly devoted to thee, and who is loyal to thee from fear, and who amongst them has faults, should always be ascertained by thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याव राजरु तन्नल्लि अनुरक्तरागिद्दारॆ, यारु भयदिंद तन्नन्नु आश्रयिसिद्दारॆ, यारु मध्यस्थरु, यारु शत्रुगळु – ई विषयगळन्नु राजनु सदा चिंतिसुत्तिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -986,6 +1162,11 @@ Thou shouldst always set thyself to the accomplishment of good acts. Who amongst
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तानु बलिष्ठनागिद्दरू दुर्बल राजर मेलॆ विश्वासवन्निडबारदु. गंडभेरुंड पक्षियंतिरुव अवरु अप्रमत्तनागिरुवागले मेलॆ बीळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न जातु बलवान् भूत्वा दुर्बले विश्वसेत् क्वचित्।  
@@ -1009,6 +1190,11 @@ Thou shouldst always set thyself to the accomplishment of good acts. Who amongst
 <details><summary>Ganguli</summary>
 
 The king, even if he be powerful, should trust them that are weak, for in moments of heedlessness the weak may assail the powerful like a flock of vultures seizing their prey. A man of sinful soul seeks to injure his master even if the latter be sweet-speeched and possessed of every accomplishment. Do not, therefore, place thy confidence upon such men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वगुण संपन्नन्नाद प्रियवादिनियाद ऒडॆयनिगॆ विनाकारण द्रोहवन्नॆसगुव पापात्मनु सर्वगुणगळिंद युक्तनागिद्दरू अवन मेलॆ विश्वासविडबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1036,6 +1222,11 @@ The king, even if he be powerful, should trust them that are weak, for in moment
 Nahusha's son Yayati, in declaring the mysteries of king-craft, said that a person engaged in ruling men should slay even foes that are contemptible.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई राजोपनिषत्तन्नु नहुषन मग ययातियु हेळिद्दनु. इदन्नु केळिदवनु मनुष्यविजयदल्लि युक्तनागि शत्रुगळन्नु   नाशपडिसुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं राजोपनिषदं ययातिः स्माह नाहुषः।  
@@ -1045,6 +1236,11 @@ Nahusha's son Yayati, in declaring the mysteries of king-craft, said that a pers
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नहुषपुत्र राजा ययातिने मानवमात्रके हितमें तत्पर हो इस राजोपनिषद्‌का वर्णन किया है। जो इसमें निष्ठा रखकर इसके अनुसार चलता है, वह बड़े-बड़े शत्रुओंका विनाश कर डालता है॥३९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि वामदेवगीत ऎन्नुव तॊंभत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

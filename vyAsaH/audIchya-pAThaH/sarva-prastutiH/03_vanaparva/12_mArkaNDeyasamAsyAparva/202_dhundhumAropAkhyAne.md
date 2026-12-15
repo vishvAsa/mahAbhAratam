@@ -14,6 +14,11 @@ title_full = "202 उत्तंकका राजा बृहदश्वस
 
 उत्तङ्कका राजा बृहदश्वसे धुन्धुका वध करनेके लिये आग्रह
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+इक्ष्वाकु वंशावळि - इक्ष्वाकु, शशाद, ककुत्स्थ, अनेन, पृथु, विश्वगश्व, आद्र, युवनाश्व, श्रावस्त, बृहदश्व मत्तु कुवलाश्व (1-4). बृहदश्वनु कुवलाश्वनिगॆ राज्यवन्नित्तु वनक्कॆ तॆरळुवाग उत्तंकनु मरुभूमियल्लि तपस्सन्नाचरिसुत्तिरुव मधु-कैटभर मग धुंधुवन्नु वधिसि होगबेकॆंदु तडॆदुदु (5-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "202 उत्तंकका राजा बृहदश्वस
 <details><summary>Ganguli</summary>
 
 Markandeya said, "O king, after the death of Ikshvaku, a highly virtuous king of the name of Sasada, ascending the throne of Ayodhya ruled this earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “राजन्! इक्ष्वाकुविन मरणद नंतर शशादनु ई पृथ्वियन्नु पडॆदनु मत्तु परमधर्मात्मनागि अयोध्यॆय नृपनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 And from Sasada was descended Kakutstha of great energy. And Kakutshta had a son of name Anenas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर्यवान् ककुस्थ ऎंब हॆसरिनवनु शशादन मगनु. अनेननु ककुस्थन मग मत्तु पृथुवु अनेनन मग.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शशादस्य तु दायादः ककुत्स्थो नाम वीर्यवान्।  
@@ -94,6 +109,11 @@ And from Sasada was descended Kakutstha of great energy. And Kakutshta had a son
 And Anenas had a son named Prithu and Prithu had a son named Viswagaswa and from Viswagaswa sprang Adri and from Adri sprang Yuvanaswa and from Yuvanaswa sprang Sravastha and it was by this Sravastha that the city called Sravasthi was built and from Sravastha was descended Vrihadaswa and from Vrihadaswa sprang Kuvalaswa and Kuvalaswa had twentyone thousand sons and all these sons were fierce and powerful and skilled in learning.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विश्वगश्वनु पृथुविन मग. अवनल्लि आद्रनु जनिसिदनु. आद्रन मग युवनाश्व. अवन मग श्रावस्त.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विष्वगश्वः पृथोः पुत्रस्तस्मादद्रिश्च जज्ञिवान्।  
@@ -120,6 +140,11 @@ And Anenas had a son named Prithu and Prithu had a son named Viswagaswa and from
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राज श्रावस्तनु श्रावस्तियन्नु निर्मिसिदनु. श्रावस्तन मग महाबलि बृहदश्व. बृहदश्वन मग कुवलनॆंदु ख्यातनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य श्रावस्तको ज्ञेयः श्रावस्ती येन निर्मिता।  
@@ -143,6 +168,11 @@ And Anenas had a son named Prithu and Prithu had a son named Viswagaswa and from
 <details><summary>Ganguli</summary>
 
 And Kuvalaswa excelled his father in every quality. And when the time came, his father Vrihadaswa installed him--the brave and highly virtuous Kuvalaswa--on the throne.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुवलाश्वनिगॆ इप्पत्तॊंदु साविर पुत्ररु. ऎल्लरू विद्याप्रवीणरु, बलबंतरु, मत्तु दुरासदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -192,6 +222,11 @@ And having thus made over the royal dignity to his son, that slayer of foes--kin
 "Markandeya continued, 'O king, when the royal sage Vrihadaswa was about to retire into the woods, that best of Brahmanas, Utanka heard of it. And Utanka who was possessed of great energy and immeasurable soul, approached that foremost of all wielders of weapons and best of men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! कुवलाश्वनु गुणगळल्लि तंदॆगिंत अधिकनागिद्दनु. समयवु बंदाग बृहदश्वनु शूरनू उत्तम धार्मिकनू आद कुवलाश्वनन्नु राजनन्नागि अभिषेकिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समये तं पिता राज्ये बृहदश्वोऽभ्यषेचयत्।  
@@ -217,6 +252,11 @@ And having thus made over the royal dignity to his son, that slayer of foes--kin
 And approaching him, the Rishis began to persuade him to give up asceticism.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अमित्रह महीपति धीमंत बृहदाश्वनु पुत्रनिगॆ संपत्तन्नु कॊट्टु तपोवनक्कॆ तपस्सिगॆ हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रसंक्रामितश्रीस्तु बृहदश्वो महीपतिः ।  
@@ -240,6 +280,11 @@ And approaching him, the Rishis began to persuade him to give up asceticism.
 <details><summary>Ganguli</summary>
 
 And Utanka said, 'O king, to protect (the people) is thy duty. It behoveth thee to do that duty of thine. Let us be free from all anxiety through thy grace. Possessed as thou art of a great soul, protected by thee, the earth will be freed from all dangers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! युधिष्ठिर! द्विजोत्तम उत्तंकनु राजर्षि बृहदश्वनु वनक्कॆ होगुत्तिद्दानॆंदु केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -268,6 +313,11 @@ And Utanka said, 'O king, to protect (the people) is thy duty. It behoveth thee 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग महातेज अमेयात्म उत्तंकनु सर्व अस्त्रविदुषरल्लि श्रेष्ठनाद नरोत्तमन बळिसारि तडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +349,11 @@ And Utanka said, 'O king, to protect (the people) is thy duty. It behoveth thee 
 Therefore, it behoveth thee, not to retire into the woods. Great merit attaches to the act of protecting people in this world. Such merit can never be acquired in the woods. Let not thy heart, therefore, turn to this course.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तंकनु हेळिदनु: “राजन्! रक्षणॆयु निन्न कार्य. आदुदरिंद नीनु अदन्नु माडबेकु. निन्न प्रसाददिंद नावु निरुद्विग्नरागिरुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवता रक्षणं कार्यं तत् तावत् कर्तुमर्हसि।  
@@ -318,6 +373,11 @@ _उत्तङ्क बोले—_ महाराज! प्रजाक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! महात्मनाद निन्निंद रक्षिसल्पट्ट ई भूमियु निरुद्विग्नवागिरुत्तदॆ. नीनु अरण्यक्कॆ होगबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +404,11 @@ _उत्तङ्क बोले—_ महाराज! प्रजाक�
 The merit, great king, that was acquired in days of old by great royal sages by protecting their subjects was so great that nothing equal to it could be seen. The king should always protect his subjects. It behoveth thee, therefore, to protect thy people.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लि प्रजॆगळ पालनॆये महा धर्मवॆंदु तोरुत्तदॆ. अरण्यदल्लि इदु हीगॆये इरुवुदिल्ल. आदुदरिंद निन्न ई निश्चयवन्नु बिट्टुबिडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पालने हि महान् धर्मः प्रजानामिह दृश्यते।  
@@ -363,6 +428,11 @@ The merit, great king, that was acquired in days of old by great royal sages by 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! राजर्षिगळु हिंदिनिंद माडिकॊंडु बंदिरुव प्रजापालनॆगिंत हॆच्चिनदाद धर्मवु बेरॆ ऎल्लियू इल्ल. राजनिंद रक्षिसल्पडबेकाद प्रजॆगळ रक्षणॆयन्नु नीनु माडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -420,6 +490,11 @@ O lord of the earth, I cannot (at present) perform my ascetic devotions peaceful
 Close to my asylum there is a sea of sands known by the name of Ujjalaka. And it occupies a level country and is without any water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! नानु निरुद्विग्ननागि तपस्सन्नु माडलु साध्यवागुत्तिल्ल. नन्न आश्रमद समीपदल्लि मरुभूमिय समभूमियल्लि उज्जनक ऎंदु हेळिकॊंडु बंदिरुव, बहुयोजन विस्तीर्णद बहुयोजन विशालवाद मरळिन राशियिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममाश्रमसमीपे वै समेषु मरुधन्वसु।  
@@ -451,6 +526,11 @@ Close to my asylum there is a sea of sands known by the name of Ujjalaka. And it
 <details><summary>Ganguli</summary>
 
 And it extends many yojanas in length and breadth and in that desert dwells a chief of the Danavas called Dhundhu by name. And Dhundhu is the son of Madhu and Kaitabha, and is fierce and terrible and possessed of great prowess. And endued with immeasurable energy, that Danava, O king, dwelleth under the ground, and, O king, it behoveth thee to retire into the woods, having first slain that Asura.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि मधु-कैटभर पुत्र धुंधु ऎंब हॆसरिन सुदारुण, रौद्र, महावीर्यपराक्रमि दानवेंद्रनिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -489,6 +569,13 @@ And it extends many yojanas in length and breadth and in that desert dwells a ch
 That Asura is now lying still in the observance of an ascetic penance of great austerity and, O king, the object he hath in view is sovereignty over the celestials as also of the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ अमितविक्रमनु भूमियु आळदल्लि वासिसुत्तानॆ. महाराज! अवनन्नु कॊंदु नीनु वनक्कॆ होगबेकु.
+
+पार्थिव! त्रिदशर मत्तु लोकगळ विनाशक्कागि दारुणवाद तपस्सन्नाचरिसुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं निहत्य महाराज वनं त्वं गन्तुमर्हसि।  
@@ -522,6 +609,11 @@ That Asura is now lying still in the observance of an ascetic penance of great a
 And, O king, having, obtained a boon from the Grandsire of all creatures, that Asura hath become incapable of being slain by the gods and Daityas and Rakshasas and Gandharvas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु देवतॆगळिगागली, दैत्यराक्षसरिगागली, नागगळिगागली, यक्षरिगागली, गंधर्वरिगागली, ऎल्लरिगू अवध्य. राजन्! आ वरवन्नु अवनु सर्वलोक पितामहनिंद पडॆदिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवध्यो दैवतानां हि दैत्यानामथ रक्षसाम् ॥ २० ॥  
@@ -551,6 +643,11 @@ And, O king, having, obtained a boon from the Grandsire of all creatures, that A
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निनगॆ मंगळवागलि! अवनन्नु नाशपडिसु. बेरॆ याव निश्चयवन्नू तॆगॆदुकॊळ्ळबेड! महत्तरवाद, शाश्वतवाद, अव्ययवाद, निश्चयवाद कीर्तियन्नु हॊंदुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं विनाशय भद्रं ते मा ते बुद्धिरतोऽन्यथा।  
@@ -576,6 +673,11 @@ And, O king, having, obtained a boon from the Grandsire of all creatures, that A
 Slay though him, O king, and blessed be thou and let not thy heart turn to any other course.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवर्षद नंतर मरळिन अडियल्लि वासिसुव आ क्रूरनु निट्टुसिरु बिट्टाग इडी भूमियु, गिरि, वन काननगळॊंदिगॆ नडुगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रूरस्य तस्य स्वपतो बालुकान्तर्हितस्य च।  
@@ -597,6 +699,11 @@ Slay though him, O king, and blessed be thou and let not thy heart turn to any o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन निश्वासदॊंदिगॆ धूळिन महा भिरुगाळिये ऎद्दु सूर्यन दारियन्नु मुसुकुहाकुत्तदॆ. किडिगळिंद ज्वालॆगळिंद मत्तु हॊगॆयिंद कूडिद आ अतिदारुण भूकंपनवु एळुदिनविरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -625,6 +732,11 @@ Slay though him, O king, and blessed be thou and let not thy heart turn to any o
 By slaying him thou wilt without doubt, achieve a great thing and thou wilt also obtain eternal and undying fame.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इदे कारणदिंद नन्न आ आश्रमदल्लि नाने निल्ललु साध्यवागुत्तिल्ल. राजेंद्र! लोकगळ हितवन्नु बयसि अवनन्नु नाशपडिसु. आ असुरनन्नु नीनु इंदु संहरिसि लोकगळु स्वास्थ्यदिंदिरलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन राजन् न शक्नोमि तस्मिन् स्थातुं स्व आश्रमे।  
@@ -644,6 +756,11 @@ By slaying him thou wilt without doubt, achieve a great thing and thou wilt also
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन विनाशक्कॆ नीने पर्याप्तनॆंदु नन्न मत. विष्णुवू कूड तन्न तेजस्सिनिंद निन्न तेजस्सन्नु वृद्धिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -670,6 +787,11 @@ By slaying him thou wilt without doubt, achieve a great thing and thou wilt also
 <details><summary>Ganguli</summary>
 
 And O king, when at the end of every year that wicked Asura lying covered with sands, wakes up and begins to breathe, then the whole earth with her mountains, forests and woods begins to tremble. And his breath raiseth up clouds of sands, and shroudeth the very sun, and for seven days continually the earth tremble all over, and sparks and flames of fire mixed with smoke spread far around and for all this, O king, I cannot rest in peace in my asylum. Slay thou him, O king, for the good of the world. Indeed, when that Asura is slain the triple world will be in peace and happiness. That thou art competent, O king, to slay that Asura, I fully believe. Thy energy will be enhanced by Vishnu with the addition of his own. In days of old, O king, Vishnu gave this boon that the king who should slay this fierce and great Asura would be pervaded by the invincible energy of Vishnu himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ विष्णुवु ननगॆ वरवन्नित्तिद्दनु: “याव राजनु आ रौद्र महा असुरनन्नु वधिसुत्तानो अवनन्नु विष्णुविन दुरासद तेजस्सु प्रवेशिसुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -707,6 +829,11 @@ And O king, when at the end of every year that wicked Asura lying covered with s
 Bearing that invincible Vaishnava energy in thyself, slay thou, O great king, that Daitya of fierce prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! भूमियल्लि दुःस्सहवाद आ तेजस्सन्नु नीनु पडॆ. रौद्र पराक्रमि आ दुष्ट दैत्यनन्नु संहरिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् तेजस्त्वं समाधाय राजेन्द्र भुवि दुःसहम्।  
@@ -738,6 +865,11 @@ Bearing that invincible Vaishnava energy in thyself, slay thou, O great king, th
 Possessed as Dhundhu is of mighty energy, no one, O king, that is endued with small energy himself will be capable of consuming him, even if he were to strive for a hundred years.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपाल! धुंधुविन महातेजस्सन्नु अल्पतेजस्सिनिंद सुट्टुहाकलु नूरुवर्षगळवरॆगादरू साध्यविल्ल.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि धुन्धुर्महातेजास्तेजसाल्पेन शक्यते।  
@@ -747,6 +879,11 @@ Possessed as Dhundhu is of mighty energy, no one, O king, that is endued with sm
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! धुन्धु महातेजस्वी असुर है। साधारण तेजसे सौ वर्षोंमें भी कोई उसे नष्ट नहीं कर सकता॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि मार्कंडेयसमस्यापर्वदल्लि धुंधुमारोपाख्यानदल्लि नूरातॊंभत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

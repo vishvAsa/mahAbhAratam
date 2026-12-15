@@ -14,6 +14,11 @@ title_full = "046 ब्रह्मचारी, वानप्रस्थी
 
 ब्रह्मचारी, वानप्रस्थी और संन्यासीके धर्मका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ मोक्ष विषयक गुरु-शिष्यर संवादवन्नु मुंदुवरिसि हेळिदुदु (1-55).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "046 ब्रह्मचारी, वानप्रस्थी
 <details><summary>Ganguli</summary>
 
 "Brahmana said, 'Duly studying thus to the best of his power, in the way described above, and likewise living as a Brahmacharin, one that is devoted to the duties of one's own order, possessed of learning, observant of penances, and with all the senses under restraint, devoted to what is agreeable and beneficial to the preceptor, steady in practising the duty of truth, and always pure, should, with the permission of the preceptor, eat one's food without decrying it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “हिंदॆ हेळिद ई मार्गगळिंद यथाविधियागि यथाशक्तियागि अध्ययन माडबेकु, ब्रह्मचारियागिरबेकु.
+
+स्वधर्मनिरतनाद विद्वांसनु सर्वेंद्रियगळन्नू नियंत्रिसिकॊंडु गुरुविन प्रिय-हितगळल्लि निरतनागि सत्यधर्मपरायणनागि शुचियागि मुनियागिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +80,11 @@ _ब्रह्माजीने कहा—_ महर्षिगण! इ�
 He should eat Havishya made from what is obtained in alms, and should stand, sit, and take exercise (as directed). He should pour libations on the fire twice a day, having purified himself and with concentrated mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुविन आज्ञॆयन्नु पडॆदु ऊटमाडबेकु. ऊटमाडुव आहारवन्नु निंदिसबारदु. दॊरकिरुव भिक्षान्न, स्थान, आसन, विहारगळन्नु हविस्सॆंदु सेविसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरुणा समनुज्ञातो भुञ्जीतान्नमकुत्सयन् ।  
@@ -93,6 +110,11 @@ He should eat Havishya made from what is obtained in alms, and should stand, sit
 He should always bear a staff made of Vilwa or Palasa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुचियागि एकाग्रचित्तनागि ऎरडु कालगळल्लि (बॆळिग्गॆ मत्तु सायंकाल) अग्निकार्यगळन्नु माडबेकु. मुत्तुग अथवा बिल्वदंडवन्नु सदा धरिसिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विकालमग्निं जुह्वानः शुचिर्भूत्वा समाहितः।  
@@ -112,6 +134,11 @@ He should always bear a staff made of Vilwa or Palasa.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रेष्मॆ, हत्ति, अथवा मृगाजिनवन्नु धरिसबेकु. अथवा द्विजनु संपूर्ण काषायवस्त्रवन्नू धरिसबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -136,6 +163,11 @@ He should always bear a staff made of Vilwa or Palasa.
 <details><summary>Ganguli</summary>
 
 The robes of the regenerate man should be linen, or of cotton, or deer-skin, or a cloth that is entirely brown-red. There should also be a girdle made of Munja-grass. He should bear matted locks on head, and should perform his ablutions every day.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मुंजहुल्लिन उडिदारवन्नु तॊट्टिरबेकु. जटॆयन्नु धरिसबेकु. नित्यवू स्नानमाडबेकु. सर्वदा यज्ञोपवीतियागिरबेकु. स्वाध्यायनिरतनागिरबेकु. अलुप्तनागि नियतव्रतनागिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -165,6 +197,11 @@ He should bear the sacred thread, study the scriptures, divest himself of cupidi
 Cleansed by all purificatory rites and having lived as a Brahmacharin, one should next go out of one's village and next live as an ascetic in the woods, having renounced (all attachments).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पवित्रनागिद्दुकॊंडु पवित्र नीरिनिंद भावयुक्तनू नियतात्मनू आगि देवतॆगळिगॆ तर्पणॆयन्नीडुव ब्रह्मचारियन्नु प्रशंसिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूताभिश्च तथैवाद्भिः सदा दैवततर्पणम्।  
@@ -190,6 +227,11 @@ Cleansed by all purificatory rites and having lived as a Brahmacharin, one shoul
 Clad in animal skins or barks of trees he should perform his ablutions morning and evening.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ऊर्ध्वरेतसनागि समाहितनागिरुववनु स्वर्गवन्नु जयिसबल्लनु. आ परम स्थानवन्नु आश्रयिसिद अवनु पुनः ई संसारदल्लि हुट्टुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं युक्तो जयेल्लोकान् वानप्रस्थो जितेन्द्रियः।  
@@ -213,6 +255,11 @@ Clad in animal skins or barks of trees he should perform his ablutions morning a
 <details><summary>Ganguli</summary>
 
 Always living within the forest, he should never return to an inhabited place. Honouring guests when they come, he should give them shelter, and himself subsist upon fruits and leaves and common roots, and Syamaka. He should, without being slothful subsist on such water as he gets, and air, and all forest products. He should live upon these, in due order, according to the regulations of his initiation. He should honour the guest that comes to him with alms of fruits and roots. He should then, without sloth, always give whatever other food he may have.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्व संस्कारगळिंद संस्कृतनागि ब्रह्मचर्यदल्लिद्दुकॊंडु वानप्रस्थनु परिव्राजकनागि ग्रामदिंद हॊरटु अरण्यदल्लि वासिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -241,6 +288,11 @@ Always living within the forest, he should never return to an inhabited place. H
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मृगचर्म अथवा वल्कलवन्नु धरिसि प्रातः मत्तु संध्याकालगळल्लि स्नानमाडबेकु. नित्यवू अरण्यदल्लिये इद्दुकॊंडु पुनः ग्रामवन्नु प्रवेशिसबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चर्मवल्कलसंवासी सायं प्रातरुपस्पृशेत् ।  
@@ -264,6 +316,11 @@ Always living within the forest, he should never return to an inhabited place. H
 <details><summary>Ganguli</summary>
 
 Restraining speech the while, he should eat after gratifying deities and guests. His mind should be free from envy. He should eat little, and depend always on the deities. Self-restrained, practising universal compassion, and possessed of forgiveness, he should wear both beard and hair (without submitting to the operations of the barber).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अतिथिगळन्नु अर्चिसुत्ता कालकालक्कॆ साध्यवादष्टु दानवन्नू माडबेकु. फल-पत्र-मूलगळन्नु मत्तु श्यामधान्यवन्नु सेविसुत्तिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -292,6 +349,11 @@ Restraining speech the while, he should eat after gratifying deities and guests.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हरियुव नीरु मत्तु बीसुव गाळियन्ने सेविसबेकु. हुल्लिनिंद हिडिदु ऎल्लवन्नू वनदल्लिरुववन्ने उपयोगिसबेकु. आलसिकॆयिल्लदे दीक्षानुसारवागि अरण्यदल्लिरुववन्ने तिन्नबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रवृत्तमुदकं वायुं सर्वं वानेयमाश्रयेत्।  
@@ -318,6 +380,11 @@ Restraining speech the while, he should eat after gratifying deities and guests.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आगमिसिद अतिथियन्नु मूल-फल-भिक्षगळिंद अर्चिसबेकु. आलसिकॆयिल्लदे याव आहारवु तनगिदॆयो अदन्ने भिक्षवागि अवनिगॆ कॊडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समूलफलभिक्षाभिरर्चेदतिथिमागतम् ।  
@@ -343,6 +410,13 @@ Restraining speech the while, he should eat after gratifying deities and guests.
 Performing sacrifices and devoting himself to the study of the scriptures, he should be steady in the observance of the duty of truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सदा देवतॆगळु मत्तु अतिथिगळिगॆ मॊदलु नीडि नंतरवे मौनियागि ऊटमाडबेकु. यारॊडनॆयू स्पर्धाभावविल्लदे अल्पाहारियागि देवतॆगळन्ने आश्रयिसिकॊंडिरबेकु. [^bmr_14_046_46_1]
+
+[^bmr_14_046_46_1]: अस्पर्धितमनाश्चैव लघ्वाशी देवताश्रयः।   ऎंब पाठांतरविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवतातिथिपूर्वं च सदा प्राश्नीत वाग्यतः।  
@@ -363,6 +437,11 @@ Performing sacrifices and devoting himself to the study of the scriptures, he sh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळन्नु निग्रहिसि ऎल्लरॊडनॆयू मैत्रभावदिंदिद्दुकॊंडु क्षमाशीलनागिरबेकु. गड्ड-मीसॆगळन्नू तलॆगूदलन्नू बिट्टुकॊंडिरबेकु. अग्निहोत्रवन्नु माडुत्ता स्वाध्यायशीलनागियू, सत्य-धर्म परायणनागियू इरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दान्तो मैत्रः क्षमायुक्तः केशान् श्मश्रु च धारयन्।  
@@ -382,6 +461,11 @@ Performing sacrifices and devoting himself to the study of the scriptures, he sh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देहद मोहवन्नु तॊरॆदु सदा दक्षनागि नित्यवू वनदल्लि एकाग्रचित्तनागिरबेकु. हीगिरुव जितेंद्रिय वानप्रस्थनु स्वर्गवन्नु जयिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -406,6 +490,11 @@ Performing sacrifices and devoting himself to the study of the scriptures, he sh
 <details><summary>Ganguli</summary>
 
 With body always in a state of purity, endued with cleverness, ever dwelling in the forest, with concentrated mind, and senses in subjection, a forest-recluse, thus devoting himself, would conquer Heaven. A householder, or Brahmacharin, or forest-recluse, who would wish to achieve Emancipation, should have recourse to that which has been called the best course of conduct. Having granted unto all creatures the pledge of utter abstention from harm, he should thoroughly renounce all action. He should contribute to the happiness of all creatures, practise universal friendliness, subjugate all his senses, and be an ascetic.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर मोक्षवन्नु बयसुव ब्रह्मचारियागली, गृहस्थनागली अथवा वानप्रस्थनागली उत्तमवाद संन्यासवृत्तियन्नु आचरिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -439,6 +528,11 @@ With body always in a state of purity, endued with cleverness, ever dwelling in 
 Subsisting upon food obtained without asking and without trouble, and that has come to him spontaneously, he should make a fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळिगू अभयवन्नित्तु निष्कर्मवन्नु आचरिसबेकु. सर्वभूतहितनागि मुनियु सर्वभूतगळॊंदिगॆ मैत्रभाववन्निट्टुकॊंडु सर्व इंद्रियगळन्नु नियंत्रिसिकॊंडिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभयं सर्वभूतेभ्यो दत्त्वा नैष्कर्म्यमाचरेत्।  
@@ -463,6 +557,25 @@ Subsisting upon food obtained without asking and without trouble, and that has c
 <details><summary>Ganguli</summary>
 
 He should make his round of mendicancy in a place whence smoke has ceased to curl up and where all the inhabitants have already eaten. The person who is conversant with the conduct that leads to Emancipation should seek for alms after the vessels (used in cooking) have been washed. He should never rejoice when he obtains anything, and never be depressed if he obtains nothing.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याचनॆयन्नू संकल्पवन्नू माडदे दैवेच्छॆयिंद दॊरकिदुदरल्लि तृप्तिपडबेकु. अप्रार्थितवागि लब्धवागुव अन्नवन्नु मात्रवे स्वीकरिसबेकु. अदक्कॆ आसॆपडबारदु.
+
+प्राणयात्रॆगॆ मात्र मत्तु केवल प्राणवन्नु उळिसिकॊळ्ळुवुदक्कॆ आहारसेवनॆ माडबेकु. धर्मदिंद दॊरकिदुदन्नु मात्र सेविसबेकु. मनस्सिन कामनॆयन्नु अनुसरिसि तिन्नबारदु.
+
+प्राणधारणॆगॆ बेकादष्टु अन्न मत्तु शरीरवन्नु मुच्चिकॊळ्ळलु बेकागुवष्टु बट्टॆ इवॆरडन्नु बिट्टु बेरॆ यावुदन्नू संन्यासियादवनु प्रतिग्रहिसबारदु. भिक्षॆयन्नु कूड हॊट्टॆगॆ ऎष्टु बेकागुवुदो अष्टन्नु मात्रवे पडॆदुकॊळ्ळबेकु. बेकागिरुवुदक्किंतलू अधिक अन्नवन्नु स्वीकरिसबारदु.
+
+बेरॆयवरिगागि भिक्षॆयन्नु स्वीकरिसबारदु. बेरॆयवरिगॆ ऎंदू कॊडबारदु कूड. तिळिदवनु प्राणिगळ मेलिन दैन्यभावदिंद तनगॆ दॊरकिदुदन्नु यावागलू हंचिकॊडलू बारदु.
+
+इन्नॊब्बरद्दन्नु तॆगॆदुकॊळ्ळबारदु. याचिसदे दॊरकिद वस्तुवन्नु परिग्रहिसबारदु. यावुदन्नादरू भोगिसिद नंतर पुनः अदक्कागिये आसॆपडबारदु.
+
+मण्णु, नीरु, अन्न, पत्र, पुष्प मत्तु फलगळु बेरॆयवरिगॆ सेरिरदिद्दरॆ कार्यशील संन्यासियु अवुगळन्नु उपयोगिसिकॊळ्ळबहुदु.
+
+संन्यासियादवनु शिल्पकारियागि जीविसबारदु. यारॊडनॆयू द्वेषकट्टिकॊळ्ळबारदु. यारिगू उपदेशिसबारदु. यावुदन्नू संग्रहिसिट्टुकॊळ्ळबारदु. यावुदरिंदलू अलंकार माडिकॊळ्ळबारदु.
+
+ऎल्लरॊडनॆयू संतोषदिंद वर्तिसबेकु. आदरॆ ऎल्लरॊडनॆयू असक्तनागिरबेकु. सर्वभूतगळॊडनॆयू हॆच्चु परिचितनागिरबारदु. अग्निकार्यगळन्नु पूरैसि अडुगॆमनॆय हॊगॆयु निंतुहोद नंतर मत्तु जनरु ऊटमाडिद नंतर भिक्षक्कॆ हॊरडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -497,6 +610,11 @@ He should make his round of mendicancy in a place whence smoke has ceased to cur
 Seeking just what is needed for supporting life, he should, with concentrated mind, go about his round of mendicancy, waiting for the proper time. He should not wish for earnings in common with others, nor eat when honoured. The man who leads the life of mendicancy should conceal himself for avoiding gifts with honour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गृहस्थन मनॆय पात्रॆगळन्नु तॊळॆदिट्टनंतर मोक्षवन्नु बयसुववनु भिक्षक्कॆ हॊरडबेकु. भिक्षॆयु सिक्किदरॆ हर्षगॊळ्ळबारदु. सिगदिद्दरॆ विषादिसकूडदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लाभेन च न हृष्येत नालाभे विमना भवेत्।  
@@ -523,6 +641,11 @@ Seeking just what is needed for supporting life, he should, with concentrated mi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देहवन्नु उळिसिकॊळ्ळलु मात्र भिक्षॆयन्नु बेडबेकु. उचित समयद वरॆगॆ मात्रवे भिक्षाटनॆ माडबेकु. एकाग्रचित्तनागिरबेकु. इतर संन्यासिगळ भिक्षवन्नु तानु उपयोगिसिकॊळ्ळबारदु. मनॆगॆ करॆदु गौरविसि नीडुव भोजनद कुरितु जिगुप्सॆताळबेकु. मान, मर्यादॆ, गौरव इत्यादि विषयगळल्लि भिक्षुकनादवनु जिगुप्सॆ ताळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -580,6 +703,11 @@ While eating, he should not eat such food as forms the remains of another's dish
 He should never parade his piety; he should move about in a secluded place, freed from passion. Either an empty house, or a forest, or the foot of some tree, or a river, or a mountain-cave, he should have recourse to for shelter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हॆच्चु गट्टियागिरुव, हॆच्चु हुळियागिरुव, हॆच्चु कहियागिरुव, तुंबा ऒगटागिरुव, हॆच्चु खारवागिरुव अथवा हॆच्चु सिहियागिरुव पदार्थवन्नु संन्यासियु तिन्नबारदु. देहयात्रॆयन्नु पूरैसलु मत्तु प्राणवन्नु धारणॆमाडिकॊंडिरलु मात्र अवनु आहारवन्नु सेविसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्वादयीत भुञ्जानो रसांश्च मधुरांस्तथा।  
@@ -599,6 +727,11 @@ He should never parade his piety; he should move about in a secluded place, free
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मोक्षवन्नु तिळिदुकॊंडिरुव संन्यासियु इतर जीविगळिगॆ बाधॆयुंटागदंतॆ जीवनवन्नु निर्वहिसबेकु. भिक्षॆबेडुवाग भिक्षान्नवन्नु बिट्टु बेरॆ यावुदे भिक्षॆयन्नू स्वीकरिसबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -625,6 +758,11 @@ He should never parade his piety; he should move about in a secluded place, free
 <details><summary>Ganguli</summary>
 
 In summer he should pass only one night in an inhabited place; in the season of rains he may live in one place. He should move about the world like a worm, his path pointed out by the Sun. From compassion for creatures, he should walk on the Earth with his eyes directed towards it. He should never make any accumulations and should avoid residence with friends. The man conversant with Emancipation should every day do all his acts with pure water.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संन्यासियु तन्न धर्मवन्नु प्रदर्शिसबारदु. रजोगुणरहितनागि एकांतदल्लि वासिसबेकु. जनरिल्लद गृह, अरण्य, मरद बुड, नदीतीर, अथवा पर्वतद गुहॆयल्लि रात्रियन्नु कळॆयबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -658,6 +796,13 @@ In summer he should pass only one night in an inhabited place; in the season of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ग्रीष्मऋतुविनल्लि ऒंदु ग्रामदल्लि ऒंदुरात्रिगिंत हॆच्चु उळिदुकॊळ्ळबारदु. वर्षऋतुविनल्लि ऒंदेकडॆ वासिसबहुदु. आकाशदल्लि सूर्यनिरुववरॆगू संचरिसुत्तिरबेकु. हुळदंतॆ निधानवागि हॆज्जॆगळन्निडुत्ता भूमियल्लि संचरिसबेकु.
+
+इतर जीविगळ मेलिन दयॆयिंदागि नॆलवन्नु नोडुत्ता नडॆयबेकु. संचरिसुवाग एनन्नू संग्रहिसबारदु. स्थळद मेलिन स्नेहवन्नु बिट्टुबिडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अध्वा सूर्येण निर्दिष्टः कीटवच्च चरेन्महीम्।  
@@ -688,6 +833,11 @@ In summer he should pass only one night in an inhabited place; in the season of 
 <details><summary>Ganguli</summary>
 
 Such a man should always perform his ablutions with water that has been fetched up (from the river or the tank).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मोक्षविदु संन्यासियु पवित्र नीरिनिंदले नित्यकार्यगळन्नु माडबेकु. बाविय अथवा नदिय नीरन्ने आ पुरुषनु सदा बळसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -722,6 +872,11 @@ Such a man should always perform his ablutions with water that has been fetched 
 Abstention from harm, Brahmacharyya, truth, simplicity, freedom from wrath, freedom from decrying others, self-restraint, and habitual freedom from backbiting: these eight vows, with senses restrained, he should steadily pursue.
 
 He should always practise a sinless mode of conduct, that is not deceptive and not crooked. Freed from attachment, he should always make one who comes as a guest eat (at least) a morsel of food.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अहिंसॆ, ब्रह्मचर्य, सत्य, सरळतॆ, अक्रोध, अनसूय, दम, नित्यवू चाडिहेळदिरुवुदु ई ऎंटु व्रतगळल्लि निरतनागिरबेकु. इंद्रियगळन्नु हिडितदल्लिट्टुकॊंडिरबेकु. नित्यवू पापरहितवाद, मोसविल्लद, कुटिलतॆयिल्लद नडतॆयल्लिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -957,6 +1112,11 @@ One should never annoy another being; not should one be annoyed with another.
 He who is trusted by all creatures is regarded as the foremost of those persons that understand Emancipation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+काम्यकर्मगळन्नू, हिंसायुक्त कर्मगळन्नू, मत्तु लोकसंग्रह कर्मगळन्नू माडबारदु मत्तु बेरॆयवरिंद माडिसलू कूडदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आशीर्युक्तानि सर्वाणि हिंसायुक्तानि यानि च।  
@@ -977,6 +1137,11 @@ He who is trusted by all creatures is regarded as the foremost of those persons 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभावगळन्नू मीरि हगुरागिद्दुकॊंडु संचरिसुत्तिरबेकु. इरुव स्थावर-चर ऎल्लरॊडनॆ समनागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वभावानतिक्रम्य लघुमात्रः परिव्रजेत् ।  
@@ -996,6 +1161,11 @@ He who is trusted by all creatures is regarded as the foremost of those persons 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इतररन्नु उद्वेगगॊळिसबारदु. तानू कूड ऎंदू उद्वेगक्कॊळगागबारदु. सर्वभूतगळ विश्वासक्कू पात्रनागिरबेकु. अंथवनन्नु मोक्षविदु ऎंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1020,6 +1190,11 @@ He who is trusted by all creatures is regarded as the foremost of those persons 
 <details><summary>Ganguli</summary>
 
 One should not think of the past, nor feel anxious about the future. One should disregard the present, biding time, with concentrated mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मुंदागुवुदर कुरितु योचिसबारदु. हिंदॆ आगिहोदुदर कुरितु चिंतिसबारदु. वर्तमानदल्लि नडॆयुवुदन्नु उपेक्षिसबेकु. एकाग्रचित्तनागि आत्मसाक्षात्कारद कालवन्नु प्रतीक्षिसुत्तिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1048,6 +1223,11 @@ One should not think of the past, nor feel anxious about the future. One should 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नोटदल्लियागली, मनस्सिनल्लियागली अथवा मातिनल्लियागली ऎंदू यारन्नू दूषिसबारदु. प्रत्यक्षवागली परोक्षदल्लियागली दुष्टवादुद्यावुदन्नू आचरिसबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चक्षुषा न मनसा न वाचा दूषयेत् क्वचित्।  
@@ -1073,6 +1253,11 @@ One should not think of the past, nor feel anxious about the future. One should 
 One should never defile anything by eye, mind, or speech.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आमॆयु ऎल्लकडॆगळिंद तन्न अंगगळन्नु ऒळक्कॆ ऎळॆदुकॊळ्ळुवंतॆ संन्यासियु इंद्रियगळन्नु ऒळक्कॆळॆदुकॊंडु इंद्रिय, मनस्सु मत्तु बुद्धिगळन्नु क्षीणगॊळिसुवुदरल्लि तॊडगिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाण्युपसंहृत्य कूर्मोऽङ्गानीव सर्वशः ।  
@@ -1092,6 +1277,11 @@ One should never defile anything by eye, mind, or speech.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्वंद्वगळल्लिल्लदवनु, नमस्कारगळिल्लदवनु, स्वाहाकारगळिल्लदवनु, ममकार-अहंकारगळिल्लदवनु, योग-क्षेमगळिल्लदवनु, आसॆगळिल्लदवनु, सर्वभूतगळल्लि निःस्संगनू निराश्रयनू आगिरुव सर्वज्ञनु ऎल्लकडॆगळिंदलू मुक्तनादवनु ऎंदु करॆयल्पडुवनु ऎन्नुवुदरल्लि संशयवे इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1149,6 +1339,11 @@ Withdrawing one's senses like the tortoise withdrawing its limbs, one should att
 Attached to one's own self and comprehending all topics, one becomes emancipated without doubt.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कै-कालु-बॆन्नुगळिल्लदे, शिरस्सु-हॊट्टॆगळिल्लदे, गुणकर्मगळिल्लदे, केवल निर्मलनू स्थिरनू आगिरुव, गंध-रस-स्पर्श-रूप-शब्धगळिल्लदिरुव, चर्म-मूळॆगळिल्लद, मज्जॆ-मांसगळिल्लद, निश्चिंत्यनू अव्ययनू नित्यनू, नित्यवू हृदयदल्लि स्थितनागिरुव सर्वभूतस्थ आत्मनन्नु यारु काणुवरो अवरिगॆ मृत्युवॆन्नुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपादपाणिपृष्ठं तदशिरस्कमनूदरम् ।  
@@ -1190,6 +1385,11 @@ Attached to one's own self and comprehending all topics, one becomes emancipated
 Those who perceive the self, which is without hands and feet and back, which is without head and without stomach, which is free from the operation of all qualities, which is absolute, untainted, and stable, which is without smell, without taste, and touch, without colour, and without sound, which is to be comprehended (by close study), which is unattached, which is without flesh, which is free from anxiety, unfading, and divine, and, lastly, which though dwelling in a house resides in all creatures, succeed in escaping death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ज्ञानवंतरिगॆ प्राप्तगॊळ्ळुव आत्मनु चिह्नॆगळिल्लदवनु ऎंदु हेळुत्तारॆ. अल्लि बुद्धि-इंद्रियगळु, देवतॆगळु, वेदगळु, यज्ञगळु, लोकगळु, तपस्सु मत्तु पराक्रमगळु नडॆयुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तत्र क्रमते बुद्धिर्नेन्द्रियाणि न देवताः।  
@@ -1211,6 +1411,13 @@ Those who perceive the self, which is without hands and feet and back, which is 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद आत्मधर्मव्रत धर्मज्ञनिगॆ यावुदे रीतिय बाह्य गुरुतुगळिरुवुदिल्ल. गूढनागिये धर्मवन्नु आश्रयिसि विद्वाननु अज्ञातचरितवन्नु आचरिसबेकु.
+
+अमूढनागिद्दरू, धर्मवन्नु दूषिसदे, मूढरूपदल्लि नडॆदुकॊळ्ळबेकु. इतररु अवमानिसिदरू सततवागि धर्मपरनागिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1236,6 +1443,11 @@ Those who perceive the self, which is without hands and feet and back, which is 
 <details><summary>Ganguli</summary>
 
 There the understanding reaches not, nor the senses, nor the deities, nor the Vedas, nor sacrifices, nor the regions (of superior bliss), nor penance, nor vows. The attainment to it by those who are possessed of knowledge is said to be without comprehension of symbols. Hence, the man who knows the properties of that which is destitute of symbols, should practise the truths of piety. The learned man, betaking himself to a life of domesticity, should adopt that conduct which is conformable to true knowledge. Though undeluded, he should practise piety after the manner of one that is deluded, without finding fault with it. Without finding fault with the practices of the good, he should himself adopt such a conduct for practising piety as may induce others to always disrespect him. That man who is endued with such a conduct is said to be the foremost of ascetics.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्पुरुषर धर्मवन्नु दूषिसदे अवर धर्मवन्ने आचरिसबेकु. इंतह आचारसंपन्ननन्नु श्रेष्ठमुनियॆंदु करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1270,6 +1482,11 @@ There the understanding reaches not, nor the senses, nor the deities, nor the Ve
 <details><summary>Ganguli</summary>
 
 The senses, the objects of the senses, the (five) great elements, mind, understanding, egoism, the unmanifest, Purusha also, after comprehending these duly with the aid of correct inferences, one attains to Heaven, released from all bonds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रिगळु, अवुगळिगॆ संबंधिसिद विषयगळु, ऐदु महाभूतगळु, मनस्सु, बुद्धि, अत्म, अव्यक्त मत्तु पुरुष ई ऎल्लदर कुरितु विचारमाडि चॆन्नागि तिळिदुकॊंडु निर्मल मनस्सिनिंद तॊरॆदवनु सर्वबंधनगळिंद विमुक्तनागि स्वर्गवन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1309,6 +1526,11 @@ The senses, the objects of the senses, the (five) great elements, mind, understa
 One conversant with the truth, understanding these at the time of the termination of his life, should meditate, exclusively resting on one point. Then, depending on none, one attains to Emancipation. Freed from all attachments, like the wind in space, with his accumulations exhausted, without distress of any kind, he attains to his highest goal.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु तिळिदु कडॆगालदल्लि एकांतदल्लिद्दुकॊंडु ध्यानमाडुववनु आकाशदल्लि संचरिसुव वायुविनंतॆ ऎल्ल विधद आसक्तिगळिंदलू मुक्तनागि पंचकोशगळिंद रहितनागि, निरातंकनागि मत्तु निराश्रयनागि परम पदवन्नु हॊंदुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावदन्तवेलायां परिसंख्याय तत्त्ववित् ॥ ५६ ॥  
@@ -1320,6 +1542,11 @@ One conversant with the truth, understanding these at the time of the terminatio
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो तत्त्ववेत्ता अन्त समयमें इन तत्त्वोंका ज्ञान प्राप्त करके एकान्तमें बैठकर परमात्माका ध्यान करता है, वह आकाशमें विचरनेवाले वायुकी भाँति सब प्रकारकी आसक्तियोंसे छूटकर पञ्चकोशोंसे रहित, निर्भय तथा निराश्रय होकर मुक्त एवं परमात्माको प्राप्त हो जाता है॥५६—५८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अनुगीतायां गुरुशिष्यसंवाद ऎन्नुव नल्वत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

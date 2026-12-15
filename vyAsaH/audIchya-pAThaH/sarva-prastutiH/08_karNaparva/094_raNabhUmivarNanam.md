@@ -38,6 +38,11 @@ title_full = "094 शल्यके द्वारा रणभूमिका
 "'Shalya said, "Behold this awful field of battle, O hero, covered with heaps of slain men and steeds and elephants. Some tracts are covered with fallen elephants huge as mountains, exceedingly mangled, their vital limbs pierced with shafts, lying helplessly, deprived of life, their armour displaced and the weapons, the shields and the swords with which they were equipped lying scattered about. These fallen animals resemble huge mountains riven with thunder, with their rocks and lofty trees and herbs loosened from them and lying all around.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ध्यानमूकनू कृपणनू तुंबा आर्तनू आगिद्द दुर्योधननिगॆ शल्यनु ई मातन्नाडिदनु: “युद्धमाडुत्त हतराद वीर नराश्वगजगळिंद तुंबिहोगिरुव ई उग्र भूमियन्नु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा तु सैन्यं परिवर्त्यमानं  
@@ -100,6 +105,13 @@ _संजय कहते हैं—_ राजन्! आपके पुत
 The bells and iron hooks and lances and standards with which those huge creatures had been equipped are lying on the ground.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मदोदकवन्नु सुरिसुत्तिद्द पर्वतोपम आनॆगळु बाणगळिंद शरीरगळन्नु कत्तरिसिकॊंडु, विह्वलिसुत्ता अथवा असुनीगि, सुत्तलू हरडिहोगिरुव योधरु, कवच-आयुध-यंत्रगळॊंदिगॆ ई रणरंगद सुत्तलू बिद्दिवॆ!
+
+ई आनॆगळु वज्रायुधदिंद ऒडॆदु बिद्दिरुव विभिन्न कल्लुबंडॆगळु, मृगगळु, औषध-वृक्षगळन्नॊडगूडिद पर्वतगळंतॆ तोरुत्तिवॆ! आ आनॆगळ मेलिद्द चिक्क चिक्क गंटॆगळू, अंकुशगळू, तोमरगळू, ध्वजगळू छिद्र छिद्रवागि होगिवॆ! मेलॆ हॊदिसिद्द सुवर्णमय जालगळ सहितवागि रक्तदिंद तोय्दु होगिवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्येदमुग्रं नरवाजिनागै-  
@@ -154,6 +166,13 @@ _शल्य बोले—_ वीर नरेश! देखो, मार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शरगळिंद गायगॊंडु बिद्दिरुव कुदुरॆगळु विलिविलिगुट्टुत्तिवॆ. अन्य कुदुरॆगळु रक्तवन्ने कारुत्तिवॆ. ऎल्लवू दीनध्वनिमाडुत्ता कण्णुगळन्नु तिरुगिसुत्ता नॆलवन्नु कच्चि आर्तनाद माडुत्तिवॆ!
+
+बाणगळ आघातक्कॆ सिक्कि प्राणगळन्नु बिट्टिरुव मत्तु बिडुत्तिरुव गजाश्व-पदाति योधरिंद निबिडवागिरुव, नाशगॊंडिरुव नराश्व-आनॆ-रथगळिंद ई रणभूमियु महा वैतरणि नदियंतॆये तोरुत्तिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +232,11 @@ Adorned with housings of gold, their bodies are now bathed in blood.
 Some tracts, again, are covered with fallen steeds, mangled with shafts, breathing hard in pain and vomitting blood.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तुंडागिरुव सॊंडिलु-शरीरगळ आनॆगळिंदलू, चडपडिसुत्त बिद्दिरुव यशस्वि आनॆ-रथ-अश्व-योधरिंद, युद्धाभिमुख शत्रुगळिंद हतराद पदातिगळिंद, चूरु चूरागि बिद्दिरुव कवच-आभरण-वस्त्र-आयुधगळिंद तुंबिरुव ई रणभूमियु आरिहोद यज्ञाग्निगळिंद तुंबिद यज्ञभूमियंतॆये तोरुत्तिदॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यशस्विभिर्नागरथाश्वयोधिभिः  
@@ -240,6 +264,11 @@ Some tracts, again, are covered with fallen steeds, mangled with shafts, breathi
 <details><summary>Ganguli</summary>
 
 Some of them are sending forth soft wails of pain, some are biting the earth with rolling eyes and some are uttering piteous neighs. Portions of the field are covered with horsemen and elephant-warriors fallen off from their animals, and with bands of car-warriors forcibly thrown down from their cars.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आकाशदिंद च्युतवाद ग्रहगळंतिरुव - शरप्रहारगळिंद कण्णुतॆरॆदु संज्ञॆगळन्नु कळॆदुकॊंडु, हतरागि बिद्दिरुव सहस्रारु महाबलरिंद तुंबिरुव रणभूमियु निर्मल आकाशवु रात्रिवेळॆ ग्रहगळिंद तुंबि शोभायमानवागि काणुवंतॆ काणुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -310,6 +339,11 @@ Indeed, the earth looketh even such, being strewn with other elephants, stretche
 The shafts sped from the arms of Karna and Arjuna, piercing through the bodies of elephants and steeds and men and quickly stilling their lives, entered the earth like mighty snakes entering their holes with heads bent downwards.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णार्जुनर बाहुगळिंद बिडल्पट्ट शरगळु आनॆ-कुदुरॆ-मनुष्यर देहगळन्नु सीळिकॊंडु प्राणगळन्नु हीरिकॊंडु महासर्पगळु बिलवन्नु हॊगुवंतॆ भूमियल्लि नाटिकॊंडिवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरास्तु कर्णार्जुनबाहुमुक्ता  
@@ -345,6 +379,11 @@ The shafts sped from the arms of Karna and Arjuna, piercing through the bodies o
 The earth has become impassable with heaps of slain men and steeds and elephants, and with cars broken with the shafts of Dhananjaya and Adhiratha's son and with the numberless shafts themselves shot by them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनंजय-आधिरथियर रथमार्गगळल्लि शरगळिंद कत्तरिसल्पट्टु हतरागि बिद्दिरुव मनुष्य-कुदुरॆ-आनॆगळु मत्तु रथगळिंद रणभूमियु संचारक्कॆ असाध्यवागि तोरुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतैर्मनुष्याश्वगजैश्च संख्ये  
@@ -368,6 +407,11 @@ The earth has become impassable with heaps of slain men and steeds and elephants
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सारथिगळु, कुदुरॆगळु, श्रेष्ठ आयुधगळु मत्तु ध्वजगळिंद सुसज्जितवागिद्द श्रेष्ठ रथगळु योधरॊंदिगॆ मथिसल्पट्टु, शस्त्रगळिंद चूरु चूरागि शस्त्रायुध-ध्वजगळु, चक्रगळु, नॊगगळु, हग्गगळु, मर, त्रिवेणु, मणि-चिन्नगळिंद माडिद आसनगळु ऒडॆदु चॆल्लि रणभूमियु शरत्कालद मेघगळिंद आच्छादित आकाशदंतॆये काणुत्तिदॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -428,6 +472,11 @@ Strewn with well-equipped cars crushed by means of mighty shafts along with the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒडॆयरन्नु कळॆदुकॊंड कुदुरॆगळिंद वेगवागि ऎळॆदुकॊंडु होगल्पडुत्तिरुव अलंकृत सुसज्जित रथगळिंदलू ओडिहोगुत्तिरुव मनुष्य-मातंग-रथ-अश्वगळिंदलू तुळियल्पट्टु अनेक चूरुगळागि बिद्दिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विकृष्यमाणैर्जवनैस्तुरङ्गमै-  
@@ -455,6 +504,11 @@ Strewn with well-equipped cars crushed by means of mighty shafts along with the 
 <details><summary>Ganguli</summary>
 
 In consequence of well-equipped royal cars deprived of riders and dragged by fleet steeds, as also of men and elephants and cars and horses that fled very quickly, the army has been broken in diverse ways.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुवर्ण पट्टिगळन्नु हॊंदिद्द परिघगळु, परशुगळु, गंडुगॊडलिगळु, निशित शूलगळु, मुसलगळु, पट्टिशगळु, ऒरॆयिंद हॊरतॆगॆद शुभ्र खड्गगळू, बंगारद पट्टिगळिंद कट्टल्पट्ट गदॆगळू, धनुस्सुगळू, बॆळ्ळिय अंगद भूषणगळू, बंगारद बण्णद पुंखगळुळ्ळ शरगळु, ऒरॆयिंद तॆगॆदिद्द विमल हळदी बण्णद ऋष्टिगळु, प्रासगळु, बंगारदंतॆ हॊळॆयुव खड्गगळु, चत्रगळु, वाल-व्यजनगळु, शंखगळु, हेमचित्रगळुळ्ळ तुंडाद हारगळु, रत्नगंबळिगळु, पताक-वस्त्राभरणगळु, किरीटमालॆगळु, शुभ्र मुकुटगळु, श्वेतचामरगळु, हवळ मत्तु मुत्तिन हारगळु, शिरस्त्राण, केयूर, सुंदर अंगदगळु, कंठहार, पदक, चिन्नद सरपणि, श्रेष्ठ मणि-वज्र-सुवर्ण-मुत्तु-रत्नगळु, बगॆबगॆय मंगलकारक रत्नगळु, अत्यंत सुखबोगगळिगॆ योग्य शरीरगळु, चंद्रसदृश मुखवुळ्ळ शिरगळु – इवॆल्लवू रणरंगदल्लि हरडिहोगिवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -567,6 +621,11 @@ Spiked maces with golden bells, battle-axes, sharp lances, heavy clubs, mallets,
 Bows decked with ornaments of gold, and shafts equipped with beautiful wings of pure gold, and bright unsheathed rapiers of excellent temper, and lances, and scimitars bright as gold, and umbrellas, and fans, and conchs, and arms decked with excellent flowers and gold, and caparisons of elephants, and standards, and car fences and diadems, and necklaces, and brilliant crowns, and yak-tails lying about, O king, and garlands luminous with corals and pearls, and chaplets for the head, and bracelets for both the wrist and the upper arms, and collars for the neck with strings of gold, and diverse kinds of costly diamonds and gems and pearls, and bodies brought up in a great luxury, and heads beautiful as the moon, are lying scattered about. Abandoning their bodies and enjoyments and robes and diverse kinds of agreeable pleasures, and acquiring great merit for the devotion they showed to the virtuous of their order, they have speedily gone in a blaze of flame to regions of bliss.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देह-भोग-वस्त्रगळु मत्तु मनस्सिगॆ बेकाद सुखगळन्नु तॊरॆदु स्वधर्मनिष्ठरागिद्दुकॊंडु महा लोकगळन्नु पडॆदु यशस्सन्नु प्रसरिसि अवरु हॊरटुहोगिद्दारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आपीडकेयूरवराङ्गदानि  
@@ -641,6 +700,11 @@ Turn back, O Duryodhana! Let the troops retire! O king, O giver of honours, proc
 "'Having said these words unto Duryodhana, Shalya, with heart filled with grief, stopped. Duryodhana, however, at that time, deeply afflicted and deprived of his senses, and with eyes bathed in tears, wept for the Suta's son, saying, "Karna!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शोकदिंद संकटपडुत्ता “हा कर्ण! हा कर्ण!” ऎंदु हेळुत्ता कंबनिदुंबिद कण्णुगळिंद आर्तनागि मूर्छॆहोगुत्तिद्द दुर्यॊधननिगॆ हीगॆ हेळि शल्यनु सुम्मनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवमुक्त्वा विरराम शल्यो  
@@ -664,6 +728,11 @@ Turn back, O Duryodhana! Let the troops retire! O king, O giver of honours, proc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणपुत्रने मॊदलाद नरेंद्ररु ऎल्लरू दुर्योधनन्नु समाधानगॊळिसुत्ता अवनॊडनॆये पुनः पुनः अतिदॊड्ड यशस्सिनिंद प्रज्वलिसुत्तिद्द अर्जुनन ध्वजवन्ने नोडुत्ता होगुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -689,6 +758,11 @@ Turn back, O Duryodhana! Let the troops retire! O king, O giver of honours, proc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नर-अश्व-मातंगगळ शरीरगळिंद सुरिद रक्तदिंद तोय्दुहोगि कॆंपागिद्द रणभूमियु रक्तमालॆ, रक्तांबर मत्तु सुवर्ण आभरणगळन्नु तॊट्टिद्द वैश्यॆयंतॆ प्रकाशिसुत्तिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नराश्वमातङ्गशरीरजेन  
@@ -712,6 +786,11 @@ Turn back, O Duryodhana! Let the troops retire! O king, O giver of honours, proc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अत्यंत विराजमानवागिद्द आ रौद्र मुहूर्तदल्लि रक्तदिंदले तन्न निजस्वरूपवन्नु मरॆमाडिकॊंडिद्द रण भूमियन्नु नोडि कुरुगळॆल्लरू अल्लि निल्ललारदे देवलोकद दीक्षॆयन्नु स्वीकरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -737,6 +816,11 @@ Turn back, O Duryodhana! Let the troops retire! O king, O giver of honours, proc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कर्णन वधॆयिंद दुःखितरागिद्द अवरु “हा कर्ण! हा कर्ण!” ऎंदु हेळिकॊळ्ळुत्ता कॆंपुबण्णक्कॆ तिरुगिद दिवाकरनन्नु नोडुत्ता तम्म तम्म शिबिरगळिगॆ तॆरळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वधेन कर्णस्य तु दुःखितास्ते  
@@ -760,6 +844,11 @@ Turn back, O Duryodhana! Let the troops retire! O king, O giver of honours, proc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“गांडीवदिंद प्रमुक्तवाद सुवर्णपुंखगळ निशित शरगळिंद मत्तु रक्तदिंद तोय्दुहोगिद्द रॆक्कॆगळुळ्ळ शरगळिंद चुच्चल्पट्ट कर्णनु हतनागिद्दरू अंशुमाली सूर्यनंतॆ प्रकाशिसुत्तिद्दानॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -791,6 +880,11 @@ Turn back, O Duryodhana! Let the troops retire! O king, O giver of honours, proc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रक्तदिंद तोय्दुहोगिद्द कर्णन देहवन्नु तन्न किरणगळिंद स्पर्षिसि भक्तानुकंपी भगवान् विवस्वतनु तानू रक्तदंतॆ कॆंपाद देहवन्नु धरिसि आ कॆंपन्नु तॊळॆदुकॊळ्ळुव इच्छॆयिंद पश्चिम समुद्रद कडॆ हॊरटुहोगुत्तिद्दानॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णस्य देहं रुधिरावसिक्तं  
@@ -815,6 +909,11 @@ Turn back, O Duryodhana! Let the troops retire! O king, O giver of honours, proc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ योचिसुत्तिद्द सुरर्षिसंघगळु तम्म तम्म निवासगळिगॆ तॆरळिदंतॆ इतर जनरू अदे रीतियल्लि तम्म तम्म स्वभावगळिगनुगुणवागि योचिसुत्ता भूम्यांतरिक्षगळल्लिद्द तम्म तम्म निवासगळिगॆ सुखवागि प्रयाणिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतीव संचिन्त्य सुरर्षिसंघाः  
@@ -838,6 +937,11 @@ Turn back, O Duryodhana! Let the troops retire! O king, O giver of honours, proc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्राणभृतरिगॆ भयंकरवागिद्द कुरुवीर मुख्यराद धनंजय-आधिरथर युद्धवन्नु नोडि विस्मितरागि इब्बरन्नू प्रशंसिसुत्ता जनरु तॆरळिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -866,6 +970,11 @@ Turn back, O Duryodhana! Let the troops retire! O king, O giver of honours, proc
 Oh Karna!" Then all the kings headed by Drona's son, repeatedly comforting Duryodhana, proceeded towards the camp, frequently looking back at the lofty standard of Arjuna that seemed to be ablaze with his fame. At that terrible hour when everything around looked so resplendent, the Kauravas, all of whom had resolved to repair to the other world, their features incapable of recognition owing to the blood that covered them, beholding the earth, that was drenched with the blood flowing from the bodies of men and steeds and elephants, looking like a courtesan attired in crimson robes and floral garlands and ornaments of gold, were unable, O king, to stand there! Filled with grief at the slaughter of Karna, they indulged in loud lamentations, saying, "Alas, Karna! Alas Karna!" Beholding the Sun assume a crimson hue, all of them speedily proceeded towards their camp. As regards Karna, though slain and pierced with gold-winged shafts whetted on stone and equipped with feathers and dyed in blood and sped from gandiva, yet that hero, lying on the ground, looked resplendent like the Sun himself of bright rays.
 
 It seemed that illustrious Surya, ever kind to his worshippers, having touched with his rays the gore-drenched body of Karna, proceeded, with aspect crimson in grief, to the other ocean from desire of a bath.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शरगळिंद कवचवु कत्तरिसल्पट्टु हतनागि असुनीगि मलगिद्द आ वीर राधेयनन्नु लक्ष्मियु मात्र बिट्टु होगिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -990,6 +1099,11 @@ Clad in beautiful attire, and possessed of a neck that was very beautiful, the S
 Adorned with diverse ornaments and decked with Angadas made of bright gold, Vaikartana, though slain, lay stretched like a gigantic tree adorned with branches and twigs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नाना आभरणगळन्नु मत्तु चिन्नद अंगदगळन्नु तॊट्टु हतनागि मलगिद्द वैकर्तन कर्णनु अंकुरगळिद्द वृक्षदंतॆ काणुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानाभरणवान् राजंस्तप्तजाम्बूनदाङ्गदः ।  
@@ -1013,6 +1127,11 @@ Adorned with diverse ornaments and decked with Angadas made of bright gold, Vaik
 <details><summary>Ganguli</summary>
 
 Indeed, that tiger among men lay like a heap of pure gold, or like a blazing fire extinguished with the water of Partha's shafts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! उत्तम कनकद कांतियिद्द, पावकनंतॆ उरियुत्तिद्द, आ पुत्रवान् पुरुषव्याघ्रनु अस्त्रतेजस्सिनिंद पांचालरन्नु मत्तु पांडवरन्नु सुट्टु पार्थन तेजस्सिनिंद शांतनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1134,6 +1253,11 @@ Having scorched the Pandavas and the Pancalas with the energy of his weapons, ha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सत्पुरुष याचकरु केळिकॊंडाग कॊडुत्तेनॆंदु हेळुत्तिद्दने हॊरतु इल्लवॆंदु यारु हेळुत्तिरलिल्लवो आ सत्पुरुष वृष कर्णनु द्वैरथदल्लि हतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददानीत्येव योऽवोचन्न नास्तीत्यर्थितोऽर्थिभिः ।  
@@ -1163,6 +1287,11 @@ Solicited by suitors he always said, "I give" but never the words "I have not!" 
 All the wealth of that high-souled person had been dedicated to the Brahmanas. There was nothing, not even his life, that he could not give away unto the Brahmanas. He was ever the favourite of ladies, exceedingly liberal, and a mighty car-warrior. Burnt by the weapons of Partha, he attained to the highest end. He, relying upon whom thy son had provoked hostilities, thus went to heaven, taking away with him the hope of victory, the happiness, and the armour of the Kauravas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महात्मन सर्वैश्वर्यवू ब्राह्मणरिगॆ मीसलागिद्दितु. तन्न जीववू सेरि ब्राह्मणरिगॆ कॊडबारदॆंब याव वस्तुवू अवनल्लिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य ब्राह्मणसात् सर्वं वित्तमासीन्महात्मनः।  
@@ -1190,6 +1319,11 @@ All the wealth of that high-souled person had been dedicated to the Brahmanas. T
 When Karna fell, the rivers stood still.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नररिगॆ सदा प्रियनागिद्द, दानि, प्रियवादुदन्नु नीडुव कर्णनु निन्न पुत्रर जय, आशॆ, रक्षणॆ मत्तु नॆरळन्नू जॊतॆयल्लिये तॆगॆदुकॊंडु दिवंगतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमाश्रित्याकरोद् वैरं पुत्रस्ते स गतो दिवम्।  
@@ -1211,6 +1345,11 @@ When Karna fell, the rivers stood still.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! कर्णनु हतनागलु नदिगळु हरियुवुदन्नु निल्लिसिबिट्टवु, सूर्यनु कुंदि अस्तनादनु. सूर्यवर्णद यमन पुत्र ग्रहवु अड्डवागि उदयिसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1245,6 +1384,11 @@ When Karna fell, the rivers stood still.
 <details><summary>Ganguli</summary>
 
 The Sun set with a pale hue. The planet Mercury, the son of Soma, assuming the hue of fire or the Sun, appeared to course through the firmament in a slanting direction. The firmament seemed to be rent in twain; the earth uttered loud roars; violent and awful winds began to blow. All the points of the horizon, covered with smoke, seemed to be ablaze. The great oceans were agitated and uttered awful sounds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आकाशवु सीळिदंतायितु. भूमियु चीत्कारमाडितु. क्रूर भिरुगाळियु बीसतॊडगितु. दिक्कुगळु तुंबाहॊगॆयॊंदिगॆ प्रज्वलिसतॊडगिदवु. समुद्रगळु गर्जिसुत्ता अल्लोलकल्लोलवादवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1282,6 +1426,11 @@ The Sun set with a pale hue. The planet Mercury, the son of Soma, assuming the h
 The mountains with their forests began to tremble, and all creatures, O sire, felt pain. The planet Jupiter, afflicting the constellation Rohini assumed the hue of the moon or the sun. Upon the fall of Karna, the subsidiary points also of the compass became ablaze.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मारिष! कानन शिखरगळॊंदिगॆ पर्वतगळु नडुगिदवु. भूतगणगळु अत्यंत व्यथॆगॊंडवु. बृहस्पतियु रोहिणियन्नु आवरिसि चंद्र-सूर्यरिगॆ समाननागि प्रकाशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सकाननाश्चाद्रिचयाश्चकम्पिरे  
@@ -1309,6 +1458,11 @@ The mountains with their forests began to tremble, and all creatures, O sire, fe
 <details><summary>Ganguli</summary>
 
 The sky became enveloped in darkness. The earth trembled. Meteors of blazing splendour fell.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हतनागलु दिक्कुगळु बॆळगिदवु. आकाशवु कत्तलॆयिंद आवृतवायितु. भूमियु कंपिसितु. ज्वलनदिंद प्रकाशिसुत्ता उल्कॆगळु बिद्दवु. निशाचररू अत्यंत हर्षितरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1342,6 +1496,11 @@ Rakshasas and other wanderers of the night became filled with joy.
 When Arjuna, with that razor-faced shaft, struck off Karna's head adorned with a face beautiful as the moon, then, O king, loud cries of "Oh!" and "Alas!" were heard of creatures in heaven, in the welkin, and on the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चंद्रनंतॆ प्रकाशिसुव मुखवुळ्ळ अर्जुननु क्षुरदिंद कर्णन शिरवन्नु उरुळिसिदाग अंतरिक्ष मत्तु स्वर्गगळल्लि जनर हाहाकारवुंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शशिप्रकाशाननमर्जुनो यदा  
@@ -1369,6 +1528,11 @@ When Arjuna, with that razor-faced shaft, struck off Karna's head adorned with a
 <details><summary>Ganguli</summary>
 
 Having in battle slain his foe Karna who was worshipped by the gods, the gandharvas, and human beings, Pritha's son Arjuna looked resplendent in his energy like the deity of a 1,000 eyes after the slaughter of Vritra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रु कर्णनन्नु युद्धदल्लि संहरिसिद पार्थ अर्जुननु देव-गंधर्व-मनुष्यरिंद पूजिसल्पट्टु वृत्रनन्नु संहरिसिद सहस्रलोचननंतॆ परम तेजस्सिनिंद राराजिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1412,6 +1576,11 @@ Having in battle slain his foe Karna who was worshipped by the gods, the gandhar
 <details><summary>Ganguli</summary>
 
 Then riding on that car of theirs whose rattle resembled the roar of the clouds and whose splendour was like that of the meridian sun of the autumnal sky, which was adorned with banners and equipped with a standard incessantly producing an awful noise, whose effulgence resembled that of the snow or the Moon or the conch or the crystal, and whose steeds were like those of Indra himself, those two foremost of men, viz., the son of Pandu and the crusher of Keshi, whose energy resembled that of the great Indra, and who were adorned with gold and pearls and gems and diamonds and corals, and who were like fire or the sun in splendour, fearlessly careered over the field of battle with great speed, like Vishnu and Vasava mounted on the same chariot.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग मोडगळ वृंदगळंतॆ शब्धमाडुत्तिद्द, शरत्कालद मध्याह्नद सूर्यनंतॆ बॆळगुत्तिद्द, भयंकरवागि शब्धमाडुत्तिद्द पताकॆ-ध्वजवुळ्ळ, हिम-चंद्र-शंख मत्तु स्पटिकशिलॆगळंतॆ कांतियुक्तवागिद्द, सुवर्ण-मुक्त-मणि-वज्र-विद्रुमगळिंद अलंकृतवागिद्द, हंसगळ वेगवुळ्ळ रथदल्लि कुळितु अग्नि-दिवाकररंतॆ बॆळगुत्तिद्द नरोत्तमराद पांडव-केशिमर्दनरु रणरंगदल्लि भयविल्लदे ऒंदे रथदल्लि कुळितिरुव विष्णु-वासवरंतॆ विराजिसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1467,6 +1636,13 @@ Then riding on that car of theirs whose rattle resembled the roar of the clouds 
 Forcibly divesting the enemy of his splendour by means of the twang of gandiva and the slaps of their palms, and slaying the Kurus with showers of shafts, the Ape-bannered Arjuna, the Garuda-bannered Krishna, both of whom were possessed of immeasurable prowess, those two foremost of men, filled with joy, took up with their hands their loud-sounding conchs adorned with gold and white as snow, and placing them against their lips, blew simultaneously with those beautiful mouths of theirs, piercing the hearts of their foes with the sound.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग धनुस्सु-शिंजनि मत्तु चप्पाळॆय शब्धगळॊंदिगॆ बलवत्तागि शत्रुगळन्नु हतप्रभरन्नागिसि शरौघगळिंद कुरुगळन्नु आच्छादिसि कपिध्वज मत्तु गरुडध्वजरिब्बरू शत्रुगळ मनस्सुगळन्नु भेदिसुव सुघोषवुळ्ळ शंखगळन्नु जोरागि ऊदिदरु.
+
+सुवर्णबलॆगळिंद अच्छादितवागिद्द, महाध्वनियन्नुंटुमाडुव, हिमदंतॆ बिळुपागिद्द तम्म श्रेष्ठ शंखगळन्नु कैगॆत्तिकॊंडु आ इब्बरु नरश्रेष्ठरू श्रेष्ठ मुखगळिंद चुंबिसि एककालदल्लि ऊदिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो धनुर्ज्यातलबाणनिःस्वनैः  
@@ -1498,6 +1674,11 @@ Forcibly divesting the enemy of his splendour by means of the twang of gandiva a
 <details><summary>Ganguli</summary>
 
 The blare of pancajanya and that of devadatta filled the earth, the sky, and heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांचजन्य मत्तु देवदत्तगळ निर्घोषवु पृथ्वि, अंतरिक्ष मत्तु ऎल्ल दिक्कुळल्लियू प्रतिध्वनियन्नुंटुमाडितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1552,6 +1733,11 @@ At the sound of the heroic Madhava's conch as also at that of Arjuna's, all the 
 Those foremost of men, causing the forests, the mountains, the rivers and the points of the compass to resound with the blare of their conchs, and filling the army of thy son with fright, gladdened Yudhishthira therewith.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ ऎरडु शंखगळ शब्धदिंद वन, शैल, नदि, दिक्कुगळु निनादिसिदवु. निन्न पुत्रन सेनॆयु भयगॊंडितु मत्तु आ वीररिब्बरू युधिष्ठिरनिगॆ आनंदवन्नित्तरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ शङ्खशब्देन निनादयन्तौ  
@@ -1579,6 +1765,11 @@ Those foremost of men, causing the forests, the mountains, the rivers and the po
 <details><summary>Ganguli</summary>
 
 As soon as the Kauravas heard the blare of those conchs that were thus being blown, all of them left the field with great speed, deserting the ruler of the Madras and the chief of the Bharatas, O Bharata, viz., Duryodhana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! ऊदुत्तिरुव शंखध्वनिगळन्नु केळुत्तले कुरुसैनिकरु वेगदिंद मद्राधिपतियन्नू भारतर ऒडॆय दुर्योधननन्नू अल्लिये बिट्टु पलायनगैदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1610,6 +1801,11 @@ As soon as the Kauravas heard the blare of those conchs that were thus being blo
 Then diverse creatures, uniting together, congratulated Dhananjaya, that hero shining resplendent on the field of battle, as also Janardana, those two foremost of men who then looked like a couple of risen suns.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग भूतगणगळु ऒट्टागि इब्बरु सूर्यरंतॆ रणरंगवन्नु शोभिसुत्तिद्द धनंजय मत्तु जनार्दनरन्नु अनुमोदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाहवे तं बहु रोचमानं  
@@ -1637,6 +1833,11 @@ Then diverse creatures, uniting together, congratulated Dhananjaya, that hero sh
 <details><summary>Ganguli</summary>
 
 Pierced with Karna's arrows, those two chastisers of foes, Acyuta and Arjuna, looked resplendent like the bright and many-rayed moon and the sun risen after dispelling a gloom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+समरदल्लि कर्णन शरगळिंद व्याप्तरागिद्द अच्युत-अर्जुनरु कत्तलॆयन्नु कॊंदु उदिसिद अमल किरणगळन्ने मालॆगळन्नागिसिकॊंड सूर्य-चंद्ररंतॆ प्रकाशिसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1674,6 +1875,11 @@ Pierced with Karna's arrows, those two chastisers of foes, Acyuta and Arjuna, lo
 Casting off those arrows, those two mighty warriors, both endued with unrivalled prowess, surrounded by well-wishers and friends, happily entered their own encampment, like the lords Vasava and Vishnu duly invoked by sacrificial priests.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अप्रतिम विक्रमिगळाद वासव-अच्युतरिब्बरू आ बाणगणगळन्नु हॊरतॆगॆदु, सुहृदयरिंद परिवृतरागि, यज्ञक्कॆ आह्वानितराद विष्णु-वासवरंतॆ सुखवागि तम्म शिबिरवन्नु प्रवेशिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विहाय तान् बाणगणानथागतौ  
@@ -1707,6 +1913,11 @@ Casting off those arrows, those two mighty warriors, both endued with unrivalled
 <details><summary>Ganguli</summary>
 
 Upon the slaughter of Karna in that dreadful battle, the gods, gandharvas, human beings, caranas, great rishis, yakshas, and great nagas, worshipped Krishna and Arjuna with great respect and wished them victory (in all things). Having received all their friends then, each according to his age, and applauded by those friends in return for their incomparable feats, the two heroes rejoiced with their friends, like the chief of the celestials and Vishnu after the overthrow of Vali.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महारणदल्लि कर्णनन्नु संहरिसिद अवरिब्बरन्नू देव-गंधर्व-मनुष्य-चारण-महर्षि-यक्ष-महोरगरॆल्लरू जयकारगळिंद संपूजिसिदरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1744,6 +1955,11 @@ Upon the slaughter of Karna in that dreadful battle, the gods, gandharvas, human
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जैसे बलासुरका दमन करके देवराज इन्द्र और भगवान् विष्णु अपने सुहृदोंके साथ आनन्दित हुए थे, उसी प्रकार श्रीकृष्ण और अर्जुन कर्णका वध करके यथायोग्य पूजित तथा अपने उपार्जित गुणसमूहोंद्वारा भूरि-भूरि प्रशंसित हो हितैषी-सम्बन्धियोंसहित बड़े हर्षका अनुभव करने लगे॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि कर्णपर्वदल्लि रणभूमिवर्णन ऎन्नुव अरवत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

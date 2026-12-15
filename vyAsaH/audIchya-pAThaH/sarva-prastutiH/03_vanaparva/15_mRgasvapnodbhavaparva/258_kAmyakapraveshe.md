@@ -15,6 +15,11 @@ title_full = "258 पाण्डवोंका काम्यकवनमे�
 
 पाण्डवोंका काम्यकवनमें गमन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्वैतवनदल्लि रात्रि युधिष्ठिरनु मलगिकॊंडिरलु स्वप्नदल्लि रोदिसुत्तिरुव जिंकॆगळु काणिसिकॊंडु “निन्न वासस्थानवन्नु बदलायिसु. इल्लवादरॆ नावू कूड इल्लि इल्लवागुत्तेवॆ” ऎंदु हेळिदुदु (1-7). युधिष्ठिरनु जिंकॆगळन्नु मन्निसि काम्यकवनक्कॆ होदुदु (8-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +38,11 @@ title_full = "258 पाण्डवोंका काम्यकवनमे�
 <details><summary>Ganguli</summary>
 
 Janamejaya said, 'After having delivered Duryodhana, what did the mighty sons of Pandu do in that forest? It behoveth thee to tell me this.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “दुर्योधननन्नु बिडिसिद नंतर महाबलि पांडुपुत्ररु वनदल्लि एनुमाडिदरु? अदन्नु ननगॆ हेळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _जनमेजयने पूछा—_ दुर्योधनको गन
 Vaisampayana said, "Once on a time, as Yudhishthira lay down at night in the Dwaita woods, some deer, with accents choked in tears, presented themselves before him in his dreams. To them standing with joined hands, their bodies trembling all over that foremost of monarchs said, 'Tell me what ye wish to say. Who are ye?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “द्वैतवनदल्लि रात्रि कौंतेयनु मलगिकॊंडिरलु स्वप्नदल्लि युधिष्ठिरनिगॆ कण्णीरिनिंद कट्टिद कंठगळ जिंकॆगळु काणिसिकॊंडवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शयानं कौन्तेयं रात्रौ द्वैतवने मृगाः।  
@@ -102,6 +117,11 @@ _वैशम्पायनजीने कहा—_ तदनन्तर ए
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अंजलीबद्धरागि नडुगुत्ता निंतिद्द अवुगळन्नुद्देशिसि राजेंद्रनु हेळिदनु: “नीवु एनु हेळबेकॆंदिरुविरो हेळि. नीवु यारु मत्तु निम्म बयकॆयेनु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानब्रवीत् स राजेन्द्रो वेपमानान् कृताञ्जलीन्।  
@@ -127,6 +147,11 @@ _वैशम्पायनजीने कहा—_ तदनन्तर ए
 And what do ye desire?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यशस्वि कौंतेय पांडवनु हीगॆ केळलु हतशेषराद जिंकॆगळु युधिष्ठिरनिगॆ उत्तरिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ताः पाण्डवेन कौन्तेयेन यशस्विना।  
@@ -150,6 +175,11 @@ And what do ye desire?'
 <details><summary>Ganguli</summary>
 
 Thus accosted by Kunti's son--the illustrious Pandava, those deer, the remnant of those that had been slaughtered, replied unto him, saying, 'We are, O Bharata, those deer that are still alive after them that had been slaughtered. We shall be exterminated totally. Therefore, do thou change thy residence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भारत! नावु द्वैतवनदल्लि सायदे उळिदिरुव जिंकॆगळु. महाराज! निन्न वासस्थानवन्नु बदलायिसु. इल्लवादरॆ नावू कूड इल्लि इल्लवागुत्तेवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -182,6 +212,11 @@ Thus accosted by Kunti's son--the illustrious Pandava, those deer, the remnant o
 O mighty king, all thy brothers are heroes, conversant with weapons; they have thinned the ranks of the rangers of the forest. We few--the remnants,--O mighty-minded one, remain like seed. By thy favour, O king of kings, let us increase.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न तम्मंदिरॆल्लरू शूररु मत्तु अस्त्रकोविदरु. नीनु वनदल्लि वासिसुवर कुलगळन्नु कॆलवे संख्यॆगळल्लि उळिसिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवतो भ्रातरः शूराः सर्व एवास्त्रकोविदाः।  
@@ -207,6 +242,11 @@ O mighty king, all thy brothers are heroes, conversant with weapons; they have t
 Seeing these deer, which remained like seed after the rest had been destroyed trembling and afflicted with fear, Yudhishthira the just was greatly affected with grief. And the king, intent on the welfare of all creatures, said unto them, 'So be it. I shall act as ye have said.' Awaking after such a vision, that excellent king, moved by pity towards the deer, thus spake unto his brothers assembled there, 'Those deer that are alive after them that have been slaughtered, accosted me at night, after I had awakened, saying, 'We remain like the cues of our lines.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! राजेंद्र! महामते! बीजभूतरागि नावे कॆलवरु उळिदुकॊंडिद्देवॆ. निन्न प्रसाददिंद नावु संख्यॆयल्लि बॆळॆयुवंथवरागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बीजभूता वयं केचिदवशिष्टा महामते।  
@@ -227,6 +267,11 @@ Seeing these deer, which remained like seed after the rest had been destroyed tr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बीजमात्रगळागि उळिदुकॊंडिरुव आ कंपिसि वित्रस्तरागिरुव जिंकॆगळन्नु कंडु धर्मराज युधिष्ठिरनु दुःखार्तनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान्‌ वेपमानान् वित्रस्तान् बीजमात्रावशेषितान्।  
@@ -246,6 +291,11 @@ Seeing these deer, which remained like seed after the rest had been destroyed tr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतहितरतनाद आ राजनु “हागॆये आगलि. नीवु हेळिदंतॆ माडुत्तेनॆ” ऎंदु अवरिगॆ हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +322,13 @@ Seeing these deer, which remained like seed after the rest had been destroyed tr
 <details><summary>Ganguli</summary>
 
 Blest be thou! Do thou have compassion on us.' And they have spoken truly. We ought to feel pity for the dwellers of the forest. We have been feeding on them for a year together and eight months.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रात्रियु कळॆयलु ऎच्चॆत्त राजसत्तमनु दयापन्ननागि तन्न तम्मंदिरिगॆ जिंकॆगळ कुरितु हेळिदनु.
+
+“सायदे उळिदिरुव जिंकॆगळु रात्रि स्वप्नदल्लि बंदु हेळिदवु: “नावु कडिमॆयागिद्देवॆ. निनगॆ मंगळवागलि. दयॆयन्नु तोरिसु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -306,6 +363,11 @@ Blest be thou! Do thou have compassion on us.' And they have spoken truly. We ou
 Let us, therefore, again (repair) to the romantic Kamyakas, that best of forests abounding in wild animals, situated at the head of the desert, near lake Trinavindu. And there let us pleasantly pass the rest of our time.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवुगळु सत्यवन्ने आडुत्तिवॆ. नावु वनौकसरिगॆ दयॆयन्नु तोरिसबेकु. अवुगळन्नु अवलंबिसिद्दु ईग ऒंदु वर्ष ऎंटु तिंगळायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते सत्यमाहुः कर्तव्या दयास्माभिर्वनौकसाम्।  
@@ -338,6 +400,11 @@ Let us, therefore, again (repair) to the romantic Kamyakas, that best of forests
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तम रम्य काम्यक काननदल्लि मरुभूमिय तलॆयल्लि तृणबिंदु सरोवरद बळि बहळष्टु जिंकॆगळिवॆ. अल्लिये उळिदुकॊंडु उळिद समयवन्नु विहरिसि संतोषदिंद कळॆयोण.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनर्बहुमृगं रम्यं काम्यकं काननोत्तमम्।  
@@ -369,6 +436,11 @@ Let us, therefore, again (repair) to the romantic Kamyakas, that best of forests
 <details><summary>Ganguli</summary>
 
 Then, O king, the Pandavas versed in morality, swiftly departed (thence), accompanied by the Brahmanas and all those that lived with them, and followed by Indrasena and other retainers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नंतर शीघ्रदल्लिये आ धर्मकोविद पांडवरु तम्मॊंदिगॆ वासिसुत्तिद्द इंद्रसेनादि सेवकरु मत्तु हिंबालिसि बंद ब्राह्मणरॊंदिगॆ हॊरटरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -405,6 +477,11 @@ Then, O king, the Pandavas versed in morality, swiftly departed (thence), accomp
 And proceeding along the roads walked (by travellers), furnished with excellent corn and clear water, they at length beheld the sacred asylum of Kamyaka endued with ascetic merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तम आहार मत्तु शुचियाद नीरिरुव सरि दारियल्लि प्रयाणिसि तापसरिंद कूडिद्द पुण्य काम्यक आश्रमवन्नु कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते यात्वानुसृतैर्मार्गैः स्वन्नैः शुचिजलान्वितैः।  
@@ -436,6 +513,11 @@ And proceeding along the roads walked (by travellers), furnished with excellent 
 And as pious men enter the celestial regions, those foremost of the Bharata race, the Kauravas, surrounded by those bulls among Brahmanas entered that forest."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! विप्रर्षिगळिंद सुत्तुवरॆयल्पट्ट आ कौरवरु सुकृतरु स्वर्गवन्नु हेगो हागॆ आ वनवन्नु प्रवेशिसिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विविशुस्ते स्म कौरव्या वृता विप्रर्षभैस्तदा।  
@@ -445,6 +527,13 @@ And as pious men enter the celestial regions, those foremost of the Bharata race
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जैसे पुण्यात्मा पुरुष स्वर्गमें जाते हैं, उसी प्रकार उन भरतश्रेष्ठ पाण्डवोंने श्रेष्ठ ब्राह्मणोंके साथ काम्यक वनमें प्रवेश किया॥१७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि मृगस्वप्नभय पर्वदल्लि काम्यकप्रवेशदल्लि इन्नूरानल्वत्नाल्कनॆय अध्यायवु.  
+इदु महाभारतद आरण्यक पर्वदल्लि मृगस्वप्नभय पर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-2/18, उपपर्वगळु-40/100, अध्यायगळु-541/1995, श्लोकगळु-18047/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

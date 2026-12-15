@@ -14,6 +14,11 @@ title_full = "308 कर्णका जन्म, कुन्तीका उ�
 
 कर्णका जन्म, कुन्तीका उसे पिटारीमें रखकर जलमें बहा देना और विलाप करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुंतियल्लि कर्णन जनन (1-5). हुट्टिद कूडले अवनन्नु पॆट्टिगॆयल्लिरिसि, बहु विधवागि विलपिसुत्ता अश्वनदियल्लि बिट्टिदुदु (6-22). आ पॆट्टिगॆयु चर्मण्वति, यमुनॆयर मूलक गंगॆयन्नु सेरि चंपापुरिगॆ बंदुदु (23-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "308 कर्णका जन्म, कुन्तीका उ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अंबरदल्लि तारापतियु हेगो हागॆ पृथाळल्लि गर्भवु बॆळॆयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -66,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Vaisampayana said, "It was, O lord of earth, on the first day of the lighted fortnight during the tenth month of the year that Pritha conceived a son like the lord himself of the stars in the firmament. And that damsel of excellent hips from fear of her friends, concealed her conception, so that no one knew her condition. And as the damsel lived entirely in the apartments assigned to the maidens and carefully concealed her condition, no one except her nurse knew the truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बांधवरिगॆ हॆदरि आ बालकियु तन्न गर्भवन्नु मुच्चिट्टुकॊंडळु. आ सुश्रोणियु गर्भवन्नु धरिसिद्दाग यारिगू अदु तिळियलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा बान्धवभयाद् बाला गर्भं तं विनिगूहती।  
@@ -85,6 +100,11 @@ Vaisampayana said, "It was, O lord of earth, on the first day of the lighted for
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्नन्नु रक्षिसिकॊळ्ळुवुदरल्लि निपुणॆयाद ई बालकिय कुरितु अवळ दात्रेयिकॆय हॊरतु कन्यापुरदल्लिद्द बेरॆ याव नारियू तिळिदिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -117,6 +137,11 @@ Vaisampayana said, "It was, O lord of earth, on the first day of the lighted for
 And in due time that beauteous maiden, by the grace of deity, brought forth a son resembling a very god. And even like his father, the child was equipped in a coat of mail, and decked with brilliant ear-rings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर कालबंदाग आ वरवर्णिनि कन्यॆयु देवन प्रसाददिंद अमरप्रभॆय मगुविगॆ जन्मवित्तळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कालेन सा गर्भं सुषुवे वरवर्णिनी।  
@@ -140,6 +165,11 @@ And in due time that beauteous maiden, by the grace of deity, brought forth a so
 <details><summary>Ganguli</summary>
 
 And he was possessed of leonine eyes and shoulders like those of a bull. And no sooner was the beauteous girl delivered of a child, then she consulted with her nurse and placed the infant in a commodious and smooth box made of wicker work and spread over with soft sheets and furnished with a costly pillow. And its surface was laid over with wax, and it was encased in a rich cover.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆयंतॆ अवनू कूड कवचवन्नु कट्टि, चिन्नदिंद हॊळॆयुत्तिरुव कुंडलगळन्नु धरिसि, हरिय कण्णुगळुळ्ळवनागि, वृषभस्कंधनागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -172,6 +202,13 @@ And he was possessed of leonine eyes and shoulders like those of a bull. And no 
 <details><summary>Ganguli</summary>
 
 And with tears in her eyes, she carried the infant to the river Aswa, and consigned the basket to its waters.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हुट्टिद तक्षणवे आ धात्रिय सलहॆयंतॆ भामिनियु आ मगुवन्नु ऎल्लकडॆयिंदलू चॆन्नागि सुरक्षितवागिद्द पॆट्टिगॆयल्लि इट्टळु.
+
+जेनिन अंटन्नु हच्चि मुच्चिद्द, सुखवाद मॆत्तनॆय हासिन मेलॆ अळुत्ता मगुवन्निट्टु अश्वनदियल्लि बिट्टळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -208,6 +245,11 @@ And with tears in her eyes, she carried the infant to the river Aswa, and consig
 And although she knew it to be improper for an unmarried girl to bear offspring, yet from parental affection, O foremost of kings, she wept piteously.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! कन्यॆयु गर्भवन्नु धरिसुवुदु तप्पॆंदु तिळिदिद्दरू अवळु पुत्रस्नेहदिंद करुण रोदनवन्नु माडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानती चाप्यकर्तव्यं कन्याया गर्भधारणम्।  
@@ -231,6 +273,11 @@ And although she knew it to be improper for an unmarried girl to bear offspring,
 <details><summary>Ganguli</summary>
 
 Do thou listen to the words Kunti weepingly uttered, while consigning the box to the waters of the river Aswa, 'O child, may good betide thee at the hands of all that inhabit the land, the water, the sky, and the celestial regions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ पॆट्टिगॆयन्नु अश्वनदिय नीरिनल्लि बिडुवाग अळुत्तिरुव कुंतियु एनु हेळिदळॆन्नुवुदन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -259,6 +306,11 @@ Do thou listen to the words Kunti weepingly uttered, while consigning the box to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“पुत्रक! नीनु अंतरिक्षद, भूमिय, मत्तु दिविय भूतगळिंद हागॆये नीरिनल्लि जलिसुवुवरिंद रक्षितनागिरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वस्ति ते चान्तरिक्षेभ्यः पार्थिवेभ्यश्च पुत्रक।  
@@ -282,6 +334,11 @@ Do thou listen to the words Kunti weepingly uttered, while consigning the box to
 <details><summary>Ganguli</summary>
 
 May all thy paths be auspicious! May no one obstruct thy way!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न मार्गवु मंगळकरवागिरलि. अड्डियागदिरलि. मत्तु पुत्र! निन्नन्नु ऎदुरिसुववरु द्रोहचेतसरागदिरलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -309,6 +366,11 @@ May all thy paths be auspicious! May no one obstruct thy way!
 And, O son, may all that come across thee have their hearts divested of hostility towards thee: And may that lord of waters, Varuna. protect thee in water! And may the deity that rangeth the skies completely protect thee in the sky.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज सलिललेश्वर वरुणनु नीरिनल्लि निन्नन्नु रक्षिसलि. अंतरिक्षदल्लि अंतरिक्षदल्लिरुव वायुवु सदा रक्षिसलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पातु त्वां वरुणो राजा सलिले सलिलेश्वरः।  
@@ -332,6 +394,11 @@ And, O son, may all that come across thee have their hearts divested of hostilit
 <details><summary>Ganguli</summary>
 
 And may, O son, that best of those that impart heat, viz., Surya, thy father, and from whom I have obtained thee as ordained by Destiny, protect thee everywhere!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्र! देवविधियल्लि यारिंद निन्नन्नु पडॆदिद्देनो आ तपस्विगळल्लि श्रेष्ठ निन्न पित तपननु ऎल्लॆडॆयल्लियू निन्नन्नु रक्षिसलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -361,6 +428,11 @@ And may, O son, that best of those that impart heat, viz., Surya, thy father, an
 And may the Adityas and the Vasus, the Rudras and the Sadhyas, the Viswadevas and the Maruts, and the cardinal points with the great Indra and the regents presiding over them, and, indeed, all the celestials, protect thee in every place! Even in foreign lands I shall be able to recognise thee by this mail of thine!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदित्यरु, वसुगळु, रुद्ररु, साध्यरु, विश्वेदेवरु, मरुतरु, इंद्रनॊंदिगॆ दिक्कुगळू, दिक्कुगळ ईश्वररू मत्तु ऎल्ल सुररू निन्न सम मत्तु विषमगळल्लि रक्षिसलि. निन्न कवचगळ सूचनॆयिंद निन्नन्नु नानु विदेशदल्लियू गुरुतिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदित्या वसवो रुद्राः साध्या विश्वे च देवताः।  
@@ -382,6 +454,11 @@ And may the Adityas and the Vasus, the Rudras and the Sadhyas, the Viswadevas an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्र! निन्न तंदॆ देव भानु विभावसुवे धन्य! एकॆंदरॆ अवनु नीनु नदियल्लि होगुत्तिरुवुदन्नु तन्न दिव्यदृष्ठियिंद काणबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -413,6 +490,11 @@ And may the Adityas and the Vasus, the Rudras and the Sadhyas, the Viswadevas an
 Surely, thy sire, O son, the divine Surya possessed of the wealth of splendour, is blessed, for he will with his celestial sight behold thee going down the current!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवज! निन्नन्नु पुत्रनॆंदु कल्पिसिकॊळ्ळुव आ तायियु धन्यॆ. एकॆंदरॆ अवळ मॊलॆयिंद पुत्र! नीनु बायारिकॆयिंद हालन्नु कुडियुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धन्या सा प्रमदा या त्वां पुत्रत्वे कल्पयिष्यति।  
@@ -434,6 +516,11 @@ Surely, thy sire, O son, the divine Surya possessed of the wealth of splendour, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्र! आदित्यवर्चसनाद, दिव्य कवचगळन्नु धरिसिद, दिव्यकुंडलगळिंद भूषितनाद, पद्मद ऎसळुगळंतॆ विशाल आयत कण्णुगळन्नु पडॆद, ताम्रदंतॆ प्रज्वलिसुव अंगैवुळ्ळ, सुंदर हणॆय, सुंदर कूदलिन निन्नन्नु नोडि अवळु एनु स्वप्नवन्नु कल्पिसिकॊंडाळु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -462,6 +549,11 @@ Surely, thy sire, O son, the divine Surya possessed of the wealth of splendour, 
 Blessed also is that lady who will, O thou that are begotten by a god, take thee for her son, and who will give thee suck when thou art thirsty!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र! नॆलद मेलॆ अंबॆगालिक्कुत्ता, अव्यक्तवाद सिहिमातुगळन्नाडुत्ता, धूळिनिंद तुंबिद निन्नन्नु नोडुववरे धन्यरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धन्या द्रक्ष्यन्ति पुत्र त्वां भूमौ संसर्पमाणकम्।  
@@ -487,6 +579,11 @@ Blessed also is that lady who will, O thou that are begotten by a god, take thee
 And what a lucky dream hath been dreamt by her that will adopt thee for her son, thee that is endued with solar splendour, and furnished with celestial mail, and adorned with celestial ear-rings, thee that hast expansive eyes resembling lotuses, a complexion bright as burnished copper or lotus leaves, a fair forehead, and hair ending in beautiful curls!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र! हिमवत् वनदल्लि हुट्टिद सिंह केसरियंतॆ यौवनद हॊस्तिलल्लिरुव निन्नन्नु पुनः नोडुववरे धन्यरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धन्या द्रक्ष्यन्ति पुत्र त्वां पुनर्यौवनगोचरम्।  
@@ -506,6 +603,11 @@ And what a lucky dream hath been dreamt by her that will adopt thee for her son,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ईरीति बहुविधदल्लि विलपिसुत्ता करुणि पृथॆयु पॆट्टिगॆयन्नु अश्वनदिय नीरिनल्लि तेलिसि बिट्टळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -538,6 +640,11 @@ And what a lucky dream hath been dreamt by her that will adopt thee for her son,
 O son, she that will behold thee crawl on the ground, begrimed with dust, and sweetly uttering inarticulate words, is surely blessed!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! पुत्रशोकार्तळागि मगनन्नु नोडुव लालसॆयिंद आ कमलेक्षणॆ पृथॆयु धात्रियॊडनॆ कण्णीरिट्टळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुदती पुत्रशोकार्ता निशीथे कमलेक्षणा।  
@@ -557,6 +664,11 @@ O son, she that will behold thee crawl on the ground, begrimed with dust, and sw
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पॆट्टिगॆयन्नु विसर्जिसि शोकातुरदिंद मत्तु तंदॆयन्नु ऎब्बिसुव भयदिंद पुनः राजभवनवन्नु प्रवेशिसिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -585,6 +697,11 @@ And she also, O son, that will behold thee arrive at thy youthful prime like man
 "O king, having thus bewailed long and piteously, Pritha laid the basket on the waters of the river Aswa. And the lotus-eyed damsel, afflicted with grief on account of her son and weeping bitterly, with her nurse cast the basket at dead of night, and though desirous of beholding her son often and again, returned, O monarch, to the palate, fearing lest her father should come to know of what had happened. Meanwhile, the basket floated from the river Aswa to the river Charmanwati, and from the Charmanwati it passed to the Yamuna, and so on to the Ganga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अश्वनदियिंद आ मंजूषवु चर्मण्वती नदिगॆ बंदितु. चर्मण्वतियिंद यमुनॆगॆ मत्तु अल्लिंद गंगॆगॆ होयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मञ्जूषा त्वश्वनद्याः सा ययौ चर्मण्वतीं नदीम्।  
@@ -608,6 +725,13 @@ And she also, O son, that will behold thee arrive at thy youthful prime like man
 <details><summary>Ganguli</summary>
 
 And carried by the waves of the Ganga, the child contained in the basket came to the city of Champa ruled by a person of the Suta tribe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंगॆयल्लि अदु सूतर राष्ट्र चंपापुरिगॆ बंदितु. तरंगगळिंद ऎळॆयल्पट्ट आ मंजूषदल्लिद्द मगुवु अमृतदिंद मेलॆद्द दिव्य कवचवन्नू कुंडलगळन्नू धरिसित्तु. आ मगुवु विधिनिर्मित दैववन्नू धरिसित्तु.[^bmr_03_292_292_1]"
+
+[^bmr_03_292_292_1]: कुंतिय मातुगळल्लिये कर्णजन्म कथनवु आश्रमवासिक पर्वद अध्याय 38रल्लि बरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -644,6 +768,11 @@ Indeed, the excellent coat of mail and those ear-rings made of Amrita that were 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उसके शरीरका दिव्य कवच और कानोंके कुण्डल—ये अमृतसे प्रकट हुए थे। वे ही विधाताद्वारा रचित उस देवकुमारको जीवित रख रहे थे॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि कुंडलाहरण पर्वदल्लि कर्णपरित्यागदल्लि इन्नूरातॊंभत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

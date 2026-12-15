@@ -14,6 +14,11 @@ title_full = "199 जापकको सावित्रीका वरदा
 
 जापकको सावित्रीका वरदान, उसके पास धर्म, यम और काल आदिका आगमन, राजा इक्ष्वाकु और जापक ब्राह्मणका संवाद, सत्यकी महिमा तथा जापककी परम गतिका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जापकनिगॆ सावित्रिय वरदान (1-17); जापकन बळि धर्म, यम मत्तु कालर आगमन (18-33), इक्ष्वाकुराज मत्तु जापकब्राह्मणर संवाद (34-116), जापकनिगॆ लभिसुव परम गतिय वर्णनॆ (117-127).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,13 @@ title_full = "199 जापकको सावित्रीका वरदा
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Thou hadst referred to the dispute between Time, Mrityu, Yama, Ikshvaku, and a Brahmana. It behoveth thee to narrate the story in full.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “सत्तम! हिंदॆ नीनु काल, मृत्यु, यम मत्तु ब्राह्मणर नडुवॆ नडॆद विवादद कुरितु हेळिदॆयल्ला अदर कुरितु हेळबेकु.” [^bmr_12_192_192_1]
+
+[^bmr_12_192_192_1]: इक्ष्वाकोर्ब्राह्मणस्य च।   (गीता प्रॆस्/भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +81,11 @@ _युधिष्ठिरने पूछा—_ पितामह! आप�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'In connection with this subject that I am discoursing upon, is cited the old history of what transpired between Surya's son Ikshvaku and a certain Brahmana, and Time and Mrityu. Listen to me as to what occurred, and what was the conversation that took place between them, and the place where it happened. There was a certain Brahmana of great fame and pious behaviour. He was a Reciter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ई विषयदल्लि इक्ष्वाकु, सूर्यपुत्र यम, ब्राह्मण मत्तु मृत्युविन नडुवॆ नडॆद ई पुरातन इतिहासवन्नु विद्वांसरु उदाहरिसुत्तारॆ. अवर संवादवु हेगॆ मत्तु ऎल्लि नडॆयितु ऎन्नुवुदन्नु हेळुत्तेनॆ. केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +131,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस�
 Possessed of great wisdom, he was conversant with the six Angas (of the Vedas). He was of the Kusika race and son of Pippalada. He acquired (by his austerities) spiritual insight into the Angas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिमवत्पर्वतद तप्पलु प्रदेशदल्लि महायशस्वियाद धर्मवृत्तनाद ओर्व जापक ब्राह्मणनिद्दनु. कौशिक वंशद पिप्पलादन मगनाद आ महाप्राज्ञनु षडंडयुक्त वेदगळन्नु अरितिद्दनु. वेदद आरू अंगगळ विज्ञानवू अवनिगॆ प्रत्यक्षवागिद्दवु. हागॆ अवनु वेदनिष्णातनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणो जापकः कश्चिद् धर्मवृत्तो महायशाः।  
@@ -143,6 +165,11 @@ Possessed of great wisdom, he was conversant with the six Angas (of the Vedas). 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु संहितॆयन्नु जपिसुत्ता इंद्रियसंयमदिंद ब्राह्मणोचित तपस्सन्नु तपिसिदनु. नियमपूर्वकवागि अवनु जप-तपगळन्नु माडुत्तिरलु साविर वर्षगळु कळॆदुहोदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोद्यं ब्राह्मं तपस्तेपे संहितां संयतो जपन्।  
@@ -167,6 +194,12 @@ Possessed of great wisdom, he was conversant with the six Angas (of the Vedas). 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन आ जपदिंद प्रसन्नळागि देवियु अवनिगॆ प्रत्यक्ष दर्शनवन्नित्तु “नानु निन्न मेलॆ प्रसन्नळागिद्देनॆ” ऎंदु
+हेळिदळु. आदरू जपवन्नु जपिसुत्तिद्द अवनु अवळिगॆ एनन्नू हेळदे सुम्मने कुळितिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +237,11 @@ Possessed of great wisdom, he was conversant with the six Angas (of the Vedas). 
 Residing at the foot of Himavat, he was devoted to the Vedas. Silently reciting the Gayatri composition, he practised severe austerities for attaining to Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन मेलिन अनुकंपदिंद देवियु इन्नू प्रीतळादळु. वेदमातॆयु अवन आ जपवन्नु प्रशंसिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यानुकम्पया देवी प्रीता समभवत् तदा।  
@@ -231,6 +269,11 @@ A thousand years passed over his head while he was engaged in the observance of 
 [^g12_12_199_2_n1]: The six Angas are Siksha, Kalpa, Vyakarana, Nirukta, Chhandas, Jyotish.
 
 [^g12_12_199_2_n2]: i.e., an insight not obtained in the ordinary way but by intuition.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जपवु समाप्तवाद नंतर आ धर्मात्मनु ऎद्दु देविय चरणगळल्लि मस्तकवन्निट्टु साष्टांग प्रणाम माडि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -270,6 +313,11 @@ A thousand years passed over his head while he was engaged in the observance of 
 'Dharma said, 'O regenerate one, behold me who am Dharma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“देवि! नीनु प्रसन्नळागि ननगॆ दर्शनवन्नित्तिदुदु नन्न भाग्यवे सरि. नीनु नन्न मेलॆ प्रसन्नळागिद्दरॆ नन्न मनस्सु जपदल्लिये रमिसुवंतॆ कृपॆमाडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या देवि प्रसन्ना त्वं दर्शनं चागता मम।  
@@ -300,6 +348,11 @@ A thousand years passed over his head while he was engaged in the observance of 
 I have come here for seeing thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सावित्रियु हेळिदळु: “विप्रर्षे! नीनु एनन्नु बेडुत्तिद्दीयॆ? निनगिष्टवाद एनन्नु माडलि? जपिगळल्लि श्रेष्ठ! अदन्नु हेळु. अवॆल्लवू आगुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं प्रार्थयसि विप्रर्षे किं चेष्टं करवाणि ते।  
@@ -324,6 +377,11 @@ _सावित्रीने कहा—_ ब्रह्मर्षे! �
 <details><summary>Ganguli</summary>
 
 Thou hast won the reward of this recitation in which thou hadst been engaged. Listen to ma as to what that reward is. Thou hast won all the regions of felicity which appertain to either gods or men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “देवियु हीगॆ हेळलु आ धर्मविदु विप्रनु पुनः पुनः “जपद मेलॆ नन्न इच्छॆयु इन्नू वर्धिसलि” ऎंदु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -370,6 +428,17 @@ O good man, thou shalt ascend above all the abodes of the deities. O ascetic, ca
 "The Brahmana said, 'I do not, O puissant lord, wish to reside in heaven itself without this body of mine. Leave me, O Dharma! I have no desire to go to heaven itself without my own body.'
 
 "Dharma said, 'Without (thus) setting thy heart on thy body, cast it off and be happy Go into regions that are free from the attribute of Passion. Indeed, going thither, thou shalt never have to feel any misery.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“शुभे! नन्न मनस्सिन एकाग्रतॆयु दिनदिनवू वर्धिसुत्तिरलि!” आग देवियु मधुरवाणियल्लि “हागॆये आगलि” ऎंदळु.
+
+अवनिगॆ प्रियवादुदन्नु माडलु देवियु ई अन्य मातन्नू हेळिदळु: “द्विजर्षभरु होगुव नरकगळिगॆ नीनु होगुवुदिल्ल.
+
+नीनु अनिमित्तवू अनिंदितवू आद ब्रह्मपदक्कॆ होगुत्तीयॆ. नीनु नन्नल्लि प्रार्थिसिदुदु पूर्णगॊळ्ळुत्तदॆ. नानु अदु हागॆये नडॆसुत्तेनॆ.
+
+नीनु नियतनागि एकाग्रचित्तनागि जपिसु. धर्मनु स्वयं ताने निन्न बळि बरुत्तानॆ. काल, मृत्यु मत्तु यमनू कूड निन्न बळि बरुत्तारॆ. अवरॊंदिगॆ निन्न धर्मतः विवादवू नडॆयुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -426,6 +495,11 @@ O good man, thou shalt ascend above all the abodes of the deities. O ascetic, ca
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि भगवतियु तन्न भवनक्कॆ तॆरळिदळु. ब्राह्मणनू कूड नूरु दिव्य वर्षगळ पर्यंत जपदल्लि तॊडगिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा भगवती जगाम भवनं स्वकम् ॥ १७ ॥  
@@ -457,6 +531,13 @@ _भीष्मजी कहते हैं—_ राजन्! ऐसा क
 <details><summary>Ganguli</summary>
 
 "The Brahmana said, 'O highly-blessed one, I take great pleasure in recitation. What need have I for those eternal regions of which thou speakest?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ धीमत विप्रन नियमवु समाप्तवागलु प्रीतनागि साक्षात् धर्मनु द्विजनिगॆ काणिसिकॊंडनु. [^bmr_12_192_192_2]
+
+[^bmr_12_192_192_2]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: सदा दांतो जितक्रोधः सत्यसंधोऽनसूयकः।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -503,6 +584,11 @@ _भीष्मजी कहते हैं—_ राजन्! ऐसा क
 Indeed, O puissant lord, I do not desire to go to heaven with even this body of mine.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मनु हेळिदनु: “द्विजातीयने! नन्नन्नु नोडु. नानु धर्म. निन्नन्नु काणलु बंदिद्देनॆ. ई जपदिंद नीनु पडॆदुकॊंडिरुव फलगळ कुरितु नन्नन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विजाते पश्य मां धर्ममहं त्वां द्रष्टुमागतः।  
@@ -523,6 +609,11 @@ _धर्म बोले—_ विप्रवर! तुम मेरी ओ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु ऎल्ल दिव्य मत्तु मानुष लोकगळन्नु जयिसिद्दीयॆ. साधो! नीनु देवतॆगळ लोकगळॆल्लवन्नू दाटि अदक्कू मेलॆ होगुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जिता लोकास्त्वया सर्वे ये दिव्या ये च मानुषाः।  
@@ -542,6 +633,11 @@ _धर्म बोले—_ विप्रवर! तुम मेरी ओ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मुने! प्राणत्याग माडि बयसिद लोकगळिगॆ होगु. निन्न शरीरवन्नु त्यजिसिये नीनु आ लोकगळन्नु पडॆयुत्तीयॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -571,6 +667,11 @@ _धर्म बोले—_ विप्रवर! तुम मेरी ओ
 <details><summary>Ganguli</summary>
 
 "Dharma said, 'If thou dost not wish to cast off thy body, behold, O regenerate one, there is Time, and there is Mrityu, and there is Yama, who are all approaching thee!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “धर्म! नानु आ लोकगळन्नु पडॆदुकॊंडु एनु माडुत्तेनॆ? नीनु यथासुखवागि हॊरटुहोगु. विभो! नानु ई शरीरदल्लि अनेक दुःख-सुखगळन्नु अनुभविसिद्देनॆ. आदुदरिंद इदन्नु नानु त्यजिसलारॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -608,6 +709,11 @@ _ब्राह्मणने कहा—_ धर्म! मुझे उन 
 'Bhishma continued, 'After Dharma had said this, Vivaswat's son (Yama), Time, and Mrityu,--the trio (who snatch away all creatures from the earth), approached that Brahmana, O blessed king, and addressed him thus.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मनु हेळिदनु: “भो मुनिपुंगव! अनघ! अवश्यवागियू निनगॆ ई शरीरवन्नु त्यजिसबेकागुत्तदॆ. विप्र! ईग स्वर्गवन्नेरु. अथवा नीनु एनन्नु बयसुत्तीयॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवश्यं भोः शरीरं ते त्यक्तव्यं मुनिपुङ्गव।  
@@ -636,6 +742,11 @@ _धर्म बोले—_ निष्पाप मुनिश्रेष
 <details><summary>Ganguli</summary>
 
 "Yama said, 'I am Yama.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “विभो! ई देहविल्लदे स्वर्गवासवन्नु नानु बयसुवुदिल्ल. आदुदरिंद धर्म! नीनु इल्लिंद हॊरटु होगु. ई शरीरवन्नु बिट्टु स्वर्गक्कॆ होगलु ननगॆ स्वल्पवू श्रद्धॆयिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -673,6 +784,11 @@ _ब्राह्मणने कहा—_ प्रभो! मैं इस 
 I say unto thee that a high reward awaits thee for these well-performed penances of thine, and for this pious conduct that thou hast observed.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मनु हेळिदनु: “मनस्सिगॆ देहद मेलॆ आसक्तियिरुवुदु सरियल्ल. देहवन्नु त्यजिसि सुखियागु. आ रजोगुणरहित लोकगळिगॆ होगु. अल्लि होगि नीनु शोकिसुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलं देहे मनः कृत्वा त्यक्त्वा देहं सुखी भव।  
@@ -702,6 +818,11 @@ _धर्म बोले—_ मुने! शरीरमें मनको 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “महाभाग! विभो! नानु जपदल्लिये रमिसुत्तेनॆ. सनातन लोकगळन्नु पडॆदु नानु एनु माडलि? नानु सशरीरनागिये स्वर्गक्कॆ होगबल्लॆनो अथवा इल्लवो अदन्नु हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -738,6 +859,11 @@ _ब्राह्मणने कहा—_ महाभाग! मैं त�
 "Time said, 'Thou hast won a high reward which is, indeed, commensurate with this course of recitation that thou hast finished.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मनु हेळिदनु: “द्विज! नीनु शरीरवन्नु त्यजिसलु इच्छिसदे इद्दरॆ इगो नोडु! काल, मृत्यु मत्तु यम इवरु निन्न बळि बंदुबिट्टिद्दारॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि त्वं नेच्छसे त्यक्तुं शरीरं पश्य वै द्विज।  
@@ -762,6 +888,11 @@ _धर्म बोले—_ ब्रह्मन्! यदि तुम श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “विभो! अष्टरल्लिये वैवस्वत यम, काल मत्तु मृत्यु ई मूवरू आ महाभाग ब्राह्मणन बळिबंदु इदन्नु हेळिदरु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -791,6 +922,13 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 <details><summary>Ganguli</summary>
 
 The time is come for thee to ascend to heaven.. I am Time and I have come to thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“चॆन्नागि तपिसिद निन्न ई तपस्सु मत्तु निन्न सुचारित्र्यदिंदागि निनगॆ श्रेष्ठ फलवु प्राप्तवागिदॆ. इदन्नु निनगॆ हेळुत्तिरुव नानु यम.” [^bmr_12_192_192_3]
+
+[^bmr_12_192_192_3]: इदक्कॆ मॊदलु यम उवाच।   ऎंदिदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -823,6 +961,13 @@ _यमराज बोले—_ ब्रह्मन्! तुम्हा�
 "Mrityu said, 'O thou that art conversant with righteousness, know me for Mrityu herself in her proper form.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“निन्न ई जपद यथायोग्य सर्वोत्तम फलवु निनगॆ प्राप्तवागिदॆ. आदुदरिंद ईग निनगॆ स्वर्गक्कॆ होगुव समयवु बंदिदॆ. इदन्ने निनगॆ तिळिसलु नानु कालनु निन्न बळि बंदिद्देनॆ.” [^bmr_12_192_192_4]
+
+[^bmr_12_192_192_4]: इदक्कॆ मॊदलु काल उवाच।   ऎंदिदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथावदस्य जप्यस्य फलं प्राप्तमनुत्तमम्।  
@@ -851,6 +996,13 @@ _कालने कहा—_ विप्रवर! तुम्हारे �
 <details><summary>Ganguli</summary>
 
 I have come to thee in person, urged by Time, for bearing thee hence, O Brahmana.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“धर्मज्ञ! नन्नन्नु मृत्यु ऎंदु तिळि. नानु स्वयं शरीरधारणॆ माडि इल्लिगॆ बंदिद्देनॆ. विप्र! कालनिंद प्रचोदितनाद नानु निन्नन्नु इल्लिंद ऒय्यलु इल्लिगॆ बंदिद्देनॆ.” [^bmr_12_192_192_5]
+
+[^bmr_12_192_192_5]: इदक्कॆ मॊदलु मृत्युरुवाच।   ऎंदिदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -890,6 +1042,11 @@ _मृत्युने कहा—_ धर्मज्ञ ब्राह्
 "The Brahmana said, 'Welcome to Surya's son, to Time possessed of high soul, to Mrityu, and to Dharma! What shall I accomplish for you all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “सूर्यपुत्रनिगॆ, महात्म कालनिगॆ, मृत्युविगॆ मत्तु धर्मनिगॆ स्वागतवु. निमगागि नानु एनु माडलि?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वागतं सूर्यपुत्राय कालाय च महात्मने।  
@@ -918,6 +1075,11 @@ _ब्राह्मणने कहा—_ सूर्यपुत्र य
 <details><summary>Ganguli</summary>
 
 "Bhishma continued, 'In that meeting, the Brahmana gave them water to wash their feet, and the usual articles of the Arghya. Highly gratified, he then addressed them, saying, 'What shall I do for you all by exerting my own might?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अवरॆल्लर आ समागमदल्लि ब्राह्मणनु स्वशक्तियिद्दष्टु अर्घ्य, पाद्यगळन्नित्तु परमप्रीतनागि “निमगागि नानु एनु माडलि?” ऎंदु केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -952,6 +1114,11 @@ _भीष्मजी कहते हैं—_ राजन्! वहाँ 
 Just at that time, 01 monarch, (king) Ikshvaku, who had set out on a sojourn to holy waters and shrines, came to that spot where those deities had been assembled together. 'The royal sage Ikshvaku bowed his head and worshipped them all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! अदे समयदल्लि तीर्थयात्रॆमाडुत्तिद्द राजा इक्ष्वाकुवू अवरॆल्लरू सेरिद्दल्लिगॆ आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्नेवाथ काले तु तीर्थयात्रामुपागतः।  
@@ -975,6 +1142,11 @@ Just at that time, 01 monarch, (king) Ikshvaku, who had set out on a sojourn to 
 <details><summary>Ganguli</summary>
 
 That best of kings then enquired after the welfare of all of them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम राजर्षियु अवरॆल्लरन्नू पूजिसि नमस्करिसि ऎल्लरल्लियू कुशल प्रश्नॆगळन्नु केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1008,6 +1180,11 @@ That best of kings then enquired after the welfare of all of them.
 The Brahmana gave the king a seat, as also water to wash his feet, and the usual Arghya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनू कूड राजनिगॆ अर्घ्य, पाद्य मत्तु आसनगळन्नित्तु कुशल-मंगलवन्नु केळि नंतर ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मै सोऽथासनं दत्त्वा पाद्यमर्घ्यं तथैव च।  
@@ -1033,6 +1210,11 @@ The Brahmana gave the king a seat, as also water to wash his feet, and the usual
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“महाराज! निनगॆ स्वागत! नीनु ऎनन्नु बयसुत्तीयो अदन्नु इल्लि हेळु. नानु नन्न शक्त्यानुसार निनगॆ याव सेवॆयन्नु माडबेकु? अदन्नु नीनु ननगॆ हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1062,6 +1244,11 @@ The Brahmana gave the king a seat, as also water to wash his feet, and the usual
 <details><summary>Ganguli</summary>
 
 Having next made the usual enquiries of courtesy, he said, 'Thou art welcome, O great monarch!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “राजनु नानु. नीनु षट्कर्मगळल्लि संस्थितनाद ब्राह्मणनागिद्दरॆ हेळु. नीनु केळिदष्टु संपत्तन्नु कॊडुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1094,6 +1281,11 @@ _राजाने कहा—_ विप्रवर! मैं क्षत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “राजन्! ऎरडु विधद ब्राह्मणरिद्दारॆ. धर्मदल्लियू कूड प्रवृत्ति मत्तु निवृत्ति ऎंब ऎरडु विधगळिवॆयॆंदु हेळुत्तारॆ. प्रतिग्रहदिंद नानु निवृत्त ब्राह्मणनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विविधा ब्राह्मणा राजन् धर्मश्च द्विविधः स्मृतः।  
@@ -1122,6 +1314,11 @@ Tell me all this thy wishes! Let thy noble self tell me what I shall have to acc
 "The king said, 'I am a king. Thou art a Brahmana in the observance of the six well-known duties. (1 cannot ask), I will give thee some wealth. That is well-known. Tell me how much I shall give thee.'
 
 "The Brahmana said, 'There are two kinds of Brahmanas, O monarch! Morality of righteousness also is of two kinds; addiction to work, and abstention from work. As regards myself, I have abstained from acceptance of gifts. Give presents unto them, O, king, that are addicted to the duty of work and acceptance. I shall not, therefore, accept anything in gift. On the other hand, I ask thee, what is for thy good? What, indeed, shall I give thee? Tell me, O foremost of kings, and I shall accomplish it with the aid of my penances.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! नीनु प्रवृत्तमार्गदल्लिरुव ब्राह्मणरिगॆ दानवन्नु नीडु. नानु दानवन्नु स्वीकरिसुवुदिल्ल. निनगॆ ईग यावुदु इष्ट? निनगॆ नानु एनन्नु कॊडलि? हेळु. नृपतिश्रेष्ठ! नन्न तपस्सिन प्रभावदिंद निन्न याव कार्यवन्नु सिद्धिसलि?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1153,6 +1350,11 @@ Tell me all this thy wishes! Let thy noble self tell me what I shall have to acc
 <details><summary>Ganguli</summary>
 
 "The king said, 'I am a Kshatriya. I do not know how to say the word 'Give.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “द्विजोत्तम! नानु क्षत्रियनु. “देहि” ऎंब वचनवन्नु नानु स्वल्पवू अरितिल्ल. बेडुवुदादरॆ नावु सदा “युद्धवन्नु नीडु” ऎंदे केळिकॊळ्ळुत्तेवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1189,6 +1391,11 @@ The only thing, O best of regenerate persons, that we can say (by way of asking)
 "The king said, 'Thou saidst these words first, viz., 'I shall give thee according to my might.' I, therefore, solicit thee, O regenerate one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “नृप! नीनु हेगॆ निन्न स्वधर्मदल्लि संतुष्टनागिरुवॆयो नानू कूड नन्न धर्मदल्लि संतुष्टनागिद्देनॆ. नम्मिब्बरल्लि याव अंतरवू इल्ल. आदुदरिंद निनगॆ यावुदु इष्टवागिदॆयो अदन्ने माडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुष्यसि त्वं स्वधर्मेण तथा तुष्टा वयं नृप।  
@@ -1221,6 +1428,11 @@ _ब्राह्मणने कहा—_ नरेश्वर! जैस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “हिंदॆ नीनु “स्वशक्तियुतवागि कॊडुत्तेनॆ” ऎंदु हेळिद्दॆ. द्विज! निन्न जपद फलवन्ने ननगॆ नीडु ऎंदु नानु निन्नल्लि केळिकॊळ्ळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वशक्त्याहं ददानीति त्वया पूर्वमुदाहृतम्।  
@@ -1251,6 +1463,11 @@ _राजाने कहा—_ ब्रह्मन्! आपने मु�
 Give me the fruits of this recitation (which thou hast gone through).'
 
 "The Brahmana said, 'Thou wert boasting that thy utterances always solicit battle. Why then dost thou not solicit battle with me?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “नीनादरो “सदा युद्धवन्ने नानु याचिसुत्तेनॆ” ऎंदु जंबकॊच्चिकॊळ्ळुत्तिद्दॆ. ईग एकॆ पुनः नन्नल्लि युद्धवन्नु केळुत्तिल्ल?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1290,6 +1507,11 @@ _ब्राह्मणने कहा—_ राजन्! आप तो ब
 "The king said, 'It has been said that Brahmanas are armed with the thunder of speech, and that Kshatriyas have might of arms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “विप्र! ब्राह्मणर माते वज्रदंतिरुत्तदॆ मत्तु क्षत्रियरु बाहुजीविगळु ऎंदु हेळुत्तारॆ. आदुदरिंद निन्नॊंदिगॆ नन्न ई तीव्र वाग्युद्धवु नडॆयुत्तिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाग्वज्रा ब्राह्मणाः प्रोक्ताः क्षत्रिया बाहुजीविनः।  
@@ -1314,6 +1536,11 @@ _राजाने कहा—_ विप्रवर! ब्राह्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “राजेंद्र! ईगलू कूड नन्न अदे प्रतिज्ञॆयिदॆ. नानु नन्न शक्तिय अनुसार निनगॆ एनन्नु नीडलि? हेळु. तडमाडबेड.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1352,6 +1579,11 @@ _ब्राह्मणने कहा—_ राजेन्द्र! म�
 Hence, learned Brahmana, this wordy warfare has set in between thee and me.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “नीनु नीडुवुदन्ने बयसिदरॆ ननगॆ ई पूर्ण नूरु वर्षगळु नीनु जपिसिद जपद फलवन्नु कॊडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्तद् वर्षशतं पूर्णं जप्यं वै जपता त्वया।  
@@ -1378,6 +1610,11 @@ _राजाने कहा—_ मुने! यदि आप देना �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “राजन्! नानु माडिद जपद ई उत्तम फलवन्नु स्वीकरिसु. नन्न अर्ध फलवन्नु नीनु एनन्नू विचारिसदॆये स्वीकरिसु. अथवा नानु माडिद ई जपद संपूर्ण फलवन्नु तॆगॆदुकॊळ्ळलु बयसुवॆयादरॆ अवश्यवागि निन्न इच्छानुसार अवॆल्लवन्नू पडॆदुको!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1409,6 +1646,11 @@ _ब्राह्मणने कहा—_ राजन्! मैंने �
 <details><summary>Ganguli</summary>
 
 "The Brahmana said, 'As regards myself, even that is my resolution today.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “नानु केळिद जपद फलवन्नु कॊट्टु नीनु ऎल्लवन्नू माडिद्दीयॆ. निनगॆ मंगळवागलि. नानिन्नु होगुत्तेनॆ. आदरॆ आ फलवेनु ऎन्नुवुदन्नादरू हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1446,6 +1688,11 @@ _राजाने कहा—_ ब्रह्मन्! मैंने ज�
 What shall I give thee according to my might? Tell me, O king of kings, and I shall give thee, having wealth of my own.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “नानु निनगॆ नीडिद जपद फलप्राप्तियेनॆंदु ननगॆ गॊत्तिल्ल. आदरॆ नानु जपिसिदुदर सर्व फलवन्नू निनगॆ कॊट्टिद्देनॆ. ई धर्म, यम, मृत्यु मत्तु काल इवरु अदक्कॆ साक्षिगळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 फलप्राप्तिं न जानामि दत्तं यज्जपितं मया।  
@@ -1476,6 +1723,13 @@ _ब्राह्मणने कहा—_ राजन्! इस जपक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “तिळियदे इरुव ई धर्मद फलदिंद नानेनु माडबल्लॆ? विप्र! आ ऎल्ल फलगळन्नू नीने इट्टुको. निश्चयवागियू नानु अदन्नु बयसुवुदिल्ल.” [^bmr_12_192_192_6]
+
+[^bmr_12_192_192_6]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: फलं ब्रवीषि धर्मस्य न चेज्जप्यकृतस्य माम्।   (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1508,6 +1762,11 @@ _राजाने कहा—_ ब्रह्मन्! यदि आप म
 Do not tarry.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “राजर्षे! नानादरो नन्न जपद फलवन्नु कॊट्टुबिट्टिद्देनॆ. अन्य मातन्नु नानु स्वीकरिसुवुदिल्ल. ई विषयदल्लि नन्न मत्तु निन्न मातुगळे प्रमाणगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाददेऽपरवक्तव्यं दत्तं चास्य फलं मया।  
@@ -1536,6 +1795,11 @@ _ब्राह्मणने कहा—_ राजर्षे! अब त�
 <details><summary>Ganguli</summary>
 
 "The king said, 'If, indeed, thou desirest to give me anything, then give me the fruits thou hast earned by practising recitation for these thousand years.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजशार्दूल! नानु जपमाडुवाग ऎंदू फलवन्नु बयसिरलिल्ल. आदुदरिंद ई जपद फलवेनॆन्नुवुदन्नु नानु हेगॆ तिळिदेनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1568,6 +1832,11 @@ _ब्राह्मणने कहा—_ राजर्षे! अब त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॊडु ऎंदु नीनु केळिदॆ. कॊडुत्तेनॆ ऎंदु नानु हेळिदॆ. ई विषयदल्लि नन्न मातन्नु दूषितगॊळिसुवुदिल्ल. नीनु सत्यवन्नु रक्षिसु मत्तु स्थिरनागिरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1607,6 +1876,11 @@ _ब्राह्मणने कहा—_ राजर्षे! अब त�
 "The Brahmana said, 'I will not accept any other utterance (from thee). I have given thee the fruits of my recitations. Let, O royal sage, both thy words and mine become true. As regards my recitations, I never cherished any specific desire to accomplish. How then, O tiger among kings, should I have any knowledge of what the fruits are of those recitations? Thou saidst, 'Give!' I said 'I give!' I shall not falsify these words. Keep the truth. Be calm! If thou request to keep my word, O king, great will be thy sin due to falsehood. O chastiser of foes, it does not become thee to utter what is untrue. Similarly, I dare not falsify what I have uttered. I have, before this, unhesitatingly said, 'I give!' If, therefore, thou art firm in truth, accept my gift. Coming here, O king, thou didst solicit of me the fruits of my recitations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई रीति स्पष्टवागि हेळिदरू इंदु नीनु नन्न मातन्नु पालिसदे इद्दरॆ निनगॆ असत्यद महापापवु तगलुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैवं वदतो मेऽद्य वचनं न करिष्यसि।  
@@ -1626,6 +1900,11 @@ _ब्राह्मणने कहा—_ राजर्षे! अब त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! सुळ्ळन्नु हेळुवुदु निनगू सरियल्ल. मत्तु नानू कूड हेळिद मातन्नु सुळ्ळागिसलारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1653,6 +1932,11 @@ _ब्राह्मणने कहा—_ राजर्षे! अब त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नानु एनन्नू विचारिसदे मॊदले निनगॆ कॊडुत्तेनॆ ऎंदु हेळिबिट्टॆ. आदुदरिंद नीनू कूड एनन्नू विचारिसदे नानु नीडिद्दुदन्नु स्वीकरिसु. नीनु सत्यस्थितनागिरुवॆयादरॆ इदन्ने अवश्यवागि माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संश्रुतं च मया पूर्वं ददानीत्यविचारितम्।  
@@ -1676,6 +1960,11 @@ _ब्राह्मणने कहा—_ राजर्षे! अब त�
 <details><summary>Ganguli</summary>
 
 Therefore, take what I have given away, if, indeed, thou art firm in truth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नीनु स्वयं इल्लिगॆ बंदु नन्नल्लि जपद फलवन्नु याचिसिदॆ मत्तु नानु अदन्नु निनगॆ कॊट्टुबिट्टिद्देनॆ. आदुदरिद नीनु अदन्नु स्वीकरिसबेकु मत्तु सत्यदल्लि स्थिरनागिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1703,6 +1992,11 @@ Therefore, take what I have given away, if, indeed, thou art firm in truth.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! सुळ्ळन्नु हेळुववनिगॆ इल्लियागली अथवा परलोकदल्लियागली सुखविरुवुदिल्ल. अवनु तन्न पूर्वजरन्नू उद्धरिसलार. इन्नु मुंदिन संततिय उद्धारवन्नादरू हेगॆ माडियानु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नायं लोकोऽस्ति न परो न च पूर्वान् स तारयेत्।  
@@ -1726,6 +2020,11 @@ Therefore, take what I have given away, if, indeed, thou art firm in truth.
 <details><summary>Ganguli</summary>
 
 He who is addicted to falsehood had neither this world nor the next.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! परलोकदल्लि सत्यवु उद्धरिसुवष्टु यज्ञवागली, वेदाध्ययनवागली, दानवागली मत्तु नियमगळागली उद्धरिसलारवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1759,6 +2058,11 @@ He who is addicted to falsehood had neither this world nor the next.
 Such a person fails to rescue his (deceased) ancestors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनरु इल्लियवरॆगॆ माडिरुव तपस्सु मत्तु भविष्यदल्लि माडुव तपस्सु इवॆल्लवुगळ नूरु पट्टु अथवा साविरपट्टु ऒंदॆडॆ कूडिट्टरू अवुगळ महत्ववु सत्यक्किंतलू हॆच्चेनू आगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपांसि यानि चीर्णानि चरिष्यन्ति च यत् तपः।  
@@ -1789,6 +2093,11 @@ Such a person fails to rescue his (deceased) ancestors.
 How again shall he succeed in doing good to his (unborn) progeny?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यवे एकमात्र अविनाशी ब्रह्मवु. सत्यवे एकमात्र अक्षय तपवु. सत्यवे एकमात्र अविनाशी यज्ञवु. मत्तु सत्यवे एकमात्र नाशरहित सनातन वेदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यमेकाक्षरं ब्रह्म सत्यमेकाक्षरं तपः।  
@@ -1817,6 +2126,11 @@ How again shall he succeed in doing good to his (unborn) progeny?
 <details><summary>Ganguli</summary>
 
 The rewards of sacrifices and gifts, as also of fasts and religious observances, are not so efficacious in rescuing (a person from evil and hell) as Truth, O bull among men, in both this and the next world. All the penances that have been undergone by thee and all those that thou wilt undergo in the future for hundreds and thousands of years do not possess efficacy greater than that of Truth. Truth is one un deteriorating Brahma. Truth is the one undeteriorating Penance. Truth is the one undeteriorating sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदगळल्लि सत्यवे ऎच्चॆत्तिदॆ. अदर महिमॆयन्ने हेळलागिदॆ. सत्यद फलवु ऎल्लदक्किंत श्रेष्ठ ऎंदु हेळिद्दारॆ. धर्म मत्तु इंद्रियनिग्रहगळू सत्यदिंदले नडॆयुत्तवॆ. सर्ववू सत्यवन्ने आश्रयिसिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1850,6 +2164,13 @@ The rewards of sacrifices and gifts, as also of fasts and religious observances,
 Truth is the one undeteriorating Veda. Truth is awake in the Vedas. The fruits attached to Truth have been said to be the highest. From Truth arise Righteousness and Self-restraint. Everything rests on Truth. Truth is the Vedas and their branches. Truth is Knowledge.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यवे वेद मत्तु वेदांगगळु. सत्यवे यज्ञ मत्तु यज्ञविधि. व्रताचरणॆगळू सत्यवे. ॐकारवू सत्यवे. [^bmr_12_192_192_7]
+
+[^bmr_12_192_192_7]: विद्या (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं वेदास्तथाङ्गानि सत्यं विद्यास्तथा विधिः।  
@@ -1873,6 +2194,11 @@ Truth is the one undeteriorating Veda. Truth is awake in the Vedas. The fruits a
 <details><summary>Ganguli</summary>
 
 Truth is the Ordinance. Truth is the observance of vows and fasts. Truth is the Primeval Word Om. Truth is the origin of creatures. Truth is their progeny. It is by Truth that the Wind moves. It is by Truth that the Sun gives heat. It is by Truth that Fire burns. It is on Truth that Heaven rests.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्यवु प्राणिगळिगॆ जन्मनीडुत्तदॆ. सत्यवे संततियु. सत्यदिंदले वायुवु चलिसुत्तदॆ. सत्यदिंदले रवियु सुडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1900,6 +2226,13 @@ Truth is the Ordinance. Truth is the observance of vows and fasts. Truth is the 
 Truth is Sacrifice, Penance, Vedas, the utterance of Samans, Mantras, and Saraswati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यदिंदले अग्नियु दहिसुत्तानॆ मत्तु स्वर्गवू सत्यदल्लिये प्रतिष्ठितगॊंडिदॆ. यज्ञ, तपस्सु, वेदगळु, स्तोभ[^bmr_12_192_192_8], मंत्र मत्तु सरस्वती ऎल्लवू सत्यस्वरूपगळे आगिवॆ.
+
+[^bmr_12_192_192_8]: सामवेदद ऒंदु भाग (संस्कृत-कन्नड निघंटु, जि.ऎन्. चक्रवर्ति).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्येन चाग्निर्दहति स्वर्गः सत्ये प्रतिष्ठितः।  
@@ -1919,6 +2252,11 @@ Truth is Sacrifice, Penance, Vedas, the utterance of Samans, Mantras, and Sarasw
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ तक्कडियल्लि धर्म मत्तु सत्यगळन्नु इट्टु तूगिदरॆंदु नावु केळिद्देवॆ. आग यावकडॆ सत्यवित्तो अदे अधिक भारवागित्तंतॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1943,6 +2281,11 @@ Truth is Sacrifice, Penance, Vedas, the utterance of Samans, Mantras, and Sarasw
 <details><summary>Ganguli</summary>
 
 It hath been heard by us that once on a time Truth and all religious observances were placed on a pair of scales. When both were weighed, that scale on which Truth was, seen to be heavier. There is Truth where Righteousness is. Everything increaseth through Truth. Why, O king, dost thou wish to do an act that is stained with falsehood? Be firm in Truth. Do not act falsely, O monarch! Why wouldst thou falsify thy words 'Give (me),' which thou hast uttered?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि धर्मविदॆयो अल्लि सत्यविदॆ. सत्यदिंदले ऎल्लदर वृद्धियागुत्तदॆ. राजन्! नीनु एकॆ असत्यकर्मवन्नु माडलु इच्छिसुत्तीयॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1970,6 +2313,11 @@ It hath been heard by us that once on a time Truth and all religious observances
 If thou refusest, O monarch, to accept the fruits that I have given thee of my recitations, thou shalt then have to wander over the world, fallen away from Righteousness!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! सत्यदल्लिये निन्न मनस्सन्नु स्थिरगॊळिसु. मिथ्यापूर्णवागि नडॆदुकॊळ्ळबेड. स्वीकरिसुवुदे बेडवागिद्दरॆ नीनेकॆ कॊडु ऎंब अशुभ वाक्यवन्नु नन्नल्लि हेळिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्ये कुरु स्थिरं भावं मा राजन्ननृतं कृथाः।  
@@ -1995,6 +2343,11 @@ If thou refusest, O monarch, to accept the fruits that I have given thee of my r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! नानु नीडिद ई जपद फलवन्नु नीनु स्वीकरिसदे इद्दरॆ धर्मभ्रष्टनागि संपूर्ण लोकदल्लि अलॆयुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि जप्यफलं दत्तं मया नैषिष्यसे नृप।  
@@ -2018,6 +2371,11 @@ If thou refusest, O monarch, to accept the fruits that I have given thee of my r
 <details><summary>Ganguli</summary>
 
 That person who does not give after having promised, and he also that does not accept after having solicited, are both stained with falsehood. It behoveth thee, therefore, not to falsify thy own words.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलु कॊडुत्तेनॆंदु हेळि नंतर कॊडलु इच्छिसद मत्तु मॊदलु केळि नंतर दॊरकिदाग अदन्नु स्वीकरिसलु इच्छिसद इब्बरू मिथ्यावादिगळागुत्तारॆ. आदुदरिंद नीनु निन्न मत्तु नन्न इब्बर मातुगळन्नु सुळ्ळागिसबेड!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2054,6 +2412,11 @@ That person who does not give after having promised, and he also that does not a
 "Dharma said, 'Know ye both that I am Dharma himself. Let there be no dispute between you. Let the Brahmana become endued with the reward attaching to gift, and let the monarch also obtain the merit of Truth.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “द्विज! क्षत्रियन धर्मवादरो प्रजारक्षणॆ मत्तु युद्ध इवॆरडल्लवे? क्षत्रियरन्नु दातरॆंदु हेळिद्दारॆ. हीगिरलु अवनु दानवन्नु हेगॆ स्वीकरिसबहुदु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योद्धव्यं रक्षितव्यं च क्षत्रधर्मः किल द्विज।  
@@ -2082,6 +2445,11 @@ _राजाने कहा—_ ब्रह्मन्! क्षत्र�
 <details><summary>Ganguli</summary>
 
 "Heaven said, 'Know, O great king, that I am Heaven's self in my embodied form, come hither in person.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “दानवन्नु केळलु नानु निनगॆ अनुरोध अथवा आग्रहवन्नु माडिरलिल्ल. अथवा नानु कॊडबेकॆंदु निन्न मनॆगेनू बंदिरलिल्ल. स्वयं नीने इल्लिगॆ बंदु याचिसिदॆ. इन्नु अदन्नु स्वीकरिसलु एकॆ निराकरिसुत्तिरुवॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2113,6 +2481,11 @@ _ब्राह्मणने कहा—_ राजन्! दान ले�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मनु हेळिदनु: “निम्मिब्बरल्लू विवादवु बेड. नानु साक्षात् धर्मने इल्लिगॆ बंदिद्देनॆ ऎन्नुवुदु निमगिब्बरिगू इदु तिळिदिरबेकु. द्विजनु दानफलयुक्तनागलि मत्तु राजनु सत्यफलयुक्तनागलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2156,6 +2529,11 @@ Let this dispute between you cease. You are both equal in respect of the merit o
 "The Brahmana said, 'In my younger days I had, through ignorance, stretched my hand (for acceptance of gifts).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वर्गवु हेळितु: “राजेंद्र! नन्नन्नु स्वर्ग ऎंदु तिळि. रूपधारणॆ माडिकॊंडु स्वयं बंदिद्देनॆ. निम्मिब्बरल्लियू विवादवु बेड. नीविब्बरू समान फलगळ भागिगळागिद्दीरि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वर्गं मां विद्धि राजेन्द्र रूपिणं स्वयमागतम्।  
@@ -2189,6 +2567,11 @@ _स्वर्ग बोला—_ राजेन्द्र! आपको �
 <details><summary>Ganguli</summary>
 
 At present, however, I recite the Gayatri, observing the duty of abstention.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “ननगॆ स्वर्गदिंद एनागबेकागिदॆ? स्वर्ग! यथासुखवागि हॊरटुहोगु. ऒंदु वेळॆ ई विप्रनु स्वर्गक्कॆ होगलु बयसिदरॆ नन्न पुण्यफलवन्नु अवनु स्वीकरिसलि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2228,6 +2611,11 @@ _राजाने कहा—_ मुझे स्वर्गकी को�
 Why dost thou, O king, tempt me thus, me who have for a long time observed the duty of abstention? I shall myself do what my duty is. I do not wish to have any share of the rewards won by thee, O monarch!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “बाल्यदल्लि अज्ञानवशनागि नानु ऎंदादरू यार ऎदुरिगू कैचाचिद्दुदु नन्न स्मरणॆयल्लिल्ल. आदरॆ ईगंतू नानु संहितॆयन्नु जपिसुत्ता निवृत्तिधर्मवन्नु उपासिसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाल्ये यदि स्यादज्ञानान्मया हस्तः प्रसारितः।  
@@ -2256,6 +2644,11 @@ I am devoted to penances and to study of the Vedas, and I have abstained from ac
 [^g12_12_199_37_n1]: Work and Abstention from work are the two courses of duty prescribed or followed.
 
 "The king said, 'If, O Brahmana, thou art really to give me the excellent reward of thy recitation, then let half that reward be mine, thyself taking at the same time half the reward that I myself have won by my acts. Brahmanas are engaged in the duty of acceptance. Persons born in the royal order are engaged in the duty of giving.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! निवृत्तमार्गदल्लिरुव नन्नन्नु नीनु बहळ समयदिंद लोभगॊळिसलु एकॆ प्रयत्निसुत्तिद्दीयॆ? नानु प्रतिग्रहदिंद निवृत्तनागि तपस्सु मत्तु स्वाध्यायशीलनागिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2291,6 +2684,11 @@ If thou art not unaware of the duties (laid down for both the orders), let our f
 "Bhishma continued, 'At this time, two individuals of very ungainly aspect came there. Each had his arm upon the other's shoulder; both were ill-dressed. They said these words, 'Thou owest me nothing. I really owe thee. If we dispute in this way, here is the king who ruleth individuals.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “विप्र! नीनु निन्न जपद उत्तम फलवन्नु ननगॆ कॊट्टिद्दे आदरॆ नम्मिब्बर पुण्यफलगळन्नू ऒट्टुगूडिसि नाविब्बरू ऒट्टिगे अदन्नु भोगिसोण. अदर मेलॆ नम्मिब्बर अधिकारवू समनागिरलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि विप्र विसृष्टं ते जप्यस्य फलमुत्तमम्।  
@@ -2310,6 +2708,11 @@ _राजाने कहा—_ विप्रवर! यदि आपने 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजरिगॆ दानवन्नु प्रतिग्रहिसुव अधिकारविदॆ मत्तु क्षत्रियरु केवल दानमाडुत्तारॆ, तॆगॆदुकॊळ्ळुवुदिल्ल. ई धर्मवन्नु नीनू कूड केळिरबहुदु. आदुदरिंद विप्र! नम्मिब्बर कार्यफलगळन्नु ऒट्टिगूडिसि नाविब्बरू ऒट्टिगे उपयोगिसोण.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2336,6 +2739,11 @@ _राजाने कहा—_ विप्रवर! यदि आपने 
 I say truly, thou owest me nothing!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा निनगॆ इष्टविल्लदिद्दरॆ नाविब्बरू ऒट्टिगे इद्दुकॊंडु कर्मफलगळन्नु भोगिसुव अवश्यकतॆयिल्ल. आ संदर्भदल्लि नन्न प्रार्थनॆयेनॆंदरॆ ऒंदुवेळॆ निनगॆ नन्न मेलॆ अनुग्रहविद्दरॆ नीनु नन्न शुभकर्मगळ संपूर्ण फलवन्नु स्वीकरिसु. नानु ऎष्टे धर्मगळन्नु माडिद्दरू अवॆल्लवन्नू नीनु स्वीकरिसु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा वा भूत् सहभोज्यं नौ मदीयं फलमाप्नुहि।  
@@ -2360,6 +2768,11 @@ I say truly, thou owest me nothing!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आग अल्लि विकराल वेषद इब्बरु पुरुषरु उपस्थितरादरु. अवरिब्बरू परस्परर कैहिडिदु तब्बिकॊळ्ळुत्तिद्दरु. इब्बरू मलिन वस्त्रगळन्नुट्टिद्दरु. अवरिब्बरू पुनः पुनः हीगॆ हेळुत्तिद्दरु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2391,6 +2804,11 @@ _भीष्मजी कहते हैं—_ राजन्! इसी स
 Thou speakest falsely.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“निन्न मेलॆ नन्न याव ऋणवू इल्ल” ऎंदु ऒब्बनु हेळिदरॆ इन्नॊब्बनु “इल्ल. नानु निन्न ऋणियु”. आग मॊदलनॆयवनु हेळिदनु: “शासनमाडुव ई राजनु इल्लि नम्मिब्बर विवादद निर्णयवन्नु माडलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे धारयसीत्येको धारयामीति चापरः।  
@@ -2410,6 +2828,11 @@ Thou speakest falsely.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नॊब्बनु हेळिदनु: “सत्यवन्नु हेळुत्तिद्देनॆ. निनगॆ नन्न मेलॆ याव ऋणवू इल्ल.” इन्नॊब्बनु हेळिदनु: “नीनु सुळ्ळन्नाडुत्तिद्दीयॆ. नन्न मेलॆ निन्न ऋणविदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2434,6 +2857,11 @@ Thou speakest falsely.
 <details><summary>Ganguli</summary>
 
 I do owe thee a debt.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बरू तुंबा संतप्तरागि राजनिगॆ हेळिदरु: “नीनु नम्म संगतियन्नु परीक्षिसि, नम्मिब्बरल्लि यारू दोषक्कॆ भागी मत्तु निंदॆगॆ प्रात्ररागदंतॆ निर्णय नीडबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2464,6 +2892,11 @@ I do owe thee a debt.
 <details><summary>Ganguli</summary>
 
 Both of them, waxing very hot in dispute, then addressed the king, saying, 'See, O monarch, that none of us may become stained with sin.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विरूपनु हेळिदनु: “नरव्याघ्र! महीपते! विकृतन ऒंदु गोदानद फलवन्नु नानु सालवागि तॆगॆदुकॊंडिद्दॆ. इंदु नानु आ सालवन्नु तीरिसुत्तिद्देनॆ. आदरॆ अदन्नु अवनु तॆगॆदुकॊळ्ळुत्तिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2503,6 +2936,13 @@ _विरूप बोला—_ पुरुषसिंह! मैं वि�
 [^g12_12_199_40_n1]: It seems that Vikrita had given away a cow. He had then made a gift to Virupa of the merit he had won by that righteous act.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विकृतनु हेळिदनु: “नराधिप! ई विरूपन मेलॆ नन्न याव सालवू इल्ल. नराधिप! इवनु सुळ्ळन्नाडुत्तिद्दानॆ. इदु मिथ्याभासवु.” [^bmr_12_192_192_9]
+
+[^bmr_12_192_192_9]: सत्याभासं (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे धारयते किञ्चिद् विरूपोऽयं नराधिप।  
@@ -2537,6 +2977,11 @@ _विकृतने कहा—_ नरेश्वर! इस विरू�
 "Virupa said, 'Hear attentively, O king, all the circumstances in detail, about how I owe my companion, viz., this Vikrita, O ruler of men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “विरूप! निन्न मेलॆ विकृतन याव ऋणविदॆ हेळु. अदन्नु केळि निर्णय माडुत्तेनॆ. नन्न मतियु अदन्ने निश्चयिसिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विरूप किं धारयते भवानस्य ब्रवीतु मे।  
@@ -2567,6 +3012,11 @@ _राजा बोले—_ विरूप! तुम्हारे ऊप�
 This Vikrita had, in bygone days, for the sake of winning merit, O sinless one, given away an auspicious cow, O royal sage, unto a Brahmana devoted to penances as the study of the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विरूपनु हेळिदनु: “राजन्! राजर्षे! नरर्षभ! एकाग्र चित्तनागि केळु. ई विकृतन ऋणवन्नु नानु हेगॆ हॊत्तिद्देनॆ ऎन्नुवुदन्नु संपूर्णवागि हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणुष्वावहितो राजन् यथैतद् धारयाम्यहम्।  
@@ -2586,6 +3036,11 @@ _विरूप बोला—_ राजन्! नरेश्वर! आप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! राजर्षे! इवनु धर्मप्राप्तिगागि ओर्व तपस्वी मत्तु स्वाध्यायशील ब्राह्मणनिगॆ हालुकॊडुव शुभ गोवन्नु दानमाडिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2617,6 +3072,11 @@ _विरूप बोला—_ राजन्! नरेश्वर! आप
 Going unto him, O king, I begged of him the reward of that act.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नानु इवन मनॆगॆ होगि अवनिंद आ गोदानद फलवन्नु याजिसिदॆ मत्तु विकृतनु शुद्धहृदयदिंद अदन्नु ननगॆ कॊट्टिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याश्चायं मया राजन् फलमभ्येत्य याचितः।  
@@ -2642,6 +3102,11 @@ Going unto him, O king, I begged of him the reward of that act.
 <details><summary>Ganguli</summary>
 
 With a pure heart, Vikrita made a gift to me of that reward. I then, for my purification, did some good acts. I also purchased two kapila cows with calves, both of which used to yield large quantities of milk. I then made a present, according to due rites and with proper devotion, of those two cows unto a poor Brahmana living by the Unchha method.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अनंतर नानू कूड शुद्धिगागि पुण्यकर्मवन्नॆसगिदॆनु. ऎरडु अधिक हालन्नु नीडुव कपिलॆ गोवुगळन्नु, करुगळ सहित, खरीदिसि अवुगळन्नु नानु ओर्व उंछवृत्तिय ब्राह्मणनिगॆ विधि मत्तु श्रद्धापूर्वक दानमाडिदॆ. प्रभो! अदे गोदानद फलवन्नु नानु पुनः इवनिगॆ हिंदिरुगिस बयसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2679,6 +3144,11 @@ With a pure heart, Vikrita made a gift to me of that reward. I then, for my puri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! इवनिंद ऒंदु गोदानद फलवन्नु तॆगॆदुकॊंडु इंदु नानु अदर ऎरडु पट्टु फलवन्नु हिंदिरुगिसुत्तिद्देनॆ. ई परिस्थितियल्लि नम्मिब्बरल्लि यारु शुद्ध मत्तु यारु दोषी ऎंदु नीने निर्णय माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इहाद्यैव गृहीत्वा तु प्रयच्छे द्विगुणं फलम्।  
@@ -2709,6 +3179,11 @@ With a pure heart, Vikrita made a gift to me of that reward. I then, for my puri
 Having formerly accepted the gift from my companion, I desire, O lord, even here, to give him return twice the reward! The circumstances being such, O tiger among men, who amongst us two shall be innocent and who guilty (according to your judgment)? Disputing with each other about this, we have both come to thee, O monarch!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! हीगॆ परस्पररल्लि विवादमाडुत्ता नाविब्बरू इल्लि निन्न बळि बंदिद्देवॆ. नीने निर्णयिसु. बेकादरॆ नीनु धर्मवन्नॆसगु अथवा अधर्मवन्नॆसगु. ई जगळवन्नु बिडिसु. नाविब्बरू विशिष्ठ न्यायमार्गदल्लि नडॆयुवंतॆ माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विवदमानौ स्वस्त्वामिहाभ्यागतौ नृप।  
@@ -2734,6 +3209,11 @@ Having formerly accepted the gift from my companion, I desire, O lord, even here
 Whether thou judgest rightly or wrongly, establish both of us in peace. If this my companion does not wish to take from me in return a gift equal to what he gave me, thou shalt have to judge patiently and set us both on the right track.' [^g12_12_199_43_n1]
 
 [^g12_12_199_43_n1]: Picking solitary grains from the crevices in the fields after the crops have been gathered and taken away.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवनु ननगॆ हेगॆ दानवन्नित्तिद्दनो हागॆ इवनु नन्निंद तॆगॆदुकॊळ्ळलु बयसदे इद्दरॆ स्वयं नीनु सुस्थिरनागिद्दुकॊंडु नम्मिब्बरन्नू धर्ममार्गदल्लि स्थापिसु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2770,6 +3250,11 @@ Whether thou judgest rightly or wrongly, establish both of us in peace. If this 
 "The king said, 'Why do you not accept payment that is sought to be made of the debt that is owing to thee? Do not delay, but accept payment of what thou knowest is thy due.'
 
 "Vikrita said, 'This one says that he owes me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “विरूपनु निनगॆ नीनु कॊट्टिद्द ऋणवन्नु हिंदिरुगुसुत्तिरुवाग नीनु एकॆ इंदु अदन्नु स्वीकरिसुत्तिल्ल? नीनु कॊट्टिद्दुदन्नु अवनु हेगॆ स्वीकरिसिद्दनो हागॆ अवनु नीडिदुदन्नु नीनू कूड स्वीकरिसु. तडमाडबेड.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2810,6 +3295,11 @@ I say unto him that what I gave I gave away. He doth not, therefore, owe me anyt
 "Vikrita said, 'Solicited by him I gave him what was my own. How shall I now retake that? Thou mayst go away.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विकृतनु हेळिदनु: “नानु ऋणवन्नु हॊत्तिद्देनॆ ऎंदु इवनु निन्नल्लि ईग हेळिदनु. आदरॆ नानु आ समयदल्लि दान ऎंदु हेळि अवनिगॆ अदन्नु नीडिद्दॆ. आदुदरिंद अदर मेलॆ नन्न याव ऋणवू इल्ल. ईग इवनु ऎल्लिबेकादरू होगलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धारयामीत्यनेनोक्तं ददानीति तथा मया।  
@@ -2847,6 +3337,11 @@ _विकृत बोला—_ राजन्! विरूपने अभ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “विकृत! इवनु निनगॆ निन्न वस्तुवन्नु हिंदिरुगिसुत्तिद्दानॆ मत्तु अदन्नु नीनु स्वीकरिसुत्तिल्ल. इदु ननगॆ अनुचित ऎंदॆनिसुत्तदॆ. आदुदरिंद नन्न अभिप्रायदल्लि नीनु दंडनीयनु. इदरल्लि याव संशयवू इल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददतोऽस्य न गृह्णासि विषमं प्रतिभाति मे।  
@@ -2875,6 +3370,11 @@ _राजाने कहा—_ विकृत! यह तुम्हें 
 <details><summary>Ganguli</summary>
 
 Thou hast my leave.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विकृतनु हेळिदनु: “राजर्षे! नानु इवनिगॆ दानवन्नित्तिद्दॆनु. अदन्नु पुनः हेगॆ नानु हिंदॆ तॆगॆदुकॊळ्ळबहुदु? इदरल्लि नन्नदे अपराधविदॆयॆंदु तिळिदरू नानु कॊट्ट दानवन्नु हिंदॆ तॆगॆदुकॊळ्ळलारॆ. प्रभो! ननगॆ दंडवन्नु आज्ञापिसु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2907,6 +3407,11 @@ _विकृत बोला—_ राजर्षे! मैंने इस�
 "The Brahmana said, 'Thou hast heard, O king, the words of these two. Do thou take without scruple that which I have pledged myself to give thee.'
 
 "The king said, 'This matter is, indeed, as deep (in importance) as an unfathomable pit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विरूपनु हेळिदनु: “विकृत! ऒंदु वेळॆ नानु नीडुवुदन्नु नीनु स्वीकरिसदे इद्दरॆ ई धर्मानुशासक नृपतियु निन्नन्नु बंधिसुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2946,6 +3451,11 @@ _विरूपने कहा—_ विकृत! यदि तुम मे
 How will the pertinacity of this Reciter end?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विकृतनु हेळिदनु: “नीनु केळिदाग नानु निनगॆ कॊट्टिद्दॆ. ईग अदन्नु हेगॆ हिंदॆ तॆगॆदुकॊळ्ळलि? निन्न मेलॆ ननगॆ स्वल्पवू ऋणविल्ल. नानु निनगॆ होगलु अनुमतियन्नु नीडिद्देनॆ. नीनिन्नु होगु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वं मया याचितेनेह दत्तं कथमिहाद्य तत्।  
@@ -2974,6 +3484,11 @@ _विकृत बोला—_ तुम्हारे माँगनेप
 <details><summary>Ganguli</summary>
 
 If I do not accept what has been given by this Brahmana, how shall I avoid being stained with a great sin?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “राजन्! इवरिब्बर मातन्नू नीनु केळिदॆ. नानु निनगॆ कॊडुत्तेनॆंदु एनु प्रतिज्ञॆमाडिद्दॆनो अदर अनुसार नीनु नन्न दानवन्नु विचारिसदॆये स्वीकरिसबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3006,6 +3521,11 @@ _इसी बीचमें जापक ब्राह्मण बोल �
 The royal sage then said unto the two disputants, 'Go ye both, having won your respective objects. I should see that kingly duties, vested in me, may not become futile.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “गहन गुहॆयंतॆ निर्णयिसलागद निगूढ माहाकार्यवु नन्न मुंदॆ प्रस्तुतवागिदॆ. जापकनू कूड नन्नन्नु ऒत्तायिसुत्तिद्दानॆ. मुंदॆ इदर परिणामवेनागबहुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रस्तुतं सुमहत् कार्यमनयोर्गह्वरं यथा।  
@@ -3025,6 +3545,11 @@ _राजाने मन-ही-मन कहा—_ इन दोनोंक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ ई ब्राह्मणन दानवन्नु स्वीकरिसदे इद्दरॆ आ महादोषदिंद हेगे ताने निर्लिप्तनागुत्तेनॆ?””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3057,6 +3582,11 @@ It is settled that kings should observe the duties laid down for them. To my mis
 "The king said, 'Fie on kingly duties, the settled conclusion about the operation of which is even such. I should, however, take what thou givest, for only this reason, viz., rendering the two courses of duty exactly equal.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आग राजर्षियु अवरिब्बरिगॆ हेळिदनु: “नीविब्बरू विवादद निर्णयद नंतरवे इल्लिंद हॊरडि. नन्न बळिबंदु कार्यवागदे नीवु होगबारदु. राजधर्मवु कळंकितवागबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ चोवाच स राजर्षिः कृतकार्यौ गमिष्यथः।  
@@ -3080,6 +3610,11 @@ It is settled that kings should observe the duties laid down for them. To my mis
 <details><summary>Ganguli</summary>
 
 This is my hand, that was never before (stretched forth for acceptance of gifts), is now stretched forth (for acceptance as also) for giving away.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजरिगॆ स्वधर्मवन्ने पालिसबेकु. इदे निश्चयवु. आदरॆ गहनवाद ब्राह्मणधर्मवु जितेंद्रियनल्लद नन्नन्नु प्रवेशिसिबिट्टितु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3106,6 +3641,11 @@ This is my hand, that was never before (stretched forth for acceptance of gifts)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “नीनु याचिसिरुव मत्तु नानु कॊडुत्तेनॆंदु प्रतिज्ञॆमाडिरुव ई जपफलवन्नु निनगॆ कॊडबेकॆंदु धारणॆमाडिकॊंडिद्देनॆ. शीघ्रवागि अदन्नु प्रतिग्रहिसु. अदन्नु नीनु तॆगॆदुकॊळ्ळदे इद्दरॆ निन्नन्नु शपिसुत्तेनॆ ऎन्नुवुदरल्लि संशयविल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3137,6 +3677,11 @@ _ब्राह्मणने कहा—_ राजन्! आपने ज�
 Give me what thou owest me.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “यावुदरिंद इंदु ई परणामवुंटागिदॆयो आ राजधर्मक्के धिक्कार! ब्राह्मण मत्तु ननगॆ समान फलवु हेगॆ प्राप्तवागबल्लदु ऎंब उद्देशदिंद ननगॆ ई दानवन्नु स्वीकरिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धिग्राजधर्मं यस्यायं कार्यस्येह विनिश्चयः।  
@@ -3162,6 +3707,11 @@ _राजाने कहा—_ धिक्कार है राजधर�
 [^g12_12_199_53_n1]
 
 [^g12_12_199_53_n1]: This verse also seems to be very obscure. The king's natural inclination, it seems, prompts him to oblige the Brahmana by accepting his gift. The ordinances about kingly duties restrain him. Hence his condemnation of those duties. In the second line, he seems to say that he is morally bound to accept the gift, and intends to make a gift of his own merits in return. The result of this act, he thinks, will be to make both courses of duty (viz., the Kshatriya, and the Brahmana's) produce the same kind of rewards in the next world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विप्र! हिंदॆ यार ऎदिरू चाचदे इद्द ई कैयन्नु नीनु ऎरॆद धारॆयन्नु स्वीकरिसलु निन्न मुंदॆ चाचुत्तिद्देनॆ. अदन्नु ननगॆ नीडबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3203,6 +3753,11 @@ _राजाने कहा—_ धिक्कार है राजधर�
 "Virupa said, 'Know, O king, that we two are Desire and Wrath. It hath been by us that thou hast been induced to act in this way. Thou hast made a gift in return to the Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “संहितॆयन्नु जपिसि याव गुणगळन्नु नानु संग्रहिसिद्दॆनो अवॆल्लवन्नू स्वीकरिसु. इदल्लदॆयू नन्नल्लि इन्नू पुण्यविद्दरॆ अदन्नू नीनु स्वीकरिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संहितां जपता यावान् गुणः कश्चित् कृतो मया।  
@@ -3227,6 +3782,11 @@ _ब्राह्मणने कहा—_ राजन्! मैंने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “द्विजोत्तम! नन्न कैगळ मेलॆ ई संकल्पद जलवु बिद्दिदॆ. नन्न मत्तु निन्न पुण्यगळु समवागलि मत्तु नाविब्बरू ऒट्टिगे अदन्नु उपभोगिसुवंतागलि. ई उद्देशदिंद नीनु नानु कॊडुव दानवन्नू स्वीकरिसबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3263,6 +3823,11 @@ _राजाने कहा—_ द्विजश्रेष्ठ! मे�
 Let there be equality between thee and this regenerate person in respect of regions--of felicity in the next world. This Vikrita really does not owe me anything. We appealed to thee for thy own sake. Time, Dharma, Mrityu, and we two, have examined everything about thee, here in thy very presence, by producing this friction between thee and that Brahmana. Go now, as thou choosest, to those regions of felicity which thou hast won by means of thy deeds.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विरूपनु हेळिदनु: “नाविब्बरू काम-क्रोधगळॆंदु तिळि. नावे निन्नन्नु ई कार्यदल्लि तॊडगिसिदॆवु. इब्बरू ऒट्टिगे भोगिसुव मातन्नु नीनु हेळिदॆयल्ल अदरंतॆ निनगॆ मत्तु ई ब्राह्मणनिगॆ ऒंदे समनाद लोकवु प्राप्तवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामक्रोधौ विद्धि नौ त्वमावाभ्यां कारितो भवान्।  
@@ -3289,6 +3854,11 @@ _विरूपने कहा—_ राजन्! आपको विदि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई नन्न जॊतॆगिरुववनु एनन्नू धारणॆमाडिल्ल अथवा नन्न मेलॆ इवन याव ऋणवू इल्ल. निन्नन्नु परीक्षिसलोसुगवे नावु ई आटवन्नु आडिदॆवु. काल, धर्म, मृत्यु, काम, क्रोध मत्तु नीविब्बरू – इवरॆल्लरल्लि यारु हॆच्चॆंबुदर कुरितु निन्न समक्षमदल्लिये परीक्षॆयु नडॆयितु. ईग नीनु निन्न पुण्यकर्मगळिंद जयिसिरुव पुण्य लोकगळल्लि याव लोकक्कॆ होगबयसुत्तीयो आ लोकगळिगॆ होगबहुदु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3332,6 +3902,11 @@ _विरूपने कहा—_ राजन्! आपको विदि�
 "Bhishma continued, 'I have now told thee how Reciters obtain the fruits (of their recitation) and what, indeed, is their end, what the spot, and what the regions, that a Reciter may win.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “जापकरिगॆ दॊरॆयुव फलगळ कुरितु नानु निनगॆ वर्णिसिद्देनॆ. जापकनु याव गति, स्थान मत्तु लोकगळन्नु गॆल्लुत्तानॆ ऎन्नुवुदन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जापकानां फलावाप्तिर्मया ते सम्प्रदर्शिता।  
@@ -3369,6 +3944,11 @@ _भीष्मजी कहते हैं—_ राजन्! जापक�
 A Reciter of Gayatri goes to the supreme god Brahman, or repairs to Agni or enters the region of Surya. If he sports there in his (new) energetic form, then stupefied by such attachment, he catches the attributes of those particular regions. The same becomes the case with him if he goes to Soma, or Vayu, or Earth, or Space. The fact is, he dwells in all these, with attachment, and displays the attributes peculiar to those regions. If, however, he goes to those regions after having freed himself from attachments, and feels a. mistrust (respecting the felicity he enjoys) and wishes for That Which is Supreme and Immutable, he then enters even That. In that case he attains to the ambrosia of ambrosia, to a state free from desire and destitute of separate consciousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संहितॆय स्वाध्यायियु परमेष्ठि ब्रह्मन लोकक्कॆ होगुत्तानॆ अथवा अग्नियल्लि सेरिकॊळ्ळुत्तानॆ अथवा सूर्यनन्नु प्रवेशिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रयाति संहिताध्यायी ब्रह्माणं परमेष्ठिनम्।  
@@ -3399,6 +3979,11 @@ A Reciter of Gayatri goes to the supreme god Brahman, or repairs to Agni or ente
 He becomes Brahma's self freed from the influence of opposites, happy, tranquil, and without pain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तेजोमय शरीरदिंद कूडिदवनागि आ लोकदल्लि संचरिसुत्ता रागदिंद मोहितनागि अदे गुणगळन्नु मैगूडिसिकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तैजसेन भावेन यदि तत्र रमत्युत।  
@@ -3423,6 +4008,11 @@ He becomes Brahma's self freed from the influence of opposites, happy, tranquil,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ रागयुक्तनादवनु सोमलोक, वायुलोक, भूमिलोक मत्तु अंतरिक्षलोकगळ योग्य शरीरवन्नु धरिसि अल्लि वासिसुत्तानॆ मत्तु आ लोकगळलिरुव गुणगळन्नु आचरिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3452,6 +4042,11 @@ He becomes Brahma's self freed from the influence of opposites, happy, tranquil,
 <details><summary>Ganguli</summary>
 
 Indeed, he attains to, that condition which is free from pain, which is tranquillity's self, which is; called Brahma, whence there is no return, and which is styled the One and Immutable.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ लोकगळ उत्कृष्टतॆयल्लियू अवनिगॆ संशयवागि अल्लिंद विरक्तनादरॆ अवनु परम अव्यय मोक्षवन्नु इच्छिसि पुनः अदे परमेष्ठी ब्रह्मनन्नु प्रवेशिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3484,6 +4079,11 @@ Indeed, he attains to, that condition which is free from pain, which is tranquil
 He becomes freed from the four means of apprehension, the six conditions, and also the other six and ten attributes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमृतदिंद अमृतवन्नु पडॆदुकॊंड अवनु निष्कामनागि निरंकारियागिरुत्तानॆ. ब्रह्मभूतनाद अवनु निर्द्वंद्वनू, सुखियू, शांतनू मत्तु निरामयनू आगिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमृताच्चामृतं प्राप्तः शान्तीभूतो निरात्मवान्।  
@@ -3514,6 +4114,11 @@ He becomes freed from the four means of apprehension, the six conditions, and al
 Transcending the Creator (Brahman), he attains to absorption into the One Supreme Soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मस्थानवु हुट्टु-सावुगळिंद रहितवादुदु. अखंडवु, अविनाशियु मत्तु ॐकार संज्ञकवादुदु. अदुःखवू, अजरवू आगिरुव आ शांत स्थानवन्नु जापकनु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मस्थानमनावर्तमेकमक्षरसंज्ञकम् ।  
@@ -3538,6 +4143,17 @@ Transcending the Creator (Brahman), he attains to absorption into the One Suprem
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जापकनु आ पुरुषनन्नू अतिक्रमिसि नाल्कु लक्षणगळिंद[^bmr_12_192_192_10], आरु गुणगळिंद[^bmr_12_192_192_11] मत्तु हदिनारु गुणगळिंद[^bmr_12_192_192_12] रहितवाद आकाशतत्त्ववन्नु हॊंदुत्तानॆ.
+
+[^bmr_12_192_192_10]: नाल्कु लक्षणगळ विषयवागि श्रुतियल्लि हीगिदॆ: न दृष्टेर्द्रष्टारं पश्येर्न श्रुतेः श्रोतारं शृणुया न मतेर्मंतारमन्वीया न विज्ञातेर्विज्ञातारं विजानीयाः।।   (गीता प्रॆस्/भारत दर्शन).
+
+[^bmr_12_192_192_11]: क्षुत्पिपासाशोकमोहजरामृत्युगळु (भारत दर्शन).
+
+[^bmr_12_192_192_12]: ऐदु ज्ञानेंद्रियगळु, ऐदु कर्मेंद्रियगळु, पंचप्राणगळु मत्तु मनस्सु (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3573,6 +4189,13 @@ Transcending the Creator (Brahman), he attains to absorption into the One Suprem
 <details><summary>Ganguli</summary>
 
 Or, if under the influence of attachments, he wishes not for such absorption, but desires to have a separate existence as dependent on that Supreme Cause of everything, then obtains the fruition of everything for which he cherishes a wish.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जापकनु बयसिदुदॆल्लवन्नू पडॆदुकॊळ्ळुत्तानॆ. मनसारॆ यावुदन्नु प्रार्थिसुवनो अदन्ने पडॆदुकॊळ्ळुत्तानॆ. [^bmr_12_192_192_13]
+
+[^bmr_12_192_192_13]: नेच्छति (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3615,6 +4238,11 @@ Or, if he looks (with aversion) upon all regions of felicity, which have been (a
 called hells, he then, driving off desire and freed from everything, enjoys supreme felicity even in those very regions. Thus, O monarch, I have discoursed to thee about the end attained by Reciters. I have told thee everything. What else thou wishest to hear?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा सर्व लोकगळन्नू नरकगळॆंदे तिळिदु अवुगळ कुरितु निःस्पृहनागिद्दु मुक्तनागुव जापकनु परब्रह्मनल्लिये रमिसि सुखियागिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा चेक्षते लोकान् सर्वान् निरयसंज्ञितान्।  
@@ -3640,6 +4268,11 @@ called hells, he then, driving off desire and freed from everything, enjoys supr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! हीगॆ जापकन गतिय कुरितु ऎल्लवन्नू निनगॆ हेळिद्देनॆ. इन्नू एनन्नु केळलु बयसुत्तीयॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेषा महाराज जापकस्य गतिर्यथा।  
@@ -3649,6 +4282,11 @@ called hells, he then, driving off desire and freed from everything, enjoys supr
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज! इस प्रकार यह जापककी गति बतायी गयी है। यह सारा प्रसंग मैंने कह सुनाया। अब तुम और क्या सुनना चाहते हो?॥१२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि जापकोपाख्यान ऎन्नुव नूरातॊंभत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

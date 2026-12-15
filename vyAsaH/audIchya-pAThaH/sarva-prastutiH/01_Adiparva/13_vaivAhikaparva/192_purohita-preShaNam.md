@@ -23,6 +23,11 @@ title_full = "192 धृष्टद्युम्नके द्वारा 
 
 धृष्टद्युम्नके द्वारा द्रौपदी तथा पाण्डवोंका हाल सुनकर राजा द्रुपदका उनके पास पुरोहितको भेजना तथा पुरोहित और युधिष्ठिरकी बातचीत
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दृष्टद्युम्ननु तन्न तंदॆगॆ कृष्णॆयन्नु यारु पडॆदरु मत्तु एनायितु ऎन्नुवुदन्नु वरदिमाडिदुदु (1-13). प्रहृष्ट द्रुपदनिंद कळुहिसल्पट्ट पुरोहितनु पांडवरल्लिगॆ बंदु संदेशवन्नु नीडिदुदु (14-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -43,6 +48,11 @@ title_full = "192 धृष्टद्युम्नके द्वारा 
 <details><summary>Ganguli</summary>
 
 (Vaivahika Parva)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई मातुगळन्नु केळि संतोषगॊंड सोमकर प्रभॆ राजपुत्र धृष्टद्युम्ननु तन्न तंदॆगॆ कृष्णॆयन्नु यारु पडॆदरु मत्तु एनायितु ऎन्नुवुदन्नु वरदिमाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -82,6 +92,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“कॆंपु मत्तु अगल सुंदर कण्णुगळ, कृष्णाजिनदल्लिद्दू देवसमानरूपि, अग्र धनुस्सिगॆ दारवन्नु कट्टि गुरियन्नु कॆळक्कुरुळिसिद आ युवकनु वज्रियु सर्व देवर्षि ऋषिगळिंद सुत्तुवरॆयल्पट्टु दितिय मक्कळन्नु गमनिसदे हेगॆ होगुत्तानो हागॆ अल्लि नॆरदिद्द यारन्नू गमनिसदे ब्राह्मण हिरियरिंद सुत्तुवरॆयल्पट्टु प्रशंसनॆगॊळ्ळुत्ता अवसरदल्लि अल्लिंद हॊरटुहोदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -127,6 +142,13 @@ _धृष्टद्युम्न बोले—_ महाराज! ज�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Thus addressed Dhrishtadyumna, that foremost of the Lunar princes, cheerfully said unto his father all that had happened and by whom Krishna had been won. And the prince said, 'With large, red eyes, attired in deer-skin, and resembling a celestial in beauty, the youth who strung that foremost of bows and brought down to the ground the mark set on high, was soon surrounded by the foremost of Brahmanas who also offered him their homage for the feat he had achieved. Incapable of bearing the sight of a foe and endued with great activity, he began to exert his prowess.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदन्नु सहिसलागद नराधिपरु क्रुद्धरागि अवन मेलॆ बीळुत्तिरलु कृष्णॆयु कॆळगिळिदिद्द अवन जिनद तुदियन्नु हिडिदु नागवधुवु नागवन्नु हेगो हागॆ संतोषदिंद हिंबालिसिदळु.
+
+आग पार्थिवराजमध्यदल्लिद्द ओर्वनु दॊड्डदागि बॆळॆदिद्द वृक्षवॊंदन्नु भूमियिंद कित्तु कृद्ध अंतकनु प्राणभृतर मेलॆ हेगो हागॆ आ पार्थिवगणद मेलॆ ऎरगि पलायनहोगुवंतॆ माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -175,6 +197,11 @@ _धृष्टद्युम्न बोले—_ महाराज! ज�
 And surrounded by the Brahmanas he resembled the thunder-wielding Indra standing in the midst of the celestials, and the Rishis. And like a she-elephant following the leader of a herd, Krishna cheerfully followed that youth catching hold of his deer-skin. Then when the assembled monarchs incapable of bearing that sight lose up in wrath and advanced for fight, there rose up another hero who tearing up a large tree rushed at that concourse of kings, felling them right and left like Yama himself smiting down creatures endued with life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरेंद्र! पार्थिवरु नोडुत्तिद्दंतॆये चंद्रसूर्यरंतॆ हॊळॆयुत्तिद्द आ इब्बरु नरव्याघ्ररु कृष्णॆयन्नु करॆदुकॊंडु पुरद हॊरगिरुव भार्गवकर्मशालॆगॆ हॊरटुहोदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ पार्थिवानां मिषतां नरेन्द्र  
@@ -198,6 +225,11 @@ And surrounded by the Brahmanas he resembled the thunder-wielding Indra standing
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि अग्निय ज्वालॆयंतॆ बॆळगुत्तिद्द, नन्न मतदंतॆ अवर तायियु, कुळितुकॊंडिद्दळु. अवळ सुत्तलू कुळितुकॊंड अग्निसमान मूवरु नरप्रवीररु अग्निगळंतॆ तोरुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -228,6 +260,11 @@ And surrounded by the Brahmanas he resembled the thunder-wielding Indra standing
 Then, O monarch, the assembled kings stood motionless and looked at that couple of heroes, while they, resembling the Sun and the Moon, taking Krishna with them, left the amphitheatre and went into the abode of a potter in the suburbs of the town, and there at the potter's abode sat a lady like unto a flame of fire who, I think, is their mother. And around her also sat three other foremost of men each of whom was like unto fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बरू अवळ पादक्कॆ अभिवंदिसिदरु मत्तु अवळन्नु अभिवंदिसलु कृष्णॆगू हेळिदरु. अल्लिये निंतु कृष्णॆयन्नु ऒप्पिसि आ नरव्याघ्ररु भिक्षॆगॆंदु हॊरटुहोदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यास्ततस्तावभिवाद्य पादौ  
@@ -256,6 +293,11 @@ Then, O monarch, the assembled kings stood motionless and looked at that couple 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णॆयु अवरिंद भिक्षवन्नु तॆगॆदुकॊंडु बलियन्नु माडि ब्राह्मणरिगॆ नीडिदळु. नंतर अदन्नु आ वृद्धॆगॆ मत्तु नरप्रवीररिगॆ नीडि, तानू ऊटमाडिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -297,6 +339,11 @@ Then, O monarch, the assembled kings stood motionless and looked at that couple 
 And the couple of heroes having approached her paid homage unto her feet, and they said unto Krishna also to do the same. And keeping Krishna with her, those foremost of men all went the round of eleemosynary visits. Some time after when they returned, Krishna taking from them what they had obtained as alms, devoted a portion thereof to the gods, and gave another portion away (in gift) to Brahmanas. And of what remained after this, she gave a portion to that venerable lady, and distributed the rest amongst those five foremost of men. And she took a little for herself and ate it last of all. Then, O monarch, they all laid themselves down for sleep, Krishna lying along the line of their feet as their nether pillow. And the bed on which they lay was made of kusa grass upon which was spread their deer-skins. And before going to sleep they talked on diverse subjects in voices deep as of black clouds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! अवरॆल्लरू अवर दर्भॆ मत्तु जिनगळन्नु नॆलद मेलॆ हासि अल्लिये मलगिकॊंडरु. कृष्णॆयु अवर चरणगळ कडॆयल्लि कालुदिंबागि मलगिकॊंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुप्तास्तु ते पार्थिव सर्व एव  
@@ -331,6 +378,11 @@ And the couple of heroes having approached her paid homage unto her feet, and th
 The talk of those heroes indicated them to be neither Vaisyas nor Sudras, nor Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर अवरु कालमेघवु गर्जिसुवंतॆ विचित्र मातुकथॆगळन्नाडिदरु. आ मातुगळु वैश्यरु आडुव मातुगळंतिरलिल्ल. आ वीररु ब्राह्मणरंतॆयू मातनाडिकॊळ्ळुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते नर्दमाना इव कालमेघाः  
@@ -358,6 +410,11 @@ The talk of those heroes indicated them to be neither Vaisyas nor Sudras, nor Br
 <details><summary>Ganguli</summary>
 
 Without doubt, O monarch, they are bulls amongst Kshatriyas, their discourse having been on military subjects.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु निस्संशयवागियू क्षत्रिय पुंगवरे. याकॆंदरॆ राजन्! अवरु युद्धद कुरितु मातनाडुत्तिद्दरु. नम्म आसॆयु निश्चयवागियू पूरैसिदॆ ऎन्नुवुदु व्यक्तवागिदॆ. पार्थरु आ बॆंकियिंद तप्पिसिकॊंडिद्दरॆंदु केळुत्तेवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -390,6 +447,11 @@ Without doubt, O monarch, they are bulls amongst Kshatriyas, their discourse hav
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धनुस्सन्नु बिगिदु हेगॆ लक्ष्यवन्नु हॊडॆयलायितो, योद्धन शक्तियिंद हेगॆ आ यंत्रवन्नु कॆळगुरिळिसलायितो, मत्तु परस्पररल्लि अवरु हेगॆ मातनाडिकॊळ्ळुत्तिद्दरो इवॆल्लवुगळू अवरु निजवागियू अडगिरुव पार्थरॆंदु सूचिसुत्तवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा हि लक्ष्यं निहतं धनुश्च  
@@ -413,6 +475,11 @@ Without doubt, O monarch, they are bulls amongst Kshatriyas, their discourse hav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग राज द्रुपदनु प्रहृष्टनागि तक्षणवे तन्न पुरोहितनन्नु अल्लिगॆ कळुहिसिदनु: “नीवु यारॆंदु नावु तिळिदिद्देवॆ. ऎल्लियादरू नीवु महात्म पांडुविन मक्कळिरबहुदे? ऎंदु होगि केळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -454,6 +521,11 @@ Without doubt, O monarch, they are bulls amongst Kshatriyas, their discourse hav
 It seems, O father, that our hope hath been fructified, for we have heard that the sons of Kunti all escaped from the conflagration of the house of lac. From the way in which the mark was shot down by that youth, and the strength with which the bow was strung by him, and the manner in which I have heard them talk with one another proves conclusively, O monarch, that they are the sons of Pritha wandering in disguise.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरोहितनु नृपतिय वाक्यगळन्नु तॆगॆदुकॊंडु होगि अवरन्नु प्रशंसिसिदनु. नृपतियु हेगॆ हेळि कळुहिसिद्दनो समग्र ऎल्लवन्नू क्रमवत्तागि हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहीतवाक्यो नृपतेः पुरोधा  
@@ -478,6 +550,11 @@ It seems, O father, that our hope hath been fructified, for we have heard that t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“अवनीश्वर पांचालराज द्रुपदनु वरार्ह निम्मन्नु तिळियलु बयसुत्तानॆ. लक्ष्यवन्नु हॊडॆदु कॆळगुरिळिसिदवनन्नु नोडिद अवन हर्षक्कॆ अंत्यवे काणुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विज्ञातुमिच्छत्यवनीश्वरो वः  
@@ -501,6 +578,11 @@ It seems, O father, that our hope hath been fructified, for we have heard that t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निम्म हिन्नॆलॆ ज्ञातिकुलवन्नु हेळिकॊंडु निम्म द्वेषिगळ तलॆयमेलॆ कालन्निडि मत्तु सहानुग पांचालराजन ई हृदयवन्नु संतोषदिंद तुंबिसिरि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -542,6 +624,11 @@ It seems, O father, that our hope hath been fructified, for we have heard that t
 "Hearing these words of his son, king Drupada became exceedingly glad, and he sent unto them his priest directing him to ascertain who they were and whether they were the sons of the illustrious Pandu. Thus directed, the king's priest went unto them and applauding them all, delivered the king's message duly, saying, 'Ye who are worthy of preference in everything, the boon-giving king of the earth--Drupada--is desirous of ascertaining who ye are.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज पांडुवु राज द्रुपदनिगॆ प्रियसखनागिद्दु अत्मसमनागिद्दनु. “नन्न ई मगळु आ कौरवन सॊसॆयागबेकॆंबुदे नन्न आसॆयागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डुर्हि राजा द्रुपदस्य राज्ञः  
@@ -575,6 +662,11 @@ It seems, O father, that our hope hath been fructified, for we have heard that t
 <details><summary>Ganguli</summary>
 
 Beholding this one who hath shot down the mark, his joy knoweth no bounds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनिंदितांगरे! पृथुदीर्घबाहु अर्जुनने नन्न सुतॆयन्नु धर्मपूर्वक विवाहवागलि” ऎंब ई आसॆयु राज द्रुपदन हृदयदल्लि यावागलू नॆलॆसित्तु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -635,6 +727,11 @@ King Pandu was the dear friend of Drupada and was regarded by him as his counter
 nothing more conducive to fame and virtue, so far as Drupada is concerned.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति तन्न मातुगळन्नु हेळि विनीतनागि निंतिद्द पुरोहितनन्नु नोडिद राजनु “इवनिगॆ पाद्य मत्तु अर्घ्यगळन्नु नीडु!” ऎंदु हत्तिरदल्लिद्द भीमनिगॆ आज्ञॆयन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोक्तवाक्यं हि पुरोहितं स्थितं  
@@ -669,6 +766,13 @@ nothing more conducive to fame and virtue, so far as Drupada is concerned.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“राज द्रुपदन पुरोहितनु मान्यनु. अवनिगॆ अधिक पूजॆयन्ने नीडोण!” नरेंद्र! भीमनु हागॆये माडलु अवनू कूड आ पूजॆयन्नु प्रतिसंग्रहिसिदनु.
+
+पुरोहितनु सुखोपविष्टनागलु, युधिष्ठिरनु ब्राह्मणनिगॆ हेळिदनु: “पांचालराजनु तन्न मगळन्नु तन्न धर्मदंतॆ, इष्टविद्दु संतोषदिंद कॊट्टिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमस्ततस्तत् कृतवान् नरेन्द्र  
@@ -692,6 +796,11 @@ nothing more conducive to fame and virtue, so far as Drupada is concerned.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राज द्रुपदनु अवळिगॆ ऒंदु शुल्कवन्नु इट्टिद्दनु मत्तु अदर प्रकारवे ई वीरनु अवळन्नु गॆद्दिद्दानॆ. अवन जाति, जीवनशिल्प, कुल अथवा गोत्रद कुरितु यावुदे रीतिय मनस्थापवू उंटागबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -729,6 +838,11 @@ nothing more conducive to fame and virtue, so far as Drupada is concerned.'
 <details><summary>Ganguli</summary>
 
 "Having said this, the priest remained silent and humbly waited for an answer. Beholding him sitting thus, the king Yudhishthira commanded Bhima who sat near, saying, 'Let water to wash his feet with and the Arghya be offered unto this Brahmana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कार्मुकवन्नु बिगिदु लक्ष्यवन्नु गुरियिट्टु हॊडॆदु ई महात्मनु पार्थिवसंघमध्यदल्लि कृष्णॆयन्नु गॆद्दिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -771,6 +885,11 @@ nothing more conducive to fame and virtue, so far as Drupada is concerned.'
 He is king Drupada's priest and, therefore, worthy of great respect. We should worship him with more than ordinary reverence.' Then, O monarch, Bhima did as directed. Accepting the worship thus offered unto him, the Brahmana with a joyous heart sat at his ease. Then Yudhishthira addressed him and said, 'The king of the Panchalas hath, by fixing a special kind of dower, given away his daughter according to the practice of his order and not freely. This hero hath, by satisfying that demand, won the princess. King Drupada, therefore, hath nothing now to say in regard to the race, tribe, family and disposition of him who hath performed that feat. Indeed, all his queries have been answered by the stringing of the bow and the shooting down of the mark. It is by doing what he had directed that this illustrious hero hath brought away Krishna from among the assembled monarchs. In these circumstances, the king of the Lunar race should not indulge in any regrets which can only make him unhappy without mending matters in the least. The desire that king Drupada hath all along cherished will be accomplished for his handsome princess who beareth, I think, every auspicious mark.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगिरुवाग राज सोमकनु इंदु संतापवन्नू अथवा असुखवन्नू पडॆयुवुदु सरियल्ल. आदरू राज द्रुपदन बयकॆयु पार्थिवनिगॆ निजवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामश्च योऽसौ द्रुपदस्य राज्ञः  
@@ -805,6 +924,11 @@ He is king Drupada's priest and, therefore, worthy of great respect. We should w
 None that is weak in strength could string that bow, and none of mean birth and unaccomplished in arms could have shot down the mark.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण! नन्न अभिप्रायदंतॆ रूपवति ई नरेंद्रकन्यॆयु अप्राप्यळु. याकॆंदरॆ याव मंदबलशालियू आ धनुवन्नु आ रीतियल्लि बिगिदु कट्टलु शक्यविरलिल्ल. अथवा अस्त्रगळन्नु अरियदे इद्दवनिंद अथवा हीनजनिंद आ रीति लक्ष्यवन्नु बीळिसुवुदु शक्यविरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तद् धनुर्मन्दबलेन शक्यं  
@@ -832,6 +956,11 @@ None that is weak in strength could string that bow, and none of mean birth and 
 <details><summary>Ganguli</summary>
 
 It behoveth not, therefore, the king of the Panchalas to grieve for his daughter today. Nor can anybody in the world undo that act of shooting down the mark. Therefore the king should not grieve for what must take its course.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद इंदु पांचालराजनिगॆ तन्न मगळ कारणदिंद यावुदे रीतिय दुःखवू आगबारदु. मत्तु इवनु आ चिह्नॆयन्नु हॊडॆदु कॆळगुरुळिसिद ऎन्नुवुदन्नु भुवियल्लिरुव याव मानवनू बदलायिसलार.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -863,6 +992,11 @@ It behoveth not, therefore, the king of the Panchalas to grieve for his daughter
 "While Yudhishthira was saying all this, another messenger from the king of the Panchalas, coming thither in haste, said, 'The (nuptial), feast is ready.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हीगॆ हेळलु पांचालराजन कडॆयिंद ऎरडनॆय इन्नॊब्बनु आतुरदिंद बंदु “भोजनवु सिद्धवागिदॆ!” ऎंदु निवेदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवत्येव युधिष्ठिरे तु  
@@ -874,6 +1008,13 @@ It behoveth not, therefore, the king of the Panchalas to grieve for his daughter
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजा युधिष्ठिर यों कह ही रहे थे कि पांचालराज द्रुपदके पाससे एक दूसरा मनुष्य यह समाचार देनेके लिये शीघ्रतापूर्वक आया कि ‘राजभवनमें आपलोगोंके लिये भोजन तैयार है’॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि स्वयंवरपर्वदल्लि पुरोहितयुधिष्ठिरसंवाददल्लि नूराऎंभत्तैदनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि स्वयंवरपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-0/18, उपपर्वगळु-12/100, अध्यायगळु-184/1995, श्लोकगळु-6011/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "023 देवता और पितरोंके कार्�
 
 देवता और पितरोंके कार्यमें निमन्त्रण देने योग्य पात्रों तथा नरकगामी और स्वर्गगामी मनुष्योंके लक्षणोंका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पितृ-देवकार्यगळल्लि सुरर्षिगळु एनन्नु विहिसिद्दारॆ ऎन्नुव युधिष्ठिरन प्रश्नॆगॆ भीष्मनु देव-पितृकार्यगळिगॆ उत्तम काल, उचित आहारपदार्थगळु (1-11), दानक्कॆ अर्ह ब्राह्मणन वर्णनॆगळन्नु हेळि (12-23),  देव-पितृकार्यगळ  इतर नियमगळन्नु वर्णिसिदुदु (28-47).  देव-पितृकार्यगळल्लि यारिगॆ माडिद दानवु महाफलवन्नु कॊडुत्तदॆ ऎंब युधिष्ठिरन प्रश्नॆगॆ भीष्मनु उत्तरिसुवुदु (48-58). स्वर्ग-नरकगामिगळ वर्णनॆ (59-103).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "023 देवता और पितरोंके कार्�
 "Yudhishthira said, 'I desire thee, O grandsire, to tell me what the ordinances are that have been laid down by the acts touching the deities and the (deceased) ancestors on occasions of Sraddhas.'
 
 "Bhishma said, 'Having purified oneself (by baths and other purificatory acts) and then going through the well-known auspicious rites, one should carefully do all act relating to the deities in the forenoon, and all acts relating to the Pitris in the afternoon. What is given to men should be given in the midday with affection and regard.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! श्राद्धकालदल्लि, देव मत्तु धर्मकार्यगळल्लि सुरर्षिगळु एनन्नु विहिसिद्दारॆ? इदन्नु निन्निंद केळ बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,13 @@ _युधिष्ठिरने पूछा—_ पितामह! दे�
 That gift which is made untimely is appropriated by Rakshasas. Gifts of articles that have been leapt over by any one, o been licked or sucked, that are not given peacefully, that have been seen by women that are impure in consequence of their season having come, do not produce any merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “शौचादिगळन्नु मुगिसि मंगलाचारसंपन्ननागि प्रयत्नपूर्वकवागि पूर्वाह्णदल्लि देवकार्यगळन्नू अपराह्णदल्लि पितृकार्यगळन्नू माडबेकु.
+
+मध्याह्नदल्लि मनुष्य अतिथिगळन्नु सत्करिसबेकु. अकालगळल्लि माडुव कर्मगळु राक्षसर पालिगॆ सेरुवुदॆंदु विद्वांसरु तिळियुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवं पौर्वाह्णिकं कुर्यादपराह्णे तु पैतृकम्।  
@@ -105,6 +122,11 @@ _भीष्मजीने कहा—_ राजन्! मनुष्य�
 Such gifts are regarded as the portion belonging to the Rakshasas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालिनिंद दाटिद आहारपदार्थगळु, रुचिनोडद अडुगॆ, जगळवाडुत्ता माडिद अडुगॆ, रजस्वलॆयर दृष्टिबिद्द अडुगॆ – इवुगळु राक्षसर पालागुवुदॆंदु विद्वांसरु तिळियुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लङ्घितं चावलीढं च कलिपूर्वं च यत् कृतम्।  
@@ -130,6 +152,11 @@ Such gifts are regarded as the portion belonging to the Rakshasas.
 Gifts of articles that have been proclaimed before many people or from which a portion has been eaten by a Sudra, or that have been seen or licked by a dog, form portions of Rakshasas. Food which is mixed with hair or in which there are worms, or which has been stained with spittle or saliva or which has been gazed at by a dog or into which tear-drops have fallen or which has been trodden upon should be known as forming the portion of Rakshasa. Food that has been eaten by a person incompetent to utter the syllable Om, or that has been eaten by a person bearing arms, O Bharata, or that has been eaten by a wicked person should be known to form the portion of Rakshasas. The food that is eaten by a person from which a portion has already been eaten by another, or which is eaten without a part thereof having been offered to deities and guests and children, is appropriated by Rakshasas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! “व्रतभ्रष्टनादवनु ऊटमाडिबिट्टिद्दानॆ!” ऎंदु घोषणॆयाद नंतर ऊटमाडदे बिट्टिद्द अन्न मत्तु नायिमुट्टिद अन्न – इवुगळु राक्षसर पालागुवुदॆंदु विद्वांसरु तिळियुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवघुष्टं च यद् भुक्तमव्रतेन च भारत।  
@@ -149,6 +176,11 @@ Gifts of articles that have been proclaimed before many people or from which a p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कूदलु-कीटगळु बिद्द अन्न, आकळिकॆ-सीनुगळिंद दूषितवाद अन्न, नायिय कण्णिगॆ बिद्द अन्न, अळुत्तलू  अथवा तिरस्कारपूर्वकवागियू नीडिद अन्न – इवुगळु राक्षसर पालागुत्तवॆ ऎंदु विद्वांसरु तिळियुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +206,11 @@ Gifts of articles that have been proclaimed before many people or from which a p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! ॐकारवन्नु उच्चरिसिदॆये उंडु बिट्ट अन्न, शस्त्रधारियु ऊटमाडि बिट्ट अन्न, मत्तु दुरात्मनु ऊटमाडि बिट्ट अन्न – इवुगळु राक्षसर पालागुत्तवॆ ऎंदु विद्वांसरु तिळियुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +242,11 @@ Gifts of articles that have been proclaimed before many people or from which a p
 Such stained food, if offered to the deities and Pitris is never accepted by them but is appropriated by Rakshasas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इतररु तिंदु उळिद मत्तु ताने तिंदु मिक्किरुववु देव-पितृकार्यगळिगॆ बरदे सततवू राक्षसर पालागुत्तवॆ ऎंदु विद्वांसरु तिळियुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परोच्छिष्टं च यद् भुक्तं परिभुक्तं च यद् भवेत्।  
@@ -233,6 +275,13 @@ Such stained food, if offered to the deities and Pitris is never accepted by the
 <details><summary>Ganguli</summary>
 
 The food offered by the three regenerate classes in Sraddhas, in which Mantras are either not uttered or uttered incorrectly and in which the ordinances laid down in the scriptures are not complied with, if distributed to guests and other people, is appropriated by Rakshasas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बैगळुगळन्नु हेळुत्ता, निंदिसुत्ता, मत्तु कोपदिंद सिद्धपडिसिद अडुगॆयु दैव अथवा पितृकार्यगळिगॆ बरदे राक्षसर पालागुत्तवॆ ऎंदु विद्वांसरु तिळियुत्तारॆ.
+
+नरश्रेष्ठ! मंत्रहीनवू क्रियाहीनवू आद अन्नवन्नु मूरुवर्णदवरु श्राद्धदल्लि बडिसिदरॆ अदु राक्षसर पालागुत्तदॆ ऎंदु विद्वांसरु तिळियुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -267,6 +316,11 @@ The food that is distributed to guests without having been previously dedicated 
 "'I have told thee what the portions are of the Rakshasas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आज्याहुतियन्नु माडदे बडिसिद अन्न मत्तु दुराचारियु भुंजिसिद अन्न इवु राक्षसर पालागुत्तवॆ ऎंदु विद्वांसरु तिळियुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आज्याहुतिं विना चैव यत्किंचित् परिविष्यते।  
@@ -299,6 +353,13 @@ The food that is distributed to guests without having been previously dedicated 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! याव आहारगळु राक्षसर पालागुत्तवॆ ऎंदु हेळिद्दायितु. इन्नु मुंदॆ दानक्कॆ अर्हनाद ब्राह्मणनन्नु हेगॆ परीक्षिसबेकु ऎन्नुवुदन्नु केळु.
+
+राजन्! पतितरागिरुव, जडरागिरुव मत्तु उन्मत्तरागिरुव विप्ररन्नु देव अथवा पितृकार्यगळिगॆ आमंत्रिसबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -336,6 +397,11 @@ The food that is distributed to guests without having been previously dedicated 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तॊन्नुरोगविरुववनु, नपुंसक, कुष्टरोगि, क्षयरोगि, मूर्छॆरोगविरुववनु, मत्तु कुरुड इवरु देव-पितृ सत्कार्यगळिगॆ अर्हरल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वित्री क्लीबश्च कुष्ठी च तथा यक्ष्महतश्च यः।  
@@ -360,6 +426,11 @@ The food that is distributed to guests without having been previously dedicated 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चिकित्सकरु, देवालयद अर्चकरु, तोरिकॆगिरुव नियमधारिगळु, मत्तु सोमवन्नु विक्रयिसुववरु श्राद्धद आमंत्रणक्कॆ अर्हरल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -391,6 +462,11 @@ The food that is distributed to guests without having been previously dedicated 
 Listen now to me as I lay down the rules for ascertaining who the Brahmana is that is deserving of gift.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! गायकरु, नर्तकरु, हारुववरु, वादकरु, कथकरु, मत्तु योधकरु कूड श्राद्धद आमंत्रणक्कॆ अर्हरल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गायना नर्तकाश्चैव प्लवका वादकास्तथा।  
@@ -415,6 +491,11 @@ Listen now to me as I lay down the rules for ascertaining who the Brahmana is th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! शूद्रर होतार, शूद्रर अध्यापक, मत्तु शूद्रर शिष्यरू कूड श्राद्धद आमंत्रणक्कॆ अर्हरल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -446,6 +527,11 @@ Listen now to me as I lay down the rules for ascertaining who the Brahmana is th
 All Brahmanas that have been outcasted (on account of the commission of heinous sins), as also Brahmanas that are idiots and out of mind, do not deserve to be invited to Sraddhas in which offerings are made to either the deities or the Pitris. That Brahmana who is afflicted with leucoderma, or he that is destitute of virility, or he that has got leprosy, or he that has got phthisis or he that is labouring under epilepsy (with delusions of the sensorium), or he that is blind, should not, O king, be invited.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! वेतनवन्नु तॆगॆदुकॊंडु वेदवन्नु हेळिकॊडुव मत्तु वेतनवन्नु कॊट्टु वेदवन्नु कलितुकॊळ्ळुव इब्बरू ब्रह्मविक्रयिगळे. आदुदरिंद अवरिब्बरू कूड श्राद्धद आमंत्रणक्कॆ अर्हरागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुयोक्ता च यो विप्रो अनुयुक्तश्च भारत।  
@@ -474,6 +560,11 @@ All Brahmanas that have been outcasted (on account of the commission of heinous 
 <details><summary>Ganguli</summary>
 
 Those Brahmanas that practise the calling of physicians, those that receive regular pay for worshipping the images of deities established by the rich, or live upon the service of the deities, those that are observant of vows from pride or other false motives, and those that sell Soma, do not deserve to be invited. Those Brahmanas that are, by profession, vocalists, or dancers or players or instrumental musicians, or reciters of sacred books, or warriors and athletes, do not, O king, deserve to be invited. Those Brahmanas who pour libations on the sacred fire for Sudras, or who are preceptors of Sudras, or who as servants of Sudra masters, do not deserve to be invited.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! मॊदलु श्रेष्ठ ब्राह्मणनागिद्दुकॊंडु अनंतर नीचवर्णद स्त्रीयन्नु विवाहवाद ब्राह्मणनु सर्वविद्यावंतनागिद्दरू देव-पितृकार्यगळ आमंत्रणक्कॆ अर्हनल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -512,6 +603,15 @@ Those Brahmanas that practise the calling of physicians, those that receive regu
 That Brahmana who is paid for his services as preceptor, or who attends as pupil upon the lectures of some preceptor because of some allowance that is granted to him, does not deserve to be invited, for both of them are regarded as sellers of Vedic lore.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अग्नियन्नु पूजिसद विप्ररु, शववन्नु हॊरुववरु, स्तेनरु[^bmr_13_024_24_1], मत्तु पतितरु[^bmr_13_024_24_2] देव-पितृकार्यगळ आमंत्रणक्कॆ योग्यरल्ल.
+
+[^bmr_13_024_24_1]: ये चापेताः स्वकर्मभ्यः स्तेनास्ते परिकीर्तिताः।   अर्थात् यारु स्ववर्णाश्रमोक्त कर्मगळन्नु माडुवुदिल्लवो अवरु स्तेनरु अथवा कळ्ळरु ऎंदु स्तेन शब्धक्कॆ व्याख्यानविदॆ. (भारत दर्शन)
+
+[^bmr_13_024_24_2]: कर्मणा देहदोषैश्च योनितश्चैव कुत्सिताः।   पतितांस्तान्विजानीयान्महापातकिनश्च ये।।   अर्थात् कर्मदिंदलू, देहदोषगळिंदलू, कुत्सित वंशदल्लि हुट्टिरुवुदरिंदलू, मनुष्यरु पतितरागुत्तारॆ. महापापगळन्नु माडुवुदरिंदलू पतितरागुत्तारॆ. (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनग्नयश्च ये विप्रा मृतनिर्यातकाश्च ये।  
@@ -542,6 +642,13 @@ That Brahmana who is paid for his services as preceptor, or who attends as pupil
 That Brahmana who has been once induced to accept the gift of food in a Sraddha at the very outset, as also he who has married a Sudra wife, even if possessed of every kind of knowledge do not deserve to be invited. Those Brahmanas that are destitute of their domestic fire, and they that attend upon corpses, they that are thieves, and they that have otherwise fallen away do not, O king, deserve to be invited. Those Brahmanas whose antecedents are not known or are vile, and they that are Putrika-putras, do not, O king, deserve to be invited on occasions of Sraddhas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! यार पूर्वापर विषयगळु तिळिदिल्लवो, यारु हिंदॆ सेनॆगळल्लिद्दरो अवरु मत्तु पुत्रिकापूर्वपुत्ररू[^bmr_13_024_24_3] श्राद्धद आमंत्रणक्कॆ अर्हरल्ल.
+
+[^bmr_13_024_24_3]: इवळल्लि हुट्टुव पुत्रनु नन्न मगनागुत्तानॆ” ऎंदु मगळन्नु मदुवॆमाडिकॊट्ट नंतर अवळ मगनन्नु पुत्रिकापूर्वपुत्र ऎन्नुत्तारॆ. (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपरिज्ञातपूर्वाश्च गणपूर्वाश्च भारत ।  
@@ -568,6 +675,13 @@ That Brahmana who has been once induced to accept the gift of food in a Sraddha 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! बड्डिगागि हणवन्नु कॊडुववनु, वार्धुषिक[^bmr_13_024_24_4] नरनु, मत्तु प्राणिगळ क्रय-विक्रयगळन्नु माडुववनु श्राद्धद आमंत्रणक्कॆ अर्हरल्ल.
+
+[^bmr_13_024_24_4]: समर्धं धान्यमादाय महार्धं यः प्रयच्छति।   स वै वार्धुषिको नाम हव्यकव्यबहिष्कृतः।।   अर्थात् अर्धभाग धान्यवन्नु तॆगॆदुकॊंडु पूर्णभाग धान्यवन्नु हिंदिरुगि केळुववनु वार्धुषिकनॆनिसिकॊळ्ळुत्तानॆ. अवनु हव्य-कव्यगळ आमंत्रणक्कॆ योग्यनागुवुदिल्ल. (भारत दर्शन)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -597,6 +711,11 @@ That Brahmana who has been once induced to accept the gift of food in a Sraddha 
 <details><summary>Ganguli</summary>
 
 That Brahmana who gives loans of money, or he who subsists upon the interest of the loans given by him, or he who lives by sale of living creatures, does not deserve, O king, to be invited.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! स्त्रीयर अडियाळागिरुव, शस्त्रास्त्रगळन्नु तयारिसुव, मत्तु जपगळन्नु माडदिरुव ब्राह्मणरू कूड श्राद्धद आमंत्रणक्कॆ अर्हरल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -639,6 +758,11 @@ Persons who have been subjugated by their wives, or they who live by becoming th
 [^g13_13_23_3_n5]: Sometimes the father of a daughter bestows her upon a bridegroom under the contract that the son born of that daughter by her husband should be the son of the daughter's father. Such a son, who is dissociated from the race of his own father, is called a Putrika-putra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! श्राद्ध मत्तु देवताकार्यगळल्लि निर्दिष्ठराद ब्राह्मणर कुरितु हेळिद्देनॆ. इन्नु दानवन्नु कॊडुववन मत्तु प्रतिग्रहिसुववन विषयवागि केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्राद्धे दैवे च निर्दिष्टो ब्राह्मणो भरतर्षभ।  
@@ -669,6 +793,11 @@ Persons who have been subjugated by their wives, or they who live by becoming th
 "'Listen now to me as I mention who the Brahmana is that has been ordained for acts done in honour of the deities and the Pitris.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नियम-व्रतानुष्ठानगळन्नु माडुव, सद्गुणयुक्तरू, सावित्रियन्नु तिळिदवरू, क्रियावंतरू आद ब्राह्मणरु कृषिकरागिद्दरू श्राद्धद आमंत्रणक्कॆ योग्यरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चीर्णव्रता गुणैर्युक्ता भवेयुर्येऽपि कर्षकाः।  
@@ -692,6 +821,11 @@ Persons who have been subjugated by their wives, or they who live by becoming th
 <details><summary>Ganguli</summary>
 
 Indeed, I shall tell thee what those merits, are in consequence of which one may become a giver or a recipient of gifts in Sraddhas (notwithstanding the faults mentioned above). Those Brahmanas that are observant of the rites and ceremonies laid down in the scriptures, or they that are possessed of merit, or they that are conversant with the Gayatri, or they that are observant of the ordinary duties of Brahmanas, even if they happen to betake themselves to agriculture for a living, are capable, O king, of being invited to Sraddhas. If a Brahmana happens to be wellborn, he deserves to be invited to Sraddhas notwithstanding his profession of arms for fighting the battle of others. That Brahmana, however, O son, who happens to betake himself to trade for a living should be discarded (even if possessed of merit). The Brahmana who pours libations every day on the sacred fire, or who resides in a fixed habitation, who is not a thief and who does the duties of hospitality to guests arrived at his house, deserves, O king, to be invited to Sraddhas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! सत्कुलदल्लि जनिसिद द्विजनु क्षात्रधर्मवन्नु अनुसरिसुत्तिद्दरॆ अवनन्नु श्राद्धदल्लि आह्वानिसबहुदु. आदरॆ अवनु वणिजवृत्तियल्लिद्दरॆ श्राद्धक्कॆ करॆयबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -719,6 +853,11 @@ Indeed, I shall tell thee what those merits, are in consequence of which one may
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अग्निहोत्रियू, ग्रामवासी विप्रनू, कळ्ळनल्लदवनू, मत्तु अतिथिसत्कारगळन्नु तिळिदवनू श्राद्धकर्मगळ आमंत्रणक्कॆ योग्यनागिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निहोत्री च यो विप्रो ग्रामवासी च यो भवेत्।  
@@ -742,6 +881,11 @@ Indeed, I shall tell thee what those merits, are in consequence of which one may
 <details><summary>Ganguli</summary>
 
 The Brahmana, O chief of Bharata's race, who recites the Savitri morning, noon, and night, or who subsists upon eleemosynary charity, who is observant of the rites and ceremonies laid down in the scriptures for persons of his order, deserves, O king, to be invited to Sraddhas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! त्रिकालवू सावित्रियन्नु जपिसि भिक्षावृत्तियन्नु माडुत्तिरुववनु श्राद्धकर्मगळ आमंत्रणक्कॆ अर्हनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -770,6 +914,11 @@ The Brahmana, O chief of Bharata's race, who recites the Savitri morning, noon, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अभिवृद्धिस्थानदल्लिद्दु अवनतियन्नु हॊंदुत्तिरुव अथवा अवनतिय स्थानदल्लिद्दु अभिवृद्धियन्नु हॊंदुत्तिरुव अहिंसक अल्पदोषनु श्राद्धद आमंत्रणक्कॆ योग्यनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उदितास्तमितो यश्च तथैवास्तमितोदितः ।  
@@ -794,6 +943,11 @@ The Brahmana, O chief of Bharata's race, who recites the Savitri morning, noon, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! राजन्! दंबरहितनू, तर्कमाडदवनू, ससंज्ञनू मत्तु भिक्षावृत्तियल्लिरुवनू आद ब्राह्मणनु श्राद्धद आमंत्रणक्कॆ योग्यनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -820,6 +974,11 @@ The Brahmana, O chief of Bharata's race, who recites the Savitri morning, noon, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! व्रतियल्लद, जूजुगार, कळ्ळ, प्राणिगळन्नु विक्रयक्कॆ मारुव ब्राह्मणनु नंतर सोमवन्नु कुडिदिद्दरॆ अवनु श्राद्धद आमंत्रणक्कॆ योग्यनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्रती कितवः स्तेनः प्राणिविक्रयिको वणिक्।  
@@ -844,6 +1003,11 @@ The Brahmana, O chief of Bharata's race, who recites the Savitri morning, noon, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! हिंदॆ दारुण कृषिकर्मगळिंद धनवन्नु गळिसि नंतर सर्व अतिथिगळन्नू सत्करिसुव ब्राह्मणनु श्राद्धद आमंत्रणक्कॆ योग्यनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -870,6 +1034,11 @@ The Brahmana, O chief of Bharata's race, who recites the Savitri morning, noon, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वेदवन्नु विक्रयिसि गळिसिद, स्त्रीयु संपादिसिद मत्तु हेडितनदिंद संपादिसिद धनवन्नु पितृ-देवता कार्यगळल्लि दाननीडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मविक्रयनिर्दिष्टं स्त्रिया यच्चार्जितं धनम्।  
@@ -894,6 +1063,11 @@ The Brahmana, O chief of Bharata's race, who recites the Savitri morning, noon, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! श्राद्धकर्मवन्नु माडिसुवाग मत्तु समाप्तगॊळिसुवाग द्विजनु तत्कालोचित वाक्यगळन्नु हेळदिद्दरॆ अवनिगॆ गोविन विषयदल्लि सुळ्ळुहेळिद पापवु दॊरॆयुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -923,6 +1097,11 @@ The Brahmana, O chief of Bharata's race, who recites the Savitri morning, noon, 
 <details><summary>Ganguli</summary>
 
 That Brahmana who having earned wealth in the morning becomes poor in the afternoon, or who poor in the morning becomes wealthy in the evening or who is destitute of malice, or is stained by a minor fault, deserves, O king, to be invited to Sraddhas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! याव दिन सत्पात्र ब्राह्मण, मॊसरु, तुप्प मत्तु अमवास्यॆ, मत्तु अरण्यमृगद मांस इवु प्राप्तवागुववो अदे श्राद्धक्कॆ प्रशस्त कालवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1031,6 +1210,11 @@ One who is not observant of vows, or who is addicted to falsehood (in both speec
 The time for performing Sraddha, O Yudhishthira, is that when one obtains a good Brahmana and curds and ghee and the sacred day of the new moon, and the meat of wild animals such as deer and others. Upon the completion of a Sraddha performed by a Brahmana the word Swadha should be uttered.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणन श्राद्धवु मुगियुवल्लि “अस्तु स्वधा” ऎंदु हेळिदरॆ मत्तु क्षत्रियन श्राद्धवु मुगियुवाग “पितरः प्रीयंतां” ऎंदु हेळिदरॆ पितृगळु संतृप्तरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्राद्धापवर्गे विप्रस्य स्वधा वै मुदिता भवेत्।  
@@ -1059,6 +1243,11 @@ The time for performing Sraddha, O Yudhishthira, is that when one obtains a good
 <details><summary>Ganguli</summary>
 
 If performed by a Kshatriya the words that should be uttered are--Let thy Pitris be gratified.--Upon the completion of a Sraddha performed by a Vaisya, O Bharata, the words that should be uttered are--Let everything become inexhaustible.--Similarly, upon the conclusion of a Sraddha performed by a Sudra, the word that should be uttered is Swasti,--In respect of a Brahmana, the declaration regarding Punyaham should be accompanied with the utterance of the syllable Om.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! वैश्यन श्राद्धकर्मवु मुगिदल्लि “श्राद्धं अक्षय्यमस्तु” ऎन्नबेकु. भारत! शूद्रन श्राद्धकर्मवु मुगिदल्लि “स्वस्ति” ऎंदु हेळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1090,6 +1279,15 @@ If performed by a Kshatriya the words that should be uttered are--Let thy Pitris
 <details><summary>Ganguli</summary>
 
 In the case of a Kshatriya, such declaration should be without the utterance of syllable Om.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवकार्यगळल्लि ब्राह्मणन मनॆयल्लि ॐकारसहित[^bmr_13_024_24_5] पुण्याहवाचनवन्नू क्षत्रियन मनॆयल्लि ॐकाररहितवाद[^bmr_13_024_24_6] पुण्याहवाचनवन्नू माडबेकु ऎंदु हेळुत्तारॆ. वैश्यन मनॆयल्लि “प्रीयंतां देवताः” ऎंदु हेळबेकु.
+
+[^bmr_13_024_24_5]: पुण्याहं भवंतो ब्रुवंतु ऎंदु यजमाननु हेळिदाग ब्राह्मणरु ॐ पुण्याहं ॐ पुण्याहं ऎंब प्रतिवचनवन्नु हेळबेकु. (भारत दर्शन)
+
+[^bmr_13_024_24_6]: पुण्याहं भवंत् ब्रुवंतु ऎंदु यजमाननु हेळिदाग ब्राह्मणरु पुण्याहं पुण्याहं ऎंब प्रतिवचनवन्नु हेळबेकु. (भारत दर्शन)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1149,6 +1347,11 @@ In the rites performed by a Vaisya, the words that should be uttered, instead of
 That for one belonging to the royal order should be a bowstring.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रमेणवागि विधिपूर्वकवागि माडबेकाद कर्मगळ कुरितु केळु. भारत! युधिष्ठिर! ब्राह्मण, क्षत्रिय मत्तु वैश्य – ई मूरु वर्णगळवरिगॆ जातकर्मादि सर्व कर्मगळू मंत्रगळन्नू हेळिये अगबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातकर्मादिकाः सर्वास्त्रिषु वर्णेषु भारत।  
@@ -1172,6 +1375,11 @@ That for one belonging to the royal order should be a bowstring.
 <details><summary>Ganguli</summary>
 
 The Vaisya's girdle should be made of the Valwaji grass. Even this is what has been laid down in the scriptures. Listen now to me as I expound to thee what constitutes the merits and faults of both givers and recipients of gifts. A Brahmana becomes guilty of a dereliction of duty by uttering a falsehood. Such an act on his part is sinful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! विप्रन उडिदारवु (मेखलॆयु) मुंजद हुल्लिन, क्षत्रियन जनिवारवु मूर्वा हुल्लिन मत्तु वैश्यन जनिवारवु करडी हुल्लिनद्दागिरबेकु. इदु धर्म.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1230,6 +1438,11 @@ A Kshatriya incurs four times and a Vaisya eight times the sin that a Brahmana i
 That Brahmana, O king, who eats on occasions of such rites as are performed in honour of the deities or the Pitris by Brahmanas and Kshatriyas and Vaisyas, without having performed his ablutions, incurs the sin of uttering an untruth for a cow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दानमाडुववन मत्तु दानस्वीकरिसुववन धर्म-अधर्मगळ कुरितु केळु. ब्राह्मणनु सुळ्ळन्नाडुवुदु अधर्म. पातकवॆंदू हेळुत्तारॆ. क्षत्रियनु सुळ्ळुहेळिदरॆ ब्राह्मणनु सुळ्ळुहेळिदुदर पापद नाल्कने ऒंदु भागदष्टु कडिमॆ पापवन्नु पडॆदुकॊळ्ळुत्तानॆ. अदे वैश्यनु सुळ्ळुहेळिदरॆ ब्राह्मणन सुळ्ळिगॆ दॊरॆयुव पापद ऎंटने ऒंदु भागदष्टु कडिमॆ पापवन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दातुः प्रतिग्रहीतुश्च धर्माधर्माविमौ शृणु।  
@@ -1256,6 +1469,11 @@ That Brahmana, O king, who eats on occasions of such rites as are performed in h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+श्राद्धक्कॆ मॊदलु आमंत्रणवित्त ब्राह्मणन मनॆयल्लिये ऊटमाडबेकु. श्राद्धक्कॆ तप्पिसिकॊळ्ळुव ब्राह्मणनिगॆ पशुहिंसॆय पापवु दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नान्यत्र ब्राह्मणोऽश्नीयात् पूर्वं विप्रेण केतितः।  
@@ -1280,6 +1498,11 @@ That Brahmana, O king, who eats on occasions of such rites as are performed in h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+क्षत्रिय अथवा वैश्यरिंद आमंत्रिसल्पट्ट ब्राह्मणनु श्राद्धक्कॆ तप्पिसिकॊंडरॆ अवनिगॆ पशुहिंसॆय पापद अर्धभागवु दॊरॆयुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1306,6 +1529,11 @@ That Brahmana, O king, who eats on occasions of such rites as are performed in h
 That Brahmana, O king, who eats on occasions of similar rites performed by persons belonging to the three higher orders, at a time when he is impure in consequence either of a birth or a death among his cognates, through temptation, knowing well that he is impure incurs the same sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ब्राह्मणादि वर्णदवर दैव-पितृकार्यगळल्लि स्नानमाडदॆये ऊटमाडुव ब्राह्मणनिगॆ गोविन विषयदल्लि सुळ्ळुहेळिद पापवु बरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवं वाप्यथवा पित्र्यं योऽश्नीयाद् ब्राह्मणादिषु।  
@@ -1325,6 +1553,11 @@ That Brahmana, O king, who eats on occasions of similar rites performed by perso
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ब्राह्मणादि वर्णदवर दैव-पितृकार्यगळल्लि तानु अशौचनॆंदु मॊदले तिळिदिद्दरू लोभदिंद ऊटमाडुववनिगॆ गोविन विषयदल्लि सुळ्ळु हेळिद पापवु बरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1356,6 +1589,11 @@ That Brahmana, O king, who eats on occasions of similar rites performed by perso
 He who lives upon wealth obtained under false pretences like that of sojourns to sacred places or who solicits the giver for wealth pretending that he would spend it in religious acts, incurs, O monarch, the sin of uttering a falsehood.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! राजेंद्र! श्राद्धकर्मक्कागि इतररिंद हणवन्नु संग्रहिसि ब्राह्मणरन्नु आमंत्रिसुववनु सुळ्ळुहेळिद महापापवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थेनान्येन यो लिप्सेत् कर्मार्थं चैव भारत।  
@@ -1384,6 +1622,11 @@ He who lives upon wealth obtained under false pretences like that of sojourns to
 <details><summary>Ganguli</summary>
 
 That person, belonging to any of the three higher orders, O Yudhishthira, who at Sraddhas and on other occasions distributes food with the aid of Mantras, unto such Brahmanas as do not study the Vedas and as are not observant of vows, or as have not purified their conduct, certainly incurs sin.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! वेदगळन्नरियद मत्तु व्रतिचारिगळल्लदवरन्नु श्राद्धदल्लि मंत्रवत्तागि अन्ननीडुव त्रिवर्णदवरिगॆ गोविन विषयदल्लि सुळ्ळन्नु हेळिद पापवु बरुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1427,6 +1670,11 @@ That person, belonging to any of the three higher orders, O Yudhishthira, who at
 "Yudhishthira said,--'I desire, O grandsire, to know by giving unto whom the things dedicated to the deities and the Pitris, one may earn the amplest rewards.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! पितृ अथवा देवकार्यगळल्लि यारिगॆ नीडिद दानवु महाफलवन्नु नीडुत्तदॆ? अदन्नु केळलु बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पित्र्यं वाप्यथवा दैवं दीयते यत् पितामह।  
@@ -1457,6 +1705,11 @@ _युधिष्ठिरने पूछा—_ पितामह! दे�
 "Bhishma said,--'Do thou, Yudhishthira, feed those Brahmanas whose spouses reverently wait for the remnants of the dishes of their husbands like tillers of the soil waiting in reverence for timely showers of rain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “युधिष्ठिर! कृषिकरु मळॆयन्नु प्रतीक्षिसुवंतॆ पतियु ऊटमाडिद नंतर उळिदुदन्नु भोजिसलु यार पत्नियरु कायुत्तिरुत्तारो अंतह ब्राह्मणनिगॆ भोजनवन्नु माडिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येषां दाराः प्रतीक्षन्ते सुवृष्टिमिव कर्षकाः।  
@@ -1482,6 +1735,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! जै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! चारित्रनियतरागिरुव, वृत्तियन्नु कळॆदुकॊंडु दुर्बलरागि, धनवन्नु अरसि बंदवरिगॆ कॊट्ट दानवु महाफलवन्नु नीडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चारित्रनिरता राजन् ये कृशाः कृशवृत्तयः।  
@@ -1505,6 +1763,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! जै�
 <details><summary>Ganguli</summary>
 
 One earn great merit by making gifts unto those Brahmanas that are always observant of pure conduct, O king, that are emaciated through abstention from all luxuries and even full meals, that are devoted to the observances of such vows as lead to the emaciation of the body, and that approach givers with the desire of obtaining gifts. By making gifts unto such Brahmanas as regard conduct in this light of food, as regard conduct in the light of spouses and children, as regard conduct in the light of strength, as regard conduct in the light of their refuge for crossing this world and attaining to felicity in the next, and as solicit wealth only when wealth is absolutely needed, one earns great merit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! धनवन्नु अरसि बंद सदाचार भक्तरु, सदाचारगळिगॆ मनॆयंतिरुववरु, सदाचारवन्ने धनवन्नागि हॊंदिदववरु, मत्तु सदाचारगळिगॆ आश्रयदातरादवरिगॆ नीडिद दानवु महाफलवन्नु नीडुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1537,6 +1800,11 @@ One earn great merit by making gifts unto those Brahmanas that are always observ
 By making gifts unto those persons, O Yudhishthira, that having lost everything through thieves or oppressors, approach the giver, one acquires great merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! कळ्ळर अथवा शत्रुगळ भयदिंद पीडितरागि आहारवन्नु केळिकॊंडु बंदवरिगॆ कॊट्ट दानवु महाफलवन्नु नीडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्करेभ्यः परेभ्यो वा ये भयार्ता युधिष्ठिर।  
@@ -1556,6 +1824,11 @@ By making gifts unto those persons, O Yudhishthira, that having lost everything 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भिक्षवन्नु बेडि बंद, मक्कळंतॆ कपटविल्लदे बेडुव कृतात्मनिगॆ नीडिद दानवु महाफलवन्नु कॊडुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1588,6 +1861,11 @@ By making gifts unto those persons, O Yudhishthira, that having lost everything 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देशसंप्लवदल्लि ऐश्वर्यवन्नू भार्यॆयरन्नू कळॆदुकॊंडु धनवन्नु याचिसि बंद विप्ररिगॆ कॊट्ट दानवु महाफलवन्नु कॊडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हृतस्वा हृतदाराश्च ये विप्रा देशसम्प्लवे।  
@@ -1613,6 +1891,11 @@ By making gifts unto those persons, O Yudhishthira, that having lost everything 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+व्रतनियमगळन्नु पालिसुत्ता अदर समाप्तियल्लि धनवन्नु बयसुव श्रुतसम्मत विप्ररिगॆ कॊट्ट दानवु महाफलवन्नु कॊडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्रतिनो नियमस्थाश्च ये विप्राः श्रुतसम्मताः।  
@@ -1636,6 +1919,11 @@ By making gifts unto those persons, O Yudhishthira, that having lost everything 
 <details><summary>Ganguli</summary>
 
 By making gifts unto such Brahmanas as solicit food from the hands of even a poor person of their order who has just got something from others, one earns great merit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्राणापायदल्लिरुव मत्तु बडवरागिरुव विप्ररिगॆ, अवरु अवैदिकवाद पाषंडसिद्धांतधर्मगळन्नु अनुसरिसुत्तिद्दरू, नीडिद दानवु महाफलवन्नु कॊडुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1741,6 +2029,11 @@ By making gifts unto such Brahmanas as live at a great distance from the practic
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वस्ववन्नू कळॆदुकॊंड निर्दोषरिगॆ अन्नवित्तवनन्नु हारैसुत्तारॆ. अंथवरिगॆ कॊट्ट दानवु महाफलवन्नु कॊडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतसर्वस्वहरणा निर्दोषाः प्रभविष्णुभिः ।  
@@ -1777,6 +2070,11 @@ By making gifts unto such Brahmanas as live at a great distance from the practic
 By making gifts unto such Brahmanas as have been robbed of all their possessions by powerful men but as are perfectly innocent, and as desire to fill their stomachs any how without, that is, any scruples respecting the quality of the food they take, one earns great merit. By making gifts unto such Brahmanas as beg on behalf of others that are observant of penances and devoted to them and as are satisfied with even small gifts, one earns great merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपोनिष्ठराद तपस्विगळु, तपस्विगळिगागि भिक्षॆबेडुत्ता धनवन्नरिसि बंदवरिगॆ नीडुव दानवु महाफलवन्नु नीडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपस्विनस्तपोनिष्ठास्तेषां भैक्षचराश्च ये ।  
@@ -1800,6 +2098,11 @@ By making gifts unto such Brahmanas as have been robbed of all their possessions
 <details><summary>Ganguli</summary>
 
 Thou hast now, O bull of Bharata's race, heard what the declarations are of the scriptures in respect of the acquisition of great merit by the making of gifts. Listen now to me as I expound what those acts are that lead to hell or heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! यारिगॆ दानमाडुवुदरिंद महाफलवु दॊरॆयुत्तदॆ ऎन्नुवुदन्नु निनगॆ हेळिदॆ. ईग यावुदरिंद नरक मत्तु यावुदरिंद स्वर्गक्कॆ होगुत्तारॆन्नुवुदन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1833,6 +2136,11 @@ Thou hast now, O bull of Bharata's race, heard what the declarations are of the 
 They, O Yudhishthira, that speak an untruth on occasions other than those when such untruth is needed for serving the purpose of the preceptor or for giving the assurance of safety to a person in fear of his life, sink into hell.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! गुरुविन सलुवागि अथवा भयदिंद तप्पिसिकॊळ्ळुव सलुवागि हेळुव सुळ्ळन्नु बिट्टु बेरॆ संदर्भगळल्लि सुळ्ळन्नु हेळुववनु नरकक्कॆ होगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुर्वर्थमभयार्थं वा वर्जयित्वा युधिष्ठिर।  
@@ -1863,6 +2171,11 @@ They, O Yudhishthira, that speak an untruth on occasions other than those when s
 They who ravish other people's spouses, or have sexual congress with them, or assist at such acts of delinquency, sink in hell.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परपत्नियन्नु अपहरिसुववरु, परपत्नियर सतीत्ववन्नु कॆडिसुववरु, परपत्नियरन्नु इतररिगॆ कॊडुववरु नरकगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परदाराभिहर्तारः परदाराभिमर्शिनः ।  
@@ -1887,6 +2200,11 @@ They who ravish other people's spouses, or have sexual congress with them, or as
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परर ऐश्वर्यवन्नु अपहरिसुववरु, परर ऐश्वर्यवन्नु नाशगॊळिसुववरु, परर कुरितु इन्नॊब्बरिगॆ सूचनॆकॊडुववरु नरकगामिगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1913,6 +2231,11 @@ They who ravish other people's spouses, or have sexual congress with them, or as
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अरवट्टिगॆगळन्नु, सभॆगळन्नु, सेतुवॆगळन्नु मत्तु मनॆगळन्नु ध्वंसमाडुव नररु शोचनीय नरकक्कॆ होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रपाणां च सभानां च संक्रमाणां च भारत।  
@@ -1932,6 +2255,11 @@ They who ravish other people's spouses, or have sexual congress with them, or as
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनाथ तरुणियन्नु, बालकियन्नु, वृद्धळन्नु, भीततपस्विनियन्नु वंचिसुव नररु नरकक्कॆ होगुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1958,6 +2286,11 @@ They who ravish other people's spouses, or have sexual congress with them, or as
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इतरर वृत्तियन्नु नाशगॊळिसुववरु, मनॆयन्नु नाशगॊळिसुववरु, पति-पत्नियरन्नु दूरपडिसुववरु, वित्ररन्नु बेर्पडिसुववरु नरकक्कॆ होगुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1989,6 +2322,11 @@ They who ravish other people's spouses, or have sexual congress with them, or as
 They who rob others of their wealth or destroy the wealth and possessions of other people, or proclaim the faults of other people, sink in hell.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चाडिहेळुववरु, संधियन्नु मुरियुववरु, परवृत्तियन्नु अवलंबिसि जीवन नडॆसुववरु, मत्तु मित्ररिगॆ कृतज्ञनल्लदवरु नरकक्कॆ होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूचकाः सेतुभेत्तारः परवृत्त्युपजीवकाः ।  
@@ -2017,6 +2355,11 @@ They who rob others of their wealth or destroy the wealth and possessions of oth
 <details><summary>Ganguli</summary>
 
 They who destroy the containers of such pieces of water as are used by cattle for quenching thirst, as injure such buildings as are used for purposes of public meetings, as break down bridges and causeways, and as pull down houses used for purposes of habitation, have to sink to hell.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पाषंडरु, दूषकरु, ऒप्पंदगळन्नु दूषिसुववरु हागू सन्यासवन्नु स्वीकरिसि नंतर गृहस्थाश्रमवन्नु सेरुववरु नरकक्कॆ होगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2099,6 +2442,11 @@ They who beguile and cheat helpless women, or girls, or aged dames, or such wome
 They who proclaim the faults of others, they who break down bridges or causeways, they who live by following vocations laid down for other people, and they who are ungrateful to friends for services received, have to sink in hell.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आसॆहुट्टिसि, इष्टॊंदु कॊडुत्तेनॆ ऎंदु हेळि, भक्तनंतॆ श्रमिसि दुडिद सेवकनिगॆ नंतरदल्लि मोसदिंद तॆगॆदुहाकुववनु नरकक्कॆ होगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृताशं कृतनिर्देशं कृतभक्तं कृतश्रमम्।  
@@ -2127,6 +2475,11 @@ They who proclaim the faults of others, they who break down bridges or causeways
 <details><summary>Ganguli</summary>
 
 They who have no faith in the Vedas and show no reverence for them, they who break the vows made by themselves or oblige others to break them, and they who fall away from their status through sin, sink in hell. They who betake themselves to improper conduct, they who take exorbitant rates of interest, and they who make unduly large profits on sales, have to sink in hell. They who are given to gambling, they who indulge in wicked acts without any scruple, and they who are given to slaughter of living creatures, have to sink in hell. They who cause the dismissal by masters of servants that are hoping for rewards or are expectant of definite need or are in the enjoyment of wages or salaries or are waiting for returns in respect of valuable services already rendered, have to sink in hell. They who themselves eat without offering portions thereof unto their spouse or their sacred fires or their servants or their guests, and they who abstain from performing the rites laid down in the scriptures for honouring the Pitris and deities, have to sink in hell.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितृदेवाताकार्यगळन्नु माडदे, अतिथिगळन्नु सत्करिसिदे, पत्नि-सेवकरन्नु बिट्टु तानॊब्बने ऊटमाडुववनु नरकक्कॆ होगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2159,6 +2512,11 @@ They who have no faith in the Vedas and show no reverence for them, they who bre
 They who sell the Vedas, they who find fault with the Vedas, and they who reduce the Vedas into writing, have all to sink in hell.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदवन्नु विक्रयिसुववरु, वेदगळन्नु दूषिसुववरु मत्तु वेदगळन्नु बरॆयुववरू कूड नरकक्कॆ होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदविक्रयिणश्चैव वेदानां चैव दूषकाः।  
@@ -2182,6 +2540,11 @@ They who sell the Vedas, they who find fault with the Vedas, and they who reduce
 <details><summary>Ganguli</summary>
 
 They who are out of the pale of the four well-known modes of life, they who betake themselves to practices interdicted by the Srutis and the scriptures, and they who live by betaking themselves to acts that are wicked or sinful or that do not belong to their order of birth, have to sink in hell.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नाल्कु आश्रमगळ हॊरताद मत्तु श्रुतिगळिगू हॊरताद कर्मगळिंद जीवन नडॆसुव नररु नरकक्कॆ होगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2208,6 +2571,11 @@ They who are out of the pale of the four well-known modes of life, they who beta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! कूदलन्नु मारुव, विषवन्नु मारुव मत्तु हालन्नु मारुववरु नरकगामिगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2237,6 +2605,11 @@ They who are out of the pale of the four well-known modes of life, they who beta
 <details><summary>Ganguli</summary>
 
 They who live by selling hair, they who subsist by selling poisons, and they who live by selling milk, have to sink in hell.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! ब्राह्मणरिगू, गोवुगळिगू मत्तु कन्यॆयर कार्यगळल्लि विघ्नगळन्नुंटुमाडुववनु नरकक्कॆ होगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2269,6 +2642,11 @@ They who live by selling hair, they who subsist by selling poisons, and they who
 They who put obstacles in the path of Brahmanas and kine and maidens, O Yudhishthira, have to sink in hell. They who sell weapons, they who forge weapons, they who make shafts, and they who make bows, have to sink in hell. 'I hey who obstruct paths and roads with stones and thorns and holes have to sink in hell.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! शस्त्रगळन्नु मारुव, हागू ईटि, धनुस्सु मुंताद शस्त्रगळन्नु तयारिसुववनु नरकक्कॆ होगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शस्त्रविक्रयिकाश्चैव कर्तारश्च युधिष्ठिर ।  
@@ -2299,6 +2677,11 @@ They who put obstacles in the path of Brahmanas and kine and maidens, O Yudhisht
 They who abandon and cast off preceptors and servants and loyal followers without any offence, O chief of Bharata's race, have to sink in hell.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! मुळ्ळु, कल्लु अथवा हळ्ळगळन्नु तोडि मार्गवन्नु तडॆयुववनु नरकक्कॆ होगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिलाभिः शङ्कुभिर्वापि श्वभ्रैर्वा भरतर्षभ।  
@@ -2318,6 +2701,11 @@ They who abandon and cast off preceptors and servants and loyal followers withou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! याव कारणवू इल्लदे यारु उपाध्यायरन्नु, सेवकरन्नु मत्तु भक्तरन्नु त्यजिसुत्तारो अवरु नरकक्कॆ होगुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2350,6 +2738,11 @@ They who abandon and cast off preceptors and servants and loyal followers withou
 They who set bullocks to work before the animals attain to sufficient age, they who bore the noses of bullocks and other animals for controlling them the better while employed in work, and they who keep animals always tethered, have to sink in hell.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎळॆय प्राणियन्नु कॆलसक्कॆ हच्चि दंडिसुववनु, हसुगळिगॆ मूगुदारवन्नु कट्टुववनु, मत्तु पशुगळन्नु बंधिसुववनु नरकक्कॆ होगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्राप्तदमकाश्चैव नासानां वेधकाश्च ये।  
@@ -2374,6 +2767,11 @@ They who set bullocks to work before the animals attain to sufficient age, they 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रजॆगळन्नु रक्षिसदे राष्ट्रादयद आरने ऒंदु भागवन्नु तॆगॆदुकॊळ्ळुववनु हागू समर्थनागिद्दरू दानवन्नु कॊडदे इरुववनु नरकक्कॆ होगुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2422,6 +2820,11 @@ Those kings that do not protect their subjects while forcibly taking from them a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बहळकालदिंदलू जॊतॆयल्लिये इद्द क्षमाशील, जितेंद्रिय प्राज्ञनन्नु कॆलसवाद कूडले त्यजिसुववनु नरकक्कॆ होगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षान्तान्‌ दान्तांस्तथा प्राज्ञान् दीर्घकालं सहोषितान्।  
@@ -2445,6 +2848,11 @@ Those kings that do not protect their subjects while forcibly taking from them a
 <details><summary>Ganguli</summary>
 
 They who abandon and cast off persons that are endued with forgiveness and self-restraint and wisdom, or those with whom they have associated for many years, when these are no longer of services to them, have to sink in hell.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बालकरिगू, वृद्धरिगू, मत्तु दासरिगू कॊडदे मॊदले तिन्नुव नरनु नरकक्कॆ होगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2478,6 +2886,11 @@ They who abandon and cast off persons that are endued with forgiveness and self-
 Those men who themselves eat without giving portions of the food to children and aged men and servants, have to sink in hell.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु कंड नरकक्कॆ होगुववर कुरितु इल्लियवरॆगॆ हेळिद्दायितु. ईग भरतर्षभ! स्वर्गलोकद भागिगळ कुरितु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते पूर्वं विनिर्दिष्टाः प्रोक्ता निरयगामिनः।  
@@ -2497,6 +2910,11 @@ Those men who themselves eat without giving portions of the food to children and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! देवकार्यदिंद मॊदल्गॊंड समस्त कार्यगळल्लियू ब्राह्मणनन्नु अतिक्रमिसि माडिदरॆ अवन पुत्ररु-पशुगळु ऎल्लवू नाशवागुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2528,6 +2946,11 @@ Those men who themselves eat without giving portions of the food to children and
 "'All these men enumerated above have to go to hell.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! दान, तपस्सु मत्तु सत्यगळिंद धर्मवन्नु अनुसरिसुव नररु स्वर्गगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानेन तपसा चैव सत्येन च युधिष्ठिर।  
@@ -2551,6 +2974,11 @@ Those men who themselves eat without giving portions of the food to children and
 <details><summary>Ganguli</summary>
 
 Listen now to me, O bull of Bharata's race, as I tell thee who those men are that ascend to heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! शुश्रूषॆ मत्तु तपस्सुगळिंद वेदवन्नु पडॆदुकॊंडु दानगळ प्रतिग्रहद कुरितु आसक्तियिल्लदिरुव नररु स्वर्गक्कॆ होगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2578,6 +3006,11 @@ Listen now to me, O bull of Bharata's race, as I tell thee who those men are tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारु इतररन्नु भय, पाप, बाधॆ, दारिद्र्य मत्तु व्याधिगळ संकटदिंद पारुगॊळिसुत्तारो अंथह नररु स्वर्गगामिगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2609,6 +3042,11 @@ Listen now to me, O bull of Bharata's race, as I tell thee who those men are tha
 The man who transgresses against a Brahmana by impeding the performances of all such acts in which the deities are adored, becomes afflicted with the loss of all his children and animals.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षमावंतरू, धीररू, धर्मकार्यगळल्लि मुंदागिरुवरू, मत्तु मंगलाचारयुक्तरू आगिरुव नररु स्वर्गगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षमावन्तश्च धीराश्च धर्मकार्येषु चोत्थिताः।  
@@ -2636,6 +3074,11 @@ The man who transgresses against a Brahmana by impeding the performances of all 
 Those men that help in the establishment of retreats for ascetics, who become founders of families, O Bharata, who open up new countries for purposes of habitation, and lay out towns and cities succeed in ascending to heaven. Those men who give away cloths and ornaments, as also food and drink, and who help in marrying others, succeed in ascending to heaven. Those men that have abstained from all kinds of injury or harm to all creatures, who are capable of enduring everything, and who have made themselves the refuge of all creatures, succeed in ascending to heaven. Those men who wait with humility upon their fathers and mothers, who have subjugated their senses, and who are affectionate towards their brothers, succeed in ascending to heaven. Those men that subjugate their senses notwithstanding the fact of their being rich in worldly goods and strong in might and in the enjoyment of youth, succeed in ascending to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मधु मत्तु मांसगळन्नु त्यजिसिद, परदारॆयरिंद निवृत्तराद, मत्तु मद्यदिंद दूरविरुव नररु स्वर्गगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवृत्ता मधुमांसेभ्यः परदारेभ्य एव च।  
@@ -2661,6 +3104,11 @@ Those men that help in the establishment of retreats for ascetics, who become fo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आश्रमगळु, कुलगळु, देशगळु मत्तु नगरगळन्नु निर्मिसिद नररु स्वर्गगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्रमाणां च कर्तारः कुलानां चैव भारत।  
@@ -2685,6 +3133,11 @@ Those men that help in the establishment of retreats for ascetics, who become fo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुटुंबगळिगॆ वस्त्राभरणगळन्नु, भक्ष-पान-अन्नगळन्नु दानमाडुव नररु स्वर्गगामिगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2714,6 +3167,11 @@ Those men that help in the establishment of retreats for ascetics, who become fo
 <details><summary>Ganguli</summary>
 
 Those men that are kind towards even those that offend against them, that are mild of disposition, that have an affection for all who are of mild behaviour, and that contribute to the happiness of others by rendering them every kind of service in humility, succeed in ascending to heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वहिंसॆगळिंद निवृत्तराद, सर्वरिगू सहायमाडुव नररु, मत्तु सर्वरिगू आश्रयभूतरागिरुव नररु स्वर्गगामिगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2747,6 +3205,11 @@ Those men that are kind towards even those that offend against them, that are mi
 Those men that protect thousands of people, that make gifts unto thousands of people, and that rescue thousands of people from distress, succeed in ascending to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भ्रातृगळॊंदिगॆ स्नेहदिंदिद्दुकॊंडु जितेंद्रियरागि माता-पितृगळ सेवॆयन्नु माडुव नररु स्वर्गगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातरं पितरं चैव शुश्रूषन्ति जितेन्द्रियाः।  
@@ -2772,6 +3235,11 @@ Those men that protect thousands of people, that make gifts unto thousands of pe
 Those men who make gifts of gold and of kine, O chief of Bharata's race, as also those of conveyances and animals, succeed in ascending to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनवंतरागिद्दुकॊंडू, बलवंतरागिद्दुकॊंडू, यौवनावस्थॆयल्लिद्दुकॊंडू जितेंद्रियरागिरुव धीर नररु स्वर्गगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आढ्याश्च बलवन्तश्च यौवनस्थाश्च भारत।  
@@ -2791,6 +3259,11 @@ Those men who make gifts of gold and of kine, O chief of Bharata's race, as also
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अपराधिगळॊडनॆयू स्नेहदिंदिरुव, मृदुस्वभावद, मित्रवत्सल, इतरर सेवॆये सुखवॆंदु तिळिदिरुव नररु स्वर्गगामिगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2822,6 +3295,11 @@ Those men who make gifts of gold and of kine, O chief of Bharata's race, as also
 Those men who make gifts of such articles as are needed in marriages, as also those of serving men and maids, and cloths and robes, succeed in ascending to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+साविरारु जनरिगॆ भोजनवन्नु नीडुव, सहस्रारु जनरिगॆ दानवन्नु नीडुव मत्तु सहस्रारु जनरन्नु परिपालिसुव पुरुषरु स्वर्गगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रपरिवेष्टारस्तथैव च सहस्रदाः ।  
@@ -2847,6 +3325,11 @@ Those men who make gifts of such articles as are needed in marriages, as also th
 Those men who make public pleasure-houses and gardens and wells, resting houses and buildings for public meetings and tanks for enabling cattle and men to quench their thirst, and fields for cultivation, O Bharata, succeed in ascending to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! सुवर्ण, गोवु, यानगळु मत्तु वाहनगळन्नु दानवन्नागि कॊडुव नररु स्वर्गगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुवर्णस्य च दातारो गवां च भरतर्षभ।  
@@ -2870,6 +3353,11 @@ Those men who make public pleasure-houses and gardens and wells, resting houses 
 <details><summary>Ganguli</summary>
 
 Those men who make gifts of houses and fields and populated villages unto persons that solicit them, succeed in ascending to heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! विवाहवागुव कन्यॆगॆ आभरणादि वस्तुगळन्नू, वस्त्रगळन्नू दानमाडुव नररु स्वर्गगामिगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2902,6 +3390,11 @@ Those men who make gifts of houses and fields and populated villages unto person
 Those men who having themselves manufactured juicy drinks of sweet taste and seeds and paddy or rice, make gifts of them unto others succeed in ascending to heaven. Those men who being born in families high or low beget hundreds of children and live long lives practising compassion and keeping wrath under complete subjection, succeed in ascending to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इतरर हितक्कागि आश्रमगळन्नू, मनॆगळन्नू, उद्यानवनगळन्नू, अरवट्टिगॆगळन्नू मत्तु दाटुसेतुवॆगळन्नु निर्मिसुव नररु स्वर्गगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विहारावसथोद्यानकूपारामसभाप्रपाः ।  
@@ -2927,6 +3420,11 @@ Those men who having themselves manufactured juicy drinks of sweet taste and see
 I have thus expounded to thee, O Bharata, what the rites are in honour of the deities and the Pitris which are performed by people for the sake of the other world, what the ordinances are in respect of making gifts, and what the views are of the Rishis of former times in respect of both the articles of gift and the manner of giving them.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! याचकरु केळिद मनॆ, हॊल, वसतिगळन्नु दानमाडुव नररु स्वर्गगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवेशनानां क्षेत्राणां वसतीनां च भारत।  
@@ -2946,6 +3444,11 @@ I have thus expounded to thee, O Bharata, what the rites are in honour of the de
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! तावे बॆळॆसिद हण्णुगळु, बीजगळु मत्तु धान्यगळन्नु दानमाडुव पुरुषरु स्वर्गगामिगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2967,6 +3470,11 @@ I have thus expounded to thee, O Bharata, what the rites are in honour of the de
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदे कुलदल्लि हुट्टिरलि, बहुपुत्ररू, शतायुषिगळू, अनुक्रोशवुळ्ळवरू, जितक्रोधरू आद पुरुषरु स्वर्गगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मिंस्तस्मिन् कुले जाता बहुपुत्राः शतायुषः।  
@@ -2987,6 +3495,11 @@ I have thus expounded to thee, O Bharata, what the rites are in honour of the de
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! हिंदॆ ऋषिगळु माडिट्टंत धर्म-अधर्मगळ कुरितू, दानगळ कुरितू, दैव-पितृकार्यगळ कुरितू वर्णिसिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदुक्तममुत्रार्थं दैवं पित्र्यं च भारत।  
@@ -2996,6 +3509,11 @@ I have thus expounded to thee, O Bharata, what the rites are in honour of the de
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भारत! यह मैंने तुमसे परलोकमें कल्याण करनेवाले देवकार्य और पितृकार्यका वर्णन किया तथा प्राचीनकालमें ऋषियोंद्वारा बतलाये हुए दानधर्म और दानकी महिमाका भी निरूपण किया है॥१०३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि स्वर्गनरकगामिवर्णन ऎन्नुव इप्पत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

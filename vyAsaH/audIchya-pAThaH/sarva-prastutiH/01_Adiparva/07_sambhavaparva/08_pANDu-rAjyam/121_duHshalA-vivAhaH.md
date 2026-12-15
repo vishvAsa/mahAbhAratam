@@ -18,6 +18,11 @@ title_full = "121 पाण्डुका कुन्तीको समझा
 
 पाण्डुका कुन्तीको समझाना और कुन्तीका पतिकी आज्ञासे पुत्रोत्पत्तिके लिये धर्मदेवताका आवाहन करनेके लिये उद्यत होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+श्वेतकेतुविन चरित्रॆयन्नु उदाहरिसि पांडुवु कुंतियल्लि बेरॆयवरिंद तनगॆ मक्कळन्नु पडॆयुवंतॆ केळिकॊळ्ळुवुदु (1-31). कुंतियु तन्न तंदॆय मनॆयल्लि मुनियोर्वनिंद दॊरकिद्द मंत्रगुच्छगळ कुरितु हेळुवुदु (21-37). याव देवतॆयन्नु आह्वानिसबेकॆंदु केळलु पांडुवु कुंतिगॆ धर्मनन्नु करॆयुवंतॆ सूचिसुवुदु (28-43).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "121 पाण्डुका कुन्तीको समझा
 <details><summary>Ganguli</summary>
 
 (Sambhava Parva continued)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई मातुगळन्नु केळिद राजनु आ देविगॆ धर्मविद्धर्मसंयुक्त ई उत्तम नुडिगळिंद उत्तरिसिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'Thus addressed by his loving wife, king Pandu, well-acquainted with all rules of morality, replied in these words of virtuous import, 'O Kunti, what thou hast said is quite true. Vyushitaswa of old did even as thou hast said. Indeed he was equal unto the celestials themselves. But I shall now tell thee about the practices of old indicated by illustrious Rishis, fully acquainted with every rule of morality. O thou of handsome face and sweet smiles, women formerly were not immured within houses and dependent on husbands and other relatives. They used to go about freely, enjoying themselves as best as they liked. O thou of excellent qualities, they did not then adhere to their husbands faithfully, and yet, O handsome one, they were not regarded sinful, for that was the sanctioned usage of the times.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कुंति! कल्याणी! हिंदॆ व्युषिताश्वनु नीनु हेळिद हागॆये माडिदनु. अवनु देव समनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतत् पुरा कुन्ति व्युषिताश्वश्चकार ह।  
@@ -98,6 +113,11 @@ _पाण्डु बोले—_ कुन्ती! तुम्हार�
 That very usage is followed to this day by birds and beasts without any (exhibition of) jealousy. That practice, sanctioned by precedent, is applauded by great Rishis. O thou of taper thighs, the practice is yet regarded with respect amongst the Northern Kurus. Indeed, that usage, so lenient to women, hath the sanction of antiquity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग नानु निनगॆ पुराणगळल्लि ऋषिगळु कंड, महात्मरु धर्मद कुरितु तिळिदुकॊंडिद्द धर्मवन्नु हेळुत्तेनॆ. नानु हेळुवुदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ त्विदं प्रवक्ष्यामि धर्मतत्त्वं निबोध मे।  
@@ -117,6 +137,11 @@ That very usage is followed to this day by birds and beasts without any (exhibit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वरानने! चारुलोचने! हिंदॆ स्त्रीयरु कामचार विहारगळल्लि स्वतंत्ररागिद्दु यावुदे कट्टुपाडुगळिल्लदे इरुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -138,6 +163,11 @@ That very usage is followed to this day by birds and beasts without any (exhibit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वरारोहॆ! कौमार्यदिंदले अवरु तम्म पतिगळिगॆ नडॆदुकॊळ्ळुत्तिरलिल्ल मत्तु साकष्टु अधर्मिगळागिद्दरु. याकॆंदरॆ हिंदिन आ कालदल्लि अदे धर्मवागित्तु.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 तासां व्युच्चरमाणानां कौमारात्सुभगे पतीन्।  
@@ -157,6 +187,11 @@ That very usage is followed to this day by birds and beasts without any (exhibit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ईगलू कूड हळॆय ई धर्मवन्नु कीळु योनिगळल्लि हुट्टिदवुगळु काम द्वेष विवर्जितरागि परिपालिसुत्तिवॆ. हिंदॆ नोडिद्द ई धर्मवन्नु महर्षिगळू गौरविसुत्तारॆ. रंभोरु! उत्तर कुरुगळल्लि इदु इंदू नडॆयुत्तदॆ. स्त्रीयरिगॆ इदे अनुग्रहकारक सनातन धर्म.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -192,6 +227,11 @@ That very usage is followed to this day by birds and beasts without any (exhibit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ स्वल्पवे समयदल्लि ईगिन लोकदल्लिरुव ई कट्टुपाडुगळन्नु रचिसलायितु. शुचिस्मिते! ई कट्टुपाडुगळन्नु यारु स्थापिसिदरु मत्तु एकॆ ऎन्नुवुदन्नु विस्तारवागि केळु.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -229,6 +269,11 @@ That very usage is followed to this day by birds and beasts without any (exhibit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उद्दालक ऎंब हॆसरिन महर्षियिद्द ऎंदु केळिद्देवॆ. आ मुनिगॆ श्वेतकेतु ऎंदु विख्यात मगनिद्दनु.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 श्वेतकेतुरिति ख्यातः पुत्रस्तस्याभवन्मुनिः।  
@@ -243,6 +288,11 @@ That very usage is followed to this day by birds and beasts without any (exhibit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कमलपत्राक्षी! इवने कोपदल्लि मनुष्यरल्लि ई कट्टुपाडन्नु माडिदनु ऎंदु केळिद्देवॆ. याकॆ ऎन्नुवुदन्नु हेळुत्तेनॆ केळु.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -265,6 +315,11 @@ That very usage is followed to this day by birds and beasts without any (exhibit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ श्वेतकेतु मत्तु अवन तंदॆय ऎदिरिनल्लिये ओर्व ब्राह्मणनु अवन तायिय कै हिडिदु “होगोण!”ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 जग्राह ब्राह्मणः पापौ गच्छाव इति चाब्रवीत्।  
@@ -279,6 +334,11 @@ That very usage is followed to this day by birds and beasts without any (exhibit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बलवंतवो ऎन्नुवंतॆ तन्न तायियन्नु करॆदुकॊंडु होगुत्तिरुवुदन्नु नोडिद ऋषिपुत्रनु उद्विग्ननागि कोपगॊंडनु.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -295,6 +355,11 @@ That very usage is followed to this day by birds and beasts without any (exhibit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कृद्धनाद अवनन्नु नोडिद अवन तंदॆयु श्वेतकेतुविगॆ “मगु! सिट्टागबेड. इदे सनातन धर्म!”ऎंदनु.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 मा तात कोपं कार्षीस्त्वमेष धर्मः सनातनः।  
@@ -309,6 +374,11 @@ That very usage is followed to this day by birds and beasts without any (exhibit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ऎल्ल वर्णद अंगनॆयरू ई भूमियल्लि गोवुगळंतॆ अनावृतरागिद्दारॆ. हीगॆ अवरवर वर्णद प्रजॆगळु नडॆदुकॊळ्ळुत्तारॆ.”
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -330,6 +400,11 @@ That very usage is followed to this day by birds and beasts without any (exhibit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिपुत्र श्वेतकेतुवु आग इरुव धर्मवन्नु निर्लक्षिसलिल्ल. आदरॆ ई भुविय स्त्री-पुरुषरिगॆ मात्र ई कट्टुनिट्टन्नु माडिदनु. महाभागॆ! इदु मनुष्यरिगॆ मात्र. इतर जंतुगळिगॆ अन्वयिसुवुदिल्ल. अंदिनिंद ई कट्टुनिट्टु जारियल्लिदॆ ऎंदु केळुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 चकार चैव मर्यादामिमां स्त्रीपुंसयोर्भुवि।  
@@ -344,6 +419,11 @@ That very usage is followed to this day by birds and beasts without any (exhibit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“इंदिनिंद नारियु तन्न पतियन्नु बिट्टु बेरॆयवरॊडनॆ होगुवुदु भ्रूणहत्यॆयन्नु माडुवुदरिंदागुव पापक्कॆ समनागुत्तदॆ. इदु अत्यंत दुःखवन्नु तरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -360,6 +440,11 @@ That very usage is followed to this day by birds and beasts without any (exhibit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौमारि ब्रह्मचारिणि पतिव्रता पत्नियन्नु बयसुवुदू कूड ई भुवियल्लि पातकवॆनिसिकॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 भ्रूणहत्यासमं घोरं भविष्यत्यसुखावहम्।  
@@ -374,6 +459,11 @@ That very usage is followed to this day by birds and beasts without any (exhibit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मक्कळन्नु पडॆयुव उद्देशदिंद पतियु कूडलिच्छिसिदाग पत्नियु निराकरिसिदरू इदे रीतिय पापवॆनिसिकॊळ्ळुत्तदॆ.”
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -395,6 +485,11 @@ That very usage is followed to this day by birds and beasts without any (exhibit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीरु! ई रीति हिंदॆ उद्दालक पुत्र श्वेतकेतुवु बलवंतवागि धर्मवन्नु हॊंदिकॊंडे ई कट्टुनिट्टन्नु स्थापिसिदनु.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -426,6 +521,11 @@ That very usage is followed to this day by birds and beasts without any (exhibit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रंभोरु! सौदासनु तन्न पत्नि मदयंतियन्नु संतानक्कागि नियुक्तगॊळिसिदाग, अवळु महर्षि वसिष्ठन बळि होदळु ऎंदु केळिल्लवे? अवनिंद कल्माषपादन भार्यॆयु अश्मक ऎंब हॆसरिन पुत्रनन्नु पडॆदु तन्न पतियन्नु संतोषगॊळिसिदळु.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 मदयन्ती जगामर्षिं वसिष्ठमिति नः श्रुतम्।  
@@ -440,6 +540,11 @@ That very usage is followed to this day by birds and beasts without any (exhibit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कमलेक्षणे! भीरु! नम्म जन्मवू कूड कुरु वंशवृद्धिगोस्कर कृष्णद्वैपायननिंद आयितॆंदु तिळिदिदॆ.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -456,6 +561,11 @@ That very usage is followed to this day by birds and beasts without any (exhibit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनिंदिते! ई ऎल्ल कारणगळन्नु समीक्षिसि नीनु कूड धर्मक्कॆ हॊंदिकॊंडे इरुव नन्न ई मातुगळंतॆ माडुवुदु सरि.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 कृष्णद्वैपायनाद्भीरु कुरूणां वंशवृद्धये।  
@@ -471,6 +581,11 @@ That very usage is followed to this day by birds and beasts without any (exhibit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कट्टुनिट्टु व्रतादिगळन्नु माडुत्तिरुव राजपुत्रि! धर्मवन्नु तिळिद पतिव्रतॆयराद स्त्रीयरु पतिय मातन्नु उल्लंघिसदे इरुवुदे धर्मवॆंदु तिळियुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 ममैतद्वचनं धर्म्यं कर्तुमर्हस्यनिन्दिते।  
@@ -485,6 +600,11 @@ That very usage is followed to this day by birds and beasts without any (exhibit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बेरॆ ऎल्ल कालदल्लियू स्त्रीयु स्वतंत्रळागिद्दाळॆ सरि. संत जनरु मत्तु पुराणगळु इदन्ने धर्मवॆंदु परिगणिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -514,6 +634,15 @@ That very usage is followed to this day by birds and beasts without any (exhibit
 The present practice, however (of women's being confined to one husband for life) hath been established but lately. I shall tell thee in detail who established it and why.
 
 "It hath been heard by us that there was a great Rishi of the name of Uddalaka, who had a son named Swetaketu who also was an ascetic of merit. O thou of eyes like lotus-petals, the present virtuous practice hath been established by that Swetaketu from anger.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजपुत्रि! भार्यॆयु तन्न पतियु एनु हेळुत्तानो - धर्मवागिरलि अथवा अधर्मवागिरलि - हागॆये नडॆदुकॊळ्ळबेकु ऎंदु धर्मविदरु तिळिदिद्दारॆ.
+
+शुभे! ई रीति नानु रक्तांगुलिगळडियल्लि पद्मपत्रवन्नु हिडिदिरुवंतॆ नन्न तलॆय मेलॆ कैजोडिसि निन्नल्लि प्रार्थिसिकॊळ्ळुत्तिद्देनॆ.
+
+सुकेशांते! नन्न नियोगदंतॆ अधिक तपस्वि द्विजनिंद गुणसंपन्न युक्त पुत्ररन्नु पडॆयबेकु. पृथुश्रोणि! निन्न ई सहायदिंद नानु मक्कळिरुववर गतियन्नु सेरबल्लॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -569,6 +698,11 @@ The present practice, however (of women's being confined to one husband for life
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद प्रियहितरतॆ वरारोहॆ कुंतियु परपुरंजय पांडुविगॆ ई रीति उत्तरिसिदळु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -628,6 +762,11 @@ Beholding his mother seized by the hand and taken away apparently by force, the 
 "Vaisampayana continued, 'Thus addressed by Pandu, that subjugator of hostile cities, the handsome Kunti, ever attentive to what was agreeable and beneficial to her lord, then replied unto him, saying, 'In my girlhood, O lord, I was in my father's house engaged in attending upon all guests. I used to wait respectfully upon Brahmanas of rigid vows and great ascetic merit. One day I gratified with my attentions that Brahmana whom people call Durvasa, of mind under full control and possessing knowledge of all the mysteries of religion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नन्न तंदॆय मनॆयल्लि बालकियागिद्दाग अतिथि पूजॆयल्लि नियुक्तगॊंडिद्दॆनु. आग अल्लिगॆ संशितव्रत, उग्र, पर्यचर, धर्मद विषयदल्लि निगूढ निश्चयगळन्नीडुव, विद्वांस ब्राह्मण दुर्वासनु बंदनु. नानु आ संशितात्मनन्नु सर्व यत्नगळिंद तृप्तिगॊळिसिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितृवेश्मन्यहं बाला नियुक्तातिथिपूजने ।  
@@ -655,6 +794,11 @@ Beholding his mother seized by the hand and taken away apparently by force, the 
 Pleased with my services, that Brahmana gave me a boon in the form of a mantra (formula of invocation) for calling into my presence any one of the celestials I liked.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुलभवागि तृप्तिगॊळ्ळद आ श्रेष्ठ भगवाननन्नु नन्न ऎल्ल प्रयत्नगळिंद संतुष्ठगॊळिसिदॆनु. अदक्कॆ अवनु ननगॆ ऒंदु मंत्रग्रामवन्नु नीडि ई मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मेऽभिचारसंयुक्तमाचष्ट भगवान् वरम्।  
@@ -680,6 +824,11 @@ Pleased with my services, that Brahmana gave me a boon in the form of a mantra (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“ई मंत्रगळिंद नीनु याव याव देवतॆयन्नु अह्वानिसुत्तीयो अवनु इष्टविरलि अथवा इष्टविल्लदिरल्लि निन्न वशनागुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं यं देवं त्वमेतेन मन्त्रेणावाहयिष्यसि।  
@@ -703,6 +852,11 @@ Pleased with my services, that Brahmana gave me a boon in the form of a mantra (
 <details><summary>Ganguli</summary>
 
 And the Rishi, addressing me, said, 'Anyone among the celestials whom thou callest by this shall, O girl, approach thee and be obedient to thy will, whether he liketh it or not. And, O princess, thou shall also have offspring through his grace.' O Bharata, that Brahmana told me this when I lived in my father's house.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! नन्न तंदॆय मनॆयल्लि अवनु ननगॆ ई रीति हेळिदनु. ब्राह्मणनु नीडिद वचनवु सत्य मत्तु अदर समयवु ईग बंदॊदगिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -735,6 +889,11 @@ And the Rishi, addressing me, said, 'Anyone among the celestials whom thou calle
 <details><summary>Ganguli</summary>
 
 The words uttered by the Brahmana can never be false. The time also hath come when they may yield fruit. Commanded by thee, O royal sage, I can by that mantra summon any of the celestials, so that we may have good children.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजर्षि नृप! निन्न अनुज्ञॆयंतॆ आ मंत्रदिंद नानु ओर्व देवतॆयन्नु करॆयुत्तेनॆ. विभो! इदरिंद नमगॆ मक्कळागबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -795,6 +954,11 @@ O foremost of all truthful men, tell me which of the celestials I shall summon. 
 "Hearing this, Pandu replied, 'O handsome one, strive duly this very day to gratify our wishes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तत्वविदरल्लि श्रेष्ठ! याव देवतॆयन्नु आवाहिसलि हेळु. निन्न अनुज्ञॆयिदॆयॆंदादरॆ नानु इदक्कॆ सिद्धळिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आवाहयामि कं देवं ब्रूहि सत्यवतां वर।  
@@ -829,6 +993,11 @@ O foremost of all truthful men, tell me which of the celestials I shall summon. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडुवु हेळिदनु: “वरारोहॆ! इंदे नीनु यथाविधियागि इदन्नु प्रयत्निसु. शुभे! देवतॆगळ पुण्यभागि धर्मनन्नु आवाहिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -874,6 +1043,15 @@ _पाण्डु बोले—_ प्रिये! मैं धन्य 
 Fortunate one, summon thou the god of justice. He is the most virtuous of the celestials. The god of justice and virtue will never be able to pollute us with sin. The world also, O beautiful princess, will then think that what we do can never be unholy. The son also that we shall obtain from him shall in virtue be certainly the foremost among the Kurus. Begotten by the god of justice and morality, he would never set his heart upon anything that is sinful or unholy. Therefore, O thou of sweet smiles, steadily keeping virtue before thy eyes, and duly observing holy vows, summon thou the god of justice and virtue by the help of thy solicitations and incantations.'
 
 "Vaisampayana continued, 'Then Kunti, that best of women, thus addressed by her lord, said, 'So be it.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदु अधर्मवॆनिसिदरॆ धर्मनु ऎंदू इदरल्लि पाल्गॊळ्ळुवुदिल्ल. वरारोहे! जनरु इदन्ने धर्मवॆंदु मन्निसुत्तारॆ.
+
+अवनु निस्संशयवागियू कुरुगळिगॆ धर्मद दारिदीपनागुत्तानॆ. धर्मनिंद कॊडल्पट्ट अवन मनस्सु अधर्मद कडॆ होगलु साध्यवे इल्ल.
+
+आदुदरिंद शुचिस्मिते! धर्मनन्नु पुरस्करिसु. नियत्तु मत्तु उपचार अभिचारगळिंद धर्मनन्नु आराधिसु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -929,6 +1107,11 @@ Fortunate one, summon thou the god of justice. He is the most virtuous of the ce
 And bowing down to him and reverently circumambulating his person, she resolved to do his bidding.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: ““हागॆये आगलि” ऎंदु तन्न पतिगॆ हेळिद आ वरांगनॆयु अवनिगॆ प्रदक्षिणॆमाडि नमस्करिसि अप्पणॆयन्नु पडॆदळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तथोक्ता तथेत्युक्त्वा तेन भर्त्रा वराङ्गना।  
@@ -938,6 +1121,11 @@ And bowing down to him and reverently circumambulating his person, she resolved 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ राजन्! अपने पति पाण्डुके यों कहनेपर नारियोंमें श्रेष्ठ कुन्तीने ‘तथास्तु’ कहकर उन्हें प्रणाम किया और आज्ञा लेकर उनकी परिक्रमा की॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि कुंतीपुत्रोत्पन्यनुज्ञान ऎन्नुव नूराहदिमूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

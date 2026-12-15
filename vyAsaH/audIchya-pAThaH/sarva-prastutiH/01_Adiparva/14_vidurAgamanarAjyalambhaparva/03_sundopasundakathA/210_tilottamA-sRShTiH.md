@@ -22,6 +22,11 @@ title_full = "210 तिलोत्तमाकी उत्पत्ति, �
 
 तिलोत्तमाकी उत्पत्ति, उसके रूपका आकर्षण तथा सुन्दोप-सुन्दको मोहित करनेके लिये उसका प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+देव-ऋषिगणगळॆल्लरू ब्रह्मनल्लि मॊरॆयिट्टिदुदु (1-8). पितामहन आदेशदंतॆ विश्वकर्मनु तिलोत्तमॆयन्नु सृष्टिसिदुदु (9-17). तिलोत्तमॆय सौंदर्यवन्नु नोडलु शिवनु चतुर्मुखनादुदु, इंद्रनु सहस्राक्षनादुदु (18-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "210 तिलोत्तमाकी उत्पत्ति, �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “आग देवर्षिगळु, सर्व सिद्धरू, मत्तु परमर्षिगळॆल्लरू आ महा कदनवन्नु नोडि बहुदुःखितरादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -64,6 +74,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ जितक्रोध, जितात्म, जितेंद्रियरु जगत्तिन मेलिन कृपॆयिंद भवनद पितामहनल्लिगॆ होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽभिजग्मुर्जितक्रोधा जितात्मानो जितेन्द्रियाः ।  
@@ -83,6 +98,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सिद्ध-ब्रह्मर्षिगळिंद परिवृतरागि अवरु देवतॆगळॊडनॆ कुळितिद्द पितामहनन्नु कंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -121,6 +141,19 @@ _नारदजी कहते हैं—_ युधिष्ठिर! त�
 (Rajya-labha Parva continued)
 
 "Narada continued, 'Then the celestial Rishis, the Siddhas, and the high-souled Rishis possessing the attributes of tranquillity and self-restraint, beholding that act of universal slaughter, were afflicted with great grief. With passions and senses and souls under complete control, they then went to the abode of the Grandsire, moved by compassion for the universe. Arrived there, they beheld the Grandsire seated with gods, Siddhas, and Brahmarshis around him. There were present that God of gods, viz., Mahadeva, and Agni, accompanied by Vayu, and Soma and Surya and Sakra, and Rishis devoted to the contemplation of Brahma, and the Vaikhanasas, the Valakhilyas, the Vanaprasthas, the Marichipas, the Ajas, the Avimudas, and other ascetics of great energy. All those Rishis were sitting with the Grandsire, when the celestial and other Rishis, approaching Brahman with sorrowful hearts, represented unto him all the acts of Sunda and Upasunda. And they told the Grandsire in detail everything that the Asura brothers had done, and how they had done it, and in what order. Then all the celestials and the great Rishis pressed the matter before the Grandsire. The Grandsire, hearing everything they said, reflected for a moment and settled in his mind what he should do. Resolving to compass the destruction of the Asura brothers, he summoned Viswakarman (the celestial architect). Seeing Viswakarman before him, the Grandsire possessed of supreme ascetic merit commanded him, saying, 'Create thou a damsel capable of captivating all hearts.' Bowing down unto the Grandsire and receiving his command with reverence, the great artificer of the universe created a celestial maiden with careful attention.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि देव महादेव, अग्नि-वायुगळ सहित चंद्रादित्यरु, धर्म, परमेष्ठि, बुध, वैखानसरु, वालखिल्यरु, वानप्रस्थरु, मरीचिगळु, अजरु, अविमूढरु, तेजोगर्भ तपस्विगळू, सर्व ऋषिगळू पितामहनन्नु उपासिसुत्तिद्दरु.
+
+आग सर्व महर्षिगळू ऒट्टागि होगि सुंदोपसुंदर सर्व कर्मगळन्नू वरदिमाडिदरु.
+
+याव क्रमदल्लि एनॆल्ल माडिदरॆन्नुवुदन्नु ऎल्लवन्नू पितामहनिगॆ निवेदिसिदरु.
+
+आग देवगण-परम ऋषि सर्वरू आ विषयवन्ने मुंदिट्टुकॊंडु पितामहनन्नु प्रेरिसिदरु.
+
+अवरॆल्लर आ मातुगळन्नु केळिद पितामहनु ऒंदु मुहूर्त योचिसि मुंदिन कर्तव्यद कुरितु निश्चयिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -185,6 +218,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! त�
 Viswakrit first collected all handsome features upon the body of the damsel he created.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बर वधॆयन्नु कल्पिसि, विश्वकर्मनन्नु करॆयिसिदनु. विश्वकर्मनन्नु कंड पितामहनु: “महातपस्विगळू बेडुवंथह सुंदरियन्नु सृष्टिसु!” ऎंदु आदेशवन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्‌वा च विश्वकर्माणं व्यादिदेश पितामहः।  
@@ -216,6 +254,11 @@ Viswakrit first collected all handsome features upon the body of the damsel he c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पितामहनन्नु नमस्करिसि, अवन वाख्यवन्नु अभिनंदिसि विश्वकर्मनु प्रयत्निसि योचिसि ओर्व दिव्य स्त्रीयन्नु सृष्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहं नमस्कृत्य तद्वाक्यमभिनन्द्य च।  
@@ -235,6 +278,11 @@ Viswakrit first collected all handsome features upon the body of the damsel he c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूरु लोकगळल्लिन स्थावरजंगमगळल्लि यावुदे सौंदर्यविद्दरू अदन्नु अल्लल्लिंद तॆगॆदुकॊंडु ऒट्टुगूडिसिदनु15.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +312,11 @@ Viswakrit first collected all handsome features upon the body of the damsel he c
 <details><summary>Ganguli</summary>
 
 Indeed, the celestial maiden that he created was almost a mass of gems.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कोटिगट्टलॆ रत्नगळन्नु अवळ देहदल्लि अळवडिसिदनु. हीगॆ आ रत्नसंघातमयि देवरूपिणियन्नु सृष्टिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -297,6 +350,11 @@ Indeed, the celestial maiden that he created was almost a mass of gems.
 And created with great care by Viswakarman, the damsel, in beauty, became unrivalled among the women of the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विश्वकर्मन महा प्रयत्नदिंद निर्मितळाद अवळु रूपदल्लि मूरु लोकद नारियरन्नु मीरिसिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा प्रयत्नेन महता निर्मिता विश्वकर्मणा।  
@@ -320,6 +378,11 @@ And created with great care by Viswakarman, the damsel, in beauty, became unriva
 <details><summary>Ganguli</summary>
 
 There was not even a minute part of her body which by its wealth of beauty could not attract the gaze of beholders.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळ देहदल्लि रूपसंपदवागिरदिद्द अथवा नोडुववर दृष्टियु अल्लिये निल्लुवंतॆ माडदिरुव यावुदॊंदु सूक्ष्मभागवू इरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -360,6 +423,11 @@ There was not even a minute part of her body which by its wealth of beauty could
 And like unto the embodied Sri herself, that damsel of extraordinary beauty captivated the eyes and hearts of every creature.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विग्रहदंदिरुव आ कांतरूपिणि, मपुष्मती श्रीयु सर्वभूतगळ कण्मनगळन्नु सॆळॆयुत्तिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा विग्रहवतीव श्रीः कामरूपा वपुष्मती।  
@@ -379,6 +447,11 @@ And like unto the embodied Sri herself, that damsel of extraordinary beauty capt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सण्ण सण्ण रत्नगळन्नु ऒट्टुगूडिसि रत्नगळिंदले निर्मित अवळिगॆ पितामहनु तिलोत्तमॆयॆंब हॆसरन्निट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -435,6 +508,11 @@ And like unto the embodied Sri herself, that damsel of extraordinary beauty capt
 And because she had been created with portions of every gem taken in minute measures, the Grandsire bestowed upon her the name of Tilottama. And as soon as he started it into life, the damsel bowed to Brahman and with joined palms said, 'Lord of every created thing, what task am I to accomplish and what have I been created for?' The Grandsire answered, 'Go, O Tilottama, unto the Asuras, Sunda and Upasunda. O amiable one, tempt them with thy captivating beauty. And, O damsel, conduct thyself there in such a way that the Asura brothers may, in consequence of the wealth of thy beauty, quarrel with each other as soon as they cast their eyes upon thee.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पितामहनु हेळिदनु: “तिलोत्तमे! असुर सुंदोपसुंदर बळि होगु. भद्रे! निन्न ई प्रार्थनीय रूपदिंद अवरन्नु प्रलोभिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छ सुन्दोपसुन्दाभ्यामसुराभ्यां तिलोत्तमे ।  
@@ -459,6 +537,11 @@ _ब्रह्माजीने कहा—_ भद्रे तिलोत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रूपसंपत्तिन निन्नन्नु नोडिद कूडले अवरल्लि अन्योन्य विरोधवुंटागुवंतॆ माडु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -501,6 +584,11 @@ _ब्रह्माजीने कहा—_ भद्रे तिलोत
 "Narada continued, 'Bowing unto the Grandsire and saying, 'So be it,'--the damsel walked round the celestial conclave.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “हागॆये आगलॆंदु प्रतिज्ञापिसि अवळु पितामहनन्नु समस्करिसि अल्लिद्द विभुध मंडलक्कॆ प्रदक्षिणॆ माडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तथेति प्रतिज्ञाय नमस्कृत्य पितामहम्।  
@@ -531,6 +619,11 @@ _नारदजी कहते हैं—_ युधिष्ठिर! त�
 The illustrious Brahman was then sitting with face turned eastwards, and Mahadeva with face also towards the east, and all the celestials with faces northwards, and the Rishis with faces towards all directions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवाननु पूर्वाभिमुखनागि कुळितिद्दनु. दक्षिणदल्लि महेश्वरनिद्दनु, उत्तरदल्लि देवतॆगळु कुळितिद्दरु मत्तु ऋषिगळु सर्वतोमुख कुळितिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राङ्‌मुखो भगवानास्ते दक्षिणेन महेश्वरः।  
@@ -555,6 +648,11 @@ The illustrious Brahman was then sitting with face turned eastwards, and Mahadev
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवळु आ मंडलवन्नु प्रदक्षिणॆ माडुत्तिरलु इंद्र मत्तु भगवान् स्थाणुवु अलुगाडदॆ स्थिरवागि कुळितिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -588,6 +686,11 @@ The illustrious Brahman was then sitting with face turned eastwards, and Mahadev
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पक्कदल्लिये होगुत्तिरुव अवळन्नु नोडुव आसॆयिंद अवन दक्षिणभागदल्लि इन्नॊंदु मुखवु मूडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रष्टुकामस्य चात्यर्थं गतया पार्श्वतस्तया।  
@@ -618,6 +721,11 @@ The illustrious Brahman was then sitting with face turned eastwards, and Mahadev
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवळु हिंदॆ हायुवाग अवन पश्चिम भागदल्लि इन्नॊंदु मुखवु हॊरमूडितु. अवळु उत्तरद कडॆ बरलु अल्लियू ऒंदु मुखवु मूडितु17.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृष्ठतः परिवर्तन्त्या पश्चिमं निःसृतं मुखम्।  
@@ -638,6 +746,11 @@ The illustrious Brahman was then sitting with face turned eastwards, and Mahadev
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महेंद्रनिगॆ कूड पक्कदल्लि, हिंदॆ, मत्तु मुंदॆ ऎल्ल कडॆयल्लि सहस्रारु रक्तांत विशाल कण्णुगळु उद्भविसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महेन्द्रस्यापि नेत्राणां पृष्ठतः पार्श्वतोऽग्रतः।  
@@ -657,6 +770,11 @@ The illustrious Brahman was then sitting with face turned eastwards, and Mahadev
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हिंदॆ महादेव स्थाणुवु चतुर्मुखनादनु. हागॆये बलसूदननु सहस्रनेत्रनादनु18.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -683,6 +801,11 @@ The illustrious Brahman was then sitting with face turned eastwards, and Mahadev
 While Tilottama walked round the conclave of the celestials, Indra and the illustrious Sthanu (Mahadeva) were the only ones that succeeded in preserving their tranquillity of mind. But exceedingly desirous as Mahadeva was (of beholding Tilottama) when the damsel (in her progress round the celestial conclave) was at his side, another face like a full-blown lotus appeared on the southern side of his body. And when she was behind him, another face appeared on the west. And when the damsel was on the northern side of the great god, a fourth face appeared on the northern side of his body. Mahadeva (who was eager to behold the damsel) came also to have a thousand eyes, each large and slightly reddish, before, behind and on his flanks.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ तिलोत्तमॆयु होदकडॆगॆल्ला देव-ऋषिगळ मुखगळु तिरुगुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा देवनिकायानां महर्षीणां च सर्वशः।  
@@ -707,6 +830,11 @@ While Tilottama walked round the conclave of the celestials, Indra and the illus
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवळ देहद मेलॆ बिद्दिद्द - देव पितामहनन्नु बिट्टु - उळिद ऎल्ल महात्मर दृष्टिगळु अल्लिये नॆट्टुहोदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -736,6 +864,11 @@ While Tilottama walked round the conclave of the celestials, Indra and the illus
 <details><summary>Ganguli</summary>
 
 And it was thus that Sthanu the great god came to have four faces, and the slayer of Vala, a thousand eyes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळु होगुत्तिरुवाग अल्लिरुव सर्व देवतॆगळू परम ऋषिगळू “अवळ रूपसंपत्तिनिंद नडॆय बेकाद कार्यवु आगिये आगुत्तदॆ!” ऎंदु भाविसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -768,6 +901,11 @@ And it was thus that Sthanu the great god came to have four faces, and the slaye
 And as regards the mass of the celestials and the Rishis, they turned their faces towards all directions as Tilottama walked round them. Except the divine Grandsire himself, the glances of those illustrious personages, even of all of them fell upon Tilottama's body. And when Tilottama set out (for the city of the Asuras) with the wealth of her beauty, all regarded the task as already accomplished. After Tilottama had gone away, the great god who was the First Cause of the Universe, dismissed all the celestials and the Rishis.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तिलोत्तमॆयु हॊरटु होद नंतर लोक भावननु सर्व देव ऋषिगणगळन्नु विसर्जिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिलोत्तमायां तस्यां तु गतायां लोकभावनः।  
@@ -777,6 +915,11 @@ And as regards the mass of the celestials and the Rishis, they turned their face
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तिलोत्तमाके चले जानेपर लोकस्रष्टा ब्रह्माजीने उन सम्पूर्ण देवताओं और महर्षियोंको विदा किया॥३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतद आदिपर्वदल्लि अर्जुनवनवासपर्वदल्लि सुंदोपसुंदोपाख्यानदल्लि इन्नूर मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "166 खड्गकी उत्पत्ति और प्र�
 
 खड्‌गकी उत्पत्ति और प्राप्तिकी परम्पराकी महिमाका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+खड्गद उत्पत्ति मत्तु अदर परंपरामहिमॆय वर्णनॆ (1-87)
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "166 खड्गकी उत्पत्ति और प्र�
 "Vaisampayana said, 'Upon the completion of this discourse, Nakula who was an accomplished swordsman thus questioned the Kuru grandsire lying on his bed of arrows.'
 
 "Nakula said, 'The bow, O grandsire, is regarded as the foremost of weapons in this world. My mind, however, inclines towards the sword, since when the bow, O king, is cut off or broken, when steeds are dead or weakened, a good warrior, well trained in the sword, can protect himself by means of his sword. A hero armed with the sword can, single handed, withstand many bowmen, and many antagonists armed with maces and darts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कथाप्रसंगद समाप्तिय समयदल्लि खड्गयुद्धविशारद नकुलनु शरतल्पदमेलिद्द पितामहनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“पितामह! धर्मज्ञ! धनुस्से श्रेष्ठवाद प्रहरणवॆंदु वादविदॆ. आदरॆ हरित खड्गवे श्रेष्ठ प्रहरणवॆंदु ननगॆ अनिसुत्तदॆ. [^bmr_12_160_160_1]
+
+[^bmr_12_160_160_1]: श्रेष्ठमतीवात्र (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनुः प्रहरणं श्रेष्ठमतीवात्र पितामह।  
@@ -96,6 +113,11 @@ _नकुल बोले—_ धर्मज्ञ पितामह! यद�
 I have this doubt, and I feel curious to know the truth. Which, O king, is really the foremost of weapons in all battles? How was the sword first created and for what purpose? Who also was the first preceptor in the weapon? Tell me all this, O grandsire.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! युद्धदल्लि धनुस्सु तुंडागि कुदुरॆगळू नष्टवादाग खड्गदिंद तन्नन्नु रक्षिसिकॊळ्ळलु शक्यवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशीर्णे कार्मुके राजन् प्रक्षीणेषु च वाजिषु।  
@@ -115,6 +137,11 @@ I have this doubt, and I feel curious to know the truth. Which, O king, is reall
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+खड्गधर वीरनॊब्बने धनुर्धारियन्नू, गदॆ-शक्ति धररन्नू ऎदुरिसलु समर्थनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -143,6 +170,11 @@ I have this doubt, and I feel curious to know the truth. Which, O king, is reall
 [^g12_12_166_2_n1]: Nilakantha correctly explains the connection of Susamsitah.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! ई विषयदल्लि ननगॆ संशयवू अतीव कुतूहलवू उंटागिदॆ. सर्वयुद्धगळल्लि याव आयुधवु श्रेष्ठवादुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र मे संशयश्चैव कौतूहलमतीव च।  
@@ -168,6 +200,11 @@ I have this doubt, and I feel curious to know the truth. Which, O king, is reall
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रपितामह! खड्गवु हेगॆ मत्तु याव कारणक्कागि उत्पन्नवायितु? यारिंद उत्पन्नवायितु? खड्गयुद्धद प्रथम आचार्यनु यारागिद्दनु? इदन्नु हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +242,11 @@ I have this doubt, and I feel curious to know the truth. Which, O king, is reall
 "Bhishma said, 'Hear the truth, O son of Madri, about what thou hast asked me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धीमत माद्रीपुत्रन सर्वकौशलयुक्तवू सूक्ष्मवू चित्रार्थवुळ्ळद्दू मत्तु आ शुभ मातन्नु केळि शरतल्पगतानागिद्द धनुर्वेदपारंगत सर्वधर्मज्ञ भीष्मनु शिक्षणवन्नु पडॆदिद्द द्रोणशिष्यन प्रश्नॆगॆ स्वरवर्णगळिंद कूडिद उत्तरवन्नु नीडुत्ता महात्मा नकुलनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा माद्रीपुत्रस्य धीमतः।  
@@ -233,6 +275,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“माद्रेय! नीनु केळिद प्रश्नॆय तत्त्ववन्नु केळु. गैरिकादि धातुगळिंद कूडिद पर्वतदंतॆ मलगिद्द नानु निन्न ई प्रश्नॆयिंद ऎच्चॆत्तिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +311,11 @@ _भीष्मजीने कहा—_ माद्रीनन्दन! �
 I am excited by this question of thine, like a hill of red-chalk.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! पूर्वकालदल्लि ई संपूर्ण जगत्तू नीरिन ऒंदे महासागरद रूपदल्लित्तु.  आग इदक्कॆ कंपनवॆन्नुवुदिल्लवागित्तु. आकाशवॆन्नुवुदू इरलिल्ल. भूमियू इरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सलिलैकार्णवं तात पुरा सर्वमभूदिदम्।  
@@ -283,6 +335,11 @@ I am excited by this question of thine, like a hill of red-chalk.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लवू अंधकारदिंद आवृतवागित्तु. शब्द-स्पर्शगळ अनुभववू आगुत्तिरलिल्ल. आ एकार्णवु गंभीरवागि काणुत्तित्तु. अदक्कॆ याव सीमॆयू इरलिल्ल. अदरल्लिये पितामह ब्रह्मन जन्मवायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +366,11 @@ I am excited by this question of thine, like a hill of red-chalk.
 In ancient times the universe was one vast expanse of water, motionless and skyless, and without this earth occupying any space in it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वीर्यवान ब्रह्मनु वायु, अग्नि मत्तु भास्कररन्नु सृष्टिसिदनु. आकाश, मेलॆ, कॆळगॆ, भूमि मत्तु राक्षससमूहगळन्नू सृष्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽसृजद् वातमग्निं च भास्करं चापि वीर्यवान्।  
@@ -328,6 +390,11 @@ In ancient times the universe was one vast expanse of water, motionless and skyl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चंद्र-तारॆगळिंद युक्तवाद आकाश, नक्षत्रगळु, ग्रहगळु, संवत्सरगळु, हगलु-रात्रिगळु, ऋतुगळु, लवगळु मत्तु क्षणगळन्नू सृष्टिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -354,6 +421,11 @@ In ancient times the universe was one vast expanse of water, motionless and skyl
 <details><summary>Ganguli</summary>
 
 Enveloped in darkness, and intangible, its aspect was exceedingly awful. Utter silence reigning all over, it was immeasurable in extent. In his own proper time the Grandsire (of the universe) took his birth. He then created the wind and fire, and the sun also of great energy. He also created the sky, the heavens, the nether regions, earth, the directions, the firmament with the moon and the stars, the constellations, the planets, the year, the seasons, the months, the two fortnights (lighted and dark) and the smaller divisions of time. The divine Grandsire then, assuming a visible form, begot (by power of his will) some sons possessed of great energy. They are the sages Marichi, Atri, Pulastya, Pulaha, Kratu, Vasishtha, Angiras, and the mighty and puissant lord Rudra, and Prachetas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर भगवान् पितामहनु लौकिक शरीरवन्नु धारणॆमाडि अनुत्तम तेजस्वी पुत्ररन्नु हुट्टिसिदनु. ऋषिगळाद मरीचि, अत्रि, पुलस्त्य, पुलह, क्रतु, वसिष्ठ, अंगिरस हागू प्रभु ईश्वर रुद्ररन्नु सृष्टिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -391,6 +463,11 @@ Enveloped in darkness, and intangible, its aspect was exceedingly awful. Utter s
 The last begat Daksha, who in his turn, begat sixty daughters. All those daughters were taken by regenerate sages for the object of begetting children upon them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्राचेतस दक्षनु अरवत्तु कन्यॆयरन्नु हुट्टिसिदनु. प्रजॆगळ उत्पत्तिगागि अवरॆल्लरन्नू ब्रह्मर्षिगळु पत्नीरूपदल्लि पडॆदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राचेतसस्तथा दक्षः कन्याषष्टिमजीजनत् ।  
@@ -418,6 +495,11 @@ The last begat Daksha, who in his turn, begat sixty daughters. All those daughte
 <details><summary>Ganguli</summary>
 
 From them sprang all the creatures of the universe, including the gods, Pitris, Gandharvas, Apsaras, diverse kinds of Rakshasas, birds and animals and fishes, monkeys, great snakes, and diverse species of fowl that range the air or sport on the water, and vegetables, and all beings that are oviparous or viviparous or born of filth. In this way the whole universe consisting of mobile and immobile creatures sprang into existence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिंदले समस्त प्राणिगळु, देवतॆगळु, पितृगळु, गंधर्वरु, अप्सरॆयरु, विविध राक्षसरु, पक्षिगळु, मृगगळु, मीनुगळु, वानररु, महोरगगळु, नाना आकृति-बलगळुळ्ळ नीरु-आकाशगामिगळु, उद्भिद-स्वेदज-अंडज मत्तु जरायुज प्राणिगळु हुट्टिदवु. हीगॆ जगत्तिन स्थावर-जंगमगळॆल्लवू उत्पन्नवादवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -449,6 +531,11 @@ From them sprang all the creatures of the universe, including the gods, Pitris, 
 The universal Grandsire, having thus evoked into existence all mobile and immobile creatures, then promulgated the eternal religion laid down in the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई भूतसृष्टियन्नु माडि सर्वलोकपितामहनु अवुगळ मेलॆ पुनः वेदोक्त सनातन धर्मद पालनॆय भारवन्नु हॊरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूतसर्गमिमं कृत्वा सर्वलोकपितामहः ।  
@@ -468,6 +555,11 @@ The universal Grandsire, having thus evoked into existence all mobile and immobi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आचार्यपुरोहितगणगळॊंदिगॆ देवतॆगळु, आदित्यरु, वसुगळु, रुद्ररु, साध्यरु, मरुद्गणगळु मत्तु अश्विनी कुमाररु – इवरु आ सनातन धर्मदल्लि प्रतिष्ठितरादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -504,6 +596,23 @@ The universal Grandsire, having thus evoked into existence all mobile and immobi
 That religion was accepted by the gods, with their preceptors, priests, the Adityas, the Vasus, the Rudras, the Sadhyas, the Maruts, the Aswins, Bhrigu, Atri, Angiras, the Siddhas, Kasyapa rich in penances, Vasishtha, Gautama, Agastya, Narada, Parvata, the Valikhilya Rishis, those other Rishis known under the names of Prabhasas, the Sikatas, the Ghritapas, the Somavayavyas, the Vaiswanaras, Marichipas, the Akrishtas, the Hansas, those born of Fire, the Vanaprasthas, and the Prasnis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सिद्धरागिद्द भृगु, अत्रि मत्तु अंगिरसरु, तपोधन काश्यपरु, वसिष्ठ-गौतम-अगस्त्यरु, नारद-पर्वतरु, वालखिल्य ऋषिगळु, प्रभास, सिकत, घृताचरु[^bmr_12_160_160_2], सोमपरु[^bmr_12_160_160_3], वायव्यरु[^bmr_12_160_160_4], मरीचिपरु[^bmr_12_160_160_5], वैखानसरु, अकृष्टरु[^bmr_12_160_160_6], हंसरु[^bmr_12_160_160_7], अग्नियोनिज ऋषिगळु, वानप्रस्थरु मत्तु पृश्नयरु ब्रह्मन अनुशासनदंतॆ सनातन धर्मवन्नु पालिसतॊडगिदरु.
+
+[^bmr_12_160_160_2]: तुप्पवन्ने तिंदुकॊंडु इरुववरु (गीता प्रॆस्).
+
+[^bmr_12_160_160_3]: सोमवन्नु कुडियुववरु (गीता प्रॆस्).
+
+[^bmr_12_160_160_4]: गाळियन्ने कुडिदुकॊंडिरुववरु (गीता प्रॆस्).
+
+[^bmr_12_160_160_5]: सूर्यन किरणगळन्ने कुडिदुकॊंडिरुववरु (गीता प्रॆस्).
+
+[^bmr_12_160_160_6]: बित्ति-बॆळॆसदे इरुव धान्यगळन्नु तिंदुकॊंडिरुववरु (गीता प्रॆस्).
+
+[^bmr_12_160_160_7]: संन्यासिगळु (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भृग्वत्र्यङ्गिरसः सिद्धाः काश्यपाश्च तपोधनाः।  
@@ -531,6 +640,11 @@ That religion was accepted by the gods, with their preceptors, priests, the Adit
 <details><summary>Ganguli</summary>
 
 All of them lived in obedience to Brahman.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ दानवेंद्ररु पितामहन शासनवन्नु उल्लंघिसि क्रोधलोभसमन्वितरागि धर्मक्कॆ हानियन्नुंटुमाडतॊडगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -562,6 +676,11 @@ The foremost of the Danavas, however, setting at night the commands of the Grand
 These and many other Daityas and Danavas, transcending all restraints of duty and religion, sported and took delight in all kinds of wicked acts. Regarding themselves equal in point of birth with the gods, they began to challenge them and the sages of pure behaviour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिरण्यकशिपु, हिरण्याक्ष, विरोचन, शंबर, विप्रचित्ति, प्रह्राद, नमुचि, बलि मत्तु अन्य अनेक दैत्यदानवरु तम्म गणगळॊंदिगॆ धर्ममर्यादॆगळन्नु उल्लंगिसि अधर्मनिश्चयिगळागि रमिसतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यकशिपुश्चैव हिरण्याक्षो विरोचनः ।  
@@ -583,6 +702,11 @@ These and many other Daityas and Danavas, transcending all restraints of duty an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नावु मत्तु देवतॆगळु ऒंदे जातियवरु; आदुदरिंद देवतॆगळु हेगिरुवरो हागॆये नावू इद्देवॆ” ऎंदु जातीय धर्मवन्नु आश्रयिसि दैत्यगणगळु सुररु मत्तु ऋषिगळॊंदिगॆ स्पर्धिसतॊडगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -607,6 +731,11 @@ These and many other Daityas and Danavas, transcending all restraints of duty an
 <details><summary>Ganguli</summary>
 
 They never did any good to the other creatures of the universe or showed compassion for any of them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अवरु प्राणिगळिगॆ प्रियरागिरलिल्ल मत्तु दयावंतरागिरलिल्ल. अवरु साम-दान-भेद ई मूरु उपायगळन्नू अतिक्रमिसि केवल दंडद मूलक प्रजॆगळन्नु पीडिसतॊडगिदरु. आ असुरसत्तमरु दर्पदिंद आ प्रजॆगळॊंदिगॆ मातन्नू आडुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -642,6 +771,11 @@ They never did any good to the other creatures of the universe or showed compass
 Disregarding the three well-known means, they began to persecute and afflict all creatures by wielding only the rod of chastisement. Indeed, those foremost of Asuras, filled with pride, forsook every friendly intercourse with other creatures. Then the divine Brahman, accompanied by the regenerate sages, proceeded to a delightful summit of Himavat, extending for a hundred Yojanas in area, adorned with diverse kinds of jewels and gems, and upon whose surface the stars seemed to rest like so many lotuses on a lake.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग भगवान् ब्रह्मनु ब्रह्मर्षिगळॊंदिगॆ हिमालयद सुरम्य शतयोजन विस्तारद मणिमुत्तुगळिंद व्यापितवाद पद्मतारक शिखरद मेलॆ कुळितिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न जग्मुः संविदं तैश्च दर्पादसुरसत्तमाः।  
@@ -674,6 +808,11 @@ Disregarding the three well-known means, they began to persecute and afflict all
 On that prince of mountains, O sire, overgrown with forests of flowering trees, that foremost of the gods, viz., Brahman, stayed for some time for accomplishing the business of the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र! पुष्पितवृक्षकाननगळिंद कूडिद्द आ श्रेष्ठ गिरिशिखरद मेलॆ सुरश्रेष्ठ ब्रह्मनु लोकार्थसिद्धिगागि तंगिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् गिरिवरे पुत्र पुष्पितद्रुमकानने।  
@@ -704,6 +843,13 @@ On that prince of mountains, O sire, overgrown with forests of flowering trees, 
 After the lapse of a thousand years, the puissant lord made arrangements for a grand sacrifice according to the ordinances laid down in the scriptures. The sacrificial altar became adorned with Rishis skilled in sacrifice and competent to perform all acts appertaining thereto, with faggots of sacrificial fuel, and with blazing fires.
 
 And it looked exceedingly beautiful in consequence of the sacrificial plates and vessels all made of gold. All the foremost ones among the gods took their seats on it. The platform was further adorned with Sadasyas all of whom were high regenerate Rishis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सहस्रारु वर्षगळ नंतर प्रभु ब्रह्मनु शास्त्रोक्त विधियन्ननुसरिसि अल्लि ऒंदु यज्ञवन्नु आरंभिसिदनु. ऋषिगळु मत्तु यज्ञपटुगळु अदरल्लि यथावत्तागि कर्मकर्तृगळागिद्दरु. समित्तुगळु हरडिकॊंडिद्दवु. अग्निगळु उरियुत्तिद्दवु. कांचनद यज्ञपात्रॆगळ हॊळॆयुविकॆयिंद यज्ञमंटपवु शोभिसुत्तित्तु. आ यज्ञमंडलवु श्रेष्ठ देवतॆगळिंद मत्तु सभासद महर्षिगळिंद सुशोभितगॊंडित्तु. [^bmr_12_160_160_8]
+
+[^bmr_12_160_160_8]: समिद्भिः (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -747,6 +893,11 @@ And it looked exceedingly beautiful in consequence of the sacrificial plates and
 I have heard from the Rishis that soon something very awful occurred in that sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि ऒंदु अत्यंत घोर घटनॆयु नडॆयितु. अदर कुरितु नानु ऋषिगळिंदले केळिद्देनॆ. विमल आकाशदल्लि नक्षत्रगळॊंदिगॆ चंद्रमनु हेगॆ उदयिसुत्तानो हागॆ किडिगळु हरडिकॊंडिद्द आ अग्नियल्लि ऒंदु भूतवु प्रकटवायितॆंदु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र घोरतमं वृत्तमृषीणां मे परिश्रुतम् ॥ ३७ ॥  
@@ -781,6 +932,11 @@ I have heard from the Rishis that soon something very awful occurred in that sac
 It is heard that a creature sprang (from the sacrificial fire) scattering the flames around him, and whose splendour equalled that of the Moon himself when he rises in the firmament spangled with stars.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदर शरीरद बण्णवु नीलकमलदंतॆ श्यामवर्णद्दागित्तु. अदु तीक्ष्णदंष्ट्रवू, अदर उदरवु अत्यंत कृशवागियू इत्तु. अदु अत्यंत ऎत्तरवागियू परम दर्धर्षवागियू मत्तु अमित तेजस्वियागियू तोरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नीलोत्पलसवर्णाभं तीक्ष्णदंष्ट्रं कृशोदरम् ।  
@@ -806,6 +962,11 @@ It is heard that a creature sprang (from the sacrificial fire) scattering the fl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदु उत्पत्तियागुवाग वसुंधरॆयु नडुगिदळु. समुद्रवु क्षोभॆगॊंडु अदरल्लि महा अलॆगळु सुळिगळु हुट्टिकॊंडवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -838,6 +999,11 @@ It is heard that a creature sprang (from the sacrificial fire) scattering the fl
 His complexion was dark like that of the petals of the blue lotus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आकाशदिंद उल्कॆगळु बिद्दवु. महोत्पातगळु प्रकटवादवु. वृक्षगळु तम्म रॆंबॆगळन्नु उदुरिसतॊडगिदवु. ऎल्ल दिक्कुगळू अप्रसन्नगॊंडु अमंगलसूचक गाळियु बीसतॊडगितु. प्राणिगळु बारिबारिगू संकटपडुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पेतुरुल्का महोत्पाताः शाखाश्च मुमुचुर्द्रुमाः।  
@@ -858,6 +1024,11 @@ His complexion was dark like that of the petals of the blue lotus.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ भयंकर तुमुलगळन्नु मत्तु उत्पन्नवागिद्द आ अद्भुतभूतवन्नु नोडि पितामहनु सुरगंधर्वरॊडनिद्द महर्षिगळिगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -891,6 +1062,11 @@ His complexion was dark like that of the petals of the blue lotus.
 His teeth were keen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नाने ई भूतद कुरितु चिंतनॆमाडिद्दॆनु. इदु असि ऎंब हॆसरिन वीर्यवान् आयुधवु. इदु लोकद रक्षणॆगागि मत्तु सुरद्वेषिगळ वधॆगागि उत्पन्नवागिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयैवं चिन्तितं भूतमसिर्नामैष वीर्यवान् ॥ ४३ ॥  
@@ -916,6 +1092,11 @@ His teeth were keen.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ भूतवु तन्न रूपवन्नु त्यजिसि मूवत्तु अंगुलक्किंतलू स्वल्प दॊड्डदाद खड्गद रूपदल्लि प्रकाशितगॊंडितु. अदर अलगु अत्यंत तीक्ष्णवागित्तु. फळफळनॆ हॊळॆयुत्तिद्द आ खड्गवु कालांतकनु मेलेरुत्तिरुवंतॆ तोरुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -948,6 +1129,11 @@ His teeth were keen.
 His stomach was lean.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग ब्रह्मनु अधर्मवन्नु तडॆयलु शक्यवागि बॆळगुत्तिद्द आ खड्गवन्नु ऋषभकेतु शितिकंठ रुद्रनिगॆ नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स शितिकण्ठाय रुद्रायार्षभकेतवे ॥ ४५ ॥  
@@ -978,6 +1164,11 @@ His stomach was lean.
 <details><summary>Ganguli</summary>
 
 His stature was tall.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मर्षिगणगळिंद स्तुतिसल्पडलु भगवान् रुद्रनु आग आ अमेयात्म खड्गवन्नु हिडिदु अन्य रूपवन्नु धरिसिदनु. चतुर्बाहुवाद अवनु भूमिय मेलॆ निंतिद्दरू अवन नॆत्तियु नभस्तलवन्नु मुट्टुवंतित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1014,6 +1205,11 @@ His stature was tall.
 He seemed to be irresistible and possessed of exceeding energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उर्ध्वदृष्टियन्निट्टिद्द आ महालिंगनु बायियिंद अग्निज्वालॆगळन्नु उगुळुत्तिद्दनु. कप्पु, बिळि, कॆंपु मॊदलाद बण्णगळन्नु प्रकटिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊर्ध्वदृष्टिर्महालिङ्गो मुखाज्ज्वालाः समुत्सृजन् ।  
@@ -1044,6 +1240,11 @@ He seemed to be irresistible and possessed of exceeding energy.
 <details><summary>Ganguli</summary>
 
 Upon the appearance of that being, the earth trembled. The Ocean became agitated with high billows and awful eddies. Meteors foreboding great disasters shot through the sky. The branches of trees began to fall down. All the points of the compass became unquiet. Inauspicious winds began to blow. All creatures began to quake with fear every moment. Beholding that awful agitation of the universe and that Being sprung from the sacrificial fire, the Grandsire said these words unto the great Rishis, the gods, and the Gandharvas. This Being was thought of by me. Possessed of great energy, his name is Asi (sword or scimitar). For the protection of the world and the destruction of the enemies of the gods, I have created him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रुद्रनु आ समयदल्लि सुवर्णमय तारॆगळिंद कूडिद कृष्णाजिनवन्ने वस्त्रवागि धरिसिद्दनु. सूर्यसदृशवाद कण्णन्नु हणॆयल्लि धरिसिद्दनु. उळिदॆरडु कण्णुगळु कप्पु मत्तु कंदुहळदीबण्ण मिश्रित बण्णदिंद निर्मलवागि प्रकाशिसुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1079,6 +1280,11 @@ Upon the appearance of that being, the earth trembled. The Ocean became agitated
 <details><summary>Ganguli</summary>
 
 That being then, abandoning the form he had first assumed, took the shape of a sword of great splendour, highly polished, sharp-edged, risen like the all-destructive Being at the end of the Yuga.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर भगन कण्णुगळन्नु कित्तिद्द महाबल पराक्रमि देव महादेव शूलपाणियु काल मत्तु अग्निसमान तेजस्सिन आ खड्गवन्नु मत्तु मिंचिनिंदॊडगूडिद मोडदंतॆ हॊळॆयुत्तिद्द मूरुकोनॆगळिद्द गुराणियन्नू हिडिदु विविध मार्गगळल्लि संचरिसुत्ता दानवरन्नु अंत्यगॊळिसलु बयसि खड्गवन्नु आकाशदल्लि तिरुगिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1125,6 +1331,11 @@ Then Brahman made over that sharp weapon to the blue-throated Rudra who has for 
 Indeed, O Bharata, the form then assumed by Rudra was exceedingly terrible.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आग जोरागि गर्जिसुत्तिद्द मत्तु महा अट्टहासगैयुत्तिद्द रुद्रन स्वरूपवु अत्यंत भयंकरवागि तोरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य नादं विनदतो महाहासं च मुञ्चतः ॥ ५२ ॥  
@@ -1154,6 +1365,11 @@ Indeed, O Bharata, the form then assumed by Rudra was exceedingly terrible.
 <details><summary>Ganguli</summary>
 
 Hearing that Rudra had assumed that form for achieving fierce deeds, the Danavas, filled with joy, began to come towards him with great speed, showering huge rocks upon him as they come, and blazing brands of wood, and diverse kinds of terrible weapons made of iron and each endued with the sharpness of a razor. The Danava host, however, beholding that foremost of all beings, the indestructible Rudra, swelling with might, became stupefied and began to tremble. Although Rudra was alone and single-handed, yet so quickly did he move on the field of battle with the sword in his arm that the Asuras thought there were a thousand similar Rudras battling with them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रौद्रकर्मवन्नॆसगलु आ रौद्र रूपवन्नु धरिसिद्द रुद्रनन्नु नोडि सर्व दानवरू हृष्टरागि अवन मेलॆ ऎरगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1187,6 +1403,11 @@ Hearing that Rudra had assumed that form for achieving fierce deeds, the Danavas
 Tearing and piercing and afflicting and cutting and lopping off and grinding down, the great god moved with celerity among the thick masses of his foes like forest conflagration amid heaps of dry grass spread around.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु रुद्रन मेलॆ कल्लिन मळॆगरॆदरु. कॆलवरु प्रज्वलिसुत्तिद्द पंजुगळन्नु अवन मेलॆ सुरिदरु. कॆलवरु सुघोर अस्त्र-शस्त्रगळिंद अवनन्नु प्रहरिसिदरु. इन्नु कॆलवरु तीक्ष्ण अलगुगळिद्द लोहनिर्मित आयुधगळिंद रुद्रनन्नु प्रहरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्मभिश्चाभ्यवर्षन्त प्रदीप्तैश्च तथोल्मुकैः ॥ ५४ ॥  
@@ -1212,6 +1433,11 @@ Tearing and piercing and afflicting and cutting and lopping off and grinding dow
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग देवसेनापतिय कार्यवन्नु निश्चलनागि निर्वहिसुत्ता खड्गवन्नॆत्ति निंतिद्द बलशाली अच्युत रुद्रनन्नु नोडि दानवसेनॆयु तत्तरिसि भ्रांतगॊंडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1244,6 +1470,11 @@ Tearing and piercing and afflicting and cutting and lopping off and grinding dow
 The mighty Asuras, broken by the god with the whirls of his sword, with arms and thighs and chests cut off and pierced, and with heads severed from their trunks, began to fall down on the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शीघ्रवागि कालुहाकि विचित्र गतियल्लि संचरिसुत्तिद्द आ एकमात्र खड्गधारी रुद्रनन्नु आ ऎल्ल असुररू सहस्र रुद्ररिरुवरो ऎंदु अंदुकॊळ्ळतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चित्रं शीघ्रपदत्वाच्च चरन्तमसिपाणिनम् ॥ ५६ ॥  
@@ -1270,6 +1501,11 @@ The mighty Asuras, broken by the god with the whirls of his sword, with arms and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒणगिद हुल्लिन राशियन्नु हॊक्क अग्नियंतॆ रुद्रनु शत्रुसमुदायदल्लि दैत्यरन्नु कॊल्लुत्ता, कडियुत्ता, गर्जिसि हॊडॆयुत्ता, गायगॊळिसि कत्तरिसुत्ता हागू सीळुत्ता कॆळक्कुरुळिसि संचरिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 छिन्दन् भिन्दन् रुजन् कृन्तन् दारयन् पोथयन्नपि ॥ ५७ ॥  
@@ -1295,6 +1531,15 @@ The mighty Asuras, broken by the god with the whirls of his sword, with arms and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+खड्गद वेगदिंद बाहुगळु मत्तु तॊडॆगळु तुंडागि मत्तु ऎदॆगळु सीळि अवरु गायगॊंडरु. शिरस्सुगळु कत्तरिसि महासुरवु भूमिय मेलॆ बिद्दरु. [^bmr_12_160_160_9] [^bmr_12_160_160_10]
+
+[^bmr_12_160_160_9]: असिवेगप्रभग्नास्ते (गीता प्रॆस्).
+
+[^bmr_12_160_160_10]: संप्रकीर्णांत्रगात्राश्च (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1327,6 +1572,13 @@ The mighty Asuras, broken by the god with the whirls of his sword, with arms and
 Others among the Danavas, afflicted with strokes of the sword, broke and fled in all directions, cheering one another as they fled.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इतर दानवरु रुद्रन खड्गप्रहारदिंदुंटाद गायगळिंद पीडितरागि अन्योन्यरन्नु करॆयुत्ता दिक्कापालागि ओडि होदरु. [^bmr_12_160_160_11]
+
+[^bmr_12_160_160_11]: खड्गपातावपीडिताः।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपरे दानवा भग्नाः खड्‌गपातावपीडिताः ॥ ५९ ॥  
@@ -1352,6 +1604,11 @@ Others among the Danavas, afflicted with strokes of the sword, broke and fled in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु भूमियन्नु प्रवेशिसिदरु. इन्नु कॆलवरु पर्वतगळल्लि अडगिकॊंडरु. कॆलवरु आकाशक्कॆ हारिदरु मत्तु इन्नु अनेक दानवरु नीरन्नु प्रवेशिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1386,6 +1643,11 @@ Some penetrated into the bowels of the earth; others got under the cover of moun
 During the progress of that dreadful and fierce battle, the earth became miry with flesh and blood and horrible sights presented themselves on every side.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि अत्यंत दारुण माहा युद्धवु आरंभवागलु भूमिय मेलॆ रक्त मत्तु मांसगळ कॆसरु तुंबिकॊंडितु. अदरिंद अदु अत्यंत भयंकरवागि काणुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् महति संवृत्ते समरे भृशदारुणे ॥ ६१ ॥  
@@ -1415,6 +1677,13 @@ During the progress of that dreadful and fierce battle, the earth became miry wi
 <details><summary>Ganguli</summary>
 
 Strewn with the fallen bodies of Danavas covered with blood, the earth looked as if overspread with mountain summits overgrown with Kinsukas. Drenched with gore, the earth looked exceedingly beautiful, like a fair-complexioned lady intoxicated with alcohol and attired in crimson robes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! रक्तदिंद तोय्दु कॆळगि बिद्द दानवर महा शरीरगळिंद भूमियु पलाशपुष्पगळिंद कूडिद पर्वतशिखरगळिंद आच्छादितगॊंडंतॆ काणुत्तित्तु.
+
+रक्तदिंद तोय्दुहोगिद्द वसुधॆयु आग कॆंपुवस्त्रवन्नुट्टिद्द मदविह्वल श्यामवर्णद स्त्रीयंतॆ तोरुत्तिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1448,6 +1717,11 @@ Strewn with the fallen bodies of Danavas covered with blood, the earth looked as
 Having slain the Danavas and re-established Righteousness on earth, the auspicious Rudra cast off his awful form and assumed his own beneficent shape.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दानवरन्नु वधिसि जगत्तिनल्लि धर्मप्रधानतॆयन्नु स्थापिसि भगवान् रुद्रनु आ रौद्र रूपवन्नु त्यजिसिदनु मत्तु शिवनु तन्न कल्याणकारी मंगलमय रूपदिंद शोभिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स रुद्रो दानवान् हत्वा कृत्वा धर्मोत्तरं जगत् ॥ ६३ ॥  
@@ -1477,6 +1751,11 @@ Having slain the Danavas and re-established Righteousness on earth, the auspicio
 <details><summary>Ganguli</summary>
 
 Then all the Rishis and all the celestials adored that god of gods with loud acclamations wishing him victory.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग ऎल्ल महर्षिगळू सर्वदेवगणगळू आ अद्भुत विजयदिंद संतुष्टरागि देवदेवनन्नु पूजिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1510,6 +1789,11 @@ Then all the Rishis and all the celestials adored that god of gods with loud acc
 The divine Rudra, after this, gave the sword, that protector of religion, dyed with the blood of Danavas, unto Vishnu with due adorations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर भगवान् रुद्रनु दानवर रक्तदिंद तोय्दुहोगिद्द आ खड्गवन्नु धर्मरक्षक विष्णुविगॆ सत्करिसि नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स भगवान् रुद्रो दानवक्षतजोक्षितम् ॥ ६५ ॥  
@@ -1539,6 +1823,11 @@ The divine Rudra, after this, gave the sword, that protector of religion, dyed w
 <details><summary>Ganguli</summary>
 
 Vishnu gave it unto Marichi. The divine Marichi gave it unto all the great Rishis. The latter gave it to Vasava. Vasava gave it to the Regents of the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विष्णुवु मरीचिगॆ, मरीचियु महर्षिगळिगॆ मत्तु महर्षिगळु आ खड्गवन्नु इंद्रनिगॆ नीडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1572,6 +1861,11 @@ Vishnu gave it unto Marichi. The divine Marichi gave it unto all the great Rishi
 The Regents, O son, gave that large sword to Manu the son of Surya. At the time, of giving it unto Manu, they said, 'Thou art the lord of all men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रक! अनंतर महेंद्रनु लोकपालकरिगॆ मत्तु लोकपालकरु सूर्यपुत्र मनुविगॆ आ विशाल खड्गवन्नित्तरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महेन्द्रो लोकपालेभ्यो लोकपालास्तु पुत्रक ॥ ६७ ॥  
@@ -1597,6 +1891,11 @@ The Regents, O son, gave that large sword to Manu the son of Surya. At the time,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+खड्गवन्नित्तु अवरु मनुविगॆ हेळिदरु: “नीनु मनुष्यर ईश्वरनु. आदुदरिंद ई धर्मगर्भित खड्गदिंद प्रजॆगळन्नु पालिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1630,6 +1929,11 @@ The Regents, O son, gave that large sword to Manu the son of Surya. At the time,
 <details><summary>Ganguli</summary>
 
 Protect all creatures with this sword containing religion within its womb.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारु स्थूल मत्तु सूक्ष्मशरीरगळ सुखक्कागि धर्मसेतुवन्नु अतिक्रमिसुवरो अवरिगॆ प्रत्येक प्रत्येकवागि दंडगळन्नित्तु धर्मपूर्वकवागि समस्त प्रजॆगळन्नु रक्षिसु. यारमेलू स्वेच्छाचारवन्नु नडॆसबेड. कटुवचनदिंद अपराधियन्नु निग्रहिसुवुदक्कॆ वाग्दंड ऎंदु हेळुत्तारॆ. अपराधियिंद अधिक सुवर्णवन्नु वसूलिमाडुवुदन्नु अर्थदंड ऎन्नुत्तारॆ. शरीरद यावुदादरू अंगवन्नु कत्तरिसुवुदन्नु कायदंड ऎंदु हेळुत्तारॆ. यावुदे महा अपराधद कारणदिंद अपराधियन्नु वधिसुवुदादरॆ अदन्नु प्राणदंड ऎंदु हेळुत्तारॆ. ई नाल्कू दंडगळू खड्गद दुर्निवार अथवा दुर्धर्ष रूपगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1681,6 +1985,11 @@ Duly meting out chastisement unto those that have transgressed the barriers of v
 Some should be punished with wordy rebukes, and with fines and forfeitures. Loss of limb or death should never be inflicted for slight reasons. These punishments, consisting of wordy rebukes as their first, are regarded as so many forms of the sword. These are the shapes that the sword assumes in consequence of the transgressions of persons under the protection (of the king). In time Manu installed his own son Kshupa in the sovereignty of all creatures, and gave him the sword for their protection. From Kshupa it was taken by Ikshvaku, and from Ikshvaku by Pururavas. From Pururavas it was taken by Ayus, and from Ayus by Nahusha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजॆगळु धर्मवन्नु उल्लंघिसिदाग खड्गप्रमाणितवाद ई दंडवन्नु यथायोग्यवागि प्रयोगिसि धर्मवन्नु रक्षिसबेकु.” हीगॆ हेळि लोकपालकरु तम्म पुत्र प्रजापालक मनुवन्नु बीळ्कॊट्टरु. नंतर मनुवु प्रजारक्षणॆगागि आ खड्गवन्नु क्षुपकनिगॆ कॊट्टनु. क्षुपनिंद इक्ष्वाकु मत्तु इक्ष्वाकुविनिंद पुरूरवनु आ खड्गवन्नु पडॆदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असेरेवं प्रमाणानि परिपाल्य व्यतिक्रमात्।  
@@ -1708,6 +2017,11 @@ Some should be punished with wordy rebukes, and with fines and forfeitures. Loss
 From Nahusha it was taken by Yayati, and from Yayati by Puru.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरूरवनिंद आयु, आयुविनिंद नहुष, नहुषनिंद ययाति, मत्तु ययातियिंद पूरुवु ई खड्गवन्नु भूतलदल्लि पडॆदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आयुश्च तस्माल्लेभे तं नहुषश्च ततो भुवि।  
@@ -1733,6 +2047,11 @@ From Nahusha it was taken by Yayati, and from Yayati by Puru.
 From Puru it was taken by Amurtarya, From Amurtarya it descended to the royal Bhumisaya. From Bhumisaya it was taken by Dushmanta's son Bharata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पूरुविनिंद अमूर्तरय, अमूर्तरयनिंद नृप भूमिशय मत्तु भूमिशयनिंद ई खड्गवन्नु दुष्यंतकुमार भरतनु पडॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमूर्तरयसस्तस्मात्ततो भूमिशयो नृपः ।  
@@ -1756,6 +2075,15 @@ From Puru it was taken by Amurtarya, From Amurtarya it descended to the royal Bh
 <details><summary>Ganguli</summary>
 
 From Bharata, O monarch, it was taken by the righteous Ailavila. From Ailavila it was taken by king Dhundumara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवनिंद धर्मज्ञ ऐडबिडनु आ खड्गवन्नु पडॆदनु. अनंतर ऐडबिडनिंद जनेश्वर धुंधुमारनु पडॆदुकॊंडनु. [^bmr_12_160_160_12] [^bmr_12_160_160_13]
+
+[^bmr_12_160_160_12]: राजन्नैलविलस्तथा।   (गीता प्रॆस्).
+
+[^bmr_12_160_160_13]: ततस्त्वैलविलाल्लेभे।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1791,6 +2119,13 @@ From Dhundumara it was taken by Kamvoja, and from Kamvoja it was taken by Muchuk
 From Pratardana it was received by Ashtaka, and from Ashtaka by Prishadaswa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धुंधुमारनिंद कांबोज, कांबोजनिंद मुचुकुंद, मुचुकुंदनिंद मरुत्त, मरुत्तनिंद रैवत, रैवतनिंद युवनाश्व, युवनाश्वनिंद इक्ष्वाकुवंशी रघु, रघुविनिंद प्रतापवान् हरिणाश्व, हरिणाश्वनिंद शुनक, शुनकनिंद धर्मात्मा उशीनर, उशीनरनिंद यदुवंशी भोज, यदुवंशीयनिंद शिबि, शिबियिंद प्रतर्दन, प्रतर्दननिंद अष्टक, अष्टकनिंद रुशदश्वनु ई खड्गवन्नु पडॆदुकॊंडनु. [^bmr_12_160_160_14]
+
+[^bmr_12_160_160_14]: पृषदश्वोऽष्टकादपि।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धुन्धुमाराच्च काम्बोजो मुचुकुन्दस्ततोऽलभत् ।  
@@ -1822,6 +2157,13 @@ From Pratardana it was received by Ashtaka, and from Ashtaka by Prishadaswa.
 From Prishadaswa it was received by Bharadwaja, and from the last by Drona. After Drona it was taken by Kripa. From Kripa that best of swords has been obtained by thee with thy brothers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रुशदश्वनिंद भरद्वाज वंशीय द्रोणनू नंतर द्रोणनिंद कृपनू खड्गविद्यॆयन्नु पडॆदुकॊंडरु. नंतर कृपनिंद सहोदररॊंदिगॆ नीनु ई परम खड्गवन्नु पडॆदुकॊंडॆ. [^bmr_12_160_160_15]
+
+[^bmr_12_160_160_15]: पृषदश्वाद्भरद्वाजो (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृषदश्वाद् भरद्वाजो द्रोणस्तस्मात् कृपस्ततः।  
@@ -1845,6 +2187,11 @@ From Prishadaswa it was received by Bharadwaja, and from the last by Drona. Afte
 <details><summary>Ganguli</summary>
 
 The constellation under which the sword was born is Krittika. Agni is its deity, and Rohini is its Gotra. Rudra is its high preceptor.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+खड्गद नक्षत्रवु कृत्तिका. अग्नियु अदर देवतॆ. गोत्रवु रोहिणी मत्तु अदर उत्तम गुरुवु रुद्रदेवनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1876,6 +2223,11 @@ The constellation under which the sword was born is Krittika. Agni is its deity,
 <details><summary>Ganguli</summary>
 
 The sword has eight names which are not generally known. Listen to me as I mention them to you. If one mentions these, O son of Pandu, one may always win victory.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवेय! खड्गक्कॆ ऎंटु रहस्य नामगळिवॆ. अवन्नु नन्निंद केळु. आ नामगळ कीर्तनॆयिंद कीर्ति-जयगळु दॊरॆयुत्तवॆ: (१) असि (२) विशसन (३) खड्ग (४) तीक्ष्णधार (५) दुरासद (६) श्रीगर्भ (७) विजय (८) धर्मपाल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1929,6 +2281,11 @@ Those names then are Asi, Vaisasana, Khadga, sharp-edged, difficult of acquisiti
 Of all weapons, O son of Madravati, the sword is the foremost. The Puranas truly declare that it was first wielded by Mahadeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माद्रवतीसुत! आयुधगळल्लि खड्गवु अग्रणीयवु. महेश्वरनु मॊदलु इदन्नु उपयोगिसिद्दनु. पुराणदल्लि इदन्नु निश्चयिसलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्र्यः प्रहरणानां च खड्‌गो माद्रवतीसुत।  
@@ -1956,6 +2313,13 @@ Of all weapons, O son of Madravati, the sword is the foremost. The Puranas truly
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! धनुस्सन्नु मॊदलु उत्पादिसिदवनु पृथुवु. वेनन मग पृथुवु अदरिंदले हिंदॆ ई भूमियन्नु रक्षिसिदनु. [^bmr_12_160_160_16]
+
+[^bmr_12_160_160_16]: तेनेयं पृथिवी दुग्धा सस्यानि सुबहून्यपि। धर्मेण च यथापूर्वं वैन्येन परिरक्षिता।। (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1990,6 +2354,11 @@ Of all weapons, O son of Madravati, the sword is the foremost. The Puranas truly
 As regards the bow, again, O chastiser of foes, it was Prithu who first created it. It was with the aid of this weapon that that son of Vena, while he governed the earth virtuously for many years, milked her of crops and grain in profusion. It behoveth thee, O son of Madri, to regard what the Rishis have said, as conclusive proof. All persons skilled in battle should worship the sword.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माद्रेय! आदुदरिंद युद्धविशारदरिगॆ सदा खड्गवन्नु पूजिसुवुदु कर्तव्यवागिदॆ. इदु महर्षिगळ अभिमतवागिदॆ. नीनू कूड इदन्नु माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदेतदार्षं माद्रेय प्रमाणं कर्तुमर्हसि।  
@@ -2015,6 +2384,11 @@ As regards the bow, again, O chastiser of foes, it was Prithu who first created 
 I have now told thee truly the first portion of thy query, in detail, about the origin and creation of the sword, O bull of Bharata's race! By listening to this excellent story of the origin of the sword, a man succeeds in winning fame in this world and eternal felicity in the next.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! हीगॆ नानु खड्गद उत्पत्ति प्रसंगवन्नु विस्तारवागि यथावत्तागि हेळिद्देनॆ. इदरिंद ऎल्ल आयुधगळिगिंतलू खड्गवे श्रेष्ठ मत्तु प्रथम आयुधवॆंदु स्पष्टवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येष प्रथमः कल्पो व्याख्यातस्ते सुविस्तरात्।  
@@ -2035,6 +2409,11 @@ I have now told thee truly the first portion of thy query, in detail, about the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+खड्गप्राप्तिय ई उत्तम प्रसंगवन्नु संपूर्णवागि केळिद पुरुषनु इहदल्लि कीर्तियन्नू परदल्लि अक्षय पुण्य लोकगळन्नु पडॆदुकॊळ्ळुत्तानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वथैतदिदं श्रुत्वा खड्‌गसाधनमुत्तमम् ।  
@@ -2044,6 +2423,11 @@ I have now told thee truly the first portion of thy query, in detail, about the 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 खड्गप्राप्तिका यह उत्तम प्रसङ्ग सब प्रकारसे सुनकर पुरुष इस संसारमें कीर्ति पाता है और देहत्यागके पश्चात् अक्षय सुखका भागी होता है॥८९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि आपद्धर्मपर्वदल्लि खड्गोत्पत्तिकथन ऎन्नुव नूराअरवत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -18,6 +18,11 @@ title_full = "006 युधिष्ठिरकी दिव्य सभाओ
 
 युधिष्ठिरकी दिव्य सभाओंके विषयमें जिज्ञासा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मयसभॆगिंतलू उत्तमवाद सभॆयावुदन्नादरू नोडिद्दीरा ऎंदु युधिष्ठिरनु केळलु नारदनु लोकपालर सभॆगळन्नु वर्णिसिदुदु (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "006 युधिष्ठिरकी दिव्य सभाओ
 "Vaisampayana said,--At the conclusion of Narada's words, king Yudhishthira the just worshipped him duly; and commanded by him the monarch began to reply succinctly to the questions the Rishi had asked.
 
 "Yudhishthira said--'O holy one, the truths of religion and morality thou hast indicated one after another, are just and proper. As regards myself, I duly observe those ordinances to the best of my power.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महर्षिय वचनगळिंद परमसंतुष्टनाद धर्मराज युधिष्ठिरनु अवनन्नु पूजिसि, अनुज्ञॆयन्नु पडॆदु ई मातुगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +87,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! नीवु हेळिद धर्मनिश्चयवू अनुसरणीयवू आदुदन्नु यथाशक्तियागि, यथान्यायवागि मत्तु विधिवत्तागि माडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् न्याय्यमाहैतं यथावद् धर्मनिश्चयम्।  
@@ -102,6 +117,11 @@ _युधिष्ठिर बोले—_ भगवन्! आपने ज�
 Indeed, the acts that were properly performed by monarchs of yore are, without doubt, to be regarded as bearing proper fruit, and undertaken from solid reasons for the attainment of proper objects.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदिन राजरु इवॆल्लवन्नू यथान्यायवागि अर्थवत्तागि विचारिसि आचरिसि फलगळन्नु पडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजभिर्यद् यथा कार्यं पुरा वै तन्न संशयः।  
@@ -125,6 +145,11 @@ Indeed, the acts that were properly performed by monarchs of yore are, without d
 <details><summary>Ganguli</summary>
 
 O master, we desire to walk in the virtuous path of those rulers that had, besides, their souls under complete control."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! नावू कूड निन्न ई सत्पथदल्लि नडॆयलु इच्छिसुत्तेवॆ. आदरॆ नियतात्मराद हिंदिनवरु नडॆदुकॊंडंतॆ नडॆदुकॊळ्ळलु शक्यविल्लदिरबहुदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -157,6 +182,11 @@ O master, we desire to walk in the virtuous path of those rulers that had, besid
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued,--"Yudhishthira, the son of Pandu, possessed of great glory, having received with reverence the words of Narada and having also answered the Rishi thus, reflected for a moment. And perceiving a proper opportunity, the monarch, seated beside the Rishi, asked Narada sitting at his ease and capable of going into every world at will, in the presence of that assembly of kings, saying,--'Possessed of the speed of mind, thou wanderest over various and many worlds created in days of yore by Brahma, beholding everything. Tell me, I ask thee, if thou hast, O Brahmana, ever beheld before anywhere an assembly room like this of mine or superior to it!' Hearing these words of Yudhishthira the just, Narada smilingly answered the son of Pandu in these sweet accents,--
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ मातनाडिद आ धर्मात्म महामति पांडव युधिष्ठिरनु अवनन्नु पूजिसि, ऒंदु क्षण कादु, समय प्राप्तियादाग, आ लोकचर मुनि नारदनु तन्न आसनदल्लि कुळितुकॊंडिद्दुदन्नु नोडि, राजर मध्यदल्लि केळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -195,6 +225,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“मनोवेगदल्लि प्रयाणिसबल्ल नीनु सदा पूर्वदल्लि ब्रह्मनु निर्मिसिद प्रेक्षणीय नाना विधद बहळष्टु लोकगळन्नु संचरिसुत्तिरुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवान् संचरते लोकान् सदा नानाविधान् बहून्।  
@@ -219,6 +254,11 @@ _युधिष्ठिरने पूछा—_ मुनिवर! आप �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! ई रीतिय अथवा इदक्किंतलू उत्तम सभाभवनवन्नु नीनु इदक्कू मॊदलु ऎल्लियादरू नोडिद्दॆया? नन्न ई प्रश्नॆगॆ उत्तरिसु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -261,6 +301,11 @@ _युधिष्ठिरने पूछा—_ मुनिवर! आप �
 "Narada said,--'O child, O king I did neither see nor hear of ever before amongst men, any assembly room built of gems and precious stones like this of thine, O Bharata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मराजनाडिद मातुगळन्नु केळि नारदनु मुगुळ्नगुत्ता पांडवनिगॆ मधुर वाणियल्लि उत्तरिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा नारदस्तस्य धर्मराजस्य भाषितम्।  
@@ -290,6 +335,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“राजन्! भारत! मगू! मनुष्यरल्लि इदरंथह मणिमय सभॆयन्नु इदक्कू मॊदलु नोडिरलिल्ल केळिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -324,6 +374,11 @@ _नारदजीने कहा—_ तात! भरतवंशी नर�
 <details><summary>Ganguli</summary>
 
 I shall, however, describe unto thee the rooms of the king of the departed (Yama), of Varuna (Neptune) of great intelligence, of Indra, the King of Gods and also of him who hath his home in Kailasha (Kuvera). I shall also describe unto thee the celestial Sabha of Brahma that dispelleth every kind of uneasiness. All these assembly rooms exhibit in their structure both celestial and human designs and present every kind of form that exists in the universe. And they are ever worshipped by the gods and the Pitris, the Sadhyas, (under-deities called Gana), by ascetics offering sacrifices, with souls under complete command, by peaceful Munis engaged without intermission in Vedic sacrifices with presents to Brahmanas. I shall describe all these to you if, O bull of the Bharata race, thou hast any inclinations to listen to me!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आदरॆ निनगॆ केळलु मनस्सिद्दरॆ नानु पितृराज यमन, धीमत वरुणन, इंद्रन, कैलासनिलय कुबेरन, मत्तु ब्रह्मन दिव्य दुःखवन्नु होगलाडिसुव सभॆगळ कुरितु हेळुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -367,6 +422,11 @@ I shall, however, describe unto thee the rooms of the king of the departed (Yama
 "Vaisampayana continued,--"Thus addressed by Narada, the high-souled king Yudhishthira the just, with his brothers and all those foremost of Brahmanas (seated around him), joined his hands (in entreaty). And the monarch then asked Narada, saying,--'Describe unto us all those assembly rooms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदन ई मातुगळन्नु केळि धर्मराज महामनस्वि युधिष्ठिरनु सहोदररॊंदिगॆ सर्व नृपर मध्यदल्लि अंजलीबद्धनागि उत्तरिसिदनु: “नावु आ ऎल्ल सभॆगळ कुरितु केळलु बयसुत्तेवॆ. हेळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदेनैवमुक्तस्तु धर्मराजो युधिष्ठिरः ।  
@@ -388,6 +448,11 @@ I shall, however, describe unto thee the rooms of the king of the departed (Yama
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! आ सभॆगळु याव द्रव्यदिंद माडल्पट्टिवॆ? अवुगळ विस्तार मत्तु अळतॆ एनु? अवन सभॆयल्लि पितामहनन्नु यारु उपासिसुत्तारॆ? हागॆये देवराज वासवन, वैवस्वत यमन, वरुणन, कुबेरन सभॆगळल्लि यारु यारु उपस्थितरिरुत्तारॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +499,11 @@ We desire to listen to thee. O Brahmana, what are the articles with which each o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवर्षि! इवॆल्लवन्नु नीनु हेळिदंतॆ केळलु बयसुत्तेवॆ. इदर कुतूहलवु अत्यधिकवागिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् सर्वं यथान्यायं ब्रह्मर्षे वदतस्तव।  
@@ -459,6 +529,11 @@ We desire to listen to thee. O Brahmana, what are the articles with which each o
 O Brahmana Rishi, tell us all about these. We all together desire to hear thee describe them. Indeed, our curiosity is great.' Thus addressed by the son of Pandu, Narada replied, saying,--'O monarch, hear ye all about those celestial assembly rooms one after another."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवनु ई रीति हेळलु नारदनु अवनिगॆ उत्तरिसिदनु: “राजन्! ऒंदॊंदागि आ सभॆगळ कुरितु हेळुत्तेनॆ. केळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः पाण्डवेन नारदः प्रत्यभाषत।  
@@ -468,6 +543,11 @@ O Brahmana Rishi, tell us all about these. We all together desire to hear thee d
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पाण्डुकुमार युधिष्ठिरके इस प्रकार पूछनेपर नारदजीने उत्तर दिया—‘राजन्! तुम हमसे यहाँ उन सभी दिव्य सभाओंका क्रमशः वर्णन सुनो’॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि सभापर्वदल्लि सभा पर्वदल्लि युधिष्ठिरनिंद सभॆगळ जिज्ञासॆ ऎन्नुव आरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

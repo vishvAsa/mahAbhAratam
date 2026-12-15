@@ -18,6 +18,11 @@ title_full = "105 व्यासजीके द्वारा विचित
 
 व्यासजीके द्वारा विचित्रवीर्यके क्षेत्रसे धृतराष्ट्र, पाण्डु और विदुरकी उत्पत्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अंबिकॆयल्लि व्यासनिंद कुरुड धृतराष्ट्रन जनन (1-13). अंबालिकॆयल्लि पांडुविन जनन (14-21). अंबिकॆय दासियल्लि व्यासपुत्र विदुरन जनन (22-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "105 व्यासजीके द्वारा विचित
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'Soon after the monthly season of the princess of Kosala had been over, Satyavati, purifying her daughter-in-law with a bath, led her into the sleeping apartment.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “सॊसॆयु ऋतुमतियागि स्नानमुगिसिद नंतर सत्यवतियु अवळन्नु हासिगॆयल्लि मलगिसि मॆल्लनॆ ई मातुगळन्नाडिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 There seating her upon a luxurious bed, she addressed her, saying, 'O Princess of Kosala, thy husband hath an elder brother who shall this day enter thy womb as thy child. Wait for him tonight without dropping off to sleep.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कौसल्यॆ! निनगॊब्ब बावनिद्दानॆ. अवनु ई रात्रि निन्नल्लिगॆ बरुत्तानॆ. ऎच्चरविद्दु अवनिगॆ कायि. अवनु दट्ट रात्रियल्लि बरुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कौसल्ये देवरस्तेऽस्ति सोऽद्य त्वानुप्रवेक्ष्यति।  
@@ -98,6 +113,11 @@ There seating her upon a luxurious bed, she addressed her, saying, 'O Princess o
 <details><summary>Ganguli</summary>
 
 Hearing these words of her mother-in-law, the amiable princess, as she lay on her bed, began to think of Bhishma and the other elders of the Kuru race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अत्तॆयु हेळिद मातुगळन्नु केळिद शुभॆयु हासिगॆयल्लि मलगिकॊंडु अवनु कुरुपुंगव भीष्मने इरबेकॆंदु योचिसतॊडगिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -130,6 +150,11 @@ Hearing these words of her mother-in-law, the amiable princess, as she lay on he
 Then the Rishi of truthful speech, who had given his promise in respect of Amvika (the eldest of the princesses) in the first instance, entered her chamber while the lamp was burning.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु अंबिकॆय बळि होगलु सत्यवान् ऋषियु दीपगळु इन्नू उरियुत्तिरुवागले शयनवन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽम्बिकायां प्रथमं नियुक्तः सत्यवागृषिः।  
@@ -154,6 +179,11 @@ Then the Rishi of truthful speech, who had given his promise in respect of Amvik
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ कृष्णन कपिल जटॆ, प्रज्वलिसुत्तिरुव कण्णुगळु मत्तु कॆंपु गड्डवन्नु नोडिद आ देवियु कण्णुगळन्नु मुच्चिबिट्टळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -183,6 +213,11 @@ Then the Rishi of truthful speech, who had given his promise in respect of Amvik
 <details><summary>Ganguli</summary>
 
 The princess, seeing his dark visage, his matted locks of copper hue, blazing eyes, his grim beard, closed her eyes in fear. The Rishi, from desire of accomplishing his mother's wishes, however knew her.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तायियु बयसिद्दुदन्नु नॆरवेरिसलु बंदिद्द अवनु अवळॊंदिगॆ इडी रात्रियन्नु कळॆदरू हॆदरिकॆयिंद अवळु अवन कडॆ नोडले इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -215,6 +250,11 @@ The princess, seeing his dark visage, his matted locks of copper hue, blazing ey
 But the latter, struck with fear, opened not her eyes even once to look at him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हॊरबंदाग भॆट्टियाद तायियु मगनल्लि केळिदळु: “मगने! अवळल्लि गुणवंत राजपुत्रनागुत्तानॆये?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निष्क्रान्तमागम्य माता पुत्रमुवाच ह।  
@@ -240,6 +280,13 @@ But the latter, struck with fear, opened not her eyes even once to look at him.
 <details><summary>Ganguli</summary>
 
 And when Vyasa came out, he was met by his mother, who asked him, 'Shall the princess have an accomplished son?' Hearing her, he replied, 'The son of the princess she will bring forth shall be equal in might unto ten thousand elephants. He will be an illustrious royal sage, possessed of great learning and intelligence and energy. The high-souled one shall have in his time a century of sons. But from the fault of his mother he shall be blind 'At these words of her son, Satyavati said, 'O thou of ascetic wealth, how can one that is blind become a monarch worthy of the Kurus?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तायिय ई प्रश्नॆयन्नु केळि परमबुद्धिशालि अतींद्रिय ज्ञानि व्यासनु स्वल्प योचिसि विधि प्रचोदितनागि हेळिदनु:
+
+“साविर आनॆगळष्टु शक्तियुत, विद्वांस, राजर्षिसत्तम, महाभाग, महावीर्यवंत, महाबुद्धिशालियु जनिसुत्तानॆ. अवनिगॆ नूरु महाबलशालि पुत्ररु जनिसुत्तारॆ. आदरॆ तन्न तायिय गुणदोषदिंद कुरुडनागि जनिसुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -270,6 +317,13 @@ And when Vyasa came out, he was met by his mother, who asked him, 'Shall the pri
 <details><summary>Ganguli</summary>
 
 How can one that is blind become the protector of his relatives and family, and the glory of his father's race? It behoveth thee to give another king unto the Kurus.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन आ मातुगळन्नु केळिद मातॆयु पुत्रनिगॆ हेळिदळु: “तपोधन! अंध नृपतियु कुरुगळिगॆ अनुरूपनल्ल!
+
+निन्न जातिवंश गोप्तारनागुव, पितृवंशवर्धन कुरुवंशद ऎरडनॆय राजनन्नु कॊडबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -307,6 +361,11 @@ How can one that is blind become the protector of his relatives and family, and 
 Saying, 'So be it,' Vyasa went away.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“हागॆये आगलि” ऎंदु भरवसॆयन्नित्त आ महातपस्वियु हिंतॆरळिदनु. समय कळॆदनंतर कौसल्यॆयु कुरुडु मगनिगॆ जन्मवित्तळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तथेति प्रतिज्ञाय निश्चक्राम महायशाः ॥ १२ ॥
@@ -339,6 +398,13 @@ Saying, 'So be it,' Vyasa went away.
 <details><summary>Ganguli</summary>
 
 And the first princess of Kosala in due time brought forth a blind son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवि अनिंदितॆ सत्यवतियु तन्न इन्नॊब्ब सॊसॆयन्नु मनवॊलिसि हिंदिनंतॆये ऋषियन्नु बरमाडिकॊंडळु.
+
+भारत! अदेरीतियल्लि महर्षियु अवळ बळि होदनु. अंबालिकॆयू कूड बंदॊडनॆ ऋषियन्नु नोडि विषण्णळागि पांडुवर्णवन्नु ताळिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -377,6 +443,11 @@ And the first princess of Kosala in due time brought forth a blind son.
 "Some time after, when the oldest of Vichitravirya's widows again had her monthly season, she was solicited by Satyavati to approach Vyasa once again. Possessed of beauty like a daughter of a celestial, the princess refused to do her mother-in-law's bidding, remembering the grim visage and strong odour of the Rishi. She, however, sent unto him, a maid of hers, endued with the beauty of an Apsara and decked with her own ornaments. And when the Vyasa arrived, the maid rose up and saluted him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! भीतळागि पांडुवर्णवन्नु ताळि विषण्णळाद अवळन्नु नोडिद सत्यवती पुत्र व्यासनु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां भीतां पाण्डुसंकाशां विषण्णां प्रेक्ष्य भारत।  
@@ -396,6 +467,11 @@ And the first princess of Kosala in due time brought forth a blind son.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नन्न ई विरूपवन्नु नोडि पांडुत्ववन्नु पडॆद निन्न ई दोषदिंद निन्न मगनु पांडुवे आगुत्तानॆ. शुभाननॆ! अवन हॆसरू कूड अदे आगुत्तदॆ.” हीगॆ हेळि भगवान् ऋषिसत्तमनु हॊर बंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -443,6 +519,11 @@ And the first princess of Kosala in due time brought forth a blind son.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हॊरबरुवुदन्नु नोडिद सत्यवतियु पुत्रनल्लि केळिदाग, अवनु बालकन पांडुत्वद कुरितु हेळिदनु. अवन तायियु पुनः इन्नॊब्ब पुत्रनन्नु केळिदाग महर्षियु तन्न तायिगॆ “हागॆये आगलि!” ऎंदु उत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निष्क्रान्तमालोक्य सत्या पुत्रमथाब्रवीत्।  
@@ -483,6 +564,11 @@ And the first princess of Kosala in due time brought forth a blind son.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कालवु बंदाग आ देवियु पांडुवर्णद, श्रीयंतॆ बॆळगुत्तिरुव लक्षणसंपन्न कुमारनिगॆ जन्मवित्तळु. अवनिगॆ महेष्वास पंच पांडवरु पुत्ररागि जनिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कुमारं सा देवी प्राप्तकालमजीजनत्।  
@@ -506,6 +592,11 @@ And the first princess of Kosala in due time brought forth a blind son.
 <details><summary>Ganguli</summary>
 
 And she waited upon him respectfully and took her seat near him when asked.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिरिय सॊसॆयु पुनः ऋतुकालवन्नु हॊंदिदाग पुनः अवनन्नु सेरुवंतॆ हेळिदळु. सुरसुतॆयंतिद्द अवळादरू महर्षिय रूप मत्तु वासनॆयन्नु नॆनपिसिकॊंडु भयदिंद देविय वचनदंतॆ नडॆदुकॊळ्ळलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -553,6 +644,11 @@ And, O king, the great Rishi of rigid vows, was well-pleased with her, and when 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ काशिपतिय मगळु तन्न दासियॊब्बळन्नु सर्वभूषणगळिंद अप्सरॆयंतॆ सिंगरिसि कृष्णनल्लिगॆ कळुहिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स्वैर्भूषणैर्दासीं भूषयित्वाप्सरोपमाम् ।  
@@ -572,6 +668,11 @@ And, O king, the great Rishi of rigid vows, was well-pleased with her, and when 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऋषियु बंदकूडले आ दासियु मेलॆद्दु अभिनंदिसि, अनुज्ञॆयंतॆ अवन सत्कार उपचारगळन्नु माडिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -599,6 +700,13 @@ And, O king, the great Rishi of rigid vows, was well-pleased with her, and when 
 <details><summary>Ganguli</summary>
 
 Thy child also shall be greatly fortunate and virtuous, and the foremost of all intelligent men on earth!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कामभोगदिंद अवळल्लि ऋषियु संतुष्टनादनु. आ महर्षियु संतोषगॊंडु अवळॊंदिगॆ प्रीतियिंद इडी रात्रियन्नु कळॆदनु.
+
+मेलॆद्दाग अवनु अवळिगॆ हेळिदनु: “निन्न दासित्ववु इंदिगॆ मुगियितु. शुभे! इंदु ओर्व श्रीमंतनु निन्न उदर गर्भदल्लि बंदिद्दानॆ. अवनु लोकदल्लिये श्रेष्ठनू धर्मात्मनू सर्व बुद्धिवंतनू आगुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -640,6 +748,11 @@ Thy child also shall be greatly fortunate and virtuous, and the foremost of all 
 And, O king, the son thus begotten upon her by Krishna-Dwaipayana was afterwards known by the name of Vidura. He was thus the brother of Dhritarashtra and the illustrious Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ धृतराष्ट्र मत्तु पांडुगळ तम्म अमित बुद्धिवंत विदुरनॆंब हॆसरिन कृष्णद्वैपायनन मगनु जनिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स जज्ञे विदुरो नाम कृष्णद्वैपायनात्मजः।  
@@ -668,6 +781,11 @@ And, O king, the son thus begotten upon her by Krishna-Dwaipayana was afterwards
 <details><summary>Ganguli</summary>
 
 And Vidura was free from desire and passion and was conversant with the rules of government, and was the god of justice born on earth under the curse of the illustrious Rishi Mandavya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म मांडव्यन शापदिंदागि धर्मने कामक्रोधविवर्जित अर्थतत्वज्ञ विदुरन रूपदल्लि जनिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -725,6 +843,11 @@ And Krishna-Dwaipayana, when he met his mother as before, informed her as to how
 And having spoken thus unto his mother the Rishi disappeared from her sight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति धर्मन ऋणवन्नु तीरिसिद अवनु तन्न तायियन्नु भेटियागि “अवळु गर्भवतियागिद्दाळॆ” ऎंदु हेळि अंतर्धाननादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स धर्मस्यानृणो भूत्वा पुनर्मात्रा समेत्य च।  
@@ -750,6 +873,11 @@ And having spoken thus unto his mother the Rishi disappeared from her sight.
 "Thus were born, in the field of Vichitravirya, even of Dwaipayana those sons of the splendour of celestial children, those propagators of the Kuru race.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति विचित्रवीर्यन पत्नियरल्लि द्वैपायननिंद देवगर्भगळंतॆ बॆळगुत्तिरुव कुरुवंशविवर्धनरु जनिसिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते विचित्रवीर्यस्य क्षेत्रे द्वैपायनादपि।  
@@ -759,6 +887,11 @@ And having spoken thus unto his mother the Rishi disappeared from her sight.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 विचित्रवीर्यके क्षेत्रमें व्यासजीसे ये तीन पुत्र उत्पन्न हुए, जो देवकुमारोंके समान तेजस्वी और कुरुवंशकी वृद्धि करनेवाले थे॥३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि विचित्रवीर्यसुतोत्पत्ति ऎन्नुव नूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

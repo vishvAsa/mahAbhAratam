@@ -14,6 +14,11 @@ title_full = "256 युधिष्ठिरका मृत्युविष�
 
 युधिष्ठिरका मृत्युविषयक प्रश्न, नारदजीका राजा अकम्पनसे मृत्युकी उत्पत्तिका प्रसंग सुनाते हुए ब्रह्माजीकी रोषाग्निसे प्रजाके दग्ध होनेका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मृत्युविन विषयदल्लि युधिष्ठिरन प्रश्नॆ; ब्रह्मन रोषाग्नियिंद समस्त प्राणिगळ संहार (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "256 युधिष्ठिरका मृत्युविष�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'These lords of earth that lie on the earth's surface amid their respective hosts, these princes endued with great might, are now reft of animation. Every one of these mighty monarchs was possessed of strength equal to that of ten thousand elephants.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “महाबलराद पृथिवीपालरु ई सेनामध्यदल्लि भूमियमेलॆ हतरागि मलगिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _युधिष्ठिरने पूछा—_ पितामह! ये �
 Alas! these have all been slain by men possessed of equal prowess and might.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒब्बॊब्बरू भीमबलरागिद्दरु. साविर आनॆगळ बलवुळ्ळवरागिद्दरु. इवरु तम्मंतॆये तेजोबलविद्द नररिंद हतरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकैकशो भीमबला नागायुतबलास्तथा ।  
@@ -84,6 +99,11 @@ Alas! these have all been slain by men possessed of equal prowess and might.
 I do not behold any one else (in the world) that could slay any of these men in battle. All of them were endued with great prowess, great energy, and great strength. Possessed also of great wisdom, they are now lying on the bare ground, deprived of life. With respect to all these men that are deprived of life, the word that is used is that they are dead.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विक्रमसंपन्नरागिद्द मत्तु तेजोबलसमन्वितरागिद्द इवरन्नु युद्धदल्लि कॊल्लुव जीविगळन्ने ई हिंदॆ नोडिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैषां पश्यामि हन्तारं प्राणिनां संयुगे परम्।  
@@ -103,6 +123,11 @@ I do not behold any one else (in the world) that could slay any of these men in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञ! अंथवरु ईग प्राणहोगि मलगिद्दारॆ. प्राणहोदवरिगॆ मृतरादरु ऎंब शब्दवन्नु बळसुव रूढियिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +154,13 @@ I do not behold any one else (in the world) that could slay any of these men in 
 <details><summary>Ganguli</summary>
 
 Of terrible prowess, all these kings are said to be dead. On this subject a doubt has arisen in my mind. Whence is animation and whence is death? Who is it that dies? (Is it the gross body, the subtile body, or the Soul, that dies)? Whence is death? For what reason also doth death takeaway (living creatures)?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रायशः भीमविक्रमिगळागिद्द ई नृपतिगळू मृतरादरु ऎन्नुत्तेवॆ. आदरॆ ननगॆ ई विषयदल्लि ऒंदु संशयवुंटागिदॆ. मृत ऎन्नुव शब्दवु हेगॆ बंदितु?
+
+पितामह! ई मृत्युवु यारद्दु? ऎल्लियदु? याव कारणदिंद ई मृत्युवु प्रजॆगळ प्राणगळन्नु अपहरिसुत्तदॆ? इदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -167,6 +199,11 @@ O grandsire, tell me this, O thou that resemblest a celestial!' [^g12_12_256_1_n
 "Bhishma said, 'In days of old, in the Krita age, O son, there was a king of the name of Anukampaka. His cars and elephants and horses and men having been reduced in number, he was brought under the sway of his foes in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “मगू! हिंदॆ कृतयुगदल्लि विकंपकनॆंब राजनिद्दनु. संग्रामदल्लि अवनु रथवन्नु कळॆदुकॊंडु शत्रुवशनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा कृतयुगे तात राजा ह्यासीदकम्पनः।  
@@ -190,6 +227,11 @@ _भीष्मजीने कहा—_ तात! प्राचीन स�
 <details><summary>Ganguli</summary>
 
 His son named Hari, who resembled Narayana himself in strength, was in that battle slain by his foes along with all his followers and troops. Afflicted with grief on account of the death of his son, and himself brought under the sway of foes, the king devoted himself thence to a life of tranquillity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ हरि ऎंब हॆसरिन, नारायणन समनाद बलशालियागिद्द मगनिद्दनु. अवनु युद्धदल्लि तन्न सेनॆ मत्तु अनुयायिगळॊंदिगॆ शत्रुगळिंद हतनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -219,6 +261,11 @@ One day, while wandering without a purpose he met the sage Narada on the earth. 
 "Narada said, 'Listen now, O monarch, to the following narrative of rather lengthy details as these had occurred.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुविन वशनागिद्द मत्तु पुत्रशोकसमन्वितनाद्द अवनु परम शांतियन्नु बयसि भुवियल्लि नारदन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजा शत्रुवशगः पुत्रशोकसमन्वितः।  
@@ -238,6 +285,11 @@ One day, while wandering without a purpose he met the sage Narada on the earth. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनेश्वरनु अवनिगॆ युद्धदल्लि तानु शत्रुविन बंधियादुदु मत्तु पुत्रन मरळ ऎल्लवन्नू हेगॆ नडॆयितो हागॆ हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +316,11 @@ One day, while wandering without a purpose he met the sage Narada on the earth. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन आ मातन्नु केळि तपोधन नारदनु अवनिगॆ पुत्रशोकवन्नु होगलाडिसुव ई आख्यानवन्नु हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +352,11 @@ One day, while wandering without a purpose he met the sage Narada on the earth. 
 I myself heard it formerly, O king!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! वसुधाधिप! बहुविस्तारवाद ई समाख्यानवन्नु अदु हेगॆ नडॆयितो मत्तु नानु हेगॆ केळिद्दॆनो हागॆ केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजन् शृणु समाख्यानमद्येदं बहुविस्तरम्।  
@@ -318,6 +380,11 @@ _नारदजी बोले—_ राजन्! आज यह अत्य
 <details><summary>Ganguli</summary>
 
 Endued with great energy, the Grandsire, at the time of the creation of the universe, created a large number of living beings. These multiplied greatly, and none of them met with death.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महातेजस्वी पितामहनु प्रजासृष्टिय समयदल्लि अनेक प्रजॆगळन्नु सृष्टिसिदनु. अवरु अतीव वृद्धरादरू सायलिल्ल मत्तु पुनः हॆच्चु प्रजॆगळन्नु हुट्टिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -346,6 +413,11 @@ Endued with great energy, the Grandsire, at the time of the creation of the univ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! अच्युत! प्राणिगळिल्लदे इरुव किंचित्तु जागवू इरलिल्ल. मूरुलोकगळू जीविगळिंद तुंबिहोदवु मत्तु अवुगळिगॆ उसिराडलू आगुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्यन्तरमभूत् किञ्चित् क्वचिज्जन्तुभिरच्युत।  
@@ -369,6 +441,11 @@ Endued with great energy, the Grandsire, at the time of the creation of the univ
 <details><summary>Ganguli</summary>
 
 There was no part of the universe that was not overcrowded with living creatures, O thou of unfading glory! Indeed, O king, the three worlds seemed to swell with living beings, and became as it were breathless.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूपते! अवरन्नु हेगॆ संहरिसबेकु ऎंब चिंतॆयु अवनल्लि हुट्टिकॊंडितु. अदर कुरितु योचिसिदरू, संहारक्कॆ कारणव्यावुदन्नू निर्धरिसलागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -396,6 +473,11 @@ There was no part of the universe that was not overcrowded with living creatures
 Then, O monarch, the thought arose in the Grandsire's mind as to how he should destroy that overgrown population. Reflecting on the subject, the Self-born, however, could not decide what the means should be by which the destruction of life was to be brought about. Thereupon, O king, Brahman gave way to wrath, and in consequence of his wrath a fire issued out of his body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! अवन रोषदिंदागि देहदिंद ऒंदु अग्नियु हॊरहॊम्मितु. राजन्! अदरिंद पितामहनु सर्व दिक्कुगळन्नू दहिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य रोषान्महाराज खेभ्योऽग्निरुदतिष्ठत ।  
@@ -419,6 +501,11 @@ Then, O monarch, the thought arose in the Grandsire's mind as to how he should d
 <details><summary>Ganguli</summary>
 
 With that fire born of his wrath, the Grandsire burnt all the quarters of the universe, O monarch.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! भगवंतन कोपदिंद हुट्टिद्द आ अग्नियु स्वर्ग, भूमि, आकाश, मत्तु सचराचर जगत्तन्नू सुट्टुहाकितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -446,6 +533,11 @@ With that fire born of his wrath, the Grandsire burnt all the quarters of the un
 Indeed, that conflagration born of the Divine lord's anger, O king, burnt heaven and earth and the firmament and the whole universe with all its mobile and immobile beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रपितामहन आ महा कोपद वेगदिंद निश्चयवागियू भूतगळु जंगमगळु सुट्टुहोदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रादह्यन्त भूतानि जङ्गमानि ध्रुवाणि च।  
@@ -471,6 +563,11 @@ Indeed, that conflagration born of the Divine lord's anger, O king, burnt heaven
 Truly, when the Grandsire thus gave way to wrath, all mobile and immobile beings began to be consumed by the irresistible energy of that passion. Then the divine and auspicious Sthanu, that slayer of hostile heroes, that lord of the Vedas and the scriptures, filled with compassion, sought to gratify Brahman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग हरिजट स्थाणु वेदाध्वरपति परवीरह देव शिवनु ब्रह्मन शरणु होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽध्वरजटः स्थाणुर्वेदाध्वरपतिः शिवः ।  
@@ -490,6 +587,11 @@ Truly, when the Grandsire thus gave way to wrath, all mobile and immobile beings
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रजॆगळ हितवन्नु बयसि बंदिद्द स्थाणु शिवनिगॆ प्रज्वलिसुत्तिद्द वरद देव ब्रह्मनु हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -516,6 +618,11 @@ Truly, when the Grandsire thus gave way to wrath, all mobile and immobile beings
 When Sthanu came to Brahman from motives of benevolence, the great God burning with energy, addressed him, saying, 'Thou deservest boons at my hands. What desire of thine shall I accomplish? I shall do thee good by accomplishing whatever is in thy breast.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नीनु वरक्कॆ अर्हनु ऎंदु ननगन्निसुत्तदॆ. निन्न बयकॆयेनु? अदन्नु इंदु पूरैसुत्तेनॆ. शंभो! नानु कर्त. नानु निन्न वृद्धियुंटागुवंतॆ माडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 करवाण्यद्य कं कामं वरार्होऽसि मतो मम।  
@@ -525,6 +632,11 @@ When Sthanu came to Brahman from motives of benevolence, the great God burning w
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘शम्भो! मैं तुम्हें वर पानेके योग्य समझता हूँ, बोलो, आज तुम्हारी कौन-सी इच्छा पूर्ण करूँ? तुम्हारे हृदयमें जो भी प्रिय मनोरथ हो, उसे मैं पूर्ण करूँगा’॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि मृत्युप्रजापतिसंवादोपक्रम ऎन्नुव इन्नूरानल्वत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

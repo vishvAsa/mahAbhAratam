@@ -35,6 +35,11 @@ title_full = "026 प्राप्त अनुस्मृतिविद्�
 "The holy one said, ‘Arise, arise, O Gandhari, do not set thy heart on grief! Through thy fault, this vast carnage has taken place!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “एळु गांधारी! एळु! मनस्सन्नु शोकदल्लि मुळुगिसबेड. निन्न अपराधदिंदले कुरुगळु निधन हॊंदिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तिष्ठोत्तिष्ठ गान्धारि मा च शोके मनः कृथाः।  
@@ -65,6 +70,11 @@ _श्रीभगवान् बोले—_ गान्धारी! उ�
 <details><summary>Ganguli</summary>
 
 Thy son Duryodhana was wicked-souled, envious, and exceedingly arrogant. Applauding his wicked acts, thou regardest them to be good.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुरात्म, मात्सर्यि, अत्यंत अभिमानि, निष्ठुरनागिद्द, हिरियर मातन्नु मीरुत्तिद्द वैरपुरुष निन्न पुत्र दुर्योधननन्नु मुंदिट्टुकॊंडु माडिरुव दुष्कर्मवन्नु नीनु सत्कर्मवॆंदु भाविसुत्तिरुवॆया? निन्नदे दोषवन्नु नन्न मेलॆ एकॆ हाकुत्तिरुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -99,6 +109,11 @@ Thy son Duryodhana was wicked-souled, envious, and exceedingly arrogant. Applaud
 <details><summary>Ganguli</summary>
 
 Exceedingly cruel, he was the embodiment of hostilities, and disobedient to the injunctions of the old. Why dost thou wish to ascribe thy own faults to me? Dead or lost, the person that grieves for what has already occurred, obtaineth more grief. By indulging in grief, one increases it two-fold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मृतनादवर, नष्टवादुदर मत्तु आगिहोदुदर कुरितु शोकिसि दुःखिसुवुदरिंद दुःखवे दॊरॆयुत्तदॆयल्लदे याव परिहारवू दॊरकुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -137,6 +152,11 @@ Exceedingly cruel, he was the embodiment of hostilities, and disobedient to the 
 <details><summary>Ganguli</summary>
 
 A woman of the regenerate class bears children for the practice of austerities; the cow brings forth offspring for bearing burdens; the mare brings forth her young for acquiring speed of motion; the Shudra woman bears a child for adding to the number of servitors; the Vaishya woman for adding to the number of keepers of cattle. A princess, however, like thee, brings forth sons for being slaughtered!’"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणियु तपस्सु माडलिच्छिसुववन सलुवागि, हसुवु हॊरॆयन्नु हॊरुव ऎत्तिगागि, कुदुरॆयु वेगवागि ओडबल्ल कुदुरॆय सलुवागि, शूद्रळु दासनिगागि, वैश्यळु पशुपालनिगागि, मत्तु निन्नंथह राजपुत्रियु युद्धदल्लि वधिसल्पडलु इच्छिसुववनिगागिये गर्भवन्नु धरिसुत्तारॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -182,6 +202,11 @@ A woman of the regenerate class bears children for the practice of austerities; 
 Vaishampayana said, "Hearing these words of Vasudeva that were disagreeable to her, Gandhari, with heart exceedingly agitated by grief, remained silent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “वासुदेवनु पुनः आडिद आ अप्रिय वचनवन्नु केळि शोक-व्याकुल लोचनॆ गांधारियु सुम्मनादळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा वासुदेवस्य पुनरुक्तं वचोऽप्रियम्।  
@@ -215,6 +240,11 @@ The royal sage Dhritarashtra, however, restraining the grief that arises from fo
 "Yudhishthira answered, ‘One billion 660 million and 20,000 men have fallen in this battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजर्षि धर्मात्मा धृतराष्ट्रनादरो अज्ञानदिंदुंटागिद्द तमवन्नु तॊलगिसिकॊंडु धर्मराज युधिष्ठिरनिगॆ केळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रस्तु राजर्षिर्निगृह्याबुद्धिजं तमः ।  
@@ -241,6 +271,11 @@ The royal sage Dhritarashtra, however, restraining the grief that arises from fo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“पांडव! सैन्यगळल्लि जीवंतवागिरुववरु ऎष्टु ऎन्नुवुदन्नु नीनु तिळिदिद्दीयॆ. हतरादवर संख्यॆ ऎष्टॆंदु निनगॆ तिळिदिद्दरॆ ननगॆ हेळु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जीवतां परिमाणज्ञः सैन्यानामसि पाण्डव।  
@@ -265,6 +300,11 @@ The royal sage Dhritarashtra, however, restraining the grief that arises from fo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “राजन्! ऒंदु अरब, अरवत्तारु कोटि इप्पत्तु साविर योधरु ई युद्धदल्लि हतरादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -291,6 +331,11 @@ _युधिष्ठिर बोले—_ राजन्! इस युद�
 Of the heroes that have escaped, the number is 240,165.’
 
 "Dhritarashtra said, ‘Tell me, O mighty-armed one, for thou art conversant with everything, what ends have those foremost of men attained.’
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! एनादरॆंदु तिळियदे इरुव वीरर संख्यॆयु इप्पत्नाल्कु साविरद ऒंदु नूर अरवत्तैदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -323,6 +368,11 @@ Of the heroes that have escaped, the number is 240,165.’
 "Yudhishthira said, ‘Those warriors of true prowess that have cheerfully cast off their bodies in fierce battle have all attained regions like those of Indra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “युधिष्ठिर! महाबाहो! नीनु सर्वज्ञनॆंदु ननगन्निसुत्तदॆ. निधन हॊंदिद आ पुरुषसत्तमरु याव गतियन्नु हॊंदिद्दारॆ ऎन्नुवुदन्नू हेळु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिर गतिं कां ते गताः पुरुषसत्तम।  
@@ -347,6 +397,11 @@ _धृतराष्ट्रने पूछा—_ पुरुषप्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “तम्म शरीरगळन्नु ई परमसंयुगदल्लि संतोषदिंद आहुतियन्नागित्त सत्यविक्रमिगळु इंद्रलोक समान लोकगळिगॆ होगिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +434,11 @@ _युधिष्ठिरने कहा—_ जिन लोगोंने
 Knowing death to be inevitable, they that have encountered it cheerlessly have attained the companionship of the gandharvas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! सायबेकॆंब मनस्सिनिंद मात्र रणदल्लि युद्धमाडि संतोषविल्लदे सत्तवरु गंधर्वर लोकगळिगॆ होगिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये त्वहृष्टेन मनसा मर्तव्यमिति भारत।  
@@ -402,6 +462,11 @@ Knowing death to be inevitable, they that have encountered it cheerlessly have a
 <details><summary>Ganguli</summary>
 
 Those warriors that have fallen at the edge of weapons, while turning away from the field or begging for quarter, have attained the world of the guhyakas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धभूमियल्लिद्दुकॊंडु, प्राणभिक्षॆयन्नु बेडुत्ता पराङ्मुखरागुत्तिद्दाग शस्त्रदिंद निधन हॊंदिदवरु गुह्यकर लोकगळिगॆ होगिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -437,6 +502,11 @@ Those high-souled warriors who, observant of the duties of kshatriya-hood and re
 "Dhritarashtra said, ‘It is necessary that our people should burn, with due rites, the bodies of both the friendless and the friended slain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निरायुधरागि कॆळगॆ बिद्दु पीडिसल्पट्टरू नाचदे रणदल्लि शत्रुगळन्नु ऎदुरिसि, निशित शस्त्रगळिंद वधिसल्पट्ट क्षत्रधर्मपरायण महात्म सुवर्चस वीररु ब्रह्मसदनक्कॆ होगिद्दारॆ,
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पात्यमानाः परैर्ये तु हीयमाना निरायुधाः।  
@@ -466,6 +536,11 @@ Those high-souled warriors who, observant of the duties of kshatriya-hood and re
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! युद्धभूमियॊळगॆ इद्दु ई मॊदलु हेळिद रीतिगळल्लदे बेरॆ यावुदे रीतियल्लियादरू हतरादवरु उत्तरकुरुदेशदल्लि जन्मताळुत्तारॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -497,6 +572,11 @@ Those high-souled warriors who, observant of the duties of kshatriya-hood and re
 What shall we do with those that have none to look after them and that have no sacred fires?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “पुत्र! याव ज्ञानबलदिंद नीनु सिद्धनंतॆ ऎल्लवन्नू काणुत्तिद्दीयॆ? महाबाहो! नानु केळबहुदादरॆ अदन्नु ननगॆ हेळु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केन ज्ञानबलेनैवं पुत्र पश्यसि सिद्धवत्।  
@@ -521,6 +601,11 @@ _धृतराष्ट्रने पूछा—_ बेटा! किस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “निन्न निर्देशनदंतॆ हिंदॆ नानु वनदल्लि संचरिसुत्तिरुवाग तीर्थयात्रा प्रसंगदल्लि ननगॆ ई अनुग्रहवु प्राप्तवायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -547,6 +632,11 @@ _युधिष्ठिर बोले—_ महाराज! पहले �
 The duties that await us are many.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि कंड देवर्षि लोमशनिंद ननगॆ अनुस्मृतियु प्राप्तवायितु. ज्ञानयोगदिंद हिंदॆ दिव्यदृष्टियू दॊरकितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवर्षिर्लोमशो दृष्टस्ततः प्राप्तोऽस्म्यनुस्मृतिम् ।  
@@ -571,6 +661,11 @@ The duties that await us are many.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “भारत! इल्लि अनेक अनाथ मत्तु सनाथ योधर शवगळिवॆ. इवर शरीरगळन्नु कूड विधिपूर्वकवागि दहनमाडुत्तीयॆ ताने?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -603,6 +698,11 @@ _धृतराष्ट्रने पूछा—_ भारत! यहा�
 Who are those whose (last) rites we should perform?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवरल्लि कॆलवरिगॆ दहनसंस्कारगळन्नु माडुववरिल्ल. कॆलवरिगॆ अग्नियल्लि दहनवु अवर संप्रदायगळिल्लदे इरुव कारणदिंद अहितवू आगिरबहुदु. मगू! अनेकर दहनकार्यगळन्नु माडबेकागिरुव नावु यार यार कर्मगळन्नु माडोण?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न येषामस्ति संस्कर्ता न च येऽत्राहिताग्नयः।  
@@ -632,6 +732,11 @@ Who are those whose (last) rites we should perform?
 <details><summary>Ganguli</summary>
 
 O Yudhishthira, will they obtain regions of blessedness by the merit of their acts, they whose bodies are now being torn and dragged by vultures and other birds?’"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! गरुड पक्षिगळु मत्तु हद्दुगळु अल्लल्लि ऎळॆदाडुत्तिरुववरिगॆ केवल श्राद्धकर्मदिंदले पुण्य लोकगळु प्राप्तवागुत्तवॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -668,6 +773,13 @@ O Yudhishthira, will they obtain regions of blessedness by the merit of their ac
 Vaishampayana continued, "Thus addressed, Kunti’s son Yudhishthira of great wisdom commanded Sudharma (the priest of the Kauravas) and Dhaumya, and Sanjaya of the suta order, and Vidura of great wisdom, and Yuyutsu of Kuru’s race, and all his servants headed by Indrasena, and all the other sutas that were with him, saying, ‘Cause the funeral rites of the slain, numbering by thousands, to be duly performed, so that nobody may perish for want of persons to take care of them!’ At this command of king Yudhishthira the just, Vidura and Sanjaya and Sudharma and Dhaumya and Indrasena and others, procuring sandal, aloe and other kinds of wood used on such occasions, as also clarified butter and oil and perfumes and costly silken robes and other kinds of cloth, and large heaps of dry wood, and broken cars and diverse kinds of weapons, caused funeral pyres to be duly made and lighted and then without haste burnt, with due rites the slain kings in proper order.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महाप्राज्ञनु हीगॆ हेळलु कुंतीपुत्र युधिष्ठिरनु सुधर्म, धौम्य, सूत संजय, महाबुद्धि विदुर, कौरव युयुत्सु, सेवक इंद्रसेन मत्तु ऎल्ल सूतरिगू आदेशवित्तनु:
+
+“नीवु यार शरीरवू अनाथ शरीरदंतॆ विनाशगॊळ्ळद रीतियल्लि ऎल्लरिगू प्रेतकार्यगळन्नु माडि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो महाराज कुन्तीपुत्रो युधिष्ठिरः।  
@@ -702,6 +814,13 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मराजन शासनदंतॆ क्षत्त विदुर, सूत संजय, धौम्यन सहित सुधर्म मत्तु इंद्रसेनादिगळु चंदन, अगरु, काष्ठ, सुगंधद्रव्य, तुप्प, ऎण्णॆ, गंध, मत्तु नवुराद वस्त्रगळन्नु संग्रहिसिदरु.
+
+मुरिदु होगिद्द रथगळिंद, नाना शस्त्रगळिंद मत्तु संग्रहिसिद राशिगट्टलॆ कट्टिगॆगळिंद चितॆगळन्नु माडि, मुख्यरिंद मॊदल्गॊंडु क्रमेणवागि ऎल्ल नराधिपरिगू वेदगळल्लि हेळिद कर्मगळ मूलक दहनकर्मगळन्नु अव्यग्ररागि प्रयत्नपट्टु माडि नॆरवेरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -758,6 +877,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 <details><summary>Ganguli</summary>
 
 They properly burned upon those fires that blazed forth with libations of clarified butter in torrents over them, the bodies of Duryodhana and his hundred brothers, of Shalya, and king Bhurishrava; of king Jayadratha and Abhimanyu, O Bharata; of Duhshasana’s son and Lakshmana and king Dhrishtaketu; of Vrihanta and Somadatta and the hundreds of Srinjayas; of king Kshemadhanva and Virata and Drupada; of Shikhandi the prince of Pancalas, and Dhrishtadyumna of Prishata’s race; of the valiant Yudhamanyu and Uttamauja; of the ruler of the Kosalas, the sons of Draupadi, and Shakuni the son of Subala; of Acala and Vrishaka, and king Bhagadatta; of Karna and his son of great wrath; of those great bowmen, the Kekaya princes, and those mighty car-warriors, the Trigartas; of Ghatotkaca the prince of rakshasas, and the brother of Vaka, of Alambusha, the foremost of rakshasas, and king Jalasandha; and of hundreds and thousands of other kings. The pitri-medha rites in honour of some of the illustrious dead were performed there, while some sang Samas, and some uttered lamentations for the dead.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजा दुर्योधन, अवन नूरु सहोदररु, शल्य, शल, राजा भूरिश्रव, राज जयद्रथ, अभिमन्यु, दुःशासनन मग, लक्ष्मण, राज धृष्टकेतु, बृहंत, सोमदत्त, नूरक्किंतलू हॆच्चु सृंजयरु, राज क्षेमधन्वि, विराट मत्तु द्रुपदरु, पांचाल्य शिखंडि, पार्षत धृष्टद्युम्न, युधामन्यु, विक्रांत उत्तमौजस, कौसल्य, द्रौपदेयरु, सौबल शकुनि, अचल, वृषक, राज भगदत्त, पुत्ररॊंदिगॆ अमर्षण वैकर्तन कर्ण, महेष्वास केकय सहोदररु, महारथ तिगर्तरु, राक्षसेंद्र घटोत्कच, बकन सहोदर अलंबुस, राज जलसंध, मत्तु इन्नू अनेक नूरारु सहस्रारु राजरन्नु आज्यधारॆगळिंद प्रदीप्त अग्निगळ मूलक दहिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -819,6 +943,11 @@ They properly burned upon those fires that blazed forth with libations of clarif
 With the loud noise of Samas and Riks, and the lamentations of the women, all creatures became stupefied that night.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवर पितृमेधकर्मगळू नडॆदवु. सामवेदवन्नू हाडिदरु. अन्यरु शोकिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितृमेधाश्च केषांचित् प्रावर्तन्त महात्मनाम्।  
@@ -838,6 +967,11 @@ With the loud noise of Samas and Riks, and the lamentations of the women, all cr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऋक्-सामगळ निनाददिंदलू, स्त्रीयर रोदन शब्धगळिंदलू आ रात्रि ऎल्ल प्राणिगळ मनस्सू व्याकुलगॊंडित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -862,6 +996,11 @@ With the loud noise of Samas and Riks, and the lamentations of the women, all cr
 <details><summary>Ganguli</summary>
 
 The funeral fires, smokeless and blazing brightly (amid the surrounding darkness), looked like luminous planets in the firmament enveloped by clouds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हॊगॆयिल्लदे उरिदु प्रज्वलिसुत्तिद्द चिताग्निगळु आकाशदल्लि मोडगळिंद सुत्तुवरॆयल्पट्ट ग्रहगळंतॆ तोरुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -889,6 +1028,11 @@ The funeral fires, smokeless and blazing brightly (amid the surrounding darkness
 <details><summary>Ganguli</summary>
 
 Those among the dead that had come from diverse realms and were utterly friendless were piled together in thousands of heaps and, at the command of Yudhishthira, were caused to be burnt by Vidura through a large number of persons acting coolly and influenced by good-will and affection, on pyres made of dry wood.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानादेशगळिंद बंदु अल्लि अनाथरागि सत्तिद्द ऎल्लरन्नू ऒंदुगूडिसि, सहस्रारु राशिगळन्नु माडि, कट्टिगॆ, मत्तु तुप्पगळिंद ऎल्लर दहन संस्कारगळन्नू विदुरनु धर्मराजन शासनदंतॆ माडिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -923,6 +1067,11 @@ Those among the dead that had come from diverse realms and were utterly friendle
 Having caused their last rites to be performed, the Kuru king Yudhishthira, placing Dhritarashtra at his head, proceeded towards the river Ganga."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर क्रियॆगळन्नु माडिसि कुरुराज युधिष्ठिरनु धृतराष्ट्रनन्नु मुंदिट्टुकॊंडु गंगानदिय कडॆ हॊरटनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कारयित्वा क्रियास्तेषां कुरुराजो युधिष्ठिरः।  
@@ -932,6 +1081,13 @@ Having caused their last rites to be performed, the Kuru king Yudhishthira, plac
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार उन सबका दाहकर्म कराकर कुरुराज युधिष्ठिर धृतराष्ट्रको आगे करके गंगाजीकी ओर चले गये॥४४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि स्त्रीपर्वदल्लि श्राद्धपर्वदल्लि कुरूणामौर्ध्वदेहिक ऎन्नुव इप्पत्तारने अध्यायवु.  
+इदु श्री महाभारतदल्लि स्त्रीपर्वदल्लि श्राद्धपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळू – 10/18, उपपर्वगळु-82/100, अध्यायगळु-1327/1995, श्लोकगळु-49986/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

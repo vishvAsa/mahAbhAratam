@@ -14,6 +14,11 @@ title_full = "296 सावित्रीकी व्रतचर्या त
 
 सावित्रीकी व्रतचर्या तथा सास-ससुर और पतिकी आज्ञा लेकर सत्यवान्‌के साथ उसका वनमें जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नाल्कनॆय दिनदल्लि सत्यवाननु सायुत्तानॆंदु योचिसिद सावित्रियु हगलु रात्रि ऒंदे स्थळदल्लि निश्चलवागि निल्लुव मूरुरात्रिगळ व्रतवन्नु आचरिसिदुदु (1-9). नाल्कनॆय दिन सत्यवाननु हॆगलमेलॆ कॊडलियन्नु हाकिकॊंडु काडिगॆ हॊरडलु सावित्रियू अवनन्नु हिंबालिसि नडॆदुदु (10-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "296 सावित्रीकी व्रतचर्या त
 <details><summary>Ganguli</summary>
 
 "Markandeya said, 'At length, O king, after a long time had passed away, the hour that had been appointed for the death of Satyavan arrived.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “नृप! हागॆये बहुदिनगळु कळॆदंतॆ सत्यवाननु सायुव कालवु प्राप्तवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 And as the words that had been spoken by Narada were ever present in the mind of Savitri, she had counted the days as they passed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सावित्रियु नारदनु हेळिद आ वाक्यवन्नु नित्यवू हृदयदल्लिट्टुकॊंडु कळॆदुहोद दिन दिनवन्नू लॆक्कमाडिकॊंडिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गणयन्त्याश्च सावित्र्या दिवसे दिवसे गते।  
@@ -87,6 +102,11 @@ And as the words that had been spoken by Narada were ever present in the mind of
 <details><summary>Ganguli</summary>
 
 And having ascertained that her husband would die on the fourth day following, the damsel fasted day and night, observing the Triratra vow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नाल्कनॆय दिनदल्लि सायुत्तानॆंदु योचिसिद भामिनियु मूरुरात्रिगळ व्रतवन्नु आचरिसि हगलु रात्रि ऒंदे स्थळदल्लि निश्चलवागि निंतळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -120,6 +140,11 @@ And having ascertained that her husband would die on the fourth day following, t
 And hearing of her vow, the king became exceedingly sorrow and rising up soothed Savitri and said these words, 'This vow that thou hast begun to observe, O daughter of a king, is exceedingly hard; for it is extremely difficult to fast for three nights together!' And hearing these words, Savitri said, 'Thou needst not be sorry, O father!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न सॊसॆयु ई रीतिय कठिण व्रतवन्नु कैगॊंडिद्दाळॆंदु केळिद नृपनु दुःखान्वितनागि मेलॆद्दु सावित्रियन्नु परिसंतविसुत्ता हीगॆंदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं श्रुत्वा नियमं तस्या भृशं दुःखान्वितो नृपः।  
@@ -144,6 +169,11 @@ And hearing of her vow, the king became exceedingly sorrow and rising up soothed
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“राजकुमारि! नीनु कैगॊंडिरुव ई व्रतवु अति तीव्रवू कठिणवू आगिद्दुदु. ई रीति ऒंदे स्थानदल्लि निंतुकॊंडिरुवुदु परमदुष्कर.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -187,6 +217,11 @@ _द्युमत्सेन बोले—_ राजकुमारी! �
 This vow I shall be able to observe!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सावित्रियु हेळिदळु: “तंदे! ई कार्यदिंदागि संतापहॊंददिरि. नानु ई व्रतवन्नु नॆरवेरिसबल्लॆ. गट्टिमनस्से इदन्नु यशस्विगॊळिसबल्लदु मत्तु नानु आ गट्टिमनस्सिनिंदले इदन्नु प्रारंभिसिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कार्यस्तात संतापः पारयिष्याम्यहं व्रतम्।  
@@ -220,6 +255,11 @@ _सावित्री बोली—_ पिताजी! आप चिन�
 <details><summary>Ganguli</summary>
 
 I have for certain undertaken this task with perseverance; and perseverance is the cause of the successful observance of vows.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्युमत्सेननु हेळिदनु: “व्रतवन्नु मुरि ऎंदु नानु निनगॆ हेळुवुदु हेगॆ ताने सरियागुत्तदॆ? नीनु इदन्नु पूरैसबल्लॆ ऎंदु मात्र नन्न परिस्थितियल्लिरुववनु बयसबल्ल.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -259,6 +299,11 @@ _द्युमत्सेनने कहा—_ यह तो मैं त�
 And having listened to her, Dyumatsena said, 'I can by no means say unto thee, Do thou break thy vow. One like me should, on the contrary, say,--Do thou complete thy vow!' And having said this to her, the high-minded Dyumatsena stopped. And Savitri continuing to fast began to look (lean) like a wooden doll.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “हीगॆ हेळि महामनस्वि द्युमत्सेननु निवृत्तनादनु. निंतिद्द सावित्रियादरो मरद कोलिनंतॆ काणुत्तिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा द्युमत्सेनो विरराम महामनाः।  
@@ -291,6 +336,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 And, O bull of the Bharata race, thinking that her husband would die on the morrow, the woe-stricken Savitri, observing a fast, spent that night in extreme anguish.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! नाळॆ नन्न गंडनु सायुत्तानॆ ऎंदु दुःखिसुत्ता सावित्रियु रात्रिगळु कळॆदंतॆ कॊनॆय रात्रियू मुगियुववरॆगॆ निंतुकॊंडे इद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वोभूते भर्तृमरणे सावित्र्या भरतर्षभ।  
@@ -317,6 +367,11 @@ And, O bull of the Bharata race, thinking that her husband would die on the morr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ दिवसवाद अंदू सूर्योदयदॊंदिगॆ पौर्वाणिकी क्रियॆगळन्नु पूरैसि अग्नियन्नु उरिसि आहुतिगळन्नित्तळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य तद् दिवसं चेति हुत्वा दीप्तं हुताशनम्।  
@@ -341,6 +396,11 @@ And, O bull of the Bharata race, thinking that her husband would die on the morr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर ऎल्ल द्विजरिगू, वृद्ध अत्तॆ मावंदिरिगू नमस्करिसि अंजलीबद्धळागि अवर ऎदिरु नियतळागि निंतुकॊंडळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -367,6 +427,11 @@ And, O bull of the Bharata race, thinking that her husband would die on the morr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हितळू शुभॆयू आगिद्द आ सावित्रिगॆ ऎल्ल तपोवन निवासि तपस्विगळु अवैधव्यद जीवनवन्नु आशीर्वादवागि हेळिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -395,6 +460,11 @@ And when the Sun had risen about a couple of hand Savitri thinking within hersel
 Then, O best of the Bharatas, well-pleased, her father-in-law and mother-in-law said these words unto the princess seated in a corner, 'Thou hast completed the vow as prescribed. The time for thy meal hath now arrived; therefore, do thou what is proper!' Thereat Savitri said, 'Now that I have completed the purposed vow, I will eat when the Sun goes down.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ध्यानयोगपरायणळागि सावित्रियु हागॆये अगलि ऎंदु आ तपस्विगळॆल्लर मातुगळन्नू मनस्सिनल्लिये पुनरुश्चरिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमस्त्विति सावित्री ध्यानयोगपरायणा ।  
@@ -421,6 +491,11 @@ Then, O best of the Bharatas, well-pleased, her father-in-law and mother-in-law 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ नृपात्मजॆयु दुःखितळागि नारदन वचनगळ कुरितु चिंतिसुत्ता हेळिद्द आ काल मुहूर्तगळिगॆ कायुत्तिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं कालं तं मुहूर्तं च प्रतीक्षन्ती नृपात्मजा।  
@@ -444,6 +519,11 @@ Then, O best of the Bharatas, well-pleased, her father-in-law and mother-in-law 
 <details><summary>Ganguli</summary>
 
 Even this is my heart's resolve and this my vow!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! अनंतर हीगॆ एकांतदल्लि कुळितिद्द नृपतात्मजॆगॆ अत्तॆ मावंदिरु प्रीतियिंद ई मातुगळन्नाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -471,6 +551,11 @@ Even this is my heart's resolve and this my vow!'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मावनु हेळिदनु: “व्रतद कठिण नियमगळन्नु यथावत्तागि पालिसि अदन्नु समाप्तिगॊळिसिद्दीयॆ. ईग नीनु आहारवन्नु सेविसुव काल बंदिदॆ. नंतरद्दन्नु माडुवंथवळागु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्रतं यथोपदिष्टं तु तथा तत् पारितं त्वया।  
@@ -495,6 +580,11 @@ _सास-ससुर बोले—_ बेटी! तुमने शास
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सावित्रियु हेळिदळु: “सूर्यास्तवाद मत्तु नन्न आसॆयु पूरैसिद नंतरवे नानु आहार सेविसुत्तेनॆ ऎंदु हृदयदल्लि संकल्पिसिकॊंडिद्देनॆ. अदरंतॆये नडॆदुकॊळ्ळुत्तेनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -528,6 +618,11 @@ _सावित्री बोली—_ सूर्यास्त होन
 "Markandeya continued, 'Thus addressed by her lord, Savitri of high vows saluted her father-in-law and mother-in-law and addressed them, saying, 'This my husband goeth to the forest for procuring fruits. Permitted by my revered lady-mother and father-in-law, I will accompany him. For to-day I cannot bear to be separated from him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “भोजनद कुरितु सावित्रियु हीगॆ हेळुत्तिरलु सत्यवाननु हॆगलमेलॆ कॊडलियन्नु हाकिकॊंडु काडिगॆ हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सम्भाषमाणायाः सावित्र्या भोजनं प्रति।  
@@ -555,6 +650,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सावित्रियु गंडनन्नु तडॆदु “नीनॊब्बने होगबारदु. नानू कूड निन्नॊडनॆ बरुत्तेनॆ. निन्नन्नु ऒब्बनन्ने बिडबारदु” ऎंदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सावित्री त्वाह भर्तारं नैकस्त्वं गन्तुमर्हसि।  
@@ -579,6 +679,11 @@ _उस समय सावित्रीने अपने पतिसे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्यवाननु हेळिदनु: “भामिनी! ई मॊदलु नीनु काडिगॆ होगिल्ल मत्तु अल्लिय दारियु दुःखतरवादुदु. मेलागि व्रतोपवासगळिंद नीनु बळलिद्दीयॆ. हेगॆ काल्नडुगॆयल्लि होगबल्लॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -610,6 +715,11 @@ _सत्यवान्‌ने कहा—_ सुन्दरि! तु�
 Thy son goeth out for the sake of the sacrificial fire and for his reverend superiors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सावित्रियु हेळिदळु: “ई उपवासदिंद नानु बळललिल्ल मत्तु बलहीनळू आगिल्ल. निन्नॊडनॆ बरुत्तिद्दीनल्ल ऎंब उत्साहविदॆ. नन्न ई बयकॆयन्नु निराकरिसदिरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपवासान्न मे ग्लानिर्नास्ति चापि परिश्रमः।  
@@ -634,6 +744,11 @@ _सावित्री बोली—_ उपवासके कारण �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्यवाननु हेळिदनु: “बरलु निनगॆ अष्टॊंदु उत्साहविदॆयॆंदादरॆ निनगिष्टवादंतॆ माडुत्तेनॆ. नानु निन्नन्नु बरलु हेळिल्ल. हिरियर अप्पणॆयन्नु पडॆदु बा.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -676,6 +791,17 @@ _सत्यवान्‌ने कहा—_ यदि तुम्हें
 <details><summary>Ganguli</summary>
 
 He ought not, therefore, to be dissuaded. Indeed, he could be dissuaded if he went into the forest on any other errand. Do ye not prevent me! I will go into the forest with him. It is a little less than a year that I have not gone out of the asylum. Indeed, I am extremely desirous of beholding the blossoming woods!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “आ महाव्रतॆयु तन्न अत्तॆ मावंदिर बळि होगि “नन्न पतियु हण्णुगळन्नु तरलु इदो महावनक्कॆ होगुत्तिद्दानॆ.
+
+तायि मत्तु मावनु अनुज्ञॆयन्नित्तरॆ अवन सहित होगलु इच्छिसुत्तेनॆ. अवन विरहवन्नु ऒंदु क्षणवू सहिसलारॆ.
+
+गुरुगळ अग्निहोत्रक्कागि समित्तुगळन्नु तरलु निम्म मगनु हॊरटिद्दानॆ. अवनु बेरॆ यावुदे कारणक्कागि काडिगॆ होगुत्तिद्दानॆंदागिद्दरॆ नानु अवनन्नु तडॆयुत्तिद्दॆ.
+
+अल्लदे सुमारु ऒंदु वर्षवागलिक्कॆ बंदिदॆ नानु ई आश्रमद हॊरगे होगलिल्ल. वनगळल्लिन हूवुगळन्नु नोडुव परम कुतूहलवु ननगुंटागिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -727,6 +853,11 @@ _मार्कण्डेयजी कहते हैं—_ तब मह�
 Hearing these words Dyumatsena said, 'Since Savitri hath been bestowed by her father as my daughter-in-law, I do not remember that she hath ever spoken any words couching a request.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्युमत्सेननु हेळिदनु: “सावित्री! निन्न तंदॆयु ननगॆ सॊसॆयागि कॊट्टागिनिंद इदूवरॆगॆ नन्निंद एनन्नादरू केळिद्दुदु इल्ल. ननगॆ नॆनपिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यतः प्रभृति सावित्री पित्रा दत्ता स्नुषा मम।  
@@ -746,6 +877,11 @@ _द्युमत्सेन बोले—_ जबसे सावित्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद वधू! नीनु बयसिदुदन्नु पडॆ. पुत्रि! सत्यवाननॊंदिगॆ दारियल्लि ऎच्चरिकॆयिंद होगु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -777,6 +913,11 @@ _द्युमत्सेन बोले—_ जबसे सावित्
 Let my daughter-in-law, therefore, have her will in this matter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “अवरिब्बरिंदलू अप्पणॆयन्नु पडॆदु आ यशस्विनियु गंडनॊंदिगॆ हॊरटळु. नोडलु संतोषदिंद नगुत्तिरुवंतॆ कंडुबंदरू अवळु हृदयदल्लि बहुदुःखितळागिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभाभ्यामभ्यनुज्ञाता सा जगाम यशस्विनी।  
@@ -796,6 +937,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ विपुलेक्षणॆयु संतोषदिंद नलियुत्तिद्द नविलुगळिंद तुंबिद आ विचित्र मत्तु रमणीय वनगळन्नॆल्ल नोडिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -824,6 +970,11 @@ Do thou, however, O daughter, act in such a way that Satyavan's work may not be 
 "Markandeya continued, 'Having received the permission of both, the illustrious Savitri, departed with her lord, in seeming smiles although her heart was racked with grief. And that lady of large eyes went on, beholding picturesque and delightful woods inhabited by swarms of peacocks. And Satyavan sweetly said unto Savitri, 'Behold these rivers of sacred currents and these excellent trees decked with flowers!' But the faultless Savitri continued to watch her lord in all his moods, and recollecting the words of the celestial sage, she considered her husband as already dead.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हरियुत्तिद्द पुण्यनदिगळन्नु ऎत्तर गिरिगळन्नू सत्यवाननु नोडु नोडु ऎंदु सावित्रिगॆ मधुराक्षरगळिंद हेळुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नदीः पुण्यवहाश्चैव पुष्पितांश्च नगोत्तमान्।  
@@ -850,6 +1001,11 @@ Do thou, however, O daughter, act in such a way that Satyavan's work may not be 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ अनिंदितॆयु मुनिय मातुगळन्नु नॆनपिसिकॊळ्ळुत्ता मृत्युवु बंदाग तनगॆ तिळियबेकु ऎंदु गंडन सर्वावस्थॆगळन्नू निरीक्षिसुत्तिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निरीक्षमाणा भर्तारं सर्वावस्थमनिन्दिता ।  
@@ -875,6 +1031,11 @@ Do thou, however, O daughter, act in such a way that Satyavan's work may not be 
 And with heart cleft in twain, that damsel, replying to her lord, softly followed him expecting that hour.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हृदयवन्नु ऎरडु माडिकॊंडु - ऒंदन्नु अवन मेलिरिसि इन्नॊंदरिंद कालवन्नु कायुत्ता - मॆल्लनॆ गंडनन्नु अनुसरिसि नडॆदळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुव्रजन्ती भर्तारं जगाम मृदुगामिनी।  
@@ -884,6 +1045,11 @@ And with heart cleft in twain, that damsel, replying to her lord, softly followe
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मन्दगतिसे चलनेवाली सावित्री मानो अपने हृदयके दो भाग करके एकसे अपने पतिका अनुसरण करती और दूसरेसे प्रतिक्षण उनके मृत्युकालकी प्रतीक्षा कर रही थी॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि द्रौपदीहरणपर्वदल्लि पतिव्रतामहात्म्यॆयल्लि सावित्र्युपाख्यानदल्लि इन्नूराऎंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

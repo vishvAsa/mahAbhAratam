@@ -18,6 +18,11 @@ title_full = "114 धृतराष्ट्रके गान्धारी�
 
 धृतराष्ट्रके गान्धारीसे एक सौ पुत्र तथा एक कन्याकी तथा सेवा करनेवाली वैश्यजातीय युवतीसे युयुत्सु नामक एक पुत्रकी उत्पत्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कौरव-पांडवर कुरितु जनमेजयनु प्रश्निसुवुदु (1-6). व्यासनिंद गांधारिगॆ नूरु पुत्रर वरदान, धृतराष्ट्रनिंद गर्भवतियादुदु (7-8). ऎरडु वर्ष गर्भवतियागिद्दु, कुंतिगॆ मक्कळादवॆंदु केळि तन्न हॊट्टॆयु इन्नू गट्टियागिरुवुदन्नु नोडि चिंतितळागि गांधारियु गर्भपात माडिकॊंडु, हॊरबंद मांसद मुद्दॆयन्नु बिसाडलु हॊरटाग व्यासनु बंदु तडॆदुदु (9-16). व्यासन सलहॆयंतॆ पिंडवन्नु नूराऒंदु भागगळन्नागि माडि तुप्पद कॊडगळल्लि कादिरिसिदुदु (17-24). दुर्योधनन जनन, धृतराष्ट्रनु युधिष्ठिरन नंतर इवने राजनागुवनल्लवे ऎंदु केळुवुदु, घोर अपशकुनगळु, कुलद अंत्यक्कॆ कारणनागुव ई मगुवन्नु त्यजिसलु विदुरन सलहॆ, धृतराष्ट्रनु पुत्रवात्सल्यदिंद मगनन्नु इट्टुकॊंडिदुदु, गांधारिय इतर मक्कळ जनन (25-34). गांधारियु गर्भिणियागिरुवाग वैश्य सेवकियल्लि धृतराष्ट्रन मग युयुत्सुविन जनन (35-37).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "114 धृतराष्ट्रके गान्धारी�
 "Vaisampayana said, 'Meanwhile, O Janamejaya, Dhritarashtra begat upon Gandhari a hundred sons, and upon a Vaisya wife another besides those hundred. And Pandu had, by his two wives Kunti and Madri, five sons who were great charioteers and who were all begotten by the celestials for the perpetuation of the Kuru line.'
 
 "Janamejaya said, 'O best of Brahmanas, how did Gandhari bring forth those hundred sons and in how many years?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “जनमेजय! नंतर गांधारियल्लि धृतराष्ट्रन नूरु पुत्ररु मत्तु नूरा ऒंदनॆयवनु वैश्यॆयॊब्बळल्लि जनिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडुविगॆ कुंति मत्तु माद्रियरल्लि कुलसंतानार्थवागि देवतॆगळिंद ऐवरु महारथि पुत्ररु जनिसिदरु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -97,6 +112,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 What were also the periods of life allotted to each?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “द्विजसत्तम! गांधारियल्लि नूरु पुत्ररु हेगॆ मत्तु ऎष्टु समयदल्लि जनिसिदरु? अवर आयुष्यवादरू ऎष्टित्तु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं पुत्रशतं जज्ञे गान्धार्यां द्विजसत्तम।  
@@ -125,6 +145,15 @@ _जनमेजयने पूछा—_ द्विजश्रेष्ठ!
 <details><summary>Ganguli</summary>
 
 How did Dhritarashtra also beget another son in a Vaisya wife? How did Dhritarashtra behave towards his loving obedient, and virtuous wife Gandhari? How were also begotten the five sons of Pandu, those mighty charioteers, even though Pandu himself laboured under the curse of the great Rishi (he slew)? Tell me all this in detail, for my thirst for hearing everything relating to my own ancestor hath not been slaked.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनिगॆ वैश्यॆयल्लि हेगॆ ओर्व मगनु जनिसिदनु? तन्न अनुकूलक्कॆ तक्कंतॆ वर्तिसुत्तिद्द धर्मचारिणि भार्यॆ गांधारियन्नु बिट्टु धृतराष्ट्रनु अवळल्लि एकॆ होदनु?
+
+शपित महात्म पांडुवु तन्न सतियरल्लि हेगॆ देवतॆगळिंद महारथि पंच पुत्ररन्नु पडॆदनु?
+
+तपोधन! इवॆल्लवन्नू यथावत्तागि विस्तारवागि तिळिसु. नन्न बंधुगळ कथॆयन्नु ऎष्टु केळिदरू ननगॆ तृप्तियागुत्तिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -173,6 +202,11 @@ How did Dhritarashtra also beget another son in a Vaisya wife? How did Dhritaras
 "Vaisampayana said, 'One day Gandhari entertained with respectful attention the great Dwaipayana who came to her abode, exhausted with hunger and fatigue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ऒम्मॆ हसिदु बळलि बंदिद्द द्वैपायननन्नु गांधारियु तृप्तिगॊळिसिदळु. व्यासनु अवळिगॆ वरवन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षुच्छ्रमाभिपरिग्लानं द्वैपायनमुपस्थितम् ॥ ७ ॥  
@@ -210,6 +244,15 @@ _वैशम्पायनजीने कहा—_ राजन्! एक �
 Gratified with Gandhari's hospitality, the Rishi gave her the boon she asked for, viz., that she should have a century of sons each equal unto her lord in strength and accomplishments. Some time after Gandhari conceived and she bore the burden in her womb for two long years without being delivered. And she was greatly afflicted at this. It was then that she heard that Kunti had brought forth a son whose splendour was like unto the morning sun. Impatient of the period of gestation which had prolonged so long, and deprived of reason by grief, she struck her womb with great violence without the knowledge of her husband. And thereupon came out of her womb, after two years' growth, a hard mass of flesh like unto an iron ball. When she was about to throw it away, Dwaipayana, learning everything by his spiritual powers, promptly came there, and that first of ascetics beholding that ball of flesh, addressed the daughter of Suvala thus, 'What hast thou done?' Gandhari, without endeavouring to disguise her feelings, addressed the Rishi and said, 'Having heard that Kunti had brought forth a son like unto Surya in splendour, I struck in grief at my womb.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळु तनगागि तन्न पति समान नूरु पुत्ररन्नु केळिदळु. स्वल्प समयद नंतर अवळु धृतराष्ट्रनिंद गर्भवतियादळु.
+
+ऎरडु वर्षगळ पर्यंत मक्कळन्नु हडॆयदॆ गांधारियु गर्भवतियागिये इद्दळु. इदरिंद अवळु दुःखितळादळु.
+
+कुंतिगॆ बालार्कसमतेजस्वि सुतनु जनिसिदनॆंदु केळिद अवळु तन्न हॊट्टॆयु इन्नू गट्टियागिये इरुवुदन्नु नोडि चिंतिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कालेन सा गर्भं धृतराष्ट्रादथाग्रहीत्।  
@@ -233,6 +276,11 @@ Gratified with Gandhari's hospitality, the Rishi gave her the boon she asked for
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनिगॆ तिळियदंतॆ साकष्टु प्रयत्नपट्टु तन्न गर्भपात माडिकॊंडु दुःखदिंद मूर्छितळादळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -261,6 +309,11 @@ Gratified with Gandhari's hospitality, the Rishi gave her the boon she asked for
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हॆप्पुगट्टिद रक्तद हागिन ऒंदु मांसद मुद्दॆयु हॊरबंदितु. ऎरडु वर्षगळु तन्न हॊट्टॆयल्लि हॊत्तु बंदिद्द अदन्नु बिसाडलु मुंदादळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विवर्षसम्भृता कुक्षौ तामुत्स्रष्टुं प्रचक्रमे।  
@@ -280,6 +333,11 @@ Gratified with Gandhari's hospitality, the Rishi gave her the boon she asked for
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु तिळिद जपिगळल्लि श्रेष्ठ द्वैपायननु तक्षणवे अल्लिगॆ बंदु आ मांसद मुद्दॆयन्नु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -303,6 +361,11 @@ Gratified with Gandhari's hospitality, the Rishi gave her the boon she asked for
 <details><summary>Ganguli</summary>
 
 Thou hadst, O Rishi, granted me the boon that I should have a hundred sons, but here is only a ball of flesh for those hundred sons!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“एकॆ हीगॆ माडिदॆ?” ऎंदु अवनु सौबलेयियल्लि केळिदनु. अवळु तन्न मनस्सिनल्लिद्द सत्यवन्नु आ परम ऋषिगॆ तिळिसिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -334,6 +397,11 @@ Thou hadst, O Rishi, granted me the boon that I should have a hundred sons, but 
 <details><summary>Ganguli</summary>
 
 Vyasa then said, 'Daughter of Suvala, it is even so.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“रविसमप्रभ ज्येष्ठ कुंतीसुतनु जनिसिद्दुदन्नु केळि परम दुःखगॊंडु नन्न गर्भवन्नु कॆळगुरुळिसिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -376,6 +444,11 @@ _गान्धारीने कहा—_ मुने! मैंने स�
 But my words can never be futile. I have not spoken an untruth even in jest. I need not speak of other occasions. Let a hundred pots full of clarified butter be brought instantly, and let them be placed at a concealed spot.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नीनु ननगॆ नूरु पुत्ररन्नु वरवागि कॊट्टिद्दॆ. आदरॆ आ पुत्रशतर बदलागि ई मांसद पिंडियु हुट्टिदॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतत् सौबलेयि नैतज्जात्वन्यथा भवेत् ॥ १७ ॥
@@ -402,6 +475,11 @@ _व्यासजीने कहा—_ सुबलकुमारी! य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “सौबलेयी! अदु हागॆये आगुत्तदॆ. बेरॆ यावरीतियू आगुवुदिल्ल. ई हिंदॆ तमाषॆयागियू नानु सुळ्ळन्नु हेळलिल्ल. ईग ताने हेगॆ सुळ्ळन्नु हेळलि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वितथं नोक्तपूर्वं मे स्वैरेष्वपि कुतोऽन्यथा।  
@@ -425,6 +503,11 @@ _व्यासजीने कहा—_ सुबलकुमारी! य�
 <details><summary>Ganguli</summary>
 
 In the meantime, let cool water be sprinkled over this ball of flesh.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तक्षणवे तुप्पदिंद तुंबिद नूरु कुंडगळन्नु तरिसु. मत्तु ई पिंडद मेलॆ तण्णीरन्नु चुमुकिसु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -461,6 +544,11 @@ In the meantime, let cool water be sprinkled over this ball of flesh.'
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'That ball of flesh then, sprinkled over with water, became, in time, divided into a hundred and one parts, each about the size of the thumb.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई रीति नीरिनिंद तोयिसिदाग आ पिंडवु ऒंदॊंदू ऒंदु बॆरळिन गात्रद ऒंदु नूरा ऒंदु भ्रूणगळागि ऒडॆयितु. विशांपते! राजन्! हीगॆ ऒंदर नंतर इन्नॊंदरंतॆ ऒंदुनूरा ऒंदु पूर्ण गर्भगळादवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -508,6 +596,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 These were then put into those pots full of clarified butter that had been placed at a concealed spot and were watched with care.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु आ गर्भपिंडगळन्नु प्रत्येक कुंडगळल्लिरिसि अवुगळन्नु गुप्त स्थळगळल्लि इट्टु कावलिरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तांस्तेषु कुण्डेषु गर्भानवदधे तदा।  
@@ -532,6 +625,11 @@ These were then put into those pots full of clarified butter that had been place
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ भगवाननु सौबलिगॆ ऎष्टु समयद नंतर पुनः आ कुंडगळन्नु ऒडॆय बेकु ऎन्नुवुदन्नु हेळि कॊट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -558,6 +656,11 @@ These were then put into those pots full of clarified butter that had been place
 The illustrious Vyasa then said unto the daughter of Suvala that she should open the covers of the pots after full two years. And having said this and made these arrangements, the wise Dwaipayana went to the Himavat mountains for devoting himself to asceticism.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति सूचनॆगळन्नित्तु धीमान् भगवान् व्यासनु शिलोच्छय हिमालयक्कॆ तपस्सिगॆंदु होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा भगवान् व्यासस्तथा प्रतिनिधाय च।  
@@ -581,6 +684,11 @@ The illustrious Vyasa then said unto the daughter of Suvala that she should open
 <details><summary>Ganguli</summary>
 
 "Then in time, king Duryodhana was born from among those pieces of the ball of flesh that had been deposited in those pots. According to the order of birth, king Yudhishthira was the oldest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्रमेण अवुगळिंद नृप दुर्योधननु जनिसिदनु. आदरॆ मॊदले हुट्टिद्द ज्येष्ठ युधिष्ठिरनु राजनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -645,6 +753,11 @@ The news of Duryodhana's birth was carried to Bhishma and the wise Vidura. The d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ पुत्रनु जनिसिदाक्षण धृतराष्ट्रनु बहळ विप्ररु मत्तु भीष्म-विदुररन्नु करॆयिसि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाताश्च प्रववुश्चापि दिग्दाहश्चाभवत् तदा।  
@@ -667,6 +780,11 @@ The news of Duryodhana's birth was carried to Bhishma and the wise Vidura. The d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“कुलवर्धन युधिष्ठिरनु ज्येष्ठ राजपुत्रनु. तन्न गुणगळिंदागि अवनु राज्यवन्नु पडॆदरॆ अदरल्लि नावु एनन्नू हेळुवंतिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरो राजपुत्रो ज्येष्ठो नः कुलवर्धनः।  
@@ -686,6 +804,11 @@ The news of Duryodhana's birth was carried to Bhishma and the wise Vidura. The d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अवन नंतर इवनु राजनागुत्तानल्लवे? ई विषयदल्लि निम्म सत्य निर्धारवेनॆंबुदन्नु हेळि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -710,6 +833,11 @@ The news of Duryodhana's birth was carried to Bhishma and the wise Vidura. The d
 <details><summary>Ganguli</summary>
 
 If thou desirest the good of thy race, abandon him, O Bharata! O king, do good to the world and thy own race by casting off this one child of thine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! ई मातुगळन्नाडि निल्लिसुत्तिद्दंतॆये ऎल्ल दिक्कुगळल्लियू हद्दु तोळगळ अशुभ घोर आक्रंदनगळु केळिबंदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -747,6 +875,13 @@ If thou desirest the good of thy race, abandon him, O Bharata! O king, do good t
 It hath been said that an individual should be cast off for the sake of the family; that a family should be cast off for the sake of a village; that a village may be abandoned for the sake of the whole country; and that the earth itself may be abandoned for the sake of the soul.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ऎल्लॆडॆयू कंडु बरुत्तिरुव आ घोर निमित्तगळन्नु वीक्षिसिद ब्राह्मणरु मत्तु महामति विदुरनु हेळिदरु:
+
+“निन्न ई मगनु कुलद अंत्यक्कॆ कारणवागुत्तानॆ ऎंदु व्यक्तवागुत्तिदॆ. अवनन्नु परित्यजिसुवुदरल्लि शांति मत्तु पालिसुवुदरल्लि महा आपत्तु कंडुबरुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लक्षयित्वा निमित्तानि तानि घोराणि सर्वशः।  
@@ -770,6 +905,11 @@ It hath been said that an individual should be cast off for the sake of the fami
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महीपते! तॊंबत्तॊंभत्तु पुत्ररन्नु निन्न हत्तिरवे इट्टुकॊंडु कुरु कुल मत्तु लोकगळ क्षेमार्थक्कागि इदॊंदु कॆलसवन्नु माडु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -798,6 +938,13 @@ It hath been said that an individual should be cast off for the sake of the fami
 <details><summary>Ganguli</summary>
 
 When Vidura and those Brahmanas had stated so, king Dhritarashtra out of affection for his son had not the heart to follow that advice. Then, O king, within a month, were born a full hundred sons unto Dhritarashtra and a daughter also in excess of this hundred.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुलक्कागि ऒंदु पुत्रनन्नु त्यजिसु. ग्रामक्कागि ऒंदु कुलवन्नु त्यजिसु. जनपदक्कागि ऒंदु ग्रामवन्नु त्यजिसु. मत्तु आत्मद सलुवागि पृथ्वियन्ने त्यजिसु.”
+
+ई रीति विदुर मत्तु सर्व द्विजोत्तमरू हेळिदरु. आदरॆ पुत्रस्नेहसमन्वित राजनु एनन्नू माडलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -835,6 +982,15 @@ When Vidura and those Brahmanas had stated so, king Dhritarashtra out of affecti
 And during the time when Gandhari was in a state of advanced pregnancy, there was a maid servant of the Vaisya class who used to attend on Dhritarashtra. During that year, O king, was begotten upon her by the illustrious Dhritarashtra a son endued with great intelligence who was afterwards named Yuvutsu. And because he was begotten by a Kshatriya upon a Vaisya woman, he came to be called Karna.
 
 "Thus were born unto the wise Dhritarashtra a hundred sons who were all heroes and mighty chariot-fighters, and a daughter over and above the hundred, and another son Yuyutsu of great energy and prowess begotten upon a Vaisya woman.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! ऒंदु तिंगळिनल्लिये धृतराष्ट्रन ऎल्ल नूरु पुत्ररू मत्तु नूरा ऒंदनॆय कन्यॆयू जनिसिदरु.
+
+गांधारिय हॊट्टॆयु बॆळॆयुत्तिद्दु कष्टदल्लिद्दाग वैश्यॆयोर्वळु महाबाहु धृतराष्ट्रन सेवॆगैयुत्तिद्दळु ऎंदु हेळुत्तारॆ.
+
+राजन्! अदे वर्षदल्लि महायशस्वि नृप धृतराष्ट्रनिगॆ आ करणियल्लि धीमंत युयुत्सुवु जनिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

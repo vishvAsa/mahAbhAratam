@@ -14,6 +14,11 @@ title_full = "113 ऋषभ पर्वतके शिखरपर महर�
 
 ऋषभ पर्वतके शिखरपर महर्षि गालव और गरुड़की तपस्विनी शाण्डिलीसे भेंट तथा गरुड़ और गालवका गुरुदक्षिणा चुकानेके विषयमें परस्पर विचार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ऋषभ पर्वतदल्लिद्द ब्राह्मिणि शांडिलियु नीडिद आहारवन्नु सेविसि विश्रांतिपडॆयुत्तिरलु, अवळन्नु ऎत्तिकॊंडु होगलु योचिसिद गरुडनु अवळ शापदिंद रॆक्कॆगळन्नु कळॆदुकॊंडिदुदु (1-11). अवळिंद क्षमॆयन्नु मत्तु रॆक्कॆगळन्नु पडॆदु हिंदिरुगुवाग विश्वामित्रनु गालवनिगॆ गुरुदक्षिणॆय कुरितु नॆनपिसिकॊडुवुदु (12-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "113 ऋषभ पर्वतके शिखरपर महर�
 <details><summary>Ganguli</summary>
 
 "Narada said, 'Alighting then on the peak of the Rishabha, the Brahmana and the Bird beheld a Brahmana lady of the name of Sandili, engaged there on ascetic penances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “द्विज-पक्षिगळिब्बरू ऋषभद शिखरद मेलॆ इळिदु अल्लि तपोन्वितॆ ब्राह्मणी शांडलियन्नु कंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _नारदजी कहते हैं—_ तदनन्तर गाल�
 <details><summary>Ganguli</summary>
 
 And Galava and Garuda both saluted her by bending their heads, and worshipped her. And thereupon, the lady enquired after their welfare and gave them seats.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुपर्णनु अभिवंदिसिदनु. गालवनू अवळन्नु पूजिसिदनु. अवळू कूड “स्वागत!” ऎन्नलु हरडिद्द दर्बॆगळ मेलॆ अवरु कुळितुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -95,6 +110,11 @@ And Galava and Garuda both saluted her by bending their heads, and worshipped he
 And having taken their seats, both of them took the cooked food the lady offered them, after having first dedicated it to the gods with Mantras. And having taken that food, they laid themselves down on the ground and fell into a profound sleep.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बेगने बलि-मंत्रगळिंद कूडिसि सिद्धपडिसल्पट्ट अन्नवन्नु ऊटमाडि अवरिब्बरू ऊटदिंद मोहितरागि भूमिय मेलॆ मलगिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिद्धमन्नं तया दत्तं बलिमन्त्रोपबृंहितम्।  
@@ -118,6 +138,11 @@ And having taken their seats, both of them took the cooked food the lady offered
 <details><summary>Ganguli</summary>
 
 And Garuda, from desire of leaving that place, upon awakening, found that his wings, had fallen off. Indeed, he had become like a ball of flesh, with only his head and legs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वल्पवे समयदल्लि ऎच्चरगॊंड सुपर्णनु हॊरडलु बयसिदनु. आग आ पक्षियु तन्न रॆक्कॆगळु देहदिंद कळचि बिद्दिरुवुदन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -150,6 +175,11 @@ And Garuda, from desire of leaving that place, upon awakening, found that his wi
 And beholding him come to that plight, Galava sorrowfully enquired, saying, 'What is this condition that has overtaken thee as the consequence of thy sojourn here? Alas, how long shall we have to reside here? Hadst thou harboured any evil and sinful thought in thy mind?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ खगनु तलॆ कालुगळन्नुळ्ळ केवल ऒंदु मांसद मुद्दॆयंतॆ कंडनु. अवनन्नु नोडिद गालवनु विषण्णनागि केळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मांसपिण्डोपमोऽभूत् स मुखपादान्वितः खगः।  
@@ -169,6 +199,11 @@ And beholding him come to that plight, Galava sorrowfully enquired, saying, 'Wha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“निनगेनायितु? इल्लिगॆ बंदिदुदर फलवे इदु? इन्नु ऎष्टु काल नावु इल्लि इरबेकु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -193,6 +228,11 @@ And beholding him come to that plight, Galava sorrowfully enquired, saying, 'Wha
 <details><summary>Ganguli</summary>
 
 It cannot, I am sure, be any trivial sin of which thou hast been guilty.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु एनादरू अशुभवू धर्मदूषणवू आगिरुवुदन्नु मनस्सिनल्लि योचिसिदॆयेनु? निन्निंद स्वल्पवू व्यभिचारवागिरलिक्किल्ल ताने?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -227,6 +267,11 @@ It cannot, I am sure, be any trivial sin of which thou hast been guilty.'
 Thus addressed, Garuda replied unto the Brahmana, saying, 'Indeed, O regenerate one, I entertained the thought of carrying away this lady crowned with ascetic success from this spot to where the Creator himself, the divine Mahadeva, the eternal Vishnu, and both Virtue and Sacrifice personified, live together, for as I thought this lady should live there. I shall now, from desire of doing myself good, prostrate myself before this holy lady, and pray unto her, saying,--with a heart full of pity, I had, indeed, entertained such a thought.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग सुपर्णनु विप्रनिगॆ हेळिदनु: “द्विज! ई सिद्धळन्नु इल्लिंद ऎल्लि प्रजापतियिरुवनो, ऎल्लि महादेवनिरुवनो, ऎल्लि सनातन विष्णुविरुवनो, ऎल्लि धर्म मत्तु यज्ञगळु इवॆयो अल्लिगॆ कॊंडॊय्यबेकॆंब योचनॆयॊंदु ननगॆ बंदित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुपर्णोऽथाब्रवीद् विप्रं प्रध्यातं वै मया द्विज।  
@@ -248,6 +293,11 @@ Thus addressed, Garuda replied unto the Brahmana, saying, 'Indeed, O regenerate 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नमस्करिसि भगवतियल्लि नानु बेडिकॊळ्ळुत्तेनॆ. “प्रियवादुदन्नु माडबेकॆंदु नानु निन्नन्नु कॊंडॊय्यलु मनस्सिनल्लि योचिसिदॆनल्ल! अदु निनगॆ बहुमानवन्नु कॊडबेकॆंब नन्न बयकॆयु नडॆसितु. अदु सुकृतवागिरलि दुष्कृतवागिरलि दॊड्ड मनस्सु माडि क्षमिसबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +349,11 @@ Whether I acted rightly or wrongly, even this was the wish, evidently against th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवळु आ पतगेंद्र द्विजर्षभरिब्बरिगू हेळिदळु: “सुपर्ण! हॆदरबेड. सुपर्णनॆंब संभ्रमवन्नु तॊरॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तौ तदाब्रवीत् तुष्टा पतगेन्द्रद्विजर्षभौ।  
@@ -318,6 +373,11 @@ Whether I acted rightly or wrongly, even this was the wish, evidently against th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वत्स! नानु निन्निंद निंदितळागिद्देनॆ. निंदॆयन्नु नानु क्षमिसुवुदिल्ल. नन्नन्नु निंदिसुव पापवन्नु माडिदवनु लोकगळिंद प्ररिभ्रष्टनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +404,11 @@ Whether I acted rightly or wrongly, even this was the wish, evidently against th
 It behoveth thee, therefore, to grant me forgiveness, from the nobility of thy heart.' That lady became gratified with that prince of birds and that bull of Brahmanas. And addressing Garuda, she said, 'Fear not, O thou of beautiful feathers. Resume thy wings, and cast off thy fears. I was contempted by thee, but know that I do not pardon contempt. That sinful being who entertains contempt for me, would speedily fall away from all blissful regions. Without a single inauspicious indication about me, and perfectly blameless as I am, I have, in consequence of the purity of my conduct, attained to high ascetic success. Purity of conduct beareth virtue as its fruit. Purity of conduct beareth wealth as its fruit. It is purity of conduct that bringeth on prosperity. And it is purity of conduct that driveth away all inauspicious indications. Go thou, O blessed prince of birds, whithersoever thou wishest, from this place. Never entertain contempt for me, and take care that thou dost not contempt women that may even be truly blamable. Thou shalt again be, as before, invested with both strength and energy.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल अलक्षणगळन्नु कळॆदुकॊंडु अनिंदितॆयागिरुव नानु आचारवन्नु नन्नदागिसिकॊंडु अंत्यदल्लि उत्तम सिद्धियन्नु पडॆदिरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हीनयालक्षणैः सर्वैस्तथानिन्दितया मया ।  
@@ -364,6 +429,11 @@ It behoveth thee, therefore, to grant me forgiveness, from the nobility of thy h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आचारदिंद धर्मवु लभिसुत्तदॆ. धर्माचरणॆयिंद धनवु लभिसुत्तदॆ. आचारदिंद श्रीयु दॊरॆयुत्तदॆ. आचारदिंद अलक्षणवु नाशवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचारः फलते धर्ममाचारः फलते धनम्।  
@@ -383,6 +453,11 @@ It behoveth thee, therefore, to grant me forgiveness, from the nobility of thy h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आयुष्मन्! खगपते! इन्नु निनगिष्टवादल्लिगॆ होगबहुदु. कीळागि काणलु अर्हळादरू इन्नुमुंदॆ याव स्त्रीयन्नू कीळागि काणबेड!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +482,11 @@ It behoveth thee, therefore, to grant me forgiveness, from the nobility of thy h
 <details><summary>Ganguli</summary>
 
 At these words of that lady Garuda had his wings again, and they became even stronger than before.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलिनंतॆये नीनु बलवीर्यसमन्वितनागुत्तीयॆ.” आग अवन रॆक्कॆगळॆरडू मॊदलिगिंतलू दॊड्डदागि बॆळॆदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -434,6 +514,11 @@ At these words of that lady Garuda had his wings again, and they became even str
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शांडिल्यळ अनुमतियन्नु पडॆदु अवनु बंददारियुल्लि हिंदिरुगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुज्ञातस्तु शाण्डिल्या यथागतमुपागमत् ।  
@@ -459,6 +544,11 @@ At these words of that lady Garuda had his wings again, and they became even str
 And then with Sandili's leave, Garuda with Galava on his back took his departure. But they failed to find the kind of steeds they were in search of. And it so happened that Viswamitra met Galava on the way. And thereupon, that foremost of speakers addressed Galava in the presence of Vinata's son and said, 'O regenerate one, the time is already come when thou shouldst give me the wealth thou hadst promised me of thy own accord.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दारियल्लि विश्वामित्रनु गालवनन्नु कंडु निल्लिसिदनु. आ मातनाडुववरल्लि श्रेष्ठनु वैनतेयन सन्निधियल्लि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वामित्रोऽथ तं दृष्ट्वा गालवं चाध्वनि स्थितः।  
@@ -482,6 +572,11 @@ And then with Sandili's leave, Garuda with Galava on his back took his departure
 <details><summary>Ganguli</summary>
 
 I do not know what thou mayst. I have waited so long. I will wait for some time more.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“द्विज! ननगागि नीने तॆगॆदुकॊंडिरुव प्रतिज्ञॆयन्नु हिंदॆ तॆगॆदुकॊळ्ळुव कालवु बंदंतिदॆ. अथवा निनगेनादरू बेरॆ योचनॆयिदॆये?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -512,6 +607,11 @@ I do not know what thou mayst. I have waited so long. I will wait for some time 
 <details><summary>Ganguli</summary>
 
 Seek thou the way by which thou mayst succeed (in the matter of thy promise).'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदन्नु पूरैसलु ऎष्टु समय बेको अष्टु काल नानु कायुत्तेनॆ. विप्र! अदन्नु पूरैसुव मार्गवन्नु सिद्धपडिसु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -552,6 +652,13 @@ Seek thou the way by which thou mayst succeed (in the matter of thy promise).'
 Hearing these words, Garuda addressed cheerless Galava who was overwhelmed with sorrow, saying, 'What Viswamitra said unto thee before hath now been repeated in my presence. Come, therefore, O Galava, best of Brahmanas, we will deliberate on the matter. Without giving thy preceptor the whole of the wealth (promised by thee), thou canst not even sit down.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तुंबा दुःखितनागि दीननागिरुव गालवनिगॆ सुपर्णनु हेळिदनु: “विश्वामित्रनु एनु हेळिदनॆन्नुवुदन्नु नानु प्रत्यक्षवागि केळिदॆ.
+
+द्विजश्रेष्ठ! गालव! होगि ऒट्टिगे योचिसोण. निन्न गुरुविगॆ कॊडबेकाद्दुदन्नु संपूर्णवागि कॊडदे नीनु कुळितुकॊळ्ळलिक्कागुवुदिल्ल.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुपर्णोऽथाब्रवीद् दीनं गालवं भृशदुःखितम्।  
@@ -563,6 +670,11 @@ Hearing these words, Garuda addressed cheerless Galava who was overwhelmed with 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर दीन और अत्यन्त दुःखी हुए गालव मुनिसे गरुड़ने कहा—‘द्विजश्रेष्ठ गालव! विश्वामित्रजीने मेरे सामने जो कुछ कहा है, आओ, उसके विषयमें हम दोनों सलाह करें। तुम्हें अपने गुरुको उनका सारा धन चुकाये बिना चुप नहीं बैठना चाहिये’॥२२-२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि गालवचरितॆयल्लि नूराहन्नॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

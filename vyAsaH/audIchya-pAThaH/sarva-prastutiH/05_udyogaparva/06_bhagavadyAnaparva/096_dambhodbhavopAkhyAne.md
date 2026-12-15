@@ -14,6 +14,11 @@ title_full = "096 परशुरामजीका दम्भोद्भव�
 
 परशुरामजीका दम्भोद्भवकी कथाद्वारा नर-नारायणस्वरूप अर्जुन और श्रीकृष्णका महत्त्व वर्णन करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णन मातन्नु केळि अदक्कॆ उत्तरवागि एनु मातनाडलिक्कू आगदे सभॆयल्लि ऎल्लरू सुम्मनागिरलु परशुरामनु दंभोद्भवन कथॆयन्नु प्रारंभिसिदुदु (1-3). तनगिंतलू विशेषनाद अथवा सरिसमनादवरु यारादरू इद्दारॆये ऎंदु पुनः पुनः केळुत्तिद्द राजा दंभोद्भवनिगॆ कोपगॊंड ब्राह्मणरु ऋषि नर-नारायणर कुरितु हेळुवुदु (4-15). दंभोद्भवनु महासेनॆयॊंदिगॆ नर-नारायणर आश्रमक्कॆ होगि अवरन्नु युद्धक्कॆ आह्वानिसिदुदु (16-22). आग नरनु मुष्टि हुल्लुकड्डिगळिंद दंभोद्भवनन्नु पराजितगॊळिसिदुदु (23-35). अर्जुनने आ नरनॆंदू, कृष्णने नारायणनॆंदू युद्धद कुरितु योचिसदे पांडवरॊंदिगॆ शांतियिंदिरु ऎंदु परशुरामनु धृतराष्ट्रनिगॆ हेळुवुदु (36-45).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "096 परशुरामजीका दम्भोद्भव�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Hearing these words uttered by the high-souled Kesava, all the persons who sat in that assembly remained silent, their hair standing on their ends.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महात्म केशवनु हीगॆ हेळलु सभासदरॆल्लरू, रोमगळु निमिरॆद्दु, गरबडिदवरंतॆ कुळितिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“अदक्कॆ याव पुरुषनु उत्तरिसबल्ल?” ऎंदु ऎल्ल पार्थिवरू मनस्सिनल्लिये योचिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कश्चिदुत्तरमेतेषां वक्तुं नोत्सहते पुमान्।  
@@ -78,6 +93,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुसंसदियल्लि ऎल्ल राजरू सुम्मनागिरलु जामदग्न्यनु ई मातुगळन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -104,6 +124,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And all the kings thought within themselves that there was no man who could dare reply to that speech.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! ई ऒंदु उपमॆयन्नु केळु. इदु सत्यवादुदु. अनुमानपडुवंथद्दल्ल. अदन्नु केळि, निनगिष्टवादरॆ, निनगॆ श्रेयस्सु ऎनिसिदुदन्नु निन्नदागिसिको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमां मे सोपमां वाचं शृणु सत्यामशङ्कितः।  
@@ -123,6 +148,11 @@ And all the kings thought within themselves that there was no man who could dare
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ दंभोद्भवनॆंब हॆसरिन सार्वभौमनिद्दनु. अवनु अखिल पृथ्वियल्लिय ऎल्लवन्नू भोगिसुत्तिद्दनु ऎंदु केळिद्देवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +177,11 @@ And all the kings thought within themselves that there was no man who could dare
 <details><summary>Ganguli</summary>
 
 And seeing that all the kings sat silent, Jamadagni's son (addressing Duryodhana) then said these words in that assembly of Kurus, 'Listen confidingly to my words illustrated by an example, and seek thy own good if my speech recommends itself to thee. There was a king of yore named Dambhodbhava, who was the Head of the earth. It hath been heard by us that his sovereignty extended over the whole world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महारथि वीर्यवंतनु नित्यवू रात्रिकळॆदु प्रातःकालदल्लॆद्दु ब्राह्मणरन्नू क्षत्रियरन्नू केळुत्तिद्दनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -174,6 +209,11 @@ And seeing that all the kings sat silent, Jamadagni's son (addressing Duryodhana
 And that mighty car-warrior, rising every morning after the night had passed away, called the Brahmanas and the Kshatriyas unto himself and asked them, saying, 'Be he a Sudra, a Vaisya, a Kshatriya, or a Brahmana, is there any one who is superior or even equal to me in battle?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“शूद्रनागली, वैश्यनागली, क्षत्रियनागली अथवा ब्राह्मणनागली युद्धदल्लि ननगिंथलू विशेषनाद अथवा सरिसमनाद यारादरू इद्दारॆये?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्ति कश्चिद् विशिष्टो वा मद्विधो वा भवेद् युधि।  
@@ -193,6 +233,11 @@ And that mighty car-warrior, rising every morning after the night had passed awa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळुत्ता आ राजनु ई भूमियिडी तिरुगुत्तिद्दनु. महा दर्पदिंद मत्तनाद अवनु बेरॆ यार कुरितू योचिसुत्तिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -217,6 +262,11 @@ And that mighty car-warrior, rising every morning after the night had passed awa
 <details><summary>Ganguli</summary>
 
 And uttering these words that king wandered over the earth, intoxicated with pride and thinking of nothing else.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग एनक्कू हॆदरदिद्द, यार कृपॆयडियू इरदिद्द वेदविद ब्राह्मणरु पुनः पुनः सॊक्किनिंद तन्नन्ने हॊगळिकॊळ्ळुत्तिद्द राजनन्नु तडॆयलु प्रयत्निसिदरु. नियंत्रिसिकॊळ्ळलु हेळिदरू, अभिमानियाद, श्रीयिंद मदिसिद अवनु द्विजरन्नु मत्तॆ मत्तॆ केळलु ब्राह्मणरु हेळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -244,6 +294,11 @@ And uttering these words that king wandered over the earth, intoxicated with pri
 <details><summary>Ganguli</summary>
 
 And it so happened that certain Brahmanas endued with high souls, conversant with the Vedas, and fearing nothing on earth, counselled the monarch, repeatedly boasting of his prowess, to curb his pride. But though forbidden by those Brahmanas to boast in that way, the king continued to ask the Brahmanas as before the same question day after day. And some high-souled Brahmanas then, endued with ascetic merit and acquainted with the proofs furnished by the Vedas, were inflamed with anger, and addressing that proud and boastful king intoxicated with prosperity, told him, 'There are two persons who are foremost of all men and who are always victorious in battle. Thou, O king, wilt by no means be equal to them if thou seekest an encounter with any one of them.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ तपस्वि, महात्म, वेदव्रतसमन्वित द्विजगणवु क्रोधदीप्तरागि हंबलिसुत्तिद्द राजनिगॆ हेळितु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -286,6 +341,11 @@ And it so happened that certain Brahmanas endued with high souls, conversant wit
 And thus addressed by them, the king asked those Brahmanas, saying, 'Where may those two heroes be found? In what race are they born? What feats have they achieved?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! नीनु ऎंदू अनेक जन्मगळल्लि सखरागिद्दु युद्धमाडिद आ इब्बरु पुरुषसिंहरिगॆ समनागलारॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेकजयिनौ संख्ये यौ वै पुरुषसत्तमौ।  
@@ -309,6 +369,11 @@ And thus addressed by them, the king asked those Brahmanas, saying, 'Where may t
 <details><summary>Ganguli</summary>
 
 And who are they?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद राजनु आ द्विजरिगॆ पुनः केळिदनु: “आ वीररिब्बरु ऎल्लिद्दारॆ? अवरु ऎल्लि जनिसिद्दारॆ? अवरु एनु माडुत्तिद्दारॆ? अवरु यारु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -347,6 +412,11 @@ And who are they?
 And the Brahmanas answered him, saying, It had been heard by us that those two persons are ascetics called Nara and Narayana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरु हेळिदरु: “पार्थिव! नर-नारायणरॆंब तापसरु मनुष्यलोकक्कॆ बंदिद्दारॆंदु केळिद्देवॆ. अवरिब्बरॊंदिगॆ युद्धमाडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरो नारायणश्चैव तापसाविति नः श्रुतम्।  
@@ -366,6 +436,11 @@ _ब्राह्मण बोले—_ भूपाल! हमने सु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महात्म नर-नारयणरु गंधमादनदल्लि विवरिसलसाध्य घोर तपस्सन्नु तपिसुत्तिद्दारॆ ऎंदु केळिद्देवॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -398,6 +473,11 @@ _ब्राह्मण बोले—_ भूपाल! हमने सु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रामनु हेळिदनु: “आ राजनु अतिदॊड्ड षडंग सेनॆयन्नु ऒट्टुगूडिसिकॊंडु अवसरदल्लि आ इब्बरु अपराजितरिरुवल्लिगॆ प्रयाणिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजा महतीं सेनां योजयित्वा षडङ्गिनीम्।  
@@ -429,6 +509,11 @@ _ब्राह्मण बोले—_ भूपाल! हमने सु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु आ विषम, घोर गंधमादन पर्वतक्कॆ होगि, आ अपराजित तापसरन्नु बेटॆयाडुत्ता मुंदुवरॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गत्वा विषमं घोरं पर्वतं गन्धमादनम्।  
@@ -454,6 +539,11 @@ _ब्राह्मण बोले—_ भूपाल! हमने सु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हसिवु-बायारिकॆगळिंद बळलि कृशरागिद्द, मूळॆ-नरगळु काणिसिकॊळ्ळुत्तिद्द, छळि-गाळि-बिसिलुगळिगॆ सिक्कि ऒरटागिद्द आ पुरुषोत्तमरिब्बरन्नु नोडि, बळिसारि, कालुगळन्नु हिडिदु, कुशलवन्नु केळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -488,6 +578,11 @@ _ब्राह्मण बोले—_ भूपाल! हमने सु�
 They have both taken their births in the race of man. Go and fight with them, O king. It is that illustrious pair, Nara and Narayana, who are now practising the severest of penances in some hidden region of the mountains of Gandhamadana.' Hearing those words of the Brahmanas, that king speedily mustered his large army consisting of six kinds of forces, and unable to bear their reputation, marched to the spot where those unvanquished ascetics were, and arrived at the rugged and frightful mountains of Gandhamadana. He began to search after those Rishis, and at last, came upon them concealed within the woods. And beholding those two best of persons emaciated with hunger and thirst, their veins swollen and visible, and themselves much afflicted with cold winds, and the hot rays of the sun, he approached them, and touching their feet, enquired after their welfare. And the two Rishis received the king hospitably, with fruits and roots, and a seat and water. And they then enquired after the king's business, saying, 'Let it be done.' And thus addressed by them, the king said unto them the same words that he was in the habit of saying unto all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु राजनिगॆ गॆड्डॆ, हण्णु, आसन, नीरन्नित्तु स्वागतिसि “याव कार्यवन्नु माडबेकु?” ऎंदु केळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिगम्योपसंगृह्य पर्यपृच्छदनामयम् ।  
@@ -514,6 +609,11 @@ They have both taken their births in the race of man. Go and fight with them, O 
 <details><summary>Ganguli</summary>
 
 And he said, 'The whole earth has been conquered by the might of my arms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दंभोद्भवनु हेळिदनु: “ई बाहुगळॆरडरिंद नानु भूमियल्लिरुव सर्व शत्रुगळन्नु गॆद्दिद्देनॆ. निम्मिब्बरॊडनॆ युद्धवन्नु अपेक्षिसि ई पर्वतक्कॆ बंदिद्देनॆ. बहुकालदिंद बयसुत्तिरुव इदन्ने आतिथ्यवागि नीडबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -548,6 +648,11 @@ And he said, 'The whole earth has been conquered by the might of my arms.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नर-नारायणरु हेळिदरु: “राजसत्तम! क्रोध-लोभगळु ई अश्रमदल्लि सरियल्ल. ई आश्रमदल्लि ऎल्लिय युद्ध? ऎल्लिय शस्त्र? ऎल्लि सिट्टु? बेरॆ ऎल्लियादरू होगि युद्धवन्नु केळु. भूमियल्लि बहळष्टु क्षत्रियरिद्दारॆ!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -588,6 +693,11 @@ _नर-नारायण बोले—_ नृपश्रेष्ठ! ह�
 <details><summary>Ganguli</summary>
 
 All my foes have been slain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रामनु हेळिदनु: “अवरु हेळिदरू अवनु ऒत्तायिसिदनु. भारत! अवनु पुनः पुनः क्षमॆयन्नु केळिदरू, संतविसिदरू युद्धवन्नु बयसिद दंभोद्भवनु आ तापसरिब्बरन्नू होराटक्कॆ करॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -631,6 +741,11 @@ Desiring a battle with you both I have come to this mountain. Offer me this hosp
 "Rama continued, 'Although thus addressed, the king still pressed them for giving him battle. The Rishis, however, continually soothed him and overlooked his importunity. King Dambhodbhava, still desirous of battle, repeatedly summoned those Rishis to fight. Nara, then, O Bharata, taking up a handful of grass-blades, said, 'Desirous of battle as thou art, come, O Kshatriya, and fight!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव! आग नरनु ऒंदु मुष्टि हुल्लन्नु हिडिदु हेळिदनु: “युद्धकामुक क्षत्रिय! इदो युद्धमाडु! सर्वशस्त्रगळन्नू प्रयोगिसु! सेनॆयन्नु ऒंदुगूडिसु! युद्धदल्लि निनगिरुव श्रद्धॆयन्नु शाश्वतवागि तॆगॆदुहाकुत्तेनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो नरस्त्विषीकाणां मुष्टिमादाय भारत ॥ २५ ॥  
@@ -668,6 +783,11 @@ Desiring a battle with you both I have come to this mountain. Offer me this hosp
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दंभोद्भवनु हेळिदनु: “तापस! नमगॆ इदे सरियाद अस्त्र ऎंदु तिळिदरॆ अदन्ने नीनु बळसि युद्धार्थियागि इल्लिगॆ बंदिरुव नम्मॊंदिगॆ युद्धमाडु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्येतदस्त्रमस्मासु युक्तं तापस मन्यसे ॥ २७ ॥  
@@ -704,6 +824,11 @@ _दम्भोद्भवने कहा—_ तापस! यदि आप 
 Take up all thy arms, and array thy troops.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रामनु हेळिदनु: “हीगॆ हेळि दंभोद्भवनु सैनिकरॊडगूडि आ तापसनन्नु कॊल्ललु बयसि ऎल्ल कडॆगळिंद बाणगळ मळॆसुरिसि आक्रमणिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा शरवर्षेण सर्वतः समवाकिरत् ॥ २८ ॥  
@@ -729,6 +854,11 @@ _परशुरामजी कहते हैं—_ ऐसा कहकर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुगळ शरीरवन्नु कत्तरिसबल्ल आ घोर बाणगळन्नु आ मुनियु तन्न हुल्लुकड्डिगळिंद तडॆदु निष्प्रयोजकगळन्नागि माडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -759,6 +889,11 @@ _परशुरामजी कहते हैं—_ ऐसा कहकर �
 <details><summary>Ganguli</summary>
 
 I will curb thy eagerness for battle hereafter!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ अपराजितनु ऎदुरिसलसाध्यवाद आ घोर हुल्लुगळन्नु अवन मेलॆ प्रयोगिसलु अद्भुतवु नडॆयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -792,6 +927,11 @@ I will curb thy eagerness for battle hereafter!'
 Dambhodbhava then said, If, O ascetic, thou thinkest this weapon of thine fit to be used against us, I shall fight with thee though thou mayest use that weapon, for I have come hither desirous of fighting.' Saying this, Dambhodbhava with all his troops, desirous of slaying that ascetic, covered all sides with a shower of arrows. That ascetic, however, by means of those blades of grass, baffled all those terrible shafts of the king that were capable of mangling the bodies of hostile warriors. The invincible Rishi then let off towards the king his own terrible weapon made of grass-blades and which was incapable of being counteracted. And highly wonderful was that which happened, for that ascetic, incapable of missing his aim, pierced and cut off, by those grass-blades alone, the eyes and ears and noses of the hostile warriors, aided also by his power of illusion. And beholding the entire welkin whitened by those grass-blades, the king fell at the feet of the Rishi and said, 'Let me be blessed!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ मुनियु मायॆयिंद आ हुल्लुकड्डिगळु अवर कण्णु, किवि, मूगुगळन्नु हॊडॆयुवंतॆ माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामक्षीणि कर्णांश्च नासिकाश्चैव मायया ॥ ३१ ॥  
@@ -818,6 +958,11 @@ Dambhodbhava then said, If, O ascetic, thou thinkest this weapon of thine fit to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ हुल्लुकड्डिगळु तुंबि बिळियाद आकाशवन्नु नोडिद राजनु नरन पादगळ मेलॆ बिद्दु “नन्नन्नु आशीर्वदिसु!” ऎंदु केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स दृष्ट्वा श्वेतमाकाशमिषीकाभिः समाचितम् ॥ ३२ ॥  
@@ -843,6 +988,11 @@ Dambhodbhava then said, If, O ascetic, thou thinkest this weapon of thine fit to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शरणरिगॆ शरण्यनाद नरनु राजनिगॆ हेळिदनु: “ब्रह्मण्य मत्तु धर्मात्मनागिरु! हीगॆ पुनः माडबेड!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -906,6 +1056,11 @@ Ever inclined to grant protection unto those that sought it, Nara then, O king, 
 Without ascertaining the strength and weakness of men, never insult any one under any circumstances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! दर्पसमाविष्टनागि इन्नु ऎंदू, बेरॆ यारन्नू – निनगिंथ अल्परागिरलि अथवा विशिष्टरागिरलि – काडिसबेड! अदे निनगॆ परम हितवागिरुवुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा च दर्पसमाविष्टः क्षेप्सीः कांश्चित् कथंचन ॥ ३५ ॥  
@@ -932,6 +1087,11 @@ Without ascertaining the strength and weakness of men, never insult any one unde
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! कृतप्रज्ञनागि, लोभवन्नु तॊरॆदु, निरंकारनागि, आत्मवंतनागि, दांत, क्षांत, मृदुवागिद्दुकॊंडु, प्रजॆगळ क्षेमवन्नु पालिसु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -967,6 +1127,11 @@ Without ascertaining the strength and weakness of men, never insult any one unde
 Blessed be thou, and with our leave, go hence, and never again behave in this way.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अप्पणॆ कॊट्टिद्देनॆ. होगु! मंगळवागलि! इन्नु सरियागि नडॆदुको. ब्राह्मणर कुशलवन्नु केळु. क्रूर मातिनिंद अवरन्नु अपमानिसबेड!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुज्ञातः स्वस्ति गच्छ मैवं भूयः समाचरेः।  
@@ -992,6 +1157,11 @@ Blessed be thou, and with our leave, go hence, and never again behave in this wa
 At our command, enquire thou always of the Brahmanas as to what is for thy good! The king then, worshipping the feet of those two illustrious Rishis, returned to his city, and from that time began to practise righteousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजनु आ महात्मर पादगळिगॆ वंदिसि, तन्न पुरक्कॆ तॆरळि, तुंबा धर्मवन्नु संग्रहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राजा तयोः पादावभिवाद्य महात्मनोः।  
@@ -1015,6 +1185,11 @@ At our command, enquire thou always of the Brahmanas as to what is for thy good!
 <details><summary>Ganguli</summary>
 
 Great indeed, was that feat achieved of old by Nara. Narayana, again, became superior to Nara in consequence of many more qualities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नरनु ऎसगिद आ कर्मवु महत्तरवादुदु. नारायणनु अदक्किंतलू अधिक गुणगळिंद श्रेष्ठनागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1043,6 +1218,11 @@ Great indeed, was that feat achieved of old by Nara. Narayana, again, became sup
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आदुदरिंद आ धनुश्रेष्ठ गांडीवक्कॆ अस्त्रवन्नु हूडुवुदर मॊदले, नीनु निन्न अभिमानवन्नु तॊरॆदु धनंजयनल्लि होगु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् यावद् धनुःश्रेष्ठे गाण्डीवेऽस्त्रं न युज्यते।  
@@ -1066,6 +1246,11 @@ Great indeed, was that feat achieved of old by Nara. Narayana, again, became sup
 <details><summary>Ganguli</summary>
 
 Therefore, O king, besides such weapons as Kakudika, Suka, Naka, Akshisantarjana, Santana, Nartana, Ghora, and Asyamodaka, are placed on the string of that best of bows called Gandiva, go thou unto Dhananjaya, laying aside thy pride Struck with these weapons, men always yield up their lives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनल्लि काकुदीक, शुक, नाक, अक्षिसंतर्जन, संतान, नर्तन, घोर मत्तु ऎंटनॆयदागि उदकगळिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1105,6 +1290,11 @@ Therefore, O king, besides such weapons as Kakudika, Suka, Naka, Akshisantarjana
 <details><summary>Ganguli</summary>
 
 Indeed, these weapons have other means corresponding with the eight passions, such as lust, wrath, covetousness, vanity, insolence, pride, malice, and selfishness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवुगळिंद हॊडॆयल्पट्ट ऎल्ल मानवरू मरणवन्नु हॊंदुत्तारॆ - उन्मत्तरागि नडॆदुकॊळ्ळुत्तारॆ, संज्ञॆगळन्नु कळॆदुकॊंडु मूर्छॆगॊळ्ळुत्तारॆ, निद्दॆ होगुत्तारॆ, कुप्पळिसुत्तारॆ, मानवरु वांतिमाडुत्तारॆ, मूत्रमाडुत्तारॆ, सततवागि अळुत्तारॆ मत्तु नगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1226,6 +1416,13 @@ Who is there in the three worlds, O Bharata, who would venture to vanquish that 
 Countless are the virtues that reside in Partha. Janardana again, is superior to him. Thou art thyself well-acquainted with Dhananjaya, the son of Kunti. They that were Nara and Narayana in days of yore are now Arjuna and Kesava.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थन गुणगळु असंख्यवादवुगळु. जनार्दननु अवनिगिंथ विशिष्टनादवनु. नीने अवनन्नु कुंतीपुत्र धनंजयनॆंदु चॆन्नागि तिळिदुकॊंडिरुवॆ.
+
+महाराज! ई प्रवीर, पुरुषर्षभ अर्जुन-केशवरे आ नर-नारायणरॆंदु तिळिदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंख्येया गुणाः पार्थे तद्विशिष्टो जनार्दनः।  
@@ -1253,6 +1450,11 @@ Countless are the virtues that reside in Partha. Janardana again, is superior to
 Know then, O great king, who those brave and foremost of persons are. If thou believest in this and dost not mistrust me adopt thou a virtuous resolution and make peace with the sons of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! इदन्नु नीनु तिळिदुकॊंडिद्दरॆ, नन्नन्नु शंकिसदे इद्दरॆ, उत्तम मनस्सु माडि पांडवरॊंदिगॆ शांतियन्नु पालिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्येतदेवं जानासि न च मामभिशङ्कसे।  
@@ -1276,6 +1478,11 @@ Know then, O great king, who those brave and foremost of persons are. If thou be
 <details><summary>Ganguli</summary>
 
 If thou regardest this as thy good, viz., that there should be no disunion in thy family, then make peace, O foremost of Bharata's race, and do not set thy heart upon battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! भेदविल्लदिरुवुदे श्रेयस्सॆंदु नीनु योचिसि, शांतनागु! युद्धद कुरितु मनस्सु माडबेड!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1303,6 +1510,11 @@ If thou regardest this as thy good, viz., that there should be no disunion in th
 O thou, that are foremost of Kuru's line, the race to which thou belongest is highly regarded on earth. Let that regard continue to be paid to it. Blessed be thou, think of what conduces to thy own welfare.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुश्रेष्ठ! निन्न कुलवु भूमियल्लिये बहुमतवुळ्ळद्दु. अदु हागॆये उळिदुकॊळ्ळबेकु. निनगॆ आशीर्वादविदॆ. निनगॆ ऒळ्ळॆयदागुवंतॆ अलोचिसु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवतां च कुरुश्रेष्ठ कुलं बहुमतं भुवि।  
@@ -1312,6 +1524,11 @@ O thou, that are foremost of Kuru's line, the race to which thou belongest is hi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कुरुश्रेष्ठ! तुम्हारा कुल इस पृथ्वीपर बहुत प्रतिष्ठित है। वह उसी प्रकार सम्मानित बना रहे और तुम्हारा कल्याण हो, इसके लिये अपने वास्तविक स्वार्थका ही चिन्तन करो॥५२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि दंभोद्भवोपाख्यानदल्लि तॊंभत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

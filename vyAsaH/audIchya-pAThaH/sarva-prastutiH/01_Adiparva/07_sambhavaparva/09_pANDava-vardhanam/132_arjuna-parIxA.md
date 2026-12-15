@@ -42,6 +42,11 @@ title_full = "132 अर्जुनके द्वारा लक्ष्य
 (Sambhava Parva continued)
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग द्रोणनु मुगुळ्नगुत्ता धनंजयनिगॆ हेळिदनु: “ईग नीनु ई लक्ष्यवन्नु हॊडॆदुरुळिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो धनंजयं द्रोणः स्मयमानोऽभ्यभाषत।  
@@ -67,6 +72,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+केळु. नानु हेळिद तक्षणवे बाणवन्नु बिडबेकु. मगु! मॊदलु बिल्लिनल्लि बाणवन्नु हूडि ऒंदु क्षण हागॆये निंतुको.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मद्वाक्यसमकालं ते मोक्तव्योऽत्र भवेच्छरः।  
@@ -86,6 +96,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद सव्यसाचियु बिल्लन्नु वृत्ताकारदल्लि बग्गिसि लक्ष्यक्के गुरियिट्टु गुरुवु हेळिदंतॆ निंतुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -112,6 +127,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'When everyone had failed, Drona smilingly called Arjuna and said unto him, 'By thee the aim must be shot; therefore, turn thy eyes to it. Thou must let fly the arrow as soon as I give the order. Therefore, O son, stand here with bow and arrow for an instant.' Thus addressed, Arjuna stood aiming at the bird as desired by his preceptor, with his bow bent. An instant after Drona asked him as in the case of others, 'Seest thou, O Arjuna, the bird there, the tree, and myself?' Arjuna replied, 'I see the bird only, but nor the tree, or thyself.' Then the irrepressible Drona, well-pleased with Arjuna, the instant after, again said unto that mighty car-warrior amongst the Pandavas, 'If thou seest the vulture, then describe it to me.' Arjuna said, I see only the head of the vulture, not its body.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वल्प समयद नंतर अवनिगॆ द्रोणनु हेळिदनु: “निनगॆ अल्लि कुळितिरुव पक्षियु काणुत्तिदॆये? मत्तु आ मर मत्तु नानु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुहूर्तादिव तं द्रोणस्तथैव समभाषत।  
@@ -131,6 +151,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! पार्थनु द्रोणनिगॆ उत्तरिसिदनु: “पक्षियु काणुत्तिदॆ. आदरॆ वृक्षवागली नीवागली काणुत्तिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -152,6 +177,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संतोषगॊंड द्रोणनु ऒंदु क्षण तडॆदु पुनः आ रथर्षभ दुर्धर्ष पांडवनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रीतमना द्रोणो मुहूर्तादिव तं पुनः।  
@@ -171,6 +201,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“पक्षियन्नु नोडुत्तिद्दीयादरॆ अदन्नु ननगॆ वर्णिसु.” अदक्कॆ अवनु हेळिदनु: “पक्षिय तलॆ मात्र काणुत्तिदॆ. देहवु काणुत्तिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -195,6 +230,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 At these words of Arjuna, the hair (on Drona's body) stood on end from delight. He then said to Partha, 'Shoot.' And the latter instantly let fly (his arrow) and with his sharp shaft speedily struck off the head of the vulture on the tree and brought it down to the ground.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुनन ई मातुगळन्नु केळिद द्रोणन देहवु संतोषदिंद पुळकितगॊंडितु. “बाणवन्नु बिडु!” ऎंदु हेळिदनु. पांडव पार्थनु स्वल्पवू हिंजरियदे बाणवन्नु बिट्टु तन्न तीक्ष्ण बाणदिंद मरद मेलॆ कुळितिद्द पक्षिय तलॆयन्नु कत्तरिसि, कॆळगॆ बीळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -247,6 +287,11 @@ At these words of Arjuna, the hair (on Drona's body) stood on end from delight. 
 No sooner was the deed done than Drona clasped Phalguna to his bosom and thought Drupada with his friends had already been vanquished in fight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+फल्गुणनु ई कृत्यदल्लि यशस्वियागिद्दुदन्नु नोडिद द्रोणनु अवनन्नु बिगिदप्पि, द्रुपद मत्तु अवन बंधुगळु पराजितगॊंडरॆंदे योचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् कर्मणि संसिद्धे पर्यष्वजत पाण्डवम्।  
@@ -277,6 +322,11 @@ No sooner was the deed done than Drona clasped Phalguna to his bosom and thought
 "Some time after, O bull of Bharata's race, Drona, accompanied by all of his pupils, went to the bank of the Ganga to bathe in that sacred stream. And when Drona had plunged into the stream, a strong alligator, sent as it were, by Death himself seized him by the thigh. And though himself quite capable, Drona in a seeming hurry asked his pupil to rescue him. And he said, 'O, kill this monster and rescue me.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! स्वल्प दिनगळ नंतर श्रेष्ठ आंगिरसनु तन्न शिष्यरिंदॊडगूडि स्नानक्कॆंदु गंगानदिगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्यचित् त्वथ कालस्य सशिष्योऽङ्गिरसां वरः।  
@@ -300,6 +350,11 @@ No sooner was the deed done than Drona clasped Phalguna to his bosom and thought
 <details><summary>Ganguli</summary>
 
 Contemporaneously with this speech, Vibhatsu (Arjuna) struck the monster within the water with five sharp arrows irresistible in their course, while the other pupils stood confounded, each at his place.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु नीरिगिळिदाग नदियल्लि वासिसुत्तिद्द बलशालि मॊसळॆयॊंदु कालचोदितगॊंडु अवन कालन्नु हिडियितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -326,6 +381,11 @@ Contemporaneously with this speech, Vibhatsu (Arjuna) struck the monster within 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्नन्नु बिडिसिकॊळ्ळलु समर्थनागिद्दरू अवनु तन्न ऎल्ल शिष्यरिगू आदेशवन्नित्तनु: “बेगनॆ ई मॊसळॆयन्नु कॊंदु नन्नन्नु बिडिसि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -363,6 +423,11 @@ Contemporaneously with this speech, Vibhatsu (Arjuna) struck the monster within 
 Beholding Arjuna's readiness, Drona considered him to be the foremost of all his pupils, and became highly pleased. The monster, in the meantime cut into pieces by the arrows of Arjuna, released the thigh of illustrious Drona and gave up the ghost.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हेळुवुदन्नु मुगिसुवुदरॊळगे इतररु सम्मूढरागि ऎल्लॆल्लिंदलू ओडि बरुत्तिरुवाग बीभत्सुवु ऐदु बाणगळन्नु बिट्टु नीरिनॊळगिद्द मॊसळॆयन्नु कॊंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद्वाक्यसमकालं तु बीभत्सुर्निशितैः शरैः।  
@@ -390,6 +455,13 @@ Beholding Arjuna's readiness, Drona considered him to be the foremost of all his
 <details><summary>Ganguli</summary>
 
 The son of Bharadwaja then addressed the illustrious and mighty car-warrior Arjuna and said, 'Accept, O thou of mighty arms, this very superior and irresistible weapon called Brahmasira with the methods of hurling and recalling it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्रियोपेत पांडवनन्नु नोडिद द्रोणनु अवनु सर्व शिष्यरल्लि विशिष्टनॆंदु मन्निसिदनु मत्तु तुंबा संतोषगॊंडनु.
+
+पार्थन बाणगळिंद कडिदु तुंडाद मॊसळॆयु आ महात्मन कालन्नु बिट्टु पंचभूतगळल्लि सेरिकॊंडितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -431,6 +503,11 @@ The son of Bharadwaja then addressed the illustrious and mighty car-warrior Arju
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग महात्म भारद्वाजनु महारथिगॆ हेळिदनु: “महाबाहु! नन्निंद ई विशिष्ट अतिदुर्धर ब्रह्मशिर ऎंब हॆसरिन अस्त्रवन्नु, बळसुव मत्तु हिंदॆ तॆगॆदुकॊळ्ळुव विधानगळ जॊतॆगॆ स्वीकरिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहाणेदं महाबाहो विशिष्टमतिदुर्धरम् ।  
@@ -456,6 +533,11 @@ The son of Bharadwaja then addressed the illustrious and mighty car-warrior Arju
 Thou must not, however, ever use it against any human foe, for if hurled at any foe endued with inferior energy, it might burn the whole universe. It is said, O child, that this weapon hath not a peer in the three worlds. Keep it, therefore, with great care, and listen to what I say.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु मनुष्यर मेलॆ ऎंदू बळसबारदु. अल्पतेजस्विय मेलॆ इदन्नु बिट्टरॆ इदु इडी जगत्तन्ने सुट्टुबिडबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च ते मानुषेष्वेतत् प्रयोक्तव्यं कथंचन।  
@@ -475,6 +557,11 @@ Thou must not, however, ever use it against any human foe, for if hurled at any 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मगु! ई रीतिय इन्नॊंदु अस्त्रवु ई मूरू लोकगळल्लियू इल्ल. आदुदरिंद इदन्नु नीनु तुंबा जाग्रतॆयल्लि धरिसबेकु. नन्न ई मातुगळन्नु केळु. वीर! ऎंदादरू अमानुष शत्रुवु युद्धदल्लि निन्नन्नु ऎदुरिसिदाग ई अस्त्रवन्नु बळसि अवनन्नु कॊल्लु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -534,6 +621,11 @@ Pledging himself to do what he was bid, Vibhatsu then, with joined hands, receiv
 The preceptor then, addressing him again, said, 'None else in this world will ever become a superior bowman to thee. Vanquished thou shall never be by any foe, and thy achievements will be great.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“हागॆये आगलि!” ऎंदु उत्तरिसिद बीभत्सुवु अंजली बद्धनागि आ परमास्त्रवन्नु स्वीकरिसिदनु. गुरुवु पुनः हेळिदनु: “इडी लोकदल्लि निन्न सम धनुर्धरनु बेरॆ यारू इरुवुदिल्ल.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेति सम्प्रतिश्रुत्य बीभत्सुः स कृताञ्जलिः।  
@@ -544,6 +636,13 @@ The preceptor then, addressing him again, said, 'None else in this world will ev
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब अर्जुनने ‘तथास्तु’ कहकर वैसा ही करनेकी प्रतिज्ञा की और हाथ जोड़कर उस उत्तम अस्त्रको ग्रहण किया। उस समय गुरु द्रोणने अर्जुनसे पुनः यह बात कही—‘संसारमें दूसरा कोई पुरुष तुम्हारे समान धनुर्धर न होगा’॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि द्रोणशिष्यपरीक्षॆ ऎन्नुव नूरा इप्पत्त्मूरनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभवपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-0/18, उपपर्वगळु-7/100, अध्यायगळु-123/1995, श्लोकगळु-4474/23784
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

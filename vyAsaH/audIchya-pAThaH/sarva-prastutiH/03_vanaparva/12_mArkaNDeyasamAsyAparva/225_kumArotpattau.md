@@ -14,6 +14,11 @@ title_full = "225 स्वाहाका मुनिपत्नियों�
 
 स्वाहाका मुनिपत्नियोंके रूपोंमें अग्निके साथ समागम, स्कन्दकी उत्पत्ति तथा उनके द्वारा क्रौंच आदि पर्वतोंका विदारण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+स्वाहाळु अंगिरसन पत्नि शिवॆय रूपवन्नु ताळि वनदल्लिद्द अग्नियन्नु कूडिदुदु; अवन वीर्यवन्नु करगळल्लि हिडिदु यारिगू तिळियबारदॆंदु गरुडिय रूपवन्नु ताळि श्वेतपर्वत शिखरद मेलिरुव कांचनसरोवरदल्लि हाकिदुदु (1-12). अरुंधतिय रूपवन्नु ताळलिक्कागदे उळिद आरु ऋषिपत्नियर रूपवन्नु ताळि प्रतिपदॆयंदु आरुबारि अग्निय वीर्यवन्नु कांचनसरोवरदल्लि हाकिदुदु; अदरिंद जनिसिद मगनु स्कंदनॆनिसिकॊंडुदु (13-16). स्कंदन वर्णनॆ (17-37).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -37,6 +42,15 @@ title_full = "225 स्वाहाका मुनिपत्नियों�
 <details><summary>Ganguli</summary>
 
 "Markandeya continued, 'O lord of men, the beautiful Siva endowed with great virtues and an unspotted character was the wife of Angiras (one of the seven Rishis). That excellent lady (Swaha) at first assuming the disguise of Siva, sought the presence of Agni unto whom she said, 'O Agni, I am tortured with love for thee. Do thou think it fit to woo me. And if thou dost not accede to my request, know that I shall commit self-destruction. I am Siva the wife of Angiras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “जनाधिप! आ वरांगनॆ देवियु प्रथमवागि अंगिरसन भार्यॆ शीलरूपगुणान्वितॆ शिवॆय रूपवन्नु धरिसि पावकन बळि होगि हेळिदळु:
+
+“अग्नि! कामसंतप्तळागिरुव नन्नन्नु नीनु कामिसबेकु. इदन्नु नीनु माडदे इद्दरॆ नानु सायुत्तेनॆ.
+
+हुताशन! नानु शिवा ऎंब हॆसरिन अंगिरसन पत्नि. सखिगळ सहित मंत्रालोचनॆ माडि निर्धरिसि बंदिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -86,6 +100,11 @@ _मार्कण्डेयजी कहते हैं—_ नरेश्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नियु हेळिदनु: “नानु कामार्तनागिद्देनॆंदु निनगॆ हेगॆ तिळियितु? मत्तु इदर कुरितु नीनु हेळिद ऎल्ल सप्तर्षिगळ प्रिय स्त्रीयरिगॆ हेगॆ तिळियितु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं मां त्वं विजानीषे कामार्तमितराः कथम्।  
@@ -122,6 +141,13 @@ Agni replied, 'How didst thou know that I was tortured with love and how could t
 Swaha replied, 'Thou art always a favourite with us, but we are afraid of thee. Now having read thy mind by well-known signs, they have sent to thy presence. I have come here to gratify my desire. Be thou quick, O Agni, to encompass the object of thy desire, my sisters-in-law are awaiting me. I must return soon.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिवॆयु हेळिदळु: “नित्यवू नीनु नमगॆ प्रियनादवनु. आदरॆ नावु निनगॆ हॆदरुत्तिद्दॆवु. ईग निन्न चित्तद इंगितवन्नु तिळिदु अवरु नन्नन्नु निन्न बळिगॆ कळुहिसिद्दारॆ.
+
+हुताशन! नन्नॊडनॆ बेगने मैथुनगैदु कामवन्नु होगलाडिसिको. नन्न अत्तिगॆयंदिरु कायुत्तिद्दारॆ. ननगॆ होगबेकु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्माकं त्वं प्रियो नित्यं बिभीमस्तु वयं तव।  
@@ -154,6 +180,11 @@ _शिवा बोली—_ अग्निदेव! तुम हमें 
 Markandeya continued, 'Then Agni, filled with great joy and delight, married Swaha in the guise of Siva, and that lady joyfully cohabiting with him, held the semen virile in her hands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “आग अग्नियु प्रीति संतोषगळिंद आ शिवॆयन्नु कूडिदनु. देवियु प्रीतियिंद अवन वीर्यवन्नु तन्न करगळल्लि हिडिदुकॊंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽग्निरुपयेमे तां शिवां प्रीतिमुदायुतः।  
@@ -173,6 +204,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“काननदल्लि नन्नन्नु ई रूपदल्लि नोडिदरॆ आ ब्राह्मणियरिगॆ अग्निय संबंधवागि सुळ्ळु दोषबरुत्तदॆ. आदुदरिंद इदन्नु तप्पिसलु नानु गरुडळागुत्तेनॆ. हीगॆ नानु सुखवागि वनदिंद हॊरहोगबल्लॆ” ऎंदु अवळु योचिसिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -224,6 +260,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवळु सुपर्णियागि आ महावनदिंद निर्गमिसिदळु. अवळु शरस्तंभगळिंद सुसंवृतवागिद्द, दृष्टियिंदले विषवन्नु कारुव अद्भुत एळु हॆडॆय सर्पगळिंद रक्षितवाद, राक्षसरु, पिशाचिगळु, रौद्र भूतगणगळिंद, राक्षसियरिंद, मत्तु अनेक मृगपक्षिगळिंद तुंबिद्द श्वेत पर्वतवन्नु नोडिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -281,6 +322,11 @@ Markandeya continued, 'Then assuming the disguise of a winged creature, she went
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि आ सतियु बेगने सुदुर्गमवाद शैलशिखरद मेलिरुव कांचन सरोवरदल्लि आ वीर्यवन्नु हाकिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (नदीप्रस्रवणोपेतं नानातरुसमाचितम् ।)  
@@ -314,6 +360,13 @@ Markandeya continued, 'Then assuming the disguise of a winged creature, she went
 <details><summary>Ganguli</summary>
 
 That excellent lady quickly ascending a peak of those mountains, threw that semen into a golden lake. And then assuming successively the forms of the wives of the high-souled seven Rishis, she continued to dally with Agni. But on account of the great ascetic merit of Arundhati and her devotion to her husband (Vasishtha), she was unable to assume her form. And, O chief of Kuru's race, the lady Swaha on the first lunar day threw six times into that lake the semen of Agni. And thrown there, it produced a male child endowed with great power.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ क्रमवागि महात्म सप्तर्षिगळ पत्नियर रूपगळन्नु धरिसिकॊंडु आ देवियु पावकनन्नु कामिसिदळु.
+
+आदरॆ अरुंधतिय तपस्सिन मत्तु पतिसेवॆय प्रभावदिंद अवळ दिव्यरूपवन्नु धरिसलु अवळिगॆ शक्यवागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -356,6 +409,15 @@ That excellent lady quickly ascending a peak of those mountains, threw that seme
 And from the fact of its being regarded by the Rishis as cast off, the child born therefrom came to be called by the name of Skanda. And the child had six faces, twelve ears, as many eyes, hands, and feet, one neck, and one stomach.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरूत्तम! प्रतिपदिय दिनदंदु कामिनी स्वाहळु आ कुंडदल्लि अग्निय रेतस्सन्नु आरुबारु हाकिदळु.
+
+अल्लि ऎसॆयल्पट्ट तेजस्सिनिंद मगनॊब्बनु जनिसिदनु. ऋषिगळु पूजिसदे बिट्टिदुदरिंद अवनिगॆ स्कंद ऎंब हॆसरिनिंद करॆदरु.
+
+आ कुमारनिगॆ आरु शिरगळिद्दवु, ऎरडु पट्टु किविगळिद्दवु, हन्नॆरडु कण्णुगळु, कैगळु मत्तु कालुगळिद्दवु. ऒंदे कुत्तिगॆयित्तु मत्तु ऒंदे देहवित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् कुण्डे प्रतिपदि कामिन्या स्वाहया तदा।  
@@ -381,6 +443,11 @@ And from the fact of its being regarded by the Rishis as cast off, the child bor
 <details><summary>Ganguli</summary>
 
 And it first assumed a form on the second lunar day, and it grew to the size of a little child on the third.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बिदिगॆयंदु अवनु आविर्भविसिदनु, तदिगॆयंदु शिशुवादनु, मत्तु आ गुहन अंगप्रत्यांगगळु चतुर्थियंदु बॆळॆदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -409,6 +476,11 @@ And it first assumed a form on the second lunar day, and it grew to the size of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मिंचिनिंद कूडिद कॆंपु मोडगळिंद सुत्तुवरॆयल्पट्ट अवनु कॆंपुमोडगळ मध्यदिंद उदयिसुत्तिरुव सूर्यनंतॆ कंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -443,6 +515,11 @@ And it first assumed a form on the second lunar day, and it grew to the size of 
 And the limbs of Guha were developed on the fourth day. And being surrounded by masses of red clouds flashing forth lightning, it shone like the Sun rising in the midst of a mass of red clouds.
 
 And seizing the terrific and immense bow which was used by the destroyer of the Asura Tripura for the destruction of the enemies of the gods, that mighty being uttered such a terrible roar that the three worlds with their mobile and immobile divisions became struck with awe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुरारि त्रिपुरनन्नु संहरिसिद मैनविरेळिसुव महा धनुस्सन्नु हिडिदु मेलॆद्दनु. आ श्रेष्ठ धनुस्सन्नु हिडिदु सचराचरगळ मूरु लोकगळन्नू तल्लणिसुवंतॆ जोरागि निनादिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -485,6 +562,13 @@ And seizing the terrific and immense bow which was used by the destroyer of the 
 And hearing that sound which seemed like the rumbling of a mass of big clouds, the great Nagas, Chitra and Airavata, were shaken with fear. And seeing them unsteady that lad shining with sun-like refulgence held them with both his hands. And with a dart in (another) hand, and with a stout, red-crested, big cock fast secured in another, that long-armed son of Agni began to sport about making a terrible noise. And holding an excellent conch-shell with two of his hands, that mighty being began to blow it to the great terror of even the most powerful creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन आ महामेघनिस्वनद निनादवन्नु केळि विचित्रवाद आ महानागगळॆरडू ऐरावतवू भयदिंद नडुगिदवु.
+
+अवुगळु नडुगुत्तिद्दुदन्नु नोडि आ बालार्कसमद्युतियु अवुगळॆरडन्नू तन्न कैगळिंद हिडिदनु. इतर कैयल्लि शक्तियन्नू, इन्नॊंदरल्लि महाकायद कॆंपुबण्णद कुक्कुटवन्नू हिडिदु आ अग्निय मग ताम्रचूड महा भुज, बलिगळल्लि श्रेष्ठ महाबलनु जोरागि कूगि आडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्मोहयन्निवेमान्‌ स त्रील्ँलोकान् सचराचरान्।  
@@ -523,6 +607,11 @@ And hearing that sound which seemed like the rumbling of a mass of big clouds, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎरडू भुजगळल्लि उत्तम शंखवन्नु हिडिदु आ बलियु जोरागि ऊदि भूतगळन्नु नडुगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वाभ्यां भुजाभ्यां बलवान् गृहीत्वा शङ्खमुत्तमम्।  
@@ -552,6 +641,11 @@ And hearing that sound which seemed like the rumbling of a mass of big clouds, t
 <details><summary>Ganguli</summary>
 
 And striking the air with two of his hands, and playing about on the hill-top, the mighty Mahasena of unrivalled prowess, looked as if he were on the point of devouring the three worlds, and shone like the bright Sun-god at the moment of his ascension in the heavens.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎरडू भुजगळन्नू भूमि मत्तु आकाशगळिगॆ बहळष्टु बारि हॊडॆदु आडुत्तिद्द आ महासेननु तन्न बायिगळिंद लोकगळन्नु नुंगिबिडुवंतॆ, मत्तु आ पर्वताग्रदल्लि अप्रमेय सूर्यनु उदयिसुत्तिद्दंतॆ तोरुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -584,6 +678,13 @@ And striking the air with two of his hands, and playing about on the hill-top, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ पर्वताग्रदलिद्द आ अद्भुत विक्रमि, अमेयात्मनु तन्न अनेक मुखगळिंद नानाविधद दिक्कुगळन्नु नोडि विविध भावगळल्लि पुनः जोरागि निनादिसिदनु.
+
+अवन आ निनादवन्नु केळि बहळ जनरु उरुळि बिद्दरु मत्तु भीति मत्तु उद्विग्नमनस्करागि अवनन्ने शरणु हॊक्करु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्वताग्रेऽप्रमेयात्मा रश्मिमानुदये यथा ।  
@@ -613,6 +714,11 @@ And striking the air with two of his hands, and playing about on the hill-top, t
 And that being of wonderful prowess and matchless strength, seated on the top of that hill, looked on with his numerous faces directed towards the different cardinal points, and observing various things, he repeated his loud roars.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ देवन शरणुहोद नाना वर्णद जनरन्नु सुमहाबलशालिगळाद पारिषद ब्राह्मणरॆंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये तु तं संश्रिता देवं नानावर्णास्तदा जनाः।  
@@ -632,6 +738,11 @@ And that being of wonderful prowess and matchless strength, seated on the top of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ महाबाहुवु मेलॆद्दु जनरन्नु संतविसि, धनुवन्नु ऎळॆदु बाणगळन्नु श्वेतमहागिरिय मेलिंद प्रयोगिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -660,6 +771,11 @@ And on hearing those roars various creatures were prostrate with fear. And frigh
 And all those persons of various orders who then sought the protection of that god are known as his powerful Brahmana followers. And rising from his seat, that mighty god allayed the fears of all those people, and then drawing his bow, he discharged his arrows in the direction of the White Mountain. And with those arrows the hill Krauncha, the son of Himavat, was rent asunder.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ शरगळिंद अवनु हिमवतन मग क्रौंच शैलवन्नु तुंडरिसिदनु. इदरिंदागि हंस मत्तु हद्दुगळु मेरु पर्वतक्कॆ होगुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बिभेद स शरैः शैलं क्रौञ्चं हिमवतः सुतम्।  
@@ -679,6 +795,11 @@ And all those persons of various orders who then sought the protection of that g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चॆन्नागि पॆट्टुतिंद आ शैलनु आर्तस्वरदल्लि रोदिसुत्ता अल्लिये बिद्दनु. अवनु बिद्दिदन्नु नोडि अन्य पर्वतगळु कूड भयदिंद कूगिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -705,6 +826,11 @@ And all those persons of various orders who then sought the protection of that g
 And that is the reason why swans and vultures now migrate to the Sumeru mountains. The Krauncha hill, sorely wounded, fell down uttering fearful groans. And seeing him fallen, the other hills too began to scream. And that mighty being of unrivalled prowess, hearing the groans of the afflicted, was not at all moved, but himself uplifting his mace, yelled forth his war-whoop.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर भयद कूगुगळन्नु केळियू कूड आ बलिगळल्लि श्रेष्ठनु अवरमेलॆ करगलिल्ल. आ अमेयात्मनु शक्तियन्नु मेलॆत्ति कूगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तं नादं भृशार्तानां श्रुत्वापि बलिनां वरः।  
@@ -724,6 +850,11 @@ And that is the reason why swans and vultures now migrate to the Sumeru mountain
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ महात्मनु विपुल घोर शक्तियन्नु ऎसॆदु तक्षणवे श्वेतगिरिय शिखरवन्नु कत्तरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -748,6 +879,11 @@ And that is the reason why swans and vultures now migrate to the Sumeru mountain
 <details><summary>Ganguli</summary>
 
 And that high-souled being then hurled his mace of great lustre and quickly rent in twain one of the peaks of the White Mountain. And the White Mountain being thus pierced by him was greatly afraid of him and dissociating himself from the earth fled with the other mountains. And the earth was greatly afflicted and bereft of her ornaments on all sides.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिंद पॆट्टुतिंदु दीननाद श्वेतगिरियु इतर पर्वतगळॊंदिगॆ, आ महात्मनिगॆ हॆदरि, भूमियिंद बेर्पट्टु, मेलॆ हारिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -781,6 +917,11 @@ And that high-souled being then hurled his mace of great lustre and quickly rent
 And in this distress, she went over to Skanda and once more shone with all her might. And the mountains too bowed down to Skanda and came back and stuck into the earth. And all creatures then celebrated the worship of Skanda on the fifth day of the lunar month.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग तन्न सुत्तलिद्द आभरणगळन्नु कळॆदुकॊंडु व्यथितळाद भूमियु आर्तळागि स्कंदनन्नु मॊरॆहॊक्कु पुनः बलवतियादळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रव्यथिता भूमिर्व्यशीर्यत समन्ततः।  
@@ -801,6 +942,11 @@ And in this distress, she went over to Skanda and once more shone with all her m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पर्वतगळु कूड अवनन्नु नमस्करिसि पृथ्विगॆ अंटिकॊंडवु. शुक्लपक्षद पंचमियंदु लोकवु स्कंदनन्नु भजिसितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्वताश्च नमस्कृत्य तमेव पृथिवीं गताः।  
@@ -810,6 +956,11 @@ And in this distress, she went over to Skanda and once more shone with all her m
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तत्पश्चात् पर्वतोंने भी उन्हींके चरणोंमें मस्तक झुकाया और वे फिर पृथ्वीपर आ गये। तभीसे लोग प्रत्येक मासके शुक्लपक्षकी पञ्चमीको स्कन्ददेवका पूजन करने लगे॥३९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि मार्कंडेयसमस्या पर्वदल्लि अंगीरसोपाख्यानदल्लि स्कंदोत्पत्तियल्लि इन्नूराहदिनाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

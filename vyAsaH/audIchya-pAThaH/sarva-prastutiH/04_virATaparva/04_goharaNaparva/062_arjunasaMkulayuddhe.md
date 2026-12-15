@@ -14,6 +14,11 @@ title_full = "062 अर्जुनका सब योद्धाओं औ�
 
 अर्जुनका सब योद्धाओं और महारथियोंके साथ युद्ध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कौरव महारथरॆल्ल ऒट्टागि सेरि अर्जुननन्नु आक्रमिसलु, अवनु कुरुसेनॆयन्नु ध्वंसमाडिदुदर वर्णनॆ (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "062 अर्जुनका सब योद्धाओं औ�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Then, O thou of the Bharata race, all the great car-warriors of the Kurus, united together, began to assail Arjuna to the best of their might from all sides. But that hero of immeasurable soul completely covered all those mighty car-warriors with clouds of arrows, even as the mist covereth the mountains.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! अनंतर कौरव महारथरॆल्ल ऒट्टागि सेरि अर्जुनन मेलॆ बलवागि आक्रमण माडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मंजु पर्वतगळन्नु कवियुवंतॆ आ अमेयात्मनु आ महारथरन्नॆल्ला बाणगळ जालदिंद मुच्चिबिट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -95,6 +110,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And the roars of huge elephants and conchs, mingling together, produced a loud up roar.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महागजगळ घींकारदिंदलू, कुदुरॆगळ हेषारवदिंदलू, भेरि-शंखगळ निनाददिंदलू तुमुल शब्धवुंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नदद्भिश्च महानागैर्ह्रेषमाणैश्च वाजिभिः ।  
@@ -118,6 +138,11 @@ And the roars of huge elephants and conchs, mingling together, produced a loud u
 <details><summary>Ganguli</summary>
 
 And penetrating through the bodies of elephants and horses as also through steel coats of mail, the arrows shot by Partha fell by thousands. And shooting shafts with the utmost celerity, the son of Pandu seemed in that contest to resemble the blazing sun of an autumnal midday. And afflicted with fear, the car-warriors began to leap down from their cars and the horse-soldiers from horse-back, while the foot-soldiers began to fly in all directions. And loud was the clatter made by Arjuna's shafts as they cleft the coats of mail belonging to mighty warriors, made of steel, silver, and copper. And the field was soon covered with the corpses of warriors mounted on elephants and horses, all mangled by the shafts of Partha of great impetuosity like unto sighing snakes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थन साविरारु बाण समूहगळु मनुष्यर मत्तु कुदुरॆगळ शरीरगळन्नू, लोहकवचगळन्नू भेदिसि हॊरबीळुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -146,6 +171,11 @@ And penetrating through the bodies of elephants and horses as also through steel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+त्वरॆयिंद बाणगळन्नु बिडुत्तिद्द आ अर्जुननु शरत्कालद नडुहगलिनल्लि ज्वलिसुव सूर्यनंतॆ समरदल्लि शोभिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वरमाणः शरानस्यन् पाण्डवः प्रबभौ रणे।  
@@ -172,6 +202,11 @@ And penetrating through the bodies of elephants and horses as also through steel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग हॆदरिद रथिकरु रथगळिंदलू, अश्वसैनिकरु कुदुरॆगळिंदलू धुमुकुत्तिद्दरु मत्तु कालाळुगळु नॆलक्कॆ बीळुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपप्लवन्ति वित्रस्ता रथेभ्यो रथिनस्तथा।  
@@ -196,6 +231,11 @@ And penetrating through the bodies of elephants and horses as also through steel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बाणगळु तागिद महावीरर ताम्र, बॆळ्ळि, मत्तु उक्कुगळ कवचगळिंद महा शब्धवुंटायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -228,6 +268,13 @@ And penetrating through the bodies of elephants and horses as also through steel
 <details><summary>Ganguli</summary>
 
 And then it seemed as if Dhananjaya, bow in hand, was dancing on the field of battle. And sorely affrighted at the twang of the Gandiva resembling the noise of the thunder, many were the combatants that fled from that terrible conflict.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मडिदवर देहगळिंदलू, हरित बाणगळिंद प्राणनीगिद गजारोही, अश्वारोहिगळिंदलू आ रणरंगवॆल्ल मुसुकिहोयितु.
+
+रथदिंदुरुळि बिद्द मानवरिंद भूमियु तुंबिहोयितु. धनंजयनु कैयल्लि बिल्लन्नु हिडिदु युद्धदल्लि कुणियुत्तिरुवंतॆ तोरुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -274,6 +321,13 @@ And then it seemed as if Dhananjaya, bow in hand, was dancing on the field of ba
 And the field of battle was bestrewn with severed heads decked with turbans, ear-rings and necklaces of gold, and the earth looked beautiful by being scattered all over with human trunks mangled by shafts, and arms having bows in their grasp and hands decked with ornaments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सिडिलिन शब्धदंतिद्द गांडीवद निर्घोषवन्नु केळि ऎल्ल जीविगळू आ महायुद्धक्कॆ हॆदरि ओडिहोदवु.
+
+कुंडल-किरीटगळन्नू, चिन्नद हारगळन्नू धरिसिद रुंडगळु रणरंगदल्लि बिद्दिरुवुदु कंडुबरुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा गाण्डीवनिर्घोषं विस्फूर्जितमिवाशनेः ।  
@@ -309,6 +363,11 @@ And the field of battle was bestrewn with severed heads decked with turbans, ear
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बाणगळिंद गासिगॊंड देहगळिंदलू, बिल्लुगळु चुच्चल्पट्ट तोळुगळिंदलू, आभरणगळ सहित कैगळिंदलू भूमियु मुच्चिहोगि शोभिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशिखोन्मथितैर्गात्रैर्बाहुभिश्च सकार्मुकैः ।  
@@ -332,6 +391,11 @@ And the field of battle was bestrewn with severed heads decked with turbans, ear
 <details><summary>Ganguli</summary>
 
 And, O bull of the Bharata race, in consequence of heads cut off by whetted shafts ceaselessly falling on the ground, it seemed as if a shower of stones fell from the sky.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आकाशदिंद कल्लुगळ मळॆसुरिदंतॆ हरित बाणगळिंद रुंडगळु सततवागि बीळुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -360,6 +424,11 @@ And, O bull of the Bharata race, in consequence of heads cut off by whetted shaf
 And that Partha of formidable prowess, displaying his fierceness, now ranged the field of battle, pouring the terrible fire of his wrath upon the sons of Dhritarashtra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हदिमूरु वर्ष तडॆदुकॊंडिद्द रुद्रपराक्रमि पांडव पार्थनु तन्न रौद्रवन्नु हागॆ प्रदर्शिसुत्ता, संचरिसुत्ता, आ भयंकर कोपाग्नियन्नु धार्तराष्ट्रर मेलॆ सुरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दर्शयित्वा तथाऽऽत्मानं रौद्रं रुद्रपराक्रमः।  
@@ -386,6 +455,11 @@ And that Partha of formidable prowess, displaying his fierceness, now ranged the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिंद सुट्टु होगुत्तिद्द सैन्यवन्नू मत्तु अवन पराक्रमवन्नु नोडि ऎल्ल योधरू धार्तराष्ट्रन कण्णॆदुरिगे मूकरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् दहतः सैन्यं दृष्ट्वा चैव पराक्रमम्।  
@@ -411,6 +485,11 @@ And that Partha of formidable prowess, displaying his fierceness, now ranged the
 And beholding the fierce prowess of Arjuna who thus scorched the hostile host, the Kuru warriors, in the very presence of Duryodhana, became dispirited and ceased to fight. And, O Bharata, having struck terror into that host and routed those mighty car-warriors, that fore-most of victors, ranged on the field.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! जयशालिगळल्लि श्रेष्ठ अर्जुननु आ सैन्यवन्नु हॆदरिसुत्ता, महारथिगळन्नु ओडिसुत्ता सुत्ताडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वित्रासयित्वा तत् सैन्यं द्रावयित्वा महारथान्।  
@@ -434,6 +513,11 @@ And beholding the fierce prowess of Arjuna who thus scorched the hostile host, t
 <details><summary>Ganguli</summary>
 
 And the son of Pandu then created on the field of battle a dreadful river of blood, with waving billows, like unto the river of death that is created by Time at the end of the Yuga, having the dishevelled hair of the dead and the dying for its floating moss and straw, with bows and arrows for its boats, fierce in the extreme and having flesh and animal juices for its mire. And coats of mail and turbans floated thick on its surface. And elephants constituted its alligators and the cars its rafts. And marrow and fat and blood constituted its currents. And it was calculated to strike terror into the hearts of the spectators. And dreadful to behold, and fearful in the extreme, and resounding with the yells of ferocious beasts, keen edged weapons constituted its crocodiles.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रक्तप्रवाहद अलॆगळन्नुळ्ळ, मूळॆगळ पाचियिंद तुंबिद, प्रळयकालदल्लि यमनु निर्मिसिदंतिद्द घोर नदियन्नु हरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -537,6 +621,11 @@ And the mighty car warrior constituted its large island, and it resounded with t
 And the river of blood that Partha created was incapable of being crossed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बिल्लु बाणगळ दोणिगळन्नुळ्ळ, रक्त मांसगळ कॆसरन्नुळ्ळ, महारथर महाद्वीपगळन्नुळ्ळ, शंखदुंदुभिगळ शब्धगळ, घोरवागि उक्कुत्तिद्द नॆत्तर नदियन्नु पार्थनु निर्मिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरसंघमहावर्तां नागनक्रां दुरत्ययाम् ।  
@@ -563,6 +652,11 @@ And the river of blood that Partha created was incapable of being crossed.
 Indeed, so swift-handed was Arjuna that the spectators could not perceive any interval between his taking up an arrow, and fixing it on the bow-string, and letting it off by a stretch of the Gandiva.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु बाणगळन्नु तॆगॆयुवुदक्कू, हूडुवुदक्कू, गांडीववन्नॆळॆदु बिडुवुदक्कू नडुवॆ यावुदे अंतरवु काणुत्तिरलिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आददानस्य हि शरान् संधाय च विमुञ्चतः।  
@@ -572,6 +666,11 @@ Indeed, so swift-handed was Arjuna that the spectators could not perceive any in
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अर्जुन कब बाण हाथमें लेते, गाण्डीव धनुषपर रखते, उसकी प्रत्यंचा खींचते और बाण छोड़ते हैं, यह कोई भी मनुष्य नहीं देख पाता था॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि उत्तरगोग्रहदल्लि अर्जुनसंकुलयुद्धदल्लि ऐवत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

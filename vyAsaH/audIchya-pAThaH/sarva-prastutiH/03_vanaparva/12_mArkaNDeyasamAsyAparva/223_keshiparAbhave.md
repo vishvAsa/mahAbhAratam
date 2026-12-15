@@ -14,6 +14,11 @@ title_full = "223 इन्द्रके द्वारा केशीके
 
 इन्द्रके द्वारा केशीके हाथसे देवसेनाका उद्धार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+देवसेनॆय नायकनन्नु इंद्रनु हुडुकुवुदु; देवसेना ऎंब कन्यॆयन्नु काडिसुत्तिद्द दैत्य केशियन्नु इंद्रनु ओडिसिदुदु (1-14). देवसेनॆयु इंद्रनिगॆ तन्न पतियागिरबेकादवन गुणलक्षणगळन्नु हेळुवुदु (15-24). सोम मत्तु अग्निगळिंद हुट्टुववनु देवसेनॆय पतियागुत्तानॆंदु योचिसि इंद्रनु ब्रह्मनल्लि केळलु अवनू कूड नीनु योचिसिदंतॆये आगुत्तदॆ ऎन्नुवुदु (25-26). वसिष्ठादि ऋषिगळु नडॆसिद अध्वरदल्लि हविस्सन्नु कॊंडॊय्युत्तिद्द अग्नियु हासिगॆय मेलॆ मलगिद्द ऋषिपत्नियरन्नु नोडि कामवशनादुदु (27-44). कामसंतप्तहृदयनाद अग्नियु देहत्याग माडलु वनक्कॆ बंदाग अवनॊडनॆ मॊदले अनुरक्तळागिद्द दक्षसुतॆ स्वाहाळु सप्तर्षिगळ पत्नियर रूपवन्नु ताळि अग्नियन्नु कामिसुत्तेनॆंदु योचिसुवुदु (45-52).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -91,6 +96,13 @@ _युधिष्ठिर बोले—_ मुने! कुमार (स
 Listen now to the story of the birth of the intelligent Kartikeya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “अनघ! अग्निगळ विविध वंशगळन्नु निनगॆ विवरिसिद्देनॆ. कौरव्य! धीमंत कार्तिकेयन जन्मद कुरितु केळु. [^bmr_03_213_213_1]
+
+[^bmr_03_213_213_1]: स्कंदन जननद कुरिताद हलवारु कथॆगळिवॆ. महाभारतदल्लिये मुंदॆ शल्यपर्वदल्लि बरुव स्कंदन कथॆगू इल्लिय कथॆगू व्यत्यासगळिवॆ. महाभारतदल्लिये इरुव ई ऎरडु कथॆगळु स्कांद पुराणद माहेश्वर खंडद ऎरडनॆय कुमारिका खंडदल्लि 29नॆय अध्यायदल्लि कॊट्टिरुव स्कंदोत्पत्तिय कथॆगिंथ भिन्नवागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्नीनां विविधा वंशाः कीर्तितास्ते मयानघ।  
@@ -119,6 +131,11 @@ _मार्कण्डेयजीने कहा—_ निष्पाप 
 <details><summary>Ganguli</summary>
 
 I shall tell thee of that wonderful and famous and highly energetic son of the Adbhuta fire begotten of the wives of the Brahmarshis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सप्त ऋषिगळ पत्नियरल्लि अद्भुतनिगॆ जनिसिद अमितौजस, ब्रह्मण्य, कीर्तिवर्धक, अद्भुत पुत्रन कुरितु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -156,6 +173,11 @@ I shall tell thee of that wonderful and famous and highly energetic son of the A
 In ancient times the gods and Asuras were very active in destroying one another. And the terrible Asuras always succeeded in defeating the gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ देवतॆगळु मत्तु असुररु परस्पररन्नु कॊल्लुवुदरल्लि निरतरागिद्दरु. मत्तु घोररूपी दानवरु यावागलू देवतॆगळन्नु जयिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवासुराः पुरा यत्ता विनिघ्नन्तः परस्परम्।  
@@ -179,6 +201,11 @@ In ancient times the gods and Asuras were very active in destroying one another.
 <details><summary>Ganguli</summary>
 
 And Purandara (Indra) beholding the great slaughter of his armies by them and anxious to find out a leader for the celestial host, thought within himself, 'I must find out a mighty person who observing the ranks of the celestial army shattered by the Danavas will be able to reorganize it with vigour.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बहुशस्त्रगळिंद वधिसल्पडुत्तिद्द तन्न सेनॆयन्नु नोडि पुरंदरनु तन्न सेनॆय नायकनिगागि बहळष्टु चिंतिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -212,6 +239,11 @@ And Purandara (Indra) beholding the great slaughter of his armies by them and an
 He then repaired to the Manasa mountains and was there deeply absorbed in thought of nature, when he heard the heart-rending cries of a woman to the effect, 'May some one come quick and rescue me, and either indicate a husband for me, or be my husband himself.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“दानवरिंद भग्नवागुत्तिरुव देवसेनॆयन्नु नोडि वीरतनदिंद अदन्नु पालिसुव महाबलि पुरुषनन्नु नानु हुडुकबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवसेनां दानवैर्हि भरनां दृष्ट्वा महाबलः।  
@@ -237,6 +269,11 @@ He then repaired to the Manasa mountains and was there deeply absorbed in though
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवनु मानस पर्वतक्कॆ होगि तुंबा आळवाद ध्यानदल्लिरलु अल्लि घोरवू आर्तवू आद स्वरदल्लि स्त्रीयोर्वळ कूगन्नु केळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -268,6 +305,11 @@ He then repaired to the Manasa mountains and was there deeply absorbed in though
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“यारादरू बेग बंदु नन्नन्नु रक्षिसि. अवनु नन्न पतियागलि अथवा ननगॆ ओर्व पतियन्नु हुडुकिकॊडलि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिधावतु मां कश्चित् पुरुषस्त्रातु चैव ह।  
@@ -291,6 +333,11 @@ He then repaired to the Manasa mountains and was there deeply absorbed in though
 <details><summary>Ganguli</summary>
 
 Purandara said to her, 'Do not be afraid, lady!' And having said these words, he saw Kesin (an Asura) adorned with a crown and mace in hand standing even like a hill of metals at a distance and holding that lady by the hand. Vasava addressed then that Asura saying, 'Why art thou bent on behaving insolently to this lady? Know that I am the god who wields the thunderbolt. Refrain thou from doing any violence to this lady.' To him Kesin replied, 'Do thou, O Sakra, leave her alone.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“हॆदरबेड! निनगेनू भयविल्ल!” ऎंदु अवळिगॆ पुरंदरनु हेळिदनु. हीगॆ हेळुत्तिद्दंतॆये मुंदॆ निंतिरुव केशिनियन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -318,6 +365,11 @@ Purandara said to her, 'Do not be afraid, lady!' And having said these words, he
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+किरीटवन्नु धरिसि, गदॆयन्नु हिडिदु, कैयल्लि आ कन्यॆयन्नु हिडिदु, खनिजगळ पर्वतदंतॆ निंतिद्द अवनिगॆ वासवनु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किरीटिनं गदापाणिं धातुमन्तमिवाचलम् ।  
@@ -341,6 +393,11 @@ Purandara said to her, 'Do not be afraid, lady!' And having said these words, he
 <details><summary>Ganguli</summary>
 
 I desire to possess her.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ई कन्यॆयमेलॆ अनार्यकर्मवन्नु ऎसॆगलु एकॆ तॊडगिद्दीयॆ. नन्नन्नु वज्रियॆंदु तिळि. इवळिगॆ एनू अपायमाडदंतॆ निन्नन्नु तडॆयुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -373,6 +430,11 @@ I desire to possess her.
 Thinkest thou, O slayer of Paka, that thou shalt be able to return home with thy life?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशियु हेळिदनु: “शक्र! इवळन्नु नीनु बिट्टुबिडु. इवळन्नु नानु बयसिद्देनॆ. पाकशासन! जीवंतवागि नीनु निन्न पुरक्कॆ होगबल्लॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विसृजस्व त्वमेवैनां शक्रैषा प्रार्थिता मया।  
@@ -398,6 +460,11 @@ _केशी बोला—_ इन्द्र! तू ही इसे छ�
 With these words Kesin hurled his mace for slaying Indra. Vasava cut it up in its course with his thunderbolt. Then Kesin, furious with rage, hurled a huge mass of rock at him. Beholding that, he of a hundred sacrifices rent it asunder with his thunderbolt, and it fell down upon the ground. And Kesin himself was wounded by that falling mass of rock. Thus sorely afflicted, he fled leaving the lady behind. And when the Asura was gone, Indra said to that lady, 'Who and whose wife art thou, O lady with a beautiful face, and what has brought thee here?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “हीगॆ हेळि केशियु इंद्रनन्नु वधिसलु गदॆयन्नु ऎसॆदनु. मेलॆ बीळुत्तिरुव अदन्नु मध्यदल्लिये वासवनु वज्रदिंद तुंडरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा गदां केशी चिक्षेपेन्द्रवधाय वै।  
@@ -419,6 +486,11 @@ With these words Kesin hurled his mace for slaying Indra. Vasava cut it up in it
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग कृद्धनाद केशियु कल्लुगळ शिखरवन्नु अवन मेलॆ ऎसॆदनु. बीळुत्तिद्द आ शैलशृंगवन्नु नोडि शतक्रतुवु वज्रदिंद तुंडरिसलु अदु भूमिय मेलॆ बिद्दितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -442,6 +514,13 @@ With these words Kesin hurled his mace for slaying Indra. Vasava cut it up in it
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बीळुत्तिरुव आ शृंगदिंद पॆट्टुतिंदु तुंबा पीडितनाद केशियु आ महाभागॆ कन्यॆयन्नु अल्लिये बिट्टु ओडिहोदनु.
+
+आ असुरनु हॊरटुहोगलु वासवनु कन्यॆयन्नु केळिदनु: “शुभानने! नीनु यारु मत्तु यारवळु? मत्तु इल्लि नीनु एनु माडुत्तिरुवॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -14,6 +14,11 @@ title_full = "171 दानवोंके मायामय युद्धक
 
 दानवोंके मायामय युद्धका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+निवातकवचर मायायुद्धवु मुंदुवरॆदुदु (1-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "171 दानवोंके मायामय युद्धक
 <details><summary>Ganguli</summary>
 
 "Arjuna said, 'Then with rocks of the proportions of trees, there commenced a mighty shower of crags; and this exercised me exceedingly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “आग ऎल्लकडॆगळिंदलू कल्लुबंडॆगळ सुरिमळॆयु कंडुबंदितु. पर्वतगळष्टु दॊड्डदागि घोरवागिद्द अवु नन्नन्नु ऒत्तिहिडिदु पीडिसिदवु. आदरॆ नानु इंद्रास्त्रदिंद प्रचोदितगॊंड वज्रसंकाश वेग शरगळिंद प्रतियॊंदन्नू नूरारु चूरुगळन्नागि पुडिमाडिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -89,6 +99,11 @@ And in that high encounter, I crushed (those crags) by swift-speeding showers of
 And when the rocks had been reduced to powder, there was generated fire; and the rocky dust fell like unto masses of flames. And when the showers of crags had been repelled, there happened near me a mightier shower of water, having currents of the proportions of an axle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुरियुत्तिरुव कल्लुबंडॆगळु चूरादाग अल्लि बॆंकियु हुट्टितु, मत्तु कल्लुचूरुगळु आ अग्नियल्लि किडिगळंतॆ बिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चूर्ण्यमानेऽश्मवर्षे तु पावकः समजायत।  
@@ -113,6 +128,11 @@ And when the rocks had been reduced to powder, there was generated fire; and the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ शिलावर्षवु तण्णगागलु, ऒनकॆय गात्रद धारॆगळ  महत्तर जलवर्षवु नन्न मेलॆ सुरियलारंभिसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -141,6 +161,11 @@ And when the rocks had been reduced to powder, there was generated fire; and the
 And falling from the welkin, those thousands of powerful torrents covered the entire firmament and the directions and the cardinal points. And on account of the pouring of the shower, and of the blowing of the wind, and of roaring of the Daityas, nothing could be perceived.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नभदिंद सहस्रारु धारॆगळु अति बलदिंद सुरिदु दिक्कु उपदिक्कुगळॊंदिगॆ व्योमवन्नु ऎल्ल कडॆगळिंदलू आवरिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नभसः प्रच्युता धारास्तिग्मवीर्याः सहस्रशः।  
@@ -160,6 +185,11 @@ And falling from the welkin, those thousands of powerful torrents covered the en
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुरियुत्तिरुव धारॆगळु, भुसुगुट्टुत्तिरुव गाळि, मत्तु दैत्यर गर्जनॆयिंद एनू तिळियदायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +214,11 @@ And falling from the welkin, those thousands of powerful torrents covered the en
 <details><summary>Ganguli</summary>
 
 And touching heaven and the entire earth, and incessantly falling on the ground, the showers bewildered me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दिवि मत्तु भूमिय नडुवॆ नीरिन धारॆ मात्रवित्तु. निरंतरवागि भूमियमेलॆ सुरियुत्तिरुव धारॆयु नन्नन्नु मूर्छॆगॊळिसिदवु. आग नानु इंद्रनु उपदेशिसिद विशेषवाद दिव्यास्त्रवन्नु प्रयोगिसिदॆनु. बिट्ट घोरवागि उरियुत्तिरुव अदु नीरन्नु ऒणगिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -236,6 +271,11 @@ Thereupon, I discharged that celestial weapon which I had learnt from Indra--eve
 And, O Bharata, when the rocky shower had been destroyed, and the watery shower had been dried up, the Danavas began to spread illusions of fire and wind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मानद! शिलावर्षवन्नु मुगिसि नानु जलावर्षवन्नू ऒणगिसलु दानवरु मायॆयिंद अग्नि मत्तु वायुवन्नु बिडुगडॆमाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतेऽश्मवर्षे च मया जलवर्षे च शोषिते।  
@@ -259,6 +299,11 @@ And, O Bharata, when the rocky shower had been destroyed, and the watery shower 
 <details><summary>Ganguli</summary>
 
 Then by aqueous appliances I extinguished the flames; and by a mighty rock-issuing arm, resisted the fury of the winds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग नानु ऎल्ल बॆंकियन्नू सलिलास्त्रगळिंद आरिसिदॆनु मत्तु महा शैलास्त्रदिंद वायुविन वेगवन्नु तडॆदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -286,6 +331,11 @@ Then by aqueous appliances I extinguished the flames; and by a mighty rock-issui
 And when these had been repelled, the Danavas, irrepressible in battle, O foremost of the Bharata, simultaneously created various illusions. And there happened a tremendous horrifying shower of rocks and dreadful weapons of fire and wind. And that illusory downpour afflicted me in fight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आ मायॆयन्नू ऎदुरिसलु, युद्धदुर्मदराद दानवरु ऒंदे समनॆ विविध मायॆगळन्नु प्रयोगिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां प्रतिहतायां ते दानवा युद्धदुर्मदाः।  
@@ -305,6 +355,11 @@ And when these had been repelled, the Danavas, irrepressible in battle, O foremo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अतिदॊड्डदाद, मैनविरेळिसुव, अस्त्रगळ घोररूपद अग्नि, वायु मत्तु शिलॆगळ मळॆयु हुट्टिकॊंडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -329,6 +384,11 @@ And when these had been repelled, the Danavas, irrepressible in battle, O foremo
 <details><summary>Ganguli</summary>
 
 And then on all sides there appeared a dense and thick darkness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि आ मयामयि मळॆयु नन्नन्नु पीडिसलु, ऎल्लॆडॆयू घोरवाद कत्तलॆयुंटायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -356,6 +416,11 @@ And then on all sides there appeared a dense and thick darkness.
 And when the world had been enveloped in deep and dense darkness, the steeds turned away, Matali fell off, and from his hand the golden lash fell to the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोकवु घोरवाद दट्टवाद कत्तलॆयिंद आवृतगॊळ्ळलु कुदुरॆगळु हिंदॆसरिदवु मत्तु मातलियु मुक्करिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमसा संवृते लोके घोरेण परुषेण च।  
@@ -379,6 +444,11 @@ And when the world had been enveloped in deep and dense darkness, the steeds tur
 <details><summary>Ganguli</summary>
 
 And, O foremost of the Bharatas, being frightened, he again and again cried, 'Where art thou?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अवन कैयिंद बंगारद बारिकोलु नॆलद मेलॆ बीळलु भीतनागि ऎल्लिद्दीयॆ? ऎल्लिद्दीयॆ? ऎंदु नन्नन्नु केळतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -412,6 +482,11 @@ And, O foremost of the Bharatas, being frightened, he again and again cried, 'Wh
 And when he had been stupefied, a terrible fear possessed me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अवनु तन्न बुद्धियन्नु कळॆदुकॊंडाग तीव्रवाद भीतियु नन्नन्नु हिडियितु. विगतज्ञाननाद अवनु नडुगुत्ता हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मां च भीराविशत् तीव्रा तस्मिन् विगतचेतसि।  
@@ -435,6 +510,11 @@ And when he had been stupefied, a terrible fear possessed me.
 <details><summary>Ganguli</summary>
 
 And then in a hurry, he spake unto me, saying, 'O Partha, for the sake of nectar, there had taken place a mighty conflict between the gods and the demons. I had seen that (encounter), O sinless one.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“अनघ! पार्थ! हिंदॆ अमृतक्कागि सुरासुररल्लि नडॆद महा संग्रामवन्नु नोडिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -462,6 +542,11 @@ And then in a hurry, he spake unto me, saying, 'O Partha, for the sake of nectar
 And on the occasion of the destruction of Samvara, there had occurred a dreadful and mighty contest. Nevertheless I had acted as charioteer to the lord of the celestials. In the same way, on the occasion of the slaying of Vritra, the steeds had been conducted by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शंबरन वधॆयल्लियू कूड महा संग्रामवु नडॆयितु. अल्लियू कूड नानु देवराजन सारथ्यवन्नु माडिद्दॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शम्बरस्य वधे घोरः संग्रामः सुमहानभूत्।  
@@ -485,6 +570,11 @@ And on the occasion of the destruction of Samvara, there had occurred a dreadful
 <details><summary>Ganguli</summary>
 
 And I had also beheld the high and terrific encounter with Virochana's son, and, O Pandava, with Vala, and with Prahrada and with others also. In these exceedingly dreadful battles, I was present; but, O Pandu's son, never (before) had I lost my senses. Surely the Great-father hath ordained the destruction of all creatures;
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ वृत्रन वधॆयल्लियू नाने कुदुरॆगळन्नु हिडिदिद्दॆ. वैरोचनन सुदारुण युद्धवन्नू कूड नानु नोडिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -518,6 +608,11 @@ And I had also beheld the high and terrific encounter with Virochana's son, and,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई ऎल्ल महाघोर संग्रामगळन्नु नानु वीक्षिसिद्दरू कूड इदक्कू मॊदलु नानु नन्न बुद्धियन्नु कळॆदुकॊंडिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते मया महाघोराः संग्रामाः पर्युपासिताः।  
@@ -541,6 +636,11 @@ And I had also beheld the high and terrific encounter with Virochana's son, and,
 <details><summary>Ganguli</summary>
 
 for this battle cannot be for any other purpose than destruction of the universe.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निश्चितवागियू पितामहनु प्रजॆगळ संहारवन्नु विधिसिरबहुदु. याकॆंदरॆ ई युद्धवु जगत्तिन क्षयवन्नु सूचिसुवंतिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -572,6 +672,15 @@ for this battle cannot be for any other purpose than destruction of the universe
 Having heard these words of his, pacifying my perturbation by my own effort, I will destroy the mighty energy of the illusion spread by the Danavas quoth I unto the terrified Matali. Behold the might of my arms, and the power of my weapons and of the bow, Gandiva. To-day even by (the help of) illusion-creating arms, will I dispel this deep gloom and also this horrible illusion of theirs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन आ मातुगळन्नु केळि नन्नन्नु नानु हिडितदल्लि तंदुकॊंडॆनु मत्तु दानवर मायामय बलवन्नु सोलिसलु मनस्सु माडिदॆनु.
+
+भीतनागिद्द मातलिगॆ हेळिदॆनु: “नन्न भुजगळ बलवन्नु, नन्न गांडीवधनुस्सन्नू अस्त्रगळ प्रभाववन्नू नोडु!
+
+इंदु नन्न अस्त्रगळ मायॆयिंद ई सुदारुण मायॆयन्नु मत्तु उग्र कत्तलॆयन्नु कळॆयुत्तेनॆ. सूत! स्थिरवागिरु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा संस्तभ्यात्मानमात्मना।  
@@ -601,6 +710,11 @@ Having heard these words of his, pacifying my perturbation by my own effort, I w
 Do not fear, O charioteer. Pacify thyself.' Having said this, O lord of men, I created for the good of the celestials, an illusion of arms capable of bewildering all beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! हीगॆ हेळि नानु देवतॆगळ हितक्कागि सर्वशत्रुगळन्नु मोहिसुव मोहिनी अस्त्रवन्नु प्रयोगिसिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वाहमसृजमस्त्रमायां नराधिप ।  
@@ -624,6 +738,11 @@ Do not fear, O charioteer. Pacify thyself.' Having said this, O lord of men, I c
 <details><summary>Ganguli</summary>
 
 And when (their) illusion had been dispelled, some of the foremost amongst the Asuras, of unrivalled prowess, again spread diverse kinds of illusion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई मायॆगळिंद पीडितराद आ अमितौजस असुरेश्वररु पुनः बहुविधद मायॆगळन्नु तोरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -656,6 +775,11 @@ And when (their) illusion had been dispelled, some of the foremost amongst the A
 Thereupon, now (the world) displayed itself, and now it was devoured by darkness; and now the world disappeared from view and now it was submerged under water. And when it had brightened up.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग बॆळकादरॆ पुनः कत्तलॆयु अदन्नु नुंगुत्तित्तु. ईग लोकवु अदृश्यवादरॆ पुनः अदु समुद्रदल्लि मुळुगिहोगुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनः प्रकाशमभवत् तमसा ग्रस्यते पुनः।  
@@ -679,6 +803,11 @@ Thereupon, now (the world) displayed itself, and now it was devoured by darkness
 <details><summary>Ganguli</summary>
 
 Matali, sitting in front of the car, with the wellconducted steeds, began to range that hair-erecting field.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बॆळकादाग मातलियु उत्तमवागि होगुत्तिरुव कुदुरॆगळिरुव रथवन्नु मैनविरेळिसुव संग्रामद कडॆ कॊंडॊय्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -712,6 +841,11 @@ Matali, sitting in front of the car, with the wellconducted steeds, began to ran
 Then the fierce Nivata-Kavachas assailed me. And finding my opportunity. I began to send them to the mansion of Yama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग उग्र निवातकवचरु नन्न मेलॆ मुत्तिगॆ हाकिदरु, मत्तु नानु तॆरवु कंडागलॆल्ला अवरन्नु यमसादनक्कॆ अट्टिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पर्यपतन्नुग्रा निवातकवचा मयि।  
@@ -743,6 +877,11 @@ Then the fierce Nivata-Kavachas assailed me. And finding my opportunity. I began
 Thereupon, in that conflict then raging, calculated to annihilate the Nivata-Kavachas on a sudden, I could not see the Danavas concealed by illusion."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वर्तमानदल्लि निवातकवचर अंत्यवन्नु सूचिसुव युद्धवु नडॆयुत्तिरलु, तक्षणवे ऎल्ल दानवरू मायॆयिंद आवृतरागि काणदंतादरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्तमाने तथा युद्धे निवातकवचान्तके।  
@@ -752,6 +891,11 @@ Thereupon, in that conflict then raging, calculated to annihilate the Nivata-Kav
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वह युद्ध निवातकवचोंके लिये विनाशकारी था। अभी युद्ध हो ही रहा था कि सहसा सारे दानव अन्तर्धानी मायासे छिप गये। अतः मैं किसीको भी देख न सका॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि यक्षयुद्धपर्वदल्लि निवातकवचयुद्धदल्लि मायायुद्धदल्लि नूराअरवत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

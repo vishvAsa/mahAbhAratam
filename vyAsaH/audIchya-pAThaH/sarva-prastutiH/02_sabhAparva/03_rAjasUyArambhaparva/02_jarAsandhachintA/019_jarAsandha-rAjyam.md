@@ -38,6 +38,11 @@ title_full = "019 चण्डकौशिक मुनिके द्वार
 "Krishna said,--some time after this, the great ascetic, the exalted Chandakausika, again came into the country of the Magadhas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वल्प समयद नंतर पुनः अदे महातपस्वि भगवान् चंडकौशिकियु मगध देशक्कॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्यचित् त्वथ कालस्य पुनरेव महातपाः।  
@@ -74,6 +79,11 @@ _श्रीकृष्ण कहते हैं—_ राजन्! कु�
 Filled with joy at the advent of the Rishi, king Vrihadratha, accompanied by his ministers and priest and wives and son, went out to receive him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन आगमनदिंद संतोषगॊंड बृहद्रथनु तन्न अमात्यरु, पुरद जनरु, पत्नियरु मत्तु मगनॊंदिगॆ हॊरबंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यागमनसंहृष्टः सामात्यः सपुरःसरः ।  
@@ -97,6 +107,11 @@ Filled with joy at the advent of the Rishi, king Vrihadratha, accompanied by his
 <details><summary>Ganguli</summary>
 
 And, O Bharata, worshipping the Rishi with water to wash his feet and face, and with the offerings of Arghya the king then offered his whole kingdom along with his son for the acceptance of the Rishi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! पाद्य, अर्घ्य, आचमनीयगळिंद अवनन्नु अर्चिसि नृपतियु तन्न राज्यद सहित पुत्रनन्नु अवनिगॆ समर्पिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -124,6 +139,13 @@ And, O Bharata, worshipping the Rishi with water to wash his feet and face, and 
 <details><summary>Ganguli</summary>
 
 The adorable Rishi accepting that worship offered by the king, addressing the ruler of Magadha, O monarch, said with well-pleased heart,--O king, I knew all this by spiritual insight. But hear, O king of kings, what this son of thine will be in future, as also what his beauty, excellence, strength, and valour will be.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनिंद आ पूजॆयन्नु स्वीकरिसिद भगवान् ऋषियु संतोषगॊंड अंतरात्मदिंद मागध राजनिगॆ हेळिदनु:
+
+“राजन्! इवॆल्लवन्नू नानु नन्न ज्ञानद कण्णुगळिंद तिळिदिद्दॆ. राजेंद्र! निन्न पुत्रनु भविष्यदल्लि एनागुत्तानॆ ऎन्नुवुदन्नु ईग केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -207,6 +229,11 @@ Like other birds that can never imitate the speed of Vinata's son (Garuda), the 
 Like the force of the current that can never make the slightest impression upon the rocky breast of a mountain, weapons hurled at him even by the celestials will fail to produce the least pain in him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवन वीर्यक्किंतलू वीर्यवुळ्ळ पार्थिवर्यारू इरुवुदिल्ल. महीपते! नदिय प्रवाहवु पर्वतक्कॆ हेगॆ नोवन्नुंटमाडलारवो हागॆ देवतॆगळू बिट्ट अस्त्रगळिंद इवनिगॆ पॆट्टागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवैरपि विसृष्टानि शस्त्राण्यस्य महीपते।  
@@ -230,6 +257,11 @@ Like the force of the current that can never make the slightest impression upon 
 <details><summary>Ganguli</summary>
 
 He will blaze forth above the heads of all that wear crowns on their brows. Like the sun that dims the lustre of all luminous bodies, this son of thine will rob all monarchs of their splendour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नक्षत्रगळ प्रभॆयन्नु मीरिसुव भास्करनंतॆ इवनु मूर्धाभिषिक्तराद ऎल्लर शिरगळिगिंथ बॆळगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -258,6 +290,11 @@ He will blaze forth above the heads of all that wear crowns on their brows. Like
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इवनन्नु आक्रमिसुव राजर समृद्ध बल वाहनगळु बॆंकियिंद पतंगवु हेगो हागॆ विनाश हॊंदुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एनमासाद्य राजानः समृद्धबलवाहनाः ।  
@@ -281,6 +318,11 @@ He will blaze forth above the heads of all that wear crowns on their brows. Like
 <details><summary>Ganguli</summary>
 
 Even kings that are powerful and own large armies and numberless vehicles and animals, upon approaching this son of thine, will all perish as insects upon fire. This child will seize the growing prosperity of all kings like the ocean receiving the rivers swollen with the water of the rainy season. Like the huge earth that bears all kinds of produce, supporting things that are both good and evil, this child endued with great strength will support all the four orders of men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मळॆनीरॆल्लवन्नु नदिगळ मूलक हेगॆ सागरवु हीरिकॊळ्ळुत्तदॆयो हागॆ इवनु सर्वराजर श्रियन्नु ऒट्टुगूडिसि हिडिदुकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -308,6 +350,11 @@ Even kings that are powerful and own large armies and numberless vehicles and an
 And all the kings of the earth will live in obedience to the commands of this child just as every creature endued with body live in dependence upon Vayu that is dear as self unto beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वसस्यधारिणि ई धरॆयु हेगॆ शुभ मत्तु अशुभगळन्नु सहिसिकॊळ्ळुत्ताळो हागॆ ई महाबलनु नाल्कू वर्णदवरन्नु चॆन्नागि परिपालिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष धारयिता सम्यक् चातुर्वर्ण्यं महाबलः।  
@@ -333,6 +380,11 @@ And all the kings of the earth will live in obedience to the commands of this ch
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळल्लि इरुव वायुविगॆ शरीरवु हेगो हागॆ सर्व नराधिपरू इवन आज्ञॆगॊळगागुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -364,6 +416,11 @@ And all the kings of the earth will live in obedience to the commands of this ch
 This prince of Magadha--the mightiest of all men in the world--will behold with his physical eyes the god of gods called Rudra or Hara, the slayer of Tripura.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न अतिबलदिंद सर्वलोकगळन्नु जयिसुव ई मागधनु स्वयं महादेव त्रिपुरांतक हर रुद्रनन्नु काणुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष रुद्रं महादेवं त्रिपुरान्तकरं हरम्।  
@@ -387,6 +444,11 @@ This prince of Magadha--the mightiest of all men in the world--will behold with 
 <details><summary>Ganguli</summary>
 
 O thou slayer of all foes, saying this, the Rishi, thinking of his own business, dismissed king Vrihadratha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिहन्! हीगॆ हेळिद मुनियु तन्न कार्यगळ कुरितु योचिसुत्ता नृप बृहद्रथनन्नु कळुहिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -419,6 +481,13 @@ The lord of the Magadhas then, re-entering his capital, and calling together his
 "Vaisampayana continued,--'King Vrihadratha, having lived for some time in the woods and practised ascetic penances, ascended to heaven at last with his wives.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न ज्ञातिबांधवरिद कूडि नगरवन्नु प्रवेशिसि जरासंधनन्नु मगधाधिपतियन्नागि अभिषेकिसि नरपति बृहद्रथनु अंतिम निवृत्तियन्नु पडॆदनु.
+
+जरासंधनन्नु अभिषेकिसि राज बृहद्रथनु तन्न इब्बरू पत्नियरॊडनॆ तपोवनदल्लि अनुरतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रविश्य नगरीं चापि ज्ञातिसम्बन्धिभिर्वृतः।  
@@ -447,6 +516,11 @@ The lord of the Magadhas then, re-entering his capital, and calling together his
 King Jarasandha, also, as uttered by Kausika, having received those numerous boons ruled his kingdom like a father.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! तन्न ईर्वरु तायंदिरॊडनॆ तंदॆयु तपोवनदल्लिरलु जरासंधनु तन्न वीर्यदिंद राजरन्नु वशमाडिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वनस्थे पितरि मात्रोश्चैव विशाम्पते।  
@@ -471,6 +545,11 @@ King Jarasandha, also, as uttered by Kausika, having received those numerous boo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तुंबा समयद नंतर तपोवनक्कॆ होगिद्द नृप बृहद्रथनु तपस्सन्नु माडि तन्न भार्यॆयरॊंदिगॆ स्वर्गवन्नु सेरिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -610,6 +689,11 @@ The place where the mace fell is adjacent to Mathura and is called Gadavasan.
 Jarasandha had two supporters called Hansa and Dimvaka, both of whom were incapable of being slain by weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शस्त्रगळिंद सावन्नु हॊंदद हंस-डिभकरु जरासंधन जॊतॆयिद्दरु. नानु ई मॊदले हेळिद आ महाबलशालिगळिब्बरू मंत्रालोचनॆयल्लि मतिवंतरागि श्रेष्ठरागिद्दरु, युद्ध शास्त्रदल्लि विशारदरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यास्तां हंसडिम्भकावशस्त्रनिधनावुभौ ।  
@@ -665,6 +749,11 @@ Well-conversant with the science of politics and morality, in counsel they were 
 They two and Jarasandha, I believe, are more than a match for three worlds. O brave king, it was for this reason that the powerful Kukkura, Andhaka and Vrishni tribes, acting from motives of policy, did not deem it proper to fight with him.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! इवने आ वीरबलि. अवनन्नु कुकुररु, अंधकरु, मत्तु वृष्णिगळु नीतिय कारणदिंद अलक्षिसिद्दरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेव तदा वीर बलिभिः कुकुरान्धकैः।  
@@ -674,6 +763,13 @@ They two and Jarasandha, I believe, are more than a match for three worlds. O br
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वीरवर महाराज! इस प्रकार नीतिका पालन करनेके लिये ही उस समय बलवान् कुकुर, अन्धक और वृष्णिवंशके योद्धाओंने जरासंधकी उपेक्षा कर दी॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि सभापर्वदल्लि मंत्रपर्वदल्लि जरासंधप्रशंसॆ ऎन्नुव हदिनेळनॆय अध्यायवु.  
+इदु श्रीमहाभारतदल्लि सभापर्वदल्लि मंत्रपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-1/18, उपपर्वगळु-21/100, अध्यायगळु-242/1995, श्लोकगळु-7841/73784
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

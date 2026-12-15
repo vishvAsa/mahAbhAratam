@@ -14,6 +14,11 @@ title_full = "127 सोमक और जन्तुका उपाख्य�
 
 सोमक और जन्तुका उपाख्यान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राज सोमकनिगॆ वृद्धाप्यदल्लि अवन नूरु पत्नियरल्लि जंतु ऎंब हॆसरिन पुत्रनोर्वनु जनिसिद्दुदु; ऎल्ल तायंदिरू अवनन्नु मुद्दिसि बॆळॆसुवुदु; इरुवॆ कच्चि अत्त जंतुवन्नु नोडि ऎल्ल तायंदिरू रोदन माडिदुदन्नु केळि रोषगॊंड राजनु पुरोहितरल्लि “ऒब्बने मगनिरुवुदक्किंद मक्कळिल्लदिरुवुदे ऒळ्ळॆयदु” ऎंदु हेळि नूरु मक्कळन्नु पडॆयुव विधान यावुदादरू इदॆये ऎंदु केळुवुदु (1-16). जंतुवन्नु आहुतियन्नागित्तु यागमाडि अदर धूमवन्नु राजपत्नियरु सेविसिदरॆ नूरु मक्कळागुत्तारॆ ऎंदु ऋत्विजरु सूचिसुवुदु (17-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "127 सोमक और जन्तुका उपाख्य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “मातुगाररल्लि श्रेष्ठने! राजा सोमकनु ऎंथह वीर्यवंतनागिद्दनु? अवन कर्मगळ मत्तु प्रभावद कुरितु निन्निंद केळ बयसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -66,6 +76,11 @@ Yudhishthira said, 'O best of speakers! what was the extent of power and strengt
 "Lomasa said, 'O Yudhishthira! there was a virtuous king Somaka by name. He had one hundred wives, O king, all suitably matched to their husband.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “युधिष्ठिर! राजन्! सोमक ऎंब हॆसरिन धार्मिक राजनिद्दनु. अवनिगॆ सदृशराद नूरु पत्नियरिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरासीन्नृपतिः सोमको नाम धार्मिकः।  
@@ -98,6 +113,11 @@ _लोमशजीने कहा—_ युधिष्ठिर! सोम�
 He took great care, but could not succeed in getting a single son from any one of them, and a long time elapsed during which he continued a sonless man.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ आ महीपतियु ऎष्टु प्रयत्निसिदरू बहळ कालदवरॆगॆ अवरल्लि मगनन्नु पडॆयलागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वै यत्नेन महता तासु पुत्रं महीपतिः।  
@@ -121,6 +141,11 @@ He took great care, but could not succeed in getting a single son from any one o
 <details><summary>Ganguli</summary>
 
 Once upon a time, when he had become old, and was trying every means to have a son, a son was born to him, Jantu by name, out of that century of women. And, O ruler of men!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अवनु प्रयत्निसुत्तिरलु, वृद्धाप्यदल्लि जंतु ऎन्नुव ओर्व मगनु आ नूरु स्त्रीयरल्लि हुट्टिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -148,6 +173,11 @@ Once upon a time, when he had become old, and was trying every means to have a s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अवनु हुट्टिदाग ऎल्ल तायंदिरू अवनन्नु सुत्तुवरॆदु सदाकालवू अवनन्नु ऎत्ति हिडिदु अवन कामभोगगळन्नॆल्ला पूरैसुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +210,11 @@ Once upon a time, when he had become old, and was trying every means to have a s
 All the mothers used to sit surrounding their son and every one giving him such objects as might conduce to his enjoyment and pleasure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ऒंदु दिन जंतुविन कुंडॆयन्नु ऒंदु इरुवॆयु कच्चितु मत्तु अदरिंद दुःखितनाद बालकनु नोविनिंद किरुचिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पिपीलिका जन्तुं कदाचिददशत् स्फिचि।  
@@ -210,6 +245,11 @@ All the mothers used to sit surrounding their son and every one giving him such 
 And it came to pass that one day an ant stung the boy at his hip. And the boy screamed loudly on account of the pain caused by the sting. And forthwith the mothers were exceedingly distressed to see how the child had been stung by the ant. And they stood around him and set up cries. Thus there arose a tumultuous noise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवन ऎल्ल तायंदिरू बहु दुःखितरागि जंतुवन्नु सुत्तुवरिदु अवनॊंदिगॆ रोदिसिदरु, मत्तु अवर रोदनॆयु जोरागि केळिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ता मातरः सर्वाः प्राक्रोशन् भृशदुःखिताः।  
@@ -233,6 +273,11 @@ And it came to pass that one day an ant stung the boy at his hip. And the boy sc
 <details><summary>Ganguli</summary>
 
 And that scream of pain suddenly reached (the ears of) the sovereign of the earth, when he was seated in the midst of his ministers, with the family priest at his side. Then the king sent for information as to what it was about. And the royal usher explained to him precisely what the matter was with reference to his son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमात्यरु मत्तु पुरोहितर मध्यॆ समालोचनॆयल्लि कुळितिद्द राजनु ऒम्मॆगे बंद आ अर्तनादवन्नु केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -265,6 +310,11 @@ And that scream of pain suddenly reached (the ears of) the sovereign of the eart
 And Somaka got up together with his ministers and hastened towards the female apartments. And on coming there, O subjugator of foes! he soothed his son. And having done so and coming out from the female apartments, the king sat with his family priest and ministers.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तक्षणवे राजनु अदेनॆंदु कंडुकॊंडुबरलु सेवकनन्नु कळुहिसलु, आ सेवकनु हिंदिरुगि बंदु अवन मगनिगादुदर कुरितु वरदिमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रस्थापयामास किमेतदिति पार्थिवः।  
@@ -290,6 +340,11 @@ And Somaka got up together with his ministers and hastened towards the female ap
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ अरिंदम सोमकनु मंत्रिगळॊडनॆ अवसरदिंद मेलॆद्दु अंतःपुरवन्नु हॊक्कु मगनन्नु संतैसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वरमाणः स चोत्थाय सोमकः सह मन्त्रिभिः।  
@@ -313,6 +368,11 @@ And Somaka got up together with his ministers and hastened towards the female ap
 <details><summary>Ganguli</summary>
 
 "Somaka then spoke thus, 'Fie on having only a single son!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगनन्नु संतविसि राजनु अंतःपुरदिंद हॊरबंदनु मत्तु राजन्! तन्न ऋत्विज मत्तु अमात्यरॊंदिगॆ कुळितुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -340,6 +400,11 @@ And Somaka got up together with his ministers and hastened towards the female ap
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सोमकनु हेळिदनु: “ऒब्बने मगनिद्दुदक्कॆ धिक्कार! इदक्किंतलू मक्कळे इल्लदिद्दरॆ ऒळ्ळॆयदागिरुत्तित्तु. ऎल्ल जीविगळिगू नित्यवू ऒंदिल्लॊंदु तॊंदरॆयिरुवुदरिंद ऒब्बने मगनिद्दरॆ शोकवु तप्पिद्दल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धिगस्त्विहैकपुत्रत्वमपुत्रत्वं वरं भवेत् ।  
@@ -359,6 +424,11 @@ _उस समय सोमकने कहा—_ इस संसारमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण! मक्कळागलॆंदु सरियागि परीक्षॆमाडिये ई नूरु पत्नियरन्नु नानु वरिसिदरू यारू मक्कळन्नु पडॆयलिल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +456,11 @@ _उस समय सोमकने कहा—_ इस संसारमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लर मेलॆ प्रयत्निसिदरू हेगो ई जंतुवु नन्न मगनागि हुट्टिदनु. इदक्किंत परम दुःखवु इन्न्यावुदिरबहुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकः कथंचिदुत्पन्नः पुत्रो जन्तुरयं मम।  
@@ -406,6 +481,11 @@ _उस समय सोमकने कहा—_ इस संसारमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! नन्न मत्तु नन्न पत्नियर वयस्सु मीरियागिदॆ. अवरंतॆ नन्न प्राणवू कूड ई ओर्व मगन मेलॆ निंतिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयश्च समतीतं मे सभार्यस्य द्विजोत्तम।  
@@ -425,6 +505,11 @@ _उस समय सोमकने कहा—_ इस संसारमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नूरु मक्कळागुव बेरॆ यावुदादरू, ऎष्टे दॊड्डदागली, सण्णदागली अथवा दुष्करवागिरली, कर्मविल्लवे?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -451,6 +536,11 @@ _उस समय सोमकने कहा—_ इस संसारमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऋत्विजनु हेळिदनु: “नीनु बयसिदंतॆ नूरु पुत्ररन्नु पडॆयुव ऒंदु कर्मविद्दे इदॆ. सोमक! नीनु माडुवॆयंतादरॆ नानु आ कर्मद कुरितु हेळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्ति चैतादृशं कर्म येन पुत्रशतं भवेत्।  
@@ -475,6 +565,11 @@ _पुरोहितने कहा—_ सोमक! ऐसा कर्म 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सोमकनु हेळिदनु: “कार्यवन्नु माडबहुदो अथवा माडबारदो - नूरु मक्कळन्नु पडॆयुव कार्यविद्दरॆ हेळु. भगवान्! आ विधिय कुरितु ननगॆ विवरिसि हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -506,6 +601,11 @@ _सोमकने कहा—_ भगवन्! आप वह कर्म �
 I had rather be a sonless man. Considering how constantly liable to disease are all organized beings, to have an only son is but a trouble. O Brahmana!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋत्विजनु हेळिदनु: “राजन्! नानु आ क्रतुवन्नु नडॆसिकॊडुत्तेनॆ. अदरल्लि जंतुवन्नु आहुतियन्नागि नीडु. तक्षणवे नीनु नूरु श्रीमंत मक्कळन्नु पडॆयुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यजस्व जन्तुना राजंस्त्वं मया वितते क्रतौ।  
@@ -534,6 +634,11 @@ _पुरोहितने कहा—_ राजन्! मैं एक य
 <details><summary>Ganguli</summary>
 
 O my lord!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन कॊब्बन्नु आहुतियन्नागि नीडुवाग तायंदिरु हॊगॆयन्नु सेविसबेकु. आग अवरल्लि निनगॆ महावीरराद मक्कळु जनिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -567,6 +672,11 @@ With the view that I might have many sons born to me, this century of wives hath
 "The family priest thereupon said, 'O king! Let me set on foot a sacrifice and thou must sacrifice thy son, Jantu in it. Then on no distant date, a century of handsome sons will be born to thee. When Jantu's fat will be put into the fire as an offering to the gods, the mothers will take a smell of that smoke, and bring forth a number of sons, valourous and strong. And Jantu also will once more be born as a self-begotten son of thine in that very (mother); and on his back there will appear a mark of gold.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जंतुवु निन्न मगनागि अवळल्लिये पुनः हुट्टुत्तानॆ. अवन ऎडबदियल्लि बंगारद चिह्नॆयु इरुवुदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यामेव तु ते जन्तुर्भविता पुनरात्मजः।  
@@ -576,6 +686,11 @@ With the view that I might have many sons born to me, this century of wives hath
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 आपका पुत्र जन्तु पुनः अपनी माताके ही पेटसे उत्पन्न होगा। उस समय उसकी बायीं पसलीमें एक सुनहरा चिह्न होगा॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि जंतूपख्यानदल्लि नूराइप्पत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

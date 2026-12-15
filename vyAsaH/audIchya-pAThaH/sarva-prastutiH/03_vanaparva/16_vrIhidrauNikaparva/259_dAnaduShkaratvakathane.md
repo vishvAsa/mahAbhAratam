@@ -15,6 +15,11 @@ title_full = "259 युधिष्ठिरकी चिन्ता, व्�
 
 युधिष्ठिरकी चिन्ता, व्यासजीका पाण्डवोंके पास आगमन और दानकी महत्ताका प्रतिपादन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वनवासद हन्नॊंदु वर्षगळु कळॆयलु, इन्नु स्वल्पवे समयवु उळिदिदॆ ऎंदु पांडवरु, तम्म मुखगळन्ने बदलादंतॆ तोरुत्तिद्द सिट्टु उत्साहगळन्नु तळॆदुदु (1-7). आगमिसिद व्यासनु युधिष्ठिरनिगॆ तपस्सन्नु तपिसदॆये महा सुखवु दॊरॆयुवुदिल्लवॆंदु उपदेशिसुवुदु (8-25). दान मत्तु तपस्सुगळल्लि हॆच्चु यशस्करवादुदु यावुदॆंदु युधिष्ठिरनु केळलु व्यासनु “कष्टपट्टु संपादिसिदुदन्नु परित्यागमाडुवुदु तुंबा कष्टवादुदु. दानक्किंत दुष्करवादुदु इन्नॊंदिल्ल” ऎंदु हेळि मुद्गलनु हेगॆ ऒंदु अळतॆ अन्नवन्नु परित्यजिसि फलवन्नु पडॆद ऎंब पुरातन इतिहासवन्नु हेळलु प्रारंभिसिदुदु (26-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +38,11 @@ title_full = "259 युधिष्ठिरकी चिन्ता, व्�
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, "Dwelling in the woods, O bull of the Bharata race, the high-souled Pandavas spent one and ten years in a miserable plight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भरतर्षभ! आ महात्म पांडवरु वनदल्लि वासिसुत्तिरलु हन्नॊंदु वर्षगळु कष्टदिंद कळॆदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -63,6 +73,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 <details><summary>Ganguli</summary>
 
 And although deserving of happiness, those foremost of men, brooding over their circumstances, passed their days miserably, living on fruits and roots.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ उत्तमपुरुषरु सुखार्हरागिद्दरू फलमूलगळन्नु तिन्नुत्ता, समयवॊदगुवुदन्ने कायुत्ता महादुःखवन्नु सहिसिकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -106,6 +121,11 @@ And although deserving of happiness, those foremost of men, brooding over their 
 And that royal sage, the mighty-armed Yudhishthira, reflecting that the extremity of misery that had befallen his brothers, was owing to his own fault, and remembering those sufferings that had arisen from his act of gambling, could not sleep peacefully. And he felt as if his heart had been pierced with a lance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजर्षि युधिष्ठिरनादरो तन्न अपराधदिंद हुट्टिद महाबाहु सहोदररिगाद महा दुःखद कुरितु चिंतिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरस्तु राजर्षिरात्मकर्मापराधजम् ।  
@@ -137,6 +157,13 @@ And that royal sage, the mighty-armed Yudhishthira, reflecting that the extremit
 <details><summary>Ganguli</summary>
 
 And remembering the harsh words of the Suta's son, the Pandava, repressing the venom of his wrath, passed his time in humble guise, sighing heavily.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदु हृदयवन्नु मुळ्ळिनंतॆ चुच्चुत्तिरलु राजनु सुखवाद निद्रिसलागदे द्यूतद समयदल्लि उंटाद दौरात्मद कुरितु चिंतिसुत्तिद्दनु.
+
+सूतपुत्रन कठोर मातुगळन्नु नॆनपिसिकॊंडु पांडवनु परमदीननागि निट्टुसिरु बिडुत्ता कोपद महाविषवन्नु कारुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -172,6 +199,11 @@ And remembering the harsh words of the Suta's son, the Pandava, repressing the v
 And Arjuna and both the twins and the illustrious Draupadi, and the mighty Bhima--he that was strongest of all men--experienced the most poignant pain in casting their eyes on Yudhishthira.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुन, यमळरिब्बरु, यशस्विनी द्रौपदी, मत्तु महातेजस्वि, सर्वरिगिंतलू उत्तम बलशालि भीमरु युधिष्ठिरनन्नु गमनिसुत्ता महादुःखवन्नु अनुभविसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनों यमजौ चोभौ द्रौपदी च यशस्विनी।  
@@ -202,6 +234,11 @@ And Arjuna and both the twins and the illustrious Draupadi, and the mighty Bhima
 <details><summary>Ganguli</summary>
 
 And thinking that a short time only remained (of their exile), those bulls among men, influenced by rage and hope and by resorting to various exertions and endeavours, made their bodies assume almost different shapes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वल्पवे समयवु उळिदिदॆ ऎंदु ऒप्पिकॊंड पुरुषर्षभरु ऎष्टु सिट्टु उत्साहगळन्नु तळॆदिद्दरॆंदरॆ अवर मुखगळे बदलादंतॆ तोरुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -235,6 +272,13 @@ And thinking that a short time only remained (of their exile), those bulls among
 <details><summary>Ganguli</summary>
 
 "After a little while, that mighty ascetic, Vyasa, the son of Satyavati, came there to see the Pandavas. And seeing him approach, Kunti's son, Yudhishthira, stepped forward, and duly received that high-souled one.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवु समयद नंतर सत्यवतीसुत महायोगि व्यासनु पांडवरन्नु काणलु बंदनु.
+
+अवन बरवन्नु कंड कुंतीपुत्र युधिष्ठिरनु ऎद्दु महात्मनन्नु यथाविधियागि बरमाडिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -277,6 +321,11 @@ And thinking that a short time only remained (of their exile), those bulls among
 And having gratified Vyasa by bowing down unto him, Pandu's son of subdued senses, after the Rishi had been seated, sat down before him, desirous of listening to him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ नियतेंद्रिय पांडवनंदननु व्यासन आसीनद कॆळगिन आसनदल्लि कुळितु शुश्रूषॆ माडिदनु मत्तु साष्टांग नमस्कारमाडि संतोषगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमासीनमुपासीनः शुश्रूषुर्नियतेन्द्रियः ॥ १० ॥  
@@ -302,6 +351,11 @@ And having gratified Vyasa by bowing down unto him, Pandu's son of subdued sense
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वनदल्लि वन्यगळिंद जीविसि कृशरागिद्द आ मॊम्मक्कळन्नु नोडि महर्षियु अनुकंपदिंद बाष्पगद्गितनागि हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -333,6 +387,11 @@ And having gratified Vyasa by bowing down unto him, Pandu's son of subdued sense
 <details><summary>Ganguli</summary>
 
 And beholding his grandsons lean and living in the forest on the produce of the wilderness, that mighty sage, moved by compassion, said these words, in accents choked in tears, 'O mighty-armed Yudhishthira, O thou best of virtuous persons, those men that do not perform ascetic austerities never attain great happiness in this world. People experience happiness and misery by turns; for surely, O bull among men, no man ever enjoyeth unbroken happiness. A wise man endued with high wisdom, knowing that life hath its ups and downs, is neither filled with joy nor with grief. When happiness cometh, one should enjoy it; when misery cometh, one should bear it, as a sower of crops must bide his season.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“महाबाहो! युधिष्ठिर! धर्मभृतरल्लि श्रेष्ठ! पुत्र! केळु! तपस्सन्नु तपिसदॆये महा सुखवन्नु पडॆयुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -368,6 +427,13 @@ And beholding his grandsons lean and living in the forest on the produce of the 
 <details><summary>Ganguli</summary>
 
 Nothing is superior to asceticism: by asceticism one acquireth mighty fruit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! पुरुषनु सुखदुःखगळन्नु ऒंदादनंतर मत्तॊंदरंतॆ अनुभविसुत्तानॆ. अत्यंतवाद असुखवन्नु यारू हॊंदुवुदिल्ल.
+
+आध्यात्मिक बुद्धियिंद कूडिद प्रज्ञावंत पुरुषनु अदृष्टवु उदयवागुत्तदॆ मत्तु अस्तवागुत्तदॆ ऎन्नुवुदन्नु तिळिदु शोकिसुवुदिल्ल मत्तु हर्षिसुवुदू इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -407,6 +473,11 @@ Nothing is superior to asceticism: by asceticism one acquireth mighty fruit.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुखवु बंदु बिद्दाग अनुभविसु. दुःखवु बंदु बिद्दाग सहिसिको! कृषिकनु तन्न सस्यगळ कुरितु माडुवंतॆ कालप्राप्तवागुवुदन्नु कायि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखमापतितं सेवेद् दुःखमापतितं वहेत् ॥ १५ ॥  
@@ -443,6 +514,11 @@ Nothing is superior to asceticism: by asceticism one acquireth mighty fruit.
 Do thou know, O Bharata, that there is nothing that asceticism cannot achieve.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपस्सिगिंत श्रेष्ठवादुदु इन्नॊंदिल्ल. तपस्सिनिंद महत्तरवादुदन्नु पडॆयुत्तारॆ. भारत! तपस्सिगॆ असाध्यवादुदु यावुदू इल्लवॆंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसो हि परं नास्ति तपसा विन्दते महत् ॥ १६ ॥  
@@ -474,6 +550,11 @@ Do thou know, O Bharata, that there is nothing that asceticism cannot achieve.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! सत्य, प्रामाणिकतॆ, अक्रोध, संविभाग, दम, शम, अनसूयॆ, अविहिंसॆ, शौच, मत्तु इंद्रियसंयमगळु पुण्यकर्मिगळाद नरर साधनॆगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -509,6 +590,11 @@ Do thou know, O Bharata, that there is nothing that asceticism cannot achieve.
 Truth, sincerity, freedom from anger, justice, self-control, restraint of the faculties, immunity from malice, guilelessness, sanctity, and mortification of the senses, these, O mighty monarch, purify a person of meritorious acts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अधर्मदल्लि रुचियन्निडुव मूढरु, पशुगळ दारियन्नु हिडियुव जनरु कृच्छ्रयोनियन्नु सेरि सुखवन्नु पडॆयुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मरुचयो मूढास्तिर्यग्गतिपरायणाः ।  
@@ -528,6 +614,11 @@ Truth, sincerity, freedom from anger, justice, self-control, restraint of the fa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लि याव कर्मवन्नु माडलागुत्तदॆयो अदन्नु इन्नॊंदरल्लि अनुभविसलागुत्तदॆ. आदुदरिंद शरीरवन्नु तपस्सु मत्तु नियमगळल्लि तॊडगिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -554,6 +645,11 @@ Truth, sincerity, freedom from anger, justice, self-control, restraint of the fa
 Foolish persons addicted to vice and bestial ways, attain to brutish births in after life and never enjoy happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! मत्सरवन्नु तॊरॆदु सरियाद कालदल्लि पात्रनादवनिगॆ हृष्टात्मनागि यथाशक्तियागि संपूजिसि नमस्करिसि नीडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाशक्ति प्रयच्छेत सम्पूज्याभिप्रणम्य च।  
@@ -578,6 +674,11 @@ Foolish persons addicted to vice and bestial ways, attain to brutish births in a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्यवादि प्रामाणिकनु अनायास जीवनवन्नु पडॆयुत्तानॆ. अक्रोधि-अनसूयनु श्रेष्ठवाद शांतियन्नु हॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -609,6 +710,11 @@ Foolish persons addicted to vice and bestial ways, attain to brutish births in a
 The fruit of acts done in this world is reaped in the next.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दांत-शमपरनु शाश्वतवागि परिक्लेशवन्नु पडॆयुवुदिल्ल. हागॆये दांतात्मनु संपत्तु इतररिगॆ होगुवुदन्नु नोडियू परितपिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दान्तः शमपरः शश्वत् परिक्लेशं न विन्दति।  
@@ -637,6 +743,11 @@ The fruit of acts done in this world is reaped in the next.
 <details><summary>Ganguli</summary>
 
 Therefore should one restrain his body by asceticism and the observance of vows. And, O king, free from guile and with a cheerful spirit, one should, according to his power, bestow gifts, after going down to the recipient and paying him homage. A truth-telling person attaineth a life devoid of trouble. A person void of anger attaineth sincerity, and one free from malice acquireth supreme contentment. A person who hath subdued his senses and his inner faculties, never knoweth tribulation; nor is a person of subdued senses affected by sorrow at the height of other's prosperity. A man who giveth everyone his due, and the bestower of boons, attain happiness, and come by every object of enjoyment; while a man free from envy reapeth perfect ease. He that honoureth those to whom honour is due, attaineth birth in an illustrious line; and he that hath subdued his senses, never cometh by misfortune.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हंचिकॊळ्ळुववनु मत्तु दानि नरनु सुखवन्नु भोगिसुत्तानॆ. मत्तु अहिंसकनु परम आरोग्यवन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -674,6 +785,11 @@ A man whose mind followeth good, after having paid his debt to nature, is on thi
 "Vyasa said, 'There is nothing, O child, in this world harder to practise than charity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मान्यवंतरन्नु मन्निसुववरु महाकुलदल्लि जन्मवन्नु पडॆयुत्तारॆ. जितेंद्रियनु व्यसवनवन्ने पडॆयुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मान्यमानयिता जन्म कुले महति विन्दति।  
@@ -706,6 +822,11 @@ A man whose mind followeth good, after having paid his debt to nature, is on thi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शुभकर्मगळ मेलॆये बुद्धियन्निट्टिरुववनु कालधर्मवु ऒदगिबंदाग आ योगदिंद कल्याणवन्ने हॊंदुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुभानुशयबुद्धिर्हि संयुक्तः कालधर्मणा ।  
@@ -735,6 +856,11 @@ A man whose mind followeth good, after having paid his debt to nature, is on thi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भगवन्! महामुने! परदल्लि यावुदु बहुगुणवादद्दु – दानदर्मगळद्दो अथवा तपस्सिनद्दो? मत्तु इवुगळल्लि यावुदु दुष्करवादुदॆंदु हेळुत्तारॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -771,6 +897,11 @@ _युधिष्ठिरने पूछा—_ भगवन्! महा�
 Men greatly thirst after wealth, and wealth also is gotten with difficulty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “दानक्किंत दुष्करवादुदु पृथ्वियल्लि यावुदू इल्ल. याकॆंदरॆ अर्थद तृष्णॆयु हॆच्चिनदु मत्तु अदु बहुदुःखदिंद दॊरॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानान्न दुष्करं तात पृथिव्यामस्ति किंचन।  
@@ -790,6 +921,11 @@ _व्यासजीने कहा—_ तात! दानसे बढ़�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वीर नररु धनक्कागि तम्म प्रिय प्राणवन्ने परित्यजिसि महारणवन्नु अथवा समुद्रवन्नु अथवा काडन्नु प्रवेशिसुवरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -816,6 +952,11 @@ _व्यासजीने कहा—_ तात! दानसे बढ़�
 Nay, renouncing even dear life itself, heroic men, O magnanimous one, enter into the depths of the sea and the forest for the sake of wealth. For wealth, some betake themselves to agriculture and the tending of kine, and some enter into servitude. Therefore, it is extremely difficult to part with wealth that is obtained with such trouble.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनार्थि मानवरु कॆलवरु कृषि अथवा गोरक्षणॆयन्नु माडुत्तारॆ इन्नु कॆलवु पुरुषरु सेवाकॆलसगळल्लि तॊडगिकॊंडिरुवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृषिगोरक्ष्यमित्येके प्रतिपद्यन्ति मानवाः ।  
@@ -839,6 +980,11 @@ Nay, renouncing even dear life itself, heroic men, O magnanimous one, enter into
 <details><summary>Ganguli</summary>
 
 Since nothing is harder to practise than charity, therefore, in my opinion, even the bestowal of boons is superior to everything.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कष्टपट्टु संपादिसिदुदन्नु परित्यागमाडुवुदु तुंबा कष्टवादुदु. दानक्किंत दुष्करवादुदु इन्नॊंदिल्ल. आदुदरिंद दानवे मेलॆंदु नन्न मत.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -869,6 +1015,11 @@ Since nothing is harder to practise than charity, therefore, in my opinion, even
 <details><summary>Ganguli</summary>
 
 Specially is this to be borne in mind that well-earned gains should, in proper time and place, be given away to pious men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ इदरल्लि विशेषवाद विषयवेनॆंदरॆ न्यायदिंद गळिसिद धनवन्नु पात्रनादवनिगॆ ऒळ्ळॆय देश कालगळल्लि नीडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -902,6 +1053,11 @@ Specially is this to be borne in mind that well-earned gains should, in proper t
 But the bestowal of ill-gotten gains can never rescue the giver from the evil of rebirth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अन्यायवागि गळिसिद धनवन्नु दानधर्म माडुवुदरिंद अदु कर्तारनन्नु महा भयदिंद रक्षिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यायात् समुपात्तेन दानधर्मो धनेन यः।  
@@ -925,6 +1081,11 @@ But the bestowal of ill-gotten gains can never rescue the giver from the evil of
 <details><summary>Ganguli</summary>
 
 It hath been declared, O Yudhishthira, that by bestowing, in a pure spirit, even a slight gift in due time and to a fit recipient, a man attaineth inexhaustible fruit in the next world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! दानवु स्वल्पवादरू पात्रनिगॆ कालदल्लि शुद्धमनस्सिनिंद नीडिदुदारॆ साविन नंतर अनंतफलवन्नु अनुभविसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -954,6 +1115,11 @@ In this connection is instanced the old story regarding the fruit obtained by Mu
 [^g3_3_257_4_n1]: A very small measure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदर कुरितागि, मुद्गलनु हेगॆ ऒंदु अळतॆ अन्नवन्नु परित्यजिसि फलवन्नु पडॆद ऎंब ऒंदु पुरातन इतिहासवन्नु हेळुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -963,6 +1129,11 @@ In this connection is instanced the old story regarding the fruit obtained by Mu
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस विषयमें जानकार लोग इस पुराने इतिहासका उदाहरण दिया करते हैं कि मुद्‌गल ऋषिने एक द्रोण धानका दान करके महान् फल प्राप्त किया था॥३५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि व्रीहिद्रौणिकमाख्यान पर्वदल्लि दानदुष्करत्वकथनदल्लि इन्नूरानल्वत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

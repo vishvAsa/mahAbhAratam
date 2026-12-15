@@ -14,6 +14,11 @@ title_full = "268 स्यूमरश्मि और कपिलका स�
 
 स्यूमरश्मि और कपिलका संवाद—स्यूमरश्मिके द्वारा यज्ञकी अवश्यकर्तव्यताका निरूपण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+स्यूमरश्मि मत्तु कपिलर संवाद: स्यूमरश्मियु यज्ञद अवश्यकतॆयन्नु निरूपिसिदुदु (1-39).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,15 @@ title_full = "268 स्यूमरश्मि और कपिलका स�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Thou hast already explained to me, O grandsire, how the religion of Yoga, which leads to the six well-known attributes, may be adopted and practised without injuring any creature. Tell me, O grandsire, of that religion which leads to both results, viz., Enjoyment and Emancipation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! प्राणिगळिगॆ अहितवागदंतॆ अरु गुणगळन्नु[^bmr_12_260_260_2] ऒदगिसिकॊडुव त्याग मत्तु मोक्ष ई ऎरडक्कू साधनभूतवाद धर्मवु यावुदु ऎन्नुवुदन्नु ननगॆ हेळु. [^bmr_12_260_260_1]
+
+[^bmr_12_260_260_2]: ऐश्वर्य, ध्यान, यशस्सु, श्री, वैराग्य मत्तु धर्म इवु षड्गुणगळु. (दामोदर् सात्वालेकर्) शम-दमादि षड्गुणगळु (गीता प्रॆस्).
+
+[^bmr_12_260_260_1]: योगः (गीता प्रॆस्/भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +73,13 @@ _युधिष्ठिरने पूछा—_ पितामह! प्�
 Amongst these two, viz., the duties of domesticity and those of Yoga, both of which lead to the same end, which is superior?'
 
 "Bhishma said, 'Both courses of duty are highly blessed. Both are extremely difficult of accomplishment. Both are productive of high fruits. Both are practised by those that are admittedly good.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितामह! हॆच्चु अंतरविल्लदिरुव गार्हस्थ्य धर्म मत्तु त्यागधर्म इवॆरडरल्लि यावुदु श्रेयस्करवादुदु?” [^bmr_12_260_260_3]
+
+[^bmr_12_260_260_3]: योगधर्मस्य (गीता प्रॆस्/भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -91,6 +112,11 @@ Amongst these two, viz., the duties of domesticity and those of Yoga, both of wh
 I shall presently discourse to thee on the authoritativeness of both those courses of duty, for dispelling thy doubts about their true import.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ई ऎरडू धर्मगळू महा सौभाग्यवन्नुंटुमाडुववु. आचरिसलु ऎरडू परम कष्टकरवादवुगळु. अय्या! सत्पुरुषरु आचरिसुव इवॆरडू महाफलगळन्नु नीडुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभौ धर्मौ महाभागावुभौ परमदुश्चरौ।  
@@ -114,6 +140,11 @@ _भीष्मजीने कहा—_ राजन्! गार्हस�
 <details><summary>Ganguli</summary>
 
 Listen to me with concentrated attention.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग नानु निनगॆ इवॆरडर प्रमाणगळन्नु वर्णिसुत्तेनॆ. पार्थ! धर्मार्थसंशयगळन्नु होगलाडिसुव इदन्नु एकाग्रचित्तनागि केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -141,6 +172,11 @@ Listen to me with concentrated attention.
 In this connection is instanced the old narrative of the discourse between Kapila and the cow. Listen to it, O Yudhishthira!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! ई विषयदल्लि पुरातन इतिहासवाद कपिल मत्तु गोविन संवादवन्नु उदाहरिसुत्तारॆ. अदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -160,6 +196,11 @@ In this connection is instanced the old narrative of the discourse between Kapil
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पूर्वकालदल्लि वेदानुशासनवु पुराण, शाश्वत मत्तु नित्यवॆंदु मनगंडु नहुषनु त्वष्टनिगागि गवालंभन माडलु उद्युक्तनादनु ऎंदु नावु केळिद्देवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +235,11 @@ It has been heard by us that in days of old when the deity Tvashtri came to the 
 "Kapila said, 'I do not censure the Vedas. I do not wish to say anything in derogation of them. It hath been heard by us that the different courses of duty laid down for the different modes of life, all lead to the same end. The Sannyasin attains to a high end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदे समयदल्लि सत्त्वगुणसंपन्न, उदार स्वभावद, संयमरत, नियताहारी मत्तु ज्ञानवान् कपिलनु कॊल्ललु नियुक्तवागिद्द आ गोवन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां नियुक्तामदीनात्मा सत्त्वस्थः संयमे रतः।  
@@ -213,6 +259,13 @@ It has been heard by us that in days of old when the deity Tvashtri came to the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तम, भयरहित, सुस्थिर, सत्य मत्तु सद्भावयुक्त बुद्धिय अवनु वधॆगॆ नियुक्तवागिद्द आ गोवन्नु नोडि “हा वेद!” ऎंदु हेळि आक्षेपिसिदनु. [^bmr_12_260_260_4]
+
+[^bmr_12_260_260_4]: सतीमशिथिलां सत्यां (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +293,11 @@ It has been heard by us that in days of old when the deity Tvashtri came to the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग स्यूमरश्मि ऎंब यतियु आ गोवन्नु प्रवेशिसि हेळिदनु: “निनगॆ वेदगळ प्रामाण्यदल्लिये संदेहविरुवुदादरॆ इतर धर्मशास्त्रगळन्नु यावुदर आधारद मेलॆ प्रमाणीकरिसलु साध्यवागुत्तदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां गामृषिः स्यूमरश्मि प्रविश्य यतिमब्रवीत्।  
@@ -266,6 +324,11 @@ It has been heard by us that in days of old when the deity Tvashtri came to the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शृतिविज्ञानवन्ने कण्णुगळागुळ्ळ धैर्यशाली तपस्विगळु वेदगळन्नु नित्यज्ञानसंपन्ननाद परमात्मन निःश्वासरूपद वाणियॆंदु मन्निसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपस्विनो धृतिमन्तः श्रुतिविज्ञानचक्षुषः ।  
@@ -285,6 +348,11 @@ It has been heard by us that in days of old when the deity Tvashtri came to the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तृष्णारहितनाद, उद्वेगशून्यनाद, निष्कामनाद मत्तु आरंभरहितनाद परमेश्वरन निःश्वासदिंद हॊरटिरुव वेदगळल्लि विपरीतवाद याव वाक्यगळिवॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -316,6 +384,11 @@ It has been heard by us that in days of old when the deity Tvashtri came to the 
 The forest-recluse also attains to a high end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कपिलनु हेळिदनु: “नानु वेदगळन्नु निंदिसुत्तिल्ल. वेदविरुद्ध मातुगळन्नू ऎंदू आडुवुदिल्ल. प्रत्येक आश्रमगळिगिरुव कर्मगळ गुरियू ऒंदे ऎन्नुवुदन्नु नावु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं वेदान्‌ विनिन्दामि न विवक्ष्यामि कर्हिचित्।  
@@ -339,6 +412,11 @@ _कपिलने कहा—_ मैं न तो वेदोंकी न
 <details><summary>Ganguli</summary>
 
 Both the other two also, viz., the householder and the Brahmacharin, reach the same end.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वपरित्यागियाद संन्यासियू अल्लिगे होगुत्तानॆ. वानप्रस्थियू अल्लिगे होगुत्तानॆ. गृहस्थ-ब्रह्मचारिगळिब्बरू अल्लिगे होगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -366,6 +444,13 @@ Both the other two also, viz., the householder and the Brahmacharin, reach the s
 All the four modes of life have always been regarded as Deva-yana ways.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई नाल्कन्नू देवयानद नाल्कु शाश्वत मार्गगळॆंब मतविदॆ. अवुगळल्लि श्रेष्ठतॆ-कनिष्ठतॆगळु मत्तु बलाबलगळु अवुगळ फलवन्नु आधरिसिवॆ.[^bmr_12_260_260_5]
+
+[^bmr_12_260_260_5]: देवयानक्कॆ व्याख्यानकाररु आत्मसाक्षात्कारकर्तृगळॆंदु अर्थमाडिद्दारॆ. देवं आत्मनं यांति एभिः इति देवयानाः – यावुदरिंद आत्मनन्नु हॊंदबहुदो अदु देवयान. नाल्कू आश्रमगळिगू देवयानगळॆंदे हॆसरु. आया आश्रमगळ फलगळन्नु व्याख्यानकाररु गंथांतरदल्लि उद्धरिसिद्दारॆ: संन्यासी मोक्षमाप्नोति ब्रह्मलोकं वनी तथा।   स्वर्लोकमृषिलोकं च गृहस्थब्रह्मचारिणौ।।   संन्यासिगॆ नेरवागि मोक्षप्राप्ति. उळिद आश्रमिगळिगॆ उत्तम लोकगळु प्राप्तियाद नंतर मोक्षप्राप्ति. (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवयाना हि पन्थानश्चत्वारः शाश्वता मताः।  
@@ -391,6 +476,15 @@ All the four modes of life have always been regarded as Deva-yana ways.
 The relative strength or weakness of these, as represented by their relative superiority or inferiority, hath been declared in the character of their respective ends. --Knowing these, accomplish acts which lead to heaven and other blessings,--this is a Vedic declaration.--Do not accomplish acts,--this also is another binding declaration of the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ऎल्लवुगळ गुरियन्नु चॆन्नागि तिळिदुकॊंडु कर्मगळन्नु आरंभिसबेकु ऎंब वैदिक मतविदॆ[^bmr_12_260_260_6]. मत्तॊंदु कडॆयल्लि सिद्धांतभूत श्रुतियु कर्मगळन्नु आरंभिसले कूडदु ऎंदू हेळुत्तदॆ[^bmr_12_260_260_7].
+
+[^bmr_12_260_260_6]: कर्मगळन्नु माडबेकॆन्नुवुदर कुरितु प्रजापतिय वचनवु हीगिदॆ: त्रयीविद्यां ब्रह्मचर्यं प्रजातिं श्रद्धां तपो यज्ञ मनुप्रदानम्।   य एतानि कुर्वते तैरित्सहस्यो रजोभूता ध्वंसतेऽन्यत्प्रशंसम्।।   (भारत दर्शन)
+
+[^bmr_12_260_260_7]: कर्मवन्नु माडकूडदॆन्नुवुदक्कॆ वार्तिककाररु उदाहरिसिरुव भल्लविशाखावचनवु हीगिदॆ: त्याग एव हि सर्वेषु मोक्षसाधनमुत्तमम्।   त्यजतैव हि विज्ञेयं त्यक्तुः प्रत्यक्षरं पदम्।।   (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विदित्वा सर्वार्थानारभेतेति वैदिकम्।  
@@ -414,6 +508,15 @@ The relative strength or weakness of these, as represented by their relative sup
 <details><summary>Ganguli</summary>
 
 If abstention from acts be meritorious, then their accomplishment must be exceedingly reprehensible.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्ममाडुवुदरल्लि दोषविदॆ. कर्ममाडदे इरुवुदरल्लि इन्नू हॆच्चिन दोषविदॆ[^bmr_12_260_260_9]. शास्त्रगळ निलुवुगळु हीगिरुवाग बलाबलगळन्नु तिळिदुकॊळ्ळुवुदे कष्टवागुत्तदॆ. [^bmr_12_260_260_8]
+
+[^bmr_12_260_260_9]: कर्म न करनॆसे कॊई दॊष नहीं हॊता, परंतु यज्ञ आदि कर्मॊंके अनुष्ठान करनॆसॆ हिंसा आदिसॆ बहुतॆरॆ दॊष हुआ करतॆ हैं। (दामोदर् सात्वालेकर्).
+
+[^bmr_12_260_260_8]: अनालंभे ह्यदोषः स्यादालंभे दोष उत्तमः।   (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -445,6 +548,11 @@ If abstention from acts be meritorious, then their accomplishment must be exceed
 <details><summary>Ganguli</summary>
 
 When the scriptures stand thus, the strength or weakness of particular declarations must be very difficult to ascertain. If thou knowest of any course of duty which is superior to the religion of harmlessness, and which depends upon direct evidence instead of that of the scriptures, do thou then discourse to me upon it.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अहिंसॆये परम धर्म. अदक्किंतलू प्रत्यक्ष शृतिवाक्यवु बेरॆ यावुदादरू इद्दरॆ अदन्नु हेळु. आ वाक्यगळु अशास्त्रीयवॆंदु त्यजिसबेकागिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -479,6 +587,11 @@ When the scriptures stand thus, the strength or weakness of particular declarati
 [^g12_12_268_3_n1]: Deva-yanah is explained by the commentator as Devam atmanam janti ebhiriti, i.e., those by which the Soul is reached. The relative strength or weakness of the four modes of life hath been thus indicated. The Sannyasin attains to Moksha or Emancipation; the forest recluse to the region of Brahman; the house-holder attains to heaven (region of the deities presided over by Indra) and the Brahmacharin attains to the region of the Rishis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्यूमरश्मियु हेळिदनु: “श्रुतियु सततवू स्वर्गवन्नु बयसि यज्ञमाडु ऎंदु हेळुत्तदॆ. मॊदलु फलवन्नु कल्पिसिकॊंडु नंतर यज्ञवन्नु प्रारंभिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वर्गकामो यजेतेति सततं श्रूयते श्रुतिः।  
@@ -502,6 +615,11 @@ _स्यूमरश्मिने कहा—_ ‘स्वर्गकी 
 <details><summary>Ganguli</summary>
 
 "Syumarasmi said, 'One should perform sacrifice from desire of heaven,--this Sruti is constantly heard by us. Thinking first of the fruit (that is to be attained), one makes preparations for sacrifice. Goat, horse, cow, all species of birds, domestic or wild, and herbs and plants, are food of (other) living creatures. This is heard by us. Food again has been directed to be taken day after day morning and evening.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरि, कुदुरॆ, आडु, हसु, पक्षिगळु, ग्रामगळल्लिरुव मत्तु अरण्यगळल्लिरुव ओषधिगळु – इवु प्राणक्कॆ अन्नगळॆंदु श्रुतियिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -529,6 +647,11 @@ _स्यूमरश्मिने कहा—_ ‘स्वर्गकी 
 Then again the Sruti declares that animals and grain are the limbs of Sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये प्रतिनित्यवू सायंकाल-प्रातःकालगळल्लि आहारवन्नु सेविसबेकॆंदू, पशुगळु मत्तु धान्यगळु यज्ञद अंगगळॆंदू श्रुतियिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैवान्नं ह्यहरहः सायंप्रातर्निरूप्यते ।  
@@ -548,6 +671,11 @@ Then again the Sruti declares that animals and grain are the limbs of Sacrifice.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रजापतियु यज्ञदॊंदिगॆ यज्ञांगगळन्नू कल्पिसिदनु. प्रभु प्रजापतियु इवुगळिंदले देवतॆगळिगागि यज्ञवन्नु माडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -580,6 +708,13 @@ Then again the Sruti declares that animals and grain are the limbs of Sacrifice.
 The Lord of the universe created them along with Sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एळु एळु प्रकारद ग्राम्य मत्तु अरण्य प्राणिगळल्लि[^bmr_12_260_260_10] ऒंदु मत्तॊंदक्किंत श्रेष्ठवादुदु. यज्ञगळल्लि यूपक्केरिसिद प्राणिगळन्नु “उत्तम” ऎंब संज्ञॆयिंद करॆयुत्तारॆ.
+
+[^bmr_12_260_260_10]: सप्त ग्राम्य पशुगळु: गौरजो मानुषोऽश्वश्च मेषाश्वतरगर्द भाः।   ग्राम्याः सप्त समाख्याताः पशवः सधुवेदिभिः।।   हसु, कुरि, मनुष्य, कुदुरॆ, आडु, हेसरगत्तॆ मत्तु कत्तॆ – इवु एळु ग्राम्य पशुगळु. सिंहा व्याघ्रा वराहाश्च महिषा वारणास्तथा।   ऋक्षाश्च वानराश्चैव सप्तारण्याः प्रकीर्तिताः।।   सिंहगळु, हुलिगळु, काडुहंदिगळु, काडॆम्मॆगळु, आनॆगळु, करडिगळु, मत्तु कपिगळु – ई ऎळू अरण्य पशुगळु. (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदन्योन्यवराः सर्वे प्राणिनः सप्त सप्तधा।  
@@ -599,6 +734,11 @@ The Lord of the universe created them along with Sacrifice.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदिनवरु मत्तु अवरिगिंतलू हिंदिनवरु इवुगळन्नु यज्ञद अंगगळॆंदु तिळिदिद्दरु. आदुदरिंद याव विद्वांसनु ताने तन्न शक्तिगनुसारवागि यज्ञवन्नु माडदे इद्दानु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -623,6 +763,13 @@ The Lord of the universe created them along with Sacrifice.
 <details><summary>Ganguli</summary>
 
 The puissant Lord of all creatures caused the deities to perform sacrifices with their aid. Altogether seven (domestic) and seven (wild) animals are indicated as fit for sacrifice. Instead of all being equally fit, each succeeding one is inferior to each preceding one. The Vedas again declare that the whole universe is appointed for sacrifice. Him also that is called Purusha the Vedas have appointed for the same purpose. This again hath been sanctioned by men of remote and remoter times. What man of learning is there that does not select, according to his own ability, individuals from among living creatures for sacrifice? The inferior animals, human beings, trees, and herbs, all wish for the attainment of heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पशुगळु, मनुष्यरु, वृक्षगळु मत्तु ओषधिगळु ऎल्लवू स्वर्गवन्ने बयसुत्तवॆ. आदरॆ यज्ञविल्लदे स्वर्गविल्ल.[^bmr_12_260_260_11]
+
+[^bmr_12_260_260_11]: यज्ञवु स्वर्गप्रापकवादुदरिंद इल्लि हिंसॆय प्रश्नॆये इल्ल. न वा उ वेतस्मिंद्रियसे नरिष्यसि देवागुं इदेषि पथिभिः सुगेभिः – ऎंब वेदमंत्रवू यज्ञकर्मदिंद प्राणिगळिगॆ हिंसॆयागुवुदिल्ल ऎन्नुवुदन्नु दृढपडिसुत्तदॆ. (भारत दर्शन)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -650,6 +797,11 @@ The puissant Lord of all creatures caused the deities to perform sacrifices with
 There is no means, however, except sacrifice, by which they can obtain the fruition of that desire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ओषधिगळु, पशुगळु, वृक्षगळु, बळ्ळिगळु, तुप्प, हालु, मॊसरु, हविस्सु, भूमि, दिक्कुगळु, श्रद्धॆ मातु काल – ई हन्नॆरडू यज्ञद अंगगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ओषध्यः पशवो वृक्षा वीरुदाज्यं पयो दधि।  
@@ -673,6 +825,13 @@ There is no means, however, except sacrifice, by which they can obtain the fruit
 <details><summary>Ganguli</summary>
 
 The deciduous herbs, animals, trees, creepers, clarified butter, milk, curds, meat and other approved things (that are poured on the sacrificial fire), land, the points of the compass, faith, and time which brings up the tale of twelve, the Richs, the Yajuses, the Samans, and the sacrificer himself bringing up the tale to sixteen, and Fire which should be known as the householder,--these seventeen are said to be the limbs of sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋग्वेद, यजुर्वेद, सामवेद मत्तु यजमान इवु सेरि यज्ञांगगळु हदिनारागुत्तवॆ. गार्हपत्याग्नियु हदिनेळने यज्ञांग ऎंदु हेळिद्दारॆ. इवु यज्ञगळ अंगगळु मत्तु यज्ञवे विश्वद मूल ऎंदु श्रुतियिदॆ[^bmr_12_260_260_12].
+
+[^bmr_12_260_260_12]: These are said to be the limbs of a sacrifice and the foundations of the sacrifice (Bibek Debroy).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -700,6 +859,13 @@ The deciduous herbs, animals, trees, creepers, clarified butter, milk, curds, me
 <details><summary>Ganguli</summary>
 
 Sacrifice, the Sruti declares, is the root of the world and its course. With clarified butter, milk, curds, dung, curds mixed with milk, skin, the hair in her tail, horns, and hoofs, the cow alone is able to furnish all the necessaries of sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तुप्प, हालु, मॊसरु, सगणि, ऒडॆद हालिन गड्डॆ, चर्म, बालद कूदलुगळु, कॊंबु मत्तु गॊरसु – इवुगळिंद गोयज्ञवन्नु माडुत्तारॆ. हीगॆ प्रत्येक यज्ञक्कॆ प्रत्येक वस्तुगळन्नु संग्रहिसबेकागुत्तदॆ[^bmr_12_260_260_13].
+
+[^bmr_12_260_260_13]: Clarified butter, milk, curds mixed with sugar, skin, hair, horns and hooves – a cow can provide everything for a sacrifice. Each of these is a recommended object. (Bibek Debroy)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -737,6 +903,11 @@ Sacrifice, the Sruti declares, is the root of the world and its course. With cla
 Particular ones amongst these that are laid down for particular sacrifices, coupled with Ritwijas and presents (to the priests themselves and other Brahmanas) together sustain sacrifices. By collecting these things together, people accomplish sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दक्षिणॆगळॊंदिगॆ ऋत्विजरु यज्ञवन्नु निर्वहिसुत्तारॆ. ई ऎल्ल वस्तुगळन्नू संग्रहिसि यज्ञवु नडॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञं वहन्ति सम्भूय सहर्त्विग्भिः सदक्षिणैः।  
@@ -768,6 +939,11 @@ Particular ones amongst these that are laid down for particular sacrifices, coup
 This Sruti, consistent with the truth, is heard that all things have been created for the performance of sacrifice. It was thus that all men of ancient time set themselves to the performance of sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यज्ञक्कागिये ऎल्लवू सृष्टिसल्पट्टिवॆ ऎंदु श्रुतिये हेळुत्तदॆ. हीगॆ हिंदिन मत्तु अदक्कू हिंदिन मानवरु यज्ञदल्लिये प्रवृत्तरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञार्थानि हि सृष्टानि यथार्था श्रूयते श्रुतिः।  
@@ -791,6 +967,13 @@ This Sruti, consistent with the truth, is heard that all things have been create
 <details><summary>Ganguli</summary>
 
 As regards that person, however, who performs sacrifices because of the conviction that sacrifices should be performed and not for the sake of fruit or reward, it is seen that he does not injure any creature or bear himself with hostility to anything, or set himself to the accomplishment of any worldly task.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ यज्ञमाडुवुदु तन्न कर्तव्यवॆंदु याव फलवन्नू अपेक्षिसदे यज्ञमाडुववनु हिंसिसुवुदू इल्ल, यारिगू द्रोहवन्नॆसगुवुदिल्ल मत्तु अहंकार पूर्वकवागि याव कर्मवन्नू आरंभिसुवुदिल्ल.[^bmr_12_260_260_14]
+
+[^bmr_12_260_260_14]: However, there are some who do not wish to cause any injury or lead to any violence. They perform sacrifices because of conviction and not because they desire the fruits of sacrifices. (Bibek Debroy)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -818,6 +1001,11 @@ As regards that person, however, who performs sacrifices because of the convicti
 Those things that have been named as the limbs of sacrifice, and those other things that have been mentioned as required in sacrifices and that are indicated in the ordinances, all uphold one another (for the completion of sacrifices) when used according to the approved ritual.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई यज्ञांगगळु मत्तु यज्ञ सामग्रिगळु विधिपूर्वकवागि यज्ञदल्लि विनियोगिसल्पट्टाग अवु परस्पर धारणॆमाडिकॊंडिरुत्तवॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञाङ्गान्यपि चैतानि यज्ञोक्तान्यनुपूर्वशः ।  
@@ -841,6 +1029,11 @@ Those things that have been named as the limbs of sacrifice, and those other thi
 <details><summary>Ganguli</summary>
 
 I behold also the Smritis compiled by he Rishis, into which the Vedas have been introduced. Men of learning regard them as authoritative in consequence of their following the Brahmanas. Sacrifices have the Brahmanas for that progenitor, and truly they rest upon the Brahmanas. The whole universe rests upon sacrifice, and sacrifice rests upon the universe. The syllable Om is the root from which the Vedas have sprung.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदगळु प्रतिष्ठितवागिरुव ऋषिप्रोक्त धर्मशास्त्रवन्नु नानु नोडिद्देनॆ. ब्राह्मणर कर्मवन्नु तोरिसिकॊडुव अवुगळन्नु विद्वांसरु प्रमाणगळॆंदु नोडुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -868,6 +1061,13 @@ I behold also the Smritis compiled by he Rishis, into which the Vedas have been 
 (Every rite, therefore, should commence with the utterance of that syllable of vast import).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनिंद यज्ञवु उत्पत्तियागुत्तदॆ[^bmr_12_260_260_15] मत्तु ब्राह्मणनिगे इदु अर्पितवागुत्तदॆ. सर्व जगत्तू यज्ञवन्ने अनुसरिसुत्तदॆ. यज्ञवु जगत्तन्नु अनुसरिसुत्तदॆ.
+
+[^bmr_12_260_260_15]: वेदद ब्राह्मणभागदिंदले यज्ञवु प्रकटगॊंडिदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणप्रभवो यज्ञो ब्राह्मणार्पण एव च।  
@@ -893,6 +1093,11 @@ I behold also the Smritis compiled by he Rishis, into which the Vedas have been 
 Of him who has uttered for him the syllables Om, Namas, Swaha, Svadha, and Vashat, and who has, according to the extent of his ability, performed sacrifices and other rites, there is no fear in respect of next life in all the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन योनियाद ॐ, नमः, स्वाहा, स्वधा मत्तु वषट् – इवुगळन्नु यथाशक्तियागि हेळल्पडुव यज्ञवु सांगोपांगवागि आदंतागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ओमिति ब्रह्मणो योनिर्नमः स्वाहा स्वधा वषट्।  
@@ -913,6 +1118,11 @@ Of him who has uttered for him the syllables Om, Namas, Swaha, Svadha, and Vasha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ यज्ञमाडिदवनिगॆ मूरु लोकगळल्लियू इतररिंद भयविरुवुदिल्ल. हीगॆंदु वेदगळु हेळुत्तवॆ. सिद्धरू, परम ऋषिगळू हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तस्य त्रिषु लोकेषु परलोकभयं विदुः।  
@@ -932,6 +1142,13 @@ Of him who has uttered for him the syllables Om, Namas, Swaha, Svadha, and Vasha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऋग्वेद, यजुर्वेद, सामवेद मत्तु विधिविहितवाद स्तोभगळु[^bmr_12_260_260_16] यारल्लि इरुववो अवने निजवाद द्विजनु.
+
+[^bmr_12_260_260_16]: सामगानक्कॆ संबंधिसिद हाऽऽयि, हाऽऽवु इत्यादि स्तोभगळु (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -955,6 +1172,11 @@ Of him who has uttered for him the syllables Om, Namas, Swaha, Svadha, and Vasha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्विज! अग्न्याधान, सोमयाग मत्तु इतर महायज्ञगळिंद याव फलवु उंटागुत्तदॆयॆन्नुवुदन्नु भगवत्स्वरूपनाद नीनु चॆन्नागि तिळिदिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्न्याधेये यद् भवति यच्च सोमे सुते द्विज।  
@@ -974,6 +1196,11 @@ Of him who has uttered for him the syllables Om, Namas, Swaha, Svadha, and Vasha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! आदुदरिंद ब्राह्मणनादवनु एनन्नू योचिसदे यज्ञ माडबेकु मत्तु माडिसबेकु. स्वर्गवन्नु बयसि यज्ञमाडुववनिगॆ स्वर्गद महाफलवु दॊरॆयुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1002,6 +1229,13 @@ Thus say the Vedas, and sages crowned with ascetic success, and the foremost of 
 I say, for this reason, one should sacrifice and assist at other people's sacrifices, without scruples of any kind. One who performs such sacrifices as lead to heaven (such as Jyotishtoma, etc.) obtains high rewards hereafter in the form of heavenly beatitude. This is certain, viz., that they who do not perform sacrifices have neither this world nor the next. They who are really conversant with the declarations of the Vedas regard both kinds of declarations (viz., those that incite to acts and those that preach abstention) as equally authoritative.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यज्ञवन्नु माडदवनिगॆ ऐहिक सुखवागली पारलौकिक सुखवागली इल्लवॆन्नुवुदु निश्चय. वेदवादवन्नु तिळिदिरुववनु ऎरडक्कू[^bmr_12_260_260_17] प्रमाणगळिवॆयॆन्नुवुदन्नु तिळिदिरुत्तानॆ.”
+
+[^bmr_12_260_260_17]: प्रवृत्ति मत्तु निवृत्तिमार्गगळॆरडक्कू (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नायं लोकोऽस्त्ययज्ञानां परश्चेति विनिश्चयः।  
@@ -1011,6 +1245,11 @@ I say, for this reason, one should sacrifice and assist at other people's sacrif
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यह निश्चय है कि जो यज्ञ नहीं करते हैं, ऐसे पुरुषोंके लिये न तो यह लोक सुखदायक होता है और न स्वर्ग ही। जो वेदोक्त विषयोंके जानकार हैं, वे प्रवृत्ति और निवृत्ति—दोनोंको ही प्रमाणभूत मानते हैं॥४०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि गोकपिलीय ऎन्नुव इन्नूराअरवत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

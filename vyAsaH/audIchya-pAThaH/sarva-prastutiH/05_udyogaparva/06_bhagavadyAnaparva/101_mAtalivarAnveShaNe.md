@@ -14,6 +14,11 @@ title_full = "101 गरुडलोक तथा गरुडकी संत�
 
 गरुडलोक तथा गरुड़की संतानोंका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नारदनु मातलिगॆ पक्षिगळ लोकवन्नु तोरिसिदुदु (1-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "101 गरुडलोक तथा गरुडकी संत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “ई लोकवु पन्नगगळन्नु तिन्नुव सुपर्ण पक्षिगळद्दु. अवरिगॆ विक्रमवन्नु तोरिसुवल्लि, संचारदल्लि मत्तु भारवन्नु हॊरुवुदरल्लि परिश्रमवॆन्नुवुदे इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -61,6 +71,13 @@ _नारदजी कहते हैं—_ मातले! यह सर्
 <details><summary>Ganguli</summary>
 
 "Narada said, 'This region belongeth to the birds, all of whom possess excellent feathers. They all subsist on snakes. They never feel any fatigue in putting forth their prowess, or in making journeys, or in bearing burthens. This race, O charioteer, hath multiplied from the six sons of Garuda. They are Sumukha, Sunaman, Sunetra, Suvarchas, Suanch and that prince of birds called Suvala. Born of Kasyapa's line and enhancing the glory of Vinata's race, many winged creatures, the foremost of their species, have by begetting children founded and increased a thousand dynasties of birds, all endued with nobility of blood.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूत! मातलि! ई कुलवु वैनतेयन आरु पुत्ररिंद नडॆदिदॆ: सुमुख, सुनाम, सुनेत्र, सुवर्चस, सुरूप मत्तु पक्षिराज सुबल.
+
+विनतॆय कुलकर्तृगळागि हुट्टि ई पक्षिराजरु तम्म जातियन्नु सहस्रारु नूरारु संख्यॆगळल्लि वर्धिसिदरु. हागॆ विविध जातिगळ कश्यपन वंशवन्नु वृद्धिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -107,6 +124,11 @@ _नारदजी कहते हैं—_ मातले! यह सर्
 All these creatures are endued with great prosperity, have the auspicious whirl called Sreevatsa, possess great wealth, and are inspired with great might.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवरॆल्लरू श्रीयिंद कूडिदवरु, ऎल्लरू श्रीवत्सलक्षणरु, ऎल्लरू श्रीयन्नु बयसुववरु मत्तु अति उन्नत भारवन्नु हॊरबल्लवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे ह्येते श्रिया युक्ताः सर्वे श्रीवत्सलक्षणाः।  
@@ -130,6 +152,11 @@ All these creatures are endued with great prosperity, have the auspicious whirl 
 <details><summary>Ganguli</summary>
 
 By their acts they may be said to belong to the Kshatriya order, but they are all without any compassion, subsisting as they do on snakes. They never attain to spiritual enlightenment in consequence of their preying on their kinsmen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्मदल्लि अवरु क्षत्रियरॆनिसिकॊंडरू करुणॆयिल्लदे नागगळन्नु भोजिसुत्तारॆ. तम्म दायादिगळ नाशक्कॆ कर्तृगळागिरुवुदरिंद अवरिगॆ ब्राह्मण्यवु दॊरॆयुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -168,6 +195,11 @@ By their acts they may be said to belong to the Kshatriya order, but they are al
 I will now enumerate the chiefs by their names, listen to me, O Matali. This race is much regarded in consequence of the favour that, is shown to it by Vishnu. They all worship Vishnu, and Vishnu is their protector. Vishnu always dwelleth in their hearts, and Vishnu is their great refuge.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातलि! इवरल्लि प्रधानरादवर हॆसरुगळन्नु हेळुत्तेनॆ. केळु. विष्णुविन परिग्रहवन्नु पडॆदिदॆयॆंदु ई कुलवु श्लाघनीयवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नामानि चैषां वक्ष्यामि यथा प्राधान्यतः शृणु।  
@@ -193,6 +225,11 @@ I will now enumerate the chiefs by their names, listen to me, O Matali. This rac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विष्णुवे इवर देवतॆ. विष्णुवे इवर परायण. अवर हृदयदल्लि सदा विष्णुविरुत्तानॆ. विष्णुवे इवर सदा गति.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -229,6 +266,13 @@ I will now enumerate the chiefs by their names, listen to me, O Matali. This rac
 <details><summary>Ganguli</summary>
 
 These then are their names--Suvarnachuda, Nagasin Daruna, Chandatundaka, Anala, Vaisalaksha, Kundalin, Pankajit, Vajraviskambha, Vainateya, Vamana, Vatavega, Disachakshu, Nimisha, Animisha, Trirava, Saptarava, Valmiki, Dipaka, Daityadwipa, Saridwipa, Sarasa, Padmaketana, Sumukha, Chitraketu, Chitravara, Anagha, Meshahrit, Kumuda, Daksha, Sarpanta, Somabhojana, Gurubhara, Kapota, Suryanetra, Chirantaka, Vishnudharman, Kumara, Parivarha, Hari, Suswara, Madhuparka, Hemavarna, Malaya, Matariswan, Nisakara and Divakara. These sons of Garuda that I name dwell in only a single province of this region. I have mentioned those only that have won distinction by might, fame and achievements.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुवर्णचूड, नागाशी, दारुण, चंडतुंडक, अनल, अनिल, विशालाक्ष, कुंडली, काश्यपि. द्वजविष्कंभ, वैनतेय, वामन, वातवेग, दिशाचक्षु, निमेष, निमिष, त्रिवार, सप्तवार, वाल्मीकि, द्वीपक, दैत्यद्वीप, सरिद्वीप, सरस, पद्मकेसर, सुमुख, सुखकेतु, चित्रबर्ह, अनघ, मेघकृत्, कुमुद, दक्ष, सर्पांत, सोमभोजन, गुरुभार, कपोत, सूर्यनेत्र, चिरांतक, विष्णुधन्वा, कुमार, परिबर्ह, हरि, सुस्वर, मधुपर्क, हेमवर्ण, मलय, मातरि, निशाकर, मत्तु दिवाकर.
+
+नानु हेळिद गरुडन ई मक्कळु इदे प्रदेशदल्लि वासिसुत्तारॆ. यसस्सु, कीर्ति मत्तु शक्तियल्लि प्रधानरागिरुववर हॆसरुगळन्नु मात्र हेळिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -268,6 +312,11 @@ These then are their names--Suvarnachuda, Nagasin Daruna, Chandatundaka, Anala, 
 If thou likest none here, come, we will go hence, O Matali. I will take thee to another region where thou mayest find an eligible husband for thy daughter.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातली! इल्लि निनगॆ यारू इष्टवागदे इद्दरॆ बा होगोण. निन्नन्नु इन्नॊंदु देशक्कॆ करॆदुकॊंडु होगुत्तेनॆ. अल्लि निन्न मगळिगॆ इष्टवागुव वरनु सिगबहुदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यत्र न रुचिः काचिदेहि गच्छाव मातले।  
@@ -277,6 +326,11 @@ If thou likest none here, come, we will go hence, O Matali. I will take thee to 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मातले! यदि इनमें तुम्हारी कोई रुचि न हो तो आओ, अन्यत्र चलें। अब मैं तुम्हें उस स्थानपर ले जाऊँगा, जहाँ तुम्हें कोई-न-कोई वर अवश्य मिल जायगा॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि मातलिवरान्वेषणॆयल्लि तॊंभत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

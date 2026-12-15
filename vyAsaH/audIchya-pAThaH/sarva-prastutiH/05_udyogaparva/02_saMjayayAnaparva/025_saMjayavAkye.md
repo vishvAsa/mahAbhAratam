@@ -14,6 +14,11 @@ title_full = "025 संजयका युधिष्ठिरको धृत
 
 संजयका युधिष्ठिरको धृतराष्ट्रका संदेश सुनाना एवं अपनी ओरसे भी शान्तिके लिये प्रार्थना करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धृतराष्ट्रन संदेशवन्नु नेरवागि हेळॆंदु युधिष्ठिरनु केळलु संजयनु पांडवरु धर्मिष्ठरु, अवरु ज्ञातिवधॆगॆ कारणरागबारदु, आदुदरिंद शांतियिंद इरबेकॆंबुदे राज मत्तु भीष्मर मतवॆंदु वरदिमाडिदुदु (1-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "025 संजयका युधिष्ठिरको धृत
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Here are met the Pandavas and the Srinjayas, and Krishna, and Yuyudhana and Virata, O son of the Suta Gavalgana, tell us all that Dhritarashtra hath directed thee to say.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “गावल्गणे! सूतपुत्र! पांडवरु, सृंजयरु, जनार्दन, युयुधान, विराटरु इल्लि सेरिद्दारॆ. धृतराष्ट्रनु निनगॆ एनु हेळि कळुहिसिद्दानो अदन्नु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -79,6 +89,11 @@ _युधिष्ठिर बोले—_ गवल्गणकुमार 
 "Sanjaya said, 'I greet Yudhishthira, and Vrikodara and Dhananjaya, and the two sons of Madri, and Vasudeva the descendant of Sura, and Satyaki, and the aged ruler of the Panchalas, and Dhrishtadyumna, the son of Prishata. Let all listen to the words I say from a desire for the welfare of the Kurus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “अजातशत्रु, वृकोदर, धनंजय, माद्री सुतरु, शौरि वासुदेव, युयुधान, चेकितान, विराट, पांचालर वृद्ध अधिपति, पार्षत धृष्टद्युम्न, मत्तु याज्ञसेनि ऎल्लरिगू, कुरुगळ ऒळ्ळॆयदन्ने बयसि हेळुव, नन्न ई मातुगळन्नु केळलु आमंत्रिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजातशत्रुं च वृकोदरं च  
@@ -110,6 +125,11 @@ _संजय बोला—_ मैं अजातशत्रु युध�
 <details><summary>Ganguli</summary>
 
 King Dhritarashtra, eagerly welcoming the chance of peace, hastened the preparation of my car for this journey here. Let it be acceptable to king Yudhishthira with his brothers and sons and relations.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शांतियन्नु स्वागतिसुत्ता राजा धृतराष्ट्रनु अवसर माडि नन्न रथवन्नु आयोजिसिदनु. भ्रातृगळॊंदिगॆ, पुत्ररॊंदिगॆ, मत्तु स्वजन राजरॊंदिगॆ पांडवरिगॆ शांतिये बेकॆंदॆनिसलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -146,6 +166,11 @@ King Dhritarashtra, eagerly welcoming the chance of peace, hastened the preparat
 Let the son of Pandu prefer peace. The sons of Pritha are endowed with every virtue with steadiness and mildness and candour. Born in a high family, they are humane, liberal, and loath to do any act which would bring on shame. They know what is proper to be done.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थरु सर्वधर्मगळिंद समोपेतरागिद्दारॆ. नडतॆयल्लि मार्दवविदॆ. आर्जवविदॆ. उत्तम कुलदल्लि जनिसिद्दारॆ. सुळ्ळन्ने आडुवुदिल्ल. नाचिकॆयन्नु तरुव कर्मगळन्नु निश्चयवागियू निषेधिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वैर्धर्मैः समुपेतास्तु पार्थाः  
@@ -178,6 +203,11 @@ Let the son of Pandu prefer peace. The sons of Pritha are endowed with every vir
 <details><summary>Ganguli</summary>
 
 A base deed is not befitting you, for you are so high-minded, and have such a terrible following of troops. If you committed a sinful act, it would be a blot on your fair name, as a drop of collyrium on a white cloth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीवु हीन कर्मगळल्लि तॊडगुवुदिल्ल. सत्वयुतराद निमगॆ भयंकर सेनॆगळ बॆंबलविदॆ. नीवु एनादरू पापकृत्यवन्नॆसगिदरॆ अदु बिळी बट्टॆय मेलॆ बिद्द काडिगॆयंतॆ निम्म शुद्ध हॆसरिगॆ कळंकवन्नु तरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -214,6 +244,11 @@ A base deed is not befitting you, for you are so high-minded, and have such a te
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तिळिदू यारुताने सर्ववू क्षयवागुवुदन्नु नोडलु प्रजॆगळॆल्लरन्नू नाशपडिसबल्ल, पापकार्यवन्नु माडलु तॊडगुत्ताने?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,6 +290,11 @@ A base deed is not befitting you, for you are so high-minded, and have such a te
 Who could knowingly be ever guilty of an act, which would result in universal slaughter, which would be sinful and lead to hell,--an act consisting in the destruction (of men), an act the result of which, whether it be victory or defeat, is or the self-same value?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ज्ञातिकार्यवन्नु माडुववरे धन्यरु. तम्म उपकृष्ट जीवितवन्नु त्यजिसलु सिद्धरागिरुव अवरे कुरुगळिगॆ नियतराद निजवाद पुत्ररु, सुहृदयरु मत्तु बांधवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वै धन्या यैः कृतं ज्ञातिकार्यं  
@@ -287,6 +327,11 @@ Who could knowingly be ever guilty of an act, which would result in universal sl
 <details><summary>Ganguli</summary>
 
 Blessed are they that have served their relative's cause. They are the true sons and friends and relatives (of Kuru's race) who would lay down life, life which is liable to be abused by misdeeds, in order to ensure the welfare of the Kurus. If you, ye sons of Pritha, chastise the Kurus, by defeating and slaying all your foes,--that subsequent life of yours would be equivalent to death, for what, in sooth, is life after having killed all your kinsfolk?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ नीवु पार्थरु निम्म द्वेषिगळन्नु सोलिसि कॊंदु कुरुगळन्नु आळिदरॆ अनंतरद निम्म जीवनवु मृत्युविनंतॆये इरुवुदिल्लवे? ज्ञातिवधॆयन्नु माडि नंतरद जीवनवु साधुवागिरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -329,6 +374,11 @@ Blessed are they that have served their relative's cause. They are the true sons
 Who, even if he were Indra himself with all the gods on his side, would be able to defeat you who are aided by Kesava and Chekitanas, and Satyaki, and are protected by Dhrishtadyumna's arms?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारुताने - अवनु देवतॆगळन्नॆल्ल सचिवरन्नागिसिकॊंडु इंद्रने आगिद्दरू - केशव, चेकितान, सात्यकि, पार्षतर बाहुगळिंद रक्षिसल्पट्ट निम्मन्नु सोलिसलु शक्यरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 को ह्येव युष्मान् सह केशवेन  
@@ -363,6 +413,11 @@ Who, even if he were Indra himself with all the gods on his side, would be able 
 Who again, O king, can defeat in battle the Kurus who are protected by Drona and Bhishma, and Aswatthaman, and Salya, and Kripa and Karna with a host of Kshatriya kings?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हागॆये द्रोण, भीष्म, अश्वत्थाम, शल्य, कृप, कर्ण मत्तु इतर भूमिपालरिंद रक्षितराद कुरुगळन्नु यारुताने सोलिसबल्लरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 को वा कुरून् द्रोणभीष्माभिगुप्ता-  
@@ -390,6 +445,11 @@ Who again, O king, can defeat in battle the Kurus who are protected by Drona and
 <details><summary>Ganguli</summary>
 
 Who, without loss to himself, is able to slay the vast force assembled by Dhritarashtra's son? Therefore it is, that I do not see any good either in victory or in defeat. How can the sons of Pritha, like base persons of low lineage, commit an act of unrighteousness?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तनगॆ नष्टमाडिकॊळ्ळदे यारुताने राजा धार्तराष्ट्रन महा सेनॆयन्नु संहरिसलु शक्त? आदुदरिंद नानु जयदल्लियागली पराजयदल्लियागली श्रेयस्सन्नु काणुत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -430,6 +490,13 @@ Who, without loss to himself, is able to slay the vast force assembled by Dhrita
 Therefore, I appease, I prostrate myself before Krishna and the aged kin I g of the Panchalas. I betake myself to you as my refuge, with joined hands, so that both the Kurus and the Srinjayas may be benefited. It is not likely that either Krishna or Dhananjaya will not act up to these my words. Either of them would lay down his life, if besought (to do so). Therefore, I say this for the success of my mission. This is the desire of the king and his counsellor Bhishma, that there may be confirmed peace between you (and the Kurus).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुष्कुलदल्लि हुट्टिदवरु माडुवंथह नीच मत्तु अधर्मयुक्त कॆलसवन्नु हेगॆ ताने पार्थरु माडबल्लरु? आदुदरिंद वासुदेव मत्तु पांचालर अधिप वृद्धरन्नु करुणॆगागि नमस्करिसुत्तेनॆ.
+
+कैमुगिदु शरणु बिद्दु केळिकॊळ्ळुत्तिद्देनॆ. कुरु मत्तु सृंजयरु हेगॆ चॆन्नागिरबहुदु? निन्न मातिगॆ अतिरिक्तवागि वासुदेवनागली धनंजयनागली नडॆदुकॊळ्ळुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं हि नीचा इव दौष्कुलेया  
@@ -465,6 +532,11 @@ Therefore, I appease, I prostrate myself before Krishna and the aged kin I g of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+केळिदरॆ अवरिब्बरू प्राणगळन्नू कॊडुत्तारॆ. अन्यथा माडुवुदिल्ल. इदन्नु तिळिदे साधनॆगॊळ्ळलॆंदु हेळुत्तिद्देनॆ. इदु राज मत्तु भीष्मने मॊदलादवर उत्तम शांतियन्नु तरुव मत.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणान् दद्याद् याचमानः कुतोऽन्य-  
@@ -476,6 +548,11 @@ Therefore, I appease, I prostrate myself before Krishna and the aged kin I g of 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इतना ही नहीं, मेरे माँगनेपर अर्जुन अपने प्राणतक दे सकते हैं, फिर दूसरी किसी वस्तुके लिये तो कहना ही क्या है? विद्वान् राजा युधिष्ठिर! मैं संधि-कार्यकी सिद्धिके लिये ही यह सब कह रहा हूँ। भीष्म तथा राजा धृतराष्ट्रको भी यही अभिमत है और इसीसे आप सब लोगोंको उत्तम शान्ति प्राप्त हो सकती है॥१५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि संजययान पर्वदल्लि संजयवाक्यदल्लि इप्पत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -36,6 +36,11 @@ title_full = "001 विराटनगरमें अज्ञातवास 
 
 विराटनगरमें अज्ञातवास करनेके लिये पाण्डवोंकी गुप्त मन्त्रणा तथा युधिष्ठिरके द्वारा अपने भावी कार्यक्रमका दिग्दर्शन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अज्ञातवर्षवन्नु ऎल्लि कळॆयबहुदॆंदु केळलु अर्जुननु युधिष्ठिरनिगॆ विराटनगरियन्नु सूचिसुवुदु (1-10). तानु पगडॆयाटदल्लि निपुणनू विनोदप्रियनू आद कंक ऎंब हॆसरिन द्विजनागि विराटनल्लिरुत्तेनॆंदु युधिष्ठिरनु हेळुवुदु (11-23)
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -85,6 +90,11 @@ OM! Having bowed down to Narayana, and Nara, the most exalted of male beings, an
 Janamejaya said, "How did my great-grandfathers, afflicted with the fear of Duryodhana, pass their days undiscovered in the city of Virata? And, O Brahman, how did the highly blessed Draupadi, stricken with woe, devoted to her lords, and ever adoring the Deity, spend her days unrecognised?" [^g4_4_1_3_n1]
 
 [^g4_4_1_3_n1]: Brahma Vadini--Nilakantha explains this as Krishna-kirtanasila.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “दुर्योधनन भयदिंद भादित नन्न पूर्वपितामहरु विराटनगरदल्लि हेगॆ अज्ञातवासवन्नु कळॆदरु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -141,6 +151,11 @@ _वैशम्पायनजीने कहा—_ राजन्! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “धर्मभृतरल्लि श्रेष्ठ युधिष्ठिरनु हीगॆ धर्मनिंद वरगळन्नु पडॆदु आश्रमक्कॆ तॆरळि ब्राह्मणरिगॆ नडॆदुदॆल्लवन्नू वरदिमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा स तु वराल्ँलब्ध्वा धर्मो धर्मभृतां वरः।  
@@ -172,6 +187,13 @@ _वैशम्पायनजीने कहा—_ राजन्! तु�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Listen, O lord of men, how thy great grandfathers passed the period of unrecognition in the city of Virata. Having in this way obtained boons from the god of Justice, that best of virtuous men, Yudhishthira, returned to the asylum and related unto the Brahmanas all that had happened. And having related everything unto them, Yudhishthira restored to that regenerate Brahmana, who had followed him the churning staff and the fire-sticks he had lost. And, O Bharata, the son of the god of Justice, the royal Yudhishthira of high soul then called together all his younger brothers and addressed them, saying, 'Exiled from our kingdom, we have passed twelve years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदॆल्लवन्नू ब्राह्मणरिगॆ हेळिद युधिष्ठिरनु अरणीसहित काष्ठवन्नु ब्राह्मणनिगॆ ऒप्पिसिदनु.
+
+भारत! नंतर महामन धर्मपुत्र राज युधिष्ठिरनु तन्न अनुजरॆल्लरन्नू करॆदु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -208,6 +230,11 @@ Vaisampayana said, "Listen, O lord of men, how thy great grandfathers passed the
 The thirteenth year, hard to spend, hath now come.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राष्ट्रदिंद हॊरहाकल्पट्टु हन्नॆरडु वर्षगळु कळॆदवु. ईग परमदुर्वस कष्टकर हदिमूरनॆय वर्षवु बंदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वादशेमानि वर्षाणि राज्यविप्रोषिता वयम्।  
@@ -238,6 +265,11 @@ The thirteenth year, hard to spend, hath now come.
 Do thou therefore, O Arjuna, the son of Kunti, select some spot where we may pass our days undiscovered by our enemies.'"
 
 Arjuna replied, "Even by virtue of Dharma's boon, we shall, O lord of men, range about undiscovered by men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय अर्जुन! शत्रुगळिगॆ तिळियदंतॆ नावॆल्लरू वासिसबहुदादंथ वासस्थळवॊंदन्नु आरिसु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -271,6 +303,13 @@ Arjuna replied, "Even by virtue of Dharma's boon, we shall, O lord of men, range
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “मनुजाधिप! भरतर्षभ! धर्मन वरदानदिंद मात्र नावु नररिगॆ तिळियदंतॆ संचरिसबल्लॆवु.
+
+आदरॆ, रमणियवू गौप्यवागिरबल्लवू आद कॆलवु राष्ट्रगळन्नु हेळुत्तेनॆ. अवुगळल्लि निनगिष्टवादुदन्नु आरिसिकॊळ्ळबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -308,6 +347,11 @@ Still, for purposes of residence, I shall mention some spots that are both delig
 Yudhishthira said "O them of mighty arms, it is even so.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुदेशवन्नु सुत्तुवरॆद ऒंभत्तु श्रीमंत, रम्य राष्ट्र-जनपदगळिवॆ: पांचाल, चेदि, मत्य्स, शूरसेन, पटच्चर, दशार्ह, मल्ल, शाल्व, मत्तु युगंधर.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सन्ति रम्या जनपदा बह्वन्नाः परितः कुरून्।  
@@ -329,6 +373,11 @@ Yudhishthira said "O them of mighty arms, it is even so.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! राजेंद्र! इवुगळल्लि निनगॆ यावुदु इष्टवागुत्तदॆयो अल्लिये नावु ई संवत्सरवन्नु कळॆयोण.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -355,6 +404,11 @@ Yudhishthira said "O them of mighty arms, it is even so.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु:“महाबाहो! इदु सरि. आ सर्वभूतेश भगवान् प्रभुवु हेळिदुदक्किंत बेरॆयदागि आगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतमेतन्महाबाहो यथा स भगवान् प्रभुः।  
@@ -379,6 +433,11 @@ _युधिष्ठिरने कहा—_ महाबाहो! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नावॆल्लरू ऒट्टागि आलोचिसि वासक्कागि रमणीयवू, मंगलकरवू, सुखकरवू, ऎल्ल कडॆगळिंद निर्भयवू आगिरुव स्थळवन्नु आरिसुवुदु अवश्यक.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -405,6 +464,11 @@ _युधिष्ठिरने कहा—_ महाबाहो! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मशीलनू, बलवंतनू, उदारनू, महाधनवंतनू आद वृद्ध मत्स्य विराटनु पांडवरन्नु रक्षिसबल्लनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्स्यो विराटो बलवानभिरक्तोऽथ पाण्डवान्।  
@@ -425,6 +489,11 @@ _युधिष्ठिरने कहा—_ महाबाहो! तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मगु भारत! अवन कॆलसगळन्नु माडुत्ता नावु विराटनगरदल्लि ई संवत्सरवन्नु कळॆयोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विराटनगरे तात संवत्सरमिमं वयम्।  
@@ -444,6 +513,11 @@ _युधिष्ठिरने कहा—_ महाबाहो! तु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदनरे! नावु याव याव कॆलसगळन्नु माडबल्लॆवु मत्तु एनेनु कॆलसगळन्नु माडबेकु ऎन्नुवुदन्नु हेळि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -486,6 +560,11 @@ _युधिष्ठिरने कहा—_ महाबाहो! तु�
 What that adorable Lord of all creatures hath said must become true.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “नरदेव! साधुवे! विराटनृपतिय राष्ट्रदल्लि नीनु याव कॆलसवन्नु माडुत्तीयॆ? याव कॆलसदल्लि निनगॆ आसक्तियिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरदेव कथं तस्य राष्ट्रे कर्म करिष्यसि।  
@@ -505,6 +584,11 @@ _अर्जुनने पूछा—_ नरदेव! आप उनके 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कष्टद स्थितियल्लिरुव मृदु, उदार, लज्जान्वित, धार्मिक, सत्यविक्रम पांडव राज! नीनु एनु माडुवॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -529,6 +613,11 @@ _अर्जुनने पूछा—_ नरदेव! आप उनके 
 <details><summary>Ganguli</summary>
 
 Surely, after consulting together, we must select some delightful, auspicious, and agreeable region for our abode, where we may live free from fear.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! इतर जनरंतॆ नीनु इंथह कष्टवन्नु स्वल्पवू अरितवनल्ल. ऒदगिरुव ई घोर आपत्तन्नु हेगॆ दाटुवॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -562,6 +651,11 @@ Surely, after consulting together, we must select some delightful, auspicious, a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “कुरुनंदनरे! पुरुषर्षभ राज विराटन बळि सेरि एनु कॆलसवन्नु माडुत्तेनॆ ऎन्नुवुदन्नु केळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणुध्वं यत् करिष्यामि कर्म वै कुरुनन्दनाः।  
@@ -583,6 +677,13 @@ _युधिष्ठिरने कहा—_ नरश्रेष्ठ क
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पगडॆयाटदल्लि निपुणनू विनोदप्रियनू आद कंक ऎंब हॆसरिन द्विजनागि आ महात्म राजन सभासदनागिरुत्तेनॆ.
+
+वैडूर्य, कांचन मत्तु दंतगळिंद माडिद हॊळॆयुव कप्पु, कॆंपु, हळदि, मत्तु हसिरु बण्णद पगडॆ कायिगळन्नु नडॆसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -657,6 +758,11 @@ A king is qualified to bear trouble like an ordinary person. How wilt thou overc
 Yudhishthira replied, "Ye sons of the Kuru race, ye bulls among men, hear what I shall do on appearing before king Virata. Presenting myself as a Brahmana, Kanka by name, skilled in dice and fond of play, I shall become a courtier of that high-souled king. And moving upon chess-boards beautiful pawns made of ivory, of blue and yellow and red and white hue, by throws of black and red dice. I shall entertain the king with his courtiers and friends. And while I shall continue to thus delight the king, nobody will succeed in discovering me. And should the monarch ask me, I shall say, 'Formerly I was the bosom friend of Yudhishthira.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु केळिदरॆ, हिंदॆ नानु युधिष्ठिरन प्राणसखनंतिद्दॆ ऎंदु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसं युधिष्ठिरस्याहं पुरा प्राणसमः सखा।  
@@ -680,6 +786,11 @@ Yudhishthira replied, "Ye sons of the Kuru race, ye bulls among men, hear what I
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु हेगॆ वासिसुवॆनु ऎंदु हेळिदॆ. वृकोदर! विराटनल्लि नीनु याव कॆलस माडलु इच्छिसुवॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -812,6 +923,11 @@ I tell you that it is thus that I shall pass my days (in the city of Virata). Wh
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 संकटमें पड़ी हुई मनोहर हास्यवाली द्रौपदीको भी तुमने जटासुरका वध करके छुड़ाया था। तात भीमसेन! तुम अत्यन्त बलवान् एवं अमर्षशाली हो। राजा विराटके यहाँ कौन-सा कार्य करके तुम प्रसन्नतापूर्वक रह सकोगे—यह बतलाओ॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद विराटपर्वदल्लि वैराटपर्वदल्लि युधिष्ठिर मॊदलादवर समालोचनॆयल्लि मॊदलनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

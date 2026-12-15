@@ -14,6 +14,11 @@ title_full = "186 जीवकी सत्तापर नाना प्र�
 
 जीवकी सत्तापर नाना प्रकारकी युक्तियोंसे शंका उपस्थित करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भरद्वाजनु जीवद अस्तित्वद कुरिताद तन्न संदेहगळन्नु युक्तिगळिंद प्रतिपादिसिदुदु (1-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "186 जीवकी सत्तापर नाना प्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरद्वाजनु हेळिदनु: “ऒंदुवेळॆ नीनु हेळिदंतॆ वायुवे देहिगळन्नु प्राणयुक्तरन्नागि माडुवुदादरॆ, अदे प्राणिगळन्नु क्रियाशीलरन्नागि माडुवुदादरॆ, अदे उच्छ्वास-निःश्वासगळन्नु माडुवुदादरॆ, मत्तु मातिगू वायुवे कारणवादरॆ – ई शरीरदल्लि जीव ऎंब बेरॊंदिदॆ ऎंदु हेळुवुदे निरर्थकवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -53,6 +63,11 @@ _भरद्वाजने पूछा—_ भगवन्! यदि वा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शरीरदल्लिरुव उष्णवु अग्नि, तिंद पदार्थगळन्नु पचनमाडुवुदु अग्नि, जीर्णगॊळिसुवुदु अग्नि ऎंदादरॆ जीव ऎंब बेरॊंदु वस्तुवु शरीरदल्लिदॆ ऎंदु हेळुवुदु निरर्थकवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -90,6 +105,11 @@ _भरद्वाजने पूछा—_ भगवन्! यदि वा�
 "Bharadwaja said, 'If it is the wind that keeps us alive, if it is the wind that causes us to move and exert, if it is the wind that causes us to breathe and to speak, then it seems that life is worth little. If the animal heat (that digests all food) be of the nature of fire, and if it is that fire which assists at digestion by dissolving the food we take, then life is worth little. When an animal dies, that which is called its life is never seen leaving it. Only the breath leaves it, and the internal heat becomes extinguished.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जंतुवु मरणहॊंदिदाग अल्लि जीववु उपलभ्यवागुवुदिल्ल. वायुवू शरीरवन्नु त्यजिसिरुत्तदॆ मत्तु उष्णभाववू शरीरदल्लिरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जन्तोः प्रमीयमाणस्य जीवो नैवोपलभ्यते।  
@@ -118,6 +138,13 @@ _भरद्वाजने पूछा—_ भगवन्! यदि वा�
 <details><summary>Ganguli</summary>
 
 If life were nothing else, than wind, or if life depended only on the wind, then it could have been seen like the external sea of air, and when passing out it would have mingled with that air.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ जीववु वायुसम मत्तु जीवक्कॆ वायुविनॊडनॆ अति हत्तिरद संबंधविदॆयॆंदादरॆ वायुमंडलदंतॆ अदर प्रत्यक्ष अनुभववु आगबेकु. मरणद समयदल्लि वायुवु होगुवुदु काणबेकागुत्तित्तु. [^bmr_12_179_179_1]
+
+[^bmr_12_179_179_1]: वायुमयो (गीता प्रॆस्/भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -150,6 +177,11 @@ If life were nothing else, than wind, or if life depended only on the wind, then
 If life dependest upon air, and if it ended with the escape of that air from the body, it would then mingle with another portion of air (that exists externally) like a portion of water escaping into the great ocean and thereby only changing the place of its residence. If a quantity of water be thrown into a well, or if the flame of a lamp be thrown into a blazing fire, either of them, entering a homogeneous element, loses its independent or separate existence. If life were air, it also, when the animal died, would mingle with the great ocean of air outside. How can we say that there is life in this animal body which is made up of the five (primal) elements? If one of those elements disappear, the union of the other four becomes dissolved. The element of water drieth up if food be not taken.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वायुविनॊंदिगॆ जीवद गाढ संबंधविद्दिद्दरॆ मृत्युविन नंतर महासागरदल्लि नीरुतुंबिद पात्रॆयन्नु बरिदुमाडुवंतॆ शरीरदल्लिरुव वायुविन केवल स्थळांतरवायितॆंदायितल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संश्लेषो यदि वातेन यदि तस्मात् प्रणश्यति।  
@@ -176,6 +208,11 @@ If life dependest upon air, and if it ended with the escape of that air from the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा बावियल्लि नीरन्नु सुरिदरॆ अथवा उरियुत्तिरुव बॆंकिगॆ उरियुत्तिरुव दीपवन्नु हाकिदरॆ अवॆरडू शीघ्रदल्लिये तम्म प्रत्येक अस्तित्वगळन्नु कळॆदुकॊंडुबिडुत्तवॆ. अदे रीतियल्लि पंचभौतिक शरीरवु नाशवादाग जीववू कूड ऐदू तत्त्वगळल्लि विलीनगॊंडु तन्न प्रत्येक अस्तित्ववन्नु कळॆदुकॊळ्ळुत्तदॆ ऎंदादरॆ शरीरदल्लि जीवक्कॆ अस्तित्ववॆल्लिदॆ? इदरिंद इष्टु सिद्धवागुत्तदॆ: पंचभूतगळ संघातद हॊरतागि जीव ऎन्नुवुदु प्रत्येकवल्ल. ऒट्टागि सेरिरुव ई पंचभूतगळल्लि यावुदादरू ऒंदर अभाववादरू उळिद नाल्कु उळियुवुदिल्ल. इदन्ने मृत्यु ऎन्नुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +256,11 @@ If life dependest upon air, and if it ended with the escape of that air from the
 The element of air disappears if the breath be restrained.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्राणियु नीरन्नु कुडियदे इद्दरॆ शरीरदल्लिन जलतत्त्ववु नाशवागुत्तदॆ. श्वासवन्नु निग्रहिसुवुदरिंद शरीरदल्लिरुव वायुतत्त्ववु नाशवागुत्तदॆ. हॊट्टॆयन्नु सीळुवुदरिंद आकाशतत्त्ववु नाशवागुत्तदॆ. ऊटमाडदे इरुवुदरिंद शरीरदल्लिय अग्नितत्त्ववु नाशवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नश्यन्त्यापो ह्यनाहाराद् वायुरुच्छ्‌वासनिग्रहात् ।  
@@ -243,6 +285,11 @@ The element of air disappears if the breath be restrained.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+व्याधि-व्रणगळे मॊदलाद परिक्लेशगळिंद शरीरदल्लिरुव पृथ्वितत्त्ववू नाशवागुत्तदॆ. शरीरदल्लिरुव ई ऐदु तत्त्वगळल्लि यावुदे ऒंदक्कॆ हानियादरू समूहवे नाशवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +327,11 @@ The element of air disappears if the breath be restrained.
 The element of space disappears if the excretions cease. So also the element of fire becomes extinguished if food does not go in. The element of earth breaks in pieces in consequence of diseases, wounds, and other sufferings. If only one of the five becomes afflicted, the union, being dissolved, the five go away into five different directions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पंचभूतगळ संघातदिंदुंटागिरुव ई शरीरवु नाशवाद बळिक जीववु इरुवुदे आदरॆ अदु पंचभूतगळल्लि यावुदर हिंदॆ होगुत्तदॆ? पंचतत्त्वगळिंद विहीनवाद आ जीवक्कॆ याव अनुभवागुत्तदॆ? अदु एनन्नु केळुत्तदॆ मत्तु एनन्नु हेळुत्तदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् पञ्चत्वमापन्ने जीवः किमनुधावति।  
@@ -308,6 +360,13 @@ The element of space disappears if the excretions cease. So also the element of 
 <details><summary>Ganguli</summary>
 
 When the body which is a union of the elements, becomes separated into five ingredients, whither doth life go? What doth it then know? What doth it then hear? What doth it then say?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मृत्युसमयदल्लि जनरु गोवु परलोकक्कॆ होगुवाग नन्नन्नु पारुमाडुत्तदॆ ऎंब आशयदिंद गोदानवन्नु माडुत्तारॆ. आदरॆ जीववादरो गोदानवन्नु माडि सत्तुहोद नंतर आ गोवु यारन्नु पारुमाडुत्तदॆ[^bmr_12_179_179_2]?
+
+[^bmr_12_179_179_2]: मनुष्यनु मरणद समयदल्लि “ई हसुवु परलोकक्कॆ होगलिरुव नन्नन्नु पारुमाडुत्तदॆ” ऎंदु संकल्पिसि दानकॊट्टु मरणहॊंदुत्तानॆ. दानकॊट्ट हसुविगॆ दानियन्नु उद्धरिसुव सामर्थ्यविदॆ ऎंदु भाविसिदरू आ हसुवु यारन्नु उद्धरिसुत्तदॆ? शरीरवन्नु बिट्टुहोद पंचभूतगळन्ने अथवा जीवनन्ने? (भारत दर्शन)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -340,6 +399,11 @@ When the body which is a union of the elements, becomes separated into five ingr
 This cow (that is given away to a holy Brahmana), it is said, will rescue me in the other world. The animal, however, that is given away, itself dies. Whom then will this cow rescue?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोवु, गोदानवन्नु माडिदवनु मत्तु गोवन्नु पडॆदुकॊंडवनु – ई मूवरू इल्लिये तीरिहोदनंतर परलोकदल्लि अवर समागमवु हेगागुत्तदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गौश्च प्रतिग्रहीता च दाता चैव समं यदा।  
@@ -365,6 +429,11 @@ This cow (that is given away to a holy Brahmana), it is said, will rescue me in 
 The taker of the cow (in gift) and the giver are both equal (in being both subject to death). Both of them meet with extinction in this world. How then will they meet again?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवरल्लि यारु सायुत्तारो अवरन्नु पक्षिगळु तिंदुबिडुत्तवॆ अथवा अवु पर्वतद शिखरदिंद कॆळगॆ बिद्दु चूरु चूरागुत्तवॆ अथवा बॆंकियल्लि सुट्टु भस्मवागिबिडुत्तारॆ. हीगिरुवाग पुनः अवरु जीवितरागुवुदु हेगॆ साध्य?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विहगैरुपभुक्तस्य शैलाग्रात् पतितस्य च।  
@@ -384,6 +453,11 @@ The taker of the cow (in gift) and the giver are both equal (in being both subje
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वृक्षवन्नु बुडसहित कित्तमेलॆ अदु पुनः चिगुरुवुदिल्ल. आ वृक्षद बीजगळु मात्र अंकुरिसुत्तवॆ. अंतॆये सत्तुहोदवनु पुनः ऎल्लिंद बरुत्तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -415,6 +489,11 @@ The taker of the cow (in gift) and the giver are both equal (in being both subje
 How will the person that has been eaten up by birds, or that has been broken in pieces by a fall from a mountain summit, or that has been consumed by fire, regain life? The root of a tree that has been cut down does not grow up again. Only the seeds put forth sprouts. Where is the person who having died comes back (to some sort of new existence)? Only seeds were originally created. All this universe is the result of seeds in succession. They that die, die to perish Seeds result from seeds.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पूर्वकालदल्लि बीजमात्रद सृष्टियायितु. अदरिंदले ई जगत्तु नडॆदुकॊंडु बंदिदॆ. सत्तवरु नष्टवागि होगुत्तारॆ मत्तु बीजदिंद बीजवु उत्पन्नवागुत्तिरुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बीजमात्रं पुरा सृष्टं यदेतत् परिवर्तते।  
@@ -424,6 +503,11 @@ How will the person that has been eaten up by birds, or that has been broken in 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पूर्वकालमें बीजमात्रकी सृष्टि हुई थी, जिससे यह जगत् चलता आ रहा है। जो लोग मर जाते हैं, वे तो नष्ट हो जाते हैं और बीजसे बीज पैदा होता रहता है॥१५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि जीवस्यरूपापेक्ष ऎन्नुव नूराऎप्पत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

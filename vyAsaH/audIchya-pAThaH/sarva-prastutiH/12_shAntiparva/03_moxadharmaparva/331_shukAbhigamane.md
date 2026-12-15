@@ -14,6 +14,11 @@ title_full = "331 नारदजीका शुकदेवको कर्म
 
 नारदजीका शुकदेवको कर्मफल-प्राप्तिमें परतन्त्रताविषयक उपदेश तथा शुकदेवजीका सूर्यलोकमें जानेका निश्चय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नारदनु शुकनिगॆ मोक्षधर्मवन्नु उपदेशिसिदुदु (1-45). शुकनु मोक्षवन्नु पडॆयलु तंदॆयन्नु परित्यजिसि सूर्यमंडलद कडॆ प्रयाणिसिदुदु (46-63).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,13 @@ title_full = "331 नारदजीका शुकदेवको कर्म
 <details><summary>Ganguli</summary>
 
 "'Narada said, By listening to such scriptures as are blessed, as bring about tranquillity, as dispel grief, and as are productive of happiness, one attains to (a pure) understanding, and having attained to it obtains to high 'felicity. A thousand causes of sorrow, a hundred causes of fear, from day to day, afflict one that is destitute of understanding, but not one that is possessed of wisdom and learning.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “सुखदुःखगळ विपर्यास[^bmr_12_318_318_1]वुंटादाग प्रज्ञॆयागली, उत्तम नीतियागली अथवा पौरुषवागली मनुष्यनन्नु रक्षिसुवुदिल्ल.
+
+[^bmr_12_318_318_1]: सुखवन्ने दुःखवॆंबुदागियू दुःखवन्ने सुखवॆंबुदागियू तिळिदुकॊळ्ळुवुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +71,11 @@ _नारदजी कहते हैं—_ शुकदेव! जब मन
 Do thou, therefore, listen to some old narratives as I recite them to you, for the object of dispelling thy griefs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद स्वाभाविकवागिये ज्ञानप्राप्तिगॆ प्रयत्निसबेकु. हागॆ प्रयत्निसुववनु नाशनागुवुदिल्ल. प्रिय आत्मनन्नु जरामरणरोगगळिंद रक्षिसिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वभावाद् यत्नमातिष्ठेद् यत्नवान् नावसीदति।  
@@ -78,6 +95,11 @@ Do thou, therefore, listen to some old narratives as I recite them to you, for t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शारीरिक मत्तु मानसिक रोगगळु दृढधन्वियु प्रयोगिसिद तीक्ष्णाग्र सायकगळंतॆ शरीरगळन्नु बाधिसुत्तले इरुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -104,6 +126,13 @@ Do thou, therefore, listen to some old narratives as I recite them to you, for t
 If one can subjugate one's understanding, one is sure to attain to happiness. By association of what is undesirable and dissociation from what is agreeable, only men of little intelligence, become subject to mental sorrow of every kind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळिगॆ अधीननागि जीविसलु इच्छिसुववन शरीरवन्नु विविध व्याधिगळु काडि विनाशदॆडॆगॆ कॊंडॊय्युत्तवॆ. [^bmr_12_318_318_2]
+
+[^bmr_12_318_318_2]: व्यथितस्य विधित्साभिस्तामृतो जीवितैषिणः।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यथितस्य विधित्साभिस्ताम्यतो जीवितैषिणः ।  
@@ -123,6 +152,11 @@ If one can subjugate one's understanding, one is sure to attain to happiness. By
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नदिय प्रवाहवु हिंदक्कॆ बरदे मुंदु-मुंदक्के हरिदुकॊंडु होगुवंतॆ रात्रि-हगलुगळु पुनः पुनः मुंदॆ होगुत्ता मनुष्यर आयुष्यवन्नु अपहरिसुत्तिरुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +184,11 @@ If one can subjugate one's understanding, one is sure to attain to happiness. By
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निमिषमात्रवू निल्लदे सततवागि मरुकळिसुत्तिरुव शुक्ल-कृष्णपक्षगळु हुट्टिद मनुष्यनन्नु मुप्पागिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यत्ययो ह्ययमत्यन्तं पक्षयोः शुक्लकृष्णयोः।  
@@ -169,6 +208,11 @@ If one can subjugate one's understanding, one is sure to attain to happiness. By
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रतिनित्यवू अस्तमिसुव मत्तु पुनः उदयिसुव सूर्यनु अजरनागिद्दरू प्राणिगळन्नु सुखदुःखगळ मूलक जीर्णगॊळिसुत्तिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +234,11 @@ If one can subjugate one's understanding, one is sure to attain to happiness. By
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रात्रिगळु मनुष्यरिगॆ अदृष्टवू अपूर्ववू आद इष्ट-अनिष्ट भावगळन्नु मूडिसुत्ता अस्तवागुत्तिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदृष्टपूर्वानादाय भावानपरिशङ्कितान् ।  
@@ -209,6 +258,11 @@ If one can subjugate one's understanding, one is sure to attain to happiness. By
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ पुरुषन क्रियॆय फलगळु पराधीनवागिरदे इद्दिद्दरॆ अवनु याव्यावुदन्नु कामिसुत्तिद्दनो आ कामनॆगळन्नु पडॆदुकॊळ्ळुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -230,6 +284,11 @@ If one can subjugate one's understanding, one is sure to attain to happiness. By
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रिय निग्रहिगळू दक्षरू मतिमंतरू आद मानवरु तम्म कर्मगळ फलगळल्लि निरतरागिद्दरू अवुगळ फलगळन्नु तॊरॆदिरुवुदु कंडुबरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संयताश्च हि दक्षाश्च मतिमन्तश्च मानवाः।  
@@ -249,6 +308,11 @@ If one can subjugate one's understanding, one is sure to attain to happiness. By
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नु कॆलवरु मूर्खरागिरुत्तारॆ. निर्गुणरू पुरुषाधमरू, हिरियर आशीर्वादगळिल्लदवरू आद अवरु सर्वकामगळन्नू पडॆदुकॊंडिरुवुदन्नू नावु नोडुत्तेवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +340,11 @@ If one can subjugate one's understanding, one is sure to attain to happiness. By
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नु कॆलवरु सततवू इतरर हिंसॆयल्लिये निरतरागिरुत्तारॆ. जनरन्नु मोसगॊळिसुत्ता अवरु सुखोपभोगगळल्लिये मुदियागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूतानामपरः कश्चिद्धिंसायां सततोत्थितः ।  
@@ -295,6 +364,11 @@ If one can subjugate one's understanding, one is sure to attain to happiness. By
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवॊम्मॆ याव कॆलसवन्नू माडदे कुळितिरुववन बळिगॆ संपत्तु ताने तानागि होगि सेरुत्तदॆ. मत्तॊब्बनु कष्टपट्टु दुडिदरू तानु हॊंदबेकाद वस्तुवन्नु हॊंदुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +396,11 @@ If one can subjugate one's understanding, one is sure to attain to happiness. By
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदरल्लि पुरुषन स्वभावतः अपराधवन्नु नोडु. वीर्यवु ऎल्लियो हुट्टुत्तदॆ मत्तु पुनः बेरॆ ऎल्लियो होगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपराधं समाचक्ष्व पुरुषस्य स्वभावतः।  
@@ -341,6 +420,11 @@ If one can subjugate one's understanding, one is sure to attain to happiness. By
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+योनियन्नु प्रवेशिसिद वीर्यदिंद गर्भवु उंटागबहुदु अथवा आगदिरबहुदु. माविन हूविनंतॆ कॆलवु वेळॆ अदु व्यर्थवागुवुदू कंडुबरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +446,11 @@ If one can subjugate one's understanding, one is sure to attain to happiness. By
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु पुत्रापेक्षिगळु तम्म मक्कळिगू मक्कळागबेकॆंदु बयसिरुत्तारॆ. अवरु ऎष्टे प्रयत्नगळन्नु माडिदरू अवरिगॆ ऒंदु संतानवू आगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केषाञ्चित् पुत्रकामानामनुसंतानमिच्छताम् ।  
@@ -381,6 +470,11 @@ If one can subjugate one's understanding, one is sure to attain to happiness. By
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवॊम्मॆ पत्नियु गर्भिणियादळॆंदरॆ कुपित सर्पक्कॆ हॆदरुवंतॆ हॆदरुववनिगॆ आयुष्मंत पुत्रने हुट्टुत्तानॆ. सायुवुदे इल्लवेनो ऎंबंतॆ बदुकिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -415,6 +509,11 @@ When things have become past, one should not grieve, thinking of their merits. H
 No man in this world can be grieved by all the events that fall upon him. Dead or lost, he who grieves for what is past, only gets sorrow for sorrow. Instead of one sorrow, he gets two.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवॊम्मॆ देवतॆगळन्नु आराधिसि, तपस्सन्नु तपिसि, पुत्रन आसॆयिंद कृपणळागि हत्तु मासगळु गर्भवन्नु हॊत्तवळिगॆ कुलपांसनने हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवानिष्ट्वा तपस्तप्त्वा कृपणैः पुत्रगृद्धिभिः।  
@@ -438,6 +537,11 @@ No man in this world can be grieved by all the events that fall upon him. Dead o
 <details><summary>Ganguli</summary>
 
 Those men who, beholding the course of life and death in the world with the aid of their intelligence, do not shed tears, are said to behold properly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंतह मंगलकार्यगळिंद हुट्टिद कॆलवु पुत्ररु पितृसंचितवाद विपुल धन-धान्यगळन्नू भोगगळन्नू पडॆदु अनुभविसुत्तले इरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -471,6 +575,11 @@ Those men who, beholding the course of life and death in the world with the aid 
 Such persons have never to shed tears, (at anything that may happen). When any such calamity comes, productive of either physical or mental grief, as is incapable of being warded off by even one's best efforts, one should cease to reflect on it with sorrow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पति-पत्नियरु अन्योन्यरॊडनॆ कलॆतु मैथुनक्कॆ समागमवादाग उपद्रववु प्रवेशिसिदंतॆ गर्भवु योनियन्नु सेरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यं समभिप्रेत्य मैथुनस्य समागमे।  
@@ -500,6 +609,13 @@ Such persons have never to shed tears, (at anything that may happen). When any s
 <details><summary>Ganguli</summary>
 
 This is the medicine for sorrow, viz., not to think of it. By thinking of it, one can never dispel it; on the other hand, by thinking upon sorrow, one only enhances it. Mental griefs should be killed by wisdom; while physical grief should be dispelled by medicines.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मांस-कफगळिंद प्राणिय मरणवादाग शरीरिगॆ बेरॆय अस्थिर शरीरवु प्राप्तवागुत्तदॆ. [^bmr_12_318_318_3]
+
+[^bmr_12_318_318_3]: शीघ्रं परशरीराणि च्छिन्नबीजं शरीरिणम्।   ऎंब पाठांतरविदॆ (भारतदर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -533,6 +649,11 @@ This is the medicine for sorrow, viz., not to think of it. By thinking of it, on
 This is the power of knowledge.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव रीतियल्लि ऒंदु नौकॆयु भग्नवादाग अदरल्लिरुव जनरन्नु तुंबिकॊळ्ळलु मत्तॊंदु नौकॆयु सिद्धवागिरुवुदो – अदे रीतियल्लि शरीरवु भग्नवागि आ शरीरदिंद जीवनु हॊरबंदनंतर आ जीवन कर्मफलानुसारवागि अस्थिरवाद मत्तॊंदु शरीरवु सिद्धवागिये इरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्दग्धं परदेहेऽपि परदेहं चलाचलम्।  
@@ -558,6 +679,11 @@ This is the power of knowledge.
 One should not, in such matters, behave like men of little understandings. Youth, beauty, life, stored wealth, health, association with those that are loved,--these all are exceedingly transitory. One possessed of wisdom should never covet them. One should not lament individually for a sorrowful occurrence that concerns an entire community. Instead of indulgence in it when grief comes, one should seek to avert it and apply a remedy as soon as one sees the opportunity for doing it. There is no doubt that in this life the measure of misery is much greater than that of happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मिथुन समागमदिंद जठरदल्लि इरिसल्पट्ट अचेतस रेतो बिंदुवु याव प्रयत्नदिंद जीवंतवागुत्तदॆ ऎन्नुवुदन्नु नीनु इल्लि काणुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सङ्गत्या जठरे न्यस्तं रेतोबिन्दुमचेतनम्।  
@@ -581,6 +707,11 @@ One should not, in such matters, behave like men of little understandings. Youth
 <details><summary>Ganguli</summary>
 
 There is no doubt in this that all men show attachment for objects of the senses and that death is regarded as disagreeable.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अन्नपानादिगळु मत्तु भक्षिसिद भक्षगळु जीर्णवागुव अदे उदरदल्लि गर्भवु एकॆ जीर्णवागि होगुवुदिल्ल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -611,6 +742,11 @@ There is no doubt in this that all men show attachment for objects of the senses
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्वभावतः गर्भ, मूत्र मत्तु पुरीषगळिगॆ अवुगळद्दे आद मार्गगळिवॆ. गर्भद धारणॆ मत्तु विसर्गवु कर्तृविन वशदल्लिरुवुदिल्ल. उदरदिंद गर्भवु हरिदुहोगबहुदु. मत्तॆ कॆलवु हुट्टुवागले सत्तुहोगिरबहुदु. इतर कॆलवु हुट्टिद नंतर नाशहॊंदुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गर्भे मूत्रपुरीषाणां स्वभावनियता गतिः।  
@@ -636,6 +772,11 @@ There is no doubt in this that all men show attachment for objects of the senses
 <details><summary>Ganguli</summary>
 
 That man who casts off both joy and sorrow, is said to attain to Brahma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+योनिसंबंधदिंद जीवंतवागि हॊरबरुवुदु संतानवॆनिसिकॊळ्ळुत्तदॆ. संतानवादॊडनॆ पुनः परस्पर समागमदल्लि मुळुगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -664,6 +805,15 @@ That man who casts off both joy and sorrow, is said to attain to Brahma.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नूरु वर्ष आयस्सन्नु पडॆदु हुट्टिदवनू एळनॆय मत्तु हत्तनॆय दशॆगळन्नु[^bmr_12_318_318_5] हॊंदि नंतर नूरने वर्षदल्लि पंचभूतगळिल्लदवनागुत्तानॆ. [^bmr_12_318_318_4]
+
+[^bmr_12_318_318_5]: शरीरद हत्तु दशॆगळु: गर्भवास, जनन, बाल्य, कौमार, पौगंड (ऐदरिंद हत्तरवरॆगिन स्थिति), यौवन, एळनॆयदाद स्थाविर्य (मुप्पु), ऎंटनॆय जरावस्थॆ (कडुमुप्पु), ऒंभत्तनॆय प्राण निंतु होगुविदॆ मत्तु हत्तनॆयदागि पंचभूतगळ अभाव.
+
+[^bmr_12_318_318_4]: स तस्य सहजातस्य सप्तमीं नवमीं दशाम्।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तस्य सहजातस्य सप्तमीं नवमीं दशाम्।  
@@ -687,6 +837,11 @@ That man who casts off both joy and sorrow, is said to attain to Brahma.
 <details><summary>Ganguli</summary>
 
 When such a man departs from this world, men of wisdom never indulge in any sorrow on his account.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंसमृगगळु क्षुद्रमृगगळन्नु हिंसिसुवंतॆ नानाविधद व्याधिगळु मनुष्यनन्नु तिक्कि-तीडुत्तवॆ. आ समयदल्लि मनुष्यरिगॆ मेलेळलु मत्तु कुळितुकॊळ्ळलु कूड शक्तियिरुवुदिल्ल ऎन्नुवुदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -714,6 +869,11 @@ When such a man departs from this world, men of wisdom never indulge in any sorr
 In spending wealth there is pain. In protecting it there is pain. In acquiring it there is pain. Hence, when one's wealth meets with destruction, one should not indulge in any sorrow for it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्याधिगळु हागॆ तिन्नुत्तिरलु अवरु विपुल धनवन्नू खर्चुमाडुत्तारॆ. प्रयत्निसिदरू चिकित्सकरु अवरन्नु वेदनॆयिंद हॊरतरलु शक्यरागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्याधिभिर्मथ्यमानानां त्यजतां विपुलं धनम्।  
@@ -739,6 +899,11 @@ In spending wealth there is pain. In protecting it there is pain. In acquiring i
 Men of little understanding, attaining to different grades of wealth, fail to win contentment and at last perish in misery. Men of wisdom, however, are always contented.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निपुणराद कुशलराद मत्तु उत्तम औषधिगळन्नु तिळिदुकॊंडिरुव वैद्यरू कूड -व्याधरिंद प्राणिगळु मर्दिसल्पडुवंतॆ-  व्याधिगळिंद पीडितरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते चातिनिपुणा वैद्याः कुशलाः सम्भृतौषधाः।  
@@ -758,6 +923,11 @@ Men of little understanding, attaining to different grades of wealth, fail to wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु विविध कषायगळन्नू तुप्पगळन्नू कुडियुत्तिद्दरू दॊड्ड दॊड्ड आनॆगळिंद पर्वतगळु पुडिपुडियागुवंतॆ मुप्पिनिंद भग्नरागुवुदन्नु नोडुत्तेवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -779,6 +949,11 @@ Men of little understanding, attaining to different grades of wealth, fail to wi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई भुवियल्लि रोगार्तरागिरुव मृगपक्षिगळिगॆ, क्रूर प्राणिगळिगॆ मत्तु दरिद्ररिगॆ यारु ताने चिकित्सॆयन्नु माडुत्तारॆ? प्रायशः अवुगळु आर्तरे आगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 के वा भुवि चिकित्सन्ते रोगार्तान् मृगपक्षिणः।  
@@ -799,6 +974,13 @@ Men of little understanding, attaining to different grades of wealth, fail to wi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पशुभक्ष मृगगळु पशुगळन्नु आक्रमिसुवंतॆ घोर दुराधर्ष उग्रतेजस्वी नृपतियरन्नू कूड रोगवु आक्रमणिसि कॊंडॊय्युत्तदॆ. [^bmr_12_318_318_6]
+
+[^bmr_12_318_318_6]: आक्रम्याददते रोगाः पशून्पशुगणा यथा।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घोरानपि दुराधर्षान् नृपतीनुग्रतेजसः ।  
@@ -818,6 +1000,11 @@ Men of little understanding, attaining to different grades of wealth, fail to wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ संसारवॆंब नदियल्लि तळ्ळल्पट्टु मोह-शोकगळल्लिये मुळुगि, बलिष्ठ प्रवाहदिंद बहुबेग सॆळॆदुकॊंडु होगुत्तिरुव ई लोकवु याव कूगाटवू इल्लदे मुंदुवरियुत्तले इदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -844,6 +1031,11 @@ Men of little understanding, attaining to different grades of wealth, fail to wi
 All combinations are destined to end in dissolution.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्मफलगळन्नु उपभोगिसलु विधियिंद नियुक्तरागिरुव मनुष्यरिगॆ धनदिंदागली, राज्यदिंदागली, मत्तु उग्र तपस्सिनिंदागली स्वभाववन्नु अतिक्रमिसलु साध्यवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न धनेन न राज्येन नोग्रेण तपसा तथा।  
@@ -863,6 +1055,11 @@ All combinations are destined to end in dissolution.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रयत्नक्कॆ तक्क फलवु हस्तगतवागुत्तिद्दरॆ मनुष्यरु मुदुकरागुत्तिरलिल्ल, सायुत्तलू इरलिल्ल. अप्रिय घटनॆगळन्नु काणुत्तलू इरलिल्ल. ऎल्लरू तम्म तम्म कामनॆगळन्नु पडॆदुकॊळ्ळुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -884,6 +1081,11 @@ All combinations are destined to end in dissolution.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरू मेलु-मेलिन लोकगळिगे होगलु इच्छिसुत्तारॆ. यथाशक्ति प्रयत्निसुत्तारॆ कूड. आदरॆ अदु साध्यवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपर्युपरि लोकस्य सर्वो गन्तुं समीहते।  
@@ -903,6 +1105,13 @@ All combinations are destined to end in dissolution.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अप्रमत्तरू शठरू क्रूररू विक्रांतरू कूड ऐश्वर्यमददिंद मत्तराद मत्तु मद्यपानदिंद मत्तरादवरन्नु उपासिसुत्तारॆ. [^bmr_12_318_318_7]
+
+[^bmr_12_318_318_7]: शठान् शूरा (भारत दर्शन)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -935,6 +1144,11 @@ All combinations are destined to end in dissolution.
 All things that are high are destined to fall down and become low.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरिगॆ क्लेशगळु याव प्रयत्नवू इल्लदे कळॆदुहोगुत्तवॆ. मत्तॆ कॆलवरिगॆ तम्म ऐश्वर्यवू समयगळल्लि उपयोगक्कॆ बरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्लेशाः परिनिवर्तन्ते केषाञ्चिदसमीक्षिताः ।  
@@ -960,6 +1174,11 @@ All things that are high are destined to fall down and become low.
 Union is sure to end in disunion anti life is certain to end in death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्मफलगळल्लि विशेष वैपरीत्यवु कंडुबरुत्तदॆ. कॆलवरु पल्लक्किगळन्नु हॊरुत्तारॆ मत्तॆ कॆलवरु आ पल्लक्किगळल्लि कुळितु संचरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महच्च फलवैषम्यं दृश्यते कर्मसंधिषु।  
@@ -979,6 +1198,11 @@ Union is sure to end in disunion anti life is certain to end in death.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरू अभिवृद्धियन्ने बयसुत्तारॆ. आदरॆ कॆलवरु मात्र रथगळल्लि कुळितु होगुत्तारॆ. कॆलवरु नूरारु स्त्रीयरल्लि सुखवन्नु पडॆदरॆ इन्नु कॆलवरिगॆ स्त्रीसौख्यवे इरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1011,6 +1235,11 @@ Union is sure to end in disunion anti life is certain to end in death.
 Thirst is unquenchable. Contentment is the highest happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्वंद्वगळल्लि सिलुकिद भूतगळल्लि कॆलवरु दुःखवन्नु अनुभविसुत्तिद्दरॆ इन्नु कॆलवरु सुखवन्नु अनुभविसुत्तिरुत्तारॆ. आदरॆ ब्रह्मपदवु ई द्वंद्वगळिगिंतलू भिन्नवादुदु मत्तु विलक्षणवादुदु. ई विषयदल्लि निनगॆ गॊंदल बेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वन्द्वारामेषु भूतेषु गच्छन्त्येकैकशो नराः।  
@@ -1030,6 +1259,11 @@ Thirst is unquenchable. Contentment is the highest happiness.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्म-अधर्मगळॆरडन्नू त्यजिसु. सत्य-अनृतगळॆरडन्नू त्यजिसु. सत्यानृतगळॆरडन्नू त्यजिसि अवन्नु यावुदरिंद त्यजिसिदॆयो अदन्नू त्यजिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1056,6 +1290,11 @@ Thirst is unquenchable. Contentment is the highest happiness.
 Hence, persons of wisdom regard contentment to be the most precious wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिसत्तम! यावुदरिंद देवतॆगळु मर्त्यलोकवन्नु त्यजिसि दिवक्कॆ होदरो आ परम गुह्य आख्यानवन्नु निनगॆ हेळिद्देनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते परमं गुह्यमाख्यातमृषिसत्तम।  
@@ -1075,6 +1314,11 @@ Hence, persons of wisdom regard contentment to be the most precious wealth.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “नारदन वचनवन्नु केळि परमबुद्धिमान् धीर शुकनु मनस्सिनल्लिये योचिसि याव निश्चयक्कू बरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1099,6 +1343,11 @@ Hence, persons of wisdom regard contentment to be the most precious wealth.
 <details><summary>Ganguli</summary>
 
 One's allotted period of life is running continually.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“हॆंडति-मक्कळिंद महा क्लेशवुंटागुत्तदॆ. विद्यॆयन्नु पडॆदुकॊळ्ळुवुदू महा श्रमसाध्यवादुदु. अल्पक्लेशदिंद महा अभ्युदयवागुव शाश्वत स्थानवन्नु हेगॆ पडॆदुकॊळ्ळबहुदु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1132,6 +1381,11 @@ One's allotted period of life is running continually.
 It stops not in its course for even a single moment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु मुहूर्तकाल हीगॆ योचिसि आ परावरज्ञनु मुक्तिय मार्गवाद परम धर्मद कुरितु तन्नल्लि ताने निश्चयिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मुहुर्तं संचिन्त्य निश्चितां गतिमात्मनः।  
@@ -1158,6 +1412,11 @@ It stops not in its course for even a single moment.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“यावुदक्कू अंटिकॊळ्ळदे मत्तु पुनः ई योनि संसारसागरक्कॆ पुनः हिंदिरुगदंतह आ परम गतियल्लि नानु हेगॆ होगलि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं त्वहमसंश्लिष्टो गच्छेयं गतिमुत्तमाम्।  
@@ -1183,6 +1442,11 @@ It stops not in its course for even a single moment.
 When one's body itself is not durable, what other thing is there (in this world) that one should reckon as durable?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लिंद पुनः हिंदिरुगबेकागुवुदिल्लवो आ परम भाववन्नु हॊंदलु बयसुत्तेनॆ. सर्वसंगगळन्नू परित्यजिसि मनस्सिन मूलक आ उत्तम गतियन्नु पडॆयलु निश्चयिसिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परं भावं हि काङ्क्षामि यत्र नावर्तते पुनः।  
@@ -1202,6 +1466,11 @@ When one's body itself is not durable, what other thing is there (in this world)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि नन्न आत्मवु शांतियन्नु पडॆदुकॊळ्ळुवुदो अल्लिगॆ होगुत्तेनॆ. अल्लि नानु अक्षयनू अव्ययनू मत्तु शाश्वतनू आगिरुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1228,6 +1497,11 @@ When one's body itself is not durable, what other thing is there (in this world)
 Those persons who, reflecting on the nature of all creatures and concluding that it is beyond the grasp of the mind, turn their attention to the highest path, and, setting out, achieve a fair progress in it, have not to indulge in sorrow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+योगमार्गवन्नु बिट्टु आ परम गतियन्नु हॊंदलु साध्यविल्ल. मुक्तनादवनु कर्मबंधनगळल्लि सिलुकबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तु योगमृते शक्या प्राप्तुं सा परमा गतिः।  
@@ -1247,6 +1521,11 @@ Those persons who, reflecting on the nature of all creatures and concluding that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद योगवन्ने आश्रयिसि गृहरूपवागिरुव ई शरीरवन्नु त्यजिसि वायुरूपनागि तेजोराशि दिवाकरनन्नु प्रवेशिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1271,6 +1550,13 @@ Those persons who, reflecting on the nature of all creatures and concluding that
 <details><summary>Ganguli</summary>
 
 Like a tiger seizing and running away with its prey, Death seizes and runs away with the man that is employed in such (unprofitable) occupation and that is still unsatiated with objects of desire and enjoyment. One should always seek to emancipate oneself from sorrow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुरगणगळिंद सोमनु क्षयहॊंदुवंतॆ इवनु क्षयवन्नु हॊंदुवुदिल्ल. कंपितनागि भूमिय मेलॆ बिद्दरू पुनः मेलेरुत्तानॆ. सोमनु सदा क्षीणिसुत्तिरुत्तानॆ. पुनः वृद्धियन्नू हॊंदुत्तिरुत्तानॆ. [^bmr_12_318_318_8]
+
+[^bmr_12_318_318_8]: भारतदर्शनदल्लि इदर नंतर ई श्लोकार्धविदॆ: नेच्छाम्येवं विदत्वैते ह्रास्सवृद्धी पुनः पुनः।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1323,6 +1609,11 @@ One should seek to dispel sorrow by beginning one's operations with cheerfulness
 The rich and the poor alike find nothing in sound and touch and form and scent and taste, after the immediate enjoyment thereof. Before union, creatures are never subject to sorrow. Hence, one that has not fallen off from one's original nature, never indulges in sorrow when that union comes to an end. One should restrain one's sexual appetite and the stomach with the aid of patience. One should protect one's hands and feet with the aid of the eye. One's eyes and ears and the other senses should be protected by the mind. One's mind and speech should be ruled with the aid of wisdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रवियादरो तन्न प्रखर किरणगळिंद समस्त लोकगळन्नू संतापगॊळिसुत्तानॆ. अवनु ऎल्लकडॆगळिंद तेजस्सन्नु संग्रहिसुत्तानॆ. आदुदरिंद अवन मंडलवु नित्यवू अक्षयवागिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रविस्तु संतापयते लोकान् रश्मिभिरुल्बणैः।  
@@ -1348,6 +1639,11 @@ The rich and the poor alike find nothing in sound and touch and form and scent a
 Casting off love and affection for persons that are known as well as for those that are unknown, one should conduct oneself with humility. Such a person is said to be possessed of wisdom, and such a one surely finds happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद दीप्ततेजस आदित्यमंडलक्कॆ होगलु इष्टपडुत्तेनॆ. अल्लि दुर्धर्षनागि निःसंगनागि अंतरात्मनल्लि वासिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतो मे रोचते गन्तुमादित्यं दीप्ततेजसम्।  
@@ -1367,6 +1663,11 @@ Casting off love and affection for persons that are known as well as for those t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यन सदनदल्लि ई शरीरवन्नु इट्टु ऋषिगळॊंदिगॆ अति दुःसहवाद सौर तेजस्सन्नु प्रवेशिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1388,6 +1689,11 @@ Casting off love and affection for persons that are known as well as for those t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सूर्यलोकक्कॆ होगलु वृक्षगळु, पर्वतगळु, बॆट्टगळु, भूमि, दशदिक्कुगळु, स्वर्ग, देव-दानव-गंधर-पिशाच-उरग-राक्षसर अनुमतियन्नु केळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आपृच्छामि नगान्‌ नागान्‌ गिरिमुर्वीं दिशो दिवम्।  
@@ -1407,6 +1713,11 @@ Casting off love and affection for persons that are known as well as for those t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निस्संशयवागि नानु लोकद सर्वभूतगळन्नू प्रवेशिसुत्तेनॆ. ऋषिगळॊंदिगॆ सर्व देवतॆगळू नन्न योगवीर्यवन्नु नोडलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1428,6 +1739,11 @@ Casting off love and affection for persons that are known as well as for those t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोकविश्रुत ऋषि नारदन अनुमतियन्नु केळि पडॆदु अवनु तन्न तंदॆय बळि होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथानुज्ञाप्य तमृषिं नारदं लोकविश्रुतम्।  
@@ -1447,6 +1763,11 @@ Casting off love and affection for persons that are known as well as for those t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म मुनि ऋषि द्वैपायननन्नु प्रदक्षिणॆ माडि नमस्करिसि शुक मुनियु कृष्णनल्लि अनुज्ञॆयन्नु केळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1475,6 +1796,11 @@ Casting off love and affection for persons that are known as well as for those t
 That man who is pleased with his own Soul who is devoted to Yoga, who depends upon nothing out of self, who is without cupidity, and who conducts himself without the assistance of anything but his self, succeeds in attaining to felicity.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुकन आ मातन्नु केळि महात्म ऋषियु प्रीतनागि पुनः अवनिगॆ इदन्नु हेळिदनु कूड: “भो!भो! पुत्र! निल्लु! इंदु निन्नन्नु नोडुत्ता नन्न कण्णुगळिगॆ प्रियवादुदन्नु माडिकॊळ्ळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा चर्षिस्तद् वचनं शुकस्य  
@@ -1496,6 +1822,11 @@ That man who is pleased with his own Soul who is devoted to Yoga, who depends up
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ शुकनु निरपेक्षनू निःस्नेहनू, बंधन मुक्तनू आगि मोक्षद कुरिते चिंतिसुत्ता होगलु मनस्सुमाडिदनु. तंदॆयन्नु परित्यजिसि आ द्विजसत्तमनु हॊरटुहोदनु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1532,6 +1863,11 @@ That man who is pleased with his own Soul who is devoted to Yoga, who depends up
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पिताको वहीं छोड़कर मुनिश्रेष्ठ शुकदेव सिद्ध समुदायसे सेवित विशाल कैलासशिखरपर चले गये॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि शुकाभिगमन ऎन्नुव मुन्नूराहदिनॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

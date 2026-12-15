@@ -14,6 +14,11 @@ title_full = "108 दसवें दिन उभयपक्षकी से�
 
 दसवें दिन उभयपक्षकी सेनाका रणके लिये प्रस्थान तथा भीष्म और शिखण्डीका समागम एवं अर्जुनका शिखण्डीको भीष्मका वध करनेके लिये उत्साहित करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडव सेनाव्यूह (1-10). कौरव व्यूहरचनॆ (11-16).  भीष्म-शिखंडी समागम (17-58).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "108 दसवें दिन उभयपक्षकी से�
 Dhritarashtra said, "How did Sikhandin advance against the son of Ganga in battle, and how did Bhishma also advance against the Pandavas? Say all this unto me, O Sanjaya!"
 
 Sanjaya said, "Then all those Pandavas, towards the hour of sun-rise, with beat of drums and cymbals and smaller drums, and with the blare of conches of milky whiteness, all around, went out for battle, placing Sikhandin in their van.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! शिखंडियु संयुगदल्लि हेगॆ गांगेयनन्नु मत्तु पांडवरू भीष्मनन्नु हेगॆ ऎदुरिसिदरु ऎन्नुवुदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ _धृतराष्ट्रने पूछा—_ संजय! शिख�
 And they marched out, O king, having formed an array that was destructive of all foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “आग विमल प्रभातदल्लि सूर्योदयवागुत्तले भेरि मृदंग मत्तु डोलुगळन्नु बारिसलु, मॊसरिनंतॆ बिळुपागिद्द शंखगळन्नु ऎल्लॆडॆयू ऊदुत्तिरलु शिखंडियन्नु मुंदिरिसिकॊंडु पांडवरु युद्धक्कॆ हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते पाण्डवाः सर्वे सूर्यस्योदयनं प्रति।  
@@ -100,6 +115,11 @@ _संजयने कहा—_ राजन्! तदनन्तर सू�
 And Sikhandin, O monarch, was stationed in the very van of all the troops.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! महाराज! सर्वशत्रुगळन्नू विनाशगॊळिसबल्ल व्यूहवन्नु रचिसि शिखंडियु सर्व सेनॆगळ अग्रस्थानदल्लिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वा व्यूहं महाराज सर्वशत्रुनिबर्हणम्।  
@@ -123,6 +143,11 @@ And Sikhandin, O monarch, was stationed in the very van of all the troops.
 <details><summary>Ganguli</summary>
 
 And Bhimasena and Dhananjaya became the protectors of his car-wheels. And in his rear were the sons of Draupadi and the valiant Abhimanyu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन चक्रगळन्नु भीमसेन-धनंजयरु रक्षिसुत्तिद्दरु. हिंबदियल्लि द्रौपदिय मक्कळू, सौभद्रनू इद्दरु. महारथ सात्यकि मत्तु चेकितानरु अवरन्नु रक्षिसुत्तिद्दरु. अवर हिंदॆ पांचालरिंद रक्षितनाद धृष्टद्युम्ननिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -170,6 +195,11 @@ And those mighty car-warriors, viz., Satyaki and Chekitana, became the protector
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अनंतर राजा प्रभु युधिष्ठिरनु यमळ सहित सिंहनाद गैयुत्ता हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरो राजा यमाभ्यां सहितः प्रभुः।  
@@ -193,6 +223,11 @@ And those mighty car-warriors, viz., Satyaki and Chekitana, became the protector
 <details><summary>Ganguli</summary>
 
 Next to him marched Drupada, O mighty-armed one.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! अनंतर हिंदॆ तन्न सैन्यदिंद संवृतनागि विराटनू अवन नंतर द्रुपदनू हॊरटरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -220,6 +255,11 @@ Next to him marched Drupada, O mighty-armed one.
 And the five Kaikeya brothers and the valiant Dhrishtaketu, O Bharata, protected the rear of the Pandava army.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ऐवरु केकय सहोदररू, वीर्यवान् धृष्टकेतुवू पांडुसेनॆय जघनप्रदेशवन्नु कायुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केकया भ्रातरः पञ्च धृष्टकेतुश्च वीर्यवान्।  
@@ -245,6 +285,11 @@ And the five Kaikeya brothers and the valiant Dhrishtaketu, O Bharata, protected
 Having disposed their vast army in such an array, the Pandavas rushed against thy host, prepared to cast away their lives.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति महासैन्यवन्नु महाव्यूहवन्नागि रचिसि पांडवरु संग्रामदल्लि तम्म जीववन्नु तॊरॆदु निन्न सेनॆयन्नु ऎदुरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं व्यूह्य महासैन्यं पाण्डवास्तव वाहिनीम्।  
@@ -268,6 +313,11 @@ Having disposed their vast army in such an array, the Pandavas rushed against th
 <details><summary>Ganguli</summary>
 
 And similarly the Kauravas, O king, placing that mighty car-warrior Bhishma at the head of their whole host, proceeded against the Pandavas. And that invincible warrior was protected by thy mighty sons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! हागॆये कुरुगळु निन्न दुराधर्ष सुमहाबल मक्कळिंद, अनंतर महेष्वास द्रोण मत्तु अवन महारथ मगनिंद रक्षिसल्पट्ट महाबल भीष्मनन्नु सर्व सैन्यगळ अग्रनन्नागि माडिकॊंडु पांडवरन्नु ऎदुरिसि होदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -326,6 +376,11 @@ Next behind them was the great bowman Drona, as also his mighty son (Aswatthaman
 <details><summary>Ganguli</summary>
 
 Next behind was Bhagadatta surrounded by his elephant division. And behind Bhagadatta were Kripa and Kritavarman.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर नंतर गजसेनॆयिंद संवृतनाद भगदत्तनिद्दनु. भगदत्तनन्नु अनुसरिसि कृप मत्तु कृतवर्मरिब्बरिद्दरु. अनंतर कांबोजराज बलवान् सुदक्षिण, मागध, जयत्सेन, सौबल, बृहद्बलरिद्दरु. अनंतर भारत! सुशर्मने मॊदलाद इतर महेष्वास नृपरु निन्न सेनॆय हिंबागवन्नु पालिसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -403,6 +458,11 @@ And similarly, many other kings, that were all great bowmen, protected the rear 
 As each day came, Bhishma the son of Santanu, formed arrays in battle, sometimes after the manner of the Asuras, sometimes after that of the Pisachas, and sometimes after that of the Rakshasas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिवसगळु कळॆदंतॆल्ल भीष्म शांतनवनु युद्धदल्लि असुर, पैशाच मत्तु राक्षसव्यूहगळन्नु रचिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिवसे दिवसे प्राप्ते भीष्मः शान्तनवो युधि।  
@@ -428,6 +488,11 @@ As each day came, Bhishma the son of Santanu, formed arrays in battle, sometimes
 Then commenced the battle between thy troops, O Bharata, and theirs, both parties smiting one another and increasing the population of Yama's kingdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आग निन्नवर मत्तु अवर नडुवॆ अन्योन्यरन्नु संहरिसुव, यमराष्ट्रवन्नु वर्धिसुव युद्धवु प्रारंभवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रववृते युद्धं तव तेषां च भारत।  
@@ -451,6 +516,11 @@ Then commenced the battle between thy troops, O Bharata, and theirs, both partie
 <details><summary>Ganguli</summary>
 
 And the Parthas with Arjuna at their head, placing Sikhandin in the van, proceeded against Bhishma in that battle, scattering diverse kinds of arrows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुन प्रमुख पार्थरु शिखंडियन्नु मुंदिरिसिकॊंडु विविध शरगळन्नु बीरुत्ता युद्धदल्लि भीष्मनन्नु ऎदुरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -484,6 +554,11 @@ And the Parthas with Arjuna at their head, placing Sikhandin in the van, proceed
 And then, O Bharata afflicted by Bhishma with his shafts, (many of) thy warriors, profusely bathed in blood, repaired to the other world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अल्लि भीमन शरगळिंद पीडितराद निन्नवरु रक्तदिंद तोय्दु असुनीगि परलोकक्कॆ नडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र भारत भीमेन ताडितास्तावकाः शरैः।  
@@ -515,6 +590,11 @@ And then, O Bharata afflicted by Bhishma with his shafts, (many of) thy warriors
 And Nakula and Sahadeva, and the mighty car-warrior Satyaki, approaching thy army, began to afflict it with great vigour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नकुल, सहदेव मत्तु महारथ सात्यकियरु निन्न सेनॆय मेलॆरगि ओजस्सिनिंद बहळवागि पीडिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलः सहदेवश्च सात्यकिश्च महारथः।  
@@ -538,6 +618,11 @@ And Nakula and Sahadeva, and the mighty car-warrior Satyaki, approaching thy arm
 <details><summary>Ganguli</summary>
 
 Thus slaughtered in battle, O bull of Bharata's race, thy warriors were unable to resist that vast host of the Pandavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अवरिंद वधिसल्पडुत्तिद्द निन्नवरु समरदल्लि पांडवर महासेनॆयन्नु तडॆयलु अशक्यरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -565,6 +650,11 @@ Thus slaughtered in battle, O bull of Bharata's race, thy warriors were unable t
 Then thy host, vigorously afflicted by great car-warriors and thus slaughtered by them everywhere, fled away on all sides.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग महारथरिंद वधिसल्पडुत्तिरुव निन्नवर सेनॆयु ऎल्लकडॆगळल्लि दिक्कुगळल्लि पलायन माडतॊडगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु तावकं सैन्यं वध्यमानं समन्ततः।  
@@ -588,6 +678,11 @@ Then thy host, vigorously afflicted by great car-warriors and thus slaughtered b
 <details><summary>Ganguli</summary>
 
 Slaughtered with sharp shafts by the Pandavas and the Srinjayas they found not a protector, O bull of Bharata's race."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! पांडवरिंदलू सृंजयरिंदलू निशित बाणगळिंद वधिसल्पडुत्तिरुव निन्नवरु रक्षकरन्ने काणदादरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -622,6 +717,11 @@ Dhritarashtra said, "Tell me, O Sanjaya, what the valiant Bhishma, excited with 
 Sanjaya said, "I will tell thee, O king, what thy sire did when thy sons' host was afflicted by the Pandavas and the Srinjayas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! रणदल्लि पार्थरिंद सेनॆयु पीडितवागुत्तिरुवुदन्नु नोडि पराक्रमी भीष्मनु क्रुद्धनागि एनु माडिदनु ऎन्नुवुदन्नु ननगॆ हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पीड्यमानं बलं दृष्ट्‌वा पार्थैर्भीष्मः पराक्रमी।  
@@ -641,6 +741,11 @@ _धृतराष्ट्रने पूछा—_ संजय! कुन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! आ परंतपनु युद्धदल्लि हेगॆ पांडवरन्नु ऎदुरिसि वीर सोमकरन्नु संहरिसिद ऎन्नुवुदन्नु ननगॆ हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,6 +777,11 @@ _धृतराष्ट्रने पूछा—_ संजय! कुन�
 With cheerful hearts, the brave sons of Pandu, O elder brother of Pandu, encountered thy son's host, slaughtering (all whom they met).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “महाराज! पांडव-सृंजयरिंद पीडितराद निन्न पुत्रन सेनॆय कुरितु पितामहनु एनु माडिदनॆंदु निनगॆ हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचक्षे ते महाराज यदकार्षीत् पिता तव।  
@@ -691,6 +801,11 @@ _संजयने कहा—_ महाराज! पाण्डवों �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडुपूर्वज! प्रहृष्टमनस्कराद शूर पांडवरु निन्न मगन सेनॆयन्नु संहरिसुत्ता मुंदुवरॆदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -717,6 +832,11 @@ _संजयने कहा—_ महाराज! पाण्डवों �
 That carnage, O chief of men, of human beings, elephants and steeds, that destruction by the foe of thy army in battle, Bhishma could not brook.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्येंद्र! रणदल्लि शत्रुगळिंद सैन्याघातवन्नू, नर-वारण-वाजिगळ विनाशवन्नू भीष्मनु सहिसिकॊळ्ळलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं विनाशं मनुष्येन्द्र नरवारणवाजिनाम्।  
@@ -741,6 +861,11 @@ That carnage, O chief of men, of human beings, elephants and steeds, that destru
 <details><summary>Ganguli</summary>
 
 That invincible and great bowman, then, reckless of his very life poured upon the Pandavas, the Panchalas, and the Srinjayas, showers of long shafts and calf-toothed and crescent-shaped arrows. And with weapons, O monarch, he checked with his shafts and with showers of other weapons, both offensive and defensive, all sped with energy and wrath, the five foremost of mighty car-warriors of the Pandavas, who had been struggling vigorously in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महेष्वास दुर्धर्षनु तन्न जीववन्नू तॊरॆदु पांडवरन्नु, पांचालरन्नु मत्तु सृंजयरन्नु ऎदुरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -773,6 +898,11 @@ That invincible and great bowman, then, reckless of his very life poured upon th
 <details><summary>Ganguli</summary>
 
 Excited with wrath, he slaughtered in that battle countless elephants and steeds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवनु रणदल्लि शस्त्रगळन्नु प्रयोगिसि वत्सदंत, नाराच, निशित अंजलिकगळु मत्तु सायकगळिंद महारथ पांडवर ऐवरु प्रमुखरन्नु तडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -833,6 +963,11 @@ Excited with wrath, he slaughtered in that battle countless elephants and steeds
 And that bull among men, O monarch, throwing down many car-warriors from their cars, and horsemen from their horses, and crowds of foot soldiers, and elephant-warriors from the backs of the beasts they rode, struck terror into the foe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ पुरुषर्षभनु समरदल्लि क्रुद्धनागि बहळष्टु अमित आनॆ-अश्वगळन्नु संहरिसिदनु. अवनु रथिगळन्नु रथगळिंद, अश्वारोहिगळन्नु अश्वगळ बॆन्नमेलिंद, गजारोहिगळन्नु आनॆगळ मेलिंद उरुळिसि शत्रुगळल्लि भयवन्नुंटुमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथिनोऽपातयद् राजन् रथेभ्यः पुरुषर्षभः ॥ ३२ ॥  
@@ -866,6 +1001,11 @@ And that bull among men, O monarch, throwing down many car-warriors from their c
 And the Pandava warriors all rushed together upon Bhishma singly, upon that mighty car-warrior struggling in battle with great activity, like the Asuras rushing together upon him with the thunderbolt in hand. Shooting on all sides his whetted arrows whose touch resembled that of Indra's thunder, he seemed to the enemy to have assembled a terrible visage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समरदल्लि त्वरॆमाडुत्तिद्द आ महारथ भीष्मनॊब्बनन्ने पांडवरु वज्रपाणियन्नु असुररु हेगो हागॆ सुत्तुवरॆदु मुत्तिगॆ हाकिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमेकं समरे भीष्मं त्वरमाणं महारथम्।  
@@ -895,6 +1035,11 @@ And the Pandava warriors all rushed together upon Bhishma singly, upon that migh
 <details><summary>Ganguli</summary>
 
 While fighting in that battle, his large bow, resembling that of Sakra himself, seemed to be always drawn to a circle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तागलु इंद्रन वज्रदंतिरुव निशित शरगळन्नु ऎल्ल कडॆगळिंदलू प्रयोगिसुत्तिरुव अवनु घोर रूपवन्नु ताळिकॊंडिरुवंतॆ कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -928,6 +1073,11 @@ While fighting in that battle, his large bow, resembling that of Sakra himself, 
 Beholding those feats in battle, thy sons, O monarch, filled with exceeding wonder, worshipped the grandsire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संग्रामदल्लि युद्ध माडुत्तिद्द अवन महा धनुस्सु इंद्रन धनुस्सिनंतॆ नित्यवू मंडलाकारदल्लिद्दुदु कंडुबंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मण्डलीभूतमेवास्य नित्यं धनुरदृश्यत ।  
@@ -953,6 +1103,11 @@ Beholding those feats in battle, thy sons, O monarch, filled with exceeding wond
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! समरदल्लि अवन कर्मवन्नु नोडि निन्न पुत्ररु परम विस्मितरागि पितामहनन्नु गौरविसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -983,6 +1138,11 @@ Beholding those feats in battle, thy sons, O monarch, filled with exceeding wond
 <details><summary>Ganguli</summary>
 
 The Parthas cast their eyes, with cheerless hearts, upon thy heroic sire struggling in battle, like the celestials upon (the Asura) Viprachitti (in days of old). They could not resist that warrior who then resembled the Destroyer himself with wide-open mouth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि युद्ध माडुत्तिद्द शूर विप्रचित्तियन्नु अमररु हेगो हागॆ निन्न तंदॆयन्नु पार्थरु विमनस्करागि नोडुत्तिद्दरु. बाय्तरॆद अंतकनंतिद्द अवनन्नु तडॆयलु अवरिगागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1017,6 +1177,11 @@ The Parthas cast their eyes, with cheerless hearts, upon thy heroic sire struggl
 In that battle on the tenth day, Bhishma, with his sharp shafts, consumed the division of Sikhandin like a conflagration consuming a forest. Him resembling an angry snake of virulent poison, or the Destroyer urged by Death himself, Sikhandin pierced with three shafts in the centre of the chest. Deeply pierced therewith, Bhishma saw that it was Sikhandin (who was piercing him). Excited with wrath, but unwilling (to fight with Sikhandin) Bhishma laughingly said, 'Whether thou choosest to strike me or not, I will never fight with thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंदिन हत्तनॆय दिवसदंदु भीष्मनु तन्न निशित बाणगळिंद बॆंकियु काडन्नु सुडुवंतॆ शिखंडिय रथसेनॆयन्नु सुट्टुहाकिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैनं वारयामासुर्व्यात्ताननमिवान्तकम् ॥ ३९ ॥  
@@ -1046,6 +1211,11 @@ In that battle on the tenth day, Bhishma, with his sharp shafts, consumed the di
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शिखंडियु कालनु सृष्टिसिद अंतकनंतॆ क्रुद्धनागि अवनन्नु स्तनांतरदल्लि मूरु सर्पविषदंतिरुव बाणगळिंद हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं शिखण्डी त्रिभिर्बाणैरभ्यविध्यत् स्तनान्तरे।  
@@ -1066,6 +1236,11 @@ In that battle on the tenth day, Bhishma, with his sharp shafts, consumed the di
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आळवागि चुच्चिद बाणगळु शिखंडियवु ऎंदु नोडिद भीष्मनु संक्रुद्धनादरू तिरुगि हॊडॆयदे नगुत्ता इदन्नु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेनातिभृशं विद्धः प्रेक्ष्य भीष्मः शिखण्डिनम्।  
@@ -1085,6 +1260,11 @@ In that battle on the tenth day, Bhishma, with his sharp shafts, consumed the di
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नन्नन्नु नीनु हॊडॆयलु बयसुत्तीयो इल्लवो नानु ऎंदू निन्नॊडनॆ युद्ध माडुवुदिल्ल. एकॆंदरॆ धात्रनु निन्नन्नु हेगॆ माडिद्दनो अदे शिखंडिनियु नीनु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1111,6 +1291,11 @@ In that battle on the tenth day, Bhishma, with his sharp shafts, consumed the di
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन आ मातन्नु केळि क्रोधमूर्छितनाद शिखंडियु कटवायियन्नु नॆक्कुत्ता समरदल्लि भीष्मनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा शिखण्डी क्रोधमूर्च्छितः।  
@@ -1134,6 +1319,11 @@ In that battle on the tenth day, Bhishma, with his sharp shafts, consumed the di
 <details><summary>Ganguli</summary>
 
 Thou art that Sikhandin still which the Creator had made thee first', Hearing these words of his, Sikhandin, deprived of his senses by wrath, and licking the corners of his mouth addressed Bhishma in that battle, saying, 'I know thee, O mighty-armed one, to be the exterminator of the Kshatriya race. I have heard also of thy battle with Jamadagni's son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“महाबाहो! क्षत्रियर क्षयंकरनाद निन्नन्नु नानु बल्लॆ. नीनु जामदग्नियॊडनॆयू युद्धमाडिद्दॆयॆंदु केळिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1161,6 +1351,11 @@ Thou art that Sikhandin still which the Creator had made thee first', Hearing th
 I have also heard much of thy super-human prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न प्रभाववु दिव्यवादुदॆंदु नानु बहळ केळिद्देनॆ. निन्न प्रभाववन्नु तिळिदू नानु इंदु निन्नॊडनॆ युद्धमाडलु बयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्यश्च ते प्रभावोऽयं मया च बहुशः श्रुतः।  
@@ -1186,6 +1381,11 @@ I have also heard much of thy super-human prowess.
 Knowing thy prowess I will still fight with thee today. For doing what is agreeable to the Pandavas and is agreeable to my own self, O chastiser of foes, I will today fight with thee in battle, O best of men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरोत्तम! पुरुषसत्तम! पांडवरिगू मत्तु ननगू प्रियवादुदन्नु माडलु नानु इंदु रणदल्लि निन्नॊडनॆ होराडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवानां प्रियं कुर्वन्नात्मनश्च नरोत्तम।  
@@ -1206,6 +1406,11 @@ Knowing thy prowess I will still fight with thee today. For doing what is agreea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नानु खंडितवागियू निन्नन्नु कॊल्लुत्तेनॆ. निन्न मुंदॆये ई सत्यवन्नु आणॆयिट्टु हेळुत्तिद्देनॆ. नन्न ई मातन्नु केळि एनु ऒळ्ळॆयदॆंदु योचिसुत्तीयो हागॆ माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्रुवं च त्वां हनिष्यामि शपे सत्येन तेऽग्रतः।  
@@ -1225,6 +1430,11 @@ Knowing thy prowess I will still fight with thee today. For doing what is agreea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+समितिंजय! भीष्म! नीनु नन्नन्नु हॊडॆयलु इच्छिसुत्तीयो अथवा इल्लवो नीनु मात्र नन्निंद जीवंत उळियलारॆ! कॊनॆयदागि ई लोकवन्नु नोडिको!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1262,6 +1472,11 @@ Knowing thy prowess I will still fight with thee today. For doing what is agreea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हीगॆ हेळि अवनु रणदल्लि भीष्मनन्नु वाक्यसायकगळल्लदे ऐदु नतपर्वगळिंद हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा ततो भीष्मं पञ्चभिर्नतपर्वभिः।  
@@ -1295,6 +1510,11 @@ I will, of a certainty, slay thee. I swear this before thee by my troth! Hearing
 Sanjaya continued, "Having said so, Sikhandin in that battle pierced Bhishma with five straight shafts, having already pierced him with his wordy shafts. Hearing those words of his, the mighty car-warrior Arjuna, regarding Sikhandin to be Bhishma's Destroyer, urged him on, saying, 'I will fight behind thee, routing the foe with my shafts. Excited with fury, rush thou against Bhishma of terrible prowess. The mighty Bhishma will not be able to afflict thee in battle. Therefore, O mighty-armed one, encounter Bhishma with vigor. If, O sire, thou returnest today without slaying Bhishma, thou wilt, with myself, be an object of ridicule to the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन आ मतन्नु केळि परंतप सव्यसाचियु इदे समयवॆंदु योचिसि शिखंडियुन्नु प्रचोदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा सव्यसाची महारथः।  
@@ -1314,6 +1534,11 @@ Sanjaya continued, "Having said so, Sikhandin in that battle pierced Bhishma wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नानु निन्न हिंदिनिंद शत्रुवन्नु शरगळिंद हॊडॆयुत्तेनॆ. सरंब्धनागि आ भीमपराक्रम भीष्मनन्नु आक्रमिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1340,6 +1565,11 @@ Sanjaya continued, "Having said so, Sikhandin in that battle pierced Bhishma wit
 Seek to do that in battle by which, O hero, we may not incur ridicule in this great battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई महाबलनु संयुगदल्लि निन्नन्नु पीडिसलु अशक्तनु. आदुदरिंद इंदु वीर! महाबाहो! भीष्मन मेलॆ आक्रमण माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि ते संयुगे पीडां शक्तः कर्तुं महाबलः।  
@@ -1363,6 +1593,11 @@ Seek to do that in battle by which, O hero, we may not incur ridicule in this gr
 <details><summary>Ganguli</summary>
 
 Stay the grandsire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मारिष! ऒंदु वेळॆ नीनु इंदु समरदल्लि भीष्मनन्नु कॊल्लदे हिंदिरुगिदरॆ नन्नॊडनॆ नीनू कूड लोकद अपहास्यक्कॆ ईडागुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1394,6 +1629,11 @@ Stay the grandsire.
 <details><summary>Ganguli</summary>
 
 O thou of great strength, I will protect thee in this battle, checking all the car-warriors (of the Kuru army).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वीर! ई परम आहवदल्लि नावु अपहास्यक्कॆ ऒळगागदंतॆ माडु. रणदल्लि पितामहनन्नु कॊल्लुव प्रयत्नवन्नु माडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1432,6 +1672,11 @@ O thou of great strength, I will protect thee in this battle, checking all the c
 Do thou slay the grandsire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परंतप! ऎल्ल रथिगळन्नू तडॆहिडिदु नानु निन्न युद्धदल्लि रक्षणॆयन्नु माडुत्तेनॆ. पितामहनन्नु साधिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं ते रक्षणं युद्धे करिष्यामि महाबल।  
@@ -1460,6 +1705,11 @@ Do thou slay the grandsire.
 <details><summary>Ganguli</summary>
 
 Drona, and Drona's son, and Kripa, and Suyodhana, and Chitrasena, and Vikarna, and Jayadratha the ruler of the Sindhus, Vinda and Anuvinda. of Avanti, and Sudakshina the ruler of the Kamvojas, and the brave Bhagadatta, and the mighty king of the Magadhas, and Somadatta's son, and the brave Rakshasas who is Rishyasringa's son and the ruler of the Trigartas, alone with all the other great car-warriors (of the Kuru army). I will check like the continent resisting the surging sea.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोण, द्रोणपुत्र, कृप, सुयोधन, चित्रसेन, विकर्ण, सैंधव जयद्रथ, अवंतिय विंदानुविंदरु, कांबोजद सुदक्षिण, शूर भगदत्त, महारथ मागध, रणशूर सौमदत्ति, राक्षस आर्श्यशृंगि, त्रिगर्तराज, मत्तु रणदल्लि सर्व महारथरन्नु समुद्रद अलॆगळन्नु दडवु हेगो हागॆ तडॆदु निल्लिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1502,6 +1752,11 @@ Drona, and Drona's son, and Kripa, and Suyodhana, and Chitrasena, and Vikarna, a
 Indeed, I will hold in check all the mighty warriors of the Kuru army assembled together and battling with us. Do thou slay the grandsire.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लि निंतिरुव सर्व सैनिकरॊंदिगॆ कुरुगळन्नु तडॆयुत्तेनॆ. रणदल्लि पितामहनन्नु संहरिसु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरूंश्च सहितान्‌ सर्वान् युध्यमानान् महाबलान्।  
@@ -1511,6 +1766,11 @@ Indeed, I will hold in check all the mighty warriors of the Kuru army assembled 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘युद्धमें एक साथ लगे हुए समस्त महाबली कौरवोंको भी मैं युद्धस्थलमें आगे बढ़नेसे रोक दूँगा। तुम पितामह भीष्मके वधका कार्य सिद्ध करो’॥६०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भीष्मवध पर्वदल्लि भीष्मशिखंडीसमागम ऎन्नुव नूरानाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

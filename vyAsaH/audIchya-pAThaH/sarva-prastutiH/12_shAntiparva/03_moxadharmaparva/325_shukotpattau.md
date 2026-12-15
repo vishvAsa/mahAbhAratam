@@ -14,6 +14,11 @@ title_full = "325 पिताकी आज्ञासे शुकदेवज
 
 पिताकी आज्ञासे शुकदेवजीका मिथिलामें जाना और वहाँ उनका द्वारपाल, मन्त्री और युवती स्त्रियोंके द्वारा सत्कृत होनेके उपरान्त ध्यानमें स्थित हो जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मिथिलॆगॆ शुकन आगमन (1-24). मंत्रिये मॊदलादवरिंद अवन सत्कार (25-46).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "325 पिताकी आज्ञासे शुकदेवज
 <details><summary>Ganguli</summary>
 
 "Bhishma said.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “मोक्षद कुरितु चिंतिसुत्तले शुकनु तंदॆय बळि होदनु. आ श्रेयोर्थियु विनयान्वितनागि गुरुवन्नु नमस्करिसि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -53,6 +63,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“भगवान्! प्रभो! मोक्षधर्मगळल्लि कुशलनाद नीनु नन्न मनस्सिगॆ परम शांतियुंटागुवंथहुदन्नु हेळबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +94,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 'The son of Satyavati having obtained this high boon from the great God, was one day employed in rubbing his sticks for making a fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगन मातन्नु केळि परम ऋषियु अवनिगॆ हेळिदनु: “पुत्र! विविध मोक्ष धर्मगळन्नु नीनु अध्ययनमाडु” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा पुत्रस्य तु वचः परमर्षिरुवाच तम्।  
@@ -98,6 +118,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! तंदॆय नियोगदंतॆ ब्रह्मविदरल्लि श्रेष्ठ शुकनु कपिलनदन्नू सेरि निखिल योगशास्त्रवन्नु अर्थमाडिकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +149,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>Ganguli</summary>
 
 While thus engaged, the illustrious Rishi, O king, beheld the Apsara Ghritachi, who, in consequence of her energy, was then possessed of great beauty. Beholding the Apsara in those woods, the illustrious Rishi Vyasa, O Yudhishthira, became suddenly smitten with desire. The Apsara (Ghritachi), seeing the Rishi's heart troubled by desire, transformed herself into a she-parrot and came to that spot.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मश्रीयिंद युक्तनाद ब्रह्मन पराक्रमवन्ने हॊंदिद्द पुत्रनन्नु व्यासनु मोक्षविद्याविशारदनॆंदु तिळिदुकॊंडनु.
+
+आग अवनु अवनिगॆ “मिथिलेश्वर जनकनल्लिगॆ होगु. अवनु विशेषवागि मोक्षद कुरितु ऎल्लवन्नू निनगॆ हेळुत्तानॆ” ऎंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -156,6 +188,11 @@ While thus engaged, the illustrious Rishi, O king, beheld the Apsara Ghritachi, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆय नियोगदंतॆ अवनु धर्मनिष्ठनागिद्द मत्तु मोक्ष परायणनागिद्द मिथिलॆय जनक नृपनल्लिगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितुर्नियोगमादाय जगाम मिथिलां नृप।  
@@ -175,6 +212,11 @@ While thus engaged, the illustrious Rishi, O king, beheld the Apsara Ghritachi, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु इदन्नू हेळिदनु: “अविस्मितनागि नीनु मनुष्यरु संचरिसुव मार्गदलिये होगु. निन्न योगप्रभावदिंद अंतरिक्षमार्गदल्लि होगबेड.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +241,11 @@ While thus engaged, the illustrious Rishi, O king, beheld the Apsara Ghritachi, 
 <details><summary>Ganguli</summary>
 
 Although he beheld the Apsara disguised in another form, the desire that had arisen in the Rishi's heart (without disappearing) spread itself over every part of his body.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आर्जवदिंदले अल्लिगॆ होगबेकु. सुखान्वेषिणियर पथदल्लि होगबारदु. विशेषवादवुगळन्नु बयसि होगबारदु. एकॆंदरॆ अदे विशेषवादवुगळॊडनॆ हॆच्चिन आसक्तियुंटागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -226,6 +273,11 @@ Although he beheld the Apsara disguised in another form, the desire that had ari
 Summoning all his patience, the ascetic endeavoured to suppress that desire; with all his effort, however, Vyasa did not succeed in controlling his agitated mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ नराधिपन ऎदिरु अहंकारवन्नु तोरिसबारदु. अवन वशदल्लिये इरबेकु. अवनु निन्न संशयगळन्नु होगलाडिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहंकारो न कर्तव्यो याज्ये तस्मिन् नराधिपे।  
@@ -246,6 +298,11 @@ Summoning all his patience, the ascetic endeavoured to suppress that desire; wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न याजनाद आ राजनु धर्मकुशलनु मत्तु मोक्षशास्त्रविशारदनु. अवनु हेळिद यावुदे कार्यवन्नु निःशंकनागि माडबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स धर्मकुशलो राजा मोक्षशास्त्रविशारदः।  
@@ -265,6 +322,11 @@ Summoning all his patience, the ascetic endeavoured to suppress that desire; wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि अंतरिक्षमार्गदल्लि सागरगळॊंदिगॆ भूमियन्ने दाटबल्ल आ धर्मात्म मुनियु काल्नडुगॆयल्लिये मिथिलॆगॆ होदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -287,6 +349,15 @@ Summoning all his patience, the ascetic endeavoured to suppress that desire; wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु गिरिगळन्नु, नदी-सरोवरगळन्नु, अनेक सर्प-मृगगणगळिंद तुंबिद्द विविध अडविगळन्नू अतिक्रमिसि, मेरुवर्ष[^bmr_12_312_312_1]वन्नू, हरिवर्षवन्नू हैमवतवर्ष[^bmr_12_312_312_2]वन्नू अतिक्रमिसि क्रमेणवागि  भारतवर्षवन्नु तलुपिदनु.
+
+[^bmr_12_312_312_1]: इलावृतवर्ष .
+
+[^bmr_12_312_312_2]: किंपुरुषवर्ष .
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +386,11 @@ Summoning all his patience, the ascetic endeavoured to suppress that desire; wit
 In consequence of the inevitability of what was to happen, the Rishi's heart was attracted by Ghritachi's fair form. He set himself more earnestly to the task of making a fire for suppressing his emotion, but in spite of all his efforts his vital seed came out.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चीन-हूणरु वासिसुत्तिद्द विविध देशगळन्नु दाटि आ महामुनियु ई आर्यावर्तदेशक्कॆ आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स देशान्‌ विविधान् पश्यंश्चीनहूणनिषेवितान्।  
@@ -338,6 +414,11 @@ In consequence of the inevitability of what was to happen, the Rishi's heart was
 <details><summary>Ganguli</summary>
 
 That best of regenerate ones, however, O king, continued to rub his stick without feeling any scruples for what had happened.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆय वचनवन्नु नॆनपिसिकॊळ्ळुत्ता अदर अर्थवन्ने चिंतिसुत्ता अवनु आकाशदल्लि हाराडुव पक्षियंतॆ भूमिय मेलॆ नडॆदु होगुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -366,6 +447,11 @@ That best of regenerate ones, however, O king, continued to rub his stick withou
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रम्य पट्टणगळु, समृद्ध नगरगळु मत्तु विचित्र रत्नगळु कंडरू काणदंतॆ शुकनु होगुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पत्तनानि च रम्याणि स्फीतानि नगराणि च।  
@@ -386,6 +472,11 @@ That best of regenerate ones, however, O king, continued to rub his stick withou
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ देशदल्लि अवनु रम्य उद्यानगळन्नू हागॆये सौधगळन्नू, पुण्यतीर्थगळन्नू दाटिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्यानानि च रम्याणि तथैवायतनानि च।  
@@ -405,6 +496,11 @@ That best of regenerate ones, however, O king, continued to rub his stick withou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वल्पवे समयदल्लि अवनु महात्म धर्मराज जनकनिंद रक्षितवागिद्द विदेहवन्नु तलुपिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -431,6 +527,11 @@ That best of regenerate ones, however, O king, continued to rub his stick withou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि अनेक ग्रामगळन्नू, पशुगळन्नू अन्नरसभोजनगळन्नु, गोवुगळिंद तुंबिहोगिद्द गोवलर हळ्ळिगळन्नु, बॆळॆगळिंद तुंबिद्द भत्तद गद्दॆगळन्नू, हंस-सारसगळिंद कूडिद्द पद्मद कॊळगळन्नू, नूरारु अलंकृत श्रीमतियरन्नु नोडुत्ता समृद्ध जनसेवित विदेहवन्नु दाटि आ महाबुद्धिवंतनु मिथिलॆय रम्य उपवनवन्नु तलुपिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -498,6 +599,11 @@ That best of regenerate ones, however, O king, continued to rub his stick withou
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आनॆ-कुदुरॆ-रथगळिंद मत्तु नरनारियर समाकुलगळिंद तुंबिद्द आ उपवनवन्नु नोडियू नोडदिद्दंतॆ आ अच्युतनु दाटि मुंदुवरॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हस्त्यश्वरथसंकीर्णं नरनारीसमाकुलम् ।  
@@ -518,6 +624,11 @@ That best of regenerate ones, however, O king, continued to rub his stick withou
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न मनस्सिनल्लि हॊत्तिद्द आ महाभारद अर्थदकुरिते चिंतिसुत्ता आ आत्माराम प्रसन्नात्मनु मिथॆलॆयन्नु तलुपिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनसा तं वहन् भारं तमेवार्थं विचिन्तयन्।  
@@ -537,6 +648,15 @@ That best of regenerate ones, however, O king, continued to rub his stick withou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदर द्वारवन्नु तलुपिद अवनन्नु द्वारपालरु तडॆदरु. ध्यानपरनागि निंतिद्द आ मुक्तनन्नु तिळिद अवरु अवनिगॆ प्रवेशिसलु बिट्टरु.
+
+अवनु समृद्ध जनसंकुलगळिंद कूडिद्द राजमार्गवन्नु तलुपि राजन अरमनॆयन्नु तलुपि निःशंकनागि प्रवेशिसिदनु.
+
+अल्लियू कूड द्वारपालरु उग्रमातुगळिंद अवनन?नु तडॆदरु. आगलू कूड शुकनु कोपरहितनागि सुम्मने निंतुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -569,6 +689,11 @@ That best of regenerate ones, however, O king, continued to rub his stick withou
 From the seed that fell, was born a son unto him, called Suka. In consequence of his circumstance attending his birth, he came to be called by name of Suka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु प्रयाणदिंद हसिवु-बायारिकॆगळिंद संतप्तनागिद्दरू संतपिसुत्तिरलिल्ल. बिसिलिद्दरू बळलिरलिल्ल. बिसिलिनिंद तप्पिसिकॊळ्ळलु अवनु अल्लिंद चलिसलू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव च शुकस्तत्र निर्मन्युः समतिष्ठत।  
@@ -592,6 +717,11 @@ From the seed that fell, was born a son unto him, called Suka. In consequence of
 <details><summary>Ganguli</summary>
 
 Indeed, it was thus that great ascetic that foremost of Rishis and highest of Yogins, took birth from the two sticks (his father had for making fire).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि मध्याह्नद सूर्यनंतॆ निंतिद्द शुकनन्नु नोडि आ द्वारपाकरल्लि ऒब्बनु शोकसमन्वितनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -618,6 +748,11 @@ Indeed, it was thus that great ascetic that foremost of Rishis and highest of Yo
 <details><summary>Ganguli</summary>
 
 As in a sacrifice a blazing fire shed its effulgence all around when libations of clarified butter are poured upon it, after the same manner did Suka take his birth, blazing with effulgence in consequence of his own energy. Assuming the excellent form and complexion that were his sire, Suka, O son of Kuru, of cleansed Soul, shone like a smokeless fire. The foremost of rivers, viz., Ganga.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु अवनन्नु यथान्यायवागि पूजिसि, कैमुगिदु नमस्करिसि, अरमनॆय ऎरडने कक्षॆगॆ प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -652,6 +787,11 @@ As in a sacrifice a blazing fire shed its effulgence all around when libations o
 O king, coming to the breast of Meru, in her own embodied form, bathed Suka (after his birth) with her waters.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! बिसिलु-नॆरळुगळन्नु समनागि काणुव महाद्युति शुकनु अल्लि कुळितु मोक्षद कुरिते चिंतिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रासीनः शुकस्तात मोक्षमेवान्वचिन्तयत् ॥ २९ ॥  
@@ -677,6 +817,11 @@ O king, coming to the breast of Meru, in her own embodied form, bathed Suka (aft
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मुहूर्तदल्लिये राजन मंत्रियु कैमुगिदु बंदु अवनन्नु अरमनॆय मूरनॆय कक्षॆगॆ प्रवेशिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -708,6 +853,13 @@ O king, coming to the breast of Meru, in her own embodied form, bathed Suka (aft
 <details><summary>Ganguli</summary>
 
 There fell from the welkin, O son of Kuru, an ascetic's stick and a dark deer-skin for the use, O monarch, of the high-souled Suka.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि अंतःपुरक्कॆ संबंधिसिद चैत्ररथ[^bmr_12_312_312_3]क्कॆ समनाद पुष्पभरित वृक्षगळिंद कूडिद प्रत्येक रम्य जलाक्रीडाप्रदेशगळिद्दवु.
+
+[^bmr_12_312_312_3]: कुबेरन उद्यानवन चैत्ररथ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -749,6 +901,11 @@ There fell from the welkin, O son of Kuru, an ascetic's stick and a dark deer-sk
 The Gandharvas sang repeatedly and the diverse tribes of Apsaras danced; and celestial kettledrums of loud sound began to beat. The Gandharva Viswavasu, and Tumvuru and Varada, and those other Gandharvas called by the names of Haha, and Huhu, eulogised the birth of Suka. There the regents of the world with Sakra at their head came, as also the deities and the celestial and the regenerate Rishis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ उत्तम काननवन्नु तोरिसुत्ता मंत्रियु शुकनिगॆ अर्ह आसनदल्लि कुळ्ळिरिसि पुनः हॊरटुहोदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तस्यासनमादिश्य निश्चक्राम ततः पुनः।  
@@ -784,6 +941,11 @@ The Gandharvas sang repeatedly and the diverse tribes of Apsaras danced; and cel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कूडले ऐदुनूरु परम सुंदरि नारियरु पाद्यादिगळन्नु तॆगॆदुकॊंडु अवन बळि धाविसि बंदु परम पूजॆयिंद अर्चिसिदरु. देशकालदल्लि दॊरकुव उत्तम आहारवन्नित्तु आ साधुवन्नु तृप्तिपडिसिदरु. आ प्रियदर्शन तरुणियरु सुंदर वेष-भूषणगळन्नु धरिसि, सुंदर नितंबवुळ्ळवरागिद्दरु. नविराद कॆंपुवस्त्रगळन्नु धरिसिद्दरु. कुदिसिद चिन्नदिंद तयारिसिद भूषणगळिंद अलंकृतरागिद्दरु. सल्लाप-उल्लापगळल्लि कुशलरागिद्दरु. नृत्य-गीता विशारदॆयरागिद्दरु. नसुनगुत्ता मातनाडुत्तिद्दरु. रूपदल्लि अप्सरॆयर समनागिद्दरु. कामोपचारदल्लि कुशलरागिद्दरु. भाविज्ञरू सर्वकोविदरू आगिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाद्यादीनि प्रतिग्राह्य पूजया परयार्चयन् ॥ ३६ ॥  
@@ -815,6 +977,11 @@ The Gandharvas sang repeatedly and the diverse tribes of Apsaras danced; and cel
 The Wind-god poured showers of celestial flowers upon the spot.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! भारत! अवनिगॆ ऊटमाडिसि अवरु आ अंतःपुरकाननद रम्यतॆयन्नु ऒंदॊंदागि तोरिसतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य भुक्तवतस्तात तदन्तःपुरकाननम् ॥ ३७ ॥  
@@ -840,6 +1007,11 @@ The Wind-god poured showers of celestial flowers upon the spot.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन सत्त्ववन्नु तिळिदिद्द अवरॆल्लरू आडुत्ता, नगुत्ता मत्तु हाडुत्ता आ उदारसत्त्व शुकनन्नु सुत्तुवरॆदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -872,6 +1044,11 @@ The Wind-god poured showers of celestial flowers upon the spot.
 The entire universe, mobile, and immobile, became, filled with joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळन्नु वशदल्लिरिसिकॊंडिद्द मत्तु क्रोधवन्नु जहिसिद्द आ शुद्धात्म त्रिसंदेह त्रिकर्मकृतुवु हर्षितनागलिल्ल. कुपितनू आगलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरणेयस्तु शुद्धात्मा निःसंदेहः स्वकर्मकृत् ॥ ३९ ॥  
@@ -901,6 +1078,11 @@ The entire universe, mobile, and immobile, became, filled with joy.
 <details><summary>Ganguli</summary>
 
 The high-souled Mahadeva of great effulgence, accompanied by the Goddess, and moved by affection, came there and soon after the birth of the Muni's son invested him with the sacred-thread. Sakra, the chief of the gods, gave him, from affection, a celestial Kamandalu of excellent form, and some celestial robes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ प्ररम स्त्रीयरु अवनिगॆ दिव्यवाद वरार्हवाद रत्नभूषित बहुमूल्यवाद रत्नगंबळियिंद आच्छादितवाद शय्यासनवन्नु अवनिगॆ सिद्धगॊळिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -936,6 +1118,13 @@ The high-souled Mahadeva of great effulgence, accompanied by the Goddess, and mo
 Swans and Satapatras and cranes by thousands, and many parrots and Chasas, O Bharata, wheeled over his head. Endued with great splendour and intelligence, Suka, having obtained his birth from the two sticks, continued to live there, engaged the while in the attentive observance of many vows and fasts. As soon as Suka was born, the Vedas with all their mysteries and all their abstracts, came for dwelling in him, O king, even as they dwell in his sire. For all that, Suka selected Vrihaspati, who was conversant with all the Vedas together with their branches and commentaries, for his preceptor, remembering the universal practice. Having studied all the Vedas together with all their mysteries and abstracts, as also all the histories and the science of government, O puissant monarch, the great ascetic returned home, after giving his preceptor the tuition fee. Adopting the vow of a Brahmacharin, he then commenced to practise the austerest penances concentrating all his attention thereon. In even his childhood, he became an object of respect with the gods and Rishis for his knowledge and penances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुकनादरो कालुतॊळिदु संध्यावंदनॆयन्नु माडि पुण्य आसनद मेलॆ कुळितु मोक्षद कुरिते चिंतिसुत्तिद्दनु.
+
+प्रभुवु रात्रिय मॊदल यामदल्लि ध्यानपरायणनागिद्दुकॊंडु मध्यरात्रियल्लि यथान्यायवागि निद्रॆमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पादशौचं तु कृत्वैव शुकः संध्यामुपास्य च ॥ ४१ ॥  
@@ -965,6 +1154,11 @@ Swans and Satapatras and cranes by thousands, and many parrots and Chasas, O Bha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बळिक शुकनु ब्राह्मीमुहूर्तदल्लि ऎद्दु शौच-मुखमार्जन-स्नान-संध्यादिगळन्नु मुगिसि स्त्रीयरिंद परिवृतनागि ध्यानदल्लिये मग्ननादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -998,6 +1192,11 @@ Swans and Satapatras and cranes by thousands, and many parrots and Chasas, O Bha
 The mind of the great ascetic, O king, took no pleasure in the three modes of life with the domestic among them, keeping in view, as he did, the religion of Emancipation.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ई रीतियल्लि अच्युतनु उळिद हगलन्नू मत्तु रात्रियन्नू नृपन भवनदल्लि कळॆदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेन विधिना कार्ष्णिस्तदहः शेषमच्युतः।  
@@ -1007,6 +1206,11 @@ The mind of the great ascetic, O king, took no pleasure in the three modes of li
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतनन्दन! इस विधिसे अपनी मर्यादासे च्युत न होनेवाले व्यासनन्दन शुकने दिनका शेष भाग और समूची रात उस राजभवनमें रहकर व्यतीत की॥४५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि शुकोत्पत्ति ऎन्नुव मुन्नूराहन्नॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

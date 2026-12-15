@@ -14,6 +14,11 @@ title_full = "082 मगधराज मेघसन्धिकी पराज
 
 मगधराज मेघसन्धिकी पराजय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जरासंधन मग मेघसंधियु कुदुरॆयन्नु कट्टि अर्जुननॊंदिगॆ युद्धमाडिदुदु (1-22). पराजितनाद मागधनन्नु अर्जुननु यज्ञक्कॆ आह्वानिसि, कुदुरॆयन्नन्नुसरिसि मुंदुवरॆदुदु (23-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "082 मगधराज मेघसन्धिकी पराज
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'The (sacrificial) steed, having wandered over the whole Earth bounded by the ocean, then ceased and turned his face towards the city called after the elephant. Following as he did that horse, the diadem-decked Arjuna also turned his face towards the Kuru capital.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! आ कुदुरॆयादरो समुद्रपर्यंतवागि इडी भूमियन्नु संचरिसि, हिंदिरुगि हस्तिनापुरक्कॆ अभिमुखवागि हॊरटितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Wandering at his will, the steed then came to the city of Rajagriha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+किरीट धारी तेजस्वी अर्जुननू कूड अदन्नु हिंबालिसिये होगुत्तिद्दनु. आग अदु दैवेच्छॆयंतॆ राजगृह पुरवन्नु तलुपितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुगच्छंश्च तुरगं निवृत्तोऽथ किरीटभृत्।  
@@ -89,6 +104,13 @@ Wandering at his will, the steed then came to the city of Rajagriha.
 Beholding him arrived within his dominion, O monarch, the heroic son of Sahadeva, observant of Kshatriya duties, challenged him to battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रधर्मनिरतनागिद्द वीर जरासंधन मॊम्मगनु[^bmr_14_083_83_1] अदन्नु कट्टि युद्धक्कॆ आह्वानिसिदनु.
+
+[^bmr_14_083_83_1]: जरासंधन मग सहदेवन मग मेघसंधि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमभ्याशगतं दृष्ट्वा सहदेवात्मजः प्रभो।  
@@ -112,6 +134,11 @@ Beholding him arrived within his dominion, O monarch, the heroic son of Sahadeva
 <details><summary>Ganguli</summary>
 
 Coming out of his city, Meghasandhi, mounted on his car and equipt with bow and arrows and leathern fence, rushed towards Dhananjaya who was on foot.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर रथवन्नेरि, धनुस्सु-शरगळन्नू भत्तळिकॆयन्नू हिडिदु मेघसंधियु पुरदिंद हॊरटु पदातियागिद्द धनंजयनन्नु आक्रमणिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -145,6 +172,11 @@ Coming out of his city, Meghasandhi, mounted on his car and equipt with bow and 
 Possessed of great energy, Meghasandhi approaching Dhananjaya, O king, said these words from a spirit of childishness and without any skill.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! महातेजस्वी मेघसंधियु धनंजयन बळिसारि कौशलविल्लद बालभावद ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसाद्य च महातेजा मेघसन्धिर्धनंजयम्।  
@@ -170,6 +202,11 @@ Possessed of great energy, Meghasandhi approaching Dhananjaya, O king, said thes
 'This steed of thine, O Bharata, seems to move about, protected by women only. I shall take away the horse. Do thou strive to free him. Although my sires did not teach thee in battle, I, however, shall do the duties of hospitality to you. Do thou strike me, for I shall strike thee.' Thus addressed, the son of Pandu, smiling the while, answered him, saying, 'To resist him who obstructs me is the vow cast on me by my eldest brother. Without doubt, O king, this is known to thee. Do thou strike me to the best of thy power.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भारत! इल्लिय वरॆगॆ ई कुदुरॆयन्नु स्त्रीयर मध्यदल्लि नडॆसिकॊंडु बंदिरुवंतिदॆ! ई कुदुरॆयन्नु नानु अपहरिसुत्तेनॆ. प्रयत्नपट्टु अदन्नु बिडिसिको!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमयं चार्यते वाजी स्त्रीमध्य इव भारत।  
@@ -189,6 +226,11 @@ Possessed of great energy, Meghasandhi approaching Dhananjaya, O king, said thes
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न पितृगळु युद्धदल्लि निनगॆ अनुनयवागि नडॆदुकॊंडिद्दिरबहुदु. निन्न आतिथ्यवन्नु नानु सरियागि माडुत्तेनॆ. नन्न मेलॆ प्रहरिसु अथवा नानु निन्न मेलॆ प्रहरिसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -217,6 +259,11 @@ Possessed of great energy, Meghasandhi approaching Dhananjaya, O king, said thes
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ प्रतियागि पांडव अर्जुननु नगुत्तिरुवनो ऎन्नुवंतॆ इंतॆंदनु: “नन्न हिरियण्ण नृपतियु ई कुदुरॆय संचारक्कॆ विघ्नवन्नुंटुमाडुववरन्नु तडॆ ऎंब व्रतवन्नु वहिसिरुवनु. इदु निनगॆ निश्चयवागियू तिळिदे इदॆ. यथाशक्तियागि नीनु नन्नन्नु प्रहरिसु. ननगॆ कोपवागुवुदिल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः प्रत्युवाचैनं प्रहसन्निव पाण्डवः।  
@@ -239,6 +286,11 @@ Possessed of great energy, Meghasandhi approaching Dhananjaya, O king, said thes
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु मगधेश्वरनु मॊदलु पांडवन मेलॆ सहस्राक्षनु मळॆगरॆयुवंतॆ सहस्र शरगळ मळॆयन्नु सुरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः प्राहरत् पूर्वं पाण्डवं मगधेश्वरः।  
@@ -258,6 +310,11 @@ Possessed of great energy, Meghasandhi approaching Dhananjaya, O king, said thes
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आग गांडीवधारी शूर अर्जुननु गांडीवदिंद बिट्ट शरगळिंद सुलभवागि आ शरगळन्नु निरसनगॊळिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -284,6 +341,11 @@ Possessed of great energy, Meghasandhi approaching Dhananjaya, O king, said thes
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन बाणसंकीर्णगळन्नु निरसनगॊळिसि वानरकेतननु पन्नगगळंतॆ प्रज्वलिसुव मुखगळुळ्ळ शरगळन्नु अवन शरीर मत्तु सारथिगळन्नु बिट्टु - ध्वज, पताकदंड, रथयंत्र, अन्य रथांगगळु मत्तु कुदुरॆगळ मेलॆ प्रयोगिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +399,11 @@ Thus addressed, the ruler of Magadha first struck the son of Pandu, showering hi
 Then, O chief of Bharata's race, the heroic wielder of Gandiva, with shafts sped from his excellent bow, baffled all the arrows shot carefully at him by his antagonist. Having thus baffled that cloud of arrows, the ape-bannered hero sped a number of blazing arrows at his foe that resembled snakes with fiery mouths. These arrows he shot at his flag and flag-staff and car and poles and yoke and the horses, sparing the body of his foe and his car-driver. Though Partha who was capable of shooting the bow with the left hand (as well as with the right) spared the body of the prince of Magadha, yet the latter thinking that his body was protected by his own prowess, shot many arrows at Partha. The wielder of Gandiva, deeply struck by the prince of Magadha, shone like a flowering Palasa (Butea frondosa) in the season of spring. Arjuna had no desire of slaying the prince of Magadha. It was for this that, having struck the son of Pandu, he succeeded in remaining before that foremost of heroes. Then Dhananjaya, becoming angry, drew his bow with great force, and slew his antagonist's steeds and then struck off the head of his car-driver.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ फल्गुननु अवन शरीरवन्नु हागॆ रक्षिसलु, तन्न वीर्यवे इदक्कॆ कारणवॆंदु तिळिद मागधनु अवनन्नु शरगळिंद प्रहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संरक्ष्यमाणः पार्थेन शरीरे सव्यसाचिना।  
@@ -362,6 +429,11 @@ Then, O chief of Bharata's race, the heroic wielder of Gandiva, with shafts sped
 With a razor-headed shaft he then cut off Meghasandhi's large and beautiful bow, and then his leathern fence. Then cutting off his flag and flag-staff, he caused it to fall down.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मागधनिंद प्रहरिसल्पट्ट गांडीवधारि शूर अर्जुननु आग वसंतदल्लि हूबिट्ट दॊड्ड पलाशवृक्षदंतॆ शोभिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गाण्डीवधन्वा तु मागधेन भृशाहतः।  
@@ -385,6 +457,11 @@ With a razor-headed shaft he then cut off Meghasandhi's large and beautiful bow,
 <details><summary>Ganguli</summary>
 
 The prince of Magadha, exceedingly afflicted, and deprived of his steeds and bow and driver, took up a mace and rushed with great speed at the son of Kunti.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वधिसदे इद्द पांडवर्षभनन्नु मागधनु प्रहरिसुत्तिद्दुदरिंदले अवनु लोकवीर कौरव्यन ऎदिरु अष्टु हॊत्तु युद्धमाडलु साध्यवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -413,6 +490,11 @@ The prince of Magadha, exceedingly afflicted, and deprived of his steeds and bow
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संक्रुद्धनाद सव्यसाचियादरो धनुस्सन्नु बलवागि सॆळॆदु कुदुरॆगळन्नु संहरिसिदनु मत्तु सारथिय शिरवन्नु अपहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सव्यसाची तु संक्रुद्धो विकृष्य बलवद् धनुः।  
@@ -438,6 +520,11 @@ The prince of Magadha, exceedingly afflicted, and deprived of his steeds and bow
 Arjuna then with many shafts of his equipt with vulturine feathers cut off into fragments, that mace of his advancing foe which was adorned with bright gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षुरदिंद अवन चित्रितवागिद्द महा धनुस्सन्नू तुंडरिसिदनु. अवन हस्तावापवन्नू, पताकॆ-ध्वजगळन्नू कॆळगुरुळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनुश्चास्य महच्चित्रं क्षुरेण प्रचकर्त ह।  
@@ -457,6 +544,11 @@ Arjuna then with many shafts of his equipt with vulturine feathers cut off into 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुदुरॆगळन्नु, धनुस्सन्नू मत्तु सारथियन्नू कळॆदुकॊंडु व्यथितनाद राजा मेघसंधियु गदॆयन्नु तॆगॆदुकॊंडु अदन्नु वेगवागि कौंतेयन मेलॆ प्रहरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +575,11 @@ Arjuna then with many shafts of his equipt with vulturine feathers cut off into 
 Thus cut off into fragments, that mace with its begemmed bonds and knots all severed, fell on the Earth like a she-snake helplessly hurled down by somebody.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बीळुवुदरॊळगे आ हेमपरिष्कृत गदॆयन्नु अर्जुननु गृध्ररॆक्कॆगळुळ्ळ अनेक शरगळिंद अनेक चूरुगळन्नागि तुंडरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यापतत एवाशु गदां हेमपरिष्कृताम्।  
@@ -507,6 +604,11 @@ Thus cut off into fragments, that mace with its begemmed bonds and knots all sev
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मणिबंधनवु ऒडॆदु आ गदॆयु सहस्र चुरुगळागि मुष्टियिंद हॆण्णुसर्पवु नुसुळुवंतॆ नुसुळि कॆळगॆ बिद्दितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -539,6 +641,13 @@ Thus cut off into fragments, that mace with its begemmed bonds and knots all sev
 When his foe became deprived of his car, his bow, and his mace, that foremost of warriors, viz., the intelligent Arjuna, did not wish to strike him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विरथनू, धनुस्सु-गदॆगळिंद वर्जितनू आगिद्द अवनन्नु समराग्रणि धीमान् अर्जुननु इन्नू प्रहरिसलु इच्छिसलिल्ल.
+
+हीगॆ क्षत्रधर्मदल्लि निरतनागिद्द मत्तु विमनस्कनागिद्द अवनिगॆ कपिकेतन अर्जुननु सांत्वपूर्वक ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विरथं विधनुष्कं च गदया परिवर्जितम्।  
@@ -562,6 +671,11 @@ When his foe became deprived of his car, his bow, and his mace, that foremost of
 <details><summary>Ganguli</summary>
 
 The ape-bannered hero then, comforting his cheerless foe who had been observant of Kshatriya duties, said unto him these words, 'O son, thou hast sufficiently displayed thy adherence to Kshatriya duties. Go now. Great have been the feats, O king, which thou hast accomplished in battle although thou art very young in years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“मगू पार्थिव! नीनु क्षत्रधर्मवन्नु साकष्टु प्रदर्शिसिरुवॆ! बालकनाद नीनु समरदल्लि अनेक कर्मगळन्नॆसगिरुवॆ! हिंदिरुगु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -589,6 +703,11 @@ The ape-bannered hero then, comforting his cheerless foe who had been observant 
 The command I received from Yudhishthira was that kings who oppose me should not be slain. It is for this thou livest yet, O monarch, although thou hast offended me in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नृपरन्नु संहरिसबारदॆंदु युधिष्ठिरन संदेशवागिदॆ. आदुदरिंद रणदल्लि नीनु अपराधवन्नॆसगिद्दरू जीवदिंद उळिदुकॊंडिरुवॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरस्य संदेशो न हन्तव्या नृपा इति।  
@@ -612,6 +731,11 @@ The command I received from Yudhishthira was that kings who oppose me should not
 <details><summary>Ganguli</summary>
 
 Thus addressed, the ruler of Magadha considered himself vanquished and spared.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग मागधनु तानु अर्जुननिंद निराकृतनादनॆंदु तिळिदु अवन मातन्नु सत्यवॆंदु स्वीकरिसि, अवनन्नु अंजलीबद्धनागि पूजिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -667,6 +791,11 @@ Thinking then that it was his duty to do so, he approached Arjuna and joining hi
 Comforting him again, Arjuna once more said unto him, 'Thou shouldst repair to the Horse-sacrifice of our king which takes place at the coming full moon of Chaitra.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु अवनन्नु समाधानगॊळिसि पुनः इदन्नु हेळिदनु: “बरुव चैत्रदल्लि नृपन अश्वमेधक्कॆ नीनु बरबेकु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमर्जुनः समाश्वास्य पुनरेवेदमब्रवीत् ।  
@@ -690,6 +819,11 @@ Comforting him again, Arjuna once more said unto him, 'Thou shouldst repair to t
 <details><summary>Ganguli</summary>
 
 Thus addressed by him, the son of Sahadeva said, 'So be it,'--and then duly worshipped that horse as also Phalguna, that foremost of warriors.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ हागॆये आगलि ऎंदु हेळि सहदेवन मग मेघसंधियु आ कुदुरॆयन्नु मत्तु योधश्रेष्ठ फल्गुननन्नु विधिवत्तागि पूजिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -721,6 +855,11 @@ Thus addressed by him, the son of Sahadeva said, 'So be it,'--and then duly wors
 <details><summary>Ganguli</summary>
 
 The sacrificial horse then, equipt with beautiful manes, proceeded at his will along the sea-coast, repairing to the countries of the Bangas, the Pundras, and the Kosalas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ कुदुरॆयु यथेच्छवागि पुनः संचरिसतॊडगितु. समुद्रतीरदल्लिये मुंदॆ होगि वंग-पुंड्र-केरळगळिगॆ संचरिसितु. राजन्! अल्लल्लि अनेक म्लेच्छ सेनॆगळन्नु धनंजयनु तन्न गांडीव धनुस्सिनिंद गॆद्दनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -757,6 +896,11 @@ In those realms Dhananjaya, with his bow Gandiva, O king, vanquished innumerable
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! उन देशोंमें अर्जुनने केवल गाण्डीव धनुषकी सहायतासे म्लेच्छोंकी अनेक सेनाओंको परास्त किया॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अश्वानुसरणे मागधपराजय ऎन्नुव ऎंभत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

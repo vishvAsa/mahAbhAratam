@@ -18,6 +18,11 @@ title_full = "039 ब्रह्माजीकी आज्ञासे वा
 
 ब्रह्माजीकी आज्ञासे वासुकिका जरत्कारु मुनिके साथ अपनी बहिनको ब्याहनेके लिये प्रयत्नशील होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वासुकियु एलापत्रनु हेळिदुदन्नु ब्रह्मनिंद निर्दिष्टपडिसिकॊंडु तंगि जरत्कारुवन्नु नोडिकॊळ्ळुवुदु (1-10). मुनि जरत्कारुविन मेलॆ कण्णिडुवंतॆ इतर सर्पगळिगॆ हेळिदुदु (11-13).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -46,6 +51,13 @@ title_full = "039 ब्रह्माजीकी आज्ञासे वा
 "Brahman replied, 'O ye immortals, I have thought, in my mind, of what ye have said. Let the king of the snakes do that which hath been communicated to him before by Elapatra. The time hath arrived. Those only shall be destroyed that are wicked, not those that are virtuous. Jaratkaru hath been born, and that Brahmana is engaged in hard ascetic penances. Let Vasuki, at the proper time, bestow on him his sister. Ye gods, what hath been spoken by the snake Elapatra for the weal of the snakes is true and not otherwise.'
 
 "Sauti continued, 'Then the king of the snakes, Vasuki, afflicted with the curse of his mother, hearing these words of the Grandsire, and intending to bestow his sister of the Rishi Jaratkaru, commanded all the serpents, a large numbers of whom were ever attentive to their duties, to watch the Rishi Jaratkaru, saying, 'When the lord Jaratkaru will ask for a wife, come immediately and inform me of it. The weal of our race depends upon it.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “द्विजोत्तम! एलापत्रन ई मातुगळन्नु केळिद नागगळॆल्लरू प्रहृष्टरागि “साधु! साधु!” ऎंदु उद्गारगैदरु.
+
+अंदिनिंद वासुकियु आ कन्यॆ जरत्कारुवन्नु रक्षिसुत्ता अवळ पालनॆ-पोषणॆयल्लि तुंबा संतोषवन्नु हॊंदिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -88,6 +100,15 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवासुररॆल्लरू सेरि समुद्रवन्नु मथिसि हॆच्चु समयवु कळॆदिरलिल्ल.
+
+आग बलशालिगळल्लि श्रेष्ठ नाग वासुकियु कडॆयुव हग्गवागिद्दनु. आ कार्यवन्नु मुगिसिद अवनु पितामहन बळि होदनु.
+
+वासुकिय जॊतॆगिद्द देवतॆगळु पितामहनल्लि विनंतिसिकॊंडरु: “भगवन्! ई शापभीत वासुकियु तुंबा नोवन्नु अनुभविसुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो नातिमहान् कालः समतीत इवाभवत्।  
@@ -129,6 +150,11 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देव! जननिय शापदिंद तन्न जातियवर हिताकांक्षियाद इवनल्लि उद्भववागिरुव ई शलाकॆयन्नु अवन मनस्सिनिंद कित्तॊगॆयबेकागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्यैतन्मानसं शल्यं समुद्धर्तुं त्वमर्हसि।  
@@ -153,6 +179,11 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई नागराजनु सदा नम्म हितैषियू प्रियकारियू आगिद्दानॆ. देवेश! इवन मनोज्वरवन्नु होगलाडिसुव प्रसादवन्नु नीडु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -189,6 +220,11 @@ _उग्रश्रवाजी कहते हैं—_ द्विजश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “अमररे! निम्म ई मातुगळन्नु नानु मनस्सिनल्लि योचिसिद्देनॆ. नागेंद्रनु समय बंदाग जरत्कारुविन कुरितु नाग एलापत्रनु मॊदलु हेळिद हागॆये माडलि. इदरिंद धर्मचारिगळन्नु बिट्टु केवल पापिगळु मात्र विनाशहॊंदुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,6 +271,11 @@ _ब्रह्माजीने कहा—_ ‘देवताओ! एल�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जरत्कारुवु ईगागले हुट्टिद्दानॆ मत्तु आ द्विजनु उग्र तपस्सिनल्लि निरतनागिद्दानॆ. सरियाद समयदल्लि अवनिगॆ तन्न तंगियन्नु कॊडलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पन्नः स जरत्कारुस्तपस्युग्रे रतो द्विजः।  
@@ -254,6 +295,11 @@ _ब्रह्माजीने कहा—_ ‘देवताओ! एल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळे! नाग एलापत्रनु हेळिदुदरल्लिये पन्नगगळ हितविदॆ. बेरॆ याव रीतियल्लियू इल्ल.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -281,6 +327,11 @@ _ब्रह्माजीने कहा—_ ‘देवताओ! एल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “पितामहन ई मातुगळन्नु केळिद नागेंद्रनु जरत्कारुवन्नु हुडुकलु ऎल्ल सर्पगळिगू आज्ञॆयन्नित्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -314,6 +365,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“यावाग जरत्कारुवु पत्निगागि केळुत्तानो आग तक्षणवे नन्नल्लि बंदु हेळि. नम्मॆल्लर श्रेयस्सु इदर मेलॆये निर्भरवागिदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरत्कारुर्यदा भार्यामिच्छेद् वरयितुं प्रभुः।  
@@ -323,6 +379,11 @@ _उग्रश्रवाजी कहते हैं—_ ब्रह्म
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 और यह कहा—‘सामर्थ्यशाली जरत्कारु मुनि जब पत्नीका वरण करना चाहें, उस समय शीघ्र आकर यह बात मुझे सूचित करनी चाहिये। उसीसे हमलोगोंका कल्याण होगा’॥१४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि जरत्कारन्वेषण ऎन्नुव मूवत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

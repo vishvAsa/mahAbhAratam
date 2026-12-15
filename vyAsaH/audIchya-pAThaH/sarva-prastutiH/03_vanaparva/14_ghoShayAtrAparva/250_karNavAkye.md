@@ -30,6 +30,11 @@ title_full = "250 कर्णके समझानेपर भी दुर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इंदिन ई नडतॆयु कडिमॆ सत्वद्दु ऎंदॆनिसुत्तिदॆ. वीर! शत्रुकर्शन! शत्रुगळ वशक्कॆ सिलुकिद निन्नन्नु पांडवरु बिडिसिदरु ऎन्नुवुदरल्लि विशेषवेनिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजन्नाद्यावगच्छामि तवेह लघुसत्त्वताम् ।  
@@ -63,6 +68,11 @@ _कर्ण बोला—_ राजन्! आज तुम जो यह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव! सेनाजीवनन्नु नडॆसुववरु, अवरु राजनिगॆ गॊत्तिद्दवरिरलि अथवा गॊत्तिल्लदे इरुववरु इरलि, राज्यदल्लि वासिसुववरु राजनिगॆ प्रियवादुदन्नु माडुवुदु कर्तव्य.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सेनाजीवैश्च कौरव्य तथा विषयवासिभिः ॥ २ ॥  
@@ -88,6 +98,11 @@ _कर्ण बोला—_ राजन्! आज तुम जो यह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎष्टो बारि अरिवाहिनियन्नु सदॆबडियुव प्रधान पुरुषरु युद्धदल्लि अवरिंद गॆल्लल्पडलु, तन्नदे सैनिकरिंद बिडुगडॆगॊळ्ळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -120,6 +135,11 @@ _कर्ण बोला—_ राजन्! आज तुम जो यह�
 "Kama continued, 'O king, this conduct of thine to-day appeareth to be childish. O hero, O slayer of foes, what is to be wondered at in this that the Pandavas liberated thee when thou wert vanquished by the foe? O son of the Kuru race, those that reside in the territories of the king, especially those (amongst them) that lead the profession of arms, should always do what is agreeable to the king whether they happen to be known to their monarch or unknown to him. It happened often that foremost men who crush the ranks of the hostile host, are vanquished by them, and are rescued by their own troops. They that leading the profession of arms, reside in the king's realm should always combine and exert themselves to the best of their power, for the king. If, therefore, O king, the Pandavas, who live in the territories, have liberated thee, what is there to be regretted at in this? That the Pandavas, O best of kings, did not follow thee when thou didst march forth to battle at the head of thy troops, has been an improper act on their part.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज्यदल्लि वासिसुव सेनाजीवनवन्नु माडुव मानवरु नृपनिगागि ऎष्टागुत्तदॆयो अष्टु प्रयत्नवन्नु माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सेनाजीवाश्च ये राज्ञां विषये सन्ति मानवाः ॥ ४ ॥  
@@ -145,6 +165,11 @@ _कर्ण बोला—_ राजन्! आज तुम जो यह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद राजन्! निन्न राज्यदल्लि वासिसुत्तिरुव पांडवरु इंदु निन्नन्नु बिडिसिद्दरॆ अदरल्लि दुःखपडुव विषयवादरू एनिदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -177,6 +202,11 @@ _कर्ण बोला—_ राजन्! आज तुम जो यह�
 They had before this come under thy power, becoming thy slaves.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नृपोत्तम! नीनु निन्न सेनॆय मुंदॆ निंतु युद्धमाडुवागले पांडवरु निन्नन्नु कूडि होराडदे इद्दुदु सरियल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैतत् साधु यद्‌ राजन् पाण्डवास्त्वां नृपोत्तमम् ॥ ६ ॥  
@@ -202,6 +232,11 @@ They had before this come under thy power, becoming thy slaves.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई हिंदॆ पांडवरु सभॆयल्लि निन्न दासरागि निन्न अधिकारदडियल्लि बंदिद्दरु. आदुदरिंद शूरराद, बलवंतराद मत्तु युद्धदल्लि पलायन माडलारद अवरु ईग निन्न सहायमाडले बेकित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -234,6 +269,11 @@ They had before this come under thy power, becoming thy slaves.
 <details><summary>Ganguli</summary>
 
 They are, therefore, bound to aid thee now, being endued with courage and might and incapable of turning away from the field of battle. Thou art enjoying all the rich possessions of the Pandavas. Behold them yet alive, O king! They have not resolved to die, forgoing all food.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवर रत्नगळन्नु इंदु नीनु अनुभोगिसुत्तिद्दीयॆ. आदरॆ सत्वस्थराद पांडवरु प्रायवन्नु प्रवेशिसलिल्ल नोडु! ऎद्देळु राजन्! निनगॆ मंगळवागलि! चिंतॆयन्नु माडबेकागिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -271,6 +311,11 @@ They are, therefore, bound to aid thee now, being endued with courage and might 
 Blest be thou! Rise up, O king! It behoveth thee not to indulge in great sorrow long. O king, it is the certain duty of those that reside in the king's realm to do what is agreeable to the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपते! राजन राज्यदल्लि वासिसुववरु राजनिगॆ प्रियवागि नडॆदुकॊंडरॆ अदरल्लि दुःखिसुवुदेनिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवश्यमेव नृपते राज्ञो विषयवासिभिः।  
@@ -296,6 +341,11 @@ Blest be thou! Rise up, O king! It behoveth thee not to indulge in great sorrow 
 Where should the regret be in all this? If thou, O king, dost not act according to my words I shall stay here employed in reverentially serving thy feet.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अरिमर्दन! नन्न ई मातिनंतॆ माडदे इद्दरॆ निन्न पादगळल्लि शुश्रूषॆ माडुत्ता नानु इल्लिये निल्लुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मद्वाक्यमेतद् राजेन्द्र यद्येवं न करिष्यसि।  
@@ -319,6 +369,11 @@ Where should the regret be in all this? If thou, O king, dost not act according 
 <details><summary>Ganguli</summary>
 
 O bull among men, I do not desire to live deprived of thy company. O king, if thou resolvest to slay thyself by forgoing food, thou wilt simply be an object of laughter with other kings."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरर्षभ! नीनिल्लदे जीविसलु ननगॆ उत्साहविल्ल. नृप! प्रायक्कॆ कुळितुकॊळ्ळुव राजनु हास्यास्पदक्कॊळगागुत्तानॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -351,6 +406,11 @@ O bull among men, I do not desire to live deprived of thy company. O king, if th
 Vaisampayana continued, "Thus addressed by Karna, king Duryodhana, firmly resolved to leave the world, desired not to rise from where he sat."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कर्णनु हीगॆ हेळलु राजा दुर्योधननु स्वर्गद कुरितु निश्चयिसि मेलेळबारदॆंदु मनस्सु माडिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु कर्णेन राजा दुर्योधनस्तदा।  
@@ -360,6 +420,11 @@ Vaisampayana continued, "Thus addressed by Karna, king Duryodhana, firmly resolv
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ राजन्! कर्णके ऐसा कहनेपर राजा दुर्योधनने स्वर्गलोकमें ही जानेका निश्चय करके उस समय उठनेका विचार नहीं किया॥१३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि घोषयात्रा पर्वदल्लि दुर्योधनप्रायोपवेशदल्लि इन्नूरामूवत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

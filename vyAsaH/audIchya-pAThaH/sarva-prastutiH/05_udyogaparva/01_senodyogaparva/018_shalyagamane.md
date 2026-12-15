@@ -14,6 +14,11 @@ title_full = "018 इन्द्रका स्वर्गमें जाक
 
 इन्द्रका स्वर्गमें जाकर अपने राज्यका पालन करना, शल्यका युधिष्ठिरको आश्वासन देना और उनसे विदा लेकर दुर्योधनके यहाँ जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+इंद्रनु देवराजत्ववन्नु पुनः पडॆदुदन्नु हेळि शल्यनु इंद्रोपाख्यानवन्नु समाप्तिगॊळिसिदुदु (1-10). इंद्रनंतॆ नीनू कष्टगळन्नु कळॆदु राज्यवन्नु गळिसुत्तीयॆ ऎंदु युधिष्ठिरनिगॆ हेळि शल्यनु बीळ्कॊंडिदुदु (11-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,15 @@ title_full = "018 इन्द्रका स्वर्गमें जाक
 <details><summary>Ganguli</summary>
 
 "Salya said, "Then Indra, glorified by the bands of Gandharvas and celestial nymphs, mounted on Airavata, the king of elephants, characterised by auspicious marks. And the illustrious Agni, and the great saint Vrihaspati, and Yama, and Varuna, and Kuvera, the lord of riches, accompanied him. And the lord Sakra, the slayer of Vritra, then went to the three worlds surrounded by the gods together with the Gandharvas and the celestial nymphs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शल्यनु हेळिदनु: “आग गंधर्वाप्सर गणगळिंद स्तुतिसल्पट्ट इंद्र शक्रनु लक्षणगळिंद कूडिद ऐरावतवन्नु एरिदनु.
+
+महातेजस्वि अग्नि, महर्षि बृहस्पति मत्तु यम, वरुण मत्तु धनेश्वर कुबेररु ऒडगूडिदरु.
+
+वृत्र निषूदन प्रभु शक्रनु सर्व देवतॆगळिंद गंधर्व, अप्सरॆयरिंद परिवृतनागि त्रिभुवनक्कॆ प्रयाणिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -67,6 +81,11 @@ _शल्य कहते हैं—_ युधिष्ठिर! तत्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ शतक्रतु देवराजनु महेंद्राणियन्नु सेरि परम संतोषदिंद देवराज्यवन्नु पालिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स समेत्य महेन्द्राण्या देवराजः शतक्रतुः।  
@@ -90,6 +109,11 @@ _शल्य कहते हैं—_ युधिष्ठिर! तत्�
 <details><summary>Ganguli</summary>
 
 And the performer of a hundred sacrifices, the king of the deities, was thus united with his queen. And he began to protect the worlds with exceeding gladness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अल्लिगॆ भगवान् अंगिरसनु काणिसिकॊंडनु. अवनु देवेंद्रनन्नु अथर्व वेद मंत्रगळिंद पूजिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -117,6 +141,11 @@ And the performer of a hundred sacrifices, the king of the deities, was thus uni
 Then the illustrious divine saint Angiras arrived in the assembly of Indra and worshipped him duly by reciting the hymns of the Atharva. And the great lord Indra became satisfied and granted a boon to the Atharvangiras. And Indra said, 'Thou wilt be known as a Rishi of the name Atharvangiras in the Atharva Veda, and thou wilt also get a share in sacrifices.' And having honoured Atharvangiras thus, the great lord Indra, the performer of a hundred sacrifices, parted with him, O great king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग भगवान् इंद्रनु संतोषगॊंडु अथर्वांगिरसनिगॆ वरवन्नु नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु भगवानिन्द्रः संहृष्टः समपद्यत।  
@@ -136,6 +165,11 @@ Then the illustrious divine saint Angiras arrived in the assembly of Indra and w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ई वेदवु अथर्वांगिरस ऎंब हॆसरन्नु हॊंदुत्तदॆ. उदाहरणॆगॆ इदक्कॆ यज्ञद भागवू दॊरॆयुत्तदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +194,11 @@ Then the illustrious divine saint Angiras arrived in the assembly of Indra and w
 <details><summary>Ganguli</summary>
 
 And he honoured all the deities and all the saints endued with wealth of asceticism.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति अथर्वांगिरसनन्नु संपूजिसि भगवान् महाराज देवराज शतुक्रतुवु कळुहिसिकॊट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -187,6 +226,11 @@ And he honoured all the deities and all the saints endued with wealth of ascetic
 And, O king, Indra, well-pleased, governed the people virtuously. Thus was misery endured by Indra with his wife.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! सर्व त्रिदशरन्नू तपोधन ऋषिगळन्नु संपूजिसि इंद्रनु संतोषगॊंडु प्रजॆगळन्नु धर्मदिंद पालिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्पूज्य सर्वांस्त्रिदशानृषींश्चापि तपोधनान् ।  
@@ -206,6 +250,11 @@ And, O king, Indra, well-pleased, governed the people virtuously. Thus was miser
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ भार्यॆयॊंदिगॆ इंद्रनु दुःखवन्नु हॊंदि शत्रुगळ वधॆयन्नु बयसि अज्ञातवासवन्नु माडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -232,6 +281,11 @@ And, O king, Indra, well-pleased, governed the people virtuously. Thus was miser
 And with the view of slaying his foes, even he had to pass a period in concealment. Thou shouldst not take it to heart that thou, O king of kings, hast suffered with Draupadi as also with thy high-minded brothers in the great forest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! द्रौपदियॊंदिगॆ मत्तु महात्म सहोदररॊंदिगॆ महावनदल्लि क्लिष्टगळन्नु अनुभविसिदुदन्नु निन्न हृदयक्कॆ तॆगॆदुकॊळ्ळबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नात्र मन्युस्त्वया कार्यो यत् क्लिष्टोऽसि महावने।  
@@ -255,6 +309,11 @@ And with the view of slaying his foes, even he had to pass a period in concealme
 <details><summary>Ganguli</summary>
 
 O king of kings, O descendant of Bharata, O delighter of Kuru's race, thou wilt get back thy kingdom in the same way as Indra got his, after having killed Vritra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! भारत! कौरवनंदन! हेगॆ शक्रनु वृत्रनन्नु कॊंदु पडॆदनो हागॆ नीनू कूड राज्यवन्नु पडॆयुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -284,6 +343,15 @@ O king of kings, O descendant of Bharata, O delighter of Kuru's race, thou wilt 
 The vicious Nahusha, that enemy of Brahmanas, of evil mind, was overthrown by the curse of Agastya, and reduced to nothing for endless years. Similarly, O slayer of foes, thy enemies, Karna and Duryodhana and others of vicious souls will quickly be destroyed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुराचारि, पापचेतन, ब्रह्मद्वेषी नहुषनू कूड अगस्त्यन शापदिंद हतनागि शाश्वत समयदवरॆगॆ विनिष्टनादनु[^bmr_05_018_18_1].
+
+[^bmr_05_018_18_1]: अरण्यदल्लि अजगरन रूपदल्लिद्द नहुषनन्नु युधिष्ठिरनु शापदिंद विमोचनगॊळिसिद विषयवन्नु शल्यनु इल्लि सूचिसुवुदिल्ल!
+
+शत्रुसूदन! हागॆ दुरात्मराद कर्ण-दुर्योधनरे मॊदलाद निन्न शत्रुगळु क्षिप्रवागि नाशवन्नु हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुराचारश्च नहुषो ब्रह्मद्विट् पापचेतनः।  
@@ -311,6 +379,11 @@ The vicious Nahusha, that enemy of Brahmanas, of evil mind, was overthrown by th
 Then, O hero, thou wilt enjoy the whole of this earth, as far as the sea, with thy brothers and this Draupadi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग विभो! वीर! सागरपर्यंतवाद ई मेदिनियन्नु भ्रातृगळ सहित मत्तु द्रौपदिय सहित भोगिसुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सागरपर्यन्तां भोक्ष्यसे मेदिनीमिमाम्।  
@@ -334,6 +407,11 @@ Then, O hero, thou wilt enjoy the whole of this earth, as far as the sea, with t
 <details><summary>Ganguli</summary>
 
 This story of the victory of Indra, equal to the Veda in its sacred character, should be listened to by a king desirous of victory and when his forces have been arrayed in order of battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदसम्मितवाद शक्रविजयद ई आख्यानवन्नु जयवन्नु बयसुव राजनु व्यूढवन्नु रचिसुवाग केळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -361,6 +439,11 @@ This story of the victory of Indra, equal to the Veda in its sacred character, s
 Therefore, O best of victors, I am reciting it to thee for thy victory, O Yudhishthira. High-souled persons attain prosperity when they are glorified.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! विजयिगळल्लि श्रेष्ठ! आदुदरिंद निन्न विजयक्कागि इदन्नु हेळुत्तिद्देनॆ. महात्मरु स्तुतिसल्पट्टाग वृद्धि हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् संश्रावयामि त्वां विजयं जयतां वर।  
@@ -384,6 +467,11 @@ Therefore, O best of victors, I am reciting it to thee for thy victory, O Yudhis
 <details><summary>Ganguli</summary>
 
 O Yudhishthira, the destruction of high-souled Kshatriyas is at hand by reason of the crimes of Duryodhana, and through the might also of Bhima and Arjuna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! दुर्योधनन अपराधदिंद मत्तु भीमार्जुनर बलदिंद महात्म क्षत्रियर नाशवागलिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -411,6 +499,11 @@ O Yudhishthira, the destruction of high-souled Kshatriyas is at hand by reason o
 He who readeth this story of Indra's victory with a heart full of religious faith, is cleansed of his sins, attaineth a region of bliss, and obtaineth joy both in this world and in the next.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रविजयद ई आख्यानवन्नु यारु नियतनागि ओदुत्तानो अवनु पापवन्नु कळॆदुकॊंडु स्वर्गवन्नु गॆद्दु इल्लि मत्तु नंतरदल्लि संतोषदल्लिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आख्यानमिन्द्रविजयं य इदं नियतः पठेत्।  
@@ -435,6 +528,11 @@ He who readeth this story of Indra's victory with a heart full of religious fait
 <details><summary>Ganguli</summary>
 
 He hath no fear of his foes; he never becometh a sonless man, never encountereth any peril whatever, and enjoyeth long life. Everywhere victory declareth for him, and he knoweth not what defeat is.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ शत्रुगळ भयविरुवुदिल्ल. अंथवनु अपुत्रनागुवुदिल्ल. आपत्तन्नु पडॆयुवुदिल्ल मत्तु दीर्घायुषियागुत्तानॆ. ऎल्लॆडॆयू जयवन्नु हॊंदुत्तानॆ मत्तु ऎंदू पराजयुवन्नु पडॆयुवुदिल्ल.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -475,6 +573,11 @@ He hath no fear of his foes; he never becometh a sonless man, never encountereth
 "Vaisampayana continued, 'O best of Bharata's race, the king, that best of righteous men, thus encouraged by Salya, honoured him in proper form.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भरतर्षभ! शल्यनु हीगॆ आश्वासनॆयन्नु नीडलु धर्मभृतरल्लि श्रेष्ठ राजनु शल्यनन्नु विधिवत्तागि पूजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमाश्वासितो राजा शल्येन भरतर्षभ।  
@@ -504,6 +607,11 @@ And Yudhishthira, the son of Kunti, of powerful arms, having beard the words of 
 "Vaisampayana continued, 'Then Salya, the king of the Madras, bade farewell to the sons of Kunti.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शल्यन मातन्नु केळिद महाबाहु कुंतीपुत्र युधिष्ठिरनु मद्रराजनिगॆ उत्तरिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा तु शल्यवचनं कुन्तीपुत्रो युधिष्ठिरः।  
@@ -523,6 +631,11 @@ And Yudhishthira, the son of Kunti, of powerful arms, having beard the words of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नीनु कर्णन सारथ्यवन्नु माडुत्तीयॆ ऎन्नुवुदरल्लि संशयविल्ल. अल्लि नन्नन्नु स्तुतिसि कर्णन तेजोवधॆयन्नु माडबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -554,6 +667,11 @@ And Yudhishthira, the son of Kunti, of powerful arms, having beard the words of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शल्यनु हेळिदनु: “नानु मातुकॊट्टंतॆ माडुत्तेनॆ. इन्नू एनन्नु माडलिक्कागुत्तदॆयो अदन्नू निनगागि माडुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतत् करिष्यामि यथा मां सम्प्रभाषसे।  
@@ -584,6 +702,11 @@ _शल्य बोले—_ राजन्! तुम जैसा कह �
 And that handsome man then went with his army to Duryodhana, O repressor of foes.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नंतर मद्राधिपनु कौंतेयनन्नु बीळ्कॊंडु सेनॆयॊंदिगॆ श्रीमान् अरिंदम दुर्योधनन बळिगॆ होदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्त्वामन्त्र्य कौन्तेयाञ्छल्यो मद्राधिपस्तदा ।  
@@ -593,6 +716,11 @@ And that handsome man then went with his army to Duryodhana, O repressor of foes
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ शत्रुदमन जनमेजय! तदनन्तर समस्त कुन्तीकुमारोंसे विदा लेकर श्रीमान् मद्रराज शल्य अपनी सेनाके साथ दुर्योधनके यहाँ चले गये॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि उद्योग पर्वदल्लि शल्यगमनदल्लि हदिनॆंटनॆय अध्यायवु।
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

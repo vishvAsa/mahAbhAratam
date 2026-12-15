@@ -14,6 +14,11 @@ title_full = "050 आदित्यतीर्थकी महिमाके 
 
 आदित्यतीर्थकी महिमाके प्रसंगमें असित देवल तथा जैगीषव्य मुनिका चरित्र
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+असितदेवल-जैगीषव्यर कथॆ (1-65).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "050 आदित्यतीर्थकी महिमाके 
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "In that tirtha lived in days of yore a Rishi of virtuous soul, named Asita-Devala, observant of the duties of Domesticity. Devoted to virtue, he led a life of purity and self-restraint. Possessed of great ascetic merit, he was compassionate unto all creatures and never injured anyone.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आ स्थळदल्लिये हिंदॆ धर्मात्म तपोधन असितदेवलनु गृहस्थाश्रम धर्मवन्नु आश्रयिसि वासिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ धर्मनित्य-शुचि-दांत-महातपस्वियु यारन्नू हिंसिसदे कर्म-मनस्सु-मातुगळल्लि सर्व जीविगळॊंदिगॆ समनागि नडॆदुकॊंडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मनित्यः शुचिर्दान्तो न्यस्तदण्डो महातपाः।  
@@ -89,6 +104,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 In word, deed, and thought, he maintained an equal behaviour towards all creatures. Without wrath, O monarch, censure and praise were equal to him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! अक्रोधननाद आ महातपस्वियु प्रिय-अप्रिय निंदनॆगळन्नु मत्तु कांचन-कल्लुगळन्नु ऒंदे समनागि काणुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -116,6 +136,11 @@ In word, deed, and thought, he maintained an equal behaviour towards all creatur
 Of equal attitude towards the agreeable and the disagreeable, he was, like Yama himself, thoroughly impartial. The great ascetic looked with an equal eye upon gold and a heap of pebbles. He daily worshipped the gods and guests, and Brahmanas (that came to him).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजरॊंदिगॆ नित्यवू देवतॆ-अतिथिगळन्नु पूजिसुत्तिद्दनु मत्तु आ धर्मपरायणनु नित्यवू ब्रह्मचर्यदल्लि निरतनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काञ्चने लोष्ठभावे च समदर्शी महातपाः।  
@@ -140,6 +165,11 @@ Of equal attitude towards the agreeable and the disagreeable, he was, like Yama 
 <details><summary>Ganguli</summary>
 
 Ever devoted to righteousness, he always practised the vow of brahmacarya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! आग ऒम्मॆ धीमान् मुनि जैगीषव्यनु योगवन्नाश्रयिसि भिक्षुकनागि आ तीर्थक्कॆ आगमिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -174,6 +204,11 @@ Ever devoted to righteousness, he always practised the vow of brahmacarya.
 Once upon a time, an intelligent ascetic, O monarch, of the name of Jaigishavya, devoted to Yoga and rapt in meditation and leading the life of a mendicant, came to Devala's asylum. Possessed of great splendour, that great ascetic, ever devoted to Yoga, O monarch, while residing in Devala's asylum, became crowned with ascetic success.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! महाराज! आ महाद्युति महातपस्वियु देवलन आश्रमदल्लि वासमाडिद्दुकॊंडु योगनित्यनागि सिद्धियन्नु पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवलस्याश्रमे राजन्न्यवसत् स महाद्युतिः ॥ ६ ॥  
@@ -200,6 +235,13 @@ Once upon a time, an intelligent ascetic, O monarch, of the name of Jaigishavya,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु अल्लि वासिसुत्तिरलु महामुनि जैगीषव्यनन्नु देवलनु नोडुत्तले इद्दनु. आदरॆ गृहस्थाश्रम धर्मवन्नु पालिसुत्तिद्द अवनु योगसाधनॆगॆ तॊडगुत्तिरलिल्ल.
+
+महाराज! हीगॆ अवरिब्बरू इरुत्ता बहळकाल कळॆयितु. कॆलवु समयगळु देवलनु जैगीषव्य मुनियन्नु काणुत्तले इरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -243,6 +285,11 @@ Indeed, while the great Muni Jaigishavya resided there, Devala kept his eyes on 
 At the hour, however, of dinner, O Janamejaya, the intelligent and righteous ascetic, leading a life of mendicancy, approached Devala for soliciting alms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! आहारकालदल्लि परिव्राजक मतिमान् धर्मज्ञ जैगीषव्यनु भिक्षॆबेडुत्ता देवलन बळि बरुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जैगीषव्यं मुनिवरं न ददर्शाथ देवलः।  
@@ -277,6 +324,13 @@ At the hour, however, of dinner, O Janamejaya, the intelligent and righteous asc
 Beholding that great ascetic re-appear in the guise of a mendicant, Devala showed him great honour and expressed much gratification. And Devala worshipped his guest, O Bharata, according to the measure of his abilities, after the rites laid down by the Rishis and with great attention for many years. One day, however, O king, in the sight of that great Muni, a deep anxiety perturbed the heart of the highsouled Devala. The latter thought within himself, 'Many years have I passed in worshipping this ascetic.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भिक्षुरूपदल्लिद्द आ महामुनियु बंदुदन्नु नोडि देवलनु परम गौरववन्नित्तु बहळ संतोषगॊळ्ळुत्तिद्दनु.
+
+भारत! देवलनादरो यथाशक्तियागि ऋषिगळिगॆ अनुगुणवाद विधिगळिंद समाहितनागि अवनन्नु पूजिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स दृष्ट्वा भिक्षुरूपेण प्राप्तं तत्र महामुनिम् ॥ १० ॥  
@@ -307,6 +361,11 @@ Beholding that great ascetic re-appear in the guise of a mendicant, Devala showe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृपते! ऒम्मॆ महाद्युति मुनि जैगीषव्यनन्नु नोडि महात्म देवलनल्लि महा चिंतॆयु मूडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कदाचित् तस्य नृपते देवलस्य महात्मनः ॥ १२ ॥  
@@ -336,6 +395,11 @@ Beholding that great ascetic re-appear in the guise of a mendicant, Devala showe
 <details><summary>Ganguli</summary>
 
 This idle mendicant, however, hath not yet spoken to me a single word!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“अनेक वर्षगळु नानु विधिवत्तागि इवनन्नु पूजिसुत्तले बंदिद्देनॆ. आदरॆ ई आलसि भिक्षुवु नन्नॊडनॆ एनॊंदु मातन्नू आडले इल्लवल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -369,6 +433,11 @@ This idle mendicant, however, hath not yet spoken to me a single word!'
 Having thought of this, the blessed Devala proceeded to the shores of the ocean, journeying through the welkin and bearing his earthen jug with him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आलोचिसुत्ता श्रीमान् देवलनु कलशवन्नॆत्तिकॊंडु आकाशमार्गवागि समुद्रक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विगणयन्नेव स जगाम महोदधिम् ॥ १४ ॥  
@@ -398,6 +467,11 @@ Having thought of this, the blessed Devala proceeded to the shores of the ocean,
 <details><summary>Ganguli</summary>
 
 Arrived at the coast of the Ocean, that lord of rivers, O Bharata, the righteous-souled Devala saw Jaigishavya arrived there before him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! सरित्तुगळ ऒडॆय समुद्रवन्नु तलुपुत्तले आ धर्मात्मनु तनगिंत मॊदले अल्लिगॆ बंदिद्द जैगीषव्यनन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -432,6 +506,11 @@ Arrived at the coast of the Ocean, that lord of rivers, O Bharata, the righteous
 The lord Asita, at this sight, became filled with wonder and thought within himself, 'How could the mendicant come to the ocean and perform his ablutions even before my arrival?' Thus thought the great Rishi Asita.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग प्रभुवु विस्मितनागि ई रीति चिंतिसतॊडगिदनु: “ई भिक्षुवु हेगॆ ताने समुद्रवन्नु तलुपि स्नानवन्नू मुगिसिद्दानॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सविस्मयश्चिन्तां जगामाथामितप्रभः ॥ १६ ॥  
@@ -462,6 +541,13 @@ The lord Asita, at this sight, became filled with wonder and thought within hims
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महर्षि असितनु हीगॆ चिंतिसुत्तिद्दनु. समुद्रदल्लि विधिवत्तागि स्नानमाडि जपवन्नू जपिसिदनु.
+
+जनमेजय! आह्निकवन्नू पूरैसि, नीरिनिंद तुंबिद कलशवन्नु हिडिदुकॊंडु श्रीमान् देवलनु आश्रमक्कॆ हिंदिरुगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्नात्वा समुद्रे विधिवच्छुचिर्जप्यं जजाप सः।  
@@ -490,6 +576,13 @@ The lord Asita, at this sight, became filled with wonder and thought within hims
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न आश्रमवन्नु प्रवेशिसुत्तले आ मुनियु आश्रमदल्लि कुळितिद्द जैगीषव्यनन्नु नोडिदनु.
+
+आदरॆ जैगीष्यव्यनु देवलनॊंदिगॆ यावुदे रीतियल्लियू व्यवहरिसलिल्ल. आश्रमपददल्लि आ महातपस्वियु कट्टिगॆयंतॆ मौनियागिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -522,6 +615,11 @@ The lord Asita, at this sight, became filled with wonder and thought within hims
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! सागरद गांभीर्यदिंद अवनु सागरद नीरिनल्लि तनगिंतले मॊदलु स्नानमाडिदुदन्नू मत्तु तनगिंत मॊदले आश्रमवन्नु प्रवेशिसिदुदन्नु नोडि बुद्धिमान् असित देवलनु चिंतिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्वा चाप्लुतं तोये सागरे सागरोपमम् ॥ २१ ॥  
@@ -551,6 +649,11 @@ The lord Asita, at this sight, became filled with wonder and thought within hims
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! तपस्सु-योगगळिंदुंटाद जैगीषव्यन प्रभाववन्नु नोडि मुनिसत्तमनु “इवनन्नु नानु समुद्र मत्तु आश्रमगळल्लि हेगॆ नोडुत्तिरुवॆ?” ऎंदु आलोचिसतॊडगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -587,6 +690,11 @@ Duly performing his ablutions there and purifying himself thereby, he then began
 Having finished his ablutions and silent prayers, the blessed Devala returned to his asylum, O Janamejaya, bearing with him his earthen vessel filled with water. As the ascetic, however, entered his own asylum, he saw Jaigishavya seated there. The great ascetic Jaigishavya never spoke a word to Devala, but lived in the latter's asylum as if he were a piece of wood.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ लॆख्क हाकुत्तले मंत्रपारग मुनि देवलनु भिक्षु जैगीषव्यन कुरितु चर्चिसलु अल्लिंद अंतरिक्षक्केरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विगणयन्नेव स मुनिर्मन्त्रपारगः ॥ २४ ॥  
@@ -621,6 +729,11 @@ Having finished his ablutions and silent prayers, the blessed Devala returned to
 Having beheld that ascetic, who was an ocean of austerities, plunged in the waters of the sea (before his own arrival there), Asita now saw him returned to his hermitage before his own return.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंतरिक्षदल्लि होगुत्तिरुवाग अवनु समाहित सिद्धरन्नू, आ सिद्धरु जैगीषव्यनन्नु पूजिसुत्तिरुवुदन्नू कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽन्तरिक्षचरान् सिद्धान् समपश्यत्‌ समाहितान्।  
@@ -646,6 +759,11 @@ Having beheld that ascetic, who was an ocean of austerities, plunged in the wate
 Witnessing this power, derived through Yoga, of Jaigishavya's penances, Asita Devala, O king, endued with great intelligence, began to reflect upon the matter. Indeed that best of ascetics, O monarch, wondered much, saying, 'How could this one be seen in the ocean and again in my hermitage?' While absorbed in such thoughts, the ascetic Devala, conversant with mantras, then soared aloft, O monarch, from his hermitage into the sky, for ascertaining who Jaigishavya, wedded to a life of mendicancy, really was. Devala saw crowds of sky-ranging Siddhas rapt in meditation, and he saw Jaigishavya reverentially worshipped by those Siddhas. Firm in the observance of his vows and persevering (in his efforts), Devala became filled with wrath at the sight. He then saw Jaigishavya set out for heaven. He next beheld him proceed to the region of the Pitris. Devala saw him then proceed to the region of Yama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग व्यवसायी दृढव्रत असितनु तुंबा कुपितनादनु. देवलनु जैगीषव्यनु दिवक्कॆ होगुत्तिरुवुदन्नू नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽसितः सुसंरब्धो व्यवसायी दृढव्रतः।  
@@ -665,6 +783,11 @@ Witnessing this power, derived through Yoga, of Jaigishavya's penances, Asita De
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु पितृलोकक्कॆ होगुत्तिरुवुदन्नू नोडिदनु. मत्तु पितृलोकदिंद यमलोकक्कॆ होगुत्तिरुवुदन्नू नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -689,6 +812,11 @@ Witnessing this power, derived through Yoga, of Jaigishavya's penances, Asita De
 <details><summary>Ganguli</summary>
 
 From Yama's region the great ascetic Jaigishavya was then seen to soar aloft and proceed to the abode of Soma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महामुनि जैगीषव्यनु अल्लिंदलू मेलॆ हारि सोमलोकक्कॆ होगुत्तिरुवुदन्नू देवलनु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -716,6 +844,11 @@ From Yama's region the great ascetic Jaigishavya was then seen to soar aloft and
 He was then seen to proceed to the blessed regions (one after another) of the performers of certain rigid sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिंद अवनु एकांतयाजिगळ शुभ लोकगळिगॆ हारिदुदन्नू, अल्लिंद अग्निहोत्रिगळ लोकगळिगॆ हारिदुदन्नू नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकान् समुत्पतन्तं तु शुभानेकान्तयाजिनाम्।  
@@ -739,6 +872,11 @@ He was then seen to proceed to the blessed regions (one after another) of the pe
 <details><summary>Ganguli</summary>
 
 Thence he proceeded to the regions of the Agnihotris and thence to the region of those ascetics that perform the Darsa and the Paurnamasa sacrifices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जैगीषव्यनन्नु दर्श-पौर्णमास यज्ञगळन्नु माडिद तपोधन धीमंतरिगॆ दॊरकुव लोकगळल्लियू नोडिदनु. अल्लिंद अवनु पशुयाजिगळिगॆ लभ्यवागुव अमल देवपूजित लोकगळिगॆ होगुवुदन्नू नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -793,6 +931,11 @@ Thence he proceeded to the regions of the Agnihotris and thence to the region of
 The intelligent Devala then saw him proceed from those regions of persons performing sacrifices by killing animals to that pure region which is worshipped by the very gods. Devala next saw the mendicant proceed to the place of those ascetics that perform the sacrifice called Chaturmasya and diverse others of the same kind. Thence he proceeded to the region belonging to the performers of the Agnishtoma sacrifice. Devala then saw his guest repair to the place of those ascetics that perform the sacrifice called Agnishutta.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर जैगीषव्यनु बहुविधद चातुर्मास्यगळन्नु माडुव तपोधनर स्थानगळिगॆ होगुत्तिरुवुदन्नू, हागॆये अग्निष्टोम मत्तु अग्निष्टुत यागगळन्नु माडुव तपोधनर स्थानगळिगॆ तलुपिदुदन्नू देवलनु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां स्थानं ततो यातं तथाग्निष्टोमयाजिनाम्।  
@@ -823,6 +966,11 @@ The intelligent Devala then saw him proceed from those regions of persons perfor
 <details><summary>Ganguli</summary>
 
 Indeed, Devala next saw him in the regions of those highly wise men that perform the foremost of sacrifices, Vajapeya, and that other sacrifice in which a profusion of gold is necessary.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बहुसुवर्णगळ दक्षिणॆगळन्नित्तु क्रतुश्रेष्ठ वाजपेयवन्नु माडिद्द महाप्राज्ञर लोकगळल्लियू देवलनु जैगीषव्यनन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -856,6 +1004,11 @@ Indeed, Devala next saw him in the regions of those highly wise men that perform
 Then he saw Jaigishavya in the region of those that perform the Rajasuya and the Pundarika.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुंडरीक मत्तु राजसूययागगळन्नु माडिदवर लोकगळल्लियू जैगीषव्यनन्नु देवलनु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यजन्ते राजसूयेन पुण्डरीकेण चैव ये ॥ ३५ ॥  
@@ -885,6 +1038,11 @@ Then he saw Jaigishavya in the region of those that perform the Rajasuya and the
 <details><summary>Ganguli</summary>
 
 He then saw him in the regions of those foremost of men that perform the horse-sacrifice and the sacrifice in which human beings are slaughtered.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्रतुश्रेष्ठ अश्वमेध मत्तु हागॆये नरमेध यज्ञगळन्नु पूरैसिद नरश्रेष्ठरिगॆ दॊरकुव लोकगळल्लियू अवनन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -918,6 +1076,11 @@ He then saw him in the regions of those foremost of men that perform the horse-s
 Indeed, Devala saw Jaigishavya in the regions also of those that perform the sacrifice called Sautramani and that other in which the flesh, so difficult to procure, of all living animals, is required.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वमेध मत्तु माडलु कष्टकरवाद सौत्रामणि यज्ञमाडिदवर लोकगळल्लियू देवलनु जैगीषव्यनन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वमेधं च दुष्प्रापं तथा सौत्रामणिं च ये ॥ ३७ ॥  
@@ -947,6 +1110,11 @@ Indeed, Devala saw Jaigishavya in the regions also of those that perform the sac
 <details><summary>Ganguli</summary>
 
 Jaigishavya was then seen in the regions of those that perform the sacrifice called Dadasaha and diverse others of similar character.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! विविध द्वादशाह सत्रगळिंद यजिसुववरिगॆ दॊरॆयुव लोकगळल्लियू देवलनु जैगीषव्यनन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -980,6 +1148,11 @@ Jaigishavya was then seen in the regions of those that perform the sacrifice cal
 Asita next saw his guest sojourning in the region of Mitravaruna and then in that of the Adityas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये असितनु वित्रावरुणर लोक, आदित्यर लोकगळिगॆ होदाग अल्लियू जैगीषव्यनन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मैत्रावरुणयोर्लोकानादित्यानां तथैव च ॥ ३९ ॥  
@@ -1009,6 +1182,11 @@ Asita next saw his guest sojourning in the region of Mitravaruna and then in tha
 <details><summary>Ganguli</summary>
 
 Asita then saw his guest pass through the regions of the Rudras, the Vasus and Brihaspati.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रुद्रर, वसुगळ मत्तु बृहस्पतिय स्थानगळल्लि ऎल्ल कडॆ असितनु अवनन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1042,6 +1220,11 @@ Asita then saw his guest pass through the regions of the Rudras, the Vasus and B
 Having soared next into the blessed region called Goloka, Jaigishavya was next seen to pass into these of the Brahmasatris.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जैगीषव्यनु गोलोकक्कॆ हारि अल्लिंद ब्रह्मसत्रिगळिगॆ दॊरकुव लोकगळिगॆ होगुत्तिरुवुदन्नू असितनु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरुह्य च गवां लोकं प्रयातो ब्रह्मसत्रिणाम् ॥ ४१ ॥  
@@ -1073,6 +1256,11 @@ Having soared next into the blessed region called Goloka, Jaigishavya was next s
 Having by his energy passed through three other regions, he was seen to proceed to those regions that are reserved for women that are chaste and devoted to their husbands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ विप्रनु तन्न तेजस्सिनिंद मूरु लोकगळन्नू दाटि पतिव्रतॆयर लोकगळिगॆ होगुत्तिरुवुदन्नू नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रील्ँलोकानपरान् विप्रमुत्पतन्तं स्वतेजसा ॥ ४२ ॥  
@@ -1102,6 +1290,11 @@ Having by his energy passed through three other regions, he was seen to proceed 
 <details><summary>Ganguli</summary>
 
 Asita, however, at this point, O chastiser of foes, lost sight of Jaigishavya, that foremost of ascetics, who, rapt in yoga, vanished from his sight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! अनंतर असितनु योगस्थनागि अंतर्धाननागिद्द जैगीष मुनिवरनन्नु काणलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1137,6 +1330,11 @@ The highly blessed Devala then reflected upon the power of Jaigishavya and the e
 "The Siddhis said, 'Listen, O Devala of rigid vows, as we speak to thee the truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग महाभाग देवलनु जैगीषव्यन व्रतत्व, प्रभाव, मत्तु योगद अतुल सिद्धिय कुरितु चिंतिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽचिन्तयन्महाभागो जैगीषव्यस्य देवलः ॥ ४४ ॥  
@@ -1170,6 +1368,13 @@ The highly blessed Devala then reflected upon the power of Jaigishavya and the e
 Jaigishavya hath gone to the eternal region of Brahman.'"
 
 Vaishampayana continued, "Hearing these words of those Siddhas residing in the regions of the Brahmasatris, Asita endeavoured to soar aloft but he soon fell down.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग धीर असितनु अंजलीबद्धनागि प्रयाणिसुत्तिद्द ब्रह्मसत्रि लोकसत्तम सिद्धरन्नु प्रश्निसिदनु:
+
+“महौजस जैगीषव्यनु काणुत्तिल्लवल्ल! इदर कुरितु केळलु बयसुत्तेनॆ. ननगॆ परम कुतूहलवागिदॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1210,6 +1415,11 @@ Vaishampayana continued, "Hearing these words of those Siddhas residing in the r
 <details><summary>Ganguli</summary>
 
 The Siddhas then, once more addressing Devala, said unto him, 'Thou, O Devala, art not competent to proceed thither, to the abode of Brahman, whither Jaigishavya hath gone!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सिद्धरु हेळिदरु: “देवल! दृढव्रत! नावु हेळुवुदर अर्थवन्नु केळु! जैगीषव्यनु अव्ययवू शाश्वतवू आद ब्रह्मलोकक्कॆ होगिद्दानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1255,6 +1465,11 @@ _सिद्धोंने कहा—_ दृढ़तापूर्वक 
 Vaishampayana continued, "Hearing those words of the Siddhas, Devala came down, descending from one region to another in due order.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मसत्रि सिद्धर आ मातन्नु केळि तक्षणवे असित देवलनु मेलक्कॆ हारि, बिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स श्रुत्वा वचनं तेषां सिद्धानां ब्रह्मसत्रिणाम् ॥ ४८ ॥  
@@ -1290,6 +1505,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग सिद्धरु देवलनिगॆ पुनः हेळिदरु: “देवल! तपोधन! विप्र! ब्रह्मसदनक्कॆ जैगीषव्यनु पडॆदुकॊंडिरुव मार्गदल्लि नीनु होगलिक्कागुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न देवलगतिस्तत्र तव गन्तुं तपोधन।  
@@ -1320,6 +1540,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Indeed, he repaired to his own sacred asylum very quickly, like a winged insect.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सिद्धर आ मातन्नु केळि देवलनु पुनः अनुक्रमवागि आ ऎल्ल लोकगळिंदलू कॆळगिळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तद् वचनं श्रुत्वा सिद्धानां देवलः पुनः।  
@@ -1343,6 +1568,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 As soon as he entered his abode he beheld Jaigishavya seated there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पतंगदंतॆ तन्न पुण्य आश्रमपदक्कॆ तलुपिद देवलनु प्रवेशिसुत्तिद्दंतॆये अल्लि कूड जैगीषव्यनन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1376,6 +1606,11 @@ As soon as he entered his abode he beheld Jaigishavya seated there.
 Then Devala, beholding the power derived through Yoga of Jaigishavya's penances, reflected upon it with his righteous understanding and approaching that great ascetic, O king, with humility, addressed the high-souled Jaigishavya, saying, 'I desire, O adorable one, to adopt the religion of Moksha (Emancipation)!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग देवलनु धर्मयुक्त बुद्धियिंद आलोचिसि तपस्वि जैगीषव्यन योगदिंदुंटाद प्रभाववन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो बुद्ध्या व्यगणयद् देवलो धर्मयुक्तया।  
@@ -1406,6 +1641,11 @@ Then Devala, beholding the power derived through Yoga of Jaigishavya's penances,
 Hearing these words of his, Jaigishavya gave him lessons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग देवलनु विनयावनतनागि महामुनि जैगीषव्यन बळिसारि आ महात्मनिगॆ “भगवन्! मोक्षधर्मवन्नु आश्रयिसुव इच्छॆयुंटागिदॆ” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीन्महात्मानं जैगीषव्यं स देवलः।  
@@ -1432,6 +1672,13 @@ Hearing these words of his, Jaigishavya gave him lessons.
 <details><summary>Ganguli</summary>
 
 And he also taught him the ordinances of Yoga and the supreme and eternal duties and their reverse.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन आ मातन्नु केळि जैगीषव्यनु अवनिगॆ योगद परम विधियन्नू, कार्याकार्यगळन्नू शास्त्रतः उपदेशिसिदनु.
+
+संन्यासवन्नु तॆगॆदुकॊळ्ळलु निश्चयिसिद्द अवनन्नु नोडि महातपस्वि जैगीषव्यनु अवनिगॆ विधिदृष्ट कर्मगळिंद ऎल्ल क्रियॆगळन्नू नडॆसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1470,6 +1717,11 @@ And he also taught him the ordinances of Yoga and the supreme and eternal duties
 The great ascetic, seeing him firmly resolved, performed all the acts (for his admission into that religion) according to the rites ordained for that end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन सन्यास निश्चयवन्नु नोडि पितृगळॊंदिगॆ ऎल्ल प्राणिगळू “इन्नु नमगॆ यारु अन्नवन्नु विभजिसि कॊडुत्तारॆ?” ऎंदु रोदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संन्यासकृतबुद्धिं तं भूतानि पितृभिः सह ॥ ५७ ॥  
@@ -1506,6 +1758,11 @@ The great ascetic, seeing him firmly resolved, performed all the acts (for his a
 Then all creatures, with the Pitris, beholding Devala resolved to adopt the religion of Moksha, began to weep, saying, 'Alas, who will henceforth give us food!' Hearing these lamentations of all creatures that resounded through the ten points, Devala set his heart upon renouncing the religion of Moksha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हत्तु दिक्कुगळिंदलू केळिबरुत्तिरुव भूतगळ करुण मातुगळन्नु केळि देवलनु सन्यासवन्नु त्यजिसुव मनस्सु माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवलस्तु वचः श्रुत्वा भूतानां करुणं तथा ॥ ५८ ॥  
@@ -1537,6 +1794,13 @@ Then all creatures, with the Pitris, beholding Devala resolved to adopt the reli
 <details><summary>Ganguli</summary>
 
 Then all kinds of sacred fruits and roots, O Bharata, and flowers and deciduous herbs, in thousands, began to weep, saying, 'The wicked-hearted and mean Devala will, without doubt, once more pluck and cut us! Alas, having once assured all creatures of his perfect harmlessness, he sees not the wrong that he meditates to do!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आग सहस्रारु पुण्य फलमूलगळु पुष्प-औषधिगळु रोदिसतॊडगिदवु.
+
+“क्षुद्र दुर्मति देवलनु पुनः गृहस्थाश्रमदल्लिद्दुकॊंडु नम्मन्नु कत्तरिसुत्तानॆ. सन्यासाश्रमद पूर्वांग कर्मदल्लि ऎल्ल भूतगळिगू अभयवन्नित्तुदन्नु इवनु गमनक्कॆ तॆगॆदुकॊंडिल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1574,6 +1838,11 @@ Then all kinds of sacred fruits and roots, O Bharata, and flowers and deciduous 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर इन्नॊम्मॆ स्वबुद्धियिंद मोक्ष मत्तु गृहस्थधर्मगळल्लि यावुदु श्रेयस्करवॆन्नुवुदन्नु अलोचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भूयो व्यगणयत् स्वबुद्ध्या मुनिसत्तमः ॥ ६१ ॥  
@@ -1603,6 +1872,11 @@ Then all kinds of sacred fruits and roots, O Bharata, and flowers and deciduous 
 <details><summary>Ganguli</summary>
 
 At this, that best of ascetics began to reflect with the aid of his understanding, saying, 'Which amongst these two, the religion of Moksha or that of Domesticity, will be the better for me? Reflecting upon this, Devala, O best of kings, abandoned the religion of Domesticity and adopted that of Moksha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! हीगॆ मनसारॆ निश्चयिसि देवलनु ग्रहस्थधर्मवन्नु तॊरॆदु मोक्षधर्मवन्नु आरिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1636,6 +1910,11 @@ At this, that best of ascetics began to reflect with the aid of his understandin
 Having indulged in those reflections, Devala, in consequence of that resolve obtained the highest success, O Bharata, and the highest Yoga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! इदन्नु मॊदले योचिसि निश्चयिसि देवलनु परम सिद्धियन्नू परम योगवन्नू पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमादीनि संचिन्त्य देवलो निश्चयात् ततः ॥ ६३ ॥  
@@ -1665,6 +1944,11 @@ Having indulged in those reflections, Devala, in consequence of that resolve obt
 <details><summary>Ganguli</summary>
 
 The celestials then, headed by Brihaspati, applauded Jaigishavya and the penances of that ascetic.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग बृहस्पतियन्नु मुंदिट्टुकॊंडु देवतॆ-तपस्विगळु ऒंदुगूडि जैगीषव्यन तपस्सन्नु प्रशंसिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1698,6 +1982,11 @@ The celestials then, headed by Brihaspati, applauded Jaigishavya and the penance
 Then that foremost of ascetics, Narada, addressing the gods, said, 'There is no ascetic penance in Jaigishavya since he filled Asita with wonder!' The denizens of heaven then, addressing Narada who said such frightful words, said, 'Do not say so about the great ascetic Jaigishavya!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग ऋषिवर नारदनु देवतॆगळिगॆ “जैगीषव्यनल्लि तपस्सिल्ल; असितनन्नु विस्मयगॊळिसिद्दानॆ अष्टॆ!” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाब्रवीदृषिवरो देवान् वै नारदस्तथा ॥ ६५ ॥  
@@ -1729,6 +2018,11 @@ Then that foremost of ascetics, Narada, addressing the gods, said, 'There is no 
 <details><summary>Ganguli</summary>
 
 There is no one superior or even equal to this high-souled one in force of energy and penance and Yoga!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरॊंदिगॆ वादिसुत्तिद्द आ धीर नारदनिगॆ हागॆ हेळबेडवॆंदु हेळि दिवौकसरु महामुनि जैगीषव्यनन्नु प्रशंसिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1810,6 +2104,11 @@ Even such was the power of Jaigishavya as also of Asita. This is the place of th
 Bathing there and giving away wealth unto the Brahmanas, the high-souled wielder of the plough, of noble deeds, earned great merit and then proceeded to the tirtha of Soma."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म परम आर्यकर्मि हलनु अल्लि कूड स्नानमाडि द्विजरिगॆ वित्तवन्नु दानवन्नागित्तु धर्मवन्नु गळिसि, महा सोमतीर्थक्कॆ होदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राप्युपस्पृश्य ततो महात्मा  
@@ -1821,6 +2120,11 @@ Bathing there and giving away wealth unto the Brahmanas, the high-souled wielder
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पारमार्थिक कर्म करनेवाले महात्मा हलधर वहाँ भी स्नान करके ब्राह्मणोंको धन-दान दे धर्मका फल पाकर सोमके महान् एवं उत्तम तीर्थमें गये॥६९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शल्यपर्वदल्लि सारस्वतपर्वदल्लि बलदेवतीर्थयात्रा ऎन्नुव नल्वत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

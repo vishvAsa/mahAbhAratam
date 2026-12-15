@@ -14,6 +14,11 @@ title_full = "016 कीचकद्वारा द्रौपदीका अ
 
 कीचकद्वारा द्रौपदीका अपमान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कीचकनु कै हिडियलु अवळु ओडि होगुत्तिद्दाग द्रौपदिय कूदलन्नु ऎळॆदु ऒदॆदु विराटन आस्थानदल्लि कॆडहुवुदु (1-7). अगोचर राक्षसनिंद हॊडॆयल्पट्टु कीचकनु मूर्छितनागि बीळुवुदु (8-9). सिट्टिगॆद्द भीमसेननन्नु युधिष्ठिरनु तडॆदुदु (10-12). कुपितळाद द्रौपदियु आस्थानदल्लि विराटनन्नुद्देशिसि रोदिसुवुदु (13-26). विराट, युधिष्ठिर मत्तु सभासदरु अवळन्नु अरमनॆगॆ मरळलु हेळिदुदु (27-36). द्रौपदियु सुदेष्णॆयल्लिगॆ मरळि अवळ गंडंदिरु कीचकनन्नु अवश्यवागि कॊल्लुवरॆंदु हेळुवुदु (37-41).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "016 कीचकद्वारा द्रौपदीका अ
 <details><summary>Ganguli (vv. 1–2)</summary>
 
 "Kichaka said, 'O thou of tresses ending in beautiful curls, thou art welcome.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कीचकनु हेळिदनु: “चॆलुगूदलिनवळे! निनगॆ स्वागत. इरुळु ननगॆ सुप्रभातवन्नु तंदिदॆ. नन्न ऒडतियंतॆ नीनु बंदिरुवॆ. नन्नन्नु संतोषगॊळिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -54,6 +64,11 @@ _कीचकने कहा—_ सुन्दर अलकोंवाली
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चिन्नद सरगळन्नू, बळॆगळन्नु, सुवर्णकुंडलगळन्नू, रेष्मॆ वस्त्रगळन्नू, जिंकॆय चर्मगळन्नू तरिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -90,6 +105,11 @@ _कीचकने कहा—_ सुन्दर अलकोंवाली
 <details><summary>Ganguli</summary>
 
 Surely, the night that is gone hath brought me an auspicious day, for I have got thee today as the mistress of my house.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निनगागि नन्न हासिगॆ शुभ्रवागि अणियागिदॆ. अल्लिगॆ बा. नन्नॊडनॆ माधवी मधुवन्नु कुडि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -179,6 +199,11 @@ _द्रौपदी बोली—_ दुर्बुद्धे! जै�
 Let golden chains, and conchs and bright ear-rings made of gold, manufactured in various countries, and beautiful rubies and gems, and silken robes and deer-skins, be brought for thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “राजपुत्रियु नन्नन्नु निन्न बळि सुरॆयन्नु तरुवुदक्कागि कळुहिसिद्दाळॆ. ‘ननगॆ पानीयवन्नु बेग ता. बायारिकॆयागिदॆ!’ ऎंदु हेळि कळुहिसिद्दाळॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्रैषीद् राजपुत्री मां सुराहारीं तवान्तिकम्।  
@@ -219,6 +244,11 @@ Let golden chains, and conchs and bright ear-rings made of gold, manufactured in
 <details><summary>Ganguli (vv. 5–6)</summary>
 
 I have also an excellent bed prepared for thee. Come, sitting upon it do thou drink with me the wine prepared from the honey flower.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कीचकनु हेळिदनु: “भद्रे! राजपुत्रिगॆ मद्यवन्नु बेरॆयवरु ऒय्युत्तारॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -335,6 +365,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 And seized with violence by Kichaka, the beautiful princess, unable to tolerate it, and with frame trembling with wrath, and breathing quickly, dashed him to the ground. And dashed to the ground thus, the sinful wretch tumbled down like a tree whose roots had been cut. And having thrown Kichaka down on the ground when the latter had seized her, she, trembling all over rushed to the court, where king Yudhishthira was, for protection.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ हेळि सूतपुत्रनु अवळ बलगैयन्नु हिडिदुकॊंडनु. हिडितक्कॆ सिक्किद अवळु नडुगुत्ता कीचकनन्नु नॆलक्कॆ कॆडवि राज युधिष्ठिरनिद्द सभॆगॆ रक्षणॆगागि ओडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा गृहीता विधुन्वाना भूमावाक्षिप्य कीचकम्।  
@@ -365,6 +400,11 @@ And seized with violence by Kichaka, the beautiful princess, unable to tolerate 
 And while she was running with all her speed, Kichaka (who followed her), seizing her by the hair, and bringing her down on the ground, kicked her in the very presence of the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ओडुत्तिद्द अवळ केशवन्नु कीचकनु हिडिदुकॊंडु राजनु नोडुत्तिद्दंतॆये अवळन्नु बीळिसि कालिनिंद ऒदॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां कीचकः प्रधावन्तीं केशपाशे परामृशत्।  
@@ -388,6 +428,12 @@ And while she was running with all her speed, Kichaka (who followed her), seizin
 <details><summary>Ganguli (vv. 11–15)</summary>
 
 Thereupon, O Bharata, the Rakshasa that had been appointed by Surya to protect Draupadi, gave Kichaka a shove with a force mighty as that of the wind. And overpowered by the force of Rakshasa, Kichaka reeled and fell down senseless on the ground, even like an uprooted tree.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आग सूर्यनिंद नियोजितनागिद्द राक्षसनु भिरुगाळिय वेगदिंद कीचकनन्नु तळ्ळिदनु.
+v04015009a स पपात ततो भूमौ रक्षोबलसमाहतः।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -414,6 +460,11 @@ Thereupon, O Bharata, the Rakshasa that had been appointed by Surya to protect D
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राक्षसन शक्तियुत हॊडॆतक्कॆ सिक्किद कीचकनु तिरुगुत्ता बेरु कडिद मरदंतॆ प्रज्ञॆतप्पि नॆलद मेलॆ बिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -468,6 +519,11 @@ Thereupon, O Bharata, the Rakshasa that had been appointed by Surya to protect D
 And both Yudhishthira and Bhimasena who were seated there, beheld with wrathful eyes that outrage on Krishna by Kichaka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि कुळितिद्द भीमसेन-युधिष्ठिररिब्बरू कीचकनु कृष्णॆयन्नु कालिनिंद ऒदॆदुदन्नु नोडि कुपितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां चासीनौ ददृशतुर्भीमसेनयुधिष्ठिरौ ।  
@@ -491,6 +547,11 @@ And both Yudhishthira and Bhimasena who were seated there, beheld with wrathful 
 <details><summary>Ganguli (vv. 14–31)</summary>
 
 And desirous of compassing the destruction of the wicked Kichaka, the illustrious Bhima gnashed his teeth in rage.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महामन भीमनु अल्लिये दुरात्म कीचकनन्नु कॊल्ल बयसि रोषदिंद हल्लु कडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -569,6 +630,11 @@ And desirous of compassing the destruction of the wicked Kichaka, the illustriou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग धर्मराजनु तम्म कुरितु तिळिदुबिडुत्तदॆयो ऎन्नुव भयदिंद अवन अंगुष्ठदिंद भीमन अंगुष्ठवन्नु अदुमि तडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -678,6 +744,11 @@ And desirous of compassing the destruction of the wicked Kichaka, the illustriou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ सुंदरि द्रौपदियु अळुत्ता, दीनचेतसराद तन्न आ पतिगळन्नु नोडुत्ता, मारुवेषवन्नू धर्मसंहित प्रतिज्ञॆयन्नू कापाडिकॊळ्ळुत्ता, सभाद्वारवन्नु सेरि रौद्राकारद कण्णुगळिंद मत्स्यनिगॆ हेळिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1137,6 +1208,11 @@ Alas, the son of a Suta hath kicked today the proud and beloved wife of those wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “भूमियन्नु कालिनिंद मॆट्टि यार वैरियु निद्रिसलारनो अवर भार्यॆयाद मानिनियाद नन्नन्नु सूतपुत्रनु ऒदॆदनल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येषां वैरी न स्वपिति षष्ठेऽपि विषये वसन्।  
@@ -1169,6 +1245,11 @@ Alas, the son of a Suta hath kicked today the proud and beloved wife of those wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दानिगळू, याचिसदवरू, ब्राह्मणपूजकरू, सत्यवादिगळू आदवर भार्यॆयाद नन्नन्नु सूतपुत्रनु कालिनिंद ऒदॆदनल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये दद्युर्न च याचेयुर्ब्रह्मण्याः सत्यवादिनः।  
@@ -1195,6 +1276,11 @@ Alas, the son of a Suta hath kicked today the proud and beloved wife of those wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यार दुंदुभिय निर्घोषवू, बिल्लिन हॆदॆय घोषवू सदा केळिबरुत्तदॆयो अवर भार्यॆयाद नन्नन्नु सूतपुत्रनु कालिनिंद ऒदॆदनल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येषां दुन्दुभिनिर्घोषो ज्याघोषः श्रूयतेऽनिशम्।  
@@ -1215,6 +1301,11 @@ Alas, the son of a Suta hath kicked today the proud and beloved wife of those wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तेजस्विगळू उदारिगळू, बलशालिगळू, अभिमानिगळू आदवर भार्यॆयू मानिनियू आद नन्नन्नु सूतपुत्रनु कालिनिंद ऒदॆदनल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये च तेजस्विनो दान्ता बलवन्तोऽतिमानिनः।  
@@ -1234,6 +1325,11 @@ Alas, the son of a Suta hath kicked today the proud and beloved wife of those wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारु ई समस्त लोकवन्ने नाशमाडबल्लरो, धर्मपाशबद्धरो, अवर भार्यॆयू मानिनियू आद नन्नन्नु सूत पुत्रनु कालिनिंद ऒदॆदनल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1260,6 +1356,11 @@ Alas, the son of a Suta hath kicked today the proud and beloved wife of those wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मॊरॆहॊक्क शरणार्थिगळिगॆ आश्रयवागुव, लोकदल्लि गुप्तरागि संचरिसुव आ महारथरु इंदु ऎल्लि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरणं ये प्रपन्नानां भवन्ति शरणार्थिनाम्।  
@@ -1279,6 +1380,11 @@ Alas, the son of a Suta hath kicked today the proud and beloved wife of those wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रियपत्नियन्नु सूतपुत्रनु ऒदॆयुवुदन्नु बलशालिगळू, महातेजस्विगळु आद अवरु नपुंसकरंतॆ हेगॆ तानॆ सहिसिकॊळ्ळुत्तारॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1300,6 +1406,11 @@ Alas, the son of a Suta hath kicked today the proud and beloved wife of those wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दुरात्मनिंद ऒदॆयिसिकॊळ्ळुत्तिरुव भार्यॆय बळि धाविसदिरुव अवर कोप, पराक्रम, तेजस्सु ऎल्लि होयितु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्व नु तेषाममर्षश्च वीर्यं तेजश्च वर्तते।  
@@ -1319,6 +1430,11 @@ Alas, the son of a Suta hath kicked today the proud and beloved wife of those wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तप्पिल्लदे ऒदॆयिसिकॊळ्ळुत्तिरुव नन्नन्नु नोडियू ई धर्मदूषणवन्नु सहिसिकॊंडिरुव विराटन विषयदल्लि नानेनु ताने माडबल्लॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1349,6 +1465,11 @@ Alas, the son of a Suta hath kicked today the proud and beloved wife of those wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कीचकन विषयदल्लि नीनु राजनंतॆ स्वल्पवू वर्तिसुत्तिल्ल. दस्युगळदंतिरुव निन्न ई धर्मवु सभॆयल्लि शोभिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न राजा राजवत् किंचित् समाचरति कीचके।  
@@ -1370,6 +1491,13 @@ Alas, the son of a Suta hath kicked today the proud and beloved wife of those wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कीचकनु स्वधर्मवन्नु अनुसरिसुत्तिल्ल. मत्स्यराजनू यावागलू स्वधर्मवन्नु पालिसलिल्ल. ईतनन्नु सेविसुत्तिरुव सभासदरू धर्मज्ञरल्ल.
+
+विराट राज! जनर सभॆयल्लि निन्नन्नु निंदिसुवुदिल्ल. मत्स्य! निन्न आश्रयदल्लिद्द नानु इवन हिंसॆगॊळगागुवुदु युक्तवल्ल. कीचकन मितिमीरिद नडतॆयन्नु सभासदरू नोडलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1421,6 +1549,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विराटनु हेळिदनु: “परोक्षवागि नडॆद निम्मिब्बर जगळवु ननगॆ तिळियदु. वस्तुस्थितियन्नु सरियागि तिळियदे नानु हेगॆ ताने तीर्मान नीडुवुदु उचित?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परोक्षं नाभिजानामि विग्रहं युवयोरहम्।  
@@ -1451,6 +1584,11 @@ _तब विराट बोले—_ सैरन्ध्री! हमा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “बळिक सभासदरु ऎल्लवन्नू तिळिदु “साधु! साधु!” ऎंदु कृष्णॆयन्नु हॊगळिदरु मत्तु कीचकनन्नु हळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु सभ्या विज्ञाय कृष्णां भूयोऽभ्यपूजयन्।  
@@ -1475,6 +1613,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सभासदरु हेळिदरु: “ई सुंदरि सर्वांगी मत्तु विशाल कण्णुगळुळ्ळवळु यार भार्यॆयो अवनिगॆ परम लाभदॊरॆतु ऎंदू दुःखवन्नु पडॆयुवुदिल्ल!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1668,6 +1811,11 @@ _सभासद् बोले—_ सम्पूर्ण मनोहर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ सभासदरु कृष्णॆयन्नु हॊगळुत्तिरुवुदन्नु नोडिद युधिष्ठिरन हणॆयल्लि कोपद बॆवरु इळियितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सम्पूजयन्तस्ते कृष्णां प्रेक्ष्य सभासदः।  
@@ -1730,6 +1878,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 And that bull of the Kuru race then addressed that princess, his beloved spouse, saying, 'Stay not here, O Sairindhri; but retire to the apartments of Sudeshna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ कौरव्यनु प्रिय राणि राजपुत्रिगॆ हेळिदनु: “सैरंध्रि! इल्लि निल्लबेड! सुदेष्णॆय अरमनॆगॆ होगु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाब्रवीद् राजपुत्रीं कौरव्यो महिषीं प्रियाम्।  
@@ -1760,6 +1913,11 @@ And that bull of the Kuru race then addressed that princess, his beloved spouse,
 The wives of heroes bear affliction for the sake of their husbands, and undergoing toil in ministering unto their lords, they at last attain to region where their husbands may go.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीरपत्नियरु पतियन्ननुसरिसि कष्टवन्नु सहिसिकॊळ्ळुत्तारॆ. कष्टदल्लियू अवन ऒळितन्नु बयसि पतिय कष्टगळन्नु गॆल्लुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भर्तारमनुरुन्धन्त्यः क्लिश्यन्ते वीरपत्नयः ।  
@@ -1783,6 +1941,11 @@ The wives of heroes bear affliction for the sake of their husbands, and undergoi
 <details><summary>Ganguli (vv. 42–79)</summary>
 
 Thy Gandharva husbands, effulgent as the sun, do not, I imagine, consider this as an occasion for manifesting their wrath, inasmuch as they do not rush to thy aid.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न आ सूर्यवर्चस गंधर्व गंडंदिरु इदु सिट्टिगेळुव समयवल्लवॆंदु तिळिदु निन्नन्नु रक्षिसलु इल्लिगॆ बरलिल्लवॆंदु भाविसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1992,6 +2155,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 O Sairindhri, thou art ignorant of the timeliness of things, and it is for this that thou weepest as an actress, besides interrupting the play of dice in Matsya's court.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सैरंध्रि! निनगॆ समय ज्ञानविल्ल! नटियंतॆ इल्लि ओडिबंदु राजसंसदियल्लि मत्स्यराजन पगडॆयाटक्कॆ विघ्नवन्नु तंदॊड्डुत्तिद्दीयॆ! होगु सैरंध्रि! गंधर्वरु निनगॆ ऒळ्ळॆयदन्नु माडुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकालज्ञासि सैरन्ध्रि शैलूषीव विरोदिषि।  
@@ -2058,6 +2226,11 @@ Retire, O Sairindhri; the Gandharvas will do what is agreeable to thee. And they
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “अतीव कृपाळुगळाद अवरिगोस्करवागिये नानु धर्मचारिणियागिद्देनॆ. अवरल्लि हिरियनादवन जूजिनल्लिरुव परमासक्तिय कारणदिंदले अवरु कष्टक्कॊळगागिद्दारॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतीव तेषां घृणिनामर्थेऽहं धर्मचारिणी।  
@@ -2095,6 +2268,11 @@ _सैरन्ध्री बोली—_ जिनके बड़े भ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ हेळि आ सुश्रोणियु मुडिबिच्चिकॊंडु कोपदिंद कॆंपाद कण्णुगळुळ्ळवळागि सुदेष्णॆय अरमनॆगॆ ओडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा प्राद्रवत्‌ कृष्णा सुदेष्णाया निवेशनम्।  
@@ -2114,6 +2292,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदेसमनॆ अळुत्तिद्द अवळ मुखवु आकाशदल्लि मोडगळिंद बिडुगडॆहॊंदिद चंद्रमंडलदंतॆ शोभिसुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2201,6 +2384,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुदेष्णॆयु हेळिदळु: “वरारोहे! यारु निन्नन्नु हॊडॆदरु? एतक्कॆ अळुत्तिरुवॆ शोभने? भद्रे! यारिंद निनगॆ ई दुःखवु प्राप्तवायितु? यारिंद निनगॆ ई अप्रियवादुदु नडॆयितु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2297,6 +2485,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “निनगॆ सुरॆयन्नु तरलु होदाग अल्लि नन्नन्नु कीचकनु सभॆयल्लि राजनु नोडुत्तिद्दंतॆये यारू इल्लदॆडॆयल्लि हेगॆ ऒदॆयुत्तारो हागॆ ऒदॆदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीचको मावधीत् तत्र सुराहारीं गतां तव।  
@@ -2327,6 +2520,11 @@ _द्रौपदी फिर बोली—_ मैं तुम्हा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुदेष्णॆयु हेळिदळु: “सुंदर कूदलिनवळे! नीनु इष्टपट्टरॆ कीचकनन्नु कॊल्लिसुत्तेनॆ. कामदिंद हुच्चनाद निन्नन्नु पीडिसुत्तिद्दानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घातयामि सुकेशान्ते कीचकं यदि मन्यसे।  
@@ -2351,6 +2549,11 @@ _सुदेष्णाने कहा—_ सुन्दर लटोंव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “यारिगॆ अवनु अपरादवन्नॆसगिद्दानॆयो अवरे अवनन्नु वधिसुत्तारॆ. इंदे अवनु परलोकक्कॆ होगुत्तानॆ ऎन्नुवुदु स्पष्टवॆंदु भाविसुत्तेनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3168,6 +3371,11 @@ _महानसे तदा कृच्छ्रात् सुष्वा�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वे मनमें क्रोधको रोककर दिन-रात लंबी साँसें खींचते रहते थे। उस दिन पाकशालामें जाकर वे रातमें बड़े कष्टसे सोये।
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराटपर्वदल्लि कीचकवधपर्वदल्लि द्रौपदीपरिभवदल्लि हदिनैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "086 राजाके निवासयोग्य नगर �
 
 राजाके निवासयोग्य नगर एवं दुर्गका वर्णन, उसके लिये प्रजापालनसम्बन्धी व्यवहार तथा तपस्वीजनोंके समादरका निर्देश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राजनिगॆ निवासयोग्य नगर-दुर्गगळ वर्णनॆ (1-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "086 राजाके निवासयोग्य नगर �
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'What should be the kind of city within which the king should himself dwell?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! स्वयं राजनु याव विधद पुरदल्लि वासिसबेकु? हिंदॆ निर्मितवागिद्द पुरदल्लि वासिसबेके अथवा हॊसतागि निर्मिसिद पुरदल्लि वासिसबेके? अदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _युधिष्ठिरने पूछा—_ पितामह! रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “कौंतेय! भारत! पुत्र-भ्रातृ-बंधुगळॊडनॆ राजनु ऎल्लि वासिसबेकु ऎंदु, मत्तु अदर रक्षणॆ-व्यवस्थॆगळ कुरितु नीनु केळुव प्रश्नॆयु न्याययुक्तवागिये इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वस्तव्यं यत्र कौन्तेय सपुत्रज्ञातिबन्धुना।  
@@ -89,6 +104,11 @@ _भीष्मजीने कहा—_ भारत! कुन्तीन�
 Should he select one already made or should he cause one to be especially constructed?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद निनगॆ विशेषवागि दुर्गनिर्माणद विषयवन्नु हेळुत्तेनॆ. अदन्नु केळि प्रयत्नपूर्वकवागि हागॆये माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् ते वर्तयिष्यामि दुर्गकर्म विशेषतः।  
@@ -108,6 +128,11 @@ Should he select one already made or should he cause one to be especially constr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि सर्वसंपत्तुगळू दॊरकुववो मत्तु यावुदु विस्तारवागिरुवुदो अल्लि आरुविधद दुर्गगळन्नु आश्रयिसि पुरवन्नु निर्मिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +158,23 @@ Should he select one already made or should he cause one to be especially constr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धन्वदुर्ग[^bmr_12_087_87_1], महीदुर्ग[^bmr_12_087_87_2], गिरुदुर्ग[^bmr_12_087_87_3], मनुष्यदुर्ग[^bmr_12_087_87_4], जलदुर्ग[^bmr_12_087_87_5] मत्तु वनदुर्ग[^bmr_12_087_87_6] इवे आ आरु दुर्गगळु.
+
+[^bmr_12_087_87_1]: ाल्कु दिक्कुगळल्लियू ऐदु योजनगळ दूर मरुभूमियिंद आवृतवागिरुव प्रदेश.
+
+[^bmr_12_087_87_2]: सुत्तलू मनुष्यनिर्मित कोटॆगळिंद आवृतवागिरुव प्रदेश.
+
+[^bmr_12_087_87_3]: पर्वतगळिंद सुत्तुवरॆयल्पट्टिरुव प्रदेश.
+
+[^bmr_12_087_87_4]: सुत्तलू सैनिकरिंद रक्षिसल्पट्टिरुव प्रदेश.
+
+[^bmr_12_087_87_5]: सुत्तलू नीरिनिंद आवृतवागिरुव प्रदेश.
+
+[^bmr_12_087_87_6]: सुत्तलू अरण्यदिंद आवृतवागिरुव प्रदेश.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +240,11 @@ He should further, enhance his stores of fuel, iron, chaff, charcoal, timber, ho
 He should then, with heedfulness, devise his own measures, honouring those that are loyal to him and punishing those that are hostile. The king should always adore the gods in sacrifices and make gifts without giving pain to anybody.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंतह दुर्गगळिरुव, धान्य-आयुधगळिंद समृद्धवागिरुव, दृढ प्राकार-कंदकगळिरुव, आनॆ-कुदुरॆ-रथगळिंद कूडिरुव, विद्वांसरू शिल्पिगळू वासिसुव, आवश्यक वस्तुगळिंद तुंबिरुव, बॊक्कसवु तुंबिरुव, सामर्थ्य धार्मिक जनरिरुव, चौकगळु अंगडिगळिंद शोभिसुव, धर्ममूल प्रसिद्ध न्यायालयविरुव, प्रशांत निर्भय वातावरणविरुव, बॆळकु चॆन्नागिरुव, संगीतवाद्यगळ दधवनियिरुव, प्रतियॊंदु मनॆयू प्रशस्तवागियू सुंदरवागियू इरुव, शूररू धनिकरू वासिसुत्तिरुव, सर्वकालगळल्लियू वेदमंत्रगळिंद निनादितवागिरुव, सतत समाजोत्सव-देवतापूजॆगळु नडॆयुव, सुंदर नगरवन्नु तन्न वशवर्ति मंत्रि-बल समेतनागि राजनु प्रवेशिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्पुरं दुर्गसम्पन्नं धान्यायुधसमन्वितम् ।  
@@ -252,6 +299,11 @@ He should then, with heedfulness, devise his own measures, honouring those that 
 He should protect his subjects, never doing anything that may obstruct or thwart righteousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि कोश, बल, मित्र, मत्तु व्यवहारगळन्नु वृद्धिगॊळिसबेकु. नगर मत्तु ग्रामीणप्रदेशगळल्लिन सर्व दोषगळन्नू निवारिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र कोशं बलं मित्रं व्यवहारं च वर्धयेत्।  
@@ -271,6 +323,11 @@ He should protect his subjects, never doing anything that may obstruct or thwart
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भांडागारगळन्नू आयुधागारगळन्नू प्रयत्नपूर्वकवागि हॆच्चिसबेकु. ऎल्लवुगळ संग्रहवन्नू हॆच्चिसबेकु. आयुधगळन्नु तयारिसुव यंत्रगळ कार्यागारगळन्नू हॆच्चिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -304,6 +361,11 @@ He should protect his subjects, never doing anything that may obstruct or thwart
 He should always maintain and protect the helpless, the masterless, and the old, and women that are widows. The king should always honour the ascetics and make unto them gifts, at proper seasons of cloths and vessels and food. The king should, with attentive care, inform the ascetics (within his dominions) of the state of his own self, of all his measures, and of the kingdom, and should always behave with humility in their presence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु संग्रहिसिट्टुकॊळ्ळबेकाद वस्तुगळु – कट्टिगॆ, चिन्न-बॆळ्ळि मॊदलाद विविध लोहगळु, धान्यद हॊट्टु, इद्दिलु, मरद दिम्मिगळु, प्राणिगळ कॊंबुगळु, मूळॆगळु, बिदिरुगळु, मेधस्सु, ऎण्णॆ, कॊब्बु, जेनुतुप्प, औषधगळ दास्तानु, सॆणबु, राळ, धान्यगळु, अस्त्र-शस्त्रगळु, बाणगळु, प्राणिगळ चर्मगळु, नरगळु, बॆत्तगळु, हग्गक्कागि उपयोगिसुव मुंजीहुल्लु मत्तु करडि हुल्लु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काष्ठलोहतुषाङ्गारदारुशृङ्गास्थिवैणवान् ।  
@@ -330,6 +392,11 @@ He should always maintain and protect the helpless, the masterless, and the old,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवुगळु नाशवागदंतॆ सदा राजनु नोडिकॊळ्ळबेकु – सरोवरगळु, बाविगळु, दॊड्ड जलाशयगळु, हालिनंतॆ विविध रसगळन्नु नीदुव वृक्षगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -361,6 +428,11 @@ He should always maintain and protect the helpless, the masterless, and the old,
 When he sees ascetics of high birth and great learning that have abandoned all earthly objects, he should honour them with gifts of beds and seats and food.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवरन्नु राजनु प्रयत्नपूर्वकवागि सत्करिसबेकु: आचार्यरु, ऋत्विजरु, पुरोहितरु, महाधनुर्धारिगळु, मनॆगळन्नु कट्टुव शिल्पिगळु, वर्षह्द फलगळन्नु सिद्धगॊळिसुव जोतिष्यरु मत्तु वैद्यरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्कृताश्च प्रयत्नेन आचार्यर्त्विक्‌पुरोहिताः ।  
@@ -386,6 +458,11 @@ When he sees ascetics of high birth and great learning that have abandoned all e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवरन्नु राजनु तन्न सकल कार्यगळल्लि नियोजिसिकॊळ्ळबेकु: प्राज्ञरु, मेधाविगळु, जितेंद्रियरु, कार्यदक्षरु, शूररु, बहुश्रुतरु, सत्कुलप्रसूतरु, सत्पुरुषरु, मत्तु बलसंपन्नरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -417,6 +494,11 @@ When he sees ascetics of high birth and great learning that have abandoned all e
 Whatever the nature of the distress into which he may fall, he should confide in an ascetic.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु धार्मिकरन्नु सत्करिसबेकु, अधार्मिकरन्नु निग्रहिसबेकु. प्रयत्नपूर्वकवागि ऎल्ल वर्णदवरन्नू अवरवर कर्मगळल्लि नियोजिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूजयेद् धार्मिकान् राजा निगृह्णीयादधार्मिकान्।  
@@ -436,6 +518,11 @@ Whatever the nature of the distress into which he may fall, he should confide in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गुप्तचरर मूलक नगर-ग्रामगळ ऒळगॆ मत्तु हॊरगॆ नडुयुव विद्यमानगळन्नु चॆन्नागि तिळिदुकॊंडु पुर-ग्रामीण जनरिगॆ प्रयोजनवागुव कार्यगळन्नु कैगॊळ्ळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -462,6 +549,13 @@ Whatever the nature of the distress into which he may fall, he should confide in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गुप्तचरर भेटि, मंत्रालोचनॆ, मत्तु कोशद विषय इवुगळन्नु विशेषवागि स्वयं राजने माडबेकु. एकॆंदरॆ ऎल्लवू इवुगळन्नु आधरिसिवॆ. [^bmr_12_087_87_7]
+
+[^bmr_12_087_87_7]: दंडं ऎंब पाठांतरविदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -493,6 +587,11 @@ Whatever the nature of the distress into which he may fall, he should confide in
 The very robbers repose confidence upon persons of that character.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नगर मत्तु ग्रामगळल्लि तटस्थरु, मित्ररु मत्तु शत्रुगळु माडुव ऎल्लवन्नू चारर मूलक राजनु तिळिदुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उदासीनारिमित्राणां सर्वमेव चिकीर्षितम् ।  
@@ -512,6 +611,11 @@ The very robbers repose confidence upon persons of that character.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर ऎल्लवन्नू जागरूकतॆयिंद नडॆसबेकु. नित्यवू भक्तरन्नु सत्करिसबेकु मत्तु शत्रुगळन्नु निग्रहिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -545,6 +649,13 @@ The king should place his wealth in charge of an ascetic and should take wisdom 
 He should select a third from among those residing in the forests, and a fourth from among those dwelling in the kingdoms paying tribute to him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू क्रतुगळन्नु नडॆसबेकु. इतररिगॆ पीडॆयन्नुंटुमाडदे दानमाडबेकु. प्रजॆगळ रक्षणॆयन्नु माडबेकु. निंदनीय कार्यगळन्नु माडबारदु. [^bmr_12_087_87_8]
+
+[^bmr_12_087_87_8]: न कार्यं धर्मबाधकम्। ऎंब पाठांतरविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यष्टव्यं क्रतुभिर्नित्यं दातव्यं चाप्यपीडया।  
@@ -570,6 +681,11 @@ He should select a third from among those residing in the forests, and a fourth 
 He should show hospitality towards and bestow honours upon them and assign them the means of sustenance. He should behave towards the ascetics dwelling in the kingdoms of foes and in the forests in the same way as towards those that reside in his own kingdom. Engaged in penances and of rigid vows they would, if calamity overtakes the king and if he solicits protection, grant him what he wants. I have now told thee in brief the indications of the city in which the king should reside.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू दीनर, अनाथर, वृद्धर मत्तु विधवॆयर योगक्षेमगळन्नु नोडिकॊळ्ळुत्ता अवरिगॆ वृत्तिगळन्नु कल्पिसिकॊडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृपणानाथवृद्धानां विधवानां च योषिताम्।  
@@ -590,6 +706,11 @@ He should show hospitality towards and bestow honours upon them and assign them 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आश्रमगळिगॆ यथाकालक्कॆ तक्कुदागि वस्त्रगळन्नू, पात्रॆगळन्नू, भोजनक्कॆ बेकाद आहारपदार्थगळन्नू कळुहिसिकॊडुत्तिरबेकु. राजनु सदैव अवरन्नु सत्करिसि आदरिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्रमेषु यथाकालं चैलभाजनभोजनम् ।  
@@ -609,6 +730,11 @@ He should show hospitality towards and bestow honours upon them and assign them 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रयत्नपट्टु तपस्विगळिगॆ तन्न मत्तु राज्यद सर्व कार्यगळ कुरितु निवेदिसबेकु. सर्वदा अवरॊंदिगॆ विनम्रनागि नडॆदुकॊळ्ळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -635,6 +761,11 @@ He should show hospitality towards and bestow honours upon them and assign them 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वार्थत्यागिगळन्नू, सत्कुलप्रसूतरन्नू, बहुश्रुतरन्नू राजनु कंडॊडनॆये करॆतंदु शयन, आसन, भोजनादिगळिंद सत्करिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वार्थत्यागिनं राजा कुले जातं बहुश्रुतम्।  
@@ -655,6 +786,11 @@ He should show hospitality towards and bestow honours upon them and assign them 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदादरू आपत्तु बंदाग राजनु तपस्विगळल्लि विश्वासवन्निडबेकु. एकॆंदरॆ दस्युगळू अवरल्लि विश्वासवन्निडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् कुर्वीत विश्वासं राजा कस्याञ्चिदापदि।  
@@ -674,6 +810,11 @@ He should show hospitality towards and bestow honours upon them and assign them 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आपत्कालदल्लि तन्न ऐश्वर्यवन्नु तपस्विय बळि इडबहुदु. अवन सलहॆगळन्नु पडॆदुकॊळ्ळबहुदु. आदरॆ पदे पदे अवन बळि होगबारदु. अवनन्नु हॆच्चागि सत्करिसलू बारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -700,6 +841,11 @@ He should show hospitality towards and bestow honours upon them and assign them 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्वराष्ट्रदल्लिरुव मत्तु परराष्ट्रगळल्लिरुव, अडविगळल्लिरुव, मत्तु सामंत नगरगळल्लिरुव तपस्विगळन्नु गुट्टागि संधिसि अवरॊडनॆ राजनु सौहार्दवन्नु बॆळॆसिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यः कार्यः स्वराष्ट्रेषु परराष्ट्रेषु चापरः।  
@@ -724,6 +870,11 @@ He should show hospitality towards and bestow honours upon them and assign them 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरन्नु सत्करिसुवुदर जॊतॆगॆ अवरिगॆ बेकाद अवश्य वस्तुगळन्नु कॊडबेकु. तन्न राज्यदल्लिरुव तपस्विगळन्नु हेगो हागॆ परराष्ट्रदल्लिरुव तपस्विगळन्नू आदरिसि सत्करिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -750,6 +901,11 @@ He should show hospitality towards and bestow honours upon them and assign them 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संशितव्रत तापसरु यावुदादरू आपत्कालदल्लि शरणार्थियाद राजनिगॆ स्वेच्छॆयिंदले आश्रयवन्नु नीडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते कस्याञ्चिदवस्थायां शरणं शरणार्थिने।  
@@ -770,6 +926,11 @@ He should show hospitality towards and bestow honours upon them and assign them 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ राजनु याव तरहद नगरदल्लि वासमाडबेकॆन्नुवुदन्नु संक्षेपवागि हेळिद्देनॆ. स्वयं नीनु अंथह नगरदल्लिये वासिसबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष ते लक्षणोद्देशः संक्षेपेण प्रकीर्तितः।  
@@ -779,6 +940,11 @@ He should show hospitality towards and bestow honours upon them and assign them 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिर! तुम्हारे प्रश्नके अनुसार राजाको स्वयं जैसे नगरमें निवास करना चाहिये, उसका लक्षण मैंने यहाँ संक्षेपसे बताया है॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांति पर्वद राजधर्म पर्वदल्लि दुर्गपरीक्षा ऎन्नुव ऎंभत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

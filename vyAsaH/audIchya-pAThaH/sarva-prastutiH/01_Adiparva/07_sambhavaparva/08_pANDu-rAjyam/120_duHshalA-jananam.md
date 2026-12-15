@@ -24,6 +24,11 @@ title_full = "120 कुन्तीका पाण्डुको व्यु
 
 कुन्तीका पाण्डुको व्युषिताश्वके मृत शरीरसे उसकी पतिव्रता पत्नी भद्राके द्वारा पुत्र-प्राप्तिका कथन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडुवे तन्नल्लि मक्कळन्नु हुट्टिसबेकॆंदु कुंतियु केळिकॊळ्ळुवुदु (1-5). राजा व्युषिताश्वन चरितॆयन्नु हेळि कुंतियु पांडुवू कूड तन्न योगबलदिंद मक्कळ तंदॆयागबहुदॆंदु हेळुवुदु (6-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -44,6 +49,11 @@ title_full = "120 कुन्तीका पाण्डुको व्यु
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'Thus addressed, Kunti replied unto her heroic lord, king Pandu, that bull amongst the Kurus, saying, 'O virtuous one, it behoveth thee not to say so unto me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महाराज! इदन्नु केळिद कुंतियु कुरु ऋषभ वीर भूमिपति तन्न पति पांडुविगॆ हेळिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -76,6 +86,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 I am, O thou lotus-eyed one, thy wedded wife, devoted to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“धर्मज्ञ! नीनु नन्नल्लि ई रीति मातनाडुवुदु यावकारणक्कू सरियल्ल. राजीवलोचन! निन्नल्लिये अभिरत धर्मपत्नि नानु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मामर्हसि धर्मज्ञ वक्तुमेवं कथंचन।  
@@ -99,6 +114,11 @@ I am, O thou lotus-eyed one, thy wedded wife, devoted to thee.
 <details><summary>Ganguli</summary>
 
 O, Bharata of mighty arms, thyself shalt, in righteousness, beget upon me children endued with great energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वीर महाबाहु भारत! धार्मिकवागि नीने नन्नल्लि वीर पुत्ररन्नु पडॆयुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -126,6 +146,11 @@ O, Bharata of mighty arms, thyself shalt, in righteousness, beget upon me childr
 Then I shall ascend to heaven with thee; O prince of Kuru's race, receive me in thy embrace for begetting children. I shall not certainly, even in imagination, accept any other man except thee in my embraces. What other man is there in this world superior to thee?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुजशार्दूल! नानु निन्नॊडनॆये स्वर्गवन्नु सेरुत्तेनॆ. कुरुनंदन! मक्कळिगोस्कर नीने नन्नल्लि बरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वर्गं मनुजशार्दूल गच्छेयं सहिता त्वया।  
@@ -151,6 +176,11 @@ Then I shall ascend to heaven with thee; O prince of Kuru's race, receive me in 
 O virtuous one, listen to this Pauranic narrative that hath been, O thou of large eyes, heard by me, and that I shall presently narrate.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्नन्नु बिट्टु बेरॆयवरॊंदिगॆ नानु नन्न योचनॆयल्लियू होगलारॆ. ई भूमियल्लि निनगिंथ श्रेष्ठ बेरॆ याव मानवनिद्दानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्यहं मनसाप्यन्यं गच्छेयं त्वदृते नरम्।  
@@ -170,6 +200,11 @@ O virtuous one, listen to this Pauranic narrative that hath been, O thou of larg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशालाक्ष! पुराणगळल्लि केळिद ई धार्मिक कथॆयन्नु हेळुत्तेनॆ केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +231,11 @@ O virtuous one, listen to this Pauranic narrative that hath been, O thou of larg
 "There was, in ancient times, a king in the race of Puru, known by the name of Vyushitaswa. He was devoted to truth and virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ पुरुवंशविवर्धन परम धर्मिष्ठ व्युषिताश्व ऎंब विख्यात राजनिद्दनॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्युषिताश्व इति ख्यातो बभूव किल पार्थिवः।  
@@ -219,6 +259,11 @@ O virtuous one, listen to this Pauranic narrative that hath been, O thou of larg
 <details><summary>Ganguli</summary>
 
 Of virtuous soul and mighty arms, on one occasion, while he was performing a sacrifice the gods with Indra and the great Rishis came to him, and Indra was so intoxicated with the Soma juice he drank and the Brahmanas with the large presents they received, that both the gods and the great Rishis began themselves to perform everything appertaining to that sacrifice of the illustrious royal sage.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ धर्मात्म महात्मनु यज्ञवन्नु नडॆसिदाग इंद्रनॊडगूडि देवतॆगळू महर्षिगळू अल्लिगॆ आगमिसिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -248,6 +293,11 @@ Of virtuous soul and mighty arms, on one occasion, while he was performing a sac
 And thereupon Vyushitaswa began to shine above all men like the Sun appearing in double splendour after the season of frost is over.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजर्षि महात्म व्युषिताश्वन आ यज्ञदल्लि इंद्रनु सोमवन्नु कुडिदु मत्तु द्विजरु दक्षिणॆगळिंद संतृप्तरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमाद्यदिन्द्रः सोमेन दक्षिणाभिर्द्विजातयः ।  
@@ -275,6 +325,15 @@ And thereupon Vyushitaswa began to shine above all men like the Sun appearing in
 <details><summary>Ganguli</summary>
 
 And the powerful Vyushitaswa, who was endued with the strength of ten elephants very soon performed the horse-sacrifice, overthrowing, O best of monarchs, all the kings of the East, the North, the West and the South, and exacted tributes from them all.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+छळिगाल कळॆद नंतर सूर्यनु हेगॆ सर्वभूतगळन्नू बॆळगुत्तानो हागॆ राज व्युषिताश्वनु मानवरल्लि बॆळगतॊडगिदनु.
+
+आ राजसत्तमनु पूर्व, उत्तर, मध्य मत्तु दक्षिण दिक्कुगळ नृपतिगळन्नु जयिसि, सॆरॆहिडिदु, तन्न मुंदॆ मॆरवणिगॆ माडिसिदनु.
+
+प्रतापि दशनागबलान्वित व्युषिताश्वनु महायज्ञ अश्वमेधद नंतर राजेंद्रनॆनिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -321,6 +380,11 @@ And the powerful Vyushitaswa, who was endued with the strength of ten elephants 
 There is an anecdote, O best of the Kurus, that is sung by all reciters of the Puranas, in connection with that first of all men, the illustrious Vyushitaswa.--Having conquered the whole Earth up to the coast of the sea, Vyushitaswa protected every class of his subjects as a father does his own begotten sons.--Performing many great sacrifices he gave away much wealth to the Brahmanas. After collecting unlimited jewels and precious stones he made arrangements for performing still greater ones. And he performed also the Agnishtoma, and other special Vedic sacrifices, extracting great quantities of Soma juice. And, O king, Vyushitaswa had for his dear wife, Bhadra, the daughter of Kakshivat, unrivalled for beauty on earth. And it hath been heard by us that the couple loved each other deeply. King Vyushitaswa was seldom separated from his wife.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुराणगळन्नु तिळिद जनरु ईगलू अवन बग्गॆ गाथॆयन्नु हाडुत्तारॆ. व्युषिताश्वनु समुद्रद तुदियवरॆगू वसुंधरॆयन्नु गॆद्दनु, मत्तु तंदॆयु तन्न मक्कळन्नु हेगो हागॆ ऎल्ल वर्णदवरन्नू परिपालिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बभूव स हि राजेन्द्रो दशनागबलान्वितः।  
@@ -344,6 +408,11 @@ There is an anecdote, O best of the Kurus, that is sung by all reciters of the P
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महायज्ञद यजमाननागि ब्राह्मणरिगॆ अनंत रत्न-धनगळन्नित्तु आ महाक्रतुवन्नु नॆरवेरिसिदनु. बहळ समय अवनु सोमरसवन्नु हिंडि सोम यज्ञगळन्नु नॆरवेरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -370,6 +439,11 @@ There is an anecdote, O best of the Kurus, that is sung by all reciters of the P
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्येंद्र! अवनिगॆ परमसम्मत, रूपदल्लि भुवियल्लिये आसदृषि भद्रा काक्षिवती ऎंब हॆसरिन पत्नियिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसीत् काक्षीवती चास्य भार्या परमसम्मता।  
@@ -394,6 +468,11 @@ There is an anecdote, O best of the Kurus, that is sung by all reciters of the P
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु परस्पररन्नु कामिसिदरु ऎंदु केळुत्तेवॆ. अवनु अवळल्लि कामसम्मत्तनागि यक्ष्मरोगवन्नु हॊंदिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -420,6 +499,11 @@ There is an anecdote, O best of the Kurus, that is sung by all reciters of the P
 Sexual excess, however, brought on an attack of phthisis and the king died within a few days, sinking like the Sun in his glory.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वल्पवे कालदल्लि मुळुगुव सूर्यनंतॆ अवनु हॊरटुहोदनु. आ मनुष्येंद्रनु तीरिकॊंडनंतर अवन पत्नियु शोकसंतप्तळादळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनाचिरेण कालेन जगामास्तमिवांशुमान् ।  
@@ -443,6 +527,11 @@ Sexual excess, however, brought on an attack of phthisis and the king died withi
 <details><summary>Ganguli</summary>
 
 Then Bhadra, his beautiful queen, was plunged into woe, and as she was sonless, O tiger among men, she wept in great affliction. Listen to me, O king, as I narrate to you all that Bhadra said with bitter tears trickling down her cheeks.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरषव्याघ्र! मक्कळिल्लद आ भद्रॆयु परम दुःखार्तळागि विलपिसिदळॆंदु हेळुत्तारॆ. नराधिप! अदन्नु हेळुत्तेनॆ केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -475,6 +564,11 @@ Then Bhadra, his beautiful queen, was plunged into woe, and as she was sonless, 
 'O virtuous one', she said, 'Women serve no purpose when their husbands are dead. She who liveth after her husband is dead, draggeth on a miserable existence that can hardly be called life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“परमधर्मज्ञ! यावुदे नारियु पुत्रळिल्लदवळंतॆ माडिद पतियन्नु बिट्टु जीविसलारळु; अवळु जीविसिदरू दुःखितळागिये इरुत्ताळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारी परमधर्मज्ञ सर्वा भर्तृविनाकृता।  
@@ -500,6 +594,13 @@ _भद्रा बोली—_ परमधर्मज्ञ महारा
 <details><summary>Ganguli</summary>
 
 O bull of the Kshatriya order, death is a blessing to women without husbands.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षत्रिय पुंगव! पतियिल्लद नारिय श्रेयस्सु कूड मृतगॊंडंतॆ. नीनु होदल्लिगॆ बरलु इच्छिसुत्तेनॆ. नन्नन्नू निन्न जॊतॆ करॆदुकॊंडु होगुव कृपॆ माडु.
+
+ननगॆ निन्नन्नु बिट्टु ऒंदु क्षणवू जीविसुव उत्साहविल्ल. राजन्! इल्लिंद नन्नन्नु बेगनॆ करॆदुकॊंडु होगुव कृपॆ माडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -534,6 +635,11 @@ O bull of the Kshatriya order, death is a blessing to women without husbands.
 I wish to follow the way thou hast gone. Be kind and take me with thee. In thy absence, I am unable to bear life even for a moment. Be kind to me, O king and take me hence pretty soon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सम विषम परिस्थितिगळॆरडरल्लू नानु निन्नन्नु हिंबालिसुत्तेनॆ. नरशार्दूल! निन्नन्नु हिंबालिसिद नानु पुनः हिंतिरुगियू नोडलारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृष्ठतोऽनुगमिष्यामि समेषु विषमेषु च।  
@@ -558,6 +664,11 @@ I wish to follow the way thou hast gone. Be kind and take me with thee. In thy a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नॆरळिनंतॆ निन्नन्नु हिंबालिसुवॆ, सतत निन्न वशदल्लिये इरुवॆ. नरव्याघ्र! नित्यवू निन्न प्रियहित निरतळागिरुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -584,6 +695,11 @@ I wish to follow the way thou hast gone. Be kind and take me with thee. In thy a
 O tiger among men, I shall follow thee over the even and uneven ground. Thou hast gone away, O lord, never to return. I shall follow thee, O king, as thy own shadow. O tiger among men, I will obey thee (as thy slave) and will ever do what is agreeable to thee and what is for thy good.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! पुष्करेक्षण! निन्नन्नु कळॆदुकॊंडागिनिंद नन्नन्नु हृदय बत्तिसुव कष्टवु आवरिसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्यप्रभृति मां राजन् कष्टा हृदयशोषणाः।  
@@ -608,6 +724,11 @@ O tiger among men, I shall follow thee over the even and uneven ground. Thou has
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! अभाग्यॆ नानु नन्न हिंदिन जन्मगळल्लि सहचारिणिगळन्नु अलगिसिरबहुदु अथवा कूडिदवरन्नु बेरॆ माडिरबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -673,6 +794,13 @@ O thou of eyes like lotus-petals, without thee, from this day, mental agonies wi
 A wretch that I am, some loving couple had doubtless been separated by me in a former life, for which, in this life, I am made to suffer the pangs of separation from thee. O king, that wretched woman who liveth even for a moment separated from her lord, liveth in woe and suffereth the pangs of hell even here. Some loving couple had doubtless been separated by me in a former life, for which sinful act I am suffering this torture arising from my separation from thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! पूर्व जन्मगळिंद संचितगॊंड ई पाप कर्मगळिंदले नानु निन्निंद अलगि ई दुःखवन्नु पडॆदुकॊंडिद्देनॆ.
+
+राजन्! इंदिनिंद नानु निन्न दर्शनवन्ने कायुत्ता दुःखाविष्टळागि दर्भासनद मेलॆ मलगुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संयुक्ता विप्रयुक्ताश्च पूर्वदेहे कृता मया।  
@@ -703,6 +831,11 @@ O king, from this day I will lay myself down on a bed of Kusa grass and abstain 
 "Kunti continued, 'It was thus, O Pandu, that the beautiful Bhadra wept over the death of her lord.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! ननगॆ काणुवंतवनागु. नरेश्वर! ई दुःखान्वित दीन, अनाथ, कृपण, विलपिसुत्तिरुव नन्नन्नु संतविसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दर्शयस्व नरव्याघ्र शाधि मामसुखान्विताम्।  
@@ -727,6 +860,11 @@ O king, from this day I will lay myself down on a bed of Kusa grass and abstain 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति बहुविधवागि अवळु पुनः पुनः आ शववन्नु अप्पिकॊळ्ळुत्ता विलपिसुत्तिरुवाग ऒंदु अंतरिक्षवाणियु नुडियितु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -765,6 +903,11 @@ _कुन्तीने कहा—_ महाराज! इस प्रक�
 And the weeping Bhadra clasped in her arms the corpse in anguish of heart. Then she was addressed by an incorporeal voice in these words, "Rise up, O Bhadra, and leave this place. O thou of sweet smiles, I grant thee this boon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भद्रे! मेलेळु! निनगॊंदु वरवन्नु कॊडुत्तेनॆ. होगु. चारुहासिनि! निन्नल्लि नानु मक्कळन्नु हुट्टिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तिष्ठ भद्रे गच्छ त्वं ददानीह वरं तव।  
@@ -788,6 +931,11 @@ And the weeping Bhadra clasped in her arms the corpse in anguish of heart. Then 
 <details><summary>Ganguli</summary>
 
 I will beget offspring upon thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वरारोहॆ! शुक्लपक्षद ऎंटनॆय अथवा हदिनाल्कनॆय दिन ऋतुस्नातळागि नीनु निन्न हासिगॆय मेलॆ नन्नॊडनॆ मलगिको.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -815,6 +963,11 @@ I will beget offspring upon thee.
 Lie thou down with me on thy own bed, after the catamenial bath, on the night of the eighth or the fourteenth day of the moon.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पुत्रार्थिनि देवि पतिव्रतॆयु इदन्नु केळि आ वाक्यदल्लि हेळिद हागॆये नडॆदुकॊंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ता तु सा देवी तथा चक्रे पतिव्रता।  
@@ -838,6 +991,11 @@ Lie thou down with me on thy own bed, after the catamenial bath, on the night of
 <details><summary>Ganguli</summary>
 
 Thus addressed by the incorporeal voice, the chaste Bhadra did, as she was directed, for obtaining offspring. And, O bull of the Bharatas, the corpse of her husband begat upon her seven children viz., three Salwas and four Madras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुजाधिप! भरतसत्तम! आ शवदिंद देवियु मूवरु शाल्वरन्नु मत्तु नाल्वरु मद्ररन्नु मक्कळागि पडॆदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -865,6 +1023,11 @@ Thus addressed by the incorporeal voice, the chaste Bhadra did, as she was direc
 O bull of the Bharatas, do thou also beget offspring upon me, like the illustrious Vyushitaswa, by the exercise of that ascetic power which thou possessest.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! नीनू कूड हीगॆ निन्न तपस्सु मत्तु योगबलदिंद नन्नल्लि निन्न मनस्सिनिंदले मक्कळन्नु हुट्टिसलु शक्तनागिद्दीयॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा त्वमपि मय्येवं मनसा भरतर्षभ।  
@@ -874,6 +1037,11 @@ O bull of the Bharatas, do thou also beget offspring upon me, like the illustrio
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतवंशशिरोमणे! इसी प्रकार आप भी मेरे गर्भसे मानसिक संकल्पद्वारा अनेक पुत्र उत्पन्न कर सकते हैं; क्योंकि आप तपस्या और योगबलसे सम्पन्न हैं॥३७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि व्युषिताश्वोपाख्यान ऎन्नुव नूरहन्नॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

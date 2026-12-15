@@ -18,6 +18,11 @@ title_full = "063 विदुरजीके द्वारा जूएका
 
 विदुरजीके द्वारा जूएका घोर विरोध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विदुरनु द्यूतवन्नु निल्लिसुवंतॆ धृतराष्ट्रनल्लि केळिकॊंडिदुदु (1-10).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "063 विदुरजीके द्वारा जूएका
 <details><summary>Ganguli</summary>
 
 "Vidura said,--"Gambling is the root of dissensions. It bringeth about disunion. Its consequences are frightful. Yet having recourse to this, Dhritarashtra's son Duryodhana createth for himself fierce enmity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “ऎल्ल कलहगळिगॆ, सुळ्ळु बेधगळिगॆ मत्तु महा युद्धक्कॆ द्यूतवे कारणवागुत्तदॆ. इदक्कॆ तॊडगिरुव धृतराष्ट्र पुत्र दुर्योधननु उग्र वैरत्ववन्नु सृष्ठिसुत्तिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -78,6 +88,11 @@ _विदुरजी बोले—_ महाराज! जूआ खेल�
 The descendants of Pratipa and Santanu, with their fierce troops and their allies the Vahlikas, will, for the sins of Duryodhana meet with destruction. Duryodhana, in consequence of this intoxication, forcibly driveth away luck and prosperity from his kingdom, even like an infuriate bull breaking his own horns himself. That brave and learned person who disregarding his own foresight, followeth, O king, (the bent of) another man's heart, sinketh in terrible affliction even like one that goeth into the sea in a boat guided by a child. Duryodhana is gambling with the son of Pandu, and thou art in raptures that he is winning.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधनन अपराधदिंद प्रतीपन कुलदवरु, शांतनवरु, भीमसेनन कुलदवरु, मत्तु बाह्लीकरु ऎल्लरू शोकवन्नु हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रातीपेयाः शान्तनवा भैमसेनाः सबाह्लिकाः।  
@@ -116,6 +131,11 @@ The descendants of Pratipa and Santanu, with their fierce troops and their allie
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बरिय मददिंद दुर्योधननु मददल्लिरुव होरियु हेगॆ तन्न कोडन्ने तीवि तुंडुमाडिकॊळ्ळुत्तदॆयो हागॆ इडी राष्ट्रद सुरक्षतॆयन्नु अपहरिसिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनो मदेनैष क्षेमं राष्ट्रादपोहति।  
@@ -152,6 +172,11 @@ The descendants of Pratipa and Santanu, with their fierce troops and their allie
 <details><summary>Ganguli</summary>
 
 And it is such success that begeteth war, which endeth in the destruction of men. This fascination (of gambling) that thou has well-devised only leadeth to dire results.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! वीरनागिरलि कवियागिरलि यारु तन्न दृष्टिकोणवन्नु बिट्टु इन्नॊब्बर मनस्सिनंतॆ नडॆदुकॊळ्ळुत्तानो अवनु बालकनिंद नडॆसल्पडुव दोणियन्नु एरि समुद्रवन्नु दाटलु होगि घोरवाद व्यसनदल्लि मुळुगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -199,6 +224,11 @@ And it is such success that begeteth war, which endeth in the destruction of men
 Thus hast thou simply brought on by these counsels great affliction to thy heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु पांडवरॊंदिगॆ आडुत्तिद्दानॆ, मत्तु अवनु गॆल्लुत्तिद्दानॆ ऎंदु नीनु संतोषपडुत्तिद्दीयॆ. ई ऒंदु आटदिंद युद्धवु हुट्टुत्तदॆ, मत्तु अदरिंद ऎल्लर विनाशवु उंटागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनो ग्लहते पाण्डवेन  
@@ -237,6 +267,11 @@ Thus hast thou simply brought on by these counsels great affliction to thy heart
 <details><summary>Ganguli</summary>
 
 And this thy quarrel with Yudhishthira, who is so closely related to thee, even if thou hadst not foreseen it, is still approved by thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई कुप्रणीत आटवु इदन्नु आयोजिसिद प्रौढन हृदयद अंतराळदल्लि अधोगतियल्लिरुव फलवन्नु आकर्षिसुत्तदॆ. युधिष्ठिरनॊंदिगॆ इदु सफलवादरॆ सुधन्वियल्लि वैरत्ववन्नु उंटुमाडुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -284,6 +319,11 @@ And this thy quarrel with Yudhishthira, who is so closely related to thee, even 
 Listen, ye sons of Santanu, ye descendants of Pratipa, who are now in this assembly of the Kauravas, to these words of wisdom. Enter ye not into the terrible fire that hath blazed forth following the wretch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! प्रतीपन मत्तु शांतनवन कुलदवरे! काव्यन मातुगळन्नु केळि. किच्चेळुत्तिरुव ई कॆट्ट बॆंकियु निम्मन्नु आवरिसदिरलि. युद्धद मॊदले इदन्नु शांतगॊळिसि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रातीपेयाः शान्तनवाः शृणुध्वं  
@@ -324,6 +364,11 @@ Listen, ye sons of Santanu, ye descendants of Pratipa, who are now in this assem
 When Ajatasatru, the son of Pandu, intoxicated with dice, giveth way to his wrath, and Vrikodara and Arjuna and the twins (do the same), who, in that hour of confusion, will prove your refuge? O great king, thou art thyself a mine of wealth. Thou canst earn (by other means) as much wealth as thou seekest to earn by gambling.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्यूतदिंद पांडव अजातशत्रुविगॆ अथवा वृकोदर, सव्यसाची अथवा यमळरिगॆ उंटाद सिट्टु तणियदिद्दरॆ अदरिंद उंटागुव तुमुलदल्लि याव द्वीपवु दॊरॆयबल्लदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा मन्युं पाण्डवोऽजातशत्रु-  
@@ -356,6 +401,11 @@ When Ajatasatru, the son of Pandu, intoxicated with dice, giveth way to his wrat
 <details><summary>Ganguli</summary>
 
 What dost thou gain by winning from the Pandavas their vast wealth? Win the Pandavas themselves, who will be to thee more than all the wealth they have.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! ई द्यूतद मॊदलू नीनु निन्न मनस्सिनल्लि बयसिदष्टु संपत्तिन ऒडॆयनागिरुवॆ. पांडवरिंद इन्नू हॆच्चिन संपत्तन्नु पडॆदरॆ अदु यारिगॆ बेकु? पार्थरे निन्न संपत्तल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -399,6 +449,11 @@ What dost thou gain by winning from the Pandavas their vast wealth? Win the Pand
 We all know the skill of Suvala in play. This hill-king knoweth many nefarious methods in gambling. Let Sakuni return whence he came. War not, O Bharata, with the sons of Pandu!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! सौबलनाडुव द्यूतवु नमगॆल्ल गॊत्ते इदॆ. आ पार्वतीयनु द्यूतदल्लि कैचळकवन्नु तिळिदिद्दानॆ. आदुदरिंद मायॆयिंद आडुव ई पार्वतीय शकुनियु ऎल्लिंद बंदिद्दानो अल्लिगे होगलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानीमहे देवितं सौबलस्य  
@@ -410,6 +465,11 @@ We all know the skill of Suvala in play. This hill-king knoweth many nefarious m
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मैं सुबलपुत्र शकुनिका जूआ खेलना कैसा है, यह जानता हूँ। यह पर्वतीय नरेश जूएकी सारी कपटविद्याको जानता है। मेरी इच्छा है कि यह शकुनि जहाँसे आया है, वहीं लौट जाय। भारत! इस तरह कौरवों तथा पाण्डवोंमें युद्धकी आग न भड़काओ॥१०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि द्यूतपर्वदल्लि विदुरहितवाक्य ऎन्नुव ऐवत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

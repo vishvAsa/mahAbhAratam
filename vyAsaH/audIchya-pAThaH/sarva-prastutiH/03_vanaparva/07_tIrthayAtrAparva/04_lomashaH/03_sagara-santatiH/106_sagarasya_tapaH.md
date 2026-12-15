@@ -14,6 +14,11 @@ title_full = "106 राजा सगरका सन्तानके लि�
 
 राजा सगरका संतानके लिये तपस्या करना और शिवजीके द्वारा वरदान पाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बहुकालद नंतर राजा भगीरथनु तन्न बंधुगळ कारणदिंद समुद्रक्कॆ अदर प्राकृतिक स्वरूपवन्नु कॊडुत्तानॆंदु ब्रह्मनु हेळुवुदु (1-2). युधिष्ठिरनु केळलु लोमशनु भगीरथन चरित्रॆयन्नु प्रारंभिसिदुदु (3-5). इक्ष्वाकुवंशद राजा सगरनु हरन प्रसाददिंद तन्न ऒब्बळु पत्नियल्लि ६०,००० पुत्रररन्नू इन्नॊब्बळल्लि ओर्व मगनन्नू पडॆदुदु (6-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "106 राजा सगरका सन्तानके लि�
 <details><summary>Ganguli</summary>
 
 "Lomasa said, 'Then gathered together, Brahma, the grandfather of men (thus) addressed, 'Go ye, O gods! whither your pleasure may lead you, or your desire conduct you.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “लोकपितामह ब्रह्मनु अल्लि सेरिद्द देवतॆगळिगॆ हेळिदनु: “विबुधरे! नीवॆल्लरू निमगिष्टवादल्लिगॆ होगि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +75,11 @@ _लोमशजी कहते हैं—_ राजन्! तब लोक
 It will take a long course of time for the ocean to resume its wonted state; the occasion will be furnished by the agnates of the great king Bhagiratha.' Hearing the words of the (universal) grandfather (Brahma), all the foremost gods went their way biding the day (when the ocean was to be filled again).'
 
 "Yudhishthira said, 'What was that occasion, O Saint? And how did the agnates of (Bhagiratha furnish the same)? And how was the ocean refilled by the interference of Bhagiratha?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महा कालद नंतर महाराज भगीरथनु तन्न बांधवर कारणदिंद समुद्रवु तन्न प्राकृतिक स्वरूपवन्नु पडॆयुवंतॆ माडुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -124,6 +139,11 @@ O Saint, who deemest thy religious practices as thy only treasure.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “ब्रह्मन्! मुने! बांधवरु अदक्कॆ हेगॆ कारणरादरु? भगीरथन परिश्रमदिंद समुद्रवु हेगॆ तुंबिकॊंडितु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं वै ज्ञातयो ब्रह्मन् कारणं चात्र किं मुने।  
@@ -147,6 +167,11 @@ _युधिष्ठिरने पूछा—_ ‘ब्रह्मन्!
 <details><summary>Ganguli</summary>
 
 O thou of the priestly class!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तपोधन! इदन्नु विस्तारवागि केळलु बयसुत्तेनॆ. विप्र! आ राजन उत्तम चरित्रॆयन्नु नीनु हेळु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -183,6 +208,11 @@ I wish to hear the account of the achievements of the king, narrated in detail b
 "Lomasa said, 'There was born in the family of the Ikshaku tribe, a ruler of the earth named Sagara, endued with beauty, and strength.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “धर्मराज महात्मनु हीगॆ हेळलु विप्रेंद्रनु महात्म सगरन महात्मॆयन्नु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु विप्रेन्द्रो धर्मराज्ञा महात्मना।  
@@ -207,6 +237,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “इक्ष्वाकुगळ कुलदल्लि सगर ऎंब हॆसरिन रूप, संपत्तु मत्तु बलान्वित राजनु जनिसिदनु. आ प्रतापवंतनिगॆ पुत्ररिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -233,6 +268,11 @@ _लोमशजी कहते हैं—_ राजन्! इक्ष्�
 And that same (king) of a dreaded name was sonless, O descendant of Bharata! And he carried havoc through the tribes of the Haihayas and the Talajanghas; brought under subjection the whole of the military caste; (and so) ruled over his own kingdom. And, O most praiseworthy of the descendants of Bharata!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अवनु हैहयरन्नु हॊरहॊट्टु, तालजंघरन्नु मत्तु इतर राजरन्नु वशीकरिसि तन्न राज्यवन्नु आळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हैहयान् समुत्साद्य तालजङ्घांश्च भारत।  
@@ -256,6 +296,11 @@ And that same (king) of a dreaded name was sonless, O descendant of Bharata! And
 <details><summary>Ganguli</summary>
 
 O chief of the Bharata race! he had two wives proud of their beauty and of their youth,--one a princess of the Vidarbha race, and the other of the royal line of Sivi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! भरतर्षभ! अवनिगॆ रूपयौवनदर्पितराद इब्बरु पत्नियरिद्दरु - विदर्भराजकुमारि मत्तु शिबिय मगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -285,6 +330,13 @@ O chief of the Bharata race! he had two wives proud of their beauty and of their
 <details><summary>Ganguli</summary>
 
 And, O chief of kings, that same ruler of men, betook himself to the mountain Kailasa, accompanied by both his wives, and with the desire of having a son became engaged in the practice of exceeding austere penances. And being engaged in the practice of rigid austerities, and (also) employed in the contemplation known by the name of Yoga, he obtained the sight of the magnanimous god with three eyes--the slayer of the demon called Tripura; the worker of blessings (for all beings); the (eternally) existent one; the ruling Being, the holder of the Pinaka bow; carrying in his hand his (well-known weapon)--the trident; the god of three eyes; the repository of (eternal) peace; the ruler of all those that are fierce; capable of assuming very many forms; and the lord of the goddess Uma. And that same ruler of men, of mighty arms, as soon as he beheld the god--that giver of boons--fell down at his feet, with both his queens, and proffered a prayer to have a son. And the god Siva, well pleased with him, spake (thus) to that most righteous of the rulers of men, attended by his two wives, saying, 'O lord of men! considering the (astrological) moment at which thou hast proffered thy prayer to me, sixty thousand sons, O foremost of choice men valorous and characterised by exceeding pride, will be born in one off thy two wives (here). But they all, O ruler of the earth, shall perish together.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! पुत्ररन्नु बयसिद आ नृपतियु तन्न इब्बरू पत्नियरॊंदिगॆ कैलास गिरियन्नु सेरि महा तपस्सन्नु आचरिसिदनु.
+
+योगसमन्वितनागि महातपस्सन्नु अवनु तपिसुत्तिरलु अल्लिगॆ महात्म, मुक्कण्ण, त्रिपुरमर्दन, शंकर, भव, ईश, शूलपाणि, पिनाकि, त्र्यंबक, उग्रेश, बहुरूपि, उमापति शिवनु बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -323,6 +375,13 @@ And, O chief of kings, that same ruler of men, betook himself to the mountain Ka
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ वरदनन्नु कंड तक्षण पत्नियर सहित आ महाबाहु नृपनु साष्टांग नमस्करिसि पुत्रनन्नु बेडिदनु.
+
+अवनिंद संतोषगॊंड हरनु भार्यॆयरॊंदिगिद्द नृपसत्तमनिगॆ हेळिदनु: “नृपते! नरोत्तम! नीनु याव मुहूर्तदल्लि नन्नल्लि वरवन्नु केळिकॊंडिद्दीयो अदरंतॆ निनगॆ अरवत्तु साविर शूरराद, समरदर्पित पुत्ररु निन्न पत्नियरल्लि ऒब्बळल्लि हुट्टुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तं दृष्ट्वैव वरदं पत्नीभ्यां सहितो नृपः।  
@@ -360,6 +419,11 @@ And, O chief of kings, that same ruler of men, betook himself to the mountain Ka
 In the other wife, (however), will be born a single valiant son, who will perpetuate thy race.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! आदरॆ अवरॆल्लरू ऒट्टिगे क्षयवन्नु हॊंदुवरु. इन्नॊब्ब पत्नियल्लि वंशवन्नु नडॆसिकॊंडु होगुव ऒब्बने शूरनु हुट्टुत्तानॆ.” हीगॆ हेळिद रुद्र शंकरनु अल्लिये अंतर्धाननादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्टिः पुत्रसहस्राणि शूराः परमदर्पिताः।  
@@ -391,6 +455,13 @@ In the other wife, (however), will be born a single valiant son, who will perpet
 <details><summary>Ganguli</summary>
 
 Having said this to him, the god Rudra (Siva) vanished from sight at that very spot, and that same king Sagara now came (back) to his own abode accompanied by his two wives, exceedingly delighted at heart (for what had happened) then. And, O most praiseworthy of the sons of Manu! (i.e., men), there the two lotus-eyed wives of him--the princess of Vidarbha and the princess of Sivi--came (erelong) to be with child. And afterwards, on the due day, the princess of Vidarbha brought forth (something) of the shape of a gourd and the princess of Sivi gave birth to a boy as beautiful as a god.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर राज सगरनु तन्न ईर्वरु पत्नियरॊंदिगॆ अतीव संतोषगॊंडु तन्न अरमनॆगॆ मरळिदनु.
+
+मनुजश्रेष्ठ! आग अवन ईर्वरु कमलेक्षणॆ भार्यॆयरु - वैदर्भि मत्तु शैभ्यॆ - गर्भिणियरादरु. कालांतरदल्लि वैदर्भिय गर्भदिंद चीनीकायियंतह पिंडवु हुट्टितु मत्तु शैभ्यॆयल्लि देवरूपि, कुमार पुत्रनु हुट्टिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -438,6 +509,13 @@ Having said this to him, the god Rudra (Siva) vanished from sight at that very s
 Then the ruler of the earth made up his mind to throw away the gourd,--when he heard (proceeding) from the sky a speech (uttered) in a grave and solemn voice, 'O king! do thou not be guilty of this hasty act; thou shouldst not abandon thy sons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु आ चीनीकायियन्नु (गर्भपिंडवन्नु) बिसाडलु मनस्सुमाडिदाग अंतरिक्षदिंद गंभीर ध्वनियल्लि वाणियॊंदु केळिसितु.
+
+“राजन्! दुडकबेड! निन्न पुत्ररन्नु त्यजिसबेड! ई चीनीकायियिंद बीजगळन्नु तॆगॆदु, ऒंदॊंदन्नू प्रत्येक तुप्प तुंबिद कॊडगळल्लि इट्टु जागरूकतॆयिंद कादिरिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथान्तरिक्षाच्छुश्राव वाचं गम्भीरनिःस्वनाम् ।  
@@ -466,6 +544,11 @@ Then the ruler of the earth made up his mind to throw away the gourd,--when he h
 Take out the seeds from the gourd and let them be preserved with care in steaming vessels partly filled with clarified butter. Then thou wilt get, O scion of Bharata's race! sixty thousand sons. O ruler of men! the great god (Siva) hath spoken that thy sons are to be born in this manner. Let not therefore thy mind be turned away therefrom.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर पार्थिव! अरवत्तु साविर पुत्ररन्नु पडॆयुत्तीयॆ. नराधिप! हीगॆये निन्न पुत्ररु जनिसबेकॆंदु महादेवनु निर्धरिसिद्दानॆ. बेरॆ याव कॆलस-योचनॆगळन्नू नीनु माडबारदु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पुत्रसहस्राणि षष्टिं प्राप्स्यसि पार्थिव।  
@@ -476,6 +559,11 @@ Take out the seeds from the gourd and let them be preserved with care in steamin
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘पृथ्वीपते! ऐसा करनेसे तुम्हें साठ हजार पुत्र प्राप्त होंगे। नरश्रेष्ठ! महादेवजीने तुम्हारे लिये इसी क्रमसे पुत्रजन्म होनेका निर्देश किया है; अतः तुम्हें कोई अन्यथा विचार नहीं होना चाहिये॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि सगरसंतति कथनदल्लि नूरानाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

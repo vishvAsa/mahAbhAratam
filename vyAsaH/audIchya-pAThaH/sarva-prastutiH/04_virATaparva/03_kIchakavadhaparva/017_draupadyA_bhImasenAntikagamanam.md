@@ -14,6 +14,11 @@ title_full = "017 द्रौपदीका भीमसेनके समी
 
 द्रौपदीका भीमसेनके समीप जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+रात्रि द्रौपदियु भीमसेननन्नु निद्दॆयिंद ऎब्बिसिदुदु (1-10). एकॆ दुःखिसुत्तिरुवॆयॆंदु भीमनु केळुवुदु (11-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "017 द्रौपदीका भीमसेनके समी
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Thus insulted by the Suta's son, that illustrious princess, the beautiful Krishna, eagerly wishing for the destruction of Virata's general, went to her quarters.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “सूतपुत्रनिंद पॆट्टुतिंद आ द्रुपदात्मजॆ, भामिनी राजपुत्रि कृष्णॆयु कोपदिंद उरियुत्ता, आ सेनापतिय वधॆयन्नु बयसुत्ता तन्न निवासक्कॆ होदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ And Drupada's daughter of dark hue and slender waist then performed her ablution
 "Vaisampayana continued, 'Then the chamber where Bhima slept, breathing hard like a lion, being filled with the beauty of Drupada's daughter and of the high-souled Bhima, blazed forth in splendour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ तनुमध्यमॆ कृष्णॆयु यथोचितवागि नीरिनिंद स्नानमाडि बट्टॆयन्नु तॊळॆदु, अळुत्तले - “ई दुःखवन्नु होगलाडिसलु नानु एनु माडलि? ऎल्लिगॆ होगलि? नन्न ई कार्यवन्नु हेगॆ नॆरवेरिसलि?” ऎंदु चिंतिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जगामावासमेवाथ सा तदा द्रुपदात्मजा।  
@@ -91,6 +106,11 @@ And Drupada's daughter of dark hue and slender waist then performed her ablution
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ चिंतिसुत्तिरुवाग अवळिगॆ भीमन नॆनपायितु. “ईग भीमनन्नु बिट्टरॆ बेरॆ यारू नन्न मनस्सिगॆ बेकागिरुवुदन्नु माडुववरिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +134,11 @@ And Drupada's daughter of dark hue and slender waist then performed her ablution
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग रात्रियल्लि बहुदुःखदिंद कूडिद मनस्सुळ्ळवळाद आ मनस्विनी नाथवती सती कृष्णॆयु तन्न हासिगॆयन्नु बिट्टु मेलॆद्दु रक्षणॆयन्नरसि ओडिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -223,6 +248,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 And Krishna of sweet smiles, finding Bhimasena in the cooking apartments, approached him with the eagerness of a three-year old cow brought up in the woods, approaching a powerful bull, in her first season, or of a she-crane living by the water-side approaching her mate in the pairing season.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वनदल्लि हुट्टिद मूरु वर्ष वयस्सिन सर्वश्वेतवर्णद हसुविनंतिद्द आ बॆळ्नगॆय पांचालियु हॆण्णानॆयु महागजवन्नु समीपिसुवंतॆ अडुगॆय मनॆयल्लिद्द भीमसेनन हत्तिर बंदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्या रूपेण सा शाला भीमस्य च महात्मनः ॥ ९ ॥  
@@ -266,6 +296,11 @@ And Krishna of sweet smiles, finding Bhimasena in the cooking apartments, approa
 <details><summary>Ganguli</summary>
 
 And the Princess of Panchala then embraced the second son of Pandu, even as a creeper embraces a huge and mighty Sala on the banks of the Gomati.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गोमती तीरदल्लि हूबिट्टु निंत महाशालवन्नु लतॆयु अप्पिकॊळ्ळुवंतॆ अवनन्नु आ सुंदरियु अप्पिकॊंडु, दुर्गम वनदल्लि हॆण्णुसिंहवॊंदु मलगिद सिंहवन्नु ऎच्चरिसुवंतॆ ऎच्चरिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -326,6 +361,11 @@ And embracing him with her arms, Krishna of faultless features awaked him as a l
 And embracing Bhimasena even as a she-elephant embraceth her mighty mate, the faultless Panchali addressed him in voice sweet as the sound of a stringed instrument emitting Gandhara note.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अनिंदितॆ पांचालियु ऒळ्ळॆय मूर्छनॆयुळ्ळ वीणॆय गांधारस्वरदंतॆ सवियाद ध्वनियिंद भीमसेननन्नु मातनाडिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनमुपाश्लिष्यद्धस्तिनीव महागजम् ।  
@@ -357,6 +397,13 @@ And embracing Bhimasena even as a she-elephant embraceth her mighty mate, the fa
 And she said, 'Arise, arise! Why dost thou, O Bhimasena, lie down as one dead? Surely, he that is not dead, never suffereth a wicked wretch that hath disgraced his wife, to live.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“एळु! ऎद्देळु! सत्तवनंतॆ एकॆ मलगिरुवॆ भीमसेन? बदुकिरुववन हॆंडतियन्नु अपमानिसिद पापियु जीविसिरबारदु.
+
+नन्न वैरि आ पापिष्ट सेनापतियु ई कॆलसवन्नु माडियू जीविसिरुवाग नीनु इंदु हेगॆ ताने निद्दॆ माडुत्तिरुवॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तिष्ठोत्तिष्ठ किं शेषे भीमसेन यथा मृतः।  
@@ -380,6 +427,15 @@ And she said, 'Arise, arise! Why dost thou, O Bhimasena, lie down as one dead? S
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजपुत्रियिंद ऎब्बिसल्पट्ट मेघसमाननाद अवनु सुप्पत्तिगॆय पर्यंकद मेलॆ निद्दॆयिंद ऎद्दु कुळितनु.
+
+नंतर आ कौरव्यनु राजपुत्रि प्रिय राणिगॆ केळिदनु: “हीगॆ अवसरदल्लि नन्न बळि बरलु कारणवेनु?
+
+निन्न बण्णवु स्वाभाविकवागिल्ल. कृशळागियू बिळिचिकॊंडवळागियू काणुत्तिरुवॆ. ऎल्लवन्नु विवरवागि तिळिसि हेळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -427,6 +483,11 @@ And she said, 'Arise, arise! Why dost thou, O Bhimasena, lie down as one dead? S
 And awakened by the princess, Bhima of mighty arms, then rose up, and sat upon his couch overlaid with a rich bed. And he of the Kuru race then addressed the princess--his beloved wife, saying, 'For what purpose hast thou come hither in such a hurry? Thy colour is gone and thou lookest lean and pale. Tell me everything in detail.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुखकरवागिरलि दुःखकरवागिरलि, प्रीतियिंद माडिद्दागिरलि अथवा द्वेषदिंद माडिद्दागिरलि यथावत्तागि ऎल्लवन्नू ननगॆ हेळु. केळिद नंतर मुंदिनद्दर कुरितु योचिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखं वा यदि वा दुःखं द्वेष्यं वा यदि वा प्रियम्।  
@@ -457,6 +518,11 @@ And awakened by the princess, Bhima of mighty arms, then rose up, and sat upon h
 I must know the truth. Whether it be pleasurable or painful, agreeable, or disagreeable, tell me all. Having heard everything, I shall apply the remedy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णे! नाने निन्न ऎल्ल कार्यगळल्लि विश्वासदल्लिरुववनु. नानादरो पुनः पुनः निन्नन्नु आपत्तुगळिंद पारुमाडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमेव हि ते कृष्णे विश्वास्यः सर्वकर्मसु।  
@@ -482,6 +548,11 @@ I must know the truth. Whether it be pleasurable or painful, agreeable, or disag
 I alone, O Krishna, am entitled to thy confidence in all things, for it is I who deliver thee from perils again and again! Tell me quickly what is thy wish, and what is the purpose that is in thy view, and return thou to thy bed before others awake.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु याव कॆलसद कुरितु हेळबेकॆंदिरुवॆयो अदन्नु बेगने हेळि इतररु यारू एळुवुदर मॊदले निन्न मलगुव कोणॆगॆ होगु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शीघ्रमुक्त्वा यथाकामं यत् ते कार्यं विवक्षितम्।  
@@ -491,6 +562,11 @@ I alone, O Krishna, am entitled to thy confidence in all things, for it is I who
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘अतः जैसी तुम्हारी रुचि हो और जिस कार्यके लिये कुछ कहना चाहती हो, उसे शीघ्र कहकर पहले ही अपने शयनगृहमें चली जाओ, जिससे दूसरे किसीको इसका पता न चल सके’॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराटपर्वदल्लि कीचकवधपर्वदल्लि द्रौपदीभीमसंवाददल्लि हदिनारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

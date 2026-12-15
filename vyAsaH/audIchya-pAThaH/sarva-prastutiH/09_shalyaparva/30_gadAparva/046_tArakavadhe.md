@@ -14,6 +14,11 @@ title_full = "046 मातृकाओंका परिचय तथा स�
 
 मातृकाओंका परिचय तथा स्कन्ददेवकी रणयात्रा और उनके द्वारा तारकासुर, महिषासुर आदि दैत्योंका सेनासहित संहार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मातृगणगळ वर्णनॆ (1-40). स्कंदनिंद तारकासुर-महिषासुरर संहार (41-95).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "046 मातृकाओंका परिचय तथा स�
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "Listen now to the large bands of the mothers, those slayers of foes, O hero, that became the companions of Kumara, as I mention their names.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! वीर! कुमारन अनुचरराद मत्तु राक्षसगणगळन्नु संहरिसिद मातृगणगळ कुरितु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _वैशम्पायनजी कहते हैं—_ वीर नर�
 <details><summary>Ganguli</summary>
 
 Listen, O Bharata, to the names of those illustrious mothers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! यारिंद ई चराचर लोकगळु व्याप्तवागियो आ यशस्विनी-कल्याणी मातृगळ हॆसरुगळन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -148,6 +163,11 @@ Capable of granting boons and of travelling at will, they were always cheerful. 
 Of charming and delightful features, they were beautiful like the asuras. In voice they resembled the kokila and in prosperity they resembled the Lord of Treasures. In battle, their energy resembled that of Shakra. In splendour they resembled fire. In battle they always inspired their foes with terror. Capable of assuming any form at will, in fleetness they resembled the very wind. Of inconceivable might and energy, their prowess also was inconceivable.
 
 They have their abodes on trees and open spots and crossings of four roads. They live also in caves and crematoriums, mountains and springs. Adorned with diverse kinds of ornaments, they wear diverse kinds of attire, and speak diverse languages.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभावती, विशालाक्षी, पालिता, गोनसी, श्रीमती, बहुला, बहुपुत्रिका, अप्सुजाता, गोपाली, बृहदंबालिका, जयावती, मालतिका, ध्रुवरत्ना, भयंकरी, वसुदामा, सुदामा, विशोका, नंदिनी, एकचूडा, महाचूडा, चक्रनेमि, उत्तेजनी, जयत्सेना, कमलाक्षी, शोभना, शत्रुंजया, क्रोधना, शलभी, खरी, माधवी, शुभवक्त्रा, तीर्थनेमि, गीतप्रिया, कल्याणी, कद्रुला, अमिताशना, मेघस्वना, भोगवती, सुभ्रू, कनकावती, अलाताक्षी, वीर्यवती, विद्युज्जिह्वा, पद्मावती, सुनक्षत्रा, कंदरा, बहुयोजना, संतानिका, कमला, महाबला, सुदामा, बहुदामा, सुप्रभा, यशस्विनी, नृत्यप्रिया, शतोलूखलमेखल, शतघंटा, शतानंदा, भगनंदा, भामिनी, वपुष्मती, चंद्रशीता, भद्रकाली, संकारिका, निष्कुटिका, भ्रमा, चत्वरवासिनी, सुमंगला, स्वस्तिमती, वृद्धिकामा, जयप्रिया, धनदा, सुप्रसादा, भवदा, जलेश्वरी, एडी, भेडी, समेडी, वेतालजननी, कंडूती, कालिका, देवमित्रा, लंबसी, केतकी, चित्रसेना, बला, कुक्कुटिका, शंखनिका, जर्जरिका, कुंडारिका, कोकलिका, कंडरा, शतोदरी, उत्क्राथिनी, जरेणा, महावेगा, कंकणा, मनोजवा, कंटकिनी, प्रघसा, पूतना, खशया, चुर्व्युटी, वामा, क्रोशनाथ, तडित्प्रभा, मंडोदरी, तुंडा, कोटरा, मेघवासिनी, सुभगा, लंबिनी, लंबा, वसुचूडा, विकत्थनी, ऊर्ध्ववेणीधरा, पिंगाक्षी, लोहमेखला, पृथुवक्त्रा, मधुरिका, मधुकुंभा, पक्षालिका, मंथनिका, धमधमा, खंडखंडा, पूषणा, मणिकुंडला, अमोचा, लंबपयोधरा, वेणुवीणाधरा, पिंगाक्षी, लोहमेखला, शशोलूकमुखी, कृष्णा, खरजंघा, महाजवा, शिशुमारमुखी, श्वेता, लोहिताक्षी, विभीषणा, जटालिका, कामचरी, दीर्घजिह्वा, बलोत्कटा, कालेडिका, वामनिका, मुकुटा, लोहिताक्षी, महाकाया, हरिपिंडी, एकाक्षरा, सुकुसुमा, कृष्णकर्णी, क्षुरकर्णी, चतुष्कर्णी, कर्णप्रावरणा, चतुष्पथनिकेता, गोकर्णी, महिषानना, खरकर्णी, महाकर्णी, भेरीस्वनमहास्वना, शंखकुंभस्वना, भंगदा, महाबला, गणा, सुगणा, कामदा, चतुष्पथरता, भूतितीर्था, अन्यगोचरा, पशुदा, वित्तदा, सुखदा, पयोदा, गोमहिषदा, सुविषाणा, प्रतिष्ठा, सुप्रतिष्ठा, रोचमाना, सुरोचना, गोकर्णी, सुकर्णी, ससिरा, स्थेरिका, एकचक्रा, मेघरवा, मेघमाला, विरोचना.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -288,6 +308,11 @@ These and many other tribes (of the mothers), all capable of inspiring foes with
 The adorable chastiser of Paka, O tiger among kings, gave unto Guha (Kartikeya) a dart for the destruction of the enemies of the gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! इवरु मत्तु इन्नू अनेक सहस्र नानारूपी मातृगळु कार्तिकेयन अनुयायिगळागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एताश्चान्याश्च बहवो मातरो भरतर्षभ ॥ ३० ॥  
@@ -314,6 +339,11 @@ The adorable chastiser of Paka, O tiger among kings, gave unto Guha (Kartikeya) 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अवर उगुरुगळु दीर्घवागिद्दवु, हल्लुगळु दीर्घवागिद्दवु, मुखगळू दीर्घवागिद्दवु. अवरु सुंदरियरू, मधुररू, यौवनस्थरू, स्वलंकृतरू आगिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +374,13 @@ The adorable chastiser of Paka, O tiger among kings, gave unto Guha (Kartikeya) 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महात्मॆगळिंद संयुक्तरागिद्दरु. बेकाद रूपगळन्नु धरिसबल्लवरागिद्दरु, देहगळल्लि मांसगळे इरलिल्ल. बिळुपागि बंगारद कांतियन्नु हॊंदिद्दरु.
+
+भरतर्षभ! कॆलवरु कप्पुमोडगळ कांतियुक्तरागिद्दरॆ, इन्नु कॆलवरु हॊगॆ मत्तु कॆंपु बण्णगळन्नु हॊंदिद्दरु. आ महाभागॆयर कूदलुगळु उद्दवागिद्दवु, मत्तु अवरु बिळिय वस्त्रगळन्नु धरिसिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्मांसगात्र्यः श्वेताश्च तथा काञ्चनसंनिभाः।  
@@ -364,6 +401,11 @@ The adorable chastiser of Paka, O tiger among kings, gave unto Guha (Kartikeya) 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु तलॆगूदलन्नु मेलक्कॆ कट्टिद्दरु. कण्णुगळु कंदुबण्णद्दागिद्दवु. उद्दवाद ऒड्याणगळन्नु धरिसिद्दरु. कॆलवरिगॆ नीळवाद हॊट्टॆ, नीळवाद किविगळु मत्तु नीळवाद मॊलॆगळिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरुणाभा महाभोगा दीर्घकेश्यः सिताम्बराः।  
@@ -383,6 +425,11 @@ The adorable chastiser of Paka, O tiger among kings, gave unto Guha (Kartikeya) 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रक्ताक्षियरू, रक्तवर्णदवरू आगिद्दरु. इन्नु कॆलवर कण्णुगळु हसिरुबण्णद्दागिद्दवु. वरगळन्नीयुव अवरु बेकादल्लिगॆ होगुववरू नित्य प्रमोददल्लिरुववरू आगिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +454,11 @@ The adorable chastiser of Paka, O tiger among kings, gave unto Guha (Kartikeya) 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! भरतर्षभ! आ महाबलरु यम-रुद्र-सोम-कुबेर-वरुण-महेंद्र-अग्नि-वायु-कुमार-ब्रह्मर शक्तिगळन्नु हॊंदिद्दरु. रूपदल्लि अप्सरॆयरिगॆ समनागिद्दरु मत्तु वेगदल्लि वायुविगॆ समनागिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +493,11 @@ The adorable chastiser of Paka, O tiger among kings, gave unto Guha (Kartikeya) 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु मातिनल्लि कोगिलॆगळंतॆ, संपत्तिनल्लि कुबेरनंतॆ, वीर्यदल्लि शक्रनंतॆ, कांतियल्लि अग्नियंतॆ इद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -493,6 +550,11 @@ That dart produces a loud whiz and is adorned with many large bells.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु वृक्षगळल्लियू, मनॆय मुंबागद अंगळगळल्लियू, नाल्कु दारिगळु सेरुव चौकगळल्लियू, गुहॆगळल्लियू, श्मशानगळल्लियू, पर्वतगळल्लियू, झरिगळु हरियुवल्लियू वासमाडुवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अचिन्त्यबलवीर्याश्च तथाचिन्त्यपराक्रमाः ।  
@@ -522,6 +584,11 @@ That dart produces a loud whiz and is adorned with many large bells.
 <details><summary>Ganguli</summary>
 
 Possessed of great splendour, it seemed to blaze with light.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानाभरणगळन्नु धरिसिद्दरु. हागॆये नाना मालॆ-वस्त्रगळन्नु धरिसिद्दरु. नाना विचित्र वेषगळन्नु धरिसिद्द अवरु नाना भाषॆगळल्लि मातनाडुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -556,6 +623,11 @@ Possessed of great splendour, it seemed to blaze with light.
 And Indra also gave him a banner effulgent as the morning sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवरु मत्तु इन्नू अनेक शत्रुभयंकर गणगळु त्रिदशेंद्रन सम्मतियंतॆ महात्म स्कंदनन्नु बंदु सेरिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानाविचित्रवेषाश्च नानाभाषास्तथैव च ।  
@@ -583,6 +655,11 @@ And Indra also gave him a banner effulgent as the morning sun.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! राजशार्दूल! अनंतर सुरद्वेषिगळ विनाशक्कागि भगवान् पाकशासननु गुहनिगॆ शक्तियन्नू, बिळी प्रभॆयिंद बॆळगुत्तिद्द महाध्वनिय महाघंटवन्नू, उदयिसुव सूर्यन बण्णद पताकॆयन्नू कॊट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -612,6 +689,11 @@ And Indra also gave him a banner effulgent as the morning sun.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पशुपतियू कूड आ सर्वभूतगळ महासेनॆगॆ उग्रवू तपोवीर्यबलान्वितवू आद नाना आयुधगळन्नित्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -681,6 +763,11 @@ Shiva gave him a large army, exceedingly fierce and armed with diverse kinds of 
 Uma gave him two pieces of cloth of effulgence like that of the Sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विष्णुवु बलवन्नु वर्धिसुव वैजयंती मालॆयन्नु कॊट्टनु. उमॆयु सूर्यप्रभॆयुळ्ळ निर्मल वस्त्रगळन्नित्तळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विष्णुर्ददौ वैजयन्तीं मालां बलविवर्धिनीम्।  
@@ -704,6 +791,11 @@ Uma gave him two pieces of cloth of effulgence like that of the Sun.
 <details><summary>Ganguli</summary>
 
 With great pleasure Ganga gave unto Kumara a celestial water-pot, begotten of amrita, and Brihaspati gave him a sacred stick.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंगॆयु अमृतवन्नु नीडुव उत्तम कमंडलुवन्नु, मत्तु बृहस्पतियु दंडवन्नु प्रीतियिंद कुमारनिगॆ कॊट्टरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -731,6 +823,11 @@ With great pleasure Ganga gave unto Kumara a celestial water-pot, begotten of am
 Garuda gave him his favourite son, a peacock of beautiful feathers. Aruna gave him a cock of sharp talons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गरुडनु प्रीतिय पुत्र, बण्णबण्णद गरिगळ मयूरनन्नु मत्तु अरुणनु कॆंपु पुच्चद, पंजुगळे आयुधवागिद्द हुंजवन्नु नीडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गरुडो दयितं पुत्रं मयूरं चित्रबर्हिणम्।  
@@ -755,6 +852,11 @@ Garuda gave him his favourite son, a peacock of beautiful feathers. Aruna gave h
 <details><summary>Ganguli</summary>
 
 The royal Varuna gave him a snake of great energy and might. The lord Brahma gave unto that god devoted to Brahman a black deer-skin. And the Creator of all the worlds also gave him victory in all battles.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजा! वरुणनु बलवीर्यसमान्वित पाशवन्नू हागॆये प्रभु लोकभावन ब्रह्मनु आ ब्रह्मण्यनिगॆ कृष्णाजिनवन्नू समरदल्लि जयवन्नू नीडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -789,6 +891,11 @@ The royal Varuna gave him a snake of great energy and might. The lord Brahma gav
 Having obtained the command of the celestial forces, Skanda looked resplendent like a blazing fire of bright flames.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवगणद सेनापत्यवन्नु पडॆद स्कंदनु ऎरडने पावकनो ऎन्नुवंतॆ तेजस्सिनिंद प्रज्वलिसि शोभिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैनापत्यमनुप्राप्य स्कन्दो देवगणस्य ह ॥ ५३ ॥  
@@ -818,6 +925,11 @@ Having obtained the command of the celestial forces, Skanda looked resplendent l
 <details><summary>Ganguli</summary>
 
 Accompanied by those companions and the mothers, he proceeded for the destruction of the daityas, gladdening all the foremost of the gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग पारिषदरु मत्तु मातृगणगळिंद समावृतवाद आ नैऋती सेनॆयु गंटॆगळु मत्तु हाराडुत्तिद्द ध्वजगळिंद, भेरी-शंखगळ ध्वनिगळिंद कूडि भयंकरवागित्तु. आयुध-पताकॆगळिंद कूडिद आ सेनॆयु नक्षत्रगळिंद कूडिद शरत्कालद आकाशदंतॆ प्रकाशिसुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -890,6 +1002,11 @@ Then that vast assemblage of celestials and diverse kinds of creatures began che
 And they also played on their patahas and jharjharas and krikacas and cow-horns and adambaras and gomukhas and dindimas of loud sound.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग देवसेनॆ मत्तु भूतसेनागणगळु अव्यग्र महास्वन भेरी-शंख-पटह-झर्झर-कृकच-गीविषाणिक-आडंबर-गोमुख-डिंडिमगळन्नु बारिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो देवनिकायास्ते नानाभूतगणास्तथा ।  
@@ -919,6 +1036,11 @@ All the gods, with Vasava at their head, praised Kumara. The celestials and the 
 Well-pleased (with these attentions) Skanda granted a boon unto all the gods, saying, 'I shall slay all your foes,' then, that is, that desire to slay you.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासवनॊंदिगॆ सर्वदेवतॆगळू कुमारनन्नु स्तोत्रमाडिदरु. देव-गंधर्व-अप्सरगणगळु नृत्यमाडिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुष्टुवुस्ते कुमारं तु सर्वे देवाः सवासवाः।  
@@ -944,6 +1066,11 @@ Well-pleased (with these attentions) Skanda granted a boon unto all the gods, sa
 Having obtained this boon from that best of gods, the illustrious celestials regarded their foes to be already slain. After Skanda had granted that boon, a loud sound arose from all those creatures inspired with joy, filling the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग प्रीतनाद महासेननु त्रिदशरिगॆ “निम्मन्नु वधिसलु बयसिरुव रिपुगळन्नु समरदल्लि संहरिसुत्तेनॆ!” ऎंदु वरवन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रीतो महासेनस्त्रिदशेभ्यो वरं ददौ।  
@@ -967,6 +1094,11 @@ Having obtained this boon from that best of gods, the illustrious celestials reg
 <details><summary>Ganguli</summary>
 
 Accompanied by that vast host, Skanda then set out for the destruction of the daityas and the protection of the denizens of heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ विबुधसत्तमनिंद वरवन्नु पडॆद महात्म देवतॆगळु प्रीतात्मरागि रिपुगळु हतरादरॆंदे तिळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -995,6 +1127,11 @@ Accompanied by that vast host, Skanda then set out for the destruction of the da
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महात्मनु आ वरवन्नु नीडलु सर्व भूतसंघगळू हर्षनादगैयलु अदु मूरु लोकगळन्नू तुंबितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषां भूतसंघानां हर्षान्नादः समुत्थितः।  
@@ -1020,6 +1157,11 @@ Accompanied by that vast host, Skanda then set out for the destruction of the da
 Exertion, and Victory, and Righteousness, and Success, and Prosperity, and Courage, and the Scriptures (in their embodied forms) proceeded in the van of Kartikeya's army, O king!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महासेनॆयिंद आवृतनागि महासेननु युद्धदल्लि दैत्यरन्नु वधिसलु मत्तु दिवौकसरन्नु रक्षिसलु हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स निर्ययौ महासेनो महत्या सेनया वृतः।  
@@ -1039,6 +1181,11 @@ Exertion, and Victory, and Righteousness, and Success, and Prosperity, and Coura
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! व्यवसाय, जय, धर्म, सिद्धि, लक्ष्मि, धृति, स्मृतिगळु महासेनन सेनॆय मुंदॆ नडॆदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1071,6 +1218,11 @@ Exertion, and Victory, and Righteousness, and Success, and Prosperity, and Coura
 <details><summary>Ganguli</summary>
 
 With that terrible force, which was armed with lances, mallets, blazing brands, maces, heavy clubs, arrows, darts and spears, and which was decked with beautiful ornaments and armour, and which uttered roars like those of a proud lion, the divine Guha set out.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शूल-मुद्गर-गदॆ-मुसल-नाराच-शक्ति-तोमरगळन्नु हिडिदु दृप्तरागि सिंहनादगैयुत्ता गर्जिसुत्ता आ भयंकर सेनॆयॊंदिगॆ देव गुहनु प्रयाणिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1108,6 +1260,11 @@ With that terrible force, which was armed with lances, mallets, blazing brands, 
 Beholding him, all the daityas, rakshasas and danavas, anxious with fear, fled away on all sides. Armed with diverse weapons, the celestials pursued them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु नोडि सर्व दैत्य-राक्षस-दानवरू भयोद्विग्नरागि सर्व दिक्कुगळल्लियू ओडतॊडगिदरु. देवतॆगळु विविध आयुधगळन्नु हिडिदु अवरन्नु बॆन्नट्टि होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्वा सर्वदैतेया राक्षसा दानवास्तथा।  
@@ -1135,6 +1292,11 @@ Beholding him, all the daityas, rakshasas and danavas, anxious with fear, fled a
 Seeing (the foe flying away), Skanda, endued with energy and might, became inflamed with wrath. He repeatedly hurled his terrible weapon, the dart (he had received from Agni). The energy that he then displayed resembled a fire fed with libations of clarified butter. While the dart was repeatedly hurled by Skanda of immeasurable energy, meteoric flashes, O king, fell upon the Earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवरन्नु नोडि क्रुद्धनागि तेजोबलान्वित भगवान् स्कंदनु पुनः पुनः भयंकर शक्त्यास्त्रवन्नु प्रकटिसि हविस्सन्नु पडॆद अग्नियु हेगो हागॆ आत्मतेजस्सन्नु प्रकटिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्यद्रवन्त देवास्तान् विविधायुधपाणयः ।  
@@ -1156,6 +1318,11 @@ Seeing (the foe flying away), Skanda, endued with energy and might, became infla
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! अमिततेजस्वि स्कंदन आ शक्त्यास्त्रवु उल्कॆयंतॆ उरियुत्ता वसुधातलदल्लि बिद्दितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1182,6 +1349,11 @@ Seeing (the foe flying away), Skanda, endued with energy and might, became infla
 Thunderbolts also, with tremendous noise, fell upon the earth. Everything became as frightful O king, as it becomes on the day of universal destruction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! अंतकाल समयदल्लि महाशब्धदॊंदिगॆ सिडिलु बीळुवंतॆ आग भयंकर गर्जनॆयॊंदिगॆ सिडिलुगळु भूमिय मेलॆ बिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संह्रादयन्तश्च तथा निर्घाताश्चापतन् क्षितौ।  
@@ -1205,6 +1377,11 @@ Thunderbolts also, with tremendous noise, fell upon the earth. Everything became
 <details><summary>Ganguli</summary>
 
 When that terrible dart was once hurled by the son of Agni, millions of darts issued from it, O bull of Bharata's race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अग्निपुत्रनु ऒंदॊंदु बारि घोर शक्तियन्नु प्रयोगिसिदागलू अदरिंद कोटि कोटि शक्तिगळु हॊरबरुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1237,6 +1414,11 @@ When that terrible dart was once hurled by the son of Agni, millions of darts is
 <details><summary>Ganguli</summary>
 
 The puissant and adorable Skanda, filled with joy, at last slew Taraka, the chief of the daityas, endued with great might and prowess, and surrounded (in that battle) by a 100,000 heroic and mighty daityas. He then, in that battle, slew Mahisha who was surrounded by eight padmas of daityas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवान् प्रभुवु संग्रामदल्लि शक्त्यास्त्रदिंद बलिष्ठराद ऒंदु लक्ष दैत्यरिंद आवृतनाद तारकनॆंब हॆसरिन महाबलपराक्रमि दैत्येंद्रनन्नु संहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1273,6 +1455,13 @@ The puissant and adorable Skanda, filled with joy, at last slew Taraka, the chie
 He next slew Tripada who was surrounded by a 1,000 ajutas of daityas. The puissant Skanda then slew Hradodara, who was surrounded by ten nikharvas of daityas, with all his followers armed with diverse weapons. Filling the ten points of the compass, the followers of Kumara, O king, made a loud noise while those daityas were being slain, and danced and jumped and laughed in joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक अवनु ऎंटु पद्म संख्यात दैत्यरिंद परिवृतनागिद्द महिषनन्नू रणदल्लि वधिसिदनु. अनंतर हत्तु लक्ष असुररिंद आवृतनागिद्द त्रिपादनन्नू संहरिसिदनु.
+
+ईश्वरनु विविध आयुधगळन्नु हिडिदिद्द हत्तु निखर्व अनुचररॊंदिगॆ ह्रदोदरनन्नू संहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महिषं चाष्टभिः पद्मैर्वृतं संख्ये निजघ्निवान् ॥ ७४ ॥  
@@ -1304,6 +1493,11 @@ He next slew Tripada who was surrounded by a 1,000 ajutas of daityas. The puissa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! शत्रुगळु वधिसल्पडलु कुमारन अनुचररु हत्तु दिक्कुगळन्नू मॊळगिसुवंतॆ विपुल सिंहनादगैदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथाकुर्वन्त विपुलं नादं वध्यत्सु शत्रुषु ॥ ७६ ॥  
@@ -1332,6 +1526,11 @@ He next slew Tripada who was surrounded by a 1,000 ajutas of daityas. The puissa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! सर्वत्र पसरिसुत्तिद्द शक्त्यास्त्रद महाज्वालॆयिंद सहस्रारु दैत्यरु भस्मीभूतरादरु. इतररु स्कंदन सिंहनाददिंदले नाशहॊंदिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1384,6 +1583,11 @@ Thousands of daityas, O king, were burnt with the flames that issued from Skanda
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवु सुरद्विषरु पाताकॆय हाराडुविकॆगॆ सिलुकि हतरादरु. कॆलवरु घंटारववन्नु केळिये वसुधातलदल्लि बिद्दरु. इन्नु कॆलवरु आयुधप्रहरगळिंद छिन्नरागि प्राणतॊरॆदु बिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केचिद् घण्टारवत्रस्ता निषेदुर्वसुधातले ।  
@@ -1415,6 +1619,11 @@ Thousands of daityas, O king, were burnt with the flames that issued from Skanda
 Many were slain by his roars alone.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ महाबल वीर कार्तिकेयनु समरदल्लि अनेक बलवान् सुरद्वेषी आततायिगळन्नु संहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सुरद्विषोऽनेकान् बलवानाततायिनः ।  
@@ -1438,6 +1647,11 @@ Many were slain by his roars alone.
 <details><summary>Ganguli</summary>
 
 Some amongst the foes of the gods, struck with banners, were slain. Some, frightened by the sounds of bells, fell down on the surface of the Earth. Some, mangled with weapons, fell down, deprived of life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग दैत्य बलिय पुत्र बाणनॆंब महाबलनु क्रौंचपर्वतवन्नेरि देवसंघगळन्नु बाधिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1467,6 +1681,11 @@ In this way the heroic and mighty Kartikeya slew innumerable foes of the gods po
 Then Bali's son Vana of great might, getting upon the Kraunca mountain, battled with the celestial host. Possessed of great intelligence, the great generalissimo Skanda rushed against that foe of the gods. From fear of Kartikeya, he took shelter within the Kraunca mountain. Inflamed with rage, the adorable Kartikeya then pierced that mountain with that dart given him by Agni.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उदारधी महासेननु आ सुरशत्रुवन्नु हिंबालिसि होगलु कार्तिकेयन भयदिंद अवनु क्रौंचवन्ने मॊरॆहॊक्कनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमभ्ययान्महासेनः सुरशत्रुमुदारधीः ।  
@@ -1490,6 +1709,11 @@ Then Bali's son Vana of great might, getting upon the Kraunca mountain, battled 
 <details><summary>Ganguli</summary>
 
 The mountain was called Kraunca (crane) because of the sound it always produced resembled the cry of a crane.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग महाकुपितनाद भगवान् कार्तिकेयनु अग्नियु कॊट्टिद्द शक्तियिंद क्रौंचपक्षिगळ निनादगळिंद तुंबिद्द क्रौंचपर्वतवन्ने सीळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1519,6 +1743,11 @@ The mountain was called Kraunca (crane) because of the sound it always produced 
 <details><summary>Ganguli</summary>
 
 That mountain was variegated with shala trees. The apes and elephants on it were affrighted. The birds that had their abode on it rose up and wheeled around in the welkin. The snakes began to dart down its sides. It resounded also with the cries of leopards and bears in large numbers that ran hither and thither in fear. Other forests on it rang with the cries of hundreds upon hundreds of animals. Sharabhas and lions suddenly ran out. In consequence of all this that mountain, though it was reduced to a very pitiable plight, still assumed a very beautiful aspect.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशालवृक्षगळिंद हच्चहसिरागिद्द आ पर्वतदल्लि वासिसुत्तिद्द वानररु मत्तु आनॆगळु नडुगिदवु. भयगॊंड पक्षिगळु हारिदवु. हावुगळु बिद्दवु. लक्षानुगट्टलॆ गोलांगूल कपिगळु मत्तु करडिगळु चीत्करिसि कूगुत्ता ओडिहोगुत्तिद्दाग अवुगळ चीत्कारवु पर्वतदल्लि प्रतिध्वनिसिदवु. शोचनीय दशॆयन्नु हॊंदिद्दरू आ पर्वतवु राराजिसुत्तित्तु. अदर शृंगदल्लि वासिसुत्तिद्द विद्याधररु आकाशक्कॆ हारिदरु. शक्तिय पतनदिंद उद्विग्नराद किन्नररू मेलॆ हारिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1580,6 +1809,11 @@ The vidyadharas dwelling on its summits soared into the air. The kinnaras also b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग विचित्राभरण मालॆगळन्नु धरिसिद्द नूरारु सहस्रारु दैत्यरु उरियुत्तिद्द आ श्रेष्ठ पर्वतदिंद हॊरबिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दैत्या विनिष्पेतुः शतशोऽथ सहस्रशः।  
@@ -1600,6 +1834,11 @@ The vidyadharas dwelling on its summits soared into the air. The kinnaras also b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुमारन अनुचररु अवरन्नु आक्रमिसि युद्धदल्लि संहरिसिदरु. परवीरह पावकियु शक्तियिंद क्रौंचवन्नु तुंडुमाडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1628,6 +1867,11 @@ The vidyadharas dwelling on its summits soared into the air. The kinnaras also b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्नन्नु ताने ऒब्बनागियू अनेकनागियू माडिकॊंडु महात्मनु रणदल्लि शक्तियन्नु प्रयोगिसुत्तिरलु पुनः पुनः बंदु अदु अवन कैसेरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बिभेद क्रौञ्चं शक्त्या च पावकिः परवीरहा ॥ ९१ ॥  
@@ -1655,6 +1899,11 @@ The vidyadharas dwelling on its summits soared into the air. The kinnaras also b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति प्रभावशालि भगवान् पावकियु मत्तॊम्मॆ क्रौंचवन्नु ऒडॆयलु नूरारु दैत्यरु हतरादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1685,6 +1934,11 @@ The vidyadharas dwelling on its summits soared into the air. The kinnaras also b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर विबुधद्वेषिगळन्नु संहरिसि भगवान् देवनु विबुधरिंद स्तुतिसल्पट्टु परम हर्षितनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1718,6 +1972,11 @@ The vidyadharas dwelling on its summits soared into the air. The kinnaras also b
 The daityas then, by hundreds and thousands, came out of that blazing mountain, all clad in beautiful ornaments and garlands.
 
 The followers of Kumara, prevailing over them in battle, slew them all.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! भारत! आग दुंदुभि-शंखगळु मॊळगिदवु. देवस्त्रीयरु मेलिंद अनुत्तम पुष्पवृष्टियन्नु सुरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1756,6 +2015,11 @@ The adorable Skanda, inflamed with rage, quickly slew the son of daitya chief (B
 After the Kraunca mountain had been pierced and after the son of Canda had been slain, drums were beaten, O king, and conchs were blown. The celestial ladies rained floral showers in succession upon that divine lord of yogis. Auspicious breezes began to blow, bearing celestial perfumes. The gandharvas hymned his praises, as also great rishis always engaged in the performance of sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मारुतनु पुण्य दिव्यगंधगळन्नु हॊत्तु बीसिदनु. गंधर्वरु मत्तु यज्ञपरायण महर्षिगळु अवनन्नु स्तुतिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्यगन्धमुपादाय ववौ पुण्यश्च मारुतः।  
@@ -1779,6 +2043,11 @@ After the Kraunca mountain had been pierced and after the son of Canda had been 
 <details><summary>Ganguli</summary>
 
 Some speak of him as the puissant son of the Grandsire, Sanat-kumara, the eldest of all the sons of Brahma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु आ प्रभुवन्नु पितामहन सुतनॆंदू ऎल्लरिगू मॊदलु ब्रह्मयोनियल्लि हुट्टिद सनत्कुमारनॆंदू हेळुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1811,6 +2080,11 @@ Some speak of him as the puissant son of the Grandsire, Sanat-kumara, the eldest
 Some speak of him as the son of Maheshvara, and some as that of Agni. Some again describe him as the son of Uma or of the Krittikas or of Ganga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु अवनन्नु महेश्वर सुतनॆंदू कॆलवरु विभावसुविन पुत्रनॆंदु, उमॆ, कृत्तिकरु मत्तु गंगॆय पुत्रनॆंदू हेळुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केचिन्महेश्वरसुतं केचित् पुत्रं विभावसोः।  
@@ -1834,6 +2108,11 @@ Some speak of him as the son of Maheshvara, and some as that of Agni. Some again
 <details><summary>Ganguli</summary>
 
 Hundreds and thousands of people speak of that Lord of yogis of blazing form and great might, as the son of one of those, or of either of two of those, or of any one of four of those.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+योगिगळ ईश्वरनाद आ देव महाबलनन्नु ऒब्बनन्नागियू, इब्बरन्नागियू, नाल्वरन्नागियू, नूरारु सहस्रारु रूपगळल्लि काणुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1861,6 +2140,11 @@ Hundreds and thousands of people speak of that Lord of yogis of blazing form and
 I have thus told thee, O king, everything about the installation of Kartikeya. Listen now to the history of the sacredness of that foremost of tirthas on the Sarasvati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कार्तिकेयन अभिषेकक्कॆ संबंधिसिदंतॆ हेळियायितु. ईग सरस्वती तीरद तीर्थगळ पुण्यतॆगळ कुरितु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते कथितं राजन् कार्तिकेयाभिषेचनम्।  
@@ -1884,6 +2168,11 @@ I have thus told thee, O king, everything about the installation of Kartikeya. L
 <details><summary>Ganguli</summary>
 
 That foremost of tirthas, O monarch, after the enemies of the gods had been slain, became a second heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! कुमारनिंद सुरशत्रुगळु हतरागलु आ श्रेष्ठ तीर्थवु इन्नॊंदु स्वर्गदंतॆये आयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1911,6 +2200,11 @@ That foremost of tirthas, O monarch, after the enemies of the gods had been slai
 The puissant son of Agni gave unto each of the foremost ones among the celestials diverse kinds of dominion and affluence and at last the sovereignty of the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिद्द पावकात्मज ईशनु ऐश्वर्यगळन्नु प्रत्येक प्रत्येकवागि नैरृतने मॊदलाद लोकपालकरिगित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऐश्वर्याणि च तत्रस्थो ददावीशः पृथक् पृथक्।  
@@ -1934,6 +2228,11 @@ The puissant son of Agni gave unto each of the foremost ones among the celestial
 <details><summary>Ganguli</summary>
 
 Even thus, O monarch, was that adorable exterminator of the daityas installed by the gods as their generalissimo.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! हीगॆ आ तीर्थदल्लि दैत्यकुलांतक भगवाननु देवसेनापतियागि सुररिंद अभिषिक्तनागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1961,6 +2260,11 @@ Even thus, O monarch, was that adorable exterminator of the daityas installed by
 That other tirtha, O bull of Bharata's race, where in days of yore Varuna the lord of waters had been installed by the celestials, is known by the name of Taijasa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! हिंदॆ पूर्वदल्लि अपांपति वरुणनु सुरगणगळिंद अभिषिक्तनाद तीर्थवु औजस ऎंब हॆसरिन तीर्थवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैजसं नाम तत् तीर्थं यत्र पूर्वमपां पतिः।  
@@ -1986,6 +2290,11 @@ That other tirtha, O bull of Bharata's race, where in days of yore Varuna the lo
 Having bathed in that tirtha and adored Skanda, Rama gave unto the brahmanas gold and clothes and ornaments and other things. Passing one night there, that slayer of hostile heroes, Madhava, praising that foremost of tirthas and touching its water, became cheerful and happy. I have now told thee everything about which thou hadst enquired, how the divine Skanda was installed by the assembled gods!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ श्रेष्ठ तीर्थदल्लि स्नानमाडि स्कंदनन्नु अर्चिसि लांगलि बलरामनु ब्राह्मणरिगॆ चिन्न-वस्त्र-आभरणगळन्नु दानमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिंस्तीर्थवरे स्नात्वा स्कन्दं चाभ्यर्च्य लाङ्गली।  
@@ -2006,6 +2315,11 @@ Having bathed in that tirtha and adored Skanda, Rama gave unto the brahmanas gol
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ पूज्य श्रेष्ठ तीर्थदल्लि नीरन्नु मुट्टि रात्रियन्नु कळॆद परवीरह, माधवोत्तम, माधव लांगलियु प्रीतमनस्कनागि हर्षितनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2035,6 +2349,11 @@ Having bathed in that tirtha and adored Skanda, Rama gave unto the brahmanas gol
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु केळिदंतॆ देवतॆगळु ऒंदागि भगवान् स्कंदनन्नु अभिषेकिसिद कुरितु ऎल्लवन्नू हेळिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते सर्वमाख्यातं यन्मां त्वं परिमृच्छसि।  
@@ -2045,6 +2364,11 @@ Having bathed in that tirtha and adored Skanda, Rama gave unto the brahmanas gol
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! तुम मुझसे जो कुछ पूछ रहे थे, वह सब प्रसंग मैंने तुम्हें कह सुनाया। समागत देवताओंद्वारा किस प्रकार भगवान् स्कन्दका अभिषेक हुआ और किस प्रकार बाल्यावस्थामें ही वे महाबली कुमार सेनापति बना दिये गये, यह सब कुछ बता दिया गया॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शल्यपर्वदल्लि सारस्वतपर्वदल्लि बलदेवतीर्थयात्रायां तारकवध ऎन्नुव नल्वत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

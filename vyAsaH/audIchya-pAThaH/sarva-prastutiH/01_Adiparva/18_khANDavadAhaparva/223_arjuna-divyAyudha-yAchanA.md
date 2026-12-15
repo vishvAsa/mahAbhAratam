@@ -298,6 +298,13 @@ They are even now staying in the forest of Khandava. Solicit them for aiding the
 They will certainly prevent the population of Khandava from escaping, and thwart Indra also (in aiding any one in the escape). I have no doubt of this!' Hearing these words, Agni came in haste unto Krishna and Partha. O king, I have already told thee what he said, having approached the illustrious pair. O tiger among kings, hearing those words of Agni who was desirous of consuming the forest of Khandava against the will of Indra, Vibhatsu said unto him these words well-suited to the occasion, I have numberless excellent celestial weapons with which I can fight even many wielders of the thunderbolt. But, O exalted one, I have no bow suited to the strength of my arms, and capable of bearing the might I may put forth in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद बीभत्सुवु शतक्रतुवन्नु मीरियू खांडववन्नु सुडलु बयसुत्तिद्द जातवेदसनन्नुद्देशिसि हेळिदनु: [^bmr_01_215_215_2]
+
+[^bmr_01_215_215_2]: गोरखपुर संपुटदल्लि अग्नि देवनु खांडववन्नु दहिसलु बयसुव कारणवन्नु कॊडलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा तु वचनं त्वरितो हव्यवाहनः।  
@@ -337,6 +344,11 @@ They will certainly prevent the population of Khandava from escaping, and thwart
 In consequence of the lightness of my hands also I require arrows that must never be exhausted. My car also is scarcely able to bear load of arrows that I would desire to keep by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नन्नल्लि अनेक वज्रधररॊंदिगॆ युद्धमाडलु साध्यवागुव बहळष्टु उत्तम दिव्यास्त्रगळिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तमास्त्राणि मे सन्ति दिव्यानि च बहूनि च।  
@@ -356,6 +368,11 @@ _अर्जुन बोले—_ भगवन्! मेरे पास ब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ भगवन्! नन्न बाहुवीर्यक्कॆ समानवाद, मत्तु समरदल्लि नन्न यत्न मत्तु वेगगळन्नु सहिसबल्लंथ धनुस्सु इल्लवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -380,6 +397,11 @@ _अर्जुन बोले—_ भगवन्! मेरे पास ब
 <details><summary>Ganguli</summary>
 
 I desire celestial steeds of pure white, possessing the speed of the wind; and a car possessing the splendour of the sun and the clatter of whose wheels should resemble the roar of the clouds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मत्तु नानु वेगदल्लि बाणगळन्नु बिडुवाग ननगॊंदु अक्षय बत्तळिकॆ बेकागिदॆ. नन्नल्लिरुव ऎल्ल शरगळन्नू ई रथवु हॊरलु साध्यविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -409,6 +431,13 @@ I desire celestial steeds of pure white, possessing the speed of the wind; and a
 Then, there is no weapon suited to Krishna's energy and with which Madhava can slay Nagas and Pisachas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वायुवेगद बिळि दिव्याश्वगळु बेकु. मेघनिर्घोष मत्तु तेजस्सिनल्लि सूर्यप्रतिमॆ रथवू बेकु.
+
+अदे रीति ई नागगळु मत्तु पिशाचिगळन्नु रणदल्लि संहरिसलु कृष्ण माधवनल्लियू कूड अवन वीर्यक्कॆ सरिसाटि आयुधविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वांश्च दिव्यानिच्छेयं पाण्डुरान् वातरंहसः।  
@@ -434,6 +463,11 @@ Then, there is no weapon suited to Krishna's energy and with which Madhava can s
 <details><summary>Ganguli</summary>
 
 O exalted one, it behoveth thee to give us the means by which success may be achieved and by which we may thwart Indra in pouring his showers upon that extensive forest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन्! ई कॆलसदल्लि यशस्वियागुव उपायवन्नु हेळबेकु. इदरिंद इंद्रनु ई महावनद मेलॆ मळॆयन्नु सुरिसदंतॆ तडॆगट्टबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -467,6 +501,11 @@ O exalted one, it behoveth thee to give us the means by which success may be ach
 O Pavaka, we are ready to do all that manliness and prowess can do. But, O exalted one, it behoveth thee to give us the adequate means.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पावक! भगवन्! पौरुषदिंद माडबेकाद कार्यवॆल्लवन्नू नावु माडुत्तेवॆ. अदक्कॆ समर्थ करणगळन्नु नीडबेकु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौरुषेण तु यत् कार्यं तत् कर्तारौ स्व पावक।  
@@ -476,6 +515,11 @@ O Pavaka, we are ready to do all that manliness and prowess can do. But, O exalt
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भगवन् अग्निदेव! पुरुषार्थसे जो कार्य हो सकता है, उसे हमलोग करनेके लिये तैयार हैं; किंतु इसके लिये सुदृढ़ साधन जुटा देनेकी कृपा आपको करनी चाहिये॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि खांडवदाहपर्वदल्लि अर्जुनाग्निसंवादवॆन्नुव इन्नूरा हदिनैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

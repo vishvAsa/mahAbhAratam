@@ -14,6 +14,11 @@ title_full = "044 कन्या-विवाहके सम्बन्धम
 
 कन्या-विवाहके सम्बन्धमें पात्रविषयक विभिन्न विचार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कन्यादानद कुरितु युधिष्ठिरनु केळिद प्रश्नॆगळिगॆ भीष्मनु उत्तरिसिदुदु (1-54).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "044 कन्या-विवाहके सम्बन्धम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! सर्वधर्मगळ, संतानक्कू, मनॆगू, पितृ-देवतॆ-अतिथिगळिगू मूलवाद विवाहद कुरितु ननगॆ हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -54,6 +64,13 @@ _युधिष्ठिरने पूछा—_ पितामह! जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “वसुधाधिप! योचनॆ माडिदरॆ सर्वधर्मगळल्लियू विवाहवु अत्यंत योग्यवागिरुवुदॆंदु नन्न मत. कन्यॆयन्नु ऎंथवनिगॆ दान माडबेकु? केळु. [^bmr_13_044_44_1]
+
+[^bmr_13_044_44_1]: भारत दर्शनदल्लि ई श्लोकवन्नु युधिष्ठिरन मातागि परिगणिसलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं हि सर्वधर्माणां धर्मश्चिन्त्यतमो मतः।  
@@ -78,6 +95,13 @@ _युधिष्ठिरने पूछा—_ पितामह! जो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! शील, वृत्ति, विद्यॆ, कुल, कर्म मॊदलादवुगळन्नु परिशीलिसि कन्यॆयन्नु गुणवंत वरनिगॆ नीडबेकु. इदु संत ब्राह्मणर नित्य धर्म[^bmr_13_044_44_2].
+
+[^bmr_13_044_44_2]: इदु ब्राह्मण विवाह (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -110,6 +134,13 @@ _भीष्मजीने कहा—_ बेटा! सत्पुरु�
 "Yudhishthira said, "Tell me of that, O grandsire, which is the root of all duties, which is the root of kinsmen, of home, of the Pitris and of guests. I think this should be regarded as the foremost of all duties, (viz., the marriage of one's daughter). Tell me, however, O king, upon what sort of a person should one bestow one's daughter?'
 
 "Bhishma said, 'Having enquired into the conduct and disposition of the person, his learning and acquirements, his birth, and his acts, good people should then bestow their daughter upon accomplished bridegrooms. All righteous Brahmanas, O Yudhishthira, act in this way (in the matter of the bestowal of their daughters). This is known as the Brahma marriage, O Yudhishthira! Selecting an eligible bridegroom, the father of the girl should cause him to marry his daughter, having, by presents of diverse kinds, induced the bridegroom to that act. This form of marriage constitutes the eternal practice of all good Kshatriyas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनुकूलवागिद्दंतॆ वरनन्नु बरमाडिसिकॊंडु कन्यॆयन्नु कॊडुवुदु शिष्ट क्षत्रियर सनातन धर्म[^bmr_13_044_44_3].
+
+[^bmr_13_044_44_3]: इदु प्राजापत्य विवाह (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -148,6 +179,13 @@ _भीष्मजीने कहा—_ बेटा! सत्पुरु�
 <details><summary>Ganguli</summary>
 
 When the father of the girl', disregarding his own wishes, bestows his daughter upon a person whom the daughter likes and who reciprocates the girl's sentiments, the form of marriage, O Yudhishthira, is called Gandharva by those that are conversant with the Vedas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! तानु निश्चयिसिदुदन्नु बिट्टु कन्यॆयु बयसिदुदन्नु मत्तु अवळ वरनू अदन्ने बयसिद्दादरॆ अवळन्नु अवनिगॆ कॊडुवुदन्नु गांधर्व धर्मवॆंदु धर्मविद जनरु हेळुत्तारॆ[^bmr_13_044_44_4].
+
+[^bmr_13_044_44_4]: इदु गांधर्व विवाह (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -189,6 +227,11 @@ When the father of the girl', disregarding his own wishes, bestows his daughter 
 The wise have said this, O king, to be the practice of the Asuras, viz., wedding a girl after purchasing her at a high cost and after gratifying the cupidity of her kinsmen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बांधवरन्नु प्रलोभगॊळिसि बहळ धनवन्नित्तु खरीदिसिद विवाहक्कॆ असुरर विवाहवॆंदु मनीषिणरु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनेन बहुधा क्रीत्वा सम्प्रलोभ्य च बान्धवान्।  
@@ -219,6 +262,13 @@ The wise have said this, O king, to be the practice of the Asuras, viz., wedding
 Slaying and cutting off the heads of weeping kinsmen, the bridegroom sometimes forcibly takes away the girl he would wed. Such wedding, O son, is called by the name of Rakshasa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॊंदु तलॆगळन्नु कत्तरिसि अळुवंतॆ माडि अळुत्तिरुववळन्नु मनॆयिंद अपहरिसि मदुवॆयागुवुदु राक्षसर धर्मलक्षण[^bmr_13_044_44_5].
+
+[^bmr_13_044_44_5]: मनुविन प्रकार ऎंटु रीतिय विवाहगळिवॆ: ब्राह्मो दैवस्तथैवार्षः प्राजापत्यस्तथासुरः।   गांधर्वो राक्षसश्चैव पैशाचश्चाष्टमो विदुः।।   अर्थात् ब्राह्म, दैव, आर्ष, प्राजापत्य, असुर, गांधर्व, राक्षस मत्तु पैशाच इवे ऎंटु बगॆय विवाहगळु (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हत्वा छित्त्वा च शीर्षाणि रुदतां रुदतीं गृहात्।  
@@ -247,6 +297,13 @@ Slaying and cutting off the heads of weeping kinsmen, the bridegroom sometimes f
 <details><summary>Ganguli</summary>
 
 Of these five (the Brahma, the Kshatra, the Gandharva, the Asura, and the Rakshasa), three are righteous, O Yudhishthira, and two are unrighteous. The Paisacha and the Asura forms should never be resorted to.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! ई ऐदरल्लि मूरु[^bmr_13_044_44_6] धर्मयुक्तवादवुगळु मत्तु ऎरडु अधर्मयुक्तवादवुगळु. पैशाच मत्तु असुर विवाहगळन्नु ऎंदू माडबारदु.
+
+[^bmr_13_044_44_6]: ब्राह्म, प्रजापत्य मत्तु गांधर्व (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -287,6 +344,11 @@ Of these five (the Brahma, the Kshatra, the Gandharva, the Asura, and the Raksha
 The Brahma, Kshatra, and Gandharva forms are righteous, O prince of men! Pure or mixed, these forms should be resorted to, without doubt. A Brahmana can take three wives.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्म, क्षात्र (प्रजापत्य) मत्तु गांधर्व विवाहगळु धर्मानुकूलवागिदॆ. इवन्नु प्रत्येकवागियू अथवा सम्मिश्रवागियू माडबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मः क्षात्रोऽथ गान्धर्व एते धर्म्या नरर्षभ।  
@@ -315,6 +377,13 @@ The Brahma, Kshatra, and Gandharva forms are righteous, O prince of men! Pure or
 <details><summary>Ganguli</summary>
 
 A Kshatriya can take two wives. As regards the Vaisya, he should take a wife from only his own order. The children born of these wives should all be regarded as equal. Of the three wives of a Brahmana, she taken from his own order should be regarded as the foremost. Similarly, of the two wives permitted to the Kshatriya, she taken from his own order should be regarded as superior.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु ब्राह्मण-क्षत्रिय-वैश्य ई मूरुवर्णद कन्यॆयरन्नु मदुवॆयागबहुदु. क्षत्रियनु क्षत्रिय-वैश्य ई ऎरडु वर्णद कन्यॆयरन्नु मदुवॆयागबहुदु. वैश्यनु स्वजातियवळन्नु मात्र मदुवॆयागबेकु[^bmr_13_044_44_7]. कन्यॆयरु बेरॆ वर्णदवरागिद्दरू अवरल्लि हुट्टुव मक्कळु तंदॆय वर्णक्कॆ समानवर्णदवरागुत्तारॆ.
+
+[^bmr_13_044_44_7]: शूद्रैव भार्या शूद्रस्य स्वाचस्वा च विशः स्मृते।   ते च स्या चैव राज्यश्च ताश्च स्वाचाग्रजन्यनः।।   ब्राह्मण-क्षत्रिय-वैश्य-शूद्ररल्लि क्रमवागि मॊदलनॆयवरिगॆ अनंतर जातिय स्त्रीयरु विवाहयोग्यरु ऎंदु मनुस्मृतियल्लि हेळिरुव प्रकार वैश्यरु शूद्रकन्यॆयन्नु विवाहवागबहुदु (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -353,6 +422,11 @@ Some say that persons belonging to the three higher orders may take, only for pu
 The righteous condemn the practice of begetting issue upon Sudra women.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु मदुवॆयाग बहुदाद ब्राह्मण-क्षत्रिय-वैश्य कन्यॆयरल्लि ब्राह्मण कन्यॆये ज्येष्ठळागिरबेकु. क्षत्रियनु मदुवॆयागबहुदाद क्षत्रिय-वैश्य कन्यॆयरल्लि क्षत्रिय कन्यॆये ज्येष्ठळागिरबेकु. रतिसुखक्कागि शूद्रकन्यॆयन्नु ई मूरु वर्णदवरु मदुवॆयागबहुदॆंदु कॆलवरु हेळिदरॆ इतररु आगबारदॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणी तु भवेज्ज्येष्ठा क्षत्रिया क्षत्रियस्य तु।  
@@ -383,6 +457,11 @@ The righteous condemn the practice of begetting issue upon Sudra women.
 A Brahmana, by begetting children upon a Sudra woman, incurs the liability of performing an expiation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मूरुवर्णदवरु शूद्रकन्यॆयल्लि संतानवन्नु पडॆयुवुदन्नु साधुगळु प्रशंसिसुवुदिल्ल. शूद्रकन्यॆयल्लि मक्कळन्नु पडॆयुव विप्रनु प्रायश्चित्त माडिकॊळ्ळबेकॆंब नियमविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपत्यजन्म शूद्रायां न प्रशंसन्ति साधवः।  
@@ -411,6 +490,13 @@ A Brahmana, by begetting children upon a Sudra woman, incurs the liability of pe
 <details><summary>Ganguli</summary>
 
 A person of thirty years of age should wed a girl of ten years of age called a Nagnika. Or, a person of one and twenty years of age should wed a girl of seven years of age.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मूवत्तु वर्षदवनु हत्तुवर्षद नग्निकॆ[^bmr_13_044_44_8]यन्नु भार्यॆयन्नागिसिकॊळ्ळबेकु. इप्पत्तॊंदु वर्षदवनु एळुवर्षदवळन्नु भार्यॆयन्नागिसिकॊळ्ळबेकु.
+
+[^bmr_13_044_44_8]: नग्न स्यादेकवासाः – ऎंब स्मृतिवचनदंतॆ नग्निका ऎन्नुवुदक्कॆ एकवस्त्रधारिणी अथवा कुप्पुसवन्नु तॊडद ऋतुमतियागदिद्दवळु ऎंदु व्याख्यानकाररु अर्थैसिद्दारॆ (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -449,6 +535,11 @@ A person of thirty years of age should wed a girl of ten years of age called a N
 That girl who has no brother nor father should not be wed, O chief of Bharata's race, for she may be intended as Putrika of her sire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! सहोदररु अथवा तंदॆयिल्लदिरुववळु पुत्रिकाधर्मिणियादुदरिंद अवळन्नु विवाहवागबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्यास्तु न भवेद् भ्राता पिता वा भरतर्षभ।  
@@ -477,6 +568,11 @@ That girl who has no brother nor father should not be wed, O chief of Bharata's 
 <details><summary>Ganguli</summary>
 
 After the appearance of puberty, the girl (if not married) should wait for three years. On the fourth year, she should look for a husband herself (without waiting any longer for her kinsmen to select one for her). The offspring of such a girl do not lose their respectability, nor does union with such a girl become disgraceful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋतुमतियाद मूरुवर्षदॊळगॆ कन्यॆयन्नु विवाहमाडि कॊडबेकु. नाल्कनॆय वर्षदल्लि स्वयं अवळु पतियन्नु हुडुकिकॊळ्ळबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -508,6 +604,11 @@ After the appearance of puberty, the girl (if not married) should wait for three
 <details><summary>Ganguli</summary>
 
 If, instead of selecting a husband for herself, she acts otherwise, she incurs the reproach of Prajapati herself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आग अवळल्लि हुट्टुव संतानवागली मत्तु रतिसुखवागली हीनवागुवुदिल्ल. अन्यथा नडॆदुकॊंडरॆ अवरु प्रजापतिय दृष्टियल्लि निंदनीयरागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -550,6 +651,13 @@ One should wed that girl who is not a Sapinda of one's mother or of the same Got
 "Bhishma said, 'Whatever acts of men have been approved or settled in consultation by the wise, are seen to be productive of good. False speech, however, is always sinful. The girl himself that becomes wife, the sons born of her, the Ritwiks and preceptors and disciples and Upadhyayas present at the marriage all become liable to expiation if the girl bestow her hand upon a person other than he whom she had promised to wed. Some are of opinion that no expiation is necessary for such conduct. Manu does not applaud the practice of a girl living with a person whom she does not like.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तायिय सपिंड[^bmr_13_044_44_9]ळागदिरुववळन्नु मत्तु तंदॆय सगोत्रवागिल्लदिरुववळन्नु मदुवॆयागबेकु. ई धर्मवन्नु मनुवु हेळिद्दानॆ.”
+
+[^bmr_13_044_44_9]: तायिय तंगि, तायिय सहोदरन मगळु सपिंडरागुत्तारॆ. तायियिंद ऐदु तलॆमारुगळु मत्तु तंदॆयिंद एळु तलॆमारुगळु कळॆदनंतर सापिंड्यदोषवु निवृत्तियागुत्तदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असपिण्डा च या मातुरसगोत्रा च या पितुः।  
@@ -587,6 +695,11 @@ One should wed that girl who is not a Sapinda of one's mother or of the same Got
 <details><summary>Ganguli</summary>
 
 Living as wife with a person whom she does not like, leads to disgrace and sin. No one incurs much sin in any of these cases that follow. In forcibly abducting for marriage a girl that is bestowed upon the abductor by the girl's kinsmen, with due rites, as also a girl for whom dower has been paid and accepted, there is no great sin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “कन्याशुल्कवन्नु कॊट्टवनु ऒब्बनु, कन्याशुल्कवन्नु कॊडुत्तेनॆंदु मातुकॊट्टिरुववनु इन्नॊब्बनु, बलवन्नुपयोगिसि कन्यॆयन्नु कॊंडॊय्युत्तेनॆन्नुववनु इन्नॊब्बनु, धनवन्नु तोरिसुववनु मत्तॊब्बनु, मत्तु पाणिग्रहण माडिकॊंडवनु मत्तॊब्बनु – इवरल्लि यारिगॆ कन्यॆयु सेरुत्ताळॆ? पितामह! इदर कुरितु जिज्ञासॆमाडुत्तिरुव नमगॆ नीनु कण्णागु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -632,6 +745,11 @@ Upon the girl's kinsmen having expressed their consent, Mantras and Homa should 
 "Yudhishthira said, 'When after the receipt of dower for a girl, the girl's sire sees a more eligible person present himself for her hand,--one, that is who is endued with the aggregate of Three in judicious proportions, does the girl's sire incur reproach by rejecting the person from whom dower had been received in favour of him that is more eligible? In such a case either alternative seems to be fraught with fault, for to discard the person to whom the girl has been promised can never be honourable, while to reject the person that is more eligible can never be good (considering the solemn obligation there is of bestowing one's daughter on the most eligible person). I ask, how should the sire conduct himself so that he might be said to do that which is beneficial?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “मनुष्यनु माडबेकागिरुव कर्मगळिगॆल्ल व्यवस्थॆयु ऎल्लकडॆयू इदॆ. ऒप्पंदमाडिकॊंडु ऒप्पंदवन्नु मुरियुववनु पातक.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् किंचित् कर्म मानुष्यं संस्थानाय प्रदृश्यते।  
@@ -666,6 +784,11 @@ _भीष्मजीने कहा—_ भारत! मनुष्यो�
 <details><summary>Ganguli</summary>
 
 To us, of all duties this seems to demand the utmost measure of deliberation. We are desirous of ascertaining the truth. Thou, indeed, art our eyes! Do thou explain this to us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भार्यॆ, पति, ऋत्विज, आचार्य, शिष्य, उपाध्याय यारे आगली सुळ्ळुहेळिदरॆ दंडक्कॆ अर्हरागुत्तारॆ ऎंदु इतर जनरु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -704,6 +827,11 @@ To us, of all duties this seems to demand the utmost measure of deliberation. We
 I am never satiated with listening to thee!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारिगॆ इष्टविल्लदवनॊडनॆ ऒप्पंद माडिकॊळ्ळुवुदन्नु मनुवू प्रशंसिसुवुदिल्ल. सुळ्ळहेळुवुदु अयशस्कर, अधर्म मत्तु धर्मन कोपाक्कीडागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ह्यकामेन संवासं मनुरेवं प्रशंसति।  
@@ -728,6 +856,11 @@ I am never satiated with listening to thee!'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! कॊट्ट दानवन्नु स्वीकरिसुवुदरल्लि याव दोषवू इल्ल. हागॆये कन्यॆयन्नु केळि मदुवॆयागुवुदरल्लि, अथवा कन्याशुल्कवन्नु कॊट्टु खरीदिसि मदुवॆयागुवुदरल्लि याव दोषवू इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -759,6 +892,11 @@ I am never satiated with listening to thee!'
 'Bhishma said, 'The gift of the dower does not cause the status of wife to attach to the girl.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बंधुगळिंद अनुज्ञातराद नंतर मंत्र-होमगळन्नु बळसबेकु. हागॆ मंत्रगळु सिद्धिसुत्तवॆ. बंधुगळु तावे कॊडदे इद्दरॆ मंत्र-होमगळॆल्लि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बन्धुभिः समनुज्ञाते मन्त्रहोमौ प्रयोजयेत्।  
@@ -783,6 +921,11 @@ I am never satiated with listening to thee!'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विवाहदल्लि मंत्र-हवनगळिद्दाग अदरल्लि पति-पत्नियरु प्रतिज्ञॆमाडुत्तारॆ. आदुदरिंदले बंधु-बांधवरिंद सम्मतवाद अवरु माडिसिद मंत्र-होमगळिद्द मदुवॆये श्रेष्ठवॆंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -818,6 +961,11 @@ I am never satiated with listening to thee!'
 <details><summary>Ganguli</summary>
 
 This is well-known to the person paying it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मद शासनदंतॆ पतियु तन्न पत्नियु दैवदत्तळॆंदु तिळिदुकॊळ्ळुत्तानॆ. आ दैवी मानुषियन्नु स्वीकरिसि इदु अयोग्य ऎन्नुववर मातन्नु सुळ्ळुमाडुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -861,6 +1009,11 @@ This is well-known to the person paying it.
 He pays it simply as the price of the girl. Then again they that are good never bestow their daughters, led by the dowers that others may offer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “कन्यॆगॆ शुल्कवन्नु पडॆदनंतर इन्नॊब्ब अवनिगिंतलू श्रेष्ठ धर्मार्थकामसंपन्न वरनु बंदरॆ मॊदलनॆयवनिगॆ कॊट्ट मातन्नु सुळ्ळागिसबहुदे अथवा इल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कन्यायां प्राप्तशुल्कायां ज्यायांश्चेदाव्रजेद् वरः।  
@@ -880,6 +1033,13 @@ _युधिष्ठिरने पूछा—_ पितामह! यद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई ऎरडरल्लियू दोषविरुवुदरिंद[^bmr_13_044_44_10] यावुदन्नु माडबेकु? नम्म ऎल्ल धर्मगळल्लि अत्यंत योचनॆमाडबेकाद धर्मवे इदु.”
+
+[^bmr_13_044_44_10]: बंधुजनर सम्मतियन्नु पडॆदु कन्याशुल्कवन्नु तॆगॆदुकॊंडु नंतर आ वरनिगॆ कन्यॆयन्नु कॊडुवुदिल्लवॆंदु हेळिदरॆ वचनभंगद दोषवु बरुत्तदॆ. वचनभंगद दोषद भयदिंद नंतर अगामिसिद्द कन्याशुल्कवन्नु कॊट्टिद्दवनिगिंतलू श्रेष्ठनागिद्द वरनिगॆ कन्यॆयन्नु कॊडदिद्दरॆ कन्यॆय हितवन्ने कडॆगाणिसिदंतागुत्तदॆ (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -917,6 +1077,11 @@ _युधिष्ठिरने पूछा—_ पितामह! यद�
 When the person desirous of wedding happens to be endued with such qualities as do not go down with the girl's kinsmen, it is then that kinsmen demand dower from him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जिज्ञासॆमाडुत्तिरुव नम्म कण्णु नीनु. आदुदरिंद ऎल्लवन्नू हेळु. निन्नॊडनॆ मातनाडिदुदर तृप्तियु इन्नू मुगिदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्त्वं जिज्ञासमानानां चक्षुर्भवतु नो भवान्।  
@@ -952,6 +1117,11 @@ When the person desirous of wedding happens to be endued with such qualities as 
 That person, however, who won over by another's accomplishments, addresses him, saying, 'Do thou wed my girl, adorning her with proper ornaments of gold and gems,'--and that person who complies with this request, cannot be said to demand dower or give it, for such a transaction is not really a sale.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “शुल्कदिंद विवाहवु संपूर्णवागुवुदिल्ल. आदुदरिंद शुल्कवित्तवनिगॆ कन्यॆयन्नु कॊडदे इरुवुदु सुळ्ळॆंदॆनिसिकॊळ्ळुवुदिल्ल. ऒम्मॊम्मॆ संतरु शुल्कवन्नु तॆगॆदुकॊंडिद्दरू कन्यॆयन्नु कॊडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव निष्ठाकरं शुल्कं ज्ञात्वाऽऽसीत् तेन नाहृतम्।  
@@ -976,6 +1146,11 @@ _भीष्मजीने कहा—_ राजन्! मूल्य द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वरनु अन्य विपरीतगुणगळिंद युक्तनागिद्दरॆ बांधवरु शुल्कवन्नु केळुत्तारॆ. वधुवन्नु अलंकरिसि मदुवॆयागु ऎंदु हेळुत्तारॆ. आग अवनु तनगॆ अनुकूलवादष्टु आभरणगळन्नु वधुविगॆ कॊट्टु विवाहवागबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1007,6 +1182,11 @@ _भीष्मजीने कहा—_ राजन्! मूल्य द�
 The bestowal of a daughter upon acceptance of what may strictly be regarded as gifts (of affection or love) is the eternal practice. In matters of marriage some fathers say, 'I shall not bestow my daughter upon such and such a person;' some say, 'I shall bestow my daughter upon such a one.'--Some again say with vehemence, 'I must bestow my daughter upon such an individual.' These declarations do not amount to actual marriage. People are seen to solicit one another for the hands of maidens (and promise and retreat). Till the hand is actually taken with due rites, marriage cannot be said to take place. It has been beard by us that' even this was the boon granted to men in days of old by the Maruts in respect of maidens. The Rishis have laid the command upon all men that maidens should never be bestowed upon persons unless the latter happen to be most fit or eligible.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ माडुवुदरिंद अदु शुल्कवॆंदॆनिसिकॊळ्ळुवुदिल्ल अथवा विक्रयिसिदुदु ऎंदू अन्निसिकॊळ्ळुवुदिल्ल. स्वीकरिसि नंतर कॊडुवुदु सनातनधर्मवे आगिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च तां च ददत्येवं न शुल्कं विक्रयो न सः।  
@@ -1030,6 +1210,11 @@ The bestowal of a daughter upon acceptance of what may strictly be regarded as g
 <details><summary>Ganguli</summary>
 
 The daughter is the root of desire and of descendants of the collateral line. Even this is what I think. The practice has been known to human beings from a long time,--the practice, of sale and purchase of the daughter. In consequence of such familiarity with the practice, thou mayst be able, upon careful examination, to find innumerable faults in it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलु निनगॆ कन्यॆयन्नु कॊडुत्तेनॆ ऎन्नुववरु, मॊदलु एनू भाषॆयन्नु कॊट्टिरदवरु आडिद्द मातुगळु याव मातन्नू हेळदे इरुवुदक्कॆ समनागिरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1062,6 +1247,13 @@ The daughter is the root of desire and of descendants of the collateral line. Ev
 The gift or acceptance of dower alone could not be regarded as creating the status of husband and wife.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद पाणिग्रहणवागुववरॆगू परस्पर केळिकॊंडे इरुत्तारॆ. मरुद्गणगळु कन्यॆयरिगॆ ई वरवन्नु[^bmr_13_044_44_11] कॊट्टिद्दरॆंदु नावु केळिद्देवॆ.
+
+[^bmr_13_044_44_11]: श्रेष्ठवरनु दॊरकिदल्लि कन्यॆय हितदृष्टियिंद मॊदलु बेरॊब्बनिगॆ ऒप्पिगॆ कॊट्टिद्दरू अदन्नु उल्लंघिसि उत्तमवरनिगॆ कॊडबहुदॆंदू हागॆ माडुवुदरिंद दोषविल्लवॆंदू वरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादा ग्रहणात् पाणेर्याचयन्ति परस्परम्।  
@@ -1086,6 +1278,11 @@ The gift or acceptance of dower alone could not be regarded as creating the stat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इष्टविल्लदवनिगॆ कन्यॆयन्नु कॊडबारदॆंब ऋषिगळ अभिमतवू इदॆ. एकॆंदरॆ इष्ट वरनु कामक्कॆ मूल मत्तु संतानक्कॆ मूल ऎंदु नन्न अभिप्राय.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1121,6 +1318,11 @@ Listen to what I say on this head. [^g13_13_44_7_n1] [^g13_13_44_7_n2]
 [^g13_13_44_7_n2]: Hence, no one should bestow his daughter upon a person that is not eligible, for the offspring of such marriage can never be good and such a marriage can never make the daughter's sire or kinsmen happy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बहळ विचारमाडिदरॆ शुल्कवन्नु तॆगॆदुकॊंडु कन्यॆयन्नु कॊडुवुदरल्लि अनेक दोषगळिवॆ ऎन्नुवुदु अर्थवागुत्तदॆ. शुल्कवन्नु कॊट्टुबिडुवुदर मात्रक्कॆ विवाहद अंतिम निश्चयवागुवुदिल्ल. इदन्नु दृष्टांतदिंदले हेळुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समीक्ष्य च बहून् दोषान्‌ संवासाद् विद्धि पाणयोः।  
@@ -1149,6 +1351,11 @@ Listen to what I say on this head. [^g13_13_44_7_n1] [^g13_13_44_7_n2]
 <details><summary>Ganguli</summary>
 
 "Formerly, having defeated all the Magadhas, the Kasis, and the Kosalas, I brought away by force two maidens for Vichitravirya. One of those two maidens was wedded with due rites. The other maiden was not formally wedded on the ground that she was one for whom dowry had been paid in the form of valour. My uncle of Kuru's race, viz., king Valhika, said that the maiden so brought away and not wedded with due rites should be set free. That maiden, therefore, was recommended to Vichitravirya for being married by him according to due rites. Doubting my father's words I repaired to others for asking their opinion. I thought that my sire was exceedingly punctilious in matters of morality.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु कोसल मत्तु मागध सर्वरन्नू गॆद्दु काशिय इब्बरु कन्यॆयरन्नु विचित्रवीर्यनिगॆ अपहरिसिकॊंडु बंदॆ. अवरिब्बरू कन्याशुल्कवन्नु पडॆदिद्दरु. इन्नॊब्बळु बेरॆयवन कैहिडिदिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1193,6 +1400,13 @@ I then went to my sire himself, O king, and addressed him these words from desir
 After I had uttered those words, that foremost of righteous men, viz., my sire, Valhika answered me, saying, 'If in your opinion the status of husband and wife be taken to attach on account of the gift and acceptance of dowry and not from the actual taking of the maiden's hand with due rites, the father of the maiden (by permitting his daughter to go away with the giver of the dowry) would so himself to be the follower of a creed other than that which is derivable from the ordinary scriptures. Even this is what the accepted scriptures declare.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग नन्न तंदॆ कौरवनु पाणिग्रहणवादवळन्नु बिट्टु उळिदिब्बरन्नू विवाहमाडिसुवंतॆ हेळिद्दनु.
+
+तंदॆय मातन्नु शंकिसि नानु इतररन्नू केळिदॆनु. आदरॆ नन्न तंदॆगॆ धर्मपालनॆय अधिक आसक्तियिद्दुदरिंद अवनु ननगॆ हागॆ माडलु ऒत्तायिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहीतपाणिरेकाऽऽसीत् प्राप्तशुल्का पराभवत् ।  
@@ -1228,6 +1442,11 @@ After I had uttered those words, that foremost of righteous men, viz., my sire, 
 Persons conversant with morality and duty do not allow that their words are at all authoritative who say that the status of husband and wife arises from the gift and acceptance of dowry, and not from the actual taking of the hand with due rites.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आचारद कुरितु केळलु बयसिद नानु अवनिगॆ “आचारवन्नु तत्त्वतः तिळियबयसुत्तेनॆ” ऎंदु पुनः पुनः हेळिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतीव ह्यस्य धर्मेच्छा पितुर्मेऽभ्यधिकाभवत्।  
@@ -1248,6 +1467,11 @@ Persons conversant with morality and duty do not allow that their words are at a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु हीगॆ हेळलु धर्मभृतरल्लि श्रेष्ठ नन्न पित महाराज बाह्लीकनु हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1274,6 +1498,11 @@ Persons conversant with morality and duty do not allow that their words are at a
 The saying is well-known that the status of husband and wife is created by actual bestowal of the daughter by the sire (and her acceptance by the husband with due rites). The status of wife cannot attach to maidens through sale and purchase. They who regard such status to be due to sale and the gift of dowry are persons that are certainly unacquainted with the scriptures. No one should bestow his daughter upon such persons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पाणिग्रहणवागदे केवल शुल्कदिंदले विवाहवु निश्चयवागुवुदिल्ल. शुल्कवन्नु पडॆदुकॊंड नंतरवू श्रेष्ठ वरनु दॊरकिदरॆ अवनॊडनॆ मदुवॆयागबहुदु ऎन्नुवुदु नम्म मत.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि वः शुल्कतो निष्ठा न पाणिग्रहणात्‌ तथा।  
@@ -1298,6 +1527,11 @@ The saying is well-known that the status of husband and wife is created by actua
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शुल्कवे विवाहवन्नु निश्चयिसुत्तदॆ पाणिग्रहणवल्ल ऎन्नुवुदन्नु धर्मविदरु प्रमाणवाक्यवॆंदु तिळिदिरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1327,6 +1561,11 @@ The saying is well-known that the status of husband and wife is created by actua
 <details><summary>Ganguli</summary>
 
 In fact, they are not men to whom one may marry his daughter. A wife should never be purchased. Nor should a father sell his daughter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विवाहद विषयदल्लि धर्मविद जनरु कन्यादानवायितु मत्तु पुनः पाणिग्रहणवायितु ऎंब प्रसिद्ध मातुगळन्नाडुत्तारॆये हॊरतु विक्रयवायितु अथवा शुल्कवु दॊरॆयितु ऎंदु हेळुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1359,6 +1598,11 @@ In fact, they are not men to whom one may marry his daughter. A wife should neve
 Only those persons of sinful soul who are possessed, besides, by cupidity, and who sell and purchase female slaves for making serving women, regard the status of wife as capable of arising from the gift and acceptance of a dowry.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बॆलॆकट्टि कॊडुव ई ऎरडू रीतिगळु उत्तम विधिगळल्ल. एकॆंदरॆ भार्यॆयु कॊळ्ळुव अथवा मारुव वस्तुवल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैतेभ्यः प्रदातव्या न वोढव्या तथाविधा।  
@@ -1378,6 +1622,11 @@ Only those persons of sinful soul who are possessed, besides, by cupidity, and w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दासियरन्नु कॊळ्ळुव मत्तु मारुव पापचेतस जनरिगॆ शुल्कवे विवाहवन्नु निश्चयिसबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1400,6 +1649,11 @@ Only those persons of sinful soul who are possessed, besides, by cupidity, and w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई धर्मद विषयदल्लि जनरु सत्यवंतनल्लि प्रश्निसिद्दरु: “कन्याशुल्कवन्नु पडॆद नंतर पाणिग्रहणवागुव मॊदले शुल्कवन्नित्तवनु तीरिकॊंडरॆ अवळन्नु बेरॆयवनु विवाहवागबहुदे? इदर कुरितु नम्मल्लि धर्मसंशयवागिदॆ. महाप्राज्ञ! इदन्नु बगॆहरिसु. नीनु प्राज्ञसम्मतनागिरुवॆ. तत्त्ववन्नु जिज्ञासॆमाडुव नमगॆ नीनु कण्णागु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1428,6 +1682,11 @@ Only those persons of sinful soul who are possessed, besides, by cupidity, and w
 On this subject some people on one occasion had asked prince Satyavat the following question, 'If the giver of a dowry unto the kinsmen of a maiden happens to die before marriage, can another person take the hand of that maiden in marriage? We have doubts on this matter. Do thou remove these doubts of ours, for thou art endued with great wisdom and art honoured by the wise. Be thou the organ of vision unto ourselves that are desirous of learning the truth.' Prince Satyavat answered saying, 'The kinsmen of the maiden should bestow her upon him whom they consider eligible. There need be no scruples in this. The righteous act in this way without taking note of the giver of the dower even if he be alive; while, as regards the giver that is dead, there is not the slightest doubt. Some say that the virgin wife or widow,--one, that is, whose marriage has not been consummated with her husband by actual sexual congress in consequence of his absence or death,--may be allowed to unite herself with her husband's younger brother or such other relation. The husband dying before such consummation, the virgin-widow may either surrender herself to her husband's younger brother or betake herself to the practice of penances.
 
 In the opinion of some, the younger brother of the husband or such other relation may thus use the unused wife or widow, though others maintain that such practice, notwithstanding its prevalence, springs from desire instead of being a scriptural ordinance. They that say so are clearly of opinion that the father of a maiden has the right to bestow her upon any eligible person, disregarding the dowry previously given by another and accepted by himself. If after the hand of a maiden has been promised all the initial rites before marriage be performed, the maiden may still be bestowed upon a person other than the one unto whom she had been promised. Only the giver incurs the sin of falsehood: so far, however, as the status of wife is concerned, no injury can occur thereto. The Mantras in respect of marriage accomplish their object of bringing about the indissoluble union of marriage at the seventh step.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळुत्तिद्द ऎल्लरिगॆ सत्यवाननु हेळिदनु: “कन्यगॆ यारल्लि इष्टविदॆयो अवनिगे कॊडबेकु. अदरल्लि विचारमाडबारदु. शुल्कवन्नु कॊट्टवनु जीवितनागिद्दरू उत्तम वरनु दॊरकिदरॆ उत्तमनिगे अवळन्नु कॊडबेकु. अदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1485,6 +1744,11 @@ The maiden becomes the wife of him unto whom the gift is actually made with wate
 The wise know it for certain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ कन्यॆगॆ इष्टवागिद्दवनु पाणिग्रहणद मॊदले तीरिकॊंडरॆ अवन तम्मनन्नु विवाहमाडिकॊळ्ळबहुदु अथवा तनगिष्टवादवन कुरितु महातपस्सन्नु माडि मुंदिन जन्मदल्लि अवन पाणिग्रहणक्कॆ केळिकॊळ्ळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवरं प्रविशेत् कन्या तप्येद् वापि तपः पुनः।  
@@ -1517,6 +1781,11 @@ The wise know it for certain.
 A superior Brahmana should wed a maiden that is not unwilling, that belongs to a family equal to his own in purity or status, and that is given away by her brother.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवर अभिप्रायदंतॆ कन्याशुल्कवन्नु कॊट्टवनु मृतनादरॆ कन्यॆयु अवन तम्मनन्नु विवाहवागबहुदु. मत्तॆ कॆलवर अभिप्रायदल्लि इदु ऐच्छिकवे हॊरतु विधिनियमवल्ल. आदुदरिंद विद्वांसरु पाणिग्रहणद मॊदलु यावुदे मंगलकार्यगळु नडॆदुहोगिद्दरू उत्तम वरनिगॆ कन्यादान माडुवुदरिंद केवल सुळ्ळुहेळिद पापवु तगलुवुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लिखन्त्येव तु केषांचिदपरेषां शनैरपि।  
@@ -1546,6 +1815,11 @@ A superior Brahmana should wed a maiden that is not unwilling, that belongs to a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पाणिग्रहण मंत्रगळु सप्तपदियल्लि सफलगॊळ्ळुववु. कन्यादानवाद नंतरवे कन्यॆयु कैहिडिदवन भार्यॆयागुत्ताळॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1584,6 +1858,11 @@ A superior Brahmana should wed a maiden that is not unwilling, that belongs to a
 Such a girl should be wed in the presence of fire, with due rites, causing her, amongst other things, to circumambulate for the usual number of times."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तमनु अनुकूलकरळागिरुव अनुवंशीयळाद सहोदरनिंद कॊडल्पट्ट कन्यॆयन्नु यथान्यायवागि अग्नियन्नु सुत्तुवरॆदु भार्यॆयन्नागि माडिकॊळ्ळबेकु.”””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुकूलामनुवंशां भ्रात्रा दत्तामुपाग्निकाम् ।  
@@ -1593,6 +1872,11 @@ Such a girl should be wed in the presence of fire, with due rites, causing her, 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘जो अनुकूल हो, अपने वंशके अनुरूप हो, अपने पिता-माता या भाईके द्वारा दी गयी हो और प्रज्वलित अग्निके समीप बैठी हो, ऐसी पत्नीको श्रेष्ठ द्विज अग्निकी परिक्रमा करके शास्त्रविधिके अनुसार ग्रहण करे॥५६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि विवाहधर्मकथन ऎन्नुव नल्वत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

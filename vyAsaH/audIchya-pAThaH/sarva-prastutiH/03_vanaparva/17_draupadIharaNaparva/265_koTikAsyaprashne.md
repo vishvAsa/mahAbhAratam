@@ -14,6 +14,11 @@ title_full = "265 कोटिकास्यका द्रौपदीसे 
 
 कोटिकास्यका द्रौपदीसे जयद्रथ और उसके साथियोंका परिचय देते हुए उसका भी परिचय पूछना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कोटिकाश्यनु द्रौपदिय बळिसारि तन्न परिचयवन्नु हेळिकॊंडु अवळ्यारॆंदु केळिदुदु (1-13).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "265 कोटिकास्यका द्रौपदीसे 
 <details><summary>Ganguli</summary>
 
 Kotika said, "Excellent lady, who art thou that standest alone, leaning on a branch of the Kadamva tree at this hermitage and looking grand like a flame of fire blazing at night time, and fanned by the wind? Exquisitely beautiful as thou art, how is it that thou feelest not any fear in these forests?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कोटिकाश्यनु हेळिदनु: “कदंबशाखॆयन्नु बग्गिसुत्तिरुव नीनु यारु? ऒब्बळे आश्रमदल्लि शोभमानळागि निंतिरुवॆ? सुभ्रु! रात्रियल्लि अग्निशिखॆयंतॆ उरिदु गाळिय सहायदिंद अरण्यवन्ने सुडुवंतिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +87,11 @@ _कोटिक बोला—_ सुन्दर भौंहोंवाल
 Methinks thou art a goddess, or a Yakshi, or a Danavi, or an excellent Apsara, or the wife of a Daitya, or a daughter of the Naga king, or a Rakshasi or the wife of Varuna, or of Yama, or of Soma, or of Kuvera, who, having assumed a human form, wanderest in these forests.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु अतीव रूपसमन्वितॆयागिरुवॆ. ई अरण्यदल्लि एकॆ निनगॆ भयवॆंबुदिल्ल? नीनु देवियो, यक्षियो, दानवियो, अप्सरॆयो अथवा दैत्यवरांगनॆयो?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतीव रूपेण समन्विता त्वं  
@@ -100,6 +115,11 @@ Methinks thou art a goddess, or a Yakshi, or a Danavi, or an excellent Apsara, o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा नीनु सुंदर उरगराजकन्यॆयो? अथवा रात्रिहॊत्तु वनवन्नु संचरिसुव क्षणदॆयो? अथवा राज वरुणन, यमन, सोमन अथवा धनेश्वरन पत्नियागिरबहुदो?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -136,6 +156,11 @@ Methinks thou art a goddess, or a Yakshi, or a Danavi, or an excellent Apsara, o
 Or, hast thou come from the mansions of Dhatri, or of Vidhatri, or of Savitri, or of Vibhu, or of Sakra? Thou dost not ask us who we are, nor do we know who protects thee here!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धात, विधात, सवितु अथवा विभु शक्रन अरमनॆयिंद बंदिरुववळो? नावु यारागिरबहुदॆंदु नीनु केळुत्तिल्ल. निन्न नाथरु यारॆंदू नमगॆ तिळिदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धातुर्विधातुः सवितुर्विभोर्वा  
@@ -168,6 +193,11 @@ Or, hast thou come from the mansions of Dhatri, or of Vidhatri, or of Savitri, o
 <details><summary>Ganguli</summary>
 
 Respectfully do we ask thee, good lady, who is thy powerful father, and, O, do tell us truly the names of thy husband, thy relatives, and thy race, and tell us also what thou dost here.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न मानवन्नु हॆच्चिसलु नावु केळुत्तिद्देवॆ. भद्रे! निन्न हुट्टु, प्रभु, बंधुगळु, पति, कुलगळन्नु हेळु. मत्तु इल्लि निन्न कॆलसवेनॆंबुदन्नू हेळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -204,6 +234,11 @@ Respectfully do we ask thee, good lady, who is thy powerful father, and, O, do t
 <details><summary>Ganguli</summary>
 
 As for us, I am king Suratha's son whom people know by the name of Kotika, and that man with eyes large as the petals of the lotus, sitting on a chariot of gold, like the sacrificial fire on the altar, is the warrior known by the name of Kshemankara, king of Trigarta.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु राज सुरथन पुत्र. जनरु नन्नन्नु कोटिकाश्यनॆंदु तिळिदिद्दारॆ. कमलायताक्षी! कुंडक्कॆ आहुतियन्नु हाकिदाग उरियुत्तिरुव अग्नियंतॆ अल्लि कांचन रथदल्लि इरुव अवनु त्रिगर्तराज क्षेमंकर ऎंब हॆसरिन वीर.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -248,6 +283,11 @@ As for us, I am king Suratha's son whom people know by the name of Kotika, and t
 And behind him is the famous son of the king of Pulinda, who is even now gazing on thee. Armed with a mighty bow and endued with large eyes, and decorated with floral wreaths, he always liveth on the breasts of mountains.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन हिंदॆ महाधनुस्सन्नु हिडिदिरुववनु कुणिंदाधिपतिय हिरिय मगनु. निन्नन्नु अरळिद कण्णुगळिंद दिट्टिसि नोडुत्तिरुव आ सुविस्मितनु नित्यवू पर्वतवासियु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मात् परस्त्वेष महाधनुष्मान्  
@@ -281,6 +321,11 @@ And behind him is the famous son of the king of Pulinda, who is even now gazing 
 <details><summary>Ganguli</summary>
 
 The dark and handsome young man, the scourge of his enemies, standing at the edge of that tank, is the son of Suvala of the race of Ikshwaku.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुंदर देहदवळे! अल्लि तावरॆय कॊळद समीपदल्लि निंतिरुव कप्पुबण्णद सुंदर युवकनु इक्ष्वाकुराज सुबलन पुत्र. इवनु अरिगळ हंतक.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -324,6 +369,11 @@ The dark and handsome young man, the scourge of his enemies, standing at the edg
 <details><summary>Ganguli</summary>
 
 And if, O excellent lady, thou hast ever heard the name of Jayadratha, the king of Sauviras, even he is there at the head of six thousand chariots, with horses and elephants and infantry, and followed by twelve Sauvira princes as his standard-bearers, named Angaraka, Kunjara, Guptaka, Satrunjaya, Srinjaya, Suprabiddha, Prabhankara, Bhramara, Ravi, Sura, Pratapa and Kuhana, all mounted on chariots drawn by chestnut horses and every one of them looking like the fire on the sacrificial altar.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि रक्तद बण्णद रथगळल्लि कुळितु मखदल्लि प्रज्वलिसुव अग्निगळंतॆ ध्वजगळन्नु हारिसुत्ता होगुत्तिरुववरु हन्नॆरडु सौवीरक राजपुत्ररु. अवर हॆसरुगळु - अंगारक, कुंजर, गुप्तक, शत्रुंजय, संजय, सुप्रवृद्ध, प्रभंकर, रवि, ब्रमर, शूर, प्रताम मत्तु कुहर.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -378,6 +428,11 @@ And if, O excellent lady, thou hast ever heard the name of Jayadratha, the king 
 The brothers also of the king, viz., the powerful Valahaka, Anika, Vidarana and others, are among his followers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुभगे! आनॆगळु, कुदुरॆगळु मत्तु पदातिगळॊंदिगॆ आरु साविर रथिगळिंद हिंबालिसल्पट्टु बरुत्तिरुववने जयद्रथ ऎंब हॆसरिन, नीनु केळिरबल्लवनाद, सौवीरराज.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यापरे भ्रातरोऽदीनसत्त्वा  
@@ -411,6 +466,11 @@ The brothers also of the king, viz., the powerful Valahaka, Anika, Vidarana and 
 These strong-limbed and noble youths are the flowers of the Sauvira chivalry. The king is journeying in the company of these his friends, like Indra surrounded by the Maruts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन हिंदॆ अवन तम्मंदिरु अदीनसत्वराद सौवीरवीररु युव प्रवररु ई राजन दंडन्नु बलदिंद कायुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौवीरवीराः प्रवरा युवानो  
@@ -438,6 +498,11 @@ These strong-limbed and noble youths are the flowers of the Sauvira chivalry. Th
 O fine-haired lady, do tell us that are unacquainted (with these matters), whose wife and whose daughter thou art."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मरुतरॆंब रक्षकरॊंदिगॆ इंद्रनु हेगो हागॆ इवरॊंदिगॆ राजनु प्रयाणिसुत्तिद्दानॆ. सुकेशी! ईग नीनु यार भार्यॆ मत्तु यार मगळु ऎन्नुवुदन्नु नमगॆ तिळिसिकॊडु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजानतां ख्यापय नः सुकेशि  
@@ -447,6 +512,11 @@ O fine-haired lady, do tell us that are unacquainted (with these matters), whose
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सुकेशि! हम तुमसे सर्वथा अनजान हैं, अतः हमें भी अपना परिचय दो; तुम किसकी पत्नी और किसकी पुत्री हो?॥१४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि द्रौपदीहरणपर्वदल्लि कोटिकाश्यप्रश्नदल्लि इन्नूरानल्वत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

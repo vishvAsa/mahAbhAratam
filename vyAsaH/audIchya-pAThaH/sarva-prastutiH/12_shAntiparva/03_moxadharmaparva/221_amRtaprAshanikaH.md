@@ -14,6 +14,11 @@ title_full = "221 व्रत, तप, उपवास, ब्रह्मच�
 
 व्रत, तप, उपवास, ब्रह्मचर्य तथा अतिथिसेवा आदिका विवेचन तथा यज्ञशिष्ट अन्नका भोजन करनेवालेको परम उत्तम गतिकी प्राप्तिका कथन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+व्रत, तपस्सु, उपवास, ब्रह्मचर्यॆ मत्तु अतिथिसेवॆ इवुगळ विवेचनॆ मत्तु यज्ञशिष्ठ अन्नद भोजनदिंद दॊरॆयुव परम उत्तम गतिय कथन (1-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,13 @@ title_full = "221 व्रत, तप, उपवास, ब्रह्मच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! व्रतवन्नु पालिसुत्तिरुव ब्राह्मणरु इतरर मनॆगळल्लि ब्राह्मणरागि आमंत्रिसल्पट्टु हविष्यान्नद भोजनमाडुत्तारॆ. व्रतद दृष्टियिंद इदु सरिये हेगॆ?[^bmr_12_214_214_1]”
+
+[^bmr_12_214_214_1]: व्रतयुक्त द्विजरु वेदोक्त सकामकामद फलद इच्छॆयिंद हविष्यान्नद भोजन माडुत्तारॆ. अवर ई कार्यवु उचितवागिदॆयो अथवा अल्लवो? (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +71,13 @@ _युधिष्ठिरने पूछा—_ पितामह! व्�
 "Yudhishthira said, 'The three regenerate classes, who are given to sacrifices and other rites, sometimes eat the remnants, consisting of meat and wine, of sacrifices in honour of the deities, from motives of obtaining children and heaven. What, O grandsire, is the character of this act?'
 
 "Bhishma said, 'Those who eat forbidden food without being observant of the sacrifices and vows ordained in the Vedas are regarded as wilful men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “युधिष्ठिर! अवैदिक व्रतदल्लि तॊडगि परान्नभोजन माडुववरु स्वेच्छाचारिगळु. वेदोक्त व्रतगळन्नाचरिसुववरू कूड इतरर मनॆगळल्लि हविष्यान्नवन्नु ऊटमाडिदरॆ अवरु व्रतलुप्तरागुत्तारॆ.” [^bmr_12_214_214_2]
+
+[^bmr_12_214_214_2]: व्रतलुब्धा (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -93,6 +112,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! जो �
 [^g12_12_221_2_n1]: The reading I adopt is Vrataluvdhah. If, however, the Bengal reading vrataluplah be adopted, the meaning would be "such men are deceived by their vows," the sense being that though acquiring heaven and the other objects of their desire, yet they fall down upon exhaustion of their merit and never attain to what is permanent, viz., emancipation, which is attainable by following the religion of nivritti only.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “महाराज! सामान्यवागि जनरु उपवासवन्ने तपस्सॆंदु हेळुत्तारॆ. इदु तपस्से? तपस्सिन स्वरूपवेनु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदिदं तप इत्याहुरुपवासं पृथग्जनाः।  
@@ -125,6 +149,11 @@ _युधिष्ठिरने पूछा—_ महाराज! सं�
 "Bhishma said, 'People do regard fast, measured by months or fortnights or days, as penance. In the opinion, however of the good, such is not penance. On the other hand, fast is an impediment to the acquisition of the knowledge of the Soul. The renunciation of acts (that is so difficult for all) and humility (consisting in the worship of all creatures and consideration for them all) constitute the highest penance. That is distinguished above all kinds of penance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “जनरु तपस्सॆंदु तिळियुव मास-पक्षगळ उपवासवु शरीर शोषणॆगॆ कारणवागुत्तदॆ मत्तु आत्मघातवागुत्तदॆ. सत्पुरुषरु अदन्नु तपस्सॆंदु मन्निसुवुदिल्ल. अवर प्रकार त्याग मत्तु विनयवे उत्तम तपस्सु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मासपक्षोपवासेन मन्यन्ते यत् तपो जनाः।  
@@ -150,6 +179,11 @@ _भीष्मजीने कहा—_ राजन्! साधारण �
 He who betakes himself to such penance is regarded as one that is always fasting and that is always leading a life of Brahmacharya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सदा त्याग-विनयगळन्नु पालिसुववनु सदोपवासियू ब्रह्मचारियू आगुत्तानॆ. त्यागी मत्तु विनयी ब्राह्मणनु सदा मुनियू देवतॆयू आगिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्यागश्च संनतिश्चैव शिष्यते तप उत्तमम्।  
@@ -169,6 +203,13 @@ He who betakes himself to such penance is regarded as one that is always fasting
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! कुटुंबिकनागिद्दरू अवनु धर्मकामनागिरुत्तानॆ. निद्रालस्यगळु अवनिगिरुवुदिल्ल. अवनु ऎंदू मांसवन्नु तिन्नुवुदिल्ल. सदा परिशुद्धनागि जपिसुत्तिरुत्तानॆ. [^bmr_12_214_214_3]
+
+[^bmr_12_214_214_3]: मांसादी सदा च स्यात् प्रवित्रश्च सदा भवेत्।   (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -215,6 +256,13 @@ Such a Brahmana will become a Muni always, a deity evermore, and sleepless forev
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सदा देवताथिगळन्नु पूजिसि वैश्वदेवादियज्ञगळल्लि उळियुव अमृतरूपद अन्नवन्नु ऊटमाडुत्तानॆ. सदा यज्ञशिष्ठ अन्नवन्नु उटमाडुत्तानॆ. मत्तु सदा अतिथिप्रियनागिरुत्तानॆ.” [^bmr_12_214_214_4]
+
+[^bmr_12_214_214_4]: इदर नंतर ई ऒंदु अधिक श्लोकार्धवि: श्रद्धदानः सदा च स्याद्देवताद्विजपूजकः।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विघसाशी सदा च स्यात् सदा चैवातिथिव्रतः।  
@@ -243,6 +291,11 @@ Such a Brahmana will become a Muni always, a deity evermore, and sleepless forev
 <details><summary>Ganguli</summary>
 
 He will become a vegetarian always, and pure for ever. He will become an eater always of ambrosia, and an adorer always of gods and guests.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “अवनु हेगॆ सदोपवासियागबहुदु? अवनु हेगॆ ब्रह्मचारियागुत्तानॆ? विघसाशियू मत्तु सदा अतिथिप्रियनु हेगागबल्लनु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -284,6 +337,11 @@ Indeed, he will be regarded as one always subsisting on sacrificial remnants, as
 [^g12_12_221_4_n1]: The object of Bhishma's two answers is to show that the giving of pain to others (sacrificing animals) is censurable, and the giving of pain to one's own self is equally censurable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “प्रतिदिन प्रातःकालदल्लि बिट्टरॆ पुनः सायंकालदल्लिये भोजन माडुव मत्तु मध्य एनन्नू तिन्नदिरुववनु सदोपवासियागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तरा प्रातराशं च सायमाशं तथैव च।  
@@ -311,6 +369,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! जो �
 "Bhishma said, 'He will be regarded as one that is always fasting if he eats once during the day and once during the night at the fixed hours without eating anything during the interval. Such a Brahmana, by always speaking the truth and by adhering always to wisdom, and by going to his wife only in her season and never at other times, becomes a Brahmacharin (celibate). By never eating meat of animals not killed for sacrifice, he will become a strict vegetarian. By always becoming charitable he will become ever pure, and by abstaining from sleep during the day he will become one that is always wakeful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋतुकालदल्लि मात्र भार्यॆयन्नु कूडुव, सदा सत्यवन्ने नुडियुव मत्तु ज्ञानदल्लि स्थिरनागिरुव ब्राह्मणनु सदा ब्रह्मचारियागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भार्यां गच्छन् ब्रह्मचारी ऋतौ भवति वै द्विजः।  
@@ -336,6 +399,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! जो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वृथामांसवन्नु तिन्नदवनु अमांसाशियागुत्तानॆ. नित्यवू दानमाडुववनु पवित्रनू, हगलिनल्लि निद्रिसदिरुववनु अस्वप्ननू आगुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -366,6 +434,15 @@ _भीष्मजीने कहा—_ युधिष्ठिर! जो �
 <details><summary>Ganguli</summary>
 
 Know, O Yudhishthira, that that man who eats only after having fed his servants and guests becomes an eater always of ambrosia.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! सदा भृत्यरु मत्तु अतिथिगळु ऊटमाडिद नंतरवे ऊटमाडुववनु सदा अमृतवन्ने ऊटमाडुत्तानॆ ऎंदु तिळि.
+
+[^bmr_12_214_214_5]12214013a अभुक्तवत्सु नाश्नानः सततं यस्तु वै द्विजः।
+
+[^bmr_12_214_214_5]: दक्षिणात्य पाठदल्लि इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: अदत्त्वा योऽतिथिभ्योऽन्नं न भुंक्ते सोऽतिथिप्रियः।   अदत्त्वान्नं दैवतेभ्यो यो न भुंक्ते स दैवतम्।।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -413,6 +490,11 @@ Know, O Yudhishthira, that that man who eats only after having fed his servants 
 That Brahmana who never eats till gods and guests are fed, wins, by such abstention, heaven itself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृत्यरु मत्तु अतिथिगळ भोजनवागदे स्वयं तानु अन्नग्रहणमाडद द्विजनु भोजन माडदे इरुवुदर आ पुण्यदिंद स्वर्गवन्नु जयिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभुक्तवत्सु नाश्नानः सततं यस्तु वै द्विजः।  
@@ -432,6 +514,11 @@ That Brahmana who never eats till gods and guests are fed, wins, by such abstent
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु, पितृगळु, अतिथिगळॊंदिगॆ भृत्यरु ऊटमाडिद नंतर उळिद अन्नवन्नु तिन्नुववनन्नु विघसाशि ऎंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +543,11 @@ That Brahmana who never eats till gods and guests are fed, wins, by such abstent
 <details><summary>Ganguli</summary>
 
 He is said to subsist upon sacrificial remnants, who eats only what remains after feeding the gods, the Pitris, servants, and guests. Such men win numberless regions of felicity in next life. To their homes come, with Brahman himself, the gods and the Apsaras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंथवरिगॆ अनंत लोकगळु प्राप्तवागुत्तवॆ. ब्रह्मनिंदलू अप्सरॆयरिंदलू सहितराद देवतॆगळु अवन मनॆयन्नु परिक्रमिसुत्तिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -483,6 +575,13 @@ He is said to subsist upon sacrificial remnants, who eats only what remains afte
 They who share their food with the deities and the Pitris pass their days in constant happiness with their sons and grandsons and at last, leaving off this body, attain to a very high end.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु मत्तु पितृगळ जॊतॆगॆ[^bmr_12_214_214_6] भोजन माडुववरु ई लोकदल्लि पुत्र-पौत्ररॊंदिगॆ रमिसुत्तारॆ मत्तु परलोकदल्लि उत्तम गतियन्नु पडॆयुत्तारॆ.”
+
+[^bmr_12_214_214_6]: अवरिगॆ अवर भागगळन्नु समर्पिसिद नंतर (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवताभिश्च ये सार्धं पितृभिश्चोपभुञ्जते।  
@@ -492,6 +591,11 @@ They who share their food with the deities and the Pitris pass their days in con
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो देवताओं और पितरोंके साथ (अर्थात् उन्हें उनका भाग अर्पण करके) भोजन करते हैं, वे इस लोकमें पुत्र-पौत्रोंके साथ रहकर आनन्द भोगते हैं और परलोकमें भी उन्हें परम उत्तम गति प्राप्त होती है॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि अमृतप्राशनिक ऎन्नुव इन्नूराहदिनाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "110 पश्चिम दिशाका वर्णन"
 
 पश्चिमदिशाका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गरुडनु गालवनिगॆ पश्चिम दिक्कन्नु वर्णिसिदुदु (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "110 पश्चिम दिशाका वर्णन"
 <details><summary>Ganguli</summary>
 
 "Garuda said, 'This quarter is the favourite one of king Varuna, the ruler of the ocean. Indeed, the lord of the waters had his origin here, and it is hither that sovereignty lieth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुपर्णनु हेळिदनु: “इदु गोपति वरुण राजन दिक्कु. सलिलराजनु सदा इल्लिये प्रतिष्ठनागिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _गरुड़ कहते हैं—_ गालव! यह जो सा�
 And since it is here that towards the day's end (paschat) the sun dismisseth his rays that this quarter, O best of the twice-born ones, is called the west (paschima).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! दिनद पश्चात् सूर्यनु स्वयं किरणगळन्नु अल्लि विसर्जिसुवुदरिंद ई दिक्कु पश्चिमवॆंदु विख्यातवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र पश्चादहः सूर्यो विसर्जयति गाः स्वयम्।  
@@ -94,6 +109,11 @@ And since it is here that towards the day's end (paschat) the sun dismisseth his
 For ruling over all aquatic creatures and for the protection of the water themselves, illustrious and divine Kasyapa installed Varuna here (as the king of this region).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जलचरर मत्तु सलिलगळ रक्षणॆगागि भगवान् कश्यप देवनु वरुणनन्नु इल्लि अभिषेकिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यादसामत्र राज्येन सलिलस्य च गुप्तये।  
@@ -117,6 +137,11 @@ For ruling over all aquatic creatures and for the protection of the water themse
 <details><summary>Ganguli</summary>
 
 Quaffing all the six juices of Varuna, the moon, the dispeller of darkness, becometh young again in the beginning of the fortnight. It was in the quarter, O Brahmana, that the Daityas were routed and bound fast by the wind-god. And afflicted by a mighty tempest, and breathing hard (as they fled), they at last laid themselves down in this region to sleep (the sleep that knows no waking).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि वरुणन ऎल्ल आरु रसगळन्नु कुडिदु तमस्सन्नु कळॆयुव सोमनु शुक्लपक्षद आदियल्लि तरुणनागि हुट्टुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -144,6 +169,11 @@ Quaffing all the six juices of Varuna, the moon, the dispeller of darkness, beco
 Hither is that mountain called Asta which is the cause of the evening twilight, and which (daily) receiveth the sun lovingly turning towards it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई दिक्किनल्लि दैत्यरु वायुविनिंद कट्टि ऎसॆयल्पट्टिद्दरु. द्विज! आ भिरुगाळिगॆ सिलुकि निट्टुसिरु बिडुत्ता अवरु इल्लिये निद्दॆ माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र पश्चात् कृता दैत्या वायुना संयतास्तदा।  
@@ -169,6 +199,11 @@ Hither is that mountain called Asta which is the cause of the evening twilight, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि सायंकालद संध्या समयवन्नु ऒदगिसुव अस्त ऎंब हॆसरिन पर्वतवु सूर्यनन्नु प्रणयिसि स्वीकरिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र सूर्यं प्रणयिनं प्रतिगृह्णाति पर्वतः।  
@@ -192,6 +227,11 @@ Hither is that mountain called Asta which is the cause of the evening twilight, 
 <details><summary>Ganguli</summary>
 
 It is from this quarter that both Night and Sleep, issuing out at the close of day, spread themselves, as if, for robbing all living creatures of half their allotted periods of life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दिवसवु कळॆदु होदाग अल्लि रात्रि मत्तु निद्दॆगळु जीवलोकद अर्ध आयुस्सन्नु कदियलु पसरिसुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -224,6 +264,11 @@ It is from this quarter that both Night and Sleep, issuing out at the close of d
 It was here that Sakra, beholding (his stepmother) the goddess Diti lying asleep in a state of pregnancy, cut off the foetus (into forty-nine parts), whence sprang the (forty-nine) Maruts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि गर्भवन्नु धरिसि मलगिद्द दिति देविय गर्भवन्नु शक्रनु विभजनॆ माडिदनु मत्तु अवुगळिंद मरुद्गणरु जनिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र देवीं दितिं सुप्तामात्मप्रसवधारिणीम्।  
@@ -247,6 +292,11 @@ It was here that Sakra, beholding (his stepmother) the goddess Diti lying asleep
 <details><summary>Ganguli</summary>
 
 It is towards this direction that the roots of Himavat stretch towards the eternal Mandara (sunk in the ocean). By journeying for even a thousand years one cannot attain to the end of those roots.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि हिमवत् पर्वतद बेरुगळु मंदर पर्वतद वरॆगू शाश्वतवागि पसरिसिवॆ. साविर वर्षगळु प्रयाणिसिदरू ई बेरुगळ कॊनॆयन्नु तलुपलारॆवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -285,6 +335,11 @@ It is towards this direction that the roots of Himavat stretch towards the etern
 It is in this region that Surabhi (the mother of cows), repairing to the shores of the extensive lake, adorned with golden lotuses, poureth forth her milk.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि कांचनशैलद कांचन सरोवरद तीरवन्नु सेरि सुरभियु हालन्नु सुरिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र काञ्चनशैलस्य काञ्चनाम्बुरुहस्य च।  
@@ -315,6 +370,11 @@ It is in this region that Surabhi (the mother of cows), repairing to the shores 
 Here in the midst of the ocean is seen the headless trunk of the illustrious Swarbhanu (Rahu) who is always bent upon devouring both sun and the moon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि समुद्रद मध्यदल्लि सोम-सूर्यरन्नु नुंगलु कातरनागिरुव सूर्यनंतॆये इरुव स्वर्भानु (राहु) विन शिरविल्लद देहवु काणुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र मध्ये समुद्रस्य कबन्धः प्रतिदृश्यते।  
@@ -338,6 +398,11 @@ Here in the midst of the ocean is seen the headless trunk of the illustrious Swa
 <details><summary>Ganguli</summary>
 
 Here is heard the loud chanting of the Vedas by Suvarnasiras, who is invincible and of immeasurable energy, and whose hair is eternally green.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लि अदृश्यनू, अप्रमेयनू, हसिरुबण्णद कूदलिरुववनू आद सुवर्णशिरसनु दॊड्ड ध्वनियल्लि वेदगळन्नु हाडुवुदु केळिबरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -376,6 +441,11 @@ Here is heard the loud chanting of the Vedas by Suvarnasiras, who is invincible 
 It is in this region that the daughter of Muni Harimedhas remained transfixed in the welkin in consequence of Surya's injunction couched in the words--Stop, Stop.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि हरिमेधसन कुमारि ध्वजवती ऎंब हॆसरिनवळु “निल्लु! निल्लु!” ऎंब सूर्यन शासनदंतॆ अल्लिये निंतुबिट्टिद्दाळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ध्वजवती नाम कुमारी हरिमेधसः।  
@@ -404,6 +474,11 @@ It is in this region that the daughter of Muni Harimedhas remained transfixed in
 <details><summary>Ganguli</summary>
 
 Here, O Galava, wind, and fire, and earth, and water, are all free, both day and night, from their painful sensations.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गालव! अल्लि वायु, अग्नि, नीरु, आकाश, दिन, रात्रिगळु दुःखस्पर्षदिंद मुक्तवागुत्तवॆ. अल्लिंद मुंदॆ सूर्यन गतियु वक्रवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -461,6 +536,11 @@ Here, O Galava, wind, and fire, and earth, and water, are all free, both day and
 It is from this region that the sun's course begins to deviate from the straight path, and it is in this direction that all the luminous bodies (the constellations) enter the solar sphere. And having moved for twenty-eight nights with the sun, they come out of the sun's course to move in accompaniment with the moon. It is in this region that the rivers which always feed the ocean have their sources.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि ऎल्ल नक्षत्रगळू सूर्यमंडलवन्नु प्रवेशिसुत्तवॆ. भानुविनॊंदिगॆ इप्पत्तॆंटु रात्रिगळन्नु कळॆदु, सूर्यन संगवन्नु तॊरॆदु पुनः सोमन संगदल्लि बरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अष्टाविंशतिरात्रं च चङ्क्रम्य सह भानुना।  
@@ -491,6 +571,11 @@ It is from this region that the sun's course begins to deviate from the straight
 Here, in the abode of Varuna, are the waters of the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि नित्यवू सागरवन्नु हुडुकिकॊंडु होगुव नदिगळु हुट्टुत्तवॆ. इल्लि मूरु लोकगळ नीरुगळू वरुणन आश्रयदल्लिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र नित्यं स्रवन्तीनां प्रभवः सागरोदयः।  
@@ -516,6 +601,11 @@ Here, in the abode of Varuna, are the waters of the three worlds.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि पन्नगराज अनंतन मनॆयिदॆ. अल्लि अनादिनिधन विष्णुविन अनुत्तम स्थानवू इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र पन्नगराजस्याप्यनन्तस्य निवेशनम् ।  
@@ -539,6 +629,11 @@ Here, in the abode of Varuna, are the waters of the three worlds.
 <details><summary>Ganguli</summary>
 
 In this region is situate the abode of Anarta, the prince of snakes. And here is the unrivalled abode also of Vishnu, who is without beginning and without end. In this region is also situate the abode of the great Rishi Kasyapa, the son of Maricha. The western quarter is thus narrated to thee in course of telling thee of the different points.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि अनलसख पवनन मनॆयिदॆ. अल्लि महर्षि कश्यप मत्तु मारीचन निवेशनगळू इवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -566,6 +661,11 @@ In this region is situate the abode of Anarta, the prince of snakes. And here is
 Tell me now, O Galava, towards which side, O best of regenerate persons, shall we go?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गालव! द्विजसत्तम! इदु पश्चिम मार्ग. ई दिक्कन्नु निनगॆ वर्णिसिद्देनॆ. निनगॆ ऎल्लिगॆ होगुव बुद्धियिदॆ? हेळु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष ते पश्चिमो मार्गो दिग्द्वारेण प्रकीर्तितः।  
@@ -575,6 +675,11 @@ Tell me now, O Galava, towards which side, O best of regenerate persons, shall w
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 द्विजश्रेष्ठ गालव! इस प्रकार मैंने तुम्हें संक्षेपसे पश्चिमका मार्ग बताया है। अब बताओ, तुम्हारा क्या विचार है? हम दोनों किस दिशाकी ओर चलें?॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि गालवचरितॆयल्लि नूराऎंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

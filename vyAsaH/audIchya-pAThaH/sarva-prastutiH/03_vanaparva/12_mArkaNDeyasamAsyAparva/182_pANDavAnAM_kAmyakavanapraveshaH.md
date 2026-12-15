@@ -15,6 +15,11 @@ title_full = "182 वर्षा और शरद्-ऋतुका वर्�
 
 वर्षा और शरद्-ऋतुका वर्णन एवं युधिष्ठिर आदिका पुनः द्वैतवनसे काम्यकवनमें प्रवेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्वैतवनदल्लि मळॆगालद वर्णनॆ (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +38,11 @@ title_full = "182 वर्षा और शरद्-ऋतुका वर्�
 <details><summary>Ganguli</summary>
 
 (Markandeya-Samasya Parva)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अल्लि अवरु वासिसुत्तिरुवाग बेसगॆयन्नु कॊनॆगॊळिसुव, सर्वभूतगळिगू सुखकर मळॆगालवु प्रारंभवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +75,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Vaisampayana said, "While they were dwelling at that place, there set in the season of the rains, the season that puts an end to the hot weather and is delightful to all animated beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आकाश मत्तु ऎल्ल दिक्कुगळन्नू आवरिसि, जोरागि गुडुगुव कप्पु मोडगळु ऒंदे समनॆ दिनरात्रियू मळॆसुरिसलु प्रारंभिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 छादयन्तो महाघोषाः खं दिशश्च बलाहकाः।  
@@ -88,6 +103,11 @@ Vaisampayana said, "While they were dwelling at that place, there set in the sea
 <details><summary>Ganguli</summary>
 
 Then the black clouds, rumbling loudly, and covering the heavens and the cardinal points, ceaselessly rained during day and night. These clouds, counted by hundreds and by thousands, looked like domes in the rainy season. From the earth disappeared the effulgence of the sun; its place was taken by the stainless lustre of the lightning; the earth became delightful to all, being overgrown with grass, with gnats and reptiles in their joy; it was bathed with rain and possessed with calm.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नूरारु साविरारु संख्यॆगळ ई मळॆगालद मोडगळु गोपुरगळंतॆ कंडवु. भूमियिंद सूर्यन प्रतापवे इल्लदंतागि, बदलागि मिंचिन प्रभॆये बॆळकन्नु तंदितु. बॆळॆद हुल्लु सस्यगळिंद तुंबिद भूमियु ऎल्लरिगू संतसवन्नु तंदितु. मळॆयिंद तोय्द सरीसर्पगळु तंपागि संतसगॊंडवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -135,6 +155,11 @@ Then the black clouds, rumbling loudly, and covering the heavens and the cardina
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नॆलद मेलॆल्ला नीरु तुंबिरलु नॆलदल्लिन एरु तग्गुगळु काणदंतायितु; नदियिदॆयो, काडिदॆयो एनू तोरदंतायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न स्म प्रज्ञायते किंचिदम्भसा समवस्तृते।  
@@ -160,6 +185,11 @@ Then the black clouds, rumbling loudly, and covering the heavens and the cardina
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बेसगॆयु कॊनॆगॊळ्ळलु तुंबिद नदिगळु भुसुगुट्टुव सर्पगळंतॆ जोरागि आर्भटिसुत्ता अति वेगदल्लि काडुगळल्लि हरिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षुब्धतोया महावेगाः श्वसमाना इवाशुगाः।  
@@ -184,6 +214,11 @@ Then the black clouds, rumbling loudly, and covering the heavens and the cardina
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मळॆय हॊडॆतक्कॆ सिलुकिद हंदिगळु, जिंकॆगळु मत्तु पक्षिगळु विविध रीतिगळल्लि कूगाडुवुदु काननद कॊनॆयवरॆगू केळिबरुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -474,6 +509,11 @@ And as soon as the dark fortnight set in immediately after, the sons of Pandu en
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 फिर कृष्ण-पक्षका उदय होनेपर पाण्डवलोग धौम्य मुनि, सारथिगण तथा पाकशालाध्यक्षके साथ काम्यक-वनकी ओर चल दिये॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि मार्कंडेयसमस्यापर्वदल्लि काम्यकवनप्रवेशदल्लि नूराऎप्पत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

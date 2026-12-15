@@ -12,3 +12,8 @@ Mahabharata Lakashnalakra tika of Vadiraja/Mahabharata Lakashnalakra tika of Vad
 
 K. M. Ganguli (tr.), The Mahabharata of Krishna-Dwaipayana Vyasa, published by Pratap Chandra Roy, Calcutta: Bharata Press, 1883–1896 ([Pramāṇa (`in.lit.mahabharata.vyasa~en-ganguli`)](https://indike.org/pramana/in.lit.mahabharata.vyasa~en-ganguli), Public domain (text); sacred-texts.com formatting).
 </details>
+
+<details><summary>BM Ramesh - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Translation of the Sukthankar BORI Critical Edition of the Mahābhārata into Kannada by B. M. Ramesh (transliterated to Devanāgarī from the archived `vyasaonline/mahAbhArata` repository).
+</details>

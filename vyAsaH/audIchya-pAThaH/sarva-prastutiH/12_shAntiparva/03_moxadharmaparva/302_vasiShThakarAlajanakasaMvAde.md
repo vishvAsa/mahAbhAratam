@@ -14,6 +14,11 @@ title_full = "302 वसिष्ठ और करालजनकका सं�
 
 वसिष्ठ और करालजनकका संवाद—क्षर और अक्षरतत्त्वका निरूपण और इनके ज्ञानसे मुक्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+क्षर मत्तु अक्षर तत्त्वगळ निरूपणॆ (1-48).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "302 वसिष्ठ और करालजनकका सं�
 YUDHISHTHIRA SAID, 'O king thou hast duly propounded unto me, in the way in which it should be, the path of Yoga which is approved by the wise, after the manner of a loving preceptor unto his pupil. I ask now about the principles of the Sankhya philosophy. Do thou discourse to me on those principles in their entirety. Whatever knowledge exists in the three worlds is known to thee!'
 
 "Bhishma said, 'Listen now to what the subtile principles are of the followers of the Sankhya doctrine have been established by all the great and puissant Yatis having Kapila their first. In that doctrine O chief of men, no errors are discoverable. Many, indeed, are its merits. In fact, there is no fault in it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “नीनु हेळिद यावुदन्नु पडॆदुकॊंडु जीववु पुनः ई संसारक्कॆ हिंदिरुगुवुदिल्लवो आ अक्षर तत्त्ववु एनु? मत्तु नीनु हेळिद यावुदरिंद जीववु पुनः जन्मताळुत्तदॆयो आ क्षर तत्त्ववु यावुदु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _युधिष्ठिरने पूछा—_ पितामह! वह �
 <details><summary>Ganguli</summary>
 
 Comprehending with the aid of knowledge that all objects exist with faults, indeed, understanding that the objects--so difficult to cast off--with which human beings and Pisachas and Rakshasas and Yakshas and snakes and Gandharvas and pitris and those that are wandering in the intermediate orders of beings (such as birds and animals) and great birds (such as Garuda and others) and the Maruts and royal sages and regenerate sages and Asuras and Viswedevas and the celestial Rishis and Yogins invested with supreme puissance and the Prajapatis and Brahman himself are engaged, and understanding truly what the highest limit is of one's period of existence in this world, and apprehending also the great truth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिनिषूदन! कुरुनंदन! महाबाहो! क्षर मत्तु अक्षरगळ स्वरूपगळन्नु स्पष्टरूपदल्लि तिळिदुकॊळ्ळलु नानु निन्नन्नु केळुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -92,6 +107,11 @@ Comprehending with the aid of knowledge that all objects exist with faults, inde
 O foremost of eloquent men, about what is called felicity here, having a clear knowledge of what the sorrows are that overtake when the hour comes all those that are concerned with (transitory) objects and knowing full well the sorrows of those that have fallen into the intermediate orders of being and of those that have sunk into hell, perceiving all the merits and all the faults of heaven, O Bharta, and all the demerits that attach to the declarations of the Vedas and all the excellencies that are connected with them recognising the faults and merits of the Yoga and the Sankhya systems of philosophy, realizing also that the quality of Sattwa has ten properties, that of Rajas has nine, and that of Tamas has eight, that the Understanding has seven properties, the Mind has six, and Space has five, and once more conceiving that the Understanding has four properties and Tamas has three, and the Rajas has two and Sattwa has, one, and truly apprehending the path that is followed by all objects when destruction overtakes them and what the course is of self knowledge, the Sankhyas, possessed of knowledge and experience and exalted by their perceptions of causes, and acquiring thorough auspiciousness, attain to the felicity of Emancipation like the rays of the Sun, or the Wind taking refuge in Space.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदपारंगत विप्ररु, महाभाग ऋषिगळु मत्तु महात्म यतिगळू कूड निन्नन्ने ज्ञाननिधियॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं हि ज्ञाननिधिर्विप्रैरुच्यसे वेदपारगैः।  
@@ -118,6 +138,11 @@ O foremost of eloquent men, about what is called felicity here, having a clear k
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भास्करनिगॆ दक्षिणायनदल्लि इन्नु स्वल्पवे दिनगळु उळिदुकॊंडिवॆ. भगवान् सूर्यनु उत्तरायणक्कॆ कालिडुत्तले नीनु परम गतियन्नु सेरुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शेषमल्पं दिनानां ते दक्षिणायनभास्करे।  
@@ -141,6 +166,11 @@ O foremost of eloquent men, about what is called felicity here, having a clear k
 <details><summary>Ganguli</summary>
 
 Vision is attached to form; the sense of scent to smell, the ear to sound, the tongue to juices, and the skin (or body) to touch.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु हॊरटु होगलु नावु श्रेयस्करवादवुगळन्नु यारिंद केळबल्लॆवु? नीनु ज्ञानद्रव्यदिंद उरियुत्तिरुव मत्तु कुरुवंशवन्नु बॆळगिसुव दीप.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -170,6 +200,11 @@ The wind has for its refuge Space.
 Stupefaction has Tamas (Darkness) for its refuge. Cupidity has the objects of the senses for its refuge. Vishnu is attached to (the organs of) motion. Sakra is attached to (the organs of) strength. The deity of fire is attached to the stomach, Earth is attached to the Waters. The Waters have Heat (or fire) for their refuge.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुकुलोद्वह! राजेंद्र! आदुदरिंद निन्निंदले इवॆल्लवन्नु केळ बयसुत्तेनॆ. निन्न ई अमृतमय वचनगळन्नु केळि ननगॆ इन्नू तृप्तियागिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदेतच्छ्रोतुमिच्छामि त्वत्तः कुरुकुलोद्वह ।  
@@ -195,6 +230,11 @@ Stupefaction has Tamas (Darkness) for its refuge. Cupidity has the objects of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ई विषयदल्लि पुरातन इतिहासवाद वसिष्ठ मत्तु करालजनकर संवादवन्नु निनगॆ हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ते वर्तयिष्यामि इतिहासं पुरातनम्।  
@@ -218,6 +258,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 <details><summary>Ganguli</summary>
 
 Heat attaches itself to the Wind; and the wind has Space for its refuge; and Space has Mahat for its refuge, and Mahat has the Understanding for its foundation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळल्लि सूर्य समान तेजस्वियागिद्द मुनिश्रेष्ठ वसिष्ठनु कुळितिरलु राजा जनकनु परम श्रेयस्कर ज्ञानद कुरितु केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -247,6 +292,11 @@ Heat attaches itself to the Wind; and the wind has Space for its refuge; and Spa
 The Understanding has its refuge in Tamas; Tamas has Rajas for its refuge; Rajas is founded upon Sattwa; and Sattwa is attached to the Soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॊम्मॆ परम अध्यात्म कुशल, अध्यात्म गतिनिश्चयि, मैत्रावरुणर पुत्र वसिष्ठनु कुळितिरलु अवनन्नु अंजली बद्धनागि अभिवंदिसि राजा करालजनकनु सुंदर अक्षरगळिंद कूडिद विनयपूर्ण मत्तु कृतकरहित मधुर वाणियल्लि ऋषिवरनन्नु प्रश्निसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परमध्यात्मकुशलमध्यात्मगतिनिश्चयम् ।  
@@ -268,6 +318,11 @@ The Understanding has its refuge in Tamas; Tamas has Rajas for its refuge; Rajas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! ऎल्लिंद मनीषिणरु पुनः ई संसारक्कॆ हिंदिरुगुवुदिल्लवो आ सनातन परब्रह्मन स्वरूपद वर्णनॆयन्नु नानु केळ बयसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +350,12 @@ The Understanding has its refuge in Tamas; Tamas has Rajas for its refuge; Rajas
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्षरवॆंदु करॆयल्पडुवुदर कुरितु तिळिय बयसुत्तेनॆ. यावुदरल्लि ई जगत्तु लयवागुवुदो मत्तु यावुदन्नु अक्षरवॆंदु हेळिद्दारो आ कल्याणमय शिवस्वरूपद
+कुरितू तिळिय बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च तत् क्षरमित्युक्तं यत्रेदं क्षरते जगत्।  
@@ -320,6 +381,11 @@ The Understanding has its refuge in Tamas; Tamas has Rajas for its refuge; Rajas
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठनु हेळिदनु: “पृथिवीपाल! ई जगत्तु हेगॆ क्षयवागुत्तदॆ मत्तु यावुदे कालदल्लियू क्षरवागद आ अक्षरद कुरितु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रूयतां पृथिवीपाल क्षरतीदं यथा जगत्।  
@@ -339,6 +405,11 @@ _वसिष्ठजीने कहा—_ भूपाल! जिस प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळ हन्नॆरडु साविर वर्षगळिगॆ ऒंदु चतुर्युगवागुत्तदॆ ऎंदु तिळिदुको. ऒंदु साविर महायुगवन्ने ब्रह्मन ऒंदु दिन अथवा ऒंदु कल्प ऎंदु हेळिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -371,6 +442,11 @@ The soul has the glorious and puissant Narayana for its refuge. That glorious de
 the acts of persons attached to the objects of the senses, understanding also the character of the senses and the sensual objects which have their refuge in the Soul, appreciating the difficulty of Emancipation and the scriptures that bear upon it knowing fully the nature of the vital breaths called Prana, Apana, Samana, Vyana, and Udana, as also the two other breaths, viz., the one going downward and the other moving upward indeed, knowing those seven breaths ordained to accomplish seven different functions, ascertaining the nature of the Prajapatis and the Rishis and the high paths, many in number, of virtue or righteousness, and the seven Rishis and the innumerable royal Rishis, O scorcher of foes, and the great celestial Rishis and the other regenerate Rishis endued with the effulgence of the Sun, beholding all these falling away from their puissance in course of many long ages, O monarch, hearing of the destruction of even of all the mighty beings in the universe, understanding also the inauspicious end that is attained, O king, by creatures of sinful acts, and the miseries endured by those that fall into the river Vaitarani in the realms of Yama, and the inauspicious wanderings of creatures through diverse wombs, and the character of their residence in the unholy uterus in the midst of blood and water and phlegm and urine and faeces, all of foul smell, and then in bodies that result from the union of blood and the vital seed, of marrow and sinews, abounding with hundreds of nerves and arteries and forming an impure mansion of nine doors, comprehending also what is for his own good what those divers combinations are which are productive of good beholding the abominable conduct of creatures whose natures are characterised by Darkness or Passion or Goodness, O chief of Bharata's race--conduct that is reprehended, in view of its incapacity to acquire Emancipation, by the followers of the Sankhya doctrine who are fully conversant with the Soul, beholding the swallowing up of the Moon and the Sun by Rahu, the falling of stars from their fixed positions and the diversions of constellations from their orbits, knowing the sad separation of all united objects and the diabolical behaviour of creatures in devouring one another, seeing the absence of all intelligence in the infancy of human beings and the deterioration and destruction of the body, marking the little attachment creatures have to the quality of Sattwa in consequence of their being overwhelmed by wrath and stupefaction, beholding also only one among thousands of human beings resolved to struggle after the acquisition of Emancipation, understanding the difficulty of attaining to Emancipation according to what is stated in the scriptures, seeing the marked solicitude that creatures manifest for all unattained objects and their comparative indifference to all objects that have been attained marking the wickedness that results from all objects of the senses O king and the repulsive bodies, O son of Kunti, of persons reft of life, and the residence, always fraught with grief, of human beings, O Bharata, in houses (in the midst of spouses and children), knowing the end of those terrible and fallen men who become guilty of slaying Brahmanas, and of those wicked Brahmanas that are addicted to the drinking of alcoholic stimulants, and the equally sad end of those that become criminally attached to the spouses of their preceptors, and of those men, O Yudhishthira, that do not properly reverence their mothers, as also of those that have no reverence and worship to offer to the deities, understanding also, with the help of that knowledge (which their philosophy imparts), the end that of all perpetrators of wicked acts, and the diverse ends that overtake those who have taken birth among the intermediate orders, ascertaining the diverse declarations of the Vedas, the courses of seasons, the fading of years, of months, of fortnights, and of days, beholding directly the waxing and the waning of the Moon, seeing the rising and the ebbing of the seas, and the diminution of wealth and its increase once more, and the separation of united objects, the lapse of Yugas, the destruction of mountains, the drying up of rivers, the deterioration of (the purity of) the several orders and the end also of that deterioration occurring repeatedly, beholding the birth, decrepitude, death, and sorrows of creatures, knowing truly the faults attaching to the body and the sorrows to which human beings are subject, and the vicissitudes to which the bodies of creatures are subject, and understanding all the faults that attach to their own souls, and also all the inauspicious faults that attach to their own bodies (the followers of the Sankhya philosophy succeed in attaining to Emancipation).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवन रात्रियू अष्टे प्रमाणद्दागिद्दु रात्रिय अंत्यदल्लि अवनु ऎच्चरगॊळ्ळुत्तानॆ. ई संपूर्ण जगत्तू आ अनंतकर्मि, महान् भूत, अग्रज, ब्रह्मन स्वरूपवागिदॆ. अणिम, लघिम मत्तु प्राप्ति मॊदलाद सिद्धिगळ ऒडॆय, ईशान, ज्योति, निराकार परमेश्वरने आ मूर्तिमान् ब्रह्मनन्नु सृष्टिसुत्तानॆ. परमात्मनु ज्योति स्वरूपनु, स्वयं प्रकटगॊळ्ळुववनू मत्तु अविनाशियू आगिद्दानॆ. अवन कैगळु, कालुगळु, कण्णुगळु, मस्तकगळु मत्तु मुखगळु ऎल्लॆडॆ इवॆ. किविगळू ऎल्ल कडॆ इवॆ. अवनु संसारद ऎल्ल कडॆ व्याप्तनागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रात्रिश्चैतावती राजन् यस्यान्ते प्रतिबुद्ध्यते।  
@@ -394,6 +470,11 @@ the acts of persons attached to the objects of the senses, understanding also th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भगवान् हिरण्यगर्भने परमेश्वरनिंद उत्पन्ननाद ऎल्लरिगिंतलू अग्रजनु. इवनन्ने बुद्धि ऎंदू हेळिद्दारॆ. योग शास्त्रगळल्लि इदन्ने महान् ऎंदू हेळिद्दारॆ. इवनन्ने विरिंचि ऎंदू हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -426,6 +507,11 @@ the acts of persons attached to the objects of the senses, understanding also th
 Truly understanding gunas by the aid of hundreds of gunas, hundreds of faults, and diverse causes by hundreds of causes, ascertaining that the world is like the froth of water, enveloped by hundreds of illusions flowing from Vishnu, like a painted edifice, and as unsubstantial as a reed, beholding it to be (as terrible as) a dark pit, or as unreal as bubbles of water, for the years that compose its age are as shortlived (compared to the duration of eternity) as bubbles, seeing it exposed to immediate destruction, bereft of happiness, having certain ruin for its end and from which it can never escape, sunk in Rajas and Tamas, and utterly helpless like an elephant sunk in mire,--noting all this--the Sankhyas, O king, endued with great wisdom, casting off all affections arising from one's relation towards one's children, by the aid, O king, of that extensive and all-embracing knowledge which their system advocates and cutting off quickly, with the weapon of knowledge and the bludgeon of penances, O Bharata, all inauspicious scents born of Rajas and all scents of a like nature arising from Tamas and all auspicious scents arising from Sattwa and all pleasures of the touch (and of the other senses) born of the same three qualities and inhering to the body, indeed, O Bharata, aided by the Yoga of knowledge, these Yatis crowned with success,--cross the Ocean of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनेक नाम-रूपगळिंद कूडिद ई हिरण्यगर्भ ब्रह्मन वर्णनॆयु सांख्यशास्त्रगळल्लियू इदॆ. इवनन्ने विचित्ररूपी, विश्वात्मा मत्तु एकाक्षर ऎंदु हेळिद्दारॆ. इवने स्वयं त्रिलोकगळन्नु रचिसिदनु मत्तु विस्तरिसिदनु. हीगॆ बहुरूपगळन्नु धरिसुवुदर कारण इवनन्नु विश्वरूप ऎंदू करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सांख्ये च पठ्यते शास्त्रे नामभिर्बहुधात्मकः।  
@@ -455,6 +541,11 @@ That Ocean, so terrible has sorrow for its waters. Anxiety and grief constitute 
 Disease and death are its gigantic alligators. The great fears that strike the heart at every step are its huge snakes. The deeds inspired by Tamas are its tortoises. Those inspired by Rajas are its fishes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई महातेजस्वी भगवान् हिरण्यगर्भनु विकारहॊंदि स्वयं ताने अहंकार मत्तु अदर अभिमानी प्रजापति विराटनन्नु सृष्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष वै विक्रियापन्नः सृजत्यात्मानमात्मना।  
@@ -480,6 +571,11 @@ Disease and death are its gigantic alligators. The great fears that strike the h
 Wisdom constitutes the raft for crossing it. The affections entertained for objects of the senses are its mire. Decrepitude constitutes its region of grief and trouble. Knowledge, O chastiser of foes, is its island. Acts constitute its great depth. Truth is its shores. Pious observances constitute the verdant weeds floating on its bosom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अव्यक्त (निराकार) दिंद व्यक्त (साकार) रूपदल्लि प्रकटवागुव मूल प्रकृतियन्नु विद्यासर्ग ऎंदु करॆयुत्तारॆ. महत्तत्त्व मत्तु अहंकारगळन्नु अविद्यासर्ग ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्यक्ताद् व्यक्तमापन्नं विद्यासर्गं वदन्ति तम्।  
@@ -503,6 +599,11 @@ Wisdom constitutes the raft for crossing it. The affections entertained for obje
 <details><summary>Ganguli</summary>
 
 Envy constitutes its rapid and mighty current.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अविधि (ज्ञान) मत्तु विधि (कर्म)गळ उत्पत्तियू अदे परमात्मनिंद आगिदॆ. श्रुतिशास्त्रार्थचिंतकरु अवुगळन्नु विद्या मत्तु अविद्या ऎंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -536,6 +637,11 @@ Envy constitutes its rapid and mighty current.
 The diverse sentiments of the heart constitute its mines. The diverse kinds of gratification are its valuable gems. Grief and fever are its winds. Misery and thirst are its mighty eddies. Painful and fatal diseases are its huge elephants. The assemblage of bones are its flights of steps, and phlegm is its froth. Gifts are its pearl-banks. The lakes of blood are its corals. Loud laughter constitutes its roars. Diverse sciences are its impassability.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! अहंकारदिंद सूक्ष्म भूतगळ सृष्टियु मूरने सृष्टियॆंदु तिळि. अहंकारदिंद सात्विक, राजस मत्तु तामस गुणगळ हुट्टुविकॆयन्नु नाल्कनॆय वैकृत सृष्टि ऎंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूतसर्गमहङ्कारात् तृतीयं विद्धि पार्थिव।  
@@ -555,6 +661,11 @@ The diverse sentiments of the heart constitute its mines. The diverse kinds of g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आकाश, वायु, तेज, जल मत्तु पृथ्वी – ई ऐदु महाभूतगळु मत्तु शब्द, स्पर्श, रूप, रस मत्तु गंध – ई ऐदु विषयगळु वैकृत सृष्टियल्लि हुट्टुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -579,6 +690,11 @@ The diverse sentiments of the heart constitute its mines. The diverse kinds of g
 <details><summary>Ganguli</summary>
 
 Tears are its brine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! ई हत्तर उत्पत्तियु जॊतॆयल्लिये आगुत्तदॆ. इदरल्लि संशयविल्ल. ऐदनॆयदन्नु प्राणिगळिगॆ विशेष प्रयोजनकरवाद भौतिक सर्ग (सृष्टि) ऎंदु तिळिदुको.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -606,6 +722,11 @@ Tears are its brine.
 <details><summary>Ganguli</summary>
 
 Renunciation of company constitutes the high refuge (of those that seek to cross it). Children and spouses are its unnumbered leeches. Friends and kinsmen are the cities and towns on its shores. Abstention from injury, and Truth, are its boundary line. Death is its storm-wave. The knowledge of Vedanta is its island (capable of affording refuge to those that are tossed upon its waters).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! ई भौतिक सर्गदल्लि कण्णु, किवि, मूगु, चर्म मत्तु नालिगॆ – ई ऐदु ज्ञानेंद्रियगळू, वाणी, कै, कालु, गुद मत्तु लिंग – ई ऐदु कर्मेंद्रियगळू सेरिवॆ. बुद्धि हागू ई ज्ञान-कर्मेंद्रियगळु ऒट्टिगे हुट्टिकॊळ्ळुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -643,6 +764,11 @@ Renunciation of company constitutes the high refuge (of those that seek to cross
 Acts of compassion towards all creatures constitute its life-buoys, and Emancipation is the priceless commodity offered to those voyaging on its waters in search of merchandise. Like its substantive prototype with its equine head disgorging flames of fire, this ocean too has its fiery terrors. Having transcended the liability, that is so difficult to transcend, of dwelling within the gross body, the Sankhyas enter into pure space. Surya then bears, with his rays, those righteous men that are practicers of the Sankhya doctrines. Like the fibres of the lotus-stalk conveying water to the flower into which they all converge. Surya, drinking all things from the universe, conveys them unto those good and wise men. There attachments all destroyed, possessed of energy, endued with wealth of penances, and crowned with success, these Yatis, O Bharata, are born by that wind which is subtile, cooling, fragrant, and delicious to the touch, O Bharata! In fact, that wind which is the best of the seven winds, and which blows in regions of great felicity, conveys them, O son of Kunti, to that which is the highest end in space. Then space into which they are carried, O monarch, conveys them to the highest end of Rajas. Rajas then bear them to the highest end of Sattwa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई इप्पत्नाल्कु तत्त्वगळु प्राणिगळ शरीरगळल्लिरुत्तवॆ. तत्त्वदर्शी ब्राह्मणरु इदन्नु अरितुकॊंडु शोकिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा तत्त्वचतुर्विंशा सर्वाकृतिषु वर्तते।  
@@ -672,6 +798,11 @@ Acts of compassion towards all creatures constitute its life-buoys, and Emancipa
 <details><summary>Ganguli</summary>
 
 Sattwa then bears them, O thou of pure soul, to the Supreme and puissant Narayana. The puissant and pure-souled Narayana at last, through himself, bears them to the Supreme Soul.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरश्रेष्ठ! ई मूरू लोकगळल्लिरुव ऎल्ल देहधारिगळल्लियू इदे तत्त्वगळ समुदायवन्नु देहवॆंदु तिळियबेकु. देवता, मनुष्य, दानव, यक्ष, भूत, गंधर्व, किन्नर, महासर्प, चारण, पिशाच, देवर्षि, निशाचर, नॊणगळु, कीटगळु, सॊळ्ळॆ, दुर्गंधित कीटगळु, इलि, नायि, चंडाल, जिंकॆ, नायिय मांसवन्नु तिन्नुववरु, म्लेच्छ, आनॆ, कुदुरॆ, कत्तॆ, सिंह, वृक्ष, हसु मॊदलाद रूपवत्तागि मूर्तिमत्तागिरुव पदार्थगळॆल्लदरल्लियू इवे तत्त्वगळु काणुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -712,6 +843,11 @@ Sattwa then bears them, O thou of pure soul, to the Supreme and puissant Narayan
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पृथ्वी, जल मत्तु आकाशगळल्लिये देहधारिगळु निवासिसुत्तारॆ, बेरॆ ऎल्लियू अल्ल. इदु विद्वानर निश्चय. हीगॆ नानु केळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जले भुवि तथाऽऽकाशे नान्यत्रेति विनिश्चयः।  
@@ -735,6 +871,11 @@ Sattwa then bears them, O thou of pure soul, to the Supreme and puissant Narayan
 <details><summary>Ganguli</summary>
 
 Having reached the Supreme Soul, those stainless persons who have (by that time) become the body of (what is called). That attain to immortality, and they have never afterwards to return from that position.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! ई पंचभौतिक जगत्तॆल्लवन्नू व्यक्त ऎंदु हेळुत्तारॆ. प्रतिदिन इदर क्षयवागुत्तिरुत्तदॆ. आदुदरिंद इदन्नु क्षर ऎन्नुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -762,6 +903,11 @@ Having reached the Supreme Soul, those stainless persons who have (by that time)
 O King!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदक्किंत भिन्नवाद तत्त्ववेनिदॆयो अदन्नु अक्षर ऎंदु हेळुत्तारॆ. हीगॆ आ अव्यक्त अक्षरदिंद उत्पन्नवाद ई व्यक्तसंज्ञक मोहात्मक जगत्तु क्षरवागुवुदर कारण इदक्कॆ क्षर ऎन्नुव हॆसरिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदक्षरमित्युक्तं क्षरतीदं यथा जगत्।  
@@ -787,6 +933,11 @@ O King!
 That is the highest end, O son of Pritha, which is attained by those high-souled men who have transcended the influence of all pairs of opposites.'"
 
 Yudhishthira said, 'O sinless one, have those persons of firm vows after they have attained to that excellent position which is fraught with puissance and felicity, any recollection of their lives including birth and death? It behoveth thee to tell me properly what the truth is in respect, O thou of Kuru's race. I do not think it proper to question any one else than thee!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षर तत्त्वगळल्लि महत्तत्त्वद सृष्टिये मॊदलायितु. महाराज! यावुदु पुनः सृष्टिसल्पडुत्तदॆयो अदर कुरितु हेळियायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -818,6 +969,11 @@ Observing the scriptures bearing upon Emancipation, I find this great fault in t
 "Bhishma said, 'However difficult it may be to answer it, the question which thou hast asked, O son, is proper. Verily, the question is of such a kind that even they that are possessed of great learning become stupefied in answering it, O chief of Bharata's race. For all that, hear what the truth is as expounded by me. The high-souled followers of Kapila have set their high understandings on this point.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई इप्पत्नाल्कु तत्त्वगळिगू आचॆयिरुव भगवान् विष्णुवन्नु इप्पत्तैदनॆय तत्त्व ऎंदु हेळिद्दारॆ. तत्त्वगळिगॆ आश्रयनागिरुवुदरिंद मनीषिणरु अवनन्नु तत्त्व ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चविंशतिमो विष्णुर्निस्तत्त्वस्तत्त्वसंज्ञितः ।  
@@ -841,6 +997,13 @@ Observing the scriptures bearing upon Emancipation, I find this great fault in t
 <details><summary>Ganguli</summary>
 
 The senses of knowledge, O King, planted in the bodies of embodied creatures, are employed in their respective functions of perception. They are the instruments of the Soul, for it is through them that subtile Being perceives. Disunited with the Soul, the senses are like lumps of wood, and are without doubt, destroyed (in respect of the functions they serve) like the froth that is seen on the bosom of the ocean. When the embodied creature, O scorcher of foes, sinks into sleep along with his senses, the subtile Soul then roves among all subjects like the wind through space. The subtile Soul, during slumber, continues to see (all forms) and touch all objects of touch, O king, and taken in other perceptions, as well as when it is awake.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महत्तत्त्व मॊदलाद व्यक्त पादार्थगळु यावुदन्नु सृष्टिसुववो अवु यावुदादरू ऒंदु आकार अथवा मूर्तिय आश्रय पडॆदिरुत्तवॆ. ऎणिसिदरॆ इप्पत्नाल्कनॆय तत्त्ववे अव्यक्त प्रकृति मत्तु इप्पत्तैदनॆयदु निराकार परमात्म. [^bmr_12_291_291_1]
+
+[^bmr_12_291_291_1]: यन्मर्त्यमसृजद्व्यक्तं (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -868,6 +1031,11 @@ The senses of knowledge, O King, planted in the bodies of embodied creatures, ar
 In consequence of their inability to act without their director, the senses, during sleep, all become extinguished in their respective places (and lose their powers) like snakes deprived of poison. At such times, the subtile Soul, repairing into the respective place of all the senses, without doubt, discharges all their functions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अद्वितीय, चेतन, नित्य, सर्वस्वरूपी, निराकारी मत्तु सर्वात्म, आ परम पुरुष परमात्मने समस्त शरीरगळ हृदयगळल्लि निवासिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एव हृदि सर्वासु मूर्तिष्वातिष्ठतेऽऽत्मवान्।  
@@ -891,6 +1059,11 @@ In consequence of their inability to act without their director, the senses, dur
 <details><summary>Ganguli</summary>
 
 All the qualities of Sattwa, all the attributes of the Under-standing, O Bharata, as also those of Mind, and space, and Wind, O thou of righteous soul, and all the attributes of liquid substances, of Water, O Partha, and Of Earth,--these senses with these qualities,--O Yudhishthira, which inhere to Jiva-souls, are along with the Jiva-soul itself, overwhelmed by the Supreme Soul or Brahma. Acts also, good and bad, overwhelm that Jiva-soul.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सृष्टि मत्तु पलयगळु प्रकृतिय धर्मवागिदॆ. पुरुषनादरो सर्वथा अवुगळ संबंधरहितनु. आदरू आ प्रकृतिय संसर्गवश पुरुषनू कूड आ सृष्टि मत्तु प्रलयरूप धर्मदॊंदिगॆ जोडिसिकॊंडिरुववनंतॆ तोरुत्तानॆ. इंद्रियगळ विषयविल्लदिद्दरू इंद्रियगळु गोचरवागिरुवंतॆ, निर्गुणनागिद्दरू अवनु गुणवंतनॆंदु तोरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -924,6 +1097,11 @@ All the qualities of Sattwa, all the attributes of the Under-standing, O Bharata
 Like disciples waiting upon their preceptor with reverence, the senses too wait upon the Jiva-soul transcends Prakriti, it attains to Brahma that is without change, that is highest, that is Narayana, that is beyond all pairs of opposites, and that transcends Prakriti. Freed from both merit and demerit, the Jiva-soul entering the Supreme Soul which is divested of all attributes, and which is the home of all auspiciousness, does not return thence, O Bharata. What remains, O son, is the mind with the senses, O Bharata. These have to come back once more at the appointed season for doing the bidding of their great master. Soon after, O son of Kunti, (when this body is cast off) the Yati striving after Emancipation, endued as he is with knowledge and desirous as he is of Guna, succeeds in attaining to that Peace of Emancipation which is his who becomes bodiless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ सृष्टि मत्तु प्रलयगळन्नु चॆन्नागि तिळिदुकॊंडिरुव ई महान् आत्मवु अविकारियागिद्दरू प्रकृतिसंसर्गदिंद विकारगॊंडवनंतॆ काणुत्तानॆ. हीगॆ प्राकृत बुद्धि रहितनागिद्दरू शरीरदल्लि आत्माभिमानवन्नुंटुमाडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेष महानात्मा सर्गप्रलयकोविदः ।  
@@ -949,6 +1127,11 @@ Like disciples waiting upon their preceptor with reverence, the senses too wait 
 The Sankhyas, O king, are endued with great wisdom. They succeed in attaining to the highest end by means of this kind of knowledge. There is no knowledge that is equal to this.
 
 Do not yield to any kind of doubt. The knowledge which is described in the system of the Sankhyas is regarded as the highest. That knowledge is immutable and is eternally fixed. It is eternal Brahma in fulness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रकृतिय संसर्गवशनागिये अवनु सत्त्व, रज मत्तु तमोगुणयुक्तनागुत्तानॆ मत्तु अज्ञानी मनुष्यर संगमाडि अवरंतॆये तन्नन्नु शरीरस्थनॆंदु तिळियुव कारणदिंद अवनु सात्त्विक, राजस मत्तु तामस योनिगळल्लि जन्मताळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -982,6 +1165,11 @@ Do not yield to any kind of doubt. The knowledge which is described in the syste
 It has no beginning, middle and end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रकृतिय सहवासदिंद तन्न स्वरूपज्ञानवन्नु कळॆदुकॊंडु नानु शरीरक्किंत भिन्ननल्ल ऎंदु तिळिदुकॊळ्ळुत्तानॆ. “नानु इवनु, अवनु, इंथवन पुत्र, इंथह जातियवनु” इवे मॊदलागि हेळिकॊंडु अवनु सात्त्विकवे मॊदलाद गुणगळ अनुसरणॆयन्ने माडुत्तिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहवास विनाशित्वान्नान्योऽहमिति मन्यते ।  
@@ -1005,6 +1193,11 @@ It has no beginning, middle and end.
 <details><summary>Ganguli</summary>
 
 It transcends all pairs of opposites.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु तमोगुणदिंद मोह मॊदलाद नाना प्रकारद तामस भावगळन्नु, रजोगुणदिंद प्रवृत्ति मॊदलाद राजस भावगळन्नु मत्तु सत्त्वगुणवन्नाश्रयिसि प्रकाश मॊदलाद सात्त्विक भावगळन्नु पडॆदुकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1032,6 +1225,11 @@ It transcends all pairs of opposites.
 It is the cause of the creation of the universe. It stands in fulness. It is without deterioration of any kind. It is uniform, and everlasting. Thus are its praises sung by the wise. From it flow creation and destruction and all modifications. The great Rishis speak of it and applaud it in the scriptures. All learned Brahmanas and all righteous men regard it as flowing from Brahma, Supreme, Divine, Infinite, Immutable, and Undeteriorating.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्त्वगुण, रजोगुण मत्तु तमोगुणगळिंद क्रमशः शुक्ल, रक्त मत्तु कृष्ण – ई मूरु वर्णगळु प्रकटवागुत्तवॆ. प्रकृतियल्लि प्रकटवागुव ऎल्ल रूपगळू अवे मूरु वर्णगळल्लि सेरिकॊंडिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुक्ललोहितकृष्णानि रूपाण्येतानि त्रीणि तु।  
@@ -1055,6 +1253,11 @@ It is the cause of the creation of the universe. It stands in fulness. It is wit
 <details><summary>Ganguli</summary>
 
 All Brahmanas again that are attached to objects of the senses adore and applaud it by ascribing to it attributes that belong to illusion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तमोगुणी प्राणिगळु नरकक्कॆ होगुत्तवॆ. राजस प्राणिगळु मनुष्यलोकक्कॆ होगुत्तवॆ मत्तु सुखभागी सात्त्विक पुरुषरु देवलोकक्कॆ होगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1082,6 +1285,11 @@ All Brahmanas again that are attached to objects of the senses adore and applaud
 The same is the view of Yogins well observant of penances and meditation and of Sankhyas of immeasureable insight. The Srutis declare, O son of Kunti, that the Sankhya form of philosophy is the form of that Formless one. The cognitions (according to that philosophy) have, O chief of Bharata's race, been said to be the knowledge of Brahma.
 
 "There are two kinds of creatures on Earth, O lord of Earth, viz., mobile and immobile. Of these that are mobile are superior, That high knowledge, O king, which exists in persons conversant with Brahma, and that which occurs in the Vedas, and that which is found in other scriptures, and that in Yoga, and that which may be seen in the diverse Puranas, are all, O monarch, to be found in Sankhya philosophy. Whatever knowledge is seen to exist in high histories whatever knowledge occurs, O king, in the sciences appertaining to the acquisition of wealth as approved by the wise, whatever other knowledge exists in this world,--all these,--flow, O high-souled monarch, from the high knowledge that occurs among the Sankhyas. Tranquillity of soul, high puissance, all subtile knowledge of which the scriptures speak, penances of subtile force, and all kinds of felicity, O king, have all been duly ordained in the Sankhya system. Failing to acquire, O son of Pritha, that complete knowledge which is recommended by their system, the Sankhyas attain to the status of deities and pass many years in felicity. Lording it over the celestials as they will, they fall, upon the expiration of the allotted period, among learned Brahmanas and Yatis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+केवल अत्यंत पापकर्मगळ फलस्वरूपवागि जीववु पशु-पक्षी मॊदलाद तिर्यग्योनिगळन्नु पडॆयुत्तदॆ. पुण्य मत्तु पाप इवॆरडर सम्मिश्रणदिंद मनुष्यलोकवु दॊरॆयुत्तदॆ. मत्तु केवल पुण्यकर्मगळिंद जीवियु देवयोनियन्नु पडॆदुकॊळ्ळुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1117,6 +1325,11 @@ Casting off this body, those regenerate ones that follow the Sankhya system ente
 [^g12_12_302_7_n4]: That Narayana who does all this is the embodiment of the Sankhya system.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ प्रकृतियिंद उत्पन्नवाद पदार्थगळन्नु मनीषिणरु क्षर ऎंदु करॆयुत्तारॆ. इप्पत्तैदनॆय तत्त्ववेनिदॆयो अदु ज्ञानदिंदले प्राप्तवागुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमव्यक्तविषयं क्षरमाहुर्मनीषिणः ।  
@@ -1126,6 +1339,11 @@ Casting off this body, those regenerate ones that follow the Sankhya system ente
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार ज्ञानी पुरुष प्रकृतिसे उत्पन्न हुए पदार्थोंको क्षर कहते हैं। उपर्युका चौबीस तत्त्वोंसे भिन्न जो पचीसवाँ तत्त्व—परमपुरुष परमात्मा बताया गया है, वही अक्षर है। उसकी प्राप्ति ज्ञानसे ही होती है॥४९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि वसिष्ठकरालजनकसंवाद ऎन्नुव इन्नूरातॊंभत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

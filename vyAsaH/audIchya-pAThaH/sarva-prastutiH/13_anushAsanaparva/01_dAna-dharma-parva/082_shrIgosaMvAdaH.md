@@ -14,6 +14,11 @@ title_full = "082 लक्ष्मी और गौओंका संवा�
 
 लक्ष्मी और गौओंका संवाद तथा लक्ष्मीकी प्रार्थनापर गौओंके द्वारा गोबर और गोमूत्रमें लक्ष्मीको निवासके लिये स्थान दिया जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+श्री मत्तु गोवुगळ संवाद: श्रीय पार्थनॆयंतॆ आकॆयु गोमयदल्लियू गोमूत्रदल्लिरू निवासिसलु गोवुगळु सम्मतिसिदुदु (1-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "082 लक्ष्मी और गौओंका संवा�
 "Yudhishthira said, 'I have heard that the dung of the cow is endued with Sree. I desire to hear how this has been brought about. I have doubts, O grandsire, which thou shouldst dispel.' [^g13_13_82_1_n1]
 
 [^g13_13_82_1_n1]: Sri is the goddess of Prosperity. The answer of Bhishma will explain the question fully.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “गोमयदल्लि श्री[^bmr_13_081_81_1]यु वासिसुत्तिरुवळॆंदु नानु केळिद्देनॆ. इदर कुरितु ननगॆ संशयविदॆ. ई विषयवन्नु केळ बयसुत्तेनॆ.”
+
+[^bmr_13_081_81_1]: गीता प्रॆस् मत्तु भारत दर्शनगळल्लि श्री ऎंब पदक्कॆ लक्ष्मि ऎंदु अनुवादिसिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +83,11 @@ _युधिष्ठिरने कहा—_ पितामह! मैं�
 "Bhishma said, 'In this connection is cited the old story, O monarch, of the conversation between kine and Sree, O best of the Bharatas! Once on a time the goddess Sree, assuming a very beautiful form, entered a herd of kine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भरतसत्तम! नृप! इदर विषयदल्लि पुरातन इतिहासवाद श्री मत्तु गोवुगळ संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -90,6 +107,11 @@ _भीष्मजीने कहा—_ भरतश्रेष्ठ! न�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ श्रीयु मनोहर रूपवन्नु धरिसि गोवुगळ कॊट्टिगॆयन्नु प्रवेशिसिदळु. अवळ रूपसंपत्तन्नु नोडि अच्चरिगॊंड गोवुगळु अवळन्नु प्रश्निसिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -123,6 +145,11 @@ The kine, beholding her wealth of beauty, became filled with wonder.'
 "The kine said, 'Who art thou, O goddess? Whence hast thou become unrivalled on earth for beauty? O highly blessed goddess, we have been filled with wonder at thy wealth of beauty. We desire to know who thou art. Who, indeed, art thou? Whither wilt thou proceed? O thou of very superior splendour of complexion, do tell us in detail all we wish to know.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोवुगळु हेळिदवु: “देवी! नीनु यारु? ऎल्लिंद बंदिरुवॆ? भुवियल्लिये नीनु अप्रतिम रूपवतियागिरुवॆ! महाभागे! निन्न रूपसंपत्तन्नु नोडि नावु विस्मितरागिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कासि देवि कुतो वा त्वं रूपेणाप्रतिमा भुवि।  
@@ -146,6 +173,11 @@ _गौओंने पूछा—_ देवि! तुम कौन हो �
 <details><summary>Ganguli</summary>
 
 "Sri said, 'Blessed be ye, I am dear unto all creatures. Indeed, I am known by the name of Sri.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुवर्णाभे! नीनु यारॆंदु तिळियलु नावु इच्छिसुत्तेवॆ. नीनु यारु मत्तु ऎल्लिगॆ होगुत्तिरुवॆ ऎल्लवन्नू नमगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -184,6 +216,11 @@ _गौओंने पूछा—_ देवि! तुम कौन हो �
 Forsaken by me, the Daityas have been lost for ever.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रीयु हेळिदळु: “निमगॆ मंगळवागलि! श्री ऎंब हॆसरिनिंद नानु प्रसिद्धळु. लोकदल्लिरुववरॆल्लरिगू बेकादवळु नानु. नन्निंद परित्यजिसल्पट्ट दैत्यरु दीर्घकालदवरॆगॆ नष्टरागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोककान्तास्मि भद्रं वः श्रीर्नामाहं परिश्रुता।  
@@ -209,6 +246,15 @@ _लक्ष्मी बोलीं—_ गौओ! तुम्हारा �
 The deities, viz., Indra, Vivaswat, Soma, Vishnu, Varuna, and Agni, having obtained me, are sporting in joy and will do so for ever.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्नन्नु मॊरॆहॊक्किरुव इंद्र, सूर्य, चंद्र, विष्णु, वरुण, अग्नि इवे मॊदलाद देवतॆगळु मत्तु ऋषिगळु नन्नन्नु पडॆदु वृद्धिहॊंदुत्तारॆ. [^bmr_13_081_81_1] [^bmr_13_081_81_2]
+
+[^bmr_13_081_81_1]: गीता प्रॆस् मत्तु भारत दर्शनगळल्लि श्री ऎंब पदक्कॆ लक्ष्मि ऎंदु अनुवादिसिद्दारॆ.
+
+[^bmr_13_081_81_2]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: मयाभिपन्ना देवाश्च मोदंते शाश्वतीः समाः।   (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयाभिपन्ना देवाश्च मोदन्ते शाश्वतीः समाः।  
@@ -228,6 +274,13 @@ The deities, viz., Indra, Vivaswat, Soma, Vishnu, Varuna, and Agni, having obtai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गोवुगळे! नानु यारन्नु द्वेषिसुत्तेनो अवरु संपूर्णवागि नाशहॊंदुत्तारॆ. धर्मार्थकामगळन्नु कळॆदुकॊंडु अवरु असुखिगळागुत्तारॆ. [^bmr_13_081_81_3]
+
+[^bmr_13_081_81_3]: सिध्यंते (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -252,6 +305,13 @@ The deities, viz., Indra, Vivaswat, Soma, Vishnu, Varuna, and Agni, having obtai
 <details><summary>Ganguli</summary>
 
 Verily, the Rishis and the deities, only when they are endued with me, have success.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गोवुगळे! नानु इंथह सुखप्रद प्रभाववुळ्ळवळु ऎंदु तिळियिरि. नानु निम्मॆल्लर शरीरगळल्लि नित्यवू इरबयसुत्तेनॆ. अनघरे! नन्न प्रार्थनॆयंतॆ ननगॆ आश्रयवन्नित्तु नीवॆल्लरू श्रीसंपन्नरागिरि!” [^bmr_13_081_81_4]
+
+[^bmr_13_081_81_4]: यान्नाविशाम्यहं (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -311,6 +371,11 @@ Verily, the Rishis and the deities, only when they are endued with me, have succ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गोवुगळु हेळिदवु: “ऎल्लियू स्थिरळागिरद नीनु चंचलॆयु. ऒंदे कालदल्लि अनेकरॊडनॆ इरुववळु. नावु निन्नन्नु इष्टपडुवुदिल्ल. निनगॆ मंगळवागलि! निनगिष्टवादल्लिगॆ होगबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अध्रुवा चपला च त्वं सामान्या बहुभिः सह।  
@@ -330,6 +395,11 @@ _गौओंने कहा—_ देवि! तुम चंचला हो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नावॆल्लरू रूपवतियरागिये इद्देवॆ. निन्निंद इंदु नमगेनागबेकागिदॆ? निन्नन्नु नोडि नावु कृतकृत्यरागिद्देवॆ. इन्नु नीनु निनगिष्टवादल्लिगॆ होगबहुदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -370,6 +440,11 @@ Ye kine, those beings meet with destruction into whom I do not enter. Religion, 
 "Sri said, 'Is it proper with you, ye kine that you do not welcome me? I am difficult of being attained.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रीयु हेळिदळु: “गोवुगळे! इदेनु हीगॆ हेळुत्तिरुविरि? नानागिये बंदिरुवाग नीवु नन्नन्नु अभिनंदिसुत्तिल्लवल्ल! साध्वियू दुर्लभळू आगिरुव नन्नन्नु नीवु एकॆ स्वीकरिसुत्तिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमेतद् वः क्षमं गावो यन्मां नेहाभिनन्दथ।  
@@ -393,6 +468,11 @@ _लक्ष्मीजीने कहा—_ गौओ! यह क्या 
 <details><summary>Ganguli</summary>
 
 Why then do you not accept me?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुव्रतरे! आह्वानविल्लदे तानागिये इन्नॊब्बर मनॆगॆ होदवनिगॆ तिरस्कारवु निश्चित ऎंब गादॆयु निम्म ई वर्तनॆयिंद सत्यवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -424,6 +504,11 @@ It seems, ye creatures of excellent vows, that the popular proverb is true, viz.
 "Sri said, 'Ye givers of honours, cast off by you in this way, I shall certainly be an object of disregard with all the world. Do ye show me grace. Ye are all highly blessed. Ye are ever ready to grant protection unto those that seek your protection.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मानवरू, देव-दानव-गंधर्वरू, पिशाच-उरग-राक्षसरू महा उग्र तपस्सन्नाचरिसि नन्न सेवॆमाडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महदुग्रं तपः कृत्वा मां निषेवन्ति मानवाः।  
@@ -443,6 +528,11 @@ It seems, ye creatures of excellent vows, that the popular proverb is true, viz.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गोवुगळे! सौम्यरे! इंतह पराक्रमवुळ्ळ नानु निम्म बळि बंदिद्देनॆ. नन्नन्नु स्वीकरिसि. सचराचर मूरुलोकगळल्लि यारिंदलू नानु अवमानितळागुववळल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -474,6 +564,11 @@ It seems, ye creatures of excellent vows, that the popular proverb is true, viz.
 I have come to you soliciting your protection.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोवुगळु हेळिदवु: “देवी! नावु निन्नन्नु अवमानिसुवुदू इल्ल. अनादरणॆ माडुत्तलू इल्ल. नीनु अस्थिरळु मत्तु चंचलळु ऎन्नुव कारणदिंद निन्नन्नु वर्जिसुत्तिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नावमन्यामहे देवि न त्वां परिभवामहे।  
@@ -493,6 +588,11 @@ _गौओंने कहा—_ देवि! हम तुम्हारा 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनघे! ई विषयदल्लि हॆच्चु मातनाडुवुदरिंद प्रयोजनवादरू एनिदॆ? नावॆल्लरू रूपमतियरु. निन्निंद नमगेनागबेकागिदॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -530,6 +630,11 @@ _गौओंने कहा—_ देवि! हम तुम्हारा 
 I have no fault. Do you rescue me (from this situation). Know that I shall always be devoted to you. I am desirous of residing in any parts, however repulsive, of your bodies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रीयु हेळिदळु: “मानदरे! स्वयं प्रेरितळागि बंदिरुव नन्नन्नु नीवेनादरू तिरस्करिसिदरॆ संपूर्ण जगत्तिनल्लिये नानु उपेक्षितळागुत्तेनॆ. आदुदरिंद नन्न मेलॆ कृपॆतोरि नन्नन्नु स्वीकरिसिरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवज्ञाता भविष्यामि सर्वलोकस्य मानदाः।  
@@ -555,6 +660,11 @@ _लक्ष्मीने कहा—_ दूसरोंको सम्म
 Indeed, I wish to reside in even your rectum.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाभागॆयरे! शरणागतरादवरिगॆ नीवु आश्रयवन्नु नीडुववरु. नित्यवू निम्मन्ने सेविसलु इच्छिसुव अनिंदितॆयाद ननगॆ आश्रयवन्नित्तु रक्षिसिरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाभागा भवत्यो वै शरण्याः शरणागताम्।  
@@ -578,6 +688,11 @@ Indeed, I wish to reside in even your rectum.
 <details><summary>Ganguli</summary>
 
 Ye sinless ones, I do not see that ye have any part in your bodies that may be regarded as repulsive, for ye are sacred, and sanctifying, and highly blessed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सततवू कल्याणवन्नुंटुमाडुव निम्मिंद मान्यतॆयन्नु पडॆय बयसुत्तेनॆ. निम्म यावुदादरू अंगदल्लि – अदु कुत्सितवाद अंगवे आगिद्दरू – अल्लि वासमाडिकॊंडिरलु बयसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -613,6 +728,11 @@ Do ye, however, grant my prayer. Do ye tell me in which part, of your bodies I s
 "Bhishma continued, 'Thus addressed by Sri, the kine, always auspicious and inclined to kindness unto all who are devoted to them, took counsel with one another, and then addressing Sri, and unto her, O king, these words.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघरे! निम्मल्लि कुत्सित अंगवॆन्नुवुदे इल्ल. नीवॆल्लरू पुण्यात्मरु. पवित्ररु. सुभगॆयरु. ननगॆ आदेशवन्नु नीडि. निम्म शरीरद याव अंगदल्लि नानु वासिसबेकु ऎंदु हेळि.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वोऽस्ति कुत्सितं किंचिदंगेष्वालक्ष्यतेऽनघाः।  
@@ -639,6 +759,11 @@ Do ye, however, grant my prayer. Do ye tell me in which part, of your bodies I s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “नराधिप! अवळु हीगॆ हेळलु करुणवत्सलॆयराद शुभ गोवुगळु ऎल्लरू ऒट्टागि आलोचिसि श्रीगॆ हेळिदवु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,6 +797,11 @@ Do ye, however, grant my prayer. Do ye tell me in which part, of your bodies I s
 "The kine said, 'O thou of great fame, it is certainly desirable that we should honour thee. Do thou live in our urine and dung. Both these are sacred, O auspicious goddess!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“यशस्विनी! शुभे! अवश्यवागि नावु निन्नन्नु सम्मानिसले बेकु. नीवु नम्म सगणि-मूत्रगळल्लि वासिसु. इवॆरडू नम्म परम पवित्र वस्तुगळागिवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवश्यं मानना कार्या तवास्माभिर्यशस्विनि।  
@@ -702,6 +832,11 @@ Do ye, however, grant my prayer. Do ye tell me in which part, of your bodies I s
 "Sri said, 'By good luck, ye have shown me much grace implying your desire to favour me. Let it be even as ye say! Blessed be ye all, I have really been honoured by you, ye givers of happiness!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रीयु हेळिदळु: “सुखप्रदॆयरे! नन्न भाग्यविशेषदिंद नीवु ननगॆ अनुग्रहात्मक प्रसादवन्नु करुणिसिद्दीरि. निम्मिंद सत्कृतळागिद्देनॆ. निमगॆ मंगळवागलि!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्‌या प्रसादो युष्माभिः कृतो मेऽनुग्रहात्मकः।  
@@ -725,6 +860,11 @@ _लक्ष्मीने कहा—_ सुखदायिनी गौओ
 <details><summary>Ganguli</summary>
 
 "Bhishma continued, 'Having, O Bharata, made this compact with the kine, Sri, there and then, in the very sight of those kine, rendered herself invisible.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भारत! हीगॆ गोवुगळॊंदिगॆ ऒप्पंद माडिकॊंडु श्रीयु अवरु नोडुत्तिद्दंतॆये अल्लिये अंतर्धानळादळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -752,6 +892,11 @@ _लक्ष्मीने कहा—_ सुखदायिनी गौओ
 I have thus told thee, O son, the glory of the dung of kine, I shall once again discourse to thee on the glory of kine. Do thou listen to me."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र! हीगॆ नानु निनगॆ गोमयद महात्म्यॆयन्नु वर्णिसिद्देनॆ. गोवुगळ महात्म्यॆयन्नु इन्नू हेळुत्तेनॆ. केळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं गोशकृतः पुत्र माहात्म्यं तेऽनुवर्णितम्।  
@@ -761,6 +906,11 @@ I have thus told thee, O son, the glory of the dung of kine, I shall once again 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 बेटा! इस तरह मैंने तुमसे गोबरका माहात्म्य बतलाया है। अब पुनः गौओंका माहात्म्य बतला रहा हूँ, सुनो॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि श्रीगोसंवाद ऎन्नुव ऎंभत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "328 शिष्योंके जानेके बाद व�
 
 शिष्योंके जानेके बाद व्यासजीके पास नारदजीका आगमन और व्यासजीको वेदपाठके लिये प्रेरित करना तथा व्यासजीका शुकदेवको अनध्यायका कारण बताते हुए ‘प्रवह’ आदि सात वायुओंका परिचय देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शिष्यरॆल्लरू हॊरटुहोदनंतर व्यासन आश्रमक्कॆ नारदन आगमन (1-11); वेदपारायणक्कागि नारदनिंद प्रचोदनॆ (12-21); व्यासनु शुकनिगॆ प्रवहवे मॊदलाद एळु वायुगळ कुरितु हेळुवुदु (22-57).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "328 शिष्योंके जानेके बाद व�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “गुरुविन मातन्नु केळि महौजस व्यासशिष्यरु हृष्टमनस्क्ररागि अन्योन्यरन्नु आलंगिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -49,6 +59,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नीवु नमगॆ नीडिद उपदेशवु नम्म मनस्सिनल्लि दृढवागि बेरूरिदॆ. अवश्यकवागि निम्म उपदेशदंतॆये नावु नडॆदुकॊळ्ळुत्तेवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्ताः स्मो यद् भगवता तदात्वायतिसंहितम्।  
@@ -68,6 +83,11 @@ _फिर व्यासजीसे बोले—_ ‘भगवन्! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अन्योन्यरल्लि संभाषणॆगैयदु गुरु-शिष्यरु सुप्रीतरादरु. आ वाक्यविशारदअरु पुनः ऒम्मॆ गुरुविनल्लि विज्ञापिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -89,6 +109,11 @@ _फिर व्यासजीसे बोले—_ ‘भगवन्! आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“महामुने! विभो! निनगॆ इष्टवादरॆ वेदगळन्नु प्रचुरगॊळिसलु ई पर्वतदिंद नावु महीतलक्कॆ होगलु बयसुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शैलादस्मान्महीं गन्तुं कांक्षितं नो महामुने।  
@@ -108,6 +133,11 @@ _फिर व्यासजीसे बोले—_ ‘भगवन्! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शिष्यर वचनवन्नु केळि प्रभु पराशरसुतनु धर्मार्थसहितवू हितवू आद ई मातिनल्लि उत्तरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +159,11 @@ _फिर व्यासजीसे बोले—_ ‘भगवन्! आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नीवु बयसिदरॆ भूलोकक्कॆ अथवा देवलोकक्कॆ होगिरि. आदरॆ वेदद प्रचारवन्नु नीवु जागरूकतॆयिंद माडबेकागिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षितिं वा देवलोकं वा गम्यतां यदि रोचते।  
@@ -148,6 +183,11 @@ _फिर व्यासजीसे बोले—_ ‘भगवन्! आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्यवादी गुरुविनिंद अनुज्ञातराद अवरॆल्लरू व्यासनिगॆ प्रदक्षिणॆ माडि शिरबागि नमस्करिसि हॊरटुहोदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +214,13 @@ _फिर व्यासजीसे बोले—_ ‘भगवन्! आ�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Having heard these words of king Janaka, Suka of cleansed soul and settled conclusions began to stay in his Soul by his Soul, having of course seen Self by Self. His object being accomplished, he became happy and tranquil, and without putting further questions to Janaka, he proceeded northwards to the mountains of Himavat with the speed of the wind and like the wind. These mountains abounded with diverse tribes of Apsaras and echoed with many lofty sounds. Teeming with thousands of Kinnaras and Bhringarajas it was adorned, besides, with many Madgus and Khanjaritas and many Jivajivakas of variegated hue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु भूमिगॆ इळिदु चातुर्होत्रगळल्लि तॊडगिदरु. विप्ररिगॆ, राजरिगॆ मत्तु वैश्यरिगॆ यज्ञयागादिगळन्नु माडिसतॊडगिदरु.
+
+नित्यवू द्विजरिंद पूजिसल्पडुत्ता संतोषदिंद गृहस्थाश्रमदल्लिद्दुकॊंडु याजन-अध्यापनरतरागि श्रीमंतरू लोकविश्रुतरू आदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -211,6 +258,11 @@ _फिर व्यासजीसे बोले—_ ‘भगवन्! आ�
 And there were many peacocks also of gorgeous colours, uttering their shrill but melodious cries.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिष्यरु इळिदु होदनंतर पुत्रनन्ने सहायकनन्नागि हॊंदिद धीमान् व्यासनु सुम्मनागि ध्यानपरनागि कुळितुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवतीर्णेषु शिष्येषु व्यासः पुत्रसहायवान्।  
@@ -236,6 +288,11 @@ And there were many peacocks also of gorgeous colours, uttering their shrill but
 Many bevies of swans also, and many flights of gladdened Kokilas too, adorned the place. The prince of birds, viz., Garuda, dwelt on that summit constantly. The four Regents of the world, the deities, and diverse classes of Rishis, used always to come there from the desire of doing good to the world. It was there that the high-souled Vishnu had undergone the severest austerities for the object of obtaining a son. It was there that the celestial generalissimo named Kumara, in his younger days, disregarding the three worlds with all the celestial denizens, threw down his dart, piercing the Earth therewith.
 
 Throwing down his dart, Skanda addressing the universe, said,--If there be any person that is superior to me in might, or that holds Brahmanas to be dearer, or that can compare with me in devotion to the Brahmanas and the Vedas, or that is possessed of energy like unto me, let him draw up this dart or at least shake it!--Hearing this challenge, the three worlds become filled with anxiety, and all creatures asked one another, saying,--Who will raise this dart?--Vishnu beheld all the deities and Asuras and Rakshasas to be troubled in their senses and mind. He reflected upon what should be the best to be done under the circumstances. Without being able to bear that challenge in respect of the hurling of the dart, he cast his eyes on Skanda, the son of the Fire-god.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आगले सुमहातपस्वि नारदनु आश्रमपददल्लि काणिसिकॊंडनु. समयवॊदगिद नंतर अवनु मदुराक्षरद मातिनल्लि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -264,6 +321,11 @@ Throwing down his dart, Skanda addressing the universe, said,--If there be any p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“भो! भो! महर्षे! वासिष्ठ! ब्रह्मघोषवेनू नडॆयुत्तिल्ल! ऒब्बने ध्यानपरनागि चिंतिसुत्तिरुवॆयो ऎन्नुवंतॆ एकॆ सुम्मने कुळितिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भो भो ब्रह्मर्षिवासिष्ठ ब्रह्मघोषो न वर्तते।  
@@ -289,6 +351,13 @@ Throwing down his dart, Skanda addressing the universe, said,--If there be any p
 <details><summary>Ganguli</summary>
 
 The pure-souled Vishnu caught hold of the blazing dart, with his left hand, and began to shake it. When the dart was being thus shaken by Vishnu possessed of great might, the whole Earth with her mountains, forests, and seas, shook with the dart. Although Vishnu was fully competent to raise the dart, still he contented himself with only shaking it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रजस्सु मत्तु तमस्सुगळिंद कूडि राहुग्रस्थनाद चंद्रनंतॆये ई पर्वतवु ब्रह्मघोषगळिल्लदे शोभिसुत्तिल्ल.
+
+देवर्षिगण सेवितवागिद्दरू वेदध्वनियिल्लदे इदु निषादर आलयदंतॆ हिंदिन हागॆ प्रकाशिसुत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -320,6 +389,11 @@ In this, the puissant lord only kept the honour of Skanda intact. Having shaken 
 He seized it, but was unable to shake it at all, Uttering a loud cry, he fell down on the hill-top in a swoon. Indeed, the son of Hiranya-kasipu fell down on the Earth. Repairing towards the northern side of those grand mountains, Mahadeva, having the bull for his sign, had undergone the austerest penances. The asylum where Mahadeva had undergone those austerities is encompassed on all sides with a blazing fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मघोषविल्लदे ऋषिगळू, देवतॆगळू, महौजस गंधर्वरू हिंदिनंतॆ प्रकाशिसुत्तिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषयश्च हि देवाश्च गन्धर्वाश्च महौजसः।  
@@ -345,6 +419,11 @@ He seized it, but was unable to shake it at all, Uttering a loud cry, he fell do
 <details><summary>Ganguli</summary>
 
 Unapproachable by persons of uncleansed souls, that mountain is known by the name of Aditya. There is a fiery girdle all around it, of the width of ten Yojanas, and it is incapable of being approached by Yakshas and Rakshasas and Danavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदन मातन्नु केळि कृष्णद्वैपायननु हेळिदनु: “वेदवादविचक्षण! महर्षे! नीनु हेळिदुदन्नु ऒप्पुत्तेनॆ. सर्वज्ञनू, सर्वदर्शियू, सर्वत्र कुतूहलियू आद नीनु ई रीति हेळलु अर्हनागिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -374,6 +453,11 @@ Unapproachable by persons of uncleansed souls, that mountain is known by the nam
 The illustrious god of Fire, possessed of mighty energy, dwells there in person employed in removing all impediments from the side of Mahadeva of great wisdom who remained there for a thousand celestial years, all the while standing on one foot.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूरु लोकगळल्लि नडॆयुवुदॆल्लवू निनगॆ तिळिदे इदॆ. विप्रर्षे! निनगॆ नानु एनु माडलि. आज्ञापिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिषु लोकेषु यद् भूतं सर्वं तव मते स्थितम्।  
@@ -393,6 +477,11 @@ The illustrious god of Fire, possessed of mighty energy, dwells there in person 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मर्षे! ई समयदल्लि नन्न कर्तव्यवेनॆंदु हेळु. शिष्यरिंद विहीननाद नन्न मनस्सु अष्टु प्रसन्नवागिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -418,6 +507,11 @@ The illustrious god of Fire, possessed of mighty energy, dwells there in person 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “वेदाध्ययन माडि अदन्नु पुनः अभ्यास अथवा पुनरावृत्तियन्नु माडदिद्दरॆ अदु वेदाध्ययनद दूषणवागुत्तदॆ. व्रतानिष्ठानगळन्नु माडदिरुवुदरिंद ब्राह्मणनु दूषितनागुत्तानॆ. वाहीकदेशद जनरु पृथ्विगॆ कळंकप्रायरागिद्दारॆ. लालसॆयु स्त्रीयरन्नु दूषितगॊळिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -449,6 +543,11 @@ _नारदजीने कहा—_ व्यासजी! वेद पढ�
 <details><summary>Ganguli</summary>
 
 Dwelling on the side of that foremost of mountains, Mahadeva of high vows (by his penances) scorched the deities greatly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राक्षसर भयदिंद उंटाद अंधकारवन्नु वेदघोषदिंद विनाशगॊळिसुत्ता धीमंत पुत्रनॊडनॆ वेदाध्ययन माडु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -487,6 +586,11 @@ Dwelling on the side of that foremost of mountains, Mahadeva of high vows (by hi
 At the foot of those mountains, in a retired spot, Parasara's son of great ascetic merit, viz., Vyasa, taught the Vedas unto his disciples.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “नारदन मातन्नु केळि परमधर्मविदु व्यासनु हागॆये आगलॆंदु हेळि संहृष्टनागि वेदाभ्यासदल्लि दृढव्रतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदस्य वचः श्रुत्वा व्यासः परमधर्मवित्।  
@@ -506,6 +610,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोकगळन्ने तुंबुवंतॆ उच्च स्वरगळल्लि अवनु पुत्र शुकनॊडनॆ वेदाभ्यासवन्नु माडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -527,6 +636,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नानाधर्मप्रवादिगळागिद्द अवरिब्बरू हीगॆ वेदाध्ययन माडुत्तिरुवाग समुद्रद मेलिन गाळियिंद प्रचोदितवाद भिरुगाळियु जोरागि बीसतॊडगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोरभ्यसतोरेव नानाधर्मप्रवादिनोः ।  
@@ -546,6 +660,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग “अनध्याय” ऎंदु व्यासनु पुत्रनन्नु वेदाध्ययनदिंद तडॆदु निल्लिसिदनु. हागॆ निल्लिसलु शुकनु कुतूहलगॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -570,6 +689,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>Ganguli</summary>
 
 Those disciples were the highly blessed Sumantra, Vaisampayana, Jaimini of great wisdom, and Paila of great ascetic merit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंतॆये तंदॆयन्नु प्रश्निसिदनु. “ब्रह्मन्! ई गाळियु ऎल्लिंद हुट्टि बंदितु? वायुविन सर्व चेष्टॆगळ कुरितु ननगॆ नीवु हेळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -599,6 +723,11 @@ Suka proceeded to that delightful asylum where his sire, the great ascetic Vyasa
 Seated in his asylum, Vyasa beheld his son approach like a blazing fire of scattered flames, or resembling the sun himself in effulgence. As Suka approached, he did not seem to touch the trees or the rocks of the mountain. Completely dissociated from all objects of the senses, engaged in Yoga, the high-souled ascetic came, resembling, in speed, a shaft let from a bow. Born on the fire-sticks, Suka, approaching, his sire, touched his feet. With becoming formalities he then accosted the disciples of his sire. With great cheerfulness he then detailed to his father all the particulars of his conversation with king Janaka. Vyasa the son of Parasara, after the arrival of his puissant son, continued to dwell there on the Himavat engaged in teaching his disciples and his son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुकन आ मातन्नु केळि व्यासनु परमविस्मितनादनु. अनध्यायद निमित्तवन्नु वर्णिसुत्ता हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुकस्यैतद् वचः श्रुत्वा व्यासः परमविस्मितः।  
@@ -618,6 +747,11 @@ Seated in his asylum, Vyasa beheld his son approach like a blazing fire of scatt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“निनगॆ स्वतः दिव्यदृष्टियु प्राप्तवागिदॆ. निन्न मनस्सु निर्मलवागिदॆ. तमस्सु मत्तु रजस्सुगळन्नु त्यजिसि सत्त्वदल्लि नॆलॆसिरुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -646,6 +780,11 @@ One day as he was seated, his disciples, all well-skilled in the Vedas, having t
 "The disciples said, We have, through thy grace, been endued with great energy. Our fame also has spread. There is one favour that we humbly solicit thee to grant us. Hearing these words of theirs, the regenerate Rishi answered them, saying, "Ye sons, tell me what that boon is which ye wish I should grant you! Hearing this answer of their preceptor, the disciples became filled with joy. Once more bowing their heads low unto their preceptor and joining their hands, all of them in one voice said, O king, these excellent words: If our preceptor has been pleased with us, then, O best of sages, we are sure to be crowned with success! We all solicit thee, O great Rishi, to grant us a boon. Be thou inclined to be graceful to us. Let no sixth disciple (besides us five) succeed in attaining to fame! We are four. Our preceptor's son forms the fifth. Let the Vedas shine in only as five! Even this is the boon that we solicit;--Hearing these words of his disciples, Vyasa, the son of Parasara, possessed of great intelligence, well-conversant with the meaning of the Vedas, endued with a righteous soul, and always engaged in thinking of objects that confer benefits on a person in the world hereafter, said unto his disciples these righteous words fraught with great benefit: The Vedas should always be given unto him who is a Brahmana, or unto him who is desirous of listening to Vedic instructions, by him who eagerly wishes to attain a residence in the region of Brahman! Do ye multiply, Let the Vedas spread (through your exertions). The Vedas should never be imparted unto one that has not formally become a disciple.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कन्नडियल्लि तम्म प्रतिबिंबवन्नु काणुवंतॆ निन्न बुद्धियॆंब कन्नडियल्लि निन्न आत्मनन्नु नोडुत्तिरुवॆ. वेदगळॆल्लवन्नू बुद्धियल्लि धारणॆमाडि अनध्यायक्कॆ कारणनाद वायुविन विषयवागि नीने चिंतिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदर्शे स्वामिव च्छायां पश्यस्यात्मानमात्मना।  
@@ -672,6 +811,11 @@ One day as he was seated, his disciples, all well-skilled in the Vedas, having t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विष्णुविन लोकक्कॆ होगुववरिगॆ देवयान मार्ग मत्तु अधोलोकगळिगॆ होगुववरिगॆ तामसवाद पितृमार्ग – हीगॆ मरणानंतर ऊर्ध्व मत्तु अधोलोकगळिगॆ होगलु ऎरडु मार्गगळिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवयानचरो विष्णोः पितृयाणश्च तामसः।  
@@ -697,6 +841,11 @@ One day as he was seated, his disciples, all well-skilled in the Vedas, having t
 Nor should they be given unto one who is not observant of good vows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथ्वियल्लि मत्तु अंतरिक्षदल्लि ऎल्लि वायुवु बीसुत्तदॆयो अल्लि एळु वायुमार्गगळिवॆ. अदन्नु अनुक्रमवागि केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथिव्यामन्तरिक्षे च यत्र संवान्ति वायवः।  
@@ -716,6 +865,11 @@ Nor should they be given unto one who is not observant of good vows.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि महाबलराद साध्यरॆन्नुव देवगणविदॆ. अवरिगॆ समान ऎंब हॆसरिन दुर्जय पुत्रनु जनिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -737,6 +891,11 @@ Nor should they be given unto one who is not observant of good vows.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ उदाननॆंब पुत्रनादनु. उदाननिगॆ व्याननॆंब सुतनादनु. व्याननिगॆ अपान मत्तु नंतर अपाननिगॆ प्राणनॆंब मगनु हुट्टिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उदानस्तस्य पुत्रोऽभूद् व्यानस्तस्याभवत् सुतः।  
@@ -756,6 +915,11 @@ Nor should they be given unto one who is not observant of good vows.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्धर्ष शत्रुतापन प्राणनिगॆ मक्कळागलिल्ल. प्रत्येक प्रत्येकवागि अवर कर्मगळ कुरितु यथातथवागि हेळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -777,6 +941,11 @@ Nor should they be given unto one who is not observant of good vows.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वायुवु प्राणिगळन्नु ऎल्लकडॆगळिंदलू प्रत्येक प्रत्येकवागि चेष्टॆमाडुत्तिरुत्तदॆ. प्राणिगळु जीवंतवागिरलु कारणवादुदरिंद इदन्नु प्राण ऎंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणिनां सर्वतो वायुश्चेष्टां वर्तयते पृथक्।  
@@ -796,6 +965,11 @@ Nor should they be given unto one who is not observant of good vows.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हॊगॆ मत्तु उष्णदिंद हुट्टुव मेघसमूहगळु अल्लिंदिल्लिगॆ चलिसुवंतॆ माडुव वायुवु प्रथम मार्गदल्लि चलिसुव “प्रवह” ऎंब हॆसरिन मॊदलनॆय वायुवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -820,6 +994,11 @@ Nor should they be given unto one who is not observant of good vows.
 <details><summary>Ganguli</summary>
 
 Nor should they be given for dwelling in one that is of uncleansed soul.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंबरदल्लि मोडगळिगॆ अंटिकॊंडु जोरागि गर्जिसुत्ता विद्युत्तिनॊंदिगॆ बीसुव ऎरडनॆय वायुवु “आवह” ऎंब हॆसरिनदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -849,6 +1028,11 @@ Nor should they be given for dwelling in one that is of uncleansed soul.
 <details><summary>Ganguli</summary>
 
 These should be known as the proper qualifications of persons that can be accepted as disciples (for the communication of Vedic knowledge).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नक्षत्रादिगळ मत्तु सोम-सूर्यादि ग्रहगळ उदयवन्नुंटुमाडुव, नाल्कू समुद्रगळिंद जलराशियन्नु हॊत्तु मेलक्कॆ तॆगॆदुकॊंडु होगि मोडगळिगॆ कॊडुव मत्तु मेघगळन्नु नीरिनॊडनॆ संयोजिसि पर्जन्यनिगॆ ऒप्पिसुव, शरीरगळल्लिरुव यावुदन्नु महर्षिगळु उदानवॆंदु करॆयुवरो आ मूरनॆय महावायुविगॆ उद्वह ऎंदु हॆसरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -889,6 +1073,11 @@ These should be known as the proper qualifications of persons that can be accept
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+चदुरिद मोडगळु यावुदरिंद घनमोडगळागुववो, इन्नू दट्टवागि मळॆयन्नु सुरिसलु प्रारंभिसुत्तवॆयो, यार संहतदिंद नदिगळु भोर्गरॆयुव प्रवाहवुळ्ळद्दागुत्तवॆयो, प्रजॆगळ रक्षणॆगागि पुनः मेघत्ववन्नु पडॆदुकॊळ्ळुव, देवतॆगळ विमानगळन्नु कॊंडॊय्युव. पर्वत शिखरगळन्ने ध्वंसमाडबल्ल नाल्कनॆय वायुविन हॆसरु “संवह” ऎंदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समूह्यमाना बहुधा येन नीताः पृथग् घनाः।  
@@ -920,6 +1109,11 @@ These should be known as the proper qualifications of persons that can be accept
 No science should be imparted unto one without a proper examination of one's character, as pure gold is tested by heat, cutting and rubbing, after the same manner disciples should be tested by their birth and accomplishments. Ye should never set your disciples to tasks to which they should not be set, or to tasks that are fraught with danger.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भयंकर वेगदिंद बीसि बॆट्टगळन्नु मर्दिसुव याव वायुविनिंदागि मेघगळु बलाहक मोडगळागुत्तवॆयो, यार संचारवु नभदल्लि मोडगळन्नु चलिसुवंतॆ माडि भयंकर उत्पातगळन्नु उंटुमाडुवुदो आ ऐदनॆय महावेगयुक्त मारुतन हॆसरु “विवह”.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन वेगवता रुग्णा रूक्षेण रुवता नगान्।  
@@ -949,6 +1143,11 @@ No science should be imparted unto one without a proper examination of one's cha
 <details><summary>Ganguli</summary>
 
 One's knowledge is always commensurate with one's understanding and diligence in study. Let all disciples conquer all difficulties, and let all of them meet with auspicious success.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीरिन मेलॆ संचरिसुव पक्षिगळन्नु ऒय्युव, पुण्य आकाशगंगॆय नीरन्नु धरिसिरुव, यार परिहतनागि सहस्रांशुगळ योनि दिवाकरनु दूरदिंद ऒंदे किरणदिंद कूडिरुववनंतॆ काणुत्तानो, यारिंद ई वसुंधरॆयु प्रकाशमानवागिरुवुदो, मत्तु अमृतनिधि दिव्य सोमनु यारिंद पोषिसल्पडुत्तिरुवनो आ विजयगळल्लि श्रेष्ठ आरनॆय वायुविन हॆसरु “परिवह” ऎंदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -996,6 +1195,11 @@ One's knowledge is always commensurate with one's understanding and diligence in
 Ye are competent to lecture on the scriptures unto persons of all the orders.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंतकालदल्लि सर्वप्राणिगळ प्राणगळन्नु हॊरतॆगॆयुव, मृत्यु मत्तु वैवस्वतरु हिंबालिसि होगुव, आध्यात्मचिंतनॆयल्लिरुव शांत बुद्धियन्नु ध्यानदल्लि तॊडगिसिकॊंडु आनंदपडुव मत्तु ब्रह्मवस्तुवन्नु चॆन्नागि नोडुव साधकरिगॆ अमृतत्त्ववन्नीयलु समर्थनाद, यारन्नु अनुसरिसि प्रजापति दक्षन हत्तु साविर पुत्ररु अतिवेगदल्लि दिक्किन अंत्यवन्नु सेरिदरो मत्तु यार स्पर्षदिंद परलोकवन्नु सेरिदवरु हिंदिरुगुवुदिल्लवो अंतह अतिक्रमिसलु असाध्यवाद  एळनॆय वायुविन हॆसरु परावह ऎंदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वप्राणभृतां प्राणान् योऽन्तकाले निरस्यति।  
@@ -1034,6 +1238,13 @@ Ye are competent to lecture on the scriptures unto persons of all the orders.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ई सप्तमारुतरू अदितिय परमाद्भुत पुत्ररु. ऎल्लवन्नू धारणॆमाडिरुव ई वायुगळु ऎल्लकडॆ निरंतरवागि बीसुत्तिरुत्तवॆ. [^bmr_12_315_315_1]
+
+[^bmr_12_315_315_1]: एवमेते दितेः पुत्राः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेते दितेः पुत्रा मारुताः परमाद्‌भुताः।  
@@ -1059,6 +1270,11 @@ Ye are competent to lecture on the scriptures unto persons of all the orders.
 Only ye should, while lecturing, address a Brahmana, placing him in the van.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अत्यंत वेगवागि बीसुत्तिरुव ई गाळियिंदागि पर्वतश्रेष्ठ ई हिमालयवू कंपिसुत्तिरुवुदु महा आश्चर्यकरवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् तु महदाश्चर्यं यदयं पर्वतोत्तमः।  
@@ -1078,6 +1294,11 @@ Only ye should, while lecturing, address a Brahmana, placing him in the van.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! ई वायुवु विष्णुविन निःश्वासवागिदॆ. अवन ई निःश्वास वायुवु वेगयुक्तवागि ऒडनॆये घ्राणदिंद हॊरबंदाग जगत्तु बहळवागि व्यथॆपडुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1110,6 +1331,11 @@ Only ye should, while lecturing, address a Brahmana, placing him in the van.
 These are the rules in respect of the study of the Vedas. This again is regarded as a high task. The Vedas were created by the Self-born for the purpose of praising the deities therewith. That man who, through stupefaction of intellect, speaks ill of a Brahmana well-conversant with the Vedas, is certain to meet with humiliation in consequence of such evil-speaking. He who disregarding all righteous rules, solicits knowledge, and he who, disregarding the rules of righteousness, communicates knowledge, either of them falls off and instead of that affection which should prevail between preceptor and disciple, such, questioning and such communication are sure to produce distrust and suspicion. I have now told ye everything about the way in which the Vedas should be studied and taught. Ye should act in this way towards your disciples, bearing these instructions in your minds.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद ब्रह्मविदरु बिरुगाळियु वीसुत्तिरुवाग वेदाध्ययनवन्नु माडुवुदिल्ल. वेदवु भगवंतन निःश्वासवे आगिरुवुदरिंद बिरुगाळि बीशुत्तिरुवाग वीदाध्ययवन्नु माडिदरॆ वायुविनिंदले वायुविगॆ भयवुंटागुत्तदॆ. इदरिंद वेदक्कू पीडॆयुंटागुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् ब्रह्मविदो वेदान् नाधीयन्तेऽतिवायति।  
@@ -1130,6 +1356,11 @@ These are the rules in respect of the study of the Vedas. This again is regarded
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई मातन्नु हेळि पराशरसुत प्रभुवु वेदाध्ययवन्नु मुंदुवरिसु ऎंदु हेळि आकाशगंगॆय कडॆ होदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावदुक्त्वा वचनं पराशरसुतः प्रभुः।  
@@ -1139,6 +1370,11 @@ These are the rules in respect of the study of the Vedas. This again is regarded
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अनध्यायके विषयमें यह बात कहकर पराशरनन्दन भगवान् व्यास अपने पुत्र शुकदेवसे बोले—‘अब तुम वेदपाठ करो।’ यों कहकर वे आकाशगंगाके तटपर चल गये॥५७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि अनध्यायनिमित्तकथन ऎन्नुव मुन्नूराहदिनैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

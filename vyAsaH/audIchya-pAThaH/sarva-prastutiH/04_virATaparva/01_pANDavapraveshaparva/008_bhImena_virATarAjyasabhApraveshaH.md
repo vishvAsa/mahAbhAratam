@@ -20,6 +20,11 @@ title_full = "008 भीमसेनका राजा विराटकी �
 
 भीमसेनका राजा विराटकी सभामें प्रवेश और राजाके द्वारा आश्वासन पाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तन्न आस्थानवन्नु प्रवेशिसिद भीमसेननन्नु यारॆंदु राजा विराटनु तर्किसिदुदु (1-4). भीमसेन-विराटर संभाषणॆ मत्तु भीमनु बल्लवनॆंब हॆसरिनल्लि विराटन अडुगॆमनॆयल्लि अडुगॆयवनागि सेरिकॊळ्ळुवुदु (5-11).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "008 भीमसेनका राजा विराटकी �
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Then another endued with the dreadful strength and blazing in beauty, approached king Virata, with the playful gait of the lion. And holding in hand a cooking ladle and a spoon, as also an unsheathed sword of sable hue and without a spot on the blade, he came in the guise of a cook illumining all around him by his splendour like the sun discovering the whole world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “बळिक भीमबलनू, सिंहद नडुगॆय विलासियू आद, कांतियिंद ज्वलिसुत्तिद्द इन्नॊब्बनु कैयल्लि कडॆगोलन्नू, सौटन्नू, ऒरॆहच्चिद, कलॆयिल्लदे हॊळॆयुत्तिरुव कत्तियन्नू हिडिदु अल्लिगॆ आगमिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -88,6 +98,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And attired in black and possessed of the strength of the king of mountains, he approached the king of the Matsyas and stood before him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कप्पुडुगॆयन्नुट्टु अडुगॆयवन रूपधरिसिद्द आ हिमालयदंतॆ सत्वयुतनागिद्द, परम तेजस्सिनिंद रवियंतॆ लोकवन्ने बॆळगुत्ता अवनु मत्स्यराजन बळिबंदु निंतनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सूदरूपः परमेण वर्चसा  
@@ -124,6 +139,11 @@ And attired in black and possessed of the strength of the king of mountains, he 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वरवन्नु केळलु बंदिद्द अवनन्नु नोडिद राजनु अल्लि नॆरॆदिद्द प्रजॆगळल्लि केळिदनु: “सिंहदंतॆ उन्नतवाद भुजवुळ्ळवनू, अतीव रूपवंतनू आद ई नरर्षभ युवकनु यारु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रेक्ष्य राजा रमयन्नुपागतं  
@@ -157,6 +177,11 @@ And attired in black and possessed of the strength of the king of mountains, he 
 <details><summary>Ganguli</summary>
 
 And beholding that king-like person before him, Virata addressed his assembled subjects saying, 'Who is that youth, that bull among men, with shoulders broad like those of a lion, and so exceedingly beautiful? That person, never seen before, is like the sun. Revolving the matter in my mind, I cannot ascertain who he is, nor can I with even serious thoughts guess the intention of that bull among men (in coming here).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रवियंतिरुव ई व्यक्तियन्नु नानु हिंदॆल्लू कंडिल्ल. ऎष्टे विचार माडिदरू इवन हुरुळन्नु नानु हिडियलारॆ. ऎष्टे तर्क माडिदरू इवन चित्तवेनॆंबुदु इंदु ननगॆ सरियागि तिळियुत्तिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -270,6 +295,11 @@ Do ye ascertain who it is that standeth before my eyes. Let him have quickly wha
 Thus commanded by king Virata, his swift-footed messengers went up to the son of Kunti and informed that younger brother of Yudhishthira of everything the king had said.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग दीनरूपनू महामनस्वियू आद आ पांडवनु विराटनन्नु समीपिसि नुडिदनु: “राज ! नानु बल्लव ऎन्नुव अडुगॆयवनु. उत्तम अडुगॆयन्नु माडुव नन्नन्नु नेमिसिको!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विराटं समुपेत्य पाण्डव-  
@@ -309,6 +339,11 @@ Thus commanded by king Virata, his swift-footed messengers went up to the son of
 Then the high-souled son of Pandu, approaching Virata, addressed him in words that were not unsuited to his object, saying, 'O foremost of kings, I am a cook, Vallava by name. I am skilled in dressing dishes. Do thou employ me in the kitchen!'"
 
 Virata said, "I do not believe, O Vallava, that cooking is thy office.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विराटनु हेळिदनु: “मानद! नीनु अडुगॆयवनु ऎन्नुवुदन्नु नानु नंबुवुदिल्ल. इंद्रन हागॆ काणुत्तिद्दीयॆ. तात! कांति, रूप, मत्तु विक्रमगळल्लि इल्लिरुव ऎल्लरिगिंतलू हॆच्चु हॊळॆयुत्तिरुवॆ. ”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -356,6 +391,11 @@ Bhima replied, "O king of kings, I am thy cook and servant in the first place. I
 Virata said, "I will even grant thee boons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमनु हेळिदनु: “नरेंद्र! नानु निनगॆ अडुगॆयवनु मत्तु परिचारक. मॊदलनॆयदागि ननगॆ उत्तम अडुगॆगळन्नु माडलु मात्र गॊत्तु. नृपते! हिंदॆ नृप युधिष्ठिरनू कूड अवॆल्लवन्नू आस्वादिसुत्तिद्द.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरेन्द्र सूदः परिचारकोऽस्मि ते  
@@ -379,6 +419,11 @@ _भीमसेनने कहा—_ महाराज! मैं रसो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! बलदल्लि नन्न सरिसमनादवरू यारू इल्ल, मत्तु नानु यावागलू मल्लयुद्धदल्लि तॊडगुत्तेनॆ. अनघ! आनॆ सिंहगळन्नु ऎदुरिसि होराडुव नानु निनगॆ यावागलू प्रियवादुद्दन्ने माडुवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -432,6 +477,11 @@ Thou wilt do what thou wishest, as thou describest thyself skilled in it.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विराटनु हेळिदनु: “निनगॆ नानु वरवन्नु नीडुत्तेनॆ. राजभवनद अडुगॆमनॆयल्लि निनगॆ मनबंदंतॆ माडिकॊंडिरु. नीनु बहळ कुशलवागि मातनाडुत्तीयॆ. ई कॆलसवु निनगॆ सरिसमनादुदॆंदु ननगन्निसुवुदिल्ल. नीनु समुद्रवे दडवागिरुव भूमिगॆ अर्हनागिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैव मन्ये तव कर्म यत् समं  
@@ -476,6 +526,11 @@ _विराट बोले—_ बल्लव! मैं प्रसन्�
 I do not, however, think, that this office is worthy of thee, for thou deservest this (entire) earth girt round by the sea. But do as thou likest. Be thou the superintendent of my kitchen, and thou art placed at the head of those who have been appointed there before by me."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु बयसिदंतॆये माडिद्देनॆ. नन्निंद पुरस्कृतनागि अडुगॆमनॆयल्लि इरु. निनगिंत मॊदलु नियोजिसिदवरिगॆ नीनु मुख्यस्थनागि नन्निंद नेमकगॊंडिरु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा हि कामो भवतस्तथा कृतं  
@@ -516,6 +571,11 @@ I do not, however, think, that this office is worthy of thee, for thou deservest
 Vaisampayana continued, "Thus appointed in the kitchen, Bhima soon became the favourite of king Virata. And, O king, he continued to live there unrecognised by the other servants of Virata as also by other people!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! हीगॆ भीमनु राजभवनद अडुगॆमनॆयल्लि नेमकगॊंडु विराटराजनिगॆ तुंबा प्रियनागि वासमाडुत्तिद्दनु. अल्लि अवनन्नु सामान्य प्रजॆगळागली राजन अनुचररागली गुरुतिसलिल्ल.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा स भीमो विहितो महानसे  
@@ -527,6 +587,11 @@ Vaisampayana continued, "Thus appointed in the kitchen, Bhima soon became the fa
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! इस प्रकार भीमसेन पाकशालामें नियुक्त हो राजा विराटके अत्यन्त प्रिय व्यक्ति होकर रहने लगे। उस राज्यके किसी भी मनुष्यने उनका रहस्य नहीं जाना और न उस पाकशालाके कोई सेवक ही उन्हें पहचान सके॥१३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद विराटपर्वदल्लि वैराटपर्वदल्लि पुरप्रवेशदल्लि भीमप्रवेशवॆन्नुव एळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

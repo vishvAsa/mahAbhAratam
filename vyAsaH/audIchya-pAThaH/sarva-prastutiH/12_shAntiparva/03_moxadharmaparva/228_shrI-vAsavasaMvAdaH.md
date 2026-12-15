@@ -14,6 +14,11 @@ title_full = "228 दैत्योंको त्यागकर इन्द
 
 दैत्योंको त्यागकर इन्द्रके पास लक्ष्मीदेवीका आना तथा किन सद्‌गुणोंके होनेपर लक्ष्मी आती हैं और किन दुर्गुणोंके होनेपर वे त्यागकर चली जाती हैं, इस बातको विस्तारपूर्वक बताना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दैत्यरन्नु त्यजिसि लक्ष्मियु इंद्रनन्नु सेरिदुदु; दैत्यरल्लि सद्गुणगळिद्दाग तानु अवरॊंदिगॆ इद्दॆनॆंदू, कालद बदलावणॆयिंदागि अवरल्लि अधर्मवुंटादुदरिंद अवरन्नु त्यजिसि देवतॆगळल्लिगॆ बंदिद्देनॆंदू लक्ष्मियु हेळिदुदु (1-94).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "228 दैत्योंको त्यागकर इन्द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “राजन्! पितामह! औन्नत्यवन्नु हॊंदलिरुव मत्तु अधोगतियन्नु हॊंदलिरुव पुरुषन पूर्वलक्षणगळु यावुवॆंबुदन्नु ननगॆ हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -53,6 +63,11 @@ _युधिष्ठिरने पूछा—_ राजन्! पित�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “निनगॆ मंगळवागलि. मनस्से मनुष्यन उन्नति मत्तु अवनतिय पूर्वलक्षणगळन्नु प्रकाशिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -81,6 +96,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! तु�
 "Bhishma said, 'The mind itself, blessed be thou, indicates the premonitory symptoms of one's future prosperity and future fall. In this connection is cited the old story of the discourse between Sree and Sakra. Listen to it, O Yudhishthira!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! ई विषयदल्लि पुरातन इतिहासवागिरुव श्री मत्तु शक्रर संवादवन्नु उदाहरिसुत्तारॆ. अदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -106,6 +126,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! तु�
 <details><summary>Ganguli</summary>
 
 The great ascetic Narada, of energy whose effulgence is as immeasurable as Brahma itself, with sins all destroyed, capable of beholding through the prosperity of his penances both this and the other world at once, and the equal of the celestial Rishis in the region of the Creator, roved according to his pleasure through the triple world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महातपस्वि, पापरहित, ब्रह्मनंतॆये अमित तेजस्सिनिंद बॆळगुत्तिद्द, ब्रह्मलोकनिवासिगळॊडनॆ समानतॆयन्नु हॊंदिद्द नारदनु तन्न महातपस्सिन प्रभावदिंद मेलिन मत्तु कॆळगिन लोकगळॆरडन्नू संदर्शिसुत्ता तन्न इच्छानुसारवागि मूरु लोकगळल्लियू संचरिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -143,6 +168,11 @@ The great ascetic Narada, of energy whose effulgence is as immeasurable as Brahm
 One day, rising up at dawn, he wished to perform his ablutions, and for that purpose went to the river Ganga as she issued out of the pass known by the name of Dhruva and plunged into the stream.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ प्रातःकालदल्लि ऎद्दु पवित्र तीर्थदल्लि स्नानमाडुव इच्छॆयिंद ध्रुवन द्वारदल्लि हुट्टुव गंगानदियल्लि इळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कदाचित् प्रातरुत्थाय पिस्पृक्षुः सलिलं शुचि।  
@@ -168,6 +198,11 @@ One day, rising up at dawn, he wished to perform his ablutions, and for that pur
 At that time the thousand-eyed Indra also, the wielder of the thunderbolt, and the slayer of Samvara and Paka, came to the very bank where Narada was.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग सहस्रनयन वज्री शंबर-पाकरन्नु संहरिसिद इंद्रनू कूड देवर्षि नारदनु इळिदिद्द गंगातीरक्कॆ आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रनयनश्चापि वज्री शम्बरपाकहा ।  
@@ -189,6 +224,11 @@ At that time the thousand-eyed Indra also, the wielder of the thunderbolt, and t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नदियल्लि मुळुगि एकाग्रचित्तरागि जपादिगळन्नु मुगिसि इंद्र-नारदरिब्बरू सूक्ष्म सुवर्णमय कणगळिंद कूडिद्द नदीतीरद मरळिन मेलॆ कुळितु पुण्यात्मरु-महर्षिगळु-देवर्षिगळु हेळिद्द कथॆगळन्नु अत्यंत पवित्र मत्तु प्रसन्न मनस्सिनिंद केळलु इच्छिसि परस्पर हेळतॊडगिदरु. इब्बरू समाहितरागि हिंदॆ नडॆदिद्द कथॆगळन्नु हेळुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +256,11 @@ At that time the thousand-eyed Indra also, the wielder of the thunderbolt, and t
 <details><summary>Ganguli</summary>
 
 The Rishi and the deity, both of souls under perfect command, finished their ablutions, and having completed their silent recitations, sat together.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अष्टरल्लिये किरणजालगळॊंदिगॆ पूर्णमंडलयुक्तनागि उदयिसुत्तिद्द भास्करनन्नु नोडि अवरिब्बरू ऎद्दु अवनन्नु पूजिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -251,6 +296,11 @@ The Rishi and the deity, both of souls under perfect command, finished their abl
 They employed the hour in reciting and listening to the excellent narratives told by the great celestial Rishis descriptive of many good and high deeds. Indeed, with concentrated attention the two were engaged in such pleasant discourse on ancient history. While sitting there they beheld the rising Sun casting his thousand rays right before him. Seeing the full orb, both of them stood up and hymned his praises. Just at that time they beheld in the sky, in a direction opposite to that of the rising star of day, some luminous object, resplendent as blazing fire and that seemed to be a second star of day. And they saw, O Bharata, that that luminous object was gradually approaching towards them both.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आकाशदल्लि उदयिसुत्तिरुव सूर्यन सम्मुखदल्लि इन्नॊंदु सूर्यनो ऎन्नुवंतॆ ऒंदु प्रज्वलित अग्निसमानप्रभॆयिद्द दिव्य ज्योतियु काणिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभितस्तूदयन्तं तमर्कमर्कमिवापरम् ॥ ११ ॥  
@@ -280,6 +330,11 @@ They employed the hour in reciting and listening to the excellent narratives tol
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! गरुड मत्तु सूर्यर मार्गवन्ने अनुसरिसि बरुत्तिद्द, मूरु लोकगळन्नू बॆळगुव अप्रतिम कांतियिंद बॆळगुत्तिद्द आ वैष्णव विमानवु अवरिब्बर समीप बरुत्तिरुवंतॆ कंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् सुपर्णार्कचरितमास्थितं वैष्णवं पदम्।  
@@ -305,6 +360,11 @@ They employed the hour in reciting and listening to the excellent narratives tol
 <details><summary>Ganguli</summary>
 
 Riding upon Vishnu's vehicle adorned with Garuda and Surya himself, that object blazed forth with unrivalled splendour, and seemed to illumine the three worlds. The object they saw was none other than Sree herself, attended by many Apsaras endued with splendid beauty. Indeed, she looked like a large solar disc herself, possessed of effulgence resembling that of fire. Adorned with ornaments that looked like veritable stars, she wore a wreath that resembled a garland of pearls. Indra saw that goddess called Padma having her habitation in the midst of lotuses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ विमानदल्लि अवरु तन्नंतॆये दिव्य रूप-शोभॆगळन्नु हॊंदिद्द अप्सरॆयरिंद सुत्तुवरॆयल्पट्ट, अंशुमालि सूर्यन तेजस्सिगॆ समान तेजस्सिनिंद कूडि अग्निय ज्वालॆयंतॆ जाज्ज्वल्यमानळागिद्द, नक्षत्रगळंतॆ थळथळिसुव आभरणगळन्नू, मुत्तु-रत्नगळ हारगळन्नू धरिसिद्द, कमलद मध्यदल्लि कुळितिद्द बृहदाकारद साक्षात् श्रीयन्नु नोडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -334,6 +394,11 @@ Riding upon Vishnu's vehicle adorned with Garuda and Surya himself, that object 
 Descending from her foremost of cars, that unrivalled lady began to approach towards the lord of the three worlds and the celestial Rishi Narada.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंगनॆयरल्लिये अनुत्तमळागिद्द अवळु विमानदिंद इळिदु त्रिलोकेश शक्र मत्तु ऋषि नारदर बळिसारिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सावरुह्य विमानाग्रादङ्गनानामनुत्तमा ।  
@@ -359,6 +424,13 @@ Descending from her foremost of cars, that unrivalled lady began to approach tow
 <details><summary>Ganguli</summary>
 
 Followed by Narada, Maghavat also proceeded towards that lady. With joined hands, he offered himself up to her, and versed as he was with all things, he worshipped her with reverence and sincerity never surpassed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु मुंदॆ मत्तु हिंदॆ साक्षात् मघवान इंद्रनु कैमुगिदु देविय समीप होगि स्वयं आत्मसमर्पणॆयन्नु माडिकॊंडरु.
+
+राजन्! सर्वविदु देवराजनु श्रीगॆ अनुपम पूजॆयन्नु सल्लिसि ई मातन्नाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -387,6 +459,11 @@ Followed by Narada, Maghavat also proceeded towards that lady. With joined hands
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“चारुहासिनि! नीनु यारु मत्तु याव कार्यक्कागि इल्लिगॆ बंदिरुवॆ? सुभ्रु! शुभे! ऎल्लिंद बरुत्तिरुवॆ मत्तु निनगॆ ऎल्लिगॆ होगबेकागिदॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -426,6 +503,11 @@ The adorations over, the lord of celestials, O king, addressed Sree in the follo
 "Sree said, 'In the three worlds full of the seeds of auspiciousness, all creatures, mobile and immobile, strive with their whole hearts to win an association with me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रीयु हेळिदळु: “पुण्य मूरु लोकगळल्लिय ऎल्ल स्थावर-जंगमगळू नन्न आत्मीयतॆयन्नु इच्छिसुत्तवॆ मत्तु नन्नन्नु पडॆयलु परम प्रयत्नगळन्नु माडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्येषु त्रिषु लोकेषु सर्वे स्थावरजङ्गमाः।  
@@ -449,6 +531,11 @@ _लक्ष्मीने कहा—_ इन्द्र! तीनों �
 <details><summary>Ganguli</summary>
 
 I am that Padma, that Sree decked with lotuses, who sprang from the lotus that blooms at the touch of the rays of Surya, for the prosperity of all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वप्राणिगळ ऐश्वर्यक्कागिये नानु सूर्यन किरणगळिंद अरळुव कमलदल्लि हुट्टिदवळु. नाने पद्मॆयु. श्रीयु. पद्ममालिनियु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -476,6 +563,13 @@ I am that Padma, that Sree decked with lotuses, who sprang from the lotus that b
 <details><summary>Ganguli</summary>
 
 I am called Lakshmi, Bhuti, and Sree, O slayer of Vala! I am Faith, I am Intelligence, I am Affluence, I am Victory, and I am Immutability. I am Patience, I am Success, I am Prosperity. I am Swaha, I am Swadha, I am Reverence, I am Fate, and I am Memory.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बलसूदन! नानु लक्ष्मी. नानु भूति. नानु श्री. नानु श्रद्धा, मेधा, सन्नति, विजिति मत्तु स्थिति.
+
+नानु धृति. नानु सिद्धि. नानु कांति, समृद्धि, स्वाहा, स्वधा, संस्तुति, नियति मत्तु कृति.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -513,6 +607,11 @@ I am called Lakshmi, Bhuti, and Sree, O slayer of Vala! I am Faith, I am Intelli
 I dwell at the van and on the standards of victorious and virtuous sovereigns, as also in their homes and cities and dominions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विजयेच्छु राजर सेनॆगळ अग्रभागदल्लियू, ध्वजगळल्लियू, मत्तु धर्मशीलर राज्य-पुरगळल्लि वासिसुववळु नानु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञां विजयमानानां सेनाग्रेषु ध्वजेषु च।  
@@ -536,6 +635,11 @@ I dwell at the van and on the standards of victorious and virtuous sovereigns, a
 <details><summary>Ganguli</summary>
 
 I always reside, O slayer of Vala, with those foremost of men, viz., heroes panting after victory and unretreating from battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बलसूदन! संग्रामदिंद विमुखनागि हिंदिरुगद, विजयदिंद बॆळगुव, शूर मनुष्येंद्ररल्लि नानु सदैव वासिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -563,6 +667,11 @@ I always reside, O slayer of Vala, with those foremost of men, viz., heroes pant
 I also reside for ever with persons that are firmly attached to virtue, that are endued with great intelligence, that are devoted to Brahma, that are truthful in speech, that are possessed of humility, and that are liberal.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मनित्य ब्रह्मण्य सत्यवादिनी महाबुद्धियिरुववरल्लि, विनयशील मत्तु दानशीलरल्लि नानु सदैव वासिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मनित्ये महाबुद्धौ ब्रह्मण्ये सत्यवादिनि।  
@@ -588,6 +697,11 @@ I also reside for ever with persons that are firmly attached to virtue, that are
 Formerly, I dwelt with the Asuras in consequence of my disposition of being bound by truth and merit Seeing, however, that the Asuras have assumed adverse natures, I have left then and wish to reside in thee.'
 
 "Sakra said, 'O thou of fair face, in consequence of what behaviour of the Asuras didst thou dwell with them?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्यधर्मगळिंद बंधितळागिद्द नानु इदूवरॆगॆ असुरर बळि वासिसुत्तिद्दॆ. ईग अवरु विपरीतरागिरुवुदन्नु तिळिदु निन्न बळि वासिसलु अपेक्षिसिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -620,6 +734,11 @@ Formerly, I dwelt with the Asuras in consequence of my disposition of being boun
 What didst thou see there for which thou hast come hither, having deserted the Daityas and the Danavas?'
 
 "Sree said, I attach myself steadfastly to those that are devoted to the duties of their own order, to those that never fall away from patience, to those that take a pleasure in walking along the path which leads to heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “वरानने! यावरीति आचार-व्यवहारगळन्निट्टुकॊंडिद्द दैत्यरल्लि नीनु वासमाडिकॊंडिद्दॆ? दैत्य-दानवरल्लि ईग एनन्नु कंडु अवरन्नु त्यजिसि इल्लिगॆ बंदिरुवॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -659,6 +778,11 @@ _इन्द्रने कहा—_ सुमुखि! दैत्यो�
 I always reside with those that are distinguished for liberality, for study of the scriptures, for sacrifices, for other scriptural rites, and for worship of Pitris, deities, preceptors, seniors, and guests.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रीयु हेळिदळु: “स्वधर्मनिरतरागिरुव, धैर्यदिंद विचलितरागद, स्वर्गप्राप्तिय साधनॆगळल्लि आनंदपडुव सत्त्वगळल्लि नानु सदा वासिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वधर्ममनुतिष्ठत्सु धैर्यादचलितेषु च ।  
@@ -684,6 +808,11 @@ _लक्ष्मीने कहा—_ इन्द्र! जो अपन�
 Formerly, the Danavas used to keep their abodes clean, to keep their women under control, to pour libations on the sacrificial fire, to wait dutifully on their preceptors, to restrain their passions, to be obedient to the Brahmanas, and to be truthful in speech.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दानवरल्लि नित्यवू दान-अध्ययन-यज्ञ-यागादिगळू, गुरु-दैवत पूजॆगळू, विप्ररु-अतिथियर पूजॆगळू नडॆयुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानाध्ययनयज्ञेज्यापितृदैवतपूजनम् ।  
@@ -703,6 +832,11 @@ Formerly, the Danavas used to keep their abodes clean, to keep their women under
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चॆन्नागि गुडिसि-सारिसि शुद्धवाद मनॆगळल्लि अवरु इरुत्तिद्दरु. तम्म पत्नियर अंतःकरणगळन्नु प्रीतियिंद जयिसिद्दरु. अग्निहोत्रिगळागिद्दरु. गुरुशुश्रूषॆयल्लि आसक्तियुळ्ळवरू, जितेंद्रियरू, ब्राह्मणप्रियरू मत्तु सत्यवादिगळू आगिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -730,6 +864,11 @@ Formerly, the Danavas used to keep their abodes clean, to keep their women under
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु श्रद्दधानरू, जितक्रोधरू, दानशीलरू, अनसूयकरू आगिद्दरु. पुत्ररु, अमात्यरु मत्तु पत्नियर भरण-पोषणॆगळन्नु यथोचितवागि माडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रद्दधाना जितक्रोधा दानशीलानसूयवः ।  
@@ -750,6 +889,11 @@ Formerly, the Danavas used to keep their abodes clean, to keep their women under
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्रोधदिंद अन्योन्यर संपत्तिगॆ ऎंदू आसॆपडुत्तिरलिल्ल. आ धीररु इतरर समृद्धियिंद ऎंदू परितापपडुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमर्षेण न चान्योन्यं स्पृहयन्ते कदाचन।  
@@ -769,6 +913,11 @@ Formerly, the Danavas used to keep their abodes clean, to keep their women under
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दान माडुत्तिद्दरु. सन्मार्गदिंद धनवन्नु संग्रहिसुत्तिद्दरु. आर्यरंतिद्दरु. कारुण्यवन्नु तोरिसलु तिळिदिद्दरु. अनुग्रहबुद्धियुळ्ळवरागिद्दरु. सरळस्वभावदवरू, दृढभक्तरू, जितेंद्रियरू आगिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -793,6 +942,13 @@ Formerly, the Danavas used to keep their abodes clean, to keep their women under
 <details><summary>Ganguli</summary>
 
 They were full of faith; they kept their wrath under control; they practised the virtue of charity; they never envied others; they used to maintain their friends and advisers, and their spouses; they were never jealous. Formerly, they never assailed one another, filled with wrath. They were all contented and never felt pain at the sight of other people's affluence and prosperity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सेवकरू-सचिवरू संतुष्टरागिरुवंतॆ नोडिकॊळ्ळुत्तिद्दरु. कृतज्ञरू प्रियवादिगळू आगिद्दरु. यथार्थरन्नु यथार्थवागि सम्मानिसुत्तिद्दरु. लज्जाशीलरागिद्दरु. यथाव्रतरागिद्दरु. [^bmr_12_221_221_1]
+
+[^bmr_12_221_221_1]: ह्रीनिषेवा (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -824,6 +980,11 @@ They used to serve every one as each deserved in consequence of his position and
 They duly worshipped Pitris, deities, and guests, and ate every day what was left after gratifying these.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पर्वगळल्लि नित्यवू सुस्नातरागि, अंगागगळिगॆ लेपिसिकॊळ्ळुत्तिद्दरु मत्तु स्वलंकृतरागुत्तिद्दरु. उपवास-तपःशीलरागिद्द अवरु ब्रह्मवादिगळू विश्वस्तरू आगिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यं पर्वसु सुस्नाताः स्वनुलिप्ताः स्वलंकृताः।  
@@ -849,6 +1010,11 @@ They duly worshipped Pitris, deities, and guests, and ate every day what was lef
 They were firmly devoted to truth and penances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दैत्यरु एळुव मॊदलु सूर्यनु उदयिसुत्तले इरलिल्ल. रात्रियल्लि नित्यवू अवरु मॊसरु मत्तु हुरिद हिट्टन्नु तिन्नुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैनानभ्युदियात् सूर्यो न चाप्यासन् प्रगेशयाः।  
@@ -868,6 +1034,11 @@ They were firmly devoted to truth and penances.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्सु-इंद्रियगळन्नु वशदल्लिट्टुकॊंडिद्द आ ब्रह्मचारिगळु बॆळिग्गॆ ऎद्दु तुप्पदल्लि तम्म मुखवन्नु नोडिकॊळ्ळुत्तिद्दरु मत्तु इतर मंगळकर वस्तुगळन्नु नोडुत्तिद्दरु. ब्राह्मणरन्नु पूजिसुत्तिद्दरु कूड.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -892,6 +1063,13 @@ They were firmly devoted to truth and penances.
 <details><summary>Ganguli</summary>
 
 None amongst them ate singly any food that was good, and none had congress with other people's wives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सदा दानमाडुवुदे अवर धर्मवागित्तु. ऎंदू अवरु दानवन्नु स्वीकरिसुत्तिरलिल्ल. रात्रिय अर्धभागवु कळॆद नंतरवे मलगुत्तिद्दरु. हगलिनल्लि निद्रिसुत्तिरलिल्ल. [^bmr_12_221_221_2]
+
+[^bmr_12_221_221_2]: वदतां (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -919,6 +1097,11 @@ None amongst them ate singly any food that was good, and none had congress with 
 As regards compassion, they behaved towards all creatures as towards their own selves.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृपणरु, अनाथरु, वृद्धरु, दुर्बलरु मत्तु स्त्रीयर विषयदल्लि दयॆयन्नु तोरिसुत्तिद्दरु. अवरिगॆ बेकादुदन्नु विभजिसि कॊडुत्तिद्दरु. नित्यवू ई सत्कार्यगळन्नु अनुमोदिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृपणानाथवृद्धानां दुर्बलातुरयोषिताम् ।  
@@ -938,6 +1121,11 @@ As regards compassion, they behaved towards all creatures as towards their own s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू अवरु विषादगॊंडवरिगॆ, भयगॊंडवरिगॆ, उद्विग्नरादवरिगॆ, भयार्तरिगॆ, व्याधिपीडितरिगॆ, तम्मदन्नु कळॆदुकॊंडवरिगॆ मत्तु व्यसनिगळिगॆ आश्वासनॆयन्नु नीडुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -965,6 +1153,11 @@ As regards compassion, they behaved towards all creatures as towards their own s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मवन्ने अनुसरिसि नडॆयुत्तिद्दरु. परस्पररन्नु हिंसिसुत्तिरलिल्ल. ऎल्ल कार्यगळल्लियू परस्परर अनुकूलरागिद्दरु. गुरु-वृद्धर सेवॆगैयुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्ममेवान्ववर्तन्त न हिंसन्ति परस्परम्।  
@@ -990,6 +1183,11 @@ As regards compassion, they behaved towards all creatures as towards their own s
 They never allowed the emission of the vital seed into empty space, into inferior animals, into forbidden wombs, or on sacred days.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू सत्यतपोरतरागिद्द अवरु पितृगळु, देवतॆगळु मत्तु अथितिगळन्नु यथावत्तागि पूजिसि, उळिद अन्नवन्ने ऊटमाडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितॄन् देवातिथींश्चैव यथावत् तेऽभ्यपूजयन्।  
@@ -1009,6 +1207,11 @@ They never allowed the emission of the vital seed into empty space, into inferio
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मृष्टान्नवन्नु ऒब्बरे तिन्नुत्तिरलिल्ल. परस्त्रीयरन्नु कूडुत्तिरलिल्ल. इतररन्नु तम्मंतॆये कंडुकॊंडु सर्वभूतगळॊंदिगॆ दयापररागिरुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1033,6 +1236,11 @@ They never allowed the emission of the vital seed into empty space, into inferio
 <details><summary>Ganguli</summary>
 
 They were always distinguished for gifts, for cleverness, for simplicity, for hopeful exertion, for humility, for friendliness, and for forgiveness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु ऎंदू आकाशदल्लागली, पशुयोनिगळल्लागली, पर्वगळल्लागली वीर्योत्सर्जनॆमाडलु इष्टपडुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1062,6 +1270,11 @@ They were always distinguished for gifts, for cleverness, for simplicity, for ho
 And, O puissant one, truth, charity, penance, purity, compassion, soft speeches and absence of animosity towards friends,--all these were always in them. Slumber, procrastination, fretfulness, envy, and want of foresight, discontent, melancholy, cupidity never assailed them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! नित्यवू अवरु दान, दक्षतॆ, सरळतॆ, उत्साह, अनहंकार, परम सौहार्दतॆ, क्षमॆ, सत्य, दान, तपस्सु, शौच, कारुण्य, मातिनल्लि अनिष्ठुरतॆ, मित्ररिगॆ द्रोहवन्नॆसगदे इरुवुदु – इवॆल्ल गुणगळन्नू हॊंदिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यं दानं तथा दाक्ष्यमार्जवं चैव नित्यदा।  
@@ -1083,6 +1296,11 @@ And, O puissant one, truth, charity, penance, purity, compassion, soft speeches 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निद्रॆ, आलस्य, अप्रसन्नतॆ, दोषदृष्टि, अविवेक, अप्रीति, विषाद मत्तु कामनॆ – इवुगळु अवरन्नु प्रवेशिसुत्तलू इरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1107,6 +1325,11 @@ And, O puissant one, truth, charity, penance, purity, compassion, soft speeches 
 <details><summary>Ganguli</summary>
 
 In consequence of the Danavas having been distinguished for these good qualities, I dwelt with them from the beginning of the creation for many yugas together. Times were altered, and that alteration brought about an alteration in the character of the Danavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ सृष्टियादागिनिंद अनेक युग पर्यंत उत्तम गुणगळन्नु हॊंदिद्द दानवरल्लि नानु वासिसिकॊंडिद्दॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1136,6 +1359,11 @@ I saw that virtue and morality deserted them and they began to own the sway of l
 Persons, though themselves inferior in attainments, began to cherish animosities towards seniors in age possessed of superior qualifications, and while the latter, possessed of virtue and merit, used to speak upon proper topics in the midst of assemblies, the former began to ridicule or laugh at them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालवु उरुळुत्तिद्दंतॆ अवर गुणगळल्लियू बदलावणॆगळुंटादवु. ऒळ्ळॆय गुणगळु कॆट्ट गुणगळागि परिवर्तितवादवु. कामक्रोधगळिगॆ वशराद अवरल्लि धर्मवु हॊरटुहोदुदन्नु नोडिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कालविपर्यासे तेषां गुणविपर्ययात्।  
@@ -1155,6 +1383,11 @@ Persons, though themselves inferior in attainments, began to cherish animosities
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सभासदरल्लिद्द वृद्धरु सत्य कथॆगळन्नु हेळुत्तिरुवाग कीळु गुणगळ दानवरॆल्लरू वृद्धर मातुगळन्नु केळि हगहिसि नगुत्तारॆ. अवर मातुगळल्लि दोषगळन्ने काणुत्तिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1181,6 +1414,13 @@ Persons, though themselves inferior in attainments, began to cherish animosities
 When reverend seniors in age came, the younger individuals, seated at their ease, refused to adore the former by rising up and saluting them with respect. In the presence of sires, sons began to exercise power (in matters that concerned sires alone).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आसनगळल्लि कुळितिरुव युव पुरुषरु मॊदलिनंतॆ आगमिसिद साधु मत्तु वृद्धजनरन्नु नोडि मेलॆद्दु नमस्करिसि अवर सन्मान-आदरगळन्नु माडुवुदिल्ल. [^bmr_12_221_221_3]
+
+[^bmr_12_221_221_3]: युवानश्च समासीना (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युवानश्च समासीना वृद्धानपि गतान् सतः।  
@@ -1200,6 +1440,11 @@ When reverend seniors in age came, the younger individuals, seated at their ease
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆयु इरुवागले पुत्ररु प्रभुत्ववन्नु तोरिसलु तॊडगिद्दारॆ. शत्रुविगॆ अडियाळागिरुवुदु मात्रवल्लदे तावु अडियाळागिरुवुदन्नु नाचिकॆये इल्लदे इतररॊडनॆयू हेळिकॊळ्ळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1232,6 +1477,11 @@ When reverend seniors in age came, the younger individuals, seated at their ease
 They that were not in receipt of wages accepted service and shamelessly proclaimed the fact, Those amongst them that succeeded in amassing great wealth by doing unrighteous and censurable deeds came to be held in esteem. During the night they began to indulge in loud screams and shrieks. Their homa fires ceased to send bright and upward flames. Sons began to lord it over sires, and wives dominated over husbands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मपथक्कॆ विरुद्धवाद निंदित कर्मगळ मूलक महा धनसंपत्तन्नु गळिसुत्तिद्दारॆ. अवरल्लि इंतह धनोपार्जनॆयल्लिये अभिलाषॆयुंटागिबिट्टिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा धर्मादपेतेन कर्मणा गर्हितेन ये।  
@@ -1259,6 +1509,11 @@ Mothers, fathers, aged seniors, preceptors, guests, and guides ceased to command
 Indeed, without offering their goods to the deities in sacrifices and without sharing them with the Pitris, the gods, guests, and reverend seniors, they appropriated them to their own use shamelessly. Their cooks no longer professed any consideration for purity of mind, deed, and word. They ate what had been left uncovered. Their corn lay scattered in yards, exposed to devastation by crows and rats. Their milk remained exposed, and they began to touch clarified butter with hands unwashed after eating. Their spades, domestic knives, baskets, and dishes and cups of white brass, and other utensils began to lie scattered in their houses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रात्रि गट्टियागि किरुचाडिकॊळ्ळुत्तारॆ. अवर मनॆगळल्लि अग्निहोत्रवु सण्णदागि उरियुत्तिदॆ. मक्कळु तंदॆयन्नू, स्त्रीयरु पतियन्नू अतिक्रमिसि होगुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उच्चैश्चाभ्यवदन् रात्रौ नीचैस्तत्राग्निरज्वलत् ।  
@@ -1278,6 +1533,11 @@ Indeed, without offering their goods to the deities in sacrifices and without sh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆ-तायियरन्नु, वृद्ध आचार्य, अतिथि, गुरुगळन्नु हिरियरॆंदू अभिनंदिसुवुदिल्ल. कुमाररन्नु पालिसुत्तिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1304,6 +1564,11 @@ Indeed, without offering their goods to the deities in sacrifices and without sh
 Their housewives abstained from looking after these.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भिक्षॆ-बलिगळन्नु विभजिसि पितृ-देवतॆ-अतिथि-गुरुगळिगॆ नीडदॆये स्वयं तावे अन्नवन्नु उण्णुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भिक्षां बलिमदत्त्वा च स्वयमन्नानि भुञ्जते।  
@@ -1323,6 +1588,11 @@ Their housewives abstained from looking after these.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु मत्तु अवर अडुगॆमाडुववरु मन, कर्म मत्तु वाणियल्लि पवित्रतॆयन्नु पालिसिकॊंडिल्ल. अवरु भोजनवन्नु मुच्चदॆये इडुत्तिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1349,6 +1619,11 @@ Their housewives abstained from looking after these.
 They no longer attained to the repairs of their houses and walls.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर मनॆगळल्लि धान्यगळु हरडिकॊंडिरुत्तवॆ मत्तु कागॆ-इलिगळु अवुगळन्नु तिन्नुत्तिरुत्तवॆ. हालिन पात्रॆयन्नु मुच्चिडुवुदिल्ल. ऎंजलु कैयिंदले तुप्पद पात्रॆयन्नु मुट्टुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विप्रकीर्णानि धान्यानि काकमूषिकभोजनम् ।  
@@ -1368,6 +1643,11 @@ They no longer attained to the repairs of their houses and walls.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवर मनॆगळल्लि गुद्दलि, कुडुगोलु, बुट्टि, कंचिन पात्रॆ, होमद्रव्यगळु मत्तु इतर उपकरणगळु अस्तव्यस्तवागि बिद्दिद्दरू मनॆय यजमानियु अवुगळ कडॆ गमन कॊडुत्तिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1394,6 +1674,11 @@ They no longer attained to the repairs of their houses and walls.
 Tethering their animals they abstained from giving them food and drink.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्राकार-आगारगळु मुरिदु बिद्दिद्दरू अवुगळन्नु सरिमाडुत्तिल्ल. कॊट्टिगॆयल्लि कट्टिरुव पशुगळिगॆ मेवु-नीरन्नित्तु उपचरिसुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राकारागारविध्वंसान्न स्म ते प्रतिकुर्वते।  
@@ -1417,6 +1702,11 @@ Tethering their animals they abstained from giving them food and drink.
 <details><summary>Ganguli</summary>
 
 Disregarding children that only looked on, and without having fed their dependants, the Danavas ate what they had.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मक्कळु नोडुत्तिद्दंतॆये स्वयं तावे भक्ष्यगळन्नु भक्षिसुत्तारॆ. अदे रीतियल्लि दानवरु सेवकरु-परिवारदवरन्नु तृप्तिगॊळिसदॆये तावु मात्र सुखोपभोगगळल्लि आसक्तरागिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1446,6 +1736,11 @@ They began to prepare payasa and krisara and dishes of meat and cakes and sashku
 Fallen off from their defined duties, they ceased to reverence those that had betaken themselves to the woods for leading a life of peace and divine contemplation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पायस, ऎळ्ळन्न, मांस, अपूप, चक्कुलि – इवुगळन्नु तावु तिन्नलु मात्रवे माडिकॊळ्ळुत्तारॆ. वृथा मांसवन्नु तिन्नुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पायसं कृसरं मांसमपूपानथ शष्कुलीः।  
@@ -1465,6 +1760,11 @@ Fallen off from their defined duties, they ceased to reverence those that had be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्योदयवादागलू मलगिकॊंडिरुत्तारॆ. प्रातःकालवन्नू रात्रियॆंदे भाविसुत्तारॆ. मनॆ-मनॆगळल्लि हगलु-रात्रि यावुदादरॊंदु कलहवु नडॆयुत्तले इरुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1497,6 +1797,11 @@ Fallen off from their defined duties, they ceased to reverence those that had be
 Intermixture of castes freely commenced among them. They ceased to attend to purity of person or mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अनार्यरु मनॆयल्लिरुव आर्यरन्नु गौरविसुत्तिल्ल. अधर्मिगळु आश्रमधर्मगळन्नु पालिसुववरन्नु द्वेषिसुत्तारॆ. वर्णसंकरवु हॆच्चागुत्तिदॆ. पवित्र आचारगळु लुप्तवागुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनार्याश्चार्यमासीनं पर्युपासन्न तत्र ह।  
@@ -1521,6 +1826,11 @@ Intermixture of castes freely commenced among them. They ceased to attend to pur
 <details><summary>Ganguli</summary>
 
 Brahmanas learned in the Vedas ceased to command respect among them. Those again that were ignorant of Richs were not condemned or punished.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदविदरल्लि मत्तु वेदद ऒंदु ऋक्कन्नू तिळियदिरुववरल्लि, बहुमान-अपमानगळल्लि, याव व्यत्यासवन्नू काणुत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1549,6 +1859,13 @@ Brahmanas learned in the Vedas ceased to command respect among them. Those again
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दासियरु आभरण-वेषगळन्नु धरिसि हावभावगळिंद व्यभिचारिणियरंतॆ निल्लुत्तारॆ, नडॆयुत्तारॆ मत्तु काणुत्तारॆ. अवरु दुर्जनरु आचरिसुव विधिगळन्नु अनुकरण माडुत्तिद्दारॆ. [^bmr_12_221_221_4]
+
+[^bmr_12_221_221_4]: हार (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1581,6 +1898,11 @@ Brahmanas learned in the Vedas ceased to command respect among them. Those again
 Both were treated on a footing of equality, those, that is, that deserved respect and those that deserved no respect. Their servant girls became wicked in behaviour, and began to wear necklaces of gold and other ornaments and fine robes, and used to remain in their houses or go away before their very eyes. They began to derive great pleasure from sports and diversions in which their women were dressed as men and their men as women. Those amongst their ancestors that were affluent had made gifts of wealth unto deserving persons. The descendants of the donors, even when in prosperous conditions, began to resume, for their unbelief, those gifts. When difficulties threatened the accomplishment of any purpose and friend sought the counsel of friend, that purpose was frustrated by the latter even if he had any interest of the slightest value to subserve by frustrating it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयरु पुरुषवेषवन्नु धरिसुत्तारॆ. पुरुषरु स्त्रीयर वेषधारणॆ माडि क्रीडॆ-रति-विहारगळल्लि तॊडगि आनंदहॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रियः पुरुषवेषेण पुंसः स्त्रीवेषधारिणः ॥ ६८ ॥  
@@ -1606,6 +1928,11 @@ Both were treated on a footing of equality, those, that is, that deserved respec
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदिनवरु अर्ह ब्राह्मणरिगॆ उंबळियागि कॊट्टिद्द भूमि-काणिकॆगळन्नु नास्तिक्यद कारणदिंद अवर बळियल्लिरलु अवकाशकॊडुत्तिल्ल. तम्म जीवनिर्वहणॆगॆ बेरॆ दारिगळिद्दरू ब्राह्मणर उंबळिगळन्नु हिंदॆ तॆगॆदुकॊळ्ळुत्तिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1636,6 +1963,11 @@ Both were treated on a footing of equality, those, that is, that deserved respec
 <details><summary>Ganguli</summary>
 
 Amongst even their better classes have appeared traders and dealers in goods, intent upon taking the wealth of others.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धन-संपत्तुगळु इब्बरल्लि यारिगॆ सेरबेकॆंदु संशयवुंटादाग मित्रनन्नु केळिदरॆ आ मित्रनु कूदलिन तुदिगॆ समान स्वार्थदिंद ताने अदन्नु कबळिसिबिडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1671,6 +2003,11 @@ The Sudras amongst them have taken to the practice of penances.
 Some amongst them have begun to study, without making any rules for regulating their hours and food. Others have begun to study, making rules that are useless. Disciples have abstained from rendering obedience and service to preceptors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परर स्वत्तिनल्लिये रुचियन्निट्टुकॊंडिद्दारॆ. मोसद व्यवहारगळु कंडुबरुत्तिवॆ. उच्च वर्णदवरॊडनॆ सेरि शूद्ररू तपोधनरागुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परस्वादानरुचयो विपणव्यवहारिणः ॥ ७१ ॥  
@@ -1695,6 +2032,11 @@ Some amongst them have begun to study, without making any rules for regulating t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+व्रतहीनरु वेदाभ्यासमाडुत्तिद्दारॆ. मत्तॆ कॆलवरु व्रतगळन्नु आचरिसुत्तिद्दरू वेदाध्ययन माडुत्तिल्ल. गुरुशुश्रूषॆयन्नु माडुत्तिल्ल. कॆलवु कडॆ शिष्यनु गुरुविन मित्रने आगिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1755,6 +2097,11 @@ Preceptors again have come to treat disciples as friendly companions.
 Fathers and mothers are worn out with work, and have abstained from indulging in festivities. Parents in old age, divested of power over sons, have been forced to beg their food of the latter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆ-तायिगळु उत्सवहीनरागिद्दारॆ. बळलिद्दारॆ. प्रभुत्ववन्नु कळॆदुकॊंड आ वृद्धरु मक्कळन्ने बेडुवंथवरागिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिता चैव जनित्री च श्रान्तौ वृत्तोत्सवाविव ॥ ७३ ॥  
@@ -1778,6 +2125,11 @@ Fathers and mothers are worn out with work, and have abstained from indulging in
 <details><summary>Ganguli</summary>
 
 Amongst them, even persons of wisdom, conversant with the Vedas, and resembling the ocean itself in gravity of deportment, have begun to betake themselves to agriculture and such other pursuits. Persons who are illiterate and ignorant have begun to be fed at Sraddhas. Every morning, disciples, instead of approaching preceptors for making dutiful enquiries for ascertaining what acts awaited accomplishment and for seeking commissions which they are to discharge, are themselves waited upon by preceptors who discharge those functions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरल्लि सागरदंतॆ गंभीरवागिरुव वेदविद प्राज्ञरु ईग कृष्यादिगळल्लि आसक्तरागिद्दारॆ. मूर्खरु श्राद्धान्नवन्नु उण्णुत्तिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1813,6 +2165,11 @@ Daughters-in-law, in the presence of their husbands' mothers and fathers, rebuke
 Even persons enjoying the friendship of the victims, beholding the latter deprived of wealth in conflagrations or by robbers or by the king, have begun to indulge in laughter from feelings of mockery. They have become ungrateful and unbelieving and sinful and addicted to adulterous congress with even the spouses of their preceptors. They have betaken themselves to eating forbidden food.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रतिदिनवू बॆळिग्गॆ “सुखनिद्रॆयायिते?” ऎंदु गुरुगळे शिष्यरन्नु केळतॊडगिद्दारॆ. सेवकरु माडुव कॆलसगळन्नु गुरुगळे शिष्यरिगॆ माडिकॊडुत्तिद्दारॆ. गुरुगळु तावागिये शिष्यर वार्तावाहकरागि अल्लिंदिल्लिगॆ होगि बरुत्तिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रातः प्रातश्च सुप्रश्नं कल्पनं प्रेषणक्रियाः ॥ ७५ ॥  
@@ -1842,6 +2199,11 @@ Even persons enjoying the friendship of the victims, beholding the latter depriv
 <details><summary>Ganguli</summary>
 
 They have transgressed all bounds and restraints.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अत्तॆ-मावंदिर ऎदिरे सॊसॆयु सेवकरिगॆ अप्पणॆमाडतॊडगिद्दाळॆ. गंडनिगू अप्पणॆमाडुत्ताळॆ. अवनन्नु करॆदु मातनाडतॊडगुत्ताळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1875,6 +2237,13 @@ They have transgressed all bounds and restraints.
 They have become divested of that splendour which had distinguished them before. In consequence of these and other indications of wicked conduct and the reversal of their former nature, I shall not, O chief of the gods, dwell among them any longer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆयु मगन चित्तवन्नु रक्षिसतॊडगिद्दानॆ[^bmr_12_221_221_5]. मक्कळ कोपक्कॆ हॆदरि तन्नल्लिरुवुदॆल्लवन्नू मक्कळल्लि हंचिकॊट्टु तन्न जीवनवन्नु दुःखदल्लिये कळॆयुत्तानॆ.
+
+[^bmr_12_221_221_5]: मगनिगॆ सिट्टुबारद रीतियल्लि, अवनिगॆ विधेयनागि नडॆदुकॊळ्ळुत्तिद्दानॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रयत्नेनापि चारक्षच्चित्तं पुत्रस्य वै पिता ॥ ७७ ॥  
@@ -1906,6 +2275,11 @@ They have become divested of that splendour which had distinguished them before.
 I have, therefore, come to thee of my own accord.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्निदाह, कळ्ळरु अथवा राजपुरुषरिंद यारद्दादरू धनवु नष्टवादुदन्नु नोडिदरॆ, अवरु तम्म मित्ररे आगिद्दरू, द्वेषद कारणदिंद अपहास्यमाडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निदाहेन चोरैर्वा राजभिर्वा हृतं धनम् ॥ ७८ ॥  
@@ -1932,6 +2306,11 @@ I have, therefore, come to thee of my own accord.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु कृतघ्नरू, नास्तिकरू, पापिष्टरू, गुरुपत्नियन्नु बयसुववरू, अभक्ष्यगळन्नु तिन्नुववरू, मर्यादॆयिल्लदवरू, तेजस्सन्नु कळॆदुकॊंडवरू आगिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतघ्ना नास्तिकाः पापा गुरुदाराभिमर्शिनः ॥ ७९ ॥  
@@ -1957,6 +2336,11 @@ I have, therefore, come to thee of my own accord.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवेंद्र! काल विपर्यासदिंदागि दानवरु हीगॆ धर्मक्कॆ विरुद्धवाद आचरणॆगळल्लि तॊडगिद्दारॆ. इन्नु नानु अवरॊडनॆ वासिसलारॆनु. इदे नन्न निश्चयवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1987,6 +2371,11 @@ I have, therefore, come to thee of my own accord.
 <details><summary>Ganguli</summary>
 
 Receive me with respect, O lord of Sachi! Honoured by thee, O chief of the celestials, I shall receive honour from all other deities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शचीपते! स्वयं नाने निन्न बळि बंदिद्देनॆ. नन्नन्नु अभिनंदिसु. देवेश! निम्मिंद अर्चितळाद नन्नन्नु देवतॆगळू पूजिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2020,6 +2409,13 @@ Receive me with respect, O lord of Sachi! Honoured by thee, O chief of the celes
 There, where I reside, the seven other goddesses with Jaya for their eighth, who love me, who are inseparably associated with me, and who depend upon me, desire to live. They are Hope, Faith, Intelligence, Contentment, Victory, Advancement, and Forgiveness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानॆल्लि इरुत्तेनो अल्लि ननगॆ प्रियराद, ननगॆ अंटिकॊंडिरुव, तम्मन्नु ननगे समर्पिसिकॊंडिरुव एळु देवियरु मत्तु ऎंटनॆयवळु नन्नॊंदिगे वासमाडुत्तारॆ. [^bmr_12_221_221_6]
+
+[^bmr_12_221_221_6]: जयाष्टम्यो (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्राहं तत्र मत्कान्ता मद्विशिष्टा मदर्पणाः ॥ ८२ ॥  
@@ -2049,6 +2445,13 @@ There, where I reside, the seven other goddesses with Jaya for their eighth, who
 <details><summary>Ganguli</summary>
 
 She who forms the eighth, viz., Jaya, occupies the foremost place amongst them, O chastiser of Paka.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पाकशासन! आशा, श्रद्धा, धृति, कांति, विजिति, सन्नति, क्षमा, मत्तु ऎंटनॆयवळु, इवॆल्लरिगिंतलू मुंदिरुववळु, वृत्ति. [^bmr_12_221_221_7]
+
+[^bmr_12_221_221_7]: शांति (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2082,6 +2485,11 @@ She who forms the eighth, viz., Jaya, occupies the foremost place amongst them, 
 All of them and myself, having deserted the Asuras, have come to thy domains. We shall henceforth reside among the deities who are devoted to righteousness and faith.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु मत्तु आ अष्टदेवतॆगळू असुररन्नु त्यजिसि निन्न राज्यक्कॆ आगमिसिद्देवॆ. धर्मनिष्ठ अंतरात्मवुळ्ळ देवतॆगळल्लि नाविन्नु वासिसुत्तेवॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताश्चाहं चासुरांस्त्यक्त्वा युष्मद्विषयमागताः ॥ ८४ ॥  
@@ -2113,6 +2521,11 @@ All of them and myself, having deserted the Asuras, have come to thy domains. We
 "After the goddess had said so, the celestial Rishi Narada, and Vasava, the slayer of Vritra, for gladdening her, offered her a joyful welcome. The god of wind,--that friend of Agni, then began to blow gently through heaven, bearing delicious odours, refreshing all creatures with whom he came into contact, and contributing to the felicity of every one of the senses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “देवियु हीगॆ हेळलु त्रिलोक ऋषि नारद मत्तु वृत्रहंतक वासवरु आनंदितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तवचनां देवीं प्रीत्यर्थं च ननन्दतुः ॥ ८५ ॥  
@@ -2138,6 +2551,11 @@ All of them and myself, having deserted the Asuras, have come to thy domains. We
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अनलसख वायुवु देवतॆगळ मनॆगळल्लि इष्टगंधगळन्नु हॊत्तु सुखस्पर्शनागि सर्वेंद्रियगळिगू सुखवन्नु नीडुत्ता बीसतॊडगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2170,6 +2588,11 @@ All of them and myself, having deserted the Asuras, have come to thy domains. We
 All the deities (hearing the news) assembled together in a pure and desirable spot and waited there in expectation of beholding Maghavat seated with Lakshmi beside him. Then the thousand-eyed chief of the gods, accompanied by Sree and his friend the great Rishi, and riding upon a splendid car drawn by green horses, came into that assembly of the celestials, receiving honour from all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुचियागिद्द मत्तु अर्चितगॊंडिद्द आ प्रदेशदल्लि लक्ष्मिय सहित कुळितिद्द मघवंत इंद्रनन्नु नोडलु बयसि प्रायशः ऎल्ल देवतॆगळू सेरिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुचौ वाभ्यर्थिते देशे त्रिदशाः प्रायशः स्थिताः ॥ ८७ ॥  
@@ -2198,6 +2621,11 @@ All the deities (hearing the news) assembled together in a pure and desirable sp
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर सहस्रलोचन सुरर्षभनु तन्न सुहृदयि सुरर्षि नारद मत्तु श्रीयॊंदिगॆ हसिरुबण्णद कुदुरॆगळन्नु कट्टिद्द रथदल्लि कुळितु सुररिंद सत्कृतनागि स्वर्गवन्नु सेरि तन्न सभॆगॆ आगमिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2234,6 +2662,11 @@ All the deities (hearing the news) assembled together in a pure and desirable sp
 Then the great Rishi Narada, whose prowess was known to all the celestials, observing a sign that the wielder of the thunderbolt made and which Sree herself approved of, welcomed the advent of the goddess there and proclaimed it as exceedingly auspicious.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग वज्रधर मत्तु देवि श्रीयर इंगितवन्नु मनस्सिनल्लिये विचारिसि अमरर पौरुषवन्नु कंडिद्द नारदनु श्रीयन्नु प्रशंसिसिदनु मत्तु अवळ आगमनदिंद महा मंगळवुंटायितॆंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथेङ्गितं वज्रधरस्य नारदः  
@@ -2261,6 +2694,11 @@ Then the great Rishi Narada, whose prowess was known to all the celestials, obse
 <details><summary>Ganguli</summary>
 
 Heaven's firmament became clear and bright and began to shower nectar upon the region of the self-born Grandsire. The celestial kettle-drums, though struck by none, began to beat, and all the points of the horizon, becoming clear, seemed ablaze with splendour. Indra began to pour rain upon crops that commenced to appear each at its proper season. No one then deviated from the path of righteousness. The earth became adorned with many mines filled with jewels and gems, and the chant of Vedic recitations and other melodious sounds swelled up on the occasion of that triumph of the celestials.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग निर्मल प्रकाशपूर्ण आकाशवु स्वयंभू पितामहन लोकदल्लि अमृतवन्नु सुरिसितु. बारिसदॆये देवदुंदुभिगळु मॊळगिदवु. ऎल्ल दिक्कुगळू प्रसन्नगॊंडु प्रकाशिसिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2298,6 +2736,11 @@ Heaven's firmament became clear and bright and began to shower nectar upon the r
 Human beings, endued with firm minds, and all adhering to the auspicious path that is trod by the righteous, began to take pleasure in Vedic and other religious rites and acts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋतुविगॆ तक्कंतॆ वासवनु सस्यगळ मेलॆ मळॆसुरिसिदनु. धर्ममार्गदिंद ऎंदू विचलितनागलिल्ल. अनेक रत्नाकर समुद्रगळिंद भूषितवाद भूमियु भुवनौकसर विजयदिंदागि सुंदर जयघोषवन्नु माडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथर्तु सस्येषु ववर्ष वासवो  
@@ -2333,6 +2776,11 @@ Human beings, endued with firm minds, and all adhering to the auspicious path th
 Men and gods and Kinnaras and Yakshas and Rakshasas all became endued with prosperity and cheerfulness. Not a flower,--what need then be said of fruits,--dropped untimely from a tree even if the god of wind shook it with force. All the kine began to yield sweet milk whenever milked by men, and cruel and harsh words ceased to be uttered by any one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग मनुष्यरु पुण्यकृतर शुभमार्गगळल्लि स्थितरागि क्रियॆगळल्लिये अनुरक्तरागि यशस्विगळादरु. नररु, अमररु, किन्नर-यक्ष-राक्षसरु समृद्धिमंतरू सुखिगळू मत्तु यशस्विगळू आदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रियाभिरामा मनुजा मनस्विनो  
@@ -2360,6 +2808,11 @@ Men and gods and Kinnaras and Yakshas and Rakshasas all became endued with prosp
 <details><summary>Ganguli</summary>
 
 They who, from desire of advancement, approach before assemblies of Brahmanas, and read this narrative of the glorification of Sree by all the deities with Indra at their head, deities that are competent to grant every wish,--succeed in winning great prosperity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गाळियु बीसुत्तिद्दरू अकालदल्लि ऎंदू मरगळिंद कुसुमगळागली फलगळागली बीळुत्तिरलिल्ल. हसुगळु केळिदष्टु सत्त्वपूर्ण हालन्नु कॊडुत्तिद्दवु. यार बायियिंदलू कठोरवाद मातु हॊरबरुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2392,6 +2845,11 @@ They who, from desire of advancement, approach before assemblies of Brahmanas, a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वकामगळन्नू पूरैसुव इंद्रप्रमुखर देवतॆगळिंद स्तुतिसल्पट्ट श्रीय ई पूजाप्रकरणवन्नु ब्राह्मणर सभॆयल्लि पठिसुववरु समृद्धकामरागि श्रीयन्नु हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमां सपर्यां सह सर्वकामदैः  
@@ -2421,6 +2879,11 @@ They who, from desire of advancement, approach before assemblies of Brahmanas, a
 These then O chief of the Kurus, are the foremost indications of prosperity and adversity. Urged on by thee, I have told thee all. It behoves thee to bear thyself according to the instructions conveyed herein, understanding them after careful reflection!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुश्रेष्ठ! नीनु प्रश्निसिद उन्नति मत्तु अवनतिगळ पूर्वलक्षणगळन्नु परम निदर्शनवन्नित्तु हेळिद्देनॆ. ईग नीने नानु हेळिदुदॆल्लवन्नू तत्त्वतः परीक्षिसि निश्चयिसलु समर्थनागिरुवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया कुरूणां वर यत् प्रचोदितं  
@@ -2432,6 +2895,11 @@ These then O chief of the Kurus, are the foremost indications of prosperity and 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कुरुश्रेष्ठ युधिष्ठिर! तुमने जो अभ्युदय-पराभवका लक्षण पूछा था, वह सब मैंने आज यह उत्तम दृष्टान्त देकर बता दिया। तुम्हें स्वयं सोच-विचारकर उसकी यथार्थताका निश्चय करना चाहिये॥९६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि श्री-वासवसंवाद ऎन्नुव इन्नूराइप्पत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

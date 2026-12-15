@@ -14,6 +14,11 @@ title_full = "035 श्रीकृष्णके द्वारा अर्
 
 श्रीकृष्णके द्वारा अर्जुनसे मोक्ष-धर्मका वर्णन—गुरु और शिष्यके संवादमें ब्रह्मा और महर्षियोंके प्रश्नोत्तर
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ मोक्ष विषयक गुरु-शिष्यर संवादवन्नु हेळिदुदु (1-40).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "035 श्रीकृष्णके द्वारा अर्
 "Arjuna said, 'It behoveth thee to expound Brahma to me,--that which is the highest object of knowledge. Through thy favour, my mind is delighted with these subtle disquisitions.'
 
 "Vasudeva said,--'In this connection is recited the old history of the discourse between a preceptor and his disciple on the subject of Brahman.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “निन्न अनुग्रहदिंद नन्न बुद्धियु ईग सूक्ष्म विषयगळ कुरितु आसक्तवागिदॆ. परमवेद्यवाद ब्रह्मद कुरितु ननगॆ हेळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,15 @@ _अर्जुन बोले—_ भगवन्! इस समय आपक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद ई मोक्षविषयक गुरु-शिष्यर संवादवन्नु उदाहरिसुत्तारॆ.
+
+परंतप! कुळितिद्द संशितव्रत आचार्य ब्राह्मणनॊब्बनन्नु अवन मेधावी शिष्यनु “श्रेयवादुदु एनु?” ऎंदु प्रश्निसिदनु.
+
+“निःश्रेयस परायणनागि निमगॆ शरणुबंदिद्देनॆ. शिरसा वंदिसि बेडिकॊळ्ळुत्तिद्देनॆ. श्रेयवादुदर कुरितु ननगॆ तिळियहेळि!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -106,6 +125,11 @@ _भगवान् श्रीकृष्णने कहा—_ अर्ज
 Once on a time, O scorcher of foes, an intelligent disciple questioned a certain Brahmana of rigid vows who was his preceptor, as he was seated (at his ease), saying,--What, indeed, is the highest good? Desirous of attaining to that which constitutes the highest good, I throw myself at thy feet, O holy one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! हागॆ हेळिद शिष्यनिगॆ गुरुवु हेळिदनु: “द्विज! निन्न संशयवु ऎल्लिदॆ हेळु. अदर कुरितु हेळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमेवंवादिनं पार्थ शिष्यं गुरुरुवाच ह।  
@@ -135,6 +159,11 @@ Once on a time, O scorcher of foes, an intelligent disciple questioned a certain
 <details><summary>Ganguli</summary>
 
 O learned Brahmana, I solicit thee, bending my head, to explain to me what I ask.--Unto that disciple, O son of Pritha, who said so, the preceptor said,--O regenerate one, I shall explain to thee everything about which thou mayst have any doubts.--Thus addressed, O foremost one of Kuru's race, by his preceptor, that disciple who was exceedingly devoted to his preceptor, spoke as follows, with joined hands.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महामते! कुरुश्रेष्ठ! गुरुवु हीगॆ हेळलु आ गुरुवत्सलनु कैमुगिदु एनन्नु केळिदनु ऎन्नुवुदन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -169,6 +198,11 @@ Do thou hear what he said, O thou of great intelligence.'
 "The Disciple said, 'Where am I? Whence art thou? Explain that which is the highest truth. From what source have sprung all creatures mobile and immobile? By what do creatures live? What is the limit of their life?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिष्यनु हेळिदनु: “नानु ऎल्लिंद बंदिरुवॆनु? नीवु ऎल्लिंद बंदिरुविरि? ई स्थावर-चर भूतगळु ऎल्लिंद हुट्टिवॆ? इदन्नु यथावत्तागि हेळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुतश्चाहं कुतश्च त्वं तत्सत्यं ब्रूहि यत्परम्।  
@@ -193,6 +227,11 @@ _शिष्य बोला—_ विप्रवर! मैं कहाँ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विप्र! भूतगळु यावुदरिंद जीविसुत्तवॆ? अवुगळ आयुगळु ऎष्टु? सत्यवॆंदरेनु? तपस्सॆंदरेनु? सत्पुरुषरु प्रशंसिसुव गुणगळु यावुवु? मंगळकर मार्गगळु यावुवु? सुखवॆंदरेनु? मत्तु पापवॆंदरेनु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -226,6 +265,11 @@ _शिष्य बोला—_ विप्रवर! मैं कहाँ�
 <details><summary>Ganguli</summary>
 
 What is truth?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन्! सत्तम! इवुगळु नन्न प्रश्नॆगळु. इवुगळिगॆ यथातथ्यवाद उत्तरवन्नु हेळबेकु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -315,6 +359,11 @@ Do thou answer them, O foremost of all persons conversant with duties. My curios
 "Vasudeva said, 'Unto that disciple who had humbly sought his instruction and put the questions duly, who was devoted to his preceptor and possessed of tranquillity, and who always behaved in a manner that was agreeable (to his instructor), who lived so constantly by the side of his instructor as to have almost become his shadow, who was self-restrained, and who had the life of a Yati and Brahmacharin, O son of Pritha, that preceptor possessed of intelligence and observant of vows, duly explained all the questions, O foremost one of Kuru's race, O chastiser of all foes.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “पार्थ! कुरुकुलश्रेष्ठ! अरिंदम! अत्यंत विनीतनागिद्द, शांतस्वभावदवनागिद्द, गुरुवन्ने अनुसरिसि नडॆयुत्तिद्द, जितेंद्रियनागिद्द, प्रयत्नशीलनाद मत्तु यथोचितवाद प्रश्नॆगळन्ने केळिद आ गुणयुक्त शिष्यन आ प्रश्नॆगळिगॆ मेधावी मत्तु व्रतनिष्ठ गुरुवु समंजसवाद उत्तरगळन्नु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मै सम्प्रतिपन्नाय यथावत् परिपृच्छते।  
@@ -346,6 +395,11 @@ _भगवान् श्रीकृष्णने कहा—_ कुरु
 <details><summary>Ganguli</summary>
 
 "The preceptor said, 'All this was declared (In days of old) by Brahma himself (the Grandsire of all the worlds).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“वेदविद्यॆयन्नु आधरिसिद, तत्त्वभूतार्थभावनॆगळुळ्ळ मत्तु ऋषिश्रेष्ठरु आश्रयिसिरुव ई धर्मवन्नु ब्रह्मने हेळिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -558,6 +612,11 @@ Understanding properly that great tree which has the unmanifest for its seed spr
 The conclusions with regard to the past, present, and future, etc, and religion, pleasure and wealth, which are all well known to conclaves of Siddhas, which appertain to remote cycles, and which are, indeed, eternal, I shall declare to thee, O thou of great wisdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञ! भूत-भविष्य-वर्तमानगळल्लि धर्म-काम-अर्थगळ निश्चयक्कॆ साधकवाद, सिद्धसंघरु अर्थमाडिकॊंड, उत्तम पदवन्नु नीडुव मत्तु हिंदिन कल्पद सनातन विषयवन्नु इंदु नानु हेळुत्तेनॆ. इदन्नरितुकॊंड विद्वांसरु संसिद्धरे आगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूतभव्यभविष्यादि धर्मकामार्थनिश्चयम् ।  
@@ -607,6 +666,15 @@ The conclusions with regard to the past, present, and future, etc, and religion,
 These constitute what is called Good. Men of wisdom, understanding them in this world, attain to success. In days of old, the Rishis Vrihaspati and Bharadwaja, and Gautama and Bhargava, and Vasishtha and Kasyapa, and Viswamitra, and Atri, assembled together for the purpose of asking one another. They thus assembled together after having travelled over all paths and after they had got tired with the acts each of them had done. Those regenerate persons, placing the sage son of Angiras at their head, proceeded to the region of the Grandsire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॊम्मॆ तम्म कर्मगळ मूलक समस्त मार्गगळन्नू अतिक्रमिसि बहळवागि आयासगॊंडिद्द बृहस्पति, भरद्वाज, गौतम, भार्गव, वसिष्ठ, कश्यप, विश्वामित्र मत्तु अत्रि ऋषिगळु परस्पररल्लि जिज्ञासॆमाडुत्तिद्दरु.
+
+आ द्विजरु वृद्ध ऋषि आंगिरसनन्नु मुंदॆमाडिकॊंडु पापरहितनाद ब्रह्मनन्नु काणलु ब्रह्मभवनक्कॆ होदरु.
+
+सुखासीननागिद्द आ महात्मनिगॆ विनयोपेतरागि नमस्करिसि आ महर्षिगळु परम श्रेयस्करवाद ई प्रश्नॆयन्नु केळिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपगम्यर्षयः पूर्वं जिज्ञासन्तः परस्परम्।  
@@ -639,6 +707,11 @@ These constitute what is called Good. Men of wisdom, understanding them in this 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“उत्तम कर्मगळन्नु हेगॆ माडबेकु? पापगळिंद हेगॆ मुक्तनागबेकु? मंगळकर मार्गगळु यावुवु? सत्यवॆंदरेनु? पापवॆंदरेनु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -676,6 +749,11 @@ These constitute what is called Good. Men of wisdom, understanding them in this 
 There they beheld Brahma perfectly cleansed of all sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्मगळ ऎरडु मार्गगळु यावुवु? यावुदरिंद महत्त्व, प्रलय, अपवर्ग मत्तु जीविगळ हुट्टु-सावुगळु – इवुगळन्नु तिळिदुकॊळ्ळबहुदु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कौ चोभौ कर्मणां मार्गौ प्राप्नुयुर्दक्षिणोत्तरौ।  
@@ -706,6 +784,11 @@ There they beheld Brahma perfectly cleansed of all sin.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ मुनिश्रेष्ठरु हीगॆ हेळलु प्रपितामहनु उत्तरवन्नित्तनु. शिष्य! अदन्नु निनगॆ हेळुत्तेनॆ. केळु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -743,6 +826,11 @@ There they beheld Brahma perfectly cleansed of all sin.
 Bowing their heads unto that high-souled one who was seated at his ease, the great Rishis, endued with humility, asked him this grave question regarding the highest good.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “सुव्रतरे! स्थावर-चर भूतगळु सत्यदिंदले हुट्टुत्तवॆ. अवु तपस्सिनिंद जीविसुत्तवॆ. इदन्नु तिळिदुकॊळ्ळिरि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्याद् भूतानि जातानि स्थावराणि चराणि च।  
@@ -776,6 +864,11 @@ _ब्रह्माजीने कहा—_ उत्तम व्रतक
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तम्म तम्म कर्मगळिंद पुनः योनिगळल्लि हुट्टुत्तले इरुत्तवॆ. गुणसंयुक्तवाद सत्यवु ऐदु लक्षणगळिंद कूडिदॆयॆंदु नियतवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं हि गुणसंयुक्तं नियतं पञ्चलक्षणम् ॥ ३३ ॥
@@ -807,6 +900,11 @@ How should a good man act? How would one be released from sin? What paths are au
 "Brahma said, 'It is from Truth that all creatures, mobile and immobile, have been born. They live by penance (of action). Understand this, O ye of excellent vows. In consequence of their own actions they live, transcending: their own origin. For Truth, when united with qualities, becomes always possessed of five indications. Brahman is Truth. Penance is truth. Prajapati is truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मवु सत्य, तपस्सु सत्य. प्रजापतियु सत्य. इरुववु सत्यदिंदले हुट्टुत्तवॆ. इरुवुदॆल्लवू सत्यमयवे आगिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्म सत्यं तपः सत्यं सत्यं चैव प्रजापतिः।  
@@ -831,6 +929,11 @@ How should a good man act? How would one be released from sin? What paths are au
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नित्ययोगपरायणरागि क्रोध-संतापगळिंद दूरविरुव सत्यवन्ने आश्रयिसिरुव विप्ररु धर्मसेतुगळॆंदु नियतरागिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -862,6 +965,11 @@ How should a good man act? How would one be released from sin? What paths are au
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अन्योन्यरिगॆ वैद्यरॆनिसिकॊंडिरुव, धर्मसेतुवन्नु कट्टुव ई शाश्वत लोकभावनर कुरितु नानु हेळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -899,6 +1007,11 @@ How should a good man act? How would one be released from sin? What paths are au
 It is from Truth that all creatures have sprung. Truth is the universe of being. It is for this that Brahmanas who are always devoted to Yoga, who have transcended wrath and sorrow, and who always regard Religion as the causeway (along which every one must pass for avoiding the morass below), take refuge in Truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये नाल्कु वर्णगळ मत्तु नाल्कु आश्रमगळ प्रत्येक धर्मगळ विद्यॆय कुरितु हेळुत्तेनॆ. नित्यवाद ऒंदे धर्मवु नाल्कु पादगळुळ्ळद्दु ऎंदु विद्वांसरु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चातुर्विद्यं तथा वर्णाश्चातुराश्रमिकान् पृथक्।  
@@ -930,6 +1043,11 @@ It is from Truth that all creatures have sprung. Truth is the universe of being.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पूर्वदल्लि विद्वांस द्विजरु ब्रह्मभाववन्नु हॊंदलु हाकिकॊंड नियतवू क्षेमकरवू आद मार्गद कुरितु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पन्थानं वः प्रवक्ष्यामि शिवं क्षेमकरं द्विजाः।  
@@ -953,6 +1071,11 @@ It is from Truth that all creatures have sprung. Truth is the universe of being.
 <details><summary>Ganguli</summary>
 
 I shall now speak of those Brahmanas who are restrained by one another and possessed of knowledge, of the orders, and of those who belong to the four modes of life. The wise say that Religion or duty is one, (though) having four quarters. Ye regenerate ones, I shall speak to ye now of that path which is auspicious and productive of good.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाभागरे! नानीग हेळलिरुव मार्गवन्नु तिळिदुकॊळ्ळुवुदु परम कष्टकरवादुदु. परम पदद कुरितु संपूर्णवागि केळिरि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -986,6 +1109,11 @@ I shall now speak of those Brahmanas who are restrained by one another and posse
 That path has constantly been trod over by men possessed of wisdom in order to achieve an identity with Brahman. I shall speak now of that path which is the highest and which is exceedingly difficult of being understood. Do you understand, in all its details, ye highly blessed ones, what is the highest seat. The first step has been said to be the mode of life that appertains to Brahmacharins. The second step is domesticity. After this is the residence in the woods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मचर्याश्रमवन्नु मॊदलनॆय आश्रमवॆंदु हेळुत्तारॆ. गृहस्थाश्रमवु ऎरडनॆयदु. वानप्रस्थवु नंतरद आश्रमवु. अदर नंतरद्दु परम पदवन्नु नीडुव आध्यात्मद आश्रमवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मचारिकमेवाहुराश्रमं प्रथमं पदम् ।  
@@ -1015,6 +1143,11 @@ That path has constantly been trod over by men possessed of wisdom in order to a
 <details><summary>Ganguli</summary>
 
 After that it should be known is the highest step, viz., that relating to Adhyatma. Light, ether (or space), sun, wind, Indra, and Prajapati,--one sees these as long as one does not attain to Adhyatma. I shall declare the means (by which that Adhyatma may be attained).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लियवरॆगॆ आध्यात्म पदवन्नु तलुपुवुदिल्लवो अल्लियवरॆगॆ ज्योति, आकाश, आदित्य, वायु, इंद्र मत्तु प्रजापतियर निजस्वरूपवन्नु अवनु काणुवुदिल्ल. आदुदरिंद मॊदलु नानु आध्यात्मद उपायवन्नु हेळुत्तेनॆ. केळिरि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1055,6 +1188,13 @@ After that it should be known is the highest step, viz., that relating to Adhyat
 Do ye first understand them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वनदल्लि वासवागिद्दुकॊंडु फल-मूलगळन्नु मत्तु गाळियन्ने सेविसिकॊंडु मुनिगळंतिरुव वानप्रस्थाश्रमवु मूरु द्विजातियवरिगू[^bmr_14_035_35_1] उपदेशिसल्पट्टिदॆ.
+
+[^bmr_14_035_35_1]: ब्राह्मण, क्षत्रिय मत्तु वैश्य ई मूरु द्विजातिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्योपायं प्रवक्ष्यामि पुरस्तात् तं निबोधत।  
@@ -1083,6 +1223,13 @@ Do ye first understand them.
 The forest mode of life that is followed by ascetics residing in the woods and subsisting upon fruits and roots and air is laid down for the three regenerate classes. The domestic mode of life is ordained for all the orders. They that are possessed of wisdom say that Religion or duty has Faith for its (chief) indication.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गृहस्थाश्रमवु ऎल्लवर्णदवरिगू विहितवागिदॆ. धीररु श्रद्धॆये धर्मद लक्षणवॆंदु हेळुत्तारॆ.
+
+देवयानमार्गगळ कुरितु नानु निमगॆ हेळिदॆ. धीर सत्पुरुषरु धर्मसेतु कर्मगळिंद ई मार्गगळन्नु अनुसरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रद्धालक्षणमित्येवं धर्मं धीराः प्रचक्षते।  
@@ -1108,6 +1255,11 @@ The forest mode of life that is followed by ascetics residing in the woods and s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संशितव्रतनाद यारु इवुगळल्लि यावुदे ऒंदन्नु प्रत्येकवागि अनुष्ठान माडुत्तानो अवनु कालानुक्रमवागि ऎल्ल प्राणिगळ हुट्टु-सावुगळन्नु सदैव काणुत्तिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1137,6 +1289,11 @@ The forest mode of life that is followed by ascetics residing in the woods and s
 <details><summary>Ganguli</summary>
 
 Thus have I declared to you the paths leading to the deities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग नानु यथार्थवागि हेतु तत्त्वगळॆल्लवुगळ कुरितु प्रत्येक प्रत्येकवागि विवरिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1171,6 +1328,11 @@ Thus have I declared to you the paths leading to the deities.
 They are adopted by those that are good and wise by their acts. Those paths are the causeways of piety. That person of rigid vows who adopts any one of these modes separately, always succeeds in time to understand the production and destruction of all creatures. I shall now declare, accurately and with reasons, the elements which reside in parts in all objects. The great soul, the unmanifest, egoism (consciousness of identity), the ten and one organs (of knowledge and action), the five great elements, the specific characteristics of the five elements,--these constitute the eternal creation. The number of elements has been said to be four and twenty, and one (more). That person of wisdom who understands the production and destruction of all these elements, that man among all creatures, never meets with delusion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महा आत्म (महत्तत्त्व), अव्यक्त प्रकृति, अहंकार, हत्तु इंद्रियगळु, ऐदु महाभूतगळु मत्तु ई महाभूतगळ ऐदु विशेषगुणगळु इवु वेदप्रमाणवादुदॆंदु केळिद्देवॆ. ई इप्पत्नाल्कु अंशगळु तत्त्वगळॆंदु हेळल्पट्टिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महानात्मा तथाव्यक्तमहंकारस्तथैव च ।  
@@ -1197,6 +1359,11 @@ They are adopted by those that are good and wise by their acts. Those paths are 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई ऎल्ल तत्त्वगळ उत्पत्ति-लयगळन्नु तिळिदुकॊंडिरुववने सर्वभूतगळल्लि धीरनॆनिसिकॊळ्ळुत्तानॆ मत्तु ऎंदिगू मोहपरवशनागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1231,6 +1398,11 @@ He who understands the elements accurately, all the qualities, all the deities, 
 [^g14_14_35_6_n3]: The specific characteristics of the five elements are, as frequently referred before, smell attaching to earth, sound to ether, taste, to water, etc. The deities referred to in the last verse are probably the senses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई तत्त्वगळन्नु, अवुगळ सर्व गुणगळन्नु मत्तु अखिल देवतॆगळन्नू यारु यथावत्तागि तिळिदुकॊंडिरुवनो अवनु पापगळन्नु तॊळॆदुकॊंडु बंधनदिंद बिडुगडॆहॊंदि सर्व दिव्यलोकगळन्नू अनुभविसुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्त्वानि यो वेदयते यथातथं  
@@ -1242,6 +1414,11 @@ He who understands the elements accurately, all the qualities, all the deities, 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो सम्पूर्ण तत्त्वों, गुणों तथा समस्त देवताओंको यथार्थरूपसे जानता है, उसके पाप धुल जाते हैं और वह बन्धनसे मुक्त होकर सम्पूर्ण दिव्यलोकोंके सुखका अनुभव करता है॥५०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अनुगीतायां गुरुशिष्यसंवाद ऎन्नुव मूवत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

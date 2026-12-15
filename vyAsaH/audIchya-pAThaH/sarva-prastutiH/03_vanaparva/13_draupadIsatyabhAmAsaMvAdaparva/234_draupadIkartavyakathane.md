@@ -14,6 +14,11 @@ title_full = "234 पतिदेवको अनुकूल करनेका
 
 पतिदेवको अनुकूल करनेका उपाय—पतिकी अनन्यभावसे सेवा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पतिय चित्तवन्नु हिडिदिट्टुकॊळ्ळुव दोषविल्लद मार्गवन्नु द्रौपदियु सत्यभामॆगॆ हेळुवुदु (1-12).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "234 पतिदेवको अनुकूल करनेका
 <details><summary>Ganguli</summary>
 
 "Draupadi said, 'I shall now indicate to thee, for attracting the heart of thy husbands a way that is free from deceit. By adopting it duly, dear friend, thou will be able to draw away thy lord from other females.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “पतिय चित्तवन्नु हिडिदिट्टुकॊळ्ळुव दोषविल्लद ई मार्गवन्नु नानु निनगॆ हेळुत्तेनॆ. सखी! ई रीति सरियागि नडॆदु कॊळ्ळुवुदरिंद निन्न पतियन्नु इतर कामिनियरिंद दूरविडबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -75,6 +85,11 @@ _द्रौपदी बोली—_ सखी! मैं स्वामी�
 In all the worlds, including that of the celestials, there is no god equal, O Satyabhama, unto the husband.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्ये! ऎल्ल लोकगळल्लियू ऎल्ल देवतॆगळल्लियू पतिय समाननाद देवरिल्ल! अवनु ऒलिदरॆ सर्मकामगळू प्राप्तवागुत्तवॆ. मुनिदरॆ सत्तहागॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतादृशं दैवतमस्ति सत्ये  
@@ -103,6 +118,11 @@ In all the worlds, including that of the celestials, there is no god equal, O Sa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिंद मक्कळन्नु, विविध भोगगळन्नु, हासिगॆ, आसन, अद्भुत नोटगळु, वस्त्रगळु, मालॆगळु, हागॆये सुगंधगळु, स्वर्गलोक मत्तु विषम कीर्तिगळु दॊरॆयुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -135,6 +155,13 @@ In all the worlds, including that of the celestials, there is no god equal, O Sa
 <details><summary>Ganguli</summary>
 
 When he is gratified with thee, thou mayst have (from thy husband) every object of desire; when he is angry, all these may be lost. It is from her husband that the wife obtaineth offspring and various articles of enjoyment. It is from thy husband that thou mayst have handsome beds and seats, and robes and garlands, and perfumes, and great fame and heaven itself hereafter. One cannot obtain happiness here by means that are easy. Indeed, the woman that is chaste, obtains weal with woe. Always adore Krishna, therefore, with friendship and love physical sufferings. And do thou also act in a way, by offering handsome seats and excellent garlands and various perfumes and prompt service, that he may be devoted to thee, thinking, 'I am truly loved by her!' Hearing the voice of thy lord at the gate, rise thou up from thy seat and stay in readiness within the room. And as soon as thou seest him enter thy chamber, worship him by promptly offering him a seat and water to wash his feet.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुखदिंद सुखवु इल्लि दॊरॆयुवुदिल्ल. साध्वियु दुःखदिंद सुखगळन्नु पडॆयुत्ताळॆ. आदुदरिंद कृष्णनन्नु ऒळ्ळॆय हृदयदिंद आराधिसु. नित्यवू प्रेमदिंद उपचरिसु.
+
+रुचियाद अडुगॆगळ मूलक, सुंदर मालॆगळ मूलक, दाक्षिण्य योगगळ मूलक, विविध सुगंधगळ मूलक तानु इवळिगॆ प्रीतियवनु ऎंदु अवनु तिळिदु अवने सर्वभावगळिंद निन्नन्नु आलंगिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -170,6 +197,11 @@ When he is gratified with thee, thou mayst have (from thy husband) every object 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बागिलिनल्लि निन्न पतिय स्वरवन्नु केळिदॊडनॆये मेलॆद्दु मनॆय मध्यदल्लि निल्लु. अवनु ऒळ प्रवेशिसिदन्नु नोडि बेगने आसनदिंद मत्तु पाद्यदिंद अवनन्नु पूजिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा स्वरं द्वारगतस्य भर्तुः  
@@ -197,6 +229,11 @@ When he is gratified with thee, thou mayst have (from thy husband) every object 
 <details><summary>Ganguli</summary>
 
 And even when he commands a maidservant to do anything, get thou up and do it thyself. Let Krishna understand this temper of thy mind and know that thou adorest him with all thy heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग दासियन्नु कळुहिसिकॊडु. ऎद्दु ऎल्लवन्नू स्वयं नीने माडु. सत्ये! आग कृष्णनु निन्न भाववन्नु तिळियुत्तानॆ. इवळु संपूर्णवागि नन्नन्ने प्रीतिसुत्ताळॆ ऎंदु योचिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -228,6 +265,11 @@ And even when he commands a maidservant to do anything, get thou up and do it th
 And, O Satyabhama, whatever thy lord speaketh before thee, do not blab of it even if it may not deserve concealment,--for if any of thy co-wives were to speak of it unto Vasudeva, he might be irritated with thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न सन्निधियल्लि निन्न पतियु एनन्ने हेळिदरू, गुट्टल्लदिद्दरू, गुट्टागिये इडु. निन्न सवतियोर्वळु निन्न कुरितु वासुदेवनिगॆ हेळि निन्न कुरितु विरागनागबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वत्संनिधौ यत् कथयेत् पतिस्ते  
@@ -257,6 +299,11 @@ And, O Satyabhama, whatever thy lord speaketh before thee, do not blab of it eve
 Feed thou by every means in thy power those that are dear and devoted to thy lord and always seek his good. Thou shouldst, however, always keep thyself aloof from those that are hostile to and against thy lord and seek to do him injury, as also from those that are addicted to deceit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विविध उपायगळन्नु बळसि निन्न पतिय प्रीतिपात्ररन्नु, विधेयरन्नु, हितैषिगळन्नु भोजनक्कॆ करॆ. अवन द्वेषिगळन्नु, विरुद्ध पक्षदल्लिरुववरन्नु, हितैषिगळल्लदवरन्नु, कुहकरन्नु, उद्धटरागि नडॆदुकॊळ्ळुववरन्नु नित्यवू बेरॆयागिडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रियांश्च रक्तांश्च हितांश्च भर्तु-  
@@ -284,6 +331,13 @@ Feed thou by every means in thy power those that are dear and devoted to thy lor
 <details><summary>Ganguli</summary>
 
 Foregoing all excitement and carelessness in the presence of men, conceal thy inclinations by observing silence, and thou shouldst not stay or converse in private even with thy sons, Pradyumna and Samva. Thou shouldst form attachments with only such females as are high-born and sinless and devoted to their lords, and thou shouldst always shun women that are wrathful, addicted to drinks, gluttonous, thievish, wicked and fickle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न पुरुषनु मत्तिनल्लि एनादरू प्रमादवन्नॆसगिदरॆ निन्न सिट्टन्नु नियंत्रणदल्लिट्टुकॊंडु मौनवन्नु ताळु. प्रद्युम्न- सांब[^bmr_03_223_223_1] इब्बरू निन्न पुत्ररे. ऎंदू अवरन्नु बेरॆ बेरॆयागि नोडिकॊळ्ळबेड.
+
+[^bmr_03_223_223_1]: प्रद्युम्ननु रुक्मिणिय मग मत्तु सांबनु जांबवतिय मग.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -325,6 +379,11 @@ Foregoing all excitement and carelessness in the presence of men, conceal thy in
 Behaviour such as this is reputable and productive of prosperity; and while it is capable of neutralising hostility, it also leadeth to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तम कुलदल्लि जनिसिद, कॆट्टवरल्लद, सती स्त्रीयरॊंदिगॆ सख्यवन्नु माडु. चंडरू, शुंडरू, तुंबा ऊटमाडुववरू, कळ्ळरू, दुष्टरू, चपलरू आदवरन्नु दूरविडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाकुलीनाभिरपापिकाभिः  
@@ -364,6 +423,11 @@ Behaviour such as this is reputable and productive of prosperity; and while it i
 Therefore, worship thou thy husband, decking thyself in costly garlands and ornaments and smearing thyself with unguents and excellent perfumes."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदु उत्तमवाद, स्वर्गसुखवन्नु नीडुव, शत्रुगळन्नु दूरविडुव दांपत्य जीवनद गुट्टु. बॆलॆबाळुव मालॆगळन्नु, आभरणगळन्नु, पुण्य सुगंधगळन्नु धरिसि निन्न पतियन्नु आराधिसु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् यशस्यं भगदैवतं च  
@@ -375,6 +439,11 @@ Therefore, worship thou thy husband, decking thyself in costly garlands and orna
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तुम बहुमूल्य हार, आभूषण और अंगराग धारण करके पवित्र सुगन्धित वस्तुओंसे सुवासित हो अपने प्राणवल्लभ श्यामसुन्दर श्रीकृष्णकी आराधना करो। इससे तुम्हारे यश और सौभाग्यकी वृद्धि होगी। तुम्हारे मनोरथकी सिद्धि तथा शत्रुओंका नाश होगा॥१२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि द्रौपदीसत्यभामासंवाद पर्वदल्लि इन्नूराइप्पत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

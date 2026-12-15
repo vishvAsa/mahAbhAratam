@@ -14,6 +14,11 @@ title_full = "167 धर्म, अर्थ और कामके विषय
 
 धर्म, अर्थ और कामके विषयमें विदुर तथा पाण्डवोंके पृथक्-पृथक् विचार तथा अन्तमें युधिष्ठिरका निर्णय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धर्मार्थकामगळ विषयदल्लि विदुर-पांडवर प्रत्येक विचारगळु मत्तु अंत्यदल्लि युधिष्ठिरन निर्णय (1-48).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,13 @@ title_full = "167 धर्म, अर्थ और कामके विषय
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'When Bhishma, after having said this, became silent, Yudhishthira (and the others) returned home. The king addressing his brothers with Vidura forming the fifth, said, 'The course of the world rests upon Virtue, Wealth, and Desire. Amongst these three, which is the foremost, which the second, and which the last, in point of importance? For subduing the triple aggregate (viz., lust, wrath, and covetousness), upon which of the first three (viz., Virtue, Wealth, and Desire) should the mind be fixed?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ हेळि भीष्मनु सुम्मनागलु युधिष्ठिरनु आ समयदल्लि तन्न ऐवरु सहोदररु मत्तु विदुरन बळिसारि केळिदनु: [^bmr_12_161_161_1]
+
+[^bmr_12_161_161_1]: पप्रच्छावसथं गत्वा (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +71,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“जनर प्रवृत्तियु सामान्यवागि धर्म, अर्थ, मत्तु कामगळल्लिये नॆलॆसिदॆ. ई मूररल्लि गरिष्ठवादुदु यावुदु? मध्यमवादुदु यावुदु? मत्तु कनिष्ठवादुदु यावुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मे चार्थे च कामे च लोकवृत्तिः समाहिता।  
@@ -82,6 +99,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 It behoveth you all to cheerfully answer this question in words that are true.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्म-अर्थ-कामगळॆंब ई त्रिवर्गवन्नु जयिसलिच्छिसुववनु यावुदर मेलॆ मनस्सन्निडबेकु? हर्षोत्साहगळिंद कूडिरुव नीवु यथावत्तागि ई प्रश्नॆगॆ उत्तरवन्नु नीडबेकु मत्तु निमगॆ संपूर्ण निष्ठॆयिद्द विषयवन्ने हेळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -116,6 +138,11 @@ Thus addressed by the Kuru chief, Vidura, who was conversant with the science of
 "Vidura said, 'Study of the various scriptures, asceticism, gift, faith, performance of sacrifices, forgiveness, sincerity of disposition, compassion, truth, self-restraint, these constitute possessions of Virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग मॊदलु अर्थगतितत्त्वज्ञ प्रतिभावंत विदुरनु धर्मशास्त्रगळन्नु स्मरिसिकॊंडु ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्थगतितत्त्वज्ञः प्रथमं प्रतिभानवान् ।  
@@ -140,6 +167,11 @@ Thus addressed by the Kuru chief, Vidura, who was conversant with the science of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“अनेक शास्त्रगळ अनुशीलनॆ, तपस्सु, त्याग, श्रद्धॆ, यज्ञकर्मगळु, क्षमॆ, भावशुद्धि, दयॆ, सत्य मत्तु संयमगळु आत्मसंपत्तुगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -171,6 +203,11 @@ _विदुरजी बोले—_ राजन्! बहुत-से श
 Do thou adopt Virtue. Let not thy heart ever turn away from it. Both Virtue and Profit have their roots in these. I think that all these are capable of being included in one term. It is by Virtue that the Rishis have crossed (the world with all its difficulties).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु इवुगळन्ने साधिसु. इवुगळिंद निन्न मनस्सु विचलितवागदिरलि. इवे धर्मार्थगळिगॆ मूलकारणगळागिवॆ. नन्न अभिप्रायदल्लि इदे ऒंदु परम हितकरवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदेवाभिपद्यस्व मा तेऽभूच्चलितं मनः।  
@@ -190,6 +227,13 @@ Do thou adopt Virtue. Let not thy heart ever turn away from it. Both Virtue and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मदिंदले ऋषिगळु संसारसागरवन्नु पारुमाडिद्दारॆ. धर्मद मेलॆये लोकगळॆल्लवू प्रतिष्ठितवागिवॆ. धर्मदिंदले देवतॆगळु दिविगरादरु मत्तु धर्मदल्लिये अर्थवू ऒळगॊंडिदॆ. [^bmr_12_161_161_2]
+
+[^bmr_12_161_161_2]: ववृधुः (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +258,13 @@ Do thou adopt Virtue. Let not thy heart ever turn away from it. Both Virtue and 
 <details><summary>Ganguli</summary>
 
 It is upon Virtue, that all the worlds depend (for their existence). It is by Virtue that the gods attained to their position of superiority. It is upon Virtue that Profit or Wealth rests. Virtue, O king, is foremost in point of merit. Profit is said to be middling.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! धर्मवे श्रेष्ठ गुणवु. अर्थवु मध्यम ऎंदु हेळिद्दारॆ. कामवु इवॆरडक्किंतलू हीनवादुदु ऎंदु मनीषिणरु हेळुत्तारॆ. आदुदरिंद यतात्मनागिद्दुकॊंडु धर्मवन्ने तन्न प्रधान ध्येयवन्नागिरिसिकॊळ्ळबेकु.” [^bmr_12_161_161_3]
+
+[^bmr_12_161_161_3]: इदर नंतरद अधिक अर्धश्लोक: तथा च सर्वभूतेषु वर्तितव्यं यथात्मनि।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -273,6 +324,13 @@ For this reason, one should live with restrained soul, giving his attention to V
 "Vaisampayana continued, 'After Vidura had finished what he had to say, Pritha's son Arjuna, well skilled in the science of Profit, and conversant also with the truths of both Virtue and Profit, urged on (by the drift of Yudhishthira's question), said these words.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अर्थशास्त्रविशारदनु तन्न मातन्नु मुगिसलु वाक्यार्थतत्त्वज्ञनाद पार्थनु आलस्यविल्लदे ई मातन्नाडिदनु: [^bmr_12_161_161_4]
+
+[^bmr_12_161_161_4]: पार्थो धर्मार्थतत्त्वज्ञो जगौ वाक्यं प्रचोदितः।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समाप्तवचने तस्मिन्नर्थशास्त्रविशारदः ।  
@@ -303,6 +361,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Arjuna said, 'This world, O king, is the field of action. Action, therefore, is applauded here. Agriculture, trade, keep of cattle, and diverse kinds of arts, constitute what is called Profit. Profit, again, is the end of all such acts. Without Profit or Wealth, both Virtue and (the objects of) Desire cannot be won.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! इदु कर्मभूमियु. इल्लि जीवनक्कॆ साधनभूत कर्मगळन्ने प्रशंसिसुत्तारॆ. कृषि, वाणिज्य, गोरक्षॆ, विविध शिल्पगळु इवॆल्लवू जीवनक्कॆ साधनभूत कर्मगळागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मभूमिरियं राजन्निह वार्ता प्रशस्यते।  
@@ -331,6 +394,11 @@ _अर्जुन बोले—_ राजन्! यह कर्म-भू
 <details><summary>Ganguli</summary>
 
 This is the declaration of the Sruti. Even persons of uncleansed souls, if possessed of diverse kinds of Wealth, are able to perform the highest acts of virtue and gratify desires that are apparently difficult of being gratified. Virtue and Desire are the limbs of Wealth as the Sruti declares. With the acquisition of Wealth, both Virtue and the objects of Desire may be won. Like all creatures worshipping Brahman, even persons of superior birth worship a man possessed of Wealth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्थवे समस्त कर्मगळ मर्यादॆगळन्नु पालिसलु सहायकवागुत्तदॆ. अर्थविल्लदे धर्म-कामगळू सिद्धिसुवुदिल्ल ऎंदु श्रुतिवाक्यविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -369,6 +437,13 @@ This is the declaration of the Sruti. Even persons of uncleansed souls, if posse
 Even they that are attired in deer-skins and bear matted locks on their heads, that are self-rest rained, that smear their bodies with mire, that have their senses under complete control, even they that have bald heads and that are devoted Brahmacharins, and that live separated from one another, cherish a desire for Wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रिय विजयी अर्थवाननु धर्मवन्नु उत्तमवागि आराधिसलु शक्तनागुत्तानॆ. अकृतात्मरू कूड अर्थवानरागिद्दरॆ पडॆयलु कष्टवाद कामनॆगळन्नू पूरैसिकॊळ्ळलु शक्तरागुत्तारॆ. [^bmr_12_161_161_5]
+
+[^bmr_12_161_161_5]: विषयैः (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विषयैरर्थवान् धर्ममाराधयितुमुत्तमम् ।  
@@ -388,6 +463,11 @@ Even they that are attired in deer-skins and bear matted locks on their heads, t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्म मत्तु कामगळु अर्थद ऎरडु अवयवगळॆंदु श्रुतिगळु हेळुत्तवॆ. अर्थसिद्धियिंद इवॆरडर निवृत्तियू आगुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -414,6 +494,11 @@ Even they that are attired in deer-skins and bear matted locks on their heads, t
 Others attired in yellow robes, bearing long beards, graced with modesty, possessed of learning, contented, and freed from all attachments, become desirous of Wealth. Others, following the practices of their ancestors, and observant of their respective duties, and others desirous of heaven, do the same. Believers and unbelievers and those that are rigid practisers of the highest Yoga--all certify to the excellence of Wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळू सततवू ब्रह्मनन्ने उपासिसुवंतॆ उत्तम जातिय मनुष्यरु सदा धनवान पुरुषनन्ने गौरविसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद्‌गतार्थं हि पुरुषं विशिष्टतरयोनयः।  
@@ -437,6 +522,11 @@ Others attired in yellow robes, bearing long beards, graced with modesty, posses
 <details><summary>Ganguli</summary>
 
 He is said to be truly possessed of Wealth who cherishes his dependants with objects of enjoyment, and afflicts his foes with punishments.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जटाजिनधररु, दांतरु, कॆसरन्नु बळिदुकॊंडिरुव जितेंद्रियरु, संन्यासिगळु, नैष्ठिक ब्रह्मचारिगळु इवरॆल्लरू धनद मेलिन अभिलाषॆयिंद प्रत्येक आश्रमगळन्नु कल्पिसिकॊंडिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -472,6 +562,13 @@ He is said to be truly possessed of Wealth who cherishes his dependants with obj
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वपरिग्रहगळिंद मुक्तराद काषायवस्त्रगळन्नु धरिसिद, गड्ड-मीसॆगळन्नु बॆळॆसिरुव संकोचशील, शांत विद्वांसरू कूड हणद संपादनॆयल्लिये आसक्तरागिरुत्तारॆ. कुलपरंपरागत नियमगळन्नु पालिसुत्ता तम्म तम्म वर्णाश्रमगळ धर्मगळन्नु पालिसुव इवरॆल्लरू धनार्थिगळे आगिरुत्तारॆ. [^bmr_12_161_161_6]
+
+[^bmr_12_161_161_6]: ह्रीनिषेवणः (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काषायवसनाश्चान्ये श्मश्रुला ह्रीनिषेविणः ।  
@@ -493,6 +590,11 @@ He is said to be truly possessed of Wealth who cherishes his dependants with obj
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आस्तिकरू इद्दारॆ. नास्तिकरू इद्दारॆ. संयम-नियम परायणरू इद्दारॆ. अवरॆल्लरू धनाभिलाषिगळे आगिद्दारॆ. नन्न अभिप्रायदल्लि अर्थद प्राधान्यतॆयन्नु मनगाणदिरुवुदु तमोमय अज्ञानवु. अर्थद प्राधान्यतॆयन्नु मनगाणुवुदे प्रकाशमय प्रज्ञानवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,6 +625,11 @@ He is said to be truly possessed of Wealth who cherishes his dependants with obj
 <details><summary>Ganguli</summary>
 
 Even this O foremost of intelligent men, is truly my opinion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भृत्यरन्नु भोगोपभोगगळिंद सलहुव मत्तु शत्रुगळन्नु दंडप्रयोगदिंद तन्न अधीनरन्नागिसिकॊळ्ळुववने धनवंतनु. मतिमतरल्लि श्रेष्ठ! इदु नन्न यथावत्ताद अभिप्रायवागिदॆ. ईग ई इब्बरु तम्मंदिरु मातनाडलु कुतूहलवुळ्ळवरागिद्दारॆ. अवर मातुगळु ईगागले कंठदवरॆगॆ बंदुबिट्टिवॆ. अवरु हेळुव मातुगळन्नु केळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -567,6 +674,11 @@ Listen, however, now to these two (viz., Nakula and Sahadeva) who are about to s
 "Nakula and Sahadeva said, 'Sitting or lying, walking and standing, one should strive after the acquisition of Wealth even by the most vigorous of means.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर धर्मार्थकुशलराद माद्रीपुत्रराद नकुल-सहदेवरु ई उत्तम मातुगळन्नाडिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो धर्मार्थकुशलौ माद्रीपुत्रावनन्तरम् ।  
@@ -597,6 +709,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 If Wealth, which is difficult of acquisition and highly agreeable, be earned, the person that has earned it, without doubt, is seen to obtain all the objects of Desire. That Wealth which is connected with Virtue, as also that Virtue which is connected with Wealth, is certainly like nectar.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“मनुष्यनु कुळितिरुवागलू, मलगिरुवागलू, तिरुगाडुत्तिरुवागलू, निंतिरुवागलू – ऎल्ल समयगळल्लियू बगॆ बगॆय मार्गगळिंद धनसंग्रहवन्ने दृढनागि माडुत्तिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसीनश्च शयानश्च विचरन्नपि वा स्थितः।  
@@ -616,6 +733,13 @@ _नकुल-सहदेव बोले—_ महाराज! मनुष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धनवु परमप्रियवागिद्दरू अत्यंत दुर्लभवु. अंतह धनवु प्राप्तवादरॆ मनुष्यनु इल्लि ऎल्ल कामनॆगळन्नू पडॆदुकॊळ्ळुत्तानॆ. इदु प्रत्यक्षवु. इदरल्लि याव संशयवू इल्ल. [^bmr_12_161_161_7]
+
+[^bmr_12_161_161_7]: विनिर्वृत्ते (गीता प्रॆस्/भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -640,6 +764,11 @@ _नकुल-सहदेव बोले—_ महाराज! मनुष�
 <details><summary>Ganguli</summary>
 
 For this reason, our opinions are as follows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनवु धर्मयुक्तवागिरबेकु मत्तु धर्मवू धनयुक्तवागिरबेकु. इदे अमृतयुक्तवागिरुवुदु. आदुदरिंद इवॆरडू मुख्यवादवुगळु ऎन्नुवुदु नम्म अभिप्रायवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -672,6 +801,11 @@ For this reason, our opinions are as follows.
 A person without wealth cannot gratify any desire; similarly, there can be no Wealth in one that is destitute of Virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निर्धननिगॆ याव कामनॆगळू पूर्णवागुवुदिल्ल. हागॆये धर्महीननादवनिगॆ अर्थवादरू हेगॆ लभिसीतु? धर्मयुक्त ऐश्चर्यदिंद वंचितनादवन विषयदल्लि लोकवे उद्विग्नवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनर्थस्य न कामोऽस्ति तथार्थोऽधर्मिणः कुतः।  
@@ -696,6 +830,11 @@ A person without wealth cannot gratify any desire; similarly, there can be no We
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद मनुष्यनु संयतात्मनागि धर्मवन्ने प्रधानवागिट्टुकॊंडु अर्थसंग्रहणॆयन्नु माडबेकु. धर्मपरायणनल्लि ऎल्लप्राणिगळू विश्वासदिंदिरुत्तवॆ. ई विश्वासवन्नु गळिसिद नंतर ऎल्ल इष्टार्थगळन्नू साधिसिकॊळ्ळबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -731,6 +870,11 @@ A person without wealth cannot gratify any desire; similarly, there can be no We
 <details><summary>Ganguli</summary>
 
 He, therefore, who is outside the pale of both Virtue and Wealth, is an object of fear unto the world. For this reason, one should seek the acquisition of Wealth with a devoted mind, without disregarding the requirements of Virtue. They who believe in (the wisdom of) this saying succeed in acquiring whatever they desire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलु धर्मदिंद नडॆदुकॊळ्ळबेकु. अनंतर धर्मसंयुत धनवन्नु संग्रहिसबेकु. अनंतर कामनॆगळन्नु पूरैसिकॊळ्ळबेकु. हीगॆ त्रिवर्गवन्नू संग्रहिसुवुदरिंद मनुष्यनु सिद्धार्थनागुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -774,6 +918,11 @@ One should first practise Virtue; next acquire Wealth without sacrificing Virtue
 "Bhimasena said, 'One without Desire never wishes for Wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अश्विनीदेवतॆगळ मक्कळु ई मातन्नाडि विरमिसिद नंतर भीमसेननु ई मातन्नाडलु प्रारंभिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विरेमतुस्तु तद् वाक्यमुक्त्वा तावश्विनोःसुतौ।  
@@ -798,6 +947,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“कामविल्लदे इरुववनु अर्थवन्नू बयसुवुदिल्ल. धर्मवन्नू इच्छिसुवुदिल्ल. याव कामनॆगळन्नू अपेक्षिसुवुदिल्ल. आदुदरिंद कामवे धर्मार्थगळिगिंतलू श्रेष्ठवादुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -831,6 +985,11 @@ _भीमसेन बोले—_ धर्मराज! जिसके म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कामयुक्तरागिये ऋषिगळु समाहितरागिद्दु तपस्सन्नु तपिसुत्तारॆ. पलाश-फल-मूलगळन्नु तिंदुकॊंडु वायुभक्षिगळागि सुसंयतरागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामेन युक्ता ऋषयस्तपस्येव समाहिताः।  
@@ -850,6 +1009,13 @@ _भीमसेन बोले—_ धर्मराज! जिसके म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कामनॆयिंदले इतररु स्वाध्यायमाडि वेदोपवेदगळ पारंगतरागुत्तारॆ. श्राद्ध-यज्ञक्रियॆगळन्नू माडुत्तारॆ मत्तु दान-प्रतिग्रहगळन्नु कैगॊळ्ळुत्तारॆ. [^bmr_12_161_161_8]
+
+[^bmr_12_161_161_8]: वेदोपवेदेष्वपरे (गीता प्रॆस्/भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -871,6 +1037,11 @@ _भीमसेन बोले—_ धर्मराज! जिसके म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कामयुक्तरागिये वर्तकरु, कृषिकरु, गोपालकरु, कार्मिकरु, शिल्पिगळु, दैवकर्मवन्नु माडुववरु ऎल्लरू तम्म तम्म कर्मगळल्लि तॊडगिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वणिजः कर्षका गोपाः कारवः शिल्पिनस्तथा।  
@@ -890,6 +1061,11 @@ _भीमसेन बोले—_ धर्मराज! जिसके म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कामयुक्तराद अन्य मनुष्यरु समुद्रदल्लियू मुळुगुत्तारॆ. कामवु विविधाकारदल्लिदॆ. ऎल्लवू कामदिंदले व्याप्तवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -911,6 +1087,11 @@ _भीमसेन बोले—_ धर्मराज! जिसके म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! कामनॆयिल्लद प्राणियु ई प्रपंचदल्लि ईगलू इल्ल, हिंदॆयू इरलिल्ल मत्तु मुंदॆयू इरुवुदिल्ल. त्रिवर्गदल्लि कामवे सारवु. धर्मार्थगळॆरडू कामदल्लि अडकवागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्ति नासीन्नाभविष्यद् भूतं कामात्मकात्‌ परम्।  
@@ -931,6 +1112,13 @@ _भीमसेन बोले—_ धर्मराज! जिसके म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बॆण्णॆयु हेगॆ मॊसरिन सारवो हागॆ कामवु धर्मार्थगळ सारवु. ऎण्णॆयु हेगॆ हिंडिगिंत श्रेष्ठवो, तुप्पवु हेगॆ मज्जिगॆगिंत श्रेष्ठवो, कट्टिगॆगळिगिंतलू फल-पुष्पगळु हेगॆ श्रेष्ठवो हागॆ कामवु धर्मार्थगळिगिंतलू श्रेष्ठवु. पुष्पदल्लिरुव रसदिंद जेनुतुप्पवु हेगॆ उंटागुत्तदॆयो हागॆ कामदिंद सुखवुंटागुत्तदॆ. [^bmr_12_161_161_9]
+
+[^bmr_12_161_161_9]: पुष्पतो मध्विव रसः काम आभ्यां तथा स्मृतः। कामो धर्मार्थयोर्योनिः कामश्चाथ तदात्मकः।। (गीता प्रॆस्/भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1015,6 +1203,13 @@ _भीमसेन बोले—_ धर्मराज! जिसके म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कामवन्ने आश्रयिसि नीनु सुंदर वेष-भूषणगळन्नु धरिसु. अलंकृतराद सुंदर प्रियवादिनी मदोत्कट युवतियरॊडनॆ यथेच्छवागि विहरिसु. धर्मार्थगळिगिंतलू कामवे नम्म परमश्रेष्ठ पुरुषार्थवागलि. [^bmr_12_161_161_10]
+
+[^bmr_12_161_161_10]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: नाकामतो ब्राह्मणाः स्वन्नमर्थान्नाकमतो ददति ब्राह्मणेभ्यः। नाकामतो विविधा लोकचेष्टा तस्मात्कामः प्राक्त्रिवर्गस्य दृष्टः।। अर्थात्: कामनॆयिल्लदे ब्राह्मणरु ऒळ्ळॆय भोजनवन्नु माडुवुदिल्ल. कामनॆयिल्लदे यारू ब्राह्मणरिगॆ दानमाडुवुदिल्ल. कामनॆयिल्लदे विविध लोकव्यवहारगळू नडॆयुवुदिल्ल. आदुदरिंद त्रिवर्गदल्लि कामक्के अग्रस्थानवन्नु कॊट्टिरुवुदु काणुत्तदॆ (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुचारुवेषाभिरलंकृताभि-  
@@ -1038,6 +1233,11 @@ _भीमसेन बोले—_ धर्मराज! जिसके म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मपुत्र! बहुवागि आलोचिसि नानु ई निश्चयक्कॆ बंदिद्देनॆ. नीनु ई विषयदल्लि पुनः विचारमाडबेकाद अवश्यकतॆये इल्ल. नन्न ई मातु उत्तमवादुदु, कोमलवादुदु, श्रेष्ठवादुदु, सत्त्वयुक्तवादुदु, सारयुक्तवादुदु, निष्ठुरतॆयिंद विहीनवादुदु. श्रेष्ठपुरुषरू अंगीकरिसबहुदादुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1068,6 +1268,13 @@ _भीमसेन बोले—_ धर्मराज! जिसके म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्म-अर्थ-कामगळन्नु समानवागिये आचरिसबेकु. ऒंदन्ने सेविसुव मनुष्यनु अधमनु. ऎरडु पुरुषार्थगळल्लि आसक्तनादवनु मध्यमनु[^bmr_12_161_161_11]. मूरु पुरुषार्थगळल्लियू समान आसक्तियिरुववनु उत्तमनु.”
+
+[^bmr_12_161_161_11]: धर्मार्थगळल्लि सामर्थ्यवु अर्थक्कॆ कारणवादुदरिंद अदु मध्यमवु. अर्थक्किंतलू कामवु श्रेष्ठ ऎन्नुवुदु सिद्धवागिये इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मार्थकामाः सममेव सेव्या  
@@ -1097,6 +1304,11 @@ _भीमसेन बोले—_ धर्मराज! जिसके म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+चंदनसारलेपितनागिद्द प्राज्ञ सुहृद विचित्र माल्याभरणभूषित भीमनु वीर सोदररॊडनॆ धर्मार्थकामगळ विषयवन्नु संक्षेपवागियू विस्तारवागियू हेळि विरमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राज्ञः सुहृच्चन्दनसारलिप्तो  
@@ -1120,6 +1332,11 @@ _भीमसेन बोले—_ धर्मराज! जिसके म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर मुहूर्तमात्रदल्लि बहुश्रुत धर्मभृतरल्लि वरिष्ठ धर्मराजनु अवर मातुगळन्नु चॆन्नागि आलोचिसि मुगुळ्नगुत्ता यथार्थवाद ई मातुगळन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1157,6 +1374,11 @@ _भीमसेन बोले—_ धर्मराज! जिसके म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीवॆल्लरू निःसंशयवागियू धर्मशास्त्रगळल्लि निश्चितवागिरुव प्रमाणगळिंद तिळियबहुदाद विषयगळन्ने हेळिद्दीरि. इदर कुरितु निम्म निश्चित अभिप्रायगळन्नु तिळियबेकॆंदिद्दॆ. अदरंतॆ नीवॆल्लरू निम्म निम्म अभिप्रायगळन्नु खचितपडिसिरुविरि. अवॆल्लवन्नू नानु केळिदॆ. नानु इदे विषयद कुरितु कॆलवु मातुगळन्नु आडुत्तेनॆ. नीवॆल्लरू अनन्यचित्तरागि केळिरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निःसंशयं निश्चितधर्मशास्त्राः  
@@ -1188,6 +1410,11 @@ _युधिष्ठिर बोले—_ बन्धुओ! इसमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पाप अथवा पुण्यकर्मगळल्लि तॊडगदे इरुव, धर्म-अर्थ-कामगळल्लि आसक्तनागिरद मनुष्यनु दोषविमुक्तनागुत्तानॆ. लोष्ट-कांचनगळन्नु समनागि काणुववनु सुख-दुःखदायकवाद अर्थसिद्धियिंदलू मुक्तनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो वै न पापे निरतो न पुण्ये  
@@ -1216,6 +1443,11 @@ _युधिष्ठिर बोले—_ बन्धुओ! इसमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पूर्वजन्मगळ स्मरणॆगळन्निट्टुकॊंडिरुव, वृद्धाप्य-विकारगळिंद कूडिरुव, सांसारिक दुःखगळिंद पीडिसल्पट्टु सदा अवुगळिंद ऎच्चरगॊळिसल्पडुत्तिरुववरु मोक्षवन्ने प्रशंसिसुत्तारॆ. आदरॆ मोक्षवॆन्नुवुदु नमगू तिळियदागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1246,6 +1478,13 @@ _युधिष्ठिर बोले—_ बन्धुओ! इसमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्नेहयुक्तनागिरुववनिगॆ मुक्तियिल्ल ऎंदु स्वयंभू भगवंतने हेळिद्दानॆ. स्नेहशून्यराद ज्ञानिगळु मोक्षवन्नु हॊंदुत्तारॆ. आदुदरिंद मोक्षार्थिगळु यारिगू प्रियवन्नागली अप्रियवन्नागली माडबारदु. [^bmr_12_161_161_12]
+
+[^bmr_12_161_161_12]: स्नेहेन युक्तस्य न चास्ति मुक्ति (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्नेहेन युक्तस्य न चास्ति मुक्ति-  
@@ -1275,6 +1514,11 @@ _युधिष्ठिर बोले—_ बन्धुओ! इसमे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई विचारवे मोक्षप्राप्तिगॆ प्रधान उपायवु. प्राणियु तन्न इच्छॆयंतॆये नडॆयलु साध्यविल्ल. ब्रह्मनु नन्नन्नु याव कार्यदल्लि नियोजिसिद्दानॆयो अदे कार्यवन्नु नानु श्रद्धॆयिंद माडुत्तेनॆ. विधियु ऎल्लरन्नू भिन्न-भिन्न कार्यगळल्लि नियोजिसिरुत्तानॆ. आदुदरिंद नीवॆल्लरू विधिये प्रबलनॆंदु तिळियिरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् प्रधानं च न कामकारो  
@@ -1303,6 +1547,11 @@ _युधिष्ठिर बोले—_ बन्धुओ! इसमे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु ऎष्टे मत्तु यावुदे कार्यवन्नु माडिदरू तानु यावुदन्नु ऎष्टु प्रमाणदल्लि पडॆदुकॊळ्ळबेकु ऎंदु विधियु निश्चयिसिरुत्तदॆयो अष्टन्ने पडॆदुकॊळ्ळबहुदु. अदक्किंतले हॆच्चु अथवा कडिमॆ पडॆदुकॊळ्ळलारनु. विधिनियमदंतॆ यावुदु हेगॆ आगबेकॆंदिरुवुदो अदु हागॆये आगुवुदॆन्नुवुदन्नु नीवॆल्लरू तिळियिरि. धर्मार्थकामगळल्लि यावुदन्नू आश्रयिसदे इरुववनू कूड विधिय अनुग्रहविद्दरॆ अर्थवन्नु पडॆदुकॊळ्ळबल्लनु. आदुदरिंद अत्यंत निगूढवाद मोक्षमार्गवन्नु लोकहितक्कागि आश्रयिसबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1353,6 +1602,11 @@ One without Desire never wishes for Virtue. One who is destitute of Desire can n
 "Yudhishthira said, 'Without doubt, all of you have settled conclusions in respect of the scriptures, and all of you are conversant with authorities. These words fraught with certainty that you have spoken have been heard by me. Listen now, with concentrated attention, to what I say unto you. He who is not employed in merit or in sin, he who does not attend to Profit, or Virtue, or Desire, who is above all faults, who regards gold and a brick-bat with equal eyes, becomes liberated from pleasure and pain and the necessity of accomplishing his purposes. All creatures are subject to birth and death. All are liable to waste and change.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ उत्तमवाद मनस्सिगॆ हिडिसुवंतह युक्तियुक्तवाद मातन्नु केळि अदर संपूर्णतत्त्ववन्नु तिळिदुकॊंड भीमादिगळु हर्षोद्गारमाडुत्ता बद्धांजलिगळागि कुरुप्रवीरनन्नु प्रणमिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तदग्र्‌यं वचनं मनोनुगं  
@@ -1393,6 +1647,11 @@ Awakened repeatedly by the diverse benefits and evils of life, all of them appla
 "Vaisampayana continued, 'Having listened to all these foremost words fraught with reason and acceptable to the heart, Bhima and others were filled with delight and joining their hands, bowed unto that prince o f Kuru's race. Indeed, those foremost of men, O king, having heard that speech of the monarch, well adorned with sweet letters and syllables, acceptable to the heart, and divested of dissonant sounds and words, began to applaud Yudhishthira highly. The high-souled son of Dharma, in return, possessed of great energy, praised his convinced auditors; and once more the king addressed the son of the foremost of rivers, possessed of a high soul, for enquiring about duties.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनाडिद आ मनोज्ञवाद, स्वर-व्यंजनगळिंद अलंकृतवागिद्द, मनस्सन्नु मुट्टुवंतह दोषरहित मातन्नु केळि अल्लि नॆरॆदिद्द राजरॆल्लरू प्रशंसिसिदरु.  अनंतर पुनः युधिष्ठिरनु धर्मरहस्यगळन्नु तिळियलु गंगापुत्र महासत्त्वशाली भीष्मनन्नु  प्रश्निसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुचारुवर्णाक्षरचारुभूषितां  
@@ -1428,6 +1687,11 @@ Awakened repeatedly by the diverse benefits and evils of life, all of them appla
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पराक्रमी धर्मपुत्र महामना युधिष्ठिरने भी उन समस्त विश्वासपात्र नरेशों एवं बन्धुजनोंकी प्रशंसा की और पुनः उदारचेता गङ्गानन्दन भीष्मजीके पास आकर उनसे उत्तम धर्मके विषयमें प्रश्न किया॥५१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि आपद्धर्म पर्वदल्लि षड्जगीता ऎन्नुव नूराअरवत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

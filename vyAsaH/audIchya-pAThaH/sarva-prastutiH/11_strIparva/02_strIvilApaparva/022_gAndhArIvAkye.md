@@ -14,6 +14,11 @@ title_full = "022 अपनी-अपनी स्त्रियोंसे �
 
 अपनी-अपनी स्त्रियोंसे घिरे हुए अवन्ती-नरेश और जयद्रथको देखकर तथा दुःशलापर दृष्टिपात करके गान्धारीका श्रीकृष्णके सम्मुख विलाप
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+हतनागि बिद्दिद्द जयद्रथन बळि रोदिसुत्तिद्द दुःशलॆयन्नु कृष्णनिगॆ तोरिसुत्ता गांधारियु विलपिसिदुदु (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "022 अपनी-अपनी स्त्रियोंसे �
 <details><summary>Ganguli</summary>
 
 "Gandhari said, ‘Slain by Bhimasena, behold, the lord of Avanti lies there! Vultures and jackals and crows are feeding upon that hero! Though possessed of many friends, he lies now perfectly friendless!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गांधारियु हेळिदळु: “भीमसेननु कॆळगुरुळिसिद अवंतिय शूरनन्नु, अनेक बंधुगळिद्दरू बंधुगळ्यारू इल्लवेनो ऎंबंतॆ, हद्दु-नरिगळु तिन्नुत्तिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ _गान्धारी बोलीं—_ भीमसेनने जिस
 Behold, O slayer of Madhu, having made a great slaughter of foes, that warrior is now lying on the bed of a hero, covered with blood.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! शत्रुगळॊडनॆ कदनवाडि रक्तदिंद तोय्दुहोगि वीरशय्यॆयल्लि मलगिरुव अवनन्नु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं पश्य कदनं कृत्वा शूराणां मधुसूदन।  
@@ -95,6 +110,11 @@ Behold, O slayer of Madhu, having made a great slaughter of foes, that warrior i
 <details><summary>Ganguli</summary>
 
 Jackals, and kankas, and other carnivorous creatures of diverse kinds, are dragging him now. Behold the reverses brought about by Time.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु तोळगळू, हद्दुगळू, इतर मांसाहारी प्राणिगळू ऎळॆदु तिन्नुत्तिवॆ. कालद वैपरीत्यवन्नादरू नोडु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -128,6 +148,11 @@ Jackals, and kankas, and other carnivorous creatures of diverse kinds, are dragg
 His wives, assembled together, and crying in grief, are sitting around that hero who in life was a terrible slayer of foes but who now lies on the bed of a hero.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीरतनदिंद युद्धमाडि वीरशयनदल्लि मलगिरुव अवंतिदेशद राजनन्नु अवन पत्नियरु रोदिसुत्ता सुत्तुवरॆदिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शयानं वीरशयने शूरमाक्रन्दकारिणम् ।  
@@ -151,6 +176,11 @@ His wives, assembled together, and crying in grief, are sitting around that hero
 <details><summary>Ganguli</summary>
 
 Behold, Pratipa’s son Bahlika, that mighty bowman possessed of great energy, slain with a broad-headed shaft, is now lying on the ground like a sleeping tiger.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! प्रतीपन मग महेष्वास मनस्वि बाह्लिकनु भल्लदिंद हतनागि सिंहदंतॆ मलगिरुवुदन्नु नोडु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -182,6 +212,11 @@ Behold, Pratipa’s son Bahlika, that mighty bowman possessed of great energy, s
 <details><summary>Ganguli</summary>
 
 Though deprived of life, the colour of his face is still exceedingly bright, like that of the moon at full, risen on the fifteenth day of the lighted fortnight!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हतनागिद्दरू इवन मुखद बण्णवु हुण्णिमॆयल्लि उदयिसुत्तिरुव पूर्णचंद्रनंतॆ शोभिसुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -217,6 +252,13 @@ Though deprived of life, the colour of his face is still exceedingly bright, lik
 Burning with grief on account of the death of his son, and desirous of accomplishing his vow, Indra’s son (Arjuna) hath slain there that son of Vriddhakshatra!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रशोकदिंद संतप्तनागिद्द पाकशासनन मगनु प्रतिज्ञॆयन्नु पालिसुत्ता युद्धदल्लि वृद्धक्षत्रन मग जयद्रथनन्नु कॆळगुरुळिसिदनु.
+
+प्रतिज्ञॆयन्नु सत्यवन्नागिसलु महात्म अर्जुननु जयद्रथनन्नु रक्षिसुत्तिद्द हन्नॊंदु अक्षौहिणी सेनॆगळन्नू गॆद्दु अवनन्नु संहरिसिदुदन्नु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रशोकाभितप्तेन प्रतिज्ञां चाभिरक्षता ।  
@@ -249,6 +291,11 @@ Burning with grief on account of the death of his son, and desirous of accomplis
 Behold that Jayadratha, who was protected by the illustrious Drona, slain by Partha bent on accomplishing his vow, after penetrating through eleven Akshauhinis of troops. Inauspicious vultures, O Janardana, are feeding upon Jayadratha, the lord of the Sindhu-Sauviras, full of pride and energy!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! सिंधुसौवीरर राज, दर्पदिंद तुंबिद्द, मनस्वि जयद्रथनन्नु हद्दु-नरिगळु तिन्नुत्तिवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिन्धुसौवीरभर्तारं दर्पपूर्णं मनस्विनम् ।  
@@ -274,6 +321,11 @@ Behold that Jayadratha, who was protected by the illustrious Drona, slain by Par
 Though sought to be protected by his devoted wives, see, O Acyuta, carnivorous creatures are dragging his body away to a jungle in the vicinity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अच्युत! अवनल्लिये अनुरक्तराद भार्यॆयरु अवनन्नु रक्षिसुत्तिद्दरू अवु हत्तिरदल्लिये अवन देहवन्नु बहळ आळदिंदले कित्तु तिन्नुत्तिवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संरक्ष्यमाणं भार्याभिरनुरक्ताभिरच्युत ।  
@@ -297,6 +349,11 @@ Though sought to be protected by his devoted wives, see, O Acyuta, carnivorous c
 <details><summary>Ganguli</summary>
 
 The Kamboja and Yavana wives of that mighty-armed lord of the Sindhus and the Sauviras are waiting upon him for protecting him (from the wild beasts).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महाभुजनन्नु रक्षिसुत्ता सिंधु-सौवीर-गांधार-कांबोज-यवन स्त्रीयरु सुत्तुवरॆदु कुळितिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -332,6 +389,13 @@ The Kamboja and Yavana wives of that mighty-armed lord of the Sindhus and the Sa
 At that time, O Janardana, when Jayadratha, assisted by the Kekayas, endeavoured to ravish Draupadi, he deserved to be slain by the Pandavas! From regard, however, for Duhshala, they set him free on that occasion. Why, O Krishna, did they not show some regard for that Duhshala once more?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! केकयरॊंदिगॆ द्रौपदियन्नु ऎत्तिकॊंडु ओडिहोदागले जयद्रथनन्नु पांडवरु वधिसबेकित्तु!
+
+आग दुःशलॆयन्नु गौरविसुत्ता जयद्रथनन्नु बिट्टुबिट्टिद्दरु. आदरॆ कृष्ण! ईग एकॆ अवरु पुनः अवळन्नु गौरविसलिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा कृष्णामुपादाय प्राद्रवत् केकयैः सह।  
@@ -359,6 +423,11 @@ At that time, O Janardana, when Jayadratha, assisted by the Kekayas, endeavoured
 That daughter of mine, of tender years, is now crying in grief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न मगळु बालकियु तुंबा दुःखितळागि विलपिसुत्तिद्दाळॆ. पांडवरन्नु निंदिसुत्ता तन्न ऎदॆयन्नु बडिदुकॊळ्ळुत्तिद्दाळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैषा मम सुता बाला विलपन्ती च दुःखिता।  
@@ -384,6 +453,11 @@ That daughter of mine, of tender years, is now crying in grief.
 She is striking her body with her own hands and censuring the Pandavas. What, O Krishna, can be a greater grief to me than that my daughter of tender years should be a widow and all my daughters-in-law should become lordless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! नन्न मगळु बालकियु विधवॆयागि होदळु. नन्न सॊसॆयंदिरु गंडंदिरन्नु कळॆदुकॊंडरु. ननगॆ इदक्किंतलू हॆच्चिन दुःखवु बेरॆ यावुदिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नु दुःखतरं कृष्ण परं मम भविष्यति।  
@@ -407,6 +481,11 @@ She is striking her body with her own hands and censuring the Pandavas. What, O 
 <details><summary>Ganguli</summary>
 
 Alas, alas, behold, my daughter Duhshala, having cast off her grief and fears, is running hither and thither in search of the head of her husband. He who had checked all the Pandavas desirous of rescuing their son, after causing the slaughter of a vast force, at last himself succumbed to death.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्यो धिक्कारवे! नोडु! दुःशलॆयु तन्न पतिय शिरवन्नु काणदे शोक-भयगळन्नु तॊरॆदिरुवळो ऎन्नुवंतॆ अल्लिंदिल्लिगॆ ओडाडुत्तिद्दाळॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -435,6 +514,11 @@ Alas, alas, behold, my daughter Duhshala, having cast off her grief and fears, i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मग अभिमन्युवन्नु अनुसरिसिबंद ऎल्ल पांडवरन्नू तडॆदु, विशाल सेनॆयन्नु संहरिसि जयद्रथनु स्वयं मृत्युवशनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वारयामास यः सर्वान् पाण्डवान् पुत्रगृद्धिनः।  
@@ -460,6 +544,11 @@ Alas, alas, behold, my daughter Duhshala, having cast off her grief and fears, i
 Alas, those wives of his, with faces as beautiful as the moon, are crying, sitting around that irresistible hero who resembled an infuriated elephant!’"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मदिसिद मातंगदंतिरुव, चंद्रनंथह मुखविद्द आ परमदुर्जय वीरनन्नु स्त्रीयरु सुत्तुवरॆदु रोदिसुत्तिद्दारॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं मत्तमिव मातङ्गं वीरं परमदुर्जयम्।  
@@ -469,6 +558,11 @@ Alas, those wives of his, with faces as beautiful as the moon, are crying, sitti
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मतवाले हाथीके समान उस परम दुर्जय वीरको सब ओरसे घेरकर ये चन्द्रमुखी रमणियाँ रो रही हैं॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि स्त्रीपर्वदल्लि गांधारीवाक्य ऎन्नुव इप्पत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -18,6 +18,11 @@ title_full = "016 जरासंधको जीतनेके विषयम
 
 जरासंधको जीतनेके विषयमें युधिष्ठिरके उत्साहहीन होनेपर अर्जुनका उत्साहपूर्ण उद्‌गार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+साम्राट पदवियु तन्न वैयक्तिक बयकॆयादरू भीमार्जुनरन्नु अपायक्कीडुमाडलु युधिष्ठिरनु अंजिकॊळ्ळुवुदु (1-5). पार्थनु आश्वासनॆ नीडुवुदु (6-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "016 जरासंधको जीतनेके विषयम
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said,--'Desirous of the imperial dignity but acting from selfish motives and relying upon courage alone, how, O Krishna, can I despatch ye (unto Jarasandha)?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “सम्राटपदवियन्नु पडॆयुवुदु नन्न वैयक्तिक बयकॆ. स्वार्थपरायणनाद नानु हेगॆ निम्मॆल्लरन्नू बलवंतमाडि इंथह साहसक्कॆ कळुहिसलि?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _युधिष्ठिर बोले—_ श्रीकृष्ण! म�
 Both Bhima and Arjuna, I regard as my eyes, and thee, O Janardana as my mind. How shall I live, deprived of my eyes and mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! भीमार्जुनरिब्बरू नन्न कण्णुगळिद्दंतॆ ऎंदु नन्न अनिसिकॆ. मनस्सु मत्तु कण्णुगळन्नु कळॆदुकॊंडरॆ नन्न जीवनदल्लि उळियुवुदादरू एनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमार्जुनावुभौ नेत्रे मनो मन्ये जनार्दनम्।  
@@ -91,6 +106,11 @@ Both Bhima and Arjuna, I regard as my eyes, and thee, O Janardana as my mind. Ho
 <details><summary>Ganguli</summary>
 
 Yama himself cannot vanquish in battle the mighty host of Jarasandha that is endued, besides, with terrible valour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जरासंधन दुष्पार भीमविक्रम बलवन्नु ऎदुरिसिदाग केवल श्रमवु पराजयगॊळिसुत्तदॆ. इदरल्लि अर्थवादरू एनिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -122,6 +142,11 @@ Yama himself cannot vanquish in battle the mighty host of Jarasandha that is end
 <details><summary>Ganguli</summary>
 
 What valour can ye exhibit against it. This affair that promises to terminate otherwise may lead to great mischief. It is my opinion, therefore, that the proposed task should not be undertaken. Listen, O Krishna, to what I for one think.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदक्किंत बेरॆ परिणामवादरू अत्यंत अनर्थवागुवुदु. इदर कुरितु नानु एनु योचिसुत्तिद्देनॆ ऎन्नुवुदन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -160,6 +185,11 @@ What valour can ye exhibit against it. This affair that promises to terminate ot
 <details><summary>Ganguli</summary>
 
 O Janardana, desisting from this act seemeth to me to be beneficial. My heart to-day is afflicted. The Rajasuya appeareth to me difficult of accomplishment.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! ई योजनॆयन्नु इल्लिये बिट्टुबिडुवुदु ऒळ्ळॆयदु ऎंदु ननगन्निसुत्तिदॆ. ईग नन्न मनस्सु इदर विरुद्धवागिदॆ. राजसूयवु साध्यवादुदल्ल.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -205,6 +235,11 @@ O Janardana, desisting from this act seemeth to me to be beneficial. My heart to
 "Vaisampayana said,--"Arjuna who had obtained that excellent of bows and that couple of inexhaustible quivers, and that car with that banner, as also that assembly room, now addressed Yudhishthira and said,--'I have obtained, O king, a bow and weapons and arrows and energy and allies and dominions and fame and strength.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “श्रेष्ठ धनुस्सु, ऎरडु अक्षय बत्तळिकॆगळु, रथ, ध्वज, मत्तु सभॆयन्नु पडॆद महायोध पार्थनु युधिष्ठिरनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थः प्राप्य धनुः श्रेष्ठमक्षय्ये च महेषुधी।  
@@ -235,6 +270,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“राजन्! बयसिदरू दॊरकलु कष्टवाद धनस्सु, अस्त्र, बाणगळु, वीर्य, बॆंबलिगरु, भूमि, यशस्सु, बलगळन्नु नानु पडॆदिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -273,6 +313,11 @@ _अर्जुनने कहा—_ राजन्! धनुष, शस्
 Those are always difficult of acquisition, however much they may be desired. Learned men of repute always praise in good society nobleness of descent. But nothing is equal to might. Indeed, O monarch, there is nothing I like more than prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तिळिदवरु उत्तम कुलदल्लि जनिसिदवरन्नु मत्तु सत्कर्मदल्लि तॊडगिदवरन्नु प्रशंसिसुत्तारॆ. आदरॆ बलद सदृशवादुद्दु इल्ल मत्तु साहसवु ननगॆ इष्टवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुले जन्म प्रशंसन्ति वैद्याः साधु सुनिष्ठिताः।  
@@ -301,6 +346,11 @@ Those are always difficult of acquisition, however much they may be desired. Lea
 <details><summary>Ganguli</summary>
 
 Born in a race noted for its valour, one that is without valour is scarcely worthy of regard. One, however, possessed of valour, that is born in a race not noted for it, is much superior to the former.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वीर कुलदल्लि हुट्टिदवनु निर्वीर्यनागि एनन्नु साधिसुत्तानॆ? राजन्! ऎल्लॆडॆयू सोलिसुवुदन्ने प्रवृत्तियन्नागिसिकॊंडवनु क्षत्रियनॆनॆसिकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -354,6 +404,11 @@ He, O king, is a Kshatriya in every thing who increaseth his fame and possession
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वगुणहीननू कूड वीर्यवंतनागिद्दरॆ शत्रुगळन्नु सोलिसुत्तानॆ. आदरॆ सर्वगुणयुक्तनागिद्दरू निर्वीर्यनागिद्दरॆ एनु तानॆ माडियानु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वैरपि गुणैर्युक्तो निर्वीर्यः किं करिष्यति।  
@@ -373,6 +428,11 @@ He, O king, is a Kshatriya in every thing who increaseth his fame and possession
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बळसबहुदाद सर्वगुणगळू पराक्रमियल्लिवॆ. सिद्धि, कार्य, दैवगळु ऒट्टिगे जयक्कॆ कारणवागुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -401,6 +461,11 @@ He, O king, is a Kshatriya in every thing who increaseth his fame and possession
 <details><summary>Ganguli</summary>
 
 And he that is possessed of valour, though destitute of all (other) merits, will vanquish his foes. One, however, that is destitute of valour, though possessed of every (other) merit, can scarcely accomplish anything. Every merit exists by the side of valour in an incipient state. Concentration of attention, exertion and destiny exist as the three causes of victory. One, however, that is possessed of valour doth not yet deserve success if he acts carelessly. It is for this that an enemy endued with strength sometimes suffers death at the hands of his foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॊम्मॆ ई बलगळिंद कूडिदवनू प्रमादक्कॊळगागि शत्रुविन द्वारदल्लिये तन्न बलवन्नु कडिमॆमाडिकॊळ्ळबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -432,6 +497,11 @@ And he that is possessed of valour, though destitute of all (other) merits, will
 As meanness overtakes the weak, so folly sometimes overtakes the strong. A king, therefore, that is desirous of victory, should avoid both these causes of destruction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलविल्लदवनु हेगॆ दीननो हागॆ बलान्वितनु ऎल्लरिगू बेकादवनु. जयवन्नु बयसुव राजनु इवॆरडू नाशकारक कारणगळन्नु तॊरॆयबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैन्यं यथा बलवति तथा मोहो बलान्विते।  
@@ -455,6 +525,11 @@ As meanness overtakes the weak, so folly sometimes overtakes the strong. A king,
 <details><summary>Ganguli</summary>
 
 If, for the purpose of our sacrifice, we endeavour to slay Jarasandha and rescue the kings kept by him for a cruel purpose, there is no higher act which we could employ ourselves in.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यज्ञक्कोस्कर नावु जरासंधन विनाश मत्तु राजर विमोचनॆयन्नु साधिसिदरॆ इदक्किंतलू हॆच्चिनदु एनागबहुदु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -493,6 +568,11 @@ If, for the purpose of our sacrifice, we endeavour to slay Jarasandha and rescue
 If, however, we do not undertake the task, the world will always think us incompetent. We have certainly the competence, O king! Why should you, therefore, regard us as incompetent?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ नावु हिंजरिदरॆ नम्मल्लि गुणविल्लवॆंदागुवुदु निश्चय. राजन्! निःसंशय गुणक्किंतलू निर्गुणवन्नु नीनु हेगॆ गौरविसुत्तीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनारम्भे हि नियतो भवेदगुणनिश्चयः।  
@@ -523,6 +603,11 @@ If, however, we do not undertake the task, the world will always think us incomp
 Those that have become Munis desirous of achieving tranquillity of souls, obtain yellow robes with ease. So if we vanquish the foe, the imperial dignity will easily be ours. We shall, therefore fight the foe."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्नन्नु साम्राटनन्नागिसलु नावु शत्रुगळॊंदिगॆ होराडुत्तेवॆ. नंतर शांतियन्नु बयसुव मुनिगळिगॆ सुलभवागि काषायवु दॊरॆयुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काषायं सुलभं पश्चान्मुनीनां शममिच्छताम्।  
@@ -532,6 +617,11 @@ Those that have become Munis desirous of achieving tranquillity of souls, obtain
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ऐसा करनेपर तो शान्तिकी इच्छा रखनेवाले संन्यासियोंका गेरुआ वस्त्र ही हमें सुलभ होगा, परंतु हमलोग साम्राज्यको प्राप्त करनेमें समर्थ हैं; अतः हमलोग शत्रुओंसे अवश्य युद्ध करेंगे॥१७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि सभापर्वदल्लि मंत्रपर्वदल्लि जरासंधवधमंत्रण ऎन्नुव हदिनैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

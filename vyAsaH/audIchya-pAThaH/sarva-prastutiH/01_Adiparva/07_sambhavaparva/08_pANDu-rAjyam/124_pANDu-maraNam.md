@@ -18,6 +18,11 @@ title_full = "124 राजा पाण्डुकी मृत्यु औ�
 
 राजा पाण्डुकी मृत्यु और माद्रीका उनके साथ चितारोहण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+माद्रियन्नु कूडलु हॊरट पांडुविन मरण (1-12). कुंतियु माद्रियन्नु निंदिसुवुदु (13-22). कुंतियु ताने पांडुवन्नु हिंबालिसि होगुवुदागि हेळलु माद्रियु ताने होगुवळॆंदु हठहिडिदु पांडुविन चितवन्नेरिदुदु (23-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "124 राजा पाण्डुकी मृत्यु औ�
 <details><summary>Ganguli</summary>
 
 (Sambhava Parva continued)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “तन्न ऐवरु सुंदर पुत्ररु आ पर्वतद महावनदल्लि बाहुबलदिंद रक्षितरागि बॆळॆयुत्तिरुवुदन्नु नोडिद पांडुवु अत्यंत हर्षितनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, "Beholding his five handsome sons growing up before him in that great forest on the charming mountain slope, Pandu felt the last might of his arms revive once more. One day in the season of spring which maddens every creature the king accompanied by his wife (Madri), began to rove in the woods where every tree had put forth new blossoms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ ऎल्ल जीविगळू सम्मोहनगॊंडिरुव, वनवॆल्ल पुष्पभरित काल मधुमासदल्लि राजनु तन्न पत्नियरॊंदिगॆ वनदल्लि संचरिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -116,6 +131,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 He beheld all around Palasas and Tilakas and Mangoes and Champakas and Parihadrakas and Karnikaras, Asokas and Kesaras and Atimuktas and Kuruvakas with swarms of maddened bees sweetly humming about. And there were flowers of blossoming Parijatas with the Kokilas pouring forth their melodies from under every twig echoing with the sweet hums of the black bees.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पलाश, तिलक, चूत, चंपक, पारिभद्रक मत्तु इतर बहु वृक्षगळिंद फलपुष्पसमृद्धवाद, विविध जलस्थानगळिंदॊडगूडिद, शोभनीय पद्मिनिगळिंदॊडगूडिद आ वनवन्नु कंड पांडुविन हृदयदल्लि कामवु बॆळॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पलाशैस्तिलकैश्चूतैश्चम्पकैः पारिभद्रकैः ।  
@@ -137,6 +157,11 @@ He beheld all around Palasas and Tilakas and Mangoes and Champakas and Parihadra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अमरनंतॆ प्रहृष्टमनस्कनागि अल्लि विहरिसुत्तिरुव अवनन्नु ऒंदे ऒंदु तुंडु बट्टॆयन्नु उट्ट सुंदरि माद्रियु हिंबालिसिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -162,6 +187,11 @@ He beheld all around Palasas and Tilakas and Mangoes and Champakas and Parihadra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न आ सुंदर देहवन्नु चिक्क वस्त्रदिंद मुच्चिकॊंडिद्द अवळन्नु नोडि अवनल्लि दट्ट अग्नियंतॆ कामवु भुगिलॆद्दितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +229,11 @@ He beheld all around Palasas and Tilakas and Mangoes and Champakas and Parihadra
 And he beheld also various other kinds of trees bent down with the weight of their flowers and fruits.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्नहागिन योचनॆयल्लिये इद्द आ राजीवलोचनॆयन्नु नोडिद राजनु तन्न कामवन्नु नियंत्रिसलु असमर्थनागलु काम बलवु अवनन्नु आवरिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रहस्येकां तु तां दृष्ट्वा राजा राजीवलोचनाम्।  
@@ -224,6 +259,11 @@ And he beheld also various other kinds of trees bent down with the weight of the
 And there were also many fine pools of water overgrown with hundreds of fragrant lotuses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ निर्जन वनदल्लि राजनु तन्न पत्नियन्नु बलवंतवागि हिडिदु, आ देवियु तन्न शक्तियन्नु बळसि बिडिसिकॊंडु नुणुचि होगलु प्रयत्निसिदरू, सेरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत एनां बलाद् राजा निजग्राह रहो गताम्।  
@@ -245,6 +285,11 @@ And there were also many fine pools of water overgrown with hundreds of fragrant
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ कामपरीतात्मनु तन्न मेलिद्द शापवन्नु मरॆतु बलवंतवागि माद्रियन्नु सेरलु होदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -278,6 +323,11 @@ And there were also many fine pools of water overgrown with hundreds of fragrant
 Beholding all these, Pandu felt the soft influence of desire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शापदिंदुंटाद भयवन्नु कित्तु बिसुटु, मन्मथन वशनागि तन्न जीवनवन्ने अंत्यगॊळिसिकॊळ्ळुव कौरव्यनु तन्न प्रेमिकॆयल्लि बलवंतवागि होदनु. आ कामात्मन बुद्धियु साक्षात् कालदिंद मोहितवागित्तु. इंद्रियगळिंद कडॆयल्पट्ट अवन चेतनवु अल्लिये नष्टवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य कामात्मनो बुद्धिः साक्षात् कालेन मोहिता।  
@@ -308,6 +358,11 @@ Beholding all these, Pandu felt the soft influence of desire.
 Roving like a celestial with a light heart amidst such scenery, Pandu was alone with his wife Madri in semi-transparent attire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परम धर्मात्म कुरुनंदन पांडुवु तन्न भार्यॆयन्नु कूडि कालधर्मक्कॊळगादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तया सह संगम्य भार्यया कुरुनन्दनः।  
@@ -332,6 +387,11 @@ Roving like a celestial with a light heart amidst such scenery, Pandu was alone 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तीरिकॊंड राजन देहवन्नु आलिंगिसि माद्रियु पुनः पुनः दुःखपूर्ण कूगन्नु कूगिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -358,6 +418,11 @@ Roving like a celestial with a light heart amidst such scenery, Pandu was alone 
 And beholding the youthful Madri thus attired, the king's desire flamed up like a forest-fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तक्षणवे कुंतियु तन्न पुत्र पांडवरु मत्तु माद्रिय ऎरडु मक्कळन्नॊडगूडि राजनु तीरिकॊंडिद्द स्थळक्कॆ धाविसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सह पुत्रैस्ततः कुन्ती माद्रीपुत्रौ च पाण्डवौ।  
@@ -377,6 +442,11 @@ And beholding the youthful Madri thus attired, the king's desire flamed up like 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग आर्त माद्रियु कुंतिगॆ कूगि हेळिदळु: “मक्कळन्नु अल्लिये निल्लिसि नीनॊब्बळे इल्लिगॆ बा!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -401,6 +471,11 @@ And beholding the youthful Madri thus attired, the king's desire flamed up like 
 <details><summary>Ganguli</summary>
 
 And ill-able to suppress his desire thus kindled at the sight of his wife of eyes like lotus-petals, he was completely overpowered.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई मातुगळन्नु केळिद अवळु मक्कळन्नु अल्लिये बिट्टु “हतळादॆ!””ऎंदु तीव्रवागि कूगुत्ता हत्तिरक्कॆ ओडि बंदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -434,6 +509,11 @@ And ill-able to suppress his desire thus kindled at the sight of his wife of eye
 The king then seized her against her will, but Madri trembling in fear resisted him to the best of her might.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धरणीतलदल्लि मलगिद्द पांडु मत्तु माद्रियन्नु नोडिद कुंतियु शोकपरीतांगियागि दुःखितळागि विलपिसिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा पाण्डुं च माद्रीं च शयानौ धरणीतले।  
@@ -457,6 +537,11 @@ The king then seized her against her will, but Madri trembling in fear resisted 
 <details><summary>Ganguli</summary>
 
 Consumed by desire, he forgot everything about his misfortune.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नानु नित्यवू ई वीरनन्नु रक्षिसुत्तिद्दॆ मत्तु अवनू कूड सततवू तन्नन्नु ताने नियंत्रणदल्लिट्टुकॊळ्ळुत्तिद्द. हागिरुवाग, वनवासिय शापवन्नु तिळिदू कूड नीनु हेगॆ अवनन्नु अतिक्रमिसिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -489,6 +574,11 @@ Consumed by desire, he forgot everything about his misfortune.
 And, O thou of Kuru's race unrestrained by the fear of (the Rishi's) curse and impelled by fate, the monarch, overpowered by passion, forcibly sought the embraces of Madri, as if he wished to put an end to his own life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माद्रि! जनाधिपनन्नु रक्षिसुवुदु निन्न कर्तव्यवू आगिरलिल्लवे? हागिरुवाग नीनु हेगॆ ई निर्जनवनदल्लि नराधिपनन्नु लोभगॊळिसिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ननु नाम त्वया माद्रि रक्षितव्यो नराधिपः।  
@@ -513,6 +603,11 @@ And, O thou of Kuru's race unrestrained by the fear of (the Rishi's) curse and i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+माद्रि! जनाधिपनन्नु रक्षिसुवुदु निन्न कर्तव्यवू आगिरलिल्लवे? हागिरुवाग नीनु हेगॆ ई निर्जनवनदल्लि नराधिपनन्नु लोभगॊळिसिदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -542,6 +637,11 @@ And, O thou of Kuru's race unrestrained by the fear of (the Rishi's) curse and i
 <details><summary>Ganguli</summary>
 
 His reason, thus beguiled by the great Destroyer himself by intoxicating his senses, was itself lost with his life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बाह्लीकि! नीने धन्यॆ मत्तु ननगिंतलू भाग्यवंतॆ. महीपतिय प्रहृष्ट मुखवन्नु नोडियादरू संतसगॊंडॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -579,6 +679,11 @@ His reason, thus beguiled by the great Destroyer himself by intoxicating his sen
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+माद्रियु हेळिदळु: “अवने नन्नन्नु प्रचोदिसिदनु. नानु अवनन्नु तडॆयलु पुनः पुनः प्रयत्निसिदॆ. आदरॆ नानु अवनिंद दूरवागिरलु साद्यवागलिल्ल. अवनु तनगिरुव गंडांतरवन्नु सत्यमाडिसले तॊडगिद्दनंतिद्दनु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -684,6 +789,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कुंतियु हेळिदळु: “नानु ज्येष्ठ धर्मपत्नि मत्तु ननगे हॆच्चिन दर्मफलवु दॊरॆयबेकु. अवश्यवागि आगबेकादुदु आगलि. माद्रि! नन्नन्नु नीनु तडॆयबेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हा राजन् कस्य नौ हित्वा गच्छसि त्रिदशालयम्॥  
@@ -753,6 +863,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न प्रेतवश पतियन्नु इल्लिये हिंबालिसुत्तेनॆ. अवनन्नु बिट्टु मेलेळु. ई मक्कळन्नु नोडिको.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं ज्येष्ठा धर्मपत्नी ज्येष्ठं धर्मफलं मम।  
@@ -795,6 +910,11 @@ _कुन्तीने कहा—_ माद्री! मैं इनक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+माद्रियु हेळिदळु: “इल्ल. अवनु होगुवुदरॊळगागि नाने नन्न पतियन्नु हिंबालिसुत्तेनॆ. याकॆंदरॆ नन्न आसॆगळु इन्नू तृप्तवागिल्ल. हिरियवळाद नीनु ननगॆ अनुमति नीडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमेवानुयास्यामि भर्तारमपलायिनम् ।  
@@ -822,6 +942,11 @@ _माद्री बोली—_ रणभूमिसे कभी पी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्नॊडनॆ मलगिरुवाग ई भरतसत्तमन कामक्षीणवायितु. हागिरुवाग यमसदनदल्लि अवन कामवन्नु नानु हेगॆ तानॆ पूरैसदे इरलि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मां चाभिगम्य क्षीणोऽयं कामाद् भरतसत्तमः।  
@@ -848,6 +973,11 @@ _माद्री बोली—_ रणभूमिसे कभी पी�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नानु जीवंतविद्दरू नन्न मत्तु निन्न मक्कळन्नु ऒंदे समनागि नोडिकॊळ्ळलारॆ. अदरिंदलू ननगॆ पापवु बारदे इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चाप्यहं वर्तयन्ती निर्विशेषं सुनेषु ते।  
@@ -873,6 +1003,11 @@ _माद्री बोली—_ रणभूमिसे कभी पी�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद कुंति! नन्न पुत्ररन्नु निन्न मक्कळंतॆये नोडिको. नन्नन्नु बयसुत्तले राजनु प्रेतवशनादनु. आर्यॆ! नन्नन्नु इष्टॊंदु चॆन्नागि आवरिसिरुव राजन शरीरद जॊतॆ नन्न ई शरीरवन्नु सुट्टुहाकि ननगॊंदु ऒळ्ळॆय कार्यवन्नु माडिकॊडु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1210,6 +1345,11 @@ _वैशम्पायनजीने कहा—_ राजन्! तत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मक्कळन्नु सरियागि नोडिको. नन्न हितवन्ने चिंतिसु. निन्नन्नु निंदिसुव कारणवेनू ननगॆ तोरुत्तिल्ल.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दारकेष्वप्रमत्ता च भवेथाश्च हिता मम।  
@@ -1244,6 +1384,17 @@ _वैशम्पायनजीने कहा—_ राजन्! तत�
 <details><summary>Ganguli</summary>
 
 I have no other direction to give!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ हेळि नरर्षभन आ धर्मपत्नि, मद्रराजन मगळु यशस्विनियु कूडले अवन चिताग्नियन्नु एरिदळु.”
+
+
+
+
+
+[^]: सहितः ऎंब पाठांतरविदॆ (नीलकंठ).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1310,6 +1461,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भाइयोंसहित निष्पाप युधिष्ठिरने नूतन वस्त्र धारण करके पुरोहितकी आज्ञाके अनुसार जलांजलि देनेका कार्य पूरा किया। शतशृंगनिवासी तपस्वी मुनियों और चारणोंने आदरणीय राजा पाण्डुके परलोक-सम्बन्धी सब कार्य विधिपूर्वक सम्पन्न किये।
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि पांडूपरम ऎन्नुव नूराहदिनारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

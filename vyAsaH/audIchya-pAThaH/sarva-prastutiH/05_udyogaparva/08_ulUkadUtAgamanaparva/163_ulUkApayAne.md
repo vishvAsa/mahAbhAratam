@@ -14,6 +14,11 @@ title_full = "163 पाँचों पाण्डवों, विराट, 
 
 पाँचों पाण्डवों, विराट, द्रुपद, शिखण्डी और धृष्टद्युम्नका संदेश लेकर उलूकका लौटना और उलूककी बात सुनकर दुर्योधनका सेनाको युद्धके लिये तैयार होनेका आदेश देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननु उलूकन मूलक दुर्योधननिगॆ प्रतिज्ञॆगळ रूपदल्लि संदेशवन्नु कळुहिसिदुदु (1-23). उलूकनु हिंदिरुगि दुर्योधननिगॆ पांडवर संदेशवन्नु हेळिदुदु (24-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "163 पाँचों पाण्डवों, विराट, 
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Having heard those words of Duryodhana, Gudakesha of great fame looked at the gambler's son with eyes exceedingly red. And eyeing Kesava also and tossing his massive arms, he addressed the gambler's son, saying, 'He, who, relying on his own strength, summoneth his foes and fighteth with them fearlessly, is spoken of as a man. He, however, who, relying on the strength of others, summoneth his foes, is an infamous Kshatriya. In consequence of his incapacity, such a one is regarded as the lowest of men. Relying on the strength of others, thou (O Duryodhana), being a coward thyself, desirest yet, O fool, to rebuke thy foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “दुर्योधनन आ वाक्यवन्नु केळि भरतर्षभनु तन्न कॆंपाद कण्णुगळिंद कैतव्यनन्नु नोडिदनु.
+
+महायश गुडाकेशनु केशवनन्नु नोडि, तन्न विपुल भुजवन्नु हिडिदु कैतव्यनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +74,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“तन्नदे वीर्यवन्नु समाश्रयिसि शत्रुगळन्नु आह्वानिसुववनन्नु मत्तु भीतनागदे तन्न शक्तियन्नु संपूर्णगॊळिसुववनन्ने पुरुषनॆंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -93,6 +110,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! दु�
 Having installed (Bhishma) the oldest of all the Kshatriyas, whose heart is ever bent in doing what is good, who hath all his passions under control, and who is endued with great wisdom, in the command of thy troops and made him liable to certain death, thou indulgest in brag!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इतरर वीर्यवन्नु समाश्रयिसि शत्रुगळन्नु आह्वानिसुव, क्षत्रबंधुगळिगिंत अशक्तनादवने लोकदल्लि पुरुषाधम.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परवीर्यं समाश्रित्य यः समाह्वयते परान्।  
@@ -118,6 +140,11 @@ Having installed (Bhishma) the oldest of all the Kshatriyas, whose heart is ever
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इतरर वीर्यद आधारद मेलॆ नीनु स्वतः वीरनॆंदु तिळिदुकॊंडिद्दीयॆ. स्वयं कापुरुषनाद मूढनु पररन्नु गॆल्ललु बयसुत्तानॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वं परेषां वीर्येण मन्यसे वीर्यमात्मनः।  
@@ -141,6 +168,11 @@ Having installed (Bhishma) the oldest of all the Kshatriyas, whose heart is ever
 <details><summary>Ganguli</summary>
 
 O thou of wicked understanding, thy object (in doing this) is fully known to us, O wretch of thy race!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु ऎल्ल राजरल्लि वृद्धनाद, हितबुद्धि, जितेंद्रिय, महाबुद्धियन्नु मरणक्कॆ दीक्षॆकॊट्टु जंब कॊच्चिकॊळ्ळुत्तिद्दीयॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -173,6 +205,11 @@ O thou of wicked understanding, thy object (in doing this) is fully known to us,
 Thou hast done it, believing that sons of Pandu will not, from kindness, slay the son of Ganga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्बुद्धे! कुलपांसन! निन्न भाववु नमगॆ तिळिदिदॆ! निनगनिसुत्तदॆ पांडवरु गांगेयनन्नु संहरिसलु हिंजरियुत्तारॆंदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भावस्ते विदितोऽस्माभिर्दुर्बुद्धे कुलपांसन ।  
@@ -196,6 +233,11 @@ Thou hast done it, believing that sons of Pandu will not, from kindness, slay th
 <details><summary>Ganguli</summary>
 
 Know, however, O Dhritarashtra's son, that I will slay that Bhishma first in the sight of all the bowmen, relying upon whose strength thou indulgest in such boasts!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ धार्तराष्ट्र! यार वीर्यवन्नु समाश्रयिसि कॊच्चिकॊळ्ळुत्तिद्दीयो आ भीष्मनन्ने मॊदलु ऎल्ल धन्विगळू कण्णुमुच्चि तॆरॆयुवुदरॊळगॆ कॊल्लुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -230,6 +272,11 @@ Know, however, O Dhritarashtra's son, that I will slay that Bhishma first in the
 O gambler's son, repairing (hence) unto the Bharatas and approaching Duryodhana the son of Dhritarashtra, say unto him that Arjuna hath said,--So be it!
 
 After this night will have passed away, the fierce encounter of arms will take place.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कैतव्य! भरतरल्लिगॆ होगि धार्तराष्ट्र सुयोधननिगॆ हेळु! सव्यसाची अर्जुननु हेळिद - रात्रि कळॆयलु विध्वंसवु नडॆयलिदॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -268,6 +315,13 @@ After this night will have passed away, the fierce encounter of arms will take p
 <details><summary>Ganguli</summary>
 
 Indeed, Bhishma of unfailing might and firmly adhering to truth, hath told thee in the midst of the Kurus these words, viz.,--I will slay the army of the Srinjayas and the Salweyas. Let that be my task.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदीनसत्वनागि अवनु संतोषदिंद सत्यसंधनागि कुरुगळ मध्यदल्लि नानु पांडवर मत्तु शाल्वेयर सेनॆयन्नु संहरिसुत्तेनॆंदु हेळिदॆयल्ल, अदर भारवु नन्न मेलिदॆ.
+
+द्रोणनन्नु बिट्टु लोकवन्ने संहरिसुत्तेनॆ. पांडवरिगॆ भयवॆन्नुवुदे तिळिदिल्ल. निनगॆ राज्यवु दॊरॆतंतॆये! एकॆंदरॆ नीनु पांडवरु नाशवागिबिट्टिद्दारॆ ऎंदु तिळिदुकॊंडिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -319,6 +373,11 @@ Indeed, Bhishma of unfailing might and firmly adhering to truth, hath told thee 
 Excepting Drona I can slay the whole world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दर्पदिंद तुंबिहोगिरुव नीनु निन्नल्लिये नडॆयुत्तिरुव अनर्थवन्नु काणुत्तिल्ल. आदुदरिंद निम्मॆल्लर समक्षमदल्लि मॊदलु कुरुवृद्धनन्ने कॊल्लुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स दर्पपूर्णो न समीक्षसे त्व-  
@@ -351,6 +410,11 @@ Excepting Drona I can slay the whole world.
 <details><summary>Ganguli</summary>
 
 Thou needest not, therefore, entertain any fear oil the Pandavas! At this, thou, O Duryodhana, regardest the kingdom as thy own and thinkest that the Pandavas have sunk into distress. Thou hast been filled with pride at this. Thou seest not, however, danger that is in thy own self. I shall, therefore, in battle, first slay before thy very eyes, Bhishma the eldest of the Kurus! At sunrise (tomorrow) at the head of the troops, with standards and cars protect ye that leader of thy forces firm in his promises. I shall, with my arrows, throw him down who is your refuge from his car before the eyes of you all!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्योदयदल्लि सेनॆयॊंदिगॆ, ध्वज, रथगळिंद सत्यसंधनन्नु रक्षिसु. निनगॆ द्वीपदंतिरुव भीष्मनन्नु रथदिंद नाने बीळिसि तोरिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -391,6 +455,11 @@ Thou needest not, therefore, entertain any fear oil the Pandavas! At this, thou,
 When the morrow cometh, Suyodhana will know what it is to indulge in brag, beholding the grandsire covered with my arrows!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नाळॆ नन्न शरजालदिंद पितामहनु गायगॊंडिदुदन्नु नोडिदाग सुयोधननु जंबकॊच्चिकॊळ्ळुवुदु एनॆन्नुवुदन्नु तिळियुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वोभूते कत्थनावाक्यं विज्ञास्यति सुयोधनः।  
@@ -426,6 +495,11 @@ Thou shalt, O Suyodhana, very soon see the fulfilment of that which Bhimasena in
 Thou shalt soon see the terrible effects of vanity and pride, of wrath and arrogance, of bragging and heartlessness, cutting words and acts, of aversion from righteousness, and sinfulness and speaking ill of others, of transgressing the counsels of the aged, of oblique sight, and of all kinds of vices!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुयोधन! क्रुद्धनाद भीमसेननु निन्न भ्राता आ दीर्घदर्शियल्लद, अधर्मज्ञ, नित्यवैरी, पापबुद्धि, क्रूरकर्मि, दुःशासननिगॆ सभामध्यॆ हेळिद प्रतिज्ञॆयन्नु सत्यगॊळिसुवुदन्नु बेगने नीनु नोडुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदुक्तश्च सभामध्ये पुरुषो ह्रस्वदर्शनः।  
@@ -459,6 +533,11 @@ Thou shalt soon see the terrible effects of vanity and pride, of wrath and arrog
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुयोधन! निन्न अभिमानद, दर्पद, क्रोधद, पौरुषद, निष्ठूरद, अवलेपनद, आत्म संभावनॆय, क्रूरतॆय, अस्नेहभावद, धर्वविद्वेषणॆय, अधर्मद, अतिवादद, वृद्धरन्नु अतिक्रमिसिदुदर, वक्रदृष्टिय, मत्तु ऎल्ल अपनयगळ तीव्र फलवन्नु बेगने पडॆयुत्तीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -508,6 +587,11 @@ Thou shalt soon see the terrible effects of vanity and pride, of wrath and arrog
 O scum of humanity, how canst thou, O fool, hope for either life or kingdom, if I, having Vasudeva for my second, give way to anger?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ नराधिप! वासुदेवन सहायविरुव, क्रुद्धनाद नन्निंद जीवद अथव राज्यद आसॆयन्नु याव कारणदिंद इट्टुकॊंडिद्दीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवद्वितीये हि मयि क्रुद्धे नराधम।  
@@ -539,6 +623,11 @@ O scum of humanity, how canst thou, O fool, hope for either life or kingdom, if 
 After Bhishma and Drona will have been quieted and after the Suta's son will have been overthrown, thou shalt be hopeless of life, kingdom and sons!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्म-द्रोणरन्नु शांतगॊळिसिदाग, सूतपुत्रनन्नु कॆळगुरुळिसिदाग नीनु जीवनदल्लि, राज्यदल्लि मत्तु पुत्ररल्लि निराशनागुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शान्ते भीष्मे तथा द्रोणे सूतपुत्रे च पातिते।  
@@ -562,6 +651,11 @@ After Bhishma and Drona will have been quieted and after the Suta's son will hav
 <details><summary>Ganguli</summary>
 
 Hearing of the slaughter of thy brothers and sons, and struck mortally by Bhimasena, thou wilt, O Suyodhana, recollect all thy misdeeds!--Tell him, O gambler's son, that I do not vow a second time.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुयोधन! भीमसेननिंद हतरागि निधनराद निन्न सहोदररन्नु मत्तु पुत्ररन्नु नोडि नीनु दुष्कृतगळन्नु नॆनपिसिकॊळ्ळुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -595,6 +689,15 @@ Hearing of the slaughter of thy brothers and sons, and struck mortally by Bhimas
 <details><summary>Ganguli</summary>
 
 I tell thee truly that all this will be true!--Departing hence, O Uluka, say, O sire, these words of mine, unto Suyodhana!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+केशवनु ऎरडु बारि प्रतिज्ञॆगळन्नु माडुवुदिल्ल. नानु सत्यवन्नु हेळुत्तिद्देनॆ. प्रतिज्ञॆयॆल्लवू सत्यवागुत्तवॆ.”
+
+राजन्! ई रीति हेळल्पट्ट कैतवनु आ मातुगळन्नु नॆनपिनल्लिट्टुकॊंडु अनुज्ञॆयन्नु पडॆदु बंदहागॆये पुनः हिंदिरुगिदनु.
+
+पांडवरिंद हिंदिरुगि कैतव्यनु कुरुसंसदिगॆ होगि हेळिदुदॆल्लवन्नू धृतराष्ट्रजनिगॆ हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1344,6 +1447,11 @@ And he also faithfully communicated unto Dhritarashtra's son the words of Vasude
 And having listened to the words of the gambler's son, Duryodhana, that bull of Bharata's race, ordered Dussasana and Karna and Sakuni, O Bharata, and their own troops and the troops of the allies, and all the (assembled) kings, to be arrayed in divisions and be ready for battle before sunrise (next morrow).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशवार्जुनर वाक्यवन्नु केळि भरतर्षभनु दुःशासन, कर्ण मत्तु शकुनियरॊंदिगॆ मातनाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कैतव्यस्य तु तद् वाक्यं निशम्य भरतर्षभः।  
@@ -1367,6 +1475,11 @@ And having listened to the words of the gambler's son, Duryodhana, that bull of 
 <details><summary>Ganguli</summary>
 
 Messengers then, instructed by Karna and hastily mounting on cars and camels and mares and good steeds endued with great fleetness, quickly rode through the encampment. And at Karna's command they promulgated the order--Array (yourselves) before sunrise tomorrow!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन सेनॆ मत्तु मित्रसेनॆगळु बॆळगागुवुदरॊळगॆ सिद्धरागि निल्लबेकॆंदु आज्ञापिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1397,6 +1510,11 @@ Messengers then, instructed by Karna and hastily mounting on cars and camels and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग कर्णन आज्ञॆयंतॆ दूतरु रथदल्लि, ऒंटॆगळ मेलॆ, मत्तु महावेगद कुदुरॆगळ मेलॆ कुळितु बेगनॆ संपूर्ण सेनॆयन्नु सुत्तुवरॆदु राजरिगॆ “बॆळगागुवुदरॊळगॆ सेनॆगळन्नु कूडिसि!” ऎंदु कर्णन आज्ञॆगळन्नित्तरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कर्णसमादिष्टा दूताः संत्वरिता रथैः।  
@@ -1408,6 +1526,13 @@ Messengers then, instructed by Karna and hastily mounting on cars and camels and
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तत्पश्चात् कर्णके भेजे हुए दूत बड़ी उतावलीके साथ रथों, ऊँट-ऊँटनियों तथा अत्यन्त वेगशाली अच्छे-अच्छे घोड़ोंपर सवार हो तीव्र गतिसे सम्पूर्ण सेनाओंमें गये और कर्णके आदेशके अनुसार सबको राजाकी यह आज्ञा सुनाने लगे कि कल सूर्योदयसे पहले ही युद्धके लिये तैयार हो जाना चाहिये॥५६-५७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि उलूकदूतागमन पर्वदल्लि उलूकापयानदल्लि नूराअरवत्तनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि उलूकदूतागमन पर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-4/18, उपपर्वगळु-58/100, अध्यायगळु-823/1995, श्लोकगळु-26788/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

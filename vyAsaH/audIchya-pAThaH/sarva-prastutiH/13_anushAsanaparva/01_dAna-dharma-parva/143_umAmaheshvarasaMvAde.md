@@ -14,6 +14,11 @@ title_full = "143 ब्राह्मणादि वर्णोंकी प
 
 ब्राह्मणादि वर्णोंकी प्राप्तिमें मनुष्यके शुभाशुभ कर्मोंकी प्रधानताका प्रतिपादन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शूद्रनु मुंदिन जन्मगळल्लि ब्राह्मणत्ववन्नु मत्तु ब्राह्मणनु मुंदिन जन्मगळल्लि शूद्रत्ववन्नु हेगॆ पडॆदुकॊळ्ळुत्तानॆ ऎन्नुवुदर कुरितु उमा-महेश्वरर संवाद (1-58).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "143 ब्राह्मणादि वर्णोंकी प
 <details><summary>Ganguli</summary>
 
 "Uma said, 'O holy one, O thou that didst tear off the eyes of Bhaga and the teeth of Pushan, O destroyer of the sacrifice of Daksha, O three-eyed deity, I have a great doubt. In days of yore, the Self-born One created the four orders.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उमॆयु हेळिदळु: “भगवन्! भगन कण्णुगळन्नु कित्तवने! पूषन हल्लुगळन्नु बीळिसिदवने! धक्षयज्ञध्वंसक! मूरु कण्णुगळुळ्ळवने! नन्नल्लि ई महासंशयवु मूडिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,13 @@ _पार्वतीजीने पूछा—_ भगदेवताकी 
 Through the evil consequence of what acts cloth a Vaisya become a Sudra?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ भगवान् स्वयंभुवु चातुर्वर्णगळन्नु सृष्टिसिदनु. याव कर्मविपाकदिंद[^bmr_13_131_131_1] वैश्यनु शूद्रत्ववन्नु पडॆयुत्तानॆ?
+
+[^bmr_13_131_131_1]: पापकर्मदिंद .
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चातुर्वर्ण्यं भगवता पूर्वं सृष्टं स्वयम्भुवा।  
@@ -87,6 +104,13 @@ Through the evil consequence of what acts cloth a Vaisya become a Sudra?
 <details><summary>Ganguli</summary>
 
 Through what acts doth a Kshatriya become a Vaisya and a regenerate person (Brahmana) becomes a Kshatriya? By what means may such degradation of castes be prevented?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा याव कर्मविपाकदिंद क्षत्रियनु वैश्य अथवा ब्राह्मणनु क्षत्रियनागुत्तानॆ? देव! प्रतिलोमधर्मवन्नु[^bmr_13_131_131_2] तडॆयलु हेगॆ शक्यवागुत्तदॆ?
+
+[^bmr_13_131_131_2]: उच्चवर्णदवनु नीचवर्णदल्लि हुट्टुव क्रम.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -116,6 +140,11 @@ Through what acts does a Brahmana take birth in his next life, in the Sudra orde
 "The illustrious one said, 'The status of a Brahmana, O goddess, is exceedingly difficult to attain. O auspicious lady, one becomes a Brahmana through original creation or birth. After the same manner the Kshatriya, the Vaisya, and the Sudra, all become so through original creation. Even this is my opinion. He, however, that is born a Brahmana falls away from his status through his own evil acts. Hence, the Brahmana, after having attained to the status of the first order, should always protect it (by his acts). If one, who is a Kshatriya or Vaisya, lives in the practice of those duties that are assigned to the Brahmana, after the manner of a Brahmana he becomes (in his next life) a Brahmana. That Brahmana who casts off the duties of his order for following those assigned for the Kshatriya, is regarded as one that has fallen away from the status of a Brahmana and that has become a Kshatriya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा याव कर्मविपाकदिंद ब्राह्मणनु शूद्रयोनियल्लि हुट्टुत्तानॆ? अथवा विभो! याव पापकर्मदिंद क्षत्रियनु शूद्रनागि हुट्टुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केन वा कर्मणा विप्रः शूद्रयोनौ प्रजायते।  
@@ -135,6 +164,11 @@ Through what acts does a Brahmana take birth in his next life, in the Sudra orde
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देव! भूतपते! अनघ! हागॆये क्षत्रिय, वैश्य मत्तु शूद्र ई मूरु वर्णदवरु हेगॆ स्वभावतः ब्राह्मण्यवन्नु पडॆयबहुदु ऎंब ई नन्न संशयक्कू समाधानवन्नु हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +194,11 @@ Through what acts does a Brahmana take birth in his next life, in the Sudra orde
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महेश्वरनु हेळिदनु: “देवि! ब्राह्मण्यवु सुदुर्लभवादुदु. शुभे! ब्राह्मण, क्षत्रिय, वैश्य मत्तु शूद्र ई नाल्कू स्वभावसिद्धवादवुगळॆंदु नन्न अभिप्राय.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -187,6 +226,11 @@ _श्रीमहेश्वरने कहा—_ देवि! ब्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दुष्कृतकर्मगळिंदले ब्राह्मणनु तन्न स्थानदिंद भ्रष्टनागुत्तानॆ. आदुदरिंद ज्येष्ठवर्णवन्नु पडॆदवनु स्वधर्मदिंद च्युतनागदंतॆ तन्नन्नु रक्षिसिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणा दुष्कृतेनेह स्थानाद् भ्रश्यति वै द्विजः।  
@@ -207,6 +251,11 @@ _श्रीमहेश्वरने कहा—_ देवि! ब्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियनागली वैश्यनागली ब्राह्मणधर्मवन्नु परिपालिसुत्ता ब्राह्मणर जीविकॆयन्नु नडॆसुत्तिद्दरॆ अवनु मरुजन्मदल्लि ब्राह्मणनागिये हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थितो ब्राह्मणधर्मेण ब्राह्मण्यमुपजीवति ।  
@@ -226,6 +275,11 @@ _श्रीमहेश्वरने कहा—_ देवि! ब्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विप्रत्ववन्नु तॊरॆदु क्षात्रधर्मवन्नु पालिसुववनु ब्राह्मण्यदिंद भ्रष्टनागि क्षत्रयोनियल्लि हुट्टुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +308,11 @@ _श्रीमहेश्वरने कहा—_ देवि! ब्र�
 That Brahmana of little understanding, who, impelled by cupidity and folly, follows the practices assigned to Vaisyas forgetful of his status as a Brahmana that is exceedingly difficult to attain, comes to be regarded as one that has become a Vaisya. Similarly, one that is a Vaisya by birth may, by following the practices of a Sudra, become a Sudra.
 
 Indeed, a Brahmana, falling away from the duties of his own order, may descend to the status of even a Sudra, Such a Brahmana, falling away from the order of his birth and turned out of it, without attaining to the region of Brahmana (which is his goal if he duly observes his own duties), sinks into Hell and in his next birth becomes born as a Sudra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्लभवाद ब्राह्मण्यवन्नु पडॆदु लोभ-मोहगळन्नु आश्रयिसि सदा वैश्यकर्मवन्नु माडुव अल्पमति ब्राह्मणनु वैश्यनागिये हुट्टुत्तानॆ. वैश्यनागि हुट्टिदवनु शूद्रधर्मवन्नु पालिसिदरॆ मुंदॆ अवनु शूद्रनागि हुट्टुत्तानॆ. हीगॆ स्वधर्मदिंद भ्रष्टनाद ब्राह्मणनु अनुक्रमवागि शूद्रत्ववन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -286,6 +345,11 @@ Indeed, a Brahmana, falling away from the duties of his own order, may descend t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शूद्रधर्मवन्नु पालिसुव ब्राह्मणनु वर्णभ्रष्टनागि, बहिष्कृतनागि, ब्रह्मलोकदिंद वंचितनागि नरकवन्नु पडॆयुत्तानॆ. नरकवासद नंतर शूद्रयोनियल्लि हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रासौ निरयं प्राप्तो वर्णभ्रष्टो बहिष्कृतः।  
@@ -313,6 +377,11 @@ Indeed, a Brahmana, falling away from the duties of his own order, may descend t
 A highly blessed Kshatriya or a Vaisya, that abandons those practices of his that are consistent with the duties laid down for his order, and follows the practices laid down for the Sudra, falls away from his own order and becomes a person of mixed caste. It is in this way that a Brahmana. or a Kshatriya, or a Vaisya, sinks into the status of a Sudra. That man who has attained to clearness of vision through practice of the duties of his own order, who is endued with knowledge and science, who is pure (in body and mind), who is conversant with every duty and devoted to the practice of all his duties, is sure to enjoy the rewards of righteousness. I shall now recite to thee, O goddess, a saying uttered by Brahma (the Self-born) on this subject. Those that are righteous and desirous of acquiring merit always pursue with firmness the culture of the soul. The food that comes from cruel and fierce persons is censurable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाभागे! धर्मचारिणी! क्षत्रियनागिरलि अथवा वैश्यनागिरलि तम्म तम्म कर्मगळन्नु तॊरॆदु शूद्रकर्मगळन्नु सेविसिदरॆ स्वस्थानगळिंद भ्रष्टरागि वर्णसांकर्यवन्नु हॊंदुत्तारॆ. हागॆ ब्राह्मण, क्षत्रिय मत्तु वैश्यरु शूद्रत्ववन्नु पडॆदुकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियो वा महाभागे वैश्यो वा धर्मचारिणि।  
@@ -334,6 +403,11 @@ A highly blessed Kshatriya or a Vaisya, that abandons those practices of his tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वधर्मदिंद शुद्धनागिरुव, ज्ञानविज्ञानगळिंद संपन्ननागिरुव, शुचियाद, धर्मज्ञ धर्मनिरतनु धर्मद फलवन्नु अनुभविसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -358,6 +432,11 @@ A highly blessed Kshatriya or a Vaisya, that abandons those practices of his tha
 <details><summary>Ganguli</summary>
 
 So also is the food that has been cooked for serving a large number of persons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवि! ब्रह्मनु ई विषयदल्लि ऒंदु मातन्नु हेळिद्दानॆ: “धर्मकाम सत्पुरुषरु नैष्ठिक मत्तु आध्यात्म ऎरडन्नू आश्रयिसिरुत्तारॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -387,6 +466,13 @@ The same is said of the food that is cooked in view of the first Sraddha of a de
 So also is the food that is stained in consequence of the usual faults and the food that is supplied by a Sudra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवि! उग्रस्वभावदवन अन्नवन्नु ऊटमाडुवुदु निंद्यवादुदु. समुदायद अन्न, श्राद्धद अन्न, सूतकद अन्न, घोषिसि नीडिद अन्न मत्तु शूद्रान्नवन्नु ऎंदू तिन्नबारदु. [^bmr_13_131_131_3]
+
+[^bmr_13_131_131_3]: दुष्टान्नं (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उग्रान्नं गर्हितं देवि गणान्नं श्राद्धसूतकम्।  
@@ -410,6 +496,11 @@ So also is the food that is stained in consequence of the usual faults and the f
 <details><summary>Ganguli</summary>
 
 These should never be taken by a Brahmana at any time. The food of a Sudra, O goddess, is always disapproved of by the high-souled deities. Even this, I think, is the authority enunciated by the Grandsire with his own mouth. If a Brahmana, who has set up the sacred fire and who performs sacrifices, were to die with any portion of a Sudra's food remaining undigested in his stomach, he is sure to take birth in his next life as a Sudra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवि! देवदेवरू महात्मरू शूद्रान्नवन्नु निंदिसुत्तारॆ. पितामहन बायियिंदले बंद इदु प्रमाणवॆंदु नानु भाविसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -443,6 +534,11 @@ These should never be taken by a Brahmana at any time. The food of a Sudra, O go
 In consequence of those remains of a Sudra's food in his stomach, he falls away from the status of a Brahmana. Such a Brahmana becomes invested with the status of a Sudra. There is no doubt in this. This Brahmana in his next life becomes invested with the status of that order upon whose food he subsists through life or with the undigested portion of whose food in his stomach he breathes his last. That man who, having attained to the auspicious status of a Brahmana which is so difficult to acquire, disregards it and eats interdicted food, falls away from his high status.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हॊट्टॆयल्लि शूद्रान्नविरुवाग सायुव ब्राह्मणनु अग्निहोत्रिये आगिरलि अथवा याज्ञिकने आगिरलि शूद्रगतियन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूद्रान्नेनावशेषेण जठरे यो म्रियेद् द्विजः।  
@@ -468,6 +564,11 @@ In consequence of those remains of a Sudra's food in his stomach, he falls away 
 That Brahmana who drinks alcohol, who becomes guilty of Brahmanicide or mean in his behaviour, or a thief, or who breaks his vows, or becomes impure, or unmindful of his Vedic studies, or sinful, or characterised by cupidity, or guilty of cunning or cheating, or who does not observe vows, or who weds a Sudra woman, or who derives his subsistence by pandering to the lusts of other people or who sells the Soma plant, or who serves a person of an order below his, falls away from his status of Brahmanahood.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मरणकालदल्लि शूद्रान्नशेषवु इरुव कारण अंथह ब्राह्मणनु ब्रह्मस्थानदिंद वंचितनागि शूद्रत्ववन्नु हॊंदुत्तानॆ ऎन्नुवुदरल्लि विचारमाडबेकागिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन शूद्रान्नशेषेण ब्रह्मस्थानादपाकृतः ।  
@@ -488,6 +589,11 @@ That Brahmana who drinks alcohol, who becomes guilty of Brahmanicide or mean in 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यार अन्नशेषवु हॊट्टॆयल्लिरुवाग ब्राह्मणनु सायुत्तानो मत्तु यार अन्नदिंद जीविकॆयन्नु नडॆसुत्तानो अवन वर्णदल्लिये आ ब्राह्मणनु पुनः हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्यान्नेनावशेषेण जठरे यो म्रियेद् द्विजः।  
@@ -507,6 +613,11 @@ That Brahmana who drinks alcohol, who becomes guilty of Brahmanicide or mean in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्लभवाद शुभ ब्राह्मणत्ववन्नु पडॆदु अदरिंद अपमानगॊंडु अभोज्य अन्नगळन्नु तिन्नुववनु द्विजत्वदिंद भ्रष्टनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -529,6 +640,11 @@ That Brahmana who drinks alcohol, who becomes guilty of Brahmanicide or mean in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुरापानमाडुव, ब्रह्महत्यॆमाडिद, नीच, कळ्ळ, व्रतवन्नु मुरिद, अशुचि, स्वाध्यायवर्जित, पापि, लुब्ध, कपटि, शठ, अडुगॆमाडिद पात्रॆयल्लिये ऊटमाडुव, सोमवन्नु मारुव, नीचर सेवॆगैयुव विप्रनु ब्रह्मयोनियिंद भ्रष्टनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -565,6 +681,11 @@ That Brahmana who drinks alcohol, who becomes guilty of Brahmanicide or mean in 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुपत्नियॊडनॆ कूडिद, गुरुद्वेषी, गुरुवन्नु तात्सारवागि काणुव ब्राह्मणनु वेदपरायणनागिद्दरू ब्रह्मयोनियिंद भ्रष्टनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरुतल्पी गुरुद्रोही गुरुकुत्सारतिश्च यः।  
@@ -588,6 +709,11 @@ That Brahmana who drinks alcohol, who becomes guilty of Brahmanicide or mean in 
 <details><summary>Ganguli</summary>
 
 That Brahmana who violates the bed of his preceptor, or who cherishes malice towards him, or who takes pleasure in speaking ill of him, falls away from the status of Brahmanahood even if he be conversant with Brahman. By these good acts, again, O goddess, when performed, a Sudra becomes a Brahmana, and a Vaisya becomes a Kshatriya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवि! मुंदॆ हेळुव शुभकर्म सदाचारगळिंद शूद्रनु अनुक्रमवागि ब्राह्मणत्ववन्नु पडॆयुत्तानॆ मत्तु वैश्यनु क्षत्रियनागि हुट्टुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -620,6 +746,15 @@ That Brahmana who violates the bed of his preceptor, or who cherishes malice tow
 The Sudra should perform all the duties laid down for him, properly and according to the ordinance. He should always wait, with obedience and humility, upon person of the three other orders and serve them with care. Always adhering to the path of righteousness, the Sudra should cheerfully do all this. He should honour the deities and persons of the regenerate orders. He should observe the vow of hospitality to all persons. With senses kept under subjection and becoming abstemious in food, he should never approach his wife except in her season. He should ever search after persons that are holy and pure.
 
 As regards food, he should eat that which remains after the needs of all persons have been satisfied. If, indeed, the Sudra desires to be a Vaisya (in his next life), he should also abstain from meat of animals not slain in sacrifices. If a Vaisya wishes to be a Brahmana (in his next life), he should observe even these duties. He should be truthful in speech, and free from pride or arrogance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शूद्रकर्मगळॆल्लवन्नू यथान्यायवागि यथाविधियागि माडबेकु. ज्येष्ठवर्णदवर शुश्रूषॆ परिचर्यॆगळन्नु प्रयत्नपूर्वकवागि माडबेकु. शूद्रनु मनस्सिट्टु कॆलसमाडबेकु मत्तु सततवू सत्पथदल्लिये नॆलॆसिरबेकु.
+
+देव-द्विजरन्नु सत्करिसबेकु. सर्वातिथ्यगळन्नू माडुव व्रतवन्नु कैगॊंडिरबेकु. ऋतुकालदल्लि मात्र पत्नियॊडनॆ समागमिसबेकु. नियमपूर्वकवागि नियत आहारवन्नु सेविसबेकु.
+
+शुचियागिद्दु सत्पुरुषरन्नु हुडुकुत्तिरबेकु. अतिथिगळु मत्तु कुटुंबदवरु ऊटमाडिद नंतर उळिदुदन्नु ऊटमाडबेकु. वृथा मांसवन्नु तिन्नबारदु. इंतह नियमगळिंदिरुव शूद्रनु वैश्वत्ववन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -676,6 +811,17 @@ He should rise superior to all pairs of opposites (such as heat and cold, joy an
 Such a Vaisya of pure conduct takes birth in his next life in a high Kshatriya family. If a Vaisya, after having taken birth as a Kshatriya, goes through the usual purificatory rites, becomes invested with the sacred thread, and betakes himself to the observance of vows, he becomes, in his next life, an honoured Brahmana. Indeed, after his birth as a Kshatriya, he should make presents, adore the deities in great sacrifices with plentiful Dakshinas, study the Vedas, and desirous of attaining to Heaven should worship the three fires. He should interfere for dispelling the sorrows of the distressed, and should always righteously cherish and protect those subjects that own his sway. He should be truthful, and do all acts that have truth in them, and seek happiness in conduct like this. He should award punishments that are righteous, without laying aside the rod of chastisement for good. He should induce men to do righteous deeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैश्यनागि हुट्टिदवनु सत्यनिष्ठनागि, अहंकारशून्यनागि, निर्द्वंद्वनू, शमकोविदनू, नित्ययज्ञगळन्नु माडुववनू, स्वाध्याय निरतनू मत्तु परम शुचियू आगिरबेकु.
+
+इंद्रियनिग्रहियागिद्दु, ब्राह्मणरन्नु सत्करिसुत्ता सर्ववर्णदवर उन्नतियन्नू अशिसुवनागिरबेकु. गृहस्थव्रतवन्नाश्रयिसि दिनवू ऎरडु सल भोजन माडबेकु.
+
+यज्ञशेषवन्नु ऊटमाडबेकु. नियमित आहारवन्नु सेविसबेकु. निष्कामनू निरहंकारियू आगिरबेकु. यथाविधियागि आहुतिगळन्नु नीडुत्ता अग्निहोत्रदल्लि तॊडगिरबेकु.
+
+सर्वातिथ्यगळन्नू नीडि, शेषान्नवन्नु भुंजिसबेकु. गार्हपत्यादि अग्नित्रयवन्नु मंत्रपूर्वकवागि पूजिसबेकु. वैश्यनादवनु ई रीति इद्दरॆ आ वैश्यनु शुचियाद महा क्षत्रियकुलदल्लि जनिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋतवागनहंवादी निर्द्वन्द्वः शमकोविदः ॥ ३० ॥  
@@ -726,6 +872,15 @@ Such a Vaisya of pure conduct takes birth in his next life in a high Kshatriya f
 Guided by considerations of policy (in the matter of swaying his people), he should take a sixth of the produce of the fields.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियनागि हुट्टिद आ वैश्यनु जन्मप्रभृति संस्कारगळिंद संस्कृतनागि उपनयनद नंतर ब्रह्मचर्यव्रत तत्परनागि द्विजनॆंदु सत्कृतनागुत्तानॆ.
+
+आप्तदक्षिणॆगळिंद संस्कृतगॊंड यज्ञगळन्नु यजिसुत्तानॆ मत्तु दानगळन्नु नीडुत्तानॆ. स्वर्गवन्नु बयसि सदा त्रेताग्निगळन्नु आश्रयिसिरुत्तानॆ.
+
+आर्तरिगॆ अभयहस्तवन्नु नीडुत्तानॆ. नित्यवू प्रजॆगळन्नु धर्मदिंद पालिसुत्तानॆ. नित्यवू सत्यनिष्ठनागिद्दु सत्यव्यवहारगळन्ने माडुत्तानॆ. दर्शनमात्रदिंदले प्रजॆगळिगॆ सुखदायकनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वैश्यः क्षत्रियो जातो जन्मप्रभृति संस्कृतः।  
@@ -749,6 +904,11 @@ Guided by considerations of policy (in the matter of swaying his people), he sho
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मानुसारवागि दंडनॆयन्नु नीडबेकु. दंडवन्नु त्यजिसबारदु. धर्मकार्यगळन्नु आज्ञापिसबेकु. प्रजॆगळ आदायदल्लि आरनॆय ऒंदु भागवन्नु तॆगॆदुकॊंडु कार्यकलापगळल्लि धर्मदिंद नियंत्रितनागिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -775,6 +935,11 @@ Guided by considerations of policy (in the matter of swaying his people), he sho
 He should never indulge in sexual pleasure, but live cheerfully and in independence, well-conversant with the science of Wealth or Profit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्थकोविद क्षत्रियनु स्वच्चंदवागि मैथुनसुखदल्लि आसक्तनागिरबारदु. आ धर्मात्मनु नित्यवू ऋतुकालदल्लि मात्र पत्नियन्नु सेरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ग्राम्यधर्मं न सेवेत स्वच्छन्देनार्थकोविदः।  
@@ -794,6 +959,13 @@ He should never indulge in sexual pleasure, but live cheerfully and in independe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नियतनागि ऎरडे हॊत्तु ऊटमाडुत्ता मध्यॆ एनन्नू तिन्नदे सर्वोपवासियागिरबेकु. परम शुचियागि स्वाध्यायनिरतनागिरबेकु. नित्यवू अग्निगृहदल्लि दर्भॆय मेलॆ मलगबेकु. [^bmr_13_131_131_4]
+
+[^bmr_13_131_131_4]: सदोपवासी (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -822,6 +994,11 @@ Of righteous soul, he should seek his wedded spouse only in her season. He shoul
 He should pursue the aggregate of Three (viz., Righteousness, Wealth, and Pleasure), and be always cheerful. Unto Sudras desirous of food, he should always answer that it is ready.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूरु वर्णदवरिगू सदा सुमनस्कनागि सर्वातिथ्यगळन्नू माडबेकु. अन्नवन्नु बयसुव श्रूद्ररिगॆ नित्यवू भोजनवु सिद्धवागिदॆ ऎंदु हेळि नीडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वातिथ्यं त्रिवर्गस्य कुर्वाणः सुमनाः सदा।  
@@ -841,6 +1018,13 @@ He should pursue the aggregate of Three (viz., Righteousness, Wealth, and Pleasu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पितृगळु, देवतॆगळु मत्तु अतिथिगळ प्रीत्यर्थवागि साधनॆयन्नु माडुव क्षत्रियनु स्वार्थक्कागियागली अथवा कामक्कागियागली धर्मवन्नु उपलक्षिसबारदु. [^bmr_13_131_131_5]
+
+[^bmr_13_131_131_5]: अर्थद्वा (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -867,6 +1051,11 @@ He should pursue the aggregate of Three (viz., Righteousness, Wealth, and Pleasu
 He should never desire any thing from motives of gain or pleasure. He should worship the Pitris and gods and guests. In his own house he should live the life of a mendicant.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न मनॆयल्लि यथान्यायवागि भोजन माडबेकु. मूरुहॊत्तू यथाविधियागि अग्निहोत्रवन्नु माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्ववेश्मनि यथान्यायमुपास्ते भैक्ष्यमेव च।  
@@ -890,6 +1079,11 @@ He should never desire any thing from motives of gain or pleasure. He should wor
 <details><summary>Ganguli</summary>
 
 He should duly adore the deities in his Agnihotra, morning, noon, and evening every day, by pouring libations agreeably to the ordinance. With his face turned towards the foe, he should cast off his life-breath in battle fought for the benefit of kine and Brahmanas. Or he may enter the triple fires sanctified with Mantras and cast off his body. By pursuing this line of conduct he takes birth in his next life as a Brahmana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गो-ब्राह्मणर हितार्थवागि रणदल्लि सेनामुखनागि हतनाद अथवा मंत्रपूत त्रेताग्नियन्नु प्रवेशिसिद क्षत्रियनु ब्राह्मणनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -923,6 +1117,11 @@ He should duly adore the deities in his Agnihotra, morning, noon, and evening ev
 Endued with knowledge and science, purified from all dross, and fully conversant with the Vedas, a pious Kshatriya, by his own acts, becomes a Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ज्ञानविज्ञानसंपन्न, संस्कारगळिंद सुसंस्कृत, वेदपारंगत, धर्मात्मा क्षत्रियनु तन्नदे कर्मगळिंद विप्रनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानविज्ञानसम्पन्नः संस्कृतो वेदपारगः ।  
@@ -942,6 +1141,11 @@ Endued with knowledge and science, purified from all dross, and fully conversant
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवि! ई कर्मफलगळिंद न्यूनजातिकुलदल्लि हुट्टिद शूद्रनू कूड अनुक्रमवागि सुसंस्कृतनागि आगमसंपन्न द्विजनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -966,6 +1170,11 @@ Endued with knowledge and science, purified from all dross, and fully conversant
 <details><summary>Ganguli</summary>
 
 It is with the aid of these acts, O goddess, that a person who has sprung from a degraded order, viz., a Sudra, may become a Brahmana refined of all stains and possessed of Vedic lore, One that is a Brahmana, when he becomes wicked in conduct and observes no distinction in respect of food, falls away from the status of Brahmanahood and becomes a Sudra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनू कूड दुराचारियागि, सर्व संकर भोजनगळन्नु माडि ब्राह्मण्यद पुण्यवन्नु त्यजिसि शूद्रनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -993,6 +1202,11 @@ It is with the aid of these acts, O goddess, that a person who has sprung from a
 Even a Sudra, O goddess, that has purified his soul by pure deeds and that has subjugated all his senses, deserves to be waited upon and served with reverence as a Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवि! कर्मगळिंद शुचियागिरुव शुद्धात्मा जितेंद्रिय शूद्रनन्नू कूड द्विजनंतॆये सेविसबेकु ऎंदु स्वयं ब्रह्मने हेळिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मभिः शुचिभिर्देवि शुद्धात्मा विजितेन्द्रियः।  
@@ -1012,6 +1226,11 @@ Even a Sudra, O goddess, that has purified his soul by pure deeds and that has s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒळ्ळॆय स्वभावद मत्तु सात्विक कर्मगळन्नु माडुत्तिरुव शूद्रनु स्वर्कर्मभ्रष्टराद ब्राह्मण-क्षत्रिय-वैश्यरिगिंतलू श्रेष्ठ ऎंदु नन्न अभिप्राय.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1044,6 +1263,11 @@ Even a Sudra, O goddess, that has purified his soul by pure deeds and that has s
 This has been said by the Self-born Brahmana himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणयोनियल्लि हुट्टुवुदागली, जातकर्मादि संस्कारगळागली, वेदाध्ययनवागली, सन्नतियागली द्विजत्वक्कॆ कारणगळल्ल. सच्चारित्र्यवे द्विजत्वक्कॆ कारण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न योनिर्नापि संस्कारो न श्रुतं न च संततिः।  
@@ -1069,6 +1293,13 @@ This has been said by the Self-born Brahmana himself.
 When a pious nature and pious deeds are noticeable in even a Sudra, he should, according to my opinion, be held superior to a person of the three regenerate classes. Neither birth, nor the purificatory rites, nor learning, nor offspring, can be regarded as grounds for conferring upon one the regenerate status. Verily, conduct is the only ground. All Brahmanas in this world are Brahmanas in consequence of conduct. A Sudra, if he is established on good conduct, is regarded as possessed of the status of a Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लिरुव सर्व ब्राह्मणरू चारित्र्यदिंदले ब्राह्मणरागिद्दारॆ ऎंदु विधायकवागिदॆ. सुश्रोणि! सच्चारित्र्यदल्लिरुव ऎल्लरू ब्राह्मणत्ववन्नु हॊंदुत्तारॆ. [^bmr_13_131_131_6]
+
+[^bmr_13_131_131_6]: शूद्रोपि (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वोऽयं ब्राह्मणो लोके वृत्तेन तु विधीयते।  
@@ -1088,6 +1319,11 @@ When a pious nature and pious deeds are noticeable in even a Sudra, he should, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कल्याणि! ब्रह्मस्वभाववु ऎल्लरल्लियू समानवागिये इदॆ ऎंदु नन्न अभिप्रायवु. निर्गुण निर्मल ब्रह्मवु यारल्लि प्रकाशितगॊळ्ळुत्तदॆयो अवने द्विजनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1114,6 +1350,11 @@ When a pious nature and pious deeds are noticeable in even a Sudra, he should, a
 The status of Brahma, O auspicious lady, is equal wherever it exists. Even this is my opinion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवि! चातुर्वणगळ स्थान-विभागगळन्नु तोरिसुव इवुगळे आया वर्णदल्लि हुट्टुव फलगळागिवॆ. प्रजॆगळन्नु सृष्टिसुव कालदल्लि वरद ब्रह्मने इदन्नु हेळिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते योनिफला देवि स्थानभागनिदर्शकाः।  
@@ -1133,6 +1374,11 @@ The status of Brahma, O auspicious lady, is equal wherever it exists. Even this 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लि ब्राह्मणने तिरुगाडुव महा क्षेत्रवु. इदरल्लि बित्तिद बीजवु पारलौकिक फलवन्नु नीडुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1162,6 +1408,13 @@ The status of Brahma, O auspicious lady, is equal wherever it exists. Even this 
 <details><summary>Ganguli</summary>
 
 He, indeed, is a Brahmana in whom the status of Brahma exists,--that condition which is bereft of attributes and which has no stain attached to it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कल्याणवन्नु बयसुव ब्राह्मणनु सत्पुरुषर मार्गवन्नु अनुसरिसबेकु. मित आहारवन्नु सेविसबेकु. वेदोक्त मार्गवन्ने आश्रयिसि व्यवहरिसबेकु. [^bmr_13_131_131_7]
+
+[^bmr_13_131_131_7]: विघसाशिना (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1195,6 +1448,11 @@ He, indeed, is a Brahmana in whom the status of Brahma exists,--that condition w
 The boon-giving Brahma, while he created all creatures, himself said that the distribution of human beings into the four orders dependent on birth is only for purposes of classification. The Brahmana is a great field in this world,--a field equipped with feet for it moves from place to place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गृहस्थ ब्राह्मणनु मनॆयल्लिद्दुकॊंडु नित्यवू स्वाध्याययुक्तनागि वेद संहितॆगळ अध्ययनमाडबेकु. आदरॆ दान-अध्ययनगळन्नु जीविकॆय साधनगळन्नागि माडिकॊळ्ळबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संहिताध्यायिना भाव्यं गृहे वै गृहमेधिना।  
@@ -1218,6 +1476,11 @@ The boon-giving Brahma, while he created all creatures, himself said that the di
 <details><summary>Ganguli</summary>
 
 He who plants seeds in that field, O beautiful lady, reaps the crop in the next world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ सततवू सत्पथदल्लिद्दुकॊंडु आहिताग्नियागिरुववनु ब्रह्मभाववन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1253,6 +1516,11 @@ That Brahmana who wishes to achieve his own good should always live upon the rem
 He should live engaged in the study of the Samhitas and remaining at home he should discharge all the duties of a householder. He should always be devoted to the study of the Vedas, but he should never derive the means of subsistence from such study. That Brahmana who always conducts himself thus, adhering to the path of righteousness, worshipping his sacred fire, and engaged in the study of the Vedas, comes to be regarded as Brahma. The status of a Brahmana once gained, it should always be protected with care, O thou of sweet smiles, by avoiding the stain of contact with persons born in inferior orders, and by abstaining from the acceptance of gifts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुचिस्मिते! ब्राह्मण्यवन्नु पडॆदुकॊंड नंतर मनस्सन्नू मत्तु इंद्रियगळन्नू हतोटियल्लिट्टुकॊंडु कुत्सित योनियल्लि हुट्टिद स्त्रीयरॊडनॆ संबंधबॆळॆसदे, नीचरिंद दानवन्नु स्वीकरिसदे, शुभकर्मगळिंद ब्राह्मणत्ववन्नु रक्षिसिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मण्यं देवि सम्प्राप्य रक्षितव्यं यतात्मना।  
@@ -1283,6 +1551,11 @@ He should live engaged in the study of the Samhitas and remaining at home he sho
 I have thus told thee a mystery, viz., the manner in which a Sudra may become a Brahmana, or that by which a Brahmana falls away from his own pure status and becomes a Sudra."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शूद्रनु हेगॆ द्विजनागुत्तानॆ मत्तु ब्राह्मणनु हेगॆ धर्मदिंद च्युतनागि शूद्रत्ववन्नु पडॆयुत्तानॆ ई सर्ववन्नू हेळिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् ते गुह्यमाख्यातं यथा शूद्रो भवेद् द्विजः।  
@@ -1292,6 +1565,11 @@ I have thus told thee a mystery, viz., the manner in which a Sudra may become a 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 गिरिराजकुमारी! शूद्र धर्माचरण करनेसे जिस प्रकार ब्राह्मणत्वको प्राप्त करता है तथा ब्राह्मण स्वधर्मका त्याग करके जातिसे भ्रष्ट होकर जिस प्रकार शूद्र हो जाता है, यह गूढ़ रहस्यकी बात मैंने तुम्हें बतला दी॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि उमामहेश्वरसंवाद ऎन्नुव नूरामूवत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

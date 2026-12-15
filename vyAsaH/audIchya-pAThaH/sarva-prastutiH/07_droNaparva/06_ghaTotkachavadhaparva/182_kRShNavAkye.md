@@ -14,6 +14,11 @@ title_full = "182 कर्णने अर्जुनपर शक्ति �
 
 कर्णने अर्जुनपर शक्ति क्यों नहीं छोड़ी, इसके उत्तरमें संजयका धृतराष्ट्रसे और श्रीकृष्णका सात्यकिसे रहस्ययुक्त कथन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धृतराष्ट्र-संजयर संवाद (1-44).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "182 कर्णने अर्जुनपर शक्ति �
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, 'When the Suta's son had such a dart as was sure to slay one person, why did he not hurt it at Partha, to the exclusion of all others?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “आ शक्तियु ऒब्बने वीरनन्नु वधिसि निरसनवागुत्तदॆ ऎंदु तिळिदिद्दरू सूतात्मजनु एकॆ ऎल्लरन्नू बिट्टु पार्थन मेलॆ अदन्नु प्रयोगिसलिल्ल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _धृतराष्ट्रने पूछा—_ संजय! कर्�
 Upon Partha's slaughter by means of that dart, all the Srinjayas and the Pandavas would have been slain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदरिंद अवनु हतनागिद्दरॆ पांडव-सृंजयरॆल्लरू हतरागुत्तिद्दरु. अवनॊब्बने वीरनन्नु संहरिसि युद्धदल्लि जयवन्नु एकॆ पडॆयलिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् हते हता हि स्युः सर्वे पाण्डवसृञ्जयाः।  
@@ -94,6 +109,11 @@ Upon Partha's slaughter by means of that dart, all the Srinjayas and the Pandava
 <details><summary>Ganguli</summary>
 
 Indeed, upon Phalguna's death, why should not the victory have been ours? Arjuna has made a vow to the effect that summoned to battle he would never refuse to accept the challenge. The Suta's son should have, therefore, summoned Phalguna to battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आह्वानिसिदरॆ हिंदिरुगुवुदिल्ल ऎन्नुवुदु अर्जुनन महाव्रतवागिरुवाग, सूतपुत्रनु स्वयं फल्गुननन्नु युद्धक्कॆ आह्वानिसबहुदागित्तु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -121,6 +141,11 @@ Indeed, upon Phalguna's death, why should not the victory have been ours? Arjuna
 Tell me, O Sanjaya, why did not Vrisha then engaging Phalguna in single combat, slay the latter with that dart given him by Sakra? Without doubt, my son is destitute of both intelligence and counsellors?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागिरुवाग द्वैरथयुद्धक्कॆ करॆदु वृष कर्णनु फल्गुननन्नु शक्रनु नीडिद शक्तियिंद एकॆ कॊल्ललिल्ल ऎन्नुवुदन्नु ननगॆ हेळु संजय!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्वैरथमानीय फाल्गुनं शक्रदत्तया।  
@@ -140,6 +165,11 @@ Tell me, O Sanjaya, why did not Vrisha then engaging Phalguna in single combat, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न मगनु बुद्धिविहीननू असहायकनू अल्लवे? शत्रुगळिंद अवनु संपूर्णवागि वंचितनागिबिट्टनु. अवनु हेगॆ ताने शत्रुगळन्नु जयिसियानु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -166,6 +196,11 @@ Tell me, O Sanjaya, why did not Vrisha then engaging Phalguna in single combat, 
 That sinful wretch is constantly baffled by the foe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव परम शक्तियु अवन विजयक्कॆ आश्रयप्रायवागित्तो आ शक्तियन्नु वासुदेवने उपायदिंद घटोत्कचन मेलॆ प्रयोगिसुवंतॆ माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 या ह्यस्य परमा शक्तिर्जयस्य च परायणम्।  
@@ -185,6 +220,11 @@ That sinful wretch is constantly baffled by the foe.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हस्तस्वाधीनविल्लदिरुववन कैयिंद हण्णन्नु बलशालियु कसिदुकॊळ्ळुवंतॆ आ अमोघ शक्तियु घटोत्कचन मेलॆ प्रयोगिसल्पट्टु व्यर्थवागि होयितु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +253,11 @@ That sinful wretch is constantly baffled by the foe.
 How should he then succeed in vanquishing his enemies?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विद्वन्! हंदि मत्तु नायिगळ युद्धदल्लि ऎरडरल्लि यावुदॊंदु सत्तुहोदरू अथवा ऎरडु सत्तु होदरू अदर लाभवु श्वपचनिगे आगुवंतॆ कर्ण-हैडिंबियर युद्धद लाभवु केवल वासुदेवनिगायितु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा वराहस्य शुनश्च युध्यतो-  
@@ -236,6 +281,11 @@ How should he then succeed in vanquishing his enemies?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ घटोत्कचने कर्णनन्नु संहरिसिद्दरॆ पांडवरिगॆ परम लाभवागुत्तित्तु. अथवा वैकर्तनने ऒंदु वेळॆ अवनन्नु संहरिसिद्दरॆ आग कूड आ शक्तियु नाशवादुदरिंद अवरिगॆ लाभवागुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +314,11 @@ How should he then succeed in vanquishing his enemies?
 <details><summary>Ganguli</summary>
 
 Indeed, that dart which was such a mighty weapon and upon which rested his victory, alas, that dart, hath, by Vasudeva, been made fruitless through Ghatotkacha. Indeed, it hath been snatched from Karna, like a fruit from the hand of a cripple, with a withered arm, by a strong person. Even so hath that fatal dart been rendered fruitless through Ghatotkacha. As in a fight between a boar and a dog, upon the death of either, the hunter is the party profited, I think, O learned one, that even so was Vasudeva the party to profit by the battle between Karna and Hidimva's son. If Ghatotkacha had slain Karna in battle, that would have been a great gain for the Pandavas. If, on the other hand, Karna had slain Ghatotkacha, that too would have been a great gain to them in consequence of the loss of Karna's dart. Endued with great wisdom, that lion among men, viz., Vasudeva, reflecting in this way, and for doing what was agreeable to and good for the Pandavas, caused Ghatotkacha to be slain by Karna in battle.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु तिळिदे प्राज्ञ मनुष्यश्रेष्ठ वासुदेवनु, पांडवरिगॆ प्रियवादुदन्नू हितवादुदन्नू माडलु, रणदल्लि घटोत्कच-सूतपुत्रर युद्धवन्नु नियोजिसिदनु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -300,6 +355,11 @@ Indeed, that dart which was such a mighty weapon and upon which rested his victo
 "Sanjaya said, 'Knowing the feat that Karna desired to achieve, the slayer of Madhu, the mighty-armed Janardana, O king, commanded the prince of the Rakshasas, Ghatotkacha of mighty energy, to engage in single combat with Karna for rendering, O monarch, the latter's fatal dart fruitless. All this, O king, is the result of thy evil policy!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “नृप! इदन्नु तिळिदे, आ अमोघ शक्तियन्नु हागॆ निरसनगॊळिसबेकॆंदे मधुनिह महाबुद्धि जनार्दननु महावीर्य राक्षसेश्वर घटोत्कच मत्तु कर्णर नडुवॆ द्वैरथवन्नु नियोजिसिदनु. राजन्! इदु निन्न दुरालोचनॆय फल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्चिकीर्षितं ज्ञात्वा कर्णस्य मधुसूदनः।  
@@ -332,6 +392,11 @@ _संजयने कहा—_ राजन्! कर्ण भी उस �
 We would certainly have achieved success, O perpetuator of Kuru's race, if Krishna had not (thus) rescued the mighty car-warrior Partha from Karna's hands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरूद्वह! महारथ कर्णनिंद कृष्णनु पार्थनन्नु रक्षिसदे इद्दिद्दरॆ ईगागले नावु यशस्विगळागिबिडुत्तिद्दॆवु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदैव कृतकार्या हि वयं स्याम कुरूद्वह।  
@@ -359,6 +424,11 @@ Indeed, Partha would have been destroyed with his steeds, standard, and car, in 
 "Dhritarashtra said, 'My son is fond of quarrel.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्र! योगगळ ईश्वर प्रभु जनार्दननिल्लदिद्दरॆ पार्थनु ईगागले अश्व-ध्वज-रथ समेत रणभूमियल्लि हतनागि बिद्दुहोगुत्तिद्दनु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साश्वध्वजरथः संख्ये धृतराष्ट्र पतेद् भुवि।  
@@ -378,6 +448,11 @@ Indeed, Partha would have been destroyed with his steeds, standard, and car, in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! अवन अनेक उपायगळिंदले अवनु रक्षिसल्पट्टिदानॆ. कृष्णनिंद पालित पार्थनु शत्रुगळन्नु ऎदुरिसि जयिसुत्तिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -402,6 +477,11 @@ Indeed, Partha would have been destroyed with his steeds, standard, and car, in 
 <details><summary>Ganguli</summary>
 
 His advisers are foolish.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशेष प्रयत्नदिंदले कृष्णनु आ अमोघ शक्तियिंद पांडवनन्नु रक्षिसिदनु. इल्लदिद्दरॆ आ शक्तियु सिडिलु मरवन्नु ध्वंसमाडुवंतॆ कौंतेयनन्नु संहरिसुत्तित्तु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -432,6 +512,11 @@ His advisers are foolish.
 <details><summary>Ganguli</summary>
 
 He is vain of his wisdom. It is for that, that this certain means of Arjuna's death hath been baffled.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “पांडवरिगॆ अत्यंत विरोधियागिद्द नन्न मगनु कुमंत्रियु मत्तु तनगॆ ऎल्ल तिळिदिदॆ ऎंब दुरभिमानियु. आदरू कूड विजयद विषयवागि अर्जुनन वधोपायवु अवनिगॆ दॊरकदंतायिते?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -496,6 +581,11 @@ Why, O Suta, did not Duryodhana, or that foremost of all wielders, viz., Karna, 
 Why, O son of Gavalgana, didst thou too forget this great object, possessed as thou art of great wisdom, or why didst not thou remind Karna of it?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गावल्गणे! निनगू कूड इदु हेगॆ हॊळॆयदे होयितु? महाबुद्धे! इदु निनगॆ कूड हेगॆ तिळियदे होयितु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तवापि समतिक्रान्तमेतद् गावल्गणे कथम्।  
@@ -526,6 +616,13 @@ Why, O son of Gavalgana, didst thou too forget this great object, possessed as t
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Indeed, O king, every night this formed the subject of deliberation with Duryodhana and Sakuni and myself and Duhsasana. And we said unto Karna, 'Excluding all other warriors, O Karna, slay Dhananjaya. We would then lord it over the Pandu's and the Panchalas as if these were our slaves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “रात्रि रात्रियू नित्यवू इदन्ने समर्थिसुवुदु नन्न, दुर्योधन, शकुनि मत्तु दुःशासनर कॆलसवागित्तु.
+
+“कर्ण! नाळॆ ऎल्ल सैनिकरन्नू बिट्टु धनंजयनन्नु संहरिसु! अनंतर नावु पांडु-पांचालरन्नु सेवकरंतॆ उपभोगिसुत्तेवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -559,6 +656,11 @@ _संजयने कहा—_ राजन्! प्रतिदिन र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा पार्थनु हतनादरू कृष्ण वार्ष्णेयनु पांडवरल्लि मत्तॊब्बनन्नु इट्टुकॊंडु युद्धवन्नु मुंदुवरिसुत्तानॆंदादरॆ कृष्णनन्ने संहरिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा निहते पार्थे पाण्डवान्यतमं ततः।  
@@ -582,6 +684,11 @@ _संजयने कहा—_ राजन्! प्रतिदिन र�
 <details><summary>Ganguli</summary>
 
 Or, if upon Partha's fall, he of Vrishni's race appoints another amongst the sons of Pandu (in this place for carrying on the fight), let Krishna himself be slain. Krishna is the root of the Pandavas, and Partha is like their risen trunk.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णने पांडवर मूल. पार्थनु कांड. इतर पार्थरु रॆंबॆगळु. पांचालरु ऎलॆगळ रूपदल्लिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -615,6 +722,11 @@ Or, if upon Partha's fall, he of Vrishni's race appoints another amongst the son
 The other sons of Pritha are like their branches, while the Panchalas may be called their leaves.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरु कृष्णन आश्रयदल्लिद्दारॆ. कृष्णनन्ने बलवन्नागि पडॆदिद्दारॆ. कृष्णनन्नु स्वामियॆंदे दृढवागि नंबिद्दारॆ. नक्षत्रगळिगॆ चंद्रमनु हेगो हागॆ पांडवरिगॆ श्रीकृष्ण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णाश्रयाः कृष्णबलाः कृष्णनाथाश्च पाण्डवाः।  
@@ -634,6 +746,11 @@ The other sons of Pritha are like their branches, while the Panchalas may be cal
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद सूतज! ऎलॆगळु, रॆंबॆगळु मत्तु कांडवन्नु बिट्टु इवॆल्लवक्कू बेरिनंतिरुव कृष्णनन्ने कत्तरिसिहाकिबिडु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -660,6 +777,11 @@ The other sons of Pritha are like their branches, while the Panchalas may be cal
 The Pandavas have Krishna for their refuge, Krishna for their might, Krishna for their leader. Indeed, Krishna is their central support even as the moon is of the constellations. Therefore, O Suta's son, avoiding the leaves and branches and trunk, slay that Krishna who is everywhere and always the root of the Pandavas. Indeed, if Karna had slain him of Dasarha's race, viz., that delighter of the Yadavas, the whole earth, O king, would, without doubt, have come under thy control. Truly, O monarch, if that illustrious one, that delighter of both the Yadavas and the Pandavas, could be made to lie down on the earth, deprived of life, then certainly, O monarch, the entire earth with the mountains and forests would have owned thy supremacy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ऒंदुवेळॆ कर्णनु दाशार्ह यादवनंदननन्नु संहरिसिद्दरॆ ई इडी वसुमतियु निन्न वशवागुत्तित्तु ऎन्नुवुदरल्लि संशयवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्याद् यदि हि दाशार्हं कर्णो यादवनन्दनम्।  
@@ -681,6 +803,11 @@ The Pandavas have Krishna for their refuge, Krishna for their might, Krishna for
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यदुकुल-पांडवनंदन महात्म कृष्णनु हतनागि भूमिय मेलॆ मलगिद्दरॆ नरेंद्र! गिरि-समुद्र-वन समेत वसुधॆयु इडी निन्न वशवागुत्तित्तल्लवे?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -715,6 +842,11 @@ The Pandavas have Krishna for their refuge, Krishna for their might, Krishna for
 We rose every morning, having formed such a resolution in respect of that Lord of the very gods, viz., Hrishikesa of immeasurable energy. At the time of battle, however, we forget our resolution.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनू कूड हागॆ माडुत्तेनॆंदु योचिसिद्दरू बॆळगागुत्तले युद्धकालदल्लि त्रिदशेश्वर अप्रमेय हृषीकेशनु अवनन्नु मोहगॊळिसुत्तिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तु बुद्धिः कृताप्येवं जाग्रति त्रिदशेश्वरे।  
@@ -746,6 +878,11 @@ We rose every morning, having formed such a resolution in respect of that Lord o
 Kesava always protected Arjuna, the son of Kunti. He never placed Arjuna before the Suta's son in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशवनादरो कौंतेय अर्जुननन्नु सदा रक्षिसुत्तानॆ. आदुदरिंदले अवनु रणदल्लि अर्जुननन्नु सौतिय ऎदिरु निल्लिसुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनं चापि राधेयात् सदा रक्षति केशवः।  
@@ -769,6 +906,11 @@ Kesava always protected Arjuna, the son of Kunti. He never placed Arjuna before 
 <details><summary>Ganguli</summary>
 
 Indeed, Achyuta always placed other foremost of car-warriors before Karna, thinking how that fatal dart of ours might be made fruitless by ourselves. O lord!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभु अच्युतनु आ अमोघ शक्तियन्नु निरसनगॊळिसबेकॆंदु बेरॆ यारादरू रथोदाररन्नु अवन ऎदुरु निल्लिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -843,6 +985,11 @@ Reflecting well, I see that there is no person in the three worlds who is able t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ महाबाहु सत्यविक्रम सात्यकियु महारथ रथशार्दूल कर्णन विषयदल्लि कृष्णनल्लि प्रश्निसिद्दनु: “ई शक्त्यायुधवु इत्तादरू अमितविक्रमि कर्ण सूतपुत्रनु एकॆ अदन्नु फल्गुनन मेलॆ प्रयोगिसलिल्ल?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कृष्णं महाबाहुं सात्यकिः सत्यविक्रमः।  
@@ -908,6 +1055,13 @@ Why, however, did not the Suta's son actually hurt it then at him?'
 "Vasudeva said, 'Duhsasana and Karna and Sakuni and the ruler of the Sindhus, with Duryodhana at their head, had frequently debated on this subject. Addressing Karna, they used to say, 'O Karna. O great bowman, O thou of immeasurable prowess in battle, O foremost of all victors, this dart should not be hurled at any one else than that great car-warrior, viz., Kunti's son, Partha or Dhananjaya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “दुर्योधनने मॊदलागि दुःशासन, कर्ण, शकुनि, मत्तु सैंधवरु सततवू मंत्रालोचनॆयन्ने माडुत्तिद्दरु:
+
+“कर्ण! कर्ण! महेष्वास! रणदल्लि अमित पराक्रमवुळ्ळवने! विजयिगळल्लि श्रेष्ठने! कुंतीपुत्र धनंजय महारथ पार्थन हॊरतागि बेरॆ यारमेलू ई शक्तियन्नु प्रयोगिसबेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनश्च कर्णश्च शकुनिश्च ससैन्धवः।  
@@ -944,6 +1098,11 @@ _भगवान् श्रीकृष्ण बोले—_ सात्य
 <details><summary>Ganguli</summary>
 
 He is the most celebrated amongst them, like Vasava amongst the gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासवनु देवतॆगळल्लि हेगो हागॆ अवनु पांडवरल्लि अति यशोवंतनु. अवनु हतनादरॆ अग्नियिल्लदे सुररु हेगो हागॆ पांडवरॆल्लरू सृंजयरॊंदिगॆ आत्महत्यॆ माडिकॊळ्ळुत्तारॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -985,6 +1144,11 @@ He is the most celebrated amongst them, like Vasava amongst the gods.
 He being slain, all the other Pandavas with the Srinjayas will be heartless like fireless celestials! ' Karna having assented to this, saying 'So be it' (the desire of) slaughtering the wielder of Gandiva, O bull amongst the Sinis, was ever present in Karna's heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिनिपुंगव! हागेये आगबेकॆंदु ऒप्पिकॊंड कर्णन हृदयदल्लि नित्यवू गांडीवधन्वियन्नु वधिसुव संकल्पविरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेति च प्रतिज्ञातं कर्णेन शिनिपुङ्गव।  
@@ -1008,6 +1172,11 @@ He being slain, all the other Pandavas with the Srinjayas will be heartless like
 <details><summary>Ganguli</summary>
 
 I, however, O foremost of warriors, always used to stupefy the son of Radha. It was for this that he did not hurl the dart at Pandu's son, owning white steeds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+योधरल्लि श्रेष्ठने! आ शक्तियन्नु पांडव श्वेतवाहनन मेलॆ प्रयोगिसबारदॆंदु नाने राधेयनन्नु मोहगॊळिसुत्तिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1038,6 +1207,11 @@ I, however, O foremost of warriors, always used to stupefy the son of Radha. It 
 <details><summary>Ganguli</summary>
 
 As long as I could not baffle that means of Phalguna's death, I had neither sleep, nor joy in my heart, O foremost of warriors!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+योधरल्लि श्रेष्ठने! आ शक्तिये फल्गुनन मृत्यु ऎंदु तिळिदिद्द ननगॆ निद्रॆयिरलिल्ल. मनस्सिगॆ हर्षविरलिल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1071,6 +1245,11 @@ As long as I could not baffle that means of Phalguna's death, I had neither slee
 Beholding that dart, therefore, rendered futile through Ghatotkacha, O bull amongst the Sinis, I regarded Dhananjaya today to have been rescued from within the jaws of Death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिनिपुंगव! आ शक्तियन्नु घटोत्कचन मेलॆ व्यर्थवादुदन्नु नोडि धनंजयनु मृत्युविन तॆरॆद बायिंद मुक्तनादुदन्नु काणुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घटोत्कचे व्यंसितां तु दृष्ट्वा तां शिनिपुङ्गव।  
@@ -1094,6 +1273,11 @@ Beholding that dart, therefore, rendered futile through Ghatotkacha, O bull amon
 <details><summary>Ganguli</summary>
 
 I do not regard my sire, my mother, yourselves, my brothers, ay, my very life, so worthy of protection as Vibhatsu in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि बीभत्सुवन्नु रक्षिसुवुदन्नु होलिसिदरॆ ननगॆ नन्न तंदॆयागली तायियागली नीनागली सहोदररागली नन्न प्राणवागली हॆच्चॆनिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1127,6 +1311,11 @@ I do not regard my sire, my mother, yourselves, my brothers, ay, my very life, s
 If there be anything more precious than the sovereignty of the three worlds, I do not, O Satwata, desire (to enjoy) it without Pritha's son, Dhananjaya (to share it with me).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सात्वत! त्रैलोक्यद आडळित अथवा अदक्किंतलु दुर्लभ इन्नेनादरू ननगॆ दॊरकिदरॆ कूड पार्थ धनंजयनिल्लदे नानु अदन्नु बयसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रैलोक्यराज्याद् यत् किंचिद् भवेदन्यत् सुदुर्लभम्।  
@@ -1150,6 +1339,11 @@ If there be anything more precious than the sovereignty of the three worlds, I d
 <details><summary>Ganguli</summary>
 
 Beholding Dhananjaya, therefore, like one returned from the dead, these transports of delight, O Yuyudhana, have been mine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद युयुधान! पार्थ धनंजयनु मृत्युविनिंद हॊरबंदुदन्नु नोडि इंदु ननगॆ अत्यंत हर्षवागुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1177,6 +1371,11 @@ Beholding Dhananjaya, therefore, like one returned from the dead, these transpor
 It was for this that I had despatched the Rakshasa unto Karna for battle. None else was capable of withstanding, in the night, Karna in battle.' [^g7_7_182_6_n1]
 
 [^g7_7_182_6_n1]: Fire being the mouth of the celestials, without fire, the celestials become mouthless. Thus Nilakantha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई कारणदिंदले नानु कर्णनॊडनॆ युद्धमाडलु राक्षसनन्नु कळुहिसिद्दॆ. ई रात्रियल्लि कर्णनॊडनॆ युद्धमाडलु बेरॆ यारिगू कष्टवागुत्तित्तु!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1209,6 +1408,11 @@ It was for this that I had despatched the Rakshasa unto Karna for battle. None e
 "Sanjaya continued, 'Even thus did Devaki's son who is ever devoted to Dhananjaya's good and to what is agreeable to him, speak unto Satyaki on that occasion.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “हीगॆ सततवू धनंजयन हितदल्लि मत्तु अवनिगॆ प्रियवादुदन्नु माडलु निरतनागिद्द देवकिनंदननु आग सात्यकिगॆ हेळिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति सात्यकये प्राह तदा देवकिनन्दनः।  
@@ -1218,6 +1422,11 @@ It was for this that I had despatched the Rakshasa unto Karna for battle. None e
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _संजय कहते हैं—_ महाराज! इस प्रकार अर्जुनके हितमें संलग्न और उनके प्रिय साधनमें निरन्तर तत्पर रहनेवाले भगवान् देवकीनन्दनने उस समय सात्यकिसे यह बात कही थी॥४७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि घटोत्कचवध पर्वदल्लि रात्रियुद्धे कृष्णवाक्य ऎन्नुव नूराऐवत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

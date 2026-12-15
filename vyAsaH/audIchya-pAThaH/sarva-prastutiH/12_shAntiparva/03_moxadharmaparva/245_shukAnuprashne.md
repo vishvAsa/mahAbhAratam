@@ -14,6 +14,11 @@ title_full = "245 संन्यासीके आचरण और ज्ञ�
 
 संन्यासीके आचरण और ज्ञानवान् संन्यासीकी प्रशंसा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+संन्यासिय आचरणॆगळु मत्तु ज्ञानवंत संन्यासिय प्रशंसॆ (1-36).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "245 संन्यासीके आचरण और ज्ञ�
 <details><summary>Ganguli</summary>
 
 "Suka said, 'While living in the due observance of the duties of the foremost of life, how should one, who seeks to attain to That which is the highest object of knowledge, set one's soul on Yoga according to the best of one's power?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुकनु हेळिदनु: “वानप्रस्थाश्रमदल्लिरुवंतॆये नडॆदुकॊंडिद्दु परम पदवन्नु बयसुववनु यथाशक्ति तन्न मनस्सन्नु आत्मनल्लि हेगॆ तॊडगिसिकॊळ्ळबेकु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,13 @@ _शुकदेवजीने पूछा—_ पिताजी! ब्र�
 "Vyasa said, 'Having acquired (purity of conduct and body) by the practice of the first two modes of life, viz., Brahmacharya and domesticity, one should, after that, set one's soul on Yoga in the third mode of life. Listen now with concentrated attention to what should be done for attaining to the highest object of acquisition! Having subdued all faults of the mind and of heart by easy means in the practice of the first three modes of life (viz., pupilage, domesticity, and seclusion) one should pass into the most excellent and the most eminent of all the modes, viz., Sannyasa or Renunciation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “ई ऎरडु आश्रमगळल्लि[^bmr_12_237_237_1] संस्कारगळन्नु पडॆदुकॊंड नंतर परमार्थ सिद्धिगागि एनु माडबेकु ऎन्नुवुदन्नु एकमनस्कनागि केळु.
+
+[^bmr_12_237_237_1]: कॆलवरु ब्रह्मचर्य-गृहस्थाश्रमगळॆंदु अनुवादिसिद्दारॆ (भारत दर्शन). कॆलवरु गहस्थाश्रम-वानप्रस्थाश्रमगळॆंदु सूचिसिद्दारॆ (बिबेक् दॆब्रोय्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्य संस्कारमेताभ्यामाश्रमाभ्यां ततः परम्।  
@@ -94,6 +111,11 @@ _व्यासजीने कहा—_ बेटा! ब्रह्मच�
 <details><summary>Ganguli</summary>
 
 Do thou then pass thy days, having acquired that purity. Listen also to me. One should, alone and without anybody to assist him or bear him company, practise Yoga for attaining to success (in respect of one's highest object of acquisition). One who practises Yoga without companionship, who beholds everything as a repetition of his own self, and who never discards anything (in consequence of all things being pervaded by the Universal Soul), never falls away from Emancipation. Without keeping the sacrificial fires and without a fixed habitation, such a person should enter a village for only begging his food. He should provide himself for the day without storing for the morrow. He should betake himself to penances, with heart fixed on the Supreme.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदिन मूरु मॆट्टिलुगळल्लि दोषगळन्नु बेयिसि संन्यासवॆंब अनुत्तम परम स्थानक्कॆ एरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -121,6 +143,11 @@ Do thou then pass thy days, having acquired that purity. Listen also to me. One 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदर कुरितु केळु. अध्ययन माडु मत्तु हागॆये नडॆदुको. सिद्धिगॆ यार सहायवन्नू पडॆयदे नित्यवू एकाकियागिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +180,11 @@ Do thou then pass thy days, having acquired that purity. Listen also to me. One 
 Eating little and that even under proper regulations, he should not eat more than once a day.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एकाकियागिरुववनु यारन्नू त्यजिसुवुदिल्ल. यारिंदलू त्यजिसल्पडुवुदिल्ल. अग्निगळिल्लद मत्तु मनॆयिल्लद अवनु अन्नक्कागि मात्र ग्रामवन्नु आश्रयिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकश्चरति यः पश्यन् न जहाति न हीयते।  
@@ -172,6 +204,11 @@ Eating little and that even under proper regulations, he should not eat more tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नाळॆगॆंदु एनन्नू इट्टुकॊळ्ळबारदु. मुनिय भाववन्नु हॊंदिरबेकु. स्वल्पवे तिन्नबेकु. नियताहारियागिरबेकु. दिनदल्लि ऒंदे बारि तिन्नबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +235,11 @@ Eating little and that even under proper regulations, he should not eat more tha
 The other indications of a (religious) mendicant are the human skull, shelter under trees, rags for wearing, solitude unbroken by the companionship of any one, and indifference to all creatures. That person into whom words enter like affrighted elephants into a well, and from whom they never come back to the speaker, is fit to lead this mode of life which has Emancipation for its object. The mendicant (or Renouncer) should never take note of the evil acts of any person.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भिक्षापात्रॆ, वृक्षगळ बुडदल्लि वास, हळॆय बट्टॆयन्नु उट्टिरुवुदु, यार सहायवू इल्लदिरुवुदु, सर्वभूतगळ कुरितू उपेक्षॆ – इवु भिक्षुविन लक्षणगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कपालं वृक्षमूलानि कुचैलमसहायता ।  
@@ -221,6 +263,13 @@ The other indications of a (religious) mendicant are the human skull, shelter un
 <details><summary>Ganguli</summary>
 
 He should never hear what is said in dispraise of others. Especially should he avoid speaking evil of a Brahmana. He should always say only what is agreeable to the Brahmanas. When anything is said in dispraise (of himself), he should (without answering) remain perfectly silent.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बाविगॆ ऎसॆद कल्लु हेगॆ हिंदिरुगि बरुवुदिल्लवो हागॆ अवनिगाडिद मातुगळन्नु आडिदवनिगॆ पुनः हिंदिरुगिसदे इरुवंथवनु कैवल्याश्रमदल्लि वासिसबेकु. [^bmr_12_237_237_2]
+
+[^bmr_12_237_237_2]: द्विपा (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -249,6 +298,11 @@ He should never hear what is said in dispraise of others. Especially should he a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु इतररन्नु नोडुवुदिल्ल. इतरर मातन्नु केळुवुदिल्ल. अवाच्यवादुदन्नु, अदरल्लू विशेषवागि ब्राह्मणरिगॆ, ऎंदू नुडियुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव पश्येन्न शृणुयादवाच्यं जातु कस्यचित्।  
@@ -272,6 +326,11 @@ He should never hear what is said in dispraise of others. Especially should he a
 <details><summary>Ganguli</summary>
 
 Such silence, indeed, is the medical treatment prescribed for him. That person in consequence of whose single self the place he occupies becomes like the eastern sky, and who can make a spot teeming with thousands of men and things appear to himself perfectly solitary or unoccupied, is regarded by the deities to be a true Brahmana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरिगॆ कुशलवादुदन्ने सततवू मातनाडबेकु. निंदॆय मातुगळन्नु केळिदाग सुम्मनिद्दु मनस्सिगॆ चिकॆत्सॆमाडिकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -299,6 +358,11 @@ Such silence, indeed, is the medical treatment prescribed for him. That person i
 Him the gods know for a Brahmana who clothes himself with whatever comes by the way, who subsists upon whatever he gets, and who sleeps on whatever spot he finds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वदा ऒब्बंटिगनागिद्दरू पूर्ण आकाशदंतिरुव मत्तु जनरिंद तुंबिरुव स्थळवन्नू शून्यवॆंदु भाविसुववनन्नु देवतॆगळु ब्राह्मणनॆंदु तिळियुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन पूर्णमिवाकाशं भवत्येकेन सर्वदा।  
@@ -324,6 +388,11 @@ Him the gods know for a Brahmana who clothes himself with whatever comes by the 
 Him the gods know for a Brahmana who is afraid of company as of a snake; of the full measure of gratification (from sweet viands and drinks) as of hell; and of women as of a corpse.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदु सिगुत्तदॆयो अदरिंदले देहवन्नु मुच्चिकॊळ्ळुव, यावुदु सिगुत्तदॆयो अदन्ने तिन्नुव, ऎल्लॆंदरल्लि मलगुववनन्नु देवतॆगळु ब्राह्मणनॆंदु तिळियुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन केनचिदाच्छन्नो येन केनचिदाशितः।  
@@ -343,6 +412,11 @@ Him the gods know for a Brahmana who is afraid of company as of a snake; of the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हावन्नु कंडु भयपडुववनंतॆ जनसमुदायक्कॆ हॆदरुव, नरकक्कॆ भयपडुववनंतॆ मृष्टान्न भोजनक्कॆ हॆदरुव, मत्तु हॆणवन्नु कंडु दूरहोगुवंतॆ स्त्रीयरन्नु कंडु दूरहोगुववनन्नु देवतॆगळु ब्राह्मणनॆंदु तिळियुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -375,6 +449,11 @@ Him the gods know for a Brahmana who is afraid of company as of a snake; of the 
 Him the gods know for a Brahmana who is never glad when honoured and never angry when insulted, and who has given assurances of compassion unto all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सम्मानितनादरॆ हर्षिसदिरुव मत्तु अपमानितनादरॆ कुपितनागदिरुव हागू सर्वभूतगळिगू अभयवन्नु नीडुववनन्नु देवतॆगळु ब्राह्मणनॆंदु तिळियुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न क्रुद्ध्येन्न प्रहृष्येच्च मानितोऽमानितश्च यः।  
@@ -394,6 +473,11 @@ Him the gods know for a Brahmana who is never glad when honoured and never angry
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मरणवन्नु अभिनंदिसबारदु. जीविकॆयन्नु अभिनंदिसबारदु. ऒडॆयन निर्देशनक्कॆ कायुव सेवकनंतॆ कालवन्ने प्रतीक्षिसुत्तिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -421,6 +505,11 @@ Him the gods know for a Brahmana who is never glad when honoured and never angry
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनभ्याहत चित्तनू, अनभ्याहत मातुळ्ळवनू आगिरबेकु. सर्वपापगळिंदलू निर्मुक्तनाद निरमित्रनिगॆ याव भयवु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनभ्याहतचित्तः स्यादनभ्याहतवाग् भवेत् ।  
@@ -440,6 +529,11 @@ Him the gods know for a Brahmana who is never glad when honoured and never angry
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळिगू अभयनाद मत्तु भूतगळिंद अभयनाद आ देहमुक्तनिगॆ यारिंदलू भयविरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -468,6 +562,11 @@ Him the gods know for a Brahmana who is never glad when honoured and never angry
 One in the observance of the last mode of life should not view death with joy. Nor should he view life with joy. He should only wait for his hour like a servant waiting for the behest (of his master). He should purify his heart of all faults. He should purify his speech of all faults. He should cleanse himself of all sins. As he has no foes, what fear can assail him? He who fears no creature and whom no creature fears, can have no fear from any quarter, freed as he is from error of every kind. As the footprints of all other creatures that move upon legs are engulfed within those of elephants, after the same manner all ranks and conditions are absorbed within Yoga. After the same manner, every other duty and observance is supposed to be engulfed within the one duty of abstention from injury (to all creatures). He lives an everlasting life of felicity who avoids injuring other creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अन्य पदगामिगळ हॆज्जॆय गुरुतुगळॆल्लवू आनॆय हॆज्जॆय गुरुतुगळल्लि मुच्चिहोगुवंतॆ ऎल्ल धर्मार्थगळू अहिंसॆयल्लि अडगिहोगुत्तवॆ. नित्यवू अहिंसॆयन्नु प्रतिपादिसुववनु अमृतदल्लि नॆलॆसिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा नागपदेऽन्यानि पदानि पदगामिनाम्।  
@@ -489,6 +588,11 @@ One in the observance of the last mode of life should not view death with joy. N
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अहिंसक, सम, सत्य, धृतिमान्, नियतेंद्रिय, मत्तु सर्वभूतगळ शरण्यनु अनुत्तम गतियन्नु पडॆयुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -513,6 +617,11 @@ One in the observance of the last mode of life should not view death with joy. N
 <details><summary>Ganguli</summary>
 
 One who abstains from injury, who casts an equal eye upon all creatures, who is devoted to truth, who is endued with fortitude, who has his senses under control, and who grants protection to all beings, attains to an end that is beyond compare.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ प्रज्ञानतृप्त निर्भय मनीषिणियन्नु मृत्युवू अतिक्रमिसि होगुवुदिल्ल. अवने मृत्युवन्नु अतिक्रमिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -542,6 +651,11 @@ The condition called death succeeds not in transcending such a person who is con
 On the other hand, such a person succeeds in transcending death. Him the gods know for a Brahmana who is freed from attachments of every kind, who is observant of penances, who lives like space which while holding everything is yet unattached to any thing, who has nothing which he calls his own, who leads a life of solitude, and whose is tranquillity of soul. The gods know him for a Brahmana whose life is for the practice of righteousness, whose righteousness is for the good of them that wait dutifully upon him, and whose days and nights exist only for the acquisition of merit. The gods know him for a Brahmana who is freed from desire, who never exerts himself for doing such acts as are done by worldly men, who never bends his head unto any one, who never flatters another, (and who is free from attachments of every kind). All creatures are pleased with happiness and filled with fear at the prospect of grief. The man of faith, therefore, who should feel distressed at the prospect of filling other creatures with grief, must abstain entirely from acts of every kind. The gift of assurances of harmlessness unto all creatures transcends in point of merit all other gifts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वसंगगळिंद विमुक्तनाद, आकाशदंतॆ निर्लिप्तनाद,  तन्नदॆन्नुवुदिल्लदिरुव, एकाकियागि संचरिसुव, शांत मुनियन्नु देवतॆगळु ब्राह्मणनॆंदु तिळियुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमुक्तं सर्वसङ्गेभ्यो मुनिमाकाशवत् स्थितम्।  
@@ -561,6 +675,13 @@ On the other hand, such a person succeeds in transcending death. Him the gods kn
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यार जीवनवु धर्मद सलुवागिये इरुवुदो, यार धर्मवु अर्थक्कागिल्लवो, मत्तु हगलु-रात्रिगळन्नु पुण्यकर्मगळल्लि तॊडगिसिरुववनन्नु देवतॆगळु ब्राह्मणनॆंदु तिळियुत्तारॆ. [^bmr_12_237_237_3]
+
+[^bmr_12_237_237_3]: धर्मो हर्यर्थवेव च।   (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -589,6 +710,11 @@ He who, at the outset, forswears the religion of injury, succeeds in attaining t
 That man who does not pour into his open mouth even the five or six mouthfuls that are laid down for the forest recluse, is said to be the navel of the world, and the refuge of the universe. The head and other limbs, as also the acts good and bad, become possessed by Fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आसॆगळिल्लद, कर्मगळन्नु आरंभिसद, नमस्कारगळिल्लद, स्तुतिगळिल्लद, क्षीणिसद, कर्मगळन्नु क्षीणिसिकॊंडिरुववनन्नु देवतॆगळु ब्राह्मणनॆंदु तिळियुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निराशिषमनारम्भं निर्नमस्कारमस्तुतिम् ।  
@@ -610,6 +736,11 @@ That man who does not pour into his open mouth even the five or six mouthfuls th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळू सुखदल्लि रमिसुत्तवॆ. ऎल्लवू दुःखगळिगॆ अतियागि हॆदरुत्तवॆ. श्रद्दधाननु भयोत्पादनदिंद खेदगॊळ्ळुव कर्मगळन्नु माडबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -638,6 +769,11 @@ That man who does not pour into his open mouth even the five or six mouthfuls th
 <details><summary>Ganguli</summary>
 
 Such a man, who sacrifices in his own self, makes a liberation of his senses and mind into the fire that dwells within the limited space of his own heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूतगळिगॆ अभयरूपद दक्षिणॆयन्नु कॊडुव दानवे इल्लि ऎल्ल दानगळिगिंतलू मिगिलादुदु. मॊट्टमॊदलु तन्न तीक्ष्णतॆयन्नु त्यजिसुववनु प्रजॆगळिगॆ अनंत अभयवन्नु नीडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -671,6 +807,11 @@ In consequence again of his pouring such a libation into such a fire within his 
 He who sees in the soul that resides within his body, that foremost of beings which is not attached to the earth, which is immeasurable in even the (measureless) firmament, which is made of gold, which is born of the egg and resides within the egg, which is equipped with many feathers, and which has two wings like a bird, and which is rendered effulgent by many rays of light, is sought to be worshipped by the very deities as the foremost of all beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मेल्मुखनागि बायियिंदले हविस्सन्नु स्वीकरिसि होममाडिकॊळ्ळुत्तानॆ. लोकद नाभियागिरुव, जगत्तिन नॆलॆयागिरुव, जगत्तिन अंग-प्रत्यंगगळू, कार्य-कारणवू आगिरुव वैश्वानरनागि ऎल्लवन्नू हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तान आस्ये न हविर्जुहोति  
@@ -698,6 +839,11 @@ He who sees in the soul that resides within his body, that foremost of beings wh
 <details><summary>Ganguli</summary>
 
 The very deities worship him in whose understanding is set the wheel of Time, which is constantly resolving, which knows no decay, which swallows up the period of existence of every creature, which has the six seasons for its naves, which is equipped with two and ten radii consisting of the two and ten months, which has excellent joint, and towards whose gaping mouth proceeds this universe (ready to be devoured).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आत्मयाजियु नाभियिंद हृदयदवरॆगिन प्रदेशवन्नु आश्रयिसिरुव वैश्वानरनॆंब चैतन्य ज्योतियल्लि प्राणगळन्नु होममाडुत्तानॆ. आ प्राणाग्निहोत्रवु तन्न शरीरदल्लिये नडॆदरू, अवनु विश्वात्मक वैश्वानराग्निये आगिरुवुदरिंद अदर मूलक अवनु देवतॆगळॊंदिगिन सर्व लोकगळ प्राणाग्निहोत्रवन्नु माडिदंतागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -730,6 +876,13 @@ The very deities worship him in whose understanding is set the wheel of Time, wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वात-पित्त-कफगळॆंब मूरु धातुगळिंद कूडिद मत्तु सत्त्व-रजस्-तमोगुणगळिंद आवृतनाद सुपर्णरूपी श्रेष्ठ परमार्थस्वरूपवन्नु तिळिदवनु सर्वलोकगळ गौरवक्कॆ पात्रनागुत्तानॆ मत्तु समर्थ देवतॆगळू अवन सुकृतवन्नु हॊगळुत्तारॆ. [^bmr_12_237_237_4]
+
+[^bmr_12_237_237_4]: देवाः समर्याः सुकृतं वदंति।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवं त्रिधातुं त्रिवृतं सुपर्णं  
@@ -759,6 +912,11 @@ The very deities worship him in whose understanding is set the wheel of Time, wh
 The Supreme Soul is the capacious unconsciousness of dreamless slumber. That Unconsciousness is the body of the universe. It pervadeth all created things. Jiva, occupying a portion of that capacious unconsciousness gratifies the deities. These last, being gratified, gratify the open mouth of that unconsciousness. Endued with effulgence as also with the principle of eternity, Jiva is without a beginning. It acquires (by following particular paths) infinite regions of eternal happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदगळु, वेद्य, विधि, वेदशब्दार्थगळु मत्तु परब्रह्मतत्त्व – ऎल्लवू तन्न शरीरदल्लिरुवुदन्नु तिळिदुकॊंडिरुववनन्नु देवतॆगळू नोडबयसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदांश्च वेद्यं तु विधिं च कृत्स्न-  
@@ -782,6 +940,11 @@ The Supreme Soul is the capacious unconsciousness of dreamless slumber. That Unc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भूमियल्लि आसक्तनल्लद, दिवियल्लि अप्रमेयनागिरुव, ब्रह्मांडद मध्यदल्लि अंडज हिरण्मय पक्षिरूपद परमात्मनन्नु भोगात्मक शरीरद हृदयाकाशदल्लि काणुववनु तेजोमय रश्मिगळिंद प्रकाशिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -818,6 +981,11 @@ The Supreme Soul is the capacious unconsciousness of dreamless slumber. That Unc
 He of whom no creature is afraid, has never to fear any creature.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निरंतर तिरुगुत्तिरुव, अजरवाद, आयुस्सन्नु क्षीणिसुत्तिरुव, ऋतुरूपद आरु गुंभवुळ्ळ, मासरूपद हन्नॆरडु अरॆकालुगळुळ्ळ, दर्श-पूर्णमासादि पर्वगळुळ्ळ कालचक्रवु बुद्धिरूपद गुहॆयल्लि अडगिकॊंडिदॆ. आ कालचक्रक्कॆ विश्ववे आहाररूपदल्लि होगि बीळुत्तिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आवर्तमानमजरं विवर्तनं  
@@ -848,6 +1016,11 @@ He of whom no creature is afraid, has never to fear any creature.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जगत्तिन शरीररूपनागिरुव, प्रसन्नतॆयन्नुंटुमादुव परब्रह्मपरमात्मनु सर्वलोकगळन्नु अतिक्रमिसि निंतिद्दानॆ. अवनल्लि माडुव इंद्रियादिगळ होमवु देवतॆगळन्नु तृप्तिगॊळिसुत्तदॆ मत्तु हागॆ तृप्तराद देवतॆगळु अवन मुखवन्नु ज्ञानामृतदिंद सिंपडिसि तृप्तिगॊळिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः सम्प्रसादो जगतः शरीरं  
@@ -875,6 +1048,11 @@ He of whom no creature is afraid, has never to fear any creature.
 <details><summary>Ganguli</summary>
 
 He who never does anything censurable and who never censures another, is said to be a truly regenerate person. Such a man succeeds in beholding the Supreme Soul. He whose ignorance has been dispelled and whose sins have been washed away, never enjoys either here or hereafter the happiness that is enjoyed by others (but attains to complete Emancipation).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंतह तेजोमय नित्यतनु पुराणनु अभयवाद अनंत लोकगळन्नु पडॆयुत्तानॆ. यारिंद याव प्राणिगळू भयपडुवुदिल्लवो अंथवनु याव प्राणिगळिगू भयपडुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -906,6 +1084,11 @@ He who never does anything censurable and who never censures another, is said to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तानू निंद्यनागदे इतररन्नू निंदिसिदवने विप्रनु. अवने परमात्मनन्नु कंडुकॊळ्ळुत्तानॆ. मोहवन्नु कळॆदुकॊंडु कल्मषरहितनागिरुववनु इह मत्तु परलोकगळ भोगगळन्नु बयसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -942,6 +1125,13 @@ He who never does anything censurable and who never censures another, is said to
 A person in the observance of the fourth mode of life wanders on the earth like one unconnected with everything. Such a one is freed from wrath and error. Such a one regards a clod of earth and lump of gold with an equal eye. Such a man never stores anything for his use. Such a one has no friends and foes. Such a one is utterly regardless of praise or blame, and of the agreeable and the disagreeable.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु रोष-मोहगळिल्लदवनु. मण्णिन हॆंटॆ मत्तु चिन्नवन्नु समानवागि काणुववनु. शोकवन्नु कळॆदुकॊंडिरुववनु. स्नेग-हगॆगळिल्लदवनु. निंदा-स्तुतिगळन्नु लॆक्किसदिरुववनु. प्रिय-अप्रियगळिल्लदवनु. यावागलू उदासीननागि संचरिसुत्तिरुवनु. इवने संन्यासियु.” [^bmr_12_237_237_5]
+
+[^bmr_12_237_237_5]: प्रहीणकोशो (बारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरोषमोहः समलोष्टकाञ्चनः  
@@ -953,6 +1143,11 @@ A person in the observance of the fourth mode of life wanders on the earth like 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ऐसे संन्यासीको रोष और मोह नहीं छू सकते। वह मिट्‌टीके ढेले और सोनेको समान समझता है। पाँच कोशोंका अभिमान त्याग देता है और संधि-विग्रह तथा निन्दा-स्तुतिसे रहित हो जाता है। उसकी दृष्टिमें न कोई प्रिय होता है न अप्रिय। वह संन्यासी उदासीनकी भाँति सर्वत्र विचरता रहता है॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि शुकानुप्रश्न ऎन्नुव इन्नूरामूवत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

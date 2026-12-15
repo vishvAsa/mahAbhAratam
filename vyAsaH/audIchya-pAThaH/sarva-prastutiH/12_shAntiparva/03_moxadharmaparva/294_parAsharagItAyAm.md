@@ -14,6 +14,11 @@ title_full = "294 पराशरगीता—ब्राह्मण और 
 
 पराशरगीता—ब्राह्मण और शूद्रकी जीविका, निन्दनीय कर्मोंके त्यागकी आज्ञा, मनुष्योंमें आसुरभावकी उत्पत्ति और भगवान् शिवके द्वारा उसका निवारण तथा स्वधर्मके अनुसार कर्तव्यपालनका आदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्राह्मणादि वर्णगळ जीविकॆ, मनुष्यरल्लि असुरीभावद प्रादुर्भाव, शिवनिंद अदर निवारणॆ, स्वधर्म परिपालनॆ (1-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +38,13 @@ title_full = "294 पराशरगीता—ब्राह्मण और 
 <details><summary>Ganguli</summary>
 
 "Parasara said, 'The lowest order, it is proper, should derive their sustenance from the three other orders. Such service, rendered with affection and reverence, makes them righteous.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पराशरनु हेळिदनु: “विप्रनल्लि प्रतिग्रहिसिद, क्षत्रियनल्लि शस्त्रदिंद गॆद्द, वैश्यनल्लि न्यायार्जितवाद मत्तु शूद्रनल्लि शुश्रूषॆयिंद गळिसिद धनवु अल्पवादरू प्रशंसनीयवागिरुत्तदॆ. इवुगळन्नु धर्मकार्यगळिगॆ बळसिदरॆ महाफलवु दॊरॆयुत्तदॆ. [^bmr_12_283_283_1]
+
+[^bmr_12_283_283_1]: युधि निर्जिताः (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +81,11 @@ _पराशरजी कहते हैं—_ राजन्! ब्रा�
 If the ancestors of any Sudra were not engaged in service, he should not still engage himself in any other occupation (than service).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूरु वर्णदवरन्नु नित्यवू शुश्रूषॆमाडुववनन्नु शूद्र ऎन्नुत्तारॆ. तन्न वृत्तियन्नु नडॆसिकॊंडु होगलु आगदे इद्दाग ब्राह्मणनु क्षत्रधर्म अथवा वैश्यधर्मद वृत्तियन्नु कैगॊंडरॆ पतितनागुवुदिल्ल. आदरॆ ब्राह्मणनु शूद्रकर्मदिंद पतितनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यं त्रयाणां वर्णानां शुश्रूषुः शूद्र उच्यते ॥ २ ॥  
@@ -103,6 +120,11 @@ If the ancestors of any Sudra were not engaged in service, he should not still e
 Truly, he should apply himself to service as his occupation. In my opinion, it is proper for them to associate, under all circumstances, with good men devoted to righteousness, but never with those that are wicked. As in the Eastern hills, jewels and metals blaze with greater splendour in consequence of their adjacence to the Sun, even so the lowest order blazes with splendour in consequence of their association with the good. A piece of white cloth assumes that hue with which it is dyed. Even such is the case with Sudras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शूद्रनिगॆ सेवावृत्तियिंद जीवनवन्नु नडॆसलु साध्यवागदे इद्दाग तन्न जीविकॆगागि व्यापार, पशुपालनॆ मत्तु शिल्पगळन्नु अवलंबिसबहुदॆंदु शास्त्रगळु हेळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाणिज्यं पाशुपाल्यं च तथा शिल्पोपजीवनम्।  
@@ -128,6 +150,11 @@ Truly, he should apply himself to service as his occupation. In my opinion, it i
 <details><summary>Ganguli</summary>
 
 Hence also, one should attach oneself to all good qualities but never to qualities that are evil.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेषवन्नु धरिसि रंगमंटपदल्लि कुणियुवुदु, वेषगळन्नु धरिसि अदरिंदले जीवन नडॆसुवुदु, मद्य-मांसगळिंद जीवन नडॆसुवुदु, लोह मत्तु चर्मगळन्नु माराटमाडुवुदु – मॊदलाद लोकदल्लि अति निंदनीयवाद कर्मगळन्नु - हिंदिनिंद नडॆदुकॊंडु बंदिद्दरू – माडबारदु. ई वृत्तिगळु हिंदिनिंद नडॆदुकॊंडु बंदिद्दरू अवन्नु त्यजिसिदरॆ महाधर्मवुंटागुत्तदॆ ऎंदु श्रुतिगळु हेळुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -157,6 +184,11 @@ Hence also, one should attach oneself to all good qualities but never to qualiti
 The life of human beings in this world is fleeting and transitory.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोकविख्यात यशस्वी पुरुषनु मददिंद अथवा लोभदिंद पापकर्मगळन्नु माडिदरॆ अदु इतरर आचरणॆगॆ योग्यवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संसिद्धः पुरुषो लोके यदाचरति पापकम्।  
@@ -177,6 +209,11 @@ The life of human beings in this world is fleeting and transitory.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ प्रजॆगळु हॆच्चागि दांतरू धर्मप्रधानरू आगिद्दु न्यायधर्मगळंतॆये नडॆदुकॊळ्ळुत्तिद्दरु मत्तु आग धिक्कारवॆंब दंडशासनवे साकागुत्तित्तु ऎंदु पुराणगळल्लि केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रूयन्ते हि पुराणेषु प्रजा धिग्दण्डशासनाः।  
@@ -196,6 +233,11 @@ The life of human beings in this world is fleeting and transitory.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! इल्लि मनुष्यरिगॆ सदा धर्मवे प्रशस्तवागिदॆ. धर्मवृद्ध नररु भुवियल्लि सद्गुणगळन्ने आश्रयिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -220,6 +262,11 @@ The life of human beings in this world is fleeting and transitory.
 <details><summary>Ganguli</summary>
 
 That wise man who, in happiness as also in misery, achieves only what is good, is regarded as a true observer of the scriptures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! जनाधिप! अंतह धर्मवन्नु असुररु सहिसदादरु. क्रमशः अवरु वृद्धिहॊंदि प्रजॆगळन्नु आवेशिसिकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -247,6 +294,11 @@ That wise man who, in happiness as also in misery, achieves only what is good, i
 That man who is endued with intelligence would never do an act which is dissociated from virtue, however high may the advantages be of that act.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंतह प्रजॆगळल्लि धर्मनाशकवाद दर्पवु हुट्टिकॊंडितु. अनंतर दर्पात्मराद अवरल्लि पुनः क्रोधवु हुट्टिकॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तासां दर्पः समभवत् प्रजानां धर्मनाशनः।  
@@ -266,6 +318,11 @@ That man who is endued with intelligence would never do an act which is dissocia
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! क्रोधदिंद अभिभूतराद अवरल्लि लज्जायुक्तवाद सदाचारवू लुप्तवायितु. संकोचवे इल्लद अवरल्लि मोहवुंटायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +349,11 @@ That man who is endued with intelligence would never do an act which is dissocia
 Indeed, such an act is not regarded as truly beneficial.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मोहवशराद अवरु हिंदिनंतॆ नोडुत्तिरलिल्ल. परस्पररन्नु तुळियुत्ता तम्मदे सुखवन्नु हॆच्चिसिकॊळ्ळतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मोहपरीतास्ता नापश्यन्त यथा पुरा।  
@@ -312,6 +374,11 @@ Indeed, such an act is not regarded as truly beneficial.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दिग्दंडवु अंथवरन्नु सन्मार्गक्कॆ तरलु असमर्थवायितु. जनरु देवतॆगळन्नू ब्राह्मणरन्नू अपमानिसतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ताः प्राप्य तु स धिग्दण्डो न कारणमतोऽभवत्।  
@@ -331,6 +398,13 @@ Indeed, such an act is not regarded as truly beneficial.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदे समयदल्लि देवतॆगळु देववर वीर बहुरूप गणाधिप शिववन्नु शरणु हॊक्करु. [^bmr_12_283_283_2]
+
+[^bmr_12_283_283_2]: गुणाधिकम् (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -357,6 +431,11 @@ Indeed, such an act is not regarded as truly beneficial.
 That lawless king who, snatching thousands of kine from their lawful owners, gives them away (unto deserving persons), acquires no fruit (from that act of giving) beyond an empty sound (expressive of the act he does).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळ मूलक तेजस्सन्नु वृद्धिपडिसिकॊंड शिवनु आग ऒंदे बाणदिंद मूरु पुरगळ समेत आकाशदल्लि संचरिसुत्तिद्द असुररन्नु भूमिय मेलॆ बीळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन स्म ते गगनगाः सपुराः पातिताः क्षितौ।  
@@ -376,6 +455,11 @@ That lawless king who, snatching thousands of kine from their lawful owners, giv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळिगॆ भयवन्नुंटुमाडुत्तिद्द, आ भीम भीमपराक्रमि असुरर अधिपतियु शूलपाणियिंद हतनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -402,6 +486,13 @@ That lawless king who, snatching thousands of kine from their lawful owners, giv
 On the other hand, he incurs the sin of theft.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ असुराधिपनु हतनागलु प्रजॆगळु तम्म पूर्व स्वभाववन्नु पडॆदुकॊंडरु. हिंदिनंतॆये वेद-शास्त्रगळंतॆ नडॆदुकॊळ्ळतॊडगिदरु. [^bmr_12_283_283_3]
+
+[^bmr_12_283_283_3]: कप्रापद्यंत (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् हतेऽथ स्वं भावं प्रत्यपद्यन्त मानवाः।  
@@ -421,6 +512,11 @@ On the other hand, he incurs the sin of theft.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर दिवियल्लि वासवनन्नु देवतॆगळ राज्यदल्लि अभिषेकिसि सप्तर्षिगळु तावे नरर दंढधारिगळादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -447,6 +543,11 @@ On the other hand, he incurs the sin of theft.
 The Self-born at first created the Being called Dhatri held in universal respect. Dhatri created a son who was engaged in upholding all the worlds. Worshipping that deity, the Vaisya employs himself, for the means of his support, in agriculture and the rearing of cattle. The Kshatriyas should employ themselves in the task of protecting all the other classes. The Brahmanas should only enjoy. As regards the Sudras, they should engage themselves in the task of humbly and honestly collecting together the articles that are to be offered in sacrifices, and in cleaning altars and other places where sacrifices are to be performed. If each order acts in this way, righteousness would not suffer any diminution.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सप्तर्षिगळ शासनद नंतर विपृथु ऎंब हॆसरिनवनु पार्थिवनादनु. क्षत्रिय राजरु बेरॆ बेरॆ मंडलगळल्लि शासन माडतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्तर्षीणामथोर्ध्वं च विपृथुर्नाम पार्थिवः।  
@@ -470,6 +571,11 @@ The Self-born at first created the Being called Dhatri held in universal respect
 <details><summary>Ganguli</summary>
 
 If righteousness is preserved in its entirety, all creatures inhabiting the earth would be happy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाकुलगळल्लि हुट्टिद्द अवरल्लि हिंदिनंतॆये नडॆदुकॊळ्ळुववरिद्दरु. आदरू असुरभाववु अवर हृदयदिंद संपूर्णवागि होगिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -499,6 +605,11 @@ Beholding the happiness of all creatures on earth, the deities in heaven become 
 Similarly, the Brahmana that is employed in studying the scriptures, the Vaisya that is engaged in earning wealth, and the Sudra that is always engaged in serving the three other classes with concentrated attention, become objects of respect. By conducting themselves in the other ways, O chief of men, each order is said to fall away from virtue. Keeping aside gifts by thousands, even twenty cowries that one may give painfully, having earned them righteously, will be productive of the great benefit. Those persons, O king, who make gifts unto Brahmanas after reverencing them duly, reap excellent fruits commensurate with those gifts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद भीमविक्रमिगळागिद्द आ पार्थिवरु हृदयांतर्गतवागिद्द असुरभावदल्लिये इद्दुकॊंडु असुरोचित कर्मगळन्ने माडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् तेनैव भावेन सानुषङ्गेण पार्थिवाः।  
@@ -518,6 +629,11 @@ Similarly, the Brahmana that is employed in studying the scriptures, the Vaisya 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूर्खराद अंतर नररु ईगलू असुरभावदल्लिये सुस्थिररागिद्दारॆ. अदन्ने स्थापिसुत्तिद्दारॆ. अदन्ने प्रीतिसुत्तिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -544,6 +660,11 @@ Similarly, the Brahmana that is employed in studying the scriptures, the Vaisya 
 That gift is highly prized which the donor makes after seeking out the donee and honouring him properly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आदुदरिंद शास्त्रतः योचिसि नानु निनगॆ इदन्नु हेळुत्तिद्देनॆ. उत्तम सिद्धियुंटागुव कर्मगळन्ने माडबेकु. हिंसात्मक कर्मगळन्नु त्यजिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादहं ब्रवीमि त्वां राजन् संचिन्त्य शास्त्रतः।  
@@ -563,6 +684,11 @@ That gift is highly prized which the donor makes after seeking out the donee and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विचक्षणनु धर्मसंकर क्रमदल्लि संपादिसिद द्रव्यवन्नु धर्मार्थक्कॆ उपयोगिसबारदु. अन्यायदिंद संपादिसिद धनवु कल्याणकारियागुवुदिल्ल ऎंदिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -589,6 +715,11 @@ That gift is highly prized which the donor makes after seeking out the donee and
 That gift is middling which the donor makes upon solicitation. That gift, however, which is made contemptuously and without any reverence, is said to be very inferior (in point of merit). Even this is what those utterers of the truth, viz., the sages, say. While sinking in this ocean of life, man should always seek to cross that ocean by various means. Indeed, he should so exert himself that he might be freed from the bonds of this world. The Brahmana shines by self restraint; the Kshatriya by victory; the Vaisya by wealth; while the Sudra always shines in glory through cleverness in serving (the three other orders).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनू कूड न्यायविधदल्लिये धनवन्नु संग्रहिसुत्ता, जितेंद्रिय क्षत्रियनू, प्रियबांधवनू आगि प्रजॆगळु-सेवकरु मत्तु पुत्ररन्नु स्वधर्मदिंद परिपालिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वमेवंविधो दान्तः क्षत्रियः प्रियबान्धवः।  
@@ -608,6 +739,11 @@ That gift is middling which the donor makes upon solicitation. That gift, howeve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इष्टानिष्टगळन्नु मत्तु वैर-सौहार्दतॆगळन्नु पडॆदुकॊळ्ळुत्ता ई जीववु अनेक सहस्र जन्मगळन्नु कळॆदिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -635,6 +771,11 @@ That gift is middling which the donor makes upon solicitation. That gift, howeve
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद निनगॆ सद्गुणगळल्लिये अनुरागवुंटागलि. दोषगळल्लि ऎंदू अनुरागविल्लदिरलि. निर्गुणनाद दुर्बुद्धियु तनगॆ ताने शत्रुवॆंदु हेळिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् गुणेषु रज्येथा मा दोषेषु कथंचन।  
@@ -654,6 +795,11 @@ That gift is middling which the donor makes upon solicitation. That gift, howeve
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! धर्माधर्मगळु केवल मनुष्यरल्लि मात्र इरुत्तदॆ. मनुष्यरल्लि धर्माधर्मगळु इरुवंतॆ अन्य प्राणिगळल्लि इरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -675,6 +821,11 @@ That gift is middling which the donor makes upon solicitation. That gift, howeve
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मशील विद्वांस नरनु – इल्लिय सुखदल्लि अपेक्षॆयुळ्ळवनागिरलि अथवा अपेक्षॆयिल्लदवनागिरलि – सदा लोकदल्लि ऎल्लरन्नू आत्मभावदिंद काणुत्ता हिंसिसदे इरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मशीलो नरो विद्वानीहकोऽनीहकोऽपि वा।  
@@ -695,6 +846,11 @@ That gift is middling which the donor makes upon solicitation. That gift, howeve
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यार मनस्सु कामनॆगळु मत्तु पूर्वजन्मद वासनॆगळन्नु कळॆदुकॊंडु मिथ्याभाव रहितवागिरुवुदो अवनु सदा कल्याणवन्नु हॊंदुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा व्यपेतहृल्लेखं मनो भवति तस्य वै।  
@@ -704,6 +860,11 @@ That gift is middling which the donor makes upon solicitation. That gift, howeve
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जब मनुष्यका मन कामना और कर्म-संस्कारोंसे रहित हो जाता है तथा वह मिथ्याचारसे रहित हो जाता है, उस समय उसे कल्याणकी प्राप्ति होती है॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि पराशरगीता ऎन्नुव इन्नूराऎंभत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

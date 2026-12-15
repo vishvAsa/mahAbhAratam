@@ -144,6 +144,11 @@ title_full = "038 युधिष्ठिरका शिशुपालको 
 
 युधिष्ठिरका शिशुपालको समझाना और भीष्मजीका उसके आक्षेपोंका उत्तर देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनु शिशुपालनन्नु तडॆयुवुदु (1-5). भीष्मनु कृष्णन गण्यतॆयन्नु प्रतिपादिसुवुदु (6-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -162,6 +167,11 @@ title_full = "038 युधिष्ठिरका शिशुपालको 
 <details><summary>Ganguli (vv. 1–2)</summary>
 
 "Vaisampayana said,--Then the king Yudhishthira hastily ran after Sisupala and spoke unto him sweetly and in a conciliating tone the following words,--'O lord of earth, what thou hast said is scarcely proper for thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग राजा युधिष्ठिरनु शिशुपालनल्लिगॆ धाविसि ई मधुर सांत्वन पूर्वक मातुगळन्नु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -188,6 +198,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“महीपाल! नीनु हीगॆ मातनाडुवुदु सरियल्ल. राजन्! हीगॆ मातनाडुवुदु अति दॊड्ड अधर्म, निरर्थक कॊच्चिकॊळ्ळुव मातुगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -219,6 +234,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 O king, it is highly sinful and needlessly cruel.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! भीष्म शांतनवनु ऎंदू परम धर्मवन्नु तप्पु तिळियलार. आदुदरिंद सुम्मने अवनन्नु तॆगळबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि धर्मं परं जातु नावबुध्येत पार्थिवः।  
@@ -247,6 +267,11 @@ O king, it is highly sinful and needlessly cruel.
 <details><summary>Ganguli</summary>
 
 Insult not Bhishma, O king, by saying that he doth not know what virtue is.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निनगिंतलू हिरियराद बहळष्टु महीपालरिद्दारॆ नोडु. अवरॆल्लरू कृष्णन पूजॆगॆ अनुमतियन्नित्तिद्दारॆ. नीनू कूड अवरंतॆ इदन्नु सहिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -280,6 +305,11 @@ Insult not Bhishma, O king, by saying that he doth not know what virtue is.
 Behold, these many kings, older than thou art, all approve of the worship offered unto Krishna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चेदिपते! भीष्मनु निजवागियू मत्तु संपूर्णवागि कृष्णनन्नु तिळिदिद्दानॆ. अवन कुरितु ई कौरवनिगॆ तिळिदष्टु निनगॆ तिळिदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेद तत्त्वेन कृष्णं हि भीष्मश्चेदिपते भृशम्।  
@@ -304,6 +334,11 @@ Behold, these many kings, older than thou art, all approve of the worship offere
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “लोकदल्लि ऎल्लरिगिंथलू हिरियनाद कृष्णनिगॆ गौरविसुवुदन्नु तिरस्करिसुववनिगॆ यावुदे रीतिय सभ्यतॆयन्नु तोरिसबारदु मत्तु अंथवनु सांत्वनक्कॆ अर्हनल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -330,6 +365,11 @@ _भीष्मजीने कहा—_ धर्मराज! भगवा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियनन्नु गॆद्दु अवनन्नु सॆरॆहिडिदु नंतर बिडुगडॆ माडुव रणश्रेष्ठ क्षत्रियनु अवनिगॆ गुरुवॆनिसिकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियः क्षत्रियं जित्वा रणे रणकृतां वरः।  
@@ -355,6 +395,11 @@ _भीष्मजीने कहा—_ धर्मराज! भगवा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई सात्वती पुत्रन तेजस्सिनिंद युद्धदल्लि सोलदे इद्द याव महीपालनन्नू नानु इल्लि नॆरॆदिरुव राजरल्लि नोडिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्यां हि समितौ राज्ञामेकमप्यजितं युधि।  
@@ -374,6 +419,11 @@ _भीष्मजीने कहा—_ धर्मराज! भगवा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अच्युतनु केवल नम्मिंद मात्र पूजार्हनल्ल.  जनार्दननु मूरु लोकगळिंदलू अर्चनीय.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +450,11 @@ _भीष्मजीने कहा—_ धर्मराज! भगवा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बहळष्टु क्षत्रियर्षभरु युद्धदल्लि कृष्णनिंद पराजयगॊंडिद्दारॆ. सर्व जगत्तू ऒंदागि वार्ष्णेयनन्ने आधरिसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णेन हि जिता युद्धे बहवः क्षत्रियर्षभाः।  
@@ -425,6 +480,11 @@ _भीष्मजीने कहा—_ धर्मराज! भगवा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद वृद्धर समक्षमदल्लियू कृष्णनन्ने अर्चिसुत्तेवॆ. बेरॆ यारन्नू अल्ल. ई रीति मातनाडलु नीनु अर्हनल्ल. ई रीतिय योचनॆयन्नु तॆगॆदुहाकु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् सत्स्वपि वृद्धेषु कृष्णमर्चाम नेतरान्।  
@@ -445,6 +505,11 @@ _भीष्मजीने कहा—_ धर्मराज! भगवा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नानु बहळष्टु ज्ञान वृद्धर सेवॆ माडिद्देनॆ. अवरे हेळिदंतॆ ई शौरियु संतर बहुमतदल्लि याव गुणगळु श्रेष्ठवॆंदु परिगणिसल्पडुत्तवॆयो आ ऎल्ल गुणगळु समागतवागिरुव गुणवंतनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +543,11 @@ _भीष्मजीने कहा—_ धर्मराज! भगवा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎष्टो बारि मत्तु बहळष्टु रीतिगळल्लि जनरु ई धीमंतनु जन्मप्रभृति माडिद कार्यगळ बग्गॆ हेळिद्दुदन्नु केळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्माण्यपि च यान्यस्य जन्मप्रभृति धीमतः ॥ १३ ॥  
@@ -509,6 +579,11 @@ _भीष्मजीने कहा—_ धर्मराज! भगवा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चेदिराज! केवल अवनिगिष्टवादुदन्नु माडलॆंदागली अथवा अवनॊडनॆ नमगिरुव संबंधदिंदागली, अथवा अवनिंद नमगॆ एनो लाभ दॊरॆयबेकॆंदागली नावु जनार्दननन्नु पुरस्करिसलिल्ल. भूमिय सद्भावरिंद पूजितनाद भूमिय सुखवॆल्लवन्नू नीडबल्ल इवनन्नु नावु अवन यशस्सु, शौर्य, मत्तु विजयगळन्नु तिळिदे पूजिसिद्देवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -544,6 +619,11 @@ _भीष्मजीने कहा—_ धर्मराज! भगवा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎष्टे सण्णवरिरलि यारन्नू बिडदे ऎल्लरन्नू परिशीलिसिद्देवॆ मत्तु गुणगळल्लि वृद्धरादवरल्लि हरिये अर्चनॆगॆ अर्हनॆंदु नम्म मत.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यशः शौर्यं जयं चास्य विज्ञायार्चां प्रयुञ्ज्महे।  
@@ -569,6 +649,11 @@ _भीष्मजीने कहा—_ धर्मराज! भगवा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजरल्लि इवने ज्ञानवृद्ध. क्षत्रियरल्लि अधिक बलवुळ्ळवनु इवनु. इवॆरडू पूजार्ह गुणगळु गोविंदनल्लिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -621,6 +706,11 @@ _भीष्मजीने कहा—_ धर्मराज! भगवा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वेदवेदांग विज्ञानवन्नू मत्तु अप्यमित बलवन्नु ई लोकद याव मनुष्यनु ताने केशवनष्टु विशिष्टवागि हॊंदिद्दानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदवेदाङ्गविज्ञानं बलं चाभ्यधिकं तथा।  
@@ -640,6 +730,11 @@ _भीष्मजीने कहा—_ धर्मराज! भगवा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दान, दाक्ष्य, शिक्षण, शौर्य, विनयतॆ, कीर्ति, उत्तम बुद्धि, सन्नति, श्री, धृति, तुष्टि, मत्तु पुष्टिगळु निरंतरवागि अच्युतनल्लिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,6 +767,11 @@ _भीष्मजीने कहा—_ धर्मराज! भगवा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद ई सर्वसंपन्न, आचार्य, तंदॆ, गुरु, अर्चनार्ह मत्तु अर्चितनन्नु अर्चिसबेकु ऎन्नुवुदक्कॆ नीवॆल्लरू सम्मतियन्नु नीडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमिमं गुणसम्पन्नमार्यं च पितरं गुरुम्।  
@@ -703,6 +803,11 @@ _भीष्मजीने कहा—_ धर्मराज! भगवा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऋत्विग, गुरु, विवाहक्कॆ योग्य, स्नातक, नृपति, प्रियकर इवरॆल्लरू हृषीकेशनल्लिये इवॆ. आदुदरिंद अच्युतनन्नु अर्चिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋत्विग् गुरुस्तथाऽऽचार्यः स्नातको नृपतिः प्रियः।  
@@ -732,6 +837,11 @@ _भीष्मजीने कहा—_ धर्मराज! भगवा�
 <details><summary>Ganguli (vv. 23–27)</summary>
 
 It behoveth thee to bear it patiently like them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोकगळ उत्पत्ति मत्तु लयगळिगॆ कृष्णने कारण. ई विश्व मत्तु अदरल्लिरुववु कृष्णनिगॆ समर्पितवॆंदे सृष्ठिसल्पट्टिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -765,6 +875,11 @@ It behoveth thee to bear it patiently like them.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इवने ई प्रकृतिय अव्यक्त मत्तु सनातन कर्त, आदुदरिंद अच्युतनु सर्व भूतगळिगू हिरियवनु मत्तु वृद्धनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष प्रकृतिरव्यक्ता कर्ता चैव सनातनः।  
@@ -789,6 +904,11 @@ It behoveth thee to bear it patiently like them.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धि, मनस्सु, महान् वायु, तेजस्सु, नीरु, आकाश, महि मत्तु चतुर्विध भूतगळल्लॆवू कृष्णनल्लिये इवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -820,6 +940,13 @@ It behoveth thee to bear it patiently like them.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदित्य, चंद्रम, नक्षत्रगळु, ग्रहगळु, दिक्कुगळु, उपदिक्कुगळु ऎल्लवू कृष्णनल्लिये इवॆ[^bmr_02_035_35_1].
+
+[^bmr_02_035_35_1]: दक्षिणात्य कुंभकोण संपुटदल्लि भीष्मनु श्रीकृष्णन देवत्ववन्नु प्रतिपादिसिदुदर कुरिताद सुमारु 700 श्लोकगळिवॆ. इवुगळन्नु परिशिष्ठदल्लि नीडलागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -13366,6 +13493,11 @@ This Sisupala is a mere boy and hence he knoweth not Krishna, and ever and every
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई शिशुपालनु कृष्णनु ऎल्लॆल्लियू ऎल्ल कालदल्लियु इरुववनॆंदु तिळियद दड्ड पुरुष. आदुदरिंदले अवनु हीगॆ मातनाडुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं तु पुरुषो बालः शिशुपालो न बुध्यते।  
@@ -13390,6 +13522,11 @@ This Sisupala is a mere boy and hence he knoweth not Krishna, and ever and every
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याकॆंदरॆ धर्मनिष्ठ मतिवंत मनुष्यरु मात्र धर्मवेनॆंदु तिळियबल्लरु. ई चेदिराजनु अंथवनल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -13416,6 +13553,11 @@ This Sisupala is a mere boy and hence he knoweth not Krishna, and ever and every
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लिरुव याव महात्म वृद्ध अथवा बालक पार्थिवनु कृष्णनु पूजॆगर्हनॆंदु ऒप्पिकॊळ्ळुवुदिल्ल? अथवा यारु तानॆ अवनन्नु पूजिसुवुदिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सवृद्धबालेष्वथवा पार्थिवेषु महात्मसु ।  
@@ -13436,6 +13578,11 @@ This Sisupala is a mere boy and hence he knoweth not Krishna, and ever and every
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई पूजॆयु दुष्कृतवॆंदु शिशुपालनु तिळिदरॆ, दुष्कृतगळिगॆ हेगॆ प्रतिक्रयिसबेको हागॆये माडलि!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैनां दुष्कृतां पूजां शिशुपालो व्यवस्यति।  
@@ -13445,6 +13592,11 @@ This Sisupala is a mere boy and hence he knoweth not Krishna, and ever and every
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यदि शिशुपाल इस पूजाको अनुचित मानता है, तो अब उस अनुचित पूजाके विषयमें उसे जो उचित जान पड़े, वैसा करे॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि अर्घाभिहरणपर्वदल्लि भीष्मवाक्य ऎन्नुव मूवत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

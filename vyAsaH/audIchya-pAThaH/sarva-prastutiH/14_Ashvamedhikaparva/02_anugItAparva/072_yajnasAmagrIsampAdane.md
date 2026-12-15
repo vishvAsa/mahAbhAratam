@@ -14,6 +14,11 @@ title_full = "072 व्यासजीकी आज्ञासे अश्व
 
 व्यासजीकी आज्ञासे अश्वकी रक्षाके लिये अर्जुनकी, राज्य और नगरकी रक्षाके लिये भीमसेन और नकुलकी तथा कुटुम्ब-पालनके लिये सहदेवकी नियुक्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+यज्ञसामग्रिगळन्नु ऒंदुगूडिसिदुदु (1-11). व्यासनॊंदिगॆ समालोचनॆगैदु युधिष्ठिरनु अर्जुननन्नु अश्वानुसरणॆगॆ कळुहिसिदुदु (12-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "072 व्यासजीकी आज्ञासे अश्व
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Thus addressed by Krishna, Yudhishthira, the son of Dharma, endued with great intelligence, saluted Vyasa and said these words: 'Do thou cause me to be initiated when the proper hour, as thou truly knowest, comes for that rite. This my sacrifice is entirely dependent on thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कृष्णनु हीगॆ हेळलु धर्मपुत्र युधिष्ठिरनु मेधावी व्यासनन्नु करॆयिसि ई मातुगळन्नाडिदनु:
+
+“हयमेधक्कॆ तत्त्वतः याव कालवु सरियॆंदु निमगॆ तिळिदिदॆयो आग ननगॆ यज्ञदीक्षॆयन्नु नीडिरि. ई क्रतुवु निम्मन्ने अवलंबिसिदॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +85,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vyasa said, 'Myself, O son of Kunti, and Paila and Yajnavalkya, shall without doubt, achieve every rite at the proper time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “कौंतेय! कालवु सन्निहितवादॊडनॆये नानु पैल मत्तु याज्ञवल्क्यने मॊदलादवरिंद यज्ञविधानवन्नु नडॆसिकॊडुत्तेनॆ. अदरल्लि संशयविल्लदिरलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं पैलोऽथ कौन्तेय याज्ञवल्क्यस्तथैव च।  
@@ -96,6 +113,11 @@ _व्यासजीने कहा—_ कुन्तीनन्दन! �
 <details><summary>Ganguli</summary>
 
 The rite of initiating thee will be performed on the day of full moon belonging to the month of Chaitra. Let all the necessaries of the sacrifice, O foremost of men, be got ready.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! बरुव चैत्र शुद्ध पूर्णिमॆयंदु निन्न दीक्षॆयु नडॆयुत्तदॆ. यज्ञार्थक्कागि सामग्रिगळन्नु संग्रहिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -129,6 +151,11 @@ The rite of initiating thee will be performed on the day of full moon belonging 
 Let Sutas well-versed in the science of horses, and let Brahmanas also possessed of the same lore, select, after examination, a worthy horse in order that thy sacrifice maybe completed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न यज्ञसिद्धिगागि अश्वविद्यॆयन्नु तिळिद सूतरु मत्तु विप्ररु पवित्र कुदुरॆयन्नु गुरुतिसलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वविद्याविदश्चैव सूता विप्राश्च तद्विदः।  
@@ -148,6 +175,11 @@ Let Sutas well-versed in the science of horses, and let Brahmanas also possessed
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! यथाशास्त्रवागि अदन्नु बिट्ट नंतर अदु सागरवन्ने वस्त्रवागुळ्ळ पृथ्वियल्लि निन्न यशस्सु-हॆसरन्नु वर्धिसुत्ता सुत्ताडलि!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -177,6 +209,11 @@ Let Sutas well-versed in the science of horses, and let Brahmanas also possessed
 <details><summary>Ganguli</summary>
 
 Loosening the animal according to the injunctions of the scriptures, let him wander over the whole Earth with her belt of seas, displaying thy blazing glory, O king!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजेंद्र! हीगॆ हेळलु पृथिवीपति पांडवनु ब्रह्मवादियु हेळिदंतॆ ऎल्लवन्नू माडिदनु. राजेंद्र! सकल सामग्रिगळन्नू संग्रहिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -212,6 +249,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 "Vaisampayana continued, 'Thus addressed (by the Rishi), Yudhishthira, the son of Pandu, that lord of Earth, answered,--'So be it!'--and then, O monarch, he accomplished all that that utterer of Brahma had directed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सामग्रिगळन्नु ऒट्टुगूडिसिकॊंडु नृप धर्मात्मजनु अमेयात्मा कृष्णद्वैपायननिगॆ निवेदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्भाराश्चैव राजेन्द्र सर्वे संकल्पिताऽभवन्।  
@@ -242,6 +284,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 <details><summary>Ganguli</summary>
 
 All the articles necessary for the sacrifice, O king, were duly procured.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग महातेजस्वी व्यासनु नृप धर्मात्मजनिगॆ हेळिदनु: “यथाकालदल्लि यथायोगदल्लि निनगॆ दीक्षॆयन्नु नीडलु सिद्धरिद्देवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -275,6 +322,11 @@ All the articles necessary for the sacrifice, O king, were duly procured.
 The royal son of Dharma, possessed of immeasurable soul, having procured all the necessaries, informed the Island-born Krishna of it. Then Vyasa of great energy said unto the royal son of Dharma,--'As regards ourselves, we are all prepared to initiate thee in view of the sacrifice. Let the Sphya and the Kurcha and all the other articles that, O thou of Kuru's race, may be needed for thy sacrifice, be made of gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव! नीनु सुवर्णमय स्फ्यशवन्नू कूर्चवन्नू माडिसु. बेरॆ यावुदर अवश्यकतॆयिदॆयो अवुगळॆल्लवन्नु सुवर्णदल्लि माडिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्फ्यश्च कूर्चश्च सौवर्णो यच्चान्यदपि कौरव ॥ १० ॥  
@@ -305,6 +357,11 @@ The royal son of Dharma, possessed of immeasurable soul, having procured all the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! इंदु यथाक्रमवागि अश्ववन्नु भूमिय मेलॆ संचरिसलु बिट्टुबिडु. चॆन्नागि रक्षिसल्पट्टु अदु यथाशास्त्रवागि संचरिसलि!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -354,6 +411,13 @@ Let the horse also be loosened today, for roaming on the Earth, agreeably to the
 "Yudhishthira said, 'Let arrangements be made by thee, O regenerate one, about loosening this horse for enabling it to wander over the Earth at its will. It behoveth thee, O ascetic, to say who will protect this steed while roaming over the Earth freely according to its will.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “ब्रह्मन्! ई अश्ववन्नु नानु बिट्टिद्देनॆ. इदु मनबंदंतॆ इडी भूमियन्नु सुत्ताडुत्तदॆ. इदर कुरितु नीवु ननगॆ सलहॆयन्नु नीडबेकु.
+
+मुने! भूमियन्नु सुत्ताडुत्ता बेकादल्लि होगुव ई तुरगवन्नु यारु रक्षिसबेकु ऎन्नुवुदन्नु नीवु हेळबेकु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयमश्वो यथा ब्रह्मन्नुत्सृष्टः पृथिवीमिमाम्।  
@@ -397,6 +461,11 @@ _युधिष्ठिरने कहा—_ ब्रह्मन्! य�
 "Vaisampayana continued, 'Thus addressed (by king Yudhishthira), O monarch, the Island-born Krishna said,--'He who is born after Bhimasena, who is the foremost of all bowmen, who is called Jishnu, who is endued with great patience and capable of overcoming all resistance,--he will protect the horse. That destroyer of the Nivatakavachas is competent to conquer the whole Earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजेंद्र! इदक्कॆ कृष्णद्वैपायननु हेळिदनु: “भीमसेनन तम्म, सर्वधनुष्मतरल्लि श्रेष्ठ, जिष्णु सहनशील धैर्यवंत अर्जुननु इदन्नु रक्षिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स तु राजेन्द्र कृष्णद्वैपायनोऽब्रवीत्।  
@@ -418,6 +487,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निवातकवचरन्नु संहरिसिद इवनु भूमियन्ने गॆल्ललु शक्तनागिद्दानॆ. अवनल्लि दिव्यास्त्रगळिवॆ. दिव्य कवचविदॆ. मत्तु दिव्यवाद धनुस्सू-भत्तळिकॆगळू इवॆ. अवने ई कुदुरॆयन्नु अनुसरिसि होगुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -450,6 +524,11 @@ _वैशम्पायनजी कहते हैं—_ राजेन्
 In him are all celestial weapons. His body is like that of a celestial in its powers of endurance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपश्रेष्ठ! धर्मार्थकुशलनू सर्वविद्याविशारदनू आद अवने यथाशास्त्रवागि ई कुदुरॆयन्नु तिरुगाडिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि धर्मार्थकुशलः सर्वविद्याविशारदः।  
@@ -473,6 +552,11 @@ In him are all celestial weapons. His body is like that of a celestial in its po
 <details><summary>Ganguli</summary>
 
 His bow and quivers are celestial. Even he will follow this horse.--He is well versed in both Religion and wealth. He is a master of all the sciences. O foremost of kings, he will agreeably to the scriptures, cause the steed to roam and graze at its will. This mighty-armed prince, of dark complexion, is endued with eyes resembling the petals of the lotus. That hero, the father of Abhimanyu, will protect the steed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजपुत्र महाबाहु श्यामवर्णि राजीवलोचन अभिमन्युविन तंदॆ ई वीरने इदन्नु अनुसरिसि होगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -500,6 +584,11 @@ His bow and quivers are celestial. Even he will follow this horse.--He is well v
 Bhimasena also is endued with great energy. The son of Kunti is possessed of immeasurable might. He is competent to protect the kingdom, aided by Nakula, O monarch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! तेजस्वी कौंतेय अमितविक्रमि भीमसेन मत्तु नकुलरु राष्ट्रवन्नु रक्षिसलु समर्थरागिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनोऽपि तेजस्वी कौन्तेयोऽमितविक्रमः ।  
@@ -525,6 +614,11 @@ Bhimasena also is endued with great energy. The son of Kunti is possessed of imm
 Possessed of great intelligence and fame, Sahadeva will, O thou of Kuru's race, duly attend to all the relatives that have been invited to thy capital.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! बुद्धिमान् महायशस्वि सहदेवनादरो कुटुंबरक्षणॆय सलुवागि समस्त कार्यगळन्नू कैगॊळ्ळुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवस्तु कौरव्य समाधास्यति बुद्धिमान्।  
@@ -548,6 +642,11 @@ Possessed of great intelligence and fame, Sahadeva will, O thou of Kuru's race, 
 <details><summary>Ganguli</summary>
 
 Thus addressed by the Rishi, that perpetuator of Kuru's race, viz., Yudhishthira, accomplished every injunction duly and appointed Phalguna to attend to the horse.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हेळिदंतॆ ऎल्लवन्नू यथान्यायवागि कुरुकुलोद्वह युधिष्ठिरनु माडि कुदुरॆय कुरितागि फल्गुननिगॆ हीगॆ हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -586,6 +685,11 @@ Thus addressed by the Rishi, that perpetuator of Kuru's race, viz., Yudhishthira
 "Yudhishthira said, 'Come, O Arjuna, let the horse, O hero, be protected by thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “वीर अर्जुन! इल्लि बा! नीनु ई कुदुरॆयन्नु रक्षिसबेकु. बेरॆ याव मानवनू इदन्नु रक्षिसलु अर्हनल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एह्यर्जुन त्वया वीर हयोऽयं परिपाल्यताम्।  
@@ -605,6 +709,11 @@ _युधिष्ठिर बोले—_ वीर अर्जुन! य�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! अनघ! ऒंदु वेळॆ नराधिपरु नम्मन्नु विरोधिसिदरू अवरॊडनॆ युद्धवागद रीतियल्लि नीनु कार्यनिर्वहिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -629,6 +738,11 @@ _युधिष्ठिर बोले—_ वीर अर्जुन! य�
 <details><summary>Ganguli</summary>
 
 Thou alone art competent to protect it, and none else. Those kings, O mighty-armed hero, who will come forward to encounter thee, try, O sinless one, to avoid battles with them to the best of thy power. Thou shouldst also invite them all to this sacrifice of mine. Indeed, O mighty-armed one go forth but try to establish friendly relations with them.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरिगू नन्न ई यज्ञद कुरितु तिळिसबेकु मत्तु महाबाहो! यज्ञद समयक्कॆ बरुवंतॆ ऎल्ल पार्थिवरन्नू आह्वानिसबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -659,6 +773,11 @@ Thou alone art competent to protect it, and none else. Those kings, O mighty-arm
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'The righteous-souled king Yudhishthira, having said so unto his brother Savyasachin, commanded Bhima and Nakula to protect the city.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तम्म सव्यसाचिगॆ हीगॆ हेळि धर्मात्म युधिष्ठिरनु भीम-नकुलरन्नु पुरद रक्षणॆगॆ विधिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -693,6 +812,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 With the permission of king Dhritarashtra, Yudhishthira then set Sahadeva, that foremost of warriors, to wait upon all the invited guests.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु महीपाल धृतराष्ट्रन अनुमतियन्नु पडॆदु सेनापति सहदेवनन्नु कुटुंबरक्षणॆगॆ नेमिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुटुम्बतन्त्रे च तदा सहदेवं युधां पतिम्।  
@@ -702,6 +826,11 @@ With the permission of king Dhritarashtra, Yudhishthira then set Sahadeva, that 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 फिर महाराज धृतराष्ट्रकी सम्मति लेकर युधिष्ठिरने योद्धाओंके स्वामी सहदेवको कुटुम्ब-पालन-सम्बन्धी कार्यमें नियुक्त कर दिया॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि यज्ञसामग्रीसंपादन ऎन्नुव ऎप्पत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

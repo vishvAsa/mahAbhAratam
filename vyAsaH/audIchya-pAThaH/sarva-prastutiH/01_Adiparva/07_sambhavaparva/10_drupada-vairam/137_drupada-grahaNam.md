@@ -26,6 +26,11 @@ title_full = "137 द्रोणका शिष्योंद्वारा 
 
 द्रोणका शिष्योंद्वारा द्रुपदपर आक्रमण करवाना, अर्जुनका द्रुपदको बंदी बनाकर लाना और द्रोणद्वारा द्रुपदको आधा राज्य देकर मुक्त कर देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांचाल राज द्रुपदनन्नु हिडिदु तरवुदे गुरुदक्षिणॆयॆंदु द्रोणनु हेळलु, पांचलनगरियन्नु आक्रमणिसि राजनन्नु सॆरॆहिडिदु गुरुविगॆ ऒप्पिसिदुदु (1-6). द्रोणनु द्रुपदनिगॆ चुच्चु मातुगळन्नागि, अवन अर्धराज्यवन्निट्टुकॊंडु उळिद अर्धवन्नु हिंदिरुगिसिदुदु (7-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 (Sambhava Parva continued)
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महीपते! आचार्य द्रोणनु शिष्यरॆल्लरन्नू सेरिसि यारन्नू बिडदे ऎल्लरल्लियू गुरुदक्षिणॆगागि प्रचोदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शिष्यात् समानीय आचार्योऽर्थमचोदयत्।  
@@ -101,6 +111,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“पांचालराज द्रुपददन्नु रणभूमियिंद हिडिदु तन्नि. अदे परम दक्षिणॆ. निमगॆ मंगळवागलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +148,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“हागॆये आगलि” ऎंदु अवरॆल्लरू आयुधगळन्नु हिडिदु रथगळन्नेरि गुरुदक्षिणॆयन्नु तरलु द्रोणनन्नॊडगूडि हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्युक्त्वा तु ते सर्वे रथैस्तूर्णं प्रहारिणः।  
@@ -160,6 +180,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Beholding the Pandavas and the son of Dhritarashtra accomplished in arms, Drona thought the time had come when he could demand the preceptorial fee. And, O king, assembling his pupils one day together, the preceptor Drona asked of them the fee, saying, 'Seize Drupada, the king of Panchala in battle and bring him unto me. That shall be the most acceptable fee.' Those warriors then answering, 'So be it', speedily mounted up on their chariots, and for bestowing upon their preceptor the fee he had demanded, marched out, accompanied by him. Those bulls among men, smiting the Panchalas on their way, laid siege to the capital of the great Drupada. And Duryodhana and Karna and the mighty Yuyutsu, and Duhsasana and Vikarna and Jalasandha and Sulochana,--these and many other foremost of Kshatriya princes of great prowess, vied with one another in becoming the foremost in the attack. And the princes, riding in first class chariots and following the cavalry, entered the hostile capital, and proceeded along the streets.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ नरर्षभरु पांचालर मेलॆ धाळियिक्कि, अवरन्नु सदॆबडिदु, महौजस द्रुपदन नगरवन्नु पुडिमाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1407,6 +1432,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And, O bull of the Bharata race, the princes then, taking Drupada with them after having seized him on the field of battle along with his friends and counsellors, offered him unto Drona.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ भरतर्षभरु रणभूमियल्लि यज्ञसेन द्रुपदनन्नु अवन अमात्यरॊंदिगॆ सॆरॆहिडिदु द्रोणन बळि करॆतंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते यज्ञसेनं द्रुपदं गृहीत्वा रणमूर्धनि।  
@@ -1438,6 +1468,11 @@ And, O bull of the Bharata race, the princes then, taking Drupada with them afte
 And Drona beholding Drupada thus brought under complete control--humiliated and deprived of wealth--remembered that monarch's former hostility and addressing him said, 'Thy kingdom and capital have been laid waste by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैरवन्नु मनस्सिनल्लिये नॆनपिसिकॊंडु द्रोणनु सॆरॆहिडियल्पट्ट भग्नदर्प हृतधन द्रुपदनिगॆ इंतॆंदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भग्नदर्पं हृतधनं तं तथा वशमागतम्।  
@@ -1457,6 +1492,11 @@ And Drona beholding Drupada thus brought under complete control--humiliated and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“सेडिनिंद निन्न राष्ट्र मत्तु पुरवन्नु नानु गळिसिद्देनॆ. जीवंतविद्दरू रिपुवशदल्लिरुव हळॆय स्नेहितनु यारिगॆ बेकु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1483,6 +1523,11 @@ And Drona beholding Drupada thus brought under complete control--humiliated and 
 But fear not for thy life, though it dependeth now on the will of thy foe. Dost thou now desire to revive thy friendship (with me)?' Having said this, he smiled a little and again said, 'Fear not for thy life, brave king! We, Brahmanas, are ever forgiving.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि जोरागि नक्क अवनु ऒंदु निश्चयक्कॆ बंदु पुनः हेळिदनु: “राजन्! नन्नल्लि निन्न प्राणक्कॆ भयपडबेड. नावु ब्राह्मणरु क्षमावंतरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा प्रहस्यैनं किंचित् स पुनरब्रवीत्।  
@@ -1506,6 +1551,11 @@ But fear not for thy life, though it dependeth now on the will of thy foe. Dost 
 <details><summary>Ganguli</summary>
 
 And, O bull among Kshatriyas, my affection and love for thee have grown with me in consequence of our having sported together in childhood in the hermitage.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियर्षभ! बाल्यदल्लि आश्रमदल्लि नन्नॊडनॆ आडुत्तिद्दाग ननगॆ निन्नल्लि स्नेहवु बॆळॆयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1539,6 +1589,11 @@ And, O bull among Kshatriyas, my affection and love for thee have grown with me 
 Therefore, O king, I ask for thy friendship again. And as a boon (unasked), I give thee half the kingdom (that was thine). Thou toldest me before that none who was not a king could be a king's friend.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरर्षभ! पुनः इन्नॊम्मॆ निन्न सख्यवन्नु प्रार्थिसुत्तिद्देनॆ. राजन्! निनगॆ अर्धराज्यद वरवन्नु नीडुत्तिद्देनॆ. तॆगॆदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रार्थयेयं त्वया सख्यं पुनरेव जनाधिप।  
@@ -1562,6 +1617,11 @@ Therefore, O king, I ask for thy friendship again. And as a boon (unasked), I gi
 <details><summary>Ganguli</summary>
 
 Therefore is it, O Yajnasena, that I retain half thy kingdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राज्यविद्दवनु राज्यविल्लदवन सखनादरू हेगॆ आगबल्लनु? आदुदरिंद यज्ञसेन! निन्न राज्यवन्नु नानु गळिसिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1600,6 +1660,11 @@ Therefore is it, O Yajnasena, that I retain half thy kingdom.
 Thou art the king of all the territory lying on the southern side of the Bhagirathi, while I become king of all the territory on the north of that river.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भागीरथिय दक्षिणक्कॆ नीनु मत्तु अदर उत्तरक्कॆ नानु राजरागोण. पांचाल! निनगॆ ऒप्पिगॆयादरॆ नानु निन्नन्नु सखनॆंदु परिगणिसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजासि दक्षिणे कूले भागीरथ्याहमुत्तरे।  
@@ -1624,6 +1689,11 @@ Thou art the king of all the territory lying on the southern side of the Bhagira
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्रुपदनु हेळिदनु: “ब्रह्मन्! ई महात्म विक्रांतरिंदाद इदु आश्चर्यकरवादुदेनू अल्ल. नानु निन्न मित्रनागुत्तेनॆ. नानु निन्निंद शाश्वत प्रीतियन्नु बयसुत्तेनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1654,6 +1724,11 @@ _द्रुपदने कहा—_ ब्रह्मन्! आप-जै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! इदन्नु केळिद द्रोणनु अवनन्नु सत्करिसि संतोषदिंद अर्ध राज्यवन्नु नीडि बिडुगडॆ माडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1686,6 +1761,11 @@ And, O Panchala, if it pleaseth thee, know me hence for thy friend.'
 "Vaisampayana continued, 'After this, O Bharata, Drona released the king of Panchala, and cheerfully performing the usual offices of regard, bestowed upon him half the kingdom. Thenceforth Drupada began to reside sorrowfully in (the city of) Kampilya within (the province of) Makandi on the banks of the Ganga filled with many towns and cities. And after his defeat by Drona, Drupada also ruled the southern Panchalas up to the bank of the Charmanwati river. And Drupada from that day was well-convinced that he could not, by Kshatriya might alone, defeat Drona, being very much his inferior in Brahma (spiritual) power. And he, therefore, began to wander over the whole earth to find out the means of obtaining a son (who would subjugate his Brahmana foe).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दीनमनस्कनाद द्रुपदनु गंगातीरदल्लिरुव माकंदिय जनपद कांपिल्यवन्नु राजधानियन्नागि माडिकॊंडु, दक्षिण पांचालवन्नु चर्मण्वती नदियवरॆगू आळतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माकन्दीमथ गङ्गायास्तीरे जनपदायुताम् ।  
@@ -1713,6 +1793,11 @@ And, O Panchala, if it pleaseth thee, know me hence for thy friend.'
 <details><summary>Ganguli</summary>
 
 "Meanwhile Drona continued to reside in Ahicchatra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणनॊंदिगिद्द वैरत्ववन्नु नॆनपिसिकॊळ्ळुत्तिद्द द्रुपदनिगॆ शांतिये दॊरॆयलिल्ल. तन्न क्षत्रिय बलदिंद अवनन्नु पराजयगॊळिसुव दारियन्ने काणलिल्ल. ब्राह्मणन बलक्किंत तन्न बलवु हीनवादद्दु ऎंदु तिळिदनु. अदन्नु सहिसिकॊंड राजनु पुत्रन जन्मक्कागि कायुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1749,6 +1834,11 @@ And, O Panchala, if it pleaseth thee, know me hence for thy friend.'
 Thus, O king, was the territory of Ahicchatra full of towns and cities, obtained by Arjuna, and bestowed upon Drona.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अहिच्छत्रदल्लि द्रोणनु नॆलॆसिदनु. राजन्! ई रीति पार्थनु जनपदगळिंद आवृत अहिच्छत्र पुरियन्नु युद्धदल्लि गॆद्दु द्रोणनिगॆ दक्षिणॆयन्नागित्तनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं राजन्नहिच्छत्रा पुरी जनपदायुता।  
@@ -1758,6 +1848,11 @@ Thus, O king, was the territory of Ahicchatra full of towns and cities, obtained
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्‌! इस प्रकार अनेक जनपदोंसे सम्पन्न अहिच्छत्रा नामवाली नगरीको युद्धमें जीतकर अर्जुनने द्रोणाचार्यको गुरु-दक्षिणामें दे दिया॥७७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि जतुगृहदाह पर्वदल्लि द्रुपदशासन ऎन्नुव नूराइप्पत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

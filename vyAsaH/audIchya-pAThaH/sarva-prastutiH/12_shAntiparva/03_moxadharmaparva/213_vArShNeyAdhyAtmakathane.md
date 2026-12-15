@@ -14,6 +14,11 @@ title_full = "213 जीवोत्पत्तिका वर्णन कर
 
 जीवोत्पत्तिका वर्णन करते हुए दोषों और बन्धनोंसे मुक्त होनेके लिये विषयासक्तिके त्यागका उपदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जीवोत्पत्तिय वर्णनॆ; दोष-बंधनगळ मुक्तिगोस्कर विषयासक्तियन्नु त्यजिसलु उपदेश (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,15 @@ title_full = "213 जीवोत्पत्तिका वर्णन कर
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'From the attribute of Passion arises delusion or loss of judgment. From the attribute of Darkness, O bull of Bharata's race, arise wrath and cupidity and fear and pride. When all these are destroyed, one becomes pure.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गुरुवु हेळिदनु: “नरर्षभ! रजोगुणदिंद मोहवुंटागुत्तदॆ. तमोगुणदिंद क्रोध, लाभ, भय मत्तु दर्पगळुंटागुत्तवॆ. शुचित्ववु परम परमात्म देव अक्षय अव्यय विष्णु अव्यक्त देवसत्तमन संस्थानवन्नु प्रवेशिसलु साधकवागुत्तदॆ. [^bmr_12_206_206_1] [^bmr_12_206_206_2]
+
+[^bmr_12_206_206_1]: भीष्म उवाच।   (गीता प्रॆस्/भारत दर्शन)
+
+[^bmr_12_206_206_2]: विदुस्तं (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -79,6 +93,15 @@ _भीष्मजी कहते हैं—_ भरतश्रेष्ठ
 By obtaining purity, a person succeeds in arriving at the knowledge of the Supreme Soul which is resplendent with effulgence, incapable of deterioration, without change, pervading all things, having the unmanifest for his refuge, and the foremost of all the deities. Invested in His maya, men fall away from knowledge and become senseless, and in consequence of their knowledge being darkened, yield to wrath. From wrath, they become subject to desire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनदे मायॆयिंद आवृतराद मनुष्यरु ज्ञानभ्रष्टरू गुरियिल्लवरू आगुत्तारॆ. ज्ञानसंमोहदिंदागि अवरु कामदॆडॆ सॆळॆयल्पडुत्तारॆ. [^bmr_12_206_206_3] [^bmr_12_206_206_4]
+
+[^bmr_12_206_206_3]: नष्टज्ञाना विचेतसः।   (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_12_206_206_4]: क्रोधं (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य मायापिनद्धाङ्गा नष्टज्ञाना विचेतसः।  
@@ -104,6 +127,11 @@ By obtaining purity, a person succeeds in arriving at the knowledge of the Supre
 From desire spring cupidity and delusion and vanity and pride and selfishness. From such selfishness proceeds various kinds of acts. From acts spring diverse bonds of affection and from those bonds of affection spring sorrow or misery and from acts fraught with joy and sorrow proceeds the liability to birth and death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मानवरु कामदिंद क्रोधवन्नू, लोभ-मोहगळन्नू पडॆदुकॊळ्ळुत्तारॆ. मान-दर्पगळिंद अहंकार मत्तु अहंकारदिंदले क्रियॆगळन्नु माडुत्तिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोधात् काममवाप्याथ लोभमोहौ च मानवाः।  
@@ -123,6 +151,11 @@ From desire spring cupidity and delusion and vanity and pride and selfishness. F
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+क्रियॆगळिंद स्नेहसंबंध मत्तु नंतर स्नेहदिंद शोक. हीगॆ सुख-दुःखगळन्नुंटुमाडुव क्रियॆगळल्लि तॊडगुवुदरिंद जन्म-मृत्युगळन्नु अनुभविसुत्तिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +180,11 @@ From desire spring cupidity and delusion and vanity and pride and selfishness. F
 <details><summary>Ganguli</summary>
 
 In consequence of the obligation of birth, the liability is incurred of a residence within the womb, due to the union of vital seed and blood. That residence is defiled with excreta and urine and phlegm, and always fouled with blood that is generated there. Overwhelmed by thirst, the Chit-Soul becomes bound by wrath and the rest that have been enumerated above.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जन्मवादरो शुक्र-शोणितगळ मिश्रणदिंदुंटाद गर्भवासदिंद आगुत्तदॆ. आग जीविगॆ मल-मूत्रगळिंद नारुत्तिरुव रक्तद विकारदिंद मलिनवागिरुव गर्भदल्लिरबेकागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -176,6 +214,11 @@ It seeks, however, to escape those evils.
 In respect of this, women must be regarded as instruments which set the stream of Creation agoing.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तृष्णॆगळिंद पीडितनागि अवुगळिंद बंधिसल्पट्टु अवुगळन्ने अनुसरिसि होगुव ई संसारद तंतुवन्नु स्त्रीयरे नेयुत्तिरुत्तारॆ ऎंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तृष्णाभिभूतस्तैर्बद्धस्तानेवाभिपरिप्लवन् ।  
@@ -199,6 +242,13 @@ In respect of this, women must be regarded as instruments which set the stream o
 <details><summary>Ganguli</summary>
 
 By their nature, women are Kshetra, and men are Kshetrajna in respect of attributes. For this reason, persons of wisdom should not pursue women in especial (among other objects of the world). Indeed, women are like frightful mantra-powers. They stupefy persons reft of wisdom. They are sunk in the attribute of Passion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रकृतिगॆ समानराद स्त्रीयरु क्षेत्रस्थानदल्लिरुत्तारॆ. पुरुषरु क्षेत्रज्ञन लक्षणवुळ्ळवरागुत्तारॆ. आदुदरिंद विद्वांस पुरुषरु स्त्रीयर हिंदॆ विशेषवागि होगबारदु. [^bmr_12_206_206_5]
+
+[^bmr_12_206_206_5]: नरोऽतीयाद्विशेषतः।   (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -232,6 +282,13 @@ By their nature, women are Kshetra, and men are Kshetrajna in respect of attribu
 They are the eternal embodiment of the senses. In consequence of the keen desire that men entertain for women, off-spring proceed from them, due to (the action of) the vital seed. As one casts off from one's body such vermin as take their birth there but as are not on that account any part of oneself, even so should one cast off those vermin of one's body that are called children, who, though regarded as one's own, are not one's own in reality.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु घोररूपी कृत्यॆ[^bmr_12_206_206_6]गॆ समानरु. विद्वांसरल्लदवरन्नु मोहगॊळिसुत्तारॆ. इंद्रियगळल्लि विकारगळन्नुंटुमाडुव सनातनी नारीमूर्तियु रजोगुणदल्लि अडगिकॊंडिरुत्तदॆ.
+
+[^bmr_12_206_206_6]: शून्य देवतॆ (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्या ह्येता घोररूपा मोहयन्त्यविचक्षणान्।  
@@ -252,6 +309,11 @@ They are the eternal embodiment of the senses. In consequence of the keen desire
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवर आकर्षणॆ-अनुरागद कारणदिंदले पुरुषन वीर्य मत्तु जीविगळु हुट्टुत्तवॆ. तन्न देहदल्लि हुट्टिद क्रिमिगळन्नु तन्नवल्लवॆंदु परित्यजिसुवंतॆ तन्नवॆंदु संज्ञॆगळन्नु पडॆदिद्दरू तन्नदागिरद पुत्रनामक क्रिमिगळन्नू परित्यजिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -279,6 +341,13 @@ They are the eternal embodiment of the senses. In consequence of the keen desire
 From the vital seed as from sweat (and other filth) creatures spring from the body, influenced by the acts of previous lives or in the course of nature. Therefore, one possessed of wisdom should feel no regard for them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर्य, रस मत्तु स्नेहगळिंद जंतुगळु स्वभावतः अथवा कर्मयोगदिंद हुट्टुत्तवॆ. बुद्धिवंतनु अवुगळन्नु उपेक्षिसबेकु. [^bmr_12_206_206_7]
+
+[^bmr_12_206_206_7]: देहाज्जायंति . (भारत दर्शन/गीता प्रॆस्)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुक्रतो रसतश्चैव देहाज्जायन्ति जन्तवः।  
@@ -302,6 +371,15 @@ From the vital seed as from sweat (and other filth) creatures spring from the bo
 <details><summary>Ganguli</summary>
 
 The attribute of Passion rests on that of Darkness. The attribute of Goodness, again, rests on that of Passion. Darkness which is unmanifest overspreads itself on Knowledge, and causes the phenomena of Intelligence and Consciousness. That knowledge possessing the attributes of Intelligence and Consciousness has been said to be the seed of embodied Souls.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रजवु तमस्सिनल्लि आश्रितवागिदॆ मत्तु सत्त्ववू तमस्सिनल्लिये नॆलॆसिदॆ. ज्ञानवु अज्ञानद अधिष्ठानवु मत्तु बुद्धियु अहंकारद लक्षणवु. [^bmr_12_206_206_8] [^bmr_12_206_206_9]
+
+[^bmr_12_206_206_8]: सत्त्वं च रजसि स्थितम्।   (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_12_206_206_9]: ्ञानाधिष्ठानमव्यक्तं (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -329,6 +407,11 @@ The attribute of Passion rests on that of Darkness. The attribute of Goodness, a
 That, again, which is the seed of such knowledge is called the Jiva (or Chit-Soul). In consequence of acts and the virtue of time, the Soul goes through birth and repeated rounds of rebirth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देहिगळल्लिरुव अदन्नु बीजवॆंदु हेळुत्तारॆ. आ बीजवन्नु जीव ऎंदु करॆयुत्तारॆ. अदे कर्मगळिंद कालयुक्तनागि संसारचक्रदल्लि सिलुकि तिरुगुत्तिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् बीजं देहिनामाहुस्तद् बीजं जीवसंज्ञितम्।  
@@ -348,6 +431,13 @@ That, again, which is the seed of such knowledge is called the Jiva (or Chit-Sou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्सु स्वप्नदल्लि हेगॆ रमिसुत्तदॆयो हागॆ जीववु ई देहदल्लि रमिसुत्तदॆ. कर्मगळल्लिरुव गर्भगुणगळिगॆ तक्कंतह गर्भवन्नु जीववु पडॆदुकॊळ्ळुत्तदॆ[^bmr_12_206_206_10].
+
+[^bmr_12_206_206_10]: याव रीतियल्लि स्वप्नावस्थॆयल्लिद्दाग जीवनु मनस्सिन मूलक मत्तॊंदु शरीरवन्नु धरिसिदवनंतॆ क्रीडॆयाडुत्तानो हागॆ कर्मगर्भित गुणगळिंद कूडिद जीवनु तायिय गर्भदल्लि स्वप्नदंतह स्थितियन्नु हॊंदुत्तानॆ (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -374,6 +464,11 @@ That, again, which is the seed of such knowledge is called the Jiva (or Chit-Sou
 As in a dream the Soul sports as if invested with a body which, of course, is due to the action of the mind, after the same manner, it obtains in the mother's womb a body in consequence of attributes and propensities having (past) acts for their origin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बीजभूतवाद कर्मगळु इंद्रियगळन्नु प्रचोदिसुत्तवॆ. रागयुक्त चेतनदिंद अहंकारवु हुट्टिकॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणा बीजभूतेन चोद्यते यद् यदिन्द्रियम्।  
@@ -397,6 +492,11 @@ As in a dream the Soul sports as if invested with a body which, of course, is du
 <details><summary>Ganguli</summary>
 
 Whatever senses while it is there, are awakened by past acts as the operating cause, become generated in Consciousness in consequence of the mind co-existing with attachments. In consequence of the past thoughts of sound that are awakened in it, the Soul, subjected to such influences, receives the organ of hearing. Similarly, from attachment to forms, its eye is produced, and from its longing after scent its organ of smelling. From thoughts of touch it acquires the skin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शब्दरागदिंद जीवक्कॆ किविगळु हुट्टिकॊळ्ळुत्तवॆ. रूपरागदिंद अवन कण्णुगळु मत्तु गंधद आसॆयिंद मूगु हुट्टिकॊळ्ळुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -426,6 +526,13 @@ In the same way the five-fold breaths are acquired by it, viz., Prana, Apana, Vy
 He that is conversant with sorrow's end attains to Emancipation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वर्शनवू मत्तु शरीरयत्रॆगागि प्राण, अपान, व्यान, उदान, समानगळॆंब ऐदु वायुगळु हुट्टिकॊळ्ळुत्तवॆ. [^bmr_12_206_206_11]
+
+[^bmr_12_206_206_11]: स्पर्शने त्वक्तथा वायुः (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्पर्शने त्वक् तथा वायुः प्राणापानव्यपाश्रयः।  
@@ -445,6 +552,13 @@ He that is conversant with sorrow's end attains to Emancipation.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हुट्टुवागले जीववु कर्मज शरीरगळिंद हुट्टुत्तदॆ. जीववु पुनः कर्मगळल्लिये तॊडगुत्तदॆ. हीगॆ मनुष्यनु प्रारंभदल्लि, मध्यदल्लि मत्तु अंत्यदल्लि शारीरिक मानसिक दुःखगळिगॊळगागुत्तानॆ. [^bmr_12_206_206_12]
+
+[^bmr_12_206_206_12]: कर्मजैर्वर्ष्मणा (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -469,6 +583,11 @@ He that is conversant with sorrow's end attains to Emancipation.
 <details><summary>Ganguli</summary>
 
 Both the origin and the destruction of the senses rest in the attribute of Passion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देहधारणॆ माडुवुदरिंद दुःखवु प्राप्तवागुत्तदॆ मत्तु शरीरद मेलिन अभिमानदिंद आ दुःखवु मत्तष्टु हॆच्चुत्तदॆ. त्यागदिंद दुःखवन्नु निवारिसबहुदु मत्तु त्यागवन्नु तिळिदवनु मुक्तनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -496,6 +615,11 @@ Both the origin and the destruction of the senses rest in the attribute of Passi
 The man of wisdom should act with proper scrutiny with the aid of the eye constituted by the scriptures. The senses of knowledge, even if they succeed in earning all their objects, never succeed in overwhelming the man that is without thirst.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळ उत्पत्ति मत्तु लय – ऎरडू रजोगुणदिंदले उंटागुत्तदॆ. विद्वांसनु शास्त्रदृष्टियिंद इदन्नु चॆन्नागि परीक्षिसि यथोचितवागि नडॆदुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणां रजस्येव प्रलयप्रभवावुभौ ।  
@@ -521,6 +645,15 @@ The man of wisdom should act with proper scrutiny with the aid of the eye consti
 The embodied Soul, by making its senses weak, escapes the obligation or rebirth.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आसॆये इल्लदवनिगॆ ज्ञानेंद्रियगळु इंद्रियार्थगळन्नु (विषयगळन्नु) ऒदगिसिकॊडुवुदिल्ल. देहधारणॆगॆ कारणवन्नु तिळिदुकॊंडवनु पुनः शरीरधारणॆ माडबेकागुवुदिल्ल.[^bmr_12_206_206_14]” [^bmr_12_206_206_13]
+
+[^bmr_12_206_206_14]: Even if one accomplishes the objective of satisfying the senses, a person who knows can use the senses of knowledge to determine the reasons. Such a being does not have to accept a body again. (Bibek Debroy)
+
+[^bmr_12_206_206_13]: हीनश्च करणैर्देही (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानेन्द्रियाणीन्द्रियार्थान्नोपसर्पन्त्यतर्षुलम् ।  
@@ -530,6 +663,11 @@ The embodied Soul, by making its senses weak, escapes the obligation or rebirth.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जिसमें तृष्णाका अभाव है उस पुरुषको ये ज्ञानेन्द्रियाँ विषयोंकी प्राप्ति नहीं करातीं। इन्द्रियोंके विषयासक्तिसे रहित हो जानेपर देही पुनः शरीरको धारण नहीं करता॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि वार्ष्णेयाध्यात्मकथन ऎन्नुव इन्नूराआरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

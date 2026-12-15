@@ -15,6 +15,11 @@ title_full = "075 अर्जुनका प्राग्ज्योति�
 
 अर्जुनका प्राग्ज्योतिषपुरके राजा वज्रदत्तके साथ युद्ध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भगदत्तन मग वज्रदत्तनु कुदुरॆयन्नु कट्टिहाकि अर्जुननॊंदिगॆ युद्धमाडिदुदु (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -35,6 +40,13 @@ title_full = "075 अर्जुनका प्राग्ज्योति�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'That foremost of steeds then proceeded to the realm of Pragjyotisha and began to wander there. At this, Bhagadatta's son, who was exceedingly valorous in battle, came out (for encountering Arjuna). King Vajradatta, O chief of the Bharatas, finding the (sacrificial) steed arrived within his realm, fought (for detaining it).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आ उत्तम कुदुरॆयु प्राग्जोतिषपुरवन्नु तलुपि अल्लि संचरिसतॊडगितु. आग रणकर्कश भगदत्तन मगनु अदन्नु कट्टिहाकलु हॊरटनु.
+
+भरतश्रेष्ठ! पांडुपुत्रन आ कुदुरॆयु तन्न राज्यद गडियल्लि बरलु महीपति वज्रदत्तनु युद्धमाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +81,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 The royal son of Bhagadatta, issuing out of his city, afflicted the steed that was coming (and seizing it), marched back towards his own place. Marking this, the mighty-armed chief of the Kuru race, speedily stretched his Gandiva, and suddenly rushed towards his foe. Stupefied by the shafts sped from Gandiva, the heroic son of Bhagadatta, letting off loose the steed, fled from Partha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप भगदत्तन मगनु नगरदिंद हॊरटु बरुत्तिद्द कुदुरॆयन्नु बंधिसि अदरॊडनॆ नगराभिमुखवागि हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽभिनिर्याय नगराद् भगदत्तसुतो नृपः।  
@@ -88,6 +105,11 @@ The royal son of Bhagadatta, issuing out of his city, afflicted the steed that w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदन्नु नोडि महाबाहु कुरुवृषभ अर्जुननु गांडीववन्नु टेंकरिसि बेगने अवनन्नु आक्रमणिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +138,13 @@ The royal son of Bhagadatta, issuing out of his city, afflicted the steed that w
 Once more entering his capital, that foremost of kings, irresistible in battle, cased himself in mail, and mounting on his prince of elephants, came out. That mighty car-warrior had a white umbrella held over his head, and was fanned with a milk-white yak-tail. Impelled by childishness and folly, he challenged Partha, the mighty car-warrior of the Pandavas, famed for terrible deeds in battle, to an encounter with him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गांडीवदिंद हॊरट बाणगळिंद मोहितनाद आ वीर नृपनु कुदुरॆयन्नु बिट्टु पार्थनन्नु आक्रमणिसिदनु.
+
+कवचधारियागिद्द आ नृपोत्तमनु पुनः तन्न नगरवन्नु प्रवेशिसि, प्रमुख आनॆयन्नु एरि युद्धाकांक्षॆयिंद हॊरबंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गाण्डीवनिर्मुक्तैरिषुभिर्मोहितो नृपः ।  
@@ -139,6 +168,13 @@ Once more entering his capital, that foremost of kings, irresistible in battle, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महारथन नॆत्तिय मेलॆ श्वेतच्छत्रवु बॆळगुत्तित्तु. बिळिय चामरगळन्नु बीसुत्तिद्दरु.
+
+पांडवर महारथ पार्थनन्नु समीपिसि अवनु बाल्यतन- मूर्खतॆगळिंद कौरव्यनन्नु युद्धक्कॆ आह्वानिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -167,6 +203,11 @@ Once more entering his capital, that foremost of kings, irresistible in battle, 
 The enraged prince then urged towards Arjuna that elephant of his, which resembled a veritable mountain, and from whose temples and mouth issued streams of juice indicative of excitement.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संक्रुद्धनाद अवनु मदोदकवन्नु सुरिसुत्तिद्द पर्वतोपम महागजवन्नु श्वेतहय अर्जुनन मेलॆ ऎरगुवंतॆ प्रचोदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वारणं नगप्रख्यं प्रभिन्नकरटामुखम्।  
@@ -190,6 +231,11 @@ The enraged prince then urged towards Arjuna that elephant of his, which resembl
 <details><summary>Ganguli</summary>
 
 Indeed, that elephant showered its secretions like a mighty mass of clouds pouring rain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मेघवु मळॆयन्नु सुरिसुवंतॆ मदोदकवन्नु सुरिसुत्तिद्द आ युद्धदुर्मद अनॆयु शास्त्रवत्तागि युद्धक्कागिये सज्जुगॊळिसल्पट्टित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -223,6 +269,11 @@ Indeed, that elephant showered its secretions like a mighty mass of clouds pouri
 Capable of resisting hostile feats of its own species, it had been equipped agreeably to the ordinances of the treatises (on war-elephants). Irresistible in battle, it had become so infuriate as to be beyond control. Urged on by the prince with the iron-hook, that mighty elephant then seemed (as it advanced) as if it would cut through the welkin (like a flying hill).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन अंकुशदिंद तिवियल्पट्टु प्रचोदनॆगॊंड आ महाबल आनॆयु जिगिदु आकाशक्के हारुत्तिदॆयो ऎन्नुवंतॆ तोरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रचोद्यमानः स गजस्तेन राज्ञा महाबलः।  
@@ -254,6 +305,11 @@ Capable of resisting hostile feats of its own species, it had been equipped agre
 Beholding it advance towards him, O king, Dhananjaya, filled with rage and standing on the earth, O Bharata, encountered the prince on its back.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! भारत! तन्न मेलॆ बीळलु बरुत्तिद्द अदन्नु नोडि धनंजयनु भूमिय मेलॆ निंतुकॊंडे आनॆयन्नेरिद्द वज्रदत्तनॊडनॆ युद्धमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमापतन्तं सम्प्रेक्ष्य क्रुद्धो राजन् धनंजयः।  
@@ -279,6 +335,11 @@ Beholding it advance towards him, O king, Dhananjaya, filled with rage and stand
 Filled with wrath, Vajradatta quickly sped at Arjuna a number of broad-headed shafts endued with the energy of fire and resembling (as they coursed through the air) a cloud of speedily-moving locusts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संक्रुद्धनाद वज्रदत्तनादरो धनंजयन मेलॆ शलभगळंतिरुव अग्निसंकाश तोमरगळन्नु वेगवागि प्रयोगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वज्रदत्तस्ततः क्रुद्धो मुमोचाशु धनंजये।  
@@ -302,6 +363,11 @@ Filled with wrath, Vajradatta quickly sped at Arjuna a number of broad-headed sh
 <details><summary>Ganguli</summary>
 
 Arjuna, however, with shafts sped from Gandiva, cut off those arrows, some into two and some into three pieces.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आकाशदल्लि हारि बरुत्तिद्द अवुगळन्नु अर्जुननु आकाशमार्गवागि हारुत्तिद्द गांडीवदिंद बिट्ट शरगळिंद ऎरडु-मूरु भागगळन्नागि तुंडरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -335,6 +401,11 @@ Arjuna, however, with shafts sped from Gandiva, cut off those arrows, some into 
 He cut them off in the welkin itself with those shafts of his coursing through the welkin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तोमरगळु तुंडागिद्दुदन्नु नोडि भगदत्तन मगनु त्वरॆयिंद पांडवन मेलॆ निरंतरवागि बाणगळन्नु सुरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तान्‌ दृष्ट्वा तथा छिन्नांस्तोमरान् भगदत्तजः।  
@@ -360,6 +431,13 @@ He cut them off in the welkin itself with those shafts of his coursing through t
 <details><summary>Ganguli</summary>
 
 The son of Bhagadatta, beholding his broad-headed shafts thus cut off, quickly sped at Arjuna a number of other arrows in a continuous line. Filled with rage at this, Arjuna, more quickly than before, shot at Bhagadatta's son a number of straightly coursing arrows equipt with golden wings. Vajradatta of mighty energy, struck with great force and pierced with these arrows in that fierce encounter, fell down on the Earth. Consciousness, however, did not desert him. Mounting on his prince of elephants again in the midst of that battle the son of Bhagadatta, desirous of victory, very coolly sped a number of shafts at Arjuna. Filled with wrath, Jishnu then sped at the prince a number of arrows that looked like blazing flames of fire and that seemed to be so many snakes of virulent poison.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग संक्रुद्धनाद अर्जुननु त्वरॆमाडि चिन्नद रॆक्कॆगळुळ्ळ जिह्मगगळन्नु भगदत्तात्मजन मेलॆ प्रयोगिसिदनु.
+
+आ महायुद्धदल्लि महातेजस्वी बाणगळिंद हॊडॆयल्पट्ट वज्रदत्तनु अत्यंत गायगॊंडु भूमिय मेलॆ बिद्दनु. आदरॆ अवन स्मृतियु तप्पिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -392,6 +470,11 @@ The son of Bhagadatta, beholding his broad-headed shafts thus cut off, quickly s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुनः अव्यग्रनाद अवनु रणदल्लि आ महागजवन्नु एरि विजय अर्जुनन मेलॆ आ आनॆयु आक्रमणिसुवंतॆ माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स पुनरारुह्य वारणप्रवरं रणे।  
@@ -417,6 +500,11 @@ The son of Bhagadatta, beholding his broad-headed shafts thus cut off, quickly s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग संक्रुद्ध जिष्णुवु पॊरॆकळचिद सर्पगळंतॆ मत्तु अग्निगळंतॆ प्रज्वलिसुत्तिद्द बाणगळन्नु आ आनॆय मेलॆ प्रयोगिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -445,6 +533,11 @@ Pierced therewith, the mighty elephant, emitting a large quantity of blood, look
 [^g14_14_75_1_n1]: The reading in every edition seems to be vicious. For obvious reasons, I read Parthadupadravat instead of Parthamupadravat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवुगळिंद हॊडॆयल्पट्ट आ महागजवु रक्तवन्नु सुरिसतॊडगि, गैरिकादि धातुगळिंद मिश्रितवाद कॆंपु नीरन्नु सुरिसुत्तिद्द हिमालय पर्वतदंतॆये काणुत्तित्तु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तैर्विद्धो महानागो विस्रवन् रुधिरं वभौ।  
@@ -454,6 +547,11 @@ Pierced therewith, the mighty elephant, emitting a large quantity of blood, look
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उन बाणोंसे घायल होकर वह महानाग खूनकी धारा बहाने लगा। उस समय वह गेरूमिश्रित जलकी धारा बहानेवाले अनेक झरनोंसे युक्त पर्वतके समान जान पड़ता था॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अश्वानुसरणे वज्रदत्तयुद्ध ऎन्नुव ऎप्पत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

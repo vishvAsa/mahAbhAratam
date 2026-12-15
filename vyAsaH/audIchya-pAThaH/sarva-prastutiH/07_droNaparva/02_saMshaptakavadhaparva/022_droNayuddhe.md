@@ -14,6 +14,11 @@ title_full = "022 द्रोणके युद्धके विषयमे
 
 द्रोणके युद्धके विषयमें दुर्योधन और कर्णका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कर्ण-दुर्योधन संवाद (1-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -30,6 +35,13 @@ title_full = "022 द्रोणके युद्धके विषयमे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “महायुद्धदल्लि भारद्वाजनु पांडवरु मत्तु पांचालरॆल्लरन्नू भग्नगॊळिसलु बेरॆ यारु अवनन्नु ऎदुरिसिदरु?
+
+क्षत्रियरिगॆ यशस्सन्नुंटुमाडुव, नीचपुरुषरिगॆ अनुसरिसलु असाद्यवाद, पुरुषश्रेष्ठरु अनुसरिसुव, याव आर्यनु अवनॊंदिगॆ युद्धद मनस्सन्नु माडिदनु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -67,6 +79,11 @@ _धृतराष्ट्रने पूछा—_ संजय! द्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सूत! भग्नवादरू मरळि बरुव नरने वीरनु. अल्लि व्यवस्थितनागिद्द द्रोणनन्नु नोडि ऎदुरिसुव पुरुषरु यारू इरलिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि वीरोन्नतः शूरो यो भग्नेषु निवर्तते।  
@@ -94,6 +111,11 @@ _धृतराष्ट्रने पूछा—_ संजय! द्र�
 <details><summary>Ganguli (vv. 4–25)</summary>
 
 "Dhritarashtra said, 'When the Pandavas were broken by Bharadwaja's son in hat dreadful battle, and the Panchalas also, was there anybody that approached Drona for battle? Alas, beholding Drona stationed in battle, like a, awning tiger, or an elephant with rent temples, ready to lay down his life in battle, well-armed, conversant with all modes of fight, that great bowman, that tiger among men, that enhancer of the fear of foes, grateful, devoted to truth, ever desirous of benefiting Duryodhana,--alas, beholding him at the head of his troops, was there no man that could approach him, with a laudable determination for battle a determination that enhances the renown of Kshatriyas, that mean-spirited persons can never form, and that is distinctive only of the foremost of persons? Tell me, O Sanjaya, who were those heroes that approached the son of Bharadwaja, beholding him at the head of his forces?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बाय्दॆरॆद हुलियंतिद्द, मदोदकवन्नु सुरिसुव आनॆयंतिद्द, युद्धदल्लि प्राणवन्नू त्यजिसलु सिद्धनागिद्द आ चित्रयोधि, महेष्वास, नरव्याघ्र, शत्रुगळ भयवन्नु वर्धिसुव, कृतज्ञ, सत्यनिरत, दुर्योधनन हितैषिणि, शूर भारद्वाजनु रणदल्लि निंतिद्दुदन्नु नोडि याव वीररु युद्धक्कॆ हिंदिरुगिदरु ऎन्नुवुदन्नु ननगॆ हेळु संजय!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -139,6 +161,11 @@ _धृतराष्ट्रने पूछा—_ संजय! द्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणन सायकगळिंद पीडितरागि रणरंगदिंद चदुरि दिक्कापालागि ओडिहोगुत्तिद्द पांचाल-पांडव-मत्स्य-सृंजय-चेदि-केकयरन्नु नोडि, नदिय प्रवाहदिंद दोणिगळु सॆळॆयल्पडुवंतॆ द्रोणन बिल्लिनिंद बिडल्पट्ट बाणगळ मळॆयिंद कॊच्चिकॊंडु होगुत्तिरुव अवरन्नु नोडि कौरवरु सिंदनादगैदु, नानावाद्यगळन्नु नुडिसि, रथ-गज-नर-अश्वगळन्नु ऎल्ल कडॆयिंद सुत्तुवरॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् दृष्ट्वा चलितान्‌ संख्ये प्रणुन्नान् द्रोणसायकैः।  
@@ -162,6 +189,11 @@ _संजयने कहा—_ महाराज! कौरवोंने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरन्नु नोडि स्वजनरिंद संवृतनागि सेनॆय मध्यदल्लिद्द राजा दुर्योधननु संतोषदिंद नगुत्ता कर्णनिगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -188,6 +220,11 @@ _संजयने कहा—_ महाराज! कौरवोंने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“राधेय! सिंहवु वन्यप्राणिगळन्नु हेगो हागॆ सायकगळिंद पांचालरन्नु पीडिसुत्तिरुव दृढधन्वि द्रोणनन्नु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य राधेय पञ्चालान् प्रणुन्नान् द्रोणसायकैः।  
@@ -207,6 +244,11 @@ _दुर्योधन बोला—_ राधानन्दन! दे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भिरुगाळिगॆ सिलुकि मुरिदु बिद्द महामरगळंतॆ द्रोणनिंद भग्नराद इवरु पुनः युद्धक्कॆ बरुत्तारॆंदु ननगन्निसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -228,6 +270,11 @@ _दुर्योधन बोला—_ राधानन्दन! दे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ महात्मन रुक्मपुंख शरगळिंद पॆट्टुतिंद अवरु अल्लल्लिये सुत्तुत्ता ऒंदे मार्गदल्लि होगुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्द्यमानाः शरैरेते रुक्मपुङ्खैर्महात्मना ।  
@@ -248,6 +295,11 @@ _दुर्योधन बोला—_ राधानन्दन! दे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बॆंकियन्नु हाकि आनॆगळ हिंडन्नु ऒंदेकडॆ गोलाकारवागि तिरुगिसुवंतॆ महात्म द्रोण मत्तु कुरुगळु इवरन्नु माडिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संनिरुद्धाश्च कौरव्यैर्द्रोणेन च महात्मना।  
@@ -267,6 +319,11 @@ _दुर्योधन बोला—_ राधानन्दन! दे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुंबिगळंतिरुव द्रोणन निशित शरगळिंद मुसुकल्पट्टु इवरु पलायनवॊंदे मार्गवॆंदु तिळिदु अन्योन्यर हिंदॆ अडगिकॊळ्ळुत्तिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -294,6 +351,11 @@ _दुर्योधन बोला—_ राधानन्दन! दे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई कोपिष्ट भीमनु पांडव-सृंजयरिंद विहीननागि नम्मवर योधरिंद सुत्तुवरॆयल्पट्टिद्दानॆ. कर्ण! इदु ननगॆ अतीव तृप्तियुन्नु नीडुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष भीमो महाक्रोधी हीनः पाण्डवसृञ्जयैः।  
@@ -313,6 +375,11 @@ _दुर्योधन बोला—_ राधानन्दन! दे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ दुर्मतिगॆ इंदु लोकवॆल्लवू द्रोणमयवागिये काणुत्तिदॆ. इंदु आ पांडवनिगॆ जीवितदल्लियू राज्यदल्लियू निराशॆयुंटागिदॆ ऎन्नुवुदु तोरुत्तिदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +406,11 @@ _दुर्योधन बोला—_ राधानन्दन! दे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “ई महाबाहुवु जीवविरुववरॆगॆ युद्धवन्नु बिट्टु होगुवुल्ल ऎंदु तिळि. पुरुषव्याघ्र! इवनु नम्मवर ई सिंहनादवन्नू सहिसिकॊळ्ळुववनल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैष जातु महाबाहुर्जीवन्नाहवमुत्सृजेत् ।  
@@ -358,6 +430,11 @@ _कर्ण बोला—_ राजन्! यह महाबाहु भ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शूर, बलवंत, कृतास्त्र, युद्धदुर्मद पांडवरु युद्धवन्नु मुंदुवरिसुत्तारॆ ऎंदु नन्न अभिप्राय.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +456,11 @@ _कर्ण बोला—_ राजन्! यह महाबाहु भ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विष-बॆंकि-द्यूत मत्तु वनवासगळ कष्टगळन्नु नॆनपिनल्लिट्टुकॊंडिरुव पांडवरु संग्रामदिंद ओडिहोगुवुदिल्लवॆंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विषाग्निद्यूतसंक्लेशान् वनवासं च पाण्डवाः।  
@@ -398,6 +480,11 @@ _कर्ण बोला—_ राजन्! यह महाबाहु भ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ महाबाहु अमित ओजस्वि वृकोदर कौंतेयनु मरळि नम्मवर श्रेष्ठ श्रेष्ठ रथोदाररन्नु कॊल्लुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -419,6 +506,11 @@ _कर्ण बोला—_ राजन्! यह महाबाहु भ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+खड्गदिंद, धनुस्सिनिंद, शक्तियिंद, कुदुरॆगळिंद, आनॆगळिंद, मुनुष्यरिंद, रथगळिंद, हारॆकोलिनिंद मत्तु दंडदिंद गुंपु गुंपागि संहरिसुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असिना धनुषा शक्त्या हयैर्नागैर्नरै रथैः।  
@@ -438,6 +530,11 @@ _कर्ण बोला—_ राजन्! यह महाबाहु भ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु हिंबालिसि सात्यकिप्रमुखराद रथरु, विशेषवागि पांचालरु, केकयरु, मत्स्यरु मत्तु पांडवरु बरुत्तिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -459,6 +556,11 @@ _कर्ण बोला—_ राजन्! यह महाबाहु भ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ शूररु, बलवंतरु, विक्रांत महारथरु भीमन रणोत्साहदिंद विशेषवागि प्रचोदितगॊंडिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूराश्च बलवन्तश्च विक्रान्ताश्च महारथाः।  
@@ -478,6 +580,11 @@ _कर्ण बोला—_ राजन्! यह महाबाहु भ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वृकोदरनन्नु रक्षिसलोसुग ई कुरुपांडवरु सूर्यनन्नु मुत्तुव मोडगळंतॆ द्रोणन मेलॆ मुत्तिगॆ हाकिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -528,6 +635,11 @@ _कर्ण बोला—_ राजन्! यह महाबाहु भ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रक्षणॆयिल्लद यतव्रतनन्नु पीडिसुव ऒंदे ऒंदु उद्देशवन्निट्टुकॊंडिरुव इवरु दीपद हुळुगळु दीपवन्नु मुत्तिकॊंडु तावु सायुवुदन्नू गमनिसदे दीपवन्नु आरिसलु प्रयत्निसुत्तिरुवंतॆ इरुव ई कृतास्त्ररु अवनन्नु तडॆयलु समर्थरु ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकायनगता ह्येते पीडयेयुर्यतव्रतम् ।  
@@ -574,6 +686,11 @@ _कर्ण बोला—_ राजन्! यह महाबाहु भ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद इदु भारद्वाजन मेलिरुव अतिभारवॆंदु ननगन्निसुत्तदॆ. द्रोणनिरुवल्लिगॆ शीघ्रवागि होगोण. कागॆगळु महासर्पवन्नु हेगो हागॆ अवरु आ यतव्रतनन्नु संहरिसबारदु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शीघ्रमनुगमिष्यामो यत्र द्रोणो व्यवस्थितः।  
@@ -611,6 +728,11 @@ And beholding those (fleeting soldiers of the Pandavas) king Duryodhana, station
 "Duryodhana said, 'Behold, O Radha's son, the Panchalas broken by that firm bowman (Drona) with his shafts, like a herd of the wild deer frightened by a lion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! राधेयन मातन्नु केळि राजा दुर्योधननु सहोदररॊंदिगॆ द्रोणन कडॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राधेयस्य वचः श्रुत्वा राजा दुर्योधनस्ततः।  
@@ -631,6 +753,11 @@ _संजय कहते हैं—_ महाराज! राधानन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि द्रोणनन्नु संहरिसुव ऒंदे उद्देशवन्निट्टुकॊंडु नाना बण्णद उत्तम कुदुरॆगळन्नेरि हिंदिरुगि बरुत्तिद्द पांडवर महा शब्धवु केळिबरुत्तित्तु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रारावो महानासीदेकं द्रोणं जिघांसताम्।  
@@ -640,6 +767,11 @@ _संजय कहते हैं—_ महाराज! राधानन�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वहाँ अनेक प्रकारके रंगवाले उत्तम घोड़ोंसे जुते हुए रथोंद्वारा एकमात्र द्रोणाचार्यको मार डालनेकी इच्छासे लौटे हुए पाण्डव-सैनिकोंका महान् कोलाहल प्रकट हो रहा था॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि संशप्तकवध पर्वदल्लि द्रोणयुद्ध ऎन्नुव इप्पत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

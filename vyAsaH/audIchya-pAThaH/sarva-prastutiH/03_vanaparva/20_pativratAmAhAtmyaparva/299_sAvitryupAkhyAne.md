@@ -14,6 +14,11 @@ title_full = "299 शाल्वदेशकी प्रजाके अनु
 
 शाल्वदेशकी प्रजाके अनुरोधसे महाराज द्युमत्सेनका राज्याभिषेक कराना तथा सावित्रीको सौ पुत्रों और सौ भाइयोंकी प्राप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+यमनु सावित्रिगॆ नीडिद वरदंतॆ द्युमत्सेननु राज्यवन्नु हिंदिरुगि पडॆयुवुदु (1-11). सावित्र्युपाख्यानवन्नु पूर्णगॊळिसि मार्कंडेयनु तॆरळिदुदु (12-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "299 शाल्वदेशकी प्रजाके अनु
 <details><summary>Ganguli</summary>
 
 "Markandeya continued, 'When the night had passed away, and the solar orb had risen, those ascetics, having performed their morning rites, assembled together.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “आ रात्रियु कळॆदु सूर्यनु मंडलदल्लि उदयिसलु ऎल्ल तपोधनरू पुर्वाह्नीकगळन्नु माडि पुनः सेरिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _मार्कण्डेयजी कहते हैं—_ जब वह �
 And although those mighty sages again and again spake unto Dyumatsena of the high fortune of Savitri, yet they were never satisfied. And it so happened, O king, that there came to that hermitage a large body of people from Salwa. And they brought tidings of the enemy of Dyumatsena having been slain by his own minister.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ ऎल्ल महर्षिगळु सावित्रिय महाभाग्यद कुरितु द्युमत्सेननिगॆ पुनः पुनः हेळियू तृप्तरागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदेव सर्वं सावित्र्या महाभाग्यं महर्षयः।  
@@ -83,6 +98,11 @@ And although those mighty sages again and again spake unto Dyumatsena of the hig
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग शाल्वद प्रजॆगळॆल्लरू नृपन बळिबंदु आ राजनु तन्न अमात्यनिंदले कॊल्लल्पट्टिद्दानॆ ऎंदु हेळिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -105,6 +125,13 @@ And although those mighty sages again and again spake unto Dyumatsena of the hig
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदे मंत्रियिंद अवन सहायकरू सबांधवरू हतरादरु. हागॆये अवन सेनॆयू इदन्नु तिळिदु पलायन माडिदॆयॆंदू हेळिदरु.
+
+“जनरॆल्लरू ऒंदे मतदिंद हिंदिन नृपनन्नु बयसिद्दारॆ. कण्णिरलि अथवा कुरुडनागिरलि, अवने नम्म राजनागबेकॆंदु अभिप्रायपट्टिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +160,11 @@ And although those mighty sages again and again spake unto Dyumatsena of the hig
 And they related unto him all that had happened, viz., how having heard that the usurper had been slain with all his friends and allies by his minister, his troops had all fled, and how all the subjects had become unanimous (on behalf of their legitimate king), saying, 'Whether possessed of sight or not, even he shall be our king!' And they said, 'We have been sent to thee in consequence of that resolve.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज! इदे निश्चयमाडि निन्न चतुरंग बलवन्नु रथगळन्नु तॆगॆदुकॊडु निन्नन्नु करॆदॊय्यलु इल्लिगॆ बंदिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेन निश्चयेनेह वयं प्रस्थापिता नृप।  
@@ -152,6 +184,11 @@ And they related unto him all that had happened, viz., how having heard that the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! हॊरडुववनागु. निनगॆ मंगळवागलि. निन्न नगरदल्लि जयघोषवागुत्तिदॆ. इंदिनिंद नीनु निन्न पितृपितामहर पदवन्नु चिरवागि आळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -189,6 +226,11 @@ And they related unto him all that had happened, viz., how having heard that the
 This car of thine, and this army also consisting of four kinds of forces, have arrived for thee! Good betide thee, O King! Do thou come! Thou hast been proclaimed in the city. Do thou for ever occupy the station belonging to thy lather and grand-father!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ दृष्टि बंदुदन्नु मत्तु आरोग्यदिंदिरुवुदन्नु कंडु विस्मितरागि राजनिगॆ ऎल्लरू बिद्दु नमस्करिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्षुष्मन्तं च तं दृष्ट्‌वा राजानं वपुषान्वितम्।  
@@ -220,6 +262,11 @@ This car of thine, and this army also consisting of four kinds of forces, have a
 And beholding the king possessed of sight and able-bodied, they bowed down their heads, their eyes expanded with wonder. Then having worshipped those old and Brahmanas dwelling in the hermitage and honoured by them in return, the king set out for his city.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजनु वृद्धरन्नू वनाश्रमवासि द्विजरन्नू अभिवंदिसि अवरॆल्लरन्नू पूजिसि तन्न नगरद कडॆ हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभिवाद्य तान् वृद्धान् द्विजानाश्रमवासिनः।  
@@ -243,6 +290,11 @@ And beholding the king possessed of sight and able-bodied, they bowed down their
 <details><summary>Ganguli</summary>
 
 And surrounded by the soldiers, Saivya also accompanied by Savitri, went in a vehicle furnished with shining sheets and borne on the shoulders of men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शैब्यॆयू कूड सावित्रियन्नॊडगूडि सुंदरवागि अलंकृतगॊंड, हलवारु जनरु ऎत्तिकॊंडु होगुत्तिद्द पल्लक्कियल्लि कुळितुकॊंडु, सेनॆयिंद सुत्तुवरॆदु, अल्लिंद हॊरटळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -270,6 +322,11 @@ And surrounded by the soldiers, Saivya also accompanied by Savitri, went in a ve
 Then the priests with joyful hearts installed Dyumatsena on the throne with his high-souled son as prince-regent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि संतोषदिंद पुरोहितरु द्युमत्सेननन्नु अभिषेकिसिदरु मत्तु अवन पुत्र महात्मनन्नु युवराजनन्नागि अभिषेकिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभिषिषिचुः प्रीत्या द्युमत्सेनं पुरोहिताः।  
@@ -293,6 +350,11 @@ Then the priests with joyful hearts installed Dyumatsena on the throne with his 
 <details><summary>Ganguli</summary>
 
 And after the lapse of a long time, Savitri gave birth to a century of sons, all warlike and unretreating from battle, and enhancing the fame of Salwa's race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बहळ समयद नंतर सावित्रियु कीर्तिवर्धकराद रणदल्लि हिंजरियद नूरु शूर मक्कळिगॆ जन्मवित्तळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -320,6 +382,11 @@ And after the lapse of a long time, Savitri gave birth to a century of sons, all
 And she also had a century of highly powerful uterine brothers born unto Aswapati, the lord of the Madras, by Malavi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये  मद्राधिप अश्वपतियू कूड मालवियल्लि अवळिगॆ तक्कुदाद सुमहाबल सोदर अण्णतम्मंदिरन्नु पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातॄणां सोदराणां च तथैवास्याभवच्छतम्।  
@@ -339,6 +406,11 @@ And she also had a century of highly powerful uterine brothers born unto Aswapat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ सावित्रियु तन्न तंदॆतायियरन्नू, अत्तॆमावरन्नू, पतिय कुलवन्नू ऎल्लरन्नू कष्टगळिंद उद्धरिसिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -365,6 +437,11 @@ And she also had a century of highly powerful uterine brothers born unto Aswapat
 Thus, O son of Pritha, did Savitri raise from pitiable plight to high fortune, herself, and her father and mother, her father-in-law and mother-in-law, as also the race of her husband. And like that gentle lady Savitri, the auspicious daughter of Drupada, endued with excellent character, will rescue you all."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सावित्रियंतॆ कुलांगनॆ कल्याणि शीलसम्मता द्रौपदियू कूड निम्मॆल्लरन्नू दाटिसुत्ताळॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैवैषा हि कल्याणी द्रौपदी शीलसम्मता।  
@@ -389,6 +466,11 @@ Thus, O son of Pritha, did Savitri raise from pitiable plight to high fortune, h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! हीगॆ आ महात्मनिंद बीळ्कॊंडु पांडवरु विशोकरू विज्वररू आगि काम्यकदल्लि वासिसिदरु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +506,13 @@ Vaisampayana said, "Thus exhorted by that high-souled sage, the son of Pandu, O 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो इस परम उत्तम सावित्री-उपाख्यानको भक्तिभावसे सुनेगा, वह मनुष्य सदा अपने समस्त मनोरथोंके सिद्ध होनेसे सुखी होगा और कभी दुःख नहीं पायेगा॥१७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि द्रौपदीहरणपर्वदल्लि पतिव्रतामहात्म्यॆयल्लि सावित्र्युपाख्यानदल्लि इन्नूराऎंभत्मूरनॆय अध्यायवु.  
+इदु महाभारतद आरण्यकपर्वदल्लि द्रौपदीहरणपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-2/18, उपपर्वगळु-42/100, अध्यायगळु-580/1995, श्लोकगळु-19409/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "119 प्रभासतीर्थमें बलरामज�
 
 प्रभासतीर्थमें बलरामजीके पाण्डवोंके प्रति सहानुभूतिसूचक दुःखपूर्ण उद्गार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरन मेलिन अनुकंपदिंद बलरामनु दुर्योधननन्नु निंदिसुवुदु; सेडु तीरिसिकॊळ्ळबेकॆन्नुवुदु (1-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "119 प्रभासतीर्थमें बलरामज�
 <details><summary>Ganguli</summary>
 
 Janamejaya said, "O thou of ascetic wealth! when the sons of Pandu and the Vrishnis reached the holy spot Prabhasa, what did they do and what conversation was held there by them, for all of them were of mighty souls, proficient in all the branches of science and both the Vrishnis and the sons of Pandu held one another in friendly estimation."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “तपोधन! प्रभासतीर्थदल्लि वृष्णिगळू पांडवरू सेरिदाग अवरु अल्लि एनु माडिदरु? याव विषयद कुरितु मातनाडिदरु?
+
+अवरॆल्लरू महात्मरु मत्तु सर्व शास्त्र विशारदरु. वृष्णिगळू पांडवरू परस्पर सुहृदयिगळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +85,11 @@ _जनमेजयने पूछा—_ तपोधन! प्रभास�
 Vaisampayana said, "When the Vrishnis reached the holy spot Prabhasa, the sacred landing-place on the coast of the sea, they surrounded the sons of Pandu and waited upon them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “सागर तीरदल्लि पुण्य तीर्थ प्रभासतीर्थदल्लि सेरिदाग वृष्णिगळु वीर पांडवरन्नु सुत्तुवरॆदु गौरविसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभासतीर्थं सम्प्राप्य पुण्यं तीर्थं महोदधेः।  
@@ -96,6 +113,11 @@ _वैशम्पायनजीने कहा—_ राजन्! प्�
 <details><summary>Ganguli</summary>
 
 Then Valarama, resembling in hue the milk of the cow and the Kunda flower and the moon and the silver and the lotus root and who wore a wreath made of wild flowers and who had the ploughshare for his arms, spake to the lotuseyed one, saying, 'O Krishna, I do not see that the practice of virtue leads to any good or that unrighteous practices can cause evil, since the magnanimous Yudhishthira is in this miserable state, with matted hair, a resident of the wood, and for his garment wearing the bark of trees.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग हसुविन हालिनंतॆ, मल्लिगॆयंतॆ, चंद्रनंतॆ, कमलद ऎळॆयंतॆ बिळियागि हॊळॆयुत्तिद्द वनमालि, हलायुध रामनु पुष्करेक्षण कृष्णनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -129,6 +151,11 @@ Then Valarama, resembling in hue the milk of the cow and the Kunda flower and th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“कृष्ण! महात्म युधिष्ठिरनु जटाधारियागि चीरवस्त्रगळन्नु धरिसि वनवन्नाश्रयिसि कष्टपडुत्तिद्दानॆ ऎंदरॆ धर्मदल्लि नडॆयुववरिगॆ जयवागली अधर्मदल्लि नडॆयुववरिगॆ पराभववागली इल्लवॆंदल्लवे!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -166,6 +193,13 @@ _बलदेवजी बोले—_ श्रीकृष्ण! जान �
 <details><summary>Ganguli</summary>
 
 And Duryodhana is now ruling the earth, and the ground doth not yet swallow him up. From this, a person of limited sense would believe a vicious course of life is preferable to a virtuous one. When Duryodhana is in a flourishing state and Yudhishthira, robbed of his throne, is suffering thus, what should people do in such a matter?--This is the doubt that is now perplexing all men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु भूमियन्नु आळुत्तिद्दानॆ. आदरॆ भूमियु अवनन्नु कबळिसुवुदिल्ल. इदरिंद अल्पबुद्धि नरनु धर्मदल्लि नडॆयुवुदक्किंत अधर्मदल्लि नडॆयुवुदे लेसु ऎंदु अंदुकॊळ्ळबहुदु.
+
+दुर्योधननु अभिवृद्धि हॊंदुत्तिद्दानॆ मत्तु युधिष्ठिरनु राज्यवन्नु कळॆदुकॊंडु असुखियागिद्दानॆ ऎंदरॆ साधारण जनरु एळिगॆ हॊंदलु एनु माडबेकु ऎंदु मनुष्यरल्लि ऒंदु शंखॆयु मूडुवुदिल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -208,6 +242,11 @@ And Duryodhana is now ruling the earth, and the ground doth not yet swallow him 
 Here is the lord of men sprung from the god of virtue, holding fast to a righteous path, strictly truthful and of a liberal heart. This son of Pritha would give up his kingdom and his pleasure but would not swerve from the righteous path, in order to thrive. How is it that Bhishma and Kripa and the Brahmana Drona and the aged king, the senior member of the house, are living happily, after having banished the sons of Pritha?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मवे बलवागिद्द, धर्मरतनाद, सत्यधृतियाद, दानियाद ई राजनु राज्यवन्नु कळॆदुकॊंडनॆंदरॆ, पार्थरु एळिगॆ हॊंदबेकॆंदरॆ अवरु धर्मद दारियन्नु बिडबेके?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं स धर्मप्रभवो नरेन्द्रो  
@@ -242,6 +281,11 @@ Here is the lord of men sprung from the god of virtue, holding fast to a righteo
 Fie upon the vicious-minded leaders of Bharata's race! What will that sinner, the chieftain of the earth, say to the departed forefathers of his race, when the wretch will meet them in the world to come? Having hurled from the throne his in-offensive sons, will he be able to declare that he had treated them in a blameless way?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थरन्नु हॊरगट्टि हेगॆ ताने भीष्म, विप्रराद कृप द्रोणरु, कुलद वृद्ध राजनु सुखवन्नु हॊंदिद्दारॆ? भरत प्रधानर पापबुद्धिगॆ धिक्कार!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं नु भीष्मश्च कृपश्च विप्रो  
@@ -265,6 +309,11 @@ Fie upon the vicious-minded leaders of Bharata's race! What will that sinner, th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पापवॆसगदे इद्द मक्कळन्नु राज्यदिंद हॊरहाकि राजनु तन्न पितृगळन्नु सेरिदाग एनु हेळुत्तानॆ? तानु इन्नॊब्बर मक्कळॊंदिगॆ सरियागि नडॆदुकॊळ्ळदे पापवॆसगिद्देनॆंदे?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -298,6 +347,11 @@ Fie upon the vicious-minded leaders of Bharata's race! What will that sinner, th
 <details><summary>Ganguli</summary>
 
 He doth not now see with his mind's eye how he hath become so sightless, and on account of what act he hath grown blind among the kings of this entire earth. Is it not because he hath banished Kunit's son from his kingdom?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिवरल्लि कुरुडनागि हुट्टिद तानु तन्न बुद्धिय कण्णुगळिंद नोडदे कौंतेयरन्नु राज्यदिंद हॊर हाकिदॆनॆंदु हेळुत्तानॆये?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -334,6 +388,11 @@ He doth not now see with his mind's eye how he hath become so sightless, and on 
 I have no doubt that Vichitravirya's son, when he with his sons perpetrated this inhuman act, beheld on the spot where dead bodies are burnt, flowering trees of a golden hue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न पुत्ररॊंदिगॆ विचित्रवीर्यन मगनु पितृलोकद नॆलदल्लि समृद्धवागि चिगुरुव बंगारद बण्णद मरगळन्नु खंडितवागियू नोडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नूनं समृद्धान् पितृलोकभूमौ  
@@ -368,6 +427,11 @@ I have no doubt that Vichitravirya's son, when he with his sons perpetrated this
 <details><summary>Ganguli</summary>
 
 Verily he must have asked them, when those stood before him with their shoulders projected forward towards him, and with their large red eyes staring at him, and he must have listened to their evil advice, since he fearlessly sent away Yudhishthira to the forest, who had all his weapons of war with him and was borne company by his younger brothers. This Bhima here, whose voracious appetite is like that of a wolf, is able to destroy with the sole strength of his powerful arms, and without the help of any weapons of war, a formidable array of hostile troops. The forces in the field of battle were utterly unmanned on hearing his war-cry. And now the strong one is suffering from hunger and thirst, and is emaciated with toilsome journeys.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ ऎत्तर मत्तु अगल भुजगळन्नु हॊंदिद, अगलवाद कॆंपु कण्णुगळुळ्ळवरन्नु केळुव अवश्यकतॆयिल्ल. याकॆंदरॆ अवरु शस्त्रगळन्नु पडॆद युधिष्ठिरनन्नु अवन तम्मंदिरन्नु शंकॆयिल्लदे अरण्यक्कॆ अट्टिदरॆंदु उत्तरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -410,6 +474,11 @@ Verily he must have asked them, when those stood before him with their shoulders
 But when he will take up in his hand arrows and diverse other weapons of war, and meet his foes in the field of battle, he will then remember the sufferings of his exceedingly miserable forest-life, and kill his enemies to a man: of a certainty do I anticipate this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई दीर्घभुजगळ वृकोदरनु आ शत्रुगळ समृद्ध सेनॆयन्नु निरायुधनागिये सदॆबडियुत्तानॆ! अवन युद्धगर्जनॆयन्नु केळिद सेनॆगळु मल मूत्रगळ विसर्जनॆ माडुत्तारॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽयं परेषां पृतनां समृद्धां  
@@ -433,6 +502,11 @@ But when he will take up in his hand arrows and diverse other weapons of war, an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हसिवॆ, बायारिकॆ मत्तु प्रयाणदिंद कृशनागिरुव ई तरस्वियु आयुध बाणगळन्नु हिडिदु अवरन्नु ऎदुरिसिदाग घोरतरवाद ई अरण्यवासवन्नु नॆनपिसिकॊंडु अवरन्नु निःशेषगॊळिसुत्तानॆ ऎन्नुवुदु ननगॆ खंडितवॆनिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -466,6 +540,11 @@ But when he will take up in his hand arrows and diverse other weapons of war, an
 <details><summary>Ganguli</summary>
 
 There is not throughout the whole world a single soul who can boast of strength and prowess equal to his. And his body, alas! is emaciated with cold, and heat and winds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवन वीर्य मत्तु बलक्कॆ सरिसाटियादवनु ऎंदू ई पृथ्विय राजरल्लि इरलिल्ल मत्तु इरलाररु! छळि, सॆखॆ, गाळि मत्तु बिसिलिनिंद बळलि बॆंडागिद्द इवनु रणरंगदल्लि तन्न शत्रुगळु उळियदंतॆ माडुत्तानॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -505,6 +584,13 @@ There is not throughout the whole world a single soul who can boast of strength 
 <details><summary>Ganguli</summary>
 
 But when he will stand up for fight, he will not leave a single man out of his foes. This powerful hero, who is a very great warrior when mounted on a car--this Bhima, of appetite rivalling a wolf's conquered single-handed all the rulers of men in the east, together with, those who followed them in battle; and he returned from those wars safe and uninjured. And that same Bhima, miserably dressed in the bark of trees, is now leading a wretched life in the woods. This powerful Sahadeva vanquished all the kings in the south; those lords of men who had gathered on the coast of the sea,--look at him now in an anchorite's dress.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रथदल्लि एकांगियागिद्दु पूर्वदिक्किन राजरन्नु रणदल्लि अनुचररॊंदिगॆ गॆद्दनंतर स्वागतिसल्पट्ट आ अतिरथ, तरस्वी वृकोदरनु इंदु वनदल्लि चीरवन्नु धरिसिकॊंडु कष्टपडुत्तिद्दानॆ!
+
+दंतकूरदल्लि सेरिद्द दक्षिणात्यद महीपाल राजरुगळन्नु सोलिसिद ई सहदेवनु इंदु तपस्विगळंतॆ तापसवेष धरिसिदुदन्नु नोडु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -547,6 +633,11 @@ Valiant in battle Nakula vanquished single-handed the kings who ruled the region
 She hath been always accustomed to a life of happiness; how is she now enduring this exceedingly miserable life in this wood!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंटियागि रथदल्लि कुळितु पश्चिमदिक्किनल्लिद्द युद्धद मत्तेरिद्द राजरुगळन्नु सोलिसिद वीरनु ई वनदल्लि इंदु जटाधारियागि, मलिनांगनागि संचरिसुत्ता, फलमूलगळिंद जीवनवन्नु नडॆसुत्तिद्दानल्ला!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः पार्थिवानेकरथेन जिग्ये  
@@ -581,6 +672,11 @@ She hath been always accustomed to a life of happiness; how is she now enduring 
 And the son of the god of virtue,--virtue which stands at the head of all the there pursuits of life--and the son of the wind-god and also the son of the lord of celestials, and those two sons of the celestial physicians,--being the sons of all those gods and always accustomed to a life of happiness, how are they living in this wood, deprived of all comforts?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समृद्धवाद सत्रद वेदियिंद उत्पन्नळाद अतिरथ राजन मगळु, सुखार्हळाद ई सतियु हेगॆ ताने ई वनवासद दुःखवन्नु इंदु सहिसिकॊंडिद्दाळॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्रे समृद्धेऽतिरथस्य राज्ञो  
@@ -609,6 +705,11 @@ And the son of the god of virtue,--virtue which stands at the head of all the th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+त्रिवर्गमुख्यन, समीरणन, देवेश्वरन मत्तु अश्विनियर - ई सुरर मक्कळु, सुखक्कॆ अर्हरागिद्दरू, हेगॆ ताने कष्टकर अरण्यदल्लि अलॆयुत्तिद्दारॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -644,6 +745,11 @@ And the son of the god of virtue,--virtue which stands at the head of all the th
 When the son of Virtue met with defeat, and when his wife, his brothers, his followers, and himself were all driven forth, and Duryodhana began to flourish, why did not the earth subside with all its hills?"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हॆंडतियॊंदिगॆ धर्मजननन्नु गॆद्दु, तम्मंदिरु मत्तु अनुयायिगळॊंदिगॆ अवनन्नु हॊरगट्टियू दुर्योधननु अभिवृद्धिहॊंदुत्तिद्दानादरू गिरिशिखरगळॊडनॆ ई भूमियु एकॆ नाशवागुत्तिल्ल?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जिते हि धर्मस्य सुते सभार्ये  
@@ -655,6 +761,11 @@ When the son of Virtue met with defeat, and when his wife, his brothers, his fol
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पत्नीसहित धर्मराज युधिष्ठिर जूएमें हार गये और भाइयों एवं सेवकोंसहित राज्यसे बाहर कर दिये गये, उधर दुर्योधन (अनीतिपरायण होकर भी दिनोदिन) बढ़ रहा है, ऐसी दशामें पर्वतोंसहित यह पृथ्वी क्यों नहीं फट जाती?॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि प्रभासदल्लि यादवपांडवसमागमदल्लि नूराहत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

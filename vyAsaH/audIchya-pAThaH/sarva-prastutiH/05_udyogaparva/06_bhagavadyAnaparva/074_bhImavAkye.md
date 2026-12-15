@@ -14,6 +14,11 @@ title_full = "074 भीमसेनका शान्तिविषयक प
 
 भीमसेनका शान्तिविषयक प्रस्ताव
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+आग भीमनु कौरवरल्लि युद्धद भयवन्नु हुट्टिसबेडवॆंदू, दुर्योधननल्लि कटुवागि मातनाडबेडवॆंदू, “भरतरन्नु नाशगॊळिसुव बदलागि नावु ऎल्लरू दुर्योधननिगॆ शिरबागिसि विनयदिंद नडॆदुकॊळ्ळुत्तेवॆ” ऎंदू कृष्णनिगॆ हेळुवुदु (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "074 भीमसेनका शान्तिविषयक प
 <details><summary>Ganguli</summary>
 
 "Bhima said, 'Speak thou, O slayer of Madhu, in such a strain that there may be peace with the Kurus. Do not threaten them with war.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेननु हेळिदनु: “मधुसूदन! कुरुगळिगॆ शांतियागुव रीतियल्लिये मातनाडु. युद्धद भीतियन्नु अवरल्लि हुट्टिसबेड!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _भीमसेन बोले—_ मधुसूदन! आप कौरव�
 Resenting everything, his wrath always excited, hostile to his own good and arrogant, Duryodhana should not be roughly addressed. Do thou behave towards him with mildness. Duryodhana is by nature sinful of heart like that of a robber, intoxicated with the pride of prosperity, hostile to the Pandavas, without foresight, cruel in speech, always disposed to censure others, of wicked prowess, of wrath not easily to be appeased, not susceptible of being taught, of wicked soul, deceitful in behaviour, capable of giving up his very life rather than break or give up his own opinion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमर्षि, नित्यवू कोपदल्लिरुव, इन्नॊब्बर श्रेयस्सन्नु द्वेषिसुव दुर्योधननॊडनॆ कटुवागि मातनाडबेड. सौम्यवागिये व्यवहरिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमर्षी जातसंरम्भः श्रेयोद्वेषी महामनाः।  
@@ -88,6 +103,11 @@ Resenting everything, his wrath always excited, hostile to his own good and arro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वभावदल्लिये पापिष्टनागिरुव, मनस्सिनल्लि दस्युगळिगॆ समनाद, मुंदिन आलोचनॆये इल्लद, निष्ठूरी, मोसगार, क्रूर पराक्रमि, तुंबा समयदवरॆगॆ कोपवन्निट्टुकॊळ्ळुव, पापात्म, तन्न संपत्तन्नु हंचिकॊळ्ळुव मॊदलु सायुत्तेनॆ ऎन्नुव दुर्योधननु तनगॆ सेरिद्दु ऎंदु तिळिदुदन्नु नमगॆ कॊडलार. कृष्ण! अंथवनॊडनॆ शांतियन्नु केळुवुदु परमदुष्करवॆंदु ननगन्निसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +179,11 @@ Peace with such a one, O Krishna, is, I suppose, most difficult.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु तन्न मित्ररन्नू कीळागि काणुत्तानॆ, धर्मवन्नु तॊरॆदिद्दानॆ, सुळ्ळन्नु प्रीतिसुत्तानॆ, मत्तु सुहृदयर मातुगळन्नू योचनॆगळन्नू स्वीकरिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुहृदामप्यवाचीनस्त्यक्तधर्मा प्रियानृतः ।  
@@ -189,6 +214,11 @@ Peace with such a one, O Krishna, is, I suppose, most difficult.
 Regardless of the words of even his well-wishers, destitute of virtue, loving falsehood, he always acts against the words of his counsellors and wounds their hearts. Like a serpent hid within reeds, he naturally commits sinful acts, depending on his own wicked disposition, and obedient to the impulse of wrath.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु सिट्टिन वशक्कॆ सिलुकि दुष्टस्वभाववन्नु तळॆदिद्दानॆ. हुल्लु कड्डिगळ मेलॆ तॆवळुव हाविनंतॆ स्वभावतः पापदिंदले नडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मन्युवशमापन्नः स्वभावं दुष्टमास्थितः।  
@@ -212,6 +242,11 @@ Regardless of the words of even his well-wishers, destitute of virtue, loving fa
 <details><summary>Ganguli</summary>
 
 What army Duryodhana hath, what his conduct is, what his nature, what his might, and what his prowess, are all well-known to thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधनन सेनॆयु ऎंथहुदु, अवन शीलवु ऎंथहुदु, स्वभाववु ऎंथहुदु, बलवु ऎंथहुदु मत्तु पराक्रमवु ऎंथहुदु ऎंदु ऎल्लवू निनगॆ तिळिदे इदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -239,6 +274,11 @@ What army Duryodhana hath, what his conduct is, what his nature, what his might,
 Before this, the Kauravas with their son passed their days in cheerfulness, and we also with our friends rejoiced like the younger brother of Indra, with Indra himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ कुरुगळु पुत्ररॊंदिगॆ मत्तु नम्मॊंदिगॆ इंद्रन हिरियरंतॆ बंधुगळॊंदिगॆ मुददिंद इरुत्तिद्दॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा प्रसन्नाः कुरवः सहपुत्रास्तथा वयम्।  
@@ -264,6 +304,11 @@ Before this, the Kauravas with their son passed their days in cheerfulness, and 
 Alas, by Duryodhana's wrath, O slayer of Madhu, the Bharatas will all be consumed, even like forests by fire at the end of the dewy seasons, and, O slayer of Madhu, well-known are those eighteen kings that annihilated their kinsmen, friends, and relatives.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग दुर्योधनन क्रोधदिंदागि छळिगालद कॊनॆयल्लि बॆंकि हत्ति उरियुव काडिनंतॆ भारतरु आगिद्दारॆ मधुसूदन!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनस्य क्रोधेन भरता मधुसूदन।  
@@ -283,6 +328,11 @@ Alas, by Duryodhana's wrath, O slayer of Madhu, the Bharatas will all be consume
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! तम्म कुलदवरन्नु, सुहृदयरन्नु मत्तु बांधवरन्नु नाशगॊळिसिद हदिनॆंटु राजरु प्रख्यातरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -322,6 +372,13 @@ Alas, by Duryodhana's wrath, O slayer of Madhu, the Bharatas will all be consume
 <details><summary>Ganguli</summary>
 
 Even as, when Dharma became extinct, Kali was born in the race of Asuras flourishing with prosperity and blazing with energy, so was born Udavarta among the Haihayas. Janamejaya among the Nepas, Vahula among the Talajanghas, proud Vasu among the Krimis, Ajavindu among the Suviras, Rushardhik among the Surashtras, Arkaja among the Valihas, Dhautamulaka among the Chinas, Hayagriva among the Videhas, Varayu among the Mahaujasas, Vahu among the Sundaras, Pururavas among the Diptakshas, Sahaja among the Chedis and Matsyas, Vrishaddhaja among the Praviras, Dharana among the Chandra-batsyas, Bigahana among the Mukutas and Sama among the Nandivegas. These vile individuals, O Krishna, spring up, at the end of each Yuga, in their respective races, for the destruction of their kinsmen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मद पर्यायकालवु बंदाग समृद्धरागिद्द असुररल्लि तेजस्सिनल्लि अग्नियंतिरुव बलियु जनिसिदनु.
+
+हैहयरल्लि उदावर्त, नीपरल्लि जनमेजय, तालजंघरल्लि बहुल, कृमिगळल्लि उद्धत वसु, सुवीररल्लि अजबिंदु, सुराष्ट्ररल्लि कुशर्धिक, बलीहरल्लि अर्कज, चीणरल्लि धौतमूलक, विदेहरल्लि हयग्रीव, महौजसरल्लि वरप्र, सुंदरवेगरल्लि बाहु, दीप्ताक्षणरल्लि पुरूरवरु, चेदि-मत्स्यरल्लि सहज, प्रचेतरल्लि बृहद्बल, इंद्रवत्सरल्लि धारण, मुकुटरल्लि विगाहन, नंदिवेगरल्लि शम ई कुलपांसकरु युगांतदल्लि कुलगळल्लि पुरुषाधमरागि जनिसिदरु कृष्ण!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -364,6 +421,11 @@ Even as, when Dharma became extinct, Kali was born in the race of Asuras flouris
 So hath Duryodhana, the very embodiment of sin and the disgrace of his race, been born, at the end of the Yuga, amongst us the Kurus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई युगांत्यदल्लि कालसंभृतनागि कुरुगळ कुलद कॆंडवागि पापपूरुष दुर्योधननु हुट्टिकॊंडिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्ययं नः कुरूणां स्याद् युगान्ते कालसम्भृतः।  
@@ -387,6 +449,11 @@ So hath Duryodhana, the very embodiment of sin and the disgrace of his race, bee
 <details><summary>Ganguli</summary>
 
 Therefore, O thou of fierce prowess, thou shouldst address him slowly and mildly, not in bitter but sweet words fraught with virtue and profit, and discourse fully on the subject so as to attract his heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद अवनॊंदिगॆ मृदुवागि, निधानवागि धर्मार्थगळन्नु सेरिसि, अवन इच्छॆगॆ कूडिबरुवंतॆ मातनाडु. उग्रवागि पराक्रमदिंद बेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -425,6 +492,11 @@ Therefore, O thou of fierce prowess, thou shouldst address him slowly and mildly
 All of us, O Krishna, would rather in humiliation follow Duryodhana submissively, but, oh, let not the Bharatas be annihilated.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! भरतरन्नु नाशगॊळिसुव बदलागि नावु ऎल्लरू दुर्योधननिगॆ शिरबागिसि विनयदिंद नडॆदुकॊळ्ळुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि दुर्योधनं कृष्ण सर्वे वयमधश्चराः।  
@@ -454,6 +526,11 @@ All of us, O Krishna, would rather in humiliation follow Duryodhana submissively
 <details><summary>Ganguli</summary>
 
 O Vasudeva, act in such a way that we may rather live as strangers to the Kurus than incurring the sin of bringing about the destruction of the whole race should touch them, O Krishna, let the aged Grandsire and the other counsellors of the Kurus be asked to bring about brotherly feelings between brothers and to pacify the son of Dhritarashtra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेव! कुरुगळॊंदिगॆ अवनु नम्म विषयदल्लि उदासीननागुवंतॆ एनन्नादरू माडु. कुरुगळन्नु विनाशवु मुट्टदिरलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -486,6 +563,11 @@ O Vasudeva, act in such a way that we may rather live as strangers to the Kurus 
 Even this is what I say.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! भ्रातृगळल्लि उत्तम भ्रातृत्वविरुवंतॆ धार्तराष्ट्ररु प्रशांतरागुवंतॆ वृद्ध पितामहनल्लि मत्तु सभासदरल्लि मातनाडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाच्यः पितामहो वृद्धो ये च कृष्ण सभासदः।  
@@ -511,6 +593,11 @@ Even this is what I say.
 King Yudhishthira also approveth of this, and Arjuna too is averse to war, for there is great compassion in him.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदु नानु हेळुवंथहुदु. राजनू इदक्कॆ ऒप्पिगॆयन्नित्तिद्दानॆ. अर्जुननल्लि दयॆयिदॆ. अर्जुननंतू युद्धवन्नु बयसुवुदिल्ल.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमेतद् ब्रवीम्येवं राजा चैव प्रशंसति।  
@@ -520,6 +607,11 @@ King Yudhishthira also approveth of this, and Arjuna too is averse to war, for t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मैं इस प्रकार शान्ति-स्थापनके लिये कह रहा हूँ। राजा युधिष्ठिर भी शान्तिकी ही प्रशंसा करते हैं और अर्जुन भी युद्धके इच्छुक नहीं हैं; क्योंकि अर्जुनमें बहुत अधिक दया भरी हुई है॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि भीमवाक्य ऎन्नुव ऎप्पत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "002 विदुरजीका राजा धृतराष्
 
 विदुरजीका राजा धृतराष्ट्रको समझाकर उनको शोकका त्याग करनेके लिये कहना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विदुरनु सुभाषितगळन्नु हेळि दृतराष्ट्रनन्नु संतविसिदुदु (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "002 विदुरजीका राजा धृतराष्
 Vaishampayana said, "Listen, O Janamejaya, to the nectar-like words that Vidura said unto the son of Vicitravirya and by which he gladdened that bull among men!
 
 "Vidura said, ‘Rise, O king! Why art thou stretched on the earth?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग विदुरनु अमृत समान मातुगळिंद पुरुषर्षभ वैचित्रवीर्यनन्नु आह्लादगॊळिसिदनु. एनु हेळिदनॆन्नुवुदन्नु केळु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “मेलेळु राजन्! एकॆ मलगिरुवॆ? बुद्धियिंद निन्न मनस्सन्नु स्थिरगॊळिसिको! स्थिर-जंगमगळु मत्तु मनुष्यरु ऎल्लर निर्णयवू ऒंदे!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तिष्ठ राजन् किं शेषे धारयात्मानमात्मना।  
@@ -108,6 +123,11 @@ _विदुरजी बोले—_ राजन्! आप धरतीप�
 Bear thyself up with thy own self. O king, even this is the final end of all living creatures. Everything massed together ends in destruction; everything that gets high is sure to fall down. Union is certain to end in separation; life is sure to end in death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संग्रहिसिदुदॆल्लवू कडिमॆयागुत्तवॆ. मेलेरिदवु कॆळगॆ बीळुत्तवॆ. सेरुविकॆयु वियोगदल्लि कॊनॆयागुत्तदॆ. मत्तु जीवनवु मरणदल्लि कॊनॆगॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे क्षयान्ता निचयाः पतनान्ताः समुच्छ्रयाः।  
@@ -133,6 +153,11 @@ Bear thyself up with thy own self. O king, even this is the final end of all liv
 The destroyer, O Bharata, drags both the hero and the coward. Why then, O bull amongst Kshatriyas, should not Kshatriyas engage in battle? He that does not fight is seen to escape with life. When, however, one’s time comes, O king, one cannot escape.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! क्षत्रियर्षभ! शूरनागिरलि हेडियागिरलि यमनु ऎळॆदुकॊंडु होगुत्तानॆ. हीगिरुवाग क्षत्रियरु एकॆ युद्धमाडुवुदिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा शूरं च भीरुं च यमः कर्षति भारत।  
@@ -152,6 +177,11 @@ The destroyer, O Bharata, drags both the hero and the coward. Why then, O bull a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! युद्धमाडदे उळिदुकॊंडिरुववरु मत्तु युद्धमाडियू जीवंतविरुववरु ऎल्लरिगू कालवु ऒंदेरीतियल्लि वर्तिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -326,6 +356,11 @@ It behoveth thee not, O king, to grieve for those that have been slain in battle
 If the scriptures are any authority, all of them must have obtained the highest end. All of them were versed in the Vedas; all of them had observed vows. Facing the foe all of them have met with death. What matter of sorrow is there in this? Invisible they had been (before birth). Having come from that unknown region, they have once more become invisible. They are not thine, nor art thou theirs. What grief then is there in such disappearance?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! शास्त्रगळ प्रमाणद प्रकार युद्धदल्लि हतरादवर कुरितु शोकिसबारदु. एकॆंदरॆ अवरु परम गतियन्नु पडॆदिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चाप्येतान् हतान् युद्धे राजन् शोचितुमर्हसि।  
@@ -345,6 +380,11 @@ If the scriptures are any authority, all of them must have obtained the highest 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरू वेदाध्ययन माडिद्दरु. ऎल्लरू व्रतगळन्नु नडॆसिद्दरु. ऎल्लरू शत्रुगळन्नु ऎदुरिसिये मडिदरु. अदरल्लि दुःखिसुवुदेनिदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,6 +409,11 @@ If the scriptures are any authority, all of them must have obtained the highest 
 <details><summary>Ganguli</summary>
 
 If slain, one wins heaven. By slaying, fame is won.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कण्णिगॆ काणिसदे इरुवल्लिंद बंद अवरु पुनः कण्णिगॆ काणिसदे इरुवल्लिगॆ होगिद्दारॆ! अवरु निन्नवरू अल्ल. नीनु अवरवनू अल्ल. अदरल्लि दुःखिसुवुदेनिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -399,6 +444,11 @@ If slain, one wins heaven. By slaying, fame is won.
 <details><summary>Ganguli</summary>
 
 Both these, with respect to us, are productive of great merit. Battle, therefore, is not bootless.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्तरू स्वर्गवन्नु पडॆयुत्तारॆ. कॊंदरू यशस्सन्नु पडॆयुत्तारॆ. इवॆरडू महागुणयुक्तवादवुगळु. आदुदरिंद रणदल्लि यावुदू निष्फलवागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -437,6 +487,11 @@ Both these, with respect to us, are productive of great merit. Battle, therefore
 No doubt, Indra will contrive for them regions capable of granting every wish. These, O bull among men, become the guests of Indra. Men cannot, by sacrifices with profuse gifts, by ascetic penances and by learning, go so speedily to heaven as heroes slain in battle. On the bodies of hostile heroes constituting the sacrificial fire, they poured their arrowy libations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर कामनॆगळिगॆ तक्कंतॆ इंद्रने लोकगळन्नु सिद्धपडिसुत्तानॆ. पुरुषर्षभ! अवरु इंद्रन अतिथिगळे आगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां कामदुघाल्ँलोकानिन्द्रः संकल्पयिष्यति ।  
@@ -462,6 +517,11 @@ No doubt, Indra will contrive for them regions capable of granting every wish. T
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि हतराद शूर नररु स्वर्गक्कॆ होगुवंतॆ बहळ दक्षिणॆगळन्नित्तु यज्ञगळन्नु माडुवुदरिंदलू, तपस्सिनिंदलू, मत्तु विद्यॆयिंदलू साध्यविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -593,6 +653,11 @@ It behoveth thee not to suffer thyself to be overwhelmed with sorrow and to aban
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई संसारदल्लि नावु साविरारु माता-पितृगळन्नु, नूरारु मक्कळु-पत्नियरन्नु अनुभविसिद्देवॆ. आदरॆ ईग अवरु यारवरु मत्तु नावु यारु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातापितृसहस्राणि पुत्रदारशतानि च ।  
@@ -618,6 +683,11 @@ It behoveth thee not to suffer thyself to be overwhelmed with sorrow and to aban
 These, however, affect the ignorant but are nothing to him that is wise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शोकपडलु सहस्रारु कारणगळिरुत्तवॆ मत्तु भयपडलु सहस्रारु कारणगळिरुत्तवॆ. आदरॆ अवु केवल मूढरन्नु दिननित्यवू बाधिसुत्तिरुत्तदॆ. पंडितरन्नल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोकस्थानसहस्राणि भयस्थानशतानि च ।  
@@ -641,6 +711,11 @@ These, however, affect the ignorant but are nothing to him that is wise.
 <details><summary>Ganguli</summary>
 
 There is none dear or hateful to Time, O best of the Kurus! Time is indifferent to none. All are equally dragged by Time. Time causeth all creatures to grow, and it is Time that destroyeth everything. When all else is asleep, Time is awake. Time is irresistible. Youth, beauty, life, possessions, health, and the companionship of friends, all are unstable. He that is wise will never covet any of these. It behoveth thee not to grieve for what is universal. A person may, by indulging in grief, himself perish, but grief itself, by being indulged in, never becomes light. Ifthou feelest thy grief to be heavy, it should be counteracted by not indulging in it. Even this is the medicine for grief, viz., that one should not indulge in it. By dwelling on it, one cannot lessen it. On the other hand, it grows with indulgence. Upon the advent of evil or upon the bereavement of something that is dear, only they that are of little intelligence suffer their minds to be afflicted with grief. This is neither Profit, nor Religion, nor Happiness, on which thy heart is dwelling.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुसत्तम! कालक्कॆ यारू प्रियरादवरिल्ल; द्वेषिगळू इल्ल. प्रीति-द्वेषगळिल्लद मध्यस्थनू इल्ल. कालवु सर्ववन्नू ऎळॆदुकॊंडु होगुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -688,6 +763,11 @@ The indulgence of grief is the certain means of one’s losing one’s objects.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जीव, रूप, यौवन, द्रव्यसंचय, आरोग्य, प्रियरॊंदिगॆ वास इवॆल्लवू अनित्यवादवुगळु. पंडितनु इवुगळल्लि आसॆपडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनित्यं यौवनं रूपं जीवितं द्रव्यसंचयः।  
@@ -707,6 +787,11 @@ The indulgence of grief is the certain means of one’s losing one’s objects.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देशक्के ऒदगिबंदिरुव दुःखवन्नु निनगॊब्बनिगे बंदिरुव दुःखवॆंदु शोकिसुवुदु सरियल्ल. शोकिसुत्तले मरणहॊंदिदरू अवन शोकवु होगुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -734,6 +819,11 @@ The indulgence of grief is the certain means of one’s losing one’s objects.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पराक्रमविरुववनु शोकिसुवुदक्कॆ बदलागि अदक्कॆ परिहारवन्नु कंडुकॊळ्ळबेकु. नडॆदुहोगिदुदर कुरितु चिंतिसदिरुवुदे दुःखक्कॆ चिकित्सॆ. चिंतॆयिंद दुःखवु इन्नू हॆच्चागुवुदे हॊरतु शोकवु हॊरटुहोगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशोचन् प्रतिकुर्वीत यदि पश्येत् पराक्रमम्।  
@@ -760,6 +850,11 @@ The indulgence of grief is the certain means of one’s losing one’s objects.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्पबुद्धिय मनुष्यरु अनिष्टवन्नु पडॆयुवुदरिंद मत्तु प्रियवादुद्दन्नु कळॆदुकॊळ्ळुवुदरिंद मानसिक दुःखवन्नु अनुभविसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -790,6 +885,11 @@ The indulgence of grief is the certain means of one’s losing one’s objects.
 <details><summary>Ganguli</summary>
 
 Through it, one falls away from the three great ends of life (religion, profit, and pleasure).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई शोकवु अर्थ-धर्म-सुखगळ साधकवल्ल. ई रीतिय दुःखवु मनुष्यनन्नु माडबेकाद कर्तव्यदिंद भ्रष्टनन्नागिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -823,6 +923,11 @@ Through it, one falls away from the three great ends of life (religion, profit, 
 They that are destitute of contentment, are stupefied on the accession of vicissitudes dependent upon the possession of wealth. They, however, that are wise, are on the other hand, unaffected by such vicissitudes. One should kill mental grief by wisdom, just as physical grief should be killed by medicine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनद बेरॆ बेरॆ अवस्था-विशेषगळन्नु हॊंदि असंतुष्टरागि नररु विमोहगॊळ्ळुत्तारॆ. आदरॆ पंडितरु अवुगळिंद संतोषवन्ने पडॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यामन्यां धनावस्थां प्राप्य वैशेषिकीं नराः ॥ ३० ॥  
@@ -853,6 +958,11 @@ They that are destitute of contentment, are stupefied on the accession of viciss
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मानसिक दुःखवन्नु प्रज्ञॆयिंदलू, शारीरिक दुःखवन्नु औषधगळिंदलू परिहरिसिकॊळ्ळबेकु. इदु ज्ञानद सामर्थ्य. बालकर समनागिरबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -886,6 +996,11 @@ They that are destitute of contentment, are stupefied on the accession of viciss
 Wisdom hath this power. They, however, that are foolish, can never obtain tranquillity of soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पूर्वकृत कर्मवु मनुष्यनु मलगिरुवाग जॊतॆयल्लिये मलगुत्तदॆ, निंतिरुवाग जॊतॆयल्लिये निंतिरुत्तदॆ मत्तु ओडि होगुवाग जॊतॆयल्लिये ओडि बरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शयानं चानुशेते हि तिष्ठन्तं चानुतिष्ठति।  
@@ -909,6 +1024,11 @@ Wisdom hath this power. They, however, that are foolish, can never obtain tranqu
 <details><summary>Ganguli</summary>
 
 The acts of a former life closely follow a man, insomuch that they lie by him when he lies down, stay by him when he stays, and run with him when he runs. In those conditions of life in which one acts well or ill, one enjoys or suffers the fruit thereof in similar conditions. In those forms (of physical organisation) in which one performs particular acts, one enjoys or suffers the fruits thereof in similar forms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याव याव अवस्थॆगळल्लि शुभाशुभ कर्मगळन्नु माडिरुत्तानो अवुगळन्नु मनुष्यनु आया अवस्थॆगळल्लि अदे फलगळन्नु पडॆयुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1033,6 +1153,11 @@ Intelligent persons like thee, O king, never sink in sinful enormities that are 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 आप-जैसे बुद्धिमान् पुरुष अनेक विनाशकारी दोषोंसे युक्त तथा मूलभूत शरीरका भी नाश करनेवाले बुद्धिविरुद्ध कर्मोंमें नहीं आसक्त होते हैं॥३७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि स्त्रीपर्वदल्लि विशोकपर्वदल्लि धृतराष्ट्रशोककरण ऎन्नुव ऎरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

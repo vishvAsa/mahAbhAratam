@@ -14,6 +14,11 @@ title_full = "074 जयद्रथका भय तथा दुर्यो�
 
 जयद्रथका भय तथा दुर्योधन और द्रोणाचार्यका उसे आश्वासन देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुनन प्रतिज्ञॆय कुरितु केळिद जयद्रथनु भयदिंद तनगॆ रक्षणॆयन्नु नीडदिद्दरॆ तानु मनॆगॆ तॆरळुत्तेनॆंदु कुरुराजसभॆयल्लि हेळिकॊंडिदुदु (1-12). दुर्योधन मत्तु द्रोणरिंद आश्वासितनाद जयद्रथनु भयवन्नु तॊरॆदु पार्थनॊंदिगॆ युद्धमाडुव मनस्सु माडिदुदु (13-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,13 @@ title_full = "074 जयद्रथका भय तथा दुर्यो�
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'When the spies (of Duryodhana), having heard that loud uproar made by the Pandavas desirous of victory, informed (their masters of the cause), Jayadratha, overwhelmed with sorrow, and with heart stupefied with grief, and like one sinking in a fathomless ocean of distress, slowly rose up and having reflected for a long while, proceeded to the assembly of the kings. Reflecting for a while in the presence of those gods among men, Jayadratha, in fear of Abhimanyu's father and covered with shame, said these words--He who in Pandu's soil was begotten by Indra under the influence of desire, that wicked wretch is thinking of despatching me to the abode of Yama!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “पुत्रशोकदिंदिद्द पांडवर आ महाशब्धवन्नु चाररिंद केळि अल्लि जयद्रथनु संकटदिंद मेलॆद्दनु.
+
+शोकसम्मूढहृदयनागि, दुःखदिंद तुंबा पीडितनागि, विपुल अगाध शोकसागरदल्लि मुळुगिदवनागि, सैंधवनु राजर सभॆगॆ नडॆदनु. अल्लि नरदेवर मुंदॆ अवनु विलपिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -85,6 +97,11 @@ _संजय कहते हैं—_ राजन्! सिंधुरा�
 Blessed be ye, I shall, therefore go back to my home from desire of life!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अभिमन्युविन तंदॆगॆ हॆदरि भयपडुत्ता ई मातन्नाडिदनु: “पांडुविन क्षेत्रदल्लि कामि शक्रनिंद यावनु हुट्टिद्दानो आ दुर्बुद्धियु नन्नॊब्बनन्ने यमक्षयक्कॆ कळुहिसलु इच्छिसिद्दानॆ. बदुकिरुव इच्छॆयिंद नानु नन्न मनॆगॆ तॆरळुत्तेनॆ. निमगॆ मंगळवागलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिमन्योः पितुर्भीतः सव्रीडो वाक्यमब्रवीत्।  
@@ -115,6 +132,11 @@ Blessed be ye, I shall, therefore go back to my home from desire of life!
 <details><summary>Ganguli</summary>
 
 Or, ye bulls among Kshatriyas, protect me by the force of your weapons! Partha seeks to slay me, ye heroes, render me fearless!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियर्षभरे! अथवा अवनिगॆ सरिसाटियाद बलदिंद नन्नन्नु रक्षिसबेकु. पार्थन प्रतिज्ञॆगॆ प्रतियागि वीरराद नीवु ननगॆ अभयवन्नु नीडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -150,6 +172,13 @@ Or, ye bulls among Kshatriyas, protect me by the force of your weapons! Partha s
 Drona and Duryodhana and Kripa, and Karna, and the ruler of the Madras, and Valhika, and Dussasana and others, are capable of protecting a person who is afflicted by Yama himself. When however, I am threatened by Phalguna alone, will not all these the lords of earth, will not all of you, joined together, be able to protect me?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोण, दुर्योधन, कृप, कर्ण, मद्रेश, बाह्लिकरु मत्तु दुःशासनादिगळु कंटकवॊदगिरुव नन्नन्नु यमन बाधॆयिंदलू पारुमाडबल्लरु.
+
+हागिरुवाग नन्नॊब्बनन्ने कॊल्ललु बयसिरुव फल्गुननु याव लॆख्कक्कॆ? भूमंडलक्के ऒडॆयरागिरुव नीवॆल्लरू सेरि नन्नॊब्बनन्नु रक्षिसलारिरे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणदुर्योधनकृपाः कर्णमद्रेशबाह्लिकाः ।  
@@ -180,6 +209,11 @@ Drona and Duryodhana and Kripa, and Karna, and the ruler of the Madras, and Valh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवेयर हर्षद कूगन्नु केळि ननगॆ महाभयवागुत्तिदॆ. पार्थिवरे! सायुववनिगॆ आगुवंतॆ नन्न अंगगळु शिथिलगॊळ्ळुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रहर्षं पाण्डवेयानां श्रुत्वा मम महद् भयम्।  
@@ -199,6 +233,11 @@ Drona and Duryodhana and Kripa, and Karna, and the ruler of the Madras, and Valh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गांडीव धन्वियु प्रतिज्ञॆ माडिदुदरिंद नन्न वधॆयु निश्चितवागिबिट्टिदॆ. आदुदरिंदले शोकपडबेकागिद्द समयदल्लियू पांडवरु संतोषदिंद कूगुत्तिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +264,11 @@ Drona and Duryodhana and Kripa, and Karna, and the ruler of the Madras, and Valh
 Having heard the shouts of joy of the Pandavas, great hath been my fear. My limbs, ye lords of earth, have become powerless like those of a person on the point of death? Without doubt, the wielder of Gandiva hath sworn for my death! It is for this that the Pandavas are shouting in joy at a time when they should weep! Let alone the rulers of men, the very gods and Gandharvas, the Asuras, the Uragas, and the Rakshasas, cannot venture to baffle a vow of Arjuna. Therefore, ye bulls among men, blessed be ye, give me permission (to leave the Kuru camp). I want to make myself scarce. The Pandavas will no longer be able to find me!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“देवतॆगळागली, गंधर्वरागली, असुर-उरग-राक्षसरागली इदन्नु सुळ्ळागिसलु उत्सुकरिल्लदिरुवाग इन्नु नराधिपरु याव लॆख्कक्कॆ?” ऎंदु हेळिकॊळ्ळुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तन्न देवा न गन्धर्वा नासुरोरगराक्षसाः।  
@@ -244,6 +288,11 @@ Having heard the shouts of joy of the Pandavas, great hath been my fear. My limb
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नरर्षभरे! ननगॆ अनुज्ञॆयन्नु नीडि. निमगॆ मंगळवागलि! पांडवरु पत्ते हच्चद हागॆ कण्णुतप्पिसिकॊंडु होगुत्तेनॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -270,6 +319,11 @@ Having heard the shouts of joy of the Pandavas, great hath been my fear. My limb
 While indulging in such lamentations, with heart agitated by fear, king Duryodhana, always looking upon the accomplishment of his own business to be preferable to everything else, said unto him these words-Do not fear, O tiger among men!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न कार्यसाधनॆये हॆच्चिनदॆंदु तिळिद राजा दुर्योधननु हीगॆ भयदिंद व्याकुलगॊंड बुद्धियुळ्ळवनागि विलपिसुत्तिद्द अवनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विलपमानं तं भयाद् व्याकुलचेतसम्।  
@@ -293,6 +347,11 @@ While indulging in such lamentations, with heart agitated by fear, king Duryodha
 <details><summary>Ganguli</summary>
 
 O bull among men, who will seek to encounter thee in battle when thou will remain in the midst of these Kshatriya heroes!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नरव्याघ्र! पुरुर्षभ! हॆदरबेड! ई क्षत्रिय वीरराद - नानु, वैकर्तन कर्ण, चित्रसेन, विविंशति, भूरिश्रव, शल, शल्य, दुरासद वृषसेन, पुरुमित्र, जय, भोज, कांभोज, सुदक्षिण, सत्यव्रत, महाबाहु विकर्ण, दुर्मुख, जॊतॆगॆ दुःशासन, सुबाहु, कलिंग, युधायुध, अवंतिय विंदानुविंदरु, द्रोण, द्रौणि, सौबल - इवर मध्यॆ निंतिरुव निन्नॊडनॆ होराडलु यारु ताने बयसुत्तारॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -357,6 +416,11 @@ Myself, Vikartana's son, Karna, Chitrasena, Vivinsati, Bhurisravas, Sala, Salya,
 Being what thou art how canst thou then see any cause of fear, O king of the Sindhus!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रथिगळल्लि श्रेष्ठ, अमितद्युति, शूर स्वयं नीनु हेगॆ पांडवेयरिंद भयवन्नु काणुत्तिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं चापि रथिनां श्रेष्ठः स्वयं शूरोऽमितद्युते।  
@@ -380,6 +444,11 @@ Being what thou art how canst thou then see any cause of fear, O king of the Sin
 <details><summary>Ganguli</summary>
 
 The eleven Akshauhinis of troops I own will carefully fight for protecting thee! Therefore, do not fear, O king of the Sindhus! Let thy fears be dispelled!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न ई हन्नॊंदु अक्षौहिणी सेनॆगळू निन्न रक्षणॆयन्ने गुरियागिट्टुकॊंडु प्रयत्निसि होराडुत्तवॆ. सैंधव! नीनु भयपट्टुकॊळ्ळबेड! निन्न भयवन्नु हॊरहाकु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -419,6 +488,11 @@ The eleven Akshauhinis of troops I own will carefully fight for protecting thee!
 'Sanjaya continued, 'Thus comforted, O monarch, by thy son, the king of the Sindhus then, accompanied by Duryodhana, repaired that very night to Drona (the generalissimo of the Kuru army).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! निन्न मगनिंद हीगॆ आश्वासनॆयन्नु पडॆद सैंधवनु दुर्योधननन्नॊडगूडि रात्रि द्रोणन बळि होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमाश्वासितो राजन् पुत्रेण तव सैन्धवः।  
@@ -438,6 +512,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अल्लि अवनु द्रोणनिगॆ कालुमुट्टि नमस्करिसि अवर अनुमतियन्नु पडॆदु समीपदल्लि कुळितु विनयान्वितनागि केळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -475,6 +554,11 @@ _संजय कहते हैं—_ राजन्! इस प्रका
 Then, O king, having touched Drona's feet with reverence, and taken his seat with humility, he asked the preceptor these words--In hitting the aim, in hitting it from it distance, in tightness of hand, and in the force of the stroke, O illustrious one, tell the difference between myself and Phalguna!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! लक्ष्यभेदनदल्लि, दूर ऎसॆयुवुदरल्लि, कैचळकदल्लि, दृढवागि हॊडॆयुवुदरल्लि ननगॆ मत्तु फल्गुननिगॆ इरुव व्यत्यासवन्नु हेळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निमित्ते दूरपातित्वे लघुत्वे दृढवेधने।  
@@ -505,6 +589,11 @@ Then, O king, having touched Drona's feet with reverence, and taken his seat wit
 O preceptor, I wish to know accurately the difference as regards proficiency (in the science of arms) between myself and Arjuna! Say it unto me truly'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आचार्य! विभो! धनुर्विद्यॆयल्लि ननगू अर्जुननिगू इरुव व्यत्यासवन्नु यथावत्तागि तिळिय बयसिद्देनॆ. इदन्नु निमगॆ तिळिदहागॆ हेळि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्याविशेषमिच्छामि ज्ञातुमाचार्य तत्त्वतः ।  
@@ -533,6 +622,11 @@ O preceptor, I wish to know accurately the difference as regards proficiency (in
 <details><summary>Ganguli</summary>
 
 "Drona said, 'Of tutorial instruction, both of you, i.e., thyself and Arjuna, have had the same measure, O son! In consequence, however, of yoga and the hard life led by Arjuna, he is superior to thee!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु हेळिदनु: “अय्या! नानु निनगॆ मत्तु अर्जुन इब्बरिगू समनागिये आचार्यत्ववन्नु माडिद्देनॆ. आदरॆ, योग मत्तु पट्ट दुःखगळिंदागि अर्जुननु निनगिंतलू अधिकनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -574,6 +668,13 @@ _द्रोणाचार्यने कहा—_ तात! यद्य�
 Thou shouldst not, however, for any reason, cherish fear of Partha! Without doubt, I will, O son, protect thee from this fear! The very gods, cannot prevail over him who is protected by my arms! I will form an array which Partha will not succeed in piercing!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ नीनु युद्धदल्लि ऎंदू पार्थनिंद हॆदरबेकागिल्ल. अय्या! ई भयदिंद नानु निन्नन्नु रक्षिसुत्तेनॆ ऎन्नुवुदरल्लि संशयविल्ल.
+
+नन्न बाहुगळिंद रक्षिसल्पट्टवनन्नु अमररू कूड आळलाररु! पार्थनु सीळलारदंथह व्यूहवन्नु नानु रचिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तु ते युधि संत्रासः कार्यः पार्थात् कथञ्चन।  
@@ -595,6 +696,11 @@ Thou shouldst not, however, for any reason, cherish fear of Partha! Without doub
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नराधिप! पितृपितामहर मार्गवन्नु अनुसरिसि, स्वधर्मवन्नु पालिसि, युद्धमाडु! भयपडबेड!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -619,6 +725,11 @@ Thou shouldst not, however, for any reason, cherish fear of Partha! Without doub
 <details><summary>Ganguli</summary>
 
 Therefore contained thou in battle, do not fear, observing the duties of thy own order! O mighty car-warrior, tread in the track of thy sires and grandsires! Having duly studied the Vedas, thou hast poured libations, according to the ordinance, into fire! Thou hast also performed many sacrifices: Death cannot, therefore, be an object of terror to thee! (For if thou diest), attaining then to that great good fortune which is unattainable by vile men, thou will acquire all those excellent regions in heaven that are attainable by the might of one's arms! The Kaurvas, the Pandavas, the Vrishnis, and other men, as also myself with my son, are all mortal and short-lived!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदगळन्नु विधिवत्तागि अध्ययन माडि अग्नियल्लि नीनु आहुतिगळन्नित्तिरुवॆ. बहळष्टु यज्ञगळन्नू इष्टिगळन्नू माडिरुवॆ. आदुदरिंद निनगॆ मृत्युभयद भयवु इरबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -647,6 +758,11 @@ Therefore contained thou in battle, do not fear, observing the duties of thy own
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मंद मनुष्यरिगॆ दुर्लभवाद महाभाग्यवन्नु नीनु पडॆदिरुवॆ. भुजवीर्यदिंद दिव्य लोकगळन्नु गॆद्दु अनुत्तमवादुदन्नु पडॆयुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्लभं मानुषैर्मन्दैर्महाभाग्यमवाप्य तु ।  
@@ -673,6 +789,11 @@ Therefore contained thou in battle, do not fear, observing the duties of thy own
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौरवरु, पांडवरु, वृष्णिगळु मत्तु अन्य मानवरु, पुत्रनॊंदिगॆ नानू कूड चिररल्ल. इदर कुरितु योचिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरवः पाण्डवाश्चैव वृष्णयोऽन्ये च मानवाः।  
@@ -696,6 +817,11 @@ Therefore contained thou in battle, do not fear, observing the duties of thy own
 <details><summary>Ganguli</summary>
 
 Think of this.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒब्बॊब्बरागि नावॆल्लरू बलशालि कालनिंद हतरागि तम्म तम्म कर्मगळिगनुगुणवाद परलोकक्कॆ होगुत्तेवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -727,6 +853,11 @@ Think of this.
 <details><summary>Ganguli</summary>
 
 One after another, all of us, slain by Time which is all powerful, shall go to the other world, carrying with us only our respective deeds I Those regions that ascetics acquire by undergoing severe penances, those regions are acquired by heroic Kshatriyas that are observant of the duties of their order.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तपस्सन्नु तपिसि तपस्विगळु याव लोकगळन्नु पडॆयुत्तारो आ लोकगळन्ने क्षत्रधर्माश्रित शूर क्षत्रियरु पडॆयुत्तारॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -762,6 +893,11 @@ Even thus was the ruler of the Sindhus consoled by Bharadwaja's son. Banishing h
 [^g7_7_74_3_n1]: Literally, 'in crossing.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! भारद्वाजनिंद हीगॆ आश्वासितनाद सैंदवनु आ भयवन्नु तॊरॆदु पार्थनॊंदिगॆ युद्धमाडुव मनस्सु माडिकॊंडनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमाश्वासितो राजा भारद्वाजेन सैन्धवः।  
@@ -791,6 +927,11 @@ Even thus was the ruler of the Sindhus consoled by Bharadwaja's son. Banishing h
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज! तदनन्तर आपकी सेनामें भी हर्षध्वनि होने लगी, सिंहनादके साथ-साथ रणवाद्योंकी भयंकर ध्वनि गूँज उठी॥३५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि प्रतिज्ञा पर्वदल्लि जयद्रथाश्वास ऎन्नुव ऐवत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

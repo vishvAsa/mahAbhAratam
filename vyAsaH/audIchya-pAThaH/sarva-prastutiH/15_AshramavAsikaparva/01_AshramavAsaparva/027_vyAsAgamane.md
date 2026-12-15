@@ -14,6 +14,11 @@ title_full = "027 युधिष्ठिर आदिका ऋषियों
 
 युधिष्ठिर आदिका ऋषियोंके आश्रम देखना, कलश आदि बाँटना और धृतराष्ट्रके पास आकर बैठना, उन सबके पास अन्यान्य ऋषियोंसहित महर्षि व्यासका आगमन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनु तापसरिगॆ दानगळन्नित्तिद्दुदु (1-15). व्यासन आगमन (16-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "027 युधिष्ठिर आदिका ऋषियों
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! हीगॆ आ आश्रमदल्लिद्द आ पुण्यकर्मिगळु नक्षत्रसंपन्नवाद मंगळकर रात्रियन्नु सुखवागि कळॆदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -54,6 +64,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'They passed that night which was characterised by auspicious constellations even thus, O king, in that retreat of righteous ascetics. The conversation that occurred was characterised by many reflections on morality and wealth. Consisting of delightful and sweet words, it was graced with diverse citations from the Srutis. The Pandavas, O king, leaving costly beds, laid themselves down, near their mother, on the bare ground.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लल्लि अवर नडुवॆ धर्मार्थलक्षणयुक्तवाद, विचित्र पदसंचारगळुळ्ळ, नाना शृतिगळिंद कूडिद संभाषणॆगळु नडॆयुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तत्र कथाश्चासंस्तेषां धर्मार्थलक्षणाः ।  
@@ -73,6 +88,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! पांडवरादरो बहुमूल्य हासिगॆगळन्नु परित्यजिसि तायियॊडनॆ नॆलद मेलॆये मलगिकॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +119,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Indeed, those heroes passed that night, having eaten the food which was the food of the high-souled king Dhritarashtra. After the night had passed away, king Yudhishthira, having gone through his morning acts, proceeded to survey that retreat in the company of his brothers. With the ladies of his household the servants, and his priest, the king roved about the retreat in all directions, as he pleased, at the command of Dhritarashtra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महामनस्वी राजा धृतराष्ट्रनु याव आहारवन्नु उंडनो अदन्ने पांडवरू सेविसि रात्रियन्नु कळॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाहारोऽभवद् राजा धृतराष्ट्रो महामनाः।  
@@ -120,6 +145,11 @@ Indeed, those heroes passed that night, having eaten the food which was the food
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रात्रियन्नु कळॆदु, पूर्वाह्णिक क्रियॆगळन्नु पूरैसि कौंतेय युधिष्ठिरनु, धृतराष्ट्रन अनुज्ञॆयन्नु पडॆदु, तम्मंदिरॊडनॆ, अंतःपुरद परिवारदवरॊडनॆ, सेवकरु मत्तु पुरोहितरॊंदिगॆ अनायासवागि अल्लल्लिद्द आश्रम मंडलगळन्नु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -148,6 +178,13 @@ Indeed, those heroes passed that night, having eaten the food which was the food
 <details><summary>Ganguli</summary>
 
 He beheld many sacrificial altars with sacred fires blazing on them and with many ascetics seated on them, that had performed their oblations and poured libations in honour of the deities. Those altars were overspread with fruits and roots of the forest, and with heaps of flowers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवरु अग्निगळु प्रज्वलिसुत्तिद्द वेदिगळन्नू, स्नानमाडि अग्नियल्लि आहुतिगळन्नु नीडलु कुळितुकॊंडिद्द मुनिगळन्नू, नोडिदरु.
+
+वन्यपुष्पगळ गॊंचलुगळिंदलू, तुप्पद आहुतियिंदागि मेलॆद्द होमधूमगळिंदलू, मुनिगणगळिंदलू कूडिद्द अवुगळु ब्राह्मी कांतियिंद बॆळगुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -179,6 +216,11 @@ The smoke of clarified butter curled upwards from them. They were graced, beside
 Innumerable birds also were there, engaged in uttering their melodious notes, O king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लल्लि मृगगळ गुंपुगळु यावुदे उद्विग्नतॆयू इल्लदे सेरिकॊंडिद्दवु. प्रभो! पक्षिगणगळु शंकॆगळिल्लदे कलकलनिनादगळन्नु माडुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृगयूथैरनुद्विग्नैस्तत्र तत्र समाश्रितैः ।  
@@ -206,6 +248,11 @@ Innumerable birds also were there, engaged in uttering their melodious notes, O 
 The whole forest seemed to resound with the notes of peacocks and Datyuhas and Kokilas and the sweet songs of other warblers. Some spots echoed with the chant of Vedic hymns recited by learned Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नविलुगळ केकारवगळिंदलू, जातकपक्षिगळ अव्यक्त मधुर ध्वनिगळिंदलू, कोगिलॆगळ इंपाद शुभकर कूगुगळिंदलू, अल्लल्लि केळिबरुत्तिद्द द्विजर वेदघोषगळिंदलू आ आश्रममंडलवु अलंकृतवागित्तु. फलमूलगळन्ने सेविसुत्तिद्द अनेक महापुरुषरिंद अदु शोभिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केकाभिर्नीलकण्ठानां दात्यूहानां च कूजितैः।  
@@ -231,6 +278,11 @@ The whole forest seemed to resound with the notes of peacocks and Datyuhas and K
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नृप! अनंतर महीपती राजा युधिष्ठिरनु तापसरिगागि तंदिद्द कांचन कलशगळन्नू, ताम्रद कलशगळन्नू, मृगचर्मगळन्नू, कंबळिगळन्नू, स्रुक्-स्रुवगळन्नू, कमंडलुगळन्नू, स्थालिगळन्नू, मण्णिन पात्रॆगळन्नू, मत्तु यारिगॆ यावुदु इष्टवागिदॆयू अवुगळन्नू कॊट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -261,6 +313,11 @@ The whole forest seemed to resound with the notes of peacocks and Datyuhas and K
 Some were adorned with large heaps of fruits and roots gathered from the wilderness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ राजा धर्मात्म महीपति युधिष्ठिरनु आश्रममंडलदल्लि तिरुगाडि आ ऎल्ल वस्तुगळन्नू धनवन्नू हंचि, धृतराष्ट्रन आश्रमक्कॆ हिंदिरुगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स राजा धर्मात्मा परीत्याश्रममण्डलम्।  
@@ -288,6 +345,13 @@ Some were adorned with large heaps of fruits and roots gathered from the wildern
 King Yudhishthira then gave those ascetics jars made of gold or copper which he had brought for them, and many deer-skins and blankets and sacrificial ladles made of wood, and Kamandalus and wooden platters, and pots and pans, O Bharata. Diverse kinds of vessels, made of iron, and smaller vessels and cups of various sizes, were also given away by the king, the ascetics taking them away, each as many as he liked. King Yudhishthira of righteous soul, having thus roved through the woods and beheld the diverse retreats of ascetics and made many gifts, returned to the place where his uncle was. He saw king Dhritarashtra, that lord of Earth, at his ease, with Gandhari beside him, after having finished his morning rites. The righteous-souled monarch saw also his mother, Kunti, seated not much remote from that place, like a disciple with bent head, endued with humility. He saluted the old king, proclaiming his name. 'Sit down' were the words the old king said. Receiving Dhritarashtra's permission, Yudhishthira sat himself down on a mat of Kusa grass.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि आह्नीकगळन्नु पूरैसि गांधारियॊडनॆ कुळितिद्द अव्यग्र राजा मनीषी धृतराष्ट्रनन्नु कंडनु.
+
+अनतिदूरदल्लिये शिष्यॆयंतॆ कैमुगिदु निंतिद्द आ सतत धर्मचारिणी तायि कुंतियन्नू अवनु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृताह्निकं च राजानं धृतराष्ट्रं महीपतिम्।  
@@ -309,6 +373,11 @@ King Yudhishthira then gave those ascetics jars made of gold or copper which he 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनिगॆ तन्न हॆसरन्नु हेळि नमस्करिसि, कुळितुको ऎंदु आज्ञॆयित्तनंतर युधिष्ठिरनु दर्भासनद मेलॆ कुळितुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -333,6 +402,11 @@ King Yudhishthira then gave those ascetics jars made of gold or copper which he 
 <details><summary>Ganguli</summary>
 
 Then the other sons of Pandu with Bhima among them, O thou of Bharata's race, saluted the king and touched his feet and sat themselves down, receiving his permission. The old Kuru king, surrounded by them, looked exceedingly beautiful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेनादि पांडवरू कूड आ कौरवर्षभनन्नु वंदिसि, पार्थिवन आज्ञॆयन्नु पडॆदु ऒट्टागि कुळितुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -360,6 +434,11 @@ Then the other sons of Pandu with Bhima among them, O thou of Bharata's race, sa
 Indeed, he blazed with a Vedic splendour like Vrihaspati in the midst of the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अवरिंद परिवृतनाद राज कौरवनु देवतॆगळिंद सुत्तुवरॆयल्पट्ट बृहस्पतियंतॆ बॆळगुत्तिरुव ब्राह्मी कांतियिंद कंगॊळिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तैः परिवृतो राजा शुशुभेऽतीव कौरवः।  
@@ -383,6 +462,11 @@ Indeed, he blazed with a Vedic splendour like Vrihaspati in the midst of the cel
 <details><summary>Ganguli</summary>
 
 After they had sat themselves down, many great Rishis, viz., Satayupa and others, who were denizens of Kurukshetra, came there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अवरु कुळितुकॊंडिरलु अल्लिगॆ कुरुक्षेत्रनिवासिगळागिद्द शतयूपने मॊदलाद महर्षिगळु बंदु सेरिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -410,6 +494,11 @@ After they had sat themselves down, many great Rishis, viz., Satayupa and others
 The illustrious and learned Vyasa, possessed of great energy, and reverenced by even the celestial Rishis, showed himself, at the head of his numerous disciples, unto Yudhishthira.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवर्षिगण पूजितनाद महातेजस्वि विप्र भगवान् व्यासनू कूड तन्न शिष्यरिंदॊडगूडि नृपनिगॆ काणिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यासश्च भगवान् विप्रो देवर्षिगणसेवितः।  
@@ -433,6 +522,11 @@ The illustrious and learned Vyasa, possessed of great energy, and reverenced by 
 <details><summary>Ganguli</summary>
 
 The Kuru king Dhritarashtra, Kunti's son Yudhishthira of great energy, and Bhimasena and others, stood up and advancing a few steps, saluted those guests.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग राजा कौरव्य, वीर्यवान् कुंतीपुत्र, मत्तु भीमसेनादिगळु मेलॆद्दु अवनन्नु पूजिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -460,6 +554,11 @@ The Kuru king Dhritarashtra, Kunti's son Yudhishthira of great energy, and Bhima
 Approaching near, Vyasa, surrounded by Satayupa and others, addressed king Dhritarashtra, saying,--'Be thou seated.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शतयूपादिगळिंद सुत्तुवरॆयल्पट्टु आगमिसिद व्यासनु महीपाल धृतराष्ट्रनिगॆ कुळितुकॊळ्ळलु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समागतस्ततो व्यासः शतयूपादिभिर्वृतः ।  
@@ -485,6 +584,11 @@ Approaching near, Vyasa, surrounded by Satayupa and others, addressed king Dhrit
 The illustrious Vyasa then took an excellent seat made of Kusa grass placed upon a black deer-skin and covered with a piece of silken cloth. They had reserved that seat for him. After Vyasa had been seated, all those foremost of regenerate persons, endued with abundant energy, sat themselves down, having received the permission of the Island-born sage."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर दर्भॆयन्नु हासि कृष्णाजिनवन्नु हॊदिसि, तनगागिये हॊसदागि सिद्धपडिसिद श्रेष्ठ कुशासनदल्लि व्यासनु कुळितुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरं तु विष्टरं कौश्यं कृष्णाजिनकुशोत्तरम्।  
@@ -505,6 +609,11 @@ The illustrious Vyasa then took an excellent seat made of Kusa grass placed upon
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विपुल तेजस्विगळागिद्द आ द्विजश्रेष्ठरॆल्लरू द्वैपायनन अनुमतियन्नु पडॆदु अवन सुत्तलू कुळितुकॊंडरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते च सर्वे द्विजश्रेष्ठा विष्टरेषु समन्ततः।  
@@ -514,6 +623,11 @@ The illustrious Vyasa then took an excellent seat made of Kusa grass placed upon
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 फिर व्यासजीकी आज्ञासे अन्य सब महा-तेजस्वी श्रेष्ठ द्विजगण चारों ओर बिछे हुए कुशासनोंपर बैठ गये॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि आश्रमवासिकपर्वदल्लि आश्रमवासपर्वदल्लि व्यासागमन ऎन्नुव मूवत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

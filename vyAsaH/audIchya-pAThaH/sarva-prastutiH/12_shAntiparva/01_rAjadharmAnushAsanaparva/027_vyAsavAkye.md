@@ -14,6 +14,11 @@ title_full = "027 युधिष्ठिरको शोकवश शरीर
 
 युधिष्ठिरको शोकवश शरीर त्याग देनेके लिये उद्यत देख व्यासजीका उन्हें उससे निवारण करके समझाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शोकवशनाद युधिष्ठिरनु शरीरत्यागमाडलु उद्यतनागलु व्यासनु अवनन्नु तडॆदु तिळिय हेळिदुदु (1-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "027 युधिष्ठिरको शोकवश शरीर
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'In consequence of the fall Abhimanyu of tender years, of the sons of Draupadi, of Dhrishtadyumna, of Virata, of king Drupada, of Vasusena conversant with every duty, of the royal Dhrishtaketu, and of diverse other kings hailing from diverse regions, in battle, grief does not forsake my wretched self that am a slayer of kinsmen. Indeed, I am inordinately covetous of kingdom and am an exterminator of my own race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “बालक अभिमन्यु, द्रौपदिय ऐवरु मक्कळु, धृष्टद्युम्न, महीपतिगळाद द्रुपद-विराटरु, धर्मज्ञ पार्थिव वसुषेण45-धृष्टकेतु, हागॆये नानादेशगळिंद बंदिद्द अन्य नरेंद्ररु युद्धदल्लि मडिदुदरिंद ज्ञातिघातिकनाद नन्नन्नु शोकवु बिडुत्तिल्ल. राज्यलोभदिंदागि नाने ई उग्रकर्मवन्नॆसगिदॆनु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +84,11 @@ _युधिष्ठिरने व्यासजीसे कहा—_ म
 He upon whose breast and limbs I used to roll in sport, alas, that Ganga's son has been slain by me in battle through lust of sovereignty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यार तॊडॆयमेलॆ हॊरळाडि आडुत्तिद्दॆनो आ गांगेयनन्ने नानु राजलोभदिंद कॆळगुरुळिसिदॆनु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्यांके क्रीडमानेन मया वै परिवर्तितम्।  
@@ -101,6 +116,11 @@ He upon whose breast and limbs I used to roll in sport, alas, that Ganga's son h
 When I beheld that lion among men, viz., our grandsire, assailed by Sikhandin and trembling and reeling in consequence of Partha's shafts that resembled thunder-bolts in energy, when I beheld his tall form pierced all over with blazing arrows and himself become weak like an aged lion, my heart was deeply pained.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुदिसिंहदंतिद्द, उन्नत काय नरश्रेष्ठ पितामह भीष्मनु अर्जुनन वज्रसदृश बाणगळिंद पीडितनागि कंपिसुत्तिरुवाद शिखंडियु अवनन्नु ऎवॆयिक्कदे नोडुत्तिद्दनु. आग अर्जुनन बाणगळिंद शरीराद्यंत मुच्चल्पट्ट नन्न आ नरसिंह पितामहनन्नु नोडि नन्न मनस्सु बहळवागि व्यथॆगॊंडित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा ह्येनं विघूर्णन्तमपश्यं पार्थसायकैः।  
@@ -122,6 +142,11 @@ When I beheld that lion among men, viz., our grandsire, assailed by Sikhandin an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रथदल्लि पूर्वाभिमुखवागि कुळितु शरगळिंद पीडितनागि अवनु कुसियुत्तिरलु मत्तु पर्वतदंतॆ कंपिसुत्तिरलु ननगॆ मूर्छॆये बंदंतागित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +184,11 @@ When I beheld that afflictor of hostile cars reel like a mountain summit and fal
 That scion of Kuru's race who with bow and shaft in hand had contended in fierce battle for many days with Rama himself of Bhrigu's line on the field sanctified by Kuru, that son of Ganga, that hero, who, at Baranasi, for the sake of brides, had, on a single car, challenged to battle the assembled Kshatriyas of the world, he who had burnt by the energy of his weapons that irresistible and foremost of kings, viz., Ugrayudha, alas, that hero has been caused by me to be slain in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव कौरव्यनु बाण-धनुष्पाणियागि कुरुक्षेत्रद महायुद्धदल्लि भार्गव परुशुरामनॊडनॆ अनेक दिनगळु होराडिदनो आ महावीर उग्रायुध राजा चक्रवर्ति दुरासद नदीसुतनु वाराणसियल्लि कन्यार्थिगळागि क्षत्रिय राजरॆल्ला सेरिद्दाग युद्धदल्लि ऒंदे रथदिंद शस्त्रप्रतापदिंद सुट्टुहाकिद्दनु. अवनन्ने नानु युद्धदल्लि कॊल्लिसिदॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः स बाणधनुष्पाणिर्योधयामास भार्गवम्।  
@@ -188,6 +218,11 @@ That scion of Kuru's race who with bow and shaft in hand had contended in fierce
 Knowing full well that Sikhandin the prince of Panchala was his destroyer, that hero still refrained from slaying the prince with his shafts. Alas, such a magnanimous warrior was slain by Arjuna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तनगे मृत्युवागिद्द पांचाल्य शिखंडियन्नु स्वयं ताने रक्षिसिकॊंडु बंदिद्द अवनन्नु अर्जुननु बाणगळिंद कॆळगुरुळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वयं मृत्युं रक्षमाणः पाञ्चाल्यं यः शिखण्डिनम्।  
@@ -211,6 +246,11 @@ Knowing full well that Sikhandin the prince of Panchala was his destroyer, that 
 <details><summary>Ganguli</summary>
 
 O best of sages, at that moment when I beheld the grandsire stretched on the earth and covered with blood, a violent fever afflicted my heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मुनिसत्तम! रक्तदिंद तोय्दुहोगि भूमिय मेलॆ अवनु बीळुत्तले उग्र ज्वरवु नन्नन्नु आवरिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -239,6 +279,11 @@ O best of sages, at that moment when I beheld the grandsire stretched on the ear
 He who had protected and reared us when we were children, alas, he was caused to be slain by my sinful self that am covetous of kingdom, that am a slayer of reverend seniors, and a perfect fool, for the sake of sovereignty that would last but a few days.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बाल्यदल्लि यारिंद बॆळॆयिसल्पट्टॆवो मत्तु यारिंद परिरक्षितगॊंडॆवो अवनन्ने राज्यलोभदिंद नानु अल्पकालवे भोगिसबल्ल ई राज्यक्कागि संहरिसिदॆनु. आदुदरिंद नानु पापि, गुरुघाति मत्तु मूढनागिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन संवर्धिता बाला येन स्म परिरक्षिताः।  
@@ -265,6 +310,11 @@ He who had protected and reared us when we were children, alas, he was caused to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महेष्वास, सर्वपार्थिवरिंद पूजिसल्पडुत्तिद्द आचार्यनिगॆ रणरंगदल्लि अवन मगन संबंधदल्लि पापियाद नानु सुळ्ळन्ने हेळिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -297,6 +347,11 @@ He who had protected and reared us when we were children, alas, he was caused to
 <details><summary>Ganguli</summary>
 
 Our preceptor, the great archer Drona, adored by all the kings, was approached by me and addressed falsely in respect of his son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ समयदल्लि गुरुवु नन्नॊडनॆ “राजन्! नन्न मगनु जीविसिरुवनो इल्लवो सत्यवन्ने नुडि!” ऎंदु हेळिद मातन्नु नॆनपिसिकॊंडु नन्न देहवे सुडुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -333,6 +388,11 @@ Our preceptor, the great archer Drona, adored by all the kings, was approached b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यवन्नु निर्णयिसुव सलुवागि विप्रनु नन्नल्लि हीगॆ प्रश्निसिद्दनु. नानु आनॆयन्नु नॆपवागि माडिकॊंडु सुळ्ळागि नडॆदुकॊंडॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुञ्जरं चान्तरं कृत्वा मिथ्योपचरितं मया।  
@@ -366,6 +426,11 @@ The memory of that act of mine is burning all my limbs. The preceptor said unto 
 Sinful that I am exceedingly covetous of kingdom, and a slayer of my reverend seniors, I behaved even thus towards my preceptor in battle, throwing off the garb of truth (which I was believed to wear), for I said unto him that Aswatthaman had been killed when, in fact, an elephant of that name had been slain. To what regions shall I go (thereafter), having perpetrated such infamous deeds?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज्यक्कागि अत्यंत लोभियागिद्द पापि गुरुघाति नानु सत्यवॆंब नन्न अंगियन्नु तॆगॆदुहाकि युद्धदल्लि आनॆयु कॆळगुरुळलु अश्वत्थामनु हतनादनॆंदु गुरुविगॆ हेळिदॆनु. आ दारुण कर्मवन्नॆसगिद नानु याव लोकगळिगॆ होगुत्तेनो!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यकञ्चुकमुन्मुच्य मया स गुरुराहवे।  
@@ -396,6 +461,11 @@ Sinful that I am exceedingly covetous of kingdom, and a slayer of my reverend se
 <details><summary>Ganguli</summary>
 
 I caused also my eldest brother Karna to be slain, that terrible warrior who never retreated from battle. Who is there more sinful than I?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+समरदल्लि हिंदॆसरियदे इद्द उग्रनागिद्द हिरियण्ण कर्णनन्नु कॊल्लिसिदॆनु. ननगिंतलू हॆच्चु पापकृत्यगळन्नु माडिदवरु बेरॆ यारादरू इद्दारॆये?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -431,6 +501,13 @@ I caused also my eldest brother Karna to be slain, that terrible warrior who nev
 Through covetousness I caused Abhimanyu of tender years, that hero who resembled a lion born in the hills, to penetrate into the array that was protected by Drona himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गिरियल्लि हुट्टिद सिंहदंतिद्द बालक अभिमन्युवन्नु नानु राज्यलुब्धनागि द्रोणनिंद रक्षितगॊंडिद्द वाहिनियन्नु प्रवेशिसलु बिट्टॆनु!
+
+अंदिनिंद नानु भ्रूणहत्यॆयन्नु माडिद पापियंतॆ बीभत्सुवन्नागली पुंडरीकाक्ष कृष्णनन्नागली कण्णॆत्ति नोडलू असमर्थनागिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिमन्युं च यद् बालं जातं सिंहमिवाद्रिषु ॥ २० ॥  
@@ -461,6 +538,11 @@ Through covetousness I caused Abhimanyu of tender years, that hero who resembled
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऐदु पर्वतगळन्नु कळॆदुकॊंड पृथ्वियंतॆ ऐदु पुत्ररन्नु कळॆदुकॊंड द्रौपदिय दुःखवन्नु नोडि नानू कूड शोकिसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपदीं चापि दुःखार्तां पञ्चपुत्रैर्विनाकृताम् ॥ २२ ॥  
@@ -486,6 +568,11 @@ Through covetousness I caused Abhimanyu of tender years, that hero who resembled
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नानु अपराधियू पृथ्वियन्नु नाशपडिसिद पापियू आगिद्देनॆ. अदक्कागि नानु इल्लिये कुळितुकॊंडु ई शरीरवन्नु शोषिसिबिडुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -513,6 +600,11 @@ Through covetousness I caused Abhimanyu of tender years, that hero who resembled
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुघातियाद नानु इंदु प्रायोपवेशवन्नु माडिद्देनॆंदु तिळियिरि. इन्नॊंदु जन्मदल्लियादरू नानु कुलांतकनागदे इरलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रायोपविष्टं जानीध्वमथ मां गुरुघातिनम् ॥ २४ ॥  
@@ -539,6 +631,11 @@ Through covetousness I caused Abhimanyu of tender years, that hero who resembled
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तपोधन! नानू इन्नु यावुदे कारणक्कू तिन्नुवुदिल्ल मत्तु कुडियुवुदिल्ल. इल्लिये कुळितु प्रिय प्राणगळन्नु बिडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न भोक्ष्ये न च पानीयमुपभोक्ष्ये कथञ्चन ॥ २५ ॥  
@@ -564,6 +661,11 @@ Through covetousness I caused Abhimanyu of tender years, that hero who resembled
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निमगिष्टबंदल्लिगॆ होगलु अनुमतियन्नु कॊडुत्तिद्देनॆ. नीवॆल्लरू प्रसन्नरागि ई शरीरवन्नु त्यजिसलु ननगॆ अनुमतियन्नु नीडि!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -595,6 +697,11 @@ Through covetousness I caused Abhimanyu of tender years, that hero who resembled
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “बंधुशोकदिंद विह्वलनागि हीगॆ मातनाडुत्तिद्द पार्थनिगॆ हीगॆंदू माडबारदॆंदु हेळुत्ता मुनिसत्तमनु अवनन्नु तडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -629,6 +736,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“महाराज! उक्किबरुत्तिरुव अलॆगळंतॆ ई रीति नीनु शोकिसकूडदु. प्रभो! आदुदॆल्लवू ऒळ्ळॆयदायितॆंदे नानु निनगॆ पुनः हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिवेलं महाराज न शोकं कर्तुमर्हसि ॥ २८ ॥  
@@ -657,6 +769,11 @@ _व्यासजी बोले—_ महाराज! तुम बहु�
 <details><summary>Ganguli</summary>
 
 I am like one guilty of infanticide. Sinful as I am, I have not since then, been able to look Arjuna or the lotus-eyed Krishna in the face. I grieve also few Draupadi who is bereft of her five sons like the Earth bereft of her five mountains. I am a great offender, a great sinner, and a destroyer of the earth! Without rising from this seat that I now occupy, I will weaken my body (by starvation) and meet with death.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हुट्टिद प्राणिगळिगॆ सेरुविकॆयु अगलिकॆयिंदले अंत्यवागुत्तदॆ ऎन्नुवुदु निश्चयवादुदु. नीरिन मेलिन गुळ्ळॆगळंतॆ प्राणिगळु हुट्टुत्तिरुत्तवॆ मत्तु सायुत्तिरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -690,6 +807,11 @@ Vaisampayana continued, "Restraining Pritha's son who, stupefied by sorrow on ac
 "Vyasa said, 'It behoveth thee not, O monarch, to indulge in such poignant grief. I shall repeat what I have once said. All this is Destiny, O puissant one! Without doubt, all creatures that are born display at first a union (of diverse materials and forces). Dissolution. however, overtakes them at the end. Like bubbles in the water they rise and disappear. All things massed together are sure to crumble away and all things that rise must fall down. Union ends in dissolution and life ends in death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कूडिट्ट ऐश्वर्यवु विनाशदॊंदिगॆ कॊनॆगॊळ्ळुत्तवॆ. सेरुविकॆयु अगलुविकॆयिंद मत्तु जननवु मरणदिंद पर्यावसानहॊंदुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे क्षयान्ता निचयाः पतनान्ताः समुच्छ्रयाः ॥ ३० ॥  
@@ -709,6 +831,11 @@ Vaisampayana continued, "Restraining Pritha's son who, stupefied by sorrow on ac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आलसिगॆ सुखवू दुःखवागि परिणमिसुत्तदॆ मत्तु दक्षनादवनिगॆ दुःखवू सुखोदयक्कॆ कारणवागुत्तदॆ. ऐश्वर्य, लक्ष्मि, लज्जॆ, धैर्य मत्तु कीर्तिगळु दक्षनादवनल्लि वासिसुत्तवॆये हॊरतु आलसियल्लल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -740,6 +867,11 @@ Vaisampayana continued, "Restraining Pritha's son who, stupefied by sorrow on ac
 Idleness, though temporarily agreeable, ends in misery, and labour with skill, though temporarily painful, ends in happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्नेहितरु सुखवन्नु नीडलु समर्थरल्ल. शत्रुगळु दुःखवन्नु नीडलू समर्थरल्ल. प्रजॆगळु संपत्तन्नु नीडलु समर्थरल्ल मत्तु धनवु सुखवन्नु नीडलु समर्थवल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नालं सुखाय सुहृदो नालं दुःखाय शत्रवः।  
@@ -765,6 +897,11 @@ Idleness, though temporarily agreeable, ends in misery, and labour with skill, t
 Affluence, Prosperity, Modesty, Contentment, and Fame dwell in labour and skill but not in idleness. Friends are not competent to bestow happiness, nor foes competent to inflict misery. Similarly wisdom does not bring wealth nor does wealth bring happiness. Since, O son of Kunti, thou hast been created by the Maker to engage thyself in Work. Success springs from Work. Thou art not fit, O king, to avoid Work.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! नृप! ब्रह्मनु याव कर्मक्कॆंदु निन्नन्नु सृष्टिसिरुवनो अदन्ने माडु. अदरिंदले निनगॆ सिद्धियागुत्तदॆ. एकॆंदरॆ नीनु माडबेकाद कर्मगळ मेलॆ निनगॆ अधिकारविल्ल!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा सृष्टोऽसि कौन्तेय धात्रा कर्मसु तत् कुरु।  
@@ -774,6 +911,11 @@ Affluence, Prosperity, Modesty, Contentment, and Fame dwell in labour and skill 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कुन्तीनन्दन! नरेश्वर! विधाताने जैसे कर्मोंके लिये तुम्हारी सृष्टि की है, तुम उन्हींका अनुष्ठान करो। उन्हींसे तुम्हें सिद्धि प्राप्त होगी। तुम कर्मोंके (फलके) स्वामी या नियन्ता नहीं हो॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि युधिष्ठिरवाक्य ऎन्नुव इप्पत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

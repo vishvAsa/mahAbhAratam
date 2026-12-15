@@ -14,6 +14,11 @@ title_full = "166 इन्द्रका पाण्डवोंके पा
 
 इन्द्रका पाण्डवोंके पास आना और युधिष्ठिरको सान्त्वना देकर स्वर्गको लौटना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+इंद्रन आगमन (1-11). युधिष्ठिरनिगॆ काम्यकक्कॆ हिंदिरुगलु हेळि इंद्रनु मरळिदुदु (12-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +63,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदे समयदल्लि अंतरिक्षदल्लि दिवौकसर सर्ववाद्यगळ निनादवू सेरि तुमुल शब्धवु केळिबंदितु. भारत! रथद गालिय शब्ध, घंटाशब्ध मत्तु ऎल्ल व्यालमृगगळ मत्तु पक्षिगळ शब्धवु ऎल्लॆडॆयल्लियू केळिबंदितु. सूर्यसंकाश विमानगळल्लि देवराज अरिंदमनन्नु सुत्तुवरॆदु गंधर्व मत्तु अप्सरॆयरु बरुत्तिरुवुदु काणिसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -145,6 +155,11 @@ And from all sides in cars resplendent as the sun, hosts of Gandharvas and Apsar
 And ascending a car yoked with steeds, decorated with burnished gold, and roaring like clouds, that king of the celestials, Purandara blazing in beauty came unto the Parthas. And having arrived (at that place), he of a thousand eyes descended from his car.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग बंगारदिंद अलंकरिसल्पट्ट मेघनादमाडुत्तिद्द कुदुरॆगळन्नु कट्टल्पट्टिद्द रथवन्नेरि, तन्न श्रीयिंद तुंबा प्रज्वलिसुत्तिद्द पुरंदर देवराजनु पार्थर बळिबंदनु. बंदु आ सहस्राक्षनु रथदिंद इळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स हरिभिर्युक्तं जाम्बूनदपरिष्कृतम्।  
@@ -181,6 +196,11 @@ And ascending a car yoked with steeds, decorated with burnished gold, and roarin
 <details><summary>Ganguli</summary>
 
 And as soon as Yudhishthira the just saw that high-souled one, he together with his brothers, approached that graceful king of the immortals. And in accordance with the ordinance that generous one duly worshipped him of immeasurable soul, in consequence with his dignity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महात्म देवराजनन्नु कंडॊडनॆये धर्मराज युधिष्ठिरनु सहोदरर सहित अवन बळिबंदनु. आ भूरिदक्षिणनु विधिवत्तागि, विधिदृष्ट कर्मगळिंद आ अमितात्मनन्नु पूजिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -242,6 +262,11 @@ And as soon as Yudhishthira the just saw that high-souled one, he together with 
 And then Dhananjaya possessed of prowess, having bowed down unto Purandara, stood before the lord of the celestials in humble guise, like unto a servant.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तेजस्वि धनंजयनु पुरंदरनिगॆ साष्टांग नमस्कार माडि सेवकनंतॆ देवराजन समीपदल्लि निंतुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनंजयश्च तेजस्वी प्रणिपत्य पुरंदरम्।  
@@ -273,6 +298,11 @@ And then Dhananjaya possessed of prowess, having bowed down unto Purandara, stoo
 <details><summary>Ganguli</summary>
 
 And seeing the sinless Dhananjaya having ascetic merit, bearing clotted hair, stand in humility before the lord of celestials, Yudhishthira, the son of Kunti; of great energy, smelt (the crown) of his head. And beholding Phalguna (in that attitude), he was exceedingly glad; and by worshipping the king of the celestials, he experienced the highest bliss.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हत्तिरदल्लि धनंजयनु विनीतनागि निंतिरुवुदन्नु नोडि महातेजस्वि, कुंतीपुत्र युधिष्ठिरनु फल्गुणन दर्शनद महा हर्षदिंद आविष्टनागि देवराजन तपोयुक्त, अकल्मष जटिलक्कॆ मुत्तिट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -311,6 +341,13 @@ And seeing the sinless Dhananjaya having ascetic merit, bearing clotted hair, st
 <details><summary>Ganguli</summary>
 
 Then unto that strongminded monarch, swimming in felicity, the intelligent lord of the celestials, Purandara, spake, saying, Thou shalt rule the earth, O Pandava, Blessed be thou!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग धीमान देवराज पुरंदरनु दीनमनस्क, हर्षदिंद तोय्दिद्द राजनिगॆ ई मातुगळन्नाडिदनु:
+
+“राजन्! पांडव! नीनु ई पृथ्वियन्नु आळुत्तीयॆ. कौंतेय! निनगॆ ऒळ्ळॆयदागलि. पुनः काम्यकवनक्कॆ होगु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -352,6 +389,11 @@ Then unto that strongminded monarch, swimming in felicity, the intelligent lord 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! पांडवनु प्रयत्नपट्टु नन्निंद ऎल्ल अस्त्रगळन्नू पडॆदिद्दानॆ. धनंजयनु ननगॆ अत्यंत संतोषवन्नु नीडिद्दानॆ. इवनन्नु लोकदल्लि यारू गॆल्ललु शक्यरिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्राणि लब्धानि च पाण्डवेन  
@@ -384,6 +426,11 @@ Then unto that strongminded monarch, swimming in felicity, the intelligent lord 
 Do thou, O Kunti's son, again repair unto Kamyaka.'"That learned man who for a year leading the Brahmacharya mode of life, subduing his senses and observing vows, peruseth with rapt attention this meeting of Sakra with the Pandavas, liveth a hundred years free from disturbances, and enjoying happiness."'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ कुंतीपुत्र युधिष्ठिरनिगॆ हेळि सहस्राक्षनु संतोषदिंद स्तुतिसुत्तिरुव महर्षिगळॊंदिगॆ त्रिदिवक्कॆ तॆरळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकमुक्त्वा सहस्राक्षः कुन्तीपुत्रं युधिष्ठिरम्।  
@@ -412,6 +459,11 @@ Do thou, O Kunti's son, again repair unto Kamyaka.'"That learned man who for a y
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+समाहित विध्वांसरु ऒंदु वर्ष ब्रह्मचारिगळागिद्दु नियत संशितव्रतरागिद्दुकॊंडु, धनेश्वरन मनॆयल्लि तंगिद्द पांडवर मत्तु शक्रन ई समागमद कुरितु केळुववरु नूरु वर्षगळु निराबाधरागि सुखिगळागि जीविसुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनेश्वरगृहस्थानां पाण्डवानां समागमम् ।  
@@ -423,6 +475,11 @@ Do thou, O Kunti's son, again repair unto Kamyaka.'"That learned man who for a y
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 धनाध्यक्ष कुबेरके घरमें टिके हुए पाण्डवोंका जो इन्द्रके साथ समागम हुआ था, उस प्रसंगको जो विद्वान् एकाग्रचित्त होकर प्रतिदिन पढ़ता है और संयम-नियमसे रहकर कठोर व्रतका आश्रय ले एक वर्षतक ब्रह्मचर्यका पालन करता है, वह सब प्रकारकी बाधाओंसे रहित हो सौ वर्षोंतक सुखपूर्वक जीवन धारण करता है॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि यक्षयुद्धपर्वदल्लि निवातकवचयुद्धदल्लि इंद्रागमनदल्लि नूराअरवत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

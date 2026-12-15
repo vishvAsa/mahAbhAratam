@@ -14,6 +14,11 @@ title_full = "152 इन्द्रोतका जनमेजयको धर
 
 इन्द्रोतका जनमेजयको धर्मोपदेश करके उनसे अश्वमेधयज्ञका अनुष्ठान कराना तथा निष्पाप राजाका पुनः अपने राज्यमें प्रवेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+इंद्रोतनु जनमेजयनिगॆ उपदेशवन्नित्तु अवनिंद अश्वमेध यज्ञवन्नु माडिसुवुदु मत्तु जनमेजयनु तन्न राज्यवन्नु पुनः प्रवेशिसुवुदु (1-35).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "152 इन्द्रोतका जनमेजयको धर
 <details><summary>Ganguli</summary>
 
 "Saunaka said, 'I shall for these reasons discourse to thee of righteousness, to thee whose heart has been exceedingly agitated. Possessed of knowledge and great strength, and with a contented heart, thou seekest righteousness of thy own will.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शौनकनु हेळिदनु: “राजन्! निन्न प्रतिज्ञॆयन्नु नोडिदरॆ निन्न मनस्सु पापदिंद निवृत्तवायितॆंदु तिळियुत्तदॆ. आदुदरिंद नानु निनगॆ धर्मद उपदेशवन्नु नीडुत्तेनॆ. एकॆंदरॆ नीनु श्रीसंपन्ननू महा बलशालियू मत्तु संतुष्टनू आगिरुवॆ. मत्तु नीनु धर्मद मेलॆये दृष्टियन्निट्टिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _शौनकने कहा—_ राजन्! तुमने ऐसी प
 A king, first becoming exceedingly stern, then shows compassion and does good to all creatures by his acts. This is certainly very wonderful. People say that that king who commences with sternness burns the whole world. Thou wert stern before. But thou turnest thy eyes on righteousness now. Forsaking luxurious food and all articles of enjoyment, thou hast betaken thyself for a long time to rigid penances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! मॊदलु कठोरनागिद्दुकॊंडु नंतर कोमल भाववन्नु ताळि तन्न सद्व्यवहारगळिंद समस्त जीविगळिगॆ अनुग्रहवन्नु नीडुवुदु अत्यंत आश्चर्यकरवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरस्ताद् दारुणो भूत्वा सुचित्रतरमेव तत्।  
@@ -83,6 +98,13 @@ A king, first becoming exceedingly stern, then shows compassion and does good to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तुंबा समय राजनु तीक्ष्णवागिये इद्दरॆ ऎल्लवन्नू सुट्टु भस्ममाडुत्तानॆ ऎंदु लोकद अभिप्रायवागिदॆ. आदरॆ नीनु हागिद्दरू धर्मद मेलॆ निन्न लक्ष्यवन्निट्टिरुवॆ ऎन्नुवुदु अल्प आश्चर्यद विषयवेनू अल्ल. [^bmr_12_148_148_1]
+
+[^bmr_12_148_148_1]: कृत्सं नूनं स दहति ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +136,13 @@ A king, first becoming exceedingly stern, then shows compassion and does good to
 All this, O Janamejaya, is certain to appear wonderful to those kings that are sunk in sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! नीनु दीर्घकालदिंद भक्ष्य-भोज्यादि पदार्थगळन्नु परित्यजिसि तपस्सिनल्लि निरतनागिरुवॆयॆंदरॆ इदु जीविगळिगॆ अद्भुतवादुदे सरि. [^bmr_12_148_148_2]
+
+[^bmr_12_148_148_2]: इत्येतदभिभूतानामद्भुतं ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हित्वा तु सुचिरं भक्ष्यं भोज्यांश्च तप आस्थितः।  
@@ -139,6 +168,13 @@ All this, O Janamejaya, is certain to appear wonderful to those kings that are s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धनसंपन्ननु दानियागिरुवुदरल्लि अथवा दरिद्रनु तपोधननागिरुवुदरल्लि आश्चर्यवेनू इल्ल. एकॆंदरॆ इंथवरिगॆ दान मत्तु तपस्सुगळु अधिक कठिणवादवुगळल्ल. [^bmr_12_148_148_3]
+
+[^bmr_12_148_148_3]: योऽदुर्लभो ऎंब पाठांतरविदॆ (गीता प्रॆस्). इदे इल्लि सरियादुदॆंदु नन्न अभिप्राय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽदुर्लभो भवेद् दाता कृपणो वा तपोधनः।  
@@ -163,6 +199,11 @@ All this, O Janamejaya, is certain to appear wonderful to those kings that are s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+समग्रवागि विचारिसदे कार्यवन्नु आरंभिसुवुदु कार्पण्यतॆ. आदुदरिंद ऎल्लवन्नू समीक्षिसि कार्यकैगॊळ्ळुवुदरल्लिये उत्तम गुणविदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +241,11 @@ All this, O Janamejaya, is certain to appear wonderful to those kings that are s
 That he who has affluence should become liberal, or that he who is endued with wealth of asceticism should become reluctant to spend it, is not at all wonderful. It has been said that the one does not live at a distance from the other. That which is ill-judged produces misery in abundance. That on the other hand, which is accomplished with the aid of sound judgment leads to excellent results. Sacrifice, gift, compassions, the Vedas, and truth, O lord of the earth--these five--are cleansing. The sixth is penance well-performed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! यज्ञ, दान, दयॆ, वेदगळु मत्तु सत्य ई ऐदन्नु पवित्रवॆंदु हेळलागिदॆ. इदर जॊतॆ सुचरितवाद तपस्सू कूड आरनॆय पवित्र कर्मवॆंदु हेळलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञो दानं दया वेदाः सत्यं च पृथिवीपते।  
@@ -230,6 +276,11 @@ That he who has affluence should become liberal, or that he who is endued with w
 This last, O Janamejaya, is highly cleansing for kings. By betaking thyself to it properly, thou art certain to earn great merit and blessedness. Visiting sacred spots has also been said to be highly cleansing.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! राजरिगॆ इवे परम पवित्रवादवुगळु. इवुगळन्नु चॆन्नागि आचरणॆगॆ तरुवुदरिंद नीनु श्रेयस्सन्नू धर्मवन्नू पडॆदुकॊळ्ळुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदेव राज्ञां परमं पवित्रं जनमेजय।  
@@ -255,6 +306,11 @@ This last, O Janamejaya, is highly cleansing for kings. By betaking thyself to i
 In this connection are cited the following verses sung by Yayati: 'That mortal who would earn life and longevity should, after having performed sacrifices with devotion, renounce them (in old age) and practise penances.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुण्य तीर्थगळिगॆ यात्रॆमाडुवुदन्नू परम पवित्रवॆंदु परिगणिसिद्दारॆ. इदक्कॆ संबंधिसिदंतॆ ययातियु हाडिद ई गाथॆयन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्यदेशाभिगमनं पवित्रं परमं स्मृतम्।  
@@ -274,6 +330,11 @@ In this connection are cited the following verses sung by Yayati: 'That mortal w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दीर्घ कालद जीवनवन्नु बयसुववनु यत्नपूर्वक यज्ञवन्नु माडबेकु मत्तु नंतर अदन्नु त्यजिसि तपस्सन्नाचरिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -303,6 +364,13 @@ In this connection are cited the following verses sung by Yayati: 'That mortal w
 <details><summary>Ganguli</summary>
 
 The field of Kuru has been said to be sacred. The river Saraswati has been said to be more so. The tirthas of the Saraswati are more sacred than the Saraswati herself; and the tirtha called Prithudaka is more sacred than all the tirthas of the Saraswati. One that has bathed in Prithudaka. and drunk its waters will not have to grieve for a premature death.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुक्षेत्र, सरस्वती नदि मत्तु पृथूदकगळन्नु पुण्यकरवॆंदु हेळुत्तारॆ. अवुगळल्लि स्नानमाडिदवरिगॆ मत्तु अवुगळ नीरन्नु कुडिदवरिगॆ मुंदागुव मरणवु भयविरुवुदिल्ल. [^bmr_12_148_148_4]
+
+[^bmr_12_148_148_4]: पुण्यमाहुः कुरुक्षेत्रं कुरुक्षेत्रात् सरस्वतीं।   ऎंब पाठांतरविदॆ (गीता प्रॆस्) मत्तु इदर नंतर इन्नॊंदु अधिक श्लोकार्धविदॆ: सरस्वत्याश्च तीर्थानि तीर्थेभ्यश्च पृथूदकम्।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -337,6 +405,13 @@ The field of Kuru has been said to be sacred. The river Saraswati has been said 
 Thou shouldst go to Mahasaras, to all the tirthas designated by the name of Pushkara, to Prabhasa, to the northern lake Manasa, and to Kalodaka. Thou shalt then regain life and acquire longevity. Lake Manasa is on the spot where the Saraswati and the Drisadwati mingle with each other. A person possessed of Vedic knowledge should bathe in these places.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महासरोवर पुष्कर, प्रभास, उत्तर मानस, कालोदक, सरस्वती मत्तु दृषद्वतिगळन्नु सेविसुत्ता संचरिसिदरॆ निनगॆ पुनः जीवनदल्लि दीर्घायुवु प्राप्तवागुत्तदॆ. ई ऎल्ल तीर्थस्थानगळल्लि स्वाध्यायशीलनागि स्नानमाडबेकु. [^bmr_12_148_148_5]
+
+[^bmr_12_148_148_5]: संगमो मानसः सरः ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्रावगाह्य पीत्वा च नैनं श्वोमरणं तपेत्।  
@@ -367,6 +442,13 @@ Thou shouldst go to Mahasaras, to all the tirthas designated by the name of Push
 <details><summary>Ganguli</summary>
 
 Manu has said that liberality is the best of all duties and that renunciation is better than liberality.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वत्यागरूप संन्यासवे परम पवित्रवॆंदु हेळिद्दारॆ. इदक्कॆ संबंधिसिदंतॆ सत्यवाननु रचिसिद ई गाथॆयन्नु उदाहरिसुत्तारॆ. [^bmr_12_148_148_6]
+
+[^bmr_12_148_148_6]: मनरब्रवीत् ऎंब पाठांतरविदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -405,6 +487,11 @@ Manu has said that liberality is the best of all duties and that renunciation is
 In this connection is cited the following verse composed by Satyavat. (One should act) as a child full of simplicity and destitute of either merit or sin. As regards all creatures there is in this would neither misery nor happiness. (That which is called misery and that which is called happiness are the results of a distraught imagination.) Even this is the true nature of all living creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बालकरु राग-द्वेषगळिंद शून्यरागिरुव कारण सदा सत्यपरायणरागिये इरुत्तारॆ. अवरु पुण्यवन्नू माडुवुदिल्ल मत्तु पापवन्नू माडुवुदिल्ल. ई लोकदल्लि सर्वजीविगळिगू दुःखवे इल्लदिरुवाग सुखवॆल्लिंद?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीमा गाथाः सत्यवता कृताः।  
@@ -430,6 +517,11 @@ In this connection is cited the following verse composed by Satyavat. (One shoul
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई सुख मत्तु दुःखगळॆरडू सर्व संसर्गदोषगळन्नु स्वीकरिसि अवुगळन्नु अनुसरिसि नडॆयुव प्रकृतिस्थ प्राणिगळ धर्मगळु. ममतॆ मत्तु अहंकारादिगळॊंदिगॆ ऎल्लवन्नू त्यागमाडिदवरिगॆ पुण्य मत्तु पापगळॆल्लवू निवृत्तवागिरुत्तवॆ. अंथवर जीवनवे कल्याणमयवादुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -467,6 +559,11 @@ In this connection is cited the following verse composed by Satyavat. (One shoul
 <details><summary>Ganguli</summary>
 
 Of all creatures, their lives are superior who have betaken themselves to renunciation and abstained from acts both meritorious and sinful. I shall now tell thee those acts which are best for a king. By putting forth thy might and liberality do thou conquer heaven, O king! That man who possesses the attributes of might and energy succeeds in attaining to righteousness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग नानु राजन श्रेष्ठ कार्यगळ कुरितु हेळुत्तेनॆ. धर्मयुक्त बल मत्तु दानगळ मूलक स्वर्गलोकवन्नु जयिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -508,6 +605,11 @@ Of all creatures, their lives are superior who have betaken themselves to renunc
 Do thou rule the earth, O king, for the sake of the Brahmanas and for the sake of happiness. Thou usedst formerly to condemn the Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारल्लि बल मत्तु ओजस्सुगळिवॆयो अवने धर्माचरणॆयल्लि समर्थनागुत्तानॆ. ब्राह्मणर सुखक्कागिये नीनु ई पृथ्वियन्नु पालिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणानां सुखार्थं हि त्वं पाहि वसुधां नृप।  
@@ -534,6 +636,11 @@ Do thou rule the earth, O king, for the sake of the Brahmanas and for the sake o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ हेगॆ ई ब्राह्मणरन्नु नीनु आक्षेपिसिद्दॆयो अदे रीति ईग अवरन्नु प्रसन्नगॊळिसु. अवरु निन्नन्नु धिक्करिसि अनेक बारि त्यजिसिद्दरू नीनु निन्न आत्मदृष्टियन्निट्टुकॊंडु इन्नु ब्राह्मणरन्नु क्रोधितनागि कॊल्लुवुदिल्ल ऎंदु निश्चयिसु. निन्न कर्तव्यपालनॆगागि संपूर्ण प्रयत्नपडुत्ता परम कल्याणद साधनॆयन्नु माडु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -570,6 +677,11 @@ Do thou rule the earth, O king, for the sake of the Brahmanas and for the sake o
 <details><summary>Ganguli</summary>
 
 Do thou gratify them now.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! कॆलवु राजरु हिमदंतॆ शीतलरागिरुत्तारॆ. कॆलवरु अग्नियंतॆ तापवुळ्ळवरागिरुत्तारॆ. इन्नु कॆलवरु यमराजनंतॆ घोररागिरुत्तारॆ. कॆलवरु कळॆयन्नु मूलसहित कित्तॊगॆयुव नेगिलिनंतिरुत्तारॆ. इन्नु कॆलवु राजरु पापचारिगळ मेलॆ अकस्मात्तागि बीळुव सिडिलिनंतिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -612,6 +724,13 @@ _लांगलाशनिकल्पो वा भवेदन्यः प�
 Though they have cried fie on thee and though they have deserted thee, do thou still, guided by knowledge of self, solemnly pledge thyself never to injure them. Engaged in acts proper for thee, seek what is for thy highest good. Amongst rulers some one becomes as cool as snow; some one, as fierce as fire; some one becomes like a plough (uprooting all enemies); and some one, again, becomes like a thunder-bolt (suddenly scorching his foes). He who wishes to prevent self-destruction should never mix with wicked wights for general or special reasons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎंदू नन्न अभाववु उंटागदिरलॆंदु राजनु दुष्ट पुरुषरॊडनॆ संबंधवॆन्नॆंदू इट्टुकॊंडिरबारदु. अवरॊंदिगॆ याव मंत्रालोचनॆयन्नू माडबारदु मत्तु पुनः अवरॊंदिगॆ उत्तमवागि व्यवहरिसलू बारदु. [^bmr_12_148_148_7]
+
+[^bmr_12_148_148_7]: गंतव्यमविच्छिन्नेन ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न विशेषेण गन्तव्यमविच्छिन्नेन वा पुनः।  
@@ -640,6 +759,13 @@ Though they have cried fie on thee and though they have deserted thee, do thou s
 <details><summary>Ganguli</summary>
 
 From a sinful act committed only once, one may cleanse one's self by repenting of it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुष्कर्मवन्नु माडिदवनु पश्चात्ताप पट्टरॆ पापदिंद मुक्तरागुत्तारॆ. ऎरडने बारि दुष्कर्मवन्नु माडिदरॆ “इन्नु नानु इदन्नु माडुवुदिल्ल” ऎंदु प्रतिज्ञॆ माडुवुदरिंद पापमुक्तनागुत्तानॆ. मूरनॆ बारि दुष्कर्मवन्नु माडिदरॆ “इन्नु मुंदॆ धर्मवन्ने आचरिसुत्तेनॆ” ऎंदु शपथ माडुवुदरिंद पापमुक्तनागुत्तानॆ. [^bmr_12_148_148_8]
+
+[^bmr_12_148_148_8]: इदर नंतर गीता प्रॆस् नल्लि ई ऒंदु अधिक श्लोकार्धविदॆ: शुचिस्तीर्थान्यनुचरन् बहुत्वात्परिमुच्यते।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -696,6 +822,11 @@ One who is desirous of obtaining prosperity should do all that results in blesse
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अभिवृद्धियन्नु बयसुव पुरुषनु कल्याणकारी कर्मगळन्नु माडबेकु. सुगंधित पदार्थगळन्नु सेविसुववर देहदिंद सुगंधवु हॊरहॊम्मुत्तदॆ मत्तु सदा दुर्गंधवन्नु सेविसुववर शरीरदिंद दुर्गंधवे पसरिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कल्याणमनुकर्तव्यं पुरुषेण बुभूषता ।  
@@ -729,6 +860,11 @@ One who is desirous of obtaining prosperity should do all that results in blesse
 <details><summary>Ganguli</summary>
 
 They, on the other hand, who live in the midst of foul stench themselves become foul. One devoted to the practice of ascetic penances is soon cleansed of all one's sins. By worshipping the (homa) fire for a year, one stained by diverse sins becomes purified. One guilty of foeticide is cleansed by worshipping the fire for three years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तपस्सिनल्लि तत्परनाद मनुष्यनु तक्षणवे पापगळिंद मुक्तनागुत्तानॆ. ऒंदु वर्षद पर्यंत अग्निहोत्रवन्नु माडुव कलंकित पुरुषनु तन्न मेलिरुव कलंकदिंद मुक्तनागुत्तानॆ. मूरु वर्षगळु अग्निय उपासनॆयन्नु माडिदरॆ भ्रूणहत्या पापदिंदलू मुक्तनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -781,6 +917,15 @@ One guilty of foeticide becomes cleansed at even a hundred Yojanas from Mahasara
 A slayer of creatures is cleansed of his sins by saying from imminent peril as many creatures of that particular species as have been slain by him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्राणिगळ हत्यॆमाडुववनु ऎष्टु प्राणिगळन्नु वधिसिद्दनो अदे जातिय अष्टे प्राणिगळन्नु मृत्युविनिंद उळिसिद्दे आदरॆ प्राणिगळन्नु कॊंद पापदिंद मुक्तनागुत्तानॆ. [^bmr_12_148_148_9] [^bmr_12_148_148_10]
+
+[^bmr_12_148_148_9]: गीता प्रॆस् नल्लि इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: महासरः पुष्कराणि प्रभासोत्तरमानसे।   अभ्येत्य योजनशतं भ्रूणहा विप्रमुच्यते।।
+
+[^bmr_12_148_148_10]: प्राणिहा ऎंब पाठांतरविदॆ (गीता प्रॆस्). इदे इल्लि सूक्तवागिदॆ ऎंदॆनिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावतः प्राणिनो हन्यात् तज्जातीयांस्तु तावतः।  
@@ -809,6 +954,13 @@ A slayer of creatures is cleansed of his sins by saying from imminent peril as m
 <details><summary>Ganguli</summary>
 
 Manu has said that by diving in water after thrice reciting the Aghamarshana mantras, one reaps the fruits of the final bath in a Horse-sacrifice. Such an act very soon cleanses one of all one's sins, and one regains in consequence the esteem of the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अघमर्षण मंत्र[^bmr_12_148_148_11]वन्नु जपिसुत्ता मूरु बारि नीरिनल्लि मुळुगुववनिगॆ अश्वमेध यज्ञद अवभृत स्नानद फलवु दॊरॆयुत्तदॆ ऎंदु मनुवु हेळिद्दानॆ.
+
+[^bmr_12_148_148_11]: https://soundcloud.com/dr-harisha-b-s/10-1 अघमष९ण मंत्र: अघ=न गच्छंतीति अघाः नम्मन्नु बिट्टु होगदे इरुवुदु. नावु माडिद पापगळु. परिहरिसिकॊळ्ळद हॊरतु नम्मन्नु बिट्टु होगदे इरुववु. तेषां मर्षणं अवुगळन्नु हॊडॆदोडिसुव मंत्र अघमष९ण मंत्र. ऋतं च सत्यंचेति सूक्तस्य अघमर्षण ऋषिः इति शिरसि।   अनुष्टुप् छंदः इति मुखे।   भाववृत्तो देवता इति हृदये।   पाप पुरुष विसर्जने विनियोगः इति नमनम्।   ॐ ऋतं च सत्यं चाभीद्धात्तपसोऽध्यजायत।   ततो रात्र्यजायत ततः समुद्रो अर्णवः।।   समुद्रादर्णवादधि संवत्सरो अजायत।   अहोरात्राणि विदधद्विश्वस्य मिषतो वशी।।   सूर्याचंद्रमसौ धाता यथापूर्वमकल्पयत्।   दिवं च पृथिवीं चांतरिक्षमथो स्वः।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -845,6 +997,11 @@ Manu has said that by diving in water after thrice reciting the Aghamarshana man
 <details><summary>Ganguli</summary>
 
 All creatures become obedient to such a person like helpless idiots (obedient to those that surround them).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अघमर्षण मंत्रवन्नु जपिसुववनु शीघ्रदल्लिये तन्न पापगळन्नु कळॆदुकॊळ्ळुत्तानॆ मत्तु अवनिगॆ सर्वत्र सत्कारवु दॊरॆयुत्तदॆ. अवन कुरितु जड मत्तु मूक ऎल्ल भूतगळू  प्रसन्नगॊळ्ळुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -888,6 +1045,11 @@ Does not that person succeed in liberating himself from both merit and sin with 
 "Vrihaspati answered, 'If having committed sin through folly, one does meritorious acts understanding their nature, one succeeds, by such righteousness, in cleansing one's self from sin even as a piece of dirty cloth is washed clean by means of some saline substance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ ऎल्ल देवतॆगळु मत्तु असुररु अति आदरदिंद देवगुरु बृहस्पतिय बळि होगि केळिदरु: “महर्षे! नीनु धर्मफलवन्नु तिळिदिरुवॆ. मत्तु ऎंथवरिगॆ नरकद पापलोकवु दॊरॆयुत्तदॆ ऎन्नुवुदन्नू नीनु तिळिदिद्दीयॆ. आदरॆ यारिगॆ सुख मत्तु दुःख ऎरडू समनागिरुववो अवनु पुण्य-पापगळ फलवन्नु जयिसुत्तानॆये? महर्षे! नमगॆ कर्मफलगळन्नु वर्णिसु मत्त पुण्यशीलनु पापगळन्नु हेगॆ कळॆदुकॊळ्ळुत्तानॆ ऎन्नुवदन्नू हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहस्पतिं देवगुरुं सुरासुराः  
@@ -928,6 +1090,11 @@ Does not that person succeed in liberating himself from both merit and sin with 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बृहस्पतियु हेळिदनु: “मॊदलु तिळियदॆये पापवन्नु माडि नंतर बुद्धिपूर्वकवागि पुण्यकर्मगळन्नु माडिदरॆ आ पुण्यशीलनु क्षारवन्नु बळसि बट्टॆयल्लिय कॊळॆयन्नु तॊळॆयुवंतॆ तन्न पापवन्नु तॊळॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वा पापं पूर्वमबुद्धिपूर्वं  
@@ -960,6 +1127,11 @@ _बृहस्पतिजीने कहा—_ यदि मुनष्य
 One should not boast after having committed sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पापवन्नॆसगि अभिमानपडबारदु. पौरुषवन्नु तोरिसबारदु. इन्नादरू श्रद्धापूर्वकनागि अनसूयकनागि कल्याणयुक्त कर्मगळन्ने माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पापं कृत्वाभिमन्येत नाहमस्मीति पूरुषः।  
@@ -984,6 +1156,11 @@ One should not boast after having committed sin.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्पुरुषर वस्त्रगळल्लिरुव छिद्रगळन्नु मुच्चुववनु मत्तु पापकर्मगळन्नु माडि नंतरवादरू कल्याण कर्मगळन्नॆसगुवनु इब्बरू पापरहितरागुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1013,6 +1190,11 @@ One should not boast after having committed sin.
 <details><summary>Ganguli</summary>
 
 By having recourse to faith and by freeing one's self from malice, one succeeds in obtaining blessedness. That person who covers the faults, even when exposed, of good men, obtains blessedness even after committing faults. As the sun rising at morn dispels darkness, one dispels all ones sins by acting righteously.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदित्यनु हेगॆ उदयवागि सर्व कत्तलॆयन्नू होगलाडिसुत्तानो हागॆ कल्याणकर कर्मगळन्नु माडिदरॆ सर्व पापगळू कळॆदुहोगुत्तवॆ.”””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1045,6 +1227,11 @@ By having recourse to faith and by freeing one's self from malice, one succeeds 
 "Bhishma continued, 'Indrota, the son of Sunaka, having said these words unto king Janamejaya, assisted him, by his ministrations, in the performance of the horse-sacrifice. The king, cleansed of his sins and regaining blessedness, shone with splendour like a blazing fire, and that slayer of foes then entered his kingdom like Soma in his full form entering heaven.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजा जनमेजयनिगॆ हीगॆ हेळि शौनक इंद्रोतनु अवनिंद विधिवत्तागि अश्वमेध यज्ञवन्नु माडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तु राजानमिन्द्रोतो जनमेजयम्।  
@@ -1074,6 +1261,11 @@ _भीष्मजी कहते हैं—_ राजन्! ऐसा क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर  आ राजनु दोषगळन्नु कळॆदुकॊंडु श्रीयिंद कूडिदवनागि अग्निरूपदल्लि प्रज्वलिसिदनु. आ अमित्रकर्शननु पूर्णिमॆय चंद्रनु दिववन्नु हेगो हागॆ तन्न राज्यवन्नु प्रवेशिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स राजा व्यपनीतकल्मषः  
@@ -1085,6 +1277,11 @@ _भीष्मजी कहते हैं—_ राजन्! ऐसा क
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इससे राजा जनमेजयका सारा पाप नष्ट हो गया और वे प्रज्वलित अग्निके समान देदीप्यमान होने लगे। उन्हें सब प्रकारके श्रेय प्राप्त हो गये। जैसे पूर्ण चन्द्रमा आकाशमण्डलमें प्रवेश करता है, उसी प्रकार शत्रुसूदन जनमेजयने पुनः अपने राज्यमें प्रवेश किया॥३९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि आपद्धर्म पर्वदल्लि इंद्रोतपारिक्षितीय ऎन्नुव नूरानल्वत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

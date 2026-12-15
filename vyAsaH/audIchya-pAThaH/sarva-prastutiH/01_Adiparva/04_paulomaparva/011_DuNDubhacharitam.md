@@ -18,6 +18,11 @@ title_full = "011 डुण्डुभकी आत्मकथा तथा �
 
 डुण्डुभकी आत्मकथा तथा उसके द्वारा रुरुको अहिंसाका उपदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+डुंडुभन कथॆ (1-10). डुंडुभनु रुरुविगॆ सर्पगळन्नु कॊल्लबारदॆंदु सलहॆ नीडुवुदु (11-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,13 @@ title_full = "011 डुण्डुभकी आत्मकथा तथा �
 (Pauloma Parva continued)
 
 "Sauti continued 'The Dundubha then said, 'In former times, I had a friend Khagama by name. He was impetuous in his speech and possessed of spiritual power by virtue of his austerities. And one day when he was engaged in the Agni-hotra (Fire-sacrifice), I made a mock snake of blades of grass, and in a frolic attempted to frighten him with it. And anon he fell into a swoon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+डुंडुभवु हेळितु: “हिंदॆ खगम ऎंब हॆसरिन, सदा सत्यवन्ने नुडियुव तपोबलसमन्वित द्विजनोर्वनु नन्न सखनागिद्दनु.
+
+बाल्यदल्लि आडुत्तिरुवाग नानु ऒंदु हुल्लुकड्डियन्नु हावन्नागि माडि अग्निहोत्रदल्लि प्रसक्तनागिद्द अवनन्नु हॆदरिसिदाग अदन्नु नोडिद अवनु मूर्छितनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -76,6 +88,11 @@ _डुण्डुभने कहा—_ तात! पूर्वकाल�
 On recovering his senses, that truth-telling and vow-observing ascetic, burning with wrath, exclaimed, 'Since thou hast made a powerless mock snake to frighten me, thou shalt be turned even into a venomless serpent thyself by my curse.' O ascetic, I well knew the power of his penances; therefore with an agitated heart, I addressed him thus, bending low with joined hands, 'Friend, I did this by way of a joke, to excite thy laughter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुनः प्रज्ञॆबंद नंतर आ सत्यवादि संशितव्रत तपोधननु कोपदिंद निहृदयियागि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लब्ध्वा स च पुनः संज्ञां मामुवाच तपोधनः।  
@@ -101,6 +118,11 @@ On recovering his senses, that truth-telling and vow-observing ascetic, burning 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“जीवविल्लद सर्पदिंद नन्ननु हेगॆ हॆदरिसिदॆयो हागॆ नीनु नन्न कोपदिंदागि हानिकारकवल्लद सर्पवागुत्तीयॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -131,6 +153,15 @@ On recovering his senses, that truth-telling and vow-observing ascetic, burning 
 <details><summary>Ganguli</summary>
 
 It behoveth thee to forgive me and revoke thy curse.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ तपोधनन तपःशक्तियन्नु अरित नानु उद्विग्न हृदयनागि दुःखदिंद तलॆबागि प्रांजली बद्धनागि नमस्करिसि हेळिदॆनु:
+
+“सखनन्नु मोडिमाडलॆंदु नानु हीगॆल्ल माडिदॆ. ब्राह्मण! आद्दरिंद नन्नन्नु क्षमिसि ई शापवन्नु हिंतॆगॆदुकॊळ्ळबेकु.”
+
+दुःखित मत्तु उद्विग्नचेतस नन्नन्नु नोडिद आ तपोधननु अनुकंपगॊंडु बिसियुसिरु बिडुत्ता हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -179,6 +210,11 @@ It behoveth thee to forgive me and revoke thy curse.'
 <details><summary>Ganguli</summary>
 
 And seeing me sorely troubled, the ascetic was moved, and he replied, breathing hot and hard. 'What I have said must come to pass. Listen to what I say and lay it to thy heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नानु हेळिद्दुदु सुळ्ळागुवुदिल्ल. हेगादरू अदु आगिये आगुत्तदॆ. धृतव्रत! तपोधन! ईग नानाडुव मातन्नु सरियागि केळि इदन्नु निन्न हृदयदल्लि इरिसिको. रुरु ऎंब हॆसरिन शुचि प्रमतिय मगनन्नु नीनु नोडिदाग शापविमुक्तनागुत्तीयॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -231,6 +267,11 @@ O pious one! when Ruru the pure son of Pramati, will appear, thou shall be deliv
 "And that illustrious man and the best of Brahmanas then left his snake-body, and attained his own form and original brightness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ ख्यात शुचि प्रमतिय मगनाद रुरुवे नीनु. ईग नानु नन्न मॊदलिन रूपवन्नु पडॆदिद्देनॆयाद्दरिंद निन्न हितक्कागि नानु हेळुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वं रुरुरिति ख्यातः प्रमतेरात्मजोऽपि च।  
@@ -258,6 +299,11 @@ O pious one! when Ruru the pure son of Pramati, will appear, thou shall be deliv
 He then addressed the following words to Ruru of incomparable power, 'O thou first of created beings, verily the highest virtue of man is sparing the life of others. Therefore a Brahmana should never take the life of any creature. A Brahmana should ever be mild.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अहिंसॆये परम धर्म. यावुदे जीविय प्राणापहरण माडबारदु. आद्दरिंद ब्राह्मणनादवनु ऎंदू इतरर प्राणवन्नु कॊनॆगॊळिसबारदु मत्तु हिंसिसबारदु ऎन्नुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स डौण्डुभं परित्यज्य रूपं विप्रर्षभस्तदा।  
@@ -279,6 +325,11 @@ He then addressed the following words to Ruru of incomparable power, 'O thou fir
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु श्रुतिय प्रकार ब्राह्मणनु सदा सौम्यनागिरबेकु. वेदवेदांगगळन्नु तिळिद अवनु सर्वभूतगळिगॆ अभयवन्नु नीडुवंथवनागिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +361,11 @@ He then addressed the following words to Ruru of incomparable power, 'O thou fir
 <details><summary>Ganguli</summary>
 
 This is the most sacred injunction of the Vedas. A Brahmana should be versed in the Vedas and Vedangas, and should inspire all creatures with belief in God.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अहिंसॆ, सत्य वचन, क्षमॆ मत्तु वेदगळन्नु अनुसरिसुवुदु इवॆल्लवू निश्चयवागि ब्राह्मणन परम धर्म.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -350,6 +406,13 @@ He should be benevolent to all creatures, truthful, and forgiving, even as it is
 And so ends the eleventh section of the Pauloma Parva of the Adi Parva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु ईग अनुसरिसुत्तिरुव धर्मवु निन्नदल्ल. अदु क्षत्रियन धर्म. दंडधारण माडुवुदु, क्रूरियागिरुवुदु मत्तु प्रजॆगळन्नु परिपालिसुवुदु इवॆल्लवू क्षत्रियन कर्मगळु.
+
+हिंदॆ धर्मात्म जनमेजयनु सर्पगळन्नु हिंसिसिदुदर कुरितु नन्नन्नु केळु. रुरु! द्विजोत्तम! सर्पसत्रदल्लि भीतिगॊंड सर्पगळन्नु तपोवीर्यबलोपेत, वेदवेदांग पारंगत, द्विजमुख्य आस्तीकनॆंब ब्राह्मणनु रक्षिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दण्डधारणमुग्रत्वं प्रजानां परिपालनम् ।  
@@ -363,6 +426,11 @@ And so ends the eleventh section of the Pauloma Parva of the Adi Parva.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘रुरो! दण्डधारण, उग्रता और प्रजापालन—ये सब क्षत्रियोंके कर्म रहे हैं। मेरी बात सुनो, पहले राजा जनमेजयके यज्ञमें सर्पोंकी बड़ी भारी हिंसा हुई। द्विजश्रेष्ठ! फिर उसी सर्पसत्रमें तपस्याके बल-वीर्यसे सम्पन्न, वेद वेदांगोंके पारंगत विद्वान् विप्रवर आस्तीक नामक ब्राह्मणके द्वारा भयभीत सर्पोंकी प्राणरक्षा हुई’॥१७—१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि पौलोमपर्वदल्लि डुंडुभशापमोक्ष ऎन्नुव हन्नॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

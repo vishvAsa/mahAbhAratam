@@ -14,6 +14,11 @@ title_full = "048 दुःखित धृतराष्ट्रका सं
 
 दुःखित धृतराष्ट्रका संजयके सम्मुख अपने पुत्रोंके लिये चिन्ता करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननु इंद्रलोकक्कॆ होगिद्दानॆंदु केळि धृतराष्ट्रनु तन्न दुःखवन्नु संजयनल्लि हेळिकॊंडिदुदु (1-18). वीर पांडवरु धार्तराष्ट्ररन्नु कॊनॆगॊळिसुत्तारॆंदु संजयनु हेळुवुदु (19-31). तन्न मातन्नु मगनु केळुत्तिल्लवल्ल ऎंदु धृतराष्ट्रनु संतापपडुवुदु (32-41).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "048 दुःखित धृतराष्ट्रका सं
 <details><summary>Ganguli</summary>
 
 Janamejaya said, "These feats of Pritha's son endued with immeasurable energy, were certainly marvellous. O Brahmana, what did Dhritarashtra of great wisdom say, when he heard of them?"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “विप्र! अमिततेजस्वि पार्थन ई अति अद्भुतकर्मद कुरितु केळि महातेजस्वि धृतराष्ट्रनु एनु हेळिदनु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +84,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! अमि�
 Vaisampayana said, "Amvika's son, king Dhritarashtra, having heard of Arjuna's arrival and stay at Indra's abode, from Dwaipayana, that foremost of Rishis, spake unto Sanjaya, saying, 'O charioteer, dost thou know in detail the acts of the intelligent Arjuna, of which I have heard from beginning to end?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! पार्थनु शक्रलोकक्कॆ होदुदन्नु ऋषिश्रेष्ठ द्वैपायननिंद केळिद अंबिकासुतनु संजयनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्रलोकगतं पार्थं श्रुत्वा राजाम्बिकासुतः।  
@@ -98,6 +113,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“सूत! सारथि! धीमंत पार्थन साधनॆगळ कुरितु संपूर्णवागि केळिद्देनॆ. नीनू कूड इदर कुरितु हेगायितो हागॆ तिळिदुकॊंडिद्दीया?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +144,11 @@ _धृतराष्ट्र बोले—_ सूत! मैंने प�
 O charioteer, my wretched and sinful son is even now engaged in a policy of the most vulgar kind. Of wicked soul, he will certainly depopulate the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ग्राम्यधर्मदल्लि प्रमत्तनाद नन्न मग दुर्बुद्धि मंदात्म पापनिश्चयनु भूमियल्लिरुववरॆल्लरन्नू सायिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रमत्तो ग्राम्यधर्मेषु मन्दात्मा पापनिश्चयः।  
@@ -147,6 +172,11 @@ O charioteer, my wretched and sinful son is even now engaged in a policy of the 
 <details><summary>Ganguli</summary>
 
 The illustrious person whose words even in jest are true, and who hath Dhananjaya to fight for him, is sure to win the three worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनंजयनन्नु योद्धनागि पडॆद, नित्यवू, हास्यदल्लियू, सत्यवन्ने मातनाडुव, महात्मनु त्रैलोक्यवन्नू तन्नदागिसिकॊळ्ळबल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -184,6 +214,11 @@ The illustrious person whose words even in jest are true, and who hath Dhananjay
 Who that is even beyond the influence of Death and Decay will be able to stay before Arjuna, when he will scatter his barbed and sharp-pointed arrows whetted on stone? My wretched sons, who have to fight with the invincible Pandavas are indeed, all doomed. Reflecting day and night, I see not the warrior amongst us that is able to stay in battle before the wielder of the Gandiva. If Drona, or Karna, or even Bhishma advance against him in battle, a great calamity is likely to befall the earth. But even in that case, I see not the way to our success Karna is kind and forgetful. The preceptor Drona is old, and the teacher (of Arjuna) Arjuna, however, is wrathful, and strong, and proud, and of firm and steady prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मृत्यु मत्तु वृद्धापगळन्नु गॆद्दिद्दवनागिद्दरू, यारु ताने अर्जुनन कल्लिन मेलॆ मसॆदु हरिताद किविगळन्नुळ्ळ कब्बिणद बाणगळ ऎदिरु निल्लबहुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्यतः कर्णिनाराचांस्तीक्ष्णाग्रांश्च शिलाशितान् ।  
@@ -208,6 +243,11 @@ Who that is even beyond the influence of Death and Decay will be able to stay be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुरात्मराद नन्न मक्कळॆल्लरू मृत्युवशवागिद्दारॆ. पांडवरॊंदिगॆ इवर दुराधर्ष युद्धवु नडॆयलिक्किदॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -234,6 +274,11 @@ Who that is even beyond the influence of Death and Decay will be able to stay be
 As all these warriors are invincible, a terrible fight will take place between them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि ई गांडीवधनुस्सन्नु हिडिदिरुवनन्नु ऎदुरिसुव रथिकनन्नु नानु काणुत्तिल्लवल्ल! ऎंदु दिनरात्रियू चिंतिसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव च न पश्यामि युधि गाण्डीवधन्वनः।  
@@ -258,6 +303,13 @@ As all these warriors are invincible, a terrible fight will take place between t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोण मत्तु कर्णरिब्बरू मत्तु भीष्मने अवन ऎदुरादरू इडी लोकक्के महा अपायवन्नु काणुत्तेनॆये हॊरतु जयवन्नु काणुत्तिल्ल[^bmr_03_046_46_1]!
+
+[^bmr_03_046_46_1]: ऒंदु वेळॆ द्रोण, कर्ण, भीष्मरु ई मूवरू ऒट्टागि अर्जुननन्नु ऎदुरिसिदरू, अर्जुननिगू लोकवन्ने नाशपडिसबल्ल, शिवन ब्रह्मशिर पाशुपत, इंद्रन वज्रायुध, यमन दंड, वरुणन पाश, मत्तु कुबेरन अंतर्धानास्त्रगळु दॊरॆतिरुवुदरिंद, ब्रह्मशिरास्त्रवन्नु ईगागले पडॆदिरुव द्रोण, कर्ण, मत्तु भीष्मरू ब्रह्मशिरास्त्रवन्नु उपयोगिसिदरॆ इडी लोकवे नाशवागबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +341,13 @@ As all these warriors are invincible, a terrible fight will take place between t
 <details><summary>Ganguli</summary>
 
 All of them are heroes skilled in weapons and of great reputation. They would not wish for the sovereignty of the world, if it was to be purchased by defeat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनु करुणामयि मत्तु मरॆतुहोगुव स्वभाववुळ्ळव. अवन गुरुवु बहळ वृद्ध. पार्थनु सिट्टॆद्दिद्दानॆ, बलशालियागिद्दानॆ, मत्तु दुडुकदे धृढनागि युद्धमाडुववनु.
+
+ऎल्लरॊडनॆयू, यारन्नू गॆल्ललागद भयंकर होराटद महायुद्धवु नडॆयलिदॆ! ऎल्लरू अस्त्रविदरे, मत्तु ऎल्लरू महायशस्सु गळिसिद शूररे!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -330,6 +389,11 @@ All of them are heroes skilled in weapons and of great reputation. They would no
 Indeed, peace will be restored only on the death of these or of Phalguna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नॊब्बरन्नु गॆद्दरू ऎल्लदर ऒडॆतनवन्नु बयसुवुदिल्ल! अंत्यदल्लि इवर अथवा फल्गुनन वधॆयागुत्तदॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि सर्वेश्वरत्वं हि ते वाञ्छन्त्यपराजिताः।  
@@ -359,6 +423,11 @@ Indeed, peace will be restored only on the death of these or of Phalguna.
 <details><summary>Ganguli</summary>
 
 The slayer of Arjuna, however, existeth not, nor doth one that can vanquish him. Oh, how shall that wrath of his which hath myself for its object be pacified.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अर्जुननन्नु कॊल्लुववरु अथवा गॆल्लुववरु यारु ऎंदु तिळियुत्तिल्ल. मूढर मेलॆ उंटागिरुव ई कोपाग्नियन्नु हेगॆ तणिसबहुदु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -392,6 +461,11 @@ The slayer of Arjuna, however, existeth not, nor doth one that can vanquish him.
 Equal unto the chief of the celestials, that hero gratified Agni at Khandava and vanquished all the monarchs of the earth on the occasion of the great Rajasuya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+त्रिदशगळ ऒडॆयन समनागिरुव ई वीरनु खांडवदल्लि अग्नियन्नु तृप्तिपडिसिद मत्तु राजसूय महायज्ञदल्लि सर्व राजरन्नू गॆद्द.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिदशेशसमो वीरः खाण्डवेऽग्निमतर्पयत् ।  
@@ -417,6 +491,13 @@ Equal unto the chief of the celestials, that hero gratified Agni at Khandava and
 O Sanjaya, the thunder-bolt falling on the mountain top, leaveth a portion unconsumed; but the shafts, O child, that are shot by Kiriti leave not a rack behind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पर्वतद मेलॆ बिद्द वज्रायुधवादरू स्वल्पवन्नु उळिसबहुदु आदरॆ संजय! नन्न मग किरीटियु[^bmr_03_046_46_2] बिट्ट शरगळु एनन्नू उळिसुवुदिल्ल.
+
+[^bmr_03_046_46_2]: इल्लि धृतराष्ट्रनिगॆ अर्जुननू तन्न मग ऎन्नुव भावनॆयिद्दुदु व्यक्तवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शेषं कुर्याद् गिरेर्वज्रो निपतन् मूर्ध्नि संजय।  
@@ -440,6 +521,11 @@ O Sanjaya, the thunder-bolt falling on the mountain top, leaveth a portion uncon
 <details><summary>Ganguli</summary>
 
 As the rays of the sun heat this mobile and immobile universe, so will the shafts shot by Arjuna's hands scorch my sons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यन किरणगळु हेगॆ चराचरगळन्नू सुडुत्तवॆयो हागॆ पार्थन भुजदिंद बिट्ट बाणगळु नन्न मक्कळन्नु सुडुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -470,6 +556,11 @@ As the rays of the sun heat this mobile and immobile universe, so will the shaft
 <details><summary>Ganguli</summary>
 
 It seemeth to me that the Chamus of the Bharatas, terrified at the clatter of Arjuna's chariot-wheels, are already broken through in all directions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सव्यसाचिय रथघोषदिंद भयार्तरागि भारतीय सेनॆयु ऎल्लॆडॆयल्लियू चदुरिहोगुत्तिरुवंतॆ काणुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -513,6 +604,11 @@ It seemeth to me that the Chamus of the Bharatas, terrified at the clatter of Ar
 <details><summary>Ganguli</summary>
 
 Vidhatri hath created Arjuna as an all-consuming Destroyer. He stayeth in battle as a foe, vomitting and scattering swarms of arrows. Who is there that will defeat him?"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि ऒंदे समनॆ तन्न बत्तळिकॆगळिंद बाणगळन्नु मुंदॆ सुरिसुत्तिरुव धनुस्सन्नु ऎळॆदु निंतिरुव, सृष्टिमाडुव मत्तु सृष्टियादुदॆल्लवन्नू अंत्यगॊळिसुव विधात्रनंतिरुव किरीटियुन्नु काणुत्तिद्देनॆ. आदरॆ आगले बेकाद्दुदन्नु आगबारदु ऎंदु तडॆयलिक्कागुवुदिल्लवल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

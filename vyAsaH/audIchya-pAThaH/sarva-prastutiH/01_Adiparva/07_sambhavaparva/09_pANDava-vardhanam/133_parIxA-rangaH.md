@@ -24,6 +24,11 @@ title_full = "133 राजकुमारोंका रंगभूमिम�
 
 राजकुमारोंका रंगभूमिमें अस्त्र-कौशल दिखाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विद्याभ्यासवन्नु पूरैसिद राजपुत्रर प्रतिभा प्रदर्शनक्कॆ सिद्धतॆ (1-20). राजपुत्रर प्रतिभा प्रदर्शन (21-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -46,6 +51,11 @@ title_full = "133 राजकुमारोंका रंगभूमिम�
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'O thou of Bharata's race, beholding the sons of Dhritarashtra and Pandu accomplished in arms, Drona, O monarch, addressed king Dhritarashtra, in the presence of Kripa, Somadatta, Valhika, the wise son of Ganga (Bhishma), Vyasa, and Vidura, and said, 'O best of Kuru kings, thy children have completed their education. With thy permission, O king, let them now show their proficiency.' Hearing him, the king said with a gladdened heart, 'O best of Brahmanas, thou hast, indeed, accomplished a great deed. Command me thyself as to the place and the time where and when and the manner also in which the trial may be held. Grief arising from my own blindness maketh me envy those who, blessed with sight, will behold my children's prowess in arm. O Kshatri (Vidura), do all that Drona sayeth. O thou devoted to virtue, I think there is nothing that can be more agreeable to me.' Then Vidura, giving the necessary assurance to the king, went out to do what he was bid.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! धार्तराष्ट्ररू पांडुपुत्ररू कृतास्त्ररादुदन्नु कंडु द्रोणनु जनेश्वर राज धृतराष्ट्रनिगॆ, कृप, सोमदत्त, बाह्लीक, धीमंत गांगेय, व्यास मत्तु विदुरर सन्निधियल्लि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -75,6 +85,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“कुरुसत्तम राजन्! निन्न कुमाररु तम्म विद्याभ्यासवन्नु मुगिसिद्दारॆ. राजन्! निन्न अनुमतियिद्दरॆ तावु पडॆदिरुव शिक्षणवन्नु अवरु प्रदर्शिसबहुदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -107,6 +122,11 @@ _वैशम्पायनजी कहते हैं—_ भारत! ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग प्रहृष्ट मनस्क महाराजनु हेळिदनु: “द्विजसत्तम भारद्वाज! नीनु ऒंदु महत्तर कार्यवन्ने माडिद्दीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +164,11 @@ _धृतराष्ट्रने कहा—_ द्विजश्रे�
 And Drona endued with great wisdom, then measured out a piece of land that was void of trees and thickets and furnished with wells and springs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीने नमगॆ यावाग, ऎल्लि, मत्तु याव रीतियल्लि इदन्नु नडॆसबेकॆंदु अप्पणॆ कॊडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदानुमन्यसे कालं यस्मिन् देशे यथा यथा।  
@@ -168,6 +193,11 @@ And Drona endued with great wisdom, then measured out a piece of land that was v
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई दिन नानु नन्न ई पुत्रर अस्त्रज्ञान मत्तु पराक्रमवन्नु नोडबल्ल कण्णिरुव इतर पुरुषर कुरितु वेदनॆयिंद असूयॆपडुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +235,11 @@ And Drona endued with great wisdom, then measured out a piece of land that was v
 And upon the spot of land so measured out, Drona, that first of eloquent men, selecting a lunar day when the star ascendant was auspicious, offered up sacrifice unto the gods in the presence of the citizens assembled by proclamation to witness the same. And then, O bull among men, the artificers of the king built thereon a large and elegant stage according to the rules laid down in the scriptures, and it was furnished with all kinds of weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्त! गुरु आचार्यनु हेळिदंतॆये माडु. धर्मवत्सल! इदक्किंतलू संतोषवन्नु तरुवंथहुदु बेरॆयावुदू इल्ल ऎंदु नन्न भावनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्तर्यद् गुरुराचार्यो ब्रवीति कुरु तत् तथा।  
@@ -233,6 +268,11 @@ And upon the spot of land so measured out, Drona, that first of eloquent men, se
 <details><summary>Ganguli</summary>
 
 They also built another elegant hall for the lady-spectators.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर राजन अनुमतियन्नु पडॆदु द्रोणनू मत्तु अवन हिंदॆ विदुरनू होदरु. महाप्राज्ञ भारद्वाजनु मरगळिल्लद, गिडगंटिगळिल्लद, नदिय पक्कदल्लिय समप्रदेशद भूमियन्नु अळॆसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -264,6 +304,15 @@ They also built another elegant hall for the lady-spectators.
 <details><summary>Ganguli</summary>
 
 And the citizens constructed many platforms while the wealthier of them pitched many spacious and high tents all around.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पूजनीय नक्षत्र तिथिगळल्लि आ भूमिगॆ बलियन्नु हाकिसिदनु. मातुगाररल्लि श्रेष्ठ! आ जागवु याव उद्देशक्किदॆयॆंदु पुरदल्लॆल्ला घोषिसलायितु.
+
+नरर्षभ! ई रंगभूमियल्लि शिल्पिगळु सुविपुल शास्त्रगळल्लि हेळिदंतॆ यथाविधि सुविहित सर्वायुधोपेत प्रेक्षागारवन्नु राजनिगॆ मत्तु स्त्रीयरिगॆ निर्मिसिदरु.
+
+जानपद जनरिगॆ अगल-ऎत्तर विपुल नॆरळन्नु नीडुवंतॆ हॊदिकॆगळन्नु हॊंदिद्द मंचगळन्नू रचिसलायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -319,6 +368,11 @@ And the citizens constructed many platforms while the wealthier of them pitched 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ दिनवु बंदाग राजनु तन्न सचिवरॊडगूडि, भीष्म, कृप मत्तु आचार्यरन्नु मुंदॆ माडिकॊंडु, तॆळु परदॆयिंद आवृत, वैडूर्यमणिभूषित शातकुंभगळन्नु हॊंदिद्द दिव्य प्रेक्षागारक्कॆ आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्ततोऽहनि प्राप्ते राजा ससचिवस्तदा।  
@@ -362,6 +416,13 @@ And the citizens constructed many platforms while the wealthier of them pitched 
 "At last, Drona accompanied by his son, dressed in white (attire), with a white sacred thread, white locks, white beard, white garlands, and white sandal-paste rubbed over his body, entered the lists.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विजयिगळल्लि श्रेष्ठ! आग महाभागॆ गांधारि, कुंति मॊदलाद राजन सर्व स्त्रीयरू तम्म तम्म परिचारिकॆयरॊंदिगॆ देवस्त्रीयरु मेरुपर्वतवन्नु हेगो हागॆ हर्षदिंद मंचगळन्नु एरिदरु.
+
+पुरदिंद ब्राह्मण क्षत्रियरे मॊदलाद नाल्कु वर्णदवरू कृतास्त्र कुमाररन्नु नोडलु बंदु सेरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गान्धारी च महाभागा कुन्ती च जयतां वर।  
@@ -396,6 +457,11 @@ And the citizens constructed many platforms while the wealthier of them pitched 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वाद्यघोषगळ अलॆयल्लि तेलुत्तिद्द आ कुतूहल जनसंदणियु ऒंदु क्षुब्ध महासागरदंतॆ तोरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रवादितैश्च वादित्रैर्जनकौतूहलेन च ।  
@@ -421,6 +487,11 @@ And the citizens constructed many platforms while the wealthier of them pitched 
 <details><summary>Ganguli</summary>
 
 It seemed as if the Moon himself accompanied by the planet Mars appeared in an unclouded sky.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग शुक्लांबरधारि, शुक्लयज्ञोपवीत धारिणि, बिळिकूदलिन बिळिगड्डद शुक्लमाल्यानुलेपित आचार्यनु तन्न पुत्रनन्नॊडगूडि मळॆ-मेघगळिल्लद नभदल्लि अंगारकनॊंदिगॆ चंद्रनु हेगो हागॆ रंगमध्यवन्नु प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -463,6 +534,11 @@ It seemed as if the Moon himself accompanied by the planet Mars appeared in an u
 On entering Bharadwaja performed timely worship and caused Brahmanas versed in mantras to celebrate the auspicious rites.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ बलवंतरल्लि श्रेष्ठ मंत्रज्ञ बलि ब्राह्मणनु आ समयक्कॆ तक्कुदाद मंगलाचरणॆयन्नु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स यथासमयं चक्रे बलिं बलवतां वरः।  
@@ -488,6 +564,11 @@ On entering Bharadwaja performed timely worship and caused Brahmanas versed in m
 <details><summary>Ganguli</summary>
 
 And after auspicious and sweet-sounding musical instruments had been struck up as a propitiatory ceremony, some persons entered, equipped with various arms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुण्याह घोष पुण्यद नंतर विविध शस्त्रोपकरणगळन्नु हिडिदु जनरु प्रवेशिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -521,6 +602,11 @@ And after auspicious and sweet-sounding musical instruments had been struck up a
 <details><summary>Ganguli</summary>
 
 And then having girded up their loins, those mighty warriors, those foremost ones of Bharata's race (the princes) entered, furnished with finger-protectors (gauntlet), and bows, and quivers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग सॊंटक्कॆ बिगियागि बिगिद, कवचगळन्नु धरिसिद महाबल भरतर्षभरु धनुस्सुगळन्नु हिडिदु प्रवेशिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -558,6 +644,11 @@ And then having girded up their loins, those mighty warriors, those foremost one
 <details><summary>Ganguli</summary>
 
 And with Yudhishthira at their head, the valiant princes entered in order of age and began to show wonderful skill with their weapons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरन मुंदाळत्वदल्लि हिरियवनन्नु क्रमवागि हिंबालिसि प्रतियॊब्ब महावीर कुमारनू तन्न तन्न परमाद्भुत अस्त्रगळन्नु प्रदर्शिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -628,6 +719,11 @@ And with Yudhishthira at their head, the valiant princes entered in order of age
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दर्शकरल्लि कॆलवरु बाणगळु तम्म मेलॆ बंदु बीळुत्तिवॆयो ऎंब भयदिंद तलॆगळन्नु तग्गिसुत्तिद्दरॆ इन्नु कॆलवु जनरु विस्मितरागि नोडुत्तले इद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केचिच्छराक्षेपभयाच्छिरांस्यवननामिरे ।  
@@ -656,6 +752,11 @@ And with Yudhishthira at their head, the valiant princes entered in order of age
 <details><summary>Ganguli</summary>
 
 Some of the spectators lowered their heads, apprehending fall of arrows while others fearlessly gazed on with wonder.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेगवागि कुदुरॆगळ मेलॆ होगुत्तिद्द अवरु बाणगळिंद गुरिगळिगॆ सरियागि हॊडॆदु तम्म तम्म विविध कौशल्यतॆगळन्नु तोरिसिकॊट्टरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -688,6 +789,11 @@ Some of the spectators lowered their heads, apprehending fall of arrows while ot
 And riding swiftly on horses and managing them 'dexterously' the princes began to hit marks with shafts engraved with their respective names. And seeing the prowess of the princes armed with bows and arrows, the spectators thought that they were beholding the city of the Gandharvas, became filled with amazement.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बिल्लु बाणगळन्नु हिडियुवुदरल्लि आ कुमारर गुंपिगिद्द कौशलतॆयन्नु नोडिद जनरु गंधर्वनगरवन्नु नोडिदवरंतॆ विस्मितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् कुमारबलं तत्र गृहीतशरकार्मुकम्।  
@@ -718,6 +824,11 @@ And riding swiftly on horses and managing them 'dexterously' the princes began t
 And, O Bharata, all on a sudden, some hundreds and thousands, with eyes wide open in wonder, exclaimed, 'Well done!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अल्लि कण्णुबिट्टु विस्मितरागि नोडुत्तिद्द नूरारु सहस्रारु जनरु “साधु! साधु!” ऎंदु कूगुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहसा चुक्रुशुश्चान्ये नराः शतसहस्रशः।  
@@ -737,6 +848,11 @@ And, O Bharata, all on a sudden, some hundreds and thousands, with eyes wide ope
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महाबलशालिगळु ऒम्मॆ रथदमेलॆ, नंतर आनॆय मेलॆ, कुदुरॆय मेलॆ मत्तु ऒम्मॆ द्वंद्व युद्धदल्लि धनुस्सन्नु हिडिदु प्रदर्शिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -774,6 +890,11 @@ And, O Bharata, all on a sudden, some hundreds and thousands, with eyes wide ope
 Well done!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+खड्ग मत्तु गुराणिगळन्नु हिडिदु बाहुगळिंद बीसुत्ता आ मैदानदल्लॆल्ला ओडाडि खड्गयुद्धदल्लि तमगिद्द कौशल्यतॆयन्नु तोरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहीतखड्‌गचर्माणस्ततो भूयः प्रहारिणः ।  
@@ -802,6 +923,11 @@ Well done!'
 <details><summary>Ganguli</summary>
 
 And having repeatedly displayed their skill and dexterity in the use of bows and arrows and in the management of cars, the mighty warriors took up their swords and bucklers, and began to range the lists, playing their weapons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+खड्ग-गुराणिगळ प्रयोगदल्लि अवरिगिद्द लाघव, सौष्ठव, शोभॆ, स्थिरत्व मत्तु दृढमुष्ठियन्नु अल्लि सर्वरू नोडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -834,6 +960,11 @@ And having repeatedly displayed their skill and dexterity in the use of bows and
 The spectators saw (with wonder) their agility, the symmetry of their bodies, their grace, their calmness, the firmness of their grasp and their deftness in the use of sword and buckler. Then Vrikodara and Suyodhana, internally delighted (at the prospect of fight), entered the arena, mace in hand, like two single-peaked mountains.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग नित्यसहृष्ठ सुयोधन-वृकोदररु कैयल्लि गदॆयन्नु हिडिदु ऒंदे शिखरगळन्नु हॊंदिद पर्वतगळंतॆ अल्लि इळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तौ नित्यसंहृष्टौ सुयोधनवृकोदरौ।  
@@ -862,6 +993,11 @@ The spectators saw (with wonder) their agility, the symmetry of their bodies, th
 <details><summary>Ganguli</summary>
 
 And those mighty-armed warriors braced their loins, and summoning all their energy, roared like two infuriate elephants contending for a cow-elephant; and like two infuriated elephants those mighty heroes faultlessly (in consonance with the dictates of the science of arm) careered right and left, circling the lists.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सॊंटवन्नु बिगिदु पौरुषवन्नु तोरिसुत्ता अल्लि निंतिद्द महाबाहुगळु ऒंदे हॆण्णु आनॆगागि हॊडॆदाडलु निंतिद्द मदिसिद गंडानॆगळंतॆ तोरुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -895,6 +1031,11 @@ And those mighty-armed warriors braced their loins, and summoning all their ener
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ महाबलिगळु हॊळॆयुत्तिरुव गदॆगळन्नु हिडिदु सूर्यनंतॆ मंडलगळल्लि काविगॆ बंद होरिगळंतॆ प्रदक्षिणॆमाडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ प्रदक्षिणसव्यानि मण्डलानि महाबलौ।  
@@ -925,6 +1066,11 @@ And those mighty-armed warriors braced their loins, and summoning all their ener
 And Vidura described to Dhritarashtra and the mother of the Pandavas (Kunti) and Gandhari, all the feats of the princes.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुमारर ई ऎल्ल विचेष्टितॆगळन्नू विदुरनु धृतराष्ट्रनिगॆ मत्तु पांडवारणि कुंतियु गांधारिगॆ वरदिमाडुत्तिद्दनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुरो धृतराष्ट्राय गान्धार्याः पाण्डवारणिः।  
@@ -934,6 +1080,11 @@ And Vidura described to Dhritarashtra and the mother of the Pandavas (Kunti) and
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 विदुर धृतराष्ट्रको और पाण्डव जननी कुन्ती गान्धारीको उन राजकुमारोंकी सारी चेष्टाएँ बताती जाती थीं॥३५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि जतुगृहदाह पर्वदल्लि अस्त्रदर्शन ऎन्नुव नूरा इप्पत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

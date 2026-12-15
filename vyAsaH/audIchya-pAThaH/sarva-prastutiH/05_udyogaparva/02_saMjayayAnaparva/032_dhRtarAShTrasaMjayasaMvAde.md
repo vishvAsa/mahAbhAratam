@@ -14,6 +14,11 @@ title_full = "032 अर्जुनद्वारा कौरवोंके 
 
 अर्जुनद्वारा कौरवोंके लिये संदेश देना, संजयका हस्तिनापुर जा धृतराष्ट्रसे मिलकर उन्हें युधिष्ठिरका कुशल-समाचार कहकर धृतराष्ट्रके कार्यकी निन्दा करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+हस्तिनापुरक्कॆ हिंदिरुगिद रात्रिये संजयनु अप्पणॆयन्नु पडॆदु धृतराष्ट्रनन्नु भेटियादुदु (1-6). युधिष्ठिरनु धर्मदिंद हॊळॆयुत्तिद्दरॆ धृतराष्ट्रनु पापकृत्यगळिंद मंकागिद्दानॆंदू, प्रयाणदिंद बळलिरुवुदरिंद बॆळिग्गॆ सभॆयल्लि युधिष्ठिरन संदेशवन्नु तिळिसुत्तेनॆंदू हेळि संजयनु हॊरटु होदुदु (7-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -160,6 +165,11 @@ Issue your commands, O king, as to what he should do.'
 "The king said, 'Tell Sanjaya that I am happy and hale. Let him enter. Welcome to Sanjaya. I am always ready to receive him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग महात्म धृतराष्ट्रनु विधिसिद ऎल्ल कॆलसगळन्नू पूरैसि, संजयनु पांडवरिंद अनुज्ञॆयन्नु पडॆदु हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुज्ञातः पाण्डवेन प्रययौ संजयस्तदा।  
@@ -195,6 +205,11 @@ Issue your commands, O king, as to what he should do.'
 <details><summary>Ganguli</summary>
 
 Why should he stay outside whose admission is never forbidden?"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हास्तिनपुरवु हत्तिरवाद कूडले शीघ्रवागि प्रवेशिसि, अंतःपुरवन्नु तलुपि, द्वारदल्लि निंतिरुववनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -250,6 +265,11 @@ Why should he stay outside whose admission is never forbidden?"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“द्वारपालकने! नानु पांडवर बळियिंद बंदिद्देनॆ ऎंदु धृतराष्ट्रनिगॆ हेळु. राजनु ऎच्चरवागिद्दरॆ मात्र, नानु ऒळबरलु बयसुत्तेनॆ ऎंदु हेळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जागर्ति चेदभिवदेस्त्वं हि द्वाःस्थ  
@@ -295,6 +315,11 @@ Why should he stay outside whose admission is never forbidden?"
 I bow unto thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्वारपालकनु हेळिदनु: “भूमिपतिगॆ नमस्कार! निन्नन्नु काणलु संजयनु द्वारदल्लि निंतिद्दानॆ. पांडवर कडॆयिंद संदेशवन्नु तॆगॆदुकॊंडु बंदिद्दानॆ. राजन्! नानेनु माडबेकॆंदु आज्ञापिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संजयोऽथ भूमिपते नमस्ते  
@@ -330,6 +355,11 @@ _द्वारपालने कहा—_ महाराज! आपको �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “अवनिगॆ हेळु - नानु सुखियागिद्देनॆ मत्तु ईग समयविदॆ. अवनु प्रवेशिसलि. संजयनिगॆ स्वागत. निन्नन्नु याव समयदल्लियू काणबयसुत्तेनॆ. प्रवेशवु ऎंदू निषेदवागिरद अवनु एकॆ हॊरगॆ निंतिद्दानॆ?””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -377,6 +407,11 @@ _धृतराष्ट्रने कहा—_ द्वारपाल! �
 O chief of men, proceeding hence I found the sons of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायुननु हेळिदनु: “आग नृपन अनुमतियंतॆ सूतपुत्रनु विशाल अरमनॆयन्नु प्रवेशिसि, प्राज्ञरू, शूररू मत्तु आर्यरिंद रक्षिसल्पट्ट सिंहासनस्थ वैचित्रवीर्य पार्थिवन बळिसारि कैमुगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रविश्यानुमते नृपस्य  
@@ -416,6 +451,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 After having paid his salutations to thee, Pandu's son, the intelligent Yudhishthira, enquired of thy welfare.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “भूमिपते नमस्कार! नानु संजय! नरदेव! पांडवरल्लिगॆ होगि बंदिद्देनॆ. निनगॆ अभिवंदिसि मनस्वी पांडुपुत्र युधिष्ठिरनु कुशलवन्नू केळिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संजयोऽहं भूमिपते नमस्ते  
@@ -443,6 +483,11 @@ _संजय बोला—_ भूपाल! आपको नमस्का�
 <details><summary>Ganguli</summary>
 
 And well-pleased, he also enquireth after thy sons, and asketh thee whether thou art happy with thy sons and grandsons and friends and counsellors, and, O king, all those that depend upon thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु प्रीतियिंद निन्न मक्कळन्नु केळिद्दानॆ. मत्तु राजन्! नीनु निन्न मक्कळु, मॊम्मक्कळु, आप्तरु, स्नेहितरु, सचिवरु मत्तु निन्नन्नु अवलंबिसिरुव ऎल्लरॊडनॆ संतोषदिंदिरुवॆया ऎंदू केळिद्दानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -486,6 +531,11 @@ And well-pleased, he also enquireth after thy sons, and asketh thee whether thou
 "Sanjaya said, 'Pandu's son is well with his counsellors. He desires possessions of that which he formerly had as his own. He seeketh virtue and wealth without doing anything that is censurable, possesseth intelligence and vast learning, and is, besides, far-sighted and of excellent disposition.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “मगू संजय! नानु निन्नल्लि केळुत्तिद्देनॆ - अजातशत्रु पार्थनु सुखदिंद इद्दानॆये? राजनु पुत्ररॊंदिगॆ, अमात्यरॊंदिगॆ, कौरवर अनुजरॊंदिगॆ कुशलनागिद्दानॆ ताने?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिनन्द्य त्वां तात वदामि संजय  
@@ -523,6 +573,11 @@ _धृतराष्ट्रने कहा—_ तात संजय! म�
 <details><summary>Ganguli</summary>
 
 With that son of Pandu, abstention from injury is even superior to virtue, and virtue superior to the accumulation of wealth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “अमात्यरॊंदिगॆ पांडुपुत्रनु कुशलनागिद्दानॆ. हिंदॆ तन्नदागिसिकॊंडिद्दुदन्नु पडॆयलु बयसुत्तानॆ. कॆट्टद्दन्नु एनन्नू माडदॆये अवनु धर्म मत्तु अर्थगळन्नु अरसुत्तानॆ. अवनु मनस्वी, बहुश्रुत, दृष्टिवंत मत्तु शीलवंत.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -566,6 +621,11 @@ _संजयने कहा—_ पाण्डुपुत्र राजा
 His mind, O Bharata, is always inclined to happiness and joy, and to such course of action as are virtuous and conducive to the higher ends of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पांडवनिगॆ अहिंसॆयु परम धर्म. वित्तवन्नु ऒट्टुमाडुवुदक्किंतलू अदु परम धर्मवॆंदु अवन मत. पार्थनु सुखप्रियनल्ल, धर्महीननल्ल. भारत! अवन बुद्धियु एळिगॆय मुखवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परो धर्मात् पाण्डवस्यानृशंस्यं  
@@ -594,6 +654,11 @@ His mind, O Bharata, is always inclined to happiness and joy, and to such course
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दारक्कॆ कट्टल्पट्ट मरद गॊंबॆयंतॆ पुरुषनु इन्नॊंदर कैयल्लिरुत्तानॆ. पांडवन ई कष्टगळन्नु नोडि कर्मवु मनुष्यनिगिंतलू दॊड्डदाद दैव ऎंदॆनिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +692,11 @@ His mind, O Bharata, is always inclined to happiness and joy, and to such course
 <details><summary>Ganguli</summary>
 
 Even like doll pulled this way and that by threads, man (in this world) moveth, swayed by a force not his own.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न ई अति पापवन्नु तरुव, हेळलसाध्य घोररूपिन कर्मदोषवन्नु नोडिदरॆ ऎल्लियवरॆगॆ मनुष्यनु तोरुविकॆगॆ इरुवुदन्नु बयसुत्तानो अल्लिय वरॆगॆ अवनिगॆ प्रशंसॆयु दॊरॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -663,6 +733,11 @@ Even like doll pulled this way and that by threads, man (in this world) moveth, 
 Beholding the sufferings of Yudhishthira, I regard the force of destiny to be Superior to the effect of human exertion. Beholding again thy unworthy deeds, which, besides, being highly sinful and unspeakable, are sure to terminate in misery, it seemeth to me that one of thy nature winneth praise only so long as his able foe bideth his time. Renouncing all sin, even as a serpent casteth off its worn out slough which it cannot any longer retain, the heroic Ajatasatru shineth in his natural perfection, leaving his load of sins to be borne by thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अजीर्णवाद असमर्थवाद चर्मवन्नु सर्पवु तॊरॆयुवंतॆ आ धीर अजातशत्रुवादरो पापवन्नु तॊरॆदु हॊळॆयुत्तिद्दानॆ. युधिष्ठिरनु पापवन्नु निनगॆ बिट्टिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजातशत्रुस्तु विहाय पापं  
@@ -695,6 +770,11 @@ Beholding the sufferings of Yudhishthira, I regard the force of destiny to be Su
 <details><summary>Ganguli</summary>
 
 Consider, O king, thy own acts which are contrary to both religion and profit, and to the behaviour of those that are righteous.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! धर्मार्थयुक्तवल्लद, आर्यर नडतॆगॆ विरोधवागिरुव निन्न कॆलसवन्नु नीने तिळिदुको. राजन्! केवल कॆट्ट हॆसरन्नु नीनु गळिसिद्दीयॆ. इदन्नु नीनु अळिसलारॆ. इदु निन्नॊडनॆये बरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -733,6 +813,11 @@ Thou hast, O king, earned a bad repute in this world, and wilt reap misery in th
 Obeying the counsels of thy son thou hopest to enjoy this doubtful property, keeping them aloof. This unrighteous deed is loudly bruited about in the world, Therefore, O foremost of the Bharatas, this deed is unworthy of thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु नीनु पुत्रर वशक्कॆ बंदु अवर विना ई संशययुक्तवाद संपत्तन्नु भोगिसलु आशिसुत्तिरुवॆ. निन्न ई अधर्मद विषयवु महा पृथ्वियॆल्लॆल्ला हरडिदॆ. भारताग्र्य! इदु निनगॆ समनादुदल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वमर्थं संशयितं विना तै-  
@@ -765,6 +850,11 @@ Obeying the counsels of thy son thou hopest to enjoy this doubtful property, kee
 <details><summary>Ganguli</summary>
 
 Calamity overtaketh him who is deficient in wisdom, or who is of low birth, or who is cruel, or who cherisheth hostility for a long time, or who is not steady in Kshatriya virtues, or is devoid of energy, or is of a bad disposition, in fact, him who hath such marks.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तिळुवळिकॆ इल्लदिरुववनिगॆ, कॆट्ट कुलदल्लि हुट्टिदवनिगॆ, क्रूरनादवनिगॆ, बहुकाल वैरवन्नु प्रतिपादिसुववनिगॆ, क्षत्रिय विद्यॆगळल्लि अधीरनादवनिगॆ, ई गुरुतुगळिरुववनिगॆ मत्तु बुद्धियिल्लदिरुव अवीर्य अशिक्षितनिगॆ कष्टगळन्नु ऎदुरिसलु साध्यवागलारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -801,6 +891,11 @@ Calamity overtaketh him who is deficient in wisdom, or who is of low birth, or w
 It is by virtue of luck that a person taketh his birth in good race, or becometh strong, or famous, or versed in various lore, or possesseth the comforts of life, or becometh capable of subduing his senses, or discriminating virtue and vice that are always linked together.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तम कुलदल्लि हुट्टुवुदु, धर्मवंतनागिरुवुदु, यशस्वियागुवुदु, प्रसिद्धनागुवुदु, सुखजीवियागिरुवुदु, यतात्मनागिरुवुदु, धर्म-अर्थगळल्लि सिलुकिकॊंडिरुववन्नु बिडिसिकॊळ्ळुवुदु - इवॆल्लवुगळल्लि अदृष्टवल्लदॆ बेरॆ यावुदर कैवाडविदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुले जातो बलवान् यो यशस्वी  
@@ -833,6 +928,11 @@ It is by virtue of luck that a person taketh his birth in good race, or becometh
 <details><summary>Ganguli</summary>
 
 What person is there, who, attended upon by foremost of counsellors, possessed of intelligence, capable of discriminating between virtue and vice in times of distress, not destitute of the rituals of religion, and retaining the use of all his faculties, would commit cruel deeds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धिवंतराद हिरियरिंद सलहॆगळन्नु पडॆद, धर्म-अर्थगळल्लि प्रणीतनाद, सर्वमंत्रगळिंदलू रहितनागिरद, अमूढनु हेगॆ ताने क्रूर कृत्यवन्नु माडबहुदु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -875,6 +975,11 @@ What person is there, who, attended upon by foremost of counsellors, possessed o
 These counsellors, ever devoted to thy work, wait here united together. Even this is their firm determination (viz., that the Pandavas are not to get back their share). The destruction of the Kurus, therefore, is certain to be brought about by the force of circumstances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लि सेरिरुव मंत्रविदरु निन्नन्ने बॆंबलिसुत्तिद्दारॆ मत्तु निन्न कॆलसदल्लिये नित्यवू तम्मन्नु तॊडगिसिकॊंडिद्दारॆ. अवर ई बलवाद निश्चयदिंद कुरुक्षयवु नडॆयुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव ह्यमी मन्त्रविदः समेत्य  
@@ -903,6 +1008,11 @@ These counsellors, ever devoted to thy work, wait here united together. Even thi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अजातशत्रुवु पापदिंद पापवन्नु गॆल्ललु अकालिकवागि कुरुगळन्नु नाशपडिसबेकागुवुदु. निनगॆ पापवन्नॆल्ल बिट्टुकॊट्टु लोकदल्लि निन्न निंदॆये नडॆयुवंतॆ आगुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -938,6 +1048,11 @@ These counsellors, ever devoted to thy work, wait here united together. Even thi
 If, provoked by the offences, Yudhishthira wisheth for misery to thee, then Kurus will be destroyed prematurely, while, imparting all his sins to thee, the blame of that deed will be thine in this world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु पार्थनन्नु परलोकक्कॆ करॆयिसिकॊंडु तोरिसि सन्मानिसिदरु ऎन्नुवुदक्कॆ बेरॆ एनादरू अर्थविदॆये? अदु मनुष्यनु माडिदुदल्ल ऎन्नुवुदरल्लि संशयवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमन्यत्र विषयादीश्वराणां  
@@ -966,6 +1081,11 @@ If, provoked by the offences, Yudhishthira wisheth for misery to thee, then Kuru
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कर्म मत्तु कृतन ई गुणगळन्नु, भावाभावगळन्नु, वर्तमान मत्तु हिंदॆ नडॆदवुगळन्नु नोडिये राजा बलियु आदि अंत्यगळन्नु तिळियलारदे इवक्कॆ कालवल्लदे बेरॆ एनू अल्ल ऎंदु अभिप्रायपट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1001,6 +1121,11 @@ If, provoked by the offences, Yudhishthira wisheth for misery to thee, then Kuru
 Indeed, what else is there save the will of the Gods, for Arjuna, the son of Pritha, leaving this world ascended to the very heavens and was honoured there very greatly. This proves that individual exertion is nothing. There is, no doubt, as to this. Seeing that the attributes of high birth, bravery, etc., depended for their development or otherwise on acts, and beholding also prosperity and adversity and stability and instability (in persons and their possessions), king Vali, in his search after causes, having failed to discover a beginning (in the chain of acts of former lives one before another), regarded the eternal Essence to be the cause of everything. The eye, the ear, the nose, the touch, and the tongue, these are the doors of a person's knowledge. If desire be curbed, these would be gratified by themselves. Therefore, cheerfully and without repining one should control the senses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कण्णु, किवि, मूगु, चर्म मत्तु नालिगॆगळु जंतुविन ज्ञानद बागिलुगळु. आसॆगळु क्षयवागलु इवु तम्मष्टक्कॆ तावे सुखदिंद इरुत्तवॆ. आदुदरिंद इवुगळन्नु व्यथॆयिल्लदे दुःखपडदे नियंत्रणदल्लिट्टुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्षुःश्रोत्रे नासिका त्वक् च जिह्वा  
@@ -1029,6 +1154,11 @@ Indeed, what else is there save the will of the Gods, for Arjuna, the son of Pri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषनु कर्मगळन्नु सरियागि माडिदरॆ बेकाद फलितांशवन्नु पडॆयबहुदु ऎंदु हेळुत्तारॆ. तंदॆ-तायिगळ कर्मदिंद हुट्टिदवनु विधिवत्ताद आहारसेवनॆयिंद बॆळॆयुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1064,6 +1194,11 @@ Indeed, what else is there save the will of the Gods, for Arjuna, the son of Pri
 Others there are that think differently. They hold that if a person's acts are well-applied, these must produce the desired result. Thus the child begot by the act of the mother and the father grows when duly tended with food and drink. Men in this world become subject to love and hate, pleasure and pain, praise and blame. A man is praised when he behaves honestly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! प्रियवादुदु, अप्रियवादुदु, सुख, दुःख, निंदनॆ मत्तु प्रशंसॆगळु इवनन्नु हिंबालिसुत्तवॆ. अपराधमाडिदाग इतररु इवनन्नु झरियुत्तारॆ. ऒळ्ळॆयदागि नडॆदुकॊंडरॆ अवनन्ने जनरु प्रशंसिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रियाप्रिये सुखदुःखे च राजन्  
@@ -1091,6 +1226,11 @@ Others there are that think differently. They hold that if a person's acts are w
 <details><summary>Ganguli</summary>
 
 Thee I blame, since these dissensions of the Bharatas (whose root thou art) will surely bring about the destruction of innumerable lives. If peace be not concluded, then through thy fault Arjuna will consume the Kurus like a blazing fire consuming a heap of dried grass.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारतरल्लिन मनस्तापक्कॆ नानु निन्नन्ने बैय्युत्तेनॆ. इदु निजवागियू निन्न मक्कळ अंत्यवॆनिसिकॊळ्ळुत्तदॆ. निन्न कर्मापराधदिंद ऒणकरडदंतॆ कुरुगळु सुट्टुहोगदे इरलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1121,6 +1261,11 @@ Thee I blame, since these dissensions of the Bharatas (whose root thou art) will
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नरेंद्र! ई सर्वलोकदल्लि नीनॊब्बने हुट्टिद मक्कळ वशनागि होगिद्दीयॆ. द्यूतकालदल्लि नीनु कामात्मनन्नु प्रशंसिसिदॆ. शांतिय हॊरतागि बेरॆ एनू इदरिंद बिडुगडॆयु काणुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1156,6 +1301,11 @@ Thee I blame, since these dissensions of the Bharatas (whose root thou art) will
 O ruler of men, thou alone of all the world, yielding to thy son whom no restraints can blind, hadst regarded thyself as crowned with success and abstained from avoiding dispute at the time of the match at dice. Behold now the fruit of that (weakness of thine)!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरेंद्र! राजन्! कौरवेय! अनाप्तरन्नु स्वीकरिसि मत्तु हागॆये आप्तरन्नु दूरविडिसि दुर्बलनागि नीनु ई अपार समृद्ध भूमियन्नु रक्षिसलु असमर्थनागिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनाप्तानां संग्रहात् त्वं नरेन्द्र  
@@ -1188,6 +1338,11 @@ O ruler of men, thou alone of all the world, yielding to thy son whom no restrai
 <details><summary>Ganguli</summary>
 
 O monarch, by rejecting advisers that are faithful and accepting those that deserve no confidence, this extensive and prosperous empire, O son of Kuru, thou art unable to retain owing to thy weakness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरसिंह! रथवेगदिंद तुंबा बळलिद्देनॆ. मलगिकॊळ्ळलु निन्न अनुमतियन्नु केळुत्तिद्देनॆ. बॆळिग्गॆ सभॆयल्लि कुरुगळु ऒट्टिगे अजातशत्रुविन मातन्नु केळुवरु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1240,6 +1395,13 @@ Wearied by my fast journey and very much fatigued, I solicit thy permission to g
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _धृतराष्ट्रने कहा—_ सूतपुत्र! मैं आज्ञा देता हूँ, तुम अपने घर जाओ और शयन करो। सबेरे सब कौरव सभामें एकत्र हो तुम्हारे मुखसे अजातशत्रु युधिष्ठिरके संदेशको सुनेंगे॥३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि संजययान पर्वदल्लि धृतराष्ट्रसंजयसंवाददल्लि मूवत्तॆरडनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि संजययान पर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-4/18, उपपर्वगळु-50/100, अध्यायगळु-695/1995, श्लोकगळु-२२५९७/७३७८४
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

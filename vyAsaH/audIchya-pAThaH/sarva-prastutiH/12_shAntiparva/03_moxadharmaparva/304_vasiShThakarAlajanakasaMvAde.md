@@ -14,6 +14,11 @@ title_full = "304 प्रकृतिके संसर्गदोषसे 
 
 प्रकृतिके संसर्गदोषसे जीवका पतन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+प्रकृतिय संसर्गदोषदिंदागि जीवियु पतनहॊंदुवुदु (1-11) क्षर मत्तु अक्षर हागू प्रकृति-पुरुषर संबंधद विषयदल्लि राजा जनकन प्रश्नॆगळिगॆ वसिष्ठनु उत्तरिसुवुदु (12-50).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "304 प्रकृतिके संसर्गदोषसे 
 <details><summary>Ganguli</summary>
 
 "'Vasishtha said, 'Thus in consequence of his forgetfulness the Soul follows ignorance and obtains thousands of bodies one after another. He attains to thousands of births among the intermediate orders and sometimes among the very gods in consequence of his union with (particular) attributes and the puissance of attributes. From the status of humanity, he goes to heaven and from heaven he comes back to humanity, and from humanity he sinks into hell for many long years. As the worm that fabricates the cocoon shuts itself, completely on every side by means of the threads it weaves itself, even so the Soul, though in reality transcending all attributes, invests himself on every side with attributes (and deprives himself of liberty). Though transcending (in his real nature) both happiness and misery, it is thus that he subjects himself to happiness and misery.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठनु हेळिदनु: “हीगॆ अज्ञानद कारणदिंदागि मत्तु अज्ञानिगळ संगदिंदागि जीविय निरंतर पतनवागुत्तिरुत्तदॆ मत्तु अदक्कॆ सहस्रारु कोटि संख्यॆगळल्लि जन्मवॆत्तबेकागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -61,6 +71,11 @@ It is thus also that, though transcending all diseases, the Soul regards himself
 Invested with Ignorance he regards himself as robed sometimes in white cloth and sometimes in full dress consisting of four pieces or as lying on floors (instead of on beds or bedsteads) or with hands and feet contracted like those of frogs or as seated upright in the attitude of ascetic contemplation, or as' clad in rags or as lying or sitting under the canopy of heaven or within mansions built of bricks and stone or on rugged stones or on ashes or bare stones or on the bare earth or on beds or on battlefields or in water or in mire or on wooden planks or on diverse kinds of beds; or impelled by desire of fruits, he regards himself as clad in a scant piece of cloth made of grass or as totally nude or as robed in silk or in skin of the black antelope or in cloth made of flax or in sheep-skin or in tiger-skin or in lion-skin or in fabric of hemp, or in barks of birch or in cloths made of the produce of prickly plants, or in vestures made of threads woven by worms or of torn rags or in diverse other kinds of cloth too numerous to mention.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु पशु-पक्षी, मनुष्य मत्तु देवता योनिगळल्लि हागू ऒंदु स्थानदिंद सहस्रारु स्थानगळल्लि मत्तॆ मत्तॆ सत्तु हुट्टुत्तिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धाम्ना धामसहस्राणि मरणान्तानि गच्छति।  
@@ -86,6 +101,11 @@ Invested with Ignorance he regards himself as robed sometimes in white cloth and
 The soul regards himself also as wearing diverse kinds of ornaments and gems, or as eating diverse kinds of food.
 
 He regards himself as sometimes eating at intervals of one night, or once at the same hour every day, or as at the fourth, the sixth, and the eighth hour every day, or as once in six or seven or eight nights, or as once in ten or twelve day, or as once in a month, of as eating only roots, or fruits, or as subsisting upon air or water alone, or on cakes of sesame husk, or curds or cowdung, or the urine of the cow or potherbs or flowers or moss or raw food, or as subsisting on fallen leaves of trees or fruits that have fallen down and lay scattered on the ground, or diverse other kinds of food, impelled by the desire of winning (ascetic) success. The Soul regards himself as adopting the observance of Chandrayana according to the rites ordained in the scriptures, or diverse other vows and observance, and the courses of duty prescribed for the four modes of life, and even derelictions of duty, and the duties of other subsidiary modes of life included in the four principal ones, and even diverse kinds of practices that distinguish the wicked and sinful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चंद्रमनु हेगॆ सहस्रारु बारि क्षयनागुत्तानॆ मत्तु सहस्रारु बारि वृद्धिहॊंदुत्तानो हागॆ अज्ञानी जीववू कूड अज्ञानवशदिंदागि सहस्रारु बारि लयवन्नु हॊंदुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -121,6 +141,11 @@ The Soul regards himself as enjoying retired spots and delightful shades of moun
 The Soul regards himself as employed in the recitation of different kinds of hidden Mantras or as observing different vows and rules and diverse kinds of penances, and sacrifices of many kinds, and rites of diverse sorts. The Soul regards himself as adopting sometimes the way of traders and merchants and the practices of Brahmanas and Kshatriyas and Vaisyas and Sudras, and gifts of diverse kinds unto those that are destitute or blind or help-less. In consequence of his being invested with Ignorance, the Soul adopts different attributes of Sattwa and Rajas and Tamas, and Righteousness and Wealth and pleasure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चंद्रनिगॆ हदिनैदु कलॆगळिद्दंतॆ जीविगू हदिनैदु कलॆगळ उत्पत्तिस्थानगळिवॆ. अज्ञानी जीववु अवुगळन्ने तन्न आश्रयगळॆंदु तिळिदुकॊळ्ळुत्तदॆ. आदरॆ अदर हदिनारनॆय कलॆयन्नु नीनु नित्यवू तिळिदुकॊळ्ळबेकु. अदु चंद्रमन अमा ऎंब हॆसरिन हदिनारने कलॆय समनागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कला पञ्चदशी योनिस्तद्धाम प्रतिबुध्यते।  
@@ -146,6 +171,11 @@ The Soul regards himself as employed in the recitation of different kinds of hid
 Under the influence of Prakriti the Soul, undergoing modification himself, observes and adopts and practices all these and regards himself as such. Indeed, the Soul regards himself as employed in the utterance of the sacred mantras Swaha and Swadha and Vashat, and in bowing unto those he regards as his Superiors; in officiating in the sacrifices of others, in teaching pupils, making gifts and accepting them; in performing sacrifices and studying, the scriptures, and doing all other acts and rites of this kind. The Soul regards himself as concerned with birth and death and disputes and slaughter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अज्ञानी जीववु सदा पुनः पुनः कलॆगळिंदाद जन्मगळन्नु परिग्रहिसुत्तदॆ. अदे कलॆगळे जीविगॆ आश्रययोग्यवागिवॆ. आदुदरिंद जीववु अवुगळिंदले पुनः पुनः जन्मवॆत्तुत्तिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कलायां जायतेऽजस्रं पुनः पुनरबुद्धिमान्।  
@@ -169,6 +199,11 @@ Under the influence of Prakriti the Soul, undergoing modification himself, obser
 <details><summary>Ganguli</summary>
 
 All these, the learned say, constitute the path of acts good and bad.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमा ऎंब हदिनारनॆय सूक्ष्म कलॆये सोम अथवा जीवद प्रकृतियु. इदन्नु नीनु तिळिदुको. देवतॆगळु आ हदिनारने कलॆयन्नु उपयोगिसकॊळ्ळलाररु. आदरॆ आ हदिनारने कलॆयु अवरन्नु उपयोगिसिकॊळ्ळुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -200,6 +235,11 @@ When the time approaches for universal Destruction, all existent objects and att
 Indeed, O monarch, through that Ignorance it is that Jiva imagines he should anyhow cross those sorrows, and that he should, going into the regions of the gods, enjoy the felicity that awaits all his good acts. It is through Ignorance that he thinks he should enjoy and endure these delights and these woes here in this world Through Ignorance Jiva thinks,--I should secure my happiness. By continually doing good acts, I may have happiness in this life till its close and I shall be happy in all my future lives. Though, again the (evil) acts I do in this life unending sorrow may become mine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपसत्तम! अज्ञानी जीववु आ हदिनारनॆये कलारूप प्रकृति संयोगद क्षयवन्नुंटुमाडलारदु. इदरिंदले अदु मत्तॆ मत्तॆ हुट्टन्नु स्वीकरिसुत्तिरुत्तदॆ. अदे कलॆये जीवद प्रकृति अथवा उत्पत्तिय कारणवॆंदु हेळिद्दारॆ. आ संयोगद क्षयवादरे मोक्षप्राप्तियागुत्तदॆ ऎंदू हेळिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतामक्षपयित्वा हि जायते नृपसत्तम।  
@@ -227,6 +267,11 @@ The status of humanity is fraught with great misery, for from it one sinks into 
 He who does acts in this way, which are all fraught with good and bad fruits, has in the three worlds to assume successive form and to enjoy and endure fruits corresponding therewith.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हदिनारु कलॆगळिंद कूडिद ई सूक्ष्मशरीरवु “नन्नदु” ऎंदु तिळिदुकॊंडिरुव कारण अज्ञानी जीववु अदरल्लिये सुत्ताडुत्तिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदेव षोडशकलं देहमव्यक्तसंज्ञकम् ।  
@@ -248,6 +293,15 @@ He who does acts in this way, which are all fraught with good and bad fruits, ha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इप्पत्तैदनॆय तत्त्वरूप आत्मवु विमलवू विशुद्धवू आगिद्दु अदन्नु तिळियदे इरुव कारणदिंदागि मत्तु शुद्ध-अशुद्ध वस्तुगळ सेवनॆय कारणदिंदागि अदू कूड शुद्ध-अशुद्धवागिबिडुत्तदॆ. पार्थिव! अविवेकिय संगदिंद विवेकियू अविवेकियागिबिडुत्तानॆ! [^bmr_12_293_293_2] [^bmr_12_293_293_3]
+
+[^bmr_12_293_293_2]: पंचविंशो महानात्मा (गीता प्रॆस्).
+
+[^bmr_12_293_293_3]: शुद्धाशुद्धनिषेवणात्।   (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +330,11 @@ He who does acts in this way, which are all fraught with good and bad fruits, ha
 It is Prakriti that cause acts fraught with good and bad acts; and it is Prakriti that enjoys and endures the fruits thereof in the three worlds. Indeed, Prakriti follows the course of acts. The status of the intermediate beings, of humanity, and of the gods as well,--these three fields,--should be known as originating in Prakriti and has been said to be destitute of all attributes. Her existence is affirmed only in consequence of her acts (beginning with Mahat). After the same manner, Purusha (or Soul), though without attributes himself, has his existence affirmed in consequence of the acts which the body does when it receives his reflection. Although the Soul is not subject to modifications of any kind and is the active principle that sets Prakriti in motion, yet entering a body that is united with the senses of knowledge and action, he regards all the acts of those senses as his own. The five senses of knowledge beginning with the ear, and those of action beginning with speech, uniting with the attributes of Sattwa and Rajas and Tamas, become engaged in numerous object. Jiva imagines that it is he who does the acts of his life and that the senses of knowledge and acts belong to him, although in reality he has no senses. Indeed, though unequipt with body, he imagines that he has a body.
 
 Though destitute of attributes, he regards himself as endued therewith, and though transcending Time, imagines himself to be under Time's control. Though destitute of understanding, he still regards himself as endued therewith, and though transcending the (four and twenty) topics, regards himself as one included among them. Though deathless, he still regards himself as liable to death, and though motionless regards himself to be endued with motion. Though not possessed of a material case, he still regards himself as possessed of one; and though unborn, he still regards himself as in-vested with birth. Though transcending penances, he still regards as engaged in penances, and though he has no end (after which to strive), he still regards himself as liable to attain to ends (of diverse kinds). Though not endued with motion and birth, he still regards himself as endued with both, and though transcending fear, still regards himself as liable to fear. Though Indestructible, he still regards himself Destructible. Invested with Ignorance, the Soul thus thinks of himself."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृपसत्तम! इदे रीति मूर्खनू कूड विवेकशीलर संगमाडुवुदरिंद विवेकशीलनागुत्तानॆ ऎंदु तिळिदुकॊळ्ळबेकु. त्रिगुणात्मिक प्रकृतिय संबंधदिंद आत्मवू कूड त्रिगुणामयनादंतॆ आगिबिडुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

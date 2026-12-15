@@ -14,6 +14,11 @@ title_full = "042 अभिमन्युके पीछे जानेवा
 
 अभिमन्युके पीछे जानेवाले पाण्डवोंको जयद्रथका वरके प्रभावसे रोक देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जयद्रथनु अभिमन्युवन्नु हिंबालिसि होगुत्तिद्द पांडव सेनॆयन्नु तडॆदु युद्धमाडिदुदु (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -30,6 +35,11 @@ title_full = "042 अभिमन्युके पीछे जानेवा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “बालकनागिद्द, अत्यंत सुखदल्लि बॆळॆदिद्द, स्वबाहु बलदिंद दर्पितनागिद्द, युद्धदल्लि कुशल वीर, कुलपुत्र, तनुवन्नू त्यजिसि होराडुत्तिद्द अवनु मूरे वर्षद कुदुरॆगळ सहायदिंद सेनॆगळन्नु हॊक्कु युद्धमाडुत्तिरलु युधिष्ठिरन कडॆय सेनॆयिंद बेरॆ यारू आ रथियन्नु हिंबालिसि होगलिल्लवे?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -82,6 +92,11 @@ _धृतराष्ट्र बोले—_ संजय! अत्यन�
 "Sanjaya said, 'Yudhishthira and Bhimasena, and Sikhandin and Satyaki, and the twins Nakula and Sahadeva, and Dhrishtadyumna and Virata, and Drupada, and Kekaya, and Dhristaketu, all filled with wrath, and the Matsya warrior, rushed to battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “रणदल्लि अवनन्नु युधिष्ठिर, भीमसेन, शिखंडि, सात्यकि, यमळरु, धृष्टद्युम्न, विराट, द्रुपद, केकयरॊंदिगॆ धृष्टकेतुवू मत्स्यरू संरब्धरागि अनुसरिसि होगुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरो भीमसेनः शिखण्डी सात्यकिर्यमौ।  
@@ -114,6 +129,13 @@ _संजयने कहा—_ राजन्! युधिष्ठिर, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+व्यूहदल्लिद्द सेनॆगळन्नु प्रहरिसि आक्रमणिसिदुदन्नु नोडि निन्न कडॆय शूररु ओडुत्ता विमुखरादरु.
+
+निन्न मगन महाबलवु हागॆ विमुखवागुत्तिद्दुदन्नु नोडिद निन्न अळिय तेजस्वियु शत्रुगळन्नु तडॆहिडियलु धाविसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +171,11 @@ _संजयने कहा—_ राजन्! युधिष्ठिर, 
 Indeed, Abhimanyu's sires accompanied by his maternal uncles, those smiters of foes, arrayed in order of battle rushed along the self-same path that Abhimanyu had created, desirous of rescuing him.. Beholding those heroes rushing, thy troops turned away from the fight. Seeing then that vast army of thy son turning away from the fight, the son-in-law of great energy rushed to rally them. Indeed, king Jayadratha, the son of the ruler of the Sindhus, checked, with all their followers, the Parthas, desirous of rescuing their son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! सैंधवन मग राजा जयद्रथनु मगनन्नु हिंबालिसि होगुत्तिद्द पार्थरन्नु अवर सेनॆगळॊंदिगॆ तडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैन्धवस्य महाराज पुत्रो राजा जयद्रथः।  
@@ -174,6 +201,11 @@ Indeed, Abhimanyu's sires accompanied by his maternal uncles, those smiters of f
 That fierce and great bowman, viz. the son of Vriddhakshatra, invoking into existence celestial weapons resisted the Pandavas, like an elephant sporting in a low land.' [^g7_7_40_2_n1]
 
 [^g7_7_40_2_n1]: Pravanddiva is explained by Nilakantha as nimnadeeam prapya. The meaning seems to be, as I have put it, "like an elephant in a low land, i.e., land covered with mud and water."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ओडिबंदु आनॆगळन्नु ऎदुरिसुव सलगदंतॆ उग्रधन्वि, महेष्वास वार्धक्षत्रियु दिवास्त्रगळन्नु प्रयोगिसुत्ता आक्रमणिसिदनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -211,6 +243,11 @@ That fierce and great bowman, viz. the son of Vriddhakshatra, invoking into exis
 "Dhritarashtra said, 'I think, Sanjaya, that heavy was the burthen thrown upon the ruler of the Sindhus, inasmuch as alone he had to resist the angry Pandavas desirous of rescuing their son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! सैंधवन मेलॆ गुरुतर भारवु हॊरिसल्पट्टितॆंदु ननगन्निसुत्तदॆ. क्रुद्धरागि मगनन्नु रक्षिसुत्तिरुव पांडवरन्नु अवनॊब्बने तडॆदने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिभारमहं मन्ये सैन्धवे संजयाहितम्।  
@@ -230,6 +267,11 @@ _धृतराष्ट्रने कहा—_ संजय! मैं त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सैंधवन ई बल-शौर्यगळु अति अद्भुतवादुदॆंदु तिळियुत्तेनॆ. ई महात्मन वीर्य मत्तु मुख्य कर्मगळ कुरितु ननगॆ हेळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -259,6 +301,11 @@ _धृतराष्ट्रने कहा—_ संजय! मैं त�
 <details><summary>Ganguli</summary>
 
 Exceedingly wonderful, I think, was the might and heroism of the ruler of the Sindhus. Tell me what the high-souled warrior's prowess was and how he accomplished that foremost of feats.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒब्बने क्रोधित पांडवरन्नु तडॆदनॆंदरॆ सिंधुराजनु याव वरवन्नु पडॆदिद्दनु? अथवा याव यज्ञवन्नु नडॆसिद्दनु? अथवा यारन्नु कुरितु तपस्सन्नु तपिसिद्दनु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -315,6 +362,11 @@ What gifts did he make, what libations had he poured, what sacrifices had he per
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “द्रौपदीहरणद समयदल्लि भीमसेननिंद पराजयगॊंड ई राजनु मान्यतॆयिंद वरवन्नु अरसि महा तपस्सन्नाचरिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रौपदीहरणे यत् तद् भीमसेनेन निर्जितः।  
@@ -341,6 +393,11 @@ _संजयने कहा—_ महाराज! द्रौपदीह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळन्नु इंद्रियार्थगळिंद हिंदिरुगिसि, प्रियवादवुगळॆल्लवन्नू हत्तिरक्कॆ तॆगॆदुकॊळ्ळदे, हसिवु-बायारिकॆ-बिसिलन्नु सहिसिकॊंडु तपस्सन्नाचरिसिद अवनु कृशनागि, धमनिगळु मात्रवे काणिसिकॊळ्ळुत्तिरुव हागॆ ब्रह्म, सनातन, देव शर्वनन्नु आराधिसिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,6 +426,11 @@ _संजयने कहा—_ महाराज! द्रौपदीह�
 "Sanjaya said, 'On the occasion of his insult to Draupadi, Jayadratha was vanquished by Bhimasena. From a keen sense of his humiliation, the king practised the severest of ascetic austerities, desirous of a boon. Restraining his senses from all objects dear to them, bearing hunger, thirst and heat, he reduced his body till his swollen veins became visible. Uttering the eternal words of the Veda, he paid his adoration to the god Mahadeva. That illustrious Deity, always inspired with compassion for his devotees, at last, became kind towards him. Indeed, Hara, appearing in a dream unto the ruler of the Sindhus, addressed him, saying 'Solicit the boon thou desirest. I am gratified with thee, O Jayadratha! What dost thou desire?' Thus addressed by Mahadeva, Jayadratha, the ruler of the Sindhus, bowed down unto him and said with joined palms and restrained soul, 'Alone, on a single car, I shall check in battle all the sons of Pandu, endued though they are with terrible energy and prowess.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भक्तानुकंपियाद भगवाननु अवन मेलॆ दयॆ तोरिसिदनु. ऒम्मॆ स्वप्नद कॊनॆयल्लि हरनु सिंधुपतिय सुतनिगॆ काणिसिकॊंडु “जयद्रथ! निन्न कुरितु प्रीतनागिद्देनॆ. वरवन्नु केळु. एनन्नु इच्छिसुत्तीयॆ?” ऎंदु केळिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवमाराधयच्छर्वं गृणन् ब्रह्म सनातनम्।  
@@ -394,6 +456,11 @@ _संजयने कहा—_ महाराज! द्रौपदीह�
 <details><summary>Ganguli</summary>
 
 Even this, O Bharata, was the boon he had solicited.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शर्वनु हीगॆ हेळलु सिंधुराज आत्मवान् जयद्रथनु रुद्रनिगॆ अंजलीबद्धनागि नमस्करिसि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -425,6 +492,13 @@ Even this, O Bharata, was the boon he had solicited.
 Thus prayed to that foremost of the deities said unto Jayadratha, 'O amiable one, I grant thee the boon. Except Dhananjaya, the son of Pritha, thou shalt in battle check the four other sons of Pandu.' 'So be it,' said Jayadratha unto that Lord of the gods and then awoke, O monarch, from his slumber. In consequence of that boon which he had received and of the strength also of his celestial weapons, Jayadratha, single-handed, held in check the entire army of the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! “नानु रणदल्लि भीमवीर्यपराक्रमिगळाद पांडव समस्तरन्नु ऒब्बने युद्धदल्लि ऎदुरिसबल्लवनागबेकु” ऎंदु.
+
+हीगे हेळलु देवेशनु जयद्रथनिगॆ हेळिदनु: “सौम्य! निनगॆ वरवन्नु कॊडुत्तेनॆ. पार्थ धनंजयन हॊरतागि नाल्वरु पांडुनंदनरन्नु नीनु संग्रामदल्लि ऎदुरिसबल्लॆ!” हीगॆ हेळि देवेशनु राजनन्नु ऎच्चरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवेयानहं संख्ये भीमवीर्यपराक्रमान् ।  
@@ -449,6 +523,11 @@ Thus prayed to that foremost of the deities said unto Jayadratha, 'O amiable one
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु आ वरदानदिंद मत्तु दिव्यास्त्रगळ बलदिंद ऒब्बने पांडवर सेनॆयन्नु ऎदुरिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेन वरदानेन दिव्येनास्त्रबलेन च।  
@@ -472,6 +551,11 @@ Thus prayed to that foremost of the deities said unto Jayadratha, 'O amiable one
 <details><summary>Ganguli</summary>
 
 The twang of his bow-string and the slaps of his palms inspired the hostile Kshatriyas with fear, filling thy troops, at the same time with delight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन धनुस्सु मत्तु चप्पाळॆय घोषदिंद शत्रुपक्षद क्षत्रियरल्लि भयवु आवेशगॊंडितु मत्तु निन्न सेनॆयल्लि परम हर्षवुंटायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -499,6 +583,11 @@ The twang of his bow-string and the slaps of his palms inspired the hostile Ksha
 And the Kshatriyas (of the Kuru army), beholding that the burthen was taken up by the ruler of the Sindhus, rushed with loud shouts, O monarch, to that part of the field where Yudhishthira's army was.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारवॆल्लवू सैंधवन पालिगॆ बंदुदन्नु नोडि निन्न कडॆय क्षत्रियरु जोरागि गर्जिसुत्ता युधिष्ठिरन सेनॆयन्नु आक्रमिसिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा तु क्षत्रिया भारं सैन्धवे सर्वमाहितम्।  
@@ -508,6 +597,11 @@ And the Kshatriyas (of the Kuru army), beholding that the burthen was taken up b
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! उस समय सारा भार जयद्रथके ही ऊपर पड़ा देख आपके क्षत्रियवीर कोलाहल करते हुए जिस ओर युधिष्ठिरकी सेना थी, उसी ओर टूट पड़े॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि अभिमन्युवध पर्वदल्लि जयद्रथयुद्ध ऎन्नुव नल्वत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

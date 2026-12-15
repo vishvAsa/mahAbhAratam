@@ -18,6 +18,11 @@ title_full = "157 ब्राह्मणीका स्वयं मरने
 
 ब्राह्मणीका स्वयं मरनेके लिये उद्यत होकर पतिसे जीवित रहनेके लिये अनुरोध करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्राह्मणियु ताने सायुवुदु लेसॆंदु हेळुवुदु (1-36).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "157 ब्राह्मणीका स्वयं मरने
 <details><summary>Ganguli</summary>
 
 (Vaka-vadha Parva continued)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणियु हेळिदळु: “ऒब्ब सामान्यनंतॆ संतापिसुवुदु निनगॆ सरियल्ल. निन्नंथह विद्वांसनिगॆ संताप माडुव कालवु इदल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मानवरॆल्लरू अवश्यवागि निधन हॊंदले बेकु. अवश्यवागिरुवुदक्कॆ संतापपडुवुदु सरियल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -96,6 +111,13 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 "Vaisampayana said, "On hearing these words of the Brahmana, his wife said, 'Thou shouldst not, O Brahmana, grieve like an ordinary man. Nor is this the time for mourning. Thou hast learning; thou knowest that all men are sure to die; none should grieve for that which is inevitable. Wife, son, and daughter, all these are sought for one's own self. As thou art possessed of a good understanding, kill thou thy sorrows. I will myself go there. This indeed, is the highest and the eternal duty of a woman, viz., that by sacrificing her life she should seek the good of her husband.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भार्यॆ, पुत्र मत्तु पुत्रि ऎल्लरन्नू मनुष्यनु तनगागिये बयसुत्तानॆ. सुबुद्धियिंद व्यथॆपडुवुदन्नु बिडु. अल्लिगॆ स्वयं नाने होगुत्तेनॆ.
+
+तन्न प्राणवन्नादरू परित्यजिसि भर्तृविगॆ हितवन्नु माडुवुदु ई लोकद नारियर सनातन परम कर्तव्य.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भार्या पुत्रोऽथ दुहिता सर्वमात्मार्थमिष्यते।  
@@ -125,6 +147,11 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु हीगॆ माडुवुदु निनगॆ इल्लि सुखवन्नु तरुत्तदॆ मत्तु ननगॆ इल्लि मत्तु अल्लि ऎरडू कडॆ अक्षय यशस्सन्नु तरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -156,6 +183,11 @@ _ब्राह्मणी बोली—_ प्राणनाथ! आप�
 Such an act done by me will make thee happy, and bring me fame in this world and eternal bliss hereafter. This, indeed, is the highest virtue that I tell thee, and thou mayest, by this, acquire both virtue and happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु निनगॆ हेळिद्दुदे श्रेष्ठ धर्म. इदरिंद निन्न अर्थ मत्तु धर्म इवॆरडू वृद्धियागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष चैव गुरुर्धर्मो यं प्रवक्ष्याम्यहं तव।  
@@ -175,6 +207,11 @@ Such an act done by me will make thee happy, and bring me fame in this world and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदु बेकॆंदु भार्यॆयन्नु बयसुत्तारो अदु निनगॆ ईगागले नन्निंद दॊरकिदॆ. कन्यॆ मत्तु कुमाररन्नित्तु नीनु नन्नन्नु ऋणमुक्तळन्नागि माडिद्दीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -201,6 +238,11 @@ Such an act done by me will make thee happy, and bring me fame in this world and
 The object for which one desireth a wife hath already been achieved by thee through me. I have borne thee a daughter and a son and thus been freed from the debt I had owed thee. Thou art well able to support and cherish the children, but I however, can never support and cherish them like thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु ई इब्बरु मक्कळन्नू पोषिसि रक्षिसलु समर्थनागिरुवॆ. आदरॆ निन्नहागॆ नानु इवर पोषणॆ-रक्षणॆगॆ समर्थळिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समर्थः पोषणे चासि सुतयो रक्षणे तथा।  
@@ -220,6 +262,11 @@ The object for which one desireth a wife hath already been achieved by thee thro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नन्नु कळॆदुकॊंड ननगॆ ऎल्ल अवश्यकतॆगळू आपत्तुगळागुववु. नीनिल्लदे इन्नू बाल्यदल्लिरुव ई मक्कळिब्बरु मत्तु नानु हेगॆ इरबल्लॆवु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -248,6 +295,11 @@ Thou art my life, wealth, and lord; bereft of thee, how shall these children of 
 If the daughter of thine is solicited (in marriage) by persons dishonourable and vain and unworthy of contracting an alliance with thee, how shall I be able to protect the girl?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनिल्लदे अनाथळागि विधवॆयाद नानु ई इब्बरु सण्ण मक्कळन्नु सन्मार्गदल्लिद्दुकॊंडु हेगॆ ताने साकबल्लॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं हि विधवानाथा बालपुत्रा विना त्वया।  
@@ -267,6 +319,11 @@ If the daughter of thine is solicited (in marriage) by persons dishonourable and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नॊडनॆ संबंधवन्नु बॆळॆसलु अयोग्यरागि, अहंकारदिंद सॊक्किरुववरिंद ई मगळन्नु हेगॆ तानॆ रक्षिसबल्लॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -305,6 +362,13 @@ If the daughter of thine is solicited (in marriage) by persons dishonourable and
 Indeed, as birds seek with avidity for meat that hath been thrown away on the ground, so do men solicit a woman that hath lost her husband. O best of Brahmanas, solicited by wicked men, I may waver and may not be able to continue in the path that is desired by all honest men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नॆलद मेलॆ ऎसॆद मांसद तुंडन्नु पक्षिगळॆल्लवू हेगॆ अपेक्षिसुत्तवॆयो हागॆ वीर पतियिल्लद स्त्रीयन्नु ऎल्लरू बयसुत्तारॆ.
+
+द्विजोत्तम! दुरात्मरु नन्नन्नु विचलितळन्नागि माडि कोरुत्तिरुवाग सज्जनर मार्गदल्लिये इरलु शक्तळागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्सृष्टमामिषं भूमौ प्रार्थयन्ति यथा खगाः।  
@@ -326,6 +390,11 @@ Indeed, as birds seek with avidity for meat that hath been thrown away on the gr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न कुलद ई एकैक अविवाहित बालॆयन्नु पितृपितामहर मार्गदल्लि नडॆयुवंतॆ हेगॆ निर्वहिसबल्लॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -363,6 +432,11 @@ Indeed, as birds seek with avidity for meat that hath been thrown away on the gr
 How shall I be able to place this sole daughter of thy house--this innocent girl--in the way along which her ancestors have always walked? How shall I then be able to impart unto this child every desirable accomplishment to make him virtuous as thyself, in that season of want when I shall become masterless?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मदर्शि नीनिल्लदे सर्वदिंदलू वंचितनागुव ई अनाथ बालकनल्लि अपेक्षित गुणगळन्नु बॆळॆसलु ननगॆ हेगॆ तानॆ साध्य?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं शक्ष्यामि बालेऽस्मिन्‌ गुणानाधातुमीप्सितान्।  
@@ -393,6 +467,11 @@ How shall I be able to place this sole daughter of thy house--this innocent girl
 Overpowering myself who shall be masterless, unworthy persons will demand (the hand of) this daughter of thine, like Sudras desiring to hear the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शूद्ररु वेदशृतिगागि हेगो हागॆ अनर्हरु निन्न ई अनाथ बालॆयन्नु केळुत्ता नन्नन्नु पीडिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमामपि च ते बालामनाथां परिभूय माम्।  
@@ -418,6 +497,11 @@ Overpowering myself who shall be masterless, unworthy persons will demand (the h
 And if I bestow not upon them this girl possessing thy blood and qualities, they may even take her away by force, like crows carrying away the sacrificial butter. And beholding thy son become so unlike to thee, and thy daughter placed under the control of some unworthy persons, I shall be despised in the world by even persons that are dishonourable, and I will certainly die. These children also, bereft of me and thee, their father, will, I doubt not, perish like fish when the water drieth up.
 
 There is no doubt that bereft of thee the three will perish: therefore it behoveth thee to sacrifice me. O Brahmana, persons conversant with morals have said that for women that have borne children, to predecease their lords is an act of the highest merit. Ready am I to abandon this son and this daughter, these my relations, and life itself, for thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न सद्गुणगळिंद संवर्धितळाद अवळन्नु नानु कॊडलु इष्टपडदिद्दरॆ अवरु कागॆगळु यज्ञदिंद हविस्सन्नु अपहरिसुवंतॆ इवळन्नु बलात्कारवागि अपहरिसिकॊंडु होगबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -452,6 +536,13 @@ There is no doubt that bereft of thee the three will perish: therefore it behove
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निनगॆ अनुरूपनागि बॆळॆयदिद्द निन्न ई मगनन्नु मत्तु अनर्हर वशळागुव निन्न ई मगळन्नु नोडिद जनरु नन्नन्नु दूरुत्तारॆ.
+
+अवलिप्त जनर मध्यॆ ई लोकदल्लि नन्नन्नु नाने गुरुतिसलारदंतागि निस्संशयवागियू सायुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -488,6 +579,11 @@ There is no doubt that bereft of thee the three will perish: therefore it behove
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न मत्तु नन्निंद विहीनराद, निन्निंद नन्नल्लि हुट्टिद ई इब्बरु मक्कळू नीरु बत्तिहोदाग सायुव मीनुगळंतॆ विनाशरागुत्तारॆ ऎन्नुवुदरल्लि संदेहवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ च हीनौ मया बालौ त्वया चैव तथाऽऽत्मजौ।  
@@ -513,6 +609,11 @@ There is no doubt that bereft of thee the three will perish: therefore it behove
 For a woman to be ever employed in doing agreeable offices to her lord is a higher duty than sacrifices, asceticism, vows, and charities of every description. The act, therefore, which I intend to perform is consonant with the highest virtue and is for thy good and that of thy race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति निन्निंद विहीनराद नावु मूवरू सर्वथा विनाशहॊंदुत्तेवॆ ऎन्नुवुदरल्लि संशयवे इल्ल. आदुदरिंद नीनु नन्नन्नु परित्यजिसुवुदु ऒळ्ळॆयदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रितयं सर्वथाप्येवं विनशिष्यत्यसंशयम् ।  
@@ -536,6 +637,11 @@ For a woman to be ever employed in doing agreeable offices to her lord is a high
 <details><summary>Ganguli</summary>
 
 The wise have declared that children and relatives and wife and all things held dear are cherished for the purpose of liberating one's self from danger and distress.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण! भर्तुविन मॊदले परागतियन्नु हॊंदुवुदु स्त्रीयरिगॆ अत्यंत श्रेष्ठ. पुत्रर आश्रयदल्लि जीविसुवुदु सरियल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -593,6 +699,11 @@ The wise have declared that children and relatives and wife and all things held 
 One must guard one's wealth for freeing one's self from danger, and it is by his wealth that he should cherish and protect his wife.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निनगागि नानु नन्न मग, मगळु, बांधवरु मत्तु नन्न ई जीववन्नू परित्यजिसलु सिद्धळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परित्यक्तः सुतश्चायं दुहितेयं तथा मया।  
@@ -612,6 +723,11 @@ One must guard one's wealth for freeing one's self from danger, and it is by his
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यज्ञ, तपस्सु, नियम, मत्तु दान ई ऎल्लवुदक्किंतलू नित्यवू भर्तृविन प्रियहित निरतळागिरुवुदु स्त्रीय विशेषतॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -638,6 +754,11 @@ One must guard one's wealth for freeing one's self from danger, and it is by his
 But he must protect his own self both by (means of) his wife and his wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नानु निनगॆ हेळुत्तिरुवुदु निन्न इष्ट, हित मत्तु कुलक्कॆ परम सम्मत धर्म.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदिदं यच्चिकीर्षामि धर्मं परमसम्मतम्।  
@@ -657,6 +778,11 @@ But he must protect his own self both by (means of) his wife and his wealth.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आपद्धर्मदिंद मोक्षवन्नु पडॆयलु मक्कळु, हण, सुहृदय प्रियरु मत्तु भार्यॆ बेकॆंदु तिळिदिरुववरु अभिप्राय पडुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -733,6 +859,11 @@ The learned have enunciated the truth that one's wife, son, wealth, and house, a
 The wise have also said that all one's relations weighed against one's own self would not be equal unto one's self. Therefore, revered sir, protect thy own self by abandoning me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुलवर्धन! ऒंदु कडॆ संपूर्ण कुलवन्नु मत्तु इन्नॊंदु कडॆ तन्नन्नु इरिसि तुलनॆ माडिदरॆ अवॆल्लवू सेरि अवनन्नु होलुवुदिल्ल ऎंदु तिळिदवरु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकतो वा कुलं कृत्स्नमात्मा वा कुलवर्धनः।  
@@ -761,6 +892,11 @@ The wise have also said that all one's relations weighed against one's own self 
 <details><summary>Ganguli</summary>
 
 O, give me leave to sacrifice myself, and cherish thou my children.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई कॆलसवु नन्निंदले नडॆयलि. नीनु निन्नन्नु उळिसिको. ननगॆ होगलिक्कॆ अनुमतियन्नु नीडु. आर्य! नन्न ई मक्कळन्नु परिरक्षिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -794,6 +930,11 @@ O, give me leave to sacrifice myself, and cherish thou my children.
 Those that are conversant with the morals have, in their treatises, said, that women should never be slaughtered and that Rakshasas are not ignorant of the rules of morality. Therefore, while it is certain that the Rakshasa will kill a man, it is doubtful whether he will kill a woman. It behoveth thee, therefore, being conversant with the rules of morality, to place me before the Rakshasa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयन्नु वधिसबारदॆंदु धर्मज्ञरु धर्मनिश्चयगळल्लि हेळुत्तारॆ. राक्षसरू धर्मज्ञरिरुत्तारॆ. हागागि अवनु नन्नन्नु कॊल्लदॆयू इरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवध्यां स्त्रियमित्याहुर्धर्मज्ञा धर्मनिश्चये ।  
@@ -818,6 +959,11 @@ Those that are conversant with the morals have, in their treatises, said, that w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषनन्नु कॊल्लुत्तानॆ ऎन्नुवुदरल्लि संशयवे इल्ल. आदरॆ स्त्रीयन्नु कॊल्लुत्तानॆ ऎन्नुवुदरल्लि अनुमानविदॆ. आदुदरिंद धर्मज्ञनाद नीनु ननगॆ हॊरडलु अनुमतियन्नु नीडु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -848,6 +994,11 @@ Those that are conversant with the morals have, in their treatises, said, that w
 <details><summary>Ganguli</summary>
 
 I have enjoyed much happiness, have obtained much that is agreeable to me, and have also acquired great religious merit. I have also obtained from thee children that are so dear to me. Therefore, it grieveth not me to die.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु साकष्टु भोगिसिद्देनॆ. संतोषपट्टिद्देनॆ. धर्मदल्लि नडॆदुकॊंडिद्देनॆ. मत्तु निन्निंद ई मुद्दु मक्कळन्नु पडॆदिद्देनॆ. सायलु ननगॆ दुःखवेनू आगुत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -886,6 +1037,11 @@ I have enjoyed much happiness, have obtained much that is agreeable to me, and h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मक्कळ तायियागिद्देनॆ. मुदियागुत्तिद्देनॆ. निनगॆ प्रियवादुदन्नु माडबेकॆंदु सदा योचिसुत्तिद्दॆ. हीगागि इवॆल्लवन्नु नोडिये नानु ई निर्धारक्कॆ बंदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातपुत्रा च वृद्धा च प्रियकामा च ते सदा।  
@@ -911,6 +1067,11 @@ I have enjoyed much happiness, have obtained much that is agreeable to me, and h
 I have borne thee children and have also grown old; I am ever desirous of doing good to thee; remembering all these I have come to this resolution. O revered sir, abandoning me thou mayest obtain another wife. By her thou mayest again acquire religious merit. There is no sin in this. For a man polygamy is an act of merit, but for a woman it is very sinful to betake herself to a second husband after the first. Considering all this, and remembering too that sacrifice of thy own self is censurable, O, liberate today without loss of time thy own self, thy race, and these thy children (by abandoning me).'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आर्य! नन्नन्नु कळॆदुकॊंडरू कूड निनगॆ अन्य स्त्रीयरु दॊरकुत्तारॆ. निन्न धर्मवु पुनः च्युतियागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्सृज्यापि हि मामार्य प्राप्स्यस्यन्यामपि स्त्रियम्।  
@@ -930,6 +1091,11 @@ I have borne thee children and have also grown old; I am ever desirous of doing 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बहुपत्नियरन्नु विवाहवागुवुदु पुरुषरिगॆ अधर्मवॆंदॆनिसिकॊळ्ळुवुदिल्ल. आदरॆ मॊदल गंडनन्नु बिट्टु मदुवॆयागुवुदु स्त्रियरिगॆ महा अधर्मवॆनिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -962,6 +1128,11 @@ I have borne thee children and have also grown old; I am ever desirous of doing 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इवॆल्लवन्नू नोडि मत्तु निनगॆ आत्मत्यागवु सरियल्ल ऎंदु तिळिदु नीनु निन्नन्नु, कुलवन्नु मत्तु मक्कळन्नु नन्न मूलकवे उळिसिकॊळ्ळबेकु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् सर्वं समीक्ष्य त्वमात्मत्यागं च गर्हितम्।  
@@ -992,6 +1163,11 @@ I have borne thee children and have also grown old; I am ever desirous of doing 
 "Vaisampayana continued, 'Thus addressed by her, O Bharata, the Brahmana embraced her, and they both began to weep in silence, afflicted with grief.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! हीगॆ हेळिद अवळन्नु पतियु आलिंगिसिदनु. पत्नियू सेरि इब्बरू दुःख पीडितरागि ऒंदे समनॆ कण्णीरिट्टरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तया भर्ता तां समालिङ्ग्य भारत।  
@@ -1001,6 +1177,11 @@ I have borne thee children and have also grown old; I am ever desirous of doing 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ भारत! ब्राह्मणीके यों कहनेपर उसके पति ब्राह्मणदेवता अत्यन्त दुःखी हो उसे हृदयसे लगाकर उसके साथ ही धीरे-धीरे आँसू बहाने लगे॥३८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि बकवधपर्वदल्लि नूरानल्वत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

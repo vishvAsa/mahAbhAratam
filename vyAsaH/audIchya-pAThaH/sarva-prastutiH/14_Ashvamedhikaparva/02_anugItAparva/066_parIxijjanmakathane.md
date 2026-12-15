@@ -14,6 +14,11 @@ title_full = "066 श्रीकृष्णका हस्तिनापु�
 
 श्रीकृष्णका हस्तिनापुरमें आगमन और उत्तराके मृत बालकको जिलानेके लिये कुन्तीकी उनसे प्रार्थना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवरु मरुत्तनिधियन्नु तरलु होदाग कृष्णनु वृष्णिगळॊंदिगॆ हस्तिनापुरक्कॆ आगमिसिदुदु (1-7). उत्तरॆयल्लि ब्रह्मास्त्रदिंद पीडितनागिद्द परिक्षितनु मृतनागिये हुट्टिदुदु; कृष्णनल्लि कुंतियु तन्न शोकवन्नु हेळिकॊळ्ळुवुदु (8-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "066 श्रीकृष्णका हस्तिनापु�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Meanwhile, Vasudeva of great energy accompanied by the Vrishnis, came to the city called after the elephant. While leaving that city for returning to his own Dwaraka, he had been requested by the son of Dharma to come back.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अदे समयदल्लि वीर्यवान् वासुदेवनू कूड वृष्णिगळॊंदिगॆ वारणसाह्वय पुरिगॆ आगमिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Hence, knowing that the time fixed for the horse-sacrifice had come, that foremost of men came back (to the Kuru capital).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मपुत्रनु याव समयदल्लि अश्वमेधवु नडॆयुत्तदॆ ऎंदु हेळिद्दनो अदन्नु तिळिदुकॊंडे पुरुषर्षभ कृष्णनु तन्न पुरि द्वारकॆगॆ तॆरळिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -96,6 +111,11 @@ Hence, knowing that the time fixed for the horse-sacrifice had come, that foremo
 Accompanied by the son of Rukmini, by Yuyudhana, by Charudeshna, by Samva, by Gada, by Kritavarman, by the heroic Sarana, by Nisatha, and by the Unmukha, Vasudeva came with Valadeva at the head of the train, with Subhadra also accompanying him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग अवनु रुक्मिणिय मग प्रद्युम्न, युयुधान सात्यकि, चारुदेष्ण, सांब, गद, कृतवर्म, सारण, वीर निशठ मत्तु उल्मुकरॊडनॆ बलदेवनन्नु मुंदॆमाडिकॊंडु सुभद्रॆय सहित आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रौक्मिणेयेन सहितो युयुधानेन चैव ह।  
@@ -127,6 +147,11 @@ Accompanied by the son of Rukmini, by Yuyudhana, by Charudeshna, by Samva, by Ga
 <details><summary>Ganguli</summary>
 
 Indeed, that hero came for seeing Draupadi and Uttara and Pirtha and for comforting those Kshatriya ladies of distinction who had been bereft of many of their protectors.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौपदी, उत्तरा, हागू पृथा कुंतियन्नु नोडलोसुग मत्तु पतिगळन्नु कळॆदुकॊंड क्षत्रिय स्त्रीयरन्नु समाधानगॊळिसलु अवनु आगमिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -168,6 +193,11 @@ Indeed, that hero came for seeing Draupadi and Uttara and Pirtha and for comfort
 Beholding those heroes come, king Dhritarashtra, as also the high-souled Vidura, received them with due honours.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु आगमिसिदुदन्नु नोडुत्तले महीपति धृतराष्ट्र मत्तु महामनस्वि विदुररु अवरन्नु यथान्यायवागि स्वागतिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानागतान् समीक्ष्यैव धृतराष्ट्रो महीपतिः।  
@@ -191,6 +221,11 @@ Beholding those heroes come, king Dhritarashtra, as also the high-souled Vidura,
 <details><summary>Ganguli</summary>
 
 That foremost of men, viz., Krishna of great energy, well adored by Vidura and Yuyutsu, continued to reside in the Kuru capital.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विदुर मत्तु युयुत्सुवुनिंद सत्कृतनाद पुरुषर्षभ महातेजस्वि कृष्णनु अल्लिये स्वल्प समय उळिदुकॊंडिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -218,6 +253,11 @@ That foremost of men, viz., Krishna of great energy, well adored by Vidura and Y
 It was while the Vrishni heroes, O Janamejaya, were residing in the Kuru city, O king, that thy sire, that slayer of hostile heroes, was born. The royal Parikshit, O monarch, afflicted by the Brahma weapon (of Aswatthaman), upon coming out of the womb, lay still and motionless, for life he had not.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! जनमेजय! आ वृष्णिवीररु अल्लि उळिदुकॊंडिरुवागले निन्न तंदॆ परवीरह परिक्षितनु हुट्टिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसत्सु वृष्णिवीरेषु तत्राथ जनमेजय।  
@@ -237,6 +277,11 @@ It was while the Vrishni heroes, O Janamejaya, were residing in the Kuru city, O
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराजा! ब्रह्मास्त्रदिंद पीडितनागिद्द आ राजनु शवदंतॆ निश्चेष्टनागि हुट्टि, ऎल्लर हर्ष-शोकगळन्नु हॆच्चिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -265,6 +310,11 @@ It was while the Vrishni heroes, O Janamejaya, were residing in the Kuru city, O
 By his birth he had gladdened the citizens but soon plunged them into grief. The citizens, learning of the birth of the prince, uttered a leonine shout.
 
 That noise proceeded to the utmost verge of every point of the compass.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन जननदिंद हर्षगॊंड जनर सिंहनादवु ऎल्ल दिक्कुगळल्लियू व्यापिसितु. मरुक्षणदल्लिये पुनः अदु शांतवागिबिट्टितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -298,6 +348,11 @@ That noise proceeded to the utmost verge of every point of the compass.
 Soon, however, (when it was known that the prince was bereft of life), that noise ceased. With great haste Krishna, his senses and mind considerably affected, with Yuyudhana in his company, entered the inner apartments of the palace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अति अवसरदिंद इंद्रिय-मनस्सुगळल्लि व्यथितनागिद्द कृष्णनु सात्यकियॊडनॆ अंतःपुरवन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सोऽतित्वरः कृष्णो विवेशान्तःपुरं तदा।  
@@ -321,6 +376,11 @@ Soon, however, (when it was known that the prince was bereft of life), that nois
 <details><summary>Ganguli</summary>
 
 He beheld his own paternal aunt (Kunti) coming, loudly weeping and calling upon him repeatedly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवसरदल्लि बरुत्तिद्द कृष्णनन्नु नोडि अवन सोदरत्तॆ कुंतियु वासुदेवनिगॆ “ओडि होगु!” ऎंदु पुनः पुनः कूगिकॊळ्ळुत्तिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -348,6 +408,11 @@ He beheld his own paternal aunt (Kunti) coming, loudly weeping and calling upon 
 Behind her were Draupadi and the famous Subhadra, and the wives of the relatives of the Pandavas, all weeping piteously.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! अवळ हिंदॆ द्रौपदि, यशस्विनी सुभद्रॆ मत्तु बांधव स्त्रीयरु करुणाजनकवागि रोदिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृष्ठतो द्रौपदीं चैव सुभद्रां च यशस्विनीम्।  
@@ -367,6 +432,11 @@ Behind her were Draupadi and the famous Subhadra, and the wives of the relatives
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजशार्दूल! आग राजसुतॆ कुंतियु कृष्णन बळिसारि कण्णीरुसुरिसुत्ता गद्गद ध्वनियल्लि हेळिदळु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -399,6 +469,11 @@ Behind her were Draupadi and the famous Subhadra, and the wives of the relatives
 Meeting Krishna, Kunti, that daughter of the Bhoja race, said unto him, O foremost of monarchs, these words in a voice chocked with tears, 'O Vasudeva, O mighty-armed hero, Devaki by having borne thee, has come to be regarded as an excellent genetrix. Thou art our refuge, and our glory. This race (of Pandu) depends upon thee for its protector.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“वासुदेव! महाबाहो! निन्निंदागि देवकियु उत्तम पुत्रवतियॆनिसिकॊंडळु! नीने नमगॆ गति, आधारभूत. ई कुलद रक्षणॆयू निन्न अधीनदल्लिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेव महाबाहो सुप्रजा देवकी त्वया।  
@@ -422,6 +497,11 @@ Meeting Krishna, Kunti, that daughter of the Bhoja race, said unto him, O foremo
 <details><summary>Ganguli</summary>
 
 O Yadava hero, O puissant one, this child of thy sister's son, has come out of the womb, slain by Aswatthaman. O Kesava, do thou revive him. O delighter of the Yadavas, even this was vowed by thee, O puissant one, when Aswatthaman had inspired the blade of grass into a Brahma-weapon of mighty energy. Indeed, O Kesava, thy words were even these, I shall revive that child if he comes out of the womb dead.--That child, O son, has been born dead.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यदुप्रवीर! प्रभो! केशव! निन्न सोदरळियन मगनाद इवनु अश्वत्थामनिंद हतनागि हुट्टिद्दानॆ. इवनन्नु बदुकिसु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -449,6 +529,11 @@ O Yadava hero, O puissant one, this child of thy sister's son, has come out of t
 Behold him, O foremost of men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यदुनंदन! प्रभो! अश्वत्थामनु ऐषीकवन्नु ब्रह्मास्त्रवन्नागि अभिमंत्रिसि प्रयोगिसिदाग “सत्तु हुट्टिदवनन्नु नानु बदुकिसुत्तेनॆ” ऎंदु नीनु प्रतिज्ञॆयन्नु माडिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया ह्येतत् प्रतिज्ञातमैषीके यदुनन्दन।  
@@ -472,6 +557,11 @@ Behold him, O foremost of men.
 <details><summary>Ganguli</summary>
 
 It behoveth thee, O Madhava, to rescue Uttara and Subhadra and Draupadi and myself, and Dharma's son (Yudhishthira), and Bhima and Phalguna, and Nakula, and the irresistible Sahadeva. In this child are bound the life-breaths of the Pandavas and myself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! हागॆये इवनु मृतनागिये हुट्टिद्दानॆ नोडु! माधव! दुर्धर्ष! उत्तरॆ, सुभद्रॆ, द्रौपदी, नानु, धर्मपुत्र, भीम, फल्गुन, नकुल मत्तु सहदेवरन्नु नोडु! नम्मॆल्लरन्नु नीनु ई दुःखदिंद पारुमाडबेकु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -519,6 +609,11 @@ It behoveth thee, O Madhava, to rescue Uttara and Subhadra and Draupadi and myse
 O thou of the Dasarha race, on him depends the obsequial cake of Pandu, as also of my father-in-law, and of Abhimanyu too, blessed be thou, that darling nephew of thine who was so very like unto thee. Do thou accomplish today what will be beneficial to all these.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दाशार्ह! पांडवर मत्तु नन्न प्राणगळू हागॆये पांडु मत्तु नन्न मावनवर पिंडगळू इवनन्ने अवलंबिसिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन् प्राणाःसमायत्ताः पाण्डवानां ममैव च।  
@@ -550,6 +645,11 @@ O thou of the Dasarha race, on him depends the obsequial cake of Pandu, as also 
 I urge thee earnestly, O Janarddana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! निनगॆ मंगळवागलि! इंदु निन्न प्रियनागिद्द, निन्नंतॆये इद्द, मत्तु मृतनागिरुव अभिमन्युविन संतोषवन्नु हॆच्चिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिमन्योश्च भद्रं ते प्रियस्य सदृशस्य च।  
@@ -573,6 +673,11 @@ I urge thee earnestly, O Janarddana.
 <details><summary>Ganguli</summary>
 
 Uttara, O slayer of foes, always repeats the words said unto her by Abhimanyu. Without doubt, O Krishna, those words were highly agreeable to her.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिसूदन! कृष्ण! निस्संशयवागियू निनगॆ प्रियनाद अभिमन्युवु प्रीतियिंद हेळुत्तिद्द मातुगळन्नु उत्तरॆयु नन्नॊडनॆ हेळिकॊळ्ळुत्तिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -600,6 +705,11 @@ Uttara, O slayer of foes, always repeats the words said unto her by Abhimanyu. W
 <details><summary>Ganguli</summary>
 
 O thou of the Dasarha race, Arjuna's son said unto this daughter of Virata,--Thy son, O blessed girl, will go to my maternal uncles. Taking up his residence with the Vrishnis and Andhakas, he will obtain from them the science of arms, indeed, diverse wonderful weapons and the whole of the science of politics and morality.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दाशार्ह! हिंदॆ अर्जुनन मगनु वैराटी उत्तरॆयल्लि इदन्ने हेळुत्तिद्दनल्लवे? “भद्रे! निन्न मगनु नन्न सोदरमावन मनॆगॆ होगुत्तानॆ. वृष्णि-अंधकर कुलक्कॆ होगि अवनु धनुर्वेद, विचित्र अस्त्रगळु मत्तु समग्र नीतिशास्त्रवन्नु पडॆदुकॊळ्ळुत्तानॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -642,6 +752,11 @@ O thou of the Dasarha race, Arjuna's son said unto this daughter of Virata,--Thy
 Even these were the words, O son, that that slayer of hostile heroes, viz., the son of Subhadra, that irresistible hero, said unto Uttara. from his affection for her.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परवीरह दुर्धर्ष सौभद्रनु प्रणयदिंद हीगॆ हेळुत्तिद्दनु ऎन्नुवुदरल्लि संशयवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येतत् प्रणयात् तात सौभद्रः परवीरहा।  
@@ -661,6 +776,11 @@ Even these were the words, O son, that that slayer of hostile heroes, viz., the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! नावॆल्लरू निन्न पादगळिगॆ नमिसि याचिसिकॊळ्ळुत्तेवॆ. ई कुलद हितक्कागि उत्तम कल्याणवन्नु माडु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -689,6 +809,11 @@ O slayer of Madhu, bowing our heads unto thee, we pray thee for making those wor
 Having said these words unto that hero of the Vrishni's race, Pritha of large eyes, raised her arms upwards and with the other ladies in her company, fell down on the Earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वार्ष्णेयनिगॆ हीगॆ हेळि विशालनेत्रॆ पृथाळु दुःखार्तळागि तन्न बाहुगळन्नु मेलॆत्तिकॊंडु दॊप्पनॆ नॆलद मेलॆ बिद्दुबिट्टळु. आग अन्य स्त्रीयरू नॆलद मेलॆ बिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तु वार्ष्णेयं पृथा पृथुललोचना।  
@@ -712,6 +837,11 @@ Having said these words unto that hero of the Vrishni's race, Pritha of large ey
 <details><summary>Ganguli</summary>
 
 All of them, with eyes rendered muddy by tears, repeatedly exclaimed, saying, 'Alas, the son of Vasudeva's nephew has been born dead.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! महाराज! कण्णीरिडुत्तिद्द ऎल्लरू “अय्यो! वासुदेवन अळियन मगनु मृतनागि हुट्टिदनल्ला!” ऎंदु कूगिकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -745,6 +875,11 @@ All of them, with eyes rendered muddy by tears, repeatedly exclaimed, saying, 'A
 After Kunti had said so, Janarddana took hold of her, O Bharata, and gently raising her from the Earth, comforted her as follows.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अवरॆल्लरन्नू केळिद जनार्दननु आग नॆलद मेलॆ बिद्दिद्द कुंतियन्नु हिडिदु मेलॆब्बिसि संतैसतॊडगिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ते ततः कुन्तीं पर्यगृह्णाज्जनार्दनः।  
@@ -754,6 +889,11 @@ After Kunti had said so, Janarddana took hold of her, O Bharata, and gently rais
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतनन्दन! उन सबके ऐसा कहनेपर जनार्दन श्रीकृष्णने कुन्तीदेवीको सहारा देकर बैठाया और पृथ्वीपर पड़ी हुई अपनी बुआको वे सान्त्वना देने लगे॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि परिक्षिज्जन्मकथन ऎन्नुव अरवत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

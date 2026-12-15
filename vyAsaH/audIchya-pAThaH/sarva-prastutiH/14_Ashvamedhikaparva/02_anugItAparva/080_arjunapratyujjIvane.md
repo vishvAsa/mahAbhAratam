@@ -14,6 +14,21 @@ title_full = "080 चित्रांगदाका विलाप, मू�
 
 चित्रांगदाका विलाप, मूर्च्छासे जगनेपर बभ्रुवाहनका शोकोद्‌गार और उलूपीके प्रयत्नसे संजीवनीमणिके द्वारा अर्जुनका पुनः जीवित होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+उलूपियु नागलोकदिंद संजीविनी मणियन्नु तरिसि, अदरिंद अर्जुननन्नु पुनर्जीवगॊळिसिदुदु (1-12). ऎच्चॆत्त अर्जुननु रणभूमियल्लि उलूपि-चित्रांगदॆयरन्नु नोडि विस्मितनागि बभ्रुवाहननन्नु प्रश्निसिदुदु (13-21).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मूर्छॆयिंद ऎच्चॆत्त बभ्रुवाहननु शोकिसुत्ता आमरणांत उपवासवन्नु कैगॊंडिदुदु (1-22).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+उलूपियन्नु निंदिसि चित्रांगदॆयु प्रायोपवेश माडिदुदु (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +43,11 @@ title_full = "080 चित्रांगदाका विलाप, मू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग बहुविधवागि विलपिसि आ कमलेक्षणॆ भीरु सहिसलसाध्य दुःखदिंद मूर्छितळागि नॆलद मेलॆ बिद्दळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -61,6 +81,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुंदर रूपिणी आ देवियु संज्ञॆगळन्नु पडॆदु पन्नगसुतॆ उलूपियन्नु नोडि ई मातुगळन्नाडिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिलभ्य च सा संज्ञां देवी दिव्यवपुर्धरा।  
@@ -86,6 +111,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'That lady of eyes like lotus petals, having indulged in copious lamentations, and burning with grief, at last lost her senses and fell down on the Earth. Regaining consciousness and seeing Ulupi, the daughter of the snake chief, queen Chitrangada endued with celestial beauty, said unto her these words, 'Behold. O Ulupi, our ever-victorious husband slain in battle, through thee, by my son of tender years. Art thou conversant with the practices of the respectable?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“उलूपि! नीने नडॆसिदंतॆ नन्न बालक मगनिंद रणदल्लि हतनागि मलगिरुव समितिंजय पतियन्नु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उलूपि पश्य भर्तारं शयानं निहतं रणे।  
@@ -109,6 +139,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Art thou a wife devoted to thy lord? It is through thy deed that thy husband is laid low, slain in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आर्ये! नीनु धर्मज्ञळू पतिव्रतॆयू अल्लवे? आदरू निन्न पतियु रणदल्लि हतनागि बीळुवहागॆ एकॆ माडिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -142,6 +177,11 @@ Art thou a wife devoted to thy lord? It is through thy deed that thy husband is 
 If Dhananjaya hath offended against thee in every respect, do thou forgive him I solicit thee, do thou revive that hero. O righteous lady, thou art conversant with piety. Thou art, O blessed one, known (for thy virtues) over the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ धनंजयनद्दे सर्व अपराधगळे आगिद्दरू इंदु अवनन्नु क्षमिसिबिडु. धनंजयनन्नु बदुकिसु. बेडुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किंतु सर्वापराधोऽयं यदि तेऽद्य धनंजयः।  
@@ -165,6 +205,11 @@ If Dhananjaya hath offended against thee in every respect, do thou forgive him I
 <details><summary>Ganguli</summary>
 
 How is it that having caused thy husband to be slain by my son, thou dost not indulge in grief? O daughter of the snake chief, I do not grieve for my slain son. I grieve for only my husband who has received this hospitality from his son.' Having said these words unto the queenly Ulupi, the daughter of the snake chief, the illustrious Chitrangada proceeded to where her husband lay on the Earth and addressing him, said, 'Rise, O dear lord, thou occupiest the foremost place in the affections of the Kuru king (Yudhishthira).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आर्ये! शुभे! नीनु धर्मज्ञॆयॆंदु मूरुलोकगळल्लियू ख्यातळागिल्लवे? आदरू मगनिंद पतियन्नु कॊल्लिसियू शोकिसुत्तिल्लवल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -192,6 +237,11 @@ How is it that having caused thy husband to be slain by my son, thou dost not in
 Here is that steed of thine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पन्नगात्मजे! हतनागिरुव मगनिगागि नानु शोकिसुत्तिल्ल. पतिगॆ इंतह आतिथ्यवन्नु नीडिदॆनल्ला ऎंदु शोकिसुत्तिद्देनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं शोचामि तनयं हतं पन्नगनन्दिनि।  
@@ -217,6 +267,11 @@ Here is that steed of thine.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पन्नगात्मजॆ देवी उलूपिगॆ हीगॆ हेळि आ यशस्विनी चित्रांगदॆयु पतिय बळिसारि ई मातुगळन्नाडिदळु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -249,6 +304,11 @@ Here is that steed of thine.
 It has been set free by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कुरुमुख्यनिगॆ प्रियवादुदन्नु माडुववने! नन्न प्रियने! ऎद्देळु! महाबाहो! ई कुदुरॆयन्नु नाने निनगॆ बिट्टुकॊट्टिद्देनॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तिष्ठ कुरुमुख्यस्य प्रियमुख्य मम प्रिय।  
@@ -268,6 +328,11 @@ It has been set free by me.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वीर! धर्मराजन ई यज्ञकुदुरॆयन्नु नीनु हिंबालिसि होगबेकल्लवे? आदरू नीनु महीतलदल्लि एकॆ मलगिरुवॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -298,6 +363,11 @@ It has been set free by me.
 <details><summary>Ganguli</summary>
 
 Verily, O puissant one, this sacrificial steed of king Yudhishthira the just, should be followed by thee. Why then dost thou lie still on the Earth? My life-breaths depend on thee, O delighter of the Kurus. How is it that he who is the giver of other people's life-breaths casts off his own life-breaths today?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! कुरुगळ प्राणगळु निन्नन्ने अवलंबिसिवॆ! अन्यरिगॆ प्राणदानवन्नु नीडुव नीने एकॆ हीगॆ प्राणगळन्नु त्यजिसिरुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -331,6 +401,11 @@ Verily, O puissant one, this sacrificial steed of king Yudhishthira the just, sh
 Behold, O Ulupi, this goodly sight of thy husband lying prostrate on the ground. How is it that thou dost not grieve, having caused him to be slain through my son when thou didst excite with thy words? It is fit that this boy should succumb to the power of death and lie thus on the ground beside his own sire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उलूपि! रणदल्लि हतनागिरुव पतियन्नु चॆन्नागि नोडु! मगनन्नु प्रोत्साहिसि इवनन्नु कॊल्लिसिद नीनु शोकिसुत्तिल्लवल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उलूपि साधु पश्येमं पतिं निपतितं भुवि।  
@@ -362,6 +437,11 @@ Behold, O Ulupi, this goodly sight of thy husband lying prostrate on the ground.
 Oh, let Vijaya, let him that is called Gudakesa, let this hero with reddish eyes, come back O life. O blessed lady, polygamy is not fault with men. Women only incur fault by taking more than one husband. Do not, therefore, harbour such thoughts (of vengeance). This relationship was ordained by the Supreme ordainer himself. It is, besides, an eternal and unchangeable one. Do thou attend to that relationship.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रेतगतियन्नु सेरिद नन्न ई बालकनु बेकादरॆ भूमिय मेलॆये मलगिरलि! आदरॆ निद्रॆयन्नु जयिसिद लोहिताक्ष विजयनु मात्र जीविसिदरॆ चॆन्नागिरुत्तित्तु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामं स्वपितु बालोऽयं भूमौ मृत्युवशं गतः।  
@@ -387,6 +467,11 @@ Oh, let Vijaya, let him that is called Gudakesa, let this hero with reddish eyes
 Let thy union (with Dhananjaya) be made true.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुभगे! पुरुषरिगॆ अनेक भार्यॆयरिद्दरॆ अपराधवेनू अल्ल. आदरॆ नारियरिगॆ इदु तरवल्ल. निनगॆ ई रीतिय बुद्धियुंटागबारदागित्तु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नापराधोऽस्ति सुभगे नराणां बहुभार्यता।  
@@ -406,6 +491,11 @@ Let thy union (with Dhananjaya) be made true.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पति-पत्नियर नडुविन ई शाश्वतवू अव्ययवू आद सख्यवन्नु धातने माडिरुवनु. निनगू अर्जुननॊडनॆ इदे रीतिय संबंधविदॆ ऎन्नुव सत्यवु निनगॆ अरिवागलि!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -432,6 +522,11 @@ Let thy union (with Dhananjaya) be made true.
 If, having slain thy husband through my son, thou dost not revive him today before my eyes, I shall then cast off my life-breaths.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रनिंद कॊल्लिसिद नन्न ई पतियन्नु इंदु जीवंतवागि तोरिसदे इद्दरॆ इंदे नानु नन्न जीववन्नु त्यजिसुत्तेनॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रेण घातयित्वैनं पतिं यदि न मेऽद्य वै।  
@@ -455,6 +550,11 @@ If, having slain thy husband through my son, thou dost not revive him today befo
 <details><summary>Ganguli</summary>
 
 Without doubt, O reverend lady, afflicted as I am with grief and deprived as I am of both husband and son, I shall sit here today in Praya in thy very sight!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीरु! पति-पुत्ररिंद विहीनळागि दुःखान्वितळाद नानु इल्लिये प्रायोपवेश माडुवुदन्नु निस्संशयवागि नीनु काणुवॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -488,6 +588,11 @@ Having said so unto the daughter of the snake chief, who was a co-wife with her 
 "Vaisampayana continued, 'Ceasing to lament, the cheerless queen, taking upon her lap the feet of her husband, sat there, sighing heavily and wishing also the restoration of her son to life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! हीगॆ सवतियाद पन्नगसुतॆगॆ हेळि चित्रवाहनन मगळु चित्रांगदॆयु प्रायोपवेशमाडि सुम्मने कुळितुकॊंडळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा पन्नगसुतां सपत्नी चैत्रवाहनी।  
@@ -513,6 +618,11 @@ Having said so unto the daughter of the snake chief, who was a co-wife with her 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हागॆ पतिय पादगळॆरडन्नू हिडिदु विलपिसुत्त कुळितिद्द देवी चित्रांगदॆयु मगनु उसिराडुत्तिरुवुदन्नु गमनिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विलप्य विरता भर्तुः पादौ प्रगृह्य सा।  
@@ -536,6 +646,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 King Vabhruvahana then, regaining consciousness, saw his mother seated in that guise on the field of battle. Addressing her he said, 'What can be more painful than the sight of my mother, who has been brought up in luxury, lying on the bare ground beside her heroic husband stretched thereon?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर संज्ञॆगळन्नु पुनः पडॆद राजा बभ्रुवाहननु रणभूमियल्लि तन्न तायियन्नु नोडि ई मातुगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -564,6 +679,11 @@ King Vabhruvahana then, regaining consciousness, saw his mother seated in that g
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“अय्यो! सुखवन्ने तिळिदिरुव नन्न ई तायियु मृतनाद वीर पतियॊडनॆ भूमिय मेलॆ बिद्दु मलगिद्दाळल्ला! इदक्किंतलू हॆच्चिन दुःखवु यावुदिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतो दुःखतरं किं नु यन्मे माता सुखैधिता।  
@@ -587,6 +707,11 @@ King Vabhruvahana then, regaining consciousness, saw his mother seated in that g
 <details><summary>Ganguli</summary>
 
 Alas, this slayer of all foes, this foremost of all wielders of weapons, hath been slain by me in battle, It is evident that men do not die till their hour comes. Oh, the heart of this princess seems to be very hard since it does not break even at the sight of her mighty-armed and broad-chested husband lying dead on the ground. It is evident that one does not die till one's hour comes, since neither myself, nor my mother is deprived of life (at even such a sight). Alas, alas, the golden coat of mail of this foremost hero of Kuru's race, slain by me, his son, knowingly, is lying on the ground, cut off from his body. Alas, ye Brahmanas, behold my heroic sire lying prostrate on the Earth, on a hero's bed, slain by his son. What benefit is done to this hero, slain by me in battle, by those Brahmanas who were commissioned to attend upon this foremost one of Kuru's race engaged in following the steed? Let the Brahmanas direct what expiation should now be undergone by me, a cruel and sinful wretch, that has slain his own sire in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि अरिगळन्नु संहरिसुव, सर्वशस्त्रभृतरल्लियू श्रेष्ठनागिद्दवनु नन्निंद युद्धदल्लि हतनागि दुर्मरण हॊंदिरुवुदन्नु इवळु नोडुत्तिरुवळल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -613,6 +738,11 @@ Alas, this slayer of all foes, this foremost of all wielders of weapons, hath be
 <details><summary>Ganguli</summary>
 
 Having slain my own sire, I should, suffering every kind of misery, wander over the Earth, cruel that I am, covering myself with his skin. Give me the two halves of my sire's head to day, (so that I may wander over the Earth with them for that period), for there is no other expiation for me that have slain my own sire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई विशालवक्षस्थळविरुव महाबाहु पतियु हतनागिरुवुदन्नु नोडियू ई देविय हृदयवु ऒडॆदुहोगुत्तिल्ल ऎंदरॆ इवळ हृदयवु दृढवागिये इरबेकु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -643,6 +773,13 @@ Having slain my own sire, I should, suffering every kind of misery, wander over 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्मरणदंथह ई संकटवु संभविसिदागलू नन्न अथवा नन्न तायिय प्राणवु हॊरटुहोगुत्तिल्लवल्ल!
+
+अय्यो! ननगॆ धिक्कार! ई कुरुवीरन कांचन कवचवु भूमिय मेलॆ कॆडवल्पट्टु मगनाद नन्निंद हतनागिरुव इवनन्नु नोडिरि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र नाहं न मे माता विप्रयुज्येत जीवितात् ॥ २४ ॥  
@@ -672,6 +809,11 @@ Having slain my own sire, I should, suffering every kind of misery, wander over 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भो! भो! ब्राह्मणरे! नन्न वीर तंदॆयु मगनाद नन्निंद कॆळगुरुळिसल्पट्टु वीरशयनदल्लि मलगिरुवुदन्नु नोडिरि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भो भो पश्यत मे वीरं पितरं ब्राह्मणा भुवि।  
@@ -692,6 +834,11 @@ Having slain my own sire, I should, suffering every kind of misery, wander over 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुमुख्यन कुदुरॆयन्नु हिंबालिसि बंदिरुव ब्राह्मणरु इंदु नन्निंद रणदल्लि हतनागिरुव इवनिगॆ याव शांतिकर्मगळन्नु माडुवरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणाः कुरुमुख्यस्य ये मुक्ता हयसारिणः।  
@@ -711,6 +858,11 @@ Having slain my own sire, I should, suffering every kind of misery, wander over 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विप्ररे! रणरंगदल्लि तंदॆयन्नु कॊंद ई क्रूरि पापिगॆ प्रायश्चित्तवेनन्नादरू विदिसिरि!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -743,6 +895,11 @@ Having slain my own sire, I should, suffering every kind of misery, wander over 
 <details><summary>Ganguli</summary>
 
 Behold, O daughter of the foremost of snakes, thy husband slain by me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु तंदॆयन्नु कॊंद नानु हन्नॆरडु वर्षगळु कष्टदल्लि इरबेकु. क्रूरनागिरुव नानु इवनदे चर्मवन्नु हॊदॆदुकॊंडु इवनदे शिरवन्नु कपालवन्नागि हिडिदु संचरिसबेकु. तंदॆयन्ने कॊंद ननगॆ इदक्किंत बेरॆ याव प्रायश्चित्तवू इल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -780,6 +937,11 @@ Behold, O daughter of the foremost of snakes, thy husband slain by me.
 Verily, by slaying Arjuna in battle I have accomplished what is agreeable to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नागोत्तमन मगळे! नोडु! निन्न पतियन्नु नानु संहरिसिद्देनॆ! समरदल्लि अर्जुननन्नु संहरिसि इंदु नानु निनगॆ प्रियवादुदन्नु माडिद्देनॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य नागोत्तमसुते भर्तारं निहतं मया।  
@@ -805,6 +967,11 @@ Verily, by slaying Arjuna in battle I have accomplished what is agreeable to the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शुभे! आदरॆ नानु नन्न जीववन्ने धरिसिरलु शक्यनागिल्ल! इंदु नन्न तंदॆयु याव मार्गदल्लि होगिरुवनो अदे मार्गदल्लि होगुत्तेनॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -837,6 +1004,11 @@ Verily, by slaying Arjuna in battle I have accomplished what is agreeable to the
 I shall today follow in the track by which my sire has gone. O blessed one, I am unable to comfort myself. Be happy today, O mother, seeing myself and the wielder of Gandiva both embrace death today. I swear to thee by truth itself (that I shall castoff my life-breaths).'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माता! गांडीवधन्वियॊडनॆ नानू मृतनाद नंतर नीनु संतोषदिंदिरु! देवि! इवनिल्लदे नानु बदुकिरलारॆ ऎन्नुवुदु सत्य!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा त्वं मयि मृते मातस्तथा गाण्डीवधन्वनि।  
@@ -856,6 +1028,11 @@ I shall today follow in the track by which my sire has gone. O blessed one, I am
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! हीगॆ हेळि दुःखशोकसमाहतनाद राज बभ्रुवाहननु आचमन माडि दुःखदिंद ई मातन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -880,6 +1057,11 @@ I shall today follow in the track by which my sire has gone. O blessed one, I am
 <details><summary>Ganguli</summary>
 
 Having said these words, the king, deeply afflicted with grief, O monarch, touched water, and exclaimed in sorrow, 'Let all creatures, mobile and immobile, listen to me. Do thou also listen to me, O mother. I say the truth, O best of all daughters of the snakes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“स्थावर-चर सर्वभूतगळू केळिरि! भुजगोत्तमे! माता! नीनू कूड नानु हेळलिरुव ई सत्यवन्नु केळु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -913,6 +1095,11 @@ Having said these words, the king, deeply afflicted with grief, O monarch, touch
 If this best of men, Jaya, my sire, does not rise up, I shall emaciate my own body, sitting on the field of battle. Having slain my sire, there is no rescue for me (from that dire sin).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ नन्न तंदॆ ई भरतर्षभ जयनु मेलेळदिद्दरॆ इदे रणप्रदेशदल्लि नानु नन्न शरीरवन्नु शोषिसिबिडुत्तेनॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि नोत्तिष्ठति जयः पिता मे नरसत्तमः।  
@@ -936,6 +1123,11 @@ If this best of men, Jaya, my sire, does not rise up, I shall emaciate my own bo
 <details><summary>Ganguli</summary>
 
 Afflicted as I am with the sin of slaying my sire, I shall without doubt have to sink in Hell.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆयन्नु कॊंदिरुव ननगॆ यावुदे रीतिय प्रायश्चित्तवू इल्ल! गुरुवन्नु वधिसिद पापमाडिद नानु निश्चयवागियू नरकवन्ने पडॆयुत्तेनॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -963,6 +1155,11 @@ Afflicted as I am with the sin of slaying my sire, I shall without doubt have to
 By slaying a heroic Kshatriya one becomes cleansed by making a gift of a hundred kine. By slaying my sire, however, so dire has been my sin that my I rescue is impossible.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नूरु गोवुगळन्नु दानमाडुवुदरिंद वीर क्षत्रियनन्नु कॊंद पापदिंद मुक्तनागबहुदु. आदरॆ तंदॆयन्ने कॊंद ई पापवन्नु माडिरुव ननगॆ बिडुगडॆये इल्लवागिदॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वीरं हि क्षत्रियं हत्वा गोशतेन प्रमुच्यते।  
@@ -986,6 +1183,11 @@ By slaying a heroic Kshatriya one becomes cleansed by making a gift of a hundred
 <details><summary>Ganguli</summary>
 
 This Dhananjaya, the son of Pandu, was the one hero endued with mighty energy. Possessed of righteous soul, he was the author of my being. How can I be rescued after having slain him?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडुविन मगनाद ई धनंजयनु अद्वितीयनु. महातेजस्वियु. धर्मात्मनाद ई तंदॆयन्नु कॊंद ननगॆ ऎल्लिय प्रायश्चित्तवु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1013,6 +1215,11 @@ This Dhananjaya, the son of Pandu, was the one hero endued with mighty energy. P
 Having uttered these lamentations, the high-souled son of Dhananjaya, king Vabhruvahana, touched water and became silent, vowing to starve himself to death.' [^g14_14_80_2_n1]
 
 [^g14_14_80_2_n1]: The sense is, that 'grief does not kill; one does not die till one's hour comes. If it were otherwise, I would have died, so heavy is the load of my affliction.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि नृपति धनंजयन मग नृप महामति बभ्रुवाहननु आचमन माडि आमरणांत उपवासव्रतवन्नु कैगॊंडु मौनवागि कुळितनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1047,6 +1254,13 @@ Having uttered these lamentations, the high-souled son of Dhananjaya, king Vabhr
 "Vaisampayana continued, 'When the king of Manipura, that chastiser of foes, afflicted with grief, along with his mother, sat down to starve himself to death, Ulupi then thought of the gem that has the virtue of reviving a dead man.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “परंतप! पितृशोकदिंद मुळुगिहोगिद्द मणिपूरेश्वर नृपतियु आग तायियॊडनॆ प्रायोपवेश माडिदनु.
+
+आग उलूपियु संजीवन मणियन्नु स्मरिसिकॊंडळु. पन्नगगळ परायणवाद आ मणियु कूडले अल्लिगॆ बंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रायोपविष्टे नृपतौ मणिपूरेश्वरे तदा।  
@@ -1074,6 +1288,11 @@ _वैशम्पायनजी कहते हैं—_ शत्रुओ
 The gem, the great refuge of the snakes, thus thought of, came there. The daughter of the prince of snakes taking it up, uttered these words that highly gladdened the combatants standing on the field. 'Rise up, O son. Do not grieve. Jishnu has not been vanquished by thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! आ मणियन्नु हिडिदुकॊंडु नागराजपतिय आ मगळु सैनिकर मनस्सिगॆ आह्लादकरवाद ई मातन्नाडिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं गृहीत्वा तु कौरव्य नागराजपतेः सुता।  
@@ -1097,6 +1316,11 @@ The gem, the great refuge of the snakes, thus thought of, came there. The daught
 <details><summary>Ganguli</summary>
 
 This hero is incapable of being vanquished by men as also by the deities with Vasava himself at their head I have exhibited this illusion, deceiving your senses, for the benefit of this foremost of men, viz., thy illustrious sire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“मगू! ऎद्देळु! शोकिसबेड! जिष्णुवु निन्निंद हतनागलिल्ल. इवनु इंद्रसहितनाद देवतॆगळिगू मनुष्यरिगू अजेयनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1125,6 +1349,11 @@ This hero is incapable of being vanquished by men as also by the deities with Va
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यशस्विनी निन्न ई तंदॆ पुरुषेंद्रनिगॆ प्रियवादुदन्नु माडलोसुग नाने ई मोहिनी ऎंब हॆसरिन मायॆयन्नु प्रदर्शिसिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया तु मोहनी नाम मायैषा सम्प्रदर्शिता।  
@@ -1150,6 +1379,13 @@ This hero is incapable of being vanquished by men as also by the deities with Va
 <details><summary>Ganguli</summary>
 
 O thou of Kuru's race, desirous of ascertaining the prowess of thyself, his son, this slayer of hostile heroes, O king, came here for battling with thee. It was for that reason, O son, that thou wert urged by me to do battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई परवीरह कौरवनु तन्न मगन बलवॆष्टिरबहुदॆंब जिज्ञासॆयिंदले निन्नॊडनॆ संग्रामदल्लि युद्धमाडलु बयसिद्दनु.
+
+प्रभो! पुत्र! आदुदरिंदले नानु निन्नन्नु युद्धक्कागि प्रचोदिसिदॆ! नीनु निन्नन्नु पापियॆंदु स्वल्पवू शंकिसबेकागिल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1187,6 +1423,11 @@ O thou of Kuru's race, desirous of ascertaining the prowess of thyself, his son,
 O puissant king, O son, do not suspect that thou hast committed any, even the least, fault, by accepting his challenge. He is a Rishi, of a mighty soul, eternal and indestructible. O dear son, Sakra himself is incapable of vanquishing him in battle. This celestial gem has been brought by me, O king. It always revives the snakes as often as they die. O puissant king, do thou place this gem on the breast of thy sire. Thou shalt then see the son of Pandu revived.' Thus addressed, the prince who had committed no sin, moved by affection for his sire, then placed that gem on the breast of Pritha's son of immeasurable energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रक! ई पुरुषनु महातेजस्वी ऋषियु. शाश्वतनु मत्तु अव्ययनु. संग्रामदल्लि इवनन्नु शक्रनिगू जयिसलु साध्यविल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिरेष महानात्मा पुराणः शाश्वतोऽक्षरः।  
@@ -1220,6 +1461,13 @@ O puissant king, O son, do not suspect that thou hast committed any, even the le
 After the gem had been placed on his breast; the heroic and puissant Jishnu became revived.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! मृतगॊंड पन्नगेंद्ररन्नु नित्यवू बदुकिसुव ई दिव्य मणियन्नु इगो तरिसिद्देनॆ.
+
+प्रभो! पुत्र! इदन्नु नीनु निन्न तंदॆय ऎदॆय मेलॆ इडु. आग नीनु पुनः पांडव अर्जुननन्नु जीवंतनागि काणुवॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं तु मे मणिर्दिव्यः समानीतो विशाम्पते।  
@@ -1250,6 +1498,12 @@ After the gem had been placed on his breast; the heroic and puissant Jishnu beca
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु पापवन्नॆसगिद्द अमिततेजस्वी बभ्रुवाहननु स्नेहपूर्वकवागि आ मणियन्नु तंदॆ पार्थन ऎदॆयमेलॆ
+इट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स्थापयामास तस्योरसि मणिं तदा।  
@@ -1273,6 +1527,11 @@ After the gem had been placed on his breast; the heroic and puissant Jishnu beca
 <details><summary>Ganguli</summary>
 
 Opening his red eyes he rose up like one who had slept long.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वीर! आ मणियन्नु इट्टॊडनॆये प्रभु जिष्णुवु पुनः जीवितनादनु. मलगिद्दवनु ऎद्देळुवंतॆ तन्न कॆंपु कण्णुगळन्नु ऒरॆसिकॊळ्ळुत्ता अवनु ऎद्दु कुळितनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1300,6 +1559,11 @@ Opening his red eyes he rose up like one who had slept long.
 Beholding his sire, the high-souled hero of great energy, restored to consciousness and quite at his ease, Vabhruvahana worshipped him with reverence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संज्ञॆगळन्नु पडॆदु स्वस्थनागि मेलॆद्द आ महात्म मनस्वी तंदॆयन्नु नोडि बभ्रुवाहननु वंदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुत्थितं महात्मानं लब्धसंज्ञं मनस्विनम्।  
@@ -1323,6 +1587,11 @@ Beholding his sire, the high-souled hero of great energy, restored to consciousn
 <details><summary>Ganguli</summary>
 
 When that tiger among men, O puissant one, awoke from the slumber of death with every auspicious sign of life, the chastiser of Paka rained down celestial flowers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! आ पुरुषव्याघ्र श्रीमंतनु पुनः मेलेळलु संतोषगॊंड पाकशासन इंद्रनु अवन मेलॆ पुण्य दिव्यवृष्टियन्नु सुरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1356,6 +1625,11 @@ When that tiger among men, O puissant one, awoke from the slumber of death with 
 Kettle-drums struck by nobody, produced their music deep as the roar of the cloud. A loud uproar was heard in the welkin consisting of the words--Excellent, Excellent!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारू बारिसदे इद्दरू मेघद ध्वनियल्लि दुंदुभिगळु मॊळगिदवु. आकाशदल्लि “साधु! साधु!” ऎंब महा ध्वनियु केळिबंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनाहता दुन्दुभयो विनेदुर्मेघनिःस्वनाः ।  
@@ -1379,6 +1653,11 @@ Kettle-drums struck by nobody, produced their music deep as the roar of the clou
 <details><summary>Ganguli</summary>
 
 The mighty-armed Dhananjaya, rising up and well-comforted, embraced Vabhruvahana and smelled his head.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहु धनंजयनु समाधानहॊंदि मेलॆद्दु बभ्रुवाहननन्नु आलंगिसि नॆत्तियन्नु आघ्राणिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1406,6 +1685,11 @@ The mighty-armed Dhananjaya, rising up and well-comforted, embraced Vabhruvahana
 He saw sitting at a distance from his son, this latter's mother afflicted with grief, in the company of Ulupi. Dhananjaya asked,--'Why is it that every thing in the field of battle seems to bear the indications of grief, wonder, and joy?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनति दूरदल्लिये उलूपियॊडनॆ शोककर्शितळागि निंतिद्द अवन तायि चित्रांगदॆयन्नू नोडि, धनंजयनु बभ्रुवाहननिगॆ केळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददर्श चापि दूरेऽस्य मातरं शोककर्शिताम्।  
@@ -1429,6 +1713,11 @@ He saw sitting at a distance from his son, this latter's mother afflicted with g
 <details><summary>Ganguli</summary>
 
 If, O slayer of foes, the cause is known to thee, do thou then tell me. Why has thy mother come to the field of battle?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“अमित्रघ्न! ई रणांगणवु शोक-विस्मय-हर्षगळिंद कूडिदंतॆ काणुत्तिदॆ. इदक्कॆ कारणवेनादरू निनगॆ तिळिदिद्दरॆ हेळु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1462,6 +1751,11 @@ If, O slayer of foes, the cause is known to thee, do thou then tell me. Why has 
 Why also has Ulupi, the daughter of the prince of snakes, come here?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न जननियु एकॆ ई रणभूमिगॆ बंदिद्दाळॆ? नागेंद्रन मगळु उलूपियू कूड इल्लिगॆ एकॆ बंदिद्दाळॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जननी च किमर्थं ते रणभूमिमुपागता।  
@@ -1485,6 +1779,11 @@ Why also has Ulupi, the daughter of the prince of snakes, come here?
 <details><summary>Ganguli</summary>
 
 I know that thou hadst fought this battle with me at my own command. I desire to know what the cause is that has brought out the ladies.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न हेळिकॆयंतॆये नम्मिब्बरॊडनॆ युद्धवु नडॆयितु ऎन्नुवुदु ननगॆ तिळिदिदॆ. आदरॆ ई स्त्रीयरु इल्लिगॆ बरलु कारणवेनॆंदु तिळियलु बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1512,6 +1811,11 @@ I know that thou hadst fought this battle with me at my own command. I desire to
 The intelligent ruler of Manipura, thug questioned by Dhananjaya, gratified him by bending his head in reverence, and then said,--'Let Ulupi be questioned.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ केळलु मणिपूरपतियु अर्जुननिगॆ शिरसा नमस्करिसि प्रसन्नगॊळिसि इदन्नु उलूपियल्लि केळि तिळिदुकॊळ्ळबेकॆंदु प्रार्थिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच तथा पृष्टो मणिपूरपतिस्तदा।  
@@ -1521,6 +1825,21 @@ The intelligent ruler of Manipura, thug questioned by Dhananjaya, gratified him 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पिताके इस प्रकार पूछनेपर विद्वान् मणिपुरनरेशने पिताके चरणोंमें सिर रखकर उन्हें प्रसन्न किया और कहा—‘पिताजी! यह वृत्तान्त आप माता उलूपीसे पूछिये’॥६१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अर्जुनप्रत्युज्जीवन ऎन्नुव ऎंभत्तॊंदने अध्यायवु.
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अर्जुनप्रत्युज्जीवन ऎन्नुव ऎंभत्तने अध्यायवु.
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अर्जुनप्रत्युज्जीवन ऎन्नुव ऎप्पत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

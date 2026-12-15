@@ -14,6 +14,11 @@ title_full = "210 विषयसेवनसे हानि, सत्सं�
 
 विषयसेवनसे हानि, सत्संगसे लाभ और ब्राह्मी विद्याका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+रागदोषगळ कुरितु हेळिदुदु (1-11). इप्पत्नाल्कु गुणगळ वर्णनॆ (12-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "210 विषयसेवनसे हानि, सत्सं�
 <details><summary>Ganguli</summary>
 
 "Markandeya continued, 'Hear, O king Yudhishthira what the virtuous fowler, thus interrogated by that Brahmana, said to him in reply. The fowler said, 'Men's minds are at first bent on the acquisition of knowledge. That acquired, O good Brahmana, they indulge in their passions and desires, and for that end, they labour and set about tasks of great magnitude and indulge in much-desired pleasures of beauty, flavour, &c.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “युधिष्ठिर! नराधिप! विप्रन ई मातुगळिगॆ धर्मव्याधनु हेगॆ विप्रनिगॆ उत्तरिसिदनु ऎन्नुवुदन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _मार्कण्डेयजी कहते हैं—_ राजा �
 Then follows fondness, then envy, then avarice and then extinction of all spiritual light. And when men are thus influenced by avarice, and overcome by envy and fondness, their intellect ceases to be guided by righteousness and they practise the very mockery of virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्याधनु हेळिदनु: “द्विजसत्तम! तिळिदुकॊळ्ळुवुदक्कागि मनुष्यरल्लि मॊदलु मनस्सु कार्यगतवागुत्तदॆ. अदन्नु पडॆदनंतर काम, प्रेम, क्रोधगळुंटागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विज्ञानार्थं मनुष्याणां मनः पूर्वं प्रवर्तते।  
@@ -100,6 +115,11 @@ _धर्मव्याधने कहा—_ द्विजश्रेष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु तृप्तिगॊळिसलु महा कर्मगळन्नु माडलागुत्तदॆ. इष्टवाद रूपगंधगळन्नु अभ्यासबलदिंद सेविसलागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तदर्थं यतते कर्म चारभते महत्।  
@@ -124,6 +144,11 @@ _धर्मव्याधने कहा—_ द्विजश्रेष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग रागवु हुट्टुत्तदॆ मत्तु अदर नंतर द्वेष. अनंतर लोभवु हुट्टुत्तदॆ मत्तु अदर नंतर मोह.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -155,6 +180,11 @@ _धर्मव्याधने कहा—_ द्विजश्रेष�
 Practising virtue with hypocrisy, they are content to acquire wealth by dishonourable means with the wealth thus acquired the intelligent principle in them becomes enamoured of those evil ways, and they are filled with a desire to commit sins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोभदिंद आळल्पडुत्तानॆ, रागद्वेषगळिंद पॆट्टु तिन्नुत्तानॆ. बुद्धियु धर्मद कडॆ होगुवुदिल्ल. धर्मदल्लिरुवंतॆ नटिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो लोभाभिभूतस्य रागद्वेषहतस्य च।  
@@ -184,6 +214,11 @@ Practising virtue with hypocrisy, they are content to acquire wealth by dishonou
 <details><summary>Ganguli</summary>
 
 And when, O good Brahmana, their friends and men of wisdom remonstrate with them, they are ready with specious answers, which are neither sound nor convincing.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कपट धर्मदल्लि नडॆयुत्तानॆ. कपटनागि संपत्तन्नु बयसुत्तानॆ. द्विजसत्तम! कपटतनदल्लि संपत्तन्नु गळिसुत्तानॆ. आग बुद्धियु अदरल्लिये रमिसि पापवन्नॆसगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -223,6 +258,11 @@ And when, O good Brahmana, their friends and men of wisdom remonstrate with them
 From their being addicted to evil ways, they are guilty of a threefold sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! स्नेहितरु मत्तु पंडितरु अवनन्नु तडॆदरू अवनु श्रुतिसंबद्धवाद श्रुतियोजितवाद उत्तरवन्ने अवरिगॆ हेळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुहृद्भिर्वार्यमाणश्च पण्डितैश्च द्विजोत्तम ॥ ७ ॥  
@@ -249,6 +289,11 @@ From their being addicted to evil ways, they are guilty of a threefold sin.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राग दोषदिंद अवन अधर्मवु मूरुविधगळल्लि हॆच्चागुत्तदॆ; पापवन्नु योचिसुत्तानॆ, मातनाडुत्तानॆ मत्तु माडुत्तानॆ कूड.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -291,6 +336,11 @@ From their being addicted to evil ways, they are guilty of a threefold sin.
 They commit sin in thought, in word, as also in action.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन अधर्मप्रवृत्तियिंद ऒळ्ळॆय गुणगळु नाशवागुत्तवॆ. अदे नडतॆय पापकर्मिगळु अवन मित्रत्ववन्नु बयसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकशीलैश्च मित्रत्वं भजन्ते पापकर्मिणः।  
@@ -321,6 +371,13 @@ They commit sin in thought, in word, as also in action.
 <details><summary>Ganguli</summary>
 
 They being addicted to wicked ways, all their good qualities die out, and these men of wicked deeds cultivate the friendship of men of similar character, and consequently they suffer misery in this world as well as in the next. The sinful man is of this nature, and now hear of the man of virtue. He discerns these evils by means of his spiritual insight, and is able to discriminate between happiness and misery, and is full of respectful attention to men of virtue, and from practising virtues, his mind becomes inclined to righteousness.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु असुखवन्ने हॊंदुत्तानॆ मत्तु नंतरदल्लि नाशहॊंदुत्तानॆ. पापात्मनु हीगॆये आगुत्तानॆ. ईग धर्मलाभद कुरितु नन्निंद केळु.
+
+यारु तन्न प्रज्ञॆय मूलक ई दोषगळन्नु मॊदले कंडुकॊळ्ळुत्तानो मत्तु सुख दुःखगळेनॆंदु तिळिदिरुवनो अवनु ऒळ्ळॆय जनरॊडनॆ ऒडनाडुत्तानॆ. ऒळ्ळॆय कार्यगळन्नु आरंभिसिदुदरिंद अवन बुद्धियु धर्मद कडॆ नडॆयुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -354,6 +411,11 @@ They being addicted to wicked ways, all their good qualities die out, and these 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “वक्तारने इल्लद सुखकरवाद धर्मद कुरितु नीनु हेळुत्तिरुवॆ. नीनु ओर्व दिव्यदृष्टिय महा ऋषियॆंदे ननगन्निसुत्तदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -390,6 +452,11 @@ _ब्राह्मण बोला—_ धर्मव्याध! तु�
 The Brahmana replied, 'Thou hast given a true exposition of religion which none else is able to expound. Thy spiritual power is great, and thou dost appear to me to be like a great Rishi.' The fowler replied, 'The great Brahmanas are worshipped with the same honours as our ancestors and they are always propitiated with offerings of food before others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्याधनु हेळिदनु: “पितृगळंतॆ महाभाग ब्राह्मणरू सदा मॊदलु आहारक्कॆ अर्हरु. ई लोकदल्लि तिळिदवनु अवरिगॆ तृप्तिकॊडुव कार्यवन्नु कैगॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणा वै महाभागाः पितरोऽग्रभुजः सदा।  
@@ -409,6 +476,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! अवरिगॆ प्रियवादुदु एनॆंदु हेळुत्तेनॆ. ब्राह्मणरिगॆ नमस्करिसि, ब्राह्मी विद्यॆयन्नु नन्निंद केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -446,6 +518,11 @@ _धर्मव्याधने कहा—_ ब्रह्मन्! म�
 Wise men in this world do what is pleasing to them, with all their heart. And I shall, O good Brahmana, describe to thee what is pleasing to them, after having bowed down to Brahmanas as a class.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! यावुदरिंदलू अजेयवागिरुव, ई सर्व विश्व, जगत्तू, महाभूतगळिंद कूडिदॆ. अवुगळिगू मिगिलादुदु बेरॊंदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं विश्वं जगत् सर्वमजय्यं चापि सर्वशः।  
@@ -476,6 +553,11 @@ Wise men in this world do what is pleasing to them, with all their heart. And I 
 Do thou learn from me the Brahmanic philosophy. This whole universe unconquerable everywhere and abounding in great elements, is Brahma, and there is nothing higher than this. The earth, air, water, fire and sky are the great elements. And form, odour, sound, touch and taste are their characteristic properties. These latter too have their properties which are also correlated to each other. And of the three qualities, which are gradually characterised by each, in order of priority is consciousness which is called the mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई महाभूतगळु - आकाश, वायु, अग्नि, नीरु, मत्तु भूमि. अवुगळ गुणगळु - शब्द, स्पर्श, रूप, रस, मत्तु गंध.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाभूतानि खं वायुरग्निरापस्तथा च भूः।  
@@ -501,6 +583,11 @@ Do thou learn from me the Brahmanic philosophy. This whole universe unconquerabl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवॆल्लवुगळल्लि तम्मदे आद प्रत्येक गुणगळिद्दरू, अवु परस्परर गुणगळन्नू हॊंदिवॆ. क्रमवागि प्रतियॊंदरल्लियू अदर हिंदिन मूरु भूतगळ गुणगळू सेरिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामपि गुणाः सर्वे गुणवृत्तिः परस्परम्।  
@@ -525,6 +612,11 @@ Do thou learn from me the Brahmanic philosophy. This whole universe unconquerabl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आरनॆयदु चेतन. इदन्नु मनस्सु ऎंब हॆसरिनिंदलू करॆयुत्तारॆ. एळनॆयदु बुद्धि. अहंकारवु अदर नंतरद्दु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -554,6 +646,11 @@ Do thou learn from me the Brahmanic philosophy. This whole universe unconquerabl
 <details><summary>Ganguli</summary>
 
 The seventh is intelligence and after that comes egoism; and then the five senses, then the soul, then the moral qualities called sattwa, rajas and tamas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळु ऐदु. रज, सत्व मत्तु तमगळु कूड. ई हदिनेळर गुंपु अव्यक्त ऎंदु तिळियल्पट्टिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -592,6 +689,11 @@ The seventh is intelligence and after that comes egoism; and then the five sense
 These seventeen are said to be the unknown or incomprehensible qualities. I have described all this to thee, what else dost thou wish to know?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल इंद्रिय वस्तुगळल्लि, मनस्सु मत्तु बुद्धिगळल्लि हुदुगिरुव व्यक्त मत्तु अव्यक्तगळन्नू सेरि इप्पत्नाल्कु व्यक्त-अव्यक्त गुणगळॆंदु करॆयल्पट्टिदॆ. ई ऎल्लवन्नू निनगॆ हेळिद्देनॆ. इन्नु एनन्नु केळ बयसुत्तीयॆ?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वैरिहेन्द्रियार्थैस्तु व्यक्ताव्यक्तैः सुसंवृतैः ।  
@@ -602,6 +704,11 @@ These seventeen are said to be the unknown or incomprehensible qualities. I have
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पाँच ज्ञानेन्द्रियों तथा मन और बुद्धिके जो व्यक्त और अव्यक्त विषय हैं, जो बुद्धिरूपी गुहामें छिपे रहते हैं, उन्हें सम्मिलित करनेसे चौबीस तत्त्व होते हैं। इन तत्त्वोंका समुदाय ही व्यक्त और अव्यक्तरूप गुण है। (यह सब-का-सब ब्रह्मस्वरूप है।) ब्राह्मण! इस प्रकार ये सब बातें मैंने तुम्हें बतायी हैं, अब और क्या सुनना चाहते हो?॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि मार्कंडेयसमस्या पर्वदल्लि ब्राह्मणवाक्यदल्लि इन्नूराऒंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

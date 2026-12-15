@@ -15,6 +15,11 @@ title_full = "284 अंगदका रावणके पास जाकर �
 अंगदका रावणके पास जाकर रामका संदेश सुनाकर लौटना तथा राक्षसों और वानरोंका घोर संग्राम  
 मार्कण्डेय उवाच
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+रामन रायभारियागि वालिय मग अंगदनु रावणन आस्थानक्कॆ होगि रामन संदेशवन्नु नीडि, अवनिंद तप्पिसिकॊंडु हिंदिरुगिदुदु (1-22). वानर सेनॆयु लंकॆय प्राकारगळन्नु ऒडॆयलु, राक्षसरॊडनॆ अवर युद्ध (23-40).
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -28,6 +33,11 @@ title_full = "284 अंगदका रावणके पास जाकर �
 <details><summary>Ganguli</summary>
 
 "Markandeya said, 'Having quartered his army in those groves abounding with food and water and with fruits and roots, the descendant of Kakutstha began to watch over them with care.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “साकष्टु आहार, नीरु, मत्तु बहळष्टु फलमूलगळिरुव आ वनदल्लि सेनॆयन्निरिसि काकुत्स्थनु अदन्नु विधिवत्तागि परिरक्षिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +75,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 <details><summary>Ganguli</summary>
 
 Ravana, on the other hand, planted in his city many appliances constructed according to the rules of military science.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रावणनू कूड शास्त्रनिर्मितवाद लंकॆयन्नु विधिवत्तागि सुरक्षितवागिसिदनु. स्वाभाविकवागिये अदु दृढ कोटॆ कॊत्तळगळिंद दुराधर्षवागित्तु. मीनु मॊसळॆगळिंद कूडिद्द तुंबा आळवागिरुव नीरिनिंद तुंबिद्द कालुवॆगळिद्दवु. हागॆ एळु दुर्धर्ष कालुवॆगळु खदिरगळिंद माडिद शूलगळिंद रक्षिसल्पट्टिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -120,6 +135,11 @@ And his city, naturally impregnable on account of its strong ramparts and gate-w
 <details><summary>Ganguli</summary>
 
 And the ramparts, heaped with stones, were made impregnable by means of catapults. And the warriors (who guarded the walls) were armed with earthen pots filled with venomous snakes, and with resinous powders of many kinds. And they were also armed with clubs, and fire-brands and arrows and lances and swords and battle-axes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎसॆयुव यंत्रगळिंद, योधर मेल्गच्चुगळिंद, कल्लुबंडॆगळिंद, मत्तु विषभरित सर्पगळु तुंबिद कॊडगळन्नु हॊत्तु निंतिद्द सैनिकरिंद, मुसल, पंजु, उक्किन ईटिगळु, तोमरगळु, खड्गगळु, कॊडलिगळन्नु हिडिद नूरारु योधरिंद, मत्तु जेनिन अंटिनल्लि अद्दिद्द मुद्गरगळिंद रक्षिसल्पट्ट आ कालुवॆगळन्नु दाटलु असाध्यवागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -182,6 +202,11 @@ And they had also Sataghnis and stout maces steeped in wax.
 And at all the gates of the city were planted movable and immovable encampments manned by large numbers of infantry supported by countless elephants and horses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरद्वारदल्लि ऎल्लॆडॆयल्लि निंतिरुव मत्तु चलिसुत्तिरुव सेनॆगळु, मत्तु हलवारु पदातिगळु, हेरळ गज तुरगगळिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरद्वारेषु सर्वेषु गुल्माः स्थावरजङ्गमाः।  
@@ -214,6 +239,13 @@ And at all the gates of the city were planted movable and immovable encampments 
 And Angada, having reached one of the gates of the city, was made known to the Rakshasas. And he entered the town without suspicion or fear. And surrounded by countless Rakshasas, that hero in his beauty looked like the Sun himself in the midst of masses of clouds. And having approached the hero of Pulastya's race in the midst of his counsellors, the eloquent Angada saluted the king and began to deliver Rama's message in these words, 'That descendant of Raghu, O king, who ruleth at Kosala and whose renown hath spread over the whole world, sayeth unto thee these words suited to the occasion. Accept thou that message and act according to it!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अंगदनु लंकॆय द्वार प्रदेशक्कॆ बरलु राक्षसेंद्रनिगॆ तिळिसि एनू चिंतॆयिल्लदे प्रवेशिसिदनु.
+
+आ राक्षस कोटिय मध्यॆ आ सुमहाबलनु मेघमालॆगळिंद सुत्तुवरॆद आदित्यनंतॆ शोभिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अङ्गदस्त्वथ लङ्काया द्वारदेशमुपागतः ।  
@@ -241,6 +273,11 @@ And Angada, having reached one of the gates of the city, was made known to the R
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अमात्यरिंद सुत्तुवरॆयल्पट्टिद्द पौलस्त्यन बळिहोगि आ वाग्मियु रामन संदेशवन्नु हेळलु प्रारंभिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स समासाद्य पौलस्त्यममात्यैरभिसंवृतम् ।  
@@ -266,6 +303,11 @@ And Angada, having reached one of the gates of the city, was made known to the R
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! कोसलेंद्र महायश राघवनु कालक्कॆ तक्कुद्दाद ई मातुगळन्नु निनगॆ कळुहिसिद्दानॆ. अदन्नु आदरिसि अदरंतॆ माडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आह त्वां राघवो राजन् कोसलेन्द्रो महायशाः।  
@@ -289,6 +331,11 @@ And Angada, having reached one of the gates of the city, was made known to the R
 <details><summary>Ganguli</summary>
 
 Provinces and towns, in consequence of their connection with sinful kings incapable of controlling their souls, are themselves polluted and destroyed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अकृतात्मनाद, अन्यायदल्लि निरतनाद राजनन्नु पडॆदु देशगळु मत्तु नगरगळु अवुगळिगॆ बलियागि नाशहॊंदुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -316,6 +363,11 @@ Provinces and towns, in consequence of their connection with sinful kings incapa
 By the violent abduction of Sita, thou alone hast injured me!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सीतॆयन्नु बलात्कारवागि अपहरिसिद अपराधवन्नु नीनॊब्बने माडिद्दीयॆ. आदरॆ इदु अनापराधिगळागिरुव इतरर वधॆयल्लि कॊनॆगॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वयैकेनापराद्धं मे सीतामाहरता बलात्।  
@@ -341,6 +393,13 @@ By the violent abduction of Sita, thou alone hast injured me!
 <details><summary>Ganguli</summary>
 
 Thou, however, wilt become the cause of death to many unoffending persons. Possessed of power and filled with pride, thou hast, before this, slain many Rishis living in the woods, and insulted the very gods. Thou hast slain also many great kings and many weeping women. For those transgressions of thine, retribution is about to overtake thee! I will slay thee with thy counsellors. Fight and show thy courage! O wanderer of the night, behold the power of my bow, although I am but a man!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदक्कू मॊदलु बलदर्पितनाद नीनु वनदल्लि वासिसुत्तिरुव ऋषिगळन्नु हिंसिसिद्दीयॆ मत्तु देवतॆगळन्नू अपमानिसिद्दीयॆ.
+
+राजर्षिगळन्नु कॊंदु रोदिसुत्तिरुव स्त्रीयरन्नु अपहरिसिद्दीयॆ. ईग निन्न आ अन्यायगळ फलवु प्राप्तवागुव समयवु बंदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -373,6 +432,11 @@ Thou, however, wilt become the cause of death to many unoffending persons. Posse
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अमात्यरॊंदिगॆ निन्नन्नु कॊल्लुत्तेनॆ. युद्धमाडि पुरुषनागु. निशाचर! मनुष्यनाद नन्न धनुस्सिन वीर्यवन्नु नोडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्तास्मि त्वां सहामात्यैर्युध्यस्व पुरुषो भव।  
@@ -398,6 +462,11 @@ Thou, however, wilt become the cause of death to many unoffending persons. Posse
 Release Sita, the daughter of Janaka! If thou dost not release her, I shall make the Earth divested of all Rakshasas with my keen-edged arrows!' Hearing these defiant words of the enemy, king Ravana bore them ill, becoming senseless with wrath. And thereupon four Rakshasas skilled in reading every sign of their master, seized Angada like four hawks seizing a tiger. With those Rakshasas, however, holding him fast by his limbs, Angada leaped upwards and alighted on the palace terrace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जानकि सीतॆयन्नु बिडुगडॆ माडु. ऒंदुवेळॆ बिडुगडॆ माडदिद्दरॆ निशित बाणगळिंद नानु लोकदल्लिये राक्षसरिल्लदिरुवंतॆ माडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुच्यतां जानकी सीता न मे मोक्ष्यसि कर्हिचित्।  
@@ -418,6 +487,11 @@ Release Sita, the daughter of Janaka! If thou dost not release her, I shall make
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दूतनु हेळिद ई पौरुष मातुगळन्नु केळि राज रावणनु तडॆयलारदे क्रोधमूर्छितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति तस्य ब्रुवाणस्य दूतस्य परुषं वचः।  
@@ -437,6 +511,11 @@ Release Sita, the daughter of Janaka! If thou dost not release her, I shall make
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवन इंगितवन्नु तिळिद नाल्वरु राक्षस सेवकरु अवन नाल्कु अंगगळन्नु पक्षिगळु हुलियन्नु हिडियुवंतॆ हिडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -461,6 +540,11 @@ Release Sita, the daughter of Janaka! If thou dost not release her, I shall make
 <details><summary>Ganguli</summary>
 
 And as he leaped up with a great force, those wanderers of the night fell down the earth, and bruised by the violence of the fall, had their ribs broken.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अंगदनु आ राक्षसरु अवन अंगगळिगॆ नेताडिकॊंडिरुवागले प्रासादद मेलॆ हारिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -488,6 +572,11 @@ And as he leaped up with a great force, those wanderers of the night fell down t
 And from the golden terrace on which he had alighted, he took a downward leap.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हारिद रभसक्कॆ राक्षसरु नॆलद मेलॆ, पॆट्टन्नु सहिसलारदे हृदयगळु ऒडॆदु, बिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेगेनोत्पततस्तस्य पेतुस्ते रजनीचराः ।  
@@ -511,6 +600,11 @@ And from the golden terrace on which he had alighted, he took a downward leap.
 <details><summary>Ganguli</summary>
 
 And overleaping the walls of Lanka, he alighted to where his comrades were.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरमनॆय मेलिंद पुनः कॆळक्कॆ हारि, लंकॆयन्नु दाटि तन्न सेनॆय समीपक्कॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -544,6 +638,11 @@ And approaching the presence of the lord of Kosala and informing him of everythi
 [^g3_3_282_1_n3]: Lit. be a Purusha (male)! Manhood would not be appropriate in connection with a Rakshasa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कोसलेंद्रनल्लिगॆ होगि अंगदनु नडॆदुदॆल्लवन्नू निवेदिसिदनु. राघवनिंद अभिनंदितनाद आ तेजस्वियु विश्रांतियन्नु पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कोसलेन्द्रमथागम्य सर्वमावेद्य वानरः ।  
@@ -575,6 +674,11 @@ And approaching the presence of the lord of Kosala and informing him of everythi
 The descendant of Raghu then caused the ramparts of Lanka to be broken down by a united attack of all those monkeys endued with the speed of the wind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग रघुनंदननु ऎल्ल वायुवेगद कपिगळ आक्रमणदॊंदिगॆ लंकॆय प्राकारगळन्नु ऒडॆसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वाभिसारेण हरीणां वातरंहसाम्।  
@@ -603,6 +707,11 @@ The descendant of Raghu then caused the ramparts of Lanka to be broken down by a
 <details><summary>Ganguli</summary>
 
 Then Lakshmana, with Vibhishana and the king of the bears marching in the van, blew up the southern gate of the city that was almost impregnable.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लक्ष्मणनु विभीषण मत्तु करडिगळ राजनन्नु मुंदिट्टुकॊंडु दुरासदवागिद्द दक्षिणनगरद्वारवन्नु कित्तुरुळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -639,6 +748,11 @@ Then Lakshmana, with Vibhishana and the king of the bears marching in the van, b
 <details><summary>Ganguli</summary>
 
 Rama then attacked Lanka with a hundred thousand crores of monkeys, all possessed of great skill in battle, and endued with reddish complexions like those of young camels. And those crores of greyish bears with long arms, and legs and huge paws, and generally supporting themselves on their broad haunches, were also urged on to support the attack.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु नूरुसाविर कोटि युद्धशालिगळागिद्द, कुंकुमदष्टु कॆंपागिद्द कपिगळॊडनॆ लंकॆय मेलॆ बिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -697,6 +811,11 @@ Rama then attacked Lanka with a hundred thousand crores of monkeys, all possesse
 And in consequence of those monkeys leaping up and leaping down and leaping in transverse directions, the Sun himself, his bright disc completely shaded, became invisible for the dust they raised.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मेलॆ हारुत्तिद्द, कुप्पळिसुत्तिद्द, कॆळगॆ बीळुत्तिद्द वानररिंद सूर्यने काणुत्तिरलिल्ल मत्तु मेलॆद्द धूळिनिंदागि बॆळके इल्लदंतायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पतद्‌भिः पतद्‌भिश्च निपतद्‌भिश्च वानरैः।  
@@ -730,6 +849,11 @@ And in consequence of those monkeys leaping up and leaping down and leaping in t
 And the citizens of Lanka beheld the wall of their town assume all over a tawny hue, covered by monkeys of complexions yellow as the ears of paddy, and grey as Shirisha flowers, and red as the rising Sun, and white as flax or hemp. And the Rakshasas, O king, with their wives and elders, were struck with wonders at that sight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कोटॆय गोडॆगळु ऎल्लकडॆयिंदलू कपिगळिंद - भत्तद ऎसळुगळंतिद्द, शिरीषकुसुमगळंतिद्द, उदयकालद आदित्यनंतिद्द, बिळियहुल्लिनंतिद्द कपिगळिंद ऎल्लकडॆयिंदलू तुंबिद्द कोटॆयु हळदीबण्णवन्नु तळॆदिद्दुदन्नु नोडि ऎल्लॆडॆयू इद्द राक्षसरु, स्त्रीयरु मत्तु वृद्धरू सेरि, विस्मितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शालिप्रसूनसदृशैः शिरीषकुसुमप्रभैः ।  
@@ -756,6 +880,11 @@ And the citizens of Lanka beheld the wall of their town assume all over a tawny 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु मणिस्थंभगळन्नु, कर्णाट्टशिखरगळन्नु मुरिदरु. यंत्रगळन्नु मुरिदु अवुगळ वेगवन्नु तॆगॆदु ध्वंसमाडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -793,6 +922,11 @@ And the citizens of Lanka beheld the wall of their town assume all over a tawny 
 And the monkey warriors began to pull down pillars made of precious stones and the terraces and tops of palatial mansions. And breaking into fragments the propellers of catapults and other engines, they began to cast them about in all directions. And taking up the Sataghnis along with the discs, the clubs, and stones, they threw them down into the city with great force and loud noise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महाबलरु नूरारु कटुकरन्नु, चक्रगळन्नु, कायुव गोपुरगळन्नु, मत्तु बंडॆगळन्नु तॆगॆदु लंकॆय मध्यक्कॆ ऎसॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिगृह्य शतघ्नीश्च सचक्राः सहुडोपलाः।  
@@ -812,6 +946,11 @@ And the monkey warriors began to pull down pillars made of precious stones and t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्राकारवन्नु कायुत्तिद्द नूरारु निशाचररु कपिगळ आक्रमणक्कॊळगागि ओडि होदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -838,6 +977,11 @@ And the monkey warriors began to pull down pillars made of precious stones and t
 And attacked thus by the monkeys, those Rakshasas that had been placed on the walls to guard them, fled precipitately by hundreds and thousands.
 
 "Then hundreds of thousands of Rakshasas, of terrible mien, and capable of assuming any form at will, came out at the command of the king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग राजन वचनदंतॆ कामरूपिगळाद, विकृताकारराद राक्षसरु नूरुसाविरद गुंपिनल्लि हॊरटु शस्त्रगळ मळॆगरॆदु आ कपिगळन्नु ओडिसि, कोटॆयन्नु बरिदुमाडुवल्लि परम विक्रमवन्नु तोरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -885,6 +1029,11 @@ And attacked thus by the monkeys, those Rakshasas that had been placed on the wa
 And pouring a perfect shower of arrows and driving the denizens of the forest, those warriors, displaying great prowess, adorned the ramparts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षणमात्रदल्लि अवरॆकाळुगळ राशियंतॆ तोरुत्तिद्द, नोडलु भयंकररागिद्द आ राक्षसरु प्राकारवन्नु निर्वानरवन्नागि माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स माषराशिसदृशैर्बभूव क्षणदाचरैः ।  
@@ -908,6 +1057,11 @@ And pouring a perfect shower of arrows and driving the denizens of the forest, t
 <details><summary>Ganguli</summary>
 
 And soon those wanderers of the night, looking like masses of flesh, and of terrible mien, forced the monkeys to leave the walls.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शूलगळिंद अंगगळन्नु कडिदुकॊंडु हलवारु वानरर्षभरु उरुळिदरु. हागॆये तोरणद स्थंभगळिंद तुंडागि राक्षसरू कॆळगुरुळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -938,6 +1092,11 @@ And soon those wanderers of the night, looking like masses of flesh, and of terr
 <details><summary>Ganguli</summary>
 
 And mangled by the enemies' lances, numerous monkey-chiefs fell down from the ramparts, and crushed by the falling columns and gate-ways, numerous Rakshasas also fell down to rise no more. And the monkeys and the brave Rakshasas that commenced to eat up the foe, struggled, seizing one another by the hair, and mangling and tearing one another with their nails and teeth. And the monkeys and the Rakshasas roared and yelled frightfully, and while many of both parties were slain and fell down to rise no more, neither side gave up the contest. And Rama continued all the while to shower a thick downpour of arrows like the very clouds. And the arrows he shot, enveloping Lanka, killed large numbers of Rakshasas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ राक्षस वानररॊडनॆ केशाकेश युद्धवु नडॆयितु. वीररु परस्पररन्नु उगुरु हल्लुगळिंद कित्तु तिन्नुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -976,6 +1135,11 @@ And mangled by the enemies' lances, numerous monkey-chiefs fell down from the ra
 And the son of Sumitra, too, that mighty bowman incapable of being fatigued in battle, naming particular Rakshasas stationed on the ramparts, slew them with his clothyard shafts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎरडू कडॆयवरु कॊनॆयवरॆगू हॊडॆदाडुत्तिद्दरु; वानर राक्षसरु नॆलक्कॆ बिद्दु हतरादरू परस्परर हिडितवन्नु बिट्टिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निष्टनन्तो ह्युभयतस्तत्र वानरराक्षसाः ।  
@@ -1006,6 +1170,11 @@ And the son of Sumitra, too, that mighty bowman incapable of being fatigued in b
 And then the monkey host, having achieved success was withdrawn at the command of Rama, after it had thus pulled down the fortifications of Lanka and made all objects within the city capable of being aimed at by the besieging force."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रामनादरो लंकॆय मेलॆ मोडगळंतॆ शरजालगळिंद मळॆगरॆदनु. अदक्कॆ सिलुकिद राक्षसरु मरणहॊंदिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामस्तु शरजालानि ववर्ष जलदो यथा।  
@@ -1025,6 +1194,11 @@ And then the monkey host, having achieved success was withdrawn at the command o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जितक्लम सौमित्रियू कूड तन्न दृढ धनुस्सिनिंद उक्किन बाणगळन्नु कोटॆय मेलिद्द राक्षसरन्नु हॊडॆदु कॆळगुरुळिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1051,6 +1225,11 @@ And then the monkey host, having achieved success was withdrawn at the command o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग गुरियिट्टु लंकॆयन्नु मुरिदु विजयवन्नु गळिसिद नंतर रामन आज्ञॆयंतॆ सेनॆयु हिंदॆ सरियितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रत्यवहारोऽभूत् सैन्यानां राघवाज्ञया।  
@@ -1060,6 +1239,11 @@ And then the monkey host, having achieved success was withdrawn at the command o
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार लंकामें भीषण मार-काट मचानेके बाद वानरसैनिक लक्ष्यसिद्धिपूर्वक विजय पाकर श्रीरघुनाथजीकी आज्ञासे युद्ध बंद करके शिविरकी ओर लौट गये॥४१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि द्रौपदीहरण पर्वदल्लि रामोपाख्यानदल्लि लंकाप्रवेशदल्लि इन्नूराअरवत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

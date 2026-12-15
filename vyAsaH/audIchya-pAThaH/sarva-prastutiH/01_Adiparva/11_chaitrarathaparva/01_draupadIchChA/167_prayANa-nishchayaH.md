@@ -18,6 +18,11 @@ title_full = "167 कुन्तीकी अपने पुत्रोंस
 
 कुन्तीकी अपने पुत्रोंसे पूछकर पंचालदेशमें जानेकी तैयारी
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुंति मत्तु पांडवरु पांचालनगरिय कडॆ हॊरडुवुदु (1-11).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "167 कुन्तीकी अपने पुत्रोंस
 <details><summary>Ganguli</summary>
 
 (Chaitraratha Parva continued)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु केळिद महारथि कौंतेयरु ऎल्लरू ईटि चुच्चिदंतवरागि अस्वस्थमनस्करादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -79,6 +89,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'Hearing these words of the Brahmana, the sons of Kunti seemed to be, as it were, pierced with darts. Indeed, all those mighty heroes lost their peace of mind. Then the truthful Kunti, beholding all her sons listless and inattentive, addressed Yudhishthira and said, 'We have now lived many nights in the abode of this Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभ्रांतरागि गतचेतसराद मक्कळन्नु नोडि सत्यवादिनी कुंतियु युधिष्ठिरनिगॆ हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कुन्ती सुतान् दृष्ट्वा सर्वांस्तद्‌गतचेतसः।  
@@ -113,6 +128,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“युधिष्ठिर! ई ब्राह्मणन मनॆयल्लिद्दुकॊंडु ई रम्य पुरदल्लि भिक्षॆबेडिकॊंडु नावु बहळ दिनगळन्नु सुखवागि कळॆदिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिररात्रोषिताः स्मेह ब्राह्मणस्य निवेशने।  
@@ -138,6 +158,11 @@ _कुन्ती बोली—_ बेटा! हमलोग यहाँ 
 <details><summary>Ganguli</summary>
 
 We have passed our time pleasantly in this town, living on the alms obtained from many honest and illustrious persons. O oppressor of foes, as we have now seen often and often all the agreeable woods and gardens that are in this part of the country, seeing them again would no longer give any pleasure.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! इल्लिरुव रमणीय वन उपवनगळॆल्लवन्नू पुनः पुनः नोडियागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -167,6 +192,11 @@ We have passed our time pleasantly in this town, living on the alms obtained fro
 O heroic scion of Kuru's race, alms also are not now obtainable here as easily as before.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवुगळन्ने पुनः नोडलु मनस्सागलिक्किल्ल. वीर कुरुनंदन! नमगॆ इल्लि इन्नु भिक्षवू अष्टॊंदु दॊरॆयलिक्किल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनर्द्रष्टुं हि तानीह प्रीणयन्ति न नस्तथा।  
@@ -192,6 +222,11 @@ O heroic scion of Kuru's race, alms also are not now obtainable here as easily a
 <details><summary>Ganguli</summary>
 
 If thou wishest it would be well for us now to go to Panchala; we have not seen that country, it will, no doubt, O hero, prove delightful to us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगु! नीनु ऒप्पिकॊंडरॆ नावु अपूर्वदर्शनवू रमणीयवू आद पांचालरल्लिगॆ होगुवुदु ऒळ्ळॆयदॆनिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -221,6 +256,11 @@ If thou wishest it would be well for us now to go to Panchala; we have not seen 
 O crusher of foes, it hath been heard by us that alms are obtainable in the country of the Panchala, and that Yajnasena, the king thereof, is devoted to Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुकर्शन! पांचालरल्लि सुभिक्षवागिदॆ ऎंदु केळिद्देनॆ. राज यज्ञसेननु ब्रह्मण्य ऎंदू केळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुभिक्षाश्चैव पञ्चालाः श्रूयन्ते शत्रुकर्शन।  
@@ -248,6 +288,11 @@ O crusher of foes, it hath been heard by us that alms are obtainable in the coun
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदे स्थळदल्लि बहळ काल वासमाडुवुदु सरियल्लवॆंदु नन्न अभिप्राय. पुत्र! नीनु ऒप्पिकॊळ्ळुवॆयादरॆ नावु अल्लिगॆ होगुवुदु नमगॆ ऒळ्ळॆयदागुत्तदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -279,6 +324,11 @@ O crusher of foes, it hath been heard by us that alms are obtainable in the coun
 <details><summary>Ganguli</summary>
 
 I am of opinion that it is not good to live long in one place.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “नीनु बयसिद कार्यवु नमगॆ परमहितवागुत्तदॆ. आदरॆ नन्न अनुजरु होगलु बयसुत्तारो इल्लवो गॊत्तिल्ल.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -313,6 +363,11 @@ _युधिष्ठिरने कहा—_ माँ! आप जिस क
 Therefore, O son, if thou likest, it is good for us to go there.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग कुंतियु हॊरडुवुदर कुरितु भीमसेन, अर्जुन मत्तु यमळरिगॆ हेळिदाग, अवरॆल्लरू हागॆये आगलि ऎंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कुन्ती भीमसेनमर्जुनं यमजौ तथा।  
@@ -340,6 +395,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Hearing these words, Yudhishthira said, 'It is our duty to obey thy command, which, besides, must be for our good, I do not, however, know whether my younger brothers are willing to go.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ विप्रनन्नु बीळ्कॊंडु पुत्रर सहित कुंतियु महात्म द्रुपदन रम्य नगरिगॆ हॊरटळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत आमन्त्र्य तं विप्रं कुन्ती राजन् सुतैः सह।  
@@ -349,6 +409,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! तब कुन्तीने उन ब्राह्मणदेवतासे विदा लेकर अपने पुत्रोंके साथ महात्मा द्रुपदकी रमणीय नगरीकी ओर जानेकी तैयारी की॥११॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि चैत्रपर्वदल्लि पांचालदेशयात्रॆयल्लि नूराऐवत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

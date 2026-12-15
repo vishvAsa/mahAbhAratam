@@ -38,6 +38,11 @@ title_full = "001 पाण्डवोंका वनगमन, पुरव�
 
 पाण्डवोंका वनगमन, पुरवासियोंद्वारा उनका अनुगमन और युधिष्ठिरके अनुरोध करनेपर उनमेंसे बहुतोंका लौटना तथा पाण्डवोंका प्रमाणकोटितीर्थमें रात्रिवास
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जनमेजयनु पांडवर वनवासद कुरितु प्रश्निसुवुदु (1-7). पांडवरु हस्तिनापुरदिंद निर्गमिसुवाग पुरजनरु हिंबालिसिदुदु (8-30). युधिष्ठिरनु अवरन्नु हिंदिरुगलु केळिकॊंडनंतर पुरजनरु हिंदिरुगिदुदु (31-38). पांडवरु वनदल्लि मॊदलनॆय रात्रियन्नु कळॆदुदु (39-43).
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -87,6 +92,11 @@ Om! Having bowed down to Narayana, and Nara the foremost of male beings, and the
 "Janamejaya said, 'O thou foremost of regenerate ones, deceitfully defeated at dice by the sons of Dhritarashtra and their counsellors, incensed by those wicked ones that thus brought about a fierce animosity, and addressed in language that was so cruel, what did the Kuru princes, my ancestors--the sons of Pritha--(then) do?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “द्विजसत्तम! ई रीति द्यूतदल्लि सोतु, अमात्यरॊंदिगॆ दुरात्म धार्तराष्ट्ररु माडिद मोसक्कॆ मुनिदु, स्वजररॊंदिगॆ उत्तम वैरवन्नु हुट्टिसिदवर मूदल मातुगळन्नु केळिसिकॊंडु नन्न पूर्व पितामह कौरव पार्थरु एनुमाडिदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं द्यूतजिताः पार्थाः कोपिताश्च दुरात्मभिः।  
@@ -130,6 +140,11 @@ _जनमेजयने पूछा—_ विप्रवर! मन्त�
 How also did the sons of Pritha, equal unto Sakra in prowess, deprived of affluence and suddenly over whelmed with misery, pass their days in the forest? Who followed the steps of those princes plunged in excess of affliction? And how did those high souled ones bear themselves and derive their sustenance, and where did they put up?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऐश्वर्य भ्रष्टरागि ऒम्मिंदॊम्मॆगे महत्तर दुःखवन्नु हॊंदिद, तेजस्सिनल्लि शक्रनन्नु होलुव पार्थरु वनदल्लि समयवन्नु हेगॆ कळॆदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं चैश्वर्यविभ्रष्टाः सहसा दुःखमेयुषः।  
@@ -153,6 +168,11 @@ How also did the sons of Pritha, equal unto Sakra in prowess, deprived of afflue
 <details><summary>Ganguli</summary>
 
 And, O illustrious ascetic and foremost of Brahmanas, how did those twelve years (of exile) of those warriors who were slayers of foes, pass away in the forest? And undeserving of pain, how did that princess, the best of her sex, devoted to her husbands, eminently virtuous, and always speaking the truth, endure that painful exile in the forest?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मत्तु आ महत्तर व्यसनवन्नु हॊंदिद अवरन्नु यारु अनुसरिसिदरु? एनन्नु सेविसुत्तिद्दरु? एनु माडुत्तिद्दरु? आ महात्मरु ऎल्लि वासिसुत्तिद्दरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -185,6 +205,11 @@ And, O illustrious ascetic and foremost of Brahmanas, how did those twelve years
 O thou of ascetic wealth tell me all this in detail, for, O Brahmana, I desire to hear thee narrate the history of those heroes possessed of abundant prowess and lustre.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणश्रेष्ठ! आ महात्म, अरिघाति शूररिगॆ वनदल्लि हन्नॆरडु वरुषगळु हेगॆ कळॆदवु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं च द्वादश समा वने तेषां महामुने।  
@@ -212,6 +237,11 @@ O thou of ascetic wealth tell me all this in detail, for, O Brahmana, I desire t
 Truly my curiosity is great.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मत्तु सर्व स्त्रीयरल्लि श्रेष्ठळाद पतिव्रतॆ, महाभागॆ, सततवू सत्यवादिनि, दुःखक्कॆ अनर्ह आ राजपुत्रियु ई दारुण वनवासवन्नु हेगॆ कळॆदळु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं च राजपुत्री सा प्रवरा सर्वयोषिताम्।  
@@ -233,6 +263,11 @@ Truly my curiosity is great.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तपोधन! ई ऎल्लवन्नू विस्तारवागि हेळु. विप्र! भूरिद्रविणतेजसर चरित्रॆयन्नु निन्निंद केळलु बयसुत्तेनॆ. ननगॆ इदरल्लि बहळ कुतूहलविदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +299,11 @@ Truly my curiosity is great.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई रीति द्यूतदल्लि सोत पार्थरु दुरात्म धार्तराष्ट्ररु मत्तु अवर अमात्यरॊंदिगॆ कुपितगॊंडु गजसाह्वयदिंद निर्गमिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं द्यूतजिताः पार्थाः कोपिताश्च दुरात्मभिः।  
@@ -294,6 +334,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 "Vaisampayana said, 'Thus defeated at dice and incensed by the wicked sons of Dhritarashtra and their counsellors, the sons of Pritha set out from Hastinapura. And issuing through Vardhamana gate of the city, the Pandavas bearing their weapons and accompanied by Draupadi set out in a northernly direction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु वर्धमान द्वारदिंद हॊरबंदु कृष्णॆयन्नॊडगॊंडु शस्त्रधारिगळागि उत्ताराभिमुखवागि हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्धमानपुरद्वारादभिनिष्क्रम्य पाण्डवाः ।  
@@ -322,6 +367,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 <details><summary>Ganguli</summary>
 
 Indrasena and others, with servants numbering altogether fourteen, with their wives, followed them on swift cars.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रसेनादि अवर सेवकरु, ऒट्टु हदिनाल्कु मंदि, तम्म पत्नियरॊन्नॊडगूडि शीघ्र रथगळल्लि अवरन्नु हिंबालिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -359,6 +409,11 @@ Indrasena and others, with servants numbering altogether fourteen, with their wi
 <details><summary>Ganguli</summary>
 
 And the citizens learning of their departure became overwhelmed with sorrow, and began to censure Bhishma and Vidura and Drona and Gautama. And having met together they thus addressed one another fearlessly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु हॊरडुत्तिरुवुदन्नु तिळिद पौरजनरु शोकपीडितरागि भीष्म, विदुर, द्रोण मत्तु गौतमरन्नु निंदिसुत्ता गुंपुगूडि परस्पररल्लि निर्भयरागि मातनाडतॊडगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -399,6 +454,11 @@ And the citizens learning of their departure became overwhelmed with sorrow, and
 'Alas, our families, we ourselves, and our homes are all gone, when the wicked Duryodhana, backed by the son of Suvala, by Karna and Dussasana, aspireth to this kingdom. And, Oh, our families, our (ancestral) usages, our virtue and prosperity, are all doomed where this sinful wretch supported by wretches as sinful aspireth to the kingdom! And, Oh, how can happiness be there where these are not! Duryodhana beareth malice towards all superiors, hath taken leave of good conduct, and quarreleth with those that are near to him in blood. Covetous and vain and mean, he is cruel by nature. The whole earth is doomed when Duryodhana becometh its ruler.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पापि दुर्योधननु सौबलनिंद प्रोत्साहगॊंडु, कर्ण दुःशासनरिंदॊडगूडि राज्यवन्नु कबळिसलु योचिसिदरॆ ई कुलवू, नावू मत्तु नम्म मनॆ इवु यावुवू सुरक्षितवल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेदमस्ति कुलं सर्वं न वयं न च नो गृहाः॥१३॥  
@@ -429,6 +489,11 @@ _पुरवासी बोले—_ अहो! हमारा यह सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पापिगळ सहायदिंद आ पापियु राज्यवन्नु पडॆदरॆ कुलवू इरुवुदिल्ल, आचारवू इरुवुदिल्ल, धर्मवू इरुवुदिल्ल, सुखवादरू हेगिद्दीतु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तत् कुलं न चाचारो न धर्मोऽर्थः कुतः सुखम्।  
@@ -448,6 +513,11 @@ _पुरवासी बोले—_ अहो! हमारा यह सम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु गुरुद्वेषि, आचार मत्तु सुहृज्जनरन्नु बिट्टवनु. अवनु संपत्तिन दुरासि, अभिमानि, नीच मत्तु स्वभावदल्लि क्रूरि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -474,6 +544,11 @@ _पुरवासी बोले—_ अहो! हमारा यह सम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु राजनाद ई भूमियु श्रेष्ठवल्ल. नावॆल्लरू पांडवरु ऎल्लि होगुत्तारो अल्लिगे होगुवुदु ऒळ्ळॆयदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेयमस्ति मही कृत्स्ना यत्र दुर्योधनो नृपः।  
@@ -497,6 +572,11 @@ _पुरवासी बोले—_ अहो! हमारा यह सम
 <details><summary>Ganguli</summary>
 
 Thither, therefore, let us proceed whither the merciful and high-minded sons of Pandu with passions under control and victorious over foes, and possessed of modesty and renown, and devoted to pious practices, repair!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु अनुकंपिगळु, महात्मरु, शतृगळन्नू इंद्रियगळन्नू गॆद्दवरु, विनीतरु, कीर्तिवंतरु मत्तु धर्माचार परायणरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -534,6 +614,11 @@ Thither, therefore, let us proceed whither the merciful and high-minded sons of 
 "Vaisampayana said, 'And saying this, the citizens went after the Pandavas, and having met them, they all, with joined hands, thus addressed the sons of Kunti and Madri.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति मातनाडिकॊळ्ळुत्ता, ऎल्लरू ऒट्टुगूडि पांडवरल्लिगॆ होगि अंजलीबद्धरागि आ कुंती-माद्रि नंदनरल्लि केळिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वानुजग्मुस्ते पाण्डवांस्तान् समेत्य च।  
@@ -564,6 +649,11 @@ _वैशम्पायनजी कहते हैं—_ ऐसा कह�
 'Blest be ye! Where will ye go, leaving us in grief?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“निमगॆ मंगळवागलि! निम्म दुःखदल्लि भागिगळाद नम्मन्नु तॊरॆदु ऎल्लि होगुत्तिद्दीरि? नीवु ऎल्लि होगुत्तीरो अल्लिगॆ नावू बरुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्व गमिष्यथ भद्रं वस्त्यक्त्वास्मान् दुःखभागिनः।  
@@ -589,6 +679,13 @@ _वैशम्पायनजी कहते हैं—_ ऐसा कह�
 <details><summary>Ganguli</summary>
 
 We will follow you whithersoever ye will go! Surely have we been distressed upon learning that ye have been deceitfully vanquished by relentless enemies! It behoveth you not to forsake us that are your loving subjects and devoted friends always seeking your welfare and employed in doing what is agreeable to you!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दयवन्ने बिट्ट शत्रुगळिंद अधर्मपूर्वकवागि नीनु गॆल्लल्पट्टॆ ऎंदु केळि नावॆल्लरू तुंबा उद्विग्नरागिद्देवॆ.
+
+भक्तानुरग! सदा प्रियहित रत! सुहृदय! नम्मन्नु कुराजनिंद आळल्पडुव राज्यदल्लि विनाशहॊंदलु सर्वथा बिडबेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -631,6 +728,11 @@ We will follow you whithersoever ye will go! Surely have we been distressed upon
 We desire not to be overwhelmed in certain destruction living in the dominions of the Kuru king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभरे! गुण-दोषगळ संसर्गदिंद शुभाशुभगळु हेगॆ आगुत्तवॆ ऎन्नुवुदन्नु केळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रूयतां चाभिधास्यामो गुणदोषान् नरर्षभाः।  
@@ -650,6 +752,11 @@ We desire not to be overwhelmed in certain destruction living in the dominions o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुगंधवु हेगॆ वस्त्रवन्नु सुहासयुक्तवन्नागि माडुत्तदॆयो, मळॆ, तिल, मत्तु पुष्पगळु भूमियन्नु हेगॆ सुगंधयुक्तवनागि माडुत्तवॆयो हागॆ संसर्गदिंद ऒळ्ळॆयदागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -676,6 +783,11 @@ We desire not to be overwhelmed in certain destruction living in the dominions o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मूढर सहवासवे मोहजालद मूल मत्तु साधुसमागमवु धर्मद मूल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मोहजालस्य योनिर्हि मूढैरेव समागमः।  
@@ -695,6 +807,11 @@ We desire not to be overwhelmed in certain destruction living in the dominions o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आद्दरिंदले शमपरायणरु प्राज्ञर, वृद्धर, सुस्वभाविगळ, तपस्विगळ मत्तु ऒळ्ळॆयवर जॊतॆ संसर्गमाडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -721,6 +838,13 @@ We desire not to be overwhelmed in certain destruction living in the dominions o
 <details><summary>Ganguli</summary>
 
 Ye bulls among men, listen as we indicate the merits and demerits springing respectively from association with what is good and bad!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यार कुल, विद्यॆ, मत्तु कर्मगळु उत्तमवो अवरन्नु सेविसबेकु. अवर समागमवु शास्त्रगळिगिंतलू श्रेष्ठवादद्दु.
+
+पापिगळ उपसेवनॆयिंद पापवन्नु हेगो हागॆ याव क्रियॆगळन्नु माडदिद्दरू पुण्यशील साधुगळ उपसेवनॆयिंद पुण्यवन्नु हॊंदुत्तेवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -760,6 +884,11 @@ Ye bulls among men, listen as we indicate the merits and demerits springing resp
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+असत्यरन्नु नोडुवुदरिंद, मुट्टुवुदरिंद मत्तु अवरॊंदिगॆ कुळितुकॊळ्ळुवुदरिंद धर्माचारि मानवरु तम्मन्नु तावे कीळुमाडिकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असतां दर्शनात् स्पर्शात् संजल्पाच्च सहासनात्।  
@@ -784,6 +913,11 @@ Ye bulls among men, listen as we indicate the merits and demerits springing resp
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धियू कूड नीचर समागमदिंद कॆळहोगुत्तदॆ, मद्यमर समागमदिंद मद्यमवागिरुत्तदॆ मत्तु श्रेष्ठर समागमदिंद उत्तमस्थितियन्नु हॊंदुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -811,6 +945,11 @@ Ye bulls among men, listen as we indicate the merits and demerits springing resp
 As cloth, water, the ground, and sesame seeds are perfumed by association with flowers, even so are qualities ever the product of association. Verily association with fools produceth an illusion that entangleth the mind, as daily communion with the good and the wise leadeth to the practice of virtue. Therefore, they that desire emancipation should associate with those that are wise and old and honest and pure in conduct and possessed of ascetic merit. They should be waited upon whose triple possessions, viz., knowledge (of the Vedas), origin and acts, are all pure, and association with them is even superior to (the study of the) scriptures. Devoid of the religious acts as we are, we shall yet reap religious merit by association with the righteous, as we should come by sin by waiting upon the sinful. The very sight and touch of the dishonest, and converse and association with them; cause diminution of virtue, and men (that are doomed to these), never attain purity of mind. Association with the base impaireth the understanding, as, indeed, with the indifferent maketh it indifferent, while communion with the good ever exalteth it. All those attributes which are spoken of in the world as the sources of religious merit, of worldly prosperity and sensual pleasures, which are regarded by the people, extolled in the Vedas, and approved by the well-behaved, exist in you, separately and jointly! Therefore, desirous of our own welfare, we wish to live amongst you who possess those attributes!
 
 "Yudhishthira said, 'Blessed are we since the people with the Brahmanas at their head, moved by affection and compassion credit us with merits we have not. I, however, with my brothers, would ask all of you to do one thing. Ye should not, through affection and pity for us, act otherwise!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शिष्टसम्मत, वेदोक्त, लोकाचारगळिंद हुट्टुव याव गुणगळिंद धर्म-काम-अर्थगळु संभविसुत्तवॆयॆंदु लोकदल्लि कीर्तितवागिवॆयो आ ऎल्ल सद्गुणगळू समनागि इरुव गुणवंत निम्म मद्यदल्लि वासिसलु नम्म श्रेयोकांक्षिगळाद नावु इच्चिसुत्तेवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -876,6 +1015,11 @@ As cloth, water, the ground, and sesame seeds are perfumed by association with f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “ब्राह्मणप्रमुख प्रजॆगळु नम्म मेलिन स्नेह-करुणॆगळिंद भावितरागि नम्मल्लि इल्लदे इरुव गुणगळ कुरितु हेळुत्तारॆंदरॆ नावु धन्यरादॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धन्या वयं यदस्माकं स्नेहकारुण्ययन्त्रिताः।  
@@ -900,6 +1044,11 @@ _युधिष्ठिरने कहा—_ हमलोग धन्य �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आद्दरिंद नम्म मेलिन स्नेह अनुकंपगळिंदागि अन्यथा कार्यवन्नु माडबेडि ऎंदु भ्रातृसहितनागि निम्मॆल्लरल्लि विज्ञापिसिकॊळ्ळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -931,6 +1080,11 @@ _युधिष्ठिरने कहा—_ हमलोग धन्य �
 Our grandfather Bhishma, the king (Dhritarashtra), Vidura, my mother and most of my well-wishers, are all in the city of Hastinapura.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्म पितामह, राज, विदुर, नम्म जननि मत्तु इतर सुहृज्जनरु ई नागसाह्वय नगरदल्लि इद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मः पितामहो राजा विदुरो जननी च मे।  
@@ -950,6 +1104,11 @@ Our grandfather Bhishma, the king (Dhritarashtra), Vidura, my mother and most of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नम्म हितक्कागि नीवॆल्लरू सेरि शोकसंतापविह्वलराद अवरन्नु पालिसलु प्रयत्निसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -981,6 +1140,11 @@ Our grandfather Bhishma, the king (Dhritarashtra), Vidura, my mother and most of
 Therefore, if ye are minded to seek our welfare, cherish ye them with care, uniting together as they are overwhelmed with sorrow and afflictions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दूर बंदिद्दीरि. हिंदुरिगिरि. पुनः भेटियागुत्तेवॆ ऎंदु प्रतिज्ञॆ माडुत्तेनॆ. निम्म स्नेहान्वित मनस्सन्नु निम्मल्लि इट्टुहोगुत्तिरुव स्वजनरकडॆ तिरुगिसि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवर्ततागता दूरं समागमनशापिताः ।  
@@ -1005,6 +1169,11 @@ Therefore, if ye are minded to seek our welfare, cherish ye them with care, unit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदॊंदु कार्यवु ईग नन्न हृदयदल्लि मुख्यवागि उळिदुकॊंडिदॆ. ई सुकृत्यदिंद नानु संतुष्टनागुत्तेनॆ मत्तु ननगॆ सत्कारवादंथागुत्तदॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1031,6 +1200,11 @@ Therefore, if ye are minded to seek our welfare, cherish ye them with care, unit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई रीति धर्मराजनिंद हिंदॆ कळुहिसल्पट्ट प्रजॆगळॆल्लरू दुःखितरागि “हा राज!” ऎंदु घोर आर्तस्वरदल्लि कूगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथानुमन्त्रितास्तेन धर्मराजेन ताः प्रजाः।  
@@ -1054,6 +1228,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Grieved at our departure, ye have come far! Go ye back, and let your hearts be directed with tenderness towards the relatives I entrust to you as pledges! This, of all others, is the one act upon which my heart is set, and by doing this ye would give me great satisfaction and pay me your best regards!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवरन्नु भेटिमाडि, पार्थर गुणगळन्नु संस्मरिसुत्ता, दुःखार्तरागि, स्वल्पवू मनस्सिल्लदे हिंदिरुगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1086,6 +1265,11 @@ Grieved at our departure, ye have come far! Go ye back, and let your hearts be d
 "Vaisampayana continued, 'Thus exhorted by Yudhishthira the just, the people in a body set up a loud wail exclaiming,--Alas, O king!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरजनरु हिंदिरुगिद नंतर पांडवरु रथगळन्नेरि जाह्नवीतीरदल्लि प्रमाण ऎंब हॆसरिन आलद महा वृक्षवॊंदन्नु तलुपिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवृत्तेषु तु पौरेषु रथानास्थाय पाण्डवाः।  
@@ -1111,6 +1295,11 @@ Grieved at our departure, ye have come far! Go ye back, and let your hearts be d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दिवसविडी प्रयाणमाडि वटवन्नु तलुपि, वीर पांडवरु दुःखाकर्षितरागि शुचि सलिल नीरन्नु मात्र कुडिदु रात्रियन्नु अल्लिये कळॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तं दिवसशेषेण वटं गत्वा तु पाण्डवाः।  
@@ -1135,6 +1324,11 @@ Grieved at our departure, ye have come far! Go ye back, and let your hearts be d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवर मेलिन स्नेहदिंदागि कॆलवु द्विजरु अग्नियॊंदिगॆ अथवा अग्नियिल्लदे शिष्यगण बांधवरॊडगूडि अवरन्नु अल्लियवरॆगू हिंबालिसिद्दरु. आ ब्रह्मवादिगळिंद परिवृत राजनु कंगॊळिसुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1198,6 +1392,11 @@ And afflicted and overwhelmed with sorrow on remembering the virtues of Pritha's
 And surrounded by those utterers of Brahma, the king shone resplendent in their midst. And that evening, at once beautiful and terrible, those Brahmanas having lighted their (sacred) fires, began to chant the Vedas and hold mutual converse.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रम्यवू दारुणवू आद मुहूर्तदल्लि अवरवर अग्निगळन्नु हॊरतंदरु मत्तु ब्रह्मघोशदॊंदिगॆ चर्चॆयु प्रारंभवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां प्रादुष्कृताग्नीनां मुहुर्ते रम्यदारुणे।  
@@ -1234,6 +1433,11 @@ And surrounded by those utterers of Brahma, the king shone resplendent in their 
 And those foremost of Brahmanas, with swan-sweet voices spent the night, comforting that best of Kurus--the king."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हंसगळंतॆ मधुरस्वरगळल्लि विप्राग्ररॆल्लरू कुरुश्रेष्ठ राजनिगॆ आश्वासनॆ नीडुत्तिरलु ऎल्लरू रात्रियन्नु कळॆदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजानं तु कुरुश्रेष्ठं ते हंसमधुरस्वराः।  
@@ -1243,6 +1447,11 @@ And those foremost of Brahmanas, with swan-sweet voices spent the night, comfort
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 हंसके समान मधुर स्वरमें बोलनेवाले उन श्रेष्ठ ब्राह्मणोंने कुरुकुलरत्न राजा युधिष्ठिरको आश्वासन देते हुए सारी रात उनका मनोरंजन किया॥४६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि अरण्यकपर्वदल्लि पौरप्रत्यागमन ऎन्नुव मॊदलनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

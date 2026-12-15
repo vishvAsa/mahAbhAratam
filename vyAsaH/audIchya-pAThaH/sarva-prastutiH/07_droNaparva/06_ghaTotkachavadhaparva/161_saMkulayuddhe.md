@@ -14,6 +14,11 @@ title_full = "161 भीमसेन और अर्जुनका आक्�
 
 भीमसेन और अर्जुनका आक्रमण और कौरव-सेनाका पलायन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननु कौरव सेनॆयन्नु पलायनगॊळिसिदुदु (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "161 भीमसेन और अर्जुनका आक्�
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Then king Yudhishthira, and Bhimasena, the son of Pandu, O monarch, encompassed Drona's son on all sides.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “महाराज! आग युधिष्ठिरनू पांडव भीमसेननू द्रोणपुत्रनन्नु ऎल्लकडॆगळिंद मुत्तिगॆ हाकिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 Seeing this, king Duryodhana, aided by Bharadwaja's son, rushed against the Pandavas in that encounter. Then commenced a battle that was fierce and terrific, enhancing the fears of the timid.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजा दुर्योधननु भारद्वाजनिंद सुत्तुवरॆयल्पट्टु पांडवरन्नु आक्रमणिसिदनु. महाराज! आग रणदल्लि हेडिगळ भयवन्नु हॆच्चिसुव घोररूपद युद्धवु नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनो राजा भारद्वाजेन संवृतः।  
@@ -102,6 +117,11 @@ Seeing this, king Duryodhana, aided by Bharadwaja's son, rushed against the Pand
 <details><summary>Ganguli</summary>
 
 Yudhishthira, in wrath began to despatch vast numbers of Amvashthas, Malavas, Vangas, Sivis, and Trigartas, to the domain of the dead.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्रुद्ध युधिष्ठिरनु अंबष्ठरन्नू, मालवरन्नू, वंगरन्नू, शिबिगळन्नू, तैगर्तर गणगळन्नू मृत्युलोकक्कॆ कळुहिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -135,6 +155,11 @@ Yudhishthira, in wrath began to despatch vast numbers of Amvashthas, Malavas, Va
 Bhima also, mangling the Abhishahas, the Surasenas, and other Kshatriyas difficult to defeat in battle, made the earth miry with blood.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमनु अभीषाहरन्नू, शूरसेनरन्नू, युद्धदुर्मद क्षत्रियरन्नू संहरिसि पृथ्वियन्नु रक्त मांसगळिंद तोयिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभीषाहान् शूरसेनान् क्षत्रियान् युद्धदुर्मदान् ॥ ४ ॥  
@@ -166,6 +191,11 @@ Bhima also, mangling the Abhishahas, the Surasenas, and other Kshatriyas difficu
 The diademdecked (Arjuna) of white steeds despatched, O king, the Yaudheyas, the Mountaineers, the Madrakas, and the Malavas also, to the regions of the dead. Forcibly struck with swiftly-coursing shafts, elephants began to fall down on the earth like double-crested hills.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+किरीटियु युद्धदल्लि निशित शरगळिंद यौधेयरन्नू, अट्टराजरन्नू, मत्तु मद्रक गणगळन्नू मृत्युलोकक्कॆ कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यौधेयानद्रिजान् राजन् मद्रकान्मालवानपि ॥ ५ ॥  
@@ -191,6 +221,11 @@ The diademdecked (Arjuna) of white steeds despatched, O king, the Yaudheyas, the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वेगवागि होगुत्तिरुव नाराचगळिंद गाडवागि पीडित आनॆगळु ऎरडु शृंगगळुळ्ळ पर्वतगळंतॆ भूमिय मेलॆ बिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -221,6 +256,11 @@ The diademdecked (Arjuna) of white steeds despatched, O king, the Yaudheyas, the
 <details><summary>Ganguli</summary>
 
 Strewn with the lopped-off trunks elephants that still moved in convulsions, the earth seemed as if covered with moving snakes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कत्तरिसल्पट्टु अल्लल्लि बिद्दु विलविल ऒद्दाडुत्तिद्द आनॆगळ सॊंडिलुगळिंद तुंबिद रणभूमियु हरिदुहोगुत्तिद्द सर्पगळिंद तुंबिकॊंडिदॆयो ऎंबंतॆ काणुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -254,6 +294,11 @@ Strewn with the lopped-off trunks elephants that still moved in convulsions, the
 Covered with the fallen umbrellas of kings that were adorned with gold, the field of battle looked resplendent like the firmament at the end of the Yuga bespangled with suns, moons and stars.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तुंडागि कॆळगॆ बिद्दिद्द कनक चित्रगळिंद अलंकृतगॊंडिद्द राजर चत्रगळिंद भूमियु युगांतदल्लि सूर्य चंद्र मत्तु इतर ग्रहगळु चॆल्लिद आकाशदंतॆ तोरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षिप्तैः कनकचित्रैश्च नृपच्छत्रैः क्षितिर्बभौ ॥ ८ ॥  
@@ -283,6 +328,11 @@ Covered with the fallen umbrellas of kings that were adorned with gold, the fiel
 <details><summary>Ganguli</summary>
 
 About this time a fierce uproar arose near Drona's car, in the midst of which could be heard the words, 'Slay', 'Strike fearlessly', 'Pierce', 'cut in pieces'.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शोणिताश्व द्रोणन रथद बळि “भयविल्लदे संहरिसि! हॊडॆयिरि! बाणगळिंद कत्तरिसिरि!” ऎंब तुमुल कूगुगळु केळिबंदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -316,6 +366,11 @@ About this time a fierce uproar arose near Drona's car, in the midst of which co
 Drona, however, filled with rage, began to destroy by means of the Vayavya weapon the foes about him, like a mighty tempest destroying gathering masses of clouds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणनादरो संयुगदल्लि परम क्रुद्धनागि वायव्यास्त्रदिंद असाध्य चंडमारुतवु मेघगळन्नु चदुरिसुवंतॆ शत्रुसेनॆयन्नु ध्वंसगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणस्तु परमक्रुद्धो वायव्यास्त्रेण संयुगे ॥ १० ॥  
@@ -347,6 +402,11 @@ Drona, however, filled with rage, began to destroy by means of the Vayavya weapo
 Thus treated by Drona, the Panchalas fled away, from fear, in the very sight to Bhimasena and the high-souled Partha. Then the diadem-decked (Arjuna) and Bhimasena soon checked the flight of their troops and accompanied by a large car-force attacked the vast force of Drona.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमसेन मत्तु महात्म पार्थरु नोडुत्तिद्दंतॆये द्रोणनिंद संहरिसल्पडुत्तिद्द पांचालरु भयदिंद पलायनगैदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते हन्यमाना द्रोणेन पञ्चालाः प्राद्रवन् भयात् ॥ ११ ॥  
@@ -372,6 +432,11 @@ Thus treated by Drona, the Panchalas fled away, from fear, in the very sight to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग तक्षणवे किरीटी मत्तु भीमरु दॊड्ड रथसैन्यदॊंदिगॆ निन्न सेनॆयन्नु हिडिदु आक्रमणिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +469,13 @@ Thus treated by Drona, the Panchalas fled away, from fear, in the very sight to 
 <details><summary>Ganguli</summary>
 
 Vibhatsu attacking the right and Vrikodara the left, they both poured on Bharadwaja's son two dense showers of arrows. The mighty car-warriors among the Srinjayas and the Panchalas, with the Matsyas and the Somakas, O king, followed the two brothers thus engaged (in that encounter with Drona). Similarly, many foremost of car-warriors, skilled in smiting, belonging to thy son, accompanied by a large force, proceeded towards Drona's car (for supporting the latter).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎडगडॆयिंद बीभत्सुवू बलगडॆयिंद वृकोदरनू महा शरसमूहगळन्नु भारद्वाजन मेलॆ सुरिसिदरु.
+
+महाराज! आग अवरिब्बरन्नू सृंजयरु, महारथ पांचालरु, सोमकरॊंदिगॆ मत्स्यरु अनुसरिसि होदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -441,6 +513,11 @@ Vibhatsu attacking the right and Vrikodara the left, they both poured on Bharadw
 Then the Bharata host, slaughtered by the diadem-decked (Arjuna) and overcome with and afflicted by the darkness, began to break.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये रथोदार प्रहारि निन्न पुत्ररू कूड महा सेनॆयॊंदिगॆ द्रोणन रथद कडॆ बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव तव पुत्रस्य रथोदाराः प्रहारिणः ॥ १५ ॥  
@@ -466,6 +543,11 @@ Then the Bharata host, slaughtered by the diadem-decked (Arjuna) and overcome wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग किरीटियिंद संहरिसल्पडुत्तिद्द आ भारती सेनॆयु निद्रॆ मत्तु कत्तलॆगळिंदागि पुनः भग्नवागि होयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -496,6 +578,11 @@ Then the Bharata host, slaughtered by the diadem-decked (Arjuna) and overcome wi
 <details><summary>Ganguli</summary>
 
 Thy son himself, and Drona, both endevoured to rally them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! ओडिहोगुत्तिद्दवरन्नु द्रोण मत्तु स्वयं निन्न मगनु तडॆयलु प्रयत्निसिदरू आ योधरन्नु तडॆयलु अवरु शक्यरागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -529,6 +616,11 @@ Thy son himself, and Drona, both endevoured to rally them.
 Thy troops, however, O king, could not be checked in their flight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडुपुत्रन शरगळिंद इरियल्पडुत्तिद्द आ महासेनॆयु कत्तलॆयिंद आवरिसल्पट्टिद्द आ लोकदल्लि सर्वतोमुखियागि ओडिहोयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा पाण्डुपुत्रस्य शरैर्दीर्यमाणा महाचमूः ॥ १८ ॥  
@@ -560,6 +652,11 @@ Thy troops, however, O king, could not be checked in their flight.
 Indeed, that vast host, slaughtered by the shafts of Pandu's son, began to fly away in all directions in that hour when the world was enveloped with gloom. Many kings, abandoning the animals and vehicles they rode, fled away on all sides, O monarch, overwhelmed with fear'."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! कॆलवु नराधिपरु नूरारु वाहनगळन्नु अल्लिये बिट्टु भयाविष्टरागि ऎल्लकडॆ ओडिहोदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्सृज्य शतशो वाहांस्तत्र केचिन्नराधिपाः।  
@@ -569,6 +666,11 @@ Indeed, that vast host, slaughtered by the shafts of Pandu's son, began to fly a
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज! कुछ नरेश, जो सैकड़ोंकी संख्यामें थे, अपने वाहनोंको वहीं छोड़कर भयसे व्याकुल हो सब ओर भाग गये॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि घटोत्कचवध पर्वदल्लि रात्रियुद्धे संकुलयुद्ध ऎन्नुव नूरामूवत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "238 दुर्योधनके द्वारा कर्ण
 
 दुर्योधनके द्वारा कर्ण और शकुनिकी मन्त्रणा स्वीकार करना तथा कर्ण आदिका घोषयात्राको निमित्त बनाकर द्वैतवनमें जानेके लिये धृतराष्ट्रसे आज्ञा लेने जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवरिरुवल्लिगॆ होगलु तनगॆ अनुज्ञॆयु खंडितवागियू दॊरॆयुवुदिल्लवॆंदु दुर्योधननु हेळलु (1-16), कर्णनु घोषयात्रॆय नॆपदल्लि होगबहुदॆंदु सूचिसुवुदु (17-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "238 दुर्योधनके द्वारा कर्ण
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Having heard these words of Karna, king Duryodhana became highly pleased.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कर्णन मातन्नु केळि राजा दुर्योधननु मॊदलु संतोषगॊंडु, नंतर दीननागि ई मातन्नाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Soon after, however, the prince became melancholy and addressing the speaker said, 'What thou tellest me, O Karna, is always before my mind. I shall not, however, obtain permission to repair to the place where the Pandavas are residing.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कर्ण! नीनु हेळिदुदॆल्लवू नन्न मनस्सिगू बंदित्तु. आदरॆ पांडवरिरुवल्लिगॆ होगलु ननगॆ अनुज्ञॆयु खंडितवागियू दॊरॆयुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रवीषि यदिदं कर्ण सर्वं मनसि मे स्थितम्।  
@@ -94,6 +109,11 @@ Soon after, however, the prince became melancholy and addressing the speaker sai
 King Dhritarashtra is always grieving for those heroes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीपति धृतराष्ट्रनु आ वीरर कुरितु परितपिसुत्तानॆ. ईगंतू पांडवर तपोयोगदिंद अवरन्नु इन्नू हॆच्चागि गौरविसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिदेवति तान् वीरान् धृतराष्ट्रो महीपतिः।  
@@ -117,6 +137,11 @@ King Dhritarashtra is always grieving for those heroes.
 <details><summary>Ganguli</summary>
 
 Indeed, the king regarded the sons of Pandu to have become more powerful than before in consequence of their ascetic austerities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग नृपनु नम्म इंगितवन्नु तिळिदरॆ, भविष्यदिंद रक्षितनागलु नम्मन्नु होगलु बिडुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -154,6 +179,11 @@ Indeed, the king regarded the sons of Pandu to have become more powerful than be
 Or, if the king understands our motives, he will never, having regard to the future, grant us permission, for, O thou of great effulgence, we can have no other business in the woods of Dwaitavana than the destruction of the Pandavas in exile!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ वनदल्लि वासिसुव आ नन्न द्वेषिगळन्नु कित्तॊगॆयुव कारणवॊंदन्नु बिट्टरॆ द्वैतवनक्कॆ होगलु बेरॆ यावुदे कारणविल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि द्वैतवने किंचिद् विद्यतेऽन्यत् प्रयोजनम्।  
@@ -179,6 +209,11 @@ Or, if the king understands our motives, he will never, having regard to the fut
 Thou knowest the words that Kshatri spoke to me to thyself, and to the son of Suvala, at the time of the match at dice!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्यूतकालदल्लि उपस्थितनिद्द आ क्षत्तनु ननगॆ, निनगॆ मत्तु सौबलनिगॆ हेळिद्दुदु मत्तु अवन इतर तकरारुगळु निनगॆ तिळिदे इवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानासि हि यथा क्षत्ता द्यूतकाल उपस्थिते।  
@@ -202,6 +237,11 @@ Thou knowest the words that Kshatri spoke to me to thyself, and to the son of Su
 <details><summary>Ganguli</summary>
 
 Reflecting upon all those words as also upon all those lamentations (that he and others indulged in), I cannot make up my mind as to whether I should or should not go!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदिन आ मातुगळन्नु मत्तु नंतरद चाडिगळन्नु नॆनपिसिकॊंडरॆ होगबेको बेडवो ऎंदु ननगू निर्धरिसलागुत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -234,6 +274,11 @@ Reflecting upon all those words as also upon all those lamentations (that he and
 I shall certainly be highly pleased if I cast my eyes on Bhima and Phalguna passing their days in pain with Krishna in the woods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णॆय सहित भीम-फल्गुनरु अरण्यदल्लि कष्टदल्लिरुवुदन्नु नोडलु ननगू महा हर्षवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममापि हि महान् हर्षो यदहं भीमफाल्गुनौ।  
@@ -257,6 +302,11 @@ I shall certainly be highly pleased if I cast my eyes on Bhima and Phalguna pass
 <details><summary>Ganguli</summary>
 
 The joy that I may feel in obtaining the sovereignty of the entire earth is nothing to that which will be mine upon beholding the sons of Pandu attired in barks of trees and deer-skins.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वल्कल जिनगळन्नुट्ट पांडवरन्नु नोडुवाग दॊरकुव संतोषवु वसुधॆयन्नु पडॆदागलू आगिरलिक्किल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -284,6 +334,11 @@ The joy that I may feel in obtaining the sovereignty of the entire earth is noth
 What joy can be greater, O Karna, that will be mine upon beholding the daughter of Drupada dressed in red rags in the woods?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्ण! वनदल्लि काषायवस्त्रगळन्नुट्टिरुव द्रुपदात्मजॆ द्रौपदियन्नु नानु नोडुत्तेनादरॆ, अदक्किंतलू हॆच्चिन संतोषवु ननगॆ इन्न्यावुदिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नु स्यादधिकं तस्माद् यदहं द्रुपदात्मजाम्।  
@@ -303,6 +358,11 @@ What joy can be greater, O Karna, that will be mine upon beholding the daughter 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव धर्मराज मत्तु भीमसेनरु परम संपद्भरितनाद नन्नन्नु नोडिदरॆंदरॆ अदे बदुकॆनॆसिकॊळ्ळुत्तदॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -334,6 +394,11 @@ What joy can be greater, O Karna, that will be mine upon beholding the daughter 
 If king Yudhishthira and Bhima, the sons of Pandu, behold me graced with great affluence, then only shall I have attained the great end of my life! I do not, however, see the means by which I may repair to those woods, by which, in fact, I may obtain the king's permission to go thither!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ नानु वनक्कॆ होगुव याव उपायवन्नू काणुत्तिल्ल. महीपतियु होगलु हेगॆ अनुमतियन्नु नीडुत्तानॆ ऎन्नुवुदू तिळियुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपायं न तु पश्यामि येन गच्छेम तद् वनम्।  
@@ -359,6 +424,11 @@ If king Yudhishthira and Bhima, the sons of Pandu, behold me graced with great a
 Contrive thou, therefore, some skilful plan, with Suvala's son and Dussasana, by which we may go to those woods!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सौबल मत्तु दुःशासननॊंदिगॆ नावु हेगॆ आ वनक्कॆ होगबहुदॆंब उपायवन्नु निपुणतॆयिंद नीनु कंडु हेळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सौबलेन सहितस्तथा दुःशासनेन च।  
@@ -382,6 +452,11 @@ Contrive thou, therefore, some skilful plan, with Suvala's son and Dussasana, by
 <details><summary>Ganguli</summary>
 
 I also, making up my mind today as to whether I should go or not, approach the presence of the king tomorrow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानू कूड होगबेको बेडवो ऎंदु निश्चयिसि, नाळॆ बॆळिग्गॆ होगुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -414,6 +489,11 @@ I also, making up my mind today as to whether I should go or not, approach the p
 And when I shall be sitting with Bhishma--that best of the Kurus--thou wilt, with Sakuni propose the pretext which thou mayst have contrived. Hearing then the words of Bhishma and of the king on the subject of our journey, I will settle everything beseeching our grandfather.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि नानु कुरुसत्तम भीष्मन बळि कुळितुकॊंडिरुवाग सौबलनॊंदिगॆ नीनु कंडुकॊंड उपायवेनिदॆयो अदन्नु हेळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयि तत्रोपविष्टे तु भीष्मे च कुरुसत्तमे।  
@@ -440,6 +520,11 @@ And when I shall be sitting with Bhishma--that best of the Kurus--thou wilt, wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग भीष्म मत्तु राजनु नन्न होगुविकॆय कुरितु एनन्नु हेळुत्तारो अदन्नु केळि, नन्न निर्धारवन्नु माडि पितामहनल्लि विनयदिंद केळिकॊळ्ळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वचो भीष्मस्य राज्ञश्च निशम्य गमनं प्रति।  
@@ -463,6 +548,11 @@ And when I shall be sitting with Bhishma--that best of the Kurus--thou wilt, wit
 <details><summary>Ganguli</summary>
 
 "Saying; 'So be it,' they then all went away to their respective quarters. And as soon as the night had passed away, Karna came to the king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये आगलॆंदु अवरॆल्लरू तम्म वसतिगळिगॆ तॆरळिदरु. रात्रियु कळॆयलु कर्णनु राजनल्लिगॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -490,6 +580,11 @@ And when I shall be sitting with Bhishma--that best of the Kurus--thou wilt, wit
 And coming to him, Karna smilingly spoke unto Duryodhana, saying, 'A plan hath been contrived by me. Listen to it, O lord of men!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कर्णनु नगुत्ता दुर्योधननिगॆ हेळिदनु: “जनेश्वर! उपायवन्नु कंडुकॊंडिद्देनॆ. अदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनं कर्णः प्रहसन्निदमब्रवीत्।  
@@ -513,6 +608,11 @@ And coming to him, Karna smilingly spoke unto Duryodhana, saying, 'A plan hath b
 <details><summary>Ganguli</summary>
 
 Our herds are now waiting in the woods of Dwaitavana in expectation of thee! Without doubt, we may all go there under the pretext of supervising our cattle stations, for, O monarch, it is proper that kings should frequently repair to their cattle stations.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! द्वैतवनदल्लिरुव गोशालॆगळॆल्लवू निन्नन्नु कायुत्तिवॆ. नावु अल्लिगॆ निस्संशयवागियू घोषयात्रॆय नॆपदल्लि होगबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -545,6 +645,11 @@ Our herds are now waiting in the woods of Dwaitavana in expectation of thee! Wit
 If this be the motive put forth, thy father, O prince, will certainly grant thee permission!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! विशांपते! घोषयात्रॆगॆ होगुवुदु सदा उचित; आदुदरिंद तंदॆयु निनगॆ होगलु अनुमतियन्नु नीडलेबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उचितं हि सदा गन्तुं घोषयात्रां विशाम्पते।  
@@ -568,6 +673,11 @@ If this be the motive put forth, thy father, O prince, will certainly grant thee
 <details><summary>Ganguli</summary>
 
 And while Duryodhana and Karna were thus conversing laughingly, Sakuni addressed them and said, 'This plan, free from difficulties, was what I also saw for going thither!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ घोषयात्रॆय कुरितु निर्धरिसि मातनाडिकॊळ्ळुत्तिरलु गांधारराज शकुनियु नगुत्तिरुवंतॆ हीगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -599,6 +709,11 @@ And while Duryodhana and Karna were thus conversing laughingly, Sakuni addressed
 <details><summary>Ganguli</summary>
 
 The king will certainly grant us permission, or even send us thither of his own accord.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“होगलु ई उपायवु निरामयवॆंदु ननगॆ तोरुत्तदॆ. राजनु अनुमतियन्नु नीडुवनल्लदे होगि ऎंदु ऒत्तायवन्नू माडबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -633,6 +748,11 @@ Our herds are now all waiting in the woods of Dwaitavana expecting thee. Without
 "They then all three laughed together, and gave their hands unto one another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! द्वैतवनदल्लि ऎल्ल गोशालॆगळू निन्न निरीक्षॆयल्लिद्दारॆ. मत्तु निस्संशयवागियू नावु घोषयात्रद नॆपदल्लि होगबहुदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घोषा द्वैतवने सर्वे त्वत्प्रतीक्षा नराधिप।  
@@ -663,6 +783,11 @@ Our herds are now all waiting in the woods of Dwaitavana expecting thee. Without
 And having arrived at that conclusion, they went to see the chief of Kurus."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग संतोषदिंद नगुत्ता आ मूवरू तालिगळन्नु कॊट्टरु. अदन्नु निश्चयिसि कुरुसत्तमनन्नु काणलु होदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रहसिताः सर्वे तेऽन्योन्यस्य तलान् ददुः।  
@@ -672,6 +797,11 @@ And having arrived at that conclusion, they went to see the chief of Kurus."
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर वे सब-के-सब अपनी योजनाको सफल होती देख हँसने और एक-दूसरेके हाथपर प्रसन्नतासे ताली देने लगे। फिर यही निश्चय करके वे तीनों कुरुश्रेष्ठ राजा धृतराष्ट्रसे मिले॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि घोषयात्रा पर्वदल्लि घोषयात्रामंत्रणदल्लि इन्नूराइप्पत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "003 सात्यकिके वीरोचित उद्\u2
 
 सात्यकिके वीरोचित उद्‌गार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बलदेवन मातिगॆ ऒप्पिकॊळ्ळदे सिट्टिनिंद सात्यकियु “अवरु सदा क्षत्रधर्मरतनाद राजनन्नु करॆदु मोसदिंद अवनन्नु गॆद्दरु. हीगिरुवाग अवरल्लि अंथह परम शुभवादद्दु एनिदॆ? पणदंतॆ संपूर्णवागि वनवासवन्नु पूरैसि पित्रार्जित राज्यवन्नु केळुवाग एकॆ कैमुगियबेकु?” ऎंदू, राज्यवन्नु हिंदिरुगिसलु बयसदे इद्द कौरवरन्नु युद्धदल्लि निर्मूलन माडबेकॆंदू हेळुवुदु (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "003 सात्यकिके वीरोचित उद्\u2
 <details><summary>Ganguli</summary>
 
 "Satyaki said, 'Even as a man's heart is, so doth he speak! Thou art speaking in strict conformity with the nature of thy heart. There are brave men, and likewise those that are cowards. Men may be divided into these two well defined classes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सात्यकियु हेळिदनु: “पुरुषनु तानु हेगिद्दानो हागॆये मातन्नाडुत्तानॆ. निन्न अंतरात्मवु हेगिदॆयो हागॆये नीनु मातनाडुत्तिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +75,11 @@ _सात्यकिने कहा—_ बलरामजी! मनुष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शूर पुरुषरिद्दंतॆ कापुरुषरू इरुत्तारॆ. सरियागि तोरिसिकॊळ्ळुव ई ऎरडु दृढ पंगडगळल्लि पुरुषरन्नु विंगडिसबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सन्ति वै पुरुषाः शूराः सन्ति कापुरुषास्तथा।  
@@ -88,6 +103,11 @@ _सात्यकिने कहा—_ बलरामजी! मनुष�
 <details><summary>Ganguli</summary>
 
 As upon a single large tree there may be two boughs one of which beareth fruits while the other doth not, so from the self-same line of progenitors may spring persons that are imbecile as well as those that are endowed with great strength O thou bearing the sign of a plough on thy banner, I do not, in sooth, condemn the words thou hast spoken, but I simply condemn those, O son of Madhu, who are listening to thy words!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदे मरदल्लि फलबरदे इरुव मत्तु फलबंदिरुव शाखॆगळिरुवंतॆ ऒंदे कुलदल्लि दुर्बल मत्तु महारथरिब्बरू हुट्टबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -115,6 +135,11 @@ As upon a single large tree there may be two boughs one of which beareth fruits 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लांगलध्वज! माधव! नीनु हेळिद मातन्नु नानु टीकिसुत्तिल्ल. आदरॆ निन्न मातन्नु केळुत्तिरुववरन्नु टीकिसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाभ्यसूयामि ते वाक्यं ब्रुवतो लाङ्गलध्वज।  
@@ -140,6 +165,11 @@ As upon a single large tree there may be two boughs one of which beareth fruits 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई परिषत्तिन मध्यदल्लि धर्मराजनल्लि स्वल्पवादरू दोषविदॆयॆंदु स्वल्पवू अनुमानपडदे हेळुवुदक्कॆ हेगॆ अनुमतियन्नु नीडुत्तिद्देवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं हि धर्मराजस्य दोषमल्पमपि ब्रुवन्।  
@@ -159,6 +189,11 @@ As upon a single large tree there may be two boughs one of which beareth fruits 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अक्षकोविदरु अक्षवन्नु अरियद ई महात्मनन्नु करॆदु नंबिसि सोलिसिदरु. हागिरुवाग अदु ऎल्लिय धर्मजयवॆनिसिकॊळ्ळुत्तदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +229,13 @@ As upon a single large tree there may be two boughs one of which beareth fruits 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ कुंतीसुतनु मनॆयल्लि सहोदररॊडनॆ आडुत्तिरुवाग अवरु बंदु अवनन्नु गॆद्दिद्दे आगिद्दरॆ अदु धर्मजयवागुत्तित्तु.
+
+आदरॆ अवरु सदा क्षत्रधर्मरतनाद राजनन्नु करॆदु मोसदिंद अवनन्नु गॆद्दरु. हीगिरुवाग अवरल्लि अंथह परम शुभवादद्दु एनिदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -237,6 +279,13 @@ As upon a single large tree there may be two boughs one of which beareth fruits 
 How, indeed, can he, who unblushingly dares attach even the slightest blame in the virtuous king Yudhishthira be permitted to speak at all in the midst of the assembly? Persons clever in the game of dice challenged the magnanimous Yudhishthira unskilled as he is in play, and confiding in them he was defeated! Can such persons be said to have virtuously won the game? If they had come to Yudhishthira while playing in this house with his brothers and defeated him there, then what they would have won would have been righteously won. But they challenged Yudhishthira who was bound in conscience to follow the rules observed by the military caste, and they won by a trick. What is there in this conduct of theirs that is righteous? And how can this Yudhishthira here, having performed to the utmost the stipulations entered into by way of stakes in the play, freed from the promise of a sojourn in the forest, and therefore entitled to his ancestral throne, humble himself? Even if Yudhishthira coveted other people's possessions, still it would not behove him to beg!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पणदंतॆ संपूर्णवागि वनवासवन्नु पूरैसि पित्रार्जित राज्यवन्नु केळुवाग एकॆ कैमुगियबेकु?
+
+ऒंदुवेळॆ युधिष्ठिरनु परर संपत्तन्नु बयसिदरॆ अवनु बेडुवुदु सरियल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वनवासाद् विमुक्तस्तु प्राप्तः पैतामहं पदम्।  
@@ -269,6 +318,11 @@ How, indeed, can he, who unblushingly dares attach even the slightest blame in t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेयरु वनवासवन्नु मुगिसिदरू अवरन्नु कंडुहिडिदिद्देवॆ ऎंदु हेळुव अवरु राज्यवन्नु तम्मदागिट्टुकॊळ्ळुव आसॆयल्लिल्ल मत्तु धर्मयुक्तरागिद्दारॆ ऎंदु हेगॆ हेळबहुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं च धर्मयुक्तास्ते न च राज्यं जिहीर्षवः ॥ १० ॥  
@@ -298,6 +352,11 @@ How, indeed, can he, who unblushingly dares attach even the slightest blame in t
 <details><summary>Ganguli</summary>
 
 How can they be said to be righteous and not intent on usurping the throne when, although the Pandavas have lived out their sojourn of concealment unrecognised, they still say that the latter had been recognised? They were besought by Bhishma and the magnanimous Drona, but they would not yet consent to give back to the Pandavas the throne that belongeth to them by right of birth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्म मत्तु महात्म द्रोणरु अवरन्नु करॆतंदिद्दरु. आदरॆ पित्रार्जित संपत्तन्नु पांडवरिगॆ कॊडलु अवरु सिद्धरिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -336,6 +395,11 @@ How can they be said to be righteous and not intent on usurping the throne when,
 The means with which I would beseech them would be sharp arrows. I shall fight and with a strong hand force them to prostrate themselves at the feet of the illustrious son of Kunti.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानादरो अवरन्नु रणदिंद बलात्कारवागि हरित बाणगळिंद करॆतंदु महात्म कौंतेयन पादगळल्लि कॆडविसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं तु ताञ्छितैर्बाणैरनुनीय रणे बलात् ॥ १२ ॥  
@@ -367,6 +431,11 @@ The means with which I would beseech them would be sharp arrows. I shall fight a
 If, however, they do not bow at the feet of the wise Yudhishthira, then they and their partisans must go to the regions of Yama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ अवरु धीमतन कालुगळिगॆ बीळदिद्दरॆ अमात्यरॊंदिगॆ यमन सदनक्कॆ होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ ते न व्यवस्यन्ति प्रणिपाताय धीमतः ॥ १३ ॥  
@@ -396,6 +465,11 @@ If, however, they do not bow at the feet of the wise Yudhishthira, then they and
 <details><summary>Ganguli</summary>
 
 When Yuyudhana (myself) is enraged and resolved to fight, they, to be sure, are unequal to withstand his impetus, as mountains are unable to resist that of the thunderbolt.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पर्वतगळु वज्रवन्नु हेगॆ सहिसलारवो हागॆ अवरु ई कुपित युद्धोत्साहि युयुधानन वेगवन्नु ऎदुरिसलु साध्यविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -430,6 +504,11 @@ When Yuyudhana (myself) is enraged and resolved to fight, they, to be sure, are 
 <details><summary>Ganguli</summary>
 
 Who can withstand Arjuna in fight, or him who hath the discus for his weapon in battle, or myself as well?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि यारुताने गांडीववन्नु हिडिदवनन्नु, यारु ताने चक्रायुधवन्नु हिडिदवनन्नु, होराडुत्तिरुव नन्नन्नु मत्तु दुरासद भीमनन्नु तडॆदुकॊळ्ळबल्लरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -476,6 +555,11 @@ Who can withstand Arjuna in fight, or him who hath the discus for his weapon in 
 Who can withstand the unapproachable Bhima? And who, having regard for his life, would come near the twin brothers who firmly grasp their bows and resemble the death-dealing Yama in intelligence? Who would approach Dhrishtadyumna, the son of Drupada, or these five sons of the Pandavas who have added lustre to Draupadi's name, rivalling their fathers in valour, equal to them in every respect and full of martial pride, or him of the powerful bow, Subhadra's son, irresistible by even the gods themselves; or Gada, or Pradyumna, or Samva, resembling Yama or the thunderbolt or fire?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जीववन्नु बयसुव यारुताने यमकल्प महाद्युती अवळिगरन्नु, पार्षत धृष्टद्युम्ननन्नु, पांडवर समप्रमाण-समवीरराद, द्रौपदिय कीर्तिवर्धक, मदोत्कट पंच पांडवेयरन्नु, अमररिगू दुःसहनागिरुव महेष्वास सौभद्रियन्नु, काल मत्तु वज्रर समनागिरुव गद, प्रद्युम्न मत्तु सांबरन्नु ऎदुरिसियारु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चैतान् पाण्डवेयांस्तु द्रौपद्याः कीर्तिवर्धनान् ॥ १७ ॥  
@@ -518,6 +602,11 @@ Who can withstand the unapproachable Bhima? And who, having regard for his life,
 We shall slay Dhritarashtra's son and Sakuni and Karna in battle, and place the Pandava on the throne.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शकुनि कर्णरॊंदिगॆ आ धृतराष्ट्रन मगनन्नु कॊंदु नावु पांडवनन्नु अभिषेकिसोण!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वयं धृतराष्ट्रस्य पुत्रं शकुनिना सह ॥ १९ ॥  
@@ -547,6 +636,11 @@ We shall slay Dhritarashtra's son and Sakuni and Karna in battle, and place the 
 <details><summary>Ganguli</summary>
 
 There is no sin in slaying them that are bent on slaying us: but to be a beggar before foes is both impious and infamous.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नम्मन्नु तुळियुव शत्रुगळन्नु हनन माडुवुदु ऎंदू अधर्मवॆनिसिकॊळ्ळुवुदिल्ल. आदरॆ शत्रुगळ ऎदुरिगॆ भिक्षुकरागुवुदु अधर्मवू अयशस्करवू ऎनिसिकॊळ्ळुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -582,6 +676,13 @@ There is no sin in slaying them that are bent on slaying us: but to be a beggar 
 I ask you to be diligent in doing that which is heartily desired by Yudhishthira. Let Pandu's son get back the kingdom resigned by Dhritarashtra! Either Yudhishthira should get back his kingdom this very day or all our enemies shall lie down on the earth slain by me!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवनु हृदयदल्लि एनन्नु बयसुत्तानो अदन्नु माडोण. अवनु धृतराष्ट्रनु कॊट्ट राज्यवन्नु पडॆयलि.
+
+इंदु पांडुसुत युधिष्ठिरनु राज्यवन्नु पडॆयबेकु अथवा ऎल्लरू रणदल्लि निहतरागि नॆलक्कुरुळबेकु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हद्‌गतस्तस्य यः कामस्तं कुरुध्वमतन्द्रिताः ॥ २१ ॥  
@@ -593,6 +694,11 @@ I ask you to be diligent in doing that which is heartily desired by Yudhishthira
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अतः पाण्डुपुत्र युधिष्ठिरके मनमें जो अभिलाषा है, उसीकी आपलोग आलस्य छोड़कर सिद्धि करें। धृतराष्ट्र राज्य लौटा दें और पाण्डुपुत्र युधिष्ठिर उसे ग्रहण करें। अब पाण्डुनन्दन युधिष्ठिरको राज्य मिल जाना चाहिये, अन्यथा समस्त कौरव युद्धमें मारे जाकर रणभूमिमें सदाके लिये सो जायँगे॥२१—२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि उद्योग पर्वदल्लि सात्यकिक्रोधवाक्य ऎन्नुव मूरनॆय अध्यायवु।
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

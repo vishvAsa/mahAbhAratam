@@ -14,6 +14,11 @@ title_full = "034 बलरामजीका आगमन और स्वा�
 
 बलरामजीका आगमन और स्वागत तथा भीमसेन और दुर्योधनके युद्धका आरम्भ
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बलदेवन आगमन; पांडव-सृंजयरु मत्तु दुर्योधननु अवनन्नु स्वागतिसिदुदु (1-14). भीम-दुर्योधनर गदायुद्धवन्नु नोडलु बलरामनु कुळितुकॊंडिदुदु (15-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -30,6 +35,11 @@ title_full = "034 बलरामजीका आगमन और स्वा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “महाराज! राजन्! आ सुदारुण युद्धवु प्रारंभवागलिद्दाग, सर्व महात्म पांडवरू कुळितुकॊंडिरुवाग, तन्न शिष्यर नडुवॆ युद्धवु नडॆयलिदॆयॆंदु केळिद हलायुध तालध्वज रामनु अल्लिगॆ आगमिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -88,6 +98,11 @@ _संजय कहते हैं—_ महाराज! वह अत्य
 Their worship over, they then, O king, said unto him these words, "Witness, O Rama, the skill, in battle, of thy two disciples!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु नोडि परमप्रीत नराधिपरु पूजिसि “राम! शिष्यर कौशल युद्धवन्नु नोडु!” ऎंदु हेळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूजयित्वा ततः पश्चादिदं वचनमब्रुवन्।  
@@ -114,6 +129,11 @@ Their worship over, they then, O king, said unto him these words, "Witness, O Ra
 <details><summary>Ganguli</summary>
 
 Rama then casting his eyes on Krishna and the Pandavas, and looking at Duryodhana also of Kuru's race who was standing there armed with mace, said, "Two and forty days have passed since I left home. I had set out under the constellation Pushya and have come back under Sravana. I am desirous, O Madhava, of beholding this encounter with the mace between these two disciples of mine!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग रामनु कृष्ण, मत्तु गदापाणिगळागि निंतिद्द पांडव मत्तु कौरव्य दुर्योधननन्नु नोडि हीगॆंदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -157,6 +177,11 @@ Rama then casting his eyes on Krishna and the Pandavas, and looking at Duryodhan
 At that time the two heroes, Duryodhana and Vrikodara, looked resplendent as they stood on the field, both armed with maces.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नानु हॊरटुहोगि इंदिगॆ नलवत्तॆरडु दिनगळादवु. पुष्य नक्षत्रदल्लि होद नानु श्रवण नक्षत्रदल्लि हिंदिरुगिद्देनॆ. माधव! शिष्यरिब्बर नडुविन गदायुद्धवन्नु नोडलु बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तदा गदाहस्तौ दुर्योधनवृकोदरौ ॥ ७ ॥  
@@ -186,6 +211,11 @@ At that time the two heroes, Duryodhana and Vrikodara, looked resplendent as the
 <details><summary>Ganguli</summary>
 
 King Yudhishthira, embracing him owning the plough for his weapon, duly enquired about his welfare and bade him welcome.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग राजा युधिष्ठिरनु हलायुधनन्नु आलंगिसि स्वागतिसि यथावत्तागि अवन कुशलवन्नु केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -224,6 +254,11 @@ King Yudhishthira, embracing him owning the plough for his weapon, duly enquired
 Those two great bowmen, the two illustrious Krishnas, filled with joy, cheerfully saluted the hero having the plough for his weapon and embraced him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महेष्वास यशस्वि कृष्णार्जुनरु कूड हलायुधनन्नु नमस्करिसि अत्यंतप्रसन्नरागि प्रेमपूर्वकवागि आलंगिसिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णौ चापि महेष्वासावभिवाद्य हलायुधम् ॥ ९ ॥  
@@ -253,6 +288,11 @@ Those two great bowmen, the two illustrious Krishnas, filled with joy, cheerfull
 <details><summary>Ganguli</summary>
 
 Similarly, the two sons of Madri and the five sons of Draupadi saluted Rohini's son of great strength and stood (at a respectful distance).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शूर माद्रीपुत्ररिब्बरू मत्तु हागॆये द्रौपदिय ऐवरु मक्कळू महाबल रौहिणेयनन्नु नमस्करिसि निंतुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -286,6 +326,11 @@ Similarly, the two sons of Madri and the five sons of Draupadi saluted Rohini's 
 Bhimasena of great strength and thy son, O monarch, both with uplifted maces (in their arms), worshipped Valadeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! आग भीमसेन मत्तु निन्न बलवान् मगनू कूड गदॆगळन्नु मेलॆत्ति बलरामनन्नु गौरविसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनोऽथ बलवान् पुत्रस्तव जनाधिप ॥ ११ ॥  
@@ -316,6 +361,11 @@ Bhimasena of great strength and thy son, O monarch, both with uplifted maces (in
 <details><summary>Ganguli</summary>
 
 The other kings honoured him by bidding him welcome, and then all of them said unto Rama, "Witness this encounter, O thou of mighty arms!" Even thus those mighty car-warriors said unto the high-souled son of Rohini.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुनः पुनः अवनन्नु अल्लिगॆ स्वागतिसि “महाबाहो! युद्धवन्नु नोडु!” ऎंदु नराधिपरु महात्म रौहिणेय रामनिगॆ हेळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -352,6 +402,11 @@ The other kings honoured him by bidding him welcome, and then all of them said u
 Endued with immeasurable energy, Rama, having embraced the Pandavas and the Srinjayas, enquired after the welfare of all the (other) kings. Similarly, all of them, approaching, enquired after his welfare.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अमितौजस रामनु पांडव-सृंजयरन्नु आलंगिसि पांडवर मत्तु ऎल्लर कुशलवन्नू केळिदनु. हागॆये अवरू सह अवन योगक्षेमगळन्नु विचारिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिष्वज्य तदा रामः पाण्डवान् सहसृञ्जयान्।  
@@ -385,6 +440,11 @@ Endued with immeasurable energy, Rama, having embraced the Pandavas and the Srin
 The hero of the plough, having in return saluted all the high-souled Kshatriyas, and having made courteous enquiries about each according to their years, affectionately embraced Janardana and Satyaki. Smelling their heads, he enquired after their welfare.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महामन हलियू कूड सर्व क्षत्रियरन्नु प्रतियागि अभिनंदिसि वयस्सिगॆ तक्कंतॆ कुशलसंयुक्त मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव ते समासाद्य पप्रच्छुस्तमनामयम्।  
@@ -411,6 +471,13 @@ The hero of the plough, having in return saluted all the high-souled Kshatriyas,
 <details><summary>Ganguli</summary>
 
 Those two, in return, O king, duly worshipped him, their superior, joyfully, like Indra and Upendra worshipping Brahman, the lord of the celestials.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रेमदिंद जनार्दन-सात्यकियरन्नु आलंगिसि अवर नॆत्तिगळन्नु आघ्राणिसि कुशलप्रश्नॆगळन्नु केळिदनु.
+
+राजन्! उपेंद्ररिब्बरु देवेश ब्रह्मनन्नु हेगो हागॆ मुददिंद अवरिब्बरू विधिवत्तागि हिरियनन्नु पूजिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -445,6 +512,11 @@ Those two, in return, O king, duly worshipped him, their superior, joyfully, lik
 Then Dharma's son, O Bharata, said these words unto that chastiser of foes, the son of Rohini, "Behold, O Rama, this formidable encounter between the two brothers!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आग धर्मसुतनु अरिंदम रौहिणेयनिगॆ “राम! सहोदरर ई महायुद्धवन्नु नोडु!” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीद् धर्मसुतो रौहिणेयमरिंदमम् ॥ १८ ॥  
@@ -474,6 +546,11 @@ Then Dharma's son, O Bharata, said these words unto that chastiser of foes, the 
 <details><summary>Ganguli</summary>
 
 Thus worshipped by those great car-warriors, the elder brother of Keshava, of mighty arms and great beauty, took his seat amongst them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महारथरिंद गौरविसल्पट्टु परमप्रीतनाद महाबाहु श्रीमान् केशवपूर्वजनु अवर मध्य कुळितुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -507,6 +584,11 @@ Thus worshipped by those great car-warriors, the elder brother of Keshava, of mi
 Clad in blue robes and possessed of a fair complexion, Rama, as he sat amidst those kings, looked resplendent like the moon in the firmament, encompassed by multitudes of stars.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीलवस्त्रवन्नुट्टिद्द बिळिय बण्णद बलरामनु राजर मध्यदल्लि कुळितु आकाशदल्लि नक्षत्रगणगळ मध्यदल्लिद्द निशाकर चंद्रनंतॆ शोभिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स बभौ राजमध्यस्थो नीलवासाः सितप्रभः ॥ २० ॥  
@@ -538,6 +620,11 @@ Clad in blue robes and possessed of a fair complexion, Rama, as he sat amidst th
 Then that dreadful encounter, making the very hair stand on end, took place between those two sons of thine, O king, for terminating the quarrel (that had raged for many years).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग निन्न पुत्रर वैरवन्नु अंत्यगॊळिसुव रोमहर्षण तुमुलयुद्धवु प्रारंभवायितु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तयोः संनिपातस्तुमुलो लोमहर्षणः ॥ २१ ॥  
@@ -547,6 +634,11 @@ Then that dreadful encounter, making the very hair stand on end, took place betw
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! तदनन्तर आपके उन दोनों पुत्रोंमें वैरका अन्त कर देनेवाला भयंकर एवं रोमांचकारी संग्राम होने लगा॥२१-२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शल्यपर्वदल्लि सारस्वतपर्वदल्लि बलदेवागमन ऎन्नुव मूवत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

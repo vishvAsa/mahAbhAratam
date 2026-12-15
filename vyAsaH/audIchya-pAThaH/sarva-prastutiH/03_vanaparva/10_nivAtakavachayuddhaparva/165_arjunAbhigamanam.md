@@ -37,6 +37,11 @@ title_full = "165 अर्जुनका गन्धमादन पर्व
 Vaisampayana continued, "And it came to pass that once a day as those mighty charioteers were thinking of Arjuna, seeing Mahendra's car, yoked with horses of the effulgence of lightning, arrive all on a sudden, they were delighted.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग ऒंदुदिन आ महारथिगळु ऒम्मॆले विद्युत्तिन प्रभॆयन्नु हॊंदिद इंद्रन कुदुरॆगळिंद ऎळॆयल्पट्ट यानवन्नु नोडिदरु मत्तु अर्जुनन कुरितु योचिसुत्ता हर्षितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कदाचिद्धरिसम्प्रयुक्तं  
@@ -71,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And driven by Matali, that blazing car, suddenly illuminating the sky, looked like smokeless flaming tongues of fire, or a mighty meteor embosomed in clouds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातलियिंद नडॆसल्पट्ट चॆन्नागि उरियुत्तिरुव बॆंकिय हॊगॆयिल्लद ज्वालॆयंतॆ बॆळगुत्तिद्द आ रथवु घन आकाशदल्लि महा उल्कॆयंतॆ अंतरिक्षवन्नु बॆळगिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स दीप्यमानः सहसान्तरिक्षं  
@@ -98,6 +108,11 @@ And driven by Matali, that blazing car, suddenly illuminating the sky, looked li
 <details><summary>Ganguli</summary>
 
 And seated in that car appeared Kiriti wearing garlands and new-made ornaments. Then Dhananjaya possessing the prowess of the wielder of the thunder-bolt, alighted on that mountain, blazing in beauty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदरल्लि वज्रधरन प्रभावदिंद श्रेष्ठ आभरण मत्तु मालॆगळिंद कांतियुक्तनागि, कांतियिंद बॆळगुत्ता कुळितिद्द किरीटि धनंजयनु काणुत्तिद्दंतॆये पर्वतद मेलॆ बंदिळियितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -131,6 +146,13 @@ And seated in that car appeared Kiriti wearing garlands and new-made ornaments. 
 <details><summary>Ganguli</summary>
 
 And that intelligent one decked in a diadem and garlands, having alighted on the mountain, first bowed down at the feet of Dhaumya, and then at those of Ajatasatru. And he also paid homage unto Vrikodara's feet; and the twins also bowed down unto him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ शैलवन्नु तलुपि किरीटमालियु आ महेंद्रन रथदिंद कॆळगिळिदु मॊदलु धौम्यन पादगळिगॆ वंदिसि अनंतर अजातशत्रुविन पादगळिगॆ वंदिसिदनु.
+
+अवनु वृकोदरन पादगळिगू वंदिसिदनु मत्तु माद्रीसुतरन्नु अभिवादिसिदनु. कृष्णॆयन्नु सेरि अवळन्नु परिसंचिसिदनु मत्तु तलॆबागि तन्न अण्णन कॆळगॆ निंतुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -171,6 +193,11 @@ And that intelligent one decked in a diadem and garlands, having alighted on the
 Then going to Krishna, and having cheered her, he stood before his (elder) brother in humble guise. And on meeting with that matchless one, they were exceedingly delighted. And he also meeting with them rejoiced exceedingly, and began to eulogise the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अप्रमेयन मिलनदिंद अवरिगॆ परम प्रहर्षवायितु. आ किरीटमालियू कूड अवरन्नु कंडु, राजनन्नु प्रशंसिसि आनंदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बभूव तेषां परमः प्रहर्ष-  
@@ -198,6 +225,11 @@ Then going to Krishna, and having cheered her, he stood before his (elder) broth
 <details><summary>Ganguli</summary>
 
 And seeing before them that car driving in which the slayer of Namuchi had annihilated seven phalanxes of Diti's offspring, the magnanimous Parthas went round it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदरल्लि कुळितु दितिय मक्कळ एळु पंगडगळन्नु नमूचिहंतक इंद्रनु संहरिसिद्दनो आ इंद्रवाहनवन्नु समीपिसि प्रदक्षिणॆ माडि आ पार्थर हृदयगळु संतोष भरितवादवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -234,6 +266,11 @@ And seeing before them that car driving in which the slayer of Namuchi had annih
 And being highly pleased, they offered excellent worship unto Matali, as unto the lord of the celestials himself. And then the son of the Kuru king duly enquired of him after the health of all the gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अतीव हृष्टराद अवरु मातलिगॆ सुरराजनिगॆ समनाद सत्कारवन्नित्तरु मत्तु ऎल्ल कुरुराजपुत्ररू यथावत्तागि दिवौकसर कुरितु केळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते मातलेश्चक्रुरतीव हृष्टाः  
@@ -268,6 +305,11 @@ And being highly pleased, they offered excellent worship unto Matali, as unto th
 And Matali also greeted them. And having instructed the Parthas even as a father doth his sons, he ascended that incomparable car, and returned to the lord of the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातलियू कूड पितनु पुत्ररिगॆ हेगो हागॆ अवरन्नु अभिनंदिसिदनु मत्तु उपदेशिसिदनु. अनंतर अवनु आ अप्रतिम रथदल्लि मरळि त्रिदेवेश्वरन बळि होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानप्यसौ मातलिरभ्यनन्दत्  
@@ -299,6 +341,11 @@ And Matali also greeted them. And having instructed the Parthas even as a father
 <details><summary>Ganguli</summary>
 
 "And when Matali had gone away, that foremost of the royal race, Sakra's son, the high-souled destroyer of all foes made over unto his love, the mother of Sutasoma, beautiful precious gems and ornaments having the splendour of the sun, which had been presented to him by Sakra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ वरदेवन यानवु हॊरटुहोगलु, शक्रात्मज, सर्वरिपुप्रमथियु महात्म शक्रनु नीडिद्द महाधनवन्नू, उत्तम रूपगळन्नू, दिवाकरनंतॆ हॊळॆयुत्तिरुव विभूषणगळन्नू प्रीतियिंद आ सुतसोमन तायि द्रौपदिगॆ कॊट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -340,6 +387,11 @@ And Matali also greeted them. And having instructed the Parthas even as a father
 <details><summary>Ganguli</summary>
 
 Then, sitting in the midst of those foremost of the Kurus, and those best of the Brahmanas, effulgent like unto fire or the sun, he began to relate all as it had happened, saying, "In this way, I have learnt weapons from Sakra, Vayu, and the manifest Siva; and all the celestials with Indra also have been pleased with me, on account of my good behaviour, and concentration.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवनु आ कुरुपुंगवर मत्तु सूर्याग्नि समप्रभॆयन्नु हॊंदिद्द विप्रर्षिभर मध्यॆ कुळिदु अवरिगॆ नडॆदुदॆल्लवन्नू हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -388,6 +440,13 @@ Then, sitting in the midst of those foremost of the Kurus, and those best of the
 "After having briefly narrated unto them his sojourn in heaven, Kiriti of spotless deeds agreeably slept that night with the two sons of Madri."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“हीगॆ नानु शक्रनिंद, वायुविनिंद मत्तु साक्षात् शिवनिंद अस्त्रगळ शिक्षणवन्नु पडॆदॆनु. इंद्रनू सेरिद आ देवतॆगळादरो नन्न शील मत्तु समाधिगळिंद प्रीतरादरु.”
+
+आ विशुद्धकर्म किरीटियु संक्षेपवागि अवरिगॆ स्वर्गवन्नु प्रवेशिसुददर कुरितु हेळि आ रात्रि प्रतीतनागि माद्रीसुतरॊडनॆ मलगिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव शीलेन समाधिनाथ  
@@ -401,6 +460,11 @@ Then, sitting in the midst of those foremost of the Kurus, and those best of the
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘मेरे शील-स्वभाव तथा चित्तकी एकाग्रतासे इन्द्रसहित सम्पूर्ण देवता मुझपर बहुत प्रसन्न रहते थे। निर्दोष कर्म करनेवाले अर्जुनने अपने स्वर्गीय प्रवासका सब समाचार उन सबको संक्षेपसे बताकर नकुल-सहदेवके साथ निश्चिन्त होकर उस आश्रममें शयन किया॥१३-१४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि यक्षयुद्धपर्वदल्लि निवातकवचयुद्धदल्लि अर्जुनसमागमदल्लि नूराअरवत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

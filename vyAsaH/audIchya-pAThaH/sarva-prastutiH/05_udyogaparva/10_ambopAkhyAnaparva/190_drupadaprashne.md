@@ -14,6 +14,11 @@ title_full = "190 हिरण्यवर्माके आक्रमणक�
 
 हिरण्यवर्माके आक्रमणके भयसे घबराये हुए द्रुपदका अपनी महारानीसे संकटनिवारणका उपाय पूछना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दाशार्णकनु सेनॆयॊंदिगॆ बरलु चिंतितनाद द्रुपदनु तन्न पत्निगॆ सत्यवन्नु हेळॆंदु केळिदुदु (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "190 हिरण्यवर्माके आक्रमणक�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Thus addressed, O king, by that messenger, king Drupada, like a thief caught (in the act), could not speak.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “नृप! दूतनु हीगॆ हेळलु दृपदनु कळ्ळतन माडुवागले सिक्किबिद्दवनंतॆ एनन्नू मातनाडलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _भीष्मजी कहते हैं—_ राजन्! दूतक�
 He exerted himself greatly, by sending sweet-speeched emissaries with his own instruction to them, saying,--This is not so,--in order to pacify his brother.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु हागल्लवॆंदु सूचनॆयन्नु नीडलु तन्न संबंधिगळ अनुसांत्वनद मूलक, मधुर संभाषणॆ माडबल्ल दूतर मूलक तीव्र प्रयत्न माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स यत्नमकरोत् तीव्रं सम्बन्धिन्यनुमानने।  
@@ -87,6 +102,11 @@ He exerted himself greatly, by sending sweet-speeched emissaries with his own in
 <details><summary>Ganguli</summary>
 
 King Hiranyavarman, however, ascertaining once again, that the child of the king of the Panchalas was really a daughter, issued out of his city without losing any time.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ राजनु इन्नॊम्मॆ आ पांचालसुतॆयु कन्यॆयॆंदु परीक्षिसि सत्यवन्नु तिळिदुकॊंडु त्वरॆमाडि हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -119,6 +139,11 @@ King Hiranyavarman, however, ascertaining once again, that the child of the king
 He then sent messages unto all his powerful friends about that deception practised on his daughter, of which he had heard from her nurses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु तन्न धात्रिगळ मातिनंतॆ मगळिगॆ मोसवागिदॆ ऎंदु तन्न ऎल्ल अमितौजस मित्ररिगॆ हेळि कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सम्प्रेषयामास मित्राणाममितौजसाम् ।  
@@ -142,6 +167,11 @@ He then sent messages unto all his powerful friends about that deception practis
 <details><summary>Ganguli</summary>
 
 Then, that best of kings, having mustered a large army, resolved, O Bharata, to march against Drupada.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आ राजसत्तमनु सेनॆगळन्नु ऒट्टुगूडिसि द्रुपदन मेलॆ धाळियिडलु निश्चयिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -174,6 +204,11 @@ Then, that best of kings, having mustered a large army, resolved, O Bharata, to 
 Then, O monarch, king Hiranyavarman held a consultation with his ministers about the ruler of the Panchalas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! आग महीपति हिरण्यवर्मनु पांचाल्य राजन कुरितु तन्न मित्ररॊडनॆ समालोचनॆ माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सम्मन्त्रयामास मन्त्रिभिः स महीपतिः।  
@@ -197,6 +232,13 @@ Then, O monarch, king Hiranyavarman held a consultation with his ministers about
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ महात्म राजरु निश्चयिसिदरु: “ऒंदुवेळॆ राजन शिखंडिनियु कन्यॆये आगिद्दरॆ नावु पांचालराजनन्नु मनॆयिंद बंधिसि करॆदुकॊंडु बरोण.
+
+इन्नॊब्बनन्नु पांचाल नरेश्वरनन्नागि माडि नृपति द्रुपदनन्नु शिखंडियॊडनॆ संहरिसोण!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र वै निश्चितं तेषामभूद् राज्ञां महात्मनाम्।  
@@ -219,6 +261,11 @@ Then, O monarch, king Hiranyavarman held a consultation with his ministers about
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ क्षत्तारर ईश्वरनु दूतनन्नु पुनः पार्षतनिगॆ “निन्नन्नु कॊल्लुत्तेवॆ. निल्लु!” ऎंदु हेळि कळुहिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -256,6 +303,11 @@ Then, O monarch, king Hiranyavarman held a consultation with his ministers about
 And it was settled among those high-souled kings that if, O monarch, Sikhandin was really a daughter, they should bind the ruler of the Panchalas and drag him from his city, and installing another king over the Panchalas they should slay Drupada with Sikhandin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वभावदल्लि नाचिकॆयुळ्ळवनाद, तप्पितस्थनाद नराधिप पृथिवीपति द्रुपदनु तीव्र भयपट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि प्रकृत्या वै भीतः किल्विषी च नराधिपः।  
@@ -290,6 +342,11 @@ Taking that to be the fixed resolution (of all whom he had summoned) king Hirany
 "Bhishma continued, 'King Drupada was not naturally courageous. In consequence, again, of that offence of his, he became filled with fear. Sending his envoys again to the ruler of the Dasarnakas, king Drupada, afflicted with grief, approached his wife and took counsel with her.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शोककर्शित नराधिप द्रुपदनु दाशार्णनिगॆ दूतनन्नु कळुहिसि, एकांतदल्लि पत्नियॊडनॆ मातनाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विसृज्य दूतान् दाशार्णे द्रुपदः शोकमूर्छितः।  
@@ -316,6 +373,11 @@ Taking that to be the fixed resolution (of all whom he had summoned) king Hirany
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महा भयदिंद आविष्टनाद, शोकदिंद हृदयवन्नु कळॆदुकॊंड पांचालराजनु शिखंडिय तायि प्रियॆगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भयेन महताऽऽविष्टो हृदि शोकेन चाहतः।  
@@ -341,6 +403,11 @@ Taking that to be the fixed resolution (of all whom he had summoned) king Hirany
 And possessed with great fright and with heart afflicted with grief, the king of the Panchalas said unto his favourite wife, the mother of Sikhandin, these words, 'My powerful brother, king Hiranyavarman, having mustered a large force, is coming towards me in anger. Fools that we both are, what are we now to do in respect of this our daughter? Thy son, Sikhandin, hath been suspected to be a daughter. Under this suspicion, Hiranyavarman with his allies and followed by his army wisheth to slay me thinking that he hath been received by me!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नन्न संबंधी सुमहाबल नृपति हिरण्यवर्मनु कोपदिंद दॊड्ड सेनॆयॊंदिगॆ नन्नन्नु आक्रमणिसलिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभियास्यति मां कोपात् सम्बन्धी सुमहाबलः।  
@@ -360,6 +427,11 @@ And possessed with great fright and with heart afflicted with grief, the king of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूढनाद नानु ई कन्यॆय कुरितु ईग एनु माडलि? निन्न पुत्र शिखंडियु कन्यॆयॆंदु शंकिसुत्तिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +458,13 @@ And possessed with great fright and with heart afflicted with grief, the king of
 <details><summary>Ganguli</summary>
 
 O thou of beautiful hips, tell us now what is true or false in this, O beautiful lady! O blessed lady, hearing from thee first, I will settle how to act.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदरल्लि सत्यवेनॆंदु निश्चयिसि मित्ररु, अनुयायिगळ सेनॆगळॊंदिगॆ नानु अवनन्नु वंचिसिद्देनॆ ऎंदु तीर्मानिसि नन्नन्नु कित्तॊगॆयलु बयसिद्दानॆ.
+
+सुश्रोणि! शोभने! इदरल्लि यावुदु सत्य यावुदु सुळ्ळु ऎन्नुवुदन्नु हेळु. शुभे! निन्निंद सत्यवाक्यवन्नु केळि एनु माडबेको अदन्नु माडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -415,6 +494,11 @@ O thou of beautiful hips, tell us now what is true or false in this, O beautiful
 I am very much endangered and this child, Sikhandin, also is equally so. Indeed, O queen, O lady of the fairest complexion, thou too art threatened with danger! For the relief of all, tell me who asketh thee what the truth is! O thou of beautiful hips and sweet smiles, hearing what thou hast to say I shall act suitably. Although I have been deceived by thee as to the duties I owe towards a son, yet, O beautiful lady, from kindness I will act towards you both in a suitable manner.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वरवर्णिनि! संशयक्कॊळगागिरुव ननगॆ, बालकि शिखंडिनिगॆ मत्तु राणि! निनगू महा कष्टवु बंदॊदगिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं हि संशयं प्राप्तो बाला चेयं शिखण्डिनी।  
@@ -434,6 +518,11 @@ I am very much endangered and this child, Sikhandin, also is equally so. Indeed,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु केळुत्तिद्देनॆ. नम्मन्नॆल्लरन्नू बिडुगडॆगॊळिसलु सत्यवन्नु हेळु. सुश्रोणि! शुचिस्मिते! सत्यवन्नु तिळिदुकॊंडु इदर कुरितु एनु माडबेको अदन्नु माडुत्तेनॆ. शिखंडिनिगॆ नीनु हॆदरबेड! ई विषयदल्लि सत्यवन्नु तिळिदुकॊंडे मुंदुवरॆयुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -490,6 +579,11 @@ Therefore, do not fear, nor let this daughter of thine fear anything.
 Indeed, I have deceived the king of the Dasarnakas. Tell me, O highly blessed lady, how may I act towards him so that all may yet turn up well!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वरारोहे! पुत्रधर्मतनाद नाने वंचितनागिद्देनॆ. अंथह नन्निंद महीपति राजा दाशार्णकनु वंचितनागिद्दानॆ. महाभागे! आदुदरिंद इदरल्लि निनगॆ तिळिदिरुवुदन्नु सत्यवागि हेळु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया दाशार्णको राजा वञ्चितः स महीपतिः।  
@@ -520,6 +614,11 @@ Indeed, I have deceived the king of the Dasarnakas. Tell me, O highly blessed la
 Indeed, although the king knew everything, yet he addressed his wife in the presence of others in this way, to proclaim his own innocence before others. His queen then answered him in the following words.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तनगॆ गॊत्तिद्दरू शत्रुवन्नु तनगिदु गॊत्तिरलिल्लवॆंदु तोरिसिकॊडलु नरेंद्रनु हीगॆ ऒत्तायिसि केळलु आ देवियु महीपतिगॆ उत्तरिसिदळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानता हि नरेन्द्रेण ख्यापनार्थं परस्य वै।  
@@ -529,6 +628,11 @@ Indeed, although the king knew everything, yet he addressed his wife in the pres
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यद्यपि राजा द्रुपद सब कुछ जानते थे तो भी दूसरे लोगोंमें अपनी निर्दोषता सिद्ध करनेके लिये महारानीसे स्पष्ट शब्दोंमें पूछा। उनके प्रश्न करनेपर रानीने राजाको इस प्रकार उत्तर दिया॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि अंबोऽपाख्यान पर्वदल्लि द्रुपदप्रश्नॆयल्लि नूरातॊंभत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

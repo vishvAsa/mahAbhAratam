@@ -14,6 +14,11 @@ title_full = "153 मृतककी पुनर्जीवन-प्राप
 
 मृतककी पुनर्जीवन-प्राप्तिके विषयमें एक ब्राह्मण बालकके जीवित होनेकी कथा; उसमें गीध और सियारकी बुद्धिमत्ता
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मृतनादवन पुनर्जीवन प्राप्तिय विषयदल्लि ओर्व बालकनु जीवितनागुव कथॆ; अल्लि हद्दु मत्तु नरिय संवाद (1-117).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +74,15 @@ _युधिष्ठिरने पूछा—_ ‘पितामह! क�
 "Bhishma said, 'Listen, O king, to this story of the discourse between a vulture and a jackal as happened of old.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “पार्थ! हिंदॆ विदिशदल्लि नडॆद पुरातन इतिहासवाद हद्दु मत्तु नरिय संवादवन्नु नडॆदंतॆ केळु. [^bmr_12_149_149_1] [^bmr_12_149_149_2]
+
+[^bmr_12_149_149_1]: इदक्कॆ मॊदलु गीता प्रॆस् नल्लि ई ऒंदु अधिक श्लोकविदॆ: युधिष्ठिर उवाच।   कच्चित्पितामहेनासीच्छृतं वा दृष्टमेव च।   कच्चिन्मर्त्यो मृतो राजन् पुनरुज्जीवितोऽभवत्।।
+
+[^bmr_12_149_149_2]: नैमिषे ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु पार्थ यथावृत्तमितिहासं पुरातनम्।  
@@ -119,6 +133,13 @@ _भीष्मजीने कहा—_ कुन्तीनन्दन! �
 Indeed, the occurrence took place in the forest of Naimisha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नू यौवनवन्नु पडॆयदिद्द कुलद सर्वस्ववागिद्द बालकनन्नु ऎत्तिकॊंडु अवन कॆलवु दुःखित जनरु शोकविह्वलरागि रोदिसुत्तिद्दरु. [^bmr_12_149_149_3]
+
+[^bmr_12_149_149_3]: इदक्कॆ मॊदलु गीता प्रॆस् नल्लि ई ऒंदु अधिक श्लोकविदॆ: कस्याचिद्ब्राह्मणस्यासीद्दुःखलब्धः सुतो मृतः।   बाल एव विशालाक्षो बालग्रहनिपीडितः।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःखिताः केचिदादाय बालमप्राप्तयौवनम् ।  
@@ -138,6 +159,13 @@ Indeed, the occurrence took place in the forest of Naimisha.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ मृत बालकनन्नु ऎत्तिकॊंडु अवरु श्मशानद कडॆ हॊरटरु. अल्लि होगि अवनन्नु नॆलद मेलॆ इट्टुकॊंडु अत्यंत दुःखितरागि रोदिसिदरु. [^bmr_12_149_149_4]
+
+[^bmr_12_149_149_4]: रुरुदुर्भृशदुःखिताः ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +219,13 @@ Once upon a time a Brahmana had, after great difficulties, obtained a son of lar
 The child died of infantile convulsions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर रोदन शब्धवन्नु केळि अल्लिगॆ बंद हद्दॊंदु अवरिगॆ ई मातन्नाडितु: “ई लोकदल्लि निमगिरुव ई ऒब्बने मगनन्नु इल्लि बिट्टु हॊरटु होगिरि. तडमाडबेडि. इल्लिगॆ कालनु सहस्रारु स्त्री-पुरुषरन्नु तरुत्तानॆ मत्तु अवरॆल्लर बंधु बांधवरू अवरन्नु इल्लिये बिट्टु हॊरटु होगुत्तारॆ. [^bmr_12_149_149_5]
+
+[^bmr_12_149_149_5]: इदक्कॆ मॊदलु गीता प्रॆस् नल्लि ई ऒंदु अधिक श्लोकविदॆ: शोचंतस्तस्य पूर्वोक्तान् भाषितांश्चासकृत् पुनः।   तं बालं भूतले क्षिप्य प्रतिगंतुं न शक्नुयुः।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां रुदितशब्देन गृध्रोऽभ्येत्य वचोऽब्रवीत्।  
@@ -212,6 +247,11 @@ The child died of infantile convulsions.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई जगत्तॆल्लवू सुख-दुःखगळिंद व्याप्तवागिदॆ नोडि! इल्लि ऎल्लर संयोग-वियोगगळु मत्तॆ मत्तॆ नडॆयुत्तले इरुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +276,11 @@ The child died of infantile convulsions.
 <details><summary>Ganguli</summary>
 
 Some (amongst his kinsmen), exceedingly agitated by grief and indulging in loud lamentations, took up the boy of tender years, that sole wealth of his family.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मृतरन्नु श्मशानक्कॆ तॆगॆदुकॊंडु होगुववरु मत्तु श्मशानक्कॆ तॆगॆदुकॊंडु होगदे इरुववरु ऎल्ल जीवजंतुगळू तम्म आयस्सु पूर्णवाद कूडले ई जगत्तिनिंद हॊरटु होगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -265,6 +310,11 @@ Taking the deceased child they proceeded in the direction of the crematorium, Ar
 There is no need of your lingering in the crematorium, this horrible place, that is full of vultures and jackals and that abounds with skeletons and inspires every creature with dread. Whether friend or foe, no one ever comes back to life having once succumbed to the power of Time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हद्दु-नरिगळ संकुलगळिंद कूडिरुव, सर्वप्राणिगळिगू भयंकरवागिरुव मत्तु अनेक कंकालगळिरुव ई घोर श्मशानदल्लि निंतुकॊळ्ळबेडि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलं स्थित्वा श्मशानेऽस्मिन् गृध्रगोमायुसंकुले।  
@@ -284,6 +334,11 @@ There is no need of your lingering in the crematorium, this horrible place, that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रियनागिरलि अथवा द्वेषियागिरलि, कालधर्मवन्नु सेरिदवरु पुनः जीवितरागुवुदिल्ल. ऎल्ल प्राणिगळिगू इदे गति.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +365,11 @@ There is no need of your lingering in the crematorium, this horrible place, that
 Such, indeed, is the fate of all creatures, In this world of mortals, every one that is born is sure to die.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मर्त्यलोकदल्लि हुट्टिद ऎल्लरू सायलेबेकल्लवे? कृतांतनु विधिसिद मार्गदल्लि होद मृतनन्नु यारु ताने जीवितगॊळिसबल्लरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेण खलु मर्तव्यं मर्त्यलोके प्रसूयता।  
@@ -329,6 +389,11 @@ Such, indeed, is the fate of all creatures, In this world of mortals, every one 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भास्करनु अस्तनागुत्तिद्दानॆ. जनरु तम्म दिनद कॆलसगळन्नु मुगिसि निवृत्तरागुत्तिद्दारॆ. नीवू कूड निम्म सुतस्नेहवन्नु बिट्टु निम्म मनॆगळिगॆ हॊरटु होगिरि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +418,11 @@ Such, indeed, is the fate of all creatures, In this world of mortals, every one 
 <details><summary>Ganguli</summary>
 
 Who shalt restore to life one that is dead and gone on the way ordained by the Destroyer?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! हद्दिन आ मातन्नु केळि जोरागि अळुत्ता आ बांधवरु पुत्रनन्नु नॆलद मेलॆये बिट्टु हॊरटु होगलु सिद्धरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -400,6 +470,13 @@ At this hour when men are about to close their daily toil, the Sun is retiring t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तम्म आ मगन जीवितदल्लि निराशरागि दुःखितरागि अल्लिंद हॊरडलु निश्चयिसि हॊरटरु. [^bmr_12_149_149_6]
+
+[^bmr_12_149_149_6]: इदक्कॆ मॊदलु गीता प्रॆस् नल्लि ई ऒंदु अधिक श्लोकविदॆ: विनिष्चित्याथ च तदा विकोशंतस्ततस्ततः।   मृतमित्येव गच्छंतो निराशास्तस्य दर्शने।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निश्चितार्थाश्च ते सर्वे संत्यजन्तः स्वमात्मजम्।  
@@ -423,6 +500,13 @@ At this hour when men are about to close their daily toil, the Sun is retiring t
 <details><summary>Ganguli</summary>
 
 Go ye to your homes, casting off this affection for the child.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग मोडद बण्णद नरियॊंदु तन्न बिलदिंद हॊरबंदु हॊरडुत्तिद्द अवरिगॆ हेळितु: “मनुष्यरे! नीवॆष्टु निर्दयिगळु! [^bmr_12_149_149_7]
+
+[^bmr_12_149_149_7]: ध्वांक्षपक्षसवर्णस्तु ऎंब पाठांतरविदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -458,6 +542,11 @@ Hearing these words of the vulture, the grief of the kinsmen seemed to abate, an
 Spreading a few blades of Kusa grass on the ground and abandoning that dear child on the crematorium, why do ye go away with hearts of steel and casting off every affection for the darling? Surely, ye have no affection for that sweet-speeched child of tender years, whose words, as soon as they left his lips, used to gladden you greatly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूढरे! सूर्यनु इन्नू मुळुगिल्ल! भयपडबेडि. मगुविगॆ स्नेहवन्नु तोरिसि. अनेक प्रकारद मुहूर्तगळु बरुत्तिरुत्तवॆ. यावुदो शुभ गळिगॆयल्लि इवनु जीवितनू आगबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदित्योऽयं स्थितो मूढ़ाः स्नेहं कुरुत मा भयम्।  
@@ -484,6 +573,11 @@ Spreading a few blades of Kusa grass on the ground and abandoning that dear chil
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीवु ऎंथह निर्दयिगळु! पुत्रस्नेहवन्नु त्यजिसि ई पुत्रनन्नु श्मशान भूमिगॆ तंदु हाकिबिट्टिरि! इवनन्नु इल्लि बिट्टु ऎल्लि होगुत्तिद्दीरि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यूयं भूमौ विनिक्षिप्य पुत्रस्नेहविनाकृताः।  
@@ -509,6 +603,11 @@ Spreading a few blades of Kusa grass on the ground and abandoning that dear chil
 Behold the affection that even birds and beasts bear towards their offspring. Theirs is no return for bringing up their young ones. Like the sacrifices of the Rishis (that are never undertaken from desire of fruit or rewards) the affection of quadrupeds of birds and insects, bears no reward in heaven. Though delighting in their children, they are never seen to derive any benefit from the latter either here or hereafter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मधुर भाषिणी बालकन मेलॆ निमगॆ स्वल्पवू सुतस्नेहविल्लवॆंदु तोरुत्तिदॆ. केवल यार तॊदलु मातिनिंदले नीवु संतोषपडुत्तिद्दरो आ बालकने इवनल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वोऽस्त्यस्मिन् सुते स्नेहो बाले मधुरभाषिणि।  
@@ -530,6 +629,13 @@ Behold the affection that even birds and beasts bear towards their offspring. Th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पशुपक्षिगळल्लि यावरीतिय सुतस्नेहविदॆयॆंबुदन्नु नीवु नोडिल्लवे? पुत्रस्नेहवन्नु धारणॆमाडिरुव अवरिगॆ याव फलवू दॊरकुवुदिल्ल. यज्ञक्रियॆगळन्नु माडुव मुनिगळिगॆ परलोकदल्लि दॊरकुव फलवु स्नेहसंगिगळाद पक्षिकीटादि प्राणिगळिगॆ दॊरॆयलारदु. [^bmr_12_149_149_8]
+
+[^bmr_12_149_149_8]: ते पश्यत ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -566,6 +672,11 @@ Behold the affection that even birds and beasts bear towards their offspring. Th
 'Yet they cherish their young ones with affection. Their children, growing up, never cherish them in age. Yet are not they grieved when they do not behold their little ones?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्ररल्लि स्नेहवन्निट्टुकॊळ्ळुव आ पशुपक्षिगळिगॆ इह मत्तु परलोकदल्लि संतान पालनॆय याव लाभवू काणुवुदिल्ल. आदरू अवु तम्म संतानगळन्नु रक्षिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां पुत्राभिरामाणामिहलोके परत्र च।  
@@ -589,6 +700,11 @@ Behold the affection that even birds and beasts bear towards their offspring. Th
 <details><summary>Ganguli</summary>
 
 Where, indeed, is affection to be seen in human beings that they would own the influence of grief? Where would you go leaving here this child who is the perpetuator of his race? Do you shed tears for him for some time, and do you look at him a little longer with affection? Objects so dear are, indeed, difficult to abandon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दॊड्डवराद नंतर तम्म माता-पितृगळ पालन-पोषणॆयन्नु माडदे इद्दरू कूड अवरु तम्म प्रीतिय मक्कळन्नु नोडदे इद्दरॆ अवर शोकवु निल्लुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -616,6 +732,11 @@ Where, indeed, is affection to be seen in human beings that they would own the i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ मनुष्यरल्लि इष्टॊंदु स्नेहवु ऎल्लिंद ऎंदु अवरिगॆ अष्टॊंदु शोकवुंटागुत्तदॆ? इवनु निम्म कुलकर पुत्रनु. इवनन्नु बिट्टु नीवु ऎल्लिगॆ होगुत्तिद्दीरि?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -650,6 +771,11 @@ It is friends and not others that wait by the side of him that is weak, of him t
 Behold the affection that is cherished by even those that belong to the intermediate species!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवनिगागि इन्नू स्वल्प हॊत्तु कण्णीरु सुरिसिरि मत्तु इन्नू स्वल्प हॊत्तु इवनन्नु स्नेहदिंद नोडिरि. एकॆंदरॆ इंतह प्रिय संतानवन्नु बिट्टु होगुवुदु अत्यंत कष्टवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिरं मुञ्चत बाष्पं च चिरं स्नेहेन पश्यत।  
@@ -679,6 +805,11 @@ Behold the affection that is cherished by even those that belong to the intermed
 <details><summary>Ganguli</summary>
 
 How, indeed, can you go away, casting off this boy of eyes large as the petals of the lotus, and handsome as a newly-married youth washed clean and adorned with floral garlands?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शरीरवु क्षीणवागुत्तिरुव, दरिद्रनागिरुव मत्तु श्मशानाभिमुखनागिरुववन बळि अवन बांधवरु निंतुकॊळ्ळुत्तारॆये हॊरतु बेरॆ यारू अल्लिरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -714,6 +845,11 @@ Hearing these words of the jackal that had been indulging in such expressions of
 "The vulture said, 'Alas, ye men destitute of strength of mind, why do ye turn back at the bidding of a cruel and mean jackal of little intelligence?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वरिगू अवरवर प्राणगळु इष्टवागिरुत्तवॆ मत्तु ऎल्लरू इतरर स्नेहवन्नु बयसुत्तारॆ. तिर्यग्योनिगळल्लिरुव प्राणिगळल्लियू तम्म संतानगळ मेलॆ ऎंतह प्रेमविरुत्तदॆ ऎन्नुवुदन्नु नोडिरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वस्य दयिताः प्राणाः सर्वः स्नेहं च विन्दति।  
@@ -739,6 +875,13 @@ Hearing these words of the jackal that had been indulging in such expressions of
 Why do you mourn for that compound of five elements deserted by their presiding deities, no longer tenanted (by the soul), motionless, and stiff as a piece of wood?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्नान-माल्या विभूषितनागि हॊस मदुमगनंतॆ काणुव ई पद्मलोलायताक्ष[^bmr_12_149_149_9]नन्नु बिट्टु हेगॆ ताने होगुत्तिरुविरि?””
+
+[^bmr_12_149_149_9]: कमलद दळदळगळंतह विशाल मत्तु चंचल कण्णुगळिरुव
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्यक्त्वा कथं गच्छथेमं पद्मलोलायताक्षिकम्।  
@@ -758,6 +901,11 @@ Why do you mourn for that compound of five elements deserted by their presiding 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “कृपणनागि परिवेदिसुत्तिद्द नरिय आ मातन्नु केळि आ ऎल्ल मनुष्यरू शवद बळि हिंदिरुगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -789,6 +937,11 @@ Why do you mourn for that compound of five elements deserted by their presiding 
 Why do you not grieve for your own selves?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हद्दु हेळितु: “अय्यो! ई क्षुद्र अल्पबुद्धिय क्रूर नरिगॆ धिक्कार! इदर मातन्नु केळि हीनसत्त्वराद ई मनुष्यरु हिंदिरुगिबिट्टरल्ला!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो बत नृशंसेन जम्बुकेनाल्पमेधसा।  
@@ -816,6 +969,11 @@ _तब गीधने कहा—_ अहो! उस मन्दबुद्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पंचभूतगळिंद परित्यक्तनाद इवनु ऒण कट्टिगॆयंतागिबिट्टिद्दानॆ. नीवु इवनिगागि एकॆ शोकिसुत्तिरुविरि? ऒंदु दिन निम्मदू इदे अवस्थॆयागुवुदु. निम्म कुरितु एकॆ शोकिसुवुदिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चेन्द्रियपरित्यक्तं शुष्कं काष्ठत्वमागतम् ।  
@@ -842,6 +1000,11 @@ _तब गीधने कहा—_ अहो! उस मन्दबुद्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तीव्र तपस्सन्नाचरिसिरि. अदरिंद नीवु पापमुक्तरागुत्तीरि. तपस्सिनिंद ऎल्लवन्नू पडॆदुकॊळ्ळबहुदु. एकॆ विलपिसुत्तिद्दीरि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपः कुरुत वै तीव्रं मुच्यध्वं येन किल्बिषात्।  
@@ -861,6 +1024,13 @@ _तब गीधने कहा—_ अहो! उस मन्दबुद्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनिष्टगळु मत्तु भाग्यगळु शरीदॊंदिगे हुट्टुत्तवॆ. कॊनॆयिल्लद शोकवन्नित्तु इवनु ई लोकवन्नु बिट्टु हॊरटुहोगिद्दानॆ. [^bmr_12_149_149_10]
+
+[^bmr_12_149_149_10]: बालोऽयं ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -882,6 +1052,11 @@ _तब गीधने कहा—_ अहो! उस मन्दबुद्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धन, गोवुगळु, सुवर्ण, मणि-रत्नगळु मत्तु संतान इवुगळिगॆ तपस्से मूलवु. तपोयोगदिंदले इवु दॊरॆयुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनं गावः सुवर्णं च मणिरत्नमथापि च।  
@@ -902,6 +1077,11 @@ _तब गीधने कहा—_ अहो! उस मन्दबुद्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ माडिद कर्मगळ अनुसार सुख-दुःखगळन्नु पडॆदुकॊंडे जीवियु हुट्टुत्तानॆ मत्तु तन्न कर्मानुसार सुख-दुःखगळन्नु अनुभविसि हॊरटुहोगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाकृता च भूतेषु प्राप्यते सुखदुःखिता।  
@@ -921,6 +1101,11 @@ _तब गीधने कहा—_ अहो! उस मन्दबुद्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆय कर्मदॊंदिगॆ मगनिगॆ मत्तु मगन कर्मदॊंदिगॆ तंदॆय याव संबंधवू इल्ल. तम्म तम्म पाप-पुण्यगळ बंधनदल्लि बंधिसल्पट्टु जीवगळु कर्मानुसार विभिन्न मार्गगळल्लि होगुत्तिरुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -947,6 +1132,13 @@ _तब गीधने कहा—_ अहो! उस मन्दबुद्
 Do you practise austere penances by which you will succeed in cleansing yourselves from sin? Everything may be had by means of penances. What will lamentations do?
 
 ill-luck is born with the body. It is in consequence of that ill-luck that this boy has departed, plunging you into infinite grief. Wealth, kine, gold, precious gems, children, all have their root in penances. Penances again are the results of yoga (union of the soul with Godhead). Amongst creatures, the measure of weal or woe is dependent on the acts of a previous life. Indeed, every creature comes into the world taking with him his own measure of weal and woe. The son is not bound by the acts of the sire, or the sire by those of the son. Bound by their own acts, good and bad, all have to travel by this common road. Duly practise all the duties, and abstain from acts of unrighteousness. Reverentially wait, according to the directions of the scriptures, upon the gods and the Brahmanas. Cast off sorrow and cheerlessness, and abstain from parental affection. Leave the child on this exposed ground, and go ye away without delay. The actor alone enjoys the fruit of acts, good or bad, that he does. What concern have kinsmen with them? Casting off a (deceased) kinsman, however dear, kinsmen leave this spot.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीवु प्रयत्नपट्टु धर्मदल्लिये नडॆदुकॊळ्ळि. अधर्मदिंद हिंदॆसरियिरि. देवतॆगळु मत्तु द्विजर सेवॆयल्लि यथाकाल तत्पररागिरि. [^bmr_12_149_149_11]
+
+[^bmr_12_149_149_11]: न चाधर्मे मनः कृथाः।   ऎंब पाठांतरविदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -979,6 +1171,11 @@ ill-luck is born with the body. It is in consequence of that ill-luck that this 
 With eyes bathed in tears, they go away, ceasing to display affection for the dead.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शोक मत्तु दीनतॆगळन्नु त्यजिसि सुतस्नेहदिंद निवृत्तरागिरि. इवनन्नु इदे शून्य स्थळदल्लि बिट्टु शीघ्रवागि हिंदॆहोगि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोकं त्यजत दैन्यं च सुतस्नेहान्निवर्तत।  
@@ -1008,6 +1205,13 @@ Wise or ignorant, rich or poor, every one succumbs to Time, endued with acts, go
 "The jackal said, 'Alas, the affection cherished by your weeping selves that are overwhelmed with grief for your deceased child has been lessened by that light-brained vulture. Even this must be the case, since in consequence of his well-applied words fraught with tranquillity and capable of producing conviction, there that one goes back to the town, casting off affection that is so difficult to abandon. Alas, I had supposed that great is the grief felt by men indulging in loud lamentations for the death of a child and for the corpse on a crematorium, like that of kine bereft of calves.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुभ मत्तु दारुण कर्मगळन्नु माडिदरॆ अदर फलवन्नु कर्मवन्नु माडिदवने अनुभविसुत्तानॆ. अदरल्लि बांधवरेनु माडबल्लरु? [^bmr_12_149_149_12]
+
+[^bmr_12_149_149_12]: तथा कर्म ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् करोति शुभं कर्म तथा कर्म सुदारुणम्।  
@@ -1027,6 +1231,11 @@ Wise or ignorant, rich or poor, every one succumbs to Time, endued with acts, go
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बांधवरु तम्म प्रिय बांधवनन्नु इल्लि इट्टु इल्लिये निंतुकॊळ्ळुवुदिल्ल. स्नेहवन्नु बिट्टु कण्णुगळल्लि कण्णीरन्नु तुंबिसिकॊंडु हॊरटु होगुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1048,6 +1257,11 @@ Wise or ignorant, rich or poor, every one succumbs to Time, endued with acts, go
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्राज्ञनागिरलि अथवा मूर्खनागिरली, धनिकनागिरलि अथवा दरिद्रनागिरलि, ऎल्लरू तम्म शुभाशुभ कर्मफलगळॊंदिगॆ कालवशरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राज्ञो वा यदि वा मूर्खः सधनो निर्धनोऽपि वा।  
@@ -1067,6 +1281,11 @@ Wise or ignorant, rich or poor, every one succumbs to Time, endued with acts, go
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शोकिसि नीवु एनु माडबल्लिरि? ई मृतनिगागि एकॆ शोकिसुत्तिरुविरि? सर्वरिगू कालने प्रभुवु मत्तु कालनु धर्मतः ऎल्लर मेलू समान दृष्टियन्निट्टिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1091,6 +1310,11 @@ Wise or ignorant, rich or poor, every one succumbs to Time, endued with acts, go
 <details><summary>Ganguli</summary>
 
 Today, however, I understand what the measure of grief is of human beings on earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई मृत्युवु युवकरन्नु, बालकरन्नु, वृद्धरन्नु मत्तु गर्भदल्लिरुववरन्नु ऎल्लरन्नू प्रवेशिसुत्तानॆ. ई जगत्तिन ऎल्ल जीविगळ दशॆयू इदे आगिरुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1118,6 +1342,11 @@ Today, however, I understand what the measure of grief is of human beings on ear
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नरियु हेळितु: “अय्यो! ई मंदबुद्धि हद्दु निम्म स्नेहवन्नु शिथिलगॊळिसिबिट्टितु! नीवादरो पुत्रस्नेहदिंद तुंबिदवरागि अत्यंत शोकदिंदिद्दीरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो मन्दीकृतः स्नेहो गृध्रेणेहाल्पबुद्धिना।  
@@ -1143,6 +1372,11 @@ _इसपर गीदड़ने कहा—_ अहो! क्या इस
 Witnessing their great affection I had shed tears myself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हद्दिन उत्तम युक्तिगळिंद कूडिद न्यायसंगत मत्तु विश्वासोत्पादक वचनगळिंद प्रभावितरागि इवरॆल्लरू त्यजिसलु कष्टवाद स्नेहवन्नु परित्यजिसि हॊरटु होगुत्तिद्दारल्ला! इदॆंथह आश्चर्यवु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समैः सम्यक्प्रयुक्तैश्च वचनैः प्रत्ययोत्तरैः।  
@@ -1164,6 +1398,11 @@ Witnessing their great affection I had shed tears myself.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्यो! पुत्रवियोगदिंद पीडितरागि मृतकर ई शून्य स्थानक्कॆ बंदु अत्यंत दुःखदिंद रोदिसुत्तिरुव ई भूतलवासी मनुष्यर हृदयदल्लि करुविल्लद गोविनंतॆ ऎष्टॊंदु दुःखवागुत्तिरलिक्किल्ल? इदर अनुभववु इंदु ननगॆ आगुत्तिदॆ. एकॆंदरॆ इवर स्नेहद नॆपदिंद नन्न कण्णुगळिंदलू कण्णीरु सुरियुत्तिदॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1192,6 +1431,11 @@ Witnessing their great affection I had shed tears myself.
 (It seems however, that their affection is not strong)!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अभीष्टसिद्धिगागि सदा प्रयत्नपडुत्तले इरबेकु. आग दैवयोगदिंद अदर सिद्धियागुत्तदॆ. दैव मत्तु पुरुषार्थ ऎरडू कालदिंदले संपन्नवागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्नो हि सततं कार्यस्ततो दैवेन सिद्ध्यति।  
@@ -1212,6 +1456,11 @@ Witnessing their great affection I had shed tears myself.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+खेद मत्तु शिथिलतॆगॆ ऎंदू मनस्सिनल्लि स्थानवन्नीडबारदु. खेदविद्दरॆ सुखवॆल्लिंद बरुत्तदॆ? प्रयत्नदिंदले अभिलाषॆगळु पूर्णगॊळ्ळुत्तवॆ. आदुदरिंद नीवु ई बालकन रक्षणॆय प्रयत्नवन्नु बिट्टु निर्दयिगळागि ऎल्लिगॆ होगुत्तिरुविरि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिर्वेदः सदा कार्यो निर्वेदाद्धि कुतः सुखम्।  
@@ -1231,6 +1480,11 @@ Witnessing their great affection I had shed tears myself.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई बालकनु निम्मदे रक्त-मांसगळिंद माडल्पट्टिद्दानॆ. निम्म अर्धशरीरद समाननागिद्दानॆ मत्तु पितृगळ वंशवृद्धिमाडुववनागिद्दानॆ. इवनन्नु वनदल्लि बिट्टु ऎल्लिगॆ होगुत्तिद्दीरि?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1257,6 +1511,11 @@ Witnessing their great affection I had shed tears myself.
 One should always exert oneself. Thence does one succeed through destiny. Exertion and destiny, joining together, produce fruit. One should always exert oneself with hopefulness. How can happiness be had from despondency? Objects of desire may be won by resolution. Why then do you go back so heartlessly? Where do you go, abandoning in the wilderness this son of your own loins, this perpetuator of the race of his sires? Stay here till the sun sets and the evening twilight comes. You may then take away this boy with yourselves or stay with him.'
 
 "The vulture said, 'I am, ye men, a full thousand years of age today, but I have never seen a dead creature, male or female or of ambiguous sex, revive after death. Some die in the womb; some die soon after birth; some die (in infancy) while crawling (on all fours); some die in youth; and some in old age. The fortunes of all creatures, including even beasts and birds, are unstable. The periods of life of all mobile and immobile creatures are fixed beforehand. Bereaved of spouses and dear ones and filled with sorrow for (the death of) children, men leave this spot every day with agonised hearts for returning home. Leaving on this spot both friends and foes numbering by thousands, kinsmen afflicted with grief go back to their homes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आगलि! ऎल्लियवरिगॆ सूर्यास्तवागुवुदिल्लवो मत्तु संध्याकालवु उपस्थितवागुवुदो अल्लियवरॆगादरू नीवु इल्लि निल्लि. नंतर निम्म ई पुत्रनन्नु जॊतॆयल्लि करॆदुकॊंडु होगि अथवा इल्लिये बिट्टु होगि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1287,6 +1546,11 @@ One should always exert oneself. Thence does one succeed through destiny. Exerti
 <details><summary>Ganguli</summary>
 
 Cast off this lifeless body with no longer any animal heat in it and which is as stiff as a piece of wood! Why then do you not go away, leaving the body of this child which has become like a piece of wood and whose life has entered a new body? This affection (which ye are displaying) is unmeaning and this hugging of the child is fruitless. He does not see with his eyes or hear with his ears. Leaving him here, go ye away without delay.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हद्दु हेळितु: “मनुष्यरे! नानु हुट्टि इंदिगॆ ऒंदु साविर वर्षक्किंतलू हॆच्चागिदॆ. आदरॆ नानु ऎंदू यावुदे स्त्री-पुरुष अथवा नपुंसकनु मरणानंतर जीवितनादुदन्नु कंडिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1321,6 +1585,11 @@ _गीधने कहा—_ मनुष्यो! मुझे जन्म 
 Thus addressed by me in words which are apparently cruel but which in reality are fraught with reason and have a direct bearing with the high religion of emancipation, go ye back to your respective homes.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु गर्भदल्लिये सत्तुहोगुत्तारॆ. कॆलवरु हुट्टुत्तले सत्तुहोगुत्तारॆ. कॆलवरु नडॆयलु बंदाग सायुत्तारॆ. इन्नु कॆलवरु यौवनावस्थॆयल्लि सत्तु होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृता गर्भेषु जायन्ते जातमात्रा म्रियन्ति च।  
@@ -1340,6 +1609,13 @@ Thus addressed by me in words which are apparently cruel but which in reality ar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लि पशुपक्षिगळ भाग्यगळू अनित्यवादवु. स्थावर जंगमगळ जीवनदल्लियू आयस्सु प्रधानवागिरुत्तदॆ. [^bmr_12_149_149_13]
+
+[^bmr_12_149_149_13]: जंगमानां नगानां ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1361,6 +1637,11 @@ Thus addressed by me in words which are apparently cruel but which in reality ar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रिय पत्निय वियोगदिंद मत्तु पुत्रशोकदिंद संतप्तराद ऎष्टॊंदु प्राणिगळु प्रतिदिन शोकाग्नियल्लि सुडुत्ता ई श्मशानदिंद तम्म मनॆगळिगॆ हिंदिरुगुत्तारॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इष्टदारवियुक्ताश्च पुत्रशोकान्वितास्तथा ।  
@@ -1380,6 +1661,11 @@ Thus addressed by me in words which are apparently cruel but which in reality ar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎष्टो बांधवरु अत्यंत दुःखितरागि इल्लि साविरारु अप्रिय मत्तु नूरारु प्रिय व्यक्तिगळन्नु बिट्टु हॊरटुहोगिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1406,6 +1692,11 @@ Thus addressed by me in words which are apparently cruel but which in reality ar
 <details><summary>Ganguli</summary>
 
 Addressed thus by the vulture endued with wisdom and knowledge and capable of imparting intelligence and awakening the understanding, those men prepared themselves to turn their backs upon the crematorium. Grief, indeed, increaseth to twice its measure at sight of its object and at the remembrance of the acts of that object (in life).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई मृत बालकनु तेजोहीननागि ऒणगिद कट्टिगॆयंतॆ आगिबिट्टिद्दानॆ. इवन जीववु इन्नॊंदु शरीरदल्लि आसक्तवागिदॆ. ई निष्प्राण बालकन शववु कट्टिगॆयंतॆ आगिबिट्टिदॆ. नीवुगळु इवनन्नु इल्लिये बिट्टु एकॆ हॊरटुहोगुत्तिल्ल? निम्म ई स्नेहवु निरर्थकवादुदु मत्तु ई परिश्रमदल्लि याव फलवू इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1435,6 +1726,11 @@ Addressed thus by the vulture endued with wisdom and knowledge and capable of im
 Having heard these words of the vulture, the men resolved to leave the spot.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवनु कण्णुगळिंद नोडुत्तिल्ल मत्तु किविगळिंद केळुत्तिल्ल. आदुदरिंद नीवु इवनन्नु इल्लिये बिट्टु निम्म मनॆगळिगॆ एकॆ तॆरळुत्तिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्षुर्भ्यां न च कर्णाभ्यां संशृणोति समीक्षते।  
@@ -1462,6 +1758,11 @@ Just at that time the jackal, coming thither with quick steps, cast his eyes on 
 "The jackal said, 'Why, indeed, do you leave, at the vulture's bidding, this child of golden complexion, adorned with ornaments, and capable of giving the obsequial cake to his ancestors?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न ई मातु बहळ निष्ठुरवादुदॆंदु तोरुत्तदॆ. आदरू इदु हेतुगर्भितवागिदॆ मत्तु मोक्षधर्मद कुरितागिदॆ. आदुदरिंद इदन्नु ऒप्पिकॊंडु नन्न मातिनंतॆ नीवॆल्लरू निम्म निम्म मनॆगळिगॆ तॆरळिरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मोक्षधर्माश्रितैर्वाक्यैर्हेतुमद्भिः सुनिष्ठुरैः ।  
@@ -1482,6 +1783,11 @@ Just at that time the jackal, coming thither with quick steps, cast his eyes on 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यरे! नानु प्रज्ञॆ मत्तु विज्ञानयुक्तवाद मत्तु इतररिगू बुद्धिसंज्ञॆगळन्नु नीडुव मातनाडुत्तिद्देनॆ. कठोरवाद नन्न ई मातन्नु केळि हिंदिरुगिरि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1541,6 +1847,13 @@ If you abandon him, your affection will not come to an end, nor these piteous la
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नरियु हेळितु: “बंगारद वर्णदिंद कूडिरुव मत्तु भूषणगळिंद समलंकृतनागिरुव हागू पितृपिंडगळन्नु नीडुव ई पुत्रनन्नु हद्दिन मातन्नु केळि हेगॆ ताने बिट्टुहोगुत्तिद्दीरि? [^bmr_12_149_149_14]
+
+[^bmr_12_149_149_14]: गीता प्रॆस् नल्लि इदक्कॆ मॊदलु ई अधिक श्लोकविदॆ: शोको द्विगुणतां यात् दृष्ट्वा स्मृत्वा च चेष्टितम्।   इत्येतद्वचनं शृत्वा संनिवृत्तास्तु मानुषाः।   अपश्यत्तं तदा सुप्तं द्रुतमागत्य जंबुकः।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमं कनकवर्णाभं भूषणैः समलंकृतम्।  
@@ -1564,6 +1877,11 @@ _सियार बोला—_ बन्धुओ! देखो तो सह
 <details><summary>Ganguli</summary>
 
 On the other hand, your grief will certainly be greater.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई मृत बालकनन्नु इल्लि बिट्टु होगुवुदरिंद निम्म स्नेहवेनू कडिमॆयागुवुदिल्ल मत्तु निम्म ई रोदन-विलापगळु निंतुहोगुवुदिल्ल. बदलागि निम्म संतापवु निश्चयवागि इन्नू हॆच्चागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1591,6 +1909,11 @@ On the other hand, your grief will certainly be greater.
 It is heard that a Sudra named Samvuka having been slain and righteousness having been upheld by Rama of true prowess, a (dead) Brahmana child was restored to life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यपराक्रमी रामनु शंबुक ऎंब हॆसरिन शूद्रनन्नु कॊंदनंतर आ धर्मद प्रभावदिंद ओर्व मृत ब्राह्मण पुत्रनु जीवितनादनॆंदु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रूयते शम्बुके शूद्रे हते ब्राह्मणदारकः।  
@@ -1616,6 +1939,11 @@ It is heard that a Sudra named Samvuka having been slain and righteousness havin
 Similarly, the son of the royal sage Sweta died (prematurely).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये राजर्षि श्वेतन बालकनु तीरिकॊंडिद्दनु. आदरॆ धर्मनिष्ठ श्वेतनु अवनन्नु पुनः जीवितगॊळिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा श्वेतस्य राजर्षेर्बालो दृष्टान्तमागतः।  
@@ -1639,6 +1967,11 @@ Similarly, the son of the royal sage Sweta died (prematurely).
 <details><summary>Ganguli</summary>
 
 But the monarch, devoted to virtue, succeeded in reviving his dead child.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆये यारादरू सिद्ध मुनि अथवा देवतॆयु दॊरकिदरॆ दुःखदिंद रोदिसुत्तिरुव निम्म मेलॆ दयॆयन्नुंटुमाडबहुदु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1669,6 +2002,11 @@ After the same manner, in your case also, some sage or deity may be willing to g
 [^g12_12_153_7_n1]: The allusion is to the story of Rama having restored a dead Brahmana boy. During Rama's righteous reign there were no premature deaths in his kingdom. It happened, however, one day that a Brahmana father came to Rama's court and complained of the premature death of his son. Rama instantly began to enquire after the cause. Some sinful act in some corner of the kingdom, it was suspected, had caused the deed. Soon enough Rama discovered a Sudra of the name of Samvuka engaged in the heart of a deep forest in ascetic penances. The king instantly cut off the man's head inasmuch as a Sudra by birth had no right to do what that man was doing. As soon as righteousness was upheld, the deceased Brahmana boy revived. (Ramayana, Uttarakandam).
 
 "The vulture said, 'Why are you bathing this child with your tears? Why are you pressing him in this fashion with the touch of your palms? At the command of the grim king of justice the child has been sent to that sleep which knows no waking. Those that are endued with the merit of penances, those that are possessed of wealth, those that have great intelligence, in fact, all succumb to death. Even this is the place intended for the dead. It is always to be seen that kinsmen casting off thousands of kinsmen young and old, pass their nights and days in grief, rolling on the bare ground.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “नरियु हीगॆ हेळलु पुत्रवत्सल बांधवरु शोकदिंद पीडितरागि हिंदिरुगिदरु मत्तु बालकन तलॆयन्नु तम्म तॊडॆयमेलिट्टुकॊंडु जोरागि रोदिसतॊडगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1702,6 +2040,13 @@ After the same manner, in your case also, some sage or deity may be willing to g
 Cease this ardour in putting on the trappings of woe. That this child would come back to life is what passes belief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हद्दु हेळितु: “निम्म कण्णीरिनिंद तोयिसुत्तिरुव मत्तु नीवु कैगळिंद ऒत्तुत्तिरुव ई बालकनु धर्मराजन प्रयोगदिंद दीर्घनिद्रॆयन्नु प्रवेशिसिबिट्टिद्दानॆ. [^bmr_12_149_149_15]
+
+[^bmr_12_149_149_15]: गीता प्रॆस् नल्लि इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: तेषां रुदितशब्देन गृध्रोऽभ्येत्य वचोऽब्रवीत्।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्रुपातपरिक्लिन्नः पाणिस्पर्शप्रपीडितः ।  
@@ -1721,6 +2066,15 @@ _गीधने कहा—_ तुमलोगोंके आँसू ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तपस्सिनिंद संयुक्तरागिरुववरू कालवन्नु मीरलाररु. ई प्रेतपट्टणदल्लि ऎल्ल स्नेहगळू कॊनॆगॊळ्ळुत्तवॆ. [^bmr_12_149_149_16] [^bmr_12_149_149_17]
+
+[^bmr_12_149_149_16]: धनवंतो महाधियः ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+
+[^bmr_12_149_149_17]: सर्वे मृत्युवशं यांति ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1747,6 +2101,11 @@ _गीधने कहा—_ तुमलोगोंके आँसू ब�
 He will not get back his life at the bidding of the jackal. If a person once dies and takes leave of his body, his body never regains animation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूतलदल्लि सहस्रारु बालकरु मत्तु वृद्धरन्नु सदा त्यजिसि बांधवरु दिन रात्रि दुःखपडुत्तिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बालवृद्धसहस्राणि सदा संत्यज्य बान्धवाः।  
@@ -1766,6 +2125,11 @@ He will not get back his life at the bidding of the jackal. If a person once die
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुनः पुनः हिंदिरुगि बंदु शोकपडुवुदरिंद शोकवु कडिमॆयागुवुदिल्ल. इन्नु इवनु जीवितगॊळ्ळुव याव भरवसॆयू इल्लवागिदॆ. इंदु इवन पुनर्जीवनवु हेगॆ साध्यविदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1791,6 +2155,13 @@ He will not get back his life at the bidding of the jackal. If a person once die
 <details><summary>Ganguli</summary>
 
 Hundreds of jackals, by laying down their own lives, will not succeed in reviving this child in hundreds of years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरिय मातिनिंद इवनु पुनः जीववन्नु पडॆदुकॊळ्ळुवुदिल्ल. ऒम्मॆ देहवन्नु बिट्टुहोद जीववु पुनः आ देहवन्नु सेरुवुदिल्ल.
+
+नूरारु नरिगळु तम्म शरीरवन्नु बलिकॊट्टरू नूरु वर्षगळादरू ई बालकन्नु जीवितगॊळिसलु शक्यविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1825,6 +2196,11 @@ Hundreds of jackals, by laying down their own lives, will not succeed in revivin
 If, however, Rudra, or Kumara, or Brahman, or Vishnu, grant him a boon, then only may this child come back to life. Neither the shedding of tears, nor the drawing of long sighs, nor copious lamentations, will bring back this one to life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रुद्र, कुमार कार्तिकेय अथवा ब्रह्म अथवा विष्णु इवनिगॆ वरवन्नित्तरॆ ई शिशुवु पुनः जीवितगॊळ्ळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ रुद्रः कुमारो वा ब्रह्मा वा विष्णुरेव च॥७६॥  
@@ -1850,6 +2226,11 @@ If, however, Rudra, or Kumara, or Brahman, or Vishnu, grant him a boon, then onl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कण्णीरु सुरिसुवुदरिंद अथवा दीर्घ निट्टुसिरुबिडुवुदरिंद अथवा बहळ हॊत्तु अळुत्तिरुवुदरिंद इवनु पुनः जीवितनागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1880,6 +2261,11 @@ If, however, Rudra, or Kumara, or Brahman, or Vishnu, grant him a boon, then onl
 <details><summary>Ganguli</summary>
 
 Myself, the jackal, you all, and all the kinsmen of this one, with all our merits and sins, are on the same road (that this one has taken).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु, ई नरि मत्तु इवन बांधवराद नीवु ऎल्लरू धर्म मत्तु अधर्मवन्नु हॊत्तु इल्लि नम्म नम्म दारियल्लि सागुत्तिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1917,6 +2303,11 @@ For this reason one possessed of wisdom should, from a distance, avoid behaviour
 "The jackal said, 'Alas, terrible is the world of mortals! Here no creature can escape. Every creature's period of life, again, is short. Beloved friends are always departing.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्राज्ञनादवनु अप्रियवादुदन्नु, कठोरतॆयन्नु, परद्रोहवन्नु, परस्त्रीयन्नु, अधर्मवन्नु मत्तु सुळ्ळन्नु दूरदिंदले तडॆयबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्रियं परुषं चापि परद्रोहं परस्त्रियम् ॥ ७९ ॥  
@@ -1946,6 +2337,11 @@ For this reason one possessed of wisdom should, from a distance, avoid behaviour
 <details><summary>Ganguli</summary>
 
 It abounds with vanities and falsehoods, with accusations and evil reports.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्य, धर्म, शुभ, न्याय, प्राणिगळ मेलॆ अति दॊड्ड दयॆ, कुटिलतॆयिल्लदिरुवुदु, शठत्वद त्याग इवुगळन्नु प्रयत्नपूर्वकवागि अनुसरिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1979,6 +2375,11 @@ It abounds with vanities and falsehoods, with accusations and evil reports.
 Beholding again this incident that enhances pain and grief, I do not for a moment like this world of men. Alas, fie on you, ye men, that thus turn back, like foolish persons, at the vulture's bidding, though you are burning with grief on account of the death of this child. Ye cruel wights, how can you go away, casting off parental affection upon hearing the words of a sinful vulture of uncleansed soul? Happiness is followed by misery, and misery by happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तायि-तंदॆयरु, बांधवरु मत्तु सुहृदरु जीविसिरुवाग आवरन्नु चॆन्नागि नोडिकॊळ्ळदे इरुववरिगॆ धर्महानियुंटागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातरं पितरं वापि बान्धवान् सुहृदस्तथा ॥ ८१ ॥  
@@ -2010,6 +2411,11 @@ Beholding again this incident that enhances pain and grief, I do not for a momen
 In this world which is enveloped by both happiness and misery, none of these two exists uninterruptedly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कण्णुगळिंद नोडद मत्तु अंगांगगळन्नू हंदाडिसदे इरुववन जीवनवु अंत्यवागलु नीवु रोदिसि एनु ताने माडबल्लिरि?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो न पश्यति चक्षुर्भ्यां नेङ्गते च कथञ्चन ॥ ८२ ॥  
@@ -2035,6 +2441,11 @@ In this world which is enveloped by both happiness and misery, none of these two
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हद्दु हीगॆ हेळलु शोकदल्लि मुळुगिहोगिद्द बंधुगळु तम्म पुत्रनन्नु नॆलद मेलॆ मलगिसि अवन मेलिन स्नेहदिंद सुडुत्ता तम्म मनॆगळ कडॆ हॊरटरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2073,6 +2484,11 @@ In this world which is enveloped by both happiness and misery, none of these two
 Ye men of little understanding, whither would ye go, casting off on the bare ground this child of so much beauty, this son that is an ornament of your race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरियु हेळितु: “ई मर्त्यलोकवु अत्यंत दारुणवादुदु. इल्लि समस्त प्राणिगळ नाशवे नडॆयुत्तदॆ. प्रिय बंधुजनरिगॆ वियोगद कष्टवू प्राप्तवागुत्तदॆ. इल्लिय जीवनवु अति अल्पवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दारुणो मर्त्यलोकोऽयं सर्वप्राणिविनाशनः ।  
@@ -2093,6 +2509,11 @@ _तब सियारने कहा—_ यह मर्त्यलोक �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लि ऎल्लवू असत्य मत्तु अत्यंत कहियादुदु. -विरुद्धवागि मातनाडुववरु बहळष्टु इद्दारॆ. आदरॆ प्रियवागि मातनाडुववरु बहळ विरळ. इल्लिय भाववु शोक मत्तु दुःखगळन्नु हॆच्चिसुवंतहुदु. इदन्नु नोडि ननगॆ ई मनुष्यलोकवु ऒंदु मुहूर्तकालवू इष्टवागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2124,6 +2545,11 @@ _तब सियारने कहा—_ यह मर्त्यलोक �
 <details><summary>Ganguli</summary>
 
 Verily, I cannot dispel the idea from my mind that this child endued with comeliness and youth and blazing with beauty is alive. It is not meet that he should die. It seems that ye are sure to obtain happiness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्यो! मनुष्यरिगॆ धिक्कार! पापियू, अकृतात्मनू आद ई हद्दिन मातन्नु केळि पुत्रशोकदिंद पीडितराद नीवु बुद्धियिल्लदवरंतॆ हॊरटुहोगुत्तिद्दीरि! सुतस्नेहवन्नु बिट्टु स्नेहवुळ्ळवराद नीवु ऎल्लिगॆ होगुत्तिद्दीरि?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2183,6 +2609,11 @@ Ye that are afflicted with grief on account of the death of this child will sure
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुखद नंतर दुःखवू दुःखद नंतर सुखवू बरुत्तिरुत्तदॆ. सुख मत्तु दुःखगळु निरंतरवागि नडॆयुत्तिरुव ई लोकदल्लि सुख अथवा दुःखवु ऒंदे इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखस्यानन्तरं दुःखं दुःखस्यानन्तरं सुखम् ॥ ८८ ॥  
@@ -2215,6 +2646,13 @@ Ye that are afflicted with grief on account of the death of this child will sure
 Anticipating the probability of inconvenience and pain (if you remain here for the night) and fixing your hearts on your own comfort, whither would you, like persons of little intelligence, go, leaving this darling?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रूपसमन्वित बालकनु निम्म कुलद शोभॆयन्नु हॆच्चिसुववनु. रूपयौवन संपन्ननु. अग्निय कांतियिंद हॊळॆयुत्तिरुवनु. मूढरे! ई बालकनन्नु नॆलद मेलॆ इरिसि नीवु ऎल्लिगॆ होगुत्तिद्दीरि? [^bmr_12_149_149_18]
+
+[^bmr_12_149_149_18]: कुलशोभाकरं ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमं क्षितितले त्यक्त्वा बालं रूपसमन्वितम् ॥ ८९ ॥  
@@ -2244,6 +2682,11 @@ Anticipating the probability of inconvenience and pain (if you remain here for t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यरे! नानु नन्न मनस्सिनल्लि इवनु जीवंतनागिरुवनॆंदे काणुत्तिद्देनॆ. इदरल्लि संशयविल्ल. इवन नाशवागिल्ल. निमगॆ अवश्यवागियू सुखवुंटागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जीवन्तमेव पश्यामि मनसा नात्र संशयः।  
@@ -2270,6 +2713,13 @@ Anticipating the probability of inconvenience and pain (if you remain here for t
 [^g12_12_153_9_n1]
 
 [^g12_12_153_9_n1]: i.e., he is sure to come back to life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्रशोकाग्नियल्लि बॆंदु स्वयं नीवू मृतरादवरंतॆ आगिबिट्टिद्दीरि. आदुदरिंद ई रीति नीवु हिंदिरुगि होगुवुदु उचितवल्ल. इवनिगॆ दुःखवन्नित्तु स्वयं नीवु सुखवन्नु पडॆदुकॊंडु इवनन्नु इंदु इल्लिये बिट्टु अल्पबुद्धियवरंतॆ ऎल्लिगॆ होगुत्तिद्दीरि?”” [^bmr_12_149_149_19]
+
+[^bmr_12_149_149_19]: सुखसंभावनं ऎंब पाठांतरविदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2305,6 +2755,11 @@ Anticipating the probability of inconvenience and pain (if you remain here for t
 "Bhishma continued, 'Even thus, O king, the kinsmen of the deceased child, unable to decide upon what they should do, were, for accomplishment of his own purpose, induced by that sinful jackal who uttered agreeable falsehoods, that denizens of the crematorium who wandered every night in quest of food, to stay in that place.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आ नरियु सदा श्मशान भूमियल्लिये वासिसुत्तित्तु मत्तु तन्न कार्यसाधनॆगॆ रात्रियागुवुदन्ने कायुत्तित्तु. आदुदरिंद अदु धर्मविरोधी, सुळ्ळु मत्तु अमृतसमान मातन्नाडि आ बालकन बांधवरन्नु मध्यदल्लिये हिडिदिट्टुकॊंडित्तु. अवरु हॊरटु होगुत्तलू इरलिल्ल मत्तु अल्लिये निल्लुत्तलू इरलिल्ल. अंत्यदल्लि अवरिगॆ अल्लिये निल्लबेकायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा धर्मविरोधेन प्रियमिथ्याभिधायिना ।  
@@ -2337,6 +2792,11 @@ _भीष्मजीने कहा—_ राजन्! वह सिया�
 "The vulture said, 'Dreadful is this spot, this wilderness, that resounds with the screech of owls and teems with spirits and Yakshas and Rakshasas. Terrible and awful, its aspect is like that of a mass of blue clouds. Casting off the dead body, finish the funeral rites. Indeed, throwing away the body, accomplish those rites before the sun sets and before the points of the horizon become enveloped in gloom. The hawks are uttering their harsh cries. Jackals are howling fiercely. Lions are roaring. The sun is setting.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हद्दु हेळितु: “ई प्रदेशवु प्रेतगळिंद तुंबिकॊंडिदॆ. यक्ष राक्षसरु इल्लिगॆ बरुत्तिरुत्तारॆ. हलवारु गूबॆगळु कूगि करॆयुत्तिवॆ. आदुदरिंद ई कानन प्रदेशवु अत्यंत दारुणवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं प्रेतसमाकीर्णो यक्षराक्षससेवितः ।  
@@ -2356,6 +2816,11 @@ _तब गीधने कहा—_ मनुष्यो! यह वन्य
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भयंकरवाद घोरवाद मत्तु नीलमेघद समनाद कत्तलॆयु कवियुत्तिदॆ. ई शववन्नु इल्लिये बिट्टु नीवु प्रेतकार्यगळल्लि तॊडगिरि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2388,6 +2853,11 @@ _तब गीधने कहा—_ मनुष्यो! यह वन्य
 The trees on the crematorium are assuming a dark hue in consequence of the blue smoke of the funeral pyres.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूर्यनु मुळुगुवुदरॊळगॆ मत्तु दिक्कुगळु निर्मलवागिरुवागिरुवागले इवनन्नु इल्लिये बिट्टु प्रेतकार्यगळल्लि तॊडगिरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भानुर्यावत् प्रयात्यस्तं यावच्च विमला दिशः।  
@@ -2414,6 +2884,11 @@ The trees on the crematorium are assuming a dark hue in consequence of the blue 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लि तोळगळु क्रूरवागि कूगुत्तिवॆ. नरिगळु दारुणवागि कूगुत्तिवॆ. मृगेंद्र सिंहगळु गर्जिसुत्तिवॆ. रवियु अस्तंगतनागुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नदन्ति परुषं श्येनाः शिवाः क्रोशन्ति दारुणम्।  
@@ -2437,6 +2912,11 @@ The trees on the crematorium are assuming a dark hue in consequence of the blue 
 <details><summary>Ganguli</summary>
 
 The carnivorous denizens of this place, afflicted with hunger, are yelling in rage.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चितॆय कप्पु हॊगॆगळिंद इल्लिरुव वृक्षगळू अदे बण्णवन्नु हॊंदिवॆ. श्मशानदल्लिरुव निराहार प्राणिगळु गर्जिसुत्तिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2472,6 +2952,13 @@ All those creatures of horrible forms that live in this frightful place, all tho
 "The jackal said, 'Stay where you are! There is no fear even in this desert as long as the sun shines. Till the god of day sets, do ye remain here hopefully, induced by parental affection. Without any fear, indulging in lamentations as ye please, continue to look at this child with eyes of affection.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई दारुण प्रदेशदल्लिरुव ऎल्ल प्राणिगळू विक्रांतवीर्यवुळ्ळवुगळागिवॆ. मांसाहारिगळाद ई विकृत प्राणिगळु निम्मन्नु बॆदरिसुत्तिवॆ. [^bmr_12_149_149_20]
+
+[^bmr_12_149_149_20]: विक्रांतदेहाश्च ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे विकृतदेहाश्चाप्यस्मिन् देशे सुदारुणे।  
@@ -2491,6 +2978,13 @@ All those creatures of horrible forms that live in this frightful place, all tho
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई वनप्रदेशवु क्रूरमृगगळिंद तुंबिकॊंडिदॆ. इन्नु इल्लि निमगॆ अत्यंत दॊड्ड भयवन्नु ऎदुरिसबेकागुत्तदॆ. ई बालकनादरो ईग कट्टिगॆयंतागिबिट्टिद्दानॆ. इवनन्नु बिट्टुबिडि मत्तु नरिय मातिन लोभक्कॆ सिलुकिकॊळ्ळबेडि. [^bmr_12_149_149_21]
+
+[^bmr_12_149_149_21]: क्रूरश्चायं ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2515,6 +3009,11 @@ All those creatures of horrible forms that live in this frightful place, all tho
 <details><summary>Ganguli</summary>
 
 Frightful though this wilderness be, no danger will overtake you.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ नीवु विवेकभ्रष्टरागि नरिय सुळ्ळु मत्तु निष्फल मातुगळन्नु केळुत्ता इद्दरॆ ऎल्लरू नाशवागि होगुत्तीरि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2549,6 +3048,13 @@ Frightful though this wilderness be, no danger will overtake you.
 <details><summary>Ganguli</summary>
 
 In reality this wilderness presents an aspect of quiet and peace. It is here that the Pitris by thousands took leave of the world. Wait as long as the sun shines.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरियु हेळितु: “निल्लि! हॆदरबेडि! ऎल्लियवरॆगॆ भास्करनु बॆळकन्नु नीडुत्तानो अल्लियवरॆगॆ नीवु स्वल्पवू हॆदरबेकागिल्ल. अल्लियवरॆगॆ ई बालकन मेलिरुव निम्म स्नेहवन्नु तोरिसि ममतापूर्णरागि नडॆदुकॊळ्ळि. निर्भयरागि दीर्घकालदवरॆगॆ स्नेहदृष्टियिंद नोडिरि मत्तु बेकादष्टु रोदिसिरि. आदित्यनु काणुववरॆगॆ इल्लिये निल्लि. ई मांसाहारी हद्दिन मातिनिंदेनागबेकागिदॆ? [^bmr_12_149_149_22]
+
+[^bmr_12_149_149_22]: गीता प्रॆस् नल्लि इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: दारुणेऽस्मिन्वनोद्देशे भयं वो न भविष्यति।   अयं सौम्यो वनोद्देशे पितॄणां निधनाकरः।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2589,6 +3095,11 @@ _सियार बोला—_ ठहरो, ठहरो। जबतक य
 What are this vulture's words to you?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ नीवु ई हद्दिन तीव्रवू रभसवू आद मातुगळन्नु स्वीकरिसि मोहितात्मरादरॆ निम्म ई सुतनिगॆ भविष्यवे इल्लदंतागुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि गृध्रस्य वाक्यानि तीव्राणि रभसानि च।  
@@ -2621,6 +3132,11 @@ If with stupefied understandings ye accept the cruel and harsh speeches of the v
 "Bhishma continued, 'The vulture then addressed those men, saying that the sun had set. The jackal said that it was not so.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आ हद्दु मत्तु नरिगळु हसिदिद्दवु मत्तु तम्म उद्देश साधनॆगागि मृतकन बंधुगळॊंदिगॆ हीगॆ मातनाडुत्तिद्दवु. हद्दु सूर्यास्तवागि होयितु ऎंदु हेळुत्तित्तु मत्तु नरियु इन्नू सूर्यास्तवागिल्ल ऎंदु हेळुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृध्रोऽस्तमित्याह गतो गतो नेति च जम्बुकः।  
@@ -2646,6 +3162,11 @@ _भीष्मजी कहते हैं—_ राजन्! वे गी
 Both the vulture and the jackal felt the pangs of hunger and thus addressed the kinsmen of the dead child.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हद्दु मत्तु नरि तम्म तम्म कार्यवन्नु साधिसिकॊळ्ळुवुदरल्लि कंकणबद्धरागिद्दरु. अवरिब्बरन्नू हसिवु बायारिकॆगळु काडुत्तिद्दवु मत्तु इब्बरू शास्त्रगळन्नु आधरिसि मातनाडुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वकार्यबद्धकक्षौ तौ राजन् गृध्रोऽथ जम्बुकः।  
@@ -2665,6 +3186,13 @@ Both the vulture and the jackal felt the pangs of hunger and thus addressed the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवुगळल्लि ऒंदु नरियागित्तु मत्तु इन्नॊंदु पक्षियागित्तु. अवॆरडू ज्ञानद मातुगळन्नु तिळिदिद्दवु. आ इब्बर अमृतरूपी मातुगळिंद प्रभावितरागि आ मृतकन मनुष्य बांधवरु ऒम्मॆ अल्लिये निल्लुत्तिद्दरु मत्तु कॆलवॊम्मॆ हिंदिरुगि होगुत्तिद्दरु. [^bmr_12_149_149_23]
+
+[^bmr_12_149_149_23]: मृगपतत्रिणोः ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2697,6 +3225,11 @@ Both the vulture and the jackal felt the pangs of hunger and thus addressed the 
 Both of them had girded up their loins for accomplishing their respective purposes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शोक मत्तु दैन्यतॆयिंद आविष्टरागि अवरु रोदिसुत्ता अल्लिये निंतुकॊंडरु. तम्म तम्म कार्यसिद्धियन्नु माडिकॊळ्ळुवुदरल्लि कुशलरागिद्द हद्दु मत्तु नरिगळु निपुणतॆयिंद अवरन्नु चक्रदंतॆ तिरुगिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोकदैन्यसमाविष्टा रुदन्तस्तस्थिरे तदा ।  
@@ -2724,6 +3257,11 @@ Both of them had girded up their loins for accomplishing their respective purpos
 Exhausted with hunger and thirst, they thus disputed, having recourse to the scriptures. Moved (alternately) by these words, sweet as nectar, of those two creatures, viz., the bird and the beast, both of whom were endued with the wisdom of knowledge, the kinsmen at one time wished to go away and at another to stay there. At last, moved by grief and cheerlessness, they waited there, indulging in bitter lamentations. They did not know that the boast and the bird, skilled in accomplishing their own purposes, had only stupefied them (by their addresses). While the bird and the beast, both possessed of wisdom.. were thus disputing and while the kinsmen of the deceased child sat listening to them, the great god Sankara, urged by his divine spouse (Uma), came there with eyes bathed in tears of compassion. Addressing the kinsmen of the deceased child, the god said, 'I am Sankara the giver of boons.' With hearts heavy with grief, those men prostrated themselves before the great deity and said unto him in reply, 'Bereft of this one who was our only child, all of us are at the point of death. It behoveth thee to grant us life by granting life to this our son.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ज्ञान-विज्ञानद विषयगळन्नु तिळिदिद्द आ ऎरडू जंतुगळ नडुवॆ ई रीति वाद-विवादवु नडॆयुत्तिद्दाग मृतकन बांधवरु अल्लिये निंतिद्दरु. इष्टरल्लिये देवियिंद प्रेरितनाद देव शंकरनु अवर ऎदिरु प्रकटनादनु. अवन कण्णुगळु करुणारसदिंद ऒद्दॆयागित्तु. वरदायक शंकरनु आ मनुष्यरिगॆ “निमगॆ वरवन्नु नीडुत्तेनॆ” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तयोर्विवदतोर्विज्ञानविदुषोर्द्वयोः ।  
@@ -2746,6 +3284,11 @@ Exhausted with hunger and thirst, they thus disputed, having recourse to the scr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ दुःखित मनुष्यरु भगवंतनिगॆ प्रणमिसि ऎद्दु निंतु हीगॆ हेळिदरु: “प्रभो! ई ऒब्बने मगनिंद विहीनरागि नावु मृतरादंतॆये आगिबिट्टिद्देवॆ. नीनु नम्म ई पुत्रनन्नु जीवितगॊळिसि जीवनार्थिगळाद नम्मॆल्लरिगू जीवनदानद कृपॆ माडु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2779,6 +3322,13 @@ Exhausted with hunger and thirst, they thus disputed, having recourse to the scr
 Thus solicited, the illustrious deity, taking up a quantity of water in his hands granted unto that dead child life extending for a hundred years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीरु तुंबिद कण्णुगळुळ्ळ अवरु भगवंतनिगॆ हीगॆ हेळलु अवनु आ बालकनन्नु जीवितगॊळिसिदनु मत्तु अवनिगॆ नूरु वर्षगळ आयुष्यवन्नु दयपालिसिदनु. [^bmr_12_149_149_24]
+
+[^bmr_12_149_149_24]: चक्षुषा ऎंब पाठांतरविदॆ (गीता प्रॆस्). इल्लि इदे सरियॆंदु तोरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स भगवान् वारिपूर्णेन चक्षुषा ॥ ११३ ॥  
@@ -2810,6 +3360,11 @@ Thus solicited, the illustrious deity, taking up a quantity of water in his hand
 Ever employed in the good of all creatures, the illustrious wielder of Pinaka granted a boon unto both the jackal and the vulture in consequence of which their hunger was appeased. Filled with delight and having achieved great prosperity, the men bowed unto the god. Crowned with success, they then, O king, left that spot in great joy. Through persistent hopefulness and firm resolution and the grace of the great god, the fruits of one's acts are obtained without delay. Behold, the combination of circumstances and the resolution of those kinsmen. While they were crying with agonised hearts, their tears were wiped and dried up.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इष्टे अल्लदे सर्वभूतहितकारी पिनाकपाणी भगवान् शिवनु हद्दु मत्तु नरिगळिगॆ अवर हसिवॆयु नीगुवंतॆ वरवन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा गोमायुगृध्राभ्यां प्राददत् क्षुद्‌विनाशनम् ॥ ११४ ॥  
@@ -2835,6 +3390,13 @@ Ever employed in the good of all creatures, the illustrious wielder of Pinaka gr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! आग अवरॆल्लरू श्रेय-हर्षगळिंद उल्लसितरागि कृतकृत्यरागि महादेवनन्नु प्रणमिसिदरु मत्तु सुख हागू प्रसन्नतॆगळॊंदिगॆ अल्लिंद हॊरटरु. [^bmr_12_149_149_25]
+
+[^bmr_12_149_149_25]: प्रायो ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2862,6 +3424,11 @@ Ever employed in the good of all creatures, the illustrious wielder of Pinaka gr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वेदनॆगळिगॊळगागदे दृढ मत्तु प्रबल निश्चयदिंद प्रयत्नमाडिदरॆ देवाधिदेवन प्रसाददिंद बेगने फलवन्नु पडॆदुकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिर्वेदेन दीर्घेण निश्चयेन ध्रुवेण च ॥ ११६ ॥  
@@ -2888,6 +3455,11 @@ Ever employed in the good of all creatures, the illustrious wielder of Pinaka gr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दैवसंयोग मत्तु आ बंधु-बांधवर दृढ निश्चयवन्नु नोडु! इदरिंदागि स्वल्पवे समयदल्लि दीनतापूर्वकवागि रोदिसुत्तिद्द आ मनुष्यर कण्णीरन्नु ऒरॆसलायितु. इदु अवरु निश्चयपूर्वकवागि माडिद अनुसंधान मत्तु प्रयत्नद फलवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2923,6 +3495,11 @@ Ever employed in the good of all creatures, the illustrious wielder of Pinaka gr
 Behold, how within only a short time, through their steadiness of resolution, they obtained the grace of Sankara, and their afflictions dispelled, they were made happy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शंकरन कृपॆयिंदागि आ दुःखित जनरु सुखवन्नु पडॆदुकॊंडरु. पुत्रनु पुनर्जीवितनाद आ आश्चर्यवन्नु कंडु प्रहृष्टरू विस्मितरू आदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसादं शङ्करात् प्राप्य दुःखिताः सुखमाप्नुवन्।  
@@ -2947,6 +3524,11 @@ Behold, how within only a short time, through their steadiness of resolution, th
 <details><summary>Ganguli</summary>
 
 Indeed, through Sankara's grace, O chief of the Bharatas, those sorrowing kinsmen were filled with amazement and delight at the restoration of their child to life. Then, O king, casting off that grief of which their child had been the cause, those Brahmanas, filled with delight, quickly went back to their town taking the restored child with them. Behaviour like this has been laid down for all the four orders. By frequently listening to this auspicious story fraught with virtue, profit, and salvation, a man obtains happiness both here and hereafter.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! राजन्! शंकरन प्रसाददिंद आ ऎल्लरू पुत्रशोकवन्नु त्यजिसि प्रसन्नचित्तरागि पुत्रनन्नु जॊतॆयल्लि करॆदुकॊंडु तम्म नगरवन्नु प्रवेशिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2977,6 +3559,11 @@ Indeed, through Sankara's grace, O chief of the Bharatas, those sorrowing kinsme
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+चातुर्वर्ण्यदवरॆल्लरिगू इदु बुद्धि प्रदर्शकवागिदॆ. धर्म, अर्थ मत्तु मोक्षयुक्तवाद ई शुभ इतिहासवन्नु सदा केळुवुदरिंद मनुष्यनु इह मत्तु परलोकगळल्लि आनंदवन्नु अनुभविसुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा बुद्धिः समस्तानां चातुर्वर्ण्ये निदर्शिता ॥ १२१ ॥  
@@ -2987,6 +3574,11 @@ Indeed, through Sankara's grace, O chief of the Bharatas, those sorrowing kinsme
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 चारों वर्णोंमें उत्पन्न हुए सभी लोगोंके लिये यह बुद्धि प्रदर्शित की गयी है। धर्म, अर्थ और मोक्षसे युक्त इस शुभ इतिहासको सदा सुननेसे मनुष्य इहलोक और परलोकमें आनन्दका अनुभव करता है॥१२१-१२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि आपद्धर्म पर्वदल्लि गृध्रगोमायुसंवादे कुमारसंजीवन ऎन्नुव नूरानल्वत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

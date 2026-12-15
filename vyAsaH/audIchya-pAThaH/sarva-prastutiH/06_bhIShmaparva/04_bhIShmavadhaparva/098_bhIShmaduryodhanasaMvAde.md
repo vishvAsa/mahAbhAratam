@@ -14,6 +14,16 @@ title_full = "098 भीष्मका दुर्योधनको अर्
 
 भीष्मका दुर्योधनको अर्जुनका पराक्रम बताना और भयंकर युद्धके लिये प्रतिज्ञा करना तथा प्रातःकाल दुर्योधनके द्वारा भीष्मकी रक्षाकी व्यवस्था
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीष्मनन्नु शिखंडियिंद रक्षिसबेकॆंदु दुर्योधननु दुःशासननिगॆ आदेशवन्नित्तुदुदु (1-23). परस्पर व्यूहरचनॆ (24-44). उत्पात दर्शन (45-53).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुनन पराक्रमगळन्नु नॆनपिसिकॊडुत्ता “युद्धदल्लि अवरिंदलादरू हतनागि यमसादनक्कॆ होगुत्तेनॆ. अथवा अवरन्नु संग्रामदल्लि संहरिसि निनगॆ प्रीतियादुदन्नु कॊडुत्तेनॆ.” ऎंदु भीष्मनु दुर्योधननन्नु कळुहिसिदुदु (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +42,11 @@ title_full = "098 भीष्मका दुर्योधनको अर्
 <details><summary>Ganguli</summary>
 
 Sanjaya said, "The high-souled Bhishma, deeply pierced with wordy daggers by thy son, became filled with great grief. But he said not a single disagreeable word in reply.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “निन्न मगन मातॆंब मुळ्ळुगळिंद बहळ आळदवरॆगू चुच्चल्पट्ट पितामहनु महा दुःखदिंद आविष्टनादरू अप्रियवादुदेनन्नू हेळलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +77,11 @@ _संजय कहते हैं—_ महाराज! आपके पु
 <details><summary>Ganguli</summary>
 
 Indeed, mangled by those wordy daggers and filled with grief and rage, he sighed like a snake and reflected (in silence) for a long while.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुःखरोषसमन्वितनाद लोकविदरल्लि श्रेष्ठनु अंकुशदिंद नोयिसल्पट्ट आनॆयंतॆ निट्टुसिरु बिडुत्ता, कोपदिंद देवासुरगंधर्वरॊडनॆ लोकगळन्नु सुट्टुबिडुवनो ऎन्नुवंतॆ कण्णुगळन्नु मेलॆत्ति बहळ हॊत्तु आलोचिसि निन्न मगनिगॆ सामदिंद कूडिद ई मातन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -117,6 +137,11 @@ Raising his eyes then, and as if consuming, from wrath, the world with the celes
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“दुर्योधन! एकॆ हीगॆ नन्नन्नु मातॆंब शल्यगळिंद नोयिसुत्तिरुवॆ? निनगॆ प्रियवादुदन्नु माडलु यथशक्तियागि प्रयत्निसुत्तिद्देनॆ. निन्न हितवन्ने बयसि समराग्नियल्लि प्राणगळन्नु अर्पिसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अब्रवीत् तव पुत्रं स सामपूर्वमिदं वचः।  
@@ -157,6 +182,11 @@ Raising his eyes then, and as if consuming, from wrath, the world with the celes
 When the brave son of Pandu gratified Agni in the forest of Khandava, having vanquished Sakra himself in battle, even that is a sufficient indication.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शूर पांडवनु रणदल्लि शक्रनन्नु पराजयगॊळिसि खांडववन्नित्तु अग्नियन्नु ऎंदु तृप्तिपडिसिदनो अदे पर्याप्तवाद निदर्शनवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा तु पाण्डवः शूरः खाण्डवेऽग्निमतर्पयत्।  
@@ -180,6 +210,11 @@ When the brave son of Pandu gratified Agni in the forest of Khandava, having van
 <details><summary>Ganguli</summary>
 
 When, O mighty-armed one, the same son of Pandu rescued thee while thou wert being led away a captive by the Gandharvas, even that is a sufficient indication.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! ऎंदु अपहरिसल्पट्ट निन्नन्नु गंधर्वरिंद पांडवनु बिडुगडॆ माडिदनो अदे पर्याप्त निदर्शनवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -207,6 +242,11 @@ When, O mighty-armed one, the same son of Pandu rescued thee while thou wert bei
 On that occasion, O lord, thy brave uterine brothers had all fled, as also Radha's son of the Suta caste. That (rescue, therefore, by Arjuna) is a sufficient indication.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! निन्न शूर सोदररु मत्तु सूतपुत्र राधेयनु ओडिहोदद्दे पर्याप्त निदर्शनवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रवमाणेषु शूरेषु सोदरेषु तव प्रभो।  
@@ -232,6 +272,11 @@ On that occasion, O lord, thy brave uterine brothers had all fled, as also Radha
 In Virata's city, alone he fell upon all of us united together.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नावॆल्लरू विराटनगरदल्लि ऒट्टिगे इद्दाग अवनु ऒब्बने नम्मॊडनॆ युद्धमाडि जयिसिदुदे पर्याप्त निदर्शनवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च नः सहितान् सर्वान् विराटनगरे तदा।  
@@ -255,6 +300,11 @@ In Virata's city, alone he fell upon all of us united together.
 <details><summary>Ganguli</summary>
 
 That is a sufficient indication. Vanquishing in battle both Drona and myself excited with rage, he took away our robes. That is a sufficient indication.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि द्रोणनन्नू दिग्भ्रमॆगॊळिसि, नन्नन्नू, कर्णनन्नू, द्रौणियन्नू, सुमहारथ कृपनन्नू संयुगदल्लि सोलिसि, वस्त्रगळन्नु तॆगॆदुकॊंडु होद अदे पर्याप्त निदर्शनवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -344,6 +394,11 @@ Having vanquished Karna also who is very boastful of his manliness, he gave the 
 The son of Pritha defeated in battle the Nivatakavachas who were incapable of defeat by Vasava himself. That is a sufficient indication. Who, indeed, is capable of vanquishing in battle the son of Pandu by force, him, viz., that hath for his protector the Protector of the Universe armed with conch, discus, and mace?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि वासवनिगू जयिसलसाद्यराद निवातकवचरन्नु समरदल्लि गॆद्द पार्थने पर्याप्त निदर्शनवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवातकवचान् युद्धे वासवेनापि दुर्जयान्।  
@@ -398,6 +453,11 @@ Vasudeva is possessed of infinite power, and is the Destroyer of the Universe.
 He is the highest Lord of all, the God of gods, the Supreme Soul and eternal. He hath been variously described, O king, by Narada and other great Rishis. In consequence of thy folly, however, O Suyodhana, thou knowest not what should be said and what should not. The man on the point of death beholdeth all trees to be made of gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि रभसनागिरुव पांडवनन्नु रणदल्लि गॆल्ललु यारुताने शक्तरु? मोहदिंद नीनु एनन्नु हेळबेकु एनन्नु हेळबारदु ऎन्नुवुदन्नु अर्थमाडिकॊळ्ळुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तोऽसि बहुशो राजन् नारदाद्यैर्महर्षिभिः।  
@@ -421,6 +481,11 @@ He is the highest Lord of all, the God of gods, the Supreme Soul and eternal. He
 <details><summary>Ganguli</summary>
 
 So thou also, O son of Gandhari, seest everything inverted.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गांधारे! मरणवु सन्निहितवादाग मनुष्यनु ऎल्ल वृक्षगळन्नू कांचनदवुगळॆंदे काणुत्तानॆ. हागॆ नीनू कूड विपरीतगळन्नु काणुत्तिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -447,6 +512,11 @@ So thou also, O son of Gandhari, seest everything inverted.
 <details><summary>Ganguli</summary>
 
 Having provoked fierce hostilities with the Pandavas and the Srinjayas, fight now (thyself) with them in battle. Let us see thee act like a man.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वयं नीने सृंजयरु मत्तु पांडवरॊंदिगॆ महा वैरवन्नु कट्टिकॊंडिरुवॆ. इंदु नीने रणदल्लि युद्धमाडु. पुरुषनागु. नोडुत्तेवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -481,6 +551,11 @@ Having provoked fierce hostilities with the Pandavas and the Srinjayas, fight no
 As regards myself, I will, O tiger among men, slay all the Somakas and the Panchalas assembled together, avoiding Sikhandin alone.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! नानादरो शिखंडियन्नु बिट्टु सेरिरुव सर्व सोमकरन्नू पांचालरन्नू संहरिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं तु सोमकान् सर्वान् पञ्चालांश्च समागतान्।  
@@ -504,6 +579,11 @@ As regards myself, I will, O tiger among men, slay all the Somakas and the Panch
 <details><summary>Ganguli</summary>
 
 Slain by them in battle, I will go to Yama's abode, or slaying them in battle, I will give thee joy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि अवरिंदलादरू हतनागि यमसादनक्कॆ होगुत्तेनॆ. अथवा अवरन्नु संग्रामदल्लि संहरिसि निनगॆ प्रीतियादुदन्नु कॊडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -531,6 +611,11 @@ Slain by them in battle, I will go to Yama's abode, or slaying them in battle, I
 Sikhandin was born in Drupada's palace as female at first. She became a male in consequence of the grant of a boon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिखंडियु हिंदॆ राजमनॆयल्लि स्त्रीयागिये हुट्टिद्दनु. स्त्रीयागिद्द शिखंडिनियु वरदानदिंद पुरुषनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वं हि स्त्री समुत्पन्ना शिखण्डी राजवेश्मनि।  
@@ -554,6 +639,11 @@ Sikhandin was born in Drupada's palace as female at first. She became a male in 
 <details><summary>Ganguli</summary>
 
 After all, however, she is Sikhandini. Him I will not slay even if I have to lose my life, O Bharata.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! प्राणत्याग माडबेकागि बंदरू नानु अवनन्नु संहरिसुवुदिल्ल. धात्रनिंद निर्मितळागिद्द शिखंडिनियु ईगलू स्त्रीयॆंदे मन्निसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -581,6 +671,11 @@ After all, however, she is Sikhandini. Him I will not slay even if I have to los
 She is the same Sikhandini that the Creator had first made her. Pass the night in happy sleep, O son of Gandhari. Tomorrow I will fight a fierce battle about which men will speak as long as the world lasts.' Thus addressed by him, thy son, O monarch, came away.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गांधारे! सुखवागि निद्दॆमाडु. ऎल्लियवरॆगॆ मेदिनियिरुवळो अल्लियवरॆगॆ जनरु मातनाडिकॊळ्ळुवंथह महारणवन्नु नानु नाळॆ निर्मिसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखं स्वपिहि गान्धारे श्वोऽपि कर्ता महारणम्।  
@@ -600,6 +695,11 @@ She is the same Sikhandini that the Creator had first made her. Pass the night i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनेश्वर! हीगॆ हेळलु निन्न मगनु गुरुविगॆ तलॆबागि नमस्करिसि तन्न बिडारक्कॆ तॆरळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -624,6 +724,11 @@ She is the same Sikhandini that the Creator had first made her. Pass the night i
 <details><summary>Ganguli</summary>
 
 And saluting his signior with a bow of the head, he came back to his own tent. Coming back, the king dismissed his attendants. And soon then that destroyer of foes entered his abode. And having entered (his tent) the monarch passed the night (in. sleep).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आगमिसि राजनु महाजनरन्नु कळुहिसिदनु. आ शत्रुक्षयंकर पार्थिवनु तक्षणवे डेरॆयन्नु प्रवेशिसि रात्रियन्नु कळॆदनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -660,6 +765,11 @@ And when the night dawned, rising up, the king, ordered all the royal warriors, 
 [^g6_6_99_1_n1]: Some of the Bengal texts, in the first line of the 6th, incorrectly read sa-run for Sakram.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “रात्रियु कळॆदु बॆळगागुत्तले ऎद्दु नृपनु राजरन्नु करॆयिसि आज्ञापिसिदनु: “सेनॆयन्नु सिद्धगॊळिसि. इंदु भीष्मनु रणदल्लि क्रुद्धनागि सोमकरन्नु संहरिसुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रविष्टः स निशां तां च गमयामास पार्थिवः।  
@@ -693,6 +803,11 @@ And when the night dawned, rising up, the king, ordered all the royal warriors, 
 <details><summary>Ganguli</summary>
 
 Hearing those copious lamentations of Duryodhana in the night, Bhishma regarded them, O king, as commands to himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रात्रियल्लि दुर्योधननु बहळवागि अळुत्ता हेळिदन्नु केळि, अदु तन्नन्नु युद्धदिंद हिंदॆसरियलु हेळिदुदॆंदु मनगंडु बहळ खिन्ननागि पराधीनतॆयन्नु निंदिसि शांतनवनु रणदल्लि अर्जुननॊडनॆ युद्ध माडलु बयसि दीर्घ योचनॆयल्लि मुळुगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -755,6 +870,11 @@ Filled with great grief and deprecating the status of servitude, Santanu's son r
 Understanding from signs that Ganga's son had been thinking of that, Duryodhana, O king, commanding Dussasana, saying, 'O Dussasana, let cars be quickly appointed for protecting Bhishma. Let all the two and twenty divisions (of our army) be urged on.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! गांगेयनु चिंतिसुत्तिरुवुदन्नु अवन मुखभावदिंदले अर्थमाडिकॊंड दुर्योधननु दुःशासननन्नु करॆदु आज्ञापिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इङ्गितेन तु तञ्ज्ञात्वा गाङ्गेयेन विचिन्तितम्।  
@@ -781,6 +901,11 @@ Understanding from signs that Ganga's son had been thinking of that, Duryodhana,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“दुःशासन! भीष्मनन्नु रक्षिसलु समर्थ रथगळन्नु कूडले सिद्धगॊळिसु. नम्मल्लिरुव इप्पत्तॆरडु अनीकगळन्नू इदक्कागिये मीसलिडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासन रथास्तूर्णं युज्यन्तां भीष्मरक्षिणः।  
@@ -804,6 +929,11 @@ Understanding from signs that Ganga's son had been thinking of that, Duryodhana,
 <details><summary>Ganguli</summary>
 
 That hath now come about which we had been thinking for a series of years, viz., the slaughter of the Pandavas with all their troops and the acquisition (by ourselves) of the kingdom. In this matter, I think, the protection of Bhishma is our foremost duty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बहळ वर्षगळिंद योचिसिकॊंडु बंदिद्द समयवु ईग बंदॊदगिदॆ. सैन्यदॊंदिगॆ पांडवर वधॆ मत्तु राज्यप्राप्ति इवॆरडू आगलिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -831,6 +961,11 @@ That hath now come about which we had been thinking for a series of years, viz.,
 Protected by us, he will protect us and slay the Parthas in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदरल्लि भीष्मन अभिरक्षणॆये माडबेकाद्दु ऎंदु नन्न अभिप्राय. अवनन्नु नावु रक्षिसिदरॆ अवनु नम्म सहायकनागि पार्थरन्नु युद्धदल्लि संहरिसबल्लनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र कार्यतमं मन्ये भीष्मस्यैवाभिरक्षणम्।  
@@ -850,6 +985,11 @@ Protected by us, he will protect us and slay the Parthas in battle.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ आ विशुद्धात्मनु ननगॆ हेळिद्दनु - “नानु शिखंडियन्नु कॊल्लुवुदिल्ल. मॊदलु अवनु हॆण्णागि हुट्टिद्दनु. आदुदरिंद अवनु रणदल्लि ननगॆ वर्ज्य.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -871,6 +1011,11 @@ Protected by us, he will protect us and slay the Parthas in battle.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नानु तंदॆगॆ इष्टवादुदन्नु माडलु एनु माडिदॆनॆंदु लोकवे तिळिदिदॆ. महाबाहो! हिंदॆये नानु संपद्भरित राज्य मत्तु स्त्रीयन्नु त्यजिसिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकस्तद् वेद यदहं पितुः प्रियचिकीर्षया।  
@@ -890,6 +1035,11 @@ Protected by us, he will protect us and slay the Parthas in battle.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरशेष्ठ! नानु स्त्रीयन्नु, मॊदलु स्त्रीयागि हुट्टिदवरन्नु ऎंदू युद्धदल्लि कॊल्लुवुदिल्ल. निनगॆ ई सत्यवन्नु हेळुत्तिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -924,6 +1074,13 @@ Protected by us, he will protect us and slay the Parthas in battle.
 Of cleansed soul, he said unto me,--I will not slay Sikhandini. He was a female before, O king, and, therefore, should be avoided by me in battle. The world knoweth, O thou of mighty arms, that from desire of doing good to my father, I formerly gave up a swelling kingdom. I will not, therefore, slay in battle, O foremost of men, any female or anybody that was a female before. This that I tell thee is true. This Sikhandin, O king, was first born a female. Thou hast heard that story. She was born as Sikhandini after the manner I told thee before the battle began. Taking her birth as a daughter she hath become a man. Indeed, she will fight with me, but I will never shoot my arrows at her.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई शिखंडियु मॊदलु स्त्रीयागिद्दनु ऎंदु नीनू केळिरबहुदु. युद्धद तयारियल्लिये निनगॆ हेळिदंतॆ इवनु शिखंडिनियागि हुट्टिद्दनु.
+
+भारत! कन्यॆयागि हुट्टि पुरुषनाद अवनू युद्धमाडुत्तिद्दानॆ. अवन मेलॆ नानु ऎंदू बाणगळन्नु प्रयोगिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं स्त्रीपूर्वको राजञ्छिखण्डी यदि ते श्रुतः।  
@@ -956,6 +1113,11 @@ Of cleansed soul, he said unto me,--I will not slay Sikhandini. He was a female 
 As regards all other Kshatriyas desirous of victory to the Pandavas, O sire, whom I may get within my reach on the field of battle, I will slay them.--These were the words that Ganga's son acquainted with the scriptures, that chief of Bharata's race, said unto me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ मगू! युद्धदल्लि पांडवर जयवन्नु बयसि नन्नॊडनॆ युद्धमाडबरुव क्षत्रियरॆल्लरन्नू संहरिसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युद्धे हि क्षत्रियांस्तात पाण्डवानां जयैषिणः।  
@@ -975,6 +1137,11 @@ As regards all other Kshatriyas desirous of victory to the Pandavas, O sire, who
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ननगॆ शास्त्रविदु भरतश्रेष्ठ गांगेयनु हेळिद्दनु. आदुदरिंद सर्वप्रकारदिंदलू भीष्मनन्नु रक्षिसबेकॆंब अभिप्राय.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -999,6 +1166,11 @@ As regards all other Kshatriyas desirous of victory to the Pandavas, O sire, who
 <details><summary>Ganguli</summary>
 
 Therefore, with my whole soul I think that protecting the son of Ganga is our foremost duty. The very wolf may slay the lion left unprotected in the great forest. Let not Ganga's son be slain by Sikhandin like the lion slain by the wolf.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महावनदल्लि रक्षणॆयिल्लद सिंहवन्नु तोळवे कॊल्लबहुदु. शिखंडियॆंब तोळवु ई सिंहवन्नु कॊल्लबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1026,6 +1198,11 @@ Therefore, with my whole soul I think that protecting the son of Ganga is our fo
 Let our maternal uncle Sakuni, and Salya, and Kripa, and Drona, and Vivingsati, carefully protect the son of Ganga. If he is protected, (our) victory is certain.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सोदरमाव शकुनि, शल्य, कृप, द्रोण, विविंशति इवरु प्रयत्नपट्टु गांगेयनन्नु रक्षिसलि. इवनन्नु रक्षिसिदरॆ जयवु खंडित.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातुलः शकुनिः शल्यः कृपो द्रोणो विविंशतिः।  
@@ -1049,6 +1226,11 @@ Let our maternal uncle Sakuni, and Salya, and Kripa, and Drona, and Vivingsati, 
 <details><summary>Ganguli</summary>
 
 "Hearing these words of Duryodhana, all surrounded Ganga's son with a large division of cars.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधनन मातन्नु केळि राजरु रथसेनॆगळिंद गांगेयनन्नु ऎल्ल कडॆगळिंदलू सुत्तुवरॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1076,6 +1258,11 @@ Let our maternal uncle Sakuni, and Salya, and Kripa, and Drona, and Vivingsati, 
 And thy sons also, taking up their position around Bhishma, proceeded to battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न पुत्ररू कूड गांगेयनन्नु सुत्तुवरॆदु तम्म नडुगॆयिंद भूमियन्नु नडुगिसुत्ता पांडवरन्नु क्षोभिसुत्ता संतोषदिंद मुंदुवरॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्राश्च तव गाङ्गेयं परिवार्य ययुर्मुदा।  
@@ -1099,6 +1286,11 @@ And thy sons also, taking up their position around Bhishma, proceeded to battle.
 <details><summary>Ganguli</summary>
 
 And they all went, shaking the earth and the welkin, and causing fear in the hearts of the Pandavas. The mighty car-warriors (of the Kaurava army), supported by those cars and elephants, and clad in mail, stood in battle, surrounding Bhishma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तमवागि सुसज्जितवाद रथगळिंद मत्तु आनॆगळिंद कूडि, कवचगळन्नु धरिसि समवस्थितरागि महारथरु रणदल्लि भीष्मनन्नु सुत्तुवरॆदरु. देवासुरर युद्धदल्लि त्रिदशरु वज्रधारिणिय हेगो हागॆ अवरु आ महारथनन्नु रक्षिसुत्ता निंतिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1160,6 +1352,13 @@ And all of them took up their positions for protecting that mighty car-warrior l
 Then king Duryodhana once more addressing his brother, said, 'Yudhamanyu protects the left wheel of Arjuna's car, and Uttamaujas his right wheel. And (thus protected) Arjuna protects Sikhandin. O Dussasana, adopt such steps that, protected by Partha, Sikhandin may not be able to slay Bhishma left unprotected by us.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजा दुर्योधननु पुनः सहोदरनिगॆ हेळिदनु: “अर्जुनन रथद बलचक्रवन्नु युधामन्युवू ऎडचक्रवन्नु उत्तमौजसनू कायुत्तिद्दारॆ. अर्जुननु शिखंडियन्नु रक्षिसुत्तिद्दानॆ.
+
+दुःशासन! पार्थन रक्षणॆयल्लिद्द अवनु नम्मिंद तप्पिसिकॊंडु भीष्मनन्नु कॊल्लदंतॆ माडु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनो राजा पुनर्भ्रातरमब्रवीत्।  
@@ -1196,6 +1395,11 @@ Then king Duryodhana once more addressing his brother, said, 'Yudhamanyu protect
 Hearing these words of his brother, thy son Dussasana, accompanied by the troops, advanced for battle, placing Bhishma in the van.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अण्णन आ मातन्नु केळि निन्न मग दुःशासननु भीष्मनन्नु मुंदाळुवागि माडिकॊंडु सेनॆयॊंदिगॆ हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातुस्तद् वचनं श्रुत्वा पुत्रो दुःशासनस्तव ॥ ४९ ॥  
@@ -1227,6 +1431,11 @@ Hearing these words of his brother, thy son Dussasana, accompanied by the troops
 Beholding Bhishma (thus surrounded by a large number of cars), Arjuna, that foremost of car-warriors, addressed Dhrishtadyumna and said, 'O prince, place that tiger among men, Sikhandin, today in front of Bhishma, I myself will be his protector, O prince of Panchala."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रथसेनॆगळिंद परिवृतनागिरुव भीष्मनन्नु नोडि रथिगळल्लि श्रेष्ठ अर्जुननु धृष्टद्युम्ननिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मं तु रथवंशेन दृष्ट्‌वा समभिसंवृतम् ॥ ५० ॥  
@@ -1253,6 +1462,11 @@ Beholding Bhishma (thus surrounded by a large number of cars), Arjuna, that fore
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नरव्याघ्र! अनघ! पांचाल्य! इंदु भीष्मन ऎदुरिगॆ अवनिगॆ रक्षणॆयन्नित्तु शिखंडियन्नु निल्लिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिखण्डिनं नरव्याघ्रं भीष्मस्य प्रमुखे नृप।  
@@ -1262,6 +1476,11 @@ Beholding Bhishma (thus surrounded by a large number of cars), Arjuna, that fore
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘नरेश्वर! पांचालराजकुमार! आज तुम पुरुषसिंह शिखण्डीको भीष्मके सामने उपस्थित करो। मैं उसकी रक्षा करूँगा’॥५१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भीष्मवध पर्वदल्लि भीष्मदुर्योधनसंवाद ऎन्नुव तॊंभत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

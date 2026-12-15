@@ -14,6 +14,11 @@ title_full = "101 वृत्रासुरका वध और असुर�
 
 वृत्रासुरका वध और असुरोंकी भयंकर मन्त्रणा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वृत्रासुरवधॆ (1-15). सोत कालेयरु समुद्रदल्लि अडगिकॊंडिदुदु (16-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "101 वृत्रासुरका वध और असुर�
 <details><summary>Ganguli</summary>
 
 "Lomasa said, 'Armed with the Vajra then, and supported by celestials endued with great might, Indra then approached Vritra, who was then occupying the entire earth and the heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “अनंतर आ वज्रियु बलशालि देवतॆगळ रक्षणॆयल्लि पर्वत शृंगगळंतॆ महाकायराद, आयुधगळन्नु ऎत्तिहिडिद कालकेयर ऒग्गट्टिन रक्षणॆयल्लि भूमि मत्तु स्वर्गगळन्नु आवरिसि बरुत्तिरुव वृत्रनन्नु ऎदुरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -89,6 +99,11 @@ And he was guarded on all sides by huge-bodied Kalakeyas with upraised weapons r
 And the encounter that took place between the gods and the Danavas lasted for a short while and was, O chief of the Bharatas, terrific in the extreme, appalling as it did the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! तक्षणवे देवतॆगळॊंदिगॆ दानवर लोकक्के महा संकटवन्नु तंद युद्धवु प्रारंभवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युद्धं समभवद् देवानां दानवैः सह।  
@@ -108,6 +123,11 @@ And the encounter that took place between the gods and the Danavas lasted for a 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तम्म वीरबाहुगळिंद खड्गगळन्नु मेलॆत्ति, गुंपागि युद्धक्कॆ बंदु ऎरगुवाग परस्परर शरीरगळु ऒंदक्कॊंदु तागि शब्धद तुमुलवुंटायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +154,11 @@ And the encounter that took place between the gods and the Danavas lasted for a 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अंतरिक्षदिंद भूमिय मेलॆ उरुळुत्तिद्द शिरगळु तालवृक्षदिंद उदुरि कॆळगॆ बीळुत्तिद्द ताळॆकायिगळंतॆ कंडवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिरोभिः प्रपतद्भिश्चाप्यन्तरिक्षान्महीतलम् ।  
@@ -158,6 +183,11 @@ And the encounter that took place between the gods and the Danavas lasted for a 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बंगारद कवचगळन्नु धरिसिद्द कालकेयरु परिघायुधगळन्नु हिडिदु बॆट्टक्कॆ तगुलिद काड्गिच्चिनंतॆ देवतॆगळमेलॆ ऎरगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +214,11 @@ And the encounter that took place between the gods and the Danavas lasted for a 
 And loud was the clash of swords and scimitars upraised and warded off by heroic hands in course of those fierce encounters. And heads (severed from trunks) began to roll from the firmament to the earth like fruits of the palmyra palm falling upon the ground, loosened from their stalks. And the Kalakeyas armed with iron-mounted bludgeons and cased in golden mail ran against the gods, like moving mountains on conflagration.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेगदिंद ओडि बरुत्तिरुव अवर वेगवन्नु सहिसलारदे, अवर सेनॆयन्नु ऒडॆदु मुन्नुग्गलारदे देवतॆगळ सेनॆयु ऒडॆदु भयदिंद पलायनगैयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां वेगवतां वेगं साभिमानं प्रधावताम्।  
@@ -207,6 +242,11 @@ And loud was the clash of swords and scimitars upraised and warded off by heroic
 <details><summary>Ganguli</summary>
 
 And the gods, unable to stand the shock of that impetuous and proudly advancing host, broke and fled from fear. Purandara of a thousand eyes, beholding the gods flying in fear and Vritra growing in boldness, became deeply dejected.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भयभीतरागि ई रीति अवरु पलायनमाडुत्तिरुवुदन्नु मत्तु वृत्रनु इन्नू अधिकवागि बॆळॆयुत्तिरुवुदन्नु कंड सहस्राक्ष पुरंदरनु अतीव दुःखपरनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -259,6 +299,11 @@ And the foremost of gods Purandara, himself, agitated with the fear of the Kalak
 And when the celestials beheld that Sakra was thus protected by Vishnu, each of them imparted unto him his own energy. And the spotless Brahmarshis also imparted their energies unto the chief of the celestials. And favoured thus by Vishnu and all the gods and by the high-blessed Rishis also, Sakra became mightier than before. And when Vritra learnt that the chief of the celestials had been filled with might of others, he sent forth some terrific roars.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुग्गुत्तिरुव शक्रनन्नु नोडिद सनातन विष्णुवु तन्नदे तेजस्सन्नित्तु शक्रन बलवन्नु हॆच्चिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं शक्रं कश्मलाविष्टं दृष्ट्वा विष्णुः सनातनः।  
@@ -290,6 +335,11 @@ And when the celestials beheld that Sakra was thus protected by Vishnu, each of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विष्णुविनिंद वृद्धिहॊंदिद शक्रनन्नु नोडि देवगणगळु मत्तु अमल ब्रह्मर्षिगळु तम्म तम्म तेजस्सन्नु अवनिगॆ नीडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विष्णुना गोपितं शक्रं दृष्ट्वा देवगणास्ततः।  
@@ -317,6 +367,13 @@ And when the celestials beheld that Sakra was thus protected by Vishnu, each of 
 <details><summary>Ganguli</summary>
 
 And at these roars of his, the earth, the directions, the firmament, heaven, and the mountains all began to tremble.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विष्णु, देवतॆगळु मत्तु महाभाग ऋषिगळ सहायदिंद शक्रन बलवु वृद्धिसितु.
+
+त्रिदशाधिपनु बलशालियादुदन्नु तिळिद वृत्रनु महा गर्जनॆयन्नु गैदनु. अवन निनाददिंद भूमि, दिक्कुगळु, आकाश, स्वर्ग मत्तु पर्वतगळु ऎल्लवू तत्तरिसि नडुगिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -350,6 +407,11 @@ And at these roars of his, the earth, the directions, the firmament, heaven, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ घोररूपी महाकायन रववन्नु केळिद परमभीतप्त महेंद्रनु भयदिंद अवसरदल्लि अवन वधॆगॆंदु महा वज्रवन्नु बिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो महेन्द्रः परमाभितप्तः  
@@ -377,6 +439,11 @@ And at these roars of his, the earth, the directions, the firmament, heaven, and
 <details><summary>Ganguli</summary>
 
 And the chief of the celestials, deeply agitated on hearing that fierce and loud roar, was filled with fear, and desiring to slay the Asura soon, hurled, O king, the mighty Vajra. And struck with Indra's Vajra the great Asura decked in gold and garlands fell head-long, like the great mountain Mandara hurled of yore from Vishnu's hands; and although the prince of Daityas was slain, yet Sakra in panic ran from the field, desiring to take shelter in a lake, thinking that the Vajra itself had not been hurled from his hands and regarding that Vritra himself was still alive.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ कांचनमालधारि महासुरनु शक्रन वज्रदिंद हॊडॆयल्पट्टु, हिंदॆ पर्वतगळल्लि श्रेष्ठ महा पर्वत मंदरवु विष्णुविन कैयिंद कळचि बिद्दंतॆ कॆळगुरुळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -414,6 +481,11 @@ And the chief of the celestials, deeply agitated on hearing that fierce and loud
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ दैत्रश्रेष्ठनु हतनादरू भयार्तनाद शक्रनु सरोवरक्कॆ धुमुकि मुळुगिदनु. तन्न कैयिंदले प्रयोगिसिद्द वज्रवु वृत्रनन्नु कॊल्लुत्तदॆ ऎन्नुवुदरल्लि नंबिकॆ इल्लदॆ भयदल्लि हागॆ माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् हते दैत्यवरे भयार्तः  
@@ -450,6 +522,11 @@ The celestials, however, and the great Rishis became filled with joy, and all of
 And struck with panic at sight of the assembled celestial host, the afflicted Danavas fled to the depths of the sea. And having entered the fathomless deep, teeming with fishes and crocodiles, the Danavas assembled together and began to proudly conspire for the destruction of the three worlds. And some amongst them that were wise in inferences suggested courses of action, each according to his judgment. In course of time, however, the dreadful resolution arrived at those conspiring sons of Diti, was that they should, first of all, compass the destruction of all persons possessed of knowledge and ascetic virtue. The worlds are all supported by asceticism. Therefore, they said, 'Lose no time for the destruction of asceticism.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळॆल्लरू संतोषदिंद नलिदाडिदरु. महर्षिगळु इंद्रनन्नु कॊंडाडिदरु. बेगने ऎल्ल सुररू सेरि वृत्रन वधॆयिंद परितपिसुत्तिद्द दैत्यरन्नु संहरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे च देवा मुदिताः प्रहृष्टा  
@@ -481,6 +558,13 @@ And struck with panic at sight of the assembled celestial host, the afflicted Da
 <details><summary>Ganguli</summary>
 
 Compass ye without delay the destruction of those on earth that are possessed of ascetic virtues, that are conversant with duties and the ways of morality, and that have a knowledge of Brahma; for when these are destroyed, the universe itself will be destroyed.' And all the Danavas, having arrived at this resolution for the destruction of the universe, became highly glad.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळिंद हतरागुत्तिद्द अवरु भयार्तरागि समुद्रवन्नु प्रवेशिसिदरु. रत्नदिंदॊडगूडिद, तिमिंगिल संकुलगळिंदॊडगूडिद अळतॆये इल्लद आळवन्नु प्रवेशिसिदरु.
+
+अल्लि ऎल्लरू ऒट्टिगॆ नसुनगुत्ता मूरू लोकगळ विनाशार्थवागि मंत्रालोचनॆ माडिदरु. अल्लि कॆलवरु योचिसि निर्धरिसुववरिद्दरॆ इतररु आ उपायगळन्नु अनुसरिसि कार्यगतगॊळिसुववरिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -526,6 +610,15 @@ Compass ye without delay the destruction of those on earth that are possessed of
 And thenceforth they made the ocean--that abode of Varuna--with billows high as hills, their fort, from which to make their sallies."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि चिंतिसिद विचारगळु क्रमेण कालयोगदंतॆ घोरवायितु. विद्यॆ तपस्सिनल्लि निरतरादर विनाशवु मॊट्ट मॊद  कार्यवागबेकॆंदु निश्चयिसिदरु.
+
+“तपस्से ई सर्व लोकगळन्नु नडॆसुत्तिदॆ. आदुदरिंद तपस्सन्नु नाशपडिसलु अवसर माडबेकु. ई भूमियल्लि ऎष्टु मंदि यार्यारु धर्मविदुगळु, तपस्विगळु, तिळिदिरुववरु इद्दारो अवरॆल्लरन्नू क्षिप्रवागि वधिसबेकु. अवरु नाशवादरॆ जगत्ते नाशवागुत्तदॆ.”
+
+ई रीति संतोषदिंद जगत्तिन विनाशवन्नु निर्धरिसिद अवरॆल्लरू रत्नाकर वरुणालयवन्नु तम्म महा कोटॆयन्नागिसि आश्रय हॊंदिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तु तत्र क्रमकालयोगाद्  
@@ -547,6 +640,11 @@ And thenceforth they made the ocean--that abode of Varuna--with billows high as 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वहाँ क्रमशः दीर्घकालतक उपायचिन्तनमें लगे हुए उन असुरोंने यह घोर निश्चय किया कि जो लोग विद्वान् और तपस्वी हों, सबसे पहले उन्हींका विनाश करना चाहिये। सम्पूर्ण लोग तपसे ही टिके हुए हैं। अतः तुम सब लोग तपस्याके विनाशके लिये शीघ्रतापूर्वक कार्य करो। भूमण्डलमें जो कोई भी तपस्वी, धर्मज्ञ एवं उन्हें जानने-माननेवाले लोग हों, उन सबका तुरंत वध कर डालो। उनके नष्ट होनेपर सारा जगत् नष्ट हो जायगा। इस प्रकार बुद्धि और विचारसे हीन वे समस्त दैत्य संसारके विनाशकी बात सोचकर अत्यन्त हर्षका अनुभव करने लगे। उत्ताल तरंगोंसे भरे हुए वरुणके निवासस्थान रत्नाकर समुद्ररूप दुर्गका आश्रय लेकर वे उसमें निर्भय होकर रहने लगे॥२०—२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि अगस्त्योपाख्यानदल्लि तॊंभत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

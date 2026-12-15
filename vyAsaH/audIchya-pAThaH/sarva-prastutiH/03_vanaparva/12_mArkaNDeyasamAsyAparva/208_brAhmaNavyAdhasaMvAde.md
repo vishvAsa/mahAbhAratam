@@ -14,6 +14,11 @@ title_full = "208 धर्मव्याधद्वारा हिंसा 
 
 धर्मव्याधद्वारा हिंसा और अहिंसाका विवेचन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ईगिन वृत्तियन्नु फलवन्नागित्त हिंदिन कर्मदोषगळन्नु कॊनॆगॊळिसलु साध्यवाद प्रयत्नवन्नु माडुत्तिद्दानॆंदु व्याधनु हेळुवुदु (1-2). औषधगळु, तोटद हसिरुगळ जॊतॆ पशुगळु मत्तु मृगपक्षिगळू लोकद आहारगळॆंदु श्रुतियु हेळुत्तदॆयॆंदू; शिबि-रंतिदेव मॊदलाद राजरु मांसवन्नु बळसिद्दरॆंदू; देवतॆगळिगू, पितृगळिगू यथाविधियागि यथाश्रद्धॆयिंद नीडि तिंदरॆ तिंदुदर पापवन्नु पडॆयुवुदिल्लवॆंदू व्याधनु कौशिकनिगॆ विवरिसुवुदु (3-16). लोकदल्लि काणुव बहळष्टु धर्म मत्तु अधर्मयुक्त विपर्यासगळन्नु वर्णिसि स्वकर्मदल्लि निरतनादवनु यशस्वियागुत्तानॆ ऎन्नुवुदु (17-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "208 धर्मव्याधद्वारा हिंसा 
 <details><summary>Ganguli</summary>
 
 "Markandeya continued, 'The pious fowler, O Yudhishthira, then said to that Brahmana, 'Undoubtedly my deeds are very cruel, but, O Brahmana, Destiny is all-powerful and it is difficult to evade the consequence of our past actions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “युधिष्ठिर! आग धर्मव्याधनु विप्रनिगॆ हेळिदनु. “नानु आचरिसुत्तिरुव ई कर्मवु घोरवादुदु ऎन्नुवुदरल्लि संशयवे इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +75,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 And this is the karmic evil arising out of sin committed in a former life. But, O Brahmana, I am always assiduous in eradicating the evil. The Deity takes away life, the executioner acts only as a secondary agent. And we, O good Brahmana, are only such agents in regard to our karma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! हिंदॆ माडिद कर्मगळ विधियु बलशालि मत्तु दाटुवुदु कष्ट. इदु नानु हिंदॆ माडिद कर्मदोषगळ फल. ब्रह्मन्! ई दोषवन्नु कॊनॆगॊळिसलु ननगादष्टु प्रयत्निसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विधिस्तु बलवान् ब्रह्मन् दुस्तरं हि पुरा कृतम्।  
@@ -94,6 +109,11 @@ And this is the karmic evil arising out of sin committed in a former life. But, 
 <details><summary>Ganguli</summary>
 
 Those animals that are slain by me and whose meat I sell, also acquire karma, because (with their meat), gods and guests and servants are regaled with dainty food and the manes are propitiated.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! हिंदॆये विधियिंद विहितवादुदक्कॆ घातकनु निमित्तमात्रवागुत्तानॆ. आदुदरिंद नावु हिंदिन कर्मगळ निमित्तगळागिरुत्तेवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -138,6 +158,11 @@ Those animals that are slain by me and whose meat I sell, also acquire karma, be
 It is said authoritatively that herbs and vegetables, deer, birds and wild animals constitute the food of all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विज! यारिगॆ नावु कॊल्लल्पट्टिदुदर मांसवन्नु मारुत्तेवो अवरिगू देवतॆ, अतिथि, सेवकरु मत्तु पितृगळन्नु पूजिसिद नंतर अदन्नु तिंदु भोगिसुव धर्मविरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निमित्तभूता हि वयं कर्मणोऽस्य द्विजोत्तम।  
@@ -169,6 +194,11 @@ It is said authoritatively that herbs and vegetables, deer, birds and wild anima
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+औषधगळु, तोटद हसिरुगळु, पशुगळु, मृगपक्षिगळु लोकद अन्नगळु ऎंदु श्रुतिगळु तिळिसुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +236,11 @@ It is said authoritatively that herbs and vegetables, deer, birds and wild anima
 And, O Brahmana, king Sivi, the son of Usinara, of great forbearance attained to heaven, which is hard to reach, giving away his own flesh. And in days of yore, O Brahmana, two thousand animals used to be killed every day in the kitchen of king Rantideva; and in the same manner two thousand cows were killed every day; and, O best of regenerate beings, king Rantideva acquired unrivalled reputation by distributing food with meat every day. For the performance of the fourmonthly rites animals ought to be sacrificed daily.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! नृप औशीनर क्षमवंत शिबियु तन्नदे मांसवन्नु नीडि तुंबा दुर्लभवाद स्वर्गवन्नु पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्ममांसप्रसादेन शिबिरौशीनरो नृपः ।  
@@ -226,6 +261,11 @@ And, O Brahmana, king Sivi, the son of Usinara, of great forbearance attained to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्विज! हिंदॆ राज रंतिदेवन अडुगॆमनॆयल्लि दिनवू ऎरडु साविर पशुगळन्नु वधिसलागुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 राज्ञो महानसे पूर्वं रन्तिदेवस्य वै द्विज।  
@@ -240,6 +280,11 @@ And, O Brahmana, king Sivi, the son of Usinara, of great forbearance attained to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रंतिदेवनु दिनवू मांसवन्नु कूडिद ऊटवन्नु बडिसुत्तिद्दनु. आ नृपनु अतुल कीर्तियन्नु हॊंदिदनु. चातुर्मासदल्लि नित्यवू पशुगळ वधॆयागुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -270,6 +315,11 @@ And, O Brahmana, king Sivi, the son of Usinara, of great forbearance attained to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अग्निगळु मांसवन्नु बयसुत्तवॆ ऎंदु श्रुतिगळू हेळुत्तवॆ. ब्रह्मन्! यज्ञगळल्लि सततवू द्विजरु पशुगळन्नु वधिसुत्तारॆ. मंत्रगळिंद संस्कृतरागि अवू स्वर्गवन्नु तलुपुत्तवॆ ऎन्नुवुदिल्लवे?
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -305,6 +355,11 @@ And, O Brahmana, king Sivi, the son of Usinara, of great forbearance attained to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! हिंदॆ अग्निगळु मांसकामिगळागिरदिद्दरॆ ईग यारू मांसवन्नु तिन्नुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 भक्ष्यं नैवाभवन्मांसं कस्यच्चिद्द्विजसत्तम॥१३॥
@@ -325,6 +380,11 @@ And, O Brahmana, king Sivi, the son of Usinara, of great forbearance attained to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ईगलू कूड मुनिगळु मांसभक्षणद विषयदल्लि निश्चयवन्नु हेळुत्तारॆ: देवतॆगळिगू, पितृगळिगू यथाविधियागि यथाश्रद्धॆयिंद नीडि तिंदरॆ तिंदिदुदर पापवन्नु पडॆयुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 अत्रापि विधिरुक्तश्च मुनिभिर्मांसभक्षणे।  
@@ -340,6 +400,11 @@ And, O Brahmana, king Sivi, the son of Usinara, of great forbearance attained to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हेगॆ ऋतुमतियागिद्दाग पत्नियन्नु कूडुव ब्राह्मणनु ब्रह्मचारियागिये इरुत्तानो हागॆ इदरिंद मांसाहारियागुवुदिल्ल ऎंदु श्रुतिगळु हेळुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -361,6 +426,13 @@ And, O Brahmana, king Sivi, the son of Usinara, of great forbearance attained to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ईगलू कूड सत्य मत्तु सुळ्ळुगळन्नु निश्चयिसुव विधिगळन्नु हेळुत्तारॆ. द्विज! हिंदॆ शापद महा प्रभावक्कॆ सिलुकिद राज सौदासनु नरमांसवन्नु भक्षिसिदनु[^bmr_03_199_199_1]. इदर कुरितु निनगॆ एनन्निसुत्तदॆ?
+
+[^bmr_03_199_199_1]: सौदासनु नरमांस भक्षक नाद कथॆयु आदिपर्वद अध्याय 167रल्लि बंदिदॆ.
+</details>
 
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
@@ -390,6 +462,11 @@ And, O Brahmana, king Sivi, the son of Usinara, of great forbearance attained to
 And at sacrifices animals are invariably killed by regenerate Brahmanas, and these animals being purged of sin, by incantation of hymns, go to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! इदु नन्न धर्मवॆंदु माडुत्तेनॆ. इदन्नु बिडुवुदिल्ल. इदु हिंदॆ माडिदुदरिंद ऎंदु तिळिदु इदे कर्मदिंद जीविसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वधर्म इति कृत्वा तु न त्यजामि द्विजोत्तम।  
@@ -415,6 +492,11 @@ And at sacrifices animals are invariably killed by regenerate Brahmanas, and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! इल्लि तन्न कर्मवन्नु बिडुवुदु अधर्मवॆंदु काणुत्तदॆ. तन्न कर्मदल्लि यारु निरतनागिरुत्तानो अदे धर्मवॆंदु निश्चितगॊंडिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वकर्म त्यजतो ब्रह्मन्नधर्म इह दृश्यते।  
@@ -438,6 +520,11 @@ And at sacrifices animals are invariably killed by regenerate Brahmanas, and the
 <details><summary>Ganguli</summary>
 
 If, O Brahmana, the sacred fire had not been so fond of animal food in ancient times, it could never have become the food of any one.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ, हिंदॆये विहितवागिरुव कर्मवु देहियन्नु बिडुवुदिल्ल. कर्मवन्नु निर्णयिसुवाग धात्रुवु ई विधियन्नु बहुरीतिगळल्लि नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -465,6 +552,11 @@ If, O Brahmana, the sacred fire had not been so fond of animal food in ancient t
 And in this matter of animal food, this rule has been laid down by Munis:--Whoever partakes of animal food after having first offered it duly and respectfully to the gods and the manes, is not polluted by the act. And such a man is not at all considered to have partaken of animal food, even, as a Brahmacharin having intercoursed with his wife during the menstrual period, is nevertheless considered to be a good Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण! क्रूरकर्मगळल्लि तॊडगिरुववनु हेगॆ आ कर्मवन्नु शुभवन्नागि माडबेकु मत्तु हेगॆ पराभवदिंद तप्पिसिकॊळ्ळबेकु ऎन्नुवुदन्नु नोडबेकागुत्तदॆ. ई घोर कर्मगळ कुरितु बहुरीतिय निर्णयगळागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रष्टव्या तु भवेत् प्रज्ञा क्रूरे कर्मणि वर्तता।  
@@ -486,6 +578,11 @@ And in this matter of animal food, this rule has been laid down by Munis:--Whoev
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! नानु सदा दान, सत्यवाक्य, गुरुशुश्रूषॆ, द्विजर पूजॆ मत्तु धर्मदल्लि निरतनागिद्देनॆ. नानु अतियागि मातनाडुवुदरिंद मत्तु अतियागि जंबकॊच्चिकॊळ्ळुवुदरिंद दूरविरुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,6 +620,11 @@ And in this matter of animal food, this rule has been laid down by Munis:--Whoev
 After consideration of the propriety and impropriety of the matter, this rule has been laid down.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृषियु ऒळ्ळॆयदॆंदु अभिप्रायपडुत्तारॆ. अदरल्लियू बहळष्टु हिंसॆगळागुत्तदॆ ऎंदु तिळिदिदॆ. नेगिलन्नु ऎळॆदु हूळुव नररु भूमियॊळगॆ जीविसुव बहळ जीविगळन्नु मत्तु इतर अनेकगळन्नु कॊल्लुत्तारॆ. निनगेनन्निसुत्तदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृषिं साध्विति मन्यन्ते तत्र हिंसा परा स्मृता।  
@@ -554,6 +656,11 @@ After consideration of the propriety and impropriety of the matter, this rule ha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! धान्यबीजगळॆंदु करॆयल्पडुव भत्त मॊदलादवुगळॆल्लवू जीविगळे. निनगेनन्निसुत्तदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -593,6 +700,13 @@ After consideration of the propriety and impropriety of the matter, this rule ha
 King Saudasa, O Brahmana, when under a curse, often used to prey upon men; what is thy opinion of this matter? And, O good Brahmana, knowing this to be the consequence of my own actions, I obtain my livelihood from this profession. The forsaking of one's own occupation is considered, O Brahmana, to be a sin, and the act of sticking to one's own profession is without doubt a meritorious act. The Karma of a former existence never forsakes any creature. And in determining the various consequences of one's Karma, this rule was not lost sight of by the Creator.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विज! पुरुषनु पशुगळन्नु अतिक्रमिसि कॊंदु तिन्नुत्तानॆ. मर औषधगळन्नू कडियुत्तानॆ.
+
+ब्रह्मन्! मरगळल्लि मत्तु फलगळल्लियू बहळष्टु जीविगळिरुत्तवॆ. नीरिनल्लियू कूड अनेकविवॆ. इदर कुरितु निनगेनन्निसुत्तदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अध्याक्रम्य पशूंश्चापि घ्नन्ति वै भक्षयन्ति च।  
@@ -622,6 +736,11 @@ King Saudasa, O Brahmana, when under a curse, often used to prey upon men; what 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! ऎल्लवू प्राणविरुववुगळिंद प्राणिजीविगळिंद तुंबिदॆ. मीनुगळु मीनुगळन्नु तिन्नुत्तवॆ. इदर कुरितु निनगेनन्निसुत्तदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -654,6 +773,11 @@ King Saudasa, O Brahmana, when under a curse, often used to prey upon men; what 
 A person having his being under the influence of evil Karma, must always consider how he can atone for his Karma, and extricate himself from an evil doom, and the evil Karma may be expiated in various ways.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! सत्ववुळ्ळवुगळु बहळष्टु सत्ववुळ्ळवुगळन्नु आधरिसि जीविसुत्तवॆ. प्राणिगळु अन्योन्यरन्नु तिन्नुत्तवॆ. इदर कुरितु निनगेनन्निसुत्तदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्त्वैः सत्त्वानि जीवन्ति बहुधा द्विजसत्तम।  
@@ -683,6 +807,11 @@ A person having his being under the influence of evil Karma, must always conside
 <details><summary>Ganguli</summary>
 
 Accordingly, O good Brahmana, I am charitable, truthful, assiduous in attending on my superior, full of respect towards regenerate Brahmanas, devoted to and free from pride and (idle) excessive talk. Agriculture is considered to be a praiseworthy occupation, but it is well-known that even there, great harm is done to animal life; and in the operation of digging the earth with the plough, numberless creatures lurking in the ground as also various other forms of animal life are destroyed. Dost thou not think so? O good Brahmana, Vrihi and other seeds of rice are all living organisms. What is thy opinion on this matter? Men, O Brahmana, hunt wild animals and kill them and partake of their meat; they also cut up trees and herbs; but, O Brahmana, there are numberless living organisms in trees, in fruits, as also in water; dost thou not think so?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विप्र! केवल नॆलद मेलॆ नडॆयुवुदरिंद नररु नॆलक्कॆ अंटिकॊंडिरुव अनेक जीविगळन्नु कालिनिंद तुळियुत्तारॆ. इदर कुरितु निनगेनन्निसुत्तदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -721,6 +850,11 @@ Accordingly, O good Brahmana, I am charitable, truthful, assiduous in attending 
 This whole creation, O Brahmana, is full of animal life, sustaining itself with food derived from living organisms. Dost thou not mark that fish preys upon fish, and that various species of animals prey upon other species, and there are species the members of which prey upon each other?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुळितिरुव, मलगिरुव, ज्ञान-विवेकगळिरुव अनेकानेक जीविगळु नाशहॊंदुत्तवॆ. इदर कुरितु निनगेनन्निसुत्तदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपविष्टाः शयानाश्च घ्नन्ति जीवाननेकशः।  
@@ -752,6 +886,11 @@ This whole creation, O Brahmana, is full of animal life, sustaining itself with 
 Men, O Brahmana, while walking about hither and thither, kill numberless creatures lurking in the ground by trampling on them, and even men of wisdom and enlightenment destroy animal life in various ways, even while sleeping or reposing themselves.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तिळियदे अवरु ई आकाश मत्तु भूमियल्लि तुंबिरुव ऎल्ल जीवगळन्नु हिंसिसुत्तारॆ. इदर कुरितु निनगेनन्निसुत्तदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जीवैर्ग्रस्तमिदं सर्वमाकाशं पृथिवी तथा।  
@@ -778,6 +917,11 @@ Men, O Brahmana, while walking about hither and thither, kill numberless creatur
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! हिंदॆ पुरुषरु विस्मितरागि अहिंसॆ ऎंदु हेळिद्दरु. आदरॆ ई लोकदल्लि यारुताने जीवविरुव यावुदन्नू हिंसिसदे इद्दानॆ? बहळष्टु चिंतिसिदरू इल्लि अहिंसकनु यारू इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -818,6 +962,11 @@ Men, O Brahmana, while walking about hither and thither, kill numberless creatur
 What hast thou to say to this?--The earth and the air all swarm with living organisms, which are unconsciously destroyed by men from mere ignorance. Is not this so? The commandment that people should not do harm to any creature, was ordained of old by men, who were ignorant of the true facts of the case. For, O Brahmana, there is not a man on the face of this earth, who is free from the sin of doing injury to creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! अहिंसॆयल्लि निरतराद यतिगळू कूड हिंसॆयन्नॆसगुत्तारॆ. आदरॆ अवर प्रयत्नदिंद अवु कडिमॆयागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहिंसायां तु निरता यतयो द्विजसत्तम।  
@@ -837,6 +986,11 @@ What hast thou to say to this?--The earth and the air all swarm with living orga
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नावु नोडुवंतॆये महागुणगळ, उत्तम कुलदल्लि जनिसिदवरु महा घोर कर्मगळन्नु माडियू अदरिंद नाचिकॆपट्टुकॊंडिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -867,6 +1021,11 @@ What hast thou to say to this?--The earth and the air all swarm with living orga
 <details><summary>Ganguli</summary>
 
 After full consideration, the conclusion is irresistible that there is not a single man who is free from the sin of doing injury to animal life. Even the sage, O good Brahmana, whose vow is to do harm to no creature, doth inflict injury to animal life. Only, on account of greater needfulness, the harm is less. Men of noble birth and great qualities perpetrate wicked acts in defiance of all, of which they are not at all ashamed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्नेहितरु स्नेहितरन्नु, वैरिगळु वैरिगळन्नु, ऒळ्ळॆय नडतॆयुळ्ळवरु ऒळ्ळॆय नडतॆयल्लिरुववरन्नु स्वागतिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -905,6 +1064,11 @@ After full consideration, the conclusion is irresistible that there is not a sin
 Good men acting in an exemplary way are not commended by other good men; nor are bad men acting in a contrary way praised by their wicked compeers; and friends are not agreeable to friends, albeit endowed with high qualities; and foolish pedantic men cry down the virtues of their preceptors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बांधवरु श्रीमंत बांधवरन्नु नोडि संतोष पडुवुदिल्ल. पंडितरॆंदु तिळिदुकॊंड मूढरु गुरुगळन्नू निंदिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समृद्धैश्च न नन्दन्ति बान्धवा बान्धवैरपि।  
@@ -929,6 +1093,11 @@ Good men acting in an exemplary way are not commended by other good men; nor are
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि धर्म मत्तु अधर्मयुक्तवाद बहळष्टु विपर्यासगळु काणुत्तवॆ. इदर कुरितु निनगेनन्निसुत्तदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -963,6 +1132,11 @@ This reversal of the natural order of things, O good Brahmana, is seen everywher
 What is thy opinion as to the virtuousness or otherwise of this state of things? There is much that can be said of the goodness or badness of our actions. But whoever is addicted to his own proper occupation surely acquires great reputation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्म मत्तु अधर्म कर्मगळ कुरितु बहळष्टन्नु हेळबहुदु. आदरॆ स्वकर्मदल्लि निरतनादवनु महा यशस्सन्नु पडॆयुत्तानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वक्तुं बहुविधं शक्यं धर्माधर्मेषु कर्मसु।  
@@ -972,6 +1146,11 @@ What is thy opinion as to the virtuousness or otherwise of this state of things?
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘धर्म और अधर्मसम्बन्धी कार्योंके विषयमें और भी बहुत-सी बातें कही जा सकती हैं। अतएव जो अपने कुलोचित कर्ममें लगा हुआ है, वही महान् यशका भागी होता है’॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि मार्कंडेयसमस्यापर्वदल्लि पतिव्रतोपाख्यानदल्लि ब्राह्मणव्याधसंवादल्लि नूरातॊंभत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

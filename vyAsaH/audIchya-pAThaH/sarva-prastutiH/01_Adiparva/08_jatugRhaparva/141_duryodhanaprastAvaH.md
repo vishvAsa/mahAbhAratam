@@ -18,6 +18,11 @@ title_full = "141 दुर्योधनका धृतराष्ट्र�
 
 दुर्योधनका धृतराष्ट्रसे पाण्डवोंको वारणावत भेज देनेका प्रस्ताव
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडुवु तन्न मेलॆ तोरिसिद्द प्रीतियन्नु नॆनॆदुकॊंडु धृतराष्ट्रनु युधिष्ठिरन सलुवागि पौररु सबांधवरागि तम्मन्नु कॊल्लबहुदॆंदु अळुकुवुदु (1-7). अदर कुरितु योजनॆगळन्नु ईगागले माडिद्दागियू, राजनु हेगादरू माडि पांडवरन्नु वारणावतक्कॆ कळुहिसबेकॆंदू, राज्यवु तन्नल्लि प्रतिष्ठितवादाग अवरु मरळि बरबहुदॆंदू दुर्योधननु हेळुवुदु (8-11). धृतराष्ट्रनु हिंजरियलु दुर्योधननु तन्न हृदयवन्नु चुच्चि शोकद पावकनन्नु हुट्टिसिरुव ई अति घोर मुळ्ळन्नु नाशपडिसलु केळिकॊळ्ळुवुदु (12-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -111,6 +116,11 @@ Therefore, it behoveth thee now to banish, by some gentle means, the Pandavas to
 "Dhritarashtra replied, 'This, O Duryodhana, is the very thought existing in my mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पुत्र दुर्योधनन ई मातुगळन्नु केळिद धृतराष्ट्रनु ऒंदु क्षण योचिसि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रस्तु पुत्रेण श्रुत्वा वचनमीरितम्।  
@@ -136,6 +146,11 @@ Therefore, it behoveth thee now to banish, by some gentle means, the Pandavas to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“धर्मनित्य पांडुवु सदा ऎल्ल बांधवरिगू, अदरल्लू विशेषवागि ननगॆ प्रियवादुदन्ने माडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मनित्यः सदा पाण्डुस्तथा धर्मपरायणः।  
@@ -155,6 +170,11 @@ _धृतराष्ट्रने कहा—_ बेटा! पाण्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु तनगागि भोजनवे इत्यादि एनन्नू बयसिद्दुदन्नु तिळिदिल्ल. आ धृतव्रतनु राज्यवन्नु हेगो हागॆ ननगॆ ऎल्लवन्नू कॊडुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -179,6 +199,11 @@ _धृतराष्ट्रने कहा—_ बेटा! पाण्�
 <details><summary>Ganguli</summary>
 
 But from its sinfulness I have never given expression to it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडुविन हागॆ अवन पुत्रनू कूड धर्मपरायणनागिद्दानॆ. गुणदल्लि लोकविख्यातनागिद्दानॆ मत्तु पौरर सुसम्मतनागिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -207,6 +232,11 @@ But from its sinfulness I have never given expression to it.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नावादरू हेगॆ, विशेषवागि ससहायनाद अवनन्नु  बलवंतवागि तन्न पितृ-पितामहर राज्यदिंद हॊरगट्टलु साद्य?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कथं शक्यतेऽस्माभिरपाकर्तुं बलादितः।  
@@ -233,6 +263,11 @@ But from its sinfulness I have never given expression to it.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडुवु सततवागि अमात्यरन्नु चॆन्नागि नोडिकॊळ्ळुत्तिद्दनु, सेनॆयन्नु चॆन्नागि नोडिकॊळ्ळुत्तिद्दनु मत्तु विशेषवागि तन्न पुत्र-पौत्ररन्नु चॆन्नागि नोडिकॊळ्ळुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भृता हि पाण्डुनामात्या बलं च सततं भृतम्।  
@@ -256,6 +291,11 @@ But from its sinfulness I have never given expression to it.
 <details><summary>Ganguli</summary>
 
 Neither Bhishma, nor Drona, nor Kshattri, nor Gautama (Kripa) will ever sanction the exile of the Pandavas. In their eyes, O dear son, amongst the Kurus ourselves and the Pandavas are equal. Those wise and virtuous persons will make no difference between us. If therefore, we behave so towards the Pandavas, shall we not, O son, deserve death at the hands of the Kurus, of these illustrious personages, and of the whole world?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ पांडुवु पौरव जनरॆल्लरन्नू सत्करिसुत्तिद्दनु. मगने! युधिष्ठिरन सलुवागि सबांधवरागि नम्मन्नॆल्ल अवरु कॊल्लुवुदिल्लवे?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -282,6 +322,11 @@ Neither Bhishma, nor Drona, nor Kshattri, nor Gautama (Kripa) will ever sanction
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “तंदे! ई दोषद कुरितु नानु इदागले योचिसिद्देनॆ. प्रकृतियल्लिरुव ऎल्लवन्नू नोडिदाग हण मत्तु अनुकूलगळन्नु पडॆदिरुव प्रजॆगळु तम्म निष्ठतॆयन्नु निश्चयवागियू नम्म मेलॆ बदलायिसुत्तारॆ. महीपते! अर्थवर्ग मत्तु अदक्कॆ संबंधिसिद अमात्यरु ईग नन्न वशदल्लिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -333,6 +378,11 @@ _दुर्योधन बोला—_ पिताजी! मैंने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु पांडवरन्नु यावुदादरू मृदु उपायदिंद वारणावत नगरदल्लिरुवंतॆ माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भवान् पाण्डवानाशु विवासयितुमर्हति।  
@@ -352,6 +402,11 @@ _दुर्योधन बोला—_ पिताजी! मैंने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत राजन्! यावाग ई राज्यवु नन्नल्लि प्रतिष्ठितवागुत्तदॆयो आग कुंतियु तन्न मक्कळिंदॊडगूडि पुनः इल्लिगॆ बरबहुदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -381,6 +436,11 @@ _दुर्योधन बोला—_ पिताजी! मैंने �
 <details><summary>Ganguli</summary>
 
 "Duryodhana answered, 'Bhishma hath no excess of affection for either side, and will, therefore, be neutral (in case of dispute).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “दुर्योधन! नानू कूड अदे उपायवन्नु योचिसिद्दॆ. आदरॆ ई पापि अभिप्रायवन्नु यारिगू तिळिसिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -415,6 +475,11 @@ _धृतराष्ट्र बोले—_ दुर्योधन! म�
 The son of Drona (Aswatthaman) is on my side.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनागली द्रॊणनागली क्षत्तनागली गौतमनागली यारू सह कौंतेयरन्नु हॊरगट्टुवुदन्नु ऎंदू सम्मतिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च भीष्मो न च द्रोणो न च क्षत्ता न गौतमः।  
@@ -435,6 +500,11 @@ The son of Drona (Aswatthaman) is on my side.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रक! आ कौरवरिगॆ नावू मत्तु अवरू ऒंदे. ई धर्मयुक्त मनस्विगळु ई रीतिय विषमवन्नु ऎंदू सहिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समा हि कौरवेयाणां वयं ते चैव पुत्रक।  
@@ -454,6 +524,11 @@ The son of Drona (Aswatthaman) is on my side.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मगने! ई महात्म कौरवरन्नु कॊंदु नावु हेगॆ तानॆ जगत्तिनल्लि इरलु साध्य?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -485,6 +560,11 @@ The son of Drona (Aswatthaman) is on my side.
 There is no doubt that where the son is, there the father will be.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “भीष्मनु यावागलू मध्यस्थनागिरुत्तानॆ. द्रोण पुत्रनु नन्न कडॆ इद्दानॆ. मत्तु तन्न पुत्रनॆल्लिरुत्तानो अल्लि द्रोणनिरुत्तानॆ ऎन्नुवुदरल्लि संशयवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मध्यस्थः सततं भीष्मो द्रोणपुत्रो मयि स्थितः।  
@@ -508,6 +588,11 @@ _दुर्योधन बोला—_ पिताजी! भीष्म �
 <details><summary>Ganguli</summary>
 
 Kripa, the son of Saradwat, must be on the side on which Drona and Aswatthaman are. He will never abandon Drona and his sister's son (Aswatthaman).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु मूवरू ऎल्लि इरलिक्कागुत्तदॆयो अल्लि कृप शारद्वतनू सेरुत्तानॆ. अवनु ऎंदू द्रोण मत्तु तन्न तंगिय मगनन्नु बिट्टिरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -535,6 +620,11 @@ Kripa, the son of Saradwat, must be on the side on which Drona and Aswatthaman a
 Kshattri (Vidura) is dependent on us for his means of life, though he is secretly with the foe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु बेरॆयवरॊंदिगॆ गौप्यवागि ऎष्टे सेरिदरू, क्षत्तन जीवनवु नम्मॊंदिगॆ बंधिसल्पट्टिदॆ. पांडवर परवागि एकैकनाद अवनु नमगॆ यावुदे रीतियल्लि हानियन्नुंटुमाडलिक्कू समर्थनल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्तार्थबद्धस्त्वस्माकं प्रच्छन्नं संयतः परैः।  
@@ -558,6 +648,11 @@ Kshattri (Vidura) is dependent on us for his means of life, though he is secretl
 <details><summary>Ganguli</summary>
 
 It he sides the Pandavas, he alone can do us no injury, Therefore, exile thou the Pandavas to Varanavata without any fear. And take such steps that they may go thither this very day.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु बेकादरॆ इंदे तायियॊंदिगॆ पांडुपुत्ररन्नु निस्संकोचवागि वारणावतक्कॆ कळुहिसबहुदु. इदरिंद याव दोषवू उंटागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -596,6 +691,11 @@ It he sides the Pandavas, he alone can do us no injury, Therefore, exile thou th
 By this act, O father, extinguish the grief that consumeth me like a blazing fire, that robbeth me of sleep, and that pierces my heart even like a terrible dart.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ माडि नन्न हृदयवन्नु चुच्चि शोकद पावकनन्नु हुट्टिसिरुव ई ऒंदु अति घोर मुळ्ळन्नु नाशपडिसु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विनिद्रकरणं घोरं हृदि शल्यमिवार्पितम्।  
@@ -605,6 +705,11 @@ By this act, O father, extinguish the grief that consumeth me like a blazing fir
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मेरे हृदयमें भयंकर काँटा-सा चुभ रहा है, जो मुझे नींद नहीं लेने देता। शोककी आग प्रज्वलित हो उठी है, आप (मेरे द्वारा प्रस्तावित) इस कार्यको पूरा करके मेरे हृदयकी शोकाग्निको बुझा दीजिये॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि जतुगृहदाह पर्वदल्लि दुर्योधपरामर्ष ऎन्नुव नूरामूवत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

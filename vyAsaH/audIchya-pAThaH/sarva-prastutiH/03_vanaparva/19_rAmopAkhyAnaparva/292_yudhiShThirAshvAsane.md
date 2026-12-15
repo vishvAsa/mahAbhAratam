@@ -14,6 +14,11 @@ title_full = "292 मार्कण्डेयजीके द्वारा 
 
 मार्कण्डेयजीके द्वारा राजा युधिष्ठिरको आश्वासन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनल्लि स्वल्पवू दोषविल्लवॆंदु वीर सहोदरर सहायविरुवाग चिंतिसबेकागॆल्लवॆंदु मार्कंडेयनु हेळिदुदु (1-13).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "292 मार्कण्डेयजीके द्वारा 
 <details><summary>Ganguli</summary>
 
 "Markandeya said, 'It was thus, O mighty-armed one, that Rama of immeasurable energy had suffered of old such excessive calamity in consequence of his exile in the woods!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “महाबाहो! हीगॆ हिंदॆ अमिततेजस रामनु अत्युग्र व्यसनवन्नु हॊंदि वनवासवन्नु माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _मार्कण्डेयजी कहते हैं—_ महाबा
 O tiger among men, do not grieve, for, O chastiser of foes, thou art Kshatriya! Thou too treadest in the path in which strength of arms is to be put forth,--the path that leadeth to tangible rewards. Thou hast not even a particle of sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! परंतप! शोकिसबेड! क्षत्रियनागिद्दीयॆ! बाहुवीर्यवन्नु आश्रयिसि उरियुत्तिरुव निर्णायक मार्गदल्लि नडॆयुत्तिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा शुचः पुरुषव्याघ्र क्षत्रियोऽसि परंतप।  
@@ -92,6 +107,11 @@ O tiger among men, do not grieve, for, O chastiser of foes, thou art Kshatriya! 
 <details><summary>Ganguli</summary>
 
 Even the celestials with Indra at their head, and the Asuras have to tread in the path that is trod by thee!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नल्लि एनू, परमाणुविन मात्रदष्टू, दोषविल्ल. सुरासुररॊंदिगॆ इंद्रनू कूड ई मार्गदल्लि हिंजरियुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -125,6 +145,11 @@ Even the celestials with Indra at their head, and the Asuras have to tread in th
 It was after such afflictions that the wielder of the thunderbolt, aided by the Maruts, slew Vritra, and the invincible Namuchi and the Rakshasi of long tongue! He that hath assistance, always secureth the accomplishment of all his purposes!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वज्रपाणियु मरुत्तरॊंदॊडगूडि वृत्रनन्नु, दुर्धर्ष नमुचियन्नू, राक्षसि दीर्घजिह्वॆयन्नू संहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संहत्य निहतो वृत्रो मरुद्‌भिर्वज्रपाणिना।  
@@ -148,6 +173,11 @@ It was after such afflictions that the wielder of the thunderbolt, aided by the 
 <details><summary>Ganguli</summary>
 
 What is that which cannot be vanquished in battle by him that hath Dhananjaya for his brother? This Bhima, also, of terrible prowess, is the foremost of mighty persons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सहायविद्दवनिगॆ ऒळ्ळॆयदॆल्लवू आगुत्तदॆ. धनंजयनन्नु सहोदरनन्नागि पडॆदिरुववनिगॆ युद्धदल्लि जयिसदे इरुवुदादरू एनिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -175,6 +205,11 @@ What is that which cannot be vanquished in battle by him that hath Dhananjaya fo
 The heroic and youthful sons of Madravati again are mighty bowmen. With allies such as these, why dost thou despair, O chastiser of foes?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परंतप! ई भीमपराक्रमि भीमनु बलिगळल्लिये श्रेष्ठनु. माद्रवती सुतरीर्वरु यमळरु युवकरु मत्तु महेष्वासरु. इवर सहायविरुवाग नीनु एकॆ विषादिसत्तिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं च बलिनां श्रेष्ठो भीमो भीमपराक्रमः।  
@@ -198,6 +233,11 @@ The heroic and youthful sons of Madravati again are mighty bowmen. With allies s
 <details><summary>Ganguli</summary>
 
 These are capable of vanquishing the army of the wielder himself of the thunderbolt with the Maruts in the midst.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! मरुद्गणगळॊंदिगॆ इंद्रन सेनॆयन्नू जयिसबल्ल ई महेष्वास देवरूपिगळन्नु सहायकरन्नागि पडॆद नीनु रणदल्लि अमित्ररॆल्लरन्नू जयिसुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -258,6 +298,11 @@ Having these mighty bowmen of celestial forms for thy allies, thou, O bull of Bh
 Behold, this Krishna, the daughter of Drupada, forcibly abducted by the wicked-minded Saindhava from pride of strength and energy, hath been brought back by these mighty warriors after achieving terrible feats! Behold, king Jayadratha was vanquished and lay powerless before thee!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलशालियाद, वीर्यदिंद मत्तनागिद्द दुरात्म सैंधवनिंद अपहृतळागिद्द ई द्रौपदि कृष्णॆयन्नादरू नीनु नोडु. आदरॆ महात्मरु सुदुष्कर कार्यवन्नॆसगि राज जयद्रथनन्नु सोलिसि वशपडिसिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतश्च त्वमिमां पश्य सैन्धवेन दुरात्मना।  
@@ -293,6 +338,11 @@ Behold, this Krishna, the daughter of Drupada, forcibly abducted by the wicked-m
 The princess of Videha was rescued with almost no allies by Rama after the slaughter in battle of the Ten-necked Rakshasa of terrible prowess!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+असहायकनाद रामनु भीमविक्रमि राक्षस दशग्रीवनन्नु युद्धदल्लि कॊंदे वैदेहियन्नु पुनः पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असहायेन रामेण वैदेही पुनराहृता।  
@@ -318,6 +368,11 @@ The princess of Videha was rescued with almost no allies by Rama after the slaug
 Indeed, the allies of Rama (in that contest) were monkeys and black-faced bears, creatures that were not even human! Think of all this, O king in thy mind!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ बेरॆये जातिय कपिगळु, कप्पु मुखद करडिगळु मित्ररागिद्दरु. राजन्! इदर कुरितादरू बुद्धियिंद चिंतिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य शाखामृगा मित्राण्यृक्षाः कालमुखास्तथा।  
@@ -341,6 +396,11 @@ Indeed, the allies of Rama (in that contest) were monkeys and black-faced bears,
 <details><summary>Ganguli</summary>
 
 Therefore, O foremost of Kurus, grieve not for all (that hath occurred), O bull of the Bharata race! Illustrious persons like thee never indulge in sorrow, O smiter of foes!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुशार्दूल! भरतर्षभ! आदुदरिंद नीनु शोकिसबारदु. परंतप! निन्नंथह महात्मरु शोकिसुवुदिल्ल.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -373,6 +433,11 @@ Therefore, O foremost of Kurus, grieve not for all (that hath occurred), O bull 
 Vaisampayana continued, "It was thus that the king was comforted by Markandeya. And then that high-souled one, casting off his sorrows, once more spoke unto Markandeya."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “धीमत मार्कंडेयनिंद हीगॆ आश्वासनॆयन्नु पडॆद राजनु दुःखवन्नु तॊरॆदु पुनः ई मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमाश्वासितो राजा मार्कण्डेयेन धीमता।  
@@ -382,6 +447,11 @@ Vaisampayana continued, "It was thus that the king was comforted by Markandeya. 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! परम बुद्धिमान् मार्कण्डेय मुनिके इस प्रकार आश्वासन देनेपर उदार हृदयवाले राजा युधिष्ठिर दुःख-शोक छोड़कर पुनः उनसे इस प्रकार बोले॥१४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि द्रौपदीहरण पर्वदल्लि रामोपाख्यानदल्लि युधिष्ठिराश्वासनदल्लि इन्नूराऎप्पत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

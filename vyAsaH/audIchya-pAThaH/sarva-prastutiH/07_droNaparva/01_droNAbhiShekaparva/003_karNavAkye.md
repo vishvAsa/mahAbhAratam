@@ -14,6 +14,11 @@ title_full = "003 भीष्मजीके प्रति कर्णका
 
 भीष्मजीके प्रति कर्णका कथन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कर्णनु भीष्मनिगॆ तानु युद्धक्कॆ हॊरडलु अनुमतियन्नु केळिदुदु (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "003 भीष्मजीके प्रति कर्णका
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “महा चंडमारुतदिंद शोषितवाद समुद्रदंतिद्द शरतल्पदल्लि मलगिद्द, सव्यसाचिय दिव्यास्त्रगळिंद बीळिसल्पट्ट महेष्वासनन्नु, जयवन्नु बयसिद्द निन्न पुत्रर ऒडॆदुहोगिरुव आश्रयवू रक्षॆयू आगिद्द, अपारवाद अगाधवाद आळक्कॆ होगबयसिदवरिगॆ द्वीपदंतिद्द, यमुनॆय प्रवाहदंतिद्द शरसमूहगळिंद मुळुगिहोगिद्द, महा मैनाकदंतॆ भूमिय मेलॆ बिद्दिरुव, आकाशदिंद कळचिद आदित्यनंतॆ भूमिय मेलॆ बिद्दिद्द, हिंदॆ वृत्रनिंद सोतुहोगिद्द अचिंत्य शतक्रतुविनंतिद्द, युद्धदल्लि सर्वसेनॆगळ प्रीतिपात्रनागिद्द, भीष्मन पतनदिंद सर्वसेनॆगळु भ्रांतवागिद्द, ऎल्ल धनुष्मतर शिरोमणियागिद्द, धनंजयन बाणगळिंद व्याप्तनागिद्द निन्न तंदॆ महाव्रतनन्नु, वीरशयनदल्लिद्द आ वीरनन्नु, मलगिद्द आ पुरुषर्षभ, भरतर अमध्यमनागिरुव भीष्मनन्नु नोडि अदिरथनु रथदिंद इळिदु आर्तनागि, कण्णीरिनिंद व्याकुलगॊंड मातिनल्लि कैमुगिदु अभिवादिसि नमस्करिसुत्ता हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -178,6 +188,11 @@ Beholding him who was always an island unto persons sinking in the fathomless oc
 Afflicted (with sorrow), and with eyes troubled with tears, he proceeded on foot.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भारत! नानु कर्ण. निनगॆ मंगळवागलि. इंदु नन्नॊडनॆ मातनाडु! पुण्य क्षेमकर मातु-दृष्टिगळिंद नन्नन्नु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णोऽहमस्मि भद्रं ते वद मामभि भारत ॥ ९ ॥  
@@ -207,6 +222,11 @@ Afflicted (with sorrow), and with eyes troubled with tears, he proceeded on foot
 <details><summary>Ganguli</summary>
 
 Saluting him with joined palms, and addressing him reverentially, he said, 'I am Karna!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मपर वृद्धनाद नीने भूमिय मेलॆ हीगॆ मलगिद्दीये ऎंदरॆ पुण्यकर्मगळ फलवु इल्लि यारिगू दॊरॆयुवुदिल्लवॆंदल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -240,6 +260,13 @@ Saluting him with joined palms, and addressing him reverentially, he said, 'I am
 <details><summary>Ganguli</summary>
 
 Blessed be thou!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुसत्तम! कोश संग्रहदल्लि, मंत्रालोचनॆयल्लि, व्यूहरचनॆयल्लि, प्रहरिसुवुदरल्लि कुरुगळ नाथनागि बेरॆ यारन्नू नानु काणुत्तिल्ल.
+
+विशुद्ध बुद्धियिंद युक्तनागि कुरुगळन्नु भयदिंद पारुगॊळिसि, युद्धदल्लि अनेक योधरन्नु संहरिसि पितृलोकक्कॆ होगुत्तिरुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -277,6 +304,11 @@ Blessed be thou!
 Speak to me, O Bharata, in sacred and auspicious words, and look at me, opening thy eyes. No man certainly enjoyeth in this world the fruits of his pious deeds, since thou, reverend in years and devoted to virtue, liest slain on the ground. O thou that art the foremost one amongst the Kurus, I do not see that there is any one else among them, who is competent (like thee) in filling the treasury, in counsels, in the matter of disposing the troops in battle array, and in the use of weapons, Alas, he that was endued with a righteous understanding, he that always protected the Kurus from every danger, alas, he, having slain numberless warriors, proceedeth to the region of the Pitris. From this day, O chief of the Bharatas, the Pandavas, excited with wrath, will slaughter the Kurus like tigers slaying deer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! इंदिनिंद पांडवरु क्रुद्धरागि व्याघ्रवु मृगगळन्नु कॊल्लुवंतॆ कुरुगळ क्षयवन्नु माडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्यप्रभृति संक्रुद्धा व्याघ्रा इव मृगक्षयम् ॥ १३ ॥  
@@ -306,6 +338,11 @@ Speak to me, O Bharata, in sacred and auspicious words, and look at me, opening 
 <details><summary>Ganguli</summary>
 
 Today the Kauravas, acquainted with the force of Gandiva's twang, will regard Savyasachin, like the Asuras regarding the wielder of the thunder-bolt, with terror.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु सव्यसाचिय वीर्यवन्नु तिळिद कुरुगळु गांडीवघोषदिंदागि वज्रपाणियन्नु असुररु हेगो हागॆ तडॆदुकॊळ्ळलाररु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -339,6 +376,11 @@ Today the Kauravas, acquainted with the force of Gandiva's twang, will regard Sa
 <details><summary>Ganguli</summary>
 
 Today the noise, resembling that of heaven's thunder, of the arrows shot from Gandiva, will inspire the Kurus and other kings with great terror.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु सिडिलिनंतॆ गुडुगुव गांडीवदिंद हॊरट बाणगळु संग्रामदल्लि कुरुगळन्नू अन्य पार्थिवरन्नू त्रासगॊळिसलिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -376,6 +418,11 @@ Today the noise, resembling that of heaven's thunder, of the arrows shot from Ga
 Today, O hero, like a raging conflagration of fierce flames consuming a forest, the shafts of Kiritin will consume the Dhartarashtras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! महाज्वालॆय अग्नियल्लि वृक्षगळु हेगॆ सुट्टुहोगुत्तवॆयो हागॆ किरीटिय बाणगळिंद धार्तराष्ट्ररु भस्मवागलिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समिद्धोऽग्निर्यथा वीर  
@@ -403,6 +450,11 @@ Today, O hero, like a raging conflagration of fierce flames consuming a forest, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वायु मत्तु अग्नियरु ऒट्टिगे वनदल्लि ऎल्लॆल्लि प्रसरिसुत्तारॆयो अल्लल्लि सुडुवंतॆ भगवंतरिब्बरू इच्छिसिदवरन्नु सुडुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -437,6 +489,11 @@ In those parts of the forest through which fire and wind march together, they bu
 Without doubt, Partha is even like a surging fire, and, without doubt, O tiger among men, Krishna is like the wind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नियु हेगॆ सुडुत्तानो हागॆ पार्थ ऎन्नुवुदरल्लि संशयविल्ल. हागॆये नरव्याघ्र! कृष्णनु वायु ऎन्नुवुदरल्लियू संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यादृशोऽग्निः समुद्भूस्तादृक् पार्थो न संशयः ॥ १८ ॥  
@@ -466,6 +523,11 @@ Without doubt, Partha is even like a surging fire, and, without doubt, O tiger a
 <details><summary>Ganguli</summary>
 
 Hearing the blare of Panchajanya and the twang of Gandiva all the Kaurava troops, O Bharata, will be filled with fear. O hero, without thee, the kings will never be able to bear the rattle of the ape-bannered car belonging to that grinder of foes, when he will advance (upon them).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! पांचजन्यद ध्वनि मत्तु गांडीवद टेंकारगळन्नु केळि सर्व सैन्यगळू भयोद्विग्नरागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -499,6 +561,11 @@ Hearing the blare of Panchajanya and the twang of Gandiva all the Kaurava troops
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! निन्नन्नु बिट्टु बेरॆ याव पार्थिवरिगू कपिध्वज अमित्रकर्शनन नुग्गि बरुत्तिरुव रथवन्नु तडॆयलु साध्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कपिध्वजस्योत्यततो रथस्यामित्रकर्षिणः ॥ २० ॥  
@@ -531,6 +598,11 @@ Hearing the blare of Panchajanya and the twang of Gandiva all the Kaurava troops
 <details><summary>Ganguli</summary>
 
 Who amongst the kings, save thyself, is competent to battle with that Arjuna whose feats, as described by the wise, are all superhuman? Superhuman was the battle that he fought with the high-souled (Mahadeva) of three eyes. From him he obtained a boon that is unattainable by persons of unsanctified souls. Delighted in battle, that son of Pandu is protected by Madhava.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यार दिव्य कर्मगळन्नु मनीषिणरु मातनाडिकॊळ्ळुत्तिरुत्तारो, याव धीमंतनु त्र्यंबकनॊंदिगॆ अमानुष संग्रामवन्नु नडॆसि अवनिंद वरवन्नु पडॆदनो अंतह दुष्प्राप कृतात्म अर्जुननॊंदिगॆ रणदल्लि होराडलु बेरॆ याव पार्थिवरू अर्हरल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -598,6 +670,11 @@ Who is there that is competent to vanquish him who could not be vanquished by th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु आ पांडव युद्धशौंडनन्नु सहिसलागद नानु निन्न अनुज्ञॆयन्नु पडॆदु सर्पद विषदंतिरुव, घोर दृष्टियिंदले संहरिसबल्ल अवनन्नु गरविसि वधिसुत्तेनॆ अथवा जयवन्नु गळिसुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमद्याहं पाण्डवं युद्धशौण्ड-  
@@ -609,6 +686,11 @@ Who is there that is competent to vanquish him who could not be vanquished by th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘आज यदि आपकी आज्ञा हो तो मैं अमर्षमें भरकर दृष्टि हर लेनेवाले विषधर सर्पके समान अत्यन्त भयंकर युद्धकुशल शूरवीर पाण्डुपुत्र अर्जुनको अपने अस्त्रबलसे मार सकूँगा’॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि द्रोणाभिषेक पर्वदल्लि कर्णवाक्य ऎन्नुव मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

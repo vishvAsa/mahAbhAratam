@@ -14,6 +14,11 @@ title_full = "037 धृतराष्ट्रके प्रति विद
 
 धृतराष्ट्रके प्रति विदुरजीका हितोपदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विदुरनु धृतराष्ट्रनिगॆ तन्न नीतिवाक्यगळन्नु मुंदुवरॆसिदुदु (1-60).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "037 धृतराष्ट्रके प्रति विद
 <details><summary>Ganguli</summary>
 
 "Vidura said, 'O son of Vichitravirya, Manu, the son of the Self-created, hath, O king, spoken of the following seven and ten kinds of men, as those that strike empty space with their fists, or seek to bend the vapoury bow of Indra in the sky, or desire to catch the intangible rays of the sun.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “राजेंद्र! वैचित्रवीर्य! स्वायंभु मनुवु ई हदिनेळु तरहद पुरुषरु आकाशवन्नु मुष्टियिंद हॊडॆयुववरंतॆ, कामनबिल्लन्नु बग्गिसलु प्रयत्निसुववरंतॆ, मत्तु सूर्यन किरणगळन्नु हिडियलु प्रयत्निसुववरंतॆ ऎंदु हेळिद्दानॆ:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -91,6 +101,11 @@ _विदुरजी कहते हैं—_ राजेन्द्र! �
 <details><summary>Ganguli</summary>
 
 These seven and ten kinds of foolish men are as follow: he who seeketh to control a person that is incapable of being controlled; he who is content with small gains; he who humbly pays court to enemies; he who seeks to restrain women's frailty; he who asketh him for gifts who should never be asked; he who boasteth, having done anything; he who, born in a high family, perpetrateth an improper deed; he who being weak always wageth hostilities with one that is powerful; he who talketh to a person listening scoffingly; he who desireth to have that which is unattainable; he who being a father-in-law, jesteth with his daughter-in-law; he who boasteth at having his alarms dispelled by his daughter-in-law; he who scattereth his own seeds in another's field; he who speaketh ill of his own wife; he who having received anything from another sayeth that he doth not remember it, he who, having given away anything in words in holy places, boasteth at home when asked to make good his words, and he who striveth to prove the truth of what is false. The envoys of Yama, with nooses in hand, drag those persons to hell. One should behave towards another just as that other behaveth towards him. Even this is consistent with social polity. One may behave deceitfully towards him that behaveth deceitfully, but honestly towards him that is honest in his behaviour. Old age killeth beauty; patience, hope; death, life; the practice of virtue, worldly enjoyments; lust, modesty; companionship with the wicked, good behaviour; anger, prosperity; and pride, everything.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नियंत्रिसलु असाध्यनादवनन्नु नियंत्रिसलु प्रयत्निसुववनु, स्वल्पदरल्लिये तृप्तिगॊळ्ळुववनु, द्वेषिसुववरन्नु विनयपूर्वकवागि मॆच्चिसुववनु, स्त्रीयर दौर्बल्यतॆयन्नु कडिमॆमाडलु प्रयत्निसुववनु, यारन्नु केळबारदो अवनिंद दानवन्नु केळुववनु, एनु माडिदरू अभिमानदिंद हेळिकॊळ्ळुववनु, उत्तम कुलदल्लि जनिसिद्दरू अत्याचारदल्लि तॊडगिरुववनु, अबलनागिद्दरू नित्यवू बलशालिगळॊंदिगॆ वैरवन्नु बॆळॆसुववनु, श्रद्धॆयिल्लदे केळुत्तिरुववनिगॆ हेळुववनु, आसॆपडबारदुदन्नु आसॆपडुववनु, मावनागिद्दु सॊसॆय हास्यवन्नु माडुववनु, सॊसॆयिंद मनस्सिन कामवन्नु पूरैसिकॊळ्ळुववनु, बेरॆयवर क्षेत्रदल्लि बीजवन्नु बित्तुववनु, तन्न पत्निय नडतॆयन्नु दूरुववनु, बेरॆयवरिंद तॆगॆदुकॊंडु मरॆतुबिडुववनु, केळिदवनिगॆ दानवन्नित्तु सदा अदन्ने हेळिकॊळ्ळुववनु, सुळ्ळन्नु सत्यवागिसलु प्रयत्निसुववनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -155,6 +170,11 @@ These seven and ten kinds of foolish men are as follow: he who seeketh to contro
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, 'Man hath been spoken of in all the Vedas as having hundred years for the period of his life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु तन्नॊंदिगॆ हेगॆ नडॆदुकॊळ्ळुत्तानो हागॆ इतररॊंदिगॆ नडॆदुकॊळ्ळुवुदु धर्म. मोसगारनॊंदिगॆ मोसदिंद नडॆदुकॊळ्ळबहुदु. आदरॆ साधुगळॊंदिगॆ साध्वाचारदल्लि नडॆदुकॊळ्ळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -223,6 +243,11 @@ These seven and ten kinds of foolish men are as follow: he who seeketh to contro
 For what reason then, do not all men attain the allotted period?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “मनुष्यन आयस्सु नूरुवर्षगळॆंदु वेदगळल्लि हेळिद्दारॆ. आदरॆ ऎल्लरू अष्टु वर्षगळन्नु तलुपुवुदिल्ल. इदु याव कारणक्कागि?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतायुरुक्तः पुरुषः सर्ववेदेषु वै यदा।  
@@ -258,6 +283,11 @@ _धृतराष्ट्रने कहा—_ विदुर! जब स�
 <details><summary>Ganguli</summary>
 
 "Vidura said, 'Excess of pride, excess in speech, excess in eating, anger, the desire of enjoyment, and intestine dissensions,--these, O king, are six sharp swords that cut off the period of life allotted to creatures. It is these which kill men, and not death. Knowing this, blessed be thou!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “अति वाद, अति मान, अतियाद आहार, क्रोध, भोग, मत्तु मित्रद्रोह ई आरु देहिगळ आयस्सन्नु कत्तरिसुव तीक्ष्ण खड्गगळु. इवु मानवनन्नु मृत्युविनिंद हॊडॆयुत्तवॆ ऎंदु तिळि. निनगॆ मंगळवागलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -306,6 +336,11 @@ _विदुरजी बोले—_ राजन्! आपका कल्�
 'He who appropriates to himself the wife of one who hath confided in him; he who violates the bed of his preceptor; that Brahmana, O Bharata, who becomes the husband of a Sudra woman, or drinks wines; he who commendeth Brahmanas or becometh their master, or taketh away the lands that support them; and he who taketh the lives of those who yield asking for protection, are all guilty of the sin of slaying Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! विश्वासदिंद तन्नल्लिट्टिरुव परर पत्नियन्नु बळसुववनु, गुरुविन हासिगॆयन्नु उल्लंघिसुववनु, शूद्रळन्न्नु मदुवॆयागुव अथवा कुडियुव ब्राह्मण, शरणागतरादवरन्नु कॊल्लुववनु इवरॆल्लरू ब्राह्मणहंतकर समरु. इवर जॊतॆसेरिदरॆ प्रायश्चित्तवन्नु माडिकॊळ्ळबेकु ऎंदु श्रुतिगळु हेळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वस्तस्यैति यो दारान् यश्चापि गुरुतल्पगः।  
@@ -337,6 +372,11 @@ _विदुरजी बोले—_ राजन्! आपका कल्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विवेकिगळ मातुगळन्नु स्वीकरिसुव, पितृ-देवतॆ-अतिथिगळिगॆ कॊट्टु उळिद आहारवन्नु सेविसुव, यारन्नू हिंसिसद, यारन्नू द्वेषिसद, कृतज्ञ, सत्यवंत, मत्तु मृदु, विद्वांसनु स्वर्गवन्नु सेरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -370,6 +410,11 @@ _विदुरजी बोले—_ राजन्! आपका कल्�
 The Vedas declare that contact with these requires expiation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! सततवू प्रियवादुदन्ने हेळुव पुरुषरु बहळ दॊरॆयुत्तारॆ. आदरॆ अप्रियवागिद्दरू औषधयुक्तवादुदन्नु हेळुववरू मत्तु केळुववरू दुर्लभ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुलभाः पुरुषा राजन् सततं प्रियवादिनः।  
@@ -389,6 +434,11 @@ The Vedas declare that contact with these requires expiation.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मवन्नु आश्रयिसि प्रिय-अप्रियगळन्नु गमनिसदे अप्रियवादरू औषधयुक्तवादुदन्नु हेळुव सेवकने राजनिगॆ सहाय माडुववनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -417,6 +467,11 @@ He that accepts the teaching of the wise; he that is acquainted with the rules o
 'They are abundant, O king, that can always speak agreeable words.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुलक्कागि व्यक्तियन्नु त्यजिसबेकु; ग्रामक्कागि कुलवन्नु त्यजिसबेकु, समाजक्कागि ग्रामवन्नु त्यजिसबेकु मत्तु आत्मक्कागि पृथ्वियन्ने त्यजिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्यजेत् कुलार्थे पुरुषं ग्रामस्यार्थे कुलं त्यजेत्।  
@@ -440,6 +495,11 @@ He that accepts the teaching of the wise; he that is acquainted with the rules o
 <details><summary>Ganguli</summary>
 
 The speaker, however, is rare, as also the hearer, of words that are disagreeable but medicinal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आपत्तिगॆ बेकॆंदु धनवन्नु रक्षिसबेकु, धनदिंद पत्नियन्नु रक्षिसबेकु. पत्नि मत्तु धनगळॆरडरिंदलू आत्मनन्नु सततवागि रक्षिसिकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -501,6 +561,11 @@ The speaker, however, is rare, as also the hearer, of words that are disagreeabl
 That man who, without regarding what is agreeable or disagreeable to his master but keeping virtue alone in view, sayeth what is unpalatable, but medicinal, truly addeth to the strength of the king. For the sake of the family a member may be sacrificed; for the sake of the village, a family may be sacrificed; for the sake of a kingdom a village may be sacrificed; and for the sake of one's soul, the whole earth may be sacrificed. One should protect his wealth in view of the calamities that may overtake him; by his wealth one should protect his wives, and by both his wealth and wives one should protect his own self. From very olden times it hath been seen that gambling provoketh quarrels. Therefore, he that is wise, should not resort to it even in jest. O son of Pratipa, at the time of that gambling match I told thee, O king--this is not proper. But, O son of Vichitravirya, like medicine to a sick man, those words of mine were not agreeable to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! द्यूतद समयदल्लि कूड अदु सरियल्लवॆंदु नानु हेळिद्दॆ. आदरॆ, वैचित्रवीर्य! रोगियु औषधियु ऒळ्ळॆयदादरू बेडवॆन्नुवंतॆ निनगॆ अदु हिडिसलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तं मया द्यूतकालेऽपि राजन्  
@@ -529,6 +594,11 @@ That man who, without regarding what is agreeable or disagreeable to his master 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कागॆगळंतिरुव धार्तराष्ट्ररन्नु बळसि नविलुगळंतिरुव पांडवरन्नु गॆद्दु हॊरगोडिसिद्दीयॆ. नरेंद्र! सिंहगळन्नु तॊरॆदु नरिगळन्नु ऒट्टुगूडिसिकॊंडु नीनु कालवु प्राप्तवादाग शोकिसुत्तीयॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -563,6 +633,11 @@ That man who, without regarding what is agreeable or disagreeable to his master 
 <details><summary>Ganguli</summary>
 
 O king, thou desirest to vanquish the sons of Pandu, who are just as peacocks of variegated plumage, whereas thy sons are all as crows. Forsaking lions thou art protecting jackals! O king, when the time cometh, thou wilt have to grieve for all this.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! यारु ऎल्ल कालदल्लियू सिट्टिगेळुवुदिल्लवो अंथह ऒडॆयन हितदल्लि सेवकरु निरतरागिरुत्तारॆ. अंथह ऒडॆयन मेलॆ सेवकरु विश्वासवन्निडुत्तारॆ मत्तु आपत्तुगळु बंदरू अवरनन्नु बिट्टु होगुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -607,6 +682,11 @@ That master, O sire, who doth not give vent to his displeasure with devoted serv
 Men of learning say that a servant should be endued with these eight qualities, viz., absence of pride, ability, absence of procrastination, kindness, cleanliness, incorruptibility, birth in a family free from the taint of disease, and weightiness of speech.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सेवकर संबळवन्नु निल्लिसि हॊरगिन जनरन्नु ऒट्टुगूडिसलु प्रयत्निसबारदु. एकॆंदरॆ मॊदलु जॊतॆगिद्द सेवकरु सुखविल्लदिरुवाग बिट्टुहोगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न भृत्यानां वृत्तिसंरोधनेन  
@@ -647,6 +727,11 @@ Men of learning say that a servant should be endued with these eight qualities, 
 No man should confidently enter an enemy's house after dusk even with notice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माडबेकादुदॆल्लवन्नू मॊदले आलोचिसि, आदाय खर्चुगळिगॆ अनुरूपवाद वृत्तियन्नु आरिसिकॊंडु, अनुरूपराद सहायकरन्नु ऒट्टुगूडिसिकॊळ्ळबेकु. एकॆंदरॆ दुष्करवादवुगळन्नु साधिसलु सहायकरु बेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्यानि पूर्वं परिसंख्याय सर्वा-  
@@ -676,6 +761,11 @@ No man should confidently enter an enemy's house after dusk even with notice.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒडॆयन अभिप्रायवन्नु तिळिदुकॊंडु आयासगॊळ्ळदे ऎल्ल कॆलसगळन्नू माडिकॊडुव, हितवाद मातुगळन्नाडुव, अनुरक्तनागिरुव, आर्यनागिरुव, मत्तु तन्न शक्तियन्नु तिळिदुकॊंडिरुव सेवकनन्नु तन्न हागॆये अनुकंपदिंद नोडिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिप्रायं यो विदित्वा तु भर्तुः  
@@ -704,6 +794,11 @@ No man should confidently enter an enemy's house after dusk even with notice.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हेळिदरू गमनिसद, नीडिद आज्ञॆगॆ प्रत्युत्तर नीडुव, तनगे तिळिदिदॆ ऎंदु तिळिदु तिरुगि वादिसुव सेवकनन्नु तडमाडदे तॆगॆदु हाकबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -739,6 +834,11 @@ No man should confidently enter an enemy's house after dusk even with notice.
 One should not at night lurk in the yard of another's premises, nor should one seek to enjoy a woman to whom the king himself might make love.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दूतनु ई ऎंटु गुणगळन्नु हॊंदिरबेकॆंदु हेळुत्तारॆ: अकळंकनागिरबेकु, दुर्बलनागिरबारदु, निधानियागिरबारदु, अनुकंपनागिरबेकु, सुसंकृतनागिरबेकु, आर्यर माननीयनागिरबेकु, अरोगियागिरबेकु, मत्तु मातिनल्लि उदारियागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्तब्धमक्लीबमदीर्घसूत्रं  
@@ -767,6 +867,11 @@ One should not at night lurk in the yard of another's premises, nor should one s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विकालदल्लि परर मनॆगॆ होगुव, रात्रिवेळॆयल्लि चौकदल्लि अडगिरुव, मत्तु राजकन्यॆयन्नु बयसुव विश्वासवन्नु बद्धियिद्द यारू तळॆयुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -800,6 +905,11 @@ One should not at night lurk in the yard of another's premises, nor should one s
 <details><summary>Ganguli</summary>
 
 Never set thyself against the decision to which a person hath arrived who keepeth low company and who is in the habit of consulting all he meeteth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेषमरॆसिकॊंडवरु, यार सलहॆयु मिश्रितवागिदॆयो, यारु कॆट्टवर सहवासदल्लिद्दारो, अवरिगॆ विरुद्धवागि मातनाडबारदु. अवरल्लि विश्वासविल्लवॆंदु हेळबारदु. आदरॆ बेरॆ एनादरू कारणवन्नु अथवा सन्निवेशवन्नु हेळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -840,6 +950,11 @@ Never set thyself against the decision to which a person hath arrived who keepet
 <details><summary>Ganguli</summary>
 
 Never tell him,--I do not believe thee,--but assigning some reason send him away on a pretext.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवरॊंदिगॆ व्यवहारवु वर्जनीय: करुणि, राज, वेश्यॆ, राजसेवक, मग, सहोदर, बालक मगनिरुव विधवॆ, सैनिक, मत्तु तुंबा अनुयायिगळिरुववरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -936,6 +1051,11 @@ A king who is exceedingly merciful, a woman of lewd character, the servant of a 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्नान माडुववनन्नु ई हत्तु गुणगळु अलंकरिसुत्तवॆ: बल, रूप, स्वर-वर्ण प्रशुद्धि, स्पर्ष-गंधगळ विशुद्धतॆ, अदृष्ट, यौवन, मत्तु सुंदर स्त्रीयरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणा दश स्नानशीलं भजन्ते  
@@ -965,6 +1085,11 @@ A king who is exceedingly merciful, a woman of lewd character, the servant of a 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कडिमॆ ऊटमाडुववनिगॆ ई आरु गुणगळु इरुत्तवॆ: आरोग्य, आयुष्य, सुख, बल, अवनल्लि हुट्टुववरिगू रोगगळिरुवुदिल्ल मत्तु अवनन्नु यारू तिंडिपोतनॆंदु दूरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणाश्च षण्मितभुक्तं भजन्ते  
@@ -993,6 +1118,11 @@ A king who is exceedingly merciful, a woman of lewd character, the servant of a 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सोमारियादवनन्नु, तुंबा ऊटमाडुववनन्नु, बहुमंदिगॆ इष्टवागिरदवनन्नु, मोसगारनन्नु, सुळ्ळुहेळुववनन्नु, देश-कालगळ ज्ञानविल्लदिरुववन्नु मनॆयल्लि वासक्कॆ इट्टुकॊळ्ळबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1030,6 +1160,11 @@ These eight qualities shed a lustre on men, viz., wisdom, high lineage, acquaint
 He that performeth ablutions winneth these ten, viz., strength, beauty, a clear voice, capacity to utter all the alphabetical sounds, delicacy of touch, fineness of scent, cleanliness, gracefulness, delicacy of limbs, and beautiful women. He that eateth sparingly winneth these six, viz., health, long life, and ease; his progeny also becometh healthy, and nobody reproacheth him for gluttony.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तुंबा कष्टदल्लिद्दरू इवर सहायवन्नु केळबारदु: जिपुण, इन्नॊब्बरिगॆ अपवाद हॊरॆसुववनु, विद्यॆयिल्लदवनु, निष्ठूरि, वैरवन्नु बॆळॆसुववनु, मत्तु कृतघ्न.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कदर्यमाक्रोशकमश्रुतं च  
@@ -1058,6 +1193,11 @@ He that performeth ablutions winneth these ten, viz., strength, beauty, a clear 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई आरु प्रकारद नराधमर सेवॆ माडबारदु: संक्लिष्टकर्मिगळु, अतिप्रवादिगळु, नित्यवू सुळ्ळुहेळुववरु, दृढभक्तियिल्लदवरु, विकृष्टरागिगळु, मत्तु बहु सॊक्किनवरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1091,6 +1231,11 @@ He that performeth ablutions winneth these ten, viz., strength, beauty, a clear 
 One should not give shelter to these in his house, viz., one that always acteth improperly, one that eateth too much, one that is hated by all, one that is exceedingly deceitful, one that is cruel, one that is ignorant of the proprieties of time and place, and one that dresseth indecently.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लाभवु सहायवन्नु आधरिसिदॆ; सहायवु लाभवन्नु आधरिसिदॆ. अवॆरडू अन्योन्यरन्नु अवलंबिसिवॆ, मत्तु ऒंदिल्लदे इन्नॊंदु सिद्धियागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहायबन्धना ह्यर्थाः सहायाश्चार्थबन्धनाः ।  
@@ -1118,6 +1263,11 @@ One should not give shelter to these in his house, viz., one that always acteth 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्ररिगॆ जन्मवित्तु, अवर ऋणवन्नु पूरैसि, अवरन्नु यावुदादरू वृत्तियल्लि तॊडगिसि, ऎल्ल कुमारियरन्नु उत्तम स्थानगळिगॆ कॊट्टु, अरण्यक्कॆ होगि मुनिगळंतॆ वासिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पाद्य पुत्राननृणांश्च कृत्वा  
@@ -1143,6 +1293,11 @@ One should not give shelter to these in his house, viz., one that always acteth 
 <details><summary>Ganguli</summary>
 
 A person, however distressed, should never solicit a miser for alms, or one that speaketh ill of others, or one that is unacquainted with the shastras, or a dweller in the woods, or one that is cunning, or one that doth not regard persons worthy of regard, or one that is cruel, or one that habitually quarrels with others, or one that is ungrateful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळिगॆ यावुदु हितवो मत्तु तनगॆ यावुदु सुखवन्नु तरुत्तदॆयो अदन्नु राजनु कैगॊळ्ळबेकु. एकॆंदरॆ, अदे धर्मार्थसिद्धिगॆ मूल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1175,6 +1330,11 @@ A person, however distressed, should never solicit a miser for alms, or one that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारल्लि बुद्धि, प्रभाव, तेजस्सु, सत्य, एळिगॆ, दुडिमॆगळिवॆयो अवनिगॆ वृत्तिय कुरितु याव भयु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1212,6 +1372,11 @@ They are intimately connected with each other, so that success depends on both. 
 'Behold the evils of a rupture with the Pandavas which would sadden the very gods with Sakra. These are, first, enmity between them that are all thy sons; secondly, a life of continued anxiety; thirdly, the loss of the fair fame of the Kurus; and lastly, the joy of those that are thy enemies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारिंद देवतॆगळू शक्रनू हॆदरुत्तारो अंथह पांडवरॊंदिगॆ जगळवाडुवुदर दुष्परिणामद कुरितु योचिसु: पुत्ररॊंदिगॆ वैर, नित्यवू उद्विग्नतॆय बदुकु, कीर्तिय नाश मत्तु शत्रुगळिगॆ संतोष.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य दोषान् पाण्डवैर्विग्रहे त्वं  
@@ -1247,6 +1412,11 @@ They are intimately connected with each other, so that success depends on both. 
 The wrath of Bhishma, O thou of the splendour of Indra, of Drona, and the king Yudhishthira, will consume the whole world, like a comet of large proportions falling transversely on the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रकल्प राज! भीष्मन, निन्न, द्रोणन मत्तु राज युधिष्ठिरन कोपवु अतियागि हॆच्चादरॆ अदु आकाशदल्लिरुव बिळिय धूमकेतुविनंतॆ ई लोकवन्ने उरुळिसिबिडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मस्य कोपस्तव चैवेन्द्रकल्प  
@@ -1279,6 +1449,11 @@ The wrath of Bhishma, O thou of the splendour of Indra, of Drona, and the king Y
 Thy hundred sons and Karna and the sons of Pandu can together rule the vast earth with the belt of the seas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न नूरु मक्कळु, कर्ण मत्तु ऐवरु पांडवरु सागरवे उडुपागिरुव ई अखिल पृथ्वियन्नु आळबल्लरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव पुत्रशतं चैव कर्णः पञ्च च पाण्डवाः।  
@@ -1302,6 +1477,11 @@ Thy hundred sons and Karna and the sons of Pandu can together rule the vast eart
 <details><summary>Ganguli</summary>
 
 O king, the Dhartarashtras constitute a forest of which the Pandavas are, I think, tigers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! धार्तराष्ट्ररु वनविद्दंतॆ मत्तु पांडुसुतरु व्याघ्रगळु. व्याघ्रगळिरुव काडन्नु कडियबेड; हुलिगळन्नु काडिनिंद ओडिसबेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1335,6 +1515,11 @@ O king, the Dhartarashtras constitute a forest of which the Pandavas are, I thin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हुलिगळिल्लदे काडु उळियुवुदिल्ल; काडिल्लदे हुलिगळु उळियुवुदिल्ल. काडे हुलिगळन्नु रक्षिसुत्तदॆ मत्तु हुलिगळु काडन्नु रक्षिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न स्याद् वनमृते व्याघ्रान् व्याघ्रा न स्युर्ऋते वनम्।  
@@ -1360,6 +1545,11 @@ O king, the Dhartarashtras constitute a forest of which the Pandavas are, I thin
 O, do not cut down that forest with its tigers! O, let not the tigers be driven from that forest! There can be no forest without tigers, and no tigers without a forest. The forest shelters the tigers and tigers guard the forest!'
 
 They that are sinful never seek so much to ascertain the good qualities of others as to ascertain their faults.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पापचेतसरु इतरर निर्गुणगळन्नु अरियलु आतुररागिरुवष्टु अवर कल्याण गुणगळन्नु तिळियलु आतुररागिरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1392,6 +1582,11 @@ They that are sinful never seek so much to ascertain the good qualities of other
 He that desires the highest success in all matters connected with worldly profit, should from the very beginning practise virtue, for true profit is never separated from heaven. He whose soul hath been dissociated from sin and firmly fixed on virtue, hath understood all things in their natural and adventitious states; he that followeth virtue, profit, and desire, in proper seasons, obtaineth, both here and hereafter, a combination of all three. He that restraineth the force of both anger and joy, and never, O king, loseth his senses under calamities, winneth prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्थसिद्धियन्नु बयसुववनु धर्मदल्लिये नडॆयबेकु. एकॆंदरॆ स्वर्गलोकदिंद अमृतवु बेरॆयागदंतॆ धर्मदिंद अर्थवु बेरॆयागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थसिद्धिं परामिच्छन् धर्ममेवादितश्चरेत् ।  
@@ -1415,6 +1610,11 @@ He that desires the highest success in all matters connected with worldly profit
 <details><summary>Ganguli</summary>
 
 Listen to me, O king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यार आत्मवु पापवन्नु तॊरॆदु कल्याणकार्यगळल्लि निरतवागिदॆयो अवनिगॆ प्रकृति विकृतिगळॆल्लवू तिळियुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1441,6 +1641,11 @@ Listen to me, O king.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारु यथाकालदल्लि धर्म, अर्थ, कामगळन्नु अरसुत्तारो अवरिगॆ धर्मार्थकामगळ ऒट्टु फलवु इल्लियू नंतरवू दॊरॆयुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1472,6 +1677,11 @@ Listen to me, O king.
 Men are said to have five different kinds of strength, Of these, the strength of arms is regarded to be of the most inferior kind. Blessed be thou, the acquisition of good counsellors is regarded as the second kind of strength. The wise have said that the acquisition of wealth is the third kind of strength.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रोध-हर्षगळ एरुविकॆय वेगवन्नु नियंत्रिसिकॊंडवनिगॆ राजन्! अदृष्टवु तुंबिकॊळ्ळुत्तदॆ मत्तु अवनन्नु आपत्तुगळु काडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संनियच्छति यो वेगमुत्थितं क्रोधहर्षयोः।  
@@ -1501,6 +1711,17 @@ Men are said to have five different kinds of strength, Of these, the strength of
 <details><summary>Ganguli</summary>
 
 The strength of birth, O king, which one naturally acquireth from one's sires and grandsires, is regarded as the fourth kind of strength. That, however, O Bharata, by which all these are won, and which is the foremost of all kinds of strength, is called the strength of the intellect. Having provoked the hostility of a person who is capable of inflicting great injury on a fellow creature, one should not gather assurance from the thought that one liveth at a distance from the other.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषरिगॆ नित्यवू ऐदु रीतिय बलगळिरुत्तवॆ ऎंदु नन्निंद तिळि. इवुगळल्लि बाहुबलवु अत्यंत कनिष्ठ बलवॆंदु हेळुत्तारॆ.
+
+निनगॆ मंगळवागलि! उत्तम अमात्यरन्नु पडॆयुवुदु ऎरडनॆय बलवॆंदु हेळुत्तारॆ. जयवन्नु बयसुववरिगॆ धनलाभवु मूरनॆय बलवॆंदु हेळुत्तारॆ.
+
+राजन्! सहजवागिरुव पितृपैतामहर बल, हुट्टिन बलवॆंब हॆसरिन इदन्नु नाल्कनॆय बलवॆन्नुत्तारॆ.
+
+भारत! आदरॆ अवॆल्लवुगळन्नू हिडिदिडुव, बलगळल्लिये श्रेष्ठबलवु प्रज्ञाबलवॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1539,6 +1760,11 @@ The strength of birth, O king, which one naturally acquireth from one's sires an
 Who that is wise that can place his trust on women, kings, serpents, his own master, enemies, enjoyments, and period of life?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒब्बनु इन्नॊब्बनिगॆ अपकारवन्नु माडि मेलुगै साधिसलु बयसिदरॆ अदरिंदुंटाद वैरदिंद अवनु दूरदल्लिद्दरू सुरक्षितनागिरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महते योऽपकाराय नरस्य प्रभवेन्नरः।  
@@ -1562,6 +1788,11 @@ Who that is wise that can place his trust on women, kings, serpents, his own mas
 <details><summary>Ganguli</summary>
 
 There are no physicians nor medicines for one that hath been struck by the arrow of wisdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्राज्ञरु हेगॆ ताने स्त्रीयरल्लि, राजरल्लि, सर्पगळल्लि, स्वाध्यायदल्लि, शत्रुगळ सेवॆयल्लि, भोगदल्लि मत्तु आयुष्यदल्लि विश्वासवन्निडबल्लरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1589,6 +1820,11 @@ There are no physicians nor medicines for one that hath been struck by the arrow
 <details><summary>Ganguli</summary>
 
 In the case of such a person neither the mantras of homa, nor auspicious ceremonies, nor the mantras of the Atharva Veda, nor any of the antidotes of poison, are of any efficacy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रज्ञॆय बाणद हॊडॆतक्कॆ सिक्किदवनिगॆ चिकित्सकरागली औषधगळागली इल्ल. होम, मंत्र, आशीर्वाद, अथवा औषधगळु अवनिगॆ सहायवागलारवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1623,6 +1859,11 @@ In the case of such a person neither the mantras of homa, nor auspicious ceremon
 Serpents, fire, lions, and consanguineous relatives,--none of these, O Bharata, should be disregarded by a man; all of these are possessed of great power.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! मनुष्यनु सर्प, अग्नि, सिंह मत्तु उत्तम कुलदल्लि जनिसिदवनन्नु अवहेळन माडबारदु. एकॆंदरॆ अवरॆल्लरू अति तेजस्सुळ्ळवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्पश्चाग्निश्च सिंहश्च कुलपुत्रश्च भारत।  
@@ -1647,6 +1888,11 @@ Serpents, fire, lions, and consanguineous relatives,--none of these, O Bharata, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि अग्नियु महा तेजस्सुळ्ळद्दु. अदु कट्टिगॆयल्लि अडगिरुत्तदॆ. इन्नॊंदरिंद हत्तिसदे अदु आ कट्टिगॆयन्नु सुडुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1673,6 +1919,11 @@ Serpents, fire, lions, and consanguineous relatives,--none of these, O Bharata, 
 Fire is a thing of great energy in this world. It lurketh in wood and never consumeth it till it is ignited by others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ ऎरडु मरगळिगॆ तागि, घर्षिसि उरिदाग अदु आ मरवन्नू वनवन्नू उळिदुदॆल्लवन्नू तन्न तेजस्सिनिंद सुट्टुहाकुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एव खलु दारुभ्यो यदा निर्मथ्य दीप्यते।  
@@ -1696,6 +1947,11 @@ Fire is a thing of great energy in this world. It lurketh in wood and never cons
 <details><summary>Ganguli</summary>
 
 That very fire, when brought out by friction, consumeth by its energy not only the wood in which it lurketh, but also an entire forest and many other things. Men of high lineage are just like fire in energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये उत्तम कुलदल्लि जनिसिदवरु पावकनंतॆ तेजस्विगळागिरुत्तारॆ. काष्ठदल्लि अग्नियिरुवंतॆ क्षमावंतरू निराकाररागियू आगिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1728,6 +1984,11 @@ That very fire, when brought out by friction, consumeth by its energy not only t
 Endued with forgiveness, they betray no outward symptoms of wrath and are quiet like fire in wood. Thou, O king, with thy sons art possessed of the virtue of creepers, and the sons of Pandu are regarded as Sala trees. A creeper never groweth unless there is a large tree to twine round. O king, O son of Ambika, thy son is as a forest. O sire, know that the Pandavas are the lions of that forest. Without its lions the forest is doomed to destruction, and lions also are doomed to destruction without the forest (to shelter them).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु मत्तु निन्न मक्कळु बळ्ळिगळंतॆ मत्तु पांडुपुत्ररु शालवृक्षगळंतॆ. याव बळ्ळियू ऎत्तरद मरवन्नु आश्रयिसदे बॆळॆयुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लताधर्मा त्वं सपुत्रः शालाः पाण्डुसुता मताः।  
@@ -1755,6 +2016,11 @@ Endued with forgiveness, they betray no outward symptoms of wrath and are quiet 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अंबिकेय! राजन्! अय्या! पुत्ररॊंदिगॆ नीनु ऒंदु वनदंतॆ. मत्तु पांडवरु वनदल्लिरुव सिंहगळंतॆ ऎंदु तिळि. सिंहगळन्नु कळॆदुकॊंडरॆ वनवु विनाशवागुत्तदॆ. वनविल्लदे सिंहगळु विनाशगॊळ्ळुत्तवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वनं राजंस्तव पुत्रोऽऽम्बिकेय  
@@ -1766,6 +2032,11 @@ Endued with forgiveness, they betray no outward symptoms of wrath and are quiet 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! अम्बिकानन्दन! आपके पुत्र एक वन हैं और पाण्डवोंको उसके भीतर रहनेवाले सिंह समझिये। तात! सिंहसे सूना हो जानेपर वन नष्ट हो जाता है और वनके बिना सिंह भी नष्ट हो जाते हैं॥६४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि प्रजागर पर्वदल्लि विदुरनीतिवाक्यदल्लि मूवत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

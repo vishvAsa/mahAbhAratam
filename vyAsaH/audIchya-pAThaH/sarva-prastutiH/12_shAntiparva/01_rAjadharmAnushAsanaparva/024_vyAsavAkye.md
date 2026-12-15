@@ -14,6 +14,11 @@ title_full = "024 व्यासजीका युधिष्ठिरको 
 
 व्यासजीका युधिष्ठिरको राजा हयग्रीवका चरित्र सुनाकर उन्हें राजोचित कर्तव्यका पालन करनेके लिये जोर देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+व्यासनु युधिष्ठिरनिगॆ राज हयग्रीवन कथॆयन्नु हेळि राजोचित कर्तव्यवन्नु पालिसलु ऒत्तायिसिदुदु (1-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "024 व्यासजीका युधिष्ठिरको 
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Once more the great sage Krishna-Dwaipayana said these words unto Ajatasatru, the son of Kunti: 'Let these great car-warriors of abundant energy of mind, O monarch, let these brothers of thine, O Yudhishthira, the chief of the Bharatas, obtain those wishes of theirs that they cherished while dwelling in the woods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अजातशत्रु कौंतेयनिगॆ महर्षि कृष्णद्वैपायननु पुनः ई अर्थवत्ताद मातुगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“युधिष्ठिर! मगू! भरतश्रेष्ठ! अरण्यदल्लि वासिसुत्तिरुवाग तपस्विगळागिद्द निन्न महारथ सहोदररु इट्टुकॊंडिद्द मनोरथगळन्नु ईग पूरैसिकॊळ्ळलि! पार्थ! नहुषन मग ययातियंतॆ ई भूमिय मेलॆ शासन माडु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +113,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Rule thou the earth, O son of Pritha, like (another) Yayati, the son of Nahusha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ तपस्विगळु अरण्यदल्लि वासिसुत्तिरुवाग दुःखगळन्नु अनुभविसिदरु. आ दुःखद अंत्यदल्लि नरव्याघ्ररु ईगलादरू सुखवन्नु अनुभविसलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रशाधि पृथिवीं पार्थ ययातिरिव नाहुषः ॥ ३ ॥  
@@ -127,6 +147,11 @@ Rule thou the earth, O son of Pritha, like (another) Yayati, the son of Nahusha.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! विशांपते! धर्म, अर्थ, मत्तु कामगळन्नु सहोदररॊंदिगॆ अनुभविसि, अदर नंतर नीनु वानप्रस्थवन्नु कैगॊळ्ळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्ममर्थं च कामं च भ्रातृभिः सह भारत।  
@@ -150,6 +175,11 @@ Rule thou the earth, O son of Pritha, like (another) Yayati, the son of Nahusha.
 <details><summary>Ganguli</summary>
 
 Before now misery was yours while ye dwelt in the woods in the observance of ascetic penances. That misery is ended, O tiger among men! Enjoy happiness, therefore, for some time. Having O Bharata, earned and enjoyed religious merit and wealth and pleasure for some time with thy brothers, thou mayst then, O king, retire into the woods. Be freed first, O Bharata, from the debt thou owest to persons that may beg of thee, to the Pitris, and to the gods. Thou mayst then, O son of Kunti, practise all the other modes of life (that come afterwards).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! कौंतेय! अतिथिगळ, पितृगळ मत्तु देवतॆगळ ऋणमुक्तनाद नंतर होगु! आग स्वर्गक्के होगुत्तीयॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -183,6 +213,11 @@ Before now misery was yours while ye dwelt in the woods in the observance of asc
 Do thou, O son of Kuru's race, perform the sacrifices of Sarvamedha and Aswamedha. Thou shalt then attain, O monarch, to the highest end hereafter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! महाराज! सर्वमेध-अश्वमेध यज्ञगळन्नु याजिसु. अदरनंतर परम गतियन्नु पडॆयुवियंतॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वमेधाश्वमेधाभ्यां यजस्व कुरुनन्दन ।  
@@ -208,6 +243,11 @@ Do thou, O son of Kuru's race, perform the sacrifices of Sarvamedha and Aswamedh
 Installing thy brothers also in great sacrifices with plentiful presents (to the Brahmanas), thou shalt, O son of Pandu, acquire great fame.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवेय! बहुदक्षिणॆगळिंद युक्तवाद आ ऎल्ल क्रतुगळल्लि निन्न सहोदररन्नू जोडिसिको! इदरिंद नीनु अपार कीर्तियन्नु पडॆयुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातॄंश्च सर्वान् क्रतुभिः संयोज्य बहुदक्षिणैः।  
@@ -231,6 +271,11 @@ Installing thy brothers also in great sacrifices with plentiful presents (to the
 <details><summary>Ganguli</summary>
 
 There is a saying, O tiger among men and best of the Kurus! Listen to it, for by acting according to it, O king, thou shalt not swerve from virtue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! कुरुनंदन! निन्न मातुगळु नमगॆ चॆन्नागि अर्थवागुत्तिवॆ. एनु माडिदरॆ नृपनु धर्मच्युतनागुवुदिल्ल ऎन्नुवुदन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -261,6 +306,12 @@ There is a saying, O tiger among men and best of the Kurus! Listen to it, for by
 <details><summary>Ganguli</summary>
 
 Those men only, O Yudhishthira, whose practices resemble those of robbers, cause a king by their counsels to take to a career of war and victory.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! नरेश्वर! धन संग्रहणॆ मत्तु दुष्ट निग्रह इवॆरडू समान क्षत्रिय धर्मगळॆंदु धर्मकुशलरु सिद्धपडिसिद्दारॆ.
+4012025011a देशकालप्रतीक्षे यो दस्योर्दर्शयते नृपः।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -343,6 +394,11 @@ That king who, guided by considerations of place and time and moved by an unders
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देशकालगळन्नु नोडिकॊंडु शास्त्रगळल्लि तोरिसिरुव बुद्धियन्नु बळसि दस्युगळन्नु काणुव नृपनिगॆ पापवु तगलुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देशकालप्रतीक्षी यो दस्यून् मर्षयते नृपः।  
@@ -373,6 +429,11 @@ That king who, guided by considerations of place and time and moved by an unders
 That king who, realising his tribute of a sixth, doth not protect his kingdom, taketh a fourth part of the sins of his kingdom. Listen also to that by which a king may not swerve from virtue. By transgressing the scriptures (one incurs sill), while by obeying them one may live fearlessly. That king who, guided by an understanding based upon the scriptures and disregarding lust and wrath, behaves impartially, like a father, towards all his subjects, never incurs sin. O thou of great splendour, if a king, afflicted by destiny, fails to accomplish an act which he should, such failure would not be called a trespass.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजॆगळ आरनॆय ऒंदु भागवन्नु पडॆदू याव राजनु राष्ट्रवन्नु रक्षिसुवुदिल्लवो अवनु प्रजॆगळु माडुव पापगळ नाल्कनॆय ऒंदु भागवन्नू अनुभविसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आदाय बलिषड्भागं यो राष्ट्रं नाभिरक्षति।  
@@ -392,6 +453,11 @@ That king who, realising his tribute of a sixth, doth not protect his kingdom, t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हेगिद्दरॆ राजनु धर्मगळिंद च्युतनागुवुदिल्ल, धर्मशास्त्रगळंतॆ नडॆदुकॊंडरॆ अथवा अवुगळिगॆ विरोधवागि नडॆदुकॊंडरॆ याव अधोगतिगिळियुत्तानॆ ऎन्नुवुदन्नु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -421,6 +487,11 @@ That king who, realising his tribute of a sixth, doth not protect his kingdom, t
 <details><summary>Ganguli</summary>
 
 By force and policy should the king put down his foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+काम-क्रोधगळन्नु अनादरिसि तंदॆयंतॆ ऎल्लरन्नू समनागि काणुववनिगॆ पापविल्ल. महाद्युते! प्रजॆगळ कर्मवन्नु माडुत्तिरुवागले राजनु दैववशनादरॆ अदन्नु प्रमादवॆंदागली धर्मद अतिक्रमवॆंदागली हेळलागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -474,6 +545,11 @@ By force and policy should the king put down his foes.
 He must not suffer sin to be perpetrated in his kingdom but should cause virtue to be practised.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदले योचिसियो अथवा तक्षणवो शत्रुगळन्नु निग्रहिसलेबेकु. पापिगळॊंदिगॆ संधिमाडिकॊळ्ळबारदु. राष्ट्रवन्नु मारुकट्टॆय वस्तुवन्नागि माडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तरसा बुद्धिपूर्वं वा निग्राह्या एव शत्रवः।  
@@ -503,6 +579,11 @@ He must not suffer sin to be perpetrated in his kingdom but should cause virtue 
 <details><summary>Ganguli</summary>
 
 Brave men, those that are respectable in their practices, they that are virtuous in their acts, they that are possessed of learning, O Yudhishthira, Brahmanas conversant with Vedic texts and rites, and men of wealth, should especially be protected. In determining suits and accomplishing religious acts, they that are possessed of great learning should alone be employed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! शूररन्नू, आर्यरन्नू, विद्वांसरन्नू सत्करिसबेकु. गोवुगळन्नु पडॆदिरुववरिगू धनिगळिगू विशेषवाद रक्षणॆयन्नु नीडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -535,6 +616,12 @@ Brave men, those that are respectable in their practices, they that are virtuous
 <details><summary>Ganguli</summary>
 
 A prudent king will never repose his confidence upon one individual, however accomplished.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+4112025017c गुणयुक्तेऽपि नैकस्मिन्विश्वस्याच्च विचक्षणः।।  
+धर्मद व्यवहारगळल्लि सकलशास्त्रज्ञरन्नू नियोजिसबेकु. गुणयुक्तनादरू ऒब्बनल्लिये राजनु विश्वासवन्निडबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -637,6 +724,11 @@ If the subjects of a king, O monarch, waste away from want of protection and are
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजॆगळन्नु रक्षिसद, उद्धतनाद, दुरभिमानी, मान्यरल्लि अविनीतनागिरुव, अन्यरल्लि दोषवन्ने हुडुकुव राजनु पापयुक्तननॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरक्षिता दुर्विनीतो मानी स्तब्धोऽभ्यसूयकः।  
@@ -661,6 +753,11 @@ If the subjects of a king, O monarch, waste away from want of protection and are
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनिंद रक्षिसल्पडद प्रजॆगळु दैविक आपत्तिनिंदलू कळ्ळ-काकरिंदलू विनाशहॊंदुत्तारॆ. अवर विनाशक्कॆ कारणनाद नृपने महापापक्कॆ गुरियागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -692,6 +789,11 @@ If the subjects of a king, O monarch, waste away from want of protection and are
 There is no sin, O Yudhishthira, in doing an act with heartiness, after full deliberation, and consultation with men capable of offering good advice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! चॆन्नागि समालोचिसि, नीतियन्ननुसरिसि, सर्वप्रकारदिंदलू मनुष्यप्रयत्नवन्नु माडिदरॆ राजनु अधर्मियॆंदॆनिसिकॊळ्ळुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुमन्त्रिते सुनीते च सर्वतश्चोपपादिते।  
@@ -720,6 +822,11 @@ There is no sin, O Yudhishthira, in doing an act with heartiness, after full del
 <details><summary>Ganguli</summary>
 
 Our tasks fail or succeed through destiny. If exertion, however, be applied, sin would not touch the king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तमवागि आरंभिसिद कार्यगळु दैववशदिंद सिद्धियागदॆयू इरबहुदु. आदरॆ पुरुषप्रयत्नवन्नु माडिद पार्थिवनिगॆ पापवु तगलुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -755,6 +862,11 @@ I shall recite to thee, O tiger among kings, the story of what happened to an an
 Mangled by robbers with weapons, boldly fighting with them, and casting off his life in battle, the high-souled Hayagriva, ever attentive to his (kingly) duties, achieved the object of his life and is now enjoying great bliss in heaven. The bow was his (sacrificial) stake and the bowstring was the cord for tying the victims. Shafts constituted the smaller ladle and the sword the large one, and blood was the clarified butter that he poured. The car was the altar and the wrath he felt in battle was the fire, and the four foremost of steeds yoked unto his vehicle were the four Hotris. Having poured upon that sacrificial fire his foes as libations and then his own life-breaths at the completion of the sacrifice, that vigorous lion among kings, viz., Hayagriva, became freed from sin and is now sporting in the regions of the gods. Having protected his kingdom with policy and intelligence, the high-souled Hayagriva of resigned self and great strength of mind and accustomed to the performance of sacrifices filled all the worlds with his fame and is now sporting in the region of the gods. Having obtained the merit dependent on the performance of sacrifices as also every kind of merit that is connected with human affairs, he wielded the rod of chastisement and ruled the Earth with vigour and without pride. For this the virtuous and high-souled Hayagriva is sporting in the region of the gods.
 
 Possessed of learning, practising renunciation, actuated by faith, and full of gratitude, that king, having performed diverse acts, left this world of men and won the regions that are reserved for the intelligent and the wise and those that are of approved usages and behaviour and prepared to cast off their lives in battle. Having studied the Vedas well and the other scriptures also, having ruled his kingdom properly and caused all the four orders to adhere to their respective duties, the high-souled Hayagriva is sporting in joy the regions of the gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजशार्दूल! पार्थिव! इदक्कॆ संबंधिसिदंतॆ हिंदिन राजर्षि हयग्रीवन कथॆयन्नु निनगॆ हेळुत्तेनॆ. युधिष्ठिर! आ अक्लिष्टकर्मियु असहायकनागिद्दू धीरनागि शूरतनदिंद शत्रुगळन्नु संहरिसि जयिसिदुदन्नु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -815,6 +927,11 @@ Possessed of learning, practising renunciation, actuated by faith, and full of g
 Having won many battles and cherished his subjects, having drunk the Soma juice in sacrifices and gratified the foremost of Brahmanas with presents and judiciously wielded the rod of chastisement over those placed under his sway and at last cast off his life in battle, that king is living happily in heaven. His life was worthy of every praise. Learned and honest men applaud it, deserving as it is of every applause. Having won heaven and acquired the regions reserved for heroes, that high-souled monarch of virtuous deeds became crowned with success.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मानवर योगपालनॆयल्लि अग्रगण्यनाद अवनु शत्रुगळन्नु निग्रहिसुव कर्मवन्नॆसगिदनु. उत्तम युद्धदल्लि ई कर्मवन्नॆसगि हयग्रीवनु देवलोकदल्लि मोदिसुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् कर्म वै निग्रहे शात्रवाणां  
@@ -843,6 +960,11 @@ Having won many battles and cherished his subjects, having drunk the Soma juice 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+समरदल्लि दस्युगळ शस्त्रगळिंद छिन्ननागि ई आततायियु असुनीगिद ई कर्मशील महात्म सिद्धात्म हयग्रीवनु देवलोकदल्लि मोदिसुत्तिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -877,6 +999,11 @@ Having won many battles and cherished his subjects, having drunk the Soma juice 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धनुस्से यूपस्तंभवागिद्द, मौर्विये रज्जुवागिद्द, बाणवे स्रुक्कागिद्द, खड्गवे स्रुववागिद्द, रक्तवे आज्यवागिद्द, बेकादल्लि होगुत्तिद्द रथवे वेदियागिद्द, युद्धवे अग्नियागिद्द, नाल्कु कुदुरॆगळु नाल्कु होतृगळागिद्द आ यज्ञदल्लि वेगशाली राजसिंहनु शत्रुगळन्नु आहुतियन्नागित्तु पापदिंद मुक्तनागि रणद अवभृतदल्लि तन्न प्राणवन्ने होममाडिद हयग्रीयनु देवलोकदल्लि मोदिसुत्तिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -919,6 +1046,11 @@ Having won many battles and cherished his subjects, having drunk the Soma juice 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यज्ञशील महात्म मननशील हयग्रीवनु बुद्धिपूर्वक सुनीतियिंद राष्ट्रवन्नु रक्षिसुत्ता प्राणवन्नु तॊरॆदु तन्न कीर्तियु सर्व लोकगळल्लि व्यापिसुवंतॆ माडि देवलोकदल्लि मोदिसुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राष्ट्रं रक्षन् बुद्धिपूर्वं नयेन  
@@ -954,6 +1086,11 @@ Having won many battles and cherished his subjects, having drunk the Soma juice 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मशील महात्म राजा हयग्रीवनु दैवी सिद्धियन्नू मानुष दंडनीतियन्नू बळसि योग-न्यायगळिंद भूमियन्नु आळि स्वर्गलोकदल्लि मोदिसुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवीं सिद्धिं मानुषीं दण्डनीतिं  
@@ -982,6 +1119,11 @@ Having won many battles and cherished his subjects, having drunk the Soma juice 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विद्वांसनू, त्यागियू, शद्धाळुवू, कृतज्ञनू आगिद्द राजा हयग्रीवनु मानुष कर्मवन्नु माडि देहवन्नु त्यजिसि मेधाविगळिगू, सर्वसन्मान्यरिगू, ज्ञानिगळिगू दॊरकुव लोकवन्नु आक्रमणिसिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1012,6 +1154,11 @@ Having won many battles and cherished his subjects, having drunk the Soma juice 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्ववेदगळन्नू पडॆदु शास्त्रगळन्नु तिळिदुकॊंडु संपूर्ण राष्ट्रवन्नु पालिसुत्त, स्वधर्मदिंद चातुर्वर्णगळन्नु संस्थापिसि आ महात्म हयग्रीवनु देवलोकदल्लि मोदिसुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्यग् वेदान् प्राप्य शास्त्राण्यधीत्य  
@@ -1035,6 +1182,11 @@ Having won many battles and cherished his subjects, having drunk the Soma juice 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संग्रामगळन्नु गॆद्दु, प्रजॆगळन्नु पालिसि, सोमवन्नु कुडिदु, द्विजाग्ररिगॆ तर्पणॆगळन्नित्तु, दंडनीतियन्नु धरिसि प्रजॆगळन्नु पालिसि, युद्धदल्लि असुनीगिद हयग्रीवनु देवलोकदल्लि मोदिसुत्तिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1066,6 +1218,11 @@ Having won many battles and cherished his subjects, having drunk the Soma juice 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संतरू विद्वांसरू आद मनुष्यरु यार नडतॆयन्नु अर्हरीतियल्लि श्लाघिसुत्तिरुवरो आ महात्मनु स्वर्गवन्नु गॆद्दु, वीरलोकगळन्नु सेरि, सिद्धियन्नु पडॆदु पुण्यकीर्तियन्नू पडॆदनु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृत्तं यस्य श्लाघनीयं मनुष्याः  
@@ -1077,6 +1234,11 @@ Having won many battles and cherished his subjects, having drunk the Soma juice 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘साधु एवं विद्वान् पुरुष उनके स्पृहणीय एवं आदरणीय चरित्रकी सदा भूरि-भूरि प्रशंसा करते हैं। पुण्यकीर्ति महामना हयग्रीवने स्वर्गलोक जीतकर वीरोंको मिलनेवाले लोकोंमें पहुँचकर उत्तम सिद्धि प्राप्त कर ली’॥३४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि व्यासवाक्य ऎन्नुव इप्पत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

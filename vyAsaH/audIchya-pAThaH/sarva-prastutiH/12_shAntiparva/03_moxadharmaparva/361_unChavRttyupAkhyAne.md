@@ -14,6 +14,11 @@ title_full = "361 नागराज और ब्राह्मणका प�
 
 नागराज और ब्राह्मणका परस्पर मिलन तथा बातचीत
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नागराज मत्तु ब्राह्मणर भेटि मत्तु मातुकथॆ (1-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "361 नागराज और ब्राह्मणका प�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Having said these words unto his dear spouse, the chief of the Nagas proceeded to that place where the Brahmana was sitting in expectation of an interview with him. As he proceeded, he thought of the Brahman and wandered as to what the business could be that had brought him to the Naga city. Arrived at his presence, O chief of men, that foremost of Nagas devoted by his nature to righteousness, addressed his guest in sweet words, saying, O Brahmana do not yield to wrath.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अवनु याव कार्यक्कागि बंदिरबहुदॆंदु मनस्सिनल्लिये ध्यानिसि विचारिसुत्ता आ पन्नगपतियु ब्राह्मणनिद्दल्लिगॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -53,6 +63,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरेश्वर! स्वभावतः धर्मवत्सलनागिद्द आ मतिमंत नागेंद्रनु अवनन्नु समीपिसि ई मधुर मातन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -81,6 +96,11 @@ I address thee in peace. Do not be angry. After whom hast thou come hither? What
 "The Brahmana said, 'Know that my name is Dharmaranya, and that I have come hither for obtaining a sight of the Naga Padmanabha, O foremost of all regenerate persons. With him I have some business. I have heard that he is not at home and that, therefore, I am not now near his present quarters.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भो भो! निन्नॊडनॆ मातनाडुत्तिरुव नन्नन्नु क्षमिसु. रोषगॊळ्ळबेड. नीनु यार सलुवागि मत्तु याव प्रयोजनक्कागि इल्लिगॆ आगमिसिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भो भोः क्षाम्याभिभाषे त्वां न रोषं कर्तुमर्हसि।  
@@ -106,6 +126,11 @@ I address thee in peace. Do not be angry. After whom hast thou come hither? What
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विज! निन्न सम्मुखदल्लि निंतु स्नेहदिंद निन्नन्नु केळुत्तिद्देनॆ. गोमती तीरदल्लि एकांगियागि यारन्नु उपासिसुत्तिरुवॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +164,11 @@ Like a Chataka waiting in expectation of the clouds, I am waiting for him whom I
 "The Naga said, 'Verily, thy conduct is exceedingly good. Pious thou art and devoted to the good of all righteous persons. O highly blessed Brahmana, every praise is due to thee. Thou beholdest the Naga with eyes of affection. I am that Naga, O learned Rishi, whom thou seekest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “नन्नन्नु धर्मारण्यनॆंदु तिळि. पद्मनाभनॆंब द्विजश्रेष्ठ नागनन्नु नोडलु इल्लिगॆ बंदिद्देनॆ. अवनल्लि ननगॆ स्वल्प कॆलसविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मारण्यं हि मां विद्धि नागं द्रष्टुमिहागतम्।  
@@ -159,6 +189,11 @@ _ब्राह्मणने कहा—_ द्विजश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु इल्लिल्लवॆंदू हॊरगॆ होगिद्दानॆंदू अवन स्वजनरिंद तिळिदुकॊंडॆ. कृषिकनु मळॆयन्नु हेगो हागॆ अवन प्रतीक्षॆयल्लिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य चाहमसांनिध्ये श्रुतवानस्मि तं गतम्।  
@@ -178,6 +213,11 @@ _ब्राह्मणने कहा—_ द्विजश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ याव विधद क्लेशवू उंटागदे कुशलनागि हिंदिरुगलॆंदु नानु निरामयनागि योगयुक्तनागि वेदपारायणवन्नु माडुत्तिद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +244,13 @@ _ब्राह्मणने कहा—_ द्विजश्रेष्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नागनु हेळिदनु: “निन्न आचरणॆयु कल्याणमयवागिदॆ. नीनु साधु मत्तु सज्जनवत्सलनु. महाभाग! यावुदे कारणदिंदलू नीनु निंदनीयनल्ल. इतररन्नु नीनु परम स्नेहदिंद काणुत्तिद्दीयॆ. [^bmr_12_349_349_1]
+
+[^bmr_12_349_349_1]: अवाच्यस्त्वं (भारतदर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो कल्याणवृत्तस्त्वं साधुः सज्जनवत्सलः।  
@@ -223,6 +270,11 @@ _नागने कहा—_ महाभाग! आपका आचरण ब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विप्रर्षे! यारन्नु नीनु कायुत्तिद्दीयो आ नागने नानु. निनगॆ प्रियवाद एनन्नु माडलि? आज्ञापिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -244,6 +296,11 @@ _नागने कहा—_ महाभाग! आपका आचरण ब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्विज! स्वजनर मूलक निन्न आगमनद कुरितु केळिदॆ. आदुदरिंद नानागिये निन्नन्नु संदर्शिसलु बंदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवन्तं स्वजनादस्मि सम्प्राप्तं श्रुतवानहम्।  
@@ -263,6 +320,11 @@ _नागने कहा—_ महाभाग! आपका आचरण ब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लिगॆ बंदिरुव नीनु इंदु कृतार्थनागिये हिंदिरुगुत्तीयॆ. द्विजश्रेष्ठ! संदेहविल्लदे विषयवन्नु नन्नल्लि हेळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -287,6 +349,11 @@ _नागने कहा—_ महाभाग! आपका आचरण ब
 <details><summary>Ganguli</summary>
 
 Do thou command me, as thou wishest, in respect of what is agreeable to thee and what I should do for thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आत्महितवन्नू परित्यजिसि नन्न कल्याणवन्ने चिंतिसुत्तिरुव नीनु नन्नन्नू नन्न बंधुगळन्नू निन्न विशेष गुणगळिंद कॊंडुकॊंडुबिट्टिरुवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -314,6 +381,11 @@ Do thou command me, as thou wishest, in respect of what is agreeable to thee and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “भुजंगम! महाभाग! निन्न दर्शनलालसनागि नानु इल्लिगॆ बंदिद्देनॆ. ननगॆ तिळियदे इरुव ऒंदु विषयवन्नु केळलु बयसिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आगतोऽहं महाभाग तव दर्शनलालसः।  
@@ -333,6 +405,15 @@ _ब्राह्मणने कहा—_ महाभाग नागरा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञ! नानु आत्मनन्नु आत्मनल्लिये स्थिरीकरिसि आत्महित मार्गवन्नु अनुसरिसलु बयसुत्तेनॆ. आदरॆ गृहस्थाश्रमदल्लिये इरुव बलवाद बयकॆयन्नू हॊंदिद्देनॆ. [^bmr_12_349_349_2] [^bmr_12_349_349_3]
+
+[^bmr_12_349_349_2]: गतिम्।   (भारतदर्शन).
+
+[^bmr_12_349_349_3]: चलच्चित्तमुपास्मि (भारतदर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -363,6 +444,11 @@ Having heard from my spouse that thou art here, I have approached this spot, O r
 "The Brahmana said, 'O highly blessed Naga, I have come hither, moved by the desire of obtaining a sight of thee. I have come here, ignorant as I am with all things, for asking thee about something, O Naga, relying on the Jiva-soul, I desire to attain to the Supreme Soul which is the end of the Jiva-soul. I am neither attached to, nor dissociated from, the world. Thou shinest with the effulgence of thy own merits covered by pure fame,--with an effulgence that is as agreeable as that of the moon. O thou that livest on air alone, do thou first answer a question that I wish to put to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चंद्रनंतॆ सुखस्पर्शिगळाद यशोगर्भ किरणगळंथह स्वगुणगळिंद कूडिद्दु नीनु आत्मप्रकाशदिंद प्रकाशितनागिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकाशितस्त्वं स्वगुणैर्यशोगर्भगभस्तिभिः ।  
@@ -390,6 +476,11 @@ Afterwards I shall inform thee of the object that has brought me hither!'" [^g12
 [^g12_12_361_4_n1]: Atmanam is Brahma; atmasthah is 'relying in the Soul', i.e., withdrawn from all worldly objects; atmanogatim implies the end of the Jiva-soul, i.e., the Supreme Soul; the last is an adjective of atmanam.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनिलाशन! नन्नल्लि ऒंदु प्रश्नॆयु उत्पन्नवागिदॆ. अदन्नु होगलाडिसु. अनंतर नानु बंद कार्यद कुरितु हेळुत्तेनॆ. अदन्नु नीनु केळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य मे प्रश्नमुत्पन्नं छिन्धि त्वमनिलाशन।  
@@ -399,6 +490,11 @@ Afterwards I shall inform thee of the object that has brought me hither!'" [^g12
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पवनाशन! इस समय मेरे मनमें एक नया प्रश्न उठा है। पहले इसका समाधान कीजिये। उसके बाद मैं आपसे अपना कार्य निवेदन करूँगा और आप उसे ध्यानसे सुनियेगा॥१६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि उंचवृत्युपाख्यान ऎन्नुव मुन्नूरानल्वत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

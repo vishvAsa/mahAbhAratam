@@ -18,6 +18,11 @@ title_full = "010 रुरु मुनि और डुण्डुभका �
 
 रुरु मुनि और डुण्डुभका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+डुंडुभवु तन्न जन्मवृत्तांतवन्नु हेळलु रुरुवु अदन्नु कॊल्लदे उळिसुवुदु (1-8).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "010 रुरु मुनि और डुण्डुभका �
 (Pauloma Parva continued)
 
 Sauti said, 'And Ruru, on hearing those words, replied, 'My wife, dear to me as life, was bit by a snake; upon which, I took, O snake, a dreadful vow, viz., that I would kill every snake that I might come across.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रुरुवु हेळिदनु: “नन्न प्राणसम पत्नियन्नु हिंदॆ ऒंदु सर्पवु कच्चित्तु. आ समयदल्लि नानु नोडिद सर्पगळन्नॆल्ल कॊल्लुत्तेनॆंब घोर निश्चयवॊंदन्नु कैगॊंडिद्दॆ. आदुदरिंद निन्नन्नु कॊंदु जीवन मुक्तियन्नु कॊडुत्तिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -81,6 +91,11 @@ Therefore shall I smite thee and thou shalt be deprived of life.'
 "And the Dundubha replied, 'O Brahmana, the snakes that bite man are quite different in type.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+डुंडुभवु हेळितु: “विप्र! मानवरन्नु कच्चुव सर्पगळे बेरॆ. आदुदरिंद नीनु डुंडुभगळन्नु हिंसिसुवुदु सरियल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्ये ते भुजगा ब्रह्मन् ये दशन्तीह मानवान्।  
@@ -114,6 +129,11 @@ _डुण्डुभने कहा—_ ब्रह्मन्! वे द�
 <details><summary>Ganguli</summary>
 
 It behoveth thee not to slay Dundubhas who are serpents only in name. Subject like other serpents to the same calamities but not sharing their good fortune, in woe the same but in joy different, the Dundubhas should not be slain by thee under any misconception.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+डुंडुभ मत्तु हावुगळु ऒंदे ऎंदु भाविसिदरू सुखवन्नु अनुभविसुवाग अवुगळु बेरॆ बेरॆये. डुंडुभ मत्तु हावुगळु स्वभावदल्लि बेरॆ बेरॆयागिद्दरू दुःखवन्नु अनुभविसुवाग ऒंदे ऎंदु परिगणिसल्पडुत्तवॆ. नीनु धर्मवन्नु तिळिदिद्दीयॆ. डुंडुभगळन्नु हिंसिसुवुदु निनगॆ सरियल्ल.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -156,6 +176,11 @@ It behoveth thee not to slay Dundubhas who are serpents only in name. Subject li
 "Sauti continued, 'And the Rishi Ruru hearing these words of the serpent, and seeing that it was bewildered with fear, albeit a snake of the Dundubha species, killed it not.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “सर्पद ई मातुगळन्नु केळि ऋषि रुरुवु भयसंविघ्ननाद डुंडुभनन्नु कॊल्ललिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति श्रुत्वा वचस्तस्य भुजगस्य रुरुस्तदा।  
@@ -186,6 +211,11 @@ _उग्रश्रवाजी कहते हैं—_ डुण्डु
 <details><summary>Ganguli</summary>
 
 And Ruru, the possessor of the six attributes, comforting the snake addressed it, saying, 'Tell me fully, O snake, who art thou thus metamorphosed?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु शांतगॊळिसुत्ता भगवान् रुरुवु केळिदनु: “भुजग! नीनु यारु मत्तु हेगॆ ई रूपवन्नु हॊंदिदॆ ऎन्नुवुदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -222,6 +252,11 @@ And Ruru, the possessor of the six attributes, comforting the snake addressed it
 <details><summary>Ganguli</summary>
 
 And the Dundubha replied, 'O Ruru! I was formerly a Rishi by name Sahasrapat. And it is by the curse of a Brahmana that I have been transformed into a snake.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+डुंडुभवु हेळितु: “रुरु! हिंदॆ नानु सहस्रपाद ऎंब हॆसरिन ऋषियागिद्दॆ. ऒब्ब विप्रन शापदिंद भुजगत्ववन्नु हॊंदिदॆनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -261,6 +296,11 @@ And Ruru asked, 'O thou best of snakes, for what wast thou cursed by a Brahmana 
 And so ends the tenth section of the Pauloma Parva of the Adi Parva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रुरुवु हेळिदनु: “भुजगोत्तम! याव कारणकागि कृद्ध द्विजनिंद नीनु शपिसल्पट्टॆ? ऎष्टु कालदवरॆगॆ नीनु ई रीति इरबेकागुत्तदॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमर्थं शप्तवान् क्रुद्धो द्विजस्त्वां भुजगोत्तम।  
@@ -270,6 +310,11 @@ And so ends the tenth section of the Pauloma Parva of the Adi Parva.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _रुरुने पूछा—_ भुजगोत्तम! उस ब्राह्मणने किसलिये कुपित होकर तुम्हें शाप दिया? तुम्हारा यह शरीर अभी कितने समयतक रहेगा?॥८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि पौलोमपर्वदल्लि रुरुडुंडुभसंवादवॆंब हत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

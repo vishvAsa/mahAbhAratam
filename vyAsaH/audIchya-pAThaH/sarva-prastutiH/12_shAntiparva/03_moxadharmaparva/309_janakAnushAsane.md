@@ -14,6 +14,11 @@ title_full = "309 जनकवंशी वसुमान्\u200cको एक
 
 जनकवंशी वसुमान्‌को एक मुनिका धर्मविषयक उपदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जनकवंशी वसुमाननिगॆ भृगुवंशी ऋषिय धर्मोपदेश (1-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "309 जनकवंशी वसुमान्\u200cको एक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ऒम्मॆ जनकात्मजनु बेटॆयाडलु निर्जन वनदल्लि संचरिसुत्तिद्दनु. वनदल्लि अवनु भृगुविन वंशधर ओर्व विप्रेंद्र ऋषियन्नु कंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -52,6 +62,11 @@ _भीष्मजी कहते हैं—_ राजन्! एक सम
 <details><summary>Ganguli</summary>
 
 "'Vasishtha said, Listen now to me as I discourse to thee on Buddhas (Supreme Soul) and Abuddha (Jiva) which is the dispensation of attributes of Sattwa, Rajas, and Tamas. Assuming many forms (under the influence of illusion) the Supreme Soul, becoming Jiva, regards all those forms as real, In consequence of (his regarding himself identical with) such transformations, Jiva fails to understand the Supreme Soul, for he bears the attributes (of Sattwa and Rajas and Tamas) and creates and with-draws into himself what he creates. Ceaselessly for his sport, O monarch, does Jiva undergo modifications, and because he is capable of understanding the action of the Unmanifest, therefore is he called Budhyamana (the Comprehender). The Unmanifest or Prakriti can at no time comprehend Brahma which is really without attributes even when it manifests itself with attributes. Hence is Prakriti called Unintelligent. There is a declaration of the Srutis to the effect that if ever Prakriti does succeed in knowing the twenty-fifth (i.e., Jiva) Prakriti then (instead of being something differentiated from Jiva) becomes identified with Jiva who is united with her. (As regards, however, the Supreme Soul, which is ever disunited and dissociated, and which transcends the twenty-fifth Prakriti can never comprehend it).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुळितिद्द मुनिय बळि होगि शिरसा नमस्करिसिद नंतर जनकात्मज वसुमाननु अवन अनुमतियन्नु केळिकॊंडु हीगॆ केळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -79,6 +94,11 @@ _भीष्मजी कहते हैं—_ राजन्! एक सम
 In consequence of this (viz., his attachment to or union with Prakriti), Jiva or Purusha, who is not manifest and which in his real nature is not subject to modifications, comes to be called as the Unawakened or Ignorant.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! कामद वशवर्तियागि ई अशाश्वत शरीरदल्लिरुव पुरुषनिगॆ ई लोक मत्तु परलोकदल्लि यावुदरिंद श्रेयस्सुंटागुत्तदॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् किमिदं श्रेयः प्रेत्य चापीह वा भवेत्।  
@@ -98,6 +118,11 @@ In consequence of this (viz., his attachment to or union with Prakriti), Jiva or
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्कारपूर्वक प्रश्निसलु आ महातपस्वी महात्मा मुनियु अवनिगॆ श्रेयस्करवाद ई मातन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +154,13 @@ In consequence of this (viz., his attachment to or union with Prakriti), Jiva or
 Indeed because the twenty-fifth can comprehend the Unmanifest, he is therefore, called Budhyamana (or Comprehender).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“इल्लि मत्तु परलोकगळल्लि निन्न मनस्सिगॆ प्रतिकूलवल्लदवुगळन्नु बयसुत्तिरुवॆयादरॆ इंद्रियगळन्नु निग्रहिसिकॊंडु भूतगळिगॆ प्रतिकूलवागि[^bmr_12_297_297_1] नडॆदुकॊळ्ळुवुदन्नु निल्लिसु.
+
+[^bmr_12_297_297_1]: विरुद्धवागि अथवा हानिकारकवागि अथवा अहितवागि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनसोऽप्रतिकूलानि प्रेत्य चेह च वाञ्छसि।  
@@ -154,6 +186,11 @@ _ऋषि बोले—_ राजकुमार! यदि तुम इस
 He cannot, however, readily comprehend the twenty-sixth, which is stainless, which is Knowledge without duality, which is immeasurable, and which is eternal. The twenty-sixth, however, can know both Jiva and Prakriti, numbering the twenty-fifth and the twenty-fourth respectively. O thou of great effulgence, only men of wisdom succeed in knowing that Brahma which is Unmanifest, which inheres in its real nature to all that is seen and unseen, and which, O son is the one independent essence in the universe. When Jiva considers himself different from what he truly is (i.e. when he regards himself as fat or lean, fair or dark a Brahmana or a Sudra), it is only then that he fails to know the Supreme Soul and himself and Prakriti with which he is united. When Jiva succeeds in understanding Prakriti (and knowing that she is something different from him) then he is said to be restored to his true nature and then does he attain to that high understanding which is pure and stainless and which is concerned with Brahma.
 
 When Jiva succeeds, O tiger among kings, in attaining to that excellent understanding, he then attains to that Pure Knowledge (without duality) which is called the twenty-sixth or (Brahma). He then casts off the Unmanifest or Prakriti which is fraught with the attributes of Creation and Destruction. When Jiva succeeds in knowing Prakriti which is unintelligent and subject to the action of the three attributes of Sattwa, and Rajas and Tamas, he then becomes destitute of attributes himself. In consequence of his thus understanding the Unmanifest (to be something different from him), he succeeds in acquiring the nature of the Supreme Soul.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मवे सत्पुरुषरिगॆ हितवादुदु मत्तु धर्मवे अवरिगॆ आश्रयवु. अय्या! मूरु लोकगळ सचराचरगळू धर्मदिंदले उत्पन्नवागिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -182,6 +219,11 @@ When Jiva succeeds, O tiger among kings, in attaining to that excellent understa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भोगगळ रसवन्नु स्वादिसलु इच्छिसुववने! निन्न कामतृष्णॆयु एकॆ तणियुवुदिल्ल? दुर्बुद्धे! नीनु केवल जेनुतुप्पवन्नु नोडुत्तिद्दीयॆ. कॆळगिरुव प्रपातवु निनगॆ काणुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वादुकामुक कामानां वैतृष्ण्यं किं न गच्छसि।  
@@ -205,6 +247,11 @@ When Jiva succeeds, O tiger among kings, in attaining to that excellent understa
 <details><summary>Ganguli</summary>
 
 The learned say that when he is freed from the attributes of Sattwa and Rajas and Tamas and united in the nature with the Supreme Soul then does Jiva become identified with that Soul.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ज्ञानद फलार्थिगळु हेगॆ मॊदलु ज्ञानद परिचयवन्नु माडिकॊळ्ळबेको हागॆ धर्मद फलार्थिगळु मॊदलु धर्मद परिचय माडिकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -234,6 +281,11 @@ The Supreme Soul is called Tattwa as well as Not-Tattwa, and transcends decay an
 When Jiva comes to regard himself as the twenty-sixth which is divested of decay and destruction, it is then that, without doubt, he succeeds by his own force in attaining to similarity with the twenty-sixth. Though awakened by the twenty-sixth which is Pure Intelligence, Jiva still becomes subject to Ignorance. This is the cause of Jiva, multifariousness (in respect of forms) as explained in the Srutis and the Sankhya scriptures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुष्टपुरुषनु धर्मवन्नाचरिसबेकॆंदु इच्छिसिदरू विशुद्ध कर्मवु अवनिगॆ दुष्करवॆनिसुत्तदॆ. आदरॆ सत्पुरुषनु धर्मवन्नाचरिसबेकॆंदु इच्छिसिदरॆ अवनिगॆ दुष्कर कर्मवू सुलभवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असता धर्मकामेन विशुद्धं कर्म दुष्करम्।  
@@ -253,6 +305,11 @@ When Jiva comes to regard himself as the twenty-sixth which is divested of decay
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वनदल्लिद्दुकॊंडु ग्राम्य सुखगळन्नु अनुभविसुत्तिरुववनन्नु ग्राम्य ऎंदे तिळिदुकॊळ्ळबेकु. मत्तु ग्रामदल्लिद्दुकॊंडु वनवासियंतॆ इरुवुदरल्लि सुख काणुववनन्नु वनवासि ऎंदे परिगणिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +342,11 @@ When Jiva comes to regard himself as the twenty-sixth which is divested of decay
 When Jiva, who is endued with Chetana and Unintelligent Prakriti, loses all Consciousness of a distinct or individual Self, then does he, losing his multifariousness, resumes his Oneness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु निवृत्ति मत्तु प्रवृत्ति मार्गगळल्लिरुव गुण-अवगुणगळन्नु अर्थमाडिको. अनंतर एकाग्रचित्तनागि मनस्सु, मातु मत्तु शरीरगळ मूलक धर्मदल्लि श्रद्धॆयन्निडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनोवाक्कायिके धर्मे कुरु श्रद्धां समाहितः।  
@@ -312,6 +374,11 @@ O ruler of Mithila, when Jiva, who is found to be in union with happiness and mi
 I have thus told thee, O sinless one, according to the indication of the Srutis, the nature of the Unintelligent or Prakriti, and of Jiva, so also of that which is Pure Knowledge viz., the Supreme Soul, agreeable to the truth. Guided by the scriptures, variety and oneness are thus to be understood. The difference between the gnat and the Udumvara, or that between the fish and water, illustrates the difference between the Jiva-soul and the Supreme Soul. The Multiplicity and Oneness of these two are then understood in this way.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू व्रत मत्तु शौचवन्नाचरिसुत्ता उत्तम देश-कालगळल्लि सादुजनरन्नु प्रार्थिसि सत्करिसि , असूयॆयिल्लदे, अधिक दानवन्नु नीडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यं च बहु दातव्यं साधुभ्यश्चानसूयता।  
@@ -335,6 +402,11 @@ I have thus told thee, O sinless one, according to the indication of the Srutis,
 <details><summary>Ganguli</summary>
 
 This is called Emancipation, viz., this comprehension or knowledge of oneself as something distinct from Unintelligent or Unmanifest Prakriti.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुभकर्मगळिंद गळिसिदुदन्नु सत्पात्रनिगॆ अर्पिसबेकु. क्रोधवन्नु त्यजिसि दानमाडबेकु. दानमाडिद नंतर पश्चात्ताप पडबारदु मत्तु माडिद दानवन्नु हेळिकॊळ्ळबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -366,6 +438,11 @@ By uniting with one striving after Emancipation, he himself, partaking of the na
 "'--O monarch, I have duly told thee all this that is perfectly true. Candidly have I discoursed to thee on this subject, viz., the Eternal and Stainless and Primeval Brahma. Thou mayst impart this high knowledge, capable of awakening the soul, unto that person, O king, who though not conversant with the Vedas is nevertheless, humble and has a keen desire for acquiring the knowledge of Brahma. It should never be imparted unto one that is wedded to falsehood, or one that is cunning or roguish, or one that is without any strength of mind or one that is of crooked understanding, or one that is jealous of men of knowledge, or one that gives pain to others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दयालु, शुचि, दांत, सत्यवाग्मि, सरळनागिरुव, हुट्टु मत्तु कर्मगळल्लि विशुद्धनागिरुव द्विजने दानगळिगॆ पात्रनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनृशंसः शुचिर्दान्तः सत्यवागार्जवे स्थितः।  
@@ -391,6 +468,13 @@ By uniting with one striving after Emancipation, he himself, partaking of the na
 Listen to me as I say who they are unto whom this knowledge may safely be communicated. It should be given to one that is endued with faith, or one that is possessed of merit, or one that always abstains from speaking ill of others, or one that is devoted to penances from the purest of motives, or one that is endued with knowledge and wisdom, or one that is conversant of the sacrifices and other rites laid down in the Vedas, or one that is possessed of a forgiving disposition, or one that is inclined to take compassion on and do good to all creatures; or one that is fond of dwelling in privacy and solitude, or one that is fond of discharging all acts laid down in the scriptures, or one that is averse to quarrels and disputes, or one that is possessed of great learning or one endued with wisdom or one possessed of forgiveness and self-restraint and tranquillity of soul. This high knowledge of Brahma should never be communicated to one that is not possessed of such qualifications. It has been said that by imparting this knowledge to one that cannot be regarded as fit receptacle for holding it no advantage or good fruit can arise. Unto one that is not observant of any vows and restraints, this high knowledge should never be communicated even if he gives in exchange the whole Earth full of gems and wealth of every kind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्नदे जातिय सत्कृत एकपत्नियल्लि हुट्टिदवर जन्मवु शुद्धवादुदॆंदु हेळुत्तारॆ. ऋक्-यजुष् मत्तु सामवेदगळ विद्वांसनागि सदा षट्कर्म[^bmr_12_297_297_2]गळन्नु अनुष्ठान माडुव ब्राह्मणनन्नु कर्मदल्लि शुद्धनादवनॆंदू दानक्कॆ पात्रनॆंदू हेळिद्दारॆ.
+
+[^bmr_12_297_297_2]: यजन, याजन, अध्ययन, अध्यापन, दान मत्तु प्रतिग्रह – इवु षट्कर्मगळु (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्कृता चैकपत्नी च जात्या योनिरिहेष्यते।  
@@ -410,6 +494,11 @@ Listen to me as I say who they are unto whom this knowledge may safely be commun
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देश, काल, पात्र मत्तु कर्मविशेषगळिंदागि ऒंदे कर्मवु भिन्न भिन्न मनुष्यरिगॆ धर्म मत्तु अधर्मरूपवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +523,11 @@ Listen to me as I say who they are unto whom this knowledge may safely be commun
 <details><summary>Ganguli</summary>
 
 Without doubt, however, O king, this knowledge should be given to one that has conquered one's senses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शरीरक्कॆ स्वल्पवे धूळु तागिदरॆ अदन्नु अनायासवागि ऒरॆसिकॊळ्ळबहुदु. आदरॆ शरीरक्कॆ अधिक कॊळॆगळु अंटिकॊंडरॆ स्वल्प हॆच्चिन प्रयत्नदिंद अदन्नु तॊळॆदुकॊळ्ळबेकागुत्तदॆ. हागॆये अल्प पापगळन्नु अल्प प्रयत्नदिंदलू मत्तु महा पापगळन्नु महाप्रायश्चित्तगळिंदलू दूरीकरिसबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -463,6 +557,11 @@ O Karala, let no fear be thine any longer, since thou halt heard all this regard
 "Bhishma continued, I have thus told thee of high Brahma agreeably to what the great Rishi (Vasishtha) had said (unto king Karala of Janaka's race), by attaining to which the Twenty-fifth (or Jiva) has never to return. Jiva, in consequence of his not knowing truly the Supreme Soul which is not subject to decay and death, is obliged to frequently come back into the world. When, however, Jiva succeeds in acquiring that high knowledge, he has no longer to come back. Having heard it, O king from the celestial Rishi, I have, O son, communicated to thee high knowledge productive of the highest good. This knowledge was obtained from Hiranyagarbha by the high-souled Rishi Vasishtha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विरेचनॆमाडि हॊट्टॆयन्नु बरिदु माडिकॊंडवनिगॆ तुप्पवु हेगॆ उत्तम औषधवागबल्लदो हागॆ अदे रीति दोषगळन्नु कळॆदुकॊंडवनिगॆ धर्मवु परलोकदल्लि सुखवन्नु तरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विरिक्तस्य यथा सम्यग् घृतं भवति भेषजम्।  
@@ -482,6 +581,11 @@ O Karala, let no fear be thine any longer, since thou halt heard all this regard
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळ मनस्सिनल्लि शुभाशुभ विचारगळु बरुत्तिरुत्तवॆ. अशुभ विचारगळन्नु तॆगॆदुहाकि शुभविचारगळल्लिये मनस्सन्नु तॊडगिसिकॊळ्ळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -514,6 +618,11 @@ O Karala, let no fear be thine any longer, since thou halt heard all this regard
 From that foremost of Rishis, viz., Vasishtha, it was acquired by Narada. From Narada I have acquired that knowledge which is truly identifiable with the eternal Brahma. Having heard this discourse of high import, fraught with excellent words, do not, O foremost of the Kurus, yield any longer to grief. That man who knows Kshara and Akshara becomes freed from fear. He, indeed, O king, is obliged to cherish fear who is destitute of this knowledge. In consequence of Ignorance (of Brahma), the man of foolish soul hath repeatedly to come back into this world. Indeed, departing from this life, he has to be born in thousands and thousands of orders of Being every one of which hath death in the end. Now in the world of the deities, now among men, and now among intermediate orders of Being, he has to appear again and again. If in course of time he succeeds in crossing that Ocean of Ignorance in which he is sunk, he then succeeds in avoiding rebirth altogether and attaining to identity with the Supreme Soul. The Ocean of Ignorance is terrible.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वधर्मदवरु ऎल्लरू ऎल्लकडॆगळल्लू माडुव ऎल्ल कर्मगळन्नू गौरविसु. नीनू कूड निन्न धर्मद अनुसार याव कर्मगळल्लि निनगॆ अनुरागविदॆयो अदन्नु इच्छानुसार पालिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वं सर्वेण सर्वत्र क्रियमाणं च पूजय।  
@@ -540,6 +649,11 @@ From that foremost of Rishis, viz., Vasishtha, it was acquired by Narada. From N
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अधीर चित्तदवने! धीरतॆयन्नु ताळु. दुर्बुद्धे! बुद्धिवंतनागु. अप्रशांतने! शांतनागु. अप्राज्ञने! प्राज्ञनागु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधृतात्मन् धृतौ तिष्ठ दुर्बुद्धे बुद्धिमान् भव।  
@@ -563,6 +677,11 @@ From that foremost of Rishis, viz., Vasishtha, it was acquired by Narada. From N
 <details><summary>Ganguli</summary>
 
 It is bottomless and called the Unmanifest. O Bharata, day after day, creatures are seen to fall and sink in that Ocean.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्पुरुषर संगदिंद मत्तु अवर तेजस्सिन प्रतापदिंद इह मत्तु परलोकगळल्लि श्रेयस्सन्नुंटुमाडुव यावुदादरू ऒंदु उपायवु बंदॊदगुत्तदॆ. धृतिये श्रेयस्सिन मूल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -596,6 +715,11 @@ It is bottomless and called the Unmanifest. O Bharata, day after day, creatures 
 Since thou, O king, hast been freed from that eternal and limitless Ocean of Ignorance, thou, hast, therefore become freed from Rajas and also Tamas.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजर्षि महाभिषनु धृतनागिरदे इद्द कारणदिंद स्वर्गदिंद कॆळगॆ बिद्दनु. मत्तु क्षीणपुण्य ययातियु तन्न धृतिय बलदिंदले उत्तम लोकगळन्नु पडॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजर्षिरधृतिः स्वर्गात् पतितो हि महाभिषः।  
@@ -615,6 +739,11 @@ Since thou, O king, hast been freed from that eternal and limitless Ocean of Ign
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मात्मा विद्वांस तपस्विगळ सेवॆमाडुवुदरिंद निनगॆ विपुल बुद्धियु प्राप्तवागुत्तदॆ मत्तु श्रेयस्सन्नू पडॆदुकॊळ्ळुत्तीयॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -641,6 +770,11 @@ Since thou, O king, hast been freed from that eternal and limitless Ocean of Ign
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्वभावतः संपन्ननागिद्द वसुमाननु मुनियाडिद मातुगळन्नु केळि कामगळ मेलिन तन्न मनस्सन्नु हिंतॆगॆदुकॊंडु धर्मबुद्धियन्नु पडॆदुकॊंडनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु स्वभावसम्पन्नस्तच्छ्रुत्वा मुनिभाषितम्।  
@@ -650,6 +784,11 @@ Since thou, O king, hast been freed from that eternal and limitless Ocean of Ign
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _भीष्मजी कहते हैं—_ युधिष्ठिर! राजकुमार वसुमान् अच्छे स्वभावसे सम्पन्न था। उसने मुनिके उस उपदेशको सुनकर अपने मनको कामनाओंसे हटा लिया और बुद्धिको धर्ममें ही लगा दिया॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि जनकानुशासन ऎन्नुव इन्नूरातॊंभत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

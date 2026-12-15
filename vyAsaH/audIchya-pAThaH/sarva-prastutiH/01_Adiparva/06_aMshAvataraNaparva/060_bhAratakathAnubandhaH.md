@@ -18,6 +18,11 @@ title_full = "060 जनमेजयके यज्ञमें व्यास
 
 जनमेजयके यज्ञमें व्यासजीका आगमन, सत्कार तथा राजाकी प्रार्थनासे व्यासजीका वैशम्पायनजीसे महाभारत-कथा सुनानेके लिये कहना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जनमेजयन सर्पसत्रदल्लि व्यासन आगमन (1-10). कुरु-पांडवर कुरितु प्रश्निसलु व्यासनु वैशंपायननिगॆ महाभारत कथॆयन्नु हेळलु अनुमतियन्नु नीडिदुदु (11-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "060 जनमेजयके यज्ञमें व्यास
 (Adivansavatarana Parva continued)
 
 'Sauti said, 'Hearing that Janamejaya was installed in the snake-sacrifice, the learned Rishi Krishna-Dwaipayana went thither on the occasion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “सर्पसत्रक्कॆ जनमेजयनु दीक्षितनागिद्दानॆंदु केळिद ऋषिविद्वांस कृष्णद्वैपायननु अल्लिगॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! ज�
 And he, the grand-father of the Pandavas, was born in an island of the Yamuna, of the virgin Kali by Sakti's son, Parasara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव पितामहनु यमुनानदिय ऒंदु द्वीपदल्लि गुप्तवागि शक्तिय पुत्र पराशरनिगॆ कन्यॆ कालि (सत्यवति) यल्लि जनिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जनयामास यं काली शक्तेः पुत्रात् पराशरात्।  
@@ -100,6 +115,13 @@ And he, the grand-father of the Pandavas, was born in an island of the Yamuna, o
 <details><summary>Ganguli</summary>
 
 And the illustrious one developed by his will alone his body as soon as he was born, and mastered the Vedas with their branches, and all the histories.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हुट्टिद तक्षणवे तन्न इष्टमात्रदिंद देहवन्नु बॆळॆयिसिकॊंड आ महायशनु वेद-वेदांगगळन्नु मत्तु इतिहासगळन्नु गॆद्दिद्दनु.
+
+तपस्सिनल्लि, वेदाध्ययनदल्लि, व्रतोपवासगळल्लि, संतानदल्लि अथवा सिट्टिनल्लि अवनन्नु मीरिदवर्यारू इरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -149,6 +171,11 @@ And the illustrious one developed by his will alone his body as soon as he was b
 And he readily obtained that which no one could obtain by asceticism, by the study of the Vedas, by vows, by fasts, by progeny, and by sacrifice. And the first of Veda-knowing ones, he divided the Vedas into four parts. And the Brahmana Rishi had knowledge of the supreme Brahma, knew the past by intuition, was holy, and cherished truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुचियू, सत्यव्रतनू, कवियू, ब्रह्मर्षियू, परावरज्ञनू, वेदविदरल्लि श्रेष्ठनू आद अवनु वेदवन्नु नाल्कु भागगळन्नागि विंगडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विव्यासैकं चतुर्धा यो वेदं वेदविदां वरः।  
@@ -183,6 +210,11 @@ And he readily obtained that which no one could obtain by asceticism, by the stu
 <details><summary>Ganguli</summary>
 
 Of sacred deeds and great fame, he begot Pandu and Dhritarashtra and Vidura in order to continue the line of Santanu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडु, धृतराष्ट्र, मत्तु विदुररिगॆ जन्मवित्तु अवनु महायशस्वि पुण्यकीर्तिमय शंतनु संततियन्नु मुंदुवरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -221,6 +253,11 @@ Of sacred deeds and great fame, he begot Pandu and Dhritarashtra and Vidura in o
 "And the high-souled Rishi, with his disciples all conversant with the Vedas and their branches, entered the sacrificial pavilion of the royal sage, Janamejaya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न वेदवेदांगपारंगत शिष्यरॊंदिगॆ अवनु राजर्षि जनमेजयन यज्ञशालॆयन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जनमेजयस्य राजर्षेः स महात्मा सदस्तदा।  
@@ -255,6 +292,11 @@ Of sacred deeds and great fame, he begot Pandu and Dhritarashtra and Vidura in o
 <details><summary>Ganguli</summary>
 
 And he saw that the king Janamejaya was seated in the sacrificial region like the god Indra, surrounded by numerous Sadasyas, by kings of various countries whose coronal locks had undergone the sacred bath, and by competent Ritwiks like unto Brahman himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवनु देवतॆगळिंद सुत्तुवरॆद पुरंदरनंतॆ अनेक सदस्यरिंद, मूर्धावसिक्त नाना जनपदेश्वररिंद, मत्तु यज्ञकार्य कुशल देवकल्प ऋत्विजरिंद आवृतनागि कुळितिद्द राज जनमेजयनन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -312,6 +354,11 @@ And he saw that the king Janamejaya was seated in the sacrificial region like th
 And that foremost one of Bharata's race, the royal sage Janamejaya, beholding the Rishi come, advanced quickly with his followers and relatives in great joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम राजर्षि जनमेजयनु आगमिसुत्तिद्द ऋषियन्नु कंडु अत्यंत हर्षितनागि तन्न संगातिगळॊंदिगॆ मुंदॆबंदु बरमाडिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जनमेजयस्तु राजर्षिर्दृष्ट्वा तमृषिमागतम् ।  
@@ -337,6 +384,11 @@ And that foremost one of Bharata's race, the royal sage Janamejaya, beholding th
 And the king with the approval of his Sadasyas, gave the Rishi a golden seat as Indra did to Vrihaspati. And when the Rishi, capable of granting boons and adored by the celestial Rishis themselves, had been seated, the king of kings worshipped him according to the rites of the scriptures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सदस्यर अनुमतियंतॆ शक्रनु बृहस्पतिगॆ नीडुव हागॆ प्रभु जनमेजयनु अवनिगॆ कांचन आसनवन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काञ्चनं विष्टरं तस्मै सदस्यानुमतः प्रभुः।  
@@ -356,6 +408,11 @@ And the king with the approval of his Sadasyas, gave the Rishi a golden seat as 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि कुळितुकॊंड देवर्षिगणपूजित वरदनन्नु राजेंद्रनु शास्त्रोक्त कर्मगळिंद पूजिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -380,6 +437,11 @@ And the king with the approval of his Sadasyas, gave the Rishi a golden seat as 
 <details><summary>Ganguli</summary>
 
 And the king then offered him--his grandfather Krishna--who fully deserved them, water to wash his feet and mouth, and the Arghya, and kine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितामह कृष्णनिगॆ विधिवत्तागि पाद्य, आचमनीय, अर्घ्य मत्तु गोवुगळन्नु निवेदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -417,6 +479,11 @@ And the king then offered him--his grandfather Krishna--who fully deserved them,
 And accepting those offerings from the Pandava Janamejaya and ordering the kine also not to be slain, Vyasa became much gratified.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुप्रीत व्यासनु पांडव्य जनमेजयन पूजॆ-गोवुगळन्नु प्रतिग्रहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिगृह्य तु तां पूजां पाण्डवाज्जनमेजयात्।  
@@ -441,6 +508,11 @@ And accepting those offerings from the Pandava Janamejaya and ordering the kine 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रपितामहनन्नु ई रीति पूजिसि, अवन कॆळगिन स्थानदल्लि कुळितुकॊंडु अनामयन कुशलवन्नु विचारिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +550,11 @@ And accepting those offerings from the Pandava Janamejaya and ordering the kine 
 And the king, after those adorations bowed to his great-grandfather, and sitting in joy asked him about his welfare. And the illustrious Rishi also, casting his eyes upon him and asking him about his welfare, worshipped the Sadasyas, having been before worshipped by them all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ भगवाननू कूड अवनन्नु नोडि कुशलवन्नु विचारिसि, तन्नन्नु पूजिसिद सर्व सदस्यरिगॆ वंदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवानपि तं दृष्ट्वा कुशलं प्रतिवेद्य च।  
@@ -511,6 +588,13 @@ And the king, after those adorations bowed to his great-grandfather, and sitting
 <details><summary>Ganguli</summary>
 
 And after all this, Janamejaya with all his Sadasyas, questioned that first of Brahmanas, with joined palms as follows:
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल सदस्यरु द्विजश्रेष्ठनन्नु सत्करिसिद नंतर जनमेजयनु अंजलीबद्धनागि केळिकॊंडनु: [^bmr_01_054_54_1]
+
+[^bmr_01_054_54_1]: सहितः ऎंब पाठांतरविदॆ (नीलकंठ).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -553,6 +637,11 @@ And after all this, Janamejaya with all his Sadasyas, questioned that first of B
 'O Brahmana, thou hast seen with thy own eyes the acts of the Kurus and the Pandavas. I am desirous of hearing thee recite their history. What was the cause of the disunion amongst them that was fruitful of such extraordinary deeds?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कुरुगळन्नू पांडवरन्नू नीनु प्रत्यक्षवागि नोडिद्दीयॆ. द्विज! निन्निंद अवर चरित्रॆयन्नु केळलु बयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरूणां पाण्डवानां च भवान् प्रत्यक्षदर्शिवान्।  
@@ -577,6 +666,11 @@ _जनमेजयने कहा—_ ब्रह्मन्! आप कौ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ अक्लिष्टकर्मिगळल्लि भेदवु हेगॆ उंटायितु? दैवप्रेरित आ सर्व भूतांतकारक आ महायुद्धवु नन्न पितामह चेतनर मध्यॆ हेगॆ नडॆयुवंतायितु? भगवन्! अवॆल्लवन्नू ननगॆ हेळु. याकॆंदरॆ निनगॊब्बनिगे इवॆल्ल चॆन्नागि तिळिदिवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -649,6 +743,11 @@ Why also did that great battle, which caused the death of countless creatures oc
 "Hearing those words of Janamejaya, Krishna-Dwaipayana directed his disciple Vaisampayana seated by his side, saying, 'The discord that happened between the Kurus and the Pandavas of old, narrate all to the king even as thou hast heard from me.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन आ मातुगळन्नु केळिद कृष्णद्वैपायननु अल्लिये कुळितिद्द शिष्य वैशंपायननिगॆ आदेशवन्नित्तनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा कृष्णद्वैपायनस्तदा।  
@@ -673,6 +772,11 @@ _उग्रश्रवाजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“हिंदॆ कुरु-पांडवरल्लि हेगॆ भेदवुंटायितु ऎन्नुवुदॆल्लवन्नू नन्निंद केळिद्द हागॆ हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -701,6 +805,11 @@ _व्यासजी बोले—_ वैशम्पायन! पूर�
 "Then that blessed Brahmana, at the command of his preceptor recited the whole of that history unto the king, the Sadasyas, and all the chieftains there assembled. And he told them all about the hostility and the utter extinction of the Kurus and the Pandavas.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुविन वचनवन्नु स्वीकरिसिद आ विप्रर्षभनु कुरु-पांडवरल्लाद भेद मत्तु नंतरद राज्यविनाशद सहित आ पुरातन इतिहास सर्ववन्नू अल्लि नॆरॆदिद्द सदस्यरु मत्तु क्षत्रिय राजरॆल्लरिगॆ हेळतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरोर्वचनमाज्ञाय स तु विप्रर्षभस्तदा।  
@@ -712,6 +821,11 @@ _व्यासजी बोले—_ वैशम्पायन! पूर�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उस समय गुरुदेव व्यासजीकी यह आज्ञा पाकर विप्रवर वैशम्पायनने राजा जनमेजय, सभासद्‌गण तथा अन्य सब भूपालोंसे कौरव-पाण्डवोंमें जिस प्रकार फूट पड़ी और उनका सर्वनाश हुआ, वह सब पुरातन इतिहास कहना प्रारम्भ किया॥२३-२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आदिवंशावतरण पर्वदल्लि कथानुबंध ऎन्नुव ऐवत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

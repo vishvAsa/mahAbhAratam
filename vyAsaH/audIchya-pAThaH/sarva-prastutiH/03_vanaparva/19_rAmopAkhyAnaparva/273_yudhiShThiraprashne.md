@@ -15,6 +15,11 @@ title_full = "273 अपनी दुरवस्थासे दुःखी �
 
 अपनी दुरवस्थासे दुःखी हुए युधिष्ठिरका मार्कण्डेय मुनिसे प्रश्न करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रौपदिय अपहरणद प्रकरणदिंद दुःखितनाद युधिष्ठिरनु तनगिंतलू हॆच्चु दुरादृष्टवंतरु इन्नु यारादरू इद्दारॆये अथवा हिंदॆ इद्दरे ऎंदु मुनि मार्कंडेयनल्लि प्रश्निसुवुदु (1-10).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -29,6 +34,11 @@ title_full = "273 अपनी दुरवस्थासे दुःखी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “कृष्णॆय अपहरणदिंद तुंबा कष्टवन्नु अनुभविसिद नंतर नरव्याघ्र पांडवरु एनु माडिदरु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -67,6 +77,11 @@ Janamejaya said, "What did those tigers among men, the Pandavas, do, after they 
 Vaisampayana said, "Having defeated Jayadratha and rescued Krishna, the virtuous king Yudhishthira took his seat by the side of that best of Munis. And among those foremost of ascetics who were expressing their grief upon bearing Draupadi's misfortune, Yudhishthira, the son of Pandu, addressed Markandeya, saying, 'O adorable Sire, amongst the gods and the ascetics, thou art known to have the fullest knowledge of both the past as well as; the future.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई रीति जयद्रथनन्नु सोलिसि कृष्णॆयन्नु बिडुगडॆगॊळिसिद धर्मराज युधिष्ठिरनु मुनिगळ मध्यदल्लि कुळितुकॊंडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं कृष्णां मोक्षयित्वा विनिर्जित्य जयद्रथम्।  
@@ -86,6 +101,11 @@ _वैशम्पायनजी बोले—_ जनमेजय! इस �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदर कुरितु केळि दुःखितराद आ महर्षिगळ मध्यदल्लिद्द मार्कंडेयनिगॆ पांडुनंदननु ई मातुगळन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -167,6 +187,11 @@ This lady is the daughter of Drupada; she hath issued from the sacrificial altar
 I incline to think that Time, and human Destiny that dependeth on our acts, and the Inevitable, are irresistible in respect of creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“बलवान् काल मत्तु आगबेकागिद्द विधिनिर्मित दैववन्नु इरुव यारू अतिक्रमिसलु आगुवुदिल्ल ऎन्नुवुदन्नु मन्निसोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्ये कालश्च भगवान् दैवं च विधिनिर्मितम्।  
@@ -195,6 +220,11 @@ I incline to think that Time, and human Destiny that dependeth on our acts, and 
 <details><summary>Ganguli</summary>
 
 (If it were not so), how could such a misfortune afflict this wife of ours so faithful and virtuous, like a false accusation of theft against an honest man?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मज्ञॆ मत्तु धर्मचारिणि नम्म पत्निगॆ हेगॆ तानॆ ई रीति नडॆयुत्तदॆ मत्तु शुचियादवनिगॆ सुळ्ळिन अपवादवु हेगॆ बरुत्तदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -227,6 +257,11 @@ I incline to think that Time, and human Destiny that dependeth on our acts, and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु यावुदे पापकर्मवन्नू माडलिल्ल मत्तु यारन्नू निंदिसलिल्ल. मत्तु ब्राह्मणरॊडनॆयू महाधर्मवन्नु आचरिसिकॊंडिद्दाळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि पापं कृतं किंचित् कर्म वा निन्दितं क्वचित्।  
@@ -252,6 +287,13 @@ I incline to think that Time, and human Destiny that dependeth on our acts, and 
 <details><summary>Ganguli</summary>
 
 The daughter of Drupada hath never committed any sinful act, nor, hath she done anything that is not commendable: on the contrary, she hath assiduously practised the highest virtues towards Brahmanas. And yet the foolish king Jayadratha had carried her away by force. In consequence of this act of violence on her, that sinful wretch hath his hair shaved off his head and sustained also, with all his allies, defeat in battle. It is true we have rescued her after slaughtering the troops of Sindhu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मूढबुद्धिय राजा जयद्रथनु बलात्कारदिंद अवळन्नु अपहरिसिद. अवळन्नु अपहरिसिहोदुदरिंद तलॆय कूदलन्नु बोळिसिकॊंड. अवन अनुयायिगळॊंदिगॆ संग्रामदल्लि पराजयवन्नु हॊंदिद.
+
+आ सैंधवन सेनॆयन्नु संहरिसि अवळन्नु हिंदॆ करॆदुकॊंडु बरुत्तिद्दॆवु. आदरॆ अवनु नम्म पत्नियन्नु विचारमाडदे अपहरिसिद.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -284,6 +326,11 @@ The daughter of Drupada hath never committed any sinful act, nor, hath she done 
 <details><summary>Ganguli</summary>
 
 But the disgrace of this ravishment of our wife during our hours of carelessness, hath stained us, to be sure. This life in the wilderness is full of miseries. We subsist by chase; and though dwelling in the woods, we are obliged to slay the denizens thereof that live with us!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मृगगळन्नु अवलंबिसि जीविसुव ई वनवासवु दुःखतरवादुदु. वनदल्लि वासिसुववरु वनदल्लिरुव मृगजातिगळन्नु बेटॆयाडि हिंसिसबेकागुत्तदॆ. मत्तु ई वनवासवन्नु मोसदिंद नडॆदुकॊळ्ळुव नम्म बांधवरे नमगॆ कॊट्टिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -324,6 +371,11 @@ But the disgrace of this ravishment of our wife during our hours of carelessness
 This exile also that we suffer is due to the act of deceitful kinsmen! Is there any one who is more unfortunate than I am? Hath thou ever seen or heard of such a one before?"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ननगिंतलू दुरादृष्टवंतरु इन्नु यारादरू इद्दारॆये अथवा हिंदॆ यारादरू इद्दरे? अंथवरन्नु नीनु इदक्कू हिंदॆ नोडिद्दॆया अथवा केळिद्दॆया?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्ति नूनं मया कश्चिदल्पभाग्यतरो नरः।  
@@ -333,6 +385,11 @@ This exile also that we suffer is due to the act of deceitful kinsmen! Is there 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अतः मैं पूछता हूँ, क्या संसारमें मेरे-जैसा मन्दभाग्य मनुष्य कोई और भी है अथवा आपने पहले कभी मुझ-जैसे भाग्यहीनको कहीं देखा या सुना है?॥१२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि द्रौपदीहरण पर्वदल्लि रामोपाख्यानदल्लि युधिष्ठिरप्रश्नदल्लि इन्नूराऐवत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

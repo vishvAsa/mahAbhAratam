@@ -14,6 +14,11 @@ title_full = "125 युधिष्ठिरका आशाविषयक प
 
 युधिष्ठिरका आशाविषयक प्रश्न—उत्तरमें राजा सुमित्र और ऋषभ नामक ऋषिके इतिहासका आरम्भ, उसमें राजा सुमित्रका एक मृगके पीछे दौड़ना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनु आशॆय कुरितागि प्रश्निसिदुदु (1-7). अदक्कॆ उत्तरवागि भीष्मनु राजा सुमित्र मत्तु ऋषभनॆंब ऋषिय संवादवन्नु उदाहरिसलु प्रारंभिसिदुदु; राजा सुमित्रनु ऒंदु जिंकॆयन्नु हिंबालिसि ओडिदुदु (8-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "125 युधिष्ठिरका आशाविषयक प
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Thou hast said, O grandsire, that behaviour is the first (of requisites for a man). Whence, however, does Hope arise? Tell me what it is. This great doubt has taken possession of my mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! पुरुषनिगॆ शीलवे प्रधानवॆंदु नीनु हेळिद्दियॆ. आशॆयु हेगॆ उत्पन्नवायितु ऎन्नुवुदन्नु ननगॆ हेळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _युधिष्ठिरने पूछा—_ पितामह! आप�
 There is no other person than thee, O subjugator of hostile towns, who can remove it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पितामह! परपुरंजय! आशॆय उत्पन्नद कुरितु ननगॆ ई महा संशयविदॆ. इदन्नु परिहरिसुववनु नीनल्लदे अन्यरु यारू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संशयो मे महानेष समुत्पन्नः पितामह।  
@@ -87,6 +102,11 @@ There is no other person than thee, O subjugator of hostile towns, who can remov
 <details><summary>Ganguli</summary>
 
 O grandsire, I had great hope in respect of Suyodhana that when, a battle was about to ensue (in consequence of his own obstinacy), he would, O lord, do what was proper.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितामह! सुयोधनन विषयदल्लि ननगॆ महत्ताद आशॆ इद्दित्तु. प्रभो! युद्धवु प्रारंभवादागलादरू अवनु युक्तवाद कार्यवन्नु माडुत्तानॆंदु आशिसिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -119,6 +139,11 @@ O grandsire, I had great hope in respect of Suyodhana that when, a battle was ab
 In every man hope is great. When that hope is destroyed, great is the grief that succeeds, and which, without doubt, is equal to almost death itself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रायशः ऎल्ल मनुष्यर हृदयगळल्लियू यावुदादरॊंदु दॊड्ड आशॆयु इद्दे इरुत्तदॆ. आशॆयु भंगवायितॆंदरॆ महादुःखवुंटागुत्तदॆ. कॆलवु संदर्भगळल्लि मरणवू संभविसबहुदु. इदरलि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वस्याशा सुमहती पुरुषस्योपजायते ।  
@@ -146,6 +171,11 @@ Fool that I am, Dhritarashtra's wicked-souled son, Duryodhana, destroyed the hop
 "Bhishma said, 'I shall narrate to thee, O Yudhishthira, in this connection, the discourse between Sumitra and Rishabha that took place in olden times. Listen to it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! दुर्बुद्धि दुरात्मा धार्तराष्ट्रनु मंदात्मनाद नन्नन्नु हताशनागि माडिबिट्टनु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहं हताशो दुर्बुद्धिः कृतस्तेन दुरात्मना।  
@@ -165,6 +195,11 @@ Fool that I am, Dhritarashtra's wicked-souled son, Duryodhana, destroyed the hop
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आशॆयॆन्नुवुदु वृक्षगळिरुव महा पर्वतदंतॆ. राजन्! आकाशक्किंतलू ऎत्तरवादुदु. पुनः अदु अप्रमेयवादुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +225,11 @@ Fool that I am, Dhritarashtra's wicked-souled son, Duryodhana, destroyed the hop
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुश्रेष्ठ! आशॆयु अचिंत्यवादुदु. परम दुर्लभवादुदु. अदन्नु जयिसुवुदु बहळ कष्ट. आदुदरिंदले अदु बहळ दॊड्डदागि काणुत्तदॆ. आशॆगिंतलू दुर्लभवू महत्तरवू आदुदु बेरॆ यावुदिदॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -226,6 +266,11 @@ Fool that I am, Dhritarashtra's wicked-souled son, Duryodhana, destroyed the hop
 A royal sage of the Haihaya race, Sumitra by name, went out a hunting.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “युधिष्ठिर! ई विषयदल्लि नानु निनगॆ सुमित्र मत्तु ऋषभर नडुवॆ नडॆद इतिहासवन्नु हेळुत्तेनॆ. अदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ते वर्तयिष्यामि युधिष्ठिर निबोध तत्।  
@@ -249,6 +294,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 <details><summary>Ganguli</summary>
 
 He pursued a deer, having pierced it with a straight shaft. Possessed of great strength, the deer ran ahead, with the arrow sticking to him. The king was possessed of great strength, and accordingly pursued with great speed his prey. The animal, endued with fleetness, quickly cleared a low ground and then a level plain. The king, young, active and strong, and armed with bow and sword and cased in mail, still pursued it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुमित्र ऎंब हॆसरिन हैहय राजर्षियु बेटॆगॆंदु होगि नतपर्वण बाणदिंद ऒंदु जिंकॆयन्नु हॊडॆदु अदन्नु हिंबालिसि होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -277,6 +327,11 @@ He pursued a deer, having pierced it with a straight shaft. Possessed of great s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अमितविक्रमि आ मृगवु बाणदॊडनॆये महावेगदिंद ओडि होयितु. बलशाली राजनू कूड अदन्नु बहळ बेग हिंबालिसि होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मृगो बाणमादाय ययावमितविक्रमः।  
@@ -303,6 +358,11 @@ He pursued a deer, having pierced it with a straight shaft. Possessed of great s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अत्यंत वेगवागि ओडुत्तिद्द आ मृगवु कणिवॆयल्लि ओडिहोयितु मत्तु पुनः अदु स्वल्प हॊत्तिनल्लिये समवागिद्द मार्गवन्नु हिडिदु ओडतॊडगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निम्नं स्थलं चैव स मृगोऽद्रवदाशुगः।  
@@ -326,6 +386,11 @@ He pursued a deer, having pierced it with a straight shaft. Possessed of great s
 <details><summary>Ganguli</summary>
 
 Unaccompanied by anybody, in chasing the animal through the forest the king crossed many rivers and streams and lakes and copses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तारुण्य, ऎदॆकिच्चु मत्तु बलदिंद युक्तनाद राजनु कूड कवचवन्नु धरिसि धनुर्बाणगळन्नू खड्गवन्नू हिडिदु आ मृगवन्नु हिंबालिसि होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -352,6 +417,11 @@ Unaccompanied by anybody, in chasing the animal through the forest the king cros
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वनदल्लि चरिसुत्ता अदु नदनदिगळन्नू, हॊंडगळन्नू, वनगळन्नू दाटि मुंदॆ मुंदॆ ओडुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -384,6 +454,11 @@ Unaccompanied by anybody, in chasing the animal through the forest the king cros
 Endued with great speed, the animal, at its will, showing itself now and then to the king, ran on with great speed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ जिंकॆयु बेकॆंदे राजनु तन्न हत्तिरक्कॆ बरुववरॆगॆ निंतिद्दु अवनु बरुत्तानो ऎन्नुवुदरॊळगॆ वेगवागि ओडि होगुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु कामान्मृगो राजन्नासाद्यासाद्य तं नृपम्।  
@@ -403,6 +478,11 @@ Endued with great speed, the animal, at its will, showing itself now and then to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अवन बाणगळिंद बहळवागि गायगॊंडिद्द आ वनचरवु आडुत्तिरुवुदो ऎन्नुवंतॆ पुनः अवन समीपवागुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -434,6 +514,13 @@ Endued with great speed, the animal, at its will, showing itself now and then to
 Pierced with many shafts by the king, that denizen of wilderness, O monarch, as if in sport, repeatedly lessened the distance between itself and the pursuer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! आ मृगयूथप[^bmr_12_125_125_1]वु वेगदिंद नदनदिगळन्नु दाटि बहळ दूर होगुत्तित्तु.
+
+[^bmr_12_125_125_1]: हिंडिन नायक.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनश्च जवमास्थाय जवनो मृगयूथपः।  
@@ -453,6 +540,11 @@ Pierced with many shafts by the king, that denizen of wilderness, O monarch, as 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मृगवु हत्तिरदल्लिदॆयॆंदु गमनिसिद अमित्रकर्शन सुमित्रनु मर्मवन्नु भेदिसुव घोरवाद श्रेष्ठवन्नु भत्तळिकॆयिंद तॆगॆदु हूडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -485,6 +577,11 @@ Pierced with many shafts by the king, that denizen of wilderness, O monarch, as 
 Repeatedly putting forth its speed and traversing one forest after another, it now and then showed itself to the king at a near point. At last that crusher of foes, taking a very superior shaft, sharp, terrible, and capable of penetrating into the very vitals, fixed it on his bowstring. The animal then, of huge proportions, as if laughing at the pursuer's efforts suddenly distanced him by reaching a point full four miles ahead of the range of the shaft.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ मृगयूथपयूथपनु बाणपथवन्नु बिट्टु ऒंदु गावुद दूर नगुत्तिरुवुदो ऎन्नुवंतॆ निंतुकॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गव्यूतिमात्रेण मृगयूथपयूथपः ।  
@@ -508,6 +605,11 @@ Repeatedly putting forth its speed and traversing one forest after another, it n
 <details><summary>Ganguli</summary>
 
 That arrow of blazing splendour accordingly fell on the ground. The deer entered a large forest but the king still continued the chase.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ प्रज्वलित बाणवु भूमिय मेलॆ बीळलु मृगवु महारण्यवन्नु प्रवेशिसितु. राजनू अदन्नु हिंबालिसि होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

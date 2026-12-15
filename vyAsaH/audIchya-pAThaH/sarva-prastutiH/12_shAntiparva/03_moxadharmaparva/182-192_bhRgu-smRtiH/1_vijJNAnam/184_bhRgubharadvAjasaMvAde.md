@@ -19,6 +19,11 @@ title_full = "184 पंचमहाभूतोंके गुणोंका 
 
 Bharadvāja asked: 
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पंचमहाभूतगळ गुणगळ विस्तृत वर्णनॆ (1-39).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -39,6 +44,11 @@ Bharadvāja asked:
 <details><summary>Ganguli</summary>
 
 "Bharadwaja said, 'When the high-souled Brahman has created thousands of creatures, why is it that only these five elements which he created first, which pervade all the universe and which are great creatures, have come to have the name of creatures applied to them exclusively?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरद्वाजनु हेळिदनु: “ई लोकवन्नु आवृतवागिरुव मत्तु हिंदॆ ब्रह्मनु सृष्टिसिद ई अदि धातुगळु महाभूतगळु ऎंदु सूचितगॊंडिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -82,6 +92,11 @@ and are known as the Mahābhūtas.
 [^g12_12_184_1_n1]: All created things are called Bhutas, but the five principal elements, viz., fire, air, earth, water, and space, are especially called Bhutas or Mahabhutas.
 
 "Bhrigu said, 'All things that belong to the category of the Infinite or the Vast receive the appellation of Great.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महामतियु सहस्रारु भूतगळन्नु सृष्टिसिरुवाग ई ऐदक्के हेगॆ भूतत्ववु प्राप्तवायितु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -137,6 +152,11 @@ Bhṛgu said:
 It is for this reason that these five elements have come to be called Great creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुवु हेळिदनु: “इवुगळिगॆ मितिये इल्लदिरुवुदरिंद इवुगळिगॆ महा ऎंब शब्दवन्नु जोडिसलागिदॆ. इवुगळिंदले भूतगळ उत्पत्तियागुत्तदॆ. आदुदरिंद इवुगळिगे महाभूतगळु ऎन्नुवुदु सुसंगतवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमितानां महाशब्दो यान्ति भूतानि सम्भवम्।  
@@ -174,6 +194,11 @@ Those elements which are further undefinable are known as “Mahā”, hence the
 Activity is wind. The sound that is heard is space. The heat that is within it is fire. The liquid juices occurring in it are water. The solidified matter, viz., flesh and bones, are earth. The bodies (of living creatures) are thus made of the five (primeval) elements. All mobile and immobile objects are made of these five elements. The five senses also of living creatures partake of the five elements.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्राणिगळ शरीरवु ई पंच महाभूतगळ संघातवे आगिदॆ. इदरल्लि चेष्टॆयु वायुविन भाग, उदरवु आकाशद अंश, उष्णवु अग्निय अंश, द्रवगळु जलद अंशगळु मत्तु ऎलुबु-मांसगळु पृथ्विय अंशगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चेष्टा वायुः खमाकाशमूष्माग्निः सलिलं द्रवः।  
@@ -205,6 +230,11 @@ Activity is in gas, vacuum is in space, vapor is due to heat, viscosity is in li
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ स्थावरजंगमगळॆल्लवू ई ऐदु भूतगळिंद युक्तवागिवॆ. इवुगळ सूक्ष्म अंशगळे इंद्रियगळॆंदु करॆयल्पट्टिरुव केळुवुदु, मूसुवुदु, रुचि, स्पर्श, मत्तु दृष्टि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,6 +285,11 @@ The ear partakes of the properties of space, the nose of earth; the tongue of wa
 "Bharadwaja said, 'If all mobile and immobile objects be composed of these five elements, why is it that in all immobile objects those elements are not visible? Trees do not appear to have any heat. They do not seem to have any motion. They are again made up of dense particles. The five elements are not noticeable in them. Trees do not hear: they do not see; they are not capable of the perceptions of scent or taste.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरद्वाजनु हेळिदनु: “ऒंदुवेळॆ स्थावरजंगमगळॆल्लवू ई पंचभूतगळिंद युक्तवादवुगळॆंदरॆ स्थावरगळ शरीरदल्लि ऐदु धातुगळिरुवुदु काणिसुवुदिल्लवल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चभिर्यदि भूतैस्तु युक्ताः स्थावरजङ्गमाः।  
@@ -286,6 +321,11 @@ If all bodies mobile and immobile are made of these five Bhūtas, then why do we
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वृक्षगळल्लि उष्णतॆयू इल्ल मत्तु चलनॆयू इल्ल. वास्तववागि अवु घनवादवुगळु. आदुदरिंद वृक्षगळल्लि ऐदू भूतगळु उपलब्धवागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -324,6 +364,11 @@ The trees have no heat and they do not seem to have [their own] motion or solid 
 They have not also the perception of touch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृक्षगळु केळुवुदिल्ल, नोडुवुदिल्ल मत्तु गंध-रसगळन्नु तिळियुवुदिल्ल. स्पर्शवन्नू अवु गुरुतिसुवुदिल्ल. हागिद्दाग अवु हेगॆ पंचभौतिकगळादवु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न शृण्वन्ति न पश्यन्ति न गन्धरसवेदिनः।  
@@ -357,6 +402,11 @@ So how can they sense the 5 Bhūtas.
 <details><summary>Ganguli</summary>
 
 How then can they be regarded as composed of the five (primeval) elements?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृक्षगळल्लि द्रवत्ववागली, अग्नित्ववागली, भौमत्ववागली अथवा वायुत्ववागली नोडलु सिगुवुदिल्ल. अप्रमेय आकाशवू अवुगळल्लि काणुवुदिल्ल. आदुदरिंद वृक्षगळु पंचभौतिकवादवुगळु ऎंदागुवुदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -396,6 +446,11 @@ It seems to me that as they lack any liquid material, and heat, any solidity, an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुवु हेळिदनु: “घनवागिद्दरू वृक्षगळल्लि आकाशतत्त्वविदॆ ऎन्नुवुदरल्लि संशयविल्ल. इदरिंदले अवुगळल्लि नित्यवू फल-पुष्पगळ उत्पत्तियागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घनानामपि वृक्षाणामाकाशोऽस्ति न संशयः।  
@@ -431,6 +486,11 @@ Without doubt the plants have space and solidity contained within them. It is du
 <details><summary>Ganguli</summary>
 
 It seems to me that in consequence of the absence of any liquid material in them, of any heat, of any earth, of any wind, and of any empty space, trees cannot be regarded as compounds of the five (primeval) elements.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उष्णदिंदले ऎलॆगळु ऒणगुत्तवॆ; फल-पुष्पगळु बाडुत्तवॆ. तॊगडॆयु ऒणगुत्तदॆ. मुट्टिदरॆ अवु बाडुत्तवॆ अथवा उदुरि बीळुत्तवॆ. अदरिंद वृक्षगळल्लि उष्ण मत्तु स्पर्श ई ऎरडू गुणगळिवॆयॆंदु तिळियुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -476,6 +536,11 @@ They heat within them hence the leaf, bark, fruit and flowers ripen. They sicken
 "Bhrigu said, 'Without doubt, though possessed of density, trees have space within them. The putting forth of flowers and fruits is always taking place in them. They have heat within them in consequence of which leaf, bark, fruit, and flower, are seen to droop. They sicken and dry up.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वायु, अग्नि मत्तु सिडिलुगळ शब्दवु केळिद कूडले फल-पुष्पगळु शीर्णवागि कॆळगॆ बीळुत्तवॆ. वृक्षगळु श्रोत्रदिंदले शब्दवन्नु ग्रहिसुत्तवॆ. आदुदरिंद अवू कूड केळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाय्वग्न्यशनिनिर्घोषैः फलं पुष्पं विशीर्यते।  
@@ -506,6 +571,11 @@ Under the sounds of wind, fire and thunder, fruits fall off and flowers close. T
 <details><summary>Ganguli</summary>
 
 That shows they have perception of touch.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बळ्ळियु मरवन्नु सुत्तिकॊंडु ऎल्ल कडॆ हब्बुत्तदॆ. कण्णिल्लदवनिगॆ मार्गविल्लवॆन्नुवुदु स्वभावसिद्ध. आदुदरिंद वृक्षगळू नोडुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -540,6 +610,11 @@ The creepers winds on trees moving all around. One cannot sense path without see
 Through sound of wind and fire and thunder, their fruits and flowers drop down. Sound is perceived through the ear. Trees have, therefore, ears and do hear. A creeper winds round a tree and goes about all its sides. A blind thing cannot find its way. For this reason it is evident that trees have vision. Then again trees recover vigour and put forth flowers in consequence of odours, good and bad, of the sacred perfume of diverse kinds of dhupas. It is plain that trees have scent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पवित्र-अपवित्र विविध गंध-धूपगळ चिकित्सॆगॊळगाद वृक्षगळु रोगरहितगॊंडु पुष्प-फलगळिंद समृद्धवागुत्तवॆ. आदुदरिंद वृक्षगळू वासनॆयन्नु तॆगॆदुकॊळ्ळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्यापुण्यैस्तथा गन्धैर्धूपैश्च विविधैरपि ।  
@@ -570,6 +645,11 @@ They have diverse smells, good and bad, and perfumes. They sense these scents to
 <details><summary>Ganguli</summary>
 
 They drink water by their roots. They catch diseases of diverse kinds. Those diseases again are cured by different operations. From this it is evident that trees have perceptions of taste. As one can suck up water through a bent lotus-stalk, trees also, with the aid of the wind, drink through their roots. They are susceptible of pleasure and pain, and grow when cut or lopped off. From these circumstances I see that trees have life. They are not inanimate. Fire and wind cause the water thus sucked up to be digested.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवु बेरुगळिंद नीरन्नु कुडियुत्तवॆ. अवुगळिगू व्याधिगळागुत्तवॆ ऎन्नुवुदन्नु काणुत्तेवॆ. व्याधिगळिगॆ औषधगळन्नू कूड वृक्षगळिगॆ नीडलागुत्तदॆ. इदरिंद वृक्षगळिगू रसग्रहण शक्तियिदॆ ऎंदु तिळियुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -604,6 +684,11 @@ With their roots [plants] drink water and they are also seen to acquire diseases
 According, again, to the quantity of the water taken up, the tree advances in growth and becomes humid.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कमलद नाळवन्नु बायल्लिट्टुकॊंडु उसिरन्नु ऎळॆदुकॊळ्ळुवुदर मूलक नीरन्नु मेलक्कॆ सॆळॆदुकॊळ्ळुवंतॆ वृक्षगळु वायुविन सहायदिंद बेरुगळ मूलक कॆळगिरुव नीरन्नु कुडियुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वक्त्रेणोत्पलनालेन यथोर्ध्वं जलमाददेत् ।  
@@ -635,6 +720,13 @@ Just as one can suck water through tubes in a bent lotus stalk, thus plants, by 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वृक्षगळु सुख-दुःखगळन्नु अनुभविसुत्तवॆ. कॊडलियन्नु हिडिदवनु हत्तिर होदरॆ दुःखिसुत्तवॆ. नीरॆरॆयुववनु हत्तिर होदरॆ संतोषपडुत्तवॆ. कत्तरिसिदरॆ पुनः अदु चिगुरुत्तदॆ. वृक्षगळल्लि जीववन्नु काणुत्तेनॆ. अवु अचेतनगळॆंदु तिळियुवुदिल्ल. [^bmr_12_177_177_1]
+
+[^bmr_12_177_177_1]: सुखदुःखयोश्च ग्रहणाच्छिन्नस्य (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -670,6 +762,11 @@ In the bodies of all mobile things the five elements occur.
 In each the proportions are different.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बेरुगळिंद तॆगॆदुकॊंड नीरन्नु वृक्षदॊळगिरुव अग्नि-मारुतगळु अरगिसुत्तवॆ. हीगॆ आहारद परिणामदिंदले वृक्षदल्लि स्निग्धतॆयिदॆ मत्तु अदु बॆळॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन तज्जलमादत्तं जरयत्यग्निमारुतौ ।  
@@ -701,6 +798,11 @@ The action of heat and the gaseous element cause the sap that has been thus suck
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्व जंगमगळ शरीरदल्लियू पंचधातुगळिवॆ. आदरॆ अल्लि अवुगळ स्वरूपदल्लि भेदविदॆ. आ पंचभूतगळ सहयोगदिंदले शरीरवु चलिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -734,6 +836,11 @@ and are responsible for the activities of their bodies.
 <details><summary>Ganguli</summary>
 
 It is in consequence of these five elements that mobile objects can move their bodies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शरीरदल्लि चर्म, मांस, ऎलुबु, मज्जॆ मत्तु स्नायु – ई ऐदु वस्तुगळ समुदायवु पृथ्वीमयवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -779,6 +886,11 @@ Integument, muscles, skeleton, marrow, sinews, these five combine together in th
 Phlegm, bile, sweat, fat, blood, are the five kinds of water that occur in mobile bodies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तेजस्सु, क्रोध, नेत्र, उष्णतॆ मत्तु जठरानल – शरीरदल्लिरुव ई ऐदु वस्तुगळु अग्निमयवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेजो ह्यग्निस्तथा क्रोधश्चक्षुरूष्मा तथैव च।  
@@ -817,6 +929,11 @@ Metabolic energy, anger, sight, internal heat, and also the digestive fire are t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+किविगळु, मूगु, मुख, हृदय मत्तु हॊट्टॆ – प्राणिगळ शरीरदल्लिरुव ई ऐदु धातुगळु आकाशदिंद उत्पन्नवादवुगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रोत्रं घ्राणं तथाऽऽस्यं च हृदयं कोष्ठमेव च।  
@@ -854,6 +971,13 @@ Hearing and smelling organs, mouth, heart and the gut comprise the 5 representat
 Through the breath called Prana a living creature is enabled to move.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कफ, पित्त, बॆवरु, कॊब्बु मत्तु रक्त – प्राणिगळ शरीरदल्लिरुव ई ऐदु वस्तुगळु जलरूपगळु[^bmr_12_177_177_2].
+
+[^bmr_12_177_177_2]: ब्रह्मज्ञान तंत्रदल्लि इदन्ने स्वल्प व्यत्यासदिंद हेळिद्दारॆ: अस्ति मांसं नखं चैव नाडी त्वक्चेति पंचमी।   पृथ्वी पंचगुणा प्रोक्ता ब्रह्मज्ञानेन भाषितम्।।  १।।   मलं मूत्रं तथा शुक्रं श्लेष्मा शोणितमेव च।   तोयं पंचगुणं प्रोक्तं ब्रह्मज्ञानेन भाषितम्।।  २।।   ह्रासो निद्रा क्षुधा चैव भ्रांतिरालस्यमेव च।   तेजः पंचगुणं प्रोक्तं ब्रह्मज्ञानेन भाषितम्।।  ३।।   धारणं चालनं क्षेपः संकोचः प्रसस्तथा।   वायुः पंचगुणः प्रोक्तं ब्रह्मज्ञानेन भाषितम्।।  ४।।   कामः क्रोधस्तथा लोभस्त्रपा मोहश्च पंचमः।   नभः पंचगुणं प्रोक्तं ब्रह्मज्ञानेन भाषितम्।।  ५।।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्लेष्मा पित्तमथ स्वेदो वसा शोणितमेव च।  
@@ -888,6 +1012,13 @@ Lymph, digestive secretions, excretory secretions, fats and blood are the five d
 <details><summary>Ganguli</summary>
 
 Through that called Vyana, they put forth strength for action. That called Apana moves downwards. That called Samana resides within the heart. Through that called Udana one eructates and is enabled to speak in consequence of its piercing through (the lungs, the throat, and the mouth). These are the five kinds of wind that cause an embodied creature to live and move.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्राणदिंद प्राणियु चलिसुत्तवॆ. व्यानदिंद व्यायामवन्नु माडुत्तवॆ. अपान वायुवु मेलिंद कॆळगॆ होगुत्तदॆ. समान वायुवु हृदयदल्लि नॆलॆसिरुत्तदॆ. उदानदिंद प्राणियु उच्छ्वासवन्नु तॆगॆदुकॊळ्ळुत्तदॆ हागू कंठ-तालुगळ भेददिंद शब्द-अक्षरगळ उच्छारणॆयागुत्तदॆ. हीगॆ ई ऐदु वायुगळु देहियु चलिसुवंतॆ माडुत्तवॆ[^bmr_12_177_177_3].
+
+[^bmr_12_177_177_3]: अमरसिंहनु पंचवायुगळिरुव स्थानगळन्नु हीगॆ वर्णिसिद्दानॆ: हृदि प्राणो गुदेऽपानः समानो नाभिसंस्थितः।   उदानः कंठदेशस्थो व्यानः सर्व शरीरगः।।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -941,6 +1072,11 @@ Udāna erupts upwards and causes speech. These are the 5 winds that drive metabo
 The properties of scent an embodied creature knows through the earth-element in him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शरीरवंतनु भूमियिंद गंधगुणवन्नु मत्तु नीरिनिंद रसवन्नु तिळियुत्तानॆ. कण्णुगळिंद ज्योतियिंद नोडुत्तानॆ मत्तु वायुविनिंद स्पर्शवन्नु तिळियुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूमेर्गन्धगुणान् वेत्ति रसं चाद्भ्यः शरीरवान्।  
@@ -984,6 +1120,17 @@ An animal sense scents with solid element, tastes with the liquid element, light
 From the water-element he perceives taste. From the fire-element represented by the eyes, he perceives forms, and from the wind-element he obtains the perception of touch. Scent, touch, taste, vision, and sound, are regarded as the (general) properties of every mobile and immobile object. I shall first speak of the several kinds of scent.
 
 They are agreeable, disagreeable, sweet, pungent, far-going, varied, dry, indifferent. All these nine kinds of scent are founded upon the earth-element. Light is seen by the eyes and touch through the wind-element. Sound, touch, vision and taste are the properties of water. I shall speak (in detail) now of the perception of taste. Listen to me. High-souled Rishis have spoken of diverse kinds of taste. They are sweet, saltish, bitter, astringent, sour, and pungent. These are the six kinds of taste appertaining to the water-element. Light contributes to the vision of form. Form is of diverse kinds. Short, tall, thick, four-cornered, round, white, black, red, blue, yellow, reddish, hard, bright, smooth, oily, soft, and terrible. These are the sixteen different kinds of form which constitute the property of light or vision.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवुगळल्लि गंधद गुणगळ कुरितु विस्तारवागि हेळुत्तेनॆ. इष्ट-अनिष्ट गंधगळु, मधुर-कटु गंधगळु, निर्हारी, संहत, स्निग्ध, रूक्ष, विशद – हीगॆ भूसंबंधवाद ऒंभत्तु बगॆय गंधगळन्नु हेळुत्तारॆ[^bmr_12_177_177_6]. [^bmr_12_177_177_4] [^bmr_12_177_177_5]
+
+[^bmr_12_177_177_6]: ई ऒंभत्तु बगॆय गंधगळ उदाहरणॆगळन्नु व्याख्यानकाररु ई रीति नीडिद्दारॆ: (१) इष्ट गंध – कस्तूरिये मॊदलाद सुगंधगळु (२) अनिष्ट गंध – शववे मॊदलादवुगळिंद बरुव दुर्गंध (३) मधुर गंध – पुष्पगळिंद बरुव सुवासनॆ (४) कटु गंध – मॆणसिन पुडिय वासनॆ (५) निर्हारि – उळिद वासनॆगळन्नु नाशपडिसुव इंगु-ईरुळ्ळि इत्यादि (६) संहत – अनेक द्रव्यगळन्नु सेरिसुवुदरिंद बरुव वासनॆ (७) स्निग्ध – तत्क्षणदल्लि तृप्तियन्नुंटुमाडुव तुप्पवे मॊदलादवुगळ वासनॆ (८) रूक्ष – सासिवॆ ऎण्णॆ मॊदलादवुगळ वासनॆ (९) विशद – शाल्यन्नादिगळ परिमळ (भारत दर्शन).
+
+[^bmr_12_177_177_4]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: गंधस्पर्शो रसो रूपं शब्दश्चात्र गुणाः स्मृताः।   (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_12_177_177_5]: मुंदॆ अश्वमेधिक पर्वद अध्याय ४९र अनुगीतॆयल्लि गुरु-शिष्य संवाददल्लि ब्रह्मनु हत्तु गंधगळ कुरितु हेळिद्दुदु इदॆ (श्लोक ४२): इष्टश्चानिष्ट गंधश्च मधुरोऽम्लः कटुस्तथा।   निर्हारी संहतः स्निग्धो रूक्षो विशद एव च।   एवं दशविधो ज्ञेयः पार्थिवो गंध इत्युत।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1073,6 +1220,15 @@ There are also [smells] like “far-reaching”, “complex”, “moist”, “
 The property of the wind-element is touch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शब्द, स्पर्श, रूप, मत्तु रसगळु जलद गुणगळॆंदु हेळिद्दारॆ. रसज्ञानद कुरितु हेळुत्तेनॆ. अदन्नु केळु. [^bmr_12_177_177_7] [^bmr_12_177_177_8]
+
+[^bmr_12_177_177_7]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: ज्योतिः पश्यति चक्षुर्भ्यां स्पर्शं वेत्ति च वायुना।   (गीता प्रॆस्/भारत दर्शन).
+
+[^bmr_12_177_177_8]: रसश्चापि (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्योतिः पश्यति चक्षुर्भ्यां स्पर्शं वेत्ति च वायुना ॥ २९ ॥  
@@ -1123,6 +1279,15 @@ The property of the wind-element is touch.
 Touch is of various kinds: warm, cold, agreeable.. disagreeable, indifferent, burning, mild, soft, light, and heavy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रसवु बहुविधवॆंदु सुविख्यात ऋषिगळु हेळुत्तारॆ. सिहि, उप्पु, कहि, ऒगरु, हुळि मत्तु खार – ई आरु जलमय रसगळॆंदु हेळिद्दारॆ. [^bmr_12_177_177_9] [^bmr_12_177_177_10]
+
+[^bmr_12_177_177_9]: ऋषिभिः (गीता प्रॆस्/भारत दर्शन).
+
+[^bmr_12_177_177_10]: इदे श्लोकवु मुंदॆ अश्वमेधिक पर्वद अध्याय ४९र अनुगीतॆयल्लि गुरु-शिष्य संवाददल्लि श्लोक ४४ रल्लि बरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रसो बहुविधः प्रोक्त ऋषिभिः प्रथितात्मभिः।  
@@ -1161,6 +1326,11 @@ The learned scholars have identified many varieties of tastes, namely sweet, sal
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शब्द, स्पर्श मत्तु रूप ई मूरु गुणगळु ज्योतियल्लिवॆ ऎंदु हेळुत्तारॆ. ज्योतियु रूपगळन्नु नोडुत्तदॆ मत्तु रूपगळु अनेक ऎंदु हेळिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1203,6 +1373,13 @@ Form is sensed via light and forms are known to be of many types.
 <details><summary>Ganguli</summary>
 
 Both sound and touch are the two properties of the wind-element. These are the eleven properties that appertain to the wind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हृस्व, दीर्घ, स्थूल, चच्चौक, अणु, वृत्त, बिळिपु, कप्पु, कॆंपु, नीलि, हळदि मत्तु आकाशनीलि बण्ण – हीगॆ ज्योतिय रूपगुणगळु विस्तारवागि हन्नॆरडु ऎंदु हेळिद्दारॆ. [^bmr_12_177_177_11]
+
+[^bmr_12_177_177_11]: ई हन्नॆरडु तेजस्सिन रूपगळ कुरितु मुंदॆ अश्वमेधिक पर्वद अध्याय ४९र अनुगीतॆयल्लि गुरु-शिष्य संवाददल्लि श्लोक ४६ रल्लि बरुत्तदॆ. आदरॆ गीता प्रॆस्/भारत दर्शनगळल्लि ज्योति-रूपद गुणवु हदिनारु ऎंदिदॆ: ह्रस्वो दीर्घस्तथा स्थूलश्चतुरस्रोऽनुवृत्तवान्।   शुक्लः कृष्णस्तथा रक्तः पीतो नीलारुणस्तथा।।   कठिनश्चिक्कणः श्लक्ष्णः पिच्छलो मृदुदारुणः।   एवं षोडशविस्तारो जोतीरुपगुणः स्मृतः।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1263,6 +1440,11 @@ these twelve different types [12] constitute the property of light (vision).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शब्द-स्पर्शगळु वायुविन ऎरडु गुणगळॆंदु हेळिद्दारॆ. वायुविन प्रमुख गुणवु स्पर्श. स्पर्शदल्लियू अनेक भेदगळिवॆ ऎंदु हेळिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शब्दस्पर्शौ च विज्ञेयौ द्विगुणो वायुरित्युत ॥ ३५ ॥  
@@ -1306,6 +1488,13 @@ Both sound and touch are the known to be two properties of the gaseous element.T
 <details><summary>Ganguli</summary>
 
 Space has only one property. It is called sound. I shall now tell thee the different kinds of sound.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कठिन, नुणुपु, तॆळवु, जिड्डु, मृदु, दारुण, उष्ण, शीत, सुख, दुःख, स्निग्ध, विशद – हीगॆ वायुविन विस्तार गुणगळु हन्नॆरडु ऎंदु हेळुत्तारॆ. [^bmr_12_177_177_12]
+
+[^bmr_12_177_177_12]: ई हन्नॆरडु वायु/स्पर्शद कुरितु मुंदॆ अश्वमेधिक पर्वद अध्याय ४९र अनुगीतॆयल्लि गुरु-शिष्य संवाददल्लि श्लोक ४९ रल्लि बरुत्तदॆ. आदरॆ गीता प्रॆस्/भारत दर्शनगळल्लि स्पर्श-वायुविन बेरॆये हन्नॆरडु गुणगळ कुरितिदॆ: उष्णः शीतः सुखो दुःखः स्निग्धो विशद एव च।   तथा खरो मृदू रूक्षो लघुर्गुरुतरोऽपि च।   एवं द्वादशधा स्पर्शो वायव्यो गुण उच्यते।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1364,6 +1553,11 @@ They are the seven original notes called Shadja, Rishabha, Gandhara, Mahdhyama, 
 Sound inheres like the Supreme Being in all space though attached especially to drums and other instruments. Whatever sound is heard from drums small and large, and conchs, and clouds, and cars, and animate and inanimate creatures, are all included in these seven kinds of sound already enumerated. Thus sound, which is the property of space, is of various kinds. The learned have said sound to be born of space. When raised by the different kinds of touch, which is the property of the wind, it may be heard. It cannot however, be heard, when the different kinds of touch are inceptive. The elements, mingling with their counterparts in the body, increase and grow. Water, fire, wind are always awake in the bodies of living creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आकाशद गुणवु ऒंदॆ – शब्द ऎंदु हेळिद्दारॆ. शब्दद विविधात्मक विस्तारवन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रैकगुणमाकाशं शब्द इत्येव तत्स्मृतम्।  
@@ -1407,6 +1601,15 @@ These are the seven kinds of properties that are related to space.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+षड्ज, ऋषभ, गांधार, मध्यम, पंचम, धैवत मत्तु निषाद – इवु आकाशद एळु गुण लक्षणगळॆंदु हेळिद्दारॆ. शब्दवु श्रेष्ठतॆयन्नु हॊंदि सर्वत्रव्याप्तवागिद्दरू नगारिये मॊदलाद वाद्यगळल्लि इदु विषेषरूपदिंद अभिव्यक्तवागुत्तदॆ. [^bmr_12_177_177_13] [^bmr_12_177_177_14]
+
+[^bmr_12_177_177_13]: ऐश्वर्येण (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_12_177_177_14]: इदर नंतर ई अधिक श्लोकगळिवॆ: मृदंगभेरीशंखाणां स्तनयित्नो रथस्य च।   यः कश्चिच्छ्रूयते शब्दः प्राणिनोऽप्राणिनोऽपि वा।।   एतेषामेव सर्वेषां विषये संप्रकीर्तितः।   एवं बहुविधाकारः शब्द आकाशसंभवः।।   (गीता प्रॆस्/भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1464,6 +1667,11 @@ Whatever sound is heard from a mṛdaṅga (drum), bherī (pipe), conch, thunder
 They are the roots of the body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वायुसंबंध गुणगळॊंदिगॆ शब्दवु आकाशदल्लि हुट्टिदॆयॆंदु हेळुत्तारॆ. वायुसंबंधी गुणवु बाधितवागदे शब्ददॊडनिरुवाग मनुष्यनु शब्दवन्नु केळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं बहुविधाकारः शब्द आकाशसम्भवः।  
@@ -1495,6 +1703,13 @@ Thus sound of various kinds, emerges due to space. It is said that sound emerges
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शब्दादिगळ उत्पादक धातुवु धातुगळ मूलकवे पोषितगॊळ्ळुत्तवॆ. जल, अग्नि मत्तु वायु इवु मूरु देहधारिगळल्लि सदा जाग्रतवागिरुत्तवॆ.” [^bmr_12_177_177_15]
+
+[^bmr_12_177_177_15]: इदर नंतर ई ऒंदु अधिक श्लोकार्धविदॆ: मूलमेते शरीरस्य व्याप्य प्राणानिह स्थिताः।   (गीता प्रॆस्/भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1543,6 +1758,11 @@ Pervading the five life-breaths (already mentioned) they reside in the body.'"
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
 The liquid, heat and gaseous elements are constantly active in the bodies. They are the roots of the body and pervading the metabolic processes they constitute the bodies. 
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि भृगुभरद्वाजसंवाद ऎन्नुव नूराऎप्पत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

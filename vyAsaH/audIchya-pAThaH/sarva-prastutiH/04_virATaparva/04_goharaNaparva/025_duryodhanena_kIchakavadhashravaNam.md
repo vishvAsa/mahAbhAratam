@@ -15,6 +15,11 @@ title_full = "025 दुर्योधनके पास उसके गु�
 
 दुर्योधनके पास उसके गुप्तचरोंका आना और उनका पाण्डवोंके विषयमें कुछ पता न लगा, यह बताकर कीचकवधका वृत्तान्त सुनाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवरन्नु पत्तेहच्चलु कळुहिसिद्द गूढचररु हिंदिरुगि दुर्योधननिगॆ अवर कुरुहु सिगलिल्लवॆंदु वरदिमाडिदुदु (1-18). विराटनगरियल्लि कीचकनु अगोचर गंधर्वरिंद हतनादनॆंदू तिळिसुवुदु (19-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -55,6 +60,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 "Vaisampayana said, 'At the slaughter of Kichaka and brothers, people, O king, thinking of this terrible feat, were filled with surprise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “विशांपते! तम्मंदिरॊडनॆ कीचकनु हतनागलु आ विपत्तिन कुरितु योचिसुत्ता इतर जनरु आश्चर्यपट्टरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीचकस्य तु घातेन सानुजस्य विशाम्पते।  
@@ -90,6 +100,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 And in the city and the provinces it was generally bruited about that for bravery the king's Vallava and Kichaka were both mighty warriors. The wicked Kichaka, however, had been an oppressor of men and a dishonourer of other people's wives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महासत्वनाद कीचकनु राजनिगॆ प्रियनागिद्दनु. आ दुर्मतियु जनरन्नु हिंसिसुत्तिद्दनु मत्तु परसतियरल्लि आसक्तनागिद्दनु. पापात्मनाद आ दुष्ट पुरुषनु गंधर्वरिंद हतनादनु ऎंदु आ नगरदल्लू देशदल्लू ऎल्लॆडॆ मातुकतॆ नडॆयुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -148,6 +163,11 @@ And it was for this that wicked of sinful soul had been slain by the Gandharvas.
 And it was thus, O king, that people began to speak, from province to province of the invincible Kichaka, that slayer of hostile ranks.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! परसैन्य नाशकनू ऎदुरिसलु असाध्यनू आगिद्द आ कीचकन कुरितु जनरु देश देशगळल्लि हीगॆ मातनाडिकॊळ्ळुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्यजल्पन् महाराज परानीकविनाशनम् ।  
@@ -173,6 +193,11 @@ And it was thus, O king, that people began to speak, from province to province o
 <details><summary>Ganguli</summary>
 
 'Meanwhile, the spies employed by Dhritarashtra's son, having searched various villages and towns and kingdoms and done all that they had been commanded to do and completed their examination, in the manner directed, of the countries indicated in their orders, returned to Nagarupa, gratified with at least one thing that they had learnt.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अष्टरल्लिये दुर्योधननिंद नियुक्तरागिद्द गूढचररु बहळ ग्रामगळन्नू, राष्ट्रगळन्नू, नगरगळन्नु हुडुकि तमगॆ कॊट्टिद्द राज्यशोधनॆय आदेशवन्नु नॆरवेरिसि चिंताक्रांतरागि हस्तिनापुरक्कॆ मरळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -209,6 +234,11 @@ And it was thus, O king, that people began to speak, from province to province o
 And seeing Dhritarashtra's son king Duryodhana of the Kuru race seated in his court with Drona and Karna and Kripa, with the high-souled Bhishma, his own brothers, and those great warriors--the Trigartas, they addressed him, saying, 'O lord of men, great hath been the care always bestowed by us in the search after the sons of Pandu in that mighty forest. Searched have we through the solitary wilderness abounding with deer and other animals and overgrown with trees and creepers of diverse kind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि द्रोण, कर्ण, कृपरॊडनॆ, महात्म भीष्मनॊडनॆ, सोदररॊडनॆ, महारथि त्रिगर्तरॊडनॆ सभामध्यदल्लि कुळितिद्द धृतराष्ट्र पुत्र, कौरवराज दुर्योधननन्नु कंडु हेळिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र दृष्ट्‌वा तु राजानं कौरव्यं धृतराष्ट्रजम्।  
@@ -236,6 +266,11 @@ And seeing Dhritarashtra's son king Duryodhana of the Kuru race seated in his co
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! मृगगळिंद तुंबिद, नाना वृक्षलतॆगळिंद मुसुकिद, लतॆगळु बहळवागि हरडिद्द, हलवु पॊदॆगळिंद इक्किरिद आ निर्जन महावनदल्लि पांडवरन्नु हुडुकुव परम प्रयत्नवन्नु निरंतरवागि माडिदॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतोऽस्माभिः परो यत्नस्तेषामन्वेषणे सदा।  
@@ -261,6 +296,11 @@ _गुप्तचर बोले—_ नरेन्द्र! हमने �
 <details><summary>Ganguli</summary>
 
 Searched have we also in arbours of matted woods and plants and creepers of every species, but we have failed in discovering that track by which Pritha's son of irrepressible energy may have gone. Searched have we in these and other places for their foot-prints.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ दृढविक्रमि पार्थरु होद दारि नमगॆ तिळियलिल्ल. ऎल्लॆडॆगळल्लियू अवर हॆज्जॆगुरुतुगळन्नु हुडुकिदॆवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -291,6 +331,11 @@ Searched have we also in arbours of matted woods and plants and creepers of ever
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ऎत्तरवाद गिरिशिखरगळल्लि, नाना जनपदगळल्लि, जनभरित देशगळल्लि, बॆट्टदूरुगळल्लि, मत्तु पुरगळल्लि बहळवागि हुडुकिदॆवु. आदरू पांडवरन्नु काणलिल्ल. नरश्रेष्ठने! अवरु संपूर्णवागि नाशहॊंदिद्दारॆ. निनगॆ मंगळवागलि!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -332,6 +377,11 @@ Searched have we also in arbours of matted woods and plants and creepers of ever
 Searched have we closely, O king, on mountain tops and in inaccessible fastnesses, in various kingdoms and provinces teeming with people, in encampments and cities. No trace have yet been found of the sons of Pandu. Good betide thee, O bull among men, it seems that they have perished without leaving a mark behind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! रथिकश्रेष्ठ! अवर रथगळ जाडन्नु अरसुत्ता नावु स्वल्प काल अवर सूतरन्नु अनुसरिसिदॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्त्मन्यन्वेष्यमाणा वै रथिनां रथिसत्तम।  
@@ -355,6 +405,11 @@ Searched have we closely, O king, on mountain tops and in inaccessible fastnesse
 <details><summary>Ganguli</summary>
 
 O foremost of warriors, although we followed in the track of those warriors, yet, O best of men, we soon lost their footprints and do not know their present residence. O lord of men, for some time we followed in the wake of their charioteers. And making our inquiries duly, we truly ascertained what we desired to know.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यथोचितवागि हुडुकुत्ता कडॆगॆ हुरुळन्नरितुकॊंडॆवु. शत्रुनाशक! पांडवरिल्लदे सूतरु द्वारवतियन्नु सेरिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -387,6 +442,11 @@ O foremost of warriors, although we followed in the track of those warriors, yet
 O slayer of foes, the charioteers reached Dwaravati without the sons of Pritha among them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अल्लि पांडवरागली पतिव्रतॆ कृष्णॆयागली इल्ल. अवरु संपूर्णवागि नाशहॊंदिद्दारॆ. निनगॆ वंदनॆगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्ता द्वारवतीं सूता विना पार्थैः परंतप।  
@@ -414,6 +474,11 @@ O slayer of foes, the charioteers reached Dwaravati without the sons of Pritha a
 O king, neither the sons of Pandu, nor the chaste Krishna, are in that city of Yadavas. O bull of the Bharata race, we have not been able to discover either their track or their present abode. Salutations to thee, they are gone for good. We are acquainted with the disposition of the sons of Pandu and know something of the feats achieved by them. It behoveth thee, therefore, O lord of men, to give us instructions, O monarch, as to what we should next do in the search after the sons of Pandu. O hero, listen also to these agreeable words of ours, promising great good to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! महात्म आ पांडवर गतियागली वासस्थानवागली, प्रवृत्तियागली, माडिद कार्यवागली नमगॆ तिळिदु बरलिल्ल. मनुष्येंद्र! मुंदेनागबेकॆंदु अप्पणॆ माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वथा विप्रणष्टास्ते नमस्ते भरतर्षभ।  
@@ -435,6 +500,11 @@ O king, neither the sons of Pandu, nor the chaste Krishna, are in that city of Y
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवर अन्वेषणॆगागि इन्नेनु माडबेकु? इदल्लदे मंगळकरवाद शुभकरवाद मत्तु प्रियवाद नम्म ई मातन्नु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -461,6 +531,11 @@ O king, neither the sons of Pandu, nor the chaste Krishna, are in that city of Y
 <details><summary>Ganguli</summary>
 
 King Matsya's commander, Kichaka of wicked soul, by whom the Trigartas, O monarch, were repeatedly vanquished and slain with mighty force, now lieth low on the ground with all his brothers, slain, O monarch, by invisible Gandharvas during the hours of darkness, O thou of unfading glory.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अच्युत! राज! भारत! तन्न महाबलदिंद त्रिगर्तरन्नु सोलिसिद मत्स्यराजन सूत महासत्व दुष्टात्म कीचकनु अगोचर गंधर्वरिंद तन्न तम्मंदिरॊडनॆ इरुळिनल्लि हतनागि बिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -544,6 +619,11 @@ Having heard this delightful news about the discomfiture of our enemies, we have
 [^g4_4_25_2_n1]: Krita-krita--Nilakantha explains this to mean 'imagining themselves to have achieved success in their mission' for having learnt of Kichaka's death, they could readily guess the presence of the Pandavas there. This is too far-fetched and does not at all agree with the spirit of their report to Duryodhana below. And then the same word occurs in the very last line of the Section. I take it that in both places the word has been used in the same sense.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव! शत्रुपराभवद ई प्रियविषवन्नालिसि कृतकृत्यनागि मुंदिनदन्नु आज्ञापिसु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रियमेतदुपश्रुत्य शत्रूणां च पराभवम्।  
@@ -553,6 +633,11 @@ Having heard this delightful news about the discomfiture of our enemies, we have
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कुरुनन्दन! शत्रुओंके पराभवका यह प्रिय संवाद सुनकर आप कृतकृत्य हों और इसके बाद जो कुछ करना हो, वह करें॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि चारप्रत्यागमनदल्लि इप्पत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

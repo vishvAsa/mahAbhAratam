@@ -14,6 +14,11 @@ title_full = "214 ब्रह्मचर्य तथा वैराग्य
 
 ब्रह्मचर्य तथा वैराग्यसे मुक्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्रह्मचर्य-वैराग्यगळिंद मुक्ति (1-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,13 @@ title_full = "214 ब्रह्मचर्य तथा वैराग्य
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'I shall now tell thee what the means are (for conquering the senses) as seen with the eye of the scriptures. A person, O king, will attain to the highest end by the help of such knowledge and by framing his conduct accordingly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गुरुवु हेळिदनु: “ईग नानु शास्त्रदृष्टियिंद बळसबहुदाद उपायवन्नु हेळुत्तेनॆ. आ विज्ञानवन्नु आचरिसि प्राज्ञनु परम गतियन्नु हॊंदुत्तानॆ. [^bmr_12_207_207_1]
+
+[^bmr_12_207_207_1]: भीष्म उवाच।   (गीता प्रॆस्/भारत दर्शन)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +71,11 @@ _भीष्मजी कहते हैं—_ राजन्! अब मै
 Amongst all living creatures man is said to be the foremost.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळल्लियू मनुष्यने श्रेष्ठनॆंदु हेळिद्दारॆ. मनुष्यरल्लि द्विजरु श्रेष्ठरॆंदू द्विजरल्लि मंत्रगळन्नु तिळिदवरु श्रेष्ठरॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषामेव भूतानां पुरुषः श्रेष्ठ उच्यते।  
@@ -82,6 +99,11 @@ Amongst all living creatures man is said to be the foremost.
 <details><summary>Ganguli</summary>
 
 Among men, those that are regenerate have been called the foremost; and amongst the regenerate, they that are conversant with the Vedas. These last are regarded as the souls of all living creatures. Indeed, those Brahmanas that are conversant with the Vedas are regarded as all-seeing and omniscient. They are persons who have become conversant with Brahma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदतत्त्वज्ञ ब्राह्मणरु ऎल्लदर गुरि-साधनॆगळन्नु निश्चयिसबल्लरु. अवरु ऎल्लवन्नू नोडबल्लरु मत्तु ऎल्लवन्नू तिळिदिरुत्तारॆ. सर्वभूतगळल्लियू अवरु विशिष्टरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +131,11 @@ Among men, those that are regenerate have been called the foremost; and amongst 
 As a blind man, without a guide, encounters many difficulties on a road, so has a person destitute of knowledge to encounter many obstacles in the world. For this reason, those that are possessed of knowledge are regarded as superior to the rest. Those that are desirous of acquiring virtue practise diverse kinds of rites according to the dictates of the scriptures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒब्बंटिगनागि प्रयाणिसुत्तिरुव नेत्रहीननु हेगॆ मार्गदल्लि कष्टगळन्ननुभविसुत्तानो हागॆ ज्ञानहीननू लोकदल्लि कष्टगळन्ननुभविसुत्तानॆ. आदुदरिंद ज्ञानविदनु हॆच्चिनवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेत्रहीनो यथा ह्येकः कृच्छ्राणि लभतेऽध्वनि।  
@@ -128,6 +155,11 @@ As a blind man, without a guide, encounters many difficulties on a road, so has 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मवन्नु अनुसरिस बयसुव आदरॆ धर्मद कुरितु तिळियदे इरुववरु शास्त्रगळल्लिरुवंतॆ माडुत्तारॆ. आदरॆ आ कर्मगळल्लि मुंदॆ हेळुव ई गुणगळिल्लदिद्दरॆ अवरु केवल अल्प प्रमाणदल्लिये सिद्धियन्नु पडॆयुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -152,6 +184,11 @@ As a blind man, without a guide, encounters many difficulties on a road, so has 
 <details><summary>Ganguli</summary>
 
 They do not, however, succeed in attaining to Emancipation, all that they gain being those good qualities of which I shall presently speak. Purity of speech, of body, and of mind, forgiveness, truth, steadiness, and intelligence,--these good qualities are displayed by righteous persons observant of both kinds of religion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मातु-देह-मनस्सुगळ (त्रिकरण) शुद्धि, क्षमॆ, सत्य, धृति, स्मृति – इवु सर्वधर्मगळल्लियू धर्मज्ञर गुणगळॆंदु हेळिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -187,6 +224,11 @@ That which is called Brahmacharya (religion of abstention or yoga) is regarded a
 It is on that account free from all the perceptions that the senses give. It is heard only as a word, and its form, without being seen, can only be conceived. It is a state of existence depending only on the mind. It is free from all connection with the senses. That sinless state should be attained to by the understanding alone. He that practises it duly attains to Brahma; he that practises it half and half, attains to the condition of the gods; while he that practises it indifferently, takes birth among Brahmanas and possessed of learning attains to eminence. Brahmacharya is exceedingly difficult to practise. Listen now to the means (by which one may practise it).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शास्त्रगळल्लि हेळिरुव ब्रह्मचर्यवु ब्रह्मन रूपवे आगिदॆ. सर्वभूतगळिगू इदु परम गतियन्नु नीडुव परम मार्गवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदिदं ब्रह्मणो रूपं ब्रह्मचर्यमिति स्मृतम्।  
@@ -208,6 +250,15 @@ It is on that account free from all the perceptions that the senses give. It is 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मचर्यवॆंदरॆ लिंगसंयोगरहितनागिरुवुदु. शरीरस्पर्शवन्नु बिट्टिरुवुदु. किवियिंद केळुवुदन्नु, कण्णुगळिंद नोडुवुदन्नु, मत्तु नालिगॆयिंद रुचिनोडुवुदन्नु वर्जिसुवुदु. बुद्धियन्नुपयोगिसि ई अकल्मष ब्रह्मचर्यवन्नु अभ्यासमाडबेकु. [^bmr_12_207_207_2] [^bmr_12_207_207_3]
+
+[^bmr_12_207_207_2]: यच्छब्दस्पर्शविवर्जितम्।   (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_12_207_207_3]: वाक्संभाषाप्रवृत्तं यत्तन्मनःपरिवर्जितम्।   (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +287,11 @@ It is on that account free from all the perceptions that the senses give. It is 
 That regenerate person who betakes himself to it should subdue the quality of Passion as soon as it begins to manifest itself or as soon as it begins to be powerful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति ब्रह्मचर्यवन्नु चॆन्नागि परिपालिसिदवनु ब्रह्मलोकवन्नु पडॆयुत्तानॆ. मध्यम श्रेणियल्लि इदन्नु परिपालिसिदवनु सुरलोकवन्नु पडॆयुत्तानॆ. ई ब्रह्मचर्यवन्नु कडिमॆ मट्टदल्लि आचरिसुववनु विद्वांस ब्राह्मणनागि हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्यग्वृत्तिर्ब्रह्मलोकं प्राप्नुयान्मध्यमः सुरान् ।  
@@ -262,6 +318,13 @@ That regenerate person who betakes himself to it should subdue the quality of Pa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मचर्यवु सुदुष्करवादुदु. अदर उपायवन्नु नन्निंद केळु. सदा प्रवृत्तवागिरुव मत्तु मत्तॆ मत्तॆ उल्भणगॊळ्ळुव मनस्सन्नु द्विजनु नियंत्रिसबेकु. [^bmr_12_207_207_4]
+
+[^bmr_12_207_207_4]: रजः (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुदुष्करं ब्रह्मचर्यमुपायं तत्र मे शृणु।  
@@ -285,6 +348,11 @@ That regenerate person who betakes himself to it should subdue the quality of Pa
 <details><summary>Ganguli</summary>
 
 One that has betaken oneself to that vow should not speak with women. He should never cast his eyes on an undressed woman. The sight of women, under even indifferent circumstances, fills all weak-minded men with Passion. If a person (while observing this vow) feels a desire for woman rising in his heart, he should (as an expiation) observe the vow called Krichcchra and also pass three days in water. If desire is entertained in course of a dream, one should, diving in water, mentally repeat for three times the three Riks by Aghamarshana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयरिगॆ संबंधिसिद विषयगळन्नु केळबारदु. नग्नरागिरुवाग अवरन्नु नोडबारदु. ऒंदुवेळॆ हागॆ अवरन्नु नोडिदरॆ दुर्बलमनस्सुळ्ळवरन्नु रजोगुणवु आवरिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -312,6 +380,17 @@ One that has betaken oneself to that vow should not speak with women. He should 
 That wise man who has betaken himself to the practice of this vow should, with an extended and enlightened mind, burn the sins in his mind which are all due to the quality of Passion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मचारियल्लि रागोत्पत्तियादरॆ कृच्छ्रव्रत[^bmr_12_207_207_6]वन्नु आचरिसि मूरु दिन नीरन्नु प्रवेशिसबेकु. स्वप्नदल्लि काममग्ननादरॆ मनसा मूरुबारि अघमर्षणमंत्र[^bmr_12_207_207_7]वन्नु जपिसबेकु. [^bmr_12_207_207_5]
+
+[^bmr_12_207_207_6]: कृच्छ्र अथवा प्राजापत्यकृच्छ्रद नियमवु हीगिदॆ: त्र्यहं प्रातस्त्रहं सायं त्र्यह मद्यादयाचितम्।   त्रहं परं च नाश्नीयात्प्राजापत्योऽयमुच्यते।।   (मनुस्मृति 11-12) अर्थात् मूरु दिवसगळु प्रातःकालदल्लियू मूरु दिवसगळु सायंकालदल्लियू भोजन माडबेकु. मुंदॆ मूरु दिवसगळु आयाचितवाद (यारादरू करॆदु हाकिदरॆ) ऊटमाडबेकु. इल्लदिद्दरॆ ऊटवन्ने माडबारदु. अनंतर मूरु दिवसगळु उपवासविरबेकु. ऒट्टु हन्नॆरडु दिवसगळ व्रतविदॆ. इदक्कॆ प्राजापत्यकृच्छ्रवॆन्नुत्तारॆ. (भारत दर्शन)
+
+[^bmr_12_207_207_7]: ऋतं च सत्यं चाभीद्धात्तपसोऽध्यजायत।   ततो रात्रिरजायत ततः समुद्रो आर्णवः।   समुद्रादर्णवादधिसंवत्सरो अजायत।   आहोरात्राणि विदधद्विश्वस्य मिषतो वशी।   सूर्याचंद्रमसौ धातायथापूर्वमकल्पयत्।   दिवं च पृथिवीं जांतरिक्षमथोसुवः।।   (भारत दर्शन)
+
+[^bmr_12_207_207_5]: महार्तिः (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रागोत्पन्नश्चरेत् कृच्छ्रं महार्तिः प्रविशेदपः।  
@@ -335,6 +414,11 @@ That wise man who has betaken himself to the practice of this vow should, with a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विवेकियादवनु हीगॆ ज्ञानयुक्त संयमशील मनस्सिन मूलक अंतःकरणदल्लि प्रकटवागुव रजोमय पापमय कामविकारवन्नु भस्ममाडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -361,6 +445,11 @@ That wise man who has betaken himself to the practice of this vow should, with a
 As the duct that bears away the refuse of the body is very closely connected with the body, even so the embodied Soul is very closely connected with the body that confines it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासनायुक्त मलवन्नु करुळु दृढवागि बंधिसिट्टिरुव हागॆ आत्मनन्नु देहवु दृढवागि बंधिसिदॆयॆंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुणपामेध्यसंयुक्तं यद्वदच्छिद्रबन्धनम् ।  
@@ -380,6 +469,11 @@ As the duct that bears away the refuse of the body is very closely connected wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अन्न रसगळु नरर नाडीसमूहगळ मूलक वात-पित्थ-कफगळन्नू रक्त-चर्म-मांस-स्नायु-मूळॆ-मज्जॆ मत्तु संपूर्णदेहवन्नु तृप्तिगॊळिसुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +498,11 @@ As the duct that bears away the refuse of the body is very closely connected wit
 <details><summary>Ganguli</summary>
 
 The different kinds of juices, passing through the network of arteries, nourish men's wind and bile and phlegm, blood and skin and flesh, intestines and bones and marrow, and the whole body.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पंचेंद्रियगळिगॆ शब्दादि गुणगळन्नु कॊंडॊय्युव हत्तु नाडिगळिवॆ ऎंदु तिळियबेकु. अवुगळिंद सूक्ष्मातिसूक्ष्म साविरारु नाडिगळु देहाद्यंत पसरिसिकॊंडिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -431,6 +530,11 @@ The different kinds of juices, passing through the network of arteries, nourish 
 Know that there are ten principal ducts. These assist the functions of the five senses. From those ten branch out thousands of other ducts that are minuter in form. Like rivers filling the ocean at the proper season, all these ducts, containing juices nourish the body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नदिगळु कालानुगुणवागि तुंबिद प्रवाहगळिंद समुद्रवन्नु तृप्तिगॊळिसुवंतॆ रसवाहिनिगळाद ई नाडीरूपद नदिगळु देहवॆंब सागरवन्नु तृप्तिपडिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेताः शिरा नद्यो रसोदा देहसागरम्।  
@@ -456,6 +560,13 @@ Know that there are ten principal ducts. These assist the functions of the five 
 Leading to the heart there is a duct called Manovaha. It draws from every part of the human body the vital seed which is born of desire. Numerous other ducts branching out from that principal one extend into every part of the body and bearing the element of heat cause the sense of vision (and the rest).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हृदयद मध्यदल्लि मनस्सन्नु सुप्रीतगॊळिसुव मनोवहा[^bmr_12_207_207_8]ऎंब नाडियिदॆ. कामविषयक संकल्पवुंटादाग अदु शरीरद अंगांगगळिंद वीर्यवन्नु संग्रहिसि हॊरबीळिसुत्तदॆ.
+
+[^bmr_12_207_207_8]: अश्वत्थपत्रनाडीवद्द्विसप्ततिशताधिका।   नाडी मनोवहेत्युक्तं योगशास्त्रविशारदैः।।   (नाडीशास्त्र) अश्वत्थद ऎलॆयल्लि काणुव नारुगळंतॆ सूक्ष्मातिसूक्ष्मद 127क्किंतलू हॆच्चु नरगळ समूहक्कॆ मनोवहा ऎंदु हॆसरु. (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मध्ये च हृदयस्यैका शिरा तत्र मनोवहा।  
@@ -475,6 +586,11 @@ Leading to the heart there is a duct called Manovaha. It draws from every part o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनोवह नाडियन्ने अनुसरिसि होगुव, शरीराद्यंत पसरिसिरुव नाडिगळु तेजस्सिन गुणवन्नु संग्रहिसि कण्णुगळिगॆ कॊंडॊय्युत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -499,6 +615,11 @@ Leading to the heart there is a duct called Manovaha. It draws from every part o
 <details><summary>Ganguli</summary>
 
 As the butter that lies within milk is churned up by churning rods, even so the desires that are generated in the mind (by the sight or thought of women) draw together the vital seed that lies within the body.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हालिनल्लि अडगिरुव बॆण्णॆयन्नु कडगोलिनिंद हेगॆ कडॆदु तॆगॆयलागुत्तदॆयो हागॆ देह-संकल्पगळिंद हुट्टिद कडॆगोलिनिंद अन्नरसवन्नु कडॆदु शुक्रद उत्पत्तियागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -532,6 +653,11 @@ As the butter that lies within milk is churned up by churning rods, even so the 
 In the midst of even our dreams passion having birth in imagination assails the mind, with the result that the duct already named, viz., Manovaha, throws out the vital seed born of desire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वप्नदल्लि शरीरसंपर्कवागदिद्दरू मनस्सिन संकल्पदिंदले रजोगुणवु उत्तेजितगॊंडु मनोवहा नाडियु वीर्यवन्नु देहदिंद विसर्जिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वप्नेऽप्येवं यथाभ्येति मनःसंकल्पजं रजः।  
@@ -561,6 +687,11 @@ In the midst of even our dreams passion having birth in imagination assails the 
 <details><summary>Ganguli</summary>
 
 The great and divine Rishi Atri is well-conversant with the subject of the generation of the vital seed. The juices that are yielded by food, the duct called Manovaha, and the desire that is born of imagination,--these three are the causes that originate the vital seed which has Indra for its presiding deity. The passion that aids in the emission of this fluid is, therefore, called Indriya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महर्षि भगवान् अत्रियु आ वीर्यद उत्पत्ति-गतिगळन्नु तिळिदिद्दानॆ. वीर्यक्कॆ मूरु बीजगळिवॆ – मनोवह नाडि, संकल्प मत्तु अन्नरस. वीर्यक्कॆ इंद्रने देवतॆ. आदुदरिंद वीर्यवन्नु इंद्रियवॆंदू करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -594,6 +725,11 @@ The great and divine Rishi Atri is well-conversant with the subject of the gener
 Those persons who know that the course of vital seed is the cause of (that sinful state of things called) intermixture of castes, are men of restrained passions. Their sins are regarded to have been burnt off, and they are never subjected to rebirth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर्यद गतियु उद्रेकद कारणदिंद अविवेकद भूतसंकरकार्यवन्नु माडुत्तदॆ ऎंदु तिळिदु विरागिगळागुववरु तम्मल्लिरुव दोषगळन्नु सुट्टु देहबंधनदिंद मुक्तरागुत्तारॆ. अवरु पुनः जन्मवन्नु पडॆयुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये वै शुक्रगतिं विद्युर्भूतसंकरकारिकाम्।  
@@ -617,6 +753,11 @@ Those persons who know that the course of vital seed is the cause of (that sinfu
 <details><summary>Ganguli</summary>
 
 He that betakes himself to action simply for the purposes of sustaining his body, reducing with the aid of the mind the (three) attributes (of Goodness, Passion, and Darkness) into a state of uniformity, and brings at his last moments the vital breaths to the duct called Manovaha, escapes the obligation of rebirth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देहकर्मगळन्नु त्यजिसबेकाद अंत्यकालदल्लि गुणसाम्यवन्नु हॊंदि मनस्सन्नु मनोवहनाडियल्लि इरिसुववनु मुक्तनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -646,6 +787,13 @@ The Mind is sure to gain Knowledge. It is the Mind that takes the form of all th
 Therefore, for destroying the mind (as mind), one should do only sinless deeds and freeing oneself from the attributes of Passion and Darkness, one is sure to attain to an end that is very desirable. Knowledge (ordinarily) acquired in younger days becomes weakened with decrepitude.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुणसाम्यवन्नु साधिसिद मनस्सु रजोगुणरहितगॊंडु कांतियुक्तवागि हॊळॆयुत्तदॆ. महात्मरिगॆ अदे दिव्य सिद्धियन्नू नीडुत्तदॆ. [^bmr_12_207_207_9]
+
+[^bmr_12_207_207_9]: नित्यं मंत्रसिद्धं (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भविता मनसो ज्ञानं मन एव प्रजायते।  
@@ -671,6 +819,11 @@ Therefore, for destroying the mind (as mind), one should do only sinless deeds a
 A person, however, of ripe understanding succeeds, through the auspicious effects of past lives, in destroying his desires.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद मनस्सन्नु संयमदल्लिट्टुकॊळ्ळलु दोषरहित कर्मगळन्ने माडबेकु. रज-तमो गुणगळन्नु त्यजिसिद नंतरवे मनुष्यनु उत्तम गतियन्नु हॊंदबल्लनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् तदभिघाताय कर्म कुर्यादकल्मषम्।  
@@ -690,6 +843,11 @@ A person, however, of ripe understanding succeeds, through the auspicious effect
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तारुण्यदल्लि पडॆद ज्ञानवु वृद्धाप्यदल्लि दुर्बलगॊळ्ळुत्तदॆ. आदरॆ वयस्सादंतॆ परिपक्ववागुव बुद्धियिंद मानसिक बलवन्नु पडॆदुकॊळ्ळबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -716,6 +874,11 @@ A person, however, of ripe understanding succeeds, through the auspicious effect
 Such a person, by transcending the bonds of the body and the senses like a traveller crossing a path full of obstacles, and transgressing all faults he sees, succeeds in tasting the nectar (of Emancipation).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ इदु अत्यंत कष्टकर मार्गवु. गुणबंधनगळन्नु दाटिहोगबेकागुत्तदॆ. कंड दोषगळन्नॆल्ला अतिक्रमिसि मुंदुवरॆदु कडॆयल्लि अमृतत्ववन्नु हॊंदुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुदुर्गमिव पन्थानमतीत्य गुणबन्धनम् ।  
@@ -725,6 +888,11 @@ Such a person, by transcending the bonds of the body and the senses like a trave
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वह परिपक्व बुद्धिवाला मनुष्य अत्यन्त दुर्गम मार्गके समान गुणोंके बन्धनको पार करके जैसे-जैसे अपने दोष देखता है, वैसे-ही-वैसे उन्हें लाँघकर अमृतमय परमात्मपदको प्राप्त कर लेता है॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि वार्ष्णेयाध्यात्मकथन ऎन्नुव इन्नूराएळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

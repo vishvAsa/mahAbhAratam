@@ -14,6 +14,11 @@ title_full = "030 सुशर्माके प्रस्तावके अ
 
 सुशर्माके प्रस्तावके अनुसार त्रिगर्तों और कौरवोंका मत्स्यदेशपर धावा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+हिंदॆ अनेकसल कीचकनिंद पराजितगॊंडिद्द त्रिगर्तर राज सुशर्मनु मत्स्यर गोवुगळन्नु अपहरिसि युद्धदल्लि अवरन्नु सोलिसबेकॆंदु सूचिसुवुदु (1-13). कर्णनु आ सूचनॆयन्नु अनुमोदिसिदुदु (14-19). कौरव सेनॆय सिद्धतॆ, सुशर्मनु आग्नेयदिक्किनिंद विराटन गोवुगळन्नु हिडिदुदु (20-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "030 सुशर्माके प्रस्तावके अ
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Discomfited before, O monarch, many a time and oft by Matsya's Suta Kichaka aided by the Matsyas and the Salyas, the mighty king of the Trigartas, Susarman, who owned innumerable cars, regarding the opportunity to be a favourable one, then spoke the following words without losing a moment.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “प्रभो! हिंदॆ मत्स्यरिंदलू साल्वीयकरिंदलू कूडिद मत्स्यराजन सूत कीचकनिंद मत्तॆ मत्तॆ अनेक सल पराजितनागिद्द त्रिगर्तर राजनू रथसमूहद ऒडॆयनू तन्न बंधुगळॊडनॆ आ बलशालियिंद उग्रवागि बाधितनागिद्दवनू आद सुशर्मनु कर्णनन्नु कण्णॆत्ति नोडि, आग ई अनेक कालोचित मातुगळन्नु अवसरवागि दुर्यॊधननिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -108,6 +118,11 @@ And, O monarch, forcibly vanquished along with his relatives by the mighty Kicha
 The mighty Kichaka was that king's generalissimo.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नन्न राष्ट्रवु मत्स्यराजन शक्तियिंद ऎष्टो सल बाधितवागिदॆ. बलशालियाद कीचकनु हिंदॆ अवन सेनापतियागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असकृन्मत्स्यराज्ञा मे राष्ट्रं बाधितमोजसा।  
@@ -139,6 +154,11 @@ The mighty Kichaka was that king's generalissimo.
 Crooked and wrathful and of wicked soul, of prowess famed over all the world, sinful in deeds and highly cruel, that wretch, however, hath been slain by the Gandharvas, Kichaka being dead, king Virata, shorn of pride and his refuge gone, will, I imagine, lose all courage I think, we ought now to invade that kingdom, if it pleases thee, O sinless one, as also the illustrious Karna and all the Kauravas. The accident that hath happened is, I imagine, a favourable one for us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रूरियू कोपियू दुष्टात्मनू लोकदल्लि प्रख्यात पराक्रमवुळ्ळवनू पापकर्मनू निर्दयनू आद आ कीचकनु अल्लि गंधर्वरिंद हतनागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रूरोऽमर्षी स दुष्टात्मा भुवि प्रख्यातविक्रमः।  
@@ -164,6 +184,11 @@ Crooked and wrathful and of wicked soul, of prowess famed over all the world, si
 Let us, therefore, repair to Virata's kingdom abounding in corn.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज! अवनु हतनागलु दर्पहीननू निराश्रयनू आद विराटनु निरुत्साहगॊंडिद्दानॆ ऎंदु नन्न अनिसिकॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् विनिहते राजा हतदर्पो निराश्रयः।  
@@ -184,6 +209,11 @@ Let us, therefore, repair to Virata's kingdom abounding in corn.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पापरहितने! निनगॆ, ऎल्ल कौरवरिगू, महात्मनाद कर्णनिगू इष्टवागुवुदादरॆ अल्लिगॆ दाळि माडबेकॆंदु नन्न अभिप्राय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र यात्रा मम मता यदि ते रोचतेऽनघ।  
@@ -203,6 +233,11 @@ Let us, therefore, repair to Virata's kingdom abounding in corn.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तुर्ताद नमगॆ हितकरवाद कार्यवीग ऒदगिदॆयॆंदु भाविसुत्तेनॆ. बहुधान्यभरितवाद अवन देशक्कॆ कूडले होगोण.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -229,6 +264,11 @@ Let us, therefore, repair to Virata's kingdom abounding in corn.
 We will appropriate his gems and other wealth of diverse kinds, and let us go to share with each other as regards his villages and kingdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन रत्नगळन्नू, विविध संपत्तन्नू वशपडिसिकॊळ्ळोण. अवन ग्रामगळन्नू राष्ट्रगळन्नू ऒंदॊंदागि तॆगॆदुकॊळ्ळोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आददामोऽस्य रत्नानि विविधानि वसूनि च।  
@@ -248,6 +288,11 @@ We will appropriate his gems and other wealth of diverse kinds, and let us go to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा अवन पुरवन्नु बलात्कारदिंद हाळुगॆडवि विविध जातिय अनेक साविर श्रेष्ठ गोवुगळन्नु अपहरिसोण.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -274,6 +319,11 @@ We will appropriate his gems and other wealth of diverse kinds, and let us go to
 Or, invading his city by force, let us carry off by thousands his excellent kine of various species. Uniting, O king, the forces of the Kauravas and the Trigartas, let us lift his cattle in droves.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज! कौरवरू त्रिगर्तरू ऎल्लरू ऒट्टागि सेरि अवन गोवुगळन्नु बेग अपहरिसोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कौरवैः सह संगत्य त्रिगर्तैश्च विशाम्पते।  
@@ -297,6 +347,11 @@ Or, invading his city by force, let us carry off by thousands his excellent kine
 <details><summary>Ganguli</summary>
 
 Or, uniting our forces well, we will check his power by forcing him to sue for peace.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनॊंदिगॆ संधि माडिकॊंडु अवन पौरुषवन्नु तडॆयोण अथवा अवन सैन्यवन्नु संपूर्णवागि नाशमाडि अवनन्नु वशपडिसिकॊळ्ळोण.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -335,6 +390,11 @@ Or, uniting our forces well, we will check his power by forcing him to sue for p
 Or, destroying his entire host, we will bring Matsya under subjection. Having brought him under subjection by just means, we will live in our kingdom happily, while thy power also will, without doubt, be enhanced.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+न्यायमर्गदिंद अवनन्नु वशमाडिकॊंडु नावु सुखवागि इरोण; निस्संशयवागि निन्न बलवू हॆच्चुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं वशे न्यायतः कृत्वा सुखं वत्स्यामहे वयम्।  
@@ -360,6 +420,11 @@ Or, destroying his entire host, we will bring Matsya under subjection. Having br
 Hearing these words of Susarman, Karna addressed the king, saying, 'Susarman hath spoken well; the opportunity is favourable and promises to be profitable to us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन मातन्नु केळि कर्णनु दॊरॆगॆ हेळिदनु: “सुशर्मनु कालोचितवू नमगॆ हितकरवू आद मातन्नु चॆन्नागि आडिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा वचनं तस्य कर्णो राजानमब्रवीत्।  
@@ -383,6 +448,11 @@ Hearing these words of Susarman, Karna addressed the king, saying, 'Susarman hat
 <details><summary>Ganguli</summary>
 
 Therefore, if it pleases thee, O sinless one, let us, drawing up our forces in battle array and marshalling them in divisions, speedily set out.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आद्दरिंद पापरहितने! सैन्यवन्नु योजिसि, विभागिसि, शीघ्रवागि हॊरडोण. अथवा निन्न अभिप्रायदंतॆ आगलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -416,6 +486,11 @@ Therefore, if it pleases thee, O sinless one, let us, drawing up our forces in b
 Or, let the expedition be managed as Saradwata's son Kripa, the preceptor Drona, and the wise and aged grandsire of the Kurus may think.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नम्मॆल्लर पितामह ई प्रज्ञावंत कुरुवृद्ध, अंतॆये आचार्य द्रॊण, शारद्वत कृप - इवरॆल्ल आलोचिसुव हागॆ दाळि नडॆयलि. इवरॊडनॆ मंत्रालोचनॆ माडि दॊरॆय गुरि साधिसुवुदक्कॆ बेग होगोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राज्ञो वा कुरुवृद्धोऽयं सर्वेषां नः पितामहः॥  
@@ -436,6 +511,11 @@ Or, let the expedition be managed as Saradwata's son Kripa, the preceptor Drona,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्थ, बल, पौरुषगळिल्लद पांडवरॊडनॆ नमगेनु कॆलस? अवरु संपूर्णवागि हाळागिद्दारॆ अथवा यमसदनवन्नु सेरिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -461,6 +541,11 @@ Or, let the expedition be managed as Saradwata's son Kripa, the preceptor Drona,
 <details><summary>Ganguli</summary>
 
 Consulting with each other, let us, O lord of earth, speedily set out to attain our end.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राज! नावु निर्भयनागि विराटन देशक्कॆ होगोण. अवन गोवुगळन्नू विविध संपत्तन्नू तॆगॆदुकॊळ्ळोण.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -504,6 +589,11 @@ What business have we with the sons of Pandu, destitute as they are of wealth, m
 "Vaisampayana continued, 'Accepting these words of Karna, the son of Surya, king Duryodhana speedily commanded his brother Dussasana, born immediately after him and always obedient to his wishes, saying, 'Consulting with the elders, array without delay, our forces.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक राज दुर्यॊधननु सूर्यपुत्र कर्णन मातन्नु ऒप्पि तन्न आज्ञॆयन्नु यावागलू पालिसुव तम्म दुःशासननिगॆ “हिरियरॊडनॆ समालोचिसि सैन्यवन्नु बेग योजिसु!” ऎंदु स्वतः अप्पणॆ माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनो राजा वाक्यमादाय तस्य तत्।  
@@ -542,6 +632,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 We will, with all the Kauravas go to the appointed place. Let also the mighty warrior, king Susarman, accompanied by a sufficient force with vehicles and animals, set out with the Trigartas for the dominions of Matsyas. And let Susarman proceed first, carefully concealing his intention. Following in their wake, we will set out the day after in close array, for the prosperous dominions of king Matsya. Let the Trigartas, however, suddenly repair to the city of Virata, and coming upon the cowherds, seize that immense wealth (of kine).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ऎल्ल कौरवरॊडनॆ गॊत्तुपडिसिद स्थळक्कॆ होगोण. महारथ राज सुशर्मनु समग्र सैन्य मत्तु वाहनसमेतनागि त्रिगर्तरॊडनॆ कूडि मत्स्यन देशक्कॆ मॊदले होगलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथोद्देशं च गच्छामः सहितास्तत्र कौरवैः।  
@@ -574,6 +669,11 @@ We will, with all the Kauravas go to the appointed place. Let also the mighty wa
 We also marching in two divisions, will seize thousands of excellent kine furnished with auspicious marks.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन हिंदॆ, मरुदिवस नावु ऒग्गट्टागि मत्स्यराजन सुसमृद्ध देशक्कॆ होगोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रागेव हि सुसंवीतो मत्स्यस्य विषयं प्रति।  
@@ -594,6 +694,11 @@ We also marching in two divisions, will seize thousands of excellent kine furnis
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु विराटनगरक्कॆ थट्टने होगि, बेग गोपालकरन्नु आक्रमिसि विपुल गोधनवन्नु हिडियलि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -624,6 +729,11 @@ We also marching in two divisions, will seize thousands of excellent kine furnis
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Then, O Lord of earth, those warriors, the Trigartas, accompanied by their infantry of terrible prowess, marched towards the south-eastern direction, intending to wage hostilities with Virata from the desire of seizing his kine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नावु कूड सैन्यवन्नु ऎरडु भाग माडिकॊंडु शुभलक्षण संपन्नवू उत्तमवू आद शत सहस्र गोवुगळन्नु हिडियोण.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -658,6 +768,11 @@ We also marching in two divisions, will seize thousands of excellent kine furnis
 And Susarman set out on the seventh day of the dark fortnight for seizing the kine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर दॊरॆ सुशर्मनु गॊत्तॊपडिसिदंतॆ कृष्णपक्षद सप्तमियंदु आग्नेय दिक्किगॆ होगि गोवुगळन्नु हिडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते स्म गत्वा यथोद्दिष्टां दिशं वह्नेर्महीपते।  
@@ -690,6 +805,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 And then, O king, on the eighth day following of the dark fortnight, the Kauravas also accompanied by all their troops, began to seize the kine by thousands."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज! मरुदिवस अष्टमियंदु कौरवरॆल्लरू सेरि आ साविर साविर गोवुगळ हिंडन्नु हिडिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपरे दिवसे सर्वे राजन् सम्भूय कौरवाः।  
@@ -699,6 +819,11 @@ And then, O king, on the eighth day following of the dark fortnight, the Kaurava
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! फिर दूसरे दिन अष्टमीको दूसरी ओरसे सब कौरवोंने मिलकर धावा किया और गौओंके सहस्रों झुंडोंपर अधिकार जमा लिया॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि दक्षिणगोग्रहदल्लि इप्पत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

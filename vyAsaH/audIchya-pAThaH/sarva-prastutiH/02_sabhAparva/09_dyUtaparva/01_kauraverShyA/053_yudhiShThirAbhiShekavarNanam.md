@@ -22,6 +22,11 @@ title_full = "053 दुर्योधनद्वारा युधिष्�
 
 दुर्योधनद्वारा युधिष्ठिरके अभिषेकका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+“किरिय वंशवु वर्धिसुत्तिरलु ज्रेष्ठ वंशवु नशिसुत्तिदॆ” ऎंदु पांडवर यागद वैभववन्नु दुर्योधननु वर्णिसि असूयॆ पडुवुदु (1-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -44,6 +49,13 @@ title_full = "053 दुर्योधनद्वारा युधिष्�
 <details><summary>Ganguli</summary>
 
 Duryodhana said,--"Those king that are revered over all the world, who are devoted to truth and who are pledged to the observance of rigid vows, who are possessed of great learning and eloquence, who are fully conversant with the Vedas and their branches as also with sacrifices, who have piety and modesty, whose souls are devoted to virtue, who possess fame, and who have enjoyed the grand rites of coronation, all wait upon and worship Yudhishthira. And, O king, I beheld there many thousands of wild kine with as many vessels of white copper for milking them, brought thither by the kings of the earth as sacrificial presents to be given away by Yudhishthira unto the Brahmana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “मूर्धाभिषिक्त राजनन्नु अवभृतस्नानदिंद शुचिर्भूतराद आर्य सत्यसंध महाव्रत वेदांत विद्यपर्याप्त वक्तार धृतिमंत विनयवंत धर्मात्म यशस्वि राजरु उपासिसिदरु.
+
+सेरिद्द राजरु आरण्यरिगॆ दक्षिणार्थवागि तंदिद्द हालुकरॆयुव पात्रॆगळॊंदिगॆ गोवुगळ साविरारु गुंपुगळु अल्लल्लि कंडुबरुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -94,6 +106,13 @@ _दुर्योधन बोला—_ पिताजी! जो राज�
 And, O Bharata, for bathing Yudhishthira at the conclusion of the sacrifice, many kings with the greatest alacrity, themselves brought there in a state of purity many excellent jars (containing water). And king Vahlika brought there a car decked with pure gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अभिषेकार्थवागि ऎल्लातरहद सामग्रिगळन्नु नृपरु स्वइच्छॆयिंद सत्करिसि तंदिद्दरु.
+
+बाह्लीकनु बंगारदिंद परिष्कृत रथवन्नु तंदनु मत्तु कट्टलु सुदक्षिणनु कांबोजदल्लि हुट्टिद्द श्वेताश्वगळन्नु तंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आजह्रुस्तत्र सत्कृत्य स्वयमुद्यम्य भारत।  
@@ -135,6 +154,15 @@ And, O Bharata, for bathing Yudhishthira at the conclusion of the sacrifice, man
 And king Sudakshina himself yoked thereto four white horses of Kamboja breed, and Sunitha of great might fitted the lower pole and the ruler of Chedi with his own hands took up and fitted the flag-staff. And the king of the Southern country stood ready with the coat of mail; the ruler of Magadha, with garlands of flowers and the head-gear; the great warrior Vasudana with a sixty years old elephant, the king of Matsya, with the side-fittings of the car, all encased in gold; king Ekalavya, with the shoes;
 
 the king of Avanti, with diverse kinds of water for the final bath; king Chekitana, with the quiver; the king of Kasi, with the bow; and Salya; with a sword whose hilt and straps were adorned with gold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चेदिपति सुनीथनु अवनिगॆ महायशस्सन्नु नीडुव अप्रतिम ध्वजवन्नु ताने क्षिप्रवागि तयारिसि तंदनु.
+
+दक्षिणात्यनु कवचवन्नु, मागधनु हार मत्तु शिरवस्त्रगळन्नु, मत्तु महेष्वास वसुदाननु अरवत्तु वर्षद अरसानॆयन्नु तंदरु.
+
+मत्य्सनु गाळवन्नु कट्टिदनु. एकलव्यनु काल्मणॆगळन्नु तंदनु. आवंति मत्तु बहुविधानरु अभिषेकक्कागि नीरन्नू तंदरु. चेकिताननु भत्तळिकॆयन्नु बिगिदनु मत्तु काश्यनु बिल्लन्नु नीडिदनु. चिन्नद हिडियिद्द खड्ग मत्तु कांचनभूषित गुराणियन्नु शल्यनु नीडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -194,6 +222,11 @@ the king of Avanti, with diverse kinds of water for the final bath; king Chekita
 Then Dhaumya and Vyasa, of great ascetic merit, with Narada and Asita's son Devala, standing before performed the ceremony of sprinkling the sacred water over the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारद मत्तु मुनि असित देवलरन्नु मुंदिरिसिकॊंडु सुमहातप धौम्य मत्तु व्यासरु अभिषेक माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्यषिञ्चत् ततो धौम्यो व्यासश्च सुमहातपाः।  
@@ -219,6 +252,11 @@ Then Dhaumya and Vyasa, of great ascetic merit, with Narada and Asita's son Deva
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महर्षिगळु संतोषदिंद अभिषेकदल्लिद्दरु. वेदपारग अन्यरु जामदग्निय सहित बंदु दिवियल्लि देवेंद्रनिगॆ सप्तर्षिगळु हेगो हागॆ भूरिदक्षिण महेंद्रनिगॆ मंत्रोच्छारणॆ माडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +314,11 @@ And the great Rishis with cheerful hearts sat where the sprinkling ceremony was 
 And Satyaki of unbaffled prowess held the umbrella (over the king's head). And Dhananjaya and Bhima were engaged in tanning the king; while the twins held a couple of chamaras in their hands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यविक्रमि सात्यकियु छत्रवन्नु, पांडव धनंजय मत्तु भीमसेनरु चामरगळन्नु हिडिदिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधारयच्छत्रमस्य सात्यकिः सत्यविक्रमः ।  
@@ -302,6 +345,13 @@ And Satyaki of unbaffled prowess held the umbrella (over the king's head). And D
 <details><summary>Ganguli</summary>
 
 And the Ocean himself brought in a sling that big conch of Varuna which the celestial artificer Viswakarman had constructed with a thousand Nishkas of gold, and which Prajapati had in a former Kalpa, presented unto India.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदिन कल्पदल्लि प्रजापतियु इंद्रनिगॆ नीडिद्द शंखवन्नु कलशोदधि वरुणनु अवनिगागि तंदिद्दनु.
+
+विश्वकर्मनिंद साविरारु चिन्नगळन्नु कूडिसि चॆन्नागि माडल्पट्टिद्द तूगुमणॆय मेलॆ कृष्णनिंद अवनु अभिषिक्तनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -344,6 +394,11 @@ And the Ocean himself brought in a sling that big conch of Varuna which the cele
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पूर्वक्कॆ होगुत्तारॆ. हागॆये पश्चिम मत्तु दक्षिणद सागरदवरॆगॆ होगुत्तारॆ. आदरॆ तात! पक्षिगळ हॊरतु यारू उत्तरद कडॆ होगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छन्ति पूर्वादपरं समुद्रं चापि दक्षिणम् ॥ १६ ॥
@@ -379,6 +434,11 @@ And the Ocean himself brought in a sling that big conch of Varuna which the cele
 <details><summary>Ganguli</summary>
 
 It was with that conch that Krishna bathed Yudhishthira after the conclusion of the sacrifice, and beholding it, I swooned away.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मंगलवन्नुंटुमाडलु अवरु नूरारु शंखगळन्नु ऊदिदरु. अवुगळु ऊदि मॊळगलु नन्न रोमगळु ऎद्दु निंतवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -418,6 +478,11 @@ People go to the Eastern or the Western seas and also to the Southern one. But, 
 But the Pandavas have spread their dominion even there, for I heard hundreds of conches that had been brought thence blown (in the sacrificial mansion) indicative of auspicious rejoicing. And while those conches blew simultaneously, my hair stood on end. And those among the kings, who were weak in strength fell down. And Dhrishtadyumna and Satyaki and the sons of Pandu and Kesava,--those eight, endued with strength and prowess and handsome in person, beholding the kings deprived of consciousness and myself in that plight, laughed outright.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तम्म तेजस्सन्नु कळॆदुकॊंड भूमिपरु साष्टांग बिद्दरु. अन्योन्य मित्रराद सत्वस्त शौर्यसंपन्न धृष्टद्युम्न, पांडवरु, सात्यकि मत्तु ऎंटनॆयवनागि केशव इवरु मूर्छॆतप्पि बिद्दिद्द भूमिपरन्नु मत्तु नन्नन्नु नोडि जोरागि नक्करु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नः पाण्डवाश्च सात्यकिः केशवोऽष्टमः।  
@@ -453,6 +518,11 @@ But the Pandavas have spread their dominion even there, for I heard hundreds of 
 Then Vibhatsu (Arjuna) with a cheerful heart gave, O Bharata, unto the principal Brahmanas five hundred bullocks with horns plated with gold. And king Yudhishthira, the son of Kunti, having completed the Rajasuya sacrifice, obtained like the exalted Harishchandra such prosperity that neither Rantideva nor Nabhaga, nor Jauvanaswa, nor Manu, nor king Prithu the son of Vena, nor Bhagiratha, Yayati, nor Nahusha, had obtained its like.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! नंतर प्रहृष्ट बीभत्सुवु द्विजप्रमुखरिगॆ कॊंबुगळिगॆ चिन्नद तगडुगळिंद अलंकृतगॊंड ऐदुनूरु ऎत्तुगळन्नु नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विसंज्ञान् भूमिपान् दृष्ट्वा मां च ते प्राहसंस्तदा।  
@@ -482,6 +552,11 @@ Then Vibhatsu (Arjuna) with a cheerful heart gave, O Bharata, unto the principal
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभु हरिश्चंद्रनंतॆ राजसूयवन्नु पूरैसिद कौंतेयनल्लिद्दष्टु परम संपत्तन्नु शंबरहंतक (दशरथ) नागली, मनु यौवनाश्वनागली, राज पृथु वैन्यनागली, भगीरथनागली हॊंदिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथातिमात्रं कौन्तेयः श्रिया परमया युतः।  
@@ -507,6 +582,11 @@ Then Vibhatsu (Arjuna) with a cheerful heart gave, O Bharata, unto the principal
 And beholding, O exalted one, such prosperity, in the son of Pritha which is even like that which Harishchandra had, I do not see the least good in continuing to live, O Bharata!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! भारत! हरिश्चंद्रनल्लिद्दंथह श्रीयु पार्थनल्लिरुवुदन्नु नोडिद नानु जीवंतविरुवुदु श्रेय ऎंदु निनगॆ हेगॆ अन्निसुत्तिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतां दृष्ट्वा श्रियं पार्थे हरिश्चन्द्रे यथा विभो।  
@@ -530,6 +610,11 @@ And beholding, O exalted one, such prosperity, in the son of Pritha which is eve
 <details><summary>Ganguli</summary>
 
 O ruler of men, a yoke that is tied (to the bullock's shoulders) by a blind man becomes loosened. Even such is the case with us. The younger ones are growing while the elder ones are decaying.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! अंधनिगॆ कट्टिद रथदंतॆ ऎल्लवन्नू कळॆदुकॊळ्ळुत्तिद्देवॆ. भारत! किरिय वंशवु वर्धिसुत्तिरलु ज्रेष्ठ वंशवु नशिसुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -566,6 +651,11 @@ And beholding all this, O chief of the Kurus, I cannot enjoy peace even with the
 And it is for this, O king, that I am plunged into grief and becoming pale and emaciated."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु नोडिद ननगॆ ऎल्लॆडॆयू कुरुप्रवीररे काणुत्तिद्दारॆ. ताणवे इल्लदंथागिदॆ. इदरिंदागिये नानु कृशनागिद्देनॆ, विवर्णनागिद्देनॆ मत्तु शोकितनागिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं दृष्ट्वा नाभिविन्दामि शर्म  
@@ -577,6 +667,11 @@ And it is for this, O king, that I am plunged into grief and becoming pale and e
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कुरुप्रवीर! ऐसा देखकर अच्छी तरह विचार करनेपर भी मुझे चैन नहीं पड़ता। इसीसे मैं दुर्बल, कान्तिहीन और शोकमग्न हो रहा हूँ॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि द्यूतपर्वदल्लि दुर्योधनसंताप ऎन्नुव नलवत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "118 सात्यकिद्वारा सुदर्शन�
 
 सात्यकिद्वारा सुदर्शनका वध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सात्यकियिंद सुदर्शनन वधॆ (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -30,6 +35,11 @@ title_full = "118 सात्यकिद्वारा सुदर्शन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “कुरुपुंगवाग्र्य! द्रोणनन्नु मत्तु हार्दिक्यने मॊदलाद निन्नवरन्नु जयिसि पुरुषप्रवीर शिनिप्रवीरनु नगुत्ता सूतनिगॆ ई मातन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -65,6 +75,11 @@ _संजय कहते हैं—_ कुरुवंशशिरोमण
 "Sanjaya said, 'Having vanquished Drona and other warriors of thy army, headed by the son of Haridika, that foremost of men, viz., that bull amongst the Sinis, O foremost one of the Kurus, laughing said unto his charioteer, 'Our foes, O Suta, had already been consumed by Kesava and Phalguna. In vanquishing them (again), we have only been the (ostensible) means. Already slain by that bull among men, viz., the son of the celestial chief, we have but slain the dead.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“सूत! ई शत्रुगळ संहारदल्लि नावु निमित्तमात्र. केशव-फल्गुनरिंद इवरु ईगागले सुडल्पट्टिद्दारॆ. सुरेशात्मज नरर्षभ अर्जुननिंद कॊल्लल्पट्ट इवरन्नु नावु ईग नॆपमात्रक्कॆ कॊल्लुत्तिद्देवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निमित्तमात्रं वयमद्य सूत  
@@ -92,6 +107,11 @@ _संजय कहते हैं—_ कुरुवंशशिरोमण
 <details><summary>Ganguli</summary>
 
 Saying these words unto his charioteer, that bull amongst the Sinis, that foremost of bowmen, that slayer of hostile heroes, that mighty warrior, scattering with great force his arrows all around in that dreadful battle, proceeded like a hawk in search of prey.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि अग्र धनुर्धर अरिनाशिनि बलशालि शिनिपुंगवनु महामृधदल्लि ऎल्लकडॆ शरगळन्नु ऎरचुत्ता गिडुगवु मांसद मेलॆ ऎरगुवंतॆ शत्रुगळ मेलॆ ऎरगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -124,6 +144,11 @@ Saying these words unto his charioteer, that bull amongst the Sinis, that foremo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+चंद्र मत्तु शंखद बण्णगळ कुदुरॆगळॊंदिगॆ कुरुसेनॆयन्नु प्रवेशिसुत्तिद्द आ पुरुषप्रवीर, सूर्यन रश्मियंतॆ बॆळगुत्तिद्द नराग्र्यनन्नु सुत्तलू यारू तडॆयलारदादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं यान्तमश्वैः शशिशङ्खवर्णै-  
@@ -151,6 +176,11 @@ Saying these words unto his charioteer, that bull amongst the Sinis, that foremo
 <details><summary>Ganguli</summary>
 
 The Kuru warriors, although they attacked him from all sides, succeeded not in resisting that foremost of car-warriors, resembling the sun himself of a thousand rays, that foremost of men, who, having pierced the Kaurava ranks, was proceeding, borne by those excellent steeds of his that were white as the moon or a conch. Indeed, O Bharata, none amongst those that fought on thy side could resist Yuyudhana of irresistible prowess, of might incapable of impairment, of valour equal to that Of him of a thousand eyes, and looking like the autumnal sun in the firmament.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सहिसलु असाध्यवाद पराक्रमवन्नु हॊंदिद्द, महाबलशालियागिद्द, सहस्रनेत्र इंद्रन समान पराक्रमवन्नु हॊंदिद्द, मोडगळिल्लद शरत्कालद आकाशदल्लि बॆळगुव सूर्यन तेजस्सिगॆ समान तेजस्सन्नु हॊंदिद्द सात्यकियन्नु संघटितराद निन्न ऎल्ल सैनिकरू तडॆयलारदे होदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -188,6 +218,11 @@ The Kuru warriors, although they attacked him from all sides, succeeded not in r
 Then that foremost of kings, viz., Sudarsana, conversant with all modes of warfare, clad in golden coat of mail, armed with bow and arrows and filled with rage, advanced against the rushing Satyaki and endeavoured to check his course. Then the encounter that took place between them was fierce in the extreme. And both thy warriors and the Somakas, O king highly applauded the encounter as between Vritra and Vasava.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग क्रोधपूर्णनागिद्द, विचित्ररीतियल्लि युद्धमाडुत्तिद्द, शरासनी, कांचन कवचवन्नु धरिसिद्द सुदर्शननु तन्न कडॆगॆ बरुत्तिद्द सात्यकियन्नु नगुत्ता बलपूर्वकवागि तडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमर्षपूर्णस्त्वतिचित्रयोधी  
@@ -211,6 +246,11 @@ Then that foremost of kings, viz., Sudarsana, conversant with all modes of warfa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बर नडुवॆ सुदारुणवाद प्रहारगळुळ्ळ युद्धवु नडॆयितु. अवर नडुविन ई युद्धवन्नु वृत्र-इंद्रर युद्धवन्नु अमरगणगळु हेगो हागॆ निन्नवरु मत्तु सोमकरु प्रशंसिसुत्ता नोडतॊडगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -239,6 +279,11 @@ Then that foremost of kings, viz., Sudarsana, conversant with all modes of warfa
 <details><summary>Ganguli</summary>
 
 Sudarsana endeavoured to pierce that foremost one of the Satwata's in that battle with hundreds of keen shafts before they could reach him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नूरारु सुतीक्ष्ण बाणगळिंद सुदर्शननु सात्वतमुख्यनन्नु हॊडॆदनु. आदरॆ अवु बरुवुदरॊळगे शिनिपुंगवनु अवुगळन्नु बाणगळिंद तुंडरिसि बिडुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -270,6 +315,11 @@ Sudarsana endeavoured to pierce that foremost one of the Satwata's in that battl
 Similarly, Sudarsana, stationed on his foremost of cars, cut off, by means of his own excellent shafts in two or three fragments all the shafts that Satyaki, resembling Indra himself, sped at him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये शक्रप्रतिम सात्यकियू कूड सुदर्शनन मेलॆ याव सायकगळन्नु प्रयोगिसुत्तिद्दनो रथदल्लि कुळितिद्द सुदर्शननु उत्तम शरगळिंद ऎरडु-मूरु भागगळागि कत्तरिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव शक्रप्रतिमोऽपि सात्यकिः  
@@ -299,6 +349,11 @@ Similarly, Sudarsana, stationed on his foremost of cars, cut off, by means of hi
 Beholding his shafts baffled by the force of Satyaki's shafts, Sudarsana of fierce energy, as if to consume (his foe), wrathfully shot beautiful arrows winged with gold. And once more he pierced his enemy with three beautiful arrows resembling fire itself and equipped with wings of gold, shot from his bow-string drawn to the ear. Those piercing through Satyaki's armour, penetrated into the latter's body. Similarly, that (prince, viz., Sudarsana), aiming four other blazing arrows, smote therewith the four steeds of Satyaki that were white as silver in hue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सात्यकिय बाणगळ वेगदिंद तानु बिडुत्तिद्द बाणगळु व्यर्थवागुत्तिरुवुदन्नु कंडु तेजस्वि सुदर्शननु रोषदिंद सात्यकियन्नु दहिसिबिडुवनो ऎन्नुवंतॆ आवेशपूर्णनागि सुवर्ण रेखॆगळिंद चित्रितवागिद्द बाणगळन्नु अवन मेलॆ प्रयोगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् वीक्ष्य बाणान् निहतांस्तदानीं  
@@ -322,6 +377,11 @@ Beholding his shafts baffled by the force of Satyaki's shafts, Sudarsana of fier
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुनः सुदर्शननु अग्निस्वरूपद सुंदर पुंखगळन्नु हॊंदिद्द मूरु निशित बाणगळन्नु किविय वरॆगू सॆळॆदु बिडलु, अवु सात्यकिय देहावरणवन्नु भेदिसि अवन शरीरवन्नु हॊक्कवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -352,6 +412,11 @@ Beholding his shafts baffled by the force of Satyaki's shafts, Sudarsana of fier
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये राजकुमार सुदर्शननु नगुत्ता प्रज्वलिसुत्तिद्द नाल्कु बाणगळन्नु अनुसंधान माडि बॆळ्ळियंतॆ प्रकाशिसुत्तिद्द नाल्कु कुदुरॆगळन्नू बलपूर्वकवागि प्रहरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +451,11 @@ Beholding his shafts baffled by the force of Satyaki's shafts, Sudarsana of fier
 <details><summary>Ganguli</summary>
 
 Thus afflicted by him the grandson of Sini, endued with great activity and possessed of prowess equal to that of Indra himself speedily slew with his keen shafts the steeds of Sudarsana and uttered a loud roar.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अवनिंद प्रहरिसल्पट्ट तरस्वी इंद्रसमानवीर्य शिनिय मॊम्मगनु तीक्ष्ण बाणगळिंद सुदर्शनन कुदुरॆगळन्नु संहरिसि सिंहनादगैदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -427,6 +497,13 @@ Thus afflicted by him the grandson of Sini, endued with great activity and posse
 Then cutting off with a broad-headed arrow endued with the force of Sakra's thunder, the head of Sudarsana's driver, the foremost one amongst the Sinis. with a razor-faced arrow resembling the Yuga-fire, cut off from Sudarsana's trunk his head graced with ear-rings, resembling the moon at full, and decked with an exceedingly radiant face, like the wielder of the thunder, O king, in days of old, forcibly cutting off the head of the mighty Vala in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कूडले वज्राशनिसन्निभ भल्लदिंद अवन सूतन शिरवन्नु कत्तरिसि शिनिप्रवीरनु क्षुरदिंद सुदर्शनन शिरवन्नु तुंडरिसि गहगहिसि नक्कनु.
+
+राजन्! हिंदॆ वज्रधरनु नगुत्ता रणदल्लि बलन शिरवन्नु हेगो हागॆ सात्यकियु सुदर्शनन पूर्णशशिय प्रकाशवन्नु हॊंदिद्द, भ्राजिष्णु कुंडलयुक्त वक्त्रवन्नु अवन देहदिंद बेर्पडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथास्य सूतस्य शिरो निकृत्य  
@@ -460,6 +537,11 @@ Then cutting off with a broad-headed arrow endued with the force of Sakra's thun
 That high-souled bull among the Yadus then, endued with great activity thus slaying that grandson of a prince, became filled with delight and shone resplendent, O monarch, like the chief of the celestials himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि आ राजपुत्र, राजन मॊम्मगनन्नु संहरिसि यदुगळ वृषभ, तरस्वी सुरराजकल्पि महात्म सात्यकियु परम संतोषदिंद विराजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहत्य तं पार्थिवपुत्रपौत्रं  
@@ -487,6 +569,11 @@ That high-souled bull among the Yadus then, endued with great activity thus slay
 <details><summary>Ganguli</summary>
 
 Yuyudhana, then, that hero among men, proceeded along the track by which Arjuna had passed before him, checking (as he went) by means of clouds of shafts, all thy troops, and riding on that same car of his, O king, unto which were yoked those excellent steeds and filling everybody with amazement.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोकवन्ने आश्चर्यचकितवन्नागि माडुव इच्छॆयुळ्ळ नरवीर सात्यकियु उत्तम कुदुरॆगळॊंदिगॆ अर्जुननु याव मार्गदल्लि होगिद्दनो अदे मार्गद मूलकवागि तडॆयलु बरुत्तिद्द निन्न सेनॆगळन्नु निवारिसुत्ता मुंदुवरॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -524,6 +611,11 @@ Yuyudhana, then, that hero among men, proceeded along the track by which Arjuna 
 All the foremost of warriors there, assembled together, applauded that foremost of amazing feats achieved by him, for he consumed all foes that came within reach of his arrows, like a conflagration consuming everything in its way.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विस्मयनीयरल्लि अग्र्यनाद सात्यकियन्नु योधश्रेष्ठरु ऒट्टागि प्रशंसिसिदरु. अवनु तन्न मार्गदल्लि गोचरिसुत्तिद्द अरिगळन्नु अग्नियंतिद्द तन्न बाणगळिंद दहिसिबिडुत्तिद्दनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् तस्य विस्मापयनीयमग्र्य-  
@@ -535,6 +627,11 @@ All the foremost of warriors there, assembled together, applauded that foremost 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उनके उस आश्चर्यजनक उत्तम पराक्रमकी वहाँ एकत्र हुए समस्त योद्धाओंने बड़ी प्रशंसा की। सात्यकि अपने बाणोंके पथमें आये हुए शत्रुओंको उन बाणोंद्वारा अग्निदेवके समान दग्ध कर रहे थे॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि जयद्रथवध पर्वदल्लि सात्यकिप्रवेशे सुदर्शनवध ऎन्नुव तॊंभत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "162 कुबेरका युधिष्ठिर आदिक
 
 कुबेरका युधिष्ठिर आदिको उपदेश और सान्त्वना देकर अपने भवनको प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुबेरनु युधिष्ठिरनिगित्त उपदेश (1-24). कुबेरन अरमनॆयल्लि पांडवर वास (25-35).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "162 कुबेरका युधिष्ठिर आदिक
 <details><summary>Ganguli</summary>
 
 "The lord of treasures said, 'O Yudhishthira, patience, ability, (appropriate) time and place and prowess--these five lead to success in human affairs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैश्रवणनु हेळिदनु: “युधिष्ठिर! धृति, दक्षतॆ, देश, काल मत्तु पराक्रम ई ऐदु विधगळन्नु लोकतंत्रगळॆंदु तिळियबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _कुबेर बोले—_ युधिष्ठिर! धैर्य, 
 O Bharata, in the Krita Yuga, men were patient and able in their respective occupations and they knew how to display prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! कृतयुगदल्लि मनुष्यरु तम्म तम्म कार्यगळल्लि धृतिमंतरू, दक्षरू, पराक्रमिगळू, मत्तु विधानगळन्नु तिळिदवरू आगिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतिमन्तश्च दक्षाश्च स्वे स्वे कर्मणि भारत।  
@@ -92,6 +107,11 @@ O Bharata, in the Krita Yuga, men were patient and able in their respective occu
 <details><summary>Ganguli</summary>
 
 And, O foremost of the Kshatriyas, a Kshatriya that is endued with patience and understandeth the propriety regarding place and time and is versed in all mortal regulations, can alone govern the world for a long time,--nay, in all transactions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियश्रेष्ठ ! धृतिमंत, देशकालगळन्नु तिळिदवनु सर्वधर्मगळन्नु तिळिदिरुत्तानॆ मत्तु अंथह क्षत्रियनु पृथ्वियन्नु आळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -126,6 +146,13 @@ And, O foremost of the Kshatriyas, a Kshatriya that is endued with patience and 
 He that behaveth thus, acquireth, O hero, fame in this world and excellent state in the next. And by having displayed his prowess at the proper place and time, Sakra with the Vasus hath obtained the dominion of heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर पार्थ! सर्वकर्मगळल्लि हीगॆ नडॆदुकॊळ्ळुव पुरुषनु लोकदल्लि यशस्सन्नु पडॆयुत्तानॆ मत्तु साविननंतर सद्गतियन्नु पडॆयुत्तानॆ.
+
+वृत्रह शक्रनु देशकालगळ अवकाशवन्नु आधरिसि पराक्रमदिंद नडॆदुकॊंडु, वसुगळॊंदिगॆ त्रिदिव राज्यवन्नु पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य एवं वर्तते पार्थ पुरुषः सर्वकर्मसु।  
@@ -158,6 +185,11 @@ He that behaveth thus, acquireth, O hero, fame in this world and excellent state
 He that from anger cannot see his fall and he that being naturally wicked and evilminded followeth evil and he that knoweth not the propriety relative to acts, meet with destruction both in this world and the next.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पापवन्ने अनुसरिसुव पापात्म पापबुद्धियु कर्मफलवन्नु तिळियदे इल्लि मत्तु नंतरदल्लि नाशवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु केवलसंरम्भात् प्रपातं न निरीक्षते।  
@@ -183,6 +215,11 @@ He that from anger cannot see his fall and he that being naturally wicked and ev
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अकालज्ञनु कार्यगळ व्यत्यासवन्नु तिळियदे प्रारंभिसिदुदॆल्लवन्नू कळॆदुकॊळ्ळुत्तानॆ मत्तु इल्लि हागू नंतर नाशवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणामविभागज्ञः प्रेत्य चेह विनश्यति।  
@@ -206,6 +243,11 @@ He that from anger cannot see his fall and he that being naturally wicked and ev
 <details><summary>Ganguli</summary>
 
 The exertions of that stupid person become fruitless, who is not conversant with the expediency regarding time and acts, and he meeteth with destruction both in this world and the next. And the object of that wicked and deceitful persons is vicious, who, aiming at mastery of every kind, committeth some rash act.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागिन मोसगार दुरात्मरु साहसदल्लिये तॊडगिरुत्तारॆ मत्तु सर्व सामार्थ्यवन्नू सेरिसि पापदल्लि तॊडगिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -237,6 +279,11 @@ The exertions of that stupid person become fruitless, who is not conversant with
 <details><summary>Ganguli</summary>
 
 O best of men, Bhimasena is fearless, and ignorant of duties, and haughty, and of the sense of a child, and unforbearing.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! निन्न निर्भयि भीमसेननु धर्मवन्नु तिळिदिल्ल. हिंसॆगळल्लि तॊडगुत्तानॆ. बालबुद्धियुळ्ळवनु मत्तु दुर्बलमनस्सिनवनु. अवनिगॆ उपदेशमाडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -276,6 +323,11 @@ O best of men, Bhimasena is fearless, and ignorant of duties, and haughty, and o
 Do thou, therefore, check him. Repairing again to the hermitage of the pious sage Arshtisena, do thou reside there during the dark fortnight, without fear or anxiety.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजर्षि आर्ष्टिषेणन आश्रमक्कॆ हिंदिरुगि अल्लिये कृष्णपक्षदल्लि शोक-भयगळन्नु कळॆदु वासिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्ष्टिषेणस्य राजर्षेः प्राप्य भूयस्त्वमाश्रमम् ॥ १० ॥  
@@ -306,6 +358,11 @@ Do thou, therefore, check him. Repairing again to the hermitage of the pious sag
 <details><summary>Ganguli</summary>
 
 O lord of men, deputed by me, all the Gandharvas residing at Alaka, as also those dwelling in this mountain, will, O mighty-armed one, protect thee, and these best of the Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! मनुष्येंद्र! ई गिरिवासिगळु अलकरु, गंधर्वरु, यक्षरु, मत्तु राक्षसरु नन्न अप्पणॆयंतॆ ई ब्राह्मणरॊंदिगॆ निन्नन्नु रक्षिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -349,6 +406,11 @@ O lord of men, deputed by me, all the Gandharvas residing at Alaka, as also thos
 And, O king, O chief among virtuous men, knowing that Vrikodara hath come hither out of rashness, do thou check him. Henceforth, O monarch, beings living in the forest will meet you, wait upon you and always protect you all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मनिरत राजने! ई निन्न भीमनु गिरियल्लि साहस माडुत्तिद्दानॆ. अवनन्नु नीनु तडॆहिडियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साहसादनुसम्प्राप्तः प्रतिबुध्यः वृकोदरः ।  
@@ -380,6 +442,11 @@ And, O king, O chief among virtuous men, knowing that Vrikodara hath come hither
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! इन्नु मुंदॆ वनगोचररु ऎल्लरू निन्नन्नु नोडिकॊळ्ळुत्तारॆ मत्तु सदा रक्षिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतः परं च वो राजन् द्रक्ष्यन्ति वनगोचराः।  
@@ -403,6 +470,11 @@ And, O king, O chief among virtuous men, knowing that Vrikodara hath come hither
 <details><summary>Ganguli</summary>
 
 And, ye foremost of men, my servants will always procure for you various meats and drinks of delicious flavour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! नन्नवरु निनगॆ नीडुव रुचियागिरुव बहुतरहद अन्नपानीयगळन्नु स्वीकरिसु. मगू युधिष्ठिर! इंद्रनिंद अर्जुन, वायुविनिंद भीम मत्तु धर्मनिंद योगदल्लि निजसुतनागि जनिसिद नीनु, मत्तु अश्विनी देवतॆगळ आत्मसंपन्नराद नकु सहदेवरु नीवॆल्लरू इल्लियू कूड नन्न रक्षणॆयल्लि इरुत्तीरि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -472,6 +544,11 @@ And, O son, Yudhishthira, even as by reason of your being the progeny of spiritu
 That one next by birth to Bhimasena, Phalguna, versed in the science of profit and all mortal regulations, is well in heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमसेनन तम्म फल्गुन अर्जुननु अर्थतत्वगळ विभागगळन्नु तिळिदिद्दानॆ. सर्वधर्मगळ विशेषतॆगळन्नु तिळिदिद्दानॆ. मत्तु स्वर्गदल्लि परिणितनागुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थतत्त्वविधानज्ञः सर्वधर्मविधानवित् ।  
@@ -500,6 +577,11 @@ That one next by birth to Bhimasena, Phalguna, versed in the science of profit a
 <details><summary>Ganguli</summary>
 
 And, O child, those perfections that are recognised in the world as leading to heaven, are established in Dhananjaya even from his very birth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! लोकगळल्लि अग्ररु मत्तु परम संपदरॆन्नुववरु यारॆल्ल इद्दारो अवरु ऎल्लरू हुट्टिनिंदले अर्जुननन्नु नोडिकॊळ्ळुत्तिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -532,6 +614,11 @@ And, O child, those perfections that are recognised in the world as leading to h
 And self-restraint, and charity, and strength, and intelligence, and modesty, and fortitude, and excellent energy--even all these are established in that majestic one of magnificent soul. And, O Pandava, Jishnu never committed any shameful act through poverty of spirit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दम, दान, बल, बुद्धि, धृति, तेजस्सु मत्तु इन्नू इतर महासत्वगळु आ अमित तेजस्वि उत्तम अर्जुननल्लिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमो दानं बलं बुद्धिर्ह्रीर्धृतिस्तेज उत्तमम्।  
@@ -562,6 +649,11 @@ And self-restraint, and charity, and strength, and intelligence, and modesty, an
 And in the world, none ever say that Partha hath uttered an untruth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु मोहदिंद एनन्नू माडुवुदिल्ल. अवनु मूढतनदिंदलू एनन्नू माडुवुदिल्ल. मत्तु अर्जुननु सुळ्ळन्नाडिदनॆंदु जनरु यारू इतररॊंदिगॆ हेळिदुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मोहात् कुरुते जिष्णुः कर्म पाण्डव गर्हितम्।  
@@ -585,6 +677,11 @@ And in the world, none ever say that Partha hath uttered an untruth.
 <details><summary>Ganguli</summary>
 
 And, O Bharata, honoured by the gods, pitris, and the Gandharvas, that enhancer of the glory of the Kurus is learning the science of weapons in Sakra's abode.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! कुरुगळ कीर्तिवर्धन अर्जुननु देवतॆगळु, पितृगळु मत्तु गंधर्वरिंद गौरवसल्पट्टु इंद्रन सन्निधियल्लि अस्त्राभ्यासवन्नु माडुत्तिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -619,6 +716,11 @@ And, O Bharata, honoured by the gods, pitris, and the Gandharvas, that enhancer 
 And, O Partha, in heaven he that with justice had brought under his subjection all the rulers of the earth, even that exceedingly powerful and highly energetic monarch, the grandsire of thy father, Santanu himself, is well-pleased with the behaviour of that wielder of the Gandiva--the foremost of his race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! धर्मदिंद सर्व राजरन्नू वशदल्लिट्टुकॊंडिद्द निन्न तंदॆय अज्ज महातेजस्वि शंतनुवु स्वर्गदल्लि गांडीव धनुस्सन्नु हिडिदिरुव अर्जुननिंद संतोषगॊंडिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽसौ सर्वान् महीपालान् धर्मेण वशमानयत्।  
@@ -646,6 +748,11 @@ And, O Partha, in heaven he that with justice had brought under his subjection a
 <details><summary>Ganguli</summary>
 
 And, O king, abiding in Indra's regions, he who on the banks of the Yamuna had worshipped the gods, the pitris, and the Brahmanas, by celebrating seven grand horse sacrifices, that great grandsire of thine, the emperor Santanu of severe austerities, who hath attained heaven, hath enquired of thy welfare.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महावीर, कुलवन्नु हॊत्तिरुव, पितृगळु, देवतॆगळु मत्तु ब्राह्मणरन्नु पूजिसि यमुना तीरदल्लि एळु मुख्यवाद महा यज्ञगळन्नु नडॆसि महायशस्वियागि स्वर्गवन्नु गॆद्दु ईग इंद्रलोकदल्लि वासिसुत्तिरुव निन्न मुत्तज्ज अधिराज शंतनुवु निन्न आरोग्यद कुरितु केळिद्दानॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -687,6 +794,11 @@ And, O king, abiding in Indra's regions, he who on the banks of the Yamuna had w
 Vaisampayana said, "Having heard these words of the dispenser of wealth, the Pandavas were well-pleased with them. Then lowering his club and mace and sword and bow, that foremost of the Bharatas bowed down unto Kuvera.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भरतर्षभ! अनंतर वृकोदर भीमसेननु शक्ति, गदॆ, खड्ग मत्तु धनुस्सन्नु कॆळगिट्टु कुबेरनिगॆ नमस्करिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा तु वचनं धनदेन प्रभाषितम्।  
@@ -723,6 +835,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ शरण्य धनाद्यक्ष कुबेरनु शरणागतनाद भीमनिगॆ हेळिदनु: “शत्रुगळ मानभंग माडु मत्तु सुहृदयर आनंदवन्नु हॆच्चिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीद् धनाध्यक्षः शरण्यः शरणागतम्।  
@@ -751,6 +868,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And that giver of protection, the lord of treasures, seeing him prostrate, said, 'Be thou the destroyer of the pride of foes, and the enhancer of the delight of friends. And ye oppressors of enemies, do ye live in our romantic region. The Yakshas will not cross your desires.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुतापनरे! ई सुंदर मनॆगळल्लि वासिसि. भरतर्षभरे! यक्षरु निम्म कामनॆगळन्नु पूरैसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -783,6 +905,11 @@ And that giver of protection, the lord of treasures, seeing him prostrate, said,
 Gudakesa, after having acquired mastery over weapons, will come back soon. Bidden adieu by Maghavat himself, Dhananjaya will join you.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शीघ्रदल्लिये आ पुरुषर्षभ गुडाकेश धनंजय अर्जुननु अस्त्रगळन्नु कलितु, साक्षात् मघवत इंद्रनिंद बीळ्कॊंडु बंदु सेरुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शीघ्रमेव गुडाकेशः कृतास्त्रः पुनरेष्यति।  
@@ -811,6 +938,11 @@ Gudakesa, after having acquired mastery over weapons, will come back soon. Bidde
 <details><summary>Ganguli</summary>
 
 "Having thus instructed Yudhishthira of excellent deeds, the lord of the Guhyakas, vanished from that best of mountains.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति उत्तमकर्मि युधिष्ठिरनिगॆ उपदेशगळन्नित्तु आ गुह्यकाधिप कुबेरनु पर्वतगळल्लि अंतर्धाननादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -849,6 +981,11 @@ Gudakesa, after having acquired mastery over weapons, will come back soon. Bidde
 And thousands upon thousands of Yakshas, and Rakshasas followed him in vehicles spread over with checkered cushions, and decorated with various jewels.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु सहस्रारु यक्षरू राक्षसरू नाना रत्नगळिंद सिंगरिसल्पट्ट रथसंकुलगळन्नेरि हिंबालिसि होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं परिस्तोमसंकीर्णैर्नानारत्नविभूषितैः ।  
@@ -877,6 +1014,11 @@ And thousands upon thousands of Yakshas, and Rakshasas followed him in vehicles 
 <details><summary>Ganguli</summary>
 
 And as the horses proceeded towards the abode of Kuvera, a noise arose as of birds flying in the air.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुबेरन मनॆगॆ होगुव ऐरावतद दारियल्लि होगुत्तिरुव परमाश्वगळु पक्षिगळंतॆ शब्धमाडुत्ता सागिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -909,6 +1051,11 @@ And as the horses proceeded towards the abode of Kuvera, a noise arose as of bir
 And the chargers of the lord of treasures speedily coursed through the sky as if drawing forward the firmament, and devouring the air.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनाधिपति कुबेरन आ कुदुरॆगळु ऒंदु सालिनल्लि आकाशवन्नेरि मिंचिनंतॆ प्रकाशिसुत्ता गाळियन्नु एरि सागिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते जग्मुस्तूर्णमाकाशं धनाधिपतिवाजिनः ।  
@@ -932,6 +1079,11 @@ And the chargers of the lord of treasures speedily coursed through the sky as if
 <details><summary>Ganguli</summary>
 
 "Then at the command of the lord of wealth, the dead bodies of the Rakshasas were removed from the summit of the mountain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर धनाधिपति कुबेरन आज्ञॆयंतॆ सावन्नप्पिद्द आ राक्षसर शरीरगळन्नु ऎळॆदु पर्वतगळ मेलॆ हाकलायितु. मणिमतनॊंदिगॆ अवरॆल्लरिगू धीमंत अगस्त्यमुनिय शापकालवु प्राप्तवागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -972,6 +1124,11 @@ And the chargers of the lord of treasures speedily coursed through the sky as if
 As the intelligent Agastya had fixed this period as the limit of (the duration of) his curse, so being slain in conflict, the Rakshasas were freed from the imprecation. And being honoured by the Rakshasas, the Pandavas for several nights dwelt pleasantly in those habitations."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म पांडवरु अल्लिय मनॆगळल्लि ऎल्ल राक्षसरिंद पूजितरागि सुखदिंद निर्भीतरागि रात्रियन्नु कळॆदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां हि शापकालः स कृतोऽगस्त्येन धीमता।  
@@ -983,6 +1140,11 @@ As the intelligent Agastya had fixed this period as the limit of (the duration o
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 बुद्धिमान् अगस्त्यने यक्षोंके लिये शापकी वही अवधि निश्चित की थी। जब वे युद्धमें मारे गये तब उनके शापका अन्त हो गया। महामना पाण्डव अपने उन आश्रमोंमें सम्पूर्ण राक्षसोंसे पूजित एवं उद्वेगशून्य होकर सुखसे रात्रि व्यतीत करने लगे॥३७-३८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि यक्षयुद्धपर्वदल्लि कुबेरवाक्यदल्लि नूराऐवत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

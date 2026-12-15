@@ -14,6 +14,11 @@ title_full = "281 रावण और सीताका संवाद"
 
 रावण और सीताका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+रावणनु अशोकवनक्कॆ बंदु सीतॆय मनवॊलिसलु प्रयत्निसुवुदु (1-16). आग सीतॆयु ऒंदु हुल्लुकड्डियन्नु मध्यमाडिकॊंडु अवनन्नु हीयाळिसि तिरस्करिसलु (17-25) रावणनु ऎच्चरिसि हॊरटु होदुदु (26-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,13 @@ title_full = "281 रावण और सीताका संवाद"
 <details><summary>Ganguli</summary>
 
 "Markandeya said, 'And while the chaste Sita was dwelling there afflicted with melancholy and grief on account of her lord, attired in mean garb, with but a single jewel (on the marital thread on her wrist), and incessantly weeping, seated on a stone, and waited upon by Rakshasa women, Ravana, afflicted by the shafts of the god of desire, came to her and approached her presence. And inflamed by desire, that conquerer in battle of the gods, the Danavas, the Gandharvas, the Yakshas, and the Kimpurushas, attired in celestial robes and possessing handsome features, decked with jewelled earrings and wearing a beautiful garland and crown, entered the Asoka woods, like an embodiment of the vernal season.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “आग पतिगागि शोकपरळागिद्द दीनळागिद्द, मलिन वस्त्र, मत्तु उळिद मणि अलंकारगळन्नु तॊट्टिद्द, अळुत्तिद्द, राक्षसियरिंद उपासनॆगॊळ्ळुत्तिद्द, कल्लुबंडॆय मेलॆ कुळितुकॊंडिद्द पतिव्रतॆयन्नु नोडलु कामबाणार्त रावणनु हॊरटनु.
+
+देव, दानव, गंधर्व, यक्ष, किंपुरुषरिंद युद्धदल्लि अजेयनागिद्द आ कंदर्प मोहितनु अशोकवनक्कॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -80,6 +92,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दिव्यांबरगळन्नु धरिसि, हॊळॆयुत्तिरुव मणिकुंडलगळन्नु धरिसि, बण्णबण्णद मालॆ-मुकुटगळन्नु धरिसिद्द आ श्रीमाननु वसंतने मूर्तिमत्तागि बंदंतॆ तोरुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्याम्बरधरः श्रीमान् सुमृष्टमणिकुण्डलः ।  
@@ -111,6 +128,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 And dressed with care, Ravana looked like the Kalpa tree in Indra's garden.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जाग्रतॆयिंद अलंकरिसिकॊंडिद्द अवनु कल्पवृक्षदंतॆ तोरुत्तिद्दनु. सुंदरवागि अलंकरिसिकॊंडिद्दरू अवनु श्मशानदल्लिरुव अश्वत्थवृक्षदंतॆ भयंकरनागि तोरुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कल्पवृक्षसदृशो यत्नादपि विभूषितः।  
@@ -137,6 +159,11 @@ And dressed with care, Ravana looked like the Kalpa tree in Indra's garden.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ तनुमध्यमॆय समीपदल्लि आ रजनीचरनु रोहिणिय समेतनाद शनैश्चर ग्रहदंतॆ कंडुबंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तस्यास्तनुमध्यायाः समीपे रजनीचरः।  
@@ -160,6 +187,11 @@ And dressed with care, Ravana looked like the Kalpa tree in Indra's garden.
 <details><summary>Ganguli</summary>
 
 But though adorned with every embellishment, that inspired her only with awe, like a beautified banian in the midst of a cemetery.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुष्पकेतुविन शरदिंद हॊडॆयल्पट्ट अवनु आ हॆदरिद पारिवाळदंतॆ नडुगुत्तिरुव बालॆ सुश्रोणियन्नु करॆदु हीगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -192,6 +224,11 @@ But though adorned with every embellishment, that inspired her only with awe, li
 And that night wanderer, having approached the presence of that slender-waisted lady, looked like the planet Saturn in the presence of Rohini.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“सीते! नीनु निन्न पतियमेलॆ साकष्टु अनुग्रहवन्नु ईगागले माडिद्दीयॆ. ईग नन्न मेलॆ करुणॆतोरु. तन्वंगी! निन्नन्नु सिंगरिसलागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सीते पर्याप्तमेतावत् कृतो भर्तुरनुग्रहः।  
@@ -216,6 +253,11 @@ And that night wanderer, having approached the presence of that slender-waisted 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वरारोहे! महाबॆलॆय आभरण वस्त्रगळन्नु धरिसि नन्नन्नु प्रीतिसु. वरवर्णिनी! नन्न ऎल्ल नारियरल्लि उत्तमळागु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -244,6 +286,11 @@ And smitten with the shafts of the god of the flowery emblem he accosted that fa
 And, O thou of the most beautiful complexion, attired in costly robes and ornaments, take thou the first place among all the women of my household. Many are the daughters of the celestials and also the Gandharvas that I possess! I am lord also of many Danava and Daitya ladies!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्नल्लि देवकन्यॆयरिद्दारॆ मत्तु राजर्षिगळ अंगनॆयरू इद्दारॆ. दानवकन्यॆयरू, दैत्यर मक्कळू इद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सन्ति मे देवकन्याश्च गन्धर्वाणां च योषितः।  
@@ -267,6 +314,11 @@ And, O thou of the most beautiful complexion, attired in costly robes and orname
 <details><summary>Ganguli</summary>
 
 One hundred and forty millions of Pisachas, twice as many man-eating Rakshasa of terrible deed, and thrice as many Yaksha do my bidding!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हदिनाल्कु कोटि पिशाचिगळु, मत्तु अदक्कू ऎरडु पट्टु भीमकर्मि, मनुष्यरन्नु तिन्नुव राक्षसरु नन्न मातिगॆ निंतिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -294,6 +346,11 @@ One hundred and forty millions of Pisachas, twice as many man-eating Rakshasa of
 Some of these are under the sway of my brother who is the lord of all treasures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदक्कू मूरुपट्टु यक्षरु नन्न मातिनंतॆ माडुववरिद्दारॆ. अवरल्लि कॆलवरु नन्न अण्ण धनाध्यक्षन आश्रयदल्लिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मे त्रिगुणा यक्षा ये मद्वचनकारिणः।  
@@ -317,6 +374,11 @@ Some of these are under the sway of my brother who is the lord of all treasures.
 <details><summary>Ganguli</summary>
 
 In my drinking hall, O excellent lady of beautiful thighs, Gandharvas and Apsaras wait on me as they do on my brother!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भद्रे! वामोरु! नानु पानीयक्कॆंदु होदाग गंधर्वरू अप्सरॆयरू सदा अण्णनन्नु हेगो हागॆ नन्नन्नू कायुत्तिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -344,6 +406,11 @@ In my drinking hall, O excellent lady of beautiful thighs, Gandharvas and Apsara
 I am, again, the son of that regenerate Rishi Visravas himself of high ascetic merit. I am renowned, again, as the fifth Regent of the Universe!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु मुनि विप्रर्षि साक्षाद् विश्रवसुविन मगनू कूड हौदु. नानु ऐदनॆय लोकपालनॆंदू प्रतिथनागि यशस्वियागिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रोऽहमपि विप्रर्षेः साक्षाद् विश्रवसो मुनेः।  
@@ -369,6 +436,11 @@ I am, again, the son of that regenerate Rishi Visravas himself of high ascetic m
 And, O beautiful lady, of food and edibles and drinks of the very best kind, I have as much as the Lord himself of the celestials! Let all thy troubles consequent on a life in the woods cease!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भामिनि! त्रिदशेशन कडॆ इद्दंतॆ नन्नल्लियू दिव्य भक्ष-भोज्यगळु मत्तु विविध पानीयगळिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्यानि भक्ष्यभोज्यानि पानानि विविधानि च।  
@@ -392,6 +464,11 @@ And, O beautiful lady, of food and edibles and drinks of the very best kind, I h
 <details><summary>Ganguli</summary>
 
 O thou of fair hips, be my Queen, as Mandodari herself!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वनवासदल्लिन निन्न दुष्कृत कर्मगळु क्षीणिसलि. सुश्रोणि! मंडोदरियंतॆ नन्न भार्यॆयागु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -420,6 +497,11 @@ O thou of fair hips, be my Queen, as Mandodari herself!'
 <details><summary>Ganguli</summary>
 
 Thus addressed by him, the beautiful princess of Videha, turning away and regarding him as something less than a straw, replied unto that wanderer of the night. And at that time the princess of Videha, that girl of beautiful hips, had her deep and compact bosom copiously drenched by her inauspicious tears shed ceaselessly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु ई मातुगळन्नाडलु आ शुभाननॆयु ऒंदु हुल्लुकड्डियन्नु मध्यमाडिकॊंडु आ निशाचरनिगॆ हेळिदळु. पतियन्ने देवतॆयॆंदु तिळिदिद्द वैदेहियु तन्न सुंदर तॊडॆगळन्नु स्तनगळ मेलिंद बीळुत्तिरुव कण्णीरिनिंद तोयिसुत्ता आ क्षुद्रनिगॆ ई मातुगळन्नाडिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -457,6 +539,11 @@ Thus addressed by him, the beautiful princess of Videha, turning away and regard
 <details><summary>Ganguli</summary>
 
 And she who regarded her husband as her god, answered that mean wretch, saying, 'By sheer ill-luck it is, O king of the Rakshasas, that I am obliged to hear such words of grievous import spoken by thee! Blessed be thou, O Rakshasa fond of sensual pleasures, let thy heart be withdrawn from me!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“राक्षसेश्वर! अभाग्यॆयाद नानु ई तरहद विशादयुक्त निराशॆय मातुगळन्नु केळिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -498,6 +585,11 @@ And she who regarded her husband as her god, answered that mean wretch, saying, 
 I am the wife of another, ever devoted to my husband, and, therefore, incapable of being possessed by thee!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इष्टॊंदु सुखपडुत्तिरुव निनगॆ मंगळवागलि. ई आसॆयन्नु निन्न मनस्सिनिंद तॆगॆदुहाकु. पतिव्रतॆयाद नानु इन्नॊब्बन पत्नि. निनगॆ दॊरॆयदवळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परदारास्म्यलभ्या च सततं च पतिव्रता।  
@@ -533,6 +625,13 @@ I am the wife of another, ever devoted to my husband, and, therefore, incapable 
 A helpless human being that I am, I cannot be a fit wife for thee! What joy can be thine by using violence towards an unwilling woman? Thy father is a wise Brahmana, born of Brahma and equal unto that Lord himself of the creation! Why dost thou not, therefore, thyself being equal to a Regent of the Universe, observe virtue?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृपण मानुषियाद नानु निन्न पत्नियागलु तक्कवळल्ल. विवशळागिरुववळन्नु बलात्करिसि नीनु याव प्रीतियन्नु पडॆयुत्तीये?
+
+निन्न तंदॆयु ब्रह्मयोनियल्लि जनिसि प्रजापतिय समनाद विप्रनु. लोकपालकन समनाद नीने हेगॆ धर्मवन्नु पालिसुवुदिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विवशां धर्षयित्वा च कां त्वं प्रीतिमवाप्स्यसि।  
@@ -557,6 +656,11 @@ A helpless human being that I am, I cannot be a fit wife for thee! What joy can 
 <details><summary>Ganguli</summary>
 
 Disgracing thy brother, that king of the Yakshas, that adorable one who is the friend of Maheswara himself, that lord of treasures, how is it that thou feelest no shame?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न अण्ण राजराज महेश्वर सख प्रभू धनेश्वरन हॆसरन्नु तॆगॆदुकॊळ्ळलु निनगॆ नाचिकॆयागुवुदिल्लवे?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -591,6 +695,11 @@ Disgracing thy brother, that king of the Yakshas, that adorable one who is the f
 Having said these words, Sita began to weep, her bosom shivering in agitation, and covering her neck and face with her garments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि मॊलॆगळु कंपिसुत्तिरलु अवळु अळतॊडगिदळु मत्तु आ तन्वंगियु तन्न तलॆयन्नु तग्गिसि मुखवन्नु सॆरगिनिंद मुच्चिकॊंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा प्रारुदत् सीता कम्पयन्ती पयोधरौ ॥ २४ ॥  
@@ -620,6 +729,11 @@ Having said these words, Sita began to weep, her bosom shivering in agitation, a
 <details><summary>Ganguli</summary>
 
 And the long and well-knit braid, black and glossy, falling from the head of the weeping lady, looked like a black snake.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अळुत्तिरुव आ भामिनिय तलॆय दीर्घवाद चॆन्नागि हॆणॆद, उद्दवाद कप्पु जडॆयु हाविनंतॆ तोरितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -660,6 +774,13 @@ And the long and well-knit braid, black and glossy, falling from the head of the
 And hearing these cruel words uttered by Sita, the foolish Ravana, although thus rejected, addressed Sita once more, saying, 'O lady, let the god having the Makara for his emblem burn me sorely.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सीतॆयु हेळिद तुंबा निष्टुरवाद आ मातुगळन्नु केळि रावणनु तिरस्करिसल्पट्टरू दुर्बुद्धियिंद पुनः हीगॆ हेळिदनु:
+
+“सीतॆ! सुश्रोणी! चारुहासिनी! मकरध्वजनु नन्न कामवन्नु अंगगळन्नु सुट्टरू बयसदिरुव निन्नन्नु कूडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा तद् रावणो वाक्यं सीतयोक्तं सुनिष्ठुरम् ॥ २६ ॥  
@@ -695,6 +816,11 @@ And hearing these cruel words uttered by Sita, the foolish Ravana, although thus
 I will, however, on no account, O thou of sweet smiles and beautiful hips, approach thee, as thou art unwilling!
 
 What can I do to thee that still feelest a regard for Rama who is only a human being and, therefore, our food?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नू नीनु नम्म आहारभूतनाद मानुष रामनन्ने बयसुत्तीयॆ ऎंदरॆ नानु एनु माडबल्लॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -734,6 +860,11 @@ What can I do to thee that still feelest a regard for Rama who is only a human b
 Having said those words unto that lady of faultless features, the king of the Rakshasa made himself invisible then and there and went away to the place he liked.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनवद्यांगिगॆ हीगॆ हेळि आ राक्षसगणेश्वरनु अल्लिये अंतर्धाननागि तनगिष्टवाद दिक्किनल्लि हॊरटु होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा तामनिन्द्याङ्गीं स राक्षसमहेश्वरः।  
@@ -759,6 +890,11 @@ Having said those words unto that lady of faultless features, the king of the Ra
 And Sita, surrounded by those Rakshasa women, and treated with tenderness by Trijata, continued to dwell there in grief."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शोककर्शितळाद राक्षसियरिंद परिवृतळाद वैदेहियु त्रिजटॆयिंद सेविसल्पट्टु अल्लिये इद्दळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राक्षसीभिः परिवृता वैदेही शोककर्शिता।  
@@ -768,6 +904,11 @@ And Sita, surrounded by those Rakshasa women, and treated with tenderness by Tri
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इधर शोकसे दुबली हुई सीता राक्षसियोंसे घिरकर त्रिजटासे सुसेवित हो अशोकवाटिकामें ही रहने लगीं॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि द्रौपदीहरण पर्वदल्लि रामोपाख्यानदल्लि सीतारावणसंवाददल्लि इन्नूराअरवत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "216 स्वप्न और सुपुप्ति-अवस�
 
 स्वप्न और सुषुप्ति-अवस्थामें मनकी स्थिति तथा गुणातीत ब्रह्मकी प्राप्तिका उपाय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+स्वप्न-सुषुप्तिगळल्लि मनस्सिन स्थिति; गुणातीत ब्रह्मप्राप्तिगॆ उपाय (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,13 @@ title_full = "216 स्वप्न और सुपुप्ति-अवस�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'The yogin who wishes to always practise sinless Brahmacharya and who is impressed with the faults attaching to dreams should, with his whole heart, seek to abandon sleep.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गुरुवु हेळिदनु: “सदा निष्कल्मष ब्रह्मचर्यवन्नु आचरिसलु इच्छिसुववनु स्वप्नदोषगळन्नु अवेक्षिसि सर्वप्रकारगळिंदलू निद्रॆयन्नु त्यजिसबेकु. [^bmr_12_209_209_1]
+
+[^bmr_12_209_209_1]: भीष्म उवाच।   (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +71,13 @@ _भीष्मजी कहते हैं—_ राजन्! सदा न
 In dreams, the embodied soul, affected by the attributes of Passion and Darkness, seems to become possessed of another body and move and act influenced by desire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वप्नसमयदल्लि प्रायशः रजोगुण तमोगुणगळु जीववन्नु आवेशिसुत्तवॆ. कामनायुक्तनागि अवनु इन्नॊंदु शरीरवन्नु पडॆदुकॊंडिरुवनो ऎन्नुवंतॆ संचरिसुत्तानॆ. [^bmr_12_209_209_2]
+
+[^bmr_12_209_209_2]: स्पृहः (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वप्ने हि रजसा देही तमसा चाभिभूयते।  
@@ -79,6 +98,11 @@ In dreams, the embodied soul, affected by the attributes of Passion and Darkness
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ज्ञानाभ्यासक्कागि मत्तु अनंतर जिज्ञासॆगागि जागृतनागिरबेकु. विज्ञानवु अभिव्यक्तगॊंडाग सदा रात्रियल्लि जागृतनागिये इरबेकागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानाभ्यासाज्जागरणं जिज्ञासार्थमनन्तरम् ।  
@@ -98,6 +122,11 @@ In dreams, the embodied soul, affected by the attributes of Passion and Darkness
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वप्नदल्लि काणुव विषयगळु यावुवु ऎंब प्रश्नॆयु इल्लि हुट्टिकॊळ्ळुत्तदॆ. इंद्रियगळु मनस्सिनल्लि लीनवागिरुवाग आ देहदल्लिद्द जीववु इन्नॊंदु देहवन्नु पडॆदुकॊंडंतॆ वर्तिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -122,6 +151,11 @@ In dreams, the embodied soul, affected by the attributes of Passion and Darkness
 <details><summary>Ganguli</summary>
 
 In consequence of application for the acquisition of knowledge and of continued reflection and recapitulation, the yogin remains always awake. Indeed, the yogin can keep himself continually awake by devoting himself to knowledge. On this topic it has been asked what is this state in which the embodied creature thinks himself surrounded by and engaged in objects and acts? True it is that the embodied being, with its senses really suspended, still thinks itself to be possessed of body with all the senses of knowledge and of action. As regards the question started, it is said that that master of yoga, named Hari, comprehends truly how it happens. The great Rishis say that the explanation offered by Hari is correct and consistent with reason. The learned say that it is in consequence of the senses being worn out with fatigue, dreams are experienced by all creatures. (Though the senses are suspended) the mind, however, never disappears (or becomes inactive) and hence arise dreams.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदु हेगागुत्तदॆ ऎन्नुवुदन्नु योगेश्वर हरियॊब्बने तिळिदुकॊंडिद्दानॆ ऎंदु हेळुत्तारॆ. अवनु हेळिद्दन्ने महर्षिगळु अर्थपूर्णवागि वर्णिसिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -155,6 +189,11 @@ In consequence of application for the acquisition of knowledge and of continued 
 This is said by all to be their noted cause.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळु आयासगॊंडाग ऎल्लरू स्वप्नवन्नु काणुत्तारॆ ऎंदु विद्वांसरु हेळुत्तारॆ. आदरॆ मनस्सु आयासगॊंडिरुवुदिल्ल. तन्नल्लडगिरुव इंद्रियगळ विषयवन्नु मनस्सॊंदे अनुभविसुत्तिरुत्तदॆ. इदे स्वप्नक्कॆ कारण ऎंदु निदर्शिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणां श्रमात् स्वप्नमाहुः सर्वगतं बुधाः।  
@@ -174,6 +213,11 @@ This is said by all to be their noted cause.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु जाग्रतनागि कार्यांतरदल्लि उत्कटवागि आसक्तनागिद्दाग अवन मनोरथगळु फलिसिदंतॆ मनस्सिगॆ हेगॆ कंडुबरुवुदो हागॆ स्वप्नावस्थॆयल्लि इंद्रियगळ विषयानुभववु मनस्सिगागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +242,13 @@ This is said by all to be their noted cause.
 <details><summary>Ganguli</summary>
 
 As the imaginings of a person that is awake and engaged in acts, are due only to the creative power of the mind, after the same manner the impressions in a dream appertain only to the mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कामात्म मनस्सु असंख्य संसारगळ अनुभववन्नु हॊंदिरुत्तदॆ. मनस्सिनल्लि अडगिरुव आ सर्ववन्नू ऒळगिरुव पुरुषश्रेष्ठनु तिळिदिरुत्तानॆ. [^bmr_12_209_209_3]
+
+[^bmr_12_209_209_3]: संस्काराणामसंख्यानं (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -231,6 +282,11 @@ As the imaginings of a person that is awake and engaged in acts, are due only to
 A person with desire and attachment obtains those imaginings (in dreams) based upon the impressions of countless lives in the past. Nothing that impresses the mind once is ever lost, and the Soul being cognisant of all those impressions causes them to come forth from obscurity. Whichever among the three attributes of Goodness, Passion, and Darkness is brought about by the influence of past acts and by whichever amongst them the mind is affected for the time being in whatever way, the elements (in their subtile forms) display or indicate accordingly (in the way of images). After images have thus been produced, the particular attribute of Goodness or Passion or Darkness that may have been brought by past act rises in the mind and conduces to its last result, viz., happiness or misery.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वप्नावस्थॆयल्लि आ कर्मगळु मत्तु अवुगळ गुणगळु अरिवॆगॆ बरुत्तवॆ मत्तु काणिसिकॊळ्ळुत्तवॆ. मनस्सु यावरीतियल्लि हेगॆ अवुगळन्नु अनुभविसित्तो अदन्नु मनस्सु मॆलकुहाकुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणानामपि यद्येतत् कर्मणा चाप्युपस्थितम्।  
@@ -257,6 +313,11 @@ A person with desire and attachment obtains those imaginings (in dreams) based u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग अनंत कर्मगळ फलरूपद राजस-तामस-सात्त्विक गुणगळु काणिसिकॊळ्ळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तमुपसर्पन्ति गुणा राजसतामसाः ।  
@@ -282,6 +343,11 @@ A person with desire and attachment obtains those imaginings (in dreams) based u
 Those images having wind, bile, and phlegm for their chief causes, which men apprehend through ignorance and in consequence of propensities fraught with Passion and Darkness, cannot, it has been said, be easily discarded.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वात-पित्त-कफगळन्नु उत्तेजिसुव दृश्यगळु काणुत्तवॆ. रजोगुण-तमोगुणगळ भावगळन्नु तप्पिसिकॊळ्ळुवुदु कष्ट ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पश्यन्त्यसम्बुद्ध्या वातपित्तकफोत्तरान् ।  
@@ -301,6 +367,11 @@ Those images having wind, bile, and phlegm for their chief causes, which men app
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळु प्रसन्नगॊंडिद्दरू मनस्सु संकल्पिसुत्तिरुत्तदॆ. स्वप्नगळल्लि मनस्सु तन्नदे दृष्टियिंद इवुगळन्नु अनुभविसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -335,6 +406,15 @@ Whatever objects again a person perceives in the mind (while wakeful) through th
 This is due to the nature of the Soul. The Soul should be comprehended. All the elements and the objects they compose exist in the Soul. In the state called dreamless slumber (sushupti), the manifest human body which, of course, is the door of dreams, disappears in the mind. Occupying the body the mind enters the soul which is manifest and upon which all existent and non-existent things depend, and becomes transformed into a wakeful witness with certainty of apprehension.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळल्लियू मनस्सु व्यापकवागिरुत्तदॆ मत्तु तडॆयिल्लदे नडॆयुत्तिरुत्तदॆ. स्वप्नदर्शनद द्वारवागिरुव स्थूल देहवु सुषुप्ति अवस्थॆयल्लि मनस्सिनल्लि लीनवागुत्तदॆ. [^bmr_12_209_209_4] [^bmr_12_209_209_5]
+
+[^bmr_12_209_209_4]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: आत्मप्रभावात्तद्विद्यात्सर्वा ह्यात्मनि देवताः।   (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_12_209_209_5]: मानुषम्।   (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यापकं सर्वभूतेषु वर्ततेऽप्रतिघं मनः।  
@@ -355,6 +435,11 @@ This is due to the nature of the Soul. The Soul should be comprehended. All the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदे देहवन्नाश्रयिसि मनस्सु अव्यक्त सदसत्स्वरूप मत्तु साक्षीभूत आत्मनन्नु प्राप्तगॊळ्ळुत्तदॆ. आ आत्मवु सर्वभूतगळ आत्मस्वरूपनु. ज्ञानियु अदन्नु अध्यात्मगुणयुक्तनॆंदु तिळिदिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -382,6 +467,11 @@ This is due to the nature of the Soul. The Soul should be comprehended. All the 
 Thus dwelling in pure Consciousness which is the soul of all things; it is regarded by the learned as transcending both Consciousness and all things in the universe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनस्सिन मूलक संकल्पमात्रदिंदले ईश्वरीय गुणगळन्नु पडॆयलु इच्छिसुव योगियु आ आत्मप्रसादवन्नु पडॆदुकॊळ्ळुत्तानॆ; एकॆंदरॆ संपूर्ण देवतॆगळू आत्मनल्लिये स्थितवागिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लिप्सेत मनसा यश्च संकल्पादैश्वरं गुणम्।  
@@ -405,6 +495,11 @@ Thus dwelling in pure Consciousness which is the soul of all things; it is regar
 <details><summary>Ganguli</summary>
 
 That yogin who in consequence of desire covets any of the divine attributes (of Knowledge or Renunciation, etc.) should regard a pure mind to be identical with the object of his desire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ तपसायुक्त मनस्सु अज्ञानांधकारद मेलॆद्दु सूर्यनंतॆ ज्ञानमय प्रकाशदिंद प्रकाशितगॊळ्ळुत्तदॆ. जीवात्मनु मूरू लोकगळ कारणभूत ब्रह्मने आगिद्दानॆ. अज्ञानवु निवृत्तियाद नंतर अवनु महेश्वर रूपदल्लि प्रतिष्ठितनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -438,6 +533,11 @@ That yogin who in consequence of desire covets any of the divine attributes (of 
 All things rest in a pure mind or soul. This is the result attained to by one who is engaged in penances. That yogin, however, who has crossed Darkness or ignorance, becomes possessed of transcending effulgence. When darkness or ignorance has been transcended, the embodied Soul becomes Supreme Brahma, the cause of the universe. The deities have penances and Vedic rites.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु तपस्सन्ने आश्रयिसिरुवरु मत्तु असुररु तपस्सिगॆ विघ्नवन्नुंटुमाडुव दंभ, दर्पादि तमोगुणवन्नु अनुसरिसुत्तारॆ. आदरॆ ब्रह्मतत्त्ववु देवतॆगळु मत्तु असुररु इब्बरिगू तोरदंतिदॆ. तत्त्वज्ञरु इदन्नु ज्ञानस्वरूप ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपो ह्यधिष्ठितं देवैस्तपोघ्नमसुरैस्तमः ।  
@@ -465,6 +565,11 @@ Darkness (or pride and cruelty), which is destructive of the former, has been ad
 It should be known that the qualities of Goodness, Passion and Darkness belong to the deities and the Asuras. Goodness is the attribute of the deities; while the two others belong to the Asuras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्त्व, रज, तमोगुणगळन्नु देवासुरर गुणगळॆंदु तिळिदिद्दारॆ. सत्त्ववु देवगुण मत्तु उळिदॆरडु असुरी गुणगळॆंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्त्वं रजस्तमश्चेति देवासुरगुणान् विदुः।  
@@ -488,6 +593,13 @@ It should be known that the qualities of Goodness, Passion and Darkness belong t
 <details><summary>Ganguli</summary>
 
 Brahma transcends all those attributes. It is pure Knowledge. It is Deathlessness. It is pure effulgence. It is undeteriorating. Those persons of cleansed souls who know Brahma attain to the highest end.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मवु ई मूरु गुणगळिगू अतीतवादुदु. अक्षर, अमृत, स्वयंप्रकाशित मत्तु वेद्यवु. शुद्ध अंतःकरणद महात्मरु इदन्नु तिळिदु परम गतियन्नु हॊंदुत्तारॆ. [^bmr_12_209_209_6]
+
+[^bmr_12_209_209_6]: ्ञानममृतं (गीता प्रॆस्/भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -515,6 +627,11 @@ Brahma transcends all those attributes. It is pure Knowledge. It is Deathlessnes
 One having knowledge for one's eye can say this much with the aid of reason and analogy. Brahma which is indestructible can be comprehended by only withdrawing the senses and the mind (from external objects into the soul itself).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ज्ञानद कण्णुळ्ळवरे ब्रह्मद विषयदल्लि युक्तिसहित  मातनाडलु शक्यरु. मनस्सु मत्तु इंद्रियगळन्नु विषयगळिंद हिंतॆगॆदुकॊंडु अव्यक्त ब्रह्मवन्नु तिळियलु शक्यविदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हेतुमच्छक्यमाख्यातुमेतावज्ज्ञानचक्षुषा ।  
@@ -524,6 +641,11 @@ One having knowledge for one's eye can say this much with the aid of reason and 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानमयी दृष्टि रखनेवाले महापुरुष ही ब्रह्मके विषयमें युक्तिसंगत बात कह सकते हैं अथवा मन और इन्द्रियोंको विषयोंकी ओरसे हटाकर एकाग्रचित्त हो चिन्तन करनेसे भी ब्रह्मका साक्षात्कार हो सकता है॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि वार्ष्णेयाध्यात्मकथन ऎन्नुव इन्नूराऒंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

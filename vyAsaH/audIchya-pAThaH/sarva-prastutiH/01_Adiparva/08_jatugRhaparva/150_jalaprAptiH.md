@@ -22,6 +22,11 @@ title_full = "150 माता कुन्तीके लिये भीम�
 
 माता कुन्तीके लिये भीमसेनका जल ले आना, माता और भाइयोंको भूमिपर सोये देखकर भीमका विषाद एवं दुर्योधनके प्रति क्रोध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वेगदिंद होगि भीमनु काडन्नु सेरलु, अल्लि ऒंदु मरदडियल्लि बायारि बळलिद तायि सहोदररन्नु इळिसि नीरु तरलु होगुवुदु (1-12). मरळि बंदाग अल्लि नॆलद मेलॆ मलगि निद्रिसुत्तिद्द तन्नवरन्नु नोडि भीमनु विलपिसुवुदु, कावलु निल्लुवुदु (13-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "150 माता कुन्तीके लिये भीम�
 <details><summary>Ganguli</summary>
 
 (Jatugriha Parva continued)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! आ विक्रमनु वेगवागि होगुत्तिरलागि अवन तॊडॆगळ वेगदिंद आषाढ मत्तु ज्येष्ठ मासगळ प्रारंभदल्लि कंडुबरुव भिरुगाळियंतॆ गाळियॆद्दितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -101,6 +111,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said," As the mighty Bhima proceeded, the whole forest with its trees and their branches seemed to tremble, in consequence of their clash with his breast.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हूवु हण्णुगळन्नु हॊंदिद्द मरगळन्नु तुळिदु हाकिदनु मत्तु अवन दारिय बळियल्लि बॆळॆदिद्द गिड-गंटिगळन्नु इल्लदंतॆ माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -175,6 +190,11 @@ The motion of his thighs raised a wind like unto that which blows during the mon
 Indeed, so great was the force with which Bhima endued with the speed of Garuda or of Marut (the god of wind), proceeded that the Pandavas seemed to faint in consequence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ मरगळन्नु उरुळिसि बीळिसुत्ता अति वेगदल्लि अवनु होदनु. अवन वेगदिंद पांडवरु मूर्छितरादंतादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छतस्तस्य वेगेन तार्क्ष्यमारुतरंहसः ।  
@@ -198,6 +218,11 @@ Indeed, so great was the force with which Bhima endued with the speed of Garuda 
 <details><summary>Ganguli</summary>
 
 Frequently swimming across streams difficult of being crossed, the Pandavas disguised themselves on their way from fear of the sons of Dhritarashtra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दूर दूरदल्लि दडगळन्नु हॊंदिरुव हलवारु नदिगळन्नु तम्म भुजगळन्ने दोणियन्नागि माडिकॊंडु दाटिदरु. मत्तु दारियल्लि धार्तराष्ट्रन भयदिंद वेषवन्नु बदलायिसिकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -229,6 +254,11 @@ Frequently swimming across streams difficult of being crossed, the Pandavas disg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुष्करवादगलॆल्ला सुकुमारी यशस्विनी तायियन्नु मात्र तन्न बॆन्न मेलॆ ऎत्तिकॊंडु दड मत्तु गुड्डबॆट्टगळन्नु एरुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -266,6 +296,11 @@ Frequently swimming across streams difficult of being crossed, the Pandavas disg
 And Bhima carried on his shoulder his illustrious mother of delicate sensibilities along the uneven banks of rivers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सायंकालवागुत्तिद्दंतॆ भरतर्षभरु गड्डॆगॆणसुगळु, फलगळु मत्तु नीरिन अभाववागिद्द क्रूर पक्षिमृगगळिंद कूडिद घोर वनवॊंदर समीप तलुपिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अगमच्च वनोद्देशमल्पमूलफलोदकम् ।  
@@ -289,6 +324,11 @@ And Bhima carried on his shoulder his illustrious mother of delicate sensibiliti
 <details><summary>Ganguli</summary>
 
 Towards the evening, O bull of Bharata's race, Bhima (bearing his brothers and mother on his back) reached a terrible forest where fruits and roots and water were scarce and which resounded with the terrible cries of birds and beasts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+घोर कत्तलॆयु आवरिसुत्तिद्दंतॆ मृगपक्षिगळु दारुणरागि कंडवु; अकालिकवाद भिरुगाळियिंद सर्व दिक्कुगळू काणदंतादवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -350,6 +390,11 @@ Towards the evening, O bull of Bharata's race, Bhima (bearing his brothers and m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आयास, बायारिकॆ मत्तु निद्दॆयु आ कौरवरन्नु पीडिसितु मत्तु इन्नु मुंदुवरियलु अवरिगॆ असाध्यवॆनिसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +497,11 @@ Hearing these words, Bhima's heart, from affection for his mother, was warmed by
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग भीमनु आ घोर वनवन्नु प्रवेशिसि विशाल एकांतप्रदेशदल्लि विपुल नॆरळन्नु नीडुत्तिद्द रमणीय न्यग्रोध वृक्षवन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भीमो वनं घोरं प्रविश्य विजनं महत्।  
@@ -477,6 +527,11 @@ Hearing these words, Bhima's heart, from affection for his mother, was warmed by
 Then Bhima, proceeding through that terrible and extensive forest without a living soul, saw a beautiful banian tree with widespreading branches.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! अवरन्नॆल्ल अल्लिये कॆळगिळिसि भरतर्षभनु हेळिदनु: “नीवॆल्ल इल्लिये विश्रमिसि. नानु नीरन्नु हुडुकि तरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र निक्षिप्य तान् सर्वानुवाच भरतर्षभः।  
@@ -496,6 +551,11 @@ Then Bhima, proceeding through that terrible and extensive forest without a livi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सरोवरदल्लि वासिसुव सारसगळ मधुर कूगन्नु केळुत्तिद्देनॆ. खंडितवागियू अल्लि विशालवाद सरोवरवॊंदु इदॆ ऎंदु नन्न अभिप्राय.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,6 +583,11 @@ Then Bhima, proceeding through that terrible and extensive forest without a livi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ज्येष्ठ अण्णनिंद होगलु अनुमतियन्नु पडॆद अवनु आ जलचारिणिगळु कूगुत्तिरुवल्लिगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुज्ञातः स गच्छेति भ्रात्रा ज्येष्ठेन भारत।  
@@ -549,6 +614,11 @@ Then Bhima, proceeding through that terrible and extensive forest without a livi
 Setting down there his brothers and mother, O bull of Bharata's race; he said unto them, 'Rest you here, while I go in quest of water. I hear the sweet cries of aquatic fowls. I think there must be a large pool here.' Commanded, O Bharata, by his elder brother who said unto him, 'Go', Bhima proceeded in the direction whence the cries of those aquatic fowls were coming. And, O bull of Bharata's race, he soon came upon a lake and bathed and slaked his thirst. And affectionate unto his brothers, he brought for them, O Bharata, water by soaking his upper garments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! अल्लि आ भरतर्षभनु नीरन्नु कुडिदु, स्नानमाडि तन्न उत्तरीयदिंद नीरन्नु हिडिदु तंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तत्र पीत्वा पानीयं स्नात्वा च भरतर्षभ।  
@@ -573,6 +643,11 @@ Setting down there his brothers and mother, O bull of Bharata's race; he said un
 <details><summary>Ganguli</summary>
 
 Hastily retracing his way over those four miles he came unto where his mother was and beholding her he was afflicted with sorrow and began to sigh like a snake.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हत्तिरदल्लिये इद्द तायिय कडॆ बेगनॆ हिंदिरुगिदनु. अल्लि बरिय नॆलदमेलॆ मलगिद्द तन्न तायि मत्तु सहोदररन्नु कंडु वृकोदरनु दुःखितनागि विलपिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -667,6 +742,11 @@ Distressed with grief at seeing his mother and brothers asleep on the bare groun
 Alas, they who formerly at Varanavata could not sleep on the softest and costliest beds are now asleep on the bare ground!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“हिंदॆ वारणावतदल्लि श्रेष्ठ हासिगॆगळ मेलॆ निद्दॆयन्ने पडॆयदिद्द इवरु ईग नॆलदमेलॆ मलगि निद्दॆहोगिद्दारल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शयनेषु परार्घ्येषु ये पुरा वारणावते।  
@@ -702,6 +782,11 @@ Alas, they who formerly at Varanavata could not sleep on the softest and costlie
 Oh, what more painful sight shall I ever behold than that of Kunti--the sister of Vasudeva, that grinder of hostile hosts--the daughter of Kuntiraja,--herself decked with every auspicious mark, the daughter-in-law of Vichitravirya,--the wife of the illustrious Pandu,--the mother of us (five brothers),--resplendent as the filaments of the lotus and delicate and tender and fit to sleep on the costliest bed--thus asleep, as she should never be, on the bare ground!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुसंघावमर्दिन वसुदेवन तंगि, सर्मलक्षणपूजितॆ कुंतिभोजसुतॆ कुंति, विचित्रवीर्यन सॊसॆ, महात्म पांडुविन भार्यॆ, नित्यवू अरमनॆयल्लि मलगुव पुंडरीकांतरप्रभॆ, महा स्त्रीयरल्लि अतीव सुकुमारि, बॆलॆबाळुव हासिगॆय मेलॆ मलगुववळु ईग अयोचित नॆलद मेलॆ मलगिद्दुदन्नु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वसारं वसुदेवस्य शत्रुसङ्घावमर्दिनः ।  
@@ -731,6 +816,11 @@ Oh, what more painful sight shall I ever behold than that of Kunti--the sister o
 Oh, she who hath brought forth these sons by Dharma and Indra and Maruta--she who hath ever slept within palaces--now sleepeth, fatigued, on the bare ground!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्म, इंद्र मत्तु वायुविनिंद ई मक्कळन्नु पडॆद अवळु परिश्रांतळागि नॆलदमेलॆ मलगिद्दाळल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मादिन्द्राच्च वाताच्च सुषुवे या सुतानिमान्।  
@@ -750,6 +840,11 @@ Oh, she who hath brought forth these sons by Dharma and Indra and Maruta--she wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदक्किंतलू हॆच्चाद याव दुःखवन्नु ननगॆ सहिसलु साध्य? ई नरव्याघ्ररु इंदु ई नॆलदमेलॆ मलगिद्दुदन्नु नोडुत्तिद्देनल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -776,6 +871,11 @@ Oh, she who hath brought forth these sons by Dharma and Indra and Maruta--she wh
 What more painful sight shall ever be beheld by me than that of these tigers among men (my brothers) asleep on the ground!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूरू लोकगळन्नू राज्यवन्नागि आळुव अर्हतॆयुळ्ळ ई धर्मविद नृपनु (युधिष्ठिरनु) हेगॆ तानॆ ओर्व सामान्यनंतॆ आयासगॊंडु भूमिय मेलॆ मलगिद्दानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिषु लोकेषु यो राज्यं धर्मनित्योऽर्हते नृपः।  
@@ -795,6 +895,11 @@ What more painful sight shall ever be beheld by me than that of these tigers amo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मोडदंतॆ कप्पागिरुव, भूमियल्लिरुव नररल्लिये अप्रतिमनागिरुव इवनु (अर्जुननु) सामान्यनोर्वनंतॆ भूमियमेलॆ मलगिरुवुदु दुःखतरवल्लवे?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -816,6 +921,11 @@ What more painful sight shall ever be beheld by me than that of these tigers amo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अश्विनिदेवतॆगळंतॆ रूपसंपन्नराद ई यमळरु सामान्यरंतॆ धरणीतलदल्लि मलगिद्दारल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्विनाविव देवानां याविमौ रूपसम्पदा।  
@@ -835,6 +945,11 @@ What more painful sight shall ever be beheld by me than that of these tigers amo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लि विषमरागिरुव मत्तु कुलवन्नु कॆडिसुव बंधुगळु यारू इल्लदवनु ग्रामदल्लिरुव ऒंटि मरदंतॆ सुखवाद जीवनवन्नु जीविसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -861,6 +976,11 @@ What more painful sight shall ever be beheld by me than that of these tigers amo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ग्रामदल्लि ऒंटियागिरुव वृक्षवु पर्ण फलपूरितवागिरुत्तदॆ याकॆंदरॆ बंधुगळु यारन्नू हॊंदिरद अदन्नु पूजिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एको वृक्षो हि यो ग्रामे भवेत् पर्णफलान्वितः।  
@@ -881,6 +1001,11 @@ What more painful sight shall ever be beheld by me than that of these tigers amo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बहळ मंदि धर्मसंश्रित शूर नॆंटरन्नु हॊंदिदवरु ई लोकदल्लि निरामय सुख जीवनवन्नु जीविसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येषां च बहवः शूरा ज्ञातयो धर्ममाश्रिताः।  
@@ -900,6 +1025,11 @@ What more painful sight shall ever be beheld by me than that of these tigers amo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बांधवरन्नु मित्ररन्नागि पडॆद मक्कळु अन्योन्यरिगॆ आश्रयवन्नु नीडुत्ता काडिनल्लि बॆळॆयुव मरगळंतॆ बलवंतरागि समृद्ध जीवनवन्नु जीविसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -926,6 +1056,11 @@ What more painful sight shall ever be beheld by me than that of these tigers amo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्र मत्तु अवन दुरात्म पुत्रनिंद हॊरगट्टल्पट्ट नावु अवने हेळि माडिसिद्द बॆंकियन्नु स्वल्पदरल्लिये तप्पिसिकॊंडॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयं तु धृतराष्ट्रेण सपुत्रेण दुरात्मना।  
@@ -951,6 +1086,11 @@ What more painful sight shall ever be beheld by me than that of these tigers amo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ अग्नियिंद तप्पिसिकॊंड नावु ईग ई मरद आश्रयवन्नु बयसुत्तिद्देवॆ. ई अनुत्तम क्लेशवन्नु पडॆद नावु याव दिक्किनल्लि होगबल्लॆवु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1060,6 +1200,13 @@ Else this very day, filled with wrath, I would send thee, (O Duryodhana), to the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई वनदिंद हत्तिरदल्लिये ऒंदु नगरवु कंडुबरुत्तिदॆ. आदरॆ अवरु मलगिरुवाग यारादरू ऒब्बरु ऎच्चरवागिरबेकल्ल! नाने ऎच्चरवागिरुत्तेनॆ.
+
+आयासवन्नु तणिसि ऎच्चॆत्त नंतर अवरु नीरन्नु कुडियुत्तारॆ ऎंदु निश्चयिसिद भीमनु स्वयं रात्रियिडी ऎच्चॆत्ते इद्दनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नातिदूरेण नगरं वनादस्माद्धि लक्षये।  
@@ -1071,6 +1218,13 @@ Else this very day, filled with wrath, I would send thee, (O Duryodhana), to the
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उस समय भीम इस प्रकार विचार करने लगे—‘अहो! इस वनसे थोड़ी ही दूरीपर कोई नगर दिखायी देता है। जबकि जागना चाहिये, ऐसे समय भी ये मेरे भाई सो रहे हैं। अच्छा, मैं स्वयं ही जागरण करूँ। थकावट दूर होनेपर जब ये नींदसे उठेंगे, तभी पानी पियेंगे।’ ऐसा निश्चय करके भीमसेन स्वयं उस समय जागरण करने लगे॥४४-४५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि जतुगृहदाह पर्वदल्लि भीमजलाहरण ऎन्नुव नूरामूवत्तॆंटनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि जतुगृहदाहपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-0/18, उपपर्वगळु-8/100, अध्यायगळु-138/1995, श्लोकगळु-4847/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

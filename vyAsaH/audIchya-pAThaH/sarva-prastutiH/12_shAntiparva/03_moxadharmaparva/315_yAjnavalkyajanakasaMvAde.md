@@ -14,6 +14,11 @@ title_full = "315 प्रकृति-पुरुषका विवेक �
 
 प्रकृति-पुरुषका विवेक और उसका फल
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+प्रकृति-पुरुषर विवेक मत्तु अदर फल (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "315 प्रकृति-पुरुषका विवेक �
 <details><summary>Ganguli</summary>
 
 "'Yajnavalkya said, These three, O foremost of men, (viz., Sattwa, Rajas, and Tamas), are the attributes of Prakriti.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याज्ञवल्क्यनु हेळिदनु: “विशांपते! अय्या! निर्गुणनन्नु सगुणनन्नागि माडलु शक्यविल्ल. हागॆये सगुणनन्नु निर्गुणनन्नागि माडलु साध्यविल्ल. अदर कुरितु यथातत्त्ववन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -53,6 +63,11 @@ _याज्ञवल्क्यजी कहते हैं—_ तात! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गुणगळॊडनॆ संपर्कविरुववनन्नु गुणवंतनॆंदू गुणगळॊडनॆ संपर्कविल्लदवनन्नु निर्गुणनॆंदू तत्त्वदर्शि महात्मरु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -85,6 +100,11 @@ _याज्ञवल्क्यजी कहते हैं—_ तात! �
 These attach to all things of the universe and always inhere to them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अव्यक्तप्रकृतियु स्वाभाविकवागिये गुणयुक्तवादुदु. अदु ऎंदू गुणगळन्नु अतिक्रमिसुवुदिल्ल. आ गुणगळन्ने तन्न अस्तित्वक्कागि सर्वदा उपयोगिसिकॊळ्ळुत्तदॆ. मत्तु अव्यक्तवु स्वभावतः अज्ञानियू आगिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणस्वभावस्त्वव्यक्तो गुणान् नैवातिवर्तते ।  
@@ -110,6 +130,11 @@ These attach to all things of the universe and always inhere to them.
 The Unmanifest Purusha endued with the six Yoga attributes transforms himself by himself into hundreds and thousands and millions and millions of forms (by embracing these three attributes).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अव्यक्त प्रकृतिगॆ तन्न जॊतॆयिरुव पुरुषनु स्वभावतः ज्ञानि ऎन्नुवुदन्नु तिळिदिरुवुदिल्ल. आदुदरिंद अदु तनगिंतलू शेष्ठवादुदु बेरॆ यावुदू इल्लवॆंदु नित्यवू भाविसिकॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्यक्तस्तु न जानीते पुरुषो ज्ञः स्वभावतः।  
@@ -129,6 +154,13 @@ The Unmanifest Purusha endued with the six Yoga attributes transforms himself by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई कारणदिंदले अव्यक्तप्रकृतियु जडवागिदॆ. अदु नित्यवू क्षरवू, विकारशीलवू मत्तु विनाशशीलवु आगिरुवुदरिंद प्रकृतियु जडवल्लदे बेरॆ यावुदू आगलु साध्यवे इल्ल. [^bmr_12_303_303_1]
+
+[^bmr_12_303_303_1]: नित्यत्वाच्चाक्षरत्वाच्च क्षरत्वान्न तदन्यथा।   (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +182,13 @@ The Unmanifest Purusha endued with the six Yoga attributes transforms himself by
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लियवरॆगॆ चेतननु अज्ञानदिंद गुणगळ संसर्गवन्नु पुनः पुनः माडुत्तिरुत्तानो मत्तु तन्न असंग स्वरूपवन्नु तिळिदुकॊळ्ळुवुदिल्लवो अल्लियवरॆगॆ अवनु अव्यक्तनॆंदे करॆयल्पडुत्तानॆ. [^bmr_12_303_303_2]
+
+[^bmr_12_303_303_2]: तदात्मापि न मुच्यते।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाज्ञानेन कुर्वीत गुणसर्गं पुनः पुनः।  
@@ -170,6 +209,11 @@ The Unmanifest Purusha endued with the six Yoga attributes transforms himself by
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तत्त्वगळ कर्तृत्वदिंदागि अवनन्नु तत्त्वधर्मि ऎंदु करॆयुत्तारॆ. योनिगळ कर्तृत्वदिंद अवनन्नु योनिधर्मा ऎंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्तृत्वाच्चापि सर्गाणां सर्गधर्मा तथोच्यते।  
@@ -189,6 +233,11 @@ The Unmanifest Purusha endued with the six Yoga attributes transforms himself by
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रकृतिगळ कर्तृत्वदिंद अवनन्नु पकृतिधर्मी ऎंदू बीजगळ कर्तृत्वदिंदागि अवनन्नु बीजधर्मी ऎंदू करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्तृत्वात् प्रकृतीनां च तथा प्रकृतिधर्मिता ॥ ८ ॥
@@ -207,6 +256,15 @@ The Unmanifest Purusha endued with the six Yoga attributes transforms himself by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गुणगळ सृष्टियन्नु माडुवुदरिंद अवनन्नु प्रसवधर्मनॆंदू मत्तु प्रलयगळ कर्तृत्वदिंद प्रलयधर्मनॆंदू करॆयुत्तारॆ. [^bmr_12_303_303_3]
+
+[^bmr_12_303_303_3]: प्रलयत्वात्तथैव च।   (भारत दर्शन).
+
+पृकृतिगॆ मत्तु प्रलयक्कॆ बीजरूपवागिरुवुदरिंद, प्रकृतिगॆ साक्षियागिरुवुदरिंद, प्रकृतियिंद अन्यवागिरुवुदरिंद मत्तु अद्वितीयवागिरुवुदरिंद अदन्नु केवल ऎंदु करॆयुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -234,6 +292,11 @@ The Unmanifest Purusha endued with the six Yoga attributes transforms himself by
 Those that are conversant with the science of Adhyatma, say that unto the attribute of Sattwa is assigned a high, unto Rajas a middling, and unto Tamas, a low place in the universe. By the aid of unmixed righteousness one attains to a high end (viz., that of the deities or other celestial beings). Through righteousness mixed with sin one attains to the status of humanity. While through unmixed sin one sinks into a vile end (by becoming an animal or a vegetable etc.). Listen now to me, O king, as I speak to thee of the intermixture or compounds of the three attributes of Sattwa, Rajas, and Tamas. Sometimes Rajas is seen existing with Sattwa. Tamas also exists with Rajas. With Tamas may also be seen Sattwa. Then also may Sattwa and Rajas and Tamas be seen existing together and in equal proportions. They constitute the Unmanifest or Prakriti. When the Unmanifest (Purusha) becomes endued with only Sattwa, he attains to the regions of the deities. Endued with both Sattwa and Rajas, he takes birth among human beings. Endued with Rajas and Tawas, he takes birth among the intermediate order of Being. Endued with all three, viz., Sattwa and Rajas and Tamas, he attains to the status of humanity. Those high souled persons that transcend both righteousness and sin, attain it is said, to that place which is eternal, immutable, undecaying, and immortal. Men of knowledge attain to births that are very superior, and their place is faultless and undecaying, transcending the ken of the senses, free from ignorance, above birth and death, and full of light that dispels all kinds of darkness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आध्यात्मज्ञ चिंतारहित सिद्ध यतिगळिंद इदन्नु केळिद्देवॆ: पुरुषनु नित्यवू अव्यक्तनू आगिद्दरू प्रकृतिय संसर्गदिंद अनित्यनू व्यक्तनू आगि काणिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपेक्षत्वादनन्यत्वादभिमानाच्च केवलम् ।  
@@ -258,6 +321,11 @@ Those that are conversant with the science of Adhyatma, say that unto the attrib
 <details><summary>Ganguli</summary>
 
 Thou hadst asked me about the nature of the Supreme residing in the Unmanifest, (viz., Purusha). I shall tell thee, Listen to me, O king, Even when residing in Prakriti, He is said to reside in His own nature without partaking of the nature of Prakriti. Prakriti, O king, is inanimate and unintelligent.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतदयावंतरु मत्तु केवल ज्ञानवन्नाश्रयिसिरुववरु प्रकृतियु ऒंदु मत्तु पुरुषनु अनेक ऎंदु अभिप्रायपडुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -295,6 +363,11 @@ When presided over by Purusha, then only can she create and destroy. [^g12_12_31
 "'Janaka said, Both Prakriti and Purusha, O thou of great intelligence, are without beginning and without end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषनु प्रकृतिगिंत भिन्ननु हागू अव्यक्त प्रकृतियु पुरुषनिगिंत भिन्न हागू अनित्यवादुदु. जंडु हुल्लिनिंद मुंजवन्नु हेगॆ बेर्पडिसबहुदो हागॆ प्रकृतियू पुरुषनिंद बेरॆयागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यः स पुरुषोऽव्यक्तस्त्वध्रुवो ध्रुवसंज्ञकः।  
@@ -322,6 +395,11 @@ When presided over by Purusha, then only can she create and destroy. [^g12_12_31
 Both of them are without form. Both of them are undecaying.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अत्ति हण्णु मत्तु अदरल्लिरुव कीटगळु जॊतॆयल्लिये ऒंदागिद्दरू हेगॆ बेरॆ बेरॆ तोरुत्तवॆयो, अत्तीहण्णिन संसर्गदिंद कीटवु हेगॆ अदरल्लि लिप्तवागिरुवुदिल्लवो मत्तु मीनु मत्तु नीरु हेगॆ प्रत्येक वस्तुगळो मत्तु हेगॆ नीरिन स्पर्शदिंद याव मीनू ऎंदू नीरिनल्लि लिप्तवागुवुदिल्लवो हागॆये प्रकृति मत्तु पुरुषरु बेरॆ बेरॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यच्च मशकं विद्यादन्यच्चोदुम्बरं तथा।  
@@ -343,6 +421,11 @@ Both of them are without form. Both of them are undecaying.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हेगॆ अग्नि मत्तु मण्णिन इट्टिगॆगळु प्रत्येक वस्तुगळो हागॆ प्रकृति मत्तु पुरुषर भेदवन्नु नित्य तिळिदुको. गडिगॆयल्लिरुव अग्नियु गडिगॆय संस्पर्षदिंद दूषितगॊळ्ळुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -367,6 +450,11 @@ Both of them are without form. Both of them are undecaying.
 <details><summary>Ganguli</summary>
 
 Both of them, again, incomprehensible.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कमल मत्तु नीरु हेगॆ बेरॆ बेरॆयागिरुववो मत्तु नीरिन स्पर्षदंतॆ कमलवु हेगॆ नीरिनल्लि लिप्तवागुवुदिल्लवो हागॆ प्रकृति-पुरुषरु भिन्नरु मत्तु असंगरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -396,6 +484,11 @@ Both of them, again, incomprehensible.
 How then, O foremost of Rishis, can it be said that one of them is inanimate and unintelligent? How, again, is the other said to be animate and intelligent? And why is the latter called Kshetrajna? Thou, O foremost of Brahmanas, art fully conversant with the entire religion of Emancipation. I desire to hear in detail of the religion of Emancipation in its entirety. Do thou discourse to me then of the existence and Oneness of Purusha, of his separateness from Prakriti, of the deities which attach to the body of the place to which embodied creatures repair when they die, and that place to which they may ultimately, in course of time, be able to go.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्राकृत जनरु इवर सहवास मत्तु निवासगळन्नु ऎंदू सरियागि तिळियलाररु. इवॆरडर स्वरूपगळन्नु यारु अन्यथा तिळिदिरुत्तारो अंदरॆ प्रकृति मत्तु पुरुषरु परस्पर भिन्नरल्ल ऎंदु तिळिदिरुत्तारो अवर दृष्टियु सरियल्ल. अवरु अवश्यवागि पुनः पुनः घोर नरकगळल्लि बीळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतेषां सहवासं च निवासं चैव नित्यशः।  
@@ -423,6 +516,11 @@ How then, O foremost of Rishis, can it be said that one of them is inanimate and
 Tell me also of the Knowledge described in the Sankhya system, and of the Yoga system separately.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नानु निनगॆ ई उत्तम सांख्यदर्शनवन्नु वर्णिसिद्देनॆ. सांख्यरु इदन्नु तिळिदु कैवल्यवन्नु हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सांख्यदर्शनमेतत् ते परिसंख्यानमुत्तमम् ।  
@@ -448,6 +546,11 @@ Tell me also of the Knowledge described in the Sankhya system, and of the Yoga s
 It behoveth thee also to speak of the premonitory symptoms of death, O best of men. All these topics are well known to thee even as an (emblic) myrobalan in thy hand!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अन्य तत्त्वकुशलरद्दू इदे निदर्शनवागिदॆ. इन्नु मुंदॆ नानु निनगॆ योगिगळ दर्शनद कुरितु हेळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये त्वन्ये तत्त्वकुशलास्तेषामेतन्निदर्शनम् ।  
@@ -457,6 +560,11 @@ It behoveth thee also to speak of the premonitory symptoms of death, O best of m
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 दूसरे भी जो तत्त्वविचारकुशल विद्वान् हैं, उनका भी ऐसा ही मत है। इसके बाद मैं योगियोंके शास्त्रका वर्णन करूँगा॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि याज्ञवल्क्यजनकसंवाद ऎन्नुव मुन्नूरामूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

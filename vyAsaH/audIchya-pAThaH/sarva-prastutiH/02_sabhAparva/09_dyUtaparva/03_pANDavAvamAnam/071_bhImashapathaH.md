@@ -24,6 +24,11 @@ title_full = "071 कर्ण और दुर्योधनके वचन, 
 
 कर्ण और दुर्योधनके वचन, भीमसेनकी प्रतिज्ञा, विदुरकी चेतावनी और द्रौपदीको धृतराष्ट्रसे वरप्राप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कर्णनु द्रौपदिगॆ धार्तराष्ट्रर मनॆयल्लि दासियागिरॆंदू बेरॆ यारन्नादरू पतियन्नागि आरिसिकॊळ्ळबेकॆंदू चुच्चि नुडियुवुदु (1-5). भीमनु युधिष्ठिरन मेलॆ कुपितनागुवुदु (6-7). मातनाडदे कुळितिद्द युधिष्ठिरनन्नु दुर्योधननु पश्निसि (8-9) तन्न ऎडतॊडॆयन्नु द्रौपदिगॆ तोरिसुवुदु (10-12). भीमनु क्रोधदिंद आ तॊडॆयन्नु ऒडॆयुवुदागि प्रतिज्ञॆमाडुवुदु (13-15). सभासदरु प्रश्नॆगॆ उत्तर कॊडबेकॆंदु विदुरनु केळिकॊळ्ळुवुदु (16-19). दुर्योधननु पुनः प्रश्निसलु अर्जुननु उत्तरिसिवुदु (20-21). अरमनॆयल्लि दुःशकुनगळु काणिसिकॊळ्ळुवुदु (22-24). धृतराष्ट्रनु द्रौपदिगॆ वरगळन्नु नीडुवुदु (25-36).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -44,6 +49,11 @@ title_full = "071 कर्ण और दुर्योधनके वचन, 
 <details><summary>Ganguli</summary>
 
 "Karna said,--'Of all the persons in the assembly, three, viz., Bhishma, Vidura, and the preceptor of the Kurus (Drona) appear to be independent; for they always speak of their master as wicked, always censure him, and never wish for his prosperity. O excellent one, the slave, the son, and the wife are always dependent. They cannot earn wealth, for whatever they earn belongeth to their master. Thou art the wife of a slave incapable of possessing anything on his own account.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “दास, शिष्य मत्तु अस्वतंत्र नारि - ई मूवरु अधनरु. भद्रे! दासन पत्नियाद नीनु इवन धन. हीनेश्वरळाद दासिये! नीनु दासधन.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -86,6 +96,11 @@ _कर्ण बोला—_ भद्रे द्रौपदी! दास,
 Repair now to the inner apartments of king Dhritarashtra and serve the king's relatives. We direct that that is now thy proper business. And, O princess, all the sons of Dhritarashtra and not the sons of Pritha are now thy masters.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवन मनॆयन्नु प्रवेशिसि परिचार सेवॆगळन्नु माडु. अदॊंदु कार्यवु उळिदुकॊंडिदॆ. राजपुत्रि! ईग ई ऎल्ल धार्तराष्ट्ररू निन्न ऒडॆयरु. पार्थरल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रविश्य राज्ञः परिवारं भजस्व  
@@ -114,6 +129,11 @@ Repair now to the inner apartments of king Dhritarashtra and serve the king's re
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भामिनि! निन्न स्वातंत्र्यवन्नु पणवन्नागिडदंथह बेरॆ यारन्नादरू निन्न पतियन्नागि आरिसिको. पतिय सेवॆ माडुवुदु अनवद्यवल्ल. निन्नन्नु नित्य दासियागि तिळियुत्तेवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +173,11 @@ Repair now to the inner apartments of king Dhritarashtra and serve the king's re
 <details><summary>Ganguli</summary>
 
 O handsome one, select thou another husband now,--one who will not make thee a slave by gambling. It is well-known that women, especially that are slaves, are not censurable if they proceed with freedom in electing husbands. Therefore let it be done by thee. Nakula hath been won, as also Bhimasena, and Yudhishthira also, and Sahadeva, and Arjuna. And, O Yajnaseni, thou art now a slave. Thy husbands that are slaves cannot continue to be thy lords any longer.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नकुल, भीमसेन, युधिष्ठिर, सहदेव मत्तु अर्जुनरु पराजितरागिद्दारॆ. याज्ञसेनॆ! दासियागि ऒळगॆ बा. पराजितरादवरु निन्न पतिगळागि उळिदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -195,6 +220,11 @@ O handsome one, select thou another husband now,--one who will not make thee a s
 Alas, doth not the son of Pritha regards life, prowess and manhood as of no use that he offereth this daughter of Drupada, the king of Panchala, in the presence of all this assembly, as a stake at dice?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थन पराक्रम-पौरुषवॆल्ल अवन स्वंत प्रयोजनक्के बरुत्तिल्ल. पांचाल द्रुपदन ई मगळन्नु सभामध्यदल्लि जूजिन पणवन्नागिट्टु कळॆदुकॊंड!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रयोजनं जन्मनि किं न मन्यते  
@@ -235,6 +265,11 @@ Alas, doth not the son of Pritha regards life, prowess and manhood as of no use 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु केळि अतिकुपितनाद भीमसेननु सहिसलागदे निट्टुसिरु बिडुत्ता आर्तरूपि धर्मपाशगळिंद बद्ध राजनन्नु सुडुत्तिरुवनो ऎन्नुवंतॆ कोपविरक्त दृष्ठियिंद नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् वै श्रुत्वा भीमसेनोऽत्यमर्षी  
@@ -267,6 +302,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued,--"Hearing these words, the wrathful Bhima breathed hard, a very picture of woe. Obedient to the king and bound by the tie of virtue and duty, burning everything with his eyes inflamed by anger, he said,--'O king, I cannot be angry at these words of this son of a Suta, for we have truly entered the state of servitude. But O king, could our enemies have said so unto me, it thou hadst not played staking this princess?'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमनु हेळिदनु: “राजन्! नानु सूतपुत्रन मेलॆ कुपितनागिल्ल. याकॆंदरॆ नावु दासधर्मवन्नु पडॆदिरुवुदु सत्य. नरेंद्र! आदरॆ नीनु अवळन्नु पणवागि ऎसॆयदिद्दरॆ नन्नन्नु ई रीति इवरु बंधनदल्लिडलु साध्यवागुत्तित्ते?””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -313,6 +353,11 @@ _भीमसेनने कहा—_ राजन्! मुझे सूत�
 Vaisampayana continued,--"Hearing these words of Bhimasena king Duryodhana addressed Yudhishthira who was silent and deprived of his senses, saying,--'O king, both Bhima and Arjuna, and the twins also, are under thy sway. Answer thou the question (that hath been asked by Draupadi). Say, whether thou regardest Krishna as unwon.' And having spoken thus unto the son of Kunti, Duryodhana. desirous of encouraging the son of Radha and insulting Bhima, quickly uncovered his left thigh that was like unto the stem of a plantain tree or the trunk of an elephant and which was graced with every auspicious sign and endued with the strength of thunder, and showed it to Draupadi in her very sight. And beholding this, Bhimasena expanding his red eyes, said unto Duryodhana in the midst of all those kings and as if piercing them (with his dart-like words),--'Let not Vrikodara attain to the regions, obtained by his ancestors, if he doth not break that thigh of thine in the great conflict.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राधेयन मातुगळन्नु केळिद राज दुर्योधननु जीवविल्लदवनंतॆ सुम्मनॆ कुळितिद्द युधिष्ठिरनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनवचः श्रुत्वा राजा दुर्योधनस्तदा।  
@@ -345,6 +390,11 @@ _वैशम्पायनजी कहते हैं—_ भीमसेन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नृप! भीमार्जुनरु मत्तु यमळरु निन्न शासनवन्नु अनुसरिसुत्तारॆ. प्रश्नॆगॆ उत्तरिसु. नावु कृष्णॆयन्नु गॆद्दिद्देवॆ ऎंदु निनगनिसुत्तदॆये?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमार्जुनौ यमौ चैव स्थितौ ते नृप शासने।  
@@ -368,6 +418,13 @@ _वैशम्पायनजी कहते हैं—_ भीमसेन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति कौंतेयनिगॆ हेळि आ ऐश्वर्यमदमोहितनु तन्न वस्त्रवन्नु मेलॆत्ति करॆयुव दृष्ठियिंद द्रौपदियत्त नोडिदनु.
+
+राधेयनॊंदिगॆ चेष्टॆयाडुत्ता भीमसेननन्नु सिट्टिगेळिसलु, अवनु बाळॆयदिंडिनंतिद्द, सर्वलक्षणपूजित, आनॆय सॊंडिलिनंतिद्द, वज्रप्रतिम, गौरवयुक्त तन्न ऎड तॊडॆयन्नु द्रौपदिगॆ तोरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -408,6 +465,11 @@ _वैशम्पायनजी कहते हैं—_ भीमसेन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु नोडिद वृकोदरनु तन्न कॆंपु कण्णुगळन्नु अरळिसि सभॆयल्लिद्द राजरॆल्लरिगू केळुव हागॆ कूगि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनस्तमालोक्य नेत्रे उत्फाल्य लोहिते।  
@@ -427,6 +489,11 @@ _वैशम्पायनजी कहते हैं—_ भीमसेन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“महायुद्धदल्लि नानु इवन आ तॊडॆयन्नु गदॆयिंद हॊडॆदु तुंडुमाडदिद्दरॆ ई वृकोदरनु तन्न पितृगळ लोकवन्नु सेरदिरलि!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -451,6 +518,11 @@ _वैशम्पायनजी कहते हैं—_ भीमसेन
 <details><summary>Ganguli</summary>
 
 And sparkles of fire began to be emitted from every organ of sense of Bhima filled with wrath, like those that come out of every crack and orifice in the body of a blazing tree.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु ई रीति हेळुत्तिद्दंतॆ पॊळ्ळु मरद कॊटरॆयिंद हेगो हागॆ आ कृद्धन देहद ऎल्ल रंध्रगळिंद बॆंकियु हॊरबिद्दितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -489,6 +561,11 @@ And sparkles of fire began to be emitted from every organ of sense of Bhima fill
 <details><summary>Ganguli</summary>
 
 Vidura then, addressing everybody, said,--'Ye kings of Pratipa's race, behold the great danger that ariseth from Bhimasena. Know ye for certain that this great calamity that threatens to overtake the Bharatas hath been sent by Destiny itself. The sons of Dhritarashtra have, indeed, gambled disregarding every proper consideration. They are even now disputing in this assembly about a lady (of the royal household). The prosperity of our kingdom is at an end.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “राजरे! ई महा भयंकर भीमसेननन्नु नोडि! इवनु वरुणन पाशदंतॆये तोरुत्तिद्दानॆ. इदु ई पुरातन भरतवंशक्कॆ दैववु मॊदले नीडिद ऒंदु दुर्भाग्यवागिरबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -530,6 +607,11 @@ _विदुरजीने कहा—_ धृतराष्ट्रके 
 <details><summary>Ganguli</summary>
 
 Alas, the Kauravas are even now engaged in sinful consultations.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धार्तराष्ट्ररे! सभॆयल्लि ई स्त्रीगागि नडॆसिद निम्म अतिद्यूतवन्नु साकुमाडि. कुरुगळे! पापवन्नु योजिसि कार्यगतगॊळिसिद निम्म योगक्षेमक्कॆ महाभयवॊंदु गोचरवागुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -577,6 +659,11 @@ Alas, the Kauravas are even now engaged in sinful consultations.
 Ye Kauravas, take to your heart this high precept that I declare. If virtue is persecuted, the whole assembly becometh polluted. If Yudhishthira had staked her before he was himself won, he would certainly have been regarded as her master. If, however a person staketh anything at a time when he himself is incapable of holding any wealth, to win it is very like obtaining wealth in a dream.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुगळे! बेगनॆ इदर कुरितु धर्मवु एनु हेळुत्तदॆ ऎन्नुवुदन्नु निर्धारमाडि. आ निर्धारवु सरियागिरदिद्दरॆ ई सभॆयु अनुभविसुत्तदॆ. ई जूजुगारनु तानु पराजितनागुवुदर मॊदले इवळन्नु पणवन्नागिट्टिद्दरॆ अवनु अवळ ऒडॆयनागिरुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमं धर्मं कुरवो जानताशु  
@@ -614,6 +701,11 @@ Ye Kauravas, take to your heart this high precept that I declare. If virtue is p
 <details><summary>Ganguli</summary>
 
 Listening to the words of the king of Gandhara, fall ye not off from this undoubted truth.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदर मेलॆ तनगॆ ऒडॆतनवे इल्लवो अदन्नु पणवागिट्टु गॆद्दॆनॆंदरॆ कनसिनल्लि गॆद्द पणवू धनवागिरुत्तित्तु. कुरुगळे! गांधारिपुत्रन मातुगळन्नु केळिद नीवु इदर कुरिताद धर्मनिर्णयवन्नु हेळि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -657,6 +749,11 @@ Listening to the words of the king of Gandhara, fall ye not off from this undoub
 "Arjuna at this, said,--"This illustrious son of Kunti, king Yudhishthira the just, was certainly our master before he began to play.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “भीमन वाक्य, हागॆये अर्जुनन मत्तु यमळर मातिनंतॆ नावु नडॆदुकॊळ्ळोण. ऒंदु वेळॆ युधिष्ठिरनु अवर ऒडॆयनागिरलिल्ल ऎंदु अवरु हेळिदरॆ, याज्ञसेनि! नीनु दासत्वदिंद मुक्तळागुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमस्य वाक्ये तद्वदेवार्जुनस्य  
@@ -691,6 +788,11 @@ _दुर्योधन बोला—_ द्रौपदी! मैं भ�
 But having lost himself, let all the Kauravas judge whose master he could be after that."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “नम्मन्नु पणवन्नागि इडुवुदक्कॆ मॊदलु राज महात्म कुंतीपुत्र धर्मराजनु नम्म ऒडॆयनागिद्दनु. आदरॆ तन्नन्नु ताने कळॆदुकॊंडवनु यार ऒडॆय? इदन्ने नीवु सर्व कुरुगळू निर्धार माडबेकु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईशो राजा पूर्वमासीद् ग्लहे नः  
@@ -723,6 +825,11 @@ _अर्जुनने कहा—_ कुन्तीनन्दन मह
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued,--"Just then, a jackal began to cry loudly in the homa-chamber of king Dhritarashtra's palace. And, O king, unto the jackal that howled so, the asses began to bray responsively.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! आग अल्लि राज धृतराष्ट्रन गृहद अग्निहोत्रद बळि नरियॊंदु कूगितु. अदक्कॆ प्रत्युत्तरवागि कत्तॆगळु ऒदरिदवु. अदे समयदल्लि ऎल्लकडॆगळिंद पक्षिगळ रोदनवु केळिबंदितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -763,6 +870,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And terrible birds also, from all sides, began to answer with their cries. And Vidura conversant with everything and the daughter of Suvala, both understood the meaning of those terrible sounds. And Bhishma and Drona and the learned Gautama loudly cried,--Swashti! Swashti!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ घोर शब्धवन्नु तत्ववादि विदुरनु केळिदनु. हागॆये सुबलात्मजनू, भीष्म-द्रोणरू, मत्तु विद्वान् गौतमनू केळिदरु. अवरु जोरागि “स्वस्ति! स्वस्ति!” ऎंदु कूगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -807,6 +919,11 @@ Then Gandhari and the learned Vidura beholding that frightful omen, represented 
 [^g2_2_70_7_n1]: A word of benediction, similar to 'Amen.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विद्वांस विदुर मत्तु गांधारि इब्बरू आ घोर उत्पातगळु तोरिदुदन्नु तक्षणवे राजनिगॆ हेळिद नंतर राजनु ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गान्धारी विदुरश्चापि विद्वां-  
@@ -847,6 +964,11 @@ Then Gandhari and the learned Vidura beholding that frightful omen, represented 
 'Thou wicked-minded Duryodhana, thou wretch, destruction hath all ready overtaken thee when thou insultest in language such as this the wife of these bulls among the Kurus, especially their wedded wife Draupadi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“मंदबुद्धि! दुर्योधन! कुरुपुंगवर ई सभॆयल्लि सरियागिये मातनाडुत्तिरुव स्त्रीयॊंदिगॆ अदरल्लू विशेषवागि धर्मन पत्नि द्रौपदियॊंदिगॆ कॆट्टद्दागि वर्तिसिद्दुदरिंद सोतवनु नीने!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतोऽसि दुर्योधन मन्दबुद्धे  
@@ -881,6 +1003,11 @@ _धृतराष्ट्र बोले—_ रे मन्दबुद्
 And having spoken those words, the wise Dhritarashtra endued with knowledge, reflecting with the aid of his wisdom and desirous of saving his relatives and friends from destruction, began to console Krishna, the princess of Panchala, and addressing her, the monarch said,--'Ask of me any boon, O princess of Panchala, that thou desirest, Chaste and devoted to virtue, thou art the first of all my daughters-in-law.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळिद मनीषि धृतराष्ट्रनु बांधव पत्नि कृष्णा पांचालियन्नु संतविसुव उद्देशदिंद प्रज्ञॆय तत्वबुद्धियन्नु सूचिसुव मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा धृतराष्ट्रो मनीषी  
@@ -907,6 +1034,11 @@ And having spoken those words, the wise Dhritarashtra endued with knowledge, ref
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “पांचालि! परम धार्मिक सतियाद नीनु नन्न सॊसॆयंदिरल्लिये विशिष्ठळागिद्दीयॆ. नन्निंद नीनु बयसुव वरवन्नु पडॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -947,6 +1079,13 @@ _धृतराष्ट्रने कहा—_ बहू द्रौपद
 "Draupadi said,--'O bull of the Bharata race, if thou will grant me a boon, I ask the handsome Yudhishthira, obedient to every duty, be freed from slavery. Let not unthinking children call my child Prativindhya endued with great energy of mind as the son of a slave.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “भरतर्षभ! वरवॊंदन्नु ननगॆ कॊडुवुदादरॆ सर्वधर्मानुग श्रीमान् युधिष्ठिरनु अदासनागलि.
+
+तिळियदवरु मनस्वि प्रतिविंध्यनन्नु “इगो इवनु दासपुत्र!” ऎंदु करॆयदंतागदिरलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददासि चेद् वरं मह्यं वृणोमि भरतर्षभ।  
@@ -979,6 +1118,11 @@ _द्रौपदी बोली—_ भरतवंशशिरोमणे!
 Having been a prince, so superior to all men, and nurtured by kings it is not proper that he should be called the child of a slave.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ई वरॆगॆ बेरॆ याव पुरुषनू अवनंतॆ लालितनागिल्ल. अवनु तन्न दासपुत्रत्ववन्नु नोडि सत्तेहोगुत्तानॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजपुत्रः पुरा भूत्वा यथा नान्यः पुमान् क्वचित्।  
@@ -1008,6 +1152,11 @@ Having been a prince, so superior to all men, and nurtured by kings it is not pr
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said unto her,--'O auspicious one, let it be as thou sayest. O excellent one, ask thou another boon, for I will give it. My heart inclineth to give thee a second boon. Thou dost not deserve only one boon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “भद्रे! नानु निनगॆ ऎरडने वरवन्नु कॊडुत्तेनॆ. केळिको. नीनु ऒंदे ऒंदु वरक्कॆ अर्हळल्ल ऎंदु नन्न मनस्सु हेळुत्तिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1049,6 +1198,11 @@ _धृतराष्ट्रने कहा—_ कल्याणि! त�
 "Draupadi said,--'I ask, O king, that Bhimasena and Dhananjaya and the twins also, with their cars and bows, freed from bondage, regain their liberty.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “नन्न ऎरडनॆय वरवागि नानु रथ-धनुस्सुगळॊंदिगॆ भीमसेन, धनंजय मत्तु नकुल सहदेवरन्नु केळिकॊळ्ळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरथौ सधनुष्कौ च भीमसेनधनंजयौ।  
@@ -1079,6 +1233,11 @@ _द्रौपदी बोली—_ राजन्! मैं दूसर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “मूरनॆय वरवन्नू केळु. नीनु ऎरडे ऎरडु वरगळिंद सुसत्कृतळादॆयॆंदु अनिसुवुदिल्ल. धर्मचारिणियाद नीनु नन्न ऎल्ल सॊसॆयंदिरल्लि श्रेयसि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1114,6 +1273,11 @@ _धृतराष्ट्रने कहा—_ महाभागे! त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “भगवन्! लोभवु धर्मवन्नु नाशपडिसुत्तदॆ. राजसत्तम! नानु मूरनॆय वरवन्नु पडॆयलु अनर्हळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोभो धर्मस्य नाशाय भगवन् नाहमुत्सहे।  
@@ -1144,6 +1308,11 @@ _द्रौपदी बोली—_ भगवन्! लोभ धर्म�
 'Dhritarashtra said,--'O blessed daughter, let it be as thou desirest. Ask thou a third boon, for thou hast not been sufficiently honoured with two boons. Virtuous in thy behaviour, thou art the foremost of all my daughters-in-law.
 
 Draupadi said,--'O best of kings, O illustrious one, covetousness always bringeth about loss of virtue. I do not deserve a third boon. Therefore I dare not ask any. O king of kings, it hath been said that a Vaisya may ask one boon; a Kshatriya lady, two boons; a Kshatriya male, three, and a Brahmana, a hundred. O king, these my husbands freed from the wretched state of bondage, will be able to achieve prosperity by their own virtuous acts!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! वैश्यॆय पत्निगॆ ऒंदे वर, क्षत्रियन पत्निगॆ ऎरडु वरगळु, राजन पत्निगॆ मूरु वरगळु मत्तु ब्राह्मणन पत्निगॆ नूरु वरगळॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1177,6 +1346,11 @@ Draupadi said,--'O best of kings, O illustrious one, covetousness always bringet
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! पापीयसरागिद्द नन्न पतिगळु ईग पारागिद्दारॆ. इन्नु मुंदॆ अवरे तम्म पुण्य कर्मगळिंद ऒळ्ळॆयदन्नु हॊंदुत्तारॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पापीयांस इमे भूत्वा संतीर्णाः पतयो मम।  
@@ -1186,6 +1360,11 @@ Draupadi said,--'O best of kings, O illustrious one, covetousness always bringet
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! ये मेरे पति दासभावको प्राप्त होकर भारी विपत्तिमें फँस गये थे। अब उससे पार हो गये। इसके बाद पुण्यकर्मोंके अनुष्ठानद्वारा ये लोग स्वयं कल्याण प्राप्त कर लेंगे॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि द्यूतपर्वदल्लि द्रौपदीवरलाभ ऎन्नुव अरवत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

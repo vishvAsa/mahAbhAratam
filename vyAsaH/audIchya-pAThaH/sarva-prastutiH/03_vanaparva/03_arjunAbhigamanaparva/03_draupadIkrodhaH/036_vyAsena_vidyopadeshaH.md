@@ -22,6 +22,11 @@ title_full = "036 युधिष्ठिरका भीमसेनको स
 
 युधिष्ठिरका भीमसेनको समझाना, व्यासजीका आगमन और युधिष्ठिरको प्रतिस्मृतिविद्याप्रदान तथा पाण्डवोंका पुनः काम्यकवनगमन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दिव्यास्त्रगळन्नु पडॆदिरुव भीष्म-द्रोणरन्नू महारथिकर्णनन्नू गॆल्लुव योजनॆयिल्लदे युद्धदल्लि जयवु असाध्यवॆंदु युधिष्ठिरनु तन्न चिंतॆयन्नु भीमनल्लि हेळिकॊंडिदुदु (1-19). अष्टरल्लि व्यासनु आगमिसि, एकांतदल्लि युधिष्ठिरनिगॆ प्रतिस्मृति विद्यॆयन्नित्तु अस्त्रगळिगागि रुद्र, महेंद्र, वरुण, कुबेर मत्तु यमरल्लिगॆ अर्जुननन्नु कळुहिसबेकॆंदु सूचिसुवुदु (20-35). व्यासन आदेशदंतॆ पांडवरु काम्यकवनक्कॆ पुनः होदुदु (36-41).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "036 युधिष्ठिरका भीमसेनको स
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Hearing those words of Bhima, Yudhishthira. the son of Kunti--tiger among men and slayer of all foes--began to sigh heavily, and reflect in silence. And he thought within himself, 'I have heard recited the duties of kings, also all truths about the duties of the different orders.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशांपायननु हेळिदनु: “भीमसेनन मातुगळन्नु केळि कुंतीपुत्र पुरुषव्याघ्र परंतप युधिष्ठिरनु निट्टुसिरु बिडुत्ता चिंतामग्ननादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -108,6 +118,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 He is said to observe those duties truly who keepeth them before his eyes, so as to regulate his conduct both in the present and the future. Knowing as I do the true course of virtue, which, however is so very difficult of being known, how can I forcibly grind virtue down like grinding the mountains of Meru?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वल्प हॊत्तु योचिसि हीगे माडबेकु ऎंदु निर्धरिसि तक्षणवे भीमसेननिगॆ ई मातुगळन्नु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मुहूर्तमिव ध्यात्वा विनिश्चित्येतिकृत्यताम्।  
@@ -142,6 +157,11 @@ He is said to observe those duties truly who keepeth them before his eyes, so as
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“महाबाहो! भारत! इदु नीनु हेळिद हागॆये इदॆ. आदरॆ, वाक्यकोविद!  नानु हेळुव बेरॆ विषयवन्नू मनदट्टु माडिको.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -182,6 +202,13 @@ Having reflected so for a moment, and settled what he should do, he replied unto
 "O thou of mighty arms, it is even so as thou hast said. But, O thou foremost of speakers, listen now to another word I say. Whatever sinful deeds, O Bhima, one seeketh to achieve, depending on his courage alone, become always a source of pain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमसेन! भारत! केवल साहसदिंद[^bmr_03_037_37_1] कैगॊळ्ळुव महा पाप कर्मगळु व्यथॆयन्ने तरुत्तवॆ.
+
+[^bmr_03_037_37_1]: चॆन्नागि विचारमाडदे दुडुकि माडुव
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महापापानि कर्माणि यानि केवलसाहसात्।  
@@ -206,6 +233,13 @@ Having reflected so for a moment, and settled what he should do, he replied unto
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चॆन्नागि आलोचिसिद, चॆन्नागि तयारिसल्पट्ट, चॆन्नागि कार्यगतगॊंड ऒळ्ळॆय विचारद योजनॆयु फलवन्नु कॊडुत्तदॆ मत्तु दैववू अदक्कॆ बलगैयन्नु नीडुत्तदॆ[^bmr_03_037_37_2].
+
+[^bmr_03_037_37_2]: साहसवन्नु बलवन्नु प्रयोगिसबेकादरॆ पूर्वापरविवेचनॆयन्नु माडबेकु. धर्मक्कू न्यूनतॆयुंटागदंतॆ कार्यगतगॊळिसबेकु. बलप्रयोगदिंद ऒदगबहुदाद अपायवन्नु मनगंडु उपायवन्नु सिद्धपडिसबेकु. कोपक्कॆ ऎदॆगॊट्टु कार्यमाडदे, प्रतियॊंदन्नू कूलंकुषवागि तर्किसि कार्यगतगॊळिसबेकु. हीगॆ कार्यमाडिदरॆ, दैवसहायवू सिक्कि कार्यगळू सिद्धिसुत्तवॆ. [अंदरॆ, मनुष्य मत्तु दैव ऎवॆरडू अत्मद सिद्धिगॆ कारणरु. मनुष्यनु धर्मक्कॆ विरुद्ध नडॆयदे, ऎल्लवन्नू सरियागि आलोचिसि विवेकदिंद योजनॆयन्नु कार्यगतगॊळिसुत्तानो अवन स्वप्रयत्नद फलदल्लि विधियू कैगूडिसुत्तदॆ. मनुष्यन अंथह कार्यगळिंद विधियन्नू बदलायिसबहुदु. आदरॆ, धर्मक्कॆ विरुद्धवागि नडॆदरॆ, अदन्नु विवेकवु ऎष्टे प्रोत्साहिसिद्दरू, चॆन्नागि कार्यगतगॊळिसिदरू विधि एनु बरॆदित्तो अदन्नु बदलायिसलु साध्यविल्ल. अंथह योजनॆयन्नु मनुष्यनु कार्यगत गॊळिसिदरू ऒंदे अथवा कार्यगतगॊळिसदे सुम्मनिद्दरू ऒंदे. आगुत्तदॆ ऎंदिरुवुदु आगिये आगुत्तदॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,6 +269,17 @@ Having reflected so for a moment, and settled what he should do, he replied unto
 <details><summary>Ganguli</summary>
 
 But, O thou of mighty arms, whatever is begun with deliberation, with well-directed prowess, with all appliances, and much previous thought, is seen to succeed. The gods themselves favour such designs. Hear from me something about what, proud of thy might, O Bhima, and led away by thy restlessness, thou thinkest should be immediately begun.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनादरो ईग निन्न स्वंत बलदर्प मत्तु चपलतॆयिंद इदन्ने माडबेकॆंदु योचिसुत्तिरुवॆ. आदरॆ अदर कुरितु नन्नन्नु केळु[^bmr_03_037_37_3]. भूरिश्रव, शल, वीर्यवान् जलसंध, भीष्म, द्रोण, कर्ण, वीर्यवान् द्रोणपुत्र (अश्वत्धाम), दुर्योधनने मॊदलाद दुर्धर्ष धार्तराष्ट्ररु[^bmr_03_037_37_4] ऎल्लरू अस्त्रगळन्नु पडॆदवरु मत्तु सदा युद्धक्कॆ सिद्धरागिरुववरु[^bmr_03_037_37_5].
+
+[^bmr_03_037_37_3]: नावु ऎदुरिसबेकागिरुव शत्रुगळादरू यारु? अवर पराक्रमवेनु? ऎन्नुवुदन्नादरू विवेचिसिरुवॆया?
+
+[^bmr_03_037_37_4]: दुर्योधन प्रमुखराद धृतराष्ट्रन नूरु मंदि मक्कळु.
+
+[^bmr_03_037_37_5]: इवरॆल्लरू सामान्यरॆंदु तिळियबेड!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -271,6 +316,13 @@ But, O thou of mighty arms, whatever is begun with deliberation, with well-direc
 Bhurisravas, Sala, the mighty Jarasandha, Bhishma, Drona, Karna, the mighty son of Drona, Dhritarashtra's sons--Duryodhana and others--so difficult of being vanquished, are all accomplished in arms and ever ready for battle with us. Those kings and chiefs of the earth also who have been injured by us, have all adopted the side of the Kauravas, and are bound by ties of affection to them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नम्मिंद काडिसल्पट्ट राज-पार्थिवरु कौरवन पक्षवन्नु सेरिकॊंडिद्दारॆ मत्तु अवर मेलॆ स्नेहवन्नु बॆळॆसिकॊंडिद्दारॆ[^bmr_03_037_37_6].
+
+[^bmr_03_037_37_6]: अदर जॊतॆगॆ नम्मिंद पराजितरागिद्द भूपालरॆल्लरू दुर्योधनन पक्षवन्नु सेरिरुत्तारॆ. दुर्योधननिगॆ अवर मेलिद्द मैत्रियिंदागि अवरू अवन हितवन्ने बयसुववरागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूरिश्रवाः शलश्चैव जलसंधश्च वीर्यवान्।  
@@ -300,6 +352,11 @@ Bhurisravas, Sala, the mighty Jarasandha, Bhishma, Drona, Karna, the mighty son 
 O Bharata, they are engaged in seeking the good of Duryodhana and not of us. With full treasures and aided by large forces, they will certainly strive their best in battle. All the officers also of the Kuru army together with their sons and relatives, have been honoured by Duryodhana with wealth and luxuries. Those heroes are also much regarded by Duryodhana. This is my certain conclusion that they will sacrifice their lives for Duryodhana in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अवरु ईग दुर्योधनन हितदल्लि तॊडगिद्दारॆ, नम्म जॊतॆगिल्ल. कोशवु तुंबिरुवुदरिंद अवरु तम्म बलवन्नु हॆच्चिसिकॊळ्ळलु मत्तु तम्म पंगडदवरन्नु भद्रवन्नागिट्टुकॊळ्ळलु ऎल्ल प्रयत्नगळन्नू माडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनहिते युक्ता न तथास्मासु भारत।  
@@ -319,6 +376,11 @@ O Bharata, they are engaged in seeking the good of Duryodhana and not of us. Wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव सैन्यद ऎल्लरू - मक्कळु, अमात्यरु मत्तु सैनिकरु - ऎल्ल संपत्तु भोगगळन्नू तम्म तम्मल्लिये हंचिकॊंडिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +412,11 @@ O Bharata, they are engaged in seeking the good of Duryodhana and not of us. Wit
 Although the behaviour of Bhishma, Drona, and the illustrious Kripa, is the same towards us as towards them, yet, O thou of mighty arms, this is my certain conclusion that in order to pay off the royal favours they enjoy, they will throw their very lives, than which there is nothing dearer, in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननिंद विशेषवागि सम्मानितराद आ वीररु संग्रामदल्लि अवनिगे तम्म प्राणवन्नु पणवन्नागिडुत्तारॆ ऎंदु नन्न निश्चय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनेन ते वीरा मानिताश्च विशेषतः।  
@@ -375,6 +442,11 @@ Although the behaviour of Bhishma, Drona, and the illustrious Kripa, is the same
 <details><summary>Ganguli</summary>
 
 All of them are masters of celestial weapons, and devoted to the practice of virtue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्म, महाबाहु द्रोण, मत्तु महात्म कृपनु नम्म मत्तु अवरॊंदिगॆ ऒंदे समनागि नडॆदुकॊंडरू, राजन अन्नतिंदुदर ऋणदल्लिरुत्तारॆ ऎंदु ननगन्निसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -414,6 +486,11 @@ All of them are masters of celestial weapons, and devoted to the practice of vir
 I think they are incapable of being vanquished even by gods led by Vasava himself. There is again amongst them that mighty warrior--Karna--impetuous, and ever wrathful, master of all weapons, and invincible, and encased in impenetrable mail.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंदले आ ऎल्ल दिव्यास्त्रगळ विध्वांसरु, ऎल्ल धर्मपरायणरु संग्रामदल्लि ऎष्टे अमूल्यवागिद्दरू तम्म प्राणवन्नु अवनिगागि तॊरॆयलु सिद्धरागिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे दिव्यास्त्रविद्वांसः सर्वे धर्मपरायणाः।  
@@ -433,6 +510,13 @@ I think they are incapable of being vanquished even by gods led by Vasava himsel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रन नायकत्वदल्लिद्द देवतॆगळिंदलू अवरु अजेयरु ऎंदु ननगन्निसुत्तदॆ. अवरल्लिरुव कर्णनादरो ओर्व महारथि. सेडिट्टुकॊळ्ळुववनु. नित्यवू संहृष्टनागिरुववनु. सर्वास्त्रगळन्नू तिळिदवनु, मत्तु अभेद्य कवचदिंद रक्षितनागिरुववनु[^bmr_03_037_37_7].
+
+[^bmr_03_037_37_7]: शत्रुपक्षदवरु इष्टु प्रबलरागिरुवाग नावु प्रतिज्ञॆयन्नु मुरिदु अधर्मिगळॆंदु ऎनिसिकॊंडू, असहायकरागि नम्म शत्रुगळन्नु विनाशमाडुव साध्यतॆयिदॆये भीमसेन?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -463,6 +547,11 @@ I think they are incapable of being vanquished even by gods led by Vasava himsel
 <details><summary>Ganguli</summary>
 
 Without first vanquishing in battle all those foremost of men, unaided as thou art, how canst thou slay Duryodhana?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई ऎल्ल पुरुषसत्तमरन्नू रणदल्लि गॆल्लदे दुर्योधननन्नु कॊल्ललु, बेरॆ यारद्दू सहायविल्लदे, निनगॆ साध्यविल्ल. वृकोदर! ऎल्ल धनुस्सन्नु हिडिदवरल्लियू अति लाघववन्नु पडॆदिरुव सूतपुत्रन कुरितु चिंतिसि ननगॆ निद्रॆये बरुत्तिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -536,6 +625,11 @@ O Vrikodara, I cannot sleep thinking of the lightness of hand of that Suta's son
 "Vaisampayana continued, "Hearing these words of Yudhishthira, the impetuous Bhima became alarmed, and forbore from speaking anything.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अत्यमर्षण भीमसेननु ई मातुगळन्नु तिळिदुकॊंडु दुःखितनादनु मत्तु अपायवन्नु अरितुकॊंडु मुंदॆ एनन्नू मातन्नाडलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् वचनमाज्ञाय भीमसेनोऽत्यमर्षणः ।  
@@ -561,6 +655,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And while the sons of Pandu were thus conversing with each other, there came to that spot the great ascetic Vyasa, the son of Satyavati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पांडवरिब्बरू हीगॆ परस्पर मातनाडिकॊळ्ळुत्तिरुवाग अल्लिगॆ सत्यवती सुत, महायोगि व्यासनु आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोः संवदतोरेवं तदा पाण्डवयोर्द्वयोः।  
@@ -584,6 +683,11 @@ And while the sons of Pandu were thus conversing with each other, there came to 
 <details><summary>Ganguli</summary>
 
 And as he came, the sons of Pandu worshipped him duly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु बरुत्तिद्दंते पांडवरु अवनन्नु यथान्यायवागि पूजिसिदरु. अनंतर आ मातनाडुवरल्लि श्रेष्ठनु युधिष्ठिरनिगॆ ई मातुगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -614,6 +718,11 @@ And as he came, the sons of Pandu worshipped him duly.
 <details><summary>Ganguli</summary>
 
 Then that foremost of all speakers, addressing Yudhishthira, said, O, Yudhishthira, O thou of mighty arms, knowing by spiritual insight what is passing in thy heart, I have come to thee, O thou bull among men!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“महाबाहो! युधिष्ठिर! नरर्षभ! निन्न मनस्सु-हृदयगळल्लिरुव विषयवन्नु तिळिदिद्देनॆ. आदुदरिंदले नानु बेगने इल्लिगॆ बंदिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -648,6 +757,11 @@ _व्यासजीने कहा—_ नरश्रेष्ठ महा
 <details><summary>Ganguli</summary>
 
 The fear that is in thy heart, arising from Bhishma, and Drona, and Kripa, and Karna, and Drona's son, and prince Duryodhana, and Dussasana, I will dispell, O slayer of all foes, by means of an act enjoined by the ordinance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अमित्रघ्न! भीष्म, द्रोण, कृप, कर्ण, मत्तु द्रोणपुत्रर कुरितु निन्न हृदयवन्नु आवरिसिरुव भयवन्नु नानु विधिय दृष्टियन्नु कारणवन्नागिट्टुकॊंडु नाशपडिसुत्तेनॆ. इदन्नु केळि निन्न धृतियन्नु हिंदॆ पडॆ मत्तु इदन्नु कार्यगतगॊळिसु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -710,6 +824,11 @@ Hearing it from me, accomplish it thou with patience, and having accomplished it
 That foremost of speakers then, the son of Parasara, taking Yudhishthira to a corner, began to address him in words of deep import, saying, 'O best of the Bharatas, the time is come for thy prosperity, when, indeed Dhananjaya--that son of Pritha--will slay all thy foes in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ वाक्यविशारद पाराशर्यनु युधिष्ठिरनन्नु एकांतदल्लि करॆदु अति प्रमुखवाद ई मातुगळन्नु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत एकान्तमुन्नीय पाराशर्यो युधिष्ठिरम्।  
@@ -729,6 +848,11 @@ That foremost of speakers then, the son of Parasara, taking Yudhishthira to a co
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“भरतसत्तम! पार्थ धनंजयनु मुंदॆ रणदल्लि शत्रुगळन्नु हिंदागिसिदाग निनगॆ श्रेयस्सागुव कालवु प्राप्तवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -753,6 +877,11 @@ That foremost of speakers then, the son of Parasara, taking Yudhishthira to a co
 <details><summary>Ganguli</summary>
 
 Uttered by me and like unto success personified, accept from me this knowledge called Pratismriti that I impart to thee, knowing thou art capable of receiving it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग नानु सिद्धिये मूर्तिमत्तागिरुव प्रतिस्मृति ऎंब हॆसरिन विद्यॆयन्नु शरणु बंदिरुव निनगॆ हेळिकॊडुत्तेनॆ. स्वीकरिसु. निन्निंद इदन्नु पडॆदु महाबाहु अर्जुननु साधिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -780,6 +909,11 @@ Uttered by me and like unto success personified, accept from me this knowledge c
 <details><summary>Ganguli</summary>
 
 Receiving it (from thee), Arjuna will be able to accomplish his desire. And let Arjuna, O son of Pandu, go unto Mahendra and Rudra, and Varuna, and Kuvera, and Yama, for receiving weapon from them. He is competent to behold the gods for his asceticism and prowess.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! अस्त्रगळिगागि अवनु महेंद्र, रुद्र, वरुण, धनेश (कुबेर) मत्तु धर्मराज (यम) रल्लिगॆ होगबेकु. तन्न तपस्सु-विक्रमगळिंद मत्तु इदरिंद अवनु सुररन्नु नोडलु शक्तनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -816,6 +950,13 @@ Receiving it (from thee), Arjuna will be able to accomplish his desire. And let 
 He is even a Rishi of great energy, the friend of Narayana; ancient, eternal a god himself, invincible, ever successful, and knowing no deterioration. Of mighty arms, he will achieve mighty deeds, having obtained weapons from Indra, and Rudra, and the Lokapalas, O son of Kunti, think also of going from this to some other forest that may, O king, be fit for thy abode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवनु महातेजस्वि. नारायणन सहायक. पुरातन. सनातन. शाश्वत. विष्णुविन अंशद देव मत्तु ऋषि.
+
+इंद्र, रुद्र मत्तु लोकपालकरिंद अस्त्रगळन्नु पडॆदु ई महाबाहुवु महाकार्यवन्नु ऎसगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिरेष महातेजा नारायणसहायवान् ।  
@@ -837,6 +978,11 @@ He is even a Rishi of great energy, the friend of Narayana; ancient, eternal a g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! कौंतेय! ई वनवन्नु बिट्टु निनगॆ निवासक्कॆ योग्यवाद बेरॆ यावुदादरू वनक्कॆ होगुव योचनॆमाडु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -867,6 +1013,13 @@ He is even a Rishi of great energy, the friend of Narayana; ancient, eternal a g
 <details><summary>Ganguli</summary>
 
 To reside in one place for any length of time is scarcely pleasant.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदे जागदल्लि तुंबा समय इरुवुदरिंद संतोषवागुवुदिल्ल. मत्तु इदरिंद तापसिगळ शांततॆगॆ भंगमाडिदहागू आगुत्तदॆ. नीवु बहळष्टु वेदवेदांगपारंगत विप्ररन्नु पालिसुत्तिरुवुदरिंद मृगगळन्नु बेटॆयाडि कडिमॆमाडुत्तीरि. सस्यगळु मत्तु औषधिगळु कडिमॆयागुत्तवॆ[^bmr_03_037_37_8].”
+
+[^bmr_03_037_37_8]: नीनु ई द्वैतवनदल्लियू हॆच्चु काल इरबेड. बेरॆयावुदादरू अरण्यक्कॆ होगलु निश्चयिसु. एकॆंदरॆ, ऒंदॆडॆयल्लिये इद्दु बिडुवुदु मनस्सिग हितनॆनिसुवुदिल्ल. मेलागि, इल्लिरुव तपस्विगळिगू कालक्रमेणवागि निन्न वासवु सह्यवागदिरबहुदु. निन्न परिवारवु बहळ दॊड्डदु. निन्नन्ने अनुसरिसि बंदिरुव वेदवेदांग पारंगत अनेक ब्राह्मणरु बंदिरुत्तारॆ. इवरॆल्लर रक्षणाभारवू निन्नदागिदॆ. जनर आहारकागि इल्लिरुव जिंकॆगळू कंदमूलगळु उपयोगिसल्पडुत्तिवॆ. इन्नु मुंदॆयू नीनु इदे वनदल्लि इरुवॆयादरॆ जिंकॆगळे दॊरकद कालवू बरबहुदु. कंदमूलफलगळू सिक्कदिरबहुदु. इदरिंदागि, इल्लिये शाश्वतवागि नॆलॆसिरुव ऋषिगळिगॆ बहळ कष्टवागबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -926,6 +1079,11 @@ In thy case, it might also be productive of anxiety to the ascetics. And as thou
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तनगॆ शरणुबंदिद्द शुचनिगॆ हीगॆ हेळि भगवान् प्रभु योगतत्वज्ञ सत्यवतीसुत व्यासनु आ अनुत्तम योगविद्यॆयन्नु धीमंत धर्मराजनिगॆ हेळिकॊट्टनु. कौंतेयनिगॆ अप्पणॆयन्नित्तु अल्लिये अंतर्धाननादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा प्रपन्नाय शुचये भगवान् प्रभुः।  
@@ -963,6 +1121,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Vaisampayana continued, "Having addressed him thus, that illustrious and exalted ascetic Vyasa, of great wisdom, acquired with the mysteries of the world, then imparted unto the willing Yudhishthira the just, who had meanwhile purified himself, that foremost of sciences. And bidding farewell unto the son of Kunti, Vyasa disappeared then and there. The virtuous and intelligent Yudhishthira, however, having obtained that knowledge carefully retained it in his mind and always recited it on proper occasions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मत्म मेधावी युधिष्ठिरनादरो पुनः पुनः अभ्यासमाडि आ ब्रह्मनन्नु तन्न मनस्सिनल्लि इट्टुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरस्तु धर्मात्मा तद् ब्रह्म मनसा यतः।  
@@ -993,6 +1156,11 @@ Vaisampayana continued, "Having addressed him thus, that illustrious and exalted
 Glad of the advice given him by Vyasa, the son of Kunti then, leaving the wood Dwaitavana went to the forest of Kamyaka on the banks of the Saraswati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासन मातिनिंद संतोषगॊंड अवनु द्वैतवनवन्नु बिट्टु सरस्वती तीरदल्लिरुव काम्यक ऎन्नुव काननक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स व्यासवाक्यमुदितो वनाद् द्वैतवनात् ततः।  
@@ -1016,6 +1184,11 @@ Glad of the advice given him by Vyasa, the son of Kunti then, leaving the wood D
 <details><summary>Ganguli</summary>
 
 And, O king, numerous Brahmanas of ascetic merit and versed in the science of orthoepy and orthography, followed him like the Rishis following the chief of the celestials.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! ऋषिगळु देवेंद्रनन्नु हिंबालिसुवंतॆ शिक्षाक्षरविदराद ब्राह्मणरू तपस्विगळु सेरिकॊंडु अवनन्नु हिंबालिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1043,6 +1216,11 @@ And, O king, numerous Brahmanas of ascetic merit and versed in the science of or
 Arrived at Kamyaka, those illustrious bulls amongst the Bharata took up their residence there along with their friends and attendants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+काम्यकवनवन्नु पुनः सेरि आ महात्म भरतर्षभरु अमात्यरु मत्तु अनुचररॊंदिगॆ वासिसतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः काम्यकमासाद्य पुनस्ते भरतर्षभ।  
@@ -1066,6 +1244,11 @@ Arrived at Kamyaka, those illustrious bulls amongst the Bharata took up their re
 <details><summary>Ganguli</summary>
 
 And possessed of energy, those heroes, O king, lived there for some time, devoted to the exercise of the bow and hearing all the while the chanting of the Vedas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ मनस्वि वीररु धनुर्वेदपररागि मत्तु उत्तम वेदगळन्नु केळुत्ता अल्लि स्वल्प काल नॆलॆसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1093,6 +1276,11 @@ And possessed of energy, those heroes, O king, lived there for some time, devote
 And they went about those woods every day in search of deer, armed with pure arrows. And they duly performed all the rites in honour of the Pitris, the celestials and the Brahmanas."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू अवरु शुद्ध बाणगळिंद (विषदिंद लेपितवागिरद)  मृगगळन्नु हुडुकुत्ता बेटॆगॆ होगुत्तिद्दरु मत्तु यथाविधियागि पितृ, देवतॆगळु मत्तु ब्राह्मणरिगॆ निवेदिसुत्तिद्दरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चरन्तो मृगयां नित्यं शुद्धैर्बाणैर्मृगार्थिनः।  
@@ -1102,6 +1290,11 @@ And they went about those woods every day in search of deer, armed with pure arr
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वे प्रतिदिन हिंसक पशुओंको मारनेके लिये शुद्ध (शास्त्रानुकूल) बाणोंद्वारा शिकार खेलते थे एवं शास्त्रकी विधिके अनुसार नित्य पितरों तथा देवताओंको अपना-अपना भाग देते थे अर्थात् नित्य श्राद्ध और नित्य होम करते थे॥४५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि कैरातपर्वदल्लि काम्यकवनगमनदल्लि मूवत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

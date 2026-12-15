@@ -14,6 +14,11 @@ title_full = "092 पितर और देवताओंका श्रा�
 
 पितर और देवताओंका श्राद्धान्नसे अजीर्ण होकर ब्रह्माजीके पास जाना और अग्निके द्वारा अजीर्णका निवारण, श्राद्धसे तृप्त हुए पितरोंका आशीर्वाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+श्राद्धान्नवन्नु जीर्णिसिकॊळ्ळलागदे पितृदेवतॆगळु मत्तु देवतॆगळु पितामहनल्लिगॆ होदुदु; अग्नियु अवर अजीर्णवन्नु निवारिसिदुदु; श्राद्धदल्लि तृप्तराद पितृगळ आशीर्वाद (1-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "092 पितर और देवताओंका श्रा�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'After Nimi had acted in the way described above, all the great Rishis began to perform the sacrifice in honour of the Pitris (called the Sraddha) according to rites laid down in the ordinance. Firmly devoted to the discharge of all duties, the Rishis, having performed Sraddhas, began to also offer oblations (unto the Pitris) of sacred waters, with attention.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हीगॆ निमियु श्राद्धविधियन्नु प्रारंभिसलु सर्व महर्षिगळु विधिदृष्ट कर्मगळिंद पितृयज्ञवन्नु माडतॊडगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -53,6 +63,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मनित्यऋषिगळु यतव्रतरागि पितृयज्ञदल्लि पिंडप्रदानवन्नु माडि पुण्यतीर्थगळ जलगळिंद तर्पणवन्नू कॊडुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +94,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>Ganguli</summary>
 
 In consequence, however, of the offerings made by persons of all classes (unto the Pitris), the Pitris began to digest that food. Soon they, and the deities also with them, became afflicted with indigestion. Indeed, afflicted with the heaps of food that all persons began to give them, they repaired to the presence of Soma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! कालानुक्रमवागि चातुर्वर्ण्यदवरू श्राद्धदल्लि पितृगळिगू देवतॆगळिगू अन्नवन्नु नीडतॊडगिदरु. ऒंदे समनॆ श्राद्धदल्लि भोजनमाडुत्ता पितृगळु मत्तु देवतॆगळु तृप्तरादरु. आग अवरु अन्नवन्नु जीर्णिसिकॊळ्ळलु प्रयत्निसिदरु.
+
+पिंडगळन्नु जीर्णिसिकॊळ्ळलागदे अजीर्णदिंद पीडितराद देवतॆगळु पितृगळॊंदिगॆ सोमन बळि होदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -108,6 +130,11 @@ In consequence, however, of the offerings made by persons of all classes (unto t
 Approaching Soma they said, 'Alas, great is our affliction in consequence of the food that is offered to us at Sraddhas. Do thou ordain what is necessary for our ease.' Unto them Soma answered, saying, 'If, ye gods, ye are desirous of obtaining ease, do ye repair then into the abode of the Self-born.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सोमन बळिहोगि अजीर्णदिंद पीडितराद पितृगळु हेळिदरु: “पिंडगळिंद नावु पीडितरागिद्देवॆ. श्रेयवागुवंतॆ विधियन्नु तिळिसबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेऽब्रुवन् सोममासाद्य पितरोऽजीर्णपीडिताः ।  
@@ -131,6 +158,11 @@ Approaching Soma they said, 'Alas, great is our affliction in consequence of the
 <details><summary>Ganguli</summary>
 
 Even he will do what is for your good.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सोमनु अवरिगॆ उत्तरिसिदनु: “सुररे! श्रेयस्सन्नु बयसुवुदादरॆ स्वयंभुविन सदनक्कॆ होगि. अवनु निमगॆ श्रेयवादुदन्नु तिळिसुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -158,6 +190,11 @@ Even he will do what is for your good.'
 At these words of Soma, the deities and the Pitris then proceeded, O Bharata, to the Grandsire where he was seated on the summit of the mountains of Meru.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! सोमन वचनवन्नु केळि देवतॆगळु पितृगळॊंदिगॆ मेरुशृंगदल्लि कुळितिद्द पितामहन बळिसारिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते सोमवचनाद् देवाः पितृभिः सह भारत।  
@@ -183,6 +220,11 @@ At these words of Soma, the deities and the Pitris then proceeded, O Bharata, to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पितृगळु हेळिदरु: “भगवन्! पिंडान्नदिंद नावु तुंबा पीडॆगॊळगागिद्देवॆ. देव! प्रसन्ननागि नमगॆ श्रेयवादुदन्नु हेळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवापान्नेन भगवन् भृशं पीड्‌यामहे वयम्।  
@@ -202,6 +244,11 @@ _पितरोंने कहा—_ भगवन्! निरन्तर �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवर ई मातन्नु केळि स्वयंभुवु हेळिदनु: “नन्न पक्कदल्लिरुव ई अग्नियु निमगॆ श्रेयस्सन्नुंटुमाडुत्तानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -228,6 +275,11 @@ _पितरोंने कहा—_ भगवन्! निरन्तर �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नियु हेळिदनु: “श्राद्धद समयदल्लि नावॆल्लरू ऒट्टिगॆ भोजनमाडोण. नन्नॊडनॆ भोजन माडुव नीवु पिंडान्नवन्नु अरगिसिकॊळ्ळुविरि. अदरल्लि संशयविल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहितास्तात भोक्ष्यामो निवापे समुपस्थिते।  
@@ -248,6 +300,11 @@ _अग्नि बोले—_ देवताओ और पितरो! अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! इदन्नु केळि पितृगळु निश्चिंतरादरु. ई कारणदिंदले श्राद्धदल्लि मॊदलु अग्निगॆ हविर्भागवन्नु कॊडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा तु पितरस्ततस्ते विज्वराऽभवन्।  
@@ -267,6 +324,11 @@ _अग्नि बोले—_ देवताओ और पितरो! अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! मॊदलु अग्निगॆ हविर्भागवन्नु कॊट्टनंतर पितृगळिगॆ पिंडप्रदान माडुवुदरिंद अंतह पिंडवन्नु ब्रह्मराक्षसरु दूषितगॊळिसुवुदिल्ल. श्राद्धदल्लि अग्नियु विराजमाननागिरुवाग राक्षसरु ओडि होगुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +377,13 @@ _अग्नि बोले—_ देवताओ और पितरो! अ
 "Agni said, 'Ye sires, when a Sraddha comes, we shall together eat the offerings made to us. If ye eat those offerings with me, ye shall then, without doubt, succeed in digesting them easily.' Hearing these words of the deity of fire, the Pitris became easy of heart. It is for this reason also that in making offerings at Sraddhas a share is first offered to the deity of fire, O king. If a portion of the offerings be first made to the deity of fire at a Sraddha, O prince of men, Rakshasas of regenerate origin cannot then do any injury to such a Sraddha. Beholding the deity of fire at a Sraddha Rakshasas fly away from it. The ritual of the Sraddha is that the cake should first be offered to the (deceased) sire. Next, one should be offered to the grandsire. Next should one be offered to the great-grandsire. Even this is the ordinance in respect of the Sraddha. Over every cake that is offered, the offerer should, with concentrated attention, utter the Savitri Mantras. This other Mantra also should be uttered, viz., unto Soma who is fond of the Pitris. A woman that has become impure in consequence of the advent of her season, or one whose ears have been cut off, should not be allowed to remain where a Sraddha is being performed. Nor should a woman (for cooking the rice to be offered in the Sraddha) be brought from a Gotra other than that of the person who is performing the Sraddha. While crossing river, one should offer oblations of water unto one's Pitris, naming them all. Indeed, when one comes upon a river one should gratify one's Pitris with oblations of water. Having offered oblations of water first unto the ancestors of one's own race, one should next offer such oblations to one's (deceased) friends and relatives. When one crosses a stream on a car unto which is yoked a couple of oxen of variegated hue, or from them that cross a stream on boats, the Pitris expect oblations of water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु तंदॆगॆ पिंडप्रदान माडबेकु. नंतर पितामहनिगॆ मत्तु नंतर प्रपितामहनिगॆ पिंडप्रदान माडबेकु. इदन्ने श्राद्धविधियॆन्नुत्तारॆ. श्राद्धदल्लि ऒंदॊंदु पिंडवन्नीडुवागलू गायत्री मंत्रवन्नु उच्छरिसबेकु. “सोमाय पितृमते” ऎंदु हेळबेकु[^bmr_13_092_92_1].
+
+[^bmr_13_092_92_1]: सोमायेति च वक्तव्यं तथा पितृमतेति च।   ऎन्नुवुदक्कॆ बेरॆ अनुवादवू इदॆ: पिंडप्रदानद मॊदलु अग्निगू मत्तु सोमनिगू होमद मूलक हविर्भागगळन्नु कॊडबेकु. अदर मंत्रवु क्रमवागि हीगिदॆ: अग्नये कव्यवाहनाय स्वाहा।   सोमाय पितृमते स्वाहा।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रपितामहाय च तत एष श्राद्धविधिः स्मृतः।  
@@ -342,6 +411,11 @@ _अग्नि बोले—_ देवताओ और पितरो! अ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+श्राद्धद समयदल्लि रजस्वलॆयू, किवुडियू, मत्तु अन्यवंशक्कॆ सेरिद स्त्रीयरू इरबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोमायेति च वक्तव्यं तथा पितृमतेति च।  
@@ -362,6 +436,11 @@ _अग्नि बोले—_ देवताओ और पितरो! अ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीरन्नु दाटुत्तिरुवाग पितामहर शुभनामगळन्नु कीर्तनमाडबेकु. नदीतीरक्कॆ होगि पितृगळिगॆ पिंडप्रदान माडि तर्पणवन्नु कॊडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -388,6 +467,11 @@ _अग्नि बोले—_ देवताओ और पितरो! अ
 Those that know this always offer oblations of water with concentrated attention unto the Pitris, Every fortnight on the day of the New moon, one should make offerings unto one's deceased ancestors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु तन्न माता-पितृवर्गदवरिगॆ जलतर्पणवन्नित्तु नंतर सुहृदरिगू मातुलादि संबंधिवर्गदवरिगू जलांजलियन्नु नीडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वं स्ववंशजानां तु कृत्वाद्भिस्तर्पणं पुनः।  
@@ -407,6 +491,11 @@ Those that know this always offer oblations of water with concentrated attention
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चित्रवर्णद ऎरडु ऎत्तुगळन्नु कट्टिद गाडियल्लि कुळितु नदियन्नु दाटुववनिंदलू मत्तु नावॆयन्नु हत्तुत्तिरुवनिंदलू पितृगळु तर्पणवन्नु अपेक्षिसुत्तारॆ. तर्पणगळ विषयवन्नु तिळिदिरुववरु सदा नावॆयल्लिंदले पितृगळिगॆ तर्पणगळन्नु नीडुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -437,6 +526,13 @@ Those that know this always offer oblations of water with concentrated attention
 <details><summary>Ganguli</summary>
 
 Growth, longevity, energy, and prosperity become all attainable through devotion to the Pitris.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णपक्षद मासार्धदंदु[^bmr_13_092_92_2] पितृगळिगॆ श्राद्ध-तर्पणादिगळन्नु माडबेकु. पितृवर्तिगळागि श्राद्धवन्नु माडिदवरिगॆ पुष्टि, आयुस्सु, वीर्य मत्तु श्रीगळु वृद्धियागुत्तवॆ.
+
+[^bmr_13_092_92_2]: कृष्णपक्षस्य मासार्धे ऎन्नुवुदक्कि अमवास्यॆ ऎंदु अर्थैसलागिदॆ. आदरॆ शुक्लपक्षदिंद मासवन्नु ऎणिसिदरॆ मासार्धवु हुण्णिमॆयागुत्तदॆ. हिंदॆ कृष्णपक्षदिंदले मासद ऎणिकॆयित्तु. ईगलू उत्तर भारतदल्लि कृष्णपक्षदिंदले मासवु प्रारंभवागुत्तदॆ (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -471,6 +567,11 @@ Growth, longevity, energy, and prosperity become all attainable through devotion
 <details><summary>Ganguli</summary>
 
 The Grandsire Brahman, Pulastya, Vasishtha, Pulaha, Angiras, Kratu and the great Rishi Kasyapa--these, O prince of Kuru's race, and regarded as great masters of Yoga. They are numbered among the Pitris. Even this is the high ritual in respect of the Sraddha, O monarch! Through Sraddhas performed on earth the deceased members of one race become freed from a position of misery. I have thus, O prince of Kuru's race, expounded to thee agreeably with the scriptures, the ordinances in respect of Sraddhas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुकुलश्रेष्ठ! पितामह ब्रह्म, पुलस्त्य, वसिष्ठ, पुलह, अंगिर, क्रतु, महानृषि कश्यप, इवरु महायोगेश्वररॆंदु हेळल्पट्टिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -513,6 +614,13 @@ I shall once more discourse to thee on gifts." [^g13_13_92_3_n1] [^g13_13_92_3_n
 [^g13_13_92_3_n2]: Ravana and other Rakshasas who spring from Pulastya's line are known as Brahma-Rakshasas or Rakshasas of regenerate origin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इवरे पितृगळु. इदे परम श्राद्धविधियु. पिंडसंबंध कर्मगळिंदले प्रेतरूपदल्लिरुव पितृगळु मुक्तरागुत्तारॆ.
+
+पुरुषश्रेष्ठ! हीगॆ श्राद्धद उत्पत्तिय विषयवागि हेळिद्देनॆ. इन्नु मुंदॆ पूर्वनिर्दिष्ट परम दानद कुरितु हेळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रेतास्तु पिण्डसम्बन्धान्मुच्यन्ते तेन कर्मणा ॥ २२ ॥  
@@ -523,6 +631,11 @@ I shall once more discourse to thee on gifts." [^g13_13_92_3_n1] [^g13_13_92_3_n
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 प्रेत (मरे हुए पिता आदि) पिण्डके सम्बन्धसे प्रेतत्वके कष्टसे छुटकारा पा जाते हैं। पुरुषश्रेष्ठ! यह मैंने शास्त्रके अनुसार तुम्हें पूर्वमें बताये श्राद्धकी उत्पत्तिका प्रसंग विस्तारपूर्वक बताया है। अब दानके विषयमें बताऊँगा॥२२-२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि श्राद्धकल्प ऎन्नुव तॊंभत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

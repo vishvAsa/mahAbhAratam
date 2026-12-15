@@ -14,6 +14,11 @@ title_full = "014 धृतराष्ट्रका विलाप करत
 
 धृतराष्ट्रका विलाप करते हुए भीष्मजीके मारे जानेकी घटनाको विस्तारपूर्वक जाननेके लिये संजयसे प्रश्न करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीष्मन वधॆयन्नु केळि धृतराष्ट्रन विलाप (1-75).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "014 धृतराष्ट्रका विलाप करत
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said,--'How hath Bhishma, that bull among the Kurus, been slain by Sikhandin? How did my father, who resembled Vasava himself, fall down from his car?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “कुरुगळ ऋषभ भीष्मनु शिखंडियिंद हेगॆ हतनादनु? वासवोपमनाद नन्न पितनु रथदिंद हेगॆ बिद्दनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _धृतराष्ट्र बोले—_ संजय! कुरुक�
 What became of my sons, O Sanjaya, when they were deprived of the mighty Bhishma who was like unto a celestial, and who led life of Brahmacharyya for the sake of his father?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! तंदॆगागि ब्रह्मचर्यवन्नु पालिसिद, देवतॆगळंतॆ बलशालियागिद्द भीष्मनिल्लदे नन्न पुत्ररु हेगिद्दारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथमाचक्ष्व मे योधा हीना भीष्मेण संजय।  
@@ -83,6 +98,11 @@ What became of my sons, O Sanjaya, when they were deprived of the mighty Bhishma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महासत्व, महेष्वास, महाबलि, महारथि, नरव्याघ्रनु हतनागलु अवर मनस्सु हेगिदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -115,6 +135,11 @@ What became of my sons, O Sanjaya, when they were deprived of the mighty Bhishma
 Upon the fall of that tiger among men who was endued with great wisdom, great capacity for exertion, great might and great energy, how did our warriors feel?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुगळ ऋषभ, वीर, युद्धदल्लि कंपिसद, पुरुषर्षभनु हतनागिद्दानॆंदु ननगॆ एनु हेळिदॆयो अदरिंद नन्नन्नु परम दुःखवु आवरिसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्तिं परामाविशति मनः शंससि मे हतम्।  
@@ -138,6 +163,11 @@ Upon the fall of that tiger among men who was endued with great wisdom, great ca
 <details><summary>Ganguli</summary>
 
 Hearing that bull amongst the Kurus, that foremost of men, that unwavering hero is slain, great is the grief that pierceth my heart. While advancing (against the foe), who followed him and who proceeded ahead? Who stayed by his side? Who proceeded with him?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! अवनन्नु यारु अनुसरिसि होगुत्तिद्दरु? यारु मुंदिद्दरु? यारु अवन पक्कदल्लिद्दरु? मत्तु यारु अवनॊंदिगॆ होगुत्तिद्दरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -171,6 +201,11 @@ Hearing that bull amongst the Kurus, that foremost of men, that unwavering hero 
 What brave combatants followed behind (protecting his rear) that tiger among car-warriors, that wonderful archer, that bull among Kshatriyas, while he penetrated into the divisions of the foe?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुगळ सेनॆयन्नु हॊगुवाग आ रथशार्दूल, अच्युत, क्षत्रियर्षभनन्नु याव शूररु हिंदिनिंद रक्षणॆगॆंदु अनुसरिसुत्तिद्दरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 के शूरा रथशार्दूलमद्भुतं क्षत्रियर्षभम्।  
@@ -190,6 +225,11 @@ What brave combatants followed behind (protecting his rear) that tiger among car
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यनु कत्तलॆयन्नु कळॆयुवंतॆ शत्रुसैन्यवन्नु कळॆयुत्तिरुव आ अमित्रह, सहस्ररश्मिप्रतिमनु शत्रुगळल्लि भयवन्नु तंदु रणदल्लि कौरवशासनदंतॆ दुष्कर कर्मगळन्नु माडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -218,6 +258,11 @@ What brave combatants followed behind (protecting his rear) that tiger among car
 While seizing the hostile ranks, what warriors opposed that slayer of foes resembling the luminary of thousand rays, who spreading terror among the foe destroyed their ranks like the Sun destroying darkness, and who achieved in battle amongst the ranks of Pandu's sons feats exceedingly difficult of accomplishment? How, indeed, O Sanjaya, did the Pandavas oppose in battle the son of Santanu, that accomplished and invincible warrior when he approached them smiting?
 
 Slaughtering the (hostile) ranks, having arrows for his teeth, and full of energy, with the bow for his wide-open mouth, and with the terrible sword for his tongue, and invincible, a very tiger among men, endued with modesty, and never before vanquished, alas, how did Kunti's son overthrow in battle that unconquered one, undeserving as he was of such a fate, --that fierce bowman shooting fierce shafts, stationed on his excellent car, and plucking off the heads of foes (from their bodies)--that warrior, irresistible as the Yuga-fire, beholding whom addrest for battle the great army of the Pandavas always used to waver? Mangling the hostile troops for ten nights, alas, that slayer of ranks hath set like the Sun, having achieved feats difficult of achievement. He who, scattering like Sakra himself and inexhaustible shower of arrows, slew in battle a hundred millions of warriors in ten days, that scion of Bharata's race, now lieth, although he deserveth it not, on the bare ground, in the field of battle, deprived of life, a mighty tree uprooted by the winds, as a result of my evil counsels! Beholding Santanu's son Bhishma of terrible prowess, how indeed, could the army of the Pandavas succeed in smiting him there? How did the sons of Pandu battle with Bhishma? How is it, O Sanjaya, that Bhishma could not conquer when Drona liveth?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि सेनॆगळन्नु मुत्तिगॆ हाकुवाग दुराधर्ष कृत्यवन्नु माडुव अवनन्नु यारु तडॆगट्टि कॊनॆगॊळिसिदरु? पांडवरु युद्धदल्लि शांतनवनन्नु हेगॆ तडॆदरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -249,6 +294,11 @@ Slaughtering the (hostile) ranks, having arrows for his teeth, and full of energ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सेनॆगळन्नु कडियुत्तिरुव आ शरदंष्ट्र, तरस्वि, चापदंतॆ बायितॆरॆदुकॊंडिद्द, घोर खड्गदंथह नालगॆयुळ्ळ, दुरासद, अन्यरन्नु मीरिसिद्द, पुरुषव्याघ्र, ह्रीमंत, अपराजित आ अजितनन्नु युद्धदल्लि कौंतेयरु हेगॆ उरुळिसिदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निकृन्तन्तमनीकानि शरदंष्ट्रं मनस्विनम् ।  
@@ -270,6 +320,11 @@ Slaughtering the (hostile) ranks, having arrows for his teeth, and full of energ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उग्ररल्लिये उग्रधन्वियाद, उत्तम रथदल्लि चलिसुत्तिद्द, शत्रुगळ शिरगळन्नु तीक्ष्णबाणगळिंद कत्तरिसुत्तिद्द, यारन्नु नोडि पांडवर महासेनॆयु युद्धदल्लि तत्तरिसुत्तित्तो आ कालाग्नियंतॆ दुर्धर्षनागिद्द, नित्यवू समर उत्सुकनागिद्द अवनु नन्न सेनॆयन्नु हत्तु रात्रि मत्तु हगलु परिरक्षिसि सुदुष्कर कार्यवन्नु माडि आदित्यनंतॆ अस्तनागिद्दानॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +403,11 @@ Slaughtering the (hostile) ranks, having arrows for his teeth, and full of energ
 When Kripa, again, was near him, and Drona's son (Aswatthaman) also, how could Bhishma, that foremost of smiters be slain?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनंतॆ यारु अक्षय शरगळ मळॆयन्ने सृष्टिसि हत्तु दिनगळ युद्धदल्लि प्रतिदिनवू हत्तुसाविर योधरन्नु संहरिसिदनो आ भारतनु अनर्हनागिद्दरू नन्न दुर्मंत्रदिंदागि भिरुगाळियिंद हॊडॆयल्पट्ट मरदंतॆ भूमियमेलॆ हॊडॆदुरुळि मलगिद्दानॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः स शक्र इवाक्षय्यं वर्षं शरमयं क्षिपन्।  
@@ -378,6 +438,11 @@ When Kripa, again, was near him, and Drona's son (Aswatthaman) also, how could B
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि शांतनव भीष्मन भीमपराक्रमवन्नु नोडि पांडवर सेनॆयु हेगॆ ताने अवनन्नु हॊडॆदुरुळिसलु शक्यवायितु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं शान्तनवं दृष्ट्वा पाण्डवानामनीकिनी।  
@@ -398,6 +463,11 @@ When Kripa, again, was near him, and Drona's son (Aswatthaman) also, how could B
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! पांडुनंदनरु भीष्मनॊंदिगॆ हेगॆ युद्ध माडिदरु? द्रोणनु जीवितविरुवागले अवरु हेगॆ भीष्मनन्नु गॆद्दरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं भीष्मेण संग्रामं प्राकुर्वन् पाण्डुनन्दनाः।  
@@ -417,6 +487,11 @@ When Kripa, again, was near him, and Drona's son (Aswatthaman) also, how could B
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरद्वाजात्मज द्रोणनु सनिहदल्लिये इरुवाग प्रहरिगळल्लि श्रेष्ठ भीष्मनु हेगॆ ताने निधन हॊंदिदनु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +516,11 @@ When Kripa, again, was near him, and Drona's son (Aswatthaman) also, how could B
 <details><summary>Ganguli</summary>
 
 How could Bhishma who was reckoned as an Atiratha and who could not be resisted by the very gods, be slain in battle by Sikhandin, the prince of Panchala?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अतिरथनॆंदॆनिसिकॊंड, देवतॆगळिगू जयिसलसाध्यनाद भीष्मनु पांचाल शिखंडियिंद युद्धदल्लि हेगॆ संहरिसल्पट्टनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -470,6 +550,11 @@ How could Bhishma who was reckoned as an Atiratha and who could not be resisted 
 He, who always regarded himself as the equal of the mighty son of Jamadagni in battle, he whom Jamadagni's son himself could not vanquish, he who resembled Indra himself in prowess,--alas, O Sanjaya, tell me how that hero, Bhishma, born in the race of Maharathas, was slain in battle, for without knowing all the particulars I cannot regain my equanimity. What great bowmen of my army, O Sanjaya, did not desert that hero of unfading glory?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारु नित्यवू महाबल जामदग्न्यनॊडनॆ रणदल्लि स्पर्धिसुत्तिद्दनो, जामदग्न्यनिंद गॆल्ललसाध्यनागिद्दनो अ शक्रतुल्यपराक्रमि, महारथि, भीष्मनन्नु समरदल्लि संहरिसलायितॆंदरॆ अदर कुरितु ननगॆ हेळु संजय! इल्लदिद्दरॆ ननगॆ नॆम्मदिये इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः स्पर्धते रणे नित्यं जामदग्न्यं महाबलम्।  
@@ -495,6 +580,11 @@ He, who always regarded himself as the equal of the mighty son of Jamadagni in b
 <details><summary>Ganguli</summary>
 
 What heroic warriors, again, at Duryodhana's command, stood around that hero (for protecting him)?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! नन्नवराद याव महेष्वासरु आ अच्युतनन्नु बिट्टुकॊडलिल्ल? दुर्योधनन कडॆयवराद याव वीररु अवनन्नु सुत्तुवरॆदिद्दरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -525,6 +615,11 @@ What heroic warriors, again, at Duryodhana's command, stood around that hero (fo
 <details><summary>Ganguli</summary>
 
 When all the Pandavas placing Sikhandin in their van advanced against Bhishma, did not all the Kurus, O Sanjaya, stay by the side of that hero of unfading prowess?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यावाग शिखंडियन्नु मुंदिरिसिकॊंडु पांडवरॆल्लरू भीष्मन समीप बंदरो आग कुरुगळु भयदिंद आ अच्युतनन्नु त्यजिसि होगलिल्ल ताने?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -608,6 +703,11 @@ In that irresistible bull of Bharata's race, were truth, and intelligence, and p
 Alas, how was he slain in battle?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उन्नत महामेघगळ गुडुगिनंतॆ बिल्लिन शब्धवुळ्ळ, बिल्लिन हॆदॆय ठेंकारवु मॊळगुत्तिरलु कौंतेयर, पांचालर मत्तु सृंजयर मेलॆ मळॆसुरिसि शत्रुगळ रथगळन्नु आ वीरनु वज्रभृतुवु दानवरन्नु हेगो हागॆ पुडिमाडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मौर्वीघोषस्तनयित्नुः पृषत्कपृषतो महान् ।  
@@ -669,6 +769,11 @@ Like unto a mighty cloud of high altitude, having the twang of his bowstring for
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि बाणगळु दुरासद मॊसळॆगळो मत्तु बिल्लुगळु अलॆगळो अंथह अस्त्र मत्तु बाणगळ सागरदंतिद्द, द्वीपवे इल्लद अक्षय सागरदंतिद्द, तॆप्पवे काणद अल्लोलकल्लोलगॊंड सागरदंतिद्द, गदॆ-खड्गगळु तिमिंगिलगळंतिद्द, बहुसंख्यॆयल्लि कुदुरॆ, आनॆ, पदातिगळु ओडाडुत्तिरुव आ सेनॆयन्नु, सागरवन्नु दडवु ऎदुरिसि तडॆवंतॆ याव वीररु तडॆदरु? –
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -776,6 +881,13 @@ Who were the heroes that resisted, like the bank resisting the surging sea, that
 If he was protected by (our) heroes, and if they were protected by. him, why could he not then speedily vanquish in battle the army of the Pandavas, invincible though it be? Indeed, O Sanjaya, how could the Pandavas succeed even in striking Bhishma who was like Parameshti himself, that Lord and creator of all creatures? Thou tellest me, O Sanjaya, if the disappearance of that Bhishma, that tiger among men, who was our refuge and relying upon whom the Kurus were fighting with their foes, that warrior of mighty strength relying on whose energy my son had never reckoned the Pandavas, alas, how hath he been slain by the enemy?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! भीष्मनु दुर्योधनन हितक्कागि समरदल्लि ई कॆलसवन्नु माडुत्तिरुवाग अवन मुंदॆ यारिद्दरु?
+
+अमिततेजस भीष्मन ऎडचक्रवन्नु यारु रक्षिसुत्तिद्दरु? अवन मुंदॆ याव वीर यतव्रतरु अवनन्नु बॆंबलिसुत्तिद्दरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मो यदकरोत् कर्म समरे संजयारिहा।  
@@ -811,6 +923,11 @@ If he was protected by (our) heroes, and if they were protected by. him, why cou
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनन्नु अंत्यदल्लि यारु मुंदिनिंद रक्षिसुत्तिद्दरु? युद्ध माडुत्तिरुव आ वीरन बलचक्रवन्नु याववीररु रक्षिसुत्तिद्दरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 के पुरस्तादवर्तन्त रक्षन्तो भीष्ममन्तिके।  
@@ -830,6 +947,11 @@ If he was protected by (our) heroes, and if they were protected by. him, why cou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! अवन ऎडचक्रदल्लिद्दुकॊंडु यारु सृंजयरन्नु सदॆबडिदरु? युद्धदल्लि तॊडगिरुवाग आ दुरासदन मुंदिन चक्रगळन्नु यारु रक्षिसिदरु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -851,6 +973,11 @@ If he was protected by (our) heroes, and if they were protected by. him, why cou
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! दुर्गम गतियल्लि होगुत्तिरुव अवनन्नु ऎरडू कडॆगळिंद यारु रक्षिसिदरु? युद्धदल्लि यारु परवीररु अवनॊंदिगॆ प्रतियुद्ध माडिदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्श्वतः केऽभ्यरक्षन्त गच्छन्तो दुर्गमां गतिम्।  
@@ -871,6 +998,11 @@ If he was protected by (our) heroes, and if they were protected by. him, why cou
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वीररिंद रक्षिसल्पट्टिद्दरू, अवरन्नु रक्षिसुत्तिद्दरू हेगॆ अवनु युद्धदल्लि आ दुर्जय सेनॆयन्नु तक्षणवे गॆल्ललिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्ष्यमाणः कथं वीरैर्गोप्यमानाश्च तेन ते।  
@@ -890,6 +1022,11 @@ If he was protected by (our) heroes, and if they were protected by. him, why cou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! सर्वलोकेश्वर, परमेष्ठि, प्रजापतियंतिद्दरू अवनन्नु पांडवरु हेगॆ हॊडॆयलु शक्यरादरु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -922,6 +1059,11 @@ If he was protected by (our) heroes, and if they were protected by. him, why cou
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+याव द्वीपवन्नु अवलंबिसि कुरुगळु शत्रुगळॊंदिगॆ युद्ध माडुत्तिरुवरो आ नरव्याघ्र भीष्मनु निमग्ननागिद्दुदन्नु हेळुत्तिद्दीयॆ संजय!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मिन् द्वीपे समाश्वस्य युध्यन्ते कुरवः परैः।  
@@ -941,6 +1083,11 @@ If he was protected by (our) heroes, and if they were protected by. him, why cou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यार वीर्यवन्नु अवलंबिसि नन्न पुत्ररु पांडवरन्नु गणनॆगॆ तॆगॆदुकॊंडिरलिल्लवो अवनन्ने शत्रुगळु हेगॆ संहरिसिदरु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -969,6 +1116,11 @@ If he was protected by (our) heroes, and if they were protected by. him, why cou
 <details><summary>Ganguli</summary>
 
 In days of yore, all the gods while engaged in slaying the Danavas, sought the aid of that invincible warrior, viz., my father of high vows. That foremost of sons endued with great energy, on whose birth the world-renowned Santanu abandoned all grief, melancholy, and sorrows, how canst thou tell me, O Sanjaya, that that celebrated hero, that great refuge of all, that wise and holy personage who was devoted to the duties of his order and conversant with the truths of the Vedas and their branches, hath been slain? Accomplished in every weapon and endued with humility, gentle and with passions under full control, and possessed of great energy as he was, alas, hearing that son of Santanu slain I regard the rest of my army as already slain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ दानवरन्नु सदॆबडियलु बयसि इंद्रनू सेरि देवतॆगळु केळिद्द नन्न तंदॆ युद्ध दुर्मद महाव्रतनु, लोकशंकर शंतनुविगॆ हुट्टि पुत्रलक्ष्मणनागिद्दु अवन शोक, दुःख मत्तु दैन्यतॆगळन्नु कळॆद आ महावीर्यनु, आ प्रज्ञापरायण, तज्ञ, सद्धर्मनिरत, शुचि, वेदवेदांगतत्वज्ञनु हेगॆ हतनादनॆंदु ननगॆ वर्णिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1012,6 +1164,11 @@ In days of yore, all the gods while engaged in slaying the Danavas, sought the a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ सर्वास्त्रविनयोपेत, दांत, शांत, मनस्वि, शांतनवनु हतनादनॆंदु केळि उळिद सेनॆयू हतवागिरबहुदु ऎंदनिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वास्त्रविनयोपेतं शान्तं दान्तं मनस्विनम्।  
@@ -1036,6 +1193,11 @@ In days of yore, all the gods while engaged in slaying the Danavas, sought the a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वृद्ध गुरुवन्नू कॊंदु पांडवरु राज्यवन्नु बयसुत्तारॆंदरॆ धर्मक्किंतलू अधर्मवे बलवन्नु पडॆदिदॆ ऎंदु नन्न अभिप्राय.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1064,6 +1226,11 @@ In days of yore, all the gods while engaged in slaying the Danavas, sought the a
 In my judgment, unrighteousness hath now become stronger than righteousness, for the sons of Pandu desire sovereignty even by killing their venerable superior! In days of yore, Jamadagni's son Rama, who was acquainted with every weapon and whom none excelled, when addrest for battle on behalf of Amvya, was vanquished by Bhishma in combat. Thou tellest me that that Bhishma, who was the foremost of all warriors and who resembled Indra himself in the feats he achieved, hath been slain. What can be a greater grief to me than this?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ सर्वास्त्रविदु अनुत्तम जामदग्न्य रामनु अंबॆगोस्कर भीष्मनॊंदिगॆ युद्धवन्नु प्रारंभिसि सोतिद्दनु. आ इंद्रसमकर्मि, सर्वधन्विगळ ककुद भीष्मनु हतनादनॆंदु हेळिदॆयल्ला अदक्किंतलू अधिकवाद दुःखवादरू एनिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जामदग्न्यः पुरा रामः सर्वास्त्रविदनुत्तमः।  
@@ -1090,6 +1257,11 @@ In my judgment, unrighteousness hath now become stronger than righteousness, for
 <details><summary>Ganguli</summary>
 
 Endued with great intelligence, he that was not slain even by that slayer of hostile heroes, that Rama, the son of Jamadagni, who defeated in battle crowds of Kshatriyas repeatedly, he hath now been slain by Sikhandin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बहळ बारि क्षत्रियर गुंपुगळन्नु युद्धदल्लि गॆद्द, हागॆये परवीरनिघाति, युद्धदुर्मद, महावीर्य, तेजोवीर्य, बलो वीर्य भार्गव जामदग्नि रामनिंदलू सोलिसल्पडद अवनन्नु द्रुपदात्मज शिखंडियु सोलिसिदनु. अ भरतर्षभ वीर परमास्त्रविदु सर्वशास्त्रविशारद शूर कृतिननन्नु युद्धदल्लि सोलिसिद अवनु तेजस्सु-वीर्य-बलगळल्लि इन्नू हॆच्चिनवने इरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1162,6 +1334,11 @@ Without doubt, Drupada's son Sikhandin, therefore who hath slain in battle that 
 The army of my son, O Sanjaya, reft of its hero, is like an unprotected woman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ शत्रुसंसदियल्लि याव वीररु आ अमित्रघ्ननन्नु अनुसरिसिदरु? भीष्म मत्तु पांडवर युध्धवन्नु हेगॆ नडॆयितो हागॆ वरदिमाडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 के वीरास्तममित्रघ्नमन्वयुः शस्त्रसंसदि ॥ ५२ ॥  
@@ -1199,6 +1376,13 @@ Indeed, that army of mine is like a panic-struck herd of kine reft of its herdsm
 He in whom resided prowess superior to that of every one, when he was laid low on the field of battle, what was the state of mind of my army?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! वीरनन्नु कळॆदुकॊंड नन्न पुत्रन सेनॆयु रक्षकनिल्लद स्त्रीयंतागिदॆ. नन्न सेनॆयु गोपालकनिल्लद गोकुलदंतॆ भ्रांतगॊंडिदॆ.
+
+यारु सर्वलोकद परम पौरुषनागिद्दनो अवनु महाहवदल्लि कॆळगुरुळिदाग नन्न सेनॆय मनस्थितियु हेगिद्दितु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अगोपमिव चोद्भ्रान्तं गोकुलं तद् बलं मम।  
@@ -1230,6 +1414,11 @@ He in whom resided prowess superior to that of every one, when he was laid low o
 <details><summary>Ganguli</summary>
 
 What power is there, O Sanjaya, in our life, when we have caused our father of mighty energy, that foremost of righteous men in the world, to be slain? Like a person desirous of crossing the sea when he beholds the boat sunk in fathomless waters, alas, my sons, I ween, are bitterly weeping from grief on Bhishma's death.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! महावीर्यनाद लोकधार्मिकनाद तंदॆयन्नु कॊंदु इंदु नावु जीविसिरलु याव सामर्थ्यवन्नु पडॆदिद्देवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1272,6 +1461,13 @@ What power is there, O Sanjaya, in our life, when we have caused our father of m
 My heart, O Sanjaya, is surely made of adamant, for it rendeth not even after hearing the death of Bhishma, that tiger among men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दाटलु बयसिदवरु अगाधवाद नीरिनल्लि मुळुगि होगिरुव अवर नावॆयन्नु नोडिदवरंतॆ, भीष्मनु हतनागलु नन्न मक्कळु तुंबा शोकिसुत्तिरबहुदॆंदु नानु अंदुकॊळ्ळुत्तेनॆ.
+
+पुरुषव्याघ्र भीष्मनु हतनादनॆंदु केळिदरू ऒडॆयदे इद्द नन्न ई हृदयवु तुंबा सारमयवागिद्दु सुदृढवागिदॆ ऎनिसुत्तदॆयल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मे हते भृशं दुःखान्मन्ये शोचन्ति पुत्रकाः।  
@@ -1304,6 +1500,11 @@ My heart, O Sanjaya, is surely made of adamant, for it rendeth not even after he
 That bull among men in whom were weapons, intelligence, and policy, to an immeasurable extent, how, alas, hath that invincible warrior been slain in battle? Neither in consequence of weapons nor of courage, nor of ascetic merit, nor of intelligence, nor of firmness, nor of gift, can a man free himself from death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारल्लि अस्त्र, बुद्धि, मत्तु नीतिगळु अळॆयलारदष्टु इवॆयो आ दुर्धर्षनु युद्धदल्लि हेगॆ हतनादनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मिन्नस्त्राणि मेधा च नीतिश्च पुरुषर्षभे ॥ ५८ ॥  
@@ -1329,6 +1530,11 @@ That bull among men in whom were weapons, intelligence, and policy, to an immeas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अस्त्रगळिंदागली, शौर्यदिंदागली, तपस्सु-बुद्धिशक्तियिंदागली, धृतियिंदागली, मत्तु त्यागदिंदागली यावुदरिंदलू मृत्युविनिंद बिडुगडॆयु दॊरॆयुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1359,6 +1565,11 @@ That bull among men in whom were weapons, intelligence, and policy, to an immeas
 <details><summary>Ganguli</summary>
 
 Indeed, time, endued with great energy, is incapable of being transgressed by anything in the world, when thou tellest me, O Sanjaya, that Santanu's son Bhishma is dead.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! शांतनव भीष्मनु हतनाद ऎंदु नीनु हेळुवल्लि महावीर्यवाद कालवन्नु लोकदल्लि यारू दाटलु शक्यरल्ल ऎंदल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1392,6 +1603,11 @@ Indeed, time, endued with great energy, is incapable of being transgressed by an
 Burning with grief on account of my sons, in fact, overwhelmed with great sorrow, I had hoped for relief from Bhishma, the son of Santanu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रर कुरितागि शोकसंतप्तनागिद्द नानु महादुःखदल्लि चिंतिसि हिंदॆये भीष्म शंतनुनंदनन त्राणवन्नु अवलंबिसिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रशोकाभिसंतप्तो महद् दुःखमचिन्तयम् ॥ ६१ ॥  
@@ -1421,6 +1637,11 @@ Burning with grief on account of my sons, in fact, overwhelmed with great sorrow
 <details><summary>Ganguli</summary>
 
 When he beheld Santanu's son, O Sanjaya, lying on earth like the Sun (dropped from the firmament), what else was made by Duryodhana as his refuge?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजय! आदित्यनंतॆ भुविगॆ बीळुत्तिरुव शांतनुवन्नु नोडि दुर्योधननु एनु माडिदनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1454,6 +1675,11 @@ When he beheld Santanu's son, O Sanjaya, lying on earth like the Sun (dropped fr
 O Sanjaya, reflecting with the aid of my understanding, I do not see what the end will be of the kings belonging to my side and that of the enemy and now mustered in the opposing ranks of battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! नन्न स्वबुद्धियिंद योचिसिदरॆ नम्मल्लि मत्तु शत्रुगळल्लि उळिदिरुव महीक्षितरु एनु माडुत्तारॆंदु तोचुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं स्वेषां परेषां वा बुद्ध्या संजय चिन्तयन् ॥ ६३ ॥  
@@ -1483,6 +1709,11 @@ O Sanjaya, reflecting with the aid of my understanding, I do not see what the en
 <details><summary>Ganguli</summary>
 
 Alas, cruel are the duties of the Kshatriya order as laid down by the Rishis, since the Pandavas are desirous of sovereignty by even compassing the death of Santanu's son, and we also are desirous of sovereignty by offering up that hero of high vows as a sacrifice. The sons of Pritha, as also my sons, are all in the observance of Kshatriya duties. They, therefore, incur no sin (by doing) this.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शांतनवनन्नु कॊंदु पांडवरु राज्यवन्नु बयसुत्तारॆ ऎंदादरॆ ऋषिगळु हाकिकॊट्ट ई क्षत्रधर्मवु दारुणवादुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1516,6 +1747,13 @@ Alas, cruel are the duties of the Kshatriya order as laid down by the Rishis, si
 <details><summary>Ganguli</summary>
 
 Even a righteous person should do this, O Sanjaya, when direful calamities come. The display of prowess and the exhibition of the utmost might have been laid down among the duties of the Kshatriyas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नावू कूड पितामहनन्नु कॊल्लिसि राज्यवन्नु बयसुत्तिद्देवॆ. पार्थरू मत्तु नन्न पुत्ररू क्षत्रधर्मदल्लिये नॆलॆसिद्दारॆ. आदुदरिंद अवरु अपराधमाडिदंतागलिल्ल.
+
+संजय! अतिदॊड्ड आपत्तु बंदाग आर्यनु माडबेकाद कर्तव्यवे इदु. परम शक्तियन्नुपयोगिसि पराक्रमवन्नु तोरिसुवुदु क्षत्रधर्मदल्लि इदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1554,6 +1792,11 @@ Even a righteous person should do this, O Sanjaya, when direful calamities come.
 "'How, indeed, did the sons of Pandu oppose my father Bhishma, the son of Santanu, that unvanquished hero endued with modesty, while he was engaged in destroying the hostile ranks? How were the troops arrayed, and how did he battle with high-souled foes?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! सेनॆगळन्नु संहरिसुत्तिद्द, विनयनाद, अपराजित शांतनवनन्नु पांडुपुत्ररु हेगॆ कॆडविदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनीकानि विनिघ्नन्तं ह्रीमन्तमपराजितम् ॥ ६७ ॥  
@@ -1588,6 +1831,13 @@ Even a righteous person should do this, O Sanjaya, when direful calamities come.
 How, O Sanjaya, was my father Bhishma slain by the enemy? Duryodhana and Karna and the deceitful Sakuni, the son of Suvala, and Dussasana also,--what did they say when Bhishma was slain?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सेनॆगळन्नु हेगॆ रचिसलागित्तु? महात्मरु हेगॆ युद्धमाडिदरु? संजय! नन्न पित भीष्मनन्नु शत्रुगळु हेगॆ हॊडॆदुरुळिसिदरु?
+
+भीष्मनु हतनागलु जूजुकोरराद दुर्योधन, कर्ण, सौबल शकुनि मत्तु दुःशासनरु एनु हेळिदरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं वा निहतो भीष्मः पिता संजय मे परैः।  
@@ -1620,6 +1870,11 @@ How, O Sanjaya, was my father Bhishma slain by the enemy? Duryodhana and Karna a
 <details><summary>Ganguli</summary>
 
 Thither where the dice-board is constituted by the bodies of men, elephants, and steeds, and, where arrows and javelins and large swords and bearded darts from the dice, entering that frightful mansion of destructive battle's play, who were those wretched gamblers,--those bulls among men,--that gambled, making their very lives the frightful stakes?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नर-वारण-वाजिगळ शरीरगळे दाळद मनॆगळागिरुव, शर-शक्ति-गदॆ-खड्ग-तोमरगळे भयावह दाळगळागिरुव आ युद्धवॆंब द्यूतद दुरासद सभॆयन्नु प्रवेशिसि आ मंद जूजुकोर नरर्षभरु प्राणद्यूतदल्लि यारन्नु पणवागिट्टिद्दरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1657,6 +1912,11 @@ Thither where the dice-board is constituted by the bodies of men, elephants, and
 Who won, who were vanquished, who cast the dice successfully, and who have been slain, besides Bhishma, the son of Santanu?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि यारु गॆद्दरु? यारु सोतरु? यारु दाळगळन्नु चॆन्नागि हाकिदरु? शांतनव भीष्मनल्लदे बेरॆ यारु कॆळगुरुळिदरु? संजय! ननगॆ हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 के जीयन्ते जितास्तत्र कृतलक्ष्या निपातिताः ॥ ७२ ॥  
@@ -1688,6 +1948,13 @@ Who won, who were vanquished, who cast the dice successfully, and who have been 
 <details><summary>Ganguli</summary>
 
 Tell me all, O Sanjaya, for peace cannot be mine, hearing that Devavrata hath been slain,--that father of mine, of terrible deeds, that ornament of battle, viz., Bhishma! Keen anguish had penetrated my heart, born of the thought that all my children would die. Thou makest that grief of mine blaze forth, O Sanjaya, like fire by pouring clarified butter on it. My sons, I ween, are even now grieving, beholding Bhishma slain,--Bhishma celebrated in all worlds and who had taken upon himself a heavy burden.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग ननगॆ शांतियॆन्नुवुदे इल्लदंतागिदॆ. युद्धदल्लि भीमकर्मि तंदॆ देवव्रतनु हतनादनॆंदु केळि ननगॆ दुःखवु आवरिसिदॆ.
+
+संजय! पुत्ररु माडिद ई महा तप्पिनिंदागि नन्न हृदयवु आर्तवागिदॆ. अग्नियमेलॆ तुप्पवन्नु सिंपडिसि हॆच्चागि उरियुवंतॆ नीनु माडुत्तिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1725,6 +1992,11 @@ Tell me all, O Sanjaya, for peace cannot be mine, hearing that Devavrata hath be
 I will listen to all those sorrows arising from Duryodhana's act.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न मेलॆ महा भारवन्नु हॊत्तिद्द, सार्वलौकिक, विश्रुत भीष्मनु विनिहतनादुदन्नु नोडि नन्न मक्कळु शोकिसुत्तिरबहुदॆंदु अन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महान्तं भारमुद्यम्य विश्रुतं सार्वलौकिकम् ॥ ७५ ॥  
@@ -1760,6 +2032,13 @@ I will listen to all those sorrows arising from Duryodhana's act.
 Therefore, tell me, O Sanjaya, everything that happened there,--everything that happened in the battle, born of the folly of my wicked son. Ill-ordered or well-ordered, tell me everything, O Sanjaya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! दुर्योधननु माडिद आ दुःखगळन्नु नानु केळुत्तेनॆ. अल्लि नडॆदुदॆल्लवन्नू ननगॆ हेळु.
+
+मंदन बुद्धियिंद उंटागिरुव पृथ्वीशर आ संग्रामदल्लि नडॆद ऒळ्ळॆय मत्तु कॆट्टद्दॆल्लवन्नू ननगॆ हेळु संजय!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मान्मे सर्वमाचक्ष्व यद् वृत्तं तत्र संजय।  
@@ -1790,6 +2069,11 @@ Therefore, tell me, O Sanjaya, everything that happened there,--everything that 
 <details><summary>Ganguli</summary>
 
 Whatever was achieved with the aid of energy in the battle by Bhishma desirous of victory,--by that warrior accomplished in arms,--tell me all fully and in detail.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जयवन्नु बयसि संग्रामदल्लि आ तेजोयुक्त, कृतास्त्रनु एनॆल्ल माडिदनो अदन्नु यावुदन्नू बिडदे हेळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1823,6 +2107,11 @@ Whatever was achieved with the aid of energy in the battle by Bhishma desirous o
 How, in fact, the battle took place between the armies of the Kurus and the manner in which each happened.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुपांडवर सेनॆगळल्लि हेगॆ युद्धवु नडॆयितु. याव कालदल्लि एनायितो अदन्नु क्रमबद्धवागि हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तदभवद् युद्धं कुरुपाण्डवसेनयोः ॥ ७९ ॥  
@@ -1832,6 +2121,11 @@ How, in fact, the battle took place between the armies of the Kurus and the mann
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कौरवों और पाण्डवोंकी सेनाओंका वह युद्ध जिस समय, जिस क्रमसे और जिस रूपमें हुआ था, वह सब कहो॥७९-८०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भगवद्गीता पर्वदल्लि धृतराष्ट्रप्रश्नॆ ऎंब हदिनैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

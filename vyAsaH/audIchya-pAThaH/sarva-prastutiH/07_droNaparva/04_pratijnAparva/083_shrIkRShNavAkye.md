@@ -14,6 +14,11 @@ title_full = "083 अर्जुनकी प्रतिज्ञाको स
 
 अर्जुनकी प्रतिज्ञाको सफल बनानेके लिये युधिष्ठिरकी श्रीकृष्णसे प्रार्थना और श्रीकृष्णका उन्हें आश्वासन देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युद्धदल्लि जयवन्नु करुणिसॆंदु युधिष्ठिरनु कृष्णनल्लि केळिकॊंडिदुदु (1-13). कृष्णनु युधिष्ठिरनिगित्त आश्वासनॆ (14-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +69,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 Are all thy perceptions clear, O thou of unfading glory?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “मधुसूदन! निन्न रात्रियु सुखवागि कळॆयिते? अच्युत! निन्न ज्ञानेंद्रियगळॆल्लवू प्रसन्नवागिवॆये?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखेन रजनी व्युष्टा कच्चित् ते मधुसूदन।  
@@ -87,6 +97,11 @@ Are all thy perceptions clear, O thou of unfading glory?
 <details><summary>Ganguli</summary>
 
 Vasudeva also made similar enquiries of Yudhishthira. Then the orderly came and represented that the other Kshatriya warriors were waiting to be introduced.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “केळिदुदक्कॆ वासुदेवनू कूड युधिष्ठिरनन्नु केळिदनु. आग सेवकरु राजरु उपस्थितरागिद्दारॆंदु निवेदिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -118,6 +133,11 @@ Vasudeva also made similar enquiries of Yudhishthira. Then the orderly came and 
 Commanded by the king, the man introduced that concourse of heroes, consisting of Virata and Bhimasena and Dhrishtadyumna and Satyaki, and Dhrishtaketu, the ruler of the Chedis, and the mighty car-warriors, Drupada, and Sikhandin, and the twins (Nakula and Sahadeva), and Chekitana, and the ruler of the Kalikayas, and Yuyutsu, of Kuru's race, and Uttamaujas of the Panchalas, 'and Yudhamanyu, and Suvahu, and the (five) sons of Draupadi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन अनुज्ञॆय मेरॆगॆ विराट, भीमसेन, धृष्टद्युम्न, सात्यकि, शिखंडि, यमळरु, चेकितान, केकयरु, कौरव्य युयुत्सु, मत्तु पांचाल्य उत्तमौजसरन्नु प्रवेशिसलायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुज्ञातश्च राज्ञा स प्रावेशयत तं जनम्।  
@@ -147,6 +167,11 @@ Commanded by the king, the man introduced that concourse of heroes, consisting o
 These and many other Kshatriyas, approaching that high-souled bull among the Kshatriyas, sat down on excellent seats.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवरल्लदे इन्नू अन्य अनेक क्षत्रियरु क्षत्रियर्षभ महात्मन उपस्थितियल्लि प्रवेशिसि आसनगळल्लि कुळितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते चान्ये च बहवः क्षत्रियाः क्षत्रियर्षभम्।  
@@ -170,6 +195,11 @@ These and many other Kshatriyas, approaching that high-souled bull among the Ksh
 <details><summary>Ganguli</summary>
 
 Those mighty and high-souled heroes of great splendour viz., Krishna and Yuyudhana, both sat on the same seat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदे आसनदल्लि वीर महाबलशालि महात्म महाद्युती कृष्ण मत्तु युयुधानरु कुळितुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -197,6 +227,11 @@ Those mighty and high-souled heroes of great splendour viz., Krishna and Yuyudha
 Then in the hearing of them all, Yudhishthira addressing the lotus-eyed slayer of Madhu, and said unto him these sweet words: 'Relying on thee alone, we, like the celestial one, the deity of a thousand eyes, seek, victory in battle and eternal happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग युधिष्ठिरनु ऎल्लरू केळुवहागॆ मधुसूदन पुंडरीकाक्षनन्नु उद्देशिसि ई मधुर मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरस्तेषां शृण्वतां मधुसूदनम्।  
@@ -216,6 +251,11 @@ Then in the hearing of them all, Yudhishthira addressing the lotus-eyed slayer o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“अमररु हेगॆ सहस्राक्षनन्नु आश्रयिसिद्दारो हागॆ नावू कूड निन्नन्नॊब्बनन्ने युद्धदल्लि जय मत्तु शाश्वत सुखगळिगागि प्रार्थिसुत्तिद्देवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -240,6 +280,11 @@ Then in the hearing of them all, Yudhishthira addressing the lotus-eyed slayer o
 <details><summary>Ganguli</summary>
 
 Thou art aware, O Krishna, of the deprivation of our kingdom, our exile at the hands of the foe, and all our diverse woes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! शत्रुगळिंद मोसगॊंडु राज्यवन्नु कळॆदुकॊंडिदुदु मत्तु नावु विविध क्लेशगळन्नु अनुभविसिद्दुदु इवॆल्लवू निनगॆ तिळिदे इदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -272,6 +317,11 @@ Thou art aware, O Krishna, of the deprivation of our kingdom, our exile at the h
 O lord of all, O thou that art compassionate unto those that are devoted to thee, upon thee wholly rests the happiness of us all and our very existence, O slayer of Madhu! O thou of Vrishni's race, do that by which my heart may ever rest on thee!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वेश! भक्तवत्सल! मधुसूदन! नम्मदॆल्लवू- नम्म सुख, जीवन निर्वहणॆ मत्तु यात्रॆ ऎल्लवू निन्नदे!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वयि सर्वेश सर्वेषामस्माकं भक्तवत्सल।  
@@ -302,6 +352,11 @@ O lord of all, O thou that art compassionate unto those that are devoted to thee
 Do also that, O Lord, by which the proposed vow of Arjuna may be realised. O, rescue us today from this ocean of grief and rage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वार्ष्णेय! नन्न मनस्सु निन्नल्लिये इरुवंतॆ माडु! अर्जुननु बयसिदंतॆ अवन प्रतिज्ञॆयु सत्यवागुवंतॆ माडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तथा कुरु वार्ष्णेय यथा त्वयि मनो मम।  
@@ -327,6 +382,11 @@ Do also that, O Lord, by which the proposed vow of Arjuna may be realised. O, re
 O Madhava, become thou today a boat unto us that are desirous of crossing (that ocean).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माधव! दुःख-कोपमय महासागरवन्नु दाटलिच्चिसुव नमगॆ इंदु नम्मन्नु पारुगॊळिसलु नीनॊंदु नौकॆयागु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भवांस्तारयत्वस्माद् दुःखामर्षमहार्णवात् ।  
@@ -350,6 +410,11 @@ O Madhava, become thou today a boat unto us that are desirous of crossing (that 
 <details><summary>Ganguli</summary>
 
 The car-warriors desirous of slaying the foe cannot, in battle, do that (for the success of his object) which, O Krishna, the car-driver can do, if he exerts himself carefully.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! युद्धदल्लि रथिकनाद कार्तवीर्यसमनु कूड माडलागदुदन्नु रथदल्लि कुळित सारथियु माडबल्लनु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -523,6 +588,11 @@ Thus addressed in the midst of that assembly by king Yudhishthira the just, Kesa
 Treading like a lion or a bull, and exceedingly beautiful he will slay all thy foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “अमर लोकवन्नू सेरि ऎल्ल लोकगळल्लि पार्थ धनंजयनंतिरुव धनुर्धरनु यारू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सामरेष्वपि लोकेषु सर्वेषु न तथाविधः।  
@@ -549,6 +619,11 @@ _श्रीकृष्ण बोले—_ राजन्! देवता�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ वीर्यवान, अस्त्रसंपन्न, पराक्रांत, महाबल, युद्धशौंड, सदामर्षी, तेजस्सिनिंद मनुष्यरल्लिये श्रेष्ठनाद, आ युवक, वृषभस्कंध, दीर्घबाहु, महाबल, सिंहदंतॆ नडॆयुव श्रीमाननु निन्न शत्रुवन्नु संहरिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -600,6 +675,11 @@ _श्रीकृष्ण बोले—_ राजन्! देवता�
 As regards myself, I will do that by which Arjuna, the son of Kunti, may be able to consume the troops of Dhritarashtra's son like a swelling conflagration.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानू कूड कुंतीसुत अर्जुननु धार्तराष्ट्रन सेनॆगळन्नु अग्नियु कट्टिगॆयन्नु हेगो हागॆ सुट्टुबिडुवंतॆ माडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं च तत् करिष्यामि यथा कुन्तीसुतोऽर्जुनः।  
@@ -625,6 +705,11 @@ As regards myself, I will do that by which Arjuna, the son of Kunti, may be able
 This very day, Arjuna will, by his arrows despatch that vile wretch of sinful deeds, that slayer of Subhadra's son, (viz., Jayadratha), to that road from which no traveller comes back.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु अर्जुननु आ पापकर्मि, क्षुद्र, सौभद्रघातियु पुनः काणलु सिगदंतह मार्गक्कॆ बाणगळिंद कळुहिसुववनिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य तं पापकर्माणं क्षुद्रं सौभद्रघातिनम्।  
@@ -648,6 +733,11 @@ This very day, Arjuna will, by his arrows despatch that vile wretch of sinful de
 <details><summary>Ganguli</summary>
 
 Today vultures and hawks and furious jackals and other carnivorous creatures will feed on his flesh.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु अवन मांसगळन्नु हद्दुगळु, नरिगळु, तोळगळु मत्तु इतर मांसभक्षकरु भक्षिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -681,6 +771,11 @@ Today vultures and hawks and furious jackals and other carnivorous creatures wil
 O Yudhishthira, if even all the gods with Indra become his protectors today, Jayadratha will still, slain in the thick of battle, repair to Yama's capital.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन रक्षणॆगॆ इंदु इंद्रनॊंदिगॆ देवतॆगळे बंदरू संकुल युद्धदल्लि अवनु इंदु हतनागि यमन राजधानिगॆ होगुवुदु निश्चय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यस्य देवा गोप्तारः सेन्द्राः सर्वे तथाप्यसौ।  
@@ -706,6 +801,11 @@ O Yudhishthira, if even all the gods with Indra become his protectors today, Jay
 Having slain the ruler of the Sindhus, Jishnu will come to thee (in the evening). Dispel thy grief and the fever (of thy heart), O king, and be thou graced with prosperity.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु सैंधवनन्नु संहरिसि जिष्णुवु निन्न बळि बरुत्तानॆ. राजन्! ऐश्वर्यसंपन्ननागिरुव नीनु शोकरहितनागु. व्याकुलगॊळ्ळबेड.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहत्य सैन्धवं जिष्णुरद्य त्वामुपयास्यति।  
@@ -715,6 +815,11 @@ Having slain the ruler of the Sindhus, Jishnu will come to thee (in the evening)
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! आज विजयशील अर्जुन जयद्रथको मारकर ही आपके पास आयेंगे, आप ऐश्वर्यसे सम्पन्न रहकर शोक और चिन्ताको त्याग दीजिये॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि प्रतिज्ञा पर्वदल्लि श्रीकृष्णवाक्य ऎन्नुव ऐवत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

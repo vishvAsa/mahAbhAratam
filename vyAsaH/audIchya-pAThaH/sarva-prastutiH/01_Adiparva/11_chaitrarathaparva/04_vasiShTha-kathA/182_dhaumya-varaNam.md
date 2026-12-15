@@ -20,6 +20,11 @@ title_full = "182 पाण्डवोंका धौम्यको अपन
 
 पाण्डवोंका धौम्यको अपना पुरोहित बनाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अनुरूप पुरोहितर्यारिद्दारॆ ऎंदु केळलु चित्ररथनु देवलन किरिय तम्म धौम्यन कुरितु हेळि, पांडवरन्नु बीळ्कॊळ्ळुवुदु (1-5). उत्कोचक तीर्थदल्लिद्द धौम्यनन्नु पुरोहितनन्नागिसिकॊंडु, द्रौपदिय स्वयंवरक्कॆ पांडवरु मुंदुवरॆदुदु (6-12).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "182 पाण्डवोंका धौम्यको अपन
 "Arjuna asked, 'O Gandharva, thou art acquainted with everything. Tell us, therefore, which Veda-knowing Brahmana is worthy to be appointed as our priest.'
 
 "The Gandharva replied, 'There is in these woods a shrine of the name of Utkochaka.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “गंधर्व! नम्म अनुरूप पुरोहितनागबल्ल वेदविदरु यारादरू इद्दारॆये? निनगॆ ऎल्लवू तिळिदिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +87,11 @@ _अर्जुनने कहा—_ गन्धर्वराज! हम�
 <details><summary>Ganguli</summary>
 
 Dhaumya, the younger brother of Devala is engaged there in ascetic penances. Appoint him, if ye desire, your priest."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंधर्वनु हेळिदनु: “देवलन किरिय तम्मनु उत्कोचक तीर्थद वनदल्लि तपस्सन्नाचरिसुत्तिद्दानॆ. निमगिष्टवादरॆ अवनन्नु आरिसिकॊळ्ळि.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -116,6 +131,11 @@ _गन्धर्व बोला—_ कुन्तीनन्दन! इ�
 "Vaisampayana said, 'Then Arjuna, highly pleased with everything that had happened, gave unto that Gandharva, his weapon of fire with befitting ceremonies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नंतर अर्जुननु गंधर्वनिगॆ यथाविधि आग्नेयास्त्रवन्नु नीडि, प्रीतियिंद हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनोऽस्त्रमाग्नेयं प्रददौ तद् यथाविधि।  
@@ -141,6 +161,13 @@ _वैशम्पायनजी कहते हैं—_ तब अर्�
 <details><summary>Ganguli</summary>
 
 And addressing him, the Pandava also said, 'O thou best of Gandharvas, let the horses thou givest us remain with thee for a time. When the occasion cometh, we will take them from thee. Blest be thou.' Then the Gandharva and the Pandavas, respectfully saluting each other, left the delightful banks of the Bhagirathi and went wheresoever they desired.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“गंधर्वसत्तम! कुदुरॆगळन्नु सद्य निन्नल्लिये इट्टुको. नमगॆ बेकादाग अवुगळन्नु तॆगॆदुकॊळ्ळुत्तेवॆ. निनगॆ मंगळवागलि!”
+
+गंधर्व मत्तु पांडवरु अन्योन्यरिंद बीळ्कॊंडु रम्य भागीरथियन्नु दाटि मुंदॆ हॊरटरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -170,6 +197,11 @@ And addressing him, the Pandava also said, 'O thou best of Gandharvas, let the h
 Then, O Bharata, the Pandavas going to Utkochaka, the sacred asylum of Dhaumya installed Dhaumya as their priest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! नंतर अवरु उत्कोचक तीर्थदल्लि धौम्याश्रमक्कॆ होगि धौम्यनन्नु तम्म पुरोहितनन्नागि आरिसिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत उत्कोचकं तीर्थं गत्वा धौम्याश्रमं तु ते।  
@@ -193,6 +225,11 @@ Then, O Bharata, the Pandavas going to Utkochaka, the sacred asylum of Dhaumya i
 <details><summary>Ganguli</summary>
 
 And Dhaumya, the foremost of all conversant with the Vedas, receiving them with presents of wild fruits and (edible) roots, consented to become their priest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्ववेदविदरल्लि श्रेष्ठ धौम्यनु अवरन्नु पाद्य, फलमूल मत्तु पौरोहित्यदिंद स्वीकरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -223,6 +260,11 @@ And Dhaumya, the foremost of all conversant with the Vedas, receiving them with 
 <details><summary>Ganguli</summary>
 
 And the Pandavas with their mother forming the sixth of the company, having obtained that Brahmana as their priest regarded their sovereignty and kingdom as already regained and the daughter of the Panchala king as already obtained in the Swayamavara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनन्नु मुंदिट्टुकॊंड पांडवरिगॆ ईग संपत्तु, राज्य मत्तु स्वयंवरवन्नु गॆल्लुव भरवसॆ उंटायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -261,6 +303,11 @@ And the Pandavas with their mother forming the sixth of the company, having obta
 And those bulls of the Bharata race, having obtained the master Dhaumya as their priest, also regarded themselves as placed under a powerful protector.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आरनॆयवळागि तायियन्नु हॊंदिद्द आ भरतर्षभरु संगड गुरुविरुवुदरिंद तम्मन्नु तावे नाथवंतरॆंदु भाविसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरोहितेन तेनाथ गुरुणा संगतास्तदा।  
@@ -284,6 +331,11 @@ And those bulls of the Bharata race, having obtained the master Dhaumya as their
 <details><summary>Ganguli</summary>
 
 And the high-souled Dhaumya, acquainted with the true meaning of the Vedas and every rule of morality, becoming the spiritual preceptor of the virtuous Pandavas, made them his Yajamanas (spiritual disciples).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उदारमनस्क गुरुवु वेदार्थतत्वज्ञानियागिद्दनु. अवनिंदागिये धर्मविद सर्वविद पार्थरु यागगळन्नु माडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -311,6 +363,11 @@ And the high-souled Dhaumya, acquainted with the true meaning of the Vedas and e
 And that Brahmana, beholding those heroes endued with intelligence and strength and perseverance like unto the celestials, regarded them as already restored, by virtue of their own accomplishments to their sovereignty and kingdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु बुद्धिवीर्यबलोत्साहगळिंद कूडिद्द देवतॆगळंतॆ आ वीररु स्वधर्मदिंदले राज्यवन्नु हॊंदुत्तारॆ ऎंदु तिळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वीरांस्तु सहितान् मेने प्राप्तराज्यान् स्वधर्मतः।  
@@ -336,6 +393,11 @@ And that Brahmana, beholding those heroes endued with intelligence and strength 
 Then those kings of men, having had benedictions uttered upon them by that Brahmana, resolved to go, accompanied by him, to the Swayamvara of the Princess of Panchala.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर मार्गवु मंगळकरवागलि ऎंदु हरसिदनु. नंतर आ मनुजाधिपरु ऒट्टिगे पांचालिय स्वयंवरक्कॆ होगलु निर्धरिसिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतस्वस्त्ययनास्तेन ततस्ते मनुजाधिपाः ।  
@@ -345,6 +407,11 @@ Then those kings of men, having had benedictions uttered upon them by that Brahm
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 धौम्यने पाण्डवोंके लिये स्वस्तिवाचन किया। तदनन्तर उन नरश्रेष्ठ पाण्डवोंने एक साथ द्रौपदीके स्वयंवरमें जानेका निश्चय किया॥१२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि चैत्रपर्वदल्लि धौम्यपुरोहितकरणदल्लि नूराऎप्पत्त्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "075 श्रीकृष्णका अर्जुनको क
 
 श्रीकृष्णका अर्जुनको कौरवोंके जयद्रथकी रक्षाविषयक उद्योगका समाचार बताना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कौरव शिबिरदल्लि नडॆदुदन्नु वरदि माडुत्ता कृष्णनु “ऒट्टिगे आ नरव्याघ्ररन्नु जयिसुवुदु शक्यविल्लवॆनिसुत्तदॆ” ऎंदु अर्जुननिगॆ हेळिदुदु (1-30). अर्जुनन धैर्ययुक्त मातुगळु (31-56).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "075 श्रीकृष्णका अर्जुनको क
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'After Partha had vowed the death of the ruler of the Sindhus, the mighty-armed Vasudeva addressed Dhananjaya and said,--With the consent of thy brothers (alone, but without consulting me), thou hast sworn, saying--I will slay the ruler of the Sindhus! This hath been an act of great rashness (on thy part)!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “पार्थनु सिंधुराजन वधॆय प्रतिज्ञॆयन्नु माडलु महाबाहु वासुदेवनु धनंजयनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _संजय कहते हैं—_ राजन्! जब अर्जु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“सहोदरर अभिप्रायगळन्नु तिळियदॆये नीनु “नाळॆ सैंधवनन्नु कॊल्लुत्तेनॆ!” ऎंदु अतिसाहस कार्यवन्नु मातिन मूलक केळिसिबिट्टे!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -95,6 +110,11 @@ _संजय कहते हैं—_ राजन्! जब अर्जु
 Without consulting me, thou hast taken up a great weight (upon thy shoulders)! Alas, how shall we escape the ridicule of all men?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्नॊडनॆ कूड विचारिसदे नीनु अतिभारवाद ई कार्यवन्नु वहिसिकॊंडिरुवॆ. ईग नावु सर्वलोकद अपहास्यक्कॆ ऒळगागदंतॆ हेगॆ मुंदुवरॆयबेकु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असम्मन्त्र्य मया सार्धमतिभारोऽयमुद्यतः ।  
@@ -120,6 +140,11 @@ Without consulting me, thou hast taken up a great weight (upon thy shoulders)! A
 I had sent some spies into the camp of Dhritarashtra's son. Those spies, quickly coming unto me, gave me this information, viz., that after thou, O lord, hadst vowed to slay the ruler of the Sindhus, loud leonine shouts, mingled with the sounds of (our) musical instruments, were heard by the Dhritarashtras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धार्तराष्ट्रन शिबिरक्कॆ नानु कळुहिसिद चररु शीघ्रवागि बंदु अल्लि नडॆदुदन्नु ननगॆ तिळिसिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धार्तराष्ट्रस्य शिबिरे मया प्रणिहिताश्चराः।  
@@ -139,6 +164,11 @@ I had sent some spies into the camp of Dhritarashtra's son. Those spies, quickly
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु सिंधुराजवधॆय प्रतिज्ञॆ माडिदाग इल्लि आद महा सिंहनादवन्नु अवरु केळिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -171,6 +201,11 @@ I had sent some spies into the camp of Dhritarashtra's son. Those spies, quickly
 In consequence of that uproar, the Dhritarashtras, with their well-wishers, became terrified,--These leonine shouts are not, causeless!--thought they, and waited (for what would ensue).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ शब्धदिंद भयगॊंड सैंधवनॊंदिगॆ धार्तराष्ट्ररु इदु अकस्मात्तागि केळिबंद सिंहनादवल्लवॆंदु अभिप्रायपट्टु ऒट्टु गूडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन शब्देन वित्रस्ता धार्तराष्ट्राः ससैन्धवाः।  
@@ -196,6 +231,11 @@ In consequence of that uproar, the Dhritarashtras, with their well-wishers, beca
 O thou of mighty arms, an uproarious din then arose amongst the Kauravas, of their elephants and steeds and infantry.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाभुज! कौरवर सेनॆगळल्लियू आनॆ-कुदुरॆ-पदातिगळ मत्तु रथघोषद भैरव शब्धवु केळिबंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुमहान् शब्दसम्पातः कौरवाणां महाभुज।  
@@ -219,6 +259,11 @@ O thou of mighty arms, an uproarious din then arose amongst the Kauravas, of the
 <details><summary>Ganguli</summary>
 
 And a terrible rattle was also heard of their cars.--Having heard of the death of Abhimanyu, Dhananjaya, deeply afflicted will in wrath come out in the night for battle!--Than king even thus, they waited (ready for battle). While preparing themselves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अभिमन्युविन वधॆयन्नु केळि आर्तनाद धनंजयनु निश्चयवागि क्रोधदिंद रात्रिये युद्धक्कॆ हॊरडुत्तानॆ ऎंदु योचिसि अवरु सन्नद्धरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -252,6 +297,11 @@ And a terrible rattle was also heard of their cars.--Having heard of the death o
 O thou of eyes like lotus-petals, they then learnt truly the vow about the slaughter of the ruler of the Sindhus, made by thee that art wedded to truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजीवलोचन! आग अवरु सत्यवतनाद नीनु सिंधुराजन वधॆय कुरितु माडिद प्रतिज्ञॆय सत्यवन्नु केळि तिळिदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैर्यतद्भिरियं सत्या श्रुता सत्यवतस्तव।  
@@ -275,6 +325,11 @@ O thou of eyes like lotus-petals, they then learnt truly the vow about the slaug
 <details><summary>Ganguli</summary>
 
 Then all the counsellors of Suyodhana became heartless and frightened like little animals. As regards king Jayadratha, that ruler of the Sindhus and the Sauviras, overwhelmed with grief and becoming thoroughly cheerless he stood up and entered his own tent with all his counsellors. Having consulted (with them) about every remedy that could benefit him at a time when he stood in need of consultation, he proceeded to the assembly of the (allied) kings and there said these words unto Suyodhana--Dhananjaya thinking me to be the slayer of his son, will tomorrow encounter me in battle!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग सुयोधन मत्तु अवन अमात्यरु क्षुद्रमृगगळंतॆ भयगॊंडु विमनस्करागि कुळितुकॊंडरु. आग दीन सौवीर सिंधुगळ ऒडॆय राजा जयद्रथनु तुंबा दुःखितनागि ऎद्दु अमात्यरॊडगूडि तन्न शिबिरक्कॆ तॆरळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -317,6 +372,11 @@ Then all the counsellors of Suyodhana became heartless and frightened like littl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु योचिसबेकाद समयदल्लि श्रेयस्सुंटुमाडुव ऎल्ल क्रियॆगळ कुरितु मंत्रालोचनॆ माडि राजसंसदिगॆ बंदु सुयोधननिगॆ ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मन्त्रकाले सम्मन्त्र्य सर्वां नैःश्रेयसीं क्रियाम्।  
@@ -348,6 +408,11 @@ Then all the counsellors of Suyodhana became heartless and frightened like littl
 He hath, in the midst of his army, vowed to stay me!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“तन्न मगनन्नु कॊंदवनु नानु ऎंदु तिळिदु धनंजयनु नाळॆ युद्धदल्लि नन्नन्नु ऎदुरिसुवनिद्दानॆ. अवन सेनॆय मध्यॆ नन्नन्नु वधिसुव प्रतिज्ञॆयन्नू माडिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मामसौ पुत्रहन्तेति श्वोऽभियाता धनंजयः।  
@@ -373,6 +438,11 @@ He hath, in the midst of his army, vowed to stay me!
 That vow of Savyasachin the very gods and Gandharvas and Asuras and Uragas and Rakshasas cannot venture to frustrate! Protect me, therefore, ye all in battle!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सव्यसाचिय प्रतिज्ञॆयन्नु देवतॆगळागली, गंधर्वरागली, असुर-उरग-राक्षसरागली सुळ्ळुमाडलु उत्सुकरागिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां न देवा न गन्धर्वा नासुरोरगराक्षसाः।  
@@ -396,6 +466,11 @@ That vow of Savyasachin the very gods and Gandharvas and Asuras and Uragas and R
 <details><summary>Ganguli</summary>
 
 Let not Dhananjaya, placing his foot on your head, succeed in hitting the mark! Let proper arrangements be made in respect of this matter!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नीवॆल्लरू संग्रामदल्लि नन्नन्नु रक्षिसबेकु. निम्म नॆत्तिय मेलॆ कालिट्टु धनंजयनु तन्न गुरियन्नु हॊडॆयलु बिडबेडि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -428,6 +503,11 @@ Let not Dhananjaya, placing his foot on your head, succeed in hitting the mark! 
 Or, if, O delighter of the Kurus, you think that you will not succeed in protecting me in battle, grant me permission then, O king, so that I may return home!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! युद्धदल्लि नीनु नन्नन्नु रक्षिसलारॆ ऎंदादरॆ राजन्! ननगॆ अनुज्ञॆयन्नु नीडु. नानु नन्न मनॆगॆ होगुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ रक्षा न मे संख्ये क्रियते कुरुनन्दन।  
@@ -453,6 +533,11 @@ Or, if, O delighter of the Kurus, you think that you will not succeed in protect
 Thus addressed (by Jayadratha), Suyodhana became cheerless and sat, hanging down his head. Ascertaining that Jayadratha was in a great fright, Suyodhana began to reflect in silence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु सुयोधननु विमनस्कनागि तलॆतग्गिसि योचिसिदनु. अवनु हीगॆ शपितनादुदन्नु केळि सुम्मनागि योचिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्त्ववाक्‌शीर्षो विमनाः स सुयोधनः।  
@@ -472,6 +557,11 @@ Thus addressed (by Jayadratha), Suyodhana became cheerless and sat, hanging down
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु दुःखितनागिरुवुदन्नु नोडि सैंधवनु तनगॆ ऒळ्ळॆयदागुव रीतियल्लि मृदुवागि हीगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -498,6 +588,11 @@ Thus addressed (by Jayadratha), Suyodhana became cheerless and sat, hanging down
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“महाहवदल्लि अर्जुनन अस्त्रगळन्नु अस्त्रगळिंद प्रतियागि हॊडॆयबल्ल, अवनष्टु वीर्यवंतनाद धनुर्धरनन्नु निन्न कडॆयवरल्लि यारन्नू नानु काणुत्तिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -530,6 +625,11 @@ Thus addressed (by Jayadratha), Suyodhana became cheerless and sat, hanging down
 Beholding the Kuru king to be greatly afflicted, king Jayadratha, the ruler of the Sindhus, slowly said these words having a beneficial reference to himself--I do not behold here that bowman of superior energy who can baffle with his arms the weapons of Arjuna in great battle! Who, even if it be Satakratu himself, will stay in front of Arjuna having Vasudeva for his ally, while wielding the bow Gandiva?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनन्नु सहायकनागि पडॆदिरुव, गांडीव धनुस्सन्नु टेंकरिसुव अर्जुनन ऎदुरु साक्षात् शतक्रतुवे निल्लदिरुवाग बेरॆ यारिगॆ ताने इदु साध्य?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुदेवसहायस्य गाण्डीवं धुन्वतो धनुः।  
@@ -555,6 +655,11 @@ Beholding the Kuru king to be greatly afflicted, king Jayadratha, the ruler of t
 It is heard that lord Maheswara himself of supreme energy had been encountered, before this, by Partha on foot, on the mountains of Himvat!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ हिमालय गिरियल्लि महातेजस्वि प्रभू महेश्वरनू कूड पार्थनॊंदिगॆ निंते युद्धमाडिदनॆंदु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महेश्वरोऽपि पार्थेन श्रूयते योधितः पुरा।  
@@ -578,6 +683,11 @@ It is heard that lord Maheswara himself of supreme energy had been encountered, 
 <details><summary>Ganguli</summary>
 
 Urged by the chief of the celestials, he slew on a single car, a thousand Danavas dwelling in Hiranyapura!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवराजनिंद उत्तेजितनाद अवनु ऒब्बने रथदल्लि हिरण्यपुरवासिनी सहस्रारु दानवरन्नु संहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -611,6 +721,11 @@ Urged by the chief of the celestials, he slew on a single car, a thousand Danava
 That son of Kunti is now allied with Vasudeva of great intelligence. I think that he is competent to destroy the three worlds including the very gods. I wish that you will either grant me permission (to leave the field for my home) or that the high-souled and heroic Drona with his son will protect me! Or, I would await thy pleasure!--O Arjuna, (thus addressed by Jayadratha) king Suyodhana humbly beseeched the preceptor in this matter. All remedial measures have been adopted. Cars and steeds have been arranged.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धीमत वासुदेवनिंदॊडगूडि कौंतेयनु अमररॊंदिगॆ ई मूरु लोकगळन्नू नाशगॊळिसबल्ल ऎंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समायुक्तो हि कौन्तेयो वासुदेवेन धीमता।  
@@ -630,6 +745,11 @@ That son of Kunti is now allied with Vasudeva of great intelligence. I think tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नीनु तिळिदंतॆ ननगॆ होगलु अनुज्ञॆयन्नु नीडु अथवा वीर पुत्रनॊंदिगॆ महात्म द्रोणनु नन्नन्नु रक्षिसलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -656,6 +776,11 @@ That son of Kunti is now allied with Vasudeva of great intelligence. I think tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुन! आग स्वयं राजनु तुंबा कळवळगॊंडु आचार्यनॊंदिगॆ ऒप्पंदवन्नु माडिकॊंडु रथगळन्नु सज्जुगॊळिसलु आदेशवित्तिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -687,6 +812,11 @@ That son of Kunti is now allied with Vasudeva of great intelligence. I think tha
 Karna and Bhurisravas, and Drona's son, and the invincible Vrishasena, and Kripa, and the ruler of the Madras, these six will be in (Jayadratha's) van.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्ण, भूरिश्रव, द्रौणि, वृषसेन, दुर्जय मत्तु मद्रराज ई आरु मंदि ऎदुरिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णो भूरिश्रवा द्रौणिर्वृषसेनश्च दुर्जयः।  
@@ -713,6 +843,11 @@ Karna and Bhurisravas, and Drona's son, and the invincible Vrishasena, and Kripa
 Drona will form an array half of which will be a Sakata and half a lotus. In the middle of the leaves of that lotus will be a needle-mouthed array.
 
 Jayadratha, that ruler of the Sindhus, difficult of being conquered in battle, will take his stand, by it, protected by heroes!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्ध शकट मत्तॊंदु अर्ध पद्माकारद व्योहवन्नु द्रोणनु कल्पिसिद्दानॆ. पद्मकर्णिकद मध्यदल्लि सूजिभागदल्लि जयद्रथनिरुत्तानॆ. हीगॆ सिंधुराजनु युद्धदुर्मद वीररिंद रक्षिसल्पट्टिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -753,6 +888,11 @@ Jayadratha, that ruler of the Sindhus, difficult of being conquered in battle, w
 In (the use of) the bow, in weapons, in prowess, in strength, and also in lineage, those six car-warriors, O Partha are without doubt, exceedingly difficult of being borne. Without first vanquishing those six car-warriors, access to Jayadratha will not to be had.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! धनुस्सु, अस्त्र, वीर्य, प्राण मत्तु हुट्टिनल्लि हॆच्चिनवराद ई षड्रथरन्नु सुलभवागि गॆल्ललारॆवु ऎन्नुवुदु खंडित. सेनॆगळॊंदिगॆ इवरन्नु गॆल्लदे जयद्रथनन्नु नावु तलुपलारॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनुष्यस्त्रे च वीर्ये च प्राणे चैव तथौरसे ॥ २८ ॥  
@@ -782,6 +922,11 @@ In (the use of) the bow, in weapons, in prowess, in strength, and also in lineag
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ आररल्लि ऒब्बॊब्बर वीर्यद कुरितू योचिसु. ऒट्टिगे आ नरव्याघ्ररन्नु जयिसुवुदु शक्यविल्लवॆनिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामेकैकशो वीर्यं षण्णां त्वमनुचिन्तय।  
@@ -805,6 +950,11 @@ In (the use of) the bow, in weapons, in prowess, in strength, and also in lineag
 <details><summary>Ganguli</summary>
 
 Think, O Arjuna, of the prowess of each of those six, O tiger among men, when united together, they are not capable of being easily vanquished! We should, therefore, once again, take counsel with well-wishing counsellors, conversant with policy, for our benefit and for the success of our object!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नॊम्मॆ नावु कार्यसिद्धिगागि मत्तु नम्म हितद नीतिय कुरितु सचिवरॊंदिगॆ मत्तु सुहृदयरॊंदिगॆ मंत्रालोचनॆ माडबेकॆंदु योचिसुत्तिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

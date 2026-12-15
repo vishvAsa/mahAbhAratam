@@ -30,6 +30,11 @@ title_full = "079 द्रौपदीका कुन्तीसे विद
 
 द्रौपदीका कुन्तीसे विदा लेना तथा कुन्तीका विलाप एवं नगरके नर-नारियोंका शोकातुर होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रौपदियु कुंतियन्नु बीळ्कॊळ्ळलु होगुवुदु (1-3). कुंतियु द्रौपदिगॆ सांत्वन मत्तु उपदेशद नुडिगळन्नु हेळुवुदु (4-9). कुंतियु मक्कळन्नु नोडि रोदिसुवुदु (10-21). कुंतियन्नु विदुरन मनॆगॆ करॆदॊय्युवुदु (22). चिंतापरनाद धृतराष्ट्रनु विदुरनन्नु करॆसुवुदु (23-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -50,6 +55,15 @@ title_full = "079 द्रौपदीका कुन्तीसे विद
 <details><summary>Ganguli</summary>
 
 Vaisampayana said,--'Then when Draupadi was about to set out she went unto the illustrious Pritha and solicited her leave. And she also asked leave of the other ladies of the household who had all been plunged into grief. And saluting and embracing every one of them as each deserved, she desired to go away. Then there arose within the inner apartments of the Pandavas a loud wail of woe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवनु हॊरडुत्तिरुवाग कृष्णॆयु यशस्विनी पृथॆयल्लिगॆ होदळु. अल्लि अत्यंत दुःखार्तळागि अवळिंद मत्तु इतररिंद बीळ्कॊंडळु.
+
+अवरवरिगॆ तक्कंतॆ नमस्करिसि अथवा आलंगिसि[^bmr_02_070_70_1] अवळु होगलु सिद्धवागिरलु पांडवर अंतःपुरदल्लि जोराद रोदनवु केळिबंदितु.
+
+[^bmr_02_070_70_1]: हिरियरिगॆ नमस्करिसि, समवयस्करन्नु मत्तु किरियवरन्नु आलंगिसि
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -100,6 +114,11 @@ _वैशम्पायनजी कहते हैं—_ युधिष्
 And Kunti, terribly afflicted upon beholding Draupadi on the eve of her journey, uttered these words in a voice choked with grief,--
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुःखसंतप्तॆ कुंतियु हॊरडुत्तिरुव द्रौपदियन्नु नोडि शोकविह्वलळागि कष्टदिंद ई मातुगळन्नाडिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुन्ती च भृशसंतप्ता द्रौपदीं प्रेक्ष्य गच्छतीम्।  
@@ -125,6 +144,11 @@ And Kunti, terribly afflicted upon beholding Draupadi on the eve of her journey,
 'O child, grieve not that this great calamity hath overtaken thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“वत्से! ई महा व्यसनवन्नु पडॆदुदक्कॆ शोकिसबेड. स्त्रीधर्मगळन्नु अरितिद्दीयॆ मत्तु शीलाचारवतियू आगिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वत्से शोको न ते कार्यः प्राप्येदं व्यसनं महत्।  
@@ -148,6 +172,13 @@ And Kunti, terribly afflicted upon beholding Draupadi on the eve of her journey,
 <details><summary>Ganguli</summary>
 
 Thou art well conversant with the duties of the female sex, and thy behaviour and conduct also are as they should be. It behoveth me not, O thou of sweet smiles, to instruct thee as to thy duties towards thy lords. Thou art chaste and accomplished, and thy qualities have adorned the race of thy birth as also the race into which thou hast been admitted by marriage.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुचिस्मिते! निन्न पतिगळ कुरितु नानु एनन्नू हेळबेकाद्दिल्ल. नीनु निन्न साध्वीगुण समाधानगळिंद ऎरडू कुलगळन्नु[^bmr_02_070_70_2] सिंगरिसिद्दीयॆ.
+
+[^bmr_02_070_70_2]: पांडव मत्तु पांचाल कुलगळु
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -179,6 +210,13 @@ Thou art well conversant with the duties of the female sex, and thy behaviour an
 <details><summary>Ganguli</summary>
 
 Fortunate are the Kauravas that they have not been burnt by thy wrath.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनघे! निन्निंद सुट्टुहोगदे इद्द कुरुगळु भाग्यवंतरु. नन्न ध्यानदिंद शक्तियन्नु पडॆदु अरिष्ट[^bmr_02_070_70_3] मार्गवन्नु निन्नदागिसिको. आगले बेकादुदक्कॆ सत्स्त्रीयरु हिंजरियुवुदिल्ल. निन्न हिरियर धर्मद रक्षणॆयिरुव नीनु अल्प समयदल्लिये श्रेयस्सन्नु हॊंदुत्तीयॆ!
+
+[^bmr_02_070_70_3]: भयविल्लदिरुव .
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -238,6 +276,11 @@ O child, safely go thou blest by my prayers. Good women never suffer their heart
 "Saying 'So be it!' the princess Draupadi bathed in tears, and clad in one piece of cloth, stained with blood, and with hair dishevelled left her mother-in-law.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वनदल्लि वासिसुवाग नन्न पुत्र सहदेवनन्नु सदा नोडिको! ई व्यसनवन्नु हॊंदिद अवन महामनस्सु दुःखिसबारदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवश्च मे पुत्रः सदावेक्ष्यो वने वसन्।  
@@ -265,6 +308,11 @@ And as she went away weeping and wailing Pritha herself in grief followed her. S
 "Ye are virtuous and good-mannered, and adorned with all excellent qualities and respectful behaviour. Ye are all high-minded, and engaged in the service of your superiors. And ye are also devoted to the gods and the performance of sacrifices. Why, then, hath this calamity overtaken you. Whence is this reverse of fortune? I do not see by whose wickedness this sin hath overtaken you.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये अगलॆंदु हेळि सुरियुव कण्णीरिनिंद मुखवु कलॆयागिरलु, रजस्वलॆयागि एकवस्त्रदल्लिद्द  आ देवियु तलॆकूदलन्नु कट्टदॆये हॊरटळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्युक्त्वा तु सा देवी स्रवन्नेत्रजलाविला।  
@@ -289,6 +337,11 @@ And as she went away weeping and wailing Pritha herself in grief followed her. S
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अळुत्ता होगुत्तिद्द अवळन्नु पृथॆयु दुःखदिंद हिंबालिसि बंदु वस्त्राभरणगळन्नु कळचिकॊंडु, देहक्कॆ रुरुचर्मवन्नु सुत्तिकॊंडु, केळि हाकुत्तिद्द तम्म शत्रुगळ मध्यदल्लि नाचिकॆयिंद तलॆतग्गिसिद्द, आदरॆ सुहृदयर शोकद विषयराद सर्व सुतरन्नू नोडिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -346,6 +399,11 @@ And as she went away weeping and wailing Pritha herself in grief followed her. S
 Alas I have brought you forth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अतिप्रीतियिंद बेगने अदे अवस्थॆयल्लि अवर हत्तिर होगि शोकदिंद विलपिसुत्ता अवरिगॆ मत्तु अवर जनरिगॆ हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदवस्थान् सुतान् सर्वानुपसृत्यातिवत्सला ।  
@@ -381,6 +439,11 @@ Alas I have brought you forth.
 <details><summary>Ganguli</summary>
 
 All this must be due to my ill fortune. It is for this that ye have been overtaken by this calamity, though ye all are endued with excellent virtues.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“सद्धर्म-चारित्र्यगळन्नु सुत्तिकॊंडु विभूषितराद, ऎंदू कॆळमट्टक्किळियदे, दृढभक्तरागिद्द, सदा देवतॆगळ पूजॆयल्लि निरतराद निमगॆ हेगॆ ई व्यसनवु बंदु सेरिकॊंडितु? अथवा इदु याव विधिविपर्यास? यार शत्रुत्व-तप्पिनिंदागि निम्मन्नु ई परिस्थितियल्लि काणुत्तिद्देनॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -424,6 +487,11 @@ _कुन्तीने कहा—_ पुत्रो! तुम उत्�
 In energy and prowess and strength and firmness and might, ye are not wanting.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बहुषः निमगॆ जन्मवित्त नन्नदे दुर्भाग्यदिंद, ऎष्टे उत्तम गुणान्वितरागिद्दरू नीवु ई महा दुःखायासगळन्नु अनुभविसुत्तिरुविरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्यात् तु मद्भाग्यदोषोऽयं याहं युष्मानजीजनम्।  
@@ -449,6 +517,11 @@ In energy and prowess and strength and firmness and might, ye are not wanting.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संपत्तु इल्लदवरागि, वीर्य, सत्व, बल, उत्साह, तेजस्सन्नु कळॆदुकॊळ्ळदिद्दरू कृशरागि हेगॆ आ वनदुर्गगळल्लि वासिसुविरि?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -480,6 +553,11 @@ In energy and prowess and strength and firmness and might, ye are not wanting.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वनवासवे निमगॆ निश्चितवादुदु ऎंदु नानु तिळिदिद्दरॆ पांडुविन मरणद नंतर शतशृंगदिंद गजाह्वयक्कॆ बरुत्तले इरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -516,6 +594,11 @@ In energy and prowess and strength and firmness and might, ye are not wanting.
 How shall ye now, losing your wealth and possessions, live poor in the pathless woods?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रिय पुत्ररिगागि शोकिसुव मॊदले स्वर्गक्कॆ होगलु बयसिद तपोमेधान्वित निम्म तंदॆये धन्य ऎंदु तिळियुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धन्यं वः पितरं मन्ये तपोमेधान्वितं तथा।  
@@ -546,6 +629,13 @@ How shall ye now, losing your wealth and possessions, live poor in the pathless 
 <details><summary>Ganguli</summary>
 
 If I had known before that ye were destined to live in the woods, I would not have on Pandit's death come from the mountains of Satasringa to Hastinapore. Fortunate was your father, as I now regard, for he truly reaped the fruit of his asceticism, and he was gifted with foresight, as he entertained the wish of ascending heaven, without having to feel any pain on account of his sons. Fortunate also was the virtuous Madri, as I regard her today, who had, it seems, a fore-knowledge of what would happen and who on that account, obtained the high path of emancipation and every blessing therewith. All, Madri looked upon me as her stay, and her mind and her affections were ever fixed on me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वथा धर्मज्ञॆयू, कल्याणियू, अतींद्रियज्ञानियू आद माद्रियू कूड परम गतियन्नु हॊंदि धन्यळादळु ऎंदु तिळियुत्तेनॆ.
+
+प्रीति, चिंतॆ मत्तु गतियु नन्नन्नु इन्नू जीववन्नु हिडिदिट्टुकॊंडिरुवंतॆ माडिवॆ. ई अप्रिय, क्लेशवन्ने कॊट्टिरुव नन्न ई जीवितक्कॆ धिक्कार!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -826,6 +916,11 @@ Why dost thou not deliver me and these best of men also from such woe?
 They say that thou who art without beginning and without end deliverest those that think of thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति विलपिसुत्तिरुव कुंतियन्नु संतविसि, नमस्करिसि, बीळ्कॊंडु पांडवरु वनदकडॆ मुंदुवरॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विलपतीं कुन्तीमभिवाद्य प्रणम्य च।  
@@ -845,6 +940,11 @@ _वैशम्पायनजी कहते हैं—_ इस प्र�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विदुर मॊदलादवरु स्वयं तावे दुःखितरागिद्दरू आर्तॆ कुंतियन्नु कारणगळन्नित्तु समाधान पडिसि निधानवागि क्षत्तन मनॆगॆ करॆदॊय्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1406,6 +1506,11 @@ And as soon as he came, the monarch asked him with great anxiety how the Pandava
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शोकाकुलितचेतन राजा धृतराष्ट्रनु “शीघ्रवे बा!” ऎंदु क्षत्तनिगॆ हेळि कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चिन्तयन्ननेकाग्रः शोकव्याकुलचेतनः ।  
@@ -1431,6 +1536,11 @@ And as soon as he came, the monarch asked him with great anxiety how the Pandava
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग विदुरनु धृतराष्ट्रन मनॆगॆ होदनु. अल्लि संविग्न नराधिप धृतराष्ट्रनु अवनन्नु प्रश्निसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो जगाम विदुरो धृतराष्ट्रनिवेशनम्।  
@@ -1440,6 +1550,11 @@ And as soon as he came, the monarch asked him with great anxiety how the Pandava
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब विदुर राजा धृतराष्ट्रके महलमें गये। उस समय महाराज धृतराष्ट्रने अत्यन्त उद्विग्न होकर उनसे पूछा॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि अनुद्यूतपर्वदल्लि द्रौपदीकुंतीसंवाद ऎन्नुव ऎप्पत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

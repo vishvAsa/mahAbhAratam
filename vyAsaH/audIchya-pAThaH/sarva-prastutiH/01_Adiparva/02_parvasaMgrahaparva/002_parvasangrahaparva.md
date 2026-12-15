@@ -67,6 +67,11 @@ title_full = "002 समन्तपंचकक्षेत्रका वर�
 
 समन्तपंचकक्षेत्रका वर्णन, अक्षौहिणी सेनाका प्रमाण, महाभारतमें वर्णित पर्वों और उनके संक्षिप्त विषयोंका संग्रह तथा महाभारतके श्रवण एवं पठनका फल
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+समंतपंचकद मूल मत्तु महात्मॆ (1-10). अक्षौहिणिय परिमाण, महाभारत युद्धद दिनगळ सारांश, मत्तु कृतिय महत्व (11-30). नूरु पर्वगळ हॆसरुगळु (31-70). हदिनॆंटु पर्वगळ सारांश (71-230). कृतिय महात्मॆ, फलश्रुति (231-240).
+</details>
 </details>
 
 ## प्रस्तावः
@@ -89,6 +94,11 @@ title_full = "002 समन्तपंचकक्षेत्रका वर�
 <details><summary>Ganguli</summary>
 
 "The Rishis said, 'O son of Suta, we wish to hear a full and circumstantial account of the place mentioned by you as Samanta-panchaya.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु हेळिदरु: “सूतनंदन! नीनु हेळिद समंतपंचकद कुरितु सर्ववन्नू यथावत्तागि केळलु बयसुत्तेवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -135,6 +145,15 @@ _ऋषि बोले—_ सूतनन्दन! आपने अपने 
 "Sauti said, 'Listen, O ye Brahmanas, to the sacred descriptions I utter O ye best of men, ye deserve to hear of the place known as Samanta-panchaka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “विप्ररे! नन्न मातुगळन्नु केळि. सत्तमराद नीवु नानु ईग हेळुव शुभ समंतपंचकाख्य[^bmr_01_002_2_2]वन्नु केळलु अर्हरिद्दीरि. [^bmr_01_002_2_1]
+
+[^bmr_01_002_2_2]: समंतपंचक तीर्थमहात्मॆयु वनपर्वद 81ने अध्यायद (तीर्थयात्रापर्व) श्लोकसंख्यॆ 22-33 रल्लि बरुत्तदॆ.
+
+[^bmr_01_002_2_1]: शृणुध्वं मम भो
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणुध्वं मम भो विप्रा ब्रुवतश्च कथाः शुभाः।  
@@ -173,6 +192,11 @@ _उग्रश्रवाजीने कहा—_ साधुशिरो�
 In the interval between the Treta and Dwapara Yugas, Rama (the son of Jamadagni) great among all who have borne arms, urged by impatience of wrongs, repeatedly smote the noble race of Kshatriyas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+त्रेत-द्वापर युगगळ संधियल्लि शस्त्रधारिगळल्लि श्रेष्ठ रामनु क्षत्रियर मेलिन कोपदिंद हलवारु पार्थिवरन्नु संहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रेताद्वापरयोः सन्धौ रामः शस्त्रभृतां वरः।  
@@ -203,6 +227,11 @@ In the interval between the Treta and Dwapara Yugas, Rama (the son of Jamadagni)
 <details><summary>Ganguli</summary>
 
 And when that fiery meteor, by his own valour, annihilated the entire tribe of the Kshatriyas, he formed at Samanta-panchaka five lakes of blood.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न वीर्यदिंद अग्नियंतॆ प्रज्वलिसुत्तिद्द अवनु सर्व क्षत्रियरन्नू निर्मूलन माडि समंतपंचकदल्लि रक्तद ऐदु सरोवरगळन्नु रचिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -246,6 +275,11 @@ And when that fiery meteor, by his own valour, annihilated the entire tribe of t
 <details><summary>Ganguli</summary>
 
 We are told that his reason being overpowered by anger he offered oblations of blood to the manes of his ancestors, standing in the midst of the sanguine waters of those lakes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ क्रोधमूर्छितनु रक्तसरोवरगळल्लि निंतु तन्न पितृगळिगॆ रक्तदिंदले तर्पणगळन्नित्तनॆंदु केळिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -351,6 +385,17 @@ _परशुरामजीने कहा—_ यदि आप सब हम�
 The Pitris then said, 'So shall it be. But be thou pacified.' And Rama was pacified accordingly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग ऋचीक[^bmr_01_002_2_5] मॊदलाद पितृगळु आगमिसि “अवरन्नु क्षमिसु!” ऎंदु उपदेशिसि अवनन्नु विरमिसिदरु. [^bmr_01_002_2_3] [^bmr_01_002_2_4]
+
+[^bmr_01_002_2_5]: ऋचीकन मग जमदग्नि. जमदग्निय मग परशुराम.
+
+[^bmr_01_002_2_3]: अथर्चीकादयोऽभ्येत्य पितरो राममब्रुवन्।   राम राम महाभाग प्रीताः स्म तव भार्गव।।   अनया पितृभक्त्या च विक्रमेण तव प्रभो।   वरं वृणीष्व भद्रं ते यमिच्छसि महाद्युते।।   राम उवाच ।   यदि मे पितरः प्रीता यद्यनुग्राह्यता मयि।   अतश्च पापन्मुच्येऽहमेष मे प्रार्थितो वरः।   ह्रदाश्च तीर्थभूता मे भवेयुर्भुवि विश्रुताः।।   एवं भविष्यतीत्येवं पितरस्तमथाब्रुवन्।   अर्थात्: अनंतर ऋचीक मॊदलाद पितृगळु रामनिगॆ हेळिदरु: “राम! राम! महाभाग! निन्निंद नावु प्रीतरागिद्देवॆ. निनगॆ मंगळवागलि! महाद्युते! निनगिष्टवाद वरवन्नु केळिको!” रामनु उत्तरिसिदनु: “पितृगळु नन्न मेलॆ प्रीतियिंद अनुग्रहिसुवुदादरॆ नन्नन्नु ई पापदिंद मुक्तगॊळिसि ऎन्नुव वरवन्ने प्रार्थिसुत्तेनॆ. नन्निंद रचिसल्पट्ट ई तीर्थगळु भुवियल्लि विश्रुतवागलि!” हागॆये आगुत्तदॆयॆंदु पितृगळु अवनिगॆ हेळिदरु.
+
+[^bmr_01_002_2_4]: राममब्रुवन् ।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं भविष्यतीत्येवं पितरस्तमथाब्रुवन् ।  
@@ -383,6 +428,11 @@ The Pitris then said, 'So shall it be. But be thou pacified.' And Rama was pacif
 The region that lieth near unto those lakes of gory water, from that time hath been celebrated as Samanta-panchaka the holy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रक्तद ई सरोवरगळ समीपद प्रदेशवु पुण्य समंतपंचक ऎंदु प्रकीर्तियल्लिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां समीपे यो देशो ह्रदानां रुधिराम्भसाम्।  
@@ -408,6 +458,13 @@ The region that lieth near unto those lakes of gory water, from that time hath b
 <details><summary>Ganguli</summary>
 
 The wise have declared that every country should be distinguished by a name significant of some circumstance which may have rendered it famous.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विद्वांसर प्रकार यावुदे देशद हॆसरु आ देशद मुख्य गुणलक्षणगळिगॆ हॊंदिकॊंडिरबेकु[^bmr_01_002_2_6].
+
+[^bmr_01_002_2_6]: त्रेत-द्वापरगळ संध्यदल्लाद क्षत्रियर विनाशवु याव स्थळदल्लि कॊनॆगॊंडितो अदे स्थळदल्लि द्वापर-कलिगळ संध्यदल्लियू क्षत्रियर विनाशवु नडॆयितु ऎन्नुवुदन्नु इल्लि गमनिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -439,6 +496,11 @@ The wise have declared that every country should be distinguished by a name sign
 In the interval between the Dwapara and the Kali Yugas there happened at Samanta-panchaka the encounter between the armies of the Kauravas and the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कलि-द्वापरयुगगळ संधिकालदल्लि समंतपंचकदल्लिये कुरुपांडवर सेनॆगळ नडुवॆ युद्ध नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तरे चैव सम्प्राप्ते कलिद्वापरयोरभूत्।  
@@ -464,6 +526,13 @@ In the interval between the Dwapara and the Kali Yugas there happened at Samanta
 <details><summary>Ganguli</summary>
 
 In that holy region, without ruggedness of any kind, were assembled eighteen Akshauhinis of soldiers eager for battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदे भूदोषवर्जित[^bmr_01_002_2_7] परमधर्मिष्ठ प्रदेशदल्लि हदिनॆंटु अक्षौहिणी सेनॆगळु युद्धक्कागि सेरिद्दवु.
+
+[^bmr_01_002_2_7]: हॆच्चु एरु-तग्गागिरुवुदु, मुळ्ळु गिड-मरगळिरुवुदु, मत्तु हच्चु कल्लु-बंडॆगळिरुवुदु – इवन्नु भोमिसंबंध दोषगळॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -494,6 +563,13 @@ In that holy region, without ruggedness of any kind, were assembled eighteen Aks
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजरे! इदे पुण्य मत्तु रमणीयवॆंदु प्रकीर्तित आ देशद हॆसरिगॆ संबंधिसिद वृत्तांत. [^bmr_01_002_2_8]
+
+[^bmr_01_002_2_8]: समेत्य तं द्विजास्ताश्च तत्रैव निधनं गताः।   अर्थात्: अल्लि क्षत्रियरु ऒंदुगूडि अल्लिये निधन हॊंदिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -537,6 +613,15 @@ In that holy region, without ruggedness of any kind, were assembled eighteen Aks
 And, O Brahmanas, having come thereto, they were all slain on the spot.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुनिसत्तमरे! मूरु लोकगळल्लियू विख्यात ई प्रदेशद कुरिताद सर्ववन्नु निमगॆ हेळिद्देनॆ.” [^bmr_01_002_2_9] [^bmr_01_002_2_10]
+
+[^bmr_01_002_2_9]: ब्राह्मणसत्तमाः ।
+
+[^bmr_01_002_2_10]: सुव्रताः ।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्यश्च रमणीयश्च स देशो वः प्रकीर्तितः।  
@@ -567,6 +652,11 @@ And, O Brahmanas, having come thereto, they were all slain on the spot.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु हेळिदरु: “सूतनंदन! नीनु अक्षौहिणि ऎंदु हेळिदॆयल्ल अदर कुरितु सर्ववन्नू केळलु इच्छिसुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षौहिण्य इति प्रोक्तं यत्त्वया सूतनन्दन।  
@@ -592,6 +682,11 @@ _ऋषियोंने पूछा—_ सूतनन्दन! अभी-�
 <details><summary>Ganguli</summary>
 
 Thus the name of that region, O Brahmanas, hath been explained, and the country described to you as a sacred and delightful one.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निनगॆ सर्ववू तिळिदिरुवुदरिंद ऒंदु अक्षौहिणियल्लि रथ, अश्व, नर मत्तु आनॆगळ परिमाण ऎष्टॆंदु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -628,6 +723,11 @@ Thus the name of that region, O Brahmanas, hath been explained, and the country 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “ऒंदु रथ, ऒंदु आनॆ, ऐदु पादाळुगळु मत्तु मूरु कुदुरॆगळन्नु सेरि ऒंदु पत्ति ऎंदु तज्ञरु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एको रथो गजश्चैको नराः पञ्च पदातयः।  
@@ -660,6 +760,11 @@ _उग्रश्रवाजीने कहा—_ एक रथ, एक ह
 I have mentioned the whole of what relateth to it as the region is celebrated throughout the three worlds.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तिळिदवर प्रकार मूरु पत्तिगळु सेरि ऒंदु सेनामुख, मत्तु मूरु सेनामुखगळु सेरि ऒंदु गुल्म.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पत्तिं तु त्रिगुणामेतामाहुः सेनामुखं बुधाः।  
@@ -687,6 +792,11 @@ I have mentioned the whole of what relateth to it as the region is celebrated th
 "The Rishis said, 'We have a desire to know, O son of Suta, what is implied by the term Akshauhini that hath been used by thee. Tell us in full what is the number of horse and foot, chariots and elephants, which compose an Akshauhini for thou art fully informed.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूरु गुल्मगळु ऒंदु गणदल्लि, मूरु गणगळु ऒंदु वाहिनियल्लि मत्तु मूरु वाहिनिगळु ऒंदु पृतदल्लि सेरिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयो गुल्मा गणो नाम वाहिनी तु गणास्त्रयः।  
@@ -712,6 +822,13 @@ I have mentioned the whole of what relateth to it as the region is celebrated th
 <details><summary>Ganguli</summary>
 
 "Sauti said, 'One chariot, one elephant, five foot-soldiers, and three horses form one Patti; three pattis make one Sena-mukha; three sena-mukhas are called a Gulma; three gulmas, a Gana; three ganas, a Vahini; three vahinis together are called a Pritana; three pritanas form a Chamu; three chamus, one Anikini; and an anikini taken ten times forms, as it is styled by those who know, an Akshauhini.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मूरु पृतगळु ऒंदु चमुवन्नू, मूरु चमुगळु ऒंदु अनीकिनियन्नू मत्तु हत्तु अनीकिनिगळु ऒंदु अक्षौहिणियन्नु माडुत्तवॆ ऎंदु तिळिदवरु हेळुत्तारॆ[^bmr_01_002_2_11].
+
+[^bmr_01_002_2_11]: अक्षौहिणिय लॆख्काचारवु कालद अळतॆयंतॆ अत्यंत सण्ण घटकवन्नु आधारवन्नाट्टुकॊंडु अति दॊड्ड प्रमाणवन्नु अळतॆ माडुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -743,6 +860,13 @@ I have mentioned the whole of what relateth to it as the region is celebrated th
 <details><summary>Ganguli</summary>
 
 O ye best of Brahmanas, arithmeticians have calculated that the number of chariots in an Akshauhini is twenty-one thousand eight hundred and seventy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तमरे! गणितज्ञरु ऒंदु अक्षौहिणियल्लि इप्पत्तॊंदु साविरद ऎंटुनूरा ऎप्पत्तॊंदु (21,871) रथगळु मत्तु अष्टे संख्यॆय आनॆगळु इरुत्तवॆयॆंदु लॆख्क हाकिद्दारॆ. [^bmr_01_002_2_12]
+
+[^bmr_01_002_2_12]: परीमाणमेतदेव विनिर्दिशेत्।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -777,6 +901,13 @@ O ye best of Brahmanas, arithmeticians have calculated that the number of chario
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु अक्षौहिणियल्लि ऒंदु लक्ष ऒंभत्तु साविरद मुन्नूरा ऐवत्तु (109,350) काल्दाळुगळू मत्तु अरवत्तैदु साविरद आरुनूरा हत्तु (65,610) कुदुरॆगळू इरुत्तवॆ. [^bmr_01_002_2_13]
+
+[^bmr_01_002_2_13]: सहस्राणि नवैव तु।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -837,6 +968,13 @@ The measure of elephants must be fixed at the same number.
 O ye pure, you must know that the number of foot-soldiers is one hundred and nine thousand, three hundred and fifty, the number of horse is sixty-five thousand, six hundred and ten.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तमरे! संख्यातत्ववन्नु तिळिद जनरु नानु विस्तारवागि हेळिदुदन्ने ऒंदु अक्षौहिणी ऎंदु परिगणिसुत्तारॆ. [^bmr_01_002_2_14]
+
+[^bmr_01_002_2_14]: तपोधनाः ।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतामक्षौहिणीं प्राहुः संख्यातत्त्वविदो जनाः।  
@@ -870,6 +1008,15 @@ O ye pure, you must know that the number of foot-soldiers is one hundred and nin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजश्रेष्ठरे! कुरुपांडवर सेनॆगळ संख्यॆ इंतह हदिनॆंटु अक्षौहिणिगळागित्तु[^bmr_01_002_2_16]. [^bmr_01_002_2_15]
+
+[^bmr_01_002_2_16]: इदर प्रकार महाभारत युद्धदल्लि ऒट्टु मूरुलक्ष तॊंभत्तमूरु साविरद आरुनूरा ऎप्पत्तॆंटु (3,93,678) रथगळु, इष्टे संख्यॆय आनॆगळु, हत्तॊंभत्तु लक्ष अरवत्तॆंटु साविरद मुन्नूरु (19,68,300) काल्दाळुगळु मत्तु हन्नॊंदुलक्ष ऎंभत्तु साविरद ऒंबैनूरा ऎंभत्तु (11,80,980) कुदुरॆगळु भागवहिसिद्दवु.
+
+[^bmr_01_002_2_15]: पिंडिताष्टदशैव तु।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतया संख्यया ह्यासन् कुरुपाण्डवसेनयोः।  
@@ -901,6 +1048,13 @@ O ye pure, you must know that the number of foot-soldiers is one hundred and nin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अद्भुत कर्मि कालवु कौरवरन्ने कारणवन्नागि माडिकॊंडु अदे प्रदेशदल्लि[^bmr_01_002_2_17] अवरॆल्लरन्नू ऒट्टुमाडि अल्लिये ऎल्लरन्नू नाशमाडितु.
+
+[^bmr_01_002_2_17]: समंतपंचकदल्लि .
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -937,6 +1091,11 @@ O ye pure, you must know that the number of foot-soldiers is one hundred and nin
 These, O Brahmanas, as fully explained by me, are the numbers of an Akshauhini as said by those acquainted with the principles of numbers. O best of Brahmanas, according to this calculation were composed the eighteen Akshauhinis of the Kaurava and the Pandava army.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परमास्त्रधारि भीष्मनु हत्तु दिवस युद्धमाडिदनु. द्रोणनु कुरुवाहिनियन्नु ऐदु दिवस रक्षिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहानि युयुधे भीष्मो दशैव परमास्त्रवित्।  
@@ -964,6 +1123,11 @@ These, O Brahmanas, as fully explained by me, are the numbers of an Akshauhini a
 Time, whose acts are wonderful assembled them on that spot and having made the Kauravas the cause, destroyed them all. Bhishma acquainted with choice of weapons, fought for ten days. Drona protected the Kaurava Vahinis for five days. Kama the desolator of hostile armies fought for two days; and Salya for half a day.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परबलर्दन कर्णनु ऎरडु दिवस युद्ध माडिदनु. शल्यनु अर्ध दिवस मत्तु गदायुद्धवु नंतरद अर्ध दिवसदल्लि नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहनी युयुधे द्वे तु कर्णः परबलार्दनः।  
@@ -989,6 +1153,13 @@ Time, whose acts are wonderful assembled them on that spot and having made the K
 <details><summary>Ganguli</summary>
 
 After that lasted for half a day the encounter with clubs between Duryodhana and Bhima. At the close of that day, Aswatthaman and Kripa destroyed the army of Yudishthira in the night while sleeping without suspicion of danger.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदे दिवसद रात्रि हार्दिक्य, द्रौणि मत्तु गौतमरु मलगिद्द युधिष्ठिरन सर्व सेनॆयन्नू संहरिसिदरु. [^bmr_01_002_2_18]
+
+[^bmr_01_002_2_18]: द्रौणिहार्दिक्यगौतमाः ।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1035,6 +1206,15 @@ After that lasted for half a day the encounter with clubs between Duryodhana and
 'O Saunaka, this best of narrations called Bharata which has begun to be repeated at thy sacrifice, was formerly repeated at the sacrifice of Janamejaya by an intelligent disciple of Vyasa. It is divided into several sections; in the beginning are Paushya, Pauloma, and Astika parvas, describing in full the valour and renown of kings. It is a work whose description, diction, and sense are varied and wonderful. It contains an account of various manners and rites.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ शौनक! निन्न सत्रदल्लि भारताख्यानवन्नु विस्तारवागि हेळुवाग पौलोमन कथॆयॊंदिगॆ प्रारंभिसुत्तेनॆ. [^bmr_01_002_2_19] [^bmr_01_002_2_20]
+
+[^bmr_01_002_2_19]: जनमेजयस्य तत्सत्रे व्यासशिष्येण धीमता।   कथितं विस्तरार्थं च यशो वीर्यं महीक्षितां।   पौष्यं तत्र च पौलोममास्तीकं चादितः स्मृतं।।   अर्थात्: जनमेजयन आ सत्रदल्लि धीमत व्यासशिष्यनु महीक्षितर वीर्य मत्तु यशस्सन्नु विस्तरिसलोसुग प्रारंभदल्लि पौष्य, पौलोम मत्तु आस्तीक पर्वगळन्नु वर्णिसिदनु.
+
+[^bmr_01_002_2_20]: भारताख्यानमुत्तमम् ।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्तु शौनक सत्रे ते भारताख्यानमुत्तमम्।  
@@ -1071,6 +1251,15 @@ After that lasted for half a day the encounter with clubs between Duryodhana and
 It is accepted by the wise, as the state called Vairagya is by men desirous of final release.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विचित्रार्थपदगळन्नु कूडिद, अनेक कालगळन्नु आवरिसिरुव[^bmr_01_002_2_22] ई आख्यानवु मोक्षक्कॆ वैराग्यविद्दंतॆ ऎंदु प्राज्ञरु अभिप्रायपडुत्तारॆ. [^bmr_01_002_2_21]
+
+[^bmr_01_002_2_22]: महाभारतदल्लि विवरिसलाद वृत्तांतगळु बेरॆ बेरॆ युगगळु, मन्वंतरगळु मत्तु कल्पगळन्नु आवरिसिवॆ.
+
+[^bmr_01_002_2_21]: प्रतिपन्नं ।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विचित्रार्थपदाख्यानमनेकसमयान्वितम् ।  
@@ -1097,6 +1286,11 @@ It is accepted by the wise, as the state called Vairagya is by men desirous of f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तिळियुवंथवुगळल्लि आत्म मत्तु प्रियवादवुगळल्लि जीववु हेगो हागॆ ऎल्ल आगमगळल्लि ई इतिहासवु श्रेष्ठ प्रधानवॆंदु परिगणिसल्पट्टिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1190,6 +1384,13 @@ As Self among things to be known, as life among things that are dear, so is this
 There is not a story current in this world but doth depend upon this history even as the body upon the foot that it taketh.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई उत्तम इतिहासदल्लि बुद्धिवंतरु उत्तमवॆंदु स्वीकरिसिरुव, वेदशास्त्रगळ भाषॆयॆंदु परिगणिसिरुव स्वर-व्यंजनगळ अद्भुत विन्यासविदॆ. [^bmr_01_002_2_23]
+
+[^bmr_01_002_2_23]: अनाश्रित्येदमाख्यानं कथा भुवि न विद्यते।   आहारमनपाश्रित्य शरीरस्येव धारणं।।   तदेतद्भारतं नाम कविभिस्तूपजीव्यते।   उदयप्रेप्सुभिर्भृतैरभिजात इवेश्वरः।।   अर्थात्: आहारवन्नु स्वीकरिसदे शरीरधारणॆयु हेगॆ साध्यविल्लवो हागॆये महाभारतवन्नु आश्रयिसदिरुव यावुदॊंदु आख्यानवू ई प्रप्रंचदल्लिल्ल. औन्नत्यवन्नपेक्षिसुव सेवकरु तम्म स्वामियन्नु निरंतरवागि आश्रयिसुवंतॆ कीर्तिकाम कविगळु भारतवन्नाश्रयिसि काव्य-नाटकगळन्नु रचिसि कीर्तिवंतरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतिहासोत्तमे यस्मिन्नर्पिता बुद्धिरुत्तमा ।  
@@ -1235,6 +1436,15 @@ As masters of good lineage are ever attended upon by servants desirous of prefer
 'Listen, O ye ascetics, to the outlines of the several divisions (parvas) of this history called Bharata, endued with great wisdom, of sections and feet that are wonderful and various, of subtile meanings and logical connections, and embellished with the substance of the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विचित्र पदजोडणॆगळन्नु हॊंदि ज्ञानवन्नु नीडुव ई भारत इतिहासद पर्वसंग्रहवन्नु केळिरि. [^bmr_01_002_2_24] [^bmr_01_002_2_25]
+
+[^bmr_01_002_2_24]: तस्य ।
+
+[^bmr_01_002_2_25]: सूक्ष्मार्थन्याययुक्तस्य वेदार्थैर्भूषितस्य च।   अर्थात्: सूक्ष्मार्थन्यायगळन्नॊळगॊंड मत्तु वेदार्थगळिंद भूषितवाद
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य प्रज्ञाभिपन्नस्य विचित्रपदपर्वणः ।  
@@ -1278,6 +1488,13 @@ As masters of good lineage are ever attended upon by servants desirous of prefer
 'The first parva is called Anukramanika; the second, Sangraha; then Paushya; then Pauloma; the Astika; then Adivansavatarana. Then comes the Sambhava of wonderful and thrilling incidents.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलनॆयदु (1) अनुक्रमणिका पर्व, ऎरडनॆयदु (2) पर्वसंग्रह. नंतर (3) पौष्य, (4) पौलोम, (5) आस्तीक, मत्तु (6) आदिवंशावतरण पर्वगळु. [^bmr_01_002_2_26]
+
+[^bmr_01_002_2_26]: पौष्यंपौलोममास्तीकमादिरंशावतारणं ।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौष्यं पौलोममास्तीकमादिरंशावतारणम् ।  
@@ -1314,6 +1531,13 @@ As masters of good lineage are ever attended upon by servants desirous of prefer
 <details><summary>Ganguli</summary>
 
 Then comes Jatugrihadaha (setting fire to the house of lac) and then Hidimbabadha (the killing of Hidimba) parvas; then comes Baka-badha (slaughter of Baka) and then Chitraratha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर अद्भुतवाद देवनिर्मित (7) संभवपर्ववन्नु हेळलागिदॆ. इदर नंतर (8) जतुगृहदाह पर्व मत्तु (9) हिडिंब पर्वगळिवॆ. [^bmr_01_002_2_27]
+
+[^bmr_01_002_2_27]: रोमहर्षणम् ।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1353,6 +1577,11 @@ Then comes Jatugrihadaha (setting fire to the house of lac) and then Hidimbabadh
 The next is called Swayamvara (selection of husband by Panchali), in which Arjuna by the exercise of Kshatriya virtues, won Draupadi for wife. Then comes Vaivahika (marriage).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर (10) बकवध पर्व मत्तु नंतर (11) चैत्ररथ पर्वविदॆ. अनंतर देवी पांचालिय (12) स्वयंवर पर्व ऎंदु हेळिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स्वयंवरो देव्याः पाञ्चाल्याः पर्व चोच्यते।  
@@ -1378,6 +1607,11 @@ The next is called Swayamvara (selection of husband by Panchali), in which Arjun
 <details><summary>Ganguli</summary>
 
 Then comes Viduragamana (advent of Vidura), Rajyalabha (acquirement of kingdom), Arjuna-banavasa (exile of Arjuna) and Subhadra-harana (the carrying away of Subhadra).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर क्षत्रधर्मदिंद गॆद्द (13) वैवाहिक पर्वविदॆ. नंतर (14) विदुरागमन पर्व मत्तु (15) राज्यलंभ पर्वगळिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1418,6 +1652,13 @@ Then comes Viduragamana (advent of Vidura), Rajyalabha (acquirement of kingdom),
 After these come Harana-harika, Khandava-daha (the burning of the Khandava forest) and Maya-darsana (meeting with Maya the Asura architect).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर (16) अर्जुन वनवास मत्तु (17) सुभद्राहरण पर्वगळिवॆ. सुभद्राहरणद नंतर (18) हरणहारिक पर्वविदॆयॆंदु तिळियबेकु. [^bmr_01_002_2_28]
+
+[^bmr_01_002_2_28]: ज्ञेया ।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुभद्राहरणादूर्ध्वं ज्ञेया हरणहारिका ।  
@@ -1453,6 +1694,11 @@ After these come Harana-harika, Khandava-daha (the burning of the Khandava fores
 <details><summary>Ganguli</summary>
 
 Then come Sabha, Mantra, Jarasandha, Digvijaya (general campaign).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर (19) खांडवदाह ऎंब पर्वविदॆ मत्तु अदरल्लिये मयदर्शनवू इदॆ. नंतरद्दु (20) सभापर्ववॆंदू अदर नंतरद्दु (21) मंत्रपर्ववॆंदू हेळिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1492,6 +1738,13 @@ Then come Sabha, Mantra, Jarasandha, Digvijaya (general campaign).
 After Digvijaya come Raja-suyaka, Arghyaviharana (the robbing of the Arghya) and Sisupala-badha (the killing of Sisupala).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(22) जरासंधवध पर्व, (23) दिग्विजय पर्व, हागू दिग्विजयद नंतर (24) राजसूयिक पर्व ऎन्नुत्तारॆ. [^bmr_01_002_2_29]
+
+[^bmr_01_002_2_29]: दिग्विजयं तथा।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्व दिग्विजयादूर्ध्वं राजसूयिकमुच्यते ।  
@@ -1522,6 +1775,11 @@ After Digvijaya come Raja-suyaka, Arghyaviharana (the robbing of the Arghya) and
 <details><summary>Ganguli</summary>
 
 After these, Dyuta (gambling), Anudyuta (subsequent to gambling), Aranyaka, and Krimira-badha (destruction of Krimira).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतरद्दु (25) अर्घ्याभिहरण पर्व मत्तु अदर नंतर (26) शिशुपालवध पर्व. अनंतर (27) द्यूतपर्व मत्तु (28) अनुद्यूत पर्व ऎन्नुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1567,6 +1825,13 @@ After these, Dyuta (gambling), Anudyuta (subsequent to gambling), Aranyaka, and 
 The Arjuna-vigamana (the travels of Arjuna), Kairati. In the last hath been described the battle between Arjuna and Mahadeva in the guise of a hunter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर (29) आरण्यक पर्व मत्तु (30) किर्मीरवध पर्व. अनंतर ईश्वर मत्तु अर्जुनर युद्धवन्नॊळगॊंड (31) कैरात पर्वविदॆ. [^bmr_01_002_2_30]
+
+[^bmr_01_002_2_30]: अर्जुनस्याभिगमनं पर्व ज्ञेयमतः परं।   अर्थात्: नंतरद्दु अर्जुनाभिगमन पर्व ऎंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनस्याभिगमनं पर्व ज्ञेयमतः परम्।  
@@ -1597,6 +1862,15 @@ The Arjuna-vigamana (the travels of Arjuna), Kairati. In the last hath been desc
 <details><summary>Ganguli</summary>
 
 After this Indra-lokavigamana (the journey to the regions of Indra); then that mine of religion and virtue, the highly pathetic Nalopakhyana (the story of Nala).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर (32) इंद्रलोकाभिगमन पर्व ऎंदु तिळियबेकु. अनंतर धीमंत कुरुराज[^bmr_01_002_2_32]न (33) तीर्थयात्रा पर्वविदॆ. [^bmr_01_002_2_31]
+
+[^bmr_01_002_2_32]: युधिष्ठिर .
+
+[^bmr_01_002_2_31]: नलोपाख्यानमपि च धार्मिकं करुणोदयं।   अर्थात्: धार्मिकवू करुणोदयवू आद नलोपाख्यान पर्व.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1631,6 +1905,13 @@ After this Indra-lokavigamana (the journey to the regions of Indra); then that m
 After this last, Tirtha-yatra or the pilgrimage of the wise prince of the Kurus, the death of Jatasura, and the battle of the Yakshas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतरद्दु (34) जटासुरवध पर्व, (35) यक्षयुद्ध पर्व, मत्तु (36) अजगर पर्वऎंदु तिळियबेकु. [^bmr_01_002_2_33]
+
+[^bmr_01_002_2_33]: निवातकवचैर्युद्धं पर्व चाजगरं ततः।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तीर्थयात्रा ततः पर्व कुरुराजस्य धीमतः।  
@@ -1661,6 +1942,13 @@ After this last, Tirtha-yatra or the pilgrimage of the wise prince of the Kurus,
 <details><summary>Ganguli</summary>
 
 Then the battle with the Nivata-kavachas, Ajagara, and Markandeya-Samasya (meeting with Markandeya).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतरद पर्ववन्नु (37) मार्कंडेयसमस्या पर्व ऎन्नुत्तारॆ. अनंतरद्दु (38) द्रौपदीसत्यभामा संवाद पर्ववु. [^bmr_01_002_2_34]
+
+[^bmr_01_002_2_34]: पर्वानंतरमुच्यते ।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1697,6 +1985,15 @@ Then the battle with the Nivata-kavachas, Ajagara, and Markandeya-Samasya (meeti
 <details><summary>Ganguli</summary>
 
 Then the meeting of Draupadi and Satyabhama, Ghoshayatra, Mirga-Swapna (dream of the deer). Then the story of Brihadaranyaka and then Aindradrumna. Then Draupadi-harana (the abduction of Draupadi), Jayadratha-bimoksana (the release of Jayadratha).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर (39) घोषयात्रा पर्व मत्तु (40) मृगस्वप्नभय पर्व. नंतरद्दु (41) व्रीहिद्रौणिकमाख्यान पर्व ऎंदु हेळुत्तारॆ. [^bmr_01_002_2_35] [^bmr_01_002_2_36]
+
+[^bmr_01_002_2_35]: मृगस्वप्नोद्भव ।
+
+[^bmr_01_002_2_36]: व्रीहिद्रौणिकमाख्यानमैंद्रद्युम्नं तथैव च।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1743,6 +2040,15 @@ Then the meeting of Draupadi and Satyabhama, Ghoshayatra, Mirga-Swapna (dream of
 Then the story of 'Savitri' illustrating the great merit of connubial chastity. After this last, the story of 'Rama'. The parva that comes next is called 'Kundala-harana' (the theft of the ear-rings). That which comes next is 'Aranya' and then 'Vairata'.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर सैंधवनिंदाद (42) द्रौपदीहरण पर्व. अनंतरद्दु (43) कुंडलाहरण पर्व ऎन्नुत्तारॆ. [^bmr_01_002_2_37] [^bmr_01_002_2_38]
+
+[^bmr_01_002_2_37]: जयद्रथविमोक्षणम् ।
+
+[^bmr_01_002_2_38]: पतिव्रताया माहात्म्यं सावित्र्याश्चैवमद्भुतं।   रामोपाख्यानमत्रैव पर्व श्रेयमतः परं।।   अर्थात्: सावित्रिय अद्भुत कथॆयन्नुळ्ळ पतिव्रतामाहात्म्य पर्व मत्तु नंतरद्दु श्रेयस्करवाद रामोपाख्यान पर्व.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतिव्रताया माहात्म्यं सावित्र्याश्चैवमद्भुतम् ।  
@@ -1770,6 +2076,13 @@ Then the story of 'Savitri' illustrating the great merit of connubial chastity. 
 <details><summary>Ganguli</summary>
 
 Then the entry of the Pandavas and the fulfilment of their promise (of living unknown for one year).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर (44) आरणेय पर्व मत्तु (45) वैराट पर्व. अनंतर (46) कीचकवध पर्व मत्तु (47) गोग्रहण पर्व. [^bmr_01_002_2_39]
+
+[^bmr_01_002_2_39]: पांडवानां प्रवेशश्च समयस्य च पालनं।   अर्थात्: पांडव प्रवेश पर्व मत्तु समयपालन पर्व.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1809,6 +2122,13 @@ Then the entry of the Pandavas and the fulfilment of their promise (of living un
 <details><summary>Ganguli</summary>
 
 Then the destruction of the 'Kichakas', then the attempt to take the kine (of Virata by the Kauravas). The next is called the marriage of Abhimanyu with the daughter of Virata.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर वैराटि[^bmr_01_002_2_40]यॊंदिगॆ अभिमन्युविन (48) वैवाहिक पर्व ऎन्नुत्तारॆ. अनंतर महाद्भुतवाद (49) उद्योग पर्ववॆंदु तिळियबेकु.
+
+[^bmr_01_002_2_40]: विराटन मगळु, उत्तरॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1858,6 +2178,13 @@ Then the destruction of the 'Kichakas', then the attempt to take the kine (of Vi
 The next you must know is the most wonderful parva called Udyoga. The next must be known by the name of 'Sanjaya-yana' (the arrival of Sanjaya). Then comes 'Prajagara' (the sleeplessness of Dhritarashtra owing to his anxiety). Then Sanatsujata, in which are the mysteries of spiritual philosophy. Then 'Yanasaddhi', and then the arrival of Krishna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतरद पर्वक्कॆ (50) संजययान पर्व ऎंब हॆसरिदॆयॆंदु तिळियबेकु. अनंतर धृतराष्ट्रन चिंतॆगळन्नॊळगॊंड (51) प्रजागर पर्वविदॆ. [^bmr_01_002_2_41]
+
+[^bmr_01_002_2_41]: तथा ।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्योगपर्व विज्ञेयमत ऊर्ध्वं महाद्भुतम्।  
@@ -1896,6 +2223,11 @@ The next you must know is the most wonderful parva called Udyoga. The next must 
 Then the story of 'Matali' and then of 'Galava'. Then the stories of 'Savitri', 'Vamadeva', and 'Vainya'.
 
 Then the story of 'Jamadagnya and Shodasarajika'.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर गुह्य अध्यात्मदर्शनवन्नु नीडुव (52) सनत्सुजात पर्व. अनंतर (53) यानसंधि पर्व मत्तु (54) भगवद्यान पर्व.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1972,6 +2304,15 @@ Then the arrival of Krishna at the court, and then Bidulaputrasasana. Then the m
 Then the march to the field of the troops of both sides.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर महात्म कर्णन (55) विवाद पर्व, मत्तु कुरुपांडवर (56) सेनानिर्याण पर्व ऎंदु तिळियबेकु. [^bmr_01_002_2_42] [^bmr_01_002_2_43]
+
+[^bmr_01_002_2_42]: मातलीयमुपाख्यानं चरितं गालवस्य च।   सावित्रं वामदेव्यं च वैन्योपाख्यानमेव च।   जामदग्न्यमुपाख्यानं पर्व षोडशराजिकं।   सभाप्रवेशः कृष्णस्य विदुलापुत्रशासनं।   उद्योगः सैन्यनिर्याणं विश्वोपाख्यानवेव च।   अर्थात्: मातलिय उपाख्यान, गालव चरितॆ, सावित्र, वामदेव मत्तु वैन्योपाख्यानगळु, हदिनारु राजर कथॆयुळ्ळ जामदग्न्युपाख्यान पर्व, कृष्णन सभाप्रवेश, विदुलॆयु पुत्रनिगॆ नीडिद उपदेश, सैन्यनिर्याणोद्योग, मत्तु विश्वोपाख्यान.
+
+[^bmr_01_002_2_43]: निर्वाणं च ततः पर्व
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञेयं विवादपर्वात्र कर्णस्यापि महात्मनः।  
@@ -2004,6 +2345,11 @@ Then the march to the field of the troops of both sides.
 The next hath been called numbering the Rathis and Atirathas. Then comes the arrival of the messenger Uluka which kindled the wrath (of the Pandavas). The next that comes, you must know, is the story of Amba. Then comes the thrilling story of the installation of Bhishma as commander-in-chief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदर नंतरद्दु (57) रथातिरथसंख्या पर्व ऎन्नुत्तारॆ. अनंतर कोपवन्नु वर्धिसुव (58) उलूकदूतागमन पर्व.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथातिरथसंख्या च पर्वोक्तं तदनन्तरम्।  
@@ -2030,6 +2376,13 @@ The next hath been called numbering the Rathis and Atirathas. Then comes the arr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर अद्भुतकारण (59) भीष्माभिषेचन पर्व मत्तु (60) अंबोपाख्यान पर्व ऎंदु तिळियबेकु. [^bmr_01_002_2_44]
+
+[^bmr_01_002_2_44]: ततश्चाद्भुतमुच्यते ।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2067,6 +2420,13 @@ The next hath been called numbering the Rathis and Atirathas. Then comes the arr
 <details><summary>Ganguli</summary>
 
 The next is called the creation of the insular region Jambu; then Bhumi; then the account about the formation of islands.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदर नंतरद्दु (61) जंबूखंडविनिर्माण पर्व ऎंदु हेळुत्तारॆ. नंतरद्दु द्वीपगळन्नु विस्तारवागि हेळिरुव (62) भूमिपर्व ऎंदु तिळियबेकु. [^bmr_01_002_2_45]
+
+[^bmr_01_002_2_45]: ततः प्रोक्तं
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2107,6 +2467,13 @@ The next is called the creation of the insular region Jambu; then Bhumi; then th
 Then comes the 'Bhagavat-gita'; and then the death of Bhishma. Then the installation of Drona; then the destruction of the 'Sansaptakas'.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर (63) भगवद्गीता पर्व, (64) भीष्मवध पर्व ऎन्नुत्तारॆ. नंतरद्दु (65) द्रोणाभिषेक पर्व मत्तु (66) संशप्तक वधपर्व ऎन्नुत्तारॆ. [^bmr_01_002_2_46]
+
+[^bmr_01_002_2_46]: द्रोणाभिषेचनं पर्व संशप्तकवधस्ततः।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्वोक्तं भगवद्गीता पर्व भीष्मवधस्ततः।  
@@ -2132,6 +2499,11 @@ Then comes the 'Bhagavat-gita'; and then the death of Bhishma. Then the installa
 <details><summary>Ganguli</summary>
 
 Then the death of Abhimanyu; and then the vow of Arjuna (to slay Jayadratha). Then the death of Jayadratha, and then of Ghatotkacha. Then, must you know, comes the story of the death of Drona of surprising interest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर (67) अभिमन्युवध पर्व, (68) प्रतिज्ञा पर्व, (69) जयद्रथ वध पर्व मत्तु (70) घटोत्कचवध पर्व ऎन्नुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2166,6 +2538,11 @@ Then the death of Abhimanyu; and then the vow of Arjuna (to slay Jayadratha). Th
 The next that comes is called the discharge of the weapon called Narayana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतरद्दु लोमहर्षण (71) द्रोणवध पर्व ऎंदु तिळियबेकु. नंतरद्दक्कॆ (72) नारायणास्त्रमोक्ष पर्व ऎन्नुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रोणवधः पर्व विज्ञेयं लोमहर्षणम्।  
@@ -2191,6 +2568,11 @@ The next that comes is called the discharge of the weapon called Narayana.
 <details><summary>Ganguli</summary>
 
 Then, you know, is Karna, and then Salya. Then comes the immersion in the lake, and then the encounter (between Bhima and Duryodhana) with clubs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतरद्दु (73) कर्ण पर्व. अदर नंतरद्दु (74) शल्य पर्व, (75) ह्रदप्रवेश पर्व मत्तु (76) गदायुद्ध पर्व ऎंदु तिळिदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2223,6 +2605,15 @@ Then, you know, is Karna, and then Salya. Then comes the immersion in the lake, 
 <details><summary>Ganguli</summary>
 
 Then comes Saraswata, and then the descriptions of holy shrines, and then genealogies. Then comes Sauptika describing incidents disgraceful (to the honour of the Kurus).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर तीर्थगळ हुट्टु मत्तु गुणगळन्नॊळगॊंडिरुव (77) सारस्वत पर्वविदॆ. इदर नंतर बीभत्सवाद (78) सौप्तिकपर्वविदॆ ऎन्नुत्तारॆ. [^bmr_01_002_2_47] [^bmr_01_002_2_48]
+
+[^bmr_01_002_2_47]: तीर्थवंशानुकीर्तनम् ।
+
+[^bmr_01_002_2_48]: सुबीभत्सं ।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2260,6 +2651,15 @@ Then comes the 'Aisika' of harrowing incidents.
 Then comes 'Jalapradana' oblations of water to the manes of the deceased, and then the wailings of the women.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदर नंतरद्दु निर्दिष्टमत सुदारुण (79) ऐषीक पर्ववु. अदर नंतर (80) स्त्रीपर्व मत्तु (81) जलप्रदानिक पर्वगळु. [^bmr_01_002_2_49] [^bmr_01_002_2_50]
+
+[^bmr_01_002_2_49]: चोद्दिष्टमत ।
+
+[^bmr_01_002_2_50]: स्त्रीविलापस्ततः परं।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऐषीकं पर्व चोद्दिष्टमत ऊर्ध्वं सुदारुणम्।  
@@ -2292,6 +2692,11 @@ Then comes 'Jalapradana' oblations of water to the manes of the deceased, and th
 The next must be known as 'Sraddha' describing the funeral rites performed for the slain Kauravas. Then comes the destruction of the Rakshasa Charvaka who had assumed the disguise of a Brahmana (for deceiving Yudhishthira).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतरद्दु कुरुगळ और्ध्वदेहिक कर्मगळन्नॊळगॊंड (82) श्राद्ध पर्ववॆंदु तिळियबेकु. नंतर धीमत धर्मराजन (83) अभिषेचनिक पर्वविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्राद्धपर्व ततो ज्ञेयं कुरूणामौर्ध्वदेहिकम्।  
@@ -2322,6 +2727,11 @@ The next must be known as 'Sraddha' describing the funeral rites performed for t
 <details><summary>Ganguli</summary>
 
 Then the coronation of the wise Yudhishthira. The next is called the 'Grihapravibhaga'.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर ब्राह्मण रूपदल्लिद्द राक्षस (84) चार्वाकनिग्रह पर्व. अदर नंतर (85) गृहप्रविभाग पर्वविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2360,6 +2770,13 @@ Then the coronation of the wise Yudhishthira. The next is called the 'Grihapravi
 <details><summary>Ganguli</summary>
 
 Then comes 'Santi', then 'Rajadharmanusasana', then 'Apaddharma', then 'Mokshadharma'.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर राजधर्मगळन्नु हेळिरुव (86) शांतिपर्वविदॆ. अदर नंतरद्दु (87) आपद्धर्मपर्व मत्तु (88) मोक्षधर्म पर्वगळॆंदु हेळिद्दारॆ. [^bmr_01_002_2_51]
+
+[^bmr_01_002_2_51]: राजधर्मानुशासनम् ।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2426,6 +2843,13 @@ Those that follow are called respectively 'Suka-prasna-abhigamana', 'Brahma-pras
 The next is to be known as 'Anusasanika'. Then the ascension of Bhishma to heaven. Then the horse-sacrifice, which when read purgeth all sins away.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतरद्दु (89) आनुशासनिक पर्व ऎंदु तिळियबेकु. अनंतर धीमंत (90) भीष्म स्वर्गारोहणिक पर्वविदॆ. [^bmr_01_002_2_52]
+
+[^bmr_01_002_2_52]: शुकप्रश्नाभिगमनं ब्रह्मप्रश्नानुशासनं।   प्रादुर्भावश्च दुर्वासः संवादश्चैव मायया।।   अर्थात्: शुकप्रश्नाभिगमन पर्व, ब्रह्मप्रश्नानुशासन पर्व, दुर्वास प्रादुर्भाव मत्तु माया संवाद पर्वगळिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पर्व परिज्ञेयमानुशासनिकं परम्।  
@@ -2458,6 +2882,11 @@ The next is to be known as 'Anusasanika'. Then the ascension of Bhishma to heave
 The next must be known as the 'Anugita' in which are words of spiritual philosophy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर सर्वपापगळन्नू नाशपडिसुव (91) अश्वमेधिक पर्वविदॆ. अनंतरद्दु अध्यात्मवाचकवाद (92) अनुगीता पर्ववॆंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽऽश्वमेधिकं पर्व सर्वपापप्रणाशनम् ।  
@@ -2483,6 +2912,11 @@ The next must be known as the 'Anugita' in which are words of spiritual philosop
 <details><summary>Ganguli</summary>
 
 Those that follow are called 'Asramvasa', 'Puttradarshana' (meeting with the spirits of the deceased sons), and the arrival of Narada.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर (93) आश्रमवासिक पर्व, (94) पुत्रदर्शन पर्व मत्तु (95) नारदागमन पर्वगळॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2517,6 +2951,13 @@ Those that follow are called 'Asramvasa', 'Puttradarshana' (meeting with the spi
 The next is called 'Mausala' which abounds with terrible and cruel incidents. Then comes 'Mahaprasthanika' and ascension to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर घोरवाद (96) मौसल पर्वद वर्णनॆयिदॆ. अनंतर (97) महाप्रस्थानिक पर्व मत्तु (98) स्वर्गारोहण पर्व. [^bmr_01_002_2_53]
+
+[^bmr_01_002_2_53]: मौसलं पर्व चोद्दिष्टं ततो घोरं सुदारुणम्।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मौसलं पर्व चोद्दिष्टं ततो घोरं सुदारुणम्।  
@@ -2542,6 +2983,19 @@ The next is called 'Mausala' which abounds with terrible and cruel incidents. Th
 <details><summary>Ganguli</summary>
 
 Then comes the Purana which is called Khilvansa.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर महाभारतद खिलभागवॆंदू पुराणवॆंदू परिगणिसल्पट्टिरुव (99) हरिवंश पर्वविदॆ. अनंतर महा अद्भुतवाद खिलभाग (100) भविष्यपर्वविदॆ[^bmr_01_002_2_56],[^bmr_01_002_2_57]. [^bmr_01_002_2_54] [^bmr_01_002_2_55]
+
+[^bmr_01_002_2_56]: पुणॆय विमर्शात्मक आवृत्तिय ई अध्यायदल्लि विष्णुपर्ववन्नु सेरिसदे इद्दरू अदर महाभारत खिलभाग हरिवंशदल्लि हरिवंश पर्व, विष्णु पर्व मत्तु भविष्य पर्व ई मूरू पर्वगळु सेरिवॆ.
+
+[^bmr_01_002_2_57]: पुणॆय विमर्शात्मक आवृत्तिगू गीता प्रॆस् (नीलकंठीय) संपुटक्कू व्यासनु रचिसिद महाभारतद पर्वगळ पट्टियल्लि व्यत्यासगळिवॆ. कर्ण मत्तु शल्य पर्वगळु हागू हरिवंश मत्तु भविष्यपर्वगळन्नु नीलकंठीय संपुटवु 100 पर्वगळल्लि सेरिसिल्ल ऎन्नुवुदन्नु इल्लि गमनिसबेकु. नीलकंठीयदल्लि ई 100 पर्वगळ हॆसरुगळु ई कॆळगिनंतिवॆ. (1) अनुक्रमणिका (2) पर्वसंग्रह (3) पौष्य (4) पौलोम (5) आस्तीक (6) आदि-वंशावतरण (7) संभव (8) जतुगृहदाह (9) हिंडिंबवध (10) बकवध (11) चैत्ररथ (12) स्वयंवर (13) वैवाहिक (14) विदुरागमन (15) राज्यलंभ (16) अर्जुनवनवास (17) सुभद्राहरण (18) हरणाहरण (19) खांडवदाह (20) मयदर्शन (21) मंत्र अथवा सभाक्रिया (22) लोकपालसभाख्यान (23) राजसूयारंभ (24) जरासंधवध (25) दिग्विजय (26) राजसूय (27) अर्घ्याभिहरण (28) शिशुपालवध (29) द्यूत (30) अनुद्यूत (31) आरण्य (32) किर्मीरवध (33) अर्जुनाभिगमन (34) कैरात (35) इंद्रलोकाभिगमन (36) नलोपाख्यान (37) तीर्थयात्रा (38) जटासुरवध (39) यक्षयुद्ध (40) निवातकवचयुद्ध (41) अजगर (42) मार्कंडेयसमस्या (43) द्रौपदी-सत्यभामासंवाद (44) घोषयात्रा (45) मृगस्वप्नोद्भव (46) व्रीहिद्रौणिक (47) द्रौपदीहरण (48) जयद्रथविमोक्षण (49) रामोपाख्यान (50) पतिव्रतामहात्म्य (51) कुंडलाहरण (52) अरणेय (53) पांडवप्रवेश (54) समयपालन (55) कीचकवध (56) गोहरण (57) वैवाहिक (58) सेनोद्योग (59) संजययान (60) प्रजागर (61) सनत्सुजात (62) यानसंधि (63) भगवद्यान (64) सेनानिर्याण (65) उलूकदूतागमन (66) रथातिरथसंख्यान (67) अंबोपाख्यान (68) जंबूखंडविनिर्माण (69) भूमि (70) भगवद्गीता (71) भीष्मवध (72) द्रोणाभिषेचन (73) संशप्तकवध (74) अभिमन्युवध (75) प्रतिज्ञा (76) जयद्रथवध (77) घटोत्कचवध (78) द्रोणवध (79) नारायणास्त्रमोचन (80) ह्रदप्रवेश (81) गदायुद्ध (82) सौप्तिक (83) ऐषीक (84) जलप्रदानिक (85) स्त्रीविलाप (86) श्राद्ध (87) राजधर्मानुषासन (88) आपद्धर्म (89) मोक्षधर्म (90) दानधर्म (91) भीष्मस्वर्गारोहण (92) अश्वमेध (93) अनुगीता (94) वैष्णवधर्म (95) आश्रमवास (96) पुत्रदर्शन (97) नारदागमन (98) मौसल (99) महाप्रस्थानिक (100) स्वर्गारोहण.
+
+[^bmr_01_002_2_54]: विष्णुपर्वं शिशोश्चर्यां विष्णोः कंसवधस्तथा।   अर्थात्: नंतर विष्णुविन शिशुचर्यगळन्नू कंसवधॆयन्नू वर्णिसुव विष्णुपर्वविदॆ.
+
+[^bmr_01_002_2_55]: भविष्यपर्व ।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2612,6 +3066,13 @@ The high-souled Vyasa composed these hundred parvas of which the above is only a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ महात्म व्यासनु संपूर्णवागि ऒंदु नूरु पर्वगळन्नु रचिसिद्दानॆ. नंतर नैमिषारण्यदल्लि सूतपुत्र लोमहर्षणनु इदन्ने १८ पर्वगळल्लि हेळिदनु. अवनु हेळिद पर्वगळ विषय सारांशवु ई रीति इदॆ. [^bmr_01_002_2_58]
+
+[^bmr_01_002_2_58]: उक्तानि ।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2720,6 +3181,13 @@ The high-souled Vyasa composed these hundred parvas of which the above is only a
 The Paushya parva treats of the greatness of Utanka, and the Pauloma, of the sons of Bhrigu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पौष्य पर्वदल्लि महात्म उत्तंकन वर्णनॆयिदॆ. पौलोमदल्लि भृगुवंशद विस्तार कीर्तनॆयिदॆ. [^bmr_01_002_2_59]
+
+[^bmr_01_002_2_59]: पौष्यं पौलोममास्तीकमादिरंशावतारणं।।   संभवो जतुवेश्माख्यं हिडिंबबकयोर्वधः।   तथा चैत्ररथं देव्याः पांचाल्याश्च स्वयवरं।।   क्षात्रधर्मेण निर्जित्य ततो वैवाहिकं स्मृतं।   विदुरागमनं चैव राज्यलंभस्तथैव च।।   वनवासोऽर्जुनस्यापि सुभद्राहरणं ततः।   हरणाहरणं चैव दहनं खांडवस्य च।   मयस्य दर्शनं चैव आदिपर्वणि कथ्यते।।   अर्थात्: पौष्य, पौलोम, आस्तिक, आदिवंशावतरण, संभव, लाक्षागृह, हिडिंबवध, बकवध, चैत्ररथ, दौपदी स्वयंवर, क्षात्रधर्मानुसारवागि क्षत्रियरॆल्लरन्नू जयिसि पांडवरु द्रौपदियन्नु विवाहमाडिकॊंडिदुदु, विदुरागमन, राज्यलंभ, अर्जुनन वनवास, सुभद्राहरण, हरणाहरण, खांडवदाह, मयदर्शन – इवुगळु आदिपर्वदल्लि उक्तवागिरुव कथाप्रसंगगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौष्ये पर्वणि माहात्म्यमुत्तङ्कस्योपवर्णितम् ॥ ८९ ॥  
@@ -2775,6 +3243,11 @@ The Paushya parva treats of the greatness of Utanka, and the Pauloma, of the son
 <details><summary>Ganguli</summary>
 
 The Astika describes the birth of Garuda and of the Nagas (snakes), the churning of the ocean, the incidents relating to the birth of the celestial steed Uchchaihsrava, and finally, the dynasty of Bharata, as described in the Snake-sacrifice of king Janamejaya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आस्तीकदल्लि सर्व नागगळ मत्तु गरुडन हुट्टु, क्षीरसागर मथन, उच्छैश्रवद जनन, मत्तु राज पारिक्षितनिंद यजिसल्पट्ट सर्पसत्रद कथॆगळिवॆ. महात्म भारतर, विविध राजरुगळ, ऋषि द्वैपायन मत्तु अन्य विप्रर संभवगळन्नु संभवपर्वदल्लि हेळलागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2834,6 +3307,11 @@ The Astika describes the birth of Garuda and of the Nagas (snakes), the churning
 The Sambhava parva narrates the birth of various kings and heroes, and that of the sage, Krishna Dwaipayana: the partial incarnations of deities, the generation of Danavas and Yakshas of great prowess, and serpents, Gandharvas, birds, and of all creatures; and lastly, of the life and adventures of king Bharata--the progenitor of the line that goes by his name--the son born of Sakuntala in the hermitage of the ascetic Kanwa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देव, दैत्य, दानव, यक्ष, महौजस नाग, सर्प, गंधर्व, पक्षि मत्तु इतर विविध भूतगळ समुद्भववन्नु अंशावतरणदल्लि वर्णिसलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैत्यानां दानवानां च यक्षाणां च महौजसाम्।  
@@ -2870,6 +3348,23 @@ The Sambhava parva narrates the birth of various kings and heroes, and that of t
 <details><summary>Ganguli</summary>
 
 This parva also describes the greatness of Bhagirathi, and the births of the Vasus in the house of Santanu and their ascension to heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म भागीरथि मत्तु शंतनुविनल्लि वसुगळ पुनरुत्पत्ति, अवरु पुनः देवलोकक्कॆ तॆरळुवुदु, तेजोवंत वीर भीष्मन जनन, अवनु राज्यवन्नु तॊरॆदु ब्रह्मचर्य जीवनवन्नु स्वीकरिसुवुदु, प्रतिज्ञा पालनॆ, चित्रांगदनन्नु रक्षिसिदुदु, चित्रांगदन मरणद नंतर राज्यद रक्षणॆयन्नु तम्म विचित्रवीर्यनिगॆ समर्पिसुवुदु, अणिमांडव्यन शापदिंद धर्मनु मनुष्यनागि हुट्टिदुदु, कृष्णद्वैपायनन वरदानदिंद धृतराष्ट्र मत्तु पांडुविन जनन, पांडवर हुट्टु, वारणावत यात्रॆ, दुर्योधनन कुतंत्र, विदुरन मातिनंतॆ सुरंगवन्नु तॆगॆदद्दु, घोर वनदल्लि पांडवरिगॆ हिडिंबॆय दर्शन मत्तु घटोत्कचन जनन इवॆल्लवन्नू आदिपर्वदल्लि विवरिसलागिदॆ. [^bmr_01_002_2_60] [^bmr_01_002_2_61] [^bmr_01_002_2_62] [^bmr_01_002_2_63] [^bmr_01_002_2_64] [^bmr_01_002_2_65]
+
+[^bmr_01_002_2_60]: महर्षेराश्रमपदं कण्वस्य च तपस्विनः।   शकुंतलायां दुष्यंताद् भरतश्चापि जज्ञिवान्।   यस्य लोकेषु नाम्नेदं प्रथितं भारतं कुलं।।   अर्थात्: कण्वर आश्रमदल्लि शकुंतलॆयु बॆळॆदुदु, शकुंतला-दुष्यंतर समागम, भरतन जन्म.
+
+[^bmr_01_002_2_61]: संपातो ।
+
+[^bmr_01_002_2_62]: तस्य ।
+
+[^bmr_01_002_2_63]: कूटस्य धार्तराष्ट्रेण प्रेषणं पांडवान् प्रति।   हितोपदेशश्च पथि धर्मराजस्य धीमतः।   विदुरेण कृतो यत्र हितार्थं म्लेच्छभाषया।।   अर्थात्: पांडवर वारणावत यात्रा विषयदल्लि दुर्योधननु धृतराष्ट्रनॊडनॆ माडिद कुटिलोपाय, दारियल्लि विदुरनु धर्मराजन हितार्थक्कागि म्लेच्छभाषॆयल्लि नीडिद हितोपदेश
+
+[^bmr_01_002_2_64]: निषाध्याः पंचपुत्रायाः सुप्ताया जतुवेश्मनि।   पुरोचनस्य चात्रैव दहनं संप्रकीर्तितं।।   अर्थात्: जतुगृहदल्लि मलगिद्द निषादि, अवळ ऐवरु पुत्ररु मत्तु अल्लिये पुरोचनन दहन
+
+[^bmr_01_002_2_65]: तत्रैव च हिडिंबश्च वधो भीमान्महाबलात्।   अर्थात्: अल्लिये महाबलि भीमनिंद हिडिंबन वधॆ
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3139,6 +3634,17 @@ The birth of Ghatotkacha; the meeting of the Pandavas with Vyasa and in accordan
 the departure of the Pandavas for Panchala in obedience to the injunction of Vyasa, and moved equally by the desire of winning the hand of Draupadi on learning the tidings of the Swayamvara from the lips of a Brahmana; victory of Arjuna over a Gandharva, called Angaraparna, on the banks of the Bhagirathi, his contraction of friendship with his adversary, and his hearing from the Gandharva the history of Tapati, Vasishtha and Aurva. This parva treats of the journey of the Pandavas towards Panchala, the acquisition of Draupadi in the midst of all the Rajas, by Arjuna, after having successfully pierced the mark; and in the ensuing fight, the defeat of Salya, Kama, and all the other crowned heads at the hands of Bhima and Arjuna of great prowess; the ascertainment by Balarama and Krishna, at the sight of these matchless exploits, that the heroes were the Pandavas, and the arrival of the brothers at the house of the potter where the Pandavas were staying; the dejection of Drupada on learning that Draupadi was to be wedded to five husbands; the wonderful story of the five Indras related in consequence; the extraordinary and divinely-ordained wedding of Draupadi; the sending of Vidura by the sons of Dhritarashtra as envoy to the Pandavas; the arrival of Vidura and his sight to Krishna; the abode of the Pandavas in Khandava-prastha, and then their rule over one half of the kingdom;
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण वेशदल्लि पांडवर अज्ञातवास, बकन सावु मत्तु नागरीकर विस्मय, गंगॆय तटदल्लि अर्जुनननु अंगारपर्णनन्नु सोलिसिदुदु मत्तु सर्व भ्रातृगळ सहित पांचालक्कॆ आगमिसिदुदु, तपति, वसिष्ठ मत्तु और्वर उत्तम आख्यान मत्तु ऐवरु इंद्रर उपाख्यानगळन्नु इदरल्लि हेळलागिदॆ. [^bmr_01_002_2_66] [^bmr_01_002_2_67] [^bmr_01_002_2_68]
+
+[^bmr_01_002_2_66]: महर्षेर्दर्शनं चैव व्यासस्यामिततेजसः।   अर्थात्: अमिततेजस्वी महर्षि व्यासन दर्शन
+
+[^bmr_01_002_2_67]: संभवश्चैव कृष्णायां धृष्टद्युम्नस्य चैव ह।   ब्राह्मणात् समुपशृत्य व्यासवाक्यप्रचोदिताः।।   दौपदीं प्रार्ययंतस्ते स्वयंवरदिधृक्षया।   पांचानानभितो जग्मुर्यत्र कौतूहलान्विताः।।   अर्थात्: ब्राह्मणनोर्वनिंद कृष्णॆ मत्तु धृष्टद्युम्नर जन्मवृत्तांत, व्यासन मातिनिंद प्रचोदितरागि कुतूहलदिंद पांडवरु द्रौपदी स्वयंवक्कॆ हॊरटिदुदु
+
+[^bmr_01_002_2_68]: सख्यं कृत्वा ततस्तेन तस्मादेव च शुशृवे।   अर्थात्: अनंतर अवनॊंदिगॆ सख्यमाडिकॊंडिदुदन्नु अल्लिये हेळलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अङ्गारपर्णं निर्जित्य गङ्गाकूलेऽर्जुनस्तदा ।  
@@ -3184,6 +3690,19 @@ the departure of the Pandavas for Panchala in obedience to the injunction of Vya
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऐवरिगॆ ऒंदे पत्निय कुरितु द्रुपदन विमर्शॆ, द्रौपदिय देवविहित अमानुष विवाह, विदुरन आगमन, केशवन दर्शन, खांडवप्रस्थदल्लि वासिसि अर्ध राज्यद आडळित, नारदन आज्ञॆयंतॆ द्रौपदियॊडनॆ समयक्रियॆ, मत्तु सुंदोपसुंदर उपाख्यानवन्नु इदरल्लि हेळलागिदॆ. [^bmr_01_002_2_69] [^bmr_01_002_2_70] [^bmr_01_002_2_71] [^bmr_01_002_2_72]
+
+[^bmr_01_002_2_69]: पांचालनगरे चापि लक्ष्यं भित्वा धनंजयः।   द्रौपदीं लब्धवानत्र मध्ये सर्वमहीक्षितां।।   भीमसेनार्जुनौ यत्र संरब्धान् पृथिवीपतीन्।   शल्यकर्णौ च तरसा जितवंतौ महामृधे।।   दृष्ट्वा तयोश्च तद्वीर्यमप्रमेयममानुषम्।   शंकमानौ पांडवांस्तान् रामकृष्णौ महामती।।   जग्मतुस्तैः समागंतुं शालां भार्गववेश्मनि।   अर्थात्: पांचालनगरदल्लि अर्जुननु सर्वमहीक्षितर मध्यदल्लि लक्ष्यवन्नु भेदिसि द्रौपदियन्नु पडॆदुदु, भीमार्जुनरु शल्य-कर्णरन्नू इतर राजरन्नू युद्धदल्लि पराजयगॊळिसिदुदु, अवरिब्बर अप्रमेय अमानुष वीर्यवन्नु कंडु महामति राम-कृष्णरु अवरु पांडवरिरबहुदॆंदु शंकिसि कुंबारन मनॆगॆ होगि पांडवरन्नु गुरुतिसिदुदु
+
+[^bmr_01_002_2_70]: पंचेंद्राणामुख्यानमत्रैवद्भुतमुच्यते।   अर्थात्: इल्लिये ऐवरु इंद्रर अद्भुत उपाख्यानवन्नू हेळलागिदॆ.
+
+[^bmr_01_002_2_71]: क्षत्तुश्च धृतराष्ट्रेण प्रेषणं पांडवान् प्रति।   अर्थात्: धृतराष्ट्रनादरो विदुरनन्नु पांडवर बळि कळुहिसिदुदु
+
+[^bmr_01_002_2_72]: सुंदोपसुंदयोस्तद्ददाख्यानं ।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3384,6 +3903,29 @@ This parva then describes Arjuna's meeting on the way with Ulupi, the daughter o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थन वनवास, मार्गदल्लि उलूपियॊडनॆ संगम, पुण्यतीर्थयात्रॆयल्लि बभ्रुवाहनन जनन, काम पीडित किरीटियु वासुदेवन अनुमतियंतॆ कामिनि सुभद्रॆयन्नु द्वारकॆयिंद करॆदॊय्दुदु, देवकिनंदन कृष्णनु वधुदक्षिणॆयन्नु तॆगॆदुकॊंडु होदुदु, सुभद्रॆयल्लि उत्तमतेजस अभिमन्युविन जनन, अग्नियिंद मय मत्तु सर्पगळ मोक्ष, महर्षि मंदपालनिगॆ शांङ्रगळु मक्कळागि हुट्टिदुदु, इवॆल्लवन्नू बहळ विस्तारवागि मॊदलनॆय आदिपर्वदल्लि 218[^bmr_01_002_2_80] अध्यायगळल्लि परम ऋषि उत्तमतेजस व्यासनु रचिसिद्दानॆ. ई पर्वदल्लिरुव ऒट्टु श्लोकगळ संख्यॆ 7984[^bmr_01_002_2_81]. [^bmr_01_002_2_73] [^bmr_01_002_2_74] [^bmr_01_002_2_75] [^bmr_01_002_2_76] [^bmr_01_002_2_77] [^bmr_01_002_2_78] [^bmr_01_002_2_79]
+
+[^bmr_01_002_2_80]: पुणॆय विमर्शात्मक आवृत्तिय आदिपर्वदल्लि 225 अध्यायगळिवॆ.
+
+[^bmr_01_002_2_81]: पुणॆय विमर्शात्मक आवृत्तिय आदिपर्वदल्लि ऒट्टु 7190 श्लोकगळिवॆ.
+
+[^bmr_01_002_2_73]: अनंतरं द्रौपद्या सहासीनं युधिष्ठिरम्।   अनुप्रविश्य विप्रार्थे फाल्गुने गृह्यचायुधम्।।   मोक्षयित्वा गृहं गत्वा विप्रार्थं कृतनिश्चयः।   समयं पालयन् वीरो वनं यत्र जगाम ह।।   अर्थात्: अनंतर विप्रनिगोस्कर फल्गुननु द्रौपदियॊडनॆ युधिष्ठिरनिद्द आयुधागारवन्नु प्रवेशिसिदुदु, विप्रन कार्यवन्नॆसगलु निश्चयिसि, अवन गोवुगळन्नु बिडिसिकॊट्टु, मनॆगॆ हिंदिरुगिद वीरनु ऒप्पंदवन्नु पालिसलु वनक्कॆ तॆरळिदुदु
+
+[^bmr_01_002_2_74]: तत्रैव मोक्षयामास पंच सोऽप्सरसः शुभाः।   शापाद् ग्राहत्वमापन्ना ब्राह्मणस्ते तपस्विनः।   प्रभासतीर्थे पार्थेन कृष्णस्य च समागमः।।   अर्थात्: अल्लिये तपस्वी ब्राह्मणन शापदिंद मॊसळॆय रूपगळन्नु पडॆदिद्द ऐवरु शुभ अप्सरॆयरन्नु शापमोचररन्नागिसिदुदु, प्रभासतीर्थदल्लि पार्थ-कृष्णर समागम
+
+[^bmr_01_002_2_75]: गृहीत्वा हरणं प्राप्ते
+
+[^bmr_01_002_2_76]: द्रौपद्यास्तनयानां च संभवोऽनुप्रकीर्तितः।   विहारार्थं च गतयोः कृष्णयोर्यमुनामनु।   संप्राप्तिश्चक्रधनुषोः खांडवस्य च दाहनम्।।   अर्थात्: द्रौपदियर मक्कळ जन्मद वर्णनॆ, विहारार्थक्कागि कृष्णरीर्वरू यमुना तीरक्कॆ होदुदु, चक्र-धनुस्सुगळन्नु पडॆदुकॊंडिदुदु मत्तु खांडव दहन
+
+[^bmr_01_002_2_77]: सप्तविंशतिरध्याया (नीलकंठीयद आदिपर्वदल्लि 227 अध्यायगळिवॆ).
+
+[^bmr_01_002_2_78]: अष्टौश्लोकसहस्राणि अष्टौ श्लोकशतानि च।
+
+[^bmr_01_002_2_79]: श्लोकाश्च चतुराशीतिर्मुनिनोक्ता (नीलकंठीयद आदिपर्वदल्लि ऒट्टु 8884 श्लोकगळिवॆ).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3589,6 +4131,25 @@ These two hundred and twenty-seven chapters contain eight thousand eight hundred
 <details><summary>Ganguli</summary>
 
 The second is the extensive parva called Sabha or the assembly, full of matter. The subjects of this parva are the establishment of the grand hall by the Pandavas; their review of their retainers; the description of the lokapalas by Narada well-acquainted with the celestial regions; the preparations for the Rajasuya sacrifice; the destruction of Jarasandha; the deliverance by Vasudeva of the princes confined in the mountain-pass; the campaign of universal conquest by the Pandavas; the arrival of the princes at the Rajasuya sacrifice with tribute; the destruction of Sisupala on the occasion of the sacrifice, in connection with offering of arghya; Bhimasena's ridicule of Duryodhana in the assembly; Duryodhana's sorrow and envy at the sight of the magnificent scale on which the arrangements had been made; the indignation of Duryodhana in consequence, and the preparations for the game of dice; the defeat of Yudhishthira at play by the wily Sakuni; the deliverance by Dhritarashtra of his afflicted daughter-in-law Draupadi plunged in the sea of distress caused by the gambling, as of a boat tossed about by the tempestuous waves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎरडनॆय सभापर्वदल्लि बहळष्टु वृत्तांतगळन्नु हेळलागिदॆ. सभाक्रियॆ, पांडवर किंकरर विवरणॆ, नारद देवदर्शनद वेळॆयल्लि लोकपालकर सभाख्यान, राजसूयद सिद्धतॆ मत्तु जरासंधन वधॆ, गिरिव्रजदल्लि बंधिगळागिद्द राजरिगॆ कृष्णनिंद बिडुगडॆ, राजसूयदल्लि अर्घ्यद कुरित विवाददल्लि शिशुपालन वधॆ, वैभवोपेत यज्ञवन्नु नोडि दुर्योधननु दुःख-असूयॆगॊळगागिद्दुदु, सभातलदल्लि अवनु भीमनिंद अपहास्यक्कॊळगागिद्दुदु, असूयॆयिंद हुट्टिद द्यूतद आयोजनॆ, आ द्यूतदल्लि कपटि शकुनियिंद धर्मसुतन सोलु, द्यूतदिंदाद शोकसागरदल्लि मुळुगिद्द द्रौपदियन्नु पारुमाडिद्दुदु, मत्तु सोलिन परिणामगळिंद पांडवरिगॆ बिडुगडॆयादुदन्नु तिळिदु राज दुर्योधननु पांडवरन्नु पुनः द्यूतक्कॆ आह्वानिसिदुदु, इवॆल्लवन्नू सभापर्वद 72[^bmr_01_002_2_88] अध्यायगळल्लि महात्मनु हेळिद्दानॆ. तिळिदवरु ई पर्वदल्लि ऒट्टु 2511 श्लोकगळिवॆ ऎंदु हेळुत्तारॆ. [^bmr_01_002_2_82] [^bmr_01_002_2_83] [^bmr_01_002_2_84] [^bmr_01_002_2_85] [^bmr_01_002_2_86] [^bmr_01_002_2_87]
+
+[^bmr_01_002_2_88]: पुणॆय विमर्शात्मक आवृत्तिय सभापर्वदल्लि 72 अद्यायगळिवॆ मत्तु 2390 श्लोकगळिवॆ. नीलकंठीयद सभापर्वदल्लि 81 अध्यायगळु मत्तु 3905 श्लोकगळिवॆ.
+
+[^bmr_01_002_2_82]: नारदाद्देवदर्शिनः ।
+
+[^bmr_01_002_2_83]: तथा दिग्विजयोऽत्रैव पांडवानां प्रकीर्तितः।   राज्ञागमनं चैव सार्हणानां महाक्रतौ।।   अर्थात्: अल्लिये पांडवर दिग्विजयद वर्णनॆयिदॆ, मत्तु महाक्रतुविगॆ काणिकॆगळॊंदिगॆ राजर आगमन
+
+[^bmr_01_002_2_84]: मग्नां द्रौपदीं
+
+[^bmr_01_002_2_85]: जित्वा स वनवासाय प्रेषयामास तांस्ततः।   अर्थात्: गॆद्दु अवरन्नु वनवासक्कॆ कळुहिसिदुदु
+
+[^bmr_01_002_2_86]: चाष्टौ प्रसंख्यया।
+
+[^bmr_01_002_2_87]: द्विजोत्तमाः ।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4324,6 +4885,73 @@ Here also is recited the sacrificial magnificence of Gaya;
 <details><summary>Ganguli</summary>
 
 then the story of Agastya in which the Rishi ate up the Asura Vatapi, and his connubial connection with Lopamudra from the desire of offspring.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतरद मूरनॆय पर्व दॊड्डदाद अरण्यक पर्ववॆंदु तिळियिरि. धीमंत धर्मपुत्रननन्नु पौरजनरु हिंबालिसिद्दुदु, अल्लिगॆ वृष्णि मत्तु पांचालरॆल्लर आगमन, सौभवधॆ मत्तु किर्मीर वधॆय अख्यानगळु, अस्त्रगळिगोस्कर अमित तेजस पार्थन निर्गमन, किरात रूपदल्लिद्द महादेवनॊडनॆ युद्ध, लोकपालकर दर्शन मत्तु स्वर्गारोहण, भावितात्म महर्षि बृहदश्वनन्नु कंडु अवनल्लि युधिष्ठिरन व्यसन परिवेदनॆ, धर्मिष्ठ नळनन्नु कळॆदुकॊंड दमयंतिय करुणोदय परिस्थितियन्नु वर्णिसुव नलोपाख्यान, लोमशनिंद वनवासदल्लिद्द महात्म पांडवरिगॆ स्वर्गदल्लि अर्जुनन जीवनद वरदि, महात्म पांडवर तीर्थयात्रॆ, जटासुर वधॆ, मंदारपुष्पक्कागि द्रौपदियिंद कळुहिसल्पट्ट भीमसेननु गंधमादन पर्वतद सरोवरदिंद अदन्नु कीळुवुदु, अल्लि राक्षसरु मत्तु यक्षर प्रमुख महावीर मणिमतनॊंदिगॆ अवन भीकर युद्ध, वातापि भक्षण, पुत्रार्थ ऋषि मत्तु लोपामुद्रॆय समागमगळन्नॊळगॊंड अगस्त्यन कथॆ, गिडुग मत्तु पारिवाळगळ कथॆ, इंद्र, अग्नि मत्तु धर्मरु नृप शिबियन्नु परीक्षिसिद्दुदु, कौमार ब्रह्मचारि ऋष्यशृंगन चरित्रॆ, भूरितेजस जामदग्नि रामन चरित्रॆ, हैहय कार्तिवीर्यन वधॆ, भार्गव च्यवननु शर्यातिय यज्ञदल्लि नासत्यरीर्वरू सोमवन्नु कुडियुव हागॆ माडि अवरीर्वरिगू यौवनवन्नु प्रतिपादिसिद्दुदन्नु ऒळगूडिद सुकन्योपाख्यान, ऒब्ब पुत्रनन्नु यजिसि नूरु पुत्ररन्नु पडॆद राज सोमक जंतुविन कथॆ, विवाददल्लि बंदियन्नु सोलिसि सागरदल्लि मुळुगिद्द तंदॆयन्नु पडॆद ऋषि अष्टावक्रन कथॆ, हिरियवनिगागि दिव्यशस्त्रगळन्नु पडॆद सव्यसाचियु हिरण्यपुरवासि निवातकवचरॊंदिगॆ युद्ध माडिद्दुदु, गंधमादनदल्लि भ्रातृगळॊंदिगॆ पार्थन समागम, घोषयात्रॆ मत्तु गंधर्वरॊडनॆ किरीटिय युद्ध, अवरु पुनः द्वैतवनक्कॆ आगमिसिद्दुदु, अल्लि जयद्रथनिंद आश्रमदल्लिद्द द्रौपदिय अपहरण मत्तु भीमनु अवनन्नु वायुवेगदल्लि बॆन्नट्टिदुदु, मार्कंडेयनिंद विवरिसल्पट्ट उपाख्यानगळु, कृष्णन संदर्शन मत्तु सत्यभामॆयॊंदिगॆ संवाद, व्रीहिद्रौणि मत्तु इंद्रद्युम्नन कथॆगळु, सावित्रि, उद्दालक मत्तु इतर उपाख्यानगळु, बहुविस्तार रामायणोपख्यान, पुरंदरनु कर्णन कुंडलगळन्नु दानवन्नागि पडॆयुवुदु, धर्मनु तन्न मगनिगॆ वरवन्नित्त अरण्योपाख्यान, मत्तु अल्लिंद पांडवरु पश्चिम दिशॆयल्लि हॊरटिद्दुदु, इवॆल्लवन्नू मूरनॆय अरण्यक पर्वदल्लि विवरिसलागिदॆ. इदरल्लि ऒट्टु 269 अध्यायगळु मत्तु 11,664 श्लोकगळिवॆयॆंदु तिळिदवरु हेळुत्तारॆ[^bmr_01_002_2_119]. [^bmr_01_002_2_89] [^bmr_01_002_2_90] [^bmr_01_002_2_91] [^bmr_01_002_2_92] [^bmr_01_002_2_93] [^bmr_01_002_2_94] [^bmr_01_002_2_95] [^bmr_01_002_2_96] [^bmr_01_002_2_97] [^bmr_01_002_2_98] [^bmr_01_002_2_99] [^bmr_01_002_2_100] [^bmr_01_002_2_101] [^bmr_01_002_2_102] [^bmr_01_002_2_103] [^bmr_01_002_2_104] [^bmr_01_002_2_105] [^bmr_01_002_2_106] [^bmr_01_002_2_107] [^bmr_01_002_2_108] [^bmr_01_002_2_109] [^bmr_01_002_2_110] [^bmr_01_002_2_111] [^bmr_01_002_2_112] [^bmr_01_002_2_113] [^bmr_01_002_2_114] [^bmr_01_002_2_115] [^bmr_01_002_2_116] [^bmr_01_002_2_117] [^bmr_01_002_2_118]
+
+[^bmr_01_002_2_119]: पुणॆय विमर्शात्मक आवृत्तिय अरण्यक पर्वदल्लि 299 अध्यायगळू 10,314 श्लोकगळू इवॆ. गोरखपुर संपुटद वनपर्वदल्लि 315 अध्यायगळू 11,966 श्लोकगळू इवॆ.
+
+[^bmr_01_002_2_89]: वनवासं प्रयातेषु पांडवेषु महात्मसु।   अर्थात्: महात्म पांडवरु वनवासक्कॆ हॊरडुवाग
+
+[^bmr_01_002_2_90]: अन्नौषधीनां च कृते पांडवेन महात्मना।   द्विजानां भरणार्थं च कृतमाराधनं रवेः।।   धौम्योपदेशात् तिग्मांशुप्रसादादन्नसंभवः।   हितं च ब्रुवतः क्षत्तुः परित्यागोऽंबिकासुतात्।।   त्यक्तस्य पांडुपुत्राणां समीपगमनं तथा।   पुनरागमनं चैव धृतराष्ट्रस्य शासनात्।। कर्णप्रोत्साहनाच्चैव धार्तराष्ट्रस्य दुर्मतेः।   वनस्थान् पांडवान् हंतुं मंत्रो दुर्योधनस्य च।।   तं दुष्टभावं विज्ञाय व्यासस्यागमनं द्रुतम्।   निर्याणप्रतिषेधश्च सुरभ्याख्यानमेव च।।   मैत्रेयागमनं चात्र राज्ञश्चैवानुशासनम्।   शापोत्सर्गश्च तेनैव राज्ञो दुर्योधनस्य च।।   किर्मीरस्य वधश्चात्र भीमसेनेन संयुगे।   अर्थात्: द्विजर भरण-पोषणॆगॆ महात्मा पांडवनु रवियन्नु अराधिसि अन्न-औषधिगळ व्यवस्थॆयन्नु माडिदुदु, धम्यन उपदेशदंतॆ तिग्मांशु सूर्यन प्रसाददिंद आहारवु हुट्टिकॊंडिदुदु, हितवचनवन्नु हेळुत्तिद्द क्षत्त विदुरनन्नु अंबिकासुत धृतराष्ट्रनु परित्यजिसिदुदु, त्यक्तनाद अवनु पांडुसुतर बळि तॆरळिदुदु, धृतराष्ट्रन आज्ञॆयंतॆ पुनः अवनल्लिगॆ हिंदिरुगिदुदु, दुर्मति धार्तराष्ट्र दुयोधननु कर्णन प्रोत्साहदंतॆ वनवासी पांडवरन्नु संहरिसलु योचिसिदुदु, अवन आ दुष्टभाववन्नु तिळिद व्यासनु अवसरदल्लि अल्लिगॆ आगमिसिदुदु, दुर्योधनन प्रयाणवन्नु निषेधिसिदुदु मत्तु सुरभ्याख्यान, अल्लिगॆ मैत्रेयन आगमन मत्तु राजा धृतराष्ट्रनिगॆ उपदेशिसिदुदु, अवनिंदले राजा दुर्योधननिगॆ शापवु दॊरकिदुदु, युद्धदल्लि भीमसेननिंद किर्मीरन वधॆ,
+
+[^bmr_01_002_2_91]: श्रुत्वा शकुनिना द्यूते निकृत्या निर्जितांश्च तान्।   क्रुद्धस्यानुप्रशमनं हरेश्चैव किरीटिना।।   परिवेदनं च पांचाल्या वासुदेवस्य सन्निधौ।   आश्वासनं च कृष्णेन दुःखार्तायाः प्रकीर्तितम्।।   अर्थात्: शकुनियु द्यूतदल्लि मोसदिंद अवरन्नु गॆद्दनॆंदु केळि क्रुद्धनाद हरियन्नु किरीटि अर्जुननु समाधानगॊळिसिदुदु, वासुदेवन सन्निधियल्लि पांचालिय परिवेदनॆ मत्तु दुःखार्तळागिद्द अवळिगॆ कृष्णन आश्वासनॆ – इवुगळन्नु वर्णिसलागिदॆ.
+
+[^bmr_01_002_2_92]: तथा सौभवधाख्यानमत्रैवोक्तं महर्षिणा।
+
+[^bmr_01_002_2_93]: सुभद्रायाः सपुत्रायाः कृष्णेन द्वारकां पुरीम्।   नयनं द्रौपदेयानां धृष्टद्युम्नेन चैव ह।   प्रवेशः पांडवेयानां रम्ये द्वैतवने ततः।।   धर्मराजस्य चात्रैव संवादः कृष्णया सह।   संवादश्च तथा राज्ञा भीमस्यापि प्रकीर्तिताः।।   समीपं पांडुपुत्राणां व्यासस्यागमनं तथा।   प्रतिस्मृत्याथ विद्याया दानां राज्ञो महर्षिणा।।   गमनं काम्यके चापि व्यासे प्रतिगते ततः।   अर्थात्: मगनॊंदिगॆ सुभद्रॆयन्नु कृष्णनु द्वारका पुरिगॆ करॆदुकॊंडु होदुदु, द्रौपदेयरन्नु धृष्टद्युम्ननु करॆदुकॊंडु होदुदु, पांडवरु रम्य द्वैतवनवन्नु प्रवेशिसिदुदु, अल्लिये कृष्णॆयॊंदिगॆ धर्मराजन संवाद, मत्तु भीमनॊंदिगॆ राजन संवादवन्नू वर्णिसलागिदॆ. हागॆये पांडुपुत्रर बळि व्यासन आगमन, महर्षियु राजनिगॆ प्रतिस्मृति विद्यॆयन्नु नीडिदुदु, व्यासनु तॆरळिद नंतर पांडवरु काम्यक वनक्कॆ होदुदु,
+
+[^bmr_01_002_2_94]: अस्त्रप्राप्तिस्तथैव च।
+
+[^bmr_01_002_2_95]: महेंद्रलोकगमनमस्त्रार्थे च किरीटिनः।   यत्र चिंता समुत्पन्ना धृतराष्ट्रस्य भूयसी।।   अर्थात्: अस्त्रगळिगागि किरीटियु महेंद्रलोकक्कॆ होदुदु, अदरिंदागि धृतराष्ट्रनिगॆ इन्नू हॆच्चिन चिंतॆयादुदु,
+
+[^bmr_01_002_2_96]: चरितं तथा।
+
+[^bmr_01_002_2_97]: तथाक्षहृदयप्राप्तिस्तस्मादेव महर्षितः।   लोमशस्यागमस्तत्र स्वर्गात् पांडुसुतान् प्रति।।   अर्थात्: आ महर्षियिंदले युधिष्ठिरनिगॆ अक्षहृदयवु प्राप्तवादुदु, अल्लि पांडुसुतर बळिगॆ स्वर्गदिंद लोमशन आगमन
+
+[^bmr_01_002_2_98]: संदेशादर्जुनस्यात्र तीर्थाभिगमनक्रिया।   तीर्थानां च फलप्राप्तिः पुण्यत्वं चापि कीर्तितम्।।   तथा यज्ञविभूतिश्च गयस्यात्र प्रकीर्तिता।   अर्थात्: अल्लि अर्जुनन संदेश, तीर्थयात्रॆगॆ हॊरडुव निश्चय, तीर्थगळ पुण्यत्व मत्तु फलप्राप्तिगळ वर्णनॆयिदॆ. हागॆये अल्लि गयन यज्ञद महिमॆयन्नु वर्णिसलागिदॆ.
+
+[^bmr_01_002_2_99]: जटासुरस्य च वधो राक्षसस्य वृकोदरात्।
+
+[^bmr_01_002_2_100]: वृषपर्वणश्च राजर्षेस्ततोऽभिगमनं स्मृतम्।   आर्ष्टिषेणाश्रमे चैषां गमनं वास ऎव च।   प्रोत्साहनं च पांचाल्या भीमस्यात्र महात्मनः।।   कैलासारोहणं प्रोक्तं यत्र यक्षैर्बलोत्कटैः।   अर्थात्: अनंतर राजर्षि वृषपर्व मत्तु आर्ष्टिषेणर आश्रमगळिगॆ होगि अल्लिये तंगिदुदु; मत्तु अल्लिये पांचालियु महात्मा भीमसेननन्नु प्रोत्साहिसलु अवनु बलोत्कटराद यक्षरिरुव कैलासवन्नु एरिदुदन्नु हेळलागिदॆ.
+
+[^bmr_01_002_2_101]: ऋषेस्तथा ।
+
+[^bmr_01_002_2_102]: प्रभासतीर्थे पांडूनां वृष्णिभिश्च समागमः।   अर्थात्: प्रभासतीर्थदल्लि पांडवर मत्तु वृष्णिगळ समागम
+
+[^bmr_01_002_2_103]: मांधातुश्चाप्युपाख्यानं राज्ञोऽत्रैव प्रकीर्तितम्।   अर्थात्: राजा मांधातन उपाख्यानवन्नू अल्लिये हेळलागिदॆ.
+
+[^bmr_01_002_2_104]: ततः श्येनकपोतीयमुपाख्यानमनुत्तमम्।   इंद्राग्नी यत्र धर्मस्य जिज्ञासार्थं शिबिं नृपम्।।   अर्थात्: अनंतर अग्नि मत्तु इंद्ररु धर्मजिज्ञासॆगोस्करवागि नृप शिबिय बळि होद गिडुग-पारिवाळगळ अनुत्तम उपाख्यानविदॆ.
+
+[^bmr_01_002_2_105]: बंदिना ।
+
+[^bmr_01_002_2_106]: अष्टावक्रस्य विप्रर्षेर्जनकस्याध्वरेऽभवत्।।   नैयायिकानां मुख्येन वरुणस्यात्मजेन च।   पराजितो यत्र बंदी विवादेन महात्मना।।   अर्थात्: जनकन अध्वरदल्लि वरुणन मग मत्तु नैयायिकर प्रमुख बंदियन्नु महत्मा विप्रर्षि अष्टावक्रनु विवाददल्लि सोलिसिद वर्णनॆयिदॆ.
+
+[^bmr_01_002_2_107]: यवक्रीतस्य चाख्यानं रैभ्यस्य च महात्मनः।   गंधमादनयात्रा च वासो नारायणाश्रमे।।   अर्थात्: यवक्रीतन मत्तु महात्मा रैभ्यन आख्यान हागू गंधमादन यात्रॆ मत्तु नारायणाश्रमदल्लि वास
+
+[^bmr_01_002_2_108]: निवातकवचैर्घोरैर्दानवैः सुरशत्रुभिः।   पौलोमैः कालकेयैश्च यत्र युद्धं किरीटनः।।   वधश्चैषां समाख्यातो राज्ञस्तेनैव धीमता।   अस्त्रसंदर्शनारंभो धर्मराजस्य सन्निधौ।।   पार्थस्य प्रतिषेधश्च नारदेन सुरर्षिणा।   अवरोहणं पुनश्चैव पांडूनां गंधमादनात्।।   भीमस्य ग्रहणं चात्र पर्वताभोगवर्ष्मणा।   भुजगेंद्रेण बलिना तस्मिन् सुगहने वने।।   अमोक्षयद्यत्र चैनं प्रश्नानुक्त्वा युधिष्ठिरः।   काम्यकागमनं चैव पुनस्तेषां महात्मनाम्।।   तत्रस्थांश्च पुनर्द्रष्टुं पांडवान् पुरुषर्षभान्।   वासुदेवस्यागमनमत्रैव परिकीर्तितम्।।   अर्थात्: सुरशत्रुगळाद घोर दानव निवातकवचरु, पौलोमरु मत्तु कालकेयरॊंदिगॆ युद्धमाडि अवरन्नु वधिसिदुदन्नु किरीटियु राजनिगॆ वर्णिसिदुदु, अल्लिये धर्मराजन सन्निधियल्लि अस्त्रसंदर्शनवन्नु आरंभिसिदुदु, सुरर्षि नारदनु पार्थनन्नु तडॆदुदु, पुनः पांडवरु गंधमादनदिंद कॆळगिळिदुदु, अल्लि गहन वनदल्लि पर्वतोपम विशाल शरीरधारी बलशाली हॆब्बावु भीमनन्नु हिडिदुदु, युधिष्ठिरनु प्रश्नॆगळिगॆ उत्तरिसि अवनन्नु बिडुगडॆगॊळिसिदुदु, पुनः आ महात्मरु काम्यकवनक्कॆ होदुदु, अल्लि पुरुषर्षभ पांडवरन्नु नोडलु पुनः वासुदेवन आगमन – इवुगळन्नु वर्णिसलागिदॆ.
+
+[^bmr_01_002_2_109]: समागमश्चार्जुनस्य तत्रैव भ्रातृभिः सह।।
+
+[^bmr_01_002_2_110]: चक्रे चैनं पंचशिखं यत्र भीमो महाबलः।।   अर्थात्: महाबल भीमनु अवनन्नु पंचशिखनन्नागि माडिदुदु
+
+[^bmr_01_002_2_111]: सर्वशः ।
+
+[^bmr_01_002_2_112]: पृथोर्वैन्यस्य यत्रोक्तमाख्यानं परमर्षिणा।   संवादश्च सरस्वत्यास्तार्क्ष्यर्षेः सुमहात्मनः।   मत्स्योपाख्यानमत्रैव प्रोच्यते तदनंतरम्।।   मार्कंडेयसमस्या च पुराणं परिकीर्त्यते।   ऐंद्रद्युम्नमुपाख्यानं धौंधुमारं तथैव च।।   पतिव्रतायाश्चाख्यानं तथैवांगिरसं स्मृतम्।   द्रौपद्याः कीर्तितश्चात्र संवादः सत्यभामया।।   पुनर्द्वैतवनं चैव पांडवाः समुपागताः।   अर्थात्: अल्लि परमऋषियु वैन्य पृथुविन उपाख्यान, सरस्वतियॊडनॆ महात्म ऋषि तार्क्ष्यन संवाद, मत्स्योपाख्यानगळन्नु हेळिदुदु, अनंतर मार्कंडेय समस्या मत्तु इंद्रद्युम्नन, धुंधुमारर उपाख्यानगळु, पतिव्रतॆय आख्यान, आंगिरस पुराणगळिवॆ. अल्लि द्रौपदि-सत्यभामॆयर संवाद मत्तु पुनः पांडवरु द्वैतवनक्कॆ होददु वर्णितवागिवॆ.
+
+[^bmr_01_002_2_113]: दुर्वाससोऽप्युपाख्यानमत्रैव परिकीर्तितम्।   अर्थात्: दुर्वासन उपाख्यानवन्नू इल्लिये हेळलागिदॆ.
+
+[^bmr_01_002_2_114]: यत्र रामेण विक्रम्य निहतो रावणो युधि।।   अर्थात्: अल्लि युद्धदल्लि रामनु विक्रमदिंद रावणनन्नु वधिसिदुदु
+
+[^bmr_01_002_2_115]: यत्रास्य शक्तिं तुष्टोऽसावदादेकवधाय च।   अल्लिये इंद्रनु प्रसन्ननागि कर्णनिगॆ ओर्वने वीरनन्नु वधिसुव शक्तियन्नु करुणिसिदुदु,
+
+[^bmr_01_002_2_116]: अत्राध्यासते ।
+
+[^bmr_01_002_2_117]: संख्यया परिकीर्तिते।
+
+[^bmr_01_002_2_118]: पर्वण्यस्मिन् परिकीर्तिताः।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -5406,6 +6034,33 @@ The Pandavas arriving at the dominions of Virata saw in a cemetery on the outski
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नंतरद्दु विस्तारद विराट पर्व. विराटनगरक्कॆ होगि श्मशानदल्लि दट्ट शमी वृक्षवन्नु नोडि अल्लि पांडवरु आयुधगळन्नु अडगिसिट्टुदुदु, नगरवन्नु प्रवेशिसि अल्लि अज्ञातवास, वृकोदरनिंद दुरात्म कीचकन वधॆ, गोवुगळन्नु कॊंडॊय्युत्तिद्द कौरवरन्नु युद्धदल्लि पांडव पार्थनु सोलिसि विराटन गोधनवन्नु रक्षिसिदुदु, मगळु उत्तरॆयन्नु विराटनु किरीटिगॆ कॊट्टिद्दुदु मत्तु अवनु अरिघाति, सौभद्रि अभिमन्युविगॆ अवळन्नु स्वीकरिसिद्दुदु, इवॆल्लवन्नू नाल्कनॆय विराट पर्वदल्लि सविस्तारवागि वर्णिसलागिदॆ. महात्मनु इदरल्लिय 2050[^bmr_01_002_2_129] श्लोकगळन्नु संपूर्ण 67[^bmr_01_002_2_130] अध्यायगळल्लि रचिसिद्दानॆ. [^bmr_01_002_2_120] [^bmr_01_002_2_121] [^bmr_01_002_2_122] [^bmr_01_002_2_123] [^bmr_01_002_2_124] [^bmr_01_002_2_125] [^bmr_01_002_2_126] [^bmr_01_002_2_127] [^bmr_01_002_2_128]
+
+[^bmr_01_002_2_129]: पुणॆय विमर्शात्मक आवृत्तिय विराटपर्वदल्लि ऒट्टु 1824 श्लोकगळिवॆ. गोरखपुर संपुटद विराटपर्वदल्लि ऒट्टु 2539 श्लोकगळिवॆ.
+
+[^bmr_01_002_2_130]: पुणॆय विमर्शात्मक आवृत्तियल्लि 67 अध्यायगळिवॆ. गोरखपुर संपुटदल्लि 72 अध्यायगळिवॆ.
+
+[^bmr_01_002_2_120]: छद्मना न्यवसंस्तु ते।
+
+[^bmr_01_002_2_121]: पांचाली प्रार्थयानस्य कामोपहतचेतसः।   अर्थात्: कामबाणपीडितनागि पांचालियन्नु बयसुत्तिद्द
+
+[^bmr_01_002_2_122]: पांडवान्वेषणार्थं च राज्ञो दुर्योधनस्य च।   चाराः प्रस्थापिताश्चात्र निपुणाः सर्वतोदिशम्।   न च प्रवृत्तिस्तैर्लब्धा पांडवानां महात्मनाम्।।   अर्थात्: राजा दुर्योधननु पांडवरन्नु हुडुकलु निपुण चाररन्नु ऎल्लकडॆ कळुहिसिदुदु, आदरॆ अवरिंद महात्म पांडवर गतिविधिगळु तिळियदे होदुदु
+
+[^bmr_01_002_2_123]: गोग्रहश्च विराटस्य त्रिगर्तैः प्रथमं कृतः।
+
+[^bmr_01_002_2_124]: यत्रास्य युद्धं सुमहत् तैरासील्लोमहर्षणम्।   ह्रियमाणश्च यत्रासौ भीमसेनेन मोक्षितः।।   अर्थात्: अल्लि लोमहर्षण महायुद्धवु नडॆदुदु, अल्लि कद्दुकॊंडु होगिद्द गोवुगळन्नु भीमसेननु बिडुगडॆगॊळिसिदुदु
+
+[^bmr_01_002_2_125]: अनंतरं च कुरुभिस्तस्य गोग्रहणं कृतम्।   समस्ता यत्र पार्थेन निर्जिताः कुरवो युधि।   प्रत्याहृतं गोधनं च विक्रमेण किरीटिना।।   अर्थात्: अनंतर कुरुगळु गोग्रहण माडिदुदु, अल्लि युद्धदल्लि समस्त कुरुगळू पार्थनिंद सोलन्नप्पिदुदु, मत्तु किरीटियु विक्रमदिंद अपहरिसल्पट्टिद्द गोधनवन्नु हिंदॆ पडॆदुकॊंडिदुदु
+
+[^bmr_01_002_2_126]: अत्रापि परिसंख्याता अध्यायाः परमर्षिणा।।
+
+[^bmr_01_002_2_127]: श्लोकानामपि ।
+
+[^bmr_01_002_2_128]: उक्तानि वेदविदुषा पर्वण्यस्मिन् महर्षिणा।   ई पर्वदल्लि वेदविदु महर्षियु हेळिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोधनं च विराटस्य मोक्षितं यत्र पाण्डवैः।  
@@ -5715,6 +6370,33 @@ Then is described how king Dhritarashtra of great prowess, having heard the word
 <details><summary>Ganguli</summary>
 
 Here hath been described the sleeplessness of Dhritarashtra from anxiety upon hearing all about the Pandavas and their friends, Vasudeva and others. It was on this occasion that Vidura addressed to the wise king Dhritarashtra various counsels that were full of wisdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग श्रेष्ठवाद ऐदनॆय उद्योगपर्वद कुरितु तिळियिरि. पांडवरु उपप्लवदल्लि इरुवाग दुर्योधन मत्तु अर्जुन इब्बरू वासुदेवन बळिगॆ होगिद्दुदु, “ई समरदल्लि नीनु नमगॆ सहाय माडबेकु” ऎंदु केळिकॊंडाग महामति कृष्णनु “पुरुषर्षभरे! युद्धवन्नु माडदे इरुव नन्न सलहॆ अथवा ऒंदु अक्षौहिणी सैन्य इवॆरडरल्लि यावुदु यारिगॆ बेकु?” ऎंदु केळिदाग मंदात्म दुर्मति दुर्योधननु सैन्यवन्नु मत्तु धनंजयनु युद्धमाडदे इरुव सचिवनन्नागि कृष्णनन्नु आरिसिकॊंडिद्दुदु, प्रतापि महाराज धृतराष्ट्रनु शांतिगोस्कर संजयनन्नु पांडवर बळि दूतनन्नागि कळुहिसिद्दुदु, पांडवरु, वासुदेव मत्तु अवर बॆंबलिगर कुरितु केळिद धृतराष्ट्रनु चिंतॆयिंद निद्राहीननागिद्दुदु, मनुष्यर राज धृतराष्ट्रनिगॆ विदुरनु विचित्र वाख्यगळिंद हितवन्नु हेळिद्दुदु, शोकलालस मत्तु मनस्तापदिंद बळलिद राजनिगॆ सनत्सुजातनु उत्तम आध्यात्म विषयगळन्नु हेळिद्दुदु, प्रभातदल्लि राजसभॆयल्लि संजयनु वासुदेव मत्तु अर्जुनर एकात्मतॆयन्नु वर्णिसिद्दुदु, शांतियन्नु तरलु संधियन्निच्छिसि महायश दयापन्न कृष्णनु नागसाह्वय नगरक्कॆ स्वयं आगमिसिद्दुदु, कृष्णनु याचिसिद उभय पक्षगळ हितकारणि शांतियन्नु राज दुर्योधननु तिरस्करिद्दुदु, कर्ण-दुर्योधनर दुष्ट उपायवन्नु तिळिद कृष्णनु राजर समक्षमदल्लि तन्न योगेश्वरत्ववन्नु प्रदर्शिसिद्दुदु, कर्णनन्नु रथदमेलॆ कूरिसिकॊंडु कृष्णनु सलहॆगळन्नु नीडिद्दुदु, अवुगळन्नु कर्णनु अभिमानदिंद तिरस्करिसिद्दुदु, हस्तिनापुर नगरदिंद बहुसंख्यॆयल्लि रथ, कुदुरॆ, कादाळुगळु मत्तु आनॆगळु हॊरटिद्दुदु, क्रूरवादि राजनु महायुद्धद ऒंदु दिनद मॊदलु पांडवर कडॆ उलूकनन्नु दूतनन्नागि कळुहिसिद्दुदु, रथ मत्तु अतिरथरन्नु ऎणिसुवुदु मत्तु अंबोपाख्यान, ई ऎल्ल मत्तु इतर बहळ वृत्तांतगळन्नु भारतद ऐदनॆय पर्व उद्योगपर्वदल्लि वर्णिसलागिदॆ. इदरल्लि 168 अध्यायगळु मत्तु 6,698 श्लोकगळिवॆ[^bmr_01_002_2_141]. [^bmr_01_002_2_131] [^bmr_01_002_2_132] [^bmr_01_002_2_133] [^bmr_01_002_2_134] [^bmr_01_002_2_135] [^bmr_01_002_2_136] [^bmr_01_002_2_137] [^bmr_01_002_2_138] [^bmr_01_002_2_139] [^bmr_01_002_2_140]
+
+[^bmr_01_002_2_141]: पुणॆय विमर्शात्मक आवृत्तिय उद्योगपर्वदल्लि 197 अध्यायगळु मत्तु 6032 श्लोकगळिवॆ. गोरखपुर संपुटद उद्योगपर्वदल्लि 196 अध्यायगळु मत्तु 6672 श्लोकगळिवॆ.
+
+[^bmr_01_002_2_131]: मद्रराजं च राजानमायंतं पांडवान् प्रति।   उपहारैर्वंचयित्वा वर्त्मन्येव सुयोधनः।।   वरदं तं वरं वव्रे साहाह्यं क्रियतां मम।   शल्यस्तस्मै प्रतिश्रुत्य जगामोद्दिश्य पांडवान्।।   शांतिपूर्वं चाकथयद् यत्रेंद्रविजयं नृपः।   पुरोहितप्रेषणं च पांडवैः कौरवान् प्रति।।   वैचित्रवीर्यस्य वचः समादाय पुरोधसः।   तथेंद्रविजयं चापि यानं चैव पुरोधसः।।   अर्थात्: पांडवर कडॆ बरुत्तिद्द राजा मद्रराजनन्नु उडुगॊरॆगळिंद वंचिसि सुयोधननु तृप्तिगॊळिसि ननगॆ सयायवन्नु माडु ऎंब वरवन्नु आ वरदनिंद पडॆदुकॊंडिदुदु, अवनिगॆ उत्तरिसि नृप शल्यनु पांडवर बळि होगि शांतिपूर्वकवागि विषयवन्नु तिळिसि इंद्रविजयद कुरितु हेळिदुदु, पांडवरु कौरवर बळि पुरोहितनन्नु कळुहिसिदुदु, वैचित्रवीर्य धृतराष्ट्रनु पुरोहितनिंद इंद्रविजयद मातन्नु केळि पुरोहितनन्नु कळुहिसिदुदु
+
+[^bmr_01_002_2_132]: यत्र वा विभो।
+
+[^bmr_01_002_2_133]: संधिमिच्छन् महामतिः।
+
+[^bmr_01_002_2_134]: दंभोद्भवस्य चाख्यानमत्रैव परिकीर्तितम्।   वरान्वेषणमत्रैव मातलेश्च महात्मनः।।   महर्षेश्चापि चरितं कथितं गालवस्य वै।   विदुलायाश्च पुत्रस्य प्रोक्तं चाप्यनुशासनम्।।   अर्थात्: इल्लिये दंभोद्भवन आख्यान मत्तु महात्म मातलिय वरन्वेषणॆयन्नु हेळलागिदॆ. महर्षि गालवन चरित्रॆ मत्तु विदुलॆयु मगनिगॆ नीडिद उपदेशगळन्नू हेळलागिदॆ.
+
+[^bmr_01_002_2_135]: यत्र राज्ञां प्रदर्शितम्।।
+
+[^bmr_01_002_2_136]: शौटीर्यात् ।
+
+[^bmr_01_002_2_137]: ते तस्य वचनं श्रुत्वा मंत्रयित्वा च यद्धितम्।   सांग्रामिकं ततः सर्वं सज्जं चक्रुः परंतपाः।।   अर्थात्: परंतप पांडवरु अवन मातन्नु केळि तमगॆ हितवादुदन्नु आलोचिसि, युद्धसंबंधी ऎल्ल सामाग्रिगळन्नू संग्रहिसिकॊंडरु.
+
+[^bmr_01_002_2_138]: ततो युद्धाय निर्याता नराश्वरथदंतिनः।
+
+[^bmr_01_002_2_139]: दौत्येन कृतवान् प्रभुः।।
+
+[^bmr_01_002_2_140]: अध्यायानां शतं प्रोक्तं षडशीतिर्महर्षिणा।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -6167,6 +6849,29 @@ Then the tale of the troops by both parties. Then the despatch by prince Duryodh
 "Then is recited the Bhishma Parva replete with wonderful incidents. In this hath been narrated by Sanjaya the formation of the region known as Jambu. Here hath been described the great depression of Yudhishthira's army, and also a fierce fight for ten successive days. In this the high-souled Vasudeva by reasons based on the philosophy of final release drove away Arjuna's compunction springing from the latter's regard for his kindred (whom he was on the eve of slaying). In this the magnanimous Krishna, attentive to the welfare of Yudhishthira, seeing the loss inflicted (on the Pandava army), descended swiftly from his chariot himself and ran, with dauntless breast, his driving whip in hand, to effect the death of Bhishma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुंदिनदु विचित्रार्थगळुळ्ळ भीष्मपर्व. संजयनु वर्णिसिद जंबूखंड निर्माण, घोर दारुण युद्धद हत्तु दिनगळल्लि युधिष्ठिरन सैन्यवु महत्तर विषादवन्नु हॊंदिद्दुदु, महामति वासुदेवनु मोहदिंद हुट्टिद पार्थन कश्मलवन्नु मोक्ष दर्शनगळिंद नाशमाडिद्दुदु, महाधनु पार्थनु शिखंडियन्नु मुंदॆ निल्लिसिकॊंडु तीक्ष्ण बाणगळिंद हॊडॆदु भीष्मनन्नु रथदिंद उरुळिसिद्दुदु इवॆल्लवन्नू वेदविदुष व्यास रचित भारतद ई आरनॆय महापर्वदल्लि 117 अध्यायगळल्लि ऒट्टु 5884 श्लोकगळल्लि हेळलागिवॆ[^bmr_01_002_2_150]. [^bmr_01_002_2_142] [^bmr_01_002_2_143] [^bmr_01_002_2_144] [^bmr_01_002_2_145] [^bmr_01_002_2_146] [^bmr_01_002_2_147] [^bmr_01_002_2_148] [^bmr_01_002_2_149]
+
+[^bmr_01_002_2_150]: पुणॆय विमर्शात्मक आवृत्तिय भीष्मपर्वदल्लि 117 अध्यायगळु मत्तु 5396 श्लोकगळिवॆ. गोरखपुर संपुटद भीष्मपर्वदल्लि 122 अध्यायगळु मत्तु 5945 श्लोकगळिवॆ.
+
+[^bmr_01_002_2_142]: ऊर्ध्वं ।
+
+[^bmr_01_002_2_143]: दशाहानि सुदारुणम्।
+
+[^bmr_01_002_2_144]: हेतुभिर्मोक्षदर्शिभिः ।
+
+[^bmr_01_002_2_145]: समीक्ष्याधोक्षजः क्षिप्रं युधिष्ठिरहिते रतः।   रथादाप्ल्युत्य वेगेन स्वयं कृष्ण उदारधीः।   प्रतोदपाणिराधावद् भीष्मं हंतुं व्यपेतभीः।।   वाक्यप्रतोदाभिहतो यत्र कृष्णेन पांडवः।   गांडीवधन्वा समरे सर्वशस्त्रभृतां वरः।।   अर्थात्: युधिष्ठिरन हितवन्ने नोडुव अधोक्षज उदारधी कृष्णनु स्वयं ताने भीष्मनन्नु हॊडॆयलु कैयल्लि बारिकोलन्नु हिडिदु क्षिप्र वेगदल्लि रथदिंद धुमुकिदनु मत्तु सर्वशस्त्रभृतरल्लि श्रेष्ठ गांडीवधन्वि पांडवनन्नु समरदल्लि बारिकोलिन एटिनंतिरुव मातुगळिंद गायगॊळिसिदनु.
+
+[^bmr_01_002_2_146]: शरतल्पगतश्चैव भीष्मो यत्र बभूव ह।   अर्थात्: अल्लि भीष्मनु शरतल्पगतनादनु.
+
+[^bmr_01_002_2_147]: षष्ठमेतत् समाख्यातं भारते पर्व विस्तृतम्।
+
+[^bmr_01_002_2_148]: तथा सप्तदशापरे।
+
+[^bmr_01_002_2_149]: अस्मिन् पर्वणि कीर्तिताः।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतः परं विचित्रार्थं भीष्मपर्व प्रचक्षते ॥ २४४ ॥  
@@ -6366,6 +7071,27 @@ The number of slokas is five thousand, eight hundred and eighty-four as told by 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर विचित्र बहु वृत्तांतगळन्नु हेळिरुव द्रोणपर्व. इदरल्लि संशप्तकरु पार्थनन्नु रणभूमियिंद करॆदॊय्युवुदु, किरीटियु युद्धदल्लि शक्रसम महाराज भगदत्तनन्नु अवन आनॆ सुप्रतीकन सहित संहरिसिद्दुदु,  इन्नू यौवनवन्नु हॊंददे इद्द शूर बालक अभिमन्युवन्नु जयद्रथनू सेरि हलवारु लोकमहारथिगळु संहरिसिद्दुदु, अभिमन्युविन मृत्युविनिंद कृद्धनाद पार्थनु ऒट्टु एळु अक्षौहिणी सेनॆगळन्नु संहरिसिद्दुदु, वीर अलंबुस, शृतायु, जलसंघ, सोमदत्त, विराट, महारथि द्रुपद, घटोत्कच, द्रोण मॊदलादवर मृत्यु, मत्तु युद्धदल्लि द्रोणनु सावन्नप्पिद नंतर अश्वत्थामनु उग्र नारायणास्त्रवन्नु प्रयोगिसिद्दुदु इवॆल्लवुगळन्नू वर्णिसलागिदॆ. द्रोण पर्वदल्लि शूर पुरुषर्षभ महा महीपालर सावन्नु वर्णिसलागिदॆ. [^bmr_01_002_2_151] [^bmr_01_002_2_152] [^bmr_01_002_2_153] [^bmr_01_002_2_154] [^bmr_01_002_2_155] [^bmr_01_002_2_156] [^bmr_01_002_2_157] [^bmr_01_002_2_158]
+
+[^bmr_01_002_2_151]: सैनापत्येऽभिषिक्तोऽथ यत्राचार्यः प्रतापवान्।   दुर्योधनस्य प्रीत्यर्थं प्रतिजज्ञे महास्त्रवित्।   ग्रहणं धर्मराजस्य पांडुपुत्रस्य धीमतः।।
+
+[^bmr_01_002_2_152]: स हि सांतः किरीटिना।
+
+[^bmr_01_002_2_153]: जघ्नुरेकं महारथाः।
+
+[^bmr_01_002_2_154]: यत्र भीमो महाबाहुः सात्यकिश्च महारथः।   अन्वेषणार्थं पार्थस्य युधिष्ठिरनृपाज्ञया।   प्रविष्टौ भारतीं सेनामप्रधृष्यां सुरैरपि।।   अर्थात्: अल्लि महाबाहु भीम मत्तु महारथ सात्यकियरु नृप युधिष्ठिरन आज्ञॆयंतॆ पार्थनन्नु हुडुकुवुदक्कागि सुररिगू दुर्धर्षवागिद्द भारती सेनॆयन्नु प्रवेशिसिदरु.
+
+[^bmr_01_002_2_155]: संशप्तकानां वीराणां कोट्यो नव महात्मनाम्।   किरीटिनाभिनिष्क्रम्य प्रापिता यमसादनम्।।   धृतराष्ट्रस्य पुत्राश्च तथा पाषाणयोधिनः।   नारायणश्च गोपालाः समरे चित्रयोधिनः।।   अर्थात्: ऒंभत्तु कोटि महात्म वीर संशप्तकरन्नु, धृतराष्ट्रन मक्कळु, पाषाणयोधिगळु, मत्तु समरदल्लि विचित्रयोधी गोपाल मत्तु नारायणरन्नु आक्रमणिसि किरीटियु यमसादनक्कॆ कळुहिसिदनु.
+
+[^bmr_01_002_2_156]: अलंबुषः ।
+
+[^bmr_01_002_2_157]: आग्नेयं कीर्त्यते यत्र रुद्रमाहात्म्यमुत्तमम्।   व्यासस्य चाप्यागमनं माहात्म्यं कृष्णपार्थयोः।।   अर्थात्: इदरल्लिये आग्नेयास्त्र मत्तु रुद्रन उत्तम महात्मॆय वर्णनॆयिदॆ. व्यासन आगमन मत्तु महात्म कृष्ण-पार्थर महात्मॆयन्नू वर्णिसलागिदॆ.
+
+[^bmr_01_002_2_158]: यत्र ।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -6585,6 +7311,15 @@ This is the great seventh Parva of the Bharata in which all the heroic chiefs an
 "Then comes the most wonderful Parva called Karna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुनि पाराशरियिंद भारतद सप्तम पर्व ई द्रोणपर्ववु ऒट्टु 8,909 श्लोकगळन्नॊळगॊंड 170 अध्यायगळल्लि रचितवागिदॆ[^bmr_01_002_2_160]. [^bmr_01_002_2_159]
+
+[^bmr_01_002_2_160]: पुणॆय विमर्शात्मक आवृत्तिय द्रोणपर्वदल्लि 173 अध्यायगळु मत्तु 8152 श्लोकगळिवॆ. गोरखपुर संपुटद द्रोणपर्वदल्लि 202 अध्यायगळु मत्तु 9703 श्लोकगळिवॆ.
+
+[^bmr_01_002_2_159]: अत्राध्यायशतं प्रोक्तं तथाध्यायाश्च सप्ततिः।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्तमं भारते पर्व महदेतदुदाहृतम्।  
@@ -6624,6 +7359,15 @@ This is the great seventh Parva of the Bharata in which all the heroic chiefs an
 <details><summary>Ganguli</summary>
 
 In this is narrated the appointment of the wise king of Madra as (Karna's) charioteer. Then the history of the fall of the Asura Tripura.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदर नंतरद्दु परमाद्भुत कर्णपर्ववॆंदु हेळुत्तारॆ. इदरल्लि दीमत मद्रराजनन्नु सारथियन्नागि नियोजिसिद्दुदु, त्रिपुरवन्नु कॆळगुरुळिसिदुदर पौराणिक कथॆ, दारियल्लि क्षात्रपौरुष कर्ण मत्तु शल्यर संवाद, कर्णनन्नु अवमानगॊळिसुव हंस-कागॆगळ कथॆ, युधिष्ठिर मत्तु किरीटिगळ परस्पररल्लि क्रोध मत्तु द्वंद्वयुद्धदल्लि पार्थनिंद महारथि कर्णन निधन इवॆल्लवुगळ वर्णनॆयिदॆ. [^bmr_01_002_2_161] [^bmr_01_002_2_162]
+
+[^bmr_01_002_2_161]: वधः पांडस्य च तथा अश्वत्थाम्ना महात्मना।   दंडसेनस्य च ततो दंडस्य च वधस्तथा।।   द्वैरथे यत्र कर्णेन धर्मराजो युधिष्ठिरः।   संशयं गमितो युद्धे मिषतां सर्वधन्विनाम्।।   अर्थात्: हागॆये महात्मा अश्वत्थामनिंद पांड्यन वधॆ, नंतर दंड मत्तु दंडसेनर वधॆ, कर्णनॊडनॆ द्वैरथ युद्धदल्लि धर्मराजा युधिष्ठिरनु सर्वधन्विगळू नोडुत्तिद्दंतॆये संशयास्पदनागिद्दुदु
+
+[^bmr_01_002_2_162]: यत्रैवानुनयः प्रोक्तो माधवेनार्जुनस्य हि।   प्रतिज्ञापूर्वकं चापि वक्षो दुःशासनस्य च।   भित्वा वृकोदरो रक्तं पीतवान् यत्र संयुगे।।   अर्थात्: माधवनु अर्जुननन्नु तिळिय हेळि समाधान पडिसिदुदु, प्रतिज्ञापूर्वकवागि वृकोदरनु युद्धदल्लि दुःशासनन ऎदॆयन्नु सीळि रक्तवन्नु कुडिदुदु
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -6807,6 +7551,15 @@ Then Arjuna slew the great Karna in single combat.
 Readers of the Bharata call this the eighth Parva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारतद ऎंटनॆय पर्व कर्णपर्वदल्लि ऒट्टु 4900 श्लोकगळु मत्तु 69 अध्यायगळिवॆ[^bmr_01_002_2_164]. [^bmr_01_002_2_163]
+
+[^bmr_01_002_2_164]: पुणॆय विमर्शात्मक आवृत्तिय कर्णपर्वदल्लि 69 अध्यायगळु मत्तु 3871 श्लोकगळिवॆ. गोरखपुर संपुटद कर्णपर्वदल्लि 96 अध्यायगळु मत्तु 5164 श्लोकगळिवॆ.
+
+[^bmr_01_002_2_163]: इदर नंतर ई ऒंदु श्लोकार्धविदॆ: चतुःषष्टिस्तथा श्लोकाः पर्वण्यस्मिन् प्रकीर्तिताः।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वैरथे यत्र पार्थेन हतः कर्णो महारथः।  
@@ -6867,6 +7620,17 @@ The number of sections in this is sixty-nine and the number of slokas is four th
 <details><summary>Ganguli</summary>
 
 "Then hath been recited the wonderful Parva called Salya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदर नंतरद्दु विचित्रार्थगळन्नुळ्ळ शल्यपर्व. इदरल्लि हलवारु प्रवीणरु सत्तनंतर मद्रेश्वरनु सैन्यद नायकनागिद्दुदु, रथयुद्धगळ वृत्तांतगळु, कुरुमुख्यर विनाश, महारथि धर्मराजनिंद शल्यन वधॆ, गदायुद्धद तुमुल, मत्तु सरस्वती तीर्थद पुण्यतॆयन्नु वर्णिसलागिदॆ. [^bmr_01_002_2_165] [^bmr_01_002_2_166] [^bmr_01_002_2_167]
+
+[^bmr_01_002_2_165]: यत्र कौमारमाख्यानमभिषेकस्य कर्म च।   अर्थात्: अल्लि कुमारन आख्यान मत्तु अभिषेकद विषयगळिवॆ.
+
+[^bmr_01_002_2_166]: महात्मनः ।
+
+[^bmr_01_002_2_167]: शकुनेश्च वधोऽत्रैव सहदेवेन संयुगे।   सैन्ये च हतभूयिष्ठे किंचिदिष्टे सुयोधनः।   ह्रदं प्रविश्य यत्रासौ संस्तभ्यापो व्यवस्थितः।।   प्रवृत्तिस्तत्र चाख्याता यत्र भीमस्य लुब्धकैः।   क्षेपयुक्तैर्वचोभिश्च धर्मराजस्य धीमतः।।   ह्रदात् समुत्थितो यत्र धार्तराष्ट्रोऽत्यमर्षणः।   भीमेन गदया युद्धं यत्रासौ कृतवान् सह।।   समवाये च युद्धस्य रामस्यागमनं स्मृतम्।   अर्थात्: अल्लिये युद्धदल्लि सहदेवनिंद शकुनिय वधॆ, सेनॆयु अधिकवागि नष्टहॊंदि स्वल्पवे उळिदुकॊंडिरलु सुयोधननु सरोवरवन्नु प्रवेशिसि नीरन्नु स्तंभितगॊळिसि अल्लिये कुळितु विश्रमिसिदुदु, आदरॆ व्याधरु भीमसेननिगॆ अवन कुरुहन्नु हेळिदुदु, आग धीमंत धर्मराजनु आक्षेपयुक्त मातुगळिंद अत्यंत कुपितनाद धृतराष्ट्रपुत्रनु सरोवरदिंद मेलॆ एळुवंतॆ माडिदुदु, भीमसेननॊंदिगॆ गदायुद्धदल्लि तॊडगिदुदु, युद्धद समयदल्लिये बलरामन आगमनद कुरितु हेळलागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -7087,6 +7851,19 @@ Upon only a small remnant of the troops remaining alive after the immense slaugh
 <details><summary>Ganguli</summary>
 
 These all have been described in the wonderful ninth Parva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरवर यशस्सन्नु प्रसरिसिद मुनियु 3220 श्लोकगळ मत्तु 59 अध्यायगळ ई ऒंभत्तनॆय पर्ववन्नु रचिसिदनु[^bmr_01_002_2_171]. [^bmr_01_002_2_168] [^bmr_01_002_2_169] [^bmr_01_002_2_170]
+
+[^bmr_01_002_2_171]: पुणॆय विमर्शात्मक आवृत्तिय शल्यपर्वदल्लि 64 अध्यायगळु मत्तु 3315 श्लोकगळिवॆ. गोरखपुर संपुटद शल्यपर्वदल्लि 65 अध्यायगळु मत्तु 3685 श्लोकगळिवॆ.
+
+[^bmr_01_002_2_168]: दुर्योधनस्य राज्ञोऽथ यत्र भीमेन संयुगे।   ऊरू भग्नौ प्रसह्याजौ गदया भीमवेगया।।   अर्थात्: युद्धदल्लि भीमसेननु भयंकर वेगदल्लि तन्न गदॆयिंद राजा दुर्योधनन तॊडॆगळन्नु मुरिदुदु.
+
+[^bmr_01_002_2_169]: एकोनषष्ट्रध्यायाः पर्वण्यत्र प्रकीर्तिताः।
+
+[^bmr_01_002_2_170]: श्लोकसंख्यात्र कथ्यते।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -7341,6 +8118,37 @@ And wending to the gate of the camp, he saw there a Rakshasa of frightful visage
 And then accompanied by Kritavarman and Kripa he slew all the sons of Draupadi, all the Panchalas with Dhrishtadyumna and others, together with their relatives, slumbering unsuspectingly in the night. All perished on that fatal night except the five Pandavas and the great warrior Satyaki. Those escaped owing to Krishna's counsels, then the charioteer of Dhrishtadyumna brought to the Pandavas intelligence of the slaughter of the slumbering Panchalas by the son of Drona. Then Draupadi distressed at the death of her sons and brothers and father sat before her lords resolved to kill herself by fasting. Then Bhima of terrible prowess, moved by the words of Draupadi, resolved, to please her; and speedily taking up his mace followed in wrath the son of his preceptor in arms. The son of Drona from fear of Bhimasena and impelled by the fates and moved also by anger discharged a celestial weapon saying, 'This is for the destruction of all the Pandavas'; then Krishna saying. 'This shall not be', neutralised Aswatthaman's speech. Then Arjuna neutralised that weapon by one of his own.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर दारुण सौप्तिक पर्वद कुरितु हेळुत्तेनॆ. पार्थरु तॆरळिदनंतर सायंकाल रथवेरि बरुत्तिद्द कृतवर्म, कृप मत्तु द्रौणि ई मूवरू तॊडॆमुरिदु रक्तद मडुविनल्लि बिद्दिद्द राज दुर्योधननन्नु कंडिद्दुदु, महारथि द्रौणियु क्रोधदिंद “धृष्टद्युम्ननन्नॊडगूडि सर्व पांचालरन्नू मत्तु अमात्यर सहित पांडवरन्नू कॊल्लदे ई कवचवन्नु बिच्चुवुदिल्ल!” ऎन्नुव दृढ प्रतिज्ञॆयन्नु माडिद्दुदु, रात्रियल्लि सपरिवाररागि मलगिद्द ऎल्ल पांचालरन्नु द्रौणियु कॊलॆगैदिद्दुदु, महेष्वास कृष्णन आश्रयबलदिंद उळिदुकॊंड पंच पार्थरु मत्तु सात्यकियन्नु बिट्टु ऎल्लरू सावन्नप्पिद्दुदु, पितृ-भ्रातृगळ वधॆयिंद आर्त पुत्रशोकार्तळाद द्रौपदियु तन्न गंडंदिर ऎदिरु अशनसंकल्प माडि कुळितुकॊंडिद्दुदु, द्रौपदिय वचनदंतॆ संकृद्ध भीमपराक्रमि भीमनु गुरुसुत भारद्वाजनन्नु बॆन्नट्टि होगिद्दुदु, भीमसेनन भयदिंद देवतॆगळन्नु अभिप्रचोदिसि “अपांडव!” ऎंदु रोषदिंद द्रौणियु अस्त्रवन्नु बिट्टिद्दुदु, “इदु सुळ्ळागलि!” ऎंदु कृष्णनु हेळिद नंतर फल्गुणनु तन्नदे आद इन्नॊंदु अस्त्रदिंद अदन्नु शांतगॊळिसिद्दुदु, द्रौणि मत्तु द्वैपायनरु अन्योन्यरन्नु शपिसिद्दुदु, [^bmr_01_002_2_184]सर्व राजरुगळिगॆ नीरिनल्लि तर्पणवन्नित्तिद्दुदु, पृथॆयु तन्निंद कर्णन जनन मत्तु अवनू तन्न मगने ऎन्नुव गूढ वृतांतवन्नु हेळिद्दुदु, इवॆल्लवन्नू ई हत्तनॆय सौप्तिक पर्वदल्लि हेळलागिदॆ. [^bmr_01_002_2_172] [^bmr_01_002_2_173] [^bmr_01_002_2_174] [^bmr_01_002_2_175] [^bmr_01_002_2_176] [^bmr_01_002_2_177] [^bmr_01_002_2_178] [^bmr_01_002_2_179] [^bmr_01_002_2_180] [^bmr_01_002_2_181] [^bmr_01_002_2_182] [^bmr_01_002_2_183]
+
+[^bmr_01_002_2_184]: सर्व राजरुगळिगॆ नीरिनल्लि तर्पणवन्नित्तिद्दुदु, पृथॆयु तन्निंद कर्णन जनन मत्तु अवनू तन्न मगने ऎन्नुव गूढ वृतांतवन्नु हेळिद्दुदु – ई विषयगळु पुणॆय विमर्शात्मक आवृत्तिय सौप्तिक पर्वदल्लि बरुवुदिल्ल. इदु स्त्रीपर्वदल्लि बरुत्तदॆ.
+
+[^bmr_01_002_2_172]: अपयातेषु ।
+
+[^bmr_01_002_2_173]: समेत्य ददृशुर्भूमौ पतितं रणमूर्धनि।   ऒट्टागि बंदु रणभूमिय मेलॆ बिद्दिद्द दुर्योधननन्नु नोडिदरु.
+
+[^bmr_01_002_2_174]: पांडवांश्च सहामात्यान् विमोक्ष्यामि दंशनम्।
+
+[^bmr_01_002_2_175]: यत्रैवमुक्त्वा राजानमपक्रम्य त्रयो रथाः।   सूर्यास्तमनवेलायामासेदुस्ते महद्वनम्।।   न्यग्रोधस्याथ महतो यत्राधस्ताद् व्यवस्थिता।   ततः काकान् बहून् रात्रौ दृष्ट्वोलूकेन हिंसितान्।।   द्रौणिः क्रोधसमाविष्टः पितुर्वधमनुस्मरन्।   पंचालानां प्रसुप्तानां वधं प्रति मनो दधे।।   गत्वा च शिबिरद्वारि दुर्दर्शं तत्र राक्षसम्।   घोररूपमपश्यत् स दिवमावृत्य धिष्ठितम्।।   तेन व्याघातमस्त्राणां क्रियमाणमवेक्ष्य च।   द्रौणिर्यत्र विरूपाक्षं रुद्रमाराध्य सत्वरः।।   अर्थात्: राजनिगॆ हीगॆ हेळि आ मूवरु महारथिगळू हॊरटुहोदुदु, सूर्यास्तवागुत्तिद्दंतॆ अवरु ऒंदु महा वनवन्नु तलुपिदुदु, अल्लि ऒंदु महा न्यग्रोधवृक्षद बुडदल्लि विश्रमिसिदुदु, रात्रिवेळॆ ऒंदु गूबॆयु मरद मेलॆ मलगिद्द कागॆगळन्नु कॊंदुदु, अदन्नु नोडि क्रोधभरितनाद अश्वत्थामनु तन्न तंदॆय अन्यायपूर्वक मरणद घटनॆयन्नु स्मरिसिकॊळ्ळुत्ता मलगिरुव पांचालरन्नु वधिसलु निश्चयिसिदुदु, अनंतर पांडवर शिबिरद द्वारदल्लि निंतिद्द नोडलू अत्यंत दुष्करनागिद्द, भूम्याकाशगळन्नु आवरिसिद्द राक्षसनोर्वनन्नु नोडिदुदु, अश्वत्थामनु प्रयोगिसिद अस्त्रगळॆल्लवन्नू राक्षसनु नष्टगॊळिसिदुदु, आग द्रौणियु विरूपाक्ष रुद्रनन्नु आराधिसि तृप्तिगॊळिसिदुदु.
+
+[^bmr_01_002_2_176]: धृष्टद्युम्नपुरोगमान्। ।
+
+[^bmr_01_002_2_177]: द्रौपदेयांश्च सर्वशः।।
+
+[^bmr_01_002_2_178]: ते पार्थाः
+
+[^bmr_01_002_2_179]: पंचालानां प्रसुप्तानां यत्र द्रोणसुताद्वधः।   धृष्टद्युम्नस्य सूतेन पांडवेषु निवेदितः।।   अर्थात्: मलगिद्द पंचालरु मत्तु धृष्टद्युम्ननन्नु द्रोणसुतनु वधिसिदुदन्नु सूतनु पांडवरिगॆ निवेदिसिदुदु.
+
+[^bmr_01_002_2_180]: प्रियं तस्याश्चिकीर्षन्वै गदमादाय वीर्यवान्।   अर्थात्: अवळिगॆ प्रियवादुदन्नु माडलु आ वीर्यवाननु गदॆयन्नु ऎत्तिकॊंडिदुदु.
+
+[^bmr_01_002_2_181]: द्रौणेश्च द्रोहबुद्धित्वं वीक्ष्य पापात्मनस्तदा।   पापात्मा द्रौनिय द्रोहबुद्धियन्नु वीक्षिसि
+
+[^bmr_01_002_2_182]: तोयकर्मणि सर्वेषां राज्ञामुदकदानिके।।   गूढोत्पन्नस्य चाख्यानं कर्णस्य पृथयात्मनः।   सुतस्यैतदिह प्रोक्तं – ई श्लोकगळु गोरखपुर संपुटदल्लि इल्लि सेरिसिल्ल. ई विषयगळु स्त्रीपर्वदल्लि बरुत्तवॆ.
+
+[^bmr_01_002_2_183]: एतद्वै दशमं पर्व सौप्तिकं समुदाहृतम्।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसुप्तान् निशि विश्वस्तान्‌ धृष्टद्युम्नपुरोगमान्।  
@@ -7540,6 +8348,21 @@ Pandava then deprived the mighty warrior-in-chariot Aswatthaman, of the jewel on
 Thus the tenth Parva, called Sauptika, is recited. The great Vyasa hath composed this in eighteen sections.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्मनु ई पर्ववन्नु 18 अध्यायगळल्लि हेळिद्दानॆ. सौप्तिक-ऐषीक संबिंधित ई पर्वदल्लि अमितबुद्धियु 870 श्लोकगळन्नु सेरिसिद्दानॆ[^bmr_01_002_2_189]. [^bmr_01_002_2_185] [^bmr_01_002_2_186] [^bmr_01_002_2_187] [^bmr_01_002_2_188]
+
+[^bmr_01_002_2_189]: पुणॆय विमर्शात्मक आवृत्तिय सौप्तिकपर्वदल्लि 18 अध्यायगळु मत्तु 772 श्लोकगळिवॆ. गोरखपुर संपुटद सौप्तिकपर्वदल्लि 18 अध्यायगळु मत्तु 804 श्लोकगळिवॆ.
+
+[^bmr_01_002_2_185]: मणिं तथा समादाय द्रोणपुत्रान्महारथात्।   पांडवाः प्रददुर्हृष्टा द्रौपदै जितकाशिनः।।   महारथि द्रोणपुत्रनिंद मणियन्नु कसिदुकॊंडु विजयदिंद सुशोभित पांडवरु हर्षदिंद अदन्नु द्रौपदिगॆ नीडिदुदु.
+
+[^bmr_01_002_2_186]: श्लोकानां कथितान्यत्र शतान्यष्टौ प्रसंख्यया।
+
+[^bmr_01_002_2_187]: मुनिना ब्रह्मवादिना।
+
+[^bmr_01_002_2_188]: सौप्तिकैषीके संबद्दे पर्वण्युत्तमतेजसा।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् वै दशामं पर्व सौप्तिकं समुदाहृतम्।  
@@ -7712,6 +8535,21 @@ Then hath been described the wending of the distressed Dhritarashtra accompanied
 Then the wrath of Gandhari and Dhritarashtra and their loss of consciousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुंदिनदु करुणोदय स्त्रीपर्व. इदरल्लि वीरपत्नियर अतिकरुण विलाप, गांधारि-धृतराष्ट्रर क्रोधावेश, अवरॆल्लरू रणदल्लि हतरागि बिद्दिद्द शूर क्षत्रिय पुत्र, भ्रातृ पितृगळन्नु कंडिद्दुदु, सर्व धर्मभृतरल्लि श्रेष्ठ महाप्राज्ञ राजनिंद शास्त्रोक्तवागि राजर शरीर दहन इवॆल्लवुगळ वर्णनॆयिदॆ. हन्नॊंदनॆय ई पर्ववु अत्यंत करुणाजनकवॆंदु परिगणिसल्पट्टिदॆ. [^bmr_01_002_2_190] [^bmr_01_002_2_191] [^bmr_01_002_2_192] [^bmr_01_002_2_193] [^bmr_01_002_2_194]
+
+[^bmr_01_002_2_190]: पुत्रशोकाभिसंतप्तः प्रज्ञाचक्षुर्नराधिपः।   कृष्णोपनीतां यत्रासावायसीं प्रतिमां दृढाम्।।   भीमसेनद्रोहबुद्धिर्धृतराष्ट्रो बभंज ह।   तथा शोकाभितप्तस्य धृतराष्ट्रस्य धीमतः।।   संसारगहनं बुद्ध्या हेतुभिर्मोक्षदर्शनैः।   विदुरेण च यत्रास्य राज्ञ आश्वासनं कृतम्।।   धृतराष्ट्रस्य चात्रैव कौरवायोधनं तथा।   सांतःपुरस्य गमनं शोकार्तस्य प्रकीर्तितम्।।   अर्थात्: प्रज्ञाचक्षु नराधिप धृतराष्ट्रनु पुत्रशोकदिंद संतप्तनागि भीमसेनन मेलिन द्रोहबुद्धियिंद कृष्णनु तंदिरिसिद्द उक्किन दृढ प्रतिमॆयन्नु मुरिदुदु, हागॆये शोकाभितप्तनाद धृतराष्ट्रनिगॆ धीमंत विदुरनु मोक्षदर्शनवन्नु नीडुव संसारगहनवन्नु बुद्धिपूर्वकवागि वर्णिसि आश्वासनॆयन्नु नीडिदुदु, शोकार्तनाद धृतराष्ट्रनु अंतःपुरद स्त्रीयरॊंदिगॆ युद्धस्थानक्कॆ होगुव वर्णनॆयिदॆ.
+
+[^bmr_01_002_2_191]: संग्रामेष्वनिवर्तिनः ।
+
+[^bmr_01_002_2_192]: पुत्रपौत्रवधार्तायास्तथात्रैव प्रकीर्तिता।   गांधार्याश्चापि कृष्णेन क्रोधोपशमनक्रिया।।   अर्थात्: पुत्र-पौत्रर वधॆगळिंद आर्तळागिद्द गांधारिय बळिसारि कृष्णनु अवळ क्रोधवन्नु शांतगॊळिसिदुदु.
+
+[^bmr_01_002_2_193]: तोयकर्माणि चारब्धे राज्ञामुदकदानिके।   गूढोत्पन्नस्य चाख्यानं कर्णस्य पृथयाऽऽत्मनः।   सुतसैतादिह प्रोक्तं व्यासेन परमर्षिणा।।   अर्थात्: राजर जलतर्पणद समयदल्लि पृथॆयु कर्णनु तन्नल्लि हुट्टिदवनॆंब गूढविषयवन्नु हेळिदुदु मत्तु परम ऋषि व्यासनु कर्णनु अवळ मगनॆंदु हेळिदुदु.
+
+[^bmr_01_002_2_194]: एतदेकादशं पर्व शोकवैक्लव्यकारणम्।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विलापो वीरपत्नीनां यत्रातिकरुणः स्मृतः।  
@@ -7823,6 +8661,21 @@ Then the cremation of the bodies of the deceased Rajas with due rites by that mo
 Then upon the presentation of water of the manes of the deceased princes having commenced, the story of Kunti's acknowledgment of Karna as her son born in secret. Those have all been described by the great Rishi Vyasa in the highly pathetic eleventh Parva. Its perusal moveth every feeling heart with sorrow and even draweth tears from the eyes. The number of sections composed is twenty-seven. The number of slokas is seven hundred and seventy-five.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒट्टु 775 श्लोकगळुळ्ळ 27 अध्यायगळु इदरल्लिवॆ ऎंदु हेळुत्तारॆ[^bmr_01_002_2_199]. [^bmr_01_002_2_195] [^bmr_01_002_2_196] [^bmr_01_002_2_197] [^bmr_01_002_2_198]
+
+[^bmr_01_002_2_199]: पुणॆय विमर्शात्मक आवृत्तिय स्त्रीपर्वदल्लि 27 अध्यायगळु मत्तु 730 श्लोकगळिवॆ. गोरखपुर संपुटद स्त्रीपर्वदल्लि 27 अध्यायगळु मत्तु 826 श्लोकगळिवॆ.
+
+[^bmr_01_002_2_195]: प्रणीतं सज्जनमनोवैक्लव्याश्रुप्रवर्तकम्।।   अर्थात् सज्जनर मनस्सन्नू व्याकुलगॊळिसि अवर कण्णीरिळिसुवंतिरुव.
+
+[^bmr_01_002_2_196]: प्रकीर्तिताः ।
+
+[^bmr_01_002_2_197]: श्लोकसप्तशती चापि पंचसप्ततिसंयुता।
+
+[^bmr_01_002_2_198]: संख्यया भारताख्यानमुक्तं व्यासेन धीमता।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तोयकर्मणि चारब्धे राज्ञामुदकदानिके ।  
@@ -7866,6 +8719,13 @@ Then upon the presentation of water of the manes of the deceased princes having 
 "Twelfth in number cometh the Santi Parva, which increaseth the understanding and in which is related the despondency of Yudhishthira on his having slain his fathers, brothers, sons, maternal uncles and matrimonial relations. In this Parva is described how from his bed of arrows Bhishma expounded various systems of duties worth the study of kings desirous of knowledge; this Parva expounded the duties relative to emergencies, with full indications of time and reasons. By understanding these, a person attaineth to consummate knowledge.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर बुद्धिवर्धक श्रेष्ठ हन्नॆरडनॆय शांतिपर्व. इदरल्लि पितृ, भ्रातृ, पुत्र मत्तु संबंधि बांधवरन्नु कॊंद धर्मराज युधिष्ठिरनु पश्चात्ताप पट्टिद्दुदर वृत्तांतविदॆ. [^bmr_01_002_2_200]
+
+[^bmr_01_002_2_200]: संबंधिमातुलान् ।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतः परं शान्तिपर्व द्वादशं बुद्धिवर्धनम्।  
@@ -7900,6 +8760,15 @@ Then upon the presentation of water of the manes of the deceased princes having 
 <details><summary>Ganguli</summary>
 
 The mysteries also of final emancipation have been expatiated upon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शरतल्पदमेलॆ मलगिद्द भीष्मनु हेळिद, राजरु केळि तिळिदुकॊळ्ळबेकादंथह, धार्मिक विषयगळन्नु ऒळगॊंडिदॆ. कालप्रदेशक्कनुगुणवाद नडतॆगळन्नॊळगॊंड आपद्धर्म मत्तु सर्वज्ञानवन्नु नीडुव मोक्षधर्मगळन्नु विचित्र कथॆगळ मूलक बहळ विस्तारवागि शांतिपर्वदल्लि हेळलागिदॆ. [^bmr_01_002_2_201] [^bmr_01_002_2_202]
+
+[^bmr_01_002_2_201]: राजभिर्वेदिदव्यास्ते सम्यज्ञानबुभुत्सुभिः।
+
+[^bmr_01_002_2_202]: कालहेतुप्रदर्शिनः ।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -7942,6 +8811,19 @@ This is the twelfth Parva the favourite of the wise. It consists of three hundre
 "Next in order is the excellent Anusasana Parva. In it is described how Yudhishthira, the king of the Kurus, was reconciled to himself on hearing the exposition of duties by Bhishma, the son of Bhagirathi. This Parva treats of rules in detail and of Dharma and Artha; then the rules of charity and its merits; then the qualifications of donees, and the supreme ride-regarding gifts. This Parva also describes the ceremonials of individual duty, the rules of conduct and the matchless merit of truth. This Parva showeth the great merit of Brahmanas and kine, and unraveleth the mysteries of duties in relation to time and place. These are embodied in the excellent Parva called Anusasana of varied incidents.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्राज्ञजनरिगॆ प्रियवाद ई हन्नॆरडनॆय पर्वदल्लि 14,525 श्लोकगळु मत्तु 339 अध्यायगळिवॆ[^bmr_01_002_2_206]. [^bmr_01_002_2_203] [^bmr_01_002_2_204] [^bmr_01_002_2_205]
+
+[^bmr_01_002_2_206]: पुणॆय विमर्शात्मक आवृत्तिय शांतिपर्वदल्लि 353 अध्यायगळु मत्तु 12,863 श्लोकगळिवॆ. गोरखपुर संपुटद शांतिपर्वदल्लि 365 अध्यायगळु मत्तु 14,172 श्लोकगळिवॆ.
+
+[^bmr_01_002_2_203]: अत्र पर्वणि विज्ञेयमध्यायानां शतत्रयम्।
+
+[^bmr_01_002_2_204]: चतुर्दश सहस्राणि तथा सप्त शतानि च।
+
+[^bmr_01_002_2_205]: सप्त श्लोकास्तथैवात्र पंचविंशतिसंख्यया।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वादशं पर्व निर्दिष्टमेतत् प्राज्ञजनप्रियम्।  
@@ -7975,6 +8857,17 @@ This is the twelfth Parva the favourite of the wise. It consists of three hundre
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नंतरद्दु उत्तम अनुशासन पर्व. इदरल्लि भागिरथीपुत्र भीष्मनु कुरुराज युधिष्ठिरनिगॆ धर्मविनिश्चयवन्नु हेळि सांत्वनगॊळिसिद्दुदु, धर्मार्थगळन्नु नीडुव व्यवहार मत्तु नडवळिकॆगळ निदर्शन, मत्तु विविध दान फल-योगगळन्नु वर्णिसलागिदॆ. [^bmr_01_002_2_207] [^bmr_01_002_2_208] [^bmr_01_002_2_209]
+
+[^bmr_01_002_2_207]: च ।
+
+[^bmr_01_002_2_208]: धर्मार्थी यः प्रकीर्तितः।
+
+[^bmr_01_002_2_209]: प्रकीर्तिताः ।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -8035,6 +8928,13 @@ In this hath been described the ascension of Bhishma to Heaven.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दानगळ पात्रविशेष, आचारविधिगळ प्रामुख्यतॆ मत्तु सत्यद पराकाष्ठतॆ ई ऎल्ल वृत्तांतगळन्नु मत्तु भीष्मनु स्वर्गवन्नु सेरिद्दुदन्नु ई उत्तम अनुशासनदल्लि वर्णिसलागिदॆ. [^bmr_01_002_2_210]
+
+[^bmr_01_002_2_210]: महाभाग्यं गवां चैव ब्राह्मणानां तथैव च।   रहस्यं चैव धर्माणां देशकालोपसंहितम्।।   अर्थात्: गो-ब्राह्मणर महाभाग्य, मत्तु देश-कालगळ मत्तु धर्मगळ रहस्य.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा पात्रविशेषाश्च दानानां च परो विधिः।  
@@ -8073,6 +8973,15 @@ In this hath been described the ascension of Bhishma to Heaven.
 This is the thirteenth Parva which hath laid down accurately the various duties of men. The number of sections, in this is one hundred and forty-six.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई हदिमूरनॆय पर्ववु धर्मनिश्चय-कारकवागिद्दु 6700 श्लोकगळन्नू 146 अध्यायगळन्नू हॊंदिदॆ[^bmr_01_002_2_212]. [^bmr_01_002_2_211]
+
+[^bmr_01_002_2_212]: पुणॆय विमर्शात्मक आवृत्तिय अनुशासनपर्वदल्लि 154 अध्यायगळु मत्तु 6,534 श्लोकगळिवॆ. गोरखपुर संपुटद अनुशासनपर्वदल्लि 168 अध्यायगळु मत्तु 9,580 श्लोकगळिवॆ.
+
+[^bmr_01_002_2_211]: प्रोक्तान्यष्टौ प्रसंख्यया।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् त्रयोदशं पर्व धर्मनिश्चयकारकम्।  
@@ -8100,6 +9009,11 @@ The number of slokas is eight thousand.
 "Then comes the fourteenth Parva Aswamedhika.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हदिनाल्कनॆय पर्ववन्नु अश्वमेधिक पर्ववॆंदु करॆयुत्तारॆ. इदरल्लि सरिसाटियिल्लद संवर्त-मरुत्तर कथॆयन्नु हेळलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्लोकानां तु सहस्राणि प्रोक्तान्यष्टौ प्रसंख्यया।  
@@ -8123,6 +9037,15 @@ The number of slokas is eight thousand.
 <details><summary>Ganguli</summary>
 
 In this is the excellent story of Samvarta and Marutta. Then is described the discovery (by the Pandavas) of golden treasuries; and then the birth of Parikshit who was revived by Krishna after having been burnt by the (celestial) weapon of Aswatthaman. The battles of Arjuna the son of Pandu, while following the sacrificial horse let loose, with various princes who in wrath seized it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुवर्णकोश संप्राप्ति, पूर्वदल्लि अस्त्राग्नियिंद सुट्टुहोगि कृष्णनिंद पुनः संजीवनगॊंड परिक्षितन जनन, हॊरबिट्ट हयवन्नु अनुसरिसि पांडवनु होगिद्दुदु मत्तु अल्लल्लि कुपित राजपुत्ररॊंदिगॆ युद्ध, चित्रांगदॆय पुत्र बभ्रुवाहननॊंदिगॆ संग्रामदल्लि धनंजयनु संशयनागि तोरिद्दुदु, अश्वमेध महायज्ञदल्लि नकुलाख्यान, ई ऎल्ला महाद्भुतगळन्नू ई अश्वमेधिक पर्वदल्लि हेळलागिदॆ. [^bmr_01_002_2_213] [^bmr_01_002_2_214]
+
+[^bmr_01_002_2_213]: परीक्षितः ।
+
+[^bmr_01_002_2_214]: बभ्रुवाहेण ।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -8169,6 +9092,15 @@ In this is the excellent story of Samvarta and Marutta. Then is described the di
 Then is shown the great risk of Arjuna in his encounter with Vabhruvahana the son of Chitrangada (by Arjuna) the appointed daughter of the chief of Manipura. Then the story of the mongoose during the performance of the horse-sacrifice. This is the most wonderful Parva called Aswamedhika. The number of sections is one hundred and three. The number of slokas composed (in this) by Vyasa of true knowledge is three thousand, three hundred and twenty.
 
 "Then comes the fifteenth Parva called Asramvasika.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदरल्लि 103 अध्यायगळिवॆयॆंदु हेळिद्दारॆ. 3,320 श्लोकगळिवॆयॆंदु तत्त्वदर्शिगळु ऎणिसिद्दारॆ[^bmr_01_002_2_216]. [^bmr_01_002_2_215]
+
+[^bmr_01_002_2_216]: पुणॆय विमर्शात्मक आवृत्तिय अश्वमेधिकपर्वदल्लि 96 अध्यायगळु मत्तु 2,742 श्लोकगळिवॆ. गोरखपुर संपुटद अनुशासनपर्वदल्लि 92 अध्यायगळु मत्तु 2,906 श्लोकगळिवॆ.
+
+[^bmr_01_002_2_215]: अध्यायानां शतं चैव त्रयोऽध्यायाश्च कीर्तिताः।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -8231,6 +9163,23 @@ Then is shown the great risk of Arjuna in his encounter with Vabhruvahana the so
 <details><summary>Ganguli</summary>
 
 In this, Dhritarashtra, abdicating the kingdom, and accompanied by Gandhari and Vidura went to the woods. Seeing this, the virtuous Pritha also, ever engaged in cherishing her superiors, leaving the court of her sons, followed the old couple. In this is described the wonderful meeting through the kindness of Vyasa of the king (Dhritarashtra) with the spirits of his slain children, grand-children, and other princes, returned from the other world. Then the monarch abandoning his sorrows acquired with his wife the highest fruit of his meritorious actions. In this Parva, Vidura after having leaned on virtue all his life attaineth to the most meritorious state.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हदिनैदनॆय पर्व आश्रमवासिक पर्व. इदरल्लि नृप धृतराष्ट्रनु राज्यवन्नु परित्यजिसि गांधारि मत्तु विदुररॊडगूडि आश्रमदॆडॆगॆ तॆरळिद्दुदु, अदन्नु नोडि गुरुशुश्रूषणनिरतॆ साध्वि पृथॆयू पुत्रराज्यवन्नु परित्यजिसि अवरन्नु हिंबालिसिद्दुदु, हतरागि लोकांतरक्कॆ तॆरळिद्द वीर पुत्र-पौत्ररु मत्तु इतर पार्थिवरु मरळि बरुव आश्चर्यकर अनुत्तम दृश्यवन्नु ऋषि कृष्णन प्रसाददिंद नोडिद राजनु शोकवन्नु त्यजिसि श्रेष्ठ सिद्धियन्नु हॊंदिद्दुदु, धर्मसमाश्रित विदुर मत्तु महामात्र विद्वान् गावल्गणि संजयरु सुगतियन्नु हॊंदिद्दुदु, नारदनन्नु धर्मराज युधिष्ठिरनु कंडिद्दुदु मत्तु नारदनु वृष्णियर महत्तर कदनद कुरितु हेळिद्दुदु, इवॆल्लवन्नू सुमहाद्भुत आश्रमवासाख्यदल्लि हेळलागिदॆ. इदरल्लि 1,506 श्लोकगळन्नु 42 अध्यायगळल्लि रचिसलागिदॆ[^bmr_01_002_2_222]. [^bmr_01_002_2_217] [^bmr_01_002_2_218] [^bmr_01_002_2_219] [^bmr_01_002_2_220] [^bmr_01_002_2_221]
+
+[^bmr_01_002_2_222]: पुणॆय विमर्शात्मक आवृत्तिय आश्रमवासिकपर्वदल्लि 47 अध्यायगळु मत्तु 1,062 श्लोकगळिवॆ. गोरखपुर संपुटद आश्रमवासिकपर्वदल्लि 39 अध्यायगळु मत्तु 1,090 श्लोकगळिवॆ.
+
+[^bmr_01_002_2_217]: ततस्त्वाश्रमवासाख्यं ।
+
+[^bmr_01_002_2_218]: यत्र राज्यं समुत्सृज्य गांधार्या सहितो नृपः।
+
+[^bmr_01_002_2_219]: धृतराष्ट्रोऽऽश्रमपदं ।
+
+[^bmr_01_002_2_220]: महामात्यो ।
+
+[^bmr_01_002_2_221]: महदद्भुतम्। ।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -8445,6 +9394,27 @@ In this, those lion-hearted heroes (of the race of Vrishni) with the scars of ma
 In this, both Balarama and Kesava (Krishna) after causing the extermination of their race, their hour having come, themselves did not rise superior to the sway of all-destroying Time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुंदिनदु दारुण मौसल पर्व. इदरल्लि देवप्रचोदित ब्राह्मणर शिक्षॆगॊळगाद पुरुषव्याघ्ररु समुद्रतीरदल्लि कुडिदु मदोन्मत्तरागि वज्ररूपवन्नु ताळिद ऎरकद हुल्लिनिंद परस्पररन्नु हॊडॆदु कॊंदिद्दुदु, ऎल्लवू नशिसिदरू राम-केशवरु एनन्नू प्रतिभटिसदे इरुवुदु, अदे समयदल्लि सर्वहर कालनु बंदिद्दुदु, द्वारवतिगॆ बंदु वृष्णियर विनाशवन्नु नोडिद नरर्षभ अर्जुननु अतीव विषादवन्नु हॊंदिद्दुदु, अवनु तन्न सोदरमाव यदुश्रेष्ठ शौरियन्नु सत्करिसि, यदुवीररु सत्तु बिद्दुदन्नु नोडि, महात्मराद वासुदेव मत्तु रामर शरीरवन्नु नोडि, आ ऎल्ल वृष्णि प्रधानर शरीर संस्कारवन्नु माडिद्दुदु, हॆंगसरु वृद्धरु मत्तु बालकरन्नु द्वारवतियिंद करॆदुकॊंडु होगुत्तिद्दाग गांडीवद पराभव, सर्व दिव्यास्त्रगळ अप्रसन्नतॆ, वृष्णिस्त्रीयर शीलवन्नु कापाडुवुदरल्लि असमर्थतॆ मुंताद बहळष्टु कष्टगळन्नु अनुभविसिद्दुदु, इवॆल्लवन्नू नोडि व्यासन मातिनंतॆ धर्मराजन बळि होगि सन्यासवन्नु स्वीकरिसिद्दुदु इवॆल्लवन्नू हदिनारनॆय ई मौसल पर्वदल्लि वर्णिसलागिदॆ. इदरल्लि 8 अध्यायगळु मत्तु 300 श्लोकगळिवॆ[^bmr_01_002_2_230]. [^bmr_01_002_2_223] [^bmr_01_002_2_224] [^bmr_01_002_2_225] [^bmr_01_002_2_226] [^bmr_01_002_2_227] [^bmr_01_002_2_228] [^bmr_01_002_2_229]
+
+[^bmr_01_002_2_230]: पुणॆय विमर्शात्मक आवृत्तिय मौसलपर्वदल्लि 9 अध्यायगळु मत्तु 273 श्लोकगळिवॆ. गोरखपुर संपुटद मौसलपर्वदल्लि 8 अध्यायगळु मत्तु 290 श्लोकगळिवॆ.
+
+[^bmr_01_002_2_223]: शस्त्रस्पर्षहता ।
+
+[^bmr_01_002_2_224]: पानकलिता ।
+
+[^bmr_01_002_2_225]: महत् ।
+
+[^bmr_01_002_2_226]: स संस्कृत्य नरश्रेष्ठं
+
+[^bmr_01_002_2_227]: प्रभावाणामनित्यताम्। ।
+
+[^bmr_01_002_2_228]: समरोचयत् ।
+
+[^bmr_01_002_2_229]: गोरखपुर संपुटदल्लि इदर नंतर ई ऒंदु श्लोकार्धविदॆ: श्लोकानां विंशतिश्चैव संख्य्तास्तत्वदर्शिना।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र सर्वक्षयं कृत्वा तावुभौ रामकेशवौ।  
@@ -8628,6 +9598,19 @@ Seeing all this, Arjuna became despondent and, pursuant to Vyasa's advice, went 
 This is the sixteenth Parva called Maushala The number of sections is eight and the number of slokas composed by Vyasa cognisant of truth is three hundred and twenty.
 
 "The next is Mahaprasthanika, the seventeenth Parva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हदिनेळनॆय पर्ववु महाप्रस्तानिक पर्ववॆंदु करॆयल्पट्टिदॆ. इदरल्लि राज्यवन्नु परित्यजिसि पुरुषर्षभ पांडवरु देवि द्रौपदिय सहित उन्नत सिद्धियन्नु पडॆयलु होगिद्दुदन्नु वर्णिसलागिदॆ. तत्वदर्शिगळ प्रकार इदरल्लि मूरु अध्यायगळु मत्तु 120 श्लोकगळिवॆ[^bmr_01_002_2_234]. [^bmr_01_002_2_231] [^bmr_01_002_2_232] [^bmr_01_002_2_233]
+
+[^bmr_01_002_2_234]: पुणॆय विमर्शात्मक आवृत्तिय महाप्रस्थानिकपर्वदल्लि 3 अध्यायगळु मत्तु 106 श्लोकगळिवॆ. गोरखपुर संपुटद महाप्रस्थानिकपर्वदल्लि 3 अध्यायगळु मत्तु 110 श्लोकगळिवॆ.
+
+[^bmr_01_002_2_231]: महाप्रस्थानमास्थिताः ।
+
+[^bmr_01_002_2_232]: यत्र तेऽग्निं ददृशिरे लौहित्यं प्राप्य सागरम्।   यत्राग्निना चोदितश्च पार्थस्तस्मै महात्मने।।   ददौ संपूज्य तद्दिव्यं गांडीवं धनुरुत्तमम्।   यत्र भ्रातॄन्निपतितान् द्रौपदीं च युधिष्ठिरः।।   दृष्ट्वा हित्वा जगामैव सर्वाननवलोकयन्।   एतत्सप्तदशं पर्व महाप्रस्थानिकं स्मृतम्।।   अर्थात्: कॆंपुसागरवन्नु तलुपि अल्लि अग्नियन्नु नोडि अग्निय प्रेरणॆयंतॆ आ महात्मनिगॆ पार्थनु उत्तम धनुस्सु दिव्य गांडीववन्नु पूजिसि नीडिदनु. अल्लि द्रौपदि मत्तु सहोदररु बिद्दुदन्नु नोडियू ऎल्लरन्नू अवलोकिसदॆये युधिष्ठिरनु मुंदुवरॆदनु.
+
+[^bmr_01_002_2_233]: यत्राध्यायास्त्रयः प्रोक्ताः श्लोकानां च शतत्रयम्।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -8854,6 +9837,17 @@ The number of slokas composed, O ascetics, by the great Rishi in this is two hun
 "The above are the contents of the Eighteen Parvas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर दिव्य अमानुष स्वर्गपर्व; 200 श्लोकगळन्नु ऐदु अध्यायगळल्लि रचिसलागिदॆ[^bmr_01_002_2_237]. [^bmr_01_002_2_235] [^bmr_01_002_2_236]
+
+[^bmr_01_002_2_237]: पुणॆय विमर्शात्मक आवृत्तिय स्वर्गारोहणपर्वदल्लि 5 अध्यायगळु मत्तु 194 श्लोकगळिवॆ. गोरखपुर संपुटद स्वर्गारोहणपर्वदल्लि 5 अध्यायगळु मत्तु 215 श्लोकगळिवॆ.
+
+[^bmr_01_002_2_235]: प्राप्तं दैवरथं स्वर्गान्नेष्टवान्यत्र धर्मराट्।   आरोढुं सुमहाप्राज्ञ अनृषंस्याच्छुना विना।।   तामस्याविचलां ज्ञात्वा स्थितिं धर्मे महात्मनः।   स्वरूपं यत्र तत्त्यक्त्वा धर्मेणासौ समन्वितः।   स्वर्गं प्राप्तः स च तथा यातना विपुला भृशम्।   देवदूतेन नरकं यत्र व्याजेन दर्शितम्।।   शुश्राव यत्र धर्मात्मा भ्रातॄणां करुणा गिरः।   निदेशे वर्तमानानां देशे तत्रैव वर्तताम्।।   अनुदर्शितश्च धर्मेण देवराजेन पांडवः।   आप्लुत्याकाशगंगायां देहं त्यक्त्वा स मानुषम्।।   स्वधर्मनिर्जितं स्थानं स्वर्गे प्राप्य स धर्मराट्।   मुमुदे पूजितः सर्वैः सेंद्रैः सुरगणैः सह।।   एतदष्टादशं पर्व प्रोक्तं व्यासेन धीमता।   अर्थात्: दैवरथवु प्राप्तवागलु सुमहाप्राज्ञ धर्मराजनु दयावशनागि नायिय विना स्वर्गवन्नेरलु बयसदे इरुवुदु, धर्मदल्लि आ महात्मन अविचल श्रद्धॆयन्नु तिळिदु नायियु तन्न स्वरूपवन्नु तॊरॆदु धर्मनागि तोरिदुदु, धर्मनॊंदिगॆ स्वर्गक्कॆ होगि अल्लि देवदूतनु व्याजदल्लि नरकद विपुल यातनॆयन्नु तोरिसिदुदु, धर्मात्मनु अल्लि सहोदरर करुणॆय मातुगळन्नु केळिदुदु, आ प्रदेशदल्लि नडॆयुत्तिद्दुदर विषयवन्नु पांडवनिगॆ धर्मराज मत्तु देवराजरु तोरिसिदुदु, धर्मराजनु आकाशगंगॆयल्लि मुळुगि मनुष्यदेहवन्नु तॊरॆदु स्वधर्मदिंद गॆद्द स्वर्गवन्नु पडॆदु इंद्रनॊंदिगॆ सर्वसुरगणगळिंद पूजितनागि मोदिसिदुदु इवुगळन्नु हदिनॆंटने पर्वदल्लि धीमंत व्यासनु हेळिद्दानॆ.
+
+[^bmr_01_002_2_236]: इदर नंतर गोरखपुर संपुटदल्लि ई ऒंदु अधिक श्लोकार्धविदॆ: नव श्लोकासतथैवान्ये संख्याताः परमर्षिणा।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अध्यायाः पञ्च संख्याताः पर्वण्यस्मिन्‌ महात्मना।  
@@ -8893,6 +9887,17 @@ In the appendix (Khita) are the Harivansa and the Vavishya. The number of slokas
 These are the contents of the section called Parva-sangraha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवु संपूर्ण हदिनॆंटु पर्वगळु[^bmr_01_002_2_240]. हरिवंश मत्तु भविष्यगळु इवुगळ अनुबंधगळॆंदु परिगणिसल्पट्टिवॆ. भारतद पर्वसंग्रहदल्लि इवॆल्लवन्नू हेळलागिदॆ. [^bmr_01_002_2_238] [^bmr_01_002_2_239]
+
+[^bmr_01_002_2_240]: इल्लि कॊट्टिरुव प्रति महापर्वदल्लिरुव श्लोक मत्तु अध्यायगळ संख्यॆय प्रकार महाभारतदल्लि ऒट्टु ८४,८८३ श्लोकगळू १,८९६ अध्यागळू इवॆयॆंदु तिळियुत्तदॆ. आदरॆ ई निर्दिष्ट श्लोकसंख्यॆगळु ईगिरुव महाभारतद याव संपुटगळल्लियू इल्लवॆंबुदु गमनार्ह. उदाहरणॆगॆ, ई कन्नड अनुवादक्कॆ तॆगॆदुकॊंडिरुव पुणॆय विशेष संपुटदल्लिरुव १८ महापर्वगळल्लिरुव ऒट्टु श्लोकगळ संख्यॆ ७३,७८४ मत्तु अध्यायगळ संख्यॆ १,९९५. गोरखपुरद महाभारत संपुटद १८ अध्यायगळल्लि दॊरकुव श्लोक संख्यॆ ९०,११३ मत्तु अध्यायगळ संख्यॆ २,१०७.
+
+[^bmr_01_002_2_238]: दशश्लोकसहस्राणि विंशश्लोकशतानि च।   खिलेषु हरिवंशे च संख्यातानि महर्षिणा।।   अर्थात्: अनुबंधवागिरुव हरिवंशदल्लि 12,000 श्लोकगळिवॆ ऎंदु महर्षिगळु हेळिद्दारॆ.
+
+[^bmr_01_002_2_239]: एतत्सर्वं समाख्यातं भारते पर्वसंग्रहः।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 खिलेषु हरिवंशश्च भविष्यं च प्रकीर्तितम्।  
@@ -8919,6 +9924,11 @@ These are the contents of the section called Parva-sangraha.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीतियल्लि हदिनॆंटु दिनगळु नडॆद दारुण युद्धदल्लि हदिनॆंटु अक्षौहिणी सेनॆगळु पाल्गॊंडवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -8954,6 +9964,11 @@ These are the contents of the section called Parva-sangraha.
 <details><summary>Ganguli</summary>
 
 Sauti continued, "Eighteen Akshauhinis of troops came together for battle. The encounter that ensued was terrible and lasted for eighteen days. He who knows the four Vedas with all the Angas and Upanishads, but does not know this history (Bharata), cannot be regarded as wise.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेद वेदांग उपनिषत्तुगळल्लि विद्याचतुरनाद द्विजनु ई आख्यानवन्नु तिळिदिल्ल ऎंदरॆ ऎरडू कण्णुळ्ळवनॆंदु परिगणिसल्पडुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -9011,6 +10026,13 @@ Vyasa of immeasurable intelligence, has spoken of the Mahabharata as a treatise 
 Those who have listened to his history can never bear to listen to others, as, indeed, they who have listened to the sweet voice of the male Kokila can never hear the dissonance of the crow's cawing.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कोगिलॆय कूगन्नु केळिदवरु कागॆय कूगन्नु केळलु हेगॆ बयसुवुदिल्लवो हागॆ ई उपाख्यानवन्नु केळिदवरिगॆ बेरॆ यावुदन्नु केळुवुदक्कू आसक्तियिरुवुदिल्ल. [^bmr_01_002_2_241]
+
+[^bmr_01_002_2_241]: अर्थशास्त्रमिदं प्रोक्तं धर्मशास्त्रमिदं महत्।   कामशास्त्रमितं प्रोक्तं व्यासेनामितबुद्धिना।।   अर्थात्: अमितबुद्धि व्यासन ई कृतियन्नु अर्थशास्त्रवॆंदू, महा धर्मशास्त्रवॆंदू मत्तु कामशास्त्रवॆंदू हेळल्पट्टिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा त्विदमुपाख्यानं श्राव्यमन्यन्न रोचते।  
@@ -9045,6 +10067,11 @@ Those who have listened to his history can never bear to listen to others, as, i
 <details><summary>Ganguli</summary>
 
 As the formation of the three worlds proceedeth from the five elements, so do the inspirations of all poets proceed from this excellent composition.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पंचभूतगळिंद मूरू लोकगळु हेगो हागॆ ई उत्तम इतिहासदिंद ऎल्ल कविगळ बुद्धियू प्रचोदितगॊंडिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -9088,6 +10115,11 @@ As the formation of the three worlds proceedeth from the five elements, so do th
 O ye Brahman, as the four kinds of creatures (viviparous, oviparous, born of hot moisture and vegetables) are dependent on space for their existence, so the Puranas depend upon this history. As all the senses depend for their exercise upon the various modifications of the mind, so do all acts (ceremonials) and moral qualities depend upon this treatise. There is not a story current in the world but doth depend on this history, even as body upon the food it taketh.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजरे! अंतरिक्षदल्लिये हेगॆ नाल्कुविधद जीविगळू इवॆयो हागॆ ऎल्ल पुराणगळू ई आख्यानद विषयगळे आगिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्याख्यानस्य विषये पुराणं वर्तते द्विजाः।  
@@ -9118,6 +10150,11 @@ O ye Brahman, as the four kinds of creatures (viviparous, oviparous, born of hot
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+समस्त इंद्रियगळ चित्रणगळन्नु मनस्सिन क्रियॆय मूलक हेगो हागॆ सर्व क्रियागुणगळन्नु ई आख्यानद सहायदिंद तिळियबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -9154,6 +10191,11 @@ O ye Brahman, as the four kinds of creatures (viviparous, oviparous, born of hot
 All poets cherish the Bharata even as servants desirous of preferment always attend upon masters of good lineage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आहारवन्नु अवलंबिसि हेगॆ शरीर धारण माडुत्तेवो हागॆ भूमियल्लिरुव ऎल्ल कथॆगळू ई आख्यानवन्नु अवलंबिसिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनाश्रित्यैतदाख्यानं कथा भुवि न विद्यते।  
@@ -9179,6 +10221,11 @@ All poets cherish the Bharata even as servants desirous of preferment always att
 <details><summary>Ganguli</summary>
 
 Even as the blessed domestic Asrama can never be surpassed by the three other Asramas (modes of life) so no poets can surpass this poem.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सेवकरॆल्लरू अवर स्वामियन्नु हेगॆ अवलंबिसिरुत्तारो हागॆ ऎल्ल कविश्रेष्ठरू ई उपाख्यानवन्नु अवलंबिसि जीविसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -9254,6 +10301,13 @@ Even as the blessed domestic Asrama can never be surpassed by the three other As
 <details><summary>Ganguli</summary>
 
 He that listeneth to it while it is being recited hath no need of a bath in the sacred waters of Pushkara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्वैपायनन तुटिगळिंद हॊरबंद ई भारतवु अप्रमेयवादद्दु, पुण्यवादद्दु, पवित्रवादद्दु मत्तु मंगळवादद्दु. इदन्नु ओदिदवनिगॆ पुष्कर तीर्थदल्लि स्नानमाडुवुदर अवश्यकतॆयादरू एनिदॆ? [^bmr_01_002_2_242]
+
+[^bmr_01_002_2_242]: अस्य काव्यस्य कवयो न समर्था विशेषणे।   साधोरिव गृहस्थस्य शेषास्त्रय इवाश्रमाः।।   धर्मे मतिर्भवतु वः सततोत्थितानां स ह्येक एव परलोकगतस्य बंधुः।   अर्थाः स्त्रियश्च निपुणैरपि सेव्यमाना।   नैवाप्तभावमुपयांति न च स्थिरत्वं।।   अर्थात्: उळिद मूरु आश्रम (ब्रह्मचर्य, वानप्रस्थ, संन्यास) गळिगिंत गृहस्थाश्रमवु श्रेष्ठवागिरुवंतॆ ई काव्यवन्नु कूड कविगळु मीरिसलु अशक्यरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -9388,6 +10442,13 @@ As the wide ocean is easily passable by men having ships, so is this extensive h
 Thus endeth the section called Parva-sangraha of the Adi Parva of the blessed Mahabharata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हडगिनिंद विस्तीर्ण समुद्रवन्नु हेगॆ तिळिदुकॊळ्ळबहुदो हागॆ महार्थगळन्नुळ्ळ अनुत्तम ई आख्यानवन्नु पर्वसंग्रहद सहायदिंद तिळिदुकॊळ्ळबहुदु.” [^bmr_01_002_2_243]
+
+[^bmr_01_002_2_243]: यदह्ना कुरुते पापं ब्राह्मणस्त्विंद्रियैश्चरन्।   महाभारतमाख्याय संध्यां मुच्यति पश्चिमाम्।।   यद्रात्रौ कुरुते पापं कर्मणा मनसा गिरा।   महाभारतमाख्याय पूर्वां संध्यां प्रमुच्यते।।   अर्थात्: ब्राह्मणनु इंद्रियवशनागि हगलिनल्लि माडिरबहुदाद पापवु सायं संध्या समयदल्लि महाभारतप्रवचनमाडुवुदरिंद परिहारवागुत्तदॆ. शरीर, मनस्सु, मत्तु मातुगळिंद रात्रियल्लि माडिद मापवु प्रातःसंध्यासमयदल्लि महाभारत प्रवचन माडुवुदरिंद परिहारवागुत्तदॆ. यो गोशतं कनकशृंगमयं ददाति विप्राय वेदविदुषे च बहुशृताय।   पुण्यां च भारतकथां शृणुयाच्च नित्यं तुल्यं फलं भवति तस्य च तस्य चैव।।   अर्थात्: बहुश्रुत, वेदविद ब्राह्मणनिगॆ अलंकृत स्वर्णमय कॊंबुगळिंद कूडिरुव नूरु हसुगळन्नु दानमाडुवुदरिंद दॊरकुव पुण्य मत्तु भारतकथॆयन्नु नित्यवू केळुवुदरिंद बरुवुदर पुण्य इवॆरडर फलगळू समनागिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आख्यानं तदिदमनुत्तमं महार्थं  
@@ -9399,6 +10460,15 @@ Thus endeth the section called Parva-sangraha of the Adi Parva of the blessed Ma
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यह महान् अर्थसे भरा हुआ परम उत्तम महाभारत-आख्यान यहाँ पर्वसंग्रहाध्यायके द्वारा समझना चाहिये। इस अध्यायको पहले सुन लेनेपर मनुष्योंके लिये महाभारत-जैसे महासमुद्रमें प्रवेश करना उसी प्रकार सुगम हो जाता है जैसे जहाजकी सहायतासे अनन्त जल-राशिवाले समुद्रमें प्रवेश सहज हो जाता है॥३९६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि पर्वसंग्रहपर्वदल्लि ऎरडनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि पर्वसंग्रहपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-०/१८, उपपर्वगळु-२/१००, अध्यायगळु-२, श्लोकगळु-४५३[^bmr_01_002_2_e_244].
+
+[^bmr_01_002_2_e_244]: पुणॆय विशेष संपुटद प्रकार ई उपपर्वदल्लिरुव श्लोकगळ ऒट्टु संख्यॆ २४३. नीलकंठीय संपुटद प्रकार ई उपपर्वदल्लिरुव श्लोकगळ ऒट्टु संख्यॆ ३९६. --------------- ------------------------------------------------------------ --------------- ------------------------------------------------------------ 2
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

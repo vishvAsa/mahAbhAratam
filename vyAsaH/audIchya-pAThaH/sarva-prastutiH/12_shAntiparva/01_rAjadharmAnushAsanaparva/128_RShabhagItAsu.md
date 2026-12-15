@@ -34,6 +34,11 @@ title_full = "128 तनु मुनिका राजा वीरद्य�
 "The king said, 'I am a king called by the name of Viradyumna. My fame has spread in all directions. My son Bhuridyumna hath been lost. It is in quest of him that I have come to this forest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “दिक्कुगळल्लि विश्रुतनाद वीरद्युम्न ऎंब ख्यात राजनु नानु. कळॆदुहोद नन्न सुत भूरिद्युम्ननन्नु हुडुकिकॊंडु वनक्कॆ बंदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वीरद्युम्न इति ख्यातो राजाहं दिक्षु विश्रुतः।  
@@ -66,6 +71,11 @@ Ye foremost of Brahmanas, that child was my only son and, ye sinless ones, he is
 "Rishabha continued, 'After the king had said these words, the ascetic Tanu hung down his head. He remained perfectly silent, without uttering a single word in answer. In former days that Brahmana had not been much honoured by the king. In disappointment, O monarch, he had for that reason practised austere penances for a longtime, resolving in his mind that he should never accept anything in gift from either kings or members of any other order. And he said to himself, 'Hope agitates every man of foolish understanding.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्र्याग्ररे! अवनु नन्न ओर्वने पुत्रनु. अनघनू कूड. ई वनदल्लि अवनु ननगॆ काणलिल्ल. आवनन्नु हुडुकुत्तले नानु संचरिसुत्तिद्देनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकः पुत्रः स विप्राग्र्य बाल एव च मेऽनघ।  
@@ -90,6 +100,11 @@ Ye foremost of Brahmanas, that child was my only son and, ye sinless ones, he is
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऋषभनु हेळिदनु: “राजनु हीगॆ हेळलु मुनियु अधोमुखनागि कुळितनु. बहळ हॊत्तु सुम्मने इद्दनु. राजनिगॆ एनन्नू हेळलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +131,13 @@ _ऋषभ कहते हैं—_ राजन्! राजाके ऐस
 <details><summary>Ganguli</summary>
 
 I shall drive away hope from my mind.' Even such had been his determination.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंद अदे राजने आ विप्रनिगॆ विशेष मर्यादॆयन्नु तोरिसिरलिल्ल. राजेंद्र! अवनिंद आशाकृशनागिद्द अवनु दीर्घ तपस्सिनल्लि तॊडगिद्दनु.
+
+आग अवनु याव राजरिंदलू अन्य वर्णदवरिंदलू याव दानवन्नू स्वीकरिसुवुदिल्ल ऎंदु निश्चयिसिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -151,6 +173,11 @@ I shall drive away hope from my mind.' Even such had been his determination.
 Viradyumna once more questioned that foremost of ascetics in these words:
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बहळकालदवरॆगॆ इरुव आशॆये पुरुषनु मूढनंतॆ लापापिसुवंतॆ माडुत्तदॆ. नानु अदन्नु कित्तुहाकुत्तेनॆ ऎंदु अवनु तपोनिष्ठनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आशा हि पुरुषं बालमुत्थापयति तस्थुषी।  
@@ -176,6 +203,11 @@ Viradyumna once more questioned that foremost of ascetics in these words:
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “भगवन्! नीनु धर्मार्थदर्शियागिरुवॆ. आशॆगिंतलू बलवाद दुर्बलतॆयू यावुदिदॆ? ई भुवियल्लि दुर्लभवादुदु यावुदु? इदर कुरितु तत्त्वतः ननगॆ हेळबेकु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +236,11 @@ _राजा बोले—_ विप्रवर! आप धर्म और
 "Rishabha continued, 'Himself recollecting all the past incidents (about his own disregard at the hands of the king) and calling them back to the recollection of the king also, that holy Brahmana of emaciated body addressed the king and said the following words:
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषभनु हेळिदनु: “आग कृशशरीरी भगवान् तनुवु हिंदॆ नडॆदुदॆल्लवन्नु स्मरिसिकॊळ्ळुत्ता मत्तु राजनिगू स्मरणॆगॆ तंदुकॊडुत्ता हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः संस्मृत्य तत् सर्वं स्मारयिष्यन्निवाब्रवीत्।  
@@ -228,6 +265,11 @@ _राजा बोले—_ विप्रवर! आप धर्म और
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“राजन्! नृप! आशॆगॆ समान दुर्बलतॆयु बेरॆ यावुदू इल्ल. पार्थिव!  नन्न आशॆयु दुर्लभवागिद्दुदरिंदले नानु निन्नन्नु प्रार्थिसिद्दॆनु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -266,6 +308,11 @@ _ऋषि बोले—_ नरेश्वर! आशा या आशाव
 "The king said, 'At thy words, O Brahmana, I understand what is slender and what is not so.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “ब्रह्मन्! द्विज! निन्न मातिनिंद आशॆयिंद बंधिसल्पट्टिरुववरु दुर्बलरु ऎंदु तिळिदुकॊंडिद्देनॆ. यावुदर कुरितु आशॆयिरुवुदो अदे दुर्लभवु. इदन्ने वेदवाक्यवॆंदु तिळियुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृशाकृशे मया बह्मन् गृहीते वचनात् तव।  
@@ -298,6 +345,11 @@ _राजाने कहा—_ ब्रह्मन्! मैंने आ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महप्राज्ञ! नन्न हृदयदल्लि संशयवॊंदु हुट्टिकॊंडिदॆ. सत्तम! केळुत्तरुव ननगॆ तत्त्वतः अदन्नु हेळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संशयस्तु महाप्राज्ञ संजातो हृदये मम।  
@@ -321,6 +373,11 @@ _राजाने कहा—_ ब्रह्मन्! मैंने आ�
 <details><summary>Ganguli</summary>
 
 I understand also how difficult of acquisition are the images set by Hope before the mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बगवन्! निनगिंतलू कृशवागिरुवुदु एनिदॆ? विप्र! इदु रहस्यवागिल्लदिद्दरॆ – ई लोकदल्लि दुर्लभवादुदु एनिदॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -347,6 +404,11 @@ I understand also how difficult of acquisition are the images set by Hope before
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृशतनुवु हेळिदनु: “अय्या! तानु अतियागि अपेक्षिसिदुदन्नु याचिसदे इरुव धैर्यवंतनु दुर्लभ अथवा अंतवनु इल्लवे इल्ल ऎंदु हेळबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -376,6 +438,11 @@ _दुर्बल शरीरवाले मुनिने कहा—_ �
 <details><summary>Ganguli</summary>
 
 I regard these words of thine as utterances of Sruti.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याचकनन्नु केळि अवनल्लि आशॆयन्नु हुट्टिसि परम शक्तियन्नुपयोगिसि यथार्हवागि याचिसिदुदन्नु कॊडदे इद्दाग सर्वभूतगळल्लि याव आशॆयरुवुदो अदु ननगिंतलू कृशवागिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -432,6 +499,13 @@ O thou of great wisdom, one doubt, however, has arisen in my-mind. It behoveth t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒब्बने पुत्रनिरुव पितनु तन्न पुत्रनु नष्टवादरॆ अथवा दूरहोदवन कुरिताद याव समाचारवू दॊरॆयदे इद्दाग अवनन्नु काणबेकॆंब याव आशॆयु तंदॆयल्लि उंटागुत्तदॆयो अदु ननगिंतलू कृशवागिरुत्तदॆ. [^bmr_12_126_126_2]
+
+[^bmr_12_126_126_2]: भारत दर्शनदल्लि इदक्कॆ मॊदलु ई ऒंदु श्लोकविदॆ: कृतघ्नेषु च या सक्ता नृशंसेष्वलसेषु च। अपकारिषु चासक्ता साशा कृतस्तरी मया।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकपुत्रः पिता पुत्रे नष्टे वा प्रोषितेऽपि वा।  
@@ -455,6 +529,13 @@ O thou of great wisdom, one doubt, however, has arisen in my-mind. It behoveth t
 <details><summary>Ganguli</summary>
 
 The hope that rests upon an ungrateful man, or upon one that is cruel, or one that is idle, or one that injures others, is slenderer than even my body. The hope cherished by a sire that has but one son, of once more seeing that son after he has been lost or missed, is slenderer than even my body.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मक्कळिल्लद स्त्रीयरिगॆ वृद्धाप्यदल्लादरू मक्कळन्नु हडॆयबेकॆंब याव आशॆयिरुवुदो, धनिकरिगॆ इन्नू हॆच्चु धनवन्नु कूडिदबेकॆंब याव आशॆयिरुवुदो अदु ननगिंतलू कृशवागिरुत्तदॆ.”” [^bmr_12_126_126_3]
+
+[^bmr_12_126_126_3]: भारत दर्शनदल्लि इदर नंतर ई ऒंदु श्लोकविदॆ: प्रदानाकांक्षिणीनां च कन्यायां वयसि स्थिते। श्रुत्वा कथास्तथायुक्ताः साशा कृशतरी मया।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -515,6 +596,11 @@ The hope that old women entertain of bringing forth sons, O king, and that is ch
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषभनु हेळिदनु: “राजन्! इदन्नु केळि राजनु तन राणियॊडनॆ द्विजर्षभन पादगळन्नु मुट्टि शिरसा अड्डबिद्दनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा ततो राजन् स राजा सावरोधनः।  
@@ -554,6 +640,17 @@ Hearing these words, O monarch, king Viradyumna, and the ladies of his household
 "The king said, 'I beg thy grace, O holy one!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “भगवन्! नीनु प्रसन्ननागबेकु. पुत्रनॊंदिगॆ समागमवन्नु बयसुत्तेनॆ. विप्र! बयसिद वरवन्नु यथाविधियागि केळिको!”” [^bmr_12_126_126_4] [^bmr_12_126_126_5]
+
+[^bmr_12_126_126_4]: संगतिम्। ऎंब पाठांतरविदॆ (भारत दर्शन).
+
+[^bmr_12_126_126_5]: भारत दर्शनदल्लि ई श्लोकक्कॆ बदलागि इन्नॊंदु श्लोकविदॆ: यदेतदुक्तं भवता संप्रति द्विजसत्तम। सत्यमेतन्न संदेहो यदेतद्व्याहृतं मया।।
+
+ऋषभनु हेळिदनु: “अदन्नु हेळि राजीवलोचन राजनु ई मातन्नू हेळिदनु: “विप्र! नीनु हेळिदुदॆल्लवू सत्यवदुदु. अदरल्लि सुळ्ळॆंबुदु यावुदू इल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसादये त्वां भगवन् पुत्रेणेच्छामि संगमम्।  
@@ -581,6 +678,11 @@ _राजा बोले—_ भगवन्! मैं आपको प्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ धर्मभृतरल्लि श्रेष्ठ भगवाननु तन्न तपस्सु मत्तु विद्यॆय मूलक क्षिप्रवागि अवन पुत्रनल्लु अल्लिगे बरुवंतॆ माडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -614,6 +716,11 @@ _राजा बोले—_ भगवन्! मैं आपको प्र
 I wish to meet with my child.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पुत्रनन्नु अल्लिगे करॆयिसिकॊंडु अवनु राजनिगॆ दॊरकुवंतॆ माडि आ धर्मभृतरल्लि श्रेष्ठनु तन्न धर्मस्वरूपवन्नु तोरिसिकॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स समानीय तत्पुत्रं तमुपालभ्य पार्थिवम् ॥ २२ ॥  
@@ -645,6 +752,11 @@ I wish to meet with my child.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न दिव्य अद्भुतदर्शनवन्नु तोरिसि आ पापरहित विगतक्रोधनु वनदॆडॆगॆ हॊरटु होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स दर्शयित्वा चात्मानं दिव्यमद्भुतदर्शनम्।  
@@ -675,6 +787,11 @@ I wish to meet with my child.
 <details><summary>Ganguli</summary>
 
 What thou hast said, O best of Brahmanas, is very true.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! इदन्नु नानु नोडिदॆ. अवन मातुगळन्नू नानु केळिदॆ. नीनू कूड शरीरवन्नु कृशगॊळिसुव आशॆयन्नु तॊरॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -713,6 +830,11 @@ There is no doubt of the truth of thy utterances.'
 "Bhishma continued 'Thus addressed, O monarch, by the high-souled Rishabha, king Sumitra speedily cast off the hope that was in his heart and which was slenderer (than any of the kinds of hope indicated by the emaciated Rishi).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “महाराज! महात्म ऋषभनु हीहॆ हेळलु सुमित्रनु बेगने अत्यंत दुर्बलवाद आशॆयन्नु तॊरॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तथोक्तस्तदा राजन् ऋषभेण महात्मना।  
@@ -739,6 +861,11 @@ _भीष्मजी कहते हैं—_ राजन्! महात�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! ई रीति नीनू कूड नन्न ई मातन्नु केळि अचलोत्तम हिमवाननंतॆ स्थिरनागु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -767,6 +894,11 @@ Do thou also, O son of Kunti, hearing these words of mine, be calm and collected
 [^g12_12_128_10_n1]: The distress, which Yudhishthira felt at the thought of the slaughter in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! इंथह कष्टपरिस्थियियल्लियू नीनु सरियाद प्रश्नॆगळन्ने केळुत्तिरुवॆ. नन्नन्नु केळियू कूड नीनु संपपिसबारदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं हि प्रष्टा च श्रोता च कृच्छ्रेष्वनुगतेष्विह।  
@@ -776,6 +908,11 @@ Do thou also, O son of Kunti, hearing these words of mine, be calm and collected
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज! ऐसे संकट उपस्थित होनेपर भी तुम यहाँ उपयुक्त प्रश्न करते और उनका योग्य उत्तर सुनते हो; इसलिये दुर्योधनके साथ जो संधि न हो सकी, उसको लेकर तुम्हें संतप्त नहीं होना चाहिये॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि शांति पर्वदल्लि राजधर्म पर्वदल्लि ऋषभगीता ऎन्नुव नूराइप्पत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -18,6 +18,11 @@ title_full = "123 नकुल और सहदेवकी उत्पत्�
 
 नकुल और सहदेवकी उत्पत्ति तथा पाण्डु-पुत्रोंके नामकरण-संस्कार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तनगॆ मक्कळिल्लवॆंदु माद्रियु दुःखिसि, ई विषयदल्लि सहायुमाडलु कुंतिगॆ हेळि तयारिसबेकॆंदु पांडुविनल्लि केळिकॊळ्ळुवुदु (1-6). ऒप्पि पांडुवु माद्रिगू मक्कळन्नु नीडबेकॆंदु कुंतियल्लि केळिकॊळ्ळुवुदु (7-14). कुंतियु यावुदादरू देवतॆयन्नु ऒम्मॆ मात्र योचिसॆंदु हेळि मंत्रवन्नु नीडलु विचारमाडि माद्रियु अश्विनी देवतॆगळिंद अवळि मक्कळु नकुल सहदेवरन्नु पडॆयुवुदु (15-21). पांडुवु माद्रिय परवागि पुनः कुंतियल्लि केळलु माद्रियु वंचिसि तन्नन्नु हिंदॆहाकबहुदॆंब भयदिंद मंत्रवन्नु निराकरिसिद्दुदु (22-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "123 नकुल और सहदेवकी उत्पत्�
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'After the birth of Kunti's sons and also of the hundred sons of Dhritarashtra the daughter of the king of the Madras privately addressed Pandu, saying, 'O slayer of foes, I have no complaint even if thou beest unpropitious to me. I have, O sinless one, also no complaint that though by birth I am superior to Kunti yet I am inferior to her in station.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कुंती पुत्ररु मत्तु धृतराष्ट्रात्मजरु हुट्टिद नंतर मद्रराज सुतॆयु एकांतदल्लि पांडुविगॆ ई मातुगळन्नु हेळिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 I do not grieve, O thou of Kuru's race, that Gandhari hath obtained a hundred sons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“परंतप! अनघ! नीनु नन्नॊडनॆ ऒळ्ळॆयदागि नडॆदुकॊळ्ळुत्तिल्ल ऎंदागली अथवा नानु नित्यवू निन्न मॊदलनॆय पत्निय कॆळस्थानवन्नु हॊंदिद्देनॆ ऎंदागली दुःखिसुत्तिल्ल.
+
+नृपति! कुरुनंदन! गांधारियू कूड नूरु पुत्ररन्नु पडॆदळॆंदु केळियू ननगॆ दुःखवागुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मेऽस्ति त्वयि संतापो विगुणेऽपि परंतप।  
@@ -99,6 +116,11 @@ I do not grieve, O thou of Kuru's race, that Gandhari hath obtained a hundred so
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ नानु मत्तु कुंति इब्बरिगू मक्कळागदंतिद्दरू नीनु अवळॊब्बळिंद मात्र मक्कळन्नु पडॆयुव हागॆ आयितल्ल ऎंदु बहळ दुःखवागुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं तु मे महद् दुःखं तुल्यतायामपुत्रता।  
@@ -124,6 +146,11 @@ I do not grieve, O thou of Kuru's race, that Gandhari hath obtained a hundred so
 This, however, is my great grief that while Kunti and I are equal, I should be childless, while it should so chance that thou shouldst have offspring by Kunti alone.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंतिराजसुतॆयु नानु कूड मक्कळन्नु पडॆयुवंतॆ माडिदरॆ ननगॆ अनुग्रहवादंतागुत्तदॆ मत्तु निनगू हितवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि त्वपत्यसंतानं कुन्तिराजसुता मयि।  
@@ -147,6 +174,11 @@ This, however, is my great grief that while Kunti and I are equal, I should be c
 <details><summary>Ganguli</summary>
 
 If the daughter of Kuntibhoja should so provide that I should have offspring, she would then be really doing me a great favour and benefiting thee likewise.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळ सपत्नियाद ननगॆ कुंतिसुतॆयल्लि ई मातुगळन्नु हेळलु कष्टवागुत्तिदॆ. आदरॆ नीनु नन्न मेलॆ प्रसन्ननागिद्दीयादरॆ नीने अवळिगॆ हेळि तयारिसु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -186,6 +218,11 @@ She being my rival, I feel a delicacy in soliciting any favour of her. If thou b
 "Hearing her, Pandu replied, 'O Madri, I do revolve this matter often in my own mind, but I have hitherto hesitated to tell thee anything, not knowing how thou wouldst receive it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडुवु हेळिदनु: “माद्रि! नानू कूड ई विषयवन्नु सदा नन्न हृदयदल्लि इट्टुकॊंडिद्दॆ. निनगॆ बेसरवागबहुदॆंदु नानु निन्नल्लि हेळिकॊळ्ळलागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममाप्येष सदा माद्रि हृद्यर्थः परिवर्तते।  
@@ -214,6 +251,11 @@ _पाण्डु बोले—_ माद्री! यह बात मे
 <details><summary>Ganguli</summary>
 
 Now that I know what your wishes are, I shall certainly strive after that end.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग निन्न मनस्सिनल्लिरुवुदु ननगॆ तिळिदिदॆयादुदरिंद ईगले नानु कार्यगतनागुत्तेनॆ. नन्न मातिनंतॆये अवळु नडॆयुत्ताळॆ ऎंदु ननगॆ विश्वासविदॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -255,6 +297,13 @@ I think that, asked by me, Kunti will not refuse.'
 "Vaisampayana continued, 'After this, Pandu addressed Kunti in private, saying, 'O Kunti, grant me some more offspring for the expansion of my race and for the benefit of the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नंतर पांडुवु एकांतदल्लिद्दाग कुंतियल्लि हेळिदनु: “नन्न कुलक्कॆ संतानवन्नू मत्तु लोकक्कॆ प्रियवादुदन्नू माडु.
+
+कल्याणि! नानु मत्तु नन्न पूर्वजरु अपिंडरागबारदॆंदु, नन्न प्रीतिगोस्कर ई उत्तम कल्याण कार्यवन्नु माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कुन्तीं पुनः पाण्डुर्विविक्त इदमब्रवीत्।  
@@ -283,6 +332,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न यशस्सिगोस्करवू ऒंदु दुष्कर कॆलसवन्नु माडु. ऒडॆतनवन्नु पडॆद इंद्रनू कूड तन्न यशस्सिगोस्कर यज्ञगळन्नु कैगॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -314,6 +368,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 O blessed one, provide thou that I myself, my ancestors, and thine also, may always have the funeral cake offered to us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भामिनि! हीगॆ मंत्रगळन्नु तिळिद दुष्कर तपस्सुगळन्नु गैद विप्ररू कूड तम्म यशस्सिगोस्कर हॊस गुरुगळन्नु अरसि होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा मन्त्रविदो विप्रास्तपस्तप्त्वा सुदुष्करम्।  
@@ -333,6 +392,11 @@ O blessed one, provide thou that I myself, my ancestors, and thine also, may alw
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये सर्व राजर्षिगळू, ब्राह्मणरू, तपोधनरू तम्म यशस्सिगोस्कर हॆच्चु हॆच्चु मेल्मट्टद दुष्कर कर्मगळन्नु ऎसगुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -357,6 +421,11 @@ O blessed one, provide thou that I myself, my ancestors, and thine also, may alw
 <details><summary>Ganguli</summary>
 
 O, do what is beneficial to me, and grant me and the world what, indeed, is the best of benefits. O, do what, indeed, may be difficult for thee, moved by the desire of achieving undying fame. Behold, Indra, even though he hath obtained the sovereignty of the celestials, doth yet, for fame alone, perform sacrifices. O handsome one, Brahmanas, well-acquainted with the Vedas, and having achieved high ascetic merit, do yet, for fame alone, approach their spiritual masters with reverence. So also all royal sages and Brahmanas possessed of ascetic wealth have achieved, for fame only, the most difficult of ascetic feat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनिंदिते! नीनु माद्रियन्नु नम्म ई हडगिनिंद पारुमाडिसबेकु. अवळिगॆ मक्कळन्नु नीडुवुदरिंद नीनु अत्यंत कीर्तियन्नु पडॆयुत्तीयॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -395,6 +464,11 @@ O, do what is beneficial to me, and grant me and the world what, indeed, is the 
 Therefore, O blameless one, rescue this Madri as by a raft (by granting her the means of obtaining offspring), and achieve thou imperishable fame by making her a mother of children.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तक्षणवे अवळु माद्रियन्नु करॆदु हेळिदळु: “माद्रि! यारादरू देवतॆयन्नु ऒम्मॆ मात्र योचिसु. अवनिंद अनुरूप पुत्रनन्नु पडॆयुत्तीयॆ. संशयवे इल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वाब्रवीन्माद्रीं सकृच्चिन्तय दैवतम् ।  
@@ -430,6 +504,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Thus addressed by her lord, Kunti readily yielded, and said unto Madri, 'Think thou, without loss of time, of some celestial, and thou shall certainly obtain from him a child like unto him.' Reflecting for a few moments.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर माद्रियु विचारमाडि मनसा अश्विनियरल्लि होदळु. अवरु बंदु अवळल्लि रूपदल्लि भूमियल्लिये अप्रतिम नकुल सहदेवरॆंब अवळि मक्कळन्नु हुट्टिसिदरु. ई अवळि मक्कळु हुट्टिदागलू अशरीरवाणियॊंदु हेळितु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -482,6 +561,11 @@ Madri thought of the twin Aswins, who coming unto her with speed begat upon her 
 And as soon as they were born, an incorporeal voice said, 'In energy and beauty these twins shall transcend even the twin Aswins themselves.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अन्य जनरिगिंत अधिक रूप सत्व गुणोपेतराद इवरु अवर तेजस्सु, रूप मत्तु द्रविण संपत्तिनिंद बॆळगुत्तारॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्त्वरूपगुणोपेतौ भवतोऽत्यश्विनाविति ।  
@@ -506,6 +590,11 @@ And as soon as they were born, an incorporeal voice said, 'In energy and beauty 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! शतशृंगवासिगळु अवरिगॆ हॆसरुगळन्नित्तरु मत्तु भक्ति कर्मगळिंद अशीर्वदिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -540,6 +629,11 @@ Indeed possessed of great energy and beauty, they illumined the whole region.
 "O king, after all the children were born the Rishis dwelling on the mountain of a hundred peaks uttering blessings on them and affectionately performing the first rites of birth, bestowed appellations on them. The eldest of Kunti's children was called Yudhishthira, the second Bhimasena, and the third Arjuna, and of Madri's sons, the first-born of the twins was called Nakula and the next Sahadeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ज्येष्ठनन्नु युधिष्ठिरनॆंदु करॆदरु, मध्यमनन्नु भीमसेन ऎंदु, तृतीयनन्नु अर्जुननॆंदू हीगॆ कुंती पुत्ररिगॆ हॆसरुगळन्निट्टरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्येष्ठं युधिष्ठिरेत्येवं भीमसेनेति मध्यमम्।  
@@ -559,6 +653,11 @@ Indeed possessed of great energy and beauty, they illumined the whole region.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रीतमनस्क विप्ररु माद्रीपुत्ररिगू हॆसरुगळन्निट्टरु: हिरियवनन्नु नकुलनॆंदू मत्तु किरियवनन्नु सहदेवनॆंदू करॆदरु. ई कुरुसत्तमरु ऒंदॊंदु वर्षद अंतरदल्लि हुट्टिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -614,6 +713,11 @@ And those foremost sons born at an interval of one year after one another, looke
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडुवु माद्रिय परवागि एकांतदल्लि रहस्यदल्लि कुंतियल्लि पुनः केळिकॊंडनु. आदरॆ पृथाळु राजनिगॆ ई रीति उत्तरिसिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महासत्त्वा महावीर्या महाबलपराक्रमाः ।  
@@ -641,6 +745,11 @@ And those foremost sons born at an interval of one year after one another, looke
 <details><summary>Ganguli</summary>
 
 And king Pandu, beholding his children of celestial beauty and of super-abundant energy, great strength and prowess, and of largeness of soul, rejoiced exceedingly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नानु अवळिगॆ ऒंदे बारि कॊडुत्तेनॆ ऎंदरू अवळु ईर्वरन्नु पडॆदु ननगॆ वंचनॆ माडिदळु. नन्नन्नु हिंदॆहाकुवळु ऎंब भयविदॆ. नारियर स्वभाववे इदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -678,6 +787,13 @@ And king Pandu, beholding his children of celestial beauty and of super-abundant
 And the children became great favourites of the Rishis, as also of their wives, dwelling on the mountain of a hundred peaks.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎरडु देवतॆगळन्नु करॆदु ऎरडु मक्कळन्नु पडॆयबहुदॆंदु मूढळाद नानु तिळिदिरलिल्ल. आदुदरिंद इदर कुरितु ननगॆ पुनः अप्पणॆमाडबेड. इदे निन्निंद ननगॆ बेकाद वर.”
+
+ई रीति महाबलशालि, कुरुवंशविवर्धन, कीर्तिवंत, देवदत्त आ ऐवरु सुतरु पांडुविगॆ जनिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बिभेम्यस्याः परिभवात् कुस्त्रीणां गतिरीदृशी।  
@@ -713,6 +829,13 @@ And the children became great favourites of the Rishis, as also of their wives, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ शुभलक्षणसंपन्न, चंद्रनंतॆ सुंदर, सिंहदर्प, महेष्वास, सिंगविक्रांतगामि, सिंहग्रीव मनुष्येंद्ररु देव विक्रमिगळागि बॆळॆदरु.
+
+आ पुण्यकर हिमालय पर्वतदल्लि बॆळॆयुत्तिरुव अवरु अल्लि सेरिद्द महर्षिगळिगॆ विस्मयवन्नुंटुमाडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -988,6 +1111,11 @@ And the five Pandavas and the hundred sons of Dhritarashtra--that propagator of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई ऐवरु मत्तु इतर नूरु गुरुवंशविवर्धन सर्वरू सरोवरदल्लिद्द कमलगळंतॆ स्वल्प कालदल्लिये बॆळॆदु दॊड्डवरादरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते च पञ्च शतं चैव कुरुवंशविवर्धनाः।  
@@ -997,6 +1125,11 @@ And the five Pandavas and the hundred sons of Dhritarashtra--that propagator of 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 फिर तो जैसे जलमें कमल बढ़ता है, उसी प्रकार कुरुवंशकी वृद्धि करनेवाले जो एक सौ पाँच बालक हुए थे, वे सब थोड़े ही समयमें बढ़कर सयाने हो गये॥३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि पांडवोत्पत्ति ऎन्नुव नूराहदिनैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

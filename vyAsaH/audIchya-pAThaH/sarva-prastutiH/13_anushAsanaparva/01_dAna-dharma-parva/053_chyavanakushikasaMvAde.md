@@ -14,6 +14,11 @@ title_full = "053 च्यवन मुनिके द्वारा रा�
 
 च्यवन मुनिके द्वारा राजा-रानीके धैर्यकी परीक्षा और उनकी सेवासे प्रसन्न होकर उन्हें आशीर्वाद देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+च्यवननु राजदंपतिगळिगॆ अरमनॆयल्लि काणिसिकॊंडु पुनः इप्पत्तॊंदु दिनगळु मलगि, तैलाभ्यंजनवु बेकॆंदु हेळि अदन्नु सिद्धपडिसुवाग पुनः अंतर्धाननादुदु (1-12). च्यवननु पुनः काणिसिकॊंडु भोजनवु बेकॆंदु केळि, नंतर रथवन्नु हूडॆंदु कुशिकनिगॆ हेळिदुदु (13-30). रथवन्नु ऎळॆदुकॊंडु होगिरॆंदु राजदंपतिगळिगॆ हेळि च्यवननु अवरन्नु पुनः परीक्षिसिदुदु (31-49). च्यवननु राजदंपतिगळिगॆ वरगळन्नित्तु मरुदिन बरलु हेळिदुदु (50-69).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "053 च्यवन मुनिके द्वारा रा�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'After the Rishi had disappeared, what did the king do and what also did highly-blessed spouse do? Tell me this, O grandsire!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! विप्रनु अंतर्धाननागलु महाभागॆ पत्नियॊडनॆ राजनु एनु माडिदनु? अदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _युधिष्ठिरने पूछा—_ पितामह! च्�
 "Bhishma said, 'Having lost sight of the Rishi, the king, overwhelmed with shame, toil-worn and losing his senses, returned to his palace, accompanied by his queen. Entering his mansion in a cheerless mood, he spoke not a word with any one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “महीपालनु भार्यॆयॊडनॆ आ ऋषियन्नु काणदे परिश्रांतनागि, चेतनवन्नु कळॆदुकॊंडु नाचि हिंदिरुगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदृष्ट्वा स महीपालस्तमृषिं सह भार्यया।  
@@ -94,6 +109,11 @@ _भीष्मजीने कहा—_ राजन्! पत्नीस�
 He thought only of that conduct of Chyavana. With a despairing heart he then proceeded to his chamber. There he saw the son of Bhrigu stretched as before on his bed. Beholding the Rishi there, they wondered much. Indeed, they began to reflect upon that very strange incident. The sight of the Rishi dispelled their fatigue. Taking their seats once more by his side, they again set themselves to gently press his feet as before.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दीननागिद्द अवनु पुरियन्नु प्रवेशिसि एनन्नू मातनाडलिल्ल. च्यवनन व्यवहारवन्ने चिंतिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स प्रविश्य पुरीं दीनो नाभ्यभाषत किंचन।  
@@ -113,6 +133,11 @@ He thought only of that conduct of Chyavana. With a despairing heart he then pro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शून्य मनस्कनाद नृपनु अरमनॆयन्नु प्रवेशिसि अल्लि शयनदल्लि मलगिद्द भृगुनंदननन्नु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -137,6 +162,11 @@ He thought only of that conduct of Chyavana. With a despairing heart he then pro
 <details><summary>Ganguli</summary>
 
 Meanwhile, the great ascetic continued to sleep soundly as before. Only, he now lay on another side. Endued with great energy, he thus passed another period measured by one and twenty day.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बरू आ आश्चर्यवन्नु नोडि विस्मितरागि योचिसतॊडगिदरु. आ मुनिय दर्शनमात्रदिंदले अवर आयासवु हॊरटुहोयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -164,6 +194,11 @@ Meanwhile, the great ascetic continued to sleep soundly as before. Only, he now 
 Agitated by their fears, the royal couple showed no change in their attitude or sentiment towards the Rishi. Awaking then from his slumber, the ascetic addressed the king and the queen, saying, 'Do ye rub my body with oil. I wish to have a bath.' Famishing and toil-worn though they were they readily assented, and soon approached the Rishi with a costly oil that had been prepared by boiling it a hundred times.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बरू यथास्थानदल्लि निंतु अवन कालुगळन्नु ऒत्ततॊडगिदरु. आग आ महामुनियु इन्नॊंदु मग्गुलल्लि मलगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथास्थानं च तौ स्थित्वा भूयस्तं संववाहतुः।  
@@ -183,6 +218,11 @@ Agitated by their fears, the royal couple showed no change in their attitude or 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अष्टे समयदल्लि पुनः वीर्यवान् च्यवननु ऎच्चॆत्तनु. भयशंकितराद अवरिब्बरू यावुदे विकारगळन्नू माडलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -211,6 +251,11 @@ While the Rishi was seated at his ease, the king and the queen, restraining spee
 Endued with high ascetic merit the son of Bhrigu did not once utter the word 'Sufficient.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! भारत! ऎच्चॆत्त मुनियु अवरिगॆ “ननगॆ तैलाभ्यंजनवन्नु नीडि” ऎंदनु
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिबुद्धस्तु स मुनिस्तौ प्रोवाच विशाम्पते।  
@@ -236,6 +281,11 @@ Endued with high ascetic merit the son of Bhrigu did not once utter the word 'Su
 Bhrigu's son, however, saw that the royal couple were totally unmoved.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हसिवु-आयासगळिंद कृशरागिद्द अवरिब्बरू हागॆये आगलॆंदु हेळि, नूरु बारि कायिसिद्द बहुमूल्य तैलवन्नु तंदु सिद्धरागि निंतरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ तथेति प्रतिश्रुत्य क्षुधितौ श्रमकर्शितौ।  
@@ -255,6 +305,11 @@ Bhrigu's son, however, saw that the royal couple were totally unmoved.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवरिब्बरू सुखासीननागिद्द ऋषिगॆ ऎण्णॆयन्नु हच्चतॊडगिदरु. महातपस्वि भार्गवनु “साकु!” ऎंदु हेळले इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -279,6 +334,11 @@ Bhrigu's son, however, saw that the royal couple were totally unmoved.
 <details><summary>Ganguli</summary>
 
 Rising up suddenly, he entered the bathing chamber.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बरू निर्विकाररागिद्दुदन्नु भार्गवनु गमनिसिदनु. अनंतर ऒम्मॆले ऎद्दु स्नानशालॆयन्नु प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -308,6 +368,13 @@ Rising up suddenly, he entered the bathing chamber.
 The diverse article necessary for a bath and such as were fit for a king's use, were ready there. Without honouring, however, any of those articles by appropriating them to his use, the Rishi once more disappeared there and then by his Yoga-power, in the very sight of king Kusika (and his spouse). This, however, O chief of the Bharatas, failed to disturb the equanimity of the royal couple. The next time the puissant Rishi was seen seated, after a bath on the throne.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिद्द पार्थिवरिगॆ उचितवाद ऎल्ल स्नान सामग्रिगळिरुवुदन्नू तिरस्करिसि अवनु अल्लिये अंतर्धाननादनु.
+
+भरतर्षभ! आ मुनियु पुनः नृपतिगॆ काणिसिकॊंडनु. दंपतिगळु असूयॆपडदे निंतिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्लृप्तमेव तु तत्रासीत् स्नानीयं पार्थिवोचितम्।  
@@ -333,6 +400,11 @@ The diverse article necessary for a bath and such as were fit for a king's use, 
 <details><summary>Ganguli</summary>
 
 Indeed, it was from that place that he then showed himself to the king and the queen, O delighter of the Kurus. With a cheerful face, king Kusika, together with his wife, then offered the Rishi cooked food with great reverence. Endued with wisdom, and with heart totally unmoved, Kusika made this offer. 'Let the food be brought' were the words that were then uttered by the ascetic. Assisted by his spouse, the king soon brought thither the food. There were diverse kinds of meat and different preparations also thereof. There was a great variety of vegetables also and pot-herbs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग स्नानमाडि भगवान् प्रभु भृगुनंदननु कुशिकनिगॆ सिंहासनद मेलॆ कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -361,6 +433,11 @@ Indeed, it was from that place that he then showed himself to the king and the q
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संहृष्टवदननाद राजा कुशिकनु भार्यॆयॊंदिगॆ निर्विकारनागि “अन्नवु सिद्धवागिदॆ!” ऎंदु मुनिगॆ निवेदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संहृष्टवदनो राजा सभार्यः कुशिको मुनिम्।  
@@ -386,6 +463,11 @@ Indeed, it was from that place that he then showed himself to the king and the q
 There were juicy cakes too among those viands, and several agreeable kinds of confectionery, and solid preparations of milk. Indeed, the viands offered presented different kinds of taste.
 
 Among them there was also some food--the produce of the wilderness--such as ascetics liked and took. Diverse agreeable kinds of fruit, fit to be eaten by kings, were also there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“तॆगॆदुकॊंडु बा!” ऎंदु मुनियु नराधिपनिगॆ हेळिदनु. राजनादरो भार्यॆयॊडनॆ आ अन्नवन्नु तॆगॆदुकॊंडु बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -417,6 +499,11 @@ Among them there was also some food--the produce of the wilderness--such as asce
 <details><summary>Ganguli</summary>
 
 There were Vadaras and Ingudas and Kasmaryas and Bhallatakas. Indeed, the food that was offered contained such things as are taken by persons leading a domestic mode of life as also such things as are taken by denizens of the wilderness. Through fear of the Rishi's curse, the king had caused all kinds of food to be collected and dressed for his guest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मुनिय शापद भयदिंद राजनु विविध मांसप्रकारगळू, विविध तरकारिगळिंद माडिद अनेक व्यंजनगळू, लघुवाद पानकगळू, रुचिकर अपूपगळू, चित्र-विचित्रवाद मोदकगळू, मिठायिगळू, नाना प्राकारद रसगळू, अरण्यदल्लि सिक्कुव मुनिभोजनक्कॆ तक्कुदाद विचित्र फलगळू, राजर भोजनक्कॆ योग्यवादवुगळू, गारॆहण्णु, कुंकुमकेसरि, ऎलचि, भल्लातक फलगळू, गृहस्थरिगॆ मत्तु मत्तु वानप्रस्थरिगॆ योग्यवाद भोजन ऎल्लवन्नू तरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -452,6 +539,11 @@ There were Vadaras and Ingudas and Kasmaryas and Bhallatakas. Indeed, the food t
 All this food, brought from the kitchen, was placed before Chyavana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवॆल्लवन्नू च्यवनन मुंदॆ तंदु इडलायितु. आग भृगुनंदन च्यवन मुनियु हासिगॆ, सिंहासन, शुभ वस्त्रगळु, हॊदिकॆगळु, भोजन सामग्रिगळॊडनॆ ऎल्लवन्नू सुट्टु भस्ममाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ सर्वमुपन्यस्तमग्रतश्च्यवनस्य तत् ।  
@@ -479,6 +571,11 @@ All this food, brought from the kitchen, was placed before Chyavana.
 A seat was also placed for him and a bed too was spread.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाव्रतिगळाद आ दंपतिगळिब्बरू स्वल्पवू कोपगॊळ्ळलिल्ल. आग अवरु नोडुत्तिद्दंतॆये मुनियु पुनः अंतर्धाननादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च तौ चक्रतुः क्रोधं दम्पती सुमहामती।  
@@ -498,6 +595,11 @@ A seat was also placed for him and a bed too was spread.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रात्रियिडी राजर्षियु भार्यॆयॊडनॆ अल्लिये निंतिद्दनु. आ श्रीमाननन्नु कोपवॆंबुदे प्रवेशिसलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -530,6 +632,11 @@ A seat was also placed for him and a bed too was spread.
 The viands were then caused to be covered with white cloths.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+च्यवननु काणिसिकॊळ्ळुववरॆगॆ नित्यवू राजनरमनॆयल्लि भोजनवन्नु तयारिसलागुत्तित्तु; शयनगळु सिद्धवागिरुत्तिद्दवु; अभिषेकक्कागि बेकागुव पदार्थ-सलकरणॆगळु सिद्धवागुत्तिद्दवु; विविधाकारद वस्त्रगळन्नु कूड तंदु अवनिगॆ अर्पिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यसंस्कृतमन्नं तु विविधं राजवेश्मनि।  
@@ -559,6 +666,11 @@ Soon, however, Chyavana of Bhrigu's race set fire to all the things and reduced 
 Then the regenerate Rishi, addressing king Kusika, said unto him, 'Do thou with thy spouse, yoke thyself unto a car and bear me on it to whichever place I shall direct.' Without the least scruple, the king answered Chyavana endued with wealth of asceticism, saying, 'So be it!' and he further enquired of the Rishi, asking, 'Which car shall I bring? Shall it be my pleasure-car for making progress of pleasure, or, shall it be my battle-car?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुनः आ विप्रर्षियु नृप कुशिकनिगॆ “नन्नन्नु रथदल्लि भार्यॆयॊंदिगॆ नानु हेळुवल्लिगॆ ऎळॆदुकॊंडु होगु!” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वस्त्रं च विविधाकारमभवत् समुपार्जितम्।  
@@ -586,6 +698,11 @@ Then the regenerate Rishi, addressing king Kusika, said unto him, 'Do thou with 
 Thus addressed by the delighted and contented monarch, the ascetic said unto him, 'Do thou promptly equip that car of thine with which thou penetratest into hostile cities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निर्विशंकनागि हागॆये आगलॆंदु हेळि नृपनु तपोधननिगॆ “भगवन्! क्रीडारथवो युद्धरथवो हेळु” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेति च प्राह नृपो निर्विशङ्कस्तपोधनम्।  
@@ -606,6 +723,11 @@ Thus addressed by the delighted and contented monarch, the ascetic said unto him
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन ई संतोषद मातन्नु केळि च्यवन मुनियु परपुरंजयनिगॆ उत्तरिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स मुनी राज्ञा तेन हृष्टेन तद्वचः।  
@@ -625,6 +747,11 @@ Thus addressed by the delighted and contented monarch, the ascetic said unto him
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“युद्धरथवॆंदु नीनु यावुदन्नु तिळिदिरुवॆयो अदन्ने पताकॆगळु, आयुधगळु, शक्ति, स्वर्णदंड, शब्दमाडुव नूरु किंकिणिगंटॆगळु, मत्तु तोमरगळिरुव सुवर्ण रथवन्नु बेगनॆ सज्जुगॊळिसु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -671,6 +798,11 @@ Thus addressed by the delighted and contented monarch, the ascetic said unto him
 Indeed that battle-car of thine, with every weapon, with its standard and flags, its darts and javelins and golden columns and poles, should be made ready. Its rattle resembles the tinkling of bells. It is adorned with numerous arches made of pure gold. It is always furnished with high and excellent weapons numbering by hundreds!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ हागॆये आगलॆंदु हेळि अवनु महारथवन्नु सिद्धगॊळिसलु रथद मूकिय ऎडभागवन्नु पत्नि मत्तु तानु बलभागवन्नु हिडिदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स तं तथेत्युक्त्वा कल्पयित्वा महारथम्।  
@@ -694,6 +826,11 @@ Indeed that battle-car of thine, with every weapon, with its standard and flags,
 <details><summary>Ganguli</summary>
 
 The king said, 'So be it!' and soon caused his great battle-car to be equipped. And he yoked his wife thereto on the left and his own self on the right. And the king placed on the car, among its other equipments, the goad which had three handles and which had a point at once hard as the thunderbolt and sharp as the needle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मूरु हल्लुगळिरुव वज्रद मॊनॆगळिद्द चावटियन्नू अवनिगॆ कॊट्टु नृपनु ई मातन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -727,6 +864,11 @@ The king said, 'So be it!' and soon caused his great battle-car to be equipped. 
 Having placed every requisite upon the car, the king said unto the Rishi, 'O holy one, whither shall the car proceed?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! भृगुनंदन! रथवु ऎल्लिगॆ होगबेकॆंदु हेळु. विप्रर्षे! नीनु ऎल्लिगॆंदु हेळुत्तीयो अल्लिगॆ ई रथवु होगुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् क्व रथो यातु ब्रवीतु भृगुनन्दन।  
@@ -754,6 +896,13 @@ Having placed every requisite upon the car, the king said unto the Rishi, 'O hol
 O, let the son of Bhrigu issue his command!
 
 This thy car shall proceed to the place which thou mayst be pleased to indicate.' Thus addressed the holy man replied unto the king, saying, 'Let the car go hence, dragged slowly, step by step.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि भगवाननु आ नृपनिगॆ हेळिदनु: “इल्लिंद मॆल्लने हॆज्जॆगळन्निडुत्ता इदन्नु कॊंडॊय्यबेकु.
+
+ननगॆ श्रमवागद रीतियल्लि नानु बयसिदंतॆ होगबेकु. सुखासीननागिरुव नन्नन्नु सर्व जनरू नोडलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -785,6 +934,11 @@ Obedient to my will, do ye two proceed in such a way that I may not feel any fat
 On the other hand, they continued to bear the Rishi on as before.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पथिकरु यारू कदलबारदु. अवरिगॆ मत्तु नन्न मार्गदल्लि बयसि बरुव ब्राह्मणरिगू अवरु केळिदुदन्नु कॊडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नोत्सार्याः पथिकाः केचित् तेभ्यो दास्ये वसु ह्यहम्।  
@@ -805,6 +959,11 @@ On the other hand, they continued to bear the Rishi on as before.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदन्नू बिडदे धन-रत्नगळॆल्लवन्नू कॊडुत्तेनॆ. इवॆल्लवन्नू माडिसु. पार्थिव! इदर कुरितु विचारिसबेड!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वान् दास्याम्यशेषेण धनं रत्नानि चैव हि।  
@@ -824,6 +983,11 @@ On the other hand, they continued to bear the Rishi on as before.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन आ मातन्नु केळि राजनु सेवकरिगॆ हेळिदनु: “शंकॆयन्नु तोरदे ई मुनियु एनॆल्ल केळुत्तानो अवॆल्लवन्नू कॊडि!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -850,6 +1014,11 @@ On the other hand, they continued to bear the Rishi on as before.
 <details><summary>Ganguli</summary>
 
 Trembling from head to foot, for no food had passed their lips for fifty nights, and exceedingly weak, the heroic couple somehow succeeded in dragging that excellent car.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अनेक रत्नगळु, स्त्रीयरु, वाहनगळु, कुरिगळु, स्वर्णाभरणगळु, मत्तु पर्वतगळंतिद्द आनॆगळु, अमात्यरु ऎल्लरू आ ऋषियन्नु हिंबालिसिदरु. आ नगरदल्लॆल्ला आर्तस्वरद हाहाकारवुंटायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -882,6 +1051,11 @@ Trembling from head to foot, for no food had passed their lips for fifty nights,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तीक्ष्ण अग्रभागदिंद ऒम्मॆले पृष्ठभाग-सॊंटगळ मेलॆ जोरागि हॊडॆयल्पट्टरू आ दंपतिगळु निर्विकाररागि रथवन्नु ऎळॆदुकॊंडु होगुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ तीक्ष्णाग्रेण सहसा प्रतोदेन प्रतोदितौ।  
@@ -905,6 +1079,11 @@ Trembling from head to foot, for no food had passed their lips for fifty nights,
 <details><summary>Ganguli</summary>
 
 Repeatedly and deeply cut by the goad, the royal couple became covered with blood.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऐवत्तु दिनगळु उपवासदिंद दुर्बलरागि नडुगुत्तिद्द आ वीर दंपतिगळु हेगो आ उत्तम रथवन्नु ऎळॆदुकॊंडु होगुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -938,6 +1117,11 @@ Repeatedly and deeply cut by the goad, the royal couple became covered with bloo
 Indeed, O monarch, they then looked like a couple of Kinsuka trees in the flowering season.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! अनेकबारि जोरागि हॊडॆयल्पट्टु अदरिंदुंटाद गायगळिंद रक्तवु सुरियुत्तिरलु अवरिब्बरू हूबिट्ट मुत्तुगद मरगळंतॆ तोरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुशो भृशविद्धौ तौ स्रवन्तौ च क्षतोद्भवम्।  
@@ -957,6 +1141,11 @@ Indeed, O monarch, they then looked like a couple of Kinsuka trees in the flower
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बरन्नू नोडि अत्यंत शोकपरायणराद पौरवर्गवादरो अभिशापभयदिंद नडुगि एनन्नू हेळलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -981,6 +1170,11 @@ Indeed, O monarch, they then looked like a couple of Kinsuka trees in the flower
 <details><summary>Ganguli</summary>
 
 The citizens, beholding the plight to which their king and queen had been reduced, became afflicted with great grief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरल्लि ऒब्बिब्बरु हेळिकॊळ्ळुत्तिद्दरु: “इवन तपस्सिन बलवन्नु नोडिरि! कृद्धनाद मुनिश्रेष्ठनन्नु नोडलू कूड नावु शक्यरागिल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1014,6 +1208,11 @@ The citizens, beholding the plight to which their king and queen had been reduce
 Filled with fear at the prospect of the curse of the Rishi, they kept silent under their misery.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अहो! भगवत भावितात्म महर्षिय वीर्यवे! अदक्कॆ तक्कंतह भार्यॆयॊंदिगिन राजन धैर्यवन्नादरू नोडि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो भगवतो वीर्यं महर्षेर्भावितात्मनः।  
@@ -1037,6 +1236,11 @@ Filled with fear at the prospect of the curse of the Rishi, they kept silent und
 <details><summary>Ganguli</summary>
 
 Gathering in knots they said unto each other, 'Behold the might of penances! Although all of us are angry, we are still unable to look at the Rishi! Great is the energy of the holy Rishi of cleaned soul! Behold also the endurance of the king and his royal spouse!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आयासगॊंडिद्दरू कष्टदिंद अवरु रथवन्नु ऎळॆयुत्तिद्दरु. आदरू अवरल्लि यावुदे विकारवन्नू भृगुनंदननु काणलिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1067,6 +1271,11 @@ Gathering in knots they said unto each other, 'Behold the might of penances! Alt
 <details><summary>Ganguli</summary>
 
 Though worn out with toil and hunger, they are still bearing the car!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अवरिब्बरू निर्विकाररागिरुवुदन्नु नोडि भृगुनंदननु वैश्रवणनंतॆ ऐश्वर्यवन्नु हंचतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1102,6 +1311,11 @@ The son of Bhrigu notwithstanding the misery he caused to Kusika and his queen, 
 "Bhishma continued, 'The perpetuator of Bhrigu's race beholding the king and the queen totally unmoved, began to give away very largely (wealth obtained from the king's treasury) as if he were a second Lord of Treasures. At this act also, king Kusika Showed no mark of dissatisfaction. He did as the Rishi commanded (in the matter of those gifts).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आगलू कूड प्रीतात्मनाद राजनु आज्ञॆयिद्दंतॆये माडिदनु. आग भगवान् मुनिसत्तमनु प्रीतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रापि राजा प्रीतात्मा यथादिष्टमथाकरोत्।  
@@ -1121,6 +1335,11 @@ The son of Bhrigu notwithstanding the misery he caused to Kusika and his queen, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! श्रेष्ठ रथदिंद कॆळगिळिदु अवनु आ दंपतिगळन्नु रथदिंद बिडिसिदनु. अवरन्नु बिडिसि भार्गवनु सुप्रसन्ननागि ब्रह्मनंतॆये स्निग्धगंभीर वाणियल्लि “श्रेष्ठवरवन्नु नीडुत्तेनॆ. केळिको!” ऎंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1178,6 +1397,11 @@ Seeing all this, that illustrious and best of ascetics became delighted. Coming 
 That best of ascetics, moved by affection, softly touched them with his hands whose healing virtues resembled those of nectar itself, O chief of the Bharatas. Then the king answered, 'My wife and I have felt no toil!' Indeed, all their fatigue had been dispelled by the puissance of the Rishi, and hence it was that the king could say so unto the Rishi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! मुनिसत्तमनु स्नेहदिंद तन्न अमृतकल्प कैगळिंद अवर सुकुमार शरीरगळन्नु सवरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुकुमारौ च तौ विद्धौ कराभ्यां मुनिसत्तमः।  
@@ -1203,6 +1427,13 @@ That best of ascetics, moved by affection, softly touched them with his hands wh
 <details><summary>Ganguli</summary>
 
 Delighted with their conduct, the illustrious Chyavana said unto them, 'I have never before spoken an untruth. It must, therefore, be as I have said.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग नृपनु “भार्गव! नमगिब्बरिगू ईग श्रमवॆन्नुवुदे इल्लवागिदॆ. निन्न प्रभावदिंद नाविब्बरू विश्रांतरागिद्देवॆ” ऎंदनु.
+
+आग प्रहृष्टनाद भगवान् च्यवननु अवरिगॆ हेळिदनु: “हिंदॆ नानु हेळिदुदु व्यर्थवागुवुदिल्ल. अदु हागॆये आगुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1234,6 +1465,11 @@ This spot on the banks of the Ganga is very delightful and auspicious. I shall, 
 Tomorrow, O king, thou shalt, returning with thy spouse, behold me even here. Thou shouldst not give way to wrath or grief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! ई गंगातीर प्रदेशवु रमणीयवू शुभवू आगिदॆ. कॆलवु समय इल्लि व्रतपरनागि वासिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रमणीयः समुद्देशो गंगातीरमिदं शुभम्।  
@@ -1253,6 +1489,11 @@ Tomorrow, O king, thou shalt, returning with thy spouse, behold me even here. Th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्र! नराधिप! स्वपुरक्कॆ होगि विश्रांतियन्नु पडॆदुको. पुनः बरुवियंतॆ. भार्यॆयॊंदिगॆ नीनु नाळॆ नन्नन्नु इल्लि नोडुत्तीयॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1286,6 +1527,11 @@ Tomorrow, O king, thou shalt, returning with thy spouse, behold me even here. Th
 The time is come when thou shalt reap a great reward! That which is coveted by thee and which is in thy heart shall verily be accomplished.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कोपगॊळ्ळबेड! निनगॆ श्रेयस्सुंटागलिदॆ. निन्न हृदयदल्लिरुव आकांक्षॆगळु ऎल्लवू नॆरवेरुत्तवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च मन्युस्त्वया कार्यः श्रेयस्ते समुपस्थितम्।  
@@ -1317,6 +1563,13 @@ The time is come when thou shalt reap a great reward! That which is coveted by t
 <details><summary>Ganguli</summary>
 
 Thus addressed by the Rishi, king Kusika, with a delighted heart, replied unto the Rishi in these words of grave import, 'I have cherished no wrath or grief, O highly-blessed one! We have been cleansed and sanctified by thee, O holy one!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद कुशिकनु अंतरात्मदल्लि प्रहृष्टनागि मुनिशार्दूलनिगॆ अर्थवत्ताद ई मातन्नाडिदनु:
+
+“भगवन्! महाभाग! ननगॆ कोपविल्ल. निन्निंद नानु पवित्रनागिद्देनॆ. निन्निंदागि नाविब्बरू नवयौवनवन्नू, सुंदर शरीरवन्नू मत्तु बलवन्नू पडॆदिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1354,6 +1607,11 @@ Thus addressed by the Rishi, king Kusika, with a delighted heart, replied unto t
 We have once more become endued with youth. Behold our bodies have become exceedingly beautiful and possessed of great strength. I do not any longer see those wounds and cicatrices that were caused by thee on our persons with thy goad. Verily, with my spouse, I am in good health.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न चावटिय हॊडॆतदिंद नन्न मत्तु पत्निय शरीरगळ मेलॆ उंटाद गायगळन्नू काणुत्तिल्ल. भार्यॆयॊंदिगॆ नानु स्वस्थचित्तनागिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतोदेन व्रणा ये मे सभार्यस्य त्वया कृताः।  
@@ -1385,6 +1643,11 @@ We have once more become endued with youth. Behold our bodies have become exceed
 I see my goddess become as beautiful in body as an Apsara. Verily, she is endued with as much comeliness and splendour as she had ever been before.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु हिंदॆ नोडिद्दंतॆ ईगलू नन्न ई देवियु अप्सरॆयरंतॆ परम श्रीयिंद कूडिरुवुदन्नु काणुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमां च देवीं पश्यामि वपुषाप्सरसोपमाम्।  
@@ -1414,6 +1677,11 @@ I see my goddess become as beautiful in body as an Apsara. Verily, she is endued
 <details><summary>Ganguli</summary>
 
 All this, O great ascetic, is due to thy grace. Verily, there is nothing astonishing in all this, O holy Rishi of puissance ever unbaffled.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महामुने! भगवन्! सत्यपराक्रम! ई सर्ववू निन्न प्रसाददिंदले प्राप्तवागिवॆ. निन्नल्लि ई शक्तियिरुवुदु आश्चर्यवेनल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1449,6 +1717,11 @@ Thus addressed by the king, Chyavana said unto him, 'Thou shalt, with thy spouse
 His troops and the dancing women and all his subjects, also did the same. Surrounded by them all, king Kusika, blazing with beauty and splendour, entered his city, with a delighted heart, and his praises were hymned by bards and encomiasts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि च्यवननु कुशिकनिगॆ “नराधिप! भार्यॆयॊंदिगॆ इल्लिगॆ बरबेकु” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः प्रत्युवाचैनं कुशिकं च्यवनस्तदा।  
@@ -1474,6 +1747,11 @@ His troops and the dancing women and all his subjects, also did the same. Surrou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि अनुज्ञातनागि राजर्षियु अवनिगॆ नमस्करिसि देवराजनंतॆ कांतियुक्तनागि नगरवन्नु प्रवेशिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1506,6 +1784,11 @@ His troops and the dancing women and all his subjects, also did the same. Surrou
 Having entered his city and performed all his morning rites, he ate with his wife. Endued with great splendour, the monarch then passed the night happily. Each beheld the other to be possessed anew of youth. All their afflictions and pains having ceased, they beheld each other to resemble a celestial. Endued with the spendour they had obtained as a boon from that foremost of Brahmanas, and possessed as they were of forms that were exceedingly comely and beautiful, both of them passed a happy night in their bed. Meanwhile, the spreader of the feats of Bhrigu's race, viz., the Rishi possessed of the wealth of penances, converted, by his Yoga-power, that delightful wood on the bank of the Ganga into a retreat full of wealth of every kind and adorned with every variety of jewels and gems in consequence of which it surpassed in beauty and splendour the very abode of the chief of the celestials."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये पुरोहितरॊंदिगॆ अमात्यरु, सेनापतिगळु, वेश्यॆयरु मत्तु ऎल्ल प्रजॆगळू नगरक्कॆ तॆरळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत एनमुपाजग्मुरमात्याः सपुरोहिताः ।  
@@ -1532,6 +1815,11 @@ Having entered his city and performed all his morning rites, he ate with his wif
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+परम श्रीयिंद प्रज्वलिसुत्तिद्द राजनु हृष्टनागि बंदिगळिंद पूजिसल्पडुत्ता पुरवन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैर्वृतः कुशिको राजा श्रिया परमया ज्वलन्।  
@@ -1551,6 +1839,11 @@ Having entered his city and performed all his morning rites, he ate with his wif
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नगरवन्नु प्रवेशिसि सर्व आह्णिकक्रियॆगळन्नु पूरैसि  भोजनगैदु महीपतियु पत्नियॊडनॆ रात्रियन्नु कळॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1581,6 +1874,11 @@ Having entered his city and performed all his morning rites, he ate with his wif
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शयनमंदिरक्कॆ होद अवरु द्विजवरनु तमगॆ नीडिद श्रीयिंद कूडिद रूपद तम्म शरीरगळु अमररंतॆ वृद्धाप्यविल्लदे नवयौवनदिंद कूडिरुवुदन्नु परस्पर नोडिकॊंडु आनंदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु तौ नवमभिवीक्ष्य यौवनं  
@@ -1605,6 +1903,11 @@ Having entered his city and performed all his morning rites, he ate with his wif
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुकुलकीर्तिवर्धन ऋषि तपोधन च्यवननादरो मनस्संकल्पदिंदले बहुविध रत्नगळिंद विभूषितवाद कण्णुगळिगॆ आनंदवन्नु नीडुत्तिद्द संपद्भरित वनवन्नु सृष्टिसिदनु. अंथह वनवु शतक्रतुविनल्लियू इरलिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाप्यृषिर्भृगुकुलकीर्तिवर्धन-  
@@ -1616,6 +1919,11 @@ Having entered his city and performed all his morning rites, he ate with his wif
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इधर भृगुकुलकी कीर्ति बढ़ानेवाले, तपस्याके धनी महर्षि च्यवनने गंगातटके तपोवनको अपने संकल्पद्वारा नाना प्रकारके रत्नोंसे सुशोभित करके समृद्धिशाली एवं नयनाभिराम बना दिया। वैसा कमनीय कानन इन्द्रपुरी अमरावतीमें भी नहीं था॥७०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि च्यवनकुशिकसंवाद ऎन्नुव ऐवत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "059 संजयका धृतराष्ट्रके पू
 
 संजयका धृतराष्ट्रके पूछनेपर उन्हें श्रीकृष्ण और अर्जुनके अन्तःपुरमें कहे हुए संदेश सुनाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णार्जुनर संदेशवेनॆंदु धृतराष्ट्रनु संजयनन्नु केळलु संजयनु अवनिगॆ अवर संदेशगळन्नु हेळिदुदु (1-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "059 संजयका धृतराष्ट्रके पू
 <details><summary>Ganguli</summary>
 
 Dhritarashtra said, 'Tell me, O thou of great wisdom, what high-souled Vasudeva and Dhananjaya said. I am anxious to hear from thee all about this.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “महाप्राज्ञ! महात्मराद वासुदेव-धनंजयरु एनु हेळिदरॆंबुदन्नु ननगॆ हेळु. अदन्नु केळलु तवकविदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _धृतराष्ट्रने पूछा—_ महाप्राज�
 "Sanjaya said, 'Listen, O king, as I tell thee the state in which I found Krishna and Dhananjaya. I will also, O Bharata, tell thee what those heroes said; O king, with looks bent down and hands joined together, and with senses well restrained, I entered the inner apartments for conferring with those gods among men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! भारत! नानु कृष्ण-धनंजयरन्नु हेगिद्दाग नोडिदॆनॆन्नुवुदन्नू, आ वीररिब्बरू ननगॆ एनु हेळि कळुहिसिद्दारॆन्नुवुदन्नू निनगॆ हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन् यथा दृष्टौ मया कृष्णधनंजयौ।  
@@ -96,6 +111,11 @@ _संजयने कहा—_ भरतवंशी नरेश! सुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कालिन बॆरळुगळन्नु नोडुत्ता, तलॆबागि, कैमुगिदु शुद्धनागि अवरिगॆ हेळलु नानु आ नरदेवर अंतःपुरवन्नु प्रवेशिसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पादाङ्‌गुलीरभिप्रेक्षन् प्रयतोऽहं कृताञ्जलिः ।  
@@ -121,6 +141,11 @@ _संजयने कहा—_ भरतवंशी नरेश! सुन�
 Neither Abhimanyu nor the Twins can repair to that place where are the two Krishnas and Draupadi and lady Satyabhama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णरिब्बरू, कृष्णॆ मत्तु भामिनी सत्यभामॆयरिरुव आ प्रदेशवन्नु अभिमन्युवागली यमळरागली होगलाररु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैवाभिमन्युर्न यमौ तं देशमभियान्ति वै।  
@@ -140,6 +165,11 @@ Neither Abhimanyu nor the Twins can repair to that place where are the two Krish
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इब्बरू हारगळन्नु हाकिकॊंडु, वरवस्त्रगळन्नु धरिसि, दिव्याभरण भूषितरागि, चंदनलेपितरागि, मधुवन्नु सेविसुत्ता कुळितिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +194,11 @@ Neither Abhimanyu nor the Twins can repair to that place where are the two Krish
 <details><summary>Ganguli</summary>
 
 There I beheld those chastisers of foes, exhilarated with Bassia wine, their bodies adorned with garlands of flowers. Attired in excellent robes and adorned with celestial ornaments, they sat on a golden dais, decked with numerous gems, and covered over with carpets of diverse texture and hue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनेक विचित्र रत्नगळिंद कूडिद कांचनद महदासनद मेलॆ, विविध नॆलगंबळिगळन्नु हासिद्दल्लि आ अरिंदमरिब्बरू कुळितुकॊंडिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -196,6 +231,11 @@ There I beheld those chastisers of foes, exhilarated with Bassia wine, their bod
 And I beheld Kesava's feet resting upon Arjuna's lap while those of the high-souled Arjuna rested upon the laps of Krishna and Satyabhama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशवन पादगळु अर्जुनन तॊडॆयमेलिद्दुदन्नु, मत्तु महात्म अर्जुनन पादगळु कृष्णॆ मत्तु सत्यभामॆयर तॊडॆयमेलिरुवुदन्नु नोडिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनोत्सङ्गगौ पादौ केशवस्योपलक्षये ।  
@@ -215,6 +255,11 @@ And I beheld Kesava's feet resting upon Arjuna's lap while those of the high-sou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थनु ननगॆ कांचनद पादपीठवॊंदन्नु तोरिसिदनु. अदन्नु नानु कैयल्लि मुट्टि नॆलद मेलॆ कुळितुकॊंडॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -241,6 +286,11 @@ And I beheld Kesava's feet resting upon Arjuna's lap while those of the high-sou
 Partha then pointed out to me (for a seat) a foot-stool made of gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पादपीठदिंद कालन्नु हिंदॆ तॆगॆदुकॊळ्ळुवाग नानु पार्थन आ पादगळल्लिरुव शुभलक्षण ऊर्ध्वरेखॆगळिरुव तलवन्नु नोडिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊर्ध्वरेखातलौ पादौ पार्थस्य शुभलक्षणौ।  
@@ -264,6 +314,11 @@ Partha then pointed out to me (for a seat) a foot-stool made of gold.
 <details><summary>Ganguli</summary>
 
 Touching it with my hand, I seated myself down on the ground.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+श्यामवर्णद, दॊड्डदेहद, तरुणराद, शालस्कंधदंतॆ ऎत्तरवागिरुव अवरिब्बरू ऒंदे आसनदल्लि कुळितिरुवुदन्नु नोडि ननगॆ महा भयवु आवरिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -293,6 +348,11 @@ And when he withdraw his feet from the foot-stool, I beheld auspicious marks on 
 They seemed to me to be Indra and Vishnu seated together, though Duryodhana of dull sense knoweth it no consequence of his reliance on Drona and Bhishma and on the loud vaunts of Karna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्र-विष्णु इब्बरू सेरिरुवुदु द्रोण, भीष्म मत्तु तन्नन्नु तानु हॊगळिकॊळ्ळुव कर्णनन्नु संश्रयिसिरुव मंदात्मनिगॆ तिळिदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रविष्णुसमावेतौ मन्दात्मा नावबुद्ध्यते ।  
@@ -317,6 +377,11 @@ They seemed to me to be Indra and Vishnu seated together, though Duryodhana of d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ क्षणदल्लि ननगॆ निश्चयवायितु - यार निर्देशनदंतॆ अवरिब्बरु नडॆदुकॊळ्ळुत्तारो यार मनस्सन्नु अवरु सेविसुत्तारो आ धर्मराजन संकल्पदंतॆये आगुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +413,11 @@ They seemed to me to be Indra and Vishnu seated together, though Duryodhana of d
 That very moment, I was convinced that the wishes of Yudhishthira the just, who had those two for obeying his orders, were certain to succeed. Being hospitably entertained with food and drink, and honoured with other courtesies, I conveyed to them thy message, placing my joined hands on my head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अन्न पानगळिंद सत्कृतनागि मत्तु इतर सत्क्रियॆगळिंद सम्मानितनागि तलॆय मेलॆ कैगळन्नु मुगिदु निन्न संदेशवन्नु अवरिगॆ हेळिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्कृतश्चान्नपानाभ्यामासीनो लब्धसत्क्रियः ।  
@@ -371,6 +441,11 @@ That very moment, I was convinced that the wishes of Yudhishthira the just, who 
 <details><summary>Ganguli</summary>
 
 Then Partha, removing Kesava's auspicious foot from his lap, with his hand scarred by the flappings of the bow-string, urged him to speak.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग पार्थनु धनुर्बाणगळन्नु हिडियुव कैयिंद केशवन शुभलक्षणयुत कालन्नु सरिसि, अवनिगॆ मातनाडलु ऒत्तायिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -400,6 +475,13 @@ Then Partha, removing Kesava's auspicious foot from his lap, with his hand scarr
 Sitting up erect like Indra's banner, adorned with every ornament, and resembling Indra himself in energy, Krishna then addressed me. And the words which that best of speakers said were sweet, charming and mild, though awful and alarming to the son of Dhritarashtra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वाभरणभूषित इंद्रवीर्योपम कृष्णनु इंद्रध्वजदंतॆ मेलॆद्दु नन्नन्नु उद्देशिसि हेळिदनु:
+
+आ मातुनाडुववरल्लि श्रेष्ठन मातुगळु दारुणवागिद्दु धार्तराष्ट्ररन्नु काडुवंतिद्दरू, आनंददायकवागिद्दवु, मनसॆळॆयुवंतिद्दवु मत्तु मृदुपूर्वकवागिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रकेतुरिवोत्थाय सर्वाभरणभूषितः ।  
@@ -421,6 +503,11 @@ Sitting up erect like Indra's banner, adorned with every ornament, and resemblin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ मातुगळन्नाडलु अवनोर्वने अर्हनागिद्दनु. अवु शिक्षाक्षर समन्वितवागित्तु. अर्थगर्भितवागित्तु. आदरू कॊनॆयल्लि अदु हृदयवन्नु शोषिसुवंतित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +539,11 @@ Sitting up erect like Indra's banner, adorned with every ornament, and resemblin
 Indeed, the words uttered by Krishna, who alone is fit to speak, were of correct emphasis and accent, and pregnant with meaning, though heart-rending in the end. And Vasudeva said, 'O Sanjaya, say thou these words unto the wise Dhritarashtra and in the hearing of that foremost of the Kurus, Bhishma, and also of Drona, having first saluted at our request, O Suta, all the aged ones and hawing enquired after the welfare of the younger ones, 'Do ye celebrate diverse sacrifices, making presents unto the Brahmanas, and rejoice with your sons and wives, for a great danger threatens ye?
 
 Do ye give away wealth unto deserving persons, beget desirable sons, and do agreeable offices to those that are dear to thee, for king Yudhishthira is eager for victory?' While I was at a distance, Krishna with tears addressing me said, 'That debt, accumulating with time, hath not yet been paid off by me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “संजय! मनीषि धृतराष्ट्रनिगॆ ई मातुगळन्नु हेळु. कुरुमुख्यरिगू केळिसु मत्तु द्रोणनिगू केळिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -500,6 +592,11 @@ _भगवान् श्रीकृष्णने कहा—_ संजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विप्ररिगॆ विपुल दक्षिणॆगळन्नित्तु यज्ञगळन्नु याजिसिरि. हॆंडति मक्कळॊंदिगॆ आनंदिसिकॊळ्ळि. महाभयवु बंदॊदगिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यजध्वं विविधैर्यज्ञैर्विप्रेभ्यो दत्त दक्षिणाः।  
@@ -520,6 +617,11 @@ _भगवान् श्रीकृष्णने कहा—_ संजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संपत्तन्नु पात्ररल्लि हंचि. बेकाद सुतरन्नु पडॆयिरि. प्रियरॊडनॆ प्रीतियिंद नडॆदुकॊळ्ळि. एकॆंदरॆ राजा युधिष्ठिरनु जयक्कॆ कातरनागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थांस्त्यजत पात्रेभ्यः सुतान् प्राप्नुत कामजान्।  
@@ -539,6 +641,11 @@ _भगवान् श्रीकृष्णने कहा—_ संजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु दूरदल्लिरुवाग कृष्णॆयु “गोविंद!” ऎंदु शोकदिंद कूगि करॆदिद्दुदर, यार कार्मुकवु तेजोमय, दुराधर्ष गांडीववो आ सव्यसाचि – नन्न ऎरडनॆयवनॊडनॆ नीवेनु वैर साधिसिद्दीरो अवुगळ ऋणवु बॆळॆदु नन्न हृदयवन्नु आवरिसिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -595,6 +702,11 @@ Ye have provoked hostilities with that Savyasachin, who hath for his bow the inv
 Who, even if he were Purandara himself, would challenge Partha having me for his help-mate, unless, of course, his span of life were full?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ननगॆ ऎरडनॆयवनाद पार्थनन्नु यारुताने - अवनु साक्षात् पुरंदरने आगिद्दरू - अवन कालवु मुगिदिल्लवागिद्दरॆ ऎदुरिसलु बयसुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मद्‌द्वितीयं पुनः पार्थं कः प्रार्थयितुमिच्छति।  
@@ -618,6 +730,11 @@ Who, even if he were Purandara himself, would challenge Partha having me for his
 <details><summary>Ganguli</summary>
 
 He that is capable of vanquishing Arjuna in battle is, indeed, able to uphold the Earth with his two arms, to consume all created things in anger and hurl the celestials from Heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननन्नु समरदल्लि यारु गॆल्लुत्तानो अवनु ऎरडू बाहुगळिंद भूमियन्नु ऎत्ति हिडियबहुदु, कृद्धनागि ई प्रजॆगळन्नु सुट्टुबिडबल्लनु, मत्तु देवतॆगळॊंदिगॆ दिवियन्नु कॆळगॆ बीळिसियानु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -651,6 +768,11 @@ He that is capable of vanquishing Arjuna in battle is, indeed, able to uphold th
 Among the celestials, Asuras, and men, among Yakshas, Gandharvas, and Nagas, I do not find the person that can encounter Arjuna in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि पांडवनॊंदिगॆ युद्धमाडि ऎदुरिसुववनन्नु देवासुरमनुष्यरल्लि, यक्ष-गंधर्व-नागरल्लि नानु काणलारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवासुरमनुष्येषु यक्षगन्धर्वभोगिषु ।  
@@ -674,6 +796,11 @@ Among the celestials, Asuras, and men, among Yakshas, Gandharvas, and Nagas, I d
 <details><summary>Ganguli</summary>
 
 That wonderful story which is heard of an encounter in the city of Virata between a single person on one side and innumerable warriors on the other, is sufficient proof of this.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विराटनगरदल्लि नडॆद महा अद्भुतद कुरितु एनु केळिद्देवो - ओर्वने बहुयोधरन्नु ऎदुरिसिदुदु - अदे इदक्कॆ निदर्शनवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -701,6 +828,11 @@ That wonderful story which is heard of an encounter in the city of Virata betwee
 That ye all fled in all directions being routed in the city of Virata by that son of Pandu singly, is sufficient proof of this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विराटनगरदल्लि पांडुपुत्रनॊब्बनिंदले ऎदुरिसल्पट्टाग, भग्नरागि दिक्कुगळल्लि पलायन माडिदुदे अदक्कॆ निदर्शनवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकेन पाण्डुपुत्रेण विराटनगरे यदा।  
@@ -724,6 +856,11 @@ That ye all fled in all directions being routed in the city of Virata by that so
 <details><summary>Ganguli</summary>
 
 Might, prowess, energy, speed, lightness of hand, indefatiguableness, and patience are not to be found in any one else save Partha.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थनल्लिरुव बल, वीर्य, तेजस्सु, शीघ्रतॆ, कैचळक, आयासगॊळ्ळदिरुविकॆ, मत्तु धैर्यवु बेरॆ यारल्लियू इद्दुदु गॊत्तिल्ल.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -756,6 +893,11 @@ Might, prowess, energy, speed, lightness of hand, indefatiguableness, and patien
 Thus spoke Hrishikesa cheering up Partha by his words and roaring like rain-charged clouds in the firmament.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “हीगॆ गगनदल्लि पाकशासननु मळॆसुरिसुवाग केळिबरुव गुडुगिन ध्वनियल्लि पार्थनन्नु उत्तेजिसुव ई मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्यब्रवीद्‌धृषीकेशः पार्थमुद्धर्षयन् गिरा ।  
@@ -781,6 +923,11 @@ Thus spoke Hrishikesa cheering up Partha by his words and roaring like rain-char
 Having heard these words of Kesava, the diadem-decked Arjuna, of white steeds, also spoke to the same effect.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशवन मातुगळन्नु केळि श्वेतवाहन किरीटि अर्जुननु आ लोमहर्षण महामातन्नु आडिदनु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केशवस्य वचः श्रुत्वा किरीटी श्वेतवाहनः।  
@@ -790,6 +937,11 @@ Having heard these words of Kesava, the diadem-decked Arjuna, of white steeds, a
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भगवान् श्रीकृष्णका वचन सुनकर किरीटधारी श्वेतवाहन अर्जुनने भी उसी रोमांचकारी महावाक्यको दुहरा दिया॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि यानसंधि पर्वदल्लि श्रीकृष्णवाक्यकथनदल्लि ऐवत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "035 ब्रह्माजीके द्वारा ब्र
 
 ब्रह्माजीके द्वारा ब्राह्मणोंकी महत्ताका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्रह्मगीतॆयन्नु हेळि भीष्मनु ब्राह्मणरन्नु प्रशंसिसिदुदु (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "035 ब्रह्माजीके द्वारा ब्र
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'O blessed king, Brahmana, by birth alone, becomes an object of adoration with all creatures and are entitled, as guests, to eat the first portion of all cooked food. From them flow all the great objects of life (viz., Righteousness and Wealth and Pleasure and Emancipation). They are the friends of all creatures in the universe. They are again the mouths of the deities (for food poured into their mouths is eaten by the deities).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “जन्मदिंदले ब्राह्मणनु महाभागनागि हुट्टुत्तानॆ. सर्वभूतगळिगू वंदनीयनू, श्रेष्ठ अतिथियू मत्तु अग्र भोजनक्कॆ अर्हनू आगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! पूजितराद सुहृदयि ब्राह्मणरु सुमनोमुखरागि नम्मन्नु मंगल मातुगळिंद युक्तरागि अनुग्रहिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -93,6 +108,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>Ganguli</summary>
 
 Worshipped with reverence, they wish us prosperity by uttering words fraught with auspiciousness. Disregarded by our foes, let them be enraged with these, and let them wish evil unto those detractors of theirs, uttering words fraught with severe curses. In this connection, persons conversant with ancient history repeat the following verses sung of old respecting how in ancient times the Creator, after having created the Brahmanas, ordained their duties.--A Brahmana should never do anything else than what has been ordained for him. Protected, they should protect others.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पूजिसल्पडद ब्राह्मणरु नम्मन्नु शत्रुगळॆंदु भाविसि दारुण मातुगळिंद युक्तरागि विनाशगॊळिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -133,6 +153,15 @@ Worshipped with reverence, they wish us prosperity by uttering words fraught wit
 By conducting themselves in this way, they are sure to attain to what is mightily advantageous for them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदर कुरितु पुराणगळन्नु तिळिदवरु ब्रह्मगीतॆयन्नु हाडुत्तारॆ. धाता ब्रह्मनु यथापूर्ववागि[^bmr_13_035_35_1] द्विजातियवरन्नु सृष्टिसि अवरिगॆ हेळिदनु:
+
+[^bmr_13_035_35_1]: अवरवर हिंदिन कर्मगळिगॆ अनुसारवागि (भारत दर्शन).
+
+“यथाविधियागि ब्रह्मवन्नु रक्षिसि. रक्षिसिद ब्रह्मदिंद श्रेयस्सन्नु पडॆदु शोभिसुविरि. इदक्किंतलू श्रेष्ठवाद कर्मवु बेरॆ यावुदू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र गाथाः पुरागीताः कीर्तयन्ति पुराविदः।  
@@ -162,6 +191,11 @@ By conducting themselves in this way, they are sure to attain to what is mightil
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई कर्मवन्नु माडुवुदरिंद स्वयं निमगॆ ब्राह्मी संपत्तु प्राप्तवागुत्तदॆ. सर्वभूतगळ प्रमाणवू प्रग्रहिगळू आगुविरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वमेव कुर्वतां कर्म श्रीर्वो ब्राह्मी भविष्यति।  
@@ -190,6 +224,11 @@ By conducting themselves in this way, they are sure to attain to what is mightil
 <details><summary>Ganguli</summary>
 
 By doing those acts that are ordained for them, they are sure to obtain Brahma-prosperity. Ye shall become the exemplars of all creatures, and reins for restraining them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु शूद्र कर्मवन्नु माडबारदु. शूद्रकर्मगळन्नु माडुवुदरिंद धर्मवु भ्रष्टवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -224,6 +263,11 @@ A Brahmana possessed of learning should never do that which is laid down for the
 By Vedic study he is sure to obtain prosperity and intelligence and energy and puissance competent to scorch all things, as also glory of the most exalted kind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वाध्यायदिंदले अवनु श्री, बुद्धि, तेजस्सु, विभूति, प्रताप, मत्तु विमल महात्मॆयन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रीश्च बुद्धिश्च तेजश्च विभूतिश्च प्रतापिनी।  
@@ -248,6 +292,11 @@ By Vedic study he is sure to obtain prosperity and intelligence and energy and p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आहवनीयाग्नियल्लि आहुतियन्नित्तु अवरु महाभाग्यदल्लि प्रतिष्ठितरागुत्तारॆ. ब्राह्म्यदिंद कल्पितवाद श्रीयिंद सत्पात्रराद अवरु ऎल्ल प्रजॆगळिगिंत मॊदलु भोजन माडलु अधिकारवुळ्ळवरागुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -285,6 +334,11 @@ By Vedic study he is sure to obtain prosperity and intelligence and energy and p
 By offering oblations of clarified butter unto the deities, the Brahmanas attain to high blessedness and become worthy of taking the precedence of even children in the matter of all kinds of cooked food, and endued with Brahma-prosperity. Endued with faith that is fraught with compassion towards all creatures, and devoted to self-restraint and the study of the Vedas, ye shall attain to the fruition of all your wishes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारिगू द्रोहवन्नॆसगदे परम श्रद्धॆयिंद अलुब्धरागि इंद्रिय संयम मत्तु स्वाध्यायनिरतरागि सर्वकामनॆगळन्नू पडॆदुकॊळ्ळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रद्धया परया युक्ता ह्यनभिद्रोहलब्धया।  
@@ -308,6 +362,11 @@ By offering oblations of clarified butter unto the deities, the Brahmanas attain
 <details><summary>Ganguli</summary>
 
 Whatever things exist in the world of men, whatever things occur in the region of the deities, can all be achieved acquired with the aid of penances and knowledge and the observance of vows and restraints. I have thus recited to thee, O sinless one, the verses that were sung by Brahma himself. Endued with supreme intelligence and wisdom, the Creator himself ordained this, through compassion for the Brahmanas. The puissance of those among them that are devoted to penances is equal to the might of kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्य लोकदल्लि अथवा देवलोकदल्लि यावुदादरू दुर्लभवादुदिद्दरॆ अवॆल्लवन्नू तपस्सु, ज्ञान मत्तु विनयगळिंद पडॆदुकॊळ्ळलु साध्य.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -361,6 +420,11 @@ Some there are amongst them whose touch resembles that of snakes of virulent poi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! इदु विप्रर मेलिन अनुकंपदिंद धीमत ब्रह्मनु हेळिदुदु. ई ब्रह्मगीतॆयन्नु नानु निनगॆ हेळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवं ब्रह्मगीतास्ते समाख्याता मयानघ।  
@@ -384,6 +448,11 @@ Some there are amongst them whose touch resembles that of snakes of virulent poi
 <details><summary>Ganguli</summary>
 
 Some amongst them are capable of compassing by speech alone the destruction of those that are opposed to them; and some are competent to destroy by a glance only of their eyes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नु तपस्वी राजर बलक्किंत ब्राह्मणर बलवु हॆच्चॆंबुदु नन्न मत. अवरु दुरासदरु. प्रचंडरु. वेगशालिगळु मत्तु शीघ्रकारिगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -410,6 +479,11 @@ Some amongst them are capable of compassing by speech alone the destruction of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरल्लि कॆलवरु सिंहद शक्तियन्नु पडॆदिद्दरॆ इन्नु कॆलवरु हुलिय शक्तियन्नु पडॆदिरुत्तारॆ. वराहद शक्तियु कॆलवरिगिद्दरॆ कॆलवरिगॆ आनॆगळ शक्तियिरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -442,6 +516,11 @@ Some amongst them are capable of compassing by speech alone the destruction of t
 Some, amongst them, as already said, are like snakes of virulent poison, and some of them are possessed of very mild dispositions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु हत्तियंतॆ मृदुवागिद्दरॆ अन्यरु मॊसळॆयंतॆ कठोरस्पर्शरागिरुत्तारॆ. कॆलवरु शापदिंद मत्तु इन्नु कॆलवरु नोटदिंदले नाशमाडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्पस्पर्शसमाः केचित् तथान्ये मकरस्पृशः।  
@@ -465,6 +544,11 @@ Some, amongst them, as already said, are like snakes of virulent poison, and som
 <details><summary>Ganguli</summary>
 
 The dispositions, O Yudhisthira, of the Brahmanas, are of diverse kinds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! कॆलवरु हाविन विषदंतिद्दरॆ इन्नु कॆलवरु मंदस्वभावदवरागिरुत्तारॆ. ब्राह्मणर व्यवहारगळु विविधतरनागिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -492,6 +576,11 @@ The dispositions, O Yudhisthira, of the Brahmanas, are of diverse kinds.
 <details><summary>Ganguli</summary>
 
 The Mekalas, the Dravidas, the Lathas, the Paundras, the Konwasiras, the Saundikas, the Daradas, the Darvas, the Chauras, the Savaras, the Varvaras, the Kiratas, the Yavanas, and numerous other tribes of Kshatriyas, have become degraded into the status of Sudras through the wrath of Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणर दर्शन माडदे क्षत्रिय कुलदल्लि हुट्टिद मेकलरु, द्रमिडरु, काशरु, पौंड्ररु, कोल्लगिररु, शौंडिकरु, दरदरु, दर्वरु, चौररु, शबररु, बर्बररु, किरातरु मत्तु यवनरु शूद्रत्ववन्नु हॊंदिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -534,6 +623,11 @@ The Mekalas, the Dravidas, the Lathas, the Paundras, the Konwasiras, the Saundik
 In consequence of having disregarded the Brahmanas, the Asuras have been obliged to take refuge in the depths of the ocean. Through the grace of the Brahmanas, the deities have become denizens of the happy regions of Heaven. The element of space or ether is incapable of being touched. The Himavat mountains are incapable of being moved from their site.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणर तिरस्कारदिंद असुररु समुद्रदल्लि अडगबेकायितु. ब्राह्मणर प्रसाददिंद देवतॆगळु स्वर्गनिवासिगळादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणानां परिभवादसुराः सलिलेशयाः ।  
@@ -563,6 +657,11 @@ Do thou always worship them with gifts and obedient services: if, indeed, thou w
 (Anusasana Parva Continued in Volume XI)
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आकाशवन्नु मुट्टुवुदु अशक्य. हिमवत्पर्वतवन्नु अल्लाडिसलु अशक्य. सेतुवॆयन्नु कट्टि गंगॆयन्नु तडॆयुवुदु अशक्य. हागॆये भुवियल्लि ब्राह्मणरन्नु जयिसुवुदु अशक्य.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशक्यं स्प्रष्टुमाकाशमचाल्यो हिमवान् गिरिः।  
@@ -588,6 +687,11 @@ Do thou always worship them with gifts and obedient services: if, indeed, thou w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणविरोधदिंद वसुंधरॆयन्नु आळलु शक्यविल्ल. महात्म ब्राह्मणरु देवतॆगळिगू देवतॆगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -615,6 +719,11 @@ Do thou always worship them with gifts and obedient services: if, indeed, thou w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई सागरमेखल महियन्नु भोगिसलु इच्छिसुवॆयादरॆ सततवू दान मत्तु परिचर्यगळिंद ब्राह्मणरन्नु पूजिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् पूजयस्व सततं दानेन परिचर्यया।  
@@ -635,6 +744,11 @@ Do thou always worship them with gifts and obedient services: if, indeed, thou w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! दानवन्नु प्रतिग्रहिसुवुदरिंद विप्रर तेजस्सु कुंदुत्तदॆ. अनघ! आदुदरिंद दानवन्नु स्वीकरिसलु इच्छिसद ब्राह्मणरिंद निन्नन्नु रक्षिसिकॊळ्ळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिग्रहेण तेजो हि विप्राणां शाम्यतेऽनघ।  
@@ -644,6 +758,11 @@ Do thou always worship them with gifts and obedient services: if, indeed, thou w
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 निष्पाप नरेश! दान लेनेसे ब्राह्मणोंका तेज शान्त हो जाता है; इसलिये जो दान नहीं लेना चाहते उन ब्राह्मणोंसे तुम्हें अपने कुलकी रक्षा करनी चाहिये॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि ब्राह्मणप्रशंसा ऎन्नुव मूवत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

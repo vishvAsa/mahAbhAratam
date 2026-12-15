@@ -14,6 +14,11 @@ title_full = "022 माताके लिये पाण्डवोंकी
 
 माताके लिये पाण्डवोंकी चिन्ता, युधिष्ठिरकी वनमें जानेकी इच्छा, सहदेव और द्रौपदीका साथ जानेका उत्साह तथा रनिवास और सेनासहित युधिष्ठिरका वनको प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवर शोक (1-8). पांडवरु धृतराष्ट्रन आश्रमक्कॆ हॊरटिदुदु (9-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "022 माताके लिये पाण्डवोंकी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ आ मातृनंदन पुरुषव्याघ्र वीर पांडवरु तायियन्नु स्मरिसिकॊंडु बहळ दुःखितरादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -51,6 +61,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ राजकार्यगळल्लि नित्यवू आसक्तियन्निट्टुकॊंडिद्द अवरु राज्यद ऎल्ल राजकार्यगळन्नु माडुत्तिरलिल्ल.
+
+शोकदिंद आविष्टरागिरुवरो ऎन्नुवंतॆ यावुदरिंदलू अवरु संतोषगॊळ्ळुत्तिरलिल्ल. संभाषणॆगळल्लि कूड इतररन्नु गौरविसुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये राजकार्येषु पुरा व्यासक्ता नित्यशोऽभवन्।  
@@ -72,6 +89,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्धर्षरू सागरदंतॆ गंभीररू आगिद्द आ वीररु शोकदिंद पीडितरागि बुद्धियन्ने कळॆदुकॊंडिरुवरो ऎन्नुवंतॆ तोरुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -98,6 +120,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Verily, the citizens, including those of even nonage meeting together, asked one another these questions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जननियन्नु स्मरिसिकॊळ्ळुत्ता आ कुरुनंदनरु चिंतिसुत्तिद्दरु: “कृशळाद पृथॆयु आ वृद्ध दंपतिगळ सेवॆयन्नु हेगॆ ताने माडबल्लळु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अचिन्तयंश्च जननीं ततस्ते पाण्डुनन्दनाः।  
@@ -117,6 +144,11 @@ Verily, the citizens, including those of even nonage meeting together, asked one
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्ररन्नु कळॆदुकॊंडु निराश्रयनाद आ महीपालनु पत्निय सहित एकांगियागि आ क्रूर मृगगळिरुव वनदल्लि हेगॆ वासिसुत्तिद्दानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -143,6 +175,11 @@ Verily, the citizens, including those of even nonage meeting together, asked one
 The Pandavas also, exceedingly afflicted with grief, sorrowed for their old mother, and could not live in their city long, Thinking also of their old sire, the king, who had lost all his children, and the highly blessed Gandhari, and Vidura of great intelligence, they failed to enjoy peace of mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बांधवरन्नु कळॆदुकॊंड आ देवी महाभागॆ गांधारियू कूड निर्जन वनदल्लि हेगॆ ताने आ वृद्ध पतियन्नु अनुसरिसि होगुत्तिद्दाळॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा च देवी महाभागा गान्धारी हतबान्धवा।  
@@ -162,6 +199,11 @@ The Pandavas also, exceedingly afflicted with grief, sorrowed for their old moth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अवर कुरितु मातनाडिकॊळ्ळुत्तिरुवाग उत्सुकतॆयिंद धृतराष्ट्रनन्नु नोडलु होगुव मनस्सुमाडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -183,6 +225,11 @@ The Pandavas also, exceedingly afflicted with grief, sorrowed for their old moth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सहदेवनादरो राजनिगॆ बग्गि नमस्करिसि हेळिदनु: “अय्या! नीनु अरण्यक्कॆ होगलु बयसिदुदन्नु कंडु ननगॆ संतोषवागुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवस्तु राजानं प्रणिपत्येदमब्रवीत् ।  
@@ -202,6 +249,11 @@ The Pandavas also, exceedingly afflicted with grief, sorrowed for their old moth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न मेलिन गौरवदिंदागि नाने इदन्नु प्रस्ताविसलु शक्यनागिरलिल्ल. राजेंद्र! आदरॆ अदृष्टवशात् वनक्कॆ होगुव विचारवन्नु नीने प्रस्ताविसिरुवॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +277,11 @@ The Pandavas also, exceedingly afflicted with grief, sorrowed for their old moth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तपस्विनियंतॆ जीविसुत्तिरुव, जटाधारि, तापसी, कुश-काशगळ आसन-हासिगॆगळिंद गायगॊंडिरुव आ वृद्ध कुंतियन्नु नानु नोडबल्लॆनॆंदरॆ अदॊंदु अदृष्टवे सरि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्‌या द्रक्ष्यामि तां कुन्तीं  
@@ -247,6 +304,11 @@ The Pandavas also, exceedingly afflicted with grief, sorrowed for their old moth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रासाद-उप्परिगॆगळल्लिये अत्यंत सुखभागिनियागि बॆळॆदु ईग बळलिरुव मत्तु अत्यंत दुःखितळागिरुव आ जननियन्नु नानु यावाग काणुत्तेनॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रासादहर्म्यसंवृद्धामत्यन्तसुखभागिनीम् ।  
@@ -266,6 +328,11 @@ The Pandavas also, exceedingly afflicted with grief, sorrowed for their old moth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! राजसुतॆ कुंतियु असुखियागि जीविसुत्तिद्दाळॆ ऎंदरॆ मनुष्यर स्थितिगतिगळु अनित्यवादवुगळु ऎंदल्लवे?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -287,6 +354,11 @@ The Pandavas also, exceedingly afflicted with grief, sorrowed for their old moth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सहदेवन मातन्नु केळि स्त्रीयरल्लिये श्रेष्ठळाद देवी द्रौपदियु राजनिगॆ नमस्करिसि हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेववचः श्रुत्वा द्रौपदी योषितां वरा।  
@@ -307,6 +379,11 @@ The Pandavas also, exceedingly afflicted with grief, sorrowed for their old moth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नराधिप! आ देवी पृथॆयन्नु ऎंदु नोडुत्तेनॆ? अवळु जीवितळागिरुवळल्लवे? अवळु जीवंतळागिद्दरॆ ननगॆ तुंबा संतोषवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कदा द्रक्ष्यामि तां देवीं यदि जीवति सा पृथा।  
@@ -326,6 +403,11 @@ The Pandavas also, exceedingly afflicted with grief, sorrowed for their old moth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न बुद्धियु नित्यवू हीगॆये इरलि! निन्न मनस्सु धर्मदल्लिये रमिसलि! राजेंद्र! इंदु नीनु नमगॆ श्रेयस्सिगॆ भागिगळन्नागि माडुत्तिरुवॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -352,6 +434,11 @@ The Pandavas also, exceedingly afflicted with grief, sorrowed for their old moth
 They had no pleasure in sovereignty, nor in women, nor in the study of the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कुंति, गांधारि मत्तु मावनन्नु काणलु कातररागि ई ऎल्ल सॊसॆयंदिरू तुदिगाल मेलॆ निंतिद्दारॆंदु तिळि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्रपादस्थितं चेमं विद्धि राजन् वधूजनम्।  
@@ -371,6 +458,11 @@ They had no pleasure in sovereignty, nor in women, nor in the study of the Vedas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! देवी पांचालियु हीगॆ हेळलु नृपनु सेनाध्यक्षरॆल्लरन्नु करॆदु हीगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -392,6 +484,11 @@ They had no pleasure in sovereignty, nor in women, nor in the study of the Vedas
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“रथ-कुंजरगळिंद समृद्धवाद नन्न सेनॆयन्नु हॊरडिसि! वनदल्लिरुव महीपति धृतराष्ट्रनन्नु नोडलु बयसुत्तेनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्यातयत मे सेनां प्रभूतरथकुञ्जराम्।  
@@ -411,6 +508,11 @@ They had no pleasure in sovereignty, nor in women, nor in the study of the Vedas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्त्री-अध्यक्षरिगॆ राजनु हेळिदनु: “सहस्रारु विविध वाहनगळन्नू पल्लक्किगळॆल्लवन्नू सज्जुगॊळिसिरि!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -435,6 +537,11 @@ They had no pleasure in sovereignty, nor in women, nor in the study of the Vedas
 <details><summary>Ganguli</summary>
 
 Despair penetrated their souls as they thought of the old king and as they repeatedly reflected on that terrible slaughter of kinsmen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बंडिगळु, अंगडिगळु, शिल्पिगळु मत्तु कोशपालरु कुरुक्षेत्रदल्लिरुव आश्रमक्कॆ हॊरडलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -462,6 +569,11 @@ Despair penetrated their souls as they thought of the old king and as they repea
 Indeed, thinking of the slaughter of the youthful Abhimanyu on the field of battle, of the mighty-armed Karna who never retreated from the fray, of the sons of Draupadi, and of other friends of theirs, those heroes became exceedingly cheerless. They failed to obtain peace or mind upon repeatedly reflecting that the Earth had become divested of both her heroes and her wealth. Draupadi had lost all her children, and the beautiful Subhadra also had become childless. They too were of cheerless hearts and grieved exceedingly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिवनन्नु नोडलु बयसुव पौरजनरू कूड ऎल्ल सुविधगळॊंदिगॆ सुरक्षितरागि हॊरडलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्च पौरजनः कश्चिद् द्रष्टुमिच्छति पार्थिवम्।  
@@ -481,6 +593,11 @@ Indeed, thinking of the slaughter of the youthful Abhimanyu on the field of batt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अडिगॆगॆ बेकाद वस्तुगळन्नू, ऎल्ल विधद भक्ष्य-भोज्यगळॆल्लवन्नू नन्न बंडिगळल्लि तुंबिकॊंडु अडुगॆ माडुववरू हॊरडिरि!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -502,6 +619,11 @@ Indeed, thinking of the slaughter of the youthful Abhimanyu on the field of batt
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तडॆमाडदे नाळॆये बॆळिग्गॆ हॊरडुवंतॆ घोषिसिरि! मार्गदल्लि विविध शिबिरगळन्नू इंदे निर्मिसिरि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रयाणं घुष्यतां चैव श्वोभूत इति मा चिरम्।  
@@ -521,6 +643,11 @@ Indeed, thinking of the slaughter of the youthful Abhimanyu on the field of batt
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आज्ञापिसि राजा पांडवनु सहोदररॊंदिगॆ स्त्रीयरु मक्कळन्नु मुंदिट्टुकॊंडु मरुदिन बॆळगागुत्तले हॊरटनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -547,6 +674,11 @@ Indeed, thinking of the slaughter of the youthful Abhimanyu on the field of batt
 Beholding, however, the son of Virata's daughter, viz., thy sire Parikshit, thy grandsires somehow held their life-breaths.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरदिंद हॊरटु ऐदु दिनगळु अल्लिये कायुत्तिद्दु ऎल्लरू बंदु सेरिदनंतर नृपतियु वनद कडॆ प्रयाणबॆळॆसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स बहिर्दिवसानेव जनौघं परिपालयन्।  
@@ -556,6 +688,11 @@ Beholding, however, the son of Virata's daughter, viz., thy sire Parikshit, thy 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 बाहर जाकर पुरवासी मनुष्योंकी प्रतीक्षा करते हुए वे पाँच दिनोंतक एक ही स्थानपर टिके रहे। फिर सबको साथ लेकर वनमें गये॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि आश्रमवासिकपर्वदल्लि आश्रमवासपर्वदल्लि युधिष्ठिरयात्रा ऎन्नुव इप्पत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

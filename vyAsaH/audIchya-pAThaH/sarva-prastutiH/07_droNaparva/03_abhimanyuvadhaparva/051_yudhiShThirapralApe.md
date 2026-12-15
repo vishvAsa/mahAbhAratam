@@ -14,6 +14,11 @@ title_full = "051 युधिष्ठिरका विलाप"
 
 युधिष्ठिरका विलाप
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिर विलाप (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "051 युधिष्ठिरका विलाप"
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'After the slaughter of that hero, that leader of car-divisions, viz., the son of Subhadra, the Pandava warriors, leaving their cars and putting off their armour, and throwing aside their Lows, sat, surrounding king Yudhishthira.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “आ रथयूथप वीर सौभद्रनु हतनागलु ऎल्लरू रथदिंद कॆळगिळिदु, धनुस्सुगळन्नु कॆळगिट्टु, राजा युधिष्ठिरनन्नु सुत्तुवरॆदु कुळितुकॊंडरु. सौभद्रन कुरिते चिंतिसुत्ता अवरु मनस्सुगळन्नु कळॆदुकॊंडिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _संजय कहते हैं—_ राजन्! महापराक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग राजा युधिष्ठिरनु तम्मन मग महारथ वीर अभिमन्युवु हतनादुदक्कॆ तुंबा दुःखितनागि विलपिसिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -93,6 +108,11 @@ _संजय कहते हैं—_ राजन्! महापराक�
 <details><summary>Ganguli</summary>
 
 And they were brooding over that grief of theirs, their hearts fixed upon the (deceased) Abhimanyu. Indeed, upon the fall of that heroic nephew of his, viz., the mighty car-warrior Abhimanyu, king Yudhishthira, overwhelmed with grief, indulged in (these) lamentations: 'Alas, Abhimanyu, from desire of achieving my good, pierced the array formed by Drona and teeming with his soldiers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ननगॆ प्रियवादुदन्नु माडलु बयसि ऒडॆयलु असाध्यवाद द्रोणन सेनॆगळ व्यूहवन्नु भेदिसि इवनु गोवुगळ मध्यॆ सिंहदंतॆ प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -139,6 +159,11 @@ And they were brooding over that grief of theirs, their hearts fixed upon the (d
 Encountering him in battle, mighty bowmen endued with great courage, accomplished in weapons and incapable of being easily defeated in battle, were routed and forced to retreat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई शूरनु रणदल्लि ऎदुरागि बंद महेष्वास कृतास्त्र युद्ध दुर्मदरन्नु प्रभग्नरन्नागिसि हिम्मॆट्टुवंतॆ माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (विक्रीडितं रणे तेन निघ्नता वै परान् वरान्।)  
@@ -173,6 +198,13 @@ Encountering him in battle, mighty bowmen endued with great courage, accomplishe
 Encountering our implacable foe Duhsasana in battle, he with his arrows, caused that warrior to fly away from the field, deprived of his senses. Alas, the heroic son of Arjuna, having crossed the vast sea of Drona's army, was ultimately obliged to become a guest of Yama's abode, upon encountering the son of Duhsasana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नम्म अत्यंत शत्रुवाद दुःशासननु युद्धदल्लि ऎदुरागलु अवनन्नु क्षिप्रवागि शरगळिंद मूर्छितनन्नागि माडि विमुखनन्नागि माडिदनु.
+
+आ वीर कार्ष्णियु द्रोणन सेनॆयॆंब दुस्तर महासागरवन्नु दाटि दौःशासनियिंद वैवस्वत पुरक्कॆ कळुहिसल्पट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्यन्तशत्रुरस्माकं येन दुःशासनः शरैः।  
@@ -200,6 +232,11 @@ Encountering our implacable foe Duhsasana in battle, he with his arrows, caused 
 When Abhimanyu is slain, how shall I cast my eyes on Arjuna and also the blessed Subhadra deprived of her favourite son?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सौभद्रनु निहतनाद विषयवन्नु कौंतेय अर्जुननिगॆ अथवा प्रिय पुत्रनन्नु काणद महाभागॆ सुभद्रॆगॆ हेगॆ ताने हेळलि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं द्रक्ष्यामि कौन्तेयं सौभद्रे निहतेऽर्जुनम्।  
@@ -223,6 +260,11 @@ When Abhimanyu is slain, how shall I cast my eyes on Arjuna and also the blessed
 <details><summary>Ganguli</summary>
 
 What senseless, disjointed, and improper words shall we have to say today unto Hrishikesa and Dhananjaya!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु नावु हृषीकेश-धनंजयरिगॆ याव अश्लिष्ट असमंजस, अप्रिय मातुगळन्नु हेळबल्लॆवु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -261,6 +303,11 @@ What senseless, disjointed, and improper words shall we have to say today unto H
 Desirous of achieving what is good, and expectant of victory, it is I who have done this great evil unto Subhadra and Kesava and Arjuna. He that is covetous never beholdth his faults. Covetousness spring from folly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ननगिष्टवाद जयवन्नु बयसि नाने सुभद्रॆगू, केशवार्जुनरिगू अप्रियवाद ई कृत्यवन्नॆसगिद्देनॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमेव सुभद्रायाः केशवार्जुनयोरपि ।  
@@ -280,6 +327,11 @@ Desirous of achieving what is good, and expectant of victory, it is I who have d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लुब्धनादवनिगॆ अवन दोषगळु काणुवुदिल्ल. मोहदिंद लोभवु उंटागुत्तदॆ. मधुवन्नु अरसुववरु अवर मुंदिरुव प्रपातवन्नु काणुवुदिल्ल. नानू अवरंतॆये!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -312,6 +364,11 @@ Desirous of achieving what is good, and expectant of victory, it is I who have d
 Collectors of honey see not the fall that is before them; I am even like them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारिगॆ भोजन, वाहन, हासिगॆगळन्नू भूषणगळन्नू इत्तु पुरस्करिसबेकागित्तो आ नम्म बालकनन्नु युद्धदल्लि मुंदॆ कळुहिसिदॆनल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो हि भोज्ये पुरस्कार्यो यानेषु शयनेषु च।  
@@ -335,6 +392,11 @@ Collectors of honey see not the fall that is before them; I am even like them.
 <details><summary>Ganguli</summary>
 
 He who was only a child, he who should have been provided with (good) food, with vehicles, with beds, with ornaments, alas, even he was placed by us in the van of battle. How could good come to a child of tender years, unskilled in battle, in such a situation of great danger. Like a horse on proud mettle, he sacrificed himself instead of refusing to do the bidding of his master. Alas, we also shall today lay ourselves down on the bare earth, blasted by the glances of grief, cast by Arjuna filled with wrath. Dhananjaya liberal, intelligent, modest, forgiving, handsome, mighty, possessed of well-developed and beautiful limbs, respectful to superiors, heroic, beloved, and devoted to truth; of glorious achievements' the very gods applaud his feats.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हेगॆ ताने अंतह विषम परिस्थितियल्लि अंतह बालक, तरुण, युद्धदल्लि पळगिल्लद अवनु क्षेमदिंद इद्दानु? ऒळ्ळॆय कुदुरॆयंतॆ तन्न मेलेरिरुववनिगॆ आपत्तागुव मॊदले तन्नन्नु ताने बलियागित्तनु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -361,6 +423,11 @@ He who was only a child, he who should have been provided with (good) food, with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्यो! इंदु नावु कोपदिंद उरियुत्तिरुव बीभत्सुविन शोकद दृष्टियिंद सुट्टु नॆलदमेलॆ मलगुववरिद्देवॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -396,6 +463,11 @@ He who was only a child, he who should have been provided with (good) food, with
 <details><summary>Ganguli</summary>
 
 That valiant hero slew the Nivatakavachas and the Kalakeyas, those enemies of Indra having their abode in Hiranyapura. In the twinkling of an eye he slew the Paulomas with all their followers. Endued with great might, he granteth quarter to implacable enemies asking for quarter! Alas, we could not protect today the son of even such a person from danger.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अलुब्धनाद, मतिवंतनाद, लज्जावंतनाद, क्षमावंतनाद, रूपवान्, बलशाली, सुंदर, मन्निसुव, धीर, प्रिय, सत्यपरायण, याव महत्तर कर्मिय कर्मगळन्नु देवतॆगळू श्लाघिसुत्तारो, निवातकवचरन्नु मत्तु कालकेयरन्नु संहरिसिद, महेंद्रन शत्रुगळाद हिरण्यपुरवासिगळन्नु मत्तु पौलोमरन्नु गणगळॊंदिगॆ निमिषमात्रदल्लि संहरिसिद, भयार्थिगळाद शत्रुगळिगू अभयवन्नीडुव प्रभु, वीर्यवान् मद्यात्मजन भयवन्नु नावु सहिसिकॊळ्ळलारॆवु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -446,6 +518,11 @@ That valiant hero slew the Nivatakavachas and the Kalakeyas, those enemies of In
 A great fear hath overtaken the Dhartarashtras endued though they might be with great strength! Enraged at the slaughter of his son, Partha will exterminate the Kauravas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धार्तराष्ट्रन महासेनॆगॆ महा भयवु बंदॊदगिदॆ. पुत्रवधॆयिंद क्रुद्धनाद पार्थनु कौरवरन्नु सदॆबडियुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भयं तु सुमहत् प्राप्तं धार्तराष्ट्रान् महाबलान्।  
@@ -469,6 +546,11 @@ A great fear hath overtaken the Dhartarashtras endued though they might be with 
 <details><summary>Ganguli</summary>
 
 It is evident also that the mean-minded Duryodhana having mean counsellors, that destroyer of his own race and partisans, beholding this extermination of the Kaurava army, will give up his life in grief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षुद्रर सहायवन्नु हॊंदिरुव आ क्षुद्र दुर्योधननु तन्न पक्षवु आपत्तिनल्लिरुवुदन्नु नोडि शोकदिंद तन्न जीववन्ने कळॆदुकॊळ्ळुत्तानॆ ऎन्नुवुदु व्यक्तवागुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -506,6 +588,11 @@ Beholding this son of Indra's son, of unrivalled energy and prowess, on the fiel
 [^g7_7_49_1_n1]: The correct reading is Mahavalan Mahavalat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई अप्रतिम वीर पौरुषविद्दिद्द देववरन मगन मगनु बिद्दिरुवुदन्नु नोडिदरॆ ननगॆ जयवू, राज्यवू, चामरत्ववू, सुरर लोकवू संतोषवन्नुंटुमाडुवुदिल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे जयः प्रीतिकरो न राज्यं  
@@ -517,6 +604,11 @@ Beholding this son of Indra's son, of unrivalled energy and prowess, on the fiel
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘जिसके बल और पुरुषार्थकी कहीं तुलना नहीं थी, देवेन्द्रकुमार अर्जुनके पुत्र इस अभिमन्युको रणक्षेत्रमें मारा गया देख अब मुझे विजय, राज्य, अमरत्व तथा देवलोककी प्राप्ति भी प्रसन्न नहीं कर सकती’॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि अभिमन्युवध पर्वदल्लि युधिष्ठिरप्रलाप ऎन्नुव नल्वत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

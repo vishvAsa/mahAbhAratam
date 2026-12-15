@@ -14,6 +14,11 @@ title_full = "060 चौथे दिन—दोनों सेनाओंक
 
 चौथे दिन—दोनों सेनाओंका व्यूह-निर्माण तथा भीष्म और अर्जुनका द्वैरथ-युद्ध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युद्धारंभ (1-20). भीष्मार्जुनर रथयुद्ध (21-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -30,6 +35,11 @@ title_full = "060 चौथे दिन—दोनों सेनाओंक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “भारत! रात्रियु कळॆयलु भारतर सेनॆगळ प्रमुख महात्म भीष्मनु कोपोद्रिक्तनागि समग्र सेनॆगळिंद आवृतनागि दायादिगळॊडनॆ युद्धमाडलु हॊरटनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -65,6 +75,11 @@ _संजय कहते हैं—_ भारत! जब रात बी�
 Sanjaya said,--"When the night passed away, O Bharata, the high-souled Bhishma, with wrath engendered, supported by a large force, and stationed at the head of the Bharata army, proceeded against the foe. And Drona and Duryodhana and Valhika, and also Durmarshana and Chitrasena, the mighty Jayadratha, and other royal warriors, supported by large divisions accompanied, surrounding him all sides.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु द्रोण, दुर्योधन, बाह्लीक, हागॆये दुर्मर्षण, चित्रसेन, अतिबल जयद्रथरु इतर राजर बलगळॊंदिगॆ सुत्तुवरॆदु मुंदुवरॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं द्रोणदुर्योधनबाह्लिकाश्च  
@@ -92,6 +107,11 @@ Sanjaya said,--"When the night passed away, O Bharata, the high-souled Bhishma, 
 <details><summary>Ganguli</summary>
 
 And surrounded by those great and mighty car-warriors endued with great prowess and energy, O king, he shone, O best of monarchs, in the midst of those foremost of royal warriors, like the chief of the celestials in the midst of the gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! राजोत्तम! आ महात्म, महारथ, तेजस्वि, वीर्यवंत राजमुख्यरिंद आवृतनाद अवनु देवतॆगळिंद सुत्तुवरॆयल्पट्ट वज्रपाणियंतॆ राराजिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -123,6 +143,11 @@ And surrounded by those great and mighty car-warriors endued with great prowess 
 And the magnificent standards on the backs of the elephants stationed in front of those ranks, of diverse colours, viz., red, yellow, black and brown, waving in the air, looked exceedingly beautiful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ सेनॆय मुंदॆ सागुत्तिद्द महागजगळ भुजगळ मेलॆ कॆंपु-हळदी-कप्पु-बिळी बण्णद महा पताकॆगळु हाराडुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्ननीकप्रमुखे विषक्ता  
@@ -150,6 +175,11 @@ And the magnificent standards on the backs of the elephants stationed in front o
 <details><summary>Ganguli</summary>
 
 And that army with the royal son of Santanu and other mighty car-warriors and with elephants and steeds, looked resplendent like a mass of clouds charged with lightning, or like the firmament, in the season of rains, with gathering clouds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महारथगळिंद, वारण-वाजिगळिंद कूडिद्द राज शांतनुविन आ सेनॆयु मिंचिनिंद कूडिद मेघगळंतॆ मत्तु मळॆबरुव मुन्न दिवियल्लि मोडगळु तुंबिकॊंडिरुवंतॆ कंडितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -183,6 +213,11 @@ And then the fierce army of the Kurus, bent on battle and protected by Santanu's
 Pervaded by diverse kinds of forces possessed of great strength, and having in its wings elephants, steeds, infantry, and cars in profusion, that array the high-souled (Arjuna) having the prince of apes on his banner beheld from a distance to resemble a mighty mass of clouds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग शांतनवनिंद रक्षितवाद रणाभिमुखवागिद्द कुरुगळ उग्र महासेनॆयु समुद्रवन्नु सेरुव गंगॆयंतॆ भयंकर वेगदल्लि अर्जुनन मेलॆ ऎरगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रणायाभिमुखी प्रयाता  
@@ -206,6 +241,11 @@ Pervaded by diverse kinds of forces possessed of great strength, and having in i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नाना विधद गूढसारगळन्नु हॊंदिद्द, गज-अश्व-पदाति-रथपक्षगळिंद कूडिद्द महा मेघ समनागिद्द आ व्यूहवन्नु दूरदिंद कपिराजकेतुवु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -239,6 +279,11 @@ Pervaded by diverse kinds of forces possessed of great strength, and having in i
 <details><summary>Ganguli</summary>
 
 That high-souled hero, that bull among men, upon his car furnished with tall standard and unto which were yoked white steeds, at the head of his (own) division and surrounded by a mighty force, proceeded against the whole hostile army.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ केतुमत नरर्षभ श्वेतहय वीर महात्मनु सैन्यमुखदल्लिद्दुकॊंडु तन्नवरॆल्लरिंद आवृतनागि सेनॆगळ वधॆगॆंदु हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -276,6 +321,11 @@ That high-souled hero, that bull among men, upon his car furnished with tall sta
 And all the Kauravas with thy sons, beholding that ape-bannered (warrior) with his excellent standard and handsome car-shaft wrapped (in costly cover), accompanied by that bull of Yadu's race, his charioteer in battle, were filled with dismay.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न पुत्ररॊंदिगॆ कौरवेयरु उत्तम सूपस्करगळिंद कूडिद यदुगळ ऋषभनॊंदिगिरुव कपिध्वजनन्नु रणदल्लि नोडि विषादितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूपस्करं सोत्तरबन्धुरेषं  
@@ -308,6 +358,11 @@ And all the Kauravas with thy sons, beholding that ape-bannered (warrior) with h
 <details><summary>Ganguli</summary>
 
 And thy army beheld that best of arrays, which was protected by that mighty car-warrior of the world, viz., Kiritin, with weapons upraised to have at each of its corners four thousand elephants. Like the array which was formed on the day before by that best of Kurus viz., king Yudhishthira the just, and like of which had never been seen or heard before by human beings, was this one of today (that the Pandavas formed). Then on the field of battle thousand of drums were loudly beaten, and there arose from all the divisions the loud blare of conches and the notes of trumpets and many leonine shouts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आयुधगळन्नु ऎत्तिहिडिदिद्द लोकमहारथ किरीटियिंद रक्षितवागि मुंदुवरॆयुत्तिद्द आ व्यूहद नाल्कू कडॆगळल्लि नाल्कु साविर आनॆगळिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -345,6 +400,11 @@ And thy army beheld that best of arrays, which was protected by that mighty car-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदिन दिन कौरवनंदन धर्मराजनु हेगॆ व्यूहवन्नु रचिसिद्दनो अदरंतॆये आया स्थळगळल्लि चेदिमुख्यरॊंदिगॆ पांचालमुख्यरु निंतिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा हि पूर्वेऽहनि धर्मराज्ञा  
@@ -372,6 +432,11 @@ And thy army beheld that best of arrays, which was protected by that mighty car-
 <details><summary>Ganguli</summary>
 
 Then (innumerable) bows of loud twang, stretched by heroic warriors with shaft fixed on the bowstrings, and the blare of conches, silenced that uproar of drums and cymbals.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग महावेगदिंद कूडि सहस्रारु भेरिगळु मॊळगिदवु. ऎल्ल सेनॆगळल्लि सिंहनादगळॊंदिगॆ शंखस्वन, दुंदुभि निस्वनगळु केळिबंदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -404,6 +469,11 @@ Then (innumerable) bows of loud twang, stretched by heroic warriors with shaft f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग वीरर बाणगळ महास्वनगळु अवर धनुस्सिन टेंकारगळु सेरि, क्षणदल्लिये भेरि-पणव-प्रणादगळ मत्तु शंखगळ महास्वनगळु केळिबंदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शङ्खस्वनास्तूर्यरथस्वनाश्च  
@@ -431,6 +501,11 @@ Then (innumerable) bows of loud twang, stretched by heroic warriors with shaft f
 <details><summary>Ganguli</summary>
 
 And the entire welkin filled with that blare of conches was diffused with an earthly dust that made it wonderful to behold. And with that dust the sky looked as if a vast canopy were spread overhead.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शंखध्वनियु अंतरिक्षदल्लि आवृतवादुदन्नु, भूमियिंद मेलॆद्द धूळिन जालवु उंटादुदन्नु, मत्तु बॆळकन्नु महा कत्तलॆयु आवरिसिदुदन्नु नोडि वीररु तक्षणवे मेलॆरगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -466,6 +541,11 @@ And the entire welkin filled with that blare of conches was diffused with an ear
 <details><summary>Ganguli</summary>
 
 And beholding that canopy the brave warriors all rushed impetuously (to battle). And car-warriors, struck by car-warriors, were overthrown with charioteers, steeds, cars, and standards. And elephants, struck by elephants, fell down, and foot-soldiers struck by foot-soldiers. And rushing horsemen, struck down by rushing horsemen with lances and swords, fell down with frightful countenances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रथिकनिंद हॊडॆयल्पट्ट रथिकनु सूत, कुदुरॆ, ध्वजगळॊंदिगॆ कॆळगुरुळिदनु. आनॆगळु आनॆगळिंद हॊडॆयल्पट्टु मत्तु पदातिगळु पदातिगळिंद हॊडॆयल्पट्टु बिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -507,6 +587,13 @@ And beholding that canopy the brave warriors all rushed impetuously (to battle).
 <details><summary>Ganguli</summary>
 
 And all this seemed exceedingly wonderful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अश्ववृंदगळु अश्ववृंदगळिंद आवर्तन-प्रत्यावर्तनगळिंद नडॆदु बाणगळिंद सायुत्तिद्द, प्रास-खड्गगळिंद संहरिसल्पडुत्तिद्द दृश्यवु अद्भुतवागित्तु.
+
+वीरर सुवर्ण तारागणगळिंद विभूषित कत्ति मत्तु गुराणिगळु, परशगळु, प्रासगळु, खड्गगळु तुंडागि भूमिय मेलॆ बिद्दिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -557,6 +644,11 @@ And all this seemed exceedingly wonderful.
 And excellent shields decked with golden stars and possessed of solar effulgence, broken by (strokes of) battle-axes, lances and swords dropped on the field. And many car-warriors mangled and bruised by the tusks and the strong trunks of elephants, fell down with their charioteers. And many bulls among car-warriors struck by bulls among car-warriors with their shafts, fell down on the ground. And many persons hearing the wails of horsemen and foot-soldiers struck with the tusks and other limbs of elephants or crushed by the impetus of those huge creatures rushing in close ranks, fell down on the field of battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मदिसिद आनॆगळ कोरॆदाडॆगळ मत्तु सॊंडिलुगळ प्रहारदिंदागि ऎलवु रथिगळु सूतरॊंदिगॆ बिद्दरु. गजर्षभरू कूड रथर्षभर बाणगळिंद हतरागि भूमिय मेलॆ बिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गजैर्विषाणैर्वरहस्तरुग्णाः  
@@ -586,6 +678,11 @@ And excellent shields decked with golden stars and possessed of solar effulgence
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आनॆगळ समूहगळु वेगदिंद बंदु कुदुरॆसवाररन्नु कॆडवि नॆलद मेलॆ बिद्द मनुष्यर आक्रंदन मत्तु देहद कॆळगॆ कोरॆदाडॆगळिंद आघातगॊंड कुदुरॆसवाररु मत्तु पदातिगळ आर्तस्वरवु केळिबरुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -620,6 +717,11 @@ And excellent shields decked with golden stars and possessed of solar effulgence
 <details><summary>Ganguli</summary>
 
 "Then when cavalry and foot-soldiers were falling fast, and elephants and steeds and cars were flying away in fear, Bhishma, surrounded by many mighty car-warriors, obtained sight of him who had the prince of apes on his standard.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुदुरॆ सवाररु मत्तु पदातिगळ आ महाभयदिंद नागाश्वरथिकरु संभ्रांतरादरु. आग भीष्मनु महारथरिंद परिवारितनाद कपिराजकेतुवन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -657,6 +759,11 @@ And excellent shields decked with golden stars and possessed of solar effulgence
 And the palmyra-bannered warrior, viz. the son of Santanu, having five palmyras on his standard, then rushed against the diadem-decked (Arjuna) whose car, in consequence of the fleetness of the excellent steeds attached to it was endued with wonderful energy and which blazed like the very lightning in consequence of the energy of his mighty weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऐदु ताळेमरगळष्टु ऎत्तरद तालवृक्षवे चिह्नॆयागिद्द ध्वजवुळ्ळ, वेगिगळाद वीर कुदुरॆगळन्नु कट्टिद्द रथवुळ्ळ शांतनवनु महा अस्त्रगळन्नु हॊंदिद्द, प्रदीप्तनागिद्द किरीटियन्नु ऎदुरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं पञ्चतालोच्छ्रिततालकेतुः  
@@ -690,6 +797,11 @@ And the palmyra-bannered warrior, viz. the son of Santanu, having five palmyras 
 <details><summary>Ganguli</summary>
 
 And so against that son of Indra who was like unto Indra himself, rushed many (other) warriors headed by Drona and Kripa and Salya and Vivinsati and Duryodhana and also Somadatta's son, O king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! हागॆये शक्रप्रतिमानकल्पनाद इंद्रात्मजनन्नु द्रोणप्रमुखराद कृप, शल्य, विविंशति, दुर्योधन मत्तु सौमदत्तियरु ऎदुरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -727,6 +839,11 @@ And so against that son of Indra who was like unto Indra himself, rushed many (o
 Then the heroic Abhimanyu, the son of Arjuna, conversant with all weapons and cased in a handsome and golden coat of mail, rushing out of the ranks, quickly proceeded against all those warriors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग रथानीकद ऎदुरिनिंद सर्वास्त्रविदु, कांचन-बण्णद कवचगळन्नु तॊट्टिद्द शूर अर्जुनन सुत अभिमन्युवु वेगदिंद अल्लिगॆ बंदॊदगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रथानां प्रमुखादुपेत्य  
@@ -760,6 +877,11 @@ Then the heroic Abhimanyu, the son of Arjuna, conversant with all weapons and ca
 <details><summary>Ganguli</summary>
 
 And that son of Krishna of feats incapable of being borne, baffling the mighty weapons of all those warriors of great strength, looked resplendent like the adorable Agni himself, on the sacrificial altar, of blazing flames, invoked with high mantras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महारथर महास्त्रगळन्नु निरसनगॊळिसि कार्ष्णियु सहिसलसाध्य कर्मवन्नु माडि तोरिसि, महामत्रदिंद अर्पिसिद आहुतियन्नु तॆगॆदुकॊंड भगवान् अग्नियंतॆ प्रज्वलिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -797,6 +919,11 @@ And that son of Krishna of feats incapable of being borne, baffling the mighty w
 Then Bhishma of mighty energy, creating in that battle a very river whose waters were the blood of foes, and quickly avoiding Subhadra's son, encountered that mighty car-warrior, viz., Partha himself. Then Arjuna decked with diadem and garlands with his Gandiva of wonderful mien and twang loud as the roar of the thunder, shooting showers of arrows, baffled that shower of mighty weapons (shot by Bhishma).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग बेगने रक्तद नीरु मत्तु नॊरॆगळ नदियन्नु रचिसि रिपुगळन्नु यमनल्लिगॆ कळुहिसि अदीन सत्त्व भीष्मनु सौभद्रनन्नु अतिक्रमिसि महारथ पार्थनल्लिगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स तूर्णं रुधिरोदफेनां  
@@ -832,6 +959,11 @@ Then Bhishma of mighty energy, creating in that battle a very river whose waters
 And that high-souled warrior having the prince of apes on his banner, of feats incapable of being borne, then poured in return upon Bhishma, that best of all wielders of bows a shower of sharp-edged arrows and polished shafts of broad heads. And so thy troops also beheld that shower of mighty weapons shot by him who had the prince of apes on his banner, opposed and dispersed by Bhishma like the maker of day dispelling (the gloom of night).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवन अद्भुत दर्शनदिंद नगुत्ता किरीटमालियु गांडीववन्नु महास्वनदिंद टेंकरिसि विपाठजालवॆंब महास्त्रजालदिंद सेनॆगळन्नु नाशमाडतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रहस्याद्भुतविक्रमेण  
@@ -861,6 +993,11 @@ And that high-souled warrior having the prince of apes on his banner, of feats i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वधनुर्धररल्लि उत्तमनाद महात्म भीष्मन मेलॆ असक्तकर्म कपिराजकेतुवु बेगनॆ विमल भल्लगळ शरजालगळ मळॆयन्नु सुरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -927,6 +1064,11 @@ And that high-souled warrior having the prince of apes on his banner, of feats i
 And the Kurus and the Srinjayas, and all the people there, beheld that single combat between those two foremost of men, viz., Bhishma and Dhananjaya, proceeding thus steadily and thus distinguished by the terrible twang of the bows of both."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति सत्पुरुषोत्तमराद भीष्म-धनंजयरिब्बर धनुस्सुगळ भयंकर निनादवन्नू, दैन्यरहित आ द्वैरथयुद्धवन्नु कुरुसृंजयरू लोकवू नोडितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवंविधं कार्मुकभीमनाद-  
@@ -938,6 +1080,11 @@ And the Kurus and the Srinjayas, and all the people there, beheld that single co
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस तरह सत्पुरुषोंमें श्रेष्ठ भीष्म और अर्जुनमें धनुषोंकी भयंकर टंकारसे युक्त, दैन्यरहित द्वैरथ-युद्ध होने लगा, जिसे कौरव और सृंजय वीरों तथा दूसरे लोगोंने भी देखा॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भीष्मवध पर्वदल्लि भीष्मार्जुनद्वैरथ ऎन्नुव ऐवत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -24,6 +24,11 @@ title_full = "125 ऋषियोंका कुन्ती और पाण�
 
 ऋषियोंका कुन्ती और पाण्डवोंको लेकर हस्तिनापुर जाना और उन्हें भीष्म आदिके हाथों सौंपना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तापसरु पांडवरन्नू कुंतियन्नू करॆदुकॊंडु हस्तिनापुरवन्नु तलुपुवुदु (1-8). पांडवर जनन मत्तु पांडु-माद्रियर मरणद कुरितु हेळि, कुंति मत्तु पांडवरु अल्लिये बिट्टु तापसरु अंतर्धानरादुदु (9-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "125 ऋषियोंका कुन्ती और पाण�
 <details><summary>Ganguli</summary>
 
 (Sambhava Parva continued)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “देवकल्पि महर्षिगळु पांडुविन अंत्यक्रियॆगळन्नु नॆरवेरिसिदरु. नंतर तपस्विगळु ऒंदुगूडि समालोचिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +84,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“आ महात्म महातपस्वियु राज्य मत्तु राष्ट्रगळन्नु त्यजिसि ई स्थानदल्लि तपस्सन्नु तपिसलु तापसर शरणागि बंदिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हित्वा राज्यं च राष्ट्रं च स महात्मा महायशाः।  
@@ -93,6 +108,11 @@ _तपस्वी बोले—_ महान् यशस्वी मह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ईगष्टे जनिसिद मक्कळन्नु मत्तु पत्नियन्नु नम्म रक्षणॆयल्लिट्टु राज पांडुवु स्वर्गवन्नु सेरिद्दानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +171,11 @@ _तपस्वी बोले—_ महान् यशस्वी मह�
 "Vaisampayana said, 'The godlike Rishis, wise in counsels, beholding the death of Pandu, consulted with one another, and said, 'The virtuous and renowned king Pandu, abandoning both sovereignty, and kingdom came hither for practising ascetic austerities and resigned himself to the ascetics dwelling on this mountain. He hath hence ascended to heaven, leaving his wife and infant sons as a trust in our hands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व जीविगळ हितोरत, उदार मनस्क, मनस्सिनल्लिये प्रयाणिसुव, आ सिद्धरु परस्पररल्लि समालोचनॆगैदु पांडुविन पुत्ररन्नु मुंदिट्टुकॊंडु, पांडवरन्नु भीष्म मत्तु धृतराष्ट्रनिगॆ ऒप्पिसलोसुग नागसाह्वय नगरक्कॆ हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते परस्परमामन्त्र्य देवकल्पा महर्षयः।  
@@ -187,6 +212,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Our duty now is to repair to his kingdom with these his offspring, and his wife.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदे क्षणदल्लि सर्व तापसरू पांडुविन पत्नि, मक्कळु मत्तु शरीरवन्नु तॆगॆदुकॊंडु हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन्नेव क्षणे सर्वे तानादाय प्रतस्थिरे।  
@@ -210,6 +240,11 @@ Our duty now is to repair to his kingdom with these his offspring, and his wife.
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Then those godlike Rishis of magnanimous hearts, and crowned with ascetic success, summoning one another, resolved to go to Hastinapura with Pandu's children ahead, desiring to place them in the hands of Bhishma and Dhritarashtra. The ascetics set out that very moment, taking with them those children and Kunti and the two dead bodies. And though unused to toil all her life, the affectionate Kunti now regarded as very short the really long journey she had to perform.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ सुखवन्ने कंडिद्द कुंतियु सततवू पुत्रवत्सळलागिद्दु दीर्घ प्रयाणवन्नु संक्षिप्तवादंतॆ कंडळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -240,6 +275,11 @@ Our duty now is to repair to his kingdom with these his offspring, and his wife.
 <details><summary>Ganguli</summary>
 
 Having arrived at Kurujangala within a short time, the illustrious Kunti presented herself at the principal gate. The ascetics then charged the porters to inform the king of their arrival. The men carried the message in a trice to the court. And the citizens of Hastinapura, hearing of the arrival of thousands of Charanas and Munis, were filled with wonder.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हॆच्चु समयवन्नु तॆगॆदुकॊळ्ळदे आ यशस्विनियु कुरुजंगलवन्नु सेरि वर्धमान पुरद्वारवन्नु तलुपिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -292,6 +332,11 @@ Having arrived at Kurujangala within a short time, the illustrious Kunti present
 And it was soon after sunrise that they began to come out in numbers with their wives and children to behold those ascetics.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नागपुरवासिगळु सहस्रारु चारण-मुनिगळु आगमिसिद्दारॆ ऎंदु केळि विस्मितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं चारणसहस्राणां मुनीनामागमं तदा।  
@@ -316,6 +361,11 @@ And it was soon after sunrise that they began to come out in numbers with their 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्योदय मुहूर्तदल्लिये ऎल्ल धर्म पुरस्कृत पुरवासिगळु तम्म पत्नियरन्नॊडगूडि तापसिगळन्नु नोडलु हॊरबंदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -342,6 +392,11 @@ And it was soon after sunrise that they began to come out in numbers with their 
 Seated in all kinds of cars and conveyances by thousands, vast numbers of Kshatriyas with their wives, and Brahmanas with theirs came out.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयर गुंपुगळु, क्षत्रियर गुंपुगळु, बंडिगळ सालुगळु, ब्राह्मणरु मत्तु ब्राह्मण पत्नियरु ऎल्लरू हॊरबंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रीसङ्घाः क्षत्रसङ्घाश्च यानसङ्घसमास्थिताः ।  
@@ -365,6 +420,11 @@ Seated in all kinds of cars and conveyances by thousands, vast numbers of Kshatr
 <details><summary>Ganguli</summary>
 
 And the concourse of Vaisyas and Sudras too was as large on the occasion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि शूद्रर मत्तु वैश्यर बहुदॊड्ड गुंपे इत्तु. यारल्लियू असूयॆभावनॆयिरलिल्ल. ऎल्लर मनस्सू धर्मदमेलॆये इत्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -395,6 +455,11 @@ And the concourse of Vaisyas and Sudras too was as large on the occasion.
 <details><summary>Ganguli</summary>
 
 The vast assemblage was very peaceful, for every heart then was inclined to piety.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्म शांतनव, बाह्लीक सोमदत्त, प्रज्ञाचक्षुषि राजर्षि, स्वयं क्षत्त विदुर, देवि सत्यवती, यशस्विनी कौसल्या, राजकुमाररिंद सुत्तुवरॆयल्पट्ट गांधारी इवरॆल्लरू हॊरबंदरु. दुर्योधनन मुंदाळुतनदल्लिद्द धृतराष्ट्रन मक्कळु, सुंदर भूषणगळिंद भूषितरागि नूरु संख्यॆयल्लि हॊरबंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -474,6 +539,11 @@ And the hundred sons of Dhritarashtra, decked with various ornaments, also came 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ सर्व महर्षिगणक्कॆ शिरबागि नमस्करिसिद सर्व कौरवरू सपुरोहितरागि अवरिगिंथ कॆळस्थानदल्लि कुळितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् महर्षिगणान् दृष्ट्वा शिरोभिरभिवाद्य च।  
@@ -504,6 +574,11 @@ And the hundred sons of Dhritarashtra, decked with various ornaments, also came 
 The citizens also saluting the ascetics and bowing down unto them with touching the ground, took their seats there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये भूमिगॆ तलॆबागिसि नमस्करिसिद सर्व पौरजरनू कूड कुळितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव शिरसा भूमावभिवाद्य प्रणम्य च।  
@@ -530,6 +605,13 @@ The citizens also saluting the ascetics and bowing down unto them with touching 
 <details><summary>Ganguli</summary>
 
 Then Bhishma, setting that vast concourse perfectly still, duly worshipped, O king, those ascetics by offering them water to wash their feet with and the customary Arghya. And having done this, he spoke unto them about the sovereignty and the kingdom. Then the oldest of the ascetics with matted locks on head and loins covered with animal skin, stood up, and with the concurrence of the other Rishis, spoke as follows, 'You all know that that possessor of the sovereignty of the Kurus who was called king Pandu, had, after abandoning the pleasures of the world, repaired hence to dwell on the mountain of a hundred peaks.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि नॆरॆदिरुव सर्व जनसंदणियू मौनगॊंडाग, भीष्मनु राज्य मत्तु राष्ट्रवन्नु आ महर्षिगळिगॆ अर्पिसिदनु.
+
+आग अवरल्लिये हिरियवनाद, इतर महर्षिगळ मनस्सन्नु अरितिद्द, जटाजिनिधारिणि वृद्ध महर्षियॊब्बनु ऎद्दु निंतु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -569,6 +651,13 @@ Then Bhishma, setting that vast concourse perfectly still, duly worshipped, O ki
 <details><summary>Ganguli</summary>
 
 He adopted the Brahmacharya mode of life, but for some inscrutable purpose the gods have in view, this his eldest son, Yudhishthira, was born there, begotten by Dharma himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कौरव्यदायादि पांडुवॆन्नुव नराधिपनु कामभोगगळन्नु परित्यजिसि शतशृंगवन्नु सेरिदनु.
+
+आ ब्रह्मचर्यव्रतस्थनिगॆ दिव्य कारण साक्षात् दर्मनिंद ई पुत्र युधिष्ठिरनु जनिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -615,6 +704,11 @@ He adopted the Brahmacharya mode of life, but for some inscrutable purpose the g
 Then that illustrious king obtained from Vayu this other son--the foremost of all mighty men--called Bhima.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे रीति आ श्रेष्ठ महात्म राजनिगॆ वायुदेवनु भीम ऎंब हॆसरिन महाबलशालि पुत्रनन्नु कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैनं बलिनां श्रेष्ठं तस्य राज्ञो महात्मनः।  
@@ -638,6 +732,11 @@ Then that illustrious king obtained from Vayu this other son--the foremost of al
 <details><summary>Ganguli</summary>
 
 This other son, begotten upon Kunti by Indra, is Dhananjaya whose achievements will humble all bowmen in the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुहूतनिंद कुंतियल्लि सत्यपराक्रमि, महेष्वासरल्लि श्रेष्ठनॆनिसिकॊळ्ळुव ई किरीटियु जनिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -669,6 +768,11 @@ This other son, begotten upon Kunti by Indra, is Dhananjaya whose achievements w
 <details><summary>Ganguli</summary>
 
 Look here again at these tigers among men, mighty in the use of the bow, the twin children begotten upon Madri by the twin Aswins.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अश्विनियरिंद माद्रियल्लि जनिसिद महेष्वास कुरुसत्तम अवळि पुत्ररू इल्लि निंतिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -704,6 +808,11 @@ Look here again at these tigers among men, mighty in the use of the bow, the twi
 Leading in righteousness the life of a Vanaprastha in the woods, illustrious Pandu hath thus revived the almost extinct line of his grandfather.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू धर्मचरितनागिद्द आ वनवासि यशस्वि पांडुविनिंद अवन पितामहन वंशवु पुनरुत्थानवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (नकुलः सहदेवश्च तावप्यमिततेजसौ ।  
@@ -737,6 +846,11 @@ Leading in righteousness the life of a Vanaprastha in the woods, illustrious Pan
 The birth, growth, and Vedic studies of these children of Pandu, will, no doubt, give you great pleasure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रर जनन, वृद्धि, वैदिक, अद्ययन इवुगळन्नॆल्ल नोडिद पांडुवु सततवागियू संतोषदिंदिरुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्राणां जन्मवृद्धिं च वैदिकाध्ययनानि च।  
@@ -756,6 +870,11 @@ The birth, growth, and Vedic studies of these children of Pandu, will, no doubt,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्य नडवळिकॆयल्लिये निरतनागिद्दु पुत्रलाभवन्नु पडॆद आ पांडुवु हदिनेळु दिवसगळ हिंदॆ पितृलोकवन्नु सेरिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -788,6 +907,11 @@ The birth, growth, and Vedic studies of these children of Pandu, will, no doubt,
 Steadily adhering to the path of the virtuous and the wise, and leaving behind him these children, Pandu departed hence seventeen days ago.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैश्वानरमुखदल्लि हुतनागुत्तिद्द अवनन्नु नोडिद माद्रियु तन्न जीवनवन्नू त्यजिसि पावकवन्नु प्रवेशिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं चितागतमाज्ञाय वैश्वानरमुखे हुतम्।  
@@ -807,6 +931,11 @@ Steadily adhering to the path of the virtuous and the wise, and leaving behind h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन हिंदॆये अवळु तन्न पतिलोकवन्नु अनुसरिसिदळु. अवन मत्तु अवळ अंत्यकार्यवन्नु नॆरवेरिसि. इदो अवरीर्वर शरीर मत्तु अवर श्रेष्ठ मक्कळु. ई परंतपरन्नु मत्तु अवर तायियन्नु स्वीकरिसि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -863,6 +992,11 @@ His wife Madri, beholding him placed in the funeral pyre and about to be consume
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वधर्मज्ञ कुरुकुलोद्वह पांडुविगॆ प्रेतकार्यद नंतर महायशस्सन्नु नीडुव पितृमेधवू दॊरॆयलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रेतकार्ये निवृत्ते तु पितृमेधं महायशाः।  
@@ -893,6 +1027,11 @@ His wife Madri, beholding him placed in the funeral pyre and about to be consume
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति अल्लि सेरिरुव कुरुगळॆल्लरिगू हेळि कुरुगळु नोडुत्तिद्दंतॆये क्षणमात्रदल्लि सर्व चारण-गुह्यकरू ऒट्टिगे अंतर्धानरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा कुरून् सर्वान्‌ कुरूणामेव पश्यताम्।  
@@ -921,6 +1060,11 @@ Accomplish now whatever rites should be performed for their benefit. These are (
 "Vaisampayana continued, 'The ascetics with Guhyakas, having said this unto the Kurus, instantly disappeared in the very sight of the people. And beholding the Rishis and the Siddhas thus vanish in their sight like vapoury forms appearing and disappearing in the skies, the citizens filled with wonder returned to their homes.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वनगरदंतॆ अल्लिये अंतर्धानराद आ ऋषिसिद्धगणगळन्नु नोडिद पुरजनरु पुनः परम विस्मितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धर्वनगराकारं तथैवान्तर्हितं पुनः ।  
@@ -931,6 +1075,11 @@ Accomplish now whatever rites should be performed for their benefit. These are (
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 गन्धर्वनगरके समान उन महर्षियों और सिद्धोंके समुदायको इस प्रकार अन्तर्धान होते देख वे सभी कौरव सहसा उछलकर ‘साधु-साधु’ ऐसा कहते हुए बड़े विस्मित हुए॥३५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि ऋषिसंवाद ऎन्नुव नूराहदिनेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

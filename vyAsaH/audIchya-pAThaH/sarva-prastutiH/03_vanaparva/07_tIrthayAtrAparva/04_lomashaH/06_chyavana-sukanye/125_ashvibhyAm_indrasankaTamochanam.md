@@ -14,6 +14,11 @@ title_full = "125 अश्विनीकुमारोंका यज्ञ�
 
 अश्विनीकुमारोंका यज्ञमें भाग स्वीकार कर लेनेपर इन्द्रका संकट-मुक्त होना तथा लोमशजीके द्वारा अन्यान्य तीर्थोंके महत्त्वका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+च्यवननु बयसिदंतॆये आगलॆंदु इंद्रनु हेळलु, च्यवननु मदनन्नु विंगडिसि मादक पदार्थगळल्लि, स्त्रीयरल्लि, जूजिनल्लि बेटॆयल्लि हंचिदुदु (1-10). युधिष्ठिरन तीर्थयात्रॆयु मुंदुवरॆदु, अवनु मांधात-सोमकरु यज्ञमाडिद स्थळक्कॆ आगमिसिदुदु (11-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,13 @@ title_full = "125 अश्विनीकुमारोंका यज्ञ�
 <details><summary>Ganguli</summary>
 
 "Lomasa said, 'When the god who had performed a hundred sacrifices (Indra) beheld the demon Mada of a frightful mien, coming towards him with open mouth, his intention being to devour him, and looking like the god of death himself, while his own arms remained paralysed, he through fear repeatedly licked the corners of his mouth. Then the lord of the celestials, tortured with fright, spake to Chyavana saying, 'O Bhrigu's son!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “मिंचिनंतॆ हरिदाडुत्तिरुव नालिगॆगळिंद मुखवन्नु सवरुत्ता, बलात्कारवागि इडी जगत्तन्ने नुंगिबिडुत्तानो ऎंदु दॊड्डक्कॆ बायि कळॆदु, तन्न घोररूपद महा गर्जनॆयु लोकगळल्लि मॊळगुत्तिरलु, अवनु कोपदिंद शतक्रतु इंद्रनन्नु तिन्नलु ओडि बंदनु.
+
+“भार्गव! इंदिनिंद अश्विनियरु सोमक्कॆ अर्हरु. ब्रह्मन्! नानु मुंदागुव सत्यवन्ने हेळुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -95,6 +107,13 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! म�
 O Brahmana! verily I tell thee as truth itself, that from this day forward the two Aswins will be entitled to the Soma juice. Be merciful to me! My undertaking can never come to naught. Let this be the rule. And I know, O saint of the sacerdotal caste! that thy work can never come to nothing. These two Aswins will have a right to drink the Soma juice, since thou hast made them entitled to the same. And, O Bhrigu's son, I have done this but to spread the fame of thy powers, and my object was to give thee an occasion for displaying thy powers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्रर्षे! निन्न ई समारंभवु परम विधिवत्तागि माडिरुवंथद्दु मिथ्यवागिल्ल! नीनु याव कॆलसवन्नू सुळ्ळागिसद हागॆ माडुत्तीयॆ ऎंदु तिळिदिद्देनॆ.
+
+इंदु नीनु हेगॆ अश्विनियरन्नु सोमक्कॆ अर्हरन्नागि माडिसिदॆयो हागॆयॆ आगबेकित्तु ऎंदु नानु निर्धरिसिद्दॆ. भार्गव! इदरिंद निन्न वीर्यद प्रदर्शनवायितु मत्तु सुकन्यॆय तंदॆ शर्यातिय कीर्तियु लोकगळल्लि हरडिदंतायितु. आदुदरिंद नन्न मेलॆ प्रसन्ननागु. नीनु बयसिद हागॆये आगलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ते मिथ्या समारम्भो भवत्वेष परो विधिः।  
@@ -142,6 +161,15 @@ O Brahmana! verily I tell thee as truth itself, that from this day forward the t
 My other object was that the fame of the father of this Sukanya here might spread everywhere. Therefore be merciful to me: let it be as thou wishest.' Being thus addressed by Indra, the wrath of Chyavana of mighty soul was quickly appeased, and he set free the demolisher of hostile cities (Indra). And the powerful saint, O king! distributed Mada (literally intoxication), and put it piece-meal in drinks, in women, in gambling, and in field sports, even this same Mada who had been created repeatedly before.
 
 Having thus cast down the demon Mada and gratified Indra with a Soma draught and assisted king Saryati in worshipping all the gods together with the two Aswins and also spread his fame for power over all the worlds, the best of those endued with speech passed his days happily in the wood, in the company of Sukanya, his loving wife.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रन ई मातिगॆ महात्म च्यवनन सिट्टु हॊरटुहोगि, शीघ्रदल्लिये पुरंदर इंद्रनन्नु बिडुगडॆ माडिदनु.
+
+राजन्! मदनन्नु विंगडिसि ऒंदॊंदरंतॆ मॊदले सृष्टियागिद्द मादक पदार्थगळल्लि, स्त्रीयरल्लि, जूजिनल्लि मत्तु बेटॆयल्लि हंचिदनु.
+
+ई रीति मदनन्नु नियंत्रिसि ऒंदु बिंदुविनिंद शक्रनन्नु, अश्विनियरन्नू सेरि देवतॆगळन्नु तृप्तिपडिसि, राजन यज्ञवन्नु संपूर्णगॊळिसि, तन्न वीर्यवन्नु सर्वलोकगळिगॆ तिळिसि आ मातुगाररल्लि श्रेष्ठ च्यवननु सुकन्यॆयॊडनॆ अनुरक्तनागि ऒट्टिगे अरण्यदल्लि विहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -199,6 +227,13 @@ Having thus cast down the demon Mada and gratified Indra with a Soma draught and
 This is his lake, shining, O king! and resounding with the voice of birds. Here must thou, together with thy uterine brothers, offer libations of water to thy forefathers and the gods. And, O ruler of earth! O scion of Bharata's race! having visited it and Sikataksha also, thou shalt repair to the Saindhava wood, and behold a number of small artificial rivers. And O great king, O scion of Bharata's race! thou shalt touch the waters of all the holy lakes and reciting the hymns of the god Sthanu (Siva), meet with success in every undertaking. For this is the junction, O most praiseworthy of men, of the two ages of the world, viz., Dwapara and Treta.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इल्लि प्रकाशिसुव हक्किगळ ध्वनिगळिंद तुंबिद सरोवरवु अवनद्दे! अल्लिये नीनु सहोदररॊंदिगॆ पितृगळिगू देवतॆगळिगू तर्पणवन्नु नीडु.
+
+भारत! महीपाल! महाराज! इदन्नु मत्तु सिकताक्षवन्नु नोडि सैंधवारण्यक्कॆ होगि पुष्करक्कॆ सेरुव ऎल्ल कालुवॆगळन्नु नोडु मत्तु स्नानमाडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र त्वं सह सोदर्यैः पितॄन् देवांश्च तर्पय।  
@@ -253,6 +288,11 @@ This is his lake, shining, O king! and resounding with the voice of birds. Here 
 It is a time, O Kunti's son! capable of destroying all the sins of a person. Here do thou perform ablutions, for the spot is able to remove all the sins of an individual. Yonder is the Archika hill, a dwelling place for men of cultured minds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिमुनिगळ निवासस्थानवाद, सदा हण्णुगळिंद कूडिरुव, सदा हरियुत्तिरुव नदिगळिंद, तंगाळियिंद कूडिरुव आर्चीक पर्वतवे अदु. युधिष्ठिर! इल्लिये हलवारु साविर देवतॆगळ चैत्यगळिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्चीकपर्वतश्चैव निवासो वै मनीषिणाम्।  
@@ -292,6 +332,13 @@ It is a time, O Kunti's son! capable of destroying all the sins of a person. Her
 Fruits of all the seasons grow here at all times and the streams run for ever. It is an excellent place fit for the celestials. And there are the holy cairns of diverse forms, set up by the celestials. O Yudhishthira! this is the bathing spot belonging to the Moon.
 
 And the saints are in attendance here on all sides round--they are the dwellers of the wood and the Valakhilyas, and the Pavakas, who subsist on air only.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदु ऋषिगळु, अदरल्लू वैखान ऋषिगळु मत्तु वालखिल्यरु उपासनॆ माडुव चंद्रम तीर्थवु.
+
+इल्लि मूरु पुण्यकर बॆट्टगळू मूरु जलपातगळू इवॆ. इवॆल्लवन्नू प्रदक्षिणॆमाडि यथेच्छवागि इल्लि स्नानमाडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -338,6 +385,11 @@ And the saints are in attendance here on all sides round--they are the dwellers 
 These are three peaks and three springs. Thou mayst walk round them all, one by one: then thou mayst wash thyself at pleasure. Santanu, O king! and Sunaka the sovereign of men, and both Nara and Narayana have attained everlasting regions from this place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप कौंतेय! इल्लिये शंतनु, शुनक मत्तु नर-नारायणरिब्बरू कूड सनातन स्थानवन्नु पडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शान्तनुश्चात्र राजेन्द्र शुनकश्च नराधिपः।  
@@ -361,6 +413,11 @@ These are three peaks and three springs. Thou mayst walk round them all, one by 
 <details><summary>Ganguli</summary>
 
 Here did the gods constantly lie down, as also the forefathers, together with the mighty saints. In this Archika hill, they all carried on austerities. Sacrifice to them, O Yudhishthira!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लि आर्चीक पर्वतदल्लि देवतॆगळु, पितृगळु मत्तु महर्षिगळु वासिसि तपस्सन्नु माडिद्दरु. युधिष्ठिर! अवरन्नु पूजिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -403,6 +460,13 @@ Here did the gods constantly lie down, as also the forefathers, together with th
 Here did they, also the saints, eat rice cooked in milk, O protector of men! And here is the Yamuna of an exhaustless spring. Krishna here engaged himself in a life of penances, O Pandu's son. O thou that draggest the dead bodies of thy foes! the twin brothers, and Bhimasena and Krishnâ and all of us will accompany thee to this spot. O lord of men, this is the holy spring that belongeth to Indra. Here the creative and the dispensing deity, and Varuna also rose upwards, and here too they dwelt, O king! observing forbearance, and possessed of the highest faith.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! इल्लि आ ऋषिगळु चरुवन्नु तिन्नुत्तारॆ. इदु अक्षयवागि हरियुत्तिरुव यमुना. इल्लि कृष्णनु तपस्सन्नाचरिसिदनु.
+
+अमित्रकर्शन! यमळरु, भीमसेन मत्तु कृष्णा ऎल्लरू कृशराद सुतपस्विगळंतॆ अल्लिगॆ होगोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इह ते वै चरून् प्राश्नन्नृषयश्च विशाम्पते।  
@@ -442,6 +506,11 @@ Here did they, also the saints, eat rice cooked in milk, O protector of men! And
 This excellent and propitious hill is fit for persons of a kindly and candid disposition. This is that celebrated Yamuna, O king! frequented by hosts of mighty saints, the scene of diverse religious rites, holy, and destructive of the dread of sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुजाधिप! इदु इंद्रन पुण्यकर प्रस्रवण. इल्लि धाता, विधाता मत्तु वरुणरु मेलिन लोकगळन्नु पडॆदरु. राजन्! अवरु क्षमागुणवंतरागि, परम धार्मिकरागि इल्लि वासिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इह तेऽप्यवसन् राजन् क्षान्ताः परमधर्मिणः।  
@@ -471,6 +540,11 @@ Here did Mandhata himself, of a mighty bow, perform sacrificial rites for the go
 and so did Somaka, O Kunti's son! who was the son of Sahadeva, and a most excellent maker of gifts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! राजर्षिगणरु सेविसुव यमुनॆये इवळु. राजन्! नाना यज्ञचितॆगळिंद कूडिद इवळु पुण्यॆ मत्तु भयवन्नु दूरमाडुववळु. कौंतेय! अल्लि राजा महेष्वास स्वयं मांधात मत्तु दानिगळल्लि श्रेष्ठ सोमक सहदेवरु यज्ञमाडिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा सा यमुना राजन् महर्षिगणसेविता।  
@@ -482,6 +556,11 @@ and so did Somaka, O Kunti's son! who was the son of Sahadeva, and a most excell
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! यही वह महर्षिगणसेवित पुण्यमयी यमुना है जिसके तटपर अनेक यज्ञ हो चुके हैं। यह पापके भयको दूर भगानेवाली है। कुन्तीनन्दन! यहीं महान् धनुर्धर राजा मान्धाताने स्वयं यज्ञ किया था। दानिशिरोमणि सहदेव-कुमार सोमकने भी इसीके तटपर यज्ञानुष्ठान किया॥२५-२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि सौकन्यदल्लि नूराइप्पत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

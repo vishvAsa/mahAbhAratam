@@ -14,6 +14,11 @@ title_full = "043 युधिष्ठिरद्वारा भगवान�
 
 युधिष्ठिरद्वारा भगवान् श्रीकृष्णकी स्तुति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनामशतस्तुति (1-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "043 युधिष्ठिरद्वारा भगवान�
 <details><summary>Ganguli (vv. 1–3)</summary>
 
 "Vaisampayana said, 'After this king Yudhishthira of magnanimous soul caused the Sraddha rites to be performed of every one of his kinsmen slain in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राज्यवन्नु पडॆदु अभिषिक्तनाद महाप्राज्ञ युधिष्ठिरनु शुचियागि कैमुगिदु दाशार्ह पुंडरीकाक्षनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“कृष्ण! यदुशार्दूल! निन्न प्रसाददिंद, नीति-बलगळिंद, बुद्धि-विक्रमगळिंद नानु पितृ-पितामहर ई राज्यवन्नु पुनः पडॆदुकॊंडिद्देनॆ. पुंडरीकाक्ष! अरिंदम! पुनः पुनः निनगॆ नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव कृष्ण प्रसादेन नयेन च बलेन च।  
@@ -93,6 +108,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 King Dhritarashtra also of great fame, gave away, for the good of his sons in the other world, excellent food, and kine, and much wealth, and many beautiful and costly gems (unto the Brahmanas).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नन्नु एकनॆंदू, पुरुषनॆंदू, सात्वतर पतियॆंदू परमऋषिगळु अनेक नामगळिंद बहुविधगळल्लि स्तुतिसुत्तारॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -125,6 +145,11 @@ King Dhritarashtra also of great fame, gave away, for the good of his sons in th
 Yudhishthira accompanied by Draupadi, gave much wealth for the sake of Drona and the high-souled Karna, of Dhrishtadyumna and Abhimanyu, of the Rakshasa Ghatotkacha, the son of Hidimva, and of Virata, and his other well-wishers that had served him loyally, and of Drupada and the five sons of Draupadi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विश्वकर्म! विश्वात्मन्! विश्वसंभव! विष्णु! जिष्णु! हरि! कृष्ण! वैकुंठ! पुरुषोत्तम! निनगॆ नमस्कार!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वकर्मन्‌ नमस्तेऽस्तु विश्वात्मन् विश्वसम्भव।  
@@ -149,6 +174,17 @@ Yudhishthira accompanied by Draupadi, gave much wealth for the sake of Drona and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नीनु एळु बारि अदितिय गर्भदल्लि अवतरिसिदॆ[^bmr_12_043_43_1]! नीनॊब्बने पृश्निगर्भ[^bmr_12_043_43_2]नॆंदु करॆयिसिकॊंडिरुवॆ! त्रियुग[^bmr_12_043_43_3]नॆंदू निन्नन्नु करॆयुत्तारॆ!
+
+[^bmr_12_043_43_1]: सप्तधा विष्ण्वाख्य आदित्यो वामनश्चेति द्वेधा आदित्यामेव जन्म।   ततः आदितेः रूपांतरेषु पृश्निप्रभृतिषु क्रमात्पृश्निगर्भ परशुरामः दाशरथीरामः यादवौ रामकृष्णौ चेति सर्वेषु गर्भेषु एक एव त्वं न तु प्रतिगर्भं भिन्नः - अर्थात् आदित्य मत्तु वामननागि ऎरडु बारि अदितियल्लि गर्भस्थनागिद्दनॆंदू, अदितिय पृश्निये मॊदलाद जन्मांतरगळल्लि परशुराम, राम, बलराम मत्तु कृष्णरागि हुट्टिदवनु ऒब्बने ऎंदु व्याख्यानकाररु अर्थैसिद्दारॆ. (भारत दर्शन, संपुट 21, पुटसंख्यॆ 365-366).
+
+[^bmr_12_043_43_2]: पृश्नियु कृष्णन तायि देवकियु तन्न पूर्व जन्मदल्लि सुतप ऎंब प्रजापतियागिद्द वसुदेवन पत्नियागिद्दळु. आदुदरिंद कृष्णनिगॆ पृश्णिगर्भनॆंब हॆसरु. वसुदेव-देवकियरु सुतप-पृश्नियरागिद्दाग उग्र तपस्सन्नाचरिसि परमात्मनल्लि अवनंथह पुत्रनागबेकॆंदु बेडिकॊंडिद्दरु.
+
+[^bmr_12_043_43_3]: ्रियुगं ऎन्नुवुदक्कॆ व्याख्यानकाररु मूरु युग्मगळु इरुवंथवनु ऎंदु अर्थैसिद्दारॆ. धर्म-ज्ञान-वैराग्य-ऐश्वर्य-श्री-यशस्सु इवे आ मूरु युग्मगळु. (भारत दर्शन, संपुट 21, पुटसंख्यॆ 367).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -180,6 +216,21 @@ Yudhishthira accompanied by Draupadi, gave much wealth for the sake of Drona and
 For the sake of each of these, the king gratified thousands of Brahmanas with gifts of wealth and gems, and kine and clothes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्नन्नु शुचिश्रव[^bmr_12_043_43_4], हृषीकेश[^bmr_12_043_43_5], घृतार्चि[^bmr_12_043_43_6], हंस ऎंदु करॆयुत्तारॆ. मुक्कण्ण शंभु मत्तु नीनु ऒंदे आगिरुविरि! नीनु विभु[^bmr_12_043_43_7] मत्तु दामोदर[^bmr_12_043_43_8]!
+
+[^bmr_12_043_43_4]: निन्न कीर्तियु परमपवित्रवादुदु.
+
+[^bmr_12_043_43_5]: इंद्रियगळ प्रेरक
+
+[^bmr_12_043_43_6]: घृतदिंद हत्ति उरियुव यज्ञेश्वर
+
+[^bmr_12_043_43_7]: सर्वत्रव्यापक .
+
+[^bmr_12_043_43_8]: कृष्णन तुंटतनवन्नु तडॆयलारदे यशोदॆयु हग्गदिंद अवन हॊट्टॆयन्नु कट्टि आ हग्गवन्नु ऒरळुकल्लिगॆ कट्टिदुदरिंद कृष्णनिगॆ दामोदरनॆंब हॆसरायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुचिश्रवा हृषीकेशो घृतार्चिर्हंस उच्यते।  
@@ -204,6 +255,47 @@ For the sake of each of these, the king gratified thousands of Brahmanas with gi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीने वराह, अग्नि, बृहद्भानु[^bmr_12_043_43_9], वृषण[^bmr_12_043_43_10], तार्क्ष्यलक्षण[^bmr_12_043_43_11], अनीकसाह[^bmr_12_043_43_12], पुरुष[^bmr_12_043_43_13], शिपिविष्ट[^bmr_12_043_43_14], उरुक्रम[^bmr_12_043_43_15], वाचिष्ठ, उग्र, सेनानी, सत्य, वाजसनि[^bmr_12_043_43_16], गुह, अच्युत, अरिगळ विनाशक, संकृति[^bmr_12_043_43_17], विकृति[^bmr_12_043_43_18], वृष[^bmr_12_043_43_19], कृतवर्त्मा[^bmr_12_043_43_20], अद्रि[^bmr_12_043_43_21], वृषगर्भ[^bmr_12_043_43_22], वृषाकपि[^bmr_12_043_43_23], सिंधुक्षिदूर्मि[^bmr_12_043_43_24], त्रिककु[^bmr_12_043_43_25], त्रिधाम, त्रिवृदच्युत[^bmr_12_043_43_26]!
+
+[^bmr_12_043_43_9]: सूर्य .
+
+[^bmr_12_043_43_10]: धर्म .
+
+[^bmr_12_043_43_11]: गरुडध्वज .
+
+[^bmr_12_043_43_12]: सेनॆगळन्नु सहिसिकॊळ्ळतक्कवनु
+
+[^bmr_12_043_43_13]: अंतर्यामि परमात्म
+
+[^bmr_12_043_43_14]: ऎल्लरल्लियू आत्मरूपनागिरुववनु
+
+[^bmr_12_043_43_15]: वामन .
+
+[^bmr_12_043_43_16]: अन्नदात .
+
+[^bmr_12_043_43_17]: संस्कार संपन्न
+
+[^bmr_12_043_43_18]: संस्कारगळिल्लदवनु .
+
+[^bmr_12_043_43_19]: धर्म .
+
+[^bmr_12_043_43_20]: यज्ञस्वरूप .
+
+[^bmr_12_043_43_21]: ऎल्लक्कू मूल कारणनु
+
+[^bmr_12_043_43_22]: धर्मगर्भ .
+
+[^bmr_12_043_43_23]: हरि-हर रूपि
+
+[^bmr_12_043_43_24]: समुद्रस्वरूपि .
+
+[^bmr_12_043_43_25]: कर्ममाडलु योग्यवाद पूर्वोत्तर मत्तु ईशान्य दिक्कुगळ स्वरूपि
+
+[^bmr_12_043_43_26]: स्वर्गदिंद च्युतनागि अवतरिसिदवनु
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -291,6 +383,19 @@ The king performed the Sraddha rite for the good in the next world, of every one
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीने साम्राट, विराट, स्वराट, मत्तु सुरराज! नीने धर्मद, भव[^bmr_12_043_43_27], विभु[^bmr_12_043_43_28], भू, अभिभु. कृष्ण[^bmr_12_043_43_29], कृष्णवर्त्मा[^bmr_12_043_43_30]!
+
+[^bmr_12_043_43_27]: ऎल्लवुगळ उत्पत्ति कारण
+
+[^bmr_12_043_43_28]: सर्वत्र व्यापी
+
+[^bmr_12_043_43_29]: ऎल्लवन्नू तन्न कडॆगॆ आकर्षिसिकॊळ्ळुव
+
+[^bmr_12_043_43_30]: अग्नि .
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्राड् विराट् स्वराट् चैव सुरराजो भवोद्भवः।  
@@ -321,6 +426,17 @@ The king performed the Sraddha rite for the good in the next world, of every one
 And the king also, for the good of the souls of all his friends, caused houses to be founded for the distribution of food, and places for the distribution of water, and tanks to be excavated in their names.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्नन्नु स्विष्टकृतु[^bmr_12_043_43_31]वॆंदू, भिषगावर्त[^bmr_12_043_43_32]नॆंदू, कपिल, वामन, यज्ञ, ध्रुव, पतंग[^bmr_12_043_43_33], मत्तु जयत्सेननॆंदू करॆयुत्तारॆ.
+
+[^bmr_12_043_43_31]: सकलाभिष्टगळन्नू नॆरवेरिसिकॊडुववनु
+
+[^bmr_12_043_43_32]: अश्विनी देवतॆगळ तंदॆ सूर्य
+
+[^bmr_12_043_43_33]: गरुड .
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्विष्टकृद् भिषजावर्तः कपिलस्त्वं च वामनः।  
@@ -345,6 +461,27 @@ And the king also, for the good of the souls of all his friends, caused houses t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नन्नु शिखंडी[^bmr_12_043_43_34], नहुष, बभ्रु[^bmr_12_043_43_35], दिवस्पृक्[^bmr_12_043_43_36], पुनर्वसु[^bmr_12_043_43_37], सुबभ्रु[^bmr_12_043_43_38], सुषेण[^bmr_12_043_43_39], दुंदुभि[^bmr_12_043_43_40], गभस्तिनेमि[^bmr_12_043_43_41], श्रीपद्म, पुष्कर, पुष्पधारी, ऋभु, विभु, सर्वसूक्ष्म, सावित्र ऎंदू करॆयुत्तारॆ.
+
+[^bmr_12_043_43_34]: नविलुगरियन्नु धरिसिदवनु
+
+[^bmr_12_043_43_35]: भूमियन्नु धरिसिरुव अनंतरूपी
+
+[^bmr_12_043_43_36]: ऒंदे कालिनल्लि आकाशवन्नु अळॆदवनु
+
+[^bmr_12_043_43_37]: ब्रह्मादिदेवतॆगळलि अंतरात्मरूपनागि पुनः वासमाडुववनु
+
+[^bmr_12_043_43_38]: कंदुबण्णदवनु .
+
+[^bmr_12_043_43_39]: यज्ञदल्लि हेरळ सुवर्णवन्नु दक्षिणॆयागि कॊट्टवनु
+
+[^bmr_12_043_43_40]: दुंदुभि ऎन्नुव राक्षसनन्नु संहरिसिदवनु
+
+[^bmr_12_043_43_41]: किरणगळे रथद चक्रगळागिरुव सूर्य
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -412,6 +549,13 @@ Thus paying off the debt he owed to them and avoiding the chance of censure in t
 He showed due honour, as before, unto Dhritarashtra, and Gandhari, and Vidura, and unto all the superior Kauravas and unto all the officers. Full of kindness, the Kuru king honoured and protected all those ladies also who had, in consequence of the battle, been deprived of their heroic husbands and sons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु अंभोनिधि[^bmr_12_043_43_42]यु. नीनु ब्रह्म, पवित्र धाम मत्तु धन्व. केशव! निन्नन्नु हिरण्यगर्भनॆंदू, स्वधा मत्तु स्वाहा ऎंदू करॆयुत्तारॆ.
+
+[^bmr_12_043_43_42]: समुद्र .
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अम्भोनिधिस्त्वं ब्रह्मा त्वं पवित्रं धाम धामवित्।  
@@ -437,6 +581,11 @@ He showed due honour, as before, unto Dhritarashtra, and Gandhari, and Vidura, a
 <details><summary>Ganguli (vv. 16–17)</summary>
 
 The puissant king, with great compassion, extended his favours to the destitute and the blind and the helpless by giving them food, clothes and shelter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! यावुदर योनि मत्तु प्रलयनू नीनागिरुवॆयो आ विश्ववन्नु मॊदलु नीने सृष्टिसुवॆ. विश्वयोने! ई विश्ववु निन्नदे वशदल्लिद्दॆ. शार्ङ्ग-चक्र-खड्गपाणिये! निनगॆ नमस्कारवु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -468,6 +617,11 @@ The puissant king, with great compassion, extended his favours to the destitute 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सभामध्यदल्लि धर्मराजनु हीगॆ स्तुतिसलु प्रसन्ननाद यादवाग्र्य पुष्कराक्ष कृष्णनु ज्येष्ठ पांडव भारतनन्नु उत्तम मातुगळिंद अभिनंदिसिदनु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -507,6 +661,11 @@ Freed from foes and having conquered the whole Earth, king Yudhishthira began to
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो धर्मराज युधिष्ठिरद्वारा वर्णित भगवान् श्रीकृष्णके इन सौ नामोंका पाठ या श्रवण करता है, वह सब पापोंसे मुक्त हो जाता है॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि वासुदेवस्तुति ऎन्नुव नल्वत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

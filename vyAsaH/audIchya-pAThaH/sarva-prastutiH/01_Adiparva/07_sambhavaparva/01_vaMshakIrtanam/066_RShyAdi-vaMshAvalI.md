@@ -32,6 +32,11 @@ title_full = "066 महर्षियों तथा कश्यप-पत�
 
 महर्षियों तथा कश्यप-पत्नियोंकी संतान-परम्पराका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्रह्मन मानस पुत्ररु (1-5). दक्षन मक्कळु (6-15). प्रजापतिय संतान (16-35). ऋषिगळु (36-45). देवगणगळु (46-60).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -52,6 +57,11 @@ title_full = "066 महर्षियों तथा कश्यप-पत�
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'It is known that the spiritual sons of Brahman were the six great Rishis (already mentioned). There was another of the name of Sthanu. And the sons of Sthanu, gifted with great energy, were, it is known, eleven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आरु महर्षिगळु ब्रह्मन मानस पुत्ररॆंदु तिळिदिद्देवॆ. अवन एळनॆय पुत्र स्थाणु. स्थाणुविगॆ हन्नॊंदु विख्यात, परम मनस्क मक्कळिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -91,6 +101,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 They were Mrigavayadha, Sarpa, Niriti of great fame: Ajaikapat, Ahivradhna, and Pinaki, the oppressor of foes; Dahana and Iswara, and Kapali of great splendour; and Sthanu, and the illustrious Bharga. These are called the eleven Rudras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मृगव्याध, शर्व, महायशस्वि निरृति, अजैकपाद, अहिर्बुध्न्य, परंतप पिनाकी, दहन, ईश्वर, महाद्युति कपाली, स्थाणु, मत्तु भगवान् भव इवरॆल्लरू एकादश रुद्ररॆंदु करॆयल्पट्टिद्दारॆ. [^bmr_01_060_60_1]
+
+[^bmr_01_060_60_1]: सर्पश्च ऎंब पाठांतरविदॆ (नीलकंठ).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृगव्याधश्च सर्पश्च निर्ऋतिश्च महायशाः।  
@@ -126,6 +143,11 @@ They were Mrigavayadha, Sarpa, Niriti of great fame: Ajaikapat, Ahivradhna, and 
 It hath been already said, that Marichi, Angiras. Atri, Pulastya, Pulaha, and Kratu--these six great Rishis of great energy--are the sons of Brahman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मरीचि, अंगिरस, अत्रि, पुलस्त्य, पुलह मत्तु क्रतु ई आरु वीर्यवंत महर्षिगळु ब्रह्मन पुत्ररु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मरीचिरङ्गिरा अत्रिः पुलस्त्यः पुलहः क्रतुः।  
@@ -153,6 +175,15 @@ It hath been already said, that Marichi, Angiras. Atri, Pulastya, Pulaha, and Kr
 It is well-known in the world that Angiras's sons are three,--Vrihaspati, Utathya, and Samvarta, all of rigid vows. And, O king, it is said that the sons of Atri are numerous. And, being great Rishis, they are all conversant with the Vedas, crowned with ascetic success, and of souls in perfect peace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंगिरसनिगॆ लोकगळल्लि सर्वत्र विश्रुत मूरु धृतव्रत पुत्ररादरु: बृहस्पति, उतथ्य, मत्तु संवर्त[^bmr_01_060_60_2].
+
+[^bmr_01_060_60_2]: बृहस्पति मत्तु संवर्तर नडुविन पैपोटि मत्तु संवर्तनु मरुत्तन यज्ञवन्नु माडिसुव कथॆयन्नु महाभारतद अश्वमेधिक पर्वदल्लि व्यासनु युधिष्ठिरनिगॆ हेळुत्तानॆ.
+
+मनुजाधिप! अत्रिय मक्कळु बहळ ऎंदु केळिद्देवॆ. अवरॆल्लरू वेदविदरू, सिद्धरू, शांतात्मरू आद महर्षिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयस्त्वङ्गिरसः पुत्रा लोके सर्वत्र विश्रुताः।  
@@ -178,6 +209,15 @@ It is well-known in the world that Angiras's sons are three,--Vrihaspati, Utathy
 <details><summary>Ganguli</summary>
 
 And, O tiger among kings, the sons of Pulastya of great wisdom are Rakshasas, Monkeys, Kinnaras (half-men and half-horses), and Yakshas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राक्षस, वानर मत्तु किन्नररु पुलस्त्यन मक्कळु. मृग, सिंह, व्याघ्र, मत्तु किंपुरुषरु पुलहन मक्कळु. [^bmr_01_060_60_3] [^bmr_01_060_60_4]
+
+[^bmr_01_060_60_3]: नीलकंठीयदल्लि इल्लि यक्षरू कूड पुलस्त्यन संतानवॆंदु सूचिसुव ई श्लोकार्धविदॆ: यक्षाश्च मनुजव्याघ्र पुत्रास्तस्य च धीमतः।
+
+[^bmr_01_060_60_4]: पुलहस्य सुता राजन् शरभाश्च प्रकीर्तिताः। सिंहाः किंपुरुषाव्याघ्रा ऋक्षा ईहामृगस्तथा।। ऎंब पाठांतरविदॆ (नीलकंठ).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -241,6 +281,13 @@ And, O king, the son of Pulaha were, it is said, the Salabhas (the winged insect
 And the sons of Kratu, sacred as sacrifices, are the companions of Surya, (the Valikhilyas), known in three worlds and devoted to truth and vows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रतु समराद, मूरू लोकगळल्लि विशृत सत्यव्रतपरायण सूर्यन सहचारि पुत्ररु[^bmr_01_060_60_5] क्रतुविगॆ जनिसिदरु.
+
+[^bmr_01_060_60_5]: इवरे वालखिल्यरु मत्तु इवर संख्यॆ अरवत्तु साविर ऎंदु गोरखपुरद गीता प्रॆस् संपुटदल्लिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रतोः क्रतुसमाः पुत्राः पतङ्गसहचारिणः।  
@@ -276,6 +323,13 @@ And the sons of Kratu, sacred as sacrifices, are the companions of Surya, (the V
 And, O protector of the Earth, the illustrious Rishi Daksha, of soul in complete peace, and of great asceticism, sprung from the right toe of Brahman. And from the left toe of Brahman sprang the wife of the high-souled Daksha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवी पाल! पुत्ररल्लि मत्तु पुत्रवंतरल्लि श्रेष्ठ भगवान् ऋषि दक्षनु ब्रह्मन ऎड अंगुष्ठदिंद जनिसिदनु. [^bmr_01_060_60_6]
+
+[^bmr_01_060_60_6]: शांतात्मा सुमहातपाः ऎंब पाठांतरविदॆ (नीलकंठ).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दक्षस्त्वजायताङ्‌गुष्ठाद् दक्षिणाद् भगवानृषिः ।  
@@ -301,6 +355,11 @@ And, O protector of the Earth, the illustrious Rishi Daksha, of soul in complete
 And the Muni begat upon her fifty daughters; and all those daughters were of faultless features and limbs and of eyes like lotus-petals.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महात्मन भार्यॆयु अवन बल अंगुष्ठदिंद हुट्टिदळु. आ मुनियु अवळिंद ऐवत्तु कन्यॆयरन्नु पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वामादजायताङ्‌गुष्ठाद् भार्या तस्य महात्मनः।  
@@ -324,6 +383,13 @@ And the Muni begat upon her fifty daughters; and all those daughters were of fau
 <details><summary>Ganguli</summary>
 
 And the lord Daksha, not having any sons, made those daughters his Putrikas (so that their sons might belong both to himself and to their husbands).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ ऎल्ल कन्यॆयरू अनवद्यांगियरू, कमललोचनॆयरू आगिद्दरु. पुत्रहीननागिद्द प्रजापतियु अवरन्ने पुत्रिकरन्नागिरिसिकॊंडनु[^bmr_01_060_60_7].
+
+[^bmr_01_060_60_7]: मत्तु अवर विवाह कार्यवन्नू पुत्रिका धर्मवन्नु अनुसरिसिये माडिदनु. मनुस्मृतियल्लि दक्षने पुत्रिका-विधिय प्रवर्तकनॆंदु हेळल्पट्टिदॆ. पुत्रिका विधिय लक्षणवन्नु हीगॆ वर्णिसलागिदॆ: अपुत्रोऽनेन विधिना सुतां कुर्वीत पुत्रिकाम्। यदपत्यं भवेदस्यां तन्मम स्यात् स्वधाकरम्।। अर्थात् यारिगॆ पुत्रनिल्लवो अवनु ई विधियल्लि तन्न पुत्रियन्नु पुत्रिकॆयन्नागि माडिकॊळ्ळबहुदु: ई कन्यॆय गर्भदल्लि हुट्टुव बालकनु नन्न श्राद्धादि कर्मगळन्नु माडुव पुत्ररूपियागलि ऎंदु संकल्पमाडिकॊळ्ळबेकु.(मनुस्मृति 9:127).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -353,6 +419,11 @@ And the lord Daksha, not having any sons, made those daughters his Putrikas (so 
 And Daksha bestowed, according to the sacred ordinance, ten of his daughters on Dharma, twenty-seven on Chandra (the Moon), and thirteen on Kasyapa. Listen as I recount the wives of Dharma according to their names.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवरल्लि हत्तु कन्यॆयरन्नु धर्मनिगॆ, इप्पत्तेळु कन्यॆयरन्नु चंद्रनिगॆ मत्तु हदिमूरु कन्यॆयरन्नु कश्यपनिगॆ देव विधियंतॆ कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददौ स दश धर्माय सप्तविंशतिमिन्दवे।  
@@ -378,6 +449,11 @@ And Daksha bestowed, according to the sacred ordinance, ten of his daughters on 
 <details><summary>Ganguli</summary>
 
 They are ten in all--Kirti, Lakshmi, Dhriti, Medha, Pushti, Sraddha, Kria, Buddhi, Lajja, and Mali. These are the wives of Dharma as appointed by the Self-create.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु ईग धर्मन पत्निगळ हॆसरुगळन्नु हेळुत्तेनॆ, केळु. कीर्ति, लक्ष्मि, धृति, मेधा, पुष्टि, श्रद्धा, क्रिया, बुद्धि, लज्जा, मति – इवरु धर्मन हत्तु पत्नियरु. स्वयंभु ब्रह्मनु इवरॆल्लरन्नू धर्मद्वारगळन्नागि विहिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -410,6 +486,11 @@ They are ten in all--Kirti, Lakshmi, Dhriti, Medha, Pushti, Sraddha, Kria, Buddh
 <details><summary>Ganguli</summary>
 
 It is known also throughout the world that the wives of Soma (Moon) are twenty-seven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सोमन इप्पत्तेळु पत्नियरु लोकपरिशृतरागिद्दारॆ. आ शुभव्रतॆ सोमपत्नियरु ऎल्लरू कालद कण्णुगळागिद्दु नक्षत्र योगिनियरागि लोकयात्रॆयल्लि निरतरागिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -453,6 +534,13 @@ And the wives of Soma, all of sacred vows, are employed in indicating time; and 
 "And Brahman had another son named Manu. And Manu had a son of the name of Prajapati. And the sons of Prajapati were eight and were called Vasus whom I shall name in detail. They were Dhara, Dhruva, Soma, Aha, Anila, Anala, Pratyusha, and Prabhasa. These eight are known as the Vasus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पितामह ब्रह्मन स्तनदिंद हुट्टिद कारणदिंद मुनि धर्मदेवनु अवन पुत्रनॆनिसिकॊंडनु. प्रजापति दक्षनू ब्रह्मन मगने. धर्मनिगॆ दक्षकन्यॆयरल्लि ऎंटु पुत्ररु जनिसिदरु – अवरे अष्टवसुगळु. अवर कुरितु विस्तारवागि हेळुत्तेनॆ.
+
+धर, धृव, सोम, अह, अनिल, अनल, प्रत्यूष, मत्तु प्रभास इवरु अष्ट वसुगळॆंदु करॆयल्पट्टिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वा नक्षत्रयोगिन्यो लोकयात्राविधानतः ।  
@@ -493,6 +581,13 @@ And the wives of Soma, all of sacred vows, are employed in indicating time; and 
 Of these, Dhara and the truth-knowing Dhruva were born of Dhumra; Chandramas (Soma) and Swasana (Anila) were born of the intelligent Swasa; Aha was the son of Rata: and Hutasana (Anala) of Sandilya; and Pratyusha and Prabhasa were the sons of Prabhata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर मत्तु ब्रह्मविद धृवरु धूम्राळ मक्कळु. चंद्रनु मनस्विनियल्लि मत्तु श्वसननु (अनिलनु) श्वसळल्लि जनिसिदरु.
+
+अहनु रतळ पुत्र. हुताशननु शांडिलिय पुत्र. प्रत्यूष मत्तु प्रभासरु प्रभातळ पुत्ररॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धूम्रायास्तु धरः पुत्रो ब्रह्मविद्यो ध्रुवस्तथा।  
@@ -525,6 +620,11 @@ Of these, Dhara and the truth-knowing Dhruva were born of Dhumra; Chandramas (So
 And Dhara had two sons, Dravina and Huta-havya-vaha. And the son of Dhruva is the illustrious Kala (Time), the destroyer of the worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रविण मत्तु हुतहव्यहरु धरन पुत्ररु. लोकप्रकालन भगवान् कालनु ध्रुवन पुत्र.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धरस्य पुत्रो द्रविणो हुतहव्यवहस्तथा।  
@@ -550,6 +650,11 @@ And Dhara had two sons, Dravina and Huta-havya-vaha. And the son of Dhruva is th
 And Soma's son is the resplendent Varchas. And Varchas begot upon his wife Manohara three sons--Sisira, and Ramana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सोमनिगॆ मनोहरॆयल्लि जनरु वर्चस्वी ऎनिसिकॊळ्ळुव वर्चा ऎंब सुतनादनु. अनंतर शिशिर, प्राण मत्तु रमणरु जनिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोमस्य तु सुतो वर्चा वर्चस्वी येन जायते।  
@@ -573,6 +678,15 @@ And Soma's son is the resplendent Varchas. And Varchas begot upon his wife Manoh
 <details><summary>Ganguli</summary>
 
 And the son of Aha were Jyotih, Sama, Santa, and also Muni. And the son of Agni is the handsome Kumara born in a forest of reeds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अहन सुतरु ज्योति, श्रम, शांत मत्तु मुनि. शरवणालय श्रीमान् कुमारनु अग्निय पुत्र. अवनिगॆ शाख, विशाख मत्तु कॊनॆयव नैगमेष ऎन्नुव तम्मंदिरु[^bmr_01_060_60_9]. कृत्तिकॆयरिंद पोषिसल्पट्ट अवनु कार्तिकेयनॆंदु करॆयल्पट्टनु. [^bmr_01_060_60_8]
+
+[^bmr_01_060_60_9]: कॆलवु पुराणगळल्लि शाख, विशाख मत्तु नैगमेय – ई मूरू कार्तिकेयनद्दे हॆसरुगळॆंदु हेळुत्तारॆ. कॆलवॊंदु कडॆ ई मूवरु कार्तिकेयन मक्कळॆंदु हेळलागिदॆ. कल्पभेददिंदागि इवॆल्लवू सरियागिद्दिरबहुदु (गोरखपुर गीता प्रॆस् संपुट).
+
+[^bmr_01_060_60_8]: शमः ऎंब पाठांतरविदॆ (नीलकंठ).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -632,6 +746,13 @@ And, he is also called Kartikeya because he was reared by Krittika and others. A
 And the wife of Anila is Siva, and Siva's son were Manojava and Avijnataagati. These two were the sons of Anila.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनिलन भार्यॆ शिवा; अवर मक्कळु पुरोजव मत्तु अविज्ञातगति. इवरु अनिलन ईर्वरु पुत्ररु. [^bmr_01_060_60_10]
+
+[^bmr_01_060_60_10]: मनोजवः ऎंब पाठांतरविदॆ (नीलकंठ).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिलस्य शिवा भार्या तस्याः पुत्रो मनोजवः।  
@@ -660,6 +781,13 @@ And the wife of Anila is Siva, and Siva's son were Manojava and Avijnataagati. T
 The son of Pratyusha, you must know, is the Rishi named Devala; and Devala had two sons who were both exceedingly forgiving and of great mental power. And the sister of Vrihaspati, the first of women, uttering the sacred truth, engaged in ascetic penances, roamed over the whole earth; and she became the wife of Prabhasa, the eighth Vasu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषि देवलनु प्रत्यूषन पुत्रनॆंदु हेळुत्तारॆ. देवलनिगॆ क्षमावंतरू विद्वांसरू आद ईर्वरु पुत्ररादरु.
+
+बृहस्पतिय तंगि वरस्त्री, ब्रह्मचारिणी, योगसिद्धॆ, मत्तु निरासक्तळागि सर्व जगत्तन्नू संचरिसिदवळु ऎंटने वसु प्रभासन भार्यॆयु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्यूषस्य विदुः पुत्रमृषिं नाम्नाथ देवलम्।  
@@ -686,6 +814,11 @@ The son of Pratyusha, you must know, is the Rishi named Devala; and Devala had t
 <details><summary>Ganguli</summary>
 
 And she brought forth the illustrious Viswakarman, the founder of all arts. And he was the originator of a thousand arts, the engineer of the immortals, the maker of all kinds of ornaments, and the first of artists. And he it was who constructed the celestial cars of the gods, and mankind are enabled to live in consequence of the inventions of that illustrious one. And he is worshipped, for that reason, by men. And he is eternal and immutable, this Viswakarman.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरल्लि शिल्पप्रजापति, सहस्र शिल्पगळ कर्तृ, मूवत्तु देवतॆगळ शिल्पि, सर्व भूषणगळ कर्त, शिल्पवंतरल्लिये श्रेष्ठ, देवतॆगळ दिव्य विमानगळन्नु रचिसिद महाभाग विश्वकर्मनु जनिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -733,6 +866,11 @@ And she brought forth the illustrious Viswakarman, the founder of all arts. And 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई महात्मन शिल्पदिंद उपजीविसुव मनुष्यरु नित्यनू अव्ययनू आद ई विश्वकर्मनन्नु पूजिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनुष्याश्चोपजीवन्ति यस्य शिल्पं महात्मनः।  
@@ -752,6 +890,11 @@ And she brought forth the illustrious Viswakarman, the founder of all arts. And 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वलोकसुखकारक भगवान् धर्मनु नररूपवन्नु धरिसि ब्रह्मन ऎड स्तनवन्नु ऒडॆदु हॊरबंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -781,6 +924,11 @@ And she brought forth the illustrious Viswakarman, the founder of all arts. And 
 <details><summary>Ganguli</summary>
 
 And Ahasta (Dharma) hath three excellent sons capable of charming every creature. And they are Sama, Kama, Harsha (Peace, Desire, and Joy). And by their energy they are supporting the worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ सर्वभूतमनोहर, तम्म तेजस्सिनिंद लोकवन्नॆल्ल परिपालिसुत्तिरुव मूवरु पुत्ररादरु: शम, काम मत्तु हर्ष.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -813,6 +961,13 @@ And Ahasta (Dharma) hath three excellent sons capable of charming every creature
 And the wife of Kama is Rati, of Sama is Prapti; and the wife of Harsha is Nanda. And upon them, indeed, are the worlds made to depend.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कामन भार्यॆ रति, शमन अंगनॆ प्राप्ति, मत्तु हर्षन भार्यॆ नंदी. इवरल्लिये संपूर्णलोकगळु प्रतिष्ठितगॊंडिवॆ. [^bmr_01_060_60_11]
+
+[^bmr_01_060_60_11]: नंदा ऎंब पाठांतरविदॆ (नीलकंठ).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामस्य तु रतिर्भार्या शमस्य प्राप्तिरङ्गना।  
@@ -843,6 +998,11 @@ And the wife of Kama is Rati, of Sama is Prapti; and the wife of Harsha is Nanda
 "And the son of Marichi is Kasyapa. And Kasyapa's offspring are the gods and the Asuras. And, therefore, is Kasyapa, the Father of the worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपशार्दूल! कश्यपनु मरीचिय पुत्र मत्तु कश्यपनिंद सुरासुररु उत्पन्नरादरु. हीगॆ कश्यपनु लोकगळ आदि कारणनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मरीचेः कश्यपः पुत्रः कश्यपस्य सुरासुराः।  
@@ -868,6 +1028,13 @@ And the wife of Kama is Rati, of Sama is Prapti; and the wife of Harsha is Nanda
 <details><summary>Ganguli</summary>
 
 And Tvashtri, of the form of Vadava (a mare), became the wife of Savitri. And she gave birth, in the skies, to two greatly fortunate twins, the Aswins. And, O king, the sons of Aditi are twelve with Indra heading them all.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यन पत्नि, त्वष्टन मगळु, परम सौभाग्यवति संज्ञॆयु हॆण्णु कुदुरॆय रूपधारणॆ माडिकॊंडु अंतरिक्षदल्लि अश्विनीकुमाररिब्बरिगॆ जन्मवित्तळु.
+
+नराधिप! शक्रन नायकत्वदल्लिरुव हन्नॆरडु आदित्यरल्लि यारल्लि मत्तु यार मेलॆ लोकगळॆल्लवू निंतिवॆयो आ विष्णुवे किरियवनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -915,6 +1082,13 @@ And Tvashtri, of the form of Vadava (a mare), became the wife of Savitri. And sh
 And the youngest of them all was Vishnu upon whom the worlds depend.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति नानु मूवत्मूरु[^bmr_01_060_60_12] देवतॆगळ कुरितु हेळिद्देनॆ. ईग अवरिगॆ अन्वयिसुव पक्ष, कुल मत्तु गणगळ कुरितु हेळुत्तेनॆ.
+
+[^bmr_01_060_60_12]: ऎंटु वसुगळु, हन्नॊंदु रुद्ररु, हन्नॆरडु आदित्यरु, प्रजापति मत्तु वषट्कार – इवरे मूवत्मूरु देवतॆगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयस्त्रिंशत इत्येते देवास्तेषामहं तव।  
@@ -943,6 +1117,11 @@ And the youngest of them all was Vishnu upon whom the worlds depend.
 <details><summary>Ganguli</summary>
 
 "These are the thirty-three gods (the eight Vasus, the eleven Rudras, the twelve Adityas, Prajapati, and Vashatkara). I shall now recount their progeny according to their Pakshas, Kulas, and Ganas. The Rudras, the Saddhyas, the Maruts, the Vasus, the Bhargavas, and the Viswedevas are each reckoned as a Paksha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रुद्रर ऒंदु बेरॆये पक्ष अथवा गणविदॆ. साध्य, मरुत् मत्तु वसुगळद्दू बेरॆ बेरॆ गणगळिवॆ. इदे प्रकार भार्गव मत्तु विश्वेदेवगणगळ कुरितू तिळिदुकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -975,6 +1154,11 @@ And the youngest of them all was Vishnu upon whom the worlds depend.
 Garuda the son of Vinata and the mighty Aruna also, and the illustrious Vrihaspati are reckoned among the Adityas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैनतेय गरुड, बलवान् अरुण, मत्तु भगवान् बृहस्पति इवरु आदित्य गणक्कॆ सेरिदवरॆंदु परिगणिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैनतेयस्तु गरुडो बलवानरुणस्तथा ।  
@@ -1000,6 +1184,11 @@ Garuda the son of Vinata and the mighty Aruna also, and the illustrious Vrihaspa
 The twin Aswins, all annual plants, and all inferior animals, are reckoned among the Guhyakas.
 
 "These are the Ganas of the gods recited to thee, O king! This recitation washes men of all sins.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईर्वरु अश्विनियरु, सर्व औषधिगळु मत्तु पशुगळन्नु गुह्यकरॆंदु तिळि. राजन्! ई रीति देवगणगळन्नु क्रमबद्धवागि हेळलागिदॆ. इदन्नु पठिसुव मनुष्यनु सर्वपापगळिंद मुक्तनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1058,6 +1247,11 @@ The twin Aswins, all annual plants, and all inferior animals, are reckoned among
 The learned Sukra is Bhrigu's son. And the learned Sukra becoming a planet and engaged according to the command of the Self-existent in pouring and withholding rain, and in dispensing and remitting calamities, traverses, for sustaining the lives of all the creatures in the three worlds, through the skies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवान् भृगुवु ब्रह्मन हृदयवन्नु सीळि हॊरबंदनु. भृगुविन पुत्र कवि, मत्तु विद्वान् शुक्रनु कविसुतनु. शुक्रनु ग्रहवागि मूरू लोकगळ जीवनरक्षणॆगॆ वृष्टि, अनावृष्टि, भय मत्तु अभयगळन्नु हुट्टिसुत्तिरुत्तानॆ. स्वयंभु ब्रह्मन प्रेरणॆयंतॆ समस्त लोकगळन्नु परिभ्रमिसुत्तिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भृगोः पुत्रः कविर्विद्वाञ्छुक्रः कविसुतो ग्रहः।  
@@ -1094,6 +1288,11 @@ The learned Sukra is Bhrigu's son. And the learned Sukra becoming a planet and e
 And the learned Sukra, of great intelligence and wisdom, of rigid vows, leading the life of a Brahmacharin, divided himself in twain by power of asceticism, and became the spiritual guide of both the Daityas and the gods. And after Sukra was thus employed by Brahman in seeking the welfare (of the gods and the Asuras), Bhrigu begot another excellent son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+योगाचार्य, महाबुद्धिवंत, मेधवी, ब्रह्मचारि, मत्तु  यतव्रतनाद अवनु दैत्य मत्तु सुरर गुरुवादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योगाचार्यो महाबुद्धिर्दैत्यानामभवद् गुरुः ।  
@@ -1118,6 +1317,11 @@ And the learned Sukra, of great intelligence and wisdom, of rigid vows, leading 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति विभु ब्रह्मनु भार्गव शुक्रनिगॆ लोकगळ योगक्षेमक्कॆंदु नियुक्तगॊळिसलु भार्गवनु इन्नॊब्ब पुत्र अनिंदित दीप्ततपस्वि, धर्मात्म मनीषिणि च्यवननन्नु पडॆदनु. भारत! अवनु तायियन्नु बिडुगडॆगॊळिसलु रोषगॊंडाग अवळ गर्भदिंद च्युतनागिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1179,6 +1383,11 @@ This was Chyavana who was like the blazing sun, of virtuous soul, and of great f
 And he came out, ripping open the thigh of Arushi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुविन कन्यॆ आरुषियु आ मनीषिणिय पत्नि. अवळ तॊडॆयन्नु सीळि महातपस्वि, महातेजस्वि बाल्यदल्लिये गुणयुक्त और्वनु जनिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरुषी तु मनोः कन्या तस्य पत्नी मनीषिणः।  
@@ -1209,6 +1418,11 @@ And he came out, ripping open the thigh of Arushi.
 And Aurva begot Richika. And Richika even in his boyhood became possessed of great power and energy, and of every virtue. And Richika begot Jamadagni. And the high-souled Jamadagni had four sons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+और्वन पुत्र ऋचीक मत्तु ऋचीकन मग जमदग्नि. महात्म जमदग्निगॆ नाल्वरु पुत्ररिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महातेजा महावीर्यो बाल एव गुणैर्युतः।  
@@ -1233,6 +1447,11 @@ And Aurva begot Richika. And Richika even in his boyhood became possessed of gre
 <details><summary>Ganguli</summary>
 
 And the youngest of them all was Rama (Parasurama). And Rama was superior to all his brothers in the possession of good qualities. And he was skilful in all weapons, and became the slayer of the Kshatriyas. And he had his passions under complete control.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरल्लि किरियवनु राम. आदरॆ अवनु गुणगळल्लि किरियवनिरलिल्ल. अवनु सर्वशस्त्रास्त्र कुशलनू, क्षत्रियांतकनू मत्तु जितेंद्रियनू आगिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1261,6 +1480,11 @@ And the youngest of them all was Rama (Parasurama). And Rama was superior to all
 And Aurva had a hundred sons with Jamadagni the eldest. And these hundred sons had offspring by thousands spread over this earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+और्वन नूरु पुत्ररल्लि जमदग्नियु हिरियवनागिद्दनु. अवरिगॆ सहस्रारु पुत्ररिद्दु भृगुकुलवु विस्तारवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 और्वस्यासीत् पुत्रशतं जमदग्निपुरोगमम् ।  
@@ -1284,6 +1508,11 @@ And Aurva had a hundred sons with Jamadagni the eldest. And these hundred sons h
 <details><summary>Ganguli</summary>
 
 "And Brahman had two other sons, viz., Dhatri and Vidhatri who stayed with Manu. Their sister is the auspicious Lakshmi having her abode amid lotuses. And the spiritual sons of Lakshmi are the sky-ranging horses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनिगॆ अन्य ऎरडु पुत्ररिद्दरु - धाता मत्तु विधात - अवर सृष्टिरूप रक्षणॆगळु लोकदल्लि सदा दॊरॆयुत्तिरुत्तवॆ. इवरु मनुविन संगड इरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1322,6 +1551,13 @@ And Aurva had a hundred sons with Jamadagni the eldest. And these hundred sons h
 <details><summary>Ganguli</summary>
 
 And the daughter born of Sukra, named Divi, became the eldest wife of Varuna. Of her were born a son named Vala and a daughter named Sura (wine), to the joy of the gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर तंगिये देवि पद्मगृहॆ, शुभॆ लक्ष्मि. अवळ मानस पुत्ररु आकाशचारिणि तुरगगळु.
+
+शुक्रनल्लि जनिसिद देवियु वरुणन हिरिय हॆंडति. अवळु बल ऎन्नुव पुत्रनिगू मत्तु सुरनंदिनियाद सुरा ऎन्नुव मगळिगू जन्मवित्तळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1365,6 +1601,11 @@ And the daughter born of Sukra, named Divi, became the eldest wife of Varuna. Of
 And Adharma (Sin) was born when creatures (from want of food) began to devour one another. And Adharma always destroys every creature.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अन्नकामि प्रजॆगळु अन्योन्यरन्नु भक्षिसुव समयदल्लि सर्व भूतविनाशक अधर्मन जन्मवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजानामन्नकामानामन्योन्यपरिभक्षणात् ।  
@@ -1393,6 +1634,11 @@ And Adharma (Sin) was born when creatures (from want of food) began to devour on
 <details><summary>Ganguli</summary>
 
 And Adharma hath Niriti for his wife, whence the Rakshasas who are called Nairitas (offspring of Niriti). And she hath also three other cruel sons always engaged in sinful deeds. They are Bhaya (fear), Mahabhaya (terror), and Mrityu (Death) who is always engaged in slaying every created thing. And, as he is all-destroying, he hath no wife, and no son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन भार्यॆयु निरृति मत्तु अवळल्लि नैरृतरॆंब राक्षसरु हुट्टिदरु. अवळिगॆ सदा पापकर्मरत मूवरु घोर पुत्ररिद्दरु: भय, महाभय, मत्तु भूतांतक मृत्यु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1445,6 +1691,11 @@ And Tamra brought forth five daughters known throughout the worlds.
 They are Kaki (crow), Syeni (hawk), Phasi (hen), Dhritarashtri (goose), and Suki (parrot).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवी ताम्रा ऐदु लोकविश्रुत कन्यॆयरिगॆ जन्मवित्तळु: काकी, श्येनी, भासी, धृतराष्ट्री मत्तु शुकी.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काकीं श्येनीं तथा भासीं धृतराष्ट्रीं तथा शुकीम्।  
@@ -1464,6 +1715,11 @@ They are Kaki (crow), Syeni (hawk), Phasi (hen), Dhritarashtri (goose), and Suki
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! काकियु उलूकगळिगॆ (गूबॆगळिगॆ) जन्मवित्तळु, श्येनियु गिडुगगळिगॆ जन्मवित्तळु, मत्तु बासियु हद्दुगळे मॊदलाद पक्षिगळिगॆ जन्मवित्तळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1490,6 +1746,13 @@ They are Kaki (crow), Syeni (hawk), Phasi (hen), Dhritarashtri (goose), and Suki
 <details><summary>Ganguli</summary>
 
 And Kaki brought forth the crows; Syeni, the hawks, the cocks and vultures, Dhritarashtri, all ducks and swans; and she also brought forth all Chakravakas; and the fair Suki, of amiable qualities, and possessing all auspicious signs brought forth all the parrots.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निनगॆ मंगळवागलि! भामिनि धृतराष्ट्रियु सर्व हंस, कॊक्करॆगळु मत्तु चक्रवाकगळिगॆ जन्मवित्तळु.
+
+धर्मज्ञ! मनस्विनि, कल्याणगुणसंपन्नॆ सर्वलक्षणपूजितॆ शुकियु गिळिगळिगॆ जन्मवित्तळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1526,6 +1789,11 @@ And Kaki brought forth the crows; Syeni, the hawks, the cocks and vultures, Dhri
 And Krodha gave birth to nine daughters, all of wrathful disposition. And their names were Mrigi, Mrigamanda, Hari, Bhadramana, Matangi, Sarduli, Sweta, Surabhi, and the agreeable Surasa blessed with every virtue. And, O foremost of men, the offspring of Mrigi are all animals of the deer species. And the offspring of Mrigamanda are all animals of the bear species and those called Srimara (sweet-footed).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळल्लि ऒंभत्तु आत्मसंभव क्रोधवश नारियरु हुट्टिदरु: मृगी, मृगमंदा, हरि, भद्रमना, मातंगी, शार्दूली, श्वेता, मत्तु सुरभि. नरवरात्मज! सर्वलक्षणसंपन्नॆ यशस्विनि मृगळ मगळे सर्व जिंकॆगळ मूल. करडि, सृमर, मत्तु चमरगळु मृगमंदळ मक्कळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नव क्रोधवशा नारीः प्रजज्ञे क्रोधसम्भवाः।  
@@ -1558,6 +1826,11 @@ And Krodha gave birth to nine daughters, all of wrathful disposition. And their 
 <details><summary>Ganguli</summary>
 
 And Bhadramana begot the celestial elephants, Airavata. And the offspring of Hari are all animals of the simian species endued with great activity, so also all the horses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आनॆ ऐरावतवु भद्रमनाळ मगनागि हुट्टिदनु. महागज, देवनाग ऐरावतनु अवळ मग.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1602,6 +1875,13 @@ And Bhadramana begot the celestial elephants, Airavata. And the offspring of Har
 And those animals also, that are called Go-langula (the cow-tailed), are said to be the offspring of Hari. And Sarduli begot lions and tigers in numbers, and also leopards and all other strong animals.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हरियल्लि कुदुरॆगळु मत्तु तरस्वि वानररु जनिसिदरु. गोलांगूलगळू हरिय पुत्ररॆंदे तिळि. निनगॆ मंगळवागलि!
+
+महाभाग भारत! निस्संशयवागि शार्दूलियल्लि सिंह, व्याघ्र मत्तु सर्व चिरतॆगळू जनिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हर्याश्च हरयोऽपत्यं वानराश्च तरस्विनः।  
@@ -1644,6 +1924,13 @@ And those animals also, that are called Go-langula (the cow-tailed), are said to
 And, O king, the offspring of Matangi are all the elephants. And Sweta begat the large elephant known by the name of Sweta, endued with great speed. And, O king, Surabhi gave birth to two daughters, the amiable Rohini and the far-famed Gandharvi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! आनॆगळॆल्लवू मातंगिय मक्कळु. वेगवंतनाद दिग्गज श्वेतनु श्वेतळ मगनॆंदु हेळुत्तारॆ.
+
+राजन्! सुरभिगॆ ईर्वरु पुत्रियरु जनिसिदरु: रोहिणी मत्तु यशस्विनि गंधर्वी.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातङ्ग्यपि च मातङ्गानपत्यानि नराधिप।  
@@ -1670,6 +1957,13 @@ And, O king, the offspring of Matangi are all the elephants. And Sweta begat the
 <details><summary>Ganguli</summary>
 
 And, O Bharata, she had also two other daughters named Vimala and Anala. From Rohini have sprung all kine, and from Gandharvi all animals of the horse species. And Anala begat the seven kinds of trees yielding pulpy fruits. (They are the date, the palm, the hintala, the tali, the little date, the nut, and the cocoanut.)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रोहिणियल्लि गोवुगळु हुट्टिदवु मत्तु कुदुरॆगळु गंधर्विय मक्कळु. राजन्! सुरसॆयल्लि नागगळु मत्तु कद्रुविनल्लि पन्नगगळु जनिसिदरु.
+
+अनलळु एळु रीतिय पिंडफलगळन्नु नीडुव वृक्षगळिगॆ जन्मवित्तळु. शुकियु अनलॆय मगळु मत्तु सुरसॆयु कद्रुविन सुतॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1706,6 +2000,11 @@ And, O Bharata, she had also two other daughters named Vimala and Anala. From Ro
 <details><summary>Ganguli</summary>
 
 And she had also another daughter called Suki (the mother of the parrot species). And Surasa bore a son called Kanka (a species of long-feathered birds). And Syeni, the wife of Aruna, gave birth to two sons of great energy and strength, named Sampati and the mighty Jatayu. Surasa also bore the Nagas, and Kadru, the Punnagas (snakes). And Vinata had two sons Garuda and Aruna, known far and wide.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरुणन भार्यॆ श्येनियु वीर्यवंतरू महाबलिगळू आद संपाति मत्तु जटायुगळिगॆ जन्मवित्तळु. विनतॆय मक्कळाद गरुड मत्तु अरुण ईर्वरू विख्यातरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1785,6 +2084,13 @@ And she had also another daughter called Suki (the mother of the parrot species)
 And, O king of men, O foremost of intelligent persons, thus hath the genealogy of all the principal creatures been fully described by me. By listening to this, a man is fully cleansed of all his sins, and acquireth great knowledge, and finally attaineth to the first of states in after-life!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मतिवंतरल्लि श्रेष्ठ मनुजाधिप! ई सर्व महाभूतगळ हुट्टन्नु संपूर्णवागि विवरिसिद्देनॆ.
+
+इदन्नु केळिद पुरुषनु पापगळन्नु तॊळॆदु पुण्यवंतनागुत्तानॆ. इदन्नॆल्ल तिळिदवनिगॆ उत्तम गतियु दॊरॆयुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येष सर्वभूतानां महतां मनुजाधिप।  
@@ -1796,6 +2102,11 @@ And, O king of men, O foremost of intelligent persons, thus hath the genealogy o
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 बुद्धिमानोंमें श्रेष्ठ राजा जनमेजय! इस प्रकार मैंने सम्पूर्ण महाभूतोंकी उत्पत्तिका भलीभाँति वर्णन किया है। जिसे अच्छी तरह सुनकर मनुष्य सब पापोंसे पूर्णतः मुक्त हो जाता है और सर्वज्ञता तथा उत्तम गति प्राप्त कर लेता है॥७१-७२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आदिवंशावतरण पर्वदल्लि अरवत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

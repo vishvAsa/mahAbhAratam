@@ -40,6 +40,11 @@ title_full = "014 जरत्कारुद्वारा वासुकि�
 "Sauti said, 'That Brahmana of rigid vows then wandered over the earth for a wife but a wife found he not.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “नंतर संशितव्रत विप्रनु हॊरटु पत्निगोस्कर महियन्नॆल्ला तिरुगाडिदनु. आदरू अवनिगॆ पत्नियु दॊरॆयलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निवेशाय तदा स विप्रः संशितव्रतः।  
@@ -68,6 +73,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 <details><summary>Ganguli</summary>
 
 One day he went into the forest, and recollecting the words of his ancestors, he thrice prayed in a faint voice for a bride.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ आ विप्रनु वनक्कॆ होगि तन्न पितृगळ मातन्नु स्मरिसुत्ता, कन्याभिक्षार्थियागि मूरु बारि सण्ण ध्वनियल्लि कूगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -100,6 +110,15 @@ One day he went into the forest, and recollecting the words of his ancestors, he
 Thereupon Vasuki rose and offered his sister for the Rishi's acceptance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग वासुकि[^bmr_01_013_13_4]यु तन्न तंगि[^bmr_01_013_13_5]यन्नु करॆतंदु ऒप्पिसिदनु. आदरॆ अवळ हॆसरु मत्तु तन्न हॆसरु ऒंदे इरलिक्किल्ल ऎंदु योचिसि अवनु अवळन्नु स्वीकरिसलिल्ल.
+
+[^bmr_01_013_13_4]: शिवन कंठदल्लिरुव नागराजने वासुकि. इवनू कूड अनंत शेषनागनंतॆ कद्रु मत्तु कश्यपर मग नाग. अवन हॆडॆय मेलॆ नागमणियिदॆ.
+
+[^bmr_01_013_13_5]: देवी पुराणद प्रकार वासुकिय तंगि, आस्तीकन तायिय हॆसरु मानसा.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं वासुकिः प्रत्यगृह्णादुद्यम्य भगिनीं तदा।  
@@ -120,6 +139,11 @@ Thereupon Vasuki rose and offered his sister for the Rishi's acceptance.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म जरत्कारुवु तन्न मनस्सिनल्लिये योचिसिदनु: “नन्न हॆसरन्ने हॊंदिरदिद्द यारन्नू नानु भार्यॆयन्नागि स्वीकरिसुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सनाम्नीं चोद्यतां भार्यां गृह्णीयामिति तस्य हि।  
@@ -139,6 +163,11 @@ Thereupon Vasuki rose and offered his sister for the Rishi's acceptance.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग महाप्राज्ञ महातपस्वि जरत्कारुवु अवनिगॆ केळिदनु: “भुजंगम! निन्न ई तंगिय हॆसरेनु? सत्यवन्नु नुडि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -171,6 +200,11 @@ Thereupon Vasuki rose and offered his sister for the Rishi's acceptance.
 But the Brahmana hesitated to accept her, thinking her not to be of the same name with himself. The high-souled Jaratkaru thought within himself, 'I will take none for wife who is not of the same name with myself.' Then that Rishi of great wisdom and austere penances asked him, saying, 'Tell me truly what is the name of this thy sister, O snake.'
 
 "Vasuki replied, 'O Jaratkaru, this my younger sister is called Jaratkaru. Given away by me, accept this slender-waisted damsel for thy spouse. O best of Brahmanas, for thee I reserved her. Therefore, take her.' Saying this, he offered his beautiful sister to Jaratkaru who then espoused her with ordained rites.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुकियु हेळिदनु: “जरत्कारु! नन्न अनुजॆय हॆसरू जरत्कारु. बहुकालदिंद निनगागि इवळन्नु रक्षिसिट्टिद्देनॆ. द्विजोत्तम! संतोषदिंद इवळन्नु स्वीकरिसु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

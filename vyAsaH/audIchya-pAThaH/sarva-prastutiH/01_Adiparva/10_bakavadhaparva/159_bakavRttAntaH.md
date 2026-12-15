@@ -20,6 +20,11 @@ title_full = "159 कुन्तीके पूछनेपर ब्राह
 
 कुन्तीके पूछनेपर ब्राह्मणका उनसे अपने दुःखका कारण बताना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुंतियु केळलु ब्राह्मणनु तनगॆ ऒदगिबंदिरुव गंडांतरद कुरितु विवरिसिदुदु (1-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "159 कुन्तीके पूछनेपर ब्राह
 <details><summary>Ganguli</summary>
 
 (Vaka-vadha Parva continued)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुंतियु हेळिदळु: “ई दुःखद मूल यावुदु ऎन्नुवुदन्नु स्पष्टवागि तिळिय बयसुत्तेनॆ. अदन्नु तिळिद नंतर होगलाडिसबहुदादरॆ होगलाडिसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +87,11 @@ _कुन्तीने पूछा—_ ब्रह्मन्! आपल�
 "The Brahmana replied, 'O thou of ascetic wealth, thy speech is, indeed worthy of thee. But this grief is incapable of being removed by any human being.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “तपोधने! नीनु ऒळ्ळॆय मातुगळन्ने आडिद्दीयॆ. आदरॆ ई दुःखवन्नु होगलाडिसलु याव मनुष्यनिंदलू साध्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपपन्नं सतामेतद् यद् ब्रवीषि तपोधने।  
@@ -108,6 +123,13 @@ _ब्राह्मणने कहा—_ तपोधने! आप जो 
 <details><summary>Ganguli</summary>
 
 Not far from this town, there liveth a Rakshasa of the name of Vaka, which cannibal is the lord of this country and town. Thriving on human flesh, that wretched Rakshasa endued with great strength ruleth this country. He being the chief of the Asuras, this town and the country in which it is situate are protected by his might. We have no fear from the machinations of any enemy, or indeed from any living soul.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई नगरद समीपदल्लि बक ऎन्नुव राक्षसनु वासिसुत्तानॆ. आ महाबलियु ई जनपद मत्तु नगरगळन्नु आळुत्तिद्दानॆ.
+
+ई पुरुषादक दुर्बुद्धियु मानुष मांसवन्नु तिंदु कॊब्बिद्दानॆ. असुरराज, राक्षसबलसमन्वित आ बलशालियु जनपद, नगर मत्तु देशवन्नु रक्षिसुत्तिद्दानॆ. अवनिंदागि नमगॆ शत्रुगळिंद अथवा यारिंदलू भयवे इल्लदंतागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -148,6 +170,11 @@ Not far from this town, there liveth a Rakshasa of the name of Vaka, which canni
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन विहित वेतनवु ऒंदु बंडि भोजन, ऎरडु ऎम्मॆगळु, मत्तु अवुगळन्नु अवनल्लिगॆ तॆगॆदुकॊंडु होगुव ओर्व पुरुष.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेतनं तस्य विहितं शालिवाहस्य भोजनम्।  
@@ -178,6 +205,11 @@ Not far from this town, there liveth a Rakshasa of the name of Vaka, which canni
 The fee, however, fixed for that cannibal is his food, which consists of a cart-load of rice, two buffaloes, and a human being who conveyeth them unto him. One after another, the house-holders have to send him this food. The turn, however, cometh to a particular family at intervals of many long years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒब्बॊब्बरागि ऎल्लरू अवनिगॆ भोजनवन्नु कळुहिसुत्तारॆ. आदरॆ बहळ वर्षगळिगॊम्मॆ बरुव बारियु बंदाग मनुष्यनिगॆ अदरिंद तप्पिसिकॊळ्ळलु कष्टवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकैकश्चापि पुरुषस्तत् प्रयच्छति भोजनम्।  
@@ -206,6 +238,11 @@ The fee, however, fixed for that cannibal is his food, which consists of a cart-
 <details><summary>Ganguli</summary>
 
 If there are any that seek to avoid it, the Rakshasa slayeth them with their children and wives and devoureth them all.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ यारादरू इदरिंद तप्पिसिकॊळ्ळलु प्रयत्निसिदरॆ अवनन्नु आ राक्षसनु पुत्र मत्तु पत्नि सहित कॊंदु भक्षिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -240,6 +277,11 @@ If there are any that seek to avoid it, the Rakshasa slayeth them with their chi
 There is, in this country, a city called Vetrakiya, where liveth the king of these territories.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैत्रकीय गृहदल्लिरुव नम्म राजनु तन्न जनरन्नु ई पीडॆयिंद शाश्वतवागि मुक्तिगॊळिसलु यावुदे रीतिय योजनॆयन्नू हॊंदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेत्रकीयगृहे राजा नायं नयमिहास्थितः।  
@@ -265,6 +307,11 @@ There is, in this country, a city called Vetrakiya, where liveth the king of the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुराजन आश्रयदल्लि यावागलू उद्विग्नरागिरुव, दुर्बल राजन राज्यदल्लिरुव नावु इदक्कॆ अर्हरागिद्देवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -300,6 +347,11 @@ There is, in this country, a city called Vetrakiya, where liveth the king of the
 <details><summary>Ganguli</summary>
 
 He is ignorant of the science of government, and possessed of little intelligence, he adopts not with care any measure by which these territories may be rendered safe for all time to come. But we certainly deserve it all, inasmuch as we live within the dominion of that wretched and weak monarch in perpetual anxiety.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरु यार मातिगू ऒळपडदे यार इच्छॆगू अधीनरागि नडॆदुकॊळ्ळदे इच्छॆबंदंतॆ संचरिसुव पक्षिगळॆंदू तम्म गुणगळिगॆ मात्र अधीनरागिरुत्तारॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -338,6 +390,11 @@ He is ignorant of the science of government, and possessed of little intelligenc
 Brahmanas can never be made to dwell permanently within the dominions of any one, for they are dependent on nobody, they live rather like birds ranging all countries in perfect freedom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु राजनन्नु हुडुकिकॊळ्ळबेकु नंतर भार्यॆयन्नु मत्तु धनवन्नु. ई मूरन्नू पडॆदवनु तन्न पुत्ररन्नु मत्तु बांधवरन्नु पालिसबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजानं प्रथमं विन्देत् ततो भार्यां ततो धनम्।  
@@ -366,6 +423,11 @@ Brahmanas can never be made to dwell permanently within the dominions of any one
 <details><summary>Ganguli</summary>
 
 It hath been said that one must secure a (good) king, then a wife, and then wealth. It is by the acquisition of these three that one can rescue his relatives and sons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ नानु ई मूरन्नू विपरीतवागि पडॆदॆ (मॊदलु धन, नंतर पत्नि मत्तु अंत्यदल्लि राज). ईग नावु ई आपत्तिनल्लि सिलुकिद्देवॆ मत्तु नावे इदन्नु अनुभविसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -398,6 +460,11 @@ It hath been said that one must secure a (good) king, then a wife, and then weal
 But as regards the acquisition of these three, the course of my actions hath been the reverse. Hence, plunged into a sea of danger, am suffering sorely.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ कुलविनाशक बारियु ईग नमगॆ बंदिदॆ. अवनिगॆ नानु ओर्व पुरुषनन्नु भोजनवागि कळुहिसबेकागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽयमस्माननुप्राप्तो वारः कुलविनाशनः ।  
@@ -423,6 +490,11 @@ But as regards the acquisition of these three, the course of my actions hath bee
 That turn, destructive of one's family, hath now devolved upon me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लिंदलादरू व्यक्तियोर्वनन्नु खरीदिसोण ऎंदरू नन्नल्लि हणविल्ल. नन्न कुटुंबद यारन्नु कॊडलू शक्यनागिल्ल. आ राक्षसनिंद बिडुगडॆहॊंदुव याव दारियू ननगॆ काणुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च मे विद्यते वित्तं संक्रेतुं पुरुषं क्वचित्।  
@@ -446,6 +518,11 @@ That turn, destructive of one's family, hath now devolved upon me.
 <details><summary>Ganguli</summary>
 
 I shall have to give unto the Rakshasa as his fee the food of the aforesaid description and one human being to boot. I have no wealth to buy a man with. I cannot by any means consent to part with any one of my family, nor do I see any way of escape from (the clutches of) that Rakshasa. I am now sunk in an ocean of grief from which there is no escape.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नानु दुःखसागरदल्लि मुळुगि यावुदे रीतिय बिडुगडॆ दॊरॆयदंतागिद्देनॆ. ईग नानु नन्न इडी कुटुंब समेत आ राक्षसनल्लिगॆ होगुत्तेनॆ. आ क्षुद्र राक्षसनु नम्मॆल्लरन्नू तिन्नलि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -482,6 +559,11 @@ I shall go to that Rakshasa today, attended by all my family in order that that 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अब इन बान्धवजनोंके साथ ही मैं राक्षसके पास जाऊँगा; फिर वह नीच निशाचर एक ही साथ हम सबको खा जायगा॥१७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि बकवधपर्वदल्लि नूरानल्वत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

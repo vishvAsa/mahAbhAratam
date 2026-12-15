@@ -22,6 +22,11 @@ title_full = "010 कुबेरकी सभाका वर्णन"
 
 कुबेरकी सभाका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुबेरसभॆय वर्णनॆ (1-23)
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "010 कुबेरकी सभाका वर्णन"
 <details><summary>Ganguli</summary>
 
 "Narada said,--'Possessed of great splendour, the assembly house of Vaisravana, O king, is a hundred yojanas in length and seventy yojanas in breadth. It was built, O king, by Vaisravana himself using his ascetic power.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “राजन्! वैश्रवणिय बिळिय कांतियुक्त सभॆयु ऒंदु नूरु योजन उद्द मत्तु ऎप्पत्तु योजन विस्तीर्णवादद्दु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -79,6 +89,11 @@ _नारदजी कहते हैं—_ राजन्! कुबेर�
 Possessing the splendour of the peaks of Kailasa, that mansion eclipses by its own the brilliance of the Moon himself. Supported by Guhyakas, that mansion seems to be attached to the firmament. Of celestial make, it is rendered extremely handsome with high chambers of gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! स्वयं वैश्रवणनु तन्न तपस्सिनिंद चंद्रन प्रभॆयन्नु हॊंदिद, आकाशदल्लि तेलुत्तिरुव, कैलासशिखरदंतिद्द आ सभॆयन्नु निर्मिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसा निर्जिता राजन् स्वयं वैश्रवणेन सा।  
@@ -109,6 +124,11 @@ Possessing the splendour of the peaks of Kailasa, that mansion eclipses by its o
 Extremely delightful and rendered fragrant with celestial perfumes, it is variegated with numberless costly jewels. Resembling the peaks of a mass of white clouds, it seems to be floating in the air.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुह्यकरु कॊंडॊय्युव आ सभॆयु आकाशक्कॆ अंटिकॊंडिरुवंतॆ तोरुत्तदॆ. अदु दिव्य हेममय ऎत्तर मरगळिंद शोभितवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुह्यकैरुह्यमाना सा खे विषक्तेव शोभते।  
@@ -133,6 +153,11 @@ Extremely delightful and rendered fragrant with celestial perfumes, it is varieg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+किरणगळन्नु हॊरसूसुव, हॊळॆयुत्तिरुव, दिव्यगंधा मनोरमा बिळिय मोड अथवा शिखरदंतिरुव आ सभॆयु तेलुत्तिरुवंतॆ तोरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +209,11 @@ Painted with colours of celestial gold, it seems to be decked with streaks of li
 Within that mansion sitteth on an excellent seat bright as the sun and covered with celestial carpets and furnished with a handsome footstool, king Vaisravana of agreeable person, attired in excellent robes and adorned with costly ornaments and ear-rings of great brilliance, surrounded by his thousand wives.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि राजा वैश्रवणनु विचित्र आभरण वस्त्रगळन्नु धरिसि, हॊळॆयुत्तिरुव कुंडलगळन्नु धरिसि, सहस्रारु स्त्रीयरिंद सुत्तुवरॆयल्पट्टु, दिवाकरनंतॆ हॊळॆयुत्तिरुव, दिव्य दिंबुगळिंद अलंकृत, दिव्य पादपीठवन्नु हॊंदिद, सुंदर श्रेष्ठ आसनदल्लि कुळितिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां वैश्रवणो राजा विचित्राभरणाम्बरः ॥ ५ ॥  
@@ -225,6 +255,11 @@ Within that mansion sitteth on an excellent seat bright as the sun and covered w
 <details><summary>Ganguli</summary>
 
 Delicious and cooling breezes murmuring through forests of tall Mandaras, and bearing fragrance of extensive plantations of jasmine, as also of the lotuses on the bosom of the river Alaka and of the Nandana-gardens, always minister to the pleasure of the King of the Yakshas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुवासित शुद्ध गाळियु मंदार वनगळ उदारतॆयन्नु ऎत्तिकॊंडु, सौंगंधिकगळ सुवासनॆयन्नु ऎत्ति तरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -293,6 +328,11 @@ There the deities with the Gandharvas surrounded by various tribes of Apsaras, s
 Misrakesi and Rambha, and Chitrasena, and Suchismita; and Charunetra, and Gritachi and Menaka, and Punjikasthala; and Viswachi Sahajanya, and Pramlocha and Urvasi and Ira, and Varga and Sauraveyi, and Samichi, and Vududa, and Lata--these and a thousand other Apsaras and Gandharvas, all well-skilled in music and dance, attend upon Kuvera, the lord of treasures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! मिश्रकेशि, रंभा, शुचिस्मितॆ चित्रसेना, चारुनेत्रॆ, घृताची, मेनका, पुंजिकस्थला, विश्वाची, सहजन्या, प्रम्लोचा, उर्वशी, इरा, वर्गा, सौरभेयी, समीची, बुद्बुदा, लता - इवरु मत्तु इन्नू सहस्रारु इतर नृत्तगीतविशारद अप्सरॆयर गुंपु धनदन सेवॆमाडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मिश्रकेशी च रम्भा च चित्रसेना शुचिस्मिता।  
@@ -331,6 +371,11 @@ Misrakesi and Rambha, and Chitrasena, and Suchismita; and Charunetra, and Gritac
 And that mansion, always filled with the notes of instrumental and vocal music, as also with the sounds of dance of various tribes of Gandharvas, and Apsaras hath become extremely charming and delicious.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनिशवू दिव्य वाद्य, नृत्य, गीतगळिंद तुंबिद आ सभॆयु गंधर्वाप्सर गणगळिंद हॊळॆयुत्तिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिशं दिव्यवादित्रैर्नृत्यगीतैश्च सा सभा।  
@@ -367,6 +412,11 @@ And that mansion, always filled with the notes of instrumental and vocal music, 
 <details><summary>Ganguli</summary>
 
 The Gandharvas called Kinnaras, and others called Naras, and Manibhadra, and Dhanada, and Swetabhadra and Guhyaka; Kaseraka, Gandakandu, and the mighty Pradyota; Kustumvuru, Pisacha, Gajakarna, and Visalaka, Varaha-Karna, Tamraushtica, Falkaksha, and Falodaka; Hansachuda, Sikhavarta, Vibhishana, Pushpanana, Pingalaka, Sonitoda and Pravalaka; Vrikshavaspa-niketa, and Chiravasas--these O Bharata, and many other Yakshas by hundred and thousands always wait upon Kuvera.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अल्लि किन्नर ऎंब हॆसरिन गंधर्वरु, मत्तु नर ऎंब हॆसरिन इतररु, मणिभद्र, धनद, श्वेतभद्र, गुह्यक, कशेरक, गंडकंडु, महाबल प्रद्योत, कुस्तुंबुरु, पिशाच, गजकर्ण, विशालक, वराहकर्ण, सांद्रोष्ठ, फलभक्ष, फलोदक, अंगचूड, शिखावर्त, हेमनेत्र, विभीषण, पुष्पानन, पिंगलक, शोणितोद, प्रवालक, वृक्षवास्य, निकेत, चीरवास, इवरु मत्तु अन्य बहळष्टु नूरारु सहस्रारु यक्षरु नलकूबररु, भगवती मत्तु श्री सदा अवन उपस्थितियल्लिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -413,6 +463,11 @@ The Gandharvas called Kinnaras, and others called Naras, and Manibhadra, and Dha
 <details><summary>Ganguli</summary>
 
 The goddess Lakshmi always stayeth there, also Kuvera's son Nalakuvera. Myself and many others like myself often repair thither.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु मत्तु नन्नंथह इतररु, आचार्यरु, इतर देवर्षिगळु हलवारु बारि अल्लि बंदिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -471,6 +526,11 @@ The goddess Lakshmi always stayeth there, also Kuvera's son Nalakuvera. Myself a
 <details><summary>Ganguli</summary>
 
 Many Brahmana Rishis and celestial Rishis also repair there often.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नूरारु सहस्रारु भूतगणगळिंद आवृत उमापति, पशुपति, शूलधारि, भगनेत्रह, भगवान् त्र्यंबक मत्तु अयासवे तोरद देवि अल्लिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -714,6 +774,11 @@ The illustrious Nandiswaras, and Mahakala, and many spirits with arrowy ears and
 Besides these many other Rakshasas and Pisachas (devils) worship Kuvera in that assembly house. The son of Pulastya (Kuvera) formerly used always to worship in all the modes and sit, with permission obtained, beside the god of gods, Siva, the creator of the three worlds, that supreme Deity surrounded by his attendants. One day the exalted Bhava (Siva) made friendship with Kuvera. From that time, O king, Mahadeva always sitteth on the mansion of his friend, the lord of treasures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! मांस, कॊब्बु मत्तु ऎलबुगळन्नु सेविसुव, नोडलु अथवा केळलु उग्ररागिरुव, नाना आयुधगळन्नु घोर भिरुगाळियिंद नडुगुत्तिदॆयो ऎन्नुवंतॆ बीसुत्तिरुव, विकट, महाजव, कॆंपुकण्णिन, मनोवेगद कुब्ज सखरिंद धनदनु सदा आवृतनागिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनदं राक्षसाश्चान्ये पिशाचाश्च उपासते।  
@@ -789,6 +854,11 @@ Those best of all jewels, those princes of all gems in the three worlds, viz., S
 "This delightful assembly house of Kuvera that I have seen, attached to the firmament and capable of moving along it, is such, O king. Listen now to the Sabha I describe unto thee, belonging to Brahma the Grandsire."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अंतरिक्षदल्लि प्रयाणिसुत्तिरुवाग अवन ई सभॆयन्नु नानु नोडिदॆ. राजन्! ईग नानु ऎल्ल आयासगळन्नू होगलाडिसुव पितामहन सभॆय कुरितु हेळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा सभा तादृशी रम्या मया दृष्टान्तरिक्षगा।  
@@ -798,6 +868,11 @@ Those best of all jewels, those princes of all gems in the three worlds, viz., S
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! कुबेरकी वैसी रमणीय सभा जो आकाशमें विचरनेवाली है, मैंने अपनी आँखों देखी है। अब मैं ब्रह्माजीकी सभाका वर्णन करूँगा, उसे सुनो॥४०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि सभापर्वदल्लि सभा पर्वदल्लि धनदसभावर्णनॆ ऎन्नुव हत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

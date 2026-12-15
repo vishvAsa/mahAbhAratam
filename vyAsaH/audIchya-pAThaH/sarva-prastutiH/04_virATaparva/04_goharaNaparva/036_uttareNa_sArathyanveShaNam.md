@@ -14,6 +14,11 @@ title_full = "036 उत्तरका अपने लिये सारथ�
 
 उत्तरका अपने लिये सारथि ढूँढ़नेका प्रस्ताव, अर्जुनकी सम्मतिसे द्रौपदीका बृहन्नलाको सारथि बनानेके लिये सुझाव देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+समर्थ सारथियिद्दरॆ तन्न पराक्रमदिंद गोवुगळन्नु बिडिसिकॊंडु बरुत्तिद्दॆ ऎंदु भूमिंजय उत्तरनु तन्न पौरुषवन्नु कॊच्चिकॊळ्ळुवुदु (1-9). अदन्नु नोडि सैरिसलारदे सैरंध्रियु अंतःपुरदल्लिद्द बृहन्नडॆयु अर्जुनन सारथियागिद्दनॆन्नलु (10-17), उत्तरनु बृहन्नडॆयन्नु करॆतरलु तंगि उत्तरॆयन्नु कळुहिसिदुदु (18-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "036 उत्तरका अपने लिये सारथ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तरनु हेळिदनु: “अश्वकोविदनाद यावनादरू ननगॆ सारथियागुवुदादरॆ दृढधनुर्धरनाद नानु ई दिवसवे हसुगळ जाडन्नु अनुसरिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -57,6 +67,11 @@ _उत्तर बोला—_ गोपप्रवर! मेरा धन�
 <details><summary>Ganguli</summary>
 
 "Uttara said, 'Firm as I am in the use of the bow, I would set out this very day in the track of the kine if only some one skilled in the management of horses becomes my charioteer. I do not, however, know the man who may be my charioteer. Look ye, therefore, without delay, for a charioteer for me that am prepared for starting. My own charioteer was slain in the great battle that was fought from day to day for a whole month or at least for eight and twenty nights. As soon as I get another person conversant with the management of the steeds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ननगॆ सारथियागुव व्यक्तियन्ने नानु अरियॆनल्ल! आद्दरिंद हॊरटिरुव ननगॆ तक्क सारथियन्नु बेग हुडुकि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -90,6 +105,11 @@ _उत्तर बोला—_ गोपप्रवर! मेरा धन�
 I will immediately set out, hoisting high my own standard.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इप्पत्तॆंटु रात्रियो ऒंदु तिंगळो नडॆद महायुद्धदल्लि नन्न सारथि हतनादुदु निश्चयवष्टे!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अष्टाविंशतिरात्रं वा मासं वा नूनमन्ततः।  
@@ -115,6 +135,11 @@ I will immediately set out, hoisting high my own standard.
 <details><summary>Ganguli</summary>
 
 Penetrating into the midst of the hostile army abounding with elephants and horses and chariots, I will bring back the kine, having vanquished the Kurus who are feeble in strength and weak in weapons. Like a second wielder of the thunderbolt terrifying the Danavas, I will bring back the kine this very moment, affrighting in battle Duryodhana and Bhishma and Karna and Kripa and Drona with his son, and other mighty bowmen assembled for fight. Finding none (to oppose), the Kurus are taking away the kine. What can I do when I am not there? The assembled Kurus shall witness my prowess today.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रथवन्नु नडॆसबल्ल मत्तॊब्ब व्यक्ति सिगुवुदादल्लि, नानिंदु महाध्वजवन्नेरिसि, शीघ्रवागि होगि, आनॆ, कुदुरॆ रथगळिंद किक्किरिद आ शत्रुसैन्यवन्नु हॊक्कु, शस्त्र-प्रतापगळल्लि निर्वीर्य कुरुगळन्नु गॆद्दु हसुगळन्नु बिडिसि तरुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -146,6 +171,11 @@ Penetrating into the midst of the hostile army abounding with elephants and hors
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि सेरिरुव दुर्योधन, भीष्म, सूर्यपुत्र कर्ण, कृप, पुत्रसहित द्रोण – ई ऎल्ल दॊड्ड बिल्गाररन्नू युद्धदल्लि इंद्रनु राक्षसरन्नु हॆदरिसिदंतॆ हॆदरिसि, ई गळिगॆयल्लि हसुगळन्नु मरळि तरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनं शान्तनवं कर्णं वैकर्तनं कृपम्।  
@@ -167,6 +197,11 @@ Penetrating into the midst of the hostile army abounding with elephants and hors
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारू इल्लदिरुवुदन्नु कंडु कुरुगळु नम्म गोधनवन्नु हिडिदुकॊंडु होगुत्तिद्दारॆ. अल्लिल्लदिरुवाग नानु एनु तानॆ माडुवुदु साध्य?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -197,6 +232,11 @@ Penetrating into the midst of the hostile army abounding with elephants and hors
 <details><summary>Ganguli</summary>
 
 And they shall say unto one another, 'Is it Arjuna himself who is opposing us?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नम्मन्नु बाधिसुत्तिरुव इवनु साक्षात् कुंतीपुत्र अर्जुननेनु? ऎंदु नॆरॆदिरुव कौरवरु मातनाडिकॊळ्ळुत्ता नन्न पराक्रमवन्निंदु काणुवरु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -282,6 +322,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “स्त्रीयर नडुवॆ मत्तॆ मत्तॆ आडुत्तिद्द अवन आ मातन्नू अवनु अर्जुनन हॆसरन्नॆत्तिदुदन्नू द्रौपदियु सैरिसदादळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं स्त्रीषु भाषतश्च पुनः पुनः।  
@@ -307,6 +352,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Tried in many a great battle, even he will be thy charioteer.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक आ बडपायियु स्त्रीमध्यदिंद ऎद्दु बंदु, लज्जॆयिंदॆंबंतॆ मॆल्लगॆ ई मातुगळन्नाडिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैनमुपसंगम्य स्त्रीमध्यात् सा तपस्विनी।  
@@ -326,6 +376,11 @@ Tried in many a great battle, even he will be thy charioteer.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“दॊड्ड आनॆयंतिरुववनू, सुंदरनू आद बृहन्नडॆ ऎंब ई युवकनु पार्थन प्रसिद्ध सारथियागिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +405,11 @@ Tried in many a great battle, even he will be thy charioteer.'
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Hearing these words uttered by the prince over and over again in the midst of the women, Panchali could not quietly bear those allusions to Vibhatsu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वीर! आ महात्मन शिष्यनू धनुर्विद्यॆयल्लि यारिगू कडिमॆयिल्लदवनू आद इवनन्नु हिंदॆ नानु पांडवरॊडनिद्दाग नोडिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -377,6 +437,11 @@ Tried in many a great battle, even he will be thy charioteer.'
 And bashfully stepping out from among the women, the poor princess of Panchala gently spake unto him these words, 'The handsome youth, looking like a mighty elephant and known by the name of Vrihannala, was formerly the charioteer of Arjuna. A disciple of that illustrious warrior, and inferior to none in use of the bow, he was known to me while I was living with the Pandavas. It was by him that the reins were held of Arjuna's excellent steeds when Agni consumed the forest of Khandava.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ दॊड्ड खांडववनवन्नु दावाग्नियु सुट्टु हाकिदाग अर्जनन श्रेष्ठ कुदुरॆगळन्नु हिडिदिद्दवनु इवने!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा तत् पावको दावमदहत् खाण्डवं महत्।  
@@ -400,6 +465,11 @@ And bashfully stepping out from among the women, the poor princess of Panchala g
 <details><summary>Ganguli</summary>
 
 It was with him as charioteer that Partha conquered all creatures at Khandava-prastha. In fact, there is no charioteer equal unto him.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई सारथियॊडनॆये पार्थनु खांडवप्रस्थदल्लि ऎल्ल जीविगळन्नू संपूर्णवागि गॆद्दनु. इवनिगॆ सदृशनाद सारथियिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -463,6 +533,11 @@ _उत्तरने कहा—_ सैरन्ध्री! वह यु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! निन्न ई कुमारि सुंदरि तंगिय मातन्नु अवनु निस्संदेहवागि नडॆसिकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येयं कुमारी सुश्रोणी भगिनी ते यवीयसी।  
@@ -497,6 +572,11 @@ If he consents to be thy charioteer, thou wilt, without doubt, return, having va
 [^g4_4_36_4_n1]: Some read kaniasi for vaviasi. Both words are the same, and mean the same thing.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु निनगॆ सारथियादरॆ नीनु ऎल्ल कौरवरन्नू निस्संशयवागि गॆद्दु गोवुगळन्नु खंडितवागियू मरळि पडॆदु हिंदिरुगुवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि वै सारथिः स स्यात् कुरून् सर्वान् न संशयः।  
@@ -520,6 +600,11 @@ If he consents to be thy charioteer, thou wilt, without doubt, return, having va
 <details><summary>Ganguli</summary>
 
 "Thus addressed by the Sairindhri, Uttara spake unto his sister, 'Go thyself, O thou of faultless beauty, and bring Vrihannala hither?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सैरंध्रियु हीगॆ हेळलु अवनु सोदरिगॆ नुडिदनु: “सुंदरि! नीनु होगु! आ बृहन्नडॆयन्नु करॆदु ता!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -547,6 +632,11 @@ If he consents to be thy charioteer, thou wilt, without doubt, return, having va
 And despatched by her brother, she hastily repaired to the dancing-hall where that strong-armed son of Pandu was staying in disguise.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सोदरनिंद कळुहिसल्पट्ट अवळु आ महाबाहु अर्जुननु वेषमरॆसिकॊंडु वासिसुत्तिद्द नर्तनगृहक्कॆ शीघ्रवागि होदळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा भ्रात्रा प्रेषिता शीघ्रमगच्छन्नर्तनागृहम्।  
@@ -556,6 +646,11 @@ And despatched by her brother, she hastily repaired to the dancing-hall where th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भाईके भेजनेपर कुमारी उत्तरा शीघ्र नृत्यशालामें गयी, जहाँ पाण्डुनन्दन महाबाहु अर्जुन कपटवेषमें छिपकर रहते थे॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि उत्तरगोग्रहदल्लि बृहन्नडासारथ्यकथनदल्लि मूवत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

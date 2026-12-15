@@ -20,6 +20,11 @@ title_full = "014 द्यूतके समय न पहुँचनेम�
 
 द्यूतके समय न पहुँचनेमें श्रीकृष्णके द्वारा शाल्वके साथ युद्ध करने और सौभविमानसहित उसे नष्ट करनेका संक्षिप्त वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+आ समयदल्लि अवनु ऎल्लिद्द ऎन्नुवुदन्नु युधिष्ठिरनु केळलु कृष्णनु शिशुपालन वधॆय सेडु तीरिसिकॊळ्ळलु तन्न द्वारकॆगॆ आक्रमण माडिद सौभपति शाल्वनॊंदिगॆ होराडुत्तिद्दनॆंदु हेळुवुदु (1-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,13 @@ title_full = "014 द्यूतके समय न पहुँचनेम�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'O Krishna, why wert thou absent (from the Anartta country)? And, O descendant of the Vrishni race, while thou wert away, where didst thou dwell? And what didst thou do while out of thy kingdom?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “कृष्ण! वृष्णिनंदन! निनगॆ एकॆ अल्लि इरलिक्कागलिल्ल? नीनु ऎल्लि प्रयाण माडुत्तिद्दॆ मत्तु एकॆ अल्लिगॆ होगिद्दॆ?” [^bmr_03_015_15_1]
+
+[^bmr_03_015_15_1]: श्रीमद्भागवत महापुराणद दशम स्कंधद उत्तरार्धद ७६नॆ मत्तु ७७ अध्यायगळल्लि शाल्वनॊडनॆ यादवर युद्ध मत्तु शाल्वन संहारद कुरितिदॆ. इदन्नु परिशिष्ठदल्लि नीडलागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -86,6 +98,15 @@ _युधिष्ठिरने कहा—_ वृष्णिकुलक�
 <details><summary>Ganguli</summary>
 
 "Krishna said, 'O bull of the Bharata race, I had gone for the purpose of destroying the (arranging) city Salwa. And, O foremost of the Kauravas, listen to the reasons I had for so doing! The heroic son of Damaghosha, the well-known king Sisupala of mighty arms and great energy, was slain by me, O best of Bharatas, at thy Rajasuya sacrifice, because that wicked one could not from anger bear to see the first worship offered to me! Hearing that he had been slain, Salwa, burning with fierce anger, came to Dwaraka, while, O Bharata, it was empty, myself being away, residing with you here.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णनु हेळिदनु: “भरतर्षभ! नानु शाल्वन नगर सौभवन्नु नाशगॊळिसलु होगिद्दॆ. नरश्रेष्ठ! अदर कारणवन्नु नन्निंद केळु.
+
+भरतश्रेष्ठ! निन्न राजसूय यागदल्लि नानु आ वीर दमघोषन मग महातेजस्वि महाबाहु महायश राज दुरात्म शिशुपालनु रोषवशनागि ननगॆ गौरव पूजॆयन्नु निल्लिसलु प्रयत्निसिदाग नानु अवनन्नु संहरिसिदॆ.
+
+भारत! नन्निंद अवनु हतनादनॆंदु केळि तीव्र रोषसमन्वितनाद शाल्वनु, नानु निम्मॊंदिगिरुवाग नानिल्लद द्वारकॆगॆ उपायदिंद आक्रमण माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -141,6 +162,11 @@ _श्रीकृष्णने कहा—_ भरतवंशशिरो�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अल्लि बालक वृष्णिवीररु होराडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तत्र योधितो राजन् कुमारैर्वृष्णिपुङ्गवैः।  
@@ -177,6 +203,11 @@ _श्रीकृष्णने कहा—_ भरतवंशशिरो�
 And having arrived there on a car made of precious metals and hence called the Souva, he had an encounter with the youthful princes of the Vrishni race--those bulls of that line--and fought With them mercilessly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ क्रूरि दुर्मतियु बेकादरल्लि होगबल्ल सौभवन्नेरि बंदु बहळष्टु बालक वृष्णिप्रवीररन्नु संहरिसि ऎल्ल पुरोद्यानगळन्नू नाशपडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वृष्णिप्रवीरांस्तान् बालान् हत्वा बहूंस्तदा।  
@@ -200,6 +231,11 @@ And having arrived there on a car made of precious metals and hence called the S
 <details><summary>Ganguli</summary>
 
 And slaughtering many youthful Vrishnis of heroic valour, the wicked one devastated all the gardens of the city. And, O thou of mighty arms, he said, 'Where is that wretch of the Vrishni race, Vasudeva, the evil-souled son of Vasudeva? I will humble in battle the pride of that person so eager for fight!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! अवनु “वृष्णिकुलाधम मूढ वसुदेवसुत वासुदेवनु ऎल्लिद्दानॆ?” ऎंदु कूगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -229,6 +265,13 @@ And slaughtering many youthful Vrishnis of heroic valour, the wicked one devasta
 Tell me truly, O Anarttas! I will go there where he is. And after killing that slayer of Kansa and Kesi, will I return!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“युद्धवन्नु बयसुव अवन दर्पवन्नु नानु युद्धदल्लि नाशपडिसुत्तेनॆ. अनार्तरे! अवनॆल्लिद्दानॆ हेळि! ऎल्लिद्दरू अल्लिगे होगुत्तेनॆ.
+
+कंस-केशिनियरन्नु कॊंद अवनन्नु संहरिसिये हिंदिरुगुत्तेनॆ. अवनन्नु कॊल्लदे नानु हिंदिरुगुवुदिल्ल. इदु नन्न ई खड्गद मेलिन आणॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य युद्धार्थिनो दर्पं युद्धे नाशयितास्म्यहम्।  
@@ -256,6 +299,11 @@ Tell me truly, O Anarttas! I will go there where he is. And after killing that s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लिद्दानॆ? ऎल्लिद्दानॆ?” ऎंदु पुनः पुनः कूगि केळुत्ता नन्नॊडनॆ रणदल्लि युद्धमाड बयसिद आ सौभराजनु ऒंदॆडॆयिंद इन्नॊंदॆडॆगॆ हारिहोगुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्वासौ क्वासाविति पुनस्तत्र तत्र प्रधावति।  
@@ -281,6 +329,13 @@ Tell me truly, O Anarttas! I will go there where he is. And after killing that s
 <details><summary>Ganguli</summary>
 
 By my weapon I swear that I will not return with out slaying him!' And exclaiming repeatedly--Where is he? Where is he? the lord of Saubha rusheth to this place and that, desirous of encountering me in battle? And Salwa also said, 'Impelled by wrath for the destruction of Sisupala I shall today send to the mansion of Yama that treacherous miscreant of mean mind?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“शिशुपालनन्नु संहरिसिदुदक्कागि इंदु नानु आ पापकर्मि, क्षुद्र, विश्वासघातियन्नु सिट्टिनिंद यमसदनक्कॆ कळुहिसुत्तेनॆ!
+
+नन्न भ्राता महीपाल शिशुपालनन्नु पापस्वभावदिंद कॆळगुरुळिसिदवनन्नु वधिसि नॆलक्कुरिळिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -310,6 +365,11 @@ By my weapon I swear that I will not return with out slaying him!' And exclaimin
 And, O king, he further said, 'That Janardana shall I slay, who, wretch that he is, hath killed my brother who was but a boy of tender years, and who was slain not on the field of battle, unprepared as he was!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ भ्रात बालक राजनु संग्रामद मनस्सिनल्लिरदिद्दाग, बेरॆय विषयद गुंगिनल्लिद्दाग आ वीरनन्नु कॊंद जनार्दननन्नु संहरिसुत्तेनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्राता बालश्च राजा च न च संग्राममूर्धनि।  
@@ -333,6 +393,11 @@ And, O king, he further said, 'That Janardana shall I slay, who, wretch that he 
 <details><summary>Ganguli</summary>
 
 Having, O great king, wailed thus, and having, O son of the Kuru race, abused me thus, he rose into the sky on his car of precious metals capable of going anywhere at will! On returning (to my kingdom) I heard what, O Kaurava, the evil-minded and wicked king of Maticka had said regarding myself! And, O descendant of the Kuru race, I was agitated with wrath, and, O king, having reflected upon everything, I set my heart upon slaying him!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! कुरुनंदन! हीगॆ कूगाडि नन्नन्नु बैदु अवनु कामग सौभदल्लि आकाशवन्नेरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -371,6 +436,11 @@ Having, O great king, wailed thus, and having, O son of the Kuru race, abused me
 And, learning, O Kauravya, of his oppression of the Anarttas, of his abuse of myself, and of his excessive arrogance, I resolved upon the destruction of that wretch!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! नानु हिंदिरुगि बंद नंतर आ सुदुर्मति दुष्टात्म मार्त्तिकावतक नृपनु नन्न विषयदल्लि नडॆदुकॊंड कुरितु केळिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमश्रौषमहं गत्वा यथावृत्तः स दुर्मतिः।  
@@ -407,6 +477,11 @@ And, learning, O Kauravya, of his oppression of the Anarttas, of his abuse of my
 And, O lord of earth, I accordingly set out (from my city), for slaying the (lord of) the Saubha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! राजन्! अवनु आनर्तवन्नु ध्वंस माडिदुदन्नु, नन्न कुरितु नडॆदुकॊंडिद्दुदन्नु, मत्तु अवन दुष्कर्मगळु हॆच्चागुत्तिरुवुदन्नु केळिदाग नन्न कण्णुगळु कॆंपागि रोषगॊंडु मनस्सिनल्लिये अवनन्नु वधिसुव निश्चय माडिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽहमपि कौरव्य रोषव्याकुलमानसः ।  
@@ -428,6 +503,11 @@ And, O lord of earth, I accordingly set out (from my city), for slaying the (lor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! आग सौभनन्नु संहरिसलु हॊरटॆ मत्तु अवनन्नु हुडुकुत्तिरलु ननगॆ अवनु सागरद तीरदल्लि इद्दुदन्नु नोडिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -463,6 +543,11 @@ And, O lord of earth, I accordingly set out (from my city), for slaying the (lor
 And searching him here and there, I found him in an island in the midst of the ocean! Then, O king, blowing my conch called the Panchajanya obtained from the sea, and challenging Salwa to combat, I stood for the fight!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! आग नानु सागरदिंद हुट्टिद पांचजन्यवन्नु ऊदि शाल्वनन्नु समरक्कॆ आह्वानिसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रध्माप्य जलजं पाञ्चजन्यमहं नृप।  
@@ -493,6 +578,11 @@ And searching him here and there, I found him in an island in the midst of the o
 At that instant, I had an encounter with numerous Danavas, all of whom, however, I subdued and prostrated on the ground. O mighty-armed one, it was owing to this affair that I could not then come (unto thee)!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि नानु मत्तु दानवरॊडनॆ तुंबा समयद वरॆगॆ नडॆद युद्धदल्लि अवरॆल्लरन्नू गॆद्दु भूमिगुरुळिसिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तन्मुहूर्तमभूद् युद्धं तत्र मे दानवैः सह।  
@@ -519,6 +609,11 @@ At that instant, I had an encounter with numerous Danavas, all of whom, however,
 As soon as I heard of the unfair game of dice at Hastinapur, I have come here desirous of seeing ye who have been plunged in distress.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! इदे कॆलसवु नन्नन्नु हस्तिनापुरदल्लि नडॆद अविनयद द्यूतद कुरितु केळिद कूडले ननगॆ बरलिक्कागद हागॆ तडॆयितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् कार्यं महाबाहो येनाहं नागमं तदा।  
@@ -529,6 +624,11 @@ As soon as I heard of the unfair game of dice at Hastinapur, I have come here de
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाबाहो! यही कार्य उपस्थित हो गया था, जिससे मैं उस समय न आ सका। लौटनेपर ज्यों ही सुना कि हस्तिनापुरमें दुर्योधनकी उद्दण्डताके कारण जूआ खेला गया (और पाण्डव उसमें सब कुछ हारकर वनको चले गये); तब अत्यन्त दुःखमें पड़े हुए आपलोगोंको देखनेके लिये मैं तुरंत यहाँ चला आया॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि कैरातपर्वदल्लि सौभवधोपाख्यानदल्लि हदिनैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

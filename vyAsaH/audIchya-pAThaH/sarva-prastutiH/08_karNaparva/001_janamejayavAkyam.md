@@ -25,6 +25,11 @@ title_full = "001 कर्णवधका संक्षिप्त वृत
 
 कर्णवधका संक्षिप्त वृत्तान्त सुनकर जनमेजयका वैशम्पायनजीसे उसे विस्तारपूर्वक कहनेका अनुरोध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रोणनु हतनाद नंतर कौरव प्रमुख नृपरु अश्वत्थाम-कृपरन्नु समाधानगॊळिसि तम्म तम्म शिबिरगळिगॆ तॆरळिदुदु (1-3). कर्ण, दुर्योधन, दुःशासन, शकुनियरु ऒट्टिगे दुर्योधनन बिडारदल्लि निद्दॆयिल्लदे रात्रियन्नु कळॆदुदु (4-8). ऎरडु दिवसगळु नडॆद तुमुल युद्धदल्लि कर्णनु अर्जुननिंद हतनादुदु मत्तु संजयनु हस्तिनापुरक्कॆ होगि धृतराष्ट्रनिगॆ नडॆद संगतियन्नु वरदिमाडिदुदु (9-17). कर्णनु हतनाद विषयवन्नु तिळिद धृतराष्ट्रनु शोकपट्टु, विषयवन्नु विवरवागि हेळुवंतॆ प्रश्निसुवुदु (18-49).
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -70,6 +75,11 @@ Om! Having bowed down unto Narayana, and unto that most exalted of male beings, 
 Vaishampayana said, "After Drona had been slain, O monarch, the royal warriors (of the Kaurava army) headed by Duryodhana, with hearts filled with great anxiety, all repaired to Drona's son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! द्रोणनु हतनागलु दुर्योधन प्रमुख नृपरु तुंबा उद्विग्नमनस्करागि द्रोणपुत्रन बळि बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रोणे हते राजन् दुर्योधनमुखा नृपाः।  
@@ -100,6 +110,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Lamenting the loss of Drona, and deprived of energy in consequence of their cheerlessness, they sat around the son of Sharadvata's daughter, afflicted with grief. Comforted for a little while by considerations founded upon the scriptures, when night came, those rulers of Earth proceeded to their respective tents.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणन कुरितु शोकिसुत्तिद्द, दुःखदिंद तेजस्सन्नु कळॆदुकॊंडिद्द, शोकार्तराद अवरु शारद्वतीसुत कृपनन्नु सुत्तुवरॆदु कुळितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते द्रोणमनुशोचन्तः कश्मलाभिहतौजसः ।  
@@ -124,6 +139,13 @@ Lamenting the loss of Drona, and deprived of energy in consequence of their chee
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वल्पहॊत्तु अवनन्नु शास्त्रसम्मत हेतुवादगळिंद समाधानपडिसुत्तिद्दु, रात्रियागलु महीपालरु तम्म तम्म बिडारगळिगॆ तॆरळिदरु.
+
+विशेषवागि सूतपुत्र, राजा सुयोधन, दुःशासन मत्तु शकुनियरिगॆ निद्रॆये बरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +175,11 @@ Lamenting the loss of Drona, and deprived of energy in consequence of their chee
 <details><summary>Ganguli</summary>
 
 Those lords of Earth, however, O thou of Kuru's race, could feel no happiness in their abodes. Thinking of that immense slaughter, they could not also sleep.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु पृथ्वीश कौरव्यन बिडारदल्लिये उळिदुकॊंडिद्दरू सुखवन्नु हॊंदलिल्ल. तमगाद तीव्र नष्टद कुरितु चिंतिसुत्तिद्द अवरिगॆ निद्रॆये बरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -193,6 +220,11 @@ Those lords of Earth, however, O thou of Kuru's race, could feel no happiness in
 The Suta's son (Karna), and king Suyodhana and Duhshasana and Shakuni, in special, could not compose themselves to sleep. Those four passed that night together in Duryodhana's tent, reflecting upon the woes they had inflicted upon the high-souled Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधनन बिडारदल्लि अवरु ऒट्टिगे आ रात्रि महात्म पांडवर मेलिरुव अतिप्रचंड द्वेषद कुरितु योचिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशेषतः सूतपुत्रो राजा चैव सुयोधनः।  
@@ -220,6 +252,11 @@ The Suta's son (Karna), and king Suyodhana and Duhshasana and Shakuni, in specia
 Formerly they had brought Draupadi, plunged into woe on account of the match at dice, into the assembly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्यूतद समयदल्लि कृष्णॆयन्नु सभॆगॆ सॆळॆदु तंदुदु मत्तु अवळिगित्त अत्यंत घोर कष्टगळन्नु स्मरिसिकॊंडु उद्विग्नमनस्करागि तुंबा परितपिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्‌ तद् द्यूते परिक्लिष्टा कृष्णा चानायिता सभाम्।  
@@ -245,6 +282,11 @@ Formerly they had brought Draupadi, plunged into woe on account of the match at 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! द्यूतदिंदागि पार्थरिगित्त आ क्लेशगळ कुरितु चिंतिसुत्तिद्द अवरु आ रात्रिय क्षणगळन्नु नूरु वर्षगळंतॆ कळॆदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -274,6 +316,11 @@ Formerly they had brought Draupadi, plunged into woe on account of the match at 
 <details><summary>Ganguli</summary>
 
 Recollecting it they experienced great regret, their hearts being filled with anxiety.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर निर्मल प्रभातकालवु प्राप्तवागलु दैवसंकल्पक्कॆ अधीनरागिद्द आ ऎल्ल कौरवरू अवश्यवागि माडबेकागिद्द शौच-स्नान-संध्यावंदनादि कर्मगळन्नु यथाविधियागि पूरैसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -314,6 +361,13 @@ Recollecting it they experienced great regret, their hearts being filled with an
 <details><summary>Ganguli</summary>
 
 Thinking of those sufferings inflicted (upon the Pandavas) in consequence of the gambling match they passed that night in sorrow, O king, as if it were really a hundred years. Then when morning came, observing the dictates of the ordinance, all of them duly went through the customary rites. Having gone through these customary rites, and comforted to some extent, O Bharata, they ordered their troops to be arrayed, and then came out for battle, having made Karna their generalissimo by tying the auspicious thread round his wrists, and having caused many foremost of brahmanas, by presents of vessels of curds, clarified butter, akshatas, coins of gold, kine, jewels and gems, and costly robes, to pray for their victory, and having caused heralds and musicians, and panegyrists to adore them with hymns about victory. The Pandavas also, O king, having gone through their morning rites, issued from their camp, resolved on battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! हीगॆ अवश्यकर्मगळन्नु मुगिसि समाधानहॊंदिदवरागि युद्धक्कॆ सज्जागि हॊरडुवंतॆ सेनॆगळिगॆ आज्ञापिसिदरु.
+
+सांप्रदायिक मंगलकार्यगळन्नु मुगिसिकॊंडु कर्णनन्नु सेनापतियन्नागि माडिकॊंडु मॊसरिनपात्रॆ, तुप्प, अक्षतॆ, गोवु, कुदुरॆ, कंठाभरण, मत्तु बहुमूल्य वस्त्र इवे मुंतादवुगळिंद ब्राह्मणरन्नु सत्करिसि, अवरिंद आशीर्वचनगळन्नु पडॆदु, सूत-मागधरिंद प्रशंसिसल्पडुत्ता रणांगणवन्नु सेरिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -357,6 +411,11 @@ Thinking of those sufferings inflicted (upon the Pandavas) in consequence of the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हागॆये पांडवरू कूड सर्व आह्निकक्रियॆगळन्नु माडि, युद्धमाडलु निश्चयिसिदवरागि शिबिरगळिंद हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव पाण्डवा राजन् कृतपूर्वाह्णिकक्रियाः।  
@@ -380,6 +439,11 @@ Thinking of those sufferings inflicted (upon the Pandavas) in consequence of the
 <details><summary>Ganguli</summary>
 
 Then commenced a fierce battle, making the hair to stand on end, between the Kurus and the Pandavas, each desirous of vanquishing the other.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग परस्पररन्नु वधिसलु बयसिद्द कुरु मत्तु पांडवर नडुवॆ रोमांचक तुमुलयुद्धवु नडॆयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -407,6 +471,11 @@ Then commenced a fierce battle, making the hair to stand on end, between the Kur
 During the commandership of Karna, the battle that took place between the Kuru and the Pandava troops was exceedingly fierce and lasted for two days.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कर्णन सेनापतित्वदल्लि कुरु-पांडव सेनॆगळ नडुवॆ नोडलु अद्भुतवागिद्द ऎरडु दिवसगळ युद्धवु नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोर्द्वौ दिवसौ युद्धं कुरुपाण्डवसेनयोः।  
@@ -430,6 +499,11 @@ During the commandership of Karna, the battle that took place between the Kuru a
 <details><summary>Ganguli</summary>
 
 Then Vrisha (Karna) having made an immense slaughter of his enemies in battle, was at last slain in the sight of the Dhartarashtras, by Arjuna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि महत्तर शत्रुक्षयवन्नुंटुमाडि वृषसेन कर्णनु धार्तराष्ट्ररु नोडुत्तिद्दंतॆये फल्गुननिंद कॆळक्कुरुळिसल्पट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -464,6 +538,11 @@ Then Sanjaya, repairing to Hastinapura told Dhritarashtra all that had happened 
 Janamejaya said, "Having heard of the fall of Bhishma and that other mighty car-warrior, Drona, the old king Dhritarashtra the son of Ambika had been afflicted with great grief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर संजयनु नागाह्वय पुरक्कॆ होगि धृतराष्ट्रनिगॆ कुरुजांगलदल्लि नडॆद ऎल्लवन्नू हेळिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु संजयः सर्वं गत्वा नागपुरं द्रुतम्।  
@@ -488,6 +567,11 @@ Janamejaya said, "Having heard of the fall of Bhishma and that other mighty car-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “आपगेय भीष्म मत्तु द्रोणरु समरदल्लि शत्रुगळिंद हतरादरॆन्नुवुदन्नु केळिद राजा अंबिकासुतनु परम दुःखितनागिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -514,6 +598,11 @@ _जनमेजय बोले—_ ब्रह्मन्! गंगान�
 How, O foremost of brahmanas, could he, plunged into grief, support his life having heard of the death of Karna, that well-wisher of Duryodhana?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजवर! ईग दुर्योधनन हितैषिणि कर्णनु हतनादुदन्नु केळि दुःखितनाद अवनु हेगॆ प्राणगळन्नु उळिसिकॊंडिद्दनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स श्रुत्वा निहतं कर्णं दुर्योधनहितैषिणम्।  
@@ -533,6 +622,11 @@ How, O foremost of brahmanas, could he, plunged into grief, support his life hav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु तन्न पुत्रर जयद आसॆयन्नु यारमेलॆ इरिसिद्दनो अवने हतनादनॆंदाग आ कौरव्यनु हेगॆ प्राणगळन्नुळिसिकॊंडिद्दनु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -562,6 +656,11 @@ How, O foremost of brahmanas, could he, plunged into grief, support his life hav
 <details><summary>Ganguli</summary>
 
 How indeed, could that descendant of Kuru support his life when he, upon whom that monarch had rested the hope of his sons' victory, had fallen?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हतनादुदन्नु केळियू राजनु जीववन्नु तॊरॆयलिल्लवॆंदरॆ अति दारुण कष्टदल्लि सिलुकि नरळुत्तिद्दरू मनुष्यनिगॆ प्राणपरित्यागवु अशक्यवॆंदु ननगन्निसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -602,6 +701,11 @@ How indeed, could that descendant of Kuru support his life when he, upon whom th
 When the king did not lay down his life even after hearing of Karna's death, I think that it is very difficult for men to yield up life even under circumstances of great grief! O brahmana, when the king did not yield up his life after hearing of the fall of the venerable son of Shantanu, of Bahlika and Drona and Somadatta and Bhurishrava, as also other friends and his sons and grandsons, I think, O regenerate one, that the act of yielding up one's life is exceedingly difficult!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! द्विज! हागॆये वृद्ध शांतनव भीष्म, बाह्लीक, द्रोण, सोमदत्त, भूरिश्रव, मत्तु इन्नू इतर सुहृदयरु, पुत्र-पौत्ररु हतरादुदन्नु केळियू अवनु प्राणगळन्नु तॊरॆयलिल्लवॆंदरॆ तानागिये प्राणवन्नु तॊरॆयुवुदु दुष्करवॆंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा शान्तनवं वृद्धं ब्रह्मन् बाह्लीकमेव च।  
@@ -632,6 +736,11 @@ When the king did not lay down his life even after hearing of Karna's death, I t
 <details><summary>Ganguli</summary>
 
 Tell me all these in detail and as they actually happened! I am not satiated with hearing the high achievements of my ancestors!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तपोधन! इवॆल्लवन्नू ननगॆ विस्तारवागि हेळु. पूर्वजर महा चरित्रॆयन्नु केळि ननगॆ इन्नू तृप्तिये आगिल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

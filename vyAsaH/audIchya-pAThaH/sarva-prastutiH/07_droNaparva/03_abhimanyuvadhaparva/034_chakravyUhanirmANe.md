@@ -14,6 +14,11 @@ title_full = "034 संजयके द्वारा अभिमन्यु
 
 संजयके द्वारा अभिमन्युकी प्रशंसा, द्रोणाचार्यद्वारा चक्रव्यूहका निर्माण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अभिमन्युविन गुणगळ वर्णनॆ (1-10). चक्रव्यूह निर्माण (11-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "034 संजयके द्वारा अभिमन्यु
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Of fierce deeds in battle and above all fatigue, as proved by their feats, five sons of Pandu, with Krishna, are incapable of being resisted by the very gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “समरदल्लि उग्रकर्मिगळाद, श्रमिसि कर्मगळन्नु माडितोरिसुव ऐवरु पांडवरु कृष्णनन्नू सेरि, देवतॆगळिगू सोलिसलु असाध्यरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _संजय कहते हैं—_ राजन्! श्रीकृष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्त्वगुण, सत्कर्म, वंश, बुद्धि, कीर्ति, यशस्सु मत्तु संपत्तु इवुगळल्लि कृष्णनिगॆ समनाद पुरुषनु हिंदॆ ऎंदू इरलिल्ल. मुंदॆ ऎंदू इरलार.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -89,6 +104,11 @@ _संजय कहते हैं—_ राजन्! श्रीकृष�
 In righteousness, in deeds, in lineage, in intelligence, in achievements, in fame, in prosperity, there never was, and there never will be, another man so endued as Yudhishthira. Devoted to truth and righteousness, and with passions under control, king Yudhishthira, in consequence of his worship of the Brahmans and, diverse other virtues of similar nature, is always in the enjoyment of Heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यधर्मपरायणनू जितेंद्रियनू आद राजा युधिष्ठिरनु ब्राह्मण सत्कारवे मॊदलाद सद्गुणगळिंद ईगागलॆ स्वर्गवन्नु पडॆदुकॊंडवनागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यधर्मरतो दान्तो विप्रपूजादिभिर्गुणैः ।  
@@ -112,6 +132,11 @@ In righteousness, in deeds, in lineage, in intelligence, in achievements, in fam
 <details><summary>Ganguli</summary>
 
 The Destroyer himself at the end of the Yuga, Jamadagni's valiant son (Rama), and Bhimasena on his car,--these three, O king, are spoken of as equal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! युंगांतदल्लि यम, वीर्यवान् जामदग्नि मत्तु रणदल्लिरुव भीमसेन ई मूवरू ऒंदे समरॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -139,6 +164,11 @@ The Destroyer himself at the end of the Yuga, Jamadagni's valiant son (Rama), an
 Of Partha, the wielder of Gandiva, who always achieveth his vows in battle, I do not see a proper parallel on earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि प्रतिज्ञापूर्वकवागि कर्मगळन्नु माडलु दक्षनाद गांडीव धन्वि पार्थनिगॆ सदृश उपमॆयु ननगॆ प्रपंचदल्लि यारू सिक्किरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिज्ञाकर्मदक्षस्य रणे गाण्डीवधन्वनः ।  
@@ -162,6 +192,11 @@ Of Partha, the wielder of Gandiva, who always achieveth his vows in battle, I do
 <details><summary>Ganguli</summary>
 
 Reverence for superiors, keeping counsels, humility, self-restraint, beauty of person, and bravery--these six--are ever present in Nakula.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अत्यंत गुरुवात्सल्य, मंत्रालोचनॆयन्नु रहस्यवागिट्टुकॊळ्ळुवुदु, विनय, इंद्रिय संयम, अप्रतिम रूप-शौर्य मत्तु संयम ई आरु गुणगळु नकुलनल्लिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -194,6 +229,11 @@ Reverence for superiors, keeping counsels, humility, self-restraint, beauty of p
 In knowledge of scriptures, gravity, sweetness of temper, righteousness and prowess, the heroic Sahadeva is equal to the Aswins themselves.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडित्य, गांभीर्य, माधुर्य, सत्त्व, वीर-पराक्रमगळल्लि वीर सहदेवनु देव अश्विनियर सदृश.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतगाम्भीर्यमाधुर्यसत्यरूपपराक्रमैः ।  
@@ -213,6 +253,11 @@ In knowledge of scriptures, gravity, sweetness of temper, righteousness and prow
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णनल्लि याव उज्ज्वल गुणगळिवॆयो, पांडवरल्लि याव गुणगळिवॆयो आ गुणसंचयगळॆल्लवू अभिमन्युविनल्लि इद्दुदु कंडुबरुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -237,6 +282,11 @@ In knowledge of scriptures, gravity, sweetness of temper, righteousness and prow
 <details><summary>Ganguli</summary>
 
 All those noble qualities that are in Krishna, all those that are in the Pandavas, all that assemblage of qualities was to be found in Abhimanyu alone.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धैर्यदल्लि युधिष्ठिरन, चारित्र्यल्लि कृष्णन, कर्मगळल्लि भीमकर्मि भीमसेनन सदृशनागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -268,6 +318,11 @@ In firmness, he was equal to Yudhishthira, and in conduct to Krishna; in feats, 
 "Sanjaya continued, 'Be still, O king!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रूप-विक्रमगळल्लि धनंजयन, मत्तु पांडित्य-विनयगळल्लि सहदेव-नकुलर सदृशनागिद्दनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनंजयस्य रूपेण विक्रमेण श्रुतेन च।  
@@ -292,6 +347,11 @@ In firmness, he was equal to Yudhishthira, and in conduct to Krishna; in feats, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “सूत! अपराजित सौभद्र अभिमन्युवु हतनादुदन्नु संपूर्णवागि केळलु बयसुत्तेनॆ. युद्धमाडुत्तिरुवाग अवनु हेगॆ हतनाद?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +410,11 @@ _संजयने कहा—_ महाराज! स्थिर हो ज
 In it were placed all the kings (of our side) that are each equal to Sakra himself. At the entrance were stationed all the princes possessed of solar effulgence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “महाराज! आचार्यरु रचिसिद चक्रव्यूहदल्लि इंद्रसमान राजरॆल्लरू प्रतिष्ठितरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्रव्यूहो महाराज आचार्येणाभिकल्पितः ।  
@@ -373,6 +438,11 @@ In it were placed all the kings (of our side) that are each equal to Sakra himse
 <details><summary>Ganguli</summary>
 
 All of them had taken oaths (about standing by one another). All of them had standards decked with gold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अल्लि ऎल्ल प्रतिज्ञॆमाडिद्द, सुवर्णविकृतध्वज राजपुत्रर ऒक्कूटवु सेरित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -420,6 +490,11 @@ All of them had taken oaths (about standing by one another). All of them had sta
 All of them were attired in red robes, and all had red ornaments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरू कॆंपु वस्त्रगळन्नु धरिसिद्दरु. ऎल्लरू कॆंपु आभरणगळन्नु धरिसिद्दरु. ऎल्लरिगू कॆंपु ध्वजगळिद्दवु. ऎल्लरू चिन्नद मालॆगळन्नु धरिसिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे रक्तपताकाश्च सर्वे वै हेममालिनः।  
@@ -449,6 +524,11 @@ All of them were attired in red robes, and all had red ornaments.
 <details><summary>Ganguli</summary>
 
 All of them had red banners and all were adorned with garlands of gold, smeared with sandal-paste and other perfumed unguents; they were decked with floral wreaths. In a body they rushed towards Arjuna's son, desirous of battle. Firm bowmen, all they numbered ten thousand.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न मॊम्मग प्रियदर्शन लक्ष्मणनन्नु मुंदॆ इरिसिकॊंडिद्द आ दृढधन्विगळ संख्यॆ हत्तुसाविरवागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -507,6 +587,11 @@ Placing thy handsome grandson, Lakshmana, at their head, all of them, sympathisi
 Duryodhana, O monarch, was stationed in the midst of his forces.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒब्बनिगागुव दुःखवु ऎल्लरिगू समानवॆंदु भाविसिद्दरु. साहसदल्लि अन्योन्यर समनागिद्दरु. अन्योन्यरॊंदिगॆ स्पर्धिसुत्तिद्दरु. मत्तु अन्योन्यर हितासक्तियुळ्ळवरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यं स्पर्धमानाश्च अन्योन्यस्य हिते रताः।  
@@ -530,6 +615,11 @@ Duryodhana, O monarch, was stationed in the midst of his forces.
 <details><summary>Ganguli</summary>
 
 And the king was surrounded by the mighty car-warriors, Karna, Duhsasana, and Kripa, and had a white umbrella held over his head. And fanned with yak tails, he looked resplendent like the chief of the celestials.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्ण-दुःशासनरिंद मत्तु महारथ राजरिंद परिवृतनागि, देवराजनंतिद्द श्रीमान् श्वेतचत्रदडियल्लि, चामर बीसणिगॆगळन्नु बीसुत्तिरलु, उदयिसुत्तिरुव भास्करनंतॆ आ सैन्यद प्रमुख नायकनागि द्रोणनु व्यवस्थितनागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -587,6 +677,11 @@ And at the head of that army was the commander Drona looking like the rising sun
 And there stood the ruler of the Sindhus, of great beauty of person, and immovable like the cliff of Meru. Standing by the side of the ruler of the Sindhus and headed by Aswatthaman, were, O king, thy thirty sons, resembling the very gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि मेरु पर्वतदंतॆ श्रीमान् सिंधुराजनु निंतिद्दनु. सिंधुराजन पक्कदल्लि अश्वत्थामने मॊदलादवरु निंतिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिन्धुराजस्तथातिष्ठच्छ्रीमान् मेरुरिवाचलः ।  
@@ -611,6 +706,11 @@ And there stood the ruler of the Sindhus, of great beauty of person, and immovab
 <details><summary>Ganguli</summary>
 
 There also on Jayadratha's flank, were those mighty car-warriors, viz., the ruler of Gandhara, i.e., the gamester (Sakuni), and Salya, and Bhurisrava.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! देव सन्निभराद निन्न मूवत्तु मक्कळू, जूजुगार गांधारराजनू, महारथ शल्य-भूरिश्रवरू सिंधुराजन पक्कदल्लि विराजमानरागिद्दरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -656,6 +756,11 @@ Then commenced, the battle, fierce, and making the hairs stand on their ends, be
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर ‘मरनेपर ही युद्धसे निवृत्त होंगे’ ऐसा निश्चय करके आपके और शत्रुपक्षके योद्धाओंमें अत्यन्त भयंकर युद्ध आरम्भ हुआ, जो रोंगटे खड़े कर देनेवाला था॥२४-२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि अभिमन्युवध पर्वदल्लि चक्रव्यूहनिर्माण ऎन्नुव मूवत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

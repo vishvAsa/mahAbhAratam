@@ -14,6 +14,11 @@ title_full = "040 महत्तत्त्वके नाम और पर�
 
 महत्तत्त्वके नाम और परमात्मतत्त्वको जाननेकी महिमा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ मोक्ष विषयक गुरु-शिष्यर संवादवन्नु मुंदुवरिसि हेळिदुदु (1-9).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "040 महत्तत्त्वके नाम और पर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “अव्यक्त प्रकृतियु हुट्टुवुदर मॊदलु महा आत्म, माहा मति, ऎल्ल गुणगळ आदियाद महत् हुट्टितॆंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,11 @@ _ब्रह्माजी बोले—_ महर्षिगण! पह�
 <details><summary>Ganguli</summary>
 
 "Brahmana said, 'From the unmanifest first sprang Mahat (the Great Soul) endued with great intelligence, the source of all the qualities. That is said to be the first creation. The Great Soul is signified by these synonymous words--the Great Soul, Intelligence, Vishnu, Jishnu, Sambhu of great valour, the Understanding, the means of acquiring knowledge, the means of perception, as also fame, courage, and memory.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई महान् आत्मवन्नु महान्, आत्म, मति, विष्णु, विश्व, शंभु, वीर्यवान्, बुद्धि, प्रज्ञा, उपलब्धि, ख्याति, धृति, स्मृति – मॊदलाद पर्यायशब्धगळिंद भाविसुत्तारॆ. ई तत्त्ववन्नु तिळिद विद्वान् ब्राह्मणनु मोहवशनागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -94,6 +109,11 @@ _ब्रह्माजी बोले—_ महर्षिगण! पह�
 <details><summary>Ganguli</summary>
 
 Knowing this, a learned Brahmana has never to encounter delusion. It has hands and feet on every side, it has ears on every side. It stands, pervading everything in the universe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ परमात्मनु सर्वतः कै-कालुगळन्नू, सर्वतः कण्णु-शिरस्सु-मुखवुळ्ळवनू, सर्वतः किविगळुळ्ळवनू आगि, लोकद सर्ववन्नू व्यापिसिकॊंडिरुवनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -132,6 +152,11 @@ Knowing this, a learned Brahmana has never to encounter delusion. It has hands a
 Of great power, that Being is stationed in the heart of all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाप्रभॆय प्रकाशवुळ्ळ आ पुरुषनु सर्वर हृदयदल्लि विराजमाननागिरुवनु. अणिम-लघिम-प्राप्ति मॊदलाद अष्ट सिद्धिगळु अवन स्वरूपगळु. अवनु ऎल्लवुगळ स्वामियू, अव्ययनू, ज्योतियू आगिरुवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाप्रभावः पुरुषः सर्वस्य हृदि निश्चितः।  
@@ -159,6 +184,11 @@ Of great power, that Being is stationed in the heart of all.
 <details><summary>Ganguli</summary>
 
 Minuteness, Lightness and Affluence, are his. He is the lord of all, and identical with effulgence, and knows not decay. In Him are all those who comprehend the nature of the understanding, all those who are devoted to goodness of disposition, all those who practise meditation, who are always devoted to Yoga, who are firm in truth, who have subdued their senses, who are possessed of knowledge, who are freed from cupidity, who have conquered wrath, who are of cheerful hearts, who are endued with wisdom, who are liberated from ideas of meum (and teum), and who are devoid of egoism.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि बुद्धिवंतरु, संन्यासनिरतरु, ध्यानिगळु, नित्ययोगिगळु, सत्यसंधरु, जितेंद्रियरु, ज्ञानवंतरु, अलुब्धरु, कोपवन्नु गॆद्दवरु, प्रसन्नमनसरु, धीररु, नन्नदल्लवॆन्नुववरु, निरहंकाररु – इवरॆल्लरू विमुक्तरागि इदे महत्तन्नु सेरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -251,6 +281,11 @@ All these, freed from every kind of attachment, attain to the status of Greatnes
 That person who understands that holy and high goal, viz., the Great Soul, becomes freed from delusion. The self-born Vishnu becomes the Lord in the primary creations. He who thus knows the Lord lying in the cave, the Supreme, Ancient Being, of universal form, the golden one, the highest goal of all persons endued with understanding,--that intelligent man lives, transcending the understanding.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आत्मद महत्तन्नु तिळिदवरु उत्तम पुण्यगतियन्नु हॊंदुत्तारॆ.  आ धीरनु सर्वलोकगळल्लियू मोहक्कॊळगागुवुदिल्ल. सृष्टिय आदियल्लि प्रभु विष्णुवे स्वयंभुवागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाभूतविनाशान्ते प्रलये प्रत्युपस्थिते ।  
@@ -281,6 +316,11 @@ That person who understands that holy and high goal, viz., the Great Soul, becom
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ गुहाशय प्रभु पुराण पुरुष विश्वरूप हिरण्मय बुद्धियुळ्ळवर परम गतियन्नु तिळिद बुद्धिवंतनु बुद्धिय ऎल्लॆयन्नु मीरि निल्लुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विष्णुरेवादिसर्गेषु स्वयम्भूर्भवति प्रभुः ॥ १२ ॥  
@@ -293,6 +333,11 @@ That person who understands that holy and high goal, viz., the Great Soul, becom
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 आदिसर्गमें सर्वसमर्थ स्वयम्भू विष्णु ही स्वयं अपनी इच्छासे प्रकट होते है। जो इस प्रकार बुद्धिरूपी गुहामें स्थित, विश्वरूप, पुराणपुरुष, हिरण्मय देव और ज्ञानियोंकी परम गतिरूप परम प्रभुको जानता है, वह बुद्धिमान् बुद्धिकी सीमाके पार पहुँच जाता है॥१२-१३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अनुगीतायां गुरुशिष्यसंवाद ऎन्नुव नल्वत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -22,6 +22,11 @@ title_full = "056 धृतराष्ट्र और दुर्योधन
 
 धृतराष्ट्र और दुर्योधनकी बातचीत, द्यूतक्रीड़ाके लिये सभानिर्माण और धृतराष्ट्रका युधिष्ठिरको बुलानेके लिये विदुरको आज्ञा देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शत्रुविगॆ द्यूतद आह्वानवन्नु नीडिदरॆ तानु युधिष्ठिरन याव संपत्तन्नु नोडि दुर्योधननु परितपिसुत्तिद्दानो अदन्नु अपहरिसिकॊडुवॆनॆंदु शकुनियु आश्वासनॆ नीडुवुदु; अदर कुरितु दुर्योधन-धृतराष्ट्रर नडुवॆ चर्चॆ (1-16). सभॆयु सिद्धवादाग धृतराष्ट्रनु द्यूतद विरुद्ध सलहॆ नीडिद विदुरनन्ने युधिष्ठिरनन्नु करॆतरलु आज्ञॆयित्तुदु (17-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "056 धृतराष्ट्र और दुर्योधन
 <details><summary>Ganguli</summary>
 
 "Sakuni said,--O thou foremost of victorious persons, I will snatch (for thee) this prosperity of Yudhishthira, the son of Pandu, at the sight of which thou grievest so.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शकुनियु हेळिदनु: “पांडुपुत्र युधिष्ठिरनल्लि नीनु याव संपत्तन्नु नोडि तपिसुत्तिरुवॆयो अदन्नु नानु अपहरिसुत्तेनॆ. शत्रुविगॆ द्यूतद आह्वानवन्नु कळुहिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -76,6 +86,11 @@ Therefore, O king, let Yudhishthira the son of Kunti be summoned. By throwing di
 "Duryodhana said,--'This Sukuni skilled at dice, is ready, O king, to snatch the prosperity of the son of Pandu by means of dice. It behoveth thee to give him permission.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु संशय बरुवंथहुदेनन्नू माडुवुदिल्ल. सेनॆगळन्नु ऎदुरिट्टु युद्ध माडुवुदू इल्ल. दाळगळन्नु मात्र ऎसॆदु आ विद्वान् विदुषियन्नु जयिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहूयतां परं राजन् कुन्तीपुत्रो युधिष्ठिरः।  
@@ -110,6 +125,11 @@ Therefore, O king, let Yudhishthira the son of Kunti be summoned. By throwing di
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said,--'I am obedient to the counsels of my brother, the illustrious Vidura.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! दाळगळे नन्न बिल्लु बाणगळॆंदु तिळि. दाळगळ हृदयवु धनुस्सिन दार मत्तु दाळगळन्नु ऎसॆयुव चापॆयु रथवॆंदु तिळि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -151,6 +171,11 @@ Therefore, O king, let Yudhishthira the son of Kunti be summoned. By throwing di
 Consulting with him, I shall tell what should be done in this matter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “राजन्! ई अक्षविदनु द्यूतदल्लि पांडुपुत्रनिंद अवन संपत्तन्नु कसिदुकॊळ्ळलु उत्सुकनागिद्दानॆ. तंदे! इदु निनगॆ संतसवन्नुंटुमाडबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयमुत्सहते राजञ्छ्रियमाहर्तुमक्षवित् ।  
@@ -188,6 +213,11 @@ _दुर्योधन बोला—_ राजन्! ये मामा�
 "Duryodhana said,--'Vidura is always engaged in doing good to the sons of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “नन्न तम्म महात्म विदुरन शासनदंतॆ नडॆयुत्तिद्देनॆ. अवनॊंदिगॆ विचारमाडि मुंदिन कार्यद कुरितु निश्चयिसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थितोऽस्मि शासने भ्रातुर्विदुरस्य महात्मनः।  
@@ -223,6 +253,11 @@ _धृतराष्ट्र बोले—_ बेटा! मैं अप�
 O Kaurava, his feelings towards us are otherwise. He will, therefore, without doubt, withdraw thy heart from the proposed act.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “कौरव! विदुरनु निन्न बुद्धियन्नु नाशपडिसुत्तानॆ ऎन्नुवुदरल्लि संशयवे इल्ल. अवनु पांडवर हितदल्लि ऎष्टु निरतनागिद्दानो अष्टु नन्न कुरितु इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यपनेष्यति ते बुद्धिं विदुरो मुक्तसंशयः।  
@@ -246,6 +281,11 @@ _दुर्योधन बोला—_ पिताजी! विदुर �
 <details><summary>Ganguli</summary>
 
 No man should set himself to any task depending upon the counsels of another, for, O son of Kuru's race, the minds of two persons seldom agree in any particular act.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! पुरुषनु तन्न कॆलसवन्नु इन्नॊब्बर अधिकारक्कॊळपट्टु माडबारदु. यावुदे कार्यदल्लि इब्बर अभिप्रायगळू ऒंदे आगिरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -272,6 +312,11 @@ No man should set himself to any task depending upon the counsels of another, fo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भयदिंद तन्न रक्षणॆयन्नु माडिकॊळ्ळदिद्द मूढनु मळॆयल्लि निंत ऒंटि कड्डियंतॆ नाशहॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +354,11 @@ No man should set himself to any task depending upon the counsels of another, fo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+व्याधियागली यमनागली ऒळ्ळॆय गळिगॆयन्नु नोडि बरुवुदिल्ल. समय दॊरकिदागले नम्म श्रेयस्सिगागि नडॆदुकॊळ्ळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न व्याधयो नापि यमः प्राप्तुं श्रेयः प्रतीक्षते।  
@@ -344,6 +394,11 @@ No man should set himself to any task depending upon the counsels of another, fo
 The fool that liveth shunning all causes of fear wasteth himself like an insect in the rainy season. Neither sickness nor Yama waiteth till one is in prosperity. So long, therefore, as there is life and health, one should (without waiting for prosperity) accomplish his purpose.'
 
 "Dhritarashtra said,--'O son, hostility with those that are strong, is what never recommendeth itself to me. Hostility bringeth about a change of feelings, and that itself is a weapon though not made of steel. Thou regardest, O Prince, as a great blessing what will bring in its train the terrible consequences of war. What is really fraught with mischief. If once it beginneth, it will create sharp swords and pointed arrows.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “आदरू पुत्र! नमगिंथलू बलशालियागिरुवरन्नु विरोधिसलु मनस्सु बरुत्तिल्ल. शस्त्रदंतॆ वैरवु विकारगळन्नु सृष्टिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -388,6 +443,11 @@ _धृतराष्ट्रने कहा—_ बेटा! मुझे �
 <details><summary>Ganguli</summary>
 
 "Duryodhana replied,--'Men of the most ancient times invented the use of dice. There is no destruction in it, nor is there any striking with, weapons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजपुत्र! याव अनर्थवन्नु अर्थवॆंदु तिळिदिद्दीयो अदु अति घोर कलहवन्नु तंदॊड्डुत्तदॆ. यावुदे रीतियल्लि अदु ऒम्मॆ प्रारंभवायितॆंदरॆ अदु खड्ग बाणगळन्नु बिट्टे बिडुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -437,6 +497,11 @@ Let the words of Sakuni, therefore, be acceptable to thee, and let thy command b
 "Dhritarashtra said.--'The words uttered by thee do not recommend themselves to me. Do what may be agreeable to thee, O ruler of men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “पुराणगळल्लि द्यूतवु ऒंदु व्यवहारवॆंदु प्रणीतवागिदॆ. अदरल्लि कॆट्टद्देनू इल्ल. संप्रहारगळेनू इल्ल. इंदु शकुनिय मातुगळन्नु ऒप्पु. क्षिप्रवागि ऒंदु सभॆयन्नु कट्टलु आज्ञापिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्यूते पुराणैर्व्यवहारः प्रणीत-  
@@ -465,6 +530,11 @@ _दुर्योधन बोला—_ पिताजी! पुरान�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जूजाडिदरॆ स्वर्गद बागिलु नमगॆ हत्तिरवागुत्तदॆ. हागॆ माडुवुदे नमगॆ सूक्त. नाविब्बरू ऒंदे स्तरदल्लि निल्लुव हागागुत्तदॆ. पांडवरॊंदिगॆ आडलु ऒप्पिगॆ नीडु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -510,6 +580,11 @@ _दुर्योधन बोला—_ पिताजी! पुरान�
 But thou shall have to repent for acting according to these words; for, words that are fraught with such immorality can never bring prosperity in the future.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “नीनु आडुव मातुगळु ननगॆ हिडिसुत्तिल्ल. आदरॆ, नरेंद्र! निनगॆ इष्टवादुदन्नु माडु. नन्न मातुगळन्नु उल्लंघिसिद नीनु नंतर पश्चात्ताप पडुत्तीयॆ. एकॆंदरॆ इंथह मातुगळु धर्मवन्नु अनुसरिसिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाक्यं न मे रोचते यत् त्वयोक्तं  
@@ -542,6 +617,11 @@ _धृतराष्ट्रने कहा—_ बेटा! तुमन�
 <details><summary>Ganguli</summary>
 
 Even this was foreseen by the learned Vidura ever treading the path of truth and wisdom. Even the great calamity, destructive of the lives of the Kshatriyas, cometh as destined by fate.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न बुद्धि-विध्यॆगळ सहायदिंद विदुरनु हिंदॆये ई ऎल्लवन्नू कंडिद्दनु. क्षत्रियर बीजवन्ने नाशपडिसुव आ महा भयवे इंदु असहायक नरन ऎदिरागि निंतिदॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -592,6 +672,13 @@ Even this was foreseen by the learned Vidura ever treading the path of truth and
 Vaisampayana continued--"Having said this, the weak-minded Dhritarashtra regarded fate as supreme and unavoidable. And the king deprived of reason by Fate, and obedient to the counsels of his son, commanded his men in loud voice, saying--'Carefully construct, without loss of time, an assembly house of the most beautiful description, to be called the crystal-arched palace with a thousand columns, decked with gold and lapis lazuli, furnished with a hundred gates, and full two miles in length and in breadth the same.' Hearing those words of his, thousands of artificers endued with intelligence and skill soon erected the palace with the greatest alacrity, and having erected it brought thither every kind of article.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “दैववु परम दुस्तरवादुदॆंदु तिळिदु दैवसम्मूढचेतस मनीषि राज धृतराष्ट्रनु हीगॆ हेळि पुरुषरिगॆ तन्न पुत्रन वाक्यगळन्नु परिपालिसुवंतॆ आज्ञॆयन्नित्तनु.
+
+“हेमवैडूर्यगळिंद अलंकरिसिद साविर स्तंभगळ मत्तु स्फटिकद तोरण कमानुगळन्नुळ्ळ नूरु द्वारगळ, ऒंदु क्रोश चौकद विस्तार सुंदर सभागृहवन्नु निर्माणमाडि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा धृतराष्ट्रो मनीषी  
@@ -636,6 +723,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु केळिद निर्विशंक प्राज्ञ मत्तु दक्षरु सर्ववस्तु सामाग्रिगळन्नू सहस्रारु युक्तशिल्पिगळन्नू तरिसि सभॆयन्नु कट्टिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा तस्य त्वरिता निर्विशङ्काः  
@@ -663,6 +755,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And soon after they cheerfully represented unto the king that the palace had been finished, and that it as delightful and handsome and furnished with every kind of gems and covered with many-coloured carpets inlaid with gold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वल्पवे समयदल्लि निष्ठरागिद्द अवरु बहुरत्नगळिंद अलंकृत, चिन्नद सुंदर आसनगळिंद कूडिद रम्य सभॆयु तयारागिदॆयॆंदु राजनिगॆ वरदिमाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -699,6 +796,11 @@ And soon after they cheerfully represented unto the king that the palace had bee
 Then king Dhritarashtra, possessed of learning, summoning Vidura the chief of his ministers, said:--'Repairing, (to Khandavaprastha), bring prince Yudhishthira here without loss of time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर नरेंद्र धृतराष्ट्रनु मंत्रि मुख्य विद्वान् विदुरनन्नु करॆयिसि हेळिदनु: “राजपुत्र युदिष्ठिरनल्लिगॆ होगि नन्न करॆयंतॆ अवनन्नु तक्षणवे इल्लिगॆ करॆदुकॊंडु बा.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विद्वान् विदुरं मन्त्रिमुख्य-  
@@ -726,6 +828,11 @@ Then king Dhritarashtra, possessed of learning, summoning Vidura the chief of hi
 <details><summary>Ganguli</summary>
 
 Let him come hither with his brothers, and behold his handsome assembly house of mine, furnished with countless jewels and gems, and costly beds and carpets, and let a friendly match at dice commence here.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“बहुरत्नगळिंद अलंकृतगॊंड, बॆलॆबाळुव मंच आसनगळिंद सज्जितवाद ई नन्न सभॆयन्नु निन्न सहोदररॊंदिगॆ बंदु नोडु. अल्लि स्नेहपर द्यूतवन्नु आडोण!” ऎंदु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

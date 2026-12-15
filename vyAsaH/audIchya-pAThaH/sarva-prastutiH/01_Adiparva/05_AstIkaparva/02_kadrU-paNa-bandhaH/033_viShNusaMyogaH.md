@@ -18,6 +18,11 @@ title_full = "033 गरुडका अमृत लेकर लौटना, 
 
 गरुडका अमृत लेकर लौटना, मार्गमें भगवान् विष्णुसे वर पाना एवं उनपर इन्द्रके द्वारा वज्र-प्रहार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गरुडनु अमृतवन्नु अपहरिसिदुदु (1-10). आकाशदल्लि गरुडनु विष्णुवन्नु भेटियागि वरवन्नु नीडिदुदु (11-15), इंद्रन वज्रवन्नु गौरविसि गरुडनु ऒंदु पुक्कवन्नु बीळिसलु, इंद्रनु गरुडन मित्रत्ववन्नु केळिकॊडिदुदु (16-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "033 गरुडका अमृत लेकर लौटना, 
 <details><summary>Ganguli</summary>
 
 (Astika Parva continued)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “सूर्यन किरणगळंतॆ प्रज्वलिसुत्तिरुव कांचनदेहवन्नु ताळि आ पक्षियु समुद्रवन्नु सेरुत्तिरुव नदियंतॆ वेगवागि ऒळ हॊक्कनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 <details><summary>Ganguli</summary>
 
 "Santi said, 'And that bird, assuming a golden body bright as the rays of the Sun, entered with great force (the region where the Soma was), like a torrent entering the ocean. And he saw, placed near the Soma, a wheel of steel keen-edged, and sharp as the razor, revolving incessantly. And that fierce instrument, of the splendour of the blazing sun and of terrible form, had been devised by the gods for cutting in pieces all robbers of the Soma. Garuda, seeing a passage through it, stopped there for a moment. Diminishing his body, in an instant he passed through the spokes of that wheel. Within the line of the wheel, he beheld, stationed there for guarding the Soma two great snakes of the effulgence of blazing fire, with tongues bright as the lightning-flash, of great energy, with mouth emitting fire, with blazing eyes, containing poison, very terrible, always in anger, and of great activity. Their eyes were ceaselessly inflamed with rage and were also winkless. He who may be seen by even one of the two would instantly be reduced to ashes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमृतवन्नु कदियलु बरुववरन्नु कत्तरिसलु देवतॆगळु प्रयत्नपट्टु रचिसिद्द सूर्य प्रभॆयंतॆ प्रज्वलिसुत्तिद्द निरंतरवागि परिभ्रमिसुत्तिद्द तीक्ष्ण हल्लुगळ घोर चक्रवॊंदन्नु अमृतद मुंदॆ नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -118,6 +133,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवुगळ मध्यदल्लि दारियॊंदन्नु कंड खेचरनु ऒंदु क्षणदल्लि सण्णदागि आ चक्रद हल्लुगळ मध्यदिंद ऒळ हॊक्कनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यान्तरं स दृष्ट्वैव पर्यवर्तत खेचरः।  
@@ -144,6 +164,11 @@ _उग्रश्रवाजी कहते हैं—_ तदनन्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ चक्रद हिंदॆ उरियुव बॆंकियंतॆ प्रज्वलिसुत्तिद्द मिंचिनंतॆ नालिगॆगळन्नु हॊरचाचुत्तिद्द, बॆंकियन्नु कारुत्तिद्द बायि मत्तु उरियुत्तिरुव कण्णुगळन्नु हॊंदिद्द, विषकारक, महाघोर, महावीर्य, सदा सिट्टिनल्लिरुव, कण्णन्नु मच्चदॆये यावागलू ऎच्चरदल्लिद्दु अमृतवन्नु रक्षिसुत्तिद्द ईर्वरु सर्पोत्तमरन्नु कंडनु. यावुदे सर्पद कण्णु यार मेलॆ बिद्दरू अवरु तक्षणवे भस्मवागि बिडुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +230,11 @@ The bird of fair feathers suddenly covered their eyes with dust.
 And unseen by them he attacked them from all sides.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग सुपर्णनु अवर कण्णुगळन्नु धूळिनिंद मुच्चि, अवरन्नु अंधरन्नागि माडि, ऎल्ल कडॆयिंदलू अवरन्नु आक्रमण माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोश्चक्षूंषि रजसा सुपर्णः सहसावृणोत्।  
@@ -232,6 +262,13 @@ And unseen by them he attacked them from all sides.
 And the son of Vinata, that ranger of the skies, attacking their bodies, mangled them into pieces. He then approached the Soma without loss of time. Then the mighty son of Vinata, taking up the Amrita from the place where it was kept, rose on his wings with great speed, breaking into pieces the machine that had surrounded it. And the bird soon came out, taking the Amrita but without drinking it himself. And he then wended on his way without the least fatigue, darkening the splendour of the Sun.
 
 "And the son of Vinata then met Vishnu on his way along the sky. And Narayana was gratified at that act of self-denial on the part of Garuda. And that deity, knowing no deterioration, said unto the ranger of the skies, 'O, I am inclined to grant thee a boon.' The ranger of the skies thereupon said, 'I shall stay above thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ अंतरिक्षग वैनतेयनु अवरन्नु तुंडुमाडि मुद्दॆमाडि तडमाडदे सोमद कडॆ धाविसिदनु.
+
+बलशालि वीर्यवान् वैनतेयनु अमृतवन्नु अल्लिंद ऎत्ति, आ चक्रवन्नु तुंडु तुंडु माडि वेगदिंद मेलेरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -263,6 +300,11 @@ And the son of Vinata, that ranger of the skies, attacking their bodies, mangled
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ वीर पक्षियु कुडियदॆये अमृतवन्नु ऎत्तिकॊंडु स्वल्पवू आयासगॊळ्ळदे मेलॆ हारि, सूर्यन प्रभॆयन्नू कुंठितगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपीत्वैवामृतं पक्षी परिगृह्याशु निःसृतः।  
@@ -288,6 +330,11 @@ And the son of Vinata, that ranger of the skies, attacking their bodies, mangled
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आकाशदल्लि विष्णु नारायणनु वैनतेयन स्व-नियंत्रणवन्नु मत्तु कार्यवन्नु कंडु तुष्टनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विष्णुना च तदाकाशे वैनतेयः समेयिवान्।  
@@ -312,6 +359,11 @@ And the son of Vinata, that ranger of the skies, attacking their bodies, mangled
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ अव्यय देवनु हेळिदनु: “पक्षिये! निनगॆ वरवन्नु नीडुत्तेनॆ.” अदक्कॆ अंतरिक्षगनु “निन्न मेलॆये ननगॆ स्थानवन्नु कॊडु” ऎंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +400,11 @@ And the son of Vinata, that ranger of the skies, attacking their bodies, mangled
 And he again spake unto Narayana these words, 'I shall be immortal and free from disease without (drinking) Amrita.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारायणनल्लि इन्नू केळिकॊंडनु: “अमृतवन्नु कुडियदॆये नानु अजर मत्तु अमरनागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवाच चैनं भूयोऽपि नारायणमिदं वचः।  
@@ -371,6 +428,11 @@ And he again spake unto Narayana these words, 'I shall be immortal and free from
 <details><summary>Ganguli</summary>
 
 Vishnu said unto the son of Vinata, 'Be it so.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ ऎरडु वरगळन्नु स्वीकरिसिद गरुडनु विष्णुविगॆ  हेळिदनु: “भगवन्! नानू कूड निनगॆ वरवन्नु कॊडुत्तेनॆ. केळिको.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -398,6 +460,11 @@ Vishnu said unto the son of Vinata, 'Be it so.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ मातिगॆ कृष्णनु महाबल गरुत्मंतनन्नु तन्न वाहनवन्नागि आरिसिकॊंडनु. मत्तु अवनन्नु ध्वजदल्लि इट्टु “ई रीति नन्न मेलॆयू नीनु इरुत्तीयॆ” ऎंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -436,6 +503,11 @@ Vishnu said unto the son of Vinata, 'Be it so.'
 <details><summary>Ganguli</summary>
 
 Garuda, receiving those two boons, told Vishnu, 'I also shall grant thee a boon; therefore, let the possessor of the six attributes ask of me.' Vishnu then asked the mighty Garuda to become his carrier. And he made the bird sit on the flagstaff of his car, saying, 'Even thus thou shalt stay above me.' And the ranger of the skies, of great speed, saying unto Narayana, 'Be it so,' swiftly wended on his way, mocking the wind with his fleetness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमृतवन्नु बलात्कारवागि कद्दु ऒय्युत्तिरुव सुरशत्रु गरुडनन्नु इंद्रनु वज्रदिंद हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -488,6 +560,13 @@ Garuda, receiving those two boons, told Vishnu, 'I also shall grant thee a boon;
 "And while that foremost of all rangers of the skies, that first of winged creatures, Garuda, was coursing through the air after wresting the Amrita, Indra hurled at him his thunderbolt. Then Garuda, the lord of birds, struck with thunderbolt, spake laughingly unto Indra engaged in the encounter, in sweet words, saying, 'I shall respect the Rishi (Dadhichi) of whose bone the Vajra hath been made.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पक्षिगळल्लिये श्रेष्ठ वज्रसमाहत गरुडनु सिट्टिगॆद्द इंद्रनिगॆ नगुत्ता श्लाघनीय मातुगळिंद हेळिदनु:
+
+“याव ऋषिगळ ऎलुबिनिंद ई वज्रवु माडल्पट्टिदॆयो अवरन्नु, ई वज्रवन्नु मत्तु शतक्रतु! निन्नन्नु गौरविसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाचेन्द्रमाक्रन्दे गरुडः पततां वरः ॥ १९ ॥  
@@ -533,6 +612,11 @@ Garuda, receiving those two boons, told Vishnu, 'I also shall grant thee a boon;
 I shall also respect the Vajra, and thee also of a thousand sacrifices. I cast this feather of mine whose end thou shalt not attain. Struck with thy thunder I have not felt the slightest pain.' And having said this, the king of birds cast a feather of his.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न ई ऒंदु रॆक्कॆय पुक्कवन्नु बिसाडुत्तिद्देनॆ. अदर कॊनॆयन्नु नीनू कूड काणलारॆ. वज्रद हॊडॆतदिंद ननगॆ स्वल्पवू नोवागलिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च वज्रनिपातेन रुजा मेऽस्तीह काचन।  
@@ -569,6 +653,11 @@ I shall also respect the Vajra, and thee also of a thousand sacrifices. I cast t
 And all creatures became exceedingly glad, beholding that excellent feather of Garuda so cast off.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ सुंदर रॆक्कॆय पुक्कवन्नु नोडि विस्मितराद सर्व जीविगळू “इवनु सुपर्ण ऎंदु करॆयल्पडलि!” ऎंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदुत्सृष्टमभिप्रेक्ष्य तस्य पर्णमनुत्तमम् ।  
@@ -593,6 +682,11 @@ And all creatures became exceedingly glad, beholding that excellent feather of G
 <details><summary>Ganguli</summary>
 
 And seeing that the feather was very beautiful, they said, 'Let this bird be called Suparna (having fair feathers). And Purandara of a thousand eyes, witnessing this wonderful incident, thought that bird to be some great being and addressed him thus.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ अद्भुतवन्नु कंड सहस्राक्ष पुरंदरनु ई पक्षियु ऒंदु महा जीवि ऎंदु गमनिसि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -638,6 +732,11 @@ And seeing that the feather was very beautiful, they said, 'Let this bird be cal
 So ends the thirty-third section in the Astika Parva of the Adi Parva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“निन्न अनुत्तम परम बलवन्नु तिळिय बयसुत्तेनॆ. मत्तु खगोत्तम! निन्नॊडनॆ अनंत सख्यवन्नु बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलं विज्ञातुमिच्छामि यत् ते परमनुत्तमम्।  
@@ -647,6 +746,11 @@ So ends the thirty-third section in the Astika Parva of the Adi Parva.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _इन्द्रने कहा—_ विहंगप्रवर! मैं तुम्हारे सर्वोत्तम उत्कृष्ट बलको जानना चाहता हूँ और तुम्हारे साथ ऐसी मैत्री स्थापित करना चाहता हूँ, जिसका कभी अन्त न हो॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद आदिपर्वदल्लि आस्तीकपर्वदल्लि सौपर्णदल्लि इप्पत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

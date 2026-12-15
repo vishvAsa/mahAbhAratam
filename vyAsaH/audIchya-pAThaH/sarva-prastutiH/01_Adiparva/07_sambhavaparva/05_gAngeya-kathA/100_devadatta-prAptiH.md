@@ -24,6 +24,11 @@ title_full = "100 शान्तनुके रूप, गुण और सद
 
 शान्तनुके रूप, गुण और सदाचारकी प्रशंसा, गंगाजीके द्वारा सुशिक्षित पुत्रकी प्राप्ति तथा देवव्रतकी भीष्म-प्रतिज्ञा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शंतनुविन राज्यभार वर्णनॆ (1-20). गंगॆयु सकल विद्यापारंगतनन्नागिसिद देवव्रतनन्नु शंतनुविगॆ ऒप्पिसिदुदु (21-40). शंतनुवु सत्यवतियन्नु कंडु विवाहक्कॆ केळलु, अवळ तंदॆ दाशनु हाकिद निबंधनॆगळन्नु निराकरिसि शंतनुवु दुःखदल्लि मुळुगिदुदु (41-53). देवव्रतनु तंदॆय दुःखक्कॆ कारणवन्नु केळि तिळिदुकॊंडु, दाशन बळिबंदु घोर प्रतिज्ञॆगळन्नु माडि भीष्मनॆनिसिकॊळ्ळुवुदु (54-90). सत्यवति-शांतनु विवाह, भीष्मनिगॆ स्वच्छंद मरणद वर (91-94).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -44,6 +49,11 @@ title_full = "100 शान्तनुके रूप, गुण और सद
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'The monarch Santanu, the most adored of the gods and royal sages, was known in all the worlds for his wisdom, virtues, and truthfulness (of speech). The qualities of self-control, liberality, forgiveness, intelligence, modesty, patience and superior energy ever dwelt in that bull among men, viz., Santanu, that great being endued with these accomplishments and conversant with both religion and profit, the monarch was at once the protector of the Bharata race and all human beings. His neck was marked with (three) lines, like a conch-shell; his shoulders were broad, and he resembled in prowess an infuriated elephant. It would seem that all the auspicious signs of royalty dwelt in his person, considering that to be their fittest abode. Men, seeing the behaviour of that monarch of great achievements came to know that virtue was ever superior to pleasure and profit. These were the attributes that dwelt in that great being--that bull among men--Santanu. And truly there was never a king like Santanu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायन उवाच: “देवराजर्षिसत्कृत दीमान् धर्मात्म शंतनुवु सर्वलोकगळल्लि सत्यवादियॆंदु विश्रुतनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +84,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 All the kings of the earth, beholding him devoted to virtue, bestowed upon that foremost of virtuous men the title of King of kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दम, दान, क्षमॆ, बुद्धि, धृति, तेजस्सु मुंताद उत्तम महासत्वगळु पुरुषर्षभ शंतनुविनल्लि नित्यवू वासिसिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -107,6 +122,11 @@ All the kings of the earth, beholding him devoted to virtue, bestowed upon that 
 And all the kings of the earth during the time of that lord-protector of the Bharata race, were without woe and fear and anxiety of any kind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति गुणसंपन्ननाद, धर्मार्थकुशलनाद नृपनु भरतवंशद मत्तु साधुजनर नायकनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स गुणसम्पन्नो धर्मार्थकुशलो नृपः।  
@@ -126,6 +146,11 @@ And all the kings of the earth during the time of that lord-protector of the Bha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शंखदंत कुत्तिगॆ, विस्तारवाद हॆगलु, मदिसिद आनॆय पराक्रम, काम मत्तु अर्थक्किंतलू धर्मवे श्रेष्ठवॆंब निलुवु, ई ऎल्ल महासत्वगळन्नॊळगॊंड भरतर्षभ धर्मि शंतनुविन सदृश बेरॊब्ब  क्षत्रियनु ऎल्लियू इरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +223,11 @@ And all the kings of the earth during the time of that lord-protector of the Bha
 And they all slept in peace, rising from bed every morning after happy dreams.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वयं धर्मदल्लि नडॆयुत्तिद्दु सर्वधर्मविद्वांसरल्लि श्रेष्ठनॆंदॆनिसिकॊंड आ महीपालनन्नु भूमिय राजरॆल्लरू राज राजनॆंदु अभीषेकिसिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्तमानं हि धर्मेषु सर्वधर्मभृतां वरम्।  
@@ -217,6 +247,11 @@ And they all slept in peace, rising from bed every morning after happy dreams.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ भारतनन्नु नायकनन्नागि पडॆद भूमिपरॆल्लरू वीतशोकभयाबाधरागि, सुखस्वप्नदॊंदिगॆ एळुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -268,6 +303,11 @@ And owing to that monarch of splendid achievements resembling Indra himself in e
 And when the earth was ruled by Santanu and other monarchs like him, the religious merits of every order increased very greatly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोकद नृपतियरॆल्लरिगू शंतनुवु प्रमुखनागिद्दाग सर्व वर्णगळन्नू हिडितदल्लिट्टिद्द ब्राह्मणत्ववु उन्नत स्थानवन्नु पडॆदित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शान्तनुप्रमुखैर्गुप्ते लोके नृपतिभिस्तदा ।  
@@ -293,6 +333,11 @@ And when the earth was ruled by Santanu and other monarchs like him, the religio
 The Kshatriyas served the Brahmanas; the Vaisyas waited upon the Kshatriyas, and the Sudras adoring the Brahmanas and the Kshatriyas, waited upon the Vaisyas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियरु ब्राह्मणर परिचारकरागिद्दरु, वैश्यरु क्षत्रियरन्नु अनुसरिसुत्तिद्दरु मत्तु ब्राह्मण, क्षत्रिय मत्तु वैश्यरन्नु शूद्ररु परिचरिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्म पर्यचरत् क्षत्रं विशः क्षत्रमनुव्रताः।  
@@ -316,6 +361,11 @@ The Kshatriyas served the Brahmanas; the Vaisyas waited upon the Kshatriyas, and
 <details><summary>Ganguli</summary>
 
 And Santanu residing in Hastinapura, the delightful capital of the Kurus, ruled the whole earth bounded by seas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुगळ केंद्रबिंदु रम्य हस्तिनापुरदल्लि वासिसुत्ता, अवनु सागरपर्यंत इडी भूमियन्नु आळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -348,6 +398,11 @@ And Santanu residing in Hastinapura, the delightful capital of the Kurus, ruled 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मज्ञनू, सत्यवाग्मियू, ऋजुवू आगिद्द अवनु देवराजसदृशनागिद्दनु. अवन दान-धर्म-तपोयोगगळिंद अत्युत्तम संपत्तू अवनद्दागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स देवराजसदृशो धर्मज्ञः सत्यवागृजुः।  
@@ -379,6 +434,11 @@ And Santanu residing in Hastinapura, the delightful capital of the Kurus, ruled 
 He was truthful and guileless, and like the king of the celestials himself conversant with the dictates of virtue. And from the combination in him of liberality, religion and asceticism, he acquired a great good fortune. He was free from anger and malice, and was handsome in person like Soma himself. In splendour he was like the Sun and in impetuosity of valour like Vayu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रागद्वेषगळिल्लद, चंद्रनंतॆ प्रियदर्शननाद, तेजस्सिनल्लि सूर्यसंकाशनाद, वायुवेगसमनाद, अवनु कोपदल्लि यमन समनागिद्दनु मत्तु क्षमॆयल्लि पृथ्विय समनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरागद्वेषसंयुक्तः सोमवत् प्रियदर्शनः ।  
@@ -403,6 +463,11 @@ He was truthful and guileless, and like the king of the celestials himself conve
 <details><summary>Ganguli</summary>
 
 In wrath he was like Yama, and in patience like the Earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शंतनुवु पृथिवीपालनागिद्दाग यावुदे पशुवागली वराहवागली, मृगपक्षिगळागली वृथा सायुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -430,6 +495,11 @@ In wrath he was like Yama, and in patience like the Earth.
 And, O king, while Santanu ruled the earth, no deer, boars, birds, or other animals were needlessly slain. In his dominions the great virtue of kindness to all creatures prevailed, and the king himself, with the soul of mercy, and void of desire and wrath, extended equal protection unto all creatures. Then sacrifices in honour of the gods, the Rishis, and Pitris commenced, and no creature was deprived of life sinfully. And Santanu was the king and father of all--of those that were miserable and those that had no protectors, of birds and beasts, in fact, of every created thing. And during the rule of the best of Kurus--of that king of kings--speech became united with truth, and the minds of men were directed towards liberality and virtue. And Santanu, having enjoyed domestic felicity for six and thirty years, retired into the woods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्म मत्तु ब्राह्मणत्वक्कॆ प्रामुख्यतॆयिद्द राज्यदल्लि शंतनुवु सर्व जीविगळन्नु कामरागविवर्जितनागि तन्न समानरॆंदु तिळिदु आळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मधर्मोत्तरे राज्ये शान्तनुर्विनयात्मवान् ।  
@@ -455,6 +525,11 @@ And, O king, while Santanu ruled the earth, no deer, boars, birds, or other anim
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन कालदल्लि देवर्षि, पितृगळ यज्ञवु समयक्कॆ सरियागि नडॆयुत्तिद्दवु. उसिराडुव याव प्राणिगळू अधर्मदिंद सायुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवर्षिपितृयज्ञार्थमारभ्यन्त तदा क्रियाः ।  
@@ -474,6 +549,11 @@ And, O king, while Santanu ruled the earth, no deer, boars, birds, or other anim
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+असुखिगळिगॆ, अनाथरिगॆ, मत्तु प्राणियोनियल्लि जसिसिद ऎल्लवक्कू ऎल्ल जीविगळिगू राजने तंदॆयंतिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -500,6 +580,11 @@ And, O king, while Santanu ruled the earth, no deer, boars, birds, or other anim
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ कुरुपतिश्रेष्ठ राजराजेश्वरन कालदल्लि मातु सत्यक्के हॊंदिकॊंडित्तु मत्तु मनस्सु दान-धर्मगळल्लि नॆलसित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् कुरुपतिश्रेष्ठे राजराजेश्वरे सति।  
@@ -524,6 +609,11 @@ And, O king, while Santanu ruled the earth, no deer, boars, birds, or other anim
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु ऒब्बॊब्बरल्लि ऎंटुवर्षगळंतॆ ३२ वर्षगळु स्त्रीयरल्लि रतिसुखवन्नु हॊंदि वनवन्नु तॆरळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -558,6 +648,11 @@ And, O king, while Santanu ruled the earth, no deer, boars, birds, or other anim
 <details><summary>Ganguli</summary>
 
 "And Santanu's son, the Vasu born of Ganga, named Devavrata resembled Santanu himself in personal beauty, in habits and behaviour, and in learning. And in all branches of knowledge worldly or spiritual his skill was very great.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन मग गांगेय, देवव्रतनॆंब हॆसरु पडॆद वसुवु रूप, आचार, श्रेष्ठतॆ, मत्तु विद्यॆगळल्लि अवनंतॆये इद्दनु. सर्वास्त्र निष्णातनागि इतर ऎल्ल पार्थिवरिगिंथ महाबलशालियू, महासत्वनू, महावीरनू, महारथियू आगिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -626,6 +721,11 @@ His strength and energy were extraordinary. He became a mighty car-warrior. In f
 "One day, while pursuing along the banks of the Ganges a deer that he had struck with his arrow, king Santanu observed that the river had become shallow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ ऒंदु जिंकॆयन्नु हॊडॆदु अदन्नु अनुसरिसुत्ता गंगानदीतीरदल्लि होगुत्तिरुवाग नृप शांतनुवु भागिरथियल्लिन नीरु तुंबा कडिमॆयादद्दन्नु गमनिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कदाचिन्मृगं विद्ध्वा गङ्गामनुसरन् नदीम्।  
@@ -655,6 +755,11 @@ His strength and energy were extraordinary. He became a mighty car-warrior. In f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदन्नु नोडि पुरुषर्षभ शंतनुवु “याव कारणदिंदागि नदिगळल्लॆल्ल श्रेष्ठ नदियु मॊदलिन हागॆ हरियुत्तिल्ल?” ऎंदु चिंतिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -694,6 +799,11 @@ His strength and energy were extraordinary. He became a mighty car-warrior. In f
 On observing this, that bull among men, viz., Santanu, began to reflect upon this strange phenomenon. He mentally asked why that first of rivers ran out so quickly as before. And while seeking for a cause, the illustrious monarch beheld that a youth of great comeliness, well-built and amiable person, like Indra himself, had, by his keen celestial weapon, checked the flow of the river. And the king, beholding this extraordinary feat of the river Ganga having been checked in her course near where that youth stood, became very much surprised.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदर कारणवेनिरबहुदॆंदु हुडुकुत्तिद्द आ महामननु अतिगात्रि, रूपसंपन्न, नोडलु सुंदरनाद कुमारनोर्वनु दिव्य बिल्लन्नु हिडिदु देव पुरंदरनंतॆ तीक्ष्ण शरगळिंद इडी गंगॆयन्ने तडॆहिडिदिद्दुदन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निमित्तमन्विच्छन् ददर्श स महामनाः।  
@@ -715,6 +825,11 @@ On observing this, that bull among men, viz., Santanu, began to reflect upon thi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बाणगळिंद आवृतगॊंडु तडॆहिडियल्पट्ट गंगानदियन्नु मत्तु आ अति मानुष कर्मवन्नु कंड राजनु विस्मितनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -745,6 +860,11 @@ On observing this, that bull among men, viz., Santanu, began to reflect upon thi
 <details><summary>Ganguli</summary>
 
 This youth was no other than Santanu's son himself. But as Santanu had seen his son only once a few moments after his birth, he had not sufficient recollection to identify that infant with the youth before his eyes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ हुट्टिदाग मात्र नोडिद्द तन्न पुत्रनन्नु धीमंत शंतनुवु तन्नदे पुत्रनॆंदु नॆनपिसि गुरुतिसलु अशक्यनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -783,6 +903,11 @@ This youth was no other than Santanu's son himself. But as Santanu had seen his 
 The youth, however, seeing his father, knew him at once, but instead of disclosing himself, he clouded the king's perception by his celestial powers of illusion and disappeared in his very sight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अवन मगनु तन्न तंदॆयन्नु कंडु मायॆयिंद अवनन्नु मोहिसि संमोहननन्नागि माडि तक्षणवे अल्लिंद अंतर्धाननादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु तं पितरं दृष्ट्‌वा मोहयामास मायया।  
@@ -806,6 +931,11 @@ The youth, however, seeing his father, knew him at once, but instead of disclosi
 <details><summary>Ganguli</summary>
 
 "King Santanu, wondering much at what he saw and imagining the youth to be his own son then addressed Ganga and said, 'Show me that child.' Ganga thus addressed, assuming a beautiful form, and holding the boy decked with ornaments in her right arm, showed him to Santanu. And Santanu did not recognise that beautiful female bedecked with ornaments and attired in fine robes of white, although he had known her before.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ अद्भुतवन्नु कंड राज शंतनुवु अनुमानगॊंडु “मगनन्नु तोरिसु!”ऎंदु गंगॆगॆ हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -839,6 +969,11 @@ The youth, however, seeing his father, knew him at once, but instead of disclosi
 And Ganga said, 'O tiger among men, that eighth son whom thou hadst some time before begat upon me is this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तम रूपदिंद हॊळॆयुत्ता अलंकृत कुमारन कैगळन्नु तन्न बलगैयल्लि हिडिदु गंगॆयु काणिसिकॊंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दर्शयामास तं गङ्गा बिभ्रती रूपमुत्तमम्।  
@@ -862,6 +997,11 @@ And Ganga said, 'O tiger among men, that eighth son whom thou hadst some time be
 <details><summary>Ganguli</summary>
 
 Know that this excellent child is conversant with all weapons, O monarch, take him now.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आभरणगळिंद अलंकृतळाद, धूळे इल्लद वस्त्रगळन्नु धरिसिद सतियन्नु हिंदॆ नोडिद्दरू सह शंतनुविगॆ गुरुतिसलागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -894,6 +1034,11 @@ Know that this excellent child is conversant with all weapons, O monarch, take h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गंगॆयु हेळिदळु: “पुरुषव्याघ्र राजन्! नन्नल्लि हिंदॆ जनिसिद निन्न अष्टम पुत्रनन्नु निन्न मनॆगॆ करॆदुकॊंडु होगु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -945,6 +1090,11 @@ I have reared him with care. And go home, O tiger among men, taking him with the
 Endued with superior intelligence, he has studied with Vasishtha the entire Vedas with their branches. Skilled in all weapons and a mighty bowman, he is like Indra in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवनु वसिष्ठनिंद शाखॆगळ सहित वेदगळन्नु कलितिद्दानॆ मत्तु युद्धदल्लि देवराजनिगॆ समनाद कृतास्त्रनू परमेष्वासनू आगिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदानधिजगे साङ्गान् वसिष्ठादेष वीर्यवान्।  
@@ -973,6 +1123,11 @@ Endued with superior intelligence, he has studied with Vasishtha the entire Veda
 <details><summary>Ganguli</summary>
 
 And, O Bharata, both the gods and the Asuras look upon him with favour. Whatever branches of knowledge are known to Usanas, this one knoweth completely.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! सुर-असुररिंद नित्यवू गौरविसल्पट्ट उशाननल्लिद्द सर्व वेद शास्त्रगळू इवनल्लिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1008,6 +1163,15 @@ And, O Bharata, both the gods and the Asuras look upon him with favour. Whatever
 <details><summary>Ganguli</summary>
 
 And so is he the master of all those Sastras that the son of Angiras (Vrihaspati) adored by the gods and the Asuras, knoweth. And all the weapons known to the powerful and invincible Rama, the son of Jamadagni are known to this thy illustrious son of mighty arms. O king of superior courage, take this thy own heroic child given unto thee by me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहुवू महात्मनू आद निन्न ई पुत्रनल्लि सुरासुरनमस्कृत आंगिरस पुत्रनु तिळिदिरुव वेद शास्त्रगळॆल्लवू सह इवॆ.
+
+यारिंदलू अपराजितनागदे इद्द प्रतापवान् जमदग्निय मग ऋषि रामनिगॆ तिळिदिद्द ऎल्ल अस्त्रगळू इवनल्लिवॆ.
+
+राजन्! राजधर्मार्थकोविद ई महेष्वासनु नानु निनगित्त निज पुत्र. वीर! ई वीरनन्नु मनॆगॆ करॆदुकॊंडु होगु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1072,6 +1236,15 @@ He is a mighty bowman and conversant with the interpretation of all treatises on
 "Four years had thus passed away, when the king one day went into the woods on the bank of the Yamuna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई रीति अवळिंद अनुज्ञॆयन्नु पडॆद शंतनुवु आदित्यनंतॆ बॆळगुत्तिरुव पुत्रनन्नु करॆदुकॊंडु तन्न नगरवन्नु सेरिदनु.
+
+पुरंदरपुरदंतिद्द तन्न नगरवन्नु सेरिद पौरवनु सर्वकामगळू पूरैसिदवॆंदु तन्नल्लिये योचिसिदनु. नंतर तन्न पुत्रनिगॆ पौरवर युवराजनन्नागि अभिषेकवन्नु नॆरवेरिसिदनु. भरतर्षभ! आ पौरव शंतनुविन महायशस्वि पुत्रनु तन्न तंदॆ, राष्ट्र मत्तु पुरजनरॆल्लरन्नू रंजिसिदनु.
+
+हीगॆ अमितविक्रमि महीपतियु तन्न पुत्रनॊंदिगॆ संतोषदिंद नाल्कु वर्षगळन्नु कळॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (इत्युक्त्वा सा महाभागा तत्रैवान्तरधीयत।)  
@@ -1124,6 +1297,11 @@ _वैशम्पायनजी कहते हैं—_ ऐसा कह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ महीपतियु यमुनानदिय बळिय वनक्कॆ होदाग ऒंदु अनिर्दिष्ट उत्तम सुगंधवन्नु आघ्राणिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महीपतिरनिर्देश्यमाजिघ्रद् गन्धमुत्तमम् ।  
@@ -1147,6 +1325,13 @@ _वैशम्पायनजी कहते हैं—_ ऐसा कह�
 <details><summary>Ganguli</summary>
 
 And while the king was rambling there, he perceived a sweet scent coming from an unknown direction.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदर मूलवन्नु अरसुत्ता ऎल्लॆडॆयू अलॆदाडि देवरूपिणि दाश कन्यॆयोर्वळन्नु कंडनु.
+
+आ असितलोचनॆ कन्यॆयन्नु नोडिदाक्षणवे अवळल्लि केळिदनु: “भीरु! नीनु यारवळु मत्तु नीनु इल्लि एनु माडुत्तिरुवॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1187,6 +1372,13 @@ And the monarch, impelled by the desire of ascertaining the cause, wandered hith
 "Vaisampayana continued, 'O Bharata, when Santanu heard this, he felt no inclination to grant such a boon, though the fire of desire sorely burnt him within. The king with his heart afflicted by desire returned to Hastinapura, thinking all the way of the fisherman's daughter. And having returned home, the monarch passed his time in sorrowful meditation. One day, Devavrata approaching his afflicted father said, 'All is prosperity with thee; all chiefs obey thee; then how is it that thou grievest thus? Absorbed in thy own thoughts, thou speakest not a word to me in reply. Thou goest not out on horse-back now; thou lookest pale and emaciated, having lost all animation. I wish to know the disease thou sufferest from, so that I may endeavour to apply a remedy.' Thus addressed by his son, Santanu answered, 'Thou sayest truly, O son, that I have become melancholy. I will also tell thee why I am so.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळु हेळिदळु: “नानु ओर्व दाशकन्यॆ. नन्न तंदॆ महात्म दाशराजन आदेशदंतॆ धर्मार्थ दोणियन्नु नडॆसुत्तिद्देनॆ. निनगॆ मंगळवागलि.”
+
+रूप, माधुर्य, मत्तु सुगंध संयुक्तॆ आ देवरूपिणि दाशेयियन्नु नोडिद राज शंतनुवु अवळन्नु बयसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्य त्वमसि का चासि किं च भीरु चिकीर्षसि।  
@@ -1221,6 +1413,11 @@ And the monarch, impelled by the desire of ascertaining the cause, wandered hith
 O thou of Bharata's line, thou art the only scion of this our large race. Thou art always engaged in sports of arms and achievements of prowess. But, O son, I am always thinking of the instability of human life. If any danger overtake thee, O child of Ganga, the result is that we become sonless. Truly thou alone art to me as a century of sons. I do not, therefore, desire to wed again.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळ तंदॆयल्लिगॆ होगि अवळन्नु तनगागि अवळ तंदॆयिंद केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्यपूच्छत् ततस्तस्याः पितरं सोऽऽत्मकारणात्।  
@@ -1252,6 +1449,11 @@ O thou of Bharata's line, thou art the only scion of this our large race. Thou a
 I only desire and pray that prosperity may ever attend thee so that our dynasty may be perpetuated.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग दाशराजनु महीपतिगॆ हेळिदनु: “जनेश्वर! इवळु हुट्टिदागले ई वरवर्णिनियन्नु वरनोर्वनिगॆ कॊडले बेकु ऎन्नुवुदन्नु तिळिदिद्दॆ. आदरॆ आगले नन्न हृदयदल्लि यारिगू हेळद आसॆयॊंदित्तु. अदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातमात्रैव मे देया वराय वरवर्णिनी।  
@@ -1272,6 +1474,11 @@ I only desire and pray that prosperity may ever attend thee so that our dynasty 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! ऒंदुवेळॆ नीनु इवळन्नु निन्न धर्मपत्नियागि केळुत्तिरुवॆयादरॆ सत्यवंतनागि नन्नल्लि निजवाद ऒप्पंदवॊंदन्नु माडिको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदीमां धर्मपत्नीं त्वं मत्तः प्रार्थयसेऽनघ।  
@@ -1291,6 +1498,11 @@ I only desire and pray that prosperity may ever attend thee so that our dynasty 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! ऒप्पंदवादरॆ ई कन्यॆयन्नु निनगॆ कॊडुत्तेनॆ. ननगॆ निन्नंथ वरनु ऎंदू दॊरॆयलिक्किल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1316,6 +1528,11 @@ I only desire and pray that prosperity may ever attend thee so that our dynasty 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शंतनुवु हेळिदनु: “दाश! नीनु केळुव वरवन्नु केळिद नंतरवे अदर परवागि अथवा विरुद्धवागि निश्चयिसुत्तेनॆ. कॊडुवंथहुदादरॆ कॊडुत्तेनॆ. कॊडुवंथहुदल्लदिद्दरॆ खंडितवागियू कॊडुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1352,6 +1569,11 @@ _शान्तनुने कहा—_ निषाद! पहले तु�
 The wise say that he that hath one son hath no son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दाशनु हेळिदनु: “पृथिवीपति पार्थिव! इवळल्लि यारु पुत्रनागि हुट्टुत्तानो अवनन्ने निन्न नंतरद राजनन्नागि अभिषेकिसबेकु. बेरॆ यारू ऎंदू राजनागबारदु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्यां जायेत यः पुत्रः स राजा पृथिवीपते।  
@@ -1376,6 +1598,11 @@ _निषाद बोला—_ पृथ्वीपते! इसके ग�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! शरीरज्वरदिंद तीव्रवागि सुडुत्तिद्दरू शंतनुवु दाशनिगॆ आ वरवन्नु कॊडलु इष्टपडलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1402,6 +1629,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दाशकन्यॆय कुरिते योचिसुत्ता शोकदिंद हतचेतननागि महीपतियु हस्तिनापुरक्कॆ हिंदिरुगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चिन्तयन्नेव तदा दाशकन्यां महीपतिः।  
@@ -1421,6 +1653,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ पुत्र देवव्रतनु चिंतॆ-शोकगळिंद योचना मग्ननागिद्द शंतनुविन बळिबंदु तंदॆयन्नुद्देशिसि हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1445,6 +1682,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Sacrifices before fire and the knowledge of the three Vedas yield, it is true, everlasting religious merit, but all these, in point of religious merit, do not, come up to a sixteenth part of the religious merit attainable on the birth of a son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ऎल्ल कडॆयिंदलू नीनु क्षेमदिंदिद्दीयॆ. सर्व पार्थिवरू निनगॆ विधेयरागिद्दारॆ. हीगिरुवाग याव कारणदिंद नीनु ई रीति तुंबा नोविनिंदिरुवंतॆ दुःखितनागि चिंतिसुत्तिरुवॆ? राजन्! एनू मातनाडदे यावुदर ध्यानदल्लि तॊडगिद्दीयॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1497,6 +1739,11 @@ Sacrifices before fire and the knowledge of the three Vedas yield, it is true, e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति केळिद पुत्रनिगॆ शंतनुवु उत्तरिसिदनु: “नीनु हेळिद हागॆ निस्संशयवागियू नानु एनन्नो योचिसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्याधिमिच्छामि ते ज्ञातुं प्रतिकुर्यां हि तत्र वै।  
@@ -1520,6 +1767,11 @@ Sacrifices before fire and the knowledge of the three Vedas yield, it is true, e
 <details><summary>Ganguli</summary>
 
 Indeed, in this respect, there is hardly any difference between men and the lower animals.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! ई महाकुलदल्लि नीनॊब्बने नन्न मग. पुत्रक! नम्मंथह मर्त्यर अनित्यतॆय कुरितु शोकिसुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1565,6 +1817,11 @@ Indeed, in this respect, there is hardly any difference between men and the lowe
 <details><summary>Ganguli</summary>
 
 O wise one, I do not entertain a shadow of doubt that one attains to heaven in consequence of his having begotten a son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गांगेय! निनगेनादरू विपत्तु बंदरॆ ई कुलवे इल्लवागुत्तदॆ. निस्संशयवागियू नीनॊब्बने नूरु पुत्ररिगिंतलू श्रेष्ठ. नानू कूड वृथा इन्नॊब्बळु पत्नियन्नु माडिकॊळ्ळलु उत्सुकनागिल्ल. आदरू नानु संतानवु विनाशवागबारदॆंदु बयसुत्तेनॆ. निनगॆ मंगळवागलि. ऒंदे मगनन्नु हॊंदिरुवुदु मत्तु मक्कळन्ने पडॆयदिरुवुदु इवॆरडू ऒंदे ऎंदु धर्मवादिगळु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1663,6 +1920,11 @@ O thou of Bharata's race, thou art a hero of excitable temper, who is always eng
 It is very probable that thou wilt be slain on the field of battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्निहोत्र, मूरु वेदगळु, मत्तु दक्षिणॆयुक्त यज्ञ इवुगळॆल्लवन्नू सेरिसिदरू मगन हदिनारर ऒंदंशद योग्यतॆयन्नु पडॆयुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतन्मनुष्येषु तच्च सर्वप्रजास्विति ॥ ६८ ॥
@@ -1700,6 +1962,11 @@ It is very probable that thou wilt be slain on the field of battle.
 If it so happen, what then will be the state of the Bharata dynasty, It is this thought that hath made me so melancholy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञ! पुत्रनन्नु हॊंदुवुदु सर्व प्रजॆगळल्लिद्दंतॆ मनुष्यनल्लियू कूड इदॆ ऎन्नुवुदरल्लि ननगॆ स्वल्पवू संशयविल्ल. इदु पुराणगळल्लिरुव अनुत्तम शाश्वत विचार.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदपत्यं महाप्राज्ञ तत्र मे नास्ति संशयः।  
@@ -1733,6 +2000,11 @@ If it so happen, what then will be the state of the Bharata dynasty, It is this 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! नीनादरू शूर, सदामर्षि मत्तु शस्त्रनित्य. अनघ! शस्त्रद हॊरतु बेरॆ यावुदरिंदलू निनगॆ सावागलारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं च शूरः सदामर्षी शस्त्रनित्यश्च भारत।  
@@ -1761,6 +2033,11 @@ If it so happen, what then will be the state of the Bharata dynasty, It is this 
 <details><summary>Ganguli</summary>
 
 I have now told thee fully the causes of my sorrow.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निनगेनादरू आपत्तागबहुदॆंब संशविद्दाग नानु हेगॆ तानॆ शांतनागिरलि? मगू इदे नन्न दुःखद संपूर्ण कारण.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1793,6 +2070,11 @@ I have now told thee fully the causes of my sorrow.'
 "Vaisampayana continued, 'Devavrata who was endued with great intelligence, having ascertained all this from the king, reflected within himself for a while.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे संपूर्णकारणवॆंदु तिळिद महाबुद्धि देवव्रतनु पुनरालोचनॆयन्नु माडुत्ता हिंदिरुगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तत्कारणं राज्ञो ज्ञात्वा सर्वमशेषतः।  
@@ -1813,6 +2095,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तक्षणवे तन्न तंदॆय हितैषि वृद्ध अमात्यनोर्वन बळिबंदु अवनल्लि तंदॆय शोकक्कॆ कारणवन्नु केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्यगच्छत् तदैवाशु वृद्धामात्यं पितुर्हितम्।  
@@ -1832,6 +2119,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! ई रीति केळिदाग अवनु कुरुमुख्यनिगॆ कन्यॆयु केळिद वरद कुरितु ऎल्लवन्नू हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1955,6 +2247,11 @@ _सूत बोला—_ नरश्रेष्ठ! एक धीवरक�
 Then Devavrata, accompanied by many Kshatriya chiefs of venerable age, personally repaired to the chief of the fishermen and begged of him his daughter on behalf of the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर देवव्रतनु आ वृद्ध कत्रियन जॊतॆगूडि दाशराजनल्लिगॆ होगि ताने तन्न तंदॆगॆ आ कन्यॆयन्नु केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो देवव्रतो वृद्धैः क्षत्रियैः सहितस्तदा।  
@@ -1974,6 +2271,11 @@ Then Devavrata, accompanied by many Kshatriya chiefs of venerable age, personall
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! दाशनु अवनन्नु स्वागतिसि विधिवत्तागि पूजिसि, राजसंसदियल्लि कुळितिद्दाग हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2025,6 +2327,11 @@ _दाशराज बोला—_ याचकोंमें श्रेष
 The chief of the fishermen received him with due adorations, and, O thou of Bharata's race, when the prince took his seat in the court of the chief, the latter addressed him and said, 'O bull among the Bharatas, thou art the first of all wielders of weapons and the only son of Santanu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पुरुषर्षभ! नीनु शंतनुविगॆ पर्याप्त नाथ. पुत्रवंतरल्लि श्रेष्ठनादवन पुत्र. निन्न मातन्नु नानु हेगॆ विरोधिसलि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमेव नाथः पर्याप्तः शान्तनोर्भरतर्षभ।  
@@ -2056,6 +2363,11 @@ The chief of the fishermen received him with due adorations, and, O thou of Bhar
 Thy power is great. But I have something to tell thee. If the bride's father was Indra himself, even then he would have to repent of rejecting such an exceedingly honourable and desirable proposal of marriage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारुताने साक्षात् शतक्रतुविनंतिरुव, श्लाघनीय, बयसिद्द कुलदॊंदिगॆ संबंधवन्नु अतिक्रमिसि पश्चात्ताप हॊंदुवुदिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 को हि सम्बन्धकं श्लाघ्यमीप्सितं यौनमीदृशम्।  
@@ -2079,6 +2391,11 @@ Thy power is great. But I have something to tell thee. If the bride's father was
 <details><summary>Ganguli</summary>
 
 The great man of whose seed this celebrated maiden named Satyavati was born, is, indeed, equal to you in virtue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गुणगळल्लि निम्मंथह आर्यन मगळिवळु. अवन वीर्यदिंद ई यशस्विनी सत्यवतियु जनिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2109,6 +2426,11 @@ The great man of whose seed this celebrated maiden named Satyavati was born, is,
 <details><summary>Ganguli</summary>
 
 He hath spoken to me on many occasions of the virtues of thy father and told me that, the king alone is worthy of (marrying) Satyavati.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! मगु! अवनु ननगॆ अनेक बारि सर्वराजरुगळल्लि “अवने सत्यवतियन्नु विवाहवागलु अर्ह!” ऎंदु निन्न तंदॆयन्नु प्रशंसिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2142,6 +2464,13 @@ He hath spoken to me on many occasions of the virtues of thy father and told me 
 <details><summary>Ganguli</summary>
 
 Let me tell you that I have even rejected the solicitations of that best of Brahmarshis--the celestial sage Asita--who, too, had often asked for Satyavati's hand in marriage. I have only one word to say on the part of this maiden. In the matter of the proposed marriage there is one great objection founded on the fact of a rival in the person of a co-wife's son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ ऋषिसत्तम देवर्षि असितनू कूड सत्यवतियन्नु तुंबा केळिकॊंडु बंदिद्द. आदरॆ अवनन्नू नानु तिरस्करिसिद्दॆ.
+
+भरतर्षभ! कन्यॆय तंदॆयागि नानु निन्नल्लि कॆलवन्नु हेळबेकु. बलवन्! इल्लि नानु केवल सपत्नत्वद (दायवादित्वद अथवा स्पर्धॆय) दोषवन्नु मात्र काणुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2179,6 +2508,11 @@ Let me tell you that I have even rejected the solicitations of that best of Brah
 O oppressor of all foes, he hath no security, even if he be an Asura or a Gandharva, who hath a rival in thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परंतप! निनगॆ ऎदुरादवनु गंधर्व असुर यारे इरलि, नीनु सिट्टादॆयॆंदरॆ अवनु ऎंदू सुखदिंदिरलु साध्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य हि त्वं सपत्नः स्या गन्धर्वस्यासुरस्य वा।  
@@ -2198,6 +2532,11 @@ O oppressor of all foes, he hath no security, even if he be an Asura or a Gandha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! इष्टे दोषवु ननगॆ तोरुत्तिदॆ. बेरॆ एनू इल्ल. परंतप! कॊडुवुदु तॆगॆदुकॊळ्ळुवुदरल्लि निनगॆ मंगळवागलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2240,6 +2579,11 @@ O oppressor of all foes, he hath no security, even if he be an Asura or a Gandha
 There is this only objection to the proposed marriage, and nothing else. Blest be thou!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ई मातुगळिगॆ गांगेयनु तन्न तंदॆगोस्करवागि, भूमिपालरॆल्लरू केळुत्तिदंतॆ, यथोक्त उत्तरवन्नित्तनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु गाङ्गेयस्तद्युक्तं प्रत्यभाषत ।  
@@ -2267,6 +2611,11 @@ But this is all I have to say in the matter of the bestowal or otherwise, of Sat
 "Vaisampayana continued, 'O thou of Bharata's race, Devavrata, having heard these words, and moved by the desire of benefiting his father thus answered in the hearing of the assembled chiefs, 'O foremost of truthful men, listen to the vow I utter!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“सत्यवंतरल्लि श्रेष्ठ! नन्न मनस्सिन ई सत्यवन्नु केळु. इदे रीति उत्साहदिंद हेळुव इन्नॊब्बनु हुट्टिल्ल मुंदॆ हुट्टुवुदू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं मे व्रतमादत्स्व सत्यं सत्यवतां वर।  
@@ -2286,6 +2635,11 @@ But this is all I have to say in the matter of the bestowal or otherwise, of Sat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु हेळुव हागॆये माडुत्तेनॆ. इवळल्लि हुट्टिद पुत्रने राजनागुत्तानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2310,6 +2664,11 @@ But this is all I have to say in the matter of the bestowal or otherwise, of Sat
 <details><summary>Ganguli</summary>
 
 The man has not been or will not be born, who will have the courage to take such a vow! I shall accomplish all that thou demandest! The son that may be born of this maiden shall be our king.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद दाशनु पुनः उत्तरिसिदनु: “भरतर्षभ! राज्यक्कागि दुष्कर कर्मवन्ने माडिद्दीयॆ. अमितद्युति शंतनुविगॆ पर्याप्त नाथने नीनु. धर्मात्म! कन्यॆय प्रभुवू मत्तु कॊडुववन ईश्वरनू नीनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2367,6 +2726,11 @@ Thus addressed, the chief of the fishermen, impelled by desire of sovereignty (f
 But, O amiable one, there is something else to be said, something else to be reflected upon by thee. O suppressor of foes, those that have daughters, from the very nature of their obligations, must say what I say.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! मगळन्नु प्रीतिसुववनंतॆ इन्नू माडबेकादुदर कुरिताद नन्न ऒंदु मातन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं तु वचनं सौम्य कार्यं चैव निबोध मे।  
@@ -2392,6 +2756,11 @@ But, O amiable one, there is something else to be said, something else to be ref
 O thou that art devoted to truth, the promise thou hast given in the presence of these chiefs for the benefit of Satyavati, hath, indeed, been worthy of thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई राजर मध्यदल्लि सत्यधर्मपरायणनाद नीनु सत्यवतिगागि माडिद प्रतिज्ञॆयु निनगॆ अनुरूपवागिये इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् त्वया सत्यवत्यर्थे सत्यधर्मपरायण।  
@@ -2411,6 +2780,11 @@ O thou that art devoted to truth, the promise thou hast given in the presence of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहु! अदरंतॆये आगुत्तदॆ ऎन्नुवुदरल्लि स्वल्पवू संशयविल्ल. आदरॆ निन्नल्लि आगुव मक्कळल्लि महा संशयविदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2440,6 +2814,11 @@ O thou that art devoted to truth, the promise thou hast given in the presence of
 <details><summary>Ganguli</summary>
 
 O thou of mighty arms, I have not the least doubt of its ever being violated by thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवन मतवेनॆंदु तिळिद आ सत्यधर्मपरायणनु तन्न तंदॆगॆ प्रियवादुदन्नु माडलोसुग ई भरवसॆयन्नित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2473,6 +2852,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 But I have my doubts in respect of the children thou mayst beget.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवव्रतनु हेळिदनु: “नृपोत्तम! दाशराज! नन्न तंदॆगोस्कर ई भूमिपालरु केळुवंतॆ हेळुव ई मातुगळन्नु आलिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2515,6 +2899,11 @@ _भीष्मने कहा—_ नरश्रेष्ठ निषाद
 "Vaisampayana continued, 'O king, the son of Ganga, devoted to truth, having ascertained the scruples of the chief of the fishermen, then said, moved thereto by the desire of benefiting his father, 'Chief of fishermen, thou best of men, listen to what I say in the presence of these assembled kings. Ye kings, I have already relinquished my right to the throne, I shall now settle the matter of my children.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! राज्यवन्नु नानु मॊदले परित्यजिसिद्देनॆ. ईग नानु नन्न मक्कळ कुरितू निश्चयिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्यं तावत् पूर्वमेव मया त्यक्तं नराधिपाः।  
@@ -2538,6 +2927,11 @@ _भीष्मने कहा—_ नरश्रेष्ठ निषाद
 <details><summary>Ganguli</summary>
 
 O fisherman, from this day I adopt the vow of Brahmacharya (study and meditation in celibacy).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दाश! ई दिनदिंद नानु ब्रह्मचारियागिये इरुत्तेनॆ. मक्कळिल्लदिद्दरू ननगॆ अक्षय देवलोकवु दॊरॆयुत्तदॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2598,6 +2992,11 @@ If I die sonless, I shall yet attain to regions of perennial bliss in heaven!'
 "Vaisampayana continued, 'Upon these words of the son of Ganga, the hair on the fisherman's body stood on end from glee, and he replied, 'I bestow my daughter!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवन ई मातुगळन्नु केळि हर्षदिंद नडुगुत्तिद्द धर्मात्म दाशनु “कॊडुत्तेनॆ!” ऎंदु उत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा सम्प्रहृष्टतनूरुहः।  
@@ -2621,6 +3020,11 @@ _वैशम्पायनजी कहते हैं—_ देवव्र
 <details><summary>Ganguli</summary>
 
 Immediately after, the Apsaras and the gods with diverse tribes of Rishis began to rain down flowers from the firmament upon the head of Devavrata and exclaimed, 'This one is Bhishma (the terrible).'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अंतरिक्षदल्लि अप्सरॆयरु, देवतॆगळु, ऋषिगणगळु  “भीष्म! भीष्म!” ऎन्नुत्ता हूमळॆयन्नु सुरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2655,6 +3059,11 @@ Bhishma then, to serve his father, addressed the illustrious damsel and said, 'O
 "Vaisampayana continued, 'Having said this, Bhishma helped the beautiful maiden into his chariot.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर तन्न तंदॆगोस्करळाद आ यशस्विनिगॆ हेळिदनु: “मातॆ! रथवन्नेरु! नम्म मनॆगॆ होगोण.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स पितुरर्थाय तामुवाच यशस्विनीम्।  
@@ -2683,6 +3092,11 @@ Bhishma then, to serve his father, addressed the illustrious damsel and said, 'O
 <details><summary>Ganguli</summary>
 
 On arriving with her at Hastinapura, he told Santanu everything as it had happened.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळिद भीष्मनु आ भामिनियन्नु रथदल्लि कुळिसि हस्तिनापुरक्कॆ बंदु शंतनुविगॆ ऒप्पिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2715,6 +3129,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And the assembled kings, jointly and individually, applauded his extraordinary act and said, 'He is really Bhishma (the terrible)!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन ई दुष्कर कर्मवन्नु प्रशंसिसुत्ता नराधिपरु ऒट्टागि ऒंदे वाख्यदल्लि पुनः पुनः “इवनु भीष्म!” ऎंदु उद्गरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2753,6 +3172,18 @@ And the assembled kings, jointly and individually, applauded his extraordinary a
 And Santanu also, hearing of the extraordinary achievements of his son, became highly gratified and bestowed upon the high-souled prince the boon of death at will, saying, 'Death shall never come to thee as long as thou desirest to live. Truly death shall approach thee, O sinless one, having first obtained thy command.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु माडिद ई दुष्कर कृत्यवन्नु स्वयं नोडि संतुष्टनाद तंदॆ शंतनुवु “निनगॆ स्वच्छंदमरणविरलि!” ऎंदु वरवन्नित्तनु.”
+
+
+
+
+
+
+[^]: सहितः ऎंब पाठांतरविदॆ (नीलकंठ).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नच्छ्रुत्वा दुष्करं कर्म कृतं भीष्मेण शान्तनुः।  
@@ -2788,6 +3219,11 @@ And Santanu also, hearing of the extraordinary achievements of his son, became h
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वे बोले—‘मेरे निष्पाप पुत्र! तुम जबतक यहाँ जीवित रहना चाहोगे, तबतक मृत्यु तुम्हारे ऊपर अपना प्रभाव नहीं डाल सकती। तुमसे आज्ञा लेकर ही मृत्यु तुमपर अपना प्रभाव प्रकट कर सकती है’॥१०३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि सत्यवतीलाभोपाख्यानदल्लि तॊंभत्त्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "089 राजाके कर्तव्यका वर्णन
 
 राजाके कर्तव्यका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राजन कर्तव्यगळु (1-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "089 राजाके कर्तव्यका वर्णन
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Let not such trees as yield edible fruits be cut down in thy dominions. Fruits and roots constitute the property of the Brahmanas. The sages have declared this to be an ordinance of religion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “निन्न राज्यदल्लि तिन्नुव हण्णुगळन्नु नीडुव वनस्पतिगळन्नु कडियदिरलि. फल-मूलगळु ब्राह्मणरिगॆ सेरिद्दवु ऎंदु धर्मवन्नु तिळिदवरु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 The surplus, after supporting the Brahmanas, should go to the support of other people. Nobody should take anything by doing an injury to the Brahmanas. If a Brahmana, afflicted for want of support, desires to abandon a kingdom for obtaining livelihood (elsewhere), the king, O monarch, should, with affection and respect, assign unto him the means of sustenance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरु सेविसि अधिकवागिरुव मूल-फलगळन्नु इतर जनरु भुंजिसबेकु. ब्राह्मणरिंद इदन्नु कसिदुकॊळ्ळुव अपराधवन्नु ऎंदू माडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणेभ्योऽतिरिक्तं च भुञ्जीरन्नितरे जनाः।  
@@ -95,6 +110,11 @@ The surplus, after supporting the Brahmanas, should go to the support of other p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! स्ववृत्तियिंद जीवनवन्नु नडॆसलु अशक्यनागि देशवन्नु त्यजिसि अन्य देशक्कॆ हॊरटरॆ परिवार सहित अवनन्नु तडॆदु वृत्तियन्नु कल्पिसिकॊडुवुदु राजन कर्तव्यवागिरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -126,6 +146,11 @@ The surplus, after supporting the Brahmanas, should go to the support of other p
 If he does not still abstain (from leaving the kingdom), the king should repair to an assembly of Brahmanas and say, 'Such a Brahmana is leaving the kingdom. In whom shall my people then find an authority for guiding them?' If after this, he does not give up his intention of leaving, and says anything, the king should say unto him, 'Forget the past.' This, O son of Kunti, is the eternal way of royal duty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरू अवनु हिंदिरुगदिद्दरॆ ब्राह्मणसंसदियल्लि अवनन्नु उद्देशिसि “नीनु हीगॆ माडिदरॆ नन्न प्रजॆगळु यारन्नाश्रयिसि धर्मद मर्यादॆयन्नु परिपालिसुवरु?” ऎंदु केळिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चेन्नोपनिवर्तेत वाच्यो ब्राह्मणसंसदि।  
@@ -150,6 +175,11 @@ If he does not still abstain (from leaving the kingdom), the king should repair 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! आग अवनु निःसंशयवागियू हिंदिरुगुत्तानॆ. आगलू हिंदिरुगदे इद्दरॆ अवनिगॆ इन्नॊम्मॆ “हिंदॆ नानेनादरू परोक्षवागि अपराधगैदिद्दरॆ अदन्नु क्षमिसबेकु” ऎंदु केळिकॊळ्ळबेकु. इदु राज शासनद कर्तव्यवागिरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -179,6 +209,13 @@ If he does not still abstain (from leaving the kingdom), the king should repair 
 <details><summary>Ganguli</summary>
 
 The king should further say unto him, 'Indeed, O Brahmana, people say that that only should be assigned to a Brahmana which would be just sufficient for maintaining him. I, however, do not accept that opinion. On the other hand, I think that if a Brahmana seeks to leave a kingdom for the king's neglect in providing him with means of support, such means should be assigned to him, and, further, if he intends to take that step for procuring the means of luxury, he should still be requested to stay and supplied with ever those means.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरिगॆ भोगवस्तुगळन्नु नीडबेकु मत्तु वृत्तियन्नु माडिकॊडबेकु ऎंदु जनरु हेळुत्तारॆ. आदरॆ अदरल्लि ननगॆ श्रद्धॆयिल्ल[^bmr_12_090_90_1].
+
+[^bmr_12_090_90_1]: एकॆंदरॆ ब्राह्मणरु भोगासक्तरल्ल. जीवनद विषयवागियू अवरु हॆच्चु योचिसुववरल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -212,6 +249,11 @@ The king should further say unto him, 'Indeed, O Brahmana, people say that that 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कृषि, गोरक्षॆ मत्तु वाणिज्यगळु ई लोकदल्लि जीवनक्कॆ आधारभूतगळागिवॆ. मूरु वेदगळु ऊर्ध्वलोकदल्लि मनुष्यन रक्षणॆगॆ साधकगळागिवॆ. आ मूरु वेदगळू यज्ञगळ मूलक प्राणिगळ उत्पत्ति-वृद्धिगळिगॆ कारणगळागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृषिगोरक्ष्यवाणिज्यं लोकानामिह जीवनम् ।  
@@ -242,6 +284,11 @@ The king should further say unto him, 'Indeed, O Brahmana, people say that that 
 Agriculture, cattle-rearing, and trade, provide all men with the means of living. A knowledge of the Vedas, however, provide them with the means of obtaining heaven. They, therefore, that obstruct the study of the Vedas and the cause of Vedic practices, are to be regarded as enemies of society. It is for the extermination of these that Brahman created Kshatriyas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अध्ययन-अध्यापनगळिगॆ मत्तु वेदोक्त यज्ञ-यागादिगळिगॆ बाधॆयन्नुंटुमाडुववरे दस्युगळु. दस्युगळ वधॆगागिये ब्रह्मनु क्षत्रियरन्नु सृष्टिसिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां प्रवर्तमानायां ये स्युस्तत्परिपन्थिनः।  
@@ -268,6 +315,11 @@ Agriculture, cattle-rearing, and trade, provide all men with the means of living
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! कौरवनंदन! शत्रुगळन्नु संहरिसु. प्रजॆगळन्नु रक्षिसु. क्रतुगळन्नु याजिसु. वीरनागि समरदल्लि युद्धमाडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शत्रून् जय प्रजा रक्ष यजस्व क्रतुभिर्नृप।  
@@ -287,6 +339,11 @@ Agriculture, cattle-rearing, and trade, provide all men with the means of living
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संरक्षिसबेकादवरन्नु पालिसुव राजनु राजरल्लिये आर्यनॆनिसिकॊळ्ळुत्तानॆ. रक्षिसबेकादवरन्नु रक्षिसदे इरुव राजनिंद जगत्तिगॆ याव विधवाद प्रयोजनवू इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -313,6 +370,13 @@ Agriculture, cattle-rearing, and trade, provide all men with the means of living
 Subdue thy foes, protect thy subjects, worship the deities in sacrifices, and fight battles with courage, O delighter of the Kurus! A king should protect those that deserve protection. The king who does this is the best of rulers. Those kings that do not exercise the duty of protection live a vain life. For the benefit of all his subjects the king should always seek to ascertain the acts and thoughts of all, O Yudhishthira; and for that reason fie should set spies and secret agents.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! राजनादवनु सदैव सर्वप्रजॆगळनू तिळिदुकॊंडिरबेकु. आ कारणक्कागिये आ मानवश्रेष्ठनु ऎल्ल कडॆ गुप्तचाररन्नु नियमिसिकॊंडिरुत्तानॆ. [^bmr_12_090_90_2]
+
+[^bmr_12_090_90_2]: योद्धव्यं ऎंब पाठांतरविदॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदैव राज्ञा योद्धव्यं सर्वलोकाद् युधिष्ठिर।  
@@ -337,6 +401,11 @@ Subdue thy foes, protect thy subjects, worship the deities in sacrifices, and fi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न अंतरंगद मनुष्यरिंद बहिरंगद मनुष्यरन्नु रक्षिसु. हॊरगडॆयवरिंद ऒळगिन जनरन्नु रक्षिसु. बहिरंगद प्रजॆगळन्नु शत्रुगळिंद रक्षिसु. अंतरंगद जनरल्लिये बेध-भाववुंटागबहुदु. हीगॆ निनगॆ संबंधिसिद ऎल्लरन्नू मत्तु प्रजॆगळन्नू रक्षिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -366,6 +435,11 @@ Subdue thy foes, protect thy subjects, worship the deities in sacrifices, and fi
 <details><summary>Ganguli</summary>
 
 Protecting others from thy own, and thy own from others, as also others from others, and thy own from thy own, do thou always cherish thy people. Protecting his own self first from every one, the king should protect the earth. Men of knowledge have said that everything has its root in self.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनादवनु मॊदलु सर्वप्रकारगळिंदलू आत्मरक्षणॆयन्नु माडिकॊळ्ळबेकु. नंतर राज्यवन्नु रक्षिसबेकु. इवॆल्लवू आत्ममूलवागिवॆ ऎंदु विद्वांसरु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -398,6 +472,11 @@ Protecting others from thy own, and thy own from others, as also others from oth
 The king should always reflect upon these, viz., What are his laches, to what evil habits he is addicted, what are the sources of his weakness, and what are the sources of his faults. The king should cause secret and trusted agents to wander through the kingdom for ascertaining whether his conduct as displayed on the previous day has or has not met with the approbation of the people.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्नल्लि याव दौर्बल्यगळिवॆ? नन्नल्लि यावरीतिय दुर्व्यसनगळिवॆ? ननगॆ निजवागियू प्रजॆगळन्नु रक्षिसुवुदरल्लि आसक्तियिदॆये? अदक्कॆ कार्यविधानविदॆये? इन्नू दूरवागदे इरुव याव व्यसनगळु नन्नल्लिवॆ? इवुगळ कुरितु राजनादवनु नित्यवू चिंतिसुत्तिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं छिद्रं को नु सङ्गो मे किं वास्त्यविनिपातितम्।  
@@ -422,6 +501,11 @@ The king should always reflect upon these, viz., What are his laches, to what ev
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नानु नडॆसिरुव व्यववहारगळन्नु जनरु पुनः पुनः प्रशंसिसुत्तिरुवरे? कॆलवु जनपदगळल्लि मात्र जनरु नन्नन्नु प्रशंसिसुत्तारॆये? अथवा राष्ट्राद्यंत जनरु नन्नन्नु बयसुत्तारॆये?” ऎन्नुवुदन्नु तिळिदुकॊळ्ळलु राजनादवनु विश्वासपात्र गुप्तचाररन्नु भूमंडलद ऎल्लकडॆ कळुहिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -476,6 +560,11 @@ Indeed, he should ascertain whether his conduct is or is not generally praised, 
 Amongst those that are virtuous and possessed of wisdom, those that never retreat from battle, and those that do not reside in thy kingdom, those that are dependent on thee, and those that are thy ministers, as well as those that are independent of party, they that praise or blame thee should never be objects of disregard with thee, O Yudhishthira! No man, O sire, can succeed in earning the good opinion of all persons in the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! निन्न प्रशंसॆमाडुव मत्तु निंदनॆयन्नु माडुव ऎल्ल धर्मज्ञरन्नू, धैर्यशालिगळन्नू, संग्रामदल्लि पलायनमाडदिरुववरन्नू, निन्न राष्ट्रदल्लिये उपजीवनवन्नु नडॆसुत्तिरुववरन्नू, राजनन्ने आश्रयिसि जीविसिरुववरन्नू, अमात्यरन्नू, मध्यस्थरन्नू – ऎल्लरन्नू नीनु यथायोग्यवागि सत्करिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मज्ञानां धृतिमतां संग्रामेष्वपलायिनाम् ।  
@@ -526,6 +615,11 @@ All persons have friends, foes, and neutrals, O Bharata!' [^g12_12_89_1_n1] [^g1
 [^g12_12_89_1_n7]: i.e., thou shouldst care for such opinion, without being angry with those that censure or blame thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! भारत! ऒब्बने ऎल्लरिगू इष्टवागलु शक्यविल्ल. ऎल्ल जीविगळिगू मित्र, अमित्र मत्तु मध्यस्थ ऎन्नुववरु इद्दे इरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकान्तेन हि सर्वेषां न शक्यं तात रोचितुम्।  
@@ -563,6 +657,11 @@ All persons have friends, foes, and neutrals, O Bharata!' [^g12_12_89_1_n1] [^g1
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बाहुबलदल्लि समाननागिद्दरू मत्तु गुणगळु ऒंदे आगिद्दरू ऒब्बरु मात्र हेगॆ ऎल्लरन्नू शासन माडुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुल्यबाहुबलानां च तुल्यानां च गुणैरपि।  
@@ -593,6 +692,11 @@ _युधिष्ठिरने पूछा—_ पितामह! जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यावरीतियल्लि कोपगॊंड विषसर्पगळु इतर चिक्क हावुगळन्नु नुंगिहाकुत्तवॆयो, चलिसुव प्राणिगळु चलिसदिरुव वस्तुगळन्नु नुंगिहाकुत्तवॆयो, कोरॆदाडॆगळिरुव प्राणिगळु कोरॆदाडॆगळिल्लद प्राणिगळन्नु तिन्नुत्तवॆयो हागॆ प्रबलरादवरु दुर्बलरादवर मेलॆ अधिकारवन्नु नडॆसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्चरा ह्यचरानद्युरदंष्ट्रान् दंष्ट्रिणस्तथा ।  
@@ -620,6 +724,11 @@ _भीष्मजीने कहा—_ राजन्! जैसे क्�
 "Bhishma said, 'Creatures that are mobile devour things that are immobile; animals again that have teeth devour those that have no teeth; wrathful snakes of virulent poison devour smaller ones of their own species. (Upon this principle), among human beings also, the king, who is strong, preys upon those that are weak. The king, O Yudhishthira, should always be heedful of his subjects as also of his foes. If he becomes heedless, they fall upon him like vultures (on carrion).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! प्रयत्नशील राजनु इवॆल्लवुगळिंद सदा अप्रमत्तनागिरबेकु. राजनु प्रमादक्कॊळगादरॆ गंडभेरुंड समान शत्रुगळु राजन मेलॆ आक्रमण माडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतेभ्यश्चाप्रमत्तः स्यात् सदा शत्रोर्युधिष्ठिर।  
@@ -644,6 +753,11 @@ _भीष्मजीने कहा—_ राजन्! जैसे क्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+काडुमेडुगळल्लि अलॆदु श्रमपट्टु दॊड्ड अथवा अल्प प्रमाणदल्लि माराटमाडुव वणिजरु निन्न राष्ट्रदल्लि तॆरिगॆय भारदिंद उद्विग्नरागुत्तिल्ल ताने?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -670,6 +784,11 @@ _भीष्मजीने कहा—_ राजन्! जैसे क्�
 Take care, O king, that the traders in thy kingdom who purchase articles at prices high and low (for sale), and who in course of their journeys have to sleep or take rest in forest and inaccessible regions, be not afflicted by the imposition of heavy taxes. Let not the agriculturists in thy kingdom leave it through oppression; they, who bear the burthens of the king, support the other residents also of the kingdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृषिकरु अतियागि पीडितरागि निन्न राष्ट्रवन्नु बिट्टु होगुत्तिल्ल ताने? एकॆंदरॆ अवरु राजन भारवन्नु हॊरुत्तारॆ. प्रजॆगळन्नू पालिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् कृषिकरा राष्ट्रं न जहत्यतिपीडिताः।  
@@ -693,6 +812,11 @@ Take care, O king, that the traders in thy kingdom who purchase articles at pric
 <details><summary>Ganguli</summary>
 
 The gifts made by thee in this world support the gods, Pitris, men, Nagas, Rakshasas, birds, and animals.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवरु नीडुव धान्यादिगळिंदले देवतॆगळु, पितृगळु, मनुष्यरु, उरग-राक्षसरु, पशु-पक्षिगळु ऎल्लवू जीवनवन्नु नडॆसुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -724,6 +848,11 @@ These, O Bharata, are the means of governing a kingdom and protecting its rulers
 [^g12_12_89_3_n2]: The correct reading is bharanti. Taranti also may give the same meaning. K. P. Singh has erroneously rendered the second line.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! पांडव! इवु राष्ट्रदल्लि नडॆदुकॊळ्ळुव मत्तु राष्ट्रवन्नु रक्षिसुव विधानगळु. इदक्कॆ संबंधिसिदंतॆ मुंदॆयू हेळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा ते राष्ट्रवृत्तिश्च राज्ञां गुप्तिश्च भारत।  
@@ -733,6 +862,11 @@ These, O Bharata, are the means of governing a kingdom and protecting its rulers
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतनन्दन! यह मैंने राजाके राष्ट्रके साथ किये जानेवाले बर्तावका वर्णन किया। इसीसे राजाओंकी रक्षा होती है। पाण्डुकुमार! इसी विषयको लेकर मैं आगेकी भी बात कहूँगा॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि राष्ट्रगुप्त ऎन्नुव तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

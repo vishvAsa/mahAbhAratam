@@ -35,6 +35,11 @@ title_full = "005 नारदजीका युधिष्ठिरकी स
 
 नारदजीका युधिष्ठिरकी सभामें आगमन और प्रश्नके रूपमें युधिष्ठिरको शिक्षा देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नारदन आगमन मत्तु राज्याडळितद कुरितु युधिष्ठिरनन्नु प्रश्निसुवुदु (1-116).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -49,6 +54,11 @@ title_full = "005 नारदजीका युधिष्ठिरकी स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! हीगॆ महात्म पांडवरु अल्लि कुळितिरलु मत्तु महा गंधर्वरू कूड अल्लि कुळितुकॊंडिरलु आ सभॆगॆ सर्व लोकगळन्नू संचरिसुव सुमहातेजस्वि ऋषि नारदनु इतर ऋषिगळ सहित आगमिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -102,6 +112,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said,--"While the illustrious Pandavas were seated in that Sabha along with the principal Gandharvas, there came, O Bharata, unto that assembly the celestial Rishi Narada, conversant with the Vedas and Upanishadas, worshipped by the celestials acquainted with histories and Puranas, well-versed in all that occurred in ancient kalpas (cycles), conversant with Nyaya (logic) and the truth of moral science, possessing a complete knowledge of the six Angas (viz., pronunciation, grammar, prosody, explanation of basic terms, description of religious rites, and astronomy). He was a perfect master in reconciling contradictory texts and differentiating in applying general principles to particular cases, as also in interpreting contraries by reference to differences in situation, eloquent, resolute, intelligent, possessed of powerful memory. He was acquainted with the science of morals and politics, learned, proficient in distinguishing inferior things from superior ones, skilled in drawing inference from evidence, competent to judge of the correctness or incorrectness of syllogistic statements consisting of five propositions. He was capable of answering successively Vrihaspati himself while arguing, with definite conclusions properly framed about religion, wealth, pleasure and salvation, of great soul and beholding this whole universe, above, below, and around, as if it were present before his eyes. He was master of both the Sankhya and Yoga systems of philosophy, ever desirous of humbling the celestials and Asuras by fomenting quarrels among them, conversant with the sciences of war and treaty, proficient in drawing conclusions by judging of things not within direct ken, as also in the six sciences of treaty, war, military campaigns, maintenance of posts against the enemy and stratagems by ambuscades and reserves. He was a thorough master of every branch of learning, fond of war and music, incapable of being repulsed by any science or any course, of action, and possessed of these and numberless other accomplishments. The Rishi, having wandered over the different worlds, came into that Sabha. And the celestial Rishi of immeasurable splendour, endued with great energy was accompanied, O monarch, by Parijata and the intelligent Raivata and Saumya and Sumukha. Possessing the speed of the mind, the Rishi came thither and was filled with gladness upon beholding the Pandavas. The Brahmana, on arriving there, paid homage unto Yudhishthira by uttering blessings on him and wishing him victory. Beholding the learned Rishi arrive, the eldest of the Pandavas, conversant with all rules of duty, quickly stood up with his younger brothers. Bending low with humility, the monarch cheerfully saluted the Rishi, and gave with due ceremonies a befitting seat unto him. The king also gave him kine and the usual offerings of the Arghya including honey and the other ingredients. Conversant with every duty the monarch also worshipped the Rishi with gems and jewels with a whole heart. Receiving that worship from Yudhishthira in proper form, the Rishi became gratified. Thus worshipped by the Pandavas and the great Rishis, Narada possessing a complete mastery over the Vedas, said unto Yudhishthira the following words bearing upon religion, wealth, pleasures and salvation.
 
 "Narada said--'Is the wealth thou art earning being spent on proper objects? Doth thy mind take pleasure in virtue? Art thou enjoying the pleasures of life? Doth not thy mind sink under their weight? O chief of men, continuest thou in the noble conduct consistent with religion and wealth practised by thy ancestors towards the three classes of subjects, (viz., good, indifferent, and bad)? Never injurest thou religion for the sake of wealth, or both religion and wealth for the sake of pleasure that easily seduces? O thou foremost of victorious men ever devoted to the good of all, conversant as thou art with the timeliness of everything, followest thou religion, wealth, pleasure and salvation dividing thy time judiciously?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! पारिजात, धीमंत रैवत, सुमुख मत्तु सौम्यरॊंदिगॆ संचरिसुत्तिद्द मनोवेगि अमितद्युति देवर्षियु तम्म सभॆयल्लिद्द पांडवरन्नु काणलु बयसिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -193,6 +208,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 O sinless one, with the six attributes of kings (viz., cleverness of speech, readiness in providing means, intelligence in dealing with the foe, memory, and acquaintance with morals and politics), dost thou attend to the seven means (viz., sowing dissensions, chastisement, conciliation, gifts, incantations, medicine and magic)?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषियु बरुत्तिरुवुदन्नु नोडिद सर्वधर्मविदु पांडवश्रेष्ठनु तन्न अनुजरॊडनॆ तक्षणवे मेलॆद्दनु. विनयावनतनागि प्रीतियिंद नमस्करिसिदनु मत्तु यथाविधियागि अवनिगॆ अर्ह आसनवन्नु नीडिदनु. आ धर्मविदुवु अवनन्नु रत्नगळिंद मत्तु सर्वकामगळिंद अर्चिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमागतमृषिं दृष्ट्वा नारदं सर्वधर्मवित्।  
@@ -217,6 +237,11 @@ O sinless one, with the six attributes of kings (viz., cleverness of speech, rea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति सर्व पांडवरिंद अर्चित वेदपारग महर्षियु युधिष्ठिरनल्लि धर्मकामार्थसंयुक्त ई प्रश्नॆगळन्नु केळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -243,6 +268,11 @@ O sinless one, with the six attributes of kings (viz., cleverness of speech, rea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “निन्न संपत्तु साकॆनिसुत्तदॆये? मनस्सु धर्मदल्लि रमिसुत्तिदॆये? सुखगळन्नु अनुभविसुत्तिद्दीया? निन्न मनस्सु नॊंदिल्ल तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -274,6 +304,11 @@ _नारदजी बोले—_ राजन्! क्या तुम्�
 Examinest thou also, after a survey of thy own strength and weakness, the fourteen possessions of thy foes?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरदेव! पूर्व पितामहर आचरणॆयल्लिये नडॆदुकॊळ्ळुत्तिद्दीया? प्रजॆगळ धर्म मत्तु अर्थगळॆरडन्नू क्षीणमाडदंतॆ नडॆदुकॊळ्ळुत्तिद्दीया?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिदाचरितं पूर्वैर्नरदेव पितामहैः ।  
@@ -298,6 +333,11 @@ Examinest thou also, after a survey of thy own strength and weakness, the fourte
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्थक्कागि धर्मवन्नु अथवा धर्मक्कागि अर्थवन्नु, अथवा इवॆरडक्कागि प्रीतिसार कामवन्नु बाधिसुत्तिल्लवल्ल?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -329,6 +369,13 @@ Examinest thou also, after a survey of thy own strength and weakness, the fourte
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विजयिगळल्लि श्रेष्ठ! वरद! अर्थ, धर्म, कामगळ समयवन्नु तिळिदु[^bmr_02_005_5_1], कालक्कॆ तक्कंतॆ विभजिसि, सेविसुत्तिद्दीया?
+
+[^bmr_02_005_5_1]: प्रातःकालदल्लि धर्मसाधनॆयन्नू मद्याह्नदल्लि अर्थसाधनॆयन्नू, रात्रियल्लि कामसाधनॆयन्नू माडबेकॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिदर्थं च धर्मं च कामं च जयतां वर।  
@@ -359,6 +406,15 @@ Examinest thou also, after a survey of thy own strength and weakness, the fourte
 <details><summary>Ganguli</summary>
 
 These are the country, forts, cars, elephants, cavalry, foot-soldiers, the principal officials of state, the zenana, food supply, computations of the army and income, the religious treatises in force, the accounts of state, the revenue, wine-shops and other secret enemies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! आरु राजगुणगळु[^bmr_02_005_5_2], एळु उपायगळु[^bmr_02_005_5_3] मत्तु बलाबल - ई हदिनाल्कु अंशगळन्नु नीनु सरियागि परीक्षिसुत्तिद्दीया?
+
+[^bmr_02_005_5_2]: वक्ता प्रगल्भो मेधावी स्मृतिमान् नयवित्कविः ऎंदु आरु राजगुणगळन्नु विवरिसुत्तारॆ. वक्ता -बेरॆ बेरॆ जनरॊंदिगॆ, अमात्यरॊडनॆ, चाररॊडनॆ, गूढचाररॊडनॆ, हेगॆ मातनाडबेकु ऎन्नव सरियाद तिळुवळिकॆयुळ्ळवनु. प्रगल्भः -शत्रुगळ विनाशद विषयदल्लि क्षिप्रवागि निर्धारगळन्नु तॆगॆदुकॊळ्ळुववनु. मेधावी -तर्कबुद्धियुळ्ळवनु, विवेकि. स्मृतिमान् -हिंदेनायितु ऎन्नुवुदन्नु विमर्शिसि मुंदेनागबेकु, आगबहुदु ऎन्नुव परामर्शॆयुळ्ळवनु. नयवित् -नीतिशास्त्रवन्नु चॆन्नागि तिळिदिरुववनु. कविः -शुक्राचार्यनंतॆ पांडित्यवुळ्ळवनु.
+
+[^bmr_02_005_5_3]: साम, दान, भेद, दंड, मंत्र, औषध, मत्तु इंद्रजाल इवु शत्रुगळन्नु गॆल्ललु अनुसरिसबेकाद एळु उपायगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -400,6 +456,13 @@ These are the country, forts, cars, elephants, cavalry, foot-soldiers, the princ
 <details><summary>Ganguli</summary>
 
 Attendest thou to the eight occupations (of agriculture, trade, &c), having examined, O thou foremost of victorious monarchs, thy own and thy enemy's means, and having made peace with thy enemies?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विजयिगळल्लि श्रेष्ठ भारत! ऒट्टागि माडुव ऎंटु कर्मगळन्नु[^bmr_02_005_5_4] तॆगॆदुकॊळ्ळुवुदक्कॆ मॊदलु निन्नन्नु मत्तु निन्न शत्रुगळन्नु परीक्षिसुत्तीया?
+
+[^bmr_02_005_5_4]: कृषि, वाणिज्य, मार्गनिर्माण, सेतुनिर्माण, कोटॆगळ निर्माण, आहारधान्यगळ संरक्षणॆ, मत्तु खनिजगळन्नु तॆगॆयुव गणिगळ निर्माण इवे राजरु माडबेकाद ऎंटु कार्ययोजनॆगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -445,6 +508,13 @@ Attendest thou to the eight occupations (of agriculture, trade, &c), having exam
 O bull of the Bharata race, thy seven principal officers of state (viz., the governor of the citadel, the commander of forces, the chief judge, the general in interior command, the chief priest, the chief physician, and the chief astrologer), have not, I hope, succumbed to the influence of thy foes, nor have they, I hope, become idle in consequence of the wealth they have earned?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! निन्न आरु अधिकारिगळु लुप्तरल्ल तानॆ? श्रीमंतराद अवरॆल्लरू दुर्व्यसनगळिगॆ तुत्तागदे निनगॆ विधेयरागिये इद्दारल्लवे[^bmr_02_005_5_5]?
+
+[^bmr_02_005_5_5]: कश्चिन्प्रकृतयः सप्त लुप्ता न भरतर्षभ ऎन्नुव श्लोकवू इदॆ. सप्त्रप्रकृतिगळन्नु सप्त राज्यांगगळु ऎंदू परिगणिसुत्तारॆ: स्वामी, सुहृत्, कोश, राष्ट्र, दुर्ग, बल. अधिकारिगळ रूपदल्लि एळु प्रकृतिगळु दुर्गाध्यक्ष, बलाध्यक्ष, धर्माध्यक्ष, चमूपति, पुरोहित, वैद्य, मत्तु ज्यौतिषिक.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् प्रकृतयः सप्त न लुप्ता भरतर्षभ।  
@@ -476,6 +546,11 @@ O bull of the Bharata race, thy seven principal officers of state (viz., the gov
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु तर्क मत्तु गूढचरर तनिखॆगॊळगागि परिशंकितरागिद्दारॆ तानॆ? सदा निन्न मंत्रिगळु गुट्टन्नु केवल निन्नल्लि अथवा अमात्यरल्लि इट्टुकॊळ्ळुत्तारल्लवे?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -512,6 +587,11 @@ O bull of the Bharata race, thy seven principal officers of state (viz., the gov
 They are, I hope, all obedient to thee. Thy counsels, I hope, are never divulged by thy trusted spies in disguise, by thyself or by thy ministers?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु शांति मत्तु युद्धगळन्नु कालक्कनुगुणवागि अनुसरिसुत्तिद्दीयल्लवे? उदासीनरादवर मत्तु यारपंगडवन्नू सेरिरदवरॊडनॆ नीनु सरियागि नडॆदु कॊळ्ळुत्तिद्दीया?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मित्रोदासीनशत्रूणां कच्चिद् वेत्सि चिकीर्षितम्।  
@@ -542,6 +622,11 @@ They are, I hope, all obedient to thee. Thy counsels, I hope, are never divulged
 <details><summary>Ganguli</summary>
 
 Thou ascertainest, I hope, what thy friends, foes and strangers are about? Makest thou peace and makest thou war at proper times? Observest thou neutrality towards strangers and persons that are neutral towards thee? And, O hero, hast thou made persons like thyself, persons that are old, continent in behaviour, capable of understanding what should be done and what should not, pure as regards birth and blood, and devoted to thee, thy ministers? O Bharata, the victories of kings can be attributed to good counsels.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वीर! निन्न मंत्रिगळु निन्न हागॆये योचनॆयल्लि शुद्धरागि जीविसलु समर्थरिद्दारॆये? निन्न हागॆये कुलीनरू, अनुरक्तरू, मत्तु कृतार्थरू आगिद्दारॆये?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -578,6 +663,13 @@ Thou ascertainest, I hope, what thy friends, foes and strangers are about? Makes
 O child, is thy kingdom protected by ministers learned in Sastras, keeping their counsels close?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ई मंत्रिगळे राजर विजयद मूलवागुत्तारॆ. ई मंत्रधनवु शास्त्रकोविदराद अमात्यरल्लि सुरक्षितवागिरुत्तदॆ[^bmr_02_005_5_6].
+
+[^bmr_02_005_5_6]: मंत्रिगळल्लिरबेकाद गुणगळु: शुद्दाचारवुळ्ळवरु, कुलीनरु, असाधारण मनोनैर्मल्यविरववरु, आत्मसमानरु, वृद्धरु, राजनीतियल्लि बोधनॆमाडलु समर्थरादवरु, मत्तु राजनल्लिये अनुरक्तरागिरुववरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् संवृतमन्त्रैस्तैरमात्यैः शास्त्रकोविदैः ।  
@@ -608,6 +700,11 @@ O child, is thy kingdom protected by ministers learned in Sastras, keeping their
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु निद्रावशक्कॊळगागदॆ सरियाद समयक्कॆ एळुत्तीया? अर्थधर्मविदुवाद नीनु अपर रात्रियल्लि चिंतिसुत्तिरुत्तीया?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -641,6 +738,11 @@ O child, is thy kingdom protected by ministers learned in Sastras, keeping their
 Are thy foes unable to injure it?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु ऒब्बने अथवा बहु जनरॊट्टिगॆ निर्धारगळन्नु तॆगॆदुकॊळ्ळुवुदिल्ल ताने? मत्तु नीनु तॆगॆदुकॊंड अथवा तॆगॆदुकॊळ्ळुव निर्धारगळु राष्ट्रदल्लि ऎल्लरकडॆगू होगुवुदिल्ल तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिन्मन्त्रयसे नैकः कच्चिन्न बहुभिः सह।  
@@ -671,6 +773,11 @@ Are thy foes unable to injure it?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु कडिमॆ वॆच्चद आदरॆ उत्तम अभिवृद्धिय योजनॆगळन्नु ऒप्पिकॊंड नंतर अदन्नु शीघ्रवागि नॆरवेरिसलु यावुदे विघ्नगळन्नु तरुवुदिल्ल ताने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिदर्थान्‌ विनिश्चित्य लघुमूलान् महोदयान्।  
@@ -699,6 +806,11 @@ Are thy foes unable to injure it?
 <details><summary>Ganguli</summary>
 
 Thou hast not become the slave of sleep?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निनगॆ गॊत्तिल्लद, अथवा स्वल्पवे तिळिदिरुव अथवा निनगॆ अनुमानविरुव राज्यद यावुदे आगुहोगुगळु इल्ल ताने? याकॆंदरॆ अवुगळल्लि भागवहिसुवुदु अगत्य.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -740,6 +852,11 @@ Wakest thou at the proper time?
 Conversant with pursuits yielding profit, thinkest thou, during the small hours of night, as to what thou shouldst do and what thou shouldst not do the next day?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! वीर! जनरु नीनु एनु माडिल्लवो अदन्नु बिट्टु नीनु संपूर्ण माडिरुव अथवा निन्निंद संपूर्णवागुत्तिरुव योजनॆ कार्यगळ कुरितु मात्र तिळिदिद्दारॆ ताने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आप्तैरलुब्धैः क्रमिकैस्ते च कच्चिदनुष्ठिताः।  
@@ -771,6 +888,11 @@ Conversant with pursuits yielding profit, thinkest thou, during the small hours 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वशास्त्रकोविद कारणिकरु ऎल्ल कुमाररिगू मत्तु योधप्रमुखरिगू संपूर्णवागि तरबेतियन्नु नीडुत्तिद्दारॆ ताने?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -809,6 +931,11 @@ Conversant with pursuits yielding profit, thinkest thou, during the small hours 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु सहस्र मूर्खरिगिंथलू ऒंदु पंडितनन्नु बयसुत्तीयॆ तानॆ? याकॆंदरॆ कार्यकलापगळल्लि अडचणॆगळॊदगिदाग पंडितरे परिहारगळन्नु नीडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् सहस्रैर्मूर्खाणामेकं क्रीणासि पण्डितम्।  
@@ -840,6 +967,11 @@ Conversant with pursuits yielding profit, thinkest thou, during the small hours 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न सर्व दुर्गगळू धन, धान्य, आयुधगळु, नीरु, यंत्रगळु, शिल्पिगळु मत्तु धरुर्धररिंद तुंबि तुळुकुत्तिदॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिद् दुर्गाणि सर्वाणि धनधान्यायुधोदकैः।  
@@ -859,6 +991,11 @@ Conversant with pursuits yielding profit, thinkest thou, during the small hours 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मेधावियू, शूरनू, नियंत्रदल्लिरुववनू, बुद्धिवंतनू आद ऒब्बने अमात्यनु राजनिगॆ अथवा राजकुमारनिगॆ महा श्रेयस्सन्नु तरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -883,6 +1020,11 @@ Conversant with pursuits yielding profit, thinkest thou, during the small hours 
 <details><summary>Ganguli</summary>
 
 Thou settlest nothing alone, nor takest counsels with many?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अन्यर हदिनॆंटु मत्तु स्वपक्षद हदिनैदु पदाधिकारिगळन्नु परस्पररिगॆ परिचयविल्लदिरुव मूवरु गुप्तचारर मूलक तिळिदुकॊळ्ळुत्तिद्दीया?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -932,6 +1074,11 @@ Thou settlest nothing alone, nor takest counsels with many?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रिपुसूदन! जागरूकतॆयिंद, अवरिगॆ तिळियदंतॆ नीनु निन्न शत्रुगळ मेलॆ गमनविट्टिरुत्तीयॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिद् द्विषामविदितः प्रतिपन्नश्च सर्वदा।  
@@ -956,6 +1103,11 @@ Thou settlest nothing alone, nor takest counsels with many?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न पुरोहितनु विनयसंपन्नने? उत्तम कुलदल्लि जनिसिदवने? बहळष्टु पंडितने? असूयॆयिल्लदे प्रश्निसुववने? मत्तु नीनु अवनन्नु सत्करिसुत्तीया?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -987,6 +1139,11 @@ Thou settlest nothing alone, nor takest counsels with many?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु निन्न अग्निकार्यगळल्लि निरतनागिद्दानॆये? विधि-विधानगळन्नु तिळिदुकॊंडिद्दानॆये? मत्तु अवनु यावाग आहुतिगळन्नु कॊडबेकु ऎन्नुवुदन्नु सदा तिळिदिद्दानॆये?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिदग्निषु ते युक्तो विधिज्ञो मतिमानृजुः।  
@@ -1011,6 +1168,11 @@ Thou settlest nothing alone, nor takest counsels with many?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न ज्योतिषियु वेद मत्तु अदर अंगगळल्लि निष्णातनागिद्दानॆये? ऎल्ल उत्पातगळल्लि मुंदेनागबहुदु ऎन्नुवुदन्नु प्रतिपादिसुवुदरल्लि कुशलनागिद्दानॆ तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1037,6 +1199,11 @@ Thou settlest nothing alone, nor takest counsels with many?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु उत्तमरन्नु उन्नत हुद्दॆगॆ, मध्यमरन्नु मध्यम हुद्दॆगॆ, मत्तु विनयावंतरन्नु कॆळहुद्दॆगळिगॆ नियोजिसिद्दि तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिन्मुख्या महत्स्वेव मध्यमेषु च मध्यमाः।  
@@ -1061,6 +1228,11 @@ Thou settlest nothing alone, nor takest counsels with many?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पितृ पितामहरू शुचियागिरुव, श्रेष्ठरल्लियू श्रेष्ठराद, मोसवन्नु मीरिरुव महात्मरन्नु निन्न मुख्य मंत्रियन्नागि नियोजिसिद्दी तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1103,6 +1275,11 @@ Thou settlest nothing alone, nor takest counsels with many?
 The counsels thou hast resolved upon, do not become known all over thy kingdom?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! निन्न मंत्रिगळु प्रजॆगळन्नु उग्र शिक्षॆगळिंद दंडिसदे निन्न राष्ट्रवन्नु आळुत्तिद्दारॆये?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिन्नोग्रेण दण्डेन भृशमुद्विजसे प्रजाः।  
@@ -1127,6 +1304,11 @@ The counsels thou hast resolved upon, do not become known all over thy kingdom?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याजकरु जातियन्नु कळॆदुकॊंडवरन्नु कीळागि काणुवंतॆ मत्तु प्रीतियुळ्ळ आदरॆ उग्रनाद पतियन्नु पत्नियु हेगो हागॆ निन्न जनरु निन्नन्नु कीळागि काणुवुदिल्ल तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1163,6 +1345,11 @@ The counsels thou hast resolved upon, do not become known all over thy kingdom?
 Commencest thou soon to accomplish measures of great utility that are easy of accomplishment? Such measures are never obstructed? Keepest thou the agriculturists not out of thy sight? They do not fear to approach thee? Achievest thou thy measures through persons that are trusted incorruptible, and possessed of practical experience? And, O brave king. I hope, people only know the measures already accomplished by thee and those that have been partially accomplished and are awaiting completion, but not those that are only in contemplation and uncommenced? Have experienced teachers capable of explaining the causes of things and learned in the science of morals and every branch of learning, been appointed to instruct the princes and the chiefs of the army? Buyest thou a single learned man by giving in exchange a thousand ignorant individuals? The man that is learned conferreth the greatest benefit in seasons of distress. Are thy forts always filled with treasure, food, weapons, water, engines and instruments, as also with engineers and bowmen?
 
 Even a single minister that is intelligent, brave, with his passions under complete control, and possessed of wisdom and judgment, is capable of conferring the highest prosperity on a king or a king's son. I ask thee, therefore, whether there is even one such minister with thee? Seekest thou to know everything about the eighteen Tirthas of the foe and fifteen of thy own by means of three and three spies all unacquainted with one another?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न सेनापतियु दृष्टियुळ्ळवनू, शूरनू, मतिवंतनू, धृतिवंतनू, शुचियू, कुलीननू सुंदरनू, अनुरक्तनू, दक्षनू आगिद्दानॆ ताने?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1206,6 +1393,11 @@ Even a single minister that is intelligent, brave, with his passions under compl
 O slayer of all foes, watchest thou all thy enemies with care and attention, and unknown to them?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न सर्व सेनामुख्यरू युद्धविशारदरू, महायुद्धगळन्नु माडितोरिसिदवरू, विक्रांतरू, मत्तु निन्निंद सत्कृतरू मानितरू आगिद्दारॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिद्‌ बलस्य ते मुख्याः सर्वयुद्धविशारदाः।  
@@ -1239,6 +1431,11 @@ O slayer of all foes, watchest thou all thy enemies with care and attention, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु निन्न सेनॆगॆ यथोचित आहार, वेतनवन्नु कालक्कॆ सरियागि, मुंदूडदे कॊडुत्तिद्दीयॆ ताने?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1278,6 +1475,11 @@ O slayer of all foes, watchest thou all thy enemies with care and attention, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आहार-संबळगळन्नु समयक्कॆ सरियागि कॊडदे इद्दरॆ सेवकरु ऒडॆयन मेलॆ सिट्टिगेळुत्तारॆ. अवरिगिद्द कॊरतॆयिंदागि महा अनर्थवे आगबहुदु ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कालातिक्रमणादेते भक्तवेतनयोर्भृताः ।  
@@ -1314,6 +1516,11 @@ O slayer of all foes, watchest thou all thy enemies with care and attention, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मुख्यवागि ऎल्ल कुलीन पुत्ररू निन्नल्लिये अनुरक्तरागिद्दारॆ तानॆ? अवरु यावागलू युद्धदल्लि निनगोस्करवागि प्राणवन्नु तॊरॆयलु सिद्धरिद्दारॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् सर्वेऽनुरक्तास्त्वां कुलपुत्राः प्रधानतः।  
@@ -1344,6 +1551,11 @@ O slayer of all foes, watchest thou all thy enemies with care and attention, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सेनॆयल्लि तन्न स्वार्थक्कोस्कर शासनवन्नु मीरि तनगिष्टबंदंतॆ आळुव यारॊब्बनू इल्ल तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1386,6 +1598,11 @@ O slayer of all foes, watchest thou all thy enemies with care and attention, and
 Is the priest thou honourest, possessed of humility, and purity of blood, and renown, and without jealousy and illiberality?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तनगॆ वहिसिद जवाब्दारिगळन्नू मीरि, तन्नदे प्रेरणॆयिंद कॆलसवन्नु साधिसिदवनिगॆ विशेष सन्मान, अथवा वेतन अथवा आहारवु दॊरकुत्तदॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् पुरुषकारेण पुरुषः कर्म शोभयन्।  
@@ -1416,6 +1633,11 @@ Is the priest thou honourest, possessed of humility, and purity of blood, and re
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विध्याविनीतरु मत्तु ज्ञानविशारदरिगॆ अवर गुणक्कॆ तक्कंतॆ नीडि संतोषपडिसुत्तीयॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिद् विद्याविनीतांश्च नराञ्ज्ञानविशारदान् ।  
@@ -1444,6 +1666,11 @@ Is the priest thou honourest, possessed of humility, and purity of blood, and re
 <details><summary>Ganguli</summary>
 
 Hath any well-behaved, intelligent, and guileless Brahmana, well-up in the ordinance, been employed by thee in the performance of thy daily rites before the sacred fire, and doth he remind thee in proper time as to when thy homa should be performed?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! निनगागि मृत्युवन्नु हॊंदिदवर पत्नियरिगॆ अथवा बेरॆ यावुदे कारणक्कॆ कष्टदल्लिरुववरिगॆ आर्थिक बॆंबलवन्नु नीडुत्तीयॆ तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1482,6 +1709,11 @@ Hath any well-behaved, intelligent, and guileless Brahmana, well-up in the ordin
 Is the astrologer thou hast employed skilled in reading physiognomy, capable of interpreting omens, and competent to neutralise the effect of the disturbances of nature? Have respectable servants been employed by thee in offices that are respectable, indifferent ones in indifferent offices, and low ones in offices that are low?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! युद्धदल्लि सोत अथवा हॆदरि शरणुबंद अथवा मनस्सन्नु बदलायिसि शरणुबंद शत्रुवन्नु पुत्रनन्नु हेगो हागॆ रक्षिसुत्तीयॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिद् भयादुपगतं क्षीणं वा रिपुमागतम्।  
@@ -1517,6 +1749,11 @@ Is the astrologer thou hast employed skilled in reading physiognomy, capable of 
 Hast thou appointed to high offices ministers that are guileless and of well conduct for generations and above the common run?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! भूमियल्लिरुव सर्वरन्नू, तायि अथवा तंदॆयंतॆ, समनागि, शंकिसदे नोडिकॊळ्ळुत्तिद्दीयॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् त्वमेव सर्वस्याः पृथिव्याः पृथिवीपते।  
@@ -1547,6 +1784,11 @@ Hast thou appointed to high offices ministers that are guileless and of well con
 Oppressest thou not thy people with cruel and severe punishment?
 
 And, O bull of the Bharata race, do thy ministers rule thy kingdom under thy orders?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! महाराज! ओर्व शत्रुवु तॊंदरॆयल्लिद्दानॆ ऎंदु केळिदाग नीनु तक्षण निन्न त्रिविध सेनॆयन्नु वीक्षिसि, जय मत्तु अपजयगळु नंतर निर्धरिसल्पडुत्तदॆ ऎंदु तिळिदू, मुंगड वेतनवन्नित्तु, अवन मेलॆ धाळियिडुत्तीयॆ तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1624,6 +1866,11 @@ And, O bull of the Bharata race, do thy ministers rule thy kingdom under thy ord
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+परंतप! शत्रुविन राष्ट्रदल्लि अडगिरुव रत्न संपत्तुगळन्नु निन्न सेनापतिगळल्लि अवर पदविगॆ तक्कंतॆ हंचुत्तीयॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिच्च बलमुख्येभ्यः परराष्ट्रे परंतप।  
@@ -1650,6 +1897,11 @@ And, O bull of the Bharata race, do thy ministers rule thy kingdom under thy ord
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! मॊदलु निन्नन्नु नीने गॆद्दुकॊंडु जितेंद्रियनागि प्रमत्तरू अजितेंद्रियरू आद निन्न शत्रुगळन्नु गॆल्लुत्तीयॆ ताने?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1687,6 +1939,11 @@ And, O bull of the Bharata race, do thy ministers rule thy kingdom under thy ord
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु शत्रुगळ मेलॆ धाळियिडुव मॊदलु साम, दान, भेद, मत्तु दंड ई नीतिगळन्नु सरियागि बळसुत्तीयॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् ते यास्यतः शत्रून् पूर्वं यान्ति स्वनुष्ठिताः।  
@@ -1721,6 +1978,11 @@ And, O bull of the Bharata race, do thy ministers rule thy kingdom under thy ord
 <details><summary>Ganguli</summary>
 
 Do thy ministers ever slight thee like sacrificial priests slighting men that are fallen (and incapable of performing any more sacrifices) or like wives slighting husbands that are proud and incontinent in their behaviour? Is the commander of thy forces possessed of sufficient confidence, brave, intelligent, patient, well-conducted, of good birth, devoted to thee, and competent?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! निन्न मूलवन्नु दृढपडिसिकॊंडे युद्धक्कॆ हॊरडुत्तीयॆ तानॆ? नीनु गॆल्ललॆंदे होराडुत्तीया मत्तु गॆद्दवरन्नु रक्षिसुत्तीया?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1759,6 +2021,11 @@ Do thy ministers ever slight thee like sacrificial priests slighting men that ar
 Treatest thou with consideration and regard the chief officers of thy army that are skilled in every kind of welfare, are forward, well-behaved, and endued with prowess? Givest thou to thy troops their sanctioned rations and pay in the appointed time? Thou dost not oppress them by withholding these? Knowest thou that the misery caused by arrears of pay and irregularity in the distribution of rations driveth the troops to mutiny, and that is called by the learned to be one of the greatest of mischiefs?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न सेनॆयु चतुर्विधवागिद्दु ऎंटु अंगगळन्नु हॊंदिदॆये? शत्रुवन्नु सदॆबडियलु सेनापतिगळिंद ऒळ्ळॆय रीतियल्लि नडॆसल्पडुत्तिवॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिदष्टाङ्गसंयुक्ता चतुर्विधबला चमूः ।  
@@ -1791,6 +2058,11 @@ Treatest thou with consideration and regard the chief officers of thy army that 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! परंतप! शत्रुविन राष्ट्रदल्लि सुग्गि मत्तु बित्तुव कालवन्नु बिट्टु समरदल्लि शत्रुविन मेलॆ आक्रमण माडुत्तीयॆ तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1827,6 +2099,11 @@ Treatest thou with consideration and regard the chief officers of thy army that 
 Are all the principal high-born men devoted to thee, and ready with cheerfulness to lay down their lives in battle for thy sake?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न मत्तु पर राष्ट्रगळल्लि इरुव निन्न अधिकृतरिगॆ हणद कॊरतॆयिल्ल ताने मत्तु परस्पररन्नु रक्षिसुत्तारॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् स्वपरराष्ट्रेषु बहवोऽधिकृतास्तव ।  
@@ -1851,6 +2128,11 @@ Are all the principal high-born men devoted to thee, and ready with cheerfulness
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! निन्न आहार, आभरणगळु मत्तु सुवासनॆगळन्नु कायुववरन्नु नीने आरिसिकॊंडिद्दीयॆ तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1880,6 +2162,11 @@ Are all the principal high-born men devoted to thee, and ready with cheerfulness
 <details><summary>Ganguli</summary>
 
 I hope no single individual of passions uncontrolled is ever permitted by thee to rule as he likes a number of concerns at the same time appertaining to the army?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न कोश, कोष्ठ (पणत), वाहन, द्वार, आयुध, मत्तु तॆरिगॆगळन्नु कायुत्तिरुववरु ऒळ्ळॆयवरु, निन्नल्ले निरत भक्तरु तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1918,6 +2205,11 @@ I hope no single individual of passions uncontrolled is ever permitted by thee t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! ऒळगिरलि अथवा हॊरगिरलि, मॊदलु निन्नन्नु नीनु रक्षिसिकॊळ्ळुत्तीयॆ, नंतर निन्न सेवकरु, मत्तु निन्न बांधवरु तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिदाभ्यन्तरेभ्यश्च बाह्येभ्यश्च विशाम्पते ।  
@@ -1952,6 +2244,11 @@ I hope no single individual of passions uncontrolled is ever permitted by thee t
 <details><summary>Ganguli</summary>
 
 Is any servant of thine, who hath accomplished well a particular business by the employment of special ability, disappointed in obtaining from thee a little more regard, and an increase of food and pay?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पान, द्यूत, व्येश्यॆयरॊडनॆ संग इत्याति व्यसनगळिगॆ संबंधिसिद निन्न खर्चु ऎष्टायितॆंदु निन्न सेवकरु प्रातःकालदल्लि तिळिसुवुदिल्ल तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1989,6 +2286,11 @@ Is any servant of thine, who hath accomplished well a particular business by the
 I hope thou rewardest persons of learning and humility, and skill in every kind of knowledge with gifts of wealth and honour proportionate to their qualifications.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न खर्चुवॆच्चगळु निन्न आदायद अर्धभागवो अथवा कालुभागवो अथवा मुक्कालुभागवो?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिदायस्य चार्धेन चतुर्भागेन वा पुनः।  
@@ -2013,6 +2315,11 @@ I hope thou rewardest persons of learning and humility, and skill in every kind 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कष्टदल्लिरुव निन्न ज्ञाति-बांधवरन्नू, आचार्यरन्नू, वृद्धरन्नू, वर्तकरन्नू, शिल्पिगळन्नू, निन्न इतर आश्रितरन्नू धन-दान्यगळन्नित्तु संतैसुवॆ तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2043,6 +2350,11 @@ I hope thou rewardest persons of learning and humility, and skill in every kind 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न आयव्यय परिशीलनॆयल्लि नियुक्त सर्व गणक लेखकरू दिननित्यद आयव्ययवन्नु पूर्वाह्णदल्लिये निनगॆ वरदि माडुत्तारॆ ताने?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2081,6 +2393,11 @@ I hope thou rewardest persons of learning and humility, and skill in every kind 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अर्थशास्त्रदल्लि अनुभवहॊंदिद्द निन्न हितकामि, अनुप्रिय अधिकारिगळन्नु, मॊदलु यावुदे तरहद तप्पु इल्लदिद्दरू तॆगॆदुहाकिल्ल तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिदर्थेषु सम्प्रौढान् हितकामाननुप्रियान् ।  
@@ -2104,6 +2421,11 @@ I hope thou rewardest persons of learning and humility, and skill in every kind 
 <details><summary>Ganguli</summary>
 
 Dost thou support, O bull in the Bharata race, the wives and children of men that have given their lives for thee and have been distressed on thy account?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! उत्तम, मध्यम मत्तु अधम पुरुषरन्नु तिळिदु नीनु अवरिगॆ अनुरूप कॆलसगळल्लि नियोजिसुत्तीयॆ तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2136,6 +2458,11 @@ Dost thou support, O bull in the Bharata race, the wives and children of men tha
 Cherishest thou, O son of Pritha, with paternal affection the foe that hath been weakened, or him also that hath sought thy shelter, having been vanquished in battle?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! हणदासॆयिरुववरन्नू, कळ्ळरन्नू, वैरिगळन्नू मत्तु व्यवहारदल्लि अनुभवविल्लदवरन्नू अधिकारस्थानदल्लि इट्टुकॊंडिल्ल तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिन्न लुब्धाश्चौरा वा वैरिणो वा विशाम्पते।  
@@ -2166,6 +2493,11 @@ Cherishest thou, O son of Pritha, with paternal affection the foe that hath been
 O lord of Earth, art thou equal unto all men, and can every one approach thee without fear, as if thou wert their mother and father? And O bull of the Bharata race, marchest thou, without loss of time, and reflecting well upon three kinds of forces, against thy foe when thou hearest that he is in distress? O subjugator of all foes beginnest thou thy march when the time cometh, having taken into consideration all the omens you might see, the resolutions thou hast made, and that the ultimate victory depends upon the twelve mandalas (such as reserves, ambuscades, &c, and payment of pay to the troops in advance)?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोभिगळिंदलू, कळ्ळरिंदलू, कुमाररिंदलू, स्त्रीबलदिंदलू अथवा निन्निंदलू राष्ट्रवु पीडॆगॊळगागिल्ल तानॆ? कृषिकरु संतुष्टरागिद्दारॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिन्न चौरैर्लुब्धैर्वा कुमारैः स्त्रीबलेन वा।  
@@ -2190,6 +2522,11 @@ O lord of Earth, art thou equal unto all men, and can every one approach thee wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न राष्ट्रदल्लि ऎल्ला कडॆ तुंबिद दॊद्द दॊड्ड कॆरॆगळन्नु निर्मिसिद्दीयॆ ताने? कृषियु दैव तरुव मळॆय मेलॆ मात्र अवलंबितवागिल्ल तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2224,6 +2561,11 @@ O lord of Earth, art thou equal unto all men, and can every one approach thee wi
 <details><summary>Ganguli</summary>
 
 And, O persecutor of all foes, givest thou gems and jewels, unto the principal officers of enemy, as they deserve, without thy enemy's knowledge?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृषिकर बीजधान्य अथवा आहार धान्यगळु कडिमॆयादरॆ, अवरिगॆ नूरक्कॆ ऒंदरंतॆ मासिकवृद्धियन्नु पडॆदुकॊंडु सालवन्नु कॊडुत्तीयॆ ताने?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2269,6 +2611,11 @@ O son of Pritha, seekest thou to conquer thy incensed foes that are slaves to th
 Before thou marchest out against thy foes, dost thou properly employ the four arts of reconciliation, gift (of wealth) producing disunion, and application of force? O monarch, goest thou out against thy enemies, having first strengthened thy own kingdom? And having gone out against them, exertest thou to the utmost to obtain victory over them? And having conquered them, seekest thou to protect them with care? Are thy army consisting of four kinds of forces, viz., the regular troops, the allies, the mercenaries, and the irregulars, each furnished with the eight ingredients, viz., cars, elephants, horses, offices, infantry, camp-followers, spies possessing a thorough knowledge of the country, and ensigns led out against thy enemies after having been well trained by superior officers? O oppressor of all foes, O great king, I hope thou slayest thy foes without regarding their seasons of reaping and of famine?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! नंबिकॆगॆ अर्ह साधु जनरु निन्न मुख्य इलाखॆगळन्नु नोडिकॊळ्ळुत्तिरुवरु तानॆ? एकॆंदरॆ मुख्य इलाखॆगळु सरियागि नडॆदरॆ मात्र लोकवु सुख मत्तु अभिवृद्धियन्नु हॊंदुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् स्वनुष्ठिता तात वार्ता ते साधुभिर्जनैः।  
@@ -2306,6 +2653,13 @@ O king, I hope thy servants and agents in thy own kingdom and in the kingdoms of
 I hope, O monarch, thou protectest first thyself from thy domestic and public servants, then from those servants of thy relatives and from one another. Do thy servants, O king, ever speak to thee in the forenoon regarding thy extravagant expenditure in respect of thy drinks, sports, and women? Is thy expenditure always covered by a fourth, a third or a half of thy income? Cherishest thou always, with food and wealth, relatives, superiors, merchants, the aged, and other proteges, and the distressed? Do the accountants and clerks employed by thee in looking after thy income and expenditure, always appraise thee every day in the forenoon of thy income and expenditure? Dismissest thou without fault servants accomplished in business and popular and devoted to thy welfare? O Bharata, dost thou employ superior, indifferent, and low men, after examining them well in offices they deserve? O monarch, employest thou in thy business persons that are thievish or open to temptation, or hostile, or minors? Persecutest thou thy kingdom by the help of thievish or covetous men, or minors, or women? Are the agriculturists in thy kingdom contented. Are large tanks and lakes constructed all over thy kingdom at proper distances, without agriculture being in thy realm entirely dependent on the showers of heaven? Are the agriculturists in thy kingdom wanting in either seed or food?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! निष्ठरू, प्राज्ञरू, न्यायपररू मत्तु निनगॆ विधेयरागिरुव ऐदु अधिकारिगळु[^bmr_02_005_5_7] निन्न नगरद प्रति ग्रामीण प्रदेशदल्लि इरुवरु तानॆ? इवरु ऒग्गट्टिनल्लि कॆलसमाडि क्षेम तरुत्तारॆ ताने?
+
+[^bmr_02_005_5_7]: ऐदु अधिकारिगळु प्रशास्ता (ग्रामरक्षक), समाहर्ता (व्यवसाय वाणिज्यगळ मेल्विचारणॆ), संविधाता (नियमगळन्नु जारिगॊळिसुव), लेखक (लॆक्कपत्रगळन्नु नोडिकॊळ्ळुववनु) मत्तु साक्षि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिच्छूराः कृतप्रज्ञाः पञ्च पञ्च स्वनुष्ठिताः।  
@@ -2339,6 +2693,13 @@ I hope, O monarch, thou protectest first thyself from thy domestic and public se
 <details><summary>Ganguli</summary>
 
 Grantest thou with kindness loans (of seed-grains) unto the tillers, taking only a fourth in excess of every measure by the hundred?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नगरगळ रक्षणॆगोस्कर ग्रामगळल्लियू नगरगळल्लिरुवंथॆ व्यवस्थॆमाडलागिदॆ तानॆ? ग्रामगळ रक्षॆगोस्कर ऎल्ल हळ्ळिगळल्लियू ग्रामगळल्लिरुव सौकर्यगळिवॆ तानॆ[^bmr_02_005_5_8]?
+
+[^bmr_02_005_5_8]: ग्रामगळल्लियू नगरगळल्लिरुव सौकर्यगळिवॆये? हळ्ळिगळु ग्रामगळागियू, ग्रामगळु पुरगळागियू, मत्तु पुरगळु नगरगळागियू अभिवृद्धि हॊंदुत्तिवॆये?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2376,6 +2737,11 @@ Grantest thou with kindness loans (of seed-grains) unto the tillers, taking only
 <details><summary>Ganguli</summary>
 
 O child, are the four professions of agriculture, trade, cattle-rearing, and lending at interest, carried on by honest men? Upon these O monarch, depends the happiness of thy people.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न देशदल्लि सैन्यवु सम मत्तु विषम प्रदेशगळल्लियू नगरगळल्लियू संचरिसि कळ्ळरन्नु हुडुकुत्तिरुत्तारॆ तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2422,6 +2788,11 @@ O child, are the four professions of agriculture, trade, cattle-rearing, and len
 O king, do the five brave and wise men, employed in the five offices of protecting the city, the citadel, the merchants, and the agriculturists, and punishing the criminals, always benefit thy kingdom by working in union with one another?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयरन्नु संतविसुत्तीयॆ मत्तु अवरनन्नु रक्षिसुत्तिरुवॆ तानॆ? आदरॆ अवर मेलॆ तुंबा नंबिकॆयन्निडुवुदिल्ल तानॆ? अवरॊंदिगॆ रहस्यविषयगळन्नु हेळिकॊळ्ळुवुदिल्ल तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् स्त्रियः सान्त्वयसि कच्चित्‌ ताश्च सुरक्षिताः।  
@@ -2452,6 +2823,11 @@ O king, do the five brave and wise men, employed in the five offices of protecti
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गूढचारर वरदियन्नु केळि माडबेकाद कार्यद कुरितु योचिसि, ऒळगिरुववरु यारॆंदु तिळिदु नंतर सुखवागि सुरक्षितवागि मलगुत्तीयॆ तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2484,6 +2860,11 @@ O king, do the five brave and wise men, employed in the five offices of protecti
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! रात्रिय मॊदलु ऎरडु यामगळल्लि निद्दॆ माडि कॊनॆय यामदल्लि ऎद्दु धर्मार्थ विषयगळ कुरितु चिंतिसुत्तीयॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिद् द्वौ प्रथमौ यामौ रात्रेः सुप्त्वा विशाम्पते।  
@@ -2514,6 +2895,11 @@ O king, do the five brave and wise men, employed in the five offices of protecti
 For the protection of thy city, have the villages been made like towns, and the hamlets and outskirts of villages like villages?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! सकालदल्लि ऎद्दु, नित्यविधिगळन्नु पूरैसि, समलंकृतनागि, कालज्ञ मंत्रिगळॊंदिगॆ पुरजनर दर्शन माडुत्तीयॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिदर्थयसे नित्यं मनुष्यान् समलंकृतः।  
@@ -2533,6 +2919,11 @@ For the protection of thy city, have the villages been made like towns, and the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! कॆंपु उडुगॆगळन्नु धरिसि कड्गगळन्नु हिडिदिरुव, अलंकृत अंगरक्षकरु सुत्तलू इद्दु यावागलू निन्नन्नु रक्षिसिरुत्तारॆ तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2562,6 +2953,11 @@ For the protection of thy city, have the villages been made like towns, and the 
 <details><summary>Ganguli</summary>
 
 Are all these entirely under thy supervision and sway?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! न्यायक्कॆ बंद विषयगळल्लि, शिक्षॆनीडबेकादवरिगॆ मत्तु गौरविसबेकादवरिगॆ, निनगिष्टवादवरागिद्दरू इष्टविल्लदवरागिद्दरू संपूर्णवागि परीक्षिसि यमनंतॆ वर्तिसुत्तीयॆ तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2594,6 +2990,11 @@ Are all these entirely under thy supervision and sway?
 Are thieves and robbers that sack thy town pursued by thy police over the even and uneven parts of thy kingdom? Consolest thou women and are they protected in thy realm? I hope thou placest not any confidence in them, nor divulgest any secret before any of them? O monarch, having heard of any danger and having reflected on it also, liest thou in the inner apartments enjoying every agreeable object?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! शारीरिक बाधॆगळन्नु औषध मत्तु पथ्यगळिंद मत्तु मानसिक बाधॆगळन्नु वृद्धर सेवॆ माडुवुदरिंद सदा होगलाडिसिकॊळ्ळुत्तीयॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिच्छारीरमाबाधमौषधैर्नियमेन वा ।  
@@ -2623,6 +3024,13 @@ Are thieves and robbers that sack thy town pursued by thy police over the even a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न शरीर हितवन्नु नोडिकॊळ्ळुव वैद्यरु अष्टांग[^bmr_02_005_5_9] चिकित्सॆयल्लि विशारदरु, स्नेहपररु मत्तु अनुरक्तरु तानॆ?
+
+[^bmr_02_005_5_9]: िदान, पूर्वलिंग, रूप, अपशय, संप्राप्ति, औषध, रोग, परिचारक - इवु अष्टांगगळु. नाडी, मल, मूत्र, जिह्वा, नेत्र, रूप, शब्ध, स्पर्ष इवू कूड अष्टांगगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2661,6 +3069,13 @@ Are thieves and robbers that sack thy town pursued by thy police over the even a
 Having slept during the second and the third divisions of the night, thinkest thou of religion and profit in the fourth division wakefully. O son of Pandu, rising from bed at the proper time and dressing thyself well, showest thou thyself to thy people, accompanied by ministers conversant with the auspiciousness or otherwise of moments?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! लोभदिंदलागली, मोहदिंदलागली, अभिमानदिंदागली नीनु निन्नल्लिगॆ बंदिरुव अर्थि-प्रत्यर्थिगळन्नु[^bmr_02_005_5_10] ऎंदू हिंदॆ कळुहिसुवुदिल्ल तानॆ?
+
+[^bmr_02_005_5_10]: व्याज्यवन्नु तॆगॆदुकॊंडु बंदिरुव वादि-प्रतिवादिगळु
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिन्न लोभान्मोहाद् वा मानाद् वापि विशाम्पते।  
@@ -2689,6 +3104,11 @@ Having slept during the second and the third divisions of the night, thinkest th
 <details><summary>Ganguli</summary>
 
 O represser of all foes, do men dressed in red and armed with swords and adorned with ornaments stand by thy side to protect thy person? O monarch! behavest thou like the god of justice himself unto those that deserve punishment and those that deserve worship, unto those that are dear to thee and those that thou likest not?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोभदिंदागली, मोहदिंदागली, गॊंदलदिंदागली, अथवा प्रीतियिंदागली निन्न आश्रितरागिरुव मनुष्यर जीवनवृत्तियन्नु निल्लिसुवुदिल्ल तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2722,6 +3142,11 @@ O represser of all foes, do men dressed in red and armed with swords and adorned
 O son of Pritha, seekest thou to cure bodily diseases by medicines and fasts, and mental illness with the advice of the aged?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नगरदल्लि वासिसुववर सहित निन्न राष्ट्रदल्लि वासिसिरुववरु शत्रुगळ प्रेरणॆयिंद निन्न विरुद्ध ऒट्टिगॆ प्रतिभटिसुत्तिल्ल तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् पौरा न सहिता ये च ते राष्ट्रवासिन।  
@@ -2753,6 +3178,11 @@ O son of Pritha, seekest thou to cure bodily diseases by medicines and fasts, an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! निन्न दुर्बलशत्रुवन्नु बलप्रयोगिसि नियंत्रणदल्लिट्टुकॊंडिद्दीयॆ तानॆ? मत्तु निनगिंथ हॆच्चु बलशालियागिरुववरन्नु परस्पर विचारविनिमयदिंद तॊंदरॆकॊडद हागॆ नोडिकॊळ्ळुत्तिद्दीयॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिन्न दुर्बलः शत्रुर्बलेन परिपीडितः।  
@@ -2781,6 +3211,11 @@ O son of Pritha, seekest thou to cure bodily diseases by medicines and fasts, an
 <details><summary>Ganguli</summary>
 
 I hope that the physicians engaged in looking after thy health are well conversant with the eight kinds of treatment and are all attached and devoted to thee. Happeneth it ever, O monarch, that from covetousness or folly or pride thou failest to decide between the plaintiff and the defendant who have come to thee? Deprivest thou, through covetousness or folly, of their pensions the proteges who have sought thy shelter from trustfulness or love? Do the people that inhabit thy realm, bought by thy foes, ever seek to raise disputes with thee, uniting themselves with one another? Are those amongst thy foes that are feeble always repressed by the help of troops that are strong, by the help of both counsels and troops? Are all the principal chieftains (of thy empire) all devoted to thee?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न अधीनदल्लिरुव भूमिपालरॆल्लरू निन्नल्लिये अनुरक्तरागिद्दारॆ तानॆ? मत्तु निनगागि प्राणवन्नु तॊरॆयलू सिद्धरिद्दारॆ तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2814,6 +3249,11 @@ I hope that the physicians engaged in looking after thy health are well conversa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु निन्न ऒळ्ळॆयदक्कागिये सर्व विध्यॆगळल्लि अवरिगिरुव गुणमट्टक्कनुगुणवागि ब्राह्मणरु मत्तु साधुगळन्नु गौरविसुत्तीयॆ तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2853,6 +3293,11 @@ Are they ready to lay down their lives for thy sake, commanded by thee? Dost tho
 Hast thou faith in the religion based on the three Vedas and practised by men who have gone before thee? Dost thou carefully follow the practices that were followed by them?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न पूर्वज जनरिंद आचरितगॊंड मूरुवेदगळे मूल धर्मदंतॆ नडॆदुकॊळ्ळुत्तिद्देयॆ मत्तु कर्मगळल्लि निरतनागिद्दीयॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिद् धर्मे त्रयीमूले पूर्वैराचरिते जनैः।  
@@ -2881,6 +3326,11 @@ Hast thou faith in the religion based on the three Vedas and practised by men wh
 <details><summary>Ganguli</summary>
 
 Are accomplished Brahmanas entertained in thy house and in thy presence with nutritive and excellent food, and do they also obtain pecuniary gifts at the conclusion of those feasts?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न मनॆयल्लि निन्न सम्मुखदल्लि गुणवंत द्विजरु दक्षिणॆगळन्नु पडॆदु स्वादयुक्त उत्तम ऊटवन्नु उण्णुत्तारॆ तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2913,6 +3363,11 @@ Are accomplished Brahmanas entertained in thy house and in thy presence with nut
 Dost thou, with passions under complete control and with singleness of mind, strive to perform the sacrifices called Vajapeya and Pundarika with their full complement of rites?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एकचित्तनागि आत्मवन्नु जयिसि, वाजपेय मत्तु पुंडरीक क्रतुगळन्नु संपूर्णवागि माडलु प्रयत्निसुत्तिरुवॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् क्रतूनेकचित्तो वाजपेयांश्च सर्वशः।  
@@ -2937,6 +3392,11 @@ Dost thou, with passions under complete control and with singleness of mind, str
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु ज्ञाति-बांधवरन्नु, गुरुगळन्नु, वृद्धरन्नु, देवतॆगळन्नु, तापसरन्नु, चैत्यगळन्नु, मंगळकर वृक्षगळन्नु, ब्राह्मणरन्नु नमस्करिसुत्तीयॆ तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2988,6 +3448,13 @@ Dost thou, with passions under complete control and with singleness of mind, str
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+[^bmr_02_005_5_11]अनघ! आयुस्सन्नू यशवन्नू वृद्धिसुव, धर्मकामार्थगळन्नु तोरिसुव इदरंतॆये बुद्धि मत्तु नडतॆगळिंद निन्न देशवन्नु आळुत्तिद्दीयॆ तानॆ?
+
+[^bmr_02_005_5_11]: भारतदर्शन संपुटदल्लि इन्नॊंदु श्लोकविदॆ: कश्चिच्छोको न मनुर्वा त्वया प्रोत्साद्यतेऽनघ । अपि मंगलहस्तश्च जनः पार्श्वे नु तिष्ठति ।। अर्थात् - अनघ! निष्कारणवाए नीनु यारिगू दुःख-कोपगळन्नु उंटुमाडुत्तिल्ल तानॆ? मत्तु मंगल वस्तुगळन्नु हिडिद जनरु निन्न पक्कदल्लि निंतिरुत्तारॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिदेषा च ते बुद्धिर्वृत्तिरेषा च तेऽनघ।  
@@ -3011,6 +3478,11 @@ Dost thou, with passions under complete control and with singleness of mind, str
 <details><summary>Ganguli</summary>
 
 Bowest thou unto thy relatives and superiors, the aged, the gods, the ascetics, the Brahmanas, and the tall trees (banian) in villages, that are of so much benefit to people? O sinless one, causest thou ever grief or anger in any one? Do priests capable of granting thee auspicious fruits ever stand by thy side? O sinless one, are thy inclinations and practices such as I have described them, and as always enhance the duration of life and spread one's renown and as always help the cause of religion, pleasure, and profit? He who conducteth himself according to this way, never findeth his kingdom distressed or afflicted; and that monarch, subjugating the whole earth, enjoyeth a high degree of felicity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति बुद्धियुक्तनागि नडॆदुकॊळ्ळुववन राष्ट्रवु नाशवागुवुदिल्ल मत्तु अंथह राजनु महियन्नु गॆद्दु अत्यंत सुखवन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3053,6 +3525,11 @@ And, O bull among men, I hope thy ministers never from covetousness set free a r
 "Vaisampayana continued,--After the Rishi had finished, Yudhishthira asked,--"How, O Rishi, do the Vedas, wealth, wife, and knowledge of the Sastras bear fruit?"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आर्य विशुद्धात्मर मेलॆ कळ्ळतनद अपवादन्नु हॊरिसि लोभदिंदलो मंदबुद्धियिंदलो वधॆयागद हागॆ नोडिकॊळ्ळुत्तीयॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिदार्यो विशुद्धात्मा क्षारितश्चौरकर्मणि ।  
@@ -3083,6 +3560,11 @@ And, O bull among men, I hope thy ministers never from covetousness set free a r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नरर्षभ! प्रश्नॆगळिगॊळगागि, अवनन्नु सलकरणॆगळॊडनॆ नोडिदवर साक्षिय प्रकार सॆरॆहिडिदु बंधनदल्लिट्ट अपराधियु लंचद कारणदिंद बिडुगडॆ हॊंदबहुदे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुष्टो गृहीतस्तत्कारी तज्ज्ञैर्दृष्टः सकारणः।  
@@ -3112,6 +3594,11 @@ And, O bull among men, I hope thy ministers never from covetousness set free a r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! ऒंदुवेळॆ धनिक मत्तु बडवन मध्यॆ जगळ बंदाग निन्न अमात्यरु लंचवन्नु तॆगॆदुकॊंडु सुळ्ळु निर्धारगळन्नु नीडुत्तारॆये?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3147,6 +3634,11 @@ And, O bull among men, I hope thy ministers never from covetousness set free a r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नास्तिक्य (देवरल्लि नंबिकॆयन्निडदिरुवुदु), अनृत (सुळ्ळु हेळुवुदु), क्रोध (सिट्टु), प्रमाद (अजागरूकतॆ), दीर्घसूत्रतॆ (सुत्तुबळसि योजिसुवुदु, कॆलस माडुवुदु), ज्ञानवन्नु काणदिरुवुदु (विवेकतॆयन्नु अलक्षिसुवुदु), आलस्य (सोमारितन), क्षिप्तचित्ततॆ (सदा मरॆयुविकॆ), ऒब्बनिंदले सलहॆ सूचनॆगळन्नु स्वीकरिसुवुदु, अभिवृद्धि योजनॆगळ कुरितु अवुगळ बग्गॆ तिळियदिद्दवरिंद सलहॆ सूचनॆगळन्नु पडॆयुवुदु, निर्धरिसिद कार्यगळन्नु तडवागि आरंभिसुवुदु, मंत्रालोचनॆगळन्नु गौप्यवागि इडदे इरुवुदु, मंगलकार्यगळन्नु कैगॊळ्ळदे इरुवुदु, मत्तु सुखभोगगळल्लिये तॊडगिरुवुदु इवे हदिनाल्जु राजदोषगळन्नु नीनु वर्जिसिद्दीयॆ ताने?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3191,6 +3683,11 @@ _युधिष्ठिर!_  तुम नास्तिकता, झूठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वेदगळु सफलवागिवॆये? धनवु सफलवागिदॆये? हॆंडतियरु सफलवागिद्दारॆये? मत्तु कलितिद्दिदु सफलवागिदॆये?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् ते सफला वेदाः कच्चित् ते सफलं धनम्।  
@@ -3222,6 +3719,11 @@ _युधिष्ठिर!_  तुम नास्तिकता, झूठ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “वेदगळु हेगॆ सफलवागुत्तवॆ? धनवु हेगॆ सफलवागुत्तदॆ? पत्नियरु हेगॆ सफलवागुत्तारॆ? मत्तु कलितिद्दिदु हेगॆ सफलवागुत्तदॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं वै सफला वेदाः कथं वै सफलं धनम्।  
@@ -3252,6 +3754,11 @@ _युधिष्ठिरने पूछा—_ देवर्षे! व�
 "The Rishi answered,--"The Vedas are said to bear fruit when he that hath studied them performeth the Agnihotra and other sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “वेदगळु अग्निहोत्रदल्लि फलवन्नु नीडुत्तवॆ. धनवु भोग मत्तु दानगळल्लि सफलवागुत्तदॆ. पत्नियरु रतिक्रीडॆयल्लि मत्तु संतानदल्लि फलवन्नु नीडुत्तारॆ. मत्तु कलितिद्दिदु शील मत्तु नडवळिकॆयल्लि सफलवागुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निहोत्रफला वेदा दत्तभुक्तफलं धनम्।  
@@ -3276,6 +3783,11 @@ _नारदजीने कहा—_ राजन्! वेदोंकी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आ सुमहातप नारदनु ई रीति हेळिद नंतर अरिंदम धर्मात्म युधिष्ठिरनन्नु केळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3307,6 +3819,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “तॆरिगॆय अधिकारिगळु दूरदेशगळिंद लाभगळिसलॆंदु बंदिरुव वर्तकरिंद यथोक्त शुल्कवन्नु तॆगॆदुकॊळ्ळुत्तारॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिदभ्यागता दूराद् वणिजो लाभकारणात्।  
@@ -3335,6 +3852,11 @@ _नारदजीने पूछा—_ राजन्! कर वसूल�
 <details><summary>Ganguli</summary>
 
 Wealth is said to bear fruit when he that hath it enjoyeth it himself and giveth it away in charity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! तम्म द्रव्यगळन्नु तंद अवरन्नु निन्न राष्ट्रद नगरगळल्लि मोसमाडदे वंचनॆ माडदे गौरवदिंद काणुत्तारॆ तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3366,6 +3888,11 @@ Wealth is said to bear fruit when he that hath it enjoyeth it himself and giveth
 <details><summary>Ganguli</summary>
 
 A wife is said to bear fruit when she is useful and when she beareth children.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! अर्थविद, धर्मानुदर्शिगळाद वृद्धरिंद नीनु नित्यवू धर्मार्थसहित मातुगळन्नु केळुत्तिरुत्तीयॆ तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3400,6 +3927,11 @@ Knowledge of the Sastras is said to bear fruit when it resulteth in humility and
 "Vaisampayana continued,--The great ascetic Narada, having answered Yudhishthira thus, again asked that just ruler,-"Do the officers of thy government, O king, that are paid from the taxes levied on the community, take only their just dues from the merchants that come to thy territories from distant lands impelled by the desire of gain? Are the merchants, O king, treated with consideration in thy capital and kingdom, capable of bringing their goods thither without being deceived by the false pretexts of (both the buyers and the officers of government)?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुग्गिय कालदल्लि, गोवुगळु करुहाकुव कालदल्लि, मरगळु हूबिडुव मत्तु हण्णुगळन्नु पडॆयुव कालदल्लि धर्मार्थ वृद्धिगोस्कर द्विजरिगॆ जेनु मत्तु तुप्पगळ दान माडुत्तीयॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चित् ते कृषितन्त्रेषु गोषु पुष्पफलेषु च।  
@@ -3430,6 +3962,11 @@ Knowledge of the Sastras is said to bear fruit when it resulteth in humility and
 Listenest thou always, O monarch, to the words, fraught with instructions in religion and wealth, of old men acquainted with economic doctrines? Are gifts of honey and clarified butter made to the Brahmanas intended for the increase of agricultural produce, of kine, of fruits and flowers, and for the sake of virtue?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु यावागलू ऎल्ल शिल्पिगळिगू नाल्कुतिंगळ मुंगड द्रव्योपकरणगळन्नु कॊडुत्तीयॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रव्योपकरणं किंचित् सर्वदा सर्वशिल्पिनाम्।  
@@ -3454,6 +3991,11 @@ Listenest thou always, O monarch, to the words, fraught with instructions in rel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! कार्य मत्तु कर्ताररन्नु गुरुतिसि, प्रशंसिसि, सात्विकर मध्यॆ पूजिसि सत्करिसुत्तीयॆ तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3483,6 +4025,11 @@ Listenest thou always, O monarch, to the words, fraught with instructions in rel
 <details><summary>Ganguli</summary>
 
 Givest thou always, O king, regularly unto all the artisans and artists employed by thee the materials of their works and their wages for periods not more than four months?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! विभो! सर्व सूत्रगळन्नु-हस्तिसूत्र, अश्वसूत्र, रथ सूत्रगळन्नु पडॆदिद्दीयॆ तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3520,6 +4067,11 @@ Givest thou always, O king, regularly unto all the artisans and artists employed
 Examinest thou the works executed by those that are employed by thee, and applaudest thou them before good men, and rewardest thou them, having shewn them proper respect? O bull of the Bharata race, followest thou the aphorisms (of the sage) in respect of every concern particularly those relating to elephants, horses, and cars? O bull of the Bharata race, are the aphorisms relating to the science of arms, as also those that relate to the practice of engines in warfare--so useful to towns and fortified places, studied in thy court? O sinless one, art thou acquainted with all mysterious incantations, and with the secrets of poisons destructive of all foes?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! निन्न मनॆयल्लि धनुर्वेद सूत्र, नगर निर्माण यंत्र सूत्रगळ अध्ययनवु सदा नडॆयुत्तदॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिदभ्यस्यते सम्यग् गृहे ते भरतर्षभ।  
@@ -3548,6 +4100,11 @@ Examinest thou the works executed by those that are employed by thee, and applau
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! निनगॆ शत्रुगळन्नु नाशपडिसबल्ल सर्व अस्त्रगळ, ब्रह्मदंडद मत्तु विषयोग प्रयोगगळॆल्लवू तिळिदिदॆ तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3579,6 +4136,11 @@ Examinest thou the works executed by those that are employed by thee, and applau
 Protectest thou thy kingdom from the fear of fire, of snakes and other animals destructive of life, of disease, and Rakshasas?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु निन्न राष्ट्रवन्नु अग्निभय, सर्प भय, व्यालभय, रोगभय मत्तु राक्षसभयगळिंद रक्षिसुत्तिद्दीयॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच्चिदग्निभयाच्चैव सर्वं व्यालभयात् तथा।  
@@ -3607,6 +4169,11 @@ Protectest thou thy kingdom from the fear of fire, of snakes and other animals d
 <details><summary>Ganguli</summary>
 
 As acquainted thou art with every duty, cherishest thou like a father, the blind, the dumb, the lame, the deformed, the friendless, and ascetics that have no homes. Hast thou banished these six evils, O monarch, viz., sleep, idleness, fear, anger, weakness of mind, and procrastination?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मज्ञ! अंधरन्नू, मूकरन्नू, कुंटरन्नू, विकलांगरन्नू, अनाथरन्नू, परिव्राजकरन्नू तंदॆयोपादियल्लि परिरक्षिसुत्तिरुव तानॆ?””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3666,6 +4233,13 @@ As acquainted thou art with every duty, cherishest thou like a father, the blind
 And gratified with everything he heard, the monarch said unto Narada of celestial form,--"I shall do all that thou hast directed, for my knowledge hath expanded under thy advice!' Having said this the king acted conformably to that advice, and gained in time the whole Earth bounded by her belt of seas. Narada again spoke, saying,--"That king who is thus employed in the protection of four orders, Brahmanas, Kshatriyas, Vaishyas, and Sudras, passeth his days here happily and attaineth hereafter to the region of Sakra (heaven).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आ महात्म ब्राह्मणसत्तमन मातुगळन्नु केळि संतोषगॊंड कुरुवृषभ राजनु आ देवरूपि नारदन पादगळिगॆ अभिवंदिसि नमस्करिसि हेळिदनु: [^bmr_02_005_5_12]
+
+[^bmr_02_005_5_12]: इदक्कू मॊदलु इन्नू ऒंदु श्लोकवु भारतदर्शन संपुटदल्लिदॆ - षडनर्था महाराज कच्चित्ते पृष्ठतः कृताः । निद्रालस्यं भयं क्रोधोऽमार्दवं दीर्घसूत्रता ।। अर्थात् - महाराज! अतिनिद्रॆ, सोमारितन, भय, कोप, कठोरतॆ, मत्तु कार्यगळन्नु निधानवागि माडुवुदु - ई अनर्थकारि आरु दोषगळन्नु दूरविट्टिरुवॆ तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कुरूणामृषभो महात्मा  
@@ -3694,6 +4268,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नन्न प्रज्ञॆयन्नु इन्नू वृद्धिगॊळिसिद नीनु हेळिद मातुगळंतॆये नडॆदुकॊळ्ळुत्तेनॆ.” आ राजनु हागॆ हेळिदुदल्लदे अदरंतॆये माडि सागरदिंद आवृत महियन्नु पडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3727,6 +4306,11 @@ _युधिष्ठिर बोले—_ देवर्षे! आपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “ई रीतियल्लि याव राजनु नडॆदुकॊळ्ळुत्तानो अवनु चातुर्वर्ण्यदवरन्नु रक्षिसि, ई भूमियल्लि सुखी जीवनवन्नु पडॆदु शक्रन लोकवन्नु हॊंदुत्तानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं यो वर्तते राजा चातुर्वर्ण्यस्य रक्षणे।  
@@ -3736,6 +4320,12 @@ _युधिष्ठिर बोले—_ देवर्षे! आपन�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _नारदजीने कहा—_ जो राजा इस प्रकार चारों वर्णों (और वर्णाश्रमधर्म)-की रक्षामें संलग्न रहता है, वह इस लोकमें अत्यन्त सुखपूर्वक विहार करके अन्तमें देवराज इन्द्रके लोकमें जाता है॥१२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+श्री महाभारते सभापर्वणि सभापर्वणि नारदप्रश्नमुखेन राजधर्मानुशासने पंचमोऽध्यायः।।  
+इदु श्रीमहाभारतदल्लि सभापर्वदल्लि सभापर्वदल्लि नारदनिंद प्रश्नॆगळ मूलक राजधर्मद कुरितु उपदेश ऎन्नुव ऐदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

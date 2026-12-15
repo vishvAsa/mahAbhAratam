@@ -14,6 +14,11 @@ title_full = "136 यवक्रीतका रैभ्यमुनिकी 
 
 यवक्रीतका रैभ्यमुनिकी पुत्रवधूके साथ व्यभिचार और रैभ्यमुनिके क्रोधसे उत्पन्न राक्षसके द्वारा उसकी मृत्यु
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+यवक्रियु रैभ्यन सॊसॆयन्नु बलात्कारवागि कूडिदुदु (1-6). कुपितनाद रैभ्यनु तन्न सॊसॆयंतिरुव नारियोर्वळन्नु मत्तु राक्षसनोर्वनन्नु सृष्टिसि यवक्रिय वधॆयन्नु आज्ञापिसुवुदु (7-12). सृष्टिसिद राक्षसनु यवक्रियन्नु कॊल्लुवुदु (12-19). सृष्टिसिद नारियॊंदिगॆ रैभ्यनु वासिसुवुदु (20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "136 यवक्रीतका रैभ्यमुनिकी 
 <details><summary>Ganguli</summary>
 
 "Lomasa said, 'One day in the month of Chaitra, while fearlessly wandering at large, Yavakri approached the hermitage of Raivya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “हीगॆये अलॆदाडुत्तिरुवाग यावुदक्कू हॆदरद यवक्रियु माधव मासदल्लि रैभ्यन आश्रमद कडॆ नडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! उ�
 And O son of Bharata, in that beautiful hermitage, adorned with trees bearing blossoms, he happened to behold the daughter-in-law of Raivya, sauntering about like a Kinnara woman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! हूतुंबित मरगळिंद अलंकरिसल्पट्ट आ पुण्य आश्रमदल्लि अवनु किन्नरियंतॆ ओडाडुत्तिद्द अवन सॊसॆयन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ददर्शाश्रमे रम्ये पुष्पितद्रुमभूषिते।  
@@ -87,6 +102,11 @@ And O son of Bharata, in that beautiful hermitage, adorned with trees bearing bl
 <details><summary>Ganguli</summary>
 
 And having lost his senses through passion, Yavakri shamelessly spake unto the bashful maiden, saying, 'Be thou attached unto me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग कामदिंद तन्न मनस्सन्ने कळॆदुकॊंड यवक्रियु निर्लज्जनागि लज्जॆगॊंड अवळिगॆ “नन्नॊट्टिगॆ मलगु!” ऎंदु केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -119,6 +139,11 @@ And having lost his senses through passion, Yavakri shamelessly spake unto the b
 Thereupon, knowing his nature, and afraid of a curse, as well as thinking of Raivya's power, she went unto him saying, 'I agree.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन गुणवन्नु अरित मत्तु अवन शापक्कॆ हॆदरिद मत्तु रैभ्यन तेजस्सन्नु तिळिदिद्द अवळु हागॆये आगलि ऎंदु होदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तस्य शीलमाज्ञाय तस्माच्छापाच्च बिभ्यती।  
@@ -142,6 +167,11 @@ Thereupon, knowing his nature, and afraid of a curse, as well as thinking of Rai
 <details><summary>Ganguli</summary>
 
 Then, O son of Bharata, taking him in private, she kept him chained.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आग अवनु एकांतक्कॆ करॆदॊय्दु बलात्कारदिंद संभोगिसिदनु. अनंतर अरिंदम रैभ्यनु तन्न आश्रमक्कॆ हिंदिरुगिदनु. युधिष्ठिर! आर्तळागि अळुत्तिरुव परावसुविन हॆंडति मत्तु तन्न सॊसॆयन्नु नोडि अवनु मृदुवाद मातुगळिंद अवळन्नु संतविसि केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -176,6 +206,11 @@ Then, O son of Bharata, taking him in private, she kept him chained.
 O conqueror of foes, returning to his hermitage, Raivya found his daughter-in-law, Paravasu's wife, in tears. O Yudhishthira, thereat consoling her with soft words, he enquired of her as to the cause of her grief. Thereupon, the beautiful damsel told him all that Yavakri had said unto her, and what she also had cleverly said unto him. Hearing of this gross misbehaviour of Yavakri, the mind of the sage flamed up, and he waxed exceedingly wroth. And being thus seized with passion, the great sage of a highly irascible temper, tore off a matted lock of his hair, and with holy mantras, offered it as a sacrifice on the sacred fire. At this, there sprang out of it a female exactly resembling his daughter-in-law.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ शुभॆयु अवनिगॆ - यवक्रियु मातनाडिदुदन्नु मत्तु साकष्टु विचारमाडि तानु यवक्रिगॆ कॊट्ट उत्तर - ऎल्लवन्नू वरदिमाडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुदतीं च स्नुषां दृष्ट्वा भार्यामार्तां परावसोः।  
@@ -203,6 +238,11 @@ O conqueror of foes, returning to his hermitage, Raivya found his daughter-in-la
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यवक्रिय विचेष्टॆयन्नु केळिद रैभ्यनु तन्न चेतस्से सुडुत्तिरुवंतॆ महा कोपिष्टनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृण्वानस्यैव रैभ्यस्य यवक्रीत विचेष्टितम्।  
@@ -228,6 +268,11 @@ O conqueror of foes, returning to his hermitage, Raivya found his daughter-in-la
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ भृषकोपन तपस्वियु कोपाविष्टनागि तन्न तलॆय ऒंदु कूदलन्नु कित्तु सुसंस्कृतवाद अग्नियल्लि आहुतियन्नागित्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +308,11 @@ O conqueror of foes, returning to his hermitage, Raivya found his daughter-in-la
 <details><summary>Ganguli</summary>
 
 And then he plucked another matted lock of his hair, and again offered it as a sacrifice into the fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अल्लिंद रूपदल्लि तन्न सॊसॆयंतदे रूपवन्नुळ्ळ नारियु मेलॆद्दळु. आग अवनु तन्न तलॆयिंद पुनः इन्नॊंदु कूदलन्नु कित्तु अग्नियल्लि हाकलु अल्लिंद भयंकरनागि काणुत्तिद्द घोर कण्णुगळुळ्ळ राक्षसनु मेलॆ बंदनु. अवरिब्बरू रैभ्यनल्लि नावु याव कार्यवन्नु माडबेकु ऎंदु केळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -327,6 +377,11 @@ And then he plucked another matted lock of his hair, and again offered it as a s
 Thereupon sprang out of it a demon, terrible to behold, and having fierce eyes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरिगॆ कृद्धनाद ऋषियु “यवक्रियन्नु कॊल्लि!” ऎंदु हेळिदनु. “हागॆये आगलि!” ऎंदु अवरीर्वरु यवक्रियन्नु कॊल्ललु होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावब्रवीदृषिः क्रुद्धो यवक्रीर्वध्यतामिति ।  
@@ -350,6 +405,11 @@ Thereupon sprang out of it a demon, terrible to behold, and having fierce eyes.
 <details><summary>Ganguli</summary>
 
 Then those, two spake unto Raivya, saying, 'What shall we do?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आग आ महात्मनु सृष्टिसिद अवळु यवक्रियन्नु समीपिसि, मोहिसि, अवन कमंडलन्नु अपहरिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -377,6 +437,11 @@ Then those, two spake unto Raivya, saying, 'What shall we do?'
 Thereat, the angry sage said unto them, 'Go and kill Yavakri.' Then saying, 'We shall do (as thou biddest)'--they two went away with the intention of slaying Yavakri. And with her charms, the female whom the large-hearted sage had created, robbed Yavakri of his sacred water-pot.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न कमंडलुवन्नु कळॆदुकॊंड यवक्रियु मलिननादाग आ राक्षसनु मेलित्तिद शूलदिंद अवन मेलॆ धाळिमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उच्छिष्टं तु यवक्रीतमपकृष्टकमण्डलुम् ।  
@@ -400,6 +465,11 @@ Thereat, the angry sage said unto them, 'Go and kill Yavakri.' Then saying, 'We 
 <details><summary>Ganguli</summary>
 
 Then with his uplifted spear the demon flew at Yavakri, when he had been deprived of his water-pot and rendered unclean.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॊल्लुव आसॆयिंद शूलवन्नु हिडिदु तन्न मेलॆगिरुदुदन्नु नोडिद यवक्रियु तक्षणवे ऎद्दु सरोवरद कडॆगॆ ओडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -433,6 +503,11 @@ Then with his uplifted spear the demon flew at Yavakri, when he had been deprive
 And seeing the demon approach with uplifted spear for the purpose of slaying him, Yavakri rose up all on a sudden and fled towards a tank.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सरोवरदल्लि नीरिल्लदिरुवुदन्नु कंडु यवक्रियु पुनः अवसरदल्लि नदियकडॆ होदनु. आदरॆ ऎल्ल नदिगळू बत्तिहोगिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जलहीनं सरो दृष्ट्वा यवक्रीस्त्वरितः पुनः।  
@@ -452,6 +527,11 @@ And seeing the demon approach with uplifted spear for the purpose of slaying him
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शूलवन्नु हिडिद आ घोर राक्षसनु बॆन्नत्ति बरुत्तिरलु भयभीतनागि अवनु तन्न तंदॆय अग्निहोत्रद बळि ओडि बंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -487,6 +567,11 @@ And seeing the demon approach with uplifted spear for the purpose of slaying him
 <details><summary>Ganguli</summary>
 
 But finding it devoid of water, he hurried towards all the rivers. But they too were all dried up.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! आदरॆ अवनु प्रवेशिसुत्तिरुवाग कावलुगारनागिद्द कुरुड शूद्रनु अवनन्नु बलवंतवागि बागिलल्लिये तडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -525,6 +610,11 @@ But finding it devoid of water, he hurried towards all the rivers. But they too 
 And being obstructed again and again by the fierce demon, holding the spear, Yavakri in fright attempted to enter into the Agnihotra room of his father. But there, O king, he was repulsed by a blind Sudra warder, and he remained at the door, grasped by the man. And, finding Yavakri thus grasped by the Sudra, the demon hurled his spear at him, and thereupon he fell down dead, pierced in the heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शूद्रनु अवनन्नु तडॆहिडिदिरलु आ राक्षसनु यवक्रियन्नु शूलदिंद हॊडॆदनु मत्तु अवनु हृदय सीळि कॆळगॆ बिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निगृहीतं तु शूद्रेण यवक्रीतं स राक्षसः।  
@@ -550,6 +640,11 @@ And being obstructed again and again by the fierce demon, holding the spear, Yav
 After slaying Yavakri, the demon went back to Raivya, and with the permission of that sage, began to live with the female."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यवक्रियन्नु कॊंदु आ राक्षसनादरो रैभ्यनल्लिगॆ मरळिदनु. रैभ्यनु अवनिगॆ होगलु अनुमतियन्नित्तनु. आदरॆ आ नारियॊडनॆ इरतॊडगिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यवक्रीतं स हत्वा तु राक्षसो रैभ्यमागमत्।  
@@ -559,6 +654,11 @@ After slaying Yavakri, the demon went back to Raivya, and with the permission of
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार यवक्रीतको मारकर राक्षस रैभ्यके पास लौट आया और उनकी आज्ञा ले उस कृत्यास्वरूपा रमणीके साथ उनकी सेवामें रहने लगा॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि यवक्रीतोपख्यानदल्लि नूरामूवत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

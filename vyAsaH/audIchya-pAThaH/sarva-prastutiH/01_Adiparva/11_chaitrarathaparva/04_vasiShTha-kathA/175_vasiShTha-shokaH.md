@@ -26,6 +26,11 @@ title_full = "175 शक्तिके शापसे कल्माषपा
 
 शक्तिके शापसे कल्माषपादका राक्षस होना, विश्वामित्रकी प्रेरणासे राक्षसद्वारा वसिष्ठके पुत्रोंका भक्षण और वसिष्ठका शोक
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+इक्ष्वाकु वंशज कल्माषपादनु बेटॆयाडलु होदाग दारियल्लि वसिष्ठन मग शक्तियन्नु ऎदुरादुदु (1-4). मॊदलु यारु दारि बिडबेकॆंदु वादिसि, दारिबिडदिद्द शक्तिगॆ सिट्टिनिंद बारिकोलिनिंद हॊडॆयलु नरभक्षकनागॆंदु शक्तियु राजनिगॆ शपिसिदुदु (5-10). विश्वामित्रन आदेशदिंद राक्षसनोर्वनु कल्माषपादनन्नु आवेशगॊंडिदुदु; ब्राह्मणनिगॆ नरमांसवन्नु नीडि अवनिंदलू राजनु नरभक्षकनागुवंतॆ शापवन्नु पडॆयुवुदु (11-33). कल्माषपादनु शक्तियन्नु, वसिष्ठन इतर नूरु मक्कळन्नू विश्वामित्रन आदेशदंतॆ भक्षिसिदुदु (34-38). पुत्रशोकदिंद क्षमावंत वसिष्ठनु आत्महत्यॆयन्नु माडिकॊळ्ळलु प्रयत्निसि असफलनागुवुदु (39-45).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -46,6 +51,11 @@ title_full = "175 शक्तिके शापसे कल्माषपा
 (Chaitraratha Parva continued)
 
 "The Gandharva continued, 'There was, O Partha, a king in this world, named Kalmashapada, who was of the race of Ikshvaku and was unequalled on earth for prowess.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंधर्वनु हेळिदनु: “पार्थ! ई लोकदल्लि कल्माषपादनॆंब राजनिद्दनु. इक्ष्वाकु वंशजनाद अवन तेजस्सिगॆ सदृशरादवरु भुवियल्लिये यारू इरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ _गन्धर्व कहता है—_ अर्जुन! इक्ष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ आ राजनु बेटॆयाडलु पुरदिंद हॊरगॆ होगिद्दनु. आ रिपुमर्दननु जिंकॆ मत्तु हंदिगळन्नु हॊडॆयुत्ता तिरुगुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -131,6 +146,11 @@ One day the king went from his capital into the woods for purposes of hunting, a
 "The great Viswamitra, endued with energy, had, a little while ago, desired to make that monarch his disciple.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तृषार्तनू क्षुधार्तनू आद आ राजनु ऒंदु चिक्क दारियल्लि महात्म मुनिसत्तम वासिष्ठनन्नु ऎदुरादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकामयत् तं याज्यार्थे विश्वामित्रः प्रतापवान्।  
@@ -165,6 +185,11 @@ One day the king went from his capital into the woods for purposes of hunting, a
 As the monarch, afflicted with hunger and thirst, was proceeding through the woods, he came across that best of Rishis, the illustrious son of Vasishtha, coming along the same path. The king ever victorious in battle saw that Muni bearing the name of Saktri, that illustrious propagator of Vasishtha's race, the eldest of the high-souled Vasishtha's hundred sons, coming along from opposite direction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महाभाग, वसिष्ठकुलनंदनन हॆसरु शक्ति ऎंदित्तु. अवनु महात्म वसिष्ठन नूरु पुत्ररल्लि ज्येष्ठ पुत्रनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्तिं नाम महाभागं वसिष्ठकुलवर्धनम्।  
@@ -184,6 +209,11 @@ As the monarch, afflicted with hunger and thirst, was proceeding through the woo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“इदु नम्म दारि. इदन्नु बिट्टु होगु!” ऎंदु पार्थिवनु हेळिदनु. आग ऋषियु श्लाघनीय सांत्वनद मातुगळन्नाडिदनु. तन्न धर्मपथदल्लि निंतिद्द ऋषियु दारियन्नु बिडलिल्ल. मुनिय मेलिन कोपदिंद मत्तु तन्न मानदिंद राजनू कूड दारियन्नु बिडलिल्ल. दारियन्नु कॊडदे इद्द आ ऋषिगॆ नृपसत्तमनु तन्न बारिकोलिनिंद मोहित राक्षसनंतॆ आ मुनिगॆ हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -303,6 +333,11 @@ As the monarch, afflicted with hunger and thirst, was proceeding through the woo
 The king, beholding him said, 'Stand out of our way.' The Rishi, addressing the monarch in a conciliatory manner, said unto him sweetly, 'O king, this is my way. This is the eternal rule of morality indicated in every treatise on duty and religion, viz., that a king should ever make way for Brahmanas.' Thus did they address each other respecting their right of way. 'Stand aside, stand aside', were the words they said unto each other. The Rishi, who was in the right, did not yield, nor did the king yield to him from pride and anger.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बारिकोलिन हॊडॆततिंद मुनिसत्तम वासिष्ठनु क्रोध मूर्छितनागि आ नृपसत्तमनिगॆ शपिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कशाप्रहाराभिहतस्ततः स मुनिसत्तमः ।  
@@ -328,6 +363,13 @@ The king, beholding him said, 'Stand out of our way.' The Rishi, addressing the 
 <details><summary>Ganguli</summary>
 
 That best of monarchs, enraged at the Rishi, refusing to yield him the way, acted like a Rakshasa, striking him with his whip. Thus whipped by the monarch, that best of Rishis, the son of Vasishtha, was deprived of his senses by anger, and speedily cursed that first of monarchs, saying, 'O worst of kings, since thou persecutest like a Rakshasa an ascetic, thou shalt from this day, became a Rakshasa subsisting on human flesh! Hence, thou worst of kings! thou shalt wander over the earth, affecting human form!' Thus did the Rishi Sakti, endued with great prowess, speak unto king Kalmashapada.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“तापसियन्नु ओर्व राक्षसनंतॆ हॊडॆयुत्तिरुव राजने! इंदिनिंद नीनु नरभक्षकनागुवॆ.
+
+मनुष्यर मांसवन्नु तिन्नुत्ता नीनु ई भूमियन्नॆल्ला तिरुगाडुवॆ. राजाधम! होगु!” ऎंदु वीर्यशक्तिवंत शक्तियु नुडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -363,6 +405,11 @@ That best of monarchs, enraged at the Rishi, refusing to yield him the way, acte
 <details><summary>Ganguli</summary>
 
 At this time Viswamitra, between whom and Vasishtha there was a dispute about the discipleship of Kalmashapada, approached the place where that monarch and Vasishtha's son were.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदो यज्ञद निमित्तवागि विश्वामित्र मत्तु वसिष्ठर नडुवॆ वैरत्वविद्दित्तु2. अदर कारणदिंद विश्वामित्रनु राजनन्नु हिंबालिसि बरुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -407,6 +454,11 @@ At this time Viswamitra, between whom and Vasishtha there was a dispute about th
 And, O Partha, that Rishi of severe ascetic penances, viz., Viswamitra of great energy, approached the pair (knowing by his spiritual insight that they had been thus quarrelling with each other).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! अवरीर्वरू विवाददल्लिरुवाग उग्रतपस्वि प्रतापि ऋषि विश्वामित्रनु समीप बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोर्विवदतोरेवं समीपमुपचक्रमे ।  
@@ -437,6 +489,11 @@ And, O Partha, that Rishi of severe ascetic penances, viz., Viswamitra of great 
 After the curse had been pronounced, that best of monarchs knew that Rishi to be Vasishtha's son and equal unto Vasishtha himself in energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदिनिंदले नृपसत्तम आ ऋषियु वसिष्ठन तेजस्सन्ने हॊंदिद्द ऋषि वसिष्ठन पुत्रनन्नु गुरुतिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स बुबुधे पश्चात् तमृषिं नृपसत्तमः।  
@@ -465,6 +522,11 @@ After the curse had been pronounced, that best of monarchs knew that Rishi to be
 <details><summary>Ganguli</summary>
 
 And, O Bharata, Viswamitra, desirous of benefiting himself, remained on that spot, concealed from the sight of both by making himself invisible.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! विश्वामित्रनु तन्नन्नु अडगिसिकॊंडु तनगॆ ऒळ्ळॆयदागुव कार्यवन्नॆसगलु योचिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -503,6 +565,11 @@ And, O Bharata, Viswamitra, desirous of benefiting himself, remained on that spo
 Then that best of monarchs, thus cursed by Saktri, desiring to propitiate the Rishi began to humbly beseech him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्तियिंद शपित आ नृपोत्तमनु शक्तिय शरणुहोगि अवनन्नु शांतगॊळिसलु प्रयत्निसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु शप्तस्तदा तेन शक्तिना वै नृपोत्तमः।  
@@ -522,6 +589,11 @@ Then that best of monarchs, thus cursed by Saktri, desiring to propitiate the Ri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! आ नृपतिय उद्देशवन्नु तिळिद विश्वामित्रनु राक्षसनोर्वनिगॆ राजनन्नु प्रवेशिसलु आज्ञॆयित्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -553,6 +625,11 @@ Then that best of monarchs, thus cursed by Saktri, desiring to propitiate the Ri
 And, O chief of the Kurus, Viswamitra, ascertaining the disposition of the king (and fearing that the difference might be made up), ordered a Rakshasa to enter the body of the king. And a Rakshasa of the name of Kinkara then entered the monarch's body in obedience to Saktri's curse and Viswamitra's command. And knowing, O chastiser of foes, that the Rakshasa had possessed himself of the monarch, that best of Rishis, Viswamitra, then left the spot and went away.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्रर्षिय शापदिंदागि मत्तु विश्वामित्रन आज्ञॆयिंद किंकर ऎंब हॆसरिन आ राक्षसनु नृपतियन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शापात् तस्य तु विप्रर्षेर्विश्वामित्रस्य चाज्ञया।  
@@ -576,6 +653,11 @@ And, O chief of the Kurus, Viswamitra, ascertaining the disposition of the king 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! राक्षसनु अवनन्नु हिडिद ऎंदु तिळिद मुनि विश्वामित्रनु अल्लिंद हॊरटुहोदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -605,6 +687,11 @@ And, O chief of the Kurus, Viswamitra, ascertaining the disposition of the king 
 <details><summary>Ganguli</summary>
 
 "Shortly after, O Partha, the monarch, possessed by the Rakshasa and terribly afflicted by him, lost all his senses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ विद्वान् नृपतियु तन्नॊळगिरुव राक्षसनु बहळष्टु पीडिसुत्तिद्दरू तन्नन्नु तानु रक्षिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -638,6 +725,11 @@ And, O chief of the Kurus, Viswamitra, ascertaining the disposition of the king 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदिरुगिद राजनन्नु यारो ऒब्ब हसिवॆयिंदिद्द द्विजनु नोडि अवनल्लि मांसद भोजनवन्नु याचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददर्शाथ द्विजः कश्चिद् राजानं प्रस्थितं वनम्।  
@@ -668,6 +760,11 @@ And, O chief of the Kurus, Viswamitra, ascertaining the disposition of the king 
 At this time a Brahmana beheld the king in the woods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजर्षि मित्रसहनु अवनन्नु संतविसुत्ता “ब्राह्मण! ऒंदु क्षण इल्लिये कायुत्तिरु!” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाचाथ राजर्षिर्द्विजं मित्रसहस्तदा ।  
@@ -687,6 +784,11 @@ At this time a Brahmana beheld the king in the woods.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नानु मनॆगॆ मरळिदनंतर निनगिष्टवाद भोजनवन्नु कळुहिसुत्तेनॆ!” ऎंदु हेळिद राजनु आ द्विजसत्तमनन्नु अल्लिये निल्लिसि हिंदिरुगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -711,6 +813,11 @@ At this time a Brahmana beheld the king in the woods.
 <details><summary>Ganguli</summary>
 
 Afflicted with hunger, that Brahmana begged of the king some food with meat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ राजनु ब्राह्मणन मातुगळन्नु मरॆतुबिट्टनु मत्तु आ नराधिपनु अंतःपुरवन्नु प्रवेशिसि निद्रिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -740,6 +847,13 @@ Afflicted with hunger, that Brahmana begged of the king some food with meat.
 The royal sage, Kalmashapada, that cherisher of friends, answered the Brahmana, saying, 'Stay thou here, O Brahmana for a moment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्धरात्रियल्लि ऎच्चॆत्त राजनु ब्राह्मणनिगॆ इत्तिद्द मातन्नु नॆनपिसिकॊंडु त्वरॆमाडि अडुगॆयवनन्नु करॆयिसि हेळिदनु:
+
+“बेगनॆ होगु! इंथह प्रदेशदल्लि अन्नार्थियाद ब्राह्मणनोर्वनु नन्न दारिकायुत्तिद्दानॆ. अवनिगॆ मांसद ऊटवन्नु तॆगॆदुकॊंडु होगि कॊडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्धरात्र उत्थाय सूदमानाय्य सत्वरम्।  
@@ -767,6 +881,11 @@ The royal sage, Kalmashapada, that cherisher of friends, answered the Brahmana, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ अडुगॆयवनु ऎल्लियू मांसवु दॊरॆयदिरलु विषयवन्नु राजनल्लिगॆ व्यथान्वितनागि वरदिमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्ततः सूदः सोऽनासाद्यामिषं क्वचित्।  
@@ -790,6 +909,11 @@ _गन्धर्व कहता है—_ उनके यों कहन�
 <details><summary>Ganguli</summary>
 
 On my return, I will give thee whatever food thou desirest.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ राक्षसनिंद आविष्टनागिद्द राजनु हॆच्चु चिंतॆमाडदे “हागादरॆ अवनिगॆ नरमांसवन्नु तिन्निसु!” ऎंदु पुनः पुनः हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -822,6 +946,11 @@ On my return, I will give thee whatever food thou desirest.'
 Having said this, the monarch went away, but the Brahmana stayed on there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“हागॆये आगलि!” ऎंदु हेळि अडुगॆयवनु वद्यघातिगळिद्द स्थळक्कॆ होगि अल्लिंद नरमांसवन्नु स्वल्पवू भयविल्लदे तॆगॆदुकॊंडु बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्युक्त्वा ततः सूदः संस्थानं वध्यघातिनाम्।  
@@ -846,6 +975,11 @@ Having said this, the monarch went away, but the Brahmana stayed on there.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदक्कॆ अन्नवन्नु सेरिसि विधिवत्तागि बेयिसि हसिदिद्द तापसि ब्राह्मणनिगॆ कॊट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -872,6 +1006,11 @@ Having said this, the monarch went away, but the Brahmana stayed on there.
 The high-minded king having roved for some time at pleasure and according to his will, at last entered his inner apartment. Thus waking at midnight and remembering his promise, he summoned his cook and told him of his promise unto the Brahmana staying in the forest. And he commanded him, saying, 'Hie thee to that forest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न सिद्ध चक्षुषुगळिंद आ अन्नवन्नु नोडिद द्विजसत्तमनु “इदु अभोज्यवादद्दु!” ऎंदु क्रोधदिंद कण्णुगळन्नु तिरुगिसुत्ता हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सिद्धचक्षुषा दृष्ट्‌वा तदन्नं द्विजसत्तमः।  
@@ -896,6 +1035,11 @@ The high-minded king having roved for some time at pleasure and according to his
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ननगॆ याव अन्नवन्नु भोजनक्कॆंदु नीडिद्दानो आ मूढ नराधिपनु इन्नुमुंदॆ अंथहदे अन्नद लोलुपनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -927,6 +1071,11 @@ _ब्राह्मणने कहा—_ वह नीच राजा म�
 A Brahmana waiteth for me in the hope of food.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ शक्तियु हेळिद हागॆये मनुष्य मांसदल्लि आसक्तियन्निट्टुकॊंडु ई भूमियन्नु तिरुगुत्तिरुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सक्तो मानुषमांसेषु यथोक्तः शक्तिना तथा।  
@@ -952,6 +1101,11 @@ A Brahmana waiteth for me in the hope of food.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎरडु बारि हेळल्पट्ट राजन आ शापवु हॆच्चु परिणामकारियागलु अवनन्नु आविष्करिसिद राक्षसनु हॆच्चिन शक्तियन्नु पडॆदु तन्न बुद्धियन्ने कळॆदुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -985,6 +1139,11 @@ A Brahmana waiteth for me in the hope of food.
 Go and entertain him with food and meat.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! तक्षणवे राक्षसनिंद तन्न इंद्रियगळन्नॆल्ल कळॆदुकॊंड आ नृपतिश्रेष्ठनु शक्तियन्नु कंडु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स नृपतिश्रेष्ठो रक्षसापहृतेन्द्रियः।  
@@ -1004,6 +1163,11 @@ Go and entertain him with food and meat.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नीनु ननगॆ इंथह असदृश शापवन्नु कॊट्टिद्दुदरिंद नरमांसवन्नु तिन्नुव ई प्रवृत्तियन्नु निन्निंद प्रारंभिसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1028,6 +1192,11 @@ Go and entertain him with food and meat.'
 <details><summary>Ganguli</summary>
 
 "The Gandharva continued, 'Thus commanded, the cook went out in search of meat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि तक्षणवे शक्तिय प्राणवन्नु तॆगॆदु व्याघ्रवु पशुवन्नु हेगो हागॆ तिंदुबिट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1057,6 +1226,11 @@ Distressed at not having found any, he informed the king of his failure. The mon
 "A little while after, O Bharata, that best of monarchs, deprived of all his senses by the Rakshasa within him, beholding Saktri who had cursed him, said, 'Because thou hast pronounced on me this extraordinary curse, therefore, I shall begin my life of cannibalism by devouring thee.' Having said this, the king immediately slew Saktri and ate him up, like a tiger eating the animal it was fond of. Beholding Saktri thus slain and devoured, Viswamitra repeatedly urged that Rakshasa (who was within the monarch) against the other sons of Vasishtha. Like a wrathful lion devouring small animals, that Rakshasa soon devoured the other sons of the illustrious Vasishtha that were junior to Saktri in age. But Vasishtha, learning that all his sons had been caused to be slain by Viswamitra, patiently bore his grief like the great mountain that bears the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्तियु हतनादुदन्नु नोडिद विश्वामित्रनु पुनः आ राक्षसनन्नु वसिष्ठन इतर पुत्ररॆडॆगॆ कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्तिनं तु मृतं दृष्ट्‌वा विश्वामित्रः पुनः पुनः।  
@@ -1076,6 +1250,11 @@ Distressed at not having found any, he informed the king of his failure. The mon
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संकृद्ध सिंहवु क्षुद्र मृगगळन्नु हेगो हागॆ अवनु महात्म वसिष्ठन इतर मक्कळन्नू भक्षिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1102,6 +1281,11 @@ Distressed at not having found any, he informed the king of his failure. The mon
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न मक्कळ सावन्नु विश्वामित्रने आयोजिसिद्द ऎंदु केळिद वसिष्ठनु तन्न आ शोकवन्नु महाद्रियु मेदिनियन्नु हेगो हागॆ हिडिदिट्टुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1134,6 +1318,11 @@ Distressed at not having found any, he informed the king of his failure. The mon
 That best of Munis, that foremost of intelligent men, was resolved rather to sacrifice his own life than exterminate (in anger) the race of Kusikas. The illustrious Rishi threw himself down from the summit of Meru, but he descended on the stony ground as though on a heap of cotton.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मतिवंतरल्ले श्रेष्ठ आ मुनिसत्तमनु कौशिकर कुलवन्ने नाशमाडुवुदर हॊरतागि आत्महत्यॆयन्नु माडिकॊळ्ळलु निश्चयिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्रे चात्मविनाशाय बुद्धिं स मुनिसत्तमः।  
@@ -1157,6 +1346,11 @@ That best of Munis, that foremost of intelligent men, was resolved rather to sac
 <details><summary>Ganguli</summary>
 
 And, O son of Pandu, when the illustrious one found that death did not result from that fall, he kindled a huge fire in the forest and entered it with alacrity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ भगवान् ऋषियु मेरु पर्वतद शिखरदिंद हारिदनु. आदरॆ अवन शिरवु शिलद मेलॆ बिद्दाग शिलॆयु हत्तिय राशियागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1184,6 +1378,11 @@ And, O son of Pandu, when the illustrious one found that death did not result fr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! बीळुवुदरिंद तानु सायदे इद्दाग आ भगवाननु महावनदल्लि ऒंदु अग्नियन्नु निर्मिसि अदरल्लि प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ममार च पातेन स यदा तेन पाण्डव।  
@@ -1209,6 +1408,11 @@ And, O son of Pandu, when the illustrious one found that death did not result fr
 But that fire, though burning brightly, consumed him not.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बहळ ऎत्तरद वरॆगॆ उरियुत्तिद्दरू हुताशननु अवनन्नु सुडलिल्ल. अमित्रघ्न! उरियुत्तिरुव ज्वालॆगळु शीताग्निगळादवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तदा सुसमिद्धोऽपि न ददाह हुताशनः।  
@@ -1232,6 +1436,11 @@ But that fire, though burning brightly, consumed him not.
 <details><summary>Ganguli</summary>
 
 O slayer of foes, that blazing fire seemed to him cool.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शोकाविष्ट महामुनियु समुद्रवन्नु सेरि, कंठक्कॆ ऒंदु भार शिलॆयन्नु कट्टि, अदर नीरिनल्लि बिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1260,6 +1469,11 @@ O slayer of foes, that blazing fire seemed to him cool.
 Then the great Muni under the influence of grief, beholding the sea, tied a stony weight to his neck and threw himself into its waters. But the waves soon cast him ashore. At last when that Brahmana of rigid vows succeeded not in killing himself by any means, he returned, in distress of heart, to his asylum.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समुद्रद अलॆगळु आ महामुनियन्नु तीरक्कॆ तंदु बिट्टवु. खिन्ननाद अवनु पुनः अश्रमक्कॆ तॆरळिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स समुद्रोर्मिवेगेन स्थले न्यस्तो महामुनिः।  
@@ -1270,6 +1484,11 @@ Then the great Muni under the influence of grief, beholding the sea, tied a ston
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 परंतु समुद्रकी लहरोंके वेगने उन महामुनिको किनारे लाकर डाल दिया। कठोर व्रतका पालन करनेवाले ब्रह्मर्षि वसिष्ठ जब किसी प्रकार न मर सके, तब खिन्न होकर अपने आश्रमपर ही लौट पड़े॥४९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि चैत्रपर्वदल्लि वसिष्ठशोकदल्लि नूराअरवत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

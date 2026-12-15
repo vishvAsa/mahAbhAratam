@@ -14,6 +14,11 @@ title_full = "047 वरुणका अभिषेक तथा अग्न�
 
 वरुणका अभिषेक तथा अग्नितीर्थ, ब्रह्मयोनि और कुबेरतीर्थकी उत्पत्तिका प्रसंग
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वरुणन अभिषेक (1-11). अग्नितीर्थद चरित्रॆ (12-20). कुबेर तीर्थद वर्णनॆ (21-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "047 वरुणका अभिषेक तथा अग्न�
 <details><summary>Ganguli</summary>
 
 Janamejaya said, "This history, O regenerate one, that I have heard from thee is exceedingly wonderful, this narration, in detail, of the installation, according to due rites, of Skanda.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “ब्रह्मन्! निजवागियू नानु विस्तारवागि यथाविधियागि माडिद कुमारन अभिषेकद कुरितु केळिदुदु अति अद्भुतवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _जनमेजयने कहा—_ ब्रह्मन्! आज मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तपोधन! अदन्नु केळि नानु पवित्रनादॆनॆंदु तिळियुत्तेनॆ. प्रसन्ननागि नन्न रोमगळु निमिरि निंतिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्छ्रुत्वा पूतमात्मानं विजानामि तपोधन।  
@@ -84,6 +99,11 @@ _जनमेजयने कहा—_ ब्रह्मन्! आज मै�
 O thou possessed of wealth of asceticism, I deem myself cleansed by having listened to this account.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुमारन अभिषेक मत्तु दैत्यर वधॆय कुरितु केळि ननगॆ परम प्रीतियुंटायितु. नन्नल्लि इन्नू कुतूहलविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिषेकं कुमारस्य दैत्यानां च वधं तथा।  
@@ -107,6 +127,11 @@ O thou possessed of wealth of asceticism, I deem myself cleansed by having liste
 <details><summary>Ganguli</summary>
 
 My hair stands on end and my mind hath become cheerful. Having heard the history of the installation of Kumara and the destruction of the Daityas, great hath been my joy. I feel a curiosity, however, in respect of another matter. How was the Lord of the waters installed by the celestials in that tirtha in days of yore? O best of men, tell me that, for thou art possessed of great wisdom and art skilled in narration!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीरिन ऒडॆयनु सुरासुररिंद हेगॆ अभिषिक्तनादनु? महाप्राज्ञ! सत्तम! कुशलनागिरुवॆ. अदर कुरितु ननगॆ हेळु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -138,6 +163,11 @@ My hair stands on end and my mind hath become cheerful. Having heard the history
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "Listen, O king, to this wonderful history of what transpired truly in a former Kalpa!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! हिंदिन कल्पद मॊदलनॆय कृतयुगदल्लि नडॆद ई विचित्र घटनॆयन्नु नडॆदहागॆ यथाविधियागि केळु. देवतॆगळॆल्लरू ऒट्टागि वरुणनिगॆ हेळिदरु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -173,6 +203,11 @@ _वैशम्पायनजीने कहा—_ राजन्! इस �
 In days of yore, in the Krita age, O king, all celestials, duly approaching Varuna, said unto him these words, 'As Shakra, the Lord of the celestials, always protects us from every fear, similarly be thou the Lord of all the rivers!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“शक्रनु हेगॆ नम्मन्नु सर्वदा भयदिंद रक्षिसुत्तानो हागॆ नीनू कूड सर्व सरित्तुगळ ऒडॆयनागु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथास्मान् सुरराट् शक्रो भयेभ्यः पाति सर्वदा ॥ ६ ॥  
@@ -203,6 +238,11 @@ In days of yore, in the Krita age, O king, all celestials, duly approaching Varu
 <details><summary>Ganguli</summary>
 
 Thou always residest, O god, in the Ocean, that home of makaras! This Ocean, the lord of rivers, will then be under thy dominion! Thou shalt then wax and wane with Soma!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देव! मकरालय सागरदल्लिये नीनु सदा वासवागिरु. नदीपति समुद्रनु निन्न वशनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -240,6 +280,13 @@ Thou always residest, O god, in the Ocean, that home of makaras! This Ocean, the
 (Thus addressed) Varuna answered them, saying, 'Let it be so!' All the celestials then, assembling together, made Varuna having his abode in the ocean the Lord of all the waters, according to the rites laid down in the scriptures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सोमनॊंदिगॆ निन्न हानि-वृद्धिगळु कूड नडॆयुत्तिरुत्तवॆ.” “हागॆये आगलि!” ऎंदु वरुणनु आ देवतॆगळिगॆ हेळिदनु.
+
+अनंतर अवरॆल्लरू सेरि विधि-दृष्ट कर्मगळिंद सागरालय वरुणनन्नु नीरिन ऒडॆयनन्नागि माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमस्त्विति तान् देवान् वरुणो वाक्यमब्रवीत्।  
@@ -272,6 +319,11 @@ Thou always residest, O god, in the Ocean, that home of makaras! This Ocean, the
 Having installed Varuna as the Lord of all aquatic creatures and worshipping him duly, the celestials returned to their respective abodes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वरुणनन्नु जलाधिपतिय स्थानदल्लि अभिषेकिसि, जलेश्वरनन्नु पूजिसि, देवतॆगळु तम्म तम्म स्थानगळिगॆ हॊरटु होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिषिच्य ततो देवा वरुणं यादसां पतिम् ॥ १० ॥  
@@ -302,6 +354,11 @@ Having installed Varuna as the Lord of all aquatic creatures and worshipping him
 <details><summary>Ganguli</summary>
 
 Installed by the celestials, the illustrious Varuna began to duly protect seas and lakes and rivers and other reservoirs of water as Shakra protects the gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळिंद अभिषिक्तनाद महायशस्वि वरुणनू कूड सरित्तु-सागर-नदी-सरोवरगळन्नु विधिवत्तागि शतक्रतुवु देवतॆगळन्नु हेगो हागॆ पालिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -338,6 +395,11 @@ Installed by the celestials, the illustrious Varuna began to duly protect seas a
 Bathing in that tirtha also and giving away diverse kinds of gifts, Baladeva, the slayer of Pralamva, possessed of great wisdom, then proceeded to Agnitirtha, that spot where the eater of clarified butter, disappearing from the view, became concealed within the entrails of the Sami wood. When the light of all the worlds thus disappeared, O sinless one, the gods then repaired to the Grandsire of the universe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञ प्रलंबह रामनु अल्लि कूड स्नानमाडि, विविध संपत्तुगळन्नु दानवन्नागित्तु, अग्नियु शमी मरदल्लि काणदंतॆ अडगिकॊंडिद्द आ अग्नितीर्थक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तत्राप्युपस्पृश्य दत्त्वा च विविधं वसु।  
@@ -368,6 +430,13 @@ And they said, 'The adorable Agni has disappeared. We do not know the reason. Le
 Janamejaya said, "For what reason did Agni, the Creator of all the worlds, disappear? How also was he discovered by the gods? Tell me all this in detail."
 
 Vaishampayana said, "Agni of great energy became very much frightened at the curse of Bhrigu. Concealing himself within the entrails of the Sami wood, that adorable god disappeared from the view. Upon the disappearance of Agni, all the gods, with Vasava at their head, in great affliction, searched for the missing god.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! लोकालोकगळु विनाशवागतॊडगिदाग देवतॆगळॆल्लरू सेरि सर्वलोकपितामह महात्मन बळिसारि हेळिदरु:
+
+“भगवान्! अग्नियु काणदंतागिद्दानॆ. कारणवेनॆंदु तिळियदु! सर्वलोकगळ क्षयवागबारदॆंदु अग्नियन्नु हुडुकिकॊडबेकु!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -411,6 +480,11 @@ Vaishampayana said, "Agni of great energy became very much frightened at the cur
 Finding Agni then, they saw that god lying within the entrails of the Sami wood.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “लोकभावन भगवान् अग्नियु याव कारणक्कागि कळॆदुहोगिद्दनु? अवनिरुव स्थळवु देवतॆगळिगॆ हेगॆ तिळियितु? अदन्नु इद्दहागॆ ननगॆ हेळु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमर्थं भगवानग्निः प्रणष्टो लोकभावनः ॥ १६ ॥  
@@ -443,6 +517,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! लोक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भृगुविन शापदिंद अत्यंत भीतनागि प्रतापवान् भगवान् जातवेदनु शमीवृक्षदल्लि सेरिकॊंडु अदृश्यनागिबिट्टिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भृगोः शापाद् भृशं भीतो जातवेदाः प्रतापवान् ॥ १७ ॥  
@@ -470,6 +549,11 @@ _वैशम्पायनजीने कहा—_ राजन्! एक �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वह्नियु हागॆ प्रनष्टनागलु वासवनॊंदिगॆ सर्व देवतॆगळू तुंबा दुःखितरागि नष्टनाद अग्नियन्नु हुडुकिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रणष्टे तु तदा वह्नौ देवाः सर्वे सवासवाः ॥ १८ ॥  
@@ -495,6 +579,11 @@ _वैशम्पायनजीने कहा—_ राजन्! एक �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर अग्नितीर्थक्कॆ बंदु अल्लि शमीवृक्षद पॊटरॆयल्लि यथाविधियागि वासिसुत्तिद्द ज्वलननन्नु नोडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -525,6 +614,11 @@ _वैशम्पायनजीने कहा—_ राजन्! एक �
 <details><summary>Ganguli</summary>
 
 The celestials, O tiger among king, with Brihaspati at their head, having succeeded in finding out the god, became very glad with Vasava amongst them. They then returned to the places they had come from.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! वासवनॊंदिगॆ बृहस्पतिये मॊदलाद सर्व देवतॆगळू ज्वलननन्नु कंडु हर्षितरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -558,6 +652,11 @@ The celestials, O tiger among king, with Brihaspati at their head, having succee
 Agni also, from Bhrigu's curse, became an eater of everything, as Bhrigu, that utterer of Brahma, had said.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीपाल! अवरु पुनः हिंदिरुगलु, ब्रह्मवादि भृगुवु एनु हेळि शापवन्नित्तिद्दनो हागॆये अग्नियु सर्वभक्षकनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनर्यथागतं जग्मुः सर्वभक्षश्च सोऽभवत् ॥ २१ ॥  
@@ -587,6 +686,11 @@ Agni also, from Bhrigu's curse, became an eater of everything, as Bhrigu, that u
 <details><summary>Ganguli</summary>
 
 The intelligent Balarama, having bathed there, then proceeded to Brahmayoni where the adorable Grandsire of all the worlds had exercised his functions of creations.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मतिमान् बलरामनु अल्लि स्नानमाडि ऎल्लि सर्वलोकपितामह भगवाननु सृष्टिसिदनो आ ब्रह्मयोनिगॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -620,6 +724,11 @@ The intelligent Balarama, having bathed there, then proceeded to Brahmayoni wher
 In days of yore, the Lord Brahman, along with all the gods, bathed in that tirtha, according to due rites for the celestials. Bathing there and giving away diverse kinds of gifts, Valadeva then proceeded to the tirtha called Kauvera where the puissant Ailavila, having practised severe austerities, obtained, O king, the Lordship over all treasures. While he dwelt there (engaged in austerities), all kinds of wealth, and all the precious gems came to him of their own accord. Baladeva having repaired to that tirtha and bathed in its waters duly gave much wealth unto the Brahamanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ प्रभु ब्रह्मनु देवतॆगळॊंदिगॆ अल्लि स्नानमाडि यथाविधियागि देवतॆगळ आहारगळन्नु सृष्टिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राप्लुत्य ततो ब्रह्मा सह देवैः प्रभुः पुरा ॥ २३ ॥  
@@ -646,6 +755,11 @@ In days of yore, the Lord Brahman, along with all the gods, bathed in that tirth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि स्नानमाडि विविध संपत्तुगळन्नु दानवागित्तु बलरामनु कुबेरतीर्थक्कॆ होदनु. राजन्! अल्लि प्रभु ऐलबिल कुबेरनु महा तपस्सन्नु तपिसि धनाधिपत्यवन्नु पडॆदिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -682,6 +796,11 @@ In days of yore, the Lord Brahman, along with all the gods, bathed in that tirth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नरश्रेष्ठ! अल्लिये धन-निधिगळु कुबेरनन्नु सेविसतॊडगिदवु. लांगलियु अल्लि होगि स्नानमाडि विधिवत्तागि ब्राह्मणरिगॆ धनवन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रस्थमेव तं राजन् धनानि निधयस्तथा।  
@@ -715,6 +834,11 @@ In days of yore, the Lord Brahman, along with all the gods, bathed in that tirth
 Rama beheld at that spot the excellent woods of Kuvera. In days of yore, the high-souled Kuvera, the chief of the Yakshas, having practised the severest austerities there, obtained many boons. There were the lordship of all treasures, the friendship of Rudra possessed of immeasurable energy, the status of a god, the regency over a particular point of the compass (the north), and a son named Nakakuvera. These the chief of the Yakshas speedily obtained there, O thou of mighty arms! The Maruts, coming there, installed him duly (in his sovereignty).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिये अवनु हिंदॆ सुमहात्म कुबेरनु विपुल तपस्सन्नु तपिसिद्द उत्तम काननवन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददृशे तत्र तत् स्थानं कौबेरे काननोत्तमे ॥ २७ ॥  
@@ -744,6 +868,13 @@ Rama beheld at that spot the excellent woods of Kuvera. In days of yore, the hig
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिये राजा कुबेरनु धनाधिपत्यवन्नू अमिततेजस्वि रुद्रनॊंदिगॆ सख्यवन्नू पडॆदिद्दनु.
+
+अल्लिये महाबाहु धनपतियु सुरत्ववन्नू, लोकपालत्ववन्नू, नलकूबरनॆन्नुव पुत्रनन्नू पडॆदिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -776,6 +907,11 @@ Rama beheld at that spot the excellent woods of Kuvera. In days of yore, the hig
 <details><summary>Ganguli</summary>
 
 He also obtained for a vehicle a well-equipped and celestial car, fleet as thought, as also all the affluence of a god.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिये मरुद्गणगळिंद अभिषिक्तनाद अवनु नैरुत्यद मत्तु ऐश्वर्यगळ अधिपत्यवन्नू, हंसयुक्त-मनोरम-दिव्य पुष्पक विमानवन्नु पडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -814,6 +950,13 @@ He also obtained for a vehicle a well-equipped and celestial car, fleet as thoug
 Bathing in that tirtha and giving away much wealth, Vala using white unguents thence proceeded quickly to another tirtha. Populous with all kinds of creatures, that tirtha is known by the name Vadarapachana. There the fruits of every season are always to be found and flowers and fruits of every kind are always abundant."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! श्वेतगंधानुलिप्त बलरामनु अल्लि स्नानमाडि, पुष्कल दानगळन्नित्तु त्वरॆमाडि रामतीर्थक्कॆ होदनु.
+
+बदरपाचनवॆंब हॆसरिद्द अदु सर्व सत्त्वगळिंद कूडित्तु. सदा शुभ पुष्प-फलबरितवागिद्द आ तीर्थवन्नु अवनु सेरिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राप्लुत्य बलो राजन्‌ दत्त्वा दायांश्च पुष्कलान्।  
@@ -825,6 +968,11 @@ Bathing in that tirtha and giving away much wealth, Vala using white unguents th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! उस तीर्थमें स्नान और प्रचुर दान करके श्वेत चन्दनधारी बलरामजी शीघ्रतापूर्वक बदरपाचन नामक शुभ तीर्थमें गये, जो सब प्रकारके जीव-जन्तुओंसे सेवित, नाना ऋतुओंकी शोभासे सम्पन्न वनस्थलियोंसे युक्त तथा निरन्तर फूलों और फलोंसे भरा रहनेवाला था॥३२-३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शल्यपर्वदल्लि सारस्वतपर्वदल्लि बलदेवतीर्थयात्रॆ ऎन्नुव नल्वत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -34,6 +34,11 @@ title_full = "050 तीसरे (तेरहवें) दिनके यु
 "Sanjaya said, 'Having thus slain one of their foremost warriors, and having been afflicted with their arrows, we came back to our encampment in the evening, covered with blood.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नावादरो अवरल्लि श्रेष्ठनादवनन्नु संहरिसि अवन शरगळिंद पीडितरागि, रक्तदल्लि तोय्दु, सायंकालद हॊत्तिगॆ बिडारगळिगॆ हिंदिरुगिदॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयं तु प्रवरं हत्वा तेषां तैः शरपीडिताः।  
@@ -58,6 +63,11 @@ _संजय कहते हैं—_ राजन्! हमलोग शत
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! नावु मत्तु अवरु रणरंगवन्नु तिरुगि तिरुगि नोडुत्ता मॆल्ल मॆल्लने हिंदिरुगिदॆवु. अवरु शोकग्रस्तरागि बुद्धिकॆट्टवरागि हिंदिरुगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -86,6 +96,11 @@ _संजय कहते हैं—_ राजन्! हमलोग शत
 Steadfastly gazed at by the enemy, we slowly left, O monarch, the field of battle, having sustained a severe loss and nearly deprived of our senses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कमलद मालॆय कांतिय दिवाकरनु पर्वतवन्नेरि कॆळगिळियुत्तिरलु, रात्रि मत्तु दिवसद संधियु नरिगळ अमंगळकर कूगिनिंद अद्भुतवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो निशाया दिवसस्य चाशिवः  
@@ -109,6 +124,11 @@ Steadfastly gazed at by the enemy, we slowly left, O monarch, the field of battl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्रेष्ठ खड्ग-शक्ति-ऋष्ठि-रथ-गुराणिगळ मत्तु विभूषणगळ प्रभॆगळन्नु हीरिकॊळ्ळुत्ता, अंतरिक्ष-भूमिगळन्नु समानवॆन्निसुवंतॆ माडुत्ता भानुवु तन्न प्रिय पावकनल्लि सेरिकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +159,11 @@ Steadfastly gazed at by the enemy, we slowly left, O monarch, the field of battl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महामेघसमूहसदृश, पर्वतशिखर सदृश दॊड्ड दॊड्ड आनॆगळु वज्रायुधदिंद हतवादवुगळंतॆ वैजयंति-अंकुश-कवच-मावुतर सहित असुनीगि कॆळगॆ बिद्दु रणरंगद हादिगळन्ने मुच्चिबिट्टिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाभ्रकूटाचलशृङ्गसंनिभै-  
@@ -166,6 +191,11 @@ Steadfastly gazed at by the enemy, we slowly left, O monarch, the field of battl
 <details><summary>Ganguli</summary>
 
 Then came that wonderful hour intervening between day and night. Inauspicious howls of jackals were heard. The sun, with the pale-red hue of the filaments of the lotus,--sank low in the horizon, having approached the western hills. And he took away with him the splendour of our swords and darts, rapiers and car-fences, and shields and ornaments. Causing the firmament and the earth to assume the same hue, the sun assumed his favourite form of fire. The field of battle was strewn with the motionless bodies of innumerable elephants deprived of life, Looking like crests of cloud-capped hills riven by the thunder, and lying about with their standards and hooks and riders fallen from their backs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! ऒडॆयरु हतरागि, युद्ध सामग्रिगळु चॆल्लि हरडि, कुदुरॆ-सारथिगळु हतरागि, पताकॆ-केतुगळन्नु कळॆदुकॊंडु मुरिदु बिद्दिद्द महारथगळु रणरंगदल्लि शत्रुगळिंद ध्वंसगॊंड पुरगळंतॆ शोभिसिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -208,6 +238,11 @@ Then came that wonderful hour intervening between day and night. Inauspicious ho
 The earth looked beautiful with large cars crushed to pieces, and with their warriors and charioteers and ornaments and steeds and standards and banners crushed, broken and torn. Those huge cars, O king, looked like living creatures deprived of their lives by the foe with his shafts. The field of battle assumed a fierce and awful aspect in consequence of large number of steeds and riders all lying dead, with costly trappings and blankets of diverse kinds scattered about, and tongues and teeth and entrails and eyes of those creatures bulging out of their places. Men decked with costly coats of mail and ornaments and robes and weapons, deprived of life, lay with slain steeds and elephants and broken cars, on the bare ground, perfectly helpless, although deserving of costly beds and blankets.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुरिद रथगळू मत्तु सत्तुहोद कुदुरॆगळू, अवुगळ सवाररू गुंपु गुंपागि बिद्दिद्दवु. सलकरणॆगळु मत्तु आभरणगळु अल्लल्लि चॆल्लि बिद्दिद्दवु. हॊरचाचिद्द नालिगॆ, हल्लु, करुळु, कण्णुगळिंद धरॆयु नोडलु घोरवू विरूपवू आगिद्दितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथाश्ववृन्दैः सह सादिभिर्हतैः  
@@ -231,6 +266,11 @@ The earth looked beautiful with large cars crushed to pieces, and with their war
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गजाश्वरथ सेनॆगळन्नु अनुसरिसि होगुत्तिद्द पदातिगळू, तुंडागिद्द कवच-आभरणगळु, श्रेष्ठ आयुधगळु अल्लल्लि हरडि बिद्दिद्दवु. सदा बॆलॆबाळुव हासिगॆगळ मेलॆ मलगलु अर्हरागिद्द अवरु अनाथरंतॆ हतरागि नॆलद मेलॆ मलगिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -261,6 +301,11 @@ The earth looked beautiful with large cars crushed to pieces, and with their war
 Dogs and jackals, and crown and cranes and other carnivorous birds, and wolves and hyenas, and ravens and other food-drinking creatures, all diverse tribes of Rakshasas, and large number of Pisachas, on the field of battle, tearing the skins of the corpse and drinking their fat, blood and marrow, began to eat their flesh. And they began to suck also the secretions of rotten corpses, while the Rakshasas laughed horribly and sang aloud, dragging dead bodies numbering thousands. An awful river, difficult to cross, like the Vaitarani itself, was caused there by foremost of warriors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ सुदारुण रणदल्लि नायिगळु, नरिगळु, कागॆगळु, बकपक्षिगळु, गरुडपक्षिगळु, तोळगळु, किरुबगळु, रक्तवन्ने हीरुव पक्षिगळु, राक्षस गणगळु मत्तु पिशाच पंगडगळु अतीव हर्षितवागिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतीव हृष्टाः श्वशृगालवायसा  
@@ -288,6 +333,11 @@ Dogs and jackals, and crown and cranes and other carnivorous birds, and wolves a
 <details><summary>Ganguli</summary>
 
 Its waters were constituted by the blood (of fallen creatures). Cars constituted the rafts (or, which to cross it), elephants formed its rocks, and the heads of human beings, its smaller stones.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवु चर्मगळन्नु कित्तु रक्तवन्नु हीरि कुडियुत्तिद्दवु. हागॆये मांस-मज्जॆगळन्नु तिन्नुत्तिद्दवु. हॆणगळन्नु अनेक बारि इल्लिंदल्लिगॆ कच्चिकॊंडु ऎळॆदाडुत्तिद्द अवु नगुत्ता, हाडुत्ता, औतणदूट माडुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -323,6 +373,11 @@ Its waters were constituted by the blood (of fallen creatures). Cars constituted
 And it was miry with the flesh (of slain steeds and elephants and men).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाभयंकरवाद दाटलु असाध्यवाद वैतरणी नदियन्नु श्रेष्ठ योधरु अल्लि हरिसिद्दरु: रक्तवे नीरागिद्द अदरल्लि प्राणिगळ शरीरसमूहगळु कॊच्चिकॊंडु होगुत्तिद्दवु. रथगळु दोणिगळंतिद्दवु. आनॆगळु संकटद्वीपगळंतिद्दवु. मनुष्यर तलॆगळु नदिय सण्ण बंडॆगळंतिद्दवु. मांसवे कॆसरागित्तु. चॆल्लिद्द नानाविधद शस्त्रगळे तॆरॆगळागिद्दवु. जीविसिरुववरन्नू सत्तवरन्नू ऒय्युत्तिद्द आ भयंकर नदियु रणरंगद मध्यदल्लि हरियुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरीरसंघातवहा ह्यसृग्जला  
@@ -354,6 +409,11 @@ And it was miry with the flesh (of slain steeds and elephants and men).
 <details><summary>Ganguli</summary>
 
 And diverse kinds of costly weapons constituted the garlands (floating on it or lying on its banks). And that terrible river flowed fiercely through the middle of the field of battle, wafting living creatures to the regions of the dead. And large numbers of Pisachas, of horrible and repulsive forms, rejoiced, drinking and eating in that stream.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नोडलू कष्टसाध्यवाद, तुंबा भैरव विविध पिशाचगणगळु अल्लि कुडियुत्तिद्दवु तिन्नुत्तिद्दवु. प्राणविरुववुगळल्ले भयंकवाद मृग-पक्षिगळु समानवागि आनंदितरागि भक्षिसुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -391,6 +451,11 @@ And diverse kinds of costly weapons constituted the garlands (floating on it or 
 And dogs and jackals and carnivorous birds, all eating of the same food, and inspiring living creatures with terror, held their high carnival there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निशामुखदल्लि आ रणरंगवु यमराजन राष्ट्रदंतॆ उग्रवागि काणुत्तित्तु. मेलक्कॆद्दु कुणियुत्तिद्द मुंडगळन्नु जाग्रतॆयिंद नोडिकॊळ्ळुत्ता योधरु मॆल्लनॆ हिंदिरुगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा तदायोधनमुग्रदर्शनं  
@@ -420,6 +485,11 @@ And dogs and jackals and carnivorous birds, all eating of the same food, and ins
 And the warriors, gazing on that field of battle which, enhancing the population of Yama's domain, presented such an awful sight, and where human corpses rising up, began to dance, slowly left it as they beheld the mighty car-warrior Abhimanyu who resembled Sakra himself, lying on the field, his costly ornaments displaced and fallen off, and looking like a sacrificial fire on the altar no longer drenched with clarified butter.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुत्तलू महार्हभूषणगळु हरडि बिद्दिरुव, हविस्सिल्लदे सीदुहोद यज्ञेश्वरनंतॆ रणदल्लि बिद्दिरुव शक्रसम महारथ अभिमन्युवन्नु जनरु नोडिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपेतविध्वस्तमहार्हभूषणं  
@@ -431,6 +501,11 @@ And the warriors, gazing on that field of battle which, enhancing the population
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उस समय लोगोंने देखा, इन्द्रके समान महाबली अभिमन्यु रणक्षेत्रमें गिरा दिया गया है। उसके बहुमूल्य आभूषण छिन्न-भिन्न होकर शरीरसे दूर जा पड़े हैं और वह यज्ञवेदीपर हविष्यरहित अग्निके समान निस्तेज हो गया है॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि अभिमन्युवध पर्वदल्लि अभिमन्युवध ऎन्नुव नल्वत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

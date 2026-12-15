@@ -18,6 +18,11 @@ title_full = "083 देवयानी और शर्मिष्ठाका
 
 देवयानी और शर्मिष्ठाका संवाद, ययातिसे शर्मिष्ठाके पुत्र होनेकी बात जानकर देवयानीका रूठकर पिताके पास जाना, शुक्राचार्यका ययातिको बूढ़े होनेका शाप देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+देवयानियु अवळ मक्कळ तंदॆय कुरितु प्रश्निसलु शर्मिष्ठॆयु सुळ्ळुहेळुवुदु (1-10). देवयानियु सत्यवन्नु तिळिदु शर्मिष्ठॆयन्नु निंदिसुवुदु (11-20). ययातिगॆ शुक्रनिंद शाप मत्तु अदक्कॆ परिहारद सूचनॆ (21-41).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -41,6 +46,11 @@ title_full = "083 देवयानी और शर्मिष्ठाका
 "Vaisampayana said, 'When Devayani of sweet smiles heard of the birth of this child, she became jealous, and O Bharata, Sarmishtha became an object of her unpleasant reflections. And Devayani, repairing to her, addressed her thus, 'O thou of fair eye-brows, what sin is this thou hast committed by yielding to the influence of lust?' Sarmishtha replied, 'A certain Rishi of virtuous soul and fully conversant with the Vedas came to me. Capable of granting boons he was solicited by me to grant my wishes that were based on considerations of virtue. O thou of sweet smiles, I would not seek the sinful fulfilment of my desires. I tell thee truly that this child of mine is by that Rishi!' Devayani answered, 'It is all right if that be the case, O timid one! But if the lineage, name, and family of that Brahmana be known to thee, I should like to hear them.' Sarmishtha replied, 'O thou of sweet smiles, in asceticism and energy, that Rishi is resplendent like the Sun himself. Beholding him, I had not, any need to make these enquiries--' Devayani then said, 'If this is true, if indeed, thou hast obtained thy child from such a superior Brahmana, then, O Sarmishtha, I have no cause of anger.'
 
 "Vaisampayana continued, 'Having thus talked and laughed with each other, they separated, Devayani returning to the palace with the knowledge imparted to her by Sarmishtha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! कुमारन जननद कुरितु केळिद शुचिस्मितॆ देवयानियु दुःखार्तळागि शर्मिष्ठॆय कुरितु चिंतिसतॊडगिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -80,6 +90,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शर्मिष्ठॆय बळिहोगि देवयानियु केळिदळु: “सुंदर हुब्बिनवळे! कामलुब्धळागि इदेनु माडिबिट्टॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमिदं वृजिनं सुभ्रु कृतं वै कामलुब्धया ॥ २ ॥
@@ -111,6 +126,11 @@ _देवयानीने कहा—_ सुन्दर भौंहों
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शर्मिष्ठॆयु हेळिदळु: “धर्मात्मनू वेदपारंगतनू आद ओर्व ऋषियु बंदाग धर्मसंहितवागि केळिकॊंडाग अवनु ननगॆ नन्न आसॆयन्नु नॆरवेरिसिकॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिरभ्यागतः कश्चिद् धर्मात्मा वेदपारगः।  
@@ -130,6 +150,11 @@ _शर्मिष्ठा बोली—_ सखी! कोई धर्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शुचिस्मिते! नानु अन्यायदिंद कामवन्नु आचरिसलिल्ल. सत्यवन्नु हेळुत्तिद्देनॆ. आ ऋषियिंदले नानु ई मगुवन्नु पडॆदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -156,6 +181,11 @@ _शर्मिष्ठा बोली—_ सखी! कोई धर्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवयानियु हेळिदळु: “सुंदरि! इदु सत्यवॆंदादरॆ नानेनू हेळलारॆ. निनगॆ आ द्विजन कुरितु तिळिदिरबहुदु. आ द्विजन गोत्र मत्तु हॆसरन्नु तिळिय बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोभनं भीरु यद्येवमथ स ज्ञायते द्विजः।  
@@ -181,6 +211,11 @@ _देवयानीने कहा—_ भीरु! यदि ऐसी ब
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शर्मिष्ठॆयु हेळिदळु: “शुचिस्मिते! ओजस्सु मत्तु तेजस्सिनल्लि रवियंतॆ बॆळगुत्तिद्द अवनन्नु नोडिद ननगॆ इदन्नॆल्ला केळि तिळियुव शक्तिये इरलिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसा तेजसा चैव दीप्यमानं यथा रविम्।  
@@ -205,6 +240,11 @@ _शर्मिष्ठा बोली—_ शुचिस्मिते! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवयानियु हेळिदळु: “शर्मिष्ठे! सत्यवागि निन्न मगुवन्नु ज्येष्ठ मत्तु श्रेष्ठ द्विजनोर्वनिंद पडॆदिद्दीयॆ ऎंदादरॆ नानु सिट्टिगेळुव कारणवे इल्ल.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -238,6 +278,11 @@ _देवयानीने कहा—_ शर्मिष्ठे! यद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई रीति अन्योन्यरल्लि मातनाडि, हास्यगेलियल्लि नक्करु. तानु केळिद सुळ्ळन्नु सत्यवॆंदे नंबि, भार्गवियु तन्न मनॆ सेरिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यमेवमुक्त्वा तु सम्प्रहस्य च ते मिथः।  
@@ -268,6 +313,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And, O king, Yayati also begot on Devayani two sons called Yadu and Turvasu, who were like Indra and Vishnu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप ययातियु देवयानियल्लि इंद्र-विष्णुविनंतिरुव यदु मत्तु तुर्वसुवॆंब इन्नू ऎरडु पुत्ररन्नु पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ययातिर्देवयान्यां तु पुत्रावजनयन्नृपः ।  
@@ -291,6 +341,11 @@ And, O king, Yayati also begot on Devayani two sons called Yadu and Turvasu, who
 <details><summary>Ganguli</summary>
 
 And Sarmishtha, the daughter of Vrishaparvan, became through the royal sage the mother of three sons in all, named Drahyu, Anu, and Puru.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदे राजर्षियल्लि वार्षपर्वणी शर्मिष्ठॆयु द्रुह्यु, अनु मत्तु पूरु ऎन्नुव मूरु कुमाररिगॆ जन्मवित्तळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -320,6 +375,11 @@ And Sarmishtha, the daughter of Vrishaparvan, became through the royal sage the 
 "Vaisampayana continued, 'And Devayani without waiting for a reply from the king, asked the children themselves, 'Ye children, what is your lineage?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ शुचिस्मितॆ देवयानियु राज ययातिय सहित आ महावनक्कॆ बंदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः काले तु कस्मिंश्चिद् देवयानी शुचिस्मिता।  
@@ -339,6 +399,11 @@ And Sarmishtha, the daughter of Vrishaparvan, became through the royal sage the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि स्वच्छंदवागि आडुत्तिरुव मूरु देवरूपि कुमाररन्नु कंडु अवळु केळिदळु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +433,11 @@ And Sarmishtha, the daughter of Vrishaparvan, became through the royal sage the 
 <details><summary>Ganguli</summary>
 
 Who is your father?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“राजन्! देवपुत्ररंतिरुव ई सुंदर मक्कळु यारद्दिरबहुदु? वर्चस्सु मत्तु रूपदल्लि निन्न हागॆये इद्दारॆंदु ननगन्निसुत्तिदॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -423,6 +493,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Answer me truly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति राजनन्नु प्रश्निसिद अवळु पुनः कुमाररन्ने केळिदळु: “मक्कळे! निम्म ब्राह्मण तंदॆय हॆसरु मत्तु गोत्रवेनु? तिळिय बयसुव ननगॆ निजवन्नु हेळि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नामधेयं वंशो वः पुत्रकाः कश्च वः पिता।  
@@ -465,6 +540,11 @@ I desire to know all.' Those children then pointed at the king (with their foref
 "And having so said, the children approached the king to clasp his knees. But the king dared not caress them in the presence of Devayani. The boys then left the place, and made towards their mother, weeping in grief. And the king, at this conduct of the boys, became very much abashed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ मक्कळु तम्म कैबॆरळिनिंद अदे नृपसत्तमनन्नु तोरिसि, तायियु शर्मिष्ठॆयॆंदु हेळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (एवमुक्ताः कुमारास्ते देवयान्या सुमध्यमा।)  
@@ -505,6 +585,11 @@ I desire to know all.' Those children then pointed at the king (with their foref
 <details><summary>Ganguli</summary>
 
 But Devayani, marking the affection of the children for the king learnt the secret and addressing Sarmishtha, said, 'How hast thou dared to do me an injury, being, as thou art, dependent on me?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि अवरॆल्लरू राजनॆडॆगॆ होदरु. आदरॆ राजनु हत्तिरदल्लिद्द देवयानियन्नु नोडि अवरन्नु अभिनंदिसलिल्ल. आग आ बालकरु अळुत्ता शर्मिष्ठॆयिद्दल्लिगॆ होदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -558,6 +643,11 @@ _वैशम्पायनजी कहते हैं—_ ऐसा कह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ बालकरु राजनॊंदिगॆ ई रीति प्रीतियल्लि वर्तिसिद्दुदन्नु नोडिद आ देवियु सत्यवेनॆंदु ऊहिसि, शर्मिष्ठॆयन्नु उद्देशिसि हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा तु तेषां बालानां प्रणयं पार्थिवं प्रति।  
@@ -599,6 +689,11 @@ Dost thou not fear to have recourse once more to that Asura custom of thine?'
 "Sarmishtha said, 'O thou of sweet smiles, all that I told thee of a Rishi is perfectly true. I have acted rightly and according to the precepts of virtue, and therefore, do I not fear thee. When thou hadst chosen the king for thy husband, I, too, chose him as mine. O beautiful one, a friend's husband is, according to usage, one's own husband as well. Thou art the daughter of a Brahmana and, therefore, deservest my worship and regard.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नन्न अधीनळागिद्दुकॊंडु नन्नन्ने कडॆमाडुव साहसवन्नु हेगॆ माडिदॆ? ई रीति निन्न असुरधर्मक्के हिंदिरुगिद्दीयॆ. भयवे आगलिल्लवे निनगॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (अभ्यागच्छति मां कश्चिदृषिरित्येवमब्रवीः ।  
@@ -634,6 +729,11 @@ _देवयानी बोली—_ भामिनि! तुम तो क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शर्मिष्ठॆयु हेळिदळु: “चारुहासिनी! अवनु ओर्व ऋषियॆंदु हेळिदाग नानु निनगॆ सत्यवन्ने हेळिदॆ. न्याय मत्तु धर्मक्कनुगुणवागिये नडॆदुकॊंडिद्देनॆ. आदुदरिंद ननगॆ निन्न मेलिन भयवादरू एकॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदुक्तमृषिरित्येव तत् सत्यं चारुहासिनि।  
@@ -661,6 +761,13 @@ _शर्मिष्ठा बोली—_ मनोहर मुसकान
 <details><summary>Ganguli</summary>
 
 But dost thou not know that this royal sage is held by me in greater esteem still?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎंदु नीनु राजनन्नु वरिसिदॆयो अंदे नानू कूड अवनन्नु वरिसिदॆ. शोभने! धर्मद प्रकार, सखिय पतियु निन्न पतियू आगबल्ल.
+
+नन्न ज्येष्ठ मत्तु श्रेष्ठ ब्राह्मणि! नीनु नन्न पूजनीयळु. आदरॆ ननगॆ ई राजर्षियु निनगिंत हॆच्चु पूजनीय ऎंदु निनगनिसुवुदिल्लवे?””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -706,6 +813,11 @@ But dost thou not know that this royal sage is held by me in greater esteem stil
 "Vaisampayana said, 'Devayani then, hearing those words of hers, exclaimed, O king, thus, 'Thou hast wronged me, O monarch! I shall not live here any longer.' And saying this, she quickly rose, with tearful eyes, to go to her father. And the king was grieved to see her thus, and alarmed greatly, followed in her foot-steps, endeavouring to appease her wrath. But Devayani, with eyes red with anger, would not desist.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई मातुगळन्नु केळिद देवयानियु हेळिदळु: “राजन्! नीनु नन्न मेलॆ तप्पन्नॆसगिद्दीयॆ. इंदिनिंद नानु इल्लि इरलारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा तस्यास्ततो वाक्यं देवयान्यब्रवीदिदम्।  
@@ -726,6 +838,11 @@ _वैशम्पायनजी कहते हैं—_ शर्मिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि तक्षणवे कण्णिनल्लि नीरु तुंबिसिकॊंडु काव्यन बळि होगलु मेलॆद्द अवळन्नु नोडि राजनु दुःखितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहसोत्पतितां श्यामां दृष्ट्वा तां साश्रुलोचनाम्।  
@@ -745,6 +862,11 @@ _वैशम्पायनजी कहते हैं—_ शर्मिष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संभ्रांत नृपनु अवळ हिंदॆये होगि अवळन्नु तडॆहिडिदु संतविसलु प्रयत्निसिदनु. आदरॆ क्रोधदिंद रक्तलोचनळाद अवळु हिंदिरुगलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -769,6 +891,11 @@ _वैशम्पायनजी कहते हैं—_ शर्मिष
 <details><summary>Ganguli</summary>
 
 Speaking not a word to the king, with eyes bathed in tears, she soon reached the side of her father Usanas, the son of Kavi. And beholding her father, she stood before him, after due salutations.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ चारुलोचनळु राजनिगॆ एनन्नू हेळदे तक्षणवे काव्य उशनसन बळि तलुपिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -796,6 +923,11 @@ Speaking not a word to the king, with eyes bathed in tears, she soon reached the
 And Yayati also, immediately after, saluted and worshipped Bhargava.'
 
 "And Devayani said, 'O father, virtue hath been vanquished by vice. The low have risen, and the high have fallen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆयन्नु नोडिदाक्षणवे अवळु अवनिगॆ नमस्करिसि ऎदिरु निंतुकॊंडळु. अनंतर ययातियू अल्लिगॆ बंदु भार्गवनिगॆ नमस्करिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -834,6 +966,11 @@ And Yayati also, immediately after, saluted and worshipped Bhargava.'
 I have been offended again by Sarmishtha, the daughter of Vrishaparvan.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवयानियु हेळिदळु: “धर्मद मेलॆ अधर्मद विजयवायितु. ऎल्लवू तलॆकॆळगादवु. वृषपर्वन मगळु शर्मिष्ठॆयु नन्नन्नु हिंदॆ हाकिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मेण जितो धर्मः प्रवृत्तमधरोत्तरम्।  
@@ -862,6 +999,11 @@ _देवयानीने कहा—_ पिताजी! अधर्म�
 <details><summary>Ganguli</summary>
 
 Three sons have been begotten upon her by this king Yayati. But, O father, being luckless I have got only two sons! O son of Bhrigu, this king is renowned for his knowledge of the precepts of religion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राज ययातियिंद दुर्भाग्यळाद अवळल्लि मूरु पुत्ररु जनिसिद्दारॆ. आदरॆ नन्नल्लि ऎरडे पुत्ररु जनिसिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -894,6 +1036,11 @@ Three sons have been begotten upon her by this king Yayati. But, O father, being
 But, O Kavya, I tell thee that he hath deviated from the path of rectitude.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+काव्य! धर्मज्ञनॆंदु विख्यात ई राजनु ऎल्ल मर्यादॆगळन्नू अतिक्रमिसिद्दानॆ ऎंदु नानु हेळुत्तिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मज्ञ इति विख्यात एष राजा भृगूद्वह।  
@@ -922,6 +1069,11 @@ But, O Kavya, I tell thee that he hath deviated from the path of rectitude.'
 <details><summary>Ganguli</summary>
 
 "Sukra, hearing all this, said, 'O monarch, since thou hast made vice thy beloved pursuit, though fully acquainted with the precepts of religion, invincible decrepitude shall paralyse thee!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुक्रनु हेळिदनु: “महाराज! धर्मज्ञनागिद्दरू कामक्कागि अधर्मवन्नॆसगिदुदक्कागि जयिसलसाद्य वृद्धाप्यवु ई क्षणदल्लिये निन्नन्नु काडुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -963,6 +1115,15 @@ _शुक्राचार्यने कहा—_ महाराज! त�
 Yayati answered, 'Adorable one, I was solicited by the daughter of the Danava king to fructify her season. I did it from a sense of virtue and not from other motives. That male person, who being solicited by a woman in her season doth not grant her wishes, is called, O Brahmana, by those conversant with the Vedas, a slayer of the embryo.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ययातियु हेळिदनु: “भगवन्! दानवेंद्रन ई अचेतस मगळु तन्न ऋतुविगोस्कर नन्नन्नु याचिसिदाग अदु धर्मवॆंदे तिळिदु नानु ई रीति माडिदॆ.
+
+ब्रह्मन्! ऋतुकालदल्लिद्दवळु वरिसि याचिसिदाग तन्नन्नु तानु अवळिगॆ समर्पिसदिद्दरॆ अंथवनन्नु भ्रूणहत्यॆ माडिदवनु ऎंदु ब्रह्मवादिगळु हेळुत्तारॆ.
+
+अभिकामि स्त्रीयु रहस्यदल्लि अवनन्नु करॆदाग धर्मद प्रकार अवळॊडनॆ मलगदे इद्दवनन्नु भ्रूणहत्यॆ माडिदवनु ऎंदु तिळिदवरु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋतुं वै याचमानाया भगवन् नान्यचेतसा।  
@@ -998,6 +1159,11 @@ _ययाति बोले—_ भगवन्! दानवराजकी �
 <details><summary>Ganguli</summary>
 
 He who, solicited in secret by a woman full of desire and in season, goeth not in unto her, loseth virtue and is called by the learned a killer of the embryo, O son of Bhrigu, for these reasons, and anxious to avoid sin, I went into Sarmishtha.' Sukra then replied, 'Thou art dependent on me. Thou shouldst have awaited my command.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई ऎल्ल कारणगळन्नू समीक्षिसि, अधर्मद भयसंविग्ननागि शर्मिष्ठॆयॊडनॆ कूडिदॆनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1044,6 +1210,11 @@ He who, solicited in secret by a woman full of desire and in season, goeth not i
 Having acted falsely in the matter of thy duty, O son of Nahusha, thou hast been guilty of the sin of theft.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुक्रनु हेळिदनु: “पार्थिव! नीनु नन्न सलहॆयन्नु केळबहुदागित्तु. नाहुष! धर्मद हॆसरिनल्लि मिथ्याचारवन्नॆसगिद नीनु कळ्ळतनवन्नु माडिद्दीयॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नन्वहं प्रत्यवेक्ष्यस्ते मदधीनोऽसि पार्थिव।  
@@ -1079,6 +1250,11 @@ _शुक्राचार्यने कहा—_ राजन्! तु�
 "Vaisampayana continued, 'Yayati, the son of Nahusha, thus cursed by the angry Usanas, was then divested of his youth and immediately overcome by decrepitude. And Yayati said, 'O son of Bhrigu, I have not yet been satiated with youth or with Devayani. Therefore, O Brahmana, be graceful unto me so that decrepitude might not touch me.' Sukra then answered, 'I never speak an untruth. Even now, O king, art thou attacked by decrepitude. But if thou likest, thou art competent to transfer this thy decrepitude to another.' Yayati said, 'O Brahmana, let it be commanded by thee that that son of mine who giveth me his youth shall enjoy my kingdom, and shall achieve both virtue and fame.' Sukra replied, 'O son of Nahusha, thinking of me thou mayst transfer this thy decrepitude to whomsoever thou likest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई रीति नाहुष ययातियु कृद्ध उशननिंद शपिसल्पट्टु क्षणमात्रदल्लि तन्न हिंदिन यौवनवन्नु कळॆदुकॊंडु वृद्धाप्यवन्नु हॊंदिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रुद्धेनोशनसा शप्तो ययातिर्नाहुषस्तदा ।  
@@ -1103,6 +1279,11 @@ _वैशम्पायनजी कहते हैं—_ क्रोधम
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ययातियु हेळिदनु: “भृगूद्वह! इन्नू कूड नानु देवयानियॊंदिगॆ यौवन सुखदल्लि अतृप्तनागिद्देनॆ. ब्राह्मण! ई वृद्धाप्यवु नन्नन्नु आवरिसदहागॆ करुणिसु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1134,6 +1315,11 @@ _ययाति बोले—_ भृगुश्रेष्ठ! मैं �
 That son who shall give thee his youth shall become thy successor to the throne.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुक्रनु हेळिदनु: “भूमिप! नानु ई मातुगळन्नु सुम्मने हेळिल्ल. वृद्धाप्यवु निन्नन्नु हिडिदिदॆ. आदरॆ नीनु इच्छिसिदरॆ निन्न ई वृद्धाप्यवन्नु इन्नॊब्बनिगॆ कॊडबहुदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं मृषा ब्रवीम्येतज्जरां प्राप्तोऽसि भूमिप।  
@@ -1158,6 +1344,11 @@ _शुक्राचार्यजीने कहा—_ भूमिपा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ययातियु हेळिदनु: “ब्राह्मण! तन्न यौवनवन्नु ननगॆ कॊडुव मगनु नन्न राज्य, पुण्य मत्तु कीर्तिगळिगॆ पात्रनागलि ऎंदु अनुमतियन्नु नीडु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1198,6 +1389,13 @@ _ययाति बोले—_ ब्रह्मन्! मेरा जो 
 He shall also have long life, wide fame, and numerous progeny!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुक्रनु हेळिदनु: “नहुषात्मज! नीनु नन्नन्नु मनस्सिनल्लि नॆनॆसिकॊंडु निनगिष्टविद्दवनिगॆ निन्न वृद्धाप्यवन्नु कॊडबल्लॆ. ई रीति नीनु याव पापवन्नू हॊंदुवुदिल्ल.
+
+तन्न यौवनवन्नु निनगित्त मगनु राजनागुत्तानॆ, आयुष्मंतनागुत्तानॆ. कीर्तिवंतनागुत्तानॆ मत्तु बहळ पुत्ररन्नु पडॆयुत्तानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संक्रामयिष्यसि जरां यथेष्टं नहुषात्मज।  
@@ -1209,6 +1407,11 @@ He shall also have long life, wide fame, and numerous progeny!'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _शुक्राचार्यने कहा—_ नहुषनन्दन! तुम भक्तिभावसे मेरा चिन्तन करके अपनी वृद्धावस्थाका इच्छानुसार दूसरेके शरीरमें संचार कर सकोगे। उस दशामें तुम्हें पाप भी नहीं लगेगा। जो पुत्र तुम्हें (प्रसन्नतापूर्वक) अपनी युवावस्था देगा, वही राजा होगा, साथ ही दीर्घायु, यशस्वी तथा अनेक संतानोंसे युक्त होगा॥४१-४२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि ययाति-उपाख्यानदल्लि ऎप्पत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

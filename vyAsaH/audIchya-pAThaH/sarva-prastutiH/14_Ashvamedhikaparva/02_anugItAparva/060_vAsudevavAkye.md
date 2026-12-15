@@ -14,6 +14,11 @@ title_full = "060 वसुदेवजीके पूछनेपर श्र
 
 वसुदेवजीके पूछनेपर श्रीकृष्णका उन्हें महाभारत-युद्धका वृत्तान्त संक्षेपसे सुनाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु तन्न तंदॆ-तायियरिगॆ कुरुवीरर संग्राम-निधनगळ कुरितु वर्णिसिदुदु (1-36).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "060 वसुदेवजीके पूछनेपर श्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वसुदेवनु हेळिदनु: “वार्ष्णेय! परम अद्भुतवाद आ संग्रामद कुरितु जनरु मातनाडिकॊळ्ळुवुदन्नु केळिद्देनॆ. पुत्र! अनुदिनद युद्धद कुरितु हेळु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -61,6 +71,11 @@ _वसुदेवजीने पूछा—_ वृष्णिनन्द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाभुज! नीनादरो अदर प्रत्यक्षदर्शियू कार्यज्ञनू आगिरुवॆ. अनघ! आदुदरिंद आ संग्रामवु हेगॆ नडॆयितो हागॆ हेळु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं तु प्रत्यक्षदर्शी च रूपज्ञश्च महाभुज।  
@@ -90,6 +105,11 @@ _वसुदेवजीने पूछा—_ वृष्णिनन्द�
 <details><summary>Ganguli</summary>
 
 "Vasudeva said, 'O thou of Vrishni's race, I have repeatedly heard men speaking of the wonderful battle (between the Kurus and the Pandavas). Thou, however, O mighty-armed one, hast witnessed it with thy own eyes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म पांडवरॊडनॆ नडॆद भीष्म-कर्ण-कृप-द्रोण-शल्यरे मॊदलादवर मत्तु नानादेश निवासिगळ, नानावेष-आकृति-बुद्धिगळिद्द अनेक अस्त्रकोविद अन्य क्षत्रियर आ युद्धवु हेगॆ नडॆयितु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -142,6 +162,11 @@ _वसुदेवजीने पूछा—_ वृष्णिनन्द�
 Do thou, therefore, O sinless one, describe the battle in detail.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ केळलु बळियल्लिद्द तंदॆ-तायियरिगॆ पुंडरीकाक्षनु कुरुवीरर संग्राम-निधनगळ कुरितु वर्णिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः पुण्डरीकाक्षः पित्रा मातुस्तदन्तिके।  
@@ -181,6 +206,11 @@ Indeed, tell me how that battle took place between the high-souled Pandavas (on 
 "Vasudeva said, 'The feats were highly wonderful that were achieved by those high-souled Kshatriyas. In consequence of their large number, they are incapable of being enumerated in even hundreds of years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “महात्म क्षत्रियर अति अद्भुत कर्मगळु बहळवागिद्दवु. अवुगळन्नु वर्णिसलु नूरु वर्षगळू साकागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्यद्‌भुतानि कर्माणि क्षत्रियाणां महात्मनाम्।  
@@ -211,6 +241,11 @@ _श्रीकृष्णने कहा—_ पिताजी! महा�
 <details><summary>Ganguli</summary>
 
 I shall however, mention only the foremost of them. Do thou listen, therefore, to me as I mention in brief those feats achieved by the kings of Earth. O thou of godlike splendour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमरद्युते! पृथ्वीशर कर्मगळल्लि प्रधानवादवुगळन्नु संक्षिप्तवागि हेळुत्तेनॆ. केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -244,6 +279,11 @@ I shall however, mention only the foremost of them. Do thou listen, therefore, t
 Bhishma of Kuru's race became the generalissimo, having eleven divisions of the Kaurava princes under his command, like Vasava of the celestial forces.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळिगॆ वासव इंद्रनु हेगो हागॆ कौरवर हन्नॊंदु अक्षोहिणी सेनॆगळिगॆ कौरव्य भीष्मनु सेनापतियागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मः सेनापतिरभूदेकादशचमूपतिः ।  
@@ -275,6 +315,11 @@ Bhishma of Kuru's race became the generalissimo, having eleven divisions of the 
 Sikhandin of great intelligence, protected by the blessed Arjuna, became the leader of the seven divisions of the sons of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडुपुत्रर एळु अक्षोहिणिगॆ धीमान् शिखंडियु, धीमत सव्यसाचियिंद रक्षणॆयडियल्लि, नेतारनागिद्दनु[^bmr_14_059_59_1].
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिखण्डी पाण्डुपुत्राणां नेता सप्तचमूपतिः।  
@@ -300,6 +345,11 @@ Sikhandin of great intelligence, protected by the blessed Arjuna, became the lea
 The battle between the Kurus and the Pandavas (under these leaders) raged for ten days. It was so fierce as to make one's hair stand on its end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म कुरु-पांडवर नडुवॆ हत्तु दिनगळु रोमांचकारी महा युद्धवु नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तदभवद् युद्धं दशाहानि महात्मनाम्।  
@@ -323,6 +373,11 @@ The battle between the Kurus and the Pandavas (under these leaders) raged for te
 <details><summary>Ganguli</summary>
 
 Then Sikhandin, in great battle, aided by the wielder of Gandiva, slew, with innumerable arrows, the son of Ganga fighting bravely.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर महारणदल्लि युद्धमाडुत्तिद्द गांगेयनन्नु गांडीवधन्वियॊडनॆ शिखंडियु अनेक बाणगळिंद हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -356,6 +411,11 @@ Then Sikhandin, in great battle, aided by the wielder of Gandiva, slew, with inn
 Lying on a bed of arrows, Bhishma waited like an ascetic till the sun leaving his southward path entered on his northerly course when that hero gave up his life-breaths.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग शरतल्पगतनाद आ मुनियु दक्षिणायनवन्नु कळॆदु उत्तरायणवु बंदाग कालन वशनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकरोत् स ततः कालं शरतल्पगतो मुनिः।  
@@ -381,6 +441,11 @@ Lying on a bed of arrows, Bhishma waited like an ascetic till the sun leaving hi
 Then Drona, that foremost of all persons conversant with arms, that greatest of men under Duryodhana, like Kavya himself of the lord of the Daityas, became generalissimo.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर दैत्यरिगॆ काव्यनु हेगो हागॆ कौरवेंद्रनिगॆ अस्त्रविदुषरल्लि श्रेष्ठ प्रवीर द्रोणनु सेनापतियादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सेनापतिरभूद् द्रोणोऽस्त्रविदुषां वरः।  
@@ -400,6 +465,11 @@ Then Drona, that foremost of all persons conversant with arms, that greatest of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम समरश्लाघी द्रोणनु कृप-कर्णादिगळिंद रक्षितगॊंडिद्द कौरवर अळिदुळिद ऒंभत्तु अक्षोहिणी सेनॆय नेतारनागिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -428,6 +498,11 @@ That foremost of regenerate persons, ever boasting of his prowess in battle, was
 Dhrishtadyumna conversant with many mighty weapons, and possessed of great intelligence, became the leader of the Pandavas. He was protected by Bhima like Varuna protected by Mitra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मित्रनिंद वरुणनु हेगो हागॆ तेजस्वी भीमनिंद रक्षिसल्पट्ट महास्त्रविदु धृष्टद्युम्ननु पांडवर नेतारनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृष्टद्युम्नस्त्वभून्नेता पाण्डवानां महास्त्रवित् ।  
@@ -451,6 +526,11 @@ Dhrishtadyumna conversant with many mighty weapons, and possessed of great intel
 <details><summary>Ganguli</summary>
 
 That high-souled hero, always desirous of measuring his strength with Drona, supported by the (remnant of the) Pandava army, and recollecting the wrongs inflicted (by Drona) on his sire (Drupada, the king of the Panchalas), achieved great feats in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऐदु अक्षोहिणी सेनॆगळिंद परिवृतनाद आ महामनस्वी धृष्टद्युम्ननु द्रोणनिंद तन्न तंदॆगाद अपमानवन्नु स्मरिसिकॊळ्ळुत्ता रणदल्लि महाकर्मगळन्नॆसगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -478,6 +558,11 @@ That high-souled hero, always desirous of measuring his strength with Drona, sup
 In that encounter between Drona and the son of Prishata, the kings assembled from diverse realms were nearly exterminated. That furious battle lasted for five days.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोण-पार्षतर आ संग्रामदल्लि नाना दिक्कुगळिंद आगमिसिद्द प्रायशः ऎल्ल वीर पृथ्वीपालर निधनवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्ते पृथिवीपाला द्रोणपार्षतसंगरे ।  
@@ -501,6 +586,11 @@ In that encounter between Drona and the son of Prishata, the kings assembled fro
 <details><summary>Ganguli</summary>
 
 At the conclusion of that period, Drona, exhausted, succumbed to Dhrishtadyumna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ परमदारुण युद्धवु ऐदु दिनगळु नडॆयितु. नंतर परिश्रांतनाद द्रोणनु धृष्टद्युम्नन वशनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -528,6 +618,11 @@ At the conclusion of that period, Drona, exhausted, succumbed to Dhrishtadyumna.
 After that, Karna became the generalissimo of Duryodhana's forces.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर दुर्योधनन सेनॆयल्लि युद्धदल्लि अळिदुळिदिद्द ऐदु अक्षोहिणी सेनॆगॆ कर्णनु सेनापतियादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सेनापतिरभूत् कर्णो दौर्योधने बले।  
@@ -551,6 +646,11 @@ After that, Karna became the generalissimo of Duryodhana's forces.
 <details><summary>Ganguli</summary>
 
 He was supported in battle by the remnant of the Kaurava host which numbered five Akshauhinis. Of the sons of Pandu there were then three Akshauhinis. After the slaughter of innumerable heroes, protected by Arjuna, they came to battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग पांडुपुत्रर मूरु अक्षोहिणी सेनॆयन्नु बीभत्सुवु रक्षिसुत्तिद्दनु. बहळष्टु प्रवीररु हतरागिद्दरू अदु युद्धसन्नद्धवागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -578,6 +678,11 @@ He was supported in battle by the remnant of the Kaurava host which numbered fiv
 The Suta's son Karna, though a fierce warrior, encountering Partha, came to his end on the second day, like an insect encountering a blazing fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर ऎरडनॆय दिनद दारुण युद्धदल्लि पतंगवु पावकद कडॆ हारि होगुवंतॆ पार्थनन्नु ऎदुरिसि सौतियु पंचत्ववन्नु हॊंदिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पार्थं समासाद्य पतङ्ग इव पावकम्।  
@@ -598,6 +703,11 @@ The Suta's son Karna, though a fierce warrior, encountering Partha, came to his 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हतनागलु निरुत्साहगॊंड हतौजस कौरव्यर मूरु अक्षोहिणी सेनॆगॆ मद्रेशनु नायकनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हते कर्णे तु कौरव्या निरुत्साहा हतौजसः।  
@@ -617,6 +727,11 @@ The Suta's son Karna, though a fierce warrior, encountering Partha, came to his 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनेक वाहनगळन्नु कळॆदुकॊंडु निरुत्साहगॊंडिद्द अळिदुळिद पांडवर ऒंदु अक्षोहिणी सेनॆगॆ युधिष्ठिरनु नायकनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -645,6 +760,11 @@ After the fall of Karna, the Kauravas became dispirited and lost all energy. Num
 The king Yudhishthira, in the battle that ensued, achieved the most difficult feats and slew, before half the day was over, the king of the Madras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंदिन अर्ध दिनदल्लिये मद्रराजनन्नु संहरिसि कुरुराज युधिष्ठिरनु दुष्कर कर्मवन्नॆसगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवधीन्मद्रराजानं कुरुराजो युधिष्ठिरः ।  
@@ -668,6 +788,11 @@ The king Yudhishthira, in the battle that ensued, achieved the most difficult fe
 <details><summary>Ganguli</summary>
 
 After the fall of Salya, the high-souled Sahadeva of immeasurable prowess slew Sakuni, the man who had brought about the quarrel (between the Pandavas and the Kurus).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शल्यनु हतनागलु महामनस्वि अमितविक्रमि सहदेवनु आ कलहक्कॆ मूलकारणनागिद्द शकुनियन्नु संहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -701,6 +826,11 @@ After the fall of Salya, the high-souled Sahadeva of immeasurable prowess slew S
 After the fall of Sakuni, the royal son of Dhritarashtra, whose army had suffered an extensive carnage and who on that account had become exceedingly cheerless, fled from the field, armed with his mace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शकुनियु हतनाद नंतर धार्तराष्ट्र दुर्मनस्वि राज दुर्योधननु गदापाणियागि हतरागदे उळिदिद्द सैनिकरन्नु बिट्टु हॊरटुहोदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहते शकुनौ राजा धार्तराष्ट्रः सुदुर्मनाः।  
@@ -724,6 +854,11 @@ After the fall of Sakuni, the royal son of Dhritarashtra, whose army had suffere
 <details><summary>Ganguli</summary>
 
 Then Bhimasena of great prowess, filled with wrath, pursued him and discovered him within the waters of the Dwaipayana lake. With the remnant of their army, the Pandavas surrounded the lake and, filled with joy, encountered Duryodhana concealed within the waters. Their wordy shafts, penetrating through the waters, pierced Duryodhana. Rising up from the lake, the latter approached the Pandavas, armed with his mace, desirous of battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संक्रुद्धनाद प्रतापवान् भीमसेननु अवनन्ने हिंबालिसि होगि द्वैपायन सरोवरदल्लि नीरिनॊळगॆ कुळितिद्द अवनन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -752,6 +887,11 @@ Then Bhimasena of great prowess, filled with wrath, pursued him and discovered h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग पंच पांडवरु हृष्टरागि उळिद सेनॆगळिंद सरोवरदल्लिद्द अवनन्नु सुत्तुवरॆदु निंतरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतशिष्टेन सैन्येन समन्तात् परिवार्य तम्।  
@@ -778,6 +918,11 @@ Then Bhimasena of great prowess, filled with wrath, pursued him and discovered h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीरिनॊळगिद्द दुर्योधननु पांडवर वाग्बाणगळिंद अत्यंत गासियागि युद्धमाडलु गदापाणियागि नीरिनिंद मेलॆद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विगाह्य सलिलं त्वाशु वाग्बाणैर्भृशविक्षतः।  
@@ -803,6 +948,11 @@ Then Bhimasena of great prowess, filled with wrath, pursued him and discovered h
 Then, in the great battle that ensued, the royal son of Dhritarashtra was slain by Bhimasena who put forth his great prowess, in the presence of many kings. After this the remnant of the Pandava army, as it slept in the camp, was slaughtered at night time by Drona's son who was unable to put up with the slaughter of his father (at the hands of Dhrishtadyumna).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग पृथ्वीपालरु नोडुत्तिद्दंतॆये नडॆद महा युद्धदल्लि राजा धार्तराष्ट्रनु भीमसेनन विक्रमदिंद हतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स निहतो राजा धार्तराष्ट्रो महारणे।  
@@ -822,6 +972,11 @@ Then, in the great battle that ensued, the royal son of Dhritarashtra was slain 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर पितुर्वधॆयन्नु सहिसिकॊळ्ळलारद द्रोणपुत्रनु रात्रि शिबिरदल्लि मलगिद्द पांडव सेनॆयन्नु संहरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -850,6 +1005,11 @@ Their sons slain, their forces slain, only the five sons of Pandu are alive with
 With Kripa and the Bhoja prince Kritavarman, the son of Drona represents the unslain remnant of the Kaurava army.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु, ऎरडनॆयवनागि युयुधान सात्यकि मत्तु ऐवरु पांडवरु इवरन्नु बिट्टु सेनॆगळॆल्लवू नाशवादवु, पुत्ररु हतरादरु मत्तु मित्ररू हतरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतपुत्रा हतबला हतमित्रा मया सह।  
@@ -873,6 +1033,11 @@ With Kripa and the Bhoja prince Kritavarman, the son of Drona represents the uns
 <details><summary>Ganguli</summary>
 
 Dhritarashtra's son Yuyutsu also escaped slaughter in consequence of his having adopted the side of the Pandavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर कडॆयल्लि कृप-भोज कृतवर्मरॊंदिगॆ द्रौणियु युद्धदिंद मुक्तरागि बदुकुळिदरु. कौरव्य युयुत्सुवू कूड पांडवर आश्रयवन्नु पडॆदुदरिंद उळिदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -900,6 +1065,11 @@ Dhritarashtra's son Yuyutsu also escaped slaughter in consequence of his having 
 Upon the slaughter of the Kaurava king (Suyodhana) with all his followers and allies, Vidura and Sanjaya have come to the presence of king Yudhishthira the just. Even thus did that battle occur, O lord, for eight and ten days. Many kings of Earth, slain therein, have ascended to Heaven.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनुयायिगळॊंदिगॆ कौरवेंद्र सुयोधननु हतनागलु विदुर-संजयरु धर्मराजनन्ने आश्रयिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निहते कौरवेन्द्रे तु सानुबन्धे सुयोधने।  
@@ -919,6 +1089,11 @@ Upon the slaughter of the Kaurava king (Suyodhana) with all his followers and al
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! हदिनॆंटु अक्षोहिणी सेनॆगळु मत्तु पृथ्वीपालरु हतरागि स्वर्गवन्नु सेरिद आ महायुद्धवु ई रीति नडॆयितु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -950,6 +1125,18 @@ Upon the slaughter of the Kaurava king (Suyodhana) with all his followers and al
 "Vaisampayana continued, 'The Vrishnis, as they heard, O king, that dreadful account became filled with grief and sorrow and pain.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महाराज! आ रोमहर्षण कथॆयन्नु केळिद वृष्णिगळु दुःख-हर्षगळिंद पीडितरादरु.”
+
+
+
+
+
+
+[^bmr_14_059_59_1] संजयनु धृतराष्ट्रनिगॆ नीडिद युद्धविवरणॆय प्रकार महाभारत युद्धद मॊदलिनिंद कडॆयवरॆगू धृष्टद्युम्नने पांडवर सेनानायकनागिद्दनु. आदरॆ भीष्मनन्नु संहरिसलु शिखंडियन्नु अवन ऎदिरु निल्लिसलु पांडवरु प्रयत्नपट्टिद्दुदरिंद कृष्णनु भीष्मन वधॆय प्रसंगदल्लि शिखंडिये पांडवर नायकनागिद्दनॆंदु हेळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृण्वतां तु महाराज कथां तां लोमहर्षणाम्।  
@@ -959,6 +1146,11 @@ Upon the slaughter of the Kaurava king (Suyodhana) with all his followers and al
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ महाराज! रोंगटे खड़े कर देनेवाली उस युद्ध-वार्ताको सुनकर वृष्णिवंशी लोग दुःख-शोकसे व्याकुल हो गये॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि वासुदेववाक्य ऎन्नुव ऐवत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

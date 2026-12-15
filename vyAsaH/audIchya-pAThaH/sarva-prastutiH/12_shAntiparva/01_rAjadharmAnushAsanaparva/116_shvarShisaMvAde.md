@@ -14,6 +14,11 @@ title_full = "116 सज्जनोंके चरित्रके विष
 
 सज्जनोंके चरित्रके विषयमें दृष्टान्तरूपसे एक महर्षि और कुत्तेकी कथा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ऋषि मत्तु नायिय कथॆ (1-44).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +69,13 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 That history has connection with the present topic.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “लोकदल्लि सज्जनर आचरणॆगळ कुरितु निदर्शनकरवाद ई पुरातन इतिहासवन्नु उदाहरिसुत्तारॆ. [^bmr_12_117_117_2]
+
+[^bmr_12_117_117_2]: दक्षिणात्य पाठदल्लि इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: युधिष्ठिर उवाच। न संति कुलजा यत्र सहायाः पार्थिवस्य तु। अकुलीनश्च कर्यव्या न वा भरतसत्तम।। (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -101,6 +113,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 I heard it in the hermitage of Rama, the son of Jamadagni, recited by many foremost of Rishis. In a certain large forest uninhabited by human beings, there lived an ascetic upon fruit and roots observing rigid vows, and with his senses under control.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे अर्थवन्नु नीडुव विषयवन्नु तपोवनदल्लि ऋषिसत्तमरु जामदग्नि रामनिगॆ हेळिदुदन्नु नानु केळिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्यैवार्थस्य सदृशं यच्छ्रुतं मे तपोवने।  
@@ -131,6 +148,11 @@ I heard it in the hermitage of Rama, the son of Jamadagni, recited by many forem
 Observant also of stringent regulations and self-restraint, of tranquil and pure soul, always attentive to Vedic recitations, and of heart cleansed by fasts, he adopted a life of goodness towards all creatures. Possessed of great intelligence, as he sat on his seat, the goodness of his behaviour having been known to all the creatures that lived in that forest, they used to approach him with affection. Fierce lions and tigers, infuriated elephants of huge size, leopards, rhinoceroses, bears, and other animals of fierce aspect, subsisting upon blood, used to come to the Rishi and address him the usual questions of polite enquiry. Indeed, all of them behaved towards him like disciples and slaves and always did unto him what was agreeable. Coming to him they addressed the usual enquiries, and then went away to their respective quarters. One domestic animal, however, lived there permanently, never leaving the Muni at any time. He was devoted to the sage and exceedingly attached to him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु महा निर्जन वनदल्लि मूलफलगळन्ने सेविसुत्तिद्द नियतात्म नियतेंद्रिय ऋषियोर्वनिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वने महति कस्मिंश्चिदमनुष्यनिषेविते ।  
@@ -151,6 +173,11 @@ Observant also of stringent regulations and self-restraint, of tranquil and pure
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तम दीक्षॆयन्नु कैगॊंडिद्द आ शांत, स्वाध्यायपर, परम शुचि, विशुद्धात्मा, उपवासव्रतवन्नु कैगॊंडिद्द अवनु सततवू सत्पथदल्लिये स्थितनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीक्षादमपरः शान्तः स्वाध्यायपरमः शुचिः।  
@@ -170,6 +197,11 @@ Observant also of stringent regulations and self-restraint, of tranquil and pure
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सद्भावदिंद अल्लि कुळितिद्द धीमतनन्नु कंडु वनचारिणी सर्व सत्त्वगळू अवन समीपक्कॆ बरतॊडगिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -195,6 +227,11 @@ Observant also of stringent regulations and self-restraint, of tranquil and pure
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सिंह-व्याघ्रगळू, शरभगळू, मदिसिद महागजगळू, चिरतॆगळु, खड्गमृगगळु, भल्लूकगळु मत्तु अन्य भीमदर्शन मृगगळु ऎल्लवू मांसाहारिगळागिद्दरू आ ऋषिय बळिबंदु शिष्यरंतॆ तलॆतग्गिसि अवनु सुखवागिद्दीरा ऎंदु केळिदुदक्कॆ सुखदिंदिद्देवॆ ऎंदु हेळिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -246,6 +283,11 @@ Observant also of stringent regulations and self-restraint, of tranquil and pure
 Weak and emaciated with fasts, he subsisted upon fruit and roots and water, and was tranquil and Of inoffensive aspect.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन कुशल प्रश्नॆगॆ उत्तरवन्नित्तु अवॆल्लवू ऎल्लिंद बंदिद्दवो अल्लिगॆ होदवु. ऒंदु ग्राम्य प्राणियु मात्र आ महामुनियन्नु बिट्टु होगलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दत्त्वा च ते सुखप्रश्नं सर्वे यान्ति यथागतम्।  
@@ -272,6 +314,11 @@ Weak and emaciated with fasts, he subsisted upon fruit and roots and water, and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदु आ मुनिय भक्तनू अनुरक्तनू आगिद्दुकॊंडु, सततवू फलमूलगळन्नु मात्र तिंदु उपवासमाडुत्तित्तु. उपवासदिंद कृशनू अबलनू आगिद्द आ शांत प्राणियु शिष्यनंतॆये नडॆदुकॊळ्ळुत्ता अल्लिये उळिदुकॊंडुबिट्टितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भक्तोऽनुरक्तः सततमुपवासकृशोऽबलः ।  
@@ -295,6 +342,11 @@ Weak and emaciated with fasts, he subsisted upon fruit and roots and water, and 
 <details><summary>Ganguli</summary>
 
 Lying at the feet of that high-souled Rishi as the latter sat, the dog, with a heart like that of a human being, became exceedingly attached to him in consequence of the affection with which he was treated. One day a leopard of great strength came there, subsisting upon blood. Of a cruel disposition and always filled with delight at the prospect of prey, the fierce animal looked like a second Yama.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महामुनि ऋषिय पादमूलदल्लि कुळितुकॊंडिद्द अदक्कॆ तानू मनुष्यने ऎंब भावनॆयु मूडित्तु मत्तु अदु अवनन्नु स्नेहपाशदिंद बंधिसिबिट्टितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -327,6 +379,11 @@ Lying at the feet of that high-souled Rishi as the latter sat, the dog, with a h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग महावीर्य रक्तभोजी, तन्न स्वार्थवन्नु साधिसिकॊळ्ळुवुदरल्लिये गुरियिट्टिद्द चिरतॆयॊंदु क्रूर काल अंतकनंतॆ बायारि बायिकळॆदु नालिगॆचाचि, बालवन्नु हॊडॆयुत्ता, तन्न बायारिकॆयन्नु तणिसुव आमिषवन्नु बयसि आक्रमणमाडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -378,6 +435,11 @@ Licking the corners of his mouth With the tongue, and lashing his tail furiously
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! मेलेरलु बरुत्तिद्द आ क्रूर प्राणियन्नु नोडि जीवितार्थी नायियु मुनिगॆ इदन्नु हेळितु. महामते! अदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा तं क्रूरमायान्तं जीवितार्थी नराधिप।  
@@ -408,6 +470,11 @@ Licking the corners of his mouth With the tongue, and lashing his tail furiously
 <details><summary>Ganguli</summary>
 
 It wishes to slay me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“महामुने! नायिगळिगॆ शत्रुवाद आ चिरतॆयु नन्नन्नु कॊल्ललु बयसुत्तिदॆ. निन्न दयॆयिंद ननगॆ भयवागदंतॆ माडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -474,6 +541,11 @@ It wishes to slay me.
 O great sage, do thou act in such a way that all my fears from this animal may be dispelled through thy grace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुनियु हेळिदनु: “ई चिरतॆय मेलॆ भयपडबेड! अदु ऎंदू निन्न मृत्युवागलारदु. पुत्रक! नीनीगले ई नायिय रूपवन्नु बिट्टु चिरतॆये आगुवॆ!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न भयं द्वीपिनः कार्यं मृत्युतस्ते कथंचन।  
@@ -511,6 +583,11 @@ _मुनिने कहा—_ बेटा! अपने लिये मृ
 O thou of mighty arms, without doubt thou art possessed of omniscience.' Acquainted with the thoughts of all creatures, the sage felt that the dog had ample cause for fear. Possessed of the six attributes and capable of reading the voices of all animals, the sage said the following words.'
 
 "The sage said, 'Thou shalt have no fear of death from leopards any longer. Let thy natural form disappear and be thou a leopard, O son!' At these words, the dog was transformed into a leopard with skin bright as gold. With stripes on his body and with large teeth, thenceforth he began to live in that forest fearlessly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आग नायियु चिरतॆयागि परिवर्तितगॊंडितु. चिन्नदंतॆ थळथळिसुव आकृतियिद्द आ चित्रांग चिरतॆयु संतोषदिंद निर्भयवागि वनदल्लि वासिसतॊडगितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -564,6 +641,11 @@ Meanwhile, the leopard, seeing before him an animal of his own species, immediat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग बायारिकॆयिंद बळलिद्द महारौद्र व्याघ्रवु आ चिरतॆय रक्तवन्नु कुडियलु बयसि बायिकळॆदु कटवायिगळन्नु नॆक्कुत्ता बंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभ्ययान्महारौद्रो व्यादितास्यः क्षुधान्वितः ।  
@@ -593,6 +675,11 @@ Meanwhile, the leopard, seeing before him an animal of his own species, immediat
 <details><summary>Ganguli</summary>
 
 Some time after, there came into the hermitage a fierce and hungry tiger with open mouth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बायारिकॆयिंद बळलिद्द कोरॆदाडॆगळिद्द आ वनगोचर व्याघ्रवन्नु नोडि जीवद रक्षणार्थवागि आ चिरतॆयु ऋषियन्नु शरणुहॊक्कितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -625,6 +712,11 @@ Some time after, there came into the hermitage a fierce and hungry tiger with op
 Licking the corners of his mouth with the tongue, and eagerly desirous of drinking blood, that tiger began to approach towards the animal that had been transformed into a leopard. Beholding the hungry tiger of terrible teeth approach that forest, the (transformed) leopard sought the Rishi's protection for saving his life. The sage, who showed great affection for the leopard in consequence of the latter's living in the same place with him, forthwith transformed his leopard into a tiger powerful for all foes. The tiger seeing a beast of his own species did him no injury, O king. The dog, having in course of time been transformed into a powerful tiger subsisting upon flesh and blood, abstained from his former food which had consisted of fruit and roots. Indeed, from that time, O monarch, the transformed tiger lived, subsisting upon the other animals of the forest, like a true king of beasts.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहवासजनितवाद उत्तम स्नेहवन्नु उळिसिकॊळ्ळलु आ ऋषियु चिरतॆयन्नु अदर शत्रुविगिंतलू बलिष्ठवाद व्याघ्रवन्नागि परिवर्तिसिदनु. विशांपते! अदन्नु नोडिद हुलियु हुलियाद चिरतॆयन्नु कॊल्ललिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संवासजं परं स्नेहमृषिणा कुर्वता तदा।  
@@ -644,6 +736,11 @@ Licking the corners of his mouth with the tongue, and eagerly desirous of drinki
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+व्याघ्रत्ववन्नु पडॆद आ नायियु बलशाली मांसाहारियायितु. फलमूलगळन्नु तिन्नुवुदरल्लि अदर आसक्तियु कडिमॆयायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -665,6 +762,11 @@ Licking the corners of his mouth with the tongue, and eagerly desirous of drinki
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! मृगपति सिंहवु नित्यवू वनचर प्राणिगळ मांसवन्नु तिन्नलु बयसुवंतॆ हुलियाद नायियू मांसक्कॆ हातॊरॆयतॊडगितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

@@ -14,6 +14,11 @@ title_full = "077 केकयराज तथा राक्षसका उ�
 
 केकयराज तथा राक्षसका उपाख्यान और केकयराज्यकी श्रेष्ठताका विस्तृत वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+केकयराज-राक्षस संवाद (1-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "077 केकयराज तथा राक्षसका उ�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Of whose wealth, O bull of Bharata's race, is the king regarded to be the lord? And what conduct also should the king adopt? Discourse to me on this, O grandsire.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भरतर्षभ! पितामह! यार वित्तद मेलॆ राजन अधिकारविरुत्तदॆ? राजनु याव वृत्तियन्नु अवलंबिसिरबेकु? अदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _युधिष्ठिरने पूछा—_ भरतकुलभूष�
 "Bhishma said, 'The Vedas declare that the king is the lord of the wealth that belongs to all persons except Brahmanas, as also of those Brahmanas that are not observant of their proper duties. The king should not spare those Brahmanas that are not observant of their duties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ब्राह्मणनल्लदवरॆल्लर वित्तद स्वामियु राजनॆंदु वेदसिद्धांत. तम्म कर्मगळल्लि तॊडगिरदे इद्द ब्राह्मणर स्वत्तू राजनद्दे ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अब्राह्मणानां वित्तस्य स्वामी राजेति वैदिकम्।  
@@ -88,6 +103,11 @@ _भीष्मजीने कहा—_ राजन्! ब्राह्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तम्म कर्मगळल्लि तॊडगिरदे इरुव ब्राह्मणरन्नु ऎंदू राजनु उपेक्षिसबारदु. इदु हिंदिन राजरुगळ नडतॆ ऎंदु साधुगळु हेळुत्तिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +134,11 @@ _भीष्मजीने कहा—_ राजन्! ब्राह्�
 The righteous say that this is the ancient custom of kings. That king, O monarch, in whose dominion a Brahmana becomes a thief, is regarded to be the author of that misdeed. It is the king that becomes sinful on that account.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज्यदल्लि ब्राह्मणनु कळ्ळनागुवुदक्कॆ राजने अपराधि ऎंदू अवनिगे आ पापवु तगलुत्तदॆयॆंदू अभिप्रायविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य स्म विषये राज्ञः स्तेनो भवति वै द्विजः।  
@@ -137,6 +162,11 @@ The righteous say that this is the ancient custom of kings. That king, O monarch
 <details><summary>Ganguli</summary>
 
 In consequence of such a circumstance, kings regard themselves to be worthy of reproach. All righteous kings, therefore, provide Brahmanas with the means of support.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आगिन कालद राजरू कूड ब्राह्मणरु धर्मभ्रष्टरागलु तावे कारणरॆंदु तिळिदुकॊळ्ळुत्तिद्दरु. आदुदरिंद राजर्षिगळु ऎल्ल ब्राह्मणरन्नू, धर्मभ्रष्टरागद रीतियल्लि परिपालिसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -169,6 +199,11 @@ In consequence of such a circumstance, kings regard themselves to be worthy of r
 In this connection is cited the old narrative of the speech made by the king of the Kaikeyas unto a Rakshasa while the latter was about to abduct him away. Of rigid vows and possessed of Vedic lore, the king of the Kaikeyas, O monarch, while living in the woods, was forcibly seized on a certain occasion by a Rakshasa.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवागिरुव राक्षसनिंद अपहरिसल्पट्ट केकयराजन गीतॆयन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -188,6 +223,11 @@ In this connection is cited the old narrative of the speech made by the king of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अरण्यदल्लि संशितव्रतनागि स्वाध्याय निरतनागिद्द केकयर अधिपतियन्नु ओर्व दारुण राक्षसनु हिडिदुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -217,6 +257,11 @@ In this connection is cited the old narrative of the speech made by the king of 
 <details><summary>Ganguli</summary>
 
 "The king said, 'There is no thief in my territories, nor any person of wicked behaviour, nor any one that drinks alcohol. There is no one in my dominions who has not his sacred fire or who does not perform sacrifices. How then hast thou been able to possess my heart?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “नन्न जनपददल्लि कळ्ळनिल्ल, नीचनिल्ल. मद्यपान माडुववनू इल्ल. अग्निहोत्रवन्नु माडदवनु, यज्ञवन्नु माडदवनु यारू इल्ल. हीगिद्दरू नीनु नन्न देहवन्नु प्रवेशिसिरुवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -256,6 +301,11 @@ _यह देख राजाने उस राक्षससे कहा�
 There is no Brahmana in my dominions who is not possessed of learning or who is not observant of vows or who has not drunk Soma. There is no one who has not his sacred fire or who does not perform sacrifices. How then hast thou been able to possess my soul?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न राज्यदल्लि विद्वांसनल्लद ब्राह्मणनिल्ल. उत्तम व्रतानुष्ठानगळन्नु माडदवनु इल्ल. यज्ञदल्लि सोमपानवन्नु माडदवनिल्ल. अग्नियिल्लदे इरुववनिल्ल. यज्ञमाडदवनिल्ल. हीगिद्दरू नीनु नन्न शरीरवन्नु प्रवेशिसिरुवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च मे ब्राह्मणोऽविद्वान्नाव्रती नाप्यसोमपः।  
@@ -286,6 +336,11 @@ There is no Brahmana in my dominions who is not possessed of learning or who is 
 In my dominions no sacrifice has been performed without completing it by Dakshina. No one in my dominions studies the Vedas who is not observant of vows. How then hast thou been able to possess my soul?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न राज्यदल्लि नाना आप्तदक्षिणॆगळिंद यज्ञगळन्नु यजिसुत्तारॆ. ब्रह्मचर्यव्रतधारियागदे यारू वेदगळन्नु कलियुवुदिल्ल. हीगिद्दरू नीनु नन्न शरीरवन्नु एकॆ प्रवेशिसिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानाप्रदक्षिणैर्यज्ञैर्यजन्ते विषये मम ।  
@@ -305,6 +360,11 @@ In my dominions no sacrifice has been performed without completing it by Dakshin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न ब्राह्मणरु स्वकर्मस्थरागि अध्ययन, अध्यापन, यजन, याजन, दान मत्तु प्रतिग्रहण ई आरु कर्मगळल्लि निरतरागिद्दारॆ. अवरु सत्करिसल्पट्टिद्दारॆ. अवरु मृदुस्वभावदवरु मत्तु सत्यवादिगळु. हीगिद्दरू नीनु नन्न शरीरवन्नु एकॆ प्रवेशिसिरुवॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -358,6 +418,11 @@ The Brahmanas in my kingdom teach, study, sacrifice, officiate at other's sacrif
 The Kshatriyas in my kingdom are all devoted to the duties or their order. They never beg but give, and are conversant with truth and virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न राज्यद सत्यधर्मविशारद क्षत्रियरु स्वकर्मदल्लि निरतरागिद्दु दानवन्नु केळुवुदिल्ल, दानवन्नु कॊडुत्तारॆ. अध्ययन माडुत्तारॆ, अध्यापन माडिसुवुदिल्ल. यजिसुत्तारॆ. याजकरल्ल. ब्राह्मणरन्नु परिरक्षिसुत्तारॆ मत्तु संग्रामदिंद हिम्मॆट्टुवुदिल्ल. हीगिद्दरू नीनु नन्न शरीरवन्नु एकॆ प्रवेशिसिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न याचन्ते प्रयच्छन्ति सत्यधर्मविशारदाः।  
@@ -392,6 +457,11 @@ The Kshatriyas in my kingdom are all devoted to the duties or their order. They 
 They never teach but study, and perform sacrifices but never officiate at the sacrifices of others. They protect the Brahmanas and never fly from battle. How then hast thou been able to possess my soul?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न देशद वैश्यरु स्वकर्मगळल्लि निरतरागिद्दु मोसमाडदे कृषि-गोरक्षणॆ-वाणिज्यगळिंद उपजीवनवन्नु नडॆसुत्तारॆ. अवरु अप्रमत्तरू, क्रियावंतरू, सुव्रतरू सत्यवादिगळू आगिद्दारॆ. हंचिकॊळ्ळुवुदन्नू, दम-शौचगळन्नू, सौहार्दतॆयन्नू आश्रयिसिद्दारॆ. हीगिद्दरू नीनु नन्न शरीरवन्नु एकॆ प्रवेशिसिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृषिगोरक्षवाणिज्यमुपजीवन्त्यमायया ।  
@@ -419,6 +489,11 @@ They never teach but study, and perform sacrifices but never officiate at the sa
 The Vaisyas in my dominion are all observant of the duties of their order. With simplicity and without deceit they derive their sustenance from agriculture, cattle-keeping, and trade. They are all heedful, observant of religious rites and excellent vows, and truthful in speech. They give to guests what is their due, and self-restrained, and pure, and attached to their relative and kinsmen. How then hast thou been able to possess my heart? The Sudras in my kingdom, observant of the duties of their order, humbly and duly serve and wait upon the other three orders without entertaining any malice towards them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न राज्यद शूद्ररु स्वकर्मगळल्लि निरतरागि असूयॆयिल्लदे मूरु वर्णदवरन्नू सेवॆगैयुत्तारॆ. हीगिद्दरू नीनु नन्न शरीरवन्नु एकॆ प्रवेशिसिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रीन् वर्णानुपजीवन्ति यथावदनसूयकाः ।  
@@ -438,6 +513,11 @@ The Vaisyas in my dominion are all observant of the duties of their order. With 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु कृपणरु, अनाथरु, वृद्धरु, दुर्बलरु, रोगिगळु मत्तु स्त्रीयरिगॆ अन्न-वस्त्रादिगळन्नित्तु रक्षिसुत्तेनॆ. हीगिद्दरू नीनु नन्न शरीरवन्नु एकॆ प्रवेशिसिरुवॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -464,6 +544,11 @@ The Vaisyas in my dominion are all observant of the duties of their order. With 
 How then hast thou been able to possess my heart?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुल, देश मत्तु जाति धर्मगळन्नु यथाविधियागि पालिसिकॊंडु मत्तु यारू अदरिंद च्युतियागदंतॆ नोडिकॊळ्ळुत्ता बंदिद्देनॆ. हीगिद्दरू नन्न शरीरवन्नु नीनु प्रवेशिसिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलदेशादिधर्माणां प्रथितानां यथाविधि ।  
@@ -483,6 +568,11 @@ How then hast thou been able to possess my heart?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न देशदल्लिरुव तपस्विगळन्नु नानु पूजिसुत्तेनॆ मत्तु परिपालिसुत्तेनॆ. ऎल्लरिगू बेकादुदन्नु कॊट्टु सत्करिसिद्देनॆ. हीगिद्दरू नीनु नन्न शरीरवन्नु एकॆ प्रवेशिसिरुवॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -507,6 +597,11 @@ How then hast thou been able to possess my heart?
 <details><summary>Ganguli</summary>
 
 I support the helpless and the old, the weak, the ill, and women (without guardians), by supplying them with all their necessaries. How then hast thou been able to possess my heart?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆ-पितृ-अतिथिगळिगॆ नीडदे नानु ऊटमाडुवुदिल्ल. परस्त्रीयरन्नु सेरुवुदिल्ल. स्वच्छंदनागि क्रीडिसुवुदिल्ल. हीगिद्दरू नीनु नन्न शरीरवन्नु एकॆ प्रवेशिसिरुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -534,6 +629,11 @@ I support the helpless and the old, the weak, the ill, and women (without guardi
 I am never an exterminator of the special customs of families and of countries existing duly from days of old. How then hast thou been able to possess my heart? The ascetics in my kingdom are protected and worshipped. They are always honoured and entertained with food. How then hast thou been able to possess my heart? I never eat without feeding others from my dishes. I never go to other people's wives. I never sport or recreate alone. How then hast thou been able to possess my heart? No one in my kingdom who is not a Brahmacharin begs his food, and no one who leads the Bhikshu mode of life desires to be a Brahmacharin.
 
 No one who is not a Ritwij pours libations (of clarified butter) upon the sacrificial fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मचारियागिरदवनु भिक्षॆ बेडुवुदिल्ल. भिक्षुवु ब्रह्मचर्यवन्नु पालिसदे इरुवुदिल्ल. ऋत्विजनल्लदवनु होमकार्यगळन्नु नडॆसुवुदिल्ल. हीगिद्दरू नीनु नन्न शरीरवन्नु एकॆ प्रवेशिसिरुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -576,6 +676,11 @@ No one who is not a Ritwij pours libations (of clarified butter) upon the sacrif
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वृद्धरु, विद्वांसरु मत्तु तपस्विगळन्नु नानु अवहेळन माडुवुदिल्ल. राष्ट्रवु निद्दॆमाडुत्तिरुवाग नानु जागृतनागिरुत्तेनॆ. हीगिद्दरू नीनु नन्न शरीरवन्नु एकॆ प्रवेशिसिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नावजानाम्यहं वैद्यान्न वृद्धान्न तपस्विनः।  
@@ -606,6 +711,11 @@ No one who is not a Ritwij pours libations (of clarified butter) upon the sacrif
 <details><summary>Ganguli</summary>
 
 How then hast thou been able to possess my soul?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न पुरोहितनु वेदाध्ययसंपन्ननु. तपस्वियु. सर्वधर्मविदुवु. राज्यद ऎल्लवुगळ स्वामि श्रीमाननु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -643,6 +753,11 @@ How then hast thou been able to possess my soul?
 I never disregard the learned or the old or those that are engaged in penances. When the whole population sleeps, I keep myself awake (for watching and protecting). How then hast thou been able to possess my heart?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दानदिंद दिव्य लोकगळन्नु बयसुत्तेनॆ. अनाथ ब्राह्मणरन्नु रक्षिसि सत्यनागिद्देनॆ. शुश्रूषॆगळिंद गुरुगळन्नु प्रीतगॊळिसिद्देनॆ. राक्षसरिंद ननगॆ भयवॆन्नुवुदु इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानेन विद्यामभिवान् छयामि  
@@ -672,6 +787,11 @@ I never disregard the learned or the old or those that are engaged in penances. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न राष्ट्रदल्लि विधवॆयिल्ल. अधम ब्राह्मणनिल्ल. ब्राह्मणरल्लि यारू कृपणरू, कळ्ळरू, जूजुगारनागली, अनधिकारिगळिगॆ यज्ञमाडिसुवुदन्नागली, पापकर्मगळन्नु माडुववनागली इल्ल. आदुदरिंद राक्षसरिंद ननगॆ भयवॆन्नुवुदे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे राष्ट्रे विधवा ब्रह्मबन्धु-  
@@ -699,6 +819,11 @@ I never disregard the learned or the old or those that are engaged in penances. 
 My priest possesses knowledge of self.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मक्कागि युद्धमाडुत्तिरुवाग नन्न शरीरदिंद शस्त्रगळिंद गायगॊळ्ळदिरुव ऎरडु अंगुल प्रदेशवू इल्ल. हीगिद्दरू नीनु नन्न शरीरवन्नु एकॆ प्रवेशिसिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे शस्त्रैरनिर्भिन्नं गात्रे द्व्यङ्गुलमन्तरम्।  
@@ -722,6 +847,11 @@ My priest possesses knowledge of self.
 <details><summary>Ganguli</summary>
 
 He is given to penances, and is conversant with all duties. Possessed of great intelligence, he has the fullest power over my kingdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न राष्ट्रदल्लि ऎल्लरू गोब्राह्मणरिगॆ मत्तु यज्ञगळिगॆ नित्यवू मंगळाशासनॆगळन्नु हेळुत्तारॆ. हीगिद्दरू नीनु नन्न शरीरवन्नु एकॆ प्रवेशिसिरुवॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -821,6 +951,11 @@ By service I attach myself to my preceptors, I have no fear of Rakshasas. In my 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राक्षसनु हेळिदनु: “कैकेय! सर्व अवस्थॆगळल्लि नीनु धर्मवन्ने काणुत्तिरुवॆ. आदुदरिंद नीनु कुशलनागि निन्न मनॆगॆ होगबहुदु. नानु होगुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मात् सर्वास्ववस्थासु धर्ममेवान्ववेक्षसे ।  
@@ -853,6 +988,13 @@ By service I attach myself to my preceptors, I have no fear of Rakshasas. In my 
 Those kings that give the lead to Brahmanas and whose might depends upon that of the Brahmanas, and whose subjects discharge the duties of hospitality, always succeeds in acquiring heaven.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केकय! याव राजनु गोब्राह्मणरन्नु रक्षिसि प्रजॆगळन्नू रक्षिसुत्तानो अंथवनिगॆ राक्षसरिंद भयविल्लदिरुवाग मनुष्यरिंद भयवु हेगॆताने उंटादीतु? [^bmr_12_078_78_1]
+
+[^bmr_12_078_78_1]: पावकात् ऎंब पाठांतरविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येषां गोब्राह्मणं रक्ष्यं प्रजा रक्ष्याश्च केकय।  
@@ -877,6 +1019,11 @@ Those kings that give the lead to Brahmanas and whose might depends upon that of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यार मुंदॆ ब्राह्मणरिद्दारो, यारिगॆ ऎल्लक्किंत हॆच्चिन बलवु ब्राह्मणने आगिरुवनो, यार राज्यदल्लि नागरीकरु अतिथिप्रियरागिरुवरो अंतह राजनु निश्चयवागियू स्वर्गवन्नु जयिसुत्तानॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -908,6 +1055,11 @@ Those kings that give the lead to Brahmanas and whose might depends upon that of
 "Bhishma continued, 'Thou shouldst, therefore, protect the Brahmanas. Protected by thee, they will protect thee in return. Their blessings, O king, would surely descend upon kings of righteous behaviour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आदुदरिंद ब्राह्मणरन्नु रक्षिसबेकॆंदु तिळिदुको. ब्राह्मणरन्नु रक्षिसिदवरन्नु अवरु रक्षिसुत्तारॆ. राजनिगॆ अवर आशीर्वादगळु दॊरॆयुत्तवॆ मत्तु राष्ट्रवु चॆन्नागि अभिवृद्धिगॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् द्विजातीन् रक्षेत ते हि रक्षन्ति रक्षिताः।  
@@ -931,6 +1083,11 @@ _भीष्मजी कहते हैं—_ राजन्! इसलि�
 <details><summary>Ganguli</summary>
 
 For the sake of righteousness, those Brahmanas that are not observant of the duties of their order should be chastised and separated (into a distinct class) from their superiors.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद राजनादवनु प्रजानुग्रह कारणदिंद विशेषवागि स्वकर्मदल्लि तॊडगिरद ब्राह्मणरन्नु नियंत्रिसि अवरन्नु बेर्पडिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -958,6 +1115,11 @@ For the sake of righteousness, those Brahmanas that are not observant of the dut
 A king who conducts himself in this way towards the people of his city and the provinces, obtains prosperity here and residence in heaven with Indra.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पौरजनपदरॊंदिगॆ हीगॆ वर्तिसुव राजनु इल्लि मंगळरूप सुखवन्नू अवसानानंतरदल्लि इंद्रलोकवन्नू पडॆयुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं यो वर्तते राजा पौरजानपदेष्विह।  
@@ -967,6 +1129,11 @@ A king who conducts himself in this way towards the people of his city and the p
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो राजा अपने नगर और राष्ट्रकी प्रजाके साथ ऐसा धर्मपूर्ण बर्ताव करता है, वह इस लोकमें सुख भोगकर अन्तमें इन्द्रलोक प्राप्त कर लेता है॥३४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांति पर्वद राजधर्म पर्वदल्लि कैकेयोपाख्यान ऎन्नुव ऎप्पत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>
